@@ -124,3 +124,6 @@ h1, h2 { margin: 0; }
   .echipe { grid-template-columns: 1fr; }
   .fata-in-fata { flex-direction: column; }
 }
+
+.explicatie { background: #fff8d6; border: 2px solid #f5d76e; border-radius: 14px; padding: 8px 14px; font-weight: 700; font-size: clamp(.9rem, 2.4vmin, 1.4rem); text-align: center; animation: apare-expl .3s; }
+@keyframes apare-expl { from { opacity: 0; transform: translateY(6px); } }

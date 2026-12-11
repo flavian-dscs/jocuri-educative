@@ -5,6 +5,7 @@ import * as platform from './views/platform.js';
 import * as school from './views/school.js';
 import * as classroom from './views/classroom.js';
 import * as album from './views/album.js';
+import * as questions from './views/questions.js';
 
 const state = { user: null, orgs: [], orgId: null };
 const root = document.getElementById('app');
@@ -24,6 +25,7 @@ const routes = [
   ['/scoala/:orgId/elevi', school.students],
   ['/scoala/:orgId/jocuri', school.games],
   ['/scoala/:orgId/jurnal', school.activity],
+  ['/scoala/:orgId/intrebari', questions.questionsPage],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
   ['/elev/:id', classroom.studentPage],
@@ -190,6 +192,7 @@ function layout(main, path, routeOrgId) {
         isAdmin ? navLink(`${base}/profesori`, '🧑‍🏫', 'Profesori') : null,
         isAdmin ? navLink(`${base}/elevi`, '🎒', 'Elevi') : null,
         navLink(`${base}/jocuri`, '🎮', 'Jocuri'),
+        navLink(`${base}/intrebari`, '❓', 'Întrebări'),
         isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
       ),
     );

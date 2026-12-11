@@ -87,9 +87,32 @@ public/            portalul (HTML, CSS, JavaScript fără build)
   js/avatar.js     avatarul elevilor, desenat în SVG
   games/tara-tara/ jocul „Țară, țară, vrem ostași!”
   games/shared/    banca comună de întrebări (materii.js, intrebari.js) și motorul jocurilor copilăriei (joc.js, joc.css)
+  games/shared/lectii*.js  lecțiile din programă (clasele I–IV), cu exerciții pe fiecare lecție
   games/sotron/, elasticul/, ratele-si-vanatorii/, fazan/, x-si-0/  jocurile copilăriei
 test/              teste automate
 ```
+
+## Lecțiile din programă
+
+Învățătorul alege, înainte de joc, **lecția (sau lecțiile) predată**, iar jocul folosește doar exercițiile din ea. Scopul este ca elevii să fixeze lecția prin joc.
+
+- Sunt 145 de lecții pentru clasele I–IV. Materiile sunt matematica, limba română, explorarea mediului și științele, istoria, geografia și educația civică. Lecțiile sunt grupate pe unități, după programa școlară.
+- Exercițiile sunt scrise de noi, după temele din programă. Nu sunt copiate din manuale. La matematică se generează la fiecare joc altele, cu explicație.
+- După fiecare răspuns apare o explicație (💡), ca elevul să înțeleagă de ce.
+- **Nivelul Recapitulare** are mai puține variante, numere mai mici, mai mult timp și explicații.
+- Alegerea se face pe pagina de pornire a jocului, în cardul **📚 Ce exersăm azi?**, și se păstrează pentru clasa respectivă.
+- O lecție nouă se adaugă în fișierul materiei din `public/games/shared/lectii-*.js`. Formatul este descris la începutul fișierului `lectii.js`.
+
+## Întrebările profesorilor
+
+Din meniul **❓ Întrebări**, orice profesor își poate adăuga propriile întrebări și exerciții. Ele apar în toate jocurile.
+
+- Tipuri: variante (A/B/C/D), adevărat/fals, răspuns cu număr, ordonarea cuvintelor într-o propoziție, cuvânt din silabe.
+- O întrebare poate fi legată de o lecție. Atunci apare când se joacă acea lecție.
+- Fiecare întrebare poate avea o explicație și un nivel, normal sau recapitulare.
+- **Importă mai multe deodată**: câte o întrebare pe rând, de forma `întrebare | răspuns corect | greșit | greșit`.
+- La pornirea jocului se alege cum intră întrebările profesorilor: amestecate, doar ele sau deloc.
+- Fiecare profesor își modifică doar întrebările lui. Directorul le poate modifica pe toate.
 
 ## Albumul cu abțibilduri
 

@@ -23,6 +23,11 @@
 </head>
 <body>
 <div id="app"></div>
+<script src="../shared/lectii.js"></script>
+<script src="../shared/lectii-matematica.js"></script>
+<script src="../shared/lectii-romana.js"></script>
+<script src="../shared/lectii-stiinte.js"></script>
+<script src="../shared/lectii-istorie-geografie.js"></script>
 <script src="../shared/materii.js"></script>
 <script src="../shared/intrebari.js"></script>
 <script src="../shared/joc.js"></script>
@@ -87,7 +92,7 @@
           minge.style.opacity = '1';
           minge.style.left = dinStanga ? '10%' : '90%';
           void minge.offsetWidth;
-          minge.style.transition = `left ${t}s linear`;
+          minge.style.transition = `left ${ctx.timp(t)}s linear`;
           minge.style.left = '50%';
           let gata = false;
           const nod = ctx.raspunsuri(ctx.intrebare(side), {

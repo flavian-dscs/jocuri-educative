@@ -61,6 +61,7 @@ function createApp() {
   app.use('/api/orgs', require('./routes/orgs'));
   app.use('/api', require('./routes/classes'));
   app.use('/api', require('./routes/album'));
+  app.use('/api', require('./routes/questions'));
 
   app.use('/api', (_req, _res) => {
     throw new HttpError(404, 'Adresă necunoscută.');

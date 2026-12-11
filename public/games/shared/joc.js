@@ -131,6 +131,10 @@
       butoane[ex.correctIndex].classList.add('corect');
       if (!corect && i >= 0) butoane[i].classList.add('gresit');
       nod.classList.add('raspuns-dat');
+      // explicația profesorului; la recapitulare, și răspunsul corect când elevul greșește
+      const recap = MAT.config?.().nivel === 'recapitulare';
+      const expl = ex.explicatie || (recap && !corect ? `Răspunsul corect: ${ex.choices[ex.correctIndex]}` : null);
+      if (expl && !opts.faraExplicatie) nod.append(el('div', { class: 'explicatie' }, '💡 ', expl));
       opts.onRaspuns?.(corect, i);
     }
     const nod = el(
@@ -288,6 +292,8 @@
       const generatoare = { left: Q.pentru(setari.grade, setari.subjects), right: Q.pentru(setari.grade, setari.subjects) };
       const comun = Q.pentru(setari.grade, setari.subjects);
       const zona = el('main', { class: `meci ${joc.ecran === 'comun' ? 'comun' : 'impartit'}` });
+      // la recapitulare, elevii au mai mult timp de gândire și de citit explicațiile
+      const factor = MAT.config?.().nivel === 'recapitulare' ? 1.5 : 1;
       let terminat = false;
       arata(
         bara(joc.mod === 'clasa' ? el('button', { class: 'btn-mic', onclick: () => ctx.sfarsit({ runde: ctx.rundeJucate || 0 }) }, '🏁 Încheie jocul') : el('button', { class: 'btn-mic', onclick: () => confirm('Oprești duelul? Rezultatul nu se va salva.') && ecranLobby() }, '✖ Oprește duelul')),
@@ -305,7 +311,9 @@
         intrebare: (side) => (side ? generatoare[side] : comun).next(),
         raspunsuri,
         tasteFor: (side) => (side === 'right' ? ['7', '8', '9', '0'] : ['1', '2', '3', '4']),
-        dupa: (ms, f) => (timere.push(setTimeout(() => !terminat && f(), ms)), timere.at(-1)),
+        factor,
+        timp: (sec) => sec * factor,
+        dupa: (ms, f) => (timere.push(setTimeout(() => !terminat && f(), ms * factor)), timere.at(-1)),
         interval: (ms, f) => (timere.push(setInterval(() => !terminat && f(), ms)), timere.at(-1)),
         sfarsit(r) {
           if (terminat) return;

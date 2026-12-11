@@ -603,10 +603,146 @@
     return '';
   }
 
+  // ---------- Întrebările profesorilor și nivelul (normal / recapitulare) ----------
+  // Platforma le pune în localStorage înainte să pornească jocul:
+  //   jocuri:intrebari-profesor = {items: [...]}, jocuri:mod-intrebari = {nivel, profesor}
+  const citeste = (k) => {
+    try {
+      return JSON.parse(localStorage.getItem(k) || 'null');
+    } catch {
+      return null;
+    }
+  };
+  function config() {
+    const c = citeste('jocuri:mod-intrebari') || {};
+    return {
+      nivel: c.nivel === 'recapitulare' ? 'recapitulare' : 'normal',
+      profesor: ['doar', 'fara'].includes(c.profesor) ? c.profesor : 'amestecat',
+      lectii: Array.isArray(c.lectii) ? c.lectii.filter((x) => typeof x === 'string') : [],
+    };
+  }
+
+  /** Transformă o întrebare de profesor într-un exercițiu cu variante (merge în orice joc). */
+  function exercitiuProfesor(q, rng = Math.random) {
+    const baza = { subject: q.subject, topic: q.topic || 'Întrebarea profesorului', prompt: q.prompt, visual: q.visual || undefined, explicatie: q.explanation || null, prof: true, kind: q.kind };
+    let corect;
+    let choices;
+    if (q.kind === 'adevarat-fals') {
+      choices = ['Adevărat', 'Fals'];
+      corect = q.answer;
+    } else if (q.kind === 'numar') {
+      const n = Number(q.answer);
+      const rele = shuffle(rng, [...new Set([n + 1, n - 1, n + 2, n - 2, n + 10, n - 10, n * 2].filter((x) => x >= 0 && x !== n))]).slice(0, 3);
+      corect = String(n);
+      choices = shuffle(rng, [corect, ...rele.map(String)]);
+      baza.numar = n;
+    } else if (q.kind === 'propozitie' || q.kind === 'silabe') {
+      const piese = q.answer.split(' / ');
+      const lipit = (p) => (q.kind === 'silabe' ? p.join('') : p.join(' '));
+      corect = lipit(piese);
+      const alte = new Set();
+      for (let t = 0; t < 40 && alte.size < 3; t++) {
+        const v = lipit(shuffle(rng, piese));
+        if (v !== corect) alte.add(v);
+      }
+      choices = shuffle(rng, [corect, ...alte]);
+      baza.piese = piese;
+      baza.lipire = q.kind === 'silabe' ? '' : ' ';
+    } else {
+      corect = q.answer;
+      choices = shuffle(rng, [q.answer, ...(q.wrong || [])]);
+    }
+    return { ...baza, choices, correctIndex: choices.indexOf(corect) };
+  }
+
+  const NAMES_ALL = ['matematica', 'romana', ...Object.keys(NAMES)];
+  const PROFESOR = (citeste('jocuri:intrebari-profesor')?.items || []).filter((q) => q && NAMES_ALL.includes(q.subject) && [1, 2, 3, 4].includes(q.grade));
+  const generatoareProfesor = [...new Set(PROFESOR.map((q) => q.subject))].map((subject) => {
+    const ale = PROFESOR.filter((q) => q.subject === subject);
+    return {
+      id: `prof-${subject}`,
+      subject,
+      topic: 'Întrebarea profesorului',
+      prof: true,
+      grades: [...new Set(ale.map((q) => q.grade))],
+      generate(grade, rng) {
+        const recap = config().nivel === 'recapitulare';
+        const dinClasa = ale.filter((q) => q.grade === grade);
+        const usoare = dinClasa.filter((q) => q.level === 'recapitulare');
+        const normale = dinClasa.filter((q) => q.level !== 'recapitulare');
+        const lista = recap ? (usoare.length ? usoare : dinClasa) : normale.length ? normale : dinClasa;
+        return exercitiuProfesor(pick(rng, lista), rng);
+      },
+    };
+  });
+
+  /**
+   * Lecțiile alese de învățător (din shared/lectii*.js): câte un generator pe lecție, plus întrebările
+   * profesorilor legate de acele lecții. Fiecare lecție apare la fel de des.
+   */
+  function generatoareLectii(c) {
+    const LC = window.JOCURI_LECTII;
+    if (!LC || !c.lectii.length) return [];
+    const recap = c.nivel === 'recapitulare';
+    const out = [];
+    for (const id of c.lectii) {
+      const l = LC.gaseste(id);
+      const ale = PROFESOR.filter((q) => q.lesson === id && (!recap || q.level === 'recapitulare' || !PROFESOR.some((p) => p.lesson === id && p.level === 'recapitulare')));
+      if (!l && !ale.length) continue;
+      const subject = l ? LC.materieJoc(l.subject) : ale[0].subject;
+      const proprii = c.profesor !== 'doar' || !ale.length;
+      const aleProf = c.profesor !== 'fara' && ale.length;
+      out.push({
+        id: `lectie-${id}`,
+        subject,
+        topic: l ? l.titlu : ale[0].topic || 'Lecția',
+        lectie: true,
+        grades: [1, 2, 3, 4],
+        generate(_grade, rng) {
+          // întrebările profesorului apar proporțional cu numărul lor (cel puțin una din patru)
+          const pondere = l ? Math.max(0.25, ale.length / (ale.length + (l.items ? l.items.length : 10))) : 1;
+          if (aleProf && (!l || !proprii || rng() < pondere)) return { ...exercitiuProfesor(pick(rng, ale), rng), lectie: id };
+          return LC.exercitiu(l, rng, recap);
+        },
+      });
+    }
+    return out;
+  }
+
+  /** Ce generatoare se folosesc pentru clasa și materiile alese, după nivel și întrebările profesorilor. */
+  function filtreaza(lista, grade, subjects) {
+    const c = config();
+    const lectii = generatoareLectii(c);
+    if (lectii.length) return lectii;
+    const recap = c.nivel === 'recapitulare';
+    const prof = lista.filter((g) => g.prof && subjects.includes(g.subject) && g.grades.includes(grade));
+    const proprii = lista.filter((g) => !g.prof && subjects.includes(g.subject) && (g.grades.includes(grade) || (recap && g.grades.includes(grade - 1))));
+    if (c.profesor === 'doar' && prof.length) return prof;
+    if (c.profesor === 'fara') return proprii;
+    // amestecate: întrebările profesorului apar cam la fel de des ca toate celelalte din materia lor
+    const out = [...proprii];
+    for (const p of prof) {
+      const k = Math.max(1, proprii.filter((g) => g.subject === p.subject).length);
+      for (let i = 0; i < k; i++) out.push(p);
+    }
+    return out;
+  }
+  /** La recapitulare, exercițiile jocului se generează ca pentru clasa anterioară. */
+  function clasaPentru(gen, grade) {
+    if (gen.prof || gen.lectie || config().nivel !== 'recapitulare') return grade;
+    return gen.grades.includes(grade - 1) ? grade - 1 : grade;
+  }
+
   window.JOCURI_MATERII = {
     answerClass,
     names: NAMES,
+    config,
+    filtreaza,
+    clasaPentru,
+    exercitiuProfesor,
+    intrebariProfesor: PROFESOR,
     generators: [
+      ...generatoareProfesor,
       mateCeas,
       mateTransformari,
       matePerimetru,

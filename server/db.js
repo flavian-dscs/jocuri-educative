@@ -140,6 +140,26 @@ CREATE TABLE IF NOT EXISTS sticker_events (
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 
+CREATE TABLE IF NOT EXISTS questions (
+  id          INTEGER PRIMARY KEY,
+  org_id      INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  created_by  INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  grade       INTEGER NOT NULL CHECK (grade BETWEEN 1 AND 4),
+  subject     TEXT NOT NULL,
+  topic       TEXT,
+  kind        TEXT NOT NULL,
+  prompt      TEXT NOT NULL,
+  answer      TEXT NOT NULL,
+  wrong       TEXT NOT NULL DEFAULT '[]',
+  visual      TEXT,
+  explanation TEXT,
+  level       TEXT NOT NULL DEFAULT 'normal',
+  lesson      TEXT,
+  active      INTEGER NOT NULL DEFAULT 1,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
 CREATE TABLE IF NOT EXISTS activity_log (
   id         INTEGER PRIMARY KEY,
   org_id     INTEGER REFERENCES organizations(id) ON DELETE SET NULL,
@@ -158,6 +178,7 @@ CREATE INDEX IF NOT EXISTS idx_sessions_org ON game_sessions(org_id, started_at)
 CREATE INDEX IF NOT EXISTS idx_results_student ON game_results(student_id);
 CREATE INDEX IF NOT EXISTS idx_results_session ON game_results(session_id);
 CREATE INDEX IF NOT EXISTS idx_sticker_events ON sticker_events(student_id, kind);
+CREATE INDEX IF NOT EXISTS idx_questions_org ON questions(org_id, grade, subject);
 CREATE INDEX IF NOT EXISTS idx_log_org ON activity_log(org_id, created_at);
 `;
 
@@ -166,6 +187,8 @@ function open(file = DB_FILE) {
   const db = new DatabaseSync(file);
   db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000;');
   db.exec(SCHEMA);
+  // bazele create înainte de coloana „lesson” (lecția din programă) o primesc acum
+  if (!db.prepare('PRAGMA table_info(questions)').all().some((c) => c.name === 'lesson')) db.exec('ALTER TABLE questions ADD COLUMN lesson TEXT');
   return db;
 }
 

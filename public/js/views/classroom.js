@@ -17,6 +17,7 @@ import {
 } from '../ui.js';
 import { avatar, TIERS, tierIndex } from '../avatar.js';
 import { studentCell, levelPill, coins, xpBar, classModal } from './school.js';
+import { alegereLectii } from './lectii-alegere.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -376,11 +377,15 @@ function shuffle(a) {
 }
 
 export async function playPage({ params }) {
-  const d = await api.get(`/classes/${params.id}`);
-  const { games } = await api.get('/games');
+  const [d, { games }, { questions: profQuestions }] = await Promise.all([
+    api.get(`/classes/${params.id}`),
+    api.get('/games'),
+    api.get(`/classes/${params.id}/questions`).catch(() => ({ questions: [] })),
+  ]);
   const game = games.find((g) => g.id === params.gameId);
   if (!game) throw new Error('Jocul nu există.');
   const c = d.class;
+  const alegere = alegereLectii(c, profQuestions);
   const clasa = game.mode === 'clasa'; // joc cu toată clasa: doar prezenți / absenți
 
   // repartizarea pe echipe: left / right / absent (la jocurile cu toată clasa: left = prezent)
@@ -445,6 +450,7 @@ export async function playPage({ params }) {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Joc' }],
       sub: game.description,
     }),
+    alegere.el,
     card(
       clasa ? 'Cine e prezent' : 'Echipele',
       h('div', { class: 'stack' }, cols, absentBox, err, h('div', { class: 'actions' }, clasa ? null : h('button', { class: 'btn', onclick: () => (split(), draw()) }, '🔀 Împarte din nou'), h('button', { class: 'btn btn-accent btn-lg', onclick: start }, '▶ Pornește jocul'))),
@@ -472,6 +478,9 @@ export async function playPage({ params }) {
   function launch(res, teams, names) {
     const byName = new Map(res.players.map((p) => [p.name, p]));
     const nameOf = new Map(res.players.map((p) => [p.id, p.name]));
+    // ce exersăm: lecțiile alese, nivelul și întrebările profesorilor (citite de shared/materii.js)
+    localStorage.setItem('jocuri:mod-intrebari', JSON.stringify(alegere.valori()));
+    localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: profQuestions }));
     const key = settingsKey(game);
     if (key) {
       let saved = {};
