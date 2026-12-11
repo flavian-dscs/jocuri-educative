@@ -91,4 +91,6 @@ test/              teste automate
 
 ## Jocuri
 
-- **Țară, țară, vrem ostași!**: duel pe echipe pe ecranul împărțit, pentru clasele pregătitoare–IV (matematică și limba română). Jocul se poate deschide și separat, fără platformă, din `public/games/tara-tara/index.html`.
+- **Țară, țară, vrem ostași!**: duel pe echipe pe ecranul împărțit, pentru clasele I–IV, la toate materiile: matematică, limba română, științe (explorarea mediului), limba engleză, istorie și geografie (a IV-a), educație civică (III–IV), dezvoltare personală (I–II), muzică și arte vizuale. În setări apar doar materiile clasei alese. Jocul se poate deschide și separat, fără platformă, din `public/games/tara-tara/index.html`.
+
+  Întrebările noi se adaugă în `public/games/tara-tara/materii.js`: fiecare materie e o listă de rânduri `['clase', 'întrebare', 'răspuns corect', ['variante greșite']]`. `npm test` verifică automat că toate întrebările sunt valide.
