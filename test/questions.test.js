@@ -46,6 +46,9 @@ test('profesorii adaugă, importă și modifică întrebări; jocurile clasei le
       [{ kind: 'alegere', prompt: 'x?', answer: 'a', wrong: ['A'] }, 'variante identice'],
       [{ kind: 'numar', prompt: 'x?', answer: 'doi' }, 'număr invalid'],
       [{ kind: 'silabe', answer: 'masa' }, 'o singură bucată'],
+      [{ kind: 'potrivire', answer: 'verbul = acțiunea' }, 'o singură pereche'],
+      [{ kind: 'potrivire', answer: 'verbul = acțiunea\nsubstantivul acțiunea' }, 'pereche fără „=”'],
+      [{ kind: 'potrivire', answer: 'a = x\nb = x' }, 'definiții identice'],
       [{ kind: 'alegere', prompt: 'x?', answer: 'a', wrong: ['b'], lesson: '../hack' }, 'lecție invalidă'],
       [{ kind: 'alegere', prompt: 'x?', answer: 'a', wrong: ['b'], grade: 7 }, 'clasă în afara I–IV'],
     ]) {
@@ -57,6 +60,16 @@ test('profesorii adaugă, importă și modifică întrebări; jocurile clasei le
     assert.equal(r.status, 201);
     assert.equal(r.body.question.answer, 'ma / ri / na');
     assert.ok(r.body.question.prompt.length > 5, 'cerință implicită');
+
+    r = await inv('POST', `/orgs/${org}/questions`, { grade: 2, subject: 'romana', kind: 'potrivire', answer: 'verbul = arată acțiunea\n substantivul =  denumește lucruri \n\nadjectivul = arată însușirea' });
+    assert.equal(r.status, 201, JSON.stringify(r.body));
+    assert.equal(r.body.question.answer, 'verbul = arată acțiunea\nsubstantivul = denumește lucruri\nadjectivul = arată însușirea');
+    assert.match(r.body.question.prompt, /Unește/);
+    r = await inv('POST', `/orgs/${org}/questions/import`, { grade: 2, subject: 'romana', text: 'Unește animalul cu puiul: | vacă = vițel | oaie = miel | cal = mânz' });
+    assert.equal(r.status, 201, JSON.stringify(r.body));
+    r = await inv('GET', `/orgs/${org}/questions?q=puiul`);
+    assert.equal(r.body.questions[0].kind, 'potrivire');
+    assert.equal(r.body.questions[0].answer, 'vacă = vițel\noaie = miel\ncal = mânz');
 
     r = await inv('POST', `/orgs/${org}/questions/import`, {
       grade: 2,
@@ -78,7 +91,7 @@ test('profesorii adaugă, importă și modifică întrebări; jocurile clasei le
 
     // alt profesor vede întrebarea, dar n-o poate modifica; directorul poate
     r = await prof('GET', `/orgs/${org}/questions`);
-    assert.equal(r.body.total, 6);
+    assert.equal(r.body.total, 8);
     assert.equal(r.body.questions.find((q) => q.id === id).can_edit, false);
     assert.equal((await prof('PUT', `/questions/${id}`, { prompt: 'Altceva?' })).status, 403);
     r = await dir('PUT', `/questions/${id}`, { prompt: 'Cât face 7 + 6?' });
@@ -88,11 +101,11 @@ test('profesorii adaugă, importă și modifică întrebări; jocurile clasei le
 
     r = await inv('GET', `/classes/${cls}/questions`);
     assert.equal(r.status, 200);
-    assert.equal(r.body.questions.length, 6);
+    assert.equal(r.body.questions.length, 8);
 
     assert.equal((await inv('DELETE', `/questions/${id}`)).status, 200);
     r = await inv('GET', `/classes/${cls}/questions`);
-    assert.equal(r.body.questions.length, 5);
+    assert.equal(r.body.questions.length, 7);
   } finally {
     server.close();
   }

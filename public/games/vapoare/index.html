@@ -45,6 +45,7 @@
 <script src="../shared/banca-stiinte.js"></script>
 <script src="../shared/banca-societate.js"></script>
 <script src="../shared/banca-arte.js"></script>
+<script src="../shared/banca-potrivire.js"></script>
 <script src="../shared/materii.js"></script>
 <script src="../shared/intrebari.js"></script>
 <script src="../shared/joc.js"></script>
@@ -214,9 +215,9 @@
         jos.replaceChildren(el('div', { class: 'indemn' }, `${ctx.jucator(cine).nume} trage în ${coord}`), el('div', { class: 'cronometru' }, cron), nod);
         cron.style.transform = 'scaleX(1)';
         void cron.offsetWidth;
-        cron.style.transition = `transform ${ctx.timp(TIMP_INTREBARE)}s linear`;
+        cron.style.transition = `transform ${ctx.timp(TIMP_INTREBARE, nod.ex)}s linear`;
         cron.style.transform = 'scaleX(0)';
-        ceas = ctx.dupa(TIMP_INTREBARE * 1000, () => !gata && nod.expira());
+        ceas = ctx.dupa(TIMP_INTREBARE * 1000, () => !gata && nod.expira(), nod.ex);
       }
 
       rand();

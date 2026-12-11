@@ -321,4 +321,22 @@
       : ex(D, 'Ziua mea', `Ce faci de obicei înainte să ${ZIUA_TU[i + 1]}?`, ZIUA[i], sample(rng, ZIUA.filter((_, j) => j !== i && j !== i + 1), 3), rng, { visual: '🕘' });
   });
 
+
+  // ---------- Unește coloana A cu coloana B ----------
+  const { potrivire } = B.u;
+  potrivire('pt-ar-amestec', A, 'Culorile', [2, 3, 4], AMESTEC.map(([a, b, c]) => [`${a} + ${b}`, c]), [], {
+    enunt: 'Unește fiecare amestec cu culoarea care se obține.',
+    coloane: ['Amestecul', 'Culoarea'],
+    intrebare: (a) => `Ce culoare obținem din ${a}?`,
+  });
+  potrivire('pt-ar-artisti', A, 'Artiști și meserii', [1, 2, 3, 4], ARTISTI_MESERII.map(([m, f]) => [m, f]), [], {
+    enunt: 'Unește fiecare artist cu ce face.',
+    coloane: ['Cine', 'Ce face'],
+    intrebare: (a) => `Ce face ${a}?`,
+  });
+  potrivire('pt-ar-pictori', A, 'Artiști', [3, 4], ARTISTI, [], { enunt: 'Unește fiecare artist cu ce l-a făcut cunoscut.', coloane: ['Artistul', 'Ce a făcut'], intrebare: (a) => `Cine a fost ${a}?`, n: 3 });
+  potrivire('pt-dp-emotii', D, 'Emoțiile', [1, 2], EMOTII, [], { enunt: 'Unește fiecare față cu emoția pe care o arată.', coloane: ['Fața', 'Emoția'], intrebare: (a) => `Ce emoție arată ${a}?` });
+  potrivire('pt-dp-igiena', D, 'Igiena', [1, 2], IGIENA.map(([o, f]) => [o, f]), [], { enunt: 'Unește fiecare obiect cu folosul lui.', coloane: ['Obiectul', 'La ce folosește'], intrebare: (a) => `La ce folosim ${a}?` });
+  if (B.date.MESERII) potrivire('pt-dp-meserii', D, 'Meseriile', [1, 2], B.date.MESERII.map(([m, f]) => [m, f]), [], { enunt: 'Unește fiecare meserie cu ce face omul care o are.', coloane: ['Meseria', 'Ce face'], intrebare: (a) => `Ce face ${a}?`, n: 3 });
+
 })();

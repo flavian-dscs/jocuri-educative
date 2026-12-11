@@ -636,6 +636,13 @@
       corect = String(n);
       choices = shuffle(rng, [corect, ...rele.map(String)]);
       baza.numar = n;
+    } else if (q.kind === 'potrivire') {
+      const toate = String(q.answer).split('\n').map((r) => [r.slice(0, r.indexOf('=')).trim(), r.slice(r.indexOf('=') + 1).trim()]).filter((p) => p[0] && p[1]);
+      const perechi = shuffle(rng, toate).slice(0, config().nivel === 'recapitulare' ? 3 : 4);
+      baza.potrivire = { enunt: q.prompt || 'Unește fiecare termen cu definiția lui.', coloane: ['A', 'B'], perechi };
+      baza.prompt = `Ce se potrivește cu „${perechi[0][0]}”?`;
+      corect = perechi[0][1];
+      choices = shuffle(rng, [corect, ...shuffle(rng, toate.filter((p) => p[1] !== corect)).slice(0, 3).map((p) => p[1])]);
     } else if (q.kind === 'propozitie' || q.kind === 'silabe') {
       const piese = q.answer.split(' / ');
       const lipit = (p) => (q.kind === 'silabe' ? p.join('') : p.join(' '));

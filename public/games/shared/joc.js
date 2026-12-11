@@ -107,8 +107,104 @@
   const clsMarime = (t) => MAT.answerClass?.(t) ?? '';
   const promptLung = (p) => (p.length > 70 ? 'lung' : p.length > 40 ? 'mediu' : '');
 
-  /** Afișează o întrebare cu variante. opts: {onRaspuns(corect, index), taste:['1','2','3','4'], blocat} */
+  /**
+   * „Unește coloana A cu coloana B”: ex.potrivire = {enunt, coloane:[A, B], perechi:[[a, b], …]}.
+   * Termenul evidențiat din stânga se leagă de definiția apăsată în dreapta (sau tasta ei).
+   * Răspunsul e corect dacă toate perechile au fost legate fără nicio greșeală.
+   */
+  function potrivire(ex, opts = {}) {
+    const P = ex.potrivire;
+    const n = P.perechi.length;
+    let ordine = shuffle([...Array(n).keys()]);
+    if (n > 1 && ordine.every((x, i) => x === i)) ordine = [...ordine.slice(1), ordine[0]];
+    const legat = Array(n).fill(false);
+    let activ = 0;
+    let greseli = 0;
+    let gata = false;
+    let culoare = 0;
+    const butA = P.perechi.map(([a], i) => el('button', { class: 'pot-a', onpointerdown: (e) => (e.preventDefault(), alegeA(i)) }, a));
+    const butB = ordine.map((i, j) =>
+      el('button', { class: `pot-b ${clsMarime(P.perechi[i][1])}`, onpointerdown: (e) => (e.preventDefault(), alegeB(j)) }, opts.taste?.[j] ? el('span', { class: 'tasta' }, opts.taste[j]) : null, P.perechi[i][1]),
+    );
+    const tasteFolosite = [];
+    (opts.taste || []).forEach((k, j) => {
+      if (j < n) {
+        taste.set(k, () => alegeB(j));
+        tasteFolosite.push(k);
+      }
+    });
+    const elibereaza = () => tasteFolosite.forEach((k) => taste.delete(k));
+    const evidentiaza = () => butA.forEach((b, i) => b.classList.toggle('activ', i === activ && !gata));
+    function alegeA(i) {
+      if (gata || legat[i] || nod.classList.contains('blocat')) return;
+      activ = i;
+      evidentiaza();
+    }
+    function leaga(i, j) {
+      legat[i] = true;
+      const c = `p${culoare++ % 6}`;
+      butA[i].classList.add('legat', c);
+      butB[j].classList.add('legat', c);
+      const nr = el('span', { class: 'pot-nr' }, String(culoare));
+      butA[i].prepend(nr);
+      butB[j].prepend(nr.cloneNode(true));
+    }
+    function alegeB(j) {
+      if (gata || nod.classList.contains('blocat') || butB[j].classList.contains('legat')) return;
+      if (ordine[j] === activ) {
+        leaga(activ, j);
+        ton(740, 0, 0.09, 'triangle');
+      } else {
+        greseli++;
+        butB[j].classList.remove('gresit');
+        void butB[j].offsetWidth;
+        butB[j].classList.add('gresit');
+        setTimeout(() => butB[j].classList.remove('gresit'), 600);
+        ton(220, 0, 0.12, 'square', 0.06);
+      }
+      const ramase = legat.map((x, i) => (x ? -1 : i)).filter((i) => i >= 0);
+      // ultima pereche se leagă singură
+      if (ramase.length === 1) leaga(ramase[0], ordine.indexOf(ramase[0]));
+      if (legat.every(Boolean)) return termina(greseli === 0);
+      activ = ramase[0];
+      evidentiaza();
+    }
+    function termina(corect) {
+      if (gata) return;
+      gata = true;
+      elibereaza();
+      evidentiaza();
+      nod.classList.add('raspuns-dat');
+      const expl = ex.explicatie || (!corect && greseli ? `Ai avut ${greseli === 1 ? 'o greșeală' : `${greseli} greșeli`}. Uită-te la perechile corecte!` : null);
+      if (expl && !opts.faraExplicatie) nod.append(el('div', { class: 'explicatie' }, '💡 ', expl));
+      opts.onRaspuns?.(corect, corect ? ex.correctIndex : -1);
+    }
+    const nod = el(
+      'div',
+      { class: 'intrebare potrivire' },
+      el('div', { class: 'materie' }, [Q.nume[ex.subject], ex.topic].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ')),
+      el('div', { class: `enunt ${promptLung(P.enunt)}` }, '🔗 ', P.enunt),
+      el(
+        'div',
+        { class: 'pot-coloane' },
+        el('div', { class: 'pot-col' }, el('div', { class: 'pot-titlu' }, P.coloane?.[0] || 'A'), butA),
+        el('div', { class: 'pot-col' }, el('div', { class: 'pot-titlu' }, P.coloane?.[1] || 'B'), butB),
+      ),
+    );
+    nod.ex = ex;
+    nod.expira = () => {
+      if (gata) return;
+      for (let i = 0; i < n; i++) if (!legat[i]) leaga(i, ordine.indexOf(i));
+      termina(false);
+    };
+    nod.elibereaza = elibereaza;
+    evidentiaza();
+    return nod;
+  }
+
+  /** Afișează o întrebare cu variante. opts: {onRaspuns(corect, index), taste:['1','2','3','4'], blocat, simplu} */
   function raspunsuri(ex, opts = {}) {
+    if (ex.potrivire && !opts.simplu) return potrivire(ex, opts);
     let gata = false;
     const butoane = ex.choices.map((c, i) =>
       el('button', { class: `varianta ${clsMarime(c)}`, onpointerdown: (e) => (e.preventDefault(), alege(i)) }, opts.taste ? el('span', { class: 'tasta' }, opts.taste[i]) : null, c),
@@ -312,8 +408,9 @@
         raspunsuri,
         tasteFor: (side) => (side === 'right' ? ['7', '8', '9', '0'] : ['1', '2', '3', '4']),
         factor,
-        timp: (sec) => sec * factor,
-        dupa: (ms, f) => (timere.push(setTimeout(() => !terminat && f(), ms * factor)), timere.at(-1)),
+        // exercițiile de potrivire primesc de două ori mai mult timp
+        timp: (sec, ex) => sec * factor * (ex?.potrivire ? 2 : 1),
+        dupa: (ms, f, ex) => (timere.push(setTimeout(() => !terminat && f(), ms * factor * (ex?.potrivire ? 2 : 1))), timere.at(-1)),
         interval: (ms, f) => (timere.push(setInterval(() => !terminat && f(), ms)), timere.at(-1)),
         sfarsit(r) {
           if (terminat) return;

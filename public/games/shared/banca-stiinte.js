@@ -276,4 +276,12 @@
     return e('Anotimpurile', `În ce anotimp ${f}?`, a, Object.keys(ANOTIMP_FAPTE), rng, { visual: { iarna: '❄️', primăvara: '🌷', vara: '☀️', toamna: '🍂' }[a] });
   }, ['1-explorare-anotimpurile']);
 
+
+  // ---------- Unește coloana A cu coloana B ----------
+  B.u.potrivire('pt-st-pui', S, 'Puii animalelor', [1, 2, 3], PUI.filter((p) => !p[1].startsWith('pui de')), ['1-explorare-animalele-1', '2-explorare-animale-2'], {
+    enunt: 'Unește fiecare animal cu puiul lui.',
+    coloane: ['Animalul', 'Puiul'],
+    intrebare: (a) => `Cum se numește puiul de ${a}?`,
+  });
+
 })();

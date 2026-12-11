@@ -127,4 +127,17 @@
     return ex(S, 'Colours', 'What colour is it?', c, Object.keys(RO_CULORI), rng, { visual: em, explicatie: `${em} is ${c} (${RO_CULORI[c]}).` });
   });
 
+
+  // ---------- Match the words (Unește coloana A cu coloana B) ----------
+  B.u.potrivire('pt-en-cuvinte', S, 'Match the words', [1, 2, 3, 4], (grade) => pentru(grade).filter((c) => c.en.toLowerCase() !== c.ro.toLowerCase()).map((c) => [c.en, c.ro]), [], {
+    enunt: 'Match! Unește cuvântul englezesc cu traducerea lui.',
+    coloane: ['English', 'Română'],
+    intrebare: (a) => `Ce înseamnă „${a}”?`,
+  });
+  B.u.potrivire('pt-en-opuse', S, 'Opposites', [3, 4], [['big', 'small'], ['hot', 'cold'], ['happy', 'sad'], ['fast', 'slow'], ['up', 'down'], ['day', 'night'], ['open', 'closed'], ['old', 'young'], ['good', 'bad'], ['long', 'short'], ['black', 'white'], ['yes', 'no'], ['in', 'out'], ['full', 'empty']], [], {
+    enunt: 'Match the opposites! (Unește cuvintele cu înțeles opus.)',
+    coloane: ['Word', 'Opposite'],
+    intrebare: (a) => `What is the opposite of „${a}”?`,
+  });
+
 })();

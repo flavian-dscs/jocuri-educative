@@ -34,6 +34,7 @@
 <script src="../shared/banca-stiinte.js"></script>
 <script src="../shared/banca-societate.js"></script>
 <script src="../shared/banca-arte.js"></script>
+<script src="../shared/banca-potrivire.js"></script>
 <script src="../shared/materii.js"></script>
 <script src="../shared/intrebari.js"></script>
 <script src="../shared/joc.js"></script>
@@ -98,10 +99,11 @@
           minge.style.opacity = '1';
           minge.style.left = dinStanga ? '10%' : '90%';
           void minge.offsetWidth;
-          minge.style.transition = `left ${ctx.timp(t)}s linear`;
+          const ex = ctx.intrebare(side);
+          minge.style.transition = `left ${ctx.timp(t, ex)}s linear`;
           minge.style.left = '50%';
           let gata = false;
-          const nod = ctx.raspunsuri(ctx.intrebare(side), {
+          const nod = ctx.raspunsuri(ex, {
             taste: ctx.tasteFor(side),
             onRaspuns(corect) {
               gata = true;
@@ -139,7 +141,7 @@
             },
           });
           parte.replaceChildren(nod);
-          ceas = ctx.dupa(t * 1000, () => !gata && nod.expira());
+          ceas = ctx.dupa(t * 1000, () => !gata && nod.expira(), ex);
         }
         deseneaza();
         ctx.dupa(600, arunca);

@@ -40,6 +40,7 @@
 <script src="../shared/banca-stiinte.js"></script>
 <script src="../shared/banca-societate.js"></script>
 <script src="../shared/banca-arte.js"></script>
+<script src="../shared/banca-potrivire.js"></script>
 <script src="../shared/materii.js"></script>
 <script src="../shared/intrebari.js"></script>
 <script src="../shared/joc.js"></script>
@@ -97,7 +98,7 @@
       function intrebare() {
         const ex = ctx.intrebare();
         const cuPoze = { ...ex, choices: ex.choices.map((c, i) => `${POZE[i][0]} ${c}`) };
-        const nod = ctx.raspunsuri(cuPoze, {});
+        const nod = ctx.raspunsuri(cuPoze, { simplu: true }); // statuile: o poză pentru fiecare variantă, fără potrivire
         const cron = el('i');
         scena.replaceChildren(
           el('div', { class: 'indicatie' }, '🗿 Înghețați în poza răspunsului corect!'),

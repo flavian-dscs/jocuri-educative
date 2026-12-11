@@ -336,4 +336,22 @@ scaun scaune n|creion creioane n|caiet caiete n|ou ouă n|măr mere n|oraș ora�
   }, ['1-romana-propozitia']);
 
   intrus('ro-intrus-parti', R, 'Părțile de vorbire', [3, 4], { 'substantive': PARTI.substantiv, 'adjective': PARTI.adjectiv, 'verbe': PARTI.verb }, ['3-romana-substantivul', '3-romana-adjectivul', '3-romana-verbul']);
+
+  // ---------- Unește coloana A cu coloana B ----------
+  B.u.potrivire('pt-ro-sinonime', R, 'Sinonime', [2, 3, 4], (grade, rng) => SINONIME.map((g) => sample(rng, g, 2)), ['2-romana-sinonime'], {
+    enunt: 'Unește fiecare cuvânt cu sinonimul lui (înțeles asemănător).',
+    coloane: ['Cuvântul', 'Sinonimul'],
+    intrebare: (a) => `Care este sinonimul cuvântului „${a}”?`,
+  });
+  B.u.potrivire('pt-ro-antonime', R, 'Antonime', [1, 2, 3, 4], (grade, rng) => (grade === 1 ? ANTONIME.slice(0, 22) : ANTONIME).map((p) => (rng() < 0.5 ? p : [p[1], p[0]])), ['2-romana-antonime'], {
+    enunt: 'Unește fiecare cuvânt cu antonimul lui (înțeles opus).',
+    coloane: ['Cuvântul', 'Antonimul'],
+    intrebare: (a) => `Care este antonimul cuvântului „${a}”?`,
+  });
+  B.u.potrivire('pt-ro-plural', R, 'Singular și plural', [2, 3, 4], SUBST.filter(([s, p]) => s !== p).map(([s, p]) => [s, p]), [], {
+    enunt: 'Unește fiecare cuvânt cu forma lui de plural (mai mulți).',
+    coloane: ['Unul (singular)', 'Mai mulți (plural)'],
+    intrebare: (a) => `Care este pluralul cuvântului „${a}”?`,
+  });
+
 })();

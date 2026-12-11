@@ -98,6 +98,23 @@ h1, h2 { margin: 0; }
 .varianta.corect { background: var(--verde); color: #fff; box-shadow: 0 4px 0 #137a48; }
 .varianta.gresit { background: var(--rosu); color: #fff; box-shadow: 0 4px 0 #a02a2e; animation: scutura .4s; }
 .raspuns-dat .varianta { pointer-events: none; }
+.potrivire .enunt { font-size: clamp(1rem, 3vmin, 2rem); }
+.potrivire .pot-coloane { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 10px; }
+.pot-col { display: flex; flex-direction: column; gap: 5px; }
+.pot-titlu { text-align: center; font-weight: 900; color: var(--muted); font-size: clamp(.7rem, 1.6vmin, .95rem); text-transform: uppercase; letter-spacing: .05em; }
+.pot-a, .pot-b { position: relative; flex: 1; min-height: clamp(34px, 5.6vmin, 64px); border: 3px solid transparent; border-radius: 12px; background: #fff; box-shadow: 0 3px 0 #cfd6e3; font-weight: 800; font-size: clamp(.8rem, 2.2vmin, 1.4rem); padding: 3px 10px 3px 26px; line-height: 1.15; overflow-wrap: break-word; text-align: left; }
+.pot-a { font-weight: 900; text-align: center; padding-left: 10px; }
+.pot-a.activ { border-color: var(--albastru, #2f7fe0); background: #eaf3ff; animation: pulseaza-pot 1.2s infinite; }
+.pot-b.t3, .pot-b.t4 { font-size: clamp(.8rem, 2vmin, 1.2rem); }
+.pot-b .tasta { position: absolute; top: 3px; left: 7px; font-size: .65rem; color: #9aa3b2; font-weight: 700; }
+.pot-b.gresit { background: var(--rosu); color: #fff; animation: scutura .4s; }
+.pot-a.legat, .pot-b.legat { pointer-events: none; color: #fff; box-shadow: none; }
+.pot-nr { display: inline-grid; place-items: center; width: 1.4em; height: 1.4em; margin-right: 6px; border-radius: 50%; background: rgba(255,255,255,.35); font-size: .8em; }
+.pot-a.legat .pot-nr + .pot-nr, .pot-b.legat .tasta { display: none; }
+.legat.p0 { background: #2bb673; } .legat.p1 { background: #8e5bd8; } .legat.p2 { background: #f08a24; }
+.legat.p3 { background: #1aa0c8; } .legat.p4 { background: #e0517a; } .legat.p5 { background: #6b8e23; }
+.raspuns-dat .pot-a, .raspuns-dat .pot-b { pointer-events: none; }
+@keyframes pulseaza-pot { 50% { box-shadow: 0 0 0 5px rgba(47,127,224,.25); } }
 .intrebare.blocat { opacity: .45; pointer-events: none; filter: grayscale(.6); }
 @keyframes scutura { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 

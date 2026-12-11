@@ -38,6 +38,7 @@ export async function questionsPage({ params }) {
   };
   const raspuns = (q) => {
     if (q.kind === 'alegere') return h('div', {}, h('b', {}, `✓ ${q.answer}`), h('div', { class: 'muted small' }, q.wrong.map((w) => `✗ ${w}`).join(' · ')));
+    if (q.kind === 'potrivire') return h('div', { class: 'small' }, q.answer.split('\n').map((r) => h('div', {}, '🔗 ', r.replace(' = ', ' ⟷ '))));
     if (q.kind === 'propozitie' || q.kind === 'silabe') return h('b', {}, q.answer.split(' / ').join(q.kind === 'silabe' ? '' : ' '));
     return h('b', {}, q.answer);
   };
@@ -125,6 +126,18 @@ export async function questionsPage({ params }) {
         'propozitie',
         fieldEl({ name: 'answer_propozitie', label: 'Propoziția, cu cuvintele despărțite prin „/”', placeholder: 'Ana / are / mere / roșii.', value: val.kind === 'propozitie' ? val.answer : '', hint: 'Elevii primesc cuvintele amestecate și trebuie să aleagă ordinea corectă.' }),
       ),
+      bloc(
+        'potrivire',
+        fieldEl({
+          name: 'answer_potrivire',
+          label: 'Perechile, câte una pe rând: coloana A = coloana B',
+          type: 'textarea',
+          rows: 5,
+          placeholder: 'substantivul = denumește ființe, lucruri, fenomene\nverbul = arată acțiunea\nadjectivul = arată însușirea',
+          value: val.kind === 'potrivire' ? val.answer : '',
+          hint: 'Între 2 și 8 perechi. În joc apar câte cel mult 4, amestecate; elevii unesc fiecare termen cu definiția lui.',
+        }),
+      ),
       bloc('silabe', fieldEl({ name: 'answer_silabe', label: 'Cuvântul, cu silabele despărțite prin „/”', placeholder: 'ma / ri / na', value: val.kind === 'silabe' ? val.answer : '', hint: 'Elevii primesc silabele amestecate.' })),
     ];
     const arata = () => blocuri.forEach((b) => (b.style.display = b.dataset.kind === kind.value ? '' : 'none'));
@@ -170,7 +183,7 @@ export async function questionsPage({ params }) {
         topic: v.topic,
         explanation: v.explanation,
         level: v.level,
-        answer: { alegere: v.answer_alegere, 'adevarat-fals': v.answer_af, numar: v.answer_numar, propozitie: v.answer_propozitie, silabe: v.answer_silabe }[v.kind],
+        answer: { alegere: v.answer_alegere, 'adevarat-fals': v.answer_af, numar: v.answer_numar, propozitie: v.answer_propozitie, silabe: v.answer_silabe, potrivire: v.answer_potrivire }[v.kind],
         wrong: v.kind === 'alegere' ? [v.wrong1, v.wrong2, v.wrong3].filter((w) => w && w.trim()) : [],
       };
       salveaza.disabled = true;
@@ -206,6 +219,7 @@ export async function questionsPage({ params }) {
           h('li', {}, h('code', {}, 'Balena este un pește. | Fals'), ' — adevărat / fals'),
           h('li', {}, h('code', {}, 'Câte zile are o săptămână? | 7'), ' — răspuns cu număr'),
           h('li', {}, h('code', {}, 'Ordonează: | Ana / are / mere.'), ' — ordonează cuvintele'),
+          h('li', {}, h('code', {}, 'Unește: | verbul = arată acțiunea | substantivul = denumește lucruri'), ' — unește coloana A cu coloana B'),
         ),
       ),
       campuriBaza(val),

@@ -137,6 +137,7 @@
         ex.choices = shuffle(rng, [corect, ...alte]);
         ex.correctIndex = ex.choices.indexOf(corect);
       }
+      if (recap && ex.potrivire) ex.potrivire.perechi = ex.potrivire.perechi.slice(0, 3);
       ex.subject = materie;
       ex.lectie = l.id;
       return ex;

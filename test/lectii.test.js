@@ -7,7 +7,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const SHARED = path.join(__dirname, '../public/games/shared');
-const FISIERE = ['lectii.js', 'lectii-matematica.js', 'lectii-romana.js', 'lectii-stiinte.js', 'lectii-istorie-geografie.js', 'banca.js', 'banca-romana.js', 'banca-engleza.js', 'banca-stiinte.js', 'banca-societate.js', 'banca-arte.js', 'materii.js', 'intrebari.js'];
+const FISIERE = ['lectii.js', 'lectii-matematica.js', 'lectii-romana.js', 'lectii-stiinte.js', 'lectii-istorie-geografie.js', 'banca.js', 'banca-romana.js', 'banca-engleza.js', 'banca-stiinte.js', 'banca-societate.js', 'banca-arte.js', 'banca-potrivire.js', 'materii.js', 'intrebari.js'];
 
 function incarca(storage = {}) {
   const ctx = { console, localStorage: { getItem: (k) => storage[k] ?? null, setItem() {} }, setTimeout, clearTimeout };
@@ -23,6 +23,15 @@ const valid = (ex, eticheta) => {
   assert.ok(ex.correctIndex >= 0 && ex.correctIndex < ex.choices.length, `${eticheta}: ${ex.prompt}`);
   assert.strictEqual(new Set(ex.choices).size, ex.choices.length, `${eticheta}: variante duplicate la „${ex.prompt}”`);
   for (const c of ex.choices) assert.ok(c !== '' && !/undefined|NaN|null/.test(c), `${eticheta}: variantă ciudată „${c}” la „${ex.prompt}”`);
+  if (ex.potrivire) {
+    const P = ex.potrivire.perechi;
+    assert.ok(P.length >= 2 && P.length <= 4, `${eticheta}: ${P.length} perechi`);
+    assert.strictEqual(new Set(P.map((p) => p[0])).size, P.length, `${eticheta}: termeni repetați`);
+    assert.strictEqual(new Set(P.map((p) => p[1])).size, P.length, `${eticheta}: definiții repetate ${JSON.stringify(P)}`);
+    for (const p of P) assert.ok(p.every((x) => typeof x === 'string' && x && !/undefined|NaN|null/.test(x)), `${eticheta}: pereche ciudată ${JSON.stringify(p)}`);
+    assert.strictEqual(ex.choices[ex.correctIndex], P[0][1], `${eticheta}: varianta simplă nu se potrivește cu prima pereche`);
+    assert.ok(ex.potrivire.enunt, eticheta);
+  }
 };
 
 test('fiecare lecție dă exerciții valide (normal și recapitulare)', () => {
@@ -54,6 +63,15 @@ test('banca mare: generatoare valide, legate doar de lecții care există, multe
       const minim = 300;
       assert.ok(unice.size >= minim, `clasa ${grade}, ${m}: doar ${unice.size} întrebări diferite`);
     }
+});
+
+test('exercițiile „unește coloana A cu coloana B” există la fiecare materie și clasă', () => {
+  const { JOCURI_BANCA: B, JOCURI_INTREBARI: Q } = incarca();
+  const pot = B.generatoare.filter((g) => g.id.startsWith('pt-'));
+  assert.ok(pot.length >= 30, `doar ${pot.length} generatoare de potrivire`);
+  for (const grade of [1, 2, 3, 4])
+    for (const m of Q.disponibile(grade)) assert.ok(pot.some((g) => g.subject === m && g.grades.includes(grade)), `clasa ${grade}, ${m}: nicio potrivire`);
+  for (const g of pot) for (const grade of g.grades) for (let i = 0; i < 100; i++) assert.ok(g.generate(grade, Math.random).potrivire, g.id);
 });
 
 test('cu lecțiile alese, jocurile folosesc doar exercițiile acelor lecții', () => {

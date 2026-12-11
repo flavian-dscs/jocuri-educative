@@ -124,6 +124,25 @@ se amestecă cu întrebările din bancă potrivite lecției.
 **Memoria anti-repetare:** fiecare calculator ține minte ultimele ~1500 de întrebări puse (în `localStorage`,
 cheia `jocuri:vazute`) și le evită și de la un joc la altul, până se epuizează întrebările noi.
 
+### Exerciții „Unește coloana A cu coloana B”
+
+Pe lângă întrebările cu variante, jocurile amestecă și exerciții de potrivire (cam 1 din 6–8 întrebări):
+în stânga sunt termenii, în dreapta definițiile amestecate. Elevul apasă definiția potrivită pentru
+termenul evidențiat (sau tasta ei: 1–4 pentru stânga, 7–0 pentru dreapta); perechile legate se colorează la fel.
+Răspunsul e corect dacă toate perechile au fost legate fără greșeală. Aceste exerciții primesc de două ori
+mai mult timp, iar la recapitulare au doar 3 perechi.
+
+- `banca-potrivire.js`: termen – definiție la toate materiile (termenii operațiilor, figuri geometrice, unități
+  de măsură, calcule, cifre romane, părți de vorbire, termeni literari, punctuație, părțile plantei, organe,
+  stările apei, cuvinte din istorie, geografie, civică, muzică, arte);
+- la sfârșitul fișierelor `banca-*.js`: potriviri din tabelele existente (sinonime, antonime, singular–plural,
+  engleză–română, animal–pui, an–eveniment, personalitate–faptă, județ–reședință, țară–capitală, meserii…).
+- Profesorii pot scrie propriile exerciții (tipul „Unește coloana A cu coloana B”): câte o pereche pe rând,
+  `termen = definiție`, sau la import: `Cerința | termen = definiție | termen = definiție | …`.
+
+Jocurile care nu pot afișa două coloane (Țară, Țară; Statuile; Spânzurătoarea; Șarpele) primesc aceeași
+întrebare în forma simplă, cu variante: „Ce se potrivește cu …?”.
+
 ## Întrebările profesorilor
 
 Din meniul **❓ Întrebări**, orice profesor își poate adăuga propriile întrebări și exerciții. Ele apar în toate jocurile.

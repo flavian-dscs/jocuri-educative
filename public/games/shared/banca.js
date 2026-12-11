@@ -93,9 +93,46 @@
     );
   }
 
+  /**
+   * „Unește coloana A cu coloana B”: alege 3–4 perechi [termen, definiție] dintr-o listă
+   * (termenii și definițiile alese sunt toate diferite). Exercițiul are și o formă simplă cu
+   * variante (pentru jocurile care nu pot afișa două coloane): „Ce se potrivește cu primul termen?”.
+   * perechi: listă sau (grade, rng) => listă.
+   */
+  function potrivire(id, subject, topic, grades, perechi, lectii, { enunt = 'Unește fiecare termen cu definiția lui.', coloane = ['Termen', 'Definiție'], intrebare = (a) => `Ce se potrivește cu „${a}”?`, n } = {}) {
+    return gen(
+      id,
+      subject,
+      topic,
+      grades,
+      (rng, grade) => {
+        const lista = typeof perechi === 'function' ? perechi(grade, rng) : perechi;
+        // la recapitulare: doar 3 perechi
+        const recap = window.JOCURI_MATERII?.config?.().nivel === 'recapitulare';
+        const k = Math.min(recap ? 3 : n || (grade <= 1 ? 3 : 4), lista.length);
+        const ales = [];
+        const vA = new Set();
+        const vB = new Set();
+        for (const [a, b] of shuffle(rng, lista)) {
+          if (ales.length >= k) break;
+          if (vA.has(a) || vB.has(b)) continue;
+          vA.add(a);
+          vB.add(b);
+          ales.push([a, b]);
+        }
+        const [a0, b0] = ales[0];
+        const gresite = [...ales.slice(1).map((p) => p[1]), ...shuffle(rng, lista.filter((p) => p[1] !== b0 && p[0] !== a0)).map((p) => p[1])];
+        const e = ex(subject, topic, intrebare(a0), b0, [...new Set(gresite)], rng);
+        e.potrivire = { enunt, coloane, perechi: ales };
+        return e;
+      },
+      lectii,
+    );
+  }
+
   window.JOCURI_BANCA = {
     generatoare,
-    u: { pick, shuffle, range, sample, ex, gen, intrus, grupa },
+    u: { pick, shuffle, range, sample, ex, gen, intrus, grupa, potrivire },
     /** Tabele folosite de mai multe materii (ex. meseriile: civică și dezvoltare personală). */
     date: {},
     /** Generatoarele legate de o lecție. */

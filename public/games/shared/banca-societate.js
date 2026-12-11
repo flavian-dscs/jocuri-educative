@@ -398,4 +398,48 @@
     return ex(C, 'Drepturi și îndatoriri', `Ce drept al copilului vezi aici? ${s}`, d, SITUATII_DREPT.filter((x) => x[1] !== d).map((x) => x[1]), rng, { visual: '🛡️' });
   }, ['4-civica-drepturi']);
 
+
+  // ---------- Unește coloana A cu coloana B ----------
+  B.u.potrivire('pt-is-ani', I, 'Evenimente și ani', [4], EVENIMENTE.map(([an, ev]) => [String(an), ev]), ['4-istorie-voievozi', '4-istorie-uniri', '4-istorie-romania-azi'], {
+    enunt: 'Unește fiecare an cu evenimentul petrecut atunci.',
+    coloane: ['Anul', 'Evenimentul'],
+    intrebare: (a) => `Ce s-a întâmplat în anul ${a}?`,
+  });
+  B.u.potrivire('pt-is-personaje', I, 'Personalități', [4], PERSONAJE, ['4-istorie-dacii', '4-istorie-voievozi', '4-istorie-uniri'], {
+    enunt: 'Unește fiecare personalitate cu fapta ei.',
+    coloane: ['Cine', 'Ce a făcut'],
+    intrebare: (a) => `Prin ce este cunoscut ${a}?`,
+  });
+  B.u.potrivire('pt-ge-judete', G, 'Județe și reședințe', [3, 4], JUDETE, ['4-geografie-orase-romania'], {
+    enunt: 'Unește fiecare județ cu reședința lui.',
+    coloane: ['Județul', 'Reședința'],
+    intrebare: (a) => `Care este reședința județului ${a}?`,
+  });
+  B.u.potrivire('pt-ge-capitale', G, 'Țări și capitale din Europa', [3, 4], CAPITALE, ['4-geografie-europa'], {
+    enunt: 'Unește fiecare țară cu capitala ei.',
+    coloane: ['Țara', 'Capitala'],
+    intrebare: (a) => `Care este capitala țării ${a}?`,
+  });
+  B.u.potrivire('pt-ge-orase-rauri', G, 'Apele României', [4], ORAS_RAU, ['4-geografie-ape-romania'], {
+    enunt: 'Unește fiecare oraș cu râul care trece prin el.',
+    coloane: ['Orașul', 'Râul'],
+    intrebare: (a) => `Ce râu trece prin ${a}?`,
+  });
+  B.u.potrivire('pt-ci-meserii', C, 'Meseriile', [3, 4], MESERII.map(([m, f]) => [m, f]), ['4-civica-grupuri'], {
+    enunt: 'Unește fiecare meserie cu ce face omul care o are.',
+    coloane: ['Meseria', 'Ce face'],
+    intrebare: (a) => `Ce face ${a}?`,
+  });
+  B.u.potrivire('pt-ci-opuse', C, 'Trăsături morale', [3, 4], OPUSE, ['3-civica-persoana'], {
+    enunt: 'Unește fiecare trăsătură cu opusul ei.',
+    coloane: ['Trăsătura', 'Opusul'],
+    intrebare: (a) => `Care este opusul pentru „${a}”?`,
+  });
+  B.u.potrivire('pt-ci-drepturi', C, 'Drepturi și îndatoriri', [3, 4], SITUATII_DREPT, ['4-civica-drepturi'], {
+    enunt: 'Unește fiecare situație cu dreptul copilului pe care îl arată.',
+    coloane: ['Situația', 'Dreptul'],
+    intrebare: (a) => `Ce drept arată: ${a}`,
+    n: 3,
+  });
+
 })();

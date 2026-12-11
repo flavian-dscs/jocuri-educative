@@ -12,7 +12,7 @@ function incarca() {
   const ctx = { console, localStorage: { getItem: () => null, setItem() {} }, setTimeout, clearTimeout };
   ctx.window = ctx;
   vm.createContext(ctx);
-  for (const f of ['banca.js', 'banca-romana.js', 'banca-engleza.js', 'banca-stiinte.js', 'banca-societate.js', 'banca-arte.js', 'materii.js', 'intrebari.js']) vm.runInContext(fs.readFileSync(path.join(GAMES_DIR, 'shared', f), 'utf8'), ctx);
+  for (const f of ['banca.js', 'banca-romana.js', 'banca-engleza.js', 'banca-stiinte.js', 'banca-societate.js', 'banca-arte.js', 'banca-potrivire.js', 'materii.js', 'intrebari.js']) vm.runInContext(fs.readFileSync(path.join(GAMES_DIR, 'shared', f), 'utf8'), ctx);
   return ctx.JOCURI_INTREBARI;
 }
 
