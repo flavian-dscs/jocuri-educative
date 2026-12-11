@@ -300,3 +300,11 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .lectie-opt.on { background: var(--good-bg); font-weight: 700; }
 .lectie-opt input { width: auto; margin: 0; }
 .lectii-rezumat .chip.lectie-aleasa { cursor: pointer; margin: 2px 4px 2px 0; }
+
+/* ---------- Cum jucăm: echipe sau 1 la 1 ---------- */
+.mod-joc { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.mod-opt { display: flex; flex-direction: column; gap: 2px; text-align: left; padding: 12px 14px; border: 2px solid var(--line); border-radius: var(--radius); background: var(--surface); cursor: pointer; font: inherit; color: inherit; }
+.mod-opt:hover { border-color: var(--line-strong); }
+.mod-opt.on { border-color: var(--primary); background: var(--info-bg); }
+.team-col.unu-la-unu { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.team-col.unu-la-unu select { max-width: 260px; font-weight: 800; }

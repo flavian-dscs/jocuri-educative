@@ -394,6 +394,29 @@ export async function playPage({ params }) {
   split();
   const teamNames = { left: 'Echipa Roșie', right: 'Echipa Albastră' };
 
+  // cum jucăm: echipă contra echipă sau 1 la 1 (doi elevi aleși); alegerea se ține minte pe clasă
+  const MOD_KEY = `jocuri:mod-joc:${c.id}`;
+  let mod = !clasa && localStorage.getItem(MOD_KEY) === 'unu' ? 'unu' : 'echipe';
+  const [a0, b0] = shuffle(d.students);
+  const duo = { left: a0?.id, right: b0?.id };
+  const numeElev = (s) => `${s.first_name} ${s.last_name}`;
+  const modBox = h('div', { class: 'mod-joc' });
+  const reimparte = h('button', { class: 'btn', onclick: () => (split(), draw()) }, '🔀 Împarte din nou');
+  const deseneazaMod = () =>
+    modBox.replaceChildren(
+      ...[
+        ['echipe', '👥 Echipă contra echipă', 'Clasa se împarte în două echipe; elevii intră pe rând în dueluri.'],
+        ['unu', '🧍 1 la 1', 'Alegi doi elevi care joacă unul împotriva celuilalt.'],
+      ].map(([v, titlu, desc]) =>
+        h(
+          'button',
+          { class: `mod-opt ${mod === v ? 'on' : ''}`, onclick: () => ((mod = v), localStorage.setItem(MOD_KEY, v), deseneazaMod(), draw()) },
+          h('b', {}, titlu),
+          h('span', { class: 'muted small' }, desc),
+        ),
+      ),
+    );
+
   const cols = h('div', { class: 'team-cols' });
   const absentBox = h('div');
   const cycle = clasa ? { left: 'absent', absent: 'left', right: 'left' } : { left: 'right', right: 'absent', absent: 'left' };
@@ -406,6 +429,28 @@ export async function playPage({ params }) {
     );
   const draw = () => {
     const by = (side) => d.students.filter((s) => assign.get(s.id) === side);
+    reimparte.style.display = mod === 'unu' ? 'none' : '';
+    if (!clasa && mod === 'unu') {
+      const alege = (side) => {
+        const elev = d.students.find((s) => s.id === duo[side]);
+        return h(
+          'div',
+          { class: `team-col ${side} unu-la-unu` },
+          elev ? avatar(elev, 64) : null,
+          h(
+            'select',
+            { onchange: (e) => ((duo[side] = Number(e.target.value)), draw()) },
+            d.students.map((s) => h('option', { value: s.id, selected: s.id === duo[side], disabled: s.id === duo[side === 'left' ? 'right' : 'left'] }, numeElev(s))),
+          ),
+          h('div', { class: 'muted small' }, side === 'left' ? 'Jucătorul 1 (stânga)' : 'Jucătorul 2 (dreapta)'),
+        );
+      };
+      cols.replaceChildren(alege('left'), alege('right'));
+      absentBox.replaceChildren(
+        h('div', { class: 'actions' }, h('button', { class: 'btn btn-sm', onclick: () => { const [x, y] = shuffle(d.students); duo.left = x.id; duo.right = y.id; draw(); } }, '🎲 Alege doi elevi la întâmplare'), h('span', { class: 'muted small' }, 'Doar acești doi elevi primesc bănuți și XP în acest joc.')),
+      );
+      return;
+    }
     if (clasa) {
       cols.replaceChildren(h('div', { class: 'team-col left', style: { gridColumn: '1 / -1' } }, h('b', {}, `Prezenți: ${by('left').length} elevi`), h('div', {}, by('left').map(chip))));
       const absent = by('absent');
@@ -426,18 +471,21 @@ export async function playPage({ params }) {
     const absent = by('absent');
     absentBox.replaceChildren(absent.length ? h('div', {}, h('b', {}, 'Absenți: '), absent.map(chip)) : h('span', { class: 'muted small' }, 'Apasă pe un elev ca să-l muți în cealaltă echipă; încă o dată îl marchează absent.'));
   };
+  deseneazaMod();
   draw();
 
   const err = h('div', { class: 'form-error' });
   const start = async () => {
     err.textContent = '';
-    const left = d.students.filter((s) => assign.get(s.id) === 'left');
-    const right = d.students.filter((s) => assign.get(s.id) === 'right');
+    const unu = !clasa && mod === 'unu';
+    const left = unu ? d.students.filter((s) => s.id === duo.left) : d.students.filter((s) => assign.get(s.id) === 'left');
+    const right = unu ? d.students.filter((s) => s.id === duo.right) : d.students.filter((s) => assign.get(s.id) === 'right');
+    if (unu && (!left.length || !right.length || duo.left === duo.right)) return (err.textContent = 'Alege doi elevi diferiți.');
     if (clasa && !left.length) return (err.textContent = 'Marchează cel puțin un elev prezent.');
     if (!clasa && (!left.length || !right.length)) return (err.textContent = 'Fiecare echipă are nevoie de cel puțin un elev.');
     try {
       const res = await api.post(`/classes/${c.id}/sessions`, { game_id: game.id });
-      launch(res, { left, right }, { ...teamNames });
+      launch(res, { left, right }, unu ? { left: numeElev(left[0]), right: numeElev(right[0]) } : { ...teamNames });
     } catch (ex) {
       err.textContent = ex.message;
     }
@@ -452,8 +500,16 @@ export async function playPage({ params }) {
     }),
     alegere.el,
     card(
-      clasa ? 'Cine e prezent' : 'Echipele',
-      h('div', { class: 'stack' }, cols, absentBox, err, h('div', { class: 'actions' }, clasa ? null : h('button', { class: 'btn', onclick: () => (split(), draw()) }, '🔀 Împarte din nou'), h('button', { class: 'btn btn-accent btn-lg', onclick: start }, '▶ Pornește jocul'))),
+      clasa ? 'Cine e prezent' : 'Cine joacă',
+      h(
+        'div',
+        { class: 'stack' },
+        clasa ? null : modBox,
+        cols,
+        absentBox,
+        err,
+        h('div', { class: 'actions' }, clasa ? null : reimparte, h('button', { class: 'btn btn-accent btn-lg', onclick: start }, '▶ Pornește jocul')),
+      ),
     ),
     card(
       'Cum se câștigă bănuți și XP',
