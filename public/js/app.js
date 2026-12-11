@@ -101,6 +101,12 @@ const JOCURI_OFFLINE = [
   ['spanzuratoarea', '🔤 Spânzurătoarea'],
   ['tari-orase', '🗺️ Țări, orașe'],
   ['statuile', '🗿 Statuile'],
+  ['quiz-arena', '🏟️ Quiz Arena'],
+  ['matematica-aventurilor', '🗺️ Matematica Aventurilor'],
+  ['academia-cuvintelor', '🔤 Academia Cuvintelor'],
+  ['escape-classroom', '🚪 Escape Classroom'],
+  ['edu-olympics', '🏅 Edu Olympics'],
+  ['atelierul-logicii', '🤖 Atelierul de Logică'],
 ];
 function offlinePage() {
   return h(

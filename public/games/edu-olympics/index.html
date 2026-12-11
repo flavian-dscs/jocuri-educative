@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edu Olympics</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .proba { text-align: center; font-weight: 900; font-size: clamp(1rem, 2.8vmin, 1.7rem); }
+  .scena { flex: 0 0 auto; min-height: clamp(54px, 11vmin, 110px); border-radius: 14px; background: linear-gradient(#bde3ff, #e8f6ff 60%, #c9a46b 60%); position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 900; }
+  .pista { position: absolute; left: 8px; right: 8px; bottom: 6px; height: 40%; display: grid; grid-template-columns: repeat(5, 1fr); border-left: 3px solid #fff; }
+  .pista span { border-right: 3px dashed rgba(255,255,255,.8); }
+  .alergator { position: absolute; bottom: 14%; font-size: clamp(1.4rem, 5vmin, 3rem); transition: left .4s; transform: scaleX(-1); }
+  .stacheta { font-size: clamp(1.1rem, 3.4vmin, 2rem); background: rgba(255,255,255,.8); border-radius: 12px; padding: 2px 12px; }
+  .sulite { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+  .sulite span { background: rgba(255,255,255,.85); border-radius: 10px; padding: 2px 10px; font-size: clamp(.85rem, 2.4vmin, 1.4rem); }
+  .sulite span.best { background: #ffe58a; }
+  .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
+  .medalii { font-size: clamp(.9rem, 2.4vmin, 1.4rem); }
+  .asteapta { text-align: center; font-weight: 900; color: var(--muted); font-size: clamp(1rem, 3vmin, 1.8rem); }
+  .podium { position: absolute; inset: 0; z-index: 8; display: grid; place-items: center; background: rgba(255,248,236,.92); animation: apare .3s; }
+  .podium-card { background: #fff; border-radius: 22px; box-shadow: var(--umbra); padding: 20px 30px; text-align: center; display: grid; gap: 8px; }
+  .podium-card h2 { font-size: clamp(1.4rem, 4vmin, 2.4rem); }
+  .podium-card .r { font-size: clamp(1.1rem, 3vmin, 1.8rem); font-weight: 900; }
+  @keyframes apare { from { opacity: 0; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/lectii.js"></script>
+<script src="../shared/lectii-matematica.js"></script>
+<script src="../shared/lectii-romana.js"></script>
+<script src="../shared/lectii-stiinte.js"></script>
+<script src="../shared/lectii-istorie-geografie.js"></script>
+<script src="../shared/banca.js"></script>
+<script src="../shared/banca-romana.js"></script>
+<script src="../shared/banca-engleza.js"></script>
+<script src="../shared/banca-stiinte.js"></script>
+<script src="../shared/banca-societate.js"></script>
+<script src="../shared/banca-arte.js"></script>
+<script src="../shared/banca-potrivire.js"></script>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const SPRINT = 5;
+  const STACHETE = [15, 12, 10, 8, 6, 5];
+  const INALTIMI = ['1,00 m', '1,20 m', '1,40 m', '1,60 m', '1,80 m', '2,00 m'];
+  const ARUNCARI = 3;
+  const TIMP_SULITA = 10;
+  const PROBE = [
+    { id: 'sprint', nume: '🏃 Sprint', regula: `Primul care răspunde corect la ${SPRINT} întrebări trece linia de sosire.` },
+    { id: 'saritura', nume: '🤸 Săritura în înălțime', regula: 'Stacheta urcă, iar timpul scade. Un răspuns greșit sau prea lent = ai dărâmat stacheta.' },
+    { id: 'sulita', nume: '🎯 Aruncarea suliței', regula: `${ARUNCARI} aruncări. Cu cât răspunzi corect mai repede, cu atât sulița zboară mai departe.` },
+  ];
+
+  Joc.porneste({
+    id: 'edu-olympics',
+    titlu: 'Edu Olympics',
+    icon: '🏅',
+    ecran: 'impartit',
+    descriere: 'Trei probe olimpice: sprint, săritura în înălțime și aruncarea suliței. Medaliile se câștigă cu răspunsuri corecte!',
+    reguli: PROBE.map((p) => `${p.nume}: ${p.regula}`).concat(['Câștigătorul fiecărei probe ia 🥇, celălalt 🥈 (la egalitate, amândoi 🥇).', 'Câștigă Olimpiada cine are mai multe medalii de aur.']),
+    meci(ctx) {
+      const S = {};
+      let proba = -1;
+      for (const side of ['left', 'right']) S[side] = jumatate(side);
+      const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+      const celalalt = (side) => (side === 'left' ? 'right' : 'left');
+      probaNoua();
+
+      function probaNoua() {
+        proba++;
+        if (proba >= PROBE.length) {
+          const l = S.left.aur, r = S.right.aur;
+          const w = l > r ? 'left' : r > l ? 'right' : S.left.corecte > S.right.corecte ? 'left' : S.right.corecte > S.left.corecte ? 'right' : 'egal';
+          return ctx.sfarsit({ winner: w, scores: scoruri(), mesaj: `Medalii de aur: ${ctx.stanga.nume} ${l} – ${r} ${ctx.dreapta.nume}` });
+        }
+        for (const s of Object.values(S)) s.start(PROBE[proba]);
+      }
+      function verifica() {
+        if (!S.left.gata || !S.right.gata) return;
+        const p = PROBE[proba];
+        const v = { left: S.left.rezultat, right: S.right.rezultat };
+        // la sprint, rezultatul e ordinea sosirii (mai mic = mai bun)
+        const mai = p.id === 'sprint' ? (a, b) => a < b : (a, b) => a > b;
+        const castig = mai(v.left, v.right) ? 'left' : mai(v.right, v.left) ? 'right' : 'egal';
+        for (const side of ['left', 'right']) {
+          const aur = castig === 'egal' || castig === side;
+          S[side].aur += aur ? 1 : 0;
+          S[side].medalie(aur ? '🥇' : '🥈');
+        }
+        ctx.sunet.victorie();
+        const fmt = (side) => (p.id === 'sprint' ? (v[side] === 1 ? 'a sosit primul' : 'a sosit al doilea') : p.id === 'saritura' ? (v[side] ? INALTIMI[v[side] - 1] : 'nicio stachetă') : `${v[side]} m`);
+        const podium = el(
+          'div',
+          { class: 'podium' },
+          el(
+            'div',
+            { class: 'podium-card' },
+            el('h2', {}, p.nume),
+            ...['left', 'right'].map((side) => el('div', { class: 'r' }, `${castig === 'egal' || castig === side ? '🥇' : '🥈'} ${ctx.jucator(side).nume}: ${fmt(side)}`)),
+            el('div', { class: 'muted' }, proba + 1 < PROBE.length ? `Urmează: ${PROBE[proba + 1].nume}` : 'Ceremonia de premiere…'),
+          ),
+        );
+        ctx.zona.append(podium);
+        ctx.dupa(3200, () => (podium.remove(), probaNoua()));
+      }
+
+      function jumatate(side) {
+        const j = ctx.jucator(side);
+        const s = { corecte: 0, aur: 0, gata: false, rezultat: 0 };
+        const medalii = el('span', { class: 'medalii' });
+        const titlu = el('div', { class: 'proba' });
+        const scena = el('div', { class: 'scena' });
+        const cron = el('i');
+        const parte = el('div', { class: 'parte' });
+        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), medalii), titlu, scena, el('div', { class: 'cronometru' }, cron), parte));
+        let jeton = 0; // fiecare întrebare are jetonul ei: răspunsurile și timerele vechi se ignoră
+        let p = null;
+        let pasi = 0;
+        let stacheta = 0;
+        let aruncari = [];
+        s.medalie = (m) => (medalii.textContent += m);
+
+        function cronometru(sec) {
+          cron.style.transition = 'none';
+          cron.style.transform = 'scaleX(1)';
+          cron.parentElement.style.visibility = sec ? 'visible' : 'hidden';
+          void cron.offsetWidth;
+          if (!sec) return;
+          cron.style.transition = `transform ${sec}s linear`;
+          cron.style.transform = 'scaleX(0)';
+        }
+        function termina(rezultat, text) {
+          s.gata = true;
+          s.rezultat = rezultat;
+          jeton++;
+          cronometru(0);
+          parte.replaceChildren(el('div', { class: 'asteapta' }, text));
+          verifica();
+        }
+        function deseneaza() {
+          if (p.id === 'sprint') {
+            scena.replaceChildren(el('div', { class: 'pista' }, Array.from({ length: SPRINT }, () => el('span'))), el('span', { class: 'alergator', style: { left: `calc(${(pasi / SPRINT) * 88}% + 4px)` } }, side === 'left' ? '🏃' : '🏃‍♀️'));
+          } else if (p.id === 'saritura') {
+            scena.replaceChildren(el('span', { class: 'stacheta' }, stacheta < STACHETE.length ? `Stacheta: ${INALTIMI[stacheta]} · ${STACHETE[stacheta]} s` : '🏆 Toate stachetele!'));
+          } else {
+            const best = Math.max(0, ...aruncari);
+            scena.replaceChildren(el('div', { class: 'sulite' }, aruncari.length ? aruncari.map((d) => el('span', { class: d === best && d > 0 ? 'best' : '' }, d ? `🎯 ${d} m` : '❌ nulă')) : el('span', {}, `${ARUNCARI} aruncări`)));
+          }
+        }
+        s.start = (proba) => {
+          p = proba;
+          s.gata = false;
+          pasi = 0;
+          stacheta = 0;
+          aruncari = [];
+          titlu.textContent = p.nume;
+          deseneaza();
+          ctx.dupa(400, urmatoarea);
+        };
+        function urmatoarea() {
+          if (s.gata) return;
+          const t = ++jeton;
+          const ex = ctx.intrebare(side);
+          const lim = p.id === 'saritura' ? STACHETE[stacheta] : p.id === 'sulita' ? TIMP_SULITA : 0;
+          const sec = lim ? ctx.timp(lim, ex) : 0;
+          const start = Date.now();
+          const nod = ctx.raspunsuri(ex, {
+            taste: ctx.tasteFor(side),
+            onRaspuns(corect) {
+              if (t !== jeton || s.gata) return;
+              cronometru(0);
+              if (corect) (s.corecte++, ctx.sunet.ok());
+              else ctx.sunet.gresit();
+              if (p.id === 'sprint') {
+                if (corect) pasi++;
+                deseneaza();
+                if (pasi >= SPRINT) {
+                  // primul sosit; celălalt e oprit și ia locul doi
+                  termina(1, '🏁 Ai trecut linia de sosire!');
+                  const o = S[celalalt(side)];
+                  if (!o.gata) o.opreste(2, '🏁 Adversarul a sosit primul.');
+                  return;
+                }
+                return ctx.dupa(corect ? 400 : 1800, () => t === jeton && urmatoarea());
+              }
+              if (p.id === 'saritura') {
+                if (!corect) return termina(stacheta, `💥 Stacheta a căzut. Ai sărit ${stacheta ? INALTIMI[stacheta - 1] : 'nimic'}.`);
+                stacheta++;
+                deseneaza();
+                if (stacheta >= STACHETE.length) return termina(stacheta, '🏆 Ai sărit toate stachetele!');
+                return ctx.dupa(900, () => t === jeton && urmatoarea());
+              }
+              const rest = Math.max(0, sec - (Date.now() - start) / 1000);
+              aruncari.push(corect ? Math.round(20 + (rest / sec) * 70) : 0);
+              deseneaza();
+              if (aruncari.length >= ARUNCARI) return ctx.dupa(900, () => termina(Math.max(...aruncari), `🎯 Cea mai lungă aruncare: ${Math.max(...aruncari)} m`));
+              ctx.dupa(1300, () => t === jeton && urmatoarea());
+            },
+          });
+          parte.replaceChildren(nod);
+          cronometru(sec);
+          if (sec) ctx.dupa(lim * 1000, () => t === jeton && !nod.classList.contains('raspuns-dat') && nod.expira(), ex);
+        }
+        s.opreste = (rezultat, text) => termina(rezultat, text);
+        return s;
+      }
+    },
+  });
+})();
+</script>
+</body>
+</html>

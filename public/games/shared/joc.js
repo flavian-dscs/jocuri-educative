@@ -378,8 +378,15 @@
   function porneste(joc) {
     document.title = `${joc.titlu} – Jocuri educative`;
     const root = document.getElementById('app');
-    let setari = normalizeaza(citeste());
-    const salveaza = () => localStorage.setItem(KEY, JSON.stringify(setari));
+    // joc.materii: jocul folosește doar aceste materii (ex. doar matematică); alegerea profesorului pentru celelalte jocuri rămâne
+    const disponibile = (g) => Q.disponibile(g).filter((m) => !joc.materii || joc.materii.includes(m));
+    const restrange = (s) => {
+      if (!joc.materii) return s;
+      const sub = s.subjects.filter((m) => joc.materii.includes(m));
+      return { ...s, subjects: sub.length ? sub : disponibile(s.grade).length ? disponibile(s.grade) : joc.materii.slice(0, 1) };
+    };
+    let setari = restrange(normalizeaza(citeste()));
+    const salveaza = () => localStorage.setItem(KEY, JSON.stringify(joc.materii ? { ...setari, subjects: normalizeaza(citeste()).subjects } : setari));
     const ordine = { left: 0, right: 0 };
     const victorii = { left: 0, right: 0 };
     const istoric = [];
@@ -440,12 +447,12 @@
       const desenClase = () =>
         clase.replaceChildren(
           ...[1, 2, 3, 4].map((g) =>
-            el('button', { class: `pastila ${setari.grade === g ? 'activ' : ''}`, onclick: () => ((setari = normalizeaza({ ...setari, grade: g })), desenClase(), desenMaterii()) }, CLASE[g]),
+            el('button', { class: `pastila ${setari.grade === g ? 'activ' : ''}`, onclick: () => ((setari = restrange(normalizeaza({ ...setari, grade: g }))), desenClase(), desenMaterii()) }, CLASE[g]),
           ),
         );
       const desenMaterii = () =>
         pastile.replaceChildren(
-          ...Q.disponibile(setari.grade).map((m) =>
+          ...disponibile(setari.grade).map((m) =>
             el(
               'button',
               {

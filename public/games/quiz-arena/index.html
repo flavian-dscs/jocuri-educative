@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz Arena</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .jumatate .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
+  .puncte { font-variant-numeric: tabular-nums; }
+  .runda-arena { background: #1d2433; color: #fff; font-weight: 900; padding: 2px 12px; border-radius: 999px; font-size: clamp(.75rem, 1.9vmin, 1.1rem); white-space: nowrap; }
+  .bonus { align-self: center; font-weight: 900; font-size: clamp(1.2rem, 4vmin, 2.4rem); padding: 4px 18px; border-radius: 999px; background: #fff; box-shadow: var(--umbra); animation: apare .4s; }
+  .bonus.primul { background: #ffe58a; }
+  .bonus.rau { background: #ffe0e0; color: #a02a2e; }
+  .asteapta-celalalt { text-align: center; color: var(--muted); font-weight: 800; }
+  @keyframes apare { from { transform: scale(.4); opacity: 0; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/lectii.js"></script>
+<script src="../shared/lectii-matematica.js"></script>
+<script src="../shared/lectii-romana.js"></script>
+<script src="../shared/lectii-stiinte.js"></script>
+<script src="../shared/lectii-istorie-geografie.js"></script>
+<script src="../shared/banca.js"></script>
+<script src="../shared/banca-romana.js"></script>
+<script src="../shared/banca-engleza.js"></script>
+<script src="../shared/banca-stiinte.js"></script>
+<script src="../shared/banca-societate.js"></script>
+<script src="../shared/banca-arte.js"></script>
+<script src="../shared/banca-potrivire.js"></script>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const RUNDE = 10;
+  const TIMP = 15;
+
+  Joc.porneste({
+    id: 'quiz-arena',
+    titlu: 'Quiz Arena',
+    icon: '🏟️',
+    ecran: 'impartit',
+    descriere: 'Aceeași întrebare pentru amândoi, în același timp. Cine răspunde corect primul ia cele mai multe puncte!',
+    reguli: [
+      `${RUNDE} runde. În fiecare rundă, amândoi jucătorii primesc aceeași întrebare.`,
+      'Primul răspuns corect: 100 de puncte + bonus de viteză (până la 50). Al doilea răspuns corect: 50 de puncte.',
+      'Răspuns greșit = 0 puncte în runda aceea. Fiecare răspunde o singură dată, deci gândește înainte să apeși!',
+      `Ai ${TIMP} secunde pe rundă. Câștigă cine are mai multe puncte după ${RUNDE} runde.`,
+    ],
+    meci(ctx) {
+      const S = { left: { puncte: 0, corecte: 0 }, right: { puncte: 0, corecte: 0 } };
+      for (const side of ['left', 'right']) {
+        const s = S[side];
+        s.puncteEl = el('span', { class: 'puncte' }, '0 p');
+        s.runda = el('span', { class: 'runda-arena' });
+        s.parte = el('div', { class: 'parte' });
+        s.cron = el('i');
+        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, ctx.jucator(side).nume), s.runda, s.puncteEl), el('div', { class: 'cronometru' }, s.cron), s.parte));
+      }
+      let runda = 0;
+      const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+
+      function rundaNoua() {
+        runda++;
+        if (runda > RUNDE) {
+          const l = S.left.puncte, r = S.right.puncte;
+          return ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: `Puncte: ${ctx.stanga.nume} ${l} – ${r} ${ctx.dreapta.nume}` });
+        }
+        for (const s of Object.values(S)) s.runda.textContent = `Runda ${runda} / ${RUNDE}`;
+        const ex = ctx.intrebare('left');
+        const exe = { left: ex, right: { ...ex, choices: ex.choices && [...ex.choices] } };
+        const start = Date.now();
+        const durata = ctx.timp(TIMP, ex) * 1000;
+        const r = runda;
+        let primul = null;
+        const raspuns = { left: false, right: false };
+        const noduri = {};
+        const gata = () => {
+          if (r !== runda) return;
+          if (raspuns.left && raspuns.right) ctx.zona.querySelectorAll('.asteapta-celalalt').forEach((x) => x.remove());
+          if (raspuns.left && raspuns.right) ctx.dupa(1800, () => r === runda && rundaNoua());
+        };
+        for (const side of ['left', 'right']) {
+          const s = S[side];
+          noduri[side] = ctx.raspunsuri(exe[side], {
+            taste: ctx.tasteFor(side),
+            onRaspuns(corect) {
+              raspuns[side] = true;
+              let p = 0;
+              if (corect) {
+                s.corecte++;
+                p = primul ? 50 : 100 + Math.round(50 * Math.max(0, 1 - (Date.now() - start) / durata));
+                if (!primul) primul = side;
+                ctx.sunet.ok();
+              } else ctx.sunet.gresit();
+              s.puncte += p;
+              s.puncteEl.textContent = `${s.puncte} p`;
+              s.parte.append(el('div', { class: `bonus ${!corect ? 'rau' : primul === side && p > 50 ? 'primul' : ''}` }, corect ? (p > 50 ? `⚡ Primul! +${p}` : `+${p}`) : 'Greșit: +0'));
+              if (!raspuns[side === 'left' ? 'right' : 'left']) s.parte.append(el('div', { class: 'asteapta-celalalt' }, 'Așteptăm și răspunsul celuilalt…'));
+              gata();
+            },
+          });
+          s.parte.replaceChildren(noduri[side]);
+          s.cron.style.transition = 'none';
+          s.cron.style.transform = 'scaleX(1)';
+          void s.cron.offsetWidth;
+          s.cron.style.transition = `transform ${durata / 1000}s linear`;
+          s.cron.style.transform = 'scaleX(0)';
+        }
+        ctx.dupa(TIMP * 1000, () => {
+          if (r !== runda) return;
+          for (const side of ['left', 'right']) if (!raspuns[side]) noduri[side].expira();
+        }, ex);
+      }
+      rundaNoua();
+    },
+  });
+})();
+</script>
+</body>
+</html>

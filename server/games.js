@@ -54,6 +54,21 @@ const GAMES = [
   copilarie('statuile', 'Statuile', '🗿', 'Joc de mișcare pentru toată clasa: dansați pe muzică, apoi înghețați în poza răspunsului corect. Toți elevii prezenți primesc recompense.', {
     mode: 'clasa',
   }),
+  // jocurile noi
+  copilarie('quiz-arena', 'Quiz Arena', '🏟️', 'Aceeași întrebare pentru amândoi, în același timp: primul răspuns corect ia cele mai multe puncte. 10 runde.'),
+  copilarie('matematica-aventurilor', 'Matematica Aventurilor', '🗺️', 'Doi exploratori pe drumul spre comoară: fiecare calcul corect e un pas, portalurile te duc mai departe, capcanele te trag înapoi.', {
+    subjects: ['Matematică'],
+  }),
+  copilarie('academia-cuvintelor', 'Academia Cuvintelor', '🔤', 'Fiecare răspuns corect la limba română dezvăluie o literă din cuvântul ascuns. Cine descoperă primul 3 cuvinte?', {
+    subjects: ['Limba română'],
+  }),
+  copilarie('escape-classroom', 'Escape Classroom', '🚪', 'Ușa clasei e încuiată cu trei lacăte! Toată clasa rezolvă împreună întrebările ca să afle codurile, contra cronometru.', {
+    mode: 'clasa',
+  }),
+  copilarie('edu-olympics', 'Edu Olympics', '🏅', 'Trei probe olimpice, câștigate cu răspunsuri corecte: sprint, săritura în înălțime (timpul scade) și aruncarea suliței (viteza contează).'),
+  copilarie('atelierul-logicii', 'Atelierul de Logică', '🤖', 'Șiruri de numere, modele, intruși și balanțe: fiecare problemă de logică rezolvată adaugă o piesă la robot.', {
+    subjects: ['Matematică (logică)'],
+  }),
 ];
 
 const getGame = (id) => GAMES.find((g) => g.id === id) || null;

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matematica Aventurilor</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .jumatate { gap: 6px; }
+  .harta { flex: 0 0 auto; display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; padding: 6px; border-radius: 14px; background: linear-gradient(#d9f2c7, #bfe3a6); }
+  .loc { position: relative; aspect-ratio: 1; display: grid; place-items: center; border-radius: 10px; background: rgba(255,255,255,.6); font-size: clamp(.9rem, 3vmin, 1.9rem); border: 2px dashed rgba(0,0,0,.12); }
+  .loc.trecut { background: rgba(255,255,255,.95); border-style: solid; border-color: #6bbf59; }
+  .loc.portal { background: #e9ddff; }
+  .loc.capcana { background: #ffe3d1; }
+  .loc .erou { position: absolute; inset: -6px auto auto -6px; font-size: .8em; animation: sari .35s; }
+  .loc.final { background: #fff3b0; }
+  @keyframes sari { 50% { transform: translateY(-35%) scale(1.2); } }
+  .jurnal { text-align: center; font-weight: 800; color: var(--muted); min-height: 1.3em; font-size: clamp(.8rem, 2vmin, 1.1rem); }
+  .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
+  .ceas { font-variant-numeric: tabular-nums; color: var(--muted); }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/lectii.js"></script>
+<script src="../shared/lectii-matematica.js"></script>
+<script src="../shared/lectii-romana.js"></script>
+<script src="../shared/lectii-stiinte.js"></script>
+<script src="../shared/lectii-istorie-geografie.js"></script>
+<script src="../shared/banca.js"></script>
+<script src="../shared/banca-romana.js"></script>
+<script src="../shared/banca-engleza.js"></script>
+<script src="../shared/banca-stiinte.js"></script>
+<script src="../shared/banca-societate.js"></script>
+<script src="../shared/banca-arte.js"></script>
+<script src="../shared/banca-potrivire.js"></script>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  // drumul spre comoară: 🌀 portal = un pas în plus la răspunsul corect, 🕳️ capcană = la greșeală dai înapoi un pas
+  const DRUM = ['🏕️', '🌲', '🌲', '🌀', '🌉', '🦊', '🕳️', '🌲', '🏞️', '🌀', '🐻', '🕳️', '⛰️', '🌀', '🏔️', '🕳️', '🏰', '🐉', '🌉', '🗝️', '💎'];
+  const FINAL = DRUM.length - 1;
+  const TIMP = 240;
+  const POVESTE = { '🌉': 'Ai trecut podul!', '🦊': 'O vulpe îți arată drumul.', '🏞️': 'Ai ajuns la lac.', '🐻': 'Ai trecut pe lângă urs!', '⛰️': 'Urci muntele…', '🏔️': 'Ești pe vârf!', '🏰': 'Castelul vrăjitorului!', '🐉': 'Ai îmblânzit dragonul!', '🗝️': 'Ai găsit cheia comorii!', '🌲': 'Prin pădure…' };
+
+  Joc.porneste({
+    id: 'matematica-aventurilor',
+    titlu: 'Matematica Aventurilor',
+    icon: '🗺️',
+    ecran: 'impartit',
+    materii: ['matematica'],
+    descriere: 'Doi exploratori, o comoară. Fiecare calcul corect te duce un pas mai aproape de 💎!',
+    reguli: [
+      'Fiecare jucător își are harta lui, pe jumătatea lui de ecran. Jucați în același timp.',
+      'Răspuns corect = un pas înainte. Pe 🌀 portal, un răspuns corect te mută doi pași!',
+      'Răspuns greșit = stai pe loc o clipă. Dacă ești pe o 🕳️ capcană, aluneci un pas înapoi.',
+      `Primul care ajunge la comoara 💎 câștigă. După ${TIMP / 60} minute câștigă cine a ajuns mai departe.`,
+      'Doar exerciții de matematică, pentru clasa aleasă.',
+    ],
+    meci(ctx) {
+      const S = {};
+      let ramas = TIMP;
+      for (const side of ['left', 'right']) S[side] = jumatate(side);
+      const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+      ctx.interval(1000, () => {
+        ramas--;
+        for (const s of Object.values(S)) s.ceas.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+        if (ramas <= 0) {
+          const l = S.left.poz, r = S.right.poz;
+          ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul! Câștigă exploratorul care a ajuns mai departe.' });
+        }
+      });
+
+      function jumatate(side) {
+        const j = ctx.jucator(side);
+        const s = { poz: 0, corecte: 0 };
+        const locuri = DRUM.map((e, i) => el('div', { class: `loc ${e === '🌀' ? 'portal' : e === '🕳️' ? 'capcana' : ''} ${i === FINAL ? 'final' : ''}` }, e));
+        const erou = el('span', { class: 'erou' }, side === 'left' ? '🧒' : '👧');
+        const jurnal = el('div', { class: 'jurnal' }, 'Pornim în aventură! 🎒');
+        const progres = el('span', {}, `0 / ${FINAL}`);
+        s.ceas = el('span', { class: 'ceas' }, `⏱ ${TIMP / 60}:00`);
+        const parte = el('div', { class: 'parte' });
+        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), progres, s.ceas), el('div', { class: 'harta' }, locuri), jurnal, parte));
+        function deseneaza() {
+          locuri.forEach((l, i) => l.classList.toggle('trecut', i <= s.poz));
+          erou.remove();
+          erou.style.animation = 'none';
+          void erou.offsetWidth;
+          erou.style.animation = '';
+          locuri[s.poz].append(erou);
+          progres.textContent = `${s.poz} / ${FINAL}`;
+        }
+        function urmatoarea() {
+          const nod = ctx.raspunsuri(ctx.intrebare(side), {
+            taste: ctx.tasteFor(side),
+            onRaspuns(corect) {
+              if (corect) {
+                s.corecte++;
+                const pasi = DRUM[s.poz] === '🌀' ? 2 : 1;
+                s.poz = Math.min(FINAL, s.poz + pasi);
+                ctx.sunet.pas();
+                jurnal.textContent = pasi === 2 ? '🌀 Portalul te-a dus doi pași!' : POVESTE[DRUM[s.poz]] || 'Înainte!';
+                deseneaza();
+                if (s.poz >= FINAL) return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `${j.nume} a găsit comoara! 💎` });
+                ctx.dupa(500, urmatoarea);
+              } else {
+                ctx.sunet.gresit();
+                if (DRUM[s.poz] === '🕳️' && s.poz > 0) {
+                  s.poz--;
+                  jurnal.textContent = '🕳️ Capcană! Ai alunecat un pas înapoi.';
+                  deseneaza();
+                } else jurnal.textContent = '😮 Oops! Mai încearcă.';
+                ctx.dupa(2000, urmatoarea);
+              }
+            },
+          });
+          parte.replaceChildren(nod);
+        }
+        deseneaza();
+        urmatoarea();
+        return s;
+      }
+    },
+  });
+})();
+</script>
+</body>
+</html>

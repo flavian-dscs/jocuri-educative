@@ -181,6 +181,45 @@ Fiecare elev are un album cu 6 pagini a câte 10 abțibilduri: eroi și domnitor
   - **Țări, orașe, ape, munți** 🗺️: elevii aleg răspunsul care începe cu litera dată, la fiecare categorie. Cine termină primul strigă STOP!
   - **Statuile** 🗿: joc de mișcare pentru toată clasa. Toți elevii prezenți primesc XP și bănuți pentru participare.
 
+- **Jocurile noi** (același motor, aceleași întrebări):
+  - **Quiz Arena** 🏟️: aceeași întrebare pentru amândoi, în același timp. Primul răspuns corect ia 100 de puncte plus un bonus de viteză, al doilea 50. Sunt 10 runde.
+  - **Matematica Aventurilor** 🗺️: drumul spre comoară, doar cu exerciții de matematică. Pe un 🌀 portal, un răspuns corect te mută doi pași. Pe o 🕳️ capcană, o greșeală te trage un pas înapoi.
+  - **Academia Cuvintelor** 🔤: la limba română, fiecare răspuns corect dezvăluie o literă din cuvântul ascuns. Primul care descoperă 3 cuvinte câștigă.
+  - **Escape Classroom** 🚪: toată clasa deschide împreună 3 lacăte cu coduri de 3 cifre, contra cronometru. Un răspuns greșit costă 15 secunde.
+  - **Edu Olympics** 🏅: trei probe, sprint, săritura în înălțime (timpul scade) și aruncarea suliței (viteza = distanța). Câștigătorul fiecărei probe primește medalia de aur.
+  - **Atelierul de Logică** 🤖: probleme de logică proprii (șiruri, modele, intrusul, balanța, numărul ascuns). Fiecare răspuns corect adaugă o piesă la robot.
+
+  Un joc poate fi limitat la anumite materii cu `materii: ['matematica']` în `Joc.porneste`. Alegerea profesorului pentru celelalte jocuri nu se schimbă.
+
+## Raportul clasei și repetarea greșelilor
+
+- Jocurile și temele trimit fiecare răspuns cu materia, lecția și dacă a fost corect sau greșit (`server/answers.js`, tabelul `answers`).
+- **📊 Raport** pe pagina clasei (`/clasa/:id/raport`) arată:
+  - lecțiile cu cele mai multe greșeli, cu butonul **▶ Exersează asta**, care pornește un joc doar cu lecția aceea
+  - întrebările greșite cel mai des
+  - situația pe materii și pe fiecare elev (ce îi e greu, ce știe bine)
+- Pagina elevului arată aceleași lucruri pentru el.
+- **Întrebările greșite revin**: în același duel, după alte 3 întrebări, și în jocurile următoare (cel mult 3 pe duel, din lecțiile sau materiile alese atunci), până când elevul răspunde corect.
+
+## Teme pentru acasă
+
+- Pe pagina clasei, cardul **📝 Teme pentru acasă** creează o temă: lecțiile (sau o materie întreagă), 5–20 de întrebări, nivelul și termenul. Profesorul primește un cod și un link de trimis părinților.
+- Elevul deschide `/tema/COD` pe orice telefon sau calculator, fără cont: își alege numele, răspunde, citește explicațiile, apoi poate repara greșelile (a doua șansă nu se notează).
+- XP și bănuți se primesc doar la prima trimitere. Profesorul vede cine a făcut tema, rezultatul cel mai bun și ce s-a greșit des. Răspunsurile intră și în raportul clasei.
+
+## Pagina părinților
+
+- Pe pagina elevului, butonul **👪 Link pentru părinți** generează un link privat (`/parinte/...`).
+- Părinții văd nivelul, temele, ce merită exersat acasă, ce știe bine copilul și ultimele jocuri.
+- Butonul **🔄 Link nou** anulează linkul vechi.
+
+## Citire cu voce tare, ecran mare, fără internet
+
+- **🔊** la fiecare întrebare: citește întrebarea și variantele în română (variantele în engleză, cu voce englezească). Folosește vocile browserului.
+- **📢** în bara jocului: citește automat fiecare întrebare. E pornit implicit la clasa I și funcționează doar în jocurile cu o singură întrebare pe ecran.
+- **🔍 Ecran mare**: litere mai mari, pentru tabla interactivă văzută din fundul clasei.
+- **Fără internet**: paginile și jocurile deschise o dată merg și offline (`public/sw.js`). Rezultatele duelurilor jucate fără internet se păstrează și se trimit singure când revine conexiunea (`public/js/outbox.js`).
+
   Un joc nou de acest fel se face cu `Joc.porneste({...})` din `public/games/shared/joc.js`. Motorul se ocupă de setări, echipe, rânduri, întrebări și trimiterea rezultatelor către platformă.
 
   Întrebările noi se adaugă în `public/games/shared/materii.js`: fiecare materie e o listă de rânduri `['clase', 'întrebare', 'răspuns corect', ['variante greșite']]`. `npm test` verifică automat că toate întrebările sunt valide.

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academia Cuvintelor</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .indiciu { text-align: center; font-weight: 800; font-size: clamp(.95rem, 2.6vmin, 1.5rem); background: #fff; border-radius: 14px; padding: 6px 12px; box-shadow: var(--umbra); }
+  .cuvant { display: flex; justify-content: center; gap: clamp(3px, .8vmin, 8px); flex-wrap: wrap; }
+  .litera { width: clamp(28px, 6vmin, 58px); aspect-ratio: .85; display: grid; place-items: center; border-radius: 10px; background: rgba(255,255,255,.55); border: 3px dashed rgba(0,0,0,.15); font-weight: 900; font-size: clamp(1.2rem, 4.4vmin, 2.8rem); }
+  .litera.vazuta { background: #fff; border: 3px solid #6bbf59; animation: intoarce .4s; }
+  @keyframes intoarce { from { transform: rotateY(90deg); } }
+  .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
+  .cuvinte-gata { text-align: center; color: var(--muted); font-weight: 800; font-size: .9rem; min-height: 1.2em; }
+  .ceas { font-variant-numeric: tabular-nums; color: var(--muted); }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/lectii.js"></script>
+<script src="../shared/lectii-matematica.js"></script>
+<script src="../shared/lectii-romana.js"></script>
+<script src="../shared/lectii-stiinte.js"></script>
+<script src="../shared/lectii-istorie-geografie.js"></script>
+<script src="../shared/banca.js"></script>
+<script src="../shared/banca-romana.js"></script>
+<script src="../shared/banca-engleza.js"></script>
+<script src="../shared/banca-stiinte.js"></script>
+<script src="../shared/banca-societate.js"></script>
+<script src="../shared/banca-arte.js"></script>
+<script src="../shared/banca-potrivire.js"></script>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el, shuffle } = Joc;
+  // [cuvânt, ghicitoare]: cuvintele mici pentru clasele I–II, cele lungi pentru III–IV
+  const MICI = [
+    ['CARTE', 'O citești și are pagini.'], ['MASĂ', 'Stai la ea când mănânci.'], ['FLOARE', 'Crește în grădină și miroase frumos.'], ['SOARE', 'Ne încălzește ziua.'], ['PISICĂ', 'Toarce și prinde șoareci.'],
+    ['ȘCOALĂ', 'Aici înveți să scrii și să citești.'], ['CAIET', 'Scrii în el temele.'], ['MĂR', 'Fruct roșu sau verde, crește în pom.'], ['STEA', 'Luminează noaptea pe cer.'], ['ZĂPADĂ', 'Cade iarna, albă și rece.'],
+    ['BUNICA', 'Mama mamei sau a tatălui.'], ['MINGE', 'O lovești cu piciorul la fotbal.'], ['PĂDURE', 'Mulți copaci la un loc.'], ['FLUTURE', 'Insectă cu aripi colorate.'], ['PRIETEN', 'Te ajută și te joci cu el.'],
+    ['TOAMNĂ', 'Anotimpul cu frunze galbene.'], ['URS', 'Doarme toată iarna.'], ['RÂU', 'Apă care curge la vale.'], ['LUNĂ', 'O vezi noaptea pe cer, uneori rotundă.'], ['CREION', 'Scrii cu el și îl poți ascuți.'],
+  ];
+  const MARI = [
+    ['DICȚIONAR', 'Carte în care afli ce înseamnă cuvintele.'], ['ANOTIMP', 'Primăvara, vara, toamna sau iarna.'], ['PROPOZIȚIE', 'Comunică ceva și se termină cu punct.'], ['SUBSTANTIV', 'Parte de vorbire care denumește ființe și lucruri.'], ['BIBLIOTECĂ', 'Locul unde împrumuți cărți.'],
+    ['CURCUBEU', 'Apare pe cer după ploaie, are șapte culori.'], ['ASTRONAUT', 'Călătorește în spațiu.'], ['VERB', 'Parte de vorbire care arată acțiunea.'], ['POVESTE', 'Începe cu „A fost odată…”.'], ['DIALOG', 'Vorbirea dintre două personaje, cu linie de dialog.'],
+    ['PRIETENIE', 'Ce leagă doi prieteni.'], ['VULCAN', 'Munte din care poate ieși lavă.'], ['CAPITALĂ', 'Cel mai important oraș al unei țări.'], ['ALFABET', 'Toate literele, în ordine.'], ['ADJECTIV', 'Parte de vorbire care arată cum e ceva.'],
+    ['CONTINENT', 'Europa sau Africa, de exemplu.'], ['DUNĂREA', 'Fluviul care se varsă în Marea Neagră.'], ['EXPLORATOR', 'Descoperă locuri noi.'], ['PERSONAJ', 'Cine participă la întâmplările dintr-o poveste.'], ['CETATE', 'Construcție veche, cu ziduri groase.'],
+  ];
+  const CUVINTE = 3;
+
+  Joc.porneste({
+    id: 'academia-cuvintelor',
+    titlu: 'Academia Cuvintelor',
+    icon: '🔤',
+    ecran: 'impartit',
+    materii: ['romana'],
+    descriere: 'Fiecare răspuns corect la limba română dezvăluie o literă din cuvântul ascuns. Cine descoperă primul cuvintele?',
+    reguli: [
+      'Amândoi jucătorii au același cuvânt ascuns și aceeași ghicitoare.',
+      'Fiecare răspuns corect dezvăluie următoarea literă. Răspuns greșit = o pauză scurtă.',
+      `Cine descoperă primul ${CUVINTE} cuvinte câștigă. Cuvântul descoperit de unul trece la amândoi: primiți unul nou.`,
+      'Întrebările sunt de limba română, pentru clasa aleasă.',
+    ],
+    meci(ctx) {
+      const lista = shuffle(ctx.setari.grade <= 2 ? MICI : [...MARI, ...MICI.filter(([w]) => w.length >= 6)]);
+      let k = 0;
+      let ronda = 0; // crește la fiecare cuvânt descoperit: întrebările rămase de la cuvântul vechi se opresc
+      const S = {};
+      for (const side of ['left', 'right']) S[side] = jumatate(side);
+      const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+      cuvantNou();
+
+      function cuvantNou() {
+        const [w, ghic] = lista[k++ % lista.length];
+        for (const s of Object.values(S)) s.nou(w, ghic);
+      }
+
+      function jumatate(side) {
+        const j = ctx.jucator(side);
+        const s = { corecte: 0, gasite: 0, cuvant: '', vazute: 0 };
+        const indiciu = el('div', { class: 'indiciu' });
+        const cuvant = el('div', { class: 'cuvant' });
+        const gata = el('div', { class: 'cuvinte-gata' });
+        const scor = el('span', {}, `📚 0 / ${CUVINTE}`);
+        const parte = el('div', { class: 'parte' });
+        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), scor), indiciu, cuvant, gata, parte));
+        const litere = [];
+        s.nou = (w, ghic) => {
+          s.cuvant = w;
+          s.vazute = 0;
+          indiciu.textContent = `🤔 ${ghic}`;
+          litere.length = 0;
+          cuvant.replaceChildren(...[...w].map(() => (litere.push(el('div', { class: 'litera' })), litere.at(-1))));
+        };
+        s.arata = () => {
+          litere.forEach((l, i) => ((l.textContent = s.cuvant[i]), l.classList.add('vazuta')));
+        };
+        function urmatoarea() {
+          const r = ronda;
+          const nod = ctx.raspunsuri(ctx.intrebare(side), {
+            taste: ctx.tasteFor(side),
+            onRaspuns(corect) {
+              if (r !== ronda) return;
+              if (!corect) {
+                ctx.sunet.gresit();
+                return ctx.dupa(1800, () => r === ronda && urmatoarea());
+              }
+              s.corecte++;
+              ctx.sunet.pas();
+              const l = litere[s.vazute];
+              l.textContent = s.cuvant[s.vazute];
+              l.classList.add('vazuta');
+              s.vazute++;
+              if (s.vazute < s.cuvant.length) return ctx.dupa(450, () => r === ronda && urmatoarea());
+              ronda++;
+              // cuvânt descoperit!
+              s.gasite++;
+              scor.textContent = `📚 ${s.gasite} / ${CUVINTE}`;
+              gata.textContent = `⭐ ${s.cuvant}`;
+              const altul = S[side === 'left' ? 'right' : 'left'];
+              altul.arata();
+              altul.opreste();
+              ctx.sunet.ok();
+              if (s.gasite >= CUVINTE) return ctx.dupa(900, () => ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `${j.nume} a descoperit ${CUVINTE} cuvinte!` }));
+              ctx.zona.append(el('div', { class: 'mesaj-mare' }, `${j.nume}: „${s.cuvant}”! 🎉`));
+              ctx.dupa(1800, cuvantNou);
+              ctx.dupa(1900, () => (S.left.reia(), S.right.reia()));
+            },
+          });
+          parte.replaceChildren(nod);
+        }
+        s.reia = urmatoarea;
+        s.opreste = () => parte.querySelector('.intrebare')?.classList.add('blocat');
+        urmatoarea();
+        return s;
+      }
+    },
+  });
+})();
+</script>
+</body>
+</html>

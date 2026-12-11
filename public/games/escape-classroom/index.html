@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escape Classroom</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .meci.comun { padding: 12px; gap: 12px; flex-direction: row; }
+  .usa-col { flex: 0 0 clamp(220px, 34vw, 420px); display: flex; flex-direction: column; gap: 10px; }
+  .usa { flex: 1; min-height: 0; background: linear-gradient(#8b5a2b, #6b4220); border-radius: 18px 18px 6px 6px; border: 6px solid #4a2c12; padding: 12px; display: flex; flex-direction: column; justify-content: space-around; gap: 8px; position: relative; }
+  .usa::after { content: ''; position: absolute; right: 14px; top: 50%; width: 14px; height: 14px; border-radius: 50%; background: #f5c542; }
+  .lacat { display: flex; align-items: center; gap: 10px; background: rgba(255,255,255,.12); border-radius: 14px; padding: 8px 10px; color: #fff; opacity: .55; }
+  .lacat.activ { opacity: 1; background: rgba(255,255,255,.25); box-shadow: 0 0 0 3px #ffe58a; }
+  .lacat.deschis { opacity: 1; background: rgba(31,164,99,.45); }
+  .lacat .ic { font-size: clamp(1.6rem, 5vmin, 3rem); }
+  .lacat .nume-l { font-weight: 800; font-size: clamp(.75rem, 1.8vmin, 1rem); }
+  .cifre { display: flex; gap: 6px; }
+  .cifra { width: clamp(26px, 5vmin, 46px); aspect-ratio: .8; display: grid; place-items: center; border-radius: 8px; background: #1d2433; color: #ffe58a; font-weight: 900; font-size: clamp(1.1rem, 3.6vmin, 2.2rem); font-variant-numeric: tabular-nums; }
+  .cifra.noua { animation: apare-c .5s; }
+  @keyframes apare-c { from { transform: scale(2); color: #fff; } }
+  .lacat.deschis .ic { animation: deschide .6s; }
+  @keyframes deschide { 40% { transform: rotate(-20deg) scale(1.3); } }
+  .ceas-mare { text-align: center; font-weight: 900; font-size: clamp(1.6rem, 5vmin, 3rem); font-variant-numeric: tabular-nums; }
+  .ceas-mare.putin { color: var(--rosu); animation: pulsa 1s infinite; }
+  @keyframes pulsa { 50% { transform: scale(1.08); } }
+  .intrebari-col { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 10px; position: relative; }
+  .poveste { text-align: center; font-weight: 800; color: var(--muted); font-size: clamp(.9rem, 2.3vmin, 1.3rem); }
+  @media (max-width: 800px) { .meci.comun { flex-direction: column; } .usa-col { flex: 0 0 auto; } .usa { min-height: 200px; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/lectii.js"></script>
+<script src="../shared/lectii-matematica.js"></script>
+<script src="../shared/lectii-romana.js"></script>
+<script src="../shared/lectii-stiinte.js"></script>
+<script src="../shared/lectii-istorie-geografie.js"></script>
+<script src="../shared/banca.js"></script>
+<script src="../shared/banca-romana.js"></script>
+<script src="../shared/banca-engleza.js"></script>
+<script src="../shared/banca-stiinte.js"></script>
+<script src="../shared/banca-societate.js"></script>
+<script src="../shared/banca-arte.js"></script>
+<script src="../shared/banca-potrivire.js"></script>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const LACATE = [
+    ['📚', 'Lacătul bibliotecii'],
+    ['🧪', 'Lacătul laboratorului'],
+    ['🗺️', 'Lacătul hărții'],
+  ];
+  const CIFRE = 3;
+  const TIMP = 300;
+  const PENALIZARE = 15;
+
+  Joc.porneste({
+    id: 'escape-classroom',
+    titlu: 'Escape Classroom',
+    icon: '🚪',
+    ecran: 'comun',
+    mod: 'clasa',
+    descriere: 'Ușa clasei s-a încuiat cu trei lacăte! Toată clasa lucrează împreună ca să afle codurile și să evadeze.',
+    reguli: [
+      'Un joc pentru toată clasa: elevii discută și aleg împreună răspunsul (pe tablă, pe rând sau prin vot).',
+      `Fiecare lacăt are un cod de ${CIFRE} cifre. Fiecare răspuns corect dezvăluie o cifră.`,
+      `Aveți ${TIMP / 60} minute. Un răspuns greșit vă costă ${PENALIZARE} secunde!`,
+      'Deschideți toate cele trei lacăte și ați evadat! La final, toți elevii prezenți primesc recompense.',
+    ],
+    meci(ctx) {
+      const coduri = LACATE.map(() => Array.from({ length: CIFRE }, () => Math.floor(Math.random() * 10)));
+      let lacat = 0;
+      let cifra = 0;
+      let ramas = Math.round(TIMP * ctx.factor);
+      ctx.rundeJucate = 0;
+      const randuri = LACATE.map(([ic, nume], i) => {
+        const cifre = coduri[i].map(() => el('div', { class: 'cifra' }, '?'));
+        const r = el('div', { class: 'lacat' }, el('span', { class: 'ic' }, '🔒'), el('div', {}, el('div', { class: 'nume-l' }, `${ic} ${nume}`), el('div', { class: 'cifre' }, cifre)));
+        r.cifre = cifre;
+        return r;
+      });
+      const ceas = el('div', { class: 'ceas-mare' });
+      const poveste = el('div', { class: 'poveste' });
+      const dreapta = el('div', { class: 'intrebari-col' });
+      ctx.zona.append(el('div', { class: 'usa-col' }, ceas, el('div', { class: 'usa' }, randuri)), el('div', { class: 'intrebari-col' }, poveste, dreapta));
+      const afiseazaCeas = () => {
+        ceas.textContent = `⏳ ${Math.floor(Math.max(0, ramas) / 60)}:${String(Math.max(0, ramas) % 60).padStart(2, '0')}`;
+        ceas.classList.toggle('putin', ramas <= 30);
+      };
+      const deseneaza = () => randuri.forEach((r, i) => r.classList.toggle('activ', i === lacat));
+      ctx.interval(1000, () => {
+        ramas--;
+        afiseazaCeas();
+        if (ramas <= 0) final(false);
+      });
+      function final(evadat) {
+        const runde = Math.min(10, ctx.rundeJucate + (evadat ? 1 : 0));
+        ctx.sfarsit({ runde, mesaj: evadat ? `🎉 Ați evadat cu ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')} rămase!` : `⏰ Timpul a expirat. Ați deschis ${lacat} ${lacat === 1 ? 'lacăt' : 'lacăte'} din 3.` });
+      }
+      function urmatoarea() {
+        poveste.textContent = `${LACATE[lacat][0]} ${LACATE[lacat][1]}: cifra ${cifra + 1} din ${CIFRE}`;
+        const nod = ctx.raspunsuri(ctx.intrebare(), {
+          taste: ['1', '2', '3', '4'],
+          onRaspuns(corect) {
+            if (corect) {
+              ctx.rundeJucate++;
+              ctx.sunet.ok();
+              const c = randuri[lacat].cifre[cifra];
+              c.textContent = coduri[lacat][cifra];
+              c.classList.add('noua');
+              cifra++;
+              if (cifra >= CIFRE) {
+                randuri[lacat].classList.add('deschis');
+                randuri[lacat].querySelector('.ic').textContent = '🔓';
+                ctx.sunet.victorie();
+                dreapta.append(el('div', { class: 'mesaj-mare' }, `🔓 Cod: ${coduri[lacat].join('')}!`));
+                lacat++;
+                cifra = 0;
+                deseneaza();
+                if (lacat >= LACATE.length) return ctx.dupa(1500, () => final(true));
+                return ctx.dupa(1800, urmatoarea);
+              }
+              ctx.dupa(900, urmatoarea);
+            } else {
+              ctx.sunet.gresit();
+              ramas -= PENALIZARE;
+              afiseazaCeas();
+              dreapta.append(el('div', { class: 'mesaj-mare' }, `⏳ −${PENALIZARE} secunde!`));
+              if (ramas <= 0) return final(false);
+              ctx.dupa(2200, urmatoarea);
+            }
+          },
+        });
+        dreapta.replaceChildren(nod);
+      }
+      afiseazaCeas();
+      deseneaza();
+      urmatoarea();
+    },
+  });
+})();
+</script>
+</body>
+</html>
