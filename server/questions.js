@@ -20,6 +20,11 @@ const SUBJECTS = {
   ecologie: 'Educație ecologică',
   online: 'Siguranță online',
   cultura: 'Cultură generală',
+  sah: 'Șah',
+  traditii: 'Tradiții românești',
+  sport: 'Sport și olimpism',
+  franceza: 'Limba franceză',
+  germana: 'Limba germană',
 };
 
 const KINDS = {

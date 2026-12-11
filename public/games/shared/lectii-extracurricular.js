@@ -185,4 +185,194 @@
       ['Ce este Everest?', 'cel mai înalt munte din lume', 'un oraș|un râu|o planetă', '🏔️'],
     ]],
   ]);
+  // =================================================================== ♟️ ȘAH PENTRU ÎNCEPĂTORI
+  toateClasele('sah', 'Tabla și piesele', [
+    ['tabla', 'Tabla de șah', [
+      ['Câte câmpuri are tabla de șah?', '64', '32|100|48', '♟️', 'Tabla are 8 rânduri a câte 8 câmpuri: 8 × 8 = 64.'],
+      ['Ce culoare are câmpul din colțul din dreapta-jos, la fiecare jucător?', 'alb (deschis)', 'negru (închis)|roșu|depinde de joc', '⬜', 'Regula: „alb la dreapta”.'],
+      ['Cu ce litere sunt notate coloanele tablei?', 'de la a la h', 'de la a la z|de la 1 la 8|de la A la D', '🔤'],
+      ['Cu ce sunt notate rândurile tablei?', 'cu numerele de la 1 la 8', 'cu literele a–h|cu numerele 1–10|cu culori', '🔢'],
+      ['Ce culori au câmpurile tablei?', 'deschise și închise, pe rând', 'toate albe|toate negre|roșii și verzi', '🏁'],
+    ]],
+    ['piesele', 'Piesele de șah', [
+      ['Câte piese are fiecare jucător la începutul jocului?', '16', '8|32|12', '♙', '8 pioni, 2 turnuri, 2 cai, 2 nebuni, o damă și un rege.'],
+      ['Câți pioni are fiecare jucător?', '8', '6|10|16', '♙'],
+      ['Care este cea mai importantă piesă?', 'regele', 'dama|turnul|pionul', '♔', 'Dacă regele nu mai poate scăpa, partida e pierdută.'],
+      ['Care este cea mai puternică piesă?', 'dama (regina)', 'pionul|calul|regele', '♕'],
+      ['Cine mută primul într-o partidă de șah?', 'jucătorul cu piesele albe', 'jucătorul cu piesele negre|cel mai mic|cel care câștigă la zaruri', '♔'],
+    ]],
+  ]);
+  toateClasele('sah', 'Cum se mută piesele', [
+    ['mutari-1', 'Pionul, turnul și nebunul', [
+      ['Cum se mută pionul?', 'înainte, câte un câmp (la prima mutare poate 2)', 'înapoi|în orice direcție|în formă de L', '♙'],
+      ['Cum ia (capturează) pionul o piesă?', 'pe diagonală, înainte', 'drept înainte|înapoi|sărind peste ea', '♙'],
+      ['Cum se mută turnul?', 'în linie dreaptă: înainte, înapoi sau lateral', 'doar pe diagonală|în formă de L|doar un câmp', '♖'],
+      ['Cum se mută nebunul?', 'pe diagonală, oricâte câmpuri libere', 'drept înainte|în formă de L|doar un câmp', '♗'],
+      ['Pe ce câmpuri rămâne mereu un nebun?', 'pe câmpuri de aceeași culoare', 'doar pe margine|pe orice culoare|doar în colțuri', '♗', 'Mergând pe diagonală, nebunul nu își schimbă niciodată culoarea câmpului.'],
+    ]],
+    ['mutari-2', 'Calul, dama și regele', [
+      ['Cum se mută calul?', 'în formă de L (2 câmpuri într-o parte și 1 în lateral)', 'pe diagonală|în linie dreaptă|doar un câmp', '♘'],
+      ['Ce piesă poate sări peste alte piese?', 'calul', 'turnul|nebunul|dama', '♘'],
+      ['Cum se mută dama?', 'ca turnul și ca nebunul: drept și pe diagonală', 'doar în L|doar un câmp|doar înainte', '♕'],
+      ['Cum se mută regele?', 'câte un singur câmp, în orice direcție', 'oricâte câmpuri|în formă de L|doar pe diagonală', '♔'],
+      ['Poate regele să meargă pe un câmp atacat de adversar?', 'nu, niciodată', 'da, oricând|doar la început|doar dacă e alb', '♔'],
+    ]],
+  ]);
+  toateClasele('sah', 'Primele reguli', [
+    ['reguli', 'Șah, mat și pat', [
+      ['Ce înseamnă „șah” în timpul partidei?', 'regele este atacat', 'partida s-a terminat|ai câștigat o damă|e rândul tău de două ori', '⚠️'],
+      ['Ce înseamnă „șah mat”?', 'regele este atacat și nu mai poate scăpa', 'regele a ajuns în colț|e remiză|ai pierdut un pion', '🏆'],
+      ['Ce este „patul”?', 'jucătorul nu e în șah, dar nu mai poate muta nimic', 'un fel de șah mat|o piesă nouă|mutarea calului', '🤝', 'Patul se încheie cu remiză (egalitate).'],
+      ['Cum se numește o partidă terminată la egalitate?', 'remiză', 'mat|șah|rocadă', '🤝'],
+      ['Ce faci când îți e regele în șah?', 'îl scoți din șah chiar la mutarea următoare', 'nu faci nimic|muți alt pion oarecare|ceri să muți de două ori', '♔'],
+    ]],
+    ['speciale', 'Rocada și transformarea pionului', [
+      ['Ce este rocada?', 'o mutare a regelui împreună cu un turn', 'o mutare a calului|o săritură a pionului|un fel de remiză', '🏰'],
+      ['Cu câte câmpuri se mută regele la rocadă?', '2', '1|3|4', '♔'],
+      ['Ce se întâmplă cu pionul care ajunge pe ultimul rând?', 'se transformă într-o altă piesă (de obicei damă)', 'iese din joc|se întoarce la început|devine rege', '♙'],
+      ['Când NU ai voie să faci rocada?', 'când regele sau turnul s-au mutat deja', 'când ai mutat un pion|la prima mutare|când e sâmbătă', '🏰'],
+      ['Câți pioni valorează un turn?', '5', '3|1|9', '♖', 'Valori: pion 1, cal 3, nebun 3, turn 5, damă 9.'],
+    ]],
+  ]);
+
+  // =================================================================== 🎭 TRADIȚII ȘI OBICEIURI ROMÂNEȘTI
+  toateClasele('traditii', 'Sărbătorile anului', [
+    ['iarna', 'Sărbătorile de iarnă', [
+      ['Ce cântă copiii în Ajunul Crăciunului, din casă în casă?', 'colinde', 'imnul|cântece de leagăn|cântece de vacanță', '🎄'],
+      ['Ce urare se spune în ultima zi a anului, cu clopoței și bici?', 'Plugușorul', 'Colindul de stea|Hora Unirii|Paparuda', '🔔'],
+      ['Ce obicei fac copiii pe 1 ianuarie, cu o crenguță împodobită?', 'Sorcova', 'Mărțișorul|Încondeiatul ouălor|Caloianul', '🌸'],
+      ['Ce punem la fereastră în seara de 5 decembrie?', 'ghetuțele curate, pentru Moș Nicolae', 'ouă roșii|un mărțișor|o coroniță de flori', '👢'],
+      ['Ce sărbătorim pe 6 ianuarie, când se sfințește apa?', 'Boboteaza', 'Paștele|Sânzienele|Dragobetele', '💧'],
+    ]],
+    ['primavara-vara', 'Sărbătorile de primăvară și vară', [
+      ['Ce dăruim pe 1 martie?', 'mărțișoare', 'ouă roșii|cozonac|colinde', '🌷'],
+      ['Ce culori are șnurul de mărțișor?', 'alb și roșu', 'albastru și galben|verde și negru|roz și mov', '🎀'],
+      ['Ce vopsim de Paște?', 'ouă', 'brazi|ghetuțe|clopoței', '🥚'],
+      ['Ce răspundem la „Hristos a înviat!”?', '„Adevărat a înviat!”', '„La mulți ani!”|„Noapte bună!”|„Poftă bună!”', '🕊️'],
+      ['Ce flori se adună de Sânziene, pe 24 iunie?', 'flori galbene de sânziene', 'ghiocei|crizanteme|trandafiri de hârtie', '🌼'],
+    ]],
+  ]);
+  toateClasele('traditii', 'Portul și meșteșugurile', [
+    ['port', 'Portul popular', [
+      ['Cum se numește cămașa populară albă, cusută cu motive colorate?', 'ia', 'cojocul|catrința|opinca', '👚'],
+      ['Ce încălțăminte purtau țăranii, din piele, legată cu sfoară?', 'opincile', 'cizmele de cauciuc|sandalele|adidașii', '👞'],
+      ['Ce haină groasă se face din piele de oaie?', 'cojocul', 'ia|brâul|basmaua', '🧥'],
+      ['Ce poartă femeile peste fustă, în portul popular?', 'catrința (fota)', 'clopul|opincile|cojocul', '👗'],
+      ['Ce pălărie mică poartă bărbații din Maramureș?', 'clopul', 'căciula de blană|basmaua|coroana', '👒'],
+    ]],
+    ['mestesuguri', 'Meșteșuguri populare', [
+      ['Din ce face olarul vasele?', 'din lut', 'din sticlă|din plastic|din fier', '🏺'],
+      ['Unde se fac cele mai cunoscute ouă încondeiate?', 'în Bucovina', 'în Delta Dunării|în București|la mare', '🥚'],
+      ['Pe ce se țes covoarele?', 'pe războiul de țesut', 'pe roata olarului|pe nicovală|pe strung', '🧶'],
+      ['Din ce sunt făcute porțile maramureșene?', 'din lemn sculptat', 'din plastic|din sticlă|din hârtie', '🚪'],
+      ['Cu ce se scrie pe ouă când le încondeiem?', 'cu ceară, folosind chișița', 'cu pixul|cu creta|cu cerneală de imprimantă', '🕯️'],
+    ]],
+  ]);
+  toateClasele('traditii', 'România, regiune cu regiune', [
+    ['regiuni', 'Regiunile țării', [
+      ['În ce regiune este Cimitirul Vesel de la Săpânța?', 'Maramureș', 'Dobrogea|Banat|Oltenia', '✝️'],
+      ['În ce regiune sunt mănăstirile pictate pe dinafară (Voroneț)?', 'Bucovina', 'Dobrogea|Banat|Muntenia', '⛪'],
+      ['În ce regiune se află Delta Dunării?', 'Dobrogea', 'Maramureș|Crișana|Bucovina', '🦢'],
+      ['În ce regiune este Horezu, cu ceramica lui?', 'Oltenia', 'Maramureș|Bucovina|Dobrogea', '🏺'],
+      ['În ce regiune este capitala, București?', 'Muntenia', 'Moldova|Transilvania|Banat', '🏙️'],
+    ]],
+    ['muzica-dansuri', 'Cântece și dansuri populare', [
+      ['Ce dans se joacă în cerc, ținându-ne de mână?', 'hora', 'valsul|tangoul|baletul', '💃'],
+      ['Ce instrument are mai multe tuburi lipite unul de altul?', 'naiul', 'vioara|toba|țambalul', '🎶'],
+      ['Ce instrument lung, din lemn, foloseau ciobanii la munte?', 'buciumul', 'pianul|chitara electrică|trompeta', '📯'],
+      ['Ce dans bărbătesc, cu bețe și clopoței, se joacă de Rusalii?', 'călușul (călușarii)', 'hora|valsul|sârba', '🔔'],
+      ['Cum se numește cântecul popular de dor și jale?', 'doina', 'colinda|hora|imnul', '🎵'],
+    ]],
+    ['bucatarie', 'Bucătăria tradițională', [
+      ['Din ce se face mămăliga?', 'din făină de porumb', 'din orez|din cartofi|din ciocolată', '🌽'],
+      ['Ce sunt sarmalele?', 'foi de varză umplute cu carne și orez', 'prăjituri cu cremă|supă de legume|pâine cu brânză', '🥬'],
+      ['Ce cozonac pregătim de sărbători?', 'cozonacul cu nucă', 'cozonacul cu pește|cozonacul cu ceapă|cozonacul cu sare', '🍞'],
+      ['Ce prăjitură specială se face pe 9 martie?', 'mucenicii', 'tortul de ciocolată|papanașii|clătitele', '🥨'],
+      ['Ce sunt papanașii?', 'gogoși din brânză, cu smântână și dulceață', 'o supă|un fel de sarmale|un dans', '🍩'],
+    ]],
+  ]);
+
+  // =================================================================== 🏅 SPORT ȘI OLIMPISM
+  toateClasele('sport', 'Sporturile', [
+    ['sporturi', 'Sporturi și echipament', [
+      ['Cu ce se joacă tenisul?', 'cu racheta și mingea', 'cu crosa|cu bâta și cu pucul|doar cu mâinile', '🎾'],
+      ['Ce sport se practică pe gheață, cu crosă și puc?', 'hocheiul', 'voleiul|înotul|oina', '🏒'],
+      ['Care este sportul național al României, cu minge și bâtă?', 'oina', 'golful|baseballul|hocheiul', '🏏'],
+      ['Ce purtăm la înot ca să vedem sub apă?', 'ochelari de înot', 'mănuși de box|cască de schi|ochelari de soare', '🏊'],
+      ['Ce sport se practică pe zăpadă, cu clăpari și bețe?', 'schiul', 'boxul|ciclismul|tenisul', '⛷️'],
+    ]],
+    ['reguli', 'Reguli simple', [
+      ['Câți jucători are pe teren o echipă de fotbal?', '11', '5|6|15', '⚽'],
+      ['Câți jucători are pe teren o echipă de baschet?', '5', '11|6|7', '🏀'],
+      ['Câți jucători are pe teren o echipă de volei?', '6', '5|11|4', '🏐'],
+      ['Ce jucător de fotbal are voie să prindă mingea cu mâna (în careu)?', 'portarul', 'atacantul|fundașul|arbitrul', '🧤'],
+      ['Cine are grijă ca regulile să fie respectate la meci?', 'arbitrul', 'suporterii|portarul|antrenorul adversarilor', '🧑‍⚖️'],
+    ]],
+  ]);
+  toateClasele('sport', 'Olimpism', [
+    ['olimpice', 'Jocurile Olimpice', [
+      ['O dată la câți ani au loc Jocurile Olimpice de vară?', '4', '1|2|10', '🏟️'],
+      ['În ce țară au început Jocurile Olimpice, în Antichitate?', 'Grecia', 'Italia|Egipt|China', '🏛️'],
+      ['Câte inele are steagul olimpic?', '5', '3|4|7', '🔵', 'Cele 5 inele unite arată prietenia dintre continente.'],
+      ['Ce medalie primește cel care câștigă locul 1?', 'de aur', 'de argint|de bronz|de lemn', '🥇'],
+      ['Ce se aprinde la deschiderea Jocurilor Olimpice?', 'flacăra olimpică', 'un brad|o lumânare de tort|un far', '🔥'],
+    ]],
+    ['campioni', 'Sportivi români celebri', [
+      ['Ce sportivă a primit prima notă de 10 la gimnastică, la Jocurile Olimpice din 1976?', 'Nadia Comăneci', 'Simona Halep|Cristina Neagu|Lia Manoliu', '🤸'],
+      ['Ce sport practică Simona Halep?', 'tenis', 'gimnastică|înot|fotbal', '🎾'],
+      ['Ce sport a practicat Gheorghe Hagi?', 'fotbal', 'tenis|box|schi', '⚽'],
+      ['Ce sport practică David Popovici?', 'înot', 'handbal|ciclism|scrimă', '🏊'],
+      ['Ce sport a practicat Ivan Patzaichin?', 'canoe', 'tenis de masă|baschet|patinaj', '🛶'],
+    ]],
+  ]);
+  toateClasele('sport', 'Mișcare și sănătate', [
+    ['sanatate', 'Sportul și sănătatea', [
+      ['Ce facem înainte de efort, ca să nu ne accidentăm?', 'încălzirea', 'un pui de somn|o masă mare|nimic', '🤸'],
+      ['Ce bem în timpul sportului?', 'apă', 'suc acidulat|cafea|nimic toată ziua', '💧'],
+      ['Ce înseamnă „fair-play”?', 'joc cinstit, cu respect pentru adversar', 'să câștigi oricum|să te cerți cu arbitrul|să nu dai pasă', '🤝'],
+      ['Ce facem după meci cu echipa adversă?', 'dăm mâna și o felicităm', 'ne certăm|plecăm fără să salutăm|râdem de ei', '🤝'],
+      ['Cât timp e bine să facă un copil mișcare în fiecare zi?', 'cel puțin o oră', 'cinci minute|deloc|o zi pe lună', '⏱️'],
+    ]],
+  ]);
+
+  // =================================================================== 🇫🇷 🇩🇪 LIMBA FRANCEZĂ ȘI LIMBA GERMANĂ
+  /**
+   * Vocabular comun: română = franceză = germană = emoji. Substantivele au articolul hotărât.
+   * Îl folosește și banca-extracurricular.js (window.JOCURI_LIMBI_EXTRA).
+   */
+  const TEME_LIMBI = [
+    ['salut', 'Primii pași', 'Salutul și politețea', 0, 'salut=salut=hallo=👋;bună ziua=bonjour=guten Tag=☀️;bună seara=bonsoir=guten Abend=🌆;noapte bună=bonne nuit=gute Nacht=🌙;la revedere=au revoir=auf Wiedersehen=🖐️;mulțumesc=merci=danke=🙏;te rog=s’il te plaît=bitte;da=oui=ja=✅;nu=non=nein=❌;scuze=pardon=Entschuldigung;bine=bien=gut=👍;Ce mai faci?=Comment ça va ?=Wie geht’s?;Cum te cheamă?=Comment tu t’appelles ?=Wie heißt du?;Mă numesc…=Je m’appelle…=Ich heiße…'],
+    ['culori', 'Primii pași', 'Culorile', 0, 'roșu=rouge=rot=🔴;albastru=bleu=blau=🔵;verde=vert=grün=🟢;galben=jaune=gelb=🟡;negru=noir=schwarz=⚫;alb=blanc=weiß=⚪;portocaliu=orange=orange=🟠;mov=violet=lila=🟣;maro=marron=braun=🟤;roz=rose=rosa=🩷;gri=gris=grau'],
+    ['numere', 'Primii pași', 'Numerele', 0, 'zero=zéro=die Null=0️⃣;unu=un=eins=1️⃣;doi=deux=zwei=2️⃣;trei=trois=drei=3️⃣;patru=quatre=vier=4️⃣;cinci=cinq=fünf=5️⃣;șase=six=sechs=6️⃣;șapte=sept=sieben=7️⃣;opt=huit=acht=8️⃣;nouă=neuf=neun=9️⃣;zece=dix=zehn=🔟;unsprezece=onze=elf;doisprezece=douze=zwölf;douăzeci=vingt=zwanzig'],
+    ['animale', 'Lumea din jur', 'Animalele', 1, 'pisică=le chat=die Katze=🐱;câine=le chien=der Hund=🐶;pasăre=l’oiseau=der Vogel=🐦;pește=le poisson=der Fisch=🐟;vacă=la vache=die Kuh=🐄;cal=le cheval=das Pferd=🐴;porc=le cochon=das Schwein=🐷;rață=le canard=die Ente=🦆;oaie=le mouton=das Schaf=🐑;iepure=le lapin=der Hase=🐰;șoarece=la souris=die Maus=🐭;leu=le lion=der Löwe=🦁;tigru=le tigre=der Tiger=🐯;elefant=l’éléphant=der Elefant=🐘;maimuță=le singe=der Affe=🐒;urs=l’ours=der Bär=🐻;broască=la grenouille=der Frosch=🐸;șarpe=le serpent=die Schlange=🐍;găină=la poule=das Huhn=🐔;albină=l’abeille=die Biene=🐝;fluture=le papillon=der Schmetterling=🦋;vulpe=le renard=der Fuchs=🦊;lup=le loup=der Wolf=🐺;bufniță=la chouette=die Eule=🦉;girafă=la girafe=die Giraffe=🦒'],
+    ['familia', 'Lumea din jur', 'Familia', 1, 'mamă=la mère=die Mutter=👩;tată=le père=der Vater=👨;soră=la sœur=die Schwester=👧;frate=le frère=der Bruder=👦;bunică=la grand-mère=die Großmutter=👵;bunic=le grand-père=der Großvater=👴;bebeluș=le bébé=das Baby=👶;familie=la famille=die Familie=👪;prieten=l’ami=der Freund=🧑‍🤝‍🧑;copil=l’enfant=das Kind=🧒'],
+    ['corpul', 'Lumea din jur', 'Corpul', 1, 'cap=la tête=der Kopf=🙂;ochi=l’œil=das Auge=👁️;ureche=l’oreille=das Ohr=👂;nas=le nez=die Nase=👃;gură=la bouche=der Mund=👄;mână=la main=die Hand=✋;picior=la jambe=das Bein=🦵;dinte=la dent=der Zahn=🦷;deget=le doigt=der Finger=☝️;braț=le bras=der Arm=💪;burtă=le ventre=der Bauch;păr=les cheveux=die Haare=💇'],
+    ['mancare', 'La masă și la școală', 'Fructe și mâncare', 1, 'măr=la pomme=der Apfel=🍎;banană=la banane=die Banane=🍌;pâine=le pain=das Brot=🍞;lapte=le lait=die Milch=🥛;apă=l’eau=das Wasser=💧;brânză=le fromage=der Käse=🧀;ou=l’œuf=das Ei=🥚;prăjitură=le gâteau=der Kuchen=🍰;înghețată=la glace=das Eis=🍦;morcov=la carotte=die Karotte=🥕;roșie=la tomate=die Tomate=🍅;căpșună=la fraise=die Erdbeere=🍓;pară=la poire=die Birne=🍐;lămâie=le citron=die Zitrone=🍋;ciocolată=le chocolat=die Schokolade=🍫;supă=la soupe=die Suppe=🍲;cartof=la pomme de terre=die Kartoffel=🥔;cireașă=la cerise=die Kirsche=🍒;suc=le jus=der Saft=🧃'],
+    ['scoala', 'La masă și la școală', 'La școală', 1, 'carte=le livre=das Buch=📘;pix=le stylo=der Kugelschreiber=🖊️;creion=le crayon=der Bleistift=✏️;riglă=la règle=das Lineal=📏;ghiozdan=le cartable=die Schultasche=🎒;caiet=le cahier=das Heft=📓;foarfecă=les ciseaux=die Schere=✂️;gumă de șters=la gomme=der Radiergummi;școală=l’école=die Schule=🏫;învățătoare=la maîtresse=die Lehrerin=🧑‍🏫;elev=l’élève=der Schüler;tablă=le tableau=die Tafel;clasă=la classe=die Klasse;lipici=la colle=der Kleber;penar=la trousse=das Federmäppchen;masă=la table=der Tisch;scaun=la chaise=der Stuhl=🪑'],
+  ];
+  const VOCAB = TEME_LIMBI.flatMap(([slug, unitate, titlu, substantive, text]) =>
+    text.split(';').map((r) => {
+      const [ro, fr, de, emoji] = r.split('=');
+      return { slug, unitate, titlu, substantive: !!substantive, ro, fr, de, emoji };
+    }),
+  );
+  window.JOCURI_LIMBI_EXTRA = { teme: TEME_LIMBI.map(([slug, unitate, titlu, substantive]) => ({ slug, unitate, titlu, substantive: !!substantive })), vocab: VOCAB };
+
+  const LIMBI = { franceza: ['fr', 'franceză'], germana: ['de', 'germană'] };
+  for (const [materia, [cod, limba]] of Object.entries(LIMBI)) {
+    const unitati = [...new Set(TEME_LIMBI.map((t) => t[1]))];
+    for (const unitate of unitati) {
+      toateClasele(materia, unitate, TEME_LIMBI.filter((t) => t[1] === unitate).map(([slug, , titlu]) => {
+        const cuv = VOCAB.filter((v) => v.slug === slug);
+        const items = cuv.slice(0, 6).map((v, i) => {
+          const alte = cuv.filter((x) => x !== v);
+          const gresite = [1, 2, 3].map((k) => alte[(i + k * 2) % alte.length]);
+          return i % 2 === 0
+            ? [`Cum se spune în ${limba} „${v.ro}”?`, v[cod], gresite.map((x) => x[cod]).join('|'), v.emoji, `„${v.ro}” = „${v[cod]}”.`]
+            : [`Ce înseamnă „${v[cod]}”?`, v.ro, gresite.map((x) => x.ro).join('|'), v.emoji, `„${v[cod]}” = „${v.ro}”.`];
+        });
+        return [slug, titlu, items];
+      }));
+    }
+  }
 })();

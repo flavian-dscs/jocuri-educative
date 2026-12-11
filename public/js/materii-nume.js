@@ -17,6 +17,11 @@ export const NUME_MATERII = {
   ecologie: 'Educație ecologică',
   online: 'Siguranță online',
   cultura: 'Cultură generală',
+  sah: 'Șah',
+  traditii: 'Tradiții românești',
+  sport: 'Sport și olimpism',
+  franceza: 'Limba franceză',
+  germana: 'Limba germană',
 };
 export const numeMaterie = (k) => NUME_MATERII[k] || k;
 

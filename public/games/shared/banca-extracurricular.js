@@ -1,6 +1,7 @@
 /*
  * Domenii extracurriculare (clasele I–IV): educație rutieră, siguranță și prim ajutor, educație financiară,
- * educație ecologică, siguranță online, cultură generală („Știați că?”).
+ * educație ecologică, siguranță online, cultură generală („Știați că?”), șah, tradiții românești,
+ * sport și olimpism, limba franceză, limba germană.
  * Întrebări originale; generatoarele sunt legate de lecțiile din lectii-extracurricular.js.
  */
 (function () {
@@ -590,4 +591,418 @@
     ['Ce mare scaldă țărmul României?', 'Marea Neagră', 'Marea Roșie|Marea Mediterană|Marea Nordului', '🌊'],
     ['Care este cel mai mare animal care trăiește în Carpați?', 'ursul brun', 'vulpea|iepurele|veverița', '🐻'],
   ], lectie(C, 'lumea'));
+  // =================================================================== ♟️ ȘAH PENTRU ÎNCEPĂTORI
+  const SA = 'sah';
+  const COL = 'abcdefgh';
+  const camp = (f, r) => COL[f] + (r + 1);
+  const PIESE = {
+    turnul: { simbol: '♖', dir: [[1, 0], [-1, 0], [0, 1], [0, -1]], lung: true, cum: 'Turnul merge în linie dreaptă, oricâte câmpuri libere.' },
+    nebunul: { simbol: '♗', dir: [[1, 1], [1, -1], [-1, 1], [-1, -1]], lung: true, cum: 'Nebunul merge pe diagonală, oricâte câmpuri libere.' },
+    dama: { simbol: '♕', dir: [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]], lung: true, cum: 'Dama merge drept și pe diagonală, oricâte câmpuri.' },
+    regele: { simbol: '♔', dir: [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]], lung: false, cum: 'Regele merge un singur câmp, în orice direcție.' },
+    calul: { simbol: '♘', dir: [[1, 2], [2, 1], [2, -1], [1, -2], [-1, -2], [-2, -1], [-2, 1], [-1, 2]], lung: false, cum: 'Calul sare în formă de L: 2 câmpuri într-o direcție și 1 în lateral.' },
+  };
+  const pe = (f, r) => f >= 0 && f < 8 && r >= 0 && r < 8;
+  function mutari(piesa, f, r) {
+    if (piesa === 'pionul') return r >= 1 && r <= 6 ? (r === 1 ? [[f, 2], [f, 3]] : [[f, r + 1]]) : [];
+    const p = PIESE[piesa];
+    const rez = [];
+    for (const [df, dr] of p.dir) {
+      let x = f + df;
+      let y = r + dr;
+      while (pe(x, y)) {
+        rez.push([x, y]);
+        if (!p.lung) break;
+        x += df;
+        y += dr;
+      }
+    }
+    return rez;
+  }
+  const NUME_PIESE = [...Object.keys(PIESE), 'pionul'];
+  const simbol = (p) => (p === 'pionul' ? '♙' : PIESE[p].simbol);
+  const cumMerge = (p) => (p === 'pionul' ? 'Pionul alb merge înainte un câmp; de pe rândul 2 poate merge și 2 câmpuri.' : PIESE[p].cum);
+  gen('sa-culoare', SA, 'Tabla de șah', TOATE, (rng) => {
+    const f = range(0, 7, rng);
+    const r = range(0, 7, rng);
+    const inchis = (f + r) % 2 === 0;
+    return ex(SA, 'Tabla de șah', `Ce culoare are câmpul ${camp(f, r)}?`, inchis ? 'închisă (neagră)' : 'deschisă (albă)', ['închisă (neagră)', 'deschisă (albă)'], rng, { visual: '🏁', explicatie: 'a1 este închis; culorile se schimbă la fiecare pas. „Alb la dreapta”: h1 e deschis.' });
+  }, lectie(SA, 'tabla'));
+  gen('sa-coordonate', SA, 'Tabla de șah', TOATE, (rng) => {
+    const f = range(0, 7, rng);
+    const r = range(0, 7, rng);
+    if (rng() < 0.5) return ex(SA, 'Tabla de șah', `Pe ce coloană se află câmpul ${camp(f, r)}?`, `coloana ${COL[f]}`, [...COL].map((c) => `coloana ${c}`), rng, { visual: '🔤' });
+    return ex(SA, 'Tabla de șah', `Pe ce rând se află câmpul ${camp(f, r)}?`, `rândul ${r + 1}`, [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `rândul ${n}`), rng, { visual: '🔢' });
+  }, lectie(SA, 'tabla'));
+  for (const piesa of NUME_PIESE) {
+    gen(`sa-muta-${piesa.slice(0, 4)}`, SA, 'Cum se mută piesele', TOATE, (rng) => {
+      let f;
+      let r;
+      let legal;
+      do {
+        f = range(0, 7, rng);
+        r = range(0, 7, rng);
+        legal = mutari(piesa, f, r);
+      } while (!legal.length);
+      const chei = new Set(legal.map(([x, y]) => camp(x, y)));
+      const ilegale = [];
+      for (let x = 0; x < 8; x++) for (let y = 0; y < 8; y++) if ((x !== f || y !== r) && !chei.has(camp(x, y))) ilegale.push([x, y, Math.max(Math.abs(x - f), Math.abs(y - r))]);
+      ilegale.sort((a, b) => a[2] - b[2]);
+      const aproape = ilegale.slice(0, 12).map(([x, y]) => camp(x, y));
+      const [cx, cy] = pick(rng, legal);
+      const cine = piesa === 'pionul' ? 'pionul alb' : piesa;
+      return ex(SA, 'Cum se mută piesele', `Pe tabla goală, ${cine} de pe ${camp(f, r)} poate muta pe câmpul:`, camp(cx, cy), sample(rng, aproape, 3), rng, { visual: simbol(piesa), explicatie: cumMerge(piesa) });
+    }, lectie(SA, ['turnul', 'nebunul', 'pionul'].includes(piesa) ? 'mutari-1' : 'mutari-2'));
+  }
+  gen('sa-cate-mutari', SA, 'Cum se mută piesele', [2, 3, 4], (rng) => {
+    const piesa = pick(rng, Object.keys(PIESE));
+    const f = range(0, 7, rng);
+    const r = range(0, 7, rng);
+    const n = mutari(piesa, f, r).length;
+    return ex(SA, 'Cum se mută piesele', `Pe tabla goală, pe câte câmpuri poate muta ${piesa} de pe ${camp(f, r)}?`, n, [n - 2, n - 1, n + 1, n + 2, n + 3].filter((x) => x > 0), rng, { visual: PIESE[piesa].simbol, explicatie: PIESE[piesa].cum });
+  }, lectie(SA, 'mutari-2'));
+  const START = [['regele', 'e'], ['dama', 'd'], ['turnul', 'a'], ['turnul', 'h'], ['calul', 'b'], ['calul', 'g'], ['nebunul', 'c'], ['nebunul', 'f']];
+  gen('sa-start', SA, 'Piesele de șah', TOATE, (rng) => {
+    const alb = rng() < 0.5;
+    const rand = alb ? 1 : 8;
+    const [piesa, c] = pick(rng, START);
+    if (rng() < 0.5) {
+      const corecte = START.filter(([p]) => p === piesa).map(([, x]) => x + rand);
+      return ex(SA, 'Piesele de șah', `Pe ce câmp stă la începutul partidei ${piesa} ${alb ? 'alb' : 'negru'}?`, c + rand, [...COL].map((x) => x + rand).filter((x) => !corecte.includes(x)).concat([c + (alb ? 8 : 1)]), rng, { visual: simbol(piesa), explicatie: 'Piesele albe stau pe rândul 1, cele negre pe rândul 8. Dama stă pe câmpul de culoarea ei.' });
+    }
+    return ex(SA, 'Piesele de șah', `Ce piesă ${alb ? 'albă' : 'neagră'} stă la începutul partidei pe câmpul ${c + rand}?`, piesa, ['regele', 'dama', 'turnul', 'calul', 'nebunul', 'pionul'], rng, { visual: '♟️' });
+  }, lectie(SA, 'piesele'));
+  const VALORI = { pionul: 1, calul: 3, nebunul: 3, turnul: 5, dama: 9 };
+  gen('sa-valori', SA, 'Piesele de șah', TOATE, (rng, grade) => {
+    const piese = Object.keys(VALORI);
+    if (grade <= 2 || rng() < 0.4) {
+      const p = pick(rng, piese);
+      return ex(SA, 'Piesele de șah', `Câți pioni valorează ${p}?`, VALORI[p], [1, 3, 5, 9, 2], rng, { visual: simbol(p), explicatie: 'Pion 1, cal 3, nebun 3, turn 5, damă 9.' });
+    }
+    const a = pick(rng, piese);
+    const b = pick(rng, piese.filter((x) => x !== a));
+    const k = range(1, grade === 3 ? 2 : 3, rng);
+    const v = VALORI[a] + k * VALORI[b];
+    return ex(SA, 'Piesele de șah', `Cât valorează împreună ${a} și ${k === 1 ? '' : `${k} × `}${b} (în pioni)?`, v, [v - 1, v + 1, v + 2, v - 2, v + 3].filter((x) => x > 0), rng, { visual: '♟️', explicatie: `${VALORI[a]} + ${k} × ${VALORI[b]} = ${v}. Pion 1, cal 3, nebun 3, turn 5, damă 9.` });
+  }, lectie(SA, 'speciale'));
+  qa('sa-reguli', SA, 'Regulile șahului', TOATE, [
+    ['Ce înseamnă „șah”?', 'regele este atacat', 'partida s-a terminat|e remiză|ai câștigat', '⚠️'],
+    ['Ce înseamnă „șah mat”?', 'regele e atacat și nu mai poate scăpa', 'regele e în colț|e egalitate|ai pierdut un pion', '🏆'],
+    ['Cum se numește egalitatea în șah?', 'remiză', 'mat|rocadă|pat de pion', '🤝'],
+    ['Ce este patul?', 'nu ești în șah, dar nu mai ai nicio mutare', 'șah mat cu dama|o mutare a calului|o piesă nouă', '🤝'],
+    ['Cum se termină o partidă cu pat?', 'remiză', 'câștigă albul|câștigă negrul|se reia de la început', '🤝'],
+    ['Ce piese participă la rocadă?', 'regele și un turn', 'calul și nebunul|dama și un pion|doi pioni', '🏰'],
+    ['În ce piesă se transformă de obicei pionul ajuns pe ultimul rând?', 'în damă', 'în rege|în alt pion|în nimic', '♕'],
+    ['În ce piesă NU se poate transforma pionul?', 'în rege', 'în damă|în cal|în turn', '♙'],
+    ['Pionul se poate mișca înapoi?', 'nu, niciodată', 'da, oricând|doar la final|doar cu un câmp', '♙'],
+    ['Pe ce culoare stă dama albă la începutul partidei?', 'pe câmp alb (d1)', 'pe câmp negru (e1)|pe a1|pe h8', '♕', 'Regula: dama stă pe culoarea ei.'],
+    ['Ce faci dacă ai atins o piesă a ta (regula „piesă atinsă”)?', 'trebuie să muți piesa atinsă, dacă se poate', 'poți muta alta oricând|pierzi partida|o scoți din joc', '✋'],
+    ['Ce piesă își schimbă culoarea câmpului la fiecare mutare?', 'calul', 'nebunul|turnul|regele', '♘'],
+    ['Câte cai are fiecare jucător la început?', '2', '1|4|8', '♘'],
+    ['Câte dame are fiecare jucător la început?', '1', '2|4|0', '♕'],
+    ['Câte piese sunt în total pe tablă la începutul partidei?', '32', '16|64|24', '♟️'],
+    ['Pe ce rând stau pionii albi la început?', 'pe rândul 2', 'pe rândul 1|pe rândul 7|pe rândul 4', '♙'],
+    ['Pe ce rând stau pionii negri la început?', 'pe rândul 7', 'pe rândul 8|pe rândul 2|pe rândul 5', '♟️'],
+    ['Cu ce se măsoară timpul fiecărui jucător la concursuri?', 'cu ceasul de șah', 'cu clepsidra de nisip|cu termometrul|cu rigla', '⏱️'],
+    ['Ce faci la începutul și la sfârșitul partidei?', 'dai mâna cu adversarul', 'pleci fără să saluți|ascunzi piesele|râzi de adversar', '🤝'],
+    ['Ce literă folosim pentru rege când notăm mutările în română?', 'R', 'D|T|C', '♔'],
+    ['Ce literă folosim pentru cal când notăm mutările în română?', 'C', 'R|N|T', '♘'],
+    ['Ce literă folosim pentru turn când notăm mutările în română?', 'T', 'R|D|N', '♖'],
+  ], lectie(SA, 'reguli'));
+  potrivire('pt-sah', SA, 'Piesele de șah', TOATE, [
+    ['♔ regele', 'un câmp, în orice direcție'], ['♕ dama', 'drept și pe diagonală, oricât'], ['♖ turnul', 'în linie dreaptă, oricât'], ['♗ nebunul', 'pe diagonală, oricât'], ['♘ calul', 'în formă de L, sărind'], ['♙ pionul', 'înainte, câte un câmp'],
+  ], lectie(SA, 'mutari-2'), { coloane: ['Piesa', 'Cum se mută'] });
+
+  // =================================================================== 🎭 TRADIȚII ȘI OBICEIURI ROMÂNEȘTI
+  const T = 'traditii';
+  const DATE = [
+    ['Mica Unire (Hora Unirii)', '24 ianuarie'], ['Boboteaza', '6 ianuarie'], ['Sfântul Ion', '7 ianuarie'], ['Dragobetele', '24 februarie'], ['Mărțișorul', '1 martie'], ['Mucenicii', '9 martie'],
+    ['Ziua Copilului', '1 iunie'], ['Sânzienele și Ziua Iei', '24 iunie'], ['Sfântul Andrei', '30 noiembrie'], ['Ziua Națională a României', '1 decembrie'], ['Moș Nicolae', '6 decembrie'], ['Crăciunul', '25 decembrie'], ['Anul Nou', '1 ianuarie'], ['Ziua Limbii Române', '31 august'],
+  ];
+  gen('tr-date', T, 'Sărbătorile anului', TOATE, (rng) => {
+    const [n, d] = pick(rng, DATE);
+    if (rng() < 0.5) return ex(T, 'Sărbătorile anului', `Când sărbătorim ${n}?`, d, DATE.map((x) => x[1]), rng, { visual: '📅' });
+    return ex(T, 'Sărbătorile anului', `Ce sărbătorim pe ${d}?`, n, DATE.map((x) => x[0]), rng, { visual: '📅' });
+  }, [...lectie(T, 'iarna'), ...lectie(T, 'primavara-vara')]);
+  const OBICEIURI = {
+    'Crăciun': ['colindele', 'bradul împodobit', 'Steaua purtată de colindători', 'sarmalele și cozonacul', 'vizita lui Moș Crăciun'],
+    'Anul Nou': ['Plugușorul', 'Sorcova', 'Capra și Ursul', 'măștile populare', 'urarea „La mulți ani!”'],
+    'Paște': ['ouăle roșii', 'ciocnitul ouălor', 'pasca', 'drobul de miel', 'salutul „Hristos a înviat!”'],
+    'Mărțișor': ['șnurul alb-roșu', 'mărțișorul purtat în piept', 'ghioceii dăruiți', 'Baba Dochia și zilele babelor'],
+    'Moș Nicolae': ['ghetuțele curate la fereastră', 'dulciurile primite în ghete', 'nuielușa pentru cei neascultători'],
+    'Bobotează': ['sfințirea apei', 'crucea aruncată în apă', 'agheasma'],
+    'Sânziene': ['coronițele de flori galbene', 'florile de sânziene', 'ziua iei'],
+    'Florii': ['ramurile de salcie', 'mâțișoarele sfințite'],
+    'Sfântul Andrei': ['usturoiul pus la ferestre', 'grâul pus la încolțit'],
+  };
+  dubla('tr-obiceiuri', T, 'Sărbătorile anului', TOATE, OBICEIURI, [...lectie(T, 'iarna'), ...lectie(T, 'primavara-vara')], { intrebare: (x) => `De ce sărbătoare ține obiceiul: ${x}?`, inversa: (g) => `Ce obicei ține de ${g}?`, visual: '🎉' });
+  const ANOTIMP = {
+    iarna: ['Crăciunul', 'Anul Nou', 'Boboteaza', 'Moș Nicolae', 'Ziua Națională (1 Decembrie)', 'Mica Unire (24 ianuarie)', 'Sfântul Ion'],
+    primăvara: ['Mărțișorul', 'Dragobetele', 'Mucenicii', 'Floriile', 'Paștele', 'Ziua Femeii (8 martie)'],
+    vara: ['Sânzienele', 'Ziua Iei', 'Ziua Copilului', 'Rusaliile', 'Ziua Limbii Române'],
+    toamna: ['culesul viilor', 'Ziua Recoltei', 'Sfântul Andrei', 'Sfântul Dumitru', 'culesul porumbului'],
+  };
+  dubla('tr-anotimp', T, 'Sărbătorile anului', TOATE, ANOTIMP, [...lectie(T, 'iarna'), ...lectie(T, 'primavara-vara')], { intrebare: (x) => `În ce anotimp are loc: ${x}?`, eticheta: (g) => g, inversa: (g) => `Ce sărbătoare sau obicei are loc ${g}?`, visual: '🗓️' });
+  const PORT = {
+    'pe cap': ['căciula de blană', 'clopul', 'basmaua (năframa)', 'pălăria de paie', 'cununa de flori'],
+    'pe corp': ['ia', 'cămașa bărbătească', 'cojocul', 'pieptarul', 'catrința (fota)', 'brâul', 'traista (pe umăr)'],
+    'în picioare': ['opincile', 'cizmele', 'ițarii', 'obielele', 'ciorapii de lână'],
+  };
+  dubla('tr-port', T, 'Portul popular', TOATE, PORT, lectie(T, 'port'), { intrebare: (x) => `Unde se poartă: ${x}?`, inversa: (g) => `Ce piesă din portul popular se poartă ${g}?`, visual: '👚' });
+  const MATERIAL = {
+    'lut (argilă)': ['oalele', 'ulcioarele', 'farfuriile de Horezu', 'cănile pictate'],
+    'lemn': ['porțile maramureșene', 'lingurile sculptate', 'bisericile de lemn', 'fluierele', 'troițele'],
+    'lână': ['covoarele', 'cergile', 'ciorapii groși', 'catrințele'],
+    'nuiele (răchită)': ['coșurile împletite', 'gardurile de nuiele', 'coșarcele'],
+    'piele': ['opincile', 'cojoacele', 'pieptarele', 'curelele'],
+  };
+  dubla('tr-material', T, 'Meșteșuguri', TOATE, MATERIAL, lectie(T, 'mestesuguri'), { intrebare: (x) => `Din ce material se fac ${x}?`, inversa: (g) => `Ce se face din ${g}?`, visual: '🛠️' });
+  const REGIUNI = {
+    Maramureș: ['porțile de lemn sculptate', 'Cimitirul Vesel de la Săpânța', 'bisericile de lemn cu turle înalte', 'clopul purtat de bărbați', 'Mocănița de pe Valea Vaserului'],
+    Bucovina: ['mănăstirea Voroneț', 'ouăle încondeiate', 'mănăstirile pictate pe dinafară', 'mănăstirea Sucevița'],
+    Dobrogea: ['Delta Dunării', 'litoralul Mării Negre', 'cetatea Histria', 'Constanța'],
+    Oltenia: ['ceramica de Horezu', 'covoarele oltenești', 'Târgu Jiu și operele lui Brâncuși', 'Craiova'],
+    Transilvania: ['Castelul Bran', 'bisericile fortificate săsești', 'Sibiu', 'Cluj-Napoca'],
+    Muntenia: ['București', 'Palatul Parlamentului', 'Ploiești', 'Snagov'],
+    Moldova: ['Iași și Palatul Culturii', 'casa lui Ion Creangă de la Humulești', 'Cetatea Neamțului', 'Piatra Neamț'],
+    Banat: ['Timișoara', 'Cazanele Dunării', 'Reșița'],
+    Crișana: ['Oradea', 'Peștera Urșilor', 'băile Felix'],
+  };
+  dubla('tr-regiuni', T, 'Regiunile țării', [2, 3, 4], REGIUNI, lectie(T, 'regiuni'), { intrebare: (x) => `În ce regiune se află: ${x}?`, inversa: (g) => `Ce găsim în ${g}?`, visual: '🗺️' });
+  qa('tr-regiuni-mici', T, 'Regiunile țării', [1], [
+    ['Unde sunt porțile de lemn sculptate?', 'în Maramureș', 'la mare|în Delta Dunării|în București', '🚪'],
+    ['Unde este Delta Dunării?', 'în Dobrogea', 'în Maramureș|în Banat|în Bucovina', '🦢'],
+    ['Unde sunt mănăstirile pictate pe dinafară?', 'în Bucovina', 'în Dobrogea|în Oltenia|în Banat', '⛪'],
+    ['Unde se face ceramica de Horezu?', 'în Oltenia', 'în Maramureș|în Dobrogea|în Moldova', '🏺'],
+    ['Unde este Cimitirul Vesel?', 'la Săpânța, în Maramureș', 'la Constanța|la Iași|la Timișoara', '✝️'],
+    ['Unde este Castelul Bran?', 'în Transilvania', 'în Dobrogea|în Oltenia|la mare', '🏰'],
+    ['Unde este Palatul Culturii?', 'la Iași, în Moldova', 'la Oradea|la Craiova|la Constanța', '🏛️'],
+    ['Unde este casa lui Ion Creangă?', 'la Humulești, în Moldova', 'la Săpânța|la Timișoara|la Constanța', '🏡'],
+  ], lectie(T, 'regiuni'));
+  const INSTRUMENTE = {
+    'de suflat': ['naiul', 'fluierul', 'buciumul', 'cimpoiul', 'taragotul', 'ocarina', 'trompeta'],
+    'cu coarde': ['vioara', 'cobza', 'țambalul', 'contrabasul', 'chitara'],
+    'de percuție (lovite)': ['toba', 'tobele mari', 'toaca', 'clopoțeii'],
+  };
+  dubla('tr-instrumente', T, 'Cântece și dansuri', TOATE, INSTRUMENTE, lectie(T, 'muzica-dansuri'), { intrebare: (x) => `Ce fel de instrument este ${x}?`, inversa: (g) => `Care este un instrument ${g}?`, visual: '🎶' });
+  const MANCARE = {
+    'de Crăciun': ['sarmalele', 'cozonacul', 'piftia', 'cârnații de casă', 'tobă'],
+    'de Paște': ['ouăle roșii', 'pasca', 'drobul de miel', 'friptura de miel'],
+    'pe 9 martie': ['mucenicii'],
+    'în fiecare zi, la țară': ['mămăliga', 'ciorba', 'brânza de oaie', 'plăcinta', 'iahnia de fasole'],
+  };
+  dubla('tr-mancare', T, 'Bucătăria tradițională', TOATE, MANCARE, lectie(T, 'bucatarie'), { intrebare: (x) => `Când se mănâncă mai ales ${x}?`, inversa: (g) => `Ce se pregătește ${g}?`, visual: '🍲' });
+  qa('tr-qa', T, 'Tradiții', TOATE, [
+    ['Ce dans popular se joacă în cerc, ținându-ne de mână?', 'hora', 'valsul|tangoul|baletul', '💃'],
+    ['Ce dans popular este foarte rapid?', 'sârba', 'valsul|doina|colinda', '💃'],
+    ['Ce dans ritual se joacă de Rusalii?', 'călușul', 'valsul|hora miresei|tangoul', '🔔'],
+    ['Cine este cunoscut în toată lumea pentru cântecele la nai?', 'Gheorghe Zamfir', 'Ion Creangă|Nadia Comăneci|Aurel Vlaicu', '🎶'],
+    ['Ce instrument se cântă lovind coardele cu două ciocănele?', 'țambalul', 'naiul|vioara|fluierul', '🎶'],
+    ['Ce este doina?', 'un cântec popular de dor și jale', 'o mâncare|un dans rapid|o haină', '🎵'],
+    ['Ce este Plugușorul?', 'o urare de Anul Nou, cu clopoței și bici', 'un cântec de leagăn|un dans de vară|o prăjitură', '🔔'],
+    ['Ce sunt mărțișoarele?', 'mici obiecte legate cu șnur alb-roșu', 'ouă vopsite|coronițe de sânziene|colinde', '🎀'],
+    ['Ce face Baba Dochia, în legendă?', 'urcă la munte cu oile și își leapădă cojoacele', 'împodobește bradul|vopsește ouă|cântă la nai', '👵'],
+    ['Ce animale se joacă de Anul Nou, cu oameni mascați?', 'Capra și Ursul', 'Lupul și Vulpea|Calul și Câinele|Leul și Tigrul', '🐐'],
+    ['Ce instrument de lemn bat călugării la mănăstire?', 'toaca', 'toba|naiul|vioara', '🪵'],
+    ['Ce sunt colindătorii?', 'copii sau tineri care umblă cu colinde', 'pescari|negustori|soldați', '🎄'],
+    ['Ce este ia?', 'cămașa populară cusută', 'o mâncare|un instrument|un dans', '👚'],
+    ['De ce se numește Cimitirul de la Săpânța „vesel”?', 'are cruci colorate cu versuri amuzante', 'acolo se fac petreceri|e în parc de distracții|are tobogane', '✝️'],
+    ['Ce culoare faimoasă are mănăstirea Voroneț?', 'albastru de Voroneț', 'roșu de Voroneț|verde de Voroneț|galben de Voroneț', '⛪'],
+    ['Ce sunt ouăle încondeiate?', 'ouă decorate cu modele fine', 'ouă fierte simplu|ouă de ciocolată|ouă de dinozaur', '🥚'],
+    ['Cine a sculptat Coloana fără sfârșit de la Târgu Jiu?', 'Constantin Brâncuși', 'Ion Creangă|George Enescu|Mihai Eminescu', '🗿'],
+    ['Ce compozitor român a scris Rapsodiile române?', 'George Enescu', 'Gheorghe Hagi|Ion Creangă|Aurel Vlaicu', '🎻'],
+    ['Ce facem cu ouăle roșii de Paște?', 'le ciocnim', 'le aruncăm|le plantăm|le punem la fereastră', '🥚'],
+    ['Cine aduce daruri în ghetuțe?', 'Moș Nicolae', 'Baba Dochia|Iepurașul de Paște|Moș Martin', '👢'],
+    ['Ce se pune în casă de Crăciun și se împodobește?', 'bradul', 'salcia|bradul de plastic al vecinului|stejarul', '🎄'],
+    ['Ce sărbătorim pe 24 februarie, la români?', 'Dragobetele, ziua iubirii', 'Ziua Copilului|Crăciunul|Boboteaza', '💕'],
+    ['Ce aducem acasă de Florii?', 'ramuri de salcie (mâțișori)', 'brazi|ghiocei de plastic|ouă roșii', '🌿'],
+    ['Ce sunt mucenicii?', 'colăcei în formă de 8, cu miere și nucă', 'oameni care cântă|dansuri populare|haine de iarnă', '🥨'],
+    ['Ce culori are steagul României?', 'roșu, galben și albastru', 'alb și roșu|verde și galben|negru și alb', '🇷🇴'],
+    ['Ce dans se joacă de Ziua Unirii, pe 24 ianuarie?', 'Hora Unirii', 'valsul|tangoul|călușul', '💃'],
+    ['Ce este traista?', 'o geantă țesută, purtată pe umăr', 'o pălărie|o mâncare|un instrument', '👜'],
+    ['Ce este cojocul?', 'o haină groasă din piele de oaie', 'o pălărie de vară|o farfurie|un dans', '🧥'],
+    ['Ce sunt opincile?', 'încălțăminte veche din piele', 'mănuși|pălării|farfurii', '👞'],
+    ['Ce este căciula?', 'o pălărie groasă de iarnă, din blană', 'o haină de vară|un instrument|o prăjitură', '🧢'],
+    ['Ce este olarul?', 'meșterul care face vase din lut', 'cel care face pâine|cel care repară mașini|cel care pescuiește', '🏺'],
+    ['Ce face un țesător?', 'țese covoare și pânză', 'face vase din lut|construiește case|repară pantofi', '🧶'],
+    ['Ce este roata olarului?', 'unealta pe care se modelează vasele de lut', 'o roată de car|un joc|o roată de bicicletă', '🏺'],
+    ['Ce este mămăliga?', 'o mâncare din făină de porumb', 'o prăjitură cu ciocolată|o supă de pește|un dans', '🌽'],
+    ['Ce este cozonacul?', 'un fel de pâine dulce, cu nucă sau rahat', 'o supă|o salată|o băutură', '🍞'],
+    ['Ce sunt sarmalele?', 'foi de varză umplute cu carne și orez', 'gogoși|clătite|biscuiți', '🥬'],
+    ['Ce sunt colindele?', 'cântece de Crăciun', 'cântece de leagăn|dansuri de vară|ghicitori', '🎄'],
+    ['Ce aduce Moș Crăciun?', 'cadouri', 'ouă roșii|mărțișoare|ghiocei', '🎅'],
+    ['Ce flori dăruim primăvara, odată cu mărțișorul?', 'ghiocei', 'crizanteme|flori de sânziene|trandafiri de iarnă', '🌱'],
+    ['Ce poartă colindătorii cu „Steaua”?', 'o stea mare, împodobită, pe un băț', 'o minge|o lanternă|o umbrelă', '⭐'],
+  ], [...lectie(T, 'muzica-dansuri'), ...lectie(T, 'primavara-vara')]);
+  potrivire('pt-traditii', T, 'Tradiții', TOATE, [
+    ['Mărțișorul', '1 martie'], ['Crăciunul', '25 decembrie'], ['Ziua Națională', '1 decembrie'], ['Moș Nicolae', '6 decembrie'], ['Boboteaza', '6 ianuarie'], ['Sânzienele', '24 iunie'], ['Mucenicii', '9 martie'], ['Dragobetele', '24 februarie'], ['Sfântul Andrei', '30 noiembrie'],
+  ], lectie(T, 'iarna'), { coloane: ['Sărbătoarea', 'Data'] });
+
+  // =================================================================== 🏅 SPORT ȘI OLIMPISM
+  const SP = 'sport';
+  const SPORTURI = {
+    'cu mingea': ['fotbalul', 'baschetul', 'voleiul', 'handbalul', 'tenisul', 'rugbyul', 'oina', 'tenisul de masă', 'golful'],
+    'în apă': ['înotul', 'canotajul', 'caiac-canoe', 'polo pe apă', 'săriturile în apă', 'surfingul', 'înotul sincron'],
+    'pe zăpadă și gheață': ['schiul', 'patinajul', 'hocheiul pe gheață', 'bobul', 'sania', 'biatlonul', 'snowboardul', 'curlingul'],
+    'de luptă': ['boxul', 'judo', 'karate', 'luptele', 'scrima', 'taekwondo'],
+  };
+  dubla('sp-tip', SP, 'Sporturi', TOATE, SPORTURI, lectie(SP, 'sporturi'), { intrebare: (x) => `Ce fel de sport este ${x}?`, eticheta: (g) => `sport ${g}`, inversa: (g) => `Care este un sport ${g}?`, visual: '🏅' });
+  const ECHIP = [
+    ['tenis', 'racheta', '🎾'], ['hochei', 'crosa și pucul', '🏒'], ['box', 'mănușile de box', '🥊'], ['schi', 'schiurile și bețele', '⛷️'], ['înot', 'ochelarii și casca de înot', '🏊'], ['scrimă', 'floreta (spada)', '🤺'],
+    ['golf', 'crosa de golf', '⛳'], ['baschet', 'coșul și mingea portocalie', '🏀'], ['volei', 'fileul înalt', '🏐'], ['ciclism', 'bicicleta', '🚴'], ['tir cu arcul', 'arcul și săgețile', '🏹'], ['badminton', 'fluturașul (volanul)', '🏸'],
+    ['patinaj', 'patinele', '⛸️'], ['oină', 'bâta și mingea mică', '🏏'], ['canotaj', 'barca și vâslele', '🚣'], ['fotbal', 'poarta și mingea', '⚽'], ['alpinism', 'coarda și pioletul', '🧗'], ['gimnastică', 'bârna și paralelele', '🤸'],
+  ];
+  gen('sp-echipament', SP, 'Sporturi', TOATE, (rng) => {
+    const [s, o, e] = pick(rng, ECHIP);
+    const alte = ECHIP.filter((x) => x[0] !== s);
+    if (rng() < 0.5) return ex(SP, 'Sporturi', `Ce folosim la ${s}?`, o, sample(rng, alte, 3).map((x) => x[1]), rng, { visual: e });
+    return ex(SP, 'Sporturi', `La ce sport folosim ${o}?`, s, sample(rng, alte, 3).map((x) => x[0]), rng, { visual: e });
+  }, lectie(SP, 'sporturi'));
+  const ECHIPE = [['fotbal', 11, '⚽'], ['baschet', 5, '🏀'], ['volei', 6, '🏐'], ['handbal', 7, '🤾'], ['rugby', 15, '🏉'], ['polo pe apă', 7, '🤽'], ['hochei pe gheață', 6, '🏒'], ['oină', 11, '🏏']];
+  gen('sp-jucatori', SP, 'Reguli simple', TOATE, (rng, grade) => {
+    const [s, n, e] = pick(rng, ECHIPE);
+    if (grade <= 1 || rng() < 0.4) return ex(SP, 'Reguli simple', `Câți jucători are pe teren o echipă de ${s}?`, n, [5, 6, 7, 11, 15].filter((x) => x !== n), rng, { visual: e });
+    const k = grade === 2 ? 2 : range(2, 4, rng);
+    return ex(SP, 'Reguli simple', k === 2 ? `O echipă de ${s} are ${n} jucători pe teren. Câți jucători sunt pe teren la un meci (două echipe)?` : `La un turneu de ${s} vin ${k} echipe, fiecare cu ${n} jucători pe teren. Câți jucători sunt în total?`, k * n, [k * n + 1, k * n - 1, k * n + n, k * n - n, k + n].filter((x) => x > 0 && x !== k * n), rng, { visual: e, explicatie: `${k} × ${n} = ${k * n}.` });
+  }, lectie(SP, 'reguli'));
+  gen('sp-scor', SP, 'Reguli simple', TOATE, (rng, grade) => {
+    if (grade >= 3 && rng() < 0.5) {
+      const a = range(2, grade === 3 ? 6 : 12, rng);
+      const b = range(1, grade === 3 ? 4 : 8, rng);
+      const t = 2 * a + 3 * b;
+      return ex(SP, 'Reguli simple', `La baschet, o echipă a reușit ${a} coșuri de 2 puncte și ${b} coșuri de 3 puncte. Câte puncte are?`, t, [t + 1, t - 1, t + 2, 2 * a + 2 * b, 3 * a + 2 * b].filter((x) => x !== t && x > 0), rng, { visual: '🏀', explicatie: `${a} × 2 + ${b} × 3 = ${2 * a} + ${3 * b} = ${t}.` });
+    }
+    const max = grade <= 1 ? 10 : grade === 2 ? 20 : 40;
+    const joc = max <= 10 ? '' : 'La handbal, ';
+    if (rng() < 0.4) {
+      const b = range(0, max - 1, rng);
+      const a = range(b + 1, max, rng);
+      return ex(SP, 'Reguli simple', `${joc}${joc ? 'e' : 'E'}chipa noastră a marcat ${a} goluri, iar adversarii ${b}. Cu câte goluri am câștigat?`, a - b, [a - b + 1, a - b - 1, a - b + 2, a + b].filter((x) => x > 0 && x !== a - b), rng, { visual: '⚽', explicatie: `${a} − ${b} = ${a - b}.` });
+    }
+    const a = range(0, grade <= 1 ? 5 : max / 2, rng);
+    const b = range(0, grade <= 1 ? 10 - a : max / 2, rng);
+    return ex(SP, 'Reguli simple', `${joc}${joc ? 'o' : 'O'} echipă a marcat ${a} goluri în prima repriză și ${b} în a doua. Câte goluri a marcat în total?`, a + b, [a + b + 1, a + b - 1, a + b + 2, Math.abs(a - b)].filter((x) => x >= 0 && x !== a + b), rng, { visual: '⚽', explicatie: `${a} + ${b} = ${a + b}.` });
+  }, lectie(SP, 'reguli'));
+  gen('sp-olimpiada', SP, 'Jocurile Olimpice', [3, 4], (rng) => {
+    const an = 1900 + 4 * range(10, 40, rng);
+    const k = range(1, 3, rng);
+    return ex(SP, 'Jocurile Olimpice', `O competiție are loc o dată la 4 ani. Dacă a avut loc în ${an}, în ce an va avea loc a ${k === 1 ? 'următoarea' : k === 2 ? 'doua ediție după ea' : 'treia ediție după ea'}?`, an + 4 * k, [an + 4 * k + 1, an + 4 * k - 4, an + 4 * k + 4, an + k, an + 2 * k].filter((x) => x !== an + 4 * k), rng, { visual: '🏟️', explicatie: `${an} + ${k} × 4 = ${an + 4 * k}.` });
+  }, lectie(SP, 'olimpice'));
+  const CAMPIONI = {
+    gimnastică: ['Nadia Comăneci', 'Andreea Răducan', 'Cătălina Ponor', 'Sandra Izbașa', 'Ecaterina Szabo', 'Larisa Iordache'],
+    tenis: ['Simona Halep', 'Ilie Năstase', 'Ion Țiriac', 'Virginia Ruzici'],
+    fotbal: ['Gheorghe Hagi', 'Gheorghe Popescu', 'Dan Petrescu', 'Adrian Mutu'],
+    înot: ['David Popovici', 'Camelia Potec', 'Diana Mocanu', 'Răzvan Florea'],
+    atletism: ['Gabriela Szabo', 'Iolanda Balaș', 'Lia Manoliu', 'Maricica Puică'],
+    'canotaj și caiac-canoe': ['Elisabeta Lipă', 'Ivan Patzaichin', 'Georgeta Damian', 'Doina Ignat'],
+    'handbal': ['Cristina Neagu', 'Ștefan Birtalan', 'Gheorghe Gruia'],
+    scrimă: ['Ana Maria Popescu (Brânză)', 'Mihai Covaliu', 'Laura Badea'],
+  };
+  dubla('sp-campioni', SP, 'Sportivi români celebri', TOATE, CAMPIONI, lectie(SP, 'campioni'), { intrebare: (x) => `Ce sport a practicat (sau practică) ${x}?`, inversa: (g) => `Ce sportiv român este cunoscut la ${g}?`, visual: '🇷🇴' });
+  qa('sp-olimp', SP, 'Jocurile Olimpice', TOATE, [
+    ['Ce medalie primește locul 2?', 'de argint', 'de aur|de bronz|de cupru', '🥈'],
+    ['Ce medalie primește locul 3?', 'de bronz', 'de aur|de argint|de fier', '🥉'],
+    ['Ce medalie primește locul 1?', 'de aur', 'de argint|de bronz|de lemn', '🥇'],
+    ['Câte inele are simbolul olimpic?', '5', '4|6|3', '⭕'],
+    ['Ce culoare NU are niciun inel olimpic?', 'portocaliu', 'albastru|galben|verde', '⭕', 'Inelele sunt albastru, galben, negru, verde și roșu, pe fond alb.'],
+    ['Ce reprezintă cele 5 inele olimpice unite?', 'prietenia dintre continente', 'cinci sporturi|cinci medalii|cinci orașe', '⭕'],
+    ['În ce oraș grecesc au început Jocurile Olimpice antice?', 'Olympia', 'Roma|Paris|Londra', '🏛️'],
+    ['Unde au avut loc primele Jocuri Olimpice moderne, în 1896?', 'la Atena', 'la Paris|la București|la Tokyo', '🏛️'],
+    ['În ce an a primit Nadia Comăneci primul 10?', '1976', '1896|2000|1990', '🤸'],
+    ['Ce motto au Jocurile Olimpice?', '„Mai repede, mai sus, mai puternic”', '„Câștigă oricum”|„Primul și ultimul”|„Doar aurul contează”', '🏟️'],
+    ['Cum se numesc Jocurile pentru sportivii cu dizabilități?', 'Jocurile Paralimpice', 'Jocurile Mici|Jocurile de Iarnă|Jocurile Școlare', '♿'],
+    ['Ce se aprinde în Grecia și e purtat până la stadionul olimpic?', 'flacăra olimpică', 'un brad|un far|un artificiu', '🔥'],
+    ['La ce sport a primit Simona Halep titlul de la Wimbledon?', 'tenis', 'golf|înot|ciclism', '🎾'],
+    ['Ce probă a câștigat Iolanda Balaș la Jocurile Olimpice?', 'săritura în înălțime', 'înotul|boxul|scrima', '🏃‍♀️'],
+    ['Ce aruncă atleta Lia Manoliu, campioană olimpică?', 'discul', 'mingea|sulița de lemn a lui Robin Hood|ciocanul de tâmplărie', '🥏'],
+    ['Cât durează o repriză la fotbal?', '45 de minute', '10 minute|90 de minute|2 ore', '⏱️'],
+    ['Câte reprize are un meci de fotbal?', '2', '3|4|1', '⚽'],
+    ['Ce înseamnă un cartonaș roșu la fotbal?', 'jucătorul este eliminat', 'jucătorul a marcat|pauză de masă|meciul începe', '🟥'],
+    ['Ce înseamnă cartonașul galben?', 'un avertisment', 'un gol|eliminarea echipei|o pauză', '🟨'],
+    ['Câte puncte primești pentru un coș aruncat de departe (de după linia de 3)?', '3', '1|2|5', '🏀'],
+    ['Cine apără poarta la fotbal?', 'portarul', 'arbitrul|antrenorul|mingea', '🧤'],
+    ['Ce înseamnă „gol” la fotbal?', 'mingea a intrat în poartă', 'mingea a ieșit afară|s-a terminat meciul|pauză', '⚽'],
+    ['Cine conduce antrenamentele unei echipe?', 'antrenorul', 'suporterul|arbitrul|crainicul', '📋'],
+    ['Cum se numesc oamenii care își încurajează echipa din tribune?', 'suporteri', 'arbitri|jucători|antrenori', '📣'],
+    ['Pe ce se joacă tenisul?', 'pe terenul de tenis, cu fileu la mijloc', 'pe gheață|în apă|pe zăpadă', '🎾'],
+    ['Cu ce se joacă hocheiul pe gheață?', 'cu crosa și pucul', 'cu racheta|cu mâinile|cu bâta de oină', '🏒'],
+    ['Unde se ține un meci de handbal?', 'în sală, pe teren cu două porți', 'în piscină|pe pârtie|pe drum', '🤾'],
+    ['Ce sport se practică pe un ring?', 'boxul', 'înotul|schiul|golful', '🥊'],
+    ['Ce sport se practică pe o pârtie de zăpadă?', 'schiul', 'tenisul|baschetul|voleiul', '⛷️'],
+    ['Unde se practică înotul?', 'în piscină sau în mare', 'pe gheață|pe pârtie|în sala de sport', '🏊'],
+    ['Ce sport se practică pe un patinoar?', 'patinajul', 'fotbalul|ciclismul|golful', '⛸️'],
+    ['Ce animal participă la călărie?', 'calul', 'câinele|vaca|pisica', '🐎'],
+    ['Ce faci la săritura în lungime?', 'alergi și sari cât mai departe', 'arunci mingea|înoți|lovești mingea cu piciorul', '🏃'],
+    ['Ce faci la maraton?', 'alergi o distanță foarte lungă', 'înoți o lungime|sari peste ștachetă|joci tenis', '🏃‍♀️'],
+    ['Ce sport faci pe bicicletă?', 'ciclismul', 'înotul|boxul|scrima', '🚴'],
+    ['Câte roți are bicicleta de curse?', '2', '3|4|1', '🚴'],
+  ], lectie(SP, 'olimpice'));
+  alegeri('sp-sanatate', SP, 'Sportul și sănătatea', TOATE, [
+    ['fac încălzirea înainte de alergare', 'încep să alerg tare fără încălzire'],
+    ['beau apă când îmi e sete la antrenament', 'beau suc acidulat în timpul meciului'],
+    ['felicit echipa care a câștigat', 'mă cert cu câștigătorii'],
+    ['respect decizia arbitrului', 'țip la arbitru'],
+    ['port cască pe bicicletă și pe role', 'merg pe role fără protecție'],
+    ['ajut un coleg căzut', 'râd de colegul căzut'],
+    ['mă odihnesc după efort', 'mă antrenez fără pauză toată ziua'],
+    ['mănânc fructe și legume', 'mănânc doar chipsuri înainte de meci'],
+    ['joc cinstit, după reguli', 'trișez ca să câștig'],
+    ['mă încălzesc și mă întind după meci', 'stau nemișcat în frig după efort transpirat'],
+    ['îmi încurajez echipa', 'îmi jignesc colegii când greșesc'],
+    ['dau mâna cu adversarul la final', 'plec fără să salut'],
+  ], lectie(SP, 'sanatate'), { bine: 'Ce este bine să faci în sport?', rau: 'Ce NU este bine să faci în sport?', visual: '🤝' });
+  potrivire('pt-sport', SP, 'Sporturi', TOATE, ECHIP.slice(0, 12).map(([s, o]) => [s, o]), lectie(SP, 'sporturi'), { coloane: ['Sportul', 'Ce folosim'] });
+
+  // =================================================================== 🇫🇷 🇩🇪 LIMBA FRANCEZĂ ȘI LIMBA GERMANĂ
+  const LX = window.JOCURI_LIMBI_EXTRA;
+  if (LX) {
+    const LIMBI = {
+      franceza: { cod: 'fr', limba: 'franceză', ceEste: 'Qu’est-ce que c’est ? (Ce este?)', articole: ['le', 'la'], explArt: '„le” = masculin, „la” = feminin.' },
+      germana: { cod: 'de', limba: 'germană', ceEste: 'Was ist das? (Ce este?)', articole: ['der', 'die', 'das'], explArt: '„der” = masculin, „die” = feminin, „das” = neutru.' },
+    };
+    const NUMERE = LX.vocab.filter((v) => v.slug === 'numere').slice(0, 11);
+    for (const [S, L] of Object.entries(LIMBI)) {
+      const c = L.cod;
+      for (const tema of LX.teme) {
+        const cuv = LX.vocab.filter((v) => v.slug === tema.slug);
+        const id = `${c}-${tema.slug}`;
+        const lec = lectie(S, tema.slug);
+        const alte = (rng, v, camp) => sample(rng, cuv.filter((x) => x !== v && x[camp] !== v[camp]), 3).map((x) => x[camp]);
+        gen(`${id}-ro`, S, tema.titlu, TOATE, (rng) => {
+          const v = pick(rng, cuv);
+          return ex(S, tema.titlu, `Cum se spune în ${L.limba} „${v.ro}”?`, v[c], alte(rng, v, c), rng, { visual: v.emoji, explicatie: `„${v.ro}” = „${v[c]}”.` });
+        }, lec);
+        gen(`${id}-sens`, S, tema.titlu, TOATE, (rng) => {
+          const v = pick(rng, cuv);
+          return ex(S, tema.titlu, `Ce înseamnă „${v[c]}”?`, v.ro, alte(rng, v, 'ro'), rng, { visual: v.emoji, explicatie: `„${v[c]}” = „${v.ro}”.` });
+        }, lec);
+        const cuImagine = cuv.filter((v) => v.emoji && tema.slug !== 'salut');
+        if (cuImagine.length >= 4) {
+          gen(`${id}-imagine`, S, tema.titlu, TOATE, (rng) => {
+            const v = pick(rng, cuImagine);
+            return ex(S, tema.titlu, L.ceEste, v[c], alte(rng, v, c), rng, { visual: v.emoji, explicatie: `${v.emoji} = „${v[c]}” (${v.ro}).` });
+          }, lec);
+        }
+        if (tema.substantive) {
+          const cuArticol = cuv.filter((v) => L.articole.includes(v[c].split(' ')[0]));
+          gen(`${id}-articol`, S, tema.titlu, TOATE, (rng) => {
+            const v = pick(rng, cuArticol);
+            const [art, ...rest] = v[c].split(' ');
+            return ex(S, tema.titlu, `Ce articol are cuvântul „${rest.join(' ')}” (${v.ro})?`, art, L.articole, rng, { visual: v.emoji, explicatie: `„${v[c]}”. ${L.explArt}` });
+          }, lec);
+        }
+      }
+      gen(`${c}-cifre`, S, 'Numerele', TOATE, (rng) => {
+        const i = range(0, 10, rng);
+        if (rng() < 0.5) return ex(S, 'Numerele', `Cum se spune în ${L.limba} numărul ${i}?`, NUMERE[i][c], sample(rng, NUMERE.filter((_, j) => j !== i), 3).map((x) => x[c]), rng, { visual: NUMERE[i].emoji });
+        return ex(S, 'Numerele', `Ce număr este „${NUMERE[i][c]}”?`, i, [...Array(11).keys()], rng, { visual: '🔢' });
+      }, lectie(S, 'numere'));
+      gen(`${c}-socoteli`, S, 'Numerele', TOATE, (rng) => {
+        const a = range(0, 10, rng);
+        const b = range(0, 10 - a, rng);
+        return ex(S, 'Numerele', `${NUMERE[a][c]} + ${NUMERE[b][c]} = ?`, NUMERE[a + b][c], sample(rng, NUMERE.filter((_, j) => j !== a + b), 3).map((x) => x[c]), rng, { visual: '➕', explicatie: `${a} + ${b} = ${a + b} („${NUMERE[a + b][c]}”).` });
+      }, lectie(S, 'numere'));
+      potrivire(`pt-${S}`, S, `Limba ${L.limba}`, TOATE, LX.vocab.filter((v) => v[c].toLowerCase() !== v.ro.toLowerCase()).map((v) => [v[c], v.ro]), [], { coloane: [`În ${L.limba}`, 'În română'] });
+    }
+  }
 })();

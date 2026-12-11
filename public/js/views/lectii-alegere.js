@@ -5,13 +5,13 @@ import { numeMaterie } from '../materii-nume.js';
 
 /** Materiile cu întrebări în jocuri, pe clase (aceleași ca Q.disponibile din jocuri; verificat în test/materii.test.js). */
 export const MATERII_CLASA = {
-  1: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura'],
-  2: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura'],
-  3: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura'],
-  4: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura'],
+  1: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
+  2: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
+  3: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
+  4: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'],
 };
 /** Domeniile extracurriculare (nu sunt în programă; nebifate implicit). */
-export const EXTRACURRICULARE = ['rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura'];
+export const EXTRACURRICULARE = ['rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura', 'sah', 'traditii', 'sport', 'franceza', 'germana'];
 const eExtra = (m) => EXTRACURRICULARE.includes(m);
 const numePentru = (m, grade) => (m === 'stiinte' && grade <= 2 ? 'Explorarea mediului' : numeMaterie(m));
 
