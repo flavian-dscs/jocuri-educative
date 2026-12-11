@@ -93,7 +93,7 @@ test/              teste automate
 
 ## Jocuri
 
-- **Țară, țară, vrem ostași!**: duel pe echipe pe ecranul împărțit, pentru clasele I–IV, la toate materiile: matematică, limba română, științe (explorarea mediului), limba engleză, istorie și geografie (a IV-a), educație civică (III–IV), dezvoltare personală (I–II), muzică și arte vizuale. În setări apar doar materiile clasei alese. Jocul se poate deschide și separat, fără platformă, din `public/games/tara-tara/index.html`.
+- **Țară, țară, vrem ostași!**: duel pe echipe pe ecranul împărțit, pentru clasele I–IV, la toate materiile: matematică, limba română, științe (explorarea mediului), limba engleză, istorie și geografie (a IV-a), educație civică (III–IV), dezvoltare personală (I–II), muzică și arte vizuale. În setări apar doar materiile clasei alese. Profesorul alege și câte întrebări are un duel, câte runde la rând joacă fiecare elev înainte să fie schimbat și după câte runde se anunță echipa câștigătoare. Jocul se poate deschide și separat, fără platformă, din `public/games/tara-tara/index.html`.
 
 - **Jocurile copilăriei**, adaptate la lecții. Folosesc aceleași materii și aceleași întrebări:
   - **Șotron** 🪨: doi elevi, pe ecranul împărțit, sar din căsuță în căsuță la fiecare răspuns corect. Primul care ajunge în CER câștigă.
