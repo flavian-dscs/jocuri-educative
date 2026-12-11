@@ -1,0 +1,23 @@
+# Configurare pentru publicarea pe Render (https://render.com): New → Blueprint → alegi acest repository.
+services:
+  - type: web
+    name: jocuri-educative
+    runtime: node
+    plan: free
+    branch: platforma
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: COOKIE_SECURE
+        value: "1"
+      # creează automat „Școala Gimnazială Demo” pentru teste (pune 0 ca să nu mai fie creată)
+      - key: SEED_DEMO
+        value: "1"
+      # contul tău de administrator al platformei: Render te întreabă de ele la creare
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false

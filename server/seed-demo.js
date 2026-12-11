@@ -3,24 +3,21 @@
 // Rulare: npm run seed:demo
 const { one, run, tx } = require('./db');
 const { hashPassword } = require('./auth');
-const { ensureSuperadmin } = require('./index');
 const { makeStudentUsername, duelReward, currentSchoolYear } = require('./domain');
 
 const PASSWORD = process.env.DEMO_PASSWORD || 'demo1234';
 
-if (one("SELECT 1 AS x FROM organizations WHERE name = 'Școala Gimnazială Demo'")) {
-  console.log('Școala demo există deja. Nimic de făcut.');
-  process.exit(0);
-}
-
-ensureSuperadmin();
+const DEMO_NAME = 'Școala Gimnazială Demo';
 
 const FIRST_F = ['Ana', 'Maria', 'Ioana', 'Elena', 'Sofia', 'Daria', 'Bianca', 'Alexia', 'Irina', 'Teodora', 'Ilinca', 'Raluca'];
 const FIRST_M = ['Andrei', 'Matei', 'David', 'Luca', 'Ștefan', 'Mihai', 'Rareș', 'Tudor', 'Vlad', 'Alexandru', 'Radu', 'Eric'];
 const LAST = ['Popescu', 'Ionescu', 'Popa', 'Dumitru', 'Stan', 'Stoica', 'Gheorghe', 'Rusu', 'Munteanu', 'Matei', 'Constantin', 'Marin', 'Tudor', 'Dobre', 'Barbu', 'Nistor'];
 const pick = (a) => a[Math.floor(Math.random() * a.length)];
 
-tx(() => {
+/** Creează școala demo, dacă nu există deja. Returnează true dacă a creat-o acum. */
+function seedDemo() {
+  if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) return false;
+  tx(() => {
   const org = Number(
     run(
       "INSERT INTO organizations (name, type, city, county, email) VALUES ('Școala Gimnazială Demo', 'scoala', 'Brașov', 'Brașov', 'secretariat@scoala-demo.ro')",
@@ -104,10 +101,22 @@ tx(() => {
   // un elev foarte harnic, ca să se vadă avatarurile de nivel mare
   run('UPDATE students SET xp = 19500, coins = 640 WHERE id = ?', s2[0]);
   run('UPDATE students SET xp = 8200, coins = 310 WHERE id = ?', s2[1]);
-});
+  });
+  printAccounts();
+  return true;
+}
 
-console.log('\nȘcoala demo a fost creată. Conturi (parola pentru toate: %s):', PASSWORD);
+function printAccounts() {
+  console.log('\nȘcoala demo a fost creată. Conturi (parola pentru toate: %s):', PASSWORD);
 console.log('  director@scoala-demo.ro    – director');
 console.log('  invatatoare@scoala-demo.ro – învățătoare la Clasa a II-a A');
 console.log('  diriginte@scoala-demo.ro   – diriginte la Clasa a VI-a B');
 console.log('  profesor@scoala-demo.ro    – profesor la a II-a A și a VI-a B\n');
+}
+
+module.exports = { seedDemo };
+
+if (require.main === module) {
+  require('./index').ensureSuperadmin();
+  if (!seedDemo()) console.log('Școala demo există deja. Nimic de făcut.');
+}

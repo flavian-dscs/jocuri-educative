@@ -56,6 +56,15 @@ Creează „Școala Gimnazială Demo”, cu clase, elevi și jocuri jucate. Paro
 npm test
 ```
 
+## Publicare online (Render)
+
+1. Intră pe https://render.com și fă-ți cont cu GitHub.
+2. **New → Blueprint**, alege repository-ul `jocuri-educative` (ramura `platforma`).
+3. Completează `ADMIN_EMAIL` și `ADMIN_PASSWORD`, contul tău de administrator al platformei.
+4. Apasă **Deploy Blueprint**. După câteva minute primești o adresă de forma `https://jocuri-educative-xxxx.onrender.com`.
+
+Planul gratuit e potrivit pentru teste: serverul „adoarme” după 15 minute fără vizitatori (prima deschidere durează apoi ~1 minut), iar datele se șterg la fiecare repornire. Școala demo se recreează automat. Pentru școli reale e nevoie de un plan plătit cu disc permanent.
+
 ## Setări
 
 | Variabilă | Ce face | Implicit |
@@ -64,6 +73,7 @@ npm test
 | `DB_FILE` | fișierul bazei de date SQLite | `data/platforma.db` |
 | `ADMIN_EMAIL` / `ADMIN_PASSWORD` | primul administrator al platformei | `admin@jocuri-educative.ro` / generată |
 | `COOKIE_SECURE` | pune `1` când platforma rulează pe HTTPS | — |
+| `SEED_DEMO` | pune `1` ca să se creeze automat școala demo la pornire | — |
 
 ## Structura proiectului
 
