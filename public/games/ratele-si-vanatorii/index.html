@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rațele și vânătorii</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .scena { position: relative; flex: 0 0 30%; min-height: 110px; border-radius: 16px; background: linear-gradient(#cdeeff 0 55%, #8fd16b 55%); overflow: hidden; }
+  .vanator { position: absolute; bottom: 8%; font-size: clamp(2rem, 9vmin, 5rem); line-height: 1; }
+  .vanator.st { left: 3%; }
+  .vanator.dr { right: 3%; transform: scaleX(-1); }
+  .rata { position: absolute; left: 50%; bottom: 10%; transform: translateX(-50%); font-size: clamp(2.2rem, 10vmin, 5.5rem); line-height: 1; transition: transform .25s; }
+  .rata.fereste { animation: fereste .7s; }
+  .rata.lovita { animation: lovita .6s; }
+  @keyframes fereste { 40% { transform: translate(-50%, -85%) rotate(-15deg); } 70% { transform: translate(-50%, -85%) rotate(10deg); } }
+  @keyframes lovita { 20% { transform: translateX(-50%) rotate(30deg) scale(.9); } 50% { transform: translateX(-50%) rotate(-30deg); } }
+  .minge { position: absolute; bottom: 18%; font-size: clamp(1.4rem, 5vmin, 3rem); line-height: 1; transform: translateX(-50%); }
+  .bum { position: absolute; left: 50%; bottom: 20%; transform: translateX(-50%); font-size: clamp(2rem, 8vmin, 4.5rem); animation: apare 1s forwards; }
+  .vieti { letter-spacing: 2px; }
+  .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const VIETI = 3;
+  const TINTA = 10; // mingi de evitat pentru victorie
+  const timpPentru = (runda) => Math.max(7, 15 - runda * 0.8); // mingea zboară tot mai repede
+
+  Joc.porneste({
+    id: 'ratele-si-vanatorii',
+    titlu: 'Rațele și vânătorii',
+    icon: '🦆',
+    ecran: 'impartit',
+    descriere: 'Vânătorii aruncă mingea spre rață. Răspunde corect înainte să ajungă mingea și rața sare!',
+    reguli: [
+      'Doi jucători, fiecare cu rața lui, joacă în același timp pe jumătatea lui de ecran.',
+      'Când vânătorul aruncă, apare o întrebare. Mingea zboară cât timp te gândești.',
+      'Răspuns corect = rața sare peste minge. Răspuns greșit sau prea târziu = rața e lovită și pierde o viață.',
+      'Mingile vin tot mai repede! Fiecare rață are 3 vieți ❤️.',
+      'Câștigă cine evită primul 10 mingi sau cine rămâne în joc când celălalt pierde toate viețile.',
+    ],
+    meci(ctx) {
+      const stare = {};
+      for (const side of ['left', 'right']) stare[side] = jumatate(side);
+      const scoruri = () => ({ left: stare.left.corecte, right: stare.right.corecte });
+
+      function jumatate(side) {
+        const j = ctx.jucator(side);
+        const s = { vieti: VIETI, corecte: 0, runda: 0 };
+        const vietiEl = el('span', { class: 'vieti' });
+        const evitateEl = el('span');
+        const rata = el('div', { class: 'rata' }, '🦆');
+        const minge = el('div', { class: 'minge' }, '🏐');
+        const scena = el('div', { class: 'scena' }, el('span', { class: 'vanator st' }, '🧒'), el('span', { class: 'vanator dr' }, '👦'), rata, minge);
+        const parte = el('div', { class: 'parte' });
+        ctx.zona.append(
+          el(
+            'section',
+            { class: `jumatate ${side}` },
+            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), evitateEl, vietiEl),
+            scena,
+            parte,
+          ),
+        );
+        const deseneaza = () => {
+          vietiEl.textContent = '❤️'.repeat(s.vieti) + '🤍'.repeat(VIETI - s.vieti);
+          evitateEl.textContent = `🏐 ${s.corecte} / ${TINTA}`;
+        };
+        const anim = (cls) => {
+          rata.classList.remove('fereste', 'lovita');
+          void rata.offsetWidth;
+          rata.classList.add(cls);
+        };
+
+        let ceas = null;
+        function arunca() {
+          const t = timpPentru(s.runda++);
+          const dinStanga = Math.random() < 0.5;
+          minge.style.transition = 'none';
+          minge.style.opacity = '1';
+          minge.style.left = dinStanga ? '10%' : '90%';
+          void minge.offsetWidth;
+          minge.style.transition = `left ${t}s linear`;
+          minge.style.left = '50%';
+          let gata = false;
+          const nod = ctx.raspunsuri(ctx.intrebare(side), {
+            taste: ctx.tasteFor(side),
+            onRaspuns(corect) {
+              gata = true;
+              clearTimeout(ceas);
+              if (corect) {
+                s.corecte++;
+                anim('fereste');
+                ctx.sunet.ok();
+                minge.style.transition = 'left .6s linear, opacity .6s';
+                minge.style.left = dinStanga ? '105%' : '-5%';
+                minge.style.opacity = '0';
+                deseneaza();
+                if (s.corecte >= TINTA) {
+                  return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Rața lui ${j.nume} a evitat 10 mingi! 🦆` });
+                }
+                ctx.dupa(900, arunca);
+              } else {
+                s.vieti--;
+                minge.style.transition = 'left .25s linear';
+                minge.style.left = '50%';
+                ctx.dupa(250, () => {
+                  minge.style.opacity = '0';
+                  anim('lovita');
+                  ctx.sunet.pac();
+                  scena.append(el('div', { class: 'bum' }, '💥'));
+                });
+                deseneaza();
+                if (s.vieti <= 0) {
+                  const alt = side === 'left' ? 'right' : 'left';
+                  return ctx.dupa(900, () => ctx.sfarsit({ winner: alt, scores: scoruri(), mesaj: `Rața lui ${j.nume} a fost prinsă de vânători!` }));
+                }
+                parte.append(el('div', { class: 'mesaj-mare' }, 'Pac! Ai fost lovit! 💥'));
+                ctx.dupa(2300, arunca);
+              }
+            },
+          });
+          parte.replaceChildren(nod);
+          ceas = ctx.dupa(t * 1000, () => !gata && nod.expira());
+        }
+        deseneaza();
+        ctx.dupa(600, arunca);
+        return s;
+      }
+    },
+  });
+})();
+</script>
+</body>
+</html>

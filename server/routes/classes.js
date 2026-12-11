@@ -291,14 +291,14 @@ function getOwnSession(req) {
   return gs;
 }
 
-/** Rezultatul unui duel: {left:{student_id, correct}, right:{student_id, correct}, winner:'left'|'right'} */
+/** Rezultatul unui duel: {left:{student_id, correct}, right:{student_id, correct}, winner:'left'|'right'|'egal'} */
 router.post('/sessions/:id/results', (req, res) => {
   const gs = getOwnSession(req);
   if (gs.ended_at) throw new HttpError(409, 'Sesiunea de joc s-a încheiat.');
   const count = one('SELECT COUNT(*) AS n FROM game_results WHERE session_id = ?', gs.id).n;
   if (count >= 400) throw new HttpError(429, 'S-au înregistrat prea multe dueluri în această sesiune.');
   const body = req.body || {};
-  const winner = oneOf(body.winner, 'Câștigător', ['left', 'right']);
+  const winner = oneOf(body.winner, 'Câștigător', ['left', 'right', 'egal']);
   const sides = ['left', 'right'].map((side) => {
     const studentId = int(body[side]?.student_id, 'Elev', { min: 1 });
     const s = one('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1', studentId, gs.class_id);

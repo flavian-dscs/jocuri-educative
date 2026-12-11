@@ -361,6 +361,7 @@ export async function studentPage({ params, refresh }) {
 
 // ---------- Jocul ----------
 const GAME_SETTINGS_KEY = { 'tara-tara': 'tara-tara:setari' };
+const settingsKey = (game) => GAME_SETTINGS_KEY[game.id] || (game.family === 'copilarie' ? 'jocuri:setari' : null);
 
 function shuffle(a) {
   const r = [...a];
@@ -453,7 +454,7 @@ export async function playPage({ params }) {
   function launch(res, teams, names) {
     const byName = new Map(res.players.map((p) => [p.name, p]));
     const nameOf = new Map(res.players.map((p) => [p.id, p.name]));
-    const key = GAME_SETTINGS_KEY[game.id];
+    const key = settingsKey(game);
     if (key) {
       let saved = {};
       try {

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Șotron</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .teren { flex: 1; min-height: 0; display: flex; gap: 10px; }
+  .right .teren { flex-direction: row-reverse; }
+  .tabla-col { display: flex; flex-direction: column; gap: 4px; height: 100%; flex: 0 0 auto; }
+  .sotron { flex: 0 0 auto; height: calc(100% - 24px); aspect-ratio: 2 / 5.4; display: flex; flex-direction: column-reverse; gap: 4px; max-width: 34%; }
+  .rand { flex: 1; display: flex; gap: 4px; justify-content: center; }
+  .casuta { position: relative; flex: 0 1 50%; display: grid; place-items: center; border: 3px dashed #fff; border-radius: 8px; background: rgba(255,255,255,.55); font-weight: 900; font-size: clamp(.9rem, 2.6vmin, 1.6rem); color: #8a94a6; }
+  .casuta.cer { flex-basis: 100%; border-radius: 50% 50% 8px 8px; color: #b38600; background: #fff6d6; }
+  .casuta.trecut { background: rgba(31,164,99,.25); color: #137a48; }
+  .casuta.tinta { border-style: solid; border-color: var(--galben); }
+  .casuta .piatra, .casuta .copil { position: absolute; font-size: clamp(1rem, 3.4vmin, 2.2rem); }
+  .casuta .piatra { right: 2px; bottom: 0; }
+  .copil { transition: transform .3s; animation: topaie .35s; }
+  @keyframes topaie { 50% { transform: translateY(-40%) scale(1.15); } }
+  .start { text-align: center; font-weight: 800; color: var(--muted); font-size: .85rem; flex: 0 0 auto; }
+  .parte { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+  .ceas { font-variant-numeric: tabular-nums; color: var(--muted); }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const CASUTE = 10;
+  const RANDURI = [[1], [2], [3], [4, 5], [6], [7, 8], [9], ['CER']];
+  const TIMP = 180;
+
+  Joc.porneste({
+    id: 'sotron',
+    titlu: 'Șotron',
+    icon: '🪨',
+    ecran: 'impartit',
+    descriere: 'Aruncă piatra, răspunde corect și sari din căsuță în căsuță până la Cer!',
+    reguli: [
+      'Doi jucători, fiecare pe jumătatea lui de ecran, joacă în același timp.',
+      'La fiecare răspuns corect piatra cade în căsuța următoare și sari până la ea.',
+      'Răspuns greșit = ai călcat pe linie: stai pe loc o clipă și primești altă întrebare.',
+      'Primul care ajunge în căsuța CER câștigă. Dacă trec 3 minute, câștigă cine a ajuns mai departe.',
+    ],
+    meci(ctx) {
+      const stare = {};
+      let ramas = TIMP;
+      for (const side of ['left', 'right']) stare[side] = jumatate(side);
+
+      const ceasuri = Object.values(stare).map((s) => s.ceas);
+      ctx.interval(1000, () => {
+        ramas--;
+        for (const c of ceasuri) c.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+        if (ramas <= 0) {
+          const l = stare.left.poz, r = stare.right.poz;
+          ctx.sfarsit({
+            winner: l > r ? 'left' : r > l ? 'right' : 'egal',
+            scores: { left: stare.left.corecte, right: stare.right.corecte },
+            mesaj: 'S-a terminat timpul!',
+          });
+        }
+      });
+
+      function jumatate(side) {
+        const j = ctx.jucator(side);
+        const s = { poz: 0, corecte: 0 };
+        const casute = {};
+        const tabla = el(
+          'div',
+          { class: 'sotron' },
+          RANDURI.map((r) =>
+            el('div', { class: 'rand' }, r.map((n) => (casute[n === 'CER' ? CASUTE : n] = el('div', { class: `casuta ${n === 'CER' ? 'cer' : ''}` }, n === 'CER' ? '☁️ CER' : n)))),
+          ),
+        );
+        s.ceas = el('span', { class: 'ceas' }, '⏱ 3:00');
+        const progres = el('span', {}, '0 / 10');
+        const parte = el('div', { class: 'parte' });
+        const startEl = el('div', { class: 'start' }, '🧒 Start');
+        ctx.zona.append(
+          el(
+            'section',
+            { class: `jumatate ${side}` },
+            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), progres, s.ceas),
+            el('div', { class: 'teren' }, el('div', { class: 'tabla-col' }, tabla, startEl), parte),
+          ),
+        );
+        const copil = el('span', { class: 'copil' }, '🧒');
+
+        function deseneaza() {
+          for (let n = 1; n <= CASUTE; n++) {
+            const c = casute[n];
+            c.classList.toggle('trecut', n <= s.poz);
+            c.classList.toggle('tinta', n === s.poz + 1);
+            c.querySelector('.piatra')?.remove();
+            if (n === s.poz + 1) c.append(el('span', { class: 'piatra' }, '🪨'));
+          }
+          copil.remove();
+          if (s.poz > 0) (casute[s.poz].append(copil), (copil.style.animation = 'none'), copil.offsetWidth, (copil.style.animation = ''));
+          startEl.style.visibility = s.poz ? 'hidden' : 'visible';
+          progres.textContent = `${s.poz} / ${CASUTE}`;
+        }
+
+        function urmatoarea() {
+          const ex = ctx.intrebare(side);
+          const nod = ctx.raspunsuri(ex, {
+            taste: ctx.tasteFor(side),
+            onRaspuns(corect) {
+              if (corect) {
+                s.corecte++;
+                s.poz++;
+                ctx.sunet.pas();
+                deseneaza();
+                if (s.poz >= CASUTE) {
+                  return ctx.sfarsit({
+                    winner: side,
+                    scores: { left: stare.left.corecte, right: stare.right.corecte },
+                    mesaj: `${j.nume} a ajuns primul în Cer! ☁️`,
+                  });
+                }
+                ctx.dupa(500, urmatoarea);
+              } else {
+                ctx.sunet.gresit();
+                parte.append(el('div', { class: 'mesaj-mare' }, 'Ai călcat pe linie! 😬'));
+                ctx.dupa(2200, urmatoarea);
+              }
+            },
+          });
+          parte.replaceChildren(nod);
+        }
+        deseneaza();
+        urmatoarea();
+        return s;
+      }
+    },
+  });
+})();
+</script>
+</body>
+</html>

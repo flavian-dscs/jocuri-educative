@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elasticul</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .scena { position: relative; flex: 0 0 30%; min-height: 110px; border-radius: 16px; background: linear-gradient(#bfe3ff 0 70%, #9bd47a 70%); overflow: hidden; }
+  .tinator { position: absolute; bottom: 6%; font-size: clamp(2.2rem, 11vmin, 6rem); line-height: 1; }
+  .tinator.a { left: 4%; }
+  .tinator.b { right: 4%; transform: scaleX(-1); }
+  .elastic { position: absolute; left: 12%; right: 12%; height: 5px; border-radius: 3px; background: #ff4fa3; box-shadow: 0 0 6px #ff4fa3; transition: bottom .6s cubic-bezier(.3,1.6,.5,1); }
+  .saritor { position: absolute; left: 50%; bottom: 6%; font-size: clamp(2rem, 9vmin, 5rem); transform: translateX(-50%); line-height: 1; }
+  .saritor.sare { animation: sare .55s; }
+  .saritor.cade { animation: cade-jos .6s; }
+  @keyframes sare { 50% { transform: translate(-50%, -70%) rotate(-10deg); } }
+  @keyframes cade-jos { 30% { transform: translateX(-50%) rotate(25deg); } 60% { transform: translateX(-50%) rotate(-20deg); } }
+  .nivel { position: absolute; top: 6px; left: 0; right: 0; text-align: center; font-weight: 900; font-size: clamp(.9rem, 2.6vmin, 1.5rem); text-shadow: 0 2px 0 #fff; }
+  .puncte { font-size: clamp(1rem, 3vmin, 1.8rem); letter-spacing: 3px; }
+  .trepte { display: flex; gap: 3px; }
+  .trepte i { width: 14px; height: 14px; border-radius: 4px; background: rgba(0,0,0,.12); }
+  .trepte i.ok { background: #ff4fa3; }
+  .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  // înălțimile elasticului, ca în curtea școlii
+  const NIVELURI = [
+    { nume: 'la glezne', h: 12, timp: 16 },
+    { nume: 'la genunchi', h: 22, timp: 15 },
+    { nume: 'la coapse', h: 32, timp: 14 },
+    { nume: 'la talie', h: 42, timp: 13 },
+    { nume: 'la subraț', h: 52, timp: 12 },
+    { nume: 'la gât', h: 62, timp: 11 },
+  ];
+  const SARITURI = 2; // sărituri corecte la rând pentru fiecare înălțime
+  const TIMP = 240;
+
+  Joc.porneste({
+    id: 'elasticul',
+    titlu: 'Elasticul',
+    icon: '🤸',
+    ecran: 'impartit',
+    descriere: 'Elasticul urcă de la glezne până la gât. Sari corect de două ori la rând ca să treci mai sus!',
+    reguli: [
+      'Doi jucători, fiecare pe jumătatea lui de ecran, joacă în același timp.',
+      'La fiecare înălțime trebuie să răspunzi corect de 2 ori la rând („în” și „afară”).',
+      'Răspuns greșit sau timp expirat = te-ai încurcat în elastic: o iei de la capăt la aceeași înălțime.',
+      'Cu cât elasticul e mai sus, cu atât ai mai puțin timp de gândire.',
+      'Câștigă primul care sare elasticul „la gât”. După 4 minute câștigă cine a ajuns mai sus.',
+    ],
+    meci(ctx) {
+      const stare = {};
+      let ramas = TIMP;
+      for (const side of ['left', 'right']) stare[side] = jumatate(side);
+      const scor = (s) => s.nivel * 10 + s.serie;
+      ctx.interval(1000, () => {
+        ramas--;
+        for (const s of Object.values(stare)) s.ceas.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+        if (ramas <= 0) {
+          const l = scor(stare.left), r = scor(stare.right);
+          ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: { left: stare.left.corecte, right: stare.right.corecte }, mesaj: 'S-a terminat timpul!' });
+        }
+      });
+
+      function jumatate(side) {
+        const j = ctx.jucator(side);
+        const s = { nivel: 0, serie: 0, corecte: 0 };
+        s.ceas = el('span', { class: 'ceas' }, '⏱ 4:00');
+        const elastic = el('div', { class: 'elastic' });
+        const saritor = el('div', { class: 'saritor' }, '🙋');
+        const nivelEl = el('div', { class: 'nivel' });
+        const puncte = el('span', { class: 'puncte' });
+        const trepte = el('div', { class: 'trepte' }, NIVELURI.map(() => el('i')));
+        const cron = el('i');
+        const parte = el('div', { class: 'parte' });
+        ctx.zona.append(
+          el(
+            'section',
+            { class: `jumatate ${side}` },
+            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), trepte, s.ceas),
+            el('div', { class: 'scena' }, el('span', { class: 'tinator a' }, '🧍‍♀️'), el('span', { class: 'tinator b' }, '🧍'), elastic, saritor, nivelEl),
+            el('div', { class: 'cronometru' }, cron),
+            parte,
+          ),
+        );
+
+        function deseneaza() {
+          const n = NIVELURI[Math.min(s.nivel, NIVELURI.length - 1)];
+          elastic.style.bottom = `${n.h}%`;
+          nivelEl.replaceChildren(`Elasticul e ${n.nume} `, puncte);
+          puncte.textContent = '●'.repeat(s.serie) + '○'.repeat(SARITURI - s.serie);
+          [...trepte.children].forEach((t, i) => t.classList.toggle('ok', i < s.nivel));
+        }
+        const anim = (cls) => {
+          saritor.classList.remove('sare', 'cade');
+          void saritor.offsetWidth;
+          saritor.classList.add(cls);
+        };
+
+        let ceasIntrebare = null;
+        function urmatoarea() {
+          const n = NIVELURI[s.nivel];
+          const ex = ctx.intrebare(side);
+          let gata = false;
+          const nod = ctx.raspunsuri(ex, {
+            taste: ctx.tasteFor(side),
+            onRaspuns(corect) {
+              gata = true;
+              clearTimeout(ceasIntrebare);
+              cron.style.transition = 'none';
+              if (corect) {
+                s.corecte++;
+                s.serie++;
+                anim('sare');
+                ctx.sunet.pas();
+                if (s.serie >= SARITURI) {
+                  s.nivel++;
+                  s.serie = 0;
+                  ctx.sunet.ok();
+                  if (s.nivel >= NIVELURI.length) {
+                    deseneaza();
+                    return ctx.sfarsit({
+                      winner: side,
+                      scores: { left: stare.left.corecte, right: stare.right.corecte },
+                      mesaj: `${j.nume} a sărit elasticul la gât! 🤸`,
+                    });
+                  }
+                  parte.append(el('div', { class: 'mesaj-mare' }, `Sus! ${NIVELURI[s.nivel].nume} ⬆️`));
+                }
+                deseneaza();
+                ctx.dupa(700, urmatoarea);
+              } else {
+                s.serie = 0;
+                anim('cade');
+                ctx.sunet.gresit();
+                deseneaza();
+                parte.append(el('div', { class: 'mesaj-mare' }, 'Te-ai încurcat în elastic! 🫣'));
+                ctx.dupa(2200, urmatoarea);
+              }
+            },
+          });
+          parte.replaceChildren(nod);
+          // cronometrul întrebării
+          cron.style.transition = 'none';
+          cron.style.transform = 'scaleX(1)';
+          void cron.offsetWidth;
+          cron.style.transition = `transform ${n.timp}s linear`;
+          cron.style.transform = 'scaleX(0)';
+          ceasIntrebare = ctx.dupa(n.timp * 1000, () => !gata && nod.expira());
+        }
+        deseneaza();
+        urmatoarea();
+        return s;
+      }
+    },
+  });
+})();
+</script>
+</body>
+</html>

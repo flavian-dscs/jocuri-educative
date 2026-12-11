@@ -86,6 +86,8 @@ server/            serverul (Node.js + Express + SQLite)
 public/            portalul (HTML, CSS, JavaScript fără build)
   js/avatar.js     avatarul elevilor, desenat în SVG
   games/tara-tara/ jocul „Țară, țară, vrem ostași!”
+  games/shared/    banca comună de întrebări (materii.js, intrebari.js) și motorul jocurilor copilăriei (joc.js, joc.css)
+  games/sotron/, elasticul/, ratele-si-vanatorii/, fazan/, x-si-0/  jocurile copilăriei
 test/              teste automate
 ```
 
@@ -93,4 +95,13 @@ test/              teste automate
 
 - **Țară, țară, vrem ostași!**: duel pe echipe pe ecranul împărțit, pentru clasele I–IV, la toate materiile: matematică, limba română, științe (explorarea mediului), limba engleză, istorie și geografie (a IV-a), educație civică (III–IV), dezvoltare personală (I–II), muzică și arte vizuale. În setări apar doar materiile clasei alese. Jocul se poate deschide și separat, fără platformă, din `public/games/tara-tara/index.html`.
 
-  Întrebările noi se adaugă în `public/games/tara-tara/materii.js`: fiecare materie e o listă de rânduri `['clase', 'întrebare', 'răspuns corect', ['variante greșite']]`. `npm test` verifică automat că toate întrebările sunt valide.
+- **Jocurile copilăriei**, adaptate la lecții. Folosesc aceleași materii și aceleași întrebări:
+  - **Șotron** 🪨: doi elevi, pe ecranul împărțit, sar din căsuță în căsuță la fiecare răspuns corect. Primul care ajunge în CER câștigă.
+  - **Elasticul** 🤸: elasticul urcă de la glezne la gât. Sunt necesare 2 răspunsuri corecte la rând pe fiecare înălțime, iar timpul de gândire scade.
+  - **Rațele și vânătorii** 🦆: mingea zboară spre rață cât timp elevul se gândește. Un răspuns corect o face să sară, iar fiecare rață are 3 vieți.
+  - **Fazan** 🦚: elevii răspund pe rând. Cine greșește primește o literă din F-A-Z-A-N. Are și runde de fazan adevărat cu cuvinte.
+  - **X și 0** ❌: elevul alege o căsuță și o câștigă doar dacă răspunde corect.
+
+  Un joc nou de acest fel se face cu `Joc.porneste({...})` din `public/games/shared/joc.js`. Motorul se ocupă de setări, echipe, rânduri, întrebări și trimiterea rezultatelor către platformă.
+
+  Întrebările noi se adaugă în `public/games/shared/materii.js`: fiecare materie e o listă de rânduri `['clase', 'întrebare', 'răspuns corect', ['variante greșite']]`. `npm test` verifică automat că toate întrebările sunt valide.

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X și 0</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .meci.comun { flex-direction: row; gap: 16px; padding: 14px; align-items: stretch; }
+  .stanga-col { flex: 0 0 auto; display: flex; flex-direction: column; gap: 10px; align-items: center; justify-content: center; }
+  .tabla { height: min(70vh, 46vw); aspect-ratio: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; background: #3b4252; padding: 8px; border-radius: 18px; }
+  .celula { border: 0; border-radius: 12px; background: #fff; font-size: clamp(2.4rem, 11vmin, 7rem); font-weight: 900; display: grid; place-items: center; line-height: 1; }
+  .celula.X { color: var(--rosu); }
+  .celula.O { color: var(--albastru); }
+  .celula.libera:hover { background: #fff7d6; }
+  .celula.aleasa { background: #ffe58a; animation: puls 1s infinite; }
+  .celula.castig { background: #c9f7dc; }
+  .celula.pus { animation: pune .35s; }
+  @keyframes puls { 50% { background: #fff3c2; } }
+  @keyframes pune { from { transform: scale(.3); } }
+  .tabla.asteapta .celula { pointer-events: none; }
+  .jucatori { display: flex; gap: 10px; }
+  .jucatori .nume { font-weight: 900; padding: 6px 14px; border-radius: 999px; color: #fff; opacity: .45; font-size: clamp(.95rem, 2.4vmin, 1.4rem); }
+  .jucatori .nume.activ { opacity: 1; box-shadow: 0 0 0 4px #ffe58a; }
+  .dreapta-col { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 10px; position: relative; }
+  .indemn { text-align: center; font-weight: 900; font-size: clamp(1.3rem, 4vmin, 2.6rem); color: var(--muted); }
+  @media (max-width: 800px) { .meci.comun { flex-direction: column; } .tabla { height: 40vh; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const TIMP = 20;
+  const LINII = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]];
+  const SEMN = { left: 'X', right: 'O' };
+
+  Joc.porneste({
+    id: 'x-si-0',
+    titlu: 'X și 0',
+    icon: '❌',
+    ecran: 'comun',
+    descriere: 'Ca pe ultima pagină a caietului: alegi o căsuță, dar ca s-o câștigi trebuie să răspunzi corect!',
+    reguli: [
+      'Jucătorii joacă pe rând, pe aceeași tablă. Unul e X (roșu), celălalt 0 (albastru).',
+      'Alegi o căsuță liberă, apoi primești o întrebare.',
+      `Răspuns corect în ${TIMP} secunde = îți pui semnul. Răspuns greșit = căsuța rămâne liberă și e rândul celuilalt.`,
+      'Câștigă cine face primul o linie de 3: pe orizontală, verticală sau diagonală.',
+      'Dacă tabla se umple fără linie, câștigă cine a răspuns corect de mai multe ori.',
+    ],
+    meci(ctx) {
+      const tabla = Array(9).fill(null);
+      const corecte = { left: 0, right: 0 };
+      let cine = Math.random() < 0.5 ? 'left' : 'right';
+      const celule = tabla.map((_, i) => el('button', { class: 'celula libera', onclick: () => alege(i) }));
+      const tablaEl = el('div', { class: 'tabla' }, celule);
+      const nume = {
+        left: el('span', { class: 'nume left' }, `❌ ${ctx.stanga.nume}`),
+        right: el('span', { class: 'nume right' }, `⭕ ${ctx.dreapta.nume}`),
+      };
+      const cron = el('i');
+      const dreapta = el('div', { class: 'dreapta-col' });
+      ctx.zona.append(
+        el('div', { class: 'stanga-col' }, el('div', { class: 'jucatori' }, nume.left, nume.right), tablaEl),
+        dreapta,
+      );
+      const scoruri = () => ({ ...corecte });
+
+      function rand() {
+        nume.left.classList.toggle('activ', cine === 'left');
+        nume.right.classList.toggle('activ', cine === 'right');
+        tablaEl.classList.remove('asteapta');
+        dreapta.replaceChildren(el('div', { class: 'indemn' }, `${ctx.jucator(cine).nume}, alege o căsuță! 👆`));
+      }
+
+      let ceas = null;
+      function alege(i) {
+        if (tabla[i] || tablaEl.classList.contains('asteapta')) return;
+        tablaEl.classList.add('asteapta');
+        celule[i].classList.add('aleasa');
+        ctx.sunet.tic();
+        let gata = false;
+        const nod = ctx.raspunsuri(ctx.intrebare(cine), {
+          taste: ['1', '2', '3', '4'],
+          onRaspuns(corect) {
+            gata = true;
+            clearTimeout(ceas);
+            cron.style.transition = 'none';
+            celule[i].classList.remove('aleasa');
+            if (corect) {
+              corecte[cine]++;
+              tabla[i] = cine;
+              celule[i].textContent = SEMN[cine];
+              celule[i].classList.remove('libera');
+              celule[i].classList.add(SEMN[cine], 'pus');
+              ctx.sunet.ok();
+              const linie = LINII.find((l) => l.every((k) => tabla[k] === cine));
+              if (linie) {
+                linie.forEach((k) => celule[k].classList.add('castig'));
+                const c = cine;
+                return ctx.dupa(1300, () => ctx.sfarsit({ winner: c, scores: scoruri(), mesaj: `${ctx.jucator(c).nume} a făcut linia de 3!` }));
+              }
+              if (tabla.every(Boolean)) {
+                const w = corecte.left > corecte.right ? 'left' : corecte.right > corecte.left ? 'right' : 'egal';
+                return ctx.dupa(1300, () => ctx.sfarsit({ winner: w, scores: scoruri(), mesaj: 'Tabla e plină. Contează răspunsurile corecte!' }));
+              }
+            } else {
+              ctx.sunet.gresit();
+              dreapta.append(el('div', { class: 'mesaj-mare' }, 'Căsuța rămâne liberă!'));
+            }
+            cine = cine === 'left' ? 'right' : 'left';
+            ctx.dupa(corect ? 1200 : 2200, rand);
+          },
+        });
+        dreapta.replaceChildren(el('div', { class: 'cronometru' }, cron), nod);
+        cron.style.transition = 'none';
+        cron.style.transform = 'scaleX(1)';
+        void cron.offsetWidth;
+        cron.style.transition = `transform ${TIMP}s linear`;
+        cron.style.transform = 'scaleX(0)';
+        ceas = ctx.dupa(TIMP * 1000, () => !gata && nod.expira());
+      }
+      rand();
+    },
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 'use strict';
-// Verifică întrebările din public/games/tara-tara/materii.js. Rulare: npm test
+// Verifică întrebările din public/games/shared/materii.js. Rulare: npm test
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -8,7 +8,7 @@ const vm = require('node:vm');
 
 function loadMaterii() {
   const ctx = { window: {} };
-  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../public/games/tara-tara/materii.js'), 'utf8'), ctx);
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../public/games/shared/materii.js'), 'utf8'), ctx);
   return ctx.window.JOCURI_MATERII;
 }
 

@@ -1,0 +1,126 @@
+/* Stilul comun al jocurilor copilăriei. Gândit pentru tabla interactivă / proiector. */
+:root {
+  --rosu: #e5484d;
+  --rosu-deschis: #ffe6e6;
+  --albastru: #2f7de1;
+  --albastru-deschis: #e3efff;
+  --verde: #1fa463;
+  --galben: #f5b301;
+  --text: #1d2433;
+  --muted: #667085;
+  --fundal: #fff8ec;
+  --card: #ffffff;
+  --umbra: 0 6px 20px rgba(31, 41, 55, 0.12);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: var(--fundal);
+  overflow: hidden;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+#app { height: 100%; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+button { font: inherit; cursor: pointer; color: inherit; }
+h1, h2 { margin: 0; }
+
+.bara { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 14px; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.06); z-index: 5; flex: 0 0 auto; }
+.bara .titlu { font-weight: 900; font-size: 1.15rem; }
+.bara-dreapta { display: flex; gap: 6px; }
+.btn-mic { border: 0; background: #f1f3f7; border-radius: 10px; padding: 8px 12px; font-weight: 700; }
+.btn-mic:hover { background: #e6e9f0; }
+.btn-mare { border: 0; background: var(--verde); color: #fff; font-weight: 900; font-size: 1.5rem; padding: 16px 40px; border-radius: 18px; box-shadow: 0 6px 0 #137a48; }
+.btn-mare:active { transform: translateY(4px); box-shadow: 0 2px 0 #137a48; }
+.muted { color: var(--muted); }
+
+/* setări */
+.setari, .lobby { flex: 1; overflow: auto; padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.erou { text-align: center; }
+.erou h1 { font-size: 2.4rem; }
+.erou p { margin: 6px 0 0; color: var(--muted); font-size: 1.1rem; }
+.icon-mare { font-size: 4rem; line-height: 1.1; }
+.card { background: var(--card); border-radius: 18px; box-shadow: var(--umbra); padding: 16px 20px; width: min(900px, 100%); }
+.card h2 { font-size: 1.1rem; margin: 6px 0 10px; }
+.reguli ul { margin: 0; padding-left: 22px; line-height: 1.55; }
+.pastile { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.pastila { border: 2px solid #d5dae3; background: #fff; border-radius: 999px; padding: 8px 16px; font-weight: 800; }
+.pastila.activ { background: var(--verde); border-color: var(--verde); color: #fff; }
+.echipe { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.echipa { display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 14px; }
+.echipa.left { background: var(--rosu-deschis); }
+.echipa.right { background: var(--albastru-deschis); }
+.echipa input, .echipa textarea { font: inherit; border: 2px solid transparent; border-radius: 10px; padding: 8px 10px; background: #fff; }
+.echipa input { font-weight: 900; }
+.echipa.left input { color: var(--rosu); }
+.echipa.right input { color: var(--albastru); }
+
+/* lobby */
+.fata-in-fata { display: flex; align-items: center; gap: 20px; width: min(900px, 100%); }
+.lobby-jucator { flex: 1; text-align: center; border-radius: 22px; padding: 20px; color: #fff; box-shadow: var(--umbra); }
+.lobby-jucator.left { background: var(--rosu); }
+.lobby-jucator.right { background: var(--albastru); }
+.lobby-jucator .echipa-nume { font-weight: 800; opacity: .9; }
+.lobby-jucator .victorii { font-size: 3.4rem; font-weight: 900; }
+.lobby-jucator .cine { font-size: 1.8rem; font-weight: 900; margin: 6px 0 10px; }
+.lobby-jucator select { font: inherit; border-radius: 10px; border: 0; padding: 6px 10px; max-width: 100%; }
+.vs { font-size: 3rem; }
+.istoric ol { margin: 0; padding-left: 22px; line-height: 1.6; }
+
+/* meci */
+.meci { flex: 1; min-height: 0; position: relative; }
+.meci.impartit { display: grid; grid-template-columns: 1fr 1fr; }
+.meci.comun { display: flex; flex-direction: column; }
+.jumatate { position: relative; display: flex; flex-direction: column; min-height: 0; min-width: 0; padding: 10px; gap: 8px; overflow: hidden; }
+.jumatate.left { background: linear-gradient(#fff1f1, #ffe0e0); border-right: 3px solid #fff; }
+.jumatate.right { background: linear-gradient(#eef5ff, #dceaff); }
+.eticheta { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: 900; font-size: clamp(1rem, 2.6vmin, 1.6rem); }
+.eticheta .nume { padding: 4px 14px; border-radius: 999px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.left .eticheta .nume, .nume.left { background: var(--rosu); }
+.right .eticheta .nume, .nume.right { background: var(--albastru); }
+
+.intrebare { display: flex; flex-direction: column; gap: 8px; min-height: 0; }
+.intrebare .materie { font-size: clamp(.75rem, 1.7vmin, 1rem); color: var(--muted); font-weight: 700; text-align: center; }
+.intrebare .vizual { font-size: clamp(1.6rem, 5vmin, 3.4rem); text-align: center; line-height: 1.2; overflow-wrap: anywhere; }
+.intrebare .enunt { font-size: clamp(1.15rem, 3.8vmin, 2.6rem); font-weight: 900; text-align: center; line-height: 1.2; overflow-wrap: break-word; }
+.intrebare .enunt.mediu { font-size: clamp(1rem, 3.1vmin, 2.1rem); }
+.intrebare .enunt.lung { font-size: clamp(.95rem, 2.6vmin, 1.7rem); }
+.variante { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.varianta { position: relative; min-height: clamp(54px, 10vmin, 110px); border: 0; border-radius: 16px; background: #fff; box-shadow: 0 4px 0 #cfd6e3; font-weight: 900; font-size: clamp(1.1rem, 4.2vmin, 2.8rem); padding: 6px 10px; overflow-wrap: break-word; line-height: 1.1; }
+.varianta.t1 { font-size: clamp(1rem, 3.5vmin, 2.3rem); }
+.varianta.t2 { font-size: clamp(.95rem, 3vmin, 2rem); }
+.varianta.t3 { font-size: clamp(.9rem, 2.5vmin, 1.6rem); }
+.varianta.t4 { font-size: clamp(.85rem, 2.1vmin, 1.35rem); }
+.varianta:active { transform: translateY(3px); box-shadow: 0 1px 0 #cfd6e3; }
+.varianta .tasta { position: absolute; top: 4px; left: 8px; font-size: .7rem; color: #9aa3b2; font-weight: 700; }
+.varianta.corect { background: var(--verde); color: #fff; box-shadow: 0 4px 0 #137a48; }
+.varianta.gresit { background: var(--rosu); color: #fff; box-shadow: 0 4px 0 #a02a2e; animation: scutura .4s; }
+.raspuns-dat .varianta { pointer-events: none; }
+.intrebare.blocat { opacity: .45; pointer-events: none; filter: grayscale(.6); }
+@keyframes scutura { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+
+.cronometru { height: 10px; background: rgba(0,0,0,.08); border-radius: 999px; overflow: hidden; }
+.cronometru i { display: block; height: 100%; background: var(--galben); border-radius: 999px; transform-origin: left; }
+.mesaj-mare { position: absolute; inset: 0; display: grid; place-items: center; font-size: clamp(1.6rem, 6vmin, 4rem); font-weight: 900; pointer-events: none; text-shadow: 0 3px 0 #fff, 0 0 18px #fff; z-index: 4; animation: apare 1.2s forwards; }
+@keyframes apare { 0% { opacity: 0; transform: scale(.6); } 20% { opacity: 1; transform: scale(1.05); } 80% { opacity: 1; } 100% { opacity: 0; transform: scale(1); } }
+
+/* rezultat */
+.rezultat { position: absolute; inset: 0; background: rgba(15, 23, 42, .55); display: grid; place-items: center; z-index: 20; overflow: hidden; }
+.rezultat-card { background: #fff; border-radius: 26px; padding: 28px 36px; text-align: center; box-shadow: var(--umbra); max-width: 92%; display: flex; flex-direction: column; align-items: center; gap: 10px; z-index: 2; }
+.rezultat-card.left h1 { color: var(--rosu); }
+.rezultat-card.right h1 { color: var(--albastru); }
+.rezultat-card h1 { font-size: clamp(1.6rem, 5vmin, 3rem); }
+.rezultat-card p { margin: 0; color: var(--muted); font-size: 1.15rem; }
+.scoruri { display: flex; gap: 14px; margin: 6px 0 10px; }
+.scor { border-radius: 14px; padding: 10px 18px; color: #fff; display: flex; flex-direction: column; }
+.scor.left { background: var(--rosu); }
+.scor.right { background: var(--albastru); }
+.confetti { position: absolute; top: -12px; width: 10px; height: 16px; border-radius: 3px; animation: cade linear forwards; z-index: 1; }
+@keyframes cade { to { transform: translateY(110vh) rotate(720deg); } }
+
+@media (max-width: 700px) {
+  .echipe { grid-template-columns: 1fr; }
+  .fata-in-fata { flex-direction: column; }
+}
