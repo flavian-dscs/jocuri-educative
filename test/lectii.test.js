@@ -7,7 +7,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const SHARED = path.join(__dirname, '../public/games/shared');
-const FISIERE = ['lectii.js', 'lectii-matematica.js', 'lectii-romana.js', 'lectii-stiinte.js', 'lectii-istorie-geografie.js', 'banca.js', 'banca-romana.js', 'banca-engleza.js', 'banca-stiinte.js', 'banca-societate.js', 'banca-arte.js', 'banca-potrivire.js', 'materii.js', 'intrebari.js'];
+const FISIERE = ['lectii.js', 'lectii-matematica.js', 'lectii-romana.js', 'lectii-stiinte.js', 'lectii-istorie-geografie.js', 'lectii-alte-materii.js', 'banca.js', 'banca-romana.js', 'banca-engleza.js', 'banca-stiinte.js', 'banca-societate.js', 'banca-arte.js', 'banca-potrivire.js', 'materii.js', 'intrebari.js'];
 
 function incarca(storage = {}) {
   const ctx = { console, localStorage: { getItem: (k) => storage[k] ?? null, setItem() {} }, setTimeout, clearTimeout };
@@ -96,4 +96,17 @@ test('întrebările profesorului legate de o lecție apar în jocul cu acea lec�
   });
   const gen = ctx.JOCURI_INTREBARI.pentru(3, ['romana']);
   for (let i = 0; i < 10; i++) assert.strictEqual(gen.next().prompt, 'Întrebarea doamnei?');
+});
+
+test('fiecare materie din jocuri are lecții din programă, la fiecare clasă', () => {
+  const { JOCURI_LECTII: L, JOCURI_INTREBARI: Q } = incarca();
+  for (const g of [1, 2, 3, 4])
+    for (const m of Q.disponibile(g)) {
+      if (g === 3 && ['istorie', 'geografie'].includes(m)) continue; // în programă încep din clasa a IV-a
+      const n = L.pentru(g).filter((l) => L.materieJoc(l.subject) === m).length;
+      assert.ok(n >= 2, `clasa ${g}, ${m}: doar ${n} lecții`);
+    }
+  // lecțiile de engleză aleg vocea engleză pentru variantele fără diacritice
+  const l = L.gaseste('1-engleza-culorile');
+  assert.strictEqual(L.exercitiu(l, Math.random).subject, 'engleza');
 });

@@ -81,7 +81,9 @@ export function alegereLectii(cls, profQuestions) {
             h(
               'p',
               { class: 'muted' },
-              `Pentru ${g.nume} nu avem încă lecțiile din programă împărțite pe capitole. Jocul pune întrebări din toată materia, dacă ${g.nume} e bifată la „Materii în joc”.`,
+              grade === 3 && ['istorie', 'geografie'].includes(g.subject)
+                ? `${g.nume} se studiază după programă din clasa a IV-a. Jocul are totuși întrebări ușoare de ${g.nume.toLowerCase()}, dacă e bifată la „Materii în joc”.`
+                : `Pentru ${g.nume} nu avem încă lecțiile din programă împărțite pe capitole. Jocul pune întrebări din toată materia, dacă ${g.nume} e bifată la „Materii în joc”.`,
             ),
           ]
         : g

@@ -45,7 +45,7 @@
   'use strict';
   const app = document.getElementById('app');
   const cod = (location.pathname.split('/')[2] || new URLSearchParams(location.search).get('cod') || '').toUpperCase();
-  const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'materii', 'intrebari', 'joc'];
+  const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'materii', 'intrebari', 'joc'];
   const NETRIMISE = 'je:teme-netrimise';
   let el; // Joc.el, după încărcare
 

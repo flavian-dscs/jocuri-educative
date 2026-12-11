@@ -99,7 +99,8 @@ test/              teste automate
 
 Învățătorul alege, înainte de joc, **lecția (sau lecțiile) predată**, iar jocul folosește doar exercițiile din ea. Scopul este ca elevii să fixeze lecția prin joc.
 
-- Sunt 145 de lecții pentru clasele I–IV. Materiile sunt matematica, limba română, explorarea mediului și științele, istoria, geografia și educația civică. Lecțiile sunt grupate pe unități, după programa școlară.
+- Sunt 207 lecții pentru clasele I–IV, la toate materiile din jocuri: matematică, limba română, explorarea mediului și științe, istorie, geografie, educație civică, limba engleză, dezvoltare personală, muzică și mișcare, arte vizuale și abilități practice. Lecțiile sunt grupate pe unități, după programa școlară.
+- În cardul **Ce exersăm azi?** se bifează și **materiile în joc**, folosite când nu e aleasă o lecție anume.
 - Exercițiile sunt scrise de noi, după temele din programă. Nu sunt copiate din manuale. La matematică se generează la fiecare joc altele, cu explicație.
 - După fiecare răspuns apare o explicație (💡), ca elevul să înțeleagă de ce.
 - **Nivelul Recapitulare** are mai puține variante, numere mai mici, mai mult timp și explicații.

@@ -43,6 +43,7 @@
     istorie: 'Istorie',
     geografie: 'Geografie',
     civica: 'Educație civică',
+    engleza: 'Limba engleză',
     dezvoltare: 'Dezvoltare personală',
     muzica: 'Muzică și mișcare',
     arte: 'Arte vizuale',
