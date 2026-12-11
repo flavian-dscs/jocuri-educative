@@ -350,7 +350,7 @@ export async function studentPage({ params, refresh }) {
         [
           { label: 'Când', render: (r) => h('span', { class: 'small nowrap' }, fmtDateTime(r.created_at)) },
           { label: 'Joc', render: (r) => r.game_title },
-          { label: 'Rezultat', render: (r) => (r.won ? h('span', { class: 'badge good' }, '🏆 Câștigat') : h('span', { class: 'badge' }, 'Pierdut')) },
+          { label: 'Rezultat', render: (r) => (r.game_mode === 'clasa' ? h('span', { class: 'badge' }, '🧑‍🤝‍🧑 Toată clasa') : r.won ? h('span', { class: 'badge good' }, '🏆 Câștigat') : h('span', { class: 'badge' }, 'Pierdut')) },
           { label: 'Corecte', class: 'num', render: (r) => fmtNum(r.correct) },
           { label: 'XP', class: 'num', render: (r) => `+${fmtNum(r.xp)}` },
           { label: 'Bănuți', class: 'num', render: (r) => h('span', {}, '+', coins(r.coins)) },
@@ -381,16 +381,17 @@ export async function playPage({ params }) {
   const game = games.find((g) => g.id === params.gameId);
   if (!game) throw new Error('Jocul nu există.');
   const c = d.class;
+  const clasa = game.mode === 'clasa'; // joc cu toată clasa: doar prezenți / absenți
 
-  // repartizarea pe echipe: left / right / absent
+  // repartizarea pe echipe: left / right / absent (la jocurile cu toată clasa: left = prezent)
   const assign = new Map();
-  const split = () => shuffle(d.students).forEach((s, i) => assign.set(s.id, i % 2 ? 'right' : 'left'));
+  const split = () => shuffle(d.students).forEach((s, i) => assign.set(s.id, clasa || i % 2 === 0 ? 'left' : 'right'));
   split();
   const teamNames = { left: 'Echipa Roșie', right: 'Echipa Albastră' };
 
   const cols = h('div', { class: 'team-cols' });
   const absentBox = h('div');
-  const cycle = { left: 'right', right: 'absent', absent: 'left' };
+  const cycle = clasa ? { left: 'absent', absent: 'left', right: 'left' } : { left: 'right', right: 'absent', absent: 'left' };
   const chip = (s) =>
     h(
       'span',
@@ -400,6 +401,12 @@ export async function playPage({ params }) {
     );
   const draw = () => {
     const by = (side) => d.students.filter((s) => assign.get(s.id) === side);
+    if (clasa) {
+      cols.replaceChildren(h('div', { class: 'team-col left', style: { gridColumn: '1 / -1' } }, h('b', {}, `Prezenți: ${by('left').length} elevi`), h('div', {}, by('left').map(chip))));
+      const absent = by('absent');
+      absentBox.replaceChildren(absent.length ? h('div', {}, h('b', {}, 'Absenți: '), absent.map(chip)) : h('span', { class: 'muted small' }, 'Apasă pe un elev ca să-l marchezi absent. Toți elevii prezenți primesc recompensa la final.'));
+      return;
+    }
     cols.replaceChildren(
       ...['left', 'right'].map((side) =>
         h(
@@ -421,7 +428,8 @@ export async function playPage({ params }) {
     err.textContent = '';
     const left = d.students.filter((s) => assign.get(s.id) === 'left');
     const right = d.students.filter((s) => assign.get(s.id) === 'right');
-    if (!left.length || !right.length) return (err.textContent = 'Fiecare echipă are nevoie de cel puțin un elev.');
+    if (clasa && !left.length) return (err.textContent = 'Marchează cel puțin un elev prezent.');
+    if (!clasa && (!left.length || !right.length)) return (err.textContent = 'Fiecare echipă are nevoie de cel puțin un elev.');
     try {
       const res = await api.post(`/classes/${c.id}/sessions`, { game_id: game.id });
       launch(res, { left, right }, { ...teamNames });
@@ -438,12 +446,19 @@ export async function playPage({ params }) {
       sub: game.description,
     }),
     card(
-      'Echipele',
-      h('div', { class: 'stack' }, cols, absentBox, err, h('div', { class: 'actions' }, h('button', { class: 'btn', onclick: () => (split(), draw()) }, '🔀 Împarte din nou'), h('button', { class: 'btn btn-accent btn-lg', onclick: start }, '▶ Pornește jocul'))),
+      clasa ? 'Cine e prezent' : 'Echipele',
+      h('div', { class: 'stack' }, cols, absentBox, err, h('div', { class: 'actions' }, clasa ? null : h('button', { class: 'btn', onclick: () => (split(), draw()) }, '🔀 Împarte din nou'), h('button', { class: 'btn btn-accent btn-lg', onclick: start }, '▶ Pornește jocul'))),
     ),
     card(
       'Cum se câștigă bănuți și XP',
-      h(
+      clasa
+        ? h(
+            'ul',
+            {},
+            h('li', {}, 'Joacă toată clasa odată. Nu există câștigători și pierzători.'),
+            h('li', {}, 'La final, fiecare elev prezent primește ', h('b', {}, '+5 XP'), ' și ', h('b', {}, '+1 bănuț'), ' pentru fiecare rundă jucată (cel mult 40 XP și 8 bănuți).'),
+          )
+        : h(
         'ul',
         {},
         h('li', {}, 'Fiecare răspuns corect: ', h('b', {}, '+10 XP'), ' și ', h('b', {}, '+2 bănuți')),
@@ -504,6 +519,17 @@ export async function playPage({ params }) {
     async function onMessage(e) {
       if (e.origin !== location.origin || e.source !== frame.contentWindow) return;
       const m = e.data;
+      if (m?.type === 'jocuri:clasa' && clasa) {
+        try {
+          const r = await api.post(`/sessions/${res.session.id}/class-reward`, { student_ids: teams.left.map((s) => s.id), rounds: m.rounds });
+          const x = r.results[0];
+          if (x) showReward(feed, { ...x, name: `Toți cei ${r.results.length} elevi prezenți`, levelUp: false });
+          for (const y of r.results.filter((y) => y.levelUp)) showReward(feed, y);
+        } catch (ex) {
+          toast(ex.message, 'error');
+        }
+        return;
+      }
       if (m?.type !== 'jocuri:duel') return;
       const left = byName.get(m.players?.left);
       const right = byName.get(m.players?.right);
@@ -557,7 +583,7 @@ export async function playPage({ params }) {
                 'div',
                 { class: 'summary-row' },
                 avatar(s, 44),
-                h('div', {}, h('b', {}, `${s.first_name} ${s.last_name}`), h('div', { class: 'small muted' }, `${s.duels === 1 ? '1 duel' : `${s.duels} dueluri`} · ${s.wins} câștigat${s.wins === 1 ? '' : 'e'} · ${s.rank}`)),
+                h('div', {}, h('b', {}, `${s.first_name} ${s.last_name}`), h('div', { class: 'small muted' }, clasa ? `A participat · ${s.rank}` : `${s.duels === 1 ? '1 duel' : `${s.duels} dueluri`} · ${s.wins} câștigat${s.wins === 1 ? '' : 'e'} · ${s.rank}`)),
                 levelPill(s.level),
                 h('div', { class: 'num' }, h('b', {}, `+${fmtNum(s.xp_gained)} XP`), h('div', {}, '+', coins(s.coins_gained))),
               ),

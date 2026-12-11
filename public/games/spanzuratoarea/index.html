@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spânzurătoarea</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .meci.comun { padding: 10px 14px; gap: 8px; }
+  .panouri { display: flex; gap: 12px; justify-content: center; align-items: center; flex: 0 0 auto; }
+  .panou { border-radius: 999px; padding: 6px 18px; color: #fff; font-weight: 900; font-size: clamp(1rem, 2.8vmin, 1.7rem); opacity: .45; transition: opacity .2s, transform .2s; }
+  .panou.left { background: var(--rosu); }
+  .panou.right { background: var(--albastru); }
+  .panou.activ { opacity: 1; transform: scale(1.05); box-shadow: 0 0 0 4px #ffe58a; }
+  .runda-info { font-weight: 800; color: var(--muted); }
+  .centru { flex: 1; min-height: 0; display: flex; gap: 20px; align-items: center; position: relative; }
+  .desen { height: 100%; max-height: 52vh; aspect-ratio: 1; background: #fff; border-radius: 18px; box-shadow: var(--umbra); flex: 0 0 auto; }
+  .desen .p { stroke: #3b4252; stroke-width: 6; stroke-linecap: round; fill: none; opacity: 0; transition: opacity .3s; }
+  .desen .p.vizibil { opacity: 1; }
+  .joc { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 12px; align-items: center; }
+  .indiciu { font-size: clamp(1rem, 3vmin, 1.9rem); font-weight: 800; text-align: center; color: #374151; }
+  .indiciu small { display: block; color: var(--muted); font-size: .6em; }
+  .cuvant { display: flex; gap: clamp(4px, 1vmin, 10px); flex-wrap: wrap; justify-content: center; }
+  .cuvant span { width: clamp(28px, 5.6vmin, 60px); height: clamp(38px, 7.4vmin, 78px); border-bottom: 5px solid #3b4252; display: grid; place-items: center; font-size: clamp(1.4rem, 5vmin, 3.2rem); font-weight: 900; }
+  .cuvant span.nou { animation: apare-lit .4s; color: var(--verde); }
+  .cuvant span.ratat { color: var(--rosu); }
+  @keyframes apare-lit { from { transform: scale(.2); } }
+  .tastatura { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; max-width: 820px; }
+  .tastatura button { width: clamp(34px, 6vmin, 62px); height: clamp(38px, 6.6vmin, 66px); border: 0; border-radius: 12px; background: #fff; box-shadow: 0 4px 0 #cfd6e3; font-weight: 900; font-size: clamp(1rem, 3vmin, 1.8rem); }
+  .tastatura button:active { transform: translateY(3px); box-shadow: 0 1px 0 #cfd6e3; }
+  .tastatura button.da { background: var(--verde); color: #fff; box-shadow: 0 4px 0 #137a48; }
+  .tastatura button.nu { background: #e5e7eb; color: #9ca3af; box-shadow: none; }
+  .tastatura.blocat button { pointer-events: none; }
+  @media (max-width: 800px) { .centru { flex-direction: column; } .desen { max-height: 26vh; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const ALFABET = 'AĂÂBCDEFGHIÎJKLMNOPQRSȘTȚUVWXYZ'.split('');
+  const GRESELI = 8;
+  const CUVINTE_PE_DUEL = 3;
+  const TIMP = 20;
+  const BONUS = 2;
+
+  // cuvinte de rezervă, cu indicii (mai ales pentru matematică)
+  const REZERVA = [
+    ['triunghi', 'Figura geometrică cu trei laturi'], ['pătrat', 'Figura cu patru laturi egale și patru unghiuri drepte'], ['cerc', 'Figura rotundă, fără colțuri'],
+    ['adunare', 'Operația care se face cu semnul +'], ['scădere', 'Operația care se face cu semnul −'], ['înmulțire', 'Operația care se face cu semnul ×'],
+    ['împărțire', 'Operația care se face cu semnul :'], ['sumă', 'Rezultatul adunării'], ['diferență', 'Rezultatul scăderii'], ['produs', 'Rezultatul înmulțirii'],
+    ['duzină', 'Un grup de 12 bucăți'], ['centimetru', 'Unitate de măsură pentru lungimi mici'], ['litru', 'Unitate de măsură pentru lichide'],
+    ['kilogram', 'Unitate de măsură pentru masă'], ['minut', 'Are 60 de secunde'], ['săptămână', 'Are 7 zile'], ['decembrie', 'Ultima lună a anului'],
+    ['dreptunghi', 'Are patru unghiuri drepte și laturile opuse egale'], ['cub', 'Corp geometric cu 6 fețe pătrate'], ['sferă', 'Corp geometric rotund, ca o minge'],
+  ];
+  const BUN = /^[a-zăâîșț]{3,12}$/i;
+
+  function cuvantNou(ctx, folosite) {
+    for (let t = 0; t < 80; t++) {
+      const ex = ctx.intrebare();
+      const r = String(ex.choices[ex.correctIndex]).trim();
+      if (!BUN.test(r) || folosite.has(r.toLowerCase())) continue;
+      if (ex.prompt.toLowerCase().includes(r.toLowerCase()) || /liter|silab/i.test(ex.prompt)) continue;
+      return { cuvant: r.toUpperCase(), indiciu: ex.prompt, vizual: ex.visual || null, materie: ex.topic || '' };
+    }
+    const lista = REZERVA.filter(([w]) => !folosite.has(w));
+    const [w, ind] = lista[Math.floor(Math.random() * lista.length)] || REZERVA[0];
+    return { cuvant: w.toUpperCase(), indiciu: ind, materie: 'Matematică' };
+  }
+
+  // desenul clasic, din 8 bucăți
+  const BUCATI = [
+    '<line class="p" x1="15" y1="190" x2="110" y2="190"/>',
+    '<line class="p" x1="45" y1="190" x2="45" y2="15"/>',
+    '<line class="p" x1="45" y1="15" x2="140" y2="15"/>',
+    '<line class="p" x1="140" y1="15" x2="140" y2="40"/>',
+    '<circle class="p" cx="140" cy="57" r="17"/>',
+    '<line class="p" x1="140" y1="74" x2="140" y2="128"/>',
+    '<path class="p" d="M110 96 L140 86 L170 96"/>',
+    '<path class="p" d="M118 168 L140 128 L162 168"/>',
+  ];
+
+  Joc.porneste({
+    id: 'spanzuratoarea',
+    titlu: 'Spânzurătoarea',
+    icon: '🔤',
+    ecran: 'comun',
+    descriere: 'Ghicește cuvântul literă cu literă. Indiciul vine din lecții!',
+    reguli: [
+      'Pe ecran apare un indiciu (o întrebare din materiile alese) și liniuțe pentru fiecare literă a răspunsului.',
+      'Jucătorii aleg pe rând câte o literă. Literă bună = un punct și mai alegi o dată.',
+      `Literă greșită = se mai desenează o bucată, iar rândul trece la celălalt. După ${GRESELI} greșeli, cuvântul se dezvăluie.`,
+      `Cine completează cuvântul primește încă ${BONUS} puncte.`,
+      `Se joacă ${CUVINTE_PE_DUEL} cuvinte. Câștigă cine are mai multe puncte.`,
+    ],
+    meci(ctx) {
+      const alt = (s) => (s === 'left' ? 'right' : 'left');
+      const puncte = { left: 0, right: 0 };
+      const folosite = new Set();
+      let nr = 0;
+      let cine = Math.random() < 0.5 ? 'left' : 'right';
+
+      const panou = {
+        left: el('div', { class: 'panou left' }),
+        right: el('div', { class: 'panou right' }),
+      };
+      const rundaInfo = el('div', { class: 'runda-info' });
+      const desen = el('div', { html: `<svg class="desen" viewBox="0 0 200 200">${BUCATI.join('')}</svg>` }).firstChild;
+      const indiciu = el('div', { class: 'indiciu' });
+      const cuvantEl = el('div', { class: 'cuvant' });
+      const cron = el('i');
+      const tastatura = el('div', { class: 'tastatura' });
+      const centru = el('div', { class: 'centru' }, desen, el('div', { class: 'joc' }, indiciu, cuvantEl, tastatura));
+      ctx.zona.append(el('div', { class: 'panouri' }, panou.left, rundaInfo, panou.right), el('div', { class: 'cronometru' }, cron), centru);
+
+      let w, ghicite, greseli, butoane, ceas;
+      const deseneazaPanouri = () => {
+        for (const s of ['left', 'right']) {
+          panou[s].textContent = `${ctx.jucator(s).nume}: ${puncte[s]} p`;
+          panou[s].classList.toggle('activ', s === cine);
+        }
+        rundaInfo.textContent = `Cuvântul ${nr} din ${CUVINTE_PE_DUEL}`;
+      };
+
+      function porneste() {
+        nr++;
+        w = cuvantNou(ctx, folosite);
+        folosite.add(w.cuvant.toLowerCase());
+        ghicite = new Set();
+        greseli = 0;
+        desen.querySelectorAll('.p').forEach((p) => p.classList.remove('vizibil'));
+        indiciu.replaceChildren(...[el('small', {}, `Indiciu · ${w.materie}`), w.vizual ? el('div', { style: { fontSize: '2em' } }, w.vizual) : null, w.indiciu].filter(Boolean));
+        butoane = {};
+        tastatura.replaceChildren(...ALFABET.map((l) => (butoane[l] = el('button', { onclick: () => alege(l) }, l))));
+        tastatura.classList.remove('blocat');
+        deseneazaCuvant();
+        tura();
+      }
+
+      function deseneazaCuvant(noua, toate) {
+        cuvantEl.replaceChildren(
+          ...[...w.cuvant].map((l) => {
+            const v = ghicite.has(l);
+            return el('span', { class: v && l === noua ? 'nou' : !v && toate ? 'ratat' : '' }, v || toate ? l : '');
+          }),
+        );
+      }
+
+      function tura() {
+        deseneazaPanouri();
+        clearTimeout(ceas);
+        cron.style.transition = 'none';
+        cron.style.transform = 'scaleX(1)';
+        void cron.offsetWidth;
+        cron.style.transition = `transform ${TIMP}s linear`;
+        cron.style.transform = 'scaleX(0)';
+        ceas = ctx.dupa(TIMP * 1000, () => {
+          ctx.sunet.gresit();
+          centru.append(el('div', { class: 'mesaj-mare' }, 'Timpul a expirat! ⏱'));
+          cine = alt(cine);
+          tura();
+        });
+      }
+
+      function alege(l) {
+        if (ghicite.has(l) || butoane[l].classList.contains('nu') || tastatura.classList.contains('blocat')) return;
+        const are = w.cuvant.includes(l);
+        if (are) {
+          ghicite.add(l);
+          puncte[cine]++;
+          butoane[l].classList.add('da');
+          ctx.sunet.ok();
+          deseneazaCuvant(l);
+          if ([...w.cuvant].every((x) => ghicite.has(x))) {
+            puncte[cine] += BONUS;
+            centru.append(el('div', { class: 'mesaj-mare' }, `${ctx.jucator(cine).nume} a ghicit cuvântul! +${BONUS} 🎉`));
+            return terminaCuvant();
+          }
+          tura();
+        } else {
+          greseli++;
+          butoane[l].classList.add('nu');
+          ctx.sunet.gresit();
+          desen.querySelectorAll('.p')[greseli - 1]?.classList.add('vizibil');
+          if (greseli >= GRESELI) {
+            deseneazaCuvant(null, true);
+            centru.append(el('div', { class: 'mesaj-mare' }, `Cuvântul era ${w.cuvant}`));
+            return terminaCuvant();
+          }
+          cine = alt(cine);
+          tura();
+        }
+      }
+
+      function terminaCuvant() {
+        clearTimeout(ceas);
+        cron.style.transition = 'none';
+        tastatura.classList.add('blocat');
+        deseneazaPanouri();
+        if (nr >= CUVINTE_PE_DUEL) {
+          const l = puncte.left, r = puncte.right;
+          return ctx.dupa(2200, () => ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: { ...puncte }, mesaj: `S-au ghicit ${CUVINTE_PE_DUEL} cuvinte.` }));
+        }
+        cine = nr % 2 ? alt(cine) : cine;
+        ctx.dupa(2600, porneste);
+      }
+
+      // tastatura fizică
+      const onKey = (e) => {
+        const l = e.key.toUpperCase();
+        if (butoane?.[l]) (e.preventDefault(), alege(l));
+      };
+      window.addEventListener('keydown', onKey);
+      porneste();
+      return () => window.removeEventListener('keydown', onKey);
+    },
+  });
+})();
+</script>
+</body>
+</html>

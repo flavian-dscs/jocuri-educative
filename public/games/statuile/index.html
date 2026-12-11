@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statuile</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .meci.comun { padding: 14px; gap: 10px; transition: background .4s; }
+  .meci.dans { background: linear-gradient(135deg, #b9f6ca, #7ee2a8); }
+  .meci.statui { background: linear-gradient(135deg, #ffd1d1, #ff9a9a); }
+  .meci.raspuns { background: linear-gradient(135deg, #fff4c2, #ffe08a); }
+  .runda { text-align: center; font-weight: 900; color: rgba(0,0,0,.55); font-size: clamp(1rem, 2.6vmin, 1.5rem); }
+  .scena { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px; width: min(1200px, 100%); margin: 0 auto; position: relative; }
+  .strigat { font-size: clamp(3rem, 14vmin, 9rem); font-weight: 900; text-align: center; line-height: 1; text-shadow: 0 6px 0 rgba(255,255,255,.6); }
+  .dansatori { font-size: clamp(3rem, 14vmin, 9rem); display: flex; gap: 4vmin; }
+  .dansatori span { display: inline-block; animation: danseaza .6s ease-in-out infinite alternate; }
+  .dansatori span:nth-child(2) { animation-delay: .2s; }
+  .dansatori span:nth-child(3) { animation-delay: .4s; }
+  @keyframes danseaza { from { transform: translateY(0) rotate(-12deg); } to { transform: translateY(-22%) rotate(12deg); } }
+  .indicatie { font-size: clamp(1.2rem, 4vmin, 2.6rem); font-weight: 800; text-align: center; }
+  .poze { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .poza { background: #fff; border-radius: 16px; padding: 6px 14px; font-weight: 900; font-size: clamp(.9rem, 2.4vmin, 1.4rem); display: flex; align-items: center; gap: 6px; }
+  .poza b { font-size: 1.8em; }
+  .scena .intrebare { width: 100%; }
+  .scena .variante { grid-template-columns: repeat(2, 1fr); }
+  .scena .varianta { pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const RUNDE = 8;
+  const POZE = [['🙆', 'mâinile sus'], ['🙅', 'brațele încrucișate'], ['🤷', 'mâinile în lături'], ['🧎', 'ghemuit']];
+  const TIMP_STATUIE = 12;
+  // o melodie veselă, cântată în buclă cât timp se dansează
+  const MELODIE = [523, 659, 784, 659, 587, 698, 880, 698, 523, 659, 784, 1047, 988, 784, 659, 587];
+
+  Joc.porneste({
+    id: 'statuile',
+    titlu: 'Statuile',
+    icon: '🗿',
+    mod: 'clasa',
+    ecran: 'comun',
+    descriere: '„Unu, doi, trei, la perete stai!” Joc de mișcare pentru toată clasa: dansați, apoi înghețați în poza răspunsului corect!',
+    reguli: [
+      'Joacă toată clasa, în picioare, lângă bănci.',
+      '🟢 Cât timp cântă muzica și ecranul e verde, toată lumea dansează.',
+      '🔴 Când muzica se oprește și ecranul se face roșu: STATUI! Apare o întrebare.',
+      `Fiecare variantă de răspuns are o poză: ${POZE.map(([e, n]) => `${e} ${n}`).join(', ')}. Înghețați în poza răspunsului pe care îl credeți corect!`,
+      'După câteva secunde apare răspunsul corect. Cine a stat în poza bună a câștigat runda!',
+      `Jocul are ${RUNDE} runde. La final, toți elevii prezenți primesc bănuți și XP pentru participare.`,
+    ],
+    meci(ctx) {
+      const zona = ctx.zona;
+      const runda = el('div', { class: 'runda' });
+      const scena = el('div', { class: 'scena' });
+      zona.append(runda, scena);
+      ctx.rundeJucate = 0;
+      let muzica = null;
+      const opresteMuzica = () => (clearInterval(muzica), (muzica = null));
+
+      function dans() {
+        if (ctx.rundeJucate >= RUNDE) return ctx.sfarsit({ runde: ctx.rundeJucate });
+        runda.textContent = `Runda ${ctx.rundeJucate + 1} din ${RUNDE}`;
+        zona.className = 'meci comun dans';
+        scena.replaceChildren(el('div', { class: 'dansatori' }, el('span', {}, '💃'), el('span', {}, '🕺'), el('span', {}, '🪩')), el('div', { class: 'strigat' }, 'Dansați!'), el('div', { class: 'indicatie' }, 'Când se oprește muzica, înghețați!'));
+        let k = 0;
+        muzica = ctx.interval(220, () => Joc.ton(MELODIE[k++ % MELODIE.length], 0, 0.18, 'triangle', 0.1));
+        ctx.dupa(5000 + Math.random() * 5000, statui);
+      }
+
+      function statui() {
+        opresteMuzica();
+        Joc.sunet.gresit();
+        zona.className = 'meci comun statui';
+        scena.replaceChildren(el('div', { class: 'strigat' }, '🔴 STATUI!'));
+        ctx.dupa(1400, intrebare);
+      }
+
+      function intrebare() {
+        const ex = ctx.intrebare();
+        const cuPoze = { ...ex, choices: ex.choices.map((c, i) => `${POZE[i][0]} ${c}`) };
+        const nod = ctx.raspunsuri(cuPoze, {});
+        const cron = el('i');
+        scena.replaceChildren(
+          el('div', { class: 'indicatie' }, '🗿 Înghețați în poza răspunsului corect!'),
+          el('div', { class: 'poze' }, ex.choices.map((_, i) => el('div', { class: 'poza' }, el('b', {}, POZE[i][0]), POZE[i][1]))),
+          el('div', { class: 'cronometru', style: { width: '100%' } }, cron),
+          nod,
+        );
+        cron.style.transform = 'scaleX(1)';
+        void cron.offsetWidth;
+        cron.style.transition = `transform ${TIMP_STATUIE}s linear`;
+        cron.style.transform = 'scaleX(0)';
+        ctx.dupa(TIMP_STATUIE * 1000, () => {
+          nod.expira();
+          zona.className = 'meci comun raspuns';
+          Joc.sunet.ok();
+          const [e, n] = POZE[ex.correctIndex];
+          scena.prepend(el('div', { class: 'strigat', style: { fontSize: 'clamp(1.6rem, 6vmin, 4rem)' } }, `Corect: ${e} ${n}!`));
+          ctx.rundeJucate++;
+          ctx.dupa(5000, dans);
+        });
+      }
+
+      dans();
+      return opresteMuzica;
+    },
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Țări, orașe, ape, munți</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .litera-mare { display: grid; place-items: center; width: clamp(48px, 10vmin, 100px); aspect-ratio: 1; border-radius: 18px; background: #fff; box-shadow: var(--umbra); font-size: clamp(2rem, 7vmin, 4.4rem); font-weight: 900; }
+  .sus { display: flex; gap: 12px; align-items: center; }
+  .categorii { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; }
+  .categorii span { background: rgba(255,255,255,.7); border-radius: 999px; padding: 3px 10px; font-weight: 800; font-size: clamp(.75rem, 2vmin, 1.1rem); }
+  .categorii span.acum { background: #ffe58a; }
+  .categorii span.ok { background: var(--verde); color: #fff; }
+  .categorii span.nu { background: var(--rosu); color: #fff; }
+  .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
+  .stop { position: absolute; top: 0; left: 0; right: 0; text-align: center; font-size: clamp(1.6rem, 6vmin, 3.6rem); font-weight: 900; color: var(--rosu); background: rgba(255,255,255,.85); z-index: 3; border-radius: 16px; pointer-events: none; padding: 4px; }
+  .gata-mesaj { text-align: center; font-size: clamp(1.2rem, 4vmin, 2.4rem); font-weight: 900; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el, shuffle } = Joc;
+  const date = (s) => s.split(',').map((x) => x.trim()).filter(Boolean);
+  const CATEGORII = {
+    tari: { nume: 'Țară', lista: date('Albania, Austria, Argentina, Australia, Belgia, Brazilia, Bulgaria, Canada, Cehia, Chile, China, Croația, Danemarca, Egipt, Elveția, Estonia, Finlanda, Franța, Germania, Grecia, India, Irlanda, Islanda, Italia, Japonia, Kenya, Letonia, Lituania, Maroc, Mexic, Norvegia, Olanda, Polonia, Portugalia, Peru, Rusia, România, Serbia, Slovacia, Slovenia, Spania, Suedia, Turcia, Ucraina, Ungaria, Vietnam') },
+    orase: { nume: 'Oraș din România', lista: date('Alba Iulia, Arad, Bacău, Baia Mare, Brașov, Brăila, București, Buzău, Cluj-Napoca, Constanța, Craiova, Deva, Focșani, Galați, Giurgiu, Hunedoara, Iași, Lugoj, Mangalia, Mediaș, Oradea, Ploiești, Pitești, Piatra Neamț, Reșița, Satu Mare, Sibiu, Suceava, Slatina, Târgu Mureș, Târgu Jiu, Timișoara, Tulcea, Vaslui, Zalău') },
+    ape: { nume: 'Apă (râu, lac, mare)', lista: date('Argeș, Bistrița, Bega, Cerna, Crișul Repede, Dâmbovița, Dunărea, Ialomița, Jiu, Lacul Roșu, Marea Neagră, Mureș, Nera, Olt, Prut, Siret, Someș, Timiș, Tisa, Vedea, Lacul Sfânta Ana, Lotru, Vișeu') },
+    munti: { nume: 'Munte din România', lista: date('Apuseni, Bucegi, Baiului, Bârgău, Ceahlău, Călimani, Ciucaș, Făgăraș, Godeanu, Gutâi, Harghita, Iezer, Leaota, Lotrului, Măcin, Parâng, Piatra Craiului, Postăvarul, Retezat, Rodnei, Semenic, Țarcu, Vlădeasa, Zarand') },
+    animale: { nume: 'Animal', lista: date('albină, arici, bufniță, broască, cal, câine, cerb, căprioară, delfin, elefant, fluture, furnică, girafă, gâscă, hipopotam, iepure, jaguar, leu, lup, melc, maimuță, oaie, pisică, porc, rață, rândunică, șarpe, șoarece, tigru, urs, vulpe, veveriță, zebră, zimbru, nevăstuică, papagal, ied, gorilă, dihor') },
+    plante: { nume: 'Plantă (floare, fruct, legumă, copac)', lista: date('ardei, afină, banană, brad, cais, castravete, căpșună, ceapă, dovleac, fasole, garoafă, gutuie, lalea, lămâie, mac, măr, morcov, nuc, narcisă, orez, păpădie, pară, roșie, salată, stejar, trandafir, tei, usturoi, vișină, zmeură, iasomie, gălbenele, ghiocel, ovăz, ridiche, mazăre, fag, ienupăr') },
+    nume: { nume: 'Nume de persoană', lista: date('Ana, Andrei, Bianca, Bogdan, Cristina, Cătălin, Diana, Dan, Elena, Emil, Florin, Gabriela, George, Horia, Ioana, Ion, Iulia, Larisa, Laura, Mihai, Maria, Nicoleta, Nicu, Oana, Ovidiu, Paul, Petra, Radu, Raluca, Sorin, Sofia, Tudor, Teodora, Vlad, Victoria, Zoe, Ghiță, Gelu, Fănel, Felicia, Eric, Ilinca, Ursula, Valentin') },
+  };
+  const PE_CLASE = { mici: ['animale', 'plante', 'nume'], mari: ['tari', 'orase', 'ape', 'munti', 'animale', 'plante'] };
+  const LITERE_PE_DUEL = 3;
+  const TIMP_LITERA = 60;
+  const TIMP_STOP = 6;
+  const PUNCTE = 10;
+  const BONUS_STOP = 5;
+
+  const prima = (w) => w[0].toUpperCase();
+  function categoriiPentru(grade) {
+    return grade <= 2 ? PE_CLASE.mici : PE_CLASE.mari;
+  }
+  /** Literele pentru care există un răspuns în cel puțin 3 categorii. */
+  function litere(grade) {
+    const cats = categoriiPentru(grade);
+    const set = new Set(cats.flatMap((c) => CATEGORII[c].lista.map(prima)));
+    return [...set].filter((l) => cats.filter((c) => CATEGORII[c].lista.some((w) => prima(w) === l)).length >= 3);
+  }
+  function intrebare(cat, l) {
+    const { nume, lista } = CATEGORII[cat];
+    const bune = lista.filter((w) => prima(w) === l);
+    const corect = bune[Math.floor(Math.random() * bune.length)];
+    // capcane: aceeași categorie, altă literă + altă categorie, aceeași literă
+    const altaLitera = shuffle(lista.filter((w) => prima(w) !== l)).slice(0, 2);
+    const altaCat = shuffle(Object.entries(CATEGORII).filter(([k]) => k !== cat).flatMap(([, c]) => c.lista).filter((w) => prima(w) === l && !lista.includes(w)));
+    const rele = [...altaLitera, ...(altaCat.length ? [altaCat[0]] : shuffle(lista.filter((w) => prima(w) !== l && !altaLitera.includes(w))).slice(0, 1))];
+    const choices = shuffle([corect, ...rele]);
+    return { subject: 'geografie', topic: `${nume} cu litera ${l}`, prompt: `${nume} cu litera ${l}`, choices, correctIndex: choices.indexOf(corect) };
+  }
+
+  Joc.porneste({
+    id: 'tari-orase',
+    titlu: 'Țări, orașe, ape, munți',
+    icon: '🗺️',
+    ecran: 'impartit',
+    descriere: 'Se alege o literă și completezi fiecare categorie. Cine termină primul strigă STOP!',
+    reguli: [
+      'Doi jucători, fiecare pe jumătatea lui de ecran, joacă în același timp.',
+      'Apare o literă. Pentru fiecare categorie (țară, oraș, apă, munte, animal, plantă) alegi răspunsul care începe cu litera aceea.',
+      'Atenție la capcane: unele variante au altă literă, altele sunt din altă categorie!',
+      `Fiecare răspuns corect: ${PUNCTE} puncte. Ai o singură încercare pentru fiecare categorie.`,
+      `Cine termină primul strigă STOP! și primește ${BONUS_STOP} puncte în plus. Celălalt mai are ${TIMP_STOP} secunde.`,
+      `Se joacă ${LITERE_PE_DUEL} litere. La clasele I–II categoriile sunt: animal, plantă, nume.`,
+    ],
+    meci(ctx) {
+      const grade = ctx.setari.grade;
+      const cats = categoriiPentru(grade);
+      const litereBune = shuffle(litere(grade)).slice(0, LITERE_PE_DUEL);
+      const stare = {};
+      let nr = -1;
+      let litera = null;
+      let catsLitera = [];
+      let stopDat = false;
+      let ceasLitera = null;
+      for (const side of ['left', 'right']) stare[side] = jumatate(side);
+      const scoruri = () => ({ left: stare.left.corecte, right: stare.right.corecte });
+
+      function literaNoua() {
+        nr++;
+        if (nr >= litereBune.length) {
+          const l = stare.left.puncte, r = stare.right.puncte;
+          return ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: `Puncte: ${stare.left.puncte} – ${stare.right.puncte}` });
+        }
+        litera = litereBune[nr];
+        catsLitera = cats.filter((c) => CATEGORII[c].lista.some((w) => prima(w) === litera));
+        stopDat = false;
+        incheiata = false;
+        ctx.sunet.start();
+        for (const s of Object.values(stare)) s.porneste();
+        clearTimeout(ceasLitera);
+        ceasLitera = ctx.dupa(TIMP_LITERA * 1000, () => incheieLitera('Timpul a expirat!'));
+      }
+      let incheiata = false;
+      function incheieLitera(motiv) {
+        if (incheiata) return;
+        incheiata = true;
+        clearTimeout(ceasLitera);
+        for (const s of Object.values(stare)) s.opreste(motiv);
+        ctx.dupa(2600, literaNoua);
+      }
+      function aTerminat(side) {
+        const alt = side === 'left' ? 'right' : 'left';
+        if (!stopDat) {
+          stopDat = true;
+          stare[side].puncte += BONUS_STOP;
+          stare[side].afiseazaPuncte();
+          ctx.sunet.victorie();
+          if (stare[alt].terminat) return incheieLitera();
+          stare[alt].stop(side);
+          clearTimeout(ceasLitera);
+          ceasLitera = ctx.dupa(TIMP_STOP * 1000, () => incheieLitera('STOP!'));
+        } else incheieLitera();
+      }
+
+      function jumatate(side) {
+        const j = ctx.jucator(side);
+        const s = { puncte: 0, corecte: 0, terminat: false };
+        const punctaj = el('span');
+        const literaEl = el('div', { class: 'litera-mare' }, '?');
+        const catEl = el('div', { class: 'categorii' });
+        const parte = el('div', { class: 'parte' });
+        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), punctaj), el('div', { class: 'sus' }, literaEl, catEl), parte));
+        s.afiseazaPuncte = () => (punctaj.textContent = `⭐ ${s.puncte} puncte`);
+        s.afiseazaPuncte();
+        let pas = 0;
+        let rez = [];
+        let gen = 0;
+        let nod = null;
+        const deseneazaCat = () =>
+          catEl.replaceChildren(...catsLitera.map((c, i) => el('span', { class: rez[i] === true ? 'ok' : rez[i] === false ? 'nu' : i === pas ? 'acum' : '' }, CATEGORII[c].nume.split(' (')[0])));
+        s.porneste = () => {
+          pas = 0;
+          rez = [];
+          gen++;
+          s.terminat = false;
+          literaEl.textContent = litera;
+          urmatoarea();
+        };
+        function urmatoarea() {
+          if (s.terminat) return;
+          deseneazaCat();
+          if (pas >= catsLitera.length) {
+            s.terminat = true;
+            parte.replaceChildren(el('div', { class: 'gata-mesaj' }, 'Gata! ✋'));
+            return aTerminat(side);
+          }
+          const ex = intrebare(catsLitera[pas], litera);
+          const g = gen;
+          parte.replaceChildren(
+            (nod = ctx.raspunsuri(ex, {
+              taste: ctx.tasteFor(side),
+              onRaspuns(corect) {
+                rez[pas] = corect;
+                if (corect) {
+                  s.puncte += PUNCTE;
+                  s.corecte++;
+                  ctx.sunet.ok();
+                } else ctx.sunet.gresit();
+                s.afiseazaPuncte();
+                pas++;
+                ctx.dupa(corect ? 500 : 1400, () => g === gen && urmatoarea());
+              },
+            })),
+          );
+        }
+        s.stop = (cine) => parte.append(el('div', { class: 'stop' }, el('div', {}, '✋ STOP!', el('div', { style: { fontSize: '.35em', color: 'var(--text)' } }, `${ctx.jucator(cine).nume} a terminat. Mai ai ${TIMP_STOP} secunde!`))));
+        s.opreste = (motiv) => {
+          s.terminat = true;
+          nod?.elibereaza();
+          deseneazaCat();
+          parte.replaceChildren(el('div', { class: 'gata-mesaj' }, motiv || 'Gata!', el('div', { style: { fontSize: '.6em', color: 'var(--muted)' } }, `${rez.filter(Boolean).length} din ${catsLitera.length} corecte`)));
+        };
+        return s;
+      }
+
+      literaNoua();
+    },
+  });
+})();
+</script>
+</body>
+</html>

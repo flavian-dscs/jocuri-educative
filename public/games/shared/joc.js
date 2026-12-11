@@ -237,8 +237,8 @@
           el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('p', {}, joc.descriere)),
           el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r)))),
           el('section', { class: 'card' }, el('h2', {}, 'Clasa'), clase, el('h2', {}, 'Materii'), pastile),
-          el('section', { class: 'card' }, el('h2', {}, 'Echipele'), el('div', { class: 'echipe' }, echipa('left'), echipa('right'))),
-          el('button', { class: 'btn-mare', onclick: () => (salveaza(), ecranLobby()) }, '▶ Începe jocul'),
+          joc.mod === 'clasa' ? null : el('section', { class: 'card' }, el('h2', {}, 'Echipele'), el('div', { class: 'echipe' }, echipa('left'), echipa('right'))),
+          el('button', { class: 'btn-mare', onclick: () => (salveaza(), joc.mod === 'clasa' ? ecranMeci() : ecranLobby()) }, '▶ Începe jocul'),
         ),
       );
     }
@@ -290,7 +290,7 @@
       const zona = el('main', { class: `meci ${joc.ecran === 'comun' ? 'comun' : 'impartit'}` });
       let terminat = false;
       arata(
-        bara(el('button', { class: 'btn-mic', onclick: () => confirm('Oprești duelul? Rezultatul nu se va salva.') && ecranLobby() }, '✖ Oprește duelul')),
+        bara(joc.mod === 'clasa' ? el('button', { class: 'btn-mic', onclick: () => ctx.sfarsit({ runde: ctx.rundeJucate || 0 }) }, '🏁 Încheie jocul') : el('button', { class: 'btn-mic', onclick: () => confirm('Oprești duelul? Rezultatul nu se va salva.') && ecranLobby() }, '✖ Oprește duelul')),
         zona,
       );
       const ctx = {
@@ -310,10 +310,33 @@
         sfarsit(r) {
           if (terminat) return;
           terminat = true;
-          rezultat(nume, r);
+          joc.mod === 'clasa' ? rezultatClasa(r) : rezultat(nume, r);
         },
       };
       curata = joc.meci(ctx) || null;
+    }
+
+    // joc cu toată clasa: nu există câștigători, toți elevii prezenți primesc recompensa de participare
+    function rezultatClasa({ runde = 0, mesaj }) {
+      try {
+        if (window.parent !== window && runde > 0) window.parent.postMessage({ type: 'jocuri:clasa', game: joc.id, rounds: runde }, location.origin);
+      } catch {}
+      if (runde > 0) sunet.victorie();
+      const overlay = el(
+        'div',
+        { class: 'rezultat' },
+        el(
+          'div',
+          { class: 'rezultat-card' },
+          el('div', { class: 'icon-mare' }, '🎉'),
+          el('h1', {}, runde > 0 ? 'Bravo, clasă!' : 'Joc oprit'),
+          el('p', {}, mesaj || (runde === 1 ? 'Ați jucat o rundă.' : `Ați jucat ${runde} runde.`)),
+          el('div', { style: { display: 'flex', gap: '10px' } }, el('button', { class: 'btn-mare', onclick: ecranMeci }, 'Încă o dată ▶'), el('button', { class: 'btn-mic', onclick: ecranSetari }, '⚙ Setări')),
+        ),
+      );
+      opresteTot();
+      root.append(overlay);
+      if (runde > 0) confetti(overlay);
     }
 
     function rezultat(nume, { winner, scores, mesaj }) {
@@ -364,5 +387,5 @@
     }
   }
 
-  window.Joc = { porneste, el, sunet, raspunsuri, shuffle };
+  window.Joc = { porneste, el, sunet, raspunsuri, shuffle, ton };
 })();

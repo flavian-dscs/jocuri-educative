@@ -19,6 +19,7 @@ const {
   withProgress,
   progress,
   duelReward,
+  classReward,
   makeStudentUsername,
   displayNames,
 } = require('../domain');
@@ -195,7 +196,7 @@ router.get('/students/:id', (req, res) => {
     `SELECT gr.*, gs.game_id, gs.started_at FROM game_results gr JOIN game_sessions gs ON gs.id = gr.session_id
      WHERE gr.student_id = ? ORDER BY gr.id DESC LIMIT 30`,
     s.id,
-  ).map((h) => ({ ...h, game_title: getGame(h.game_id)?.title || h.game_id }));
+  ).map((h) => ({ ...h, game_title: getGame(h.game_id)?.title || h.game_id, game_mode: getGame(h.game_id)?.mode || 'duel' }));
   const totals = one(
     'SELECT COUNT(*) AS duels, COALESCE(SUM(won), 0) AS wins, COALESCE(SUM(correct), 0) AS correct FROM game_results WHERE student_id = ?',
     s.id,
@@ -332,6 +333,34 @@ router.post('/sessions/:id/results', (req, res) => {
         after,
         levelUp: after.level > before.level,
       };
+    }),
+  );
+  res.status(201).json({ results: out });
+});
+
+/** Joc cu toată clasa: recompensă de participare pentru elevii prezenți, o singură dată pe sesiune. */
+router.post('/sessions/:id/class-reward', (req, res) => {
+  const gs = getOwnSession(req);
+  if (gs.ended_at) throw new HttpError(409, 'Sesiunea de joc s-a încheiat.');
+  if (getGame(gs.game_id)?.mode !== 'clasa') throw new HttpError(400, 'Acest joc se joacă în dueluri.');
+  if (one('SELECT COUNT(*) AS n FROM game_results WHERE session_id = ?', gs.id).n > 0) throw new HttpError(409, 'Recompensele pentru acest joc au fost deja date.');
+  const body = req.body || {};
+  const ids = [...new Set((Array.isArray(body.student_ids) ? body.student_ids : []).map(Number).filter((x) => Number.isInteger(x) && x > 0))];
+  if (!ids.length || ids.length > 60) throw new HttpError(400, 'Alege elevii prezenți.');
+  const reward = classReward({ rounds: body.rounds });
+  if (!reward.xp) throw new HttpError(400, 'Nu s-a jucat nicio rundă.');
+  const students = ids.map((id) => {
+    const s = one('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1', id, gs.class_id);
+    if (!s) throw new HttpError(400, 'Elevul nu face parte din clasă.');
+    return s;
+  });
+  const out = tx(() =>
+    students.map((student) => {
+      run('INSERT INTO game_results (session_id, student_id, correct, won, xp, coins) VALUES (?, ?, 0, 0, ?, ?)', gs.id, student.id, reward.xp, reward.coins);
+      run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', reward.xp, reward.coins, student.id);
+      const before = progress(student.xp);
+      const after = progress(student.xp + reward.xp);
+      return { student_id: student.id, name: `${student.first_name} ${student.last_name}`, gender: student.gender, ...reward, won: false, before, after, levelUp: after.level > before.level };
     }),
   );
   res.status(201).json({ results: out });

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Șarpele</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .enunt-mic { font-size: clamp(1rem, 3.2vmin, 2.1rem); font-weight: 900; text-align: center; line-height: 1.15; }
+  .enunt-mic.lung { font-size: clamp(.9rem, 2.4vmin, 1.5rem); }
+  .vizual-mic { font-size: clamp(1.2rem, 3.6vmin, 2.4rem); text-align: center; }
+  .legenda { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .legenda div { background: #fff; border-radius: 12px; padding: 4px 8px; font-weight: 800; display: flex; align-items: center; gap: 6px; font-size: clamp(.8rem, 2.2vmin, 1.4rem); min-width: 0; }
+  .legenda div span:last-child { overflow-wrap: anywhere; }
+  .legenda div.mancat { opacity: .3; text-decoration: line-through; }
+  .ecran-telefon { flex: 1; min-height: 0; display: flex; gap: 10px; align-items: center; justify-content: center; container-type: size; }
+  .right .ecran-telefon { flex-direction: row-reverse; }
+  .tablita { width: min(76cqw, 133cqh); aspect-ratio: 12 / 9; display: grid; grid-template-columns: repeat(12, 1fr); grid-template-rows: repeat(9, 1fr); background: #b7d36b; border: 6px solid #4b5a2a; border-radius: 12px; box-shadow: inset 0 0 0 2px #9db956; overflow: hidden; }
+  .c { display: grid; place-items: center; font-size: clamp(.7rem, 2.6vmin, 1.7rem); line-height: 1; position: relative; }
+  .c.s { background: #2f3b14; border-radius: 4px; margin: 1px; }
+  .left .c.s { background: #9b1c1f; }
+  .right .c.s { background: #1d4f99; }
+  .c.cap { border-radius: 40%; }
+  .c.cap::after { content: '👀'; font-size: .8em; }
+  .c .lit { position: absolute; bottom: -2px; right: 0; font-size: .5em; font-weight: 900; background: #fff; border-radius: 4px; padding: 0 2px; }
+  .sageti { display: grid; grid-template-columns: repeat(3, clamp(38px, 7vmin, 70px)); grid-template-rows: repeat(3, clamp(38px, 7vmin, 70px)); gap: 4px; flex: 0 0 auto; }
+  .sageti button { border: 0; border-radius: 12px; background: #fff; box-shadow: 0 4px 0 #cfd6e3; font-size: clamp(1rem, 3vmin, 1.8rem); }
+  .sageti button:active { transform: translateY(3px); box-shadow: 0 1px 0 #cfd6e3; }
+  .sageti .sus { grid-area: 1 / 2; } .sageti .st { grid-area: 2 / 1; } .sageti .dr { grid-area: 2 / 3; } .sageti .jos { grid-area: 3 / 2; }
+  .parte { position: relative; display: flex; flex-direction: column; gap: 6px; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el, shuffle } = Joc;
+  const W = 12, H = 9;
+  const FRUCTE = ['🍎', '🍐', '🍊', '🍇'];
+  const LITERE = ['A', 'B', 'C', 'D'];
+  const PAS = 330; // ms între două mișcări
+  const TIMP = 120;
+  const TINTA = 10;
+  const DIR = { sus: [0, -1], jos: [0, 1], st: [-1, 0], dr: [1, 0] };
+  const TASTE = {
+    left: { w: 'sus', W: 'sus', s: 'jos', S: 'jos', a: 'st', A: 'st', d: 'dr', D: 'dr' },
+    right: { ArrowUp: 'sus', ArrowDown: 'jos', ArrowLeft: 'st', ArrowRight: 'dr' },
+  };
+
+  Joc.porneste({
+    id: 'sarpele',
+    titlu: 'Șarpele',
+    icon: '🐍',
+    ecran: 'impartit',
+    descriere: 'Ca pe telefoanele de altădată: condu șarpele la fructul cu răspunsul corect!',
+    reguli: [
+      'Doi jucători, fiecare cu șarpele lui, pe jumătatea lui de ecran.',
+      'Sus apare întrebarea, iar pe tablă sunt fructe: fiecare fruct e un răspuns (A, B, C, D).',
+      'Conduci șarpele cu săgețile de lângă tablă (sau cu tastele W A S D și cu săgețile de pe tastatură).',
+      'Fructul corect = șarpele crește și primești un punct. Fructul greșit = șarpele se micșorează.',
+      'Șarpele trece prin margini și iese pe partea cealaltă, deci nu se poate lovi.',
+      `Câștigă primul care strânge ${TINTA} puncte sau cine are mai multe după 2 minute.`,
+    ],
+    meci(ctx) {
+      const stare = {};
+      let ramas = TIMP;
+      for (const side of ['left', 'right']) stare[side] = jumatate(side);
+      const scoruri = () => ({ left: stare.left.puncte, right: stare.right.puncte });
+
+      const onKey = (e) => {
+        for (const side of ['left', 'right']) {
+          const d = TASTE[side][e.key];
+          if (d) (e.preventDefault(), stare[side].intoarce(d));
+        }
+      };
+      window.addEventListener('keydown', onKey);
+
+      ctx.interval(PAS, () => {
+        stare.left.pas();
+        stare.right.pas();
+      });
+      ctx.interval(1000, () => {
+        ramas--;
+        for (const s of Object.values(stare)) s.ceas.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+        if (ramas <= 0) {
+          const l = stare.left.puncte, r = stare.right.puncte;
+          ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul!' });
+        }
+      });
+
+      function jumatate(side) {
+        const j = ctx.jucator(side);
+        const s = { puncte: 0 };
+        s.ceas = el('span', { class: 'ceas' }, '⏱ 2:00');
+        const punctaj = el('span', {}, `⭐ 0 / ${TINTA}`);
+        const celule = Array.from({ length: W * H }, () => el('div', { class: 'c' }));
+        const tablita = el('div', { class: 'tablita' }, celule);
+        const sageti = el(
+          'div',
+          { class: 'sageti' },
+          Object.entries({ sus: '⬆️', st: '⬅️', dr: '➡️', jos: '⬇️' }).map(([d, t]) => el('button', { class: d, onpointerdown: (e) => (e.preventDefault(), s.intoarce(d)) }, t)),
+        );
+        const parte = el('div', { class: 'parte' });
+        ctx.zona.append(
+          el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), punctaj, s.ceas), parte, el('div', { class: 'ecran-telefon' }, tablita, sageti)),
+        );
+
+        let sarpe = [[5, 4], [4, 4], [3, 4]];
+        let dir = 'dr';
+        let urmDir = 'dr';
+        let crestere = 0;
+        let fructe = []; // {x, y, i}
+        let ex = null;
+        let legenda = null;
+        let pauza = 0;
+
+        s.intoarce = (d) => {
+          const [dx, dy] = DIR[d];
+          const [cx, cy] = DIR[dir];
+          if (dx === -cx && dy === -cy) return; // nu se întoarce în el însuși
+          urmDir = d;
+        };
+
+        function liber() {
+          const ocupat = new Set([...sarpe, ...fructe.map((f) => [f.x, f.y])].map(([x, y]) => `${x},${y}`));
+          const [hx, hy] = sarpe[0];
+          const toate = [];
+          for (let x = 0; x < W; x++) for (let y = 0; y < H; y++) if (!ocupat.has(`${x},${y}`) && Math.abs(x - hx) + Math.abs(y - hy) > 2) toate.push([x, y]);
+          return shuffle(toate);
+        }
+
+        function intrebareNoua() {
+          ex = ctx.intrebare(side);
+          tablita.ex = ex;
+          fructe = [];
+          const loc = liber();
+          ex.choices.forEach((_, i) => fructe.push({ x: loc[i][0], y: loc[i][1], i }));
+          legenda = el(
+            'div',
+            { class: 'legenda' },
+            ex.choices.map((c, i) => el('div', {}, el('span', {}, `${FRUCTE[i]} ${LITERE[i]}`), el('span', {}, c))),
+          );
+          const lungime = ex.prompt.length > 50 ? 'lung' : '';
+          parte.replaceChildren(...[ex.visual ? el('div', { class: 'vizual-mic' }, ex.visual) : null, el('div', { class: `enunt-mic ${lungime}` }, ex.prompt), legenda].filter(Boolean));
+          deseneaza();
+        }
+
+        function deseneaza() {
+          for (const c of celule) (c.className = 'c'), c.replaceChildren();
+          for (const f of fructe) celule[f.y * W + f.x].replaceChildren(FRUCTE[f.i], el('span', { class: 'lit' }, LITERE[f.i]));
+          sarpe.forEach(([x, y], k) => celule[y * W + x].classList.add('s', ...(k === 0 ? ['cap'] : [])));
+        }
+
+        s.pas = () => {
+          if (pauza > 0) return void pauza--;
+          dir = urmDir;
+          const [dx, dy] = DIR[dir];
+          const [hx, hy] = sarpe[0];
+          const cap = [(hx + dx + W) % W, (hy + dy + H) % H];
+          sarpe.unshift(cap);
+          if (crestere > 0) crestere--;
+          else sarpe.pop();
+          const f = fructe.find((q) => q.x === cap[0] && q.y === cap[1]);
+          if (f) {
+            if (f.i === ex.correctIndex) {
+              s.puncte++;
+              crestere++;
+              punctaj.textContent = `⭐ ${s.puncte} / ${TINTA}`;
+              ctx.sunet.ok();
+              parte.append(el('div', { class: 'mesaj-mare' }, 'Corect! 😋'));
+              if (s.puncte >= TINTA) {
+                deseneaza();
+                ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Șarpele lui ${j.nume} a mâncat ${TINTA} fructe corecte! 🐍` });
+                return;
+              }
+              pauza = 2;
+              intrebareNoua();
+              return;
+            }
+            ctx.sunet.gresit();
+            fructe = fructe.filter((q) => q !== f);
+            legenda.children[f.i]?.classList.add('mancat');
+            if (sarpe.length > 2) sarpe.pop();
+            parte.append(el('div', { class: 'mesaj-mare' }, 'Fructul greșit! 🤢'));
+          }
+          deseneaza();
+        };
+
+        intrebareNoua();
+        return s;
+      }
+
+      return () => window.removeEventListener('keydown', onKey);
+    },
+  });
+})();
+</script>
+</body>
+</html>

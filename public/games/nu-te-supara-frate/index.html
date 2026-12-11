@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nu te supăra, frate!</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .meci.comun { flex-direction: row; gap: 16px; padding: 14px; align-items: stretch; }
+  .stanga-col { flex: 0 0 auto; display: flex; flex-direction: column; gap: 8px; align-items: center; justify-content: center; }
+  .tabla { height: min(76vh, 50vw); aspect-ratio: 1; display: grid; grid-template-columns: repeat(7, 1fr); grid-template-rows: repeat(7, 1fr); gap: 4px; background: #f3d9a4; padding: 8px; border-radius: 18px; box-shadow: var(--umbra); }
+  .loc { background: #fffaf0; border-radius: 50%; border: 3px solid #d6b77a; display: flex; align-items: center; justify-content: center; gap: 2px; position: relative; }
+  .loc.start-left { background: #ffd0d0; border-color: var(--rosu); }
+  .loc.start-right { background: #cfe2ff; border-color: var(--albastru); }
+  .loc .sageata { position: absolute; font-size: .7rem; color: #b08a45; }
+  .baza { border-radius: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8%; padding: 6%; font-weight: 900; font-size: clamp(.6rem, 1.4vmin, .9rem); text-align: center; }
+  .baza.left { grid-area: 2 / 2 / 4 / 4; background: #ffe1e1; color: var(--rosu); }
+  .baza.right { grid-area: 5 / 5 / 7 / 7; background: #ddeaff; color: var(--albastru); }
+  .acasa { grid-area: 3 / 3 / 6 / 6; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border-radius: 50%; background: radial-gradient(#fff, #fde7b0); margin: 12%; }
+  .acasa .zar { font-size: clamp(2.2rem, 8vmin, 5rem); line-height: 1; }
+  .acasa .zar.arunca { animation: zar .6s; }
+  @keyframes zar { 25% { transform: rotate(90deg) scale(1.2); } 50% { transform: rotate(180deg); } 75% { transform: rotate(270deg) scale(1.2); } }
+  .acasa .sosit { display: flex; gap: 4px; min-height: 1.4em; }
+  .pion { width: clamp(20px, 4.6vmin, 46px); aspect-ratio: 1; border-radius: 50%; color: #fff; font-weight: 900; font-size: clamp(.6rem, 1.6vmin, 1rem); display: grid; place-items: center; box-shadow: 0 3px 0 rgba(0,0,0,.25); border: 2px solid #fff; transition: transform .2s; }
+  .pion.left { background: var(--rosu); }
+  .pion.right { background: var(--albastru); }
+  .pion.sare { animation: topaie .35s; }
+  @keyframes topaie { 50% { transform: translateY(-40%) scale(1.15); } }
+  .jucatori { display: flex; gap: 10px; }
+  .jucatori .nume { font-weight: 900; padding: 6px 14px; border-radius: 999px; color: #fff; opacity: .45; font-size: clamp(.95rem, 2.4vmin, 1.4rem); }
+  .jucatori .nume.activ { opacity: 1; box-shadow: 0 0 0 4px #ffe58a; }
+  .dreapta-col { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 10px; position: relative; }
+  .indemn { text-align: center; font-weight: 900; font-size: clamp(1.2rem, 3.6vmin, 2.4rem); }
+  .alege-pion { display: flex; gap: 14px; justify-content: center; }
+  .alege-pion button { border: 0; border-radius: 18px; padding: 16px 26px; font-weight: 900; font-size: clamp(1rem, 3vmin, 1.8rem); color: #fff; box-shadow: 0 5px 0 rgba(0,0,0,.25); }
+  .alege-pion button.left { background: var(--rosu); }
+  .alege-pion button.right { background: var(--albastru); }
+  .ceas { text-align: center; color: var(--muted); font-weight: 800; }
+  @media (max-width: 800px) { .meci.comun { flex-direction: column; } .tabla { height: 46vh; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const DRUM = 24; // locuri pe marginea tablei
+  const START = { left: 0, right: 12 };
+  const TIMP_INTREBARE = 20;
+  const TIMP_JOC = 360;
+  const ZAR = ['⚀', '⚁', '⚂', '⚃', '⚄', '⚅'];
+
+  // coordonatele celor 24 de locuri pe tabla 7×7, în sensul acelor de ceasornic
+  const COORD = [];
+  for (let c = 0; c < 6; c++) COORD.push([0, c]);
+  for (let r = 0; r < 6; r++) COORD.push([r, 6]);
+  for (let c = 6; c > 0; c--) COORD.push([6, c]);
+  for (let r = 6; r > 0; r--) COORD.push([r, 0]);
+
+  Joc.porneste({
+    id: 'nu-te-supara-frate',
+    titlu: 'Nu te supăra, frate!',
+    icon: '🎲',
+    ecran: 'comun',
+    descriere: 'Răspunzi corect și dai cu zarul. Ajungi cu ambii pioni acasă înaintea celuilalt!',
+    reguli: [
+      'Cei doi jucători joacă pe rând. Fiecare are 2 pioni care pleacă din căsuța lui.',
+      `La fiecare tură primești o întrebare (${TIMP_INTREBARE} secunde). Doar dacă răspunzi corect dai cu zarul.`,
+      'Muți pionul ales cu atâtea locuri câte arată zarul. Un pion care face tot ocolul tablei ajunge ACASĂ.',
+      'Dacă pionul tău ajunge pe locul unde stă un pion al celuilalt, îl trimiți înapoi la start. Nu te supăra, frate!',
+      'Ai dat 6? Mai răspunzi o dată!',
+      'Câștigă cine aduce primul ambii pioni acasă. După 6 minute câștigă cine a mers mai departe.',
+    ],
+    meci(ctx) {
+      // pas: -1 = la start (în căsuță), 0..23 = pe tablă, 24 = acasă
+      const pioni = { left: [-1, -1], right: [-1, -1] };
+      const corecte = { left: 0, right: 0 };
+      const alt = (s) => (s === 'left' ? 'right' : 'left');
+      const loc = (side, pas) => (START[side] + pas) % DRUM;
+      let cine = Math.random() < 0.5 ? 'left' : 'right';
+      let ramas = TIMP_JOC;
+
+      const locuri = COORD.map(([r, c], i) =>
+        el('div', {
+          class: `loc ${i === START.left ? 'start-left' : ''} ${i === START.right ? 'start-right' : ''}`,
+          style: { gridRow: r + 1, gridColumn: c + 1 },
+        }),
+      );
+      const baze = { left: el('div', { class: 'baza left' }), right: el('div', { class: 'baza right' }) };
+      const zar = el('div', { class: 'zar' }, '🎲');
+      const sosit = el('div', { class: 'sosit' });
+      const tabla = el('div', { class: 'tabla' }, locuri, baze.left, baze.right, el('div', { class: 'acasa' }, zar, el('b', {}, 'ACASĂ'), sosit));
+      const nume = {
+        left: el('span', { class: 'nume left' }, `🔴 ${ctx.stanga.nume}`),
+        right: el('span', { class: 'nume right' }, `🔵 ${ctx.dreapta.nume}`),
+      };
+      const ceasEl = el('div', { class: 'ceas' });
+      const cron = el('i');
+      const dreapta = el('div', { class: 'dreapta-col' });
+      ctx.zona.append(el('div', { class: 'stanga-col' }, el('div', { class: 'jucatori' }, nume.left, nume.right), tabla, ceasEl), dreapta);
+
+      const pion = (side, k) => el('span', { class: `pion ${side}` }, String(k + 1));
+      function deseneaza(sare) {
+        locuri.forEach((l) => l.replaceChildren());
+        sosit.replaceChildren();
+        for (const side of ['left', 'right']) {
+          const inBaza = [];
+          pioni[side].forEach((p, k) => {
+            const e = pion(side, k);
+            if (sare && sare[0] === side && sare[1] === k) e.classList.add('sare');
+            if (p < 0) inBaza.push(e);
+            else if (p >= DRUM) sosit.append(e);
+            else locuri[loc(side, p)].append(e);
+          });
+          baze[side].replaceChildren(...(inBaza.length ? inBaza : [el('span', {}, side === 'left' ? 'start' : 'start')]));
+        }
+        nume.left.classList.toggle('activ', cine === 'left');
+        nume.right.classList.toggle('activ', cine === 'right');
+      }
+      const progres = (side) => pioni[side].reduce((a, p) => a + Math.max(0, p + 1), 0);
+      const scoruri = () => ({ ...corecte });
+
+      ctx.interval(1000, () => {
+        ramas--;
+        ceasEl.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+        if (ramas <= 0) {
+          const l = progres('left'), r = progres('right');
+          ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul! Câștigă cine a mers mai departe.' });
+        }
+      });
+
+      let ceas = null;
+      function tura() {
+        deseneaza();
+        const j = ctx.jucator(cine);
+        let gata = false;
+        const nod = ctx.raspunsuri(ctx.intrebare(cine), {
+          taste: ['1', '2', '3', '4'],
+          onRaspuns(corect) {
+            gata = true;
+            clearTimeout(ceas);
+            cron.style.transition = 'none';
+            if (!corect) {
+              ctx.sunet.gresit();
+              dreapta.append(el('div', { class: 'mesaj-mare' }, 'Nu dai cu zarul de data asta!'));
+              cine = alt(cine);
+              return ctx.dupa(2300, tura);
+            }
+            corecte[cine]++;
+            ctx.sunet.ok();
+            ctx.dupa(700, aruncaZarul);
+          },
+        });
+        dreapta.replaceChildren(el('div', { class: 'indemn' }, `Rândul lui ${j.nume}`), el('div', { class: 'cronometru' }, cron), nod);
+        cron.style.transition = 'none';
+        cron.style.transform = 'scaleX(1)';
+        void cron.offsetWidth;
+        cron.style.transition = `transform ${TIMP_INTREBARE}s linear`;
+        cron.style.transform = 'scaleX(0)';
+        ceas = ctx.dupa(TIMP_INTREBARE * 1000, () => !gata && nod.expira());
+      }
+
+      function aruncaZarul() {
+        const n = 1 + Math.floor(Math.random() * 6);
+        zar.classList.remove('arunca');
+        void zar.offsetWidth;
+        zar.classList.add('arunca');
+        ctx.sunet.tic();
+        dreapta.replaceChildren(el('div', { class: 'indemn' }, '🎲 Se aruncă zarul…'));
+        ctx.dupa(650, () => {
+          zar.textContent = ZAR[n - 1];
+          const mobili = pioni[cine].map((p, k) => k).filter((k) => pioni[cine][k] < DRUM);
+          // dacă ambii pioni sunt în același loc, nu contează pe care îl muți
+          const diferiti = mobili.length === 2 && pioni[cine][0] !== pioni[cine][1];
+          if (!diferiti) return muta(mobili[0], n);
+          dreapta.replaceChildren(
+            el('div', { class: 'indemn' }, `Ai dat ${n}! Pe care pion îl muți?`),
+            el(
+              'div',
+              { class: 'alege-pion' },
+              mobili.map((k) =>
+                el('button', { class: cine, onclick: () => muta(k, n) }, `Pionul ${k + 1}`, el('div', { style: { fontSize: '.7em', opacity: 0.85 } }, pioni[cine][k] < 0 ? 'iese din căsuță' : `${DRUM - pioni[cine][k]} locuri până acasă`)),
+              ),
+            ),
+          );
+        });
+      }
+
+      function muta(k, n) {
+        const p = pioni[cine];
+        p[k] = p[k] < 0 ? n - 1 : Math.min(DRUM, p[k] + n);
+        ctx.sunet.pas();
+        let mesaj = `Ai dat ${n}.`;
+        if (p[k] < DRUM) {
+          const unde = loc(cine, p[k]);
+          const o = alt(cine);
+          pioni[o].forEach((q, kk) => {
+            if (q >= 0 && q < DRUM && loc(o, q) === unde && unde !== START[o]) {
+              pioni[o][kk] = -1;
+              mesaj = 'L-ai trimis înapoi la start! Nu te supăra, frate! 😄';
+              ctx.sunet.pac();
+            }
+          });
+        } else mesaj = `Pionul ${k + 1} a ajuns acasă! 🏠`;
+        deseneaza([cine, k]);
+        if (p.every((x) => x >= DRUM)) {
+          const c = cine;
+          return ctx.dupa(900, () => ctx.sfarsit({ winner: c, scores: scoruri(), mesaj: `${ctx.jucator(c).nume} a adus ambii pioni acasă! 🏠` }));
+        }
+        const iarasi = n === 6;
+        dreapta.replaceChildren(el('div', { class: 'indemn' }, mesaj), ...(iarasi ? [el('div', { class: 'indemn', style: { color: 'var(--verde)' } }, 'Ai dat 6: mai răspunzi o dată! 🎉')] : []));
+        if (!iarasi) cine = alt(cine);
+        ctx.dupa(1900, tura);
+      }
+
+      deseneaza();
+      tura();
+    },
+  });
+})();
+</script>
+</body>
+</html>

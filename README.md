@@ -91,6 +91,16 @@ public/            portalul (HTML, CSS, JavaScript fără build)
 test/              teste automate
 ```
 
+## Albumul cu abțibilduri
+
+Fiecare elev are un album cu 6 pagini a câte 10 abțibilduri: eroi și domnitori, animalele României, Sistemul Solar, scriitori și artiști, locuri din România, inventatori și sportivi. Pe spatele fiecărui abțibild este o informație din lecții.
+
+- Albumul se deschide din pagina elevului (**📒 Albumul cu abțibilduri**).
+- Un plic costă 20 de bănuți și are 4 abțibilduri. Unele sunt rare ★ sau legendare 👑.
+- 3 dubluri se pot schimba pe un abțibild care lipsește.
+- O pagină completă aduce o singură dată +100 XP.
+- Catalogul și regulile sunt în `server/stickers.js`.
+
 ## Jocuri
 
 - **Țară, țară, vrem ostași!**: duel pe echipe pe ecranul împărțit, pentru clasele I–IV, la toate materiile: matematică, limba română, științe (explorarea mediului), limba engleză, istorie și geografie (a IV-a), educație civică (III–IV), dezvoltare personală (I–II), muzică și arte vizuale. În setări apar doar materiile clasei alese. Profesorul alege și câte întrebări are un duel, câte runde la rând joacă fiecare elev înainte să fie schimbat și după câte runde se anunță echipa câștigătoare. Jocul se poate deschide și separat, fără platformă, din `public/games/tara-tara/index.html`.
@@ -101,6 +111,12 @@ test/              teste automate
   - **Rațele și vânătorii** 🦆: mingea zboară spre rață cât timp elevul se gândește. Un răspuns corect o face să sară, iar fiecare rață are 3 vieți.
   - **Fazan** 🦚: elevii răspund pe rând. Cine greșește primește o literă din F-A-Z-A-N. Are și runde de fazan adevărat cu cuvinte.
   - **X și 0** ❌: elevul alege o căsuță și o câștigă doar dacă răspunde corect.
+  - **Nu te supăra, frate!** 🎲: dai cu zarul doar după un răspuns corect. Fiecare jucător are 2 pioni, iar pionul celuilalt poate fi trimis înapoi la start.
+  - **Șarpele** 🐍: ca pe telefoanele de altădată, fiecare elev își conduce șarpele spre fructul cu răspunsul corect.
+  - **Vapoare** 🚢: bătălie navală pe coordonate (A–F, 1–6). Elevul trage doar dacă răspunde corect.
+  - **Spânzurătoarea** 🔤: ghicești cuvântul literă cu literă. Indiciul este o întrebare din lecții.
+  - **Țări, orașe, ape, munți** 🗺️: elevii aleg răspunsul care începe cu litera dată, la fiecare categorie. Cine termină primul strigă STOP!
+  - **Statuile** 🗿: joc de mișcare pentru toată clasa. Toți elevii prezenți primesc XP și bănuți pentru participare.
 
   Un joc nou de acest fel se face cu `Joc.porneste({...})` din `public/games/shared/joc.js`. Motorul se ocupă de setări, echipe, rânduri, întrebări și trimiterea rezultatelor către platformă.
 

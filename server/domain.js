@@ -103,6 +103,12 @@ function progress(xp) {
  *  - 10 XP și 2 bănuți pentru fiecare răspuns corect
  *  - câștigătorul primește încă 25 XP și 5 bănuți; ceilalți 5 XP și 1 bănuț pentru participare
  */
+/** Joc cu toată clasa (ex. Statuile): fiecare elev prezent primește participarea, după numărul de runde. */
+function classReward({ rounds }) {
+  const r = Math.max(0, Math.min(10, Number(rounds) || 0));
+  return { correct: 0, won: 0, xp: Math.min(40, r * 5), coins: Math.min(8, r) };
+}
+
 function duelReward({ correct, won }) {
   const c = Math.max(0, Math.min(20, Number(correct) || 0));
   return {
@@ -168,6 +174,7 @@ module.exports = {
   rankFor,
   progress,
   duelReward,
+  classReward,
   withProgress,
   makeStudentUsername,
   displayNames,

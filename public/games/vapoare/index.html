@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vapoare</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .meci.comun { padding: 10px 14px; gap: 8px; }
+  .mari { display: flex; gap: 20px; justify-content: center; flex: 0 0 auto; }
+  .mare { display: flex; flex-direction: column; align-items: center; gap: 4px; opacity: .5; transition: opacity .2s; }
+  .mare.tinta { opacity: 1; }
+  .mare h2 { font-size: clamp(.9rem, 2.4vmin, 1.4rem); padding: 2px 12px; border-radius: 999px; color: #fff; }
+  .mare.left h2 { background: var(--rosu); }
+  .mare.right h2 { background: var(--albastru); }
+  .grila { display: grid; grid-template-columns: repeat(7, clamp(26px, 5.6vmin, 56px)); grid-template-rows: repeat(7, clamp(26px, 5.6vmin, 56px)); gap: 3px; background: #fff; padding: 6px; border-radius: 12px; box-shadow: var(--umbra); }
+  .eticheta-g { display: grid; place-items: center; font-weight: 900; color: var(--muted); font-size: clamp(.7rem, 2vmin, 1.1rem); }
+  .apa { border: 0; border-radius: 6px; background: linear-gradient(#cdeafe, #9fd3f7); font-size: clamp(.9rem, 3vmin, 1.8rem); display: grid; place-items: center; padding: 0; }
+  .mare.tinta .apa.necunoscut:hover { background: #ffe58a; }
+  .apa.aleasa { background: #ffd23f; animation: puls 1s infinite; }
+  .apa.ratat { background: #e6f3fb; }
+  .apa.lovit { background: #ffb4a8; }
+  .apa.scufundat { background: #6b7280; }
+  .mare:not(.tinta) .apa, .asteapta .apa { pointer-events: none; }
+  @keyframes puls { 50% { background: #fff3c2; } }
+  .flota { display: flex; gap: 8px; font-size: clamp(.8rem, 2vmin, 1.1rem); font-weight: 800; }
+  .flota span.dus { text-decoration: line-through; opacity: .4; }
+  .jos { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; width: min(1100px, 100%); margin: 0 auto; }
+  .jos .variante { grid-template-columns: repeat(4, 1fr); }
+  .indemn { text-align: center; font-weight: 900; font-size: clamp(1.1rem, 3.2vmin, 2.1rem); }
+  .ceas { text-align: center; color: var(--muted); font-weight: 800; }
+  @media (max-width: 800px) { .jos .variante { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/materii.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const N = 6;
+  const COL = ['A', 'B', 'C', 'D', 'E', 'F'];
+  const FLOTA = [3, 2, 2, 1];
+  const NUME_VAPOR = { 3: 'Crucișătorul', 2: 'Vaporașul', 1: 'Barca' };
+  const TIMP_INTREBARE = 20;
+  const TIMP_JOC = 360;
+
+  // așază vapoarele la întâmplare, fără să se atingă între ele
+  function flota() {
+    for (;;) {
+      const ocupat = new Set();
+      const vapoare = [];
+      let ok = true;
+      for (const len of FLOTA) {
+        let pus = false;
+        for (let t = 0; t < 200 && !pus; t++) {
+          const oriz = Math.random() < 0.5;
+          const x = Math.floor(Math.random() * (oriz ? N - len + 1 : N));
+          const y = Math.floor(Math.random() * (oriz ? N : N - len + 1));
+          const cel = Array.from({ length: len }, (_, i) => (oriz ? [x + i, y] : [x, y + i]));
+          const atinge = cel.some(([cx, cy]) => {
+            for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) if (ocupat.has(`${cx + dx},${cy + dy}`)) return true;
+            return false;
+          });
+          if (atinge) continue;
+          cel.forEach(([cx, cy]) => ocupat.add(`${cx},${cy}`));
+          vapoare.push({ len, cel: cel.map(([cx, cy]) => `${cx},${cy}`), lovite: new Set() });
+          pus = true;
+        }
+        if (!pus) ok = false;
+      }
+      if (ok) return vapoare;
+    }
+  }
+
+  Joc.porneste({
+    id: 'vapoare',
+    titlu: 'Vapoare',
+    icon: '🚢',
+    ecran: 'comun',
+    descriere: 'Bătălia navală de pe foaia de matematică: alegi coordonatele și tragi doar dacă răspunzi corect!',
+    reguli: [
+      'Fiecare jucător are o mare de 6 × 6 cu 4 vapoare ascunse: unul de 3 căsuțe, două de 2 și o barcă de o căsuță.',
+      'Pe rând, alegi o căsuță din marea celuilalt (de exemplu C4) și primești o întrebare.',
+      'Răspuns corect = tragi! 💥 înseamnă lovit, 💦 înseamnă apă. Dacă ai lovit, mai tragi o dată.',
+      'Răspuns greșit = tunul a ratat, iar rândul trece la celălalt.',
+      'Câștigă cine scufundă primul toate vapoarele. După 6 minute câștigă cine a lovit mai multe căsuțe.',
+    ],
+    meci(ctx) {
+      const alt = (s) => (s === 'left' ? 'right' : 'left');
+      // marea lui X = flota lui X; în ea trage celălalt
+      const mari = { left: { vapoare: flota(), trase: new Map() }, right: { vapoare: flota(), trase: new Map() } };
+      const corecte = { left: 0, right: 0 };
+      const lovite = { left: 0, right: 0 }; // căsuțe lovite DE jucător
+      let cine = Math.random() < 0.5 ? 'left' : 'right';
+      let ramas = TIMP_JOC;
+
+      const ui = {};
+      for (const side of ['left', 'right']) {
+        const celule = {};
+        const grila = el('div', { class: 'grila' }, el('span'), COL.map((c) => el('span', { class: 'eticheta-g' }, c)));
+        for (let y = 0; y < N; y++) {
+          grila.append(el('span', { class: 'eticheta-g' }, String(y + 1)));
+          for (let x = 0; x < N; x++) {
+            const k = `${x},${y}`;
+            celule[k] = el('button', { class: 'apa necunoscut', title: `${COL[x]}${y + 1}`, onclick: () => alege(side, k) });
+            grila.append(celule[k]);
+          }
+        }
+        const flotaEl = el('div', { class: 'flota' });
+        const mare = el('div', { class: `mare ${side}` }, el('h2', {}, `Marea lui ${ctx.jucator(side).nume}`), grila, flotaEl);
+        ui[side] = { celule, mare, flotaEl, grila };
+      }
+      const indemn = el('div', { class: 'indemn' });
+      const ceasEl = el('div', { class: 'ceas' });
+      const jos = el('div', { class: 'jos' });
+      ctx.zona.append(el('div', { class: 'mari' }, ui.left.mare, ui.right.mare), jos);
+      const scoruri = () => ({ ...corecte });
+
+      function deseneaza() {
+        for (const side of ['left', 'right']) {
+          const m = mari[side];
+          ui[side].mare.classList.toggle('tinta', side === alt(cine));
+          for (const [k, c] of Object.entries(ui[side].celule)) {
+            const r = m.trase.get(k);
+            const v = m.vapoare.find((x) => x.cel.includes(k));
+            const scufundat = v && v.lovite.size === v.len;
+            c.className = `apa ${r ? (scufundat ? 'scufundat' : r) : 'necunoscut'}`;
+            c.textContent = r === 'ratat' ? '💦' : r === 'lovit' ? (scufundat ? '🚢' : '💥') : '';
+          }
+          ui[side].flotaEl.replaceChildren(...m.vapoare.map((v) => el('span', { class: v.lovite.size === v.len ? 'dus' : '' }, `${'■'.repeat(v.len)}`)));
+        }
+      }
+
+      ctx.interval(1000, () => {
+        ramas--;
+        ceasEl.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+        if (ramas <= 0) {
+          const l = lovite.left, r = lovite.right;
+          ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul! Câștigă cine a lovit mai multe căsuțe.' });
+        }
+      });
+
+      function rand(mesaj) {
+        deseneaza();
+        ctx.zona.classList.remove('asteapta');
+        indemn.textContent = `${ctx.jucator(cine).nume}, alege o căsuță din marea lui ${ctx.jucator(alt(cine)).nume}! 🎯`;
+        jos.replaceChildren(...(mesaj ? [el('div', { class: 'indemn', style: { color: 'var(--muted)' } }, mesaj)] : []), indemn, ceasEl);
+      }
+
+      let ceas = null;
+      function alege(side, k) {
+        if (side !== alt(cine) || mari[side].trase.has(k) || ctx.zona.classList.contains('asteapta')) return;
+        ctx.zona.classList.add('asteapta');
+        const c = ui[side].celule[k];
+        c.classList.add('aleasa');
+        const [x, y] = k.split(',').map(Number);
+        const coord = `${COL[x]}${y + 1}`;
+        ctx.sunet.tic();
+        const cron = el('i');
+        let gata = false;
+        const nod = ctx.raspunsuri(ctx.intrebare(cine), {
+          taste: ['1', '2', '3', '4'],
+          onRaspuns(corect) {
+            gata = true;
+            clearTimeout(ceas);
+            cron.style.transition = 'none';
+            c.classList.remove('aleasa');
+            if (!corect) {
+              ctx.sunet.gresit();
+              jos.append(el('div', { class: 'mesaj-mare' }, 'Tunul a ratat! 🫧'));
+              cine = alt(cine);
+              return ctx.dupa(2200, () => rand());
+            }
+            corecte[cine]++;
+            const m = mari[side];
+            const v = m.vapoare.find((q) => q.cel.includes(k));
+            if (!v) {
+              m.trase.set(k, 'ratat');
+              ctx.sunet.pas();
+              deseneaza();
+              jos.append(el('div', { class: 'mesaj-mare' }, `${coord}: apă! 💦`));
+              cine = alt(cine);
+              return ctx.dupa(1800, () => rand());
+            }
+            m.trase.set(k, 'lovit');
+            v.lovite.add(k);
+            lovite[cine]++;
+            ctx.sunet.pac();
+            deseneaza();
+            const scufundat = v.lovite.size === v.len;
+            if (m.vapoare.every((q) => q.lovite.size === q.len)) {
+              const c2 = cine;
+              jos.append(el('div', { class: 'mesaj-mare' }, 'Toate vapoarele scufundate! 🎉'));
+              return ctx.dupa(1500, () => ctx.sfarsit({ winner: c2, scores: scoruri(), mesaj: `${ctx.jucator(c2).nume} a scufundat toată flota! 🚢` }));
+            }
+            jos.append(el('div', { class: 'mesaj-mare' }, scufundat ? `Ai scufundat ${NUME_VAPOR[v.len]}! 🚢` : `${coord}: lovit! 💥`));
+            ctx.dupa(1800, () => rand('Ai lovit, mai tragi o dată!'));
+          },
+        });
+        jos.replaceChildren(el('div', { class: 'indemn' }, `${ctx.jucator(cine).nume} trage în ${coord}`), el('div', { class: 'cronometru' }, cron), nod);
+        cron.style.transform = 'scaleX(1)';
+        void cron.offsetWidth;
+        cron.style.transition = `transform ${TIMP_INTREBARE}s linear`;
+        cron.style.transform = 'scaleX(0)';
+        ceas = ctx.dupa(TIMP_INTREBARE * 1000, () => !gata && nod.expira());
+      }
+
+      rand();
+    },
+  });
+})();
+</script>
+</body>
+</html>

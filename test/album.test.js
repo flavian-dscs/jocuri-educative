@@ -82,6 +82,20 @@ test('plicuri, schimb de dubluri și pagină completă', async () => {
     assert.equal(one('SELECT xp FROM students WHERE id = ?', st.id).xp, xp0 + S.PAGE_XP);
     assert.equal(r.body.owned, 60);
     assert.equal(all("SELECT * FROM sticker_events WHERE student_id = ? AND kind = 'pagina'", st.id).length, 1);
+
+    // joc cu toată clasa (Statuile): recompensă pentru prezenți, o singură dată
+    const ids = all('SELECT id FROM students WHERE class_id = ? AND active = 1', st.class_id).map((x) => x.id);
+    const gs = await call('POST', `/classes/${st.class_id}/sessions`, { game_id: 'statuile' });
+    assert.equal(gs.status, 201, JSON.stringify(gs.body));
+    const xpBefore = one('SELECT xp, coins FROM students WHERE id = ?', ids[1]);
+    r = await call('POST', `/sessions/${gs.body.session.id}/class-reward`, { student_ids: ids.slice(0, 5), rounds: 8 });
+    assert.equal(r.status, 201, JSON.stringify(r.body));
+    assert.equal(r.body.results.length, 5);
+    assert.deepEqual([r.body.results[0].xp, r.body.results[0].coins], [40, 8]);
+    assert.equal(one('SELECT xp FROM students WHERE id = ?', ids[1]).xp, xpBefore.xp + 40);
+    assert.equal((await call('POST', `/sessions/${gs.body.session.id}/class-reward`, { student_ids: ids.slice(0, 5), rounds: 8 })).status, 409);
+    const duel = await call('POST', `/classes/${st.class_id}/sessions`, { game_id: 'sotron' });
+    assert.equal((await call('POST', `/sessions/${duel.body.session.id}/class-reward`, { student_ids: ids, rounds: 3 })).status, 400);
   } finally {
     server.close();
   }
