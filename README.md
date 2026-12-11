@@ -1,9 +1,84 @@
 # Jocuri educative
 
-Jocuri educative în limba română pentru clasele I–IV, gândite pentru display-ul interactiv din clasă.
+Platformă de jocuri educative în limba română pentru școli, cu portal de administrare, roluri pentru profesori și gamificare pentru elevi.
 
-Primul joc, **„Țară, țară, vrem ostași!”**, este un duel pe echipe pe ecran împărțit: doi elevi răspund la exerciții de matematică și limba română, iar cine răspunde primul corect câștigă runda.
+## Ce conține
 
-## Cum îl pornești
+**Portalul platformei** (administratorii platformei)
+- panou general: școli, licențe active / care expiră / expirate, profesori, elevi, sesiuni de joc pe zile
+- școli: adăugare (cu director și licență din același formular), modificare, dezactivare
+- licențe: plan, număr maxim de elevi și profesori, perioadă, preț, suspendare / anulare
+- utilizatori: resetare parolă, dezactivare, administratori noi ai platformei
+- jurnal de activitate
 
-Deschide fișierul `index.html` într-un browser (Chrome, Edge, Firefox). Nu trebuie instalat nimic.
+**Portalul școlii**
+- **Director**: administrează școala (profesori, clase, elevi, statistici de utilizare, jurnal)
+- **Învățător** (clasele pregătitoare–IV) și **Diriginte** (clasele V–XII): administrează clasa lor (adaugă elevi și profesori la clasă)
+- **Profesor**: vede elevii claselor la care predă și pornește jocuri cu ei
+
+**Elevii** primesc automat un cont în platformă (de forma `ana.popescu.482`), dar nu au nevoie de parolă: profesorul deschide jocul, iar elevii se joacă.
+
+**Gamificare**
+- fiecare răspuns corect: +10 XP și +2 bănuți; câștigătorul duelului: încă +25 XP și +5 bănuți; participare: +5 XP și +1 bănuț
+- nivelurile cresc cu XP-ul (nivelul 2 la 100 XP, 3 la 300, 4 la 600, …)
+- avatarul (fată / băiat) primește echipament nou pe măsură ce crește: Începător → Ucenic → Explorator → Cavaler → Campion → Erou → Legendă
+- clasament pe clasă, profil cu istoric pentru fiecare elev
+
+## Cum pornești platforma
+
+Ai nevoie de [Node.js](https://nodejs.org) versiunea 22.13 sau mai nouă.
+
+```bash
+npm install
+npm start
+```
+
+Deschide http://localhost:3000. La prima pornire, serverul creează contul de administrator al platformei și afișează în consolă emailul și parola temporară. Poți alege tu datele cu variabilele `ADMIN_EMAIL` și `ADMIN_PASSWORD`.
+
+### Date demo
+
+```bash
+npm run seed:demo
+```
+
+Creează „Școala Gimnazială Demo”, cu clase, elevi și jocuri jucate. Parola pentru toate conturile demo este `demo1234`:
+
+| Cont | Rol |
+|---|---|
+| `director@scoala-demo.ro` | director |
+| `invatatoare@scoala-demo.ro` | învățătoare la Clasa a II-a A |
+| `diriginte@scoala-demo.ro` | diriginte la Clasa a VI-a B |
+| `profesor@scoala-demo.ro` | profesor la a II-a A și a VI-a B |
+
+### Teste
+
+```bash
+npm test
+```
+
+## Setări
+
+| Variabilă | Ce face | Implicit |
+|---|---|---|
+| `PORT` | portul serverului | `3000` |
+| `DB_FILE` | fișierul bazei de date SQLite | `data/platforma.db` |
+| `ADMIN_EMAIL` / `ADMIN_PASSWORD` | primul administrator al platformei | `admin@jocuri-educative.ro` / generată |
+| `COOKIE_SECURE` | pune `1` când platforma rulează pe HTTPS | — |
+
+## Structura proiectului
+
+```
+server/            serverul (Node.js + Express + SQLite)
+  db.js            tabelele bazei de date
+  auth.js          parole, sesiuni, drepturi (platformă, director, diriginte/învățător, profesor)
+  domain.js        clase, licențe, niveluri, recompense
+  routes/          API: platformă, școli, clase, elevi, jocuri
+public/            portalul (HTML, CSS, JavaScript fără build)
+  js/avatar.js     avatarul elevilor, desenat în SVG
+  games/tara-tara/ jocul „Țară, țară, vrem ostași!”
+test/              teste automate
+```
+
+## Jocuri
+
+- **Țară, țară, vrem ostași!**: duel pe echipe pe ecranul împărțit, pentru clasele pregătitoare–IV (matematică și limba română). Jocul se poate deschide și separat, fără platformă, din `public/games/tara-tara/index.html`.

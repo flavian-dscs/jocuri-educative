@@ -1,0 +1,92 @@
+'use strict';
+// Serverul platformei „Jocuri educative”.
+const path = require('node:path');
+const express = require('express');
+const cookieParser = require('cookie-parser');
+const { one, run, log } = require('./db');
+const { HttpError, loadUser, hashPassword, tempPassword } = require('./auth');
+
+const PUBLIC = path.join(__dirname, '..', 'public');
+
+function ensureSuperadmin() {
+  if (one('SELECT 1 AS x FROM users WHERE is_superadmin = 1')) return;
+  const email = (process.env.ADMIN_EMAIL || 'admin@jocuri-educative.ro').toLowerCase();
+  const password = process.env.ADMIN_PASSWORD || tempPassword();
+  run(
+    'INSERT INTO users (email, name, password_hash, is_superadmin, must_change_password) VALUES (?, ?, ?, 1, ?)',
+    email,
+    'Administrator platformă',
+    hashPassword(password),
+    process.env.ADMIN_PASSWORD ? 0 : 1,
+  );
+  log(null, null, 'administrator platformă creat', { email });
+  console.log('\n  Primul cont de administrator al platformei a fost creat:');
+  console.log(`    email:  ${email}`);
+  console.log(`    parolă: ${process.env.ADMIN_PASSWORD ? '(cea din ADMIN_PASSWORD)' : password}`);
+  if (!process.env.ADMIN_PASSWORD) console.log('  La prima autentificare vei fi rugat să schimbi parola.');
+  console.log('');
+}
+
+function createApp() {
+  const app = express();
+  app.disable('x-powered-by');
+  app.set('trust proxy', 1);
+
+  app.use((_req, res, next) => {
+    res.set({
+      'X-Content-Type-Options': 'nosniff',
+      'Referrer-Policy': 'same-origin',
+      'X-Frame-Options': 'SAMEORIGIN',
+    });
+    next();
+  });
+
+  app.use(express.json({ limit: '200kb' }));
+  app.use(cookieParser());
+  app.use(loadUser);
+
+  // Cererile care modifică date trebuie să fie JSON (protecție simplă împotriva CSRF).
+  app.use('/api', (req, _res, next) => {
+    const hasBody = Number(req.headers['content-length'] || 0) > 0 || req.headers['transfer-encoding'] !== undefined;
+    if (!['GET', 'HEAD', 'OPTIONS'].includes(req.method) && hasBody && !req.is('application/json')) {
+      throw new HttpError(415, 'Cererea trebuie trimisă ca JSON.');
+    }
+    _res.set('Cache-Control', 'no-store');
+    next();
+  });
+
+  app.use('/api/auth', require('./routes/auth').router);
+  app.use('/api/platform', require('./routes/platform'));
+  app.use('/api/orgs', require('./routes/orgs'));
+  app.use('/api', require('./routes/classes'));
+
+  app.use('/api', (_req, _res) => {
+    throw new HttpError(404, 'Adresă necunoscută.');
+  });
+
+  app.use(express.static(PUBLIC, { extensions: ['html'], maxAge: '1h' }));
+  // Aplicația web (portalul) se ocupă singură de adrese ca /scoli/3
+  app.get(/^\/(?!games\/|css\/|js\/|img\/).*/, (_req, res) => res.sendFile(path.join(PUBLIC, 'index.html')));
+
+  app.use((err, _req, res, _next) => {
+    const status = err.status || err.statusCode || 500;
+    if (status >= 500) console.error(err);
+    const message =
+      status >= 500
+        ? 'A apărut o eroare pe server. Încearcă din nou.'
+        : err.type === 'entity.parse.failed'
+          ? 'Datele trimise nu sunt valide.'
+          : err.message;
+    res.status(status).json({ error: message });
+  });
+
+  return app;
+}
+
+if (require.main === module) {
+  ensureSuperadmin();
+  const port = Number(process.env.PORT) || 3000;
+  createApp().listen(port, () => console.log(`Platforma rulează la http://localhost:${port}`));
+}
+
+module.exports = { createApp, ensureSuperadmin };

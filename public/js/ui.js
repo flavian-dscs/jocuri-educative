@@ -1,0 +1,294 @@
+// Funcții mici pentru construirea interfeței, fără framework.
+
+/** Creează un element: h('div', {class: 'x', onclick: fn}, copil1, copil2…) */
+export function h(tag, props = {}, ...children) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (v == null || v === false) continue;
+    if (k === 'class') el.className = v;
+    else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
+    else if (k.startsWith('on') && typeof v === 'function') el.addEventListener(k.slice(2), v);
+    else if (k === 'html') el.innerHTML = v;
+    else if (k in el && typeof v !== 'string') el[k] = v;
+    else el.setAttribute(k, v === true ? '' : v);
+  }
+  append(el, children);
+  return el;
+}
+
+function append(el, children) {
+  for (const c of children.flat(Infinity)) {
+    if (c == null || c === false) continue;
+    el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  }
+}
+
+export const svgEl = (markup) => {
+  const t = document.createElement('template');
+  t.innerHTML = markup.trim();
+  return t.content.firstChild;
+};
+
+// ---------- Formatare ----------
+const dtf = new Intl.DateTimeFormat('ro-RO', { day: 'numeric', month: 'short', year: 'numeric' });
+const dtfTime = new Intl.DateTimeFormat('ro-RO', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+const nf = new Intl.NumberFormat('ro-RO');
+
+/** Datele din SQLite sunt în UTC, fără „Z”. */
+function parseDate(s) {
+  if (!s) return null;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return new Date(s + 'T00:00:00');
+  return new Date(s.includes('T') || s.endsWith('Z') ? s : s.replace(' ', 'T') + 'Z');
+}
+export const fmtDate = (s) => (s ? dtf.format(parseDate(s)) : '—');
+export const fmtDateTime = (s) => (s ? dtfTime.format(parseDate(s)) : '—');
+export const fmtNum = (n) => nf.format(n ?? 0);
+
+export function timeAgo(s) {
+  if (!s) return 'niciodată';
+  const sec = (Date.now() - parseDate(s).getTime()) / 1000;
+  if (sec < 60) return 'acum câteva secunde';
+  if (sec < 3600) return `acum ${Math.floor(sec / 60)} min`;
+  if (sec < 86400) return `acum ${Math.floor(sec / 3600)} h`;
+  const d = Math.floor(sec / 86400);
+  return d === 1 ? 'ieri' : d < 30 ? `acum ${d} zile` : fmtDate(s);
+}
+
+export const ROLE_LABEL = { superadmin: 'Administrator platformă', director: 'Director', profesor: 'Profesor' };
+
+export const LICENSE_LABEL = {
+  activa: ['Activă', 'good'],
+  expira_curand: ['Expiră curând', 'warn'],
+  expirata: ['Expirată', 'bad'],
+  suspendata: ['Suspendată', 'bad'],
+  anulata: ['Anulată', ''],
+  viitoare: ['Programată', 'info'],
+  fara: ['Fără licență', ''],
+};
+
+export function licenseBadge(status, daysLeft) {
+  const [label, cls] = LICENSE_LABEL[status] || [status, ''];
+  const extra = status === 'expira_curand' && daysLeft != null ? ` · ${daysLeft} zile` : '';
+  return h('span', { class: `badge ${cls}` }, label + extra);
+}
+
+export const PLAN_LABEL = { demo: 'Demo', standard: 'Standard', premium: 'Premium' };
+
+// ---------- Notificări ----------
+let toastBox;
+export function toast(message, type = 'ok') {
+  toastBox ??= document.body.appendChild(h('div', { class: 'toasts' }));
+  const t = h('div', { class: `toast ${type === 'error' ? 'error' : ''}` }, message);
+  toastBox.append(t);
+  setTimeout(() => t.remove(), type === 'error' ? 6000 : 3500);
+}
+
+// ---------- Ferestre modale ----------
+export function modal({ title, body, actions = [], wide = false, onClose }) {
+  const close = () => {
+    back.remove();
+    document.removeEventListener('keydown', onKey);
+    onClose?.();
+  };
+  const onKey = (e) => e.key === 'Escape' && close();
+  const foot = actions.length ? h('div', { class: 'modal-foot' }, actions) : null;
+  const back = h(
+    'div',
+    { class: 'modal-back', onmousedown: (e) => e.target === back && close() },
+    h(
+      'div',
+      { class: `modal ${wide ? 'wide' : ''}`, role: 'dialog', 'aria-modal': 'true' },
+      h('div', { class: 'modal-head' }, h('h2', {}, title), h('button', { class: 'btn btn-ghost btn-sm', onclick: close, 'aria-label': 'Închide' }, '✕')),
+      h('div', { class: 'modal-body' }, body),
+      foot,
+    ),
+  );
+  document.addEventListener('keydown', onKey);
+  document.body.append(back);
+  back.querySelector('input, select, textarea')?.focus();
+  return { close, el: back };
+}
+
+/**
+ * Formular într-o fereastră modală. fields: [{name, label, type, options, value, required, placeholder}]
+ * onSubmit(values) poate returna o promisiune; erorile sunt afișate în formular.
+ */
+export function formModal({ title, fields, submitLabel = 'Salvează', onSubmit, intro, wide }) {
+  const err = h('div', { class: 'form-error' });
+  const form = h('form', { class: 'form' }, intro, ...fields.map(fieldEl), err);
+  const submit = h('button', { class: 'btn btn-primary', type: 'submit' }, submitLabel);
+  const m = modal({
+    title,
+    wide,
+    body: form,
+    actions: [h('button', { class: 'btn', type: 'button', onclick: () => m.close() }, 'Renunță'), submit],
+  });
+  submit.addEventListener('click', (e) => {
+    e.preventDefault();
+    form.requestSubmit();
+  });
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err.textContent = '';
+    submit.disabled = true;
+    try {
+      await onSubmit(formValues(form), m);
+    } catch (ex) {
+      err.textContent = ex.message;
+    } finally {
+      submit.disabled = false;
+    }
+  });
+  return m;
+}
+
+export function fieldEl(f) {
+  if (f instanceof Node) return f;
+  if (f.row) return h('div', { class: 'field-row' }, f.row.map(fieldEl));
+  if (f.legend) return h('fieldset', {}, h('legend', {}, f.legend), f.fields.map(fieldEl));
+  let input;
+  if (f.type === 'select') {
+    input = h(
+      'select',
+      { name: f.name, required: f.required },
+      f.options.map(([v, label]) => h('option', { value: v, selected: String(v) === String(f.value ?? '') }, label)),
+    );
+  } else if (f.type === 'textarea') {
+    input = h('textarea', { name: f.name, rows: f.rows || 4, placeholder: f.placeholder || '', required: f.required });
+    input.value = f.value ?? '';
+  } else if (f.type === 'checkbox') {
+    return h('label', { class: 'actions' }, h('input', { type: 'checkbox', name: f.name, checked: !!f.value }), f.label);
+  } else {
+    input = h('input', {
+      name: f.name,
+      type: f.type || 'text',
+      value: f.value ?? '',
+      placeholder: f.placeholder || '',
+      required: f.required,
+      min: f.min,
+      max: f.max,
+      step: f.step,
+      autocomplete: f.autocomplete || 'off',
+    });
+  }
+  return h('label', { class: 'field' }, h('span', {}, f.label), input, f.hint ? h('small', { class: 'muted' }, f.hint) : null);
+}
+
+export function formValues(form) {
+  const values = {};
+  for (const el of form.elements) {
+    if (!el.name) continue;
+    values[el.name] = el.type === 'checkbox' ? el.checked : el.value;
+  }
+  return values;
+}
+
+export function confirmModal({ title, message, confirmLabel = 'Confirmă', danger = false }) {
+  return new Promise((resolve) => {
+    let done = false;
+    const m = modal({
+      title,
+      body: h('p', {}, message),
+      onClose: () => !done && resolve(false),
+      actions: [
+        h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță'),
+        h('button', { class: `btn ${danger ? 'btn-danger' : 'btn-primary'}`, onclick: () => { done = true; m.close(); resolve(true); } }, confirmLabel),
+      ],
+    });
+  });
+}
+
+/** Arată o parolă temporară, ca administratorul s-o poată transmite. */
+export function showSecret({ title, who, email, password }) {
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(`Email: ${email}\nParolă temporară: ${password}\nAdresa: ${location.origin}`);
+      toast('Datele de autentificare au fost copiate.');
+    } catch {
+      toast('Nu am putut copia automat. Selectează textul și copiază-l.', 'error');
+    }
+  };
+  const m = modal({
+    title,
+    body: h(
+      'div',
+      { class: 'stack' },
+      h('p', {}, `Transmite-i lui ${who} datele de mai jos. La prima autentificare va fi rugat(ă) să-și aleagă o parolă nouă.`),
+      h(
+        'div',
+        { class: 'secret' },
+        h('div', {}, 'Adresa: ', h('b', {}, location.origin)),
+        h('div', {}, 'Email: ', h('b', {}, email)),
+        h('div', {}, 'Parolă temporară: ', h('span', { class: 'mono' }, password)),
+      ),
+      h('p', { class: 'muted small' }, 'Parola nu va mai fi afișată după ce închizi fereastra. Dacă se pierde, o poți reseta.'),
+    ),
+    actions: [h('button', { class: 'btn', onclick: copy }, '📋 Copiază'), h('button', { class: 'btn btn-primary', onclick: () => m.close() }, 'Am notat')],
+  });
+}
+
+// ---------- Tabele ----------
+/**
+ * columns: [{label, render: (row) => nod|text, class}], rows, onRow(row) opțional.
+ */
+export function table(columns, rows, { onRow, empty = 'Nu există înregistrări.' } = {}) {
+  if (!rows.length) return h('div', { class: 'empty' }, empty);
+  return h(
+    'div',
+    { class: 'table-wrap' },
+    h(
+      'table',
+      {},
+      h('thead', {}, h('tr', {}, columns.map((c) => h('th', { class: c.class || '' }, c.label)))),
+      h(
+        'tbody',
+        {},
+        rows.map((r) =>
+          h(
+            'tr',
+            { class: onRow ? 'clickable' : '', onclick: onRow ? (e) => !e.target.closest('button, a, select, input') && onRow(r) : null },
+            columns.map((c) => h('td', { class: c.class || '' }, c.render(r))),
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+export function tile(label, value, note) {
+  return h('div', { class: 'tile' }, h('div', { class: 'tile-label' }, label), h('div', { class: 'tile-value' }, value), note ? h('div', { class: 'tile-note' }, note) : null);
+}
+
+export function card(title, content, actions) {
+  return h('section', { class: 'card' }, title || actions ? h('div', { class: 'card-head' }, h('h2', {}, title), actions ? h('div', { class: 'actions' }, actions) : null) : null, content);
+}
+
+export function pageHead(title, { sub, crumbs, actions } = {}) {
+  return h(
+    'div',
+    { class: 'page-head' },
+    h(
+      'div',
+      {},
+      crumbs ? h('div', { class: 'breadcrumbs' }, crumbs.map((c, i) => [i ? ' / ' : '', c.href ? h('a', { href: c.href, 'data-link': '' }, c.label) : c.label])) : null,
+      h('h1', {}, title),
+      sub ? h('div', { class: 'sub' }, sub) : null,
+    ),
+    actions ? h('div', { class: 'actions' }, actions) : null,
+  );
+}
+
+export function searchBox(placeholder, onInput) {
+  let t;
+  return h('input', {
+    class: 'search',
+    type: 'search',
+    placeholder,
+    oninput: (e) => {
+      clearTimeout(t);
+      t = setTimeout(() => onInput(e.target.value), 250);
+    },
+  });
+}
+
+export const link = (href, ...children) => h('a', { href, 'data-link': '' }, ...children);

@@ -1,0 +1,352 @@
+// Portalul școlii: director, diriginți / învățători, profesori.
+import { api } from '../api.js';
+import {
+  h,
+  card,
+  tile,
+  table,
+  pageHead,
+  formModal,
+  confirmModal,
+  showSecret,
+  searchBox,
+  licenseBadge,
+  toast,
+  fmtDate,
+  fmtNum,
+  timeAgo,
+  link,
+  ROLE_LABEL,
+  PLAN_LABEL,
+} from '../ui.js';
+import { barChart } from '../charts.js';
+import { avatar } from '../avatar.js';
+import { activityTable } from './platform.js';
+
+export const GRADES = [
+  [0, 'Clasa pregătitoare'],
+  [1, 'Clasa I'],
+  [2, 'Clasa a II-a'],
+  [3, 'Clasa a III-a'],
+  [4, 'Clasa a IV-a'],
+  [5, 'Clasa a V-a'],
+  [6, 'Clasa a VI-a'],
+  [7, 'Clasa a VII-a'],
+  [8, 'Clasa a VIII-a'],
+  [9, 'Clasa a IX-a'],
+  [10, 'Clasa a X-a'],
+  [11, 'Clasa a XI-a'],
+  [12, 'Clasa a XII-a'],
+];
+export const homeroomTitle = (grade) => (Number(grade) <= 4 ? 'Învățător' : 'Diriginte');
+
+export function studentCell(s, size = 34) {
+  return h(
+    'div',
+    { class: 'student-cell' },
+    avatar(s, size),
+    h('div', {}, h('b', {}, `${s.first_name} ${s.last_name}`), h('div', { class: 'muted small' }, s.rank ? `${s.rank}` : '')),
+  );
+}
+
+export const levelPill = (level) => h('span', { class: 'level-pill' }, `Nv. ${level}`);
+export const coins = (n) => h('span', { class: 'coins' }, h('span', { class: 'coin' }), fmtNum(n));
+export const xpBar = (s) =>
+  h('div', { class: 'xpbar', title: s.levelSize ? `${s.levelXp} / ${s.levelSize} XP până la nivelul următor` : 'Nivel maxim' }, h('div', { style: { width: `${s.levelSize ? Math.round((s.levelXp / s.levelSize) * 100) : 100}%` } }));
+
+async function loadOrg(orgId) {
+  return api.get(`/orgs/${orgId}`);
+}
+
+function licenseNotice(info) {
+  const st = info.license;
+  if (st.status === 'activa') return null;
+  const msg = {
+    expira_curand: `Licența școlii expiră în ${st.daysLeft} zile (${fmtDate(st.license?.ends_on)}). Contactează-ne pentru reînnoire.`,
+    expirata: `Licența școlii a expirat la ${fmtDate(st.license?.ends_on)}. Jocurile nu mai pot fi pornite până la reînnoire.`,
+    suspendata: 'Licența școlii este suspendată. Jocurile nu pot fi pornite.',
+    viitoare: `Licența școlii începe la ${fmtDate(st.license?.starts_on)}.`,
+    fara: 'Școala nu are încă o licență. Jocurile nu pot fi pornite.',
+  }[st.status];
+  return h('div', { class: 'card', style: { background: st.status === 'expira_curand' || st.status === 'viitoare' ? 'var(--warn-bg)' : 'var(--bad-bg)', marginBottom: '16px', fontWeight: 700 } }, '⚠️ ', msg);
+}
+
+// ---------- Panoul școlii ----------
+export async function dashboard({ params }) {
+  const orgId = params.orgId;
+  const [info, u] = await Promise.all([loadOrg(orgId), api.get(`/orgs/${orgId}/usage`)]);
+  const st = info.license;
+  const lic = st.license;
+  return h(
+    'div',
+    {},
+    pageHead(info.org.name, { sub: `Anul școlar ${info.schoolYear} · ${ROLE_LABEL[info.role]}` }),
+    licenseNotice(info),
+    h(
+      'div',
+      { class: 'tiles' },
+      tile('Licență', licenseBadge(st.status, st.daysLeft), lic ? `${PLAN_LABEL[lic.plan] || lic.plan} · până la ${fmtDate(lic.ends_on)}` : null),
+      tile('Elevi', fmtNum(info.counts.students), lic ? `din ${fmtNum(lic.max_students)} permiși` : null),
+      tile('Profesori', fmtNum(info.counts.teachers), lic ? `din ${fmtNum(lic.max_teachers)} permiși` : null),
+      tile('Clase', fmtNum(info.counts.classes)),
+      tile('Sesiuni de joc (30 zile)', fmtNum(u.usage.totals.sessions)),
+      tile('Dueluri (30 zile)', fmtNum(u.usage.totals.duels)),
+    ),
+    card('Sesiuni de joc pe zile', barChart(u.usage.perDay.map((x) => ({ day: x.day, value: x.sessions })), { label: 'sesiuni de joc' })),
+    h(
+      'div',
+      { class: 'grid grid-3', style: { marginTop: '16px' } },
+      card(
+        'Cele mai active clase',
+        table([{ label: 'Clasa', render: (c) => link(`/clasa/${c.id}`, c.name) }, { label: 'Sesiuni', class: 'num', render: (c) => fmtNum(c.sessions) }], u.topClasses, { empty: 'Încă nu s-a jucat.' }),
+      ),
+      card(
+        'Cei mai activi profesori',
+        table([{ label: 'Profesor', render: (t) => t.name }, { label: 'Sesiuni', class: 'num', render: (t) => fmtNum(t.sessions) }], u.topTeachers, { empty: 'Încă nu s-a jucat.' }),
+      ),
+      card(
+        'Top elevi din școală',
+        table(
+          [
+            { label: 'Elev', render: (s) => link(`/elev/${s.id}`, studentCell(s, 28)) },
+            { label: 'Clasa', render: (s) => h('span', { class: 'small' }, s.class_name || '—') },
+            { label: 'Nivel', render: (s) => levelPill(s.level) },
+          ],
+          u.topStudents,
+          { empty: 'Nu există încă elevi.' },
+        ),
+      ),
+    ),
+  );
+}
+
+// ---------- Profesori ----------
+export async function teachers({ params, refresh, user }) {
+  const orgId = params.orgId;
+  const [info, { members }] = await Promise.all([loadOrg(orgId), api.get(`/orgs/${orgId}/members`)]);
+  const add = () =>
+    formModal({
+      title: 'Adaugă profesor',
+      intro: h('p', { class: 'muted' }, 'Profesorul primește un cont cu parolă temporară. Diriginții și învățătorii se aleg apoi la fiecare clasă.'),
+      fields: [
+        { name: 'name', label: 'Nume și prenume', required: true },
+        { name: 'email', label: 'Email', type: 'email', required: true },
+        { name: 'role', label: 'Rol în platformă', type: 'select', options: [['profesor', 'Profesor (diriginte, învățător sau profesor de materie)'], ['director', 'Director / director adjunct (administrează școala)']] },
+      ],
+      submitLabel: 'Adaugă',
+      onSubmit: async (v, m) => {
+        const res = await api.post(`/orgs/${orgId}/members`, v);
+        m.close();
+        if (res.tempPassword) showSecret({ title: 'Cont creat', who: res.member.name, email: res.member.email, password: res.tempPassword });
+        else toast(`${res.member.name} avea deja cont și a fost adăugat(ă) în școală.`);
+        refresh();
+      },
+    });
+  const edit = (m) =>
+    formModal({
+      title: `Rolul lui ${m.name}`,
+      fields: [{ name: 'role', label: 'Rol', type: 'select', value: m.role, options: [['profesor', 'Profesor'], ['director', 'Director']] }],
+      onSubmit: async (v, md) => {
+        await api.put(`/orgs/${orgId}/members/${m.id}`, v);
+        md.close();
+        toast('Rolul a fost schimbat.');
+        refresh();
+      },
+    });
+  const resetPw = async (m) => {
+    if (!(await confirmModal({ title: 'Resetezi parola?', message: `${m.name} va primi o parolă temporară nouă, iar cea veche nu va mai funcționa.`, confirmLabel: 'Resetează' }))) return;
+    const res = await api.post(`/orgs/${orgId}/members/${m.id}/reset-password`);
+    showSecret({ title: 'Parolă resetată', who: m.name, email: m.email, password: res.tempPassword });
+  };
+  const toggle = async (m) => {
+    if (m.active && !(await confirmModal({ title: `Scoți pe ${m.name} din școală?`, message: 'Nu va mai avea acces la clasele școlii. Dacă era diriginte sau învățător, clasa va rămâne fără diriginte până alegi altul.', confirmLabel: 'Scoate din școală', danger: true }))) return;
+    await api.put(`/orgs/${orgId}/members/${m.id}`, { active: !m.active });
+    refresh();
+  };
+  const lic = info.license.license;
+  return h(
+    'div',
+    {},
+    pageHead('Profesori', {
+      sub: lic ? `${members.filter((m) => m.active).length} din ${lic.max_teachers} conturi permise de licență` : null,
+      actions: [h('button', { class: 'btn btn-primary', onclick: add }, '+ Adaugă profesor')],
+    }),
+    card(
+      null,
+      table(
+        [
+          { label: 'Nume', render: (m) => h('div', {}, h('b', {}, m.name), h('div', { class: 'muted small' }, m.email)) },
+          { label: 'Rol', render: (m) => h('span', { class: `badge ${m.role === 'director' ? 'info' : ''}` }, ROLE_LABEL[m.role]) },
+          { label: 'Diriginte / învățător la', class: 'num', render: (m) => fmtNum(m.homeroom_classes) + ' clase' },
+          { label: 'Predă la', class: 'num', render: (m) => fmtNum(m.teaching_classes) + ' clase' },
+          { label: 'Stare', render: (m) => (!m.active ? h('span', { class: 'badge bad' }, 'Scos din școală') : m.must_change_password ? h('span', { class: 'badge warn' }, 'Nu s-a autentificat') : h('span', { class: 'badge good' }, `Activ · ${timeAgo(m.last_login_at)}`)) },
+          {
+            label: '',
+            render: (m) =>
+              h(
+                'div',
+                { class: 'actions' },
+                m.active ? h('button', { class: 'btn btn-sm', onclick: () => edit(m) }, 'Rol') : null,
+                m.active ? h('button', { class: 'btn btn-sm', onclick: () => resetPw(m) }, 'Resetează parola') : null,
+                m.id === user.id ? null : h('button', { class: `btn btn-sm ${m.active ? 'btn-danger' : ''}`, onclick: () => toggle(m) }, m.active ? 'Scoate' : 'Readaugă'),
+              ),
+          },
+        ],
+        members,
+        { empty: 'Nu există încă profesori.' },
+      ),
+    ),
+  );
+}
+
+// ---------- Clase ----------
+export function classModal({ orgId, members, cls, onDone, schoolYear }) {
+  const options = [['', '— nealocat —'], ...members.filter((m) => m.active).map((m) => [m.id, m.name])];
+  formModal({
+    title: cls ? `Modifică ${cls.name}` : 'Clasă nouă',
+    fields: [
+      { row: [
+        { name: 'grade', label: 'Clasa', type: 'select', options: GRADES, value: cls?.grade ?? 0 },
+        { name: 'letter', label: 'Litera (opțional)', value: cls?.letter ?? '', placeholder: 'A' },
+      ] },
+      { name: 'school_year', label: 'An școlar', value: cls?.school_year ?? schoolYear, required: true },
+      { name: 'homeroom_user_id', label: 'Diriginte (clasele V–XII) / Învățător (clasele 0–IV)', type: 'select', options, value: cls?.homeroom_user_id ?? '' },
+    ],
+    onSubmit: async (v, m) => {
+      if (cls) await api.put(`/classes/${cls.id}`, v);
+      else await api.post(`/orgs/${orgId}/classes`, v);
+      m.close();
+      toast(cls ? 'Clasa a fost modificată.' : 'Clasa a fost creată.');
+      onDone();
+    },
+  });
+}
+
+function classesTable(classes, { showRole = false } = {}) {
+  return table(
+    [
+      { label: 'Clasa', render: (c) => h('b', {}, c.name) },
+      { label: 'An școlar', render: (c) => c.school_year },
+      { label: 'Diriginte / învățător', render: (c) => (c.homeroom_name ? h('span', {}, c.homeroom_name, h('span', { class: 'muted small' }, ` (${c.homeroom_title.toLowerCase()})`)) : h('span', { class: 'badge warn' }, 'nealocat')) },
+      showRole ? { label: 'Rolul meu', render: (c) => (c.rights.manage && c.is_mine && c.homeroom_user_id ? h('span', { class: 'badge info' }, 'admin clasă') : h('span', { class: 'badge' }, 'profesor')) } : null,
+      { label: 'Elevi', class: 'num', render: (c) => fmtNum(c.students) },
+      { label: 'Profesori', class: 'num', render: (c) => fmtNum(c.teachers) },
+      { label: 'Ultimul joc', render: (c) => h('span', { class: 'muted small' }, timeAgo(c.last_played_at)) },
+    ].filter(Boolean),
+    classes,
+    { onRow: (c) => go(`/clasa/${c.id}`), empty: 'Nu există încă clase.' },
+  );
+}
+
+function go(path) {
+  history.pushState(null, '', path);
+  dispatchEvent(new PopStateEvent('popstate'));
+}
+
+export async function classes({ params, refresh }) {
+  const orgId = params.orgId;
+  const [info, { classes }, { members }] = await Promise.all([loadOrg(orgId), api.get(`/orgs/${orgId}/classes`), api.get(`/orgs/${orgId}/members`)]);
+  const add = () => classModal({ orgId, members, onDone: refresh, schoolYear: info.schoolYear });
+  const primary = classes.filter((c) => c.grade <= 4);
+  const secondary = classes.filter((c) => c.grade > 4);
+  return h(
+    'div',
+    {},
+    pageHead('Toate clasele', { sub: `${classes.length} clase active`, actions: [h('button', { class: 'btn btn-primary', onclick: add }, '+ Clasă nouă')] }),
+    card('Ciclul primar (pregătitoare – IV) · învățători', classesTable(primary)),
+    card('Gimnaziu și liceu (V – XII) · diriginți', classesTable(secondary)),
+  );
+}
+
+export async function myClasses({ params, user }) {
+  const orgId = params.orgId;
+  const [info, { classes }] = await Promise.all([loadOrg(orgId), api.get(`/orgs/${orgId}/classes?mine=1`)]);
+  const homeroom = classes.filter((c) => c.homeroom_user_id === user.id);
+  const teaching = classes.filter((c) => c.homeroom_user_id !== user.id);
+  return h(
+    'div',
+    {},
+    pageHead('Clasele mele', { sub: info.org.name }),
+    licenseNotice(info),
+    !classes.length
+      ? card(null, h('div', { class: 'empty' }, 'Nu ești încă alocat(ă) la nicio clasă. Directorul școlii sau dirigintele clasei te poate adăuga.'))
+      : null,
+    homeroom.length ? card('Clase la care sunt diriginte / învățător', classesTable(homeroom)) : null,
+    teaching.length ? card('Clase la care predau', classesTable(teaching)) : null,
+  );
+}
+
+// ---------- Elevi ----------
+export async function students({ params }) {
+  const orgId = params.orgId;
+  const info = await loadOrg(orgId);
+  const list = h('div');
+  const load = async (q = '') => {
+    const { students } = await api.get(`/orgs/${orgId}/students?q=${encodeURIComponent(q)}`);
+    list.replaceChildren(
+      table(
+        [
+          { label: 'Elev', render: (s) => studentCell(s) },
+          { label: 'Clasa', render: (s) => s.class_name },
+          { label: 'Cont', render: (s) => h('span', { class: 'mono muted' }, s.username) },
+          { label: 'Nivel', render: (s) => levelPill(s.level) },
+          { label: 'XP', class: 'num', render: (s) => fmtNum(s.xp) },
+          { label: 'Bănuți', class: 'num', render: (s) => coins(s.coins) },
+        ],
+        students,
+        { onRow: (s) => go(`/elev/${s.id}`), empty: q ? 'Niciun elev nu se potrivește căutării.' : 'Nu există încă elevi. Elevii se adaugă din pagina fiecărei clase.' },
+      ),
+    );
+  };
+  await load();
+  const lic = info.license.license;
+  return h(
+    'div',
+    {},
+    pageHead('Elevi', { sub: `${fmtNum(info.counts.students)} elevi${lic ? ` din ${fmtNum(lic.max_students)} permiși de licență` : ''}` }),
+    card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, searchBox('Caută elev după nume sau cont…', load)), list)),
+  );
+}
+
+// ---------- Jocuri ----------
+export async function games({ params, user }) {
+  const orgId = params.orgId;
+  const [{ games }, { classes }] = await Promise.all([api.get('/games'), api.get(`/orgs/${orgId}/classes?mine=1`)]);
+  return h(
+    'div',
+    {},
+    pageHead('Jocuri', { sub: 'Alege clasa, apoi jocul. Rezultatele se salvează automat în profilul fiecărui elev.' }),
+    h(
+      'div',
+      { class: 'game-grid' },
+      games.map((g) =>
+        h(
+          'div',
+          { class: 'game-card' },
+          h('div', { class: 'icon' }, g.icon),
+          h('h2', {}, g.title),
+          h('p', { class: 'muted' }, g.description),
+          h('div', { class: 'small' }, h('b', {}, 'Clase: '), g.grades.map((x) => (x === 0 ? 'P' : ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'][x])).join(', ')),
+          h('div', { class: 'small' }, h('b', {}, 'Materii: '), g.subjects.join(', ')),
+          classes.length
+            ? h(
+                'select',
+                {
+                  onchange: (e) => e.target.value && go(`/clasa/${e.target.value}/joaca/${g.id}`),
+                },
+                h('option', { value: '' }, '▶ Joacă cu clasa…'),
+                classes.map((c) => h('option', { value: c.id }, c.name)),
+              )
+            : h('p', { class: 'muted small' }, 'Ca să joci, trebuie să fii alocat(ă) la o clasă.'),
+        ),
+      ),
+      h('div', { class: 'game-card', style: { opacity: 0.6 } }, h('div', { class: 'icon' }, '🧩'), h('h2', {}, 'În curând'), h('p', { class: 'muted' }, 'Alte jocuri vor apărea aici.')),
+    ),
+  );
+}
+
+// ---------- Jurnal ----------
+export async function activity({ params }) {
+  const { activity } = await api.get(`/orgs/${params.orgId}/activity`);
+  return h('div', {}, pageHead('Jurnalul școlii', { sub: 'Ultimele 200 de acțiuni' }), card(null, activityTable(activity, { showOrg: false })));
+}

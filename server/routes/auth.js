@@ -1,0 +1,94 @@
+'use strict';
+const express = require('express');
+const { one, run, log } = require('../db');
+const {
+  HttpError,
+  verifyPassword,
+  hashPassword,
+  validatePassword,
+  createSession,
+  destroySession,
+  userOrgs,
+} = require('../auth');
+const { str } = require('../validate');
+
+const router = express.Router();
+
+// Limitare simplă a încercărilor de autentificare (10 greșeli / 15 minute / email+IP).
+const attempts = new Map();
+function tooMany(key) {
+  const now = Date.now();
+  const a = attempts.get(key);
+  if (!a || now - a.first > 15 * 60e3) return false;
+  return a.count >= 10;
+}
+function failed(key) {
+  const now = Date.now();
+  const a = attempts.get(key);
+  if (!a || now - a.first > 15 * 60e3) attempts.set(key, { first: now, count: 1 });
+  else a.count++;
+}
+
+function publicUser(u) {
+  return {
+    id: u.id,
+    email: u.email,
+    name: u.name,
+    phone: u.phone,
+    is_superadmin: !!u.is_superadmin,
+    must_change_password: !!u.must_change_password,
+    active: !!u.active,
+    last_login_at: u.last_login_at,
+    created_at: u.created_at,
+  };
+}
+
+router.post('/login', (req, res) => {
+  const email = String(req.body?.email || '').trim().toLowerCase();
+  const password = String(req.body?.password || '');
+  const key = `${email}|${req.ip}`;
+  if (tooMany(key)) throw new HttpError(429, 'Prea multe încercări greșite. Încearcă din nou peste 15 minute.');
+  const user = one('SELECT * FROM users WHERE email = ?', email);
+  if (!user || !verifyPassword(password, user.password_hash)) {
+    failed(key);
+    throw new HttpError(401, 'Email sau parolă greșită.');
+  }
+  if (!user.active) throw new HttpError(403, 'Contul este dezactivat. Contactează administratorul.');
+  attempts.delete(key);
+  createSession(res, user.id);
+  log(user.id, null, 'autentificare');
+  res.json({ user: publicUser(user), orgs: userOrgs(user) });
+});
+
+router.post('/logout', (req, res) => {
+  destroySession(req, res);
+  res.json({ ok: true });
+});
+
+router.get('/me', (req, res) => {
+  if (!req.user) return res.json({ user: null, orgs: [] });
+  res.json({ user: publicUser(req.user), orgs: userOrgs(req.user) });
+});
+
+router.post('/password', (req, res) => {
+  if (!req.user) throw new HttpError(401, 'Trebuie să te autentifici.');
+  const { current, password } = req.body || {};
+  if (!verifyPassword(String(current || ''), req.user.password_hash)) {
+    throw new HttpError(400, 'Parola actuală nu este corectă.');
+  }
+  validatePassword(password);
+  if (password === current) throw new HttpError(400, 'Alege o parolă diferită de cea actuală.');
+  run('UPDATE users SET password_hash = ?, must_change_password = 0 WHERE id = ?', hashPassword(password), req.user.id);
+  log(req.user.id, null, 'parolă schimbată');
+  res.json({ ok: true });
+});
+
+router.put('/profile', (req, res) => {
+  if (!req.user) throw new HttpError(401, 'Trebuie să te autentifici.');
+  const name = str(req.body?.name, 'Nume', { max: 100 });
+  const phone = str(req.body?.phone, 'Telefon', { required: false, max: 30 });
+  run('UPDATE users SET name = ?, phone = ? WHERE id = ?', name, phone, req.user.id);
+  res.json({ user: publicUser({ ...req.user, name, phone }) });
+});
+
+module.exports = { router, publicUser };

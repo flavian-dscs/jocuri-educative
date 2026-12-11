@@ -1,0 +1,567 @@
+// Pagina clasei, profilul elevului și pornirea jocurilor.
+import { api } from '../api.js';
+import {
+  h,
+  card,
+  tile,
+  table,
+  pageHead,
+  modal,
+  formModal,
+  confirmModal,
+  toast,
+  fmtNum,
+  fmtDateTime,
+  timeAgo,
+  link,
+} from '../ui.js';
+import { avatar, TIERS, tierIndex } from '../avatar.js';
+import { studentCell, levelPill, coins, xpBar, classModal } from './school.js';
+
+function go(path) {
+  history.pushState(null, '', path);
+  dispatchEvent(new PopStateEvent('popstate'));
+}
+
+// ---------- Adăugare elevi ----------
+function addStudentModal(classId, onDone) {
+  formModal({
+    title: 'Adaugă elev',
+    intro: h('p', { class: 'muted' }, 'Elevului i se creează automat un cont în platformă. Nu are nevoie de parolă ca să joace.'),
+    fields: [
+      { row: [
+        { name: 'last_name', label: 'Nume de familie', required: true },
+        { name: 'first_name', label: 'Prenume', required: true },
+      ] },
+      { name: 'gender', label: 'Avatar', type: 'select', options: [['F', '👧 Fată'], ['M', '👦 Băiat']] },
+    ],
+    submitLabel: 'Adaugă',
+    onSubmit: async (v, m) => {
+      await api.post(`/classes/${classId}/students`, v);
+      m.close();
+      toast(`${v.first_name} a fost adăugat(ă) în clasă.`);
+      onDone();
+    },
+  });
+}
+
+const GENDER_WORDS = { f: 'F', fata: 'F', fată: 'F', m: 'M', b: 'M', baiat: 'M', băiat: 'M' };
+
+/** „Popescu Ana, F” → {last_name:'Popescu', first_name:'Ana', gender:'F'} */
+export function parseStudentLines(text) {
+  const out = [];
+  const errors = [];
+  text.split('\n').forEach((raw, i) => {
+    const line = raw.trim();
+    if (!line) return;
+    const parts = line.split(/[,;\t]+/).map((p) => p.trim()).filter(Boolean);
+    let gender = null;
+    let name = parts[0];
+    if (parts.length > 1) gender = GENDER_WORDS[parts[parts.length - 1].toLowerCase()] || null;
+    else {
+      const words = line.split(/\s+/);
+      const g = GENDER_WORDS[words[words.length - 1].toLowerCase()];
+      if (g && words.length > 2) {
+        gender = g;
+        name = words.slice(0, -1).join(' ');
+      }
+    }
+    const words = name.split(/\s+/);
+    if (words.length < 2) return errors.push(`Rândul ${i + 1}: scrie numele și prenumele („${line}”).`);
+    if (!gender) return errors.push(`Rândul ${i + 1}: adaugă F (fată) sau M (băiat) la final („${line}”).`);
+    out.push({ last_name: words[0], first_name: words.slice(1).join(' '), gender });
+  });
+  return { students: out, errors };
+}
+
+function bulkAddModal(classId, onDone) {
+  const area = h('textarea', { rows: 12, placeholder: 'Popescu Ana, F\nIonescu Andrei Mihai, M\nDumitru Maria, F' });
+  const preview = h('div', { class: 'muted small' });
+  const err = h('div', { class: 'form-error' });
+  area.addEventListener('input', () => {
+    const { students, errors } = parseStudentLines(area.value);
+    preview.textContent = students.length ? `${students.length} elevi gata de adăugat.` : '';
+    err.textContent = errors.slice(0, 3).join(' ');
+  });
+  const save = h('button', { class: 'btn btn-primary' }, 'Adaugă elevii');
+  const m = modal({
+    title: 'Adaugă mai mulți elevi',
+    wide: true,
+    body: h(
+      'div',
+      { class: 'stack' },
+      h('p', {}, 'Scrie câte un elev pe rând: ', h('b', {}, 'Nume Prenume, F'), ' sau ', h('b', {}, 'Nume Prenume, M'), '. Poți lipi lista direct din catalog sau din Excel.'),
+      area,
+      preview,
+      err,
+    ),
+    actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță'), save],
+  });
+  save.addEventListener('click', async () => {
+    const { students, errors } = parseStudentLines(area.value);
+    if (errors.length) return (err.textContent = errors.slice(0, 3).join(' '));
+    if (!students.length) return (err.textContent = 'Lista e goală.');
+    save.disabled = true;
+    try {
+      const res = await api.post(`/classes/${classId}/students`, { students });
+      m.close();
+      toast(`${res.students.length} elevi au fost adăugați.`);
+      onDone();
+    } catch (ex) {
+      err.textContent = ex.message;
+    } finally {
+      save.disabled = false;
+    }
+  });
+}
+
+// ---------- Pagina clasei ----------
+export async function classPage({ params, refresh }) {
+  const d = await api.get(`/classes/${params.id}`);
+  const c = d.class;
+  const manage = d.rights.manage;
+  const { games } = await api.get('/games');
+
+  const addTeacher = async () => {
+    const { members } = await api.get(`/orgs/${c.org_id}/members`);
+    const taken = new Set([...d.teachers.map((t) => t.id)]);
+    const options = members.filter((m) => m.active && !taken.has(m.id)).map((m) => [m.id, m.name]);
+    if (!options.length) return toast('Toți profesorii școlii sunt deja la această clasă.', 'error');
+    formModal({
+      title: 'Adaugă profesor la clasă',
+      intro: h('p', { class: 'muted' }, 'Profesorul va vedea elevii clasei și va putea porni jocuri cu ei.'),
+      fields: [
+        { name: 'user_id', label: 'Profesor', type: 'select', options },
+        { name: 'subject', label: 'Materia predată', placeholder: 'ex. Matematică' },
+      ],
+      onSubmit: async (v, m) => {
+        await api.post(`/classes/${c.id}/teachers`, v);
+        m.close();
+        toast('Profesorul a fost adăugat la clasă.');
+        refresh();
+      },
+    });
+  };
+  const removeTeacher = async (t) => {
+    if (!(await confirmModal({ title: 'Scoți profesorul de la clasă?', message: `${t.name} nu va mai avea acces la elevii acestei clase.`, confirmLabel: 'Scoate', danger: true }))) return;
+    await api.del(`/classes/${c.id}/teachers/${t.id}`);
+    refresh();
+  };
+  const editClass = async () => {
+    const { members } = await api.get(`/orgs/${c.org_id}/members`);
+    classModal({ orgId: c.org_id, members, cls: c, onDone: refresh });
+  };
+
+  const ranked = [...d.students].sort((a, b) => b.xp - a.xp);
+  const playable = games.filter((g) => g.grades.includes(c.grade));
+  const otherGames = games.filter((g) => !g.grades.includes(c.grade));
+  const licenseOk = ['activa', 'expira_curand'].includes(d.license.status);
+
+  const playButtons = [...playable, ...otherGames].map((g) =>
+    h(
+      'button',
+      {
+        class: `btn ${playable.includes(g) ? 'btn-accent' : ''}`,
+        disabled: !licenseOk || d.students.length < 2,
+        title: !licenseOk ? 'Licența școlii nu este activă' : d.students.length < 2 ? 'Adaugă cel puțin 2 elevi' : playable.includes(g) ? '' : 'Jocul e gândit pentru alte clase',
+        onclick: () => go(`/clasa/${c.id}/joaca/${g.id}`),
+      },
+      `${g.icon} ${g.title}`,
+    ),
+  );
+
+  return h(
+    'div',
+    {},
+    pageHead(c.name, {
+      crumbs: [{ label: d.org.name, href: d.isOrgAdmin ? `/scoala/${d.org.id}/clase` : `/scoala/${d.org.id}/clasele-mele` }, { label: c.name }],
+      sub: `Anul școlar ${c.school_year} · ${c.homeroom_title}: ${d.homeroom?.name || 'nealocat'}`,
+      actions: [d.isOrgAdmin ? h('button', { class: 'btn', onclick: editClass }, '✏️ Modifică clasa') : null],
+    }),
+    card(
+      '▶ Joacă cu clasa',
+      h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
+    ),
+    card(
+      `Elevii clasei (${d.students.length})`,
+      d.students.length
+        ? h(
+            'div',
+            { class: 'student-grid' },
+            d.students.map((s) =>
+              h(
+                'div',
+                { class: 'student-card', onclick: () => go(`/elev/${s.id}`) },
+                avatar(s, 70),
+                h('div', { class: 'name' }, `${s.first_name} ${s.last_name}`),
+                h('div', { class: 'actions', style: { justifyContent: 'center' } }, levelPill(s.level), coins(s.coins)),
+                h('div', { style: { width: '100%' } }, xpBar(s)),
+              ),
+            ),
+          )
+        : h('div', { class: 'empty' }, manage ? 'Clasa nu are încă elevi. Adaugă-i cu butoanele de sus.' : 'Clasa nu are încă elevi. Dirigintele/învățătorul îi poate adăuga.'),
+      manage
+        ? [
+            h('button', { class: 'btn btn-sm', onclick: () => addStudentModal(c.id, refresh) }, '+ Elev'),
+            h('button', { class: 'btn btn-sm btn-primary', onclick: () => bulkAddModal(c.id, refresh) }, '+ Mai mulți elevi'),
+          ]
+        : null,
+    ),
+    h(
+      'div',
+      { class: 'grid grid-2', style: { marginTop: '16px' } },
+      card(
+        '🏆 Clasament',
+        table(
+          [
+            { label: '#', render: (s) => ranked.indexOf(s) + 1 },
+            { label: 'Elev', render: (s) => studentCell(s, 30) },
+            { label: 'Nivel', render: (s) => levelPill(s.level) },
+            { label: 'XP', class: 'num', render: (s) => fmtNum(s.xp) },
+            { label: 'Bănuți', class: 'num', render: (s) => coins(s.coins) },
+          ],
+          ranked.slice(0, 10),
+          { onRow: (s) => go(`/elev/${s.id}`), empty: 'Clasamentul apare după ce elevii joacă.' },
+        ),
+      ),
+      h(
+        'div',
+        {},
+        card(
+          'Profesorii clasei',
+          h(
+            'div',
+            {},
+            h('p', { style: { marginBottom: '10px' } }, h('b', {}, `${c.homeroom_title}: `), d.homeroom ? d.homeroom.name : h('span', { class: 'muted' }, 'nealocat')),
+            table(
+              [
+                { label: 'Profesor', render: (t) => t.name },
+                { label: 'Materia', render: (t) => t.subject || '—' },
+                manage ? { label: '', render: (t) => h('button', { class: 'btn btn-sm btn-danger', onclick: () => removeTeacher(t) }, 'Scoate') } : null,
+              ].filter(Boolean),
+              d.teachers,
+              { empty: 'Niciun alt profesor nu e alocat la clasă.' },
+            ),
+          ),
+          manage ? [h('button', { class: 'btn btn-sm', onclick: addTeacher }, '+ Profesor')] : null,
+        ),
+        card(
+          'Jocuri recente',
+          table(
+            [
+              { label: 'Când', render: (s) => h('span', { class: 'small nowrap', title: fmtDateTime(s.started_at) }, timeAgo(s.started_at)) },
+              { label: 'Joc', render: (s) => s.game_title },
+              { label: 'Profesor', render: (s) => s.teacher_name || '—' },
+              { label: 'Dueluri', class: 'num', render: (s) => fmtNum(s.duels) },
+            ],
+            d.sessions,
+            { empty: 'Clasa nu a jucat încă.' },
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+// ---------- Profilul elevului ----------
+export async function studentPage({ params, refresh }) {
+  const d = await api.get(`/students/${params.id}`);
+  const s = d.student;
+  const t = tierIndex(s.level);
+  const next = TIERS[t + 1];
+
+  const edit = () =>
+    formModal({
+      title: 'Modifică elevul',
+      fields: [
+        { row: [
+          { name: 'last_name', label: 'Nume de familie', value: s.last_name, required: true },
+          { name: 'first_name', label: 'Prenume', value: s.first_name, required: true },
+        ] },
+        { name: 'gender', label: 'Avatar', type: 'select', value: s.gender, options: [['F', '👧 Fată'], ['M', '👦 Băiat']] },
+      ],
+      onSubmit: async (v, m) => {
+        await api.put(`/students/${s.id}`, v);
+        m.close();
+        toast('Datele elevului au fost salvate.');
+        refresh();
+      },
+    });
+  const remove = async () => {
+    if (!(await confirmModal({ title: `Scoți pe ${s.first_name} din clasă?`, message: 'Elevul nu va mai apărea în clasă și nici în jocuri. Istoricul lui se păstrează.', confirmLabel: 'Scoate elevul', danger: true }))) return;
+    await api.del(`/students/${s.id}`);
+    toast('Elevul a fost scos din clasă.');
+    go(d.class ? `/clasa/${d.class.id}` : '/');
+  };
+
+  return h(
+    'div',
+    {},
+    pageHead(`${s.first_name} ${s.last_name}`, {
+      crumbs: d.class ? [{ label: d.class.name, href: `/clasa/${d.class.id}` }, { label: s.first_name }] : null,
+      actions: d.rights.manage && s.active
+        ? [h('button', { class: 'btn', onclick: edit }, '✏️ Modifică'), h('button', { class: 'btn btn-danger', onclick: remove }, 'Scoate din clasă')]
+        : null,
+    }),
+    h(
+      'section',
+      { class: 'card hero' },
+      h('div', { class: 'hero-avatar' }, avatar(s, 196)),
+      h(
+        'div',
+        { class: 'stack' },
+        h('div', { class: 'rank' }, `${s.rank} · Nivelul ${s.level}`),
+        h('div', {}, xpBar(s), h('div', { class: 'muted small', style: { marginTop: '4px' } }, s.levelSize ? `${fmtNum(s.levelXp)} / ${fmtNum(s.levelSize)} XP până la nivelul ${s.level + 1}` : 'Nivel maxim atins!')),
+        h(
+          'div',
+          { class: 'tiles', style: { marginBottom: 0 } },
+          tile('Bănuți', coins(s.coins)),
+          tile('XP total', fmtNum(s.xp)),
+          tile('Loc în clasă', d.place ? `#${d.place}` : '—'),
+          tile('Dueluri câștigate', `${fmtNum(d.totals.wins)} / ${fmtNum(d.totals.duels)}`),
+          tile('Răspunsuri corecte', fmtNum(d.totals.correct)),
+        ),
+        next ? h('p', { class: 'muted' }, `La nivelul ${next.from} devine `, h('b', {}, next.name), ` și primește: ${next.item.toLowerCase()}.`) : h('p', { class: 'muted' }, 'A ajuns Legendă! 👑'),
+        h('p', { class: 'muted small' }, 'Cont în platformă: ', h('span', { class: 'mono' }, s.username), ' · elevul nu are nevoie de parolă ca să joace.'),
+      ),
+    ),
+    card(
+      'Drumul eroului',
+      h(
+        'div',
+        { class: 'level-path' },
+        TIERS.map((tier, i) =>
+          h(
+            'div',
+            { class: `level-step ${i > t ? 'locked' : ''} ${i === t ? 'current' : ''}` },
+            avatar({ gender: s.gender, level: tier.from }, 84),
+            h('div', {}, tier.name),
+            h('div', { class: 'small' }, `nivelul ${tier.from}+`),
+          ),
+        ),
+      ),
+    ),
+    card(
+      'Istoric jocuri',
+      table(
+        [
+          { label: 'Când', render: (r) => h('span', { class: 'small nowrap' }, fmtDateTime(r.created_at)) },
+          { label: 'Joc', render: (r) => r.game_title },
+          { label: 'Rezultat', render: (r) => (r.won ? h('span', { class: 'badge good' }, '🏆 Câștigat') : h('span', { class: 'badge' }, 'Pierdut')) },
+          { label: 'Corecte', class: 'num', render: (r) => fmtNum(r.correct) },
+          { label: 'XP', class: 'num', render: (r) => `+${fmtNum(r.xp)}` },
+          { label: 'Bănuți', class: 'num', render: (r) => h('span', {}, '+', coins(r.coins)) },
+        ],
+        d.history,
+        { empty: 'Elevul nu a jucat încă.' },
+      ),
+    ),
+  );
+}
+
+// ---------- Jocul ----------
+const GAME_SETTINGS_KEY = { 'tara-tara': 'tara-tara:setari' };
+
+function shuffle(a) {
+  const r = [...a];
+  for (let i = r.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [r[i], r[j]] = [r[j], r[i]];
+  }
+  return r;
+}
+
+export async function playPage({ params }) {
+  const d = await api.get(`/classes/${params.id}`);
+  const { games } = await api.get('/games');
+  const game = games.find((g) => g.id === params.gameId);
+  if (!game) throw new Error('Jocul nu există.');
+  const c = d.class;
+
+  // repartizarea pe echipe: left / right / absent
+  const assign = new Map();
+  const split = () => shuffle(d.students).forEach((s, i) => assign.set(s.id, i % 2 ? 'right' : 'left'));
+  split();
+  const teamNames = { left: 'Echipa Roșie', right: 'Echipa Albastră' };
+
+  const cols = h('div', { class: 'team-cols' });
+  const absentBox = h('div');
+  const cycle = { left: 'right', right: 'absent', absent: 'left' };
+  const chip = (s) =>
+    h(
+      'span',
+      { class: `chip ${assign.get(s.id) === 'absent' ? 'off' : ''}`, title: 'Apasă ca să muți elevul', onclick: () => (assign.set(s.id, cycle[assign.get(s.id)]), draw()) },
+      avatar(s, 22),
+      `${s.first_name} ${s.last_name.slice(0, 1)}.`,
+    );
+  const draw = () => {
+    const by = (side) => d.students.filter((s) => assign.get(s.id) === side);
+    cols.replaceChildren(
+      ...['left', 'right'].map((side) =>
+        h(
+          'div',
+          { class: `team-col ${side}` },
+          h('input', { value: teamNames[side], maxlength: 24, style: { fontWeight: 800, marginBottom: '8px' }, oninput: (e) => (teamNames[side] = e.target.value) }),
+          h('div', { class: 'muted small' }, `${by(side).length} elevi`),
+          by(side).map(chip),
+        ),
+      ),
+    );
+    const absent = by('absent');
+    absentBox.replaceChildren(absent.length ? h('div', {}, h('b', {}, 'Absenți: '), absent.map(chip)) : h('span', { class: 'muted small' }, 'Apasă pe un elev ca să-l muți în cealaltă echipă; încă o dată îl marchează absent.'));
+  };
+  draw();
+
+  const err = h('div', { class: 'form-error' });
+  const start = async () => {
+    err.textContent = '';
+    const left = d.students.filter((s) => assign.get(s.id) === 'left');
+    const right = d.students.filter((s) => assign.get(s.id) === 'right');
+    if (!left.length || !right.length) return (err.textContent = 'Fiecare echipă are nevoie de cel puțin un elev.');
+    try {
+      const res = await api.post(`/classes/${c.id}/sessions`, { game_id: game.id });
+      launch(res, { left, right }, { ...teamNames });
+    } catch (ex) {
+      err.textContent = ex.message;
+    }
+  };
+
+  return h(
+    'div',
+    {},
+    pageHead(`${game.icon} ${game.title}`, {
+      crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Joc' }],
+      sub: game.description,
+    }),
+    card(
+      'Echipele',
+      h('div', { class: 'stack' }, cols, absentBox, err, h('div', { class: 'actions' }, h('button', { class: 'btn', onclick: () => (split(), draw()) }, '🔀 Împarte din nou'), h('button', { class: 'btn btn-accent btn-lg', onclick: start }, '▶ Pornește jocul'))),
+    ),
+    card(
+      'Cum se câștigă bănuți și XP',
+      h(
+        'ul',
+        {},
+        h('li', {}, 'Fiecare răspuns corect: ', h('b', {}, '+10 XP'), ' și ', h('b', {}, '+2 bănuți')),
+        h('li', {}, 'Câștigătorul duelului: încă ', h('b', {}, '+25 XP'), ' și ', h('b', {}, '+5 bănuți')),
+        h('li', {}, 'Participare: ', h('b', {}, '+5 XP'), ' și ', h('b', {}, '+1 bănuț')),
+        h('li', {}, 'Cu cât crește nivelul, cu atât avatarul primește echipament mai frumos.'),
+      ),
+    ),
+  );
+
+  function launch(res, teams, names) {
+    const byName = new Map(res.players.map((p) => [p.name, p]));
+    const nameOf = new Map(res.players.map((p) => [p.id, p.name]));
+    const key = GAME_SETTINGS_KEY[game.id];
+    if (key) {
+      let saved = {};
+      try {
+        saved = JSON.parse(localStorage.getItem(key) || '{}');
+      } catch {}
+      const grade = c.grade >= 1 && c.grade <= 4 ? c.grade : saved.grade;
+      localStorage.setItem(
+        key,
+        JSON.stringify({
+          ...saved,
+          ...(grade ? { grade } : {}),
+          teams: {
+            left: { name: names.left.trim() || 'Echipa Roșie', players: teams.left.map((s) => nameOf.get(s.id)) },
+            right: { name: names.right.trim() || 'Echipa Albastră', players: teams.right.map((s) => nameOf.get(s.id)) },
+          },
+        }),
+      );
+    }
+
+    const feed = h('div', { class: 'reward-feed' });
+    const frame = h('iframe', { src: game.url, allow: 'fullscreen', title: game.title });
+    let ended = false;
+    const finish = async () => {
+      if (ended) return;
+      ended = true;
+      window.removeEventListener('message', onMessage);
+      stage.remove();
+      feed.remove();
+      document.body.style.overflow = '';
+      try {
+        const { summary } = await api.post(`/sessions/${res.session.id}/end`);
+        showSummary(summary);
+      } catch (ex) {
+        toast(ex.message, 'error');
+      }
+    };
+    const stage = h(
+      'div',
+      { class: 'play-stage' },
+      h('div', { class: 'play-bar' }, h('span', { class: 'title' }, `${game.icon} ${game.title} · ${c.name}`), h('button', { class: 'btn btn-sm btn-accent', onclick: finish }, '🏁 Încheie și vezi recompensele')),
+      frame,
+    );
+
+    async function onMessage(e) {
+      if (e.origin !== location.origin || e.source !== frame.contentWindow) return;
+      const m = e.data;
+      if (m?.type !== 'jocuri:duel') return;
+      const left = byName.get(m.players?.left);
+      const right = byName.get(m.players?.right);
+      if (!left || !right || left.id === right.id) {
+        toast('Duelul nu a putut fi atribuit unor elevi din clasă (numele au fost schimbate în joc).', 'error');
+        return;
+      }
+      try {
+        const r = await api.post(`/sessions/${res.session.id}/results`, {
+          winner: m.winner,
+          left: { student_id: left.id, correct: m.scores?.left ?? 0 },
+          right: { student_id: right.id, correct: m.scores?.right ?? 0 },
+        });
+        for (const x of r.results) showReward(feed, x);
+      } catch (ex) {
+        toast(ex.message, 'error');
+      }
+    }
+    window.addEventListener('message', onMessage);
+    document.body.style.overflow = 'hidden';
+    document.body.append(stage, feed);
+  }
+
+  function showReward(feed, x) {
+    const el = h(
+      'div',
+      { class: 'reward' },
+      avatar({ gender: x.gender, level: x.after.level }, 40),
+      h(
+        'div',
+        {},
+        h('div', { class: 'who' }, `${x.won ? '🏆 ' : ''}${x.name}`),
+        h('div', { class: 'small' }, `+${x.xp} XP · `, coins(x.coins)),
+        x.levelUp ? h('div', { class: 'levelup' }, `⬆️ A urcat la nivelul ${x.after.level}!${x.after.rank !== x.before.rank ? ` Acum e ${x.after.rank}!` : ''}`) : null,
+      ),
+    );
+    feed.append(el);
+    setTimeout(() => el.remove(), x.levelUp ? 9000 : 6000);
+  }
+
+  function showSummary(summary) {
+    const m = modal({
+      title: '🎉 Recompensele jocului',
+      wide: true,
+      body: summary.length
+        ? h(
+            'div',
+            { class: 'summary-list' },
+            summary.map((s) =>
+              h(
+                'div',
+                { class: 'summary-row' },
+                avatar(s, 44),
+                h('div', {}, h('b', {}, `${s.first_name} ${s.last_name}`), h('div', { class: 'small muted' }, `${s.duels === 1 ? '1 duel' : `${s.duels} dueluri`} · ${s.wins} câștigat${s.wins === 1 ? '' : 'e'} · ${s.rank}`)),
+                levelPill(s.level),
+                h('div', { class: 'num' }, h('b', {}, `+${fmtNum(s.xp_gained)} XP`), h('div', {}, '+', coins(s.coins_gained))),
+              ),
+            ),
+          )
+        : h('p', { class: 'muted' }, 'Nu s-a terminat niciun duel, deci nu s-au acordat recompense.'),
+      actions: [h('button', { class: 'btn btn-primary', onclick: () => m.close() }, 'Înapoi la clasă')],
+      onClose: () => go(`/clasa/${c.id}`),
+    });
+  }
+}

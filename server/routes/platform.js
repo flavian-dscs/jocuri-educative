@@ -1,0 +1,345 @@
+'use strict';
+// Portalul platformei: doar pentru administratorii platformei (superadmin).
+const express = require('express');
+const { one, all, run, tx, log } = require('../db');
+const { HttpError, requireUser, requireSuperadmin, hashPassword, tempPassword } = require('../auth');
+const { licenseState, today, className } = require('../domain');
+const { usage, orgCounts } = require('../stats');
+const { addMember } = require('../members');
+const { str, int, oneOf, date, email, bool } = require('../validate');
+const { publicUser } = require('./auth');
+
+const router = express.Router();
+router.use(requireUser, requireSuperadmin);
+
+const ORG_TYPES = ['scoala', 'liceu', 'gradinita', 'colegiu', 'altele'];
+const PLANS = ['demo', 'standard', 'premium'];
+const LICENSE_STATUSES = ['activa', 'suspendata', 'anulata'];
+
+function orgFields(body, partial = false) {
+  const f = {};
+  if (!partial || 'name' in body) f.name = str(body.name, 'Numele școlii', { max: 150 });
+  if (!partial || 'type' in body) f.type = oneOf(body.type || 'scoala', 'Tip', ORG_TYPES);
+  for (const [k, label, max] of [
+    ['city', 'Localitate', 80],
+    ['county', 'Județ', 40],
+    ['address', 'Adresă', 200],
+    ['phone', 'Telefon', 30],
+    ['email', 'Email', 160],
+    ['cui', 'CUI / CIF', 20],
+    ['notes', 'Observații', 2000],
+  ]) {
+    if (!partial || k in body) f[k] = str(body[k], label, { required: false, max });
+  }
+  if (partial && 'active' in body) f.active = bool(body.active) ? 1 : 0;
+  return f;
+}
+
+function licenseFields(body) {
+  const l = {
+    plan: oneOf(body.plan || 'standard', 'Plan', PLANS),
+    max_students: int(body.max_students ?? 300, 'Număr maxim de elevi', { min: 1, max: 100000 }),
+    max_teachers: int(body.max_teachers ?? 30, 'Număr maxim de profesori', { min: 1, max: 10000 }),
+    starts_on: date(body.starts_on, 'Început'),
+    ends_on: date(body.ends_on, 'Sfârșit'),
+    price: body.price === '' || body.price == null ? null : Number(body.price),
+    notes: str(body.notes, 'Observații', { required: false, max: 1000 }),
+  };
+  if (l.ends_on < l.starts_on) throw new HttpError(400, 'Data de sfârșit trebuie să fie după data de început.');
+  if (l.price != null && (!Number.isFinite(l.price) || l.price < 0)) throw new HttpError(400, 'Prețul nu este valid.');
+  return l;
+}
+
+function orgSummary(o) {
+  const state = licenseState(o.id);
+  const counts = orgCounts(o.id);
+  const sessions30 = one(
+    "SELECT COUNT(*) AS n FROM game_sessions WHERE org_id = ? AND started_at >= datetime('now', '-30 days')",
+    o.id,
+  ).n;
+  const director = one(
+    `SELECT u.name, u.email FROM org_members m JOIN users u ON u.id = m.user_id
+     WHERE m.org_id = ? AND m.role = 'director' AND m.active = 1 ORDER BY m.created_at LIMIT 1`,
+    o.id,
+  );
+  return { ...o, license: state, counts, sessions30, director };
+}
+
+// ---------- Panou general ----------
+router.get('/dashboard', (_req, res) => {
+  const orgs = all('SELECT * FROM organizations WHERE active = 1');
+  const states = orgs.map((o) => ({ org: o, state: licenseState(o.id) }));
+  const count = (s) => states.filter((x) => x.state.status === s).length;
+  const totals = one(
+    `SELECT
+       (SELECT COUNT(*) FROM organizations WHERE active = 1) AS orgs,
+       (SELECT COUNT(*) FROM students WHERE active = 1) AS students,
+       (SELECT COUNT(DISTINCT user_id) FROM org_members WHERE active = 1) AS teachers,
+       (SELECT COUNT(*) FROM classes WHERE active = 1) AS classes`,
+  );
+  const expiring = states
+    .filter((x) => x.state.status === 'expira_curand' || x.state.status === 'expirata')
+    .map((x) => ({ id: x.org.id, name: x.org.name, city: x.org.city, ...x.state }))
+    .sort((a, b) => (a.daysLeft ?? -999) - (b.daysLeft ?? -999));
+  const topOrgs = all(
+    `SELECT o.id, o.name, o.city, COUNT(gs.id) AS sessions FROM organizations o
+     JOIN game_sessions gs ON gs.org_id = o.id AND gs.started_at >= datetime('now', '-30 days')
+     GROUP BY o.id ORDER BY sessions DESC LIMIT 8`,
+  );
+  const activity = all(
+    `SELECT a.*, u.name AS user_name, o.name AS org_name FROM activity_log a
+     LEFT JOIN users u ON u.id = a.user_id LEFT JOIN organizations o ON o.id = a.org_id
+     WHERE a.action != 'autentificare' ORDER BY a.id DESC LIMIT 12`,
+  );
+  res.json({
+    totals: {
+      ...totals,
+      licensesActive: count('activa') + count('expira_curand'),
+      licensesExpiring: count('expira_curand'),
+      licensesExpired: count('expirata'),
+      withoutLicense: count('fara'),
+    },
+    usage: usage(null, 30),
+    expiring,
+    topOrgs,
+    activity,
+  });
+});
+
+// ---------- Școli ----------
+router.get('/orgs', (req, res) => {
+  const q = `%${String(req.query.q || '').trim()}%`;
+  const orgs = all(
+    `SELECT * FROM organizations WHERE (name LIKE ? OR city LIKE ? OR county LIKE ?) ORDER BY active DESC, name`,
+    q,
+    q,
+    q,
+  );
+  res.json({ orgs: orgs.map(orgSummary) });
+});
+
+router.post('/orgs', (req, res) => {
+  const body = req.body || {};
+  const f = orgFields(body);
+  const result = tx(() => {
+    const r = run(
+      `INSERT INTO organizations (name, type, city, county, address, phone, email, cui, notes)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      f.name,
+      f.type,
+      f.city,
+      f.county,
+      f.address,
+      f.phone,
+      f.email,
+      f.cui,
+      f.notes,
+    );
+    const orgId = Number(r.lastInsertRowid);
+    log(req.user.id, orgId, 'școală creată', { name: f.name });
+
+    if (body.license) {
+      const l = licenseFields(body.license);
+      run(
+        `INSERT INTO licenses (org_id, plan, max_students, max_teachers, starts_on, ends_on, price, notes, created_by)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        orgId,
+        l.plan,
+        l.max_students,
+        l.max_teachers,
+        l.starts_on,
+        l.ends_on,
+        l.price,
+        l.notes,
+        req.user.id,
+      );
+      log(req.user.id, orgId, 'licență acordată', l);
+    }
+
+    let director = null;
+    if (body.director?.email) {
+      const d = addMember({
+        orgId,
+        name: str(body.director.name, 'Numele directorului', { max: 100 }),
+        email: email(body.director.email, 'Emailul directorului'),
+        role: 'director',
+        actorId: req.user.id,
+        enforceLimit: false,
+      });
+      director = { name: d.user.name, email: d.user.email, tempPassword: d.tempPassword };
+    }
+    return { orgId, director };
+  });
+  res.status(201).json({ org: orgSummary(one('SELECT * FROM organizations WHERE id = ?', result.orgId)), director: result.director });
+});
+
+router.get('/orgs/:id', (req, res) => {
+  const org = one('SELECT * FROM organizations WHERE id = ?', Number(req.params.id));
+  if (!org) throw new HttpError(404, 'Școala nu există.');
+  const licenses = all(
+    `SELECT l.*, u.name AS created_by_name FROM licenses l LEFT JOIN users u ON u.id = l.created_by
+     WHERE l.org_id = ? ORDER BY l.ends_on DESC`,
+    org.id,
+  );
+  const members = all(
+    `SELECT u.id, u.name, u.email, u.last_login_at, u.active AS user_active, m.role, m.active
+     FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? ORDER BY m.role, u.name`,
+    org.id,
+  );
+  const classes = all(
+    `SELECT c.*, u.name AS homeroom_name,
+       (SELECT COUNT(*) FROM students s WHERE s.class_id = c.id AND s.active = 1) AS students
+     FROM classes c LEFT JOIN users u ON u.id = c.homeroom_user_id
+     WHERE c.org_id = ? AND c.active = 1 ORDER BY c.grade, c.letter`,
+    org.id,
+  ).map((c) => ({ ...c, name: className(c) }));
+  res.json({ org: orgSummary(org), licenses, members, classes, usage: usage(org.id, 30) });
+});
+
+router.put('/orgs/:id', (req, res) => {
+  const org = one('SELECT * FROM organizations WHERE id = ?', Number(req.params.id));
+  if (!org) throw new HttpError(404, 'Școala nu există.');
+  const f = orgFields(req.body || {}, true);
+  const keys = Object.keys(f);
+  if (keys.length) {
+    run(`UPDATE organizations SET ${keys.map((k) => `${k} = ?`).join(', ')} WHERE id = ?`, ...keys.map((k) => f[k]), org.id);
+    log(req.user.id, org.id, 'școală modificată', f);
+  }
+  res.json({ org: orgSummary(one('SELECT * FROM organizations WHERE id = ?', org.id)) });
+});
+
+// ---------- Licențe ----------
+router.get('/licenses', (req, res) => {
+  const rows = all(
+    `SELECT l.*, o.name AS org_name, o.city AS org_city FROM licenses l JOIN organizations o ON o.id = l.org_id
+     ORDER BY l.ends_on DESC`,
+  );
+  const d = today();
+  const withState = rows.map((l) => {
+    let state = l.status;
+    if (l.status === 'activa') {
+      if (l.ends_on < d) state = 'expirata';
+      else if (l.starts_on > d) state = 'viitoare';
+      else if ((Date.parse(l.ends_on) - Date.parse(d)) / 864e5 <= 30) state = 'expira_curand';
+    }
+    const used = one('SELECT COUNT(*) AS n FROM students WHERE org_id = ? AND active = 1', l.org_id).n;
+    return { ...l, state, students_used: used };
+  });
+  const filter = req.query.state;
+  res.json({ licenses: filter ? withState.filter((l) => l.state === filter) : withState });
+});
+
+router.post('/orgs/:id/licenses', (req, res) => {
+  const org = one('SELECT * FROM organizations WHERE id = ?', Number(req.params.id));
+  if (!org) throw new HttpError(404, 'Școala nu există.');
+  const l = licenseFields(req.body || {});
+  const r = run(
+    `INSERT INTO licenses (org_id, plan, max_students, max_teachers, starts_on, ends_on, price, notes, created_by)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    org.id,
+    l.plan,
+    l.max_students,
+    l.max_teachers,
+    l.starts_on,
+    l.ends_on,
+    l.price,
+    l.notes,
+    req.user.id,
+  );
+  log(req.user.id, org.id, 'licență acordată', l);
+  res.status(201).json({ license: one('SELECT * FROM licenses WHERE id = ?', Number(r.lastInsertRowid)) });
+});
+
+router.put('/licenses/:id', (req, res) => {
+  const lic = one('SELECT * FROM licenses WHERE id = ?', Number(req.params.id));
+  if (!lic) throw new HttpError(404, 'Licența nu există.');
+  const body = req.body || {};
+  const merged = { ...lic, ...body };
+  const l = licenseFields(merged);
+  const status = oneOf(merged.status, 'Stare', LICENSE_STATUSES);
+  run(
+    `UPDATE licenses SET plan = ?, max_students = ?, max_teachers = ?, starts_on = ?, ends_on = ?, price = ?, notes = ?, status = ?
+     WHERE id = ?`,
+    l.plan,
+    l.max_students,
+    l.max_teachers,
+    l.starts_on,
+    l.ends_on,
+    l.price,
+    l.notes,
+    status,
+    lic.id,
+  );
+  const action = status !== lic.status ? `licență ${status === 'activa' ? 'reactivată' : status}` : 'licență modificată';
+  log(req.user.id, lic.org_id, action, { ...l, status });
+  res.json({ license: one('SELECT * FROM licenses WHERE id = ?', lic.id) });
+});
+
+// ---------- Utilizatori ----------
+router.get('/users', (req, res) => {
+  const q = `%${String(req.query.q || '').trim()}%`;
+  const users = all(
+    `SELECT u.*, (SELECT group_concat(o.name || ' (' || m.role || ')', '; ') FROM org_members m
+        JOIN organizations o ON o.id = m.org_id WHERE m.user_id = u.id AND m.active = 1) AS orgs
+     FROM users u WHERE u.name LIKE ? OR u.email LIKE ? ORDER BY u.is_superadmin DESC, u.name LIMIT 500`,
+    q,
+    q,
+  );
+  res.json({ users: users.map((u) => ({ ...publicUser(u), orgs: u.orgs })) });
+});
+
+router.post('/users', (req, res) => {
+  const name = str(req.body?.name, 'Nume', { max: 100 });
+  const mail = email(req.body?.email);
+  if (one('SELECT 1 AS x FROM users WHERE email = ?', mail)) throw new HttpError(409, 'Există deja un cont cu acest email.');
+  const password = tempPassword();
+  const r = run(
+    'INSERT INTO users (email, name, password_hash, is_superadmin, must_change_password) VALUES (?, ?, ?, 1, 1)',
+    mail,
+    name,
+    hashPassword(password),
+  );
+  log(req.user.id, null, 'administrator platformă adăugat', { name, email: mail });
+  res.status(201).json({ user: publicUser(one('SELECT * FROM users WHERE id = ?', Number(r.lastInsertRowid))), tempPassword: password });
+});
+
+router.put('/users/:id', (req, res) => {
+  const user = one('SELECT * FROM users WHERE id = ?', Number(req.params.id));
+  if (!user) throw new HttpError(404, 'Utilizatorul nu există.');
+  const body = req.body || {};
+  if (user.id === req.user.id && (('active' in body && !bool(body.active)) || ('is_superadmin' in body && !bool(body.is_superadmin)))) {
+    throw new HttpError(400, 'Nu îți poți dezactiva propriul cont sau propriile drepturi de administrator.');
+  }
+  const name = 'name' in body ? str(body.name, 'Nume', { max: 100 }) : user.name;
+  const active = 'active' in body ? (bool(body.active) ? 1 : 0) : user.active;
+  const sa = 'is_superadmin' in body ? (bool(body.is_superadmin) ? 1 : 0) : user.is_superadmin;
+  run('UPDATE users SET name = ?, active = ?, is_superadmin = ? WHERE id = ?', name, active, sa, user.id);
+  if (!active) run('DELETE FROM sessions WHERE user_id = ?', user.id);
+  log(req.user.id, null, 'utilizator modificat', { user: name, active: !!active, superadmin: !!sa });
+  res.json({ user: publicUser(one('SELECT * FROM users WHERE id = ?', user.id)) });
+});
+
+router.post('/users/:id/reset-password', (req, res) => {
+  const user = one('SELECT * FROM users WHERE id = ?', Number(req.params.id));
+  if (!user) throw new HttpError(404, 'Utilizatorul nu există.');
+  const password = tempPassword();
+  run('UPDATE users SET password_hash = ?, must_change_password = 1 WHERE id = ?', hashPassword(password), user.id);
+  run('DELETE FROM sessions WHERE user_id = ?', user.id);
+  log(req.user.id, null, 'parolă resetată', { user: user.name });
+  res.json({ tempPassword: password });
+});
+
+// ---------- Jurnal ----------
+router.get('/activity', (req, res) => {
+  const orgId = req.query.org_id ? Number(req.query.org_id) : null;
+  const rows = all(
+    `SELECT a.*, u.name AS user_name, o.name AS org_name FROM activity_log a
+     LEFT JOIN users u ON u.id = a.user_id LEFT JOIN organizations o ON o.id = a.org_id
+     WHERE (? IS NULL OR a.org_id = ?) ORDER BY a.id DESC LIMIT 300`,
+    orgId,
+    orgId,
+  );
+  res.json({ activity: rows });
+});
+
+module.exports = router;

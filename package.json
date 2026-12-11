@@ -1,0 +1,29 @@
+{
+  "name": "jocuri-educative",
+  "version": "0.2.0",
+  "description": "Platformă de jocuri educative pentru școli",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning server/index.js",
+    "seed:demo": "node --disable-warning=ExperimentalWarning server/seed-demo.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flavian-dscs/jocuri-educative.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flavian-dscs/jocuri-educative/issues"
+  },
+  "homepage": "https://github.com/flavian-dscs/jocuri-educative#readme",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0"
+  },
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.13"
+  }
+}

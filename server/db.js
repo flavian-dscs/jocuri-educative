@@ -1,0 +1,181 @@
+'use strict';
+// Baza de date SQLite (modulul node:sqlite inclus în Node.js 22+).
+const fs = require('node:fs');
+const path = require('node:path');
+const { DatabaseSync } = require('node:sqlite');
+
+const DB_FILE = process.env.DB_FILE || path.join(__dirname, '..', 'data', 'platforma.db');
+
+const SCHEMA = `
+CREATE TABLE IF NOT EXISTS users (
+  id            INTEGER PRIMARY KEY,
+  email         TEXT NOT NULL UNIQUE COLLATE NOCASE,
+  name          TEXT NOT NULL,
+  phone         TEXT,
+  password_hash TEXT NOT NULL,
+  is_superadmin INTEGER NOT NULL DEFAULT 0,
+  must_change_password INTEGER NOT NULL DEFAULT 1,
+  active        INTEGER NOT NULL DEFAULT 1,
+  last_login_at TEXT,
+  created_at    TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS sessions (
+  token      TEXT PRIMARY KEY,
+  user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  expires_at TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS organizations (
+  id         INTEGER PRIMARY KEY,
+  name       TEXT NOT NULL,
+  type       TEXT NOT NULL DEFAULT 'scoala',
+  city       TEXT,
+  county     TEXT,
+  address    TEXT,
+  phone      TEXT,
+  email      TEXT,
+  cui        TEXT,
+  notes      TEXT,
+  active     INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS licenses (
+  id           INTEGER PRIMARY KEY,
+  org_id       INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  plan         TEXT NOT NULL DEFAULT 'standard',
+  max_students INTEGER NOT NULL DEFAULT 300,
+  max_teachers INTEGER NOT NULL DEFAULT 30,
+  starts_on    TEXT NOT NULL,
+  ends_on      TEXT NOT NULL,
+  status       TEXT NOT NULL DEFAULT 'activa',
+  price        REAL,
+  notes        TEXT,
+  created_by   INTEGER REFERENCES users(id),
+  created_at   TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS org_members (
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  role       TEXT NOT NULL CHECK (role IN ('director','profesor')),
+  active     INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (org_id, user_id)
+);
+
+CREATE TABLE IF NOT EXISTS classes (
+  id               INTEGER PRIMARY KEY,
+  org_id           INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  grade            INTEGER NOT NULL CHECK (grade BETWEEN 0 AND 12),
+  letter           TEXT NOT NULL DEFAULT '',
+  school_year      TEXT NOT NULL,
+  homeroom_user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  active           INTEGER NOT NULL DEFAULT 1,
+  created_at       TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS class_teachers (
+  class_id   INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+  user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  subject    TEXT NOT NULL DEFAULT '',
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (class_id, user_id)
+);
+
+CREATE TABLE IF NOT EXISTS students (
+  id         INTEGER PRIMARY KEY,
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  class_id   INTEGER REFERENCES classes(id) ON DELETE SET NULL,
+  first_name TEXT NOT NULL,
+  last_name  TEXT NOT NULL,
+  gender     TEXT NOT NULL CHECK (gender IN ('F','M')),
+  username   TEXT NOT NULL UNIQUE,
+  xp         INTEGER NOT NULL DEFAULT 0,
+  coins      INTEGER NOT NULL DEFAULT 0,
+  active     INTEGER NOT NULL DEFAULT 1,
+  created_by INTEGER REFERENCES users(id),
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS game_sessions (
+  id         INTEGER PRIMARY KEY,
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  class_id   INTEGER REFERENCES classes(id) ON DELETE SET NULL,
+  user_id    INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  game_id    TEXT NOT NULL,
+  started_at TEXT NOT NULL DEFAULT (datetime('now')),
+  ended_at   TEXT
+);
+
+CREATE TABLE IF NOT EXISTS game_results (
+  id          INTEGER PRIMARY KEY,
+  session_id  INTEGER NOT NULL REFERENCES game_sessions(id) ON DELETE CASCADE,
+  student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  correct     INTEGER NOT NULL DEFAULT 0,
+  won         INTEGER NOT NULL DEFAULT 0,
+  xp          INTEGER NOT NULL DEFAULT 0,
+  coins       INTEGER NOT NULL DEFAULT 0,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS activity_log (
+  id         INTEGER PRIMARY KEY,
+  org_id     INTEGER REFERENCES organizations(id) ON DELETE SET NULL,
+  user_id    INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  action     TEXT NOT NULL,
+  details    TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE INDEX IF NOT EXISTS idx_licenses_org ON licenses(org_id);
+CREATE INDEX IF NOT EXISTS idx_members_user ON org_members(user_id);
+CREATE INDEX IF NOT EXISTS idx_classes_org ON classes(org_id);
+CREATE INDEX IF NOT EXISTS idx_students_class ON students(class_id);
+CREATE INDEX IF NOT EXISTS idx_students_org ON students(org_id);
+CREATE INDEX IF NOT EXISTS idx_sessions_org ON game_sessions(org_id, started_at);
+CREATE INDEX IF NOT EXISTS idx_results_student ON game_results(student_id);
+CREATE INDEX IF NOT EXISTS idx_results_session ON game_results(session_id);
+CREATE INDEX IF NOT EXISTS idx_log_org ON activity_log(org_id, created_at);
+`;
+
+function open(file = DB_FILE) {
+  if (file !== ':memory:') fs.mkdirSync(path.dirname(file), { recursive: true });
+  const db = new DatabaseSync(file);
+  db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000;');
+  db.exec(SCHEMA);
+  return db;
+}
+
+const db = open();
+
+/** Rulează fn într-o tranzacție; anulează totul dacă apare o eroare. */
+function tx(fn) {
+  db.exec('BEGIN');
+  try {
+    const result = fn();
+    db.exec('COMMIT');
+    return result;
+  } catch (err) {
+    db.exec('ROLLBACK');
+    throw err;
+  }
+}
+
+const one = (sql, ...params) => db.prepare(sql).get(...params) ?? null;
+const all = (sql, ...params) => db.prepare(sql).all(...params);
+const run = (sql, ...params) => db.prepare(sql).run(...params);
+
+function log(userId, orgId, action, details) {
+  run(
+    'INSERT INTO activity_log (user_id, org_id, action, details) VALUES (?, ?, ?, ?)',
+    userId ?? null,
+    orgId ?? null,
+    action,
+    details == null ? null : typeof details === 'string' ? details : JSON.stringify(details),
+  );
+}
+
+module.exports = { db, tx, one, all, run, log, DB_FILE };

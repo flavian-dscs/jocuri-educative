@@ -1,0 +1,113 @@
+'use strict';
+// Creează o școală demo cu director, profesori, clase, elevi și câteva jocuri jucate.
+// Rulare: npm run seed:demo
+const { one, run, tx } = require('./db');
+const { hashPassword } = require('./auth');
+const { ensureSuperadmin } = require('./index');
+const { makeStudentUsername, duelReward, currentSchoolYear } = require('./domain');
+
+const PASSWORD = process.env.DEMO_PASSWORD || 'demo1234';
+
+if (one("SELECT 1 AS x FROM organizations WHERE name = 'Școala Gimnazială Demo'")) {
+  console.log('Școala demo există deja. Nimic de făcut.');
+  process.exit(0);
+}
+
+ensureSuperadmin();
+
+const FIRST_F = ['Ana', 'Maria', 'Ioana', 'Elena', 'Sofia', 'Daria', 'Bianca', 'Alexia', 'Irina', 'Teodora', 'Ilinca', 'Raluca'];
+const FIRST_M = ['Andrei', 'Matei', 'David', 'Luca', 'Ștefan', 'Mihai', 'Rareș', 'Tudor', 'Vlad', 'Alexandru', 'Radu', 'Eric'];
+const LAST = ['Popescu', 'Ionescu', 'Popa', 'Dumitru', 'Stan', 'Stoica', 'Gheorghe', 'Rusu', 'Munteanu', 'Matei', 'Constantin', 'Marin', 'Tudor', 'Dobre', 'Barbu', 'Nistor'];
+const pick = (a) => a[Math.floor(Math.random() * a.length)];
+
+tx(() => {
+  const org = Number(
+    run(
+      "INSERT INTO organizations (name, type, city, county, email) VALUES ('Școala Gimnazială Demo', 'scoala', 'Brașov', 'Brașov', 'secretariat@scoala-demo.ro')",
+    ).lastInsertRowid,
+  );
+  const now = new Date();
+  const y = now.getMonth() >= 8 ? now.getFullYear() : now.getFullYear() - 1;
+  run(
+    "INSERT INTO licenses (org_id, plan, max_students, max_teachers, starts_on, ends_on, price) VALUES (?, 'standard', 400, 40, ?, ?, 2500)",
+    org,
+    `${y}-09-01`,
+    `${y + 1}-08-31`,
+  );
+
+  const user = (name, email) =>
+    Number(run('INSERT INTO users (email, name, password_hash, must_change_password) VALUES (?, ?, ?, 0)', email, name, hashPassword(PASSWORD)).lastInsertRowid);
+  const director = user('Elena Vasilescu', 'director@scoala-demo.ro');
+  const invatator = user('Carmen Dobre', 'invatatoare@scoala-demo.ro');
+  const diriginte = user('Mihai Georgescu', 'diriginte@scoala-demo.ro');
+  const profesor = user('Andreea Lungu', 'profesor@scoala-demo.ro');
+  run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'director')", org, director);
+  for (const u of [invatator, diriginte, profesor]) run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'profesor')", org, u);
+
+  const year = currentSchoolYear();
+  const cls = (grade, letter, homeroom) =>
+    Number(run('INSERT INTO classes (org_id, grade, letter, school_year, homeroom_user_id) VALUES (?, ?, ?, ?, ?)', org, grade, letter, year, homeroom).lastInsertRowid);
+  const c2 = cls(2, 'A', invatator);
+  const c3 = cls(3, 'B', null);
+  const c6 = cls(6, 'B', diriginte);
+  run("INSERT INTO class_teachers (class_id, user_id, subject) VALUES (?, ?, 'Limba engleză')", c2, profesor);
+  run("INSERT INTO class_teachers (class_id, user_id, subject) VALUES (?, ?, 'Matematică')", c6, profesor);
+
+  const students = (classId, n) => {
+    const ids = [];
+    for (let i = 0; i < n; i++) {
+      const g = i % 2 ? 'M' : 'F';
+      const first = pick(g === 'F' ? FIRST_F : FIRST_M);
+      const last = pick(LAST);
+      ids.push(
+        Number(
+          run(
+            'INSERT INTO students (org_id, class_id, first_name, last_name, gender, username, created_by) VALUES (?, ?, ?, ?, ?, ?, ?)',
+            org,
+            classId,
+            first,
+            last,
+            g,
+            makeStudentUsername(first, last),
+            director,
+          ).lastInsertRowid,
+        ),
+      );
+    }
+    return ids;
+  };
+  const s2 = students(c2, 16);
+  students(c3, 12);
+  const s6 = students(c6, 14);
+
+  // jocuri jucate în ultimele 3 săptămâni
+  const play = (classId, teacher, ids, daysAgo, duels) => {
+    const when = new Date(Date.now() - daysAgo * 864e5).toISOString().replace('T', ' ').slice(0, 19);
+    const sid = Number(
+      run('INSERT INTO game_sessions (org_id, class_id, user_id, game_id, started_at, ended_at) VALUES (?, ?, ?, ?, ?, ?)', org, classId, teacher, 'tara-tara', when, when).lastInsertRowid,
+    );
+    for (let i = 0; i < duels; i++) {
+      const [a, b] = [pick(ids), pick(ids)];
+      if (a === b) continue;
+      const winA = Math.random() < 0.5;
+      for (const [id, won] of [[a, winA], [b, !winA]]) {
+        const r = duelReward({ correct: won ? 3 : Math.floor(Math.random() * 3), won });
+        run('INSERT INTO game_results (session_id, student_id, correct, won, xp, coins, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)', sid, id, r.correct, r.won, r.xp, r.coins, when);
+        run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', r.xp, r.coins, id);
+      }
+    }
+  };
+  for (let d = 20; d >= 0; d--) {
+    if (Math.random() < 0.6) play(c2, invatator, s2, d, 6 + Math.floor(Math.random() * 8));
+    if (Math.random() < 0.3) play(c6, profesor, s6, d, 4 + Math.floor(Math.random() * 6));
+  }
+  // un elev foarte harnic, ca să se vadă avatarurile de nivel mare
+  run('UPDATE students SET xp = 19500, coins = 640 WHERE id = ?', s2[0]);
+  run('UPDATE students SET xp = 8200, coins = 310 WHERE id = ?', s2[1]);
+});
+
+console.log('\nȘcoala demo a fost creată. Conturi (parola pentru toate: %s):', PASSWORD);
+console.log('  director@scoala-demo.ro    – director');
+console.log('  invatatoare@scoala-demo.ro – învățătoare la Clasa a II-a A');
+console.log('  diriginte@scoala-demo.ro   – diriginte la Clasa a VI-a B');
+console.log('  profesor@scoala-demo.ro    – profesor la a II-a A și a VI-a B\n');

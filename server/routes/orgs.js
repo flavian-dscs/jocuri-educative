@@ -1,0 +1,228 @@
+'use strict';
+// Portalul școlii: director (admin pe școală) și profesori.
+const express = require('express');
+const { one, all, run, log } = require('../db');
+const {
+  HttpError,
+  requireUser,
+  orgRole,
+  requireOrgAdmin,
+  requireOrgMember,
+  classRights,
+  hashPassword,
+  tempPassword,
+} = require('../auth');
+const { licenseState, className, homeroomTitle, currentSchoolYear, withProgress } = require('../domain');
+const { usage, orgCounts } = require('../stats');
+const { addMember } = require('../members');
+const { str, int, oneOf, email, bool } = require('../validate');
+
+const router = express.Router();
+router.use(requireUser);
+
+function getOrg(id) {
+  const org = one('SELECT * FROM organizations WHERE id = ?', Number(id));
+  if (!org) throw new HttpError(404, 'Școala nu există.');
+  return org;
+}
+
+function classRow(c, user) {
+  return { ...c, name: className(c), homeroom_title: homeroomTitle(c.grade), rights: classRights(user, c) };
+}
+
+// ---------- Informații despre școală ----------
+router.get('/:orgId', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgMember(req.user, org.id);
+  res.json({
+    org,
+    role: orgRole(req.user, org.id),
+    license: licenseState(org.id),
+    counts: orgCounts(org.id),
+    schoolYear: currentSchoolYear(),
+  });
+});
+
+router.get('/:orgId/usage', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgAdmin(req.user, org.id);
+  const days = int(req.query.days ?? 30, 'Zile', { min: 7, max: 365 });
+  const topClasses = all(
+    `SELECT c.id, c.grade, c.letter, COUNT(gs.id) AS sessions FROM classes c
+     JOIN game_sessions gs ON gs.class_id = c.id AND gs.started_at >= datetime('now', ?)
+     WHERE c.org_id = ? GROUP BY c.id ORDER BY sessions DESC LIMIT 10`,
+    `-${days} days`,
+    org.id,
+  ).map((c) => ({ ...c, name: className(c) }));
+  const topTeachers = all(
+    `SELECT u.id, u.name, COUNT(gs.id) AS sessions FROM users u
+     JOIN game_sessions gs ON gs.user_id = u.id AND gs.org_id = ? AND gs.started_at >= datetime('now', ?)
+     GROUP BY u.id ORDER BY sessions DESC LIMIT 10`,
+    org.id,
+    `-${days} days`,
+  );
+  const topStudents = all(
+    `SELECT s.id, s.first_name, s.last_name, s.gender, s.xp, s.coins, c.grade, c.letter FROM students s
+     LEFT JOIN classes c ON c.id = s.class_id WHERE s.org_id = ? AND s.active = 1 ORDER BY s.xp DESC LIMIT 10`,
+    org.id,
+  ).map((s) => ({ ...withProgress(s), class_name: s.grade == null ? null : className(s) }));
+  res.json({ usage: usage(org.id, days), topClasses, topTeachers, topStudents });
+});
+
+// ---------- Profesori ----------
+router.get('/:orgId/members', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgMember(req.user, org.id);
+  const admin = ['superadmin', 'director'].includes(orgRole(req.user, org.id));
+  const members = all(
+    `SELECT u.id, u.name, u.email, u.phone, u.last_login_at, u.must_change_password, m.role, m.active,
+       (SELECT COUNT(*) FROM classes c WHERE c.homeroom_user_id = u.id AND c.org_id = m.org_id AND c.active = 1) AS homeroom_classes,
+       (SELECT COUNT(*) FROM class_teachers ct JOIN classes c ON c.id = ct.class_id
+          WHERE ct.user_id = u.id AND c.org_id = m.org_id AND c.active = 1) AS teaching_classes
+     FROM org_members m JOIN users u ON u.id = m.user_id
+     WHERE m.org_id = ? AND (m.active = 1 OR ?) ORDER BY m.active DESC, m.role, u.name`,
+    org.id,
+    admin ? 1 : 0,
+  );
+  // profesorii obișnuiți văd doar numele colegilor (pentru alocarea pe clase)
+  res.json({
+    members: admin ? members : members.map(({ id, name, role, active }) => ({ id, name, role, active })),
+  });
+});
+
+router.post('/:orgId/members', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgAdmin(req.user, org.id);
+  const role = oneOf(req.body?.role || 'profesor', 'Rol', ['director', 'profesor']);
+  const { user, tempPassword: pw } = addMember({
+    orgId: org.id,
+    name: str(req.body?.name, 'Nume', { max: 100 }),
+    email: email(req.body?.email),
+    role,
+    actorId: req.user.id,
+  });
+  res.status(201).json({ member: { id: user.id, name: user.name, email: user.email, role }, tempPassword: pw });
+});
+
+router.put('/:orgId/members/:userId', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgAdmin(req.user, org.id);
+  const userId = Number(req.params.userId);
+  const m = one('SELECT * FROM org_members WHERE org_id = ? AND user_id = ?', org.id, userId);
+  if (!m) throw new HttpError(404, 'Persoana nu face parte din școală.');
+  const body = req.body || {};
+  const role = 'role' in body ? oneOf(body.role, 'Rol', ['director', 'profesor']) : m.role;
+  const active = 'active' in body ? (bool(body.active) ? 1 : 0) : m.active;
+  const losesDirector = m.role === 'director' && m.active && (role !== 'director' || !active);
+  if (losesDirector) {
+    const directors = one(
+      "SELECT COUNT(*) AS n FROM org_members WHERE org_id = ? AND role = 'director' AND active = 1",
+      org.id,
+    ).n;
+    if (directors <= 1) throw new HttpError(400, 'Școala trebuie să aibă cel puțin un director activ.');
+  }
+  run('UPDATE org_members SET role = ?, active = ? WHERE org_id = ? AND user_id = ?', role, active, org.id, userId);
+  if (!active) {
+    // un profesor scos din școală nu mai e diriginte și nu mai predă la clasele ei
+    run('UPDATE classes SET homeroom_user_id = NULL WHERE org_id = ? AND homeroom_user_id = ?', org.id, userId);
+    run('DELETE FROM class_teachers WHERE user_id = ? AND class_id IN (SELECT id FROM classes WHERE org_id = ?)', userId, org.id);
+  }
+  const u = one('SELECT name FROM users WHERE id = ?', userId);
+  log(req.user.id, org.id, active ? 'rol modificat' : 'profesor dezactivat', { user: u?.name, role });
+  res.json({ ok: true });
+});
+
+router.post('/:orgId/members/:userId/reset-password', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgAdmin(req.user, org.id);
+  const userId = Number(req.params.userId);
+  const target = one(
+    `SELECT u.* FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? AND m.user_id = ?`,
+    org.id,
+    userId,
+  );
+  if (!target) throw new HttpError(404, 'Persoana nu face parte din școală.');
+  if (target.is_superadmin && !req.user.is_superadmin) throw new HttpError(403, 'Nu poți reseta parola acestui cont.');
+  const pw = tempPassword();
+  run('UPDATE users SET password_hash = ?, must_change_password = 1 WHERE id = ?', hashPassword(pw), userId);
+  run('DELETE FROM sessions WHERE user_id = ?', userId);
+  log(req.user.id, org.id, 'parolă resetată', { user: target.name });
+  res.json({ tempPassword: pw });
+});
+
+// ---------- Clase ----------
+router.get('/:orgId/classes', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgMember(req.user, org.id);
+  const rows = all(
+    `SELECT c.*, u.name AS homeroom_name,
+       (SELECT COUNT(*) FROM students s WHERE s.class_id = c.id AND s.active = 1) AS students,
+       (SELECT COUNT(*) FROM class_teachers ct WHERE ct.class_id = c.id) AS teachers,
+       (SELECT MAX(started_at) FROM game_sessions gs WHERE gs.class_id = c.id) AS last_played_at,
+       (c.homeroom_user_id = ? OR EXISTS (SELECT 1 FROM class_teachers ct WHERE ct.class_id = c.id AND ct.user_id = ?)) AS is_mine
+     FROM classes c LEFT JOIN users u ON u.id = c.homeroom_user_id
+     WHERE c.org_id = ? AND c.active = 1 ORDER BY c.grade, c.letter`,
+    req.user.id,
+    req.user.id,
+    org.id,
+  ).map((c) => classRow({ ...c, is_mine: !!c.is_mine }, req.user));
+  // ?mine=1: doar clasele la care sunt diriginte/învățător sau la care predau
+  const mine = req.query.mine === '1';
+  res.json({ classes: rows.filter((c) => c.rights.access && (!mine || c.is_mine)) });
+});
+
+router.post('/:orgId/classes', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgAdmin(req.user, org.id);
+  const body = req.body || {};
+  const grade = int(body.grade, 'Clasa', { min: 0, max: 12 });
+  const letter = (str(body.letter, 'Litera', { required: false, max: 10 }) || '').toUpperCase();
+  const schoolYear = str(body.school_year || currentSchoolYear(), 'An școlar', { max: 9 });
+  const homeroom = body.homeroom_user_id ? Number(body.homeroom_user_id) : null;
+  if (homeroom && !one('SELECT 1 AS x FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1', org.id, homeroom)) {
+    throw new HttpError(400, `${homeroomTitle(grade)}ul ales nu face parte din școală.`);
+  }
+  if (one('SELECT 1 AS x FROM classes WHERE org_id = ? AND grade = ? AND letter = ? AND school_year = ? AND active = 1', org.id, grade, letter, schoolYear)) {
+    throw new HttpError(409, `${className({ grade, letter })} există deja în anul școlar ${schoolYear}.`);
+  }
+  const r = run(
+    'INSERT INTO classes (org_id, grade, letter, school_year, homeroom_user_id) VALUES (?, ?, ?, ?, ?)',
+    org.id,
+    grade,
+    letter,
+    schoolYear,
+    homeroom,
+  );
+  log(req.user.id, org.id, 'clasă creată', { clasa: className({ grade, letter }), an: schoolYear });
+  res.status(201).json({ class: classRow(one('SELECT * FROM classes WHERE id = ?', Number(r.lastInsertRowid)), req.user) });
+});
+
+// ---------- Elevi (toată școala) ----------
+router.get('/:orgId/students', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgAdmin(req.user, org.id);
+  const q = `%${String(req.query.q || '').trim()}%`;
+  const rows = all(
+    `SELECT s.*, c.grade, c.letter FROM students s LEFT JOIN classes c ON c.id = s.class_id
+     WHERE s.org_id = ? AND s.active = 1 AND (s.first_name || ' ' || s.last_name LIKE ? OR s.username LIKE ?)
+     ORDER BY c.grade, c.letter, s.last_name, s.first_name LIMIT 2000`,
+    org.id,
+    q,
+    q,
+  ).map((s) => ({ ...withProgress(s), class_name: s.grade == null ? 'Fără clasă' : className(s) }));
+  res.json({ students: rows });
+});
+
+// ---------- Jurnal ----------
+router.get('/:orgId/activity', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgAdmin(req.user, org.id);
+  const rows = all(
+    `SELECT a.*, u.name AS user_name FROM activity_log a LEFT JOIN users u ON u.id = a.user_id
+     WHERE a.org_id = ? ORDER BY a.id DESC LIMIT 200`,
+    org.id,
+  );
+  res.json({ activity: rows });
+});
+
+module.exports = router;

@@ -1,0 +1,522 @@
+// Portalul platformei (administratorii platformei).
+import { api } from '../api.js';
+import {
+  h,
+  card,
+  tile,
+  table,
+  pageHead,
+  formModal,
+  confirmModal,
+  showSecret,
+  searchBox,
+  licenseBadge,
+  toast,
+  fmtDate,
+  fmtNum,
+  timeAgo,
+  fmtDateTime,
+  link,
+  PLAN_LABEL,
+  ROLE_LABEL,
+} from '../ui.js';
+import { barChart } from '../charts.js';
+
+const ORG_TYPES = [
+  ['scoala', 'Școală gimnazială / primară'],
+  ['liceu', 'Liceu'],
+  ['colegiu', 'Colegiu național'],
+  ['gradinita', 'Grădiniță'],
+  ['altele', 'Altele'],
+];
+const PLANS = Object.entries(PLAN_LABEL);
+const iso = (d) => d.toISOString().slice(0, 10);
+
+function schoolYearDates() {
+  const now = new Date();
+  const y = now.getMonth() >= 8 ? now.getFullYear() : now.getFullYear() - 1;
+  return { start: iso(now), end: `${y + 1}-08-31` };
+}
+
+function licenseFields(l = {}) {
+  const d = schoolYearDates();
+  return [
+    { row: [
+      { name: 'plan', label: 'Plan', type: 'select', options: PLANS, value: l.plan || 'standard' },
+      { name: 'price', label: 'Preț (lei, opțional)', type: 'number', min: 0, step: '0.01', value: l.price ?? '' },
+    ] },
+    { row: [
+      { name: 'max_students', label: 'Număr maxim de elevi', type: 'number', min: 1, value: l.max_students ?? 300, required: true },
+      { name: 'max_teachers', label: 'Număr maxim de profesori', type: 'number', min: 1, value: l.max_teachers ?? 30, required: true },
+    ] },
+    { row: [
+      { name: 'starts_on', label: 'Valabilă de la', type: 'date', value: l.starts_on || d.start, required: true },
+      { name: 'ends_on', label: 'Valabilă până la', type: 'date', value: l.ends_on || d.end, required: true },
+    ] },
+    { name: 'notes', label: 'Observații', type: 'textarea', rows: 2, value: l.notes || '' },
+  ];
+}
+
+function activityText(a) {
+  let details = '';
+  if (a.details) {
+    try {
+      const d = JSON.parse(a.details);
+      details = Object.entries(d)
+        .filter(([, v]) => v != null && v !== '')
+        .map(([k, v]) => `${k}: ${v}`)
+        .join(', ');
+    } catch {
+      details = a.details;
+    }
+  }
+  return details;
+}
+
+export function activityTable(rows, { showOrg = true } = {}) {
+  return table(
+    [
+      { label: 'Când', render: (a) => h('span', { class: 'nowrap', title: fmtDateTime(a.created_at) }, timeAgo(a.created_at)) },
+      { label: 'Cine', render: (a) => a.user_name || '—' },
+      showOrg ? { label: 'Școala', render: (a) => a.org_name || '—' } : null,
+      { label: 'Ce', render: (a) => h('b', {}, a.action) },
+      { label: 'Detalii', render: (a) => h('span', { class: 'muted small' }, activityText(a)) },
+    ].filter(Boolean),
+    rows,
+    { empty: 'Nicio activitate încă.' },
+  );
+}
+
+// ---------- Panou general ----------
+export async function dashboard() {
+  const d = await api.get('/platform/dashboard');
+  const t = d.totals;
+  const u = d.usage;
+  return h(
+    'div',
+    {},
+    pageHead('Panou general', {
+      sub: 'Situația tuturor școlilor de pe platformă',
+      actions: [h('button', { class: 'btn btn-primary', onclick: () => createOrgModal() }, '+ Școală nouă')],
+    }),
+    h(
+      'div',
+      { class: 'tiles' },
+      tile('Școli', fmtNum(t.orgs)),
+      tile('Licențe active', fmtNum(t.licensesActive), t.licensesExpiring ? `${t.licensesExpiring} expiră în 30 de zile` : 'niciuna nu expiră curând'),
+      tile('Licențe expirate', fmtNum(t.licensesExpired), t.withoutLicense ? `${t.withoutLicense} școli fără licență` : null),
+      tile('Profesori', fmtNum(t.teachers)),
+      tile('Clase', fmtNum(t.classes)),
+      tile('Elevi', fmtNum(t.students)),
+    ),
+    h(
+      'div',
+      { class: 'tiles' },
+      tile('Sesiuni de joc (30 zile)', fmtNum(u.totals.sessions)),
+      tile('Dueluri jucate (30 zile)', fmtNum(u.totals.duels)),
+      tile('Elevi care au jucat', fmtNum(u.totals.students)),
+      tile('Răspunsuri corecte', fmtNum(u.totals.correct)),
+    ),
+    card('Sesiuni de joc pe zile (ultimele 30 de zile)', barChart(u.perDay.map((x) => ({ day: x.day, value: x.sessions })), { label: 'sesiuni de joc' })),
+    h(
+      'div',
+      { class: 'grid grid-2', style: { marginTop: '16px' } },
+      card(
+        'Licențe de urmărit',
+        table(
+          [
+            { label: 'Școala', render: (o) => link(`/platforma/scoli/${o.id}`, o.name) },
+            { label: 'Stare', render: (o) => licenseBadge(o.status, o.daysLeft) },
+            { label: 'Expiră / a expirat', render: (o) => fmtDate(o.license?.ends_on) },
+          ],
+          d.expiring,
+          { empty: 'Nicio licență nu expiră în următoarele 30 de zile. 🎉' },
+        ),
+      ),
+      card(
+        'Cele mai active școli (30 zile)',
+        table(
+          [
+            { label: 'Școala', render: (o) => link(`/platforma/scoli/${o.id}`, o.name) },
+            { label: 'Localitate', render: (o) => o.city || '—' },
+            { label: 'Sesiuni', class: 'num', render: (o) => fmtNum(o.sessions) },
+          ],
+          d.topOrgs,
+          { empty: 'Încă nu s-a jucat nimic în ultimele 30 de zile.' },
+        ),
+      ),
+    ),
+    card('Activitate recentă', activityTable(d.activity), [link('/platforma/jurnal', 'Tot jurnalul →')]),
+  );
+}
+
+// ---------- Școli ----------
+function createOrgModal() {
+  formModal({
+    title: 'Școală nouă',
+    wide: true,
+    submitLabel: 'Creează școala',
+    fields: [
+      { legend: 'Date despre școală', fields: [
+        { name: 'name', label: 'Numele școlii', required: true, placeholder: 'ex. Școala Gimnazială nr. 1' },
+        { row: [
+          { name: 'type', label: 'Tip', type: 'select', options: ORG_TYPES },
+          { name: 'cui', label: 'CUI / CIF' },
+        ] },
+        { row: [
+          { name: 'city', label: 'Localitate' },
+          { name: 'county', label: 'Județ' },
+        ] },
+        { row: [
+          { name: 'email', label: 'Email școală', type: 'email' },
+          { name: 'phone', label: 'Telefon' },
+        ] },
+      ] },
+      { legend: 'Director (va primi cont de administrator al școlii)', fields: [
+        { row: [
+          { name: 'director_name', label: 'Nume și prenume' },
+          { name: 'director_email', label: 'Email', type: 'email' },
+        ] },
+      ] },
+      { legend: 'Licență', fields: [{ name: 'with_license', label: 'Acordă o licență acum', type: 'checkbox', value: true }, ...licenseFields()] },
+    ],
+    onSubmit: async (v, m) => {
+      const body = {
+        name: v.name,
+        type: v.type,
+        cui: v.cui,
+        city: v.city,
+        county: v.county,
+        email: v.email,
+        phone: v.phone,
+      };
+      if (v.director_email) body.director = { name: v.director_name, email: v.director_email };
+      if (v.with_license) {
+        body.license = { plan: v.plan, price: v.price, max_students: v.max_students, max_teachers: v.max_teachers, starts_on: v.starts_on, ends_on: v.ends_on, notes: v.notes };
+      }
+      const res = await api.post('/platform/orgs', body);
+      m.close();
+      toast(`Școala „${res.org.name}” a fost creată.`);
+      if (res.director?.tempPassword) {
+        showSecret({ title: 'Contul directorului', who: res.director.name, email: res.director.email, password: res.director.tempPassword });
+      } else if (res.director) {
+        toast(`${res.director.name} avea deja cont și a fost adăugat(ă) ca director.`);
+      }
+      history.pushState(null, '', `/platforma/scoli/${res.org.id}`);
+      dispatchEvent(new PopStateEvent('popstate'));
+    },
+  });
+}
+
+export async function orgs() {
+  const list = h('div');
+  const load = async (q = '') => {
+    const { orgs } = await api.get(`/platform/orgs?q=${encodeURIComponent(q)}`);
+    list.replaceChildren(
+      table(
+        [
+          { label: 'Școala', render: (o) => h('div', {}, h('b', {}, o.name), o.active ? null : h('span', { class: 'badge', style: { marginLeft: '6px' } }, 'Dezactivată'), h('div', { class: 'muted small' }, [o.city, o.county].filter(Boolean).join(', ') || '—')) },
+          { label: 'Director', render: (o) => (o.director ? h('div', {}, o.director.name, h('div', { class: 'muted small' }, o.director.email)) : h('span', { class: 'muted' }, '—')) },
+          { label: 'Licență', render: (o) => h('div', {}, licenseBadge(o.license.status, o.license.daysLeft), o.license.license ? h('div', { class: 'muted small' }, `până la ${fmtDate(o.license.license.ends_on)}`) : null) },
+          { label: 'Elevi', class: 'num', render: (o) => h('span', {}, fmtNum(o.counts.students), o.license.license ? h('span', { class: 'muted small' }, ` / ${fmtNum(o.license.license.max_students)}`) : null) },
+          { label: 'Profesori', class: 'num', render: (o) => fmtNum(o.counts.teachers) },
+          { label: 'Sesiuni 30 zile', class: 'num', render: (o) => fmtNum(o.sessions30) },
+          { label: 'Ultima activitate', render: (o) => h('span', { class: 'muted small nowrap' }, timeAgo(o.counts.last_session_at)) },
+        ],
+        orgs,
+        { onRow: (o) => go(`/platforma/scoli/${o.id}`), empty: q ? 'Nicio școală nu se potrivește căutării.' : 'Nu există încă nicio școală. Adaugă prima școală.' },
+      ),
+    );
+  };
+  await load();
+  return h(
+    'div',
+    {},
+    pageHead('Școli', { sub: 'Toate școlile de pe platformă', actions: [h('button', { class: 'btn btn-primary', onclick: createOrgModal }, '+ Școală nouă')] }),
+    card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, searchBox('Caută după nume, localitate, județ…', load)), list)),
+  );
+}
+
+function go(path) {
+  history.pushState(null, '', path);
+  dispatchEvent(new PopStateEvent('popstate'));
+}
+
+export async function orgDetail({ params, refresh }) {
+  const d = await api.get(`/platform/orgs/${params.id}`);
+  const o = d.org;
+  const reload = () => refresh();
+
+  const editOrg = () =>
+    formModal({
+      title: 'Modifică școala',
+      wide: true,
+      fields: [
+        { name: 'name', label: 'Numele școlii', value: o.name, required: true },
+        { row: [
+          { name: 'type', label: 'Tip', type: 'select', options: ORG_TYPES, value: o.type },
+          { name: 'cui', label: 'CUI / CIF', value: o.cui || '' },
+        ] },
+        { row: [
+          { name: 'city', label: 'Localitate', value: o.city || '' },
+          { name: 'county', label: 'Județ', value: o.county || '' },
+        ] },
+        { name: 'address', label: 'Adresă', value: o.address || '' },
+        { row: [
+          { name: 'email', label: 'Email', type: 'email', value: o.email || '' },
+          { name: 'phone', label: 'Telefon', value: o.phone || '' },
+        ] },
+        { name: 'notes', label: 'Observații interne', type: 'textarea', value: o.notes || '' },
+      ],
+      onSubmit: async (v, m) => {
+        await api.put(`/platform/orgs/${o.id}`, v);
+        m.close();
+        toast('Datele școlii au fost salvate.');
+        reload();
+      },
+    });
+
+  const toggleActive = async () => {
+    const ok = await confirmModal({
+      title: o.active ? 'Dezactivezi școala?' : 'Reactivezi școala?',
+      message: o.active
+        ? 'Profesorii școlii nu vor mai vedea școala în cont. Datele (clase, elevi, progres) se păstrează.'
+        : 'Școala va fi din nou vizibilă pentru profesorii ei.',
+      confirmLabel: o.active ? 'Dezactivează' : 'Reactivează',
+      danger: !!o.active,
+    });
+    if (!ok) return;
+    await api.put(`/platform/orgs/${o.id}`, { active: !o.active });
+    reload();
+  };
+
+  const addLicense = () =>
+    formModal({
+      title: 'Licență nouă',
+      fields: licenseFields(d.licenses[0] ? { ...d.licenses[0], starts_on: undefined, ends_on: undefined, notes: '' } : {}),
+      submitLabel: 'Acordă licența',
+      onSubmit: async (v, m) => {
+        await api.post(`/platform/orgs/${o.id}/licenses`, v);
+        m.close();
+        toast('Licența a fost acordată.');
+        reload();
+      },
+    });
+
+  const editLicense = (l) =>
+    formModal({
+      title: 'Modifică licența',
+      fields: [
+        { name: 'status', label: 'Stare', type: 'select', value: l.status, options: [['activa', 'Activă'], ['suspendata', 'Suspendată'], ['anulata', 'Anulată']] },
+        ...licenseFields(l),
+      ],
+      onSubmit: async (v, m) => {
+        await api.put(`/platform/licenses/${l.id}`, v);
+        m.close();
+        toast('Licența a fost actualizată.');
+        reload();
+      },
+    });
+
+  const addMember = () =>
+    formModal({
+      title: 'Adaugă director sau profesor',
+      fields: [
+        { name: 'name', label: 'Nume și prenume', required: true },
+        { name: 'email', label: 'Email', type: 'email', required: true },
+        { name: 'role', label: 'Rol', type: 'select', options: [['director', 'Director'], ['profesor', 'Profesor']] },
+      ],
+      onSubmit: async (v, m) => {
+        const res = await api.post(`/orgs/${o.id}/members`, v);
+        m.close();
+        if (res.tempPassword) showSecret({ title: 'Cont creat', who: res.member.name, email: res.member.email, password: res.tempPassword });
+        else toast(`${res.member.name} avea deja cont și a fost adăugat(ă).`);
+        reload();
+      },
+    });
+
+  const resetPw = async (m) => {
+    if (!(await confirmModal({ title: 'Resetezi parola?', message: `${m.name} va primi o parolă temporară nouă, iar cea veche nu va mai funcționa.`, confirmLabel: 'Resetează' }))) return;
+    const res = await api.post(`/platform/users/${m.id}/reset-password`);
+    showSecret({ title: 'Parolă resetată', who: m.name, email: m.email, password: res.tempPassword });
+  };
+
+  const st = o.license;
+  return h(
+    'div',
+    {},
+    pageHead(o.name, {
+      crumbs: [{ label: 'Școli', href: '/platforma/scoli' }, { label: o.name }],
+      sub: h('span', {}, [o.city, o.county].filter(Boolean).join(', ') || '', ' ', licenseBadge(st.status, st.daysLeft), o.active ? null : h('span', { class: 'badge bad', style: { marginLeft: '6px' } }, 'Dezactivată')),
+      actions: [
+        h('a', { class: 'btn', href: `/scoala/${o.id}`, 'data-link': '' }, '🏫 Deschide portalul școlii'),
+        h('button', { class: 'btn', onclick: editOrg }, '✏️ Modifică'),
+        h('button', { class: `btn ${o.active ? 'btn-danger' : ''}`, onclick: toggleActive }, o.active ? 'Dezactivează' : 'Reactivează'),
+      ],
+    }),
+    h(
+      'div',
+      { class: 'tiles' },
+      tile('Elevi', h('span', {}, fmtNum(o.counts.students), st.license ? h('span', { class: 'muted', style: { fontSize: '1rem' } }, ` / ${fmtNum(st.license.max_students)}`) : null)),
+      tile('Profesori', h('span', {}, fmtNum(o.counts.teachers), st.license ? h('span', { class: 'muted', style: { fontSize: '1rem' } }, ` / ${fmtNum(st.license.max_teachers)}`) : null)),
+      tile('Clase', fmtNum(o.counts.classes)),
+      tile('Sesiuni de joc (30 zile)', fmtNum(d.usage.totals.sessions)),
+      tile('Dueluri (30 zile)', fmtNum(d.usage.totals.duels)),
+      tile('Zile active (30)', fmtNum(d.usage.totals.activeDays)),
+    ),
+    card(
+      'Licențe',
+      table(
+        [
+          { label: 'Plan', render: (l) => h('b', {}, PLAN_LABEL[l.plan] || l.plan) },
+          { label: 'Perioadă', render: (l) => `${fmtDate(l.starts_on)} – ${fmtDate(l.ends_on)}` },
+          { label: 'Limite', render: (l) => `${fmtNum(l.max_students)} elevi · ${fmtNum(l.max_teachers)} profesori` },
+          { label: 'Preț', class: 'num', render: (l) => (l.price != null ? `${fmtNum(l.price)} lei` : '—') },
+          { label: 'Stare', render: (l) => licenseBadge(st.license?.id === l.id ? st.status : l.status === 'activa' && l.ends_on < new Date().toISOString().slice(0, 10) ? 'expirata' : l.status === 'activa' && l.starts_on > new Date().toISOString().slice(0, 10) ? 'viitoare' : l.status) },
+          { label: '', render: (l) => h('button', { class: 'btn btn-sm', onclick: () => editLicense(l) }, 'Modifică') },
+        ],
+        d.licenses,
+        { empty: 'Școala nu are încă nicio licență.' },
+      ),
+      [h('button', { class: 'btn btn-primary btn-sm', onclick: addLicense }, '+ Licență nouă')],
+    ),
+    card('Utilizare în ultimele 30 de zile', barChart(d.usage.perDay.map((x) => ({ day: x.day, value: x.sessions })), { label: 'sesiuni de joc' })),
+    h(
+      'div',
+      { class: 'grid grid-2', style: { marginTop: '16px' } },
+      card(
+        'Directori și profesori',
+        table(
+          [
+            { label: 'Nume', render: (m) => h('div', {}, h('b', {}, m.name), h('div', { class: 'muted small' }, m.email)) },
+            { label: 'Rol', render: (m) => h('span', { class: `badge ${m.role === 'director' ? 'info' : ''}` }, ROLE_LABEL[m.role]) },
+            { label: 'Ultima autentificare', render: (m) => h('span', { class: 'muted small' }, m.active ? timeAgo(m.last_login_at) : 'dezactivat') },
+            { label: '', render: (m) => h('button', { class: 'btn btn-sm', onclick: () => resetPw(m) }, 'Resetează parola') },
+          ],
+          d.members.filter((m) => m.active),
+          { empty: 'Nu există încă profesori.' },
+        ),
+        [h('button', { class: 'btn btn-sm', onclick: addMember }, '+ Adaugă')],
+      ),
+      card(
+        'Clase',
+        table(
+          [
+            { label: 'Clasa', render: (c) => link(`/clasa/${c.id}`, c.name) },
+            { label: 'Diriginte / învățător', render: (c) => c.homeroom_name || h('span', { class: 'muted' }, 'nealocat') },
+            { label: 'Elevi', class: 'num', render: (c) => fmtNum(c.students) },
+          ],
+          d.classes,
+          { empty: 'Școala nu are încă clase.' },
+        ),
+      ),
+    ),
+    o.notes ? card('Observații interne', h('p', { style: { whiteSpace: 'pre-wrap' } }, o.notes)) : null,
+  );
+}
+
+// ---------- Licențe ----------
+export async function licenses() {
+  const STATES = [
+    ['', 'Toate'],
+    ['activa', 'Active'],
+    ['expira_curand', 'Expiră curând'],
+    ['expirata', 'Expirate'],
+    ['viitoare', 'Programate'],
+    ['suspendata', 'Suspendate'],
+    ['anulata', 'Anulate'],
+  ];
+  const list = h('div');
+  let current = '';
+  const filter = h('div', { class: 'segmented' });
+  const load = async () => {
+    const { licenses } = await api.get(`/platform/licenses${current ? `?state=${current}` : ''}`);
+    filter.replaceChildren(...STATES.map(([v, label]) => h('button', { class: v === current ? 'on' : '', onclick: () => ((current = v), load()) }, label)));
+    const total = licenses.filter((l) => l.price != null && ['activa', 'expira_curand'].includes(l.state)).reduce((s, l) => s + l.price, 0);
+    list.replaceChildren(
+      table(
+        [
+          { label: 'Școala', render: (l) => h('div', {}, link(`/platforma/scoli/${l.org_id}`, l.org_name), h('div', { class: 'muted small' }, l.org_city || '')) },
+          { label: 'Plan', render: (l) => PLAN_LABEL[l.plan] || l.plan },
+          { label: 'Perioadă', render: (l) => h('span', { class: 'nowrap' }, `${fmtDate(l.starts_on)} – ${fmtDate(l.ends_on)}`) },
+          { label: 'Elevi folosiți', class: 'num', render: (l) => `${fmtNum(l.students_used)} / ${fmtNum(l.max_students)}` },
+          { label: 'Preț', class: 'num', render: (l) => (l.price != null ? `${fmtNum(l.price)} lei` : '—') },
+          { label: 'Stare', render: (l) => licenseBadge(l.state) },
+        ],
+        licenses,
+        { empty: 'Nicio licență în această categorie.' },
+      ),
+      total ? h('p', { class: 'muted small', style: { marginTop: '10px' } }, `Valoarea licențelor active afișate: ${fmtNum(total)} lei`) : null,
+    );
+  };
+  await load();
+  return h('div', {}, pageHead('Licențe', { sub: 'Toate licențele acordate școlilor. Pentru o licență nouă, deschide pagina școlii.' }), card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, filter), list)));
+}
+
+// ---------- Utilizatori ----------
+export async function users({ user: me }) {
+  const list = h('div');
+  let q = '';
+  const load = async () => {
+    const { users } = await api.get(`/platform/users?q=${encodeURIComponent(q)}`);
+    list.replaceChildren(
+      table(
+        [
+          { label: 'Nume', render: (u) => h('div', {}, h('b', {}, u.name), h('div', { class: 'muted small' }, u.email)) },
+          { label: 'Rol', render: (u) => (u.is_superadmin ? h('span', { class: 'badge info' }, 'Administrator platformă') : h('span', { class: 'small' }, u.orgs || h('span', { class: 'muted' }, 'fără școală'))) },
+          { label: 'Stare', render: (u) => (u.active ? (u.must_change_password ? h('span', { class: 'badge warn' }, 'Nu s-a autentificat încă') : h('span', { class: 'badge good' }, 'Activ')) : h('span', { class: 'badge bad' }, 'Dezactivat')) },
+          { label: 'Ultima autentificare', render: (u) => h('span', { class: 'muted small' }, timeAgo(u.last_login_at)) },
+          {
+            label: '',
+            render: (u) =>
+              h(
+                'div',
+                { class: 'actions' },
+                h('button', { class: 'btn btn-sm', onclick: () => resetPw(u) }, 'Resetează parola'),
+                u.id === me.id ? null : h('button', { class: `btn btn-sm ${u.active ? 'btn-danger' : ''}`, onclick: () => toggle(u) }, u.active ? 'Dezactivează' : 'Activează'),
+              ),
+          },
+        ],
+        users,
+      ),
+    );
+  };
+  const resetPw = async (u) => {
+    if (!(await confirmModal({ title: 'Resetezi parola?', message: `${u.name} va primi o parolă temporară nouă.`, confirmLabel: 'Resetează' }))) return;
+    const res = await api.post(`/platform/users/${u.id}/reset-password`);
+    showSecret({ title: 'Parolă resetată', who: u.name, email: u.email, password: res.tempPassword });
+  };
+  const toggle = async (u) => {
+    if (u.active && !(await confirmModal({ title: 'Dezactivezi contul?', message: `${u.name} nu se va mai putea autentifica.`, confirmLabel: 'Dezactivează', danger: true }))) return;
+    await api.put(`/platform/users/${u.id}`, { active: !u.active });
+    load();
+  };
+  const addAdmin = () =>
+    formModal({
+      title: 'Administrator nou al platformei',
+      intro: h('p', { class: 'muted' }, 'Administratorii platformei văd toate școlile și pot acorda licențe. Directorii și profesorii se adaugă din pagina școlii.'),
+      fields: [
+        { name: 'name', label: 'Nume și prenume', required: true },
+        { name: 'email', label: 'Email', type: 'email', required: true },
+      ],
+      onSubmit: async (v, m) => {
+        const res = await api.post('/platform/users', v);
+        m.close();
+        showSecret({ title: 'Cont creat', who: res.user.name, email: res.user.email, password: res.tempPassword });
+        load();
+      },
+    });
+  await load();
+  return h(
+    'div',
+    {},
+    pageHead('Utilizatori', { sub: 'Toate conturile de pe platformă', actions: [h('button', { class: 'btn btn-primary', onclick: addAdmin }, '+ Administrator platformă')] }),
+    card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, searchBox('Caută după nume sau email…', (v) => ((q = v), load()))), list)),
+  );
+}
+
+// ---------- Jurnal ----------
+export async function activity() {
+  const { activity } = await api.get('/platform/activity');
+  return h('div', {}, pageHead('Jurnal de activitate', { sub: 'Ultimele 300 de acțiuni de pe platformă' }), card(null, activityTable(activity)));
+}

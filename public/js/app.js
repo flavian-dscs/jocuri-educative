@@ -1,0 +1,349 @@
+// Aplicația portalului: autentificare, navigare și meniu.
+import { api } from './api.js';
+import { h, toast, ROLE_LABEL, pageHead, card, fieldEl, formValues } from './ui.js';
+import * as platform from './views/platform.js';
+import * as school from './views/school.js';
+import * as classroom from './views/classroom.js';
+
+const state = { user: null, orgs: [], orgId: null };
+const root = document.getElementById('app');
+
+// ---------- Rute ----------
+const routes = [
+  ['/platforma', platform.dashboard, 'superadmin'],
+  ['/platforma/scoli', platform.orgs, 'superadmin'],
+  ['/platforma/scoli/:id', platform.orgDetail, 'superadmin'],
+  ['/platforma/licente', platform.licenses, 'superadmin'],
+  ['/platforma/utilizatori', platform.users, 'superadmin'],
+  ['/platforma/jurnal', platform.activity, 'superadmin'],
+  ['/scoala/:orgId', school.dashboard],
+  ['/scoala/:orgId/profesori', school.teachers],
+  ['/scoala/:orgId/clase', school.classes],
+  ['/scoala/:orgId/clasele-mele', school.myClasses],
+  ['/scoala/:orgId/elevi', school.students],
+  ['/scoala/:orgId/jocuri', school.games],
+  ['/scoala/:orgId/jurnal', school.activity],
+  ['/clasa/:id', classroom.classPage],
+  ['/clasa/:id/joaca/:gameId', classroom.playPage],
+  ['/elev/:id', classroom.studentPage],
+  ['/profil', profilePage],
+];
+
+function match(path) {
+  for (const [pattern, view, need] of routes) {
+    const keys = [];
+    const re = new RegExp('^' + pattern.replace(/:(\w+)/g, (_, k) => (keys.push(k), '([^/]+)')) + '/?$');
+    const m = path.match(re);
+    if (m) return { view, need, params: Object.fromEntries(keys.map((k, i) => [k, decodeURIComponent(m[i + 1])])) };
+  }
+  return null;
+}
+
+export function navigate(path, { replace = false } = {}) {
+  if (replace) history.replaceState(null, '', path);
+  else history.pushState(null, '', path);
+  render();
+}
+
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[data-link]');
+  if (!a || e.ctrlKey || e.metaKey || e.shiftKey || a.target === '_blank') return;
+  e.preventDefault();
+  navigate(a.getAttribute('href'));
+});
+window.addEventListener('popstate', render);
+window.addEventListener('auth:expired', () => {
+  if (state.user) {
+    state.user = null;
+    toast('Sesiunea a expirat. Autentifică-te din nou.', 'error');
+    render();
+  }
+});
+
+function homePath() {
+  if (state.user.is_superadmin) return '/platforma';
+  const org = state.orgs.find((o) => o.id === state.orgId) || state.orgs[0];
+  if (!org) return '/profil';
+  return org.role === 'director' ? `/scoala/${org.id}` : `/scoala/${org.id}/clasele-mele`;
+}
+
+async function loadMe() {
+  const me = await api.get('/auth/me');
+  state.user = me.user;
+  state.orgs = me.orgs;
+  const saved = Number(localStorage.getItem('je:org'));
+  state.orgId = state.orgs.some((o) => o.id === saved) ? saved : state.orgs[0]?.id ?? null;
+}
+
+export function setOrg(orgId) {
+  if (orgId && orgId !== state.orgId) {
+    state.orgId = orgId;
+    localStorage.setItem('je:org', String(orgId));
+  }
+}
+
+// ---------- Randare ----------
+let renderSeq = 0;
+async function render() {
+  const seq = ++renderSeq;
+  if (state.user === undefined || state.user === null) {
+    try {
+      await loadMe();
+    } catch {
+      state.user = null;
+    }
+  }
+  if (seq !== renderSeq) return;
+  const path = location.pathname;
+
+  if (!state.user) {
+    if (path !== '/autentificare') history.replaceState(null, '', '/autentificare');
+    return root.replaceChildren(loginPage());
+  }
+  if (state.user.must_change_password) {
+    if (path !== '/schimba-parola') history.replaceState(null, '', '/schimba-parola');
+    return root.replaceChildren(changePasswordPage(true));
+  }
+  if (path === '/' || path === '/autentificare' || path === '/schimba-parola') return navigate(homePath(), { replace: true });
+
+  const r = match(path);
+  if (r?.params.orgId) setOrg(Number(r.params.orgId));
+  const main = h('main', { class: 'main' });
+  root.replaceChildren(layout(main, path, r?.params.orgId ? Number(r.params.orgId) : null));
+  window.scrollTo(0, 0);
+
+  if (!r || (r.need === 'superadmin' && !state.user.is_superadmin)) {
+    main.append(pageHead('Pagina nu există'), h('p', {}, h('a', { href: homePath(), 'data-link': '' }, 'Înapoi la pagina principală')));
+    return;
+  }
+  main.append(h('p', { class: 'muted' }, 'Se încarcă…'));
+  try {
+    const ctx = { ...state, params: r.params, navigate, refresh: render, setOrg };
+    const content = await r.view(ctx);
+    if (seq !== renderSeq) return;
+    main.replaceChildren(content);
+  } catch (err) {
+    if (seq !== renderSeq) return;
+    main.replaceChildren(pageHead('Nu am putut încărca pagina'), h('p', { class: 'form-error' }, err.message));
+  }
+}
+
+export const rerender = render;
+
+function layout(main, path, routeOrgId) {
+  const u = state.user;
+  const navLink = (href, ico, label, exact = false) =>
+    h(
+      'a',
+      { href, 'data-link': '', class: `nav-link ${(exact ? path === href : path === href || path.startsWith(href + '/')) ? 'active' : ''}` },
+      h('span', { class: 'ico' }, ico),
+      label,
+    );
+
+  const sections = [];
+  if (u.is_superadmin) {
+    sections.push(
+      h(
+        'nav',
+        { class: 'nav-section' },
+        h('div', { class: 'nav-title' }, 'Platformă'),
+        navLink('/platforma', '📊', 'Panou general', true),
+        navLink('/platforma/scoli', '🏫', 'Școli'),
+        navLink('/platforma/licente', '🔑', 'Licențe'),
+        navLink('/platforma/utilizatori', '👥', 'Utilizatori'),
+        navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
+      ),
+    );
+  }
+
+  const orgId = routeOrgId || state.orgId;
+  const org = state.orgs.find((o) => o.id === orgId);
+  const role = u.is_superadmin && !org ? 'superadmin' : org?.role;
+  if (orgId && (org || (u.is_superadmin && routeOrgId))) {
+    const base = `/scoala/${orgId}`;
+    const isAdmin = role === 'director' || u.is_superadmin;
+    const switcher =
+      state.orgs.length > 1
+        ? h(
+            'select',
+            {
+              class: 'org-switch',
+              onchange: (e) => {
+                setOrg(Number(e.target.value));
+                navigate(homePath());
+              },
+            },
+            state.orgs.map((o) => h('option', { value: o.id, selected: o.id === orgId }, o.name)),
+          )
+        : null;
+    sections.push(
+      h(
+        'nav',
+        { class: 'nav-section' },
+        h('div', { class: 'nav-title' }, org ? org.name : 'Școala'),
+        switcher,
+        isAdmin ? navLink(base, '🏠', 'Panoul școlii', true) : null,
+        navLink(`${base}/clasele-mele`, '⭐', 'Clasele mele'),
+        isAdmin ? navLink(`${base}/clase`, '🏷️', 'Toate clasele') : null,
+        isAdmin ? navLink(`${base}/profesori`, '🧑‍🏫', 'Profesori') : null,
+        isAdmin ? navLink(`${base}/elevi`, '🎒', 'Elevi') : null,
+        navLink(`${base}/jocuri`, '🎮', 'Jocuri'),
+        isAdmin ? navLink(`${base}/jurnal`, '📜', 'Jurnal') : null,
+      ),
+    );
+  }
+
+  const sidebar = h(
+    'aside',
+    { class: 'sidebar' },
+    h('a', { href: '/', 'data-link': '', class: 'logo' }, h('span', { class: 'logo-mark' }, '🎲'), 'Jocuri educative'),
+    sections,
+    h(
+      'div',
+      { class: 'sidebar-footer' },
+      h('div', { class: 'me' }, h('div', { class: 'me-name' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : ROLE_LABEL[org?.role] || '')),
+      navLink('/profil', '👤', 'Contul meu'),
+      h('a', { href: '#', class: 'nav-link', onclick: logout }, h('span', { class: 'ico' }, '🚪'), 'Ieșire'),
+    ),
+  );
+  sidebar.addEventListener('click', (e) => e.target.closest('a') && sidebar.classList.remove('open'));
+  const toggle = h('button', { class: 'btn menu-toggle', onclick: () => sidebar.classList.toggle('open') }, '☰ Meniu');
+  return h('div', { class: 'layout' }, sidebar, h('div', {}, h('div', { class: 'topbar-mobile' }, toggle), main));
+}
+
+async function logout(e) {
+  e.preventDefault();
+  await api.post('/auth/logout').catch(() => {});
+  state.user = null;
+  state.orgs = [];
+  history.pushState(null, '', '/autentificare');
+  render();
+}
+
+// ---------- Pagini de cont ----------
+function loginPage() {
+  const err = h('div', { class: 'form-error' });
+  const form = h(
+    'form',
+    { class: 'form' },
+    fieldEl({ name: 'email', label: 'Email', type: 'email', required: true, autocomplete: 'username' }),
+    fieldEl({ name: 'password', label: 'Parolă', type: 'password', required: true, autocomplete: 'current-password' }),
+    err,
+    h('button', { class: 'btn btn-primary btn-lg', type: 'submit' }, 'Intră în cont'),
+  );
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err.textContent = '';
+    try {
+      const v = formValues(form);
+      const res = await api.post('/auth/login', v);
+      state.user = res.user;
+      state.orgs = res.orgs;
+      await loadMe();
+      navigate('/', { replace: true });
+    } catch (ex) {
+      err.textContent = ex.message;
+    }
+  });
+  return h(
+    'div',
+    { class: 'auth-page' },
+    h(
+      'div',
+      { class: 'card auth-card' },
+      h('div', { class: 'logo' }, h('span', { class: 'logo-mark' }, '🎲'), 'Jocuri educative'),
+      form,
+      h('p', { class: 'muted small', style: { marginTop: '14px', textAlign: 'center' } }, 'Ai uitat parola? Cere directorului școlii sau administratorului să ți-o reseteze.'),
+    ),
+  );
+}
+
+function passwordForm(onDone) {
+  const err = h('div', { class: 'form-error' });
+  const form = h(
+    'form',
+    { class: 'form' },
+    fieldEl({ name: 'current', label: 'Parola actuală (sau cea temporară)', type: 'password', required: true, autocomplete: 'current-password' }),
+    fieldEl({ name: 'password', label: 'Parola nouă (minim 8 caractere)', type: 'password', required: true, autocomplete: 'new-password' }),
+    fieldEl({ name: 'confirm', label: 'Repetă parola nouă', type: 'password', required: true, autocomplete: 'new-password' }),
+    err,
+    h('button', { class: 'btn btn-primary', type: 'submit' }, 'Schimbă parola'),
+  );
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err.textContent = '';
+    const v = formValues(form);
+    if (v.password !== v.confirm) return (err.textContent = 'Parolele noi nu coincid.');
+    try {
+      await api.post('/auth/password', { current: v.current, password: v.password });
+      toast('Parola a fost schimbată.');
+      form.reset();
+      onDone?.();
+    } catch (ex) {
+      err.textContent = ex.message;
+    }
+  });
+  return form;
+}
+
+function changePasswordPage() {
+  return h(
+    'div',
+    { class: 'auth-page' },
+    h(
+      'div',
+      { class: 'card auth-card' },
+      h('div', { class: 'logo' }, h('span', { class: 'logo-mark' }, '🎲'), 'Jocuri educative'),
+      h('h2', {}, `Bun venit, ${state.user.name}!`),
+      h('p', { class: 'muted', style: { margin: '6px 0 14px' } }, 'Pentru siguranță, alege o parolă nouă în locul celei temporare.'),
+      passwordForm(() => {
+        state.user = null;
+        navigate('/', { replace: true });
+      }),
+    ),
+  );
+}
+
+function profilePage() {
+  const u = state.user;
+  const err = h('div', { class: 'form-error' });
+  const form = h(
+    'form',
+    { class: 'form' },
+    fieldEl({ name: 'name', label: 'Nume', value: u.name, required: true }),
+    fieldEl({ name: 'phone', label: 'Telefon', value: u.phone || '' }),
+    err,
+    h('div', {}, h('button', { class: 'btn btn-primary', type: 'submit' }, 'Salvează')),
+  );
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    try {
+      const res = await api.put('/auth/profile', formValues(form));
+      state.user = { ...state.user, ...res.user };
+      toast('Datele au fost salvate.');
+      render();
+    } catch (ex) {
+      err.textContent = ex.message;
+    }
+  });
+  return h(
+    'div',
+    {},
+    pageHead('Contul meu', { sub: u.email }),
+    h(
+      'div',
+      { class: 'grid grid-2' },
+      card('Date personale', form),
+      card('Schimbă parola', passwordForm()),
+    ),
+    state.orgs.length
+      ? card(
+          'Școlile mele',
+          h('ul', {}, state.orgs.map((o) => h('li', {}, h('a', { href: o.role === 'director' ? `/scoala/${o.id}` : `/scoala/${o.id}/clasele-mele`, 'data-link': '' }, o.name), ` — ${ROLE_LABEL[o.role]}`))),
+        )
+      : null,
+  );
+}
+
+state.user = undefined;
+render();

@@ -1,0 +1,353 @@
+'use strict';
+// Clase, elevi, sesiuni de joc și recompense.
+const express = require('express');
+const { one, all, run, tx, log } = require('../db');
+const {
+  HttpError,
+  requireUser,
+  classRights,
+  getClassOr404,
+  requireClassAccess,
+  requireClassManage,
+  requireOrgAdmin,
+  isOrgAdmin,
+} = require('../auth');
+const {
+  className,
+  homeroomTitle,
+  licenseState,
+  withProgress,
+  progress,
+  duelReward,
+  makeStudentUsername,
+  displayNames,
+} = require('../domain');
+const { GAMES, getGame } = require('../games');
+const { str, int, oneOf, bool } = require('../validate');
+
+const router = express.Router();
+router.use(requireUser);
+
+function classStudents(classId) {
+  return all(
+    'SELECT * FROM students WHERE class_id = ? AND active = 1 ORDER BY last_name, first_name',
+    classId,
+  ).map(withProgress);
+}
+
+function requireLicense(orgId, what = 'Licența școlii nu este activă.') {
+  const state = licenseState(orgId);
+  if (!state.license || !['activa', 'expira_curand'].includes(state.status)) throw new HttpError(402, what);
+  return state;
+}
+
+function studentFields(body) {
+  return {
+    first_name: str(body.first_name, 'Prenume', { max: 60 }),
+    last_name: str(body.last_name, 'Nume', { max: 60 }),
+    gender: oneOf(body.gender, 'Fată / băiat', ['F', 'M']),
+  };
+}
+
+// ---------- Clasă ----------
+router.get('/classes/:id', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const homeroom = cls.homeroom_user_id ? one('SELECT id, name, email FROM users WHERE id = ?', cls.homeroom_user_id) : null;
+  const teachers = all(
+    `SELECT u.id, u.name, u.email, ct.subject FROM class_teachers ct JOIN users u ON u.id = ct.user_id
+     WHERE ct.class_id = ? ORDER BY u.name`,
+    cls.id,
+  );
+  const students = classStudents(cls.id);
+  const sessions = all(
+    `SELECT gs.*, u.name AS teacher_name, (SELECT COUNT(*) FROM game_results gr WHERE gr.session_id = gs.id) / 2 AS duels
+     FROM game_sessions gs LEFT JOIN users u ON u.id = gs.user_id
+     WHERE gs.class_id = ? ORDER BY gs.id DESC LIMIT 8`,
+    cls.id,
+  ).map((s) => ({ ...s, game_title: getGame(s.game_id)?.title || s.game_id }));
+  res.json({
+    class: { ...cls, name: className(cls), homeroom_title: homeroomTitle(cls.grade) },
+    org: one('SELECT id, name FROM organizations WHERE id = ?', cls.org_id),
+    rights: classRights(req.user, cls),
+    isOrgAdmin: isOrgAdmin(req.user, cls.org_id),
+    homeroom,
+    teachers,
+    students,
+    sessions,
+    license: licenseState(cls.org_id),
+  });
+});
+
+router.put('/classes/:id', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireOrgAdmin(req.user, cls.org_id);
+  const body = req.body || {};
+  const grade = 'grade' in body ? int(body.grade, 'Clasa', { min: 0, max: 12 }) : cls.grade;
+  const letter = 'letter' in body ? (str(body.letter, 'Litera', { required: false, max: 10 }) || '').toUpperCase() : cls.letter;
+  const schoolYear = 'school_year' in body ? str(body.school_year, 'An școlar', { max: 9 }) : cls.school_year;
+  let homeroom = cls.homeroom_user_id;
+  if ('homeroom_user_id' in body) {
+    homeroom = body.homeroom_user_id ? Number(body.homeroom_user_id) : null;
+    if (homeroom && !one('SELECT 1 AS x FROM org_members WHERE org_id = ? AND user_id = ? AND active = 1', cls.org_id, homeroom)) {
+      throw new HttpError(400, 'Profesorul ales nu face parte din școală.');
+    }
+  }
+  const active = 'active' in body ? (bool(body.active) ? 1 : 0) : cls.active;
+  run(
+    'UPDATE classes SET grade = ?, letter = ?, school_year = ?, homeroom_user_id = ?, active = ? WHERE id = ?',
+    grade,
+    letter,
+    schoolYear,
+    homeroom,
+    active,
+    cls.id,
+  );
+  log(req.user.id, cls.org_id, active ? 'clasă modificată' : 'clasă arhivată', { clasa: className({ grade, letter }) });
+  res.json({ ok: true });
+});
+
+// ---------- Profesorii clasei ----------
+router.post('/classes/:id/teachers', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassManage(req.user, cls);
+  const userId = int(req.body?.user_id, 'Profesor', { min: 1 });
+  const subject = str(req.body?.subject, 'Materia', { required: false, max: 60 }) || '';
+  const member = one(
+    `SELECT u.name FROM org_members m JOIN users u ON u.id = m.user_id WHERE m.org_id = ? AND m.user_id = ? AND m.active = 1`,
+    cls.org_id,
+    userId,
+  );
+  if (!member) throw new HttpError(400, 'Profesorul nu face parte din școală.');
+  run(
+    `INSERT INTO class_teachers (class_id, user_id, subject) VALUES (?, ?, ?)
+     ON CONFLICT (class_id, user_id) DO UPDATE SET subject = excluded.subject`,
+    cls.id,
+    userId,
+    subject,
+  );
+  log(req.user.id, cls.org_id, 'profesor alocat la clasă', { clasa: className(cls), profesor: member.name, materia: subject });
+  res.status(201).json({ ok: true });
+});
+
+router.delete('/classes/:id/teachers/:userId', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassManage(req.user, cls);
+  run('DELETE FROM class_teachers WHERE class_id = ? AND user_id = ?', cls.id, Number(req.params.userId));
+  log(req.user.id, cls.org_id, 'profesor scos de la clasă', { clasa: className(cls) });
+  res.json({ ok: true });
+});
+
+// ---------- Elevi ----------
+router.post('/classes/:id/students', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassManage(req.user, cls);
+  const list = Array.isArray(req.body?.students) ? req.body.students : [req.body || {}];
+  if (!list.length || list.length > 60) throw new HttpError(400, 'Poți adăuga între 1 și 60 de elevi odată.');
+  const fields = list.map((s, i) => {
+    try {
+      return studentFields(s);
+    } catch (e) {
+      throw new HttpError(400, list.length > 1 ? `Rândul ${i + 1}: ${e.message}` : e.message);
+    }
+  });
+  const { license } = requireLicense(cls.org_id, 'Licența școlii nu este activă, așa că nu se pot adăuga elevi.');
+  const used = one('SELECT COUNT(*) AS n FROM students WHERE org_id = ? AND active = 1', cls.org_id).n;
+  if (used + fields.length > license.max_students) {
+    throw new HttpError(
+      409,
+      `Licența permite ${license.max_students} elevi, iar școala are deja ${used}. Mai poți adăuga ${Math.max(0, license.max_students - used)}.`,
+    );
+  }
+  const created = tx(() =>
+    fields.map((f) => {
+      const username = makeStudentUsername(f.first_name, f.last_name);
+      const r = run(
+        `INSERT INTO students (org_id, class_id, first_name, last_name, gender, username, created_by)
+         VALUES (?, ?, ?, ?, ?, ?, ?)`,
+        cls.org_id,
+        cls.id,
+        f.first_name,
+        f.last_name,
+        f.gender,
+        username,
+        req.user.id,
+      );
+      return withProgress(one('SELECT * FROM students WHERE id = ?', Number(r.lastInsertRowid)));
+    }),
+  );
+  log(req.user.id, cls.org_id, 'elevi adăugați', { clasa: className(cls), numar: created.length });
+  res.status(201).json({ students: created });
+});
+
+function getStudent(id) {
+  const s = one('SELECT * FROM students WHERE id = ?', Number(id));
+  if (!s) throw new HttpError(404, 'Elevul nu există.');
+  return s;
+}
+
+router.get('/students/:id', (req, res) => {
+  const s = getStudent(req.params.id);
+  const cls = s.class_id ? getClassOr404(s.class_id) : null;
+  if (cls) requireClassAccess(req.user, cls);
+  else requireOrgAdmin(req.user, s.org_id);
+  const history = all(
+    `SELECT gr.*, gs.game_id, gs.started_at FROM game_results gr JOIN game_sessions gs ON gs.id = gr.session_id
+     WHERE gr.student_id = ? ORDER BY gr.id DESC LIMIT 30`,
+    s.id,
+  ).map((h) => ({ ...h, game_title: getGame(h.game_id)?.title || h.game_id }));
+  const totals = one(
+    'SELECT COUNT(*) AS duels, COALESCE(SUM(won), 0) AS wins, COALESCE(SUM(correct), 0) AS correct FROM game_results WHERE student_id = ?',
+    s.id,
+  );
+  const place = cls
+    ? one('SELECT COUNT(*) + 1 AS n FROM students WHERE class_id = ? AND active = 1 AND xp > ?', cls.id, s.xp).n
+    : null;
+  res.json({
+    student: withProgress(s),
+    class: cls ? { id: cls.id, name: className(cls), grade: cls.grade } : null,
+    rights: cls ? classRights(req.user, cls) : { manage: true, access: true },
+    history,
+    totals,
+    place,
+  });
+});
+
+router.put('/students/:id', (req, res) => {
+  const s = getStudent(req.params.id);
+  const cls = s.class_id ? getClassOr404(s.class_id) : null;
+  if (cls) requireClassManage(req.user, cls);
+  else requireOrgAdmin(req.user, s.org_id);
+  const f = studentFields({ ...s, ...req.body });
+  let classId = s.class_id;
+  if ('class_id' in (req.body || {}) && Number(req.body.class_id) !== s.class_id) {
+    // mutarea în altă clasă: doar directorul
+    requireOrgAdmin(req.user, s.org_id);
+    const target = getClassOr404(req.body.class_id);
+    if (target.org_id !== s.org_id) throw new HttpError(400, 'Clasa aleasă este din altă școală.');
+    classId = target.id;
+  }
+  run(
+    'UPDATE students SET first_name = ?, last_name = ?, gender = ?, class_id = ? WHERE id = ?',
+    f.first_name,
+    f.last_name,
+    f.gender,
+    classId,
+    s.id,
+  );
+  log(req.user.id, s.org_id, 'elev modificat', { elev: `${f.first_name} ${f.last_name}` });
+  res.json({ student: withProgress(one('SELECT * FROM students WHERE id = ?', s.id)) });
+});
+
+router.delete('/students/:id', (req, res) => {
+  const s = getStudent(req.params.id);
+  const cls = s.class_id ? getClassOr404(s.class_id) : null;
+  if (cls) requireClassManage(req.user, cls);
+  else requireOrgAdmin(req.user, s.org_id);
+  run('UPDATE students SET active = 0 WHERE id = ?', s.id);
+  log(req.user.id, s.org_id, 'elev scos din clasă', { elev: `${s.first_name} ${s.last_name}` });
+  res.json({ ok: true });
+});
+
+// ---------- Jocuri ----------
+router.get('/games', (_req, res) => res.json({ games: GAMES }));
+
+router.post('/classes/:id/sessions', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const game = getGame(req.body?.game_id);
+  if (!game) throw new HttpError(400, 'Jocul nu există.');
+  requireLicense(cls.org_id, 'Licența școlii nu este activă, așa că jocurile nu pot fi pornite.');
+  const students = classStudents(cls.id);
+  if (students.length < 2) throw new HttpError(400, 'Clasa are nevoie de cel puțin 2 elevi ca să joace.');
+  const r = run(
+    'INSERT INTO game_sessions (org_id, class_id, user_id, game_id) VALUES (?, ?, ?, ?)',
+    cls.org_id,
+    cls.id,
+    req.user.id,
+    game.id,
+  );
+  const names = displayNames(students);
+  log(req.user.id, cls.org_id, 'joc pornit', { joc: game.title, clasa: className(cls) });
+  res.status(201).json({
+    session: { id: Number(r.lastInsertRowid), game_id: game.id },
+    game,
+    class: { id: cls.id, name: className(cls), grade: cls.grade },
+    players: students.map((s) => ({
+      id: s.id,
+      name: names.get(s.id),
+      gender: s.gender,
+      level: s.level,
+      xp: s.xp,
+      coins: s.coins,
+    })),
+  });
+});
+
+function getOwnSession(req) {
+  const gs = one('SELECT * FROM game_sessions WHERE id = ?', Number(req.params.id));
+  if (!gs) throw new HttpError(404, 'Sesiunea de joc nu există.');
+  if (gs.user_id !== req.user.id && !req.user.is_superadmin) throw new HttpError(403, 'Sesiunea aparține altui profesor.');
+  return gs;
+}
+
+/** Rezultatul unui duel: {left:{student_id, correct}, right:{student_id, correct}, winner:'left'|'right'} */
+router.post('/sessions/:id/results', (req, res) => {
+  const gs = getOwnSession(req);
+  if (gs.ended_at) throw new HttpError(409, 'Sesiunea de joc s-a încheiat.');
+  const count = one('SELECT COUNT(*) AS n FROM game_results WHERE session_id = ?', gs.id).n;
+  if (count >= 400) throw new HttpError(429, 'S-au înregistrat prea multe dueluri în această sesiune.');
+  const body = req.body || {};
+  const winner = oneOf(body.winner, 'Câștigător', ['left', 'right']);
+  const sides = ['left', 'right'].map((side) => {
+    const studentId = int(body[side]?.student_id, 'Elev', { min: 1 });
+    const s = one('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1', studentId, gs.class_id);
+    if (!s) throw new HttpError(400, 'Elevul nu face parte din clasă.');
+    return { side, student: s, reward: duelReward({ correct: body[side]?.correct, won: side === winner }) };
+  });
+  if (sides[0].student.id === sides[1].student.id) throw new HttpError(400, 'Același elev nu poate juca de ambele părți.');
+
+  const out = tx(() =>
+    sides.map(({ side, student, reward }) => {
+      run(
+        'INSERT INTO game_results (session_id, student_id, correct, won, xp, coins) VALUES (?, ?, ?, ?, ?, ?)',
+        gs.id,
+        student.id,
+        reward.correct,
+        reward.won,
+        reward.xp,
+        reward.coins,
+      );
+      run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', reward.xp, reward.coins, student.id);
+      const before = progress(student.xp);
+      const after = progress(student.xp + reward.xp);
+      return {
+        side,
+        student_id: student.id,
+        name: `${student.first_name} ${student.last_name}`,
+        gender: student.gender,
+        ...reward,
+        coinsTotal: student.coins + reward.coins,
+        before,
+        after,
+        levelUp: after.level > before.level,
+      };
+    }),
+  );
+  res.status(201).json({ results: out });
+});
+
+router.post('/sessions/:id/end', (req, res) => {
+  const gs = getOwnSession(req);
+  if (!gs.ended_at) run("UPDATE game_sessions SET ended_at = datetime('now') WHERE id = ?", gs.id);
+  const summary = all(
+    `SELECT s.id, s.first_name, s.last_name, s.gender, s.xp, s.coins,
+       SUM(gr.xp) AS xp_gained, SUM(gr.coins) AS coins_gained, SUM(gr.won) AS wins, COUNT(gr.id) AS duels
+     FROM game_results gr JOIN students s ON s.id = gr.student_id
+     WHERE gr.session_id = ? GROUP BY s.id ORDER BY xp_gained DESC`,
+    gs.id,
+  ).map(withProgress);
+  res.json({ summary });
+});
+
+module.exports = router;
