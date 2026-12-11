@@ -140,7 +140,7 @@ mai mult timp, iar la recapitulare au doar 3 perechi.
 - Profesorii pot scrie propriile exerciții (tipul „Unește coloana A cu coloana B”): câte o pereche pe rând,
   `termen = definiție`, sau la import: `Cerința | termen = definiție | termen = definiție | …`.
 
-Jocurile care nu pot afișa două coloane (Țară, Țară; Statuile; Spânzurătoarea; Șarpele) primesc aceeași
+Jocurile care nu pot afișa două coloane (Țară, țară, vrem ostași!; Statuile; Spânzurătoarea; Șarpele) primesc aceeași
 întrebare în forma simplă, cu variante: „Ce se potrivește cu …?”.
 
 ## Întrebările profesorilor
