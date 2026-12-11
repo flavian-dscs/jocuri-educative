@@ -7,10 +7,10 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const SHARED = path.join(__dirname, '../public/games/shared');
-const FISIERE = ['lectii.js', 'lectii-matematica.js', 'lectii-romana.js', 'lectii-stiinte.js', 'lectii-istorie-geografie.js', 'materii.js', 'intrebari.js'];
+const FISIERE = ['lectii.js', 'lectii-matematica.js', 'lectii-romana.js', 'lectii-stiinte.js', 'lectii-istorie-geografie.js', 'banca.js', 'banca-romana.js', 'banca-engleza.js', 'banca-stiinte.js', 'banca-societate.js', 'banca-arte.js', 'materii.js', 'intrebari.js'];
 
 function incarca(storage = {}) {
-  const ctx = { console, localStorage: { getItem: (k) => storage[k] ?? null } };
+  const ctx = { console, localStorage: { getItem: (k) => storage[k] ?? null, setItem() {} }, setTimeout, clearTimeout };
   ctx.window = ctx;
   vm.createContext(ctx);
   for (const f of FISIERE) vm.runInContext(fs.readFileSync(path.join(SHARED, f), 'utf8'), ctx, { filename: f });
@@ -34,6 +34,26 @@ test('fiecare lecție dă exerciții valide (normal și recapitulare)', () => {
     for (const recap of [false, true]) for (let i = 0; i < 40; i++) valid(L.exercitiu(l, Math.random, recap), l.id);
   }
   for (const g of [1, 2, 3, 4]) for (const m of ['matematica', 'romana']) assert.ok(L.pentru(g, m).length >= 5, `clasa ${g}, ${m}`);
+});
+
+test('banca mare: generatoare valide, legate doar de lecții care există, multe întrebări diferite', () => {
+  const { JOCURI_BANCA: B, JOCURI_LECTII: L, JOCURI_INTREBARI: Q } = incarca();
+  for (const g of B.generatoare) {
+    for (const id of g.lectii) assert.ok(L.gaseste(id), `${g.id}: lecția „${id}” nu există`);
+    for (const grade of g.grades) for (let i = 0; i < 150; i++) valid(g.generate(grade, Math.random), g.id);
+  }
+  // cel puțin 300 de întrebări diferite la fiecare materie și clasă
+  for (const grade of [1, 2, 3, 4])
+    for (const m of Q.disponibile(grade)) {
+      const gens = Q.generatoare.filter((g) => g.subject === m && g.grades.includes(grade));
+      const unice = new Set();
+      for (const g of gens) for (let i = 0; i < 1500; i++) {
+        const ex = g.generate(grade, Math.random);
+        unice.add((ex.visual || '') + ex.prompt + '|' + ex.choices[ex.correctIndex]);
+      }
+      const minim = 300;
+      assert.ok(unice.size >= minim, `clasa ${grade}, ${m}: doar ${unice.size} întrebări diferite`);
+    }
 });
 
 test('cu lecțiile alese, jocurile folosesc doar exercițiile acelor lecții', () => {

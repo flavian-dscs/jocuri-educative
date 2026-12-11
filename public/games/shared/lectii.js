@@ -125,6 +125,22 @@
   function exercitiuDin(l, rng = Math.random, recap = false) {
     const materie = MATERIE_JOC[l.subject] || l.subject;
     let ex;
+    const legate = window.JOCURI_BANCA ? window.JOCURI_BANCA.pentruLectie(l.id) : [];
+    if (!l.gen && legate.length && rng() < 0.7) {
+      const g = legate[Math.floor(rng() * legate.length)];
+      // clasa lecției, sau cea mai apropiată pentru care merge generatorul
+      const clasa = g.grades.includes(l.grade) ? l.grade : g.grades.reduce((a, b) => (Math.abs(b - l.grade) < Math.abs(a - l.grade) ? b : a));
+      ex = g.generate(clasa, rng);
+      if (recap && ex.choices.length > 3) {
+        const corect = ex.choices[ex.correctIndex];
+        const alte = ex.choices.filter((c) => c !== corect).slice(0, 2);
+        ex.choices = shuffle(rng, [corect, ...alte]);
+        ex.correctIndex = ex.choices.indexOf(corect);
+      }
+      ex.subject = materie;
+      ex.lectie = l.id;
+      return ex;
+    }
     if (l.gen) {
       ex = l.gen(rng, recap, u);
       ex.subject = materie;

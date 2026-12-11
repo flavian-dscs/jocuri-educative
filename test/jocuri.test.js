@@ -9,10 +9,10 @@ const vm = require('node:vm');
 const GAMES_DIR = path.join(__dirname, '../public/games');
 
 function incarca() {
-  const ctx = { console };
+  const ctx = { console, localStorage: { getItem: () => null, setItem() {} }, setTimeout, clearTimeout };
   ctx.window = ctx;
   vm.createContext(ctx);
-  for (const f of ['materii.js', 'intrebari.js']) vm.runInContext(fs.readFileSync(path.join(GAMES_DIR, 'shared', f), 'utf8'), ctx);
+  for (const f of ['banca.js', 'banca-romana.js', 'banca-engleza.js', 'banca-stiinte.js', 'banca-societate.js', 'banca-arte.js', 'materii.js', 'intrebari.js']) vm.runInContext(fs.readFileSync(path.join(GAMES_DIR, 'shared', f), 'utf8'), ctx);
   return ctx.JOCURI_INTREBARI;
 }
 

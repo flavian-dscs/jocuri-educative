@@ -103,6 +103,27 @@ test/              teste automate
 - Alegerea se face pe pagina de pornire a jocului, în cardul **📚 Ce exersăm azi?**, și se păstrează pentru clasa respectivă.
 - O lecție nouă se adaugă în fișierul materiei din `public/games/shared/lectii-*.js`. Formatul este descris la începutul fișierului `lectii.js`.
 
+## Banca mare de întrebări
+
+Ca elevii să nu întâlnească mereu aceleași întrebări, `public/games/shared/banca*.js` conțin tabele de date
+(cuvinte despărțite în silabe, sinonime, animale, plante, județe, domnitori, instrumente, meserii…) din care se
+formează automat întrebări noi. Fiecare materie are **cel puțin 300 de întrebări diferite la fiecare clasă**
+(matematica și limba română — câteva mii); testul `npm test` verifică asta.
+
+| Fișier | Materii |
+| --- | --- |
+| `banca-romana.js` | limba română (silabe, litere, sinonime, antonime, plural, părți de vorbire, ortograme, punctuație…) |
+| `banca-engleza.js` | limba engleză (vocabular cu imagini, numere, socoteli, culori, zile și luni) |
+| `banca-stiinte.js` | științe / explorarea mediului (animale, plante, corpul, materiale, anotimpuri, apa, planete) |
+| `banca-societate.js` | istorie, geografie, educație civică |
+| `banca-arte.js` | muzică, arte vizuale, dezvoltare personală |
+
+Generatoarele sunt legate de lecțiile din programă (`lectii`): când învățătorul alege o lecție, exercițiile ei
+se amestecă cu întrebările din bancă potrivite lecției.
+
+**Memoria anti-repetare:** fiecare calculator ține minte ultimele ~1500 de întrebări puse (în `localStorage`,
+cheia `jocuri:vazute`) și le evită și de la un joc la altul, până se epuizează întrebările noi.
+
 ## Întrebările profesorilor
 
 Din meniul **❓ Întrebări**, orice profesor își poate adăuga propriile întrebări și exerciții. Ele apar în toate jocurile.

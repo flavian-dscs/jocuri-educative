@@ -733,8 +733,39 @@
     return gen.grades.includes(grade - 1) ? grade - 1 : grade;
   }
 
+  // ---------- Memoria anti-repetare (comună tuturor jocurilor, păstrată între jocuri) ----------
+  const CHEIE_VAZUTE = 'jocuri:vazute';
+  const MAX_VAZUTE = 1500;
+  const vazuteLista = (() => {
+    const l = citeste(CHEIE_VAZUTE);
+    return Array.isArray(l) ? l.slice(-MAX_VAZUTE) : [];
+  })();
+  const vazuteSet = new Set(vazuteLista);
+  let scriere = null;
+  /** A mai apărut întrebarea de curând (în acest joc sau în jocurile anterioare)? */
+  const vazut = (cheie) => vazuteSet.has(cheie);
+  function marcheaza(cheie) {
+    if (vazuteSet.has(cheie)) {
+      const i = vazuteLista.indexOf(cheie);
+      if (i >= 0) vazuteLista.splice(i, 1);
+    }
+    vazuteSet.add(cheie);
+    vazuteLista.push(cheie);
+    while (vazuteLista.length > MAX_VAZUTE) vazuteSet.delete(vazuteLista.shift());
+    clearTimeout(scriere);
+    scriere = setTimeout(() => {
+      try {
+        localStorage.setItem(CHEIE_VAZUTE, JSON.stringify(vazuteLista));
+      } catch {}
+    }, 400);
+  }
+
+  const BANCA = window.JOCURI_BANCA ? window.JOCURI_BANCA.generatoare : [];
+
   window.JOCURI_MATERII = {
     answerClass,
+    vazut,
+    marcheaza,
     names: NAMES,
     config,
     filtreaza,
@@ -743,6 +774,7 @@
     intrebariProfesor: PROFESOR,
     generators: [
       ...generatoareProfesor,
+      ...BANCA,
       mateCeas,
       mateTransformari,
       matePerimetru,
