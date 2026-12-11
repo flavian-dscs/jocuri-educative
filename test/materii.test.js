@@ -57,3 +57,15 @@ test('materiile apar la clasele potrivite', () => {
   assert.deepEqual(grades('dezvoltare'), [1, 2]);
   for (const s of ['stiinte', 'engleza', 'muzica', 'arte']) assert.deepEqual(grades(s), [1, 2, 3, 4]);
 });
+
+test('cardul „Ce exersăm azi?” arată aceleași materii ca jocurile, la fiecare clasă', async () => {
+  const fisiere = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'materii', 'intrebari'];
+  const ctx = { localStorage: { getItem: () => null, setItem() {} } };
+  ctx.window = ctx;
+  vm.createContext(ctx);
+  for (const f of fisiere) vm.runInContext(fs.readFileSync(path.join(__dirname, `../public/games/shared/${f}.js`), 'utf8'), ctx);
+  const sursa = fs.readFileSync(path.join(__dirname, '../public/js/views/lectii-alegere.js'), 'utf8');
+  const bloc = sursa.match(/export const MATERII_CLASA = (\{[\s\S]*?\n\});/)[1];
+  const MATERII_CLASA = vm.runInNewContext(`(${bloc})`);
+  for (const g of [1, 2, 3, 4]) assert.deepEqual([...MATERII_CLASA[g]].sort(), [...ctx.JOCURI_INTREBARI.disponibile(g)].sort(), `clasa ${g}`);
+});

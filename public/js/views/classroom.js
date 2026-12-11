@@ -607,6 +607,8 @@ export async function playPage({ params }) {
         JSON.stringify({
           ...saved,
           ...(grade ? { grade } : {}),
+          // materiile bifate în „Ce exersăm azi?” (cheile sunt cele din banca jocurilor)
+          ...(key === 'jocuri:setari' && grade === c.grade && alegere.valori().materii.length ? { subjects: alegere.valori().materii } : {}),
           teams: {
             left: { name: names.left.trim() || 'Echipa Roșie', players: teams.left.map((s) => nameOf.get(s.id)) },
             right: { name: names.right.trim() || 'Echipa Albastră', players: teams.right.map((s) => nameOf.get(s.id)) },

@@ -4,6 +4,7 @@ const express = require('express');
 const { one, all, run, tx, log } = require('../db');
 const { HttpError, requireUser, requireOrgMember, isOrgAdmin, getClassOr404, requireClassAccess } = require('../auth');
 const { SUBJECTS, KINDS, LEVELS, questionFields, parseImport, rowOut } = require('../questions');
+const ai = require('../ai');
 
 const router = express.Router();
 router.use(requireUser);
@@ -34,7 +35,36 @@ function checkLimit(orgId, extra) {
 
 const listQuery = `SELECT q.*, u.name AS author FROM questions q LEFT JOIN users u ON u.id = q.created_by WHERE q.active = 1`;
 
-router.get('/questions/meta', (_req, res) => res.json({ subjects: SUBJECTS, kinds: KINDS, levels: LEVELS }));
+router.get('/questions/meta', (_req, res) => res.json({ subjects: SUBJECTS, kinds: KINDS, levels: LEVELS, ai: ai.disponibil() }));
+
+/** Ciorne generate cu AI: nu se salvează nimic până nu le alege profesorul. */
+router.post('/orgs/:orgId/questions/ai', async (req, res) => {
+  const orgId = Number(req.params.orgId);
+  requireOrgMember(req.user, orgId);
+  const r = await ai.genereaza(req.body, { userId: req.user.id, orgId });
+  log(req.user.id, orgId, 'întrebări generate cu AI', { numar: r.questions.length, materie: SUBJECTS[req.body.subject], clasa: Number(req.body.grade) });
+  res.json(r);
+});
+
+/** Salvează mai multe întrebări deodată (de exemplu ciornele alese de la AI). */
+router.post('/orgs/:orgId/questions/bulk', (req, res) => {
+  const orgId = Number(req.params.orgId);
+  requireOrgMember(req.user, orgId);
+  const list = Array.isArray(req.body?.questions) ? req.body.questions : [];
+  if (!list.length) throw new HttpError(400, 'Alege cel puțin o întrebare.');
+  if (list.length > 50) throw new HttpError(400, 'Poți salva cel mult 50 de întrebări odată.');
+  const qs = list.map((b, i) => {
+    try {
+      return questionFields(b || {});
+    } catch (ex) {
+      throw new HttpError(400, `Întrebarea ${i + 1}: ${ex.message}`);
+    }
+  });
+  checkLimit(orgId, qs.length);
+  tx(() => qs.forEach((q) => insert(orgId, req.user.id, q)));
+  log(req.user.id, orgId, 'întrebări adăugate', { numar: qs.length });
+  res.status(201).json({ saved: qs.length });
+});
 
 router.get('/orgs/:orgId/questions', (req, res) => {
   const orgId = Number(req.params.orgId);

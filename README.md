@@ -74,6 +74,9 @@ Planul gratuit e potrivit pentru teste: serverul „adoarme” după 15 minute f
 | `ADMIN_EMAIL` / `ADMIN_PASSWORD` | primul administrator al platformei | `admin@jocuri-educative.ro` / generată |
 | `COOKIE_SECURE` | pune `1` când platforma rulează pe HTTPS | — |
 | `SEED_DEMO` | pune `1` ca să se creeze automat școala demo la pornire | — |
+| `ANTHROPIC_API_KEY` | cheia Claude (Anthropic) pentru „✨ Generează cu AI”; fără ea butonul nu apare | — |
+| `AI_MODEL` | modelul folosit pentru generare | `claude-opus-5-5` |
+| `AI_LIMITA_ZI` / `AI_LIMITA_ZI_SCOALA` | câte generări pe zi are un profesor / o școală | `30` / `200` |
 
 ## Structura proiectului
 
@@ -153,6 +156,16 @@ Din meniul **❓ Întrebări**, orice profesor își poate adăuga propriile în
 - **Importă mai multe deodată**: câte o întrebare pe rând, de forma `întrebare | răspuns corect | greșit | greșit`.
 - La pornirea jocului se alege cum intră întrebările profesorilor: amestecate, doar ele sau deloc.
 - Fiecare profesor își modifică doar întrebările lui. Directorul le poate modifica pe toate.
+
+### ✨ Întrebări generate cu AI
+
+Butonul **✨ Generează cu AI** (apare doar dacă serverul are `ANTHROPIC_API_KEY`) scrie 5, 10 sau 15 întrebări cu Claude:
+
+- Profesorul alege clasa, materia, lecția (opțional), tipurile de exerciții și scrie despre ce să fie.
+- Răspunsul vine ca JSON structurat și trece prin aceeași validare ca întrebările scrise de mână; cele care nu o trec sunt lăsate deoparte.
+- **Nimic nu se salvează singur**: profesorul vede ciornele, le debifează sau le corectează (✏️) și apoi apasă „Salvează”.
+- Limite zilnice pe profesor și pe școală (vezi Setări). Cost aproximativ: 5–10 cenți (USD) pentru 10 întrebări.
+- Codul: `server/ai.js` (cererea către Claude), `POST /api/orgs/:id/questions/ai` și `POST /api/orgs/:id/questions/bulk`.
 
 ## Albumul cu abțibilduri
 

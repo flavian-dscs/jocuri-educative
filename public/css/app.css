@@ -144,7 +144,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 
 /* ---------- Formulare ---------- */
 form.form { display: grid; gap: 12px; }
-.field { display: grid; gap: 4px; }
+.field { display: grid; gap: 4px; align-content: start; }
 .field > span { font-size: .85rem; font-weight: 800; color: var(--muted); }
 .field-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
 input, select, textarea {
@@ -290,7 +290,7 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 
 /* ---------- Alegerea lecției înainte de joc ---------- */
 .lectii-materii { display: flex; flex-wrap: wrap; gap: 6px; }
-.lectii-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.lectii-lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
 .lectii-unitate { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
 .lectii-titlu { font-weight: 800; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.02em; }
 .lectie-opt { display: grid; grid-template-columns: auto 1fr; align-items: start; column-gap: 8px; row-gap: 2px; padding: 5px 6px; border-radius: 8px; cursor: pointer; }

@@ -108,8 +108,9 @@ export async function questionsPage({ params }) {
     ];
   }
 
-  function editeaza(q) {
-    const val = q || { ...citeste(ULTIMELE), kind: 'alegere', level: 'normal' };
+  /** q = întrebarea de modificat; opt.ciorna = o ciornă AI, opt.laSalvare(body) o înlocuiește fără a o trimite la server. */
+  function editeaza(q, opt = {}) {
+    const val = opt.ciorna || q || { ...citeste(ULTIMELE), kind: 'alegere', level: 'normal' };
     const err = h('div', { class: 'form-error' });
     const kind = selectEl('kind', Object.entries(meta.kinds), val.kind);
     const bloc = (k, ...copii) => h('div', { class: 'stack', 'data-kind': k }, ...copii);
@@ -161,9 +162,9 @@ export async function questionsPage({ params }) {
       h('label', { class: 'field' }, h('span', {}, 'Nivel'), selectEl('level', Object.entries(meta.levels), val.level || 'normal'), h('small', { class: 'muted' }, 'Întrebările „recapitulare” sunt folosite când învățătorul pornește jocul la nivelul Recapitulare.')),
       err,
     );
-    const salveaza = h('button', { class: 'btn btn-primary', type: 'submit' }, q ? 'Salvează' : 'Adaugă');
+    const salveaza = h('button', { class: 'btn btn-primary', type: 'submit' }, q || opt.ciorna ? 'Salvează' : 'Adaugă');
     const m = modal({
-      title: q ? 'Modifică întrebarea' : 'Adaugă o întrebare',
+      title: opt.ciorna ? 'Modifică ciorna' : q ? 'Modifică întrebarea' : 'Adaugă o întrebare',
       wide: true,
       body: form,
       actions: [h('button', { class: 'btn', type: 'button', onclick: () => m.close() }, 'Renunță'), salveaza],
@@ -186,6 +187,15 @@ export async function questionsPage({ params }) {
         answer: { alegere: v.answer_alegere, 'adevarat-fals': v.answer_af, numar: v.answer_numar, propozitie: v.answer_propozitie, silabe: v.answer_silabe, potrivire: v.answer_potrivire }[v.kind],
         wrong: v.kind === 'alegere' ? [v.wrong1, v.wrong2, v.wrong3].filter((w) => w && w.trim()) : [],
       };
+      if (opt.laSalvare) {
+        try {
+          opt.laSalvare(body);
+          m.close();
+        } catch (ex) {
+          err.textContent = ex.message;
+        }
+        return;
+      }
       salveaza.disabled = true;
       try {
         if (q) await api.put(`/questions/${q.id}`, body);
@@ -255,11 +265,146 @@ export async function questionsPage({ params }) {
     });
   }
 
+  /** ✨ Ciorne de întrebări scrise de AI; profesorul alege ce păstrează. */
+  function genereazaAI() {
+    const val = citeste(ULTIMELE);
+    const err = h('div', { class: 'form-error' });
+    const tipuriImplicite = ['alegere', 'adevarat-fals', 'numar'];
+    const tipuri = h(
+      'div',
+      { class: 'actions', style: { flexWrap: 'wrap', gap: '6px 14px' } },
+      Object.entries(meta.kinds).map(([k, label]) => h('label', { class: 'actions small' }, h('input', { type: 'checkbox', name: `k_${k}`, checked: tipuriImplicite.includes(k) }), label)),
+    );
+    const form = h(
+      'form',
+      { class: 'form' },
+      campuriBaza(val),
+      fieldEl({
+        name: 'topic',
+        label: 'Despre ce să fie întrebările?',
+        type: 'textarea',
+        rows: 3,
+        placeholder: 'de exemplu: adunarea și scăderea până la 100 cu trecere peste ordin, probleme scurte din viața de zi cu zi',
+        hint: 'Cu cât scrii mai clar, cu atât întrebările sunt mai potrivite. Nu scrie nume sau date despre elevi.',
+      }),
+      h('div', { class: 'field' }, h('span', {}, 'Tipuri de exerciții'), tipuri),
+      h(
+        'div',
+        { class: 'field-row' },
+        h('label', { class: 'field' }, h('span', {}, 'Câte întrebări'), selectEl('count', [[5, '5'], [10, '10'], [15, '15']], 10)),
+        h('label', { class: 'field' }, h('span', {}, 'Nivel'), selectEl('level', Object.entries(meta.levels), val.level || 'normal')),
+      ),
+      err,
+    );
+    const zona = h('div', {}, form);
+    const btn = h('button', { class: 'btn btn-primary', type: 'submit' }, '✨ Generează');
+    const actiuni = h('div', { class: 'actions', style: { justifyContent: 'flex-end', marginTop: '14px' } }, h('button', { class: 'btn', type: 'button', onclick: () => m.close() }, 'Renunță'), btn);
+    zona.append(actiuni);
+    const m = modal({ title: '✨ Întrebări noi cu AI', wide: true, body: zona });
+    btn.addEventListener('click', (e) => (e.preventDefault(), form.requestSubmit()));
+
+    let ultimaCerere = null;
+    async function cere(body) {
+      ultimaCerere = body;
+      zona.replaceChildren(h('div', { class: 'empty', style: { padding: '30px 10px', textAlign: 'center' } }, h('div', { style: { fontSize: '40px' } }, '✨'), h('p', {}, 'Se scriu întrebările…'), h('p', { class: 'muted small' }, 'Durează de obicei între 20 de secunde și un minut.')));
+      try {
+        const r = await api.post(`/orgs/${orgId}/questions/ai`, body);
+        arataCiorne(r);
+      } catch (ex) {
+        zona.replaceChildren(form, actiuni);
+        err.textContent = ex.message;
+      }
+    }
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      err.textContent = '';
+      const v = formValues(form);
+      const kinds = Object.keys(meta.kinds).filter((k) => v[`k_${k}`]);
+      if (!kinds.length) return (err.textContent = 'Bifează cel puțin un tip de exercițiu.');
+      if ((v.topic || '').trim().length < 3) return (err.textContent = 'Scrie despre ce să fie întrebările.');
+      const lectie = v.lesson && L?.gaseste(v.lesson);
+      localStorage.setItem(ULTIMELE, JSON.stringify({ grade: Number(v.grade), subject: v.subject, lesson: v.lesson || null, level: v.level }));
+      cere({
+        grade: Number(v.grade),
+        subject: v.subject,
+        lesson: v.lesson || null,
+        lessonTitle: lectie ? `${lectie.unitate} › ${lectie.titlu}` : '',
+        topic: v.topic.trim(),
+        topicShort: lectie ? '' : v.topic.trim().split(/[,.;\n]/)[0].slice(0, 60),
+        kinds,
+        count: Number(v.count),
+        level: v.level,
+      });
+    });
+
+    function arataCiorne(r) {
+      const ciorne = r.questions.map((q) => ({ q, ales: true }));
+      const lista = h('div', { class: 'stack' });
+      const salveaza = h('button', { class: 'btn btn-primary' });
+      const numara = () => {
+        const n = ciorne.filter((c) => c.ales).length;
+        salveaza.textContent = `💾 Salvează ${n === 1 ? 'întrebarea bifată' : `cele ${n} bifate`}`;
+        salveaza.disabled = !n;
+      };
+      const randeaza = () =>
+        lista.replaceChildren(
+          ...ciorne.map((c) =>
+            h(
+              'div',
+              { class: 'card', style: { padding: '10px 12px', display: 'flex', gap: '10px', alignItems: 'flex-start', opacity: c.ales ? 1 : 0.5 } },
+              h('input', { type: 'checkbox', checked: c.ales, style: { marginTop: '4px' }, onchange: (e) => ((c.ales = e.target.checked), randeaza(), numara()) }),
+              h(
+                'div',
+                { style: { flex: 1 } },
+                h('div', { class: 'muted small' }, meta.kinds[c.q.kind]),
+                h('div', {}, c.q.visual ? `${c.q.visual} ` : '', h('b', {}, c.q.prompt)),
+                raspuns(c.q),
+                c.q.explanation ? h('div', { class: 'muted small' }, `💡 ${c.q.explanation}`) : null,
+              ),
+              h('button', { class: 'btn btn-sm', title: 'Modifică', onclick: () => editeaza(null, { ciorna: c.q, laSalvare: (body) => ((c.q = { ...c.q, ...body, wrong: body.wrong }), (c.ales = true), randeaza(), numara()) }) }, '✏️'),
+            ),
+          ),
+        );
+      randeaza();
+      numara();
+      salveaza.addEventListener('click', async () => {
+        salveaza.disabled = true;
+        try {
+          const x = await api.post(`/orgs/${orgId}/questions/bulk`, { questions: ciorne.filter((c) => c.ales).map((c) => c.q) });
+          toast(`Am adăugat ${x.saved} ${x.saved === 1 ? 'întrebare' : 'întrebări'}. Apar de acum în jocuri.`);
+          m.close();
+          incarca();
+        } catch (ex) {
+          toast(ex.message, 'error');
+          numara();
+        }
+      });
+      zona.replaceChildren(
+        h(
+          'div',
+          { class: 'card', style: { background: 'var(--bg)', padding: '10px 12px', marginBottom: '10px' } },
+          h('b', {}, '⚠️ Citește fiecare întrebare înainte s-o salvezi.'),
+          ' AI-ul poate greși. Debifează ce nu-ți place sau apasă ✏️ ca să corectezi.',
+          r.skipped ? h('div', { class: 'muted small' }, `Am lăsat deoparte ${r.skipped} ${r.skipped === 1 ? 'întrebare care nu respecta' : 'întrebări care nu respectau'} regulile.`) : null,
+        ),
+        lista,
+        h(
+          'div',
+          { class: 'actions', style: { justifyContent: 'flex-end', marginTop: '14px', flexWrap: 'wrap' } },
+          h('button', { class: 'btn', onclick: () => (zona.replaceChildren(form, actiuni), (btn.disabled = false)) }, '↩️ Schimbă cererea'),
+          h('button', { class: 'btn', onclick: () => cere(ultimaCerere) }, '🔄 Generează altele'),
+          salveaza,
+        ),
+      );
+    }
+  }
+
   const filtre = h(
     'div',
     { class: 'actions', style: { flexWrap: 'wrap', marginBottom: '12px' } },
-    h('select', { onchange: (e) => ((filtru.grade = e.target.value), incarca()) }, h('option', { value: '' }, 'Toate clasele'), CLASE.map(([v, l]) => h('option', { value: v }, l))),
-    h('select', { onchange: (e) => ((filtru.subject = e.target.value), incarca()) }, h('option', { value: '' }, 'Toate materiile'), Object.entries(meta.subjects).map(([v, l]) => h('option', { value: v }, l))),
+    h('select', { style: { width: 'auto' }, onchange: (e) => ((filtru.grade = e.target.value), incarca()) }, h('option', { value: '' }, 'Toate clasele'), CLASE.map(([v, l]) => h('option', { value: v }, l))),
+    h('select', { style: { width: 'auto' }, onchange: (e) => ((filtru.subject = e.target.value), incarca()) }, h('option', { value: '' }, 'Toate materiile'), Object.entries(meta.subjects).map(([v, l]) => h('option', { value: v }, l))),
     h('label', { class: 'actions small' }, h('input', { type: 'checkbox', onchange: (e) => ((filtru.mine = e.target.checked), incarca()) }), 'Doar ale mele'),
     searchBox('Caută în întrebări…', (t) => ((filtru.q = t.trim()), incarca())),
     total,
@@ -271,7 +416,9 @@ export async function questionsPage({ params }) {
     {},
     pageHead('❓ Întrebările profesorilor', {
       sub: 'Adaugă întrebări și exerciții proprii. Apar în toate jocurile, la clasa și materia potrivite — iar dacă alegi lecția, în jocurile pornite pentru acea lecție.',
-      actions: [h('button', { class: 'btn', onclick: importa }, '📋 Importă mai multe deodată'), h('button', { class: 'btn btn-primary', onclick: () => editeaza(null) }, '➕ Adaugă o întrebare')],
+      actions: [
+        meta.ai ? h('button', { class: 'btn', onclick: genereazaAI }, '✨ Generează cu AI') : null,
+        h('button', { class: 'btn', onclick: importa }, '📋 Importă mai multe deodată'), h('button', { class: 'btn btn-primary', onclick: () => editeaza(null) }, '➕ Adaugă o întrebare')],
     }),
     card(null, h('div', {}, filtre, lista)),
   );

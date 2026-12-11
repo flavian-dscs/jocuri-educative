@@ -385,6 +385,8 @@
     document.title = `${joc.titlu} – Jocuri educative`;
     const root = document.getElementById('app');
     // joc.materii: jocul folosește doar aceste materii (ex. doar matematică); alegerea profesorului pentru celelalte jocuri rămâne
+    // la clasele I–II, „Științe” din programă se numește Explorarea mediului
+    const numeMat = (m, g) => (m === 'stiinte' && g <= 2 ? 'Explorarea mediului' : Q.nume[m]);
     const disponibile = (g) => Q.disponibile(g).filter((m) => !joc.materii || joc.materii.includes(m));
     const restrange = (s) => {
       if (!joc.materii) return s;
@@ -469,7 +471,7 @@
                   desenMaterii();
                 },
               },
-              Q.nume[m],
+              numeMat(m, setari.grade),
             ),
           ),
         );
@@ -527,7 +529,7 @@
         el(
           'main',
           { class: 'lobby' },
-          el('p', { class: 'muted' }, `${CLASE[setari.grade]} · ${setari.subjects.map((s) => Q.nume[s]).join(', ')}`),
+          el('p', { class: 'muted' }, `${CLASE[setari.grade]} · ${setari.subjects.map((s) => numeMat(s, setari.grade)).join(', ')}`),
           el('div', { class: 'fata-in-fata' }, alegere('left'), el('div', { class: 'vs' }, '🆚'), alegere('right')),
           el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Pornește duelul'),
           istoric.length

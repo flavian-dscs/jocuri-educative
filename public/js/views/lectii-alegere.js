@@ -1,6 +1,16 @@
 // Înainte de joc: lecția (lecțiile) predată, nivelul și întrebările profesorilor.
 import { h } from '../ui.js';
 import { catalogLectii, lectiiPeMaterii } from '../lectii.js';
+import { numeMaterie } from '../materii-nume.js';
+
+/** Materiile cu întrebări în jocuri, pe clase (aceleași ca Q.disponibile din jocuri; verificat în test/materii.test.js). */
+export const MATERII_CLASA = {
+  1: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte'],
+  2: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte'],
+  3: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte'],
+  4: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte'],
+};
+const numePentru = (m, grade) => (m === 'stiinte' && grade <= 2 ? 'Explorarea mediului' : numeMaterie(m));
 
 const cheie = (classId) => `jocuri:alegeri:${classId}`;
 const citeste = (k) => {
@@ -23,13 +33,17 @@ export function alegereLectii(cls, profQuestions) {
     profesor: ['doar', 'fara'].includes(salvat.profesor) ? salvat.profesor : 'amestecat',
     lectii: new Set(Array.isArray(salvat.lectii) ? salvat.lectii : []),
   };
-  const salveaza = () => localStorage.setItem(cheie(cls.id), JSON.stringify({ ...stare, lectii: [...stare.lectii] }));
+  const toate = grade ? MATERII_CLASA[grade] : [];
+  const materiiSalvate = (Array.isArray(salvat.materii) ? salvat.materii : []).filter((m) => toate.includes(m));
+  stare.materii = new Set(materiiSalvate.length ? materiiSalvate : toate);
+  const salveaza = () => localStorage.setItem(cheie(cls.id), JSON.stringify({ ...stare, lectii: [...stare.lectii], materii: [...stare.materii] }));
   const aleClasei = profQuestions.filter((q) => q.grade === grade);
 
   let L = null;
   let materieActiva = null;
   const rezumat = h('div', { class: 'lectii-rezumat' });
   const materii = h('div', { class: 'lectii-materii' });
+  const bifeMaterii = h('div', { class: 'lectii-materii' });
   const continut = h('div', { class: 'lectii-lista' });
 
   const deseneaza = () => {
@@ -47,19 +61,30 @@ export function alegereLectii(cls, profQuestions) {
             h('button', { class: 'btn btn-sm btn-ghost', onclick: () => (stare.lectii.clear(), salveaza(), deseneaza()) }, 'Golește'),
             h('div', { class: 'muted small' }, 'Jocul va folosi doar exercițiile din aceste lecții (și întrebările profesorilor legate de ele).'),
           )
-        : h('div', { class: 'muted' }, '👉 Nicio lecție aleasă: jocul amestecă întrebări din toate materiile clasei. Alege mai jos lecția predată, ca elevii s-o fixeze prin joc.'),
+        : h('div', { class: 'muted' }, '👉 Nicio lecție aleasă: jocul amestecă întrebări din materiile bifate mai sus. Sau alege mai jos lecția predată, ca elevii s-o fixeze prin joc.'),
     );
-    const grupe = lectiiPeMaterii(L, grade);
+    const cuLectii = lectiiPeMaterii(L, grade);
+    // și materiile fără lecții pe capitole apar, ca să se vadă că există în jocuri
+    const grupe = toate.map((m) => cuLectii.find((g) => g.subject === m) || { subject: m, nume: numePentru(m, grade), unitati: null });
+    for (const g of cuLectii) if (!grupe.includes(g)) grupe.push(g);
     if (!materieActiva || !grupe.some((g) => g.subject === materieActiva)) materieActiva = (alese[0] && L.materieJoc(alese[0].subject)) || grupe[0]?.subject;
     materii.replaceChildren(
       ...grupe.map((g) => {
-        const n = [...g.unitati.values()].flat().filter((l) => stare.lectii.has(l.id)).length;
+        const n = [...(g.unitati?.values() || [])].flat().filter((l) => stare.lectii.has(l.id)).length;
         return h('button', { class: `btn btn-sm ${g.subject === materieActiva ? 'btn-primary' : ''}`, onclick: () => ((materieActiva = g.subject), deseneaza()) }, g.nume, n ? ` (${n})` : '');
       }),
     );
     const g = grupe.find((x) => x.subject === materieActiva);
     continut.replaceChildren(
-      ...(g
+      ...(g && !g.unitati
+        ? [
+            h(
+              'p',
+              { class: 'muted' },
+              `Pentru ${g.nume} nu avem încă lecțiile din programă împărțite pe capitole. Jocul pune întrebări din toată materia, dacă ${g.nume} e bifată la „Materii în joc”.`,
+            ),
+          ]
+        : g
         ? [...g.unitati].map(([unitate, lectii]) =>
             h(
               'div',
@@ -84,6 +109,30 @@ export function alegereLectii(cls, profQuestions) {
         : [h('p', { class: 'muted' }, 'Nu avem încă lecții pentru această clasă.')]),
     );
   };
+
+  const deseneazaBife = () =>
+    bifeMaterii.replaceChildren(
+      ...toate.map((m) =>
+        h(
+          'button',
+          {
+            class: `btn btn-sm ${stare.materii.has(m) ? 'btn-primary' : ''}`,
+            'aria-pressed': String(stare.materii.has(m)),
+            onclick: () => {
+              if (stare.materii.has(m)) {
+                if (stare.materii.size > 1) stare.materii.delete(m);
+              } else stare.materii.add(m);
+              salveaza();
+              deseneazaBife();
+            },
+          },
+          stare.materii.has(m) ? '✓ ' : '',
+          numePentru(m, grade),
+        ),
+      ),
+      h('button', { class: 'btn btn-sm btn-ghost', onclick: () => ((stare.materii = new Set(toate)), salveaza(), deseneazaBife()) }, 'Toate'),
+    );
+  deseneazaBife();
 
   const sel = (valoare, optiuni, onchange) => h('select', { onchange: (e) => (onchange(e.target.value), salveaza()) }, optiuni.map(([v, t]) => h('option', { value: v, selected: v === valoare }, t)));
 
@@ -119,7 +168,14 @@ export function alegereLectii(cls, profQuestions) {
           ),
         ),
       ),
-      grade ? h('div', { class: 'stack' }, rezumat, materii, continut) : h('p', { class: 'muted' }, 'Lecțiile din programă sunt disponibile pentru clasele I–IV.'),
+      grade
+        ? h(
+            'div',
+            { class: 'stack' },
+            h('div', { class: 'field' }, h('span', {}, 'Materii în joc (când nu alegi o lecție anume)'), bifeMaterii),
+            h('div', { class: 'field' }, h('span', {}, 'Lecția predată (opțional)'), rezumat, materii, continut),
+          )
+        : h('p', { class: 'muted' }, 'Lecțiile din programă sunt disponibile pentru clasele I–IV.'),
     ),
   );
 
@@ -130,6 +186,6 @@ export function alegereLectii(cls, profQuestions) {
 
   return {
     el,
-    valori: () => ({ nivel: stare.nivel, profesor: stare.profesor, lectii: grade ? [...stare.lectii] : [] }),
+    valori: () => ({ nivel: stare.nivel, profesor: stare.profesor, lectii: grade ? [...stare.lectii] : [], materii: [...stare.materii] }),
   };
 }
