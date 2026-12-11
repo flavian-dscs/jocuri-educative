@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pagina părinților – Jocuri educative</title>
+<link rel="stylesheet" href="/css/app.css">
+<style>
+  body { background: var(--bg); }
+  .p-wrap { width: min(820px, 100%); margin: 0 auto; padding: 16px; display: grid; gap: 14px; }
+  .p-card { background: #fff; border-radius: 16px; border: 1px solid var(--line); padding: 16px 18px; }
+  .p-card h2 { font-size: 1.1rem; margin: 0 0 10px; }
+  .p-erou { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+  .p-erou h1 { margin: 0; font-size: 1.8rem; }
+  .p-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+  .p-tile { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .p-tile b { display: block; font-size: 1.4rem; }
+  .p-tile span { color: var(--muted); font-size: .85rem; font-weight: 700; }
+  .p-rand { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); align-items: center; }
+  .p-rand:last-child { border-bottom: 0; }
+  .p-xp { height: 10px; background: #eef0f4; border-radius: 99px; overflow: hidden; margin-top: 6px; }
+  .p-xp i { display: block; height: 100%; background: var(--primary); }
+  .p-nota { color: var(--muted); font-size: .85rem; text-align: center; }
+</style>
+</head>
+<body>
+<main class="p-wrap" id="app"><div class="p-card">Se încarcă…</div></main>
+<script type="module">
+import { h } from '/js/ui.js';
+import { avatar } from '/js/avatar.js';
+import { numeMaterie, procentBara } from '/js/materii-nume.js';
+import { catalogLectii } from '/js/lectii.js';
+
+const app = document.getElementById('app');
+const token = location.pathname.split('/')[2] || '';
+const zi = (s) => new Date(s.replace(' ', 'T') + (s.length > 10 ? 'Z' : 'T12:00')).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long' });
+
+try {
+  const r = await fetch(`/api/parinte/${encodeURIComponent(token)}`);
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.error || 'Pagina nu poate fi afișată.');
+  const L = await catalogLectii().catch(() => null);
+  const titlu = (g) => (g.lesson && L?.gaseste(g.lesson)?.titlu) || g.topic || numeMaterie(g.subject);
+  const s = d.student;
+  const inv = d.invatare;
+  const lec = (lista, gol) =>
+    lista.length ? lista.map((g) => h('div', { class: 'p-rand' }, h('div', {}, h('b', {}, titlu(g)), h('div', { class: 'muted small' }, numeMaterie(g.subject))), procentBara(h, g.procent))) : h('p', { class: 'muted' }, gol);
+  document.title = `${s.first_name} – Pagina părinților`;
+  app.replaceChildren(
+    h(
+      'section',
+      { class: 'p-card p-erou' },
+      avatar(s, 120),
+      h(
+        'div',
+        { style: { flex: 1, minWidth: '220px' } },
+        h('h1', {}, s.first_name),
+        h('div', { class: 'muted' }, [d.class?.name, d.class?.school].filter(Boolean).join(' · ')),
+        h('div', { style: { marginTop: '8px', fontWeight: 800 } }, `${s.rank} · Nivelul ${s.level}`),
+        s.levelSize ? h('div', { class: 'p-xp' }, h('i', { style: { width: `${Math.round((100 * s.levelXp) / s.levelSize)}%` } })) : null,
+      ),
+    ),
+    h(
+      'div',
+      { class: 'p-tiles' },
+      h('div', { class: 'p-tile' }, h('span', {}, 'Răspunsuri corecte (60 de zile)'), h('b', {}, inv.total ? `${inv.procent}%` : '—')),
+      h('div', { class: 'p-tile' }, h('span', {}, 'Bănuți'), h('b', {}, `🪙 ${s.coins}`)),
+      h('div', { class: 'p-tile' }, h('span', {}, 'XP'), h('b', {}, s.xp)),
+      h('div', { class: 'p-tile' }, h('span', {}, 'Albumul'), h('b', {}, `📒 ${d.album.lipite} / ${d.album.total}`)),
+    ),
+    h('section', { class: 'p-card' }, h('h2', {}, '📝 Teme pentru acasă'), d.teme.length ? d.teme.map((t) => h('div', { class: 'p-rand' }, h('div', {}, h('b', {}, t.title), h('div', { class: 'muted small' }, t.due_on ? `termen ${zi(t.due_on)}` : '')), t.facuta ? h('span', { class: 'badge good' }, `✅ ${t.corecte} / ${t.total}`) : t.closed ? h('span', { class: 'badge' }, 'nefăcută') : h('span', { class: 'badge warn' }, 'de făcut'))) : h('p', { class: 'muted' }, 'Nicio temă deocamdată.')),
+    h('section', { class: 'p-card' }, h('h2', {}, '🎯 Merită exersat acasă'), lec(inv.greutati, inv.total ? 'Nimic sub 60% răspunsuri corecte. 👏' : 'Apare după ce copilul răspunde la întrebări în jocuri sau teme.')),
+    h('section', { class: 'p-card' }, h('h2', {}, '⭐ Știe bine'), lec(inv.puncteForte, 'Apare după mai multe răspunsuri corecte la aceeași lecție.')),
+    h('section', { class: 'p-card' }, h('h2', {}, '🎮 Ultimele jocuri la școală'), d.jocuri.length ? d.jocuri.map((j) => h('div', { class: 'p-rand' }, h('div', {}, h('b', {}, j.game), h('div', { class: 'muted small' }, zi(j.created_at))), h('span', {}, j.mode === 'clasa' ? 'cu toată clasa' : j.won ? '🏆 a câștigat' : j.correct === 1 ? '1 corect' : `${j.correct} corecte`, ` · +${j.xp} XP`))) : h('p', { class: 'muted' }, 'Nu a jucat încă.')),
+    h('p', { class: 'p-nota' }, 'Pagina este privată: o vede doar cine are acest link. Învățătorul poate genera oricând un link nou (cel vechi nu mai merge).'),
+  );
+} catch (e) {
+  app.replaceChildren(h('div', { class: 'p-card' }, h('h2', {}, '👪 Pagina părinților'), h('p', {}, e.message)));
+}
+</script>
+</body>
+</html>

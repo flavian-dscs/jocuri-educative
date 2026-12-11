@@ -326,3 +326,4 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .joc-alege { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
 .grid-2 .greu-item { grid-template-columns: minmax(0, 1fr) 110px auto; }
 .grid-2 .greu-item .procent { min-width: 0; }
+.tema-cod { font-size: 2.6rem; font-weight: 900; letter-spacing: .2em; text-align: center; background: #fff8e1; border: 2px dashed #f5b301; border-radius: 14px; padding: 10px; font-family: ui-monospace, monospace; }

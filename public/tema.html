@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tema pentru acasă – Jocuri educative</title>
+<link rel="stylesheet" href="/games/shared/joc.css">
+<style>
+  body { overflow: auto; }
+  #app { height: auto; min-height: 100%; overflow: visible; }
+  .tema { width: min(860px, 100%); margin: 0 auto; padding: 14px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+  .tema .card { background: #fff; border-radius: 20px; box-shadow: var(--umbra); padding: 18px; }
+  .tema h1 { font-size: clamp(1.5rem, 5vw, 2.2rem); text-align: center; }
+  .tema .sub { text-align: center; color: var(--muted); font-weight: 700; margin-top: 4px; }
+  .cod { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
+  .cod input { font: inherit; font-size: 1.6rem; font-weight: 900; letter-spacing: .15em; text-transform: uppercase; text-align: center; width: 9em; padding: 10px; border: 3px solid #e3e7ef; border-radius: 14px; }
+  .nume-grila { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 12px; }
+  .nume-btn { border: 0; background: #f4f6fb; border-radius: 16px; padding: 14px 8px; font-weight: 900; font-size: 1.1rem; box-shadow: 0 3px 0 #d8dee9; }
+  .nume-btn .av { font-size: 2rem; display: block; }
+  .nume-btn.facut { background: #e8f7ef; }
+  .nume-btn small { display: block; color: var(--verde); font-size: .75rem; }
+  .progres { display: flex; align-items: center; gap: 10px; font-weight: 900; }
+  .progres .bara-p { flex: 1; height: 14px; background: #eef0f4; border-radius: 99px; overflow: hidden; }
+  .progres .bara-p i { display: block; height: 100%; background: var(--verde); transition: width .3s; }
+  .zona-tema { min-height: 380px; display: flex; flex-direction: column; gap: 12px; }
+  .zona-tema .intrebare { flex: 1; }
+  .zona-tema .variante { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .zona-tema .variante.n3 { grid-template-columns: 1fr 1fr 1fr; }
+  @media (max-width: 520px) { .zona-tema .variante, .zona-tema .variante.n3 { grid-template-columns: 1fr; } }
+  .urmatoarea { align-self: center; }
+  .stele { font-size: 3.4rem; text-align: center; letter-spacing: .1em; }
+  .recompensa { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; font-weight: 900; font-size: 1.3rem; }
+  .recompensa span { background: #fff6d6; border-radius: 14px; padding: 8px 14px; }
+  .centru { text-align: center; }
+  .eroare { background: #ffe6e6; color: #a02a2e; border-radius: 14px; padding: 12px; font-weight: 800; text-align: center; }
+  .muted { color: var(--muted); }
+  .rand-btn { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .exersare { align-self: center; background: #eef4ff; color: #1d4ed8; border-radius: 99px; padding: 4px 14px; font-weight: 800; }
+</style>
+</head>
+<body>
+<div id="app"><main class="tema"><div class="card centru">Se încarcă tema…</div></main></div>
+<script>
+(function () {
+  'use strict';
+  const app = document.getElementById('app');
+  const cod = (location.pathname.split('/')[2] || new URLSearchParams(location.search).get('cod') || '').toUpperCase();
+  const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'materii', 'intrebari', 'joc'];
+  const NETRIMISE = 'je:teme-netrimise';
+  let el; // Joc.el, după încărcare
+
+  function e(tag, attrs, ...kids) {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === 'class') n.className = v;
+      else if (k.startsWith('on')) n.addEventListener(k.slice(2), v);
+      else if (k === 'style') Object.assign(n.style, v);
+      else n.setAttribute(k, v === true ? '' : v);
+    }
+    for (const c of kids.flat(Infinity)) if (c != null && c !== false) n.append(c instanceof Node ? c : document.createTextNode(String(c)));
+    return n;
+  }
+  const arata = (...noduri) => app.replaceChildren(e('main', { class: 'tema' }, ...noduri));
+  const card = (...k) => e('div', { class: 'card' }, ...k);
+
+  async function cere(url, body) {
+    let r;
+    try {
+      r = await fetch(url, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
+    } catch {
+      const err = new Error('Nu e conexiune la internet. Verifică și încearcă din nou.');
+      err.offline = true;
+      throw err;
+    }
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || 'A apărut o eroare.');
+    return d;
+  }
+
+  function cereCod(mesaj) {
+    const inp = e('input', { maxlength: 10, placeholder: 'COD', value: cod, autocomplete: 'off', 'aria-label': 'Codul temei' });
+    const mergi = () => inp.value.trim() && (location.href = `/tema/${encodeURIComponent(inp.value.trim().toUpperCase())}`);
+    inp.addEventListener('keydown', (ev) => ev.key === 'Enter' && mergi());
+    arata(card(e('div', { class: 'icon-mare centru' }, '📝'), e('h1', {}, 'Tema pentru acasă'), e('p', { class: 'sub' }, 'Scrie codul primit de la învățător.'), mesaj ? e('p', { class: 'eroare' }, mesaj) : null, e('div', { class: 'cod' }, inp, e('button', { class: 'btn-mare', onclick: mergi }, 'Intră ▶'))));
+    inp.focus();
+  }
+
+  function incarca(src) {
+    return new Promise((ok, nu) => {
+      const s = document.createElement('script');
+      s.src = src;
+      s.onload = ok;
+      s.onerror = () => nu(new Error('Nu am putut încărca întrebările. Verifică internetul.'));
+      document.head.append(s);
+    });
+  }
+
+  async function porneste() {
+    if (!cod) return cereCod();
+    let d;
+    try {
+      d = await cere(`/api/tema/${encodeURIComponent(cod)}`);
+    } catch (err) {
+      return cereCod(err.message);
+    }
+    const t = d.homework;
+    // ce exersăm: le citește motorul de întrebări al jocurilor la încărcare
+    localStorage.setItem('jocuri:mod-intrebari', JSON.stringify({ nivel: t.level, profesor: 'amestecat', lectii: t.lessons }));
+    localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: d.questions }));
+    try {
+      for (const f of SCRIPTURI) await incarca(`/games/shared/${f}.js`);
+    } catch (err) {
+      return arata(card(e('p', { class: 'eroare' }, err.message)));
+    }
+    el = window.Joc.el;
+    trimitePeCeleNetrimise();
+    alegeNume(d);
+  }
+
+  function antet(d, extra) {
+    return card(e('h1', {}, '📝 ', d.homework.title), e('p', { class: 'sub' }, [d.class.name, d.class.school].filter(Boolean).join(' · ')), d.homework.due_on ? e('p', { class: 'sub' }, `Termen: ${new Date(d.homework.due_on + 'T12:00').toLocaleDateString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long' })}`) : null, extra);
+  }
+
+  function alegeNume(d) {
+    if (d.homework.closed) return arata(antet(d, e('p', { class: 'eroare' }, 'Tema s-a închis. Poți să o exersezi, dar nu se mai trimite.')), card(e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => intrebari(d, null) }, 'Exersează ▶'))));
+    const ultim = Number(localStorage.getItem('je:tema-elev'));
+    arata(
+      antet(d, e('p', { class: 'centru' }, `${d.homework.count} întrebări. Răspunde în liniște, citește explicațiile, iar la sfârșit poți repara greșelile.`)),
+      card(
+        e('h2', { class: 'centru' }, 'Cine ești?'),
+        e(
+          'div',
+          { class: 'nume-grila' },
+          d.students.map((s) =>
+            e(
+              'button',
+              { class: `nume-btn ${s.done ? 'facut' : ''}`, style: s.id === ultim ? { outline: '3px solid var(--albastru)' } : null, onclick: () => (localStorage.setItem('je:tema-elev', s.id), intrebari(d, s)) },
+              e('span', { class: 'av' }, s.gender === 'F' ? '👧' : '👦'),
+              s.name,
+              s.done ? e('small', {}, '✅ trimisă') : null,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  const citireAuto = (grade) => {
+    const v = localStorage.getItem('jocuri:citire');
+    return v ? v === '1' : grade === 1;
+  };
+
+  function bara(d, elev) {
+    const J = window.Joc;
+    const btnCitire = e('button', { class: `btn-mic ${citireAuto(d.homework.grade) ? 'activ' : ''}`, title: 'Citește automat întrebările', onclick: (ev) => { localStorage.setItem('jocuri:citire', citireAuto(d.homework.grade) ? '0' : '1'); ev.currentTarget.classList.toggle('activ', citireAuto(d.homework.grade)); if (!citireAuto(d.homework.grade)) J.opresteVocea(); } }, '📢');
+    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, '📝 ', elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, 'speechSynthesis' in window ? btnCitire : null, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
+  }
+
+  function intrebari(d, elev) {
+    const J = window.Joc;
+    const Q = window.JOCURI_INTREBARI;
+    const t = d.homework;
+    const gen = Q.pentru(t.grade, Q.disponibile(t.grade).filter((m) => !t.subjects.length || t.subjects.includes(m) || t.lessons.length));
+    const lista = Array.from({ length: t.count }, () => gen.next());
+    const raspunsuri = [];
+    let i = 0;
+    const progres = e('div', { class: 'progres' });
+    const zona = e('div', { class: 'zona-tema' });
+    app.replaceChildren(bara(d, elev), e('main', { class: 'tema' }, card(progres, zona)));
+
+    function deseneazaProgres() {
+      progres.replaceChildren(e('span', {}, `Întrebarea ${Math.min(i + 1, t.count)} din ${t.count}`), e('div', { class: 'bara-p' }, e('i', { style: { width: `${(100 * i) / t.count}%` } })), e('span', {}, `⭐ ${raspunsuri.filter((r) => r.correct).length}`));
+    }
+    function urmatoarea() {
+      deseneazaProgres();
+      if (i >= t.count) return gata();
+      const ex = lista[i];
+      let btn;
+      const nod = J.raspunsuri(ex, {
+        taste: ['1', '2', '3', '4'],
+        onRaspuns(corect) {
+          raspunsuri.push(J.inregistrare(ex, corect));
+          corect ? J.sunet.ok() : J.sunet.gresit();
+          i++;
+          deseneazaProgres();
+          btn = e('button', { class: 'btn-mare urmatoarea', onclick: urmatoarea }, i >= t.count ? 'Gata! ✔' : 'Următoarea ▶');
+          zona.append(btn);
+          btn.focus();
+        },
+      });
+      zona.replaceChildren(nod);
+      if (citireAuto(t.grade)) setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && J.citeste(ex), 300);
+    }
+    async function gata() {
+      J.opresteVocea();
+      const corecte = raspunsuri.filter((r) => r.correct).length;
+      const gresite = raspunsuri.filter((r) => !r.correct).map((r) => r.ex);
+      if (!elev) return rezultat(d, elev, { correct: corecte, total: raspunsuri.length, exersare: true }, gresite);
+      const trimis = { code: t.code, student_id: elev.id, answers: raspunsuri };
+      zona.replaceChildren(e('p', { class: 'centru' }, 'Se trimite tema…'));
+      try {
+        const r = await cere(`/api/tema/${encodeURIComponent(t.code)}/trimite`, trimis);
+        elev.done = true;
+        rezultat(d, elev, r, gresite);
+      } catch (err) {
+        if (err.offline) {
+          // o păstrăm și o trimitem când revine internetul
+          const l = netrimise().filter((x) => !(x.code === trimis.code && x.student_id === trimis.student_id));
+          localStorage.setItem(NETRIMISE, JSON.stringify([...l, trimis].slice(-10)));
+        }
+        zona.replaceChildren(
+          e('p', { class: 'eroare' }, err.message, err.offline ? ' Tema e păstrată și se trimite singură când revine internetul.' : ''),
+          e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: gata }, 'Încearcă din nou')),
+        );
+      }
+    }
+    urmatoarea();
+  }
+
+  function rezultat(d, elev, r, gresite) {
+    const J = window.Joc;
+    const p = r.total ? r.correct / r.total : 0;
+    const stele = p >= 0.9 ? 3 : p >= 0.7 ? 2 : p >= 0.4 ? 1 : 0;
+    if (stele) J.sunet.victorie();
+    arata(
+      card(
+        e('div', { class: 'stele' }, '⭐'.repeat(stele) + '☆'.repeat(3 - stele)),
+        e('h1', {}, stele === 3 ? 'Excelent!' : stele === 2 ? 'Foarte bine!' : stele === 1 ? 'Bravo, ai terminat!' : 'Ai terminat! Mai exersăm?'),
+        e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
+        r.exersare ? e('p', { class: 'sub' }, 'A fost doar exersare: nu s-a trimis.') : r.first ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `🪙 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null) : e('p', { class: 'sub' }, 'Tema era deja trimisă: învățătorul vede cel mai bun rezultat. Recompensa se primește o singură dată.'),
+        !r.exersare ? e('p', { class: 'sub' }, '✅ Tema a fost trimisă învățătorului.') : null,
+        e(
+          'div',
+          { class: 'rand-btn' },
+          gresite.length ? e('button', { class: 'btn-mare', onclick: () => repara(d, elev, gresite) }, `🔁 Repară greșelile (${gresite.length})`) : null,
+          e('button', { class: 'btn-mic', onclick: () => alegeNume(d) }, 'Înapoi'),
+        ),
+      ),
+    );
+  }
+
+  /** A doua șansă la întrebările greșite: nu se notează, doar se exersează. */
+  function repara(d, elev, gresite) {
+    const J = window.Joc;
+    let i = 0;
+    let bune = 0;
+    const zona = e('div', { class: 'zona-tema' });
+    app.replaceChildren(bara(d, elev), e('main', { class: 'tema' }, card(e('div', { class: 'exersare' }, '🔁 A doua șansă (nu se mai notează)'), zona)));
+    function urm() {
+      if (i >= gresite.length) {
+        return zona.replaceChildren(e('h1', {}, bune === gresite.length ? '🎉 Le-ai reparat pe toate!' : `Ai reparat ${bune} din ${gresite.length}.`), e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => alegeNume(d) }, 'Gata')));
+      }
+      const ex = J.reia(gresite[i]);
+      delete ex.revine;
+      const nod = J.raspunsuri(ex, {
+        taste: ['1', '2', '3', '4'],
+        onRaspuns(corect) {
+          if (corect) bune++;
+          corect ? J.sunet.ok() : J.sunet.gresit();
+          i++;
+          const b = e('button', { class: 'btn-mare urmatoarea', onclick: urm }, i >= gresite.length ? 'Gata ✔' : 'Următoarea ▶');
+          zona.append(b);
+          b.focus();
+        },
+      });
+      zona.replaceChildren(nod);
+      if (citireAuto(d.homework.grade)) setTimeout(() => nod.isConnected && J.citeste(ex), 300);
+    }
+    urm();
+  }
+
+  function netrimise() {
+    try {
+      return JSON.parse(localStorage.getItem(NETRIMISE) || '[]') || [];
+    } catch {
+      return [];
+    }
+  }
+  async function trimitePeCeleNetrimise() {
+    const l = netrimise();
+    if (!l.length) return;
+    const ramase = [];
+    for (const x of l) {
+      try {
+        await cere(`/api/tema/${encodeURIComponent(x.code)}/trimite`, x);
+      } catch (err) {
+        if (err.offline) ramase.push(x);
+      }
+    }
+    localStorage.setItem(NETRIMISE, JSON.stringify(ramase));
+  }
+  window.addEventListener('online', trimitePeCeleNetrimise);
+
+  porneste();
+})();
+</script>
+</body>
+</html>

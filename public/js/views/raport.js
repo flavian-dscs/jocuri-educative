@@ -4,6 +4,7 @@ import { h, card, tile, table, pageHead, modal, fmtNum, toast } from '../ui.js';
 import { catalogLectii } from '../lectii.js';
 import { numeMaterie, procentBara } from '../materii-nume.js';
 import { studentCell } from './school.js';
+import { temaNoua } from './teme.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -73,6 +74,7 @@ export async function exerseazaLectia(cls, lessonId, titlu, subject) {
           ),
         ),
       ),
+      lessonId ? h('p', { class: 'muted small', style: { marginTop: '12px' } }, 'Sau exersează acasă: ', h('button', { class: 'btn btn-sm', onclick: () => (m.close(), temaNoua(cls, { lessons: [lessonId] })) }, '📝 Dă temă din lecția asta')) : null,
     ),
   });
 }

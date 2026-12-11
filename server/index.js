@@ -59,15 +59,21 @@ function createApp() {
   app.use('/api/auth', require('./routes/auth').router);
   app.use('/api/platform', require('./routes/platform'));
   app.use('/api/orgs', require('./routes/orgs'));
+  const teme = require('./routes/homework');
+  app.use('/api', teme.pub); // fără cont: tema (cu cod) și pagina părinților (cu link secret)
   app.use('/api', require('./routes/classes'));
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/questions'));
+  app.use('/api', teme.prof);
 
   app.use('/api', (_req, _res) => {
     throw new HttpError(404, 'Adresă necunoscută.');
   });
 
   app.use(express.static(PUBLIC, { extensions: ['html'], maxAge: '1h' }));
+  // paginile fără cont: tema elevului și pagina părinților
+  app.get(/^\/tema(\/[A-Za-z0-9-]{0,12})?\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'tema.html')));
+  app.get(/^\/parinte\/[A-Za-z0-9_-]{10,60}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'parinte.html')));
   // Aplicația web (portalul) se ocupă singură de adrese ca /scoli/3
   app.get(/^\/(?!games\/|css\/|js\/|img\/).*/, (_req, res) => res.sendFile(path.join(PUBLIC, 'index.html')));
 
