@@ -4,6 +4,7 @@ import { h, toast, ROLE_LABEL, pageHead, card, fieldEl, formValues } from './ui.
 import * as platform from './views/platform.js';
 import * as school from './views/school.js';
 import * as classroom from './views/classroom.js';
+import * as album from './views/album.js';
 
 const state = { user: null, orgs: [], orgId: null };
 const root = document.getElementById('app');
@@ -26,6 +27,7 @@ const routes = [
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
   ['/elev/:id', classroom.studentPage],
+  ['/elev/:id/album', album.albumPage],
   ['/profil', profilePage],
 ];
 

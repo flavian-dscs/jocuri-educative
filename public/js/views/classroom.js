@@ -299,9 +299,12 @@ export async function studentPage({ params, refresh }) {
     {},
     pageHead(`${s.first_name} ${s.last_name}`, {
       crumbs: d.class ? [{ label: d.class.name, href: `/clasa/${d.class.id}` }, { label: s.first_name }] : null,
-      actions: d.rights.manage && s.active
-        ? [h('button', { class: 'btn', onclick: edit }, '✏️ Modifică'), h('button', { class: 'btn btn-danger', onclick: remove }, 'Scoate din clasă')]
-        : null,
+      actions: [
+        h('button', { class: 'btn btn-accent', onclick: () => go(`/elev/${s.id}/album`) }, '📒 Albumul cu abțibilduri'),
+        ...(d.rights.manage && s.active
+          ? [h('button', { class: 'btn', onclick: edit }, '✏️ Modifică'), h('button', { class: 'btn btn-danger', onclick: remove }, 'Scoate din clasă')]
+          : []),
+      ],
     }),
     h(
       'section',

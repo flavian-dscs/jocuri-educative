@@ -101,6 +101,20 @@ function seedDemo() {
   // un elev foarte harnic, ca să se vadă avatarurile de nivel mare
   run('UPDATE students SET xp = 19500, coins = 640 WHERE id = ?', s2[0]);
   run('UPDATE students SET xp = 8200, coins = 310 WHERE id = ?', s2[1]);
+  // câteva abțibilduri deja lipite în albume, ca să se vadă cum arată
+  const { ALL } = require('./stickers');
+  for (const id of [...s2, ...s6]) {
+    const n = id === s2[0] ? 48 : Math.floor(Math.random() * 14);
+    for (let k = 0; k < n; k++) {
+      const st = id === s2[0] ? ALL[k] : pick(ALL);
+      run(
+        `INSERT INTO student_stickers (student_id, sticker_id, count) VALUES (?, ?, 1)
+         ON CONFLICT(student_id, sticker_id) DO UPDATE SET count = count + 1`,
+        id,
+        st.id,
+      );
+    }
+  }
   });
   printAccounts();
   return true;

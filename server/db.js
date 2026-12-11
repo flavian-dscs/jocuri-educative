@@ -121,6 +121,25 @@ CREATE TABLE IF NOT EXISTS game_results (
   created_at  TEXT NOT NULL DEFAULT (datetime('now'))
 );
 
+CREATE TABLE IF NOT EXISTS student_stickers (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  sticker_id TEXT NOT NULL,
+  count      INTEGER NOT NULL DEFAULT 0,
+  first_at   TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (student_id, sticker_id)
+);
+
+CREATE TABLE IF NOT EXISTS sticker_events (
+  id         INTEGER PRIMARY KEY,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  user_id    INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  kind       TEXT NOT NULL CHECK (kind IN ('plic','schimb','pagina')),
+  detail     TEXT,
+  coins      INTEGER NOT NULL DEFAULT 0,
+  xp         INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
 CREATE TABLE IF NOT EXISTS activity_log (
   id         INTEGER PRIMARY KEY,
   org_id     INTEGER REFERENCES organizations(id) ON DELETE SET NULL,
@@ -138,6 +157,7 @@ CREATE INDEX IF NOT EXISTS idx_students_org ON students(org_id);
 CREATE INDEX IF NOT EXISTS idx_sessions_org ON game_sessions(org_id, started_at);
 CREATE INDEX IF NOT EXISTS idx_results_student ON game_results(student_id);
 CREATE INDEX IF NOT EXISTS idx_results_session ON game_results(session_id);
+CREATE INDEX IF NOT EXISTS idx_sticker_events ON sticker_events(student_id, kind);
 CREATE INDEX IF NOT EXISTS idx_log_org ON activity_log(org_id, created_at);
 `;
 
