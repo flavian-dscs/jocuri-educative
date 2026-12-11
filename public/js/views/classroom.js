@@ -22,6 +22,7 @@ import { catalogLectii } from '../lectii.js';
 import { numeMaterie, procentBara } from '../materii-nume.js';
 import { titluGrupa, exerseazaLectia } from './raport.js';
 import { temeCard } from './teme.js';
+import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune } from '../outbox.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -624,10 +625,20 @@ export async function playPage({ params }) {
       stage.remove();
       feed.remove();
       document.body.style.overflow = '';
+      const sesiune = `/sessions/${res.session.id}/`;
+      // rezultatele rămase fără internet: încheierea așteaptă după ele
+      if (asteapta(sesiune) && (await trimiteAsteptate())) {
+        pune(`${sesiune}end`, {});
+        return toast('Nu e internet: rezultatele și recompensele se salvează singure când revine conexiunea.', 'error');
+      }
       try {
-        const { summary } = await api.post(`/sessions/${res.session.id}/end`);
+        const { summary } = await api.post(`${sesiune}end`);
         showSummary(summary);
       } catch (ex) {
+        if (ex.status === 0) {
+          pune(`${sesiune}end`, {});
+          return toast('Nu e internet: jocul se încheie și se salvează când revine conexiunea.', 'error');
+        }
         toast(ex.message, 'error');
       }
     };
@@ -643,7 +654,8 @@ export async function playPage({ params }) {
       const m = e.data;
       if (m?.type === 'jocuri:clasa' && clasa) {
         try {
-          const r = await api.post(`/sessions/${res.session.id}/class-reward`, { student_ids: teams.left.map((s) => s.id), rounds: m.rounds, answers: Array.isArray(m.answers) ? m.answers : [] });
+          const r = await postSauAsteapta(`/sessions/${res.session.id}/class-reward`, { student_ids: teams.left.map((s) => s.id), rounds: m.rounds, answers: Array.isArray(m.answers) ? m.answers : [] });
+          if (!r) return toast('Nu e internet: recompensele se salvează când revine conexiunea.', 'error');
           const x = r.results[0];
           if (x) showReward(feed, { ...x, name: `Toți cei ${r.results.length} elevi prezenți`, levelUp: false });
           for (const y of r.results.filter((y) => y.levelUp)) showReward(feed, y);
@@ -660,11 +672,12 @@ export async function playPage({ params }) {
         return;
       }
       try {
-        const r = await api.post(`/sessions/${res.session.id}/results`, {
+        const r = await postSauAsteapta(`/sessions/${res.session.id}/results`, {
           winner: m.winner,
           left: { student_id: left.id, correct: m.scores?.left ?? 0, answers: m.answers?.left || [] },
           right: { student_id: right.id, correct: m.scores?.right ?? 0, answers: m.answers?.right || [] },
         });
+        if (!r) return toast('Nu e internet: duelul a fost păstrat și se salvează când revine conexiunea.', 'error');
         for (const x of r.results) showReward(feed, x);
       } catch (ex) {
         toast(ex.message, 'error');

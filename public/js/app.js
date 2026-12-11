@@ -88,6 +88,37 @@ export function setOrg(orgId) {
   }
 }
 
+// ---------- Fără internet ----------
+const JOCURI_OFFLINE = [
+  ['sotron', '🪨 Șotron'],
+  ['elasticul', '🤸 Elasticul'],
+  ['ratele-si-vanatorii', '🦆 Rațele și vânătorii'],
+  ['fazan', '🦚 Fazan'],
+  ['x-si-0', '❌ X și 0'],
+  ['nu-te-supara-frate', '🎲 Nu te supăra, frate!'],
+  ['sarpele', '🐍 Șarpele'],
+  ['vapoare', '🚢 Vapoare'],
+  ['spanzuratoarea', '🔤 Spânzurătoarea'],
+  ['tari-orase', '🗺️ Țări, orașe'],
+  ['statuile', '🗿 Statuile'],
+];
+function offlinePage() {
+  return h(
+    'div',
+    { class: 'auth-page' },
+    h(
+      'div',
+      { class: 'card', style: { maxWidth: '640px', margin: '40px auto' } },
+      h('h1', {}, '📴 Nu e internet'),
+      h('p', {}, 'Platforma are nevoie de internet pentru elevi, recompense și rapoarte. Jocurile deschise deja pe acest calculator merg și fără internet (fără recompense):'),
+      h('div', { class: 'actions' }, JOCURI_OFFLINE.map(([id, t]) => h('a', { class: 'btn', href: `/games/${id}/index.html` }, t))),
+      h('p', { class: 'muted small' }, 'Rezultatele jocurilor întrerupte de internet se salvează singure când revine conexiunea.'),
+      h('button', { class: 'btn btn-primary', onclick: () => location.reload() }, '🔄 Încearcă din nou'),
+    ),
+  );
+}
+window.addEventListener('online', () => state.user == null && render());
+
 // ---------- Randare ----------
 let renderSeq = 0;
 async function render() {
@@ -95,8 +126,9 @@ async function render() {
   if (state.user === undefined || state.user === null) {
     try {
       await loadMe();
-    } catch {
+    } catch (e) {
       state.user = null;
+      if (e?.status === 0 && seq === renderSeq) return root.replaceChildren(offlinePage());
     }
   }
   if (seq !== renderSeq) return;
@@ -354,3 +386,7 @@ function profilePage() {
 
 state.user = undefined;
 render();
+
+// fără internet: rezultatele se păstrează (outbox.js), iar paginile deja deschise vin din cache (sw.js)
+import('./outbox.js');
+if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('/sw.js').catch(() => {});
