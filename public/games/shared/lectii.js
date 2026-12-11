@@ -47,6 +47,12 @@
     dezvoltare: 'Dezvoltare personală',
     muzica: 'Muzică și mișcare',
     arte: 'Arte vizuale',
+    rutiera: 'Educație rutieră',
+    siguranta: 'Siguranță și prim ajutor',
+    financiara: 'Educație financiară',
+    ecologie: 'Educație ecologică',
+    online: 'Siguranță online',
+    cultura: 'Cultură generală',
   };
   /** Materia din bancă (jocurile) în care intră exercițiile fiecărei materii din lecții. */
   const MATERIE_JOC = { explorare: 'stiinte' };

@@ -5,11 +5,14 @@ import { numeMaterie } from '../materii-nume.js';
 
 /** Materiile cu întrebări în jocuri, pe clase (aceleași ca Q.disponibile din jocuri; verificat în test/materii.test.js). */
 export const MATERII_CLASA = {
-  1: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte'],
-  2: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte'],
-  3: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte'],
-  4: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte'],
+  1: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura'],
+  2: ['matematica', 'romana', 'stiinte', 'engleza', 'dezvoltare', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura'],
+  3: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura'],
+  4: ['matematica', 'romana', 'stiinte', 'engleza', 'istorie', 'geografie', 'civica', 'muzica', 'arte', 'rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura'],
 };
+/** Domeniile extracurriculare (nu sunt în programă; nebifate implicit). */
+export const EXTRACURRICULARE = ['rutiera', 'siguranta', 'financiara', 'ecologie', 'online', 'cultura'];
+const eExtra = (m) => EXTRACURRICULARE.includes(m);
 const numePentru = (m, grade) => (m === 'stiinte' && grade <= 2 ? 'Explorarea mediului' : numeMaterie(m));
 
 const cheie = (classId) => `jocuri:alegeri:${classId}`;
@@ -35,7 +38,7 @@ export function alegereLectii(cls, profQuestions) {
   };
   const toate = grade ? MATERII_CLASA[grade] : [];
   const materiiSalvate = (Array.isArray(salvat.materii) ? salvat.materii : []).filter((m) => toate.includes(m));
-  stare.materii = new Set(materiiSalvate.length ? materiiSalvate : toate);
+  stare.materii = new Set(materiiSalvate.length ? materiiSalvate : toate.filter((m) => !eExtra(m)));
   const salveaza = () => localStorage.setItem(cheie(cls.id), JSON.stringify({ ...stare, lectii: [...stare.lectii], materii: [...stare.materii] }));
   const aleClasei = profQuestions.filter((q) => q.grade === grade);
 
@@ -43,7 +46,7 @@ export function alegereLectii(cls, profQuestions) {
   let materieActiva = null;
   const rezumat = h('div', { class: 'lectii-rezumat' });
   const materii = h('div', { class: 'lectii-materii' });
-  const bifeMaterii = h('div', { class: 'lectii-materii' });
+  const bifeMaterii = h('div');
   const continut = h('div', { class: 'lectii-lista' });
 
   const deseneaza = () => {
@@ -71,7 +74,7 @@ export function alegereLectii(cls, profQuestions) {
     materii.replaceChildren(
       ...grupe.map((g) => {
         const n = [...(g.unitati?.values() || [])].flat().filter((l) => stare.lectii.has(l.id)).length;
-        return h('button', { class: `btn btn-sm ${g.subject === materieActiva ? 'btn-primary' : ''}`, onclick: () => ((materieActiva = g.subject), deseneaza()) }, g.nume, n ? ` (${n})` : '');
+        return h('button', { class: `btn btn-sm ${g.subject === materieActiva ? 'btn-primary' : ''}`, title: eExtra(g.subject) ? 'Extracurricular' : null, onclick: () => ((materieActiva = g.subject), deseneaza()) }, eExtra(g.subject) ? '🌟 ' : '', g.nume, n ? ` (${n})` : '');
       }),
     );
     const g = grupe.find((x) => x.subject === materieActiva);
@@ -112,9 +115,7 @@ export function alegereLectii(cls, profQuestions) {
     );
   };
 
-  const deseneazaBife = () =>
-    bifeMaterii.replaceChildren(
-      ...toate.map((m) =>
+  const buton = (m) =>
         h(
           'button',
           {
@@ -130,9 +131,16 @@ export function alegereLectii(cls, profQuestions) {
           },
           stare.materii.has(m) ? '✓ ' : '',
           numePentru(m, grade),
-        ),
+        );
+  const deseneazaBife = () =>
+    bifeMaterii.replaceChildren(
+      h(
+        'div',
+        { class: 'lectii-materii' },
+        ...toate.filter((m) => !eExtra(m)).map(buton),
+        h('button', { class: 'btn btn-sm btn-ghost', onclick: () => ((stare.materii = new Set(toate.filter((m) => !eExtra(m)))), salveaza(), deseneazaBife()) }, 'Toate din programă'),
       ),
-      h('button', { class: 'btn btn-sm btn-ghost', onclick: () => ((stare.materii = new Set(toate)), salveaza(), deseneazaBife()) }, 'Toate'),
+      h('div', { class: 'lectii-materii', style: { marginTop: '6px', alignItems: 'center' } }, h('span', { class: 'muted small', style: { fontWeight: 800 } }, '🌟 Extracurricular:'), ...toate.filter(eExtra).map(buton)),
     );
   deseneazaBife();
 

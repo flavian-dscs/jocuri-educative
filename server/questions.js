@@ -14,6 +14,12 @@ const SUBJECTS = {
   dezvoltare: 'Dezvoltare personală',
   muzica: 'Muzică',
   arte: 'Arte vizuale',
+  rutiera: 'Educație rutieră',
+  siguranta: 'Siguranță și prim ajutor',
+  financiara: 'Educație financiară',
+  ecologie: 'Educație ecologică',
+  online: 'Siguranță online',
+  cultura: 'Cultură generală',
 };
 
 const KINDS = {

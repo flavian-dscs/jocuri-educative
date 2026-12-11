@@ -59,7 +59,7 @@ test('materiile apar la clasele potrivite', () => {
 });
 
 test('cardul „Ce exersăm azi?” arată aceleași materii ca jocurile, la fiecare clasă', async () => {
-  const fisiere = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'materii', 'intrebari'];
+  const fisiere = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'materii', 'intrebari'];
   const ctx = { localStorage: { getItem: () => null, setItem() {} } };
   ctx.window = ctx;
   vm.createContext(ctx);

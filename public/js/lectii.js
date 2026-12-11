@@ -1,5 +1,5 @@
 // Catalogul lecțiilor din programă (același cu cel din jocuri: public/games/shared/lectii*.js).
-const FISIERE = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii'];
+const FISIERE = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular'];
 let incarcare;
 
 function script(src) {
