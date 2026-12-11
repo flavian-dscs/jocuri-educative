@@ -6,6 +6,7 @@ import * as school from './views/school.js';
 import * as classroom from './views/classroom.js';
 import * as album from './views/album.js';
 import * as questions from './views/questions.js';
+import * as raport from './views/raport.js';
 
 const state = { user: null, orgs: [], orgId: null };
 const root = document.getElementById('app');
@@ -28,6 +29,7 @@ const routes = [
   ['/scoala/:orgId/intrebari', questions.questionsPage],
   ['/clasa/:id', classroom.classPage],
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
+  ['/clasa/:id/raport', raport.raportPage],
   ['/elev/:id', classroom.studentPage],
   ['/elev/:id/album', album.albumPage],
   ['/profil', profilePage],

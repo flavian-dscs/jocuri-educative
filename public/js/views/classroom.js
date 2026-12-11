@@ -18,6 +18,9 @@ import {
 import { avatar, TIERS, tierIndex } from '../avatar.js';
 import { studentCell, levelPill, coins, xpBar, classModal } from './school.js';
 import { alegereLectii } from './lectii-alegere.js';
+import { catalogLectii } from '../lectii.js';
+import { numeMaterie, procentBara } from '../materii-nume.js';
+import { titluGrupa, exerseazaLectia } from './raport.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -177,7 +180,7 @@ export async function classPage({ params, refresh }) {
     pageHead(c.name, {
       crumbs: [{ label: d.org.name, href: d.isOrgAdmin ? `/scoala/${d.org.id}/clase` : `/scoala/${d.org.id}/clasele-mele` }, { label: c.name }],
       sub: `Anul școlar ${c.school_year} · ${c.homeroom_title}: ${d.homeroom?.name || 'nealocat'}`,
-      actions: [d.isOrgAdmin ? h('button', { class: 'btn', onclick: editClass }, '✏️ Modifică clasa') : null],
+      actions: [h('button', { class: 'btn btn-primary', onclick: () => go(`/clasa/${c.id}/raport`) }, '📊 Raport: ce le e greu'), d.isOrgAdmin ? h('button', { class: 'btn', onclick: editClass }, '✏️ Modifică clasa') : null],
     }),
     card(
       '▶ Joacă cu clasa',
@@ -265,8 +268,31 @@ export async function classPage({ params, refresh }) {
 }
 
 // ---------- Profilul elevului ----------
+/** Ce îi e greu elevului și ce știe bine (din răspunsurile din jocuri și teme, ultimele 60 de zile). */
+function invatareCard(d, L) {
+  const inv = d.invatare;
+  if (!inv || !inv.total) return null;
+  const rand = (g, greu) =>
+    h(
+      'div',
+      { class: 'greu-item' },
+      h('div', {}, h('div', { class: 'titlu' }, titluGrupa(L, g)), h('div', { class: 'muted small' }, `${numeMaterie(g.subject)} · ${g.total} răspunsuri`)),
+      procentBara(h, Math.round((100 * g.ok) / g.total)),
+      greu && d.class ? h('button', { class: 'btn btn-sm btn-accent', onclick: () => exerseazaLectia(d.class, L?.gaseste(g.lesson) ? g.lesson : null, titluGrupa(L, g), g.subject) }, '▶ Exersează') : h('span'),
+    );
+  return h(
+    'div',
+    { class: 'grid grid-2', style: { marginTop: '16px' } },
+    card(
+      `🎯 Îi e greu la (${inv.procent}% corecte în total)`,
+      inv.greutati.length ? h('div', { class: 'greu-lista' }, inv.greutati.map((g) => rand(g, true))) : h('div', { class: 'empty' }, 'Nicio lecție sub 60% răspunsuri corecte. 👏'),
+    ),
+    card('⭐ Știe bine', inv.puncteForte.length ? h('div', { class: 'greu-lista' }, inv.puncteForte.map((g) => rand(g, false))) : h('div', { class: 'empty' }, 'Apare după mai multe răspunsuri corecte la aceeași lecție.')),
+  );
+}
+
 export async function studentPage({ params, refresh }) {
-  const d = await api.get(`/students/${params.id}`);
+  const [d, L] = await Promise.all([api.get(`/students/${params.id}`), catalogLectii().catch(() => null)]);
   const s = d.student;
   const t = tierIndex(s.level);
   const next = TIERS[t + 1];
@@ -329,6 +355,7 @@ export async function studentPage({ params, refresh }) {
         h('p', { class: 'muted small' }, 'Cont în platformă: ', h('span', { class: 'mono' }, s.username), ' · elevul nu are nevoie de parolă ca să joace.'),
       ),
     ),
+    invatareCard(d, L),
     card(
       'Drumul eroului',
       h(
@@ -537,6 +564,8 @@ export async function playPage({ params }) {
     // ce exersăm: lecțiile alese, nivelul și întrebările profesorilor (citite de shared/materii.js)
     localStorage.setItem('jocuri:mod-intrebari', JSON.stringify(alegere.valori()));
     localStorage.setItem('jocuri:intrebari-profesor', JSON.stringify({ items: profQuestions }));
+    // întrebările greșite de fiecare elev în jocurile trecute revin în duel (după numele din joc)
+    localStorage.setItem('jocuri:reluari', JSON.stringify(Object.fromEntries(res.players.filter((p) => p.reluari?.length).map((p) => [p.name, p.reluari]))));
     const key = settingsKey(game);
     if (key) {
       let saved = {};
@@ -586,7 +615,7 @@ export async function playPage({ params }) {
       const m = e.data;
       if (m?.type === 'jocuri:clasa' && clasa) {
         try {
-          const r = await api.post(`/sessions/${res.session.id}/class-reward`, { student_ids: teams.left.map((s) => s.id), rounds: m.rounds });
+          const r = await api.post(`/sessions/${res.session.id}/class-reward`, { student_ids: teams.left.map((s) => s.id), rounds: m.rounds, answers: Array.isArray(m.answers) ? m.answers : [] });
           const x = r.results[0];
           if (x) showReward(feed, { ...x, name: `Toți cei ${r.results.length} elevi prezenți`, levelUp: false });
           for (const y of r.results.filter((y) => y.levelUp)) showReward(feed, y);
@@ -605,8 +634,8 @@ export async function playPage({ params }) {
       try {
         const r = await api.post(`/sessions/${res.session.id}/results`, {
           winner: m.winner,
-          left: { student_id: left.id, correct: m.scores?.left ?? 0 },
-          right: { student_id: right.id, correct: m.scores?.right ?? 0 },
+          left: { student_id: left.id, correct: m.scores?.left ?? 0, answers: m.answers?.left || [] },
+          right: { student_id: right.id, correct: m.scores?.right ?? 0, answers: m.answers?.right || [] },
         });
         for (const x of r.results) showReward(feed, x);
       } catch (ex) {

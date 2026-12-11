@@ -1,0 +1,21 @@
+// Numele materiilor (cheile din banca de întrebări a jocurilor).
+export const NUME_MATERII = {
+  matematica: 'Matematică',
+  romana: 'Limba română',
+  stiinte: 'Științe',
+  engleza: 'Limba engleză',
+  istorie: 'Istorie',
+  geografie: 'Geografie',
+  civica: 'Educație civică',
+  dezvoltare: 'Dezvoltare personală',
+  muzica: 'Muzică',
+  arte: 'Arte vizuale',
+  logica: 'Logică',
+};
+export const numeMaterie = (k) => NUME_MATERII[k] || k;
+
+/** Procentul de răspunsuri corecte, ca bară colorată. */
+export function procentBara(h, p) {
+  const cls = p >= 80 ? 'good' : p >= 60 ? 'warn' : 'bad';
+  return h('div', { class: `procent ${cls}`, title: `${p}% corecte` }, h('div', { class: 'procent-bara' }, h('i', { style: { width: `${Math.max(3, p)}%` } })), h('b', {}, `${p}%`));
+}

@@ -25,6 +25,7 @@ const {
 } = require('../domain');
 const { GAMES, getGame } = require('../games');
 const { str, int, oneOf, bool } = require('../validate');
+const answers = require('../answers');
 
 const router = express.Router();
 router.use(requireUser);
@@ -206,6 +207,7 @@ router.get('/students/:id', (req, res) => {
     : null;
   res.json({
     student: withProgress(s),
+    invatare: answers.profilElev(s.id),
     class: cls ? { id: cls.id, name: className(cls), grade: cls.grade } : null,
     rights: cls ? classRights(req.user, cls) : { manage: true, access: true },
     history,
@@ -250,6 +252,23 @@ router.delete('/students/:id', (req, res) => {
   res.json({ ok: true });
 });
 
+// ---------- Raportul clasei: ce le e greu elevilor ----------
+router.get('/classes/:id/report', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const days = [7, 30, 90, 0].includes(Number(req.query.zile)) ? Number(req.query.zile) : 30;
+  const r = answers.raport(cls.id, days);
+  const names = new Map(classStudents(cls.id).map((s) => [s.id, s]));
+  r.elevi = r.elevi
+    .filter((e) => names.has(e.student_id))
+    .map((e) => {
+      const s = names.get(e.student_id);
+      return { ...e, first_name: s.first_name, last_name: s.last_name, gender: s.gender, level: s.level };
+    })
+    .sort((a, b) => a.procent - b.procent);
+  res.json({ class: { id: cls.id, name: className(cls), grade: cls.grade }, ...r });
+});
+
 // ---------- Jocuri ----------
 router.get('/games', (_req, res) => res.json({ games: GAMES }));
 
@@ -269,6 +288,7 @@ router.post('/classes/:id/sessions', (req, res) => {
     game.id,
   );
   const names = displayNames(students);
+  const reluari = answers.deReluat(cls.id);
   log(req.user.id, cls.org_id, 'joc pornit', { joc: game.title, clasa: className(cls) });
   res.status(201).json({
     session: { id: Number(r.lastInsertRowid), game_id: game.id },
@@ -281,6 +301,8 @@ router.post('/classes/:id/sessions', (req, res) => {
       level: s.level,
       xp: s.xp,
       coins: s.coins,
+      // întrebările greșite recent: revin în joc, ca elevul să le fixeze
+      reluari: reluari.get(s.id) || [],
     })),
   });
 });
@@ -320,6 +342,7 @@ router.post('/sessions/:id/results', (req, res) => {
         reward.coins,
       );
       run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', reward.xp, reward.coins, student.id);
+      answers.salveaza({ orgId: gs.org_id, classId: gs.class_id, studentId: student.id, sessionId: gs.id }, body[side]?.answers);
       const before = progress(student.xp);
       const after = progress(student.xp + reward.xp);
       return {
@@ -354,6 +377,7 @@ router.post('/sessions/:id/class-reward', (req, res) => {
     if (!s) throw new HttpError(400, 'Elevul nu face parte din clasă.');
     return s;
   });
+  answers.salveaza({ orgId: gs.org_id, classId: gs.class_id, sessionId: gs.id }, body.answers);
   const out = tx(() =>
     students.map((student) => {
       run('INSERT INTO game_results (session_id, student_id, correct, won, xp, coins) VALUES (?, ?, 0, 0, ?, ?)', gs.id, student.id, reward.xp, reward.coins);

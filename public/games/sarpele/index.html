@@ -144,6 +144,7 @@
           return shuffle(toate);
         }
 
+        const notate = new WeakSet();
         function intrebareNoua() {
           ex = ctx.intrebare(side);
           tablita.ex = ex;
@@ -177,6 +178,8 @@
           else sarpe.pop();
           const f = fructe.find((q) => q.x === cap[0] && q.y === cap[1]);
           if (f) {
+            // primul fruct mâncat la o întrebare e răspunsul elevului (pentru raportul învățătorului)
+            if (!notate.has(ex)) (notate.add(ex), ctx.noteaza(ex, f.i === ex.correctIndex, side));
             if (f.i === ex.correctIndex) {
               s.puncte++;
               crestere++;

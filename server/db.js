@@ -169,6 +169,60 @@ CREATE TABLE IF NOT EXISTS activity_log (
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 
+-- fiecare răspuns dat într-un joc sau la o temă (pentru raportul învățătorului și repetarea greșelilor)
+CREATE TABLE IF NOT EXISTS answers (
+  id          INTEGER PRIMARY KEY,
+  org_id      INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  class_id    INTEGER REFERENCES classes(id) ON DELETE CASCADE,
+  student_id  INTEGER REFERENCES students(id) ON DELETE CASCADE,
+  session_id  INTEGER REFERENCES game_sessions(id) ON DELETE SET NULL,
+  homework_id INTEGER REFERENCES homework(id) ON DELETE SET NULL,
+  subject     TEXT NOT NULL,
+  topic       TEXT,
+  lesson      TEXT,
+  cheie       TEXT NOT NULL,
+  prompt      TEXT NOT NULL,
+  answer      TEXT NOT NULL DEFAULT '',
+  correct     INTEGER NOT NULL DEFAULT 0,
+  exercise    TEXT,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- teme pentru acasă: elevii le deschid cu un link, fără cont
+CREATE TABLE IF NOT EXISTS homework (
+  id         INTEGER PRIMARY KEY,
+  org_id     INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  class_id   INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  code       TEXT NOT NULL UNIQUE,
+  title      TEXT NOT NULL,
+  grade      INTEGER NOT NULL,
+  lessons    TEXT NOT NULL DEFAULT '[]',
+  subjects   TEXT NOT NULL DEFAULT '[]',
+  level      TEXT NOT NULL DEFAULT 'normal',
+  count      INTEGER NOT NULL DEFAULT 10,
+  due_on     TEXT,
+  active     INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS homework_results (
+  homework_id  INTEGER NOT NULL REFERENCES homework(id) ON DELETE CASCADE,
+  student_id   INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  correct      INTEGER NOT NULL DEFAULT 0,
+  total        INTEGER NOT NULL DEFAULT 0,
+  best_correct INTEGER NOT NULL DEFAULT 0,
+  attempts     INTEGER NOT NULL DEFAULT 0,
+  xp           INTEGER NOT NULL DEFAULT 0,
+  coins        INTEGER NOT NULL DEFAULT 0,
+  first_at     TEXT NOT NULL DEFAULT (datetime('now')),
+  last_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (homework_id, student_id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_answers_class ON answers(class_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_answers_student ON answers(student_id, cheie);
+CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_licenses_org ON licenses(org_id);
 CREATE INDEX IF NOT EXISTS idx_members_user ON org_members(user_id);
 CREATE INDEX IF NOT EXISTS idx_classes_org ON classes(org_id);
@@ -189,6 +243,9 @@ function open(file = DB_FILE) {
   db.exec(SCHEMA);
   // bazele create înainte de coloana „lesson” (lecția din programă) o primesc acum
   if (!db.prepare('PRAGMA table_info(questions)').all().some((c) => c.name === 'lesson')) db.exec('ALTER TABLE questions ADD COLUMN lesson TEXT');
+  // linkul secret prin care părinții văd progresul copilului
+  if (!db.prepare('PRAGMA table_info(students)').all().some((c) => c.name === 'parent_token')) db.exec('ALTER TABLE students ADD COLUMN parent_token TEXT');
+  db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_parent ON students(parent_token)');
   return db;
 }
 

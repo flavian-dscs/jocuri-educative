@@ -308,3 +308,21 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .mod-opt.on { border-color: var(--primary); background: var(--info-bg); }
 .team-col.unu-la-unu { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
 .team-col.unu-la-unu select { max-width: 260px; font-weight: 800; }
+
+/* raportul clasei */
+.procent { display: flex; align-items: center; gap: 8px; min-width: 120px; }
+.procent-bara { flex: 1; height: 10px; border-radius: 99px; background: #eef0f4; overflow: hidden; }
+.procent-bara i { display: block; height: 100%; border-radius: 99px; background: var(--good); }
+.procent.warn .procent-bara i { background: #f59e0b; }
+.procent.bad .procent-bara i { background: #ef4444; }
+.procent b { min-width: 3.2em; text-align: right; }
+.raport-perioada { display: flex; gap: 6px; flex-wrap: wrap; }
+.greu-lista { display: grid; gap: 10px; }
+.greu-item { display: grid; grid-template-columns: 1fr minmax(140px, 220px) auto; gap: 12px; align-items: center; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.greu-item .titlu { font-weight: 800; }
+@media (max-width: 700px) { .greu-item { grid-template-columns: 1fr; } }
+.chip-mic { display: inline-block; padding: 1px 8px; margin: 2px 4px 2px 0; border-radius: 99px; font-size: .78rem; font-weight: 700; background: var(--bad-bg); color: var(--bad); }
+.chip-mic.bun { background: var(--good-bg); color: var(--good); }
+.joc-alege { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.grid-2 .greu-item { grid-template-columns: minmax(0, 1fr) 110px auto; }
+.grid-2 .greu-item .procent { min-width: 0; }

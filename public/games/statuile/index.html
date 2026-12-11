@@ -98,7 +98,7 @@
       function intrebare() {
         const ex = ctx.intrebare();
         const cuPoze = { ...ex, choices: ex.choices.map((c, i) => `${POZE[i][0]} ${c}`) };
-        const nod = ctx.raspunsuri(cuPoze, { simplu: true }); // statuile: o poză pentru fiecare variantă, fără potrivire
+        const nod = ctx.raspunsuri(cuPoze, { simplu: true, nuNota: true }); // statuile: o poză pentru fiecare variantă, fără potrivire; răspunsul e al clasei, nu se notează
         const cron = el('i');
         scena.replaceChildren(
           el('div', { class: 'indicatie' }, '🗿 Înghețați în poza răspunsului corect!'),

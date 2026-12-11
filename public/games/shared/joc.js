@@ -83,6 +83,76 @@
     if (f) (e.preventDefault(), f());
   });
 
+  // ---------- citire cu voce tare (pentru cei mici, care încă silabisesc) ----------
+  const VOCE = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  /** Textul de rostit: fără emoji, cu semnele de calcul spuse în cuvinte. */
+  function vorbit(t) {
+    return String(t ?? '')
+      .replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]/gu, ' ')
+      .replace(/(\d)\s*[x×·]\s*(?=\d)/g, '$1 ori ')
+      .replace(/(\d)\s*:\s*(?=\d)/g, '$1 împărțit la ')
+      .replace(/\+/g, ' plus ')
+      .replace(/([\d?])\s*[-−–]\s*(?=[\d?])/g, '$1 minus ')
+      .replace(/=/g, ' egal ')
+      .replace(/(^|[\s(])\?(?=[\s)]|$)/g, '$1 cât ')
+      .replace(/_{2,}|…|\.{3}/g, ' ... ')
+      .replace(/[«»„”"]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+  const DIACRITICE = /[ăâîșțşţ]/i;
+  function voce(lang) {
+    const v = speechSynthesis.getVoices();
+    const l = lang.toLowerCase();
+    return v.find((x) => x.lang.replace('_', '-').toLowerCase() === l) || v.find((x) => x.lang.toLowerCase().startsWith(l.slice(0, 2)));
+  }
+  if (VOCE) speechSynthesis.getVoices();
+  const opresteVocea = () => VOCE && speechSynthesis.cancel();
+  /** Citește întrebarea și variantele. La engleză, variantele în engleză se citesc cu voce englezească. */
+  function citesteCuVoce(ex) {
+    if (!VOCE || !ex) return;
+    opresteVocea();
+    const parti = [];
+    const spune = (t, lang = 'ro-RO') => {
+      const v = vorbit(t);
+      if (v) parti.push([v, lang]);
+    };
+    const limba = (lista) => (ex.subject === 'engleza' && !lista.some((c) => DIACRITICE.test(c)) ? 'en-GB' : 'ro-RO');
+    const P = ex.potrivire;
+    if (P) {
+      spune(P.enunt);
+      P.perechi.forEach((p) => spune(p[0], limba(P.perechi.map((x) => x[0]))));
+    } else {
+      if (ex.visual) spune(ex.visual);
+      spune(ex.prompt);
+      const lang = limba(ex.choices || []);
+      (ex.choices || []).forEach((c) => spune(c, lang));
+    }
+    for (const [t, lang] of parti) {
+      const u = new SpeechSynthesisUtterance(t);
+      u.lang = lang;
+      u.rate = 0.9;
+      const v = voce(lang);
+      if (v) u.voice = v;
+      speechSynthesis.speak(u);
+    }
+  }
+  const butonCitire = (ex) =>
+    VOCE ? el('button', { class: 'citeste', type: 'button', title: 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), citesteCuVoce(ex)) }, '🔊') : null;
+
+  // „ecran mare”: textul întrebărilor mai mare, pentru tabla interactivă văzută din fundul clasei
+  const ecranMare = () => localStorage.getItem('jocuri:ecran-mare') === '1';
+  document.documentElement.classList.toggle('mare', ecranMare());
+  function butonEcranMare() {
+    const b = el('button', { class: `btn-mic ${ecranMare() ? 'activ' : ''}`, title: 'Ecran mare: litere mai mari pentru toată clasa' }, '🔍');
+    b.onclick = () => {
+      localStorage.setItem('jocuri:ecran-mare', ecranMare() ? '0' : '1');
+      document.documentElement.classList.toggle('mare', ecranMare());
+      b.classList.toggle('activ', ecranMare());
+    };
+    return b;
+  }
+
   // ---------- setări ----------
   function citeste() {
     try {
@@ -173,6 +243,7 @@
       if (gata) return;
       gata = true;
       elibereaza();
+      opresteVocea();
       evidentiaza();
       nod.classList.add('raspuns-dat');
       const expl = ex.explicatie || (!corect && greseli ? `Ai avut ${greseli === 1 ? 'o greșeală' : `${greseli} greșeli`}. Uită-te la perechile corecte!` : null);
@@ -183,6 +254,8 @@
       'div',
       { class: 'intrebare potrivire' },
       el('div', { class: 'materie' }, [Q.nume[ex.subject], ex.topic].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ')),
+      butonCitire(ex),
+      ex.revine ? el('div', { class: 'revine' }, '🔁 Revine o întrebare greșită') : null,
       el('div', { class: `enunt ${promptLung(P.enunt)}` }, '🔗 ', P.enunt),
       el(
         'div',
@@ -223,6 +296,7 @@
       if (gata || nod.classList.contains('blocat')) return;
       gata = true;
       elibereaza();
+      opresteVocea();
       const corect = i === ex.correctIndex;
       butoane[ex.correctIndex].classList.add('corect');
       if (!corect && i >= 0) butoane[i].classList.add('gresit');
@@ -237,6 +311,8 @@
       'div',
       { class: 'intrebare' },
       el('div', { class: 'materie' }, [Q.nume[ex.subject], ex.topic].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ')),
+      butonCitire(ex),
+      ex.revine ? el('div', { class: 'revine' }, '🔁 Revine o întrebare greșită') : null,
       ex.visual ? el('div', { class: 'vizual' }, ex.visual) : null,
       el('div', { class: `enunt ${promptLung(ex.prompt)}` }, ex.prompt),
       el('div', { class: `variante n${butoane.length}` }, butoane),
@@ -245,6 +321,57 @@
     nod.expira = () => alege(-1); // timpul a expirat: arată răspunsul corect
     nod.elibereaza = elibereaza;
     return nod;
+  }
+
+  // ---------- jurnalul răspunsurilor și repetarea întrebărilor greșite ----------
+  /** Exercițiul, doar cu ce trebuie ca să poată reveni într-un joc viitor. */
+  function compact(ex) {
+    const o = { subject: ex.subject, topic: ex.topic, prompt: ex.prompt, choices: ex.choices, correctIndex: ex.correctIndex };
+    for (const k of ['visual', 'explicatie', 'lectie', 'potrivire']) if (ex[k]) o[k] = ex[k];
+    return o;
+  }
+  function inregistrare(ex, corect) {
+    const P = ex.potrivire;
+    const prompt = P ? `${P.enunt} ${P.perechi.map((p) => p[0]).join(', ')}` : ex.visual ? `${ex.visual} · ${ex.prompt}` : ex.prompt;
+    const answer = P ? P.perechi.map((p) => `${p[0]} = ${p[1]}`).join('; ') : ex.choices[ex.correctIndex];
+    return { subject: ex.subject, topic: ex.topic, lesson: ex.lectie, prompt, answer, correct: !!corect, ...(corect ? {} : { ex: compact(ex) }) };
+  }
+  /** O copie a întrebării greșite, cu variantele amestecate altfel. */
+  function reia(ex) {
+    const c = { ...ex, revine: (ex.revine || 0) + 1 };
+    if (Array.isArray(ex.choices)) {
+      const ord = shuffle(ex.choices.map((_, i) => i));
+      c.choices = ord.map((i) => ex.choices[i]);
+      c.correctIndex = ord.indexOf(ex.correctIndex);
+    }
+    return c;
+  }
+  /**
+   * Întrebările greșite de elev în jocurile trecute (scrise de platformă în „jocuri:reluari”, după numele afișat):
+   * revin la începutul duelului, cel mult 3, doar din lecțiile sau materiile alese acum.
+   */
+  const reluateDeja = new Set();
+  function reluariPentru(numeElev, subjects) {
+    let toate;
+    try {
+      toate = JSON.parse(localStorage.getItem('jocuri:reluari') || '{}') || {};
+    } catch {
+      return [];
+    }
+    const lista = Array.isArray(toate[numeElev]) ? toate[numeElev] : [];
+    const c = MAT.config?.() || {};
+    const cheie = (ex) => `${numeElev}|${ex.prompt}|${ex.choices[ex.correctIndex]}`;
+    const bune = lista.filter(
+      (ex) =>
+        ex &&
+        Array.isArray(ex.choices) &&
+        ex.choices.length > 1 &&
+        !reluateDeja.has(cheie(ex)) &&
+        (c.lectii?.length ? c.lectii.includes(ex.lectie) : subjects.includes(ex.subject)),
+    );
+    return shuffle(bune)
+      .slice(0, 3)
+      .map((ex, i) => (reluateDeja.add(cheie(ex)), { ex: reia({ ...ex, revine: 0 }), la: 2 + i * 3 }));
   }
 
   // ---------- aplicația ----------
@@ -267,18 +394,38 @@
       timere.forEach((t) => (clearTimeout(t), clearInterval(t)));
       timere = [];
       taste.clear();
+      opresteVocea();
     }
 
     function bara(extra) {
       const btnSunet = el('button', { class: 'btn-mic', title: 'Sunet', onclick: () => ((sunetPornit = !sunetPornit), localStorage.setItem('jocuri:sunet', sunetPornit ? '1' : '0'), (btnSunet.textContent = sunetPornit ? '🔊' : '🔇')) }, sunetPornit ? '🔊' : '🔇');
       const btnEcran = el('button', { class: 'btn-mic', title: 'Ecran complet', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()) }, '⛶');
-      return el('header', { class: 'bara' }, el('div', { class: 'titlu' }, `${joc.icon} ${joc.titlu}`), el('div', { class: 'bara-dreapta' }, extra, btnSunet, btnEcran));
+      // citirea automată: doar când întrebarea e una singură pe ecran (nu pe ecranul împărțit)
+      const btnCitire =
+        VOCE && (joc.ecran === 'comun' || joc.mod === 'clasa')
+          ? el('button', {
+              class: `btn-mic ${citireAuto() ? 'activ' : ''}`,
+              title: 'Citește automat fiecare întrebare cu voce tare',
+              onclick: (e) => {
+                localStorage.setItem('jocuri:citire', citireAuto() ? '0' : '1');
+                e.currentTarget.classList.toggle('activ', citireAuto());
+                if (!citireAuto()) opresteVocea();
+              },
+            }, '📢')
+          : null;
+      return el('header', { class: 'bara' }, el('div', { class: 'titlu' }, `${joc.icon} ${joc.titlu}`), el('div', { class: 'bara-dreapta' }, extra, btnCitire, butonEcranMare(), btnSunet, btnEcran));
     }
 
     function arata(...noduri) {
       opresteTot();
       root.replaceChildren(...noduri);
     }
+
+    // citirea automată e pornită implicit la clasa I
+    const citireAuto = () => {
+      const v = localStorage.getItem('jocuri:citire');
+      return v ? v === '1' : setari.grade === 1;
+    };
 
     const jucatori = (side) => {
       const t = setari.teams[side];
@@ -391,6 +538,19 @@
       // la recapitulare, elevii au mai mult timp de gândire și de citit explicațiile
       const factor = MAT.config?.().nivel === 'recapitulare' ? 1.5 : 1;
       let terminat = false;
+      // jurnalul răspunsurilor (pentru raportul învățătorului) și întrebările greșite care revin
+      const jurnal = { left: [], right: [], clasa: [] };
+      const latura = new WeakMap();
+      const numar = { left: 0, right: 0, comun: 0 };
+      const coada = joc.mod === 'clasa' ? { left: [], right: [], comun: [] } : { left: reluariPentru(nume.left, setari.subjects), right: reluariPentru(nume.right, setari.subjects), comun: [] };
+      function noteaza(ex, corect, side) {
+        if (terminat || !ex) return;
+        const lista = side ? jurnal[side] : jurnal.clasa;
+        if (lista.length < 120) lista.push(inregistrare(ex, corect));
+        // o întrebare greșită revine după alte 3 (de cel mult două ori)
+        const k = side || 'comun';
+        if (!corect && (ex.revine || 0) < 2 && ex.choices?.length > 1) coada[k].push({ ex: reia(ex), la: numar[k] + 3 });
+      }
       arata(
         bara(joc.mod === 'clasa' ? el('button', { class: 'btn-mic', onclick: () => ctx.sfarsit({ runde: ctx.rundeJucate || 0 }) }, '🏁 Încheie jocul') : el('button', { class: 'btn-mic', onclick: () => confirm('Oprești duelul? Rezultatul nu se va salva.') && ecranLobby() }, '✖ Oprește duelul')),
         zona,
@@ -404,8 +564,34 @@
         stanga: { side: 'left', nume: nume.left, echipa: setari.teams.left.name },
         dreapta: { side: 'right', nume: nume.right, echipa: setari.teams.right.name },
         jucator: (side) => (side === 'left' ? ctx.stanga : ctx.dreapta),
-        intrebare: (side) => (side ? generatoare[side] : comun).next(),
-        raspunsuri,
+        intrebare(side) {
+          const k = side || 'comun';
+          numar[k]++;
+          const i = coada[k].findIndex((r) => r.la <= numar[k]);
+          const ex = i >= 0 ? coada[k].splice(i, 1)[0].ex : (side ? generatoare[side] : comun).next();
+          if (side) latura.set(ex, side);
+          return ex;
+        },
+        /** Afișează întrebarea și notează răspunsul (al cui e: după jumătatea de ecran sau tastele ei). */
+        raspunsuri(ex, opts = {}) {
+          const baza = opts.sursa || ex;
+          let side = latura.get(baza);
+          if (!side && joc.ecran !== 'comun' && opts.taste) side = opts.taste[0] === '7' ? 'right' : opts.taste[0] === '1' ? 'left' : undefined;
+          const nod = raspunsuri(ex, {
+            ...opts,
+            onRaspuns(corect, i) {
+              if (!opts.nuNota) noteaza(baza, corect, side);
+              return opts.onRaspuns?.(corect, i);
+            },
+          });
+          if (citireAuto() && (joc.ecran === 'comun' || joc.mod === 'clasa')) {
+            timere.push(setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && !nod.classList.contains('blocat') && citesteCuVoce(ex), 350));
+          }
+          return nod;
+        },
+        /** Pentru jocurile care nu folosesc ctx.raspunsuri (ex. Șarpele): notează un răspuns. */
+        noteaza: (ex, corect, side) => noteaza(ex, corect, side || latura.get(ex)),
+        citeste: citesteCuVoce,
         tasteFor: (side) => (side === 'right' ? ['7', '8', '9', '0'] : ['1', '2', '3', '4']),
         factor,
         // exercițiile de potrivire primesc de două ori mai mult timp
@@ -415,16 +601,16 @@
         sfarsit(r) {
           if (terminat) return;
           terminat = true;
-          joc.mod === 'clasa' ? rezultatClasa(r) : rezultat(nume, r);
+          joc.mod === 'clasa' ? rezultatClasa(r, jurnal.clasa) : rezultat(nume, r, jurnal);
         },
       };
       curata = joc.meci(ctx) || null;
     }
 
     // joc cu toată clasa: nu există câștigători, toți elevii prezenți primesc recompensa de participare
-    function rezultatClasa({ runde = 0, mesaj }) {
+    function rezultatClasa({ runde = 0, mesaj }, answers = []) {
       try {
-        if (window.parent !== window && runde > 0) window.parent.postMessage({ type: 'jocuri:clasa', game: joc.id, rounds: runde }, location.origin);
+        if (window.parent !== window && runde > 0) window.parent.postMessage({ type: 'jocuri:clasa', game: joc.id, rounds: runde, answers }, location.origin);
       } catch {}
       if (runde > 0) sunet.victorie();
       const overlay = el(
@@ -444,14 +630,14 @@
       if (runde > 0) confetti(overlay);
     }
 
-    function rezultat(nume, { winner, scores, mesaj }) {
+    function rezultat(nume, { winner, scores, mesaj }, jurnal = { left: [], right: [] }) {
       const w = SIDES.includes(winner) ? winner : 'egal';
       const sc = { left: Math.max(0, Math.round(scores?.left || 0)), right: Math.max(0, Math.round(scores?.right || 0)) };
       if (w !== 'egal') victorii[w]++;
       for (const s of SIDES) ordine[s]++;
       istoric.unshift(`${nume.left} (${sc.left}) – ${nume.right} (${sc.right}) · ${w === 'egal' ? 'egalitate' : `a câștigat ${nume[w]}`}`);
       try {
-        if (window.parent !== window) window.parent.postMessage({ type: 'jocuri:duel', game: joc.id, players: nume, winner: w, scores: sc }, location.origin);
+        if (window.parent !== window) window.parent.postMessage({ type: 'jocuri:duel', game: joc.id, players: nume, winner: w, scores: sc, answers: { left: jurnal.left, right: jurnal.right } }, location.origin);
       } catch {}
       w === 'egal' ? sunet.pas() : sunet.victorie();
       const overlay = el(
@@ -492,5 +678,5 @@
     }
   }
 
-  window.Joc = { porneste, el, sunet, raspunsuri, shuffle, ton };
+  window.Joc = { porneste, el, sunet, raspunsuri, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia };
 })();
