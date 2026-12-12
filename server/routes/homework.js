@@ -642,6 +642,7 @@ pub.get('/parinte/:token', (req, res) => {
   const ziAzi = Z.ziRo();
   const zile = Z.zileFacute([s.id], ziAzi).get(s.id);
   res.json({
+    saptamana: cls ? require('./saptamana').pentruParinti(cls, s) : null,
     zi: cls ? { link: `/zi/p/${Z.tokenElev(s)}`, serie: Z.serie(zile, ziAzi), azi: zile.has(ziAzi), deScoala: Z.deScoala(ziAzi), facute: zile.size } : null,
     student: { first_name: s.first_name, gender: s.gender, level: elev.level, rank: elev.rank, xp: s.xp, coins: s.coins, levelXp: elev.levelXp, levelSize: elev.levelSize },
     class: cls ? { name: className(cls), school: one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name } : null,

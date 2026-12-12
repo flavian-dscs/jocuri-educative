@@ -67,6 +67,7 @@ function createApp() {
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/questions'));
   app.use('/api', zi.prof);
+  app.use('/api', require('./routes/saptamana').prof);
   app.use('/api', teme.prof);
 
   app.use('/api', (_req, _res) => {

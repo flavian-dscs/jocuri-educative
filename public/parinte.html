@@ -24,6 +24,11 @@
   .p-nota { color: var(--muted); font-size: .85rem; text-align: center; }
 .p-buton { display: inline-block; background: #f97316; color: #fff; font-weight: 900; padding: 10px 18px; border-radius: 14px; text-decoration: none; margin-top: 4px; }
 .p-zi { border: 2px solid #fed7aa; }
+.p-sapt { border: 2px solid #bfdbfe; }
+.p-nota { text-align: left; background: #eff6ff; border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; }
+.p-nota p { margin: 4px 0 0; }
+.p-mic { margin-left: 8px; border: 1px solid #cbd5e1; background: #fff; border-radius: 10px; padding: 2px 10px; font: inherit; font-size: .85em; cursor: pointer; }
+.p-ascuns { font-weight: 800; color: #15803d; }
 </style>
 </head>
 <body>
@@ -38,6 +43,12 @@ const app = document.getElementById('app');
 const token = location.pathname.split('/')[2] || '';
 const zi = (s) => new Date(s.replace(' ', 'T') + (s.length > 10 ? 'Z' : 'T12:00')).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long' });
 
+const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
+function interval(de, pana) {
+  const [a, b] = [new Date(`${de}T12:00`), new Date(`${pana}T12:00`)];
+  return a.getMonth() === b.getMonth() ? `${a.getDate()}–${b.getDate()} ${LUNI[b.getMonth()]}` : `${a.getDate()} ${LUNI[a.getMonth()]} – ${b.getDate()} ${LUNI[b.getMonth()]}`;
+}
+
 try {
   const r = await fetch(`/api/parinte/${encodeURIComponent(token)}`);
   const d = await r.json();
@@ -49,6 +60,26 @@ try {
   const lec = (lista, gol) =>
     lista.length ? lista.map((g) => h('div', { class: 'p-rand' }, h('div', {}, h('b', {}, titlu(g)), h('div', { class: 'muted small' }, numeMaterie(g.subject))), procentBara(h, g.procent))) : h('p', { class: 'muted' }, gol);
   document.title = `${s.first_name} – Pagina părinților`;
+  /** Raportul săptămânii (apare vinerea la 15:00). */
+  function raportSapt(d) {
+    const r = d.saptamana;
+    if (!r) return null;
+    const rand = (ic, eticheta, ...cont) => h('div', { class: 'p-rand' }, h('div', {}, h('b', {}, ic, ' ', eticheta), h('div', { class: 'small' }, ...cont)));
+    const facute = r.teme.filter((t) => t.facuta).length;
+    const raspuns = h('span', { class: 'p-ascuns' }, ` Răspuns: ${r.intreaba?.answer ?? ''}`);
+    return h('section', { class: 'p-card p-sapt' },
+      h('h2', {}, `📬 Săptămâna ${interval(r.week, r.pana)}`),
+      r.nota_clasa || r.nota_elev ? h('div', { class: 'p-nota' }, h('b', {}, '✏️ De la învățător'), r.nota_elev ? h('p', {}, r.nota_elev) : null, r.nota_clasa ? h('p', {}, r.nota_clasa) : null) : null,
+      rand('🔥', 'Provocarea zilei', `${r.provocare.zile} din ${r.provocare.din} zile`, r.provocare.serie > 1 ? ` · seria: ${r.provocare.serie} zile la rând` : ''),
+      r.teme.length ? rand('📝', 'Teme', `${facute} din ${r.teme.length} făcute`, ...r.teme.map((t) => h('div', { class: 'muted' }, t.facuta ? '✅ ' : '⬜ ', t.title, t.facuta && t.total ? ` (${t.corecte} / ${t.total})` : ''))) : null,
+      r.lectii.length ? rand('📚', 'Am lucrat la școală', r.lectii.map((l) => L?.gaseste(l)?.titlu).filter(Boolean).join(', ')) : null,
+      r.bine.length ? rand('⭐', 'Îi merge bine', r.bine.map(titlu).join(', ')) : null,
+      r.exersat.length ? rand('🎯', 'Merită exersat acasă', r.exersat.map(titlu).join(', '), d.zi ? h('div', {}, h('a', { class: 'p-buton', href: d.zi.link, style: { marginTop: '6px' } }, '▶ Exersează')) : null) : null,
+      r.comparatie ? rand('✓', 'Răspunsuri corecte săptămâna aceasta', `${r.comparatie.elev}% (media clasei: ${r.comparatie.clasa}%)`) : null,
+      r.intreaba ? rand('💬', s.gender === 'F' ? 'Întrebați-o acasă' : 'Întrebați-l acasă', `„${r.intreaba.prompt}”`, h('button', { class: 'p-mic', onclick: (e) => (e.currentTarget.replaceWith(raspuns.cloneNode(true))) }, 'Vezi răspunsul')) : null,
+      !r.raspunsuri && !r.provocare.zile && !r.teme.length ? h('p', { class: 'muted' }, 'Săptămâna aceasta nu avem încă răspunsuri de la copil.') : null,
+    );
+  }
   app.replaceChildren(
     h(
       'section',
@@ -71,6 +102,7 @@ try {
       h('div', { class: 'p-tile' }, h('span', {}, 'XP'), h('b', {}, s.xp)),
       h('div', { class: 'p-tile' }, h('span', {}, 'Albumul'), h('b', {}, `📒 ${d.album.lipite} / ${d.album.total}`)),
     ),
+    raportSapt(d),
     d.zi
       ? h('section', { class: 'p-card p-zi' },
           h('h2', {}, '🔥 Provocarea zilei'),

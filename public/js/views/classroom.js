@@ -26,6 +26,7 @@ import { biletCard } from './bilet.js';
 import { fisaCard } from './fisa.js';
 import { recapCard } from './recap.js';
 import { ziCard } from './zi.js';
+import { saptamanaCard } from './saptamana.js';
 import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune } from '../outbox.js';
 
 function go(path) {
@@ -197,6 +198,7 @@ export async function classPage({ params, refresh }) {
     fisaCard(c, licenseOk),
     temeCard(c, licenseOk),
     ziCard(c, licenseOk),
+    saptamanaCard(c),
     card(
       `Elevii clasei (${d.students.length})`,
       d.students.length

@@ -244,6 +244,19 @@ Fiecare elev are un album cu 6 pagini a câte 10 abțibilduri: eroi și domnitor
   - **Seria 🔥** numără zilele de școală la rând; weekendul nu o strică. Recompensa (XP și bănuți) se primește o dată pe zi; la 5, 10, 20, 30, 50 și 100 de zile la rând, copilul primește un plic cu abțibilduri.
   - Învățătorul vede cine a făcut provocarea azi, seria fiecăruia și ultimele 5 zile de școală. Directorul alege, în **⚙️ Setările școlii**, dacă elevii văd seriile colegilor (implicit, da).
 
+## Raportul săptămânal pentru părinți
+
+- Pe pagina clasei, cardul **📬 Raportul săptămânal pentru părinți**. Raportul apare singur vinerea, de la ora 15:00, pe pagina părinților și rămâne acolo până vinerea următoare.
+- Raportul fiecărui copil cuprinde:
+  - 🔥 câte zile a făcut provocarea zilei;
+  - 📝 temele săptămânii (făcute / de făcut);
+  - 📚 lecțiile lucrate în clasă;
+  - ⭐ ce îi merge bine și 🎯 ce merită exersat acasă, cu buton „Exersează”;
+  - 💬 „Întrebați-l acasă”: o întrebare din lecția săptămânii;
+  - mesajele învățătorului.
+- Învățătorul scrie un mesaj pentru toată clasa și, dacă vrea, câte unul pentru fiecare copil. Tot el alege dacă părinții văd și media clasei (implicit, nu).
+- Pentru fiecare copil, **📋 WhatsApp** copiază un mesaj gata de trimis (cu linkul paginii părinților), iar **💬 Deschide WhatsApp** îl deschide direct. Cu ◀ ▶ se văd și săptămânile trecute.
+
 ## Pagina părinților
 
 - Pe pagina elevului, butonul **👪 Link pentru părinți** generează un link privat (`/parinte/...`).

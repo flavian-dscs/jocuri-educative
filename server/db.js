@@ -246,6 +246,15 @@ CREATE TABLE IF NOT EXISTS daily (
   PRIMARY KEY (student_id, day)
 );
 
+-- raportul săptămânal pentru părinți: mesajul învățătorului (student_id 0 = pentru toată clasa)
+CREATE TABLE IF NOT EXISTS weekly_notes (
+  class_id   INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+  week       TEXT NOT NULL,
+  student_id INTEGER NOT NULL DEFAULT 0,
+  text       TEXT NOT NULL DEFAULT '',
+  PRIMARY KEY (class_id, week, student_id)
+);
+
 CREATE INDEX IF NOT EXISTS idx_answers_class ON answers(class_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_answers_student ON answers(student_id, cheie);
 CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, created_at);
@@ -294,6 +303,7 @@ function open(file = DB_FILE) {
     ['zi_week', 'TEXT'],
   ]) if (!cl.includes(c)) db.exec(`ALTER TABLE classes ADD COLUMN ${c} ${def}`);
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_classes_zi ON classes(zi_code)');
+  if (!coloane('classes').includes('rap_comparatie')) db.exec('ALTER TABLE classes ADD COLUMN rap_comparatie INTEGER NOT NULL DEFAULT 0');
   if (!coloane('students').includes('zi_token')) db.exec('ALTER TABLE students ADD COLUMN zi_token TEXT');
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_zi ON students(zi_token)');
   if (!coloane('organizations').includes('zi_clasament')) db.exec('ALTER TABLE organizations ADD COLUMN zi_clasament INTEGER NOT NULL DEFAULT 1');
