@@ -62,6 +62,23 @@
   .biletel .q { margin-top: 6px; }
   .biletel .opt { display: inline-block; margin-right: 10px; }
   .biletel .cerc { display: inline-block; width: 1.4em; height: 1.4em; border: 1.5px solid #000; border-radius: 50%; text-align: center; line-height: 1.3em; font-weight: 800; margin-right: 3px; }
+  /* fișa de lucru */
+  .fisa-pagina { background: #fff; color: #000; padding: 14px 18px; font-size: 14px; line-height: 1.45; break-after: page; max-width: 210mm; margin: 0 auto 14px; box-shadow: 0 1px 6px rgba(0,0,0,.15); }
+  .fisa-pagina:last-child { break-after: auto; }
+  .fisa-sus { display: flex; justify-content: space-between; color: #555; font-size: 11px; }
+  .fisa-pagina h2 { font-size: 18px; margin: 4px 0 6px; }
+  .fisa-linie { display: flex; gap: 18px; flex-wrap: wrap; border-bottom: 2px solid #000; padding-bottom: 6px; margin-bottom: 8px; }
+  .fisa-ex { margin: 7px 0; break-inside: avoid; }
+  .fisa-ex .vz { font-size: 18px; }
+  .fisa-ex .opt { display: inline-block; margin: 3px 14px 0 0; }
+  .fisa-ex .cerc { display: inline-block; width: 1.45em; height: 1.45em; border: 1.5px solid #000; border-radius: 50%; text-align: center; line-height: 1.35em; font-weight: 800; margin-right: 4px; font-size: 12px; }
+  .fisa-ex .loc { display: inline-block; min-width: 8em; border-bottom: 1.5px solid #000; height: 1.1em; vertical-align: bottom; }
+  .fisa-reflectie { border-top: 2px solid #000; margin-top: 10px; padding-top: 6px; break-inside: avoid; }
+  .fisa-reflectie .rand { border-bottom: 1px solid #777; height: 1.8em; }
+  .fisa-reflectie .desen { border: 1.5px dashed #777; height: 42mm; margin-top: 6px; border-radius: 6px; color: #777; font-size: 11px; padding: 4px; }
+  .fisa-cheie li { margin: 2px 0; }
+  @page { size: A4; margin: 10mm; }
+  @media print { .fisa-pagina { box-shadow: none; margin: 0; padding: 0; max-width: none; } }
   @media print { .nu-tipari { display: none !important; } body, #app { background: #fff !important; } .foaie { padding: 0; } }
 </style>
 </head>
@@ -145,6 +162,15 @@
     }
     el = window.Joc.el;
     trimitePeCeleNetrimise();
+    if (t.kind === 'fisa') {
+      try {
+        if (!d.fixed) d.fixed = await fixeazaFisa(d);
+      } catch (err) {
+        return arata(card(e('p', { class: 'eroare' }, err.message)));
+      }
+      if (MOD === 'fisa' || MOD === 'pregateste') return fisaTipar(d);
+      return arata(antet(d, e('p', { class: 'centru' }, 'Aceasta este o fișă de lucru pe hârtie. Cere-o de la învățător.')));
+    }
     if (t.kind === 'bilet') {
       try {
         if (!d.fixed) d.fixed = await fixeaza(d);
@@ -156,6 +182,106 @@
       if (MOD === 'bilete') return biletele(d);
     }
     alegeNume(d);
+  }
+
+  /** Exercițiile fișei: aceleași poziții (variante / scris) în ambele variante, fără repetări între ele. */
+  async function fixeazaFisa(d) {
+    const Q = window.JOCURI_INTREBARI;
+    const t = d.homework;
+    const o = t.options || {};
+    const gen = Q.pentru(t.grade, Q.disponibile(t.grade).filter((m) => !t.subjects.length || t.subjects.includes(m) || t.lessons.length));
+    const poateScris = (ex) => String(ex.choices[ex.correctIndex]).length <= 18;
+    const vrea = (i) => (o.tip === 'scris' ? true : o.tip === 'amestecat' ? i % 2 === 1 : false);
+    const vazute = new Set();
+    const variante = {};
+    for (const v of o.variante === 2 ? ['A', 'B'] : ['A']) {
+      const lista = [];
+      for (let i = 0; i < t.count; i++) {
+        let ales = null;
+        for (let k = 0; k < 120 && !ales; k++) {
+          const ex = gen.next();
+          const cheie = (ex.visual || '') + ex.prompt;
+          if (vazute.has(cheie) || !Array.isArray(ex.choices) || ex.choices.length < 2) continue;
+          // spre final acceptăm și exerciții cu variante, dacă nu găsim destule cu răspuns scurt
+          if (vrea(i) && !poateScris(ex) && k < 100) continue;
+          vazute.add(cheie);
+          const { potrivire, ...simplu } = ex;
+          ales = { ...simplu, scris: vrea(i) && poateScris(ex) };
+        }
+        if (ales) lista.push(ales);
+      }
+      variante[v] = lista;
+    }
+    const r = await cere(`/api/tema/${encodeURIComponent(t.code)}/intrebari`, { variante });
+    return r.fixed;
+  }
+
+  /** Fișa de lucru gata de tipărit: câte o foaie pe elev (sau pe variantă) și foaia de răspunsuri. */
+  function fisaTipar(d) {
+    const t = d.homework;
+    const o = t.options || {};
+    const variante = Object.keys(d.fixed);
+    const scoala = [d.class.school, d.class.name].filter(Boolean).join(' · ');
+    const enuntScris = (p) => (/=\s*\?\s*$/.test(p) ? [p.replace(/\?\s*$/, ''), e('span', { class: 'loc' })] : [p]);
+    function foaie(nume, v) {
+      return e(
+        'div',
+        { class: 'fisa-pagina' },
+        e('div', { class: 'fisa-sus' }, e('span', {}, scoala), e('span', {}, 'Fișă de lucru')),
+        e('h2', {}, '📄 ', t.title),
+        e('div', { class: 'fisa-linie' }, e('span', {}, 'Nume: ', nume ? e('b', {}, nume) : '______________________________'), e('span', {}, 'Data: ______________'), variante.length > 1 ? e('b', {}, `Varianta ${v}`) : null),
+        e('div', { class: 'muted', style: { fontSize: '12px' } }, o.tip === 'scris' ? 'Scrie răspunsul pe linie.' : o.tip === 'amestecat' ? 'Încercuiește litera răspunsului corect sau scrie răspunsul pe linie.' : 'Încercuiește litera răspunsului corect.'),
+        d.fixed[v].map((q, i) => {
+          const corp = q.scris && /=\s*\?\s*$/.test(q.prompt) ? enuntScris(q.prompt) : [q.prompt];
+          return e(
+            'div',
+            { class: 'fisa-ex' },
+            e('b', {}, `${i + 1}. `),
+            q.visual ? e('span', { class: 'vz' }, q.visual, ' ') : null,
+            corp,
+            q.scris ? (/=\s*\?\s*$/.test(q.prompt) ? null : e('div', {}, 'Răspuns: ', e('span', { class: 'loc', style: { minWidth: '16em' } }))) : e('div', {}, q.choices.map((c, j) => e('span', { class: 'opt' }, e('span', { class: 'cerc' }, LITERE[j]), c))),
+          );
+        }),
+        o.reflectie
+          ? e(
+              'div',
+              { class: 'fisa-reflectie' },
+              e('b', {}, '✏️ Spune cu cuvintele tale: Azi am învățat că…'),
+              e('div', { class: 'rand' }),
+              e('div', { class: 'rand' }),
+              e('div', { class: 'desen' }, '🖍️ Desenează ce ai învățat'),
+              e('div', { style: { marginTop: '6px' } }, e('b', {}, 'Cum ți s-a părut? '), FB.map(([, em]) => e('span', { style: { marginRight: '14px', fontSize: '18px' } }, '◯ ', em))),
+            )
+          : null,
+      );
+    }
+    const foi = o.nume ? d.students.map((s) => foaie(s.name, s.varianta || 'A')) : variante.map((v) => foaie('', v));
+    const cheie = o.raspunsuri
+      ? e(
+          'div',
+          { class: 'fisa-pagina' },
+          e('div', { class: 'fisa-sus' }, e('span', {}, scoala), e('span', {}, 'Pentru învățător')),
+          e('h2', {}, '🔑 Răspunsuri · ', t.title),
+          variante.map((v) =>
+            e(
+              'div',
+              { class: 'fisa-cheie' },
+              variante.length > 1 ? e('h3', {}, `Varianta ${v}`) : null,
+              e('ol', {}, d.fixed[v].map((q) => e('li', {}, q.scris ? '' : e('b', {}, `${LITERE[q.correctIndex]}) `), q.choices[q.correctIndex], q.explicatie ? e('span', { class: 'muted', style: { fontSize: '12px' } }, ` · ${q.explicatie}`) : null))),
+            ),
+          ),
+        )
+      : null;
+    app.replaceChildren(
+      e(
+        'main',
+        { class: 'foaie' },
+        MOD === 'pregateste' ? null : e('div', { class: 'nu-tipari rand-btn', style: { margin: '10px 0' } }, e('button', { class: 'btn-mare', onclick: () => print() }, '🖨️ Tipărește'), e('span', { class: 'muted' }, o.nume ? `${foi.length} fișe cu numele elevilor${variante.length > 1 ? ' (variantele A și B pe rând)' : ''}` : `${foi.length} ${foi.length === 1 ? 'fișă' : 'fișe (A și B)'}: tipărește câte exemplare ai nevoie`, cheie ? ' + foaia de răspunsuri la final.' : '.')),
+        foi,
+        cheie,
+      ),
+    );
+    if (window.parent !== window) window.parent.postMessage({ tip: 'fisa-gata', code: t.code }, location.origin);
   }
 
   /** Alege întrebările biletului (aceleași pentru toți) și le trimite serverului; primul care le trimite le fixează. */

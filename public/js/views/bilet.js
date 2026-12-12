@@ -7,6 +7,7 @@ import { numeMaterie } from '../materii-nume.js';
 import { studentCell } from './school.js';
 import { pickerLectii, temaNoua } from './teme.js';
 import { exerseazaLectia } from './raport.js';
+import { fisaNoua } from './fisa.js';
 
 const LITERE = 'ABCD';
 const FB = { bine: ['😀', 'Am înțeles tot'], aproape: ['🙂', 'Aproape tot'], greu: ['😕', 'Mi-a fost greu'] };
@@ -197,6 +198,7 @@ export async function biletLive(cls, id, onChange) {
     const slabi = [...grupe.rosu, ...grupe.galben];
     actiuni.replaceChildren(...[
       lectie || t.subjects[0] ? h('button', { class: 'btn btn-accent', onclick: () => exerseazaLectia(cls, lectie, t.title, t.subjects[0]) }, '▶ Exersează lecția (joc)') : null,
+      slabi.length && t.lessons.length ? h('button', { class: 'btn', onclick: () => fisaNoua(cls, { lessons: t.lessons, pentruElevi: slabi.map((s) => ({ id: s.id, name: numeElev(s) })) }) }, `📄 Fișă pentru 🟡🔴 (${slabi.length})`) : null,
       slabi.length ? h('button', { class: 'btn', onclick: () => temaNoua(cls, { lessons: t.lessons, pentruElevi: slabi.map((s) => ({ id: s.id, name: numeElev(s) })) }) }, `📝 Temă pentru 🟡🔴 (${slabi.length})`) : null,
       h('button', { class: `btn ${t.recall ? 'btn-primary' : ''}`, onclick: async () => { await api.put(`/homework/${t.id}`, { recall: !t.recall }); toast(t.recall ? 'Nu mai apare la ora viitoare.' : 'Data viitoare îți amintim pe pagina clasei ce e de reluat.'); incarca(); } }, t.recall ? '🔁 Se reia ora viitoare ✔' : '🔁 Reia ora viitoare'),
       h('button', { class: 'btn', onclick: async () => { await api.put(`/homework/${t.id}`, { active: t.closed }); incarca(); } }, t.closed ? '🔓 Redeschide' : '🔒 Închide biletul'),

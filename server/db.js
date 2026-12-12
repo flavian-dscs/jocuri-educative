@@ -257,6 +257,7 @@ function open(file = DB_FILE) {
     ['only_students', "TEXT NOT NULL DEFAULT '[]'"],
     ['recall', 'INTEGER NOT NULL DEFAULT 0'],
     ['closes_at', 'TEXT'],
+    ['options', "TEXT NOT NULL DEFAULT '{}'"], // fișa de lucru: variante, nume, răspunsuri, reflecție…
   ]) if (!hw.includes(c)) db.exec(`ALTER TABLE homework ADD COLUMN ${c} ${def}`);
   const hr = coloane('homework_results');
   if (!hr.includes('choices')) db.exec('ALTER TABLE homework_results ADD COLUMN choices TEXT');

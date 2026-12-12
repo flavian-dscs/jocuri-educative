@@ -351,3 +351,9 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .lit-grup { display: flex; gap: 4px; }
 .lit-btn { min-width: 2.2em; }
 .lit-btn.lit-gresit { background: #fde2e2; border-color: #e5484d; color: #a02a2e; }
+/* fișa de lucru */
+.fisa-preview { width: 100%; height: 62vh; border: 1px solid #e3e7ef; border-radius: 12px; background: #f3f4f6; }
+.fisa-rez th, .fisa-rez td { padding: 4px 3px; white-space: nowrap; }
+.fisa-rez .lit-btn { min-width: 1.9em; padding: 2px 4px; }
+.fisa-rez td:first-child, .fisa-rez th:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1; }
+.modal.wide:has(.fisa-rez) { width: min(1100px, 100%); }

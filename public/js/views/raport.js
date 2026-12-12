@@ -6,6 +6,7 @@ import { numeMaterie, procentBara } from '../materii-nume.js';
 import { studentCell } from './school.js';
 import { temaNoua } from './teme.js';
 import { biletCard } from './bilet.js';
+import { fisaNoua } from './fisa.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -153,7 +154,12 @@ export async function raportPage({ params }) {
                   h('div', { class: 'muted small' }, `${numeMaterie(g.subject)} · ${g.gresite} greșite din ${g.total} · ${g.elevi === 1 ? '1 elev' : `${g.elevi} elevi`}`),
                 ),
                 procentBara(h, g.procent),
-                h('button', { class: 'btn btn-sm btn-accent', onclick: () => exerseazaLectia(c, L?.gaseste(g.lesson) ? g.lesson : null, titluGrupa(L, g), g.subject) }, '▶ Exersează asta'),
+                h(
+                  'div',
+                  { class: 'actions', style: { flexWrap: 'nowrap' } },
+                  h('button', { class: 'btn btn-sm btn-accent', onclick: () => exerseazaLectia(c, L?.gaseste(g.lesson) ? g.lesson : null, titluGrupa(L, g), g.subject) }, '▶ Exersează asta'),
+                  L?.gaseste(g.lesson) ? h('button', { class: 'btn btn-sm', title: 'Fișă de lucru pentru această lecție', onclick: () => fisaNoua(c, { lessons: [g.lesson] }) }, '📄 Fișă') : null,
+                ),
               ),
             ),
           )

@@ -52,6 +52,7 @@ function temaOut(h) {
     show_answers: !!h.show_answers,
     feedback: !!h.feedback,
     only_students: json(h.only_students, []),
+    options: json(h.options, {}),
     recall: !!h.recall,
     closes_at: h.closes_at || null,
     id: h.id,
@@ -67,6 +68,14 @@ function temaOut(h) {
     created_at: h.created_at,
     closed: !h.active || !!expirat || !!(h.due_on && h.due_on < azi()),
   };
+}
+
+/** Fișa cu variante A/B și nume tipărite: varianta fiecărui elev (A, B, A, B… după prenume). */
+function variantaElevi(h, elevi) {
+  const o = json(h.options, {});
+  const doar = new Set(json(h.only_students, []));
+  const lista = elevi.filter((s) => !doar.size || doar.has(s.id)).sort((a, b) => a.first_name.localeCompare(b.first_name, 'ro') || a.last_name.localeCompare(b.last_name, 'ro') || a.id - b.id);
+  return new Map(lista.map((s, i) => [s.id, o.variante === 2 && i % 2 ? 'B' : 'A']));
 }
 
 function getTema(id) {
@@ -103,24 +112,36 @@ prof.post('/classes/:id/homework', (req, res) => {
   if (subjects.some((s) => !MATERII.includes(s))) throw new HttpError(400, 'Materiile alese nu sunt valide.');
   if (!lessons.length && !subjects.length) throw new HttpError(400, 'Alege cel puțin o lecție sau o materie.');
   const grade = cls.grade >= 1 && cls.grade <= 4 ? cls.grade : int(b.grade, 'Clasa', { min: 1, max: 4 });
-  const kind = oneOf(b.kind || 'tema', 'Tipul', ['tema', 'bilet']);
+  const kind = oneOf(b.kind || 'tema', 'Tipul', ['tema', 'bilet', 'fisa']);
   const bilet = kind === 'bilet';
-  const count = bilet ? oneOf(Number(b.count) || 3, 'Numărul de întrebări', [3, 5]) : oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15, 20]);
+  const fisa = kind === 'fisa';
+  const count = bilet ? oneOf(Number(b.count) || 3, 'Numărul de întrebări', [3, 5]) : fisa ? oneOf(Number(b.count) || 10, 'Numărul de exerciții', [6, 10, 15, 20]) : oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15, 20]);
+  const o = b.options || {};
+  const options = fisa
+    ? {
+        variante: oneOf(Number(o.variante) || 1, 'Numărul de variante', [1, 2]),
+        tip: oneOf(o.tip || 'variante', 'Tipul exercițiilor', ['variante', 'scris', 'amestecat']),
+        nume: o.nume !== false,
+        raspunsuri: o.raspunsuri !== false,
+        reflectie: o.reflectie === true,
+        rezultate: o.rezultate === true,
+      }
+    : {};
   const level = oneOf(b.level || 'normal', 'Nivelul', ['normal', 'recapitulare']);
-  const due = !bilet && b.due_on ? date(b.due_on, 'Termen') : null;
+  const due = kind === 'tema' && b.due_on ? date(b.due_on, 'Termen') : null;
   if (due && due < azi()) throw new HttpError(400, 'Termenul nu poate fi în trecut.');
-  const title = str(b.title, bilet ? 'Titlul biletului' : 'Titlul temei', { max: 80 });
+  const title = str(b.title, bilet ? 'Titlul biletului' : fisa ? 'Titlul fișei' : 'Titlul temei', { max: 80 });
   // după câte minute se închide singur biletul (0 = îl închide învățătorul)
   const minute = bilet ? oneOf(b.close_minutes == null ? 30 : Number(b.close_minutes), 'Închiderea biletului', [0, 10, 15, 20, 30, 45, 60]) : 0;
   // tema doar pentru unii elevi (ex. cei care au greșit la biletul de ieșire)
   const ids = [...new Set((Array.isArray(b.only_students) ? b.only_students : []).map(Number))];
   const doar = ids.length ? all(`SELECT id FROM students WHERE class_id = ? AND active = 1 AND id IN (${ids.map(() => '?').join(',')})`, cls.id, ...ids).map((x) => x.id) : [];
   if (ids.length && doar.length !== ids.length) throw new HttpError(400, 'Unii elevi aleși nu sunt în această clasă.');
-  if (!bilet && one("SELECT COUNT(*) AS n FROM homework WHERE class_id = ? AND active = 1 AND kind = 'tema'", cls.id).n >= 30) throw new HttpError(409, 'Clasa are deja 30 de teme deschise. Închide-le pe cele vechi.');
+  if (kind === 'tema' && one("SELECT COUNT(*) AS n FROM homework WHERE class_id = ? AND active = 1 AND kind = 'tema'", cls.id).n >= 30) throw new HttpError(409, 'Clasa are deja 30 de teme deschise. Închide-le pe cele vechi.');
   if (bilet) run("UPDATE homework SET active = 0 WHERE class_id = ? AND kind = 'bilet' AND active = 1", cls.id); // un singur bilet deschis pe clasă
   const code = codNou();
   const r = run(
-    'INSERT INTO homework (org_id, class_id, created_by, code, title, grade, lessons, subjects, level, count, due_on, kind, show_answers, feedback, only_students, closes_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+    'INSERT INTO homework (org_id, class_id, created_by, code, title, grade, lessons, subjects, level, count, due_on, kind, show_answers, feedback, only_students, closes_at, options) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
     cls.org_id,
     cls.id,
     req.user.id,
@@ -137,8 +158,9 @@ prof.post('/classes/:id/homework', (req, res) => {
     bilet && b.feedback !== false ? 1 : 0,
     JSON.stringify(doar),
     bilet && minute ? new Date(Date.now() + minute * 60_000).toISOString() : null,
+    JSON.stringify(options),
   );
-  log(req.user.id, cls.org_id, bilet ? 'bilet de ieșire' : 'temă creată', { [bilet ? 'bilet' : 'tema']: title, clasa: className(cls) });
+  log(req.user.id, cls.org_id, bilet ? 'bilet de ieșire' : fisa ? 'fișă de lucru' : 'temă creată', { [kind]: title, clasa: className(cls) });
   res.status(201).json({ homework: temaOut(one('SELECT * FROM homework WHERE id = ?', Number(r.lastInsertRowid))) });
 });
 
@@ -157,9 +179,12 @@ prof.get('/homework/:id', (req, res) => {
   res.json({
     homework: temaOut(h),
     class: { id: cls.id, name: className(cls), grade: cls.grade },
-    students: elevi.map((s) => ({ ...s, result: out(rez.get(s.id)) })),
+    students: (() => {
+      const v = h.kind === 'fisa' ? variantaElevi(h, elevi) : new Map();
+      return elevi.map((s) => ({ ...s, result: out(rez.get(s.id)), varianta: v.get(s.id) }));
+    })(),
     grele,
-    questions: h.kind === 'bilet' ? json(h.fixed, null) : undefined,
+    questions: h.kind === 'bilet' || h.kind === 'fisa' ? json(h.fixed, null) : undefined,
   });
 });
 
@@ -188,6 +213,70 @@ prof.get('/classes/:id/bilete', (req, res) => {
   const nume = new Map(elevi.map((s) => [s.id, s]));
   const deUrmarit = [...ajutor].filter(([, n]) => n >= 2).map(([id, n]) => ({ ...withProgress(nume.get(id)), ori: n })).sort((a, b) => b.ori - a.ori);
   res.json({ bilete: lista, deUrmarit, elevi: elevi.length });
+});
+
+/** Fișele de lucru ale clasei. */
+prof.get('/classes/:id/fise', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const elevi = one('SELECT COUNT(*) AS n FROM students WHERE class_id = ? AND active = 1', cls.id).n;
+  const fise = all(
+    `SELECT h.*, (SELECT COUNT(*) FROM homework_results r WHERE r.homework_id = h.id) AS trecute,
+       (SELECT ROUND(AVG(100.0 * r.correct / MAX(1, r.total))) FROM homework_results r WHERE r.homework_id = h.id) AS procent
+     FROM homework h WHERE h.class_id = ? AND h.kind = 'fisa' ORDER BY h.id DESC LIMIT 30`,
+    cls.id,
+  ).map((h) => ({ ...temaOut(h), trecute: h.trecute, procent: h.procent ?? null }));
+  res.json({ fise, elevi });
+});
+
+/** Alte exerciții pe fișă (doar cât timp nu s-au trecut rezultate). */
+prof.post('/homework/:id/regenereaza', (req, res) => {
+  const h = getTema(req.params.id);
+  const cls = getClassOr404(h.class_id);
+  requireClassAccess(req.user, cls);
+  if (h.kind !== 'fisa') throw new HttpError(400, 'Doar fișele se pot regenera.');
+  if (one('SELECT 1 FROM homework_results WHERE homework_id = ?', h.id)) throw new HttpError(409, 'Ai trecut deja rezultate pe această fișă. Fă o fișă nouă.');
+  run('UPDATE homework SET fixed = NULL WHERE id = ?', h.id);
+  res.json({ ok: true });
+});
+
+/** Rezultatele de pe fișe: pentru fiecare elev, varianta și ✓ / ✗ la fiecare exercițiu. */
+prof.post('/homework/:id/fisa-rezultate', (req, res) => {
+  const h = getTema(req.params.id);
+  const cls = getClassOr404(h.class_id);
+  requireClassAccess(req.user, cls);
+  if (h.kind !== 'fisa') throw new HttpError(400, 'Nu este o fișă de lucru.');
+  const variante = json(h.fixed, null);
+  if (!variante) throw new HttpError(409, 'Exercițiile fișei nu sunt pregătite.');
+  const lista = Array.isArray(req.body?.rezultate) ? req.body.rezultate.slice(0, 200) : [];
+  let salvate = 0;
+  tx(() => {
+    for (const x of lista) {
+      const s = one('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1', Number(x?.student_id), cls.id);
+      if (!s) continue;
+      const v = variante[x.varianta] ? x.varianta : 'A';
+      const qs = variante[v];
+      const corecte = qs.map((_, i) => (x.corecte?.[i] === true ? true : x.corecte?.[i] === false ? false : null));
+      const fb = FEEDBACK.includes(x.feedback) ? x.feedback : null;
+      run('DELETE FROM answers WHERE homework_id = ? AND student_id = ?', h.id, s.id);
+      if (corecte.every((c) => c == null)) {
+        run('DELETE FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id);
+        continue;
+      }
+      const randuri = qs.flatMap((q, i) => (corecte[i] == null ? [] : [{ subject: q.subject, topic: q.topic, lesson: q.lectie, prompt: q.visual ? `${q.visual} · ${q.prompt}` : q.prompt, answer: q.choices[q.correctIndex], correct: corecte[i], ...(corecte[i] ? {} : { ex: q }) }]));
+      answers.salveaza({ orgId: h.org_id, classId: h.class_id, studentId: s.id, homeworkId: h.id }, randuri);
+      const ok = corecte.filter((c) => c === true).length;
+      const total = corecte.filter((c) => c != null).length;
+      const stare = JSON.stringify({ varianta: v, corecte });
+      if (one('SELECT 1 FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id)) {
+        run("UPDATE homework_results SET correct = ?, total = ?, best_correct = ?, choices = ?, feedback = ?, last_at = datetime('now') WHERE homework_id = ? AND student_id = ?", ok, total, ok, stare, fb, h.id, s.id);
+      } else {
+        run('INSERT INTO homework_results (homework_id, student_id, correct, total, best_correct, attempts, xp, coins, choices, feedback) VALUES (?, ?, ?, ?, ?, 1, 0, 0, ?, ?)', h.id, s.id, ok, total, ok, stare, fb);
+      }
+      salvate++;
+    }
+  });
+  res.json({ ok: true, salvate });
 });
 
 /** Varianta pe hârtie: învățătorul trece ce a încercuit fiecare elev pe bilețel. */
@@ -321,17 +410,18 @@ pub.get('/tema/:code', (req, res) => {
   const doar = new Set(t.only_students);
   const elevi = all('SELECT * FROM students WHERE class_id = ? AND active = 1 ORDER BY first_name, last_name', cls.id);
   const nume = displayNames(elevi);
-  const pentru = doar.size ? elevi.filter((s) => doar.has(s.id)) : elevi;
+  const varianta = t.kind === 'fisa' ? variantaElevi(h, elevi) : new Map();
+  const pentru = (doar.size ? elevi.filter((s) => doar.has(s.id)) : elevi).sort((a, b) => (t.kind === 'fisa' ? a.first_name.localeCompare(b.first_name, 'ro') || a.last_name.localeCompare(b.last_name, 'ro') || a.id - b.id : 0));
   const facut = new Set(all('SELECT student_id FROM homework_results WHERE homework_id = ?', h.id).map((r) => r.student_id));
   // întrebările profesorilor din școală, pentru lecțiile / materiile temei
   const prof = all('SELECT * FROM questions WHERE org_id = ? AND active = 1 AND grade = ?', cls.org_id, h.grade)
     .map(rowOut)
     .filter((q) => (t.lessons.length ? t.lessons.includes(q.lesson) : t.subjects.includes(q.subject)));
   res.json({
-    homework: { code: t.code, title: t.title, grade: t.grade, lessons: t.lessons, subjects: t.subjects, level: t.level, count: t.count, due_on: t.due_on, closed: t.closed || !licentaOk(h.org_id), kind: t.kind, show_answers: t.show_answers, feedback: t.feedback },
+    homework: { code: t.code, title: t.title, grade: t.grade, lessons: t.lessons, subjects: t.subjects, level: t.level, count: t.count, due_on: t.due_on, closed: t.closed || !licentaOk(h.org_id), kind: t.kind, show_answers: t.show_answers, feedback: t.feedback, options: t.options },
     class: { name: className(cls), school: one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name },
-    fixed: t.kind === 'bilet' ? json(h.fixed, null) : null,
-    students: pentru.map((s) => ({ id: s.id, name: nume.get(s.id), gender: s.gender, level: progress(s.xp).level, done: facut.has(s.id) })),
+    fixed: t.kind === 'bilet' || t.kind === 'fisa' ? json(h.fixed, null) : null,
+    students: pentru.map((s) => ({ id: s.id, name: nume.get(s.id), varianta: varianta.get(s.id), gender: s.gender, level: progress(s.xp).level, done: facut.has(s.id) })),
     questions: prof,
   });
 });
@@ -342,6 +432,22 @@ pub.get('/tema/:code', (req, res) => {
  */
 pub.post('/tema/:code/intrebari', (req, res) => {
   const h = temaDupaCod(req.params.code);
+  if (h.kind === 'fisa') {
+    if (h.fixed) return res.json({ fixed: JSON.parse(h.fixed) });
+    const nr = json(h.options, {}).variante === 2 ? ['A', 'B'] : ['A'];
+    const v = req.body?.variante || {};
+    const out = {};
+    for (const k of nr) {
+      const l = (Array.isArray(v[k]) ? v[k] : []).map((q) => {
+        const x = answers.exercitiu({ ...q, potrivire: undefined });
+        return x ? { ...JSON.parse(x), ...(q.scris === true ? { scris: true } : {}) } : null;
+      }).filter(Boolean);
+      if (l.length !== h.count) throw new HttpError(400, 'Exercițiile fișei nu sunt valide.');
+      out[k] = l;
+    }
+    run('UPDATE homework SET fixed = ? WHERE id = ? AND fixed IS NULL', JSON.stringify(out), h.id);
+    return res.json({ fixed: JSON.parse(one('SELECT fixed FROM homework WHERE id = ?', h.id).fixed) });
+  }
   if (h.kind !== 'bilet') throw new HttpError(400, 'Doar biletele de ieșire au întrebări fixe.');
   if (h.fixed) return res.json({ fixed: JSON.parse(h.fixed) });
   const lista = (Array.isArray(req.body?.questions) ? req.body.questions : []).map((q) => answers.exercitiu({ ...q, potrivire: undefined })).filter(Boolean).map((x) => JSON.parse(x));
@@ -361,6 +467,7 @@ pub.post('/tema/:code/trimite', (req, res) => {
   const h = temaDupaCod(req.params.code);
   const t = temaOut(h);
   const bilet = t.kind === 'bilet';
+  if (t.kind === 'fisa') throw new HttpError(400, 'Fișa de lucru se completează pe hârtie.');
   if (t.closed) throw new HttpError(409, bilet ? 'Biletul s-a închis.' : 'Tema s-a închis.');
   if (!licentaOk(h.org_id)) throw new HttpError(402, 'Tema nu mai poate fi trimisă.');
   const b = req.body || {};

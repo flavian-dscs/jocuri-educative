@@ -222,7 +222,11 @@ Fiecare elev are un album cu 6 pagini a câte 10 abțibilduri: eroi și domnitor
   - Cu tablete: cod sau QR, pe aceeași pagină ca tema. Fără tablete: întrebările se proiectează, elevii încercuiesc litera pe bilețele tipărite, iar învățătorul trece răspunsurile în platformă.
   - Învățătorul alege dacă elevul vede la final ce a greșit și dacă primește întrebarea „Cum ți s-a părut lecția?” 😀 🙂 😕.
   - Rezultatul apare pe loc: 🟢 au înțeles, 🟡 aproape, 🔴 au nevoie de ajutor (cu nume), cea mai grea întrebare și varianta greșită aleasă cel mai des.
-  - De acolo: joc cu lecția, temă doar pentru elevii 🟡🔴 sau „Reia ora viitoare” (apare pe pagina clasei). Biletul se închide singur după 30 de minute; istoricul e pe pagina clasei și în raport.
+  - De acolo: joc cu lecția, temă doar pentru elevii 🟡🔴 sau „Reia ora viitoare” (apare pe pagina clasei). Învățătorul alege după cât timp se închide biletul (10–60 de minute sau niciodată); istoricul e pe pagina clasei și în raport.
+- Pe pagina clasei, cardul **📄 Fișe de lucru**: o fișă tipărită din lecțiile alese, cu 6–20 de exerciții. Se face și din raport (lângă o lecție grea) sau din bilet, doar pentru elevii 🟡🔴.
+  - Învățătorul alege: exerciții cu variante, cu răspuns scris sau amestecate; aceeași fișă pentru toți sau variantele A și B (colegii de bancă primesc variante diferite); fișe cu numele elevilor; foaia de răspunsuri; secțiunea „Spune cu cuvintele tale” (o propoziție, un desen, „Cum ți s-a părut?”).
+  - Fișa se vede înainte de tipărire; **🔄 Alte exerciții** o schimbă cât timp nu are rezultate.
+  - Opțional, **✍️ Trec rezultatele**: ✓/✗ pe fiecare exercițiu (cu „completează cu corect”, apoi doar greșelile). Rezultatele intră în raportul clasei, fără XP.
 - Pe pagina clasei, cardul **📝 Teme pentru acasă** creează o temă: lecțiile (sau o materie întreagă), 5–20 de întrebări, nivelul și termenul. Profesorul primește un cod și un link de trimis părinților.
 - Elevul deschide `/tema/COD` pe orice telefon sau calculator, fără cont: își alege numele, răspunde, citește explicațiile, apoi poate repara greșelile (a doua șansă nu se notează).
 - XP și bănuți se primesc doar la prima trimitere. Profesorul vede cine a făcut tema, rezultatul cel mai bun și ce s-a greșit des. Răspunsurile intră și în raportul clasei.
