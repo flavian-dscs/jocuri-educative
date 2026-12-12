@@ -133,3 +133,4 @@ router.post('/students/:id/album/schimb', (req, res) => {
 });
 
 module.exports = router;
+module.exports.addStickers = addStickers;

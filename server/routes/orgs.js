@@ -43,6 +43,16 @@ router.get('/:orgId', (req, res) => {
   });
 });
 
+/** Setările școlii (doar directorul): ex. dacă elevii văd seriile colegilor la provocarea zilei. */
+router.put('/:orgId/setari', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgAdmin(req.user, org.id);
+  const b = req.body || {};
+  if (b.zi_clasament !== undefined) run('UPDATE organizations SET zi_clasament = ? WHERE id = ?', b.zi_clasament ? 1 : 0, org.id);
+  log(req.user.id, org.id, 'setări școală', { 'seriile colegilor la provocarea zilei': b.zi_clasament ? 'se văd' : 'nu se văd' });
+  res.json({ org: one('SELECT * FROM organizations WHERE id = ?', org.id) });
+});
+
 router.get('/:orgId/usage', (req, res) => {
   const org = getOrg(req.params.orgId);
   requireOrgAdmin(req.user, org.id);

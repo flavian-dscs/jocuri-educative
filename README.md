@@ -236,6 +236,14 @@ Fiecare elev are un album cu 6 pagini a câte 10 abțibilduri: eroi și domnitor
 - Elevul deschide `/tema/COD` pe orice telefon sau calculator, fără cont: își alege numele, răspunde, citește explicațiile, apoi poate repara greșelile (a doua șansă nu se notează).
 - XP și bănuți se primesc doar la prima trimitere. Profesorul vede cine a făcut tema, rezultatul cel mai bun și ce s-a greșit des. Răspunsurile intră și în raportul clasei.
 
+## Provocarea zilei (acasă)
+
+- Pe pagina clasei, cardul **🔥 Provocarea zilei**: în fiecare zi de școală (luni–vineri), copilul primește acasă 5 întrebări (cam 5 minute).
+  - Învățătorul alege cum intră copiii: **linkul comun al clasei** (`/zi/COD`, copilul își alege numele) sau **linkul personal** al fiecărui copil (`/zi/p/...`, nimeni nu poate răspunde în locul altuia). Linkurile personale se pot copia sau tipări ca bilețele cu QR și apar și pe pagina părinților.
+  - Întrebările vin din **lecțiile săptămânii** alese de învățător (valabile până duminică). Dacă nu alege, se iau automat lecțiile de recapitulat și cele lucrate în ultima săptămână. Fiecare copil primește și 1–2 dintre greșelile lui nereparate.
+  - **Seria 🔥** numără zilele de școală la rând; weekendul nu o strică. Recompensa (XP și bănuți) se primește o dată pe zi; la 5, 10, 20, 30, 50 și 100 de zile la rând, copilul primește un plic cu abțibilduri.
+  - Învățătorul vede cine a făcut provocarea azi, seria fiecăruia și ultimele 5 zile de școală. Directorul alege, în **⚙️ Setările școlii**, dacă elevii văd seriile colegilor (implicit, da).
+
 ## Pagina părinților
 
 - Pe pagina elevului, butonul **👪 Link pentru părinți** generează un link privat (`/parinte/...`).

@@ -22,6 +22,8 @@
   .p-xp { height: 10px; background: #eef0f4; border-radius: 99px; overflow: hidden; margin-top: 6px; }
   .p-xp i { display: block; height: 100%; background: var(--primary); }
   .p-nota { color: var(--muted); font-size: .85rem; text-align: center; }
+.p-buton { display: inline-block; background: #f97316; color: #fff; font-weight: 900; padding: 10px 18px; border-radius: 14px; text-decoration: none; margin-top: 4px; }
+.p-zi { border: 2px solid #fed7aa; }
 </style>
 </head>
 <body>
@@ -69,6 +71,14 @@ try {
       h('div', { class: 'p-tile' }, h('span', {}, 'XP'), h('b', {}, s.xp)),
       h('div', { class: 'p-tile' }, h('span', {}, 'Albumul'), h('b', {}, `📒 ${d.album.lipite} / ${d.album.total}`)),
     ),
+    d.zi
+      ? h('section', { class: 'p-card p-zi' },
+          h('h2', {}, '🔥 Provocarea zilei'),
+          h('p', {}, d.zi.serie ? h('b', {}, `🔥 ${d.zi.serie === 1 ? 'o zi' : `${d.zi.serie} zile`} la rând`) : 'Încă nu are o serie începută.', d.zi.azi ? ' · ✅ făcută azi' : ''),
+          h('p', { class: 'muted small' }, '5 întrebări pe zi, de luni până vineri (cam 5 minute). Printre ele revin și greșelile copilului. La 5, 10, 20 și 30 de zile la rând primește un plic cu abțibilduri.'),
+          h('a', { class: 'p-buton', href: d.zi.link }, d.zi.azi ? '▶ Exersează din nou' : d.zi.deScoala ? '▶ Începe provocarea de azi' : '▶ Exersează (provocarea revine luni)'),
+        )
+      : null,
     h('section', { class: 'p-card' }, h('h2', {}, '📝 Teme pentru acasă'), d.teme.length ? d.teme.map((t) => h('div', { class: 'p-rand' }, h('div', {}, h('b', {}, t.title), h('div', { class: 'muted small' }, t.due_on ? `termen ${zi(t.due_on)}` : '')), t.facuta ? h('span', { class: 'badge good' }, `✅ ${t.corecte} / ${t.total}`) : t.closed ? h('span', { class: 'badge' }, 'nefăcută') : h('span', { class: 'badge warn' }, 'de făcut'))) : h('p', { class: 'muted' }, 'Nicio temă deocamdată.')),
     h('section', { class: 'p-card' }, h('h2', {}, '🎯 Merită exersat acasă'), lec(inv.greutati, inv.total ? 'Nimic sub 60% răspunsuri corecte. 👏' : 'Apare după ce copilul răspunde la întrebări în jocuri sau teme.')),
     h('section', { class: 'p-card' }, h('h2', {}, '⭐ Știe bine'), lec(inv.puncteForte, 'Apare după mai multe răspunsuri corecte la aceeași lecție.')),

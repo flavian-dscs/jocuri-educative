@@ -36,6 +36,16 @@
   .muted { color: var(--muted); }
   .rand-btn { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
   .exersare { align-self: center; background: #eef4ff; color: #1d4ed8; border-radius: 99px; padding: 4px 14px; font-weight: 800; }
+  /* provocarea zilei */
+  .serie-mare { text-align: center; font-size: clamp(1.6rem, 6vw, 2.4rem); font-weight: 900; color: #ea580c; margin: 6px 0; }
+  .nume-btn .serie-mica { color: #ea580c; }
+  .plic-zi { background: #fff6d6; border-radius: 16px; padding: 12px; text-align: center; margin-top: 10px; }
+  .plic-lista { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 8px; font-weight: 800; }
+  .plic-lista span { background: #fff; border-radius: 12px; padding: 6px 10px; }
+  .clasament-zi { list-style: decimal; padding-left: 1.6em; margin: 8px 0 0; }
+  .clasament-zi li { display: list-item; padding: 6px 4px; border-bottom: 1px solid #eef0f4; }
+  .clasament-zi li span { display: inline-block; min-width: 60%; font-weight: 800; }
+  .clasament-zi li.eu { background: #fff2e6; border-radius: 10px; }
   /* biletul de ieșire */
   .varianta.ales { outline: 5px solid var(--albastru); background: #eef4ff; }
   .fb-grila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px; }
@@ -88,7 +98,12 @@
 (function () {
   'use strict';
   const app = document.getElementById('app');
-  const cod = (location.pathname.split('/')[2] || new URLSearchParams(location.search).get('cod') || '').toUpperCase();
+  const PARTI = location.pathname.split('/');
+  // provocarea zilei: /zi/COD (linkul comun al clasei) sau /zi/p/TOKEN (linkul personal)
+  const ZI = PARTI[1] === 'zi';
+  const ZI_TOKEN = ZI && PARTI[2] === 'p' ? PARTI[3] || '' : null;
+  if (ZI) document.title = 'Provocarea zilei – Jocuri educative';
+  const cod = (ZI_TOKEN != null ? '' : PARTI[2] || new URLSearchParams(location.search).get('cod') || '').toUpperCase();
   const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'materii', 'intrebari', 'joc'];
   const NETRIMISE = 'je:teme-netrimise';
   const MOD = new URLSearchParams(location.search).get('mod') || ''; // proiectie | bilete | pregateste
@@ -127,9 +142,9 @@
 
   function cereCod(mesaj) {
     const inp = e('input', { maxlength: 10, placeholder: 'COD', value: cod, autocomplete: 'off', 'aria-label': 'Codul temei' });
-    const mergi = () => inp.value.trim() && (location.href = `/tema/${encodeURIComponent(inp.value.trim().toUpperCase())}`);
+    const mergi = () => inp.value.trim() && (location.href = `/${ZI ? 'zi' : 'tema'}/${encodeURIComponent(inp.value.trim().toUpperCase())}`);
     inp.addEventListener('keydown', (ev) => ev.key === 'Enter' && mergi());
-    arata(card(e('div', { class: 'icon-mare centru' }, '📝'), e('h1', {}, 'Tema pentru acasă'), e('p', { class: 'sub' }, 'Scrie codul primit de la învățător.'), mesaj ? e('p', { class: 'eroare' }, mesaj) : null, e('div', { class: 'cod' }, inp, e('button', { class: 'btn-mare', onclick: mergi }, 'Intră ▶'))));
+    arata(card(e('div', { class: 'icon-mare centru' }, ZI ? '🔥' : '📝'), e('h1', {}, ZI ? 'Provocarea zilei' : 'Tema pentru acasă'), e('p', { class: 'sub' }, ZI ? 'Scrie codul clasei, primit de la învățător.' : 'Scrie codul primit de la învățător.'), mesaj ? e('p', { class: 'eroare' }, mesaj) : null, e('div', { class: 'cod' }, inp, e('button', { class: 'btn-mare', onclick: mergi }, 'Intră ▶'))));
     inp.focus();
   }
 
@@ -144,11 +159,12 @@
   }
 
   async function porneste() {
-    if (!cod) return cereCod();
+    if (!cod && ZI_TOKEN == null) return cereCod();
     let d;
     try {
-      d = await cere(`/api/tema/${encodeURIComponent(cod)}`);
+      d = await cere(ZI_TOKEN != null ? `/api/zi/p/${encodeURIComponent(ZI_TOKEN)}` : ZI ? `/api/zi/${encodeURIComponent(cod)}` : `/api/tema/${encodeURIComponent(cod)}`);
     } catch (err) {
+      if (ZI_TOKEN != null) return arata(card(e('div', { class: 'icon-mare centru' }, '🔥'), e('h1', {}, 'Provocarea zilei'), e('p', { class: 'eroare' }, err.message)));
       return cereCod(err.message);
     }
     const t = d.homework;
@@ -162,6 +178,7 @@
     }
     el = window.Joc.el;
     trimitePeCeleNetrimise();
+    if (t.kind === 'zi') return d.zi.personal ? startZi(d, d.students[0]) : alegeNume(d);
     if (t.kind === 'fisa') {
       try {
         if (!d.fixed) d.fixed = await fixeazaFisa(d);
@@ -304,15 +321,16 @@
   }
 
   function antet(d, extra) {
-    return card(e('h1', {}, d.homework.kind === 'bilet' ? (d.homework.options?.recap ? '🔁 ' : '🎟️ ') : '📝 ', d.homework.title), e('p', { class: 'sub' }, [d.class.name, d.class.school].filter(Boolean).join(' · ')), d.homework.due_on ? e('p', { class: 'sub' }, `Termen: ${new Date(d.homework.due_on + 'T12:00').toLocaleDateString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long' })}`) : null, extra);
+    return card(e('h1', {}, d.homework.kind === 'zi' ? '🔥 ' : d.homework.kind === 'bilet' ? (d.homework.options?.recap ? '🔁 ' : '🎟️ ') : '📝 ', d.homework.title), e('p', { class: 'sub' }, [d.class.name, d.class.school].filter(Boolean).join(' · ')), d.homework.due_on ? e('p', { class: 'sub' }, `Termen: ${new Date(d.homework.due_on + 'T12:00').toLocaleDateString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long' })}`) : null, extra);
   }
 
   function alegeNume(d) {
     if (d.homework.kind === 'bilet') return alegeNumeBilet(d);
     if (d.homework.closed) return arata(antet(d, e('p', { class: 'eroare' }, 'Tema s-a închis. Poți să o exersezi, dar nu se mai trimite.')), card(e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => intrebari(d, null) }, 'Exersează ▶'))));
     const ultim = Number(localStorage.getItem('je:tema-elev'));
+    const zi = d.homework.kind === 'zi';
     arata(
-      antet(d, e('p', { class: 'centru' }, `${d.homework.count} întrebări. Răspunde în liniște, citește explicațiile, iar la sfârșit poți repara greșelile.`)),
+      antet(d, e('p', { class: 'centru' }, zi ? '5 întrebări pe zi, de luni până vineri. Fă-o în fiecare zi de școală și crește-ți seria 🔥!' : `${d.homework.count} întrebări. Răspunde în liniște, citește explicațiile, iar la sfârșit poți repara greșelile.`)),
       card(
         e('h2', { class: 'centru' }, 'Cine ești?'),
         e(
@@ -321,10 +339,11 @@
           d.students.map((s) =>
             e(
               'button',
-              { class: `nume-btn ${s.done ? 'facut' : ''}`, style: s.id === ultim ? { outline: '3px solid var(--albastru)' } : null, onclick: () => (localStorage.setItem('je:tema-elev', s.id), intrebari(d, s)) },
+              { class: `nume-btn ${s.done ? 'facut' : ''}`, style: s.id === ultim ? { outline: '3px solid var(--albastru)' } : null, onclick: () => (localStorage.setItem('je:tema-elev', s.id), zi ? startZi(d, s) : intrebari(d, s)) },
               e('span', { class: 'av' }, s.gender === 'F' ? '👧' : '👦'),
               s.name,
-              s.done ? e('small', {}, '✅ trimisă') : null,
+              s.done ? e('small', {}, zi ? '✅ făcută azi' : '✅ trimisă') : null,
+              zi && s.serie ? e('small', { class: 'serie-mica' }, `🔥 ${s.serie}`) : null,
             ),
           ),
         ),
@@ -340,15 +359,19 @@
   function bara(d, elev) {
     const J = window.Joc;
     const btnCitire = e('button', { class: `btn-mic ${citireAuto(d.homework.grade) ? 'activ' : ''}`, title: 'Citește automat întrebările', onclick: (ev) => { localStorage.setItem('jocuri:citire', citireAuto(d.homework.grade) ? '0' : '1'); ev.currentTarget.classList.toggle('activ', citireAuto(d.homework.grade)); if (!citireAuto(d.homework.grade)) J.opresteVocea(); } }, '📢');
-    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, d.homework.kind === 'bilet' ? (d.homework.options?.recap ? '🔁 ' : '🎟️ ') : '📝 ', elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, 'speechSynthesis' in window ? btnCitire : null, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
+    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, d.homework.kind === 'zi' ? '🔥 ' : d.homework.kind === 'bilet' ? (d.homework.options?.recap ? '🔁 ' : '🎟️ ') : '📝 ', elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, 'speechSynthesis' in window ? btnCitire : null, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
   }
 
-  function intrebari(d, elev) {
+  function intrebari(d, elev, zi = null) {
     const J = window.Joc;
     const Q = window.JOCURI_INTREBARI;
     const t = d.homework;
     const gen = Q.pentru(t.grade, Q.disponibile(t.grade).filter((m) => !t.subjects.length || t.subjects.includes(m) || t.lessons.length));
     const lista = Array.from({ length: t.count }, () => gen.next());
+    // provocarea zilei: greșelile elevului revin (pe locurile 2 și 4)
+    (zi?.greseli || []).slice(0, 2).forEach((g, k) => {
+      lista[1 + 2 * k] = J.reia(g); // apare cu „🔁 Revine o întrebare greșită”
+    });
     const raspunsuri = [];
     let i = 0;
     const progres = e('div', { class: 'progres' });
@@ -382,7 +405,18 @@
       J.opresteVocea();
       const corecte = raspunsuri.filter((r) => r.correct).length;
       const gresite = raspunsuri.filter((r) => !r.correct).map((r) => r.ex);
-      if (!elev) return rezultat(d, elev, { correct: corecte, total: raspunsuri.length, exersare: true }, gresite);
+      if (!elev || zi?.exersare) return rezultat(d, elev, { correct: corecte, total: raspunsuri.length, exersare: true }, gresite);
+      if (zi) {
+        zona.replaceChildren(e('p', { class: 'centru' }, 'Se trimite…'));
+        try {
+          const r = await cere(ZI_TOKEN != null ? `/api/zi/p/${encodeURIComponent(ZI_TOKEN)}/trimite` : `/api/zi/${encodeURIComponent(cod)}/trimite`, { student_id: elev.id, answers: raspunsuri });
+          elev.done = true;
+          elev.serie = r.serie;
+          return rezultatZi(d, elev, r, gresite);
+        } catch (err) {
+          return zona.replaceChildren(e('p', { class: 'eroare' }, err.message), e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: gata }, 'Încearcă din nou')));
+        }
+      }
       const trimis = { code: t.code, student_id: elev.id, answers: raspunsuri };
       zona.replaceChildren(e('p', { class: 'centru' }, 'Se trimite tema…'));
       try {
@@ -420,9 +454,69 @@
           'div',
           { class: 'rand-btn' },
           gresite.length ? e('button', { class: 'btn-mare', onclick: () => repara(d, elev, gresite) }, `🔁 Repară greșelile (${gresite.length})`) : null,
-          e('button', { class: 'btn-mic', onclick: () => alegeNume(d) }, 'Înapoi'),
+          e('button', { class: 'btn-mic', onclick: () => inapoi(d, elev) }, 'Înapoi'),
         ),
       ),
+    );
+  }
+  const inapoi = (d, elev) => (d.homework.kind === 'zi' && d.zi.personal ? startZi(d, elev) : alegeNume(d));
+
+  // =================================================================== 🔥 PROVOCAREA ZILEI
+  const zileText = (n) => (n === 1 ? 'o zi' : `${n} zile`);
+  async function startZi(d, elev) {
+    arata(card(e('p', { class: 'centru' }, 'Se încarcă…')));
+    let info;
+    try {
+      info = d.zi.personal ? { greseli: d.greseli || [], serie: elev.serie || 0, done: elev.done } : await cere(`/api/zi/${encodeURIComponent(cod)}/elev/${elev.id}`);
+    } catch (err) {
+      return arata(card(e('p', { class: 'eroare' }, err.message), e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mic', onclick: () => alegeNume(d) }, 'Înapoi'))));
+    }
+    elev.serie = info.serie;
+    elev.done = info.done;
+    const weekend = !d.zi.deScoala;
+    const exersare = weekend || info.done || d.homework.closed;
+    const urm = d.zi.praguri.find((p) => p > info.serie);
+    arata(
+      card(
+        e('div', { class: 'icon-mare centru' }, info.serie ? '🔥' : '👋'),
+        e('h1', {}, `Bună, ${elev.name.split(' ')[0]}!`),
+        e('div', { class: 'serie-mare' }, info.serie ? `🔥 ${zileText(info.serie)} la rând` : weekend ? 'Luni începi o serie 🔥' : 'Începe azi o serie 🔥'),
+        urm && !info.done ? e('p', { class: 'sub' }, `La ${urm} zile la rând primești un plic cu abțibilduri 🎁`) : null,
+        weekend
+          ? e('p', { class: 'sub' }, '🌞 E weekend! Provocarea revine luni, iar seria ta rămâne. Poți să exersezi, dar nu se trimite.')
+          : info.done
+            ? e('p', { class: 'sub' }, '✅ Ai făcut provocarea de azi. Ne vedem mâine! Poți să mai exersezi (nu se mai notează).')
+            : e('p', { class: 'sub' }, `5 întrebări, cam 5 minute.${info.greseli.length ? ' Printre ele sunt și câteva la care ai greșit data trecută.' : ''}`),
+        e(
+          'div',
+          { class: 'rand-btn' },
+          e('button', { class: 'btn-mare', onclick: () => intrebari(d, elev, { greseli: info.greseli, exersare }) }, exersare ? '▶ Exersează' : '▶ Începe provocarea'),
+          d.zi.personal ? null : e('button', { class: 'btn-mic', onclick: () => alegeNume(d) }, 'Nu sunt eu'),
+        ),
+      ),
+    );
+  }
+
+  function rezultatZi(d, elev, r, gresite) {
+    const J = window.Joc;
+    J.sunet.victorie();
+    arata(
+      card(
+        e('div', { class: 'icon-mare centru' }, '🔥'),
+        e('h1', {}, r.first ? (r.serie > 1 ? `${zileText(r.serie)} la rând!` : 'Gata pe azi!') : 'Ai exersat din nou!'),
+        e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
+        r.first ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `🪙 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null) : e('p', { class: 'sub' }, 'Recompensa se primește o dată pe zi.'),
+        r.plic
+          ? e('div', { class: 'plic-zi' }, e('b', {}, `🎁 ${r.serie} zile la rând: un plic cu abțibilduri!`), e('div', { class: 'plic-lista' }, r.plic.stickers.map((x) => e('span', { title: x.fact }, x.icon, ' ', x.name, x.isNew ? ' ✨' : ''))))
+          : null,
+        e('div', { class: 'rand-btn' }, gresite.length ? e('button', { class: 'btn-mare', onclick: () => repara(d, elev, gresite) }, `🔁 Repară greșelile (${gresite.length})`) : null, e('button', { class: 'btn-mic', onclick: () => inapoi(d, elev) }, 'Înapoi')),
+      ),
+      r.clasament?.length
+        ? card(
+            e('h2', { class: 'centru' }, '🔥 Seriile clasei'),
+            e('ol', { class: 'clasament-zi' }, r.clasament.map((x) => e('li', { class: x.id === elev.id ? 'eu' : '' }, e('span', {}, x.name, x.azi ? ' ✅' : ''), e('b', {}, `🔥 ${x.serie}`)))),
+          )
+        : null,
     );
   }
 
@@ -435,7 +529,7 @@
     app.replaceChildren(bara(d, elev), e('main', { class: 'tema' }, card(e('div', { class: 'exersare' }, '🔁 A doua șansă (nu se mai notează)'), zona)));
     function urm() {
       if (i >= gresite.length) {
-        return zona.replaceChildren(e('h1', {}, bune === gresite.length ? '🎉 Le-ai reparat pe toate!' : `Ai reparat ${bune} din ${gresite.length}.`), e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => alegeNume(d) }, 'Gata')));
+        return zona.replaceChildren(e('h1', {}, bune === gresite.length ? '🎉 Le-ai reparat pe toate!' : `Ai reparat ${bune} din ${gresite.length}.`), e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => inapoi(d, elev) }, 'Gata')));
       }
       const ex = J.reia(gresite[i]);
       delete ex.revine;

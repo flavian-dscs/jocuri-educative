@@ -234,6 +234,18 @@ CREATE TABLE IF NOT EXISTS recaps (
   UNIQUE (class_id, lesson)
 );
 
+-- provocarea zilnică acasă: câte un rând pe elev și zi (doar luni–vineri)
+CREATE TABLE IF NOT EXISTS daily (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  day        TEXT NOT NULL,
+  correct    INTEGER NOT NULL DEFAULT 0,
+  total      INTEGER NOT NULL DEFAULT 0,
+  xp         INTEGER NOT NULL DEFAULT 0,
+  coins      INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (student_id, day)
+);
+
 CREATE INDEX IF NOT EXISTS idx_answers_class ON answers(class_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_answers_student ON answers(student_id, cheie);
 CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, created_at);
@@ -273,6 +285,18 @@ function open(file = DB_FILE) {
     ['closes_at', 'TEXT'],
     ['options', "TEXT NOT NULL DEFAULT '{}'"], // fișa de lucru: variante, nume, răspunsuri, reflecție…
   ]) if (!hw.includes(c)) db.exec(`ALTER TABLE homework ADD COLUMN ${c} ${def}`);
+  // provocarea zilnică: codul clasei, linkurile personale, lecțiile alese și setarea școlii pentru serii
+  const cl = coloane('classes');
+  for (const [c, def] of [
+    ['zi_code', 'TEXT'],
+    ['zi_mod', "TEXT NOT NULL DEFAULT 'comun'"],
+    ['zi_lessons', "TEXT NOT NULL DEFAULT '[]'"],
+    ['zi_week', 'TEXT'],
+  ]) if (!cl.includes(c)) db.exec(`ALTER TABLE classes ADD COLUMN ${c} ${def}`);
+  db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_classes_zi ON classes(zi_code)');
+  if (!coloane('students').includes('zi_token')) db.exec('ALTER TABLE students ADD COLUMN zi_token TEXT');
+  db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_zi ON students(zi_token)');
+  if (!coloane('organizations').includes('zi_clasament')) db.exec('ALTER TABLE organizations ADD COLUMN zi_clasament INTEGER NOT NULL DEFAULT 1');
   const hr = coloane('homework_results');
   if (!hr.includes('choices')) db.exec('ALTER TABLE homework_results ADD COLUMN choices TEXT');
   if (!hr.includes('feedback')) db.exec('ALTER TABLE homework_results ADD COLUMN feedback TEXT');

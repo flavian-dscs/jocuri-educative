@@ -638,7 +638,11 @@ pub.get('/parinte/:token', (req, res) => {
       ).map((h) => ({ ...temaOut(h), code: undefined, facuta: !!h.first_at, corecte: h.best_correct, total: h.r_total }))
     : [];
   const lipite = one('SELECT COUNT(*) AS n FROM student_stickers WHERE student_id = ? AND count > 0', s.id).n;
+  const Z = require('./zi');
+  const ziAzi = Z.ziRo();
+  const zile = Z.zileFacute([s.id], ziAzi).get(s.id);
   res.json({
+    zi: cls ? { link: `/zi/p/${Z.tokenElev(s)}`, serie: Z.serie(zile, ziAzi), azi: zile.has(ziAzi), deScoala: Z.deScoala(ziAzi), facute: zile.size } : null,
     student: { first_name: s.first_name, gender: s.gender, level: elev.level, rank: elev.rank, xp: s.xp, coins: s.coins, levelXp: elev.levelXp, levelSize: elev.levelSize },
     class: cls ? { name: className(cls), school: one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name } : null,
     jocuri,

@@ -362,3 +362,7 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .recap-mod { display: grid; gap: 4px; justify-items: center; text-align: center; padding: 14px 10px; border: 2px solid var(--border, #e7e1d6); border-radius: 14px; background: var(--surface); cursor: pointer; font: inherit; color: inherit; }
 .recap-mod:hover { border-color: #3b82f6; background: #eef4ff; }
 .recap-mod-ic { font-size: 2rem; }
+.zi-mod { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+.zi-link { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; background: #fff7ed; border-radius: 12px; padding: 10px 12px; }
+.zi-lectii { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; padding: 8px 10px; border: 1px solid var(--border, #e7e1d6); border-radius: 10px; }
+.zi-serie { color: #ea580c; }

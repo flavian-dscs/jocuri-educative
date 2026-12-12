@@ -92,6 +92,7 @@ export async function dashboard({ params }) {
       tile('Sesiuni de joc (30 zile)', fmtNum(u.usage.totals.sessions)),
       tile('Dueluri (30 zile)', fmtNum(u.usage.totals.duels)),
     ),
+    ['director', 'superadmin'].includes(info.role) ? setariScoala(info.org) : null,
     card('Sesiuni de joc pe zile', barChart(u.usage.perDay.map((x) => ({ day: x.day, value: x.sessions })), { label: 'sesiuni de joc' })),
     h(
       'div',
@@ -118,6 +119,24 @@ export async function dashboard({ params }) {
       ),
     ),
   );
+}
+
+/** Setările școlii (doar directorul). */
+function setariScoala(org) {
+  const bifa = h('input', {
+    type: 'checkbox',
+    checked: !!org.zi_clasament,
+    onchange: async (e) => {
+      try {
+        await api.put(`/orgs/${org.id}/setari`, { zi_clasament: e.target.checked });
+        toast(e.target.checked ? 'Elevii văd seriile colegilor la provocarea zilei.' : 'Fiecare elev își vede doar seria lui.');
+      } catch (ex) {
+        e.target.checked = !e.target.checked;
+        toast(ex.message, 'error');
+      }
+    },
+  });
+  return card('⚙️ Setările școlii', h('label', { class: 'lectie-opt' }, bifa, h('span', {}, h('b', {}, '🔥 La provocarea zilei, elevii văd seriile colegilor'), h('div', { class: 'muted small' }, 'Clasamentul îi motivează pe mulți. Dacă îl oprești, fiecare copil își vede doar seria lui; învățătorii văd mereu toate seriile.'))));
 }
 
 // ---------- Profesori ----------
