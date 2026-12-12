@@ -47,7 +47,12 @@ export async function biletNou(cls, onDone) {
     { class: 'form' },
     h('p', { class: 'muted' }, 'În ultimele 5 minute din oră, elevii răspund la câteva întrebări din lecția de azi. Tu vezi pe loc cine a înțeles și ce trebuie reluat.'),
     h('div', { class: 'stack' }, h('b', {}, 'Din ce lecție?'), P.el),
-    fieldEl({ name: 'count', label: 'Câte întrebări', type: 'select', value: '3', options: [['3', '3 întrebări (recomandat)'], ['5', '5 întrebări']] }),
+    fieldEl({
+      row: [
+        { name: 'count', label: 'Câte întrebări', type: 'select', value: '3', options: [['3', '3 întrebări (recomandat)'], ['5', '5 întrebări']] },
+        { name: 'close_minutes', label: 'Se închide singur după', type: 'select', value: localStorage.getItem('je:bilet-minute') || '30', options: [['10', '10 minute'], ['15', '15 minute'], ['20', '20 minute'], ['30', '30 de minute'], ['45', '45 de minute'], ['60', 'o oră'], ['0', 'nu se închide singur (îl închid eu)']] },
+      ],
+    }),
     h('label', { class: 'lectie-opt' }, arata, h('span', {}, h('b', {}, 'La final, elevul vede ce a greșit'), h('div', { class: 'muted small' }, 'cu răspunsul corect și explicația. Dacă debifezi, elevul vede doar „Mulțumesc!”.'))),
     h('label', { class: 'lectie-opt' }, parere, h('span', {}, h('b', {}, 'Întrebare la final: „Cum ți s-a părut lecția?” 😀 🙂 😕'))),
     err,
@@ -62,7 +67,9 @@ export async function biletNou(cls, onDone) {
     const title = (titluri.length ? titluri.join(', ') : [...P.materii].map(numeMaterie).join(', ')).slice(0, 80);
     submit.disabled = true;
     try {
-      const r = await api.post(`/classes/${cls.id}/homework`, { kind: 'bilet', title: title || 'Bilet de ieșire', count: Number(new FormData(form).get('count')), lessons: [...P.alese], subjects: P.alese.size ? [] : [...P.materii], show_answers: arata.checked, feedback: parere.checked });
+      const minute = new FormData(form).get('close_minutes');
+      localStorage.setItem('je:bilet-minute', minute);
+      const r = await api.post(`/classes/${cls.id}/homework`, { close_minutes: Number(minute), kind: 'bilet', title: title || 'Bilet de ieșire', count: Number(new FormData(form).get('count')), lessons: [...P.alese], subjects: P.alese.size ? [] : [...P.materii], show_answers: arata.checked, feedback: parere.checked });
       m.close();
       onDone?.();
       biletLive(cls, r.homework.id, onDone);
@@ -142,7 +149,7 @@ export async function biletLive(cls, id, onChange) {
         h('div', { class: 'stack', style: { flex: 1 } },
           h('h3', { style: { margin: 0 } }, t.title),
           h('div', { class: 'muted small' }, `${t.count} întrebări · ${t.show_answers ? 'elevii văd la final ce au greșit' : 'elevii nu văd răspunsurile'}${t.feedback ? ' · cu „Cum ți s-a părut lecția?”' : ''}`),
-          t.closed ? h('span', { class: 'badge' }, '🔒 Biletul e închis') : h('div', { class: 'muted small' }, `Deschis până la ${new Date(t.closes_at).toLocaleTimeString('ro-RO', { hour: '2-digit', minute: '2-digit' })} (se închide singur după 30 de minute).`),
+          t.closed ? h('span', { class: 'badge' }, '🔒 Biletul e închis') : h('div', { class: 'muted small' }, t.closes_at ? `Deschis până la ${new Date(t.closes_at).toLocaleTimeString('ro-RO', { hour: '2-digit', minute: '2-digit' })}, apoi se închide singur.` : 'Deschis până îl închizi tu (🔒 Închide biletul).'),
           h('div', { class: 'stack', style: { gap: '6px' } },
             h('b', {}, '📱 Cu tableta: '),
             h('div', { class: 'tema-cod' }, t.code),

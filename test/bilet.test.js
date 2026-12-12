@@ -102,6 +102,20 @@ test('bilet de ieșire: aceleași întrebări pentru toți, tabletă și hârtie
     r = await inv('GET', `/classes/${cls}/bilete`);
     assert.deepEqual(r.body.deUrmarit.map((x) => x.id), [elevi[1].id]);
 
+    // pragul de închidere: ales de învățător, 0 = îl închide el
+    assert.equal((await inv('POST', `/classes/${cls}/homework`, { kind: 'bilet', title: 'x', lessons: [lectie], close_minutes: 7 })).status, 400);
+    r = await inv('POST', `/classes/${cls}/homework`, { kind: 'bilet', title: 'Fără prag', lessons: [lectie], close_minutes: 0 });
+    assert.equal(r.body.homework.closes_at, null);
+    assert.equal(r.body.homework.closed, false);
+    r = await inv('POST', `/classes/${cls}/homework`, { kind: 'bilet', title: 'Zece', lessons: [lectie], close_minutes: 10 });
+    const zece = r.body.homework;
+    assert.ok(Math.abs(Date.parse(zece.closes_at) - Date.now() - 10 * 60_000) < 60_000);
+    const { run } = require('../server/db');
+    run("UPDATE homework SET closes_at = '2000-01-01T00:00:00.000Z' WHERE id = ?", zece.id);
+    assert.equal((await inv('GET', `/homework/${zece.id}`)).body.homework.closed, true, 'a expirat');
+    r = await inv('PUT', `/homework/${zece.id}`, { active: true });
+    assert.equal(r.body.homework.closed, false, 'redeschis');
+
     // tema doar pentru unii elevi
     r = await inv('POST', `/classes/${cls}/homework`, { title: 'Recapitulare', lessons: [lectie], count: 5, only_students: [elevi[1].id, elevi[2].id] });
     assert.equal(r.status, 201);

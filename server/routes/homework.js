@@ -110,6 +110,8 @@ prof.post('/classes/:id/homework', (req, res) => {
   const due = !bilet && b.due_on ? date(b.due_on, 'Termen') : null;
   if (due && due < azi()) throw new HttpError(400, 'Termenul nu poate fi în trecut.');
   const title = str(b.title, bilet ? 'Titlul biletului' : 'Titlul temei', { max: 80 });
+  // după câte minute se închide singur biletul (0 = îl închide învățătorul)
+  const minute = bilet ? oneOf(b.close_minutes == null ? 30 : Number(b.close_minutes), 'Închiderea biletului', [0, 10, 15, 20, 30, 45, 60]) : 0;
   // tema doar pentru unii elevi (ex. cei care au greșit la biletul de ieșire)
   const ids = [...new Set((Array.isArray(b.only_students) ? b.only_students : []).map(Number))];
   const doar = ids.length ? all(`SELECT id FROM students WHERE class_id = ? AND active = 1 AND id IN (${ids.map(() => '?').join(',')})`, cls.id, ...ids).map((x) => x.id) : [];
@@ -134,7 +136,7 @@ prof.post('/classes/:id/homework', (req, res) => {
     b.show_answers === false ? 0 : 1,
     bilet && b.feedback !== false ? 1 : 0,
     JSON.stringify(doar),
-    bilet ? new Date(Date.now() + 30 * 60_000).toISOString() : null,
+    bilet && minute ? new Date(Date.now() + minute * 60_000).toISOString() : null,
   );
   log(req.user.id, cls.org_id, bilet ? 'bilet de ieșire' : 'temă creată', { [bilet ? 'bilet' : 'tema']: title, clasa: className(cls) });
   res.status(201).json({ homework: temaOut(one('SELECT * FROM homework WHERE id = ?', Number(r.lastInsertRowid))) });
@@ -227,8 +229,13 @@ prof.put('/homework/:id', (req, res) => {
   const active = b.active === undefined ? h.active : b.active ? 1 : 0;
   const due = b.due_on === undefined ? h.due_on : b.due_on ? date(b.due_on, 'Termen') : null;
   const recall = b.recall === undefined ? h.recall : b.recall ? 1 : 0;
-  // biletul redeschis mai primește 30 de minute
-  const closes = h.kind === 'bilet' && active && !h.active ? new Date(Date.now() + 30 * 60_000).toISOString() : h.closes_at;
+  // biletul redeschis primește din nou tot atâtea minute câte avea la început
+  const expirat = h.closes_at && h.closes_at < new Date().toISOString();
+  let closes = h.closes_at;
+  if (h.kind === 'bilet' && b.active && (!h.active || expirat) && h.closes_at) {
+    const durata = Math.max(5 * 60_000, Date.parse(h.closes_at) - Date.parse(`${h.created_at.replace(' ', 'T')}Z`));
+    closes = new Date(Date.now() + durata).toISOString();
+  }
   run('UPDATE homework SET active = ?, due_on = ?, recall = ?, closes_at = ? WHERE id = ?', active, due, recall, closes, h.id);
   res.json({ homework: temaOut(one('SELECT * FROM homework WHERE id = ?', h.id)) });
 });
