@@ -5,6 +5,7 @@ import { catalogLectii } from '../lectii.js';
 import { numeMaterie, procentBara } from '../materii-nume.js';
 import { studentCell } from './school.js';
 import { temaNoua } from './teme.js';
+import { biletCard } from './bilet.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -103,6 +104,7 @@ export async function raportPage({ params }) {
       {},
       head,
       card('Perioada', perioada),
+    biletCard(c, true),
       card(
         'Încă nu sunt răspunsuri',
         h(
@@ -124,6 +126,7 @@ export async function raportPage({ params }) {
     {},
     head,
     card('Perioada', perioada),
+    biletCard(c, true),
     h(
       'div',
       { class: 'tiles' },

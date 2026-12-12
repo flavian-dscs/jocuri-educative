@@ -22,6 +22,7 @@ import { catalogLectii } from '../lectii.js';
 import { numeMaterie, procentBara } from '../materii-nume.js';
 import { titluGrupa, exerseazaLectia } from './raport.js';
 import { temeCard } from './teme.js';
+import { biletCard } from './bilet.js';
 import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune } from '../outbox.js';
 
 function go(path) {
@@ -188,6 +189,7 @@ export async function classPage({ params, refresh }) {
       '▶ Joacă cu clasa',
       h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
     ),
+    biletCard(c, licenseOk),
     temeCard(c, licenseOk),
     card(
       `Elevii clasei (${d.students.length})`,

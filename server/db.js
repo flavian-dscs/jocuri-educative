@@ -246,6 +246,21 @@ function open(file = DB_FILE) {
   // linkul secret prin care părinții văd progresul copilului
   if (!db.prepare('PRAGMA table_info(students)').all().some((c) => c.name === 'parent_token')) db.exec('ALTER TABLE students ADD COLUMN parent_token TEXT');
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_parent ON students(parent_token)');
+  // biletul de ieșire: o „temă” scurtă, cu aceleași întrebări pentru toți, dată la finalul orei
+  const coloane = (t) => db.prepare(`PRAGMA table_info(${t})`).all().map((c) => c.name);
+  const hw = coloane('homework');
+  for (const [c, def] of [
+    ['kind', "TEXT NOT NULL DEFAULT 'tema'"],
+    ['show_answers', 'INTEGER NOT NULL DEFAULT 1'],
+    ['feedback', 'INTEGER NOT NULL DEFAULT 0'],
+    ['fixed', 'TEXT'],
+    ['only_students', "TEXT NOT NULL DEFAULT '[]'"],
+    ['recall', 'INTEGER NOT NULL DEFAULT 0'],
+    ['closes_at', 'TEXT'],
+  ]) if (!hw.includes(c)) db.exec(`ALTER TABLE homework ADD COLUMN ${c} ${def}`);
+  const hr = coloane('homework_results');
+  if (!hr.includes('choices')) db.exec('ALTER TABLE homework_results ADD COLUMN choices TEXT');
+  if (!hr.includes('feedback')) db.exec('ALTER TABLE homework_results ADD COLUMN feedback TEXT');
   return db;
 }
 

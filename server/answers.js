@@ -168,4 +168,4 @@ function deReluat(classId, { perElev = 6, zile = 30 } = {}) {
   return out;
 }
 
-module.exports = { curata, salveaza, raport, profilElev, deReluat, cheieGrup };
+module.exports = { curata, salveaza, raport, profilElev, deReluat, cheieGrup, exercitiu };

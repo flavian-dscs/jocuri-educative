@@ -327,3 +327,27 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .grid-2 .greu-item { grid-template-columns: minmax(0, 1fr) 110px auto; }
 .grid-2 .greu-item .procent { min-width: 0; }
 .tema-cod { font-size: 2.6rem; font-weight: 900; letter-spacing: .2em; text-align: center; background: #fff8e1; border: 2px dashed #f5b301; border-radius: 14px; padding: 10px; font-family: ui-monospace, monospace; }
+
+/* biletul de ieșire */
+.bilet-sus { display: flex; gap: 18px; align-items: flex-start; flex-wrap: wrap; }
+.bilet-qr { width: 190px; height: 190px; background: #fff; border-radius: 12px; border: 1px solid var(--line, #e3e7ef); padding: 6px; }
+.bilet-total { font-size: 1.1rem; margin-top: 6px; }
+.bilet-grupe { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+@media (max-width: 700px) { .bilet-grupe { grid-template-columns: 1fr; } }
+.bilet-grup { border-radius: 12px; padding: 10px 12px; background: #f6f7fb; }
+.bilet-grup.good { background: #e8f7ef; } .bilet-grup.warn { background: #fff6d6; } .bilet-grup.bad { background: #ffeaea; }
+.bilet-grup-n { font-size: 1.8rem; font-weight: 900; }
+.bilet-grea { background: #fff6d6; border-left: 5px solid #f5b301; border-radius: 10px; padding: 10px 12px; }
+.bilet-intrebare { border: 1px solid #e3e7ef; border-radius: 12px; padding: 10px 12px; display: grid; gap: 5px; }
+.bilet-var { display: grid; grid-template-columns: 1.8em minmax(120px, 2fr) 3fr 2.5em; gap: 8px; align-items: center; }
+.bilet-var.corect .bilet-var-txt { color: #15803d; font-weight: 800; }
+.bilet-lit { background: #eef0f4; border-radius: 6px; text-align: center; font-weight: 800; }
+.bilet-bara { height: 12px; background: #eef0f4; border-radius: 99px; overflow: hidden; }
+.bilet-bara i { display: block; height: 100%; background: #94a3b8; }
+.bilet-var.corect .bilet-bara i { background: #22c55e; }
+.bilet-fb { display: flex; gap: 14px; flex-wrap: wrap; font-size: 1.1rem; }
+.bilet-reia { background: #eef4ff; border-left: 5px solid #3b82f6; border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; display: grid; gap: 8px; }
+.bilet-urmarit { background: #f6f7fb; border-radius: 10px; padding: 8px 12px; }
+.lit-grup { display: flex; gap: 4px; }
+.lit-btn { min-width: 2.2em; }
+.lit-btn.lit-gresit { background: #fde2e2; border-color: #e5484d; color: #a02a2e; }

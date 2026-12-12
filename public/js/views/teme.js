@@ -32,12 +32,11 @@ export function arataLink(t) {
   });
 }
 
-/** Tema nouă. lessons: lecțiile alese dinainte (ex. din raport). */
-export async function temaNoua(cls, { lessons = [], onDone } = {}) {
-  let L = null;
-  try {
-    L = await catalogLectii();
-  } catch {}
+/**
+ * Alegerea lecțiilor (sau a unei materii întregi), folosită la teme și la biletul de ieșire.
+ * Întoarce {el, alese, materii}; onChange() e chemat la fiecare schimbare.
+ */
+export function pickerLectii(cls, L, lessons, onChange) {
   const alese = new Set(lessons);
   const materii = new Set();
   const grupe = L && cls.grade >= 1 && cls.grade <= 4 ? lectiiPeMaterii(L, cls.grade) : [];
@@ -45,14 +44,8 @@ export async function temaNoua(cls, { lessons = [], onDone } = {}) {
   const rezumat = h('div', { class: 'muted small' });
   const taburi = h('div', { class: 'actions' });
   const lista = h('div', { class: 'lectii-lista', style: { maxHeight: '300px', overflow: 'auto' } });
-  const titlu = fieldEl({ name: 'title', label: 'Titlul temei', placeholder: 'ex. Adunarea până la 100', required: true });
-  const titluInput = titlu.querySelector('input');
-  let titluAtins = false;
-  titluInput.addEventListener('input', () => (titluAtins = true));
-
   function deseneaza() {
     const lec = [...alese].map((id) => L?.gaseste(id)).filter(Boolean);
-    if (!titluAtins) titluInput.value = lec.length === 1 ? lec[0].titlu : lec.length ? `Recapitulare: ${lec.map((l) => l.titlu).join(', ')}`.slice(0, 80) : [...materii].map((m) => NUME_MATERII[m]).join(', ');
     rezumat.replaceChildren(lec.length ? `${lec.length === 1 ? 'Lecția aleasă' : `${lec.length} lecții alese`}: ${lec.map((l) => l.titlu).join(', ')}` : materii.size ? `Fără lecție anume: întrebări din ${[...materii].map((m) => NUME_MATERII[m]).join(', ')}.` : 'Alege lecțiile (sau bifează o materie întreagă).');
     taburi.replaceChildren(
       ...grupe.map((g) => {
@@ -76,15 +69,43 @@ export async function temaNoua(cls, { lessons = [], onDone } = {}) {
           ]
         : [h('p', { class: 'muted' }, 'Nu avem lecții pentru această clasă.')]),
     );
+    onChange?.();
   }
+  const el = h('div', { class: 'stack' }, taburi, lista, rezumat);
   deseneaza();
+  return { el, alese, materii, titluri: () => [...alese].map((id) => L?.gaseste(id)?.titlu).filter(Boolean) };
+}
+
+/**
+ * Tema nouă. lessons: lecțiile alese dinainte (ex. din raport).
+ * pentruElevi: [{id, name}] = tema apare doar acestor elevi (ex. cei care au greșit la biletul de ieșire).
+ */
+export async function temaNoua(cls, { lessons = [], onDone, pentruElevi = [] } = {}) {
+  let L = null;
+  try {
+    L = await catalogLectii();
+  } catch {}
+  const titlu = fieldEl({ name: 'title', label: 'Titlul temei', placeholder: 'ex. Adunarea până la 100', required: true });
+  const titluInput = titlu.querySelector('input');
+  let titluAtins = false;
+  titluInput.addEventListener('input', () => (titluAtins = true));
+  const P = pickerLectii(cls, L, lessons, () => {
+    if (titluAtins || !P) return;
+    const t = P.titluri();
+    titluInput.value = t.length === 1 ? t[0] : t.length ? `Recapitulare: ${t.join(', ')}`.slice(0, 80) : [...P.materii].map((m) => NUME_MATERII[m]).join(', ');
+  });
+  const t0 = P.titluri();
+  titluInput.value = t0.length === 1 ? t0[0] : t0.length ? `Recapitulare: ${t0.join(', ')}`.slice(0, 80) : '';
+  const alese = P.alese;
+  const materii = P.materii;
 
   const maine = new Date(Date.now() + 2 * 864e5).toISOString().slice(0, 10);
   const err = h('div', { class: 'form-error' });
   const form = h(
     'form',
     { class: 'form' },
-    h('div', { class: 'stack' }, h('b', {}, 'Ce exersează elevii?'), taburi, lista, rezumat),
+    h('div', { class: 'stack' }, h('b', {}, 'Ce exersează elevii?'), P.el),
+    pentruElevi.length ? h('div', { class: 'badge warn', style: { justifySelf: 'start' } }, `👥 Doar pentru ${pentruElevi.length} ${pentruElevi.length === 1 ? 'elev' : 'elevi'}: ${pentruElevi.map((x) => x.name).join(', ')}`) : null,
     titlu,
     fieldEl({
       row: [
@@ -104,7 +125,7 @@ export async function temaNoua(cls, { lessons = [], onDone } = {}) {
     const v = Object.fromEntries(new FormData(form));
     submit.disabled = true;
     try {
-      const r = await api.post(`/classes/${cls.id}/homework`, { title: v.title, count: Number(v.count), level: v.level, due_on: v.due_on || null, lessons: [...alese], subjects: alese.size ? [] : [...materii] });
+      const r = await api.post(`/classes/${cls.id}/homework`, { title: v.title, count: Number(v.count), level: v.level, due_on: v.due_on || null, lessons: [...alese], subjects: alese.size ? [] : [...materii], only_students: pentruElevi.map((x) => x.id) });
       m.close();
       arataLink(r.homework);
       onDone?.();
@@ -120,7 +141,8 @@ export async function temaNoua(cls, { lessons = [], onDone } = {}) {
 export async function rezultateTema(id, onChange) {
   const d = await api.get(`/homework/${id}`);
   const t = d.homework;
-  const facut = d.students.filter((s) => s.result);
+  const elevi = t.only_students.length ? d.students.filter((s) => t.only_students.includes(s.id)) : d.students;
+  const facut = elevi.filter((s) => s.result);
   const status = (s) => (s.result ? h('span', { class: `badge ${s.result.best_correct / s.result.total >= 0.7 ? 'good' : 'warn'}` }, `✅ ${s.result.best_correct} / ${s.result.total}`) : h('span', { class: 'badge' }, 'nu a făcut-o încă'));
   const m = modal({
     title: `📝 ${t.title}`,
@@ -128,7 +150,7 @@ export async function rezultateTema(id, onChange) {
     body: h(
       'div',
       { class: 'stack' },
-      h('p', {}, h('b', {}, `${facut.length} din ${d.students.length} elevi`), ' au trimis tema', t.due_on ? ` · termen ${fmtDate(t.due_on)}` : '', t.closed ? ' · închisă' : ''),
+      h('p', {}, h('b', {}, `${facut.length} din ${elevi.length} elevi`), ' au trimis tema', t.due_on ? ` · termen ${fmtDate(t.due_on)}` : '', t.closed ? ' · închisă' : ''),
       table(
         [
           { label: 'Elev', render: (s) => studentCell(s, 28) },
@@ -136,7 +158,7 @@ export async function rezultateTema(id, onChange) {
           { label: 'Încercări', class: 'num', render: (s) => s.result?.attempts ?? '' },
           { label: 'Trimisă', render: (s) => (s.result ? h('span', { class: 'small' }, fmtDate(s.result.first_at)) : '') },
         ],
-        d.students,
+        elevi,
       ),
       d.grele.length
         ? h(
@@ -172,9 +194,9 @@ export function temeCard(c, licenseOk) {
         homework.length
           ? table(
               [
-                { label: 'Tema', render: (t) => h('div', {}, h('b', {}, t.title), h('div', { class: 'muted small' }, `${t.count} întrebări · cod ${t.code}`)) },
+                { label: 'Tema', render: (t) => h('div', {}, h('b', {}, t.title), h('div', { class: 'muted small' }, `${t.count} întrebări · cod ${t.code}`, t.only_students.length ? ` · 👥 pentru ${t.only_students.length} elevi` : '')) },
                 { label: 'Termen', render: (t) => (t.closed ? h('span', { class: 'badge' }, 'închisă') : t.due_on ? fmtDate(t.due_on) : '—') },
-                { label: 'Au făcut-o', class: 'num', render: (t) => `${t.done} / ${students}` },
+                { label: 'Au făcut-o', class: 'num', render: (t) => `${t.done} / ${t.only_students.length || students}` },
                 { label: 'Media', class: 'num', render: (t) => (t.procent == null ? '—' : `${t.procent}%`) },
               ],
               homework,

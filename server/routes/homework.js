@@ -10,6 +10,7 @@ const { SUBJECTS, rowOut } = require('../questions');
 const answers = require('../answers');
 const { getGame } = require('../games');
 const S = require('../stickers');
+const QRCode = require('qrcode');
 
 const LECTIE = /^[1-4]-[a-z]+-[a-z0-9-]{1,60}$/;
 const MATERII = Object.keys(SUBJECTS);
@@ -27,6 +28,17 @@ function codNou() {
 const azi = () => new Date().toISOString().slice(0, 10);
 const licentaOk = (orgId) => ['activa', 'expira_curand'].includes(licenseState(orgId).status);
 
+/** Biletul de ieșire: puțin XP, doar pentru participare (nu contează câte sunt corecte). */
+const RECOMPENSA_BILET = { xp: 10, coins: 1 };
+const FEEDBACK = ['bine', 'aproape', 'greu'];
+const json = (v, implicit) => {
+  try {
+    return v ? JSON.parse(v) : implicit;
+  } catch {
+    return implicit;
+  }
+};
+
 /** XP și bănuți pentru tema făcută (doar prima dată). */
 function recompensaTema(correct) {
   const c = Math.max(0, Math.min(30, Number(correct) || 0));
@@ -34,7 +46,14 @@ function recompensaTema(correct) {
 }
 
 function temaOut(h) {
+  const expirat = h.closes_at && h.closes_at < new Date().toISOString();
   return {
+    kind: h.kind || 'tema',
+    show_answers: !!h.show_answers,
+    feedback: !!h.feedback,
+    only_students: json(h.only_students, []),
+    recall: !!h.recall,
+    closes_at: h.closes_at || null,
     id: h.id,
     code: h.code,
     title: h.title,
@@ -46,7 +65,7 @@ function temaOut(h) {
     due_on: h.due_on,
     active: !!h.active,
     created_at: h.created_at,
-    closed: !h.active || (h.due_on && h.due_on < azi()),
+    closed: !h.active || !!expirat || !!(h.due_on && h.due_on < azi()),
   };
 }
 
@@ -67,7 +86,7 @@ prof.get('/classes/:id/homework', (req, res) => {
   const rows = all(
     `SELECT h.*, u.name AS author, (SELECT COUNT(*) FROM homework_results r JOIN students s ON s.id = r.student_id AND s.active = 1 AND s.class_id = h.class_id WHERE r.homework_id = h.id) AS done,
        (SELECT ROUND(AVG(100.0 * r.best_correct / MAX(1, r.total))) FROM homework_results r WHERE r.homework_id = h.id) AS procent
-     FROM homework h LEFT JOIN users u ON u.id = h.created_by WHERE h.class_id = ? ORDER BY h.id DESC LIMIT 50`,
+     FROM homework h LEFT JOIN users u ON u.id = h.created_by WHERE h.class_id = ? AND h.kind = 'tema' ORDER BY h.id DESC LIMIT 50`,
     cls.id,
   ).map((h) => ({ ...temaOut(h), author: h.author, done: h.done, procent: h.procent ?? null }));
   res.json({ homework: rows, students: elevi });
@@ -84,15 +103,22 @@ prof.post('/classes/:id/homework', (req, res) => {
   if (subjects.some((s) => !MATERII.includes(s))) throw new HttpError(400, 'Materiile alese nu sunt valide.');
   if (!lessons.length && !subjects.length) throw new HttpError(400, 'Alege cel puțin o lecție sau o materie.');
   const grade = cls.grade >= 1 && cls.grade <= 4 ? cls.grade : int(b.grade, 'Clasa', { min: 1, max: 4 });
-  const count = oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15, 20]);
+  const kind = oneOf(b.kind || 'tema', 'Tipul', ['tema', 'bilet']);
+  const bilet = kind === 'bilet';
+  const count = bilet ? oneOf(Number(b.count) || 3, 'Numărul de întrebări', [3, 5]) : oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15, 20]);
   const level = oneOf(b.level || 'normal', 'Nivelul', ['normal', 'recapitulare']);
-  const due = b.due_on ? date(b.due_on, 'Termen') : null;
+  const due = !bilet && b.due_on ? date(b.due_on, 'Termen') : null;
   if (due && due < azi()) throw new HttpError(400, 'Termenul nu poate fi în trecut.');
-  const title = str(b.title, 'Titlul temei', { max: 80 });
-  if (one('SELECT COUNT(*) AS n FROM homework WHERE class_id = ? AND active = 1', cls.id).n >= 30) throw new HttpError(409, 'Clasa are deja 30 de teme deschise. Închide-le pe cele vechi.');
+  const title = str(b.title, bilet ? 'Titlul biletului' : 'Titlul temei', { max: 80 });
+  // tema doar pentru unii elevi (ex. cei care au greșit la biletul de ieșire)
+  const ids = [...new Set((Array.isArray(b.only_students) ? b.only_students : []).map(Number))];
+  const doar = ids.length ? all(`SELECT id FROM students WHERE class_id = ? AND active = 1 AND id IN (${ids.map(() => '?').join(',')})`, cls.id, ...ids).map((x) => x.id) : [];
+  if (ids.length && doar.length !== ids.length) throw new HttpError(400, 'Unii elevi aleși nu sunt în această clasă.');
+  if (!bilet && one("SELECT COUNT(*) AS n FROM homework WHERE class_id = ? AND active = 1 AND kind = 'tema'", cls.id).n >= 30) throw new HttpError(409, 'Clasa are deja 30 de teme deschise. Închide-le pe cele vechi.');
+  if (bilet) run("UPDATE homework SET active = 0 WHERE class_id = ? AND kind = 'bilet' AND active = 1", cls.id); // un singur bilet deschis pe clasă
   const code = codNou();
   const r = run(
-    'INSERT INTO homework (org_id, class_id, created_by, code, title, grade, lessons, subjects, level, count, due_on) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+    'INSERT INTO homework (org_id, class_id, created_by, code, title, grade, lessons, subjects, level, count, due_on, kind, show_answers, feedback, only_students, closes_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
     cls.org_id,
     cls.id,
     req.user.id,
@@ -104,8 +130,13 @@ prof.post('/classes/:id/homework', (req, res) => {
     level,
     count,
     due,
+    kind,
+    b.show_answers === false ? 0 : 1,
+    bilet && b.feedback !== false ? 1 : 0,
+    JSON.stringify(doar),
+    bilet ? new Date(Date.now() + 30 * 60_000).toISOString() : null,
   );
-  log(req.user.id, cls.org_id, 'temă creată', { tema: title, clasa: className(cls) });
+  log(req.user.id, cls.org_id, bilet ? 'bilet de ieșire' : 'temă creată', { [bilet ? 'bilet' : 'tema']: title, clasa: className(cls) });
   res.status(201).json({ homework: temaOut(one('SELECT * FROM homework WHERE id = ?', Number(r.lastInsertRowid))) });
 });
 
@@ -120,12 +151,72 @@ prof.get('/homework/:id', (req, res) => {
      GROUP BY cheie HAVING gresite >= 1 ORDER BY gresite DESC, total DESC LIMIT 8`,
     h.id,
   );
+  const out = (r) => (r ? { ...r, choices: json(r.choices, null) } : null);
   res.json({
     homework: temaOut(h),
-    class: { id: cls.id, name: className(cls) },
-    students: elevi.map((s) => ({ ...s, result: rez.get(s.id) || null })),
+    class: { id: cls.id, name: className(cls), grade: cls.grade },
+    students: elevi.map((s) => ({ ...s, result: out(rez.get(s.id)) })),
     grele,
+    questions: h.kind === 'bilet' ? json(h.fixed, null) : undefined,
   });
+});
+
+/** Biletele de ieșire ale clasei: rezumatul fiecăruia și elevii care au avut des nevoie de ajutor. */
+prof.get('/classes/:id/bilete', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const bilete = all("SELECT * FROM homework WHERE class_id = ? AND kind = 'bilet' ORDER BY id DESC LIMIT 30", cls.id);
+  const elevi = all('SELECT * FROM students WHERE class_id = ? AND active = 1', cls.id);
+  const activi = new Set(elevi.map((s) => s.id));
+  const ajutor = new Map(); // elev -> de câte ori a fost „roșu” în ultimele 5 bilete
+  const lista = bilete.map((h, i) => {
+    const rez = all('SELECT student_id, correct, total, feedback FROM homework_results WHERE homework_id = ?', h.id).filter((r) => activi.has(r.student_id));
+    const grup = { verde: 0, galben: 0, rosu: 0 };
+    const fb = { bine: 0, aproape: 0, greu: 0 };
+    for (const r of rez) {
+      const p = r.total ? r.correct / r.total : 0;
+      const g = p >= 1 ? 'verde' : p >= 0.6 ? 'galben' : 'rosu';
+      grup[g]++;
+      if (r.feedback in fb) fb[r.feedback]++;
+      if (g === 'rosu' && i < 5) ajutor.set(r.student_id, (ajutor.get(r.student_id) || 0) + 1);
+    }
+    const t = temaOut(h);
+    return { id: t.id, code: t.code, title: t.title, lessons: t.lessons, subjects: t.subjects, created_at: t.created_at, closed: t.closed, recall: t.recall, count: t.count, raspunsuri: rez.length, grup, feedback: fb };
+  });
+  const nume = new Map(elevi.map((s) => [s.id, s]));
+  const deUrmarit = [...ajutor].filter(([, n]) => n >= 2).map(([id, n]) => ({ ...withProgress(nume.get(id)), ori: n })).sort((a, b) => b.ori - a.ori);
+  res.json({ bilete: lista, deUrmarit, elevi: elevi.length });
+});
+
+/** Varianta pe hârtie: învățătorul trece ce a încercuit fiecare elev pe bilețel. */
+prof.post('/homework/:id/hartie', (req, res) => {
+  const h = getTema(req.params.id);
+  const cls = getClassOr404(h.class_id);
+  requireClassAccess(req.user, cls);
+  if (h.kind !== 'bilet') throw new HttpError(400, 'Doar biletele de ieșire au variantă pe hârtie.');
+  const intrebari = json(h.fixed, null);
+  if (!intrebari) throw new HttpError(409, 'Întrebările biletului nu sunt încă pregătite. Deschide bilețelele sau proiecția și încearcă din nou.');
+  const lista = Array.isArray(req.body?.rezultate) ? req.body.rezultate.slice(0, 200) : [];
+  let salvate = 0;
+  tx(() => {
+    for (const x of lista) {
+      const s = one('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1', Number(x?.student_id), cls.id);
+      if (!s) continue;
+      const alegeri = intrebari.map((q, i) => {
+        const v = x.choices?.[i];
+        return Number.isInteger(v) && v >= 0 && v < q.choices.length ? v : null;
+      });
+      const fb = FEEDBACK.includes(x.feedback) ? x.feedback : null;
+      run('DELETE FROM answers WHERE homework_id = ? AND student_id = ?', h.id, s.id);
+      if (alegeri.every((v) => v == null)) {
+        run('DELETE FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id);
+        continue;
+      }
+      salveazaBilet(h, s, intrebari, alegeri, fb, { suprascrie: true });
+      salvate++;
+    }
+  });
+  res.json({ ok: true, salvate });
 });
 
 prof.put('/homework/:id', (req, res) => {
@@ -135,7 +226,10 @@ prof.put('/homework/:id', (req, res) => {
   const b = req.body || {};
   const active = b.active === undefined ? h.active : b.active ? 1 : 0;
   const due = b.due_on === undefined ? h.due_on : b.due_on ? date(b.due_on, 'Termen') : null;
-  run('UPDATE homework SET active = ?, due_on = ? WHERE id = ?', active, due, h.id);
+  const recall = b.recall === undefined ? h.recall : b.recall ? 1 : 0;
+  // biletul redeschis mai primește 30 de minute
+  const closes = h.kind === 'bilet' && active && !h.active ? new Date(Date.now() + 30 * 60_000).toISOString() : h.closes_at;
+  run('UPDATE homework SET active = ?, due_on = ?, recall = ?, closes_at = ? WHERE id = ?', active, due, recall, closes, h.id);
   res.json({ homework: temaOut(one('SELECT * FROM homework WHERE id = ?', h.id)) });
 });
 
@@ -181,6 +275,31 @@ pub.use(['/tema', '/parinte'], (req, _res, next) => {
   next();
 });
 
+/** Rândurile pentru raport (tabelul answers), din întrebările fixe ale biletului și alegerile elevului. */
+function randuriBilet(intrebari, alegeri) {
+  return intrebari.flatMap((q, i) => {
+    if (alegeri[i] == null) return [];
+    const corect = alegeri[i] === q.correctIndex;
+    return [{ subject: q.subject, topic: q.topic, lesson: q.lectie, prompt: q.visual ? `${q.visual} · ${q.prompt}` : q.prompt, answer: q.choices[q.correctIndex], correct: corect, ...(corect ? {} : { ex: q }) }];
+  });
+}
+
+/** Salvează biletul unui elev (de pe tabletă sau trecut de pe hârtie). */
+function salveazaBilet(h, s, intrebari, alegeri, feedback, { suprascrie = false } = {}) {
+  const correct = alegeri.filter((v, i) => v === intrebari[i].correctIndex).length;
+  const total = intrebari.length;
+  const vechi = one('SELECT * FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id);
+  const reward = vechi ? { xp: 0, coins: 0 } : RECOMPENSA_BILET;
+  answers.salveaza({ orgId: h.org_id, classId: h.class_id, studentId: s.id, homeworkId: h.id }, randuriBilet(intrebari, alegeri));
+  if (vechi && suprascrie) {
+    run("UPDATE homework_results SET correct = ?, total = ?, best_correct = ?, choices = ?, feedback = ?, last_at = datetime('now') WHERE homework_id = ? AND student_id = ?", correct, total, correct, JSON.stringify(alegeri), feedback, h.id, s.id);
+  } else if (!vechi) {
+    run('INSERT INTO homework_results (homework_id, student_id, correct, total, best_correct, attempts, xp, coins, choices, feedback) VALUES (?, ?, ?, ?, ?, 1, ?, ?, ?, ?)', h.id, s.id, correct, total, correct, reward.xp, reward.coins, JSON.stringify(alegeri), feedback);
+    run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', reward.xp, reward.coins, s.id);
+  }
+  return { correct, total, reward };
+}
+
 function temaDupaCod(code) {
   const c = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
   const h = c.length >= 6 && c.length <= 10 ? one('SELECT * FROM homework WHERE code = ?', c) : null;
@@ -192,29 +311,69 @@ pub.get('/tema/:code', (req, res) => {
   const h = temaDupaCod(req.params.code);
   const cls = getClassOr404(h.class_id);
   const t = temaOut(h);
+  const doar = new Set(t.only_students);
   const elevi = all('SELECT * FROM students WHERE class_id = ? AND active = 1 ORDER BY first_name, last_name', cls.id);
   const nume = displayNames(elevi);
+  const pentru = doar.size ? elevi.filter((s) => doar.has(s.id)) : elevi;
   const facut = new Set(all('SELECT student_id FROM homework_results WHERE homework_id = ?', h.id).map((r) => r.student_id));
   // întrebările profesorilor din școală, pentru lecțiile / materiile temei
   const prof = all('SELECT * FROM questions WHERE org_id = ? AND active = 1 AND grade = ?', cls.org_id, h.grade)
     .map(rowOut)
     .filter((q) => (t.lessons.length ? t.lessons.includes(q.lesson) : t.subjects.includes(q.subject)));
   res.json({
-    homework: { code: t.code, title: t.title, grade: t.grade, lessons: t.lessons, subjects: t.subjects, level: t.level, count: t.count, due_on: t.due_on, closed: t.closed || !licentaOk(h.org_id) },
+    homework: { code: t.code, title: t.title, grade: t.grade, lessons: t.lessons, subjects: t.subjects, level: t.level, count: t.count, due_on: t.due_on, closed: t.closed || !licentaOk(h.org_id), kind: t.kind, show_answers: t.show_answers, feedback: t.feedback },
     class: { name: className(cls), school: one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name },
-    students: elevi.map((s) => ({ id: s.id, name: nume.get(s.id), gender: s.gender, level: progress(s.xp).level, done: facut.has(s.id) })),
+    fixed: t.kind === 'bilet' ? json(h.fixed, null) : null,
+    students: pentru.map((s) => ({ id: s.id, name: nume.get(s.id), gender: s.gender, level: progress(s.xp).level, done: facut.has(s.id) })),
     questions: prof,
   });
+});
+
+/**
+ * Întrebările biletului de ieșire sunt aceleași pentru toți elevii (și pentru bilețelele tipărite):
+ * prima pagină care le generează le fixează, celelalte le primesc pe acestea.
+ */
+pub.post('/tema/:code/intrebari', (req, res) => {
+  const h = temaDupaCod(req.params.code);
+  if (h.kind !== 'bilet') throw new HttpError(400, 'Doar biletele de ieșire au întrebări fixe.');
+  if (h.fixed) return res.json({ fixed: JSON.parse(h.fixed) });
+  const lista = (Array.isArray(req.body?.questions) ? req.body.questions : []).map((q) => answers.exercitiu({ ...q, potrivire: undefined })).filter(Boolean).map((x) => JSON.parse(x));
+  if (lista.length !== h.count) throw new HttpError(400, 'Întrebările biletului nu sunt valide.');
+  run('UPDATE homework SET fixed = ? WHERE id = ? AND fixed IS NULL', JSON.stringify(lista), h.id);
+  res.json({ fixed: JSON.parse(one('SELECT fixed FROM homework WHERE id = ?', h.id).fixed) });
+});
+
+/** Codul QR pentru linkul temei / biletului (SVG). */
+pub.get('/qr.svg', async (req, res) => {
+  const text = String(req.query.text || '').slice(0, 200);
+  if (!text) throw new HttpError(400, 'Lipsește textul.');
+  res.type('image/svg+xml').set('Cache-Control', 'public, max-age=86400').send(await QRCode.toString(text, { type: 'svg', margin: 1, errorCorrectionLevel: 'M' }));
 });
 
 pub.post('/tema/:code/trimite', (req, res) => {
   const h = temaDupaCod(req.params.code);
   const t = temaOut(h);
-  if (t.closed) throw new HttpError(409, 'Tema s-a închis.');
+  const bilet = t.kind === 'bilet';
+  if (t.closed) throw new HttpError(409, bilet ? 'Biletul s-a închis.' : 'Tema s-a închis.');
   if (!licentaOk(h.org_id)) throw new HttpError(402, 'Tema nu mai poate fi trimisă.');
   const b = req.body || {};
   const s = one('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1', Number(b.student_id), h.class_id);
-  if (!s) throw new HttpError(400, 'Alege-ți numele din listă.');
+  if (!s || (t.only_students.length && !t.only_students.includes(s.id))) throw new HttpError(400, 'Alege-ți numele din listă.');
+  if (bilet) {
+    const intrebari = json(h.fixed, null);
+    if (!intrebari) throw new HttpError(409, 'Biletul nu este pregătit. Reîncarcă pagina.');
+    if (one('SELECT 1 FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id)) throw new HttpError(409, 'Ai trimis deja biletul. Mulțumesc!');
+    const alegeri = intrebari.map((q, i) => {
+      const v = b.choices?.[i];
+      return Number.isInteger(v) && v >= 0 && v < q.choices.length ? v : null;
+    });
+    if (alegeri.some((v) => v == null)) throw new HttpError(400, 'Răspunde la toate întrebările înainte să trimiți biletul.');
+    const fb = FEEDBACK.includes(b.feedback) ? b.feedback : null;
+    const r = tx(() => salveazaBilet(h, s, intrebari, alegeri, fb));
+    const before = progress(s.xp);
+    const after = progress(s.xp + r.reward.xp);
+    return res.status(201).json({ correct: r.correct, total: r.total, first: true, ...r.reward, coinsTotal: s.coins + r.reward.coins, level: after.level, levelUp: after.level > before.level });
+  }
   const lista = (Array.isArray(b.answers) ? b.answers : []).slice(0, h.count);
   const curate = answers.curata(lista);
   if (curate.length < Math.min(h.count, 3)) throw new HttpError(400, 'Răspunde la toate întrebările înainte să trimiți tema.');
@@ -259,7 +418,7 @@ pub.get('/parinte/:token', (req, res) => {
   const teme = cls
     ? all(
         `SELECT h.*, r.best_correct, r.total AS r_total, r.first_at FROM homework h LEFT JOIN homework_results r ON r.homework_id = h.id AND r.student_id = ?
-         WHERE h.class_id = ? ORDER BY h.id DESC LIMIT 8`,
+         WHERE h.class_id = ? AND h.kind = 'tema' ORDER BY h.id DESC LIMIT 8`,
         s.id,
         cls.id,
       ).map((h) => ({ ...temaOut(h), code: undefined, facuta: !!h.first_at, corecte: h.best_correct, total: h.r_total }))

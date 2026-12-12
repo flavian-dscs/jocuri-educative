@@ -36,6 +36,33 @@
   .muted { color: var(--muted); }
   .rand-btn { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
   .exersare { align-self: center; background: #eef4ff; color: #1d4ed8; border-radius: 99px; padding: 4px 14px; font-weight: 800; }
+  /* biletul de ieșire */
+  .varianta.ales { outline: 5px solid var(--albastru); background: #eef4ff; }
+  .fb-grila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px; }
+  @media (max-width: 560px) { .fb-grila { grid-template-columns: 1fr; } }
+  .fb-btn { border: 0; background: #f4f6fb; border-radius: 18px; padding: 16px 8px; font-weight: 900; font-size: 1.1rem; box-shadow: 0 3px 0 #d8dee9; }
+  .fb-btn b { display: block; font-size: 3rem; }
+  .greseala { border-left: 6px solid var(--rosu, #e5484d); background: #fff7f7; border-radius: 12px; padding: 10px 14px; margin-top: 10px; text-align: left; }
+  .greseala .corect-txt { color: var(--verde); font-weight: 900; }
+  /* proiecția pe tablă */
+  .proiectie { width: min(1200px, 100%); margin: 0 auto; padding: 18px; display: flex; flex-direction: column; gap: 16px; flex: 1; }
+  .proiectie .enunt { font-size: clamp(1.8rem, 4.5vw, 3.2rem); font-weight: 900; text-align: center; }
+  .proiectie .vizual { font-size: clamp(3rem, 8vw, 6rem); text-align: center; }
+  .proiectie .lit-grila { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .proiectie .lit { background: #fff; border-radius: 20px; box-shadow: var(--umbra); padding: 18px 22px; font-size: clamp(1.4rem, 3.4vw, 2.4rem); font-weight: 800; display: flex; gap: 14px; align-items: center; }
+  .proiectie .lit b { background: var(--albastru); color: #fff; border-radius: 12px; min-width: 1.8em; text-align: center; }
+  .proiectie .lit.corect-p { background: #e8f7ef; outline: 5px solid var(--verde); }
+  .proiectie .nav { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .cod-mare { font-size: clamp(2.4rem, 7vw, 4.5rem); font-weight: 900; letter-spacing: .15em; text-align: center; }
+  /* bilețelele tipărite */
+  .foaie { background: #fff; color: #000; padding: 10px; }
+  .biletele { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .biletel { border: 1.5px dashed #888; padding: 10px 12px; break-inside: avoid; font-size: 12px; line-height: 1.35; }
+  .biletel h3 { font-size: 14px; margin: 0 0 4px; }
+  .biletel .q { margin-top: 6px; }
+  .biletel .opt { display: inline-block; margin-right: 10px; }
+  .biletel .cerc { display: inline-block; width: 1.4em; height: 1.4em; border: 1.5px solid #000; border-radius: 50%; text-align: center; line-height: 1.3em; font-weight: 800; margin-right: 3px; }
+  @media print { .nu-tipari { display: none !important; } body, #app { background: #fff !important; } .foaie { padding: 0; } }
 </style>
 </head>
 <body>
@@ -47,6 +74,9 @@
   const cod = (location.pathname.split('/')[2] || new URLSearchParams(location.search).get('cod') || '').toUpperCase();
   const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'materii', 'intrebari', 'joc'];
   const NETRIMISE = 'je:teme-netrimise';
+  const MOD = new URLSearchParams(location.search).get('mod') || ''; // proiectie | bilete | pregateste
+  const LITERE = 'ABCD';
+  const FB = [['bine', '😀', 'Am înțeles tot'], ['aproape', '🙂', 'Am înțeles aproape tot'], ['greu', '😕', 'Mi-a fost greu']];
   let el; // Joc.el, după încărcare
 
   function e(tag, attrs, ...kids) {
@@ -115,14 +145,44 @@
     }
     el = window.Joc.el;
     trimitePeCeleNetrimise();
+    if (t.kind === 'bilet') {
+      try {
+        if (!d.fixed) d.fixed = await fixeaza(d);
+      } catch (err) {
+        return arata(card(e('p', { class: 'eroare' }, err.message)));
+      }
+      if (MOD === 'pregateste') return window.parent?.postMessage({ tip: 'bilet-pregatit', code: t.code }, location.origin);
+      if (MOD === 'proiectie') return proiectie(d);
+      if (MOD === 'bilete') return biletele(d);
+    }
     alegeNume(d);
   }
 
+  /** Alege întrebările biletului (aceleași pentru toți) și le trimite serverului; primul care le trimite le fixează. */
+  async function fixeaza(d) {
+    const Q = window.JOCURI_INTREBARI;
+    const t = d.homework;
+    const gen = Q.pentru(t.grade, Q.disponibile(t.grade).filter((m) => !t.subjects.length || t.subjects.includes(m) || t.lessons.length));
+    const lista = [];
+    const vazute = new Set();
+    for (let k = 0; lista.length < t.count && k < 200; k++) {
+      const ex = gen.next();
+      const cheie = (ex.visual || '') + ex.prompt;
+      if (vazute.has(cheie) || !Array.isArray(ex.choices) || ex.choices.length < 2) continue;
+      vazute.add(cheie);
+      const { potrivire, ...simplu } = ex;
+      lista.push(simplu);
+    }
+    const r = await cere(`/api/tema/${encodeURIComponent(t.code)}/intrebari`, { questions: lista });
+    return r.fixed;
+  }
+
   function antet(d, extra) {
-    return card(e('h1', {}, '📝 ', d.homework.title), e('p', { class: 'sub' }, [d.class.name, d.class.school].filter(Boolean).join(' · ')), d.homework.due_on ? e('p', { class: 'sub' }, `Termen: ${new Date(d.homework.due_on + 'T12:00').toLocaleDateString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long' })}`) : null, extra);
+    return card(e('h1', {}, d.homework.kind === 'bilet' ? '🎟️ ' : '📝 ', d.homework.title), e('p', { class: 'sub' }, [d.class.name, d.class.school].filter(Boolean).join(' · ')), d.homework.due_on ? e('p', { class: 'sub' }, `Termen: ${new Date(d.homework.due_on + 'T12:00').toLocaleDateString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long' })}`) : null, extra);
   }
 
   function alegeNume(d) {
+    if (d.homework.kind === 'bilet') return alegeNumeBilet(d);
     if (d.homework.closed) return arata(antet(d, e('p', { class: 'eroare' }, 'Tema s-a închis. Poți să o exersezi, dar nu se mai trimite.')), card(e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => intrebari(d, null) }, 'Exersează ▶'))));
     const ultim = Number(localStorage.getItem('je:tema-elev'));
     arata(
@@ -154,7 +214,7 @@
   function bara(d, elev) {
     const J = window.Joc;
     const btnCitire = e('button', { class: `btn-mic ${citireAuto(d.homework.grade) ? 'activ' : ''}`, title: 'Citește automat întrebările', onclick: (ev) => { localStorage.setItem('jocuri:citire', citireAuto(d.homework.grade) ? '0' : '1'); ev.currentTarget.classList.toggle('activ', citireAuto(d.homework.grade)); if (!citireAuto(d.homework.grade)) J.opresteVocea(); } }, '📢');
-    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, '📝 ', elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, 'speechSynthesis' in window ? btnCitire : null, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
+    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, d.homework.kind === 'bilet' ? '🎟️ ' : '📝 ', elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, 'speechSynthesis' in window ? btnCitire : null, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
   }
 
   function intrebari(d, elev) {
@@ -268,6 +328,137 @@
       if (citireAuto(d.homework.grade)) setTimeout(() => nod.isConnected && J.citeste(ex), 300);
     }
     urm();
+  }
+
+  // =================================================================== 🎟️ BILETUL DE IEȘIRE
+  function alegeNumeBilet(d) {
+    if (d.homework.closed) return arata(antet(d, e('p', { class: 'eroare' }, 'Biletul s-a închis. Mulțumesc!')));
+    arata(
+      antet(d, e('p', { class: 'centru' }, `${d.homework.count} întrebări despre lecția de azi. Răspunde singur, fără grabă.`)),
+      card(
+        e('h2', { class: 'centru' }, 'Cine ești?'),
+        e('div', { class: 'nume-grila' }, d.students.map((s) => e('button', { class: `nume-btn ${s.done ? 'facut' : ''}`, disabled: s.done, onclick: () => bilet(d, s) }, e('span', { class: 'av' }, s.gender === 'F' ? '👧' : '👦'), s.name, s.done ? e('small', {}, '✅ trimis') : null))),
+      ),
+    );
+  }
+
+  /** Întrebarea fără să arate imediat dacă e corectă: elevul alege, poate schimba, apoi merge mai departe. */
+  function intrebareNeutra(ex, laAlegere) {
+    const butoane = ex.choices.map((c, i) => e('button', { class: 'varianta', onclick: () => (butoane.forEach((b, j) => b.classList.toggle('ales', j === i)), laAlegere(i)) }, e('span', { class: 'tasta' }, LITERE[i]), c));
+    return e('div', { class: 'intrebare' }, e('div', { class: 'materie' }, [window.JOCURI_INTREBARI.nume[ex.subject], ex.topic].filter(Boolean).join(' · ')), ex.visual ? e('div', { class: 'vizual' }, ex.visual) : null, e('div', { class: 'enunt' }, ex.prompt), e('div', { class: `variante n${butoane.length}` }, butoane));
+  }
+
+  function bilet(d, elev) {
+    const J = window.Joc;
+    const t = d.homework;
+    const lista = d.fixed;
+    const alegeri = [];
+    let i = 0;
+    const progres = e('div', { class: 'progres' });
+    const zona = e('div', { class: 'zona-tema' });
+    app.replaceChildren(bara(d, elev), e('main', { class: 'tema' }, card(progres, zona)));
+    const deseneazaProgres = () => progres.replaceChildren(e('span', {}, `Întrebarea ${Math.min(i + 1, lista.length)} din ${lista.length}`), e('div', { class: 'bara-p' }, e('i', { style: { width: `${(100 * i) / lista.length}%` } })));
+    function urmatoarea() {
+      deseneazaProgres();
+      if (i >= lista.length) return t.feedback ? parere() : trimite(null);
+      const ex = lista[i];
+      const btn = e('button', { class: 'btn-mare urmatoarea', disabled: true, onclick: () => (i++, urmatoarea()) }, i + 1 >= lista.length ? 'Gata ✔' : 'Următoarea ▶');
+      let nod;
+      if (t.show_answers) {
+        // elevul vede pe loc dacă a ales bine, cu explicația
+        nod = J.raspunsuri(ex, { simplu: true, taste: ['1', '2', '3', '4'], onRaspuns(corect, ales) { alegeri[i] = ales; corect ? J.sunet.ok() : J.sunet.gresit(); btn.disabled = false; btn.focus(); } });
+      } else {
+        nod = intrebareNeutra(ex, (ales) => ((alegeri[i] = ales), (btn.disabled = false)));
+      }
+      zona.replaceChildren(nod, btn);
+      if (citireAuto(t.grade)) setTimeout(() => nod.isConnected && J.citeste(ex), 300);
+    }
+    function parere() {
+      J.opresteVocea();
+      zona.replaceChildren(e('h2', { class: 'centru' }, 'Cum ți s-a părut lecția de azi?'), e('div', { class: 'fb-grila' }, FB.map(([k, em, txt]) => e('button', { class: 'fb-btn', onclick: () => trimite(k) }, e('b', {}, em), txt))));
+    }
+    async function trimite(feedback) {
+      zona.replaceChildren(e('p', { class: 'centru' }, 'Se trimite biletul…'));
+      const trimis = { code: t.code, student_id: elev.id, choices: alegeri, feedback };
+      try {
+        const r = await cere(`/api/tema/${encodeURIComponent(t.code)}/trimite`, trimis);
+        elev.done = true;
+        gataBilet(d, r, alegeri);
+      } catch (err) {
+        if (err.offline) {
+          const l = netrimise().filter((x) => !(x.code === trimis.code && x.student_id === trimis.student_id));
+          localStorage.setItem(NETRIMISE, JSON.stringify([...l, trimis].slice(-10)));
+        }
+        zona.replaceChildren(e('p', { class: 'eroare' }, err.message, err.offline ? ' Biletul e păstrat și se trimite singur când revine internetul.' : ''), e('div', { class: 'rand-btn' }, err.offline ? null : e('button', { class: 'btn-mare', onclick: () => trimite(feedback) }, 'Încearcă din nou'), e('button', { class: 'btn-mic', onclick: () => alegeNume(d) }, 'Înapoi')));
+      }
+    }
+    urmatoarea();
+  }
+
+  function gataBilet(d, r, alegeri) {
+    const t = d.homework;
+    const greseli = t.show_answers ? d.fixed.map((q, i) => ({ q, ales: alegeri[i] })).filter((x) => x.ales !== x.q.correctIndex) : [];
+    window.Joc.sunet.victorie();
+    arata(
+      card(
+        e('div', { class: 'icon-mare centru' }, '🎟️'),
+        e('h1', {}, 'Mulțumesc!'),
+        e('p', { class: 'sub' }, 'Biletul a ajuns la învățător.'),
+        t.show_answers ? e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`) : null,
+        r.xp ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `🪙 +${r.coins}`)) : null,
+        greseli.length
+          ? e('div', {}, e('h2', { class: 'centru', style: { marginTop: '14px' } }, 'Ce ai greșit'), greseli.map(({ q, ales }) => e('div', { class: 'greseala' }, e('div', {}, e('b', {}, q.visual ? `${q.visual} ` : '', q.prompt)), e('div', {}, 'Ai ales: ', q.choices[ales]), e('div', { class: 'corect-txt' }, '✔ Corect: ', q.choices[q.correctIndex]), q.explicatie ? e('div', { class: 'muted' }, '💡 ', q.explicatie) : null)))
+          : t.show_answers
+            ? e('p', { class: 'sub' }, '🎉 Ai răspuns corect la toate!')
+            : null,
+        e('div', { class: 'rand-btn', style: { marginTop: '14px' } }, e('button', { class: 'btn-mare', onclick: () => alegeNume(d) }, 'Gata')),
+      ),
+    );
+  }
+
+  /** Întrebările pe tablă, pentru clasele fără tablete (elevii încercuiesc pe bilețel). */
+  function proiectie(d) {
+    const t = d.homework;
+    const lista = d.fixed;
+    let i = 0;
+    let arataCorect = false;
+    function slide() {
+      const pagini = lista.length + (t.feedback ? 1 : 0);
+      const nav = e('div', { class: 'nav nu-tipari' }, e('button', { class: 'btn-mic', disabled: i === 0, onclick: () => ((i--, (arataCorect = false)), slide()) }, '◀ Înapoi'), i < lista.length ? e('button', { class: 'btn-mic', onclick: () => ((arataCorect = !arataCorect), slide()) }, arataCorect ? '🙈 Ascunde răspunsul' : '👁️ Arată răspunsul') : null, e('button', { class: 'btn-mic', disabled: i >= pagini - 1, onclick: () => ((i++, (arataCorect = false)), slide()) }, 'Înainte ▶'), e('button', { class: 'btn-mic', onclick: () => document.documentElement.requestFullscreen?.() }, '⛶ Ecran mare'));
+      let corp;
+      if (i < lista.length) {
+        const q = lista[i];
+        corp = [e('div', { class: 'exersare' }, `Întrebarea ${i + 1} din ${lista.length}`), q.visual ? e('div', { class: 'vizual' }, q.visual) : null, e('div', { class: 'enunt' }, q.prompt), e('div', { class: 'lit-grila' }, q.choices.map((c, j) => e('div', { class: `lit ${arataCorect && j === q.correctIndex ? 'corect-p' : ''}` }, e('b', {}, LITERE[j]), c)))];
+      } else {
+        corp = [e('div', { class: 'enunt' }, 'Cum ți s-a părut lecția de azi?'), e('div', { class: 'lit-grila', style: { gridTemplateColumns: '1fr 1fr 1fr' } }, FB.map(([, em, txt]) => e('div', { class: 'lit', style: { flexDirection: 'column' } }, e('span', { style: { fontSize: '4rem' } }, em), txt))), e('p', { class: 'sub' }, 'Încercuiește pe bilețel.')];
+      }
+      app.replaceChildren(e('header', { class: 'bara' }, e('div', { class: 'titlu' }, '🎟️ ', t.title), e('div', { class: 'bara-dreapta' }, e('span', { class: 'muted' }, `cu tableta: ${location.host}/tema · cod ${t.code}`))), e('main', { class: 'proiectie' }, ...corp, nav));
+    }
+    document.addEventListener('keydown', (ev) => {
+      const pagini = lista.length + (t.feedback ? 1 : 0);
+      if (ev.key === 'ArrowRight' && i < pagini - 1) (i++, (arataCorect = false), slide());
+      if (ev.key === 'ArrowLeft' && i > 0) (i--, (arataCorect = false), slide());
+      if (ev.key === ' ' && i < lista.length) (ev.preventDefault(), (arataCorect = !arataCorect), slide());
+    });
+    slide();
+  }
+
+  /** Bilețelele de tipărit: câte unul pentru fiecare elev, cu întrebările și variantele de încercuit. */
+  function biletele(d) {
+    const t = d.homework;
+    const data = new Date().toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' });
+    const unul = (nume) =>
+      e(
+        'div',
+        { class: 'biletel' },
+        e('h3', {}, '🎟️ Bilet de ieșire · ', t.title),
+        e('div', {}, e('b', {}, nume || 'Nume: ______________________'), ` · ${data}`),
+        d.fixed.map((q, i) => e('div', { class: 'q' }, e('b', {}, `${i + 1}. `, q.visual ? `${q.visual} ` : '', q.prompt), e('div', {}, q.choices.map((c, j) => e('span', { class: 'opt' }, e('span', { class: 'cerc' }, LITERE[j]), c))))),
+        t.feedback ? e('div', { class: 'q' }, e('b', {}, 'Cum ți s-a părut lecția? '), FB.map(([, em]) => e('span', { class: 'opt', style: { fontSize: '16px' } }, '◯ ', em))) : null,
+      );
+    app.replaceChildren(
+      e('main', { class: 'foaie' }, e('div', { class: 'nu-tipari rand-btn', style: { margin: '10px 0' } }, e('button', { class: 'btn-mare', onclick: () => print() }, '🖨️ Tipărește'), e('span', { class: 'muted' }, `${d.students.length} bilețele cu nume + 2 goale. Elevii încercuiesc litera; apoi treci răspunsurile în platformă.`)), e('div', { class: 'biletele' }, d.students.map((s) => unul(s.name)), unul(''), unul(''))),
+    );
   }
 
   function netrimise() {
