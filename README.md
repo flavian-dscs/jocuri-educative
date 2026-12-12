@@ -218,6 +218,11 @@ Fiecare elev are un album cu 6 pagini a câte 10 abțibilduri: eroi și domnitor
 
 ## Teme pentru acasă
 
+- Pe pagina clasei, cardul **🔁 Recapitularea de azi** amintește ce lecții trebuie reluate: după o zi, după o săptămână și după o lună.
+  - O lecție intră singură în calendar prima dată când e folosită cu clasa (joc, bilet, temă sau fișă). Butonul **📅 Am predat azi** pornește calendarul de azi.
+  - **▶ Încălzire de 5 minute**: 5 întrebări din lecțiile de azi, printre care și cele greșite des de clasă. Învățătorul alege de fiecare dată: pe tablă (proiectat, iar la final spune el cum a mers 😀 🙂 😕) sau pe tablete (rezultatele vin de la elevi).
+  - Dacă clasa a știut, lecția trece la recapitularea următoare; dacă a știut doar pe jumătate, se repetă la același interval; dacă a uitat mult, revine mâine. După cele 3 recapitulări, lecția e 🎓 învățată.
+  - La fiecare lecție: **⏭ Mâine**, **✓ Sări** (clasa o știe) sau **✕** (scoate lecția din calendar).
 - Pe pagina clasei, cardul **🎟️ Bilet de ieșire**: în ultimele minute ale orei, elevii răspund la 3 sau 5 întrebări din lecția de azi (aceleași pentru toți).
   - Cu tablete: cod sau QR, pe aceeași pagină ca tema. Fără tablete: întrebările se proiectează, elevii încercuiesc litera pe bilețele tipărite, iar învățătorul trece răspunsurile în platformă.
   - Învățătorul alege dacă elevul vede la final ce a greșit și dacă primește întrebarea „Cum ți s-a părut lecția?” 😀 🙂 😕.

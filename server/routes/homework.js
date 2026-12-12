@@ -11,6 +11,7 @@ const answers = require('../answers');
 const { getGame } = require('../games');
 const S = require('../stickers');
 const QRCode = require('qrcode');
+const recap = require('../recap');
 
 const LECTIE = /^[1-4]-[a-z]+-[a-z0-9-]{1,60}$/;
 const MATERII = Object.keys(SUBJECTS);
@@ -115,7 +116,10 @@ prof.post('/classes/:id/homework', (req, res) => {
   const kind = oneOf(b.kind || 'tema', 'Tipul', ['tema', 'bilet', 'fisa']);
   const bilet = kind === 'bilet';
   const fisa = kind === 'fisa';
-  const count = bilet ? oneOf(Number(b.count) || 3, 'Numărul de întrebări', [3, 5]) : fisa ? oneOf(Number(b.count) || 10, 'Numărul de exerciții', [6, 10, 15, 20]) : oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15, 20]);
+  // încălzirea de recapitulare = un bilet cu 5 întrebări din lecțiile de reluat
+  const eRecap = bilet && b.recap === true;
+  if (eRecap && !lessons.length) throw new HttpError(400, 'Alege lecțiile de recapitulat.');
+  const count = eRecap ? 5 : bilet ? oneOf(Number(b.count) || 3, 'Numărul de întrebări', [3, 5]) : fisa ? oneOf(Number(b.count) || 10, 'Numărul de exerciții', [6, 10, 15, 20]) : oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15, 20]);
   const o = b.options || {};
   const options = fisa
     ? {
@@ -126,7 +130,9 @@ prof.post('/classes/:id/homework', (req, res) => {
         reflectie: o.reflectie === true,
         rezultate: o.rezultate === true,
       }
-    : {};
+    : eRecap
+      ? { recap: true }
+      : {};
   const level = oneOf(b.level || 'normal', 'Nivelul', ['normal', 'recapitulare']);
   const due = kind === 'tema' && b.due_on ? date(b.due_on, 'Termen') : null;
   if (due && due < azi()) throw new HttpError(400, 'Termenul nu poate fi în trecut.');
@@ -138,7 +144,8 @@ prof.post('/classes/:id/homework', (req, res) => {
   const doar = ids.length ? all(`SELECT id FROM students WHERE class_id = ? AND active = 1 AND id IN (${ids.map(() => '?').join(',')})`, cls.id, ...ids).map((x) => x.id) : [];
   if (ids.length && doar.length !== ids.length) throw new HttpError(400, 'Unii elevi aleși nu sunt în această clasă.');
   if (kind === 'tema' && one("SELECT COUNT(*) AS n FROM homework WHERE class_id = ? AND active = 1 AND kind = 'tema'", cls.id).n >= 30) throw new HttpError(409, 'Clasa are deja 30 de teme deschise. Închide-le pe cele vechi.');
-  if (bilet) run("UPDATE homework SET active = 0 WHERE class_id = ? AND kind = 'bilet' AND active = 1", cls.id); // un singur bilet deschis pe clasă
+  // un singur bilet deschis pe clasă (și o singură recapitulare)
+  if (bilet) run("UPDATE homework SET active = 0 WHERE class_id = ? AND kind = 'bilet' AND active = 1 AND COALESCE(json_extract(options, '$.recap'), 0) = ?", cls.id, eRecap ? 1 : 0);
   const code = codNou();
   const r = run(
     'INSERT INTO homework (org_id, class_id, created_by, code, title, grade, lessons, subjects, level, count, due_on, kind, show_answers, feedback, only_students, closes_at, options) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
@@ -155,12 +162,13 @@ prof.post('/classes/:id/homework', (req, res) => {
     due,
     kind,
     b.show_answers === false ? 0 : 1,
-    bilet && b.feedback !== false ? 1 : 0,
+    bilet && !eRecap && b.feedback !== false ? 1 : 0,
     JSON.stringify(doar),
     bilet && minute ? new Date(Date.now() + minute * 60_000).toISOString() : null,
     JSON.stringify(options),
   );
-  log(req.user.id, cls.org_id, bilet ? 'bilet de ieșire' : fisa ? 'fișă de lucru' : 'temă creată', { [kind]: title, clasa: className(cls) });
+  if (!eRecap) recap.porneste(cls.id, lessons);
+  log(req.user.id, cls.org_id, eRecap ? 'recapitulare' : bilet ? 'bilet de ieșire' : fisa ? 'fișă de lucru' : 'temă creată', { [kind]: title, clasa: className(cls) });
   res.status(201).json({ homework: temaOut(one('SELECT * FROM homework WHERE id = ?', Number(r.lastInsertRowid))) });
 });
 
@@ -192,7 +200,7 @@ prof.get('/homework/:id', (req, res) => {
 prof.get('/classes/:id/bilete', (req, res) => {
   const cls = getClassOr404(req.params.id);
   requireClassAccess(req.user, cls);
-  const bilete = all("SELECT * FROM homework WHERE class_id = ? AND kind = 'bilet' ORDER BY id DESC LIMIT 30", cls.id);
+  const bilete = all("SELECT * FROM homework WHERE class_id = ? AND kind = 'bilet' AND json_extract(options, '$.recap') IS NULL ORDER BY id DESC LIMIT 30", cls.id);
   const elevi = all('SELECT * FROM students WHERE class_id = ? AND active = 1', cls.id);
   const activi = new Set(elevi.map((s) => s.id));
   const ajutor = new Map(); // elev -> de câte ori a fost „roșu” în ultimele 5 bilete
@@ -213,6 +221,75 @@ prof.get('/classes/:id/bilete', (req, res) => {
   const nume = new Map(elevi.map((s) => [s.id, s]));
   const deUrmarit = [...ajutor].filter(([, n]) => n >= 2).map(([id, n]) => ({ ...withProgress(nume.get(id)), ori: n })).sort((a, b) => b.ori - a.ori);
   res.json({ bilete: lista, deUrmarit, elevi: elevi.length });
+});
+
+/** Recapitularea: lecțiile de reluat azi, cele care urmează și încălzirea în curs. */
+prof.get('/classes/:id/recapitulare', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const zi = recap.azi();
+  const toate = recap.lista(cls.id);
+  const h = one(
+    "SELECT * FROM homework WHERE class_id = ? AND kind = 'bilet' AND json_extract(options, '$.recap') = 1 AND json_extract(options, '$.incheiat') IS NULL AND created_at >= datetime('now', '-3 days') ORDER BY id DESC LIMIT 1",
+    cls.id,
+  );
+  const inCurs = h ? { ...temaOut(h), raspunsuri: one('SELECT COUNT(*) AS n FROM homework_results WHERE homework_id = ?', h.id).n } : null;
+  res.json({
+    azi: zi,
+    deReluat: toate.filter((r) => r.due_on && r.due_on <= zi),
+    urmeaza: toate.filter((r) => r.due_on && r.due_on > zi).slice(0, 8),
+    invatate: toate.filter((r) => r.step >= recap.GATA).length,
+    total: toate.length,
+    inCurs,
+    intervale: recap.INTERVALE,
+  });
+});
+
+/** „Am predat azi lecția…”: calendarul lecției începe de azi. */
+prof.post('/classes/:id/recapitulare/predat', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const lessons = [...new Set(Array.isArray(req.body?.lessons) ? req.body.lessons.map(String) : [])];
+  if (!lessons.length || lessons.length > 20 || lessons.some((l) => !LECTIE.test(l))) throw new HttpError(400, 'Alege lecțiile predate azi.');
+  res.json({ puse: recap.porneste(cls.id, lessons, { manual: true }) });
+});
+
+/** Mâine / sări peste / scoate din calendar. */
+prof.post('/classes/:id/recapitulare/amana', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const lesson = String(req.body?.lesson || '');
+  const cum = oneOf(req.body?.cum, 'Acțiunea', ['maine', 'sari', 'scoate']);
+  const r = one('SELECT * FROM recaps WHERE class_id = ? AND lesson = ?', cls.id, lesson);
+  if (!r) throw new HttpError(404, 'Lecția nu este în calendarul de recapitulare.');
+  if (cum === 'scoate') run('DELETE FROM recaps WHERE id = ?', r.id);
+  else if (cum === 'maine') run('UPDATE recaps SET due_on = ? WHERE id = ?', recap.plus(recap.azi(), 1), r.id);
+  else recap.aplica(cls.id, lesson, 'sari');
+  res.json({ ok: true });
+});
+
+/** Gata încălzirea: din răspunsurile elevilor (tablete) sau din ce spune învățătorul (tablă). */
+prof.post('/classes/:id/recapitulare/incheie', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const h = getTema(req.body?.homework_id);
+  const t = temaOut(h);
+  if (h.class_id !== cls.id || !t.options.recap) throw new HttpError(400, 'Nu este o recapitulare a acestei clase.');
+  const dat = req.body?.rezultat == null ? null : oneOf(req.body.rezultat, 'Rezultatul', recap.REZULTATE);
+  let general = dat;
+  const peLectii = new Map();
+  if (!dat) {
+    const rez = all('SELECT correct, total FROM homework_results WHERE homework_id = ? AND total > 0', h.id);
+    if (!rez.length) throw new HttpError(409, 'Niciun elev nu a răspuns încă. Spune tu cum a mers.');
+    general = recap.rezultatDin(rez.reduce((a, r) => a + r.correct / r.total, 0) / rez.length);
+    for (const r of all('SELECT lesson, AVG(correct) AS p, COUNT(*) AS n FROM answers WHERE homework_id = ? AND lesson IS NOT NULL GROUP BY lesson', h.id)) if (r.n >= 3) peLectii.set(r.lesson, recap.rezultatDin(r.p));
+  }
+  const out = tx(() => {
+    const o = t.lessons.map((l) => recap.aplica(cls.id, l, peLectii.get(l) || general)).filter(Boolean);
+    run('UPDATE homework SET active = 0, options = ? WHERE id = ?', JSON.stringify({ ...t.options, incheiat: true, rezultat: general }), h.id);
+    return o;
+  });
+  res.json({ rezultat: general, lectii: out });
 });
 
 /** Fișele de lucru ale clasei. */
@@ -452,9 +529,32 @@ pub.post('/tema/:code/intrebari', (req, res) => {
   if (h.fixed) return res.json({ fixed: JSON.parse(h.fixed) });
   const lista = (Array.isArray(req.body?.questions) ? req.body.questions : []).map((q) => answers.exercitiu({ ...q, potrivire: undefined })).filter(Boolean).map((x) => JSON.parse(x));
   if (lista.length !== h.count) throw new HttpError(400, 'Întrebările biletului nu sunt valide.');
+  if (temaOut(h).options.recap) puneGreseli(h, lista);
   run('UPDATE homework SET fixed = ? WHERE id = ? AND fixed IS NULL', JSON.stringify(lista), h.id);
   res.json({ fixed: JSON.parse(one('SELECT fixed FROM homework WHERE id = ?', h.id).fixed) });
 });
+
+/** La recapitulare, până la 2 întrebări sunt cele greșite cel mai des de clasă la lecțiile acelea. */
+function puneGreseli(h, lista) {
+  const lessons = json(h.lessons, []);
+  if (!lessons.length) return;
+  const greseli = all(
+    `SELECT prompt, MAX(exercise) AS exercise, SUM(1 - correct) AS gresite FROM answers
+     WHERE class_id = ? AND lesson IN (${lessons.map(() => '?').join(',')}) AND created_at >= datetime('now', '-90 days')
+     GROUP BY prompt HAVING gresite >= 1 AND MAX(exercise) IS NOT NULL ORDER BY gresite DESC LIMIT 6`,
+    h.class_id,
+    ...lessons,
+  );
+  const vazute = new Set(lista.map((q) => q.prompt));
+  let loc = lista.length - 1;
+  for (const g of greseli) {
+    if (loc < lista.length - 2 || vazute.has(g.prompt)) continue;
+    const x = answers.exercitiu({ ...json(g.exercise, null), potrivire: undefined });
+    if (!x) continue;
+    lista[loc--] = { ...JSON.parse(x), greseala: true };
+    vazute.add(g.prompt);
+  }
+}
 
 /** Codul QR pentru linkul temei / biletului (SVG). */
 pub.get('/qr.svg', async (req, res) => {

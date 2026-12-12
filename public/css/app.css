@@ -357,3 +357,8 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .fisa-rez .lit-btn { min-width: 1.9em; padding: 2px 4px; }
 .fisa-rez td:first-child, .fisa-rez th:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1; }
 .modal.wide:has(.fisa-rez) { width: min(1100px, 100%); }
+.recap-rand { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding: 8px 10px; border: 1px solid var(--border, #e7e1d6); border-radius: 10px; }
+.recap-moduri { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.recap-mod { display: grid; gap: 4px; justify-items: center; text-align: center; padding: 14px 10px; border: 2px solid var(--border, #e7e1d6); border-radius: 14px; background: var(--surface); cursor: pointer; font: inherit; color: inherit; }
+.recap-mod:hover { border-color: #3b82f6; background: #eef4ff; }
+.recap-mod-ic { font-size: 2rem; }

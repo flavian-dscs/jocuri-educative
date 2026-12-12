@@ -220,6 +220,20 @@ CREATE TABLE IF NOT EXISTS homework_results (
   PRIMARY KEY (homework_id, student_id)
 );
 
+-- recapitularea lecțiilor: după 1 zi, 1 săptămână, 1 lună (pasul crește doar dacă clasa a știut)
+CREATE TABLE IF NOT EXISTS recaps (
+  id          INTEGER PRIMARY KEY,
+  class_id    INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+  lesson      TEXT NOT NULL,
+  taught_on   TEXT NOT NULL,
+  step        INTEGER NOT NULL DEFAULT 0,
+  due_on      TEXT,
+  last_on     TEXT,
+  last_result TEXT,
+  source      TEXT NOT NULL DEFAULT 'auto',
+  UNIQUE (class_id, lesson)
+);
+
 CREATE INDEX IF NOT EXISTS idx_answers_class ON answers(class_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_answers_student ON answers(student_id, cheie);
 CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, created_at);

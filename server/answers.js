@@ -28,6 +28,8 @@ function exercitiu(ex) {
 }
 
 /** Curăță lista primită de la joc; rândurile greșite sunt ignorate (nu oprim salvarea rezultatului). */
+const recap = require('./recap');
+
 function curata(list) {
   if (!Array.isArray(list)) return [];
   const out = [];
@@ -72,6 +74,8 @@ function salveaza({ orgId, classId, studentId = null, sessionId = null, homework
       r.exercise,
     );
   }
+  // o lecție lucrată cu clasa intră în calendarul de recapitulare (doar prima dată)
+  if (classId) recap.porneste(classId, rows.map((r) => r.lesson).filter(Boolean));
   return rows.length;
 }
 

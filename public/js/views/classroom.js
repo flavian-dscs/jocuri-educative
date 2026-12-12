@@ -24,6 +24,7 @@ import { titluGrupa, exerseazaLectia } from './raport.js';
 import { temeCard } from './teme.js';
 import { biletCard } from './bilet.js';
 import { fisaCard } from './fisa.js';
+import { recapCard } from './recap.js';
 import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune } from '../outbox.js';
 
 function go(path) {
@@ -190,6 +191,7 @@ export async function classPage({ params, refresh }) {
       '▶ Joacă cu clasa',
       h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
     ),
+    recapCard(c, licenseOk),
     biletCard(c, licenseOk),
     fisaCard(c, licenseOk),
     temeCard(c, licenseOk),
