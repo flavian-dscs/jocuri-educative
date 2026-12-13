@@ -168,6 +168,54 @@
   .f-conv-cap { display: flex; align-items: center; gap: 10px; width: 100%; border: 0; background: none; text-align: left; font: inherit; cursor: pointer; padding: 2px; }
   .f-conv-cap .t { flex: 1; display: grid; min-width: 0; }
   .f-conv-cap small { color: #5b6573; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .f-concurs-banner { display: flex; align-items: center; gap: 12px; width: 100%; border: 0; cursor: pointer; text-align: left; font: inherit; background: linear-gradient(135deg, #fff1c2, #ffd76a); border-radius: 18px; padding: 12px 16px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(245, 165, 36, .25); }
+  .f-concurs-banner .ic { font-size: 2rem; }
+  .f-concurs-banner > span:nth-child(2) { flex: 1; display: grid; }
+  .f-concurs-banner small { color: #8a5a00; font-weight: 700; }
+  .f-etape { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0; }
+  .f-etapa { display: grid; gap: 2px; text-align: center; padding: 8px 4px; border-radius: 12px; background: #f1f3f7; color: #94a3b8; font-size: .8rem; }
+  .f-etapa b { font-size: .8rem; }
+  .f-etapa.gata { background: #e8f7ef; color: #137a48; }
+  .f-etapa.acum { background: #fff7d6; color: #8a5a00; box-shadow: 0 0 0 2px #f5c542 inset; }
+  .f-scoruri { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 8px 0; }
+  .f-scoruri > div { display: grid; justify-items: center; background: #f8fafc; border-radius: 14px; padding: 10px 4px; text-align: center; }
+  .f-scoruri b { font-size: 1.6rem; }
+  .f-scoruri small { color: #5b6573; font-size: .75rem; }
+  .f-timp { height: 6px; background: #eef0f4; border-radius: 99px; overflow: hidden; margin-bottom: 10px; }
+  .f-timp span { display: block; height: 100%; width: 100%; background: #1fa463; }
+  @keyframes f-golire { from { width: 100%; } to { width: 0; background: #e5484d; } }
+  .f-vizual { font-size: 2.2rem; text-align: center; letter-spacing: .1em; margin: 6px 0; word-break: break-word; }
+  .f-intrebare { text-align: center; margin: 8px 0 14px; }
+  .f-variante { display: grid; gap: 8px; }
+  .f-varianta { border: 2px solid #e2e8f0; background: #fff; border-radius: 14px; padding: 14px; font: inherit; font-weight: 800; font-size: 1.1rem; cursor: pointer; }
+  .f-varianta.ales { border-color: #4f8df0; background: #e8f2fe; }
+  .f-varianta.bine { border-color: #1fa463; background: #e8f7ef; }
+  .f-varianta.rau { border-color: #e5484d; background: #fff1f2; }
+  .f-recap { display: grid; gap: 6px; margin: 10px 0; }
+  .f-recap-rand { display: flex; gap: 8px; padding: 8px 10px; border-radius: 12px; background: #f3fbf6; }
+  .f-recap-rand.rau { background: #fff1f2; }
+  .f-recap-rand > span:last-child { display: grid; }
+  .f-recap-rand small { color: #5b6573; }
+  .f-parteneri { display: grid; gap: 8px; }
+  .f-partener { display: flex; gap: 10px; align-items: center; }
+  .f-partener img { width: 44px; height: 44px; object-fit: contain; border-radius: 10px; }
+  .f-partener .ic { font-size: 1.8rem; }
+  .f-partener > div { display: grid; }
+  .f-partener small { color: #5b6573; }
+  .f-concurs-form { display: grid; gap: 8px; border: 1px solid #eef0f4; border-radius: 14px; padding: 10px; }
+  .f-concurs-form input[name=oras] { padding: 10px 12px; border-radius: 12px; border: 1px solid #cbd5e1; font: inherit; }
+  .f-acord { display: flex; gap: 8px; font-size: .85rem; color: #5b6573; align-items: flex-start; }
+  .f-diploma { display: none; }
+  @media print {
+    .f-diploma { display: block; }
+    .f-tipar.f-diploma .cadru { border: 10px double #f5a524; padding: 50px 40px; text-align: center; font-family: Georgia, serif; min-height: 85vh; box-sizing: border-box; }
+    .f-tipar.f-diploma .sigla { font-size: 64px; }
+    .f-tipar.f-diploma h1 { font-size: 54px; letter-spacing: .2em; color: #b45309; margin: 10px 0; }
+    .f-tipar.f-diploma h2 { font-size: 46px; margin: 18px 0; }
+    .f-tipar.f-diploma h3 { font-size: 26px; }
+    .f-tipar.f-diploma p { font-size: 20px; }
+    .f-tipar.f-diploma .mic { font-size: 14px; color: #666; margin-top: 40px; }
+  }
   .f-plan { display: grid; gap: 4px; background: #f8fafc; border-radius: 14px; padding: 12px 14px; }
   .f-plan b { font-size: 1.05rem; }
   .f-pin { display: flex; gap: 10px; justify-content: center; margin: 14px 0; }

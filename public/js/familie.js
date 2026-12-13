@@ -338,6 +338,8 @@ async function zonaParinte(mesajSus) {
   const cardChat = card(h('h2', {}, '💬 Chatul copiilor'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
   if (EU.copii.length) chatParinte(cardChat);
   if (EU.copii.length) prieteniParinte(cardPrieteni);
+  const cardConcurs = h('div', {});
+  if (EU.copii.length) concursParinte(cardConcurs);
   const cardTelefon = card(h('h2', {}, '📲 Notificări pe telefon'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
   telefon(cardTelefon);
 
@@ -346,6 +348,7 @@ async function zonaParinte(mesajSus) {
     sus,
     bannerInstalare(),
     cardNotif,
+    cardConcurs,
     cardPlan(),
     card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-mic' }, 'Adaugă primul copil.'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
       h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala),
@@ -630,6 +633,269 @@ async function chatParinte(el) {
   );
 }
 
+// =================================================================== concursul național
+const FAZE_K = {
+  anuntat: 'Înscrieri deschise',
+  calificare: 'Calificarea',
+  dupa_calificare: 'Urmează semifinala',
+  semifinala: 'Semifinala',
+  dupa_semifinala: 'Urmează finala',
+  finala: 'Finala',
+  incheiat: 'Rezultatele',
+};
+const dataK = (d) => new Date(d.length === 10 ? `${d}T12:00:00` : d).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long' });
+const oraK = (d) => new Date(d).toLocaleString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+const timpK = (ms) => (ms >= 60000 ? `${Math.floor(ms / 60000)} min ${Math.round((ms % 60000) / 1000)} s` : `${Math.round(ms / 1000)} s`);
+
+/** Pe harta copilului: un banner când e concurs (doar dacă e înscris sau se poate înscrie). */
+function bannerConcurs(c) {
+  const el = h('div', {});
+  api(`/copii/${c.id}/concurs`).then((d) => {
+    if (!d.concurs || (!d.inscris && !['anuntat', 'calificare'].includes(d.concurs.faza))) return;
+    let text = FAZE_K[d.concurs.faza];
+    if (d.inscris && d.concurs.faza === 'calificare') text = d.calificare.azi < d.incercari_pe_zi ? 'Setul de azi te așteaptă!' : `Punctajul tău: ${d.calificare.scor}`;
+    if (d.inscris && d.concurs.faza === 'semifinala' && d.semifinala.calificat && !d.semifinala.facut) text = 'Semifinala a început! Intră acum!';
+    if (d.inscris && d.concurs.faza === 'finala' && d.finala.calificat && !d.finala.facut) text = 'Finala a început! Intră acum!';
+    el.replaceChildren(h('button', { class: 'f-concurs-banner', onclick: () => concursEcran(c) }, h('span', { class: 'ic' }, '🏆'), h('span', {}, h('b', {}, d.concurs.nume), h('small', {}, text)), h('span', {}, '›')));
+  }).catch(() => {});
+  return el;
+}
+
+async function concursEcran(c) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  let d;
+  try {
+    d = await api(`/copii/${c.id}/concurs`);
+  } catch (e) {
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
+  }
+  const sus = h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '🏆 Concursul național', h('small', {}, d.concurs ? d.concurs.nume : '')), h('div', { class: 'dreapta' }, mic(c, 40)));
+  if (!d.concurs) return pagina(sus, card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🏆'), h('h1', {}, 'Nicio ediție acum'), h('p', { class: 'f-sub' }, 'Îți spunem când începe următorul concurs!'))));
+  const K = d.concurs;
+  const mesaj = h('div', {});
+  const pasi = [
+    ['calificare', '1. Calificare', `${dataK(K.calif_start)} – ${dataK(K.calif_end)}`],
+    ['semifinala', '2. Semifinala', dataK(K.semi_at)],
+    ['finala', '3. Finala', dataK(K.finala_at)],
+    ['incheiat', '4. Premii', '🎁'],
+  ];
+  const ordine = ['anuntat', 'calificare', 'dupa_calificare', 'semifinala', 'dupa_semifinala', 'finala', 'incheiat'];
+  const idx = ordine.indexOf(K.faza);
+  const timeline = h('div', { class: 'f-etape' }, pasi.map(([f, t, z]) => h('div', { class: `f-etapa ${ordine.indexOf(f) === idx ? 'acum' : ordine.indexOf(f) < idx ? 'gata' : ''}` }, h('b', {}, t), h('small', {}, z))));
+  const porneste = async (antrenament = false) => {
+    try {
+      const r = await api(`/copii/${c.id}/concurs/start`, { antrenament });
+      proba(c, r.incercare);
+    } catch (e) {
+      mesaj.replaceChildren(eroare(e.message));
+    }
+  };
+  const corp = [];
+  if (!d.inscris) {
+    corp.push(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '📝'), h('h2', {}, 'Vrei să participi?'), h('p', { class: 'f-sub' }, ['anuntat', 'calificare'].includes(K.faza) ? 'Roagă-ți părintele să te înscrie, din zona părintelui (👪). Durează un minut!' : 'Înscrierile s-au încheiat. Te așteptăm la ediția următoare!')));
+  } else if (d.descalificat) {
+    corp.push(h('p', { class: 'f-sub f-centru' }, 'Participarea ta la această ediție a fost oprită. Părinții tăi au mai multe detalii.'));
+  } else {
+    const Q = d.calificare;
+    if (K.faza === 'anuntat') corp.push(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⏳'), h('h2', {}, 'Ești înscris!'), h('p', { class: 'f-sub' }, `Calificarea începe pe ${dataK(K.calif_start)}. Până atunci, exersează pe hartă!`)));
+    if (K.faza === 'calificare') {
+      corp.push(h('div', { class: 'f-scoruri' },
+        h('div', {}, h('b', {}, Q.scor), h('small', {}, `puncte (cele mai bune ${K.zile} zile)`)),
+        h('div', {}, h('b', {}, Q.loc ? `${Q.loc}` : '–'), h('small', {}, `locul, din ${Q.din}`)),
+        h('div', {}, h('b', {}, Q.zile), h('small', {}, 'zile jucate'))));
+      corp.push(h('p', { class: 'f-mic f-centru' }, `Primii 10% merg în semifinală (acum: primii ${Q.locuri}). Câte un set de 10 întrebări pe zi; contează cele mai bune ${K.zile} zile.`));
+      corp.push(Q.azi < d.incercari_pe_zi
+        ? h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => porneste() }, `▶ Setul de azi${d.incercari_pe_zi > 1 ? ` (${Q.azi + 1}/${d.incercari_pe_zi})` : ''}`))
+        : h('div', { class: 'f-ok' }, '✅ Ai jucat azi. Revino mâine pentru un set nou!'));
+    }
+    if (K.faza === 'dupa_calificare' || ((K.faza === 'semifinala' || K.faza === 'dupa_semifinala') && !d.semifinala.calificat))
+      corp.push(Q.calificat
+        ? h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🎉'), h('h2', {}, 'Te-ai calificat în semifinală!'), h('p', { class: 'f-sub' }, `Semifinala: ${oraK(K.semi_at)}. Ai ${K.start_min} minute să intri, apoi 20 de minute pentru 20 de întrebări.`))
+        : h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '💪'), h('h2', {}, 'Ai terminat calificarea!'), h('p', { class: 'f-sub' }, `Ai strâns ${Q.scor} puncte${Q.loc ? ` (locul ${Q.loc} din ${Q.din})` : ''}. De data asta nu a fost destul pentru semifinală, dar la ediția următoare poți reuși!`)));
+    const proba2 = (f, D, ora, titlu) => {
+      if (!D.calificat) return;
+      if (K.faza === f && !D.facut) corp.push(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⏱️'), h('h2', {}, `${titlu} a început!`), h('p', { class: 'f-sub' }, '20 de întrebări, 20 de minute. Toți copiii din clasa ta au aceleași întrebări. Succes!'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => porneste() }, `▶ Începe ${titlu.toLowerCase()}`))));
+      else if (D.facut) corp.push(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, D.loc && D.loc <= 3 && K.faza === 'incheiat' && f === 'finala' ? ['🥇', '🥈', '🥉'][D.loc - 1] : '✅'), h('h2', {}, `${titlu}: ${D.scor ?? 0} din 20`), h('p', { class: 'f-sub' }, D.loc ? `Locul ${D.loc} din ${D.din} · ${timpK(D.timp)}` : 'Rezultatul apare în câteva minute.')));
+      else if (ordine.indexOf(K.faza) < ordine.indexOf(f)) corp.push(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '📅'), h('h2', {}, f === 'finala' ? '🎉 Ești în finală!' : 'Ești în semifinală!'), h('p', { class: 'f-sub' }, `${titlu}: ${oraK(ora)}. Ai ${K.start_min} minute să intri.`)));
+    };
+    proba2('semifinala', d.semifinala, K.semi_at, 'Semifinala');
+    if (d.semifinala.facut && d.semifinala.finalist === false) corp.push(h('p', { class: 'f-sub f-centru' }, 'Nu ai intrat în finală de data asta, dar ai ajuns în semifinală. Bravo! 🎖️'));
+    proba2('finala', d.finala, K.finala_at, 'Finala');
+    if (K.faza === 'incheiat' && d.finala.facut) corp.push(h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn albastru', onclick: () => diploma(c, d) }, '🖨️ Diploma mea')));
+    if (K.faza !== 'incheiat')
+      corp.push(d.premium
+        ? h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => porneste(true) }, '🎯 Antrenament (nu se punctează)'))
+        : h('p', { class: 'f-mic f-centru' }, '⭐ Cu Premium: 2 încercări pe zi la calificare și seturi de antrenament ca la concurs.'));
+  }
+  const cl = d.clasament;
+  const clasament = cl && cl.top.length
+    ? card(h('h2', {}, `📊 Clasament – ${FAZE_K[cl.faza] || cl.faza}, ${CLASE[d.grade]}`),
+      h('div', { class: 'f-clasament' }, cl.top.map((r) => h('div', { class: `f-loc ${r.eu ? 'eu' : ''}` }, h('span', { class: 'nr' }, r.loc <= 3 ? ['🥇', '🥈', '🥉'][r.loc - 1] : r.loc), mic(r, 30), h('span', { class: 'n' }, r.nume, h('small', {}, ` ${r.oras}`)), h('b', {}, `${r.scor} p`))),
+        cl.eu && !cl.top.some((r) => r.eu) ? [h('div', { class: 'f-zona' }, '…'), h('div', { class: 'f-loc eu' }, h('span', { class: 'nr' }, cl.eu.loc), mic(c, 30), h('span', { class: 'n' }, 'Tu'), h('b', {}, `${cl.eu.scor} p`))] : null))
+    : null;
+  const premii = K.parteneri.length ? card(h('h2', {}, '🎁 Premii și parteneri'), h('div', { class: 'f-parteneri' }, K.parteneri.map((p) => h('div', { class: 'f-partener' }, p.logo ? h('img', { src: p.logo, alt: '' }) : h('span', { class: 'ic' }, '🤝'), h('div', {}, h('b', {}, p.nume), p.premiu ? h('small', {}, p.premiu) : null)))), h('p', { class: 'f-mic' }, 'Locurile 1–3 din fiecare clasă primesc premiile. Finaliștii primesc diplomă, toți participanții o insignă.')) : null;
+  const scoli = d.scoli?.length ? card(h('h2', {}, '🏫 Școlile cu cei mai mulți ' + (idx > 1 ? 'semifinaliști' : 'participanți')), d.scoli.map((x, i) => h('div', { class: 'f-loc' }, h('span', { class: 'nr' }, i + 1), h('span', { class: 'n' }, x.nume, x.oras ? h('small', {}, ` ${x.oras}`) : null), h('b', {}, x.n)))) : null;
+  pagina(sus, card(h('h1', { class: 'f-centru' }, K.nume), timeline, mesaj, ...corp), clasament, premii, scoli);
+}
+
+/** Proba: o întrebare pe ecran, cu timpul rămas. Răspunsurile se trimit pe rând și se corectează pe server. */
+function proba(c, inc) {
+  const decalaj = Date.parse(inc.acum) - Date.now(); // ceasul telefonului poate fi greșit
+  const sfarsit = Date.parse(inc.ends_at) - decalaj;
+  const titlu = { calificare: 'Calificare', antrenament: '🎯 Antrenament', semifinala: 'Semifinala', finala: 'Finala' }[inc.faza];
+  let i = 0;
+  while (inc.raspunsuri[i] != null) i++;
+  let ceas = null;
+  let liveEl = h('div', {});
+  let gataDeja = false;
+  const termina = async () => {
+    if (gataDeja) return;
+    gataDeja = true;
+    clearInterval(ceas);
+    pagina(card(h('p', { class: 'f-centru' }, 'Se salvează…')));
+    try {
+      rezultatProba(c, inc, await api(`/copii/${c.id}/concurs/gata`, { incercare: inc.id }));
+    } catch (e) {
+      gataDeja = false;
+      pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: termina }, 'Încearcă din nou'))));
+    }
+  };
+  const bara = h('div', { class: 'f-timp' }, h('span', {}));
+  const ramas = h('b', {});
+  function arata() {
+    if (i >= inc.intrebari.length) return termina();
+    const q = inc.intrebari[i];
+    const inceput = Date.now();
+    const variante = q.choices.map((t, k) => h('button', { class: 'f-varianta', onclick: async (e) => {
+      variante.forEach((b) => (b.disabled = true));
+      e.currentTarget.classList.add('ales');
+      try {
+        const r = await api(`/copii/${c.id}/concurs/raspuns`, { incercare: inc.id, i, ales: k });
+        if (r.corect != null) {
+          variante[r.corectIndex].classList.add('bine');
+          if (!r.corect) e.currentTarget.classList.add('rau');
+          await new Promise((ok) => setTimeout(ok, 900));
+        }
+        if (r.live) liveEl = liveFinala(r.live);
+      } catch (err) {
+        if (/Timpul/.test(err.message)) return termina();
+      }
+      i++;
+      arata();
+    } }, t));
+    pagina(
+      h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, titlu, h('small', {}, `Întrebarea ${i + 1} din ${inc.intrebari.length}`)), h('div', { class: 'dreapta' }, h('span', { class: 'f-pill timp' }, '⏱️ ', ramas))),
+      card(bara, q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), h('div', { class: 'f-variante' }, variante)),
+      inc.faza === 'finala' ? liveEl : null,
+    );
+    // la calificare și antrenament: 30 de secunde pe întrebare, apoi trecem mai departe
+    if (inc.sec_pe_intrebare) {
+      const k = i;
+      setTimeout(() => k === i && !gataDeja && variante[0].isConnected && (i++, arata()), inc.sec_pe_intrebare * 1000);
+      bara.firstChild.style.animation = `f-golire ${inc.sec_pe_intrebare}s linear forwards`;
+    } else bara.hidden = true;
+    void inceput;
+  }
+  const tic = () => {
+    const ms = sfarsit - Date.now();
+    if (ms <= 0) return termina();
+    ramas.textContent = `${Math.floor(ms / 60000)}:${String(Math.floor((ms % 60000) / 1000)).padStart(2, '0')}`;
+  };
+  ceas = setInterval(tic, 500);
+  tic();
+  arata();
+}
+function liveFinala(l) {
+  return card(h('h3', { class: 'f-h3' }, `📡 Clasament live · ești pe locul ${l.loc} din ${l.din}`), h('div', { class: 'f-clasament' }, l.top.map((r) => h('div', { class: `f-loc ${r.eu ? 'eu' : ''}` }, h('span', { class: 'nr' }, r.loc), h('span', { class: 'n' }, r.nume, h('small', {}, ` ${r.oras}`)), h('b', {}, `${r.corecte} ✓`)))));
+}
+function rezultatProba(c, inc, r) {
+  const bravo = r.corecte >= r.total * 0.8 ? '🌟' : r.corecte >= r.total / 2 ? '👏' : '💪';
+  pagina(card(
+    h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, bravo), h('h1', {}, `${r.corecte} din ${r.total} corecte`), h('p', { class: 'f-sub' }, `Timp: ${timpK(r.timp_ms || 0)}`),
+      inc.faza === 'calificare' ? h('p', { class: 'f-sub' }, 'Punctajul se adună la calificare. Revino mâine pentru un set nou!') : null,
+      ['semifinala', 'finala'].includes(inc.faza) ? h('p', { class: 'f-sub' }, 'Rezultatele finale apar după ce termină toți copiii. Bravo că ai participat!') : null),
+    r.recap ? h('div', { class: 'f-recap' }, r.recap.map((q) => h('div', { class: `f-recap-rand ${q.bine ? 'bine' : 'rau'}` }, h('span', {}, q.bine ? '✅' : '❌'), h('span', {}, `${q.visual ? `${q.visual} ` : ''}${q.prompt}`, h('small', {}, q.bine ? q.corect : `${q.ales ? `Ai ales: ${q.ales} · ` : 'Fără răspuns · '}Corect: ${q.corect}`))))) : null,
+    h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => concursEcran(c) }, '🏆 Înapoi la concurs')),
+  ));
+}
+function diploma(c, d) {
+  const F = d.finala;
+  const titlu = F.loc && F.loc <= 3 ? `Locul ${['I', 'al II-lea', 'al III-lea'][F.loc - 1]}` : 'Finalist';
+  const foaie = h('div', { class: 'f-tipar f-diploma' },
+    h('div', { class: 'cadru' },
+      h('div', { class: 'sigla' }, '🦉'),
+      h('h1', {}, 'DIPLOMĂ'),
+      h('p', {}, 'se acordă elevului / elevei'),
+      h('h2', {}, c.first_name),
+      h('p', {}, `pentru ${titlu.toLowerCase().startsWith('locul') ? `obținerea ${titlu === 'Locul I' ? 'locului I' : titlu.replace('Locul', 'locului')}` : 'calificarea în finală'} la`),
+      h('h3', {}, d.concurs.nume),
+      h('p', {}, `${CLASE[d.grade]} · ${F.scor} din 20 de răspunsuri corecte`),
+      h('p', { class: 'mic' }, `Jocuri educative · ${new Date(d.concurs.finala_at).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' })}`)));
+  document.querySelector('.f-tipar')?.remove();
+  document.body.append(foaie);
+  window.print();
+}
+
+/** Zona părintelui: înscrierea la concurs și, pentru câștigători, datele pentru premiu. */
+async function concursParinte(el) {
+  let d;
+  try {
+    d = await api('/concurs');
+  } catch {
+    return;
+  }
+  if (!d.concurs) return el.replaceChildren();
+  const K = d.concurs;
+  const deschis = ['anuntat', 'calificare'].includes(K.faza);
+  const mesaj = h('div', {});
+  const copil = (x) => {
+    if (x.premiu) {
+      if (x.premiu.confirmat) return h('div', { class: 'f-ok' }, `🏆 ${x.first_name} a luat locul ${x.premiu.loc}! Datele pentru premiu au fost trimise. Vă contactăm noi.`);
+      const f = h('form', { class: 'f-form' },
+        h('p', {}, h('b', {}, `🏆 Felicitări! ${x.first_name} a luat locul ${x.premiu.loc}!`), ' Ca să primiți premiul, completați datele:'),
+        h('label', {}, 'Numele complet al copilului', h('input', { name: 'nume_complet', required: true, maxLength: 100 })),
+        h('label', {}, 'Telefonul părintelui', h('input', { name: 'telefon', required: true, maxLength: 30, inputMode: 'tel' })),
+        h('label', {}, 'Adresa pentru premiu', h('input', { name: 'adresa', required: true, maxLength: 300 })),
+        h('button', { class: 'f-btn', type: 'submit' }, 'Trimite datele'));
+      f.onsubmit = async (ev) => {
+        ev.preventDefault();
+        try {
+          await api('/concurs/contact', { copil: x.id, ...Object.fromEntries(new FormData(f)) });
+          concursParinte(el);
+        } catch (e) {
+          mesaj.replaceChildren(eroare(e.message));
+        }
+      };
+      return f;
+    }
+    if (x.inscris) return h('div', { class: 'f-prieten' }, mic(x, 34), h('span', { class: 'n' }, x.first_name), h('small', { class: 'f-trimis' }, `✓ Înscris${x.gender === 'F' ? 'ă' : ''} · ${x.oras}`));
+    if (!deschis || !x.grade || x.grade > 4) return null;
+    const f = h('form', { class: 'f-concurs-form' },
+      h('div', { class: 'f-prieten' }, mic(x, 34), h('span', { class: 'n' }, x.first_name)),
+      h('input', { name: 'oras', required: true, maxLength: 60, placeholder: 'Orașul (apare în clasament)' }),
+      h('label', { class: 'f-acord' }, h('input', { type: 'checkbox', name: 'acord', required: true }), 'Sunt de acord cu regulamentul și ca prenumele, inițiala și orașul copilului să apară în clasament.'),
+      h('button', { class: 'f-btn', type: 'submit' }, `Înscrie-l${x.gender === 'F' ? 'o' : ''} pe ${x.first_name}`));
+    f.onsubmit = async (ev) => {
+      ev.preventDefault();
+      try {
+        await api('/concurs/inscriere', { copil: x.id, oras: new FormData(f).get('oras'), acord: true });
+        concursParinte(el);
+      } catch (e) {
+        mesaj.replaceChildren(eroare(e.message));
+      }
+    };
+    return f;
+  };
+  el.replaceChildren(card(
+    h('h2', {}, `🏆 ${K.nume}`),
+    h('p', { class: 'f-mic' }, `Calificare: ${dataK(K.calif_start)} – ${dataK(K.calif_end)} (online, câte 10 întrebări pe zi, la Matematică și Română). Semifinala: ${oraK(K.semi_at)}. Finala: ${oraK(K.finala_at)}. Participarea este gratuită; cu Premium copilul are 2 încercări pe zi la calificare și seturi de antrenament.`),
+    K.parteneri.length ? h('p', { class: 'f-mic' }, h('b', {}, '🎁 Premii: '), K.parteneri.map((p) => `${p.nume}${p.premiu ? ` (${p.premiu})` : ''}`).join(' · ')) : null,
+    K.regulament ? h('details', {}, h('summary', {}, 'Regulamentul'), h('p', { class: 'f-mic', style: { whiteSpace: 'pre-wrap' } }, K.regulament)) : null,
+    mesaj,
+    h('div', { class: 'f-prieteni-copil' }, d.copii.map(copil)),
+  ));
+}
+
 // =================================================================== Premium
 const lei = (bani) => `${(bani / 100).toLocaleString('ro-RO', { minimumFractionDigits: bani % 100 ? 2 : 0, maximumFractionDigits: 2 })} lei`;
 const dataRo = (iso) => new Date(iso).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -876,6 +1142,7 @@ async function acasa(c, mesaj) {
       h('div', { class: 'nume' }, d.elev.first_name, h('small', {}, `Nivelul ${d.elev.level}`)),
       h('div', { class: 'dreapta' }, timp, h('button', { class: 'btn-mic', title: 'Fișele mele', onclick: () => fiseEcran(c) }, '📝', c.fise_noi ? h('b', { class: 'f-nr' }, c.fise_noi) : null), h('button', { class: 'btn-mic', title: 'Liga și prietenii', onclick: () => comunitate(c) }, '🏆', c.comunitate_noi ? h('b', { class: 'f-nr' }, c.comunitate_noi) : null), h('button', { class: 'btn-mic', title: 'Schimbă profilul', onclick: cineInvata }, '👥'))),
     mesaj || null,
+    bannerConcurs(c),
     d.ramas === 0 ? gataPeAzi(c, true) : null,
     card(hartaEl(h, d, {
       mod: 'elev',

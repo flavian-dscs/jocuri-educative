@@ -147,8 +147,120 @@ export async function dashboard() {
       ),
     ),
     familiiCard(),
+    concursCard(),
     card('Activitate recentă', activityTable(d.activity), [link('/platforma/jurnal', 'Tot jurnalul →')]),
   );
+}
+
+// ---------- Concursul național ----------
+const FAZA_K = { anuntat: 'Anunțat (înscrieri)', calificare: 'Calificare', dupa_calificare: 'Urmează semifinala', semifinala: 'Semifinala', dupa_semifinala: 'Urmează finala', finala: 'Finala', incheiat: 'Încheiat' };
+function concursCard() {
+  const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const camp = (label, input) => h('label', { style: { display: 'grid', gap: '4px', fontWeight: 600, fontSize: '.9rem' } }, label, input);
+  const local = (iso) => {
+    const d = new Date(iso);
+    const p = (n) => String(n).padStart(2, '0');
+    return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`;
+  };
+  function formular(c, gata) {
+    const f = h('form', { style: { display: 'grid', gap: '10px', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', marginTop: '10px' } },
+      camp('Numele ediției', h('input', { name: 'nume', required: true, value: c?.nume || '', placeholder: 'ex. Concursul național – primăvara 2027' })),
+      camp('Calificarea începe', h('input', { name: 'calif_start', type: 'date', required: true, value: c?.calif_start || '' })),
+      camp('Calificarea se termină', h('input', { name: 'calif_end', type: 'date', required: true, value: c?.calif_end || '' })),
+      camp('Semifinala (ziua și ora)', h('input', { name: 'semi_at', type: 'datetime-local', required: true, value: c ? local(c.semi_at) : '' })),
+      camp('Finala (ziua și ora)', h('input', { name: 'finala_at', type: 'datetime-local', required: true, value: c ? local(c.finala_at) : '' })),
+      camp('Regulament (opțional)', h('textarea', { name: 'regulament', rows: 3 }, c?.regulament || '')),
+      h('div', { class: 'actions' }, h('button', { class: 'btn btn-primary', type: 'submit' }, c ? 'Salvează' : 'Creează ediția'), h('button', { class: 'btn', type: 'button', onclick: () => gata() }, 'Renunță')));
+    f.onsubmit = async (ev) => {
+      ev.preventDefault();
+      const v = Object.fromEntries(new FormData(f));
+      v.semi_at = new Date(v.semi_at).toISOString();
+      v.finala_at = new Date(v.finala_at).toISOString();
+      try {
+        if (c) await api.put(`/platform/concursuri/${c.id}`, v);
+        else await api.post('/platform/concursuri', v);
+        toast(c ? 'Ediția a fost salvată.' : 'Ediția a fost creată.');
+        gata();
+      } catch (e) {
+        toast(e.message);
+      }
+    };
+    return f;
+  }
+  function clasament(c) {
+    const el = h('div', { style: { marginTop: '10px' } });
+    const faza = h('select', { style: { width: 'auto' } }, ['calificare', 'semifinala', 'finala'].map((f) => h('option', { value: f }, FAZA_K[f])));
+    const clasa = h('select', { style: { width: 'auto' } }, [1, 2, 3, 4].map((g) => h('option', { value: g }, `Clasa ${['I', 'a II-a', 'a III-a', 'a IV-a'][g - 1]}`)));
+    const lista = h('div', {});
+    const incarca = async () => {
+      const r = await api.get(`/platform/concursuri/${c.id}/clasament?faza=${faza.value}&grade=${clasa.value}`);
+      lista.replaceChildren(table(
+        [
+          { label: 'Loc', render: (x) => (x.descalificat ? '—' : x.loc) },
+          { label: 'Copil', render: (x) => h('div', {}, x.nume || '(descalificat)', x.suspect ? h('span', { class: 'badge', style: { marginLeft: '6px' } }, '⚠️ de verificat') : null, h('div', { class: 'muted small' }, [x.oras, x.email].filter(Boolean).join(' · '))) },
+          { label: 'Scor', class: 'num', render: (x) => x.scor ?? '' },
+          { label: 'Timp', class: 'num', render: (x) => (x.timp ? `${Math.round(x.timp / 1000)} s` : '') },
+          { label: 'Premiu', render: (x) => (x.nume_complet ? h('div', { class: 'small' }, `${x.nume_complet} · ${x.telefon}`, h('div', { class: 'muted' }, x.adresa)) : '') },
+          { label: '', render: (x) => h('button', { class: 'btn btn-sm', onclick: async () => (await api.post(`/platform/concursuri/${c.id}/descalifica`, { student_id: x.student_id, descalificat: !x.descalificat }), incarca()) }, x.descalificat ? 'Repune în concurs' : 'Descalifică') },
+        ],
+        r.clasament,
+        { empty: 'Nimeni în clasament încă.' },
+      ));
+    };
+    faza.onchange = incarca;
+    clasa.onchange = incarca;
+    incarca().catch((e) => lista.replaceChildren(h('div', { class: 'form-error' }, e.message)));
+    el.append(h('div', { class: 'actions' }, faza, clasa), lista);
+    return el;
+  }
+  function parteneri(c, reload) {
+    const f = h('form', { style: { display: 'flex', gap: '6px', flexWrap: 'wrap', marginTop: '6px' } },
+      h('input', { name: 'nume', required: true, placeholder: 'Partener' }),
+      h('input', { name: 'premiu', placeholder: 'Premiul (ex. 3 locuri în tabără)' }),
+      h('input', { name: 'link', placeholder: 'https://… (opțional)' }),
+      h('input', { name: 'logo', placeholder: 'Sigla: https://… (opțional)' }),
+      h('button', { class: 'btn btn-sm', type: 'submit' }, '+ Adaugă'));
+    f.onsubmit = async (ev) => {
+      ev.preventDefault();
+      try {
+        await api.post(`/platform/concursuri/${c.id}/parteneri`, Object.fromEntries(new FormData(f)));
+        reload();
+      } catch (e) {
+        toast(e.message);
+      }
+    };
+    return h('div', { style: { marginTop: '10px' } },
+      h('b', {}, '🤝 Parteneri și premii'),
+      c.parteneri.length ? c.parteneri.map((p) => h('div', { class: 'small', style: { display: 'flex', gap: '8px', alignItems: 'center', marginTop: '4px' } }, h('b', {}, p.nume), p.premiu || '', h('button', { class: 'btn btn-sm', onclick: async () => (await api.post(`/platform/concursuri/${c.id}/parteneri/${p.id}/sterge`, {}), reload()) }, 'Șterge'))) : h('p', { class: 'muted small' }, 'Niciun partener încă.'),
+      f);
+  }
+  async function load() {
+    const { concursuri } = await api.get('/platform/concursuri');
+    const nou = h('div', {});
+    body.replaceChildren(
+      h('p', { class: 'muted' }, 'Două ediții pe an. Calificarea e deschisă tuturor (Premium: 2 încercări pe zi și antrenament); primii 10% din fiecare clasă merg în semifinală, primii 50 în finală. Locurile 1–3 primesc premiile partenerilor.'),
+      h('div', { class: 'actions' }, h('button', { class: 'btn btn-primary', onclick: () => nou.replaceChildren(formular(null, load)) }, '+ Ediție nouă')),
+      nou,
+      concursuri.length
+        ? h('div', {}, concursuri.map((c) => {
+          const detalii = h('div', {});
+          return h('div', { style: { border: '1px solid var(--border, #e2e8f0)', borderRadius: '10px', padding: '12px', marginTop: '10px' } },
+            h('div', { style: { display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap' } },
+              h('b', {}, c.nume), h('span', { class: 'badge' }, FAZA_K[c.faza]),
+              h('span', { class: 'muted small' }, `${fmtDate(c.calif_start)} – ${fmtDate(c.calif_end)} · semifinala ${fmtDateTime(c.semi_at)} · finala ${fmtDateTime(c.finala_at)} · ${c.inscrisi} înscriși`),
+              c.suspecte ? h('span', { class: 'badge', style: { background: '#fff4e5', color: '#b54708' } }, `⚠️ ${c.suspecte} rezultate de verificat`) : null),
+            h('div', { class: 'actions', style: { marginTop: '8px' } },
+              h('button', { class: 'btn btn-sm', onclick: () => detalii.replaceChildren(clasament(c)) }, '📊 Clasamente'),
+              h('button', { class: 'btn btn-sm', onclick: () => detalii.replaceChildren(parteneri(c, load)) }, `🤝 Parteneri (${c.parteneri.length})`),
+              h('button', { class: 'btn btn-sm', onclick: () => detalii.replaceChildren(formular(c, load)) }, '✏️ Modifică'),
+              h('a', { class: 'btn btn-sm', href: `/api/platform/concursuri/${c.id}/export` }, '⬇️ Câștigătorii (CSV)')),
+            detalii);
+        }))
+        : h('p', { class: 'muted small' }, 'Nicio ediție încă.'),
+    );
+  }
+  load().catch((e) => body.replaceChildren(h('div', { class: 'form-error' }, e.message)));
+  return card('🏆 Concursul național', body);
 }
 
 // ---------- Școli ----------

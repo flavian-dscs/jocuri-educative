@@ -306,6 +306,14 @@ Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e
   amenințările, linkurile, numerele de telefon, emailurile, conturile și numele altor aplicații și cererile de adresă,
   parolă sau poze; mesajul oprit nu ajunge, iar părintele e anunțat. Părintele citește tot și poate opri chatul.
   „🚩 Raportează” oprește conversația până o verifică administratorul (cardul „Familii” din panou).
+- **Concursul național** (clasele I–IV, Matematică + Română, două ediții pe an): administratorul creează ediția în
+  cardul „🏆 Concursul național” (datele calificării, ora semifinalei și a finalei, parteneri și premii). Părintele
+  înscrie copilul din zona de părinte (oraș + acord). Calificarea: 10 întrebări pe zi, contează cele mai bune 5 zile
+  (Premium: 2 încercări pe zi și antrenament); primii 10% din fiecare clasă intră în semifinală (20 de întrebări în
+  20 de minute, aceleași pentru toți), primii 50 în finală (cu clasament live). În clasament apar doar prenumele,
+  inițiala, clasa și orașul. Locurile 1–3 primesc premiile partenerilor (părintele trimite datele de contact),
+  finaliștii o diplomă de tipărit, toți participanții o insignă. Rezultatele prea rapide și perfecte sunt marcate
+  „de verificat”; administratorul poate descalifica și poate descărca lista câștigătorilor (CSV).
 
 Intrarea cu Google se activează cu variabilele `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` și `PUBLIC_URL`
 (de ex. `https://jocuri.dscs.ro`); adresa de întoarcere din Google Cloud este `PUBLIC_URL/api/familie/google/callback`.

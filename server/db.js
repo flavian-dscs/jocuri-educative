@@ -426,6 +426,63 @@ CREATE TABLE IF NOT EXISTS raportari (
   rezolvat_la TEXT,
   UNIQUE (mesaj_id)
 );
+-- concursul național (aplicația pentru familii)
+CREATE TABLE IF NOT EXISTS concursuri (
+  id          INTEGER PRIMARY KEY,
+  nume        TEXT NOT NULL,
+  calif_start TEXT NOT NULL,
+  calif_end   TEXT NOT NULL,
+  semi_at     TEXT NOT NULL,
+  finala_at   TEXT NOT NULL,
+  regulament  TEXT,
+  finalizat   INTEGER NOT NULL DEFAULT 0,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE TABLE IF NOT EXISTS concurs_parteneri (
+  id         INTEGER PRIMARY KEY,
+  concurs_id INTEGER NOT NULL REFERENCES concursuri(id) ON DELETE CASCADE,
+  nume       TEXT NOT NULL,
+  premiu     TEXT,
+  link       TEXT,
+  logo       TEXT
+);
+CREATE TABLE IF NOT EXISTS concurs_inscrieri (
+  concurs_id   INTEGER NOT NULL REFERENCES concursuri(id) ON DELETE CASCADE,
+  student_id   INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  parent_id    INTEGER REFERENCES parents(id) ON DELETE SET NULL,
+  grade        INTEGER NOT NULL,
+  oras         TEXT NOT NULL,
+  descalificat INTEGER NOT NULL DEFAULT 0,
+  nume_complet TEXT,
+  telefon      TEXT,
+  adresa       TEXT,
+  contact_la   TEXT,
+  created_at   TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (concurs_id, student_id)
+);
+CREATE TABLE IF NOT EXISTS concurs_incercari (
+  id         INTEGER PRIMARY KEY,
+  concurs_id INTEGER NOT NULL REFERENCES concursuri(id) ON DELETE CASCADE,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  faza       TEXT NOT NULL CHECK (faza IN ('calificare','semifinala','finala','antrenament')),
+  zi         TEXT NOT NULL,
+  intrebari  TEXT NOT NULL,
+  raspunsuri TEXT NOT NULL DEFAULT '{}',
+  corecte    INTEGER NOT NULL DEFAULT 0,
+  timp_ms    INTEGER,
+  started_at TEXT NOT NULL,
+  ends_at    TEXT NOT NULL,
+  gata_at    TEXT,
+  suspect    INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS concurs_seturi (
+  concurs_id INTEGER NOT NULL REFERENCES concursuri(id) ON DELETE CASCADE,
+  faza       TEXT NOT NULL,
+  grade      INTEGER NOT NULL,
+  intrebari  TEXT NOT NULL,
+  PRIMARY KEY (concurs_id, faza, grade)
+);
+CREATE INDEX IF NOT EXISTS idx_concurs_incercari ON concurs_incercari(concurs_id, faza, student_id);
 CREATE TABLE IF NOT EXISTS push_subs (
   id         INTEGER PRIMARY KEY,
   parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,

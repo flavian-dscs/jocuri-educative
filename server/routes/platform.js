@@ -390,4 +390,78 @@ router.post('/raportari/:id', (req, res) => {
   res.json({ ok: true });
 });
 
+// concursul național
+const K = () => require('../concurs');
+const concursul = (id) => {
+  const c = one('SELECT * FROM concursuri WHERE id = ?', Number(id));
+  if (!c) throw new HttpError(404, 'Nu am găsit ediția.');
+  return c;
+};
+function dateConcurs(b) {
+  const zi = (v, l) => {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(v || ''))) throw new HttpError(400, `${l}: alegeți o dată.`);
+    return v;
+  };
+  const ora = (v, l) => {
+    const t = Date.parse(String(v || ''));
+    if (!t) throw new HttpError(400, `${l}: alegeți data și ora.`);
+    return new Date(t).toISOString();
+  };
+  const d = {
+    nume: str(b?.nume, 'Numele ediției', { required: true, max: 100 }),
+    calif_start: zi(b?.calif_start, 'Începutul calificării'),
+    calif_end: zi(b?.calif_end, 'Sfârșitul calificării'),
+    semi_at: ora(b?.semi_at, 'Semifinala'),
+    finala_at: ora(b?.finala_at, 'Finala'),
+    regulament: str(b?.regulament, 'Regulamentul', { required: false, max: 5000 }) || null,
+  };
+  if (d.calif_end < d.calif_start) throw new HttpError(400, 'Calificarea se termină înainte să înceapă.');
+  if (d.semi_at.slice(0, 10) <= d.calif_end) throw new HttpError(400, 'Semifinala trebuie să fie după calificare.');
+  if (d.finala_at <= d.semi_at) throw new HttpError(400, 'Finala trebuie să fie după semifinală.');
+  return d;
+}
+router.get('/concursuri', (_req, res) => res.json({ concursuri: K().lista() }));
+router.post('/concursuri', (req, res) => {
+  const d = dateConcurs(req.body);
+  const id = Number(run('INSERT INTO concursuri (nume, calif_start, calif_end, semi_at, finala_at, regulament) VALUES (?, ?, ?, ?, ?, ?)', d.nume, d.calif_start, d.calif_end, d.semi_at, d.finala_at, d.regulament).lastInsertRowid);
+  log(req.user.id, null, 'concurs creat', { id, nume: d.nume });
+  res.status(201).json({ id });
+});
+router.put('/concursuri/:id', (req, res) => {
+  const c = concursul(req.params.id);
+  const d = dateConcurs(req.body);
+  run('UPDATE concursuri SET nume = ?, calif_start = ?, calif_end = ?, semi_at = ?, finala_at = ?, regulament = ? WHERE id = ?', d.nume, d.calif_start, d.calif_end, d.semi_at, d.finala_at, d.regulament, c.id);
+  res.json({ ok: true });
+});
+router.get('/concursuri/:id/clasament', (req, res) => {
+  const c = concursul(req.params.id);
+  const f = ['calificare', 'semifinala', 'finala'].includes(req.query.faza) ? req.query.faza : 'calificare';
+  const g = Math.min(4, Math.max(1, Number(req.query.grade) || 1));
+  res.json({ clasament: K().clasamentAdmin(c, f, g), faza: f, grade: g });
+});
+router.post('/concursuri/:id/descalifica', (req, res) => {
+  const c = concursul(req.params.id);
+  run('UPDATE concurs_inscrieri SET descalificat = ? WHERE concurs_id = ? AND student_id = ?', req.body?.descalificat ? 1 : 0, c.id, Number(req.body?.student_id));
+  log(req.user.id, null, 'concurs descalificare', { concurs: c.id, student: Number(req.body?.student_id), descalificat: !!req.body?.descalificat });
+  res.json({ ok: true });
+});
+router.post('/concursuri/:id/parteneri', (req, res) => {
+  const c = concursul(req.params.id);
+  const link = str(req.body?.link, 'Linkul', { required: false, max: 300 });
+  const logo = str(req.body?.logo, 'Sigla', { required: false, max: 300 });
+  for (const u of [link, logo]) if (u && !/^https:\/\//.test(u)) throw new HttpError(400, 'Linkurile trebuie să înceapă cu https://');
+  run('INSERT INTO concurs_parteneri (concurs_id, nume, premiu, link, logo) VALUES (?, ?, ?, ?, ?)', c.id, str(req.body?.nume, 'Numele partenerului', { required: true, max: 100 }), str(req.body?.premiu, 'Premiul', { required: false, max: 300 }) || null, link || null, logo || null);
+  res.status(201).json({ ok: true });
+});
+router.post('/concursuri/:id/parteneri/:pid/sterge', (req, res) => {
+  const c = concursul(req.params.id);
+  run('DELETE FROM concurs_parteneri WHERE id = ? AND concurs_id = ?', Number(req.params.pid), c.id);
+  res.json({ ok: true });
+});
+router.get('/concursuri/:id/export', (req, res) => {
+  const c = concursul(req.params.id);
+  res.set({ 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': `attachment; filename="concurs-${c.id}-castigatori.csv"` });
+  res.send(K().exportCsv(c));
+});
+
 module.exports = router;

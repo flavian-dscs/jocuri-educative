@@ -13,6 +13,7 @@ const P = require('../push');
 const Pl = require('../plata');
 const C = require('../comunitate');
 const Chat = require('../chat');
+const K = require('../concurs');
 const { className } = require('../domain');
 
 const COOKIE = 'je_familie';
@@ -471,6 +472,43 @@ router.put('/chat/:id', (req, res) => {
   const s = copilul(req, p);
   run('UPDATE students SET chat_oprit = ? WHERE id = ?', req.body?.oprit ? 1 : 0, s.id);
   res.json({ ok: true, chat_oprit: !!req.body?.oprit });
+});
+
+// ---------- concursul național ----------
+const raspunsK = (res, r, cod = 200) => (r.eroare ? res.status(r.cod).json({ error: r.eroare }) : res.status(cod).json(r));
+router.get('/copii/:id/concurs', (req, res) => {
+  const s = copilul(req);
+  res.json(K.pentruCopil(s, { premium: F.premiumCopil(s.id) }));
+});
+router.post('/copii/:id/concurs/start', (req, res) => {
+  const s = copilul(req);
+  const c = K.curent();
+  if (!c) throw new HttpError(404, 'Nu există o ediție a concursului acum.');
+  raspunsK(res, K.start(s, c, { antrenament: !!req.body?.antrenament, premium: F.premiumCopil(s.id) }), 201);
+});
+router.post('/copii/:id/concurs/raspuns', (req, res) => raspunsK(res, K.raspunde(copilul(req), Number(req.body?.incercare), req.body?.i, req.body?.ales)));
+router.post('/copii/:id/concurs/gata', (req, res) => raspunsK(res, K.gata(copilul(req), Number(req.body?.incercare))));
+router.get('/concurs', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(K.pentruParinte(p.id));
+});
+router.post('/concurs/inscriere', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p, req.body?.copil);
+  if (req.body?.acord !== true) throw new HttpError(400, 'Este nevoie de acordul cu regulamentul.');
+  raspunsK(res, K.inscrie(s, p.id, str(req.body?.oras, 'Orașul', { required: true, max: 60 })), 201);
+});
+router.post('/concurs/contact', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p, req.body?.copil);
+  const date = {
+    parentId: p.id,
+    nume_complet: str(req.body?.nume_complet, 'Numele complet al copilului', { required: true, max: 100 }),
+    telefon: str(req.body?.telefon, 'Telefonul', { required: true, max: 30 }),
+    adresa: str(req.body?.adresa, 'Adresa pentru premiu', { required: true, max: 300 }),
+  };
+  if (!K.contact(s, date)) throw new HttpError(404, 'Copilul nu are un premiu la această ediție.');
+  res.json({ ok: true });
 });
 
 // ---------- notificările pe telefon ----------
