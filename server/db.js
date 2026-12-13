@@ -483,6 +483,13 @@ CREATE TABLE IF NOT EXISTS concurs_seturi (
   PRIMARY KEY (concurs_id, faza, grade)
 );
 CREATE INDEX IF NOT EXISTS idx_concurs_incercari ON concurs_incercari(concurs_id, faza, student_id);
+CREATE TABLE IF NOT EXISTS avatar_obiecte (
+  student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  obiect      TEXT NOT NULL,
+  cumparat_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (student_id, obiect)
+);
+
 CREATE TABLE IF NOT EXISTS push_subs (
   id         INTEGER PRIMARY KEY,
   parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
@@ -541,6 +548,7 @@ function open(file = DB_FILE) {
   if (!coloane('classes').includes('diploma_model')) db.exec('ALTER TABLE classes ADD COLUMN diploma_model INTEGER NOT NULL DEFAULT 1');
   if (!coloane('classes').includes('rap_comparatie')) db.exec('ALTER TABLE classes ADD COLUMN rap_comparatie INTEGER NOT NULL DEFAULT 0');
   if (!coloane('students').includes('zi_token')) db.exec('ALTER TABLE students ADD COLUMN zi_token TEXT');
+  if (!coloane('students').includes('tinuta')) db.exec('ALTER TABLE students ADD COLUMN tinuta TEXT');
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_zi ON students(zi_token)');
   if (!coloane('organizations').includes('zi_clasament')) db.exec('ALTER TABLE organizations ADD COLUMN zi_clasament INTEGER NOT NULL DEFAULT 1');
   for (const [c, def] of [['email_pref', "TEXT NOT NULL DEFAULT 'seara'"], ['rezumat_la', 'TEXT']]) if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);

@@ -14,7 +14,7 @@ const LIMITA_SEC = 10 * 60;
 const INTREBARI = 10;
 const PRAG_LECTIE = 6;
 const SARI = { intrebari: 8, corecte: 7 };
-const XP = { prima: 10, pe_corect: 2, banuti: 3 };
+const XP = { prima: 10, pe_corect: 2, banuti: 5 };
 
 const ziRo = (d = new Date()) => process.env.ZI_AZI || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(d);
 

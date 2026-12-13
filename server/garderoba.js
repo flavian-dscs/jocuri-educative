@@ -1,0 +1,116 @@
+'use strict';
+// Garderoba copilului: obiecte pentru avatar, cumpărate cu bănuții câștigați din lecții.
+// Ținuta aleasă se vede peste tot: pe drum, la prieteni, în ligă și la concurs.
+// sloturi: piele, par, tricou (culori), cap, fata, spate, efect. Obiectele cu pret 0 sunt ale tuturor.
+const { one, all, run } = require('./db');
+const { HttpError } = require('./auth');
+
+// [id, slot, nume, pret, extra]  extra: { nivel, premium }
+const LISTA = [
+  ['piele-1', 'piele', 'Ten deschis', 0],
+  ['piele-2', 'piele', 'Ten măsliniu', 0],
+  ['piele-3', 'piele', 'Ten bronzat', 0],
+  ['piele-4', 'piele', 'Ten închis', 0],
+
+  ['par-saten', 'par', 'Păr șaten', 0],
+  ['par-negru', 'par', 'Păr negru', 0],
+  ['par-blond', 'par', 'Păr blond', 0],
+  ['par-roscat', 'par', 'Păr roșcat', 0],
+  ['par-albastru', 'par', 'Păr albastru', 15],
+  ['par-roz', 'par', 'Păr roz', 15],
+  ['par-verde', 'par', 'Păr verde', 15],
+  ['par-curcubeu', 'par', 'Păr curcubeu', 40, { premium: true }],
+
+  ['tricou-rosu', 'tricou', 'Tricou roșu', 5],
+  ['tricou-portocaliu', 'tricou', 'Tricou portocaliu', 5],
+  ['tricou-galben', 'tricou', 'Tricou galben', 5],
+  ['tricou-verde', 'tricou', 'Tricou verde', 5],
+  ['tricou-turcoaz', 'tricou', 'Tricou turcoaz', 8],
+  ['tricou-mov', 'tricou', 'Tricou mov', 8],
+  ['tricou-negru', 'tricou', 'Tricou negru', 10],
+  ['tricou-auriu', 'tricou', 'Tricou auriu', 50, { nivel: 10 }],
+
+  ['sapca', 'cap', 'Șapcă sport', 15],
+  ['caciula', 'cap', 'Căciulă cu moț', 15],
+  ['flori', 'cap', 'Coroniță de flori', 20],
+  ['urechi-pisica', 'cap', 'Urechi de pisică', 25],
+  ['casti', 'cap', 'Căști de gamer', 30],
+  ['palarie-pirat', 'cap', 'Pălărie de pirat', 35],
+  ['palarie-vrajitor', 'cap', 'Pălărie de vrăjitor', 40],
+  ['casca-cosmonaut', 'cap', 'Cască de cosmonaut', 60, { premium: true }],
+  ['coroana', 'cap', 'Coroană', 80, { nivel: 12 }],
+
+  ['ochelari-soare', 'fata', 'Ochelari de soare', 12],
+  ['ochelari-rotunzi', 'fata', 'Ochelari rotunzi', 12],
+  ['masca-erou', 'fata', 'Mască de erou', 25],
+  ['ochelari-inima', 'fata', 'Ochelari-inimioară', 30, { premium: true }],
+
+  ['rucsac', 'spate', 'Rucsac de explorator', 20],
+  ['mantie-rosie', 'spate', 'Mantie roșie', 35],
+  ['mantie-albastra', 'spate', 'Mantie albastră', 35],
+  ['aripi-fluture', 'spate', 'Aripi de fluture', 50],
+  ['rucsac-reactie', 'spate', 'Rucsac cu reacție', 70, { premium: true }],
+  ['aripi-dragon', 'spate', 'Aripi de dragon', 90, { nivel: 8 }],
+
+  ['sclipiri', 'efect', 'Sclipiri', 30],
+  ['inimioare', 'efect', 'Inimioare', 30],
+  ['note', 'efect', 'Note muzicale', 35],
+  ['aura-curcubeu', 'efect', 'Aură curcubeu', 60, { premium: true }],
+  ['flacari', 'efect', 'Flăcări albastre', 80, { nivel: 15 }],
+];
+const OBIECTE = LISTA.map(([id, slot, nume, pret, x = {}]) => ({ id, slot, nume, pret, nivel: x.nivel || 0, premium: !!x.premium }));
+const DUPA_ID = new Map(OBIECTE.map((o) => [o.id, o]));
+const SLOTURI = ['piele', 'par', 'tricou', 'cap', 'fata', 'spate', 'efect'];
+
+function tinutaDe(s) {
+  try {
+    const t = JSON.parse(s?.tinuta || '{}');
+    const out = {};
+    for (const k of SLOTURI) if (t[k] && DUPA_ID.get(t[k])?.slot === k) out[k] = t[k];
+    return out;
+  } catch {
+    return {};
+  }
+}
+const aleLui = (studentId) => new Set(all('SELECT obiect FROM avatar_obiecte WHERE student_id = ?', studentId).map((r) => r.obiect));
+
+function pentruCopil(s, { nivel, premium }) {
+  const are = aleLui(s.id);
+  return {
+    bani: s.coins,
+    nivel,
+    premium,
+    tinuta: tinutaDe(s),
+    sloturi: SLOTURI,
+    obiecte: OBIECTE.map((o) => ({ ...o, are: o.pret === 0 || are.has(o.id) })),
+  };
+}
+
+function cumpara(s, id, { nivel, premium }) {
+  const o = DUPA_ID.get(String(id || ''));
+  if (!o) throw new HttpError(404, 'Obiectul nu există.');
+  if (o.pret === 0 || aleLui(s.id).has(o.id)) return { ok: true, deja: true };
+  if (o.premium && !premium) throw new HttpError(403, 'Obiectul acesta este doar pentru Premium. ⭐');
+  if (nivel < o.nivel) throw new HttpError(403, `Se deblochează la nivelul ${o.nivel}.`);
+  const r = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', o.pret, s.id, o.pret);
+  if (!r.changes) throw new HttpError(400, `Îți mai trebuie ${o.pret - s.coins} bănuți. Fă o lecție nouă ca să câștigi bănuți! 🪙`);
+  run('INSERT OR IGNORE INTO avatar_obiecte (student_id, obiect) VALUES (?, ?)', s.id, o.id);
+  return { ok: true, bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins };
+}
+
+function imbraca(s, tinuta) {
+  const are = aleLui(s.id);
+  const out = {};
+  for (const k of SLOTURI) {
+    const id = tinuta?.[k];
+    if (!id) continue;
+    const o = DUPA_ID.get(String(id));
+    if (!o || o.slot !== k) throw new HttpError(400, 'Obiect necunoscut.');
+    if (o.pret > 0 && !are.has(o.id)) throw new HttpError(403, `Încă nu ai „${o.nume}”.`);
+    out[k] = o.id;
+  }
+  run('UPDATE students SET tinuta = ? WHERE id = ?', JSON.stringify(out), s.id);
+  return out;
+}
+
+module.exports = { OBIECTE, SLOTURI, tinutaDe, pentruCopil, cumpara, imbraca };

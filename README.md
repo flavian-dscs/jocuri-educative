@@ -306,6 +306,10 @@ Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e
   amenințările, linkurile, numerele de telefon, emailurile, conturile și numele altor aplicații și cererile de adresă,
   parolă sau poze; mesajul oprit nu ajunge, iar părintele e anunțat. Părintele citește tot și poate opri chatul.
   „🚩 Raportează” oprește conversația până o verifică administratorul (cardul „Familii” din panou).
+- **Garderoba avatarului**: copilul își îmbracă personajul (ten, păr, tricou, cap, ochelari, spate, efecte) cu obiecte
+  cumpărate din bănuții câștigați la lecțiile noi (5 bănuți pe lecție). Unele obiecte se deblochează la un anumit
+  nivel, altele sunt doar în Premium. Ținuta se vede peste tot: pe drum, la prieteni și în ligă. Garderoba se deschide
+  atingând avatarul din bara de sus.
 - **Concursul național** (clasele I–IV, Matematică + Română, două ediții pe an): administratorul creează ediția în
   cardul „🏆 Concursul național” (datele calificării, ora semifinalei și a finalei, parteneri și premii). Părintele
   înscrie copilul din zona de părinte (oraș + acord). Calificarea: 10 întrebări pe zi, contează cele mai bune 5 zile

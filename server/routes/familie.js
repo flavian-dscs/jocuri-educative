@@ -182,6 +182,7 @@ function copilOut(s) {
     first_name: s.first_name,
     gender: s.gender,
     level: e.level,
+    tinuta: require('../garderoba').tinutaDe(s),
     rank: e.rank,
     xp: s.xp,
     coins: s.coins,
@@ -472,6 +473,22 @@ router.put('/chat/:id', (req, res) => {
   const s = copilul(req, p);
   run('UPDATE students SET chat_oprit = ? WHERE id = ?', req.body?.oprit ? 1 : 0, s.id);
   res.json({ ok: true, chat_oprit: !!req.body?.oprit });
+});
+
+// ---------- garderoba avatarului ----------
+const G = require('../garderoba');
+const stareG = (s) => ({ nivel: require('../domain').withProgress(s).level, premium: F.premiumCopil(s.id) });
+router.get('/copii/:id/garderoba', (req, res) => {
+  const s = copilul(req);
+  res.json(G.pentruCopil(s, stareG(s)));
+});
+router.post('/copii/:id/garderoba/cumpara', (req, res) => {
+  const s = copilul(req);
+  res.json(G.cumpara(s, req.body?.obiect, stareG(s)));
+});
+router.put('/copii/:id/garderoba/tinuta', (req, res) => {
+  const s = copilul(req);
+  res.json({ tinuta: G.imbraca(s, req.body?.tinuta) });
 });
 
 // ---------- concursul național ----------

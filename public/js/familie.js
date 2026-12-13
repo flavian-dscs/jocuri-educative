@@ -1119,6 +1119,91 @@ async function drumParinte(c) {
 }
 
 // =================================================================== copilul: drumul
+// =================================================================== garderoba
+const SLOT_K = { piele: '🙂 Ten', par: '💇 Păr', tricou: '👕 Tricou', cap: '🎩 Cap', fata: '🕶️ Față', spate: '🦋 Spate', efect: '✨ Efecte' };
+async function garderoba(c, slot = 'cap') {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  let d;
+  try {
+    d = await api(`/copii/${c.id}/garderoba`);
+  } catch (e) {
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
+  }
+  let tinuta = { ...d.tinuta };
+  let proba = null; // obiectul încercat (încă necumpărat)
+  const mare = h('div', { class: 'f-garderoba-av' });
+  const bani = h('span', { class: 'f-pill bani' });
+  const jos = h('div', {});
+  const grila = h('div', { class: 'f-obiecte' });
+  const eu = (t) => ({ gender: c.gender, level: d.nivel, tinuta: t });
+  const salveaza = async (t) => {
+    const r = await api(`/copii/${c.id}/garderoba/tinuta`, { tinuta: t }, 'PUT');
+    tinuta = r.tinuta;
+    c.tinuta = tinuta;
+    const x = EU?.copii?.find((k) => k.id === c.id);
+    if (x) x.tinuta = tinuta;
+  };
+  function deseneaza() {
+    const t = proba ? { ...tinuta, [proba.slot]: proba.id } : tinuta;
+    mare.replaceChildren(avatar(eu(t), 150));
+    bani.textContent = `🪙 ${d.bani}`;
+    if (proba) {
+      const lipsa = proba.pret - d.bani;
+      const blocat = proba.premium && !d.premium ? '⭐ Doar cu Premium. Roagă-ți părinții!' : d.nivel < proba.nivel ? `🔒 Se deblochează la nivelul ${proba.nivel}.` : null;
+      jos.replaceChildren(h('div', { class: 'f-cumpara' },
+        h('b', {}, proba.nume),
+        blocat ? h('p', { class: 'f-mic' }, blocat)
+          : lipsa > 0 ? h('p', { class: 'f-mic' }, `Îți mai trebuie ${lipsa} bănuți. Fă o lecție nouă și primești 5! 🪙`)
+            : h('button', { class: 'btn-mare', onclick: cumpara }, `Cumpără cu 🪙 ${proba.pret}`),
+        h('button', { class: 'f-btn alb', onclick: () => ((proba = null), deseneaza()) }, 'Renunță')));
+    } else jos.replaceChildren(h('p', { class: 'f-mic f-centru' }, 'Atinge un obiect ca să-l încerci. Bănuții îi câștigi din lecțiile noi. 🪙'));
+    grila.replaceChildren(...d.obiecte.filter((o) => o.slot === slot).map((o) => {
+      const purtat = tinuta[o.slot] === o.id;
+      const eticheta = purtat ? '✓ Îl porți' : o.are ? 'Al tău' : o.premium && !d.premium ? '⭐ Premium' : d.nivel < o.nivel ? `🔒 Nivelul ${o.nivel}` : `🪙 ${o.pret}`;
+      return h('button', { class: `f-obiect ${purtat ? 'purtat' : ''} ${proba?.id === o.id ? 'ales' : ''} ${o.are ? 'are' : ''}`, onclick: () => alege(o) },
+        avatar(eu({ ...tinuta, [o.slot]: o.id }), 64), h('span', { class: 'n' }, o.nume), h('span', { class: 'p' }, eticheta));
+    }));
+  }
+  async function alege(o) {
+    if (!o.are) {
+      proba = o;
+      return deseneaza();
+    }
+    proba = null;
+    const t = { ...tinuta };
+    if (t[o.slot] === o.id && !['piele', 'par'].includes(o.slot)) delete t[o.slot];
+    else t[o.slot] = o.id;
+    try {
+      await salveaza(t);
+      deseneaza();
+    } catch (e) {
+      deseneaza();
+      jos.replaceChildren(eroare(e.message));
+    }
+  }
+  async function cumpara() {
+    const o = proba;
+    try {
+      const r = await api(`/copii/${c.id}/garderoba/cumpara`, { obiect: o.id });
+      d.bani = r.bani ?? d.bani;
+      o.are = true;
+      proba = null;
+      await salveaza({ ...tinuta, [o.slot]: o.id });
+      deseneaza();
+      jos.replaceChildren(h('div', { class: 'f-ok' }, `🎉 Ai cumpărat „${o.nume}”!`));
+    } catch (e) {
+      jos.replaceChildren(eroare(e.message));
+    }
+  }
+  const tabs = h('div', { class: 'f-sloturi' }, d.sloturi.map((k) => h('button', { class: k === slot ? 'ales' : '', onclick: () => garderoba(c, k) }, SLOT_K[k])));
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '👕 Garderoba', h('small', {}, `Nivelul ${d.nivel}`)), h('div', { class: 'dreapta' }, bani)),
+    card(mare, jos),
+    card(tabs, grila),
+  );
+  deseneaza();
+}
+
 async function acasa(c, mesaj) {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
   let d;
@@ -1129,6 +1214,7 @@ async function acasa(c, mesaj) {
   }
   if (d.offline) mesaj = h('div', {}, h('div', { class: 'f-ok galben' }, '📴 Fără internet acum. Poți face lecțiile deja deschise; rezultatele se trimit singure când revine conexiunea.'), mesaj || null);
   c.level = d.elev.level;
+  c.tinuta = d.elev.tinuta;
   api(`/copii/${c.id}/fise`).then((f) => {
     const n = f.fise.filter((x) => !x.facuta && x.deschisa).length;
     c.fise_noi = n;
@@ -1138,8 +1224,8 @@ async function acasa(c, mesaj) {
   const timp = d.ramas == null ? h('span', { class: 'f-pill premium' }, '⭐') : h('span', { class: `f-pill timp ${d.ramas < 180 ? 'putin' : ''}`, title: 'Timp rămas azi' }, `⏱️ ${min(d.ramas)} min`);
   pagina(
     h('div', { class: 'f-bara' },
-      avatar(d.elev, 40),
-      h('div', { class: 'nume' }, d.elev.first_name, h('small', {}, `Nivelul ${d.elev.level}`)),
+      h('button', { class: 'f-av-btn', title: 'Garderoba', onclick: () => garderoba(c) }, avatar(d.elev, 40), h('span', { class: 'f-av-semn' }, '👕')),
+      h('div', { class: 'nume' }, d.elev.first_name, h('small', {}, `Nivelul ${d.elev.level} · 🪙 ${d.elev.coins ?? 0}`)),
       h('div', { class: 'dreapta' }, timp, h('button', { class: 'btn-mic', title: 'Fișele mele', onclick: () => fiseEcran(c) }, '📝', c.fise_noi ? h('b', { class: 'f-nr' }, c.fise_noi) : null), h('button', { class: 'btn-mic', title: 'Liga și prietenii', onclick: () => comunitate(c) }, '🏆', c.comunitate_noi ? h('b', { class: 'f-nr' }, c.comunitate_noi) : null), h('button', { class: 'btn-mic', title: 'Schimbă profilul', onclick: cineInvata }, '👥'))),
     mesaj || null,
     bannerConcurs(c),

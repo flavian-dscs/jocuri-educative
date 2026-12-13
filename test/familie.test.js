@@ -82,7 +82,7 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.equal(r.body.reusita, true);
     assert.equal(r.body.prima, true);
     assert.equal(r.body.xp, 10 + 2 * 8);
-    assert.equal(r.body.coins, 3);
+    assert.equal(r.body.coins, 5);
     assert.equal(r.body.urmatoarea.id, mate[1].id);
     assert.equal(r.body.urmatoarea.noua, true);
     assert.equal(r.body.ramas, F.LIMITA_SEC - 240);

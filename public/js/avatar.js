@@ -20,8 +20,11 @@ export function tierIndex(level) {
 }
 
 let uid = 0;
-const SKIN = '#f6c9a0';
-const SKIN_SHADE = '#e9b285';
+// Garderoba: culorile și obiectele cumpărate cu bănuți (vezi server/garderoba.js).
+const PIELE = { 'piele-1': ['#f6c9a0', '#e9b285'], 'piele-2': ['#e3b085', '#cf9a6c'], 'piele-3': ['#c68a5e', '#ad7349'], 'piele-4': ['#8d5a3b', '#774a2f'] };
+const PAR = { 'par-negru': '#1f1a1a', 'par-blond': '#e8c15a', 'par-roscat': '#c4521e', 'par-albastru': '#3b82f6', 'par-roz': '#f472b6', 'par-verde': '#22c55e' };
+const TRICOU = { 'tricou-rosu': '#e0524a', 'tricou-portocaliu': '#f08a24', 'tricou-galben': '#f2c230', 'tricou-verde': '#2fa36b', 'tricou-turcoaz': '#14b8a6', 'tricou-mov': '#8b5cf6', 'tricou-negru': '#2b2f3a' };
+const heart = (x, y, r, fill) => `<path d="M${x} ${y + r * 0.9} C${x - r * 1.6} ${y - r * 0.2} ${x - r * 0.7} ${y - r * 1.3} ${x} ${y - r * 0.35} C${x + r * 0.7} ${y - r * 1.3} ${x + r * 1.6} ${y - r * 0.2} ${x} ${y + r * 0.9} Z" fill="${fill}"/>`;
 
 function star(cx, cy, r, fill) {
   const pts = [];
@@ -34,12 +37,17 @@ function star(cx, cy, r, fill) {
 }
 
 /** Returnează codul SVG al avatarului. */
-export function avatarSVG({ gender = 'M', level = 1 } = {}) {
+export function avatarSVG({ gender = 'M', level = 1, tinuta } = {}) {
   const id = `av${++uid}`;
+  const T = tinuta || {};
   const t = tierIndex(level);
-  const tier = TIERS[t];
+  const tier = { ...TIERS[t] };
+  if (TRICOU[T.tricou]) tier.shirt = TRICOU[T.tricou];
+  if (T.tricou === 'tricou-auriu') tier.shirt = `url(#${id}gold)`;
+  const [SKIN, SKIN_SHADE] = PIELE[T.piele] || PIELE['piele-1'];
   const girl = gender === 'F';
-  const hair = girl ? '#7a3e1d' : '#4a2c17';
+  const hair = T.par === 'par-curcubeu' ? `url(#${id}rb)` : PAR[T.par] || (girl ? '#7a3e1d' : '#4a2c17');
+  if (T.spate) tier.cape = null;
   const gold = '#f5b82e';
   const parts = [];
 
@@ -47,13 +55,42 @@ export function avatarSVG({ gender = 'M', level = 1 } = {}) {
     <radialGradient id="${id}aura"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".95"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
     <linearGradient id="${id}gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#e09a12"/></linearGradient>
     <linearGradient id="${id}wing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd9f2"/></linearGradient>
+    <linearGradient id="${id}rb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ef4444"/><stop offset=".25" stop-color="#f59e0b"/><stop offset=".5" stop-color="#22c55e"/><stop offset=".75" stop-color="#3b82f6"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+    <radialGradient id="${id}fl" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#e0f2fe"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></radialGradient>
   </defs>`);
+  const efectTier = !T.efect;
+
+  // Efecte în spate
+  if (T.efect === 'aura-curcubeu') ['#ef4444', '#f59e0b', '#22c55e', '#3b82f6', '#a855f7'].forEach((c, i) => parts.push(`<circle cx="60" cy="72" r="${58 - i * 5}" fill="none" stroke="${c}" stroke-width="4" opacity=".45"/>`));
+  if (T.efect === 'flacari') {
+    for (const [x, hgt] of [[16, 46], [30, 60], [90, 60], [104, 46], [60, 24]]) parts.push(`<path d="M${x - 10} 140 Q${x - 12} ${140 - hgt * 0.6} ${x} ${140 - hgt} Q${x + 12} ${140 - hgt * 0.6} ${x + 10} 140 Z" fill="url(#${id}fl)" opacity=".85"/>`);
+  }
+
+  // Obiecte pe spate (din garderobă)
+  if (T.spate === 'mantie-rosie' || T.spate === 'mantie-albastra') {
+    const c = T.spate === 'mantie-rosie' ? ['#d93a32', '#a3221b'] : ['#3b6fd6', '#1f4aa0'];
+    parts.push(`<path d="M40 82 L80 82 L100 132 Q60 142 20 132 Z" fill="${c[0]}"/><path d="M60 84 L60 138" stroke="${c[1]}" stroke-width="2" opacity=".5"/>`);
+  }
+  if (T.spate === 'aripi-fluture') {
+    for (const sx of [1, -1]) {
+      const g = sx === 1 ? '' : ' transform="translate(120 0) scale(-1 1)"';
+      parts.push(`<g${g}><ellipse cx="22" cy="78" rx="20" ry="16" fill="#f472b6" stroke="#be185d" stroke-width="1.5" transform="rotate(-25 22 78)"/><ellipse cx="26" cy="104" rx="13" ry="10" fill="#a78bfa" stroke="#6d28d9" stroke-width="1.5" transform="rotate(20 26 104)"/><circle cx="20" cy="76" r="5" fill="#fde68a"/></g>`);
+    }
+  }
+  if (T.spate === 'aripi-dragon') {
+    const w = 'M44 88 L6 58 L12 74 L2 78 L14 90 L4 98 L20 104 L16 114 L42 104 Z';
+    parts.push(`<path d="${w}" fill="#16a34a" stroke="#14532d" stroke-width="2" stroke-linejoin="round"/>`, `<path d="${w}" transform="translate(120 0) scale(-1 1)" fill="#16a34a" stroke="#14532d" stroke-width="2" stroke-linejoin="round"/>`);
+  }
+  if (T.spate === 'rucsac-reactie') {
+    for (const x of [18, 90]) parts.push(`<path d="M${x + 2} 112 Q${x + 6} 132 ${x + 6} 136 Q${x + 6} 132 ${x + 10} 112 Z" fill="url(#${id}fl)"/><rect x="${x}" y="76" width="12" height="38" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/><rect x="${x}" y="84" width="12" height="4" fill="#ef4444"/>`);
+  }
+  if (T.spate === 'rucsac') parts.push(`<rect x="31" y="78" width="58" height="40" rx="10" fill="#8b5a2b"/>`);
 
   // Aură (Legendă)
-  if (t >= 6) parts.push(`<circle cx="60" cy="72" r="62" fill="url(#${id}aura)"/>`);
+  if (t >= 6 && efectTier) parts.push(`<circle cx="60" cy="72" r="62" fill="url(#${id}aura)"/>`);
 
   // Aripi (Erou+)
-  if (t >= 5) {
+  if (t >= 5 && !T.spate) {
     const wing = 'M42 90 C22 68 4 76 8 98 C14 94 20 98 24 102 C20 108 28 114 42 106 Z';
     parts.push(`<path d="${wing}" fill="url(#${id}wing)" stroke="#aebbe0" stroke-width="1.5"/>`);
     parts.push(`<path d="${wing}" transform="translate(120 0) scale(-1 1)" fill="url(#${id}wing)" stroke="#aebbe0" stroke-width="1.5"/>`);
@@ -86,6 +123,7 @@ export function avatarSVG({ gender = 'M', level = 1 } = {}) {
   parts.push(`<rect x="38" y="80" width="44" height="34" rx="12" fill="${tier.shirt}"/>`);
   if (girl) parts.push(`<path d="M37 104 L83 104 L89 121 Q60 126 31 121 Z" fill="${t >= 6 ? `url(#${id}gold)` : '#e86a9a'}"/>`);
   else parts.push(`<rect x="38" y="104" width="44" height="9" rx="3" fill="#3b4660"/>`);
+  if (T.spate === 'rucsac' || T.spate === 'rucsac-reactie') parts.push(`<rect x="43" y="80" width="5" height="26" rx="2" fill="#5b3a1a"/><rect x="72" y="80" width="5" height="26" rx="2" fill="#5b3a1a"/>`);
   if (t >= 4 && !girl) parts.push(`<rect x="38" y="103" width="44" height="4" fill="url(#${id}gold)"/>`);
 
   // Emblema de pe tricou
@@ -122,8 +160,37 @@ export function avatarSVG({ gender = 'M', level = 1 } = {}) {
     parts.push(`<path d="M27 52 C24 18 96 18 93 52 C88 42 82 38 76 40 C72 34 64 33 58 37 C52 33 44 35 40 41 C35 40 30 44 27 52 Z" fill="${hair}"/>`);
   }
 
-  // Accesorii pe cap
-  if (t >= 6) {
+  // Ochelari / mască
+  if (T.fata === 'ochelari-soare') parts.push(`<rect x="38" y="48" width="20" height="13" rx="5" fill="#1f2937"/><rect x="62" y="48" width="20" height="13" rx="5" fill="#1f2937"/><path d="M58 53 L62 53 M38 52 L29 49 M82 52 L91 49" stroke="#1f2937" stroke-width="2.5"/><path d="M42 51 L48 51" stroke="#fff" stroke-width="2" opacity=".6"/>`);
+  if (T.fata === 'ochelari-rotunzi') parts.push(`<circle cx="48" cy="55" r="9" fill="#e0f2fe" fill-opacity=".25" stroke="#b45309" stroke-width="2.5"/><circle cx="72" cy="55" r="9" fill="#e0f2fe" fill-opacity=".25" stroke="#b45309" stroke-width="2.5"/><path d="M57 54 Q60 51 63 54 M39 54 L29 51 M81 54 L91 51" fill="none" stroke="#b45309" stroke-width="2.5"/>`);
+  if (T.fata === 'masca-erou') parts.push(`<path fill-rule="evenodd" d="M30 52 Q32 44 46 46 Q60 50 74 46 Q88 44 90 52 Q88 62 74 62 Q66 61 60 57 Q54 61 46 62 Q32 62 30 52 Z M42 55 A6 5 0 1 0 54 55 A6 5 0 1 0 42 55 Z M66 55 A6 5 0 1 0 78 55 A6 5 0 1 0 66 55 Z" fill="#dc2626"/>`);
+  if (T.fata === 'ochelari-inima') parts.push(heart(48, 55, 9, '#ec4899'), heart(72, 55, 9, '#ec4899'), `<path d="M57 53 L63 53" stroke="#be185d" stroke-width="2.5"/>`);
+
+  // Accesorii pe cap (din garderobă)
+  const cap = T.cap;
+  if (cap === 'sapca') parts.push(`<path d="M29 44 C29 12 91 12 91 44 Q60 35 29 44 Z" fill="#2563eb"/><path d="M84 41 Q104 40 107 47 Q92 48 82 46 Z" fill="#1d4ed8"/><circle cx="60" cy="16" r="3" fill="#fff"/>`);
+  if (cap === 'caciula') parts.push(`<path d="M28 44 C28 10 92 10 92 44 Z" fill="#e0524a"/><rect x="26" y="38" width="68" height="10" rx="5" fill="#fff"/><circle cx="60" cy="10" r="8" fill="#fff"/>`);
+  if (cap === 'flori') {
+    parts.push(`<path d="M30 40 Q60 14 90 40" fill="none" stroke="#4d7c0f" stroke-width="4" stroke-linecap="round"/>`);
+    [[33, 38, '#f472b6'], [45, 27, '#facc15'], [60, 23, '#f87171'], [75, 27, '#a78bfa'], [87, 38, '#60a5fa']].forEach(([x, y, c]) => {
+      for (let i = 0; i < 5; i++) {
+        const a = (i / 5) * Math.PI * 2;
+        parts.push(`<circle cx="${(x + 4 * Math.cos(a)).toFixed(1)}" cy="${(y + 4 * Math.sin(a)).toFixed(1)}" r="3.4" fill="${c}"/>`);
+      }
+      parts.push(`<circle cx="${x}" cy="${y}" r="2.4" fill="#fff7c2"/>`);
+    });
+  }
+  if (cap === 'urechi-pisica') parts.push(`<path d="M30 40 Q60 14 90 40" fill="none" stroke="#1f2937" stroke-width="4" stroke-linecap="round"/><path d="M32 34 L36 8 L52 24 Z M88 34 L84 8 L68 24 Z" fill="#1f2937"/><path d="M36 28 L38 15 L46 24 Z M84 28 L82 15 L74 24 Z" fill="#f9a8d4"/>`);
+  if (cap === 'casti') parts.push(`<path d="M26 54 C24 10 96 10 94 54" fill="none" stroke="#24283a" stroke-width="6"/><rect x="18" y="44" width="14" height="22" rx="6" fill="#22d3ee" stroke="#24283a" stroke-width="3"/><rect x="88" y="44" width="14" height="22" rx="6" fill="#22d3ee" stroke="#24283a" stroke-width="3"/><path d="M25 64 Q30 76 44 72" fill="none" stroke="#24283a" stroke-width="3"/><circle cx="45" cy="72" r="3" fill="#24283a"/>`);
+  if (cap === 'palarie-pirat') parts.push(`<path d="M20 34 Q60 46 100 34 Q92 6 60 4 Q28 6 20 34 Z" fill="#1f2937"/><path d="M20 34 Q60 46 100 34" fill="none" stroke="#f5b82e" stroke-width="3"/><circle cx="60" cy="20" r="6" fill="#fff"/><path d="M56 30 L64 34 M64 30 L56 34" stroke="#fff" stroke-width="2"/>`);
+  if (cap === 'palarie-vrajitor') parts.push(`<path d="M36 32 L66 0 L84 32 Z" fill="#6d28d9"/><ellipse cx="60" cy="32" rx="36" ry="7" fill="#5b21b6"/><rect x="38" y="25" width="44" height="5" fill="#f5b82e"/>${star(62, 14, 5, '#fde68a')}${star(72, 22, 3, '#fde68a')}`);
+  if (cap === 'coroana') parts.push(`<path d="M38 26 L42 6 L51 18 L60 2 L69 18 L78 6 L82 26 Z" fill="url(#${id}gold)" stroke="#c47a00" stroke-width="1.2"/><circle cx="60" cy="18" r="3" fill="#e0524a"/><circle cx="48" cy="21" r="2.2" fill="#3b74d6"/><circle cx="72" cy="21" r="2.2" fill="#2fa36b"/>`);
+  if (cap === 'casca-cosmonaut') parts.push(`<circle cx="60" cy="50" r="40" fill="#bfe3ff" fill-opacity=".28" stroke="#e5e7eb" stroke-width="5"/><path d="M34 30 Q44 18 58 16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/><rect x="40" y="84" width="40" height="7" rx="3" fill="#cbd5e1"/>`);
+
+  // Accesorii pe cap (după nivel)
+  if (cap) {
+    // obiectul din garderobă înlocuiește accesoriul nivelului
+  } else if (t >= 6) {
     parts.push(`<path d="M38 26 L42 6 L51 18 L60 2 L69 18 L78 6 L82 26 Z" fill="url(#${id}gold)" stroke="#c47a00" stroke-width="1.2"/>`);
     parts.push(`<circle cx="60" cy="18" r="3" fill="#e0524a"/><circle cx="48" cy="21" r="2.2" fill="#3b74d6"/><circle cx="72" cy="21" r="2.2" fill="#2fa36b"/>`);
   } else if (t >= 2) {
@@ -147,8 +214,13 @@ export function avatarSVG({ gender = 'M', level = 1 } = {}) {
     parts.push(`<rect x="72" y="30" width="12" height="5" rx="2.5" fill="#e86a9a" transform="rotate(-20 78 32)"/>`);
   }
 
+  // Efecte în față
+  if (T.efect === 'sclipiri') parts.push(star(14, 30, 6, '#ffd45c'), star(106, 24, 5, '#ffd45c'), star(104, 112, 4, '#ffd45c'), star(16, 116, 4, '#ffd45c'), star(10, 74, 3, '#fff1a8'), star(110, 70, 3, '#fff1a8'));
+  if (T.efect === 'inimioare') parts.push(heart(14, 30, 6, '#f43f5e'), heart(106, 26, 5, '#ec4899'), heart(106, 108, 5, '#f43f5e'), heart(14, 112, 4, '#ec4899'));
+  if (T.efect === 'note') parts.push(`<text x="6" y="36" font-size="18" fill="#6366f1">♪</text><text x="98" y="30" font-size="16" fill="#ec4899">♫</text><text x="100" y="116" font-size="14" fill="#14b8a6">♪</text><text x="8" y="118" font-size="14" fill="#f59e0b">♫</text>`);
+
   // Sclipiri (Legendă)
-  if (t >= 6) {
+  if (t >= 6 && efectTier) {
     parts.push(star(14, 30, 6, '#ffd45c'), star(106, 24, 5, '#ffd45c'), star(104, 112, 4, '#ffd45c'), star(16, 116, 4, '#ffd45c'));
   }
 
@@ -156,11 +228,11 @@ export function avatarSVG({ gender = 'M', level = 1 } = {}) {
 }
 
 /** Element <span> cu avatarul, la dimensiunea dată (lățime în px). */
-export function avatar({ gender, level }, size = 40) {
+export function avatar({ gender, level, tinuta }, size = 40) {
   const span = document.createElement('span');
   span.className = 'avatar';
   span.style.width = `${size}px`;
   span.style.height = `${Math.round(size * (140 / 120))}px`;
-  span.innerHTML = avatarSVG({ gender, level });
+  span.innerHTML = avatarSVG({ gender, level, tinuta });
   return span;
 }

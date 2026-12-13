@@ -83,7 +83,7 @@ function hartaElev(student, grade) {
   const st = statistici([student.id]).get(student.id);
   const s = withProgress(student);
   return {
-    elev: { id: s.id, first_name: s.first_name, gender: s.gender, level: s.level },
+    elev: { id: s.id, first_name: s.first_name, gender: s.gender, level: s.level, coins: s.coins, tinuta: require('./garderoba').tinutaDe(s) },
     grade,
     deschide: materiaRecenta(materii, st),
     materii: materii.map((m) => {

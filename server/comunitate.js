@@ -32,7 +32,7 @@ const saptamana = (zi = azi()) => F().luniDin(zi);
 // ---------- cine e copilul, pentru alți copii ----------
 function public_(s) {
   const e = withProgress(s);
-  return { id: s.id, nume: `${s.first_name}${s.last_name ? ` ${s.last_name[0]}.` : ''}`, first_name: s.first_name, gender: s.gender, level: e.level };
+  return { id: s.id, nume: `${s.first_name}${s.last_name ? ` ${s.last_name[0]}.` : ''}`, first_name: s.first_name, gender: s.gender, level: e.level, tinuta: require('./garderoba').tinutaDe(s) };
 }
 const elev = (id) => one('SELECT * FROM students WHERE id = ? AND active = 1', id);
 const parintii = (studentId) => all('SELECT p.* FROM family_children f JOIN parents p ON p.id = f.parent_id WHERE f.student_id = ?', studentId);
