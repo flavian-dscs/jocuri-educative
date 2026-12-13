@@ -257,6 +257,19 @@ Fiecare elev are un album cu 6 pagini a câte 10 abțibilduri: eroi și domnitor
 - Învățătorul scrie un mesaj pentru toată clasa și, dacă vrea, câte unul pentru fiecare copil. Tot el alege dacă părinții văd și media clasei (implicit, nu).
 - Pentru fiecare copil, **📋 WhatsApp** copiază un mesaj gata de trimis (cu linkul paginii părinților), iar **💬 Deschide WhatsApp** îl deschide direct. Cu ◀ ▶ se văd și săptămânile trecute.
 
+## Diplome
+
+Diplomele vin **singure**: când un copil învață o unitate întreagă (fiecare lecție
+cu cel puțin 3 răspunsuri și 80% corecte), când face Provocarea zilei 10, 30 sau 100
+de zile la rând și când completează o pagină din album. Învățătorul poate da și el
+diplome, pentru orice motiv, unui copil sau toată clasa deodată.
+
+- Sunt **10 modele** (Clasic, Curcubeu, Stele, Natură, Spațiu, Ocean, Supereroi,
+  Animale, Tradițional, Iarnă); clasa are un model ales, iar fiecare diplomă îl poate schimba.
+- **Tipărește pentru toată clasa** scoate câte o pagină A4 orizontală pentru fiecare copil
+  (`/diploma?ids=…`). Pentru culori, în fereastra de tipărire se bifează „Grafică de fundal”.
+- Părinții văd diplomele copilului pe pagina lor și le pot tipări acasă.
+
 ## Pagina părinților
 
 - Pe pagina elevului, butonul **👪 Link pentru părinți** generează un link privat (`/parinte/...`).

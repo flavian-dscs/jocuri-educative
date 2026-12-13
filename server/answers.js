@@ -76,6 +76,8 @@ function salveaza({ orgId, classId, studentId = null, sessionId = null, homework
   }
   // o lecție lucrată cu clasa intră în calendarul de recapitulare (doar prima dată)
   if (classId) recap.porneste(classId, rows.map((r) => r.lesson).filter(Boolean));
+  // o unitate învățată toată aduce o diplomă
+  if (studentId) require('./diplome').verificaUnitati(studentId, rows.map((r) => r.lesson).filter(Boolean));
   return rows.length;
 }
 

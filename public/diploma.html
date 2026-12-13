@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diplome – Jocuri educative</title>
+<style>
+  body { margin: 0; background: #e5e7eb; font-family: system-ui, sans-serif; }
+  .bara { position: sticky; top: 0; z-index: 2; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 10px 16px; background: #fff; box-shadow: 0 1px 6px rgb(0 0 0 / 12%); }
+  .bara button { font: inherit; font-weight: 800; border: 0; border-radius: 10px; padding: 10px 18px; background: #2563eb; color: #fff; cursor: pointer; }
+  .bara select { font: inherit; padding: 8px; border-radius: 8px; }
+  .lista { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 16px; }
+  .cutie { width: calc(297mm * var(--k)); height: calc(210mm * var(--k)); box-shadow: 0 4px 16px rgb(0 0 0 / 18%); }
+  .cutie .diploma { transform: scale(var(--k)); transform-origin: top left; }
+  .eroare { background: #fee2e2; color: #991b1b; padding: 14px; border-radius: 12px; margin: 20px; font-weight: 700; }
+  @page { size: A4 landscape; margin: 0; }
+  @media print {
+    body { background: #fff; }
+    .bara { display: none; }
+    .lista { display: block; padding: 0; }
+    .cutie { width: auto; height: auto; box-shadow: none; break-after: page; }
+    .cutie:last-child { break-after: auto; }
+    .cutie .diploma { transform: none; }
+  }
+</style>
+</head>
+<body>
+<div id="app"><p style="padding:20px">Se încarcă diplomele…</p></div>
+<script type="module">
+import { h } from '/js/ui.js';
+import { diplomaEl, puneCss, MODELE } from '/js/diploma-model.js';
+puneCss();
+const app = document.getElementById('app');
+const q = new URLSearchParams(location.search);
+const scara = () => Math.min(1, (window.innerWidth - 32) / (297 * 3.78));
+document.documentElement.style.setProperty('--k', scara());
+addEventListener('resize', () => document.documentElement.style.setProperty('--k', scara()));
+try {
+  const url = q.get('p') ? `/api/parinte/${encodeURIComponent(q.get('p'))}/diplome/tipar?ids=${encodeURIComponent(q.get('ids') || '')}` : `/api/diplome/tipar?ids=${encodeURIComponent(q.get('ids') || '')}`;
+  const r = await fetch(url, { credentials: 'same-origin' });
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.error || 'Diplomele nu pot fi afișate.');
+  if (!d.diplome.length) throw new Error('Nu am găsit diplome.');
+  let diplome = d.diplome;
+  const lista = h('div', { class: 'lista' });
+  const deseneaza = () => lista.replaceChildren(...diplome.map((x) => h('div', { class: 'cutie' }, diplomaEl(h, x))));
+  const model = h('select', { onchange: (e) => ((diplome = d.diplome.map((x) => ({ ...x, model: e.target.value ? Number(e.target.value) : x.model }))), deseneaza()) },
+    h('option', { value: '' }, 'Modelul ales'), MODELE.map((m) => h('option', { value: m.id }, `${m.id}. ${m.nume}`)));
+  if (q.get('model')) (model.value = q.get('model'), model.dispatchEvent(new Event('change')));
+  deseneaza();
+  document.title = diplome.length === 1 ? `Diplomă – ${diplome[0].elev}` : `${diplome.length} diplome`;
+  app.replaceChildren(h('div', { class: 'bara' }, h('button', { onclick: () => print() }, `🖨️ Tipărește ${diplome.length === 1 ? 'diploma' : `${diplome.length} diplome`}`), h('label', {}, 'Model: ', model), h('span', { style: { color: '#555' } }, 'Hârtie A4, așezată orizontal. Pentru culori, bifează „Grafică de fundal” la tipărire.')), lista);
+} catch (err) {
+  app.replaceChildren(h('div', { class: 'eroare' }, err.message));
+}
+</script>
+</body>
+</html>

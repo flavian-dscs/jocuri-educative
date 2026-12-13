@@ -62,11 +62,14 @@ function createApp() {
   const teme = require('./routes/homework');
   app.use('/api', teme.pub); // fără cont: tema (cu cod) și pagina părinților (cu link secret)
   const zi = require('./routes/zi');
-  app.use('/api', zi.pub); // fără cont: provocarea zilnică (codul clasei sau linkul personal)
+  app.use('/api', zi.pub);
+  const diplome = require('./routes/diplome');
+  app.use('/api', diplome.pub); // fără cont: provocarea zilnică (codul clasei sau linkul personal)
   app.use('/api', require('./routes/classes'));
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/questions'));
   app.use('/api', zi.prof);
+  app.use('/api', diplome.prof);
   app.use('/api', require('./routes/saptamana').prof);
   app.use('/api', teme.prof);
 

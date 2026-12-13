@@ -255,6 +255,23 @@ CREATE TABLE IF NOT EXISTS weekly_notes (
   PRIMARY KEY (class_id, week, student_id)
 );
 
+-- diplomele: automate (unitate învățată, serie la provocare, pagină de album) sau date de învățător
+CREATE TABLE IF NOT EXISTS diplomas (
+  id         INTEGER PRIMARY KEY,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  class_id   INTEGER REFERENCES classes(id) ON DELETE SET NULL,
+  kind       TEXT NOT NULL CHECK (kind IN ('unitate','serie','album','manual')),
+  key        TEXT NOT NULL,
+  emoji      TEXT NOT NULL DEFAULT '🏆',
+  title      TEXT NOT NULL,
+  text       TEXT NOT NULL DEFAULT '',
+  model      INTEGER,
+  awarded_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (student_id, key)
+);
+CREATE INDEX IF NOT EXISTS idx_diplomas_class ON diplomas(class_id, created_at);
+
 CREATE INDEX IF NOT EXISTS idx_answers_class ON answers(class_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_answers_student ON answers(student_id, cheie);
 CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, created_at);
@@ -303,6 +320,7 @@ function open(file = DB_FILE) {
     ['zi_week', 'TEXT'],
   ]) if (!cl.includes(c)) db.exec(`ALTER TABLE classes ADD COLUMN ${c} ${def}`);
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_classes_zi ON classes(zi_code)');
+  if (!coloane('classes').includes('diploma_model')) db.exec('ALTER TABLE classes ADD COLUMN diploma_model INTEGER NOT NULL DEFAULT 1');
   if (!coloane('classes').includes('rap_comparatie')) db.exec('ALTER TABLE classes ADD COLUMN rap_comparatie INTEGER NOT NULL DEFAULT 0');
   if (!coloane('students').includes('zi_token')) db.exec('ALTER TABLE students ADD COLUMN zi_token TEXT');
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_zi ON students(zi_token)');

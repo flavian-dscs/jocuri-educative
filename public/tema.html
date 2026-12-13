@@ -506,6 +506,7 @@
         e('h1', {}, r.first ? (r.serie > 1 ? `${zileText(r.serie)} la rând!` : 'Gata pe azi!') : 'Ai exersat din nou!'),
         e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
         r.first ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `🪙 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null) : e('p', { class: 'sub' }, 'Recompensa se primește o dată pe zi.'),
+        (r.diplome || []).map((x) => e('div', { class: 'plic-zi' }, e('div', { style: { fontSize: '3rem' } }, '🏆'), e('b', {}, `Ai primit o diplomă: ${x.emoji} ${x.title}`), e('div', { class: 'muted' }, x.text, '. Învățătorul și părinții tăi o pot tipări.'))),
         r.plic
           ? e('div', { class: 'plic-zi' }, e('b', {}, `🎁 ${r.serie} zile la rând: un plic cu abțibilduri!`), e('div', { class: 'plic-lista' }, r.plic.stickers.map((x) => e('span', { title: x.fact }, x.icon, ' ', x.name, x.isNew ? ' ✨' : ''))))
           : null,

@@ -61,6 +61,7 @@ function addStickers(student, list, userId) {
       run('UPDATE students SET xp = xp + ? WHERE id = ?', S.PAGE_XP, student.id);
       run("INSERT INTO sticker_events (student_id, user_id, kind, detail, xp) VALUES (?, ?, 'pagina', ?, ?)", student.id, userId, p.id, S.PAGE_XP);
       completed.push({ id: p.id, title: p.title, icon: p.icon, xp: S.PAGE_XP });
+      require('../diplome').verificaAlbum(student.id, p);
     }
   }
   return { stickers: result, completed };

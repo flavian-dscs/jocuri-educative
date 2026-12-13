@@ -368,3 +368,15 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .zi-serie { color: #ea580c; }
 .sapt-nav { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .sapt-mesaj { white-space: pre-wrap; background: #f8fafc; border: 1px solid var(--border, #e7e1d6); border-radius: 10px; padding: 10px 12px; font: inherit; font-size: .9rem; margin: 0; }
+.dipl-mic { overflow: hidden; border-radius: 6px; box-shadow: 0 1px 4px rgb(0 0 0 / 18%); flex: none; }
+.dipl-mic .diploma { transform: scale(var(--k)); transform-origin: top left; }
+.dipl-sus { display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 12px; }
+.dipl-grila { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.dipl-alege { display: grid; justify-items: center; gap: 6px; padding: 8px; border: 2px solid var(--border, #e7e1d6); border-radius: 12px; background: var(--surface); cursor: pointer; font: inherit; color: inherit; }
+.dipl-alege:hover, .dipl-alege.ales { border-color: #3b82f6; background: #eef4ff; }
+.dipl-elevi { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 4px; max-height: 260px; overflow: auto; }
+.dipl-campuri { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; }
+.dipl-campuri label { display: flex; flex-direction: column; gap: 4px; font-weight: 700; font-size: .9rem; }
+.dipl-campuri input { font: inherit; padding: 8px 10px; border: 1px solid var(--border, #d6d0c4); border-radius: 8px; }
+.dipl-opt { border: 1px solid var(--border, #e7e1d6); border-radius: 12px; padding: 12px; display: grid; gap: 8px; }
+.dipl-opt h3 { margin: 0; }

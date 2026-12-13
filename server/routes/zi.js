@@ -160,6 +160,7 @@ function trimite(cls, s, body) {
   }
   const r = recompensa(correct);
   let plic = null;
+  const inainte = one('SELECT COALESCE(MAX(id), 0) AS m FROM diplomas').m;
   const out = tx(() => {
     answers.salveaza({ orgId: cls.org_id, classId: cls.id, studentId: s.id }, lista);
     run('INSERT INTO daily (student_id, day, correct, total, xp, coins) VALUES (?, ?, ?, ?, ?, ?)', s.id, azi, correct, total, r.xp, r.coins);
@@ -169,11 +170,13 @@ function trimite(cls, s, body) {
       plic = addStickers(s, S.drawPack(), null);
       run("INSERT INTO sticker_events (student_id, kind, detail) VALUES (?, 'plic', ?)", s.id, `serie-${n}`);
     }
+    require('../diplome').verificaSerie(s.id, n);
     return n;
   });
+  const diplome = all('SELECT id, emoji, title, text FROM diplomas WHERE student_id = ? AND id > ?', s.id, inainte);
   const before = progress(s.xp);
   const after = progress(s.xp + r.xp);
-  return { correct, total, first: true, ...r, coinsTotal: s.coins + r.coins, level: after.level, levelUp: after.level > before.level, serie: out, plic };
+  return { correct, total, first: true, ...r, coinsTotal: s.coins + r.coins, level: after.level, levelUp: after.level > before.level, serie: out, plic, diplome };
 }
 
 // =================================================================== fără cont

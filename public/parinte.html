@@ -103,6 +103,13 @@ try {
       h('div', { class: 'p-tile' }, h('span', {}, 'Albumul'), h('b', {}, `📒 ${d.album.lipite} / ${d.album.total}`)),
     ),
     raportSapt(d),
+    d.diplome?.length
+      ? h('section', { class: 'p-card' },
+          h('h2', {}, `🏆 Diplome (${d.diplome.length})`),
+          d.diplome.slice(0, 10).map((x) => h('div', { class: 'p-rand' }, h('div', {}, h('b', {}, x.emoji, ' ', x.title), h('div', { class: 'muted small' }, x.text, ' · ', zi(x.created_at))), h('a', { class: 'p-mic', href: `/diploma?p=${encodeURIComponent(token)}&ids=${x.id}`, target: '_blank' }, '🖨️ Tipărește'))),
+          d.diplome.length > 1 ? h('a', { class: 'p-buton', href: `/diploma?p=${encodeURIComponent(token)}`, target: '_blank', style: { marginTop: '8px' } }, '🖨️ Tipărește toate diplomele') : null,
+        )
+      : null,
     d.zi
       ? h('section', { class: 'p-card p-zi' },
           h('h2', {}, '🔥 Provocarea zilei'),
