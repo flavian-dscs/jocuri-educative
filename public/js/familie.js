@@ -343,15 +343,18 @@ async function zonaParinte(mesajSus) {
   const cardTelefon = card(h('h2', {}, '📲 Notificări pe telefon'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
   telefon(cardTelefon);
 
+  const cardCopii = card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-sub' }, 'Primul pas: adaugă copilul care învață. 👇'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
+    h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala);
   pagina(
     h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, '👪 Zona părintelui', h('small', {}, p.email)), h('div', { class: 'dreapta' }, h('button', { class: 'f-btn', onclick: inchideZona }, 'Gata ✓'))),
     sus,
+    // părinte nou: întâi adaugă copilul, restul după
+    EU.copii.length ? null : cardCopii,
     bannerInstalare(),
-    cardNotif,
+    EU.copii.length ? cardNotif : null,
     cardConcurs,
     cardPlan(),
-    card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-mic' }, 'Adaugă primul copil.'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
-      h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala),
+    EU.copii.length ? cardCopii : null,
     EU.copii.length ? cardPrieteni : null,
     EU.copii.length ? cardChat : null,
     cardTelefon,
@@ -1919,7 +1922,7 @@ function rezultatLectie(c, l, m, r) {
   if (r.reusita) J.sunet.victorie();
   const urm = r.urmatoarea;
   pagina(card(
-    h('div', { class: 'f-stele' }, '⭐'.repeat(stele) + '☆'.repeat(3 - stele)),
+    h('div', { class: 'f-stele' }, r.reusita ? '⭐'.repeat(stele) + '☆'.repeat(3 - stele) : '💪'),
     h('h1', {}, r.reusita ? (stele === 3 ? 'Excelent!' : 'Lecție parcursă!') : 'Mai încearcă o dată!'),
     h('p', { class: 'f-sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
     r.reusita ? null : h('p', { class: 'f-sub' }, `Ai nevoie de ${PRAG} corecte ca să deschizi lecția următoare. Poți s-o reiei acum!`),

@@ -693,5 +693,7 @@
     }
   }
 
-  window.Joc = { porneste, el, sunet, raspunsuri, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia };
+  /** „al cui”: Jucătorul 1 → Jucătorului 1, altfel „lui Andrei”. */
+  const lui = (nume) => (/^Jucătorul \d+$/.test(nume) ? nume.replace('Jucătorul', 'Jucătorului') : `lui ${nume}`);
+  window.Joc = { porneste, el, sunet, raspunsuri, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui };
 })();

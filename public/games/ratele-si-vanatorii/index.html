@@ -120,7 +120,7 @@
                 minge.style.opacity = '0';
                 deseneaza();
                 if (s.corecte >= TINTA) {
-                  return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Rața lui ${j.nume} a evitat 10 mingi! 🦆` });
+                  return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Rața ${Joc.lui(j.nume)} a evitat 10 mingi! 🦆` });
                 }
                 ctx.dupa(900, arunca);
               } else {
@@ -136,7 +136,7 @@
                 deseneaza();
                 if (s.vieti <= 0) {
                   const alt = side === 'left' ? 'right' : 'left';
-                  return ctx.dupa(900, () => ctx.sfarsit({ winner: alt, scores: scoruri(), mesaj: `Rața lui ${j.nume} a fost prinsă de vânători!` }));
+                  return ctx.dupa(900, () => ctx.sfarsit({ winner: alt, scores: scoruri(), mesaj: `Rața ${Joc.lui(j.nume)} a fost prinsă de vânători!` }));
                 }
                 parte.append(el('div', { class: 'mesaj-mare' }, 'Pac! Ai fost lovit! 💥'));
                 ctx.dupa(2300, arunca);

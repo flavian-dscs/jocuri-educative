@@ -125,7 +125,7 @@
           }
         }
         const flotaEl = el('div', { class: 'flota' });
-        const mare = el('div', { class: `mare ${side}` }, el('h2', {}, `Marea lui ${ctx.jucator(side).nume}`), grila, flotaEl);
+        const mare = el('div', { class: `mare ${side}` }, el('h2', {}, `🌊 Flota: ${ctx.jucator(side).nume}`), grila, flotaEl);
         ui[side] = { celule, mare, flotaEl, grila };
       }
       const indemn = el('div', { class: 'indemn' });
@@ -161,7 +161,7 @@
       function rand(mesaj) {
         deseneaza();
         ctx.zona.classList.remove('asteapta');
-        indemn.textContent = `${ctx.jucator(cine).nume}, alege o căsuță din marea lui ${ctx.jucator(alt(cine)).nume}! 🎯`;
+        indemn.textContent = `${ctx.jucator(cine).nume}, trage în flota adversarului: ${ctx.jucator(alt(cine)).nume}! 🎯`;
         jos.replaceChildren(...(mesaj ? [el('div', { class: 'indemn', style: { color: 'var(--muted)' } }, mesaj)] : []), indemn, ceasEl);
       }
 

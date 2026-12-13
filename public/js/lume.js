@@ -386,7 +386,7 @@ export class Lume {
     if (this.sprite) this.sprite.visible = !ex;
     if (this.animal) this.animal.visible = !ex;
     this.ajutor.textContent = ex
-      ? 'Mergi cu joystick-ul (sau W A S D). Trage cu degetul ca să te uiți în jur. Atinge ecranul ca să sapi sau să pui un cub acolo unde e ținta.'
+      ? (matchMedia('(pointer: coarse)').matches ? 'Mergi cu joystick-ul. Trage cu degetul ca să te uiți în jur. Atinge ecranul ca să sapi sau să pui un cub acolo unde e ținta.' : 'Mergi cu W A S D sau săgețile, sari cu Space. Trage cu mouse-ul ca să te uiți în jur. Dă clic ca să sapi sau să pui un cub acolo unde e ținta.')
       : 'Trage cu degetul ca să rotești insula, ciupește ca să o apropii. Alege jos un cub și atinge insula ca să-l pui.';
     this.ajutor.classList.add('vizibil');
     clearTimeout(this.tAj);

@@ -89,7 +89,9 @@ export async function temaNoua(cls, { lessons = [], onDone, pentruElevi = [] } =
   const titluInput = titlu.querySelector('input');
   let titluAtins = false;
   titluInput.addEventListener('input', () => (titluAtins = true));
-  const P = pickerLectii(cls, L, lessons, () => {
+  // `let` înainte: pickerLectii poate chema funcția încă din timpul construcției
+  let P = null;
+  P = pickerLectii(cls, L, lessons, () => {
     if (titluAtins || !P) return;
     const t = P.titluri();
     titluInput.value = t.length === 1 ? t[0] : t.length ? `Recapitulare: ${t.join(', ')}`.slice(0, 80) : [...P.materii].map((m) => NUME_MATERII[m]).join(', ');

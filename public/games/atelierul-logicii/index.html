@@ -182,7 +182,7 @@
                 s.piese++;
                 progres.textContent = `🔧 ${s.piese} / ${PIESE.length}`;
                 ctx.sunet.pas();
-                if (s.piese >= PIESE.length) return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Robotul lui ${j.nume} a prins viață! 🤖` });
+                if (s.piese >= PIESE.length) return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Robotul ${Joc.lui(j.nume)} a prins viață! 🤖` });
                 ctx.dupa(700, urmatoarea);
               } else {
                 ctx.sunet.gresit();

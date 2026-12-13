@@ -191,7 +191,7 @@
               parte.append(el('div', { class: 'mesaj-mare' }, 'Corect! 😋'));
               if (s.puncte >= TINTA) {
                 deseneaza();
-                ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Șarpele lui ${j.nume} a mâncat ${TINTA} fructe corecte! 🐍` });
+                ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Șarpele ${Joc.lui(j.nume)} a mâncat ${TINTA} fructe corecte! 🐍` });
                 return;
               }
               pauza = 2;

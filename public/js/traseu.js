@@ -222,7 +222,7 @@ export class Traseu {
     this.mesajEl = div('lume-mesaj');
     this.joyEl = div('lume-joy', '<div class="lume-joy-b"></div>');
     this.sari = div('lume-sari', '⤒');
-    this.ajutor = div('lume-ajutor vizibil', 'Mergi cu joystick-ul (sau săgețile), sari cu ⤒ (sau Space). Trage cu degetul ca să rotești camera. Ajungi la 🚩 și răspunzi la întrebare!');
+    this.ajutor = div('lume-ajutor vizibil', matchMedia('(pointer: coarse)').matches ? 'Mergi cu joystick-ul, sari cu ⤒. Trage cu degetul ca să rotești camera. Ajungi la 🚩 și răspunzi la întrebare!' : 'Mergi cu săgețile (sau W A S D), sari cu Space. Trage cu mouse-ul ca să rotești camera. Ajungi la 🚩 și răspunzi la întrebare!');
     setTimeout(() => this.ajutor.classList.remove('vizibil'), 6000);
     this.deseneazaCeas();
   }

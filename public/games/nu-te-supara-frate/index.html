@@ -169,7 +169,7 @@
             ctx.dupa(700, aruncaZarul);
           },
         });
-        dreapta.replaceChildren(el('div', { class: 'indemn' }, `Rândul lui ${j.nume}`), el('div', { class: 'cronometru' }, cron), nod);
+        dreapta.replaceChildren(el('div', { class: 'indemn' }, `Rândul ${Joc.lui(j.nume)}`), el('div', { class: 'cronometru' }, cron), nod);
         cron.style.transition = 'none';
         cron.style.transform = 'scaleX(1)';
         void cron.offsetWidth;

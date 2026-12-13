@@ -244,7 +244,7 @@ export function classModal({ orgId, members, cls, onDone, schoolYear }) {
 function classesTable(classes, { showRole = false } = {}) {
   return table(
     [
-      { label: 'Clasa', render: (c) => h('b', {}, c.name) },
+      { label: 'Clasa', render: (c) => h('a', { href: `/clasa/${c.id}`, 'data-link': '', class: 'link-rand' }, c.name, ' ›') },
       { label: 'An școlar', render: (c) => c.school_year },
       { label: 'Diriginte / învățător', render: (c) => (c.homeroom_name ? h('span', {}, c.homeroom_name, h('span', { class: 'muted small' }, ` (${c.homeroom_title.toLowerCase()})`)) : h('span', { class: 'badge warn' }, 'nealocat')) },
       showRole ? { label: 'Rolul meu', render: (c) => (c.rights.manage && c.is_mine && c.homeroom_user_id ? h('span', { class: 'badge info' }, 'admin clasă') : h('span', { class: 'badge' }, 'profesor')) } : null,
