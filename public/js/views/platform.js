@@ -213,19 +213,19 @@ function createOrgModal() {
 function familiiCard() {
   const body = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
   async function load() {
-    const { familii, total } = await api.get('/platform/familii');
+    const { familii, total, platitori, plata } = await api.get('/platform/familii');
     const premium = async (f, zile) => {
       await api.put(`/platform/familii/${f.id}/premium`, { zile });
       toast(zile ? `Premium pentru ${f.email}: +${zile} zile.` : `Premium oprit pentru ${f.email}.`);
       load();
     };
     body.replaceChildren(
-      h('p', { class: 'muted' }, `${total} conturi de părinte. Aplicația: `, h('a', { href: '/familie', target: '_blank' }, '/familie'), '.'),
+      h('p', { class: 'muted' }, `${total} conturi de părinte, ${platitori} cu abonament plătit. Aplicația: `, h('a', { href: '/familie', target: '_blank' }, '/familie'), '.', plata ? '' : ' Plata online nu e pornită încă (lipsesc cheile Stripe în Render).'),
       table(
         [
           { label: 'Părinte', render: (f) => h('div', {}, h('b', {}, f.name || '—'), h('div', { class: 'muted small' }, f.email, f.google ? ' · Google' : '')) },
           { label: 'Copii', class: 'num', render: (f) => f.copii },
-          { label: 'Premium', render: (f) => (f.premium_until && f.premium_until > new Date().toISOString() ? `până la ${fmtDate(f.premium_until)}` : 'Gratuit') },
+          { label: 'Premium', render: (f) => h('div', {}, f.premium_until && f.premium_until > new Date().toISOString() ? `până la ${fmtDate(f.premium_until)}` : 'Gratuit', h('div', { class: 'muted small' }, ['active', 'trialing', 'past_due'].includes(f.abonament) ? `💳 abonament ${f.abonament_plan === 'an' ? 'anual' : 'lunar'}${f.abonament_anulat ? ' (oprit)' : ''}${f.abonament === 'past_due' ? ' · plată restantă' : ''}` : f.proba_folosita ? '🎁 a folosit proba' : '')) },
           { label: 'Înscris', render: (f) => fmtDate(f.created_at) },
           { label: '', render: (f) => h('div', { class: 'actions' }, h('button', { class: 'btn btn-sm', onclick: () => premium(f, 30) }, '+30 zile Premium'), f.premium_until ? h('button', { class: 'btn btn-sm', onclick: () => premium(f, 0) }, 'Oprește') : null) },
         ],

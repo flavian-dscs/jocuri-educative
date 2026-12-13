@@ -409,6 +409,8 @@ function open(file = DB_FILE) {
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_zi ON students(zi_token)');
   if (!coloane('organizations').includes('zi_clasament')) db.exec('ALTER TABLE organizations ADD COLUMN zi_clasament INTEGER NOT NULL DEFAULT 1');
   for (const [c, def] of [['email_pref', "TEXT NOT NULL DEFAULT 'seara'"], ['rezumat_la', 'TEXT']]) if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);
+  for (const [c, def] of [['proba_folosita', 'INTEGER NOT NULL DEFAULT 0'], ['stripe_customer', 'TEXT'], ['stripe_sub', 'TEXT'], ['abonament', 'TEXT'], ['abonament_plan', 'TEXT'], ['abonament_anulat', 'INTEGER NOT NULL DEFAULT 0']])
+    if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);
   if (!coloane('parents').includes('push_lectii')) db.exec('ALTER TABLE parents ADD COLUMN push_lectii INTEGER NOT NULL DEFAULT 1');
   for (const [c, def] of [['memento_ora', 'INTEGER'], ['memento_la', 'TEXT']]) if (!coloane('family_children').includes(c)) db.exec(`ALTER TABLE family_children ADD COLUMN ${c} ${def}`);
   if (!coloane('students').includes('grade')) db.exec('ALTER TABLE students ADD COLUMN grade INTEGER'); // copiii din aplicația pentru familii, fără clasă

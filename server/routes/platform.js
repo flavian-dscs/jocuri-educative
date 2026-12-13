@@ -345,11 +345,12 @@ router.get('/activity', (req, res) => {
 // ---------- Familii (aplicația pentru acasă) ----------
 router.get('/familii', (_req, res) => {
   const familii = all(
-    `SELECT p.id, p.email, p.name, p.premium_until, p.created_at, (p.google_sub IS NOT NULL) AS google,
+    `SELECT p.id, p.email, p.name, p.premium_until, p.created_at, p.abonament, p.abonament_plan, p.abonament_anulat, p.proba_folosita, (p.google_sub IS NOT NULL) AS google,
        (SELECT COUNT(*) FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = p.id AND s.active = 1) AS copii
      FROM parents p ORDER BY p.id DESC LIMIT 200`,
   );
-  res.json({ familii, total: one('SELECT COUNT(*) AS n FROM parents').n });
+  const platitori = one("SELECT COUNT(*) AS n FROM parents WHERE abonament IN ('active','trialing','past_due')").n;
+  res.json({ familii, total: one('SELECT COUNT(*) AS n FROM parents').n, platitori, plata: require('../plata').configurat() });
 });
 /** Premium dat manual (până vine plata): zile = 0 îl oprește. */
 router.put('/familii/:id/premium', (req, res) => {

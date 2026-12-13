@@ -130,8 +130,25 @@ async function porneste() {
     return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: porneste }, 'Încearcă din nou'))));
   }
   if (!EU.parinte) return intrare();
+  const plata = new URLSearchParams(location.search).get('plata');
+  if (plata) {
+    history.replaceState(null, '', '/familie');
+    if (plata === 'ok') return cerePinDacaTrebuie(() => asteaptaPremium(0));
+    return cerePinDacaTrebuie(() => zonaParinte('Plata a fost anulată. Nu s-a plătit nimic.'));
+  }
   if (!EU.copii.length) return zonaParinte();
   return cineInvata();
+}
+
+const cerePinDacaTrebuie = (apoi) => (EU.zona ? apoi() : cerePin(apoi));
+/** După plată, Stripe ne anunță în câteva secunde; până atunci așteptăm puțin. */
+async function asteaptaPremium(incercare) {
+  try {
+    EU = await api('/eu');
+  } catch {}
+  if (EU?.parinte?.plan?.abonament || incercare >= 6) return zonaParinte(EU?.parinte?.plan?.abonament ? '🎉 Mulțumim! Premium e activ pentru toată familia.' : 'Mulțumim! Plata se confirmă în câteva minute; Premium pornește singur.');
+  pagina(card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⏳'), h('h1', {}, 'Confirmăm plata…'), h('p', { class: 'f-sub' }, 'Durează doar câteva secunde.'))));
+  setTimeout(() => asteaptaPremium(incercare + 1), 2000);
 }
 
 // =================================================================== intrarea în cont
@@ -325,12 +342,7 @@ async function zonaParinte(mesajSus) {
     sus,
     bannerInstalare(),
     cardNotif,
-    card(
-      h('h2', {}, '⭐ Planul tău'),
-      p.premium
-        ? h('div', { class: 'f-plan' }, h('b', {}, '⭐ Premium'), h('span', { class: 'f-mic' }, `Timp nelimitat și deblochezi lecțiile în ce ordine vrei.${p.premium_until ? ` Activ până la ${new Date(p.premium_until).toLocaleDateString('ro-RO')}.` : ''}`))
-        : h('div', { class: 'f-plan' }, h('b', {}, 'Gratuit'), h('span', { class: 'f-mic' }, `${min(EU.limita)} minute pe zi pentru fiecare copil, lecțiile în ordine. Cu Premium: timp nelimitat, deblochezi lecțiile în ce ordine vrei (curând: fișe de lucru și rapoarte).`)),
-    ),
+    cardPlan(),
     card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-mic' }, 'Adaugă primul copil.'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
       h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala),
     cardTelefon,
@@ -338,6 +350,89 @@ async function zonaParinte(mesajSus) {
     cardPin,
     card(h('h2', {}, '⚙️ Contul'), h('p', { class: 'f-mic' }, p.name ? `${p.name} · ` : '', p.email), h('button', { class: 'f-btn alb', onclick: iesi }, 'Ieși din cont')),
   );
+}
+
+// =================================================================== Premium
+const lei = (bani) => `${(bani / 100).toLocaleString('ro-RO', { minimumFractionDigits: bani % 100 ? 2 : 0, maximumFractionDigits: 2 })} lei`;
+const dataRo = (iso) => new Date(iso).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' });
+const BENEFICII = ['⏱️ Timp nelimitat, pentru toți copiii', '📝 Toate fișele, pe tabletă sau tipărite', '🔓 Deblochezi lecțiile în ce ordine vrei', '🏆 Avantaje la concursul național (în curând)'];
+function cardPlan() {
+  const p = EU.parinte;
+  const pl = p.plan;
+  const mesaj = h('div', {});
+  const greseala = (e) => mesaj.replaceChildren(eroare(e.message));
+  const plateste = async (plan, btn) => {
+    btn.disabled = true;
+    try {
+      const r = await api('/plan/plata', { plan });
+      location.href = r.url;
+    } catch (e) {
+      btn.disabled = false;
+      greseala(e);
+    }
+  };
+  const gestioneaza = async (e) => {
+    e.target.disabled = true;
+    try {
+      location.href = (await api('/plan/portal', {})).url;
+    } catch (err) {
+      e.target.disabled = false;
+      greseala(err);
+    }
+  };
+  const P = pl.preturi;
+  const economie = Math.round((1 - P.an.bani / (P.luna.bani * 12)) * 100);
+  const oferte = h('div', {},
+    P.luna.bani < P.luna.intreg ? h('div', { class: 'f-lansare' }, '🎉 Ofertă de lansare: prețul rămâne același cât timp abonamentul e activ.') : null,
+    h('div', { class: 'f-oferte' },
+      h('div', { class: 'f-oferta' },
+        h('b', {}, 'Lunar'),
+        P.luna.bani < P.luna.intreg ? h('s', {}, lei(P.luna.intreg)) : null,
+        h('div', { class: 'pret' }, lei(P.luna.bani), h('small', {}, ' / lună')),
+        h('button', { class: 'f-btn albastru', onclick: (e) => plateste('luna', e.target) }, 'Alege lunar')),
+      h('div', { class: 'f-oferta recomandat' },
+        h('span', { class: 'eticheta' }, economie > 0 ? `Economisești ${economie}%` : 'Recomandat'),
+        h('b', {}, 'Anual'),
+        P.an.bani < P.an.intreg ? h('s', {}, lei(P.an.intreg)) : null,
+        h('div', { class: 'pret' }, lei(P.an.bani), h('small', {}, ' / an')),
+        h('small', {}, `adică ${lei(Math.round(P.an.bani / 12))} pe lună`),
+        h('button', { class: 'f-btn', onclick: (e) => plateste('an', e.target) }, 'Alege anual'))),
+    h('p', { class: 'f-mic f-centru' }, pl.plata ? '🔒 Plată sigură cu cardul, Apple Pay sau Google Pay. Se reînnoiește automat; îl poți opri oricând, dintr-un clic.' : 'Plata online va fi disponibilă în curând.'));
+  const beneficii = h('ul', { class: 'f-beneficii' }, BENEFICII.map((b) => h('li', {}, b)));
+  let continut;
+  if (pl.abonament) {
+    continut = [
+      h('div', { class: 'f-plan premium' }, h('b', {}, `⭐ Premium ${pl.abonament.plan === 'an' ? 'anual' : 'lunar'}`),
+        h('span', { class: 'f-mic' }, pl.abonament.anulat ? `Abonamentul e oprit. Premium rămâne activ până pe ${dataRo(p.premium_until)}.` : `Se reînnoiește automat${p.premium_until ? ` (următoarea plată în jur de ${dataRo(new Date(new Date(p.premium_until).getTime() - 864e5))})` : ''}.`),
+        pl.abonament.stare === 'past_due' ? h('span', { class: 'f-mic', style: { color: '#b45309' } }, '⚠️ Ultima plată nu a trecut. Verifică datele cardului.') : null),
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: gestioneaza }, '⚙️ Gestionează abonamentul')),
+    ];
+  } else if (p.premium) {
+    continut = [
+      h('div', { class: 'f-plan premium' }, h('b', {}, '⭐ Premium'), h('span', { class: 'f-mic' }, `Activ până pe ${dataRo(p.premium_until)}. Ca să rămână după aceea, alege un abonament:`)),
+      oferte,
+    ];
+  } else {
+    continut = [
+      h('div', { class: 'f-plan' }, h('b', {}, 'Planul gratuit'), h('span', { class: 'f-mic' }, `${min(EU.limita)} minute pe zi pentru fiecare copil, lecțiile în ordine, o fișă pe săptămână (după 5 zile de învățat la rând).`)),
+      h('h3', { class: 'f-h3' }, 'Cu Premium:'),
+      beneficii,
+      pl.proba
+        ? h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: async (e) => {
+          e.target.disabled = true;
+          try {
+            const r = await api('/plan/proba', {});
+            zonaParinte(`🎉 Premium e pornit gratuit până pe ${dataRo(r.premium_until)}. Nu ai nevoie de card.`);
+          } catch (err) {
+            e.target.disabled = false;
+            greseala(err);
+          }
+        } }, `🎁 Încearcă ${pl.zile_proba} zile gratuit`), h('small', { class: 'f-mic f-centru', style: { width: '100%' } }, 'Fără card. Nu se plătește nimic la final.'))
+        : null,
+      oferte,
+    ];
+  }
+  return card(h('h2', {}, '⭐ Planul tău'), mesaj, ...continut);
 }
 
 /** Cardul „Notificări pe telefon”: pornirea pe acest telefon, mesaje după lecții și mementoul zilnic al copiilor. */
@@ -521,7 +616,7 @@ function gataPeAzi(c, mic) {
     h('div', { class: 'f-luna' }, '🌙'),
     h('h1', {}, 'Gata pe azi!'),
     h('p', { class: 'f-sub' }, `Ai învățat ${min(EU.limita)} minute azi. Bravo! Lecțiile te așteaptă mâine. 🌟`),
-    h('p', { class: 'f-mic f-centru' }, 'Pentru părinți: cu Premium, copilul poate învăța cât vrea.'),
+    h('p', { class: 'f-mic f-centru' }, 'Vrei să mai înveți? Roagă-ți mama sau tatăl să încerce Premium: poți învăța cât vrei. ⭐'),
   ];
   if (mic) return card(...continut);
   pagina(card(...continut, h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => acasa(c) }, '🗺️ Vezi drumul'), h('button', { class: 'f-btn alb', onclick: cineInvata }, '👥 Profiluri'))));

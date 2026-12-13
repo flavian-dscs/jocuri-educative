@@ -10,6 +10,7 @@ const answers = require('../answers');
 const F = require('../familie');
 const N = require('../notificari');
 const P = require('../push');
+const Pl = require('../plata');
 const { className } = require('../domain');
 
 const COOKIE = 'je_familie';
@@ -193,7 +194,7 @@ router.get('/eu', (req, res) => {
   const p = req.parinte;
   const copii = all('SELECT s.*, f.memento_ora FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id);
   res.json({
-    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id) },
+    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: Pl.stare(p) },
     necitite: N.necitite(p.id),
     zona: zonaDeschisa(p),
     copii: copii.map(copilOut),
@@ -367,6 +368,28 @@ router.put('/setari', (req, res) => {
   if (req.body?.email_pref !== undefined) run('UPDATE parents SET email_pref = ? WHERE id = ?', oneOf(req.body.email_pref, 'Emailurile', N.PREFERINTE), p.id);
   if (req.body?.push_lectii !== undefined) run('UPDATE parents SET push_lectii = ? WHERE id = ?', req.body.push_lectii ? 1 : 0, p.id);
   res.json({ ok: true });
+});
+
+// ---------- Premium: încercarea gratuită și plata ----------
+router.post('/plan/proba', (req, res) => {
+  const p = zonaParinte(req);
+  const pana = Pl.incepeProba(p);
+  if (!pana) throw new HttpError(409, 'Ați folosit deja cele 7 zile gratuite.');
+  res.json({ premium_until: pana });
+});
+router.post('/plan/plata', async (req, res) => {
+  const p = zonaParinte(req);
+  const plan = oneOf(req.body?.plan, 'Planul', ['luna', 'an']);
+  if (!Pl.configurat()) throw new HttpError(503, 'Plata online va fi disponibilă în curând.');
+  if (Pl.stare(p).abonament) throw new HttpError(409, 'Aveți deja un abonament activ. Îl puteți schimba din „Gestionează abonamentul”.');
+  res.json({ url: await Pl.pornestePlata(p, plan) });
+});
+router.post('/plan/portal', async (req, res) => {
+  const p = zonaParinte(req);
+  if (!Pl.configurat()) throw new HttpError(503, 'Plata online nu este pornită.');
+  const url = await Pl.portal(p);
+  if (!url) throw new HttpError(404, 'Nu aveți încă un abonament plătit.');
+  res.json({ url });
 });
 
 // ---------- notificările pe telefon ----------

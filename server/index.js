@@ -41,6 +41,19 @@ function createApp() {
     next();
   });
 
+  // Stripe trimite plățile aici; semnătura se verifică pe corpul exact, deci înainte de express.json
+  app.post('/api/plata/webhook', express.raw({ type: '*/*', limit: '1mb' }), async (req, res) => {
+    const Pl = require('./plata');
+    const corp = req.body instanceof Buffer ? req.body.toString('utf8') : '';
+    if (!Pl.semnaturaBuna(corp, req.headers['stripe-signature'])) return res.status(400).json({ error: 'Semnătură greșită.' });
+    try {
+      await Pl.eveniment(JSON.parse(corp));
+      res.json({ ok: true });
+    } catch (e) {
+      console.error('[stripe webhook]', e.message);
+      res.status(500).json({ error: 'Nu am putut procesa plata.' });
+    }
+  });
   app.use(express.json({ limit: '200kb' }));
   app.use(cookieParser());
   app.use(loadUser);
@@ -91,9 +104,10 @@ function createApp() {
 
   app.use((err, _req, res, _next) => {
     const status = err.status || err.statusCode || 500;
-    if (status >= 500) console.error(err);
+    if (status >= 500 && !(err instanceof HttpError)) console.error(err);
+    // erorile noastre (HttpError) au mesaje scrise pentru oameni; restul rămân ascunse
     const message =
-      status >= 500
+      status >= 500 && !(err instanceof HttpError) && !err.expose
         ? 'A apărut o eroare pe server. Încearcă din nou.'
         : err.type === 'entity.parse.failed'
           ? 'Datele trimise nu sunt valide.'

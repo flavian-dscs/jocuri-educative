@@ -289,6 +289,13 @@ Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e
   doar dacă în ziua aceea copilul n-a învățat încă. Pe iPhone merg doar cu aplicația instalată (iOS 16.4+).
   Cheile: `VAPID_PUBLIC_KEY` și `VAPID_PRIVATE_KEY`. Dacă lipsesc, serverul le creează singur și le arată
   administratorului în panou (cardul „Familii”), ca să fie copiate în Render.
+- **Premium** (pe familie): 7 zile gratuite o singură dată, fără card; apoi abonament lunar sau anual prin Stripe
+  (card, Apple Pay, Google Pay, în lei). Prețul de lansare: 4,99 lei/lună și 49 lei/an (prețul întreg, afișat tăiat:
+  29 / 199 lei). Se schimbă din Render, în bani: `PRET_LUNA`, `PRET_AN`, `PRET_LUNA_INTREG`, `PRET_AN_INTREG`.
+  Cine se abonează păstrează prețul cât timp abonamentul e activ. Variabile Stripe: `STRIPE_SECRET_KEY`,
+  `STRIPE_WEBHOOK_SECRET`; webhook-ul din Stripe: `PUBLIC_URL/api/plata/webhook`, cu evenimentele
+  `checkout.session.completed`, `customer.subscription.updated` și `customer.subscription.deleted`.
+  Anularea și schimbarea cardului se fac din portalul Stripe (butonul „Gestionează abonamentul”).
 
 Intrarea cu Google se activează cu variabilele `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` și `PUBLIC_URL`
 (de ex. `https://jocuri.dscs.ro`); adresa de întoarcere din Google Cloud este `PUBLIC_URL/api/familie/google/callback`.
