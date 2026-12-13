@@ -272,6 +272,16 @@ Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e
 - **Legătura cu școala**: părintele lipește linkul paginii părinților primit de la învățător. Dacă copilul
   avea deja progres în aplicație, totul se mută în contul lui de la școală (răspunsuri, stele, XP, abțibilduri, diplome).
 
+- **După fiecare lecție parcursă**, fiecare părinte primește un mesaj în aplicație (🔔 în zona părintelui):
+  cum a mers și **ce pot discuta acasă**: o întrebare din lecție (cu răspunsul ascuns), plus două idei din alte
+  topicuri (copilul vă explică, prin casă, afară, în bucătărie, un joc de 5 minute, poveste, întrebare de gândire)
+  și ce i-a fost greu. Ideile le scrie Claude o singură dată pe lecție (tabelul `discutii`); până atunci se
+  folosește un șablon din exercițiile lecției. Administratorul le poate scrie pe toate deodată din panou.
+- **Emailuri** (prin Brevo): părintele alege după fiecare lecție, un singur email seara (la 19:00, implicit) sau deloc.
+  Variabile: `BREVO_API_KEY`, `EMAIL_FROM` (adresa verificată în Brevo), opțional `EMAIL_NUME`.
+- **Fișe**: după prima parcurgere a unei lecții, copilul primește o fișă (6 exerciții), pe tabletă sau tipărită
+  (cu răspunsurile pentru părinte jos). Premium: toate. Gratuit: o fișă pe săptămână, după 5 zile de învățat la rând.
+
 Intrarea cu Google se activează cu variabilele `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` și `PUBLIC_URL`
 (de ex. `https://jocuri.dscs.ro`); adresa de întoarcere din Google Cloud este `PUBLIC_URL/api/familie/google/callback`.
 

@@ -119,7 +119,8 @@ function unesteCopii(din, spre) {
   if (din.id === spre.id) return;
   tx(() => {
     run('UPDATE answers SET student_id = ?, org_id = ? WHERE student_id = ?', spre.id, spre.org_id, din.id);
-    for (const t of ['drum', 'timp_zi', 'daily']) {
+    run('UPDATE notificari SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    for (const t of ['drum', 'timp_zi', 'daily', 'fise_familie']) {
       run(`UPDATE OR IGNORE ${t} SET student_id = ? WHERE student_id = ?`, spre.id, din.id);
       run(`DELETE FROM ${t} WHERE student_id = ?`, din.id);
     }
@@ -145,4 +146,67 @@ function copilNou(parentId, { first_name, grade, gender }) {
   return one('SELECT * FROM students WHERE id = ?', id);
 }
 
-module.exports = { MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, drumCopil, gasesteLectia, rasplata, unesteCopii, copilNou };
+// ---------- fișele ----------
+// După prima parcurgere a unei lecții, copilul primește o fișă pe lecția aceea (6 exerciții).
+// Premium: toate fișele. Gratuit: o fișă pe săptămână, dacă a învățat cel puțin 5 zile la rând.
+const FISA = { exercitii: 6, zile: 5 };
+const plusZile = (zi, n) => {
+  const d = new Date(`${zi}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+};
+const luniDin = (zi) => plusZile(zi, -((new Date(`${zi}T12:00:00Z`).getUTCDay() + 6) % 7));
+
+/** Câte zile la rând a învățat (azi sau până ieri). */
+function zileLaRand(studentId) {
+  const zile = new Set(all('SELECT day FROM timp_zi WHERE student_id = ? AND sec > 0', studentId).map((r) => r.day));
+  let z = ziRo();
+  if (!zile.has(z)) z = plusZile(z, -1);
+  let n = 0;
+  while (zile.has(z)) {
+    n++;
+    z = plusZile(z, -1);
+  }
+  return n;
+}
+function gratuit(studentId) {
+  const zile = zileLaRand(studentId);
+  const folosita = !!one('SELECT 1 AS x FROM fise_familie WHERE student_id = ? AND gratuita = 1 AND deschisa_la >= ?', studentId, luniDin(ziRo()));
+  return { zile, trebuie: FISA.zile, folosita, poate: zile >= FISA.zile && !folosita };
+}
+
+/** Fișa lecției (o singură dată pe lecție). Întoarce fișa și dacă e nouă. */
+function fisaDupaLectie(s, lessonId) {
+  const prem = premiumCopil(s.id);
+  const r = run('INSERT OR IGNORE INTO fise_familie (student_id, lesson, deschisa, deschisa_la) VALUES (?, ?, ?, ?)', s.id, lessonId, prem ? 1 : 0, prem ? ziRo() : null);
+  return { fisa: one('SELECT * FROM fise_familie WHERE student_id = ? AND lesson = ?', s.id, lessonId), noua: r.changes > 0 };
+}
+
+function fise(s) {
+  const C = require('./catalog').catalog();
+  const prem = premiumCopil(s.id);
+  // cu Premium, cele blocate se deschid singure
+  if (prem) run('UPDATE fise_familie SET deschisa = 1, deschisa_la = ? WHERE student_id = ? AND deschisa = 0', ziRo(), s.id);
+  const rows = all('SELECT * FROM fise_familie WHERE student_id = ? ORDER BY (done_at IS NOT NULL), id DESC', s.id);
+  return {
+    premium: prem,
+    gratuit: prem ? null : gratuit(s.id),
+    exercitii: FISA.exercitii,
+    fise: rows.map((f) => {
+      const l = C.lectii.get(f.lesson);
+      return { id: f.id, lesson: f.lesson, titlu: l?.titlu || f.lesson, subject: l?.subject, unitate: l?.unitate, deschisa: !!f.deschisa, gratuita: !!f.gratuita, facuta: !!f.done_at, correct: f.correct, total: f.total, created_at: f.created_at };
+    }),
+  };
+}
+
+function deschideFisa(s, fisaId) {
+  const f = one('SELECT * FROM fise_familie WHERE id = ? AND student_id = ?', fisaId, s.id);
+  if (!f) return { eroare: 404 };
+  if (f.deschisa) return { fisa: f };
+  if (premiumCopil(s.id)) run('UPDATE fise_familie SET deschisa = 1, deschisa_la = ? WHERE id = ?', ziRo(), f.id);
+  else if (gratuit(s.id).poate) run('UPDATE fise_familie SET deschisa = 1, gratuita = 1, deschisa_la = ? WHERE id = ?', ziRo(), f.id);
+  else return { eroare: 402 };
+  return { fisa: one('SELECT * FROM fise_familie WHERE id = ?', f.id) };
+}
+
+module.exports = { FISA, zileLaRand, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, drumCopil, gasesteLectia, rasplata, unesteCopii, copilNou };

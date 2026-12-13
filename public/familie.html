@@ -76,6 +76,43 @@
   .f-intro { text-align: center; }
   .f-intro .ic { font-size: 3.4rem; }
   .f-link { background: none; border: 0; color: var(--albastru); font-weight: 800; text-decoration: underline; padding: 4px; }
+  .f-profil { position: relative; }
+  .f-insigna { position: absolute; top: 6px; right: 6px; background: #1d5fb5; color: #fff; border-radius: 99px; padding: 2px 8px; font-size: .8rem; font-weight: 900; }
+  .f-insigna.rosu { background: #e5484d; }
+  .f-nr { background: #e5484d; color: #fff; border-radius: 99px; padding: 0 6px; font-size: .75rem; margin-left: 3px; }
+  .f-deblocat.albastru { background: #e8f2fe; border-color: #2f7de1; }
+  .f-deblocat.galben { background: #fff8e1; border-color: #f5b301; font-weight: 700; }
+  .f-zile { display: flex; gap: 8px; justify-content: center; font-size: 1.6rem; }
+  .f-zile span { width: 46px; height: 46px; border-radius: 50%; background: #f1f3f7; display: grid; place-items: center; color: #c4c8d0; }
+  .f-zile span.da { background: #fff1e0; }
+  .f-notif { border-bottom: 1px solid #eef0f4; padding: 10px 0; }
+  .f-notif:last-child { border-bottom: 0; }
+  .f-notif > button { all: unset; cursor: pointer; display: flex; gap: 10px; align-items: flex-start; width: 100%; }
+  .f-notif .ic { font-size: 1.6rem; }
+  .f-notif .t { flex: 1; }
+  .f-notif .t b { display: block; }
+  .f-notif.noua .t b::after { content: ' •'; color: #e5484d; }
+  .f-notif .t small { color: var(--muted); font-weight: 700; }
+  .f-idei { margin: 8px 0 0 38px; display: grid; gap: 8px; }
+  .f-idee { background: #f8fafc; border-radius: 12px; padding: 8px 10px; font-size: .95rem; }
+  .f-idee b { display: block; font-size: .85rem; color: #475467; }
+  .f-alege { display: grid; gap: 8px; margin-top: 8px; }
+  .f-alege label { display: flex; gap: 10px; align-items: flex-start; border: 2px solid #e3e7ef; border-radius: 12px; padding: 10px 12px; cursor: pointer; font-weight: 700; }
+  .f-alege label small { display: block; color: var(--muted); font-weight: 600; }
+  .f-tipar { display: none; }
+  @media print {
+    @page { size: A4; margin: 14mm; }
+    body { background: #fff; }
+    #app { display: none !important; }
+    .f-tipar { display: block; font-family: Arial, sans-serif; color: #000; font-size: 13pt; }
+    .f-tipar h1 { font-size: 18pt; margin: 0 0 6px; }
+    .f-tipar ol { padding-left: 20px; }
+    .f-tipar li { margin: 0 0 16px; break-inside: avoid; }
+    .f-tipar .t-var { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 6px; }
+    .f-tipar .t-pot { display: flex; gap: 60px; margin-top: 6px; }
+    .f-tipar .t-nume { margin: 6px 0 10px; }
+    .f-tipar .t-cheie { margin-top: 24px; border-top: 1px dashed #888; padding-top: 6px; font-size: 9pt; color: #444; }
+  }
 </style>
 </head>
 <body>

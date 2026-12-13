@@ -8,6 +8,7 @@ const { HttpError, hashPassword, verifyPassword, validatePassword } = require('.
 const { str, int, oneOf } = require('../validate');
 const answers = require('../answers');
 const F = require('../familie');
+const N = require('../notificari');
 const { className } = require('../domain');
 
 const COOKIE = 'je_familie';
@@ -182,6 +183,7 @@ function copilOut(s) {
     grade: F.gradeOf(s),
     clasa: cls ? `${className(cls)} · ${one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || ''}` : null,
     ramas: F.ramas(s.id),
+    fise_noi: one('SELECT COUNT(*) AS n FROM fise_familie WHERE student_id = ? AND done_at IS NULL', s.id).n,
   };
 }
 router.get('/eu', (req, res) => {
@@ -189,7 +191,8 @@ router.get('/eu', (req, res) => {
   const p = req.parinte;
   const copii = all('SELECT s.* FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id);
   res.json({
-    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash },
+    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref },
+    necitite: N.necitite(p.id),
     zona: zonaDeschisa(p),
     copii: copii.map(copilOut),
     limita: F.LIMITA_SEC,
@@ -258,6 +261,13 @@ router.post('/copii/:id/lectie/:lesson/gata', (req, res) => {
   const prima = reusita && !one('SELECT facuta FROM drum WHERE student_id = ? AND lesson = ?', s.id, x.l.id)?.facuta;
   if (reusita) run("INSERT INTO drum (student_id, lesson, facuta) VALUES (?, ?, 1) ON CONFLICT (student_id, lesson) DO UPDATE SET facuta = 1, at = datetime('now')", s.id, x.l.id);
   const r = F.rasplata(s, corecte, prima);
+  let fisa = null;
+  if (reusita) {
+    const greseli = ale.filter((a) => a.correct !== true).map((a) => ({ prompt: String(a.prompt || '').slice(0, 200), answer: String(a.answer || '').slice(0, 100) }));
+    N.dupaLectie(s, x.l.id, { correct: corecte, total: ale.length, greseli });
+    const f = F.fisaDupaLectie(s, x.l.id);
+    if (f.noua) fisa = { id: f.fisa.id, deschisa: !!f.fisa.deschisa, gratuit: f.fisa.deschisa ? null : F.gratuit(s.id) };
+  }
   const dupa = F.drumCopil(one('SELECT * FROM students WHERE id = ?', s.id));
   const m = dupa.materii.find((y) => y.subject === x.m.subject);
   const urm = m.aici && m.aici !== x.l.id ? F.gasesteLectia(dupa, m.aici).l : null;
@@ -270,6 +280,7 @@ router.post('/copii/:id/lectie/:lesson/gata', (req, res) => {
     stele: F.gasesteLectia(dupa, x.l.id).l.stele,
     urmatoarea: urm ? { id: urm.id, titlu: urm.titlu, noua: !!F.gasesteLectia(inainte, urm.id)?.l.blocata } : null,
     ramas: dupa.ramas,
+    fisa,
     diplome: all('SELECT id, emoji, title, text FROM diplomas WHERE student_id = ? AND id > ?', s.id, diplomeInainte),
   });
 });
@@ -303,6 +314,56 @@ router.post('/copii/:id/deblocheaza', (req, res) => {
   const v = req.body?.deblocata === false ? 0 : 1;
   run('INSERT INTO drum (student_id, lesson, deblocata) VALUES (?, ?, ?) ON CONFLICT (student_id, lesson) DO UPDATE SET deblocata = excluded.deblocata', s.id, x.l.id, v);
   res.json(F.drumCopil(s));
+});
+
+// ---------- fișele ----------
+router.get('/copii/:id/fise', (req, res) => {
+  res.json(F.fise(copilul(req)));
+});
+router.post('/copii/:id/fise/:fid/deschide', (req, res) => {
+  const s = copilul(req);
+  const r = F.deschideFisa(s, Number(req.params.fid));
+  if (r.eroare === 404) throw new HttpError(404, 'Fișa nu există.');
+  if (r.eroare === 402) throw new HttpError(402, 'Fișa este în Premium. Gratuit: o fișă pe săptămână, după 5 zile de învățat la rând.');
+  res.json({ ok: true, fisa: { id: r.fisa.id, lesson: r.fisa.lesson } });
+});
+router.post('/copii/:id/fise/:fid/gata', (req, res) => {
+  const s = copilul(req);
+  const f = one('SELECT * FROM fise_familie WHERE id = ? AND student_id = ?', Number(req.params.fid), s.id);
+  if (!f) throw new HttpError(404, 'Fișa nu există.');
+  if (!f.deschisa) throw new HttpError(402, 'Fișa este încă închisă.');
+  const lista = (Array.isArray(req.body?.answers) ? req.body.answers.slice(0, 20) : []).filter((a) => a && a.lesson === f.lesson);
+  const corecte = lista.filter((a) => a.correct === true).length;
+  if (lista.length < F.FISA.exercitii) throw new HttpError(400, 'Fișa nu e terminată.');
+  answers.salveaza({ orgId: s.org_id, classId: null, studentId: s.id }, lista);
+  const prima = !f.done_at;
+  run("UPDATE fise_familie SET correct = ?, total = ?, done_at = datetime('now') WHERE id = ?", corecte, lista.length, f.id);
+  const r = F.rasplata(s, corecte, false);
+  let coins = 0;
+  if (prima) {
+    coins = 2;
+    run('UPDATE students SET coins = coins + 2 WHERE id = ?', s.id);
+    N.dupaFisa(s, f.lesson, { correct: corecte, total: lista.length });
+  }
+  res.json({ correct: corecte, total: lista.length, ...r, coins });
+});
+
+// ---------- mesajele pentru părinte și setările ----------
+router.get('/notificari', (req, res) => {
+  const p = zonaParinte(req);
+  res.json({ notificari: N.lista(p.id), necitite: N.necitite(p.id), email: require('../email').configurat() });
+});
+router.post('/notificari/citite', (req, res) => {
+  const p = zonaParinte(req);
+  const ids = Array.isArray(req.body?.ids) ? req.body.ids.map(Number).filter(Number.isInteger).slice(0, 200) : null;
+  if (ids?.length) run(`UPDATE notificari SET citita = 1 WHERE parent_id = ? AND id IN (${ids.map(() => '?').join(',')})`, p.id, ...ids);
+  else if (!ids) run('UPDATE notificari SET citita = 1 WHERE parent_id = ?', p.id);
+  res.json({ necitite: N.necitite(p.id) });
+});
+router.put('/setari', (req, res) => {
+  const p = zonaParinte(req);
+  run('UPDATE parents SET email_pref = ? WHERE id = ?', oneOf(req.body?.email_pref, 'Emailurile', N.PREFERINTE), p.id);
+  res.json({ ok: true });
 });
 
 module.exports = { router };

@@ -1,0 +1,52 @@
+'use strict';
+// Trimiterea emailurilor prin Brevo (brevo.com). Variabile de mediu:
+//   BREVO_API_KEY – cheia API din contul Brevo (doar în Render, niciodată în cod)
+//   EMAIL_FROM    – adresa expeditorului, verificată în Brevo (de ex. noreply@dscs.ro)
+//   EMAIL_NUME    – numele expeditorului (implicit „Jocuri educative”)
+// Fără cheie, emailurile nu pleacă (doar se notează în jurnalul serverului).
+
+let transport = null;
+/** Pentru teste: înlocuiește trimiterea reală. */
+function setTransport(fn) {
+  transport = fn;
+}
+const configurat = () => Boolean(transport || (process.env.BREVO_API_KEY && process.env.EMAIL_FROM));
+
+async function trimite({ to, subject, html, text }) {
+  if (transport) return transport({ to, subject, html, text });
+  if (!configurat()) {
+    console.log(`[email] neconfigurat; nu trimit „${subject}” către ${to.replace(/^(.).*@/, '$1…@')}`);
+    return false;
+  }
+  try {
+    const r = await fetch('https://api.brevo.com/v3/smtp/email', {
+      method: 'POST',
+      headers: { 'api-key': process.env.BREVO_API_KEY, 'Content-Type': 'application/json', accept: 'application/json' },
+      body: JSON.stringify({ sender: { email: process.env.EMAIL_FROM, name: process.env.EMAIL_NUME || 'Jocuri educative' }, to: [{ email: to }], subject, htmlContent: html, textContent: text }),
+    });
+    if (!r.ok) {
+      console.error('[email] Brevo a refuzat:', r.status, (await r.text()).slice(0, 300));
+      return false;
+    }
+    return true;
+  } catch (e) {
+    console.error('[email] eroare:', e.message);
+    return false;
+  }
+}
+
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+/** Un email simplu, cu antet verde și butonul spre aplicație. */
+function sablon(titlu, corpHtml, link) {
+  return `<!doctype html><html lang="ro"><body style="margin:0;background:#fff8ec;font-family:Segoe UI,Arial,sans-serif;color:#1d2433">
+<div style="max-width:560px;margin:0 auto;padding:16px">
+<div style="background:#1fa463;color:#fff;border-radius:16px 16px 0 0;padding:16px 20px;font-size:20px;font-weight:800">🦉 ${esc(titlu)}</div>
+<div style="background:#fff;border-radius:0 0 16px 16px;padding:18px 20px;line-height:1.5">${corpHtml}
+<p style="margin:22px 0 4px"><a href="${esc(link)}" style="background:#1fa463;color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:12px;display:inline-block">Deschide aplicația</a></p>
+</div>
+<p style="color:#667085;font-size:12px;text-align:center">Primiți acest email pentru că aveți cont în aplicația Jocuri educative. Puteți alege în aplicație (Zona părintelui → Emailuri) când le primiți sau să nu le mai primiți.</p>
+</div></body></html>`;
+}
+
+module.exports = { trimite, setTransport, configurat, sablon, esc };

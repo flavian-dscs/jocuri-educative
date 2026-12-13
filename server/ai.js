@@ -189,4 +189,4 @@ async function genereaza(body, { userId, orgId }) {
   return { questions: questions.slice(0, c.count), skipped, usage: { input: r.usage?.input_tokens || 0, output: r.usage?.output_tokens || 0 } };
 }
 
-module.exports = { genereaza, disponibil, setClient, SCHEMA, _folosire: folosire };
+module.exports = { genereaza, disponibil, setClient, client, MODEL, SCHEMA, _folosire: folosire };

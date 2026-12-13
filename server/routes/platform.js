@@ -362,4 +362,14 @@ router.put('/familii/:id/premium', (req, res) => {
   res.json({ premium_until: pana });
 });
 
+// „Ce discutați cu copilul”: ideile scrise cu AI, o dată pe lecție
+router.get('/discutii', (_req, res) => res.json(require('../discutii').stareLot()));
+router.post('/discutii/genereaza', (req, res) => {
+  const D = require('../discutii');
+  if (!D.stareLot().disponibil) throw new HttpError(503, 'Lipsește cheia ANTHROPIC_API_KEY pe server.');
+  D.genereazaToate();
+  log(req.user.id, null, 'discutii generate');
+  res.json(D.stareLot());
+});
+
 module.exports = router;

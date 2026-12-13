@@ -315,6 +315,38 @@ CREATE TABLE IF NOT EXISTS timp_zi (
   sec        INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (student_id, day)
 );
+-- după fiecare lecție: mesajul pentru părinte, punctele de discuție (scrise o dată pe lecție) și fișa
+CREATE TABLE IF NOT EXISTS notificari (
+  id         INTEGER PRIMARY KEY,
+  parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+  student_id INTEGER REFERENCES students(id) ON DELETE CASCADE,
+  kind       TEXT NOT NULL,
+  title      TEXT NOT NULL,
+  data       TEXT NOT NULL DEFAULT '{}',
+  citita     INTEGER NOT NULL DEFAULT 0,
+  emailed    INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_notificari_parent ON notificari(parent_id, id);
+CREATE TABLE IF NOT EXISTS discutii (
+  lesson     TEXT PRIMARY KEY,
+  items      TEXT NOT NULL,
+  sursa      TEXT NOT NULL DEFAULT 'ai',
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE TABLE IF NOT EXISTS fise_familie (
+  id         INTEGER PRIMARY KEY,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  lesson     TEXT NOT NULL,
+  deschisa   INTEGER NOT NULL DEFAULT 0,
+  gratuita   INTEGER NOT NULL DEFAULT 0,
+  deschisa_la TEXT,
+  correct    INTEGER,
+  total      INTEGER,
+  done_at    TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (student_id, lesson)
+);
 CREATE INDEX IF NOT EXISTS idx_classes_org ON classes(org_id);
 CREATE INDEX IF NOT EXISTS idx_students_class ON students(class_id);
 CREATE INDEX IF NOT EXISTS idx_students_org ON students(org_id);
@@ -363,6 +395,7 @@ function open(file = DB_FILE) {
   if (!coloane('students').includes('zi_token')) db.exec('ALTER TABLE students ADD COLUMN zi_token TEXT');
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_zi ON students(zi_token)');
   if (!coloane('organizations').includes('zi_clasament')) db.exec('ALTER TABLE organizations ADD COLUMN zi_clasament INTEGER NOT NULL DEFAULT 1');
+  for (const [c, def] of [['email_pref', "TEXT NOT NULL DEFAULT 'seara'"], ['rezumat_la', 'TEXT']]) if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);
   if (!coloane('students').includes('grade')) db.exec('ALTER TABLE students ADD COLUMN grade INTEGER'); // copiii din aplicația pentru familii, fără clasă
   const hr = coloane('homework_results');
   if (!hr.includes('choices')) db.exec('ALTER TABLE homework_results ADD COLUMN choices TEXT');

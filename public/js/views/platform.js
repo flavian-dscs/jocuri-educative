@@ -235,7 +235,21 @@ function familiiCard() {
     );
   }
   load().catch((e) => body.replaceChildren(h('div', { class: 'form-error' }, e.message)));
-  return card('👪 Familii (aplicația pentru acasă)', body);
+  const disc = h('div', { style: { marginTop: '14px' } });
+  async function stare() {
+    const d = await api.get('/platform/discutii');
+    disc.replaceChildren(
+      h('b', {}, '💬 „Ce discutați cu copilul” (scrise cu AI)'),
+      h('p', { class: 'muted small' }, `${d.cuAi} din ${d.lectii} lecții au ideile scrise cu AI. Restul folosesc un șablon simplu până le scrie AI-ul (se scriu singure, prima dată când un copil termină lecția).`,
+        d.ruleaza ? ` Se scriu acum: ${d.gata} gata, ${d.esuate} nereușite, din ${d.total}.` : ''),
+      d.disponibil
+        ? h('button', { class: 'btn btn-sm', disabled: d.ruleaza, onclick: async () => (await api.post('/platform/discutii/genereaza'), toast('Am pornit scrierea ideilor pentru toate lecțiile.'), stare()) }, d.ruleaza ? 'Se scriu…' : '✨ Scrie acum pentru toate lecțiile')
+        : h('p', { class: 'muted small' }, 'Pentru AI, pune cheia ANTHROPIC_API_KEY în Render.'),
+    );
+    if (d.ruleaza) setTimeout(() => disc.isConnected && stare(), 5000);
+  }
+  stare().catch(() => {});
+  return card('👪 Familii (aplicația pentru acasă)', h('div', {}, body, disc));
 }
 
 export async function orgs() {

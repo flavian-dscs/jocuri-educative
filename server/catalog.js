@@ -24,8 +24,30 @@ function catalog() {
     if (!unitati.has(unitate)) unitati.set(unitate, []);
     unitati.get(unitate).push(l.id);
   }
-  cache = { lectii, unitati, nume: { ...L.nume } };
+  cache = { lectii, unitati, nume: { ...L.nume }, L };
   return cache;
 }
 
-module.exports = { catalog };
+/** Câteva exerciții generate din lecție (întrebarea și răspunsul corect), ca exemple. */
+function exemple(lessonId, n = 6) {
+  const C = catalog();
+  const l = C.L.gaseste(lessonId);
+  if (!l) return [];
+  const out = [];
+  const vazute = new Set();
+  for (let k = 0; k < n * 4 && out.length < n; k++) {
+    try {
+      const ex = C.L.exercitiu(l);
+      const intrebare = ex.potrivire ? `${ex.potrivire.enunt} ${ex.potrivire.perechi.map((p) => p[0]).join(', ')}` : `${ex.visual ? `${ex.visual} ` : ''}${ex.prompt}`;
+      const raspuns = ex.potrivire ? ex.potrivire.perechi.map((p) => `${p[0]} = ${p[1]}`).join('; ') : ex.choices?.[ex.correctIndex];
+      if (!raspuns || vazute.has(intrebare)) continue;
+      vazute.add(intrebare);
+      out.push({ intrebare: String(intrebare).replace(/\s+/g, ' ').trim(), raspuns: String(raspuns) });
+    } catch {
+      /* unele generatoare au nevoie de banca jocurilor; le sărim */
+    }
+  }
+  return out;
+}
+
+module.exports = { catalog, exemple };
