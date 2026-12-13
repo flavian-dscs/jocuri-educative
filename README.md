@@ -257,6 +257,24 @@ Fiecare elev are un album cu 6 pagini a câte 10 abțibilduri: eroi și domnitor
 - Învățătorul scrie un mesaj pentru toată clasa și, dacă vrea, câte unul pentru fiecare copil. Tot el alege dacă părinții văd și media clasei (implicit, nu).
 - Pentru fiecare copil, **📋 WhatsApp** copiază un mesaj gata de trimis (cu linkul paginii părinților), iar **💬 Deschide WhatsApp** îl deschide direct. Cu ◀ ▶ se văd și săptămânile trecute.
 
+## Aplicația pentru familii (acasă)
+
+La `/familie`, părinții își fac cont (email și parolă sau „Continuă cu Google”) și își adaugă copiii.
+Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e protejată cu un PIN de 4 cifre.
+
+- **Drumul copilului**: Matematică și Limba română, lecție cu lecție, pe harta progresului. Lecția
+  următoare se deschide după ce copilul o parcurge pe cea de acum (10 întrebări, cel puțin 6 corecte)
+  sau dacă o știe deja (3 stele, de exemplu de la școală).
+- **„Sari aici”**: un test de 8 întrebări din lecțiile de dinainte; cu cel puțin 7 corecte, sare direct la unitatea aleasă.
+- **Gratuit**: 10 minute pe zi pentru fiecare copil (o lecție începută se poate termina), lecțiile în ordine.
+- **Premium**: timp nelimitat; părintele deblochează lecțiile în ce ordine vrea. Până la plata online,
+  administratorul platformei dă Premium din panou („Familii”, „+30 zile Premium”).
+- **Legătura cu școala**: părintele lipește linkul paginii părinților primit de la învățător. Dacă copilul
+  avea deja progres în aplicație, totul se mută în contul lui de la școală (răspunsuri, stele, XP, abțibilduri, diplome).
+
+Intrarea cu Google se activează cu variabilele `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` și `PUBLIC_URL`
+(de ex. `https://jocuri.dscs.ro`); adresa de întoarcere din Google Cloud este `PUBLIC_URL/api/familie/google/callback`.
+
 ## Harta progresului
 
 Drumul lecțiilor din programă, ca o aventură: pe fiecare materie, unitățile în ordinea din manual,

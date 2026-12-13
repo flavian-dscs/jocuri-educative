@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1fa463">
+<title>Jocuri educative – pentru acasă</title>
+<link rel="stylesheet" href="/games/shared/joc.css">
+<style>
+  body { overflow: auto; }
+  #app { height: auto; min-height: 100%; overflow: visible; }
+  input, select { user-select: text; -webkit-user-select: text; }
+  .f-pagina { width: min(640px, 100%); margin: 0 auto; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
+  .f-card { background: #fff; border-radius: 20px; box-shadow: var(--umbra); padding: 18px; }
+  .f-card h1 { font-size: clamp(1.5rem, 6vw, 2rem); text-align: center; }
+  .f-card h2 { font-size: 1.2rem; margin-bottom: 8px; }
+  .f-sub { text-align: center; color: var(--muted); font-weight: 700; margin: 6px 0 0; }
+  .f-mic { color: var(--muted); font-size: .9rem; }
+  .f-centru { text-align: center; }
+  .f-erou { text-align: center; padding: 10px 0 4px; }
+  .f-erou .logo { font-size: 3.4rem; }
+  .f-form { display: grid; gap: 10px; margin-top: 12px; }
+  .f-form label { font-weight: 800; font-size: .92rem; display: grid; gap: 4px; }
+  .f-form input, .f-form select { font: inherit; font-size: 1.05rem; padding: 11px 12px; border: 2px solid #e3e7ef; border-radius: 12px; background: #fff; }
+  .f-form input:focus, .f-form select:focus { outline: none; border-color: var(--verde); }
+  .f-btn { border: 0; background: var(--verde); color: #fff; font-weight: 900; font-size: 1.1rem; padding: 13px 18px; border-radius: 14px; box-shadow: 0 4px 0 #137a48; }
+  .f-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #137a48; }
+  .f-btn.alb { background: #fff; color: var(--text); border: 2px solid #e3e7ef; box-shadow: 0 3px 0 #e3e7ef; }
+  .f-btn.albastru { background: var(--albastru); box-shadow: 0 4px 0 #1d5fb5; }
+  .f-btn.google { background: #fff; color: #1f2937; border: 2px solid #e3e7ef; box-shadow: 0 3px 0 #e3e7ef; display: flex; gap: 10px; align-items: center; justify-content: center; text-decoration: none; }
+  .f-tab { display: flex; gap: 6px; background: #f1f3f7; padding: 4px; border-radius: 14px; }
+  .f-tab button { flex: 1; border: 0; background: transparent; padding: 9px; border-radius: 10px; font-weight: 800; }
+  .f-tab button.ales { background: #fff; box-shadow: 0 1px 4px #0001; }
+  .f-sau { text-align: center; color: var(--muted); font-weight: 700; margin: 12px 0 2px; }
+  .f-eroare { background: #fde8e8; color: #b42318; border-radius: 12px; padding: 9px 12px; font-weight: 700; }
+  .f-ok { background: #e8f7ef; color: #137a48; border-radius: 12px; padding: 9px 12px; font-weight: 700; }
+  .f-profiluri { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin-top: 14px; }
+  .f-profil { border: 0; background: #f4f6fb; border-radius: 20px; padding: 14px 8px; display: grid; justify-items: center; gap: 4px; font-weight: 900; font-size: 1.15rem; box-shadow: 0 4px 0 #dde3ee; }
+  .f-profil small { font-weight: 700; color: var(--muted); font-size: .8rem; }
+  .f-profil .parinte { font-size: 3.2rem; line-height: 1.2; }
+  .f-bara { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 18px; box-shadow: var(--umbra); padding: 8px 12px; position: sticky; top: 8px; z-index: 20; }
+  .f-bara .nume { font-weight: 900; font-size: 1.1rem; line-height: 1.1; }
+  .f-bara .nume small { display: block; color: var(--muted); font-size: .78rem; }
+  .f-bara .dreapta { margin-left: auto; display: flex; gap: 6px; align-items: center; }
+  .f-pill { background: #f1f3f7; border-radius: 99px; padding: 5px 10px; font-weight: 900; font-size: .9rem; white-space: nowrap; }
+  .f-pill.timp { background: #e8f2fe; color: #1d5fb5; }
+  .f-pill.timp.putin { background: #fff4e5; color: #b54708; }
+  .f-pill.premium { background: #fef3c7; color: #a16207; }
+  .f-progres { display: flex; align-items: center; gap: 10px; font-weight: 800; }
+  .f-progres .bara-p { flex: 1; height: 14px; background: #eef0f4; border-radius: 99px; overflow: hidden; }
+  .f-progres .bara-p span { display: block; height: 100%; background: var(--verde); border-radius: 99px; transition: width .3s; }
+  .f-zona { margin-top: 14px; }
+  .f-zona .urmatoarea { margin: 14px auto 0; display: block; }
+  .f-stele { font-size: 2.6rem; text-align: center; letter-spacing: 4px; }
+  .f-recompensa { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
+  .f-recompensa span { background: #fff8e1; border-radius: 99px; padding: 6px 12px; font-weight: 900; }
+  .f-rand-btn { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+  .f-deblocat { background: #e8f7ef; border: 2px dashed #1fa463; border-radius: 16px; padding: 10px 14px; margin-top: 12px; text-align: center; font-weight: 800; }
+  .f-luna { font-size: 4rem; text-align: center; }
+  .f-copil { display: flex; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid #eef0f4; flex-wrap: wrap; }
+  .f-copil:last-child { border-bottom: 0; }
+  .f-copil .info { flex: 1; min-width: 150px; }
+  .f-copil .info b { font-size: 1.1rem; }
+  .f-copil .info div { color: var(--muted); font-size: .88rem; font-weight: 700; }
+  .f-copil .act { display: flex; gap: 6px; flex-wrap: wrap; }
+  .f-plan { display: grid; gap: 4px; background: #f8fafc; border-radius: 14px; padding: 12px 14px; }
+  .f-plan b { font-size: 1.05rem; }
+  .f-pin { display: flex; gap: 10px; justify-content: center; margin: 14px 0; }
+  .f-pin span { width: 46px; height: 56px; border-radius: 12px; border: 3px solid #e3e7ef; display: grid; place-items: center; font-size: 1.8rem; font-weight: 900; }
+  .f-pin span.plin { border-color: var(--verde); }
+  .f-taste { display: grid; grid-template-columns: repeat(3, 72px); gap: 10px; justify-content: center; }
+  .f-taste button { height: 60px; border: 0; border-radius: 16px; background: #f1f3f7; font-size: 1.5rem; font-weight: 900; box-shadow: 0 3px 0 #dde3ee; }
+  .f-gen { display: flex; gap: 8px; }
+  .f-gen label { flex: 1; display: flex; gap: 6px; align-items: center; justify-content: center; border: 2px solid #e3e7ef; border-radius: 12px; padding: 10px; cursor: pointer; }
+  .f-gen input { margin: 0; }
+  .f-intro { text-align: center; }
+  .f-intro .ic { font-size: 3.4rem; }
+  .f-link { background: none; border: 0; color: var(--albastru); font-weight: 800; text-decoration: underline; padding: 4px; }
+</style>
+</head>
+<body>
+<div id="app"><main class="f-pagina"><div class="f-card f-centru">Se încarcă…</div></main></div>
+<script type="module" src="/js/familie.js"></script>
+</body>
+</html>

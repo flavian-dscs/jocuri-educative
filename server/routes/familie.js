@@ -1,0 +1,308 @@
+'use strict';
+// Aplicația pentru familii: contul părintelui (email + parolă sau Google), PIN-ul zonei părintelui,
+// copiii, drumul lecțiilor și legătura cu clasa de la școală.
+const crypto = require('node:crypto');
+const express = require('express');
+const { one, all, run } = require('../db');
+const { HttpError, hashPassword, verifyPassword, validatePassword } = require('../auth');
+const { str, int, oneOf } = require('../validate');
+const answers = require('../answers');
+const F = require('../familie');
+const { className } = require('../domain');
+
+const COOKIE = 'je_familie';
+const ZILE_SESIUNE = 60;
+const MIN_PARINTE = 15; // cât rămâne deschisă zona părintelui după PIN
+const router = express.Router();
+
+// ---------- sesiune ----------
+function deschideSesiune(res, parentId) {
+  const token = crypto.randomBytes(32).toString('hex');
+  const expires = new Date(Date.now() + ZILE_SESIUNE * 864e5);
+  // tocmai s-a autentificat un adult: zona părintelui e deschisă câteva minute
+  run('INSERT INTO parent_sessions (token, parent_id, expires_at, parinte_pana) VALUES (?, ?, ?, ?)', token, parentId, expires.toISOString(), new Date(Date.now() + MIN_PARINTE * 60e3).toISOString());
+  res.cookie(COOKIE, token, { httpOnly: true, sameSite: 'lax', secure: process.env.COOKIE_SECURE === '1', expires, path: '/' });
+}
+router.use((req, _res, next) => {
+  req.parinte = null;
+  const t = req.cookies?.[COOKIE];
+  if (t) {
+    const r = one('SELECT s.token, s.parinte_pana, p.* FROM parent_sessions s JOIN parents p ON p.id = s.parent_id WHERE s.token = ? AND s.expires_at > ?', t, new Date().toISOString());
+    if (r) req.parinte = r;
+  }
+  next();
+});
+function cont(req) {
+  if (!req.parinte) throw new HttpError(401, 'Intră în cont.');
+  return req.parinte;
+}
+const zonaDeschisa = (p) => !p.pin_hash || (p.parinte_pana && p.parinte_pana > new Date().toISOString());
+function zonaParinte(req) {
+  const p = cont(req);
+  if (!zonaDeschisa(p)) throw new HttpError(403, 'Scrie PIN-ul părintelui.');
+  return p;
+}
+function copilul(req, p = cont(req)) {
+  const s = one('SELECT s.* FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND f.student_id = ? AND s.active = 1', p.id, Number(req.params.id));
+  if (!s) throw new HttpError(404, 'Nu am găsit copilul.');
+  return s;
+}
+
+// limită simplă pe încercări greșite (parolă, PIN)
+const greseli = new Map();
+function verificaIncercari(k) {
+  const g = greseli.get(k);
+  if (g && Date.now() - g.t < 15 * 60e3 && g.n >= 8) throw new HttpError(429, 'Prea multe încercări greșite. Mai încearcă peste 15 minute.');
+}
+function gresit(k) {
+  const g = greseli.get(k);
+  if (!g || Date.now() - g.t > 15 * 60e3) greseli.set(k, { t: Date.now(), n: 1 });
+  else g.n++;
+  if (greseli.size > 5000) greseli.clear();
+}
+
+// ---------- cont ----------
+const googleConfigurat = () => !!(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
+const email = (v) => {
+  const e = String(v || '').trim().toLowerCase();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e) || e.length > 160) throw new HttpError(400, 'Adresa de email nu pare corectă.');
+  return e;
+};
+
+router.post('/inscriere', (req, res) => {
+  const e = email(req.body?.email);
+  const name = str(req.body?.name, 'Numele', { required: false, max: 80 }) || '';
+  validatePassword(req.body?.password);
+  if (one('SELECT 1 AS x FROM parents WHERE email = ?', e)) throw new HttpError(409, 'Există deja un cont cu acest email. Intră în cont.');
+  const id = Number(run('INSERT INTO parents (email, name, password_hash) VALUES (?, ?, ?)', e, name, hashPassword(req.body.password)).lastInsertRowid);
+  deschideSesiune(res, id);
+  res.status(201).json({ ok: true });
+});
+
+router.post('/login', (req, res) => {
+  const e = String(req.body?.email || '').trim().toLowerCase();
+  const k = `p|${e}|${req.ip}`;
+  verificaIncercari(k);
+  const p = one('SELECT * FROM parents WHERE email = ?', e);
+  if (!p || !p.password_hash || !verifyPassword(String(req.body?.password || ''), p.password_hash)) {
+    gresit(k);
+    throw new HttpError(401, p && !p.password_hash ? 'Contul acesta folosește „Continuă cu Google”.' : 'Email sau parolă greșită.');
+  }
+  greseli.delete(k);
+  deschideSesiune(res, p.id);
+  res.json({ ok: true });
+});
+
+router.post('/logout', (req, res) => {
+  if (req.parinte) run('DELETE FROM parent_sessions WHERE token = ?', req.parinte.token);
+  res.clearCookie(COOKIE, { path: '/' });
+  res.json({ ok: true });
+});
+
+// ---------- Google ----------
+const adresa = (req) => process.env.PUBLIC_URL?.replace(/\/$/, '') || `${req.protocol}://${req.get('host')}`;
+router.get('/google', (req, res) => {
+  if (!googleConfigurat()) throw new HttpError(404, 'Intrarea cu Google nu este încă activată.');
+  const state = crypto.randomBytes(16).toString('hex');
+  res.cookie('je_google', state, { httpOnly: true, sameSite: 'lax', secure: process.env.COOKIE_SECURE === '1', maxAge: 10 * 60e3, path: '/' });
+  const q = new URLSearchParams({ client_id: process.env.GOOGLE_CLIENT_ID, redirect_uri: `${adresa(req)}/api/familie/google/callback`, response_type: 'code', scope: 'openid email profile', state, prompt: 'select_account' });
+  res.redirect(`https://accounts.google.com/o/oauth2/v2/auth?${q}`);
+});
+router.get('/google/callback', async (req, res) => {
+  const inapoi = (eroare) => res.redirect(`/familie${eroare ? `?eroare=${encodeURIComponent(eroare)}` : ''}`);
+  if (!googleConfigurat()) return inapoi('Intrarea cu Google nu este activată.');
+  if (!req.query.code || !req.query.state || req.query.state !== req.cookies?.je_google) return inapoi('Intrarea cu Google n-a mers. Mai încearcă o dată.');
+  res.clearCookie('je_google', { path: '/' });
+  let info;
+  try {
+    const r = await fetch('https://oauth2.googleapis.com/token', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ code: String(req.query.code), client_id: process.env.GOOGLE_CLIENT_ID, client_secret: process.env.GOOGLE_CLIENT_SECRET, redirect_uri: `${adresa(req)}/api/familie/google/callback`, grant_type: 'authorization_code' }),
+    });
+    const t = await r.json();
+    if (!r.ok || !t.id_token) throw new Error('token');
+    // id_token vine direct de la Google (prin HTTPS, cu cheia secretă), deci îl putem citi fără altă verificare
+    info = JSON.parse(Buffer.from(t.id_token.split('.')[1], 'base64url').toString('utf8'));
+    if (info.aud !== process.env.GOOGLE_CLIENT_ID || !info.sub || !info.email || info.email_verified === false) throw new Error('cont');
+  } catch {
+    return inapoi('Intrarea cu Google n-a mers. Mai încearcă o dată.');
+  }
+  const e = String(info.email).toLowerCase();
+  let p = one('SELECT * FROM parents WHERE google_sub = ?', info.sub) || one('SELECT * FROM parents WHERE email = ?', e);
+  if (p && !p.google_sub) run('UPDATE parents SET google_sub = ? WHERE id = ?', info.sub, p.id);
+  if (!p) p = { id: Number(run('INSERT INTO parents (email, name, google_sub) VALUES (?, ?, ?)', e, String(info.name || '').slice(0, 80), info.sub).lastInsertRowid) };
+  deschideSesiune(res, p.id);
+  inapoi();
+});
+
+// ---------- PIN ----------
+const pinValid = (v) => {
+  const p = String(v ?? '');
+  if (!/^\d{4}$/.test(p)) throw new HttpError(400, 'PIN-ul are 4 cifre.');
+  return p;
+};
+router.put('/pin', (req, res) => {
+  const p = zonaParinte(req);
+  run('UPDATE parents SET pin_hash = ? WHERE id = ?', hashPassword(pinValid(req.body?.pin)), p.id);
+  res.json({ ok: true });
+});
+router.post('/pin/verifica', (req, res) => {
+  const p = cont(req);
+  const k = `pin|${p.id}`;
+  verificaIncercari(k);
+  if (!p.pin_hash) return res.json({ ok: true });
+  if (!verifyPassword(String(req.body?.pin ?? ''), p.pin_hash)) {
+    gresit(k);
+    throw new HttpError(401, 'PIN greșit.');
+  }
+  greseli.delete(k);
+  run('UPDATE parent_sessions SET parinte_pana = ? WHERE token = ?', new Date(Date.now() + MIN_PARINTE * 60e3).toISOString(), p.token);
+  res.json({ ok: true });
+});
+router.post('/pin/inchide', (req, res) => {
+  const p = cont(req);
+  run('UPDATE parent_sessions SET parinte_pana = NULL WHERE token = ?', p.token);
+  res.json({ ok: true });
+});
+
+// ---------- contul și copiii ----------
+function copilOut(s) {
+  const cls = F.clasaCopilului(s);
+  const { withProgress } = require('../domain');
+  const e = withProgress(s);
+  return {
+    id: s.id,
+    first_name: s.first_name,
+    gender: s.gender,
+    level: e.level,
+    rank: e.rank,
+    xp: s.xp,
+    coins: s.coins,
+    grade: F.gradeOf(s),
+    clasa: cls ? `${className(cls)} · ${one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || ''}` : null,
+    ramas: F.ramas(s.id),
+  };
+}
+router.get('/eu', (req, res) => {
+  if (!req.parinte) return res.json({ parinte: null, google: googleConfigurat() });
+  const p = req.parinte;
+  const copii = all('SELECT s.* FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id);
+  res.json({
+    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash },
+    zona: zonaDeschisa(p),
+    copii: copii.map(copilOut),
+    limita: F.LIMITA_SEC,
+    google: googleConfigurat(),
+  });
+});
+
+router.post('/copii', (req, res) => {
+  const p = zonaParinte(req);
+  if (one('SELECT COUNT(*) AS n FROM family_children WHERE parent_id = ?', p.id).n >= 8) throw new HttpError(400, 'Poți avea cel mult 8 copii în cont.');
+  const s = F.copilNou(p.id, {
+    first_name: str(req.body?.first_name, 'Prenumele', { max: 40 }),
+    grade: int(req.body?.grade, 'Clasa', { min: 1, max: 4 }),
+    gender: oneOf(req.body?.gender, 'Fată sau băiat', ['F', 'M']),
+  });
+  res.status(201).json({ copil: copilOut(s) });
+});
+
+/** Legătura cu școala: linkul (sau codul) primit de la învățător pentru pagina părinților. */
+router.post('/copii/:id/leaga', (req, res) => {
+  const p = zonaParinte(req);
+  const m = String(req.body?.link || '').trim().match(/([A-Za-z0-9_-]{20,40})\/?\s*$/);
+  const scoala = m ? one('SELECT * FROM students WHERE parent_token = ? AND active = 1', m[1]) : null;
+  if (!scoala) throw new HttpError(404, 'Nu am găsit copilul. Lipește linkul întreg primit de la învățător pentru pagina părinților.');
+  const deja = one('SELECT 1 AS x FROM family_children WHERE parent_id = ? AND student_id = ?', p.id, scoala.id);
+  if (req.params.id === 'nou') {
+    if (deja) throw new HttpError(409, 'Copilul este deja în contul tău.');
+    run('INSERT INTO family_children (parent_id, student_id) VALUES (?, ?)', p.id, scoala.id);
+    return res.status(201).json({ copil: copilOut(scoala) });
+  }
+  const s = copilul(req, p);
+  if (s.id === scoala.id) return res.json({ copil: copilOut(s) });
+  const org = one('SELECT type FROM organizations WHERE id = ?', s.org_id);
+  if (org?.type !== 'familie') throw new HttpError(400, 'Acest copil este deja legat de o clasă.');
+  F.unesteCopii(s, scoala);
+  res.json({ copil: copilOut(one('SELECT * FROM students WHERE id = ?', scoala.id)), unit: true });
+});
+
+// ---------- drumul ----------
+router.get('/copii/:id/drum', (req, res) => {
+  res.json(F.drumCopil(copilul(req)));
+});
+
+router.post('/copii/:id/lectie/:lesson/start', (req, res) => {
+  const s = copilul(req);
+  const d = F.drumCopil(s);
+  const x = F.gasesteLectia(d, req.params.lesson);
+  if (!x) throw new HttpError(404, 'Lecția nu este în drum.');
+  if (x.l.blocata) throw new HttpError(403, 'Lecția este încă blocată.');
+  if (d.ramas === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  res.json({ ok: true, ramas: d.ramas });
+});
+
+router.post('/copii/:id/lectie/:lesson/gata', (req, res) => {
+  const s = copilul(req);
+  const inainte = F.drumCopil(s);
+  const x = F.gasesteLectia(inainte, req.params.lesson);
+  if (!x || x.l.blocata) throw new HttpError(403, 'Lecția este încă blocată.');
+  const lista = Array.isArray(req.body?.answers) ? req.body.answers.slice(0, 30) : [];
+  const ale = lista.filter((a) => a && a.lesson === x.l.id);
+  const corecte = ale.filter((a) => a.correct === true).length;
+  const diplomeInainte = one('SELECT COALESCE(MAX(id), 0) AS m FROM diplomas').m;
+  answers.salveaza({ orgId: s.org_id, classId: null, studentId: s.id }, lista);
+  F.adaugaTimp(s.id, req.body?.sec);
+  const reusita = ale.length >= F.INTREBARI && corecte >= F.PRAG_LECTIE;
+  const prima = reusita && !one('SELECT facuta FROM drum WHERE student_id = ? AND lesson = ?', s.id, x.l.id)?.facuta;
+  if (reusita) run("INSERT INTO drum (student_id, lesson, facuta) VALUES (?, ?, 1) ON CONFLICT (student_id, lesson) DO UPDATE SET facuta = 1, at = datetime('now')", s.id, x.l.id);
+  const r = F.rasplata(s, corecte, prima);
+  const dupa = F.drumCopil(one('SELECT * FROM students WHERE id = ?', s.id));
+  const m = dupa.materii.find((y) => y.subject === x.m.subject);
+  const urm = m.aici && m.aici !== x.l.id ? F.gasesteLectia(dupa, m.aici).l : null;
+  res.json({
+    correct: corecte,
+    total: ale.length,
+    reusita,
+    prima,
+    ...r,
+    stele: F.gasesteLectia(dupa, x.l.id).l.stele,
+    urmatoarea: urm ? { id: urm.id, titlu: urm.titlu, noua: !!F.gasesteLectia(inainte, urm.id)?.l.blocata } : null,
+    ramas: dupa.ramas,
+    diplome: all('SELECT id, emoji, title, text FROM diplomas WHERE student_id = ? AND id > ?', s.id, diplomeInainte),
+  });
+});
+
+/** „Sari aici”: un test scurt din lecțiile neparcurse dinaintea unității. */
+router.post('/copii/:id/sari', (req, res) => {
+  const s = copilul(req);
+  const d = F.drumCopil(s);
+  const m = d.materii.find((y) => y.subject === req.body?.materie);
+  const u = m?.unitati[Number(req.body?.unitate)];
+  if (!u?.sari) throw new HttpError(400, 'Aici nu se poate sări.');
+  if (d.ramas === 0 && req.body?.start) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  if (req.body?.start) return res.json({ ok: true, lectii: u.sari.lectii, ramas: d.ramas });
+  const ids = new Set(u.sari.lectii);
+  const lista = (Array.isArray(req.body?.answers) ? req.body.answers.slice(0, 30) : []).filter((a) => a && ids.has(a.lesson));
+  const corecte = lista.filter((a) => a.correct === true).length;
+  answers.salveaza({ orgId: s.org_id, classId: null, studentId: s.id }, lista);
+  F.adaugaTimp(s.id, req.body?.sec);
+  const reusit = lista.length >= F.SARI.intrebari && corecte >= F.SARI.corecte;
+  if (reusit) for (const id of ids) run('INSERT INTO drum (student_id, lesson, sarita) VALUES (?, ?, 1) ON CONFLICT (student_id, lesson) DO UPDATE SET sarita = 1', s.id, id);
+  res.json({ reusit, correct: corecte, total: lista.length, ramas: F.ramas(s.id) });
+});
+
+/** Premium: părintele deblochează o lecție (sau o blochează la loc). */
+router.post('/copii/:id/deblocheaza', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p);
+  if (!F.premium(p.id)) throw new HttpError(402, 'Deblocarea lecțiilor în altă ordine este în Premium.');
+  const x = F.gasesteLectia(F.drumCopil(s), String(req.body?.lesson || ''));
+  if (!x) throw new HttpError(404, 'Lecția nu este în drum.');
+  const v = req.body?.deblocata === false ? 0 : 1;
+  run('INSERT INTO drum (student_id, lesson, deblocata) VALUES (?, ?, ?) ON CONFLICT (student_id, lesson) DO UPDATE SET deblocata = excluded.deblocata', s.id, x.l.id, v);
+  res.json(F.drumCopil(s));
+});
+
+module.exports = { router };

@@ -277,6 +277,44 @@ CREATE INDEX IF NOT EXISTS idx_answers_student ON answers(student_id, cheie);
 CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_licenses_org ON licenses(org_id);
 CREATE INDEX IF NOT EXISTS idx_members_user ON org_members(user_id);
+-- aplicația pentru familii (B2C): contul părintelui, copiii lui și drumul lecțiilor
+CREATE TABLE IF NOT EXISTS parents (
+  id            INTEGER PRIMARY KEY,
+  email         TEXT NOT NULL UNIQUE,
+  name          TEXT NOT NULL DEFAULT '',
+  password_hash TEXT,
+  google_sub    TEXT UNIQUE,
+  pin_hash      TEXT,
+  premium_until TEXT,
+  created_at    TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE TABLE IF NOT EXISTS parent_sessions (
+  token        TEXT PRIMARY KEY,
+  parent_id    INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+  expires_at   TEXT NOT NULL,
+  parinte_pana TEXT
+);
+CREATE TABLE IF NOT EXISTS family_children (
+  parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (parent_id, student_id)
+);
+CREATE TABLE IF NOT EXISTS drum (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  lesson     TEXT NOT NULL,
+  facuta     INTEGER NOT NULL DEFAULT 0,
+  sarita     INTEGER NOT NULL DEFAULT 0,
+  deblocata  INTEGER NOT NULL DEFAULT 0,
+  at         TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (student_id, lesson)
+);
+CREATE TABLE IF NOT EXISTS timp_zi (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  day        TEXT NOT NULL,
+  sec        INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (student_id, day)
+);
 CREATE INDEX IF NOT EXISTS idx_classes_org ON classes(org_id);
 CREATE INDEX IF NOT EXISTS idx_students_class ON students(class_id);
 CREATE INDEX IF NOT EXISTS idx_students_org ON students(org_id);
@@ -325,6 +363,7 @@ function open(file = DB_FILE) {
   if (!coloane('students').includes('zi_token')) db.exec('ALTER TABLE students ADD COLUMN zi_token TEXT');
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_zi ON students(zi_token)');
   if (!coloane('organizations').includes('zi_clasament')) db.exec('ALTER TABLE organizations ADD COLUMN zi_clasament INTEGER NOT NULL DEFAULT 1');
+  if (!coloane('students').includes('grade')) db.exec('ALTER TABLE students ADD COLUMN grade INTEGER'); // copiii din aplicația pentru familii, fără clasă
   const hr = coloane('homework_results');
   if (!hr.includes('choices')) db.exec('ALTER TABLE homework_results ADD COLUMN choices TEXT');
   if (!hr.includes('feedback')) db.exec('ALTER TABLE homework_results ADD COLUMN feedback TEXT');

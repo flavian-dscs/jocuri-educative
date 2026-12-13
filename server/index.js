@@ -59,6 +59,7 @@ function createApp() {
   app.use('/api/auth', require('./routes/auth').router);
   app.use('/api/platform', require('./routes/platform'));
   app.use('/api/orgs', require('./routes/orgs'));
+  app.use('/api/familie', require('./routes/familie').router); // aplicația pentru familii (cont de părinte)
   const teme = require('./routes/homework');
   app.use('/api', teme.pub); // fără cont: tema (cu cod) și pagina părinților (cu link secret)
   const zi = require('./routes/zi');

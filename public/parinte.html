@@ -126,6 +126,7 @@ try {
     h('section', { class: 'p-card' }, h('h2', {}, '🎯 Merită exersat acasă'), lec(inv.greutati, inv.total ? 'Nimic sub 60% răspunsuri corecte. 👏' : 'Apare după ce copilul răspunde la întrebări în jocuri sau teme.')),
     h('section', { class: 'p-card' }, h('h2', {}, '⭐ Știe bine'), lec(inv.puncteForte, 'Apare după mai multe răspunsuri corecte la aceeași lecție.')),
     h('section', { class: 'p-card' }, h('h2', {}, '🎮 Ultimele jocuri la școală'), d.jocuri.length ? d.jocuri.map((j) => h('div', { class: 'p-rand' }, h('div', {}, h('b', {}, j.game), h('div', { class: 'muted small' }, zi(j.created_at))), h('span', {}, j.mode === 'clasa' ? 'cu toată clasa' : j.won ? '🏆 a câștigat' : j.correct === 1 ? '1 corect' : `${j.correct} corecte`, ` · +${j.xp} XP`))) : h('p', { class: 'muted' }, 'Nu a jucat încă.')),
+    h('section', { class: 'p-card p-zi' }, h('h2', {}, '📱 Aplicația pentru acasă'), h('p', { class: 'muted small' }, 'Copilul învață pas cu pas lecțiile de Matematică și Limba română, pe o hartă, cu lecții care se deschid pe rând. Faceți-vă cont, apoi adăugați copilul cu linkul acestei pagini: tot ce face acasă se vede și la școală.'), h('a', { class: 'p-buton', href: '/familie' }, '▶ Deschide aplicația')),
     h('p', { class: 'p-nota' }, 'Pagina este privată: o vede doar cine are acest link. Învățătorul poate genera oricând un link nou (cel vechi nu mai merge).'),
   );
 } catch (e) {

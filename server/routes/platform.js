@@ -67,12 +67,12 @@ function orgSummary(o) {
 
 // ---------- Panou general ----------
 router.get('/dashboard', (_req, res) => {
-  const orgs = all('SELECT * FROM organizations WHERE active = 1');
+  const orgs = all("SELECT * FROM organizations WHERE active = 1 AND type != 'familie'");
   const states = orgs.map((o) => ({ org: o, state: licenseState(o.id) }));
   const count = (s) => states.filter((x) => x.state.status === s).length;
   const totals = one(
     `SELECT
-       (SELECT COUNT(*) FROM organizations WHERE active = 1) AS orgs,
+       (SELECT COUNT(*) FROM organizations WHERE active = 1 AND type != 'familie') AS orgs,
        (SELECT COUNT(*) FROM students WHERE active = 1) AS students,
        (SELECT COUNT(DISTINCT user_id) FROM org_members WHERE active = 1) AS teachers,
        (SELECT COUNT(*) FROM classes WHERE active = 1) AS classes`,
@@ -110,7 +110,7 @@ router.get('/dashboard', (_req, res) => {
 router.get('/orgs', (req, res) => {
   const q = `%${String(req.query.q || '').trim()}%`;
   const orgs = all(
-    `SELECT * FROM organizations WHERE (name LIKE ? OR city LIKE ? OR county LIKE ?) ORDER BY active DESC, name`,
+    `SELECT * FROM organizations WHERE type != 'familie' AND (name LIKE ? OR city LIKE ? OR county LIKE ?) ORDER BY active DESC, name`,
     q,
     q,
     q,
@@ -340,6 +340,26 @@ router.get('/activity', (req, res) => {
     orgId,
   );
   res.json({ activity: rows });
+});
+
+// ---------- Familii (aplicația pentru acasă) ----------
+router.get('/familii', (_req, res) => {
+  const familii = all(
+    `SELECT p.id, p.email, p.name, p.premium_until, p.created_at, (p.google_sub IS NOT NULL) AS google,
+       (SELECT COUNT(*) FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = p.id AND s.active = 1) AS copii
+     FROM parents p ORDER BY p.id DESC LIMIT 200`,
+  );
+  res.json({ familii, total: one('SELECT COUNT(*) AS n FROM parents').n });
+});
+/** Premium dat manual (până vine plata): zile = 0 îl oprește. */
+router.put('/familii/:id/premium', (req, res) => {
+  const p = one('SELECT * FROM parents WHERE id = ?', Number(req.params.id));
+  if (!p) throw new HttpError(404, 'Contul nu există.');
+  const zile = Math.max(0, Math.min(3650, Number(req.body?.zile) || 0));
+  const pana = zile ? new Date(Math.max(Date.now(), Date.parse(p.premium_until || 0) || 0) + zile * 864e5).toISOString() : null;
+  run('UPDATE parents SET premium_until = ? WHERE id = ?', pana, p.id);
+  log(req.user.id, null, 'premium familie', { email: p.email, zile });
+  res.json({ premium_until: pana });
 });
 
 module.exports = router;

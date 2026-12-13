@@ -1,0 +1,148 @@
+'use strict';
+// Aplicația pentru familii (B2C): drumul copilului prin lecții, deblocate pe rând, și limita zilnică.
+//  - Lecțiile se deschid în ordine: următoarea se deblochează când copilul o parcurge pe cea de acum
+//    (cel puțin 6 din 10 corecte), o sare printr-un test, sau o știe deja (3 stele, de exemplu de la școală).
+//  - Cu Premium, părintele poate debloca orice lecție și nu există limită de timp.
+//  - Gratuit: 10 minute pe zi. O lecție începută se poate termina chiar dacă timpul s-a scurs.
+const crypto = require('node:crypto');
+const { one, all, run, tx } = require('./db');
+const { hartaElev } = require('./harta');
+const { withProgress } = require('./domain');
+
+const MATERII = ['matematica', 'romana'];
+const LIMITA_SEC = 10 * 60;
+const INTREBARI = 10;
+const PRAG_LECTIE = 6;
+const SARI = { intrebari: 8, corecte: 7 };
+const XP = { prima: 10, pe_corect: 2, banuti: 3 };
+
+const ziRo = (d = new Date()) => process.env.ZI_AZI || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(d);
+
+/** Școala „virtuală” în care stau copiii adăugați direct de părinți (fără clasă). */
+function orgFamilii() {
+  const o = one("SELECT id FROM organizations WHERE type = 'familie' ORDER BY id LIMIT 1");
+  if (o) return o.id;
+  return Number(run("INSERT INTO organizations (name, type, notes) VALUES ('Familii (aplicația pentru acasă)', 'familie', 'Creată automat: copiii adăugați de părinți în aplicație.')").lastInsertRowid);
+}
+
+function premium(parentIds) {
+  const ids = [].concat(parentIds);
+  if (!ids.length) return false;
+  const now = new Date().toISOString();
+  return !!one(`SELECT 1 AS x FROM parents WHERE id IN (${ids.map(() => '?').join(',')}) AND premium_until > ?`, ...ids, now);
+}
+const parintii = (studentId) => all('SELECT parent_id FROM family_children WHERE student_id = ?', studentId).map((r) => r.parent_id);
+const premiumCopil = (studentId) => premium(parintii(studentId));
+
+function clasaCopilului(s) {
+  return s.class_id ? one('SELECT * FROM classes WHERE id = ? AND active = 1', s.class_id) : null;
+}
+function gradeOf(s) {
+  return clasaCopilului(s)?.grade ?? s.grade ?? 1;
+}
+
+function timpAzi(studentId) {
+  return one('SELECT sec FROM timp_zi WHERE student_id = ? AND day = ?', studentId, ziRo())?.sec || 0;
+}
+function adaugaTimp(studentId, sec) {
+  const s = Math.max(0, Math.min(15 * 60, Math.round(Number(sec) || 0)));
+  run('INSERT INTO timp_zi (student_id, day, sec) VALUES (?, ?, ?) ON CONFLICT (student_id, day) DO UPDATE SET sec = sec + excluded.sec', studentId, ziRo(), s);
+}
+/** Secunde rămase azi (null = fără limită). */
+function ramas(studentId, prem = premiumCopil(studentId)) {
+  return prem ? null : Math.max(0, LIMITA_SEC - timpAzi(studentId));
+}
+
+/** Drumul copilului: harta (doar materiile aplicației), cu lecțiile blocate / deschise / parcurse. */
+function drumCopil(s) {
+  const prem = premiumCopil(s.id);
+  const h = hartaElev(s, gradeOf(s));
+  const d = new Map(all('SELECT * FROM drum WHERE student_id = ?', s.id).map((r) => [r.lesson, r]));
+  h.materii = h.materii.filter((m) => MATERII.includes(m.subject));
+  for (const m of h.materii) {
+    let deschis = true;
+    let aici = null;
+    let sari = null;
+    const inainte = [];
+    m.unitati.forEach((u, ui) => {
+      for (const [li, l] of u.lectii.entries()) {
+        const r = d.get(l.id);
+        l.parcursa = !!(r?.facuta || r?.sarita || l.stele === 3);
+        l.sarita = !!r?.sarita && !r?.facuta;
+        l.blocata = !deschis && !r?.deblocata;
+        l.deParinte = !deschis && !!r?.deblocata;
+        if (!aici && !l.blocata && !l.parcursa) aici = l.id;
+        // „Sari aici”: doar pe prima unitate care începe cu o lecție blocată
+        if (li === 0 && ui > 0 && l.blocata && !sari) {
+          const lectii = inainte.filter((x) => !x.parcursa).map((x) => x.id);
+          if (lectii.length) {
+            sari = ui;
+            u.sari = { lectii };
+          }
+        }
+        inainte.push(l);
+        deschis = l.parcursa;
+      }
+    });
+    m.aici = aici;
+  }
+  const el = withProgress(s);
+  return {
+    ...h,
+    elev: { ...h.elev, level: el.level },
+    premium: prem,
+    ramas: ramas(s.id, prem),
+    limita: LIMITA_SEC,
+    intrebari: INTREBARI,
+    prag: PRAG_LECTIE,
+    sari: SARI,
+  };
+}
+
+function gasesteLectia(drum, lessonId) {
+  for (const m of drum.materii) for (const u of m.unitati) for (const l of u.lectii) if (l.id === lessonId) return { m, u, l };
+  return null;
+}
+
+/** Răsplata pentru o lecție (XP la fiecare reluare, bănuți doar prima dată). */
+function rasplata(s, corecte, prima) {
+  const xp = XP.pe_corect * corecte + (prima ? XP.prima : 0);
+  const coins = prima ? XP.banuti : 0;
+  const inainte = withProgress(s).level;
+  run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', xp, coins, s.id);
+  const dupa = withProgress(one('SELECT * FROM students WHERE id = ?', s.id));
+  return { xp, coins, level: dupa.level, levelUp: dupa.level > inainte };
+}
+
+/** Mută tot ce a făcut copilul din aplicație (fără clasă) la contul lui de la școală. */
+function unesteCopii(din, spre) {
+  if (din.id === spre.id) return;
+  tx(() => {
+    run('UPDATE answers SET student_id = ?, org_id = ? WHERE student_id = ?', spre.id, spre.org_id, din.id);
+    for (const t of ['drum', 'timp_zi', 'daily']) {
+      run(`UPDATE OR IGNORE ${t} SET student_id = ? WHERE student_id = ?`, spre.id, din.id);
+      run(`DELETE FROM ${t} WHERE student_id = ?`, din.id);
+    }
+    run('UPDATE OR IGNORE diplomas SET student_id = ?, class_id = ? WHERE student_id = ?', spre.id, spre.class_id, din.id);
+    run('DELETE FROM diplomas WHERE student_id = ?', din.id);
+    for (const r of all('SELECT * FROM student_stickers WHERE student_id = ?', din.id))
+      run('INSERT INTO student_stickers (student_id, sticker_id, count, first_at) VALUES (?, ?, ?, ?) ON CONFLICT (student_id, sticker_id) DO UPDATE SET count = count + excluded.count', spre.id, r.sticker_id, r.count, r.first_at);
+    run('DELETE FROM student_stickers WHERE student_id = ?', din.id);
+    run('UPDATE sticker_events SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    run('UPDATE game_results SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', din.xp, din.coins, spre.id);
+    run('UPDATE OR IGNORE family_children SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    run('DELETE FROM family_children WHERE student_id = ?', din.id);
+    run('UPDATE students SET active = 0, xp = 0, coins = 0 WHERE id = ?', din.id);
+  });
+}
+
+function copilNou(parentId, { first_name, grade, gender }) {
+  const org = orgFamilii();
+  const username = `familie.${crypto.randomBytes(5).toString('hex')}`;
+  const id = Number(run('INSERT INTO students (org_id, class_id, first_name, last_name, gender, username, grade) VALUES (?, NULL, ?, ?, ?, ?, ?)', org, first_name, '', gender, username, grade).lastInsertRowid);
+  run('INSERT INTO family_children (parent_id, student_id) VALUES (?, ?)', parentId, id);
+  return one('SELECT * FROM students WHERE id = ?', id);
+}
+
+module.exports = { MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, drumCopil, gasesteLectia, rasplata, unesteCopii, copilNou };

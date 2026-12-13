@@ -35,6 +35,7 @@ const CSS = `
 .harta-nod:active { transform: translateY(4px); box-shadow: 0 2px 0 #c4c8d0; }
 .harta-nod.s1, .harta-nod.s2 { background: #fde68a; box-shadow: 0 6px 0 #f59e0b; color: #92400e; }
 .harta-nod.s3 { background: #facc15; box-shadow: 0 6px 0 #ca8a04; color: #fff; text-shadow: 0 1px 2px #a16207; }
+.harta-nod.aici.s0 { background: var(--c); box-shadow: 0 6px 0 color-mix(in srgb, var(--c) 70%, #000); color: #fff; }
 .harta-nod.aici { outline: 5px solid color-mix(in srgb, var(--c) 35%, transparent); outline-offset: 4px; animation: harta-puls 1.6s ease-in-out infinite; }
 @keyframes harta-puls { 50% { outline-color: color-mix(in srgb, var(--c) 10%, transparent); } }
 .harta-stele { font-size: .85rem; letter-spacing: 1px; margin-top: 8px; color: #d1d5db; line-height: 1; }
@@ -52,6 +53,11 @@ const CSS = `
 .harta-info .muted { color: #64748b; }
 .harta-info .nume { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px; }
 .harta-info .nume span { background: #f1f5f9; border-radius: 99px; padding: 1px 8px; font-size: .82rem; font-weight: 700; }
+.harta-nod.blocata { background: #eef0f4; box-shadow: 0 6px 0 #d5d9e0; font-size: 1.35rem; }
+.harta-info .harta-btn { margin-top: 8px; display: block; width: 100%; border: 0; border-radius: 12px; padding: 10px; font: inherit; font-weight: 900; font-size: 1rem; cursor: pointer; background: var(--c); color: #fff; box-shadow: 0 4px 0 color-mix(in srgb, var(--c) 70%, #000); }
+.harta-info .harta-btn.gri { background: #f1f5f9; color: #334155; box-shadow: 0 3px 0 #cbd5e1; }
+.harta-info .premium { margin-top: 6px; font-weight: 800; color: #a16207; }
+.harta-sari { flex: none; border: 2px solid #fff; background: transparent; color: #fff; border-radius: 12px; padding: 4px 10px; font: inherit; font-weight: 900; cursor: pointer; }
 .harta-final { text-align: center; margin-top: 10px; font-size: 3rem; filter: grayscale(1); opacity: .5; }
 .harta-final.gata { filter: none; opacity: 1; }
 .harta-final div { font-size: .9rem; font-weight: 800; color: #64748b; }
@@ -101,11 +107,34 @@ export function hartaEl(h, date, opt = {}) {
       const lucreaza = date.elevi.length - m.neincepute.length;
       return h('div', { class: 'harta-rezumat' }, `${lucreaza} din ${date.elevi.length} copii au început ${m.nume}. Apasă pe o lecție ca să vezi cine e acolo.`);
     }
+    if (opt.drum) {
+      const parcurse = m.unitati.reduce((a, u) => a + u.lectii.filter((l) => l.parcursa).length, 0);
+      const cine = mod === 'elev' ? 'Ai parcurs' : `${date.elev.first_name} a parcurs`;
+      return h('div', { class: 'harta-rezumat' },
+        parcurse === m.total ? `🏆 ${cine} toată materia!` : `${cine} ${parcurse} din ${m.total} lecții · ⭐ ${m.stiute} învățate`,
+        h('div', { class: 'harta-bara' }, h('span', { style: { width: `${Math.max(2, Math.round((100 * parcurse) / m.total))}%` } })));
+    }
     const p = Math.round((100 * m.stiute) / m.total);
     const cine = mod === 'elev' ? 'Ai învățat' : `${date.elev.first_name} a învățat`;
     return h('div', { class: 'harta-rezumat' },
       m.stiute === m.total ? `🏆 ${cine} toată materia!` : `${cine} ${m.stiute} din ${m.total} lecții · ${m.unitatiGata} din ${m.unitati.length} unități gata`,
       h('div', { class: 'harta-bara' }, h('span', { style: { width: `${Math.max(2, p)}%` } })));
+  }
+
+  /** Aplicația pentru familii: lecții blocate / deschise, butoane de început și de deblocare. */
+  function infoDrum(l, m) {
+    const nume = date.elev.first_name;
+    if (l.blocata)
+      return [
+        h('div', { class: 'muted' }, mod === 'elev' ? '🔒 Se deschide după ce termini lecția de dinainte.' : '🔒 Se deschide după lecția de dinainte.'),
+        opt.onDeblocheaza ? (date.premium ? h('button', { type: 'button', class: 'harta-btn', onclick: () => opt.onDeblocheaza(l, true) }, `🔓 Deblochează pentru ${nume}`) : h('div', { class: 'premium' }, '⭐ Cu Premium o poți debloca acum, în ce ordine vrei.')) : null,
+      ];
+    const stare = l.sarita ? 'Sărită cu testul ⏩' : l.parcursa ? (l.stele === 3 ? 'Învățată! ⭐' : 'Parcursă ✓. Mai exersează ca să strângi toate stelele.') : l.stele ? 'Începută' : 'Nouă';
+    return [
+      h('div', { class: 'muted' }, stare, l.deParinte ? ' · deblocată de părinte' : ''),
+      opt.onLectie ? h('button', { type: 'button', class: 'harta-btn', onclick: () => opt.onLectie(l, m) }, l.parcursa ? '🔁 Repetă lecția' : '▶ Începe lecția') : null,
+      opt.onDeblocheaza && l.deParinte && !l.parcursa ? h('button', { type: 'button', class: 'harta-btn gri', onclick: () => opt.onDeblocheaza(l, false) }, '🔒 Blochează la loc') : null,
+    ];
   }
 
   function drum(m) {
@@ -120,14 +149,18 @@ export function hartaEl(h, date, opt = {}) {
       cale.append(
         h('div', { class: `harta-unitate ${gata ? 'gata' : ''}` },
           h('div', {}, h('small', {}, `Unitatea ${ui + 1}`), h('b', {}, u.titlu)),
-          clasa ? (u.gata ? h('span', { class: 'steag', title: `${u.gata} copii au terminat unitatea` }, `🏁 ${u.gata}`) : null) : h('span', { class: 'steag' }, gata ? '🏁' : iconMaterie(m.subject))),
+          clasa ? (u.gata ? h('span', { class: 'steag', title: `${u.gata} copii au terminat unitatea` }, `🏁 ${u.gata}`) : null)
+            : u.sari && opt.onSari ? h('button', { type: 'button', class: 'harta-sari', onclick: () => opt.onSari(m, ui, u) }, '⏩ Sari aici')
+            : h('span', { class: 'steag' }, gata ? '🏁' : iconMaterie(m.subject))),
       );
       for (const l of u.lectii) {
         const x = ZIGZAG[i++ % ZIGZAG.length];
         const parte = x > 0 ? 'stanga' : 'dreapta';
         const eAici = !clasa && m.aici === l.id;
         const s = clasa ? (l.stiu ? 3 : l.lucreaza ? 1 : 0) : l.stele;
-        const nod = h('button', { type: 'button', class: `harta-nod s${s} ${eAici ? 'aici' : ''}`, 'aria-label': l.titlu }, s === 3 ? '✓' : eAici ? '▶' : '★');
+        const nod = l.blocata
+          ? h('button', { type: 'button', class: 'harta-nod blocata', 'aria-label': `${l.titlu} (blocată)` }, '🔒')
+          : h('button', { type: 'button', class: `harta-nod s${l.parcursa ? Math.max(s, 2) : s} ${eAici ? 'aici' : ''}`, 'aria-label': l.titlu }, eAici ? '▶' : l.sarita ? '⏩' : s === 3 || l.parcursa ? '✓' : '★');
         const loc = h('div', { class: 'harta-loc' }, nod, clasa ? null : steleText(h, s));
         loc.style.setProperty('--x', x);
         if (eAici)
@@ -146,7 +179,9 @@ export function hartaEl(h, date, opt = {}) {
             clasa
               ? [h('div', { class: 'muted' }, `${l.stiu} din ${date.elevi.length} copii o știu · ${l.lucreaza} lucrează la ea`),
                  l.aici.length ? h('div', { class: 'nume' }, h('div', { class: 'muted', style: { width: '100%' } }, 'Sunt acum aici:'), l.aici.map((id) => h('span', {}, `${elevi.get(id)?.first_name} ${elevi.get(id)?.last_name?.[0] || ''}.`))) : null]
-              : h('div', { class: 'muted' }, STARE[s], s > 0 && s < 3 && mod === 'elev' ? '. La Provocarea zilei revin întrebări de aici.' : ''),
+              : opt.drum
+                ? infoDrum(l, m)
+                : h('div', { class: 'muted' }, STARE[s], s > 0 && s < 3 && mod === 'elev' ? '. La Provocarea zilei revin întrebări de aici.' : ''),
           );
           loc.append(deschis);
           rand.classList.add('deschis');
