@@ -1,7 +1,7 @@
 // Aplicația pentru familii: contul părintelui, profilurile copiilor, zona părintelui (cu PIN),
 // drumul lecțiilor (deblocate pe rând) și lecțiile propriu-zise.
 import { h } from './ui.js';
-import { avatar } from './avatar.js';
+import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl } from './harta.js';
 
 const app = document.getElementById('app');
@@ -1119,6 +1119,129 @@ async function drumParinte(c) {
 }
 
 // =================================================================== copilul: drumul
+// =================================================================== jocurile
+function jocuriCard(c) {
+  return h('div', { class: 'f-jocuri' },
+    h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🧱'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula')),
+    h('button', { class: 'f-joc garderoba', onclick: () => garderoba(c) }, h('span', { class: 'ic' }, '👕'), h('b', {}, 'Garderoba'), h('small', {}, 'Îmbracă-ți personajul')));
+}
+
+/** Lumea Cuburilor: insula copilului (sau a unui prieten, la vizită), pe tot ecranul. */
+async function lumeEcran(c, altId = null) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă lumea… 🧱')));
+  let d;
+  let L;
+  try {
+    [d, L] = await Promise.all([api(altId ? `/copii/${c.id}/lume/vizita/${altId}` : `/copii/${c.id}/lume`), import('./lume.js')]);
+  } catch (e) {
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
+  }
+  document.querySelector('.lume-ecran')?.remove();
+  const scena = h('div', { class: 'lume-scena' });
+  let lume = null;
+  const iesi = async (unde) => {
+    await lume?.salveazaAcum();
+    lume?.distruge();
+    ecran.remove();
+    document.body.classList.remove('lume-deschisa');
+    unde();
+  };
+  const moduri = h('div', { class: 'lume-moduri' });
+  const deseneazaModuri = () => moduri.replaceChildren(
+    ...[['construieste', '🏗️', 'Construiește'], ['exploreaza', '🚶', 'Explorează']].map(([m, ic, t]) => h('button', { class: lume?.mod === m ? 'ales' : '', onclick: () => (lume.setMod(m), deseneazaModuri()) }, ic, h('span', {}, ` ${t}`))));
+  const mina = h('button', { class: 'lume-btn mina', onclick: () => minaEcran() });
+  const deseneazaMina = () => mina.replaceChildren('⛏️', h('span', {}, ` Mină ${d.mina.azi}/${d.mina.max}`));
+  const dreapta = altId
+    ? h('div', { class: 'lume-dreapta' }, h('button', { class: `lume-btn inima ${d.dat_inima ? 'dat' : ''}`, onclick: async (e) => {
+      try {
+        const r = await api(`/copii/${c.id}/lume/vizita/${altId}/inima`, {});
+        e.currentTarget.classList.add('dat');
+        e.currentTarget.replaceChildren(`❤️ ${r.inimi}`);
+      } catch (er) {
+        lume?.mesaj(er.message);
+      }
+    } }, `${d.dat_inima ? '❤️' : '🤍'} ${d.inimi}`))
+    : h('div', { class: 'lume-dreapta' }, h('button', { class: 'lume-btn', title: 'Vizitează prietenii', onclick: () => prieteniLume() }, '👫'), mina);
+  const sus = h('div', { class: 'lume-sus' },
+    h('button', { class: 'lume-btn', onclick: () => iesi(() => (altId ? lumeEcran(c) : acasa(c))) }, '←'),
+    h('div', { class: 'lume-titlu' }, altId ? `🏝️ Insula lui ${d.gazda.first_name}` : '🧱 Lumea mea', altId ? null : h('small', {}, `❤️ ${d.inimi} de la prieteni`)),
+    moduri, dreapta);
+  const strat = h('div', { class: 'lume-strat' });
+  const ecran = h('div', { class: 'lume-ecran' }, sus, scena, strat);
+  document.body.append(ecran);
+  document.body.classList.add('lume-deschisa');
+  const eu = altId ? d.gazda : d.eu;
+  lume = new L.Lume(scena, {
+    marime: d.marime,
+    blocuri: d.blocuri,
+    tipuri: d.tipuri,
+    inventar: d.inventar,
+    editabil: !altId,
+    avatarSVG: avatarSVG({ gender: eu.gender, level: eu.level, tinuta: eu.tinuta }),
+    salveaza: (b) => api(`/copii/${c.id}/lume`, { blocuri: b }, 'PUT'),
+  });
+  deseneazaModuri();
+  if (!altId) deseneazaMina();
+
+  function inchideStrat() {
+    strat.replaceChildren();
+    strat.classList.remove('deschis');
+  }
+  function prieteniLume() {
+    strat.classList.add('deschis');
+    strat.replaceChildren(h('div', { class: 'lume-panou' },
+      h('h2', {}, '👫 Insulele prietenilor'),
+      d.prieteni.length
+        ? h('div', { class: 'lume-prieteni' }, d.prieteni.map((p) => h('button', { class: 'f-obiect', onclick: () => iesi(() => lumeEcran(c, p.id)) }, avatar(p, 54), h('span', { class: 'n' }, p.first_name), h('span', { class: 'p' }, p.are_lume ? 'Vizitează 🏝️' : 'Încă n-a construit'))))
+        : h('p', { class: 'f-mic' }, 'Încă nu ai prieteni aici. Roagă-ți părinții să adauge un prieten (în zona părinților, la „Prieteni”).'),
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: inchideStrat }, 'Închide'))));
+  }
+  async function minaEcran() {
+    strat.classList.add('deschis');
+    const panou = h('div', { class: 'lume-panou mina' });
+    strat.replaceChildren(panou);
+    const intro = h('p', { class: 'f-mic f-centru' }, `Fiecare răspuns corect îți aduce ${d.mina.pe_raspuns} cuburi. 3 corecte la rând: 🥇 aur! 5 la rând: 💎 diamant!`);
+    async function urmatoarea() {
+      panou.replaceChildren(h('p', { class: 'f-centru' }, '⛏️ Sap…'));
+      let q;
+      try {
+        q = await api(`/copii/${c.id}/lume/intrebare`);
+      } catch (e) {
+        return panou.replaceChildren(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: inchideStrat }, 'Închide')));
+      }
+      if (q.gata) {
+        return panou.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⛏️'), h('h2', {}, 'Mina s-a închis pe azi'), h('p', { class: 'f-sub' }, `Ai săpat ${q.mina.azi} din ${q.mina.max}. Revino mâine pentru cuburi noi!${d.mina.max < 50 ? ' Cu Premium mina are 80 de cuburi pe zi. ⭐' : ''}`)), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: inchideStrat }, '🧱 Construiește')));
+      }
+      const variante = q.choices.map((t, k) => h('button', { class: 'f-varianta', onclick: async () => {
+        variante.forEach((b) => (b.disabled = true));
+        let r;
+        try {
+          r = await api(`/copii/${c.id}/lume/raspuns`, { ales: k });
+        } catch (e) {
+          return panou.firstChild.append(eroare(e.message));
+        }
+        variante[r.corectIndex].classList.add('bine');
+        if (!r.corect) variante[k].classList.add('rau');
+        d.mina = { ...d.mina, ...r.mina };
+        deseneazaMina();
+        lume.setInventar(r.inventar);
+        const L2 = await import('./lume.js');
+        panou.firstChild.append(h('div', { class: `lume-rezultat ${r.corect ? 'bine' : 'rau'}` },
+          r.primit ? h('div', { class: 'premiu' }, h('span', { class: 'mare' }, L2.ICON[r.primit.id] || '🧱'), h('b', {}, `+${r.primit.n} ${r.primit.nume}`), r.serie >= 2 ? h('small', {}, `🔥 ${r.serie} la rând!`) : null)
+            : h('b', {}, r.corect ? 'Corect! 👏' : 'Nu e corect. Încearcă următoarea! 💪'),
+          h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: urmatoarea }, '⛏️ Mai sap'), h('button', { class: 'f-btn alb', onclick: inchideStrat }, '🧱 Construiește'))));
+      } }, t));
+      panou.replaceChildren(h('div', { class: 'lume-mina' },
+        h('div', { class: 'lume-mina-sus' }, h('b', {}, '⛏️ Mina'), h('span', { class: 'f-pill' }, `${d.mina.azi}/${d.mina.max} azi`)),
+        intro,
+        q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null,
+        h('h2', { class: 'f-intrebare' }, q.prompt),
+        h('div', { class: 'f-variante' }, variante)));
+    }
+    urmatoarea();
+  }
+}
+
 // =================================================================== garderoba
 const SLOT_K = { piele: '🙂 Ten', par: '💇 Păr', tricou: '👕 Tricou', cap: '🎩 Cap', fata: '🕶️ Față', spate: '🦋 Spate', efect: '✨ Efecte' };
 async function garderoba(c, slot = 'cap') {
@@ -1229,6 +1352,7 @@ async function acasa(c, mesaj) {
       h('div', { class: 'dreapta' }, timp, h('button', { class: 'btn-mic', title: 'Fișele mele', onclick: () => fiseEcran(c) }, '📝', c.fise_noi ? h('b', { class: 'f-nr' }, c.fise_noi) : null), h('button', { class: 'btn-mic', title: 'Liga și prietenii', onclick: () => comunitate(c) }, '🏆', c.comunitate_noi ? h('b', { class: 'f-nr' }, c.comunitate_noi) : null), h('button', { class: 'btn-mic', title: 'Schimbă profilul', onclick: cineInvata }, '👥'))),
     mesaj || null,
     bannerConcurs(c),
+    jocuriCard(c),
     d.ramas === 0 ? gataPeAzi(c, true) : null,
     card(hartaEl(h, d, {
       mod: 'elev',

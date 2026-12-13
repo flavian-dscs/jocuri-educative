@@ -310,6 +310,13 @@ Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e
   cumpărate din bănuții câștigați la lecțiile noi (5 bănuți pe lecție). Unele obiecte se deblochează la un anumit
   nivel, altele sunt doar în Premium. Ținuta se vede peste tot: pe drum, la prieteni și în ligă. Garderoba se deschide
   atingând avatarul din bara de sus.
+- **Lumea Cuburilor** (3D, în browser, cu three.js din `public/vendor/three`): fiecare copil are o insulă din cuburi
+  (24 × 24, 16 înălțime). Două moduri: „🏗️ Construiește” (macheta văzută de sus: rotești cu degetul, atingi ca să pui
+  sau să sapi) și „🚶 Explorează” (te plimbi pe insulă cu joystick-ul sau W A S D, sari, sapi și pui cuburi la țintă).
+  Cuburile se câștigă la „⛏️ Mină”: întrebări de Mate și Română verificate pe server, 3 cuburi la fiecare răspuns
+  corect, aur la 3 corecte la rând, diamant la 5 (15 răspunsuri pe zi gratuit, 80 cu Premium). Serverul verifică la
+  fiecare salvare că nu ai pus mai multe cuburi decât aveai. Copilul poate vizita insulele prietenilor și le poate lăsa
+  o inimioară pe zi.
 - **Concursul național** (clasele I–IV, Matematică + Română, două ediții pe an): administratorul creează ediția în
   cardul „🏆 Concursul național” (datele calificării, ora semifinalei și a finalei, parteneri și premii). Părintele
   înscrie copilul din zona de părinte (oraș + acord). Calificarea: 10 întrebări pe zi, contează cele mai bune 5 zile

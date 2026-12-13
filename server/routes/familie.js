@@ -491,6 +491,15 @@ router.put('/copii/:id/garderoba/tinuta', (req, res) => {
   res.json({ tinuta: G.imbraca(s, req.body?.tinuta) });
 });
 
+// ---------- Lumea Cuburilor ----------
+const Lu = require('../lume');
+router.get('/copii/:id/lume', (req, res) => res.json(Lu.pentruCopil(copilul(req))));
+router.put('/copii/:id/lume', (req, res) => res.json(Lu.salveaza(copilul(req), req.body?.blocuri)));
+router.get('/copii/:id/lume/intrebare', (req, res) => res.json(Lu.intrebare(copilul(req))));
+router.post('/copii/:id/lume/raspuns', (req, res) => res.json(Lu.raspunde(copilul(req), req.body?.ales)));
+router.get('/copii/:id/lume/vizita/:alt', (req, res) => res.json(Lu.vizita(copilul(req), req.params.alt)));
+router.post('/copii/:id/lume/vizita/:alt/inima', (req, res) => res.json(Lu.inima(copilul(req), req.params.alt)));
+
 // ---------- concursul național ----------
 const raspunsK = (res, r, cod = 200) => (r.eroare ? res.status(r.cod).json({ error: r.eroare }) : res.status(cod).json(r));
 router.get('/copii/:id/concurs', (req, res) => {

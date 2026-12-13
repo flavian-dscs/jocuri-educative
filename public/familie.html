@@ -34,6 +34,58 @@
   .f-btn.alb { background: #fff; color: var(--text); border: 2px solid #e3e7ef; box-shadow: 0 3px 0 #e3e7ef; }
   .f-btn.albastru { background: var(--albastru); box-shadow: 0 4px 0 #1d5fb5; }
   .f-btn.google { background: #fff; color: #1f2937; border: 2px solid #e3e7ef; box-shadow: 0 3px 0 #e3e7ef; display: flex; gap: 10px; align-items: center; justify-content: center; text-decoration: none; }
+  /* jocurile de pe drum */
+  .f-jocuri { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .f-joc { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; text-align: left; border: 0; border-radius: 18px; padding: 12px; font: inherit; color: #fff; cursor: pointer; box-shadow: 0 4px 0 #0002; }
+  .f-joc .ic { grid-row: span 2; font-size: 2rem; }
+  .f-joc b { font-size: 1rem; line-height: 1.1; }
+  .f-joc small { font-size: .78rem; opacity: .9; }
+  .f-joc.lume { background: linear-gradient(135deg, #3fa34d, #2b7a78); }
+  .f-joc.garderoba { background: linear-gradient(135deg, #8b5cf6, #db2777); }
+  /* Lumea Cuburilor */
+  body.lume-deschisa { overflow: hidden; }
+  .lume-ecran { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; background: #9fd8ff; touch-action: none; user-select: none; -webkit-user-select: none; }
+  .lume-sus { display: flex; align-items: center; gap: 8px; padding: 8px 10px; background: #ffffffe6; box-shadow: 0 2px 8px #0002; z-index: 3; }
+  .lume-titlu { font-weight: 900; line-height: 1.1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lume-titlu small { display: block; font-size: .75rem; color: #64748b; font-weight: 700; }
+  .lume-dreapta { margin-left: auto; display: flex; gap: 6px; }
+  .lume-btn { border: 0; background: #f1f3f7; border-radius: 12px; padding: 9px 12px; font: inherit; font-weight: 900; cursor: pointer; white-space: nowrap; }
+  .lume-btn.mina { background: #fde68a; color: #78350f; }
+  .lume-btn.inima.dat { background: #ffe4e6; }
+  .lume-moduri { position: absolute; top: 64px; left: 50%; transform: translateX(-50%); z-index: 3; display: flex; gap: 4px; background: #ffffffd9; padding: 4px; border-radius: 14px; box-shadow: 0 2px 8px #0002; }
+  .lume-moduri button { border: 0; background: transparent; padding: 8px 12px; border-radius: 10px; font: inherit; font-weight: 900; cursor: pointer; white-space: nowrap; }
+  .lume-moduri button.ales { background: #2563eb; color: #fff; }
+  .lume-scena { position: relative; flex: 1; overflow: hidden; }
+  .lume-canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+  .lume-bara { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); display: flex; gap: 6px; max-width: calc(100% - 20px); overflow-x: auto; padding: 6px; background: #1e293bcc; border-radius: 16px; scrollbar-width: none; }
+  .lume-slot { flex: none; width: 52px; height: 58px; display: grid; justify-items: center; align-content: center; gap: 2px; border: 3px solid transparent; background: #ffffff22; border-radius: 12px; color: #fff; font: inherit; cursor: pointer; }
+  .lume-slot.ales { border-color: #fde047; background: #ffffff44; }
+  .lume-slot .ic { font-size: 1.4rem; }
+  .lume-slot .cub { width: 26px; height: 26px; border-radius: 5px; box-shadow: inset -4px -4px 0 #0003, inset 3px 3px 0 #fff4; }
+  .lume-slot small { font-size: .72rem; font-weight: 900; }
+  .lume-gol { color: #fff; font-weight: 800; padding: 8px; white-space: nowrap; }
+  .lume-stare { position: absolute; right: 10px; top: 60px; font-size: .75rem; font-weight: 800; color: #1e293b; opacity: .7; }
+  .lume-mesaj, .lume-ajutor { position: absolute; left: 50%; transform: translateX(-50%); max-width: min(92%, 420px); background: #1e293be6; color: #fff; padding: 10px 14px; border-radius: 14px; font-weight: 700; font-size: .9rem; text-align: center; opacity: 0; transition: opacity .3s; pointer-events: none; }
+  .lume-mesaj { top: 45%; }
+  .lume-ajutor { bottom: 96px; }
+  .lume-mesaj.vizibil, .lume-ajutor.vizibil { opacity: 1; }
+  .lume-cruce { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #fff; font-size: 30px; font-weight: 300; text-shadow: 0 0 3px #000; pointer-events: none; }
+  .lume-joy { position: absolute; left: 18px; bottom: 96px; width: 110px; height: 110px; border-radius: 50%; background: #ffffff40; border: 3px solid #ffffff88; display: grid; place-items: center; touch-action: none; }
+  .lume-joy-b { width: 46px; height: 46px; border-radius: 50%; background: #ffffffd9; box-shadow: 0 2px 6px #0004; pointer-events: none; }
+  .lume-sari { position: absolute; right: 22px; bottom: 110px; width: 70px; height: 70px; border-radius: 50%; background: #ffffffb3; display: grid; place-items: center; font-size: 2rem; font-weight: 900; color: #1e293b; touch-action: none; cursor: pointer; }
+  .lume-strat { position: absolute; inset: 0; z-index: 5; display: none; align-items: center; justify-content: center; background: #0f172a66; padding: 12px; }
+  .lume-strat.deschis { display: flex; }
+  .lume-panou { background: #fff; border-radius: 22px; padding: 18px; width: min(100%, 460px); max-height: 100%; overflow-y: auto; display: grid; gap: 10px; touch-action: pan-y; }
+  .lume-panou h2 { margin: 0; }
+  .lume-mina { display: grid; gap: 10px; }
+  .lume-mina-sus { display: flex; justify-content: space-between; align-items: center; font-size: 1.2rem; }
+  .lume-prieteni { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; }
+  .lume-rezultat { display: grid; gap: 10px; justify-items: center; text-align: center; padding: 10px; border-radius: 16px; }
+  .lume-rezultat.bine { background: #ecfdf3; }
+  .lume-rezultat.rau { background: #fff7ed; }
+  .lume-rezultat .premiu { display: grid; justify-items: center; gap: 2px; }
+  .lume-rezultat .mare { font-size: 2.6rem; animation: f-salt .5s; }
+  @keyframes f-salt { 0% { transform: scale(.3); } 70% { transform: scale(1.2); } 100% { transform: scale(1); } }
   .f-sloturi { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; padding: 4px; background: #f1f3f7; border-radius: 14px; scrollbar-width: none; }
   .f-sloturi button { flex: none; border: 0; background: transparent; padding: 9px 12px; border-radius: 10px; font-weight: 800; white-space: nowrap; }
   .f-sloturi button.ales { background: #fff; box-shadow: 0 1px 4px #0001; }

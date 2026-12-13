@@ -490,6 +490,24 @@ CREATE TABLE IF NOT EXISTS avatar_obiecte (
   PRIMARY KEY (student_id, obiect)
 );
 
+CREATE TABLE IF NOT EXISTS lumi (
+  student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  blocuri    TEXT NOT NULL,
+  inventar   TEXT NOT NULL DEFAULT '{}',
+  inimi      INTEGER NOT NULL DEFAULT 0,
+  serie      INTEGER NOT NULL DEFAULT 0,
+  mina_zi    TEXT,
+  mina_n     INTEGER NOT NULL DEFAULT 0,
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS lume_inimi (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  de_la      INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  zi         TEXT NOT NULL,
+  PRIMARY KEY (student_id, de_la, zi)
+);
+
 CREATE TABLE IF NOT EXISTS push_subs (
   id         INTEGER PRIMARY KEY,
   parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
