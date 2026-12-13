@@ -249,7 +249,16 @@ function familiiCard() {
     if (d.ruleaza) setTimeout(() => disc.isConnected && stare(), 5000);
   }
   stare().catch(() => {});
-  return card('👪 Familii (aplicația pentru acasă)', h('div', {}, body, disc));
+  const push = h('div', { style: { marginTop: '14px' } });
+  api.get('/platform/push').then((k) => {
+    push.replaceChildren(
+      h('b', {}, '📲 Notificări pe telefon'),
+      h('p', { class: 'muted small' }, `${k.telefoane} telefoane abonate. `,
+        k.sursa === 'env' ? 'Cheile sunt puse în Render. Totul e în regulă.' : 'Cheile au fost create de server. Copiază-le în Render (Environment), altfel la o bază de date nouă telefoanele trebuie să se aboneze din nou:'),
+      k.privateKey ? h('pre', { class: 'small', style: { whiteSpace: 'pre-wrap', wordBreak: 'break-all', background: 'var(--bg-soft, #f4f6f8)', padding: '8px', borderRadius: '8px' } }, `VAPID_PUBLIC_KEY=${k.publicKey}\nVAPID_PRIVATE_KEY=${k.privateKey}`) : null,
+    );
+  }).catch(() => {});
+  return card('👪 Familii (aplicația pentru acasă)', h('div', {}, body, disc, push));
 }
 
 export async function orgs() {

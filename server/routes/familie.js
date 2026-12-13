@@ -9,6 +9,7 @@ const { str, int, oneOf } = require('../validate');
 const answers = require('../answers');
 const F = require('../familie');
 const N = require('../notificari');
+const P = require('../push');
 const { className } = require('../domain');
 
 const COOKIE = 'je_familie';
@@ -183,15 +184,16 @@ function copilOut(s) {
     grade: F.gradeOf(s),
     clasa: cls ? `${className(cls)} · ${one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || ''}` : null,
     ramas: F.ramas(s.id),
+    memento_ora: s.memento_ora ?? null,
     fise_noi: one('SELECT COUNT(*) AS n FROM fise_familie WHERE student_id = ? AND done_at IS NULL', s.id).n,
   };
 }
 router.get('/eu', (req, res) => {
   if (!req.parinte) return res.json({ parinte: null, google: googleConfigurat() });
   const p = req.parinte;
-  const copii = all('SELECT s.* FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id);
+  const copii = all('SELECT s.*, f.memento_ora FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1 ORDER BY f.created_at', p.id);
   res.json({
-    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref },
+    parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id) },
     necitite: N.necitite(p.id),
     zona: zonaDeschisa(p),
     copii: copii.map(copilOut),
@@ -362,8 +364,34 @@ router.post('/notificari/citite', (req, res) => {
 });
 router.put('/setari', (req, res) => {
   const p = zonaParinte(req);
-  run('UPDATE parents SET email_pref = ? WHERE id = ?', oneOf(req.body?.email_pref, 'Emailurile', N.PREFERINTE), p.id);
+  if (req.body?.email_pref !== undefined) run('UPDATE parents SET email_pref = ? WHERE id = ?', oneOf(req.body.email_pref, 'Emailurile', N.PREFERINTE), p.id);
+  if (req.body?.push_lectii !== undefined) run('UPDATE parents SET push_lectii = ? WHERE id = ?', req.body.push_lectii ? 1 : 0, p.id);
   res.json({ ok: true });
+});
+
+// ---------- notificările pe telefon ----------
+router.get('/push/cheie', (_req, res) => res.json({ cheie: P.chei().publicKey }));
+router.post('/push/abonare', (req, res) => {
+  const p = cont(req);
+  if (!P.aboneaza(p.id, req.body?.abonament)) throw new HttpError(400, 'Telefonul nu a trimis un abonament valid.');
+  res.status(201).json({ ok: true, telefoane: P.abonamente(p.id) });
+});
+router.post('/push/dezabonare', (req, res) => {
+  const p = cont(req);
+  P.dezaboneaza(p.id, req.body?.endpoint);
+  res.json({ ok: true, telefoane: P.abonamente(p.id) });
+});
+router.post('/push/test', async (req, res) => {
+  const p = zonaParinte(req);
+  const n = await P.laParinte(p.id, { title: '🦉 Merge!', body: 'Așa vor arăta notificările de la Jocuri educative.', tag: 'test' });
+  res.json({ trimise: n });
+});
+router.put('/copii/:id/memento', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req);
+  const ora = req.body?.ora == null || req.body.ora === '' ? null : int(req.body.ora, 'Ora', { min: 7, max: 21 });
+  run('UPDATE family_children SET memento_ora = ?, memento_la = NULL WHERE parent_id = ? AND student_id = ?', ora, p.id, s.id);
+  res.json({ ok: true, memento_ora: ora });
 });
 
 module.exports = { router };

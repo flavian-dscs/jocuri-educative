@@ -347,6 +347,19 @@ CREATE TABLE IF NOT EXISTS fise_familie (
   created_at TEXT NOT NULL DEFAULT (datetime('now')),
   UNIQUE (student_id, lesson)
 );
+-- notificările pe telefon (Web Push) și setările păstrate de server (de ex. cheile VAPID)
+CREATE TABLE IF NOT EXISTS push_subs (
+  id         INTEGER PRIMARY KEY,
+  parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+  endpoint   TEXT NOT NULL UNIQUE,
+  p256dh     TEXT NOT NULL,
+  auth       TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE TABLE IF NOT EXISTS config (
+  k TEXT PRIMARY KEY,
+  v TEXT NOT NULL
+);
 CREATE INDEX IF NOT EXISTS idx_classes_org ON classes(org_id);
 CREATE INDEX IF NOT EXISTS idx_students_class ON students(class_id);
 CREATE INDEX IF NOT EXISTS idx_students_org ON students(org_id);
@@ -396,6 +409,8 @@ function open(file = DB_FILE) {
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_zi ON students(zi_token)');
   if (!coloane('organizations').includes('zi_clasament')) db.exec('ALTER TABLE organizations ADD COLUMN zi_clasament INTEGER NOT NULL DEFAULT 1');
   for (const [c, def] of [['email_pref', "TEXT NOT NULL DEFAULT 'seara'"], ['rezumat_la', 'TEXT']]) if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);
+  if (!coloane('parents').includes('push_lectii')) db.exec('ALTER TABLE parents ADD COLUMN push_lectii INTEGER NOT NULL DEFAULT 1');
+  for (const [c, def] of [['memento_ora', 'INTEGER'], ['memento_la', 'TEXT']]) if (!coloane('family_children').includes(c)) db.exec(`ALTER TABLE family_children ADD COLUMN ${c} ${def}`);
   if (!coloane('students').includes('grade')) db.exec('ALTER TABLE students ADD COLUMN grade INTEGER'); // copiii din aplicația pentru familii, fără clasă
   const hr = coloane('homework_results');
   if (!hr.includes('choices')) db.exec('ALTER TABLE homework_results ADD COLUMN choices TEXT');

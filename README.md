@@ -281,6 +281,14 @@ Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e
   Variabile: `BREVO_API_KEY`, `EMAIL_FROM` (adresa verificată în Brevo), opțional `EMAIL_NUME`.
 - **Fișe**: după prima parcurgere a unei lecții, copilul primește o fișă (6 exerciții), pe tabletă sau tipărită
   (cu răspunsurile pentru părinte jos). Premium: toate. Gratuit: o fișă pe săptămână, după 5 zile de învățat la rând.
+- **Aplicație pe telefon** (PWA, `/familie`): se instalează din browser (Android: butonul „Instalează aplicația”;
+  iPhone: Partajează → „Adaugă pe ecranul principal”). Fără internet, drumul deja văzut rămâne pe telefon, iar
+  lecțiile terminate se trimit singure când revine conexiunea.
+- **Notificări pe telefon** (Web Push): părintele le pornește din zona lui; primește o notificare când copilul termină
+  o lecție sau o fișă (se poate opri) și poate alege, pentru fiecare copil, un memento zilnic (15:00–20:00), trimis
+  doar dacă în ziua aceea copilul n-a învățat încă. Pe iPhone merg doar cu aplicația instalată (iOS 16.4+).
+  Cheile: `VAPID_PUBLIC_KEY` și `VAPID_PRIVATE_KEY`. Dacă lipsesc, serverul le creează singur și le arată
+  administratorului în panou (cardul „Familii”), ca să fie copiate în Render.
 
 Intrarea cu Google se activează cu variabilele `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` și `PUBLIC_URL`
 (de ex. `https://jocuri.dscs.ro`); adresa de întoarcere din Google Cloud este `PUBLIC_URL/api/familie/google/callback`.

@@ -32,7 +32,98 @@ async function api(url, body, method) {
 }
 const eroare = (m) => h('div', { class: 'f-eroare' }, m);
 
+// =================================================================== aplicația pe telefon
+// instalarea: Android/Chrome ne dă un eveniment; pe iPhone se adaugă din meniul Share
+let promptInstalare = null;
+const instalata = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const ios = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  promptInstalare = e;
+  document.querySelectorAll('.f-instaleaza').forEach((x) => x.replaceWith(bannerInstalare()));
+});
+window.addEventListener('appinstalled', () => {
+  promptInstalare = null;
+  document.querySelectorAll('.f-instaleaza').forEach((x) => x.remove());
+});
+function bannerInstalare() {
+  if (instalata() || localStorage.getItem('je_fara_instalare')) return h('div', { class: 'f-instaleaza', hidden: true });
+  const ascunde = h('button', { class: 'f-x', title: 'Nu acum', onclick: (e) => (localStorage.setItem('je_fara_instalare', '1'), e.target.closest('.f-instaleaza').remove()) }, '×');
+  if (promptInstalare)
+    return h('div', { class: 'f-instaleaza' }, h('img', { src: '/img/icon-192.png', alt: '' }), h('div', {}, h('b', {}, 'Pune aplicația pe telefon'), h('small', {}, 'Se deschide dintr-o atingere, ca orice aplicație.')),
+      h('button', { class: 'f-btn', onclick: async () => {
+        const e = promptInstalare;
+        promptInstalare = null;
+        await e.prompt();
+        await e.userChoice.catch(() => {});
+        document.querySelectorAll('.f-instaleaza').forEach((x) => x.remove());
+      } }, '📲 Instalează aplicația'), ascunde);
+  if (ios())
+    return h('div', { class: 'f-instaleaza' }, h('img', { src: '/img/icon-192.png', alt: '' }), h('div', {}, h('b', {}, 'Pune aplicația pe iPhone'), h('small', {}, 'Apasă butonul Partajează ', h('span', { class: 'f-share' }, '⬆️'), ' din Safari, apoi „Adaugă pe ecranul principal”.')), ascunde);
+  return h('div', { class: 'f-instaleaza', hidden: true });
+}
+
+// notificările: cerem voie, abonăm telefonul la server
+const pushPosibil = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+const b64 = (s) => Uint8Array.from(atob((s + '='.repeat((4 - (s.length % 4)) % 4)).replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
+async function abonamentTelefon() {
+  if (!pushPosibil()) return null;
+  const reg = await navigator.serviceWorker.ready;
+  return reg.pushManager.getSubscription();
+}
+async function activeazaNotificari() {
+  if (Notification.permission === 'denied') throw new Error('Notificările sunt blocate pentru acest site. Le poți porni din setările telefonului (Notificări → browserul sau aplicația).');
+  const voie = await Notification.requestPermission();
+  if (voie !== 'granted') throw new Error('Nu ai dat voie pentru notificări.');
+  const { cheie } = await api('/push/cheie');
+  const reg = await navigator.serviceWorker.ready;
+  const sub = (await reg.pushManager.getSubscription()) || (await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64(cheie) }));
+  await api('/push/abonare', { abonament: sub.toJSON() });
+}
+async function opresteNotificari() {
+  const sub = await abonamentTelefon();
+  if (sub) {
+    await api('/push/dezabonare', { endpoint: sub.endpoint }).catch(() => {});
+    await sub.unsubscribe().catch(() => {});
+  }
+}
+
+// fără internet: drumul ultima dată văzut rămâne pe telefon, iar lecțiile terminate se trimit când revine conexiunea
+const COADA = 'je_coada_lectii';
+const coada = () => JSON.parse(localStorage.getItem(COADA) || '[]');
+const puneInCoada = (x) => localStorage.setItem(COADA, JSON.stringify([...coada(), x].slice(-20)));
+async function trimiteCoada() {
+  const lista = coada();
+  if (!lista.length || !navigator.onLine) return 0;
+  const ramase = [];
+  let trimise = 0;
+  for (const x of lista) {
+    try {
+      await api(x.url, x.body);
+      trimise++;
+    } catch (e) {
+      if (!e.status) ramase.push(x); // tot fără internet; erorile serverului (ex. lecție deja salvată) nu le mai reîncercăm
+    }
+  }
+  localStorage.setItem(COADA, JSON.stringify(ramase));
+  return trimise;
+}
+window.addEventListener('online', () => trimiteCoada());
+async function drumul(c) {
+  try {
+    const d = await api(`/copii/${c.id}/drum`);
+    localStorage.setItem(`je_drum_${c.id}`, JSON.stringify(d));
+    return d;
+  } catch (e) {
+    const vechi = !e.status && localStorage.getItem(`je_drum_${c.id}`);
+    if (vechi) return { ...JSON.parse(vechi), offline: true };
+    throw e;
+  }
+}
+
 async function porneste() {
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
+  trimiteCoada().catch(() => {});
   try {
     EU = await api('/eu');
   } catch (e) {
@@ -82,6 +173,7 @@ function intrare(tab = 'nou') {
 // =================================================================== cine învață azi?
 function cineInvata() {
   pagina(
+    bannerInstalare(),
     card(
       h('h1', {}, 'Cine învață azi?'),
       h('div', { class: 'f-profiluri' },
@@ -225,9 +317,13 @@ async function zonaParinte(mesajSus) {
       optiune('seara', 'Un singur email seara (recomandat)', 'la ora 19, cu tot ce a făcut copilul în ziua aceea'),
       optiune('niciodata', 'Fără emailuri', 'doar în aplicație')));
 
+  const cardTelefon = card(h('h2', {}, '📲 Notificări pe telefon'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
+  telefon(cardTelefon);
+
   pagina(
     h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, '👪 Zona părintelui', h('small', {}, p.email)), h('div', { class: 'dreapta' }, h('button', { class: 'f-btn', onclick: inchideZona }, 'Gata ✓'))),
     sus,
+    bannerInstalare(),
     cardNotif,
     card(
       h('h2', {}, '⭐ Planul tău'),
@@ -237,10 +333,71 @@ async function zonaParinte(mesajSus) {
     ),
     card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-mic' }, 'Adaugă primul copil.'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
       h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala),
+    cardTelefon,
     cardEmail,
     cardPin,
     card(h('h2', {}, '⚙️ Contul'), h('p', { class: 'f-mic' }, p.name ? `${p.name} · ` : '', p.email), h('button', { class: 'f-btn alb', onclick: iesi }, 'Ieși din cont')),
   );
+}
+
+/** Cardul „Notificări pe telefon”: pornirea pe acest telefon, mesaje după lecții și mementoul zilnic al copiilor. */
+async function telefon(el) {
+  const p = EU.parinte;
+  const mesaj = h('div', {});
+  const arata = (k) => el.replaceChildren(h('h2', {}, '📲 Notificări pe telefon'), mesaj, ...k);
+  const greseala = (e) => mesaj.replaceChildren(eroare(e.message));
+  if (!pushPosibil()) {
+    return arata([h('p', { class: 'f-mic' }, ios() && !instalata()
+      ? 'Pe iPhone, notificările merg doar după ce pui aplicația pe ecranul principal (Partajează ⬆️ → „Adaugă pe ecranul principal”), cu iOS 16.4 sau mai nou. Apoi deschide aplicația de acolo și revino aici.'
+      : 'Browserul acesta nu poate primi notificări. Încearcă din Chrome (Android) sau din aplicația instalată pe iPhone.')]);
+  }
+  const sub = await abonamentTelefon().catch(() => null);
+  const activ = !!sub && Notification.permission === 'granted';
+  if (sub && activ) api('/push/abonare', { abonament: sub.toJSON() }).catch(() => {}); // ținem abonamentul la zi
+  const comuta = h('label', { class: 'f-comutator' }, h('input', { type: 'checkbox', checked: p.push_lectii, onchange: async (e) => {
+    try {
+      await api('/setari', { push_lectii: e.target.checked }, 'PUT');
+      p.push_lectii = e.target.checked;
+    } catch (err) {
+      greseala(err);
+    }
+  } }), h('span', {}, 'Când copilul termină o lecție sau o fișă', h('small', {}, 'cu stelele primite; ce puteți discuta găsiți la „Mesaje”')));
+  const ore = [null, 15, 16, 17, 18, 19, 20];
+  const mementouri = EU.copii.map((c) => h('label', { class: 'f-memento' }, avatar(c, 34), h('span', {}, c.first_name),
+    h('select', { onchange: async (e) => {
+      try {
+        const r = await api(`/copii/${c.id}/memento`, { ora: e.target.value || null }, 'PUT');
+        c.memento_ora = r.memento_ora;
+        mesaj.replaceChildren(h('div', { class: 'f-ok' }, r.memento_ora == null ? `Mementoul pentru ${c.first_name} e oprit.` : `${c.first_name} primește un memento la ${r.memento_ora}:00, doar în zilele în care n-a învățat încă.`));
+      } catch (err) {
+        greseala(err);
+      }
+    } }, ore.map((o) => h('option', { value: o ?? '', selected: (c.memento_ora ?? null) === o }, o == null ? 'Fără memento' : `la ${o}:00`)))));
+  arata([
+    activ
+      ? h('div', { class: 'f-plan' }, h('b', {}, '✅ Pornite pe acest telefon'), h('span', { class: 'f-mic' }, `${p.telefoane > 1 ? `Primești notificări pe ${p.telefoane} dispozitive. ` : ''}`),
+          h('div', { class: 'f-rand-btn' },
+            h('button', { class: 'btn-mic', onclick: async () => { try { const r = await api('/push/test', {}); mesaj.replaceChildren(h('div', { class: 'f-ok' }, r.trimise ? 'Am trimis o notificare de probă. Ar trebui să apară în câteva secunde.' : 'Nu am putut trimite. Încearcă să oprești și să pornești din nou.')); } catch (e) { greseala(e); } } }, '🔔 Trimite una de probă'),
+            h('button', { class: 'btn-mic', onclick: async () => (await opresteNotificari(), telefon(el)) }, 'Oprește pe acest telefon')))
+      : h('div', {}, h('p', { class: 'f-mic' }, 'Pornește notificările ca să afli imediat când copilul termină o lecție și ca el să primească un memento prietenos în zilele în care uită.'),
+          h('button', { class: 'f-btn', onclick: async (e) => {
+            e.target.disabled = true;
+            try {
+              await activeazaNotificari();
+              EU.parinte.telefoane = (EU.parinte.telefoane || 0) + 1;
+              await telefon(el);
+              mesaj.replaceChildren(h('div', { class: 'f-ok' }, 'Gata! Notificările sunt pornite pe acest telefon.'));
+            } catch (err) {
+              e.target.disabled = false;
+              greseala(err);
+            }
+          } }, '🔔 Pornește notificările')),
+    h('h3', { class: 'f-h3' }, 'Ce primești'),
+    comuta,
+    EU.copii.length ? h('h3', { class: 'f-h3' }, '⏰ Memento zilnic pentru copii') : null,
+    EU.copii.length ? h('p', { class: 'f-mic' }, 'Un mesaj scurt pe acest telefon („🦉 Ana, e timpul pentru o lecție!”), doar dacă în ziua aceea copilul n-a învățat încă. Îi ajută să-și păstreze seria de zile.') : null,
+    ...mementouri,
+  ]);
 }
 
 /** Mesajele pentru părinte: după fiecare lecție, cu ce să discute acasă. */
@@ -327,10 +484,11 @@ async function acasa(c, mesaj) {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
   let d;
   try {
-    d = await api(`/copii/${c.id}/drum`);
+    d = await drumul(c);
   } catch (e) {
     return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: cineInvata }, '← Înapoi'))));
   }
+  if (d.offline) mesaj = h('div', {}, h('div', { class: 'f-ok galben' }, '📴 Fără internet acum. Poți face lecțiile deja deschise; rezultatele se trimit singure când revine conexiunea.'), mesaj || null);
   c.level = d.elev.level;
   api(`/copii/${c.id}/fise`).then((f) => {
     const n = f.fise.filter((x) => !x.facuta && x.deschisa).length;
@@ -468,6 +626,13 @@ async function lectie(c, l, m) {
     try {
       r = await api(`/copii/${c.id}/lectie/${encodeURIComponent(l.id)}/gata`, { answers: raspunsuri, sec });
     } catch (e) {
+      if (!e.status) {
+        puneInCoada({ url: `/copii/${c.id}/lectie/${encodeURIComponent(l.id)}/gata`, body: { answers: raspunsuri, sec } });
+        const bune = raspunsuri.filter((x) => x.correct).length;
+        return pagina(card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '📴'), h('h1', {}, `${bune} din ${raspunsuri.length} corecte!`),
+          h('p', { class: 'f-sub' }, 'Nu e internet acum, dar am păstrat rezultatul pe telefon. Îl trimitem singuri când revine conexiunea, iar atunci se deschide și lecția următoare.'),
+          h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => acasa(c) }, '🗺️ Drumul')))));
+      }
       return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => trimite(raspunsuri, sec) }, 'Încearcă din nou'))));
     }
     rezultatLectie(c, l, m, r);

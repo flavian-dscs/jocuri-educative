@@ -372,4 +372,12 @@ router.post('/discutii/genereaza', (req, res) => {
   res.json(D.stareLot());
 });
 
+// notificările pe telefon: cheile VAPID (dacă nu sunt în Render, le arătăm ca să fie copiate acolo)
+router.get('/push', (_req, res) => {
+  const P = require('../push');
+  const k = P.chei();
+  const { one } = require('../db');
+  res.json({ sursa: k.sursa, publicKey: k.publicKey, privateKey: k.sursa === 'baza' ? k.privateKey : null, telefoane: one('SELECT COUNT(*) AS n FROM push_subs').n });
+});
+
 module.exports = router;
