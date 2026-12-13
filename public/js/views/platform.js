@@ -258,7 +258,29 @@ function familiiCard() {
       k.privateKey ? h('pre', { class: 'small', style: { whiteSpace: 'pre-wrap', wordBreak: 'break-all', background: 'var(--bg-soft, #f4f6f8)', padding: '8px', borderRadius: '8px' } }, `VAPID_PUBLIC_KEY=${k.publicKey}\nVAPID_PRIVATE_KEY=${k.privateKey}`) : null,
     );
   }).catch(() => {});
-  return card('👪 Familii (aplicația pentru acasă)', h('div', {}, body, disc, push));
+  const rap = h('div', { style: { marginTop: '14px' } });
+  async function raportari() {
+    const { raportari } = await api.get('/platform/raportari');
+    const deschise = raportari.filter((r) => r.stare === 'deschisa');
+    const decide = async (r, decizie) => {
+      await api.post(`/platform/raportari/${r.id}`, { decizie });
+      toast(decizie === 'opreste' ? 'Prietenia a fost încheiată.' : 'Chatul a fost redeschis.');
+      raportari();
+    };
+    rap.replaceChildren(
+      h('b', {}, `🚩 Mesaje raportate în chat${deschise.length ? ` (${deschise.length} de verificat)` : ''}`),
+      deschise.length
+        ? h('div', {}, deschise.map((r) => h('div', { style: { border: '1px solid var(--border, #e2e8f0)', borderRadius: '10px', padding: '10px', marginTop: '8px' } },
+          h('div', {}, h('b', {}, r.raportor), ' a raportat mesajul lui ', h('b', {}, r.autor), `: „${r.text}”`),
+          h('div', { class: 'muted small', style: { margin: '6px 0' } }, r.context.map((m) => h('div', {}, `${m.de}: ${m.text}${m.blocat ? ' (oprit de filtru)' : ''}`))),
+          h('div', { class: 'actions' },
+            h('button', { class: 'btn btn-sm', onclick: () => decide(r, 'redeschide') }, 'E în regulă, redeschide chatul'),
+            h('button', { class: 'btn btn-sm', onclick: () => confirm('Încheiați prietenia dintre cei doi copii?') && decide(r, 'opreste') }, 'Încheie prietenia')))))
+        : h('p', { class: 'muted small' }, 'Nicio raportare de verificat.'),
+    );
+  }
+  raportari().catch(() => {});
+  return card('👪 Familii (aplicația pentru acasă)', h('div', {}, body, disc, push, rap));
 }
 
 export async function orgs() {

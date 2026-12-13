@@ -335,6 +335,8 @@ async function zonaParinte(mesajSus) {
       optiune('niciodata', 'Fără emailuri', 'doar în aplicație')));
 
   const cardPrieteni = card(h('h2', {}, '👫 Prietenii copiilor'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
+  const cardChat = card(h('h2', {}, '💬 Chatul copiilor'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
+  if (EU.copii.length) chatParinte(cardChat);
   if (EU.copii.length) prieteniParinte(cardPrieteni);
   const cardTelefon = card(h('h2', {}, '📲 Notificări pe telefon'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
   telefon(cardTelefon);
@@ -348,6 +350,7 @@ async function zonaParinte(mesajSus) {
     card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-mic' }, 'Adaugă primul copil.'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
       h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala),
     EU.copii.length ? cardPrieteni : null,
+    EU.copii.length ? cardChat : null,
     cardTelefon,
     cardEmail,
     cardPin,
@@ -428,7 +431,7 @@ async function comunitate(c, tab = 'liga') {
     h('div', { class: 'dreapta' }, mic(c, 40)));
   const tabs = h('div', { class: 'f-tab' },
     h('button', { class: tab === 'liga' ? 'ales' : '', onclick: () => comunitate(c, 'liga') }, `${L.icon} Liga`),
-    h('button', { class: tab === 'prieteni' ? 'ales' : '', onclick: () => comunitate(c, 'prieteni') }, '👫 Prieteni', d.reactii_noi ? h('b', { class: 'f-nr' }, d.reactii_noi) : null));
+    h('button', { class: tab === 'prieteni' ? 'ales' : '', onclick: () => comunitate(c, 'prieteni') }, '👫 Prieteni', d.reactii_noi + (d.mesaje_noi || 0) ? h('b', { class: 'f-nr' }, d.reactii_noi + (d.mesaje_noi || 0)) : null));
 
   // rezultatul săptămânii trecute
   let trecut = null;
@@ -480,6 +483,7 @@ async function comunitate(c, tab = 'liga') {
           x.reactie_azi
             ? h('small', { class: 'f-trimis' }, '✓ I-ai trimis o reacție azi')
             : h('div', { class: 'f-reactii' }, Object.entries(d.reactii).map(([tip, text]) => h('button', { title: text, onclick: () => api(`/copii/${c.id}/reactie`, { spre: x.id, tip }).then(() => comunitate(c, 'prieteni'), greseala) }, text.split(' ')[0])))),
+        h('button', { class: 'btn-mic', title: `Chat cu ${x.first_name}`, onclick: () => chat(c, x) }, '💬', x.mesaje_noi ? h('b', { class: 'f-nr' }, x.mesaje_noi) : null),
         activa ? null : h('button', { class: `btn-mic ${d.premium ? '' : 'blocat'}`, title: d.premium ? 'Provoacă la lecții' : 'Provocările sunt în Premium', onclick: () => (d.premium ? api(`/copii/${c.id}/provocare`, { spre: x.id }).then(() => comunitate(c, 'prieteni'), greseala) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, '⭐ Provocările sunt în Premium. Roagă-ți părintele să încerce Premium!'))) }, d.premium ? '⚔️' : '⚔️⭐'));
     });
     return [
@@ -492,6 +496,138 @@ async function comunitate(c, tab = 'liga') {
     ];
   };
   pagina(sus, trecut, card(tabs, mesaj, h('div', { style: { marginTop: '12px' } }, tab === 'liga' ? liga() : prieteni())));
+}
+
+// =================================================================== chatul
+const oraMesaj = (t) => new Date(t.replace(' ', 'T') + 'Z').toLocaleTimeString('ro-RO', { hour: '2-digit', minute: '2-digit' });
+const ziMesaj = (t) => new Date(t.replace(' ', 'T') + 'Z').toLocaleDateString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long' });
+function bule(mesaje, { numeEu, numeEl, onRaport, parinte = false }) {
+  let zi = '';
+  const out = [];
+  for (const m of mesaje) {
+    const z = ziMesaj(m.cand);
+    if (z !== zi) out.push(h('div', { class: 'f-chat-zi' }, (zi = z)));
+    out.push(h('div', { class: `f-bula ${m.al_meu ? 'eu' : 'el'} ${m.blocat ? 'blocat' : ''}` },
+      parinte ? h('small', { class: 'cine' }, m.al_meu ? numeEu : numeEl) : null,
+      h('span', { class: 't' }, m.text),
+      h('small', { class: 'cand' }, oraMesaj(m.cand),
+        m.blocat ? (parinte ? ` · 🚫 oprit de filtru (${m.motiv})` : ' · 🚫 nu a fost trimis') : '',
+        m.raportat ? ' · 🚩 raportat' : ''),
+      !m.al_meu && !m.raportat && onRaport ? h('button', { class: 'f-raport', title: 'Raportează mesajul', onclick: () => onRaport(m) }, '🚩') : null));
+  }
+  return out;
+}
+
+/** Ecranul de chat al copilului cu un prieten. */
+async function chat(c, x) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  let d;
+  const lista = h('div', { class: 'f-chat-lista' });
+  const jos = h('div', { class: 'f-chat-jos' });
+  const mesaj = h('div', {});
+  const greseala = (e) => mesaj.replaceChildren(eroare(e.message));
+  const raporteaza = async (m) => {
+    if (!confirm(`Raportezi mesajul „${m.text}”?\n\nChatul cu ${x.first_name} se oprește, iar părinții voștri află. Un adult îl verifică.`)) return;
+    try {
+      await api(`/copii/${c.id}/chat/${x.id}/raporteaza`, { mesaj: m.id });
+      mesaj.replaceChildren(h('div', { class: 'f-ok' }, 'Mulțumim că ne-ai spus! Un adult verifică mesajul. 💛'));
+      await incarca();
+    } catch (e) {
+      greseala(e);
+    }
+  };
+  const trimite = async (body, dupa) => {
+    try {
+      await api(`/copii/${c.id}/chat/${x.id}`, body);
+      mesaj.replaceChildren();
+      dupa?.();
+    } catch (e) {
+      greseala(e);
+    }
+    await incarca();
+  };
+  const compune = () => {
+    if (!d.poate) return h('div', { class: `f-chat-inchis ${d.motiv === 'premium' ? 'premium' : ''}` }, d.text);
+    const fraze = h('div', { class: 'f-fraze' }, d.fraze.map((f, i) => h('button', { onclick: () => trimite({ fraza: i }) }, f)));
+    const emoji = h('div', { class: 'f-emoji' }, d.emoji.map((e) => h('button', { onclick: () => trimite({ emoji: e }) }, e)));
+    if (d.mod !== 'text') return h('div', {}, fraze, emoji);
+    const intrare = h('input', { maxLength: d.max, placeholder: `Scrie-i lui ${x.first_name}…`, enterKeyHint: 'send', autocomplete: 'off' });
+    const f = h('form', { class: 'f-chat-form' }, intrare, h('button', { class: 'f-btn', type: 'submit' }, '➤'));
+    f.onsubmit = (ev) => {
+      ev.preventDefault();
+      if (intrare.value.trim()) trimite({ text: intrare.value }, () => (intrare.value = ''));
+    };
+    return h('div', {}, fraze, emoji, f, h('p', { class: 'f-mic f-centru' }, '🛡️ Fără linkuri, numere de telefon, adrese sau cuvinte urâte. Părinții pot citi conversația.'));
+  };
+  let ultim = '';
+  async function incarca(prima = false) {
+    try {
+      d = await api(`/copii/${c.id}/chat/${x.id}`);
+    } catch (e) {
+      return greseala(e);
+    }
+    const semn = JSON.stringify([d.mesaje.map((m) => [m.id, m.raportat]), d.poate, d.motiv]);
+    if (semn === ultim && !prima) return;
+    const schimbatJos = prima || JSON.parse(ultim || '[0,0,0]')[1] !== d.poate;
+    ultim = semn;
+    lista.replaceChildren(...(d.mesaje.length ? bule(d.mesaje, { onRaport: raporteaza }) : [h('p', { class: 'f-mic f-centru' }, `Spune-i ceva frumos lui ${x.first_name}! 👋`)]));
+    if (schimbatJos) jos.replaceChildren(compune());
+    lista.scrollTop = lista.scrollHeight;
+  }
+  pagina(
+    h('div', { class: 'f-bara' },
+      h('button', { class: 'btn-mic', onclick: () => comunitate(c, 'prieteni') }, '←'),
+      mic(x, 40),
+      h('div', { class: 'nume' }, x.first_name, h('small', {}, `Nivelul ${x.level}`))),
+    card(lista, mesaj, jos),
+  );
+  await incarca(true);
+  const t = setInterval(() => (lista.isConnected ? incarca() : clearInterval(t)), 5000);
+}
+
+/** Zona părintelui: pornește/oprește chatul și citește toate conversațiile copiilor. */
+async function chatParinte(el) {
+  let d;
+  try {
+    d = await api('/chat');
+  } catch (e) {
+    return el.replaceChildren(h('h2', {}, '💬 Chatul copiilor'), eroare(e.message));
+  }
+  const copil = (c) => {
+    const comuta = h('label', { class: 'f-comutator' }, h('input', { type: 'checkbox', checked: !c.chat_oprit, onchange: async (e) => {
+      try {
+        await api(`/chat/${c.id}`, { oprit: !e.target.checked }, 'PUT');
+      } catch (err) {
+        e.target.checked = !e.target.checked;
+        alert(err.message);
+      }
+    } }), h('span', {}, `${c.first_name} poate folosi chatul`, h('small', {}, c.mod === 'text' ? 'Clasele III–IV: fraze gata făcute, emoji și text scurt (filtrat).' : 'Clasele I–II: doar fraze gata făcute și emoji.')));
+    const conv = c.conversatii.map((v) => {
+      const corp = h('div', { class: 'f-chat-lista parinte', hidden: true });
+      return h('div', { class: 'f-conv' },
+        h('button', { class: 'f-conv-cap', onclick: async () => {
+          corp.hidden = !corp.hidden;
+          if (!corp.hidden && !corp.childElementCount) {
+            try {
+              const m = await api(`/chat/${c.id}/${v.prieten.id}`);
+              corp.replaceChildren(...bule(m.mesaje, { numeEu: c.first_name, numeEl: v.prieten.first_name, parinte: true }));
+            } catch (e) {
+              corp.replaceChildren(eroare(e.message));
+            }
+          }
+        } },
+          mic(v.prieten, 34),
+          h('span', { class: 't' }, h('b', {}, `${c.first_name} și ${v.prieten.first_name}`), h('small', {}, `${v.total} mesaje${v.blocate ? ` · 🚫 ${v.blocate} oprite de filtru` : ''}${v.raportat ? ' · 🚩 raportat, chat oprit' : ''} · ultimul: ${v.ultim.al_lui ? '' : `${v.prieten.first_name}: `}„${v.ultim.text.slice(0, 40)}”`)),
+          h('span', {}, '▾')),
+        corp);
+    });
+    return h('div', { class: 'f-prieteni-copil' }, h('div', { class: 'f-copil-cap' }, mic(c, 40), h('b', {}, c.first_name)), comuta, conv.length ? conv : h('p', { class: 'f-mic' }, 'Nicio conversație încă.'));
+  };
+  el.replaceChildren(
+    h('h2', {}, '💬 Chatul copiilor'),
+    h('p', { class: 'f-mic' }, `Copiii pot vorbi doar cu prietenii aprobați, între ${d.ore.de_la}:00 și ${d.ore.pana_la}:00 (Premium). Linkurile, numerele, adresele, numele altor aplicații și cuvintele urâte sunt oprite, iar dumneavoastră sunteți anunțat. Aici puteți citi tot.`),
+    ...d.copii.map(copil),
+  );
 }
 
 // =================================================================== Premium

@@ -235,6 +235,7 @@ function pentruCopil(s, { premium }) {
     ? clasament(eu.grupa).map((m, i) => ({ loc: i + 1, xp: m.xp, eu: m.student_id === s.id, ...public_({ id: m.student_id, first_name: m.first_name, last_name: m.last_name, gender: m.gender, xp: m.xp_total }) }))
     : [];
   const lista = prieteni(s.id);
+  const noiDe = require('./chat').necititeDe(s.id);
   const lectiiSapt = (id) => one('SELECT lectii, xp FROM liga_membri WHERE saptamana = ? AND student_id = ?', sapt, id) || { lectii: 0, xp: 0 };
   const trimiseAzi = new Set(all('SELECT spre FROM reactii WHERE din = ? AND zi = ?', s.id, azi()).map((r) => r.spre));
   const primite = all('SELECT r.*, s.first_name, s.last_name, s.gender, s.xp FROM reactii r JOIN students s ON s.id = r.din WHERE r.spre = ? ORDER BY r.id DESC LIMIT 12', s.id);
@@ -273,7 +274,8 @@ function pentruCopil(s, { premium }) {
       membri,
       trecut: trecut ? { rezultat: trecut.rezultat, loc: trecut.loc, din: LIGI[trecut.nivel], acum: LIGI[nivel] } : null,
     },
-    prieteni: lista.map((x) => ({ ...public_(x), serie: F().zileLaRand(x.id), lectii: lectiiSapt(x.id).lectii, xp_sapt: lectiiSapt(x.id).xp, reactie_azi: trimiseAzi.has(x.id) })),
+    mesaje_noi: require('./chat').necitite(s.id),
+    prieteni: lista.map((x) => ({ ...public_(x), mesaje_noi: noiDe[x.id] || 0, serie: F().zileLaRand(x.id), lectii: lectiiSapt(x.id).lectii, xp_sapt: lectiiSapt(x.id).xp, reactie_azi: trimiseAzi.has(x.id) })),
     reactii: REACTII,
     primite: primite.map((r) => ({ tip: r.tip, text: REACTII[r.tip], noua: !r.vazuta, cand: r.created_at, de_la: public_({ id: r.din, first_name: r.first_name, last_name: r.last_name, gender: r.gender, xp: r.xp }) })),
     reactii_noi: noi,
@@ -282,6 +284,7 @@ function pentruCopil(s, { premium }) {
   };
 }
 const nevazute = (studentId) =>
+  require('./chat').necitite(studentId) +
   one('SELECT COUNT(*) AS n FROM reactii WHERE spre = ? AND vazuta = 0', studentId).n +
   one("SELECT COUNT(*) AS n FROM provocari WHERE spre = ? AND stare = 'propusa' AND saptamana = ?", studentId, saptamana()).n;
 
@@ -298,9 +301,12 @@ function muta(dinId, spreId) {
   run('UPDATE OR IGNORE liga_membri SET student_id = ? WHERE student_id = ?', spreId, dinId);
   run('DELETE FROM liga_membri WHERE student_id = ?', dinId);
   run('UPDATE insigne SET student_id = ? WHERE student_id = ?', spreId, dinId);
+  run('UPDATE mesaje SET din = ? WHERE din = ?', spreId, dinId);
+  run('UPDATE mesaje SET spre = ? WHERE spre = ?', spreId, dinId);
+  run('UPDATE raportari SET de_la = ? WHERE de_la = ?', spreId, dinId);
   const d = one('SELECT liga, cod_prieten FROM students WHERE id = ?', dinId);
   run('UPDATE students SET cod_prieten = NULL WHERE id = ?', dinId);
   run('UPDATE students SET liga = MAX(liga, ?), cod_prieten = COALESCE(cod_prieten, ?) WHERE id = ?', d?.liga || 0, d?.cod_prieten || null, spreId);
 }
 
-module.exports = { LIGI, REACTII, URCA, COBOARA, GRUPA, codPrieten, cerere, pentruParinte, cereriNoi, raspunde, sterge, reactie, adaugaXp, incheie, provoaca, raspundeProvocare, pentruCopil, nevazute, suntPrieteni, muta, saptamana };
+module.exports = { public_, prieteniDe: prieteni, LIGI, REACTII, URCA, COBOARA, GRUPA, codPrieten, cerere, pentruParinte, cereriNoi, raspunde, sterge, reactie, adaugaXp, incheie, provoaca, raspundeProvocare, pentruCopil, nevazute, suntPrieteni, muta, saptamana };

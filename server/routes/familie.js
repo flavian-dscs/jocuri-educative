@@ -12,6 +12,7 @@ const N = require('../notificari');
 const P = require('../push');
 const Pl = require('../plata');
 const C = require('../comunitate');
+const Chat = require('../chat');
 const { className } = require('../domain');
 
 const COOKIE = 'je_familie';
@@ -440,6 +441,36 @@ router.post('/prieteni/sterge', (req, res) => {
   const s = copilul(req, p, req.body?.copil);
   C.sterge(s.id, Number(req.body?.prieten));
   res.json({ ok: true });
+});
+
+// ---------- chatul cu prietenii ----------
+const raspunsChat = (res, r) => {
+  if (r.eroare) return res.status(r.cod).json({ error: r.eroare, mesaj: r.mesaj });
+  res.status(201).json(r);
+};
+router.get('/copii/:id/chat/:alt', (req, res) => {
+  const d = Chat.deschide(copilul(req), Number(req.params.alt));
+  if (!d) throw new HttpError(404, 'Nu am găsit prietenul.');
+  res.json(d);
+});
+router.post('/copii/:id/chat/:alt', (req, res) => raspunsChat(res, Chat.trimite(copilul(req), Number(req.params.alt), req.body)));
+router.post('/copii/:id/chat/:alt/raporteaza', (req, res) => {
+  if (!Chat.raporteaza(copilul(req), Number(req.body?.mesaj))) throw new HttpError(404, 'Nu am găsit mesajul.');
+  res.json({ ok: true });
+});
+router.get('/chat', (req, res) => {
+  const p = zonaParinte(req);
+  res.json({ copii: Chat.pentruParinte(p.id), ore: Chat.ORE });
+});
+router.get('/chat/:id/:alt', (req, res) => {
+  const p = zonaParinte(req);
+  res.json({ mesaje: Chat.citestePentruParinte(copilul(req, p), Number(req.params.alt)) });
+});
+router.put('/chat/:id', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p);
+  run('UPDATE students SET chat_oprit = ? WHERE id = ?', req.body?.oprit ? 1 : 0, s.id);
+  res.json({ ok: true, chat_oprit: !!req.body?.oprit });
 });
 
 // ---------- notificările pe telefon ----------

@@ -301,6 +301,11 @@ Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e
   (👏 🔥 💪 ⭐, una pe zi către un prieten, fără mesaje libere), liga săptămânală (Bronz → Argint → Aur → Diamant;
   grupe de până la 20 de copii din aceeași clasă; primii 5 urcă, ultimii 3 coboară, luni dimineață) și provocări
   între prieteni (Premium): cine termină mai multe lecții până duminică. Copiii apar doar cu prenumele, inițiala și avatarul.
+- **Chat cu prietenii** (Premium pentru cine scrie): doar prieteni aprobați, între 8:00 și 20:00. Clasele I–II: doar
+  fraze gata făcute și emoji; clasele III–IV: și text scurt (200 de caractere). Filtrul oprește cuvintele urâte și
+  amenințările, linkurile, numerele de telefon, emailurile, conturile și numele altor aplicații și cererile de adresă,
+  parolă sau poze; mesajul oprit nu ajunge, iar părintele e anunțat. Părintele citește tot și poate opri chatul.
+  „🚩 Raportează” oprește conversația până o verifică administratorul (cardul „Familii” din panou).
 
 Intrarea cu Google se activează cu variabilele `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` și `PUBLIC_URL`
 (de ex. `https://jocuri.dscs.ro`); adresa de întoarcere din Google Cloud este `PUBLIC_URL/api/familie/google/callback`.

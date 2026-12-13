@@ -403,6 +403,29 @@ CREATE TABLE IF NOT EXISTS insigne (
   titlu      TEXT NOT NULL,
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
+-- chatul între prieteni (aplicația pentru familii): doar prieteni aprobați, filtrat, citit de părinți
+CREATE TABLE IF NOT EXISTS mesaje (
+  id         INTEGER PRIMARY KEY,
+  din        INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  spre       INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  text       TEXT NOT NULL,
+  stare      TEXT NOT NULL DEFAULT 'trimis' CHECK (stare IN ('trimis','blocat')),
+  motiv      TEXT,
+  citit      INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_mesaje_pereche ON mesaje(din, spre, id);
+CREATE INDEX IF NOT EXISTS idx_mesaje_spre ON mesaje(spre, citit);
+CREATE TABLE IF NOT EXISTS raportari (
+  id          INTEGER PRIMARY KEY,
+  mesaj_id    INTEGER NOT NULL REFERENCES mesaje(id) ON DELETE CASCADE,
+  de_la       INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  stare       TEXT NOT NULL DEFAULT 'deschisa' CHECK (stare IN ('deschisa','rezolvata')),
+  decizie     TEXT,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now')),
+  rezolvat_la TEXT,
+  UNIQUE (mesaj_id)
+);
 CREATE TABLE IF NOT EXISTS push_subs (
   id         INTEGER PRIMARY KEY,
   parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
@@ -470,6 +493,8 @@ function open(file = DB_FILE) {
     db.exec('ALTER TABLE students ADD COLUMN cod_prieten TEXT');
     db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_cod_prieten ON students(cod_prieten)');
   }
+  if (!coloane('students').includes('chat_oprit')) db.exec('ALTER TABLE students ADD COLUMN chat_oprit INTEGER NOT NULL DEFAULT 0');
+  if (!coloane('prietenii').includes('chat_blocat')) db.exec('ALTER TABLE prietenii ADD COLUMN chat_blocat INTEGER NOT NULL DEFAULT 0');
   if (!coloane('students').includes('liga')) db.exec('ALTER TABLE students ADD COLUMN liga INTEGER NOT NULL DEFAULT 0');
   if (!coloane('parents').includes('push_lectii')) db.exec('ALTER TABLE parents ADD COLUMN push_lectii INTEGER NOT NULL DEFAULT 1');
   for (const [c, def] of [['memento_ora', 'INTEGER'], ['memento_la', 'TEXT']]) if (!coloane('family_children').includes(c)) db.exec(`ALTER TABLE family_children ADD COLUMN ${c} ${def}`);

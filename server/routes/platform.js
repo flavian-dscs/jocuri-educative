@@ -381,4 +381,13 @@ router.get('/push', (_req, res) => {
   res.json({ sursa: k.sursa, publicKey: k.publicKey, privateKey: k.sursa === 'baza' ? k.privateKey : null, telefoane: one('SELECT COUNT(*) AS n FROM push_subs').n });
 });
 
+// chatul din aplicația pentru familii: mesajele raportate de copii
+router.get('/raportari', (_req, res) => res.json({ raportari: require('../chat').raportari() }));
+router.post('/raportari/:id', (req, res) => {
+  const decizie = req.body?.decizie === 'opreste' ? 'opreste' : 'redeschide';
+  if (!require('../chat').rezolva(Number(req.params.id), decizie)) throw new HttpError(404, 'Raportarea nu mai este deschisă.');
+  log(req.user.id, null, 'raportare chat rezolvată', { id: Number(req.params.id), decizie });
+  res.json({ ok: true });
+});
+
 module.exports = router;
