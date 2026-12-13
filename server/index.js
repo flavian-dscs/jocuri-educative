@@ -127,6 +127,7 @@ if (require.main === module) {
   // rezumatul de seară pentru părinți (aplicația pentru familii): verificăm la fiecare 10 minute
   const N = require('./notificari');
   setInterval(() => N.rezumatSeara().catch((e) => console.error('Rezumat seara:', e.message)), 10 * 60e3).unref();
+  setInterval(() => require('./comunitate').incheie(), 30 * 60e3).unref(); // liga: încheie săptămâna trecută
   setInterval(() => require('./push').mementouri().catch((e) => console.error('Memento:', e.message)), 10 * 60e3).unref();
 }
 

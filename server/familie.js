@@ -110,6 +110,7 @@ function rasplata(s, corecte, prima) {
   const coins = prima ? XP.banuti : 0;
   const inainte = withProgress(s).level;
   run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', xp, coins, s.id);
+  require('./comunitate').adaugaXp(s, xp); // liga săptămânală
   const dupa = withProgress(one('SELECT * FROM students WHERE id = ?', s.id));
   return { xp, coins, level: dupa.level, levelUp: dupa.level > inainte };
 }
@@ -132,6 +133,7 @@ function unesteCopii(din, spre) {
     run('UPDATE sticker_events SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE game_results SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', din.xp, din.coins, spre.id);
+    require('./comunitate').muta(din.id, spre.id);
     run('UPDATE OR IGNORE family_children SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('DELETE FROM family_children WHERE student_id = ?', din.id);
     run('UPDATE students SET active = 0, xp = 0, coins = 0 WHERE id = ?', din.id);

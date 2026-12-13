@@ -296,6 +296,11 @@ Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e
   `STRIPE_WEBHOOK_SECRET`; webhook-ul din Stripe: `PUBLIC_URL/api/plata/webhook`, cu evenimentele
   `checkout.session.completed`, `customer.subscription.updated` și `customer.subscription.deleted`.
   Anularea și schimbarea cardului se fac din portalul Stripe (butonul „Gestionează abonamentul”).
+- **Comunitate** (butonul 🏆 al copilului): prieteni doar cu acordul ambilor părinți (fiecare copil are un cod
+  de prieten, ex. `ANA-4821`; colegii de clasă care folosesc aplicația apar ca sugestii), reacții gata scrise
+  (👏 🔥 💪 ⭐, una pe zi către un prieten, fără mesaje libere), liga săptămânală (Bronz → Argint → Aur → Diamant;
+  grupe de până la 20 de copii din aceeași clasă; primii 5 urcă, ultimii 3 coboară, luni dimineață) și provocări
+  între prieteni (Premium): cine termină mai multe lecții până duminică. Copiii apar doar cu prenumele, inițiala și avatarul.
 
 Intrarea cu Google se activează cu variabilele `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` și `PUBLIC_URL`
 (de ex. `https://jocuri.dscs.ro`); adresa de întoarcere din Google Cloud este `PUBLIC_URL/api/familie/google/callback`.

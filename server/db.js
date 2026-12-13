@@ -348,6 +348,61 @@ CREATE TABLE IF NOT EXISTS fise_familie (
   UNIQUE (student_id, lesson)
 );
 -- notificările pe telefon (Web Push) și setările păstrate de server (de ex. cheile VAPID)
+-- comunitatea din aplicația pentru familii: prieteni aprobați de părinți, reacții, liga săptămânală, provocări
+CREATE TABLE IF NOT EXISTS prietenii (
+  id         INTEGER PRIMARY KEY,
+  din        INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  spre       INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  stare      TEXT NOT NULL DEFAULT 'cerere' CHECK (stare IN ('cerere','prieteni')),
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (din, spre)
+);
+CREATE TABLE IF NOT EXISTS reactii (
+  id         INTEGER PRIMARY KEY,
+  din        INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  spre       INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  tip        TEXT NOT NULL,
+  zi         TEXT NOT NULL,
+  vazuta     INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (din, spre, zi)
+);
+CREATE TABLE IF NOT EXISTS liga_grupe (
+  id         INTEGER PRIMARY KEY,
+  saptamana  TEXT NOT NULL,
+  nivel      INTEGER NOT NULL,
+  grade      INTEGER NOT NULL,
+  incheiata  INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS liga_membri (
+  grupa      INTEGER NOT NULL REFERENCES liga_grupe(id) ON DELETE CASCADE,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  saptamana  TEXT NOT NULL,
+  xp         INTEGER NOT NULL DEFAULT 0,
+  lectii     INTEGER NOT NULL DEFAULT 0,
+  loc        INTEGER,
+  rezultat   TEXT,
+  vazut      INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (saptamana, student_id)
+);
+CREATE INDEX IF NOT EXISTS idx_liga_membri_grupa ON liga_membri(grupa);
+CREATE TABLE IF NOT EXISTS provocari (
+  id         INTEGER PRIMARY KEY,
+  din        INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  spre       INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  saptamana  TEXT NOT NULL,
+  stare      TEXT NOT NULL DEFAULT 'propusa' CHECK (stare IN ('propusa','acceptata','refuzata','incheiata')),
+  castigator INTEGER,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (din, spre, saptamana)
+);
+CREATE TABLE IF NOT EXISTS insigne (
+  id         INTEGER PRIMARY KEY,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  cod        TEXT NOT NULL,
+  titlu      TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
 CREATE TABLE IF NOT EXISTS push_subs (
   id         INTEGER PRIMARY KEY,
   parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
@@ -411,6 +466,11 @@ function open(file = DB_FILE) {
   for (const [c, def] of [['email_pref', "TEXT NOT NULL DEFAULT 'seara'"], ['rezumat_la', 'TEXT']]) if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);
   for (const [c, def] of [['proba_folosita', 'INTEGER NOT NULL DEFAULT 0'], ['stripe_customer', 'TEXT'], ['stripe_sub', 'TEXT'], ['abonament', 'TEXT'], ['abonament_plan', 'TEXT'], ['abonament_anulat', 'INTEGER NOT NULL DEFAULT 0']])
     if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);
+  if (!coloane('students').includes('cod_prieten')) {
+    db.exec('ALTER TABLE students ADD COLUMN cod_prieten TEXT');
+    db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_cod_prieten ON students(cod_prieten)');
+  }
+  if (!coloane('students').includes('liga')) db.exec('ALTER TABLE students ADD COLUMN liga INTEGER NOT NULL DEFAULT 0');
   if (!coloane('parents').includes('push_lectii')) db.exec('ALTER TABLE parents ADD COLUMN push_lectii INTEGER NOT NULL DEFAULT 1');
   for (const [c, def] of [['memento_ora', 'INTEGER'], ['memento_la', 'TEXT']]) if (!coloane('family_children').includes(c)) db.exec(`ALTER TABLE family_children ADD COLUMN ${c} ${def}`);
   if (!coloane('students').includes('grade')) db.exec('ALTER TABLE students ADD COLUMN grade INTEGER'); // copiii din aplicația pentru familii, fără clasă

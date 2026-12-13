@@ -11,6 +11,7 @@ const F = require('../familie');
 const N = require('../notificari');
 const P = require('../push');
 const Pl = require('../plata');
+const C = require('../comunitate');
 const { className } = require('../domain');
 
 const COOKIE = 'je_familie';
@@ -45,8 +46,8 @@ function zonaParinte(req) {
   if (!zonaDeschisa(p)) throw new HttpError(403, 'Scrie PIN-ul părintelui.');
   return p;
 }
-function copilul(req, p = cont(req)) {
-  const s = one('SELECT s.* FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND f.student_id = ? AND s.active = 1', p.id, Number(req.params.id));
+function copilul(req, p = cont(req), id = req.params.id) {
+  const s = one('SELECT s.* FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND f.student_id = ? AND s.active = 1', p.id, Number(id));
   if (!s) throw new HttpError(404, 'Nu am găsit copilul.');
   return s;
 }
@@ -186,6 +187,7 @@ function copilOut(s) {
     clasa: cls ? `${className(cls)} · ${one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name || ''}` : null,
     ramas: F.ramas(s.id),
     memento_ora: s.memento_ora ?? null,
+    comunitate_noi: C.nevazute(s.id),
     fise_noi: one('SELECT COUNT(*) AS n FROM fise_familie WHERE student_id = ? AND done_at IS NULL', s.id).n,
   };
 }
@@ -196,6 +198,7 @@ router.get('/eu', (req, res) => {
   res.json({
     parinte: { name: p.name, email: p.email, premium: F.premium(p.id), premium_until: p.premium_until, are_pin: !!p.pin_hash, are_parola: !!p.password_hash, email_pref: p.email_pref, push_lectii: !!p.push_lectii, telefoane: P.abonamente(p.id), plan: Pl.stare(p) },
     necitite: N.necitite(p.id),
+    cereri_prieteni: C.cereriNoi(p.id),
     zona: zonaDeschisa(p),
     copii: copii.map(copilOut),
     limita: F.LIMITA_SEC,
@@ -264,6 +267,7 @@ router.post('/copii/:id/lectie/:lesson/gata', (req, res) => {
   const prima = reusita && !one('SELECT facuta FROM drum WHERE student_id = ? AND lesson = ?', s.id, x.l.id)?.facuta;
   if (reusita) run("INSERT INTO drum (student_id, lesson, facuta) VALUES (?, ?, 1) ON CONFLICT (student_id, lesson) DO UPDATE SET facuta = 1, at = datetime('now')", s.id, x.l.id);
   const r = F.rasplata(s, corecte, prima);
+  if (reusita) C.adaugaXp(s, 0, { lectie: true }); // pentru provocările între prieteni
   let fisa = null;
   if (reusita) {
     const greseli = ale.filter((a) => a.correct !== true).map((a) => ({ prompt: String(a.prompt || '').slice(0, 200), answer: String(a.answer || '').slice(0, 100) }));
@@ -390,6 +394,52 @@ router.post('/plan/portal', async (req, res) => {
   const url = await Pl.portal(p);
   if (!url) throw new HttpError(404, 'Nu aveți încă un abonament plătit.');
   res.json({ url });
+});
+
+// ---------- comunitatea: prieteni (aprobați de părinți), reacții, liga, provocări ----------
+router.get('/copii/:id/comunitate', (req, res) => {
+  const s = copilul(req);
+  res.json(C.pentruCopil(s, { premium: F.premiumCopil(s.id) }));
+});
+router.post('/copii/:id/reactie', (req, res) => {
+  const s = copilul(req);
+  const r = C.reactie(s, Number(req.body?.spre), String(req.body?.tip || ''));
+  if (r.eroare) throw new HttpError(400, r.eroare);
+  res.json(r);
+});
+router.post('/copii/:id/provocare', (req, res) => {
+  const s = copilul(req);
+  if (!F.premiumCopil(s.id)) throw new HttpError(402, 'Provocările între prieteni sunt în Premium.');
+  const r = C.provoaca(s, Number(req.body?.spre));
+  if (r.eroare) throw new HttpError(400, r.eroare);
+  res.status(201).json(r);
+});
+router.post('/copii/:id/provocare/:pid', (req, res) => {
+  const s = copilul(req);
+  if (!C.raspundeProvocare(s, Number(req.params.pid), !!req.body?.accepta)) throw new HttpError(404, 'Provocarea nu mai este valabilă.');
+  res.json({ ok: true });
+});
+router.get('/prieteni', (req, res) => {
+  const p = zonaParinte(req);
+  res.json({ copii: C.pentruParinte(p.id) });
+});
+router.post('/prieteni/cerere', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p, req.body?.copil);
+  const r = C.cerere(s, str(req.body?.cod, 'Codul', { required: true, max: 20 }));
+  if (r.eroare) throw new HttpError(400, r.eroare);
+  res.status(201).json(r);
+});
+router.post('/prieteni/cerere/:cid', (req, res) => {
+  const p = zonaParinte(req);
+  if (!C.raspunde(p.id, Number(req.params.cid), !!req.body?.accepta)) throw new HttpError(404, 'Cererea nu mai există.');
+  res.json({ ok: true, cereri_prieteni: C.cereriNoi(p.id) });
+});
+router.post('/prieteni/sterge', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p, req.body?.copil);
+  C.sterge(s.id, Number(req.body?.prieten));
+  res.json({ ok: true });
 });
 
 // ---------- notificările pe telefon ----------

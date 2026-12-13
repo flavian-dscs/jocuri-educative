@@ -194,8 +194,8 @@ function cineInvata() {
     card(
       h('h1', {}, 'Cine învață azi?'),
       h('div', { class: 'f-profiluri' },
-        EU.copii.map((c) => h('button', { class: 'f-profil', onclick: () => acasa(c) }, c.fise_noi ? h('span', { class: 'f-insigna', title: 'Fișe de făcut' }, `📝 ${c.fise_noi}`) : null, avatar(c, 70), c.first_name, h('small', {}, CLASE[c.grade] || ''))),
-        h('button', { class: 'f-profil', onclick: () => cerePin(zonaParinte) }, EU.necitite ? h('span', { class: 'f-insigna rosu', title: 'Mesaje noi' }, `🔔 ${EU.necitite}`) : null, h('span', { class: 'parinte' }, '👪'), 'Părinte', h('small', {}, EU.parinte.are_pin ? '🔒 cu PIN' : 'setări'))),
+        EU.copii.map((c) => h('button', { class: 'f-profil', onclick: () => acasa(c) }, c.fise_noi ? h('span', { class: 'f-insigna', title: 'Fișe de făcut' }, `📝 ${c.fise_noi}`) : c.comunitate_noi ? h('span', { class: 'f-insigna', title: 'De la prieteni' }, `🏆 ${c.comunitate_noi}`) : null, avatar(c, 70), c.first_name, h('small', {}, CLASE[c.grade] || ''))),
+        h('button', { class: 'f-profil', onclick: () => cerePin(zonaParinte) }, EU.necitite || EU.cereri_prieteni ? h('span', { class: 'f-insigna rosu', title: 'Mesaje și cereri noi' }, `🔔 ${EU.necitite + (EU.cereri_prieteni || 0)}`) : null, h('span', { class: 'parinte' }, '👪'), 'Părinte', h('small', {}, EU.parinte.are_pin ? '🔒 cu PIN' : 'setări'))),
     ),
   );
 }
@@ -334,6 +334,8 @@ async function zonaParinte(mesajSus) {
       optiune('seara', 'Un singur email seara (recomandat)', 'la ora 19, cu tot ce a făcut copilul în ziua aceea'),
       optiune('niciodata', 'Fără emailuri', 'doar în aplicație')));
 
+  const cardPrieteni = card(h('h2', {}, '👫 Prietenii copiilor'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
+  if (EU.copii.length) prieteniParinte(cardPrieteni);
   const cardTelefon = card(h('h2', {}, '📲 Notificări pe telefon'), h('p', { class: 'f-mic' }, 'Se încarcă…'));
   telefon(cardTelefon);
 
@@ -345,11 +347,151 @@ async function zonaParinte(mesajSus) {
     cardPlan(),
     card(h('h2', {}, `👧👦 Copiii (${EU.copii.length})`), EU.copii.length ? listaCopii : h('p', { class: 'f-mic' }, 'Adaugă primul copil.'), h('h2', { style: { marginTop: '16px' } }, '+ Copil nou'), copilMesaj, copilForm,
       h('p', { class: 'f-mic', style: { marginTop: '14px' } }, 'Copilul are deja cont la școală? ', h('button', { class: 'f-link', onclick: () => adaugaScoala.replaceChildren(...legaForm('nou')) }, 'Adaugă-l cu linkul de la învățător')), adaugaScoala),
+    EU.copii.length ? cardPrieteni : null,
     cardTelefon,
     cardEmail,
     cardPin,
     card(h('h2', {}, '⚙️ Contul'), h('p', { class: 'f-mic' }, p.name ? `${p.name} · ` : '', p.email), h('button', { class: 'f-btn alb', onclick: iesi }, 'Ieși din cont')),
   );
+}
+
+// =================================================================== comunitatea
+const mic = (c, n = 30) => avatar(c, n);
+/** Zona părintelui: codurile copiilor, cererile de prietenie de aprobat, prietenii și colegii de clasă. */
+async function prieteniParinte(el) {
+  let d;
+  try {
+    d = await api('/prieteni');
+  } catch (e) {
+    return el.replaceChildren(h('h2', {}, '👫 Prietenii copiilor'), eroare(e.message));
+  }
+  const mesaj = h('div', {});
+  const actiune = async (fn, text) => {
+    try {
+      const r = await fn();
+      await prieteniParinte(el);
+      if (typeof text === 'function') text = text(r);
+      if (text) el.querySelector('.f-prieteni-mesaj')?.replaceChildren(h('div', { class: 'f-ok' }, text));
+    } catch (e) {
+      mesaj.replaceChildren(eroare(e.message));
+    }
+  };
+  const rand = (x, ...butoane) => h('div', { class: 'f-prieten' }, mic(x), h('span', { class: 'n' }, x.nume), ...butoane);
+  const copil = (c) => {
+    const f = h('form', { class: 'f-cod-form' },
+      h('input', { name: 'cod', placeholder: 'Codul prietenului (ex. DAN-4821)', required: true, maxLength: 20, autocomplete: 'off', autocapitalize: 'characters' }),
+      h('button', { class: 'f-btn albastru', type: 'submit' }, 'Trimite'));
+    f.onsubmit = (ev) => {
+      ev.preventDefault();
+      const cod = new FormData(f).get('cod');
+      actiune(() => api('/prieteni/cerere', { copil: c.id, cod }), (r) => (r.prieteni ? `${c.first_name} și ${r.copil.first_name} sunt acum prieteni! 🎉` : `Am trimis cererea. ${r.copil.first_name} apare la prieteni după ce aprobă părintele lui/ei.`));
+    };
+    return h('div', { class: 'f-prieteni-copil' },
+      h('div', { class: 'f-copil-cap' }, mic(c, 40), h('b', {}, c.first_name)),
+      h('div', { class: 'f-cod' }, h('span', {}, 'Codul de prieten: '), h('b', {}, c.cod),
+        navigator.clipboard ? h('button', { class: 'f-link', onclick: (e) => navigator.clipboard.writeText(c.cod).then(() => (e.target.textContent = 'Copiat ✓')) }, 'Copiază') : null),
+      c.primite.length ? h('div', { class: 'f-cereri' }, h('b', {}, '🔔 Vor să fie prieteni cu ', c.first_name, ':'),
+        c.primite.map((x) => rand(x,
+          h('button', { class: 'btn-mic verde', onclick: () => actiune(() => api(`/prieteni/cerere/${x.cerere}`, { accepta: true }), `${c.first_name} și ${x.first_name} sunt acum prieteni! 🎉`) }, '✓ Aprob'),
+          h('button', { class: 'btn-mic', onclick: () => actiune(() => api(`/prieteni/cerere/${x.cerere}`, { accepta: false })) }, 'Nu')))) : null,
+      c.prieteni.length ? c.prieteni.map((x) => rand(x, h('button', { class: 'f-link', onclick: () => confirm(`Scoateți prietenia dintre ${c.first_name} și ${x.first_name}?`) && actiune(() => api('/prieteni/sterge', { copil: c.id, prieten: x.id })) }, 'Scoate'))) : h('p', { class: 'f-mic' }, 'Niciun prieten încă.'),
+      c.trimise.map((x) => rand(x, h('small', { class: 'f-mic' }, 'așteaptă aprobarea'), h('button', { class: 'f-link', onclick: () => actiune(() => api('/prieteni/sterge', { copil: c.id, prieten: x.id })) }, 'Retrage'))),
+      c.colegi.length ? h('div', { class: 'f-cereri' }, h('b', {}, '🏫 Colegi de clasă care folosesc aplicația:'),
+        c.colegi.map((x) => rand(x, h('button', { class: 'btn-mic', onclick: () => actiune(() => api('/prieteni/cerere', { copil: c.id, cod: x.cod }), `Am trimis cererea către părintele lui/ei ${x.first_name}.`) }, '+ Cerere')))) : null,
+      f);
+  };
+  el.replaceChildren(
+    h('h2', {}, '👫 Prietenii copiilor'),
+    h('p', { class: 'f-mic' }, 'Copiii pot fi prieteni doar dacă aprobă ambii părinți. Dați codul copilului dumneavoastră părintelui unui prieten, sau scrieți aici codul primit de la el. Prietenii își văd doar prenumele, avatarul și progresul și își pot trimite doar reacții gata scrise (👏 🔥 💪 ⭐). Nu există mesaje libere.'),
+    h('div', { class: 'f-prieteni-mesaj' }),
+    mesaj,
+    ...d.copii.map(copil),
+  );
+}
+
+/** Ecranul copilului: liga săptămânii și prietenii. */
+async function comunitate(c, tab = 'liga') {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  let d;
+  try {
+    d = await api(`/copii/${c.id}/comunitate`);
+  } catch (e) {
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
+  }
+  c.comunitate_noi = 0;
+  const L = d.liga;
+  const mesaj = h('div', {});
+  const greseala = (e) => mesaj.replaceChildren(eroare(e.message));
+  const sus = h('div', { class: 'f-bara' },
+    h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'),
+    h('div', { class: 'nume' }, '🏆 Liga și prietenii', h('small', {}, `${L.icon} Liga ${L.nume}`)),
+    h('div', { class: 'dreapta' }, mic(c, 40)));
+  const tabs = h('div', { class: 'f-tab' },
+    h('button', { class: tab === 'liga' ? 'ales' : '', onclick: () => comunitate(c, 'liga') }, `${L.icon} Liga`),
+    h('button', { class: tab === 'prieteni' ? 'ales' : '', onclick: () => comunitate(c, 'prieteni') }, '👫 Prieteni', d.reactii_noi ? h('b', { class: 'f-nr' }, d.reactii_noi) : null));
+
+  // rezultatul săptămânii trecute
+  let trecut = null;
+  if (L.trecut) {
+    const t = L.trecut;
+    const [ic, titlu, text] =
+      t.rezultat === 'urca' ? ['🎉', `Ai urcat în Liga ${t.acum.nume}!`, `Ai terminat săptămâna pe locul ${t.loc}. Bravo!`]
+        : t.rezultat === 'coboara' ? ['💪', `Săptămâna asta ești în Liga ${t.acum.nume}`, 'Nu-i nimic! Câteva lecții și urci înapoi.']
+          : ['⭐', `Rămâi în Liga ${t.acum.nume}`, `Ai terminat pe locul ${t.loc}. Săptămâna asta poți urca!`];
+    trecut = card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, t.rezultat === 'urca' ? t.acum.icon : ic), h('h1', {}, titlu), h('p', { class: 'f-sub' }, text)));
+  }
+
+  const liga = () => {
+    const ligi = h('div', { class: 'f-ligi' }, L.ligi.map((x, i) => h('div', { class: `f-liga ${i === L.nivel ? 'aici' : i < L.nivel ? 'trecuta' : ''}` }, h('span', {}, x.icon), h('small', {}, x.nume))));
+    const info = h('p', { class: 'f-mic f-centru' }, `Liga se termină peste ${L.zile_ramase} ${L.zile_ramase === 1 ? 'zi' : 'zile'}. Primii ${L.urca} urcă în liga următoare${L.nivel > 0 ? `, ultimii ${L.coboara} coboară` : ''}.`);
+    if (!L.inscris)
+      return [ligi, h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🚀'), h('h2', {}, 'Intră în liga săptămânii!'), h('p', { class: 'f-sub' }, 'Termină o lecție și intri în clasament, alături de alți copii din clasa ta. Fiecare răspuns corect îți aduce puncte (XP).'),
+        h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => acasa(c) }, '▶ La lecții'))), info];
+    const n = L.membri.length;
+    const coboara = L.nivel > 0 && n >= L.urca + L.coboara;
+    const randuri = [];
+    L.membri.forEach((m, i) => {
+      if (coboara && i === n - L.coboara) randuri.push(h('div', { class: 'f-zona jos' }, '⬇️ Zona de coborâre'));
+      randuri.push(h('div', { class: `f-loc ${m.eu ? 'eu' : ''} ${i < L.urca && L.nivel < L.ligi.length - 1 ? 'sus' : ''}` },
+        h('span', { class: 'nr' }, i < 3 ? ['🥇', '🥈', '🥉'][i] : m.loc), mic(m, 34), h('span', { class: 'n' }, m.eu ? `${m.nume} (tu)` : m.nume), h('b', {}, `${m.xp} XP`)));
+      if (i === L.urca - 1 && n > L.urca && L.nivel < L.ligi.length - 1) randuri.push(h('div', { class: 'f-zona sus' }, `⬆️ Zona de urcare în Liga ${L.ligi[L.nivel + 1].nume}`));
+    });
+    return [ligi, info, h('div', { class: 'f-clasament' }, randuri)];
+  };
+
+  const prieteni = () => {
+    const prov = d.provocari.map((p) => {
+      const cu = p.cu?.first_name || 'prietenul tău';
+      if (p.stare === 'propusa' && !p.eu_am_provocat)
+        return h('div', { class: 'f-provocare' }, h('b', {}, `⚔️ ${cu} te provoacă!`), h('span', { class: 'f-mic' }, 'Cine termină mai multe lecții până duminică seara?'),
+          h('div', { class: 'f-rand-btn' },
+            h('button', { class: 'f-btn', onclick: () => api(`/copii/${c.id}/provocare/${p.id}`, { accepta: true }).then(() => comunitate(c, 'prieteni'), greseala) }, 'Accept!'),
+            h('button', { class: 'f-btn alb', onclick: () => api(`/copii/${c.id}/provocare/${p.id}`, { accepta: false }).then(() => comunitate(c, 'prieteni'), greseala) }, 'Altă dată')));
+      if (p.stare === 'propusa') return h('div', { class: 'f-provocare' }, h('b', {}, `⚔️ L-ai provocat pe ${cu}`), h('span', { class: 'f-mic' }, 'Așteptăm să accepte.'));
+      if (p.stare === 'acceptata')
+        return h('div', { class: 'f-provocare activa' }, h('b', {}, `⚔️ Provocare cu ${cu}`), h('div', { class: 'f-scor' }, h('span', {}, 'Tu', h('b', {}, p.eu)), h('span', {}, 'vs'), h('span', {}, cu, h('b', {}, p.el))), h('span', { class: 'f-mic' }, 'lecții terminate săptămâna aceasta'));
+      return h('div', { class: 'f-provocare' }, h('b', {}, p.castigat === true ? `🏆 Ai câștigat provocarea cu ${cu}!` : p.castigat === 'egal' ? `🤝 Egalitate cu ${cu}` : `⚔️ ${cu} a câștigat provocarea`), h('span', { class: 'f-mic' }, 'săptămâna trecută'));
+    });
+    const lista = d.prieteni.map((x) => {
+      const activa = d.provocari.some((p) => p.cu?.id === x.id && ['propusa', 'acceptata'].includes(p.stare));
+      return h('div', { class: 'f-prieten mare' },
+        mic(x, 44),
+        h('div', { class: 'info' }, h('b', {}, x.nume), h('small', {}, `Nivelul ${x.level} · 🔥 ${x.serie} ${x.serie === 1 ? 'zi' : 'zile'} · ${x.lectii} lecții săptămâna asta`),
+          x.reactie_azi
+            ? h('small', { class: 'f-trimis' }, '✓ I-ai trimis o reacție azi')
+            : h('div', { class: 'f-reactii' }, Object.entries(d.reactii).map(([tip, text]) => h('button', { title: text, onclick: () => api(`/copii/${c.id}/reactie`, { spre: x.id, tip }).then(() => comunitate(c, 'prieteni'), greseala) }, text.split(' ')[0])))),
+        activa ? null : h('button', { class: `btn-mic ${d.premium ? '' : 'blocat'}`, title: d.premium ? 'Provoacă la lecții' : 'Provocările sunt în Premium', onclick: () => (d.premium ? api(`/copii/${c.id}/provocare`, { spre: x.id }).then(() => comunitate(c, 'prieteni'), greseala) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, '⭐ Provocările sunt în Premium. Roagă-ți părintele să încerce Premium!'))) }, d.premium ? '⚔️' : '⚔️⭐'));
+    });
+    return [
+      d.primite.length ? h('div', { class: 'f-primite' }, h('h3', { class: 'f-h3' }, '💌 De la prieteni'), d.primite.slice(0, 6).map((r) => h('div', { class: `f-reactie ${r.noua ? 'noua' : ''}` }, mic(r.de_la, 30), h('span', {}, h('b', {}, r.de_la.first_name), ` ți-a trimis: ${r.text}`)))) : null,
+      prov.length ? [h('h3', { class: 'f-h3' }, '⚔️ Provocări'), ...prov] : null,
+      h('h3', { class: 'f-h3' }, `👫 Prietenii tăi (${d.prieteni.length})`),
+      lista.length ? lista : h('p', { class: 'f-mic' }, 'Încă nu ai prieteni aici. Roagă-ți părintele să-ți adauge prieteni din zona părintelui.'),
+      h('p', { class: 'f-mic f-centru' }, 'Codul tău de prieten: ', h('b', {}, d.cod), '. Părinții îl folosesc ca să vă facă prieteni.'),
+      d.insigne.length ? [h('h3', { class: 'f-h3' }, '🎖️ Insignele tale'), h('div', { class: 'f-insigne' }, d.insigne.map((i) => h('span', {}, i.titlu)))] : null,
+    ];
+  };
+  pagina(sus, trecut, card(tabs, mesaj, h('div', { style: { marginTop: '12px' } }, tab === 'liga' ? liga() : prieteni())));
 }
 
 // =================================================================== Premium
@@ -596,7 +738,7 @@ async function acasa(c, mesaj) {
     h('div', { class: 'f-bara' },
       avatar(d.elev, 40),
       h('div', { class: 'nume' }, d.elev.first_name, h('small', {}, `Nivelul ${d.elev.level}`)),
-      h('div', { class: 'dreapta' }, timp, h('button', { class: 'btn-mic', title: 'Fișele mele', onclick: () => fiseEcran(c) }, '📝', c.fise_noi ? h('b', { class: 'f-nr' }, c.fise_noi) : null), h('button', { class: 'btn-mic', title: 'Schimbă profilul', onclick: cineInvata }, '👥'))),
+      h('div', { class: 'dreapta' }, timp, h('button', { class: 'btn-mic', title: 'Fișele mele', onclick: () => fiseEcran(c) }, '📝', c.fise_noi ? h('b', { class: 'f-nr' }, c.fise_noi) : null), h('button', { class: 'btn-mic', title: 'Liga și prietenii', onclick: () => comunitate(c) }, '🏆', c.comunitate_noi ? h('b', { class: 'f-nr' }, c.comunitate_noi) : null), h('button', { class: 'btn-mic', title: 'Schimbă profilul', onclick: cineInvata }, '👥'))),
     mesaj || null,
     d.ramas === 0 ? gataPeAzi(c, true) : null,
     card(hartaEl(h, d, {
