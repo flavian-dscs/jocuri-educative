@@ -508,6 +508,19 @@ CREATE TABLE IF NOT EXISTS lume_inimi (
   PRIMARY KEY (student_id, de_la, zi)
 );
 
+CREATE TABLE IF NOT EXISTS traseu_ture (
+  id         INTEGER PRIMARY KEY,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  saptamana  TEXT NOT NULL,
+  nivel      TEXT NOT NULL,
+  start_at   INTEGER NOT NULL,
+  puncte     INTEGER NOT NULL DEFAULT 0,
+  timp_ms    INTEGER,
+  zi         TEXT,
+  bani       INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS idx_traseu ON traseu_ture(saptamana, nivel, timp_ms);
+
 CREATE TABLE IF NOT EXISTS push_subs (
   id         INTEGER PRIMARY KEY,
   parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,

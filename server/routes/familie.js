@@ -491,14 +491,45 @@ router.put('/copii/:id/garderoba/tinuta', (req, res) => {
   res.json({ tinuta: G.imbraca(s, req.body?.tinuta) });
 });
 
+// ---------- timpul petrecut în jocuri (intră în limita zilnică a contului gratuit) ----------
+const ultimPuls = new Map();
+router.post('/copii/:id/joc/timp', (req, res) => {
+  const s = copilul(req);
+  const acum = Date.now();
+  const ultim = ultimPuls.get(s.id);
+  let sec = Math.max(0, Math.min(30, Number(req.body?.sec) || 0));
+  if (ultim) sec = Math.min(sec, Math.round((acum - ultim) / 1000) + 2);
+  ultimPuls.set(s.id, acum);
+  if (!F.premiumCopil(s.id)) F.adaugaTimp(s.id, sec);
+  res.json({ ramas: F.ramas(s.id) });
+});
+
 // ---------- Lumea Cuburilor ----------
 const Lu = require('../lume');
-router.get('/copii/:id/lume', (req, res) => res.json(Lu.pentruCopil(copilul(req))));
+router.get('/copii/:id/lume', (req, res) => {
+  const s = copilul(req);
+  res.json({ ...Lu.pentruCopil(s), ramas: F.ramas(s.id) });
+});
 router.put('/copii/:id/lume', (req, res) => res.json(Lu.salveaza(copilul(req), req.body?.blocuri)));
-router.get('/copii/:id/lume/intrebare', (req, res) => res.json(Lu.intrebare(copilul(req))));
+router.get('/copii/:id/lume/intrebare', (req, res) => {
+  const s = copilul(req);
+  if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  res.json(Lu.intrebare(s));
+});
 router.post('/copii/:id/lume/raspuns', (req, res) => res.json(Lu.raspunde(copilul(req), req.body?.ales)));
-router.get('/copii/:id/lume/vizita/:alt', (req, res) => res.json(Lu.vizita(copilul(req), req.params.alt)));
+router.get('/copii/:id/lume/vizita/:alt', (req, res) => {
+  const s = copilul(req);
+  res.json({ ...Lu.vizita(s, req.params.alt), ramas: F.ramas(s.id) });
+});
 router.post('/copii/:id/lume/vizita/:alt/inima', (req, res) => res.json(Lu.inima(copilul(req), req.params.alt)));
+
+// ---------- Traseul cu obstacole ----------
+const Tr = require('../traseu');
+router.get('/copii/:id/traseu', (req, res) => res.json(Tr.pentruCopil(copilul(req))));
+router.post('/copii/:id/traseu/start', (req, res) => res.status(201).json(Tr.start(copilul(req), req.body?.nivel)));
+router.get('/copii/:id/traseu/:tura/intrebare', (req, res) => res.json(Tr.intrebare(copilul(req), req.params.tura)));
+router.post('/copii/:id/traseu/:tura/raspuns', (req, res) => res.json(Tr.raspunde(copilul(req), req.params.tura, req.body?.ales)));
+router.post('/copii/:id/traseu/:tura/gata', (req, res) => res.json(Tr.gata(copilul(req), req.params.tura)));
 
 // ---------- concursul național ----------
 const raspunsK = (res, r, cod = 200) => (r.eroare ? res.status(r.cod).json({ error: r.eroare }) : res.status(cod).json(r));

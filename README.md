@@ -317,6 +317,13 @@ Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e
   corect, aur la 3 corecte la rând, diamant la 5 (15 răspunsuri pe zi gratuit, 80 cu Premium). Serverul verifică la
   fiecare salvare că nu ai pus mai multe cuburi decât aveai. Copilul poate vizita insulele prietenilor și le poate lăsa
   o inimioară pe zi.
+- **Traseul cu obstacole** (3D, three.js): copilul, cu avatarul lui, sare din platformă în platformă peste lavă
+  (goluri, punți înguste, trambuline, platforme care se mișcă sau dispar, bare care se rotesc). Trei trasee noi în
+  fiecare luni (Ușor, Mediu, Greu = Premium), aceleași pentru toți. La fiecare 🚩 răspunde la o întrebare și trece doar
+  cu răspunsul corect; dacă pică în lavă, revine la ultimul 🚩. Timpul se măsoară pe server; clasament cu prietenii,
+  bănuți la sosire (+10 la prima sosire din săptămână pe fiecare traseu).
+- **Timpul în jocuri** (Lumea Cuburilor, Traseul) intră în limita zilnică a contului gratuit: aplicația trimite câte
+  20 de secunde cât timp jocul e deschis, iar la 0 jocul se închide cu „Gata pe azi”.
 - **Concursul național** (clasele I–IV, Matematică + Română, două ediții pe an): administratorul creează ediția în
   cardul „🏆 Concursul național” (datele calificării, ora semifinalei și a finalei, parteneri și premii). Părintele
   înscrie copilul din zona de părinte (oraș + acord). Calificarea: 10 întrebări pe zi, contează cele mai bune 5 zile

@@ -35,12 +35,13 @@
   .f-btn.albastru { background: var(--albastru); box-shadow: 0 4px 0 #1d5fb5; }
   .f-btn.google { background: #fff; color: #1f2937; border: 2px solid #e3e7ef; box-shadow: 0 3px 0 #e3e7ef; display: flex; gap: 10px; align-items: center; justify-content: center; text-decoration: none; }
   /* jocurile de pe drum */
-  .f-jocuri { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .f-jocuri { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
   .f-joc { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; text-align: left; border: 0; border-radius: 18px; padding: 12px; font: inherit; color: #fff; cursor: pointer; box-shadow: 0 4px 0 #0002; }
   .f-joc .ic { grid-row: span 2; font-size: 2rem; }
   .f-joc b { font-size: 1rem; line-height: 1.1; }
   .f-joc small { font-size: .78rem; opacity: .9; }
   .f-joc.lume { background: linear-gradient(135deg, #3fa34d, #2b7a78); }
+  .f-joc.traseu { background: linear-gradient(135deg, #f97316, #dc2626); }
   .f-joc.garderoba { background: linear-gradient(135deg, #8b5cf6, #db2777); }
   /* Lumea Cuburilor */
   body.lume-deschisa { overflow: hidden; }
@@ -49,7 +50,9 @@
   .lume-titlu { font-weight: 900; line-height: 1.1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .lume-titlu small { display: block; font-size: .75rem; color: #64748b; font-weight: 700; }
   .lume-dreapta { margin-left: auto; display: flex; gap: 6px; }
-  .lume-btn { border: 0; background: #f1f3f7; border-radius: 12px; padding: 9px 12px; font: inherit; font-weight: 900; cursor: pointer; white-space: nowrap; }
+  .lume-btn { border: 0; background: #f1f3f7; border-radius: 12px; padding: 9px 10px; font: inherit; font-weight: 900; cursor: pointer; white-space: nowrap; }
+  .lume-btn.timp { background: #e8f2fe; color: #1d5fb5; }
+  .lume-btn.timp.putin { background: #fee2e2; color: #b91c1c; }
   .lume-btn.mina { background: #fde68a; color: #78350f; }
   .lume-btn.inima.dat { background: #ffe4e6; }
   .lume-moduri { position: absolute; top: 64px; left: 50%; transform: translateX(-50%); z-index: 3; display: flex; gap: 4px; background: #ffffffd9; padding: 4px; border-radius: 14px; box-shadow: 0 2px 8px #0002; }
@@ -78,6 +81,17 @@
   .lume-panou { background: #fff; border-radius: 22px; padding: 18px; width: min(100%, 460px); max-height: 100%; overflow-y: auto; display: grid; gap: 10px; touch-action: pan-y; }
   .lume-panou h2 { margin: 0; }
   .lume-mina { display: grid; gap: 10px; }
+  .lume-ecran.traseu { background: #ffd9b3; }
+  .traseu-ceas { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); background: #1e293bd9; color: #fff; font-weight: 900; padding: 8px 14px; border-radius: 14px; white-space: pre; font-variant-numeric: tabular-nums; }
+  .traseu-nivel { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; }
+  .traseu-nivel .ic { font-size: 2.2rem; }
+  .traseu-nivel h2 { margin: 0; font-size: 1.15rem; }
+  .btn-mare.mic { font-size: 1rem; padding: 10px 16px; }
+  .traseu-clasament { display: grid; gap: 4px; margin-top: 12px; }
+  .traseu-clasament .rand { display: grid; grid-template-columns: 30px 28px 1fr auto; gap: 8px; align-items: center; padding: 4px 8px; border-radius: 10px; }
+  .traseu-clasament .rand.eu { background: #fef3c7; font-weight: 800; }
+  .traseu-clasament .timp { font-variant-numeric: tabular-nums; font-weight: 800; }
+  .traseu-timp { font-size: 2.2rem; font-weight: 900; font-variant-numeric: tabular-nums; }
   .lume-mina-sus { display: flex; justify-content: space-between; align-items: center; font-size: 1.2rem; }
   .lume-prieteni { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; }
   .lume-rezultat { display: grid; gap: 10px; justify-items: center; text-align: center; padding: 10px; border-radius: 16px; }
