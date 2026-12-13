@@ -491,10 +491,26 @@
           'div',
           { class: 'rand-btn' },
           e('button', { class: 'btn-mare', onclick: () => intrebari(d, elev, { greseli: info.greseli, exersare }) }, exersare ? '▶ Exersează' : '▶ Începe provocarea'),
+          e('button', { class: 'btn-mic', onclick: () => hartaMea(d, elev) }, '🗺️ Harta mea'),
           d.zi.personal ? null : e('button', { class: 'btn-mic', onclick: () => alegeNume(d) }, 'Nu sunt eu'),
         ),
       ),
     );
+  }
+
+  /** Harta progresului copilului: drumul lecțiilor, cu stele și personajul lui. */
+  async function hartaMea(d, elev) {
+    arata(card(e('p', { class: 'centru' }, 'Se încarcă harta…')));
+    const inapoiZi = e('button', { class: 'btn-mic', onclick: () => startZi(d, elev) }, '← Înapoi');
+    try {
+      const [date, { hartaEl }] = await Promise.all([
+        cere(ZI_TOKEN != null ? `/api/zi/p/${encodeURIComponent(ZI_TOKEN)}/harta` : `/api/zi/${encodeURIComponent(cod)}/elev/${elev.id}/harta`),
+        import('/js/harta.js'),
+      ]);
+      arata(card(e('div', { class: 'rand-btn', style: { justifyContent: 'flex-start', marginTop: 0 } }, inapoiZi), e('h1', {}, '🗺️ Harta mea'), hartaEl(e, date, { mod: 'elev' })));
+    } catch (err) {
+      arata(card(e('p', { class: 'eroare' }, err.message), e('div', { class: 'rand-btn' }, inapoiZi)));
+    }
   }
 
   function rezultatZi(d, elev, r, gresite) {

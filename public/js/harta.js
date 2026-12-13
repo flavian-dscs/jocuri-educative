@@ -1,0 +1,168 @@
+// Harta progresului: drumul lecțiilor, ca o aventură. Aceeași hartă pentru copil, părinți și învățător.
+//   hartaEl(h, date, { mod: 'elev' | 'parinte' | 'clasa' })
+// date vine de la /api/.../harta (vezi server/harta.js).
+import { avatar } from './avatar.js';
+import { numeMaterie } from './materii-nume.js';
+
+const ICON = {
+  matematica: '🔢', romana: '📖', stiinte: '🔬', engleza: '🇬🇧', istorie: '🏰', geografie: '🌍', civica: '🤝', dezvoltare: '🌱', muzica: '🎵', arte: '🎨',
+  logica: '🧩', rutiera: '🚦', siguranta: '⛑️', financiara: '🪙', ecologie: '♻️', online: '💻', cultura: '💡', sah: '♟️', traditii: '🏺', sport: '⚽', franceza: '🇫🇷', germana: '🇩🇪', explorare: '🧭',
+};
+const CULOARE = { matematica: '#2563eb', romana: '#db2777', stiinte: '#059669', engleza: '#7c3aed', istorie: '#b45309', geografie: '#0891b2' };
+const ZIGZAG = [0, 1, 2, 1, 0, -1, -2, -1];
+
+export const iconMaterie = (s) => ICON[s] || '📘';
+
+const CSS = `
+.harta { --c: #2563eb; min-width: 0; }
+.harta-materii { contain: inline-size; display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 10px; scrollbar-width: thin; }
+.harta-materii button { flex: none; border: 2px solid #e5e7eb; background: #fff; border-radius: 14px; padding: 6px 12px; font: inherit; font-weight: 800; cursor: pointer; display: flex; gap: 6px; align-items: center; color: #334155; }
+.harta-materii button small { color: #64748b; font-weight: 700; }
+.harta-materii button.ales { border-color: var(--c); background: color-mix(in srgb, var(--c) 10%, #fff); color: var(--c); }
+.harta-rezumat { font-weight: 800; margin: 4px 0 12px; color: #334155; }
+.harta-rezumat .harta-bara { height: 10px; border-radius: 99px; background: #eef0f4; overflow: hidden; margin-top: 6px; }
+.harta-rezumat .harta-bara span { display: block; height: 100%; background: linear-gradient(90deg, #facc15, #22c55e); border-radius: 99px; }
+.harta-drum { display: grid; gap: 4px; padding-bottom: 8px; }
+.harta-unitate { margin: 14px 0 8px; background: var(--c); color: #fff; border-radius: 16px; padding: 10px 14px; display: flex; justify-content: space-between; gap: 10px; align-items: center; box-shadow: 0 4px 0 color-mix(in srgb, var(--c) 70%, #000); }
+.harta-unitate small { display: block; opacity: .85; font-weight: 700; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }
+.harta-unitate b { font-size: 1.05rem; }
+.harta-unitate .steag { font-size: 1.6rem; flex: none; }
+.harta-unitate.gata { background: #16a34a; box-shadow: 0 4px 0 #166534; }
+.harta-rand.deschis { z-index: 10; }
+.harta-rand { display: flex; justify-content: center; position: relative; min-height: 96px; align-items: flex-start; }
+.harta-loc { position: relative; transform: translateX(calc(var(--x) * 46px)); display: flex; flex-direction: column; align-items: center; }
+.harta-nod { width: 68px; height: 62px; border-radius: 50%; border: 0; cursor: pointer; font-size: 1.6rem; display: grid; place-items: center; background: #e5e7eb; box-shadow: 0 6px 0 #c4c8d0; color: #94a3b8; transition: transform .1s; }
+.harta-nod:active { transform: translateY(4px); box-shadow: 0 2px 0 #c4c8d0; }
+.harta-nod.s1, .harta-nod.s2 { background: #fde68a; box-shadow: 0 6px 0 #f59e0b; color: #92400e; }
+.harta-nod.s3 { background: #facc15; box-shadow: 0 6px 0 #ca8a04; color: #fff; text-shadow: 0 1px 2px #a16207; }
+.harta-nod.aici { outline: 5px solid color-mix(in srgb, var(--c) 35%, transparent); outline-offset: 4px; animation: harta-puls 1.6s ease-in-out infinite; }
+@keyframes harta-puls { 50% { outline-color: color-mix(in srgb, var(--c) 10%, transparent); } }
+.harta-stele { font-size: .85rem; letter-spacing: 1px; margin-top: 8px; color: #d1d5db; line-height: 1; }
+.harta-stele b { color: #f59e0b; font-weight: 400; }
+.harta-eu { position: absolute; top: -6px; display: flex; align-items: center; gap: 4px; white-space: nowrap; pointer-events: none; }
+.harta-eu.dreapta { left: 82px; } .harta-eu.stanga { right: 82px; flex-direction: row-reverse; }
+.harta-eu .nor { background: #fff; border: 2px solid var(--c); color: var(--c); font-weight: 900; font-size: .8rem; border-radius: 10px; padding: 2px 8px; }
+.harta-copii { position: absolute; top: 4px; display: flex; align-items: center; }
+.harta-copii.dreapta { left: 80px; } .harta-copii.stanga { right: 80px; flex-direction: row-reverse; }
+.harta-copii > span { margin-left: -10px; border-radius: 50%; background: #fff; border: 2px solid #fff; box-shadow: 0 1px 3px #0003; display: grid; }
+.harta-copii .plus { width: 30px; height: 30px; place-items: center; font-weight: 900; font-size: .75rem; color: #334155; }
+.harta-stiu { position: absolute; top: 74px; font-size: .7rem; font-weight: 800; color: #64748b; white-space: nowrap; }
+.harta-info { position: absolute; z-index: 5; top: 104px; width: min(290px, 82vw); background: #fff; border: 2px solid var(--c); border-radius: 14px; padding: 10px 12px; box-shadow: 0 8px 24px #0002; text-align: left; font-size: .92rem; }
+.harta-info b { display: block; margin-bottom: 2px; }
+.harta-info .muted { color: #64748b; }
+.harta-info .nume { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px; }
+.harta-info .nume span { background: #f1f5f9; border-radius: 99px; padding: 1px 8px; font-size: .82rem; font-weight: 700; }
+.harta-final { text-align: center; margin-top: 10px; font-size: 3rem; filter: grayscale(1); opacity: .5; }
+.harta-final.gata { filter: none; opacity: 1; }
+.harta-final div { font-size: .9rem; font-weight: 800; color: #64748b; }
+.harta-neincepute { margin-top: 12px; font-size: .88rem; color: #64748b; }
+`;
+function puneCss() {
+  if (document.getElementById('harta-css')) return;
+  const s = document.createElement('style');
+  s.id = 'harta-css';
+  s.textContent = CSS;
+  document.head.append(s);
+}
+
+const steleText = (h, n) => h('div', { class: 'harta-stele', 'aria-label': `${n} din 3 stele` }, [0, 1, 2].map((i) => (i < n ? h('b', {}, '★') : '★')));
+
+const STARE = ['Neîncepută', 'Începută: mai trebuie exersat', 'Aproape învățată', 'Învățată! ⭐'];
+
+/** Harta. opt.mod: 'elev' (copilul își vede drumul), 'parinte', 'clasa' (învățătorul). */
+export function hartaEl(h, date, opt = {}) {
+  puneCss();
+  const mod = opt.mod || 'elev';
+  const clasa = mod === 'clasa';
+  const elevi = new Map((date.elevi || []).map((e) => [e.id, e]));
+  const materii = date.materii.filter((m) => m.total);
+  let ales = materii.find((m) => m.subject === (opt.materie || date.deschide))?.subject || materii[0]?.subject;
+  const rad = h('div', { class: 'harta' });
+  const sus = h('div', { class: 'harta-materii', role: 'tablist' });
+  const corp = h('div', {});
+  rad.append(sus, corp);
+
+  function deseneaza() {
+    const m = materii.find((x) => x.subject === ales);
+    rad.style.setProperty('--c', CULOARE[m.subject] || '#2563eb');
+    sus.replaceChildren(
+      ...materii.map((x) =>
+        h('button', { type: 'button', role: 'tab', class: x.subject === ales ? 'ales' : '', 'aria-selected': String(x.subject === ales), onclick: () => ((ales = x.subject), deseneaza()) },
+          iconMaterie(x.subject), ' ', x.nume || numeMaterie(x.subject),
+          clasa ? null : h('small', {}, `${x.stiute}/${x.total}`)),
+      ),
+    );
+    corp.replaceChildren(...drum(m));
+    sus.querySelector('.ales')?.scrollIntoView?.({ block: 'nearest', inline: 'nearest' });
+  }
+
+  function rezumat(m) {
+    if (clasa) {
+      const lucreaza = date.elevi.length - m.neincepute.length;
+      return h('div', { class: 'harta-rezumat' }, `${lucreaza} din ${date.elevi.length} copii au început ${m.nume}. Apasă pe o lecție ca să vezi cine e acolo.`);
+    }
+    const p = Math.round((100 * m.stiute) / m.total);
+    const cine = mod === 'elev' ? 'Ai învățat' : `${date.elev.first_name} a învățat`;
+    return h('div', { class: 'harta-rezumat' },
+      m.stiute === m.total ? `🏆 ${cine} toată materia!` : `${cine} ${m.stiute} din ${m.total} lecții · ${m.unitatiGata} din ${m.unitati.length} unități gata`,
+      h('div', { class: 'harta-bara' }, h('span', { style: { width: `${Math.max(2, p)}%` } })));
+  }
+
+  function drum(m) {
+    let i = 0;
+    let deschis = null;
+    const toate = m.unitati.flatMap((u) => u.lectii);
+    const gataTot = clasa ? false : toate.every((l) => l.stele === 3);
+    const out = [rezumat(m)];
+    const cale = h('div', { class: 'harta-drum' });
+    m.unitati.forEach((u, ui) => {
+      const gata = clasa ? false : u.gata;
+      cale.append(
+        h('div', { class: `harta-unitate ${gata ? 'gata' : ''}` },
+          h('div', {}, h('small', {}, `Unitatea ${ui + 1}`), h('b', {}, u.titlu)),
+          clasa ? (u.gata ? h('span', { class: 'steag', title: `${u.gata} copii au terminat unitatea` }, `🏁 ${u.gata}`) : null) : h('span', { class: 'steag' }, gata ? '🏁' : iconMaterie(m.subject))),
+      );
+      for (const l of u.lectii) {
+        const x = ZIGZAG[i++ % ZIGZAG.length];
+        const parte = x > 0 ? 'stanga' : 'dreapta';
+        const eAici = !clasa && m.aici === l.id;
+        const s = clasa ? (l.stiu ? 3 : l.lucreaza ? 1 : 0) : l.stele;
+        const nod = h('button', { type: 'button', class: `harta-nod s${s} ${eAici ? 'aici' : ''}`, 'aria-label': l.titlu }, s === 3 ? '✓' : eAici ? '▶' : '★');
+        const loc = h('div', { class: 'harta-loc' }, nod, clasa ? null : steleText(h, s));
+        loc.style.setProperty('--x', x);
+        if (eAici)
+          loc.append(h('div', { class: `harta-eu ${parte}` }, avatar(date.elev, 46), h('span', { class: 'nor' }, mod === 'elev' ? 'Ești aici!' : `${date.elev.first_name} e aici`)));
+        if (clasa) {
+          if (l.aici.length) loc.append(h('div', { class: `harta-copii ${parte}` }, l.aici.slice(0, 3).map((id) => h('span', { title: elevi.get(id)?.first_name }, avatar(elevi.get(id), 30))), l.aici.length > 3 ? h('span', { class: 'plus' }, `+${l.aici.length - 3}`) : null));
+          loc.append(h('div', { class: 'harta-stiu' }, `${l.stiu}/${date.elevi.length} știu`));
+        }
+        nod.onclick = () => {
+          const era = deschis?.dataset.id;
+          if (deschis) deschis.closest('.harta-rand')?.classList.remove('deschis'), deschis.remove();
+          deschis = null;
+          if (era === l.id) return;
+          deschis = h('div', { class: 'harta-info', 'data-id': l.id },
+            h('b', {}, l.titlu),
+            clasa
+              ? [h('div', { class: 'muted' }, `${l.stiu} din ${date.elevi.length} copii o știu · ${l.lucreaza} lucrează la ea`),
+                 l.aici.length ? h('div', { class: 'nume' }, h('div', { class: 'muted', style: { width: '100%' } }, 'Sunt acum aici:'), l.aici.map((id) => h('span', {}, `${elevi.get(id)?.first_name} ${elevi.get(id)?.last_name?.[0] || ''}.`))) : null]
+              : h('div', { class: 'muted' }, STARE[s], s > 0 && s < 3 && mod === 'elev' ? '. La Provocarea zilei revin întrebări de aici.' : ''),
+          );
+          loc.append(deschis);
+          rand.classList.add('deschis');
+        };
+        const rand = h('div', { class: 'harta-rand' }, loc);
+        cale.append(rand);
+      }
+    });
+    cale.append(h('div', { class: `harta-final ${gataTot ? 'gata' : ''}` }, '🏆', h('div', {}, clasa ? `Finalul drumului la ${m.nume}` : gataTot ? 'Toată materia, gata!' : `La final: toată materia ${m.nume}`)));
+    out.push(cale);
+    if (clasa && m.neincepute.length)
+      out.push(h('div', { class: 'harta-neincepute' }, `Încă n-au început ${m.nume}: `, m.neincepute.map((id) => elevi.get(id)?.first_name).join(', ')));
+    return out;
+  }
+
+  if (!materii.length) rad.append(h('p', {}, 'Nu avem încă lecții pentru această clasă.'));
+  else deseneaza();
+  return rad;
+}

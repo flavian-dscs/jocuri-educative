@@ -38,6 +38,7 @@ import { h } from '/js/ui.js';
 import { avatar } from '/js/avatar.js';
 import { numeMaterie, procentBara } from '/js/materii-nume.js';
 import { catalogLectii } from '/js/lectii.js';
+import { hartaEl } from '/js/harta.js';
 
 const app = document.getElementById('app');
 const token = location.pathname.split('/')[2] || '';
@@ -80,6 +81,8 @@ try {
       !r.raspunsuri && !r.provocare.zile && !r.teme.length ? h('p', { class: 'muted' }, 'Săptămâna aceasta nu avem încă răspunsuri de la copil.') : null,
     );
   }
+  const harta = h('section', { class: 'p-card' }, h('h2', {}, '🗺️ Harta lecțiilor'), h('p', { class: 'muted small', style: { marginTop: 0 } }, 'Drumul prin lecțiile clasei, ca într-o aventură. Stelele arată cât de bine știe fiecare lecție; ✓ înseamnă învățată. Apăsați pe o lecție pentru detalii.'), h('p', { class: 'muted' }, 'Se încarcă…'));
+  fetch(`/api/parinte/${encodeURIComponent(token)}/harta`).then((r) => (r.ok ? r.json() : null)).then((date) => (date ? harta.lastChild.replaceWith(hartaEl(h, date, { mod: 'parinte' })) : harta.remove())).catch(() => harta.remove());
   app.replaceChildren(
     h(
       'section',
@@ -103,6 +106,7 @@ try {
       h('div', { class: 'p-tile' }, h('span', {}, 'Albumul'), h('b', {}, `📒 ${d.album.lipite} / ${d.album.total}`)),
     ),
     raportSapt(d),
+    harta,
     d.diplome?.length
       ? h('section', { class: 'p-card' },
           h('h2', {}, `🏆 Diplome (${d.diplome.length})`),

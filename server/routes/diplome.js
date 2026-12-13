@@ -102,4 +102,4 @@ pub.get('/parinte/:token/diplome/tipar', (req, res) => {
   res.json({ diplome: D.deTiparit(rows) });
 });
 
-module.exports = { prof, pub, lista };
+module.exports = { prof, pub, lista, elevParinte };

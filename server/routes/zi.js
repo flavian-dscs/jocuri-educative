@@ -288,4 +288,4 @@ prof.post('/classes/:id/zi/linkuri/:sid/nou', (req, res) => {
   res.json({ token: one('SELECT zi_token FROM students WHERE id = ?', s.id).zi_token });
 });
 
-module.exports = { pub, prof, serie, ziRo, plus, deScoala, luni, lectii, tokenElev, zileFacute, PRAGURI };
+module.exports = { pub, prof, elevDupaToken, clasaDupaCod, elevulClasei, serie, ziRo, plus, deScoala, luni, lectii, tokenElev, zileFacute, PRAGURI };

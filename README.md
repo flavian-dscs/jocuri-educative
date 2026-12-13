@@ -257,6 +257,18 @@ Fiecare elev are un album cu 6 pagini a câte 10 abțibilduri: eroi și domnitor
 - Învățătorul scrie un mesaj pentru toată clasa și, dacă vrea, câte unul pentru fiecare copil. Tot el alege dacă părinții văd și media clasei (implicit, nu).
 - Pentru fiecare copil, **📋 WhatsApp** copiază un mesaj gata de trimis (cu linkul paginii părinților), iar **💬 Deschide WhatsApp** îl deschide direct. Cu ◀ ▶ se văd și săptămânile trecute.
 
+## Harta progresului
+
+Drumul lecțiilor din programă, ca o aventură: pe fiecare materie, unitățile în ordinea din manual,
+iar în fiecare unitate lecțiile ca niște insule. Fiecare lecție are 0–3 stele (⭐ începută,
+⭐⭐ cel puțin 3 răspunsuri și 60% corecte, ⭐⭐⭐ învățată: cel puțin 3 răspunsuri și 80% corecte,
+aceeași regulă ca la diplome). Unitatea terminată primește steagul 🏁.
+
+- **Copilul** își vede harta din Provocarea zilei, cu butonul „🗺️ Harta mea”; personajul lui stă
+  pe lecția la care lucrează acum („Ești aici!”).
+- **Părinții** văd aceeași hartă pe pagina lor.
+- **Învățătorul** deschide „Harta clasei”: pe fiecare lecție, câți copii o știu și cine lucrează acum la ea.
+
 ## Diplome
 
 Diplomele vin **singure**: când un copil învață o unitate întreagă (fiecare lecție

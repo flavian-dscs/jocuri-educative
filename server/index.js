@@ -65,11 +65,14 @@ function createApp() {
   app.use('/api', zi.pub);
   const diplome = require('./routes/diplome');
   app.use('/api', diplome.pub); // fără cont: provocarea zilnică (codul clasei sau linkul personal)
+  const harta = require('./routes/harta');
+  app.use('/api', harta.pub);
   app.use('/api', require('./routes/classes'));
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/questions'));
   app.use('/api', zi.prof);
   app.use('/api', diplome.prof);
+  app.use('/api', harta.prof);
   app.use('/api', require('./routes/saptamana').prof);
   app.use('/api', teme.prof);
 

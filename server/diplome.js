@@ -78,4 +78,4 @@ function deTiparit(rows) {
   });
 }
 
-module.exports = { MODELE, SERII, acorda, verificaUnitati, verificaSerie, verificaAlbum, deTiparit };
+module.exports = { MODELE, SERII, PRAG, acorda, verificaUnitati, verificaSerie, verificaAlbum, deTiparit };
