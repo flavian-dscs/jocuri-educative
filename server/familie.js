@@ -111,6 +111,7 @@ function rasplata(s, corecte, prima) {
   const inainte = withProgress(s).level;
   run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', xp, coins, s.id);
   require('./comunitate').adaugaXp(s, xp); // liga săptămânală
+  if (prima) require('./animale').caldura(s); // oul animăluțului se încălzește
   const dupa = withProgress(one('SELECT * FROM students WHERE id = ?', s.id));
   return { xp, coins, level: dupa.level, levelUp: dupa.level > inainte };
 }

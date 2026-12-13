@@ -1131,6 +1131,12 @@ function cronometruJoc(c, ramas, laFinal) {
   arata(ramas);
   let oprit = false;
   const t = ramas == null ? null : setInterval(async () => {
+    if (!oprit && !pill.isConnected) {
+      // ecranul s-a închis
+      oprit = true;
+      clearInterval(t);
+      return;
+    }
     if (oprit || document.visibilityState !== 'visible') return;
     try {
       const r = await api(`/copii/${c.id}/joc/timp`, { sec: 20 });
@@ -1151,7 +1157,123 @@ function jocuriCard(c) {
   return h('div', { class: 'f-jocuri' },
     h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🧱'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula')),
     h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!')),
+    h('button', { class: 'f-joc animale', onclick: () => animaleEcran(c) }, h('span', { class: 'ic' }, '🥚'), h('b', {}, 'Animăluțele mele'), h('small', {}, 'Clocește și crește-le')),
+    h('button', { class: 'f-joc magazin', onclick: () => magazinEcran(c) }, h('span', { class: 'ic' }, '🏪'), h('b', {}, 'Magazinul meu'), h('small', {}, 'Vinde și dă restul')),
     h('button', { class: 'f-joc garderoba', onclick: () => garderoba(c) }, h('span', { class: 'ic' }, '👕'), h('b', {}, 'Garderoba'), h('small', {}, 'Îmbracă-ți personajul')));
+}
+
+// =================================================================== animăluțele
+const RAR = { comun: 'Comun', rar: 'Rar ✨', legendar: 'LEGENDAR 🌟' };
+const stele = (e) => '⭐'.repeat(e) + '☆'.repeat(3 - e);
+function animalEl(a, mare) {
+  return h('div', { class: `f-animal ${a.raritate} ${mare ? 'mare' : ''} etapa${a.etapa || 1}` }, h('span', { class: 'em' }, a.emoji || '❓'));
+}
+async function animaleEcran(c) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  let d;
+  try {
+    d = await api(`/copii/${c.id}/animale`);
+  } catch (e) {
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
+  }
+  const ceas = cronometruJoc(c, d.ramas, () => gataPeAzi(c));
+  const mesaj = h('div', {});
+  const clocire = async (cumpara) => {
+    try {
+      const r = await api(`/copii/${c.id}/animale/clocire`, { cumpara });
+      aratClocirea(r);
+    } catch (e) {
+      mesaj.replaceChildren(eroare(e.message));
+    }
+  };
+  function aratClocirea(r) {
+    const ou = h('div', { class: 'f-ou clatina' }, '🥚');
+    const strat = h('div', { class: 'f-clocire' }, ou, h('p', { class: 'f-sub' }, 'Se clocește…'));
+    document.body.append(strat);
+    setTimeout(() => {
+      strat.replaceChildren(
+        h('div', { class: 'f-clocire-card' },
+          h('div', { class: 'f-raritate' }, RAR[r.animal.raritate]),
+          animalEl(r.animal, true),
+          h('h2', {}, r.animal.nume),
+          h('p', { class: 'f-sub' }, r.nou ? 'Un animăluț nou în albumul tău! 🎉' : 'Încă unul! Crește-l mare! 💪'),
+          h('button', { class: 'btn-mare', onclick: () => (strat.remove(), animaleEcran(c)) }, '🐾 Super!')));
+    }, 1800);
+  }
+  const ou = d.ou;
+  const ouCard = card(
+    h('div', { class: 'f-ou-rand' },
+      h('div', { class: `f-ou ${ou.gata ? 'clatina' : ''}` }, '🥚'),
+      h('div', {},
+        h('h2', {}, ou.gata ? 'Oul e gata!' : 'Oul tău'),
+        h('div', { class: 'f-bara-xp' }, h('span', { style: { width: `${(100 * ou.caldura) / ou.necesar}%` } })),
+        h('p', { class: 'f-mic' }, ou.gata ? 'Atinge „Clocește” să vezi ce iese!' : `🔥 ${ou.caldura}/${ou.necesar} lecții noi. Fiecare lecție nouă încălzește oul.`))),
+    h('div', { class: 'f-rand-btn' },
+      ou.gata ? h('button', { class: 'btn-mare', onclick: () => clocire(false) }, '🐣 Clocește!') : null,
+      h('button', { class: 'f-btn alb', onclick: () => clocire(true) }, `Cumpără un ou · 🪙 ${d.pret_ou}`)),
+    mesaj);
+  const lista = d.animale.length
+    ? card(h('h2', {}, '🐾 Animăluțele mele'), h('div', { class: 'f-animale' }, d.animale.map((a) => h('button', { class: `f-animal-btn ${a.ales ? 'ales' : ''}`, onclick: () => animalEcran(c, a, d) }, animalEl(a), h('b', {}, a.nume), h('small', {}, stele(a.etapa)), a.ales ? h('span', { class: 'f-insigna' }, '🤝') : null))))
+    : card(h('p', { class: 'f-sub f-centru' }, 'Încă nu ai niciun animăluț. Fă lecții noi ca să clocești primul ou! 🥚'));
+  const album = card(h('h2', {}, `📖 Albumul (${d.album.filter((x) => x.emoji).length}/${d.album.length})`),
+    h('div', { class: 'f-album-animale' }, d.album.map((x) => h('div', { class: `f-album-loc ${x.raritate} ${x.emoji ? '' : 'gol'}` }, h('span', {}, x.emoji || '❓'), h('small', {}, x.nume)))));
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '🐾 Animăluțele mele', h('small', {}, `🍎 hrană azi: ${d.hrana.azi}/${d.hrana.max}`)), h('div', { class: 'dreapta' }, ceas.pill, h('span', { class: 'f-pill bani' }, `🪙 ${d.bani}`))),
+    ouCard, lista, album);
+}
+
+async function animalEcran(c, a, d) {
+  const zona = h('div', {});
+  const mare = h('div', { class: 'f-animal-scena' }, animalEl(a, true));
+  const info = h('div', {});
+  const ceas = cronometruJoc(c, d.ramas, () => gataPeAzi(c));
+  const deseneazaInfo = () => info.replaceChildren(
+    h('div', { class: 'f-raritate' }, RAR[a.raritate]),
+    h('h1', {}, a.nume),
+    h('div', { class: 'f-centru' }, stele(a.etapa), a.etapa < 3 ? ` · următoarea etapă la ${a.urmatoarea} XP` : ' · etapa maximă!'),
+    h('div', { class: 'f-bara-xp mare' }, h('span', { style: { width: `${Math.min(100, (100 * a.xp) / a.urmatoarea)}%` } })),
+    h('div', { class: 'f-mic f-centru' }, `${a.xp} XP`),
+    h('div', { class: 'f-rand-btn' },
+      h('button', { class: 'btn-mare', onclick: hraneste }, '🍎 Hrănește'),
+      a.ales ? h('span', { class: 'f-pill' }, '🤝 Te însoțește') : h('button', { class: 'f-btn alb', onclick: async () => {
+        await api(`/copii/${c.id}/animale/${a.id}/alege`, {});
+        d.animale.forEach((x) => (x.ales = x.id === a.id));
+        a.ales = true;
+        deseneazaInfo();
+      } }, '🤝 Ia-l cu tine')),
+    h('p', { class: 'f-mic f-centru' }, 'Animăluțul ales te însoțește pe insulă și pe traseu.'));
+  async function hraneste() {
+    let q;
+    try {
+      q = await api(`/copii/${c.id}/animale/${a.id}/intrebare`);
+    } catch (e) {
+      return zona.replaceChildren(eroare(e.message));
+    }
+    if (q.satul) return zona.replaceChildren(card(h('p', { class: 'f-sub f-centru' }, `😋 ${a.nume} e sătul pe azi (${q.hrana.azi}/${q.hrana.max}). Revino mâine!${q.hrana.max < 20 ? ' Cu Premium poate mânca de 4 ori mai mult. ⭐' : ''}`)));
+    if (q.maxim) return zona.replaceChildren(card(h('p', { class: 'f-sub f-centru' }, `🏆 ${a.nume} a crescut la maximum! Clocește alt ou ca să ai un animăluț nou.`)));
+    const variante = q.choices.map((t, k) => h('button', { class: 'f-varianta', onclick: async () => {
+      variante.forEach((b) => (b.disabled = true));
+      const r = await api(`/copii/${c.id}/animale/${a.id}/raspuns`, { ales: k });
+      variante[r.corectIndex].classList.add('bine');
+      if (!r.corect) variante[k].classList.add('rau');
+      Object.assign(a, r.animal);
+      d.hrana = { ...d.hrana, ...r.hrana };
+      mare.replaceChildren(animalEl(a, true), h('span', { class: 'f-hrana-plus' }, r.corect ? `+${d.hrana.corect} XP 😋` : '+5 XP'));
+      deseneazaInfo();
+      zona.firstChild.append(h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: hraneste }, '🍎 Încă o gustare'), h('button', { class: 'f-btn alb', onclick: () => zona.replaceChildren() }, 'Gata')));
+      if (r.evoluat) {
+        const strat = h('div', { class: 'f-clocire' }, h('div', { class: 'f-clocire-card' }, h('div', { class: 'f-raritate' }, '✨ A EVOLUAT! ✨'), animalEl(a, true), h('h2', {}, `${a.nume} a crescut!`), h('p', { class: 'f-sub' }, stele(a.etapa)), h('button', { class: 'btn-mare', onclick: () => strat.remove() }, 'Uau! 🎉')));
+        document.body.append(strat);
+      }
+    } }, t));
+    zona.replaceChildren(card(h('div', { class: 'lume-mina' }, h('div', { class: 'f-mic' }, `🍎 Răspunde corect ca să-l hrănești · ${d.hrana.azi}/${d.hrana.max} azi`), q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), h('div', { class: 'f-variante' }, variante))));
+    zona.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  deseneazaInfo();
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => animaleEcran(c) }, '←'), h('div', { class: 'nume' }, a.nume, h('small', {}, RAR[a.raritate])), h('div', { class: 'dreapta' }, ceas.pill)),
+    card(mare, info),
+    zona);
 }
 
 const timpText = (ms) => {
@@ -1296,6 +1418,7 @@ async function traseuJoc(c, d, n, t) {
     puncte: t.puncte,
     dificultate: t.dificultate,
     avatarSVG: avatarSVG({ gender: d.eu.gender, level: d.eu.level, tinuta: d.eu.tinuta }),
+    animal: d.eu.animal,
     laPunct: (k, final) => intreaba(k, final),
   });
 }
@@ -1355,6 +1478,7 @@ async function lumeEcran(c, altId = null) {
     inventar: d.inventar,
     editabil: !altId,
     avatarSVG: avatarSVG({ gender: eu.gender, level: eu.level, tinuta: eu.tinuta }),
+    animal: altId ? null : d.eu.animal,
     salveaza: (b) => api(`/copii/${c.id}/lume`, { blocuri: b }, 'PUT'),
   });
   deseneazaModuri();
@@ -1416,6 +1540,129 @@ async function lumeEcran(c, altId = null) {
         h('div', { class: 'f-variante' }, variante)));
     }
     urmatoarea();
+  }
+}
+
+// =================================================================== magazinul meu
+const sumaLei = (bani) => (bani % 100 ? `${(bani / 100).toFixed(2).replace('.', ',')} lei` : `${bani / 100} ${bani === 100 ? 'leu' : 'lei'}`);
+const bancnotaText = (b) => (b < 100 ? `${b} bani` : sumaLei(b));
+function bancnota(b, onclick) {
+  return h('button', { class: `f-bani b${b} ${b < 100 ? 'moneda' : ''}`, onclick, title: bancnotaText(b) }, b < 100 ? '50' : String(b / 100), h('small', {}, b < 100 ? 'bani' : b === 100 ? 'leu' : 'lei'));
+}
+async function magazinEcran(c, tab = 'vanzare') {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  let d;
+  try {
+    d = await api(`/copii/${c.id}/magazin`);
+  } catch (e) {
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
+  }
+  if (d.ramas === 0) return gataPeAzi(c);
+  const T = d.teme.find((t) => t.id === d.tema);
+  const ceas = cronometruJoc(c, d.ramas, () => gataPeAzi(c));
+  const banii = h('span', { class: 'f-pill bani' }, `💰 ${d.lei} lei`);
+  const clientEl = h('div', { class: 'f-mag-client' });
+  const scena = h('div', { class: `f-mag-scena ${d.tema}` },
+    h('div', { class: 'f-mag-copertina' }),
+    h('div', { class: 'f-mag-firma' }, `${T.icon} ${T.nume} lui ${c.first_name}`, d.decor.some((x) => x.id === 'firma' && x.are) ? ' ⭐' : ''),
+    h('div', { class: 'f-mag-raft' }, d.produse.filter((p) => p.deblocat).map((p) => h('div', { class: 'f-mag-produs' }, h('span', { class: 'em' }, p.emoji), h('span', { class: 'pret' }, sumaLei(p.pret))))),
+    h('div', { class: 'f-mag-decor' }, d.decor.filter((x) => x.are && x.id !== 'firma').map((x) => h('span', {}, x.emoji))),
+    clientEl,
+    h('div', { class: 'f-mag-tejghea' }));
+  const zona = h('div', {});
+  const tabs = h('div', { class: 'f-tab' },
+    h('button', { class: tab === 'vanzare' ? 'ales' : '', onclick: () => magazinEcran(c, 'vanzare') }, '🛒 Vânzare'),
+    h('button', { class: tab === 'imbunatatiri' ? 'ales' : '', onclick: () => magazinEcran(c, 'imbunatatiri') }, '🔨 Îmbunătățiri'));
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, `🏪 Magazinul meu`, h('small', {}, `⭐ ${d.stele} · clienți azi ${d.clienti.azi}/${d.clienti.max}`)), h('div', { class: 'dreapta' }, ceas.pill, banii)),
+    card(scena),
+    card(tabs, zona),
+  );
+
+  if (tab === 'imbunatatiri') return imbunatatiri();
+  asteapta();
+
+  function asteapta() {
+    clientEl.replaceChildren();
+    zona.replaceChildren(h('div', { class: 'f-intro' }, h('p', { class: 'f-sub' }, 'Clienții plătesc, iar tu calculezi cât costă și dai restul corect. Cu banii câștigați deblochezi produse noi și decor! 💰'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: urmatorul }, '🔔 Deschide ușa'))));
+  }
+  async function urmatorul() {
+    let x;
+    try {
+      x = await api(`/copii/${c.id}/magazin/client`, {});
+    } catch (e) {
+      return zona.replaceChildren(eroare(e.message));
+    }
+    if (x.inchis) {
+      clientEl.replaceChildren();
+      return zona.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🌙'), h('h2', {}, 'Magazinul s-a închis pe azi'), h('p', { class: 'f-sub' }, `Ai servit ${x.clienti.azi} clienți. Revino mâine!${x.clienti.max < 30 ? ' Cu Premium vin 60 de clienți pe zi. ⭐' : ''}`)));
+    }
+    const comanda = x.comanda.map((p) => `${p.cant} × ${p.emoji} ${p.nume}`).join(', ');
+    clientEl.replaceChildren(h('div', { class: 'f-mag-om intra' }, x.client.emoji), h('div', { class: 'f-mag-bula' }, h('b', {}, `${x.client.nume}: `), `Bună ziua! Aș vrea ${comanda}.`));
+    const detalii = h('div', { class: 'f-mag-comanda' }, x.comanda.map((p) => h('div', {}, h('span', {}, `${p.cant} × ${p.emoji} ${p.nume}`), h('span', {}, `${sumaLei(p.pret)} bucata`))));
+    const variante = x.optiuni.map((v) => h('button', { class: 'f-varianta', onclick: async () => {
+      variante.forEach((b) => (b.disabled = true));
+      const r = await api(`/copii/${c.id}/magazin/total`, { total: v });
+      variante.forEach((b, i) => x.optiuni[i] === r.total && b.classList.add('bine'));
+      if (!r.corect) b0(v).classList.add('rau');
+      const expl = h('div', { class: `lume-rezultat ${r.corect ? 'bine' : 'rau'}` }, h('b', {}, r.corect ? `Corect! Totalul este ${sumaLei(r.total)}. 👏` : `Totalul corect este ${sumaLei(r.total)}: ${x.comanda.map((p) => `${p.cant} × ${sumaLei(p.pret)}`).join(' + ')}.`));
+      zona.firstChild.append(expl);
+      setTimeout(() => rest(x, r.total), r.corect ? 900 : 2600);
+    } }, sumaLei(v)));
+    const b0 = (v) => variante[x.optiuni.indexOf(v)];
+    zona.replaceChildren(h('div', { class: 'lume-mina' }, h('h2', { class: 'f-intrebare' }, '🧮 Cât costă tot?'), detalii, h('div', { class: 'f-variante doua' }, variante)));
+  }
+  function rest(x, total) {
+    const tava = [];
+    const tavaEl = h('div', { class: 'f-mag-tava' });
+    const suma = h('b', {});
+    const deseneaza = () => {
+      tavaEl.replaceChildren(...(tava.length ? tava.map((b, i) => bancnota(b, () => (tava.splice(i, 1), deseneaza()))) : [h('span', { class: 'f-mic' }, 'Atinge bancnotele de jos ca să le pui aici.')]));
+      suma.textContent = `Ai pus: ${sumaLei(tava.reduce((a, b) => a + b, 0))}`;
+    };
+    zona.replaceChildren(h('div', { class: 'lume-mina' },
+      h('h2', { class: 'f-intrebare' }, '💵 Dă restul'),
+      h('p', { class: 'f-sub f-centru' }, `Totalul este ${sumaLei(total)}. ${x.client.nume} îți dă:`),
+      h('div', { class: 'f-centru' }, bancnota(x.plata, () => {})),
+      h('p', { class: 'f-sub f-centru' }, 'Cât rest îi dai?'),
+      tavaEl, h('div', { class: 'f-centru' }, suma),
+      h('div', { class: 'f-mag-casa' }, d.bancnote.map((b) => bancnota(b, () => (tava.push(b), deseneaza())))),
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: async (e) => {
+        e.currentTarget.disabled = true;
+        const r = await api(`/copii/${c.id}/magazin/raspuns`, { rest: tava.reduce((a, b) => a + b, 0) });
+        d.lei = r.lei;
+        banii.textContent = `💰 ${r.lei} lei`;
+        const fericit = r.corect_total && r.corect_rest;
+        clientEl.querySelector('.f-mag-om').textContent = fericit ? '😄' : r.corect_rest ? '🙂' : '😕';
+        clientEl.querySelector('.f-mag-bula').replaceChildren(fericit ? 'Mulțumesc! Revin cu drag! 💛' : r.corect_rest ? 'Mulțumesc!' : `Hm, restul trebuia să fie ${sumaLei(r.rest)}.`);
+        zona.replaceChildren(h('div', { class: `lume-rezultat ${r.corect_rest ? 'bine' : 'rau'}` },
+          h('span', { class: 'mare' }, fericit ? '🤩' : r.corect_rest ? '🙂' : '🤔'),
+          h('b', {}, r.corect_rest ? `Rest corect: ${sumaLei(r.rest)}!` : `Restul corect era ${sumaLei(r.rest)}: ${sumaLei(r.plata)} − ${sumaLei(r.total)} = ${sumaLei(r.rest)}.`),
+          r.castig ? h('div', { class: 'f-recompensa' }, h('span', {}, `💰 +${r.castig} lei`), r.banuti ? h('span', {}, `🪙 +${r.banuti} bănuț`) : null) : null,
+          h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: urmatorul }, '🔔 Următorul client'))));
+      } }, '✔ Dă restul'))));
+    deseneaza();
+  }
+  function imbunatatiri() {
+    const cumpara = async (tip, id) => {
+      try {
+        await api(`/copii/${c.id}/magazin/cumpara`, { tip, id });
+        magazinEcran(c, 'imbunatatiri');
+      } catch (e) {
+        zona.prepend(eroare(e.message));
+      }
+    };
+    const rand = (em, nume, sub, actiune) => h('div', { class: 'f-mag-rand' }, h('span', { class: 'em' }, em), h('div', {}, h('b', {}, nume), h('div', { class: 'f-mic' }, sub)), actiune);
+    zona.replaceChildren(
+      h('h3', {}, `🛍️ Produse noi pentru ${T.nume.toLowerCase()}`),
+      ...d.produse.map((p) => rand(p.emoji, p.nume, `se vinde cu ${sumaLei(p.pret)}`, p.deblocat ? h('span', { class: 'f-pill' }, '✓ pe raft') : h('button', { class: 'f-btn', disabled: d.lei < p.cost, onclick: () => cumpara('produs', p.id) }, `💰 ${p.cost} lei`))),
+      h('h3', {}, '🎨 Decor (clienții lasă bacșiș!)'),
+      ...d.decor.map((x) => rand(x.emoji, x.nume, '+5% bacșiș la clienții mulțumiți', x.are ? h('span', { class: 'f-pill' }, '✓ al tău') : h('button', { class: 'f-btn', disabled: d.lei < x.cost, onclick: () => cumpara('decor', x.id) }, `💰 ${x.cost} lei`))),
+      h('h3', {}, '🏪 Magazinele tale'),
+      ...d.teme.map((t) => rand(t.icon, t.nume, t.id === d.tema ? 'deschis acum' : t.deblocat ? 'poți să-l deschizi' : t.premium && !d.premium ? 'doar cu Premium ⭐' : `costă ${t.cost} lei`,
+        t.id === d.tema ? h('span', { class: 'f-pill' }, '✓ acum')
+          : t.deblocat ? h('button', { class: 'f-btn alb', onclick: async () => (await api(`/copii/${c.id}/magazin/tema`, { id: t.id }), magazinEcran(c, 'imbunatatiri')) }, 'Deschide')
+            : h('button', { class: 'f-btn', disabled: d.lei < t.cost || (t.premium && !d.premium), onclick: () => cumpara('tema', t.id) }, `💰 ${t.cost} lei`))));
   }
 }
 

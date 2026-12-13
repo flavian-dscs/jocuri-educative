@@ -169,6 +169,11 @@ export class Traseu {
     this.umbra.rotation.x = -Math.PI / 2;
     sc.add(this.umbra);
     this.avatar();
+    if (o.animal) {
+      this.animal = textSprite(o.animal, 0.9);
+      this.animal.position.set(0.8, 0.5, -0.8);
+      sc.add(this.animal);
+    }
 
     this.joy = { x: 0, y: 0 };
     this.taste = {};
@@ -353,6 +358,11 @@ export class Traseu {
     this.camera.position.lerp(dorit, Math.min(1, dt * 8));
     this.camera.lookAt(tinta);
     if (this.sprite) this.sprite.position.set(p.x, p.y + 0.67, p.z);
+    if (this.animal) {
+      // animăluțul te urmează, puțin în spate, țopăind
+      const d = new THREE.Vector3(p.x - Math.sin(this.yaw) * 1.1 + Math.cos(this.yaw) * 0.7, p.y + 0.45 + Math.abs(Math.sin(t * 8)) * 0.2, p.z - Math.cos(this.yaw) * 1.1 - Math.sin(this.yaw) * 0.7);
+      this.animal.position.lerp(d, Math.min(1, dt * 6));
+    }
     // umbra pe platforma de dedesubt
     let sub = -8;
     for (const q of this.P) if (q.activ && Math.abs(p.x - q.cx) < q.w / 2 && Math.abs(p.z - q.z) < q.d / 2 && q.y <= p.y + 0.01 && q.y > sub) sub = q.y;

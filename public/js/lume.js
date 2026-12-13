@@ -384,6 +384,7 @@ export class Lume {
     this.sari.style.display = ex ? '' : 'none';
     this.tinta.visible = false;
     if (this.sprite) this.sprite.visible = !ex;
+    if (this.animal) this.animal.visible = !ex;
     this.ajutor.textContent = ex
       ? 'Mergi cu joystick-ul (sau W A S D). Trage cu degetul ca să te uiți în jur. Atinge ecranul ca să sapi sau să pui un cub acolo unde e ținta.'
       : 'Trage cu degetul ca să rotești insula, ciupește ca să o apropii. Alege jos un cub și atinge insula ca să-l pui.';
@@ -396,8 +397,22 @@ export class Lume {
     }
   }
 
-  // ---------- avatarul copilului (în modul Construiește stă pe insulă) ----------
+  // ---------- avatarul copilului (în modul Construiește stă pe insulă), cu animăluțul lui ----------
   avatar() {
+    if (this.o.animal) {
+      const cv = document.createElement('canvas');
+      cv.width = cv.height = 128;
+      const g = cv.getContext('2d');
+      g.font = '100px system-ui, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+      g.textAlign = 'center';
+      g.textBaseline = 'middle';
+      g.fillText(this.o.animal, 64, 72);
+      const t = new THREE.CanvasTexture(cv);
+      t.colorSpace = THREE.SRGBColorSpace;
+      this.animal = new THREE.Sprite(new THREE.SpriteMaterial({ map: t }));
+      this.animal.scale.set(1, 1, 1);
+      this.scene.add(this.animal);
+    }
     if (!this.o.avatarSVG) return;
     const img = new Image();
     img.onload = () => {
@@ -571,6 +586,12 @@ export class Lume {
         const x = Math.floor(this.p.x);
         const z = Math.floor(this.p.z);
         this.sprite.position.set(x + 0.5, this.varf(x, z) + 1 + 0.93, z + 0.5);
+      }
+      if (this.animal) {
+        const x = Math.floor(this.p.x) + 1;
+        const z = Math.floor(this.p.z);
+        this.animal.visible = true;
+        this.animal.position.set(x + 0.5, this.varf(x, z) + 1 + 0.5 + Math.abs(Math.sin(performance.now() / 300)) * 0.25, z + 0.5);
       }
       return;
     }

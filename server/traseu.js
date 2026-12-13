@@ -46,7 +46,7 @@ function pentruCopil(s) {
     saptamana: sapt,
     premium,
     niveluri: NIVELURI.map((n) => ({ ...n, seed: seedDin(`${sapt}|${n.id}`), blocat: !permis(n, premium), record: record(s.id, sapt, n.id), clasament: clasament(s, sapt, n.id) })),
-    eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: require('./garderoba').tinutaDe(s) },
+    eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: require('./garderoba').tinutaDe(s), animal: require('./animale').companion(s) },
     ramas: F.ramas(s.id, premium),
   };
 }

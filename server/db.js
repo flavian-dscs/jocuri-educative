@@ -521,6 +521,25 @@ CREATE TABLE IF NOT EXISTS traseu_ture (
 );
 CREATE INDEX IF NOT EXISTS idx_traseu ON traseu_ture(saptamana, nivel, timp_ms);
 
+CREATE TABLE IF NOT EXISTS animale (
+  id         INTEGER PRIMARY KEY,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  specie     TEXT NOT NULL,
+  xp         INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS magazin (
+  student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  tema       TEXT NOT NULL DEFAULT 'cofetarie',
+  lei        INTEGER NOT NULL DEFAULT 0,
+  stele      INTEGER NOT NULL DEFAULT 0,
+  deblocate  TEXT NOT NULL DEFAULT '[]',
+  zi         TEXT,
+  clienti_n  INTEGER NOT NULL DEFAULT 0,
+  corecti_n  INTEGER NOT NULL DEFAULT 0
+);
+
 CREATE TABLE IF NOT EXISTS push_subs (
   id         INTEGER PRIMARY KEY,
   parent_id  INTEGER NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
@@ -580,6 +599,9 @@ function open(file = DB_FILE) {
   if (!coloane('classes').includes('rap_comparatie')) db.exec('ALTER TABLE classes ADD COLUMN rap_comparatie INTEGER NOT NULL DEFAULT 0');
   if (!coloane('students').includes('zi_token')) db.exec('ALTER TABLE students ADD COLUMN zi_token TEXT');
   if (!coloane('students').includes('tinuta')) db.exec('ALTER TABLE students ADD COLUMN tinuta TEXT');
+  for (const [c, def] of [['animal_ales', 'INTEGER'], ['ou_caldura', 'INTEGER NOT NULL DEFAULT 0'], ['hrana_zi', 'TEXT'], ['hrana_n', 'INTEGER NOT NULL DEFAULT 0']]) {
+    if (!coloane('students').includes(c)) db.exec(`ALTER TABLE students ADD COLUMN ${c} ${def}`);
+  }
   db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_students_zi ON students(zi_token)');
   if (!coloane('organizations').includes('zi_clasament')) db.exec('ALTER TABLE organizations ADD COLUMN zi_clasament INTEGER NOT NULL DEFAULT 1');
   for (const [c, def] of [['email_pref', "TEXT NOT NULL DEFAULT 'seara'"], ['rezumat_la', 'TEXT']]) if (!coloane('parents').includes(c)) db.exec(`ALTER TABLE parents ADD COLUMN ${c} ${def}`);

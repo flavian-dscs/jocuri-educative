@@ -110,7 +110,7 @@ function pentruCopil(s) {
     inventar: inventarDe(row),
     inimi: row.inimi,
     mina: { azi: minaAzi(row), max: maxZi(s), pe_raspuns: PE_RASPUNS, serie: row.serie },
-    eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: G.tinutaDe(s) },
+    eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: G.tinutaDe(s), animal: require('./animale').companion(s) },
     prieteni,
   };
 }

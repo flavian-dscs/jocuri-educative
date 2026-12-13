@@ -322,7 +322,15 @@ Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e
   fiecare luni (Ușor, Mediu, Greu = Premium), aceleași pentru toți. La fiecare 🚩 răspunde la o întrebare și trece doar
   cu răspunsul corect; dacă pică în lavă, revine la ultimul 🚩. Timpul se măsoară pe server; clasament cu prietenii,
   bănuți la sosire (+10 la prima sosire din săptămână pe fiecare traseu).
-- **Timpul în jocuri** (Lumea Cuburilor, Traseul) intră în limita zilnică a contului gratuit: aplicația trimite câte
+- **Animăluțele mele**: fiecare lecție nouă încălzește un ou (3 lecții, 2 cu Premium); din el iese un animăluț
+  comun, rar sau legendar (14 specii, album de colecție). Oul se poate și cumpăra cu 30 de bănuți. Animăluțul crește
+  când copilul îl „hrănește” răspunzând corect (verificat pe server) și evoluează în 3 etape. Cel ales îl însoțește pe
+  insulă și pe traseu. Hrană: 10 întrebări pe zi (40 cu Premium).
+- **Magazinul meu**: copilul are o cofetărie; clienții cer produse, el calculează totalul, apoi dă restul punând
+  bancnote și monede românești. Prețurile și bancnotele cresc cu clasa. Câștigă lei de joc pentru produse noi, decor
+  (bacșiș +5%) și magazine noi (Fructăria; Jucăriile = Premium), plus 1 bănuț la fiecare 5 clienți serviți perfect.
+  15 clienți pe zi (60 cu Premium).
+- **Timpul în jocuri** (Lumea Cuburilor, Traseul, Animăluțele, Magazinul) intră în limita zilnică a contului gratuit: aplicația trimite câte
   20 de secunde cât timp jocul e deschis, iar la 0 jocul se închide cu „Gata pe azi”.
 - **Concursul național** (clasele I–IV, Matematică + Română, două ediții pe an): administratorul creează ediția în
   cardul „🏆 Concursul național” (datele calificării, ora semifinalei și a finalei, parteneri și premii). Părintele

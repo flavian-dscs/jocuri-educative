@@ -531,6 +531,37 @@ router.get('/copii/:id/traseu/:tura/intrebare', (req, res) => res.json(Tr.intreb
 router.post('/copii/:id/traseu/:tura/raspuns', (req, res) => res.json(Tr.raspunde(copilul(req), req.params.tura, req.body?.ales)));
 router.post('/copii/:id/traseu/:tura/gata', (req, res) => res.json(Tr.gata(copilul(req), req.params.tura)));
 
+// ---------- Animăluțele mele ----------
+const An = require('../animale');
+router.get('/copii/:id/animale', (req, res) => {
+  const s = copilul(req);
+  res.json({ ...An.pentruCopil(s), ramas: F.ramas(s.id) });
+});
+router.post('/copii/:id/animale/clocire', (req, res) => res.status(201).json(An.clocire(copilul(req), { cumpara: !!req.body?.cumpara })));
+router.post('/copii/:id/animale/:aid/alege', (req, res) => res.json(An.alege(copilul(req), req.params.aid)));
+router.get('/copii/:id/animale/:aid/intrebare', (req, res) => {
+  const s = copilul(req);
+  if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  res.json(An.intrebare(s, req.params.aid));
+});
+router.post('/copii/:id/animale/:aid/raspuns', (req, res) => res.json(An.raspunde(copilul(req), req.params.aid, req.body?.ales)));
+
+// ---------- Magazinul meu ----------
+const Mg = require('../magazin');
+router.get('/copii/:id/magazin', (req, res) => {
+  const s = copilul(req);
+  res.json({ ...Mg.pentruCopil(s), ramas: F.ramas(s.id) });
+});
+router.post('/copii/:id/magazin/client', (req, res) => {
+  const s = copilul(req);
+  if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  res.json(Mg.client(s));
+});
+router.post('/copii/:id/magazin/total', (req, res) => res.json(Mg.raspundeTotal(copilul(req), req.body?.total)));
+router.post('/copii/:id/magazin/raspuns', (req, res) => res.json(Mg.raspunde(copilul(req), req.body || {})));
+router.post('/copii/:id/magazin/cumpara', (req, res) => res.json(Mg.cumpara(copilul(req), req.body?.tip, req.body?.id)));
+router.post('/copii/:id/magazin/tema', (req, res) => res.json(Mg.schimbaTema(copilul(req), req.body?.id)));
+
 // ---------- concursul național ----------
 const raspunsK = (res, r, cod = 200) => (r.eroare ? res.status(r.cod).json({ error: r.eroare }) : res.status(cod).json(r));
 router.get('/copii/:id/concurs', (req, res) => {
