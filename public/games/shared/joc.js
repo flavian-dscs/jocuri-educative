@@ -190,6 +190,8 @@
     gong: () => [[1, 0.3, 2], [1.48, 0.12, 1.5], [2.1, 0.08, 1]].forEach(([k, v, l]) => alunecare(196 * k, 196 * k * 0.99, 0, l, 'sine', v)),
     quacTrist: () => alunecare(560, 330, 0.1, 0.4, 'sawtooth', 0.28, 1200, [25, 30]),
     toba: () => (alunecare(150, 50, 0, 0.12, 'sine', 0.55), zgomot(0, 0.03, 0.2, 2000, 800)),
+    // „au!” de desen animat (când se lovește ceva)
+    au: () => alunecare(700, 350, 0.05, 0.3, 'sawtooth', 0.3, 1600, [14, 40]),
     cinel: () => zgomot(0, 0.08, 0.35, 9000, 7000, 'highpass'),
     // bubuitură de tun: pocnetul, „bum”-ul adânc și ecoul
     tun: () => (zgomot(0, 0.12, 0.9, 4000, 300), alunecare(160, 38, 0, 0.7, 'sine', 0.9), zgomot(0.02, 1.1, 0.55, 900, 60), alunecare(90, 30, 0.05, 0.9, 'triangle', 0.4)),

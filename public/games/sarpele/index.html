@@ -173,12 +173,26 @@
           sarpe.forEach(([x, y], k) => celule[y * W + x].classList.add('s', ...(k === 0 ? ['cap'] : [])));
         }
 
+        let lovit = false;
         s.pas = () => {
           if (pauza > 0) return void pauza--;
           dir = urmDir;
           const [dx, dy] = DIR[dir];
           const [hx, hy] = sarpe[0];
           const cap = [(hx + dx + W) % W, (hy + dy + H) % H];
+          // trece prin margine și apare în partea cealaltă: un „vâjj” scurt
+          if (cap[0] !== hx + dx || cap[1] !== hy + dy) ctx.sunet.swoosh();
+          // s-a lovit de propria coadă: „buf! au!”, stă puțin pe loc (nu pierde nimic)
+          const seLoveste = sarpe.slice(0, -1).some(([x, y]) => x === cap[0] && y === cap[1]);
+          if (seLoveste && !lovit) {
+            lovit = true;
+            ctx.sunet.buf();
+            ctx.sunet.au();
+            parte.append(el('div', { class: 'mesaj-mare' }, 'Buf! Te-ai lovit de coadă! 🤕'));
+            pauza = 2;
+            return;
+          }
+          lovit = false;
           sarpe.unshift(cap);
           if (crestere > 0) crestere--;
           else sarpe.pop();
