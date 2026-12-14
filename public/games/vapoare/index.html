@@ -19,20 +19,48 @@
   .marea.tinta .apa.necunoscut:hover { background: #ffe58a; }
   .apa.aleasa { background: #ffd23f; animation: puls 1s infinite; }
   .apa.ratat { background: #e6f3fb; }
-  .apa.lovit { background: #ffb4a8; }
-  .apa.scufundat { background: #6b7280; }
+  /* bucățile de vapor: lovite (🔥) și scufundate (vaporul întreg, desenat) */
+  .apa.nava { background: #475569 radial-gradient(circle, #e2e8f0 0 13%, transparent 15%); border-radius: 3px; }
+  .apa.nava.oriz.inceput { border-radius: 50% 3px 3px 50% / 50% 3px 3px 50%; }
+  .apa.nava.oriz.sfarsit { border-radius: 3px 40% 40% 3px; }
+  .apa.nava.vert.inceput { border-radius: 50% 50% 3px 3px; }
+  .apa.nava.vert.sfarsit { border-radius: 3px 3px 40% 40%; }
+  .apa.nava.singur { border-radius: 40%; }
+  .apa.nava.oriz:not(.sfarsit) { box-shadow: 3px 0 0 #475569; }
+  .apa.nava.vert:not(.sfarsit) { box-shadow: 0 3px 0 #475569; }
+  .apa.lovit { background: #7f1d1d; box-shadow: inset 0 0 0 3px #ef4444 !important; border-radius: 6px !important; }
+  .apa.liber { background: #eef6fb radial-gradient(circle, #9fb8c8 0 8%, transparent 10%); }
   .marea:not(.tinta) .apa, .asteapta .apa { pointer-events: none; }
   @keyframes puls { 50% { background: #fff3c2; } }
-  .flota { display: flex; gap: 8px; font-size: clamp(.8rem, 2vmin, 1.1rem); font-weight: 800; }
-  /* după ce s-a ales ținta, harta dispare și întrebarea ocupă tot ecranul */
-  .cu-intrebare .mari { display: none; }
-  .cu-intrebare .jos { width: min(1500px, 100%); animation: urca .25s ease-out; }
-  .cu-intrebare .jos .variante { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
-  .cu-intrebare .intrebare .enunt { font-size: clamp(1.4rem, 5vmin, 3.8rem); }
-  .cu-intrebare .intrebare .vizual { font-size: clamp(2rem, 8vmin, 5rem); }
-  .cu-intrebare .jos .varianta { min-height: clamp(70px, 13vmin, 150px); }
-  @keyframes urca { from { opacity: 0; transform: translateY(30px); } }
-  .flota span.dus { text-decoration: line-through; opacity: .4; }
+  .flota { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: center; font-size: clamp(.85rem, 2.2vmin, 1.3rem); }
+  .vas { position: relative; display: inline-flex; gap: 2px; padding: 3px; }
+  .vas i { width: 1.35em; height: 1.35em; background: #475569; border-radius: 3px; }
+  .vas.dus i { background: #ef4444; opacity: .6; }
+  .vas.dus::after { content: ''; position: absolute; left: -5px; right: -5px; top: 50%; height: 3px; margin-top: -1.5px; background: #b91c1c; border-radius: 2px; transform: rotate(-14deg); }
+  .flota .raman { font-weight: 800; color: var(--muted); }
+  /* ecranul de început */
+  .prezentare { flex: 1; min-height: 0; overflow: auto; display: flex; flex-direction: column; align-items: center; gap: clamp(6px, 1.5vmin, 20px); padding: 1.5vmin 2vmin; text-align: center; }
+  .prezentare > * { flex-shrink: 0; }
+  .prezentare .btn-mare { padding-top: .45em; padding-bottom: .45em; }
+  .prezentare h2 { margin: 0; font-size: clamp(1.4rem, 4.4vmin, 3rem); }
+  .pr-lead { margin: 0; font-size: clamp(1rem, 2.6vmin, 1.7rem); font-weight: 700; }
+  .pr-vase { display: flex; gap: clamp(12px, 4vmin, 48px); flex-wrap: wrap; justify-content: center; }
+  .pr-vas { background: #fff; border-radius: 16px; box-shadow: var(--umbra); padding: 1.6vmin 2.4vmin; display: flex; flex-direction: column; align-items: center; gap: 1.2vmin; }
+  .pr-desen { display: flex; gap: 2vmin; align-items: center; }
+  .pr-text b { display: block; font-size: clamp(1.1rem, 3vmin, 2rem); }
+  .pr-text span { color: var(--muted); font-weight: 700; font-size: clamp(.85rem, 2vmin, 1.2rem); }
+  .vas-desen { display: inline-grid; grid-auto-flow: column; gap: 3px; }
+  .vas-desen.vert { grid-auto-flow: row; }
+  .vas-desen i, .pr-sim i { width: clamp(26px, 6vmin, 60px); height: clamp(26px, 6vmin, 60px); display: grid; place-items: center; font-style: normal; font-size: clamp(.9rem, 3vmin, 1.8rem); }
+  .pr-reguli { display: grid; gap: .8vmin; text-align: left; font-size: clamp(.95rem, 2.4vmin, 1.5rem); font-weight: 700; max-width: 1100px; }
+  .pr-reguli > div { display: flex; align-items: center; gap: 2vmin; background: #fff; border-radius: 14px; padding: .6vmin 2vmin; }
+  .pr-exemplu { display: inline-flex; gap: 1.5vmin; align-items: center; }
+  .pr-exemplu .vas-desen i, .pr-reguli .vas-desen i { width: clamp(20px, 4vmin, 40px); height: clamp(20px, 4vmin, 40px); }
+  .pr-sim { display: inline-flex; }
+  .pr-timp { display: flex; flex-direction: column; align-items: center; gap: 1vmin; font-size: clamp(1rem, 2.6vmin, 1.6rem); }
+  .pr-opturi { display: flex; gap: 1vmin; flex-wrap: wrap; justify-content: center; }
+  .pr-opt { border: 3px solid transparent; background: #fff; border-radius: 999px; padding: .5em 1.1em; font: inherit; font-weight: 800; box-shadow: 0 3px 0 #cfd6e3; cursor: pointer; }
+  .pr-opt.on { border-color: var(--albastru, #2f7fe0); background: #eaf3ff; }
   .jos { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; width: min(1100px, 100%); margin: 0 auto; }
   .jos .variante { grid-template-columns: repeat(4, 1fr); }
   .indemn { text-align: center; font-weight: 900; font-size: clamp(1.1rem, 3.2vmin, 2.1rem); }
@@ -69,7 +97,6 @@
   const FLOTA = [3, 2, 2, 1];
   const NUME_VAPOR = { 3: 'Crucișătorul', 2: 'Vaporașul', 1: 'Barca' };
   const TIMP_INTREBARE = 20;
-  const TIMP_JOC = 360;
 
   // așază vapoarele la întâmplare, fără să se atingă între ele
   function flota() {
@@ -108,9 +135,9 @@
     reguli: [
       'Fiecare jucător are o mare de 6 × 6 cu 4 vapoare ascunse: unul de 3 căsuțe, două de 2 și o barcă de o căsuță.',
       'Pe rând, alegi o căsuță din marea celuilalt (de exemplu C4) și primești o întrebare.',
-      'Răspuns corect = tragi! 💥 înseamnă lovit, 💦 înseamnă apă. Dacă ai lovit, mai tragi o dată.',
+      'Răspuns corect = tragi! 🔥 înseamnă lovit, 💦 înseamnă apă. Dacă ai lovit, mai tragi o dată.',
       'Răspuns greșit = tunul a ratat, iar rândul trece la celălalt.',
-      'Câștigă cine scufundă primul toate vapoarele. După 6 minute câștigă cine a lovit mai multe căsuțe.',
+      'Câștigă cine scufundă primul toate vapoarele. Profesorul alege la început: jucăm până la capăt sau pe timp (5, 10 sau 15 minute) — atunci câștigă cine a lovit mai multe căsuțe.',
     ],
     meci(ctx) {
       const alt = (s) => (s === 'left' ? 'right' : 'left');
@@ -119,7 +146,7 @@
       const corecte = { left: 0, right: 0 };
       const lovite = { left: 0, right: 0 }; // căsuțe lovite DE jucător
       let cine = Math.random() < 0.5 ? 'left' : 'right';
-      let ramas = TIMP_JOC;
+      let ramas = 0; // secunde; 0 = fără limită de timp
 
       const ui = {};
       for (const side of ['left', 'right']) {
@@ -140,8 +167,15 @@
       const indemn = el('div', { class: 'indemn' });
       const ceasEl = el('div', { class: 'ceas' });
       const jos = el('div', { class: 'jos' });
-      ctx.zona.append(el('div', { class: 'mari' }, ui.left.mare, ui.right.mare), jos);
       const scoruri = () => ({ ...corecte });
+
+      /** Bucata de vapor dintr-o căsuță: orientarea și dacă e capăt (pentru desenul vaporului întreg). */
+      function bucata(v, k) {
+        const i = v.cel.indexOf(k);
+        if (v.len === 1) return 'nava singur';
+        const oriz = v.cel[0].split(',')[1] === v.cel[1].split(',')[1];
+        return `nava ${oriz ? 'oriz' : 'vert'} ${i === 0 ? 'inceput' : i === v.len - 1 ? 'sfarsit' : 'mijloc'}`;
+      }
 
       function deseneaza() {
         for (const side of ['left', 'right']) {
@@ -151,21 +185,70 @@
             const r = m.trase.get(k);
             const v = m.vapoare.find((x) => x.cel.includes(k));
             const scufundat = v && v.lovite.size === v.len;
-            c.className = `apa ${r ? (scufundat ? 'scufundat' : r) : 'necunoscut'}`;
-            c.textContent = r === 'ratat' ? '💦' : r === 'lovit' ? (scufundat ? '🚢' : '💥') : '';
+            if (r === 'lovit' && scufundat) (c.className = `apa ${bucata(v, k)}`), (c.textContent = '');
+            else if (r === 'lovit') (c.className = `apa lovit ${bucata(v, k)}`), (c.textContent = '🔥');
+            else if (r === 'ratat') (c.className = 'apa ratat'), (c.textContent = '💦');
+            else if (r === 'liber') (c.className = 'apa liber'), (c.textContent = '');
+            else (c.className = 'apa necunoscut'), (c.textContent = '');
           }
-          ui[side].flotaEl.replaceChildren(...m.vapoare.map((v) => el('span', { class: v.lovite.size === v.len ? 'dus' : '' }, `${'■'.repeat(v.len)}`)));
+          const raman = m.vapoare.filter((v) => v.lovite.size < v.len).length;
+          ui[side].flotaEl.replaceChildren(
+            ...m.vapoare.map((v) => el('span', { class: `vas ${v.lovite.size === v.len ? 'dus' : ''}`, title: NUME_VAPOR[v.len] }, Array.from({ length: v.len }, () => el('i')))),
+            el('b', { class: 'raman' }, raman ? `mai sunt ${raman} din ${m.vapoare.length}` : 'toate scufundate!')
+          );
         }
       }
 
-      ctx.interval(1000, () => {
-        ramas--;
-        ceasEl.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
-        if (ramas <= 0) {
-          const l = lovite.left, r = lovite.right;
-          ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul! Câștigă cine a lovit mai multe căsuțe.' });
-        }
-      });
+      /** Ecranul de la început: cum arată flota și cât durează jocul. */
+      function prezentare() {
+        const vasMare = (len, oriz = true) =>
+          el('span', { class: `vas-desen ${oriz ? '' : 'vert'}` }, Array.from({ length: len }, (_, i) => el('i', { class: len === 1 ? 'apa nava singur' : `apa nava ${oriz ? 'oriz' : 'vert'} ${i === 0 ? 'inceput' : i === len - 1 ? 'sfarsit' : 'mijloc'}` })));
+        const rand3 = (len, nr, nume, cas) => el('div', { class: 'pr-vas' }, el('div', { class: 'pr-desen' }, Array.from({ length: nr }, () => vasMare(len))), el('div', { class: 'pr-text' }, el('b', {}, `${nr} × ${nume}`), el('span', {}, cas)));
+        let durata = Number(localStorage.getItem('vapoare:durata') ?? 0);
+        const optiuni = [
+          [0, '♾️ Până la capăt'],
+          [5, '⏱ 5 minute'],
+          [10, '⏱ 10 minute'],
+          [15, '⏱ 15 minute'],
+        ];
+        const butoane = optiuni.map(([v, t]) => {
+          const b = el('button', { class: `pr-opt ${v === durata ? 'on' : ''}`, onclick: () => ((durata = v), butoane.forEach((x, i) => x.classList.toggle('on', optiuni[i][0] === v))) }, t);
+          return b;
+        });
+        const ecran = el(
+          'div',
+          { class: 'prezentare' },
+          el('h2', {}, '🚢 Cum arată flota fiecărui jucător'),
+          el('p', { class: 'pr-lead' }, 'Fiecare are o mare de 6 × 6 căsuțe, cu 4 vapoare ascunse:'),
+          el('div', { class: 'pr-vase' }, rand3(3, 1, 'Crucișătorul', '3 căsuțe una lângă alta'), rand3(2, 2, 'Vaporașul', 'câte 2 căsuțe'), rand3(1, 1, 'Barca', 'o singură căsuță')),
+          el('div', { class: 'pr-reguli' },
+            el('div', {}, el('span', { class: 'pr-exemplu' }, vasMare(3), vasMare(2, false)), 'Vapoarele stau culcate ↔ sau în picioare ↕ și nu se ating între ele.'),
+            el('div', {}, el('span', { class: 'pr-sim' }, el('i', { class: 'apa ratat' }, '💦')), 'Apă: acolo nu e niciun vapor.'),
+            el('div', {}, el('span', { class: 'pr-sim' }, el('i', { class: 'apa lovit nava singur' }, '🔥')), 'Lovit: ai nimerit o bucată de vapor — mai tragi o dată!'),
+            el('div', {}, el('span', { class: 'pr-sim' }, vasMare(2)), 'Scufundat: toate bucățile vaporului au fost lovite. Jos îl vezi tăiat cu roșu.')
+          ),
+          el('div', { class: 'pr-timp' }, el('b', {}, 'Cât durează jocul?'), el('div', { class: 'pr-opturi' }, butoane)),
+          el('button', { class: 'btn-mare', onclick: () => porneste(durata) }, '▶ Am înțeles, începem!')
+        );
+        ctx.zona.replaceChildren(ecran);
+      }
+
+      function porneste(durata) {
+        localStorage.setItem('vapoare:durata', String(durata));
+        ramas = durata * 60;
+        ctx.zona.replaceChildren(el('div', { class: 'mari' }, ui.left.mare, ui.right.mare), jos);
+        if (ramas) {
+          ctx.interval(1000, () => {
+            ramas--;
+            ceasEl.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+            if (ramas <= 0) {
+              const l = lovite.left, r = lovite.right;
+              ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul! Câștigă cine a lovit mai multe căsuțe.' });
+            }
+          });
+        } else ceasEl.textContent = '♾️ Jucăm până se scufundă o flotă întreagă';
+        rand();
+      }
 
       function rand(mesaj) {
         deseneaza();
@@ -174,7 +257,6 @@
         indemn.textContent = `${ctx.jucator(cine).nume}, trage în flota adversarului: ${ctx.jucator(alt(cine)).nume}! 🎯`;
         jos.replaceChildren(...(mesaj ? [el('div', { class: 'indemn', style: { color: 'var(--muted)' } }, mesaj)] : []), indemn, ceasEl);
       }
-
       let ceas = null;
       function alege(side, k) {
         if (side !== alt(cine) || mari[side].trase.has(k) || ctx.zona.classList.contains('asteapta')) return;
@@ -219,12 +301,22 @@
             ctx.sunet.pac();
             deseneaza();
             const scufundat = v.lovite.size === v.len;
+            if (scufundat)
+              v.cel.forEach((q) => {
+                const [qx, qy] = q.split(',').map(Number);
+                for (let dx = -1; dx <= 1; dx++)
+                  for (let dy = -1; dy <= 1; dy++) {
+                    const n = `${qx + dx},${qy + dy}`;
+                    if (qx + dx >= 0 && qx + dx < N && qy + dy >= 0 && qy + dy < N && !m.trase.has(n)) m.trase.set(n, 'liber');
+                  }
+              });
+            deseneaza();
             if (m.vapoare.every((q) => q.lovite.size === q.len)) {
               const c2 = cine;
               jos.append(el('div', { class: 'mesaj-mare' }, 'Toate vapoarele scufundate! 🎉'));
               return ctx.dupa(1500, () => ctx.sfarsit({ winner: c2, scores: scoruri(), mesaj: `${ctx.jucator(c2).nume} a scufundat toată flota! 🚢` }));
             }
-            jos.append(el('div', { class: 'mesaj-mare' }, scufundat ? `Ai scufundat ${NUME_VAPOR[v.len]}! 🚢` : `${coord}: lovit! 💥`));
+            jos.append(el('div', { class: 'mesaj-mare' }, scufundat ? `Ai scufundat ${NUME_VAPOR[v.len]}! 🚢` : `${coord}: lovit! 🔥`));
             ctx.dupa(1800, () => rand('Ai lovit, mai tragi o dată!'));
           },
         });
@@ -237,7 +329,7 @@
         ceas = ctx.dupa(TIMP_INTREBARE * 1000, () => !gata && nod.expira(), nod.ex);
       }
 
-      rand();
+      prezentare();
     },
   });
 })();

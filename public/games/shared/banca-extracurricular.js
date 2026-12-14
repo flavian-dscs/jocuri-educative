@@ -98,7 +98,7 @@
   dubla('ru-prioritate', R, 'Biciclist și pasager', TOATE, {
     'are prioritate cu girofarul pornit': ['ambulanța', 'mașina de pompieri', 'mașina de poliție', 'mașina de jandarmerie', 'mașina SMURD'],
     'nu are prioritate specială': ['autobuzul școlar', 'taxiul', 'camionul de mobilă', 'mașina de livrări', 'bicicleta', 'tractorul', 'mașina de gunoi'],
-  }, lectie(R, 'bicicleta'), { intrebare: (x) => `Ce putem spune despre ${x}, în trafic?`, inversa: () => 'Ce vehicul are prioritate când are girofarul și sirena pornite?', visual: '🚨' });
+  }, lectie(R, 'bicicleta'), { intrebare: (x) => `Ce putem spune despre ${x}, în trafic?`, inversa: (g) => (g.startsWith('are') ? 'Ce vehicul are prioritate când are girofarul și sirena pornite?' : 'Care dintre aceste vehicule NU are girofar și sirenă, deci nu are prioritate specială?'), visual: '🚨' });
   qa('ru-bicicleta', R, 'Biciclist și pasager', TOATE, [
     ['Ce protejează capul biciclistului?', 'casca', 'șapca|fularul|ochelarii de soare', '⛑️'],
     ['Ce lumină are bicicleta în față, noaptea?', 'albă', 'roșie|verde|violet', '🚲'],
