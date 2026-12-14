@@ -525,6 +525,12 @@
       const v = Number(localStorage.getItem('jocuri:durata') || 0);
       return DURATE.includes(v) ? v : 0;
     };
+    // timpul de gândire la fiecare întrebare (alege profesorul; implicit „Mai mult”, pentru că la primar se citește încet)
+    const GANDIRE = [[1, '⚡ Normal'], [2, '🙂 Mai mult (de 2 ori)'], [3, '🐢 Foarte mult (de 3 ori)']];
+    const gandireAleasa = () => {
+      const v = Number(localStorage.getItem('jocuri:gandire') || 2);
+      return [1, 2, 3].includes(v) ? v : 2;
+    };
     function alegereDurata() {
       const butoane = DURATE.map((m) =>
         el('button', {
@@ -535,8 +541,18 @@
           },
         }, m ? `⏱ ${m} minute` : '♾️ Până la capăt'),
       );
+      const gand = GANDIRE.map(([f, txt]) =>
+        el('button', {
+          class: `pastila ${gandireAleasa() === f ? 'activ' : ''}`,
+          onclick: () => {
+            localStorage.setItem('jocuri:gandire', String(f));
+            gand.forEach((b, i) => b.classList.toggle('activ', GANDIRE[i][0] === f));
+          },
+        }, txt),
+      );
       return el('section', { class: 'card durata' }, el('h2', {}, '⏱ Cât durează jocul?'), el('div', { class: 'pastile' }, butoane),
-        el('p', { class: 'muted' }, 'Până la capăt: jocul se termină când cineva atinge ținta. Pe timp: la final câștigă cine are mai multe puncte.'));
+        el('p', { class: 'muted' }, 'Până la capăt: jocul se termină când cineva atinge ținta. Pe timp: la final câștigă cine are mai multe puncte.'),
+        el('h2', { class: 'h-gandire' }, '🐢 Cât timp au copiii la fiecare întrebare?'), el('div', { class: 'pastile' }, gand));
     }
 
     // ---- ecranul de setări ----
@@ -671,7 +687,9 @@
       const zona = el('main', { class: `meci ${joc.ecran === 'comun' ? 'comun' : 'impartit'}` });
       // la recapitulare, elevii au mai mult timp de gândire și de citit explicațiile
       // la avansat, puțin mai puțin timp
-      const factor = { recapitulare: 1.5, avansat: 0.8 }[MAT.config?.().nivel] || 1;
+      const factorNivel = { recapitulare: 1.5, avansat: 0.8 }[MAT.config?.().nivel] || 1;
+      // timpul de răspuns la întrebări: nivelul × cât a ales profesorul (pauzele dintre ture rămân la fel)
+      const factor = factorNivel * gandireAleasa();
       let terminat = false;
       // jurnalul răspunsurilor (pentru raportul învățătorului) și întrebările greșite care revin
       const jurnal = { left: [], right: [], clasa: [] };
@@ -733,7 +751,8 @@
         factor,
         // exercițiile de potrivire primesc de două ori mai mult timp
         timp: (sec, ex) => sec * factor * (ex?.potrivire ? 2 : 1),
-        dupa: (ms, f, ex) => (timere.push(setTimeout(() => !terminat && f(), ms * factor * (ex?.potrivire ? 2 : 1))), timere.at(-1)),
+        // cu ex (sau true): e timpul unei întrebări, deci primește și timpul de gândire ales; fără: o pauză obișnuită
+        dupa: (ms, f, ex) => (timere.push(setTimeout(() => !terminat && f(), ms * (ex ? factor * (ex.potrivire ? 2 : 1) : factorNivel))), timere.at(-1)),
         interval: (ms, f) => (timere.push(setInterval(() => !terminat && f(), ms)), timere.at(-1)),
         /** Durata aleasă de profesor, în secunde (0 = până la capăt). */
         durata,
