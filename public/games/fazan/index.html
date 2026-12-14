@@ -76,7 +76,7 @@
   Joc.porneste({
     id: 'fazan',
     titlu: 'Fazan',
-    icon: '🦚',
+    icon: '🐓',
     ecran: 'comun',
     descriere: 'Pe rând, fiecare răspunde. Cine greșește primește o literă. Cine strânge F-A-Z-A-N a ieșit fazan!',
     reguli: [
@@ -155,7 +155,7 @@
             if (p.litere >= FAZAN.length) {
               ctx.sunet.trist();
               const alt = cine === 'left' ? 'right' : 'left';
-              return ctx.dupa(1200, () => ctx.sfarsit({ winner: alt, scores: scoruri(), mesaj: `${j.nume} a ieșit FAZAN! 🦚` }));
+              return ctx.dupa(1200, () => ctx.sfarsit({ winner: alt, scores: scoruri(), mesaj: `${j.nume} a ieșit FAZAN! 🐓` }));
             }
             cine = cine === 'left' ? 'right' : 'left';
             ctx.dupa(corect ? 1300 : 2200, tura);

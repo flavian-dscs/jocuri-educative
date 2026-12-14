@@ -94,7 +94,7 @@ const JOCURI_OFFLINE = [
   ['sotron', '👣 Șotron'],
   ['elasticul', '🤸 Elasticul'],
   ['ratele-si-vanatorii', '🦆 Rațele și vânătorii'],
-  ['fazan', '🦚 Fazan'],
+  ['fazan', '🐓 Fazan'],
   ['x-si-0', '❌ X și 0'],
   ['nu-te-supara-frate', '🎲 Nu te supăra, frate!'],
   ['sarpele', '🐍 Șarpele'],

@@ -42,7 +42,7 @@ const GAMES = [
   copilarie('sotron', 'Șotron', '👣', 'Doi elevi sar în același timp din căsuță în căsuță: fiecare răspuns corect îi duce mai aproape de Cer.'),
   copilarie('elasticul', 'Elasticul', '🤸', 'Elasticul urcă de la glezne până la gât: două răspunsuri corecte la rând trec la înălțimea următoare.'),
   copilarie('ratele-si-vanatorii', 'Rațele și vânătorii', '🦆', 'Vânătorii aruncă mingea: răspunde corect înainte să ajungă la rață! Fiecare rață are 3 vieți.'),
-  copilarie('fazan', 'Fazan', '🦚', 'Pe rând, la tablă: cine greșește primește o literă. Cine strânge F-A-Z-A-N a pierdut. Cu runde de cuvinte adevărate.'),
+  copilarie('fazan', 'Fazan', '🐓', 'Pe rând, la tablă: cine greșește primește o literă. Cine strânge F-A-Z-A-N a pierdut. Cu runde de cuvinte adevărate.'),
   copilarie('x-si-0', 'X și 0', '❌', 'Alegi o căsuță și o câștigi doar dacă răspunzi corect. Prima linie de 3 câștigă.'),
   copilarie('nu-te-supara-frate', 'Nu te supăra, frate!', '🎲', 'Răspunzi corect și dai cu zarul. Poți trimite pionul celuilalt înapoi la start! Primul cu ambii pioni acasă câștigă.'),
   copilarie('sarpele', 'Șarpele', '🐍', 'Ca pe telefoanele de altădată: fiecare elev își conduce șarpele spre fructul cu răspunsul corect.'),

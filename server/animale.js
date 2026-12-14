@@ -12,7 +12,7 @@ const SPECII = [
   ['catel', 'Cățelul Hau', 'comun', ['🐶', '🐕', '🐺']],
   ['iepuras', 'Iepurașul Țup', 'comun', ['🐰', '🐇', '🦘']],
   ['broscuta', 'Broscuța Oac', 'comun', ['🐸', '🐊', '🦖']],
-  ['puisor', 'Puișorul Piu', 'comun', ['🐣', '🐥', '🦚']],
+  ['puisor', 'Puișorul Piu', 'comun', ['🐣', '🐥', '🐓']],
   ['testoasa', 'Țestoasa Leneșă', 'comun', ['🐢', '🦎', '🦕']],
   ['hamster', 'Hamsterul Ronț', 'comun', ['🐹', '🐿️', '🦫']],
   ['delfin', 'Delfinul Stropitor', 'rar', ['🐟', '🐬', '🐋']],
