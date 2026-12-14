@@ -66,6 +66,14 @@
   .indemn { text-align: center; font-weight: 900; font-size: clamp(1.1rem, 3.2vmin, 2.1rem); }
   .ceas { text-align: center; color: var(--muted); font-weight: 800; }
   @media (max-width: 800px) { .jos .variante { grid-template-columns: 1fr 1fr; } }
+  /* după alegerea țintei: harta dispare, întrebarea ocupă tot ecranul, sus, ușor de atins */
+  .cu-intrebare .mari { display: none; }
+  .cu-intrebare .jos { width: min(1500px, 100%); justify-content: flex-start; padding-top: 1vh; animation: urca .25s ease-out; }
+  .cu-intrebare .jos .variante { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+  .cu-intrebare .intrebare .enunt { font-size: clamp(1.4rem, 5vmin, 3.8rem); }
+  .cu-intrebare .intrebare .vizual { font-size: clamp(2rem, 8vmin, 5rem); }
+  .cu-intrebare .jos .varianta { min-height: clamp(70px, 13vmin, 150px); }
+  @keyframes urca { from { transform: translateY(30px); opacity: 0; } }
 </style>
 </head>
 <body>
