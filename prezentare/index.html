@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jocuri educaționale pentru clasele 0–IV · DSCS</title>
+  <meta name="description" content="18 jocuri educaționale pentru clasele 0–IV, gândite pentru ultimele 5–10 minute ale orei: elevii fixează lecția jucându-se, iar învățătorii văd pe loc ce trebuie reluat. Bazate pe studii despre exersarea prin recuperare din memorie și repetarea la intervale.">
+  <meta property="og:title" content="Jocuri educaționale pentru clasele 0–IV · DSCS">
+  <meta property="og:description" content="5–10 minute de joc la finalul orei care fixează lecția. 18 jocuri, 427 de lecții din programă, rapoarte pentru învățători.">
+  <meta property="og:image" content="img/jocuri/tara-tara.webp">
+  <meta name="theme-color" content="#160b33">
+  <link rel="preload" href="fonts/baloo-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/baloo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎲</text></svg>">
+</head>
+<body>
+
+<nav class="nav" aria-label="Meniu principal">
+  <div class="container">
+    <a class="logo" href="#sus"><b aria-hidden="true">🎲</b> Jocuri educaționale</a>
+    <button class="meniu-btn" aria-label="Deschide meniul" aria-expanded="false">☰</button>
+    <ul>
+      <li><a href="#ora">Ora de curs</a></li>
+      <li><a href="#jocuri">Jocurile</a></li>
+      <li><a href="#stiinta">Studiile</a></li>
+      <li><a href="#profesori">Profesori</a></li>
+      <li><a href="#familii">Familii</a></li>
+      <li><a href="#primii">PRIMII</a></li>
+    </ul>
+    <a class="btn" href="https://jocuri.dscs.ro" target="_blank" rel="noopener">Încearcă gratuit</a>
+  </div>
+</nav>
+
+<header class="hero" id="sus">
+  <canvas id="scena3d" aria-hidden="true"></canvas>
+  <div class="container">
+    <span class="eticheta">🎓 Dezvoltat de DSCS · clasele 0–IV</span>
+    <h1>Lecția se fixează <span class="curcubeu">jucându-ne.</span></h1>
+    <p class="sub">18 jocuri educaționale pentru ultimele 5–10 minute ale orei. Elevii recapitulează lecția de azi prin joc, iar învățătorul vede pe loc ce trebuie reluat.</p>
+    <div class="actiuni">
+      <a class="btn" href="#jocuri">🎮 Vezi jocurile</a>
+      <a class="btn alb" href="#stiinta">🔬 De ce funcționează</a>
+    </div>
+    <div class="cifre">
+      <div class="cifra"><b data-numar="18">18</b><span>jocuri pentru clasă</span></div>
+      <div class="cifra"><b data-numar="427">427</b><span>lecții din programă</span></div>
+      <div class="cifra"><b data-numar="22">22</b><span>materii și domenii</span></div>
+      <div class="cifra"><b data-numar="10" data-sufix=" min">10 min</b><span>la final de oră</span></div>
+    </div>
+  </div>
+  <a class="scroll-jos" href="#ora" aria-label="Mergi mai jos">⌄</a>
+</header>
+
+<main>
+
+<section class="ora" id="ora">
+  <div class="container">
+    <div class="cap apare">
+      <span class="eticheta">⏱️ Ora de curs</span>
+      <h2>Ultimele 5–10 minute schimbă tot</h2>
+      <p>Nu înlocuim lecția și nici nu adăugăm ore. Folosim finalul orei, când atenția scade, pentru o recapitulare scurtă, activă și veselă: fiecare mutare din joc este o întrebare din lecția predată chiar atunci.</p>
+    </div>
+
+    <div class="cronologie apare">
+      <div class="bara" role="img" aria-label="Ora de 45 de minute: 5 minute captarea atenției, 20 de minute predare, 12 minute exersare, ultimele 8 minute joc de fixare">
+        <div class="a"><span>Start</span></div>
+        <div class="b">Predarea lecției</div>
+        <div class="c">Exersare</div>
+        <div class="d">🎮 Joc de fixare</div>
+      </div>
+      <span class="cursor-ora" aria-hidden="true"></span>
+      <div class="minute"><span>0'</span><span>minutul <b id="minut">0</b></span><span>45'</span></div>
+    </div>
+
+    <div class="pasi">
+      <div class="pas apare" style="--d:0s"><span class="nr">1</span><div class="ic">📚</div><h3>Alegi lecția</h3><p>Învățătorul alege lecția predată azi, din cele 427 de lecții ale programei claselor 0–IV, sau își scrie propriile întrebări.</p></div>
+      <div class="pas apare" style="--d:.1s"><span class="nr">2</span><div class="ic">📺</div><h3>Pornești jocul</h3><p>Pe tablă interactivă, videoproiector sau tabletă. Doi elevi la tablă, echipe sau toată clasa deodată.</p></div>
+      <div class="pas apare" style="--d:.2s"><span class="nr">3</span><div class="ic">🙋</div><h3>Elevii răspund</h3><p>Fiecare mutare cere un răspuns. Răspunsul corect apare imediat, cu o explicație scurtă. Exercițiile sunt mereu altele.</p></div>
+      <div class="pas apare" style="--d:.3s"><span class="nr">4</span><div class="ic">📊</div><h3>Vezi ce e greu</h3><p>Raportul arată întrebările la care clasa a greșit. Mâine, primele minute pot relua exact acele noțiuni.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="jocuri inchis" id="jocuri">
+  <div class="container">
+    <div class="cap apare">
+      <span class="eticheta">🎮 Jocurile</span>
+      <h2>18 jocuri. Fiecare mutare, o întrebare din lecție.</h2>
+      <p>Multe sunt jocurile copilăriei noastre, mutate pe tablă: Șotron, Elasticul, Fazan, Nu te supăra, frate! Copiii le înțeleg din prima, așa că timpul merge pe învățare, nu pe explicarea regulilor. <b>Apasă pe o carte ca să o întorci.</b></p>
+    </div>
+    <div class="filtre" role="group" aria-label="Filtrează jocurile">
+      <button data-filtru="toate" aria-pressed="true">Toate (18)</button>
+      <button data-filtru="duel" aria-pressed="false">👥 2 elevi / echipe</button>
+      <button data-filtru="clasa" aria-pressed="false">🏫 Toată clasa</button>
+      <button data-filtru="mate" aria-pressed="false">➗ Matematică</button>
+      <button data-filtru="rom" aria-pressed="false">📖 Limba română</button>
+    </div>
+    <div class="grila">
+        <article class="carte inclina apare c1" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Țară, țară, vrem ostași!: întoarce cartea pentru detalii" style="--d:0.00s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/tara-tara.webp" alt="Captură din jocul Țară, țară, vrem ostași!" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">⚔️</span>
+              <div class="corp">
+                <h3>Țară, țară, vrem ostași!</h3>
+                <p>Jocul de curte devenit duel pe tablă: ecranul se împarte în două, iar fiecare echipă își trimite „ostașul” la tablă.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>⚔️ Țară, țară, vrem ostași!</h3>
+              <h4>Cum se joacă</h4><p>Doi elevi (sau două echipe) răspund în același timp, fiecare pe jumătatea lui de ecran. Răspunsul corect și rapid câștigă runda și „cheamă” un ostaș din tabăra adversă.</p>
+              <h4>Ce exersează</h4><p>Toate materiile claselor 0–IV, din lecția aleasă de învățătoare.</p>
+              <h4>De ce ajută la fixare</h4><p>Recuperare rapidă din memorie sub o presiune mică și prietenoasă; toată clasa urmărește și verifică în gând.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c2" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Șotron: întoarce cartea pentru detalii" style="--d:0.08s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/sotron.webp" alt="Captură din jocul Șotron" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🪨</span>
+              <div class="corp">
+                <h3>Șotron</h3>
+                <p>Doi elevi sar în același timp din căsuță în căsuță spre „Cer”.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🪨 Șotron</h3>
+              <h4>Cum se joacă</h4><p>Fiecare răspuns corect înseamnă o săritură în căsuța următoare. Cine ajunge primul la Cer câștigă.</p>
+              <h4>Ce exersează</h4><p>Orice materie: calcul, ortografie, cunoașterea mediului, engleză.</p>
+              <h4>De ce ajută la fixare</h4><p>Fiecare săritură e o întrebare: multe repetări scurte, cu feedback pe loc.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c3" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Elasticul: întoarce cartea pentru detalii" style="--d:0.16s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/elasticul.webp" alt="Captură din jocul Elasticul" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🤸</span>
+              <div class="corp">
+                <h3>Elasticul</h3>
+                <p>Elasticul urcă de la glezne până la gât.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🤸 Elasticul</h3>
+              <h4>Cum se joacă</h4><p>Două răspunsuri corecte la rând trec la înălțimea următoare. O greșeală te ține pe loc.</p>
+              <h4>Ce exersează</h4><p>Orice lecție aleasă; e bun pentru fixarea regulilor (ortografie, tabla înmulțirii).</p>
+              <h4>De ce ajută la fixare</h4><p>Răsplătește constanța: copilul trebuie să știe de două ori la rând, nu să ghicească o dată.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c4" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Rațele și vânătorii: întoarce cartea pentru detalii" style="--d:0.00s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/ratele-si-vanatorii.webp" alt="Captură din jocul Rațele și vânătorii" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🦆</span>
+              <div class="corp">
+                <h3>Rațele și vânătorii</h3>
+                <p>Vânătorii aruncă mingea: răspunde înainte să ajungă la rață!</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🦆 Rațele și vânătorii</h3>
+              <h4>Cum se joacă</h4><p>Mingea zboară spre rață; dacă elevul răspunde corect la timp, rața scapă. Fiecare rață are 3 vieți.</p>
+              <h4>Ce exersează</h4><p>Automatisme: adunări, scăderi, tabla înmulțirii, despărțirea în silabe.</p>
+              <h4>De ce ajută la fixare</h4><p>Limita de timp transformă cunoștințele în automatisme (fluență), fără să fie un test.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c5" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Fazan: întoarce cartea pentru detalii" style="--d:0.08s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/fazan.webp" alt="Captură din jocul Fazan" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🦚</span>
+              <div class="corp">
+                <h3>Fazan</h3>
+                <p>Pe rând, la tablă: cine greșește primește o literă din F-A-Z-A-N.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🦚 Fazan</h3>
+              <h4>Cum se joacă</h4><p>Elevii răspund pe rând; o greșeală aduce o literă. Cine strânge F-A-Z-A-N a pierdut. Are și runde de cuvinte adevărate, ca în jocul clasic.</p>
+              <h4>Ce exersează</h4><p>Vocabular, ortografie, orice lecție.</p>
+              <h4>De ce ajută la fixare</h4><p>Greșeala nu „costă” mult, iar răspunsul corect apare imediat: elevul își corectează pe loc ideea greșită.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c6" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="X și 0: întoarce cartea pentru detalii" style="--d:0.16s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/x-si-0.webp" alt="Captură din jocul X și 0" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">❌</span>
+              <div class="corp">
+                <h3>X și 0</h3>
+                <p>Alegi o căsuță și o câștigi doar dacă răspunzi corect.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>❌ X și 0</h3>
+              <h4>Cum se joacă</h4><p>Fiecare elev își alege căsuța, apoi primește o întrebare. Răspuns corect = X sau 0 pe tablă. Prima linie de 3 câștigă.</p>
+              <h4>Ce exersează</h4><p>Orice materie.</p>
+              <h4>De ce ajută la fixare</h4><p>Combină strategia cu recapitularea: elevii gândesc și la lecție, și la joc.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c1" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Nu te supăra, frate!: întoarce cartea pentru detalii" style="--d:0.00s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/nu-te-supara-frate.webp" alt="Captură din jocul Nu te supăra, frate!" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🎲</span>
+              <div class="corp">
+                <h3>Nu te supăra, frate!</h3>
+                <p>Răspunzi corect și dai cu zarul.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🎲 Nu te supăra, frate!</h3>
+              <h4>Cum se joacă</h4><p>Doar răspunsul corect îți dă dreptul la zar. Poți trimite pionul celuilalt înapoi la start; primul cu ambii pioni acasă câștigă.</p>
+              <h4>Ce exersează</h4><p>Orice materie.</p>
+              <h4>De ce ajută la fixare</h4><p>Hazardul zarului îi ține în joc și pe cei mai timizi, dar fără răspuns corect nu se mișcă nimic.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c2" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Șarpele: întoarce cartea pentru detalii" style="--d:0.08s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/sarpele.webp" alt="Captură din jocul Șarpele" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🐍</span>
+              <div class="corp">
+                <h3>Șarpele</h3>
+                <p>Ca pe telefoanele de altădată: șarpele merge spre fructul cu răspunsul corect.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🐍 Șarpele</h3>
+              <h4>Cum se joacă</h4><p>Pe ecran apar fructe cu variante de răspuns. Fiecare elev își conduce șarpele spre fructul corect; șarpele crește cu fiecare reușită.</p>
+              <h4>Ce exersează</h4><p>Calcul, vocabular, engleză, științe.</p>
+              <h4>De ce ajută la fixare</h4><p>Elevul trebuie să recunoască răspunsul printre variante apropiate, adică să discrimineze, nu doar să-și amintească vag.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c3" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Vapoare: întoarce cartea pentru detalii" style="--d:0.16s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/vapoare.webp" alt="Captură din jocul Vapoare" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🚢</span>
+              <div class="corp">
+                <h3>Vapoare</h3>
+                <p>Bătălia navală pe coordonate A–F și 1–6.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🚢 Vapoare</h3>
+              <h4>Cum se joacă</h4><p>Ca să tragă, elevul răspunde la o întrebare. Răspuns corect = lovitură la coordonata aleasă. Cine scufundă primul flota adversă câștigă.</p>
+              <h4>Ce exersează</h4><p>Orice materie, plus orientarea în rețea (coordonate).</p>
+              <h4>De ce ajută la fixare</h4><p>Pregătește gândirea spațială și coordonatele, folosite apoi la matematică și geografie.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c4" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Spânzurătoarea: întoarce cartea pentru detalii" style="--d:0.00s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/spanzuratoarea.webp" alt="Captură din jocul Spânzurătoarea" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🔤</span>
+              <div class="corp">
+                <h3>Spânzurătoarea</h3>
+                <p>Ghicești cuvântul literă cu literă, iar indiciul e o întrebare din lecție.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🔤 Spânzurătoarea</h3>
+              <h4>Cum se joacă</h4><p>Cuvântul ascuns e legat de lecție; indiciul e o întrebare. Fiecare literă greșită adaugă o bucată din desen.</p>
+              <h4>Ce exersează</h4><p>Limba română, vocabular, noțiuni din științe, istorie și geografie.</p>
+              <h4>De ce ajută la fixare</h4><p>Leagă cuvântul de înțelesul lui: elevul își amintește conceptul, nu doar forma cuvântului.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c5" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Țări, orașe, ape, munți: întoarce cartea pentru detalii" style="--d:0.08s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/tari-orase.webp" alt="Captură din jocul Țări, orașe, ape, munți" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🗺️</span>
+              <div class="corp">
+                <h3>Țări, orașe, ape, munți</h3>
+                <p>Se alege o literă și completezi categoriile.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🗺️ Țări, orașe, ape, munți</h3>
+              <h4>Cum se joacă</h4><p>Țară, oraș, apă, munte, animal, plantă, toate pe litera aleasă. Cine termină primul strigă STOP!</p>
+              <h4>Ce exersează</h4><p>Geografie, științe, limba română.</p>
+              <h4>De ce ajută la fixare</h4><p>Recuperare liberă din memorie (fără variante), cea mai „grea” și cea mai eficientă formă de exersare.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c6" data-tip="clasa" tabindex="0" role="button" aria-pressed="false" aria-label="Statuile: întoarce cartea pentru detalii" style="--d:0.16s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/statuile.webp" alt="Captură din jocul Statuile" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🗿</span>
+              <div class="corp">
+                <h3>Statuile</h3>
+                <p>Joc de mișcare pentru toată clasa: dansați, apoi înghețați în poza răspunsului corect.</p>
+                <div class="taguri"><span class="tag clasa">Toată clasa</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🗿 Statuile</h3>
+              <h4>Cum se joacă</h4><p>Muzica pornește, toată clasa se mișcă. Când se oprește, apare întrebarea, iar fiecare elev îngheață în poza variantei alese. Toți elevii primesc recompense.</p>
+              <h4>Ce exersează</h4><p>Orice materie; ideal după o oră lungă pe scaun.</p>
+              <h4>De ce ajută la fixare</h4><p>Pauză activă și recapitulare în același timp: toți elevii răspund, nu doar cei doi de la tablă.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c1" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Quiz Arena: întoarce cartea pentru detalii" style="--d:0.00s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/quiz-arena.webp" alt="Captură din jocul Quiz Arena" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🏟️</span>
+              <div class="corp">
+                <h3>Quiz Arena</h3>
+                <p>Aceeași întrebare pentru amândoi, în același timp.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🏟️ Quiz Arena</h3>
+              <h4>Cum se joacă</h4><p>10 runde; primul răspuns corect ia cele mai multe puncte. La final, clasamentul și răspunsurile corecte.</p>
+              <h4>Ce exersează</h4><p>Orice materie; bun ca „bilet de ieșire” jucat.</p>
+              <h4>De ce ajută la fixare</h4><p>Formatul clasic de quiz, cel mai apropiat de studiile despre testarea frecventă cu miză mică.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c2" data-tip="duel mate" tabindex="0" role="button" aria-pressed="false" aria-label="Matematica Aventurilor: întoarce cartea pentru detalii" style="--d:0.08s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/matematica-aventurilor.webp" alt="Captură din jocul Matematica Aventurilor" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🗺️</span>
+              <div class="corp">
+                <h3>Matematica Aventurilor</h3>
+                <p>Doi exploratori pe drumul spre comoară.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag mate">Matematică</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🗺️ Matematica Aventurilor</h3>
+              <h4>Cum se joacă</h4><p>Fiecare calcul corect e un pas. Portalurile te duc mai departe, capcanele te trag înapoi.</p>
+              <h4>Ce exersează</h4><p>Matematică: operații, probleme, ordinea efectuării operațiilor.</p>
+              <h4>De ce ajută la fixare</h4><p>Transformă exercițiile de calcul (repetitive) într-o poveste cu miză, deci în mai multe exersări.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c3" data-tip="duel rom" tabindex="0" role="button" aria-pressed="false" aria-label="Academia Cuvintelor: întoarce cartea pentru detalii" style="--d:0.16s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/academia-cuvintelor.webp" alt="Captură din jocul Academia Cuvintelor" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🔤</span>
+              <div class="corp">
+                <h3>Academia Cuvintelor</h3>
+                <p>Fiecare răspuns corect dezvăluie o literă din cuvântul ascuns.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag rom">Limba română</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🔤 Academia Cuvintelor</h3>
+              <h4>Cum se joacă</h4><p>Doi elevi răspund la întrebări de limba română; literele apar pe rând. Cine descoperă primul 3 cuvinte câștigă.</p>
+              <h4>Ce exersează</h4><p>Limba română: silabe, sinonime, ortografie, părți de vorbire.</p>
+              <h4>De ce ajută la fixare</h4><p>Două niveluri de exersare: întrebarea propriu-zisă și ghicitul cuvântului din litere.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c4" data-tip="clasa" tabindex="0" role="button" aria-pressed="false" aria-label="Escape Classroom: întoarce cartea pentru detalii" style="--d:0.00s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/escape-classroom.webp" alt="Captură din jocul Escape Classroom" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🚪</span>
+              <div class="corp">
+                <h3>Escape Classroom</h3>
+                <p>Ușa clasei e încuiată cu trei lacăte!</p>
+                <div class="taguri"><span class="tag clasa">Toată clasa</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🚪 Escape Classroom</h3>
+              <h4>Cum se joacă</h4><p>Toată clasa rezolvă împreună întrebările ca să afle cele trei coduri, contra cronometru.</p>
+              <h4>Ce exersează</h4><p>Orice lecție; foarte bun la final de unitate.</p>
+              <h4>De ce ajută la fixare</h4><p>Cooperare: elevii își explică unii altora, iar explicarea e una dintre cele mai bune forme de învățare.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c5" data-tip="duel" tabindex="0" role="button" aria-pressed="false" aria-label="Edu Olympics: întoarce cartea pentru detalii" style="--d:0.08s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/edu-olympics.webp" alt="Captură din jocul Edu Olympics" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🏅</span>
+              <div class="corp">
+                <h3>Edu Olympics</h3>
+                <p>Trei probe olimpice câștigate cu răspunsuri corecte.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag">Toate materiile</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🏅 Edu Olympics</h3>
+              <h4>Cum se joacă</h4><p>Sprint, săritura în înălțime (timpul scade la fiecare probă) și aruncarea suliței (viteza contează).</p>
+              <h4>Ce exersează</h4><p>Orice materie.</p>
+              <h4>De ce ajută la fixare</h4><p>Crește treptat dificultatea (timpul), adică exact „dificultatea dezirabilă” care consolidează memoria.</p>
+            </div>
+          </div>
+        </article>
+        <article class="carte inclina apare c6" data-tip="duel mate" tabindex="0" role="button" aria-pressed="false" aria-label="Atelierul de Logică: întoarce cartea pentru detalii" style="--d:0.16s">
+          <div class="interior">
+            <div class="fata">
+              <div class="poza"><img src="img/jocuri/atelierul-logicii.webp" alt="Captură din jocul Atelierul de Logică" loading="lazy" width="960" height="540"><span class="intoarce">↻ detalii</span></div>
+              <span class="emoji" aria-hidden="true">🤖</span>
+              <div class="corp">
+                <h3>Atelierul de Logică</h3>
+                <p>Șiruri, modele, intruși și balanțe.</p>
+                <div class="taguri"><span class="tag ">2 elevi</span><span class="tag mate">Matematică</span></div>
+              </div>
+            </div>
+            <div class="spate">
+              <h3>🤖 Atelierul de Logică</h3>
+              <h4>Cum se joacă</h4><p>Fiecare problemă de logică rezolvată adaugă o piesă la robot. Cine termină primul robotul câștigă.</p>
+              <h4>Ce exersează</h4><p>Gândire logică și matematică: șiruri, modele, comparații.</p>
+              <h4>De ce ajută la fixare</h4><p>Exersează raționamentul, nu doar memoria: copiii aplică reguli în situații noi (transfer).</p>
+            </div>
+          </div>
+        </article>
+    </div>
+    <div class="materii apare" aria-label="Materii acoperite">
+      <span>➕ Matematică</span><span>📖 Limba română</span><span>🌱 Științe / Explorarea mediului</span><span>🇬🇧 Limba engleză</span>
+      <span>🏰 Istorie</span><span>🗺️ Geografie</span><span>🤝 Educație civică</span><span>💛 Dezvoltare personală</span><span>🎵 Muzică</span><span>🎨 Arte vizuale</span>
+      <span>🚦 Educație rutieră</span><span>💶 Educație financiară</span><span>♻️ Educație ecologică</span><span>🛡️ Siguranță online</span><span>♟️ Șah</span><span>🪆 Tradiții românești</span>
+    </div>
+  </div>
+</section>
+
+<section class="stiinta" id="stiinta">
+  <div class="container">
+    <div class="cap apare">
+      <span class="eticheta">🔬 Ce spun studiile</span>
+      <h2>De ce un joc scurt la final de oră ajută la fixarea lecției</h2>
+      <p>Jocurile se sprijină pe câteva dintre cele mai bine documentate efecte din psihologia învățării. Pe scurt: <b>a-ți aminti singur</b> o informație o fixează mai bine decât a o reciti, iar <b>repetarea la câteva zile distanță</b> o face durabilă.</p>
+    </div>
+
+    <div class="dovezi">
+      <article class="dovada inclina apare" style="--c:var(--roz)">
+        <div class="mare">7 zile</div>
+        <div class="ce">După o săptămână, câștigă cine s-a testat</div>
+        <p>Elevii care s-au testat pe un text și-au amintit mai mult după 2 zile și după o săptămână decât cei care l-au recitit, deși imediat după, recitirea părea mai eficientă. Este „efectul testării”.</p>
+        <div class="sursa">Roediger &amp; Karpicke, 2006 <a href="#ref1">[1]</a></div>
+      </article>
+      <article class="dovada inclina apare" style="--c:var(--portocaliu);--d:.08s">
+        <div class="mare"><span data-numar="13">13</span>–<span data-numar="25" data-sufix="%">25%</span></div>
+        <div class="ce">Mai mult la testele de la final de unitate</div>
+        <p>Într-o școală gimnazială, quiz-urile scurte, cu miză mică, la orele de științe au crescut rezultatele elevilor la testele de unitate cu 13–25 de puncte procentuale. Efecte asemănătoare la istorie, clasa a VI-a, inclusiv la examenul de final de semestru.</p>
+        <div class="sursa">McDaniel et al., 2011 <a href="#ref3">[3]</a> · Roediger et al., 2011 <a href="#ref2">[2]</a></div>
+      </article>
+      <article class="dovada inclina apare" style="--c:var(--violet);--d:.16s">
+        <div class="mare"><span data-numar="57" data-sufix="%">57%</span></div>
+        <div class="ce">Efecte medii sau mari, în clase reale</div>
+        <p>O analiză a 50 de experimente făcute în școli, cu peste 5.000 de elevi, a găsit că exersarea prin recuperare din memorie ajută constant, la vârste și materii diferite. 57% dintre efecte au fost medii sau mari.</p>
+        <div class="sursa">Agarwal, Nunes &amp; Blunt, 2021 <a href="#ref4">[4]</a> · Adesope et al., 2017 <a href="#ref5">[5]</a></div>
+      </article>
+      <article class="dovada inclina apare" style="--c:var(--turcoaz)">
+        <div class="mare"><span data-numar="317">317</span></div>
+        <div class="ce">Experimente despre repetarea la intervale</div>
+        <p>Aceeași cantitate de exersare, împărțită în mai multe zile, se reține mult mai bine decât una comasată într-o singură zi. Cu cât vrem să ținem minte mai mult, cu atât pauza dintre repetări poate fi mai mare.</p>
+        <div class="sursa">Cepeda et al., 2006 <a href="#ref6">[6]</a></div>
+      </article>
+      <article class="dovada inclina apare" style="--c:var(--albastru);--d:.08s">
+        <div class="mare"><span data-numar="0.33">0,33</span></div>
+        <div class="ce">Câștigul jocurilor digitale educaționale</div>
+        <p>Pe 57 de comparații, elevii care au învățat cu jocuri digitale au avut rezultate mai bune decât cei care au învățat fără joc (mărimea efectului 0,33). Jocurile cu un design mai bogat au adus un plus.</p>
+        <div class="sursa">Clark, Tanner-Smith &amp; Killingsworth, 2016 <a href="#ref7">[7]</a></div>
+      </article>
+      <article class="dovada inclina apare" style="--c:var(--verde);--d:.16s">
+        <div class="mare"><span data-numar="0.49">0,49</span></div>
+        <div class="ce">Efectul gamificării asupra învățării</div>
+        <p>Elementele de joc (puncte, provocări, recompense) au un efect pozitiv asupra învățării (0,49) și asupra motivației (0,36), conform unei meta-analize a studiilor experimentale.</p>
+        <div class="sursa">Sailer &amp; Homner, 2020 <a href="#ref8">[8]</a></div>
+      </article>
+    </div>
+
+    <div class="legaturi apare">
+      <table>
+        <thead><tr><th>Ce spun studiile</th><th>Ce face aplicația</th></tr></thead>
+        <tbody>
+          <tr><td>🧠 Recuperarea din memorie fixează</td><td>Fiecare mutare din joc este o întrebare la care elevul răspunde singur, nu un text pe care îl recitește.</td></tr>
+          <tr><td>⚡ Feedbackul imediat corectează greșelile</td><td>Răspunsul corect apare pe loc, cu o explicație scurtă, înainte ca ideea greșită să se fixeze.</td></tr>
+          <tr><td>📅 Repetarea la intervale face cunoștințele durabile</td><td>„Recapitularea de azi” reia lecțiile după o zi, o săptămână și o lună. Provocarea zilei aduce 5 întrebări pe zi.</td></tr>
+          <tr><td>📊 Evaluarea formativă ghidează predarea</td><td>Raportul „ce le e greu”, harta clasei și biletul de ieșire arată învățătorului ce trebuie reluat, pe elev și pe întrebare. Evaluarea formativă are, în sinteza clasică a lui Black și Wiliam, efecte tipice de 0,4–0,7 <a href="#ref9">[9]</a>.</td></tr>
+          <tr><td>🎯 Miza mică reduce anxietatea</td><td>Nu e notă, e joc. Greșeala costă doar o literă la Fazan, iar elevul încearcă din nou.</td></tr>
+          <tr><td>🎉 Motivația ține elevii implicați</td><td>Stele, diplome, abțibilduri, liga și jocuri de mișcare pentru toată clasa.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="nota">Studiile citate măsoară principiile pe care se bazează jocurile (exersarea prin recuperare, repetarea la intervale, feedbackul, jocurile educaționale), nu aplicația noastră în sine. Ne propunem să măsurăm efectul jocurilor DSCS împreună cu școlile partenere.</p>
+  </div>
+</section>
+
+<section class="profesori" id="profesori">
+  <div class="container">
+    <div class="cap apare">
+      <span class="eticheta">👩‍🏫 Pentru învățători și profesori</span>
+      <h2>Mai puțin timp pierdut, mai multe informații despre clasă</h2>
+      <p>Pe lângă jocuri, platforma îi dă învățătorului uneltele de care are nevoie zi de zi. Totul pornește de la lecția aleasă.</p>
+    </div>
+    <div class="unelte">
+      <article class="unealta inclina apare"><img src="img/app/raport.webp" alt="Raportul „Ce le e greu”" loading="lazy" width="960" height="600"><div><h3>📊 „Ce le e greu”</h3><p>Raportul arată întrebările la care s-a greșit cel mai des, pe lecții și pe elevi.</p></div></article>
+      <article class="unealta inclina apare" style="--d:.08s"><img src="img/app/harta-clasei.webp" alt="Harta clasei" loading="lazy" width="960" height="600"><div><h3>🗺️ Harta clasei</h3><p>Dintr-o privire: ce elevi stăpânesc lecția și ce elevi au nevoie de sprijin.</p></div></article>
+      <article class="unealta inclina apare" style="--d:.16s"><img src="img/app/bilet.webp" alt="Biletul de ieșire" loading="lazy" width="960" height="600"><div><h3>🎟️ Bilet de ieșire</h3><p>3 întrebări în 3 minute, cu rezultate pe loc. Pe tablete sau pe bilețele tipărite.</p></div></article>
+      <article class="unealta inclina apare"><img src="img/app/fisa.webp" alt="Fișă de lucru tipărită" loading="lazy" width="960" height="600"><div><h3>🖨️ Fișe de lucru</h3><p>Fișe gata de tipărit din orice lecție, cu foaie de răspunsuri pentru învățător.</p></div></article>
+      <article class="unealta inclina apare" style="--d:.08s"><img src="img/app/diplome.webp" alt="Modele de diplome" loading="lazy" width="960" height="600"><div><h3>🏆 Diplome</h3><p>9 modele de diplome, completate automat cu numele elevilor.</p></div></article>
+      <article class="unealta inclina apare" style="--d:.16s"><img src="img/app/tema.webp" alt="Tema pentru acasă pe telefon" loading="lazy" width="960" height="600"><div><h3>🏠 Teme pentru acasă</h3><p>Învățătorul trimite un link sau un cod. Copilul își face tema fără cont, iar rezultatele vin la învățător.</p></div></article>
+    </div>
+    <div class="mini-unelte">
+      <div class="apare"><b>🌟 Provocarea zilei</b>5 întrebări pe zi, serii de zile la rând și un plic cu abțibilduri.</div>
+      <div class="apare" style="--d:.08s"><b>🔁 Recapitularea de azi</b>Lecțiile revin automat după o zi, o săptămână și o lună.</div>
+      <div class="apare" style="--d:.16s"><b>📸 Albumul clasei</b>Momentele frumoase ale clasei, într-un singur loc.</div>
+      <div class="apare" style="--d:.24s"><b>👨‍👩‍👧 Pagina părinților</b>Părinții văd progresul copilului și ce lecții să repete acasă.</div>
+    </div>
+  </div>
+</section>
+
+<section class="familii inchis" id="familii">
+  <div class="container familii-grid">
+    <div class="apare">
+      <span class="eticheta">📱 Pentru familii</span>
+      <h2>Acasă, lecția continuă ca o aventură</h2>
+      <p>Aplicația pentru familii îi duce pe copii pe un drum al lecțiilor din programă. Fiecare lecție terminată aduce stele, iar stelele deschid lumi de joacă, toate legate de învățare.</p>
+      <ul>
+        <li><span>🧱</span><p><b>Lumea Cuburilor 3D.</b> Copilul construiește cu blocuri câștigate prin lecții.</p></li>
+        <li><span>🏃</span><p><b>Traseul cu obstacole 3D.</b> Sare peste obstacole răspunzând la întrebări.</p></li>
+        <li><span>🐼</span><p><b>Animăluțele mele.</b> Le crește și le îngrijește cu stelele câștigate.</p></li>
+        <li><span>🛒</span><p><b>Magazinul meu.</b> Educație financiară cu lei și bani românești: dă restul corect clienților.</p></li>
+        <li><span>👕</span><p><b>Garderoba, liga și concursul național.</b> Motivație pentru încă o lecție, mâine.</p></li>
+      </ul>
+      <span class="pret">10 minute pe zi gratuit · Premium 4,99 lei/lună sau 49 lei/an</span>
+    </div>
+    <div class="carusel" aria-label="Capturi din aplicația pentru familii">
+      <div class="inel">
+        <figure class="telefon"><img src="img/app/harta.webp" alt="Drumul lecțiilor" loading="lazy"><figcaption>Drumul lecțiilor</figcaption></figure>
+        <figure class="telefon"><img src="img/app/lectie.webp" alt="O lecție" loading="lazy"><figcaption>Lecția</figcaption></figure>
+        <figure class="telefon"><img src="img/app/lume.webp" alt="Lumea Cuburilor" loading="lazy"><figcaption>Lumea Cuburilor</figcaption></figure>
+        <figure class="telefon"><img src="img/app/traseu.webp" alt="Traseul cu obstacole" loading="lazy"><figcaption>Traseul</figcaption></figure>
+        <figure class="telefon"><img src="img/app/animale.webp" alt="Animăluțele" loading="lazy"><figcaption>Animăluțele</figcaption></figure>
+        <figure class="telefon"><img src="img/app/magazin.webp" alt="Magazinul" loading="lazy"><figcaption>Magazinul</figcaption></figure>
+        <figure class="telefon"><img src="img/app/garderoba.webp" alt="Garderoba" loading="lazy"><figcaption>Garderoba</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="primii" id="primii">
+  <div class="container">
+    <div class="cap apare">
+      <span class="eticheta">🇷🇴 Programul PRIMII</span>
+      <h2>Gândite pentru reușita în învățământul primar</h2>
+      <p>Jocurile au fost proiectate pentru tipul de activități pe care le sprijină programul PRIMII: remediere, accelerarea învățării și sprijin individualizat pentru elevii din ciclul primar.</p>
+    </div>
+    <div class="primii-grid">
+      <div class="card-primii colorat apare">
+        <h3>Ce este PRIMII</h3>
+        <p>„Programul pentru Reușita Învățământului Primar prin Măsuri Integrate de Intervenție”, al Ministerului Educației și Cercetării, finanțat din Fondul Social European Plus prin Programul Educație și Ocupare 2021–2027 <a href="#ref10" style="color:#fff">[10]</a>.</p>
+        <dl>
+          <dt>Buget</dt><dd>peste 1,21 miliarde lei (~232 mil. euro)</dd>
+          <dt>Perioadă</dt><dd>25 septembrie 2026 – 31 decembrie 2029</dd>
+          <dt>Elevi</dt><dd>circa 50.000 de elevi din ciclul primar</dd>
+          <dt>Școli</dt><dd>cu risc mare sau foarte mare de părăsire timpurie a școlii</dd>
+          <dt>Scop</dt><dd>prevenirea analfabetismului funcțional și a abandonului</dd>
+          <dt>Cost standard</dt><dd>7.408,19 lei / elev / an</dd>
+        </dl>
+      </div>
+      <div class="card-primii apare" style="--d:.1s">
+        <h3>Cum se potrivesc jocurile</h3>
+        <ul class="potriviri">
+          <li><span>🧩</span><div><b>Activități remediale</b><p>Lecțiile au și nivelul „Recapitulare (mai ușor)”, iar raportul arată exact ce noțiuni trebuie reluate.</p></div></li>
+          <li><span>🚀</span><div><b>Accelerarea învățării</b><p>Exersare scurtă și zilnică, la clasă și acasă, cu exerciții mereu noi pentru fiecare lecție.</p></div></li>
+          <li><span>🎯</span><div><b>Sprijin individualizat</b><p>Harta clasei și rapoartele pe elev arată cine are nevoie de ajutor și la ce.</p></div></li>
+          <li><span>🏫</span><div><b>Școala după Școală</b><p>Jocuri pe echipe și jocuri de mișcare pentru toată clasa, potrivite și pentru activitățile de după ore.</p></div></li>
+          <li><span>👨‍👩‍👧</span><div><b>Implicarea familiei</b><p>Teme fără cont, pagina părinților și aplicația pentru acasă.</p></div></li>
+        </ul>
+      </div>
+    </div>
+    <p class="atentie apare">⚠️ <b>De reținut:</b> jocurile sunt gândite pentru activitățile sprijinite de PRIMII. Ce cheltuieli sunt eligibile (de exemplu, licențe sau materiale digitale) se stabilește prin ghidul solicitantului și prin documentele oficiale ale programului, pe care vă rugăm să le verificați pentru fiecare proiect.</p>
+  </div>
+</section>
+
+<section class="bibliografie inchis" id="bibliografie">
+  <div class="container">
+    <div class="cap apare">
+      <span class="eticheta">📚 Bibliografie</span>
+      <h2>Studiile citate</h2>
+    </div>
+    <ol>
+      <li id="ref1">Roediger, H. L., &amp; Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. <i>Psychological Science, 17</i>(3), 249–255. <a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x" target="_blank" rel="noopener">doi.org/10.1111/j.1467-9280.2006.01693.x</a></li>
+      <li id="ref2">Roediger, H. L., Agarwal, P. K., McDaniel, M. A., &amp; McDermott, K. B. (2011). Test-enhanced learning in the classroom: Long-term improvements from quizzing. <i>Journal of Experimental Psychology: Applied, 17</i>(4), 382–395. <a href="https://doi.org/10.1037/a0026252" target="_blank" rel="noopener">doi.org/10.1037/a0026252</a></li>
+      <li id="ref3">McDaniel, M. A., Agarwal, P. K., Huelser, B. J., McDermott, K. B., &amp; Roediger, H. L. (2011). Test-enhanced learning in a middle school science classroom: The effects of quiz frequency and placement. <i>Journal of Educational Psychology, 103</i>(2), 399–414. <a href="https://doi.org/10.1037/a0021782" target="_blank" rel="noopener">doi.org/10.1037/a0021782</a></li>
+      <li id="ref4">Agarwal, P. K., Nunes, L. D., &amp; Blunt, J. R. (2021). Retrieval practice consistently benefits student learning: A systematic review of applied research in schools and classrooms. <i>Educational Psychology Review, 33</i>, 1409–1453. <a href="https://doi.org/10.1007/s10648-021-09595-9" target="_blank" rel="noopener">doi.org/10.1007/s10648-021-09595-9</a></li>
+      <li id="ref5">Adesope, O. O., Trevisan, D. A., &amp; Sundararajan, N. (2017). Rethinking the use of tests: A meta-analysis of practice testing. <i>Review of Educational Research, 87</i>(3), 659–701. <a href="https://doi.org/10.3102/0034654316689306" target="_blank" rel="noopener">doi.org/10.3102/0034654316689306</a></li>
+      <li id="ref6">Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., &amp; Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. <i>Psychological Bulletin, 132</i>(3), 354–380. <a href="https://doi.org/10.1037/0033-2909.132.3.354" target="_blank" rel="noopener">doi.org/10.1037/0033-2909.132.3.354</a></li>
+      <li id="ref7">Clark, D. B., Tanner-Smith, E. E., &amp; Killingsworth, S. S. (2016). Digital games, design, and learning: A systematic review and meta-analysis. <i>Review of Educational Research, 86</i>(1), 79–122. <a href="https://doi.org/10.3102/0034654315582065" target="_blank" rel="noopener">doi.org/10.3102/0034654315582065</a></li>
+      <li id="ref8">Sailer, M., &amp; Homner, L. (2020). The gamification of learning: A meta-analysis. <i>Educational Psychology Review, 32</i>, 77–112. <a href="https://doi.org/10.1007/s10648-019-09498-w" target="_blank" rel="noopener">doi.org/10.1007/s10648-019-09498-w</a></li>
+      <li id="ref9">Black, P., &amp; Wiliam, D. (1998). Assessment and classroom learning. <i>Assessment in Education: Principles, Policy &amp; Practice, 5</i>(1), 7–74. <a href="https://doi.org/10.1080/0969595980050102" target="_blank" rel="noopener">doi.org/10.1080/0969595980050102</a></li>
+      <li id="ref10">Ministerul Educației și Cercetării (2026). Programul pentru Reușita Învățământului Primar prin Măsuri Integrate de Intervenție (PRIMII), finanțat prin Programul Educație și Ocupare 2021–2027. <a href="https://www.edu.ro" target="_blank" rel="noopener">edu.ro</a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="container apare">
+    <h2>Hai să aducem jocurile în clasa ta!</h2>
+    <p>Platforma poate fi încercată gratuit de învățători și de familii. Pentru parteneriate, proiecte PRIMII și demonstrații în școală, scrieți-ne.</p>
+    <div class="actiuni">
+      <a class="btn violet" href="https://jocuri.dscs.ro" target="_blank" rel="noopener">🚀 Deschide platforma</a>
+      <a class="btn alb" href="https://dscs.ro" target="_blank" rel="noopener">✉️ Contactează DSCS</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <span>© <span id="an">2026</span> DSCS · Jocuri educaționale pentru clasele 0–IV</span>
+    <span>Exercițiile sunt scrise de echipa DSCS după programa școlară, nu sunt copiate din manuale.</span>
+  </div>
+</footer>
+
+<script type="module" src="js/hero3d.js"></script>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>
