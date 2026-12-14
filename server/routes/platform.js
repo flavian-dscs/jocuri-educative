@@ -100,6 +100,7 @@ router.get('/dashboard', (_req, res) => {
       withoutLicense: count('fara'),
     },
     usage: usage(null, 30),
+    intrebariRaportate: require('../raport-intrebari').numarNoi(),
     expiring,
     topOrgs,
     activity,
@@ -388,6 +389,19 @@ router.post('/raportari/:id', (req, res) => {
   if (!require('../chat').rezolva(Number(req.params.id), decizie)) throw new HttpError(404, 'Raportarea nu mai este deschisă.');
   log(req.user.id, null, 'raportare chat rezolvată', { id: Number(req.params.id), decizie });
   res.json({ ok: true });
+});
+
+// întrebări raportate ca greșite (butonul 🚩 din jocuri)
+const RI = () => require('../raport-intrebari');
+router.get('/intrebari-raportate', (req, res) => {
+  const stare = ['noua', 'rezolvata', 'ignorata'].includes(req.query.stare) ? req.query.stare : 'noua';
+  res.json({ intrebari: RI().lista(stare), noi: RI().numarNoi() });
+});
+router.get('/intrebari-raportate/numar', (_req, res) => res.json({ noi: RI().numarNoi() }));
+router.post('/intrebari-raportate/:id', (req, res) => {
+  RI().schimbaStare(Number(req.params.id), req.body?.stare);
+  log(req.user.id, null, 'întrebare raportată verificată', { id: Number(req.params.id), stare: req.body?.stare });
+  res.json({ ok: true, noi: RI().numarNoi() });
 });
 
 // concursul național

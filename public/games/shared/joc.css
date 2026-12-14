@@ -188,3 +188,24 @@ html.mare .bara { zoom: 1.1; }
 @media (max-height: 640px) { .lobby .card.durata .muted { display: none; } .lobby > .muted { font-size: .85rem; } }
 /* timp de gândire „fără limită”: nu mai arătăm bara care scade */
 html.fara-limita .cronometru { visibility: hidden; }
+
+/* 🚩 raportează o întrebare greșită */
+.raporteaza { position: absolute; top: -4px; left: 0; border: 0; background: #fff1f0; border-radius: 50%; width: clamp(30px, 5vmin, 46px); height: clamp(30px, 5vmin, 46px); font-size: clamp(.8rem, 2.1vmin, 1.2rem); display: grid; place-items: center; box-shadow: 0 2px 0 #f3c9c5; z-index: 2; opacity: .75; cursor: pointer; }
+.raporteaza:hover { opacity: 1; }
+.raport-strat { position: fixed; inset: 0; z-index: 2147483000; background: rgba(15, 23, 42, .55); display: grid; place-items: center; padding: 16px; }
+.rap-cutie { background: #fff; border-radius: 20px; padding: clamp(14px, 3vmin, 28px); width: min(640px, 100%); max-height: 100%; overflow: auto; box-shadow: 0 20px 50px rgba(0,0,0,.3); display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.rap-cutie h2 { margin: 0; font-size: clamp(1.2rem, 3.2vmin, 1.7rem); }
+.rap-intrebare { background: #f6f7fb; border-radius: 12px; padding: 10px 14px; font-weight: 700; }
+.rap-corect { font-weight: 600; color: #475569; margin-top: 4px; }
+.rap-motive { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+.rap-motiv { border: 2px solid #d5dae3; background: #fff; border-radius: 12px; padding: 10px 12px; font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
+.rap-motiv.ales { border-color: #e11d48; background: #fff1f2; }
+.rap-nota { font: inherit; border: 2px solid #d5dae3; border-radius: 12px; padding: 8px 10px; resize: vertical; }
+.rap-eroare { color: #b91c1c; font-weight: 700; min-height: 0; }
+.rap-eroare:empty { display: none; }
+.rap-butoane { display: flex; justify-content: flex-end; gap: 10px; align-items: center; }
+.rap-trimite { font-size: 1.2rem; padding: 10px 28px; }
+.rap-trimite:disabled { opacity: .45; }
+.rap-multumim { font-size: 1.15rem; font-weight: 700; margin: 0; }
+.rap-cutie.rap-gata { animation: rap-gata 1.8s linear forwards; }
+@keyframes rap-gata { 0%, 85% { opacity: 1; } 100% { opacity: 0; } }

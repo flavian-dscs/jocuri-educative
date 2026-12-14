@@ -47,6 +47,7 @@
       generate(grade, rng) {
         const e = fn(rng, grade);
         e.subject = subject;
+        e.gen = id; // din ce generator vine (ca să știm ce reparăm când cineva raportează întrebarea)
         e.topic = e.topic || topic;
         // lecția clasei (pentru raportul învățătorului: ce lecție le e grea elevilor)
         if (!e.lectie) e.lectie = lectii.find((l) => l.startsWith(`${grade}-`));

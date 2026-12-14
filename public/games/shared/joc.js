@@ -285,6 +285,94 @@
   const butonCitire = (ex) =>
     VOCE ? el('button', { class: 'citeste', type: 'button', title: 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), citesteCuVoce(ex)) }, '🔊') : null;
 
+  // ---------- 🚩 raportează o întrebare greșită ----------
+  const MOTIVE_RAPORT = [
+    ['raspuns', '❌ Răspunsul marcat corect e greșit'],
+    ['doua', '✌️ Mai multe variante sunt corecte'],
+    ['scriere', '✏️ Greșeală de scriere'],
+    ['neclar', '🤔 Întrebarea nu se înțelege'],
+    ['imagine', '🖼️ Desenul nu se potrivește'],
+    ['altceva', '💬 Altceva'],
+  ];
+  function dateRaport(ex) {
+    const P = ex.potrivire;
+    const sursa = (location.pathname.match(/\/games\/([^/]+)/)?.[1] || location.pathname).slice(0, 60);
+    return {
+      prompt: P ? `${P.enunt}` : ex.prompt,
+      visual: ex.visual || null,
+      choices: P ? P.perechi.map((x) => `${x[0]} – ${x[1]}`) : ex.choices,
+      corect: P ? '(perechile de mai sus)' : ex.choices?.[ex.correctIndex],
+      subject: ex.subject,
+      topic: ex.topic,
+      lectie: ex.lectie,
+      gen: ex.gen,
+      sursa,
+    };
+  }
+  function deschideRaport(ex) {
+    if (document.querySelector('.raport-strat')) return;
+    const Pz = window.JocPauza;
+    const pusPauza = Pz && !Pz.activ;
+    if (pusPauza) Pz.pauza();
+    opresteVocea();
+    let motiv = null;
+    const nota = el('textarea', { class: 'rap-nota', rows: 2, maxlength: 500, placeholder: 'Scrie, dacă vrei, ce ar trebui să fie (nu e obligatoriu)' });
+    const eroare = el('div', { class: 'rap-eroare' });
+    const trimite = el('button', { class: 'btn-mare rap-trimite', type: 'button', disabled: true }, 'Trimite');
+    const motive = MOTIVE_RAPORT.map(([k, t]) => {
+      const b = el('button', { class: 'rap-motiv', type: 'button' }, t);
+      b.onclick = () => {
+        motiv = k;
+        motive.forEach((x) => x.classList.toggle('ales', x === b));
+        trimite.disabled = false;
+      };
+      return b;
+    });
+    const inchide = () => {
+      if (!strat.isConnected) return;
+      strat.remove();
+      if (pusPauza && Pz.activ) Pz.continua();
+    };
+    const d = dateRaport(ex);
+    const cutie = el(
+      'div',
+      { class: 'rap-cutie', role: 'dialog', 'aria-label': 'Raportează întrebarea' },
+      el('h2', {}, '🚩 Ceva nu e în regulă la întrebare?'),
+      el('div', { class: 'rap-intrebare' }, d.visual ? `${d.visual} ` : '', d.prompt, d.corect && !ex.potrivire ? el('div', { class: 'rap-corect' }, 'Răspunsul socotit corect: ', el('b', {}, d.corect)) : null),
+      el('div', { class: 'rap-motive' }, motive),
+      nota,
+      eroare,
+      el('div', { class: 'rap-butoane' }, el('button', { class: 'btn-mic', type: 'button', onclick: inchide }, 'Renunță'), trimite),
+    );
+    const strat = el('div', { class: 'raport-strat' }, cutie);
+    strat.addEventListener('pointerdown', (e) => e.target === strat && inchide());
+    trimite.onclick = async () => {
+      trimite.disabled = true;
+      eroare.textContent = '';
+      try {
+        const r = await fetch('/api/intrebari/raport', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ...d, motiv, comentariu: nota.value }),
+        });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || 'Nu am putut trimite.');
+        cutie.replaceChildren(el('h2', {}, '💌 Mulțumim!'), el('p', { class: 'rap-multumim' }, 'Am primit raportarea. O verificăm și reparăm întrebarea.'));
+        // jocul e pe pauză, iar pauza îngheață cronometrele: închidem fereastra la sfârșitul unei animații (sau la atingere)
+        cutie.addEventListener('animationend', inchide, { once: true });
+        cutie.classList.add('rap-gata');
+        strat.addEventListener('pointerdown', inchide, { once: true });
+      } catch (e) {
+        eroare.textContent = navigator.onLine === false ? 'Nu e internet. Mai încearcă puțin mai târziu.' : e.message || 'Nu am putut trimite.';
+        trimite.disabled = false;
+      }
+    };
+    document.body.append(strat);
+  }
+  const butonRaport = (ex) =>
+    el('button', { class: 'raporteaza', type: 'button', title: 'Raportează o greșeală la această întrebare', 'aria-label': 'Raportează o greșeală la această întrebare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), deschideRaport(ex)) }, '🚩');
+
   // „ecran mare”: textul întrebărilor mai mare, pentru tabla interactivă văzută din fundul clasei
   const ecranMare = () => localStorage.getItem('jocuri:ecran-mare') === '1';
   document.documentElement.classList.toggle('mare', ecranMare());
@@ -400,6 +488,7 @@
       { class: 'intrebare potrivire' },
       el('div', { class: 'materie' }, [Q.nume[ex.subject], ex.topic].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ')),
       butonCitire(ex),
+      butonRaport(ex),
       ex.revine ? el('div', { class: 'revine' }, '🔁 Revine o întrebare greșită') : null,
       el('div', { class: `enunt ${promptLung(P.enunt)}` }, '🔗 ', P.enunt),
       el(
@@ -457,6 +546,7 @@
       { class: 'intrebare' },
       el('div', { class: 'materie' }, [Q.nume[ex.subject], ex.topic].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ')),
       butonCitire(ex),
+      butonRaport(ex),
       ex.revine ? el('div', { class: 'revine' }, '🔁 Revine o întrebare greșită') : null,
       ex.visual ? el('div', { class: 'vizual' }, ex.visual) : null,
       el('div', { class: `enunt ${promptLung(ex.prompt)}` }, ex.prompt),
@@ -974,5 +1064,5 @@
 
   /** „al cui”: Jucătorul 1 → Jucătorului 1, altfel „lui Andrei”. */
   const lui = (nume) => (/^Jucătorul \d+$/.test(nume) ? nume.replace('Jucătorul', 'Jucătorului') : `lui ${nume}`);
-  window.Joc = { porneste, el, sunet, raspunsuri, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui };
+  window.Joc = { porneste, el, sunet, raspunsuri, butonRaport, deschideRaport, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui };
 })();

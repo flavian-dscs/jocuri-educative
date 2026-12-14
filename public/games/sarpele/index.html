@@ -163,7 +163,7 @@
             ex.choices.map((c, i) => el('div', {}, el('span', {}, `${FRUCTE[i]} ${LITERE[i]}`), el('span', {}, c))),
           );
           const lungime = ex.prompt.length > 50 ? 'lung' : '';
-          parte.replaceChildren(...[ex.visual ? el('div', { class: 'vizual-mic' }, ex.visual) : null, el('div', { class: `enunt-mic ${lungime}` }, ex.prompt), legenda].filter(Boolean));
+          parte.replaceChildren(...[Joc.butonRaport(ex), ex.visual ? el('div', { class: 'vizual-mic' }, ex.visual) : null, el('div', { class: `enunt-mic ${lungime}` }, ex.prompt), legenda].filter(Boolean));
           deseneaza();
         }
 

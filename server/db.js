@@ -548,6 +548,27 @@ CREATE TABLE IF NOT EXISTS push_subs (
   auth       TEXT NOT NULL,
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
+-- întrebări raportate ca greșite de cei care joacă (le vede administratorul platformei)
+CREATE TABLE IF NOT EXISTS intrebari_raportate (
+  id          INTEGER PRIMARY KEY,
+  cheie       TEXT NOT NULL,
+  prompt      TEXT NOT NULL,
+  visual      TEXT,
+  choices     TEXT NOT NULL DEFAULT '[]',
+  corect      TEXT,
+  subject     TEXT,
+  topic       TEXT,
+  lectie      TEXT,
+  gen         TEXT,
+  motiv       TEXT NOT NULL,
+  comentariu  TEXT,
+  sursa       TEXT,
+  user_id     INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  stare       TEXT NOT NULL DEFAULT 'noua' CHECK (stare IN ('noua','rezolvata','ignorata')),
+  created_at  TEXT NOT NULL DEFAULT (datetime('now')),
+  rezolvat_la TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_intrebari_raportate ON intrebari_raportate(stare, id);
 CREATE TABLE IF NOT EXISTS config (
   k TEXT PRIMARY KEY,
   v TEXT NOT NULL

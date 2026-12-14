@@ -19,6 +19,7 @@ const routes = [
   ['/platforma/licente', platform.licenses, 'superadmin'],
   ['/platforma/utilizatori', platform.users, 'superadmin'],
   ['/platforma/jurnal', platform.activity, 'superadmin'],
+  ['/platforma/intrebari-raportate', platform.intrebariRaportate, 'superadmin'],
   ['/scoala/:orgId', school.dashboard],
   ['/scoala/:orgId/profesori', school.teachers],
   ['/scoala/:orgId/clase', school.classes],
@@ -174,6 +175,26 @@ async function render() {
 
 export const rerender = render;
 
+// notificarea din meniu: câte întrebări raportate sunt de verificat (se actualizează la fiecare pagină și la fiecare minut)
+let raportariNoi = 0;
+function puneNumar(link) {
+  link.querySelector('.nav-badge')?.remove();
+  if (raportariNoi > 0) link.append(h('span', { class: 'nav-badge', title: `${raportariNoi} de verificat` }, String(raportariNoi)));
+}
+function badgeRaportari(link) {
+  puneNumar(link);
+  api.get('/platform/intrebari-raportate/numar').then((r) => ((raportariNoi = r.noi), puneNumar(link))).catch(() => {});
+  return link;
+}
+window.addEventListener('raportari-intrebari', (e) => {
+  raportariNoi = e.detail || 0;
+  document.querySelectorAll('a[href="/platforma/intrebari-raportate"]').forEach(puneNumar);
+});
+setInterval(() => {
+  const l = document.querySelector('a[href="/platforma/intrebari-raportate"]');
+  if (l) api.get('/platform/intrebari-raportate/numar').then((r) => ((raportariNoi = r.noi), puneNumar(l))).catch(() => {});
+}, 60e3);
+
 function layout(main, path, routeOrgId) {
   const u = state.user;
   const navLink = (href, ico, label, exact = false) =>
@@ -196,6 +217,7 @@ function layout(main, path, routeOrgId) {
         navLink('/platforma/licente', '🔑', 'Licențe'),
         navLink('/platforma/utilizatori', '👥', 'Utilizatori'),
         navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
+        badgeRaportari(navLink('/platforma/intrebari-raportate', '🚩', 'Întrebări raportate')),
       ),
     );
   }

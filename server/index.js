@@ -69,6 +69,8 @@ function createApp() {
   });
 
   app.get('/api/health', (_req, res) => res.json({ ok: true }));
+  // butonul 🚩 de pe întrebări: oricine poate raporta o întrebare greșită (și fără cont)
+  app.post('/api/intrebari/raport', (req, res) => res.json(require('./raport-intrebari').adauga(req.body, { userId: req.user?.id ?? null, ip: req.ip })));
   app.use('/api/auth', require('./routes/auth').router);
   app.use('/api/platform', require('./routes/platform'));
   app.use('/api/orgs', require('./routes/orgs'));

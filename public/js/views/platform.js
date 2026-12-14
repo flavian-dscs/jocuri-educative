@@ -21,6 +21,7 @@ import {
   ROLE_LABEL,
 } from '../ui.js';
 import { barChart } from '../charts.js';
+import { numeMaterie } from '../materii-nume.js';
 
 const ORG_TYPES = [
   ['scoala', 'Școală gimnazială / primară'],
@@ -99,6 +100,9 @@ export async function dashboard() {
       sub: 'Situația tuturor școlilor de pe platformă',
       actions: [h('button', { class: 'btn btn-primary', onclick: () => createOrgModal() }, '+ Școală nouă')],
     }),
+    d.intrebariRaportate
+      ? h('a', { href: '/platforma/intrebari-raportate', 'data-link': '', class: 'alerta-raport' }, h('span', { class: 'alerta-ico' }, '🚩'), h('span', {}, h('b', {}, d.intrebariRaportate === 1 ? '1 întrebare raportată' : `${d.intrebariRaportate} întrebări raportate`), ' ca greșite de cei care joacă. Verifică-le →'))
+      : null,
     h(
       'div',
       { class: 'tiles' },
@@ -706,4 +710,46 @@ export async function users({ user: me }) {
 export async function activity() {
   const { activity } = await api.get('/platform/activity');
   return h('div', {}, pageHead('Jurnal de activitate', { sub: 'Ultimele 300 de acțiuni de pe platformă' }), card(null, activityTable(activity)));
+}
+
+// ---------- Întrebări raportate (butonul 🚩 din jocuri) ----------
+const STARI_RAP = [['noua', 'De verificat'], ['rezolvata', 'Rezolvate'], ['ignorata', 'Ignorate']];
+export async function intrebariRaportate() {
+  let stare = 'noua';
+  const lista = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const file = h('div', { class: 'pastile-admin' });
+  async function load() {
+    const { intrebari } = await api.get(`/platform/intrebari-raportate?stare=${stare}`);
+    file.replaceChildren(...STARI_RAP.map(([k, t]) => h('button', { class: `btn btn-sm ${k === stare ? 'btn-primary' : ''}`, onclick: () => ((stare = k), load()) }, t)));
+    const schimba = async (q, nou) => {
+      const r = await api.post(`/platform/intrebari-raportate/${q.id}`, { stare: nou });
+      toast(nou === 'rezolvata' ? 'Marcată ca rezolvată.' : nou === 'ignorata' ? 'Raportarea a fost ignorată.' : 'Mutată înapoi la „De verificat”.');
+      window.dispatchEvent(new CustomEvent('raportari-intrebari', { detail: r.noi }));
+      load();
+    };
+    lista.replaceChildren(
+      intrebari.length
+        ? h('div', { class: 'rap-lista' }, intrebari.map((q) =>
+            h('div', { class: 'rap-card' },
+              h('div', { class: 'rap-sus' },
+                h('span', { class: 'badge' }, numeMaterie(q.subject) || '—'),
+                q.topic ? h('span', { class: 'muted small' }, q.topic) : null,
+                q.raportari.length > 1 ? h('span', { class: 'badge bad' }, `raportată de ${q.raportari.length} ori`) : null,
+                h('span', { class: 'muted small', style: { marginLeft: 'auto' } }, timeAgo(q.la)),
+              ),
+              h('div', { class: 'rap-enunt' }, q.visual ? `${q.visual} ` : '', q.prompt),
+              q.choices.length ? h('ol', { class: 'rap-variante', type: 'A' }, q.choices.map((c) => h('li', { class: c === q.corect ? 'corecta' : '' }, c, c === q.corect ? ' ✔ (socotit corect)' : ''))) : null,
+              h('div', { class: 'rap-motive-lista' }, q.raportari.map((r) => h('div', {}, h('b', {}, r.motiv), r.comentariu ? `: „${r.comentariu}”` : '', h('span', { class: 'muted small' }, ` · ${r.cine || 'fără cont'} · ${r.sursa || ''} · ${fmtDateTime(r.la)}`)))),
+              h('div', { class: 'muted small' }, [q.gen && `Generator: ${q.gen}`, q.lectie && `Lecția: ${q.lectie}`].filter(Boolean).join(' · ')),
+              h('div', { class: 'actions' },
+                stare !== 'rezolvata' ? h('button', { class: 'btn btn-sm btn-primary', onclick: () => schimba(q, 'rezolvata') }, '✔ Am reparat-o') : null,
+                stare !== 'ignorata' ? h('button', { class: 'btn btn-sm', onclick: () => schimba(q, 'ignorata') }, 'Întrebarea e corectă (ignoră)') : null,
+                stare !== 'noua' ? h('button', { class: 'btn btn-sm', onclick: () => schimba(q, 'noua') }, 'Înapoi la „De verificat”') : null,
+              ),
+            )))
+        : h('p', { class: 'muted' }, stare === 'noua' ? 'Nicio întrebare de verificat. 🎉' : 'Nimic aici.'),
+    );
+  }
+  await load();
+  return h('div', {}, pageHead('Întrebări raportate', { sub: 'Întrebările pe care elevii sau profesorii le-au semnalat ca greșite, cu butonul 🚩 din jocuri' }), card(null, h('div', {}, file, lista)));
 }
