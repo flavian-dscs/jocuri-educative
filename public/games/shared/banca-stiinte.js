@@ -8,6 +8,17 @@
   const { pick, sample, range, ex, gen, intrus } = B.u;
   const S = 'stiinte';
   const e = (topic, prompt, corect, gresite, rng, extra) => ex(S, topic, prompt, corect, gresite, rng, extra);
+  /** Forma articulată a numelui de animal („albină” → „albina”, „urs polar” → „ursul polar”). */
+  const art = (nume) => {
+    const [w, ...rest] = nume.split(' ');
+    const fem = { vulpe: 'vulpea', ciocănitoare: 'ciocănitoarea', flamingo: 'flamingo' };
+    const a = fem[w] || (w.endsWith('ie') ? w.slice(0, -1) + 'a'
+      : w.endsWith('ă') ? w.slice(0, -1) + 'a'
+      : w.endsWith('e') ? w + 'le'
+      : w.endsWith('u') ? w + 'l'
+      : w + 'ul');
+    return [a, ...rest].join(' ');
+  };
 
   // ---------- Animale ----------
   const GRUPE = {
@@ -29,7 +40,7 @@
 
   gen('st-grupa-animal', S, 'Grupele de animale', [3, 4], (rng) => {
     const a = pick(rng, ANIMALE);
-    return e('Grupele de animale', `Din ce grupă face parte ${a.nume === 'broască țestoasă' ? 'broasca țestoasă' : a.nume}?`, a.grupa, Object.keys(GRUPE), rng, {
+    return e('Grupele de animale', `Din ce grupă face parte ${art(a.nume)}?`, a.grupa, Object.keys(GRUPE), rng, {
       visual: a.emoji,
       explicatie: { mamifere: 'Mamiferele își hrănesc puii cu lapte.', păsări: 'Păsările au pene, aripi și cioc și fac ouă.', pești: 'Peștii trăiesc în apă, au solzi și respiră prin branhii.', reptile: 'Reptilele au pielea acoperită cu solzi sau plăci și se târăsc ori merg pe picioare scurte.', amfibieni: 'Amfibienii trăiesc și în apă, și pe uscat; puii lor trăiesc în apă.', insecte: 'Insectele au 6 picioare și corpul din trei părți.' }[a.grupa],
     });
@@ -38,7 +49,7 @@
     const g = pick(rng, ['mamifere', 'păsări', 'pești', 'insecte', 'reptile']);
     const a = pick(rng, ANIMALE.filter((x) => x.grupa === g));
     const alte = sample(rng, ANIMALE.filter((x) => x.grupa !== g), 3);
-    return e('Grupele de animale', `Care dintre acestea este ${GRUPA_UNU[g]}?`, a.nume, alte.map((x) => x.nume), rng, { explicatie: `${a.nume} este ${GRUPA_UNU[g]}.${a.nume === 'delfin' || a.nume === 'balenă' || a.nume === 'liliac' ? ' Deși pare altfel, își hrănește puii cu lapte!' : ''}` });
+    return e('Grupele de animale', `Care dintre acestea este ${GRUPA_UNU[g]}?`, a.nume, alte.map((x) => x.nume), rng, { explicatie: `${art(a.nume)[0].toUpperCase()}${art(a.nume).slice(1)} este ${GRUPA_UNU[g]}.${a.nume === 'delfin' || a.nume === 'balenă' || a.nume === 'liliac' ? ' Deși pare altfel, își hrănește puii cu lapte!' : ''}` });
   }, ['3-stiinte-ciclul-animalelor', '2-explorare-animale-2']);
   // fără animalele „care par din altă grupă” (delfinul, balena, liliacul, pinguinul, struțul): copilul ar putea alege după locul unde trăiesc
   const PAR_ALTFEL = ['delfin', 'balenă', 'liliac', 'pinguin', 'struț'];
@@ -78,7 +89,7 @@
   gen('st-mediu', S, 'Mediul de viață', [1, 2, 3, 4], (rng) => {
     const m = pick(rng, Object.keys(MEDIU));
     const a = pick(rng, MEDIU[m]);
-    return e('Mediul de viață', `Unde trăiește ${a}?`, m, Object.keys(MEDIU), rng, { visual: EM[a] });
+    return e('Mediul de viață', `Unde trăiește ${art(a)}?`, m, Object.keys(MEDIU), rng, { visual: EM[a] });
   }, ['1-explorare-animalele-1', '2-explorare-animale-2', '4-stiinte-lanturi-trofice']);
   intrus('st-intrus-mediu', S, 'Mediul de viață', [2, 3, 4], MEDIU, ['2-explorare-animale-2']);
 
@@ -101,7 +112,7 @@
   gen('st-hrana', S, 'Hrana animalelor', [2, 3, 4], (rng) => {
     const h = pick(rng, Object.keys(HRANA));
     const a = pick(rng, HRANA[h]);
-    return e('Hrana animalelor', `Cum se hrănește ${a}? Este…`, h, Object.keys(HRANA), rng, {
+    return e('Hrana animalelor', `Cum se hrănește ${art(a)}? Este…`, h, Object.keys(HRANA), rng, {
       visual: EM[a],
       explicatie: { ierbivor: 'Ierbivorele mănâncă plante.', carnivor: 'Carnivorele mănâncă alte animale.', omnivor: 'Omnivorele mănâncă și plante, și animale.' }[h],
     });
@@ -149,7 +160,7 @@
   gen('st-simturi', S, 'Simțurile', [1, 2, 3], (rng) => {
     const [o, s, em] = pick(rng, SIMTURI);
     return rng() < 0.5
-      ? e('Simțurile', `Ce simț ne dau ${o}?`, s, SIMTURI.map((x) => x[1]), rng, { visual: em })
+      ? e('Simțurile', `Ce simț ${o === 'limba' || o === 'pielea' || o === 'nasul' ? 'ne dă' : 'ne dau'} ${o}?`, s, SIMTURI.map((x) => x[1]), rng, { visual: em })
       : e('Simțurile', `Cu ce organ avem simțul ${s.replace(/ul$/, 'ului')}?`, o, SIMTURI.map((x) => x[0]), rng, { visual: em });
   }, ['1-explorare-corpul-1']);
   const ORGANE = [

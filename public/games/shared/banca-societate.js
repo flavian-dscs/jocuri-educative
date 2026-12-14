@@ -128,7 +128,8 @@
   };
   gen('ge-carpati', G, 'Relieful României', [3, 4], (rng) => {
     const g = pick(rng, Object.keys(CARPATI));
-    return ex(G, 'Relieful României', `Din ce grupă a Carpaților fac parte ${pick(rng, CARPATI[g])}?`, g, Object.keys(CARPATI), rng, { visual: '🏔️' });
+    const m = pick(rng, CARPATI[g]);
+    return ex(G, 'Relieful României', `Din ce grupă a Carpaților ${m.startsWith('Masivul') ? 'face' : 'fac'} parte ${m}?`, g, Object.keys(CARPATI), rng, { visual: '🏔️' });
   }, ['4-geografie-relief-romania']);
   const FORME = {
     munți: ['Carpații Meridionali', 'Munții Apuseni', 'Munții Rodnei', 'Munții Bucegi'],

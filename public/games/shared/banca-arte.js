@@ -63,7 +63,7 @@
   };
   gen('ar-primare', A, 'Culorile', [2, 3, 4], (rng) => {
     const t = pick(rng, Object.keys(CULORI));
-    return ex(A, 'Culorile', `Care este una dintre ${t}?`, pick(rng, CULORI[t]), [...Object.values(CULORI).flat().filter((x) => !CULORI[t].includes(x)), 'maro', 'roz'], rng, {
+    return ex(A, 'Culorile', `Care este una dintre ${t.replace('culori', 'culorile')}?`, pick(rng, CULORI[t]), [...Object.values(CULORI).flat().filter((x) => !CULORI[t].includes(x)), 'maro', 'roz'], rng, {
       visual: '🎨',
       explicatie: 'Primare: roșu, galben, albastru (nu se obțin din amestec). Secundare: portocaliu, verde, violet (din amestecul a două primare).',
     });
@@ -196,7 +196,7 @@
   });
   grupa('mu-ce-sunet', M, 'Sunetele', [1, 2], {
     'sunet din natură': ['ropotul ploii', 'tunetul', 'vuietul vântului', 'ciripitul păsărilor', 'susurul pârâului', 'foșnetul frunzelor', 'vuietul valurilor', 'bâzâitul albinei'],
-    'sunet muzical': ['cântecul viorii', 'sunetul pianului', 'cântecul corului', 'sunetul flautului', 'acordurile chitarei', 'cântecul naiului', 'sunetul xilofonului'],
+    'sunet muzical': ['cântecul viorii', 'sunetul pianului', 'cântecul corului', 'sunetul flautului', 'sunetul chitarei', 'cântecul naiului', 'sunetul xilofonului'],
     'zgomot făcut de o mașină sau o unealtă': ['claxonul mașinii', 'zumzetul aspiratorului', 'bătaia ciocanului', 'huruitul motorului', 'zgomotul mixerului', 'zgomotul bormașinii', 'huruitul trenului'],
   }, [], { intrebare: (x) => `Ce fel de sunet este ${x}?` });
   grupa('mu-tare-incet', M, 'Sunetele', [1, 2], {
@@ -226,7 +226,7 @@
   gen('ar-deschis-inchis', A, 'Culorile', [2, 3, 4], (rng) => {
     const c = pick(rng, ['roșu', 'albastru', 'verde', 'galben', 'violet', 'portocaliu']);
     const deschis = rng() < 0.5;
-    return ex(A, 'Culorile', `Cum facem ${c}ul mai ${deschis ? 'deschis' : 'închis'}?`, deschis ? 'adăugăm puțin alb' : 'adăugăm puțin negru', ['adăugăm puțin alb', 'adăugăm puțin negru', 'adăugăm apă rece', 'amestecăm cu lipici'], rng, { visual: '🎨' });
+    return ex(A, 'Culorile', `Cum facem ${c === 'verde' ? 'verdele' : c.endsWith('u') ? c + 'l' : c + 'ul'} mai ${deschis ? 'deschis' : 'închis'}?`, deschis ? 'adăugăm puțin alb' : 'adăugăm puțin negru', ['adăugăm puțin alb', 'adăugăm puțin negru', 'adăugăm apă rece', 'amestecăm cu lipici'], rng, { visual: '🎨' });
   });
   const FORME_OBIECTE = [['🌕', 'cerc'], ['🍪', 'cerc'], ['🕐', 'cerc'], ['🍩', 'cerc'], ['🎯', 'cerc'], ['🍕', 'triunghi'], ['🔺', 'triunghi'], ['⛺', 'triunghi'], ['📺', 'dreptunghi'], ['🚪', 'dreptunghi'], ['📱', 'dreptunghi'], ['💵', 'dreptunghi'], ['🟦', 'pătrat'], ['🔲', 'pătrat'], ['🥚', 'oval'], ['🏉', 'oval'], ['⭐', 'stea'], ['❤️', 'inimă'], ['🔷', 'romb'], ['🌙', 'semilună']];
   gen('ar-forme', A, 'Formele', [1, 2], (rng) => {
@@ -279,7 +279,8 @@
   const RUDE = [['Mama mamei tale este…', 'bunica'], ['Tatăl tatălui tău este…', 'bunicul'], ['Sora mamei tale este…', 'mătușa'], ['Fratele tatălui tău este…', 'unchiul'], ['Copilul unchiului tău este…', 'vărul sau verișoara'], ['Băiatul părinților tăi, în afară de tine, este…', 'fratele'], ['Fata părinților tăi, în afară de tine, este…', 'sora'], ['Pentru bunicii tăi, tu ești…', 'nepotul sau nepoata'], ['Pentru părinții tăi, tu ești…', 'copilul lor'], ['Soțul mătușii tale este…', 'unchiul']];
   gen('dp-familia', D, 'Familia mea', [1, 2], (rng) => {
     const [q, r] = pick(rng, RUDE);
-    return ex(D, 'Familia mea', q, r, [...new Set(RUDE.map((x) => x[1]))].filter((x) => x !== r), rng, { visual: '👪' });
+    // „copilul lor” e adevărat și pentru frate/soră, deci nu-l dăm ca variantă greșită acolo
+    return ex(D, 'Familia mea', q, r, [...new Set(RUDE.map((x) => x[1]))].filter((x) => x !== r && !(x === 'copilul lor' && /părinților tăi/.test(q))), rng, { visual: '👪' });
   });
   const CALMARE = [
     ['Când ești furios, e bine să…', 'respiri adânc și să numeri până la 10', ['lovești pe cineva', 'arunci lucrurile', 'țipi la toți']],
@@ -318,9 +319,11 @@
   const ZIUA_TU = ['te trezești', 'te speli pe față și pe dinți', 'te îmbraci', 'iei micul dejun', 'pleci la școală', 'înveți la școală', 'iei prânzul', 'îți faci temele', 'te joci afară', 'iei cina', 'faci baie', 'te culci'];
   gen('dp-ziua-mea', D, 'Ziua mea', [1, 2], (rng) => {
     const i = range(0, ZIUA.length - 2, rng);
+    // seara (cină, baie, culcare) ne și spălăm pe dinți și ne îmbrăcăm în pijama: nu le dăm ca variante greșite
+    const alte = ZIUA.filter((_, j) => (j < i - 1 || j > i + 2) && !(i >= 8 && (j === 1 || j === 2)));
     return rng() < 0.5
-      ? ex(D, 'Ziua mea', `Ce faci de obicei după ce ${ZIUA_TU[i]}?`, ZIUA[i + 1], sample(rng, ZIUA.filter((_, j) => j < i - 1 || j > i + 2), 3), rng, { visual: '🕘' })
-      : ex(D, 'Ziua mea', `Ce faci de obicei înainte să ${ZIUA_TU[i + 1]}?`, ZIUA[i], sample(rng, ZIUA.filter((_, j) => j < i - 1 || j > i + 2), 3), rng, { visual: '🕘' });
+      ? ex(D, 'Ziua mea', `Ce faci de obicei după ce ${ZIUA_TU[i]}?`, ZIUA[i + 1], sample(rng, alte, 3), rng, { visual: '🕘' })
+      : ex(D, 'Ziua mea', `Ce faci de obicei înainte să ${ZIUA_TU[i + 1]}?`, ZIUA[i], sample(rng, alte, 3), rng, { visual: '🕘' });
   });
 
 

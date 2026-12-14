@@ -293,7 +293,7 @@
   gen('fi-cat-timp', F, 'Economisirea', [3, 4], (rng) => {
     const x = pick(rng, [2, 5, 10, 20]);
     const n = range(2, 10, rng);
-    return ex(F, 'Economisirea', `Vrei o jucărie de ${lei(x * n)} și pui deoparte ${lei(x)} pe săptămână. În câte săptămâni strângi banii?`, `${n} săptămâni`, [n - 1, n + 1, n + 2, x].filter((k) => k > 0 && k !== n).map((k) => `${k} ${k === 1 ? 'săptămână' : 'săptămâni'}`), rng, { visual: '📅', explicatie: `${x * n} : ${x} = ${n}` });
+    return ex(F, 'Economisirea', `Vrei o jucărie de ${lei(x * n)} și pui deoparte ${lei(x)} pe săptămână. În câte săptămâni strângi banii?`, `${n} săptămâni`, [n - 1, n + 1, n + 2, x].filter((k) => k > 0 && k !== n).map((k) => `${k} ${k === 1 ? 'săptămână' : k >= 20 ? 'de săptămâni' : 'săptămâni'}`), rng, { visual: '📅', explicatie: `${x * n} : ${x} = ${n}` });
   }, lectie(F, 'economii'));
   gen('fi-monede', F, 'Banii românești', [2, 3, 4], (rng) => {
     const m = sample(rng, [1, 5, 10, 50], range(1, 2, rng));
@@ -544,11 +544,11 @@
     ['Ce face albina din nectarul florilor?', 'miere', 'lapte|ceară de lumânare colorată|zahăr cubic', '🍯'],
     ['Ce animal este numit „corabia deșertului”?', 'cămila', 'calul|elefantul|leul', '🐫'],
   ], lectie(C, 'animale'));
-  const PUI = [['vaca', 'vițelul'], ['oaia', 'mielul'], ['calul', 'mânzul'], ['capra', 'iedul'], ['câinele', 'cățelul'], ['pisica', 'pisoiul'], ['porcul', 'purcelul'], ['gâsca', 'bobocul'], ['broasca', 'mormolocul'], ['ursul', 'ursulețul'], ['găina', 'puiul de găină']];
+  const PUI = [['vaca', 'vițelul', 'vacii'], ['oaia', 'mielul', 'oii'], ['calul', 'mânzul', 'calului'], ['capra', 'iedul', 'caprei'], ['câinele', 'cățelul', 'câinelui'], ['pisica', 'pisoiul', 'pisicii'], ['porcul', 'purcelul', 'porcului'], ['gâsca', 'bobocul de gâscă', 'gâștei'], ['broasca', 'mormolocul', 'broaștei'], ['ursul', 'ursulețul', 'ursului'], ['găina', 'puișorul', 'găinii']];
   gen('cu-pui', C, 'Lumea animalelor', TOATE, (rng) => {
     const [a, p] = pick(rng, PUI);
-    if (rng() < 0.5) return ex(C, 'Lumea animalelor', `Cum se numește puiul de la ${a}?`, p, PUI.map((x) => x[1]), rng, { visual: '🐣' });
-    return ex(C, 'Lumea animalelor', `Al cui pui este ${p}?`, a, PUI.map((x) => x[0]), rng, { visual: '🐣' });
+    if (rng() < 0.5) return ex(C, 'Lumea animalelor', `Cum se numește puiul ${PUI.find((x) => x[0] === a)[2]}?`, p, PUI.map((x) => x[1]), rng, { visual: '🐣' });
+    return ex(C, 'Lumea animalelor', `Al cui pui este ${p.replace(' de gâscă', '')}?`, a, PUI.map((x) => x[0]), rng, { visual: '🐣' });
   }, lectie(C, 'animale'));
   dubla('cu-habitat', C, 'Lumea animalelor', TOATE, {
     'în deșert': ['cămila', 'scorpionul', 'șopârla de deșert', 'vulpea de deșert (fenecul)'],
@@ -879,15 +879,16 @@
       return ex(SP, 'Reguli simple', `La baschet, o echipă a reușit ${a} coșuri de 2 puncte și ${b} coșuri de 3 puncte. Câte puncte are?`, t, [t + 1, t - 1, t + 2, 2 * a + 2 * b, 3 * a + 2 * b].filter((x) => x !== t && x > 0), rng, { visual: '🏀', explicatie: `${a} × 2 + ${b} × 3 = ${2 * a} + ${3 * b} = ${t}.` });
     }
     const max = grade <= 1 ? 10 : grade === 2 ? 20 : 40;
+    const goluri = (n) => (n === 1 ? 'un gol' : n >= 20 ? `${n} de goluri` : `${n} goluri`);
     const joc = max <= 10 ? '' : 'La handbal, ';
     if (rng() < 0.4) {
       const b = range(0, max - 1, rng);
       const a = range(b + 1, max, rng);
-      return ex(SP, 'Reguli simple', `${joc}${joc ? 'e' : 'E'}chipa noastră a marcat ${a} goluri, iar adversarii ${b}. Cu câte goluri am câștigat?`, a - b, [a - b + 1, a - b - 1, a - b + 2, a + b].filter((x) => x > 0 && x !== a - b), rng, { visual: '⚽', explicatie: `${a} − ${b} = ${a - b}.` });
+      return ex(SP, 'Reguli simple', `${joc}${joc ? 'e' : 'E'}chipa noastră a marcat ${goluri(a)}, iar adversarii ${b}. Cu câte goluri am câștigat?`, a - b, [a - b + 1, a - b - 1, a - b + 2, a + b].filter((x) => x > 0 && x !== a - b), rng, { visual: '⚽', explicatie: `${a} − ${b} = ${a - b}.` });
     }
     const a = range(0, grade <= 1 ? 5 : max / 2, rng);
     const b = range(0, grade <= 1 ? 10 - a : max / 2, rng);
-    return ex(SP, 'Reguli simple', `${joc}${joc ? 'o' : 'O'} echipă a marcat ${a} goluri în prima repriză și ${b} în a doua. Câte goluri a marcat în total?`, a + b, [a + b + 1, a + b - 1, a + b + 2, Math.abs(a - b)].filter((x) => x >= 0 && x !== a + b), rng, { visual: '⚽', explicatie: `${a} + ${b} = ${a + b}.` });
+    return ex(SP, 'Reguli simple', `${joc}${joc ? 'o' : 'O'} echipă a marcat ${goluri(a)} în prima repriză și ${b} în a doua. Câte goluri a marcat în total?`, a + b, [a + b + 1, a + b - 1, a + b + 2, Math.abs(a - b)].filter((x) => x >= 0 && x !== a + b), rng, { visual: '⚽', explicatie: `${a} + ${b} = ${a + b}.` });
   }, lectie(SP, 'reguli'));
   gen('sp-olimpiada', SP, 'Jocurile Olimpice', [3, 4], (rng) => {
     const an = 1900 + 4 * range(10, 40, rng);
