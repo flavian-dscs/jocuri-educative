@@ -108,7 +108,7 @@
             'section',
             { class: `jumatate ${side}` },
             el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), trepte, s.ceas),
-            el('div', { class: 'scena' }, el('span', { class: 'tinator a' }, '🧍‍♀️'), el('span', { class: 'tinator b' }, '🧍'), elastic, saritor, nivelEl),
+            el('div', { class: 'scena' }, el('span', { class: 'tinator a' }, '🙆'), el('span', { class: 'tinator b' }, '🙆‍♂️'), elastic, saritor, nivelEl),
             el('div', { class: 'cronometru' }, cron),
             parte,
           ),
@@ -166,7 +166,7 @@
                 ctx.sunet.aterizare();
                 ctx.sunet.gresit();
                 deseneaza();
-                parte.append(el('div', { class: 'mesaj-mare' }, 'Te-ai încurcat în elastic! 🫣'));
+                parte.append(el('div', { class: 'mesaj-mare' }, 'Te-ai încurcat în elastic! 🙈'));
                 ctx.dupa(2200, urmatoarea);
               }
             },

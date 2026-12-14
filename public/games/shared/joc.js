@@ -605,7 +605,7 @@
     };
     // timpul de gândire la fiecare întrebare (alege profesorul; implicit „Mai mult”, pentru că la primar se citește încet)
     // 0 = fără limită: timpul devine practic nelimitat (de 30 de ori), iar bara de timp se ascunde
-    const GANDIRE = [[1, '⚡ Normal'], [2, '🙂 Mai mult (de 2 ori)'], [3, '🐢 Foarte mult (de 3 ori)'], [0, '♾️ Fără limită']];
+    const GANDIRE = [[1, '⚡ Normal'], [2, '🙂 Mai mult (de 2 ori)'], [3, '🐢 Foarte mult (de 3 ori)'], [0, '🔁 Fără limită']];
     const gandireAleasa = () => {
       const v = Number(localStorage.getItem('jocuri:gandire') || 2);
       return [0, 1, 2, 3].includes(v) ? v : 2;
@@ -618,7 +618,7 @@
             localStorage.setItem('jocuri:durata', String(m));
             butoane.forEach((b, i) => b.classList.toggle('activ', DURATE[i] === m));
           },
-        }, m ? `⏱ ${m} minute` : '♾️ Până la capăt'),
+        }, m ? `⏱ ${m} minute` : '🔁 Până la capăt'),
       );
       const gand = GANDIRE.map(([f, txt]) =>
         el('button', {
@@ -836,8 +836,8 @@
         interval: (ms, f) => (timere.push(setInterval(() => !terminat && f(), ms)), timere.at(-1)),
         /** Durata aleasă de profesor, în secunde (0 = până la capăt). */
         durata,
-        /** Textul ceasului: „⏱ 4:59” sau „♾️ până la capăt”. */
-        ceas: (sec) => (sec > 0 || durata ? `⏱ ${Math.floor(Math.max(0, sec) / 60)}:${String(Math.max(0, sec) % 60).padStart(2, '0')}` : '♾️ Până la capăt'),
+        /** Textul ceasului: „⏱ 4:59” sau „🔁 până la capăt”. */
+        ceas: (sec) => (sec > 0 || durata ? `⏱ ${Math.floor(Math.max(0, sec) / 60)}:${String(Math.max(0, sec) % 60).padStart(2, '0')}` : '🔁 Până la capăt'),
         /** Jocul își pune aici ce se întâmplă când expiră timpul (cine câștigă, cu ce scor). */
         laTimp: null,
         sfarsit(r) {

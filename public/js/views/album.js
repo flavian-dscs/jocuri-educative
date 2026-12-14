@@ -130,7 +130,7 @@ export async function albumPage({ params }) {
         h(
           'div',
           { class: 'actions' },
-          h('button', { class: 'btn btn-accent btn-lg', disabled: !poatePlic, onclick: deschidePlic, title: poatePlic ? '' : `Un plic costă ${d.rules.packPrice} bănuți` }, `🎁 Deschide un plic · ${d.rules.packPrice} 🪙`),
+          h('button', { class: 'btn btn-accent btn-lg', disabled: !poatePlic, onclick: deschidePlic, title: poatePlic ? '' : `Un plic costă ${d.rules.packPrice} bănuți` }, `🎁 Deschide un plic · ${d.rules.packPrice} 💰`),
           h('button', { class: 'btn', disabled: !poateSchimb, onclick: schimba, title: `${d.rules.swapCost} dubluri = un abțibild care lipsește` }, `🔁 Schimbă ${d.rules.swapCost} dubluri`),
         ),
       ),

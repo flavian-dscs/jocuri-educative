@@ -95,7 +95,7 @@
       const dreapta = el('div', { class: 'intrebari-col' });
       ctx.zona.append(el('div', { class: 'usa-col' }, ceas, el('div', { class: 'usa' }, randuri)), el('div', { class: 'intrebari-col' }, poveste, dreapta));
       const afiseazaCeas = () => {
-        ceas.textContent = ctx.durata ? ctx.ceas(ramas).replace('⏱', '⏳') : '♾️ Fără grabă';
+        ceas.textContent = ctx.durata ? ctx.ceas(ramas).replace('⏱', '⏳') : '🔁 Fără grabă';
         ceas.classList.toggle('putin', !!ctx.durata && ramas <= 30);
       };
       const deseneaza = () => randuri.forEach((r, i) => r.classList.toggle('activ', i === lacat));

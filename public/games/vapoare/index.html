@@ -228,7 +228,7 @@
             el('div', {}, el('span', { class: 'pr-sim' }, el('i', { class: 'apa lovit nava singur' }, '🔥')), 'Lovit: ai nimerit o bucată de vapor — mai tragi o dată!'),
             el('div', {}, el('span', { class: 'pr-sim' }, vasMare(2)), 'Scufundat: toate bucățile vaporului au fost lovite. Jos îl vezi tăiat cu roșu.')
           ),
-          el('p', { class: 'pr-lead' }, ctx.durata ? `⏱ Jucăm ${ctx.durata / 60} minute; la final câștigă cine a lovit mai multe căsuțe.` : '♾️ Jucăm până când cineva scufundă toată flota celuilalt.'),
+          el('p', { class: 'pr-lead' }, ctx.durata ? `⏱ Jucăm ${ctx.durata / 60} minute; la final câștigă cine a lovit mai multe căsuțe.` : '🔁 Jucăm până când cineva scufundă toată flota celuilalt.'),
           el('button', { class: 'btn-mare', onclick: () => porneste() }, '▶ Am înțeles, începem!')
         );
         ctx.zona.replaceChildren(ecran);
@@ -247,7 +247,7 @@
               ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul! Câștigă cine a lovit mai multe căsuțe.' });
             }
           });
-        } else ceasEl.textContent = '♾️ Jucăm până se scufundă o flotă întreagă';
+        } else ceasEl.textContent = '🔁 Jucăm până se scufundă o flotă întreagă';
         rand();
       }
 
@@ -278,7 +278,7 @@
             c.classList.remove('aleasa');
             if (!corect) {
               ctx.sunet.gresit();
-              jos.append(el('div', { class: 'mesaj-mare' }, 'Tunul a ratat! 🫧'));
+              jos.append(el('div', { class: 'mesaj-mare' }, 'Tunul a ratat! 💦'));
               cine = alt(cine);
               return ctx.dupa(2200, () => rand());
             }

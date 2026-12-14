@@ -6,7 +6,7 @@ import { numeMaterie } from './materii-nume.js';
 
 const ICON = {
   matematica: '🔢', romana: '📖', stiinte: '🔬', engleza: '🇬🇧', istorie: '🏰', geografie: '🌍', civica: '🤝', dezvoltare: '🌱', muzica: '🎵', arte: '🎨',
-  logica: '🧩', rutiera: '🚦', siguranta: '⛑️', financiara: '🪙', ecologie: '♻️', online: '💻', cultura: '💡', sah: '♟️', traditii: '🏺', sport: '⚽', franceza: '🇫🇷', germana: '🇩🇪', explorare: '🧭',
+  logica: '🎲', rutiera: '🚦', siguranta: '⛑️', financiara: '💰', ecologie: '♻️', online: '💻', cultura: '💡', sah: '♟', traditii: '🏺', sport: '⚽', franceza: '🇫🇷', germana: '🇩🇪', explorare: '🧭',
 };
 const CULOARE = { matematica: '#2563eb', romana: '#db2777', stiinte: '#059669', engleza: '#7c3aed', istorie: '#b45309', geografie: '#0891b2' };
 const ZIGZAG = [0, 1, 2, 1, 0, -1, -2, -1];

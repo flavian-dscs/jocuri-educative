@@ -421,7 +421,7 @@ export async function studentPage({ params, refresh }) {
         [
           { label: 'Când', render: (r) => h('span', { class: 'small nowrap' }, fmtDateTime(r.created_at)) },
           { label: 'Joc', render: (r) => r.game_title },
-          { label: 'Rezultat', render: (r) => (r.game_mode === 'clasa' ? h('span', { class: 'badge' }, '🧑‍🤝‍🧑 Toată clasa') : r.won ? h('span', { class: 'badge good' }, '🏆 Câștigat') : h('span', { class: 'badge' }, 'Pierdut')) },
+          { label: 'Rezultat', render: (r) => (r.game_mode === 'clasa' ? h('span', { class: 'badge' }, '👫 Toată clasa') : r.won ? h('span', { class: 'badge good' }, '🏆 Câștigat') : h('span', { class: 'badge' }, 'Pierdut')) },
           { label: 'Corecte', class: 'num', render: (r) => fmtNum(r.correct) },
           { label: 'XP', class: 'num', render: (r) => `+${fmtNum(r.xp)}` },
           { label: 'Bănuți', class: 'num', render: (r) => h('span', {}, '+', coins(r.coins)) },
@@ -476,7 +476,7 @@ export async function playPage({ params }) {
     modBox.replaceChildren(
       ...[
         ['echipe', '👥 Echipă contra echipă', 'Clasa se împarte în două echipe; elevii intră pe rând în dueluri.'],
-        ['unu', '🧍 1 la 1', 'Alegi doi elevi care joacă unul împotriva celuilalt.'],
+        ['unu', '👤 1 la 1', 'Alegi doi elevi care joacă unul împotriva celuilalt.'],
       ].map(([v, titlu, desc]) =>
         h(
           'button',

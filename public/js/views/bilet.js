@@ -12,8 +12,8 @@ import { fisaNoua } from './fisa.js';
 const LITERE = 'ABCD';
 const FB = { bine: ['😀', 'Am înțeles tot'], aproape: ['🙂', 'Aproape tot'], greu: ['😕', 'Mi-a fost greu'] };
 const GRUP = {
-  verde: ['🟢', 'Au înțeles', 'good'],
-  galben: ['🟡', 'Aproape', 'warn'],
+  verde: ['💚', 'Au înțeles', 'good'],
+  galben: ['💛', 'Aproape', 'warn'],
   rosu: ['🔴', 'Mai au nevoie de ajutor', 'bad'],
 };
 export const grupPentru = (r) => {
@@ -199,8 +199,8 @@ export async function biletLive(cls, id, onChange, opt = {}) {
     actiuni.replaceChildren(...[
       opt.incheie ? h('button', { class: 'btn btn-primary', onclick: async () => { if (await opt.incheie(() => m.close())) m.close(); } }, '✔ Gata recapitularea') : null,
       lectie || t.subjects[0] ? h('button', { class: 'btn btn-accent', onclick: () => exerseazaLectia(cls, lectie, t.title, t.subjects[0]) }, '▶ Exersează lecția (joc)') : null,
-      slabi.length && t.lessons.length ? h('button', { class: 'btn', onclick: () => fisaNoua(cls, { lessons: t.lessons, pentruElevi: slabi.map((s) => ({ id: s.id, name: numeElev(s) })) }) }, `📄 Fișă pentru 🟡🔴 (${slabi.length})`) : null,
-      slabi.length ? h('button', { class: 'btn', onclick: () => temaNoua(cls, { lessons: t.lessons, pentruElevi: slabi.map((s) => ({ id: s.id, name: numeElev(s) })) }) }, `📝 Temă pentru 🟡🔴 (${slabi.length})`) : null,
+      slabi.length && t.lessons.length ? h('button', { class: 'btn', onclick: () => fisaNoua(cls, { lessons: t.lessons, pentruElevi: slabi.map((s) => ({ id: s.id, name: numeElev(s) })) }) }, `📄 Fișă pentru 💛🔴 (${slabi.length})`) : null,
+      slabi.length ? h('button', { class: 'btn', onclick: () => temaNoua(cls, { lessons: t.lessons, pentruElevi: slabi.map((s) => ({ id: s.id, name: numeElev(s) })) }) }, `📝 Temă pentru 💛🔴 (${slabi.length})`) : null,
       opt.recap ? null : h('button', { class: `btn ${t.recall ? 'btn-primary' : ''}`, onclick: async () => { await api.put(`/homework/${t.id}`, { recall: !t.recall }); toast(t.recall ? 'Nu mai apare la ora viitoare.' : 'Data viitoare îți amintim pe pagina clasei ce e de reluat.'); incarca(); } }, t.recall ? '🔁 Se reia ora viitoare ✔' : '🔁 Reia ora viitoare'),
       h('button', { class: 'btn', onclick: async () => { await api.put(`/homework/${t.id}`, { active: t.closed }); incarca(); } }, t.closed ? '🔓 Redeschide' : '🔒 Închide biletul'),
       h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergi biletul?', message: 'Rezultatele lui dispar din listă. Răspunsurile rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
@@ -288,7 +288,7 @@ export function biletCard(c, licenseOk) {
               { label: 'Data', render: (b) => h('span', { class: 'small' }, fmtDateTime(b.created_at)) },
               { label: 'Lecția', render: (b) => h('div', {}, h('b', {}, b.title), b.closed ? null : h('span', { class: 'badge good', style: { marginLeft: '6px' } }, 'deschis')) },
               { label: 'Au răspuns', class: 'num', render: (b) => `${b.raspunsuri} / ${r.elevi}` },
-              { label: 'Rezultat', render: (b) => (b.raspunsuri ? h('span', { class: 'small' }, `🟢 ${b.grup.verde} · 🟡 ${b.grup.galben} · 🔴 ${b.grup.rosu}`) : '—') },
+              { label: 'Rezultat', render: (b) => (b.raspunsuri ? h('span', { class: 'small' }, `💚 ${b.grup.verde} · 💛 ${b.grup.galben} · 🔴 ${b.grup.rosu}`) : '—') },
               { label: 'Părerea lor', render: (b) => (b.feedback.bine + b.feedback.aproape + b.feedback.greu ? h('span', { class: 'small' }, `😀 ${b.feedback.bine} · 🙂 ${b.feedback.aproape} · 😕 ${b.feedback.greu}`) : '—') },
             ],
             r.bilete.slice(0, 10),

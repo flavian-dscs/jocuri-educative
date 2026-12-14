@@ -251,7 +251,7 @@ function layout(main, path, routeOrgId) {
         isAdmin ? navLink(base, '🏠', 'Panoul școlii', true) : null,
         navLink(`${base}/clasele-mele`, '⭐', 'Clasele mele'),
         isAdmin ? navLink(`${base}/clase`, '🏷️', 'Toate clasele') : null,
-        isAdmin ? navLink(`${base}/profesori`, '🧑‍🏫', 'Profesori') : null,
+        isAdmin ? navLink(`${base}/profesori`, '🎓', 'Profesori') : null,
         isAdmin ? navLink(`${base}/elevi`, '🎒', 'Elevi') : null,
         navLink(`${base}/jocuri`, '🎮', 'Jocuri'),
         navLink(`${base}/intrebari`, '❓', 'Întrebări'),

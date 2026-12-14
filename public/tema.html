@@ -449,7 +449,7 @@
         e('div', { class: 'stele' }, '⭐'.repeat(stele) + '☆'.repeat(3 - stele)),
         e('h1', {}, stele === 3 ? 'Excelent!' : stele === 2 ? 'Foarte bine!' : stele === 1 ? 'Bravo, ai terminat!' : 'Ai terminat! Mai exersăm?'),
         e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
-        r.exersare ? e('p', { class: 'sub' }, 'A fost doar exersare: nu s-a trimis.') : r.first ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `🪙 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null) : e('p', { class: 'sub' }, 'Tema era deja trimisă: învățătorul vede cel mai bun rezultat. Recompensa se primește o singură dată.'),
+        r.exersare ? e('p', { class: 'sub' }, 'A fost doar exersare: nu s-a trimis.') : r.first ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `💰 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null) : e('p', { class: 'sub' }, 'Tema era deja trimisă: învățătorul vede cel mai bun rezultat. Recompensa se primește o singură dată.'),
         !r.exersare ? e('p', { class: 'sub' }, '✅ Tema a fost trimisă învățătorului.') : null,
         e(
           'div',
@@ -522,7 +522,7 @@
         e('div', { class: 'icon-mare centru' }, '🔥'),
         e('h1', {}, r.first ? (r.serie > 1 ? `${zileText(r.serie)} la rând!` : 'Gata pe azi!') : 'Ai exersat din nou!'),
         e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
-        r.first ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `🪙 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null) : e('p', { class: 'sub' }, 'Recompensa se primește o dată pe zi.'),
+        r.first ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `💰 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null) : e('p', { class: 'sub' }, 'Recompensa se primește o dată pe zi.'),
         (r.diplome || []).map((x) => e('div', { class: 'plic-zi' }, e('div', { style: { fontSize: '3rem' } }, '🏆'), e('b', {}, `Ai primit o diplomă: ${x.emoji} ${x.title}`), e('div', { class: 'muted' }, x.text, '. Învățătorul și părinții tăi o pot tipări.'))),
         r.plic
           ? e('div', { class: 'plic-zi' }, e('b', {}, `🎁 ${r.serie} zile la rând: un plic cu abțibilduri!`), e('div', { class: 'plic-lista' }, r.plic.stickers.map((x) => e('span', { title: x.fact }, x.icon, ' ', x.name, x.isNew ? ' ✨' : ''))))
@@ -643,7 +643,7 @@
         e('h1', {}, 'Mulțumesc!'),
         e('p', { class: 'sub' }, t.options?.recap ? 'Răspunsurile au ajuns la învățător.' : 'Biletul a ajuns la învățător.'),
         t.show_answers ? e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`) : null,
-        r.xp ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `🪙 +${r.coins}`)) : null,
+        r.xp ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `💰 +${r.coins}`)) : null,
         greseli.length
           ? e('div', {}, e('h2', { class: 'centru', style: { marginTop: '14px' } }, 'Ce ai greșit'), greseli.map(({ q, ales }) => e('div', { class: 'greseala' }, e('div', {}, e('b', {}, q.visual ? `${q.visual} ` : '', q.prompt)), e('div', {}, 'Ai ales: ', q.choices[ales]), e('div', { class: 'corect-txt' }, '✔ Corect: ', q.choices[q.correctIndex]), q.explicatie ? e('div', { class: 'muted' }, '💡 ', q.explicatie) : null)))
           : t.show_answers
