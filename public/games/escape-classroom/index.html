@@ -59,7 +59,6 @@
     ['🗺️', 'Lacătul hărții'],
   ];
   const CIFRE = 3;
-  const TIMP = 300;
   const PENALIZARE = 15;
 
   Joc.porneste({
@@ -68,18 +67,19 @@
     icon: '🚪',
     ecran: 'comun',
     mod: 'clasa',
+    cuCeas: true,
     descriere: 'Ușa clasei s-a încuiat cu trei lacăte! Toată clasa lucrează împreună ca să afle codurile și să evadeze.',
     reguli: [
       'Un joc pentru toată clasa: elevii discută și aleg împreună răspunsul (pe tablă, pe rând sau prin vot).',
       `Fiecare lacăt are un cod de ${CIFRE} cifre. Fiecare răspuns corect dezvăluie o cifră.`,
-      `Aveți ${TIMP / 60} minute. Un răspuns greșit vă costă ${PENALIZARE} secunde!`,
+      `Profesorul alege: fără grabă, până deschideți toate lacătele, sau pe timp. Pe timp, un răspuns greșit vă costă ${PENALIZARE} secunde!`,
       'Deschideți toate cele trei lacăte și ați evadat! La final, toți elevii prezenți primesc recompense.',
     ],
     meci(ctx) {
       const coduri = LACATE.map(() => Array.from({ length: CIFRE }, () => Math.floor(Math.random() * 10)));
       let lacat = 0;
       let cifra = 0;
-      let ramas = Math.round(TIMP * ctx.factor);
+      let ramas = ctx.durata;
       ctx.rundeJucate = 0;
       const randuri = LACATE.map(([ic, nume], i) => {
         const cifre = coduri[i].map(() => el('div', { class: 'cifra' }, '?'));
@@ -92,18 +92,19 @@
       const dreapta = el('div', { class: 'intrebari-col' });
       ctx.zona.append(el('div', { class: 'usa-col' }, ceas, el('div', { class: 'usa' }, randuri)), el('div', { class: 'intrebari-col' }, poveste, dreapta));
       const afiseazaCeas = () => {
-        ceas.textContent = `⏳ ${Math.floor(Math.max(0, ramas) / 60)}:${String(Math.max(0, ramas) % 60).padStart(2, '0')}`;
-        ceas.classList.toggle('putin', ramas <= 30);
+        ceas.textContent = ctx.durata ? ctx.ceas(ramas).replace('⏱', '⏳') : '♾️ Fără grabă';
+        ceas.classList.toggle('putin', !!ctx.durata && ramas <= 30);
       };
       const deseneaza = () => randuri.forEach((r, i) => r.classList.toggle('activ', i === lacat));
       ctx.interval(1000, () => {
+        if (!ctx.durata) return;
         ramas--;
         afiseazaCeas();
         if (ramas <= 0) final(false);
       });
       function final(evadat) {
         const runde = Math.min(10, ctx.rundeJucate + (evadat ? 1 : 0));
-        ctx.sfarsit({ runde, mesaj: evadat ? `🎉 Ați evadat cu ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')} rămase!` : `⏰ Timpul a expirat. Ați deschis ${lacat} ${lacat === 1 ? 'lacăt' : 'lacăte'} din 3.` });
+        ctx.sfarsit({ runde, mesaj: evadat ? (ctx.durata ? `🎉 Ați evadat cu ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')} rămase!` : '🎉 Ați evadat! Toate cele trei lacăte sunt deschise.') : `⏰ Timpul a expirat. Ați deschis ${lacat} ${lacat === 1 ? 'lacăt' : 'lacăte'} din 3.` });
       }
       function urmatoarea() {
         poveste.textContent = `${LACATE[lacat][0]} ${LACATE[lacat][1]}: cifra ${cifra + 1} din ${CIFRE}`;
@@ -131,10 +132,12 @@
               ctx.dupa(900, urmatoarea);
             } else {
               ctx.sunet.gresit();
-              ramas -= PENALIZARE;
-              afiseazaCeas();
-              dreapta.append(el('div', { class: 'mesaj-mare' }, `⏳ −${PENALIZARE} secunde!`));
-              if (ramas <= 0) return final(false);
+              if (ctx.durata) {
+                ramas -= PENALIZARE;
+                afiseazaCeas();
+                dreapta.append(el('div', { class: 'mesaj-mare' }, `⏳ −${PENALIZARE} secunde!`));
+                if (ramas <= 0) return final(false);
+              } else dreapta.append(el('div', { class: 'mesaj-mare' }, '🔒 Lacătul nu s-a deschis. Mai încercați!'));
               ctx.dupa(2200, urmatoarea);
             }
           },

@@ -143,22 +143,24 @@
     titlu: 'Atelierul de Logică',
     icon: '🤖',
     ecran: 'impartit',
+    cuCeas: true,
     descriere: 'Șiruri, modele, intruși și balanțe: fiecare problemă de logică rezolvată adaugă o piesă la robotul tău!',
     reguli: [
       'Fiecare jucător își construiește robotul pe jumătatea lui de ecran. Jucați în același timp.',
       'Probleme de logică: ce urmează în șir sau în model, care e intrusul, cât cântărește pe balanță, ce număr e ascuns.',
       `Răspuns corect = o piesă nouă. Răspuns greșit = o pauză scurtă și citești explicația. Robotul are ${PIESE.length} piese.`,
-      `Primul care termină robotul câștigă. După ${TIMP / 60} minute câștigă robotul cu mai multe piese.`,
+      `Primul care termină robotul câștigă. Dacă jucați pe timp, la final câștigă robotul cu mai multe piese.`,
       'Problemele se potrivesc cu clasa aleasă (materiile alese nu contează aici).',
     ],
     meci(ctx) {
       const S = {};
-      let ramas = TIMP;
+      let ramas = ctx.durata;
       for (const side of ['left', 'right']) S[side] = jumatate(side);
       const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
       ctx.interval(1000, () => {
+        if (!ctx.durata) return;
         ramas--;
-        for (const s of Object.values(S)) s.ceas.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+        for (const s of Object.values(S)) s.ceas.textContent = ctx.ceas(ramas);
         if (ramas <= 0) {
           const l = S.left.piese, rr = S.right.piese;
           ctx.sfarsit({ winner: l > rr ? 'left' : rr > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul!' });
@@ -168,7 +170,7 @@
         const j = ctx.jucator(side);
         const s = { piese: 0, corecte: 0 };
         const piese = PIESE.map((p) => el('div', { class: 'piesa' }, ''));
-        s.ceas = el('span', { class: 'ceas' }, `⏱ ${TIMP / 60}:00`);
+        s.ceas = el('span', { class: 'ceas' }, ctx.ceas(ctx.durata));
         const progres = el('span', {}, `🔧 0 / ${PIESE.length}`);
         const parte = el('div', { class: 'parte' });
         ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), progres, s.ceas), el('div', { class: 'robot' }, piese), parte));

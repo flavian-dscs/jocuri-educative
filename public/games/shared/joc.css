@@ -159,3 +159,10 @@ html.mare .bara { zoom: 1.1; }
 .reguli.pliat { width: min(720px, 100%); }
 .reguli.pliat summary { cursor: pointer; font-weight: 800; font-size: 1.1rem; }
 .reguli.pliat[open] summary { margin-bottom: 8px; }
+
+/* ceasul jocului (când profesorul a ales o durată) */
+.ceas-joc { align-self: center; font-weight: 900; font-size: 1.05rem; background: #eef2ff; color: #3730a3; border-radius: 10px; padding: 7px 12px; font-variant-numeric: tabular-nums; }
+.ceas-joc.putin { background: #fee2e2; color: #b91c1c; animation: puls-ceas 1s infinite; }
+@keyframes puls-ceas { 50% { transform: scale(1.06); } }
+.card.durata h2 { margin-top: 0; }
+.card.durata .muted { margin: 4px 0 0; font-size: .9rem; }

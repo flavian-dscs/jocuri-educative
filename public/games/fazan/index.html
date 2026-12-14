@@ -83,7 +83,7 @@
       'Răspuns greșit sau prea târziu = primești următoarea literă din cuvântul FAZAN.',
       'Cine adună toate cele 5 litere a ieșit fazan și a pierdut.',
       'Dacă e bifată limba română, apar și runde de fazan adevărat: alegi cuvântul care începe cu ultimele două litere.',
-      `După ${MAX_TURE} întrebări fiecare, câștigă cine are mai puține litere.`,
+      `După ${MAX_TURE} întrebări fiecare (sau la final, dacă jucați pe timp), câștigă cine are mai puține litere.`,
     ],
     meci(ctx) {
       const s = { left: { litere: 0, corecte: 0, ture: 0 }, right: { litere: 0, corecte: 0, ture: 0 } };
@@ -105,22 +105,25 @@
       const deseneaza = () => {
         for (const side of ['left', 'right']) {
           litere[side].forEach((l, i) => l.classList.toggle('luat', i < s[side].litere));
-          info[side].textContent = `✅ ${s[side].corecte} corecte · întrebarea ${Math.min(s[side].ture, MAX_TURE)}/${MAX_TURE}`;
+          info[side].textContent = ctx.durata ? `✅ ${s[side].corecte} corecte · întrebarea ${s[side].ture}` : `✅ ${s[side].corecte} corecte · întrebarea ${Math.min(s[side].ture, MAX_TURE)}/${MAX_TURE}`;
         }
       };
       const scoruri = () => ({ left: s.left.corecte, right: s.right.corecte });
 
       let cine = Math.random() < 0.5 ? 'left' : 'right';
       let ceas = null;
+      function final(mesaj) {
+        const l = s.left.litere, r = s.right.litere;
+        ctx.sfarsit({
+          winner: l < r ? 'left' : r < l ? 'right' : s.left.corecte > s.right.corecte ? 'left' : s.right.corecte > s.left.corecte ? 'right' : 'egal',
+          scores: scoruri(),
+          mesaj,
+        });
+      }
+      ctx.laTimp = () => final('⏰ S-a terminat timpul! Câștigă cine are mai puține litere din FAZAN.');
       function tura() {
-        if (s.left.ture >= MAX_TURE && s.right.ture >= MAX_TURE) {
-          const l = s.left.litere, r = s.right.litere;
-          return ctx.sfarsit({
-            winner: l < r ? 'left' : r < l ? 'right' : s.left.corecte > s.right.corecte ? 'left' : s.right.corecte > s.left.corecte ? 'right' : 'egal',
-            scores: scoruri(),
-            mesaj: 'S-au terminat întrebările. Niciunul nu a ieșit fazan!',
-          });
-        }
+        // până la capăt: câte ${MAX_TURE} întrebări fiecare; pe timp: până expiră timpul
+        if (!ctx.durata && s.left.ture >= MAX_TURE && s.right.ture >= MAX_TURE) return final('S-au terminat întrebările. Niciunul nu a ieșit fazan!');
         const j = ctx.jucator(cine);
         const p = s[cine];
         p.ture++;

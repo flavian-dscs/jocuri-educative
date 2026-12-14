@@ -93,12 +93,12 @@
       'Atenție la capcane: unele variante au altă literă, altele sunt din altă categorie!',
       `Fiecare răspuns corect: ${PUNCTE} puncte. Ai o singură încercare pentru fiecare categorie.`,
       `Cine termină primul strigă STOP! și primește ${BONUS_STOP} puncte în plus. Celălalt mai are ${TIMP_STOP} secunde.`,
-      `Se joacă ${LITERE_PE_DUEL} litere. La clasele I–II categoriile sunt: animal, plantă, nume.`,
+      `Se joacă ${LITERE_PE_DUEL} litere (sau, pe timp, câte încap). La clasele I–II categoriile sunt: animal, plantă, nume.`,
     ],
     meci(ctx) {
       const grade = ctx.setari.grade;
       const cats = categoriiPentru(grade);
-      const litereBune = shuffle(litere(grade)).slice(0, LITERE_PE_DUEL);
+      const litereBune = ctx.durata ? shuffle(litere(grade)) : shuffle(litere(grade)).slice(0, LITERE_PE_DUEL);
       const stare = {};
       let nr = -1;
       let litera = null;
@@ -108,12 +108,14 @@
       for (const side of ['left', 'right']) stare[side] = jumatate(side);
       const scoruri = () => ({ left: stare.left.corecte, right: stare.right.corecte });
 
+      function final() {
+        const l = stare.left.puncte, r = stare.right.puncte;
+        ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: `Puncte: ${stare.left.puncte} – ${stare.right.puncte}` });
+      }
+      ctx.laTimp = final;
       function literaNoua() {
         nr++;
-        if (nr >= litereBune.length) {
-          const l = stare.left.puncte, r = stare.right.puncte;
-          return ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: `Puncte: ${stare.left.puncte} – ${stare.right.puncte}` });
-        }
+        if (nr >= litereBune.length) return final();
         litera = litereBune[nr];
         catsLitera = cats.filter((c) => CATEGORII[c].lista.some((w) => prima(w) === litera));
         stopDat = false;

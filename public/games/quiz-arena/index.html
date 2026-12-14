@@ -50,10 +50,10 @@
     ecran: 'impartit',
     descriere: 'Aceeași întrebare pentru amândoi, în același timp. Cine răspunde corect primul ia cele mai multe puncte!',
     reguli: [
-      `${RUNDE} runde. În fiecare rundă, amândoi jucătorii primesc aceeași întrebare.`,
+      `${RUNDE} runde (sau, dacă jucați pe timp, câte runde încap). În fiecare rundă, amândoi jucătorii primesc aceeași întrebare.`,
       'Primul răspuns corect: 100 de puncte + bonus de viteză (până la 50). Al doilea răspuns corect: 50 de puncte.',
       'Răspuns greșit = 0 puncte în runda aceea. Fiecare răspunde o singură dată, deci gândește înainte să apeși!',
-      `Ai ${TIMP} secunde pe rundă. Câștigă cine are mai multe puncte după ${RUNDE} runde.`,
+      `Ai ${TIMP} secunde pe rundă. Câștigă cine are mai multe puncte la final.`,
     ],
     meci(ctx) {
       const S = { left: { puncte: 0, corecte: 0 }, right: { puncte: 0, corecte: 0 } };
@@ -67,14 +67,17 @@
       }
       let runda = 0;
       const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+      function final() {
+        const l = S.left.puncte, r = S.right.puncte;
+        ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: `Puncte: ${ctx.stanga.nume} ${l} – ${r} ${ctx.dreapta.nume}` });
+      }
+      ctx.laTimp = final;
 
       function rundaNoua() {
         runda++;
-        if (runda > RUNDE) {
-          const l = S.left.puncte, r = S.right.puncte;
-          return ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: `Puncte: ${ctx.stanga.nume} ${l} – ${r} ${ctx.dreapta.nume}` });
-        }
-        for (const s of Object.values(S)) s.runda.textContent = `Runda ${runda} / ${RUNDE}`;
+        // până la capăt: ${RUNDE} runde; pe timp: câte runde încap
+        if (!ctx.durata && runda > RUNDE) return final();
+        for (const s of Object.values(S)) s.runda.textContent = ctx.durata ? `Runda ${runda}` : `Runda ${runda} / ${RUNDE}`;
         const ex = ctx.intrebare('left');
         const exe = { left: ex, right: { ...ex, choices: ex.choices && [...ex.choices] } };
         const start = Date.now();

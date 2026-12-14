@@ -71,6 +71,7 @@
     titlu: 'Șarpele',
     icon: '🐍',
     ecran: 'impartit',
+    cuCeas: true,
     descriere: 'Ca pe telefoanele de altădată: condu șarpele la fructul cu răspunsul corect!',
     reguli: [
       'Doi jucători, fiecare cu șarpele lui, pe jumătatea lui de ecran.',
@@ -78,11 +79,11 @@
       'Conduci șarpele cu săgețile de lângă tablă (sau cu tastele W A S D și cu săgețile de pe tastatură).',
       'Fructul corect = șarpele crește și primești un punct. Fructul greșit = șarpele se micșorează.',
       'Șarpele trece prin margini și iese pe partea cealaltă, deci nu se poate lovi.',
-      `Câștigă primul care strânge ${TINTA} puncte sau cine are mai multe după 2 minute.`,
+      `Câștigă primul care strânge ${TINTA} puncte. Dacă jucați pe timp, la final câștigă cine are mai multe.`,
     ],
     meci(ctx) {
       const stare = {};
-      let ramas = TIMP;
+      let ramas = ctx.durata;
       for (const side of ['left', 'right']) stare[side] = jumatate(side);
       const scoruri = () => ({ left: stare.left.puncte, right: stare.right.puncte });
 
@@ -99,8 +100,9 @@
         stare.right.pas();
       });
       ctx.interval(1000, () => {
+        if (!ctx.durata) return;
         ramas--;
-        for (const s of Object.values(stare)) s.ceas.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+        for (const s of Object.values(stare)) s.ceas.textContent = ctx.ceas(ramas);
         if (ramas <= 0) {
           const l = stare.left.puncte, r = stare.right.puncte;
           ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul!' });
@@ -110,7 +112,7 @@
       function jumatate(side) {
         const j = ctx.jucator(side);
         const s = { puncte: 0 };
-        s.ceas = el('span', { class: 'ceas' }, '⏱ 2:00');
+        s.ceas = el('span', { class: 'ceas' }, ctx.ceas(ctx.durata));
         const punctaj = el('span', {}, `⭐ 0 / ${TINTA}`);
         const celule = Array.from({ length: W * H }, () => el('div', { class: 'c' }));
         const tablita = el('div', { class: 'tablita' }, celule);

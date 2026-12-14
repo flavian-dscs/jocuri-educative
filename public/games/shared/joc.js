@@ -448,6 +448,26 @@
     };
     const urmatorul = (side) => jucatori(side)[ordine[side] % jucatori(side).length];
 
+    // ---- cât durează jocul: până la capăt sau un anumit număr de minute (alege profesorul) ----
+    const DURATE = [0, 5, 10, 15];
+    const durataAleasa = () => {
+      const v = Number(localStorage.getItem('jocuri:durata') || 0);
+      return DURATE.includes(v) ? v : 0;
+    };
+    function alegereDurata() {
+      const butoane = DURATE.map((m) =>
+        el('button', {
+          class: `pastila ${durataAleasa() === m ? 'activ' : ''}`,
+          onclick: () => {
+            localStorage.setItem('jocuri:durata', String(m));
+            butoane.forEach((b, i) => b.classList.toggle('activ', DURATE[i] === m));
+          },
+        }, m ? `⏱ ${m} minute` : '♾️ Până la capăt'),
+      );
+      return el('section', { class: 'card durata' }, el('h2', {}, '⏱ Cât durează jocul?'), el('div', { class: 'pastile' }, butoane),
+        el('p', { class: 'muted' }, 'Până la capăt: jocul se termină când cineva atinge ținta. Pe timp: la final câștigă cine are mai multe puncte.'));
+    }
+
     // ---- ecranul de setări ----
     function ecranSetari() {
       const pastile = el('div', { class: 'pastile' });
@@ -499,6 +519,7 @@
           el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('p', {}, joc.descriere)),
           el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r)))),
           el('section', { class: 'card' }, el('h2', {}, 'Clasa'), clase, el('h2', {}, 'Materii'), pastile),
+          alegereDurata(),
           joc.mod === 'clasa' ? null : el('section', { class: 'card' }, el('h2', {}, 'Echipele'), el('div', { class: 'echipe' }, echipa('left'), echipa('right'))),
           el('button', { class: 'btn-mare', onclick: () => (salveaza(), joc.mod === 'clasa' ? ecranMeci() : ecranLobby()) }, '▶ Începe jocul'),
         ),
@@ -524,6 +545,7 @@
           { class: 'setari' },
           el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('p', {}, descriereAlegere())),
           el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r)))),
+          alegereDurata(),
           el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Începe jocul'),
         ),
       );
@@ -556,6 +578,7 @@
           el('p', { class: 'muted' }, descriereAlegere()),
           dinPlatforma ? reguliPliate() : null,
           el('div', { class: 'fata-in-fata' }, alegere('left'), el('div', { class: 'vs' }, '🆚'), alegere('right')),
+          alegereDurata(),
           el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Pornește duelul'),
           istoric.length
             ? el(
@@ -592,8 +615,10 @@
         const k = side || 'comun';
         if (!corect && (ex.revine || 0) < 2 && ex.choices?.length > 1) coada[k].push({ ex: reia(ex), la: numar[k] + 3 });
       }
+      const durata = durataAleasa() * 60; // secunde; 0 = până la capăt
+      const ceasJoc = durata && !joc.cuCeas ? el('span', { class: 'ceas-joc' }) : null;
       arata(
-        bara(joc.mod === 'clasa' ? el('button', { class: 'btn-mic', onclick: () => ctx.sfarsit({ runde: ctx.rundeJucate || 0 }) }, '🏁 Încheie jocul') : el('button', { class: 'btn-mic', onclick: () => confirm('Oprești duelul? Rezultatul nu se va salva.') && ecranLobby() }, '✖ Oprește duelul'), true),
+        bara([ceasJoc, joc.mod === 'clasa' ? el('button', { class: 'btn-mic', onclick: () => ctx.sfarsit({ runde: ctx.rundeJucate || 0 }) }, '🏁 Încheie jocul') : el('button', { class: 'btn-mic', onclick: () => confirm('Oprești duelul? Rezultatul nu se va salva.') && ecranLobby() }, '✖ Oprește duelul')], true),
         zona,
       );
       const ctx = {
@@ -639,6 +664,12 @@
         timp: (sec, ex) => sec * factor * (ex?.potrivire ? 2 : 1),
         dupa: (ms, f, ex) => (timere.push(setTimeout(() => !terminat && f(), ms * factor * (ex?.potrivire ? 2 : 1))), timere.at(-1)),
         interval: (ms, f) => (timere.push(setInterval(() => !terminat && f(), ms)), timere.at(-1)),
+        /** Durata aleasă de profesor, în secunde (0 = până la capăt). */
+        durata,
+        /** Textul ceasului: „⏱ 4:59” sau „♾️ până la capăt”. */
+        ceas: (sec) => (sec > 0 || durata ? `⏱ ${Math.floor(Math.max(0, sec) / 60)}:${String(Math.max(0, sec) % 60).padStart(2, '0')}` : '♾️ Până la capăt'),
+        /** Jocul își pune aici ce se întâmplă când expiră timpul (cine câștigă, cu ce scor). */
+        laTimp: null,
         sfarsit(r) {
           if (terminat) return;
           terminat = true;
@@ -646,6 +677,20 @@
         },
       };
       curata = joc.meci(ctx) || null;
+      // ceasul comun, pentru jocurile care nu au ceasul lor
+      if (ceasJoc) {
+        let ramas = durata;
+        ceasJoc.textContent = ctx.ceas(ramas);
+        ctx.interval(1000, () => {
+          ramas--;
+          ceasJoc.textContent = ctx.ceas(ramas);
+          ceasJoc.classList.toggle('putin', ramas <= 30);
+          if (ramas <= 0) {
+            if (ctx.laTimp) ctx.laTimp();
+            else ctx.sfarsit(joc.mod === 'clasa' ? { runde: ctx.rundeJucate || 0, mesaj: '⏰ S-a terminat timpul!' } : { winner: 'egal', scores: {}, mesaj: '⏰ S-a terminat timpul!' });
+          }
+        });
+      }
     }
 
     // joc cu toată clasa: nu există câștigători, toți elevii prezenți primesc recompensa de participare

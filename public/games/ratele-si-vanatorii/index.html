@@ -66,6 +66,11 @@
       const stare = {};
       for (const side of ['left', 'right']) stare[side] = jumatate(side);
       const scoruri = () => ({ left: stare.left.corecte, right: stare.right.corecte });
+      ctx.laTimp = () => {
+        const cheie = (s) => s.corecte * 10 + s.vieti;
+        const L = cheie(stare.left), R = cheie(stare.right);
+        ctx.sfarsit({ winner: L > R ? 'left' : R > L ? 'right' : 'egal', scores: scoruri(), mesaj: `⏰ S-a terminat timpul! Mingi evitate: ${stare.left.corecte} – ${stare.right.corecte}` });
+      };
 
       function jumatate(side) {
         const j = ctx.jucator(side);

@@ -81,6 +81,7 @@
     titlu: 'Nu te supăra, frate!',
     icon: '🎲',
     ecran: 'comun',
+    cuCeas: true,
     descriere: 'Răspunzi corect și dai cu zarul. Ajungi cu ambii pioni acasă înaintea celuilalt!',
     reguli: [
       'Cei doi jucători joacă pe rând. Fiecare are 2 pioni care pleacă din căsuța lui.',
@@ -88,7 +89,7 @@
       'Muți pionul ales cu atâtea locuri câte arată zarul. Un pion care face tot ocolul tablei ajunge ACASĂ.',
       'Dacă pionul tău ajunge pe locul unde stă un pion al celuilalt, îl trimiți înapoi la start. Nu te supăra, frate!',
       'Ai dat 6? Mai răspunzi o dată!',
-      'Câștigă cine aduce primul ambii pioni acasă. După 6 minute câștigă cine a mers mai departe.',
+      'Câștigă cine aduce primul ambii pioni acasă. Dacă jucați pe timp, la final câștigă cine a mers mai departe.',
     ],
     meci(ctx) {
       // pas: -1 = la start (în căsuță), 0..23 = pe tablă, 24 = acasă
@@ -97,7 +98,7 @@
       const alt = (s) => (s === 'left' ? 'right' : 'left');
       const loc = (side, pas) => (START[side] + pas) % DRUM;
       let cine = Math.random() < 0.5 ? 'left' : 'right';
-      let ramas = TIMP_JOC;
+      let ramas = ctx.durata;
 
       const locuri = COORD.map(([r, c], i) =>
         el('div', {
@@ -113,7 +114,7 @@
         left: el('span', { class: 'nume left' }, `🔴 ${ctx.stanga.nume}`),
         right: el('span', { class: 'nume right' }, `🔵 ${ctx.dreapta.nume}`),
       };
-      const ceasEl = el('div', { class: 'ceas' });
+      const ceasEl = el('div', { class: 'ceas' }, ctx.ceas(ctx.durata));
       const cron = el('i');
       const dreapta = el('div', { class: 'dreapta-col' });
       ctx.zona.append(el('div', { class: 'stanga-col' }, el('div', { class: 'jucatori' }, nume.left, nume.right), tabla, ceasEl), dreapta);
@@ -140,8 +141,9 @@
       const scoruri = () => ({ ...corecte });
 
       ctx.interval(1000, () => {
+        if (!ctx.durata) return;
         ramas--;
-        ceasEl.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+        ceasEl.textContent = ctx.ceas(ramas);
         if (ramas <= 0) {
           const l = progres('left'), r = progres('right');
           ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul! Câștigă cine a mers mai departe.' });

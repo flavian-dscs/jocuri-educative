@@ -131,13 +131,14 @@
     titlu: 'Vapoare',
     icon: '🚢',
     ecran: 'comun',
+    cuCeas: true,
     descriere: 'Bătălia navală de pe foaia de matematică: alegi coordonatele și tragi doar dacă răspunzi corect!',
     reguli: [
       'Fiecare jucător are o mare de 6 × 6 cu 4 vapoare ascunse: unul de 3 căsuțe, două de 2 și o barcă de o căsuță.',
       'Pe rând, alegi o căsuță din marea celuilalt (de exemplu C4) și primești o întrebare.',
       'Răspuns corect = tragi! 🔥 înseamnă lovit, 💦 înseamnă apă. Dacă ai lovit, mai tragi o dată.',
       'Răspuns greșit = tunul a ratat, iar rândul trece la celălalt.',
-      'Câștigă cine scufundă primul toate vapoarele. Profesorul alege la început: jucăm până la capăt sau pe timp (5, 10 sau 15 minute) — atunci câștigă cine a lovit mai multe căsuțe.',
+      'Câștigă cine scufundă primul toate vapoarele. Dacă jucați pe timp, la final câștigă cine a lovit mai multe căsuțe.',
     ],
     meci(ctx) {
       const alt = (s) => (s === 'left' ? 'right' : 'left');
@@ -204,17 +205,6 @@
         const vasMare = (len, oriz = true) =>
           el('span', { class: `vas-desen ${oriz ? '' : 'vert'}` }, Array.from({ length: len }, (_, i) => el('i', { class: len === 1 ? 'apa nava singur' : `apa nava ${oriz ? 'oriz' : 'vert'} ${i === 0 ? 'inceput' : i === len - 1 ? 'sfarsit' : 'mijloc'}` })));
         const rand3 = (len, nr, nume, cas) => el('div', { class: 'pr-vas' }, el('div', { class: 'pr-desen' }, Array.from({ length: nr }, () => vasMare(len))), el('div', { class: 'pr-text' }, el('b', {}, `${nr} × ${nume}`), el('span', {}, cas)));
-        let durata = Number(localStorage.getItem('vapoare:durata') ?? 0);
-        const optiuni = [
-          [0, '♾️ Până la capăt'],
-          [5, '⏱ 5 minute'],
-          [10, '⏱ 10 minute'],
-          [15, '⏱ 15 minute'],
-        ];
-        const butoane = optiuni.map(([v, t]) => {
-          const b = el('button', { class: `pr-opt ${v === durata ? 'on' : ''}`, onclick: () => ((durata = v), butoane.forEach((x, i) => x.classList.toggle('on', optiuni[i][0] === v))) }, t);
-          return b;
-        });
         const ecran = el(
           'div',
           { class: 'prezentare' },
@@ -227,20 +217,20 @@
             el('div', {}, el('span', { class: 'pr-sim' }, el('i', { class: 'apa lovit nava singur' }, '🔥')), 'Lovit: ai nimerit o bucată de vapor — mai tragi o dată!'),
             el('div', {}, el('span', { class: 'pr-sim' }, vasMare(2)), 'Scufundat: toate bucățile vaporului au fost lovite. Jos îl vezi tăiat cu roșu.')
           ),
-          el('div', { class: 'pr-timp' }, el('b', {}, 'Cât durează jocul?'), el('div', { class: 'pr-opturi' }, butoane)),
-          el('button', { class: 'btn-mare', onclick: () => porneste(durata) }, '▶ Am înțeles, începem!')
+          el('p', { class: 'pr-lead' }, ctx.durata ? `⏱ Jucăm ${ctx.durata / 60} minute; la final câștigă cine a lovit mai multe căsuțe.` : '♾️ Jucăm până când cineva scufundă toată flota celuilalt.'),
+          el('button', { class: 'btn-mare', onclick: () => porneste() }, '▶ Am înțeles, începem!')
         );
         ctx.zona.replaceChildren(ecran);
       }
 
-      function porneste(durata) {
-        localStorage.setItem('vapoare:durata', String(durata));
-        ramas = durata * 60;
+      function porneste() {
+        ramas = ctx.durata;
         ctx.zona.replaceChildren(el('div', { class: 'mari' }, ui.left.mare, ui.right.mare), jos);
         if (ramas) {
+          ceasEl.textContent = ctx.ceas(ramas);
           ctx.interval(1000, () => {
             ramas--;
-            ceasEl.textContent = `⏱ ${Math.floor(ramas / 60)}:${String(ramas % 60).padStart(2, '0')}`;
+            ceasEl.textContent = ctx.ceas(ramas);
             if (ramas <= 0) {
               const l = lovite.left, r = lovite.right;
               ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul! Câștigă cine a lovit mai multe căsuțe.' });

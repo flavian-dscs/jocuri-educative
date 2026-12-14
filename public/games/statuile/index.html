@@ -70,7 +70,7 @@
       '🔴 Când muzica se oprește și ecranul se face roșu: STATUI! Apare o întrebare.',
       `Fiecare variantă de răspuns are o poză: ${POZE.map(([e, n]) => `${e} ${n}`).join(', ')}. Înghețați în poza răspunsului pe care îl credeți corect!`,
       'După câteva secunde apare răspunsul corect. Cine a stat în poza bună a câștigat runda!',
-      `Jocul are ${RUNDE} runde. La final, toți elevii prezenți primesc bănuți și XP pentru participare.`,
+      `Jocul are ${RUNDE} runde (sau, pe timp, câte încap). La final, toți elevii prezenți primesc bănuți și XP pentru participare.`,
     ],
     meci(ctx) {
       const zona = ctx.zona;
@@ -82,8 +82,8 @@
       const opresteMuzica = () => (clearInterval(muzica), (muzica = null));
 
       function dans() {
-        if (ctx.rundeJucate >= RUNDE) return ctx.sfarsit({ runde: ctx.rundeJucate });
-        runda.textContent = `Runda ${ctx.rundeJucate + 1} din ${RUNDE}`;
+        if (!ctx.durata && ctx.rundeJucate >= RUNDE) return ctx.sfarsit({ runde: ctx.rundeJucate });
+        runda.textContent = ctx.durata ? `Runda ${ctx.rundeJucate + 1}` : `Runda ${ctx.rundeJucate + 1} din ${RUNDE}`;
         zona.className = 'meci comun dans';
         scena.replaceChildren(el('div', { class: 'dansatori' }, el('span', {}, '💃'), el('span', {}, '🕺'), el('span', {}, '🪩')), el('div', { class: 'strigat' }, 'Dansați!'), el('div', { class: 'indicatie' }, 'Când se oprește muzica, înghețați!'));
         let k = 0;

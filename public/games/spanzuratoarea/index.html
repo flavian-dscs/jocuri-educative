@@ -111,7 +111,7 @@
       'Jucătorii aleg pe rând câte o literă. Literă bună = un punct și mai alegi o dată.',
       `Literă greșită = se mai desenează o bucată, iar rândul trece la celălalt. După ${GRESELI} greșeli, cuvântul se dezvăluie.`,
       `Cine completează cuvântul primește încă ${BONUS} puncte.`,
-      `Se joacă ${CUVINTE_PE_DUEL} cuvinte. Câștigă cine are mai multe puncte.`,
+      `Se joacă ${CUVINTE_PE_DUEL} cuvinte (sau, pe timp, câte încap). Câștigă cine are mai multe puncte.`,
     ],
     meci(ctx) {
       const alt = (s) => (s === 'left' ? 'right' : 'left');
@@ -139,7 +139,7 @@
           panou[s].textContent = `${ctx.jucator(s).nume}: ${puncte[s]} p`;
           panou[s].classList.toggle('activ', s === cine);
         }
-        rundaInfo.textContent = `Cuvântul ${nr} din ${CUVINTE_PE_DUEL}`;
+        rundaInfo.textContent = ctx.durata ? `Cuvântul ${nr}` : `Cuvântul ${nr} din ${CUVINTE_PE_DUEL}`;
       };
 
       function porneste() {
@@ -212,15 +212,17 @@
         }
       }
 
+      function final(mesaj) {
+        const l = puncte.left, r = puncte.right;
+        ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: { ...puncte }, mesaj });
+      }
+      ctx.laTimp = () => final('⏰ S-a terminat timpul!');
       function terminaCuvant() {
         clearTimeout(ceas);
         cron.style.transition = 'none';
         tastatura.classList.add('blocat');
         deseneazaPanouri();
-        if (nr >= CUVINTE_PE_DUEL) {
-          const l = puncte.left, r = puncte.right;
-          return ctx.dupa(2200, () => ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: { ...puncte }, mesaj: `S-au ghicit ${CUVINTE_PE_DUEL} cuvinte.` }));
-        }
+        if (!ctx.durata && nr >= CUVINTE_PE_DUEL) return ctx.dupa(2200, () => final(`S-au ghicit ${CUVINTE_PE_DUEL} cuvinte.`));
         cine = nr % 2 ? alt(cine) : cine;
         ctx.dupa(2600, porneste);
       }

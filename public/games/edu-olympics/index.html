@@ -73,15 +73,17 @@
       for (const side of ['left', 'right']) S[side] = jumatate(side);
       const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
       const celalalt = (side) => (side === 'left' ? 'right' : 'left');
+      function final(inainte = '') {
+        const l = S.left.aur, r = S.right.aur;
+        const w = l > r ? 'left' : r > l ? 'right' : S.left.corecte > S.right.corecte ? 'left' : S.right.corecte > S.left.corecte ? 'right' : 'egal';
+        ctx.sfarsit({ winner: w, scores: scoruri(), mesaj: `${inainte}Medalii de aur: ${ctx.stanga.nume} ${l} – ${r} ${ctx.dreapta.nume}` });
+      }
+      ctx.laTimp = () => final('⏰ S-a terminat timpul! ');
       probaNoua();
 
       function probaNoua() {
         proba++;
-        if (proba >= PROBE.length) {
-          const l = S.left.aur, r = S.right.aur;
-          const w = l > r ? 'left' : r > l ? 'right' : S.left.corecte > S.right.corecte ? 'left' : S.right.corecte > S.left.corecte ? 'right' : 'egal';
-          return ctx.sfarsit({ winner: w, scores: scoruri(), mesaj: `Medalii de aur: ${ctx.stanga.nume} ${l} – ${r} ${ctx.dreapta.nume}` });
-        }
+        if (proba >= PROBE.length) return final();
         for (const s of Object.values(S)) s.start(PROBE[proba]);
       }
       function verifica() {

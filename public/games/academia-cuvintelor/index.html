@@ -75,6 +75,11 @@
       const S = {};
       for (const side of ['left', 'right']) S[side] = jumatate(side);
       const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+      ctx.laTimp = () => {
+        const cheie = (s) => s.gasite * 1000 + s.corecte;
+        const L = cheie(S.left), R = cheie(S.right);
+        ctx.sfarsit({ winner: L > R ? 'left' : R > L ? 'right' : 'egal', scores: scoruri(), mesaj: `⏰ S-a terminat timpul! Cuvinte descoperite: ${S.left.gasite} – ${S.right.gasite}` });
+      };
       cuvantNou();
 
       function cuvantNou() {
