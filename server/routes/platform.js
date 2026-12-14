@@ -107,6 +107,54 @@ router.get('/dashboard', (_req, res) => {
   });
 });
 
+// ---------- Pregătirea pentru lansare: starea serverului ----------
+router.get('/stare', (_req, res) => {
+  const C = require('../copii-siguranta');
+  const { DB_FILE } = require('../db');
+  const E = require('../email');
+  const copii = C.lista();
+  res.json({
+    baza: { fisier: DB_FILE, peDisc: DB_FILE.startsWith('/var/data/') || process.env.DISC_PERMANENT === '1' },
+    copii: { dosar: C.DIR, pastram: C.ZILE, lista: copii.slice(-5).reverse(), ultima: copii.at(-1) || null },
+    email: { configurat: E.configurat(), expeditor: process.env.EMAIL_FROM || null },
+    adresa: process.env.PUBLIC_URL || null,
+    demo: process.env.SEED_DEMO === '1',
+    cookieSigur: process.env.COOKIE_SECURE === '1',
+    parolaAdmin: Boolean(process.env.ADMIN_PASSWORD),
+    plata: require('../plata').configurat(),
+  });
+});
+// o copie proaspătă a bazei de date, descărcată de administrator
+router.get('/copii/descarca', (req, res) => {
+  const C = require('../copii-siguranta');
+  const os = require('node:os');
+  const path = require('node:path');
+  const fs = require('node:fs');
+  const nume = `platforma-${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.db`;
+  const tmp = path.join(os.tmpdir(), `${Date.now()}-${nume}`);
+  C.copiaza(tmp);
+  log(req.user.id, null, 'copie de siguranță descărcată');
+  res.download(tmp, nume, () => fs.unlink(tmp, () => {}));
+});
+router.post('/copii/acum', (req, res) => {
+  const C = require('../copii-siguranta');
+  C.copiaZilnica();
+  res.json({ ok: true, ultima: C.lista().at(-1) || null });
+});
+router.post('/email/test', async (req, res) => {
+  const E = require('../email');
+  if (!E.configurat()) throw new HttpError(400, 'Emailurile nu sunt configurate încă: lipsesc BREVO_API_KEY și EMAIL_FROM în Render.');
+  const link = process.env.PUBLIC_URL || `${req.protocol}://${req.get('host')}`;
+  const ok = await E.trimite({
+    to: req.user.email,
+    subject: 'Test: emailurile platformei funcționează',
+    html: E.sablon('Emailurile funcționează', '<p>Dacă citiți acest mesaj, platforma poate trimite emailuri (resetarea parolei, invitații, rezumate pentru părinți).</p>', link),
+    text: 'Dacă citiți acest mesaj, platforma poate trimite emailuri.',
+  });
+  if (!ok) throw new HttpError(502, 'Brevo nu a acceptat emailul. Verifică cheia și adresa expeditorului (trebuie confirmată în Brevo).');
+  res.json({ ok: true, catre: req.user.email });
+});
+
 // ---------- Școli ----------
 router.get('/orgs', (req, res) => {
   const q = `%${String(req.query.q || '').trim()}%`;
