@@ -29,10 +29,10 @@ test('prieteni, reacții, ligă și provocări', async () => {
   const mama = sesiune();
   const tata = sesiune();
   try {
-    await mama.call(null, 'POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123' });
+    await mama.call(null, 'POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123', acord: true });
     const ana = (await mama('POST', '/copii', { first_name: 'Ana-Maria', grade: 2, gender: 'F' })).body.copil;
     const ionut = (await mama('POST', '/copii', { first_name: 'Ionuț', grade: 2, gender: 'M' })).body.copil;
-    await tata('POST', '/inscriere', { email: 'tata@ex.ro', password: 'parola123' });
+    await tata('POST', '/inscriere', { email: 'tata@ex.ro', password: 'parola123', acord: true });
     const dan = (await tata('POST', '/copii', { first_name: 'Dan', grade: 2, gender: 'M' })).body.copil;
 
     // codurile de prieten

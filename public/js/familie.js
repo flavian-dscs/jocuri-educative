@@ -129,6 +129,8 @@ async function porneste() {
   } catch (e) {
     return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: porneste }, 'Încearcă din nou'))));
   }
+  const resetare = new URLSearchParams(location.search).get('resetare');
+  if (resetare) return parolaNoua(resetare);
   if (!EU.parinte) return intrare();
   const plata = new URLSearchParams(location.search).get('plata');
   if (plata) {
@@ -156,15 +158,28 @@ function intrare(tab = 'nou') {
   const err = new URLSearchParams(location.search).get('eroare');
   const mesaj = h('div', {}, err ? eroare(err) : null);
   const nou = tab === 'nou';
+  const acord = h('input', { type: 'checkbox', name: 'acord', required: true });
+  const google = EU?.google ? h('a', { class: 'f-btn google', href: '/api/familie/google' }, h('b', { style: { color: '#4285f4' } }, 'G'), 'Continuă cu Google') : null;
+  if (google && nou) {
+    google.onclick = (ev) => {
+      if (!acord.checked) {
+        ev.preventDefault();
+        mesaj.replaceChildren(eroare('Bifează mai întâi că ești de acord cu Termenii și Politica de confidențialitate.'));
+      }
+    };
+  }
   const f = h('form', { class: 'f-form' },
     nou ? h('label', {}, 'Numele tău', h('input', { name: 'name', autocomplete: 'name', placeholder: 'ex. Maria Popescu' })) : null,
     h('label', {}, 'Email', h('input', { name: 'email', type: 'email', autocomplete: 'email', required: true })),
     h('label', {}, 'Parola', h('input', { name: 'password', type: 'password', autocomplete: nou ? 'new-password' : 'current-password', required: true, minLength: nou ? 8 : undefined, placeholder: nou ? 'cel puțin 8 caractere' : '' })),
+    nou ? h('label', { class: 'f-acord' }, acord, h('span', {}, 'Sunt părintele sau tutorele copiilor pe care îi adaug și sunt de acord cu ', h('a', { href: '/termeni', target: '_blank' }, 'Termenii'), ' și cu ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Politica de confidențialitate'), '.')) : null,
     h('button', { class: 'f-btn', type: 'submit' }, nou ? 'Creează contul' : 'Intră în cont'),
+    nou ? null : h('button', { type: 'button', class: 'f-link', onclick: () => amUitat() }, 'Am uitat parola'),
   );
   f.onsubmit = async (ev) => {
     ev.preventDefault();
     const v = Object.fromEntries(new FormData(f));
+    if (nou) v.acord = acord.checked;
     try {
       await api(nou ? '/inscriere' : '/login', v);
       history.replaceState(null, '', '/familie');
@@ -181,10 +196,59 @@ function intrare(tab = 'nou') {
         h('button', { type: 'button', class: nou ? '' : 'ales', onclick: () => intrare('cont') }, 'Am deja cont')),
       mesaj,
       f,
-      EU?.google ? [h('div', { class: 'f-sau' }, 'sau'), h('a', { class: 'f-btn google', href: '/api/familie/google' }, h('b', { style: { color: '#4285f4' } }, 'G'), 'Continuă cu Google')] : null,
+      google ? [h('div', { class: 'f-sau' }, 'sau'), google] : null,
     ),
     h('p', { class: 'f-mic f-centru' }, 'Contul este al părintelui. Copiii folosesc aplicația din profilul lor, fără email și fără parolă.'),
+    legaturiLegale(),
   );
+}
+
+const legaturiLegale = () => h('p', { class: 'f-mic f-centru' }, h('a', { href: '/termeni', target: '_blank' }, 'Termeni și condiții'), ' · ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate'));
+
+function amUitat() {
+  const mesaj = h('div', {});
+  const f = h('form', { class: 'f-form' },
+    h('label', {}, 'Emailul contului', h('input', { name: 'email', type: 'email', autocomplete: 'email', required: true })),
+    h('button', { class: 'f-btn', type: 'submit' }, 'Trimite-mi linkul'));
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const email = new FormData(f).get('email');
+    try {
+      await api('/am-uitat', { email });
+      f.replaceChildren(h('p', {}, '✉️ Dacă există un cont cu adresa ', h('b', {}, email), ', am trimis acolo un link pentru o parolă nouă. Linkul merge o oră.'), h('p', { class: 'f-mic' }, 'Nu vezi emailul? Uită-te și în Spam sau Promoții.'));
+    } catch (e) {
+      mesaj.replaceChildren(eroare(e.message));
+    }
+  };
+  pagina(card(h('h1', {}, 'Am uitat parola'), h('p', { class: 'f-sub' }, 'Îți trimitem pe email un link cu care îți alegi o parolă nouă.'), mesaj, f, h('button', { type: 'button', class: 'f-link', onclick: () => intrare('cont') }, '← Înapoi')), legaturiLegale());
+}
+
+async function parolaNoua(token) {
+  let info;
+  try {
+    info = await api(`/resetare/${encodeURIComponent(token)}`);
+  } catch (e) {
+    history.replaceState(null, '', '/familie');
+    return pagina(card(h('h1', {}, 'Linkul nu mai merge'), eroare(e.message), h('button', { type: 'button', class: 'f-btn', onclick: amUitat }, 'Cere un link nou')));
+  }
+  const mesaj = h('div', {});
+  const f = h('form', { class: 'f-form' },
+    h('label', {}, 'Parola nouă', h('input', { name: 'password', type: 'password', autocomplete: 'new-password', required: true, minLength: 8, placeholder: 'cel puțin 8 caractere' })),
+    h('label', {}, 'Repetă parola', h('input', { name: 'confirm', type: 'password', autocomplete: 'new-password', required: true })),
+    h('button', { class: 'f-btn', type: 'submit' }, 'Salvează și intră'));
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const v = Object.fromEntries(new FormData(f));
+    if (v.password !== v.confirm) return mesaj.replaceChildren(eroare('Parolele nu coincid.'));
+    try {
+      await api('/resetare', { token, password: v.password });
+      history.replaceState(null, '', '/familie');
+      porneste();
+    } catch (e) {
+      mesaj.replaceChildren(eroare(e.message));
+    }
+  };
+  pagina(card(h('h1', {}, 'Parolă nouă'), h('p', { class: 'f-sub' }, 'Pentru contul ', h('b', {}, info.email), '.'), mesaj, f));
 }
 
 // =================================================================== cine învață azi?
@@ -360,8 +424,34 @@ async function zonaParinte(mesajSus) {
     cardTelefon,
     cardEmail,
     cardPin,
-    card(h('h2', {}, '⚙️ Contul'), h('p', { class: 'f-mic' }, p.name ? `${p.name} · ` : '', p.email), h('button', { class: 'f-btn alb', onclick: iesi }, 'Ieși din cont')),
+    card(h('h2', {}, '⚙️ Contul'), h('p', { class: 'f-mic' }, p.name ? `${p.name} · ` : '', p.email), h('button', { class: 'f-btn alb', onclick: iesi }, 'Ieși din cont'),
+      h('p', { class: 'f-mic' }, h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate'), ' · ', h('a', { href: '/termeni', target: '_blank' }, 'Termeni'), ' · ', h('button', { class: 'f-link', onclick: stergeContul }, 'Șterge contul'))),
   );
+}
+
+function stergeContul() {
+  const p = EU.parinte;
+  const mesaj = h('div', {});
+  const f = h('form', { class: 'f-form' },
+    p.are_parola ? h('label', {}, 'Parola contului', h('input', { name: 'password', type: 'password', autocomplete: 'current-password', required: true })) : null,
+    h('label', {}, 'Scrie ȘTERGE ca să confirmi', h('input', { name: 'confirmare', required: true, autocomplete: 'off' })),
+    h('button', { class: 'f-btn rosu', type: 'submit' }, 'Șterge definitiv contul'));
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    try {
+      await api('/cont/sterge', Object.fromEntries(new FormData(f)));
+      EU = null;
+      pagina(card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '👋'), h('h1', {}, 'Contul a fost șters'), h('p', { class: 'f-sub' }, 'Am șters contul tău, profilurile copiilor și tot progresul lor. Copiile de siguranță se șterg singure în cel mult 14 zile.'))));
+    } catch (e) {
+      mesaj.replaceChildren(eroare(e.message));
+    }
+  };
+  pagina(card(
+    h('h1', {}, 'Șterge contul'),
+    h('p', {}, 'Se șterg definitiv contul tău, profilurile copiilor, lecțiile făcute, prietenii, mesajele și tot ce au câștigat. Nu se mai poate recupera.'),
+    h('p', { class: 'f-mic' }, 'Dacă un copil este legat și de o clasă de la școală, contul lui de la școală rămâne; doar legătura cu tine dispare.'),
+    mesaj, f,
+    h('button', { type: 'button', class: 'f-link', onclick: () => zonaParinte() }, '← Înapoi, nu șterg')));
 }
 
 // =================================================================== comunitatea

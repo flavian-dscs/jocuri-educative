@@ -40,6 +40,7 @@ function publicUser(u) {
     active: !!u.active,
     last_login_at: u.last_login_at,
     created_at: u.created_at,
+    acord: !!u.acord_la,
   };
 }
 
@@ -89,6 +90,35 @@ router.put('/profile', (req, res) => {
   const phone = str(req.body?.phone, 'Telefon', { required: false, max: 30 });
   run('UPDATE users SET name = ?, phone = ? WHERE id = ?', name, phone, req.user.id);
   res.json({ user: publicUser({ ...req.user, name, phone }) });
+});
+
+// ---------- Am uitat parola (link pe email) ----------
+const R = () => require('../resetare');
+router.post('/am-uitat', async (req, res) => {
+  const key = `uitat|${req.ip}`;
+  if (tooMany(key)) throw new HttpError(429, 'Prea multe cereri. Încearcă din nou peste 15 minute.');
+  failed(key);
+  await R().cere(req, 'profesor');
+  res.json({ ok: true });
+});
+router.get('/resetare/:token', (req, res) => {
+  const c = R().verifica('profesor', req.params.token);
+  if (!c) throw new HttpError(400, 'Linkul nu mai este valabil. Cere unul nou cu „Am uitat parola”.');
+  res.json(c);
+});
+router.post('/resetare', (req, res) => {
+  let user = R().foloseste('profesor', String(req.body?.token || ''), req.body?.password);
+  if (!user.active) throw new HttpError(403, 'Contul este dezactivat. Contactează administratorul.');
+  if (req.body?.acord) run("UPDATE users SET acord_la = datetime('now') WHERE id = ? AND acord_la IS NULL", user.id);
+  user = one('SELECT * FROM users WHERE id = ?', user.id);
+  createSession(res, user.id);
+  res.json({ user: publicUser(user), orgs: userOrgs(user) });
+});
+// acordul cu Termenii și Politica de confidențialitate, dat la prima autentificare
+router.post('/acord', (req, res) => {
+  if (!req.user) throw new HttpError(401, 'Trebuie să te autentifici.');
+  run("UPDATE users SET acord_la = datetime('now') WHERE id = ? AND acord_la IS NULL", req.user.id);
+  res.json({ ok: true });
 });
 
 module.exports = { router, publicUser };

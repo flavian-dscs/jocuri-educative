@@ -41,7 +41,7 @@ test('notificări pe telefon și memento zilnic', async () => {
     assert.equal((await p('GET', '/push/cheie')).body.cheie, k1);
 
     assert.equal((await p('POST', '/push/abonare', { abonament: { endpoint: 'https://push.ex/abc1234567' } })).status, 401);
-    await p('POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123' });
+    await p('POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123', acord: true });
     await p('PUT', '/pin', { pin: '1111' });
     const ana = (await p('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
     const sub = { endpoint: 'https://push.ex/telefon-1-abcdef', keys: { p256dh: 'BPx', auth: 'aa' } };

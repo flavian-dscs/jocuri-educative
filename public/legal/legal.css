@@ -1,0 +1,20 @@
+:root { --ink: #1d2433; --muted: #5b6474; --verde: #1fa463; --fond: #fff8ec; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--ink); font: 17px/1.6 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif; }
+header { background: var(--verde); color: #fff; padding: 18px 20px; }
+header .in, main { max-width: 820px; margin: 0 auto; }
+header a { color: #fff; font-weight: 800; text-decoration: none; }
+header h1 { margin: 6px 0 0; font-size: 1.7rem; }
+main { background: #fff; margin: 20px auto 40px; padding: 26px 28px; border-radius: 18px; box-shadow: 0 2px 10px #0000000d; }
+h2 { margin-top: 1.8em; font-size: 1.25rem; }
+h3 { font-size: 1.05rem; margin-bottom: .3em; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: 10px 0; }
+th, td { border: 1px solid #e3e6ec; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #f6f7f9; }
+.pe-scurt { background: #e8f7ef; border-radius: 14px; padding: 14px 18px; }
+.pe-scurt h2 { margin-top: 0; }
+.muted { color: var(--muted); font-size: .92rem; }
+.de-completat { background: #fff1a8; padding: 0 4px; border-radius: 4px; font-weight: 700; }
+nav.cuprins { columns: 2; font-size: .95rem; }
+@media (max-width: 600px) { main { padding: 18px; border-radius: 0; margin: 0; } nav.cuprins { columns: 1; } }
+@media print { header { background: none; color: #000; } header a { color: #000; } main { box-shadow: none; } }

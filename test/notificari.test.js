@@ -32,11 +32,11 @@ test('notificări, discuții, emailuri și fișe', async () => {
   const p = sesiune();
   const p2 = sesiune();
   try {
-    await p('POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123' });
+    await p('POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123', acord: true });
     await p('PUT', '/pin', { pin: '1111' });
     const ana = (await p('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
     // al doilea părinte, cu emailuri după fiecare lecție
-    await p2('POST', '/inscriere', { email: 'tata@ex.ro', password: 'parola123' });
+    await p2('POST', '/inscriere', { email: 'tata@ex.ro', password: 'parola123', acord: true });
     const tata = one("SELECT id FROM parents WHERE email = 'tata@ex.ro'").id;
     run('INSERT INTO family_children (parent_id, student_id) VALUES (?, ?)', tata, ana.id);
     assert.equal((await p2('PUT', '/setari', { email_pref: 'altceva' })).status, 400);

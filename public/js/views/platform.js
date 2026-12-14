@@ -315,7 +315,7 @@ function createOrgModal() {
       m.close();
       toast(`Școala „${res.org.name}” a fost creată.`);
       if (res.director?.tempPassword) {
-        showSecret({ title: 'Contul directorului', who: res.director.name, email: res.director.email, password: res.director.tempPassword });
+        showSecret({ title: 'Contul directorului', who: res.director.name, email: res.director.email, password: res.director.tempPassword, emailTrimis: res.director.invitatie });
       } else if (res.director) {
         toast(`${res.director.name} avea deja cont și a fost adăugat(ă) ca director.`);
       }
@@ -520,7 +520,7 @@ export async function orgDetail({ params, refresh }) {
       onSubmit: async (v, m) => {
         const res = await api.post(`/orgs/${o.id}/members`, v);
         m.close();
-        if (res.tempPassword) showSecret({ title: 'Cont creat', who: res.member.name, email: res.member.email, password: res.tempPassword });
+        if (res.tempPassword) showSecret({ title: 'Cont creat', who: res.member.name, email: res.member.email, password: res.tempPassword, emailTrimis: res.invitatie });
         else toast(`${res.member.name} avea deja cont și a fost adăugat(ă).`);
         reload();
       },
@@ -693,7 +693,7 @@ export async function users({ user: me }) {
       onSubmit: async (v, m) => {
         const res = await api.post('/platform/users', v);
         m.close();
-        showSecret({ title: 'Cont creat', who: res.user.name, email: res.user.email, password: res.tempPassword });
+        showSecret({ title: 'Cont creat', who: res.user.name, email: res.user.email, password: res.tempPassword, emailTrimis: res.invitatie });
         load();
       },
     });
@@ -752,4 +752,64 @@ export async function intrebariRaportate() {
   }
   await load();
   return h('div', {}, pageHead('Întrebări raportate', { sub: 'Întrebările pe care elevii sau profesorii le-au semnalat ca greșite, cu butonul 🚩 din jocuri' }), card(null, h('div', {}, file, lista)));
+}
+
+// ---------- Pregătirea pentru lansare: verificări, copii de siguranță, email de test ----------
+export async function lansare() {
+  const cont = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const mb = (n) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
+  async function load() {
+    const s = await api.get('/platform/stare');
+    const rand = (ok, titlu, detaliu, actiune) =>
+      h('div', { class: `lans-rand ${ok === true ? 'ok' : ok === false ? 'rau' : 'info'}` },
+        h('span', { class: 'lans-ic' }, ok === true ? '✅' : ok === false ? '⚠️' : 'ℹ️'),
+        h('div', { class: 'lans-text' }, h('b', {}, titlu), h('div', { class: 'muted small' }, detaliu)),
+        actiune || null);
+    const testEmail = h('button', { class: 'btn btn-sm', disabled: !s.email.configurat, onclick: async (e) => {
+      e.target.disabled = true;
+      try {
+        const r = await api.post('/platform/email/test');
+        toast(`Email trimis la ${r.catre}. Verifică și dosarul Spam.`);
+      } catch (ex) {
+        toast(ex.message, 'error');
+      } finally {
+        e.target.disabled = false;
+      }
+    } }, '✉️ Trimite-mi un email de test');
+    const copieAcum = h('button', { class: 'btn btn-sm', onclick: async () => {
+      try {
+        await api.post('/platform/copii/acum');
+        toast('Copia de azi a fost făcută.');
+        load();
+      } catch (ex) {
+        toast(ex.message, 'error');
+      }
+    } }, '💾 Fă copia acum');
+    const toateOk = s.baza.peDisc && s.copii.ultima && s.email.configurat && !s.demo && s.cookieSigur && s.adresa;
+    cont.replaceChildren(
+      toateOk
+        ? h('div', { class: 'lans-banner ok' }, '🚀 Totul e pregătit pentru lansare.')
+        : h('div', { class: 'lans-banner' }, 'Rezolvă punctele cu ⚠️ înainte de lansare. Cele mai multe se fac din Render → serviciul jocuri-educative → Environment / Disks.'),
+      card('Datele platformei', h('div', { class: 'lans-lista' },
+        rand(s.baza.peDisc, 'Baza de date pe un disc permanent', s.baza.peDisc ? `Fișierul: ${s.baza.fisier}` : 'Acum datele se pot pierde la fiecare publicare. În Render: plan Starter, apoi Disks → Add disk (cale /var/data), iar DB_FILE = /var/data/platforma.db.'),
+        rand(!!s.copii.ultima, 'Copii de siguranță zilnice', s.copii.ultima ? `Ultima: ${fmtDateTime(s.copii.ultima.data)} (${mb(s.copii.ultima.marime)}). Păstrăm ultimele ${s.copii.pastram} zile, în ${s.copii.dosar}.` : 'Încă nu există nicio copie. Prima se face singură la un minut după pornire; o poți face și acum.', h('div', { class: 'actions' }, copieAcum, h('a', { class: 'btn btn-sm btn-primary', href: '/api/platform/copii/descarca', download: '' }, '⬇️ Descarcă o copie'))),
+        s.copii.lista.length > 1 ? h('div', { class: 'muted small lans-copii' }, 'Copii recente: ', s.copii.lista.map((c) => `${c.nume.slice(10, 20)} (${mb(c.marime)})`).join(' · ')) : null,
+        h('p', { class: 'muted small' }, 'Sfat: descarcă o copie o dată pe săptămână și păstreaz-o și pe calculatorul tău sau în Google Drive.'),
+      )),
+      card('Emailuri', h('div', { class: 'lans-lista' },
+        rand(s.email.configurat, 'Trimiterea emailurilor (Brevo)', s.email.configurat ? `Expeditor: ${s.email.expeditor}` : 'Lipsesc BREVO_API_KEY și EMAIL_FROM în Render → Environment. Fără ele nu merg „Am uitat parola”, invitațiile și rezumatele pentru părinți.', testEmail),
+        rand(!!s.adresa, 'Adresa platformei în linkuri', s.adresa ? s.adresa : 'Pune PUBLIC_URL (de ex. https://jocuri.dscs.ro) în Render, ca linkurile din emailuri să ducă la adresa corectă.'),
+      )),
+      card('Siguranță', h('div', { class: 'lans-lista' },
+        rand(!s.demo, 'Școala demo oprită', s.demo ? 'SEED_DEMO = 1: se creează „Școala Gimnazială Demo” cu parola cunoscută demo1234. Pune SEED_DEMO = 0 și dezactivează conturile demo din Utilizatori.' : 'Nu se mai creează conturi demo.'),
+        rand(s.cookieSigur, 'Conexiune sigură (HTTPS)', s.cookieSigur ? 'Sesiunile merg doar prin HTTPS.' : 'Pune COOKIE_SECURE = 1 în Render.'),
+        rand(s.parolaAdmin ? null : false, 'Parola administratorului', 'Schimbă din „Contul meu” parola contului tău de administrator cu una lungă, pe care n-o mai folosești în altă parte. Cheile vechi trimise pe chat sau email trebuie înlocuite (Render → Account → API keys).'),
+      )),
+      card('Opțional', h('div', { class: 'lans-lista' },
+        rand(s.plata ? true : null, 'Plăți online (Stripe)', s.plata ? 'Configurate.' : 'Neconfigurate: abonamentele Premium pentru familii nu se pot plăti încă. Se pot porni și după lansare.'),
+      )),
+    );
+  }
+  await load();
+  return h('div', {}, pageHead('Pregătire pentru lansare', { sub: 'Ce mai trebuie verificat înainte ca școlile și familiile să înceapă să folosească platforma' }), cont);
 }

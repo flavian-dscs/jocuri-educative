@@ -51,7 +51,7 @@ test('concursul național, de la înscriere la premii', async () => {
     assert.equal((await a('POST', `/platform/concursuri/${cid}/parteneri`, { nume: 'X', link: 'javascript:alert(1)' })).status, 400);
 
     // părintele înscrie copilul
-    await mama('POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123' });
+    await mama('POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123', acord: true });
     const ana = (await mama('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
     let d = (await mama('GET', `/copii/${ana.id}/concurs`)).body;
     assert.equal(d.concurs.faza, 'anuntat');

@@ -20,6 +20,7 @@ const routes = [
   ['/platforma/utilizatori', platform.users, 'superadmin'],
   ['/platforma/jurnal', platform.activity, 'superadmin'],
   ['/platforma/intrebari-raportate', platform.intrebariRaportate, 'superadmin'],
+  ['/platforma/lansare', platform.lansare, 'superadmin'],
   ['/scoala/:orgId', school.dashboard],
   ['/scoala/:orgId/profesori', school.teachers],
   ['/scoala/:orgId/clase', school.classes],
@@ -141,6 +142,8 @@ async function render() {
   if (seq !== renderSeq) return;
   const path = location.pathname;
 
+  const resetare = new URLSearchParams(location.search).get('resetare');
+  if (resetare && path === '/autentificare') return root.replaceChildren(await resetarePage(resetare));
   if (!state.user) {
     if (path !== '/autentificare') history.replaceState(null, '', '/autentificare');
     return root.replaceChildren(loginPage());
@@ -149,6 +152,7 @@ async function render() {
     if (path !== '/schimba-parola') history.replaceState(null, '', '/schimba-parola');
     return root.replaceChildren(changePasswordPage(true));
   }
+  if (!state.user.acord) return root.replaceChildren(acordPage());
   if (path === '/' || path === '/autentificare' || path === '/schimba-parola') return navigate(homePath(), { replace: true });
 
   const r = match(path);
@@ -218,6 +222,7 @@ function layout(main, path, routeOrgId) {
         navLink('/platforma/utilizatori', '👥', 'Utilizatori'),
         navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
         badgeRaportari(navLink('/platforma/intrebari-raportate', '🚩', 'Întrebări raportate')),
+        navLink('/platforma/lansare', '🚀', 'Pregătire lansare'),
       ),
     );
   }
@@ -342,9 +347,99 @@ function loginPage() {
       { class: 'card auth-card' },
       h('div', { class: 'logo' }, h('span', { class: 'logo-mark' }, '🎲'), 'Jocuri educative'),
       form,
-      h('p', { class: 'muted small', style: { marginTop: '14px', textAlign: 'center' } }, 'Ai uitat parola? Cere directorului școlii sau administratorului să ți-o reseteze.'),
+      h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '#', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Am uitat parola')),
+      legal(),
     ),
   );
+}
+
+const legal = () =>
+  h('p', { class: 'muted small auth-legal' }, h('a', { href: '/termeni', target: '_blank' }, 'Termeni și condiții'), ' · ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate'));
+const caseta = (titlu, ...continut) =>
+  h('div', { class: 'auth-page' }, h('div', { class: 'card auth-card' }, h('div', { class: 'logo' }, h('span', { class: 'logo-mark' }, '🎲'), 'Jocuri educative'), titlu ? h('h2', {}, titlu) : null, ...continut, legal()));
+const bifaAcord = () =>
+  h('label', { class: 'acord' }, h('input', { type: 'checkbox', name: 'acord', required: true }), h('span', {}, 'Am citit și sunt de acord cu ', h('a', { href: '/termeni', target: '_blank' }, 'Termenii și condițiile'), ' și cu ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Politica de confidențialitate'), '.'));
+
+function amUitatPage() {
+  const err = h('div', { class: 'form-error' });
+  const form = h(
+    'form',
+    { class: 'form' },
+    h('p', { class: 'muted' }, 'Scrie adresa de email a contului. Îți trimitem un link cu care îți alegi o parolă nouă.'),
+    fieldEl({ name: 'email', label: 'Email', type: 'email', required: true, autocomplete: 'username' }),
+    err,
+    h('button', { class: 'btn btn-primary btn-lg', type: 'submit' }, 'Trimite linkul'),
+  );
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err.textContent = '';
+    try {
+      const { email } = formValues(form);
+      await api.post('/auth/am-uitat', { email });
+      form.replaceChildren(
+        h('p', {}, '✉️ Dacă există un cont cu adresa ', h('b', {}, email), ', am trimis acolo un link pentru o parolă nouă. Linkul merge o oră.'),
+        h('p', { class: 'muted small' }, 'Nu vezi emailul în câteva minute? Uită-te și în dosarul Spam sau Promoții.'),
+      );
+    } catch (ex) {
+      err.textContent = ex.message;
+    }
+  });
+  return caseta('Am uitat parola', form, h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '/autentificare', 'data-link': '' }, '← Înapoi la autentificare')));
+}
+
+async function resetarePage(token) {
+  let info;
+  try {
+    info = await api.get(`/auth/resetare/${encodeURIComponent(token)}`);
+  } catch (ex) {
+    return caseta('Linkul nu mai merge', h('p', {}, ex.message), h('p', {}, h('a', { href: '#', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Cere un link nou')));
+  }
+  const err = h('div', { class: 'form-error' });
+  const invitatie = info.motiv === 'invitatie';
+  const form = h(
+    'form',
+    { class: 'form' },
+    h('p', { class: 'muted' }, invitatie ? `Bun venit, ${info.name}! Alege-ți parola pentru contul ` : 'Alege o parolă nouă pentru contul ', h('b', {}, info.email), '.'),
+    fieldEl({ name: 'password', label: 'Parola nouă (minim 8 caractere)', type: 'password', required: true, autocomplete: 'new-password' }),
+    fieldEl({ name: 'confirm', label: 'Repetă parola', type: 'password', required: true, autocomplete: 'new-password' }),
+    bifaAcord(),
+    err,
+    h('button', { class: 'btn btn-primary btn-lg', type: 'submit' }, invitatie ? 'Salvează și intră' : 'Schimbă parola și intră'),
+  );
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err.textContent = '';
+    const v = formValues(form);
+    if (v.password !== v.confirm) return (err.textContent = 'Parolele nu coincid.');
+    try {
+      await api.post('/auth/resetare', { token, password: v.password, acord: true });
+      state.user = undefined;
+      history.replaceState(null, '', '/');
+      toast(invitatie ? 'Contul e gata. Bine ai venit!' : 'Parola a fost schimbată.');
+      render();
+    } catch (ex) {
+      err.textContent = ex.message;
+    }
+  });
+  return caseta(invitatie ? 'Alege-ți parola' : 'Parolă nouă', form);
+}
+
+function acordPage() {
+  const err = h('div', { class: 'form-error' });
+  const form = h('form', { class: 'form' },
+    h('p', { class: 'muted' }, 'Înainte să continui, te rugăm să citești cum folosim datele tale și ale elevilor.'),
+    bifaAcord(), err, h('button', { class: 'btn btn-primary btn-lg', type: 'submit' }, 'Continuă'));
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    try {
+      await api.post('/auth/acord');
+      state.user = { ...state.user, acord: true };
+      render();
+    } catch (ex) {
+      err.textContent = ex.message;
+    }
+  });
+  return caseta(`Bun venit, ${state.user.name}!`, form);
 }
 
 function passwordForm(onDone) {

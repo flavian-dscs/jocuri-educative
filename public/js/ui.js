@@ -199,7 +199,7 @@ export function confirmModal({ title, message, confirmLabel = 'Confirmă', dange
 }
 
 /** Arată o parolă temporară, ca administratorul s-o poată transmite. */
-export function showSecret({ title, who, email, password }) {
+export function showSecret({ title, who, email, password, emailTrimis = false }) {
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(`Email: ${email}\nParolă temporară: ${password}\nAdresa: ${location.origin}`);
@@ -213,7 +213,9 @@ export function showSecret({ title, who, email, password }) {
     body: h(
       'div',
       { class: 'stack' },
-      h('p', {}, `Transmite-i lui ${who} datele de mai jos. La prima autentificare va fi rugat(ă) să-și aleagă o parolă nouă.`),
+      emailTrimis
+        ? h('p', { class: 'nota-ok' }, `✉️ I-am trimis lui ${who} un email de bun venit, cu un link pentru alegerea parolei (valabil 7 zile). Dacă nu-l primește, transmite-i datele de mai jos.`)
+        : h('p', {}, `Transmite-i lui ${who} datele de mai jos. La prima autentificare va fi rugat(ă) să-și aleagă o parolă nouă.`),
       h(
         'div',
         { class: 'secret' },

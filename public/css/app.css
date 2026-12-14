@@ -1,5 +1,4 @@
 /* Emoji: tablele și telefoanele mai vechi nu au toate imaginile (apăreau pătrățele goale); fontul Noto le completează. */
-@import url('https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap');
 :root {
   --bg: #f6f3ec;
   --surface: #ffffff;
@@ -456,3 +455,17 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .rap-variante { margin: 0; padding-left: 22px; }
 .rap-variante .corecta { color: var(--good, #15803d); font-weight: 700; }
 .rap-motive-lista { background: #fff7ed; border-radius: 10px; padding: 8px 10px; display: grid; gap: 4px; }
+
+/* acordul cu termenii, linkurile legale și pagina „Pregătire pentru lansare” */
+.acord { display: flex; gap: 10px; align-items: flex-start; font-size: .92rem; line-height: 1.4; cursor: pointer; }
+.acord input { width: 20px; height: 20px; flex: none; margin-top: 1px; }
+.auth-legal { text-align: center; margin-top: 16px; }
+.nota-ok { background: #e8f7ef; border: 1px solid #b7e4c7; border-radius: 10px; padding: 10px 12px; }
+.lans-banner { background: #fff4e0; border: 1px solid #f3c77a; border-radius: 12px; padding: 12px 16px; font-weight: 700; margin-bottom: 16px; }
+.lans-banner.ok { background: #e8f7ef; border-color: #b7e4c7; }
+.lans-lista { display: grid; gap: 12px; }
+.lans-rand { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 10px 12px; border-radius: 12px; background: #f7f8fa; }
+.lans-rand.rau { background: #fff4e0; }
+.lans-ic { font-size: 1.3rem; }
+.lans-text { flex: 1 1 320px; min-width: 0; overflow-wrap: anywhere; }
+.lans-copii { padding-left: 46px; }

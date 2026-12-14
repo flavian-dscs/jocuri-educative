@@ -148,7 +148,7 @@ router.post('/email/test', async (req, res) => {
   const ok = await E.trimite({
     to: req.user.email,
     subject: 'Test: emailurile platformei funcționează',
-    html: E.sablon('Emailurile funcționează', '<p>Dacă citiți acest mesaj, platforma poate trimite emailuri (resetarea parolei, invitații, rezumate pentru părinți).</p>', link),
+    html: E.sablon('Emailurile funcționează', '<p>Dacă citiți acest mesaj, platforma poate trimite emailuri (resetarea parolei, invitații, rezumate pentru părinți).</p>', link, 'Deschide platforma'),
     text: 'Dacă citiți acest mesaj, platforma poate trimite emailuri.',
   });
   if (!ok) throw new HttpError(502, 'Brevo nu a acceptat emailul. Verifică cheia și adresa expeditorului (trebuie confirmată în Brevo).');
@@ -167,7 +167,7 @@ router.get('/orgs', (req, res) => {
   res.json({ orgs: orgs.map(orgSummary) });
 });
 
-router.post('/orgs', (req, res) => {
+router.post('/orgs', async (req, res) => {
   const body = req.body || {};
   const f = orgFields(body);
   const result = tx(() => {
@@ -219,6 +219,10 @@ router.post('/orgs', (req, res) => {
     }
     return { orgId, director };
   });
+  if (result.director?.tempPassword) {
+    const u = one('SELECT * FROM users WHERE email = ?', result.director.email);
+    result.director.invitatie = await require('../resetare').invita(req, u, { scoala: f.name, rol: 'director', deCine: req.user.name });
+  }
   res.status(201).json({ org: orgSummary(one('SELECT * FROM organizations WHERE id = ?', result.orgId)), director: result.director });
 });
 
@@ -337,7 +341,7 @@ router.get('/users', (req, res) => {
   res.json({ users: users.map((u) => ({ ...publicUser(u), orgs: u.orgs })) });
 });
 
-router.post('/users', (req, res) => {
+router.post('/users', async (req, res) => {
   const name = str(req.body?.name, 'Nume', { max: 100 });
   const mail = email(req.body?.email);
   if (one('SELECT 1 AS x FROM users WHERE email = ?', mail)) throw new HttpError(409, 'Există deja un cont cu acest email.');
@@ -349,7 +353,9 @@ router.post('/users', (req, res) => {
     hashPassword(password),
   );
   log(req.user.id, null, 'administrator platformă adăugat', { name, email: mail });
-  res.status(201).json({ user: publicUser(one('SELECT * FROM users WHERE id = ?', Number(r.lastInsertRowid))), tempPassword: password });
+  const nou = one('SELECT * FROM users WHERE id = ?', Number(r.lastInsertRowid));
+  const invitatie = await require('../resetare').invita(req, nou, { rol: 'administrator al platformei', deCine: req.user.name });
+  res.status(201).json({ user: publicUser(nou), tempPassword: password, invitatie });
 });
 
 router.put('/users/:id', (req, res) => {

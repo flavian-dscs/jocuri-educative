@@ -79,8 +79,9 @@ router.post('/inscriere', (req, res) => {
   const e = email(req.body?.email);
   const name = str(req.body?.name, 'Numele', { required: false, max: 80 }) || '';
   validatePassword(req.body?.password);
+  if (!req.body?.acord) throw new HttpError(400, 'Bifează că ești de acord cu Termenii și Politica de confidențialitate.');
   if (one('SELECT 1 AS x FROM parents WHERE email = ?', e)) throw new HttpError(409, 'Există deja un cont cu acest email. Intră în cont.');
-  const id = Number(run('INSERT INTO parents (email, name, password_hash) VALUES (?, ?, ?)', e, name, hashPassword(req.body.password)).lastInsertRowid);
+  const id = Number(run("INSERT INTO parents (email, name, password_hash, acord_la) VALUES (?, ?, ?, datetime('now'))", e, name, hashPassword(req.body.password)).lastInsertRowid);
   deschideSesiune(res, id);
   res.status(201).json({ ok: true });
 });
@@ -96,6 +97,46 @@ router.post('/login', (req, res) => {
   }
   greseli.delete(k);
   deschideSesiune(res, p.id);
+  res.json({ ok: true });
+});
+
+// ---------- am uitat parola (link pe email) ----------
+const R = () => require('../resetare');
+router.post('/am-uitat', async (req, res) => {
+  const k = `uitat|${req.ip}`;
+  verificaIncercari(k);
+  gresit(k);
+  await R().cere(req, 'parinte');
+  res.json({ ok: true });
+});
+router.get('/resetare/:token', (req, res) => {
+  const c = R().verifica('parinte', req.params.token);
+  if (!c) throw new HttpError(400, 'Linkul nu mai este valabil. Cere unul nou cu „Am uitat parola”.');
+  res.json(c);
+});
+router.post('/resetare', (req, res) => {
+  const p = R().foloseste('parinte', String(req.body?.token || ''), req.body?.password);
+  deschideSesiune(res, p.id);
+  res.json({ ok: true });
+});
+
+// ---------- ștergerea contului (dreptul la ștergere, GDPR) ----------
+router.post('/cont/sterge', (req, res) => {
+  const p = zonaParinte(req);
+  if (String(req.body?.confirmare || '').trim().toUpperCase() !== 'STERGE' && String(req.body?.confirmare || '').trim().toUpperCase() !== 'ȘTERGE') throw new HttpError(400, 'Scrie ȘTERGE ca să confirmi.');
+  if (p.password_hash && !verifyPassword(String(req.body?.password || ''), p.password_hash)) throw new HttpError(400, 'Parola nu este corectă.');
+  if (Pl.stare(p).abonament && !Pl.stare(p).abonament.anulat) throw new HttpError(400, 'Ai un abonament Premium activ. Anulează-l mai întâi din „Gestionează abonamentul”, apoi șterge contul.');
+  const org = F.orgFamilii();
+  require('../db').tx(() => {
+    for (const c of all('SELECT s.id, s.org_id FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ?', p.id)) {
+      const altii = one('SELECT COUNT(*) AS n FROM family_children WHERE student_id = ? AND parent_id <> ?', c.id, p.id).n;
+      // copilul creat în aplicația familiei dispare cu tot cu progres; cel din catalogul școlii rămâne la școală
+      if (c.org_id === org && !altii) run('DELETE FROM students WHERE id = ?', c.id);
+    }
+    run('DELETE FROM reset_tokens WHERE tip = ? AND cont_id = ?', 'parinte', p.id);
+    run('DELETE FROM parents WHERE id = ?', p.id);
+  });
+  res.clearCookie(COOKIE, { path: '/' });
   res.json({ ok: true });
 });
 
@@ -137,7 +178,7 @@ router.get('/google/callback', async (req, res) => {
   const e = String(info.email).toLowerCase();
   let p = one('SELECT * FROM parents WHERE google_sub = ?', info.sub) || one('SELECT * FROM parents WHERE email = ?', e);
   if (p && !p.google_sub) run('UPDATE parents SET google_sub = ? WHERE id = ?', info.sub, p.id);
-  if (!p) p = { id: Number(run('INSERT INTO parents (email, name, google_sub) VALUES (?, ?, ?)', e, String(info.name || '').slice(0, 80), info.sub).lastInsertRowid) };
+  if (!p) p = { id: Number(run("INSERT INTO parents (email, name, google_sub, acord_la) VALUES (?, ?, ?, datetime('now'))", e, String(info.name || '').slice(0, 80), info.sub).lastInsertRowid) };
   deschideSesiune(res, p.id);
   inapoi();
 });

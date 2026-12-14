@@ -35,10 +35,11 @@ test('familie: cont, drum, limită, premium, școală', async () => {
   try {
     assert.equal((await p('GET', '/eu')).body.parinte, null);
     assert.equal((await p('GET', '/google')).status, 404, 'Google neconfigurat');
-    assert.equal((await p('POST', '/inscriere', { email: 'x', password: '12345678' })).status, 400);
-    assert.equal((await p('POST', '/inscriere', { email: 'mama@ex.ro', password: '123' })).status, 400);
-    assert.equal((await p('POST', '/inscriere', { name: 'Maria', email: 'Mama@ex.ro', password: 'parola123' })).status, 201);
-    assert.equal((await alt('POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123' })).status, 409);
+    assert.equal((await p('POST', '/inscriere', { email: 'x', password: '12345678', acord: true })).status, 400);
+    assert.equal((await p('POST', '/inscriere', { email: 'mama@ex.ro', password: '123', acord: true })).status, 400);
+    assert.equal((await p('POST', '/inscriere', { name: 'Maria', email: 'Mama@ex.ro', password: 'parola123' })).status, 400, 'fără acord');
+    assert.equal((await p('POST', '/inscriere', { name: 'Maria', email: 'Mama@ex.ro', password: 'parola123', acord: true })).status, 201);
+    assert.equal((await alt('POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123', acord: true })).status, 409);
     let eu = (await p('GET', '/eu')).body;
     assert.equal(eu.parinte.email, 'mama@ex.ro');
     assert.equal(eu.zona, true, 'fără PIN, zona e deschisă');
@@ -60,7 +61,7 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.equal((await p('GET', '/eu')).body.zona, true);
 
     // alt părinte nu vede copilul
-    await alt('POST', '/inscriere', { email: 'tata@ex.ro', password: 'parola123' });
+    await alt('POST', '/inscriere', { email: 'tata@ex.ro', password: 'parola123', acord: true });
     assert.equal((await alt('GET', `/copii/${ana.id}/drum`)).status, 404);
 
     // drumul: doar matematică și română, prima lecție deschisă

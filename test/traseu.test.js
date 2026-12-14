@@ -25,7 +25,7 @@ test('traseul cu obstacole și timpul în jocuri', async () => {
   };
   process.env.ZI_AZI = '2027-03-03';
   try {
-    await p('POST', '/inscriere', { email: 't@ex.ro', password: 'parola123' });
+    await p('POST', '/inscriere', { email: 't@ex.ro', password: 'parola123', acord: true });
     const ana = (await p('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
     const dan = (await p('POST', '/copii', { first_name: 'Dan', grade: 2, gender: 'M' })).body.copil;
     let d = (await p('GET', `/copii/${ana.id}/traseu`)).body;

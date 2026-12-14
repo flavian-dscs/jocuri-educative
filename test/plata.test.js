@@ -39,7 +39,7 @@ test('Premium: proba, plata și webhook-ul Stripe', async () => {
     return res.status;
   };
   try {
-    await p('POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123' });
+    await p('POST', '/inscriere', { email: 'mama@ex.ro', password: 'parola123', acord: true });
     let eu = (await p('GET', '/eu')).body.parinte;
     assert.equal(eu.premium, false);
     assert.equal(eu.plan.proba, true);

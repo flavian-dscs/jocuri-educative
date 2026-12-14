@@ -38,14 +38,16 @@ async function trimite({ to, subject, html, text }) {
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 /** Un email simplu, cu antet verde și butonul spre aplicație. */
-function sablon(titlu, corpHtml, link) {
+const SUBSOL_PARINTI = 'Primiți acest email pentru că aveți cont în aplicația Jocuri educative. Puteți alege în aplicație (Zona părintelui → Emailuri) când le primiți sau să nu le mai primiți.';
+const SUBSOL_CONT = 'Primiți acest email pentru că cineva a folosit această adresă pe platforma Jocuri educative. Dacă nu vă privește, îl puteți ignora.';
+function sablon(titlu, corpHtml, link, buton = 'Deschide aplicația', subsol = buton === 'Deschide aplicația' ? SUBSOL_PARINTI : SUBSOL_CONT) {
   return `<!doctype html><html lang="ro"><body style="margin:0;background:#fff8ec;font-family:Segoe UI,Arial,sans-serif;color:#1d2433">
 <div style="max-width:560px;margin:0 auto;padding:16px">
 <div style="background:#1fa463;color:#fff;border-radius:16px 16px 0 0;padding:16px 20px;font-size:20px;font-weight:800">🦉 ${esc(titlu)}</div>
 <div style="background:#fff;border-radius:0 0 16px 16px;padding:18px 20px;line-height:1.5">${corpHtml}
-<p style="margin:22px 0 4px"><a href="${esc(link)}" style="background:#1fa463;color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:12px;display:inline-block">Deschide aplicația</a></p>
+<p style="margin:22px 0 4px"><a href="${esc(link)}" style="background:#1fa463;color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:12px;display:inline-block">${esc(buton)}</a></p>
 </div>
-<p style="color:#667085;font-size:12px;text-align:center">Primiți acest email pentru că aveți cont în aplicația Jocuri educative. Puteți alege în aplicație (Zona părintelui → Emailuri) când le primiți sau să nu le mai primiți.</p>
+<p style="color:#667085;font-size:12px;text-align:center">${esc(subsol)}</p>
 </div></body></html>`;
 }
 

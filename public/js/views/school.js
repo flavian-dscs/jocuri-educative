@@ -157,7 +157,7 @@ export async function teachers({ params, refresh, user }) {
       onSubmit: async (v, m) => {
         const res = await api.post(`/orgs/${orgId}/members`, v);
         m.close();
-        if (res.tempPassword) showSecret({ title: 'Cont creat', who: res.member.name, email: res.member.email, password: res.tempPassword });
+        if (res.tempPassword) showSecret({ title: 'Cont creat', who: res.member.name, email: res.member.email, password: res.tempPassword, emailTrimis: res.invitatie });
         else toast(`${res.member.name} avea deja cont și a fost adăugat(ă) în școală.`);
         refresh();
       },

@@ -3,6 +3,9 @@ services:
   - type: web
     name: jocuri-educative
     runtime: node
+    # Înainte de lansare: în Render treci serviciul pe planul Starter și adaugă un disc (Disks → Add disk,
+    # Mount path /var/data, 1 GB), apoi pune DB_FILE = /var/data/platforma.db. Pe planul gratuit datele se pierd
+    # la fiecare publicare. (Nu schimbăm planul de aici, ca să nu pornească o plată fără să știi.)
     plan: free
     branch: platforma
     buildCommand: npm ci
@@ -20,4 +23,12 @@ services:
       - key: ADMIN_EMAIL
         sync: false
       - key: ADMIN_PASSWORD
+        sync: false
+      # emailurile (parolă uitată, invitații, rezumate pentru părinți), prin Brevo: cheia se pune doar în Render
+      - key: BREVO_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+      # adresa platformei, pentru linkurile din emailuri (de ex. https://jocuri.dscs.ro)
+      - key: PUBLIC_URL
         sync: false

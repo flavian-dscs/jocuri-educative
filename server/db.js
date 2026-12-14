@@ -643,6 +643,19 @@ function open(file = DB_FILE) {
   const hr = coloane('homework_results');
   if (!hr.includes('choices')) db.exec('ALTER TABLE homework_results ADD COLUMN choices TEXT');
   if (!hr.includes('feedback')) db.exec('ALTER TABLE homework_results ADD COLUMN feedback TEXT');
+  // Linkurile din emailuri pentru parola uitată și invitații (păstrăm doar amprenta SHA-256 a codului).
+  db.exec(`CREATE TABLE IF NOT EXISTS reset_tokens (
+    token_hash TEXT PRIMARY KEY,
+    tip        TEXT NOT NULL CHECK (tip IN ('profesor','parinte')),
+    cont_id    INTEGER NOT NULL,
+    motiv      TEXT NOT NULL DEFAULT 'resetare',
+    expires_at TEXT NOT NULL,
+    folosit_la TEXT,
+    created_at TEXT NOT NULL DEFAULT (datetime('now'))
+  )`);
+  // acordul cu Termenii și Politica de confidențialitate (data la care a fost dat)
+  if (!coloane('parents').includes('acord_la')) db.exec('ALTER TABLE parents ADD COLUMN acord_la TEXT');
+  if (!coloane('users').includes('acord_la')) db.exec('ALTER TABLE users ADD COLUMN acord_la TEXT');
   return db;
 }
 

@@ -24,7 +24,7 @@ test('magazinul meu', async () => {
   };
   process.env.ZI_AZI = '2027-03-03';
   try {
-    await p('POST', '/inscriere', { email: 'm@ex.ro', password: 'parola123' });
+    await p('POST', '/inscriere', { email: 'm@ex.ro', password: 'parola123', acord: true });
     const ana = (await p('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
     let d = (await p('GET', `/copii/${ana.id}/magazin`)).body;
     assert.equal(d.tema, 'cofetarie');

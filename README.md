@@ -388,3 +388,16 @@ diplome, pentru orice motiv, unui copil sau toată clasa deodată.
 
 ## Emoji pe ecrane vechi
 Pe ecranele care nu au emoji-urile noi, `public/js/emoji-rezerva.js` le înlocuiește cu imaginile din `public/img/emoji/` (Twemoji, © Twitter/X și colaboratorii, licență CC-BY 4.0, https://github.com/jdecked/twemoji).
+
+## Lansare: conturi, emailuri și date personale
+
+- **Pregătire lansare** (meniul administratorului platformei): verifică discul permanent, copiile de siguranță,
+  emailurile, `PUBLIC_URL`, `SEED_DEMO`, `COOKIE_SECURE`; descarcă o copie a bazei de date; trimite un email de test.
+- **Am uitat parola** (profesori și părinți): link pe email, valabil o oră, folosibil o singură dată
+  (în baza de date se păstrează doar amprenta SHA-256). Fără Brevo configurat, profesorii cer resetarea directorului.
+- **Invitații**: când adaugi un profesor, un director sau un administrator nou, primește pe email un link
+  pentru alegerea parolei (7 zile). Parola temporară rămâne afișată ca rezervă.
+- **Termeni și Confidențialitate**: `/termeni` și `/confidentialitate`. Datele firmei se completează o singură dată,
+  în `public/legal/operator.js`. Acordul se cere la înscrierea părintelui și la prima intrare a profesorului (`acord_la`).
+- **Ștergerea contului** de părinte: Zona părintelui → Contul → Șterge contul (șterge și copiii creați acasă).
+- Mesajele din chat mai vechi de 12 luni se șterg automat (cu excepția celor raportate, încă neverificate).

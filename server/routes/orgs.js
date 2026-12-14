@@ -100,7 +100,7 @@ router.get('/:orgId/members', (req, res) => {
   });
 });
 
-router.post('/:orgId/members', (req, res) => {
+router.post('/:orgId/members', async (req, res) => {
   const org = getOrg(req.params.orgId);
   requireOrgAdmin(req.user, org.id);
   const role = oneOf(req.body?.role || 'profesor', 'Rol', ['director', 'profesor']);
@@ -111,7 +111,8 @@ router.post('/:orgId/members', (req, res) => {
     role,
     actorId: req.user.id,
   });
-  res.status(201).json({ member: { id: user.id, name: user.name, email: user.email, role }, tempPassword: pw });
+  const invitatie = pw ? await require('../resetare').invita(req, user, { scoala: org.name, rol: role, deCine: req.user.name }) : false;
+  res.status(201).json({ member: { id: user.id, name: user.name, email: user.email, role }, tempPassword: pw, invitatie });
 });
 
 router.put('/:orgId/members/:userId', (req, res) => {

@@ -21,7 +21,7 @@ test('garderoba: cumpărare, îmbrăcare, restricții', async () => {
     return { status: res.status, body: await res.json() };
   };
   try {
-    await p('POST', '/inscriere', { email: 'g@ex.ro', password: 'parola123' });
+    await p('POST', '/inscriere', { email: 'g@ex.ro', password: 'parola123', acord: true });
     const ana = (await p('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
     let g = (await p('GET', `/copii/${ana.id}/garderoba`)).body;
     assert.equal(g.bani, 0);

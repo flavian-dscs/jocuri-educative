@@ -49,8 +49,22 @@ function copiaZilnica() {
 }
 
 /** Pornește copiile automate: acum (după un minut) și apoi verificăm la fiecare oră. */
+/** Păstrarea datelor (vezi Politica de confidențialitate): ce a trecut de termen se șterge. */
+function curatenie() {
+  const { run } = require('./db');
+  // mesajele din chat mai vechi de 12 luni, în afară de cele raportate și încă neverificate
+  run("DELETE FROM mesaje WHERE created_at < datetime('now', '-365 days') AND id NOT IN (SELECT mesaj_id FROM raportari WHERE stare = 'deschisa')");
+  // linkurile pentru parolă folosite sau expirate
+  run("DELETE FROM reset_tokens WHERE expires_at < ? OR folosit_la < datetime('now', '-1 day')", new Date().toISOString());
+}
+
 function porneste() {
   const fa = () => {
+    try {
+      curatenie();
+    } catch (e) {
+      console.error('[curățenie]', e.message);
+    }
     try {
       copiaZilnica();
     } catch (e) {
@@ -61,4 +75,4 @@ function porneste() {
   setInterval(fa, 60 * 60e3).unref();
 }
 
-module.exports = { copiaza, copiaZilnica, lista, porneste, DIR, ZILE };
+module.exports = { curatenie, copiaza, copiaZilnica, lista, porneste, DIR, ZILE };
