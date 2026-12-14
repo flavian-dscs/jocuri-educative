@@ -287,7 +287,7 @@
             const v = m.vapoare.find((q) => q.cel.includes(k));
             if (!v) {
               m.trase.set(k, 'ratat');
-              ctx.sunet.pas();
+              ctx.sunet.plescait();
               deseneaza();
               jos.append(el('div', { class: 'mesaj-mare' }, `${coord}: apă! 💦`));
               cine = alt(cine);
@@ -296,9 +296,10 @@
             m.trase.set(k, 'lovit');
             v.lovite.add(k);
             lovite[cine]++;
-            ctx.sunet.pac();
             deseneaza();
             const scufundat = v.lovite.size === v.len;
+            ctx.sunet.explozie();
+            if (scufundat) ctx.dupa(900, () => ctx.sunet.scufundat());
             if (scufundat)
               v.cel.forEach((q) => {
                 const [qx, qy] = q.split(',').map(Number);
@@ -312,10 +313,10 @@
             if (m.vapoare.every((q) => q.lovite.size === q.len)) {
               const c2 = cine;
               jos.append(el('div', { class: 'mesaj-mare' }, 'Toate vapoarele scufundate! 🎉'));
-              return ctx.dupa(1500, () => ctx.sfarsit({ winner: c2, scores: scoruri(), mesaj: `${ctx.jucator(c2).nume} a scufundat toată flota! 🚢` }));
+              return ctx.dupa(3400, () => ctx.sfarsit({ winner: c2, scores: scoruri(), mesaj: `${ctx.jucator(c2).nume} a scufundat toată flota! 🚢` }));
             }
             jos.append(el('div', { class: 'mesaj-mare' }, scufundat ? `Ai scufundat ${NUME_VAPOR[v.len]}! 🚢` : `${coord}: lovit! 🔥`));
-            ctx.dupa(1800, () => rand('Ai lovit, mai tragi o dată!'));
+            ctx.dupa(scufundat ? 3400 : 2000, () => rand('Ai lovit, mai tragi o dată!'));
           },
         });
         ctx.zona.classList.add('cu-intrebare');

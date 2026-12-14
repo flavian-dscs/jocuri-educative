@@ -48,11 +48,66 @@
   // ---------- sunet ----------
   let ac = null;
   let sunetPornit = localStorage.getItem('jocuri:sunet') !== '0';
+  // toate sunetele trec printr-un volum general (mai tare) și un compresor, ca să nu „pârâie”
+  let iesire = null;
+  function audio() {
+    ac ??= new AudioContext();
+    if (ac.state === 'suspended') ac.resume();
+    if (!iesire) {
+      const comp = ac.createDynamicsCompressor();
+      comp.threshold.value = -10;
+      comp.ratio.value = 6;
+      iesire = ac.createGain();
+      iesire.gain.value = 1.8;
+      iesire.connect(comp).connect(ac.destination);
+    }
+    return ac;
+  }
+  // zgomot filtrat (bubuituri, explozii, apă)
+  function zgomot(start, len, vol, f1, f2, tip = 'lowpass') {
+    if (!sunetPornit) return;
+    try {
+      const ac = audio();
+      const t = ac.currentTime + start;
+      const buf = ac.createBuffer(1, Math.ceil(ac.sampleRate * len), ac.sampleRate);
+      const d = buf.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+      const src = ac.createBufferSource();
+      src.buffer = buf;
+      const flt = ac.createBiquadFilter();
+      flt.type = tip;
+      flt.frequency.setValueAtTime(f1, t);
+      flt.frequency.exponentialRampToValueAtTime(f2, t + len);
+      const g = ac.createGain();
+      g.gain.setValueAtTime(vol, t);
+      g.gain.exponentialRampToValueAtTime(0.001, t + len);
+      src.connect(flt).connect(g).connect(iesire);
+      src.start(t);
+      src.stop(t + len + 0.02);
+    } catch {}
+  }
+  // ton care alunecă de la o frecvență la alta (tunul „bum”, vaporul care se scufundă)
+  function alunecare(f1, f2, start, len, type = 'sine', vol = 0.3) {
+    if (!sunetPornit) return;
+    try {
+      const ac = audio();
+      const t = ac.currentTime + start;
+      const o = ac.createOscillator();
+      const g = ac.createGain();
+      o.type = type;
+      o.frequency.setValueAtTime(f1, t);
+      o.frequency.exponentialRampToValueAtTime(f2, t + len);
+      g.gain.setValueAtTime(vol, t);
+      g.gain.exponentialRampToValueAtTime(0.001, t + len);
+      o.connect(g).connect(iesire);
+      o.start(t);
+      o.stop(t + len + 0.02);
+    } catch {}
+  }
   function ton(f, start = 0, len = 0.15, type = 'sine', vol = 0.15) {
     if (!sunetPornit) return;
     try {
-      ac ??= new AudioContext();
-      if (ac.state === 'suspended') ac.resume();
+      const ac = audio();
       const t = ac.currentTime + start;
       const o = ac.createOscillator();
       const g = ac.createGain();
@@ -60,7 +115,7 @@
       o.frequency.setValueAtTime(f, t);
       g.gain.setValueAtTime(vol, t);
       g.gain.exponentialRampToValueAtTime(0.001, t + len);
-      o.connect(g).connect(ac.destination);
+      o.connect(g).connect(iesire);
       o.start(t);
       o.stop(t + len + 0.02);
     } catch {}
@@ -73,6 +128,22 @@
     pac: () => (ton(120, 0, 0.12, 'sawtooth', 0.12), ton(80, 0.05, 0.15, 'square', 0.06)),
     start: () => ton(990, 0, 0.35, 'triangle'),
     victorie: () => [523, 659, 784, 1047].forEach((f, i) => ton(f, i * 0.14, 0.3, 'triangle')),
+    // bubuitură de tun: pocnetul, „bum”-ul adânc și ecoul
+    tun: () => (zgomot(0, 0.12, 0.9, 4000, 300), alunecare(160, 38, 0, 0.7, 'sine', 0.9), zgomot(0.02, 1.1, 0.55, 900, 60), alunecare(90, 30, 0.05, 0.9, 'triangle', 0.4)),
+    // lovitură în vapor: tunul, apoi explozia cu trosnet
+    explozie: () => (sunet.tun(), zgomot(0.35, 0.8, 0.7, 2500, 120), zgomot(0.45, 0.25, 0.35, 5000, 1500, 'bandpass'), alunecare(120, 45, 0.35, 0.6, 'sawtooth', 0.25)),
+    // ghiulea în apă: plescăit
+    plescait: () => (sunet.tun(), zgomot(0.45, 0.6, 0.45, 3000, 400, 'bandpass'), alunecare(900, 250, 0.45, 0.25, 'sine', 0.12)),
+    // vaporul se scufundă: sirena care coboară, apa care îl înghite și bulele
+    scufundat: () => {
+      alunecare(520, 70, 0, 2.2, 'sawtooth', 0.32);
+      alunecare(530, 75, 0, 2.2, 'square', 0.08);
+      zgomot(0.3, 2.4, 0.75, 1500, 120);
+      for (let i = 0; i < 12; i++) {
+        const f = 300 + Math.random() * 500;
+        alunecare(f, f * 2.2, 1.2 + i * 0.13 + Math.random() * 0.06, 0.09, 'sine', 0.35);
+      }
+    },
   };
 
   // ---------- tastatură (opțional, pentru cine nu are tablă interactivă) ----------
