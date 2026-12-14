@@ -263,7 +263,7 @@
         c.classList.add('aleasa');
         const [x, y] = k.split(',').map(Number);
         const coord = `${COL[x]}${y + 1}`;
-        ctx.sunet.tic();
+        ctx.sunet.tun(); // bum! tunul trage, apoi vine întrebarea
         const cron = el('i');
         let gata = false;
         const nod = ctx.raspunsuri(ctx.intrebare(cine), {

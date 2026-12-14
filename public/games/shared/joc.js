@@ -55,10 +55,12 @@
     if (ac.state === 'suspended') ac.resume();
     if (!iesire) {
       const comp = ac.createDynamicsCompressor();
-      comp.threshold.value = -10;
-      comp.ratio.value = 6;
+      comp.threshold.value = -8;
+      comp.knee.value = 0;
+      comp.ratio.value = 20;
+      comp.attack.value = 0.001;
       iesire = ac.createGain();
-      iesire.gain.value = 1.8;
+      iesire.gain.value = 2.6;
       iesire.connect(comp).connect(ac.destination);
     }
     return ac;
@@ -131,9 +133,12 @@
     // bubuitură de tun: pocnetul, „bum”-ul adânc și ecoul
     tun: () => (zgomot(0, 0.12, 0.9, 4000, 300), alunecare(160, 38, 0, 0.7, 'sine', 0.9), zgomot(0.02, 1.1, 0.55, 900, 60), alunecare(90, 30, 0.05, 0.9, 'triangle', 0.4)),
     // lovitură în vapor: tunul, apoi explozia cu trosnet
-    explozie: () => (sunet.tun(), zgomot(0.35, 0.8, 0.7, 2500, 120), zgomot(0.45, 0.25, 0.35, 5000, 1500, 'bandpass'), alunecare(120, 45, 0.35, 0.6, 'sawtooth', 0.25)),
+    // ghiuleaua care șuieră prin aer
+    suier: () => alunecare(1500, 450, 0, 0.45, 'sine', 0.18),
+    // lovitură în vapor: șuieratul, apoi explozia (bubuitură adâncă + trosnet)
+    explozie: () => (sunet.suier(), alunecare(150, 35, 0.42, 0.9, 'sine', 0.6), zgomot(0.42, 0.9, 0.5, 2500, 100), zgomot(0.5, 0.3, 0.4, 5000, 1500, 'bandpass'), alunecare(120, 45, 0.45, 0.6, 'sawtooth', 0.25)),
     // ghiulea în apă: plescăit
-    plescait: () => (sunet.tun(), zgomot(0.45, 0.6, 0.45, 3000, 400, 'bandpass'), alunecare(900, 250, 0.45, 0.25, 'sine', 0.12)),
+    plescait: () => (sunet.suier(), zgomot(0.42, 0.7, 0.6, 3000, 400, 'bandpass'), alunecare(900, 250, 0.42, 0.25, 'sine', 0.15), zgomot(0.6, 0.5, 0.25, 1200, 200)),
     // vaporul se scufundă: sirena care coboară, apa care îl înghite și bulele
     scufundat: () => {
       alunecare(520, 70, 0, 2.2, 'sawtooth', 0.32);
