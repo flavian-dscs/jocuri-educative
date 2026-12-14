@@ -721,6 +721,52 @@
     }
   }
 
+  // ---------- întrebarea încape mereu pe ecran ----------
+  // Pe table/display-uri, o întrebare lungă (ex. „Unește…” cu definiții) putea ieși sub marginea de jos.
+  // Dacă nu încape, o micșorăm treptat până se vede toată.
+  function limitaJos(nod) {
+    let b = innerHeight;
+    for (let p = nod.parentElement; p && p !== document.documentElement; p = p.parentElement) {
+      if (/hidden|auto|scroll|clip/.test(getComputedStyle(p).overflowY)) b = Math.min(b, p.getBoundingClientRect().bottom);
+    }
+    return b;
+  }
+  function josContinut(nod) {
+    let b = nod.getBoundingClientRect().bottom;
+    for (const c of nod.querySelectorAll('*')) {
+      const r = c.getBoundingClientRect();
+      if (r.height) b = Math.max(b, r.bottom);
+    }
+    return b;
+  }
+  function potriveste(nod) {
+    if (!nod.isConnected || nod.closest('.ascuns')) return;
+    nod.style.zoom = '';
+    let z = 1;
+    for (let i = 0; i < 10 && josContinut(nod) > limitaJos(nod) - 4 && z > 0.55; i++) {
+      z = Math.round((z - 0.06) * 100) / 100;
+      nod.style.zoom = z;
+    }
+  }
+  let deVerificat = false;
+  function verificaIntrebari() {
+    if (deVerificat) return;
+    deVerificat = true;
+    requestAnimationFrame(() => {
+      deVerificat = false;
+      document.querySelectorAll('.intrebare').forEach(potriveste);
+    });
+  }
+  const pornesteVerificarea = () => {
+    new MutationObserver((lista) => {
+      if (lista.some((m) => m.target.closest?.('.intrebare') || [...m.addedNodes].some((n) => n.nodeType === 1 && (n.matches('.intrebare') || n.querySelector('.intrebare'))))) verificaIntrebari();
+    }).observe(document.body, { childList: true, subtree: true });
+    addEventListener('resize', verificaIntrebari);
+    new MutationObserver(verificaIntrebari).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+  };
+  if (document.body) pornesteVerificarea();
+  else document.addEventListener('DOMContentLoaded', pornesteVerificarea);
+
   /** „al cui”: Jucătorul 1 → Jucătorului 1, altfel „lui Andrei”. */
   const lui = (nume) => (/^Jucătorul \d+$/.test(nume) ? nume.replace('Jucătorul', 'Jucătorului') : `lui ${nume}`);
   window.Joc = { porneste, el, sunet, raspunsuri, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui };
