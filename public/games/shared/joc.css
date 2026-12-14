@@ -155,3 +155,7 @@ html.mare .intrebare .enunt, html.mare .intrebare .vizual, html.mare .intrebare 
 html.mare .varianta, html.mare .pot-a, html.mare .pot-b { zoom: 1.2; }
 html.mare .bara { zoom: 1.1; }
 .intrebare .materie { padding: 0 clamp(32px, 5.5vmin, 50px); }
+/* „Cum se joacă” pliat în lobby, când jocul e pornit din platformă */
+.reguli.pliat { width: min(720px, 100%); }
+.reguli.pliat summary { cursor: pointer; font-weight: 800; font-size: 1.1rem; }
+.reguli.pliat[open] summary { margin-bottom: 8px; }

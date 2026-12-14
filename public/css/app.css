@@ -422,3 +422,21 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .dipl-opt { border: 1px solid var(--border, #e7e1d6); border-radius: 12px; padding: 12px; display: grid; gap: 8px; }
 .dipl-opt h3 { margin: 0; }
 @media (min-width: 901px) { .page-head:has(.joc-cauta) .actions { flex-wrap: nowrap; } }
+
+/* „Ce exersăm azi?”: nivel, sursa întrebărilor, file de materii, bife */
+.alegere-optiuni { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-bottom: 10px; }
+.alegere-optiuni.trei { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.lectii-file { display: flex; flex-wrap: wrap; gap: 2px 4px; border-bottom: 2px solid var(--line); }
+.fila { font: inherit; font-weight: 700; font-size: .92rem; padding: 8px 12px; border: 0; border-bottom: 3px solid transparent; margin-bottom: -2px; background: none; color: var(--muted); cursor: pointer; border-radius: 8px 8px 0 0; }
+.fila:hover { color: var(--ink); background: var(--bg); }
+.fila.activa { color: var(--primary); border-bottom-color: var(--primary); background: var(--info-bg); }
+.fila-nr { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin-left: 6px; padding: 0 5px; border-radius: 99px; background: var(--good, #16a34a); color: #fff; font-size: .75rem; }
+.aviz { background: #fff8e1; border: 1px solid #f5d77a; border-radius: 10px; padding: 8px 12px; font-weight: 700; }
+.grup-bife { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.grup-cap { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.bifa { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 700; font-size: .92rem; padding: 6px 12px 6px 8px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); color: inherit; cursor: pointer; }
+.bifa:hover { border-color: var(--line-strong); }
+.bifa-box { width: 20px; height: 20px; border-radius: 6px; border: 2px solid var(--line-strong); display: grid; place-items: center; font-size: .8rem; font-weight: 900; }
+.bifa.on { border-color: var(--primary); background: var(--info-bg); }
+.bifa.on .bifa-box { background: var(--primary); border-color: var(--primary); color: #fff; }
+.field-ingust { max-width: 420px; }

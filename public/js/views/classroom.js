@@ -547,6 +547,12 @@ export async function playPage({ params }) {
   const err = h('div', { class: 'form-error' });
   const start = async () => {
     err.textContent = '';
+    const lipsa = alegere.eroare?.();
+    if (lipsa) {
+      err.textContent = lipsa;
+      alegere.el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
     const unu = !clasa && mod === 'unu';
     const left = unu ? d.students.filter((s) => s.id === duo.left) : d.students.filter((s) => assign.get(s.id) === 'left');
     const right = unu ? d.students.filter((s) => s.id === duo.right) : d.students.filter((s) => assign.get(s.id) === 'right');

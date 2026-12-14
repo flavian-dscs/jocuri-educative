@@ -1,5 +1,5 @@
 // Înainte de joc: lecția (lecțiile) predată, nivelul și întrebările profesorilor.
-import { h } from '../ui.js';
+import { h, toast } from '../ui.js';
 import { catalogLectii, lectiiPeMaterii } from '../lectii.js';
 import { numeMaterie } from '../materii-nume.js';
 
@@ -25,56 +25,109 @@ const citeste = (k) => {
 };
 
 /**
- * Cardul „Ce exersăm azi?”. Întoarce {el, valori()} — valori() = {nivel, profesor, lectii}.
+ * Cardul „Ce exersăm azi?”. Întoarce {el, valori(), eroare()}.
+ * O singură alegere, în trei pași: nivelul (ușor / normal / avansat), apoi DE UNDE vin întrebările —
+ * „Lecția predată azi” (bifezi lecțiile) SAU „Amestec din materii” (bifezi materiile) —, apoi, opțional,
+ * întrebările profesorilor. Lecțiile și materiile nu se mai aleg pe rând, de două ori.
  * profQuestions: întrebările profesorilor din școală (pentru a arăta câte sunt la clasa asta).
  */
 export function alegereLectii(cls, profQuestions) {
   const grade = cls.grade >= 1 && cls.grade <= 4 ? cls.grade : null;
   const salvat = citeste(cheie(cls.id)) || {};
   const stare = {
-    nivel: salvat.nivel === 'recapitulare' ? 'recapitulare' : 'normal',
+    nivel: ['recapitulare', 'avansat'].includes(salvat.nivel) ? salvat.nivel : 'normal',
     profesor: ['doar', 'fara'].includes(salvat.profesor) ? salvat.profesor : 'amestecat',
     lectii: new Set(Array.isArray(salvat.lectii) ? salvat.lectii : []),
   };
+  stare.sursa = ['lectie', 'materii'].includes(salvat.sursa) ? salvat.sursa : stare.lectii.size ? 'lectie' : 'materii';
   const toate = grade ? MATERII_CLASA[grade] : [];
+  const programa = toate.filter((m) => !eExtra(m));
+  const extra = toate.filter(eExtra);
   const materiiSalvate = (Array.isArray(salvat.materii) ? salvat.materii : []).filter((m) => toate.includes(m));
-  stare.materii = new Set(materiiSalvate.length ? materiiSalvate : toate.filter((m) => !eExtra(m)));
+  stare.materii = new Set(materiiSalvate.length ? materiiSalvate : programa);
   const salveaza = () => localStorage.setItem(cheie(cls.id), JSON.stringify({ ...stare, lectii: [...stare.lectii], materii: [...stare.materii] }));
   const aleClasei = profQuestions.filter((q) => q.grade === grade);
 
   let L = null;
   let materieActiva = null;
-  const rezumat = h('div', { class: 'lectii-rezumat' });
-  const materii = h('div', { class: 'lectii-materii' });
-  const bifeMaterii = h('div');
-  const continut = h('div', { class: 'lectii-lista' });
 
-  const deseneaza = () => {
-    if (!L) return;
+  // ---------- 1. Nivelul ----------
+  const NIVELURI = [
+    ['recapitulare', '🟢 Ușor', 'Cu explicații: mai puține variante, numere mai mici, mai mult timp și explicația răspunsului corect.'],
+    ['normal', '🔵 Normal', 'Întrebări la nivelul clasei.'],
+    ['avansat', '🔴 Avansat', 'Întrebări mai grele, și de la clasa următoare, cu mai puțin timp de gândire.'],
+  ];
+  const nivelBox = h('div', { class: 'alegere-optiuni trei' });
+  const deseneazaNivel = () =>
+    nivelBox.replaceChildren(
+      ...NIVELURI.map(([v, titlu, desc]) =>
+        h('button', { class: `mod-opt ${stare.nivel === v ? 'on' : ''}`, 'aria-pressed': String(stare.nivel === v), onclick: () => ((stare.nivel = v), salveaza(), deseneazaNivel()) }, h('b', {}, titlu), h('span', { class: 'muted small' }, desc)),
+      ),
+    );
+  deseneazaNivel();
+
+  // ---------- 2. De unde vin întrebările ----------
+  const sursaBox = h('div', { class: 'alegere-optiuni' });
+  const panou = h('div');
+  const deseneazaSursa = () => {
+    const n = stare.lectii.size;
+    sursaBox.replaceChildren(
+      h(
+        'button',
+        { class: `mod-opt ${stare.sursa === 'lectie' ? 'on' : ''}`, 'aria-pressed': String(stare.sursa === 'lectie'), onclick: () => ((stare.sursa = 'lectie'), salveaza(), deseneazaSursa()) },
+        h('b', {}, '📖 Lecția predată azi'),
+        h('span', { class: 'muted small' }, n ? `${n === 1 ? '1 lecție bifată' : `${n} lecții bifate`}` : 'Bifezi lecția (sau lecțiile) de azi, ca elevii s-o fixeze.'),
+      ),
+      h(
+        'button',
+        { class: `mod-opt ${stare.sursa === 'materii' ? 'on' : ''}`, 'aria-pressed': String(stare.sursa === 'materii'), onclick: () => ((stare.sursa = 'materii'), salveaza(), deseneazaSursa()) },
+        h('b', {}, '🔀 Amestec din materii'),
+        h('span', { class: 'muted small' }, `Recapitulare din materiile bifate (${stare.materii.size}).`),
+      ),
+    );
+    panou.replaceChildren(stare.sursa === 'lectie' ? panouLectii : panouMaterii);
+    if (stare.sursa === 'lectie') deseneazaLectii();
+    else deseneazaMaterii();
+  };
+
+  // ---------- 2a. Lecțiile: filele materiilor (doar navigare) + lecțiile cu bifă ----------
+  const rezumat = h('div', { class: 'lectii-rezumat' });
+  const file = h('div', { class: 'lectii-file', role: 'tablist', 'aria-label': 'Materia' });
+  const continut = h('div', { class: 'lectii-lista' });
+  const panouLectii = h('div', { class: 'stack' }, rezumat, h('div', { class: 'muted small' }, 'Alege materia de sus, apoi bifează lecția predată:'), file, continut);
+
+  function deseneazaLectii() {
+    if (!L) return rezumat.replaceChildren(h('div', { class: 'muted' }, 'Se încarcă lecțiile…'));
     // lecțiile salvate care nu (mai) există sunt ignorate
     for (const id of [...stare.lectii]) if (!L.gaseste(id) && !aleClasei.some((q) => q.lesson === id)) stare.lectii.delete(id);
     const alese = [...stare.lectii].map((id) => L.gaseste(id)).filter(Boolean);
+    const schimba = () => (salveaza(), deseneazaSursa());
     rezumat.replaceChildren(
       alese.length
         ? h(
             'div',
             {},
-            h('b', {}, alese.length === 1 ? 'Lecția aleasă: ' : `${alese.length} lecții alese: `),
-            alese.map((l) => h('span', { class: 'chip lectie-aleasa', title: 'Apasă ca s-o scoți', onclick: () => (stare.lectii.delete(l.id), salveaza(), deseneaza()) }, `${l.titlu} ✕`)),
-            h('button', { class: 'btn btn-sm btn-ghost', onclick: () => (stare.lectii.clear(), salveaza(), deseneaza()) }, 'Golește'),
-            h('div', { class: 'muted small' }, 'Jocul va folosi doar exercițiile din aceste lecții (și întrebările profesorilor legate de ele).'),
+            h('b', {}, alese.length === 1 ? '✅ Lecția aleasă: ' : `✅ ${alese.length} lecții alese: `),
+            alese.map((l) => h('span', { class: 'chip lectie-aleasa', title: 'Apasă ca s-o scoți', onclick: () => (stare.lectii.delete(l.id), schimba()) }, `${l.titlu} ✕`)),
+            h('button', { class: 'btn btn-sm btn-ghost', onclick: () => (stare.lectii.clear(), schimba()) }, 'Scoate toate'),
           )
-        : h('div', { class: 'muted' }, '👉 Nicio lecție aleasă: jocul amestecă întrebări din materiile bifate mai sus. Sau alege mai jos lecția predată, ca elevii s-o fixeze prin joc.'),
+        : h('div', { class: 'aviz' }, '👉 Bifează mai jos lecția predată azi.'),
     );
     const cuLectii = lectiiPeMaterii(L, grade);
-    // și materiile fără lecții pe capitole apar, ca să se vadă că există în jocuri
     const grupe = toate.map((m) => cuLectii.find((g) => g.subject === m) || { subject: m, nume: numePentru(m, grade), unitati: null });
     for (const g of cuLectii) if (!grupe.includes(g)) grupe.push(g);
     if (!materieActiva || !grupe.some((g) => g.subject === materieActiva)) materieActiva = (alese[0] && L.materieJoc(alese[0].subject)) || grupe[0]?.subject;
-    materii.replaceChildren(
+    file.replaceChildren(
       ...grupe.map((g) => {
         const n = [...(g.unitati?.values() || [])].flat().filter((l) => stare.lectii.has(l.id)).length;
-        return h('button', { class: `btn btn-sm ${g.subject === materieActiva ? 'btn-primary' : ''}`, title: eExtra(g.subject) ? 'Extracurricular' : null, onclick: () => ((materieActiva = g.subject), deseneaza()) }, eExtra(g.subject) ? '🌟 ' : '', g.nume, n ? ` (${n})` : '');
+        const activ = g.subject === materieActiva;
+        return h(
+          'button',
+          { class: `fila ${activ ? 'activa' : ''}`, role: 'tab', 'aria-selected': String(activ), title: eExtra(g.subject) ? 'Extracurricular' : null, onclick: () => ((materieActiva = g.subject), deseneazaLectii()) },
+          eExtra(g.subject) ? '🌟 ' : '',
+          g.nume,
+          n ? h('span', { class: 'fila-nr' }, String(n)) : null,
+        );
       }),
     );
     const g = grupe.find((x) => x.subject === materieActiva);
@@ -85,8 +138,8 @@ export function alegereLectii(cls, profQuestions) {
               'p',
               { class: 'muted' },
               grade === 3 && ['istorie', 'geografie'].includes(g.subject)
-                ? `${g.nume} se studiază după programă din clasa a IV-a. Jocul are totuși întrebări ușoare de ${g.nume.toLowerCase()}, dacă e bifată la „Materii în joc”.`
-                : `Pentru ${g.nume} nu avem încă lecțiile din programă împărțite pe capitole. Jocul pune întrebări din toată materia, dacă ${g.nume} e bifată la „Materii în joc”.`,
+                ? `${g.nume} se studiază după programă din clasa a IV-a. Pentru întrebări ușoare de ${g.nume.toLowerCase()}, alege „Amestec din materii”.`
+                : `Pentru ${g.nume} nu avem încă lecții împărțite pe capitole. Alege „Amestec din materii” și bifează ${g.nume}.`,
             ),
           ]
         : g
@@ -100,11 +153,7 @@ export function alegereLectii(cls, profQuestions) {
                 return h(
                   'label',
                   { class: `lectie-opt ${stare.lectii.has(l.id) ? 'on' : ''}` },
-                  h('input', {
-                    type: 'checkbox',
-                    checked: stare.lectii.has(l.id),
-                    onchange: (e) => (e.target.checked ? stare.lectii.add(l.id) : stare.lectii.delete(l.id), salveaza(), deseneaza()),
-                  }),
+                  h('input', { type: 'checkbox', checked: stare.lectii.has(l.id), onchange: (e) => (e.target.checked ? stare.lectii.add(l.id) : stare.lectii.delete(l.id), schimba()) }),
                   h('span', {}, l.titlu),
                   nProf ? h('span', { class: 'badge info' }, `+${nProf} ale profesorilor`) : null,
                 );
@@ -113,38 +162,66 @@ export function alegereLectii(cls, profQuestions) {
           )
         : [h('p', { class: 'muted' }, 'Nu avem încă lecții pentru această clasă.')]),
     );
-  };
+  }
 
-  const buton = (m) =>
-        h(
-          'button',
-          {
-            class: `btn btn-sm ${stare.materii.has(m) ? 'btn-primary' : ''}`,
-            'aria-pressed': String(stare.materii.has(m)),
-            onclick: () => {
-              if (stare.materii.has(m)) {
-                if (stare.materii.size > 1) stare.materii.delete(m);
-              } else stare.materii.add(m);
-              salveaza();
-              deseneazaBife();
-            },
+  // ---------- 2b. Materiile: bife + „toate” dintr-un singur click ----------
+  const panouMaterii = h('div', { class: 'stack' });
+  function deseneazaMaterii() {
+    const schimba = () => (salveaza(), deseneazaSursa());
+    const bifa = (m) =>
+      h(
+        'button',
+        {
+          class: `bifa ${stare.materii.has(m) ? 'on' : ''}`,
+          'aria-pressed': String(stare.materii.has(m)),
+          onclick: () => {
+            if (stare.materii.has(m)) {
+              if (stare.materii.size > 1) stare.materii.delete(m);
+              else return toast('Lasă cel puțin o materie bifată.');
+            } else stare.materii.add(m);
+            schimba();
           },
-          stare.materii.has(m) ? '✓ ' : '',
-          numePentru(m, grade),
-        );
-  const deseneazaBife = () =>
-    bifeMaterii.replaceChildren(
+        },
+        h('span', { class: 'bifa-box', 'aria-hidden': 'true' }, stare.materii.has(m) ? '✓' : ''),
+        numePentru(m, grade),
+      );
+    const toateBifate = (lista) => lista.every((m) => stare.materii.has(m));
+    const comuta = (lista) => {
+      if (toateBifate(lista)) {
+        const ramase = [...stare.materii].filter((m) => !lista.includes(m));
+        if (!ramase.length) return toast('Lasă cel puțin o materie bifată.');
+        stare.materii = new Set(ramase);
+      } else lista.forEach((m) => stare.materii.add(m));
+      schimba();
+    };
+    panouMaterii.replaceChildren(
       h(
         'div',
-        { class: 'lectii-materii' },
-        ...toate.filter((m) => !eExtra(m)).map(buton),
-        h('button', { class: 'btn btn-sm btn-ghost', onclick: () => ((stare.materii = new Set(toate.filter((m) => !eExtra(m)))), salveaza(), deseneazaBife()) }, 'Toate din programă'),
+        { class: 'grup-bife' },
+        h('div', { class: 'grup-cap' }, h('b', {}, '📘 Din programă'), h('button', { class: 'btn btn-sm', onclick: () => comuta(programa) }, toateBifate(programa) ? '✕ Debifează toate' : '✓ Bifează toate')),
+        h('div', { class: 'lectii-materii' }, ...programa.map(bifa)),
       ),
-      h('div', { class: 'lectii-materii', style: { marginTop: '6px', alignItems: 'center' } }, h('span', { class: 'muted small', style: { fontWeight: 800 } }, '🌟 Extracurricular:'), ...toate.filter(eExtra).map(buton)),
+      ...(extra.length
+        ? [h(
+            'div',
+            { class: 'grup-bife' },
+            h('div', { class: 'grup-cap' }, h('b', {}, '🌟 Extracurricular'), h('button', { class: 'btn btn-sm', onclick: () => comuta(extra) }, toateBifate(extra) ? '✕ Debifează toate' : '✓ Bifează toate')),
+            h('div', { class: 'lectii-materii' }, ...extra.map(bifa)),
+          )]
+        : []),
     );
-  deseneazaBife();
+  }
 
-  const sel = (valoare, optiuni, onchange) => h('select', { onchange: (e) => (onchange(e.target.value), salveaza()) }, optiuni.map(([v, t]) => h('option', { value: v, selected: v === valoare }, t)));
+  // ---------- 3. Întrebările profesorilor ----------
+  const selProf = h(
+    'select',
+    { onchange: (e) => ((stare.profesor = e.target.value), salveaza()) },
+    [
+      ['amestecat', 'Amestecate cu ale jocului'],
+      ['doar', 'Doar întrebările profesorilor'],
+      ['fara', 'Fără întrebările profesorilor'],
+    ].map(([v, t]) => h('option', { value: v, selected: v === stare.profesor }, t)),
+  );
 
   const el = h(
     'section',
@@ -153,49 +230,30 @@ export function alegereLectii(cls, profQuestions) {
     h(
       'div',
       { class: 'stack' },
-      h(
-        'div',
-        { class: 'field-row' },
-        h(
-          'label',
-          { class: 'field' },
-          h('span', {}, 'Nivel'),
-          sel(stare.nivel, [['normal', 'Normal'], ['recapitulare', 'Recapitulare (mai ușor, cu explicații)']], (v) => (stare.nivel = v)),
-          h('small', { class: 'muted' }, 'La recapitulare: mai puține variante, numere mai mici, mai mult timp și explicația răspunsului corect.'),
-        ),
-        h(
-          'label',
-          { class: 'field' },
-          h('span', {}, `Întrebările profesorilor${grade ? ` (${aleClasei.length} pentru clasa a ${['', 'I', 'II-a', 'III-a', 'IV-a'][grade]})` : ''}`),
-          sel(
-            stare.profesor,
-            [
-              ['amestecat', 'Amestecate cu ale jocului'],
-              ['doar', 'Doar întrebările profesorilor'],
-              ['fara', 'Fără întrebările profesorilor'],
-            ],
-            (v) => (stare.profesor = v),
-          ),
-        ),
-      ),
+      h('div', { class: 'field' }, h('span', {}, '1. Nivelul'), nivelBox),
       grade
-        ? h(
-            'div',
-            { class: 'stack' },
-            h('div', { class: 'field' }, h('span', {}, 'Materii în joc (când nu alegi o lecție anume)'), bifeMaterii),
-            h('div', { class: 'field' }, h('span', {}, 'Lecția predată (opțional)'), rezumat, materii, continut),
-          )
+        ? h('div', { class: 'field' }, h('span', {}, '2. Din ce punem întrebări?'), sursaBox, panou)
         : h('p', { class: 'muted' }, 'Lecțiile din programă sunt disponibile pentru clasele I–IV.'),
+      h(
+        'label',
+        { class: 'field field-ingust' },
+        h('span', {}, `3. Întrebările profesorilor${grade ? ` (${aleClasei.length} pentru clasa a ${['', 'I', 'II-a', 'III-a', 'IV-a'][grade]})` : ''}`),
+        selProf,
+      ),
     ),
   );
 
-  if (grade)
+  if (grade) {
+    deseneazaSursa();
     catalogLectii()
-      .then((cat) => ((L = cat), deseneaza()))
+      .then((cat) => ((L = cat), stare.sursa === 'lectie' && deseneazaLectii()))
       .catch((ex) => rezumat.replaceChildren(h('div', { class: 'form-error' }, ex.message)));
+  }
 
   return {
     el,
-    valori: () => ({ nivel: stare.nivel, profesor: stare.profesor, lectii: grade ? [...stare.lectii] : [], materii: [...stare.materii] }),
+    valori: () => ({ nivel: stare.nivel, profesor: stare.profesor, lectii: grade && stare.sursa === 'lectie' ? [...stare.lectii] : [], materii: [...stare.materii] }),
+    /** Mesaj dacă alegerea nu e completă (de ex. „Lecția predată” fără nicio lecție bifată). */
+    eroare: () => (grade && stare.sursa === 'lectie' && !stare.lectii.size ? 'Bifează lecția predată azi sau alege „🔀 Amestec din materii”.' : ''),
   };
 }

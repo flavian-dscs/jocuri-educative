@@ -505,6 +505,30 @@
       );
     }
 
+    // ---- pornit din platformă: clasa, materiile / lecția și nivelul sunt deja alese acolo ----
+    const dinPlatforma = location.hash === '#platforma';
+    const NIVEL = { recapitulare: 'Ușor (cu explicații)', normal: 'Normal', avansat: 'Avansat' };
+    function descriereAlegere() {
+      const c = MAT.config?.() || {};
+      const LC = window.JOCURI_LECTII;
+      const lectii = (c.lectii || []).map((id) => LC?.gaseste?.(id)?.titlu).filter(Boolean);
+      const ce = lectii.length ? `${lectii.length === 1 ? 'Lecția' : 'Lecțiile'}: ${lectii.join(', ')}` : setari.subjects.map((s) => numeMat(s, setari.grade)).join(', ');
+      return `${CLASE[setari.grade]} · ${ce} · Nivel: ${NIVEL[c.nivel] || 'Normal'}`;
+    }
+    const reguliPliate = () => el('details', { class: 'card reguli pliat' }, el('summary', {}, '📖 Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r))));
+    function ecranGata() {
+      arata(
+        bara(el('button', { class: 'btn-mic', onclick: ecranSetari }, '⚙ Setări')),
+        el(
+          'main',
+          { class: 'setari' },
+          el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('p', {}, descriereAlegere())),
+          el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r)))),
+          el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Începe jocul'),
+        ),
+      );
+    }
+
     // ---- cine urmează ----
     function ecranLobby() {
       const alegere = (side) => {
@@ -529,7 +553,8 @@
         el(
           'main',
           { class: 'lobby' },
-          el('p', { class: 'muted' }, `${CLASE[setari.grade]} · ${setari.subjects.map((s) => numeMat(s, setari.grade)).join(', ')}`),
+          el('p', { class: 'muted' }, descriereAlegere()),
+          dinPlatforma ? reguliPliate() : null,
           el('div', { class: 'fata-in-fata' }, alegere('left'), el('div', { class: 'vs' }, '🆚'), alegere('right')),
           el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Pornește duelul'),
           istoric.length
@@ -551,7 +576,8 @@
       const comun = Q.pentru(setari.grade, setari.subjects);
       const zona = el('main', { class: `meci ${joc.ecran === 'comun' ? 'comun' : 'impartit'}` });
       // la recapitulare, elevii au mai mult timp de gândire și de citit explicațiile
-      const factor = MAT.config?.().nivel === 'recapitulare' ? 1.5 : 1;
+      // la avansat, puțin mai puțin timp
+      const factor = { recapitulare: 1.5, avansat: 0.8 }[MAT.config?.().nivel] || 1;
       let terminat = false;
       // jurnalul răspunsurilor (pentru raportul învățătorului) și întrebările greșite care revin
       const jurnal = { left: [], right: [], clasa: [] };
@@ -673,7 +699,9 @@
       if (w !== 'egal') confetti(overlay);
     }
 
-    ecranSetari();
+    if (!dinPlatforma) ecranSetari();
+    else if (joc.mod === 'clasa') ecranGata();
+    else ecranLobby();
   }
 
   function confetti(parinte) {

@@ -614,7 +614,7 @@
     return '';
   }
 
-  // ---------- Întrebările profesorilor și nivelul (normal / recapitulare) ----------
+  // ---------- Întrebările profesorilor și nivelul (ușor = „recapitulare” / normal / avansat) ----------
   // Platforma le pune în localStorage înainte să pornească jocul:
   //   jocuri:intrebari-profesor = {items: [...]}, jocuri:mod-intrebari = {nivel, profesor}
   const citeste = (k) => {
@@ -627,7 +627,7 @@
   function config() {
     const c = citeste('jocuri:mod-intrebari') || {};
     return {
-      nivel: c.nivel === 'recapitulare' ? 'recapitulare' : 'normal',
+      nivel: c.nivel === 'recapitulare' || c.nivel === 'usor' ? 'recapitulare' : c.nivel === 'avansat' ? 'avansat' : 'normal',
       profesor: ['doar', 'fara'].includes(c.profesor) ? c.profesor : 'amestecat',
       lectii: Array.isArray(c.lectii) ? c.lectii.filter((x) => typeof x === 'string') : [],
     };
@@ -720,7 +720,7 @@
           // întrebările profesorului apar proporțional cu numărul lor (cel puțin una din patru)
           const pondere = l ? Math.max(0.25, ale.length / (ale.length + (l.items ? l.items.length : 10))) : 1;
           if (aleProf && (!l || !proprii || rng() < pondere)) return { ...exercitiuProfesor(pick(rng, ale), rng), lectie: id };
-          return LC.exercitiu(l, rng, recap);
+          return LC.exercitiu(l, rng, recap, c.nivel === 'avansat');
         },
       });
     }
@@ -733,8 +733,10 @@
     const lectii = generatoareLectii(c);
     if (lectii.length) return lectii;
     const recap = c.nivel === 'recapitulare';
+    const avans = c.nivel === 'avansat';
     const prof = lista.filter((g) => g.prof && subjects.includes(g.subject) && g.grades.includes(grade));
-    const proprii = lista.filter((g) => !g.prof && subjects.includes(g.subject) && (g.grades.includes(grade) || (recap && g.grades.includes(grade - 1))));
+    // la avansat intră și întrebările clasei următoare (pentru clasa a IV-a rămân cele de a IV-a, generate mai greu)
+    const proprii = lista.filter((g) => !g.prof && subjects.includes(g.subject) && (g.grades.includes(grade) || (recap && g.grades.includes(grade - 1)) || (avans && g.grades.includes(grade + 1))));
     if (c.profesor === 'doar' && prof.length) return prof;
     if (c.profesor === 'fara') return proprii;
     // amestecate: întrebările profesorului apar cam la fel de des ca toate celelalte din materia lor
@@ -745,10 +747,12 @@
     }
     return out;
   }
-  /** La recapitulare, exercițiile jocului se generează ca pentru clasa anterioară. */
+  /** Ușor: exercițiile se generează ca pentru clasa anterioară; avansat: ca pentru clasa următoare (unde există). */
   function clasaPentru(gen, grade) {
-    if (gen.prof || gen.lectie || config().nivel !== 'recapitulare') return grade;
-    return gen.grades.includes(grade - 1) ? grade - 1 : grade;
+    const nivel = config().nivel;
+    if (gen.prof || gen.lectie || nivel === 'normal') return grade;
+    const alta = nivel === 'recapitulare' ? grade - 1 : grade + 1;
+    return gen.grades.includes(alta) ? alta : grade;
   }
 
   // ---------- Memoria anti-repetare (comună tuturor jocurilor, păstrată între jocuri) ----------

@@ -133,15 +133,19 @@
 
   const u = { pick, shuffle, range, num, de, exercitiu, aproape, exercitiuPiese };
 
-  /** Un exercițiu din lecție. La recapitulare: numere mai mici și mai puține variante. */
-  function exercitiuDin(l, rng = Math.random, recap = false) {
+  /**
+   * Un exercițiu din lecție. La recapitulare (ușor): numere mai mici și mai puține variante.
+   * La avansat: mai des exerciții din banca mare, generate pentru clasa următoare (unde se poate).
+   */
+  function exercitiuDin(l, rng = Math.random, recap = false, avans = false) {
     const materie = MATERIE_JOC[l.subject] || l.subject;
     let ex;
     const legate = window.JOCURI_BANCA ? window.JOCURI_BANCA.pentruLectie(l.id) : [];
-    if (!l.gen && legate.length && rng() < 0.7) {
+    if (!l.gen && legate.length && rng() < (avans ? 0.85 : 0.7)) {
       const g = legate[Math.floor(rng() * legate.length)];
-      // clasa lecției, sau cea mai apropiată pentru care merge generatorul
-      const clasa = g.grades.includes(l.grade) ? l.grade : g.grades.reduce((a, b) => (Math.abs(b - l.grade) < Math.abs(a - l.grade) ? b : a));
+      // clasa lecției (la avansat, cea următoare, dacă merge), sau cea mai apropiată pentru care merge generatorul
+      const tinta = avans && g.grades.includes(l.grade + 1) ? l.grade + 1 : l.grade;
+      const clasa = g.grades.includes(tinta) ? tinta : g.grades.reduce((a, b) => (Math.abs(b - tinta) < Math.abs(a - tinta) ? b : a));
       ex = g.generate(clasa, rng);
       if (recap && ex.choices.length > 3) {
         const corect = ex.choices[ex.correctIndex];
