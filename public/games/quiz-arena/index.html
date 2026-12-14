@@ -77,6 +77,7 @@
         runda++;
         // până la capăt: ${RUNDE} runde; pe timp: câte runde încap
         if (!ctx.durata && runda > RUNDE) return final();
+        ctx.sunet.gong();
         for (const s of Object.values(S)) s.runda.textContent = ctx.durata ? `Runda ${runda}` : `Runda ${runda} / ${RUNDE}`;
         const ex = ctx.intrebare('left');
         const exe = { left: ex, right: { ...ex, choices: ex.choices && [...ex.choices] } };
@@ -101,7 +102,7 @@
               if (corect) {
                 s.corecte++;
                 p = primul ? 50 : 100 + Math.round(50 * Math.max(0, 1 - (Date.now() - start) / durata));
-                if (!primul) primul = side;
+                if (!primul) (primul = side, ctx.sunet.clopotel(1568)); // primul care răspunde: „ding!” de concurs
                 ctx.sunet.ok();
               } else ctx.sunet.gresit();
               s.puncte += p;

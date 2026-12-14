@@ -189,10 +189,12 @@
           ghicite.add(l);
           puncte[cine]++;
           butoane[l].classList.add('da');
+          ctx.sunet.pop();
           ctx.sunet.ok();
           deseneazaCuvant(l);
           if ([...w.cuvant].every((x) => ghicite.has(x))) {
             puncte[cine] += BONUS;
+            ctx.sunet.fanfaraMica();
             centru.append(el('div', { class: 'mesaj-mare' }, `${ctx.jucator(cine).nume} a ghicit cuvântul! +${BONUS} 🎉`));
             return terminaCuvant();
           }
@@ -201,8 +203,10 @@
           greseli++;
           butoane[l].classList.add('nu');
           ctx.sunet.gresit();
+          ctx.sunet.creion(); // se mai desenează o bucată
           desen.querySelectorAll('.p')[greseli - 1]?.classList.add('vizibil');
           if (greseli >= GRESELI) {
+            ctx.sunet.trist();
             deseneazaCuvant(null, true);
             centru.append(el('div', { class: 'mesaj-mare' }, `Cuvântul era ${w.cuvant}`));
             return terminaCuvant();

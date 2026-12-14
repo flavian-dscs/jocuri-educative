@@ -84,6 +84,7 @@
       function probaNoua() {
         proba++;
         if (proba >= PROBE.length) return final();
+        ctx.sunet.fluier(); // start la probă
         for (const s of Object.values(S)) s.start(PROBE[proba]);
       }
       function verifica() {
@@ -180,13 +181,14 @@
             onRaspuns(corect) {
               if (t !== jeton || s.gata) return;
               cronometru(0);
-              if (corect) (s.corecte++, ctx.sunet.ok());
-              else ctx.sunet.gresit();
+              if (corect) (s.corecte++, ctx.sunet[{ sprint: 'pasi', saritura: 'salt', sulita: 'swoosh' }[p.id]](), p.id === 'sulita' || ctx.sunet.ok());
+              else p.id === 'saritura' ? (ctx.sunet.aterizare(), ctx.sunet.gresit()) : ctx.sunet.gresit();
               if (p.id === 'sprint') {
                 if (corect) pasi++;
                 deseneaza();
                 if (pasi >= SPRINT) {
                   // primul sosit; celălalt e oprit și ia locul doi
+                  ctx.sunet.fluier(0.9);
                   termina(1, '🏁 Ai trecut linia de sosire!');
                   const o = S[celalalt(side)];
                   if (!o.gata) o.opreste(2, '🏁 Adversarul a sosit primul.');

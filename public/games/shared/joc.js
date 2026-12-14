@@ -89,7 +89,8 @@
     } catch {}
   }
   // ton care alunecă de la o frecvență la alta (tunul „bum”, vaporul care se scufundă)
-  function alunecare(f1, f2, start, len, type = 'sine', vol = 0.3) {
+  // opțional: filtru (Hz, pentru sunete mai „moi”, ca o voce sau o trompetă) și vibrato [viteză Hz, adâncime Hz] (fluier, rață)
+  function alunecare(f1, f2, start, len, type = 'sine', vol = 0.3, filtru = 0, vibrato = null) {
     if (!sunetPornit) return;
     try {
       const ac = audio();
@@ -98,10 +99,27 @@
       const g = ac.createGain();
       o.type = type;
       o.frequency.setValueAtTime(f1, t);
-      o.frequency.exponentialRampToValueAtTime(f2, t + len);
-      g.gain.setValueAtTime(vol, t);
+      if (f2 !== f1) o.frequency.exponentialRampToValueAtTime(f2, t + len);
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(vol, t + Math.min(0.012, len / 4));
       g.gain.exponentialRampToValueAtTime(0.001, t + len);
-      o.connect(g).connect(iesire);
+      if (vibrato) {
+        const lfo = ac.createOscillator();
+        const lg = ac.createGain();
+        lfo.frequency.value = vibrato[0];
+        lg.gain.value = vibrato[1];
+        lfo.connect(lg).connect(o.frequency);
+        lfo.start(t);
+        lfo.stop(t + len + 0.02);
+      }
+      let nod = o;
+      if (filtru) {
+        const f = ac.createBiquadFilter();
+        f.type = 'lowpass';
+        f.frequency.value = filtru;
+        nod = o.connect(f);
+      }
+      nod.connect(g).connect(iesire);
       o.start(t);
       o.stop(t + len + 0.02);
     } catch {}
@@ -123,18 +141,61 @@
     } catch {}
   }
   const sunet = {
-    ok: () => (ton(660, 0, 0.12, 'triangle'), ton(880, 0.1, 0.2, 'triangle')),
-    gresit: () => ton(170, 0, 0.3, 'square', 0.07),
-    tic: () => ton(1000, 0, 0.05, 'sine', 0.05),
-    pas: () => ton(520, 0, 0.08, 'triangle', 0.1),
+    // corect: „ding-ding” cu o sclipire
+    ok: () => (ton(660, 0, 0.12, 'triangle', 0.2), ton(880, 0.1, 0.22, 'triangle', 0.2), ton(1760, 0.16, 0.12, 'sine', 0.06), ton(2637, 0.22, 0.15, 'sine', 0.05)),
+    // greșit: „bonk-uaa” de desen animat (scurt, nu sperie)
+    gresit: () => (alunecare(330, 300, 0, 0.2, 'sawtooth', 0.16, 1400), alunecare(280, 190, 0.2, 0.42, 'sawtooth', 0.16, 1100, [6, 6])),
+    pas: () => alunecare(520, 520, 0, 0.1, 'triangle', 0.3),
     pac: () => (ton(120, 0, 0.12, 'sawtooth', 0.12), ton(80, 0.05, 0.15, 'square', 0.06)),
     start: () => ton(990, 0, 0.35, 'triangle'),
-    victorie: () => [523, 659, 784, 1047].forEach((f, i) => ton(f, i * 0.14, 0.3, 'triangle')),
+    victorie: () => (sunet.fanfara(), sunet.aplauze(0.7)),
+    // ---- sunete tematice pentru jocuri ----
+    fanfara: () => [[523, 0, 0.14], [659, 0.14, 0.14], [784, 0.28, 0.14], [1047, 0.42, 0.3], [784, 0.74, 0.14], [1047, 0.88, 0.6]].forEach(([f, t, l]) => (alunecare(f, f, t, l, 'sawtooth', 0.12, 2400, [5, 4]), ton(f / 2, t, l, 'triangle', 0.14))),
+    aplauze: (start = 0, cat = 1.8) => { for (let i = 0; i < 70 * cat / 1.8; i++) zgomot(start + Math.random() * cat, 0.03 + Math.random() * 0.04, 0.25 + Math.random() * 0.25, 2600 + Math.random() * 1500, 1200, 'bandpass'); },
+    // pierdere: trombonul trist „uaa-uaa-uaa-uaaa”
+    trist: () => [[311, 0, 0.35], [294, 0.4, 0.35], [277, 0.8, 0.35], [262, 1.2, 0.9]].forEach(([f, t, l], i) => alunecare(f, i === 3 ? f * 0.94 : f, t, l, 'sawtooth', 0.17, 1000, i === 3 ? [5, 7] : null)),
+    pop: () => alunecare(380, 950, 0, 0.1, 'sine', 0.8),
+    boing: () => (alunecare(140, 520, 0, 0.32, 'sine', 0.4, 0, [18, 30]), alunecare(280, 1040, 0, 0.32, 'triangle', 0.08)),
+    salt: () => alunecare(260, 880, 0, 0.2, 'triangle', 0.6),
+    aterizare: () => (zgomot(0, 0.12, 0.5, 900, 150), alunecare(120, 60, 0, 0.12, 'sine', 0.4)),
+    zar: () => { for (let i = 0; i < 9; i++) zgomot(i * 0.055 + Math.random() * 0.02, 0.04, 0.45, 3500, 1800, 'bandpass'); ton(220, 0.52, 0.08, 'square', 0.1); },
+    clopotel: (f = 1320) => [[1, 0.25, 1.4], [2.76, 0.1, 0.9], [5.4, 0.05, 0.5]].forEach(([k, v, l]) => ton(f * k, 0, l, 'sine', v)),
+    moneda: () => (ton(988, 0, 0.1, 'square', 0.18), ton(1319, 0.1, 0.45, 'square', 0.18)),
+    comoara: () => [988, 1319, 1568, 1976, 2637].forEach((f, i) => (ton(f, i * 0.07, 0.3, 'square', 0.06), ton(f * 2, i * 0.07 + 0.03, 0.2, 'sine', 0.04))),
+    magie: () => { [1047, 1319, 1568, 2093, 2637, 3136].forEach((f, i) => ton(f, i * 0.05, 0.35, 'sine', 0.12)); for (let i = 0; i < 6; i++) ton(3000 + Math.random() * 2000, 0.25 + i * 0.06, 0.08, 'sine', 0.05); },
+    lacat: () => (zgomot(0, 0.05, 0.6, 5000, 2500, 'bandpass'), ton(1400, 0, 0.04, 'square', 0.1), zgomot(0.12, 0.06, 0.6, 4000, 2000, 'bandpass'), ton(900, 0.12, 0.05, 'square', 0.1)),
+    deschis: () => (sunet.lacat(), sunet.clopotel(1568), ton(2093, 0.25, 0.6, 'sine', 0.12)),
+    fluier: (len = 0.6) => (alunecare(2900, 2900, 0, len, 'sine', 0.22, 0, [28, 220]), zgomot(0, len, 0.08, 6000, 4000, 'bandpass')),
+    ciripit: () => [0, 0.12, 0.24].forEach((t) => alunecare(2200, 3800, t, 0.07, 'sine', 0.18)),
+    quac: (start = 0) => [0, 0.17].forEach((t) => alunecare(620, 470, start + t, 0.14, 'sawtooth', 0.3, 1300, [30, 25])),
+    pusca: () => (zgomot(0, 0.3, 0.9, 7000, 250), alunecare(220, 55, 0, 0.22, 'sine', 0.6)),
+    nom: () => [0, 0.11].forEach((t) => alunecare(520, 180, t, 0.08, 'square', 0.12, 1500)),
+    swoosh: () => zgomot(0, 0.32, 1, 600, 4500, 'bandpass'),
+    creion: () => { for (let i = 0; i < 5; i++) zgomot(i * 0.06, 0.05, 0.35, 4500, 2500, 'bandpass'); },
+    buzzer: () => (alunecare(150, 150, 0, 0.6, 'square', 0.25), alunecare(157, 157, 0, 0.6, 'sawtooth', 0.2)),
+    zgarietura: () => (alunecare(900, 90, 0, 0.4, 'sawtooth', 0.35, 1800), zgomot(0, 0.35, 0.5, 3000, 300, 'bandpass')),
+    melodie: () => [523, 587, 659, 784, 659, 587, 523, 659].forEach((f, i) => (ton(f, i * 0.16, 0.15, 'triangle', 0.14), i % 2 || ton(f / 2, i * 0.16, 0.15, 'sine', 0.1))),
+    tobe: () => { for (let i = 0; i < 10; i++) (alunecare(140, 70, i * 0.07, 0.07, 'sine', 0.35), zgomot(i * 0.07, 0.04, 0.12, 3000, 1500, 'bandpass')); alunecare(120, 50, 0.72, 0.35, 'sine', 0.6); zgomot(0.72, 0.6, 0.4, 7000, 3000, 'highpass'); },
+    tic: () => alunecare(1000, 1000, 0, 0.06, 'sine', 0.15),
+    fanfaraMica: () => [[784, 0, 0.12], [988, 0.12, 0.12], [1175, 0.24, 0.35]].forEach(([f, t, l]) => (alunecare(f, f, t, l, 'sawtooth', 0.1, 2400), ton(f / 2, t, l, 'triangle', 0.12))),
+    pasi: () => [0, 0.13].forEach((t) => (zgomot(t, 0.06, 0.5, 1200, 300), ton(110, t, 0.06, 'sine', 0.3))),
+    aterizareMica: () => (zgomot(0, 0.1, 0.7, 900, 200), alunecare(130, 70, 0, 0.1, 'sine', 0.5)),
+    buf: () => (zgomot(0, 0.18, 0.7, 1500, 120), alunecare(180, 60, 0, 0.18, 'sine', 0.6)),
+    cadere: () => (alunecare(1200, 150, 0, 0.6, 'sine', 0.2), zgomot(0.6, 0.2, 0.6, 1000, 100), alunecare(180, 60, 0.6, 0.18, 'sine', 0.6)),
+    surub: () => { for (let i = 0; i < 4; i++) (zgomot(i * 0.07, 0.04, 0.4, 6000, 3000, 'bandpass'), ton(2200 + i * 150, i * 0.07, 0.03, 'square', 0.05)); ton(1800, 0.32, 0.25, 'triangle', 0.12); },
+    robot: () => [880, 1320, 660, 1760, 990, 1480].forEach((f, i) => ton(f, 0.3 + i * 0.09, 0.08, 'square', 0.09)),
+    tastatura: () => (alunecare(1200, 1200, 0, 0.07, 'square', 0.15), zgomot(0, 0.05, 0.6, 5000, 3000, 'bandpass')),
+    usa: () => (alunecare(180, 260, 0, 0.7, 'sawtooth', 0.1, 900, [9, 30]), zgomot(0.7, 0.15, 0.5, 800, 150), sunet.fanfara(), sunet.aplauze(1.2)),
+    mormait: () => (alunecare(110, 80, 0, 0.6, 'sawtooth', 0.22, 500, [11, 12]), zgomot(0, 0.6, 0.25, 500, 200)),
+    gong: () => [[1, 0.3, 2], [1.48, 0.12, 1.5], [2.1, 0.08, 1]].forEach(([k, v, l]) => alunecare(196 * k, 196 * k * 0.99, 0, l, 'sine', v)),
+    quacTrist: () => alunecare(560, 330, 0.1, 0.4, 'sawtooth', 0.28, 1200, [25, 30]),
+    toba: () => (alunecare(150, 50, 0, 0.12, 'sine', 0.55), zgomot(0, 0.03, 0.2, 2000, 800)),
+    cinel: () => zgomot(0, 0.08, 0.35, 9000, 7000, 'highpass'),
     // bubuitură de tun: pocnetul, „bum”-ul adânc și ecoul
     tun: () => (zgomot(0, 0.12, 0.9, 4000, 300), alunecare(160, 38, 0, 0.7, 'sine', 0.9), zgomot(0.02, 1.1, 0.55, 900, 60), alunecare(90, 30, 0.05, 0.9, 'triangle', 0.4)),
     // lovitură în vapor: tunul, apoi explozia cu trosnet
     // ghiuleaua care șuieră prin aer
-    suier: () => alunecare(1500, 450, 0, 0.45, 'sine', 0.18),
+    suier: () => alunecare(1500, 450, 0, 0.45, 'sine', 0.3),
     // lovitură în vapor: șuieratul, apoi explozia (bubuitură adâncă + trosnet)
     explozie: () => (sunet.suier(), alunecare(150, 35, 0.42, 0.9, 'sine', 0.6), zgomot(0.42, 0.9, 0.5, 2500, 100), zgomot(0.5, 0.3, 0.4, 5000, 1500, 'bandpass'), alunecare(120, 45, 0.45, 0.6, 'sawtooth', 0.25)),
     // ghiulea în apă: plescăit

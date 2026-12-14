@@ -87,13 +87,20 @@
         zona.className = 'meci comun dans';
         scena.replaceChildren(el('div', { class: 'dansatori' }, el('span', {}, '💃'), el('span', {}, '🕺'), el('span', {}, '🪩')), el('div', { class: 'strigat' }, 'Dansați!'), el('div', { class: 'indicatie' }, 'Când se oprește muzica, înghețați!'));
         let k = 0;
-        muzica = ctx.interval(220, () => Joc.ton(MELODIE[k++ % MELODIE.length], 0, 0.18, 'triangle', 0.1));
+        // melodia de dans, cu tobă și bas, ca la o petrecere
+        muzica = ctx.interval(220, () => {
+          const f = MELODIE[k % MELODIE.length];
+          Joc.ton(f, 0, 0.18, 'triangle', 0.16);
+          if (k % 2 === 0) (Joc.sunet.toba(), Joc.ton(f / 4, 0, 0.2, 'sine', 0.22));
+          else Joc.sunet.cinel();
+          k++;
+        });
         ctx.dupa(5000 + Math.random() * 5000, statui);
       }
 
       function statui() {
         opresteMuzica();
-        Joc.sunet.gresit();
+        Joc.sunet.zgarietura(); // muzica se oprește brusc: STATUI!
         zona.className = 'meci comun statui';
         scena.replaceChildren(el('div', { class: 'strigat' }, '🔴 STATUI!'));
         ctx.dupa(1400, intrebare);

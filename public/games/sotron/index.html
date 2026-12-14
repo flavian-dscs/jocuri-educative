@@ -132,7 +132,8 @@
               if (corect) {
                 s.corecte++;
                 s.poz++;
-                ctx.sunet.pas();
+                ctx.sunet.salt();
+                ctx.dupa(170, () => ctx.sunet.aterizareMica());
                 deseneaza();
                 if (s.poz >= CASUTE) {
                   return ctx.sfarsit({
@@ -144,6 +145,7 @@
                 ctx.dupa(500, urmatoarea);
               } else {
                 ctx.sunet.gresit();
+                ctx.sunet.buf();
                 parte.append(el('div', { class: 'mesaj-mare' }, 'Ai călcat pe linie! 😬'));
                 ctx.dupa(2200, urmatoarea);
               }

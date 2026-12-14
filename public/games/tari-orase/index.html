@@ -120,7 +120,7 @@
         catsLitera = cats.filter((c) => CATEGORII[c].lista.some((w) => prima(w) === litera));
         stopDat = false;
         incheiata = false;
-        ctx.sunet.start();
+        ctx.sunet.tobe(); // rafală de tobe: litera nouă!
         for (const s of Object.values(stare)) s.porneste();
         clearTimeout(ceasLitera);
         ceasLitera = ctx.dupa(TIMP_LITERA * 1000, () => incheieLitera('Timpul a expirat!'));
@@ -139,7 +139,8 @@
           stopDat = true;
           stare[side].puncte += BONUS_STOP;
           stare[side].afiseazaPuncte();
-          ctx.sunet.victorie();
+          ctx.sunet.buzzer(); // STOP!
+          ctx.sunet.fluier(0.5);
           if (stare[alt].terminat) return incheieLitera();
           stare[alt].stop(side);
           clearTimeout(ceasLitera);
@@ -189,6 +190,7 @@
                 if (corect) {
                   s.puncte += PUNCTE;
                   s.corecte++;
+                  ctx.sunet.creion();
                   ctx.sunet.ok();
                 } else ctx.sunet.gresit();
                 s.afiseazaPuncte();

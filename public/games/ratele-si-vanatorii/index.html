@@ -110,6 +110,7 @@
           void minge.offsetWidth;
           const ex = ctx.intrebare(side);
           minge.style.transition = `left ${ctx.timp(t, ex)}s linear`;
+          ctx.sunet.swoosh(); // vânătorul aruncă mingea
           minge.style.left = '50%';
           let gata = false;
           const nod = ctx.raspunsuri(ex, {
@@ -121,6 +122,7 @@
                 s.corecte++;
                 anim('fereste');
                 ctx.sunet.ok();
+                ctx.sunet.quac(0.15); // rața s-a ferit, e veselă
                 minge.style.transition = 'left .6s linear, opacity .6s';
                 minge.style.left = dinStanga ? '105%' : '-5%';
                 minge.style.opacity = '0';
@@ -136,7 +138,8 @@
                 ctx.dupa(250, () => {
                   minge.style.opacity = '0';
                   anim('lovita');
-                  ctx.sunet.pac();
+                  ctx.sunet.buf();
+                  ctx.sunet.quacTrist();
                   scena.append(el('div', { class: 'bum' }, '💥'));
                 });
                 deseneaza();

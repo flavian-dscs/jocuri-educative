@@ -142,13 +142,16 @@
             if (corect) {
               p.corecte++;
               ctx.sunet.ok();
+              ctx.sunet.ciripit(); // fazanul e mulțumit
             } else {
               p.litere++;
               ctx.sunet.gresit();
+              ctx.sunet.creion(); // se mai scrie o literă din FAZAN
               centru.append(el('div', { class: 'mesaj-mare' }, `Ai primit „${FAZAN[p.litere - 1]}”!`));
             }
             deseneaza();
             if (p.litere >= FAZAN.length) {
+              ctx.sunet.trist();
               const alt = cine === 'left' ? 'right' : 'left';
               return ctx.dupa(1200, () => ctx.sfarsit({ winner: alt, scores: scoruri(), mesaj: `${j.nume} a ieșit FAZAN! 🦚` }));
             }

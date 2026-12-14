@@ -107,7 +107,10 @@
                 s.corecte++;
                 const pasi = DRUM[s.poz] === '🌀' ? 2 : 1;
                 s.poz = Math.min(FINAL, s.poz + pasi);
-                ctx.sunet.pas();
+                pasi === 2 ? ctx.sunet.magie() : ctx.sunet.pasi();
+                if (DRUM[s.poz] === '🗝️') ctx.sunet.moneda();
+                if (['🐻', '🐉', '🦊'].includes(DRUM[s.poz])) ctx.sunet.mormait();
+                if (s.poz >= FINAL) ctx.sunet.comoara();
                 jurnal.textContent = pasi === 2 ? '🌀 Portalul te-a dus doi pași!' : POVESTE[DRUM[s.poz]] || 'Înainte!';
                 deseneaza();
                 if (s.poz >= FINAL) return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `${j.nume} a găsit comoara! 💎` });
@@ -115,6 +118,7 @@
               } else {
                 ctx.sunet.gresit();
                 if (DRUM[s.poz] === '🕳️' && s.poz > 0) {
+                  ctx.sunet.cadere();
                   s.poz--;
                   jurnal.textContent = '🕳️ Capcană! Ai alunecat un pas înapoi.';
                   deseneaza();

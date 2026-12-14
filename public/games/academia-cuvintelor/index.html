@@ -118,7 +118,7 @@
                 return ctx.dupa(1800, () => r === ronda && urmatoarea());
               }
               s.corecte++;
-              ctx.sunet.pas();
+              ctx.sunet.pop(); // apare o literă
               const l = litere[s.vazute];
               l.textContent = s.cuvant[s.vazute];
               l.classList.add('vazuta');
@@ -132,7 +132,7 @@
               const altul = S[side === 'left' ? 'right' : 'left'];
               altul.arata();
               altul.opreste();
-              ctx.sunet.ok();
+              ctx.sunet.magie(); // cuvânt descoperit
               if (s.gasite >= CUVINTE) return ctx.dupa(900, () => ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `${j.nume} a descoperit ${CUVINTE} cuvinte!` }));
               ctx.zona.append(el('div', { class: 'mesaj-mare' }, `${j.nume}: „${s.cuvant}”! 🎉`));
               ctx.dupa(1800, cuvantNou);

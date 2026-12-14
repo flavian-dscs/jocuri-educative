@@ -186,7 +186,7 @@
         zar.classList.remove('arunca');
         void zar.offsetWidth;
         zar.classList.add('arunca');
-        ctx.sunet.tic();
+        ctx.sunet.zar();
         dreapta.replaceChildren(el('div', { class: 'indemn' }, '🎲 Se aruncă zarul…'));
         ctx.dupa(650, () => {
           zar.textContent = ZAR[n - 1];
@@ -210,7 +210,7 @@
       function muta(k, n) {
         const p = pioni[cine];
         p[k] = p[k] < 0 ? n - 1 : Math.min(DRUM, p[k] + n);
-        ctx.sunet.pas();
+        for (let i = 0; i < Math.min(n, 6); i++) ctx.dupa(i * 140, () => ctx.sunet.pas());
         let mesaj = `Ai dat ${n}.`;
         if (p[k] < DRUM) {
           const unde = loc(cine, p[k]);
@@ -219,7 +219,8 @@
             if (q >= 0 && q < DRUM && loc(o, q) === unde && unde !== START[o]) {
               pioni[o][kk] = -1;
               mesaj = 'L-ai trimis înapoi la start! Nu te supăra, frate! 😄';
-              ctx.sunet.pac();
+              ctx.sunet.boing();
+              ctx.sunet.swoosh(); // pionul zboară înapoi la start
             }
           });
         } else mesaj = `Pionul ${k + 1} a ajuns acasă! 🏠`;

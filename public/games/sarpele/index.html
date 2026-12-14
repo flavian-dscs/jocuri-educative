@@ -190,6 +190,7 @@
               s.puncte++;
               crestere++;
               punctaj.textContent = `⭐ ${s.puncte} / ${TINTA}`;
+              ctx.sunet.nom(); // hap! a mâncat fructul bun
               ctx.sunet.ok();
               parte.append(el('div', { class: 'mesaj-mare' }, 'Corect! 😋'));
               if (s.puncte >= TINTA) {
@@ -201,6 +202,7 @@
               intrebareNoua();
               return;
             }
+            ctx.sunet.nom();
             ctx.sunet.gresit();
             fructe = fructe.filter((q) => q !== f);
             legenda.children[f.i]?.classList.add('mancat');

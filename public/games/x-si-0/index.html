@@ -102,7 +102,7 @@
         if (tabla[i] || tablaEl.classList.contains('asteapta')) return;
         tablaEl.classList.add('asteapta');
         celule[i].classList.add('aleasa');
-        ctx.sunet.tic();
+        ctx.sunet.pop();
         let gata = false;
         const nod = ctx.raspunsuri(ctx.intrebare(cine), {
           taste: ['1', '2', '3', '4'],
@@ -117,10 +117,12 @@
               celule[i].textContent = SEMN[cine];
               celule[i].classList.remove('libera');
               celule[i].classList.add(SEMN[cine], 'pus');
+              ctx.sunet.creion(); // se desenează X sau 0
               ctx.sunet.ok();
               const linie = LINII.find((l) => l.every((k) => tabla[k] === cine));
               if (linie) {
                 linie.forEach((k) => celule[k].classList.add('castig'));
+                ctx.sunet.magie();
                 const c = cine;
                 return ctx.dupa(1300, () => ctx.sfarsit({ winner: c, scores: scoruri(), mesaj: `${ctx.jucator(c).nume} a făcut linia de 3!` }));
               }

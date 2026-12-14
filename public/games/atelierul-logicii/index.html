@@ -184,7 +184,8 @@
                 piese[s.piese].classList.add('montata');
                 s.piese++;
                 progres.textContent = `🔧 ${s.piese} / ${PIESE.length}`;
-                ctx.sunet.pas();
+                ctx.sunet.surub(); // se montează o piesă
+                if (s.piese >= PIESE.length) ctx.sunet.robot();
                 if (s.piese >= PIESE.length) return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Robotul ${Joc.lui(j.nume)} a prins viață! 🤖` });
                 ctx.dupa(700, urmatoarea);
               } else {

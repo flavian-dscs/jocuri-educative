@@ -139,11 +139,12 @@
                 s.corecte++;
                 s.serie++;
                 anim('sare');
-                ctx.sunet.pas();
+                ctx.sunet.boing();
                 if (s.serie >= SARITURI) {
                   s.nivel++;
                   s.serie = 0;
                   ctx.sunet.ok();
+                  ctx.sunet.fanfaraMica();
                   if (s.nivel >= NIVELURI.length) {
                     deseneaza();
                     return ctx.sfarsit({
@@ -159,6 +160,7 @@
               } else {
                 s.serie = 0;
                 anim('cade');
+                ctx.sunet.aterizare();
                 ctx.sunet.gresit();
                 deseneaza();
                 parte.append(el('div', { class: 'mesaj-mare' }, 'Te-ai încurcat în elastic! 🫣'));
