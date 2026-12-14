@@ -90,7 +90,7 @@
     periculos: ['să te joci cu mingea lângă stradă', 'să traversezi printre mașini parcate', 'să alergi peste stradă', 'să traversezi pe roșu', 'să mergi cu căștile în urechi pe zebră', 'să te uiți în telefon când traversezi', 'să traversezi prin curbă', 'să mergi cu bicicleta fără cască', 'să te agăți de mașini cu patinele', 'să cobori din mașină spre stradă', 'să stai în picioare pe bancheta mașinii', 'să deschizi ușa mașinii fără să te uiți', 'să te urci în tren în mers', 'să te joci pe calea ferată', 'să traversezi pe sub bariera coborâtă', 'să mergi pe trotinetă printre mașini', 'să mergi seara pe drum în haine închise la culoare', 'să sari din autobuz înainte să oprească', 'să deranjezi șoferul cât conduce', 'să mergi pe bicicletă cu doi copii pe ea', 'să te ascunzi după o mașină parcată', 'să alergi după minge pe carosabil', 'să mergi pe bordura trotuarului ca pe o sârmă', 'să traversezi când vezi o mașină aproape', 'să ieși dintre tufișuri direct în stradă', 'să faci cu trotineta curse pe trotuarul aglomerat', 'să te așezi pe marginea drumului', 'să scoți mâna pe geamul mașinii', 'să te joci cu ușile autobuzului', 'să stai prea aproape de marginea peronului'],
   }, lectie(R, 'pieton'), { intrebare: (x) => `Este sigur sau periculos ${x}?`, eticheta: (g) => (g === 'sigur' ? 'sigur ✅' : 'periculos ⚠️'), inversa: (g) => (g === 'sigur' ? 'Ce este sigur pe stradă?' : 'Ce este periculos pe stradă?'), visual: '🚸' });
   dubla('ru-transport', R, 'Mijloace de transport', TOATE, {
-    'pe șosea': ['autobuzul', 'tramvaiul pe stradă', 'mașina', 'camionul', 'motocicleta', 'bicicleta', 'microbuzul școlar', 'taxiul'],
+    'pe șosea': ['autobuzul', 'mașina', 'camionul', 'motocicleta', 'bicicleta', 'microbuzul școlar', 'taxiul'],
     'pe calea ferată': ['trenul', 'locomotiva', 'vagonul de marfă', 'metroul'],
     'pe apă': ['vaporul', 'barca', 'bacul', 'caiacul', 'submarinul', 'iahtul'],
     'prin aer': ['avionul', 'elicopterul', 'balonul cu aer cald', 'parapanta', 'hidroavionul în zbor'],
@@ -157,31 +157,37 @@
   const SITUATII = {
     'la cutremur': {
       bine: ['ne ghemuim sub o masă solidă și ne protejăm capul', 'stăm departe de geamuri și dulapuri înalte', 'rămânem pe loc până se oprește', 'ascultăm indicațiile învățătoarei', 'ieșim calm, după ce s-a oprit, fără să alergăm'],
+      cand: ['ne ghemuim sub o masă solidă și ne protejăm capul', 'rămânem pe loc până se oprește pământul să se miște'],
       rau: ['fugim pe scări în timpul cutremurului', 'luăm liftul', 'ne ascundem lângă geam', 'sărim pe fereastră'],
       emoji: '🌍',
     },
     'la incendiu': {
       bine: ['sunăm la 112 (sau anunțăm un adult)', 'ieșim din clădire pe drumul cel mai scurt', 'ne mișcăm aplecați, aproape de podea, dacă e fum', 'ne acoperim nasul și gura cu o cârpă udă', 'atingem ușa cu dosul palmei, să vedem dacă e fierbinte'],
+      cand: ['ne mișcăm aplecați, aproape de podea, dacă e fum', 'ne acoperim nasul și gura cu o cârpă udă', 'atingem ușa cu dosul palmei, să vedem dacă e fierbinte'],
       rau: ['ne ascundem sub pat sau în dulap', 'luăm liftul', 'ne întoarcem după jucării', 'deschidem larg toate geamurile'],
       emoji: '🔥',
     },
     'la furtună cu fulgere': {
       bine: ['intrăm într-o clădire', 'stăm departe de copacii înalți', 'ieșim din apă dacă suntem la scăldat', 'stăm departe de stâlpi și sârme'],
+      cand: ['stăm departe de copacii înalți când tună', 'ieșim din apă dacă suntem la scăldat și tună'],
       rau: ['ne adăpostim sub un copac singuratic', 'înotăm în lac', 'ținem o umbrelă de metal pe câmp', 'urcăm pe un deal înalt'],
       emoji: '⛈️',
     },
     'la caniculă (căldură mare)': {
       bine: ['bem multă apă', 'stăm la umbră între orele 11 și 17', 'purtăm pălărie și haine subțiri', 'folosim cremă de protecție solară'],
+      cand: ['stăm la umbră între orele 11 și 17', 'purtăm pălărie și haine subțiri', 'folosim cremă de protecție solară'],
       rau: ['alergăm în soare la amiază', 'stăm în mașina închisă', 'bem doar sucuri dulci', 'stăm fără pălărie la soare ore întregi'],
       emoji: '🥵',
     },
     'la inundație': {
       bine: ['urcăm la etaj sau pe un loc mai înalt', 'ascultăm indicațiile salvatorilor', 'stăm departe de apa care curge', 'oprim curentul, cu ajutorul unui adult'],
+      cand: ['urcăm la etaj sau pe un loc mai înalt', 'stăm departe de apa care curge'],
       rau: ['ne jucăm în apa de inundație', 'trecem prin apa care curge repede', 'atingem prize când e apă pe jos', 'coborâm în pivniță'],
       emoji: '🌊',
     },
     'la ger mare': {
       bine: ['ne îmbrăcăm în mai multe straturi', 'purtăm căciulă și mănuși', 'intrăm la cald dacă nu ne mai simțim degetele', 'bem ceai cald'],
+      cand: ['ne îmbrăcăm în mai multe straturi', 'purtăm căciulă și mănuși', 'intrăm la cald dacă nu ne mai simțim degetele'],
       rau: ['lingem bara de metal înghețată', 'ieșim cu părul ud', 'mergem pe gheața lacului', 'stăm ore întregi afară fără mănuși'],
       emoji: '🥶',
     },
@@ -232,7 +238,7 @@
   ], lectie(S, 'acasa'));
   gen('si-cand', S, 'Situații de urgență', TOATE, (rng) => {
     const [loc, s] = pick(rng, Object.entries(SITUATII));
-    return ex(S, 'Situații de urgență', `Când este bine să facem așa: „${pick(rng, s.bine)}”?`, loc, Object.keys(SITUATII), rng, { visual: '🧭' });
+    return ex(S, 'Situații de urgență', `Când este bine să facem așa: „${pick(rng, s.cand || s.bine)}”?`, loc, Object.keys(SITUATII), rng, { visual: '🧭' });
   }, lectie(S, 'cutremur-incendiu'));
   dubla('si-incredere', S, 'Străinii și siguranța mea', TOATE, {
     'adult de încredere 🤝': ['mama', 'tata', 'bunica', 'învățătoarea', 'polițistul în uniformă', 'medicul școlii', 'directorul școlii', 'vânzătoarea de la casa magazinului', 'antrenorul de la club', 'asistenta de la cabinet'],
@@ -338,8 +344,8 @@
   const E = 'ecologie';
   const CONTAINERE = {
     'galben (plastic și metal)': ['sticla de plastic de la apă', 'doza de suc', 'punga de plastic', 'cutia de conserve', 'caserola de plastic', 'capacul de metal', 'flaconul de șampon gol', 'folia de aluminiu curată', 'paharul de iaurt (clătit)', 'cutia de lapte tip tetra pak', 'sticla de detergent goală', 'capacul de la borcan', 'tubul gol de pastă de dinți', 'ambalajul de la biscuiți'],
-    'albastru (hârtie și carton)': ['ziarul vechi', 'cutia de carton', 'caietul folosit', 'revista', 'punga de hârtie', 'rola de carton de la prosoape', 'plicul', 'cutia de pantofi', 'cartonul de ouă', 'foaia de desen nefolosită', 'fluturașul de reclamă', 'cutia de cereale', 'calendarul vechi', 'hârtia de la cadouri'],
-    'verde (sticlă)': ['borcanul de gem gol', 'sticla de sticlă de la suc', 'borcanul de murături', 'sticluța de parfum goală', 'paharul de sticlă spart (învelit)', 'sticla de ulei de sticlă', 'borcanul de miere gol', 'sticla de apă minerală de sticlă', 'borcanul de zacuscă', 'sticluța de sirop'],
+    'albastru (hârtie și carton)': ['ziarul vechi', 'cutia de carton', 'caietul folosit', 'revista', 'punga de hârtie', 'rola de carton de la prosoape', 'plicul', 'cutia de pantofi', 'cartonul de ouă', 'foaia de desen nefolosită', 'fluturașul de reclamă', 'cutia de cereale', 'calendarul vechi'],
+    'verde (sticlă)': ['borcanul de gem gol', 'sticla de sticlă de la suc', 'borcanul de murături', 'sticluța de parfum goală', 'sticla de ulei de sticlă', 'borcanul de miere gol', 'sticla de apă minerală de sticlă', 'borcanul de zacuscă', 'sticluța de sirop'],
     'maro (resturi biodegradabile)': ['coaja de banană', 'cotorul de măr', 'cojile de cartofi', 'zațul de cafea', 'frunzele uscate', 'iarba tăiată', 'cojile de ouă', 'resturile de salată', 'florile ofilite', 'pliculețul de ceai folosit', 'cojile de morcovi', 'resturile de varză', 'miezul de pepene', 'crenguțele tăiate'],
   };
   grupa('ec-container', E, 'Reciclarea', TOATE, CONTAINERE, lectie(E, 'reciclarea'), { intrebare: (x) => `În ce container aruncăm ${x}?` });
@@ -390,7 +396,7 @@
     'nu merge la compost ❌': ['punga de plastic', 'doza de aluminiu', 'bateria', 'borcanul de sticlă', 'jucăria de plastic', 'becul ars', 'sticla de suc', 'folia de aluminiu', 'cutia de vopsea', 'telefonul vechi', 'ambalajul de chipsuri', 'pixul gol'],
   }, lectie(E, 'reciclarea'), { intrebare: (x) => `Punem ${x} la compost?`, inversa: (g) => (g.startsWith('merge') ? 'Ce putem pune la compost?' : 'Ce NU punem niciodată la compost?'), visual: '🪱' });
   dubla('ec-ocrotite', E, 'Natura ocrotită', TOATE, {
-    'animal sălbatic ocrotit în România': ['zimbrul', 'râsul', 'capra neagră', 'ursul brun', 'lupul', 'pelicanul', 'acvila de munte', 'cocoșul de munte', 'vidra', 'castorul', 'cerbul carpatin', 'sturionul (morunul)'],
+    'animal sălbatic ocrotit în România': ['zimbrul', 'râsul', 'capra neagră', 'ursul brun', 'lupul', 'pelicanul', 'acvila de munte', 'vidra', 'castorul', 'sturionul (morunul)'],
     'animal domestic': ['vaca', 'oaia', 'găina', 'porcul', 'calul', 'capra', 'rața', 'iepurele de casă', 'curca', 'gâsca'],
   }, lectie(E, 'natura'), { intrebare: (x) => `Ce fel de animal este ${x}?`, inversa: (g) => (g.startsWith('animal sălbatic') ? 'Care animal este sălbatic și ocrotit de lege în România?' : 'Care animal este domestic?'), visual: '🦬' });
   qa('ec-natura', E, 'Natura ocrotită', TOATE, [
@@ -546,8 +552,8 @@
   }, lectie(C, 'animale'));
   dubla('cu-habitat', C, 'Lumea animalelor', TOATE, {
     'în deșert': ['cămila', 'scorpionul', 'șopârla de deșert', 'vulpea de deșert (fenecul)'],
-    'la Polul Nord și Polul Sud': ['ursul polar', 'pinguinul', 'foca', 'morsa'],
-    'în ocean': ['balena', 'delfinul', 'rechinul', 'caracatița', 'steaua de mare'],
+    'pe gheața de la Polul Nord și Polul Sud': ['ursul polar', 'pinguinul'],
+    'în ocean': ['balena', 'delfinul', 'rechinul', 'caracatița', 'steaua de mare', 'calul de mare'],
     'în savană': ['leul', 'girafa', 'zebra', 'elefantul african', 'rinocerul'],
     'în pădurile noastre': ['ursul brun', 'vulpea', 'cerbul', 'veverița', 'mistrețul', 'bufnița'],
   }, lectie(C, 'animale'), { intrebare: (x) => `Unde trăiește ${x}?`, inversa: (g) => `Ce animal trăiește ${g}?`, visual: '🗺️' });
@@ -557,7 +563,7 @@
     if (rng() < 0.6) return ex(C, 'Țări și capitale', `Care este capitala țării ${t}?`, c, CAPITALE.map((x) => x[1]), rng, { visual: '🏙️' });
     return ex(C, 'Țări și capitale', `Al cărei țări este capitala ${c}?`, t, CAPITALE.map((x) => x[0]), rng, { visual: '🗺️' });
   }, lectie(C, 'lumea'));
-  const INSTRUMENTE_MASURA = [['termometrul', 'temperatura'], ['ceasul', 'timpul'], ['cântarul', 'greutatea (masa)'], ['rigla', 'lungimea'], ['busola', 'direcția (punctele cardinale)'], ['metrul de croitorie', 'măsurile pentru haine'], ['cana gradată', 'cantitatea de lichid'], ['vitezometrul', 'viteza mașinii'], ['pluviometrul', 'cantitatea de ploaie']];
+  const INSTRUMENTE_MASURA = [['termometrul', 'temperatura'], ['ceasul', 'timpul'], ['cântarul', 'greutatea (masa)'], ['rigla', 'lungimea'], ['busola', 'direcția (punctele cardinale)'], ['cana gradată', 'cantitatea de lichid'], ['vitezometrul', 'viteza mașinii'], ['pluviometrul', 'cantitatea de ploaie']];
   gen('cu-masura', C, 'Lumea din jur', TOATE, (rng) => {
     const [i, m] = pick(rng, INSTRUMENTE_MASURA);
     if (rng() < 0.5) return ex(C, 'Lumea din jur', `Ce măsurăm cu ${i}?`, m, INSTRUMENTE_MASURA.map((x) => x[1]), rng, { visual: '📏' });
@@ -576,7 +582,7 @@
     ['Cu ce respirăm?', 'cu plămânii', 'cu stomacul|cu inima|cu ficatul', '🫁'],
     ['La ce temperatură îngheață apa?', '0 grade Celsius', '100 de grade|10 grade|50 de grade', '🧊'],
     ['La ce temperatură fierbe apa?', '100 de grade Celsius', '0 grade|20 de grade|50 de grade', '♨️'],
-    ['Ce culori are curcubeul?', '7 culori', '3 culori|2 culori|10 culori', '🌈'],
+    ['Câte culori are curcubeul?', '7 culori', '3 culori|2 culori|10 culori', '🌈'],
     ['Care este cel mai mare deșert fierbinte?', 'Sahara', 'Delta Dunării|Bărăganul|Antarctica', '🏜️'],
     ['Câte zile are un an obișnuit?', '365', '300|100|400', '📅'],
     ['Câte ore are o zi?', '24', '12|60|100', '🕛'],
@@ -698,7 +704,7 @@
     ['Pe ce culoare stă dama albă la începutul partidei?', 'pe câmp alb (d1)', 'pe câmp negru (e1)|pe a1|pe h8', '♕', 'Regula: dama stă pe culoarea ei.'],
     ['Ce faci dacă ai atins o piesă a ta (regula „piesă atinsă”)?', 'trebuie să muți piesa atinsă, dacă se poate', 'poți muta alta oricând|pierzi partida|o scoți din joc', '✋'],
     ['Ce piesă își schimbă culoarea câmpului la fiecare mutare?', 'calul', 'nebunul|turnul|regele', '♘'],
-    ['Câte cai are fiecare jucător la început?', '2', '1|4|8', '♘'],
+    ['Câți cai are fiecare jucător la început?', '2', '1|4|8', '♘'],
     ['Câte dame are fiecare jucător la început?', '1', '2|4|0', '♕'],
     ['Câte piese sunt în total pe tablă la începutul partidei?', '32', '16|64|24', '♟️'],
     ['Pe ce rând stau pionii albi la început?', 'pe rândul 2', 'pe rândul 1|pe rândul 7|pe rândul 4', '♙'],
@@ -738,15 +744,15 @@
   dubla('tr-obiceiuri', T, 'Sărbătorile anului', TOATE, OBICEIURI, [...lectie(T, 'iarna'), ...lectie(T, 'primavara-vara')], { intrebare: (x) => `De ce sărbătoare ține obiceiul: ${x}?`, inversa: (g) => `Ce obicei ține de ${g}?`, visual: '🎉' });
   const ANOTIMP = {
     iarna: ['Crăciunul', 'Anul Nou', 'Boboteaza', 'Moș Nicolae', 'Ziua Națională (1 Decembrie)', 'Mica Unire (24 ianuarie)', 'Sfântul Ion'],
-    primăvara: ['Mărțișorul', 'Dragobetele', 'Mucenicii', 'Floriile', 'Paștele', 'Ziua Femeii (8 martie)'],
-    vara: ['Sânzienele', 'Ziua Iei', 'Ziua Copilului', 'Rusaliile', 'Ziua Limbii Române'],
+    primăvara: ['Mărțișorul', 'Mucenicii', 'Floriile', 'Paștele', 'Ziua Femeii (8 martie)'],
+    vara: ['Sânzienele', 'Ziua Iei', 'Ziua Copilului', 'Ziua Limbii Române'],
     toamna: ['culesul viilor', 'Ziua Recoltei', 'Sfântul Andrei', 'Sfântul Dumitru', 'culesul porumbului'],
   };
   dubla('tr-anotimp', T, 'Sărbătorile anului', TOATE, ANOTIMP, [...lectie(T, 'iarna'), ...lectie(T, 'primavara-vara')], { intrebare: (x) => `În ce anotimp are loc: ${x}?`, eticheta: (g) => g, inversa: (g) => `Ce sărbătoare sau obicei are loc ${g}?`, visual: '🗓️' });
   const PORT = {
     'pe cap': ['căciula de blană', 'clopul', 'basmaua (năframa)', 'pălăria de paie', 'cununa de flori'],
     'pe corp': ['ia', 'cămașa bărbătească', 'cojocul', 'pieptarul', 'catrința (fota)', 'brâul', 'traista (pe umăr)'],
-    'în picioare': ['opincile', 'cizmele', 'ițarii', 'obielele', 'ciorapii de lână'],
+    'în picioare': ['opincile', 'cizmele', 'obielele', 'ciorapii de lână'],
   };
   dubla('tr-port', T, 'Portul popular', TOATE, PORT, lectie(T, 'port'), { intrebare: (x) => `Unde se poartă: ${x}?`, inversa: (g) => `Ce piesă din portul popular se poartă ${g}?`, visual: '👚' });
   const MATERIAL = {
@@ -765,7 +771,7 @@
     Transilvania: ['Castelul Bran', 'bisericile fortificate săsești', 'Sibiu', 'Cluj-Napoca'],
     Muntenia: ['București', 'Palatul Parlamentului', 'Ploiești', 'Snagov'],
     Moldova: ['Iași și Palatul Culturii', 'casa lui Ion Creangă de la Humulești', 'Cetatea Neamțului', 'Piatra Neamț'],
-    Banat: ['Timișoara', 'Cazanele Dunării', 'Reșița'],
+    Banat: ['Timișoara', 'Cheile Nerei', 'Reșița'],
     Crișana: ['Oradea', 'Peștera Urșilor', 'băile Felix'],
   };
   dubla('tr-regiuni', T, 'Regiunile țării', [2, 3, 4], REGIUNI, lectie(T, 'regiuni'), { intrebare: (x) => `În ce regiune se află: ${x}?`, inversa: (g) => `Ce găsim în ${g}?`, visual: '🗺️' });
@@ -781,7 +787,7 @@
   ], lectie(T, 'regiuni'));
   const INSTRUMENTE = {
     'de suflat': ['naiul', 'fluierul', 'buciumul', 'cimpoiul', 'taragotul', 'ocarina', 'trompeta'],
-    'cu coarde': ['vioara', 'cobza', 'țambalul', 'contrabasul', 'chitara'],
+    'cu coarde': ['vioara', 'cobza', 'contrabasul', 'chitara'],
     'de percuție (lovite)': ['toba', 'tobele mari', 'toaca', 'clopoțeii'],
   };
   dubla('tr-instrumente', T, 'Cântece și dansuri', TOATE, INSTRUMENTE, lectie(T, 'muzica-dansuri'), { intrebare: (x) => `Ce fel de instrument este ${x}?`, inversa: (g) => `Care este un instrument ${g}?`, visual: '🎶' });
@@ -813,7 +819,7 @@
     ['Ce compozitor român a scris Rapsodiile române?', 'George Enescu', 'Gheorghe Hagi|Ion Creangă|Aurel Vlaicu', '🎻'],
     ['Ce facem cu ouăle roșii de Paște?', 'le ciocnim', 'le aruncăm|le plantăm|le punem la fereastră', '🥚'],
     ['Cine aduce daruri în ghetuțe?', 'Moș Nicolae', 'Baba Dochia|Iepurașul de Paște|Moș Martin', '👢'],
-    ['Ce se pune în casă de Crăciun și se împodobește?', 'bradul', 'salcia|bradul de plastic al vecinului|stejarul', '🎄'],
+    ['Ce se pune în casă de Crăciun și se împodobește?', 'bradul', 'salcia|plopul|stejarul', '🎄'],
     ['Ce sărbătorim pe 24 februarie, la români?', 'Dragobetele, ziua iubirii', 'Ziua Copilului|Crăciunul|Boboteaza', '💕'],
     ['Ce aducem acasă de Florii?', 'ramuri de salcie (mâțișori)', 'brazi|ghiocei de plastic|ouă roșii', '🌿'],
     ['Ce sunt mucenicii?', 'colăcei în formă de 8, cu miere și nucă', 'oameni care cântă|dansuri populare|haine de iarnă', '🥨'],
@@ -842,14 +848,14 @@
   const SP = 'sport';
   const SPORTURI = {
     'cu mingea': ['fotbalul', 'baschetul', 'voleiul', 'handbalul', 'tenisul', 'rugbyul', 'oina', 'tenisul de masă', 'golful'],
-    'în apă': ['înotul', 'canotajul', 'caiac-canoe', 'polo pe apă', 'săriturile în apă', 'surfingul', 'înotul sincron'],
+    'în apă': ['înotul', 'canotajul', 'caiac-canoe', 'săriturile în apă', 'surfingul', 'înotul sincron'],
     'pe zăpadă și gheață': ['schiul', 'patinajul', 'hocheiul pe gheață', 'bobul', 'sania', 'biatlonul', 'snowboardul', 'curlingul'],
     'de luptă': ['boxul', 'judo', 'karate', 'luptele', 'scrima', 'taekwondo'],
   };
   dubla('sp-tip', SP, 'Sporturi', TOATE, SPORTURI, lectie(SP, 'sporturi'), { intrebare: (x) => `Ce fel de sport este ${x}?`, eticheta: (g) => `sport ${g}`, inversa: (g) => `Care este un sport ${g}?`, visual: '🏅' });
   const ECHIP = [
     ['tenis', 'racheta', '🎾'], ['hochei', 'crosa și pucul', '🏒'], ['box', 'mănușile de box', '🥊'], ['schi', 'schiurile și bețele', '⛷️'], ['înot', 'ochelarii și casca de înot', '🏊'], ['scrimă', 'floreta (spada)', '🤺'],
-    ['golf', 'crosa de golf', '⛳'], ['baschet', 'coșul și mingea portocalie', '🏀'], ['volei', 'fileul înalt', '🏐'], ['ciclism', 'bicicleta', '🚴'], ['tir cu arcul', 'arcul și săgețile', '🏹'], ['badminton', 'fluturașul (volanul)', '🏸'],
+    ['golf', 'crosa de golf', '⛳'], ['baschet', 'coșul și mingea portocalie', '🏀'], ['volei', 'mingea de volei și fileul', '🏐'], ['ciclism', 'bicicleta', '🚴'], ['tir cu arcul', 'arcul și săgețile', '🏹'], ['badminton', 'fluturașul (volanul)', '🏸'],
     ['patinaj', 'patinele', '⛸️'], ['oină', 'bâta și mingea mică', '🏏'], ['canotaj', 'barca și vâslele', '🚣'], ['fotbal', 'poarta și mingea', '⚽'], ['alpinism', 'coarda și pioletul', '🧗'], ['gimnastică', 'bârna și paralelele', '🤸'],
   ];
   gen('sp-echipament', SP, 'Sporturi', TOATE, (rng) => {

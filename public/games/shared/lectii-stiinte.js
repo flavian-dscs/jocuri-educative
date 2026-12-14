@@ -84,7 +84,7 @@
       ['Ce animal trăiește în deșert?', 'cămila', 'pinguinul|delfinul|ursul polar', '🐪'],
       ['Ce animal trăiește în ținuturile foarte reci?', 'ursul polar', 'cămila|leul|girafa', '🐻‍❄️'],
       ['Ce animal se naște dintr-un ou?', 'puiul de găină', 'vițelul|cățelul|mielul', '🐣'],
-      ['Ce se transformă omida?', 'în fluture', 'în albină|în broască|în melc', '🦋'],
+      ['În ce se transformă omida?', 'în fluture', 'în albină|în broască|în melc', '🦋'],
     ]],
   ]);
   L.adauga(E, 2, 'Fenomene ale naturii', [

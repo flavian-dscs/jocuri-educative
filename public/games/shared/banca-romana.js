@@ -12,7 +12,7 @@
   // ---------- Cuvinte despărțite în silabe (după regulile școlare); după „:” urmează un emoji ----------
   const CUVINTE = `pom:🌳 nas:👃 urs:🐻 lup:🐺 cal:🐴 pat:🛏️ nor:☁️ os:🦴 măr:🍎 tren:🚂 leu:🦁 cuc stup ger:🥶 cer ceas:⌚ stea:⭐ zid:🧱 lac sat drum fag ac:🪡 gât dop fir sac brad:🌲 pai zmeu:🪁 melc:🐌 cort:⛺ gem:🍯 nuc cuib:🪺 vânt nod pod:🌉 joc loc cap bec:💡
 ma-mă ta-tă ca-să:🏠 ma-să ra-ță:🦆 ca-pră:🐐 oa-ie:🐑 vul-pe:🦊 pa-tă min-ge:⚽ car-te:📘 floa-re:🌸 soa-re:☀️ lu-nă:🌙 ploa-ie:🌧️ ca-nă cu-țit:🔪 pa-har per-nă u-șă:🚪 sca-un:🪑 va-por:🚢 trac-tor:🚜 co-pac:🌳 frun-ză:🍃 iar-bă ba-lon:🎈 cas-tel:🏰 pan-tof:👞 fu-lar:🧣 pâi-ne:🍞 lap-te:🥛 brân-ză:🧀 mor-cov:🥕 pa-ră:🍐 pru-nă pa-să-re:🐦 bu-nic fra-te so-ră mun-te:⛰️ ma-re:🌊 nu-că:🌰 ie-pu-re:🐰 ca-iet:📒 gu-mă ri-glă:📏 pi-cior:🦵 gu-ră:👄 de-get pal-mă:✋ ca-dou:🎁 to-bă:🥁 clo-poț:🔔 șar-pe:🐍 del-fin:🐬 zim-bru ghe-te:👢 cuș-tă cerc:⭕ co-pil:🧒 fa-tă:👧 bă-iat:👦 cla-să stra-dă du-lap ta-blă pe-nar pa-lat
-lin-gu-ră:🥄 vi-oa-ră:🎻 chi-ta-ră:🎸 fe-reas-tră:🪟 ma-și-nă:🚗 a-vi-on:✈️ au-to-buz:🚌 ra-che-tă:🚀 pi-si-că:🐱 că-țel:🐶 broas-că:🐸 al-bi-nă:🐝 flu-tu-re:🦋 fur-ni-că:🐜 a-rici:🦔 gă-i-nă:🐔 mai-mu-ță:🐒 e-le-fant:🐘 gi-ra-fă:🦒 ba-le-nă:🐋 pin-guin:🐧 cro-co-dil:🐊 um-bre-lă:☂️ mi-e-re:🍯 mă-nu-și:🧤 că-ma-șă:👕 ghioz-dan:🎒 pă-pu-șă:🪆 gră-di-nă pă-du-re:🌲 ză-pa-dă:❄️ pă-mânt pă-trat:🟥 bu-ni-că:👵 ve-ci-nă le-gu-mă fân-tâ-nă gă-lea-tă:🪣 ar-bo-re
+lin-gu-ră:🥄 vi-oa-ră:🎻 chi-ta-ră:🎸 fe-reas-tră:🪟 ma-și-nă:🚗 a-vi-on:✈️ au-to-buz:🚌 ra-che-tă:🚀 pi-si-că:🐱 că-țel:🐶 broas-că:🐸 al-bi-nă:🐝 flu-tu-re:🦋 fur-ni-că:🐜 a-rici:🦔 gă-i-nă:🐔 mai-mu-ță:🐒 e-le-fant:🐘 gi-ra-fă:🦒 ba-le-nă:🐋 pin-guin:🐧 cro-co-dil:🐊 um-bre-lă:☂️ mă-nu-și:🧤 că-ma-șă:👕 ghioz-dan:🎒 pă-pu-șă:🪆 gră-di-nă pă-du-re:🌲 ză-pa-dă:❄️ pă-mânt pă-trat:🟥 bu-ni-că:👵 ve-ci-nă le-gu-mă fân-tâ-nă gă-lea-tă:🪣 ar-bo-re
 ve-ve-ri-ță:🐿️ bi-ci-cle-tă:🚲 cio-co-la-tă:🍫 în-ghe-ța-tă:🍦 pră-ji-tu-ră:🍰 pă-lă-ri-e:👒 ca-ră-mi-dă:🧱 lo-cu-in-ță`
     .split(/\s+/)
     .filter(Boolean);
@@ -130,10 +130,10 @@ ve-ve-ri-ță:🐿️ bi-ci-cle-tă:🚲 cio-co-la-tă:🍫 în-ghe-ța-tă:🍦
   // ---------- Sinonime și antonime ----------
   // grupe de cuvinte cu sens asemănător (sinonime)
   const SINONIME = [
-    ['frumos', 'drăguț', 'arătos'], ['vesel', 'bucuros', 'voios'], ['trist', 'mâhnit', 'abătut'], ['repede', 'iute', 'grabnic'], ['încet', 'domol', 'lent'],
+    ['frumos', 'drăguț', 'arătos'], ['vesel', 'bucuros', 'voios', 'fericit'], ['trist', 'mâhnit', 'abătut'], ['repede', 'iute', 'grabnic'], ['încet', 'domol', 'lent'],
     ['mare', 'uriaș', 'imens'], ['mic', 'mărunt', 'micuț'], ['curajos', 'viteaz', 'îndrăzneț'], ['harnic', 'muncitor', 'silitor'], ['leneș', 'trândav'],
     ['deștept', 'isteț', 'inteligent'], ['bun', 'blând', 'binevoitor'], ['a vorbi', 'a spune', 'a grăi'], ['a privi', 'a se uita', 'a vedea'], ['a merge', 'a umbla', 'a păși'],
-    ['a alerga', 'a fugi'], ['a începe', 'a porni'], ['a termina', 'a încheia', 'a sfârși'], ['a răspunde', 'a replica'], ['a dărui', 'a oferi'],
+    ['a alerga', 'a fugi'], ['a începe', 'a se apuca'], ['a termina', 'a încheia', 'a sfârși'], ['a răspunde', 'a replica'], ['a dărui', 'a oferi', 'a da'],
     ['copil', 'prunc'], ['casă', 'locuință'], ['drum', 'cale'], ['pădure', 'codru'], ['prieten', 'amic'], ['nea', 'zăpadă', 'omăt'], ['luptă', 'bătălie'],
     ['liniștit', 'calm'], ['curat', 'limpede'], ['bogat', 'avut'], ['nou', 'proaspăt'], ['greu', 'dificil'], ['ușor', 'simplu'],
     ['a se bucura', 'a se veseli'], ['a construi', 'a clădi'], ['a striga', 'a țipa'], ['a ajuta', 'a sprijini'],
@@ -153,10 +153,27 @@ ve-ve-ri-ță:🐿️ bi-ci-cle-tă:🚲 cio-co-la-tă:🍫 în-ghe-ța-tă:🍦
   const grupaSin = new Map();
   SINONIME.forEach((g, i) => g.forEach((w) => grupaSin.set(w, i)));
   const suntSinonime = (a, b) => grupaSin.has(a) && grupaSin.get(a) === grupaSin.get(b);
+  // cuvinte cu sens apropiat care nu sunt în aceeași grupă: nu le punem ca variante greșite unul pentru altul
+  const INRUDITE = new Set(
+    [
+      ['mic', 'scund'], ['mic', 'scurt'], ['mic', 'îngust'], ['mic', 'subțire'], ['mare', 'înalt'], ['mare', 'lung'], ['mare', 'larg'], ['mare', 'gros'], ['mare', 'gras'], ['mare', 'adânc'],
+      ['trist', 'nefericit'], ['bun', 'cinstit'], ['bun', 'politicos'], ['bun', 'blând'], ['rău', 'necinstit'], ['rău', 'nepoliticos'],
+      ['încet', 'liniștit'], ['încet', 'calm'], ['domol', 'calm'], ['domol', 'liniștit'], ['lent', 'liniștit'],
+      ['rece', 'frig'], ['rece', 'ger'], ['cald', 'vară'], ['rece', 'iarnă'], ['frig', 'iarnă'], ['ger', 'iarnă'],
+      ['noaptea', 'seara'], ['noaptea', 'întuneric'], ['ziua', 'lumină'], ['ziua', 'dimineața'], ['seara', 'apus'], ['dimineața', 'răsărit'],
+      ['apus', 'vest'], ['răsărit', 'est'], ['nimic', 'puțin'], ['tot', 'mult'], ['bătrân', 'vechi'], ['tânăr', 'nou'], ['tânăr', 'proaspăt'],
+      ['slab', 'subțire'], ['gras', 'gros'], ['îngust', 'subțire'], ['scurt', 'scund'], ['război', 'luptă'], ['război', 'bătălie'],
+      ['a pleca', 'a ieși'], ['a veni', 'a intra'], ['a pleca', 'a fugi'], ['a merge', 'a veni'], ['a merge', 'a pleca'],
+      ['copil', 'elev'], ['copil', 'școlar'], ['a se bucura', 'a râde'], ['a se veseli', 'a râde'], ['a încheia', 'a închide'], ['a termina', 'a închide'], ['a sfârși', 'a închide'],
+      ['a lua', 'a cumpăra'], ['a vinde', 'a da'], ['a da', 'a vinde'], ['a oferi', 'a vinde'], ['tare', 'greu'], ['moale', 'ușor'], ['tare', 'curajos'],
+      ['zgomotos', 'vesel'], ['corect', 'cinstit'], ['greșit', 'necinstit'], ['murdar', 'negru'], ['curat', 'alb'], ['primul', 'înainte'], ['ultimul', 'înapoi'],
+    ].flatMap(([a, b]) => [`${a}|${b}`, `${b}|${a}`]),
+  );
+  const rude = (a, b) => a === b || suntSinonime(a, b) || INRUDITE.has(`${a}|${b}`) || [...(SINONIME.find((g) => g.includes(a)) || [a])].some((x) => INRUDITE.has(`${x}|${b}`)) || [...(SINONIME.find((g) => g.includes(b)) || [b])].some((x) => INRUDITE.has(`${a}|${x}`));
   const tip = (w) => (/^a[ -]/.test(w) ? 'verb' : 'alt');
   const toateCuv = [...new Set([...SINONIME.flat(), ...ANTONIME.flat()])];
   const distractori = (rng, exclude, model, n = 3) =>
-    sample(rng, toateCuv.filter((w) => tip(w) === tip(model) && !exclude.some((x) => x === w || suntSinonime(x, w))), n);
+    sample(rng, toateCuv.filter((w) => tip(w) === tip(model) && !exclude.some((x) => rude(x, w))), n);
 
   gen('ro-sinonime', R, 'Cuvinte cu sens asemănător', [2, 3, 4], (rng) => {
     const g = pick(rng, SINONIME);
@@ -175,7 +192,7 @@ ve-ve-ri-ță:🐿️ bi-ci-cle-tă:🚲 cio-co-la-tă:🍫 în-ghe-ța-tă:🍦
   // ---------- Substantive: număr și gen ----------
   // [singular, plural, gen: m / f / n]
   const SUBST = `copac copaci m|băiat băieți m|câine câini m|lup lupi m|urs urși m|cal cai m|pom pomi m|munte munți m|elev elevi m|prieten prieteni m|fluture fluturi m|iepure iepuri m|șarpe șerpi m|pește pești m|frate frați m|vultur vulturi m|nor nori m|ardei ardei m|morcov morcovi m|cartof cartofi m|pantof pantofi m|dinte dinți m|deget degete n|ochi ochi m|leu lei m|pui pui m|arici arici m|melc melci m|stejar stejari m|brad brazi m|ban bani m
-fată fete f|casă case f|carte cărți f|floare flori f|pisică pisici f|masă mese f|școală școli f|bancă bănci f|mamă mame f|soră surori f|bunică bunici f|pasăre păsări f|rață rațe f|vacă vaci f|oaie oi f|capră capre f|frunză frunze f|pădure păduri f|stea stele f|lună luni f|zi zile f|noapte nopți f|mână mâini f|ureche urechi f|gură guri f|țară țări f|stradă străzi f|grădină grădini f|albină albine f|furnică furnici f|ploaie ploi f|lingură linguri f|cană căni f|umbrelă umbrele f|minge mingi f|păpușă păpuși f|vulpe vulpi f|nucă nuci f|pară pere f|cireașă cireșe f|lacrimă lacrimi f
+fată fete f|casă case f|carte cărți f|floare flori f|pisică pisici f|masă mese f|școală școli f|bancă bănci f|mamă mame f|soră surori f|bunică bunici f|pasăre păsări f|rață rațe f|vacă vaci f|oaie oi f|capră capre f|frunză frunze f|pădure păduri f|stea stele f|lună luni f|zi zile f|noapte nopți f|mână mâini f|ureche urechi f|gură guri f|țară țări f|stradă străzi f|grădină grădini f|albină albine f|furnică furnici f|ploaie ploi f|lingură linguri f|cană căni f|umbrelă umbrele f|minge mingi f|păpușă păpuși f|vulpe vulpi f|nucă nuci f|pară pere f|lacrimă lacrimi f
 scaun scaune n|creion creioane n|caiet caiete n|ou ouă n|măr mere n|oraș orașe n|sat sate n|tren trenuri n|lac lacuri n|râu râuri n|drum drumuri n|câmp câmpuri n|cuib cuiburi n|pat paturi n|dulap dulapuri n|geam geamuri n|joc jocuri n|cântec cântece n|animal animale n|avion avioane n|vapor vapoare n|ceas ceasuri n|nume nume n|braț brațe n|picior picioare n|teatru teatre n|stilou stilouri n|tablou tablouri n|penar penare n|ghiozdan ghiozdane n|cadou cadouri n|castel castele n`
     .split(/\||\n/)
     .map((l) => l.trim().split(' '))
@@ -214,8 +231,8 @@ scaun scaune n|creion creioane n|caiet caiete n|ou ouă n|măr mere n|oraș ora�
   // ---------- Părți de vorbire ----------
   const PARTI = {
     substantiv: 'copil munte carte floare pisică școală prieten oraș copac ploaie zăpadă bucurie masă creion pădure râu soare elev minge vânt'.split(' '),
-    adjectiv: 'frumos înalt verde harnic dulce rece curajos rotund vesel mare mic albastru moale greu deștept liniștit galben blând rapid'.split(' '),
-    verb: 'aleargă citește scrie cântă doarme mănâncă zboară înoată desenează vorbește râde merge sare construiește învață plouă crește aude privește'.split(' '),
+    adjectiv: 'frumos înalt verde harnic dulce rece curajos rotund vesel mic albastru moale greu deștept liniștit galben blând rapid'.split(' '),
+    verb: 'aleargă citește scrie cântă doarme mănâncă zboară înoată desenează vorbește râde merge construiește învață plouă crește aude privește'.split(' '),
     pronume: 'eu tu el ea noi voi ei ele dumneavoastră dumneata'.split(' '),
     numeral: 'unu doi trei cinci șapte zece douăzeci o sută primul al doilea al treilea al zecelea'.split(' '),
   };
@@ -262,6 +279,7 @@ scaun scaune n|creion creioane n|caiet caiete n|ou ouă n|măr mere n|oraș ora�
 
   // ---------- Scrierea corectă (ortograme) ----------
   const NUME = ['Ana', 'Mihai', 'Ioana', 'Radu', 'Maria', 'Andrei', 'Elena', 'Matei', 'Sofia', 'Luca', 'Bianca', 'Vlad', 'Irina', 'Tudor', 'Daria'];
+  const NUME_B = ['Mihai', 'Radu', 'Andrei', 'Matei', 'Luca', 'Vlad', 'Tudor'];
   const REFLEXIVE = ['jucat în curte', 'spălat pe mâini', 'trezit devreme', 'îmbrăcat gros', 'întors acasă', 'bucurat de cadou', 'ascuns după ușă', 'așezat în bancă', 'pregătit de școală', 'urcat în autobuz', 'uitat pe fereastră', 'plimbat prin parc'];
   const SUBST_FEM = ['sora', 'bunica', 'mama', 'prietena', 'colega', 'vecina', 'cartea', 'casa', 'păpușa', 'bicicleta', 'grădina', 'pisica'];
   const PERECHI = [['mere', 'pere'], ['lapte', 'ceai'], ['creion', 'pix'], ['marți', 'miercuri'], ['afară', 'în casă'], ['mingea', 'coarda'], ['azi', 'mâine'], ['roșu', 'albastru']];
@@ -271,9 +289,9 @@ scaun scaune n|creion creioane n|caiet caiete n|ou ouă n|măr mere n|oraș ora�
     (rng) => { const n = pick(rng, NUME); return [`${n} vorbește cu ${pick(rng, SUBST_FEM)} ___.`, 'sa', ['s-a'], '„Sa” arată al cui este: „a lui / a ei”.']; },
     (rng) => { const [a, b] = pick(rng, PERECHI); return [`Vrei ${a} ___ ${b}?`, 'sau', ['s-au'], '„Sau” înseamnă „ori”.']; },
     (rng) => [`Copiii ___ ${pick(rng, REFLEXIVE)}.`, 's-au', ['sau'], '„S-au” = „se” + „au”: ei se joacă / s-au jucat.'],
-    (rng) => { const [x, y] = sample(rng, NUME, 2); return [`${x} ___ dat lui ${y} ${pick(rng, OBIECTE)}.`, 'i-a', ['ia'], '„I-a” = „lui / ei i-a” (dat).']; },
+    (rng) => { const x = pick(rng, NUME); const y = pick(rng, NUME_B.filter((b) => b !== x)); return [`${x} ___ dat lui ${y} ${pick(rng, OBIECTE)}.`, 'i-a', ['ia'], '„I-a” = „lui / ei i-a” (dat).']; },
     (rng) => { const n = pick(rng, NUME); return [`${n} ___ ${pick(rng, OBIECTE)} de pe masă.`, 'ia', ['i-a'], '„Ia” vine de la „a lua”, acum.']; },
-    (rng) => { const n = pick(rng, NUME); return [`Mama ___ chemat pe ${n} la masă.`, "l-a", ['la'], '„L-a” = „pe el l-a” (chemat).']; },
+    (rng) => { const n = pick(rng, NUME_B); return [`Mama ___ chemat pe ${n} la masă.`, "l-a", ['la'], '„L-a” = „pe el l-a” (chemat).']; },
     (rng) => [`Mergem ___ ${pick(rng, ['școală', 'bunici', 'mare', 'munte', 'teatru', 'piață'])}.`, 'la', ['l-a'], '„La” arată locul sau direcția.'],
     (rng) => [`Bunica ___ adus ${pick(rng, ['prăjituri', 'mere', 'o carte', 'flori', 'cozonac'])}.`, 'ne-a', ['nea'], '„Ne-a” = „nouă ne-a” (adus).'],
     (rng) => [`Doamna învățătoare ___ dat ${pick(rng, ['teme', 'note', 'diplome', 'un test', 'fișe'])}.`, 'v-a', ['va'], '„V-a” = „vouă v-a” (dat).'],
@@ -302,7 +320,7 @@ scaun scaune n|creion creioane n|caiet caiete n|ou ouă n|măr mere n|oraș ora�
   // ---------- Semne de punctuație ----------
   const ENUNTURI = ['Afară plouă', 'Mâine mergem la bunici', 'Pisica doarme pe pernă', 'Am terminat tema', 'Copiii se joacă în parc', 'Ana citește o poveste', 'Toamna cad frunzele', 'Tata repară bicicleta'];
   const INTREBARI = ['Cum te numești', 'Unde ai pus ghiozdanul', 'Câți ani ai', 'Ce culoare îți place', 'Când vine vacanța', 'Cine a desenat asta', 'De ce plânge copilul', 'Vii la mine azi'];
-  const EXCLAMATII = ['Ce frumos e afară', 'Bravo, ai câștigat', 'Vai, ce surpriză', 'Ura, a nins', 'Ce tort minunat', 'Atenție, vine mașina', 'Ce bucurie mare', 'Hai să ne jucăm'];
+  const EXCLAMATII = ['Ce frumos e afară', 'Bravo, ai câștigat', 'Vai, ce surpriză', 'Ura, a nins', 'Ce tort minunat', 'Atenție, vine mașina', 'Ce bucurie mare', 'Ce frig e azi'];
   gen('ro-punctuatie', R, 'Semnele de punctuație', [1, 2, 3], (rng) => {
     const [lista, semn, expl] = pick(rng, [[ENUNTURI, '.', 'Spunem ceva liniștit: punem punct.'], [INTREBARI, '?', 'Punem o întrebare: semnul întrebării.'], [EXCLAMATII, '!', 'Exprimăm o emoție puternică: semnul exclamării.']]);
     return e('Semnele de punctuație', `Ce semn pui la sfârșit? „${pick(rng, lista)}_”`, semn, ['.', '?', '!'], rng, { explicatie: expl });
@@ -313,14 +331,18 @@ scaun scaune n|creion creioane n|caiet caiete n|ou ouă n|măr mere n|oraș ora�
   }, ['4-romana-tipuri-propozitii']);
 
   // ---------- Cuvinte de numărat în propoziție ----------
-  const PROPOZITII = [...ENUNTURI, 'Ana are mere', 'Soarele strălucește', 'Bunica face plăcinte bune', 'Câinele latră', 'Ionel merge la școală', 'Mama cumpără lapte', 'Fluturele zboară', 'Eu desenez o casă mare', 'Ploaia udă florile din grădină', 'Vântul bate'];
+  const PROPOZITII = [...ENUNTURI, 'Ana are mere', 'Soarele strălucește', 'Bunica face plăcinte bune', 'Câinele latră', 'Ionel merge la școală', 'Mama cumpără lapte', 'Fluturele zboară', 'Eu desenez o casă', 'Ploaia udă florile din grădină', 'Vântul bate'];
   gen('ro-cuvinte-numar', R, 'Cuvântul', [1, 2], (rng) => {
     const p = pick(rng, PROPOZITII);
     const n = p.split(' ').length;
     return e('Cuvântul', `Câte cuvinte are propoziția „${p}.”?`, n, [n - 1, n + 1, n + 2, n - 2].filter((x) => x > 0), rng, { explicatie: `${p.split(' ').join(' · ')} → ${n} cuvinte.` });
   }, ['1-romana-cuvantul', '1-romana-propozitia']);
+  // doar propoziții cu cuvinte de legătură („la”, „în”, „o”...): variantele greșite le despart de cuvântul lor,
+  // așa că nu pot fi tot propoziții corecte („Plouă afară.” ar fi tot corectă pentru „Afară plouă.”)
+  const LEG = ['la', 'pe', 'în', 'o', 'un', 'se', 'din', 'cu', 'de'];
+  const PROP_ORD = PROPOZITII.filter((p) => p.split(' ').some((w) => LEG.includes(w.toLowerCase())));
   gen('ro-ordine-propozitie', R, 'Propoziția', [1, 2], (rng) => {
-    const p = pick(rng, PROPOZITII);
+    const p = pick(rng, PROP_ORD);
     // cuvintele fără literă mare (în afară de nume), ca litera mare să nu arate primul cuvânt
     const NUME_P = ['Ana', 'Ionel'];
     const mic = (w) => (NUME_P.includes(w) ? w : w.toLowerCase());
@@ -329,8 +351,10 @@ scaun scaune n|creion creioane n|caiet caiete n|ou ouă n|măr mere n|oraș ora�
     const corect = scrie(cuv);
     const alte = new Set();
     for (let t = 0; t < 40 && alte.size < 3; t++) {
-      const v = scrie(shuffle(rng, cuv));
-      if (v !== corect) alte.add(v);
+      const am = shuffle(rng, cuv);
+      const rupt = cuv.some((w, i) => LEG.includes(w) && i < cuv.length - 1 && am.some((x, j) => x === w && am[j + 1] !== cuv[i + 1]));
+      const v = scrie(am);
+      if (v !== corect && rupt) alte.add(v);
     }
     return e('Propoziția', `Ordonează cuvintele: ${shuffle(rng, cuv).join(' · ')}`, corect, [...alte], rng, { explicatie: 'Propoziția începe cu literă mare, se termină cu punct și are înțeles.' });
   }, ['1-romana-propozitia']);
@@ -341,11 +365,13 @@ scaun scaune n|creion creioane n|caiet caiete n|ou ouă n|măr mere n|oraș ora�
   B.u.potrivire('pt-ro-sinonime', R, 'Sinonime', [2, 3, 4], (grade, rng) => SINONIME.map((g) => sample(rng, g, 2)), ['2-romana-sinonime'], {
     enunt: 'Unește fiecare cuvânt cu sinonimul lui (înțeles asemănător).',
     coloane: ['Cuvântul', 'Sinonimul'],
+    conflict: (p, q) => p.some((x) => q.some((y) => rude(x, y))),
     intrebare: (a) => `Care este sinonimul cuvântului „${a}”?`,
   });
   B.u.potrivire('pt-ro-antonime', R, 'Antonime', [1, 2, 3, 4], (grade, rng) => (grade === 1 ? ANTONIME.slice(0, 22) : ANTONIME).map((p) => (rng() < 0.5 ? p : [p[1], p[0]])), ['2-romana-antonime'], {
     enunt: 'Unește fiecare cuvânt cu antonimul lui (înțeles opus).',
     coloane: ['Cuvântul', 'Antonimul'],
+    conflict: (p, q) => p.some((x) => q.some((y) => rude(x, y))),
     intrebare: (a) => `Care este antonimul cuvântului „${a}”?`,
   });
   B.u.potrivire('pt-ro-plural', R, 'Singular și plural', [2, 3, 4], SUBST.filter(([s, p]) => s !== p).map(([s, p]) => [s, p]), [], {

@@ -133,7 +133,7 @@
   const FORME = {
     munți: ['Carpații Meridionali', 'Munții Apuseni', 'Munții Rodnei', 'Munții Bucegi'],
     'dealuri și podișuri': ['Podișul Moldovei', 'Podișul Getic', 'Podișul Dobrogei', 'Subcarpații', 'Dealurile de Vest', 'Podișul Transilvaniei'],
-    câmpii: ['Câmpia Română', 'Câmpia de Vest', 'Câmpia Moldovei', 'Câmpia Transilvaniei'],
+    câmpii: ['Câmpia Română', 'Câmpia de Vest', 'Câmpia Bărăganului'],
     deltă: ['Delta Dunării'],
   };
   gen('ge-forme', G, 'Relieful României', [3, 4], (rng) => {
@@ -157,7 +157,7 @@
     return ex(G, 'Apele României', `Ce râu trece prin orașul ${o}?`, r, sample(rng, [...new Set(ORAS_RAU.map((x) => x[1]))].filter((x) => x !== r), 3), rng, { visual: '🌉' });
   }, ['4-geografie-ape-romania', '4-geografie-orase-romania']);
 
-  const VECINI = [['nord', 'Ucraina'], ['est', 'Republica Moldova'], ['sud', 'Bulgaria'], ['sud-vest', 'Serbia'], ['vest', 'Ungaria']];
+  const VECINI = [['nord', 'Ucraina'], ['est, de-a lungul Prutului', 'Republica Moldova'], ['sud', 'Bulgaria'], ['sud-vest', 'Serbia'], ['vest', 'Ungaria']];
   gen('ge-vecini', G, 'Vecinii României', [3, 4], (rng) => {
     const [d, t] = pick(rng, VECINI);
     return ex(G, 'Vecinii României', `Ce țară se învecinează cu România la ${d}?`, t, VECINI.map((x) => x[1]), rng, { visual: '🧭', explicatie: 'Vecinii României: Ucraina (nord și est), Republica Moldova (est), Bulgaria (sud), Serbia (sud-vest), Ungaria (vest). La sud-est: Marea Neagră.' });
@@ -190,21 +190,23 @@
     ['Radu își împarte sandvișul cu un coleg care și-a uitat gustarea.', 'generozitate'], ['Ioana donează jucăriile ei unor copii care nu au.', 'generozitate'],
     ['Elena își face temele în fiecare zi fără să i se spună.', 'responsabilitate'], ['Matei are grijă de câinele familiei: îl hrănește și îl plimbă.', 'responsabilitate'],
     ['Sofia îl salută pe vecin și îi ține ușa deschisă.', 'politețe'], ['Luca spune „mulțumesc” și „te rog”.', 'politețe'],
-    ['Vlad îl apără pe un coleg mai mic de care râdeau alții.', 'curaj'], ['Daria recunoaște în fața clasei că a greșit.', 'curaj'],
+    ['Vlad îl apără pe un coleg mai mic de care râdeau alții.', 'curaj'], ['Daria intră prima în apă la lecția de înot, deși îi e frică.', 'curaj'],
     ['Andrei se joacă și cu un coleg nou, care vorbește altă limbă.', 'toleranță'], ['Irina ascultă și părerea colegilor, chiar dacă e diferită de a ei.', 'toleranță'],
     ['Tudor o ajută pe bunica să care sacoșele.', 'întrajutorare'], ['Bianca îi explică unui coleg exercițiul pe care nu l-a înțeles.', 'întrajutorare'],
     ['Maria vine la timp la fiecare oră.', 'punctualitate'], ['Ionuț lucrează cu sârg la proiect până îl termină.', 'hărnicie'],
     ['Petra udă florile din clasă în fiecare dimineață.', 'responsabilitate'], ['Cosmin îi dă înapoi vânzătoarei restul primit în plus.', 'cinste'],
-    ['Alina își dă jumătate din banii de buzunar pentru un coleg bolnav.', 'generozitate'], ['Robert îi cere iertare unui coleg pe care l-a jignit.', 'politețe'],
+    ['Alina își dă jumătate din banii de buzunar pentru un coleg bolnav.', 'generozitate'], ['Robert spune „bună dimineața” când intră în clasă.', 'politețe'],
     ['Paul intră primul în apă ca să salveze un cățel, cu ajutorul tatălui.', 'curaj'], ['Ilinca se împrietenește cu o colegă care are alte obiceiuri.', 'toleranță'],
     ['Echipa lui Dan îl ajută pe un coleg să-și termine macheta.', 'întrajutorare'], ['Ema se trezește singură ca să nu întârzie la școală.', 'punctualitate'],
     ['Bunicul lucrează toată ziua în grădină și nu se plânge.', 'hărnicie'], ['Carla spune „îmi cer scuze” când lovește pe cineva din greșeală.', 'politețe'],
     ['Sebi recunoaște că el a câștigat doar pentru că celălalt a alunecat.', 'cinste'], ['Ana Maria îl învață pe fratele mai mic să lege șireturile.', 'întrajutorare'],
   ];
   const TRASATURI = [...new Set(FAPTE.map((x) => x[1]))];
+  // trăsături pe care aceeași faptă le-ar putea arăta la fel de bine: nu le punem ca variante greșite
+  const APROPIATE = { cinste: ['curaj'], curaj: ['cinste'], responsabilitate: ['hărnicie', 'punctualitate'], hărnicie: ['responsabilitate'], punctualitate: ['responsabilitate'], generozitate: ['întrajutorare'], întrajutorare: ['generozitate'], toleranță: ['politețe'], politețe: ['toleranță'] };
   gen('ci-trasaturi', C, 'Trăsături morale', [3, 4], (rng) => {
     const [f, t] = pick(rng, FAPTE);
-    return ex(C, 'Trăsături morale', `Ce trăsătură arată această faptă? ${f}`, t, sample(rng, TRASATURI.filter((x) => x !== t), 3), rng, { visual: '🤝' });
+    return ex(C, 'Trăsături morale', `Ce trăsătură arată această faptă? ${f}`, t, sample(rng, TRASATURI.filter((x) => x !== t && !(APROPIATE[t] || []).includes(x)), 3), rng, { visual: '🤝' });
   }, ['3-civica-persoana', '3-civica-relatii']);
   const BUNE = ['ajuți un coleg la teme', 'îți ceri scuze când greșești', 'spui adevărul', 'păstrezi curată clasa', 'asculți când vorbește altcineva', 'saluți oamenii pe care îi cunoști', 'returnezi un lucru găsit', 'aștepți la rând', 'împarți jucăriile', 'ai grijă de animale', 'respecți regulile jocului', 'îi ajuți pe cei mai mici', 'închizi robinetul când nu folosești apa', 'stingi lumina când ieși din cameră', 'îi feliciți pe câștigători', 'îl asculți pe un prieten trist', 'pui cărțile la loc în bibliotecă', 'cedezi locul în autobuz unui bătrân'];
   const RELE = ['râzi de un coleg', 'iei lucrurile altuia fără să ceri voie', 'minți ca să scapi de pedeapsă', 'arunci gunoaie pe jos', 'întrerupi mereu pe ceilalți', 'strici lucrurile școlii', 'împingi la rând', 'copiezi la test', 'îl lași pe un coleg singur la greu', 'chinui animalele', 'trișezi la joc', 'vorbești urât', 'lași apa să curgă degeaba', 'scrii pe bănci', 'rupi florile din parc', 'te lauzi tot timpul', 'pârăști pe nedrept un coleg', 'lovești pe cineva când te enervezi'];
@@ -336,7 +338,7 @@
     const [q, c, w, em] = pick(rng, SIMBOLURI);
     return ex(C, 'Simbolurile României', q, c, w, rng, { visual: em });
   }, ['4-civica-grupuri']);
-  const OPUSE = [['cinstea', 'minciuna'], ['curajul', 'lașitatea'], ['hărnicia', 'lenea'], ['generozitatea', 'egoismul'], ['politețea', 'obrăznicia'], ['responsabilitatea', 'nepăsarea'], ['toleranța', 'intoleranța'], ['punctualitatea', 'întârzierea'], ['modestia', 'lăudăroșenia'], ['răbdarea', 'nerăbdarea'], ['bunătatea', 'răutatea'], ['ordinea', 'dezordinea'], ['prietenia', 'dușmănia'], ['sinceritatea', 'prefăcătoria']];
+  const OPUSE = [['cinstea', 'minciuna'], ['curajul', 'lașitatea'], ['hărnicia', 'lenea'], ['generozitatea', 'egoismul'], ['politețea', 'obrăznicia'], ['responsabilitatea', 'nepăsarea'], ['toleranța', 'intoleranța'], ['punctualitatea', 'întârzierea'], ['modestia', 'lăudăroșenia'], ['răbdarea', 'nerăbdarea'], ['bunătatea', 'răutatea'], ['ordinea', 'dezordinea'], ['prietenia', 'dușmănia']];
   gen('ci-opuse', C, 'Trăsături morale', [3, 4], (rng) => {
     const [a, b] = pick(rng, OPUSE);
     const invers = rng() < 0.5;
@@ -377,11 +379,11 @@
   B.date.RELE = RELE;
   B.date.CE_FACI = CE_FACI;
   const REGULI_LOC = [
-    ['Vorbim în șoaptă și nu alergăm.', 'la bibliotecă'], ['Ridicăm mâna când vrem să vorbim.', 'în clasă'], ['Nu atingem exponatele.', 'la muzeu'],
+    ['Vorbim în șoaptă și punem cărțile la loc pe raft.', 'la bibliotecă'], ['Ridicăm mâna când vrem să vorbim.', 'în clasă'], ['Nu atingem exponatele.', 'la muzeu'],
     ['Ne închidem telefonul în timpul spectacolului.', 'la teatru'], ['Cedăm locul bătrânilor și ne ținem de bară.', 'în autobuz'], ['Nu hrănim animalele și nu batem în geam.', 'la grădina zoologică'],
-    ['Nu călcăm pe iarbă și aruncăm gunoaiele la coș.', 'în parc'], ['Ne așezăm la rând și așteptăm să ne vină rândul.', 'la cabinetul medicului'], ['Nu lăsăm focul nesupravegheat și nu rupem crengi.', 'în pădure'],
+    ['Nu călcăm pe iarbă și aruncăm gunoaiele la coș.', 'în parc'], ['Așteptăm în sala de așteptare până ne strigă asistenta.', 'la cabinetul medicului'], ['Nu lăsăm focul nesupravegheat și nu rupem crengi.', 'în pădure'],
     ['Ne spălăm pe mâini înainte să mâncăm.', 'la cantină'], ['Ne încălzim înainte de joc și respectăm arbitrul.', 'la sala de sport'],
-    ['Așteptăm să coboare călătorii înainte să urcăm.', 'în stația de metrou'], ['Traversăm doar pe trecerea de pietoni.', 'pe stradă'], ['Ne punem centura de siguranță.', 'în mașină'], ['Nu înotăm fără supravegherea salvamarului.', 'la plajă'],
+    ['Stăm în spatele liniei de siguranță de pe peron.', 'în gară'], ['Traversăm doar pe trecerea de pietoni.', 'pe stradă'], ['Ne punem centura de siguranță.', 'în mașină'], ['Nu înotăm fără supravegherea salvamarului.', 'la plajă'],
   ];
   gen('ci-reguli', C, 'Reguli', [3, 4], (rng) => {
     const [r, l] = pick(rng, REGULI_LOC);

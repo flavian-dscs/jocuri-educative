@@ -17,19 +17,19 @@
     ['Toys', 1, 'ball=minge=⚽;doll=păpușă=🪆;car=mașină=🚗;kite=zmeu=🪁;teddy bear=ursuleț de pluș=🧸;balloon=balon=🎈;train=tren=🚂;robot=robot=🤖;drum=tobă=🥁;puzzle=puzzle=🧩'],
     ['Greetings', 1, 'hello=salut=👋;goodbye=la revedere;thank you=mulțumesc=🙏;please=te rog;yes=da=✅;no=nu=❌;good morning=bună dimineața=🌅;good night=noapte bună=🌙;sorry=îmi pare rău'],
     ['Food', 2, 'apple=măr=🍎;banana=banană=🍌;bread=pâine=🍞;milk=lapte=🥛;water=apă=💧;cheese=brânză=🧀;egg=ou=🥚;cake=tort=🎂;ice cream=înghețată=🍦;carrot=morcov=🥕;tomato=roșie=🍅;grapes=struguri=🍇;strawberry=căpșună=🍓;pizza=pizza=🍕;soup=supă=🍲;juice=suc=🧃;chocolate=ciocolată=🍫;honey=miere=🍯;potato=cartof=🥔;pear=pară=🍐;cherry=cireașă=🍒;lemon=lămâie=🍋;sandwich=sandviș=🥪'],
-    ['Body', 2, 'head=cap=🙂;eye=ochi=👁️;ear=ureche=👂;nose=nas=👃;mouth=gură=👄;hand=mână=✋;leg=picior=🦵;arm=braț=💪;hair=păr=💇;tooth=dinte=🦷;finger=deget=☝️;face=față'],
+    ['Body', 2, 'head=cap;eye=ochi=👁️;ear=ureche=👂;nose=nas=👃;mouth=gură=👄;hand=mână=✋;leg=picior=🦵;arm=braț=💪;hair=păr=💇;tooth=dinte=🦷;finger=deget=☝️;face=față'],
     ['Clothes', 2, 'hat=pălărie=👒;shirt=cămașă=👕;dress=rochie=👗;shoes=pantofi=👞;socks=șosete=🧦;coat=palton=🧥;scarf=fular=🧣;gloves=mănuși=🧤;trousers=pantaloni=👖;boots=cizme=👢;cap=șapcă=🧢'],
     ['School', 2, 'book=carte=📘;pen=pix=🖊️;pencil=creion=✏️;ruler=riglă=📏;bag=ghiozdan=🎒;desk=bancă (pupitru);teacher=învățător / profesor=🧑‍🏫;pupil=elev=🧒;classroom=clasă;notebook=caiet=📓;rubber=gumă de șters;scissors=foarfecă=✂️;glue=lipici;board=tablă;school=școală=🏫'],
     ['House', 2, 'house=casă=🏠;door=ușă=🚪;window=fereastră=🪟;bed=pat=🛏️;chair=scaun=🪑;table=masă;kitchen=bucătărie;bathroom=baie=🛁;garden=grădină=🌻;lamp=lampă=💡;clock=ceas=🕰️;sofa=canapea=🛋️'],
-    ['Weather', 3, 'sun=soare=☀️;rain=ploaie=🌧️;snow=zăpadă=❄️;wind=vânt=🌬️;cloud=nor=☁️;hot=cald (fierbinte)=🔥;cold=frig=🥶;rainbow=curcubeu=🌈;storm=furtună=⛈️;sunny=însorit=🌞'],
+    ['Weather', 3, 'sun=soare=☀️;rain=ploaie=🌧️;snow=zăpadă=❄️;wind=vânt=🌬️;cloud=nor=☁️;hot=cald (fierbinte)=🔥;cold=frig=🥶;rainbow=curcubeu=🌈;storm=furtună=⛈️;sunny=însorit'],
     ['Days', 3, 'Monday=luni;Tuesday=marți;Wednesday=miercuri;Thursday=joi;Friday=vineri;Saturday=sâmbătă;Sunday=duminică'],
     ['Months', 3, 'January=ianuarie;February=februarie;March=martie;April=aprilie;May=mai;June=iunie;July=iulie;August=august;September=septembrie;October=octombrie;November=noiembrie;December=decembrie'],
     ['Seasons', 3, 'spring=primăvară=🌷;summer=vară=🏖️;autumn=toamnă=🍂;winter=iarnă=⛄'],
-    ['Actions', 3, 'run=a alerga=🏃;jump=a sări=🦘;swim=a înota=🏊;sing=a cânta=🎤;dance=a dansa=💃;read=a citi=📖;write=a scrie=✍️;draw=a desena=🖍️;eat=a mânca=🍽️;drink=a bea=🥤;sleep=a dormi=😴;play=a se juca=🎮;walk=a merge pe jos=🚶;fly=a zbura=🕊️;climb=a se cățăra=🧗;listen=a asculta=👂;speak=a vorbi=🗣️'],
+    ['Actions', 3, 'run=a alerga=🏃;jump=a sări=🦘;swim=a înota=🏊;sing=a cânta=🎤;dance=a dansa=💃;read=a citi=📖;write=a scrie=✍️;draw=a desena=🖍️;eat=a mânca=🍽️;drink=a bea=🥤;sleep=a dormi=😴;play=a se juca=🎮;walk=a merge pe jos=🚶;fly=a zbura;climb=a se cățăra=🧗;listen=a asculta;speak=a vorbi=🗣️'],
     ['Numbers 11–100', 3, 'eleven=unsprezece;twelve=doisprezece;thirteen=treisprezece;fifteen=cincisprezece;twenty=douăzeci;thirty=treizeci;forty=patruzeci;fifty=cincizeci;sixty=șaizeci;seventy=șaptezeci;eighty=optzeci;ninety=nouăzeci;one hundred=o sută'],
     ['Feelings', 3, 'happy=fericit=😀;sad=trist=😢;angry=supărat (furios)=😠;tired=obosit=🥱;hungry=flămând;scared=speriat=😨;surprised=surprins=😮;thirsty=însetat'],
-    ['Places', 4, 'park=parc=🌳;shop=magazin=🏪;hospital=spital=🏥;library=bibliotecă=📚;zoo=grădină zoologică=🦁;beach=plajă=🏖;cinema=cinema=🎬;museum=muzeu=🏛️;farm=fermă=🚜;city=oraș=🏙️;village=sat=🏡;forest=pădure=🌲;mountain=munte=⛰️;river=râu=🏞️;sea=mare=🌊;bridge=pod=🌉'],
-    ['Jobs', 4, 'doctor=doctor=🧑‍⚕️;farmer=fermier=🧑‍🌾;cook=bucătar=🧑‍🍳;pilot=pilot=🧑‍✈️;firefighter=pompier=🧑‍🚒;police officer=polițist=👮;painter=pictor=🧑‍🎨;singer=cântăreț=🎤;driver=șofer=🚕;nurse=asistentă medicală;builder=constructor=👷;astronaut=astronaut=🧑‍🚀'],
+    ['Places', 4, 'park=parc=🌳;shop=magazin=🏪;hospital=spital=🏥;library=bibliotecă=📚;zoo=grădină zoologică;beach=plajă;cinema=cinema=🎬;museum=muzeu=🏛️;farm=fermă=🚜;city=oraș=🏙️;village=sat=🏡;forest=pădure=🌲;mountain=munte=⛰️;river=râu=🏞️;sea=mare=🌊;bridge=pod=🌉'],
+    ['Jobs', 4, 'doctor=doctor=🧑‍⚕️;farmer=fermier=🧑‍🌾;cook=bucătar=🧑‍🍳;pilot=pilot=🧑‍✈️;firefighter=pompier=🧑‍🚒;police officer=polițist=👮;painter=pictor=🧑‍🎨;singer=cântăreț;driver=șofer;nurse=asistentă medicală;builder=constructor=👷;astronaut=astronaut=🧑‍🚀'],
     ['Transport', 4, 'bus=autobuz=🚌;plane=avion=✈️;ship=vapor=🚢;bike=bicicletă=🚲;taxi=taxi=🚕;tram=tramvai=🚋;helicopter=elicopter=🚁;boat=barcă=⛵;rocket=rachetă=🚀;truck=camion=🚚'],
     ['Adjectives', 4, 'big=mare;small=mic;tall=înalt;short=scund;fast=rapid;slow=încet;old=bătrân (vechi);new=nou;young=tânăr;beautiful=frumos;clean=curat;dirty=murdar;strong=puternic;easy=ușor;difficult=greu;long=lung'],
   ];
@@ -60,11 +60,14 @@
     const c = pick(rng, pentru(grade));
     return ex(S, c.tema, `Ce înseamnă cuvântul englezesc „${c.en}”?`, c.ro, altele(rng, c, grade, 'ro'), rng, { explicatie: `„${c.en}” = „${c.ro}”.` });
   });
+  // grupe în care un cuvânt ar putea intra la fel de bine (car: Toys / Transport; orange: Colours / Food; happy: Feelings / Adjectives)
+  const VECINE = [['Toys', 'Transport'], ['Colours', 'Food'], ['Adjectives', 'Feelings'], ['Adjectives', 'Weather'], ['Adjectives', 'Colours'], ['Places', 'House'], ['Places', 'School'], ['Jobs', 'School'], ['Numbers', 'Numbers 11–100'], ['Feelings', 'Weather'], ['Family', 'School'], ['Animals', 'Food'], ['Animals', 'Toys']];
+  const inrudite = (a, b) => VECINE.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
   gen('en-tema', S, 'Teme', [2, 3, 4], (rng, grade) => {
     const teme = [...new Set(pentru(grade).map((c) => c.tema))];
     const t = pick(rng, teme);
     const c = pick(rng, pentru(grade).filter((x) => x.tema === t));
-    const alte = sample(rng, pentru(grade).filter((x) => x.tema !== t), 3).map((x) => x.en);
+    const alte = sample(rng, pentru(grade).filter((x) => x.tema !== t && !inrudite(t, x.tema)), 3).map((x) => x.en);
     return ex(S, t, `Which word is from the group „${t}”?`, c.en, alte, rng, { explicatie: `„${c.en}” (${c.ro}) este din grupa „${t}”.` });
   });
   // ordinea zilelor și a lunilor
@@ -118,7 +121,7 @@
   const RO_CULORI = { red: 'roșu', yellow: 'galben', green: 'verde', blue: 'albastru', orange: 'portocaliu', purple: 'mov', brown: 'maro', pink: 'roz', white: 'alb', grey: 'gri', black: 'negru' };
   const COLORATE = ('🍌:yellow 🍋:yellow 🌽:yellow 🐥:yellow 🌻:yellow 🧀:yellow 🍓:red 🍒:red 🍅:red 🚒:red 🌹:red 🦞:red 🥦:green 🥒:green 🐸:green 🍀:green 🌲:green 🥬:green 🦖:green ' +
     '🫐:blue 🐋:blue 💧:blue 🥕:orange 🎃:orange 🍊:orange 🦊:orange 🐅:orange 🍇:purple 🍆:purple 🐻:brown 🍫:brown 🌰:brown 🥔:brown 🐷:pink 🦩:pink 🌸:pink ' +
-    '☁️:white ⛄:white 🥛:white 🦢:white 🐘:grey 🐺:grey 🐨:grey 🎱:black 🐈‍⬛:black 🎩:black 🐧:black')
+    '☁️:white ⛄:white 🥛:white 🦢:white 🐘:grey 🐺:grey 🐨:grey 🎱:black 🐈‍⬛:black 🎩:black')
     .split(' ')
     .map((x) => x.split(':'));
   B.date.COLORATE = COLORATE.map(([em, en]) => [em, en, RO_CULORI[en]]);

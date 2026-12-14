@@ -102,7 +102,7 @@
    * variante (pentru jocurile care nu pot afișa două coloane): „Ce se potrivește cu primul termen?”.
    * perechi: listă sau (grade, rng) => listă.
    */
-  function potrivire(id, subject, topic, grades, perechi, lectii, { enunt = 'Unește fiecare termen cu definiția lui.', coloane = ['Termen', 'Definiție'], intrebare = (a) => `Ce se potrivește cu „${a}”?`, n } = {}) {
+  function potrivire(id, subject, topic, grades, perechi, lectii, { enunt = 'Unește fiecare termen cu definiția lui.', coloane = ['Termen', 'Definiție'], intrebare = (a) => `Ce se potrivește cu „${a}”?`, n, conflict = () => false } = {}) {
     return gen(
       id,
       subject,
@@ -118,13 +118,13 @@
         const vB = new Set();
         for (const [a, b] of shuffle(rng, lista)) {
           if (ales.length >= k) break;
-          if (vA.has(a) || vB.has(b)) continue;
+          if (vA.has(a) || vB.has(b) || ales.some((p) => conflict(p, [a, b]))) continue;
           vA.add(a);
           vB.add(b);
           ales.push([a, b]);
         }
         const [a0, b0] = ales[0];
-        const gresite = [...ales.slice(1).map((p) => p[1]), ...shuffle(rng, lista.filter((p) => p[1] !== b0 && p[0] !== a0)).map((p) => p[1])];
+        const gresite = [...ales.slice(1).map((p) => p[1]), ...shuffle(rng, lista.filter((p) => p[1] !== b0 && p[0] !== a0 && !conflict(p, [a0, b0]))).map((p) => p[1])];
         const e = ex(subject, topic, intrebare(a0), b0, [...new Set(gresite)], rng);
         e.potrivire = { enunt, coloane, perechi: ales };
         return e;

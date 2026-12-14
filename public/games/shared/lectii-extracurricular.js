@@ -157,7 +157,7 @@
   // =================================================================== 💡 CULTURĂ GENERALĂ
   toateClasele('cultura', 'Știați că?', [
     ['spatiul', 'Soarele, Luna și planetele', [
-      ['Ce planetă locuim?', 'Pământul', 'Marte|Jupiter|Luna', '🌍'],
+      ['Pe ce planetă locuim?', 'Pământul', 'Marte|Jupiter|Luna', '🌍'],
       ['Ce luminează Pământul ziua?', 'Soarele', 'Luna|stelele|becurile', '☀️'],
       ['Ce vedem noaptea pe cer, care își schimbă forma (fazele)?', 'Luna', 'Soarele|norii|curcubeul', '🌙'],
       ['Care planetă este cea mai apropiată de Soare?', 'Mercur', 'Neptun|Pământ|Jupiter', '☀️'],
@@ -343,7 +343,7 @@
   const TEME_LIMBI = [
     ['salut', 'Primii pași', 'Salutul și politețea', 0, 'salut=salut=hallo=👋;bună ziua=bonjour=guten Tag=☀️;bună seara=bonsoir=guten Abend=🌆;noapte bună=bonne nuit=gute Nacht=🌙;la revedere=au revoir=auf Wiedersehen=🖐️;mulțumesc=merci=danke=🙏;te rog=s’il te plaît=bitte;da=oui=ja=✅;nu=non=nein=❌;scuze=pardon=Entschuldigung;bine=bien=gut=👍;Ce mai faci?=Comment ça va ?=Wie geht’s?;Cum te cheamă?=Comment tu t’appelles ?=Wie heißt du?;Mă numesc…=Je m’appelle…=Ich heiße…'],
     ['culori', 'Primii pași', 'Culorile', 0, 'roșu=rouge=rot=🔴;albastru=bleu=blau=🔵;verde=vert=grün=🟢;galben=jaune=gelb=🟡;negru=noir=schwarz=⚫;alb=blanc=weiß=⚪;portocaliu=orange=orange=🟠;mov=violet=lila=🟣;maro=marron=braun=🟤;roz=rose=rosa=🩷;gri=gris=grau'],
-    ['numere', 'Primii pași', 'Numerele', 0, 'zero=zéro=die Null=0️⃣;unu=un=eins=1️⃣;doi=deux=zwei=2️⃣;trei=trois=drei=3️⃣;patru=quatre=vier=4️⃣;cinci=cinq=fünf=5️⃣;șase=six=sechs=6️⃣;șapte=sept=sieben=7️⃣;opt=huit=acht=8️⃣;nouă=neuf=neun=9️⃣;zece=dix=zehn=🔟;unsprezece=onze=elf;doisprezece=douze=zwölf;douăzeci=vingt=zwanzig'],
+    ['numere', 'Primii pași', 'Numerele', 0, 'zero=zéro=null=0️⃣;unu=un=eins=1️⃣;doi=deux=zwei=2️⃣;trei=trois=drei=3️⃣;patru=quatre=vier=4️⃣;cinci=cinq=fünf=5️⃣;șase=six=sechs=6️⃣;șapte=sept=sieben=7️⃣;opt=huit=acht=8️⃣;nouă=neuf=neun=9️⃣;zece=dix=zehn=🔟;unsprezece=onze=elf;doisprezece=douze=zwölf;douăzeci=vingt=zwanzig'],
     ['animale', 'Lumea din jur', 'Animalele', 1, 'pisică=le chat=die Katze=🐱;câine=le chien=der Hund=🐶;pasăre=l’oiseau=der Vogel=🐦;pește=le poisson=der Fisch=🐟;vacă=la vache=die Kuh=🐄;cal=le cheval=das Pferd=🐴;porc=le cochon=das Schwein=🐷;rață=le canard=die Ente=🦆;oaie=le mouton=das Schaf=🐑;iepure=le lapin=der Hase=🐰;șoarece=la souris=die Maus=🐭;leu=le lion=der Löwe=🦁;tigru=le tigre=der Tiger=🐯;elefant=l’éléphant=der Elefant=🐘;maimuță=le singe=der Affe=🐒;urs=l’ours=der Bär=🐻;broască=la grenouille=der Frosch=🐸;șarpe=le serpent=die Schlange=🐍;găină=la poule=das Huhn=🐔;albină=l’abeille=die Biene=🐝;fluture=le papillon=der Schmetterling=🦋;vulpe=le renard=der Fuchs=🦊;lup=le loup=der Wolf=🐺;bufniță=la chouette=die Eule=🦉;girafă=la girafe=die Giraffe=🦒'],
     ['familia', 'Lumea din jur', 'Familia', 1, 'mamă=la mère=die Mutter=👩;tată=le père=der Vater=👨;soră=la sœur=die Schwester=👧;frate=le frère=der Bruder=👦;bunică=la grand-mère=die Großmutter=👵;bunic=le grand-père=der Großvater=👴;bebeluș=le bébé=das Baby=👶;familie=la famille=die Familie=👪;prieten=l’ami=der Freund=🧑‍🤝‍🧑;copil=l’enfant=das Kind=🧒'],
     ['corpul', 'Lumea din jur', 'Corpul', 1, 'cap=la tête=der Kopf=🙂;ochi=l’œil=das Auge=👁️;ureche=l’oreille=das Ohr=👂;nas=le nez=die Nase=👃;gură=la bouche=der Mund=👄;mână=la main=die Hand=✋;picior=la jambe=das Bein=🦵;dinte=la dent=der Zahn=🦷;deget=le doigt=der Finger=☝️;braț=le bras=der Arm=💪;burtă=le ventre=der Bauch;păr=les cheveux=die Haare=💇'],

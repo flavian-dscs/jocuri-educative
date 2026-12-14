@@ -22,13 +22,14 @@ const valid = (ex, eticheta) => {
   assert.ok(ex.choices.length >= 2 && ex.choices.length <= 4, `${eticheta}: ${ex.prompt} (${ex.choices.length} variante)`);
   assert.ok(ex.correctIndex >= 0 && ex.correctIndex < ex.choices.length, `${eticheta}: ${ex.prompt}`);
   assert.strictEqual(new Set(ex.choices).size, ex.choices.length, `${eticheta}: variante duplicate la „${ex.prompt}”`);
-  for (const c of ex.choices) assert.ok(c !== '' && !/undefined|NaN|null/.test(c), `${eticheta}: variantă ciudată „${c}” la „${ex.prompt}”`);
+  // „null” e cuvânt real în germană (zero)
+  for (const c of ex.choices) assert.ok(c !== '' && !/undefined|NaN/.test(c) && !(/null/.test(c) && !/german|^de-|Was ist|deutsch/i.test(eticheta + ' ' + ex.prompt)), `${eticheta}: variantă ciudată „${c}” la „${ex.prompt}”`);
   if (ex.potrivire) {
     const P = ex.potrivire.perechi;
     assert.ok(P.length >= 2 && P.length <= 4, `${eticheta}: ${P.length} perechi`);
     assert.strictEqual(new Set(P.map((p) => p[0])).size, P.length, `${eticheta}: termeni repetați`);
     assert.strictEqual(new Set(P.map((p) => p[1])).size, P.length, `${eticheta}: definiții repetate ${JSON.stringify(P)}`);
-    for (const p of P) assert.ok(p.every((x) => typeof x === 'string' && x && !/undefined|NaN|null/.test(x)), `${eticheta}: pereche ciudată ${JSON.stringify(p)}`);
+    for (const p of P) assert.ok(p.every((x) => typeof x === 'string' && x && !/undefined|NaN/.test(x) && (x !== 'null' || /german/.test(eticheta))), `${eticheta}: pereche ciudată ${JSON.stringify(p)}`);
     assert.strictEqual(ex.choices[ex.correctIndex], P[0][1], `${eticheta}: varianta simplă nu se potrivește cu prima pereche`);
     assert.ok(ex.potrivire.enunt, eticheta);
   }

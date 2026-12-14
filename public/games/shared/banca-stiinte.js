@@ -40,7 +40,9 @@
     const alte = sample(rng, ANIMALE.filter((x) => x.grupa !== g), 3);
     return e('Grupele de animale', `Care dintre acestea este ${GRUPA_UNU[g]}?`, a.nume, alte.map((x) => x.nume), rng, { explicatie: `${a.nume} este ${GRUPA_UNU[g]}.${a.nume === 'delfin' || a.nume === 'balenă' || a.nume === 'liliac' ? ' Deși pare altfel, își hrănește puii cu lapte!' : ''}` });
   }, ['3-stiinte-ciclul-animalelor', '2-explorare-animale-2']);
-  intrus('st-intrus-grupe', S, 'Grupele de animale', [2, 3, 4], Object.fromEntries(Object.entries(GRUPE).filter(([k]) => k !== 'amfibieni').map(([k, v]) => [k, v.split(' ').map((w) => w.split(':')[0].replace('-', ' '))])), ['3-stiinte-ciclul-animalelor', '2-explorare-animale-2']);
+  // fără animalele „care par din altă grupă” (delfinul, balena, liliacul, pinguinul, struțul): copilul ar putea alege după locul unde trăiesc
+  const PAR_ALTFEL = ['delfin', 'balenă', 'liliac', 'pinguin', 'struț'];
+  intrus('st-intrus-grupe', S, 'Grupele de animale', [2, 3, 4], Object.fromEntries(Object.entries(GRUPE).filter(([k]) => k !== 'amfibieni').map(([k, v]) => [k, v.split(' ').map((w) => w.split(':')[0].replace('-', ' ')).filter((x) => !PAR_ALTFEL.includes(x))])), ['3-stiinte-ciclul-animalelor', '2-explorare-animale-2'], { intrebare: 'Care animal este din altă grupă (mamifere, păsări, pești, reptile, insecte)?' });
 
   const INVELIS = {
     pene: ANIMALE.filter((a) => a.grupa === 'păsări').map((a) => a.nume),
@@ -54,7 +56,7 @@
     return e('Corpul animalelor', `Care animal are corpul acoperit cu ${t}?`, corect, alte, rng, { visual: EM[corect], explicatie: `${corect}: ${t}. ${t === 'pene' ? 'Păsările au pene.' : t === 'solzi' ? 'Peștii au solzi.' : 'Multe mamifere au blană.'}` });
   }, ['1-explorare-animalele-1', '2-explorare-animale-2']);
 
-  const PUI = [['vacă', 'vițel'], ['cal', 'mânz'], ['oaie', 'miel'], ['capră', 'ied'], ['porc', 'purcel'], ['câine', 'cățel'], ['pisică', 'pisoi'], ['găină', 'puișor'], ['rață', 'rățușcă'], ['urs', 'ursuleț'], ['broască', 'mormoloc'], ['fluture', 'omidă'], ['gâscă', 'boboc'], ['leu', 'pui de leu']];
+  const PUI = [['vacă', 'vițel'], ['cal', 'mânz'], ['oaie', 'miel'], ['capră', 'ied'], ['porc', 'purcel'], ['câine', 'cățel'], ['pisică', 'pisoi'], ['găină', 'puișor'], ['rață', 'rățușcă'], ['urs', 'ursuleț'], ['broască', 'mormoloc'], ['fluture', 'omidă'], ['leu', 'pui de leu']];
   gen('st-pui', S, 'Puii animalelor', [1, 2, 3], (rng) => {
     const [a, p] = pick(rng, PUI);
     return e('Puii animalelor', `Cum se numește puiul de ${a}?`, p, sample(rng, PUI.filter((x) => x[0] !== a).map((x) => x[1]), 3), rng, { visual: EM[a] });
@@ -68,10 +70,10 @@
     pădure: 'urs lup vulpe căprioară veveriță bufniță mistreț cerb râs ciocănitoare'.split(' '),
     'apă dulce (râuri, lacuri)': 'crap știucă păstrăv somn broască caras'.split(' '),
     'mări și oceane': 'delfin balenă rechin caracatiță meduză ton'.split(' '),
-    'gospodăria omului': 'vacă oaie capră porc găină rață cal curcan'.split(' '),
+    'gospodăria omului': 'vacă oaie capră porc găină cal curcan'.split(' '),
     savană: 'leu girafă zebră elefant antilopă rinocer'.split(' '),
     deșert: 'cămilă scorpion șopârlă-de-deșert'.split(' ').map((x) => x.replace(/-/g, ' ')),
-    'ținuturi polare': 'urs polar|pinguin|focă|vulpe polară|morsă'.split('|'),
+    'ținuturi polare': 'urs polar|pinguin|vulpe polară'.split('|'),
   };
   gen('st-mediu', S, 'Mediul de viață', [1, 2, 3, 4], (rng) => {
     const m = pick(rng, Object.keys(MEDIU));

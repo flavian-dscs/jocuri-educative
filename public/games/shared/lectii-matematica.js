@@ -120,10 +120,11 @@
       explicatie: `Ne uităm la cifra din dreapta ordinului: dacă e 5 sau mai mare, rotunjim în sus; altfel, în jos. ${num(n)} ≈ ${num(r)}.`,
     });
   }
+  const zeci = (n) => (n === 1 ? '1 zece' : `${n} zeci`);
   function problemaAdunare(rng, max, recap) {
     const [ce, o] = pick(rng, LUCRURI);
     const [p1, p2] = shuffle(rng, NUME_COPII);
-    const a = range(1, max - 1, rng);
+    const a = range(2, max - 1, rng); // de la 2: „are 1 baloane” n-ar suna bine
     const b = range(1, max - a, rng);
     const tip = range(0, recap ? 1 : 3, rng);
     if (tip === 0) return ex(`${p1} are ${de(a, ce)}. Primește încă ${b}. Câte ${ce} are acum?`, a + b, nr(a + b, rng, { min: 1 }).concat(String(Math.abs(a - b))), rng, { visual: o, explicatie: `„Primește” înseamnă adunare: ${a} + ${b} = ${a + b}.` });
@@ -196,7 +197,7 @@
         const a = range(1, 9, rng) * 10;
         const b = range(1, 10 - a / 10, rng) * 10;
         return rng() < 0.5
-          ? ex(`${a} + ${b} = ?`, a + b, nr(a + b, rng, { pas: 10 }), rng, { explicatie: `${a / 10} zeci + ${b / 10} zeci = ${(a + b) / 10} zeci = ${a + b}.` })
+          ? ex(`${a} + ${b} = ?`, a + b, nr(a + b, rng, { pas: 10 }), rng, { explicatie: `${zeci(a / 10)} + ${zeci(b / 10)} = ${zeci((a + b) / 10)} = ${a + b}.` })
           : ex(`${a + b} – ${b} = ?`, a, nr(a, rng, { pas: 10 }), rng, { explicatie: `${(a + b) / 10} zeci – ${b / 10} zeci = ${a / 10} zeci = ${a}.` });
       },
     ],

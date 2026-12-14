@@ -10,7 +10,7 @@
   const M = 'muzica';
   const INSTRUMENTE = {
     'instrumente cu coarde': ['vioara:🎻', 'chitara:🎸', 'violoncelul', 'harpa', 'contrabasul', 'țambalul', 'mandolina', 'cobza', 'viola', 'banjoul'],
-    'instrumente de suflat': ['flautul', 'trompeta:🎺', 'naiul', 'clarinetul', 'saxofonul:🎷', 'fluierul', 'tubul', 'oboiul', 'fagotul', 'trombonul', 'buciumul', 'cimpoiul', 'cavalul'],
+    'instrumente de suflat': ['flautul', 'trompeta:🎺', 'naiul', 'clarinetul', 'saxofonul:🎷', 'fluierul', 'tuba', 'oboiul', 'fagotul', 'trombonul', 'buciumul', 'cimpoiul', 'cavalul'],
     'instrumente de percuție': ['toba:🥁', 'xilofonul', 'tamburina', 'triunghiul', 'castanietele', 'cinelele', 'gongul', 'timpanul', 'maracasul'],
     'instrumente cu clape': ['pianul:🎹', 'orga', 'acordeonul:🪗', 'sintetizatorul', 'clavecinul'],
   };
@@ -24,7 +24,7 @@
   });
   gen('mu-ce-instrument', M, 'Instrumentele muzicale', [1, 2], (rng) => {
     const i = pick(rng, INSTR.filter((x) => x.emoji));
-    return ex(M, 'Instrumentele muzicale', 'Ce instrument este acesta?', i.nume, sample(rng, INSTR.filter((x) => x.nume !== i.nume), 3).map((x) => x.nume), rng, { visual: i.emoji });
+    return ex(M, 'Instrumentele muzicale', 'Ce instrument este acesta?', i.nume, sample(rng, INSTR.filter((x) => x.fam !== i.fam), 3).map((x) => x.nume), rng, { visual: i.emoji });
   });
   intrus('mu-intrus', M, 'Instrumentele muzicale', [2, 3, 4], Object.fromEntries(Object.entries(INSTRUMENTE).map(([k, l]) => [k, l.map((x) => x.split(':')[0])])));
   const NOTE = ['do', 're', 'mi', 'fa', 'sol', 'la', 'si'];
@@ -39,13 +39,15 @@
     const [n, d] = pick(rng, DURATE);
     return ex(M, 'Durata notelor', `Câți timpi durează ${n}?`, d, DURATE.map((x) => x[1]), rng, { visual: '🎵', explicatie: 'Întreaga = 2 doimi = 4 pătrimi = 8 optimi.' });
   });
+  // [sunetul, întrebarea (o singură însușire), răspunsul corect, opusul]: un tunet e și tare, și grav, așa că întrebăm doar despre o însușire
   const CALITATI = [
-    ['un sunet foarte tare, ca un tunet', 'intensitate mare (forte)'], ['o șoaptă', 'intensitate mică (piano)'], ['ciripitul unei păsărele', 'sunet înalt (acut)'],
-    ['mormăitul unui urs', 'sunet jos (grav)'], ['sunetul lung al unei sirene', 'sunet lung'], ['o bătaie scurtă din palme', 'sunet scurt'],
+    ['un tunet', 'Cât de tare este', 'tare (forte)', 'încet (piano)'], ['o șoaptă', 'Cât de tare este', 'încet (piano)', 'tare (forte)'],
+    ['ciripitul unei păsărele', 'Cum este sunetul, înalt sau jos, la', 'înalt (acut)', 'jos (grav)'], ['mormăitul unui urs', 'Cum este sunetul, înalt sau jos, la', 'jos (grav)', 'înalt (acut)'],
+    ['sunetul unei sirene care ține mult', 'Cât durează', 'mult (sunet lung)', 'puțin (sunet scurt)'], ['o bătaie din palme', 'Cât durează', 'puțin (sunet scurt)', 'mult (sunet lung)'],
   ];
   gen('mu-sunete', M, 'Sunetele', [1, 2], (rng) => {
-    const [s, c] = pick(rng, CALITATI);
-    return ex(M, 'Sunetele', `Cum este ${s}?`, c, sample(rng, CALITATI.filter((x) => x[1] !== c).map((x) => x[1]), 3), rng, { visual: '🔊' });
+    const [s, q, c, opus] = pick(rng, CALITATI);
+    return ex(M, 'Sunetele', `${q} ${s}?`, c, [opus], rng, { visual: '🔊' });
   });
 
   // =================================================================== ARTE VIZUALE
@@ -104,7 +106,7 @@
     ['Primești un cadou de ziua ta.', 'bucurie'], ['Ți s-a pierdut jucăria preferată.', 'tristețe'], ['Cineva îți strică desenul intenționat.', 'furie'],
     ['Auzi un tunet puternic noaptea.', 'frică'], ['Vezi un curcubeu dublu.', 'uimire'], ['Găsești un vierme în măr.', 'dezgust'], ['Prietenul tău se mută în alt oraș.', 'tristețe'],
     ['Câștigi un concurs.', 'bucurie'], ['Un câine mare latră la tine.', 'frică'], ['Afli că mergi în excursie.', 'bucurie'], ['Un coleg ia mingea fără să întrebe.', 'furie'], ['Un magician scoate un iepure din pălărie.', 'uimire'],
-    ['Bunicii vin în vizită după mult timp.', 'bucurie'], ['Te-ai rătăcit de părinți în magazin.', 'frică'], ['Colegul râde de desenul tău.', 'tristețe'],
+    ['Bunicii vin în vizită după mult timp.', 'bucurie'], ['Te-ai rătăcit de părinți în magazin.', 'frică'], ['Bunicii pleacă acasă după vacanță.', 'tristețe'],
     ['Fratele mai mic îți rupe caietul.', 'furie'], ['Afli că pisica ta a avut pui.', 'bucurie'], ['Vezi un păianjen mare pe perete, noaptea.', 'frică'],
     ['Mirosi laptele stricat.', 'dezgust'], ['Prietenul cel mai bun nu vine la ziua ta.', 'tristețe'], ['Primești diploma la serbare.', 'bucurie'],
     ['Cineva te împinge la rând.', 'furie'], ['Vezi zăpadă în luna mai.', 'uimire'], ['Câinele tău e bolnav.', 'tristețe'], ['Calci într-o băltoacă murdară și noroioasă.', 'dezgust'],
@@ -231,7 +233,7 @@
     const [em, f] = pick(rng, FORME_OBIECTE);
     return ex(A, 'Formele', 'Ce formă are?', f, [...new Set(FORME_OBIECTE.map((x) => x[1]))], rng, { visual: em });
   });
-  const GENURI = [['chipul unei persoane', 'portret'], ['chipul pictorului însuși', 'autoportret'], ['munți, păduri și un râu', 'peisaj'], ['marea cu valuri și corăbii', 'peisaj marin'], ['fructe și o vază cu flori, pe masă', 'natură statică'], ['o luptă sau o bătălie din trecut', 'pictură istorică'], ['oameni la muncă pe câmp', 'scenă din viața de zi cu zi']];
+  const GENURI = [['chipul unei persoane', 'portret'], ['chipul pictorului însuși', 'autoportret'], ['munți, păduri și un râu', 'peisaj'], ['fructe și o vază cu flori, pe masă', 'natură statică'], ['o luptă sau o bătălie din trecut', 'pictură istorică'], ['oameni la muncă pe câmp', 'scenă din viața de zi cu zi']];
   gen('ar-genuri', A, 'Genurile picturii', [3, 4], (rng) => {
     const [ce, g] = pick(rng, GENURI);
     return ex(A, 'Genurile picturii', `Cum se numește o pictură care arată ${ce}?`, g, GENURI.filter((x) => x[1] !== g).map((x) => x[1]), rng, { visual: '🖼️' });
@@ -266,7 +268,7 @@
     'des – e sănătos': ['mere', 'morcovi', 'lapte', 'iaurt', 'apă', 'pește', 'ouă', 'fasole', 'brânză', 'supă de legume', 'pâine integrală', 'prune', 'salată de legume', 'nuci'],
     'rar – doar din când în când': ['bomboane', 'chipsuri', 'suc acidulat', 'prăjituri', 'gogoși', 'cartofi prăjiți', 'acadele', 'hamburgeri', 'vată de zahăr', 'napolitane'],
   }, [], { intrebare: (x) => `Cât de des e bine să avem în meniu: ${x}?` });
-  const IGIENA = [['periuța și pasta de dinți', 'ne spălăm pe dinți', '🪥'], ['săpunul', 'ne spălăm pe mâini', '🧼'], ['pieptenele', 'ne pieptănăm', '💇'], ['prosopul', 'ne ștergem după ce ne spălăm', '🧺'], ['batista', 'ne suflăm nasul', '🤧'], ['foarfeca de unghii', 'ne tăiem unghiile', '✂️'], ['șamponul', 'ne spălăm pe cap', '🧴'], ['dușul', 'ne spălăm pe tot corpul', '🚿']];
+  const IGIENA = [['periuța și pasta de dinți', 'ne spălăm pe dinți', '🪥'], ['săpunul', 'ne spălăm pe mâini', '🧼'], ['pieptenele', 'ne pieptănăm', '💇'], ['prosopul', 'ne ștergem după ce ne spălăm', '🧺'], ['batista', 'ne suflăm nasul', '🤧'], ['foarfeca de unghii', 'ne tăiem unghiile', '✂️'], ['șamponul', 'ne spălăm pe cap', '🧴']];
   gen('dp-igiena', D, 'Igiena', [1, 2], (rng) => {
     const [o, f, em] = pick(rng, IGIENA);
     const alte = sample(rng, IGIENA.filter((x) => x[0] !== o), 3);
@@ -317,8 +319,8 @@
   gen('dp-ziua-mea', D, 'Ziua mea', [1, 2], (rng) => {
     const i = range(0, ZIUA.length - 2, rng);
     return rng() < 0.5
-      ? ex(D, 'Ziua mea', `Ce faci de obicei după ce ${ZIUA_TU[i]}?`, ZIUA[i + 1], sample(rng, ZIUA.filter((_, j) => j !== i + 1 && j !== i), 3), rng, { visual: '🕘' })
-      : ex(D, 'Ziua mea', `Ce faci de obicei înainte să ${ZIUA_TU[i + 1]}?`, ZIUA[i], sample(rng, ZIUA.filter((_, j) => j !== i && j !== i + 1), 3), rng, { visual: '🕘' });
+      ? ex(D, 'Ziua mea', `Ce faci de obicei după ce ${ZIUA_TU[i]}?`, ZIUA[i + 1], sample(rng, ZIUA.filter((_, j) => j < i - 1 || j > i + 2), 3), rng, { visual: '🕘' })
+      : ex(D, 'Ziua mea', `Ce faci de obicei înainte să ${ZIUA_TU[i + 1]}?`, ZIUA[i], sample(rng, ZIUA.filter((_, j) => j < i - 1 || j > i + 2), 3), rng, { visual: '🕘' });
   });
 
 
