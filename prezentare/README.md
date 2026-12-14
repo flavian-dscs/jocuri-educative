@@ -10,4 +10,6 @@ Copiezi tot conținutul acestui folder (`index.html`, `css/`, `js/`, `img/`, `fo
 - butonul „Contactează DSCS” (secțiunea finală) duce acum la https://dscs.ro: pune adresa de e-mail sau pagina de contact;
 - logo-ul DSCS, dacă vrei să apară în meniu (acum e un zar 🎲).
 
-`parteneri/` conține prezentarea PDF pentru parteneri (programul PRIMII) și sursa ei HTML.
+`parteneri/` conține prezentările PDF și sursele lor HTML:
+- `DSCS-Jocuri-educationale-Parteneri.pdf`: prezentarea generală pentru parteneri (școli, primării, ONG-uri, companii);
+- `DSCS-Jocuri-educationale-PRIMII.pdf`: varianta pentru proiectele din programul PRIMII.

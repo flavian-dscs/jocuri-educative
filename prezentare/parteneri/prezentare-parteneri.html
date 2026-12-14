@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><title>DSCS · Jocuri educaționale · prezentare pentru parteneri</title>
+<style>@font-face { font-family: 'Baloo 2'; font-weight: 400 800; src: url('../fonts/baloo-ext.woff2') format('woff2'); unicode-range: U+0100-02FF, U+1E00-1EFF, U+2020, U+20A0-20C4; }
+@font-face { font-family: 'Baloo 2'; font-weight: 400 800; src: url('../fonts/baloo.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: 'Nunito'; font-weight: 200 1000; src: url('../fonts/nunito-ext.woff2') format('woff2'); unicode-range: U+0100-02FF, U+1E00-1EFF, U+2020, U+20A0-20C4; }
+@font-face { font-family: 'Nunito'; font-weight: 200 1000; src: url('../fonts/nunito.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212; }
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #555; }
+body { font-family: 'Nunito', sans-serif; color: #24163f; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slide { position: relative; width: 1920px; height: 1080px; padding: 90px 120px 110px; overflow: hidden; page-break-after: always; break-after: page; margin: 0 auto 20px; background: #fff8ef; }
+@media print { .slide { margin: 0; } }
+h1, h2 { font-family: 'Baloo 2', sans-serif; line-height: 1.05; margin: 0 0 40px; }
+h1 { font-size: 120px; } h2 { font-size: 70px; max-width: 1500px; }
+.pill { display: inline-block; padding: 10px 26px; border-radius: 99px; font-weight: 900; font-size: 26px; margin-bottom: 26px; background: rgba(255,255,255,.15); color: #fff; box-shadow: inset 0 0 0 2px rgba(255,255,255,.35); }
+.pill.v { background: #efe6ff; color: #7b2ff7; box-shadow: none; }
+.lead { font-size: 36px; line-height: 1.45; max-width: 1200px; }
+.lead.c { text-align: center; margin: 50px auto 0; }
+.mic { font-size: 24px; color: #5d5478; margin-top: 30px; }
+footer { position: absolute; left: 120px; right: 120px; bottom: 40px; display: flex; justify-content: space-between; font-size: 20px; font-weight: 800; opacity: .55; }
+.inchis, .mov, .copertă { color: #fff; }
+.inchis { background: radial-gradient(circle at 15% 20%, #4b1fb0, transparent 50%), radial-gradient(circle at 85% 80%, #b0157a, transparent 50%), #160b33; }
+.mov { background: linear-gradient(150deg, #2a0f6b, #4a1294 50%, #8a1276); }
+.copertă { background: radial-gradient(circle at 20% 20%, #4b1fb0 0, transparent 45%), radial-gradient(circle at 85% 70%, #b0157a 0, transparent 45%), radial-gradient(circle at 60% 10%, #0f5fd1 0, transparent 40%), #160b33; display: flex; align-items: center; gap: 60px; }
+.cc { background: linear-gradient(90deg, #ffd319, #ff8a00, #ff2e88, #b98bff, #00c9b7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.cop-text { flex: 1.15; }
+.colaj { flex: 1; position: relative; height: 760px; }
+.colaj img { position: absolute; width: 560px; border-radius: 26px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.7); border: 6px solid #fff; }
+.colaj img:nth-child(1) { left: 40px; top: 0; transform: rotate(-6deg); }
+.colaj img:nth-child(2) { left: 230px; top: 180px; transform: rotate(5deg); }
+.colaj img:nth-child(3) { left: 0; top: 380px; transform: rotate(-3deg); }
+.colaj img:nth-child(4) { left: 250px; top: 520px; transform: rotate(7deg); }
+.cols3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.cols4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-top: 60px; }
+.box { background: #fff; border-radius: 30px; padding: 40px; box-shadow: 0 24px 50px -24px rgba(40,10,90,.45); font-size: 28px; line-height: 1.45; }
+.box p { margin: 10px 0 0; color: #5d5478; }
+.box b { font-size: 30px; }
+.box i { display: block; margin-top: 10px; font-size: 21px; font-weight: 800; color: #8a80a6; font-style: normal; }
+.big { font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 96px; line-height: 1; margin-bottom: 14px; }
+.r { color: #ff2e88; } .o { color: #ff8a00; } .v { color: #7b2ff7; } .t { color: #00a99a; } .a { color: #2d7dff; } .g { color: #1fae5b; }
+.dov { gap: 26px; } .dov .box { padding: 30px 34px; font-size: 24px; } .dov .big { font-size: 68px; margin-bottom: 8px; } .dov .box b { font-size: 28px; }
+.bara { display: flex; height: 130px; border-radius: 28px; overflow: hidden; font-weight: 900; font-size: 34px; color: #fff; margin-top: 30px; }
+.bara div { display: grid; place-items: center; }
+.bara .a { flex: 5; background: #b9a6e8; } .bara .b { flex: 20; background: #8f74df; } .bara .c { flex: 12; background: #6c4fd4; } .bara .d { flex: 8; background: linear-gradient(135deg, #ff2e88, #ff8a00); }
+.min { display: flex; justify-content: space-between; font-weight: 900; font-size: 26px; color: #5d5478; margin-top: 10px; }
+.pas { background: #fff; border-radius: 26px; padding: 30px; font-size: 26px; color: #5d5478; box-shadow: 0 24px 50px -24px rgba(40,10,90,.45); line-height: 1.4; }
+.pas b { display: block; color: #24163f; font-size: 30px; margin-bottom: 10px; }
+.cifre { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-top: 70px; }
+.cifre div { background: rgba(255,255,255,.1); border-radius: 30px; padding: 46px 40px; box-shadow: inset 0 0 0 2px rgba(255,255,255,.2); }
+.cifre b { display: block; font-family: 'Baloo 2', sans-serif; font-size: 130px; line-height: 1; color: #ffd319; }
+.cifre span { font-size: 32px; font-weight: 800; }
+.grila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.j { display: flex; gap: 20px; background: #fff; color: #24163f; border-radius: 24px; padding: 16px; align-items: center; box-shadow: 0 20px 40px -20px rgba(0,0,0,.6); }
+.j img { width: 210px; height: 140px; object-fit: cover; object-position: top; border-radius: 14px; flex: none; }
+.j b { display: block; font-size: 27px; font-family: 'Baloo 2', sans-serif; line-height: 1.1; margin-bottom: 6px; }
+.j span { display: block; font-size: 19px; line-height: 1.35; color: #5d5478; }
+.j i { display: inline-block; margin-top: 8px; font-style: normal; font-weight: 900; font-size: 16px; padding: 3px 12px; border-radius: 99px; background: #efe6ff; color: #7b2ff7; }
+.unelte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.unelte div { background: #fff; border-radius: 24px; overflow: hidden; box-shadow: 0 24px 50px -24px rgba(40,10,90,.45); }
+.unelte img { width: 100%; height: 175px; object-fit: cover; object-position: top; }
+.unelte b { display: block; font-size: 28px; padding: 16px 24px 4px; }
+.unelte span { display: block; font-size: 22px; color: #5d5478; padding: 0 24px 20px; }
+.fam { display: flex; gap: 60px; align-items: center; }
+.fam-text { flex: 1; }
+.fam ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 20px; font-size: 32px; }
+.fam li { background: rgba(255,255,255,.08); border-radius: 22px; padding: 18px 26px; box-shadow: inset 0 0 0 2px rgba(255,255,255,.14); }
+.pret { display: inline-block; background: #ffd319; color: #24163f; font-weight: 900; font-size: 30px; padding: 14px 28px; border-radius: 20px; margin-top: 30px; }
+.tel { display: flex; gap: 26px; }
+.tel img { width: 250px; height: 540px; object-fit: cover; object-position: top; border-radius: 34px; border: 10px solid #111; box-shadow: 0 30px 60px -20px rgba(0,0,0,.8); }
+.tel img:nth-child(2) { transform: translateY(-40px); }
+.primii { display: grid; grid-template-columns: 1fr 1.35fr; gap: 40px; }
+.mov2 { background: linear-gradient(150deg, #7b2ff7, #ff2e88); color: #fff; }
+.mov2 b.t { color: #fff; font-size: 34px; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 14px 24px; margin: 24px 0 0; font-size: 26px; }
+dt { font-weight: 900; opacity: .85; } dd { margin: 0; font-weight: 700; }
+table { border-collapse: collapse; width: 100%; background: #fff; border-radius: 30px; overflow: hidden; box-shadow: 0 24px 50px -24px rgba(40,10,90,.45); font-size: 25px; }
+th { background: linear-gradient(90deg, #7b2ff7, #ff2e88); color: #fff; text-align: left; padding: 18px 26px; font-size: 27px; }
+td { padding: 15px 26px; border-top: 1px solid #f0e9fb; } td:first-child { font-weight: 900; width: 36%; }
+.atentie { margin-top: 30px; font-size: 24px; color: #5d5478; border: 3px dashed #ff8a00; border-radius: 20px; padding: 16px 26px; background: #fff; }
+.pasi .box { color: #24163f; } .pasi .big { color: #ff2e88; }
+.cta { text-align: center; font-family: 'Baloo 2', sans-serif; font-size: 54px; font-weight: 800; color: #ffd319; margin-top: 40px; }
+.bib ol { font-size: 23px; line-height: 1.4; padding-left: 36px; margin: 0; columns: 2; column-gap: 60px; }
+.bib li { margin-bottom: 14px; break-inside: avoid; }
+.bib h2 { margin-bottom: 30px; }
+.lacls { display: grid; grid-template-columns: 1.15fr 1fr; gap: 50px; align-items: center; }
+.lacls img { width: 100%; border-radius: 24px; box-shadow: 0 24px 50px -24px rgba(40,10,90,.45); }
+.lacls ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.lacls b { display: block; font-size: 30px; } .lacls span { display: block; font-size: 23px; color: #5d5478; }
+.parteneri { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-top: 10px; }
+.parteneri .em { font-size: 72px; line-height: 1; margin-bottom: 14px; } .parteneri b { display: block; font-size: 32px; margin-bottom: 10px; } .parteneri p { font-size: 24px; margin: 0; }
+</style></head><body><section class="slide copertă"><div class="cop-text"><span class="pill">Prezentare pentru parteneri · decembrie 2026</span>
+<h1>Jocuri educaționale<br>pentru <span class="cc">clasele 0–IV</span></h1>
+<p class="lead">5–10 minute de joc la finalul orei, care fixează lecția. Dezvoltate de DSCS pentru școlile primare din România: la clasă, pe tabla interactivă, și acasă, cu familia.</p></div>
+<div class="colaj"><img src="../img/jocuri/tara-tara.webp" alt=""><img src="../img/jocuri/sotron.webp" alt=""><img src="../img/jocuri/escape-classroom.webp" alt=""><img src="../img/jocuri/matematica-aventurilor.webp" alt=""></div><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>1</span></footer></section><section class="slide alb"><span class="pill v">Contextul</span><h2>Lecția de azi se uită repede, dacă nu e exersată</h2>
+<div class="cols3">
+<div class="box"><div class="big r">📉</div><p>Fără exersare, mare parte din ce s-a predat se pierde în câteva zile. Recitirea dă impresia că știi, dar nu fixează.</p></div>
+<div class="box"><div class="big o">🎯</div><p>Copiii învață cu plăcere când se joacă. Un joc cunoscut, cu reguli simple, îi face pe toți să participe, inclusiv pe cei care rămân de obicei în urmă.</p></div>
+<div class="box"><div class="big v">45 min</div><p>Ora de curs e plină. Avem nevoie de o metodă care să încapă în ultimele minute, fără pregătire suplimentară pentru învățător.</p></div>
+</div><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>2</span></footer></section><section class="slide alb"><span class="pill v">Soluția</span><h2>Ultimele 5–10 minute ale orei devin recapitulare prin joc</h2>
+<div class="bara"><div class="a"></div><div class="b">Predarea lecției</div><div class="c">Exersare</div><div class="d">🎮 Joc de fixare</div></div>
+<div class="min"><span>0'</span><span>45'</span></div>
+<div class="cols4">
+<div class="pas"><b>1 · 📚 Alegi lecția</b>427 de lecții din programa claselor 0–IV sau întrebările proprii.</div>
+<div class="pas"><b>2 · 📺 Pornești jocul</b>Tablă interactivă, videoproiector sau tabletă; 2 elevi, echipe sau toată clasa.</div>
+<div class="pas"><b>3 · 🙋 Elevii răspund</b>Fiecare mutare e o întrebare. Răspunsul corect apare imediat, cu explicație.</div>
+<div class="pas"><b>4 · 📊 Vezi ce e greu</b>Raportul arată ce trebuie reluat, pe întrebare și pe elev.</div>
+</div><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>3</span></footer></section><section class="slide inchis"><span class="pill">Ce am construit</span><h2>O platformă completă, gata de folosit la clasă</h2>
+<div class="cifre"><div><b>18</b><span>jocuri pentru clasă</span></div><div><b>427</b><span>lecții din programă</span></div><div><b>22</b><span>materii și domenii</span></div><div><b>0–IV</b><span>clasele primare</span></div></div>
+<p class="lead c">Exercițiile sunt scrise de echipa DSCS după programa școlară și se generează mereu altele, cu explicație. Platforma funcționează în browser, fără instalare: <b>jocuri.dscs.ro</b></p><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>4</span></footer></section><section class="slide mov"><span class="pill">Jocurile (1/2)</span><h2>Jocurile copilăriei, mutate pe tablă</h2><div class="grila"><div class="j"><img src="../img/jocuri/tara-tara.webp" alt=""><div><b>⚔️ Țară, țară, vrem ostași!</b><span>Jocul de curte devenit duel pe tablă: ecranul se împarte în două, iar fiecare echipă își trimite „ostașul” la tablă.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/sotron.webp" alt=""><div><b>👣 Șotron</b><span>Doi elevi sar în același timp din căsuță în căsuță spre „Cer”.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/elasticul.webp" alt=""><div><b>🤸 Elasticul</b><span>Elasticul urcă de la glezne până la gât.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/ratele-si-vanatorii.webp" alt=""><div><b>🦆 Rațele și vânătorii</b><span>Vânătorii aruncă mingea: răspunde înainte să ajungă la rață!</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/fazan.webp" alt=""><div><b>🦚 Fazan</b><span>Pe rând, la tablă: cine greșește primește o literă din F-A-Z-A-N.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/x-si-0.webp" alt=""><div><b>❌ X și 0</b><span>Alegi o căsuță și o câștigi doar dacă răspunzi corect.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/nu-te-supara-frate.webp" alt=""><div><b>🎲 Nu te supăra, frate!</b><span>Răspunzi corect și dai cu zarul.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/sarpele.webp" alt=""><div><b>🐍 Șarpele</b><span>Ca pe telefoanele de altădată: șarpele merge spre fructul cu răspunsul corect.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/vapoare.webp" alt=""><div><b>🚢 Vapoare</b><span>Bătălia navală pe coordonate A–F și 1–6.</span><i>2 elevi / echipe</i></div></div></div><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>5</span></footer></section><section class="slide mov"><span class="pill">Jocurile (2/2)</span><h2>Fiecare mutare din joc este o întrebare din lecție</h2><div class="grila"><div class="j"><img src="../img/jocuri/spanzuratoarea.webp" alt=""><div><b>🔤 Spânzurătoarea</b><span>Ghicești cuvântul literă cu literă, iar indiciul e o întrebare din lecție.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/tari-orase.webp" alt=""><div><b>🗺️ Țări, orașe, ape, munți</b><span>Se alege o literă și completezi categoriile.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/statuile.webp" alt=""><div><b>🗿 Statuile</b><span>Joc de mișcare pentru toată clasa: dansați, apoi înghețați în poza răspunsului corect.</span><i>Toată clasa</i></div></div><div class="j"><img src="../img/jocuri/quiz-arena.webp" alt=""><div><b>🏟️ Quiz Arena</b><span>Aceeași întrebare pentru amândoi, în același timp.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/matematica-aventurilor.webp" alt=""><div><b>💰 Matematica Aventurilor</b><span>Doi exploratori pe drumul spre comoară.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/academia-cuvintelor.webp" alt=""><div><b>🎓 Academia Cuvintelor</b><span>Fiecare răspuns corect dezvăluie o literă din cuvântul ascuns.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/escape-classroom.webp" alt=""><div><b>🚪 Escape Classroom</b><span>Ușa clasei e încuiată cu trei lacăte!</span><i>Toată clasa</i></div></div><div class="j"><img src="../img/jocuri/edu-olympics.webp" alt=""><div><b>🏅 Edu Olympics</b><span>Trei probe olimpice câștigate cu răspunsuri corecte.</span><i>2 elevi / echipe</i></div></div><div class="j"><img src="../img/jocuri/atelierul-logicii.webp" alt=""><div><b>🤖 Atelierul de Logică</b><span>Șiruri, modele, intruși și balanțe.</span><i>2 elevi / echipe</i></div></div></div><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>6</span></footer></section><section class="slide alb"><span class="pill v">La clasă</span><h2>Gândite pentru copii de 6–10 ani și pentru orice tablă</h2>
+<div class="lacls"><img src="../img/app/la-clasa.webp" alt="">
+<ul>
+<li><b>🖼️ O imagine la fiecare întrebare</b><span>și citire cu voce tare 🔊, pentru copiii care încă învață să citească</span></li>
+<li><b>🐢 Timp de gândire ales de învățător</b><span>normal, dublu, triplu sau fără limită de timp</span></li>
+<li><b>🥁 Sunete pentru fiecare joc</b><span>bubuitura tunului la Vapoare, „vâjj” la Șarpele, aplauze la final</span></li>
+<li><b>⏸️ Pauză oricând</b><span>și jocuri scurte, de 5, 10 sau 15 minute</span></li>
+<li><b>🚩 Raportarea unei întrebări</b><span>copiii și învățătorii semnalează o greșeală; noi o reparăm</span></li>
+<li><b>💻 Fără instalare</b><span>merge în browser pe tabla interactivă, videoproiector, tabletă sau telefon</span></li>
+</ul></div><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>7</span></footer></section><section class="slide alb"><span class="pill v">Ce spun studiile</span><h2>De ce funcționează jocurile la fixare</h2>
+<div class="cols3 dov">
+<div class="box"><div class="big r">7 zile</div><b>A-ți aminti bate a reciti</b><p>Cine s-a testat își amintește mai mult după 2 zile și după o săptămână decât cine a recitit. <i>Roediger &amp; Karpicke, 2006 [1]</i></p></div>
+<div class="box"><div class="big o">13–25%</div><b>Mai mult la testele de unitate</b><p>Quiz-uri scurte, cu miză mică, la clasă (gimnaziu, științe; efecte similare la istorie). <i>McDaniel et al., 2011 [3]; Roediger et al., 2011 [2]</i></p></div>
+<div class="box"><div class="big v">57%</div><b>Efecte medii sau mari</b><p>50 de experimente în școli, peste 5.000 de elevi. <i>Agarwal, Nunes &amp; Blunt, 2021 [4]; Adesope et al., 2017 [5]</i></p></div>
+<div class="box"><div class="big t">317</div><b>Experimente despre repetarea la intervale</b><p>Exersarea împărțită în timp se reține mai bine. <i>Cepeda et al., 2006 [6]</i></p></div>
+<div class="box"><div class="big a">0,33</div><b>Jocuri digitale vs. fără joc</b><p>Mărimea efectului pe 57 de comparații. <i>Clark et al., 2016 [7]</i></p></div>
+<div class="box"><div class="big g">0,49</div><b>Gamificarea și învățarea</b><p>Plus 0,36 asupra motivației. Evaluarea formativă: efecte tipice 0,4–0,7. <i>Sailer &amp; Homner, 2020 [8]; Black &amp; Wiliam, 1998 [9]</i></p></div>
+</div><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>8</span></footer></section><section class="slide alb"><span class="pill v">Pentru învățători</span><h2>Unelte care economisesc timp și arată ce e greu</h2>
+<div class="unelte">
+<div><img src="../img/app/raport.webp" alt=""><b>📊 „Ce le e greu”</b><span>Întrebările greșite cel mai des, pe lecții și pe elevi.</span></div>
+<div><img src="../img/app/harta-clasei.webp" alt=""><b>🗺️ Harta clasei</b><span>Cine stăpânește lecția și cine are nevoie de sprijin.</span></div>
+<div><img src="../img/app/bilet.webp" alt=""><b>🎟️ Bilet de ieșire</b><span>3 întrebări în 3 minute, rezultate pe loc.</span></div>
+<div><img src="../img/app/fisa.webp" alt=""><b>🖨️ Fișe de lucru</b><span>Gata de tipărit, cu foaie de răspunsuri.</span></div>
+<div><img src="../img/app/diplome.webp" alt=""><b>🏆 Diplome</b><span>9 modele, completate automat.</span></div>
+<div><img src="../img/app/tema.webp" alt=""><b>🏠 Teme pentru acasă</b><span>Link sau cod, fără cont pentru copil.</span></div>
+</div>
+<p class="mic">Plus: provocarea zilei (5 întrebări/zi), „Recapitularea de azi” (lecțiile revin după o zi, o săptămână, o lună), albumul clasei, pagina părinților.</p><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>9</span></footer></section><section class="slide inchis fam"><div class="fam-text"><span class="pill">Pentru familii</span><h2>Acasă, lecția continuă ca o aventură</h2>
+<ul><li>🗺️ <b>Drumul lecțiilor</b> din programă, 10 minute pe zi gratuit</li><li>🧱 <b>Lumea Cuburilor 3D</b> și 🏃 <b>Traseul cu obstacole 3D</b></li><li>🐼 <b>Animăluțele mele</b> și 🛒 <b>Magazinul meu</b> (educație financiară cu lei)</li><li>👕 Garderoba, liga și concursul național</li></ul>
+<p class="pret">Premium: 4,99 lei/lună sau 49 lei/an</p></div>
+<div class="tel"><img src="../img/app/harta.webp" alt=""><img src="../img/app/lume.webp" alt=""><img src="../img/app/magazin.webp" alt=""></div><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>10</span></footer></section><section class="slide alb"><span class="pill v">Parteneri</span><h2>Cum putem lucra împreună</h2>
+<div class="parteneri">
+<div class="box"><div class="em">🏫</div><b>Școli</b><p>Licență pentru toate clasele primare, conturi pentru învățători și sprijin la primii pași.</p></div>
+<div class="box"><div class="em">🏛️</div><b>Primării și inspectorate</b><p>Acces pentru toate școlile din localitate sau din județ și rapoarte pe ansamblu.</p></div>
+<div class="box"><div class="em">🤝</div><b>ONG-uri și proiecte finanțate</b><p>Activități remediale, Școala după Școală, programe precum PRIMII: adaptăm conținutul și rapoartele.</p></div>
+<div class="box"><div class="em">💼</div><b>Companii</b><p>Sponsorizați licențele pentru școli din zone defavorizate și urmăriți rezultatele obținute.</p></div>
+</div>
+<p class="mic">Exercițiile sunt scrise după programa școlară a claselor 0–IV. Datele elevilor sunt folosite doar pentru rapoartele învățătorului și nu sunt vândute sau folosite pentru reclame.</p><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>11</span></footer></section><section class="slide mov"><span class="pill">Colaborare</span><h2>Ce vă propunem</h2>
+<div class="cols3 pasi">
+<div class="box"><div class="big">1</div><b>Demonstrație</b><p>O prezentare de 30 de minute, online sau în școală, cu jocurile pe tabla interactivă.</p></div>
+<div class="box"><div class="big">2</div><b>Pilot în școală</b><p>Câteva clase folosesc jocurile 5–10 minute pe zi, timp de câteva săptămâni, cu sprijinul nostru.</p></div>
+<div class="box"><div class="big">3</div><b>Măsurăm împreună</b><p>Comparăm rezultatele din rapoarte și biletele de ieșire, ca să vedem efectul în clasele dumneavoastră.</p></div>
+</div>
+<p class="lead c">Adaptăm conținutul și rapoartele la nevoile fiecărei școli sau proiect. Oferta pentru școli, autorități și parteneri: la cerere.</p>
+<p class="cta">🚀 jocuri.dscs.ro · ✉️ dscs.ro</p><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>12</span></footer></section><section class="slide alb bib"><span class="pill v">Bibliografie</span><h2>Surse</h2><ol>
+<li>Roediger, H. L., &amp; Karpicke, J. D. (2006). Test-enhanced learning. <i>Psychological Science, 17</i>(3), 249–255. doi:10.1111/j.1467-9280.2006.01693.x</li>
+<li>Roediger, H. L., Agarwal, P. K., McDaniel, M. A., &amp; McDermott, K. B. (2011). Test-enhanced learning in the classroom. <i>J. of Experimental Psychology: Applied, 17</i>(4), 382–395. doi:10.1037/a0026252</li>
+<li>McDaniel, M. A., Agarwal, P. K., Huelser, B. J., McDermott, K. B., &amp; Roediger, H. L. (2011). Test-enhanced learning in a middle school science classroom. <i>J. of Educational Psychology, 103</i>(2), 399–414. doi:10.1037/a0021782</li>
+<li>Agarwal, P. K., Nunes, L. D., &amp; Blunt, J. R. (2021). Retrieval practice consistently benefits student learning. <i>Educational Psychology Review, 33</i>, 1409–1453. doi:10.1007/s10648-021-09595-9</li>
+<li>Adesope, O. O., Trevisan, D. A., &amp; Sundararajan, N. (2017). Rethinking the use of tests: A meta-analysis of practice testing. <i>Review of Educational Research, 87</i>(3), 659–701. doi:10.3102/0034654316689306</li>
+<li>Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., &amp; Rohrer, D. (2006). Distributed practice in verbal recall tasks. <i>Psychological Bulletin, 132</i>(3), 354–380. doi:10.1037/0033-2909.132.3.354</li>
+<li>Clark, D. B., Tanner-Smith, E. E., &amp; Killingsworth, S. S. (2016). Digital games, design, and learning. <i>Review of Educational Research, 86</i>(1), 79–122. doi:10.3102/0034654315582065</li>
+<li>Sailer, M., &amp; Homner, L. (2020). The gamification of learning: A meta-analysis. <i>Educational Psychology Review, 32</i>, 77–112. doi:10.1007/s10648-019-09498-w</li>
+<li>Black, P., &amp; Wiliam, D. (1998). Assessment and classroom learning. <i>Assessment in Education, 5</i>(1), 7–74. doi:10.1080/0969595980050102</li>
+</ol><p class="mic">Studiile măsoară principiile pe care se bazează jocurile, nu aplicația DSCS în sine; efectul jocurilor DSCS îl vom măsura împreună cu școlile partenere.</p><footer><span>DSCS · Jocuri educaționale pentru clasele 0–IV</span><span>13</span></footer></section></body></html>
