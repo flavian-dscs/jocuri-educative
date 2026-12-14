@@ -385,3 +385,6 @@ diplome, pentru orice motiv, unui copil sau toată clasa deodată.
   Un joc nou de acest fel se face cu `Joc.porneste({...})` din `public/games/shared/joc.js`. Motorul se ocupă de setări, echipe, rânduri, întrebări și trimiterea rezultatelor către platformă.
 
   Întrebările noi se adaugă în `public/games/shared/materii.js`: fiecare materie e o listă de rânduri `['clase', 'întrebare', 'răspuns corect', ['variante greșite']]`. `npm test` verifică automat că toate întrebările sunt valide.
+
+## Emoji pe ecrane vechi
+Pe ecranele care nu au emoji-urile noi, `public/js/emoji-rezerva.js` le înlocuiește cu imaginile din `public/img/emoji/` (Twemoji, © Twitter/X și colaboratorii, licență CC-BY 4.0, https://github.com/jdecked/twemoji).
