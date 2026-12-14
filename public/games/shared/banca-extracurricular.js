@@ -52,7 +52,7 @@
     'de obligare (cerc albastru)': ['Pistă pentru biciclete', 'Drum pentru pietoni', 'Înainte', 'Ocolire prin dreapta', 'Viraj obligatoriu la dreapta', 'Sens giratoriu'],
     'de informare (pătrat sau dreptunghi albastru)': ['Trecere pentru pietoni', 'Parcare', 'Stație de autobuz', 'Spital', 'Stație de alimentare cu carburant', 'Drum cu sens unic'],
   };
-  dubla('ru-indicatoare', R, 'Indicatoarele rutiere', TOATE, INDICATOARE, lectie(R, 'indicatoare'), { intrebare: (x) => `Ce fel de indicator este „${x}”?`, inversa: (g) => `Care dintre acestea este un indicator ${g.split(' (')[0]}?`, visual: '🪧' });
+  dubla('ru-indicatoare', R, 'Indicatoarele rutiere', TOATE, INDICATOARE, lectie(R, 'indicatoare'), { intrebare: (x) => `Ce fel de indicator este „${x}”?`, inversa: (g) => `Care dintre acestea este un indicator ${g.split(' (')[0]}?`, visual: '🚸' });
   qa('ru-semne', R, 'Indicatoarele rutiere', TOATE, [
     ['Ce formă are indicatorul STOP?', 'octogon roșu (opt laturi)', 'cerc albastru|triunghi galben|pătrat verde', '🛑', 'La STOP oprim obligatoriu, chiar dacă nu vine nimeni.'],
     ['Ce înseamnă indicatorul STOP?', 'oprire obligatorie', 'mergi mai repede|parcare|drum închis pentru totdeauna', '🛑'],

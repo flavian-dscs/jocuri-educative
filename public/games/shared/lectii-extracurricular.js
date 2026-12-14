@@ -29,7 +29,7 @@
   toateClasele('rutiera', 'Semne și vehicule', [
     ['indicatoare', 'Indicatoarele rutiere', [
       ['Ce culoare are indicatorul STOP?', 'roșu', 'verde|albastru|galben', '🛑'],
-      ['Ce ne arată indicatoarele de pe marginea drumului?', 'reguli și informații pentru cei din trafic', 'reclame la jucării|numele copiilor|vremea de mâine', '🪧'],
+      ['Ce ne arată indicatoarele de pe marginea drumului?', 'reguli și informații pentru cei din trafic', 'reclame la jucării|numele copiilor|vremea de mâine', '🚸'],
       ['Ce arată indicatorul cu doi copii care merg?', 'atenție, copii (școală în apropiere)', 'loc de joacă interzis|parcare pentru părinți|magazin de jucării', '🚸'],
       ['Ce formă au indicatoarele de avertizare?', 'triunghi', 'cerc|pătrat|stea', '⚠️'],
       ['Ce formă au indicatoarele de obligare?', 'cerc albastru', 'triunghi roșu|octogon|pătrat galben', '🔵'],

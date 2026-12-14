@@ -1,4 +1,6 @@
 /* Stilul comun al jocurilor copilăriei. Gândit pentru tabla interactivă / proiector. */
+/* Emoji: tablele și telefoanele mai vechi nu au toate imaginile (apăreau pătrățele goale); fontul Noto le completează. */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap');
 :root {
   --rosu: #e5484d;
   --rosu-deschis: #ffe6e6;
@@ -15,7 +17,7 @@
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
 body {
-  font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif, 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji';
   color: var(--text);
   background: var(--fundal);
   overflow: hidden;

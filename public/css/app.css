@@ -1,3 +1,5 @@
+/* Emoji: tablele și telefoanele mai vechi nu au toate imaginile (apăreau pătrățele goale); fontul Noto le completează. */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap');
 :root {
   --bg: #f6f3ec;
   --surface: #ffffff;
@@ -21,7 +23,7 @@
   --series-1: #257de0;
   --radius: 12px;
   --shadow: 0 1px 2px rgb(29 36 51 / 6%), 0 4px 16px rgb(29 36 51 / 5%);
-  font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif, 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji';
   color: var(--ink);
   background: var(--bg);
   font-size: 15px;
