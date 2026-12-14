@@ -1,6 +1,6 @@
 // Funcționare fără internet: paginile, scripturile și jocurile deja deschise o dată rămân în cache.
 // Mereu întâi rețeaua (ca să vină ultima versiune), cache-ul doar când nu e conexiune. API-ul nu se pune în cache.
-const CACHE = 'jocuri-v2';
+const CACHE = 'jocuri-v3';
 const ESENTIALE = ['/', '/index.html', '/tema.html', '/css/app.css', '/js/app.js', '/js/api.js', '/js/ui.js', '/games/shared/joc.css', '/games/shared/joc.js', '/familie.html', '/js/familie.js', '/js/harta.js', '/js/avatar.js', '/familie.webmanifest', '/img/icon-192.png'];
 
 self.addEventListener('install', (e) => {
@@ -19,8 +19,9 @@ self.addEventListener('fetch', (e) => {
   // paginile portalului au toate același index.html; tema și părinții au paginile lor
   const pagina = req.mode === 'navigate';
   const cheie = pagina && !url.pathname.startsWith('/games/') ? (url.pathname.startsWith('/tema') ? '/tema.html' : url.pathname.startsWith('/familie') ? '/familie.html' : url.pathname.startsWith('/parinte/') ? '/parinte.html' : '/index.html') : req;
+  // „no-cache”: întrebăm mereu serverul dacă s-a schimbat ceva, ca după o actualizare să vină imediat versiunea nouă
   e.respondWith(
-    fetch(req)
+    fetch(req, pagina ? undefined : { cache: 'no-cache' })
       .then((res) => {
         if (res.ok && res.type === 'basic') {
           const copie = res.clone();
