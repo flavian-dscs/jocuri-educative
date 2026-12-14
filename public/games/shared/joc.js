@@ -412,7 +412,7 @@
       opresteVocea();
     }
 
-    function bara(extra) {
+    function bara(extra, cuPauza) {
       const btnSunet = el('button', { class: 'btn-mic', title: 'Sunet', onclick: () => ((sunetPornit = !sunetPornit), localStorage.setItem('jocuri:sunet', sunetPornit ? '1' : '0'), (btnSunet.textContent = sunetPornit ? '🔊' : '🔇')) }, sunetPornit ? '🔊' : '🔇');
       const btnEcran = el('button', { class: 'btn-mic', title: 'Ecran complet', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()) }, '⛶');
       // citirea automată: doar când întrebarea e una singură pe ecran (nu pe ecranul împărțit)
@@ -428,7 +428,7 @@
               },
             }, '📢')
           : null;
-      return el('header', { class: 'bara' }, el('div', { class: 'titlu' }, `${joc.icon} ${joc.titlu}`), el('div', { class: 'bara-dreapta' }, extra, btnCitire, butonEcranMare(), btnSunet, btnEcran));
+      return el('header', { class: 'bara' }, el('div', { class: 'titlu' }, `${joc.icon} ${joc.titlu}`), el('div', { class: 'bara-dreapta' }, cuPauza && window.JocPauza ? window.JocPauza.buton() : null, extra, btnCitire, butonEcranMare(), btnSunet, btnEcran));
     }
 
     function arata(...noduri) {
@@ -593,7 +593,7 @@
         if (!corect && (ex.revine || 0) < 2 && ex.choices?.length > 1) coada[k].push({ ex: reia(ex), la: numar[k] + 3 });
       }
       arata(
-        bara(joc.mod === 'clasa' ? el('button', { class: 'btn-mic', onclick: () => ctx.sfarsit({ runde: ctx.rundeJucate || 0 }) }, '🏁 Încheie jocul') : el('button', { class: 'btn-mic', onclick: () => confirm('Oprești duelul? Rezultatul nu se va salva.') && ecranLobby() }, '✖ Oprește duelul')),
+        bara(joc.mod === 'clasa' ? el('button', { class: 'btn-mic', onclick: () => ctx.sfarsit({ runde: ctx.rundeJucate || 0 }) }, '🏁 Încheie jocul') : el('button', { class: 'btn-mic', onclick: () => confirm('Oprești duelul? Rezultatul nu se va salva.') && ecranLobby() }, '✖ Oprește duelul'), true),
         zona,
       );
       const ctx = {
