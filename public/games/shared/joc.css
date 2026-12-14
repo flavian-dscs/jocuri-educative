@@ -166,3 +166,20 @@ html.mare .bara { zoom: 1.1; }
 @keyframes puls-ceas { 50% { transform: scale(1.06); } }
 .card.durata h2 { margin-top: 0; }
 .card.durata .muted { margin: 4px 0 0; font-size: .9rem; }
+
+/* lobby-ul de duel încape pe un singur ecran (și pe table/ecrane mari cu puțină înălțime) */
+.lobby { gap: clamp(6px, 1.8vh, 16px); padding: clamp(8px, 2vh, 20px); justify-content: safe center; }
+.lobby > .muted { margin: 0; }
+.lobby .fata-in-fata { gap: clamp(10px, 2vw, 20px); width: min(760px, 100%); }
+.lobby .lobby-jucator { padding: clamp(6px, 1.6vh, 14px) 14px; border-radius: 18px; }
+.lobby .lobby-jucator .echipa-nume { font-size: clamp(.8rem, 2vh, 1rem); }
+.lobby .lobby-jucator .victorii { font-size: clamp(1.6rem, 6vh, 2.8rem); line-height: 1.05; }
+.lobby .lobby-jucator .cine { font-size: clamp(1rem, 3.6vh, 1.5rem); margin: 2px 0 4px; line-height: 1.15; }
+.lobby .lobby-jucator select { padding: 3px 8px; }
+.lobby .vs { font-size: clamp(1.4rem, 5vh, 2.4rem); }
+.lobby .card { padding: clamp(8px, 1.6vh, 16px) 18px; width: min(760px, 100%); }
+.lobby .card.durata h2 { margin-bottom: clamp(4px, 1vh, 10px); font-size: clamp(.95rem, 2.4vh, 1.1rem); }
+.lobby .card.durata .muted { font-size: clamp(.75rem, 1.9vh, .9rem); }
+.lobby .reguli.pliat { width: min(760px, 100%); padding-block: clamp(6px, 1.2vh, 14px); }
+.lobby .btn-mare { padding: clamp(8px, 2vh, 16px) 40px; font-size: clamp(1.15rem, 3.6vh, 1.5rem); flex-shrink: 0; }
+.lobby > * { flex-shrink: 0; }
