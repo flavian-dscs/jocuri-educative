@@ -150,7 +150,7 @@
   const ecranMare = () => localStorage.getItem('jocuri:ecran-mare') === '1';
   document.documentElement.classList.toggle('mare', ecranMare());
   function butonEcranMare() {
-    const b = el('button', { class: `btn-mic ${ecranMare() ? 'activ' : ''}`, title: 'Ecran mare: litere mai mari pentru toată clasa' }, '🔍');
+    const b = el('button', { class: `btn-mic ${ecranMare() ? 'activ' : ''}`, title: 'Litere mari: întrebările și răspunsurile mai mari, pentru toată clasa' }, 'A+');
     b.onclick = () => {
       localStorage.setItem('jocuri:ecran-mare', ecranMare() ? '0' : '1');
       document.documentElement.classList.toggle('mare', ecranMare());

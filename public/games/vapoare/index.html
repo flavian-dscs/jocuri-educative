@@ -24,13 +24,14 @@
   .marea:not(.tinta) .apa, .asteapta .apa { pointer-events: none; }
   @keyframes puls { 50% { background: #fff3c2; } }
   .flota { display: flex; gap: 8px; font-size: clamp(.8rem, 2vmin, 1.1rem); font-weight: 800; }
-  /* cât e o întrebare pe ecran, careurile se fac mici, ca să încapă variantele de răspuns */
-  .cu-intrebare .grila { grid-template-columns: repeat(7, clamp(18px, 3.4vmin, 36px)); grid-template-rows: repeat(7, clamp(18px, 3.4vmin, 36px)); padding: 4px; }
-  .cu-intrebare .apa { font-size: clamp(.7rem, 2vmin, 1.1rem); }
-  .cu-intrebare .eticheta-g { font-size: clamp(.6rem, 1.5vmin, .85rem); }
-  .cu-intrebare .flota { display: none; }
-  .cu-intrebare .marea h2 { font-size: clamp(.8rem, 1.8vmin, 1.1rem); }
-  .cu-intrebare .jos { justify-content: flex-start; }
+  /* după ce s-a ales ținta, harta dispare și întrebarea ocupă tot ecranul */
+  .cu-intrebare .mari { display: none; }
+  .cu-intrebare .jos { width: min(1500px, 100%); animation: urca .25s ease-out; }
+  .cu-intrebare .jos .variante { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+  .cu-intrebare .intrebare .enunt { font-size: clamp(1.4rem, 5vmin, 3.8rem); }
+  .cu-intrebare .intrebare .vizual { font-size: clamp(2rem, 8vmin, 5rem); }
+  .cu-intrebare .jos .varianta { min-height: clamp(70px, 13vmin, 150px); }
+  @keyframes urca { from { opacity: 0; transform: translateY(30px); } }
   .flota span.dus { text-decoration: line-through; opacity: .4; }
   .jos { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; width: min(1100px, 100%); margin: 0 auto; }
   .jos .variante { grid-template-columns: repeat(4, 1fr); }
@@ -199,6 +200,9 @@
               return ctx.dupa(2200, () => rand());
             }
             corecte[cine]++;
+            // răspuns corect: revine harta, ca toată clasa să vadă lovitura
+            ctx.zona.classList.remove('cu-intrebare');
+            jos.replaceChildren();
             const m = mari[side];
             const v = m.vapoare.find((q) => q.cel.includes(k));
             if (!v) {
