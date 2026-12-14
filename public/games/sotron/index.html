@@ -16,7 +16,7 @@
   .casuta.trecut { background: rgba(31,164,99,.25); color: #137a48; }
   .casuta.tinta { border-style: solid; border-color: var(--galben); }
   .casuta .piatra, .casuta .copil { position: absolute; font-size: clamp(1rem, 3.4vmin, 2.2rem); }
-  .casuta .piatra { right: 2px; bottom: 0; }
+  .casuta .piatra { right: 6%; bottom: 8%; width: clamp(14px, 3vmin, 30px); height: clamp(10px, 2.2vmin, 22px); border-radius: 50% 46% 52% 44%; background: radial-gradient(circle at 35% 30%, #c9c3bb, #8a8278 60%, #5e574f); box-shadow: 0 2px 3px rgb(0 0 0 / 35%); }
   .copil { transition: transform .3s; animation: topaie .35s; }
   @keyframes topaie { 50% { transform: translateY(-40%) scale(1.15); } }
   .start { text-align: center; font-weight: 800; color: var(--muted); font-size: .85rem; flex: 0 0 auto; }
@@ -54,7 +54,7 @@
   Joc.porneste({
     id: 'sotron',
     titlu: 'Șotron',
-    icon: '🪨',
+    icon: '👣',
     ecran: 'impartit',
     descriere: 'Aruncă piatra, răspunde corect și sari din căsuță în căsuță până la Cer!',
     reguli: [
@@ -113,7 +113,7 @@
             c.classList.toggle('trecut', n <= s.poz);
             c.classList.toggle('tinta', n === s.poz + 1);
             c.querySelector('.piatra')?.remove();
-            if (n === s.poz + 1) c.append(el('span', { class: 'piatra' }, '🪨'));
+            if (n === s.poz + 1) c.append(el('span', { class: 'piatra', 'aria-label': 'piatra' }));
           }
           copil.remove();
           if (s.poz > 0) (casute[s.poz].append(copil), (copil.style.animation = 'none'), copil.offsetWidth, (copil.style.animation = ''));

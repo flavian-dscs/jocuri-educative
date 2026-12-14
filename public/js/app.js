@@ -90,7 +90,7 @@ export function setOrg(orgId) {
 
 // ---------- Fără internet ----------
 const JOCURI_OFFLINE = [
-  ['sotron', '🪨 Șotron'],
+  ['sotron', '👣 Șotron'],
   ['elasticul', '🤸 Elasticul'],
   ['ratele-si-vanatorii', '🦆 Rațele și vânătorii'],
   ['fazan', '🦚 Fazan'],
@@ -102,8 +102,8 @@ const JOCURI_OFFLINE = [
   ['tari-orase', '🗺️ Țări, orașe'],
   ['statuile', '🗿 Statuile'],
   ['quiz-arena', '🏟️ Quiz Arena'],
-  ['matematica-aventurilor', '🗺️ Matematica Aventurilor'],
-  ['academia-cuvintelor', '🔤 Academia Cuvintelor'],
+  ['matematica-aventurilor', '💰 Matematica Aventurilor'],
+  ['academia-cuvintelor', '🎓 Academia Cuvintelor'],
   ['escape-classroom', '🚪 Escape Classroom'],
   ['edu-olympics', '🏅 Edu Olympics'],
   ['atelierul-logicii', '🤖 Atelierul de Logică'],
@@ -179,9 +179,9 @@ function layout(main, path, routeOrgId) {
   const navLink = (href, ico, label, exact = false) =>
     h(
       'a',
-      { href, 'data-link': '', class: `nav-link ${(exact ? path === href : path === href || path.startsWith(href + '/')) ? 'active' : ''}` },
+      { href, 'data-link': '', title: label, class: `nav-link ${(exact ? path === href : path === href || path.startsWith(href + '/')) ? 'active' : ''}` },
       h('span', { class: 'ico' }, ico),
-      label,
+      h('span', { class: 'nav-text' }, label),
     );
 
   const sections = [];
@@ -241,19 +241,41 @@ function layout(main, path, routeOrgId) {
   const sidebar = h(
     'aside',
     { class: 'sidebar' },
-    h('a', { href: '/', 'data-link': '', class: 'logo' }, h('span', { class: 'logo-mark' }, '🎲'), 'Jocuri educative'),
+    h(
+      'div',
+      { class: 'sidebar-top' },
+      h('a', { href: '/', 'data-link': '', class: 'logo' }, h('span', { class: 'logo-mark' }, '🎲'), h('span', { class: 'nav-text' }, 'Jocuri educative')),
+      h('button', { class: 'meniu-strange', title: 'Micșorează / mărește meniul', 'aria-label': 'Micșorează sau mărește meniul', onclick: strangeMeniul }, h('span', { 'aria-hidden': 'true' }, '«')),
+    ),
     sections,
     h(
       'div',
       { class: 'sidebar-footer' },
       h('div', { class: 'me' }, h('div', { class: 'me-name' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : ROLE_LABEL[org?.role] || '')),
       navLink('/profil', '👤', 'Contul meu'),
-      h('a', { href: '#', class: 'nav-link', onclick: logout }, h('span', { class: 'ico' }, '🚪'), 'Ieșire'),
+      h('a', { href: '#', class: 'nav-link', title: 'Ieșire', onclick: logout }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')),
     ),
   );
   sidebar.addEventListener('click', (e) => e.target.closest('a') && sidebar.classList.remove('open'));
   const toggle = h('button', { class: 'btn menu-toggle', onclick: () => sidebar.classList.toggle('open') }, '☰ Meniu');
-  return h('div', { class: 'layout' }, sidebar, h('div', {}, h('div', { class: 'topbar-mobile' }, toggle), main));
+  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', {}, h('div', { class: 'topbar-mobile' }, toggle), main));
+}
+
+// Meniul din stânga se poate strânge doar la iconițe (util pe tabla interactivă); alegerea se ține minte pe dispozitiv.
+function meniuMic() {
+  try {
+    return localStorage.getItem('meniu-mic') === '1';
+  } catch {
+    return false;
+  }
+}
+function strangeMeniul(e) {
+  const mic = e.currentTarget.closest('.layout').classList.toggle('meniu-mic');
+  try {
+    localStorage.setItem('meniu-mic', mic ? '1' : '0');
+  } catch {
+    /* fără localStorage, meniul rămâne doar pentru pagina curentă */
+  }
 }
 
 async function logout(e) {

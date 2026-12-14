@@ -3,7 +3,7 @@
  * Se încarcă după materii.js și intrebari.js. Un joc se declară așa:
  *
  *   Joc.porneste({
- *     id: 'sotron', titlu: 'Șotron', icon: '🪨',
+ *     id: 'sotron', titlu: 'Șotron', icon: '👣',
  *     descriere: 'o propoziție', reguli: ['...', '...'],
  *     ecran: 'impartit' | 'comun',      // fiecare pe jumătatea lui sau pe rând, pe același ecran
  *     meci(ctx) { ...; return () => curatenie }

@@ -7,6 +7,7 @@ import {
   table,
   pageHead,
   formModal,
+  modal,
   confirmModal,
   showSecret,
   searchBox,
@@ -328,39 +329,125 @@ export async function students({ params }) {
 }
 
 // ---------- Jocuri ----------
-export async function games({ params, user }) {
+// Pagină compactă, gândită pentru tabla interactivă: doar iconița și numele jocului, căutare, favorite (♥)
+// și o listă derulantă cu toate jocurile. Detaliile și pornirea jocului sunt în fereastra „Detalii”.
+const ROMANE = ['P', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+const fara = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+export async function games({ params }) {
   const orgId = params.orgId;
-  const [{ games }, { classes }] = await Promise.all([api.get('/games'), api.get(`/orgs/${orgId}/classes?mine=1`)]);
+  const [{ games, favorite = [] }, { classes }] = await Promise.all([api.get('/games'), api.get(`/orgs/${orgId}/classes?mine=1`)]);
+  const fav = new Set(favorite);
+  let cauta = '';
+  let doarFav = false;
+
+  const comutaFavorit = async (g) => {
+    const pune = !fav.has(g.id);
+    pune ? fav.add(g.id) : fav.delete(g.id);
+    deseneaza();
+    try {
+      await api.put(`/games/${g.id}/favorit`, { favorit: pune });
+    } catch (e) {
+      pune ? fav.delete(g.id) : fav.add(g.id);
+      deseneaza();
+      toast(e.message, 'error');
+    }
+  };
+  const inima = (g, extra = '') =>
+    h(
+      'button',
+      {
+        class: `inima ${fav.has(g.id) ? 'pusa' : ''} ${extra}`,
+        title: fav.has(g.id) ? 'Scoate de la favorite' : 'Pune la favorite',
+        'aria-label': `${fav.has(g.id) ? 'Scoate' : 'Pune'} ${g.title} ${fav.has(g.id) ? 'de la' : 'la'} favorite`,
+        'aria-pressed': String(fav.has(g.id)),
+        onclick: (e) => {
+          e.stopPropagation();
+          comutaFavorit(g);
+        },
+      },
+      fav.has(g.id) ? '♥' : '♡',
+    );
+
+  const detalii = (g) => {
+    let m;
+    const joaca = (c) => {
+      m.close();
+      go(`/clasa/${c.id}/joaca/${g.id}`);
+    };
+    m = modal({
+      title: `${g.icon} ${g.title}`,
+      body: h(
+        'div',
+        { class: 'joc-detalii' },
+        h('p', {}, g.description),
+        h('div', { class: 'small' }, h('b', {}, 'Mod: '), g.mode === 'clasa' ? 'toată clasa' : '2 elevi sau 2 echipe'),
+        h('div', { class: 'small' }, h('b', {}, 'Clase: '), g.grades.map((x) => ROMANE[x]).join(', ')),
+        h('div', { class: 'small' }, h('b', {}, 'Materii: '), g.subjects.join(', ')),
+        classes.length
+          ? h('div', { class: 'joaca-cu' }, h('b', {}, 'Joacă cu clasa:'), h('div', { class: 'actions' }, classes.map((c) => h('button', { class: 'btn btn-primary', onclick: () => joaca(c) }, `▶ ${c.name}`))))
+          : h('p', { class: 'muted small' }, 'Ca să joci, trebuie să fii alocat(ă) la o clasă.'),
+      ),
+      actions: [h('button', { class: 'btn', onclick: () => comutaFavorit(g).then(() => m.close()) }, fav.has(g.id) ? '♡ Scoate de la favorite' : '♥ Pune la favorite')],
+    });
+  };
+
+  const grila = h('div', { class: 'joc-grila' });
+  const btnFav = h('button', {
+    class: 'btn',
+    'aria-pressed': 'false',
+    onclick: () => {
+      doarFav = !doarFav;
+      deseneaza();
+    },
+  });
+  const lista = h('select', {
+    class: 'joc-lista',
+    'aria-label': 'Toate jocurile',
+    onchange: (e) => {
+      const g = games.find((x) => x.id === e.target.value);
+      e.target.value = '';
+      if (g) detalii(g);
+    },
+  });
+
+  function deseneaza() {
+    btnFav.textContent = `${doarFav ? '♥' : '♡'} Favorite (${fav.size})`;
+    btnFav.setAttribute('aria-pressed', String(doarFav));
+    btnFav.classList.toggle('btn-primary', doarFav);
+    lista.replaceChildren(
+      h('option', { value: '' }, `📋 Toate jocurile (${games.length})…`),
+      ...[...games].sort((a, b) => a.title.localeCompare(b.title, 'ro')).map((g) => h('option', { value: g.id }, `${fav.has(g.id) ? '♥ ' : ''}${g.icon} ${g.title}`)),
+    );
+    const q = fara(cauta.trim());
+    // favoritele primele, apoi celelalte, în ordinea din catalog
+    const vazute = games
+      .filter((g) => (!doarFav || fav.has(g.id)) && (!q || fara(`${g.title} ${g.description} ${g.subjects.join(' ')}`).includes(q)))
+      .sort((a, b) => fav.has(b.id) - fav.has(a.id));
+    grila.replaceChildren(
+      ...vazute.map((g) =>
+        h(
+          'div',
+          { class: `joc-tile ${fav.has(g.id) ? 'fav' : ''}`, role: 'button', tabindex: '0', onclick: () => detalii(g), onkeydown: (e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), detalii(g)) },
+          h('span', { class: 'joc-icon', 'aria-hidden': 'true' }, g.icon),
+          h('span', { class: 'joc-nume' }, g.title),
+          h('span', { class: 'joc-detalii-btn' }, 'ⓘ Detalii'),
+          inima(g),
+        ),
+      ),
+      ...(vazute.length ? [] : [h('p', { class: 'muted joc-gol' }, doarFav && !fav.size ? 'Nu ai încă jocuri favorite. Apasă pe ♡ de lângă un joc ca să-l adaugi.' : 'Niciun joc nu se potrivește căutării.')]),
+    );
+  }
+  deseneaza();
+
   return h(
     'div',
     {},
-    pageHead('Jocuri', { sub: 'Alege clasa, apoi jocul. Rezultatele se salvează automat în profilul fiecărui elev.' }),
-    h(
-      'div',
-      { class: 'game-grid' },
-      games.map((g) =>
-        h(
-          'div',
-          { class: 'game-card' },
-          h('div', { class: 'icon' }, g.icon),
-          h('h2', {}, g.title),
-          h('p', { class: 'muted' }, g.description),
-          h('div', { class: 'small' }, h('b', {}, 'Clase: '), g.grades.map((x) => (x === 0 ? 'P' : ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'][x])).join(', ')),
-          h('div', { class: 'small' }, h('b', {}, 'Materii: '), g.subjects.join(', ')),
-          classes.length
-            ? h(
-                'select',
-                {
-                  onchange: (e) => e.target.value && go(`/clasa/${e.target.value}/joaca/${g.id}`),
-                },
-                h('option', { value: '' }, '▶ Joacă cu clasa…'),
-                classes.map((c) => h('option', { value: c.id }, c.name)),
-              )
-            : h('p', { class: 'muted small' }, 'Ca să joci, trebuie să fii alocat(ă) la o clasă.'),
-        ),
-      ),
-      h('div', { class: 'game-card', style: { opacity: 0.6 } }, h('div', { class: 'icon' }, '🧩'), h('h2', {}, 'În curând'), h('p', { class: 'muted' }, 'Alte jocuri vor apărea aici.')),
-    ),
+    pageHead('Jocuri', {
+      sub: 'Apasă pe un joc pentru detalii și ca să-l pornești cu clasa.',
+      actions: [lista, btnFav, h('input', { class: 'search joc-cauta', type: 'search', placeholder: '🔍 Caută un joc…', 'aria-label': 'Caută un joc', oninput: (e) => ((cauta = e.target.value), deseneaza()) })],
+    }),
+    grila,
   );
 }
 

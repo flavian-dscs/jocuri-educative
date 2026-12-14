@@ -270,7 +270,26 @@ router.get('/classes/:id/report', (req, res) => {
 });
 
 // ---------- Jocuri ----------
-router.get('/games', (_req, res) => res.json({ games: GAMES }));
+const favorite = (userId) => {
+  try {
+    const ids = JSON.parse(one('SELECT jocuri_favorite FROM users WHERE id = ?', userId)?.jocuri_favorite || '[]');
+    return Array.isArray(ids) ? ids.filter((id) => getGame(id)) : [];
+  } catch {
+    return [];
+  }
+};
+router.get('/games', (req, res) => res.json({ games: GAMES, favorite: favorite(req.user.id) }));
+
+// Pune / scoate un joc de la favorite (inimioara de pe pagina Jocuri).
+router.put('/games/:id/favorit', (req, res) => {
+  const game = getGame(req.params.id);
+  if (!game) throw new HttpError(404, 'Jocul nu există.');
+  const pune = bool(req.body?.favorit);
+  const ids = favorite(req.user.id).filter((id) => id !== game.id);
+  if (pune) ids.push(game.id);
+  run('UPDATE users SET jocuri_favorite = ? WHERE id = ?', JSON.stringify(ids), req.user.id);
+  res.json({ favorite: ids });
+});
 
 router.post('/classes/:id/sessions', (req, res) => {
   const cls = getClassOr404(req.params.id);

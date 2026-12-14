@@ -39,7 +39,7 @@ const GAMES = [
     mode: 'duel',
     url: '/games/tara-tara/index.html#tara-tara',
   },
-  copilarie('sotron', 'Șotron', '🪨', 'Doi elevi sar în același timp din căsuță în căsuță: fiecare răspuns corect îi duce mai aproape de Cer.'),
+  copilarie('sotron', 'Șotron', '👣', 'Doi elevi sar în același timp din căsuță în căsuță: fiecare răspuns corect îi duce mai aproape de Cer.'),
   copilarie('elasticul', 'Elasticul', '🤸', 'Elasticul urcă de la glezne până la gât: două răspunsuri corecte la rând trec la înălțimea următoare.'),
   copilarie('ratele-si-vanatorii', 'Rațele și vânătorii', '🦆', 'Vânătorii aruncă mingea: răspunde corect înainte să ajungă la rață! Fiecare rață are 3 vieți.'),
   copilarie('fazan', 'Fazan', '🦚', 'Pe rând, la tablă: cine greșește primește o literă. Cine strânge F-A-Z-A-N a pierdut. Cu runde de cuvinte adevărate.'),
@@ -56,10 +56,10 @@ const GAMES = [
   }),
   // jocurile noi
   copilarie('quiz-arena', 'Quiz Arena', '🏟️', 'Aceeași întrebare pentru amândoi, în același timp: primul răspuns corect ia cele mai multe puncte. 10 runde.'),
-  copilarie('matematica-aventurilor', 'Matematica Aventurilor', '🗺️', 'Doi exploratori pe drumul spre comoară: fiecare calcul corect e un pas, portalurile te duc mai departe, capcanele te trag înapoi.', {
+  copilarie('matematica-aventurilor', 'Matematica Aventurilor', '💰', 'Doi exploratori pe drumul spre comoară: fiecare calcul corect e un pas, portalurile te duc mai departe, capcanele te trag înapoi.', {
     subjects: ['Matematică'],
   }),
-  copilarie('academia-cuvintelor', 'Academia Cuvintelor', '🔤', 'Fiecare răspuns corect la limba română dezvăluie o literă din cuvântul ascuns. Cine descoperă primul 3 cuvinte?', {
+  copilarie('academia-cuvintelor', 'Academia Cuvintelor', '🎓', 'Fiecare răspuns corect la limba română dezvăluie o literă din cuvântul ascuns. Cine descoperă primul 3 cuvinte?', {
     subjects: ['Limba română'],
   }),
   copilarie('escape-classroom', 'Escape Classroom', '🚪', 'Ușa clasei e încuiată cu trei lacăte! Toată clasa rezolvă împreună întrebările ca să afle codurile, contra cronometru.', {
