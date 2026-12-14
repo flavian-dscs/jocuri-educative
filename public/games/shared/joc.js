@@ -526,10 +526,11 @@
       return DURATE.includes(v) ? v : 0;
     };
     // timpul de gândire la fiecare întrebare (alege profesorul; implicit „Mai mult”, pentru că la primar se citește încet)
-    const GANDIRE = [[1, '⚡ Normal'], [2, '🙂 Mai mult (de 2 ori)'], [3, '🐢 Foarte mult (de 3 ori)']];
+    // 0 = fără limită: timpul devine practic nelimitat (de 30 de ori), iar bara de timp se ascunde
+    const GANDIRE = [[1, '⚡ Normal'], [2, '🙂 Mai mult (de 2 ori)'], [3, '🐢 Foarte mult (de 3 ori)'], [0, '♾️ Fără limită']];
     const gandireAleasa = () => {
       const v = Number(localStorage.getItem('jocuri:gandire') || 2);
-      return [1, 2, 3].includes(v) ? v : 2;
+      return [0, 1, 2, 3].includes(v) ? v : 2;
     };
     function alegereDurata() {
       const butoane = DURATE.map((m) =>
@@ -689,7 +690,8 @@
       // la avansat, puțin mai puțin timp
       const factorNivel = { recapitulare: 1.5, avansat: 0.8 }[MAT.config?.().nivel] || 1;
       // timpul de răspuns la întrebări: nivelul × cât a ales profesorul (pauzele dintre ture rămân la fel)
-      const factor = factorNivel * gandireAleasa();
+      const factor = factorNivel * (gandireAleasa() || 30);
+      document.documentElement.classList.toggle('fara-limita', gandireAleasa() === 0);
       let terminat = false;
       // jurnalul răspunsurilor (pentru raportul învățătorului) și întrebările greșite care revin
       const jurnal = { left: [], right: [], clasa: [] };

@@ -186,3 +186,5 @@ html.mare .bara { zoom: 1.1; }
 .card.durata .h-gandire { margin: 10px 0 8px; }
 .lobby .card.durata .h-gandire { margin: clamp(4px, 1vh, 10px) 0 clamp(4px, 1vh, 8px); }
 @media (max-height: 640px) { .lobby .card.durata .muted { display: none; } .lobby > .muted { font-size: .85rem; } }
+/* timp de gândire „fără limită”: nu mai arătăm bara care scade */
+html.fara-limita .cronometru { visibility: hidden; }
