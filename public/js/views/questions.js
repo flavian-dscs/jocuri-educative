@@ -68,6 +68,7 @@ export async function questionsPage({ params }) {
                   ? h(
                       'div',
                       { class: 'actions' },
+                      h('button', { class: `btn btn-sm ${q.shared_at ? 'impartasita' : ''}`, title: q.shared_at ? `Împărtășită cu ceilalți învățători (❤️ ${q.likes}). Apasă ca să o retragi.` : 'Împărtășește cu învățătorii din alte școli', onclick: () => impartaseste(q) }, q.shared_at ? `🌍 ${q.likes ? `❤️${q.likes}` : ''}` : '🌍'),
                       h('button', { class: 'btn btn-sm', onclick: () => editeaza(q) }, '✏️'),
                       h('button', { class: 'btn btn-sm btn-ghost', title: 'Șterge', onclick: () => sterge(q) }, '🗑️'),
                     )
@@ -410,6 +411,88 @@ export async function questionsPage({ params }) {
     total,
   );
 
+  async function impartaseste(q) {
+    const da = !q.shared_at;
+    if (da && !(await confirmModal({ title: '🌍 Împărtășești întrebarea?', message: 'Învățătorii din alte școli o vor putea vedea, aprecia cu ❤️ și adăuga în școala lor. Apari ca prenumele și inițiala numelui, cu numele școlii. O poți retrage oricând.', confirmLabel: 'Da, împărtășesc' }))) return;
+    try {
+      await api.put(`/questions/${q.id}/impartasita`, { da });
+      toast(da ? 'Mulțumim! Întrebarea apare acum în Comunitate. 🌍' : 'Întrebarea nu mai e împărtășită.');
+      incarca();
+    } catch (ex) {
+      toast(ex.message, 'error');
+    }
+  }
+
+  // ---------- comunitatea învățătorilor ----------
+  const comFiltru = { grade: '', subject: '', q: '', ordine: 'populare' };
+  const comLista = h('div');
+  const comTotal = h('span', { class: 'muted small' });
+  async function incarcaComunitate() {
+    const qs = new URLSearchParams({ orgId, ordine: comFiltru.ordine });
+    if (comFiltru.grade) qs.set('grade', comFiltru.grade);
+    if (comFiltru.subject) qs.set('subject', comFiltru.subject);
+    if (comFiltru.q) qs.set('q', comFiltru.q);
+    try {
+      const r = await api.get(`/comunitate/intrebari?${qs}`);
+      comTotal.textContent = `${r.total} întrebări împărtășite de învățători`;
+      comLista.replaceChildren(r.questions.length
+        ? h('div', { class: 'comunitate-grila' }, r.questions.map(cartonas))
+        : h('div', { class: 'empty' }, r.total ? 'Nicio întrebare nu se potrivește cu filtrele.' : 'Încă nu a împărtășit nimeni întrebări. Fii primul: apasă 🌍 lângă o întrebare de-a ta, în fila „Școala mea”.'));
+    } catch (ex) {
+      comLista.replaceChildren(h('div', { class: 'empty' }, ex.message));
+    }
+  }
+  function cartonas(q) {
+    const inima = h('button', { class: `btn btn-sm inima ${q.imi_place ? 'pusa' : ''}`, title: 'Îmi place', onclick: async () => {
+      try {
+        const r = await api.post(`/comunitate/intrebari/${q.id}/inima`);
+        q.imi_place = r.imi_place;
+        inima.classList.toggle('pusa', r.imi_place);
+        inima.textContent = `${r.imi_place ? '❤️' : '🤍'} ${r.likes}`;
+      } catch (ex) {
+        toast(ex.message, 'error');
+      }
+    } }, `${q.imi_place ? '❤️' : '🤍'} ${q.likes}`);
+    const ia = h('button', { class: 'btn btn-sm btn-primary', disabled: q.copiata || q.din_scoala_mea, onclick: async () => {
+      try {
+        await api.post(`/comunitate/intrebari/${q.id}/copiaza`, { orgId });
+        ia.disabled = true;
+        ia.textContent = '✓ Adăugată';
+        toast('Întrebarea e acum în școala ta și apare în jocuri.');
+        incarca();
+      } catch (ex) {
+        toast(ex.message, 'error');
+      }
+    } }, q.din_scoala_mea ? 'Din școala ta' : q.copiata ? '✓ Adăugată' : '➕ Adaugă în școala mea');
+    return h('div', { class: 'comunitate-carte' },
+      h('div', { class: 'muted small' }, `Clasa ${ROMAN[q.grade]} · ${meta.subjects[q.subject] || q.subject}`, numeLectie(q.lesson) ? ` · ${numeLectie(q.lesson)}` : q.topic ? ` · ${q.topic}` : ''),
+      h('div', { class: 'comunitate-prompt' }, q.visual ? `${q.visual} ` : '', q.prompt),
+      raspuns(q),
+      h('div', { class: 'comunitate-jos' },
+        h('span', { class: 'muted small' }, `✍️ ${q.autor} · ${q.scoala}`, q.copii ? ` · luată de ${q.copii} ${q.copii === 1 ? 'dată' : 'ori'}` : ''),
+        h('span', { class: 'actions' }, inima, ia)));
+  }
+  const comFiltre = h('div', { class: 'actions', style: { flexWrap: 'wrap', marginBottom: '12px' } },
+    h('select', { style: { width: 'auto' }, onchange: (e) => ((comFiltru.grade = e.target.value), incarcaComunitate()) }, h('option', { value: '' }, 'Toate clasele'), CLASE.map(([v, l]) => h('option', { value: v }, l))),
+    h('select', { style: { width: 'auto' }, onchange: (e) => ((comFiltru.subject = e.target.value), incarcaComunitate()) }, h('option', { value: '' }, 'Toate materiile'), Object.entries(meta.subjects).map(([v, l]) => h('option', { value: v }, l))),
+    h('select', { style: { width: 'auto' }, onchange: (e) => ((comFiltru.ordine = e.target.value), incarcaComunitate()) }, h('option', { value: 'populare' }, '❤️ Cele mai apreciate'), h('option', { value: 'noi' }, '🆕 Cele mai noi')),
+    searchBox('Caută…', (t) => ((comFiltru.q = t.trim()), incarcaComunitate())),
+    comTotal);
+
+  let fila = 'scoala';
+  const continut = h('div');
+  const file = h('div', { class: 'unelte-file' });
+  const arataFila = () => {
+    file.replaceChildren(
+      h('button', { class: `unelte-fila ${fila === 'scoala' ? 'aleasa' : ''}`, onclick: () => ((fila = 'scoala'), arataFila()) }, h('span', {}, '🏫'), 'Școala mea'),
+      h('button', { class: `unelte-fila ${fila === 'comunitate' ? 'aleasa' : ''}`, onclick: () => ((fila = 'comunitate'), arataFila()) }, h('span', {}, '🌍'), 'Comunitatea învățătorilor'));
+    if (fila === 'comunitate') {
+      incarcaComunitate();
+      continut.replaceChildren(card(null, h('div', {}, h('p', { class: 'muted', style: { marginTop: 0 } }, 'Întrebări împărtășite de învățători din alte școli. Pune ❤️ celor care îți plac și adaugă-le în școala ta: apar apoi în jocuri, la fel ca ale tale.'), comFiltre, comLista)));
+    } else continut.replaceChildren(card(null, h('div', {}, filtre, lista)));
+  };
+  arataFila();
+
   incarca();
   return h(
     'div',
@@ -420,6 +503,7 @@ export async function questionsPage({ params }) {
         meta.ai ? h('button', { class: 'btn', onclick: genereazaAI }, '✨ Generează cu AI') : null,
         h('button', { class: 'btn', onclick: importa }, '📋 Importă mai multe deodată'), h('button', { class: 'btn btn-primary', onclick: () => editeaza(null) }, '➕ Adaugă o întrebare')],
     }),
-    card(null, h('div', {}, filtre, lista)),
+    file,
+    continut,
   );
 }

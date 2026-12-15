@@ -1,0 +1,117 @@
+'use strict';
+// Steluțele clasei, planul zilei, fișa pentru ședință și întrebările împărtășite între învățători.
+process.env.DB_FILE = ':memory:';
+process.env.ADMIN_PASSWORD = 'parola-admin';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { createApp, ensureSuperadmin } = require('../server/index');
+const { seedDemo } = require('../server/seed-demo');
+const { one, all, run } = require('../server/db');
+
+test('steluțe, plan, fișă și comunitate', async () => {
+  ensureSuperadmin();
+  const log = console.log;
+  console.log = () => {};
+  seedDemo();
+  console.log = log;
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const base = `http://localhost:${server.address().port}/api`;
+  const client = () => {
+    let cookie = '';
+    return async (method, url, body) => {
+      const res = await fetch(base + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+      const set = res.headers.get('set-cookie');
+      if (set) cookie = set.split(';')[0];
+      return { status: res.status, body: await res.json() };
+    };
+  };
+  const api = client();
+  try {
+    assert.equal((await api('POST', '/auth/login', { email: 'invatatoare@scoala-demo.ro', password: 'demo1234' })).status, 200);
+    const org = one("SELECT id FROM organizations WHERE email = 'secretariat@scoala-demo.ro'").id;
+    const cls = one('SELECT id FROM classes WHERE org_id = ? AND grade = 2', org).id;
+    const elevi = all('SELECT id FROM students WHERE class_id = ? AND active = 1', cls).map((r) => r.id);
+
+    // ---------- steluțe ----------
+    let r = await api('GET', `/classes/${cls}/stele`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.clasa.saptamana, 0);
+    assert.equal((await api('POST', `/classes/${cls}/stele`, { elevi: [elevi[0]], motiv: 'nu-exista' })).status, 400);
+    assert.equal((await api('POST', `/classes/${cls}/stele`, { elevi: [999999], motiv: 'ajutor' })).status, 400, 'copil din altă clasă');
+    r = await api('POST', `/classes/${cls}/stele`, { elevi: [elevi[0], elevi[0], elevi[1]], motiv: 'ajutor' });
+    assert.equal(r.status, 201);
+    assert.equal(r.body.date.length, 2, 'un copil o singură dată pe clic');
+    assert.equal(r.body.elevi[elevi[0]].saptamana, 1);
+    r = await api('PUT', `/classes/${cls}/stele/tinta`, { tinta: 5, premiu: 'Poveste aleasă de ei' });
+    assert.equal(r.body.clasa.tinta, 5);
+    r = await api('POST', `/classes/${cls}/stele`, { elevi: elevi.slice(0, 3), motiv: 'curaj' });
+    assert.equal(r.body.tinta_atinsa_acum, true);
+    assert.equal(r.body.clasa.saptamana, 5);
+    r = await api('POST', `/classes/${cls}/stele/anuleaza`, { ids: r.body.date });
+    assert.equal(r.body.anulate, 3);
+    assert.equal(r.body.clasa.saptamana, 2);
+    r = await api('GET', `/students/${elevi[0]}`);
+    assert.equal(r.body.stele.total, 1);
+    assert.equal(r.body.stele.pe_motive[0].id, 'ajutor');
+
+    // ---------- planul zilei ----------
+    const zi = '2026-12-15';
+    r = await api('GET', `/classes/${cls}/plan?zi=${zi}`);
+    assert.deepEqual(r.body.pasi, []);
+    assert.equal((await api('GET', `/classes/${cls}/plan?zi=azi`)).status, 400);
+    assert.equal((await api('PUT', `/classes/${cls}/plan`, { zi, pasi: [{ icon: '🎮', text: 'Joc', minute: 10, link: 'https://exemplu.ro' }] })).status, 400, 'doar linkuri din aplicație');
+    r = await api('PUT', `/classes/${cls}/plan`, { zi, pasi: [{ icon: '🔔', text: 'Începem ziua', minute: 5 }, { icon: '📖', text: 'Poveste', minute: 15, link: `/clasa/${cls}/povesti`, gata: true }] });
+    assert.equal(r.status, 200);
+    r = await api('GET', `/classes/${cls}/plan?zi=2026-12-16`);
+    assert.equal(r.body.pasi.length, 0);
+    assert.equal(r.body.anterior.zi, zi);
+    assert.equal(r.body.anterior.pasi[1].gata, false, 'copia pornește nebifată');
+
+    // ---------- fișa pentru ședință ----------
+    r = await api('GET', `/students/${elevi[0]}/sedinta?zile=90`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.fise.length, 1);
+    assert.equal(r.body.fise[0].stele.total, 1);
+    assert.ok(r.body.antet.clasa);
+    r = await api('GET', `/classes/${cls}/sedinta?zile=30`);
+    assert.equal(r.body.fise.length, elevi.length);
+
+    // ---------- comunitate ----------
+    r = await api('POST', `/orgs/${org}/questions`, { grade: 2, subject: 'matematica', kind: 'alegere', prompt: 'Cât face 6 + 7?', answer: '13', wrong: ['12', '14'] });
+    assert.equal(r.status, 201);
+    const qid = r.body.question.id;
+    assert.equal((await api('GET', `/comunitate/intrebari?orgId=${org}`)).body.questions.length, 0);
+    r = await api('PUT', `/questions/${qid}/impartasita`, { da: true });
+    assert.ok(r.body.shared_at);
+
+    // o altă școală: o vede, îi pune inimă, o copiază o singură dată
+    const alt = run("INSERT INTO organizations (name, email) VALUES ('Școala a doua', 'a-doua@scoala.ro')");
+    const altOrg = Number(alt.lastInsertRowid);
+    r = await api('GET', `/comunitate/intrebari?orgId=${org}`);
+    assert.equal(r.body.questions.length, 1);
+    assert.equal(r.body.questions[0].din_scoala_mea, true);
+    assert.equal(r.body.questions[0].autor.endsWith('.'), true, 'doar inițiala numelui');
+    r = await api('POST', `/comunitate/intrebari/${qid}/inima`);
+    assert.deepEqual(r.body, { imi_place: true, likes: 1 });
+    r = await api('POST', `/comunitate/intrebari/${qid}/inima`);
+    assert.equal(r.body.likes, 0);
+    assert.equal((await api('POST', `/comunitate/intrebari/${qid}/copiaza`, { orgId: org })).status, 400, 'deja în școala ta');
+    assert.equal((await api('POST', `/comunitate/intrebari/${qid}/copiaza`, { orgId: altOrg })).status, 403, 'nu ești în cealaltă școală');
+    run('UPDATE questions SET org_id = ? WHERE id = ?', altOrg, qid); // acum e a altei școli
+    r = await api('POST', `/comunitate/intrebari/${qid}/copiaza`, { orgId: org });
+    assert.equal(r.status, 201, JSON.stringify(r.body));
+    assert.equal(r.body.question.copiata_din, qid);
+    assert.equal((await api('POST', `/comunitate/intrebari/${qid}/copiaza`, { orgId: org })).status, 400, 'a doua oară nu');
+    r = await api('GET', `/comunitate/intrebari?orgId=${org}`);
+    assert.equal(r.body.questions[0].copiata, true);
+    assert.equal(r.body.questions[0].copii, 1);
+    // retrasă: nu mai apare
+    run('UPDATE questions SET org_id = ? WHERE id = ?', org, qid);
+    await api('PUT', `/questions/${qid}/impartasita`, { da: false });
+    assert.equal((await api('GET', `/comunitate/intrebari?orgId=${org}`)).body.questions.length, 0);
+  } finally {
+    server.close();
+  }
+});

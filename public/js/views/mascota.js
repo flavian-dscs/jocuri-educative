@@ -1,6 +1,7 @@
 // Mascota clasei: cardul de pe pagina clasei, ecranul mare pentru tablă și mesajul de după joc.
 import { api } from '../api.js';
 import { h, card, modal, toast, pageHead } from '../ui.js';
+import { sunet, confetti } from '../sunete.js';
 
 const MESAJ = {
   nou: 'Bună! Răspundeți corect la jocuri și teme ca să cresc mare!',
@@ -108,6 +109,7 @@ export async function mascotaPagina({ params }) {
 /** După un joc: cât a „mâncat” mascota (în fereastra cu recompense). */
 export function dupaJoc(m) {
   if (!m) return null;
+  if (m.a_crescut || m.accesoriu_nou) setTimeout(() => (sunet('fanfara'), confetti()), 400);
   return h('div', { class: `mascota-dupa ${m.a_crescut || m.accesoriu_nou ? 'sarbatoare' : ''}` },
     desenMascota(m, 64),
     h('div', {},

@@ -4,6 +4,7 @@ import { api } from '../api.js';
 import { h, pageHead, toast } from '../ui.js';
 import { POVESTI } from '../povesti-date.js';
 import { desenMascota } from './mascota.js';
+import { sunet, confetti } from '../sunete.js';
 
 const CLASE = ['', 'clasa I', 'clasa a II-a', 'clasa a III-a', 'clasa a IV-a'];
 const VOCE = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
@@ -20,25 +21,6 @@ const amesteca = (a) => {
   }
   return x;
 };
-let audio;
-function ton(f, d = 0.15, t = 0, v = 0.2) {
-  try {
-    audio ||= new (window.AudioContext || window.webkitAudioContext)();
-    const o = audio.createOscillator();
-    const g = audio.createGain();
-    o.type = 'triangle';
-    o.frequency.value = f;
-    const s = audio.currentTime + t;
-    g.gain.setValueAtTime(v, s);
-    g.gain.exponentialRampToValueAtTime(0.001, s + d);
-    o.connect(g).connect(audio.destination);
-    o.start(s);
-    o.stop(s + d);
-  } catch {
-    /* fără sunet */
-  }
-}
-
 export async function povestiPagina({ params }) {
   const d = await api.get(`/classes/${params.id}`);
   const c = d.class;
@@ -128,7 +110,7 @@ export async function povestiPagina({ params }) {
         raspunsuri.push({ prompt: q.prompt, answer: v, correct: ok });
         e.currentTarget.classList.add(ok ? 'bine' : 'gresit');
         if (!ok) butoane.find((b) => b.dataset.v === q.corect)?.classList.add('bine');
-        ok ? (ton(660), ton(880, 0.2, 0.1)) : ton(220, 0.3);
+        sunet(ok ? 'corect' : 'gresit');
         nota.replaceChildren(
           h('b', {}, ok ? '✅ Corect!' : `Răspunsul corect: ${q.corect}`),
           !ok && q.pagina ? h('button', { class: 'btn btn-sm', onclick: () => arataPagina(q.pagina - 1, () => arata(i)) }, `📖 Recitim pagina ${q.pagina}`) : null,
@@ -155,7 +137,7 @@ export async function povestiPagina({ params }) {
   async function final(p, raspunsuri) {
     const bune = raspunsuri.filter((r) => r.correct).length;
     const stele = bune === raspunsuri.length ? 3 : bune >= raspunsuri.length - 1 ? 2 : bune > 0 ? 1 : 0;
-    if (stele >= 2) [523, 659, 784, 1047].forEach((f, i) => ton(f, 0.25, i * 0.12, 0.25));
+    if (stele >= 2) (sunet('fanfara'), confetti());
     const mascotaEl = h('div');
     scena.replaceChildren(h('div', { class: 'pov-final' },
       h('div', { class: 'pov-stele' }, '⭐'.repeat(stele) + '☆'.repeat(3 - stele)),

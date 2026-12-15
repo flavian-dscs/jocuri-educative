@@ -84,6 +84,7 @@ function createApp() {
   const harta = require('./routes/harta');
   app.use('/api', harta.pub);
   app.use('/api', require('./routes/classes'));
+  app.use('/api', require('./routes/clasa-extra')); // steluțele clasei și planul zilei
   app.use('/api', require('./routes/album'));
   app.use('/api', require('./routes/questions'));
   app.use('/api', zi.prof);

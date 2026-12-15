@@ -10,6 +10,11 @@ import * as raport from './views/raport.js';
 import { unelte } from './views/unelte.js';
 import { mascotaPagina } from './views/mascota.js';
 import { povestiPagina } from './views/povesti.js';
+import { stelePagina } from './views/stele.js';
+import { aziPagina } from './views/azi.js';
+import { scriemPagina } from './views/scriem.js';
+import { sedintaElev, sedintaClasa } from './views/sedinta.js';
+import { sunetePornite, comutaSunete } from './sunete.js';
 
 const state = { user: null, orgs: [], orgId: null };
 const root = document.getElementById('app');
@@ -38,6 +43,11 @@ const routes = [
   ['/clasa/:id/unelte', unelte],
   ['/clasa/:id/mascota', mascotaPagina],
   ['/clasa/:id/povesti', povestiPagina],
+  ['/clasa/:id/stele', stelePagina],
+  ['/clasa/:id/azi', aziPagina],
+  ['/clasa/:id/scriem', scriemPagina],
+  ['/clasa/:id/sedinta', sedintaClasa],
+  ['/elev/:id/sedinta', sedintaElev],
   ['/elev/:id', classroom.studentPage],
   ['/elev/:id/album', album.albumPage],
   ['/profil', profilePage],
@@ -285,6 +295,7 @@ function layout(main, path, routeOrgId) {
       'div',
       { class: 'sidebar-footer' },
       h('div', { class: 'me' }, h('div', { class: 'me-name' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : ROLE_LABEL[org?.role] || '')),
+      butonSunete(),
       navLink('/profil', '👤', 'Contul meu'),
       h('a', { href: '#', class: 'nav-link', title: 'Ieșire', onclick: logout }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')),
     ),
@@ -292,6 +303,21 @@ function layout(main, path, routeOrgId) {
   sidebar.addEventListener('click', (e) => e.target.closest('a') && sidebar.classList.remove('open'));
   const toggle = h('button', { class: 'btn menu-toggle', onclick: () => sidebar.classList.toggle('open') }, '☰ Meniu');
   return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', {}, h('div', { class: 'topbar-mobile' }, toggle), main));
+}
+
+// Butonul de sunete (pornit/oprit), ținut minte pe acest calculator
+function butonSunete() {
+  const ico = h('span', { class: 'ico' });
+  const txt = h('span', { class: 'nav-text' });
+  const a = h('a', { href: '#', class: 'nav-link', onclick: (e) => (e.preventDefault(), comutaSunete(), arata()) }, ico, txt);
+  const arata = () => {
+    const pornit = sunetePornite();
+    ico.textContent = pornit ? '🔊' : '🔇';
+    txt.textContent = pornit ? 'Sunete pornite' : 'Sunete oprite';
+    a.title = pornit ? 'Oprește sunetele' : 'Pornește sunetele';
+  };
+  arata();
+  return a;
 }
 
 // Meniul din stânga se poate strânge doar la iconițe (util pe tabla interactivă); alegerea se ține minte pe dispozitiv.

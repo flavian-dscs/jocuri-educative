@@ -1,5 +1,6 @@
 // Pagina clasei, profilul elevului și pornirea jocurilor.
 import { api } from '../api.js';
+import { steleElevCard } from './stele.js';
 import {
   h,
   card,
@@ -197,13 +198,27 @@ export async function classPage({ params, refresh }) {
     pageHead(c.name, {
       crumbs: [{ label: d.org.name, href: d.isOrgAdmin ? `/scoala/${d.org.id}/clase` : `/scoala/${d.org.id}/clasele-mele` }, { label: c.name }],
       sub: `Anul școlar ${c.school_year} · ${c.homeroom_title}: ${d.homeroom?.name || 'nealocat'}`,
-      actions: [h('button', { class: 'btn btn-accent', onclick: () => go(`/clasa/${c.id}/unelte`) }, '🧰 Unelte pentru tablă'), h('button', { class: 'btn btn-accent', onclick: () => go(`/clasa/${c.id}/povesti`) }, '📚 Povești'), h('button', { class: 'btn btn-primary', onclick: () => go(`/clasa/${c.id}/raport`) }, '📊 Raport: ce le e greu'), d.isOrgAdmin ? h('button', { class: 'btn', onclick: editClass }, '✏️ Modifică clasa') : null],
+      actions: [h('button', { class: 'btn btn-accent', onclick: () => go(`/clasa/${c.id}/azi`) }, '📋 Ce facem azi'), h('button', { class: 'btn btn-primary', onclick: () => go(`/clasa/${c.id}/raport`) }, '📊 Raport: ce le e greu'), d.isOrgAdmin ? h('button', { class: 'btn', onclick: editClass }, '✏️ Modifică clasa') : null],
     }),
     card(
       '▶ Joacă cu clasa',
       h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
     ),
     bannerIarna(),
+    card(
+      '🧑‍🏫 Pe tablă cu clasa',
+      h('div', { class: 'tabla-grila' },
+        [
+          ['📋', 'Ce facem azi', 'planul zilei', 'azi'],
+          ['⭐', 'Steluțele clasei', 'purtare, ajutor, curaj', 'stele'],
+          ['📚', 'Povești', 'citim și răspundem', 'povesti'],
+          ['✍️', 'Scriem', 'litere și cifre', 'scriem'],
+          ['🧰', 'Unelte', 'roata, cronometru, liniște', 'unelte'],
+          ['🐣', 'Mascota clasei', 'crește din răspunsuri', 'mascota'],
+          ['🗂️', 'Fișe pentru ședință', 'de tipărit, pentru părinți', 'sedinta'],
+        ].map(([ic, t, sub, cale]) => h('button', { class: 'tabla-dala', onclick: () => go(`/clasa/${c.id}/${cale}`) }, h('span', {}, ic), t, h('small', {}, sub))),
+      ),
+    ),
     mascotaCard(c),
     recapCard(c, licenseOk),
     biletCard(c, licenseOk),
@@ -381,6 +396,7 @@ export async function studentPage({ params, refresh }) {
       actions: [
         h('button', { class: 'btn btn-accent', onclick: () => go(`/elev/${s.id}/album`) }, '📒 Albumul cu abțibilduri'),
         s.active && d.class ? h('button', { class: 'btn', onclick: () => linkParinti(s) }, '👪 Link pentru părinți') : null,
+        h('button', { class: 'btn', onclick: () => go(`/elev/${s.id}/sedinta`) }, '🗂️ Fișa pentru ședință'),
         ...(d.rights.manage && s.active
           ? [h('button', { class: 'btn', onclick: edit }, '✏️ Modifică'), h('button', { class: 'btn btn-danger', onclick: remove }, 'Scoate din clasă')]
           : []),
@@ -409,6 +425,7 @@ export async function studentPage({ params, refresh }) {
       ),
     ),
     invatareCard(d, L),
+    steleElevCard(d.stele),
     card(
       'Drumul eroului',
       h(

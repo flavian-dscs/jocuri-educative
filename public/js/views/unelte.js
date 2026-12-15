@@ -3,6 +3,7 @@
 import { api } from '../api.js';
 import { h, pageHead, toast } from '../ui.js';
 import { avatar } from '../avatar.js';
+import { ton, sunet, confetti } from '../sunete.js';
 
 const UNELTE = [
   ['roata', '🎡', 'Roata cu nume'],
@@ -24,26 +25,9 @@ const amesteca = (a) => {
   return x;
 };
 
-// ---------- sunete scurte, fără fișiere ----------
+// sunetele vin din modulul comun (se pot opri din meniu); audio rămâne doar pentru microfonul semaforului
 let audio;
-function ton(frecventa, durata = 0.15, cand = 0, volum = 0.2, tip = 'sine') {
-  try {
-    audio ||= new (window.AudioContext || window.webkitAudioContext)();
-    const o = audio.createOscillator();
-    const g = audio.createGain();
-    o.type = tip;
-    o.frequency.value = frecventa;
-    const t = audio.currentTime + cand;
-    g.gain.setValueAtTime(volum, t);
-    g.gain.exponentialRampToValueAtTime(0.001, t + durata);
-    o.connect(g).connect(audio.destination);
-    o.start(t);
-    o.stop(t + durata);
-  } catch {
-    /* fără sunet */
-  }
-}
-const fanfara = () => [523, 659, 784, 1047].forEach((f, i) => ton(f, 0.25, i * 0.12, 0.25, 'triangle'));
+const fanfara = () => (sunet('fanfara'), confetti());
 
 export async function unelte({ params }) {
   const d = await api.get(`/classes/${params.id}`);

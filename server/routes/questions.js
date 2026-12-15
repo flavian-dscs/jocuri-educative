@@ -19,11 +19,11 @@ function getQuestion(req) {
   return q;
 }
 
-function insert(orgId, userId, q) {
+function insert(orgId, userId, q, copiataDin = null) {
   const r = run(
-    `INSERT INTO questions (org_id, created_by, grade, subject, topic, kind, prompt, answer, wrong, visual, explanation, level, lesson)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-    orgId, userId, q.grade, q.subject, q.topic, q.kind, q.prompt, q.answer, JSON.stringify(q.wrong), q.visual, q.explanation, q.level, q.lesson,
+    `INSERT INTO questions (org_id, created_by, grade, subject, topic, kind, prompt, answer, wrong, visual, explanation, level, lesson, copiata_din)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    orgId, userId, q.grade, q.subject, q.topic, q.kind, q.prompt, q.answer, JSON.stringify(q.wrong), q.visual, q.explanation, q.level, q.lesson, copiataDin,
   );
   return Number(r.lastInsertRowid);
 }
@@ -33,7 +33,7 @@ function checkLimit(orgId, extra) {
   if (n + extra > MAX_PER_ORG) throw new HttpError(400, `Școala poate avea cel mult ${MAX_PER_ORG} întrebări proprii.`);
 }
 
-const listQuery = `SELECT q.*, u.name AS author FROM questions q LEFT JOIN users u ON u.id = q.created_by WHERE q.active = 1`;
+const listQuery = `SELECT q.*, u.name AS author, (SELECT COUNT(*) FROM question_likes l WHERE l.question_id = q.id) AS likes FROM questions q LEFT JOIN users u ON u.id = q.created_by WHERE q.active = 1`;
 
 router.get('/questions/meta', (_req, res) => res.json({ subjects: SUBJECTS, kinds: KINDS, levels: LEVELS, ai: ai.disponibil() }));
 
@@ -119,6 +119,73 @@ router.delete('/questions/:id', (req, res) => {
   const q = getQuestion(req);
   run('UPDATE questions SET active = 0 WHERE id = ?', q.id);
   res.json({ ok: true });
+});
+
+// ---------- comunitatea învățătorilor: întrebări împărtășite, ❤️ și copiere în școala ta ----------
+/** Autorul pentru comunitate: prenumele și inițiala numelui, plus școala. */
+const autorScurt = (nume) => {
+  const p = String(nume || '').trim().split(/\s+/);
+  return p.length > 1 ? `${p[0]} ${p[p.length - 1][0]}.` : p[0] || 'Un învățător';
+};
+
+router.put('/questions/:id/impartasita', (req, res) => {
+  const q = getQuestion(req);
+  const da = req.body?.da === true;
+  run(`UPDATE questions SET shared_at = ${da ? "datetime('now')" : 'NULL'} WHERE id = ?`, q.id);
+  if (da) log(req.user.id, q.org_id, 'întrebare împărtășită cu comunitatea', { materie: SUBJECTS[q.subject], clasa: q.grade });
+  res.json({ shared_at: one('SELECT shared_at FROM questions WHERE id = ?', q.id).shared_at });
+});
+
+router.get('/comunitate/intrebari', (req, res) => {
+  const orgId = Number(req.query.orgId) || null;
+  if (orgId) requireOrgMember(req.user, orgId);
+  const where = ['q.active = 1', 'q.shared_at IS NOT NULL'];
+  const args = [];
+  if (req.query.grade) (where.push('q.grade = ?'), args.push(Number(req.query.grade)));
+  if (req.query.subject) (where.push('q.subject = ?'), args.push(String(req.query.subject)));
+  if (req.query.q) (where.push('(q.prompt LIKE ? OR q.answer LIKE ? OR q.topic LIKE ?)'), args.push(`%${req.query.q}%`, `%${req.query.q}%`, `%${req.query.q}%`));
+  const ordine = req.query.ordine === 'noi' ? 'q.shared_at DESC' : 'likes DESC, copii DESC, q.shared_at DESC';
+  const rows = all(
+    `SELECT q.id, q.org_id, q.grade, q.subject, q.topic, q.kind, q.prompt, q.answer, q.wrong, q.visual, q.explanation, q.level, q.lesson, q.shared_at, q.created_by,
+       u.name AS autor, o.name AS scoala,
+       (SELECT COUNT(*) FROM question_likes l WHERE l.question_id = q.id) AS likes,
+       (SELECT COUNT(*) FROM question_likes l WHERE l.question_id = q.id AND l.user_id = ?) AS imi_place,
+       (SELECT COUNT(*) FROM questions c WHERE c.copiata_din = q.id AND c.active = 1) AS copii,
+       (SELECT COUNT(*) FROM questions c WHERE c.copiata_din = q.id AND c.active = 1 AND c.org_id = ?) AS copiata
+     FROM questions q LEFT JOIN users u ON u.id = q.created_by JOIN organizations o ON o.id = q.org_id
+     WHERE ${where.join(' AND ')} ORDER BY ${ordine} LIMIT 200`,
+    req.user.id, orgId || 0, ...args,
+  ).map((r) => {
+    const { autor, created_by, ...rest } = rowOut(r);
+    return { ...rest, autor: autorScurt(autor), a_mea: created_by === req.user.id, din_scoala_mea: r.org_id === orgId, imi_place: !!r.imi_place, copiata: !!r.copiata };
+  });
+  res.json({ questions: rows, total: one('SELECT COUNT(*) AS n FROM questions WHERE active = 1 AND shared_at IS NOT NULL').n });
+});
+
+function intrebareImpartasita(id) {
+  const q = one('SELECT * FROM questions WHERE id = ? AND active = 1 AND shared_at IS NOT NULL', Number(id));
+  if (!q) throw new HttpError(404, 'Întrebarea nu mai este împărtășită.');
+  return q;
+}
+
+router.post('/comunitate/intrebari/:id/inima', (req, res) => {
+  const q = intrebareImpartasita(req.params.id);
+  const are = one('SELECT 1 AS x FROM question_likes WHERE question_id = ? AND user_id = ?', q.id, req.user.id);
+  if (are) run('DELETE FROM question_likes WHERE question_id = ? AND user_id = ?', q.id, req.user.id);
+  else run('INSERT INTO question_likes (question_id, user_id) VALUES (?, ?)', q.id, req.user.id);
+  res.json({ imi_place: !are, likes: one('SELECT COUNT(*) AS n FROM question_likes WHERE question_id = ?', q.id).n });
+});
+
+router.post('/comunitate/intrebari/:id/copiaza', (req, res) => {
+  const q = intrebareImpartasita(req.params.id);
+  const orgId = Number(req.body?.orgId);
+  requireOrgMember(req.user, orgId);
+  if (q.org_id === orgId) throw new HttpError(400, 'Întrebarea e deja în școala ta.');
+  if (one('SELECT 1 AS x FROM questions WHERE org_id = ? AND copiata_din = ? AND active = 1', orgId, q.id)) throw new HttpError(400, 'Ai adăugat-o deja în școala ta.');
+  checkLimit(orgId, 1);
+  const id = insert(orgId, req.user.id, questionFields(rowOut(q)), q.id);
+  log(req.user.id, orgId, 'întrebare luată din comunitate', { materie: SUBJECTS[q.subject], clasa: q.grade });
+  res.status(201).json({ question: rowOut(one('SELECT * FROM questions WHERE id = ?', id)) });
 });
 
 /** Întrebările școlii, pentru jocurile pornite cu o clasă. */

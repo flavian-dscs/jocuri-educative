@@ -660,6 +660,39 @@ function open(file = DB_FILE) {
     nume       TEXT NOT NULL,
     created_at TEXT NOT NULL DEFAULT (datetime('now'))
   )`);
+  // steluțele clasei (purtare, ajutor, curaj), date de învățător de pe tablă
+  db.exec(`CREATE TABLE IF NOT EXISTS class_stele (
+    id         INTEGER PRIMARY KEY,
+    class_id   INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+    student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+    motiv      TEXT NOT NULL,
+    user_id    INTEGER REFERENCES users(id) ON DELETE SET NULL,
+    created_at TEXT NOT NULL DEFAULT (datetime('now'))
+  )`);
+  db.exec('CREATE INDEX IF NOT EXISTS idx_class_stele ON class_stele(class_id, created_at)');
+  db.exec('CREATE INDEX IF NOT EXISTS idx_class_stele_elev ON class_stele(student_id)');
+  db.exec(`CREATE TABLE IF NOT EXISTS class_stele_tinta (
+    class_id INTEGER PRIMARY KEY REFERENCES classes(id) ON DELETE CASCADE,
+    tinta    INTEGER NOT NULL,
+    premiu   TEXT NOT NULL DEFAULT ''
+  )`);
+  // „Ce facem azi”: planul zilei, pe tablă (o listă de pași pentru fiecare clasă și zi)
+  db.exec(`CREATE TABLE IF NOT EXISTS class_plan (
+    class_id   INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+    zi         TEXT NOT NULL,
+    pasi       TEXT NOT NULL DEFAULT '[]',
+    updated_at TEXT NOT NULL DEFAULT (datetime('now')),
+    PRIMARY KEY (class_id, zi)
+  )`);
+  // întrebări împărtășite cu învățătorii din alte școli (❤️ și copiere în școala ta)
+  if (!coloane('questions').includes('shared_at')) db.exec('ALTER TABLE questions ADD COLUMN shared_at TEXT');
+  if (!coloane('questions').includes('copiata_din')) db.exec('ALTER TABLE questions ADD COLUMN copiata_din INTEGER');
+  db.exec(`CREATE TABLE IF NOT EXISTS question_likes (
+    question_id INTEGER NOT NULL REFERENCES questions(id) ON DELETE CASCADE,
+    user_id     INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    created_at  TEXT NOT NULL DEFAULT (datetime('now')),
+    PRIMARY KEY (question_id, user_id)
+  )`);
   // acordul cu Termenii și Politica de confidențialitate (data la care a fost dat)
   if (!coloane('parents').includes('acord_la')) db.exec('ALTER TABLE parents ADD COLUMN acord_la TEXT');
   if (!coloane('users').includes('acord_la')) db.exec('ALTER TABLE users ADD COLUMN acord_la TEXT');

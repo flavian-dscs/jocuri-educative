@@ -1,0 +1,116 @@
+'use strict';
+// Pentru clasă, pe tablă: steluțele clasei și planul zilei („Ce facem azi”).
+const express = require('express');
+const { one, all, run, log } = require('../db');
+const { HttpError, requireUser, getClassOr404, requireClassAccess, requireOrgAdmin } = require('../auth');
+const { str, int, oneOf } = require('../validate');
+const stele = require('../stele');
+const sedinta = require('../sedinta');
+
+const router = express.Router();
+router.use(requireUser);
+
+function clasa(req) {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  return cls;
+}
+
+// ---------- steluțele clasei ----------
+router.get('/classes/:id/stele', (req, res) => res.json(stele.stare(clasa(req).id)));
+
+router.post('/classes/:id/stele', (req, res) => {
+  const cls = clasa(req);
+  const motiv = oneOf(req.body?.motiv, 'Motivul', stele.ID_MOTIVE);
+  const elevi = Array.isArray(req.body?.elevi) ? req.body.elevi.slice(0, 60) : [];
+  if (!elevi.length) throw new HttpError(400, 'Alege cel puțin un copil.');
+  const inainte = stele.stare(cls.id).clasa;
+  const ids = stele.da(cls.id, req.user.id, elevi, motiv);
+  if (!ids.length) throw new HttpError(400, 'Copiii aleși nu sunt în această clasă.');
+  const s = stele.stare(cls.id);
+  res.status(201).json({ ...s, date: ids, tinta_atinsa_acum: !inainte.atinsa && s.clasa.atinsa });
+});
+
+router.post('/classes/:id/stele/anuleaza', (req, res) => {
+  const cls = clasa(req);
+  const ids = Array.isArray(req.body?.ids) ? req.body.ids.slice(0, 60) : [];
+  const n = stele.anuleaza(cls.id, ids);
+  res.json({ ...stele.stare(cls.id), anulate: n });
+});
+
+router.put('/classes/:id/stele/tinta', (req, res) => {
+  const cls = clasa(req);
+  const tinta = int(req.body?.tinta, 'Ținta', { min: 5, max: 1000 });
+  const premiu = str(req.body?.premiu, 'Premiul', { required: false, max: 80 });
+  stele.seteazaTinta(cls.id, tinta, premiu);
+  log(req.user.id, cls.org_id, 'ținta steluțelor schimbată', { tinta, premiu });
+  res.json(stele.stare(cls.id));
+});
+
+// ---------- planul zilei ----------
+const ZI = /^\d{4}-\d{2}-\d{2}$/;
+const ziDin = (v) => {
+  const zi = String(v || '');
+  if (!ZI.test(zi) || Number.isNaN(Date.parse(zi))) throw new HttpError(400, 'Data nu este bună.');
+  return zi;
+};
+
+function pasDin(p, i) {
+  if (!p || typeof p !== 'object') throw new HttpError(400, `Pasul ${i + 1} nu este bun.`);
+  const link = p.link == null || p.link === '' ? null : String(p.link);
+  if (link && !/^\/(clasa|elev)\/[\w/-]+$/.test(link)) throw new HttpError(400, `Pasul ${i + 1}: linkul nu este bun.`);
+  return {
+    icon: str(p.icon, 'Iconița', { required: false, max: 12 }) || '📌',
+    text: str(p.text, `Pasul ${i + 1}`, { max: 80 }),
+    minute: int(p.minute ?? 0, 'Minutele', { min: 0, max: 120 }),
+    link,
+    gata: p.gata === true,
+  };
+}
+
+const citestePlan = (classId, zi) => {
+  const r = one('SELECT pasi, updated_at FROM class_plan WHERE class_id = ? AND zi = ?', classId, zi);
+  return r ? JSON.parse(r.pasi) : null;
+};
+
+router.get('/classes/:id/plan', (req, res) => {
+  const cls = clasa(req);
+  const zi = ziDin(req.query.zi);
+  const anterior = one("SELECT zi, pasi FROM class_plan WHERE class_id = ? AND zi < ? AND pasi != '[]' ORDER BY zi DESC LIMIT 1", cls.id, zi);
+  res.json({ zi, pasi: citestePlan(cls.id, zi) || [], anterior: anterior ? { zi: anterior.zi, pasi: JSON.parse(anterior.pasi).map((p) => ({ ...p, gata: false })) } : null });
+});
+
+router.put('/classes/:id/plan', (req, res) => {
+  const cls = clasa(req);
+  const zi = ziDin(req.body?.zi);
+  const lista = Array.isArray(req.body?.pasi) ? req.body.pasi : [];
+  if (lista.length > 20) throw new HttpError(400, 'Planul poate avea cel mult 20 de pași.');
+  const pasi = lista.map(pasDin);
+  run(
+    `INSERT INTO class_plan (class_id, zi, pasi) VALUES (?, ?, ?)
+     ON CONFLICT(class_id, zi) DO UPDATE SET pasi = excluded.pasi, updated_at = datetime('now')`,
+    cls.id, zi, JSON.stringify(pasi),
+  );
+  res.json({ zi, pasi });
+});
+
+// ---------- fișa pentru ședința cu părinții ----------
+const ZILE = [30, 90, 180, 365];
+const zileDin = (v) => (ZILE.includes(Number(v)) ? Number(v) : 90);
+
+router.get('/students/:id/sedinta', (req, res) => {
+  const s = one('SELECT * FROM students WHERE id = ?', Number(req.params.id));
+  if (!s) throw new HttpError(404, 'Elevul nu există.');
+  const cls = s.class_id ? getClassOr404(s.class_id) : null;
+  if (cls) requireClassAccess(req.user, cls);
+  else requireOrgAdmin(req.user, s.org_id);
+  res.json({ antet: cls ? sedinta.antet(cls) : {}, fise: [sedinta.fisa(s, cls, zileDin(req.query.zile))] });
+});
+
+router.get('/classes/:id/sedinta', (req, res) => {
+  const cls = clasa(req);
+  const elevi = all('SELECT * FROM students WHERE class_id = ? AND active = 1 ORDER BY last_name, first_name', cls.id);
+  res.json({ antet: sedinta.antet(cls), fise: elevi.map((s) => sedinta.fisa(s, cls, zileDin(req.query.zile))) });
+});
+
+module.exports = router;

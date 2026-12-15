@@ -208,6 +208,7 @@ router.get('/students/:id', (req, res) => {
   res.json({
     student: withProgress(s),
     invatare: answers.profilElev(s.id),
+    stele: require('../stele').elev(s.id),
     class: cls ? { id: cls.id, name: className(cls), grade: cls.grade } : null,
     rights: cls ? classRights(req.user, cls) : { manage: true, access: true },
     history,
