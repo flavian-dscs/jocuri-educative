@@ -87,7 +87,7 @@ test('chat între prieteni aprobați', async () => {
     assert.match(r.body.error, /nu a putut fi trimis/);
     await asteapta();
     assert.equal(push.length, 1);
-    assert.match(push[0].title, /Ana a fost oprit/);
+    assert.match(push[0].title, /Un mesaj al Anei a fost oprit/);
     assert.equal((await tata('GET', `/copii/${dan.id}/chat/${ana.id}`)).body.mesaje.length, 3, 'Dan nu vede mesajul oprit');
     const vedeAna = (await mama('GET', `/copii/${ana.id}/chat/${dan.id}`)).body.mesaje;
     assert.equal(vedeAna.at(-1).blocat, true, 'Ana vede că mesajul ei nu a plecat');

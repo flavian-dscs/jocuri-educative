@@ -132,7 +132,7 @@
                 minge.style.opacity = '0';
                 deseneaza();
                 if (s.corecte >= TINTA) {
-                  return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Rața ${Joc.lui(j.nume)} a evitat 10 mingi! 🦆` });
+                  return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Rața ${Joc.lui(j.nume)} a evitat 10 mingi! 🦆`, viu: { emoji: '🦆', text: `Mac-mac! M-ai salvat, ${j.nume}!` } });
                 }
                 ctx.dupa(900, arunca);
               } else {

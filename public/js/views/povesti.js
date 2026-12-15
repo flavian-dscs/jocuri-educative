@@ -1,16 +1,23 @@
 // Povești de citit cu clasa, pe tablă: pagini ilustrate, citire cu voce tare (propoziția citită e
 // evidențiată), apoi întrebări de înțelegere. Răspunsurile corecte hrănesc mascota clasei.
 import { api } from '../api.js';
-import { h, pageHead, toast } from '../ui.js';
-import { POVESTI } from '../povesti-date.js';
+import { h, pageHead, toast, modal } from '../ui.js';
+import { cartiClasa, DIFICULTATI } from '../carti/index.js';
 import { desenMascota } from './mascota.js';
 import { sunet, confetti } from '../sunete.js';
+import { areVoce, citeste as citesteVoce, opreste as opresteVocea, sfatVoce } from '../voce.js';
+
+/** Fereastra care explică de ce nu se aude vocea și cum se rezolvă. */
+export function arataSfatVoce(motiv) {
+  const s = sfatVoce(motiv);
+  const btn = h('button', { class: 'btn btn-primary' }, 'Am înțeles');
+  const m = modal({ title: `🔇 ${s.titlu}`, body: h('div', {}, h('p', {}, s.text), h('ol', {}, s.pasi.map((p) => h('li', {}, p)))), actions: [btn] });
+  btn.onclick = m.close;
+}
 
 const CLASE = ['', 'clasa I', 'clasa a II-a', 'clasa a III-a', 'clasa a IV-a'];
-const VOCE = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
-if (VOCE) speechSynthesis.getVoices();
-const voceRo = () => speechSynthesis.getVoices().find((v) => v.lang.replace('_', '-').toLowerCase() === 'ro-ro') || speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith('ro'));
-const oprireVoce = () => VOCE && speechSynthesis.cancel();
+const VOCE = areVoce;
+const oprireVoce = () => opresteVocea();
 const fara = (t) => t.replace(/\p{Extended_Pictographic}|️|‍/gu, ' ').replace(/[„”«»"]/g, '').replace(/\s+/g, ' ').trim();
 const propozitii = (t) => t.match(/[^.!?…]+[.!?…]+[”"]?|[^.!?…]+$/g)?.map((x) => x.trim()).filter(Boolean) || [t];
 const amesteca = (a) => {
@@ -27,16 +34,47 @@ export async function povestiPagina({ params }) {
   const scena = h('div', { class: 'pov-scena' });
   let marimeText = Number(localStorage.getItem('povesti:marime') || 1);
 
-  function lista() {
+  // raftul: clasa, dificultatea și căutarea rămân alese pe acest dispozitiv
+  let clasaAleasa = Number(localStorage.getItem(`carti:clasa:${c.id}`)) || Math.min(4, Math.max(1, c.grade || 1));
+  let difAleasa = Number(localStorage.getItem('carti:dif')) || 0;
+  let cauta = '';
+  const citite = () => new Set(JSON.parse(localStorage.getItem(`carti:citite:${c.id}`) || '[]'));
+  const marcheazaCitita = (p) => {
+    const s = citite();
+    s.add(p.id);
+    localStorage.setItem(`carti:citite:${c.id}`, JSON.stringify([...s]));
+  };
+
+  async function lista() {
     oprireVoce();
-    const aClasei = POVESTI.filter((p) => p.clasa === c.grade);
-    const altele = POVESTI.filter((p) => p.clasa !== c.grade);
-    const carte = (p) => h('button', { class: `pov-carte ${p.clasa === c.grade ? '' : 'alta'}`, onclick: () => citeste(p) },
-      h('span', { class: 'pov-carte-ic' }, p.icon), h('b', {}, p.titlu), h('small', {}, `${CLASE[p.clasa]} · ${p.pagini.length} pagini`));
-    scena.replaceChildren(
-      aClasei.length ? h('div', {}, h('h2', { class: 'pov-sub' }, `📖 Pentru ${CLASE[c.grade] || 'clasa ta'}`), h('div', { class: 'pov-raft' }, aClasei.map(carte))) : null,
-      h('div', {}, h('h2', { class: 'pov-sub' }, aClasei.length ? 'Alte povești' : 'Povești'), h('div', { class: 'pov-raft' }, altele.map(carte))),
-    );
+    const raft = h('div', { class: 'pov-raft' }, h('p', { class: 'muted' }, 'Se încarcă biblioteca…'));
+    const numar = h('span', { class: 'muted small' });
+    const filtru = (val, eticheta, activ, on, cls = '') => h('button', { class: `carti-filtru ${cls} ${activ ? 'ales' : ''}`, onclick: on }, eticheta);
+    const deseneazaFiltre = () =>
+      h('div', { class: 'carti-filtre' },
+        h('div', { class: 'carti-rand' }, [1, 2, 3, 4].map((g) => filtru(g, CLASE[g].replace('clasa', 'Clasa'), g === clasaAleasa, () => { clasaAleasa = g; localStorage.setItem(`carti:clasa:${c.id}`, g); lista(); }))),
+        h('div', { class: 'carti-rand' },
+          filtru(0, '📚 Toate', difAleasa === 0, () => { difAleasa = 0; localStorage.setItem('carti:dif', 0); lista(); }),
+          ...Object.values(DIFICULTATI).map((d) => filtru(d.id, h('span', {}, h('i', { class: `bulina ${d.culoare}` }), ` ${d.nume}`), difAleasa === d.id, () => { difAleasa = d.id; localStorage.setItem('carti:dif', d.id); lista(); })),
+          h('input', { class: 'carti-cauta', type: 'search', placeholder: '🔍 Caută o carte…', value: cauta, oninput: (e) => { cauta = e.target.value; umple(); } }),
+          numar));
+    scena.replaceChildren(deseneazaFiltre(), raft);
+    const toate = await cartiClasa(clasaAleasa);
+    function umple() {
+      const cit = citite();
+      const q = cauta.trim().toLowerCase();
+      const vazute = toate.filter((p) => (!difAleasa || p.dificultate === difAleasa) && (!q || p.titlu.toLowerCase().includes(q)));
+      numar.textContent = `${vazute.length} ${vazute.length === 1 ? 'carte' : 'cărți'} · ${toate.filter((p) => cit.has(p.id)).length} citite`;
+      raft.replaceChildren(...(vazute.length ? vazute.map((p) => {
+        const d = DIFICULTATI[p.dificultate];
+        return h('button', { class: `carte-chenar ${cit.has(p.id) ? 'citita' : ''}`, onclick: () => citeste(p), title: `${p.titlu} · ${d.nume}` },
+          cit.has(p.id) ? h('span', { class: 'carte-bifa', title: 'Ați citit-o' }, '✓') : null,
+          h('span', { class: 'pov-carte-ic' }, p.icon),
+          h('b', { class: 'carte-nume' }, p.titlu),
+          h('span', { class: 'carte-jos' }, h('i', { class: `bulina ${d.culoare}`, title: d.nume }), h('small', {}, `${d.nume} · ${p.pagini.length} pagini`)));
+      }) : [h('p', { class: 'muted' }, 'Nicio carte nu se potrivește.')]));
+    }
+    umple();
   }
 
   function citeste(p, nr = 0) {
@@ -57,15 +95,12 @@ export async function povestiPagina({ params }) {
       citesc = true;
       btnVoce.textContent = '⏹ Oprește';
       const spans = [...textEl.querySelectorAll('.pov-prop')];
-      parti.forEach((t, i) => {
-        const u = new SpeechSynthesisUtterance(fara(t));
-        u.lang = 'ro-RO';
-        u.rate = c.grade <= 2 ? 0.8 : 0.9;
-        const v = voceRo();
-        if (v) u.voice = v;
-        u.onstart = () => spans.forEach((s, j) => s.classList.toggle('acum', j === i));
-        if (i === parti.length - 1) u.onend = () => { citesc = false; btnVoce.textContent = '🔊 Citește'; spans.forEach((s) => s.classList.remove('acum')); };
-        speechSynthesis.speak(u);
+      const gata = () => { citesc = false; btnVoce.textContent = '🔊 Citește'; spans.forEach((s) => s.classList.remove('acum')); };
+      citesteVoce(parti.map(fara), {
+        rate: c.grade <= 2 ? 0.8 : 0.9,
+        onPropozitie: (i) => spans.forEach((s, j) => s.classList.toggle('acum', j === i)),
+        onGata: gata,
+        onEroare: (motiv) => { gata(); arataSfatVoce(motiv); },
       });
     };
     const marime = (dif) => {
@@ -77,7 +112,7 @@ export async function povestiPagina({ params }) {
     scena.replaceChildren(
       h('div', { class: 'pov-carte-deschisa' },
         h('div', { class: 'pov-bara' },
-          h('button', { class: 'btn', onclick: lista }, '📚 Toate poveștile'),
+          h('button', { class: 'btn', onclick: lista }, '📚 Toate cărțile'),
           h('b', { class: 'pov-titlu' }, `${p.icon} ${p.titlu}`),
           h('span', { class: 'muted' }, `Pagina ${nr + 1} din ${p.pagini.length}`),
           h('span', { class: 'pov-marime' }, h('button', { class: 'btn btn-sm', onclick: () => marime(-0.15), title: 'Litere mai mici' }, 'A−'), h('button', { class: 'btn btn-sm', onclick: () => marime(0.15), title: 'Litere mai mari' }, 'A+'))),
@@ -119,7 +154,7 @@ export async function povestiPagina({ params }) {
       }, 'data-v': v }, h('span', { class: 'pov-litera' }, 'ABCD'[k]), v));
       scena.replaceChildren(h('div', { class: 'pov-intrebari' },
         h('div', { class: 'pov-bara' }, h('b', { class: 'pov-titlu' }, `${p.icon} ${p.titlu}`), h('span', { class: 'muted' }, `Întrebarea ${i + 1} din ${lista.length}`)),
-        h('div', { class: 'pov-intrebare' }, q.prompt, VOCE ? h('button', { class: 'btn btn-sm', title: 'Citește întrebarea', onclick: () => { oprireVoce(); [q.prompt, ...q.variante].forEach((t) => { const u = new SpeechSynthesisUtterance(fara(t)); u.lang = 'ro-RO'; const vo = voceRo(); if (vo) u.voice = vo; speechSynthesis.speak(u); }); } }, '🔊') : null),
+        h('div', { class: 'pov-intrebare' }, q.prompt, VOCE ? h('button', { class: 'btn btn-sm', title: 'Citește întrebarea', onclick: () => citesteVoce([q.prompt, ...q.variante].map(fara), { onEroare: arataSfatVoce }) }, '🔊') : null),
         h('div', { class: 'pov-variante' }, butoane),
         nota));
     };
@@ -135,6 +170,7 @@ export async function povestiPagina({ params }) {
   }
 
   async function final(p, raspunsuri) {
+    marcheazaCitita(p);
     const bune = raspunsuri.filter((r) => r.correct).length;
     const stele = bune === raspunsuri.length ? 3 : bune >= raspunsuri.length - 1 ? 2 : bune > 0 ? 1 : 0;
     if (stele >= 2) (sunet('fanfara'), confetti());
@@ -146,7 +182,7 @@ export async function povestiPagina({ params }) {
       mascotaEl,
       h('div', { class: 'pov-butoane' },
         h('button', { class: 'btn btn-lg', onclick: () => citeste(p, 0) }, '🔁 Citim din nou'),
-        h('button', { class: 'btn btn-primary btn-lg', onclick: lista }, '📚 Altă poveste'))));
+        h('button', { class: 'btn btn-primary btn-lg', onclick: lista }, '📚 Altă carte'))));
     try {
       const r = await api.post(`/classes/${c.id}/poveste`, { titlu: p.titlu, raspunsuri });
       const m = r.mascota;
@@ -158,9 +194,9 @@ export async function povestiPagina({ params }) {
 
   lista();
   const pagina = h('div', { class: 'pov-pagina-mare' },
-    pageHead('📚 Povești de citit', {
-      crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Povești' }],
-      sub: 'Citiți împreună pe tablă, apoi răspundeți la întrebări. Răspunsurile corecte hrănesc mascota clasei.',
+    pageHead('📚 Cărți de citit', {
+      crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Cărți' }],
+      sub: 'Alege o carte după clasă și dificultate: 🟢 ușor, 🔵 normal, 🔴 greu. Citiți împreună pe tablă, apoi răspundeți la întrebări. Răspunsurile corecte hrănesc mascota clasei.',
       actions: [h('button', { class: 'btn', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : pagina.requestFullscreen?.().catch(() => {})) }, '⛶ Ecran întreg')],
     }),
     scena);

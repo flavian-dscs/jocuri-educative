@@ -1,6 +1,6 @@
 // Provocarea zilei (acasă): cum intră copiii (link comun sau personal), lecțiile săptămânii și seriile 🔥.
 import { api } from '../api.js';
-import { h, card, table, modal, toast } from '../ui.js';
+import { h, card, table, modal, toast, alCui } from '../ui.js';
 import { catalogLectii } from '../lectii.js';
 import { studentCell } from './school.js';
 import { pickerLectii } from './teme.js';
@@ -139,7 +139,7 @@ export function ziCard(c, licenseOk) {
               label: '',
               render: (s) =>
                 h('div', { class: 'actions', style: { flexWrap: 'nowrap' } },
-                  h('button', { class: 'btn btn-sm', onclick: () => copiaza(`🔥 Provocarea zilei pentru ${s.first_name}: ${url(s.token)}`, `Am copiat linkul lui ${s.first_name}.`) }, '📋'),
+                  h('button', { class: 'btn btn-sm', onclick: () => copiaza(`🔥 Provocarea zilei pentru ${s.first_name}: ${url(s.token)}`, `Am copiat linkul ${alCui(s.first_name, s.gender)}.`) }, '📋'),
                   h('button', {
                     class: 'btn btn-sm btn-ghost',
                     title: 'Link nou (cel vechi nu mai merge)',

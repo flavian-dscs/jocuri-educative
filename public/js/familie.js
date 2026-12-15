@@ -1,6 +1,6 @@
 // Aplicația pentru familii: contul părintelui, profilurile copiilor, zona părintelui (cu PIN),
 // drumul lecțiilor (deblocate pe rând) și lecțiile propriu-zise.
-import { h, cuOchi } from './ui.js';
+import { h, cuOchi, alCui } from './ui.js';
 import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl } from './harta.js';
 
@@ -647,7 +647,7 @@ async function chat(c, x) {
     const fraze = h('div', { class: 'f-fraze' }, d.fraze.map((f, i) => h('button', { onclick: () => trimite({ fraza: i }) }, f)));
     const emoji = h('div', { class: 'f-emoji' }, d.emoji.map((e) => h('button', { onclick: () => trimite({ emoji: e }) }, e)));
     if (d.mod !== 'text') return h('div', {}, fraze, emoji);
-    const intrare = h('input', { maxLength: d.max, placeholder: `Scrie-i lui ${x.first_name}…`, enterKeyHint: 'send', autocomplete: 'off' });
+    const intrare = h('input', { maxLength: d.max, placeholder: `Scrie-i ${alCui(x.first_name, x.gender)}…`, enterKeyHint: 'send', autocomplete: 'off' });
     const f = h('form', { class: 'f-chat-form' }, intrare, h('button', { class: 'f-btn', type: 'submit' }, '➤'));
     f.onsubmit = (ev) => {
       ev.preventDefault();
@@ -666,7 +666,7 @@ async function chat(c, x) {
     if (semn === ultim && !prima) return;
     const schimbatJos = prima || JSON.parse(ultim || '[0,0,0]')[1] !== d.poate;
     ultim = semn;
-    lista.replaceChildren(...(d.mesaje.length ? bule(d.mesaje, { onRaport: raporteaza }) : [h('p', { class: 'f-mic f-centru' }, `Spune-i ceva frumos lui ${x.first_name}! 👋`)]));
+    lista.replaceChildren(...(d.mesaje.length ? bule(d.mesaje, { onRaport: raporteaza }) : [h('p', { class: 'f-mic f-centru' }, `Spune-i ceva frumos ${alCui(x.first_name, x.gender)}! 👋`)]));
     if (schimbatJos) jos.replaceChildren(compune());
     lista.scrollTop = lista.scrollHeight;
   }
@@ -1557,7 +1557,7 @@ async function lumeEcran(c, altId = null) {
     : h('div', { class: 'lume-dreapta' }, ceas.pill, h('button', { class: 'lume-btn', title: 'Vizitează prietenii', onclick: () => prieteniLume() }, '👫'), mina);
   const sus = h('div', { class: 'lume-sus' },
     h('button', { class: 'lume-btn', onclick: () => iesi(() => (altId ? lumeEcran(c) : acasa(c))) }, '←'),
-    h('div', { class: 'lume-titlu' }, altId ? `🏝️ Insula lui ${d.gazda.first_name}` : '🏗️ Lumea mea', altId ? null : h('small', {}, `❤️ ${d.inimi} de la prieteni`)),
+    h('div', { class: 'lume-titlu' }, altId ? `🏝️ Insula ${alCui(d.gazda.first_name, d.gazda.gender)}` : '🏗️ Lumea mea', altId ? null : h('small', {}, `❤️ ${d.inimi} de la prieteni`)),
     moduri, dreapta);
   const strat = h('div', { class: 'lume-strat' });
   const ecran = h('div', { class: 'lume-ecran' }, sus, scena, strat);
@@ -1657,7 +1657,7 @@ async function magazinEcran(c, tab = 'vanzare') {
   const clientEl = h('div', { class: 'f-mag-client' });
   const scena = h('div', { class: `f-mag-scena ${d.tema}` },
     h('div', { class: 'f-mag-copertina' }),
-    h('div', { class: 'f-mag-firma' }, `${T.icon} ${T.nume} lui ${c.first_name}`, d.decor.some((x) => x.id === 'firma' && x.are) ? ' ⭐' : ''),
+    h('div', { class: 'f-mag-firma' }, `${T.icon} ${T.nume} ${alCui(c.first_name, c.gender)}`, d.decor.some((x) => x.id === 'firma' && x.are) ? ' ⭐' : ''),
     h('div', { class: 'f-mag-raft' }, d.produse.filter((p) => p.deblocat).map((p) => h('div', { class: 'f-mag-produs' }, h('span', { class: 'em' }, p.emoji), h('span', { class: 'pret' }, sumaLei(p.pret))))),
     h('div', { class: 'f-mag-decor' }, d.decor.filter((x) => x.are && x.id !== 'firma').map((x) => h('span', {}, x.emoji))),
     clientEl,

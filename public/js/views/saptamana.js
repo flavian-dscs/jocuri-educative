@@ -1,7 +1,7 @@
 // Raportul săptămânal pentru părinți: apare vineri la 15:00 pe pagina părinților, iar învățătorul
 // are pentru fiecare copil un mesaj gata de copiat în WhatsApp / SMS (cu mesajul lui pentru clasă și pentru copil).
 import { api } from '../api.js';
-import { h, card, table, modal, toast } from '../ui.js';
+import { h, card, table, modal, toast, alCui } from '../ui.js';
 import { catalogLectii } from '../lectii.js';
 import { numeMaterie } from '../materii-nume.js';
 import { studentCell } from './school.js';
@@ -106,7 +106,7 @@ export function saptamanaCard(c) {
     const text = mesajParinti(s.raport, s.first_name, await link(s), titlu, s.gender);
     try {
       await navigator.clipboard.writeText(text);
-      toast(`Am copiat mesajul pentru părinții lui ${s.first_name}.`);
+      toast(`Am copiat mesajul pentru părinții ${alCui(s.first_name, s.gender)}.`);
     } catch {
       prompt('Copiază mesajul:', text);
     }
@@ -125,10 +125,10 @@ export function saptamanaCard(c) {
       s.raport.nota_elev = nota.value.trim();
     };
     const m = modal({
-      title: `📬 Raportul lui ${s.first_name}`,
+      title: `📬 Raportul ${alCui(s.first_name, s.gender)}`,
       wide: true,
       body: h('div', { class: 'stack' },
-        h('b', {}, `✏️ Mesajul tău pentru părinții lui ${s.first_name}`),
+        h('b', {}, `✏️ Mesajul tău pentru părinții ${alCui(s.first_name, s.gender)}`),
         nota,
         h('div', { class: 'muted small' }, 'Așa arată mesajul de copiat. Pe pagina părinților apare același raport, cu butoane de exersat.'),
         pre,

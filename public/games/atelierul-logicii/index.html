@@ -167,7 +167,7 @@
         for (const s of Object.values(S)) s.ceas.textContent = ctx.ceas(ramas);
         if (ramas <= 0) {
           const l = S.left.piese, rr = S.right.piese;
-          ctx.sfarsit({ winner: l > rr ? 'left' : rr > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul!' });
+          ctx.sfarsit({ winner: l > rr ? 'left' : rr > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul!', viu: { tip: 'robot' } });
         }
       });
       function jumatate(side) {
@@ -190,7 +190,7 @@
                 progres.textContent = `🔧 ${s.piese} / ${PIESE.length}`;
                 ctx.sunet.surub(); // se montează o piesă
                 if (s.piese >= PIESE.length) ctx.sunet.robot();
-                if (s.piese >= PIESE.length) return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Robotul ${Joc.lui(j.nume)} a prins viață! 🤖` });
+                if (s.piese >= PIESE.length) return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Robotul ${Joc.lui(j.nume)} a prins viață! 🤖`, viu: { tip: 'robot' } });
                 ctx.dupa(700, urmatoarea);
               } else {
                 ctx.sunet.gresit();

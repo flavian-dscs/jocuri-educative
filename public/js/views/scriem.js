@@ -1,5 +1,7 @@
 // „Scriem”: copiii urmăresc cu degetul (sau cu mouse-ul) litera ori cifra mare de pe tablă / tabletă.
 // La „Verifică” comparăm desenul cu modelul: cât din literă e acoperit și cât s-a scris pe alături. Totul rămâne în browser.
+import { citeste as citesteVoce } from '../voce.js';
+import { arataSfatVoce } from './povesti.js';
 import { api } from '../api.js';
 import { h, pageHead } from '../ui.js';
 import { sunet, confetti } from '../sunete.js';
@@ -209,14 +211,8 @@ export async function scriemPagina({ params }) {
   }
 
   const spune = () => {
-    if (!('speechSynthesis' in window)) return;
-    speechSynthesis.cancel();
     const l = litera();
-    const u = new SpeechSynthesisUtterance(/\d/.test(l) ? `cifra ${l}` : `litera ${l.toLowerCase()}${EXEMPLE[l.toLowerCase()] ? `, ca în ${EXEMPLE[l.toLowerCase()][1]}` : ''}`);
-    u.lang = 'ro-RO';
-    const v = speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith('ro'));
-    if (v) u.voice = v;
-    speechSynthesis.speak(u);
+    citesteVoce([/\d/.test(l) ? `cifra ${l}` : `litera ${l.toLowerCase()}${EXEMPLE[l.toLowerCase()] ? `, ca în ${EXEMPLE[l.toLowerCase()][1]}` : ''}`], { onEroare: arataSfatVoce });
   };
 
   function deseneazaFile() {

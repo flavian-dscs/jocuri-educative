@@ -396,7 +396,7 @@ function meniuClasa(orgId, path, navLink) {
       titlu('Pe tablă'),
       navLink(`${b}/azi`, '📋', 'Ce facem azi'),
       navLink(`${b}/stele`, '⭐', 'Steluțele clasei'),
-      navLink(`${b}/povesti`, '📚', 'Povești de citit'),
+      navLink(`${b}/povesti`, '📚', 'Cărți de citit'),
       navLink(`${b}/scriem`, '✍️', 'Scriem literele'),
       navLink(`${b}/unelte`, '🧰', 'Unelte pentru tablă'),
       navLink(`${b}/mascota`, '🐣', 'Mascota clasei'),

@@ -778,3 +778,22 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .tema-rand:last-child { border-bottom: 0; }
 .tema-bifa { display: flex; align-items: center; gap: 12px; cursor: pointer; }
 .tema-ic { font-size: 1.6rem; width: 2rem; text-align: center; }
+
+/* Biblioteca de cărți: chenar cu titlul și bulina dificultății */
+.carti-filtre { display: flex; flex-direction: column; gap: 8px; margin: 6px 0 14px; }
+.carti-rand { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.carti-filtru { font: inherit; font-weight: 700; padding: 8px 14px; border-radius: 999px; border: 2px solid var(--line); background: #fff; cursor: pointer; }
+.carti-filtru.ales { border-color: var(--primary, #2563eb); background: var(--primary-soft, #eef4ff); color: var(--primary, #2563eb); }
+.carti-cauta { width: auto; flex: 1 1 200px; max-width: 320px; }
+.bulina { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: -2px; box-shadow: inset 0 -2px 0 rgba(0,0,0,.15); }
+.bulina.verde { background: #22c55e; }
+.bulina.albastru { background: #3b82f6; }
+.bulina.rosu { background: #ef4444; }
+.carte-chenar { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 8px; min-height: 190px; text-align: center; background: #fffdf6; border: 3px solid #e9dcc0; outline: 2px dashed #e9dcc0; outline-offset: -10px; border-radius: 14px; padding: 20px 14px 14px; font: inherit; cursor: pointer; box-shadow: 0 4px 0 rgba(120,90,30,.12); transition: transform .15s; }
+.carte-chenar:hover { transform: translateY(-3px) rotate(-.6deg); }
+.carte-nume { font-size: 1.05rem; line-height: 1.25; }
+.carte-jos { display: flex; align-items: center; gap: 6px; }
+.carte-jos .bulina { width: 18px; height: 18px; }
+.carte-jos small { color: var(--muted, #777); }
+.carte-chenar.citita { background: #f4fbf3; }
+.carte-bifa { position: absolute; top: 8px; right: 10px; background: #22c55e; color: #fff; border-radius: 50%; width: 24px; height: 24px; display: grid; place-items: center; font-weight: 900; font-size: .85rem; }

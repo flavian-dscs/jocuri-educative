@@ -137,7 +137,7 @@
               altul.arata();
               altul.opreste();
               ctx.sunet.magie(); // cuvânt descoperit
-              if (s.gasite >= CUVINTE) return ctx.dupa(900, () => ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `${j.nume} a descoperit ${CUVINTE} cuvinte!` }));
+              if (s.gasite >= CUVINTE) return ctx.dupa(900, () => ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `${j.nume} a descoperit ${CUVINTE} cuvinte!`, viu: { emoji: '🦉', text: `Hu-hu! Bravo, ${j.nume}, ești un cititor isteț!` } }));
               ctx.zona.append(el('div', { class: 'mesaj-mare' }, `${j.nume}: „${s.cuvant}”! 🎉`));
               ctx.dupa(1800, cuvantNou);
               ctx.dupa(1900, () => (S.left.reia(), S.right.reia()));

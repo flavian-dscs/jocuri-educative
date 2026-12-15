@@ -257,10 +257,26 @@
       .trim();
   }
   const DIACRITICE = /[ăâîșțşţ]/i;
+  // cea mai bună voce: cele „Natural/Online” (Edge: Alina, Emil) sună cel mai clar
+  const scorVoce = (x) => (/natural|neural|online/i.test(x.name) ? 3 : 0) + (/google|microsoft/i.test(x.name) ? 1 : 0);
   function voce(lang) {
-    const v = speechSynthesis.getVoices();
     const l = lang.toLowerCase();
-    return v.find((x) => x.lang.replace('_', '-').toLowerCase() === l) || v.find((x) => x.lang.toLowerCase().startsWith(l.slice(0, 2)));
+    const pot = speechSynthesis.getVoices().filter((x) => x.lang.replace('_', '-').toLowerCase() === l || x.lang.toLowerCase().startsWith(l.slice(0, 2)));
+    return pot.sort((a, b) => scorVoce(b) - scorVoce(a))[0];
+  }
+  /** Dacă dispozitivul nu are voce românească, spunem asta o dată, în loc să tăcem. */
+  let aspusLipsa = false;
+  function lipsaVoce() {
+    if (aspusLipsa || !speechSynthesis.getVoices().length || voce('ro-RO')) return false;
+    aspusLipsa = true;
+    const edge = /Edg\//.test(navigator.userAgent);
+    const m = el('div', { class: 'lipsa-voce', role: 'alert' },
+      el('b', {}, '🔇 Calculatorul nu are o voce în limba română.'),
+      el('span', {}, /Windows/.test(navigator.userAgent) && !edge ? ' Deschide platforma în Microsoft Edge (are vocile „Alina” și „Emil”) sau instalează vocea română: Setări → Oră și limbă → Vorbire → Adăugați voci.' : ' Instalează o voce românească din setările dispozitivului („Text în vorbire”).'),
+      el('button', { class: 'btn-mic', onclick: () => m.remove() }, 'Am înțeles'));
+    document.body.append(m);
+    setTimeout(() => m.remove(), 15000);
+    return true;
   }
   if (VOCE) speechSynthesis.getVoices();
   const opresteVocea = () => VOCE && speechSynthesis.cancel();
@@ -268,6 +284,7 @@
   function citesteCuVoce(ex) {
     if (!VOCE || !ex) return;
     opresteVocea();
+    if (lipsaVoce()) return;
     const parti = [];
     const spune = (t, lang = 'ro-RO') => {
       const v = vorbit(t);
@@ -284,14 +301,19 @@
       const lang = limba(ex.choices || []);
       (ex.choices || []).forEach((c) => spune(c, lang));
     }
-    for (const [t, lang] of parti) {
-      const u = new SpeechSynthesisUtterance(t);
-      u.lang = lang;
-      u.rate = 0.9;
-      const v = voce(lang);
-      if (v) u.voice = v;
-      speechSynthesis.speak(u);
-    }
+    // Chrome tace dacă vorbim imediat după cancel(): o pauză scurtă
+    setTimeout(() => {
+      for (const [t, lang] of parti) {
+        const u = new SpeechSynthesisUtterance(t);
+        u.lang = lang;
+        u.rate = 0.9;
+        const v = voce(lang);
+        if (v) u.voice = v;
+        (window.__rostiri ||= []).push(u); // fără referință, Chrome o poate pierde
+        u.onend = () => window.__rostiri.splice(window.__rostiri.indexOf(u), 1);
+        speechSynthesis.speak(u);
+      }
+    }, 60);
   }
   const butonCitire = (ex) =>
     VOCE ? el('button', { class: 'citeste', type: 'button', title: 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), citesteCuVoce(ex)) }, '🔊') : null;
@@ -897,7 +919,7 @@
       if (runde > 0) confetti(overlay);
     }
 
-    function rezultat(nume, { winner, scores, mesaj }, jurnal = { left: [], right: [] }) {
+    function rezultat(nume, { winner, scores, mesaj, viu }, jurnal = { left: [], right: [] }) {
       const w = SIDES.includes(winner) ? winner : 'egal';
       const sc = { left: Math.max(0, Math.round(scores?.left || 0)), right: Math.max(0, Math.round(scores?.right || 0)) };
       if (w !== 'egal') victorii[w]++;
@@ -923,11 +945,63 @@
       opresteTot();
       root.append(overlay);
       if (w !== 'egal') confetti(overlay);
+      if (w !== 'egal' && viu) scenaViu(overlay, { ...viu, nume: nume[w], side: w, mesaj });
     }
 
     if (!dinPlatforma) ecranSetari();
     else if (joc.mod === 'clasa') ecranGata();
     else ecranLobby();
+  }
+
+  // ---------- „A prins viață!”: creația câștigătorului se plimbă pe ecran ----------
+  function robotSVG(culoare) {
+    return `<svg viewBox="0 0 120 170" width="100%" height="100%" overflow="visible" aria-hidden="true">
+      <g class="rb-antena"><line x1="60" y1="8" x2="60" y2="28" stroke="#555" stroke-width="4"/><circle class="rb-bec" cx="60" cy="8" r="7" fill="#ffd23f"/></g>
+      <rect x="28" y="26" width="64" height="48" rx="14" fill="${culoare}" stroke="#333" stroke-width="3"/>
+      <g class="rb-ochi"><circle cx="46" cy="48" r="9" fill="#fff"/><circle cx="74" cy="48" r="9" fill="#fff"/><circle cx="47" cy="49" r="4.5" fill="#222"/><circle cx="75" cy="49" r="4.5" fill="#222"/></g>
+      <path d="M46 63 Q60 72 74 63" stroke="#222" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <circle cx="34" cy="60" r="4" fill="#ff8fa3" opacity=".8"/><circle cx="86" cy="60" r="4" fill="#ff8fa3" opacity=".8"/>
+      <g class="rb-brat st"><rect x="10" y="84" width="12" height="40" rx="6" fill="#9aa5b8" stroke="#333" stroke-width="2.5"/><circle cx="16" cy="128" r="8" fill="#ffd23f" stroke="#333" stroke-width="2.5"/></g>
+      <g class="rb-brat dr"><rect x="98" y="84" width="12" height="40" rx="6" fill="#9aa5b8" stroke="#333" stroke-width="2.5"/><circle cx="104" cy="128" r="8" fill="#ffd23f" stroke="#333" stroke-width="2.5"/></g>
+      <g class="rb-picior st"><rect x="38" y="128" width="14" height="30" rx="5" fill="#9aa5b8" stroke="#333" stroke-width="2.5"/><rect x="32" y="152" width="24" height="12" rx="5" fill="#444"/></g>
+      <g class="rb-picior dr"><rect x="68" y="128" width="14" height="30" rx="5" fill="#9aa5b8" stroke="#333" stroke-width="2.5"/><rect x="64" y="152" width="24" height="12" rx="5" fill="#444"/></g>
+      <rect x="24" y="78" width="72" height="56" rx="12" fill="${culoare}" stroke="#333" stroke-width="3"/>
+      <rect x="36" y="88" width="48" height="30" rx="7" fill="#e9f3ff" stroke="#333" stroke-width="2"/>
+      <g class="rb-inima"><path d="M60 112 l-10 -10 a6 6 0 0 1 10 -7 a6 6 0 0 1 10 7 z" fill="#ff4d6d"/></g>
+    </svg>`;
+  }
+
+  /** viu = { tip: 'robot' } sau { emoji: '🐍' }; text = ce „spune” creația. */
+  function scenaViu(overlay, { tip, emoji, text, nume, side }) {
+    const card = overlay.querySelector('.rezultat-card');
+    card.classList.add('dupa-scena');
+    const culoare = side === 'left' ? '#ff8a8f' : '#7fb2ff';
+    const corp = tip === 'robot' ? el('div', { class: 'viu-robot' }) : el('div', { class: 'viu-emoji' }, emoji || '⭐');
+    if (tip === 'robot') corp.innerHTML = robotSVG(culoare);
+    const bula = el('div', { class: 'viu-bula' }, text || (tip === 'robot' ? `Bip-bup! Mulțumesc, ${nume}! 🤖` : `Ura, ${nume}! 🎉`));
+    const stele = Array.from({ length: 26 }, (_, i) =>
+      el('i', { class: 'viu-stea', style: { left: `${Math.random() * 96}%`, top: `${Math.random() * 70}%`, animationDelay: `${(Math.random() * 2.4).toFixed(2)}s`, fontSize: `${1 + Math.random() * 1.8}rem` } }, ['⭐', '✨', '🌟', '💫'][i % 4]),
+    );
+    const scena = el(
+      'div',
+      { class: `scena-viu ${side}` },
+      ...stele,
+      el('div', { class: 'viu-titlu' }, el('div', { class: 'viu-castig' }, `🏆 A câștigat ${nume}!`), el('div', { class: 'viu-sub' }, tip === 'robot' ? 'Robotul a prins viață! 🤖⚡' : 'Bravo! 🎉')),
+      el('div', { class: 'viu-pista' }, el('div', { class: 'viu-merge' }, el('div', { class: 'viu-salt' }, bula, corp))),
+      el('button', { class: 'btn-mare viu-gata' }, 'Mai departe ▶'),
+    );
+    // după scenă apare rezultatul, iar creația rămâne să se plimbe pe jos, în spatele lui
+    const termina = () => {
+      if (!scena.isConnected || scena.classList.contains('mic')) return;
+      scena.classList.add('mic');
+      card.classList.remove('dupa-scena');
+    };
+    scena.querySelector('.viu-gata').onclick = termina;
+    overlay.prepend(scena);
+    try {
+      sunet.robot && tip === 'robot' && setTimeout(() => sunet.robot(), 600);
+    } catch {}
+    setTimeout(termina, 9000);
   }
 
   function confetti(parinte) {
@@ -994,6 +1068,16 @@
   else document.addEventListener('DOMContentLoaded', pornesteVerificarea);
 
   /** „al cui”: Jucătorul 1 → Jucătorului 1, altfel „lui Andrei”. */
-  const lui = (nume) => (/^Jucătorul \d+$/.test(nume) ? nume.replace('Jucătorul', 'Jucătorului') : `lui ${nume}`);
+  const BAIETI_IN_A = new Set(['luca', 'toma', 'mihnea', 'mircea', 'horea', 'costea', 'sava', 'nicola']);
+  const lui = (nume, gen) => {
+    nume = String(nume || '').trim();
+    if (/^Jucătorul \d+$/.test(nume)) return nume.replace('Jucătorul', 'Jucătorului');
+    const parti = nume.split(/(\s+|-)/);
+    const ult = parti[parti.length - 1];
+    const fata = gen ? gen === 'F' : /a$/i.test(ult) && !BAIETI_IN_A.has(ult.toLowerCase());
+    if (!fata || !/a$/i.test(ult)) return `lui ${nume}`;
+    parti[parti.length - 1] = /[cg]a$/i.test(ult) ? ult.slice(0, -1) + 'ăi' : /ea$/i.test(ult) ? ult.slice(0, -1) + 'i' : ult.slice(0, -1) + 'ei';
+    return parti.join('');
+  };
   window.Joc = { porneste, el, sunet, raspunsuri, butonRaport, deschideRaport, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui };
 })();

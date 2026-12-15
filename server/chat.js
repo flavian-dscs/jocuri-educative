@@ -151,7 +151,7 @@ function trimite(s, altId, body) {
   const motiv = body?.text != null ? verifica(text) : null;
   const id = Number(run('INSERT INTO mesaje (din, spre, text, stare, motiv) VALUES (?, ?, ?, ?, ?)', s.id, alt.id, text, motiv ? 'blocat' : 'trimis', motiv).lastInsertRowid);
   if (motiv) {
-    anunta(s.id, { title: `💬 Un mesaj al lui ${s.first_name} a fost oprit`, body: `Mesajul către ${alt.first_name} conținea ${MOTIVE[motiv]} și nu a fost trimis. Îl puteți vedea în zona părintelui.`, tag: `chat-blocat-${s.id}` });
+    anunta(s.id, { title: `💬 Un mesaj al ${require('./limba').alCui(s.first_name, s.gender)} a fost oprit`, body: `Mesajul către ${alt.first_name} conținea ${MOTIVE[motiv]} și nu a fost trimis. Îl puteți vedea în zona părintelui.`, tag: `chat-blocat-${s.id}` });
     return { cod: 422, eroare: 'Mesajul nu a putut fi trimis. Fără linkuri, numere, adrese sau cuvinte urâte! 🙂', mesaj: out(one('SELECT * FROM mesaje WHERE id = ?', id), s.id) };
   }
   return { mesaj: out(one('SELECT * FROM mesaje WHERE id = ?', id), s.id) };
@@ -163,9 +163,9 @@ function raporteaza(s, mesajId) {
   if (!m) return false;
   run('INSERT OR IGNORE INTO raportari (mesaj_id, de_la) VALUES (?, ?)', m.id, s.id);
   run('UPDATE prietenii SET chat_blocat = 1 WHERE (din = ? AND spre = ?) OR (din = ? AND spre = ?)', m.din, m.spre, m.spre, m.din);
-  const autor = one('SELECT first_name FROM students WHERE id = ?', m.din);
+  const autor = one('SELECT first_name, gender FROM students WHERE id = ?', m.din);
   anunta(s.id, { title: `🚩 ${s.first_name} a raportat un mesaj`, body: `Mesajul de la ${autor?.first_name}: „${m.text.slice(0, 80)}”. Chatul dintre ei e oprit până îl verificăm.`, tag: `raport-${m.id}` });
-  anunta(m.din, { title: `🚩 Un mesaj al lui ${autor?.first_name} a fost raportat`, body: 'Chatul cu acest prieten e oprit până îl verificăm. Puteți citi conversația în zona părintelui.', tag: `raport-${m.id}` });
+  anunta(m.din, { title: `🚩 Un mesaj al ${require('./limba').alCui(autor?.first_name, autor?.gender)} a fost raportat`, body: 'Chatul cu acest prieten e oprit până îl verificăm. Puteți citi conversația în zona părintelui.', tag: `raport-${m.id}` });
   return true;
 }
 

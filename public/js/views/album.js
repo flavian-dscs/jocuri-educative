@@ -1,6 +1,6 @@
 // Albumul cu abțibilduri al elevului: pagini, plicuri cu animație, dubluri, spatele abțibildului.
 import { api } from '../api.js';
-import { h, toast, modal, pageHead, card, fmtNum } from '../ui.js';
+import { h, toast, modal, pageHead, card, fmtNum, alCui } from '../ui.js';
 import { avatar } from '../avatar.js';
 import { coins } from './school.js';
 
@@ -48,7 +48,7 @@ export async function albumPage({ params }) {
       return toast(ex.message, 'error');
     }
     d = r;
-    afiseazaPlic(r.opened, `Plicul lui ${r.student.first_name}`);
+    afiseazaPlic(r.opened, `Plicul ${alCui(r.student.first_name, r.student.gender)}`);
   }
 
   async function schimba() {
@@ -110,7 +110,7 @@ export async function albumPage({ params }) {
     const poatePlic = s.coins >= d.rules.packPrice && s.active;
     const poateSchimb = d.duplicates >= d.rules.swapCost && d.owned < d.total && s.active;
     root.replaceChildren(
-      pageHead(`📒 Albumul lui ${s.first_name}`, {
+      pageHead(`📒 Albumul ${alCui(s.first_name, s.gender)}`, {
         crumbs: [...(d.class ? [{ label: d.class.name, href: `/clasa/${d.class.id}` }] : []), { label: s.first_name, href: `/elev/${s.id}` }, { label: 'Album' }],
         sub: 'Abțibildurile se cumpără cu bănuții câștigați în jocuri. Pe spatele fiecăruia e ceva de învățat.',
       }),

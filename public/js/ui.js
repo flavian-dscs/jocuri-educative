@@ -44,6 +44,26 @@ export const fmtDate = (s) => (s ? dtf.format(parseDate(s)) : '—');
 export const fmtDateTime = (s) => (s ? dtfTime.format(parseDate(s)) : '—');
 export const fmtNum = (n) => nf.format(n ?? 0);
 
+const BAIETI_IN_A = new Set(['luca', 'toma', 'mihnea', 'mircea', 'horea', 'costea', 'sava', 'nicola']);
+
+/** „Al cui”: Simona (F) → „Simonei”, Bianca → „Biancăi”, Andreea → „Andreei”, Andrei → „lui Andrei”.
+ *  Dacă nu știm genul, ghicim după terminație (cu excepții ca Luca, Mihnea). */
+export function alCui(nume, gen) {
+  nume = String(nume || '').trim();
+  if (!nume) return '';
+  const parti = nume.split(/(\s+|-)/);
+  const ult = parti[parti.length - 1];
+  const mic = ult.toLowerCase();
+  const fata = gen ? gen === 'F' : /a$/.test(mic) && !BAIETI_IN_A.has(mic);
+  if (!fata || !/a$/i.test(ult)) return `lui ${nume}`;
+  let nou;
+  if (/[cg]a$/i.test(ult)) nou = ult.slice(0, -1) + 'ăi';
+  else if (/ea$/i.test(ult)) nou = ult.slice(0, -1) + 'i';
+  else nou = ult.slice(0, -1) + 'ei';
+  parti[parti.length - 1] = nou;
+  return parti.join('');
+}
+
 export function timeAgo(s) {
   if (!s) return 'niciodată';
   const sec = (Date.now() - parseDate(s).getTime()) / 1000;
