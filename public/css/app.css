@@ -682,6 +682,7 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 
 /* ---------- scriem literele ---------- */
 .scriem-pagina:fullscreen { background: var(--bg, #f6f4ef); padding: 20px 28px; overflow: auto; }
+.scriem-sep { width: 2px; background: var(--line); margin: 0 4px; }
 .scriem-file { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
 .scriem-sir { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 .scriem-mic { min-width: 40px; height: 40px; border-radius: 10px; border: 2px solid var(--line); background: #fff; font: inherit; font-weight: 800; font-size: 1.15rem; cursor: pointer; }
@@ -696,7 +697,7 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .scriem-rezultat { font-weight: 700; }
 .scriem-stele { font-size: 2.6rem; color: #f2b01e; }
 .scriem-centru { display: flex; flex-direction: column; align-items: center; gap: 12px; }
-.scriem-panza { width: min(100%, calc((100vh - 230px) * 720 / 560)); aspect-ratio: 720 / 560; border-radius: 20px; border: 3px solid #d7e2f1; touch-action: none; cursor: crosshair; background: #fff; }
+.scriem-panza { width: min(100%, calc((100vh - 230px) * 900 / 700)); aspect-ratio: 900 / 700; border-radius: 20px; border: 3px solid #d7e2f1; touch-action: none; cursor: crosshair; background: #fff; }
 .scriem-butoane { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
 @media (max-width: 800px) { .scriem-zona { grid-template-columns: 1fr; } }
 
