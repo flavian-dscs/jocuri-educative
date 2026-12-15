@@ -189,7 +189,7 @@ export async function classPage({ params, refresh }) {
     pageHead(c.name, {
       crumbs: [{ label: d.org.name, href: d.isOrgAdmin ? `/scoala/${d.org.id}/clase` : `/scoala/${d.org.id}/clasele-mele` }, { label: c.name }],
       sub: `Anul școlar ${c.school_year} · ${c.homeroom_title}: ${d.homeroom?.name || 'nealocat'}`,
-      actions: [h('button', { class: 'btn btn-primary', onclick: () => go(`/clasa/${c.id}/raport`) }, '📊 Raport: ce le e greu'), d.isOrgAdmin ? h('button', { class: 'btn', onclick: editClass }, '✏️ Modifică clasa') : null],
+      actions: [h('button', { class: 'btn btn-accent', onclick: () => go(`/clasa/${c.id}/unelte`) }, '🧰 Unelte pentru tablă'), h('button', { class: 'btn btn-primary', onclick: () => go(`/clasa/${c.id}/raport`) }, '📊 Raport: ce le e greu'), d.isOrgAdmin ? h('button', { class: 'btn', onclick: editClass }, '✏️ Modifică clasa') : null],
     }),
     card(
       '▶ Joacă cu clasa',
