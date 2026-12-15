@@ -69,6 +69,7 @@ const GAMES = [
   copilarie('atelierul-logicii', 'Atelierul de Logică', '🤖', 'Șiruri de numere, modele, intruși și balanțe: fiecare problemă de logică rezolvată adaugă o piesă la robot.', {
     subjects: ['Matematică (logică)'],
   }),
+  copilarie('pictorii-isteti', 'Pictorii isteți', '🎨', 'Fiecare răspuns corect pictează cu acuarele o bucată din desen. Cine își termină primul pictura câștigă, iar la final desenele apar mari pe ecran.'),
 ];
 
 const getGame = (id) => GAMES.find((g) => g.id === id) || null;

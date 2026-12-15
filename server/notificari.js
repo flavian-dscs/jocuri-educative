@@ -63,6 +63,7 @@ const necitite = (parentId) => one('SELECT COUNT(*) AS n FROM notificari WHERE p
 const steleText = (n) => '⭐'.repeat(n) + '☆'.repeat(3 - n);
 function blocHtml(n) {
   const d = n.data;
+  if (n.kind === 'desen') return `<h3 style="margin:18px 0 4px;font-size:17px">🎨 ${E.esc(n.title)}</h3><div style="color:#667085">Pictura a fost făcută la școală, în Atelierul de pictură. O găsiți în aplicația familiei, la mesaje și în galeria copilului.</div>`;
   const sus = `<h3 style="margin:18px 0 4px;font-size:17px">${n.kind === 'fisa' ? '📝' : d.subject === 'romana' ? '📖' : '🔢'} ${E.esc(n.title)}</h3>
 <div style="color:#667085">${E.esc(d.materie)} · ${steleText(d.stele)} ${d.correct} din ${d.total} răspunsuri corecte</div>`;
   if (n.kind !== 'lectie') return sus;
@@ -72,6 +73,7 @@ function blocHtml(n) {
 }
 function textSimplu(n) {
   const d = n.data;
+  if (n.kind === 'desen') return `${n.title}\nPictura o găsiți în aplicația familiei.`;
   return [n.title, `${d.materie} · ${d.correct} din ${d.total} corecte`, ...(d.idei || []).map((x) => `- ${x.nume}: ${x.text}${x.raspuns ? ` (Răspuns: ${x.raspuns})` : ''}`)].join('\n');
 }
 

@@ -368,6 +368,9 @@ router.post('/copii/:id/deblocheaza', (req, res) => {
 });
 
 // ---------- fișele ----------
+router.get('/copii/:id/desene', (req, res) => res.json({ desene: require('./desene').pentruCopil(copilul(req).id) }));
+router.get('/copii/:id/desene/:did/imagine', (req, res) => require('./desene').imaginePentruCopil(res, copilul(req).id, req.params.did));
+
 router.get('/copii/:id/fise', (req, res) => {
   res.json(F.fise(copilul(req)));
 });

@@ -919,7 +919,7 @@
       if (runde > 0) confetti(overlay);
     }
 
-    function rezultat(nume, { winner, scores, mesaj, viu }, jurnal = { left: [], right: [] }) {
+    function rezultat(nume, { winner, scores, mesaj, viu, extra }, jurnal = { left: [], right: [] }) {
       const w = SIDES.includes(winner) ? winner : 'egal';
       const sc = { left: Math.max(0, Math.round(scores?.left || 0)), right: Math.max(0, Math.round(scores?.right || 0)) };
       if (w !== 'egal') victorii[w]++;
@@ -938,6 +938,7 @@
           el('div', { class: 'icon-mare' }, w === 'egal' ? '🤝' : '🏆'),
           el('h1', {}, w === 'egal' ? 'Egalitate!' : `A câștigat ${nume[w]}!`),
           mesaj ? el('p', {}, mesaj) : null,
+          extra || null,
           el('div', { class: 'scoruri' }, SIDES.map((s) => el('div', { class: `scor ${s}` }, el('b', {}, nume[s]), el('span', {}, sc[s] === 1 ? '1 corect' : `${sc[s]} corecte`)))),
           el('button', { class: 'btn-mare', onclick: ecranLobby }, 'Următorul duel ▶'),
         ),

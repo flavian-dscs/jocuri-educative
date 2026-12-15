@@ -233,6 +233,22 @@ CREATE TABLE IF NOT EXISTS homework_attempts (
 );
 CREATE INDEX IF NOT EXISTS idx_homework_attempts ON homework_attempts(homework_id, student_id);
 
+-- picturile din „Atelierul de pictură”: fiecare elev își are galeria; se pot trimite părinților
+CREATE TABLE IF NOT EXISTS student_desene (
+  id          INTEGER PRIMARY KEY,
+  student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  class_id    INTEGER REFERENCES classes(id) ON DELETE SET NULL,
+  user_id     INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  desen       TEXT NOT NULL,
+  titlu       TEXT NOT NULL,
+  mime        TEXT NOT NULL DEFAULT 'image/jpeg',
+  imagine     BLOB NOT NULL,
+  trimis      INTEGER NOT NULL DEFAULT 0,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_student_desene ON student_desene(student_id, id);
+CREATE INDEX IF NOT EXISTS idx_student_desene_clasa ON student_desene(class_id, id);
+
 -- recapitularea lecțiilor: după 1 zi, 1 săptămână, 1 lună (pasul crește doar dacă clasa a știut)
 CREATE TABLE IF NOT EXISTS recaps (
   id          INTEGER PRIMARY KEY,

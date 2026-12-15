@@ -1132,6 +1132,51 @@ async function telefon(el) {
   ]);
 }
 
+const srcDesen = (studentId, id) => `/api/familie/copii/${studentId}/desene/${id}/imagine`;
+/** Mesajul „X a pictat…”: pictura se vede direct, cu buton de descărcare. */
+function mesajDesen(n, cand) {
+  const src = srcDesen(n.student_id, n.data.desen);
+  const corp = h('div', { class: 'f-idei', hidden: true },
+    h('img', { class: 'f-desen-mare', src, alt: n.data.titlu, loading: 'lazy' }),
+    h('div', { class: 'f-idee' }, 'Lăudați culorile și întrebați ce a vrut să picteze. Picturile se adună în galeria copilului (butonul 🎨 de pe pagina copilului).'),
+    h('a', { class: 'f-btn alb', href: src, download: `${n.data.titlu}.jpg` }, '⬇️ Descarcă pictura'));
+  const el = h('div', { class: `f-notif ${n.citita ? '' : 'noua'}` },
+    h('button', { onclick: () => {
+      corp.hidden = !corp.hidden;
+      if (!n.citita) {
+        n.citita = true;
+        el.classList.remove('noua');
+        api('/notificari/citite', { ids: [n.id] }).then((r) => (EU.necitite = r.necitite)).catch(() => {});
+      }
+    } },
+      h('span', { class: 'ic' }, '🎨'),
+      h('span', { class: 't' }, h('b', {}, n.title), h('small', {}, `Pictură de la școală · ${cand(n.created_at)}`)),
+      h('span', {}, '▾')),
+    corp);
+  return el;
+}
+
+/** Galeria copilului: picturile din Atelierul de pictură al clasei. */
+async function galerieDesene(c) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă picturile…')));
+  let d;
+  try {
+    d = await api(`/copii/${c.id}/desene`);
+  } catch (e) {
+    return pagina(card(eroare(e.message)));
+  }
+  const cand = (t) => new Date(t.replace(' ', 'T') + 'Z').toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' });
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '🎨 Picturile mele', h('small', {}, 'Din Atelierul de pictură de la școală'))),
+    card(d.desene.length
+      ? h('div', { class: 'f-desene' }, d.desene.map((x) => {
+          const src = srcDesen(c.id, x.id);
+          return h('figure', {}, h('a', { href: src, target: '_blank', rel: 'noopener' }, h('img', { src, alt: x.titlu, loading: 'lazy' })), h('figcaption', {}, h('b', {}, x.titlu), h('small', {}, cand(x.created_at)), h('a', { class: 'f-link', href: src, download: `${x.titlu}.jpg` }, '⬇️ Descarcă')));
+        }))
+      : h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🎨'), h('p', { class: 'f-sub' }, 'Încă nu sunt picturi. Când pictezi la școală, în Atelierul de pictură, picturile tale apar aici.'))),
+  );
+}
+
 /** Mesajele pentru părinte: după fiecare lecție, cu ce să discute acasă. */
 async function incarcaMesaje(cardNotif) {
   let d;
@@ -1144,6 +1189,7 @@ async function incarcaMesaje(cardNotif) {
   const stele = (n) => '⭐'.repeat(n) + '☆'.repeat(3 - n);
   const element = (n) => {
     const x = n.data;
+    if (n.kind === 'desen') return mesajDesen(n, cand);
     const corp = h('div', { class: 'f-idei', hidden: true },
       (x.idei || []).map((i) => {
         const r = i.raspuns ? h('button', { class: 'f-link', onclick: (ev) => ev.currentTarget.replaceWith(h('b', { style: { color: '#137a48', display: 'inline' } }, `Răspuns: ${i.raspuns}`)) }, 'Vezi răspunsul') : null;
@@ -1866,7 +1912,7 @@ async function acasa(c, mesaj) {
     h('div', { class: 'f-bara' },
       h('button', { class: 'f-av-btn', title: 'Garderoba', onclick: () => garderoba(c) }, avatar(d.elev, 40), h('span', { class: 'f-av-semn' }, '👕')),
       h('div', { class: 'nume' }, d.elev.first_name, h('small', {}, `Nivelul ${d.elev.level} · 💰 ${d.elev.coins ?? 0}`)),
-      h('div', { class: 'dreapta' }, timp, h('button', { class: 'btn-mic', title: 'Fișele mele', onclick: () => fiseEcran(c) }, '📝', c.fise_noi ? h('b', { class: 'f-nr' }, c.fise_noi) : null), h('button', { class: 'btn-mic', title: 'Liga și prietenii', onclick: () => comunitate(c) }, '🏆', c.comunitate_noi ? h('b', { class: 'f-nr' }, c.comunitate_noi) : null), h('button', { class: 'btn-mic', title: 'Schimbă profilul', onclick: cineInvata }, '👥'))),
+      h('div', { class: 'dreapta' }, timp, h('button', { class: 'btn-mic', title: 'Fișele mele', onclick: () => fiseEcran(c) }, '📝', c.fise_noi ? h('b', { class: 'f-nr' }, c.fise_noi) : null), h('button', { class: 'btn-mic', title: 'Picturile mele', onclick: () => galerieDesene(c) }, '🎨'), h('button', { class: 'btn-mic', title: 'Liga și prietenii', onclick: () => comunitate(c) }, '🏆', c.comunitate_noi ? h('b', { class: 'f-nr' }, c.comunitate_noi) : null), h('button', { class: 'btn-mic', title: 'Schimbă profilul', onclick: cineInvata }, '👥'))),
     mesaj || null,
     bannerConcurs(c),
     jocuriCard(c),

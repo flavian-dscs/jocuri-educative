@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pictorii isteți</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  .jumatate .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
+  .sevalet { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .sevalet .acuarela-plansa { width: min(100%, 40vh); border: 6px solid #fff; box-sizing: border-box; }
+  .sevalet .urmeaza { font-weight: 800; font-size: clamp(.8rem, 2vmin, 1.1rem); color: #5b4a3a; text-align: center; }
+  .sevalet .urmeaza b { display: inline-block; width: .9em; height: .9em; border-radius: 50%; vertical-align: -0.1em; margin-right: 4px; box-shadow: inset 0 0 0 2px rgba(0,0,0,.15); }
+  .sevalet.trist .acuarela-plansa { animation: tremura .4s; }
+  @keyframes tremura { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+  .rezultat-card { max-height: 96vh; overflow: auto; }
+  .picturi-finale { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
+  .picturi-finale figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; font-weight: 900; }
+  .picturi-finale img { width: min(34vh, 38vw); border-radius: 12px; border: 8px solid #fff; box-shadow: 0 4px 18px rgba(60,40,20,.25); background: #fff; }
+  .picturi-finale figure.castig img { border-color: #ffd23f; width: min(44vh, 44vw); }
+  .picturi-finale figcaption small { display: block; font-weight: 700; color: #667085; }
+</style>
+
+<script src="/js/emoji-rezerva.js" defer></script>
+<script src="/js/sezon.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/pauza.js"></script>
+<script src="../shared/lectii.js"></script>
+<script src="../shared/lectii-matematica.js"></script>
+<script src="../shared/lectii-romana.js"></script>
+<script src="../shared/lectii-stiinte.js"></script>
+<script src="../shared/lectii-istorie-geografie.js"></script>
+<script src="../shared/lectii-alte-materii.js"></script>
+<script src="../shared/lectii-extracurricular.js"></script>
+<script src="../shared/plus-matematica.js"></script>
+<script src="../shared/plus-romana.js"></script>
+<script src="../shared/plus-limbi.js"></script>
+<script src="../shared/plus-stiinte.js"></script>
+<script src="../shared/plus-arte.js"></script>
+<script src="../shared/plus-extra.js"></script>
+<script src="../shared/banca.js"></script>
+<script src="../shared/banca-romana.js"></script>
+<script src="../shared/banca-engleza.js"></script>
+<script src="../shared/banca-stiinte.js"></script>
+<script src="../shared/banca-societate.js"></script>
+<script src="../shared/banca-arte.js"></script>
+<script src="../shared/banca-potrivire.js"></script>
+<script src="../shared/banca-extracurricular.js"></script>
+<script src="../shared/materii.js"></script>
+<script src="../shared/vizual.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/raport.js"></script>
+<script src="../shared/acuarela.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  Joc.porneste({
+    id: 'pictorii-isteti',
+    titlu: 'Pictorii isteți',
+    icon: '🎨',
+    ecran: 'impartit',
+    descriere: 'Fiecare răspuns corect pictează o bucată din desen, cu acuarele. Cine își termină primul pictura câștigă!',
+    reguli: [
+      'Amândoi pictați același desen, fiecare pe planșa lui.',
+      'Răspuns corect: pensula pictează următoarea bucată din desen.',
+      'Răspuns greșit: planșa se clatină și aștepți puțin până la următoarea întrebare.',
+      'Câștigă cine termină primul tot desenul. Dacă jucați pe timp, câștigă cine are mai multe bucăți pictate.',
+    ],
+    meci(ctx) {
+      const D = Acuarela.DESENE[Math.floor(Math.random() * Acuarela.DESENE.length)];
+      const S = {};
+      let gata = false;
+      const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+
+      function final(winner, mesaj) {
+        if (gata) return;
+        gata = true;
+        // desenul câștigătorului se termină de pictat; al celuilalt rămâne cum l-a lăsat
+        const fig = (side) => {
+          const s = S[side];
+          const c = side === winner ? s.plansa.imagine(520) : s.plansa.imagine(420);
+          const img = el('img', { src: c.toDataURL('image/jpeg', 0.9), alt: `Pictura lui ${ctx.jucator(side).nume}` });
+          return el('figure', { class: side === winner ? 'castig' : '' }, img, el('figcaption', {}, `${side === winner ? '👑 ' : ''}${ctx.jucator(side).nume}`, el('small', {}, `${s.piese} din ${D.piese.length} bucăți`)));
+        };
+        if (winner !== 'egal') {
+          S[winner].plansa.completeaza();
+          S[winner].piese = D.piese.length;
+        }
+        const extra = el('div', { class: 'picturi-finale' }, fig('left'), fig('right'));
+        ctx.sfarsit({ winner, scores: scoruri(), mesaj, extra });
+      }
+      ctx.laTimp = () => {
+        const l = S.left.piese, r = S.right.piese;
+        final(l > r ? 'left' : r > l ? 'right' : 'egal', `⏰ S-a terminat timpul! Bucăți pictate: ${l} – ${r}`);
+      };
+
+      for (const side of ['left', 'right']) {
+        const j = ctx.jucator(side);
+        const s = (S[side] = { piese: 0, corecte: 0 });
+        s.plansa = new Acuarela.Plansa(D, { marime: 600 });
+        const progres = el('span', {}, `🖌️ 0 / ${D.piese.length}`);
+        const urmeaza = el('div', { class: 'urmeaza' });
+        const sevalet = el('div', { class: 'sevalet' }, s.plansa.el, urmeaza);
+        const parte = el('div', { class: 'parte' });
+        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), el('span', {}, `${D.icon} ${D.nume}`), progres), sevalet, parte));
+        const arata = () => {
+          const p = D.piese[s.piese];
+          urmeaza.replaceChildren(p ? el('span', {}, el('b', { style: { background: p.culoare } }), `Urmează: ${p.nume}`) : '');
+        };
+        arata();
+        function urmatoarea() {
+          if (gata) return;
+          const nod = ctx.raspunsuri(ctx.intrebare(side), {
+            taste: ctx.tasteFor(side),
+            onRaspuns(corect) {
+              if (gata) return;
+              if (corect) {
+                s.corecte++;
+                ctx.sunet.ok();
+                const i = s.piese++;
+                progres.textContent = `🖌️ ${s.piese} / ${D.piese.length}`;
+                urmeaza.replaceChildren(el('span', {}, '🖌️ Pictăm…'));
+                s.plansa.picteazaPiesa(i, { durata: 1000 }).then(() => {
+                  if (gata) return;
+                  arata();
+                  if (s.piese >= D.piese.length) {
+                    return final(side, `${j.nume} a terminat primul pictura „${D.nume}”! 🎨`);
+                  }
+                  ctx.dupa(250, urmatoarea);
+                });
+              } else {
+                ctx.sunet.gresit();
+                sevalet.classList.remove('trist');
+                void sevalet.offsetWidth;
+                sevalet.classList.add('trist');
+                ctx.dupa(2200, urmatoarea);
+              }
+            },
+          });
+          parte.replaceChildren(nod);
+        }
+        urmatoarea();
+      }
+      return () => {
+        gata = true;
+        for (const s of Object.values(S)) s.plansa.oprit = true;
+      };
+    },
+  });
+})();
+</script>
+</body>
+</html>

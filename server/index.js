@@ -74,6 +74,8 @@ function createApp() {
       res.status(500).json({ error: 'Nu am putut procesa plata.' });
     }
   });
+  // picturile din atelier sunt imagini: pot trece de limita obișnuită
+  app.post('/api/desene', express.json({ limit: '4mb' }));
   app.use(express.json({ limit: '200kb' }));
   app.use(cookieParser());
   app.use(loadUser);
@@ -123,6 +125,7 @@ function createApp() {
   app.use('/api', require('./routes/classes'));
   app.use('/api', require('./routes/clasa-extra')); // steluțele clasei și planul zilei
   app.use('/api', require('./routes/album'));
+  app.use('/api', require('./routes/desene').prof);
   app.use('/api', require('./routes/questions'));
   app.use('/api', zi.prof);
   app.use('/api', diplome.prof);

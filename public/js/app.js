@@ -14,6 +14,7 @@ import { povestiPagina } from './views/povesti.js';
 import { stelePagina } from './views/stele.js';
 import { aziPagina } from './views/azi.js';
 import { scriemPagina } from './views/scriem.js';
+import { atelierPagina, galeriePagina } from './views/atelier.js';
 import { sedintaElev, sedintaClasa } from './views/sedinta.js';
 import { adeverintaPagina } from './views/adeverinta.js';
 import { licentePagina } from './views/licente.js';
@@ -57,6 +58,8 @@ const routes = [
   ['/clasa/:id/stele', stelePagina],
   ['/clasa/:id/azi', aziPagina],
   ['/clasa/:id/scriem', scriemPagina],
+  ['/clasa/:id/atelier', atelierPagina],
+  ['/clasa/:id/galerie', galeriePagina],
   ...['recapitulare', 'teme', 'fise', 'bilet', 'provocarea-zilei', 'harta', 'diplome', 'parinti'].map((k) => [`/clasa/:id/${k}`, classroom.sectiuneClasa(k)]),
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
@@ -139,6 +142,7 @@ const JOCURI_OFFLINE = [
   ['escape-classroom', '🚪 Escape Classroom'],
   ['edu-olympics', '🏅 Edu Olympics'],
   ['atelierul-logicii', '🤖 Atelierul de Logică'],
+  ['pictorii-isteti', '🎨 Pictorii isteți'],
 ];
 function offlinePage() {
   return h(
@@ -402,6 +406,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/stele`, '⭐', 'Steluțele clasei'),
       navLink(`${b}/povesti`, '📚', 'Cărți de citit'),
       navLink(`${b}/scriem`, '✍️', 'Scriem literele'),
+      navLink(`${b}/atelier`, '🎨', 'Atelierul de pictură'),
       navLink(`${b}/unelte`, '🧰', 'Unelte pentru tablă'),
       navLink(`${b}/mascota`, '🐣', 'Mascota clasei'),
       titlu('Lecții și teme'),
