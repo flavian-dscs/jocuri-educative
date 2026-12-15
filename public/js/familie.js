@@ -1,6 +1,6 @@
 // Aplicația pentru familii: contul părintelui, profilurile copiilor, zona părintelui (cu PIN),
 // drumul lecțiilor (deblocate pe rând) și lecțiile propriu-zise.
-import { h } from './ui.js';
+import { h, cuOchi } from './ui.js';
 import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl } from './harta.js';
 
@@ -171,7 +171,7 @@ function intrare(tab = 'nou') {
   const f = h('form', { class: 'f-form' },
     nou ? h('label', {}, 'Numele tău', h('input', { name: 'name', autocomplete: 'name', placeholder: 'ex. Maria Popescu' })) : null,
     h('label', {}, 'Email', h('input', { name: 'email', type: 'email', autocomplete: 'email', required: true })),
-    h('label', {}, 'Parola', h('input', { name: 'password', type: 'password', autocomplete: nou ? 'new-password' : 'current-password', required: true, minLength: nou ? 8 : undefined, placeholder: nou ? 'cel puțin 8 caractere' : '' })),
+    h('label', {}, 'Parola', cuOchi(h('input', { name: 'password', type: 'password', autocomplete: nou ? 'new-password' : 'current-password', required: true, minLength: nou ? 8 : undefined, placeholder: nou ? 'cel puțin 8 caractere' : '' }))),
     nou ? h('label', { class: 'f-acord' }, acord, h('span', {}, 'Sunt părintele sau tutorele copiilor pe care îi adaug și sunt de acord cu ', h('a', { href: '/termeni', target: '_blank' }, 'Termenii'), ' și cu ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Politica de confidențialitate'), '.')) : null,
     h('button', { class: 'f-btn', type: 'submit' }, nou ? 'Creează contul' : 'Intră în cont'),
     nou ? null : h('button', { type: 'button', class: 'f-link', onclick: () => amUitat() }, 'Am uitat parola'),
@@ -233,8 +233,8 @@ async function parolaNoua(token) {
   }
   const mesaj = h('div', {});
   const f = h('form', { class: 'f-form' },
-    h('label', {}, 'Parola nouă', h('input', { name: 'password', type: 'password', autocomplete: 'new-password', required: true, minLength: 8, placeholder: 'cel puțin 8 caractere' })),
-    h('label', {}, 'Repetă parola', h('input', { name: 'confirm', type: 'password', autocomplete: 'new-password', required: true })),
+    h('label', {}, 'Parola nouă', cuOchi(h('input', { name: 'password', type: 'password', autocomplete: 'new-password', required: true, minLength: 8, placeholder: 'cel puțin 8 caractere' }))),
+    h('label', {}, 'Repetă parola', cuOchi(h('input', { name: 'confirm', type: 'password', autocomplete: 'new-password', required: true }))),
     h('button', { class: 'f-btn', type: 'submit' }, 'Salvează și intră'));
   f.onsubmit = async (ev) => {
     ev.preventDefault();
@@ -433,7 +433,7 @@ function stergeContul() {
   const p = EU.parinte;
   const mesaj = h('div', {});
   const f = h('form', { class: 'f-form' },
-    p.are_parola ? h('label', {}, 'Parola contului', h('input', { name: 'password', type: 'password', autocomplete: 'current-password', required: true })) : null,
+    p.are_parola ? h('label', {}, 'Parola contului', cuOchi(h('input', { name: 'password', type: 'password', autocomplete: 'current-password', required: true }))) : null,
     h('label', {}, 'Scrie ȘTERGE ca să confirmi', h('input', { name: 'confirmare', required: true, autocomplete: 'off' })),
     h('button', { class: 'f-btn rosu', type: 'submit' }, 'Șterge definitiv contul'));
   f.onsubmit = async (ev) => {

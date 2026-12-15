@@ -142,6 +142,34 @@ export function formModal({ title, fields, submitLabel = 'Salvează', onSubmit, 
   return m;
 }
 
+/** Câmp de parolă cu un ochi 👁: apeși și vezi ce ai scris, apeși iar și se ascunde. */
+export function cuOchi(input) {
+  const ochi = h('button', {
+    type: 'button',
+    class: 'ochi-parola',
+    title: 'Arată parola',
+    'aria-label': 'Arată parola',
+    'aria-pressed': 'false',
+    style: { position: 'absolute', right: '6px', top: '50%', transform: 'translateY(-50%)', background: 'none', border: '0', padding: '4px 6px', cursor: 'pointer', fontSize: '1.15rem', lineHeight: '1', opacity: '.75' },
+  }, '👁');
+  ochi.onclick = () => {
+    const arata = input.type === 'password';
+    input.type = arata ? 'text' : 'password';
+    ochi.textContent = arata ? '🙈' : '👁';
+    const t = arata ? 'Ascunde parola' : 'Arată parola';
+    ochi.title = t;
+    ochi.setAttribute('aria-label', t);
+    ochi.setAttribute('aria-pressed', String(arata));
+    input.focus();
+    // când se trimite formularul, parola se ascunde din nou
+    if (arata) input.form?.addEventListener('submit', () => input.type === 'text' && ochi.click(), { once: true });
+  };
+  input.style.paddingRight = '2.6em';
+  input.style.width = '100%';
+  input.style.boxSizing = 'border-box';
+  return h('span', { class: 'parola-cu-ochi', style: { position: 'relative', display: 'block' } }, input, ochi);
+}
+
 export function fieldEl(f) {
   if (f instanceof Node) return f;
   if (f.row) return h('div', { class: 'field-row' }, f.row.map(fieldEl));
@@ -172,7 +200,7 @@ export function fieldEl(f) {
       disabled: f.disabled,
     });
   }
-  return h('label', { class: 'field' }, h('span', {}, f.label), input, f.hint ? h('small', { class: 'muted' }, f.hint) : null);
+  return h('label', { class: 'field' }, h('span', {}, f.label), f.type === 'password' ? cuOchi(input) : input, f.hint ? h('small', { class: 'muted' }, f.hint) : null);
 }
 
 export function formValues(form) {
