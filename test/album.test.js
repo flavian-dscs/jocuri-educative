@@ -10,8 +10,8 @@ const { seedDemo } = require('../server/seed-demo');
 const { run, one, all } = require('../server/db');
 const S = require('../server/stickers');
 
-test('catalogul: 6 pagini × 10, câte 6 comune, 3 rare, 1 legendar, cu informații', () => {
-  assert.equal(S.PAGES.length, 6);
+test('catalogul: 7 pagini × 10, câte 6 comune, 3 rare, 1 legendar, cu informații', () => {
+  assert.equal(S.PAGES.length, 7);
   assert.equal(new Set(S.ALL.map((s) => s.id)).size, S.ALL.length);
   for (const p of S.PAGES) {
     const n = (r) => p.stickers.filter((s) => s.rarity === r).length;
@@ -80,7 +80,7 @@ test('plicuri, schimb de dubluri și pagină completă', async () => {
     assert.equal(r.body.swapped.stickers[0].id, S.PAGES[0].stickers[0].id);
     assert.deepEqual(r.body.swapped.completed.map((p) => p.id), [S.PAGES[0].id]);
     assert.equal(one('SELECT xp FROM students WHERE id = ?', st.id).xp, xp0 + S.PAGE_XP);
-    assert.equal(r.body.owned, 60);
+    assert.equal(r.body.owned, 70);
     assert.equal(all("SELECT * FROM sticker_events WHERE student_id = ? AND kind = 'pagina'", st.id).length, 1);
 
     // joc cu toată clasa (Statuile): recompensă pentru prezenți, o singură dată

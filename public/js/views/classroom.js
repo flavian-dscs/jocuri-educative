@@ -130,6 +130,13 @@ function bulkAddModal(classId, onDone) {
 }
 
 // ---------- Pagina clasei ----------
+/** În decembrie și la început de ianuarie: unde găsesc învățătorii lecțiile de iarnă. */
+function bannerIarna() {
+  const d = new Date();
+  if (!(d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() <= 7))) return null;
+  return h('div', { class: 'banner-iarna' }, h('span', { class: 'ic' }, '⛄'), h('div', {}, h('b', {}, 'Ediția de iarnă'), h('div', { class: 'small' }, 'Lecții noi pentru toate clasele, la „Tradiții românești” → „Iarna, anotimpul sărbătorilor”: iarna în natură, probleme de iarnă, joacă și siguranță pe zăpadă. În albumul elevilor e și pagina nouă „Iarna și sărbătorile”.')));
+}
+
 export async function classPage({ params, refresh }) {
   const d = await api.get(`/classes/${params.id}`);
   const c = d.class;
@@ -196,6 +203,7 @@ export async function classPage({ params, refresh }) {
       '▶ Joacă cu clasa',
       h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
     ),
+    bannerIarna(),
     mascotaCard(c),
     recapCard(c, licenseOk),
     biletCard(c, licenseOk),

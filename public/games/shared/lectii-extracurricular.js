@@ -252,6 +252,61 @@
       ['Ce flori se adună de Sânziene, pe 24 iunie?', 'flori galbene de sânziene', 'ghiocei|crizanteme|trandafiri de hârtie', '🌼'],
     ]],
   ]);
+  // ediția de iarnă: natura iarna, probleme de iarnă, jocuri și siguranță pe zăpadă
+  toateClasele('traditii', 'Iarna, anotimpul sărbătorilor', [
+    ['iarna-natura', 'Iarna în natură', [
+      ['Din ce se formează fulgii de zăpadă?', 'din apă înghețată în nori', 'din bumbac|din sare|din nisip', '❄', 'Picăturile de apă din nori îngheață și formează cristale de gheață.'],
+      ['Câte colțuri (brațe) are, de obicei, un fulg de zăpadă?', '6', '4|5|8', '❄', 'Fulgii de zăpadă au aproape întotdeauna 6 brațe.'],
+      ['La ce temperatură îngheață apa?', '0 grade', '10 grade|50 grade|100 grade', '🌡', 'Apa îngheață la 0 grade Celsius și fierbe la 100.'],
+      ['Ce fac urșii în timpul iernii?', 'dorm în bârlog', 'zboară spre țările calde|construiesc cuiburi|înoată în mare', '🐻', 'Ursul doarme iarna în bârlog și trăiește din grăsimea strânsă toamna.'],
+      ['Ce păsări rămân la noi și iarna?', 'vrăbiile și pițigoii', 'cocorii|rândunelele|berzele', '🐦', 'Păsările călătoare pleacă toamna; vrăbiile și pițigoii rămân și îi putem ajuta cu semințe.'],
+      ['Cum se numesc „lumânările” de gheață care atârnă de streașină?', 'țurțuri', 'fulgi|stalactite de sare|picături', '❄'],
+    ]],
+    ['iarna-joaca', 'Joacă și siguranță pe zăpadă', [
+      ['Cu ce ne dăm pe derdeluș?', 'cu sania', 'cu bicicleta|cu trotineta|cu barca', '🛷'],
+      ['Unde e bine să ne dăm cu sania?', 'pe o pantă departe de stradă', 'pe stradă, printre mașini|pe lacul înghețat subțire|pe scările blocului', '⛄'],
+      ['Putem merge pe gheața unui lac?', 'nu, gheața se poate rupe', 'da, oricând|da, dacă alergăm|da, dacă suntem mulți', '⚠'],
+      ['Ce purtăm afară când e ger?', 'căciulă, mănuși și haine groase', 'tricou și sandale|costum de baie|nimic în plus', '🧤'],
+      ['Ce sport se practică pe schiuri?', 'schiul', 'înotul|ciclismul|tenisul', '⛷'],
+      ['Ce NU aruncăm cu bulgări de zăpadă?', 'spre fața colegilor și spre mașini', 'spre o țintă desenată|într-un om de zăpadă|într-un copac', '❌', 'Bulgării de zăpadă se aruncă doar în joacă, unde nu rănim pe nimeni.'],
+    ]],
+  ]);
+  // problemele de iarnă, pe măsura fiecărei clase
+  const PROBLEME_IARNA = {
+    1: [
+      ['Pe brad sunt 5 globuri roșii și 3 globuri aurii. Câte globuri sunt în total?', '8', '7|9|2', '🎄', '5 + 3 = 8'],
+      ['Ana avea 9 bomboane și i-a dat 4 fratelui ei. Câte bomboane i-au rămas?', '5', '4|6|13', '🍬', '9 − 4 = 5'],
+      ['Un om de zăpadă are 3 nasturi. Ionuț îi mai pune 2. Câți nasturi are acum?', '5', '4|6|1', '⛄', '3 + 2 = 5'],
+      ['Sub brad sunt 10 cadouri. Copiii au deschis 6. Câte cadouri mai sunt de deschis?', '4', '3|5|16', '🎁', '10 − 6 = 4'],
+      ['Ce lună vine după decembrie?', 'ianuarie', 'noiembrie|februarie|martie', '📅'],
+      ['Pe geam sunt 7 fulgi de hârtie. Maria mai lipește 3. Câți fulgi sunt pe geam?', '10', '9|11|4', '❄', '7 + 3 = 10'],
+    ],
+    2: [
+      ['Pe brad sunt 18 globuri roșii și 15 globuri aurii. Câte globuri sunt în total?', '33', '32|23|43', '🎄', '18 + 15 = 33'],
+      ['Moș Crăciun avea 50 de cadouri și a lăsat 24 într-un sat. Câte cadouri i-au mai rămas?', '26', '24|36|74', '🎁', '50 − 24 = 26'],
+      ['Un om de zăpadă are 3 bulgări. Câți bulgări au 4 oameni de zăpadă?', '12', '7|9|16', '⛄', '4 × 3 = 12'],
+      ['Sunt 9 colindători. Fiecare primește 2 covrigi. Câți covrigi se dau în total?', '18', '11|16|20', '🥨', '9 × 2 = 18'],
+      ['Vacanța durează 2 săptămâni. Câte zile are vacanța?', '14', '7|12|21', '📅', '2 × 7 = 14'],
+      ['Ana are 40 de fulgi de hârtie. A lipit pe geam 25. Câți fulgi i-au mai rămas?', '15', '25|65|5', '❄', '40 − 25 = 15'],
+    ],
+    3: [
+      ['Pe brad sunt 6 șiruri cu câte 8 beculețe. Câte beculețe sunt?', '48', '14|42|56', '🎄', '6 × 8 = 48'],
+      ['Ana a făcut 24 de fulgi din hârtie și i-a lipit în mod egal pe 4 geamuri. Câți fulgi are fiecare geam?', '6', '4|8|20', '❄', '24 : 4 = 6'],
+      ['Un spiriduș face 7 jucării pe zi. Câte jucării face în 9 zile?', '63', '16|56|72', '🎁', '9 × 7 = 63'],
+      ['La concertul de colinde au venit 245 de oameni, iar 118 au plecat la pauză. Câți au rămas?', '127', '137|117|363', '🔔', '245 − 118 = 127'],
+      ['Vacanța de iarnă are 17 zile. Câte săptămâni întregi sunt și câte zile rămân?', '2 săptămâni și 3 zile', '3 săptămâni și o zi|2 săptămâni și 4 zile|1 săptămână și 10 zile', '📅', '17 = 2 × 7 + 3'],
+      ['O cutie are 8 globuri. Câte cutii sunt necesare pentru 56 de globuri?', '7', '6|8|48', '📦', '56 : 8 = 7'],
+    ],
+    4: [
+      ['Un brad mare are 125 de beculețe pe fiecare din cele 4 laturi. Câte beculețe are în total?', '500', '129|400|525', '🎄', '4 × 125 = 500'],
+      ['Moș Crăciun are 1 000 de cadouri. A împărțit 368 în prima seară și 457 în a doua. Câte i-au rămas?', '175', '275|825|185', '🎁', '1 000 − 368 − 457 = 175'],
+      ['72 de copii merg la patinoar în grupe de câte 8. Câte grupe se formează?', '9', '8|64|80', '⛸', '72 : 8 = 9'],
+      ['Un fulg cade 3 metri în fiecare minut. În câte minute ajunge pe pământ de la 45 de metri?', '15', '13|42|135', '❄', '45 : 3 = 15'],
+      ['Un pachet are 3 kg de portocale. Câte kilograme sunt în 25 de pachete?', '75', '28|65|85', '🍊', '25 × 3 = 75'],
+      ['Ce fracție din pizza a mâncat Ionuț, dacă pizza avea 8 felii și el a mâncat 3?', '3/8', '3/5|5/8|8/3', '🍕', 'A mâncat 3 felii din 8, adică 3/8.'],
+    ],
+  };
+  [1, 2, 3, 4].forEach((g) => L.adauga('traditii', g, 'Iarna, anotimpul sărbătorilor', [['iarna-probleme', 'Probleme de iarnă', PROBLEME_IARNA[g]]]));
   toateClasele('traditii', 'Portul și meșteșugurile', [
     ['port', 'Portul popular', [
       ['Cum se numește cămașa populară albă, cusută cu motive colorate?', 'ia', 'cojocul|catrința|opinca', '👚'],
