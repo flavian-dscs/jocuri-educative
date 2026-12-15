@@ -1,4 +1,5 @@
 'use strict';
+const C = require('../calendar');
 // Provocarea zilnică acasă: 5 întrebări pe zi (luni–vineri), cu serie 🔥 de zile la rând.
 // Elevul intră pe linkul comun al clasei (își alege numele) sau pe linkul lui personal; învățătorul alege.
 // Întrebările: lecțiile alese de învățător pentru săptămâna aceasta (altfel, cele de recapitulat și cele
@@ -30,23 +31,31 @@ function plus(zi, n) {
   return d.toISOString().slice(0, 10);
 }
 const ziSapt = (zi) => new Date(`${zi}T12:00:00Z`).getUTCDay(); // 0 = duminică
-const deScoala = (zi) => ziSapt(zi) >= 1 && ziSapt(zi) <= 5;
-const lucratoareInainte = (zi) => {
+// zilele de școală: luni–vineri, fără vacanțe și zile libere (calendar.js); `lunea` = vacanța mobilă a școlii
+const deScoala = (zi, lunea = null) => C.deScoala(zi, lunea);
+const lucratoareInainte = (zi, lunea = null) => {
   let z = plus(zi, -1);
-  while (!deScoala(z)) z = plus(z, -1);
+  for (let i = 0; i < 120 && !deScoala(z, lunea); i++) z = plus(z, -1);
   return z;
 };
 const luni = (zi) => plus(zi, -((ziSapt(zi) + 6) % 7));
 
-/** Zilele de școală la rând (luni–vineri) până azi; azi încă nefăcută nu strică seria. */
-function serie(facute, azi) {
-  let z = deScoala(azi) && facute.has(azi) ? azi : lucratoareInainte(azi);
+/** Zilele de școală la rând până azi; azi încă nefăcută nu strică seria, nici vacanțele și zilele libere. */
+function serie(facute, azi, lunea = null) {
+  let z = deScoala(azi, lunea) && facute.has(azi) ? azi : lucratoareInainte(azi, lunea);
   let n = 0;
   while (facute.has(z)) {
     n++;
-    z = lucratoareInainte(z);
+    z = lucratoareInainte(z, lunea);
   }
   return n;
+}
+/** De ce nu e azi provocare (weekend, vacanță, zi liberă) – pentru mesajele elevilor. */
+function motivPauza(azi, lunea = null) {
+  const z = C.zi(azi, lunea);
+  if (z.tip === 'vacanta') return `E ${z.nume}! Provocarea zilei revine după vacanță. Până atunci poți doar să exersezi.`;
+  if (z.tip === 'libera') return `Azi e zi liberă (${z.nume}). Provocarea zilei revine la următoarea zi de școală.`;
+  return 'Provocarea zilei revine luni. În weekend poți doar să exersezi.';
 }
 /** Zilele făcute de fiecare elev (ultimele luni). */
 function zileFacute(ids, azi) {
@@ -114,6 +123,7 @@ const licentaOk = (orgId) => ['activa', 'expira_curand'].includes(licenseState(o
 /** Ce primește pagina elevului (aceeași formă ca tema, ca să refolosim pagina). */
 function pagina(cls, elevi, { personal = false } = {}) {
   const azi = ziRo();
+  const lunea = C.mobilaScolii(cls.org_id);
   const { lessons } = lectii(cls, azi);
   const nume = displayNames(all('SELECT * FROM students WHERE class_id = ? AND active = 1', cls.id));
   const zile = zileFacute(elevi.map((s) => s.id), azi);
@@ -124,9 +134,9 @@ function pagina(cls, elevi, { personal = false } = {}) {
   return {
     homework: { kind: 'zi', code: personal ? null : cls.zi_code, title: 'Provocarea zilei', grade: cls.grade, lessons, subjects: [], level: 'normal', count: INTREBARI, closed: !licentaOk(cls.org_id) },
     class: { name: className(cls), school: one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name },
-    students: elevi.map((s) => ({ id: s.id, name: nume.get(s.id), gender: s.gender, level: progress(s.xp).level, done: zile.get(s.id).has(azi), ...(clasament || personal ? { serie: serie(zile.get(s.id), azi) } : {}) })),
+    students: elevi.map((s) => ({ id: s.id, name: nume.get(s.id), gender: s.gender, level: progress(s.xp).level, done: zile.get(s.id).has(azi), ...(clasament || personal ? { serie: serie(zile.get(s.id), azi, lunea) } : {}) })),
     questions: prof,
-    zi: { azi, deScoala: deScoala(azi), clasament, personal, praguri: PRAGURI },
+    zi: { azi, deScoala: deScoala(azi, lunea), pauza: deScoala(azi, lunea) ? null : motivPauza(azi, lunea), clasament, personal, praguri: PRAGURI },
   };
 }
 
@@ -136,8 +146,9 @@ function clasamentClasa(cls) {
   const elevi = all('SELECT * FROM students WHERE class_id = ? AND active = 1', cls.id);
   const nume = displayNames(elevi);
   const zile = zileFacute(elevi.map((s) => s.id), azi);
+  const lunea = C.mobilaScolii(cls.org_id);
   return elevi
-    .map((s) => ({ id: s.id, name: nume.get(s.id), serie: serie(zile.get(s.id), azi), azi: zile.get(s.id).has(azi) }))
+    .map((s) => ({ id: s.id, name: nume.get(s.id), serie: serie(zile.get(s.id), azi, lunea), azi: zile.get(s.id).has(azi) }))
     .filter((x) => x.serie > 0)
     .sort((a, b) => b.serie - a.serie || a.name.localeCompare(b.name, 'ro'))
     .slice(0, 10);
@@ -146,7 +157,8 @@ function clasamentClasa(cls) {
 function trimite(cls, s, body) {
   if (!licentaOk(cls.org_id)) throw new HttpError(402, 'Licența școlii nu este activă.');
   const azi = ziRo();
-  if (!deScoala(azi)) throw new HttpError(400, 'Provocarea zilei revine luni. În weekend poți doar să exersezi.');
+  const lunea = C.mobilaScolii(cls.org_id);
+  if (!deScoala(azi, lunea)) throw new HttpError(400, motivPauza(azi, lunea));
   const lista = (Array.isArray(body?.answers) ? body.answers : []).slice(0, INTREBARI);
   const curate = answers.curata(lista);
   if (curate.length < 3) throw new HttpError(400, 'Răspunde la toate întrebările înainte să trimiți.');
@@ -156,7 +168,7 @@ function trimite(cls, s, body) {
   if (dejaAzi) {
     // a doua oară în aceeași zi: doar exersare (răspunsurile intră totuși în raport)
     answers.salveaza({ orgId: cls.org_id, classId: cls.id, studentId: s.id }, lista);
-    return { correct, total, first: false, xp: 0, coins: 0, serie: serie(zileFacute([s.id], azi).get(s.id), azi) };
+    return { correct, total, first: false, xp: 0, coins: 0, serie: serie(zileFacute([s.id], azi).get(s.id), azi, lunea) };
   }
   const r = recompensa(correct);
   let plic = null;
@@ -165,7 +177,7 @@ function trimite(cls, s, body) {
     answers.salveaza({ orgId: cls.org_id, classId: cls.id, studentId: s.id }, lista);
     run('INSERT INTO daily (student_id, day, correct, total, xp, coins) VALUES (?, ?, ?, ?, ?, ?)', s.id, azi, correct, total, r.xp, r.coins);
     run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', r.xp, r.coins, s.id);
-    const n = serie(zileFacute([s.id], azi).get(s.id), azi);
+    const n = serie(zileFacute([s.id], azi).get(s.id), azi, lunea);
     if (PRAGURI.includes(n)) {
       plic = addStickers(s, S.drawPack(), null);
       run("INSERT INTO sticker_events (student_id, kind, detail) VALUES (?, 'plic', ?)", s.id, `serie-${n}`);
@@ -219,7 +231,7 @@ pub.get('/zi/:code/elev/:id', (req, res) => {
   const s = elevulClasei(cls, req.params.id);
   const azi = ziRo();
   const zile = zileFacute([s.id], azi).get(s.id);
-  res.json({ greseli: greseli(s.id), serie: serie(zile, azi), done: zile.has(azi) });
+  res.json({ greseli: greseli(s.id), serie: serie(zile, azi, C.mobilaScolii(cls.org_id)), done: zile.has(azi) });
 });
 pub.post('/zi/:code/trimite', (req, res) => {
   const cls = clasaDupaCod(req.params.code);
@@ -239,20 +251,22 @@ prof.get('/classes/:id/zi', (req, res) => {
   const azi = ziRo();
   const elevi = all('SELECT * FROM students WHERE class_id = ? AND active = 1 ORDER BY last_name, first_name', cls.id);
   const zile = zileFacute(elevi.map((s) => s.id), azi);
+  const lunea = C.mobilaScolii(cls.org_id);
   // ultimele 5 zile de școală (cea mai veche prima)
   const ultimele = [];
-  for (let z = deScoala(azi) ? azi : lucratoareInainte(azi); ultimele.length < 5; z = lucratoareInainte(z)) ultimele.unshift(z);
+  for (let z = deScoala(azi, lunea) ? azi : lucratoareInainte(azi, lunea); ultimele.length < 5; z = lucratoareInainte(z, lunea)) ultimele.unshift(z);
   const L = lectii(cls, azi);
   res.json({
     code,
     mod: cls.zi_mod,
     azi,
-    deScoala: deScoala(azi),
+    deScoala: deScoala(azi, lunea),
+    pauza: deScoala(azi, lunea) ? null : motivPauza(azi, lunea),
     lessons: L.lessons,
     alese: L.alese,
     clasament: clasamentOrg(cls.org_id),
     zile: ultimele,
-    elevi: elevi.map((s) => ({ ...withProgress(s), serie: serie(zile.get(s.id), azi), azi: zile.get(s.id).has(azi), ultimele: ultimele.map((z) => zile.get(s.id).has(z)) })),
+    elevi: elevi.map((s) => ({ ...withProgress(s), serie: serie(zile.get(s.id), azi, lunea), azi: zile.get(s.id).has(azi), ultimele: ultimele.map((z) => zile.get(s.id).has(z)) })),
   });
 });
 
@@ -288,4 +302,4 @@ prof.post('/classes/:id/zi/linkuri/:sid/nou', (req, res) => {
   res.json({ token: one('SELECT zi_token FROM students WHERE id = ?', s.id).zi_token });
 });
 
-module.exports = { pub, prof, elevDupaToken, clasaDupaCod, elevulClasei, serie, ziRo, plus, deScoala, luni, lectii, tokenElev, zileFacute, PRAGURI };
+module.exports = { pub, prof, elevDupaToken, clasaDupaCod, elevulClasei, serie, motivPauza, ziRo, plus, deScoala, luni, lectii, tokenElev, zileFacute, PRAGURI };

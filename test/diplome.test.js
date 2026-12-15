@@ -60,7 +60,7 @@ test('diplome: automate, date de învățător, tipărire', async () => {
     // seria la provocare: 10 zile de școală la rând
     process.env.ZI_AZI = '2026-12-11';
     const zile = [];
-    for (let z = new Date('2026-12-10T12:00:00Z'); zile.length < 9; z.setUTCDate(z.getUTCDate() - 1)) if (z.getUTCDay() % 6) zile.push(z.toISOString().slice(0, 10));
+    for (let z = new Date('2026-12-10T12:00:00Z'); zile.length < 9; z.setUTCDate(z.getUTCDate() - 1)) if (require('../server/calendar').deScoala(z.toISOString().slice(0, 10))) zile.push(z.toISOString().slice(0, 10)); // fără 30 noiembrie și 1 decembrie (zile libere)
     zile.forEach((z) => run('INSERT INTO daily (student_id, day) VALUES (?, ?)', b.id, z));
     const code = (await inv('GET', `/classes/${cls.id}/zi`)).body.code;
     const r = await anonim('POST', `/zi/${code}/trimite`, { student_id: b.id, answers: [1, 2, 3, 4, 5].map((k) => rand('2-matematica-adunare-0-100-cu', k, true)) });
@@ -121,4 +121,24 @@ test('diplome: automate, date de învățător, tipărire', async () => {
     delete process.env.ZI_AZI;
     server.close();
   }
+});
+
+test('calendarul școlar 2026–2027: vacanțe, zile libere, module și serii', () => {
+  const C = require('../server/calendar');
+  const Z = require('../server/routes/zi');
+  assert.equal(C.zi('2026-12-15').tip, 'curs');
+  assert.equal(C.zi('2026-12-01').tip, 'libera');
+  assert.equal(C.zi('2026-12-28').nume, 'vacanța de iarnă');
+  assert.equal(C.zi('2027-02-17').tip, 'curs', 'fără vacanța mobilă aleasă');
+  assert.equal(C.zi('2027-02-17', '2027-02-15').nume, 'vacanța intersemestrială');
+  for (const m of C.ANI[0].mobila) assert.equal(C.pozitie('2027-06-18', m).saptamana, 36, 'anul are 36 de săptămâni');
+  assert.equal(C.pozitie('2027-06-18').saptamana, 36);
+  assert.deepEqual(C.pozitie('2026-09-07'), { modul: 1, saptamana: 1, din: 36 });
+  assert.equal(C.pozitie('2026-11-03').modul, 2);
+  assert.equal(C.pozitie('2027-05-05').modul, 5);
+  // seria nu se rupe în vacanța de iarnă
+  const facute = new Set(['2026-12-21', '2026-12-22', '2027-01-11']);
+  assert.equal(Z.serie(facute, '2027-01-11'), 3);
+  assert.equal(Z.serie(facute, '2027-01-05'), 2, 'în vacanță seria rămâne');
+  assert.match(Z.motivPauza('2026-12-28'), /vacanța de iarnă/);
 });

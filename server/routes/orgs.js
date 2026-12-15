@@ -48,9 +48,26 @@ router.put('/:orgId/setari', (req, res) => {
   const org = getOrg(req.params.orgId);
   requireOrgAdmin(req.user, org.id);
   const b = req.body || {};
-  if (b.zi_clasament !== undefined) run('UPDATE organizations SET zi_clasament = ? WHERE id = ?', b.zi_clasament ? 1 : 0, org.id);
-  log(req.user.id, org.id, 'setări școală', { 'seriile colegilor la provocarea zilei': b.zi_clasament ? 'se văd' : 'nu se văd' });
+  if (b.zi_clasament !== undefined) {
+    run('UPDATE organizations SET zi_clasament = ? WHERE id = ?', b.zi_clasament ? 1 : 0, org.id);
+    log(req.user.id, org.id, 'setări școală', { 'seriile colegilor la provocarea zilei': b.zi_clasament ? 'se văd' : 'nu se văd' });
+  }
+  if (b.vacanta_mobila !== undefined) {
+    const optiuni = require('../calendar').ANI.flatMap((a) => a.mobila);
+    const v = b.vacanta_mobila || null;
+    if (v && !optiuni.includes(v)) throw new HttpError(400, 'Alege una dintre săptămânile propuse pentru vacanța intersemestrială.');
+    run('UPDATE organizations SET vacanta_mobila = ? WHERE id = ?', v, org.id);
+    log(req.user.id, org.id, 'setări școală', { 'vacanța intersemestrială': v || 'nealeasă' });
+  }
   res.json({ org: one('SELECT * FROM organizations WHERE id = ?', org.id) });
+});
+
+/** Calendarul școlar pentru școală: ce e azi, modulul, săptămâna și următoarea vacanță. */
+router.get('/:orgId/calendar', (req, res) => {
+  const org = getOrg(req.params.orgId);
+  requireOrgMember(req.user, org.id);
+  const C = require('../calendar');
+  res.json({ ...C.rezumat(require('./zi').ziRo(), org.vacanta_mobila || null), poateAlege: ['director', 'superadmin'].includes(orgRole(req.user, org.id)) });
 });
 
 router.get('/:orgId/usage', (req, res) => {

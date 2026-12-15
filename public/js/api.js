@@ -30,7 +30,7 @@ async function request(method, url, body) {
 // Ce păstrăm pe dispozitiv pentru tabla fără internet: contul, jocurile, clasele și întrebările lor.
 // Se șterge la ieșirea din cont. Când nu e internet, răspunsul vine de aici (dacă pagina a fost deschisă înainte).
 export const CACHE_API = 'je-api-v1';
-const PASTRAM = [/^\/auth\/me$/, /^\/games$/, /^\/classes\/\d+$/, /^\/classes\/\d+\/questions$/, /^\/orgs\/\d+\/classes\?mine=1$/, /^\/calendar$/];
+const PASTRAM = [/^\/auth\/me$/, /^\/games$/, /^\/classes\/\d+$/, /^\/classes\/\d+\/questions$/, /^\/orgs\/\d+\/classes\?mine=1$/, /^\/orgs\/\d+\/calendar$/];
 const pastram = (url) => typeof caches !== 'undefined' && PASTRAM.some((r) => r.test(url));
 export let dinMemorie = false; // ultima pagină a venit din memoria dispozitivului (fără internet)
 

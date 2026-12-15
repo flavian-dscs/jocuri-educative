@@ -1,6 +1,7 @@
 // „Ce facem azi”: planul zilei pe tablă. Învățătorul pregătește pașii (dimineața sau de cu seară),
 // iar pe tablă copiii văd ce urmează, cu iconițe mari; un pas poate deschide direct jocul, povestea sau steluțele.
 import { api } from '../api.js';
+import { bandaCalendar } from '../calendar-ui.js';
 import { h, pageHead, toast, modal } from '../ui.js';
 import { POVESTI } from '../povesti-date.js';
 import { sunet, confetti } from '../sunete.js';
@@ -169,6 +170,7 @@ export async function aziPagina({ params }) {
       sub: 'Planul zilei pe tablă: copiii văd ce urmează. Un pas poate deschide direct jocul, povestea sau steluțele.',
       actions: [h('button', { class: 'btn', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : pagina.requestFullscreen?.().catch(() => {})) }, '⛶ Ecran întreg')],
     }),
+    c.org_id ? bandaCalendar(c.org_id) : null,
     scena);
   const veghe = setInterval(() => {
     if (!document.body.contains(scena)) (clearInterval(cronometru), clearInterval(veghe));

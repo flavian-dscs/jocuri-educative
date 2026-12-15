@@ -482,10 +482,10 @@
       card(
         e('div', { class: 'icon-mare centru' }, info.serie ? '🔥' : '👋'),
         e('h1', {}, `Bună, ${elev.name.split(' ')[0]}!`),
-        e('div', { class: 'serie-mare' }, info.serie ? `🔥 ${zileText(info.serie)} la rând` : weekend ? 'Luni începi o serie 🔥' : 'Începe azi o serie 🔥'),
+        e('div', { class: 'serie-mare' }, info.serie ? `🔥 ${zileText(info.serie)} la rând` : weekend ? 'La următoarea zi de școală începi o serie 🔥' : 'Începe azi o serie 🔥'),
         urm && !info.done ? e('p', { class: 'sub' }, `La ${urm} zile la rând primești un plic cu abțibilduri 🎁`) : null,
         weekend
-          ? e('p', { class: 'sub' }, '🌞 E weekend! Provocarea revine luni, iar seria ta rămâne. Poți să exersezi, dar nu se trimite.')
+          ? e('p', { class: 'sub' }, d.zi.pauza ? `🌞 ${d.zi.pauza} Seria ta rămâne.` : '🌞 E weekend! Provocarea revine luni, iar seria ta rămâne. Poți să exersezi, dar nu se trimite.')
           : info.done
             ? e('p', { class: 'sub' }, '✅ Ai făcut provocarea de azi. Ne vedem mâine! Poți să mai exersezi (nu se mai notează).')
             : e('p', { class: 'sub' }, `5 întrebări, cam 5 minute.${info.greseli.length ? ' Printre ele sunt și câteva la care ai greșit data trecută.' : ''}`),

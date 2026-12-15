@@ -744,3 +744,5 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .semn-offline[hidden] { display: none; }
 .buton-acces.pornit { background: var(--primary); color: #fff; border-color: var(--primary); }
 @media (max-width: 900px) { .acces-text { display: none; } }
+.banda-calendar { background: var(--info-bg); border-radius: var(--radius); padding: 10px 16px; margin-bottom: 16px; font-size: .95rem; }
+.banda-calendar[hidden] { display: none; }

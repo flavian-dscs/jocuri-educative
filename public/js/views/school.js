@@ -1,5 +1,6 @@
 // Portalul școlii: director, diriginți / învățători, profesori.
 import { api } from '../api.js';
+import { bandaCalendar, alegereVacanta } from '../calendar-ui.js';
 import {
   h,
   card,
@@ -137,7 +138,7 @@ function setariScoala(org) {
       }
     },
   });
-  return card('⚙️ Setările școlii', h('label', { class: 'lectie-opt' }, bifa, h('span', {}, h('b', {}, '🔥 La provocarea zilei, elevii văd seriile colegilor'), h('div', { class: 'muted small' }, 'Clasamentul îi motivează pe mulți. Dacă îl oprești, fiecare copil își vede doar seria lui; învățătorii văd mereu toate seriile.'))));
+  return card('⚙️ Setările școlii', h('div', { class: 'stack' }, h('label', { class: 'lectie-opt' }, bifa, h('span', {}, h('b', {}, '🔥 La provocarea zilei, elevii văd seriile colegilor'), h('div', { class: 'muted small' }, 'Clasamentul îi motivează pe mulți. Dacă îl oprești, fiecare copil își vede doar seria lui; învățătorii văd mereu toate seriile.'))), alegereVacanta(org)));
 }
 
 // ---------- Profesori ----------
@@ -287,6 +288,7 @@ export async function myClasses({ params, user }) {
     'div',
     {},
     pageHead('Clasele mele', { sub: info.org.name }),
+    bandaCalendar(orgId),
     licenseNotice(info),
     !classes.length
       ? card(null, h('div', { class: 'empty' }, 'Nu ești încă alocat(ă) la nicio clasă. Directorul școlii sau dirigintele clasei te poate adăuga.'))

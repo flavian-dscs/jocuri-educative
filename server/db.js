@@ -696,6 +696,7 @@ function open(file = DB_FILE) {
   // acordul cu Termenii și Politica de confidențialitate (data la care a fost dat)
   if (!coloane('parents').includes('acord_la')) db.exec('ALTER TABLE parents ADD COLUMN acord_la TEXT');
   if (!coloane('users').includes('acord_la')) db.exec('ALTER TABLE users ADD COLUMN acord_la TEXT');
+  if (!coloane('organizations').includes('vacanta_mobila')) db.exec('ALTER TABLE organizations ADD COLUMN vacanta_mobila TEXT'); // lunea vacanței intersemestriale (calendar.js)
   return db;
 }
 
