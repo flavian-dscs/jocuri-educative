@@ -7,6 +7,26 @@ const { one, run, log } = require('./db');
 const { HttpError, loadUser, hashPassword, tempPassword } = require('./auth');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
+let fisiereCache = null;
+/** Tot ce trebuie pentru jocuri fără internet: paginile, scripturile, stilurile, imaginile și jocurile. */
+function fisiereOffline() {
+  if (fisiereCache) return fisiereCache;
+  const fs = require('node:fs');
+  const lista = [];
+  const umbla = (dir) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) umbla(p);
+      else {
+        const url = '/' + path.relative(PUBLIC, p).split(path.sep).join('/');
+        if (url === '/sw.js' || /\.(map|md|txt)$/.test(url) || /^\/(familie|parinte|tema|diploma)/.test(url) || url.startsWith('/img/icon-')) continue;
+        lista.push(url);
+      }
+    }
+  };
+  umbla(PUBLIC);
+  return (fisiereCache = lista.sort());
+}
 
 function ensureSuperadmin() {
   if (one('SELECT 1 AS x FROM users WHERE is_superadmin = 1')) return;
@@ -69,6 +89,8 @@ function createApp() {
   });
 
   app.get('/api/health', (_req, res) => res.json({ ok: true }));
+  // fișierele portalului și ale jocurilor, ca tabla să le poată descărca dinainte (mod fără internet)
+  app.get('/api/offline/fisiere', (_req, res) => res.json({ fisiere: fisiereOffline() }));
   // butonul 🚩 de pe întrebări: oricine poate raporta o întrebare greșită (și fără cont)
   app.post('/api/intrebari/raport', (req, res) => res.json(require('./raport-intrebari').adauga(req.body, { userId: req.user?.id ?? null, ip: req.ip })));
   app.use('/api/auth', require('./routes/auth').router);

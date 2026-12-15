@@ -1,7 +1,7 @@
-// Funcționare fără internet: paginile, scripturile și jocurile deja deschise o dată rămân în cache.
+// Funcționare fără internet: paginile, scripturile și jocurile deschise o dată (sau descărcate dinainte) rămân în cache.
 // Mereu întâi rețeaua (ca să vină ultima versiune), cache-ul doar când nu e conexiune. API-ul nu se pune în cache.
-const CACHE = 'jocuri-v14';
-const ESENTIALE = ['/', '/index.html', '/tema.html', '/css/app.css', '/js/app.js', '/js/api.js', '/js/ui.js', '/games/shared/joc.css', '/games/shared/joc.js', '/games/shared/raport.js', '/games/shared/vizual.js', '/js/emoji-rezerva.js', '/familie.html', '/js/familie.js', '/js/harta.js', '/js/avatar.js', '/familie.webmanifest', '/img/icon-192.png'];
+const CACHE = 'jocuri-v15';
+const ESENTIALE = ['/', '/index.html', '/tema.html', '/css/app.css', '/js/app.js', '/js/api.js', '/js/ui.js', '/js/offline.js', '/js/outbox.js', '/games/shared/joc.css', '/games/shared/joc.js', '/games/shared/raport.js', '/games/shared/vizual.js', '/js/emoji-rezerva.js', '/familie.html', '/js/familie.js', '/js/harta.js', '/js/avatar.js', '/familie.webmanifest', '/img/icon-192.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ESENTIALE)).catch(() => {}));
@@ -30,6 +30,36 @@ self.addEventListener('fetch', (e) => {
         return res;
       })
       .catch(async () => (await caches.match(cheie, { ignoreSearch: true })) || (await caches.match(req, { ignoreSearch: true })) || new Response('Fără internet. Pagina nu a fost deschisă până acum pe acest dispozitiv.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } })),
+  );
+});
+
+// „Pregătește pentru fără internet”: descarcă dinainte toate jocurile și paginile portalului.
+self.addEventListener('message', (e) => {
+  if (e.data?.type !== 'pregateste') return;
+  const raspunde = (m) => e.source?.postMessage({ type: 'pregatire', ...m });
+  e.waitUntil(
+    (async () => {
+      try {
+        const { fisiere } = await (await fetch('/api/offline/fisiere', { cache: 'no-store' })).json();
+        const c = await caches.open(CACHE);
+        let gata = 0;
+        for (let i = 0; i < fisiere.length; i += 8) {
+          await Promise.all(fisiere.slice(i, i + 8).map(async (u) => {
+            try {
+              const r = await fetch(u, { cache: 'no-cache' });
+              if (r.ok) await c.put(u, r);
+            } catch {
+              /* un fișier lipsă nu oprește pregătirea */
+            }
+            gata++;
+          }));
+          raspunde({ gata, total: fisiere.length });
+        }
+        raspunde({ gata: fisiere.length, total: fisiere.length, terminat: true, versiune: CACHE });
+      } catch {
+        raspunde({ eroare: true });
+      }
+    })(),
   );
 });
 

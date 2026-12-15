@@ -1,5 +1,6 @@
 // Aplicația portalului: autentificare, navigare și meniu.
-import { api } from './api.js';
+import { api, stergeMemoria } from './api.js';
+import { semnConexiune, pregatesteAutomat, cardFaraInternet } from './offline.js';
 import { h, toast, ROLE_LABEL, pageHead, card, fieldEl, formValues } from './ui.js';
 import * as platform from './views/platform.js';
 import * as school from './views/school.js';
@@ -145,6 +146,40 @@ function offlinePage() {
 }
 window.addEventListener('online', () => state.user == null && render());
 
+// Clasele profesorului (elevii și întrebările lor) se țin pe dispozitiv, ca jocurile să pornească și fără internet.
+let clasePastrate = false;
+function pastreazaClasele() {
+  if (clasePastrate || !state.orgId || !navigator.onLine) return;
+  clasePastrate = true;
+  setTimeout(async () => {
+    try {
+      await api.get('/auth/me'); // contul, așa cum e acum (după acord sau schimbarea parolei)
+      await api.get('/games');
+      for (const o of state.orgs) {
+        const { classes } = await api.get(`/orgs/${o.id}/classes?mine=1`);
+        for (const c of classes.slice(0, 12)) await Promise.all([api.get(`/classes/${c.id}`), api.get(`/classes/${c.id}/questions`).catch(() => {})]);
+      }
+    } catch {
+      clasePastrate = false;
+    }
+  }, 6000);
+}
+
+/** O pagină care are nevoie de internet, deschisă fără internet: arătăm ce merge (clasele și jocurile lor). */
+async function paginaFaraInternet() {
+  const orgId = state.orgId;
+  const [clase, jocuri] = await Promise.all([
+    orgId ? api.get(`/orgs/${orgId}/classes?mine=1`).then((r) => r.classes).catch(() => []) : [],
+    api.get('/games').then((r) => r.games).catch(() => []),
+  ]);
+  return h('div', {},
+    pageHead('📴 Nu e internet', { sub: 'Pagina aceasta are nevoie de internet. Jocurile merg și acum: alege clasa și jocul. Rezultatele se salvează singure când revine conexiunea.' }),
+    clase.length && jocuri.length
+      ? clase.map((c) => card(`🏫 ${c.name}`, h('div', { class: 'actions', style: { flexWrap: 'wrap' } }, jocuri.map((g) => h('a', { class: 'btn', href: `/clasa/${c.id}/joaca/${g.id}`, 'data-link': '' }, `${g.icon} ${g.title}`)))))
+      : card(null, h('p', {}, 'Pe acest calculator nu s-au descărcat încă jocurile. Data viitoare când ai internet, deschide platforma o dată: jocurile se descarcă singure.')),
+    h('button', { class: 'btn btn-primary', onclick: () => render() }, '🔄 Încearcă din nou'));
+}
+
 // ---------- Randare ----------
 let renderSeq = 0;
 async function render() {
@@ -172,6 +207,7 @@ async function render() {
   }
   if (!state.user.acord) return root.replaceChildren(acordPage());
   if (path === '/' || path === '/autentificare' || path === '/schimba-parola') return navigate(homePath(), { replace: true });
+  if (!state.user.is_superadmin) (pregatesteAutomat(), pastreazaClasele());
 
   const r = match(path);
   if (r?.params.orgId) setOrg(Number(r.params.orgId));
@@ -191,6 +227,7 @@ async function render() {
     main.replaceChildren(content);
   } catch (err) {
     if (seq !== renderSeq) return;
+    if (err.status === 0) return main.replaceChildren(await paginaFaraInternet());
     main.replaceChildren(pageHead('Nu am putut încărca pagina'), h('p', { class: 'form-error' }, err.message));
   }
 }
@@ -410,6 +447,7 @@ function baraSus(path) {
   arata();
   return h('div', { class: 'bara-sus' },
     acasa ? h('span') : h('button', { class: 'btn btn-sm bara-inapoi', title: 'Înapoi la pagina de dinainte', onclick: () => inapoi(path) }, '← Înapoi'),
+    semnConexiune(),
     h('div', { class: 'scris' },
       h('span', { class: 'muted small scris-et' }, 'Scrisul:'),
       h('button', { class: 'btn btn-sm', title: 'Scris mai mic', 'aria-label': 'Scris mai mic', onclick: () => schimba(-1) }, 'A−'),
@@ -452,6 +490,8 @@ function strangeMeniul(e) {
 async function logout(e) {
   e.preventDefault();
   await api.post('/auth/logout').catch(() => {});
+  await stergeMemoria(); // numele elevilor nu rămân pe calculatorul de la tablă
+  clasePastrate = false;
   state.user = null;
   state.orgs = [];
   history.pushState(null, '', '/autentificare');
@@ -666,6 +706,7 @@ function profilePage() {
       card('Date personale', form),
       card('Schimbă parola', passwordForm()),
     ),
+    u.is_superadmin ? null : card('📴 Tabla fără internet', cardFaraInternet()),
     state.orgs.length
       ? card(
           'Școlile mele',

@@ -31,7 +31,7 @@ import { saptamanaCard } from './saptamana.js';
 import { diplomaCard } from './diplome.js';
 import { hartaCard } from './harta.js';
 import { dupaJoc as mascotaDupaJoc } from './mascota.js';
-import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune } from '../outbox.js';
+import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune, esteLocala } from '../outbox.js';
 
 function go(path) {
   history.pushState(null, '', path);
@@ -472,6 +472,24 @@ function shuffle(a) {
   return r;
 }
 
+/** Numele din joc, ca pe server: prenumele și cât e nevoie din numele de familie ca să nu se repete. */
+function numeAfisate(students) {
+  const result = new Map();
+  for (let len = 1; len <= 30; len++) {
+    const pending = students.filter((s) => !result.has(s.id));
+    if (!pending.length) break;
+    const label = (s) => `${s.first_name} ${s.last_name.slice(0, len)}${s.last_name.length > len ? '.' : ''}`.trim();
+    const counts = new Map();
+    for (const s of pending) counts.set(label(s), (counts.get(label(s)) || 0) + 1);
+    for (const s of pending) {
+      const taken = [...result.values()].includes(label(s));
+      if (counts.get(label(s)) === 1 && !taken) result.set(s.id, label(s));
+      else if (len === 30) result.set(s.id, `${s.first_name} ${s.last_name} (${s.id})`);
+    }
+  }
+  return result;
+}
+
 export async function playPage({ params }) {
   const [d, { games }, { questions: profQuestions }] = await Promise.all([
     api.get(`/classes/${params.id}`),
@@ -585,12 +603,19 @@ export async function playPage({ params }) {
     if (unu && (!left.length || !right.length || duo.left === duo.right)) return (err.textContent = 'Alege doi elevi diferiți.');
     if (clasa && !left.length) return (err.textContent = 'Marchează cel puțin un elev prezent.');
     if (!clasa && (!left.length || !right.length)) return (err.textContent = 'Fiecare echipă are nevoie de cel puțin un elev.');
+    let res;
     try {
-      const res = await api.post(`/classes/${c.id}/sessions`, { game_id: game.id });
-      launch(res, { left, right }, unu ? { left: numeElev(left[0]), right: numeElev(right[0]) } : { ...teamNames });
+      res = await api.post(`/classes/${c.id}/sessions`, { game_id: game.id });
     } catch (ex) {
-      err.textContent = ex.message;
+      if (ex.status !== 0) return (err.textContent = ex.message);
+      // fără internet: jocul pornește oricum, iar sesiunea și rezultatele se salvează când revine conexiunea
+      const local = `L${Date.now()}`;
+      pune(`/classes/${c.id}/sessions`, { game_id: game.id }, local);
+      const nume = numeAfisate(d.students);
+      res = { session: { id: local, game_id: game.id }, players: d.students.map((s) => ({ id: s.id, name: nume.get(s.id), gender: s.gender, level: s.level, xp: s.xp, coins: s.coins, reluari: [] })) };
+      toast('Nu e internet: jucați liniștiți, rezultatele se salvează când revine conexiunea.');
     }
+    launch(res, { left, right }, unu ? { left: numeElev(left[0]), right: numeElev(right[0]) } : { ...teamNames });
   };
 
   return h(
@@ -674,6 +699,14 @@ export async function playPage({ params }) {
       feed.remove();
       document.body.style.overflow = '';
       const sesiune = `/sessions/${res.session.id}/`;
+      if (esteLocala(res.session.id)) {
+        // jocul a pornit fără internet: încheierea merge la coadă, după rezultate
+        pune(`${sesiune}end`, {});
+        const ramase = await trimiteAsteptate();
+        return ramase
+          ? toast('Nu e internet: rezultatele și recompensele se salvează singure când revine conexiunea.', 'error')
+          : (toast('Jocul a fost salvat. Recompensele le vezi la elevi.'), go(`/clasa/${c.id}`));
+      }
       // rezultatele rămase fără internet: încheierea așteaptă după ele
       if (asteapta(sesiune) && (await trimiteAsteptate())) {
         pune(`${sesiune}end`, {});

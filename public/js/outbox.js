@@ -12,10 +12,22 @@ const citeste = () => {
 };
 const scrie = (l) => localStorage.setItem(KEY, JSON.stringify(l.slice(-300)));
 
-/** Pune o cerere POST în așteptare. */
-export function pune(url, body) {
-  scrie([...citeste(), { url, body, t: Date.now() }]);
+/** Pune o cerere POST în așteptare. `local`: o sesiune de joc pornită fără internet (id-ul ei provizoriu). */
+export function pune(url, body, local) {
+  scrie([...citeste(), { url, body, t: Date.now(), ...(local ? { local } : {}) }]);
 }
+
+// Sesiunile pornite fără internet au un id provizoriu („L…”); când se creează pe server, îl înlocuim cu cel adevărat.
+const MAP = 'je:outbox-sesiuni';
+const sesiuni = () => {
+  try {
+    return JSON.parse(localStorage.getItem(MAP) || '{}') || {};
+  } catch {
+    return {};
+  }
+};
+const cuIdAdevarat = (url) => url.replace(/\/sessions\/(L\d+)\//, (m, id) => (sesiuni()[id] ? `/sessions/${sesiuni()[id]}/` : m));
+export const esteLocala = (id) => /^L\d+$/.test(String(id));
 export const asteapta = (prefix = '') => citeste().filter((x) => x.url.startsWith(prefix)).length;
 
 let ruleaza = false;
@@ -29,8 +41,13 @@ export async function trimite() {
       const [x] = citeste();
       if (!x) break;
       try {
-        await api.post(x.url, x.body);
-        trimise++;
+        if (/\/sessions\/L\d+\//.test(cuIdAdevarat(x.url))) {
+          // sesiunea provizorie nu a putut fi creată pe server: rezultatele ei nu mai au unde merge
+          throw Object.assign(new Error('sesiune lipsă'), { status: 404 });
+        }
+        const r = await api.post(cuIdAdevarat(x.url), x.body);
+        if (x.local && r?.session?.id) localStorage.setItem(MAP, JSON.stringify({ ...sesiuni(), [x.local]: r.session.id }));
+        if (!x.local) trimise++;
       } catch (e) {
         if (e.status === 0 || e.status === 401) break; // tot fără internet / delogat: mai încercăm
         // refuzată de server (ex. sesiune prea veche): o scoatem, ca să nu le blocheze pe celelalte
@@ -48,6 +65,11 @@ export async function trimite() {
 export async function postSauAsteapta(url, body) {
   // întâi cele vechi, ca ordinea să se păstreze
   if (citeste().length && (await trimite())) {
+    pune(url, body);
+    return null;
+  }
+  url = cuIdAdevarat(url);
+  if (/\/sessions\/L\d+\//.test(url)) {
     pune(url, body);
     return null;
   }
