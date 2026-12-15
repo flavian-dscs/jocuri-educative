@@ -20,7 +20,7 @@ function chei() {
     }
     cheiCache = { ...JSON.parse(r.v), sursa: 'baza' };
   }
-  webpush.setVapidDetails(`mailto:${process.env.EMAIL_FROM || 'contact@dscs.ro'}`, cheiCache.publicKey, cheiCache.privateKey);
+  webpush.setVapidDetails(`mailto:${process.env.EMAIL_FROM || 'flavian.popescu@digitalitysmart.ro'}`, cheiCache.publicKey, cheiCache.privateKey);
   return cheiCache;
 }
 
