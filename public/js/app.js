@@ -8,6 +8,7 @@ import * as album from './views/album.js';
 import * as questions from './views/questions.js';
 import * as raport from './views/raport.js';
 import { unelte } from './views/unelte.js';
+import { mascotaPagina } from './views/mascota.js';
 
 const state = { user: null, orgs: [], orgId: null };
 const root = document.getElementById('app');
@@ -34,6 +35,7 @@ const routes = [
   ['/clasa/:id/joaca/:gameId', classroom.playPage],
   ['/clasa/:id/raport', raport.raportPage],
   ['/clasa/:id/unelte', unelte],
+  ['/clasa/:id/mascota', mascotaPagina],
   ['/elev/:id', classroom.studentPage],
   ['/elev/:id/album', album.albumPage],
   ['/profil', profilePage],

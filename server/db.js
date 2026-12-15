@@ -653,6 +653,13 @@ function open(file = DB_FILE) {
     folosit_la TEXT,
     created_at TEXT NOT NULL DEFAULT (datetime('now'))
   )`);
+  // mascota clasei (progresul se calculează din răspunsuri, de la created_at)
+  db.exec(`CREATE TABLE IF NOT EXISTS class_mascota (
+    class_id   INTEGER PRIMARY KEY REFERENCES classes(id) ON DELETE CASCADE,
+    specie     TEXT NOT NULL,
+    nume       TEXT NOT NULL,
+    created_at TEXT NOT NULL DEFAULT (datetime('now'))
+  )`);
   // acordul cu Termenii și Politica de confidențialitate (data la care a fost dat)
   if (!coloane('parents').includes('acord_la')) db.exec('ALTER TABLE parents ADD COLUMN acord_la TEXT');
   if (!coloane('users').includes('acord_la')) db.exec('ALTER TABLE users ADD COLUMN acord_la TEXT');

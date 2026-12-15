@@ -29,6 +29,7 @@ import { ziCard } from './zi.js';
 import { saptamanaCard } from './saptamana.js';
 import { diplomaCard } from './diplome.js';
 import { hartaCard } from './harta.js';
+import { mascotaCard, dupaJoc as mascotaDupaJoc } from './mascota.js';
 import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune } from '../outbox.js';
 
 function go(path) {
@@ -195,6 +196,7 @@ export async function classPage({ params, refresh }) {
       '▶ Joacă cu clasa',
       h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
     ),
+    mascotaCard(c),
     recapCard(c, licenseOk),
     biletCard(c, licenseOk),
     fisaCard(c, licenseOk),
@@ -654,8 +656,8 @@ export async function playPage({ params }) {
         return toast('Nu e internet: rezultatele și recompensele se salvează singure când revine conexiunea.', 'error');
       }
       try {
-        const { summary } = await api.post(`${sesiune}end`);
-        showSummary(summary);
+        const { summary, mascota } = await api.post(`${sesiune}end`);
+        showSummary(summary, mascota);
       } catch (ex) {
         if (ex.status === 0) {
           pune(`${sesiune}end`, {});
@@ -727,11 +729,11 @@ export async function playPage({ params }) {
     setTimeout(() => el.remove(), x.levelUp ? 9000 : 6000);
   }
 
-  function showSummary(summary) {
+  function showSummary(summary, mascota) {
     const m = modal({
       title: '🎉 Recompensele jocului',
       wide: true,
-      body: summary.length
+      body: h('div', {}, mascotaDupaJoc(mascota), summary.length
         ? h(
             'div',
             { class: 'summary-list' },
@@ -746,7 +748,7 @@ export async function playPage({ params }) {
               ),
             ),
           )
-        : h('p', { class: 'muted' }, 'Nu s-a terminat niciun duel, deci nu s-au acordat recompense.'),
+        : h('p', { class: 'muted' }, 'Nu s-a terminat niciun duel, deci nu s-au acordat recompense.')),
       actions: [h('button', { class: 'btn btn-primary', onclick: () => m.close() }, 'Înapoi la clasă')],
       onClose: () => go(`/clasa/${c.id}`),
     });

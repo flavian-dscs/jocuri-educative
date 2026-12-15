@@ -409,6 +409,20 @@ router.post('/sessions/:id/class-reward', (req, res) => {
   res.status(201).json({ results: out });
 });
 
+// ---------- mascota clasei ----------
+router.get('/classes/:id/mascota', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  res.json(require('../mascota').stare(cls.id));
+});
+router.put('/classes/:id/mascota', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const m = require('../mascota').alege(cls.id, { specie: req.body?.specie, nume: req.body?.nume });
+  log(req.user.id, cls.org_id, 'mascota clasei aleasă', { clasa: cls.name, specie: m.specie, nume: m.nume });
+  res.json(m);
+});
+
 router.post('/sessions/:id/end', (req, res) => {
   const gs = getOwnSession(req);
   if (!gs.ended_at) run("UPDATE game_sessions SET ended_at = datetime('now') WHERE id = ?", gs.id);
@@ -419,7 +433,7 @@ router.post('/sessions/:id/end', (req, res) => {
      WHERE gr.session_id = ? GROUP BY s.id ORDER BY xp_gained DESC`,
     gs.id,
   ).map(withProgress);
-  res.json({ summary });
+  res.json({ summary, mascota: gs.class_id ? require('../mascota').dupaJoc(gs.class_id, gs.id) : null });
 });
 
 module.exports = router;
