@@ -17,9 +17,11 @@ import { scriemPagina } from './views/scriem.js';
 import { sedintaElev, sedintaClasa } from './views/sedinta.js';
 import { adeverintaPagina } from './views/adeverinta.js';
 import { licentePagina } from './views/licente.js';
+import { jurnalPagina, utilizareScoala } from './views/utilizare.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
+import { pornesteContor, opresteContor } from './activitate.js';
 
 const state = { user: null, orgs: [], orgId: null };
 const root = document.getElementById('app');
@@ -31,7 +33,8 @@ const routes = [
   ['/platforma/scoli/:id', platform.orgDetail, 'superadmin'],
   ['/platforma/licente', licentePagina, 'superadmin'],
   ['/platforma/utilizatori', platform.users, 'superadmin'],
-  ['/platforma/jurnal', platform.activity, 'superadmin'],
+  ['/platforma/jurnal', jurnalPagina, 'superadmin'],
+  ['/platforma/jurnal/scoala/:id', utilizareScoala, 'superadmin'],
   ['/platforma/intrebari-raportate', platform.intrebariRaportate, 'superadmin'],
   ['/platforma/comunitate', platform.comunitateAdmin, 'superadmin'],
   ['/platforma/lansare', platform.lansare, 'superadmin'],
@@ -220,7 +223,7 @@ async function render() {
   }
   if (!state.user.acord) return root.replaceChildren(acordPage());
   if (path === '/' || path === '/autentificare' || path === '/schimba-parola') return navigate(homePath(), { replace: true });
-  if (!state.user.is_superadmin) (pregatesteAutomat(), pastreazaClasele(), ghidLaPrimaIntrare(state.user.id));
+  if (!state.user.is_superadmin) (pregatesteAutomat(), pastreazaClasele(), ghidLaPrimaIntrare(state.user.id), pornesteContor(() => state.orgId));
 
   const r = match(path);
   if (r?.params.orgId) setOrg(Number(r.params.orgId));
@@ -526,6 +529,7 @@ function strangeMeniul(e) {
 
 async function logout(e) {
   e.preventDefault();
+  await opresteContor().catch(() => {});
   await api.post('/auth/logout').catch(() => {});
   await stergeMemoria(); // numele elevilor nu rămân pe calculatorul de la tablă
   clasePastrate = false;

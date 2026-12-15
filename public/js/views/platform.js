@@ -659,10 +659,6 @@ export async function users({ user: me }) {
 }
 
 // ---------- Jurnal ----------
-export async function activity() {
-  const { activity } = await api.get('/platform/activity');
-  return h('div', {}, pageHead('Jurnal de activitate', { sub: 'Ultimele 300 de acțiuni de pe platformă' }), card(null, activityTable(activity)));
-}
 
 // ---------- Întrebări raportate (butonul 🚩 din jocuri) ----------
 const STARI_RAP = [['noua', 'De verificat'], ['rezolvata', 'Rezolvate'], ['ignorata', 'Ignorate']];

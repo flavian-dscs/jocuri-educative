@@ -97,6 +97,9 @@ function createApp() {
   const licente = require('./licente');
   app.use('/api/platform', licente.admin); // pachete, coduri de activare, acordare și prelungire de licențe
   app.use('/api', licente.scoala); // directorul: licența școlii și activarea cu cod
+  const utilizare = require('./utilizare');
+  app.use('/api', utilizare.prof); // timpul activ al profesorilor (doar cât se atinge ecranul)
+  app.use('/api/platform', utilizare.admin);
   app.use('/api/platform', require('./routes/platform'));
   app.use('/api/orgs', require('./routes/orgs'));
   app.use('/api/familie', require('./routes/familie').router); // aplicația pentru familii (cont de părinte)
