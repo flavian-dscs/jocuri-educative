@@ -769,3 +769,12 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .activeaza-cod { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .activeaza-cod input { padding: 9px 12px; border: 1px solid var(--line-strong); border-radius: 9px; font: inherit; font-weight: 700; }
 .activeaza-cod .form-error { flex-basis: 100%; }
+/* Teme de sezon (panoul administratorului) */
+.tema-mod { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--radius); cursor: pointer; }
+.tema-mod.ales { border-color: var(--primary); background: var(--info-bg); }
+.tema-mod input, .tema-bifa input { width: auto; flex: none; margin-top: 4px; }
+.tema-mod > span { flex: 1; }
+.tema-rand { display: flex; align-items: center; gap: 12px; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.tema-rand:last-child { border-bottom: 0; }
+.tema-bifa { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+.tema-ic { font-size: 1.6rem; width: 2rem; text-align: center; }

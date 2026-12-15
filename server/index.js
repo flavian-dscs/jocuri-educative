@@ -97,6 +97,9 @@ function createApp() {
   const licente = require('./licente');
   app.use('/api/platform', licente.admin); // pachete, coduri de activare, acordare și prelungire de licențe
   app.use('/api', licente.scoala); // directorul: licența școlii și activarea cu cod
+  const sezon = require('./sezon');
+  app.use('/api', sezon.pub); // ce temă de sezon arată paginile (fără cont)
+  app.use('/api/platform', sezon.admin);
   const utilizare = require('./utilizare');
   app.use('/api', utilizare.prof); // timpul activ al profesorilor (doar cât se atinge ecranul)
   app.use('/api/platform', utilizare.admin);

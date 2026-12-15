@@ -18,6 +18,7 @@ import { sedintaElev, sedintaClasa } from './views/sedinta.js';
 import { adeverintaPagina } from './views/adeverinta.js';
 import { licentePagina } from './views/licente.js';
 import { jurnalPagina, utilizareScoala } from './views/utilizare.js';
+import { temePagina } from './views/teme-sezon.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
@@ -38,6 +39,7 @@ const routes = [
   ['/platforma/intrebari-raportate', platform.intrebariRaportate, 'superadmin'],
   ['/platforma/comunitate', platform.comunitateAdmin, 'superadmin'],
   ['/platforma/lansare', platform.lansare, 'superadmin'],
+  ['/platforma/teme', temePagina, 'superadmin'],
   ['/scoala/:orgId', school.dashboard],
   ['/scoala/:orgId/profesori', school.teachers],
   ['/scoala/:orgId/clase', school.classes],
@@ -294,6 +296,7 @@ function layout(main, path, routeOrgId) {
         navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
         badgeRaportari(navLink('/platforma/intrebari-raportate', '🚩', 'Întrebări raportate')),
         navLink('/platforma/comunitate', '🌍', 'Comunitatea învățătorilor'),
+        navLink('/platforma/teme', '🎨', 'Teme de sezon'),
         navLink('/platforma/lansare', '🚀', 'Pregătire lansare'),
       ),
     );
