@@ -434,6 +434,26 @@ function aplicaScris(v = marimeScris()) {
 }
 aplicaScris();
 
+// Scris ușor de citit (dislexie) și contrast mare: ținute minte pe dispozitiv, aplicate și în jocuri (joc.js).
+const OPTIUNI_ACCES = [['je:dislexie', 'scris-dislexie', '🔤', 'Ușor de citit', 'Scris pentru copiii cu dislexie (literele nu se mai confundă)'], ['je:contrast', 'contrast-mare', '🌓', 'Contrast', 'Contrast mare: text negru și margini mai clare (pentru tablele cu imagine slabă)']];
+function aplicaAcces() {
+  for (const [k, cls] of OPTIUNI_ACCES) document.documentElement.classList.toggle(cls, localStorage.getItem(k) === '1');
+}
+aplicaAcces();
+function butoaneAcces() {
+  return OPTIUNI_ACCES.map(([k, , ico, txt, titlu]) => {
+    const b = h('button', { class: 'btn btn-sm buton-acces', title: titlu, 'aria-label': titlu }, h('span', { 'aria-hidden': 'true' }, ico), h('span', { class: 'acces-text' }, txt));
+    const arata = () => {
+      const on = localStorage.getItem(k) === '1';
+      b.classList.toggle('pornit', on);
+      b.setAttribute('aria-pressed', String(on));
+    };
+    b.onclick = () => (localStorage.setItem(k, localStorage.getItem(k) === '1' ? '0' : '1'), aplicaAcces(), arata());
+    arata();
+    return b;
+  });
+}
+
 function baraSus(path) {
   const acasa = path === homePath();
   const procent = h('span', { class: 'scris-procent', title: 'Mărimea scrisului' });
@@ -452,7 +472,8 @@ function baraSus(path) {
       h('span', { class: 'muted small scris-et' }, 'Scrisul:'),
       h('button', { class: 'btn btn-sm', title: 'Scris mai mic', 'aria-label': 'Scris mai mic', onclick: () => schimba(-1) }, 'A−'),
       procent,
-      h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+')));
+      h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+'),
+      butoaneAcces()));
 }
 
 // Butonul de sunete (pornit/oprit), ținut minte pe acest calculator

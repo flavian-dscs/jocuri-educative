@@ -14,6 +14,17 @@
  */
 (function () {
   'use strict';
+  // scrisul ușor de citit și contrastul mare, alese în portal (bara de sus), se aplică și în joc
+  try {
+    const rad = document.documentElement;
+    const disl = localStorage.getItem('je:dislexie') === '1';
+    const contr = localStorage.getItem('je:contrast') === '1';
+    rad.classList.toggle('scris-dislexie', disl);
+    rad.classList.toggle('contrast-mare', contr);
+    if ((disl || contr) && !document.querySelector('link[href="/css/accesibil.css"]')) document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: '/css/accesibil.css' }));
+  } catch {
+    /* fără localStorage: jocul rămâne cu scrisul obișnuit */
+  }
   const Q = window.JOCURI_INTREBARI;
   const MAT = window.JOCURI_MATERII || {};
   const KEY = 'jocuri:setari';
