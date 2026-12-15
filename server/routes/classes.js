@@ -409,6 +409,19 @@ router.post('/sessions/:id/class-reward', (req, res) => {
   res.status(201).json({ results: out });
 });
 
+// ---------- poveștile citite cu clasa: răspunsurile la întrebări (hrănesc și mascota) ----------
+router.post('/classes/:id/poveste', (req, res) => {
+  const cls = getClassOr404(req.params.id);
+  requireClassAccess(req.user, cls);
+  const titlu = str(req.body?.titlu, 'Titlul', { max: 80 });
+  const topic = `Lectură: ${titlu}`;
+  // o singură dată pe zi pentru aceeași poveste (recitirea nu mai adaugă răspunsuri)
+  if (one("SELECT 1 AS x FROM answers WHERE class_id = ? AND topic = ? AND created_at >= date('now')", cls.id, topic)) return res.json({ salvat: false, mascota: require('../mascota').stare(cls.id) });
+  const lista = (Array.isArray(req.body?.raspunsuri) ? req.body.raspunsuri : []).slice(0, 8).map((a) => ({ subject: 'romana', topic, prompt: a?.prompt, answer: a?.answer, correct: a?.correct === true }));
+  answers.salveaza({ orgId: cls.org_id, classId: cls.id }, lista);
+  res.json({ salvat: true, mascota: require('../mascota').stare(cls.id) });
+});
+
 // ---------- mascota clasei ----------
 router.get('/classes/:id/mascota', (req, res) => {
   const cls = getClassOr404(req.params.id);

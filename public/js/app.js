@@ -9,6 +9,7 @@ import * as questions from './views/questions.js';
 import * as raport from './views/raport.js';
 import { unelte } from './views/unelte.js';
 import { mascotaPagina } from './views/mascota.js';
+import { povestiPagina } from './views/povesti.js';
 
 const state = { user: null, orgs: [], orgId: null };
 const root = document.getElementById('app');
@@ -36,6 +37,7 @@ const routes = [
   ['/clasa/:id/raport', raport.raportPage],
   ['/clasa/:id/unelte', unelte],
   ['/clasa/:id/mascota', mascotaPagina],
+  ['/clasa/:id/povesti', povestiPagina],
   ['/elev/:id', classroom.studentPage],
   ['/elev/:id/album', album.albumPage],
   ['/profil', profilePage],

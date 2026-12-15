@@ -560,3 +560,41 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .mascota-dupa.sarbatoare { background: #fff4e0; animation: unelte-sus .5s ease-out; }
 .banner-iarna { display: flex; gap: 14px; align-items: center; background: linear-gradient(90deg, #e0f0ff, #f4f9ff); border: 1px solid #bcdcfb; border-radius: 16px; padding: 12px 16px; margin-bottom: 16px; }
 .banner-iarna .ic { font-size: 2.2rem; }
+
+/* ---------- povești de citit ---------- */
+.pov-pagina-mare:fullscreen { background: var(--bg, #f6f4ef); padding: 20px 28px; overflow: auto; }
+.pov-sub { font-size: 1.15rem; margin: 18px 0 10px; }
+.pov-raft { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.pov-carte { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; background: #fff; border: 2px solid var(--line); border-left: 10px solid #e0a43a; border-radius: 10px 16px 16px 10px; padding: 18px 14px; font: inherit; cursor: pointer; box-shadow: 0 3px 0 rgba(0,0,0,.06); transition: transform .15s; }
+.pov-carte:hover { transform: translateY(-3px) rotate(-1deg); }
+.pov-carte.alta { border-left-color: #9bb7d4; opacity: .85; }
+.pov-carte-ic { font-size: 3.2rem; line-height: 1; }
+.pov-carte b { font-size: 1.1rem; }
+.pov-carte small { color: var(--muted, #777); }
+.pov-carte-deschisa, .pov-intrebari, .pov-final { background: #fffdf6; border: 2px solid #eadfc4; border-radius: 22px; padding: 18px 24px; box-shadow: 0 6px 24px rgba(120,90,30,.08); }
+.pov-bara { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 10px; }
+.pov-titlu { font-size: 1.25rem; flex: 1; }
+.pov-marime { display: flex; gap: 6px; }
+.pov-pagina { display: grid; grid-template-columns: minmax(200px, 38%) 1fr; gap: 26px; align-items: center; min-height: 46vh; }
+.pov-ilustratie { font-size: clamp(3.5rem, 9vw, 7.5rem); line-height: 1.25; text-align: center; background: linear-gradient(#e7f4ff, #f7fbe9); border-radius: 22px; padding: 26px 10px; letter-spacing: .08em; word-break: break-word; }
+.pov-text { line-height: 1.65; font-weight: 600; color: #2b2b2b; }
+.pov-prop { border-radius: 8px; transition: background .2s; }
+.pov-prop.acum { background: #ffe58a; box-shadow: 0 0 0 4px #ffe58a; }
+.pov-puncte { display: flex; gap: 8px; justify-content: center; margin: 14px 0 6px; }
+.pov-puncte span { width: 12px; height: 12px; border-radius: 50%; background: #e3dccb; }
+.pov-puncte span.citit { background: #c9b68a; }
+.pov-puncte span.acum { background: #e0a43a; transform: scale(1.35); }
+.pov-butoane { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
+.pov-intrebare { font-size: 1.7rem; font-weight: 800; margin: 14px 0 20px; display: flex; gap: 12px; align-items: center; }
+.pov-variante { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pov-varianta { display: flex; align-items: center; gap: 14px; text-align: left; font: inherit; font-size: 1.35rem; font-weight: 700; padding: 18px 20px; border-radius: 16px; border: 3px solid var(--line); background: #fff; cursor: pointer; }
+.pov-varianta:hover { border-color: #e0a43a; }
+.pov-varianta.bine { background: #dff6e3; border-color: #3aa55b; }
+.pov-varianta.gresit { background: #fde3e1; border-color: #d9534f; }
+.pov-litera { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: #f3ead4; font-weight: 900; }
+.pov-nota { display: flex; gap: 12px; align-items: center; justify-content: center; flex-wrap: wrap; margin-top: 18px; font-size: 1.2rem; min-height: 46px; }
+.pov-final { text-align: center; padding: 30px; }
+.pov-stele { font-size: 4.5rem; color: #f2b01e; letter-spacing: .1em; }
+.pov-scor { font-size: 1.3rem; }
+.pov-final .mascota-dupa { justify-content: center; margin: 14px auto; }
+@media (max-width: 760px) { .pov-pagina, .pov-variante { grid-template-columns: 1fr; } }
