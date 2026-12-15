@@ -24,6 +24,7 @@ import {
 import { barChart } from '../charts.js';
 import { avatar } from '../avatar.js';
 import { activityTable } from './platform.js';
+import { cardLicentaScoala } from './licente.js';
 
 export const GRADES = [
   [0, 'Clasa pregătitoare'],
@@ -69,8 +70,8 @@ function licenseNotice(info) {
   }
   if (st.status === 'activa') return null;
   const msg = {
-    expira_curand: `Licența școlii expiră în ${st.daysLeft} zile (${fmtDate(st.license?.ends_on)}). Contactează-ne pentru reînnoire.`,
-    expirata: `Licența școlii a expirat la ${fmtDate(st.license?.ends_on)}. Jocurile nu mai pot fi pornite până la reînnoire.`,
+    expira_curand: `Licența școlii expiră în ${st.daysLeft} zile (${fmtDate(st.license?.ends_on)}). Pentru reînnoire scrie-ne la contact@digitalitysmart.ro sau introdu un cod de licență în pagina școlii.`,
+    expirata: `Licența școlii a expirat la ${fmtDate(st.license?.ends_on)}. Jocurile nu mai pot fi pornite până la reînnoire (cod de licență în pagina școlii sau contact@digitalitysmart.ro).`,
     suspendata: 'Licența școlii este suspendată. Jocurile nu pot fi pornite.',
     viitoare: `Licența școlii începe la ${fmtDate(st.license?.starts_on)}.`,
     fara: 'Școala nu are încă o licență. Jocurile nu pot fi pornite.',
@@ -99,6 +100,7 @@ export async function dashboard({ params }) {
       tile('Sesiuni de joc (30 zile)', fmtNum(u.usage.totals.sessions)),
       tile('Dueluri (30 zile)', fmtNum(u.usage.totals.duels)),
     ),
+    info.role === 'director' ? cardLicentaScoala(orgId, { laActivare: () => dispatchEvent(new PopStateEvent('popstate')) }) : null,
     ['director', 'superadmin'].includes(info.role) ? setariScoala(info.org) : null,
     card('Sesiuni de joc pe zile', barChart(u.usage.perDay.map((x) => ({ day: x.day, value: x.sessions })), { label: 'sesiuni de joc' })),
     h(

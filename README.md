@@ -73,7 +73,7 @@ Planul gratuit e potrivit pentru teste: serverul „adoarme” după 15 minute f
 | `DB_FILE` | fișierul bazei de date SQLite | `data/platforma.db` |
 | `ADMIN_EMAIL` / `ADMIN_PASSWORD` | primul administrator al platformei | `admin@jocuri-educative.ro` / generată |
 | `COOKIE_SECURE` | pune `1` când platforma rulează pe HTTPS | — |
-| `SEED_DEMO` | pune `1` ca să se creeze automat școala demo la pornire | — |
+| `SEED_DEMO` | `1` = se creează școala demo la pornire (servere de test); `0` = serverul adevărat: școala demo se șterge dacă a rămas | — |
 | `ANTHROPIC_API_KEY` | cheia Claude (Anthropic) pentru „✨ Generează cu AI”; fără ea butonul nu apare | — |
 | `AI_MODEL` | modelul folosit pentru generare | `claude-opus-5-5` |
 | `AI_LIMITA_ZI` / `AI_LIMITA_ZI_SCOALA` | câte generări pe zi are un profesor / o școală | `30` / `200` |

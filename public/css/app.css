@@ -759,3 +759,13 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .ghid-bula p { margin: 0 0 14px; line-height: 1.5; }
 .ghid-pas { font-size: .8rem; color: var(--muted, #777); font-weight: 700; }
 .ghid-butoane { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+/* Licențe */
+.folosire { min-width: 92px; font-size: .9rem; }
+.folosire-bara { height: 5px; background: var(--line); border-radius: 9px; overflow: hidden; margin-top: 3px; }
+.folosire-bara > div { height: 100%; border-radius: 9px; }
+.licente-filtre { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+.cauta-licente { flex: 1; min-width: 200px; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 9px; font: inherit; }
+.coduri-noi { background: var(--info-bg); border-radius: var(--radius); padding: 12px 16px; font-size: 1.1rem; font-weight: 700; display: grid; gap: 4px; max-height: 300px; overflow: auto; }
+.activeaza-cod { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.activeaza-cod input { padding: 9px 12px; border: 1px solid var(--line-strong); border-radius: 9px; font: inherit; font-weight: 700; }
+.activeaza-cod .form-error { flex-basis: 100%; }

@@ -94,6 +94,9 @@ function createApp() {
   // butonul 🚩 de pe întrebări: oricine poate raporta o întrebare greșită (și fără cont)
   app.post('/api/intrebari/raport', (req, res) => res.json(require('./raport-intrebari').adauga(req.body, { userId: req.user?.id ?? null, ip: req.ip })));
   app.use('/api/auth', require('./routes/auth').router);
+  const licente = require('./licente');
+  app.use('/api/platform', licente.admin); // pachete, coduri de activare, acordare și prelungire de licențe
+  app.use('/api', licente.scoala); // directorul: licența școlii și activarea cu cod
   app.use('/api/platform', require('./routes/platform'));
   app.use('/api/orgs', require('./routes/orgs'));
   app.use('/api/familie', require('./routes/familie').router); // aplicația pentru familii (cont de părinte)
@@ -159,6 +162,10 @@ if (require.main === module) {
   const port = Number(process.env.PORT) || 3000;
   createApp().listen(port, () => console.log(`Platforma rulează la http://localhost:${port}`));
   // rezumatul de seară pentru părinți (aplicația pentru familii): verificăm la fiecare 10 minute
+  // mementouri pe email cu 30 și 7 zile înainte să expire licența unei școli (verificăm de câteva ori pe zi)
+  const memLic = () => require('./licente').mementouri().catch((e) => console.error('Mementouri licențe:', e.message));
+  setTimeout(memLic, 60e3).unref();
+  setInterval(memLic, 6 * 3600e3).unref();
   require('./copii-siguranta').porneste(); // o copie de siguranță a bazei de date în fiecare zi
   const N = require('./notificari');
   setInterval(() => N.rezumatSeara().catch((e) => console.error('Rezumat seara:', e.message)), 10 * 60e3).unref();

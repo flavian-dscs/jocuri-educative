@@ -23,6 +23,7 @@ import {
 import { barChart } from '../charts.js';
 import { numeMaterie } from '../materii-nume.js';
 import { butonRetrage } from './questions.js';
+import { acordaLicenta, actiuniLicenta } from './licente.js';
 
 const ORG_TYPES = [
   ['scoala', 'Școală gimnazială / primară'],
@@ -482,24 +483,12 @@ export async function orgDetail({ params, refresh }) {
     reload();
   };
 
-  const addLicense = () =>
-    formModal({
-      title: 'Licență nouă',
-      fields: licenseFields(d.licenses[0] ? { ...d.licenses[0], starts_on: undefined, ends_on: undefined, notes: '' } : {}),
-      submitLabel: 'Acordă licența',
-      onSubmit: async (v, m) => {
-        await api.post(`/platform/orgs/${o.id}/licenses`, v);
-        m.close();
-        toast('Licența a fost acordată.');
-        reload();
-      },
-    });
+  const addLicense = () => acordaLicenta({ org: o, onDone: reload });
 
   const editLicense = (l) =>
     formModal({
       title: 'Modifică licența',
       fields: [
-        { name: 'status', label: 'Stare', type: 'select', value: l.status, options: [['activa', 'Activă'], ['suspendata', 'Suspendată'], ['anulata', 'Anulată']] },
         ...licenseFields(l),
       ],
       onSubmit: async (v, m) => {
@@ -565,7 +554,7 @@ export async function orgDetail({ params, refresh }) {
           { label: 'Limite', render: (l) => `${fmtNum(l.max_students)} elevi · ${fmtNum(l.max_teachers)} profesori` },
           { label: 'Preț', class: 'num', render: (l) => (l.price != null ? `${fmtNum(l.price)} lei` : '—') },
           { label: 'Stare', render: (l) => licenseBadge(st.license?.id === l.id ? st.status : l.status === 'activa' && l.ends_on < new Date().toISOString().slice(0, 10) ? 'expirata' : l.status === 'activa' && l.starts_on > new Date().toISOString().slice(0, 10) ? 'viitoare' : l.status) },
-          { label: '', render: (l) => h('button', { class: 'btn btn-sm', onclick: () => editLicense(l) }, 'Modifică') },
+          { label: '', render: (l) => actiuniLicenta({ ...l, org_name: o.name, are_urmatoare: d.licenses.some((x) => x.status === 'activa' && x.starts_on > l.starts_on) }, { onEdit: editLicense, onDone: reload }) },
         ],
         d.licenses,
         { empty: 'Școala nu are încă nicio licență.' },
@@ -605,44 +594,6 @@ export async function orgDetail({ params, refresh }) {
     ),
     o.notes ? card('Observații interne', h('p', { style: { whiteSpace: 'pre-wrap' } }, o.notes)) : null,
   );
-}
-
-// ---------- Licențe ----------
-export async function licenses() {
-  const STATES = [
-    ['', 'Toate'],
-    ['activa', 'Active'],
-    ['expira_curand', 'Expiră curând'],
-    ['expirata', 'Expirate'],
-    ['viitoare', 'Programate'],
-    ['suspendata', 'Suspendate'],
-    ['anulata', 'Anulate'],
-  ];
-  const list = h('div');
-  let current = '';
-  const filter = h('div', { class: 'segmented' });
-  const load = async () => {
-    const { licenses } = await api.get(`/platform/licenses${current ? `?state=${current}` : ''}`);
-    filter.replaceChildren(...STATES.map(([v, label]) => h('button', { class: v === current ? 'on' : '', onclick: () => ((current = v), load()) }, label)));
-    const total = licenses.filter((l) => l.price != null && ['activa', 'expira_curand'].includes(l.state)).reduce((s, l) => s + l.price, 0);
-    list.replaceChildren(
-      table(
-        [
-          { label: 'Școala', render: (l) => h('div', {}, link(`/platforma/scoli/${l.org_id}`, l.org_name), h('div', { class: 'muted small' }, l.org_city || '')) },
-          { label: 'Plan', render: (l) => PLAN_LABEL[l.plan] || l.plan },
-          { label: 'Perioadă', render: (l) => h('span', { class: 'nowrap' }, `${fmtDate(l.starts_on)} – ${fmtDate(l.ends_on)}`) },
-          { label: 'Elevi folosiți', class: 'num', render: (l) => `${fmtNum(l.students_used)} / ${fmtNum(l.max_students)}` },
-          { label: 'Preț', class: 'num', render: (l) => (l.price != null ? `${fmtNum(l.price)} lei` : '—') },
-          { label: 'Stare', render: (l) => licenseBadge(l.state) },
-        ],
-        licenses,
-        { empty: 'Nicio licență în această categorie.' },
-      ),
-      total ? h('p', { class: 'muted small', style: { marginTop: '10px' } }, `Valoarea licențelor active afișate: ${fmtNum(total)} lei`) : null,
-    );
-  };
-  await load();
-  return h('div', {}, pageHead('Licențe', { sub: 'Toate licențele acordate școlilor. Pentru o licență nouă, deschide pagina școlii.' }), card(null, h('div', {}, h('div', { style: { marginBottom: '12px' } }, filter), list)));
 }
 
 // ---------- Utilizatori ----------

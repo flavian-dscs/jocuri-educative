@@ -16,6 +16,7 @@ import { aziPagina } from './views/azi.js';
 import { scriemPagina } from './views/scriem.js';
 import { sedintaElev, sedintaClasa } from './views/sedinta.js';
 import { adeverintaPagina } from './views/adeverinta.js';
+import { licentePagina } from './views/licente.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
@@ -28,7 +29,7 @@ const routes = [
   ['/platforma', platform.dashboard, 'superadmin'],
   ['/platforma/scoli', platform.orgs, 'superadmin'],
   ['/platforma/scoli/:id', platform.orgDetail, 'superadmin'],
-  ['/platforma/licente', platform.licenses, 'superadmin'],
+  ['/platforma/licente', licentePagina, 'superadmin'],
   ['/platforma/utilizatori', platform.users, 'superadmin'],
   ['/platforma/jurnal', platform.activity, 'superadmin'],
   ['/platforma/intrebari-raportate', platform.intrebariRaportate, 'superadmin'],
