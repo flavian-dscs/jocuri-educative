@@ -93,8 +93,17 @@ export async function mascotaPagina({ params }) {
   const c = d.class;
   const m = await api.get(`/classes/${c.id}/mascota`);
   if (!m.aleasa) {
-    go(`/clasa/${c.id}`);
-    return h('div');
+    // clasa nu are încă mascotă: o alegem chiar aici (înainte trimiteam la pagina clasei și părea că nu se încarcă nimic)
+    const reia = () => go(`/clasa/${c.id}/mascota`);
+    return h('div', { class: 'mascota-pagina' },
+      pageHead('🐣 Mascota clasei', { crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Mascota' }] }),
+      h('div', { class: 'mascota-scena' },
+        h('div', { class: 'mascota-mare' }, h('div', { class: 'mascota-desen', style: { fontSize: '200px' } }, h('span', { class: 'mascota-corp' }, '🥚'))),
+        h('div', { class: 'mascota-mare-text' },
+          h('h2', {}, `${c.name} nu are încă o mascotă`),
+          h('p', {}, 'Alegeți împreună cu elevii un animăluț. El crește din răspunsurile corecte ale întregii clase (jocuri, teme, provocarea zilei) și primește câte un premiu în fiecare săptămână în care atingeți ținta.'),
+          h('div', { class: 'mascota-specii' }, m.specii.map((sp) => h('button', { type: 'button', class: 'mascota-specie', onclick: () => alegeModal(c, { ...m, specie: sp.id }, reia) }, h('span', {}, sp.icon), sp.nume))),
+          h('button', { class: 'btn btn-accent btn-lg', onclick: () => alegeModal(c, m, reia) }, '🥚 Alegeți mascota'))));
   }
   const etape = h('div', { class: 'mascota-etape' }, m.etape.map((e, i) => h('div', { class: `mascota-etapa ${i < m.etapa ? 'trecuta' : i === m.etapa ? 'acum' : ''}` }, h('span', {}, i <= m.etapa ? e : '❔'), h('small', {}, ['Ou', 'Pui', 'Crește', 'Campion', 'Legendar'][i]))));
   return h('div', { class: 'mascota-pagina' },

@@ -230,7 +230,11 @@ async function render() {
   const r = match(path);
   if (r?.params.orgId) setOrg(Number(r.params.orgId));
   const main = h('main', { class: 'main' });
+  // meniul din stânga rămâne unde l-a lăsat învățătorul (nu sare sus la fiecare apăsare)
+  const meniuVechi = root.querySelector('.sidebar');
+  const derulat = meniuVechi ? meniuVechi.scrollTop : 0;
   root.replaceChildren(layout(main, path, r?.params.orgId ? Number(r.params.orgId) : null));
+  if (derulat) root.querySelector('.sidebar').scrollTop = derulat;
   window.scrollTo(0, 0);
 
   if (!r || (r.need === 'superadmin' && !state.user.is_superadmin)) {
