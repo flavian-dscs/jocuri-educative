@@ -196,11 +196,18 @@
       const L = lista(text);
       const n = L.length * (intrebareB ? 2 : 1);
       return [(rng) => {
+        // uneori: „Se potrivesc?” Da / Nu
+        if (L.length > 2 && rng() < 0.25) {
+          const [a, b] = pick(rng, L);
+          const da = rng() < 0.5;
+          const b2 = da ? b : pick(rng, L.filter((y) => y[1] !== b))[1];
+          return exercitiu(materie, '', `${intrebareA(a)} — „${b2}”. Este corect?`, da ? 'Da' : 'Nu', [da ? 'Nu' : 'Da'], rng, { explicatie: `${a} — ${b}.` });
+        }
         const k = Math.floor(rng() * n);
         const [a, b, e] = L[k % L.length];
         if (k < L.length) return exercitiu(materie, '', intrebareA(a), b, altele(rng, L.filter((x) => x[0] !== a).map((x) => x[1]), b), rng, { visual: e, explicatie: `${a} — ${b}.` });
         return exercitiu(materie, '', intrebareB(b), a, altele(rng, L.filter((x) => x[1] !== b).map((x) => x[0]), a), rng, { visual: e, explicatie: `${b} — ${a}.` });
-      }, n];
+      }, Math.round(n * 1.6)];
     },
     /**
      * Grupe {„eticheta”: „x;y;z”}: din ce grupă face parte, care dintre acestea este din grupă, care nu se potrivește.
@@ -222,7 +229,13 @@
         const trei = shuffle(rng, l2).slice(0, 3);
         return exercitiu('', '', opt.intrebareIntrus || 'Care nu se potrivește cu celelalte?', x, trei, rng, { explicatie: `${trei.join(', ')}: ${g2}. ${x}: ${g}.` });
       });
-      return [(rng) => pick(rng, forme)(rng, pick(rng, toate)), toate.length * forme.length];
+      // „Se potrivește?” Da / Nu
+      if (G.length > 1) forme.push((rng, [x, g]) => {
+        const da = rng() < 0.5;
+        const g2 = da ? g : pick(rng, G.filter((y) => y[0] !== g))[0];
+        return exercitiu('', '', opt.potrivire ? opt.potrivire(x, g2) : `Se potrivește „${x}” cu „${g2}”?`, da ? 'Da' : 'Nu', [da ? 'Nu' : 'Da'], rng, { explicatie: `„${x}”: ${g}.` });
+      });
+      return [(rng) => pick(rng, forme)(rng, pick(rng, toate)), toate.length * (forme.length + 1)];
     },
     /** Afirmații „Adevărat sau fals?”: [[afirmație, true/false, explicație?], …]. */
     adevarat(afirmatii) {

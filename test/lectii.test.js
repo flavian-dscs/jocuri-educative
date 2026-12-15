@@ -111,3 +111,20 @@ test('fiecare materie din jocuri are lecții din programă, la fiecare clasă', 
   const l = L.gaseste('1-engleza-culorile');
   assert.strictEqual(L.exercitiu(l, Math.random).subject, 'engleza');
 });
+
+test('fiecare lecție are destule întrebări diferite (să nu se repete)', () => {
+  const { JOCURI_LECTII: L } = incarca();
+  let s = 12345;
+  const rng = () => { s = (s + 0x6D2B79F5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const putine = [];
+  const peMaterie = {};
+  for (const l of L.lectii) {
+    const diferite = new Set();
+    for (let i = 0; i < 1500; i++) { const e = L.exercitiu(l, rng, false); diferite.add((e.visual || '') + e.prompt + '|' + e.choices[e.correctIndex]); }
+    // în 1500 de încercări vedem cam 90% din întrebări; pragul real este de 100 pe lecție
+    if (diferite.size < 90) putine.push(`${l.id}: ${diferite.size}`);
+    peMaterie[l.subject] = (peMaterie[l.subject] || 0) + diferite.size;
+  }
+  assert.deepStrictEqual(putine, [], 'lecții cu prea puține întrebări');
+  for (const [m, n] of Object.entries(peMaterie)) assert.ok(n >= 1000, `${m}: doar ${n} întrebări`);
+});
