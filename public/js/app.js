@@ -28,6 +28,7 @@ const routes = [
   ['/platforma/utilizatori', platform.users, 'superadmin'],
   ['/platforma/jurnal', platform.activity, 'superadmin'],
   ['/platforma/intrebari-raportate', platform.intrebariRaportate, 'superadmin'],
+  ['/platforma/comunitate', platform.comunitateAdmin, 'superadmin'],
   ['/platforma/lansare', platform.lansare, 'superadmin'],
   ['/scoala/:orgId', school.dashboard],
   ['/scoala/:orgId/profesori', school.teachers],
@@ -239,6 +240,7 @@ function layout(main, path, routeOrgId) {
         navLink('/platforma/utilizatori', '👥', 'Utilizatori'),
         navLink('/platforma/jurnal', '📜', 'Jurnal activitate'),
         badgeRaportari(navLink('/platforma/intrebari-raportate', '🚩', 'Întrebări raportate')),
+        navLink('/platforma/comunitate', '🌍', 'Comunitatea învățătorilor'),
         navLink('/platforma/lansare', '🚀', 'Pregătire lansare'),
       ),
     );

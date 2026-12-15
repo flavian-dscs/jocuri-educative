@@ -111,6 +111,25 @@ test('steluțe, plan, fișă și comunitate', async () => {
     run('UPDATE questions SET org_id = ? WHERE id = ?', org, qid);
     await api('PUT', `/questions/${qid}/impartasita`, { da: false });
     assert.equal((await api('GET', `/comunitate/intrebari?orgId=${org}`)).body.questions.length, 0);
+
+    // retragerea din comunitate: autorul și administratorul da, alt învățător nu
+    await api('PUT', `/questions/${qid}/impartasita`, { da: true });
+    assert.equal((await api('GET', `/comunitate/intrebari?orgId=${org}`)).body.questions[0].poate_retrage, true);
+    const coleg = client();
+    assert.equal((await coleg('POST', '/auth/login', { email: 'invatator1@scoala-demo.ro', password: 'demo1234' })).status, 200);
+    r = await coleg('GET', '/comunitate/intrebari');
+    assert.equal(r.body.questions[0].poate_retrage, false);
+    assert.equal((await coleg('POST', `/comunitate/intrebari/${qid}/retrage`)).status, 403);
+    const admin = client();
+    assert.equal((await admin('POST', '/auth/login', { email: process.env.ADMIN_EMAIL || 'admin@jocuri-educative.ro', password: 'parola-admin' })).status, 200);
+    r = await admin('GET', '/comunitate/intrebari');
+    assert.equal(r.body.questions[0].poate_retrage, true);
+    assert.equal((await admin('POST', `/comunitate/intrebari/${qid}/retrage`)).status, 200);
+    assert.equal((await api('GET', `/comunitate/intrebari?orgId=${org}`)).body.questions.length, 0);
+    assert.equal(one('SELECT active FROM questions WHERE id = ?', qid).active, 1, 'rămâne în școala autorului');
+    await api('PUT', `/questions/${qid}/impartasita`, { da: true });
+    assert.equal((await api('POST', `/comunitate/intrebari/${qid}/retrage`)).status, 200, 'și autorul o poate retrage');
+    assert.equal((await api('POST', `/comunitate/intrebari/${qid}/retrage`)).status, 404, 'deja retrasă');
   } finally {
     server.close();
   }

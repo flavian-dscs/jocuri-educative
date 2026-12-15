@@ -22,6 +22,7 @@ import {
 } from '../ui.js';
 import { barChart } from '../charts.js';
 import { numeMaterie } from '../materii-nume.js';
+import { butonRetrage } from './questions.js';
 
 const ORG_TYPES = [
   ['scoala', 'Școală gimnazială / primară'],
@@ -812,4 +813,35 @@ export async function lansare() {
   }
   await load();
   return h('div', {}, pageHead('Pregătire pentru lansare', { sub: 'Ce mai trebuie verificat înainte ca școlile și familiile să înceapă să folosească platforma' }), cont);
+}
+
+// ---------- Comunitatea învățătorilor: administratorul vede tot ce e împărtășit și poate scoate ce nu e potrivit ----------
+export async function comunitateAdmin() {
+  const lista = h('div', {}, h('p', { class: 'muted' }, 'Se încarcă…'));
+  const total = h('span', { class: 'muted small' });
+  let cauta = '';
+  async function load() {
+    const qs = new URLSearchParams({ ordine: 'noi' });
+    if (cauta) qs.set('q', cauta);
+    const r = await api.get(`/comunitate/intrebari?${qs}`);
+    total.textContent = r.total === 1 ? '1 întrebare împărtășită' : `${r.total} întrebări împărtășite`;
+    lista.replaceChildren(r.questions.length
+      ? h('div', { class: 'rap-lista' }, r.questions.map((q) =>
+          h('div', { class: 'rap-card' },
+            h('div', { class: 'rap-sus' },
+              h('span', { class: 'badge' }, numeMaterie(q.subject) || '—'),
+              h('span', { class: 'muted small' }, `Clasa ${q.grade === 0 ? 'pregătitoare' : q.grade}`),
+              h('span', { class: 'muted small', style: { marginLeft: 'auto' } }, timeAgo(q.shared_at)),
+            ),
+            h('div', { class: 'rap-enunt' }, q.visual ? `${q.visual} ` : '', q.prompt),
+            h('div', { class: 'muted small' }, `Răspuns: ${q.answer}`),
+            h('div', { class: 'muted small' }, `✍️ ${q.autor} · ${q.scoala} · ❤️ ${q.likes}`, q.copii ? ` · luată de ${q.copii} ${q.copii === 1 ? 'dată' : 'ori'}` : ''),
+            h('div', { class: 'actions' }, butonRetrage(q, load)),
+          )))
+      : h('div', { class: 'empty' }, cauta ? 'Nicio întrebare nu se potrivește.' : 'Încă nu a împărtășit nimeni întrebări.'));
+  }
+  load().catch((ex) => lista.replaceChildren(h('div', { class: 'empty' }, ex.message)));
+  return h('div', {},
+    pageHead('🌍 Comunitatea învățătorilor', { sub: 'Întrebările împărtășite între școli. Dacă vezi una nepotrivită sau greșită, o scoți din comunitate; rămâne doar în școala autorului.' }),
+    card(null, h('div', {}, h('div', { class: 'actions', style: { marginBottom: '12px' } }, searchBox('Caută…', (t) => ((cauta = t.trim()), load())), total), lista)));
 }

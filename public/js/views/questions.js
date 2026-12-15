@@ -434,7 +434,7 @@ export async function questionsPage({ params }) {
     if (comFiltru.q) qs.set('q', comFiltru.q);
     try {
       const r = await api.get(`/comunitate/intrebari?${qs}`);
-      comTotal.textContent = `${r.total} întrebări împărtășite de învățători`;
+      comTotal.textContent = r.total === 1 ? '1 întrebare împărtășită de învățători' : `${r.total} întrebări împărtășite de învățători`;
       comLista.replaceChildren(r.questions.length
         ? h('div', { class: 'comunitate-grila' }, r.questions.map(cartonas))
         : h('div', { class: 'empty' }, r.total ? 'Nicio întrebare nu se potrivește cu filtrele.' : 'Încă nu a împărtășit nimeni întrebări. Fii primul: apasă 🌍 lângă o întrebare de-a ta, în fila „Școala mea”.'));
@@ -470,7 +470,7 @@ export async function questionsPage({ params }) {
       raspuns(q),
       h('div', { class: 'comunitate-jos' },
         h('span', { class: 'muted small' }, `✍️ ${q.autor} · ${q.scoala}`, q.copii ? ` · luată de ${q.copii} ${q.copii === 1 ? 'dată' : 'ori'}` : ''),
-        h('span', { class: 'actions' }, inima, ia)));
+        h('span', { class: 'actions' }, inima, ia, q.poate_retrage ? butonRetrage(q, incarcaComunitate) : null)));
   }
   const comFiltre = h('div', { class: 'actions', style: { flexWrap: 'wrap', marginBottom: '12px' } },
     h('select', { style: { width: 'auto' }, onchange: (e) => ((comFiltru.grade = e.target.value), incarcaComunitate()) }, h('option', { value: '' }, 'Toate clasele'), CLASE.map(([v, l]) => h('option', { value: v }, l))),
@@ -506,4 +506,23 @@ export async function questionsPage({ params }) {
     file,
     continut,
   );
+}
+
+/** Butonul „Retrage” din comunitate: pentru autor și pentru administratorul platformei. */
+export function butonRetrage(q, dupa) {
+  return h('button', { class: 'btn btn-sm btn-danger', title: q.a_mea ? 'Retrage întrebarea din comunitate' : 'Scoate întrebarea din comunitate (administrator)', onclick: async () => {
+    const ok = await confirmModal({
+      title: '🚫 Scoți întrebarea din comunitate?',
+      message: q.a_mea ? 'Nu o vor mai vedea învățătorii din alte școli. Rămâne în școala ta și în jocuri. Școlile care au adăugat-o deja o păstrează.' : `„${q.prompt}” nu va mai apărea în comunitate. Rămâne doar în școala autorului; școlile care au adăugat-o deja o păstrează.`,
+      confirmLabel: 'Da, o scot', danger: true,
+    });
+    if (!ok) return;
+    try {
+      await api.post(`/comunitate/intrebari/${q.id}/retrage`);
+      toast('Întrebarea a fost scoasă din comunitate.');
+      dupa();
+    } catch (ex) {
+      toast(ex.message, 'error');
+    }
+  } }, '🚫 Retrage');
 }

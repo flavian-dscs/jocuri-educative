@@ -157,7 +157,7 @@ router.get('/comunitate/intrebari', (req, res) => {
     req.user.id, orgId || 0, ...args,
   ).map((r) => {
     const { autor, created_by, ...rest } = rowOut(r);
-    return { ...rest, autor: autorScurt(autor), a_mea: created_by === req.user.id, din_scoala_mea: r.org_id === orgId, imi_place: !!r.imi_place, copiata: !!r.copiata };
+    return { ...rest, autor: autorScurt(autor), a_mea: created_by === req.user.id, poate_retrage: created_by === req.user.id || !!req.user.is_superadmin, din_scoala_mea: r.org_id === orgId, imi_place: !!r.imi_place, copiata: !!r.copiata };
   });
   res.json({ questions: rows, total: one('SELECT COUNT(*) AS n FROM questions WHERE active = 1 AND shared_at IS NOT NULL').n });
 });
@@ -167,6 +167,16 @@ function intrebareImpartasita(id) {
   if (!q) throw new HttpError(404, 'Întrebarea nu mai este împărtășită.');
   return q;
 }
+
+/** Scoate întrebarea din comunitate: o poate face autorul sau un administrator al platformei. Rămâne în școala autorului. */
+router.post('/comunitate/intrebari/:id/retrage', (req, res) => {
+  const q = intrebareImpartasita(req.params.id);
+  const autor = q.created_by === req.user.id;
+  if (!autor && !req.user.is_superadmin) throw new HttpError(403, 'Doar cine a scris întrebarea sau un administrator o poate retrage.');
+  run('UPDATE questions SET shared_at = NULL WHERE id = ?', q.id);
+  log(req.user.id, q.org_id, autor ? 'întrebare retrasă din comunitate' : 'întrebare scoasă din comunitate de administrator', { materie: SUBJECTS[q.subject], clasa: q.grade, motiv: autor ? undefined : String(req.body?.motiv || '').slice(0, 200) || undefined });
+  res.json({ ok: true });
+});
 
 router.post('/comunitate/intrebari/:id/inima', (req, res) => {
   const q = intrebareImpartasita(req.params.id);
