@@ -15,8 +15,45 @@ const LAST = ['Popescu', 'Ionescu', 'Popa', 'Dumitru', 'Stan', 'Stoica', 'Gheorg
 const pick = (a) => a[Math.floor(Math.random() * a.length)];
 
 /** Creează școala demo, dacă nu există deja. Returnează true dacă a creat-o acum. */
+// Câte un învățător pentru fiecare clasă de la pregătitoare la a IV-a, ca să se poată încerca întrebările fiecărei clase.
+// (Clasa a II-a A o are deja pe Carmen Dobre, invatatoare@scoala-demo.ro.)
+const INVATATORI = [
+  [0, 'A', 'Ioana Marin', 'invatator0@scoala-demo.ro'],
+  [1, 'A', 'Ana Popa', 'invatator1@scoala-demo.ro'],
+  [3, 'B', 'Dan Stoica', 'invatator3@scoala-demo.ro'],
+  [4, 'A', 'Laura Ene', 'invatator4@scoala-demo.ro'],
+];
+
+/** Adaugă în școala demo (și într-una creată mai demult) învățătorii și clasele care lipsesc. */
+function completeazaDemo() {
+  const org = one('SELECT id FROM organizations WHERE name = ?', DEMO_NAME)?.id;
+  if (!org) return;
+  const year = currentSchoolYear();
+  tx(() => {
+    for (const [grade, letter, name, email] of INVATATORI) {
+      if (one('SELECT 1 AS x FROM users WHERE email = ?', email)) continue;
+      const uid = Number(run('INSERT INTO users (email, name, password_hash, must_change_password) VALUES (?, ?, ?, 0)', email, name, hashPassword(PASSWORD)).lastInsertRowid);
+      run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'profesor')", org, uid);
+      let cls = one('SELECT id FROM classes WHERE org_id = ? AND grade = ? AND homeroom_user_id IS NULL ORDER BY id LIMIT 1', org, grade)?.id;
+      if (cls) run('UPDATE classes SET homeroom_user_id = ? WHERE id = ?', uid, cls);
+      else cls = Number(run('INSERT INTO classes (org_id, grade, letter, school_year, homeroom_user_id) VALUES (?, ?, ?, ?, ?)', org, grade, letter, year, uid).lastInsertRowid);
+      if (!one('SELECT 1 AS x FROM students WHERE class_id = ? AND active = 1', cls)) {
+        for (let i = 0; i < 12; i++) {
+          const g = i % 2 ? 'M' : 'F';
+          const first = pick(g === 'F' ? FIRST_F : FIRST_M);
+          const last = pick(LAST);
+          run('INSERT INTO students (org_id, class_id, first_name, last_name, gender, username, created_by) VALUES (?, ?, ?, ?, ?, ?, ?)', org, cls, first, last, g, makeStudentUsername(first, last), uid);
+        }
+      }
+    }
+  });
+}
+
 function seedDemo() {
-  if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) return false;
+  if (one('SELECT 1 AS x FROM organizations WHERE name = ?', DEMO_NAME)) {
+    completeazaDemo();
+    return false;
+  }
   tx(() => {
   const org = Number(
     run(
@@ -116,6 +153,7 @@ function seedDemo() {
     }
   }
   });
+  completeazaDemo();
   printAccounts();
   return true;
 }
@@ -123,7 +161,11 @@ function seedDemo() {
 function printAccounts() {
   console.log('\nȘcoala demo a fost creată. Conturi (parola pentru toate: %s):', PASSWORD);
 console.log('  director@scoala-demo.ro    – director');
+console.log('  invatator0@scoala-demo.ro   – învățătoare la Clasa pregătitoare A');
+console.log('  invatator1@scoala-demo.ro   – învățătoare la Clasa I A');
 console.log('  invatatoare@scoala-demo.ro – învățătoare la Clasa a II-a A');
+console.log('  invatator3@scoala-demo.ro   – învățător la Clasa a III-a B');
+console.log('  invatator4@scoala-demo.ro   – învățătoare la Clasa a IV-a A');
 console.log('  diriginte@scoala-demo.ro   – diriginte la Clasa a VI-a B');
 console.log('  profesor@scoala-demo.ro    – profesor la a II-a A și a VI-a B\n');
 }

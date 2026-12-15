@@ -46,6 +46,7 @@ const routes = [
   ['/clasa/:id/stele', stelePagina],
   ['/clasa/:id/azi', aziPagina],
   ['/clasa/:id/scriem', scriemPagina],
+  ...['recapitulare', 'teme', 'fise', 'bilet', 'provocarea-zilei', 'harta', 'diplome', 'parinti'].map((k) => [`/clasa/:id/${k}`, classroom.sectiuneClasa(k)]),
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
   ['/elev/:id', classroom.studentPage],
@@ -281,6 +282,8 @@ function layout(main, path, routeOrgId) {
     );
   }
 
+  if (orgId && org) sections.push(meniuClasa(orgId, path, navLink));
+
   const sidebar = h(
     'aside',
     { class: 'sidebar' },
@@ -302,7 +305,114 @@ function layout(main, path, routeOrgId) {
   );
   sidebar.addEventListener('click', (e) => e.target.closest('a') && sidebar.classList.remove('open'));
   const toggle = h('button', { class: 'btn menu-toggle', onclick: () => sidebar.classList.toggle('open') }, '☰ Meniu');
-  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', {}, h('div', { class: 'topbar-mobile' }, toggle), main));
+  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle), baraSus(path), main));
+}
+
+// ---------- „Clasa mea” în meniul din stânga ----------
+// Clasa curentă: cea din adresă (/clasa/7/…) sau ultima deschisă; lista vine din „clasele mele” (o dată pe școală).
+let claseCache = { orgId: null, clase: null };
+function clasaDinAdresa(path) {
+  const m = path.match(/^\/clasa\/(\d+)/);
+  return m ? Number(m[1]) : null;
+}
+function meniuClasa(orgId, path, navLink) {
+  const din = clasaDinAdresa(path);
+  if (din) localStorage.setItem(`je:clasa:${orgId}`, String(din));
+  const nav = h('nav', { class: 'nav-section nav-clasa' });
+  const umple = (clase) => {
+    const salvata = Number(localStorage.getItem(`je:clasa:${orgId}`));
+    const id = din || (clase.some((c) => c.id === salvata) ? salvata : clase.find((c) => c.homeroom_user_id === state.user.id)?.id || clase[0]?.id);
+    if (!id) return nav.remove();
+    const c = clase.find((x) => x.id === id);
+    const b = `/clasa/${id}`;
+    const titlu = (t) => h('div', { class: 'nav-sub' }, t);
+    nav.replaceChildren(...[
+      h('div', { class: 'nav-title' }, 'Clasa mea'),
+      clase.length > 1
+        ? h('select', { class: 'org-switch', onchange: (e) => navigate(`/clasa/${e.target.value}`) },
+            [...(c ? [] : [h('option', { value: id, selected: true }, 'Clasa deschisă')]), ...clase.map((x) => h('option', { value: x.id, selected: x.id === id }, x.name))])
+        : null,
+      navLink(b, '🏫', c && clase.length === 1 ? c.name : 'Pagina clasei', true),
+      titlu('Pe tablă'),
+      navLink(`${b}/azi`, '📋', 'Ce facem azi'),
+      navLink(`${b}/stele`, '⭐', 'Steluțele clasei'),
+      navLink(`${b}/povesti`, '📚', 'Povești de citit'),
+      navLink(`${b}/scriem`, '✍️', 'Scriem literele'),
+      navLink(`${b}/unelte`, '🧰', 'Unelte pentru tablă'),
+      navLink(`${b}/mascota`, '🐣', 'Mascota clasei'),
+      titlu('Lecții și teme'),
+      navLink(`${b}/recapitulare`, '🔁', 'Recapitularea de azi'),
+      navLink(`${b}/teme`, '📝', 'Teme pentru acasă'),
+      navLink(`${b}/fise`, '📄', 'Fișe de lucru'),
+      navLink(`${b}/bilet`, '🎟️', 'Bilet de ieșire'),
+      navLink(`${b}/provocarea-zilei`, '🔥', 'Provocarea zilei'),
+      navLink(`${b}/harta`, '🗺️', 'Harta clasei'),
+      navLink(`${b}/diplome`, '🏆', 'Diplome'),
+      titlu('Rapoarte și părinți'),
+      navLink(`${b}/raport`, '📊', 'Ce le e greu'),
+      navLink(`${b}/parinti`, '📬', 'Raport pentru părinți'),
+      navLink(`${b}/sedinta`, '🗂️', 'Fișe pentru ședință'),
+    ].filter(Boolean));
+  };
+  if (claseCache.orgId === orgId && claseCache.clase) umple(claseCache.clase);
+  else
+    api.get(`/orgs/${orgId}/classes?mine=1`).then(({ classes }) => {
+      claseCache = { orgId, clase: classes };
+      umple(classes);
+    }).catch(() => (din ? umple([]) : nav.remove()));
+  return nav;
+}
+
+// ---------- bara de sus: Înapoi și mărimea scrisului ----------
+// Fiecare pagină deschisă în aplicație ține minte cât de „adânc” suntem, ca „Înapoi” să nu iasă din aplicație.
+const pushOriginal = history.pushState.bind(history);
+const replaceOriginal = history.replaceState.bind(history);
+history.pushState = (st, t, url) => pushOriginal({ ...(st || {}), adancime: (history.state?.adancime || 0) + 1 }, t, url);
+history.replaceState = (st, t, url) => replaceOriginal({ ...(st || {}), adancime: history.state?.adancime || 0 }, t, url);
+
+/** Unde duce „Înapoi” când nu avem istoric: pagina „părinte” (de ex. de la /clasa/3/teme la /clasa/3). */
+function parinte(path) {
+  const p = path.replace(/\/$/, '').split('/');
+  while (p.length > 1) {
+    p.pop();
+    const cand = p.join('/') || '/';
+    if (match(cand)) return cand;
+  }
+  return homePath();
+}
+function inapoi(path) {
+  if ((history.state?.adancime || 0) > 0) history.back();
+  else navigate(parinte(path));
+}
+
+const MARIMI = [0.8, 0.9, 1, 1.1, 1.25, 1.4];
+const marimeScris = () => {
+  const v = Number(localStorage.getItem('je:scris'));
+  return MARIMI.includes(v) ? v : 1;
+};
+function aplicaScris(v = marimeScris()) {
+  document.documentElement.style.fontSize = v === 1 ? '' : `${15 * v}px`;
+}
+aplicaScris();
+
+function baraSus(path) {
+  const acasa = path === homePath();
+  const procent = h('span', { class: 'scris-procent', title: 'Mărimea scrisului' });
+  const arata = () => (procent.textContent = `${Math.round(marimeScris() * 100)}%`);
+  const schimba = (pas) => {
+    const i = Math.max(0, Math.min(MARIMI.length - 1, MARIMI.indexOf(marimeScris()) + pas));
+    localStorage.setItem('je:scris', String(MARIMI[i]));
+    aplicaScris();
+    arata();
+  };
+  arata();
+  return h('div', { class: 'bara-sus' },
+    acasa ? h('span') : h('button', { class: 'btn btn-sm bara-inapoi', title: 'Înapoi la pagina de dinainte', onclick: () => inapoi(path) }, '← Înapoi'),
+    h('div', { class: 'scris' },
+      h('span', { class: 'muted small scris-et' }, 'Scrisul:'),
+      h('button', { class: 'btn btn-sm', title: 'Scris mai mic', 'aria-label': 'Scris mai mic', onclick: () => schimba(-1) }, 'A−'),
+      procent,
+      h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+')));
 }
 
 // Butonul de sunete (pornit/oprit), ținut minte pe acest calculator

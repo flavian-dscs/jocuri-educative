@@ -5,7 +5,7 @@ const OPERATOR = {
   cui: 'RO45671871',
   regcom: 'J2022003147409 (anterior J40/3147/2022)',
   adresa: 'Aleea Blăjel, nr. 9B, etaj 5, ap. 34, Sector 3, București, cod poștal 031491, România',
-  email: 'flavian.popescu@digitalitysmart.ro',
+  email: 'contact@digitalitysmart.ro',
   telefon: '+40 748 089 687',
   site: 'https://www.digitalitysmart.ro',
   actualizat: '15 decembrie 2026',

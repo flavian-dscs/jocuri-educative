@@ -722,3 +722,19 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .tabla-dala:hover { transform: translateY(-2px); border-color: #2a6fdb; }
 .tabla-dala span:first-child { font-size: 2.2rem; line-height: 1.1; }
 .tabla-dala small { font-weight: 500; color: var(--muted, #777); }
+
+/* ---------- meniul „Clasa mea”, bara de sus (Înapoi, mărimea scrisului) ---------- */
+.sidebar { overflow-y: auto; }
+.nav-sub { font-size: .68rem; color: #7d8aab; padding: 8px 10px 2px; font-weight: 700; }
+.nav-clasa .nav-link { padding-top: 6px; padding-bottom: 6px; }
+.coloana-main { min-width: 0; }
+.bara-sus { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 32px 0; }
+.bara-sus .scris { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+.scris-procent { min-width: 3.2em; text-align: center; font-weight: 800; font-size: .9rem; }
+.bara-inapoi { font-weight: 800; }
+.main { padding-top: 14px; }
+.indiciu-meniu { margin: 4px 0 14px; }
+.sectiune-clasa > .card > .card-head h2 { display: none; }
+.sectiune-clasa > .card > .card-head { justify-content: flex-end; }
+@media (max-width: 900px) { .bara-sus { padding: 10px 14px 0; } .scris-et { display: none; } .meniu-mic .nav-sub { display: none; } }
+.meniu-mic .nav-sub { display: none; }

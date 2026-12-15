@@ -30,7 +30,7 @@ import { ziCard } from './zi.js';
 import { saptamanaCard } from './saptamana.js';
 import { diplomaCard } from './diplome.js';
 import { hartaCard } from './harta.js';
-import { mascotaCard, dupaJoc as mascotaDupaJoc } from './mascota.js';
+import { dupaJoc as mascotaDupaJoc } from './mascota.js';
 import { postSauAsteapta, trimite as trimiteAsteptate, asteapta, pune } from '../outbox.js';
 
 function go(path) {
@@ -205,29 +205,7 @@ export async function classPage({ params, refresh }) {
       h('div', { class: 'actions' }, playButtons, !licenseOk ? h('span', { class: 'badge bad' }, 'Licența școlii nu este activă') : null),
     ),
     bannerIarna(),
-    card(
-      '🧑‍🏫 Pe tablă cu clasa',
-      h('div', { class: 'tabla-grila' },
-        [
-          ['📋', 'Ce facem azi', 'planul zilei', 'azi'],
-          ['⭐', 'Steluțele clasei', 'purtare, ajutor, curaj', 'stele'],
-          ['📚', 'Povești', 'citim și răspundem', 'povesti'],
-          ['✍️', 'Scriem', 'litere și cifre', 'scriem'],
-          ['🧰', 'Unelte', 'roata, cronometru, liniște', 'unelte'],
-          ['🐣', 'Mascota clasei', 'crește din răspunsuri', 'mascota'],
-          ['🗂️', 'Fișe pentru ședință', 'de tipărit, pentru părinți', 'sedinta'],
-        ].map(([ic, t, sub, cale]) => h('button', { class: 'tabla-dala', onclick: () => go(`/clasa/${c.id}/${cale}`) }, h('span', {}, ic), t, h('small', {}, sub))),
-      ),
-    ),
-    mascotaCard(c),
-    recapCard(c, licenseOk),
-    biletCard(c, licenseOk),
-    fisaCard(c, licenseOk),
-    temeCard(c, licenseOk),
-    ziCard(c, licenseOk),
-    saptamanaCard(c),
-    hartaCard(c),
-    diplomaCard(c),
+    h('p', { class: 'muted small indiciu-meniu' }, '👈 Temele, fișele, poveștile, steluțele, mascota și celelalte sunt în meniul din stânga, la „Clasa mea”.'),
     card(
       `Elevii clasei (${d.students.length})`,
       d.students.length
@@ -308,6 +286,27 @@ export async function classPage({ params, refresh }) {
     ),
   );
 }
+
+// ---------- O secțiune a clasei pe pagina ei (deschisă din meniul „Clasa mea”) ----------
+const SECTIUNI = {
+  recapitulare: ['🔁 Recapitularea de azi', recapCard],
+  teme: ['📝 Teme pentru acasă', temeCard],
+  fise: ['📄 Fișe de lucru', fisaCard],
+  bilet: ['🎟️ Bilet de ieșire', biletCard],
+  'provocarea-zilei': ['🔥 Provocarea zilei', ziCard],
+  harta: ['🗺️ Harta clasei', hartaCard],
+  diplome: ['🏆 Diplome', diplomaCard],
+  parinti: ['📬 Raportul pentru părinți', saptamanaCard],
+};
+export const sectiuneClasa = (cheie) => async ({ params }) => {
+  const d = await api.get(`/classes/${params.id}`);
+  const c = d.class;
+  const licenseOk = ['activa', 'expira_curand'].includes(d.license.status);
+  const [titlu, fn] = SECTIUNI[cheie];
+  return h('div', { class: 'sectiune-clasa' },
+    pageHead(titlu, { crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: titlu.replace(/^\S+\s/, '') }] }),
+    fn(c, licenseOk) || h('div', { class: 'empty' }, 'Nimic de arătat aici deocamdată.'));
+};
 
 // ---------- Profilul elevului ----------
 /** Ce îi e greu elevului și ce știe bine (din răspunsurile din jocuri și teme, ultimele 60 de zile). */
