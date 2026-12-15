@@ -3,10 +3,12 @@ services:
   - type: web
     name: jocuri-educative
     runtime: node
-    # Înainte de lansare: în Render treci serviciul pe planul Starter și adaugă un disc (Disks → Add disk,
-    # Mount path /var/data, 1 GB), apoi pune DB_FILE = /var/data/platforma.db. Pe planul gratuit datele se pierd
-    # la fiecare publicare. (Nu schimbăm planul de aici, ca să nu pornească o plată fără să știi.)
-    plan: free
+    # Lansare: plan plătit (Starter) cu disc, ca datele școlilor să rămână între publicări.
+    plan: starter
+    disk:
+      name: date
+      mountPath: /var/data
+      sizeGB: 1
     branch: platforma
     buildCommand: npm ci
     startCommand: npm start
@@ -16,9 +18,12 @@ services:
         value: "22"
       - key: COOKIE_SECURE
         value: "1"
-      # creează automat „Școala Gimnazială Demo” pentru teste (pune 0 ca să nu mai fie creată)
+      # baza de date stă pe disc, nu se pierde la publicări
+      - key: DB_FILE
+        value: /var/data/platforma.db
+      # 0 = fără „Școala Gimnazială Demo” (pune 1 doar pe un server de test)
       - key: SEED_DEMO
-        value: "1"
+        value: "0"
       # contul tău de administrator al platformei: Render te întreabă de ele la creare
       - key: ADMIN_EMAIL
         sync: false
