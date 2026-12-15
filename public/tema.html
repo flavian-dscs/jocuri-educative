@@ -180,6 +180,12 @@
     }
     el = window.Joc.el;
     trimitePeCeleNetrimise();
+    // tema: aceleași întrebări pentru toți (învățătorul le vede și le poate schimba); prima pagină le fixează
+    if (t.kind === 'tema' && !d.fixed && !t.closed) {
+      try {
+        d.fixed = await fixeaza(d);
+      } catch {}
+    }
     if (t.kind === 'zi') return d.zi.personal ? startZi(d, d.students[0]) : alegeNume(d);
     if (t.kind === 'fisa') {
       try {
@@ -369,7 +375,15 @@
     const Q = window.JOCURI_INTREBARI;
     const t = d.homework;
     const gen = Q.pentru(t.grade, Q.disponibile(t.grade).filter((m) => !t.subjects.length || t.subjects.includes(m) || t.lessons.length));
-    const lista = Array.from({ length: t.count }, () => gen.next());
+    const fixe = t.kind === 'tema' && Array.isArray(d.fixed) && d.fixed.length ? d.fixed : null;
+    const lista = fixe
+      ? fixe.map((q) => {
+          const x = J.reia(q);
+          delete x.revine;
+          return x;
+        })
+      : Array.from({ length: t.count }, () => gen.next());
+    const N = lista.length;
     // provocarea zilei: greșelile elevului revin (pe locurile 2 și 4)
     (zi?.greseli || []).slice(0, 2).forEach((g, k) => {
       lista[1 + 2 * k] = J.reia(g); // apare cu „🔁 Revine o întrebare greșită”
@@ -381,21 +395,21 @@
     app.replaceChildren(bara(d, elev), e('main', { class: 'tema' }, card(progres, zona)));
 
     function deseneazaProgres() {
-      progres.replaceChildren(e('span', {}, `Întrebarea ${Math.min(i + 1, t.count)} din ${t.count}`), e('div', { class: 'bara-p' }, e('i', { style: { width: `${(100 * i) / t.count}%` } })), e('span', {}, `⭐ ${raspunsuri.filter((r) => r.correct).length}`));
+      progres.replaceChildren(e('span', {}, `Întrebarea ${Math.min(i + 1, N)} din ${N}`), e('div', { class: 'bara-p' }, e('i', { style: { width: `${(100 * i) / N}%` } })), e('span', {}, `⭐ ${raspunsuri.filter((r) => r.correct).length}`));
     }
     function urmatoarea() {
       deseneazaProgres();
-      if (i >= t.count) return gata();
+      if (i >= N) return gata();
       const ex = lista[i];
       let btn;
       const nod = J.raspunsuri(ex, {
         taste: ['1', '2', '3', '4'],
-        onRaspuns(corect) {
-          raspunsuri.push(J.inregistrare(ex, corect));
+        onRaspuns(corect, ales) {
+          raspunsuri.push({ ...J.inregistrare(ex, corect), ales: ex.choices?.[ales] ?? null });
           corect ? J.sunet.ok() : J.sunet.gresit();
           i++;
           deseneazaProgres();
-          btn = e('button', { class: 'btn-mare urmatoarea', onclick: urmatoarea }, i >= t.count ? 'Gata! ✔' : 'Următoarea ▶');
+          btn = e('button', { class: 'btn-mare urmatoarea', onclick: urmatoarea }, i >= N ? 'Gata! ✔' : 'Următoarea ▶');
           zona.append(btn);
           btn.focus();
         },
@@ -544,17 +558,21 @@
     const J = window.Joc;
     let i = 0;
     let bune = 0;
+    const reparate = [];
     const zona = e('div', { class: 'zona-tema' });
     app.replaceChildren(bara(d, elev), e('main', { class: 'tema' }, card(e('div', { class: 'exersare' }, '🔁 A doua șansă (nu se mai notează)'), zona)));
     function urm() {
       if (i >= gresite.length) {
+        // învățătorul vede și a doua șansă (ex. „8/10 prima dată, apoi 2/2”)
+        if (elev && d.homework.kind === 'tema' && !d.homework.closed) cere(`/api/tema/${encodeURIComponent(d.homework.code)}/reparare`, { student_id: elev.id, answers: reparate }).catch(() => {});
         return zona.replaceChildren(e('h1', {}, bune === gresite.length ? '🎉 Le-ai reparat pe toate!' : `Ai reparat ${bune} din ${gresite.length}.`), e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => inapoi(d, elev) }, 'Gata')));
       }
       const ex = J.reia(gresite[i]);
       delete ex.revine;
       const nod = J.raspunsuri(ex, {
         taste: ['1', '2', '3', '4'],
-        onRaspuns(corect) {
+        onRaspuns(corect, ales) {
+          reparate.push({ ...J.inregistrare(ex, corect), ales: ex.choices?.[ales] ?? null });
           if (corect) bune++;
           corect ? J.sunet.ok() : J.sunet.gresit();
           i++;

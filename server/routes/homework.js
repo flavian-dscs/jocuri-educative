@@ -40,6 +40,14 @@ const json = (v, implicit) => {
   }
 };
 
+/** Detaliile unei încercări: întrebarea, ce a ales elevul, răspunsul corect (pentru învățător). */
+const txt = (v, max) => (v == null ? '' : String(v)).replace(/\s+/g, ' ').trim().slice(0, max);
+function detaliiIncercare(lista) {
+  return JSON.stringify((Array.isArray(lista) ? lista : []).slice(0, 40).filter((a) => a && typeof a === 'object' && a.prompt).map((a) => ({ p: txt(a.prompt, 300), a: txt(a.answer, 160), ales: a.ales == null ? null : txt(a.ales, 160), ok: a.correct === true || a.correct === 1 })));
+}
+const salveazaIncercare = (h, s, kind, correct, total, lista) =>
+  run('INSERT INTO homework_attempts (homework_id, student_id, kind, correct, total, details) VALUES (?, ?, ?, ?, ?, ?)', h.id, s.id, kind, correct, total, detaliiIncercare(lista));
+
 /** XP și bănuți pentru tema făcută (doar prima dată). */
 function recompensaTema(correct) {
   const c = Math.max(0, Math.min(30, Number(correct) || 0));
@@ -99,7 +107,32 @@ prof.get('/classes/:id/homework', (req, res) => {
      FROM homework h LEFT JOIN users u ON u.id = h.created_by WHERE h.class_id = ? AND h.kind = 'tema' ORDER BY h.id DESC LIMIT 50`,
     cls.id,
   ).map((h) => ({ ...temaOut(h), author: h.author, done: h.done, procent: h.procent ?? null }));
-  res.json({ homework: rows, students: elevi });
+  // noutăți: cine a refăcut tema sau a reparat greșelile în ultimele 7 zile (ex. „8/10 prima dată, apoi 2/2”)
+  const noutati = all(
+    `SELECT a.homework_id, a.student_id, h.title, s.first_name, s.last_name, MAX(a.created_at) AS cand,
+       json_group_array(json_object('kind', a.kind, 'correct', a.correct, 'total', a.total)) AS lista
+     FROM homework_attempts a JOIN homework h ON h.id = a.homework_id JOIN students s ON s.id = a.student_id AND s.active = 1
+     WHERE h.class_id = ? AND h.kind = 'tema'
+     GROUP BY a.homework_id, a.student_id HAVING COUNT(*) >= 2 AND MAX(a.created_at) >= datetime('now', '-7 days')
+     ORDER BY cand DESC LIMIT 12`,
+    cls.id,
+  ).map((r) => ({ homework_id: r.homework_id, student_id: r.student_id, title: r.title, name: `${r.first_name} ${r.last_name}`.trim(), cand: r.cand, incercari: json(r.lista, []) }));
+  res.json({ homework: rows, students: elevi, noutati });
+});
+
+/** Învățătorul vede, schimbă, adaugă sau șterge întrebările temei. */
+prof.put('/homework/:id/intrebari', (req, res) => {
+  const h = getTema(req.params.id);
+  const cls = getClassOr404(h.class_id);
+  requireClassAccess(req.user, cls);
+  if (h.kind !== 'tema') throw new HttpError(400, 'Doar întrebările temelor se pot schimba aici.');
+  const lista = (Array.isArray(req.body?.questions) ? req.body.questions : []).map((q) => answers.exercitiu({ ...q, potrivire: undefined }));
+  if (lista.some((x) => !x)) throw new HttpError(400, 'O întrebare nu este completă: are nevoie de enunț, răspunsul corect și cel puțin o variantă greșită.');
+  if (lista.length < 1 || lista.length > 30) throw new HttpError(400, 'Tema trebuie să aibă între 1 și 30 de întrebări.');
+  const out = lista.map((x) => JSON.parse(x));
+  run('UPDATE homework SET fixed = ?, count = ? WHERE id = ?', JSON.stringify(out), out.length, h.id);
+  log(req.user.id, cls.org_id, 'temă modificată', { tema: h.title, intrebari: out.length });
+  res.json({ questions: out });
 });
 
 prof.post('/classes/:id/homework', (req, res) => {
@@ -192,7 +225,8 @@ prof.get('/homework/:id', (req, res) => {
       return elevi.map((s) => ({ ...s, result: out(rez.get(s.id)), varianta: v.get(s.id) }));
     })(),
     grele,
-    questions: h.kind === 'bilet' || h.kind === 'fisa' ? json(h.fixed, null) : undefined,
+    questions: json(h.fixed, null) ?? undefined,
+    incercari: all('SELECT id, student_id, kind, correct, total, details, created_at FROM homework_attempts WHERE homework_id = ? ORDER BY id', h.id).map((a) => ({ ...a, details: json(a.details, []) })),
   });
 });
 
@@ -497,7 +531,7 @@ pub.get('/tema/:code', (req, res) => {
   res.json({
     homework: { code: t.code, title: t.title, grade: t.grade, lessons: t.lessons, subjects: t.subjects, level: t.level, count: t.count, due_on: t.due_on, closed: t.closed || !licentaOk(h.org_id), kind: t.kind, show_answers: t.show_answers, feedback: t.feedback, options: t.options },
     class: { name: className(cls), school: one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name },
-    fixed: t.kind === 'bilet' || t.kind === 'fisa' ? json(h.fixed, null) : null,
+    fixed: t.kind === 'bilet' || t.kind === 'fisa' || t.kind === 'tema' ? json(h.fixed, null) : null,
     students: pentru.map((s) => ({ id: s.id, name: nume.get(s.id), varianta: varianta.get(s.id), gender: s.gender, level: progress(s.xp).level, done: facut.has(s.id) })),
     questions: prof,
   });
@@ -525,11 +559,11 @@ pub.post('/tema/:code/intrebari', (req, res) => {
     run('UPDATE homework SET fixed = ? WHERE id = ? AND fixed IS NULL', JSON.stringify(out), h.id);
     return res.json({ fixed: JSON.parse(one('SELECT fixed FROM homework WHERE id = ?', h.id).fixed) });
   }
-  if (h.kind !== 'bilet') throw new HttpError(400, 'Doar biletele de ieșire au întrebări fixe.');
+  if (h.kind !== 'bilet' && h.kind !== 'tema') throw new HttpError(400, 'Această temă nu are întrebări fixe.');
   if (h.fixed) return res.json({ fixed: JSON.parse(h.fixed) });
   const lista = (Array.isArray(req.body?.questions) ? req.body.questions : []).map((q) => answers.exercitiu({ ...q, potrivire: undefined })).filter(Boolean).map((x) => JSON.parse(x));
   if (lista.length !== h.count) throw new HttpError(400, 'Întrebările biletului nu sunt valide.');
-  if (temaOut(h).options.recap) puneGreseli(h, lista);
+  if (h.kind === 'bilet' && temaOut(h).options.recap) puneGreseli(h, lista);
   run('UPDATE homework SET fixed = ? WHERE id = ? AND fixed IS NULL', JSON.stringify(lista), h.id);
   res.json({ fixed: JSON.parse(one('SELECT fixed FROM homework WHERE id = ?', h.id).fixed) });
 });
@@ -599,6 +633,7 @@ pub.post('/tema/:code/trimite', (req, res) => {
   const reward = prima ? recompensaTema(correct) : { xp: 0, coins: 0 };
   tx(() => {
     answers.salveaza({ orgId: h.org_id, classId: h.class_id, studentId: s.id, homeworkId: h.id }, lista);
+    salveazaIncercare(h, s, 'tema', correct, total, lista);
     if (prima) {
       run('INSERT INTO homework_results (homework_id, student_id, correct, total, best_correct, attempts, xp, coins) VALUES (?, ?, ?, ?, ?, 1, ?, ?)', h.id, s.id, correct, total, correct, reward.xp, reward.coins);
       run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', reward.xp, reward.coins, s.id);
@@ -616,6 +651,22 @@ pub.post('/tema/:code/trimite', (req, res) => {
   const before = progress(s.xp);
   const after = progress(s.xp + reward.xp);
   res.status(201).json({ correct, total, first: prima, ...reward, coinsTotal: s.coins + reward.coins, level: after.level, levelUp: after.level > before.level });
+});
+
+/** „Repară greșelile”: a doua șansă la întrebările greșite. Nu schimbă nota, dar învățătorul o vede. */
+pub.post('/tema/:code/reparare', (req, res) => {
+  const h = temaDupaCod(req.params.code);
+  if (h.kind !== 'tema') throw new HttpError(400, 'Doar la teme se pot repara greșelile.');
+  const b = req.body || {};
+  const s = one('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1', Number(b.student_id), h.class_id);
+  if (!s) throw new HttpError(400, 'Alege-ți numele din listă.');
+  if (!one('SELECT 1 FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id)) throw new HttpError(409, 'Trimite întâi tema.');
+  if (one('SELECT COUNT(*) AS n FROM homework_attempts WHERE homework_id = ? AND student_id = ?', h.id, s.id).n >= 2 * MAX_INCERCARI) throw new HttpError(429, 'Prea multe încercări.');
+  const lista = (Array.isArray(b.answers) ? b.answers : []).slice(0, 30);
+  if (!lista.length) throw new HttpError(400, 'Nu ai răspuns la nicio întrebare.');
+  const correct = lista.filter((a) => a && (a.correct === true || a.correct === 1)).length;
+  salveazaIncercare(h, s, 'reparare', correct, lista.length, lista);
+  res.status(201).json({ correct, total: lista.length });
 });
 
 pub.get('/parinte/:token', (req, res) => {

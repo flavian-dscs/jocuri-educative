@@ -220,6 +220,19 @@ CREATE TABLE IF NOT EXISTS homework_results (
   PRIMARY KEY (homework_id, student_id)
 );
 
+-- fiecare încercare la o temă (și „Repară greșelile”), ca învățătorul să vadă: 8/10 prima dată, apoi 2/2
+CREATE TABLE IF NOT EXISTS homework_attempts (
+  id          INTEGER PRIMARY KEY,
+  homework_id INTEGER NOT NULL REFERENCES homework(id) ON DELETE CASCADE,
+  student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  kind        TEXT NOT NULL DEFAULT 'tema',
+  correct     INTEGER NOT NULL DEFAULT 0,
+  total       INTEGER NOT NULL DEFAULT 0,
+  details     TEXT,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_homework_attempts ON homework_attempts(homework_id, student_id);
+
 -- recapitularea lecțiilor: după 1 zi, 1 săptămână, 1 lună (pasul crește doar dacă clasa a știut)
 CREATE TABLE IF NOT EXISTS recaps (
   id          INTEGER PRIMARY KEY,

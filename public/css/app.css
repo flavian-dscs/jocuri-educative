@@ -799,3 +799,15 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .carte-chenar.citita { background: #f4fbf3; }
 .carte-bifa { position: absolute; top: 8px; right: 10px; background: #22c55e; color: #fff; border-radius: 50%; width: 24px; height: 24px; display: grid; place-items: center; font-weight: 900; font-size: .85rem; }
 img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .05em; vertical-align: -.15em; pointer-events: none; }
+/* ---------- teme: întrebările și încercările ---------- */
+.tema-q { display: grid; grid-template-columns: 34px 1fr auto; gap: 10px; align-items: center; padding: 8px 10px; border: 2px solid var(--line); border-radius: 12px; background: #fff; }
+.tema-q-nr { width: 30px; height: 30px; border-radius: 50%; background: #eef3fb; display: grid; place-items: center; font-weight: 800; }
+.tema-q-text .small { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.tema-q-ok { color: #1f7a3a; font-weight: 700; }
+.tema-q-gresit { color: #b3402a; }
+.tema-q-btn { display: flex; gap: 4px; }
+.tema-q-lista { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
+.tema-lant { margin-top: 4px; color: #6a4a00; }
+.tema-incercare h3 { margin: 6px 0; }
+.tema-noutati { display: grid; gap: 6px; margin-bottom: 12px; padding: 10px 12px; border-radius: 12px; background: #fff7e0; border: 2px solid #f2d27a; }
+.tema-noutate { text-align: left; background: #fff; border: 1px solid #f2d27a; border-radius: 10px; padding: 6px 10px; font: inherit; cursor: pointer; }
