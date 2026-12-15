@@ -70,7 +70,10 @@
       'Câștigă cine termină primul tot desenul. Dacă jucați pe timp, câștigă cine are mai multe bucăți pictate.',
     ],
     meci(ctx) {
-      const D = Acuarela.DESENE[Math.floor(Math.random() * Acuarela.DESENE.length)];
+      // în sezon (iarna, primăvara), jumătate din dueluri au un desen potrivit lunii
+      const sezon = Acuarela.deSezon();
+      const lista = sezon.length && Math.random() < 0.5 ? sezon : Acuarela.DESENE;
+      const D = lista[Math.floor(Math.random() * lista.length)];
       const S = {};
       let gata = false;
       const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });

@@ -873,3 +873,33 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .at-tablou-mare { width: 100%; max-height: 75vh; object-fit: contain; }
 @media (max-width: 700px) { .at-godeuri { grid-template-columns: repeat(7, 1fr); } }
 .n3 .at-godeuri { grid-template-columns: repeat(7, 1fr); }
+.at-desen-btn, .at-mostre figure { position: relative; }
+.at-desen-btn.sezon, .at-mostre figure.sezon { box-shadow: 0 0 0 3px #ffd23f; border-radius: 14px; }
+.at-acum { position: absolute; top: 6px; right: 6px; background: #ffd23f; color: #5a4300; font-weight: 900; font-size: .8rem; padding: 2px 8px; border-radius: 999px; }
+
+/* Expoziția clasei: picturile pe perete, în ramă aurie */
+.expozitie { position: fixed; inset: 0; z-index: 950; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2vh; overflow: hidden;
+  background: radial-gradient(ellipse 55% 60% at 50% 42%, #fff7e6 0%, #efe1c6 40%, #c9b391 75%, #9c8462 100%); }
+.expozitie::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 9vh; background: linear-gradient(#7a5b3a, #5b4129); box-shadow: 0 -4px 0 #8f6c47; z-index: -0; }
+.ex-sus { position: absolute; top: 2vh; left: 0; right: 0; text-align: center; font: 700 clamp(1rem, 2.6vmin, 1.6rem) Georgia, 'Times New Roman', serif; color: #5b4129; letter-spacing: .04em; }
+.ex-sus small { display: block; font-size: .7em; opacity: .75; }
+.ex-tablou { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 2.2vh; }
+.ex-tablou.intra { animation: ex-intra 1.1s ease-out; }
+@keyframes ex-intra { from { opacity: 0; transform: translateY(14px) scale(.97); } }
+.ex-rama { padding: clamp(10px, 2vmin, 22px); background: linear-gradient(135deg, #b98b2e, #f4dc8c 28%, #a9792a 55%, #f0d27c 80%, #a47527); box-shadow: 0 24px 50px rgba(40, 25, 5, .45), inset 0 0 0 2px rgba(255, 255, 255, .35); border-radius: 4px; }
+.ex-paspartu { padding: clamp(12px, 2.6vmin, 30px); background: #fbf8f1; box-shadow: inset 3px 3px 10px rgba(0, 0, 0, .18); overflow: hidden; }
+.ex-img { display: block; width: min(64vh, 72vw); aspect-ratio: 1; object-fit: cover; animation: ex-zoom 8s linear both; }
+.ex-tablou.intra .ex-img { animation: ex-zoom 8s linear both; }
+@keyframes ex-zoom { from { transform: scale(1); } to { transform: scale(1.045); } }
+.ex-placa { display: flex; flex-direction: column; align-items: center; padding: 6px 22px; border-radius: 3px; background: linear-gradient(#f1dfa2, #c59f4b); color: #3b2a08; box-shadow: 0 3px 8px rgba(0, 0, 0, .3); font-family: Georgia, 'Times New Roman', serif; }
+.ex-placa b { font-size: clamp(1rem, 2.4vmin, 1.5rem); }
+.ex-placa span { font-size: clamp(.85rem, 1.9vmin, 1.15rem); }
+.ex-control { position: absolute; bottom: 2vh; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: rgba(255, 255, 255, .85); box-shadow: 0 2px 10px rgba(0, 0, 0, .2); transition: opacity .5s; }
+.ex-btn { width: 44px; height: 44px; border-radius: 50%; border: 0; background: #fff; font-size: 1.15rem; cursor: pointer; box-shadow: 0 1px 3px rgba(0, 0, 0, .2); }
+.ex-nr { font-weight: 800; color: #5b4129; min-width: 4em; text-align: center; }
+.expozitie.liniste .ex-control { opacity: 0; }
+.expozitie.liniste { cursor: none; }
+.at-diploma { display: flex; gap: 12px; align-items: center; padding: 10px 16px; border-radius: 14px; background: linear-gradient(#fff6cf, #ffe58a); box-shadow: 0 3px 10px rgba(150, 110, 0, .25); animation: ex-intra .8s ease-out; }
+.at-diploma .ic { font-size: 2.4rem; }
+.at-diploma small { display: block; color: #6b5a1f; }
+.at-pana { display: block; margin-top: 4px; color: var(--muted); font-weight: 600; }

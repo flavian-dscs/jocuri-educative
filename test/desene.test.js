@@ -73,6 +73,16 @@ test('pictura: salvare, galerie, imagine, trimis părinților, ștergere', async
     assert.equal(r.status, 401);
     cookie = cookieProf;
 
+    // diploma „Mic pictor” la a cincea pictură
+    let ultim;
+    for (let k = 0; k < 4; k++) ultim = await call('POST', '/desene', { student_id: st.id, desen: 'brad', titlu: 'Brăduțul', imagine: JPEG });
+    assert.equal(ultim.body.total, 5);
+    assert.deepEqual(ultim.body.diplome.map((x) => x.title), ['Mic pictor!']);
+    assert.equal(ultim.body.urmatoarea.n, 15);
+    r = await call('POST', '/desene', { student_id: st.id, desen: 'brad', titlu: 'Brăduțul', imagine: JPEG });
+    assert.equal(r.body.diplome.length, 0, 'diploma se dă o singură dată');
+    run('DELETE FROM student_desene WHERE id != ?', id);
+
     r = await call('DELETE', `/desene/${id}`);
     assert.equal(r.status, 200);
     assert.equal(one('SELECT COUNT(*) AS n FROM student_desene').n, 0);

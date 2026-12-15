@@ -2,7 +2,8 @@
 // Diplomele elevilor. Cele automate se dau o singură dată pe elev (cheie unică):
 //  - unitate învățată: toate lecțiile unității au cel puțin 3 răspunsuri, cu cel puțin 80% corecte;
 //  - serie la provocarea zilei: 10, 30 și 100 de zile de școală la rând;
-//  - o pagină completă în albumul cu abțibilduri.
+//  - o pagină completă în albumul cu abțibilduri;
+//  - picturi în Atelierul de pictură: 5, 15 și 30.
 const crypto = require('node:crypto');
 const { one, all, run } = require('./db');
 const { catalog } = require('./catalog');
@@ -51,6 +52,23 @@ function verificaAlbum(studentId, pagina) {
   return d ? [d] : [];
 }
 
+const PICTOR = [
+  { n: 5, emoji: '🎨', title: 'Mic pictor!' },
+  { n: 15, emoji: '🖌️', title: 'Pictor talentat!' },
+  { n: 30, emoji: '🏅', title: 'Maestru al culorilor!' },
+];
+/** După o pictură salvată: diploma pentru 5, 15 sau 30 de picturi (automată, ca cele din album). */
+function verificaPicturi(studentId) {
+  const n = one('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ?', studentId).n;
+  const noi = [];
+  for (const p of PICTOR) {
+    if (n < p.n) continue;
+    const d = acorda(studentId, { kind: 'album', key: `pictor:${p.n}`, emoji: p.emoji, title: p.title, text: `pentru cele ${p.n} picturi făcute în Atelierul de pictură al clasei` });
+    if (d) noi.push(d);
+  }
+  return noi;
+}
+
 /** Ce trebuie pentru o diplomă tipărită: numele, clasa, școala, cine semnează. */
 function deTiparit(rows) {
   return rows.map((d) => {
@@ -78,4 +96,4 @@ function deTiparit(rows) {
   });
 }
 
-module.exports = { MODELE, SERII, PRAG, acorda, verificaUnitati, verificaSerie, verificaAlbum, deTiparit };
+module.exports = { MODELE, SERII, PRAG, acorda, verificaUnitati, verificaSerie, verificaAlbum, verificaPicturi, PICTOR, deTiparit };

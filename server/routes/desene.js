@@ -55,7 +55,11 @@ prof.post('/desene', (req, res) => {
   const id = Number(run('INSERT INTO student_desene (student_id, class_id, user_id, desen, titlu, mime, imagine) VALUES (?, ?, ?, ?, ?, ?, ?)', s.id, s.class_id, req.user.id, desen, titlu, mime, buf).lastInsertRowid);
   const d = { id, titlu };
   const parinti = req.body?.trimite ? trimiteParintilor(s, d) : 0;
-  res.json({ id, parinti });
+  const D = require('../diplome');
+  const diplome = D.verificaPicturi(s.id).map((x) => ({ id: x.id, emoji: x.emoji, title: x.title }));
+  const total = one('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ?', s.id).n;
+  const urmatoarea = D.PICTOR.find((p) => p.n > total) || null;
+  res.json({ id, parinti, diplome, total, urmatoarea });
 });
 
 prof.get('/classes/:id/desene', (req, res) => {

@@ -25,6 +25,7 @@ export async function atelierPagina({ params }) {
   const [d, A] = await Promise.all([api.get(`/classes/${params.id}`), acuarela()]);
   const c = d.class;
   const elevi = [...d.students].sort((a, b) => a.first_name.localeCompare(b.first_name, 'ro'));
+  const sezon = new Set(A.deSezon()); // desenele potrivite lunii: primele, cu „✨ Acum”
   let cati = 2;
   let laParinti = true;
 
@@ -45,7 +46,7 @@ export async function atelierPagina({ params }) {
     pageHead('🎨 Atelierul de pictură', {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Atelierul de pictură' }],
       sub: 'Pentru pauze: copiii pictează cu degetul, cu acuarele, pe un desen ales de ei. Picturile se salvează în galeria fiecărui elev.',
-      actions: [h('a', { class: 'btn', href: `/clasa/${c.id}/galerie`, 'data-link': '' }, '🖼️ Galeria clasei')],
+      actions: [h('a', { class: 'btn', href: `/clasa/${c.id}/galerie?expozitie`, 'data-link': '' }, '✨ Expoziția clasei'), h('a', { class: 'btn', href: `/clasa/${c.id}/galerie`, 'data-link': '' }, '🖼️ Galeria clasei')],
     }),
     h('section', { class: 'card at-start' },
       h('h2', {}, 'Câți copii pictează odată?'),
@@ -53,7 +54,7 @@ export async function atelierPagina({ params }) {
       h('label', { class: 'at-bifa' }, bifa, ' Trimite picturile și părinților (în aplicația familiei), când copilul apasă „Am terminat”'),
       h('button', { class: 'btn btn-primary btn-lg', onclick: () => porneste() }, '🎨 Începem să pictăm'),
       h('p', { class: 'muted' }, 'Sfat: pe tablă, apăsați „Ecran întreg”. Fiecare copil își alege numele și desenul în colțul lui, apoi pictează cu degetul. „🪄 Pensula cuminte” nu iese din contur.')),
-    h('section', { class: 'card' }, h('h2', {}, 'Desenele de colorat'), h('div', { class: 'at-mostre' }, A.DESENE.map((x) => h('figure', {}, A.miniatura(x, { marime: 120, pictat: true }), h('figcaption', {}, `${x.icon} ${x.nume}`))))),
+    h('section', { class: 'card' }, h('h2', {}, 'Desenele de colorat'), h('div', { class: 'at-mostre' }, A.inOrdine().map((x) => h('figure', { class: sezon.has(x) ? 'sezon' : '' }, A.miniatura(x, { marime: 120, pictat: true }), h('figcaption', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null)))),
   );
 
   function porneste() {
@@ -102,7 +103,7 @@ export async function atelierPagina({ params }) {
             h('button', { class: 'btn btn-sm', onclick: () => (elev && ocupati.delete(elev.id), alegeNume()) }, '←'),
             h('h2', { class: 'at-titlu' }, elev ? `${numeElev(elev)}, ce pictezi?` : 'Ce pictezi?')),
           h('div', { class: 'at-desene' },
-            [...A.DESENE, FOAIE].map((x) => h('button', { class: 'at-desen-btn', onclick: () => picteaza(x) }, A.miniatura(x, { marime: 140 }), h('span', {}, `${x.icon} ${x.nume}`)))),
+            [...A.inOrdine(), FOAIE].map((x) => h('button', { class: `at-desen-btn ${sezon.has(x) ? 'sezon' : ''}`, onclick: () => picteaza(x) }, A.miniatura(x, { marime: 140 }), h('span', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null))),
         );
       }
       function picteaza(desen) {
@@ -171,6 +172,12 @@ export async function atelierPagina({ params }) {
           const r = await api.post('/desene', { student_id: elev.id, desen: desen.id, titlu, imagine, trimite: laParinti });
           salvat = true;
           stare.textContent = `✅ Salvată în galeria ${alCui(elev.first_name, elev.gender)}.` + (laParinti ? (r.parinti ? ' 📨 Am trimis-o și părinților.' : ' (Părinții nu au încă aplicația familiei.)') : '');
+          for (const dp of r.diplome || []) {
+            const fin = el.querySelector('.at-final');
+            fin.insertBefore(h('div', { class: 'at-diploma' }, h('span', { class: 'ic' }, dp.emoji), h('div', {}, h('b', {}, `Diplomă nouă: ${dp.title}`), h('small', {}, `${r.total} picturi în galerie. Diploma se poate tipări din pagina „Diplome”.`))), stare);
+            sunet('stea');
+          }
+          if (!r.diplome?.length && r.urmatoarea) stare.append(h('small', { class: 'at-pana' }, `🎨 ${r.total} ${r.total === 1 ? 'pictură' : 'picturi'} · încă ${r.urmatoarea.n - r.total} până la diploma „${r.urmatoarea.title.replace('!', '')}”`));
         } catch (e) {
           stare.textContent = `Nu am putut salva: ${e.message}`;
           stare.append(' ', h('button', { class: 'btn btn-sm', onclick: () => termina(desen) }, 'Încearcă din nou'));
@@ -182,6 +189,78 @@ export async function atelierPagina({ params }) {
   }
 
   return pagina;
+}
+
+// ---------- expoziția: picturile, pe rând, ca într-o galerie de artă ----------
+const scurt = (nume) => {
+  const [p, ...r] = String(nume).split(' ');
+  return r.length ? `${p} ${r.at(-1)[0]}.` : p;
+};
+function expozitie(lista, numeClasa, unde) {
+  if (!lista.length) return toast('Încă nu sunt picturi de arătat.');
+  const ordine = [...lista].sort(() => Math.random() - 0.5);
+  const PAS = 7000;
+  let i = 0, pauza = false, timer = null, liniste = null;
+  const src = (x) => `/api/desene/${x.id}/imagine`;
+  const img = h('img', { class: 'ex-img', alt: '' });
+  const titlu = h('b');
+  const autor = h('span');
+  const nr = h('span', { class: 'ex-nr' });
+  const tablou = h('div', { class: 'ex-tablou' }, h('div', { class: 'ex-rama' }, h('div', { class: 'ex-paspartu' }, img)), h('div', { class: 'ex-placa' }, titlu, autor));
+  const btnPauza = h('button', { class: 'ex-btn', title: 'Pauză', onclick: () => ((pauza = !pauza), (btnPauza.textContent = pauza ? '▶' : '⏸'), programeaza()) }, '⏸');
+  const inchide = () => {
+    clearTimeout(timer);
+    clearTimeout(liniste);
+    document.removeEventListener('keydown', taste);
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    scena.remove();
+  };
+  const scena = h('div', { class: 'expozitie' },
+    h('div', { class: 'ex-sus' }, '🖼️ Expoziția clasei', h('small', {}, numeClasa)),
+    tablou,
+    h('div', { class: 'ex-control' },
+      h('button', { class: 'ex-btn', title: 'Înapoi', onclick: () => arata(i - 1) }, '⏮'),
+      btnPauza,
+      h('button', { class: 'ex-btn', title: 'Următoarea', onclick: () => arata(i + 1) }, '⏭'),
+      nr,
+      h('button', { class: 'ex-btn', title: 'Ecran întreg', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : scena.requestFullscreen?.()).catch?.(() => {}) }, '⛶'),
+      h('button', { class: 'ex-btn', title: 'Închide', onclick: inchide }, '✖')));
+  function programeaza() {
+    clearTimeout(timer);
+    if (!pauza && ordine.length > 1) timer = setTimeout(() => arata(i + 1), PAS);
+  }
+  function arata(k) {
+    i = (k + ordine.length) % ordine.length;
+    const x = ordine[i];
+    img.src = src(x);
+    titlu.textContent = `„${x.titlu}”`;
+    autor.textContent = `pictată de ${scurt(x.nume)}`;
+    nr.textContent = `${i + 1} / ${ordine.length}`;
+    tablou.classList.remove('intra');
+    void tablou.offsetWidth;
+    tablou.classList.add('intra');
+    new Image().src = src(ordine[(i + 1) % ordine.length]); // următoarea se încarcă dinainte
+    programeaza();
+  }
+  function taste(e) {
+    if (e.key === 'ArrowRight') arata(i + 1);
+    else if (e.key === 'ArrowLeft') arata(i - 1);
+    else if (e.key === ' ') (e.preventDefault(), btnPauza.click());
+    else if (e.key === 'Escape' && !document.fullscreenElement) inchide();
+  }
+  // butoanele dispar când nimeni nu atinge ecranul
+  const treaz = () => {
+    scena.classList.remove('liniste');
+    clearTimeout(liniste);
+    liniste = setTimeout(() => scena.classList.add('liniste'), 3000);
+  };
+  scena.addEventListener('pointermove', treaz);
+  scena.addEventListener('pointerdown', treaz);
+  document.addEventListener('keydown', taste);
+  unde.append(scena);
+  scena.requestFullscreen?.().catch(() => {});
+  treaz();
+  arata(0);
 }
 
 // ---------- galeria clasei ----------
@@ -226,14 +305,18 @@ export async function galeriePagina({ params }) {
     );
   }
   deseneaza();
-  return h('div', {},
+  const porneste = () => expozitie(g.desene.filter((x) => !filtru || x.student_id === Number(filtru)), c.name, ecran);
+  const ecran = h('div', {},
     pageHead('🖼️ Galeria clasei', {
       crumbs: [{ label: c.name, href: `/clasa/${c.id}` }, { label: 'Galeria' }],
       sub: 'Picturile din Atelierul de pictură, pe elevi. Le puteți descărca sau trimite părinților.',
       actions: [
         elevi.length ? h('select', { class: 'input', onchange: (e) => ((filtru = e.target.value), deseneaza()) }, h('option', { value: '' }, 'Toți elevii'), elevi.map(([id, n]) => h('option', { value: id }, n))) : null,
+        h('button', { class: 'btn btn-accent', disabled: !g.desene.length, onclick: porneste }, '🖼️ Expoziție pe tablă'),
         h('a', { class: 'btn btn-primary', href: `/clasa/${c.id}/atelier`, 'data-link': '' }, '🎨 Atelierul de pictură'),
       ],
     }),
     h('section', { class: 'card' }, grila));
+  if (new URLSearchParams(location.search).has('expozitie') && g.desene.length) setTimeout(porneste, 0);
+  return ecran;
 }

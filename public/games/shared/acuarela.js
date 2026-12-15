@@ -181,7 +181,75 @@
         ['soarele', C(330, 70, 30), '#ffc61a'],
       ],
     },
+    // ---------- de sezon (apar primele în lunile lor) ----------
+    {
+      id: 'brad', nume: 'Brăduțul', icon: '🎄', luni: [11, 12, 1],
+      piese: [
+        ['zăpada', 'M0 340Q120 318 220 336T400 330V400H0Z', '#b9d3ee'],
+        ['trunchiul', R(186, 318, 28, 40), '#8b5a2b'],
+        ['crengile de jos', P([90, 324], [310, 324], [200, 210]), '#2f8f4e'],
+        ['crengile din mijloc', P([115, 252], [285, 252], [200, 150]), '#3aa35b'],
+        ['crengile de sus', P([140, 184], [260, 184], [200, 98]), '#48b86a'],
+        ['steaua', S(200, 88, 26), '#ffc61a'],
+        ['globurile roșii', C(160, 300, 10) + C(240, 292, 10) + C(200, 266, 9), '#e63946'],
+        ['globurile albastre', C(176, 228, 9) + C(228, 218, 9) + C(200, 170, 8), '#3a86ff'],
+        ['cadoul', R(282, 330, 56, 44), '#d6336c'],
+        ['panglica', R(305, 330, 10, 44), '#ffd23f'],
+      ],
+    },
+    {
+      id: 'om-de-zapada', nume: 'Omul de zăpadă', icon: '⛄', luni: [12, 1, 2],
+      piese: [
+        ['zăpada', 'M0 345Q120 325 220 342T400 336V400H0Z', '#b9d3ee'],
+        ['bulgărele de jos', C(200, 300, 68), '#d4e3f3'],
+        ['bulgărele din mijloc', C(200, 198, 50), '#dbe8f6'],
+        ['capul', C(200, 116, 38), '#e2edf8'],
+        ['fularul', 'M160 150Q200 168 240 150L242 164Q200 182 158 164ZM222 162L230 210L246 206L238 160Z', '#e63946'],
+        ['pălăria', R(170, 50, 60, 34) + R(154, 80, 92, 10), '#2b2d42'],
+        ['nasul de morcov', P([200, 112], [200, 126], [238, 120]), '#fb8500'],
+        ['ochii', C(186, 104, 5) + C(214, 104, 5), '#2b2d42'],
+        ['nasturii', C(200, 186, 6) + C(200, 208, 6) + C(200, 232, 6), '#2b2d42'],
+      ],
+      linii: ['M152 190L104 158M118 167L108 148', 'M248 190L296 158M282 167L292 148', 'M188 134Q200 142 212 134'],
+    },
+    {
+      id: 'ghiocel', nume: 'Ghiocelul', icon: '🌱', luni: [2, 3],
+      piese: [
+        ['zăpada', 'M0 345Q120 325 220 342T400 336V400H0Z', '#b9d3ee'],
+        ['frunza din stânga', 'M200 342Q160 282 170 222Q190 282 206 342Z', '#5cbf5c'],
+        ['frunza din dreapta', 'M204 342Q250 292 246 232Q226 292 198 342Z', '#5cbf5c'],
+        ['tulpina', 'M196 342Q192 250 210 170L216 172Q200 250 204 342Z', '#3f9e48'],
+        ['petala din stânga', EP(197, 208, 15, 36, 22), '#dce9f7'],
+        ['petala din dreapta', EP(229, 208, 15, 36, -22), '#dce9f7'],
+        ['petala din mijloc', EP(213, 214, 15, 38, 0), '#e6eff9'],
+        ['bobocul verde', C(213, 172, 10), '#4caf50'],
+        ['soarele', C(330, 70, 30), '#ffc61a'],
+      ],
+      linii: ['M80 120q10 -12 20 0q10 -12 20 0', 'M60 170q8 -10 16 0q8 -10 16 0'],
+    },
+    {
+      id: 'ou', nume: 'Oul de Paște', icon: '🥚', luni: [3, 4, 5],
+      piese: [
+        ['iarba', IARBA, '#6cc04a'],
+        ['oul', 'M200 70C260 70 300 170 300 240C300 300 255 340 200 340C145 340 100 300 100 240C100 170 140 70 200 70Z', '#f7b6cf'],
+        ['dunga în zigzag', P([115, 200], [137, 188], [159, 200], [181, 188], [203, 200], [225, 188], [247, 200], [269, 188], [285, 198], [285, 232], [269, 244], [247, 232], [225, 244], [203, 232], [181, 244], [159, 232], [137, 244], [115, 232]), '#8338ec'],
+        ['bulinele', C(170, 142, 10) + C(230, 142, 10) + C(200, 116, 9), '#ffc61a'],
+        ['cerculețele', C(162, 284, 12) + C(238, 284, 12) + C(200, 304, 12), '#3fb8e0'],
+        ['oul mic', E(332, 318, 30, 38), '#b8e0a8'],
+        ['soarele', C(340, 62, 26), '#ffc61a'],
+        ['norul', nor(70, 60, 0.9), '#9cc3ea'],
+      ],
+      linii: ['M302 318q15 -10 30 0t30 0'],
+    },
   ];
+  /** Luna de acum (1–12) → desenele ei, primele în listă. */
+  function deSezon(luna = new Date().getMonth() + 1) {
+    return DESENE.filter((d) => d.luni?.includes(luna));
+  }
+  function inOrdine(luna) {
+    const s = deSezon(luna);
+    return [...s, ...DESENE.filter((d) => !s.includes(d))];
+  }
   for (const d of DESENE) {
     d.piese = d.piese.map(([nume, cale, culoare]) => ({ nume, cale, culoare }));
     d.linii = d.linii || [];
@@ -632,5 +700,5 @@
     return c;
   }
 
-  g.Acuarela = { DESENE, CULORI, Plansa, miniatura, hartie, granula };
+  g.Acuarela = { DESENE, CULORI, deSezon, inOrdine, Plansa, miniatura, hartie, granula };
 })(typeof window !== 'undefined' ? window : globalThis);
