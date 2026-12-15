@@ -18,3 +18,7 @@ th { background: #f6f7f9; }
 nav.cuprins { columns: 2; font-size: .95rem; }
 @media (max-width: 600px) { main { padding: 18px; border-radius: 0; margin: 0; } nav.cuprins { columns: 1; } }
 @media print { header { background: none; color: #000; } header a { color: #000; } main { box-shadow: none; } }
+header .in { position: relative; }
+.sigla-dscs { float: right; display: inline-flex; background: #fff; border-radius: 12px; padding: 6px 10px; }
+.sigla-dscs img { height: 48px; width: auto; display: block; }
+@media (max-width: 560px) { .sigla-dscs { float: none; margin-bottom: 10px; } }

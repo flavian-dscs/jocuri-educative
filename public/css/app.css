@@ -738,3 +738,5 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .sectiune-clasa > .card > .card-head { justify-content: flex-end; }
 @media (max-width: 900px) { .bara-sus { padding: 10px 14px 0; } .scris-et { display: none; } .meniu-mic .nav-sub { display: none; } }
 .meniu-mic .nav-sub { display: none; }
+.auth-dscs { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 10px; color: var(--muted, #777); font-size: .8rem; text-decoration: none; }
+.auth-dscs img { height: 44px; width: auto; }

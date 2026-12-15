@@ -216,6 +216,9 @@ section { position: relative; padding: clamp(70px, 10vw, 130px) 0; }
 footer { background: #0d0620; color: rgba(255,255,255,.7); padding: 34px 0; font-size: .9rem; }
 footer .container { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; }
 footer a { color: #fff; }
+footer .container { align-items: center; }
+.sigla-dscs { display: inline-flex; background: #fff; border-radius: 14px; padding: 8px 14px; }
+.sigla-dscs img { height: 56px; width: auto; display: block; }
 
 /* ---------- animații la derulare ---------- */
 .apare { opacity: 0; transform: translateY(40px) rotateX(8deg); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); transition-delay: var(--d, 0s); }
