@@ -90,7 +90,7 @@
       ['Ce grup de litere lipsește? „_ie” (deschide ușa)', 'che', 'chi|ce|ghe', '🔑', 'Cheie se scrie cu „che”.'],
       ['Ce grup de litere lipsește? „o_” (vedem cu el)', 'chi', 'che|ci|ghi', '👁️', 'Ochi se scrie cu „chi”.'],
       ['Ce grup de litere lipsește? „_ozdan”', 'ghi', 'ghe|gi|chi', '🎒'],
-      ['Ce grup de litere lipsește? „un_ie” (crește pe degete)', 'ghe', 'ghi|ge|che', '💅', 'Unghie se scrie cu „ghe”.'],
+      ['Ce grup de litere lipsește? „un_ie” (crește pe degete)', 'ghi', 'ghe|gi|chi', '💅', 'Unghie se scrie cu „ghi”: un-ghi-e.'],
       ['Ce grup de litere lipsește? „_tară” (instrument muzical)', 'chi', 'ci|che|ghi', '🎸'],
       ['În ce cuvânt găsești grupul „ghe”?', 'ghete', 'ghindă|chec|ger', '👢'],
       ['În ce cuvânt găsești grupul „che”?', 'ureche', 'ochi|ghem|cer', '👂'],

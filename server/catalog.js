@@ -6,7 +6,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const SHARED = path.join(__dirname, '../public/games/shared');
-const FISIERE = ['lectii.js', 'lectii-matematica.js', 'lectii-romana.js', 'lectii-stiinte.js', 'lectii-istorie-geografie.js', 'lectii-alte-materii.js', 'lectii-extracurricular.js'];
+const FISIERE = ['lectii.js', 'lectii-matematica.js', 'lectii-romana.js', 'lectii-stiinte.js', 'lectii-istorie-geografie.js', 'lectii-alte-materii.js', 'lectii-extracurricular.js', 'plus-matematica.js', 'plus-romana.js', 'plus-limbi.js', 'plus-stiinte.js', 'plus-arte.js', 'plus-extra.js'];
 let cache = null;
 
 function catalog() {

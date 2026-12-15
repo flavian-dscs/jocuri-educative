@@ -122,16 +122,128 @@
 
   // Ca să nu se repete aceeași întrebare: fiecare lecție își amestecă exercițiile ca pe un pachet de cărți.
   const pachete = new Map();
-  function urmatorul(l, rng) {
-    let p = pachete.get(l.id);
-    if (!p || !p.length) {
-      p = shuffle(rng, l.items.map((_, i) => i));
-      pachete.set(l.id, p);
-    }
-    return l.items[p.pop()];
-  }
+
 
   const u = { pick, shuffle, range, num, de, exercitiu, aproape, exercitiuPiese };
+
+  /**
+   * Mai multe exerciții pentru o lecție care există deja (fișierele plus-*.js).
+   * continut: listă de exerciții (ca în adauga) sau funcție (rng, recap, u) => exercițiu.
+   * n: câte exerciții diferite dă, aproximativ, funcția (ca să o alegem la fel de des ca pe celelalte).
+   */
+  function extinde(id, continut, n = 30) {
+    const l = dupaId.get(id);
+    if (!l) throw new Error(`Lecția „${id}” nu există`);
+    if (typeof continut === 'function') (l.plus = l.plus || []).push({ n, fn: continut });
+    else if (l.items) l.items.push(...continut);
+    else (l.extra = l.extra || []).push(...continut);
+  }
+  // ---- Șabloane pentru plus-*.js: din tabele scurte ies multe întrebări diferite. Fiecare întoarce [funcție, câte].
+  const lista = (t) => (Array.isArray(t) ? t : String(t).split(';').map((r) => r.split('=').map((x) => x.trim())).filter((r) => r[0]));
+  /** Alte variante din listă, diferite de cea corectă. */
+  const altele = (rng, toate, corect, k = 3) => shuffle(rng, [...new Set(toate.filter((x) => x && x !== corect))]).slice(0, k);
+  const LITERE_LIMBA = { engleza: 'abcdefghilmnoprstuwy', franceza: 'abcdeéèilmnoprstuv', germana: 'abcdefghiklmnoprstuwäöü' };
+  /** O scriere greșită, apropiată de cea corectă (literă dublată, lipsă sau schimbată). */
+  function gresit(rng, w, alfabet) {
+    const i = 1 + Math.floor(rng() * Math.max(1, w.length - 2));
+    const c = rng();
+    if (c < 0.3 && /[a-zäöüéè]/i.test(w[i])) return w.slice(0, i) + w[i] + w.slice(i);
+    if (c < 0.55 && w.length > 3) return w.slice(0, i) + w.slice(i + 1);
+    if (c < 0.75 && i < w.length - 1 && w[i] !== w[i + 1]) return w.slice(0, i) + w[i + 1] + w[i] + w.slice(i + 2);
+    return w.slice(0, i) + pick(rng, alfabet.split('').filter((x) => x !== w[i])) + w.slice(i + 1);
+  }
+  const sablon = {
+    /**
+     * Vocabular pentru limbi străine: „cuvânt=traducere=emoji;…”. Cinci feluri de întrebări pentru fiecare cuvânt.
+     * limba: 'engleza' | 'franceza' | 'germana'.
+     */
+    vocab(text, limba) {
+      const L = lista(text).map(([w, ro, e]) => ({ w, ro, e }));
+      const nume = { engleza: 'engleză', franceza: 'franceză', germana: 'germană' }[limba];
+      const alfabet = LITERE_LIMBA[limba];
+      // scrierea se verifică pe cuvântul fără articol (le chat → chat, die Katze → Katze)
+      for (const x of L) {
+        const m = x.w.match(/^(le |la |les |l’|l'|der |die |das |the |a |an )?([\p{L}]{3,})$/u);
+        if (m) [x.pre, x.baza] = [m[1] || '', m[2]];
+      }
+      const simple = L.filter((x) => x.baza);
+      // variante greșite: doar cuvinte care nu au același înțeles sau aceeași formă
+      const alt = (x) => L.filter((y) => y.w !== x.w && y.ro !== x.ro && (!x.e || y.e !== x.e));
+      const forme = [
+        [L, (x, rng) => exercitiu(limba, '', `Ce înseamnă „${x.w}”?`, x.ro, altele(rng, alt(x).map((y) => y.ro), x.ro), rng, { visual: x.e, explicatie: `„${x.w}” înseamnă „${x.ro}”.` })],
+        [L, (x, rng) => exercitiu(limba, '', `Cum se spune în ${nume} „${x.ro}”?`, x.w, altele(rng, alt(x).map((y) => y.w), x.w), rng, { explicatie: `„${x.ro}” se spune „${x.w}”.` })],
+        [L.filter((x) => x.e), (x, rng) => exercitiu(limba, '', `Ce cuvânt se potrivește cu imaginea? (în ${nume})`, x.w, altele(rng, alt(x).map((y) => y.w), x.w), rng, { visual: x.e, explicatie: `${x.e} = „${x.w}” (${x.ro}).` })],
+        [simple, (x, rng) => {
+          const v = new Set();
+          for (let t = 0; t < 40 && v.size < 3; t++) { const g = gresit(rng, x.baza, alfabet); if (g.toLowerCase() !== x.baza.toLowerCase()) v.add(x.pre + g); }
+          return exercitiu(limba, '', `Care este scrierea corectă pentru „${x.ro}”?`, x.w, [...v], rng, { visual: x.e });
+        }],
+        [simple, (x, rng) => {
+          const b = x.baza;
+          const i = 1 + Math.floor(rng() * (b.length - 2));
+          const lit = b[i].toLowerCase();
+          const alte = shuffle(rng, alfabet.split('').filter((c) => c !== lit)).slice(0, 3);
+          return exercitiu(limba, '', `Ce literă lipsește? ${x.pre}${b.slice(0, i)}_${b.slice(i + 1)} („${x.ro}”)`, lit, alte, rng, { visual: x.e });
+        }],
+      ].filter((f) => f[0].length);
+      const n = forme.reduce((a, f) => a + f[0].length, 0);
+      return [(rng) => { let r = Math.floor(rng() * n); for (const [l, f] of forme) { if (r < l.length) return f(l[r], rng); r -= l.length; } }, n];
+    },
+    /**
+     * Perechi „a=b=emoji;…”: întrebarea despre a are răspunsul b; dacă e dată și intrebareB, și invers.
+     */
+    perechi(text, intrebareA, intrebareB, materie = '') {
+      const L = lista(text);
+      const n = L.length * (intrebareB ? 2 : 1);
+      return [(rng) => {
+        const k = Math.floor(rng() * n);
+        const [a, b, e] = L[k % L.length];
+        if (k < L.length) return exercitiu(materie, '', intrebareA(a), b, altele(rng, L.filter((x) => x[0] !== a).map((x) => x[1]), b), rng, { visual: e, explicatie: `${a} — ${b}.` });
+        return exercitiu(materie, '', intrebareB(b), a, altele(rng, L.filter((x) => x[1] !== b).map((x) => x[0]), a), rng, { visual: e, explicatie: `${b} — ${a}.` });
+      }, n];
+    },
+    /**
+     * Grupe {„eticheta”: „x;y;z”}: din ce grupă face parte, care dintre acestea este din grupă, care nu se potrivește.
+     * opt: {din: (x) => întrebare, care: (g) => întrebare, intrus: true}
+     */
+    grupe(obj, opt = {}) {
+      const G = Object.entries(obj).map(([g, t]) => [g, String(t).split(';').map((x) => x.trim()).filter(Boolean)]);
+      const toate = G.flatMap(([g, l]) => l.map((x) => [x, g]));
+      const din = opt.din || ((x) => `Unde se potrivește „${x}”?`);
+      const care = opt.care || ((g) => `Care dintre acestea se potrivește cu „${g}”?`);
+      const forme = [
+        (rng, [x, g]) => exercitiu('', '', din(x), g, altele(rng, G.map((y) => y[0]), g), rng),
+        (rng, [x, g]) => exercitiu('', '', care(g), x, altele(rng, toate.filter((y) => y[1] !== g).map((y) => y[0]), x), rng),
+      ];
+      if (opt.intrus !== false) forme.push((rng, [x, g]) => {
+        const alte = G.filter((y) => y[0] !== g && y[1].length >= 3);
+        if (!alte.length) return forme[0](rng, [x, g]);
+        const [g2, l2] = pick(rng, alte);
+        const trei = shuffle(rng, l2).slice(0, 3);
+        return exercitiu('', '', opt.intrebareIntrus || 'Care nu se potrivește cu celelalte?', x, trei, rng, { explicatie: `${trei.join(', ')}: ${g2}. ${x}: ${g}.` });
+      });
+      return [(rng) => pick(rng, forme)(rng, pick(rng, toate)), toate.length * forme.length];
+    },
+    /** Afirmații „Adevărat sau fals?”: [[afirmație, true/false, explicație?], …]. */
+    adevarat(afirmatii) {
+      return afirmatii.map(([a, da, e]) => [`Adevărat sau fals? ${a}`, da ? 'Adevărat' : 'Fals', da ? 'Fals' : 'Adevărat', '', e]);
+    },
+  };
+
+  /** Câte exerciții diferite are lecția (aproximativ), fără banca mare. */
+  const marime = (l) => (l.gen ? 60 : 0) + (l.items ? l.items.length : 0) + (l.extra ? l.extra.length : 0) + (l.plus || []).reduce((a, p) => a + p.n, 0);
+
+  function dinLista(l, lista, cheie, rng, recap, materie) {
+    let p = pachete.get(cheie);
+    if (!p || !p.length) {
+      p = shuffle(rng, lista.map((_, i) => i));
+      pachete.set(cheie, p);
+    }
+    const it = lista[p.pop()];
+    if (it[0] === '@silabe' || it[0] === '@ordine') return exercitiuPiese(materie, l.titlu, it[0] === '@silabe' ? 'silabe' : 'ordine', it[1], rng, it[2]);
+    const [prompt, corect, gresite, visual, explicatie] = it;
+    return exercitiu(materie, l.titlu, prompt, corect, gresite, rng, { visual, explicatie, variante: recap ? 3 : 4 });
+  }
 
   /**
    * Un exercițiu din lecție. La recapitulare (ușor): numere mai mici și mai puține variante.
@@ -141,7 +253,9 @@
     const materie = MATERIE_JOC[l.subject] || l.subject;
     let ex;
     const legate = window.JOCURI_BANCA ? window.JOCURI_BANCA.pentruLectie(l.id) : [];
-    if (!l.gen && legate.length && rng() < (avans ? 0.85 : 0.7)) {
+    // lecțiile cu multe exerciții proprii iau mai rar din banca mare
+    const pBanca = marime(l) >= 100 ? (avans ? 0.5 : 0.3) : avans ? 0.85 : 0.7;
+    if (!l.gen && legate.length && rng() < pBanca) {
       const g = legate[Math.floor(rng() * legate.length)];
       // clasa lecției (la avansat, cea următoare, dacă merge), sau cea mai apropiată pentru care merge generatorul
       const tinta = avans && g.grades.includes(l.grade + 1) ? l.grade + 1 : l.grade;
@@ -158,18 +272,22 @@
       ex.lectie = l.id;
       return ex;
     }
-    if (l.gen) {
-      ex = l.gen(rng, recap, u);
-      ex.subject = materie;
-      ex.topic = ex.topic || l.titlu;
-    } else {
-      const it = urmatorul(l, rng);
-      if (it[0] === '@silabe' || it[0] === '@ordine') {
-        ex = exercitiuPiese(materie, l.titlu, it[0] === '@silabe' ? 'silabe' : 'ordine', it[1], rng, it[2]);
-      } else {
-        const [prompt, corect, gresite, visual, explicatie] = it;
-        ex = exercitiu(materie, l.titlu, prompt, corect, gresite, rng, { visual, explicatie, variante: recap ? 3 : 4 });
-      }
+    // sursele lecției, alese după câte exerciții dă fiecare
+    const surse = [];
+    if (l.gen) surse.push([60, () => l.gen(rng, recap, u)]);
+    if (l.items && l.items.length) surse.push([l.items.length, () => dinLista(l, l.items, l.id, rng, recap, materie)]);
+    if (l.extra && l.extra.length) surse.push([l.extra.length, () => dinLista(l, l.extra, l.id + '+', rng, recap, materie)]);
+    for (const p of l.plus || []) surse.push([p.n, () => p.fn(rng, recap, u)]);
+    let r = rng() * surse.reduce((a, s) => a + s[0], 0);
+    let sursa = surse[surse.length - 1];
+    for (const s of surse) if ((r -= s[0]) < 0) { sursa = s; break; }
+    ex = sursa[1]();
+    ex.subject = materie;
+    ex.topic = ex.topic || l.titlu;
+    if (recap && ex.choices.length > 3 && !ex.piese) {
+      const corect = ex.choices[ex.correctIndex];
+      ex.choices = shuffle(rng, [corect, ...ex.choices.filter((c) => c !== corect).slice(0, 2)]);
+      ex.correctIndex = ex.choices.indexOf(corect);
     }
     ex.lectie = l.id;
     return ex;
@@ -179,6 +297,9 @@
     nume: NUME,
     lectii,
     adauga,
+    extinde,
+    marime,
+    sablon,
     util: u,
     gaseste: (id) => dupaId.get(id),
     pentru: (grade, subject) => lectii.filter((l) => l.grade === grade && (!subject || l.subject === subject)),
