@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Verificarea unei adeverințe · Jocuri educative</title>
+<link rel="stylesheet" href="/legal/legal.css">
+<style>
+  .rez { border-radius: 12px; padding: 14px 18px; margin: 14px 0; }
+  .ok { background: #e5f5ec; border: 1px solid #9fd8b6; }
+  .rau { background: #fde8e6; border: 1px solid #f0b2ab; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+  td { border-bottom: 1px solid #e5e5e5; padding: 7px 4px; vertical-align: top; }
+  td:first-child { width: 45%; font-weight: 600; }
+  form { display: flex; gap: 8px; flex-wrap: wrap; }
+  input { font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid #bbb; }
+  button { font: inherit; padding: 8px 16px; border-radius: 8px; border: 0; background: #1f8a4c; color: #fff; font-weight: 700; cursor: pointer; }
+</style>
+</head>
+<body>
+<header><div class="in"><a class="sigla-dscs" href="https://www.digitalitysmart.ro" target="_blank" rel="noopener"><img src="/img/dscs-logo.webp" alt="DIGITALITY Smart Creative Solutions"></a><a href="/">🎲 Jocuri educative</a><h1>Verificarea unei adeverințe</h1></div></header>
+<main>
+  <p>Scrie codul de pe adeverință (de forma <b>JE-…</b>) ca să vezi dacă a fost emisă de platformă și ce cifre conține.</p>
+  <form id="f"><input id="cod" placeholder="JE-1A2B3C4D" maxlength="20" required><button>Verifică</button></form>
+  <div id="rez"></div>
+</main>
+<script type="module">
+  import { randuri } from '/js/views/adeverinta.js';
+  const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
+  const data = (iso) => { const [a, l, z] = iso.slice(0, 10).split('-').map(Number); return `${z} ${LUNI[l - 1]} ${a}`; };
+  const rez = document.getElementById('rez');
+  const el = (tag, cls, text) => Object.assign(document.createElement(tag), cls ? { className: cls } : {}, text != null ? { textContent: text } : {});
+  async function verifica(cod) {
+    rez.replaceChildren(el('p', null, 'Se verifică…'));
+    history.replaceState(null, '', `/verifica/${encodeURIComponent(cod)}`);
+    try {
+      const r = await fetch(`/api/adeverinte/${encodeURIComponent(cod)}`);
+      const d = await r.json();
+      if (!r.ok) throw new Error(d.error || 'Codul nu a putut fi verificat.');
+      const box = el('div', 'rez ok');
+      box.append(el('b', null, `✅ Adeverința nr. ${d.cod} este autentică.`), el('p', null, `Emisă pe ${data(d.emisa_la)} pentru ${d.nume}${d.scoli.length ? ` (${d.scoli.join(', ')})` : ''}, anul școlar ${d.an}.`));
+      const t = el('table');
+      for (const [a, b] of randuri(d)) { const tr = el('tr'); tr.append(el('td', null, a), el('td', null, b)); t.append(tr); }
+      box.append(t);
+      rez.replaceChildren(box);
+    } catch (e) {
+      const box = el('div', 'rez rau');
+      box.append(el('b', null, '⚠️ ' + e.message));
+      rez.replaceChildren(box);
+    }
+  }
+  const din = decodeURIComponent(location.pathname.split('/')[2] || '');
+  document.getElementById('cod').value = din;
+  document.getElementById('f').addEventListener('submit', (e) => { e.preventDefault(); verifica(document.getElementById('cod').value.trim().toUpperCase()); });
+  if (din) verifica(din.toUpperCase());
+</script>
+</body>
+</html>

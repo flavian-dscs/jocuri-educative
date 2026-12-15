@@ -15,6 +15,7 @@ import { stelePagina } from './views/stele.js';
 import { aziPagina } from './views/azi.js';
 import { scriemPagina } from './views/scriem.js';
 import { sedintaElev, sedintaClasa } from './views/sedinta.js';
+import { adeverintaPagina } from './views/adeverinta.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 
 const state = { user: null, orgs: [], orgId: null };
@@ -54,6 +55,7 @@ const routes = [
   ['/elev/:id', classroom.studentPage],
   ['/elev/:id/album', album.albumPage],
   ['/profil', profilePage],
+  ['/adeverinta', adeverintaPagina],
 ];
 
 function match(path) {
@@ -338,6 +340,7 @@ function layout(main, path, routeOrgId) {
       { class: 'sidebar-footer' },
       h('div', { class: 'me' }, h('div', { class: 'me-name' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : ROLE_LABEL[org?.role] || '')),
       butonSunete(),
+      u.is_superadmin ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
       navLink('/profil', '👤', 'Contul meu'),
       h('a', { href: '#', class: 'nav-link', title: 'Ieșire', onclick: logout }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')),
     ),

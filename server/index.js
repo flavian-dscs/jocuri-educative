@@ -105,6 +105,9 @@ function createApp() {
   app.use('/api', diplome.pub); // fără cont: provocarea zilnică (codul clasei sau linkul personal)
   const harta = require('./routes/harta');
   app.use('/api', harta.pub);
+  const adeverinta = require('./adeverinta');
+  app.use('/api', adeverinta.pub); // fără cont: verificarea unei adeverințe după cod
+  app.use('/api', adeverinta.prof);
   app.use('/api', require('./routes/classes'));
   app.use('/api', require('./routes/clasa-extra')); // steluțele clasei și planul zilei
   app.use('/api', require('./routes/album'));
@@ -121,6 +124,7 @@ function createApp() {
 
   app.use(express.static(PUBLIC, { extensions: ['html'], maxAge: '1h' }));
   // paginile fără cont: tema elevului și pagina părinților
+  app.get(/^\/verifica\/[A-Za-z0-9-]{4,20}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'verifica.html')));
   app.get(/^\/tema(\/[A-Za-z0-9-]{0,12})?\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'tema.html')));
   app.get(/^\/zi(\/p)?(\/[A-Za-z0-9_-]{0,40})?\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'tema.html')));
   app.get(/^\/parinte\/[A-Za-z0-9_-]{10,60}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'parinte.html')));
