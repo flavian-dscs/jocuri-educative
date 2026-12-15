@@ -154,6 +154,8 @@ if (require.main === module) {
   ensureSuperadmin();
   // SEED_DEMO=1: creează automat școala demo (util pentru serverele de test)
   if (process.env.SEED_DEMO === '1') require('./seed-demo').seedDemo();
+  // SEED_DEMO=0 (serverul adevărat): școala demo nu are ce căuta acolo, o scoatem dacă a rămas
+  if (process.env.SEED_DEMO === '0') require('./seed-demo').stergeDemo();
   const port = Number(process.env.PORT) || 3000;
   createApp().listen(port, () => console.log(`Platforma rulează la http://localhost:${port}`));
   // rezumatul de seară pentru părinți (aplicația pentru familii): verificăm la fiecare 10 minute

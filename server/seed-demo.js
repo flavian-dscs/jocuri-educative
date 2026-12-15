@@ -1,7 +1,7 @@
 'use strict';
 // Creează o școală demo cu director, profesori, clase, elevi și câteva jocuri jucate.
 // Rulare: npm run seed:demo
-const { one, run, tx } = require('./db');
+const { one, all, run, tx } = require('./db');
 const { hashPassword } = require('./auth');
 const { makeStudentUsername, duelReward, currentSchoolYear } = require('./domain');
 
@@ -170,7 +170,33 @@ console.log('  diriginte@scoala-demo.ro   – diriginte la Clasa a VI-a B');
 console.log('  profesor@scoala-demo.ro    – profesor la a II-a A și a VI-a B\n');
 }
 
-module.exports = { seedDemo };
+/**
+ * La lansare (SEED_DEMO=0): scoate școala demo și conturile ei (@scoala-demo.ro), dacă au rămas în baza de date.
+ * Totul se face într-o singură tranzacție: dacă ceva nu merge, nu se șterge nimic.
+ */
+function stergeDemo() {
+  const org = one("SELECT id FROM organizations WHERE name = ? AND email = 'secretariat@scoala-demo.ro'", DEMO_NAME);
+  const useri = all("SELECT id FROM users WHERE email LIKE '%@scoala-demo.ro'");
+  if (!org && !useri.length) return false;
+  try {
+    tx(() => {
+      if (org) run('DELETE FROM organizations WHERE id = ?', org.id);
+      for (const u of useri) {
+        // ce au creat în alte școli rămâne, doar fără autor
+        run('UPDATE licenses SET created_by = NULL WHERE created_by = ?', u.id);
+        run('UPDATE students SET created_by = NULL WHERE created_by = ?', u.id);
+        run('DELETE FROM users WHERE id = ?', u.id);
+      }
+    });
+    console.log('Școala demo a fost ștearsă (%d conturi).', useri.length);
+    return true;
+  } catch (e) {
+    console.error('Școala demo nu a putut fi ștearsă:', e.message);
+    return false;
+  }
+}
+
+module.exports = { seedDemo, stergeDemo };
 
 if (require.main === module) {
   require('./index').ensureSuperadmin();
