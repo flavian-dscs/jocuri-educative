@@ -16,6 +16,7 @@ import { aziPagina } from './views/azi.js';
 import { scriemPagina } from './views/scriem.js';
 import { sedintaElev, sedintaClasa } from './views/sedinta.js';
 import { adeverintaPagina } from './views/adeverinta.js';
+import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 
 const state = { user: null, orgs: [], orgId: null };
@@ -56,6 +57,7 @@ const routes = [
   ['/elev/:id/album', album.albumPage],
   ['/profil', profilePage],
   ['/adeverinta', adeverintaPagina],
+  ['/invita', invitaPagina],
 ];
 
 function match(path) {
@@ -199,6 +201,13 @@ async function render() {
 
   const resetare = new URLSearchParams(location.search).get('resetare');
   if (resetare && path === '/autentificare') return root.replaceChildren(await resetarePage(resetare));
+  // linkul de invitație al unui coleg: pagina se deschide și fără cont
+  const invitatie = path.match(/^\/invitatie\/([\w-]{10,40})\/?$/);
+  if (invitatie) {
+    const pag = await invitatiePagina(invitatie[1], { gata: () => ((state.user = undefined), navigate('/', { replace: true })), autPage: (t, cont) => caseta(t, ...cont) });
+    if (seq === renderSeq) root.replaceChildren(pag);
+    return;
+  }
   if (!state.user) {
     if (path !== '/autentificare') history.replaceState(null, '', '/autentificare');
     return root.replaceChildren(loginPage());
@@ -340,6 +349,7 @@ function layout(main, path, routeOrgId) {
       { class: 'sidebar-footer' },
       h('div', { class: 'me' }, h('div', { class: 'me-name' }, u.name), h('div', { class: 'me-role' }, u.is_superadmin ? ROLE_LABEL.superadmin : ROLE_LABEL[org?.role] || '')),
       butonSunete(),
+      u.is_superadmin ? null : navLink('/invita', '🤝', 'Invită un coleg'),
       u.is_superadmin ? null : navLink('/adeverinta', '🎖️', 'Adeverință portofoliu'),
       navLink('/profil', '👤', 'Contul meu'),
       h('a', { href: '#', class: 'nav-link', title: 'Ieșire', onclick: logout }, h('span', { class: 'ico' }, '🚪'), h('span', { class: 'nav-text' }, 'Ieșire')),

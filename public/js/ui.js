@@ -169,6 +169,7 @@ export function fieldEl(f) {
       max: f.max,
       step: f.step,
       autocomplete: f.autocomplete || 'off',
+      disabled: f.disabled,
     });
   }
   return h('label', { class: 'field' }, h('span', {}, f.label), input, f.hint ? h('small', { class: 'muted' }, f.hint) : null);

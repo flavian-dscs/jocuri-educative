@@ -108,6 +108,9 @@ function createApp() {
   const adeverinta = require('./adeverinta');
   app.use('/api', adeverinta.pub); // fără cont: verificarea unei adeverințe după cod
   app.use('/api', adeverinta.prof);
+  const invitatii = require('./invitatii');
+  app.use('/api', invitatii.pub); // fără cont: colegul invitat își face contul
+  app.use('/api', invitatii.prof);
   app.use('/api', require('./routes/classes'));
   app.use('/api', require('./routes/clasa-extra')); // steluțele clasei și planul zilei
   app.use('/api', require('./routes/album'));

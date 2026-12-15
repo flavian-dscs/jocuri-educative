@@ -746,3 +746,8 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 @media (max-width: 900px) { .acces-text { display: none; } }
 .banda-calendar { background: var(--info-bg); border-radius: var(--radius); padding: 10px 16px; margin-bottom: 16px; font-size: .95rem; }
 .banda-calendar[hidden] { display: none; }
+.invitatie-rand { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.invitatie-rand:last-child { border-bottom: 0; }
+.invitatie-stare { font-size: 1.3rem; }
+.invitatie-gata { background: var(--good-bg); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 6px; }
+.invitatie-link { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; word-break: break-all; font-size: .85rem; }

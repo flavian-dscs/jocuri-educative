@@ -1,0 +1,118 @@
+'use strict';
+// „Invită un coleg”: un învățător trimite un link unui coleg din altă școală. Colegul își face singur contul,
+// iar școala lui primește o lună de încercare (licență „demo”). Linkul merge o singură dată, 30 de zile.
+const crypto = require('node:crypto');
+const express = require('express');
+const { one, all, run, tx, log, db } = require('./db');
+const { HttpError, requireUser, hashPassword, validatePassword, createSession } = require('./auth');
+const { str, email: emailValid } = require('./validate');
+const E = require('./email');
+
+db.exec(`CREATE TABLE IF NOT EXISTS invitatii (
+  token       TEXT PRIMARY KEY,
+  de_la       INTEGER REFERENCES users(id) ON DELETE CASCADE,
+  org_de_la   INTEGER REFERENCES organizations(id) ON DELETE SET NULL,
+  email       TEXT NOT NULL,
+  nume        TEXT,
+  creata_la   TEXT NOT NULL DEFAULT (datetime('now')),
+  expira_la   TEXT NOT NULL,
+  folosita_la TEXT,
+  org_noua    INTEGER REFERENCES organizations(id) ON DELETE SET NULL
+)`);
+
+const ZILE_VALABILA = 30;
+const ZILE_INCERCARE = 30;
+const MAX_PE_LUNA = 10;
+const adresa = (req) => (process.env.PUBLIC_URL || `${req.protocol}://${req.get('host')}`).replace(/\/$/, '');
+const azi = () => new Date().toISOString().slice(0, 10);
+const plusZile = (n) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
+
+function valida(token) {
+  const i = one('SELECT * FROM invitatii WHERE token = ?', String(token || ''));
+  if (!i) throw new HttpError(404, 'Invitația nu există. Verifică linkul primit.');
+  if (i.folosita_la) throw new HttpError(410, 'Invitația a fost deja folosită. Intră în cont cu emailul și parola alese.');
+  if (i.expira_la < azi()) throw new HttpError(410, 'Invitația a expirat. Roagă-l pe colegul tău să-ți trimită alta.');
+  return i;
+}
+
+// ---------- profesorul care invită ----------
+const prof = express.Router();
+prof.get('/invitatii', requireUser, (req, res) => {
+  const lista = all('SELECT token, email, nume, creata_la, expira_la, folosita_la FROM invitatii WHERE de_la = ? ORDER BY creata_la DESC LIMIT 50', req.user.id);
+  res.json({
+    invitatii: lista.map((i) => ({ ...i, stare: i.folosita_la ? 'acceptata' : i.expira_la < azi() ? 'expirata' : 'trimisa', link: i.folosita_la ? null : `${adresa(req)}/invitatie/${i.token}` })),
+    ramase: Math.max(0, MAX_PE_LUNA - one("SELECT COUNT(*) AS n FROM invitatii WHERE de_la = ? AND creata_la >= datetime('now', '-30 days')", req.user.id).n),
+    email: E.configurat(),
+  });
+});
+
+prof.post('/invitatii', requireUser, async (req, res) => {
+  const email = emailValid(req.body?.email, 'Emailul colegului');
+  const nume = str(req.body?.nume, 'Numele colegului', { required: false, max: 100 }) || null;
+  if (one('SELECT id FROM users WHERE email = ?', email)) throw new HttpError(409, 'Colegul are deja cont pe platformă. Îl poate adăuga directorul școlii lui.');
+  const recente = one("SELECT COUNT(*) AS n FROM invitatii WHERE de_la = ? AND creata_la >= datetime('now', '-30 days')", req.user.id).n;
+  if (recente >= MAX_PE_LUNA) throw new HttpError(429, `Poți trimite cel mult ${MAX_PE_LUNA} invitații în 30 de zile.`);
+  if (one("SELECT token FROM invitatii WHERE de_la = ? AND email = ? AND folosita_la IS NULL AND expira_la >= ?", req.user.id, email, azi())) {
+    throw new HttpError(409, 'I-ai trimis deja o invitație acestui coleg. O găsești mai jos, cu linkul ei.');
+  }
+  const org = one('SELECT o.id, o.name FROM org_members m JOIN organizations o ON o.id = m.org_id WHERE m.user_id = ? AND m.active = 1 ORDER BY m.org_id LIMIT 1', req.user.id);
+  const token = crypto.randomBytes(18).toString('base64url');
+  run('INSERT INTO invitatii (token, de_la, org_de_la, email, nume, expira_la) VALUES (?, ?, ?, ?, ?, ?)', token, req.user.id, org?.id ?? null, email, nume, plusZile(ZILE_VALABILA));
+  log(req.user.id, org?.id ?? null, 'coleg invitat', { email });
+  const link = `${adresa(req)}/invitatie/${token}`;
+  let trimis = false;
+  if (E.configurat()) {
+    const salut = nume ? `Bună, ${E.esc(nume.split(' ')[0])}!` : 'Bună!';
+    try {
+      await E.trimite({
+        to: email,
+        subject: `${req.user.name} te invită pe platforma Jocuri educative`,
+        html: E.sablon('Te invită un coleg', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>${org ? ` (${E.esc(org.name)})` : ''} folosește la clasă <b>Jocuri educative</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei, cu lecțiile din programa claselor 0–IV.</p><p>Te invită să le încerci și tu: școala ta primește <b>o lună gratuită</b>. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep luna gratuită'),
+        text: `${req.user.name} te invită pe platforma Jocuri educative (o lună gratuită pentru școala ta): ${link}`,
+      });
+      trimis = true;
+    } catch {
+      trimis = false; // linkul se poate trimite și pe WhatsApp / SMS
+    }
+  }
+  res.status(201).json({ link, trimis });
+});
+
+// ---------- colegul invitat (fără cont) ----------
+const pub = express.Router();
+pub.get('/invitatie/:token', (req, res) => {
+  const i = valida(req.params.token);
+  const de = one('SELECT name FROM users WHERE id = ?', i.de_la);
+  const scoala = i.org_de_la ? one('SELECT name FROM organizations WHERE id = ?', i.org_de_la)?.name : null;
+  res.json({ email: i.email, nume: i.nume, de_la: de?.name || 'Un coleg', scoala_de_la: scoala, zile: ZILE_INCERCARE });
+});
+
+pub.post('/invitatie/:token', (req, res) => {
+  const i = valida(req.params.token);
+  const b = req.body || {};
+  const nume = str(b.nume, 'Numele tău', { max: 100 });
+  const scoala = str(b.scoala, 'Numele școlii', { max: 150 });
+  const localitate = str(b.localitate, 'Localitatea', { max: 80 });
+  const judet = str(b.judet, 'Județul', { required: false, max: 40 }) || null;
+  validatePassword(b.parola);
+  if (!b.acord) throw new HttpError(400, 'Ca să continui, bifează acordul cu Termenii și Politica de confidențialitate.');
+  if (one('SELECT id FROM users WHERE email = ?', i.email)) throw new HttpError(409, 'Există deja un cont cu acest email. Intră în cont din pagina de autentificare.');
+  const userId = tx(() => {
+    const o = run('INSERT INTO organizations (name, type, city, county, email, notes) VALUES (?, ?, ?, ?, ?, ?)', scoala, 'scoala', localitate, judet, i.email, `Creată prin invitația unui coleg (utilizatorul #${i.de_la}).`);
+    const orgId = Number(o.lastInsertRowid);
+    run(
+      `INSERT INTO licenses (org_id, plan, max_students, max_teachers, starts_on, ends_on, notes) VALUES (?, 'demo', 60, 3, ?, ?, ?)`,
+      orgId, azi(), plusZile(ZILE_INCERCARE), 'O lună de încercare, din invitația unui coleg.',
+    );
+    const u = run("INSERT INTO users (email, name, password_hash, must_change_password, acord_la) VALUES (?, ?, ?, 0, datetime('now'))", i.email, nume, hashPassword(b.parola));
+    const id = Number(u.lastInsertRowid);
+    run("INSERT INTO org_members (org_id, user_id, role) VALUES (?, ?, 'director')", orgId, id);
+    run("UPDATE invitatii SET folosita_la = datetime('now'), org_noua = ? WHERE token = ?", orgId, i.token);
+    log(id, orgId, 'școală creată din invitație', { scoala, 'invitat de': one('SELECT name FROM users WHERE id = ?', i.de_la)?.name || '' });
+    return id;
+  });
+  createSession(res, userId);
+  res.status(201).json({ ok: true });
+});
+
+module.exports = { pub, prof, ZILE_INCERCARE };

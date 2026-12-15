@@ -62,6 +62,11 @@ async function loadOrg(orgId) {
 
 function licenseNotice(info) {
   const st = info.license;
+  if (st.license?.plan === 'demo' && ['activa', 'expira_curand'].includes(st.status)) {
+    return h('div', { class: 'card', style: { background: 'var(--good-bg)', marginBottom: '16px' } },
+      h('b', {}, `🎁 Luna gratuită: toate jocurile, până pe ${fmtDate(st.license.ends_on)} (${st.daysLeft === 1 ? 'o zi' : `${st.daysLeft} zile`}).`),
+      h('div', { class: 'small' }, 'Pentru licența pe tot anul școlar, scrie-ne la contact@digitalitysmart.ro.'));
+  }
   if (st.status === 'activa') return null;
   const msg = {
     expira_curand: `Licența școlii expiră în ${st.daysLeft} zile (${fmtDate(st.license?.ends_on)}). Contactează-ne pentru reînnoire.`,
