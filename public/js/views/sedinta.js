@@ -74,7 +74,7 @@ function fisaHtml(f, antet, L, { obs, comun, linii }) {
       <div><h2>🎯 Mai exersăm</h2>${lista(f.invatare.greutati, 'Nicio lecție sub 60% răspunsuri corecte. 👏')}</div>
     </div>
     <h2>Steluțele primite în clasă</h2>
-    ${f.stele.total ? `<div class="pastile">${f.stele.pe_motive.map((m) => `<span>${esc(m.icon)} ${esc(m.nume)} <b>× ${m.n}</b></span>`).join('')}</div>` : '<div class="gol">Încă nicio steluță în această perioadă.</div>'}
+    ${f.stele.total ? `<div class="pastile">${f.stele.pe_motive.map((m) => `<span>${m.icon === '🧹' ? `<img src="${location.origin}/img/emoji/1f9f9.svg" alt="🧹" style="height:1em;vertical-align:-0.12em">` : esc(m.icon)} ${esc(m.nume)} <b>× ${m.n}</b></span>`).join('')}</div>` : '<div class="gol">Încă nicio steluță în această perioadă.</div>'}
     <h2>Ce putem face acasă</h2><ul>${acasa.join('')}</ul>
     <h2>Observațiile învățătorului</h2>
     ${observatii ? `<div class="obs">${esc(observatii)}</div>` : ''}

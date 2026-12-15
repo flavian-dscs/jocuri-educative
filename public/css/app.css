@@ -798,3 +798,4 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .carte-jos small { color: var(--muted, #777); }
 .carte-chenar.citita { background: #f4fbf3; }
 .carte-bifa { position: absolute; top: 8px; right: 10px; background: #22c55e; color: #fff; border-radius: 50%; width: 24px; height: 24px; display: grid; place-items: center; font-weight: 900; font-size: .85rem; }
+img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .05em; vertical-align: -.15em; pointer-events: none; }

@@ -5,6 +5,9 @@ import { h, card, pageHead, toast, formModal, timeAgo } from '../ui.js';
 import { avatar } from '../avatar.js';
 import { sunet, confetti } from '../sunete.js';
 
+// iconița noastră pentru „Ordine și curățenie” (mătura lipsește pe multe table și tablete)
+const icon = (e) => (e === '🧹' ? h('img', { class: 'emoji-rezerva', src: '/img/emoji/1f9f9.svg', alt: '🧹', draggable: false }) : e);
+
 export async function stelePagina({ params }) {
   const [d, s0] = await Promise.all([api.get(`/classes/${params.id}`), api.get(`/classes/${params.id}/stele`)]);
   const c = d.class;
@@ -32,7 +35,7 @@ export async function stelePagina({ params }) {
         sunet('clic');
         deseneazaMotive();
       },
-    }, h('span', {}, m.icon), m.nume)));
+    }, h('span', {}, icon(m.icon)), m.nume)));
   }
 
   function deseneazaProgres() {
@@ -76,7 +79,7 @@ export async function stelePagina({ params }) {
       h('h3', {}, 'Ultimele steluțe'),
       st.recente.length
         ? h('div', {}, st.recente.map((r) => h('div', { class: 'stele-recent' },
-            h('span', {}, M(r.motiv).icon), h('b', {}, r.first_name), h('span', { class: 'muted' }, M(r.motiv).nume), h('span', { class: 'muted small' }, timeAgo(r.created_at)),
+            h('span', {}, icon(M(r.motiv).icon)), h('b', {}, r.first_name), h('span', { class: 'muted' }, M(r.motiv).nume), h('span', { class: 'muted small' }, timeAgo(r.created_at)),
             h('button', { class: 'btn btn-sm', title: 'Anulează steluța', onclick: () => anuleaza([r.id]) }, '↩'))))
         : h('div', { class: 'muted' }, 'Încă nicio steluță. Alege motivul de sus, apoi apasă pe un copil.'),
     );
@@ -174,6 +177,6 @@ export function steleElevCard(stele) {
     stele.total
       ? h('div', { class: 'stele-elev' },
           h('p', {}, 'Săptămâna aceasta: ', h('b', {}, stele.saptamana)),
-          h('div', { class: 'stele-elev-motive' }, stele.pe_motive.map((m) => h('span', { class: 'stele-pastila' }, `${m.icon} ${m.nume}`, h('b', {}, ` × ${m.n}`)))))
+          h('div', { class: 'stele-elev-motive' }, stele.pe_motive.map((m) => h('span', { class: 'stele-pastila' }, icon(m.icon), ` ${m.nume}`, h('b', {}, ` × ${m.n}`)))))
       : h('div', { class: 'empty' }, 'Încă nicio steluță. Se dau din pagina clasei, butonul „⭐ Steluțe”.'));
 }
