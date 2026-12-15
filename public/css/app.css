@@ -751,3 +751,11 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .invitatie-stare { font-size: 1.3rem; }
 .invitatie-gata { background: var(--good-bg); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 6px; }
 .invitatie-link { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; word-break: break-all; font-size: .85rem; }
+/* Ghidul de pornire */
+.ghid-umbra { position: fixed; inset: 0; background: rgba(20, 24, 40, .55); z-index: 900; }
+.ghid-lumina { position: fixed; z-index: 901; border-radius: 10px; box-shadow: 0 0 0 4px #ffd54a, 0 0 0 9999px rgba(20, 24, 40, .55); pointer-events: none; transition: all .25s ease; }
+.ghid-bula { position: fixed; z-index: 902; width: min(360px, calc(100vw - 24px)); background: #fff; color: var(--ink, #222); border-radius: 14px; padding: 16px 18px; box-shadow: 0 12px 40px rgba(0, 0, 0, .3); }
+.ghid-bula h3 { margin: 4px 0 6px; font-size: 1.15rem; }
+.ghid-bula p { margin: 0 0 14px; line-height: 1.5; }
+.ghid-pas { font-size: .8rem; color: var(--muted, #777); font-weight: 700; }
+.ghid-butoane { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }

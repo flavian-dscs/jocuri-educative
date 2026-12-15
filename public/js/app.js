@@ -18,6 +18,7 @@ import { sedintaElev, sedintaClasa } from './views/sedinta.js';
 import { adeverintaPagina } from './views/adeverinta.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
+import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 
 const state = { user: null, orgs: [], orgId: null };
 const root = document.getElementById('app');
@@ -218,7 +219,7 @@ async function render() {
   }
   if (!state.user.acord) return root.replaceChildren(acordPage());
   if (path === '/' || path === '/autentificare' || path === '/schimba-parola') return navigate(homePath(), { replace: true });
-  if (!state.user.is_superadmin) (pregatesteAutomat(), pastreazaClasele());
+  if (!state.user.is_superadmin) (pregatesteAutomat(), pastreazaClasele(), ghidLaPrimaIntrare(state.user.id));
 
   const r = match(path);
   if (r?.params.orgId) setOrg(Number(r.params.orgId));
@@ -486,7 +487,8 @@ function baraSus(path) {
       h('button', { class: 'btn btn-sm', title: 'Scris mai mic', 'aria-label': 'Scris mai mic', onclick: () => schimba(-1) }, 'A−'),
       procent,
       h('button', { class: 'btn btn-sm', title: 'Scris mai mare', 'aria-label': 'Scris mai mare', onclick: () => schimba(1) }, 'A+'),
-      butoaneAcces()));
+      butoaneAcces(),
+      state.user.is_superadmin ? null : h('button', { class: 'btn btn-sm buton-ghid', title: 'Ghidul de pornire: îți arăt din nou unde sunt lucrurile', onclick: () => pornesteGhid(state.user.id) }, h('span', { 'aria-hidden': 'true' }, '❓'), h('span', { class: 'acces-text' }, 'Ghid'))));
 }
 
 // Butonul de sunete (pornit/oprit), ținut minte pe acest calculator
