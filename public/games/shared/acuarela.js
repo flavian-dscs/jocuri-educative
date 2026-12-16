@@ -349,7 +349,7 @@
       this.cai = desen.piese.map((p) => new Path2D(p.cale));
       this.el = document.createElement('div');
       this.el.className = 'acuarela-plansa';
-      Object.assign(this.el.style, { position: 'relative', aspectRatio: '1', touchAction: 'none', userSelect: 'none', borderRadius: '10px', overflow: 'hidden', boxShadow: '0 2px 10px rgba(60,40,20,.18)' });
+      Object.assign(this.el.style, { position: 'relative', isolation: 'isolate', aspectRatio: '1', touchAction: 'none', userSelect: 'none', borderRadius: '10px', overflow: 'hidden', boxShadow: '0 2px 10px rgba(60,40,20,.18)' });
       const strat = (nume, extra = {}) => {
         const c = panzaNoua(this.N);
         c.className = 'acuarela-' + nume;
@@ -463,12 +463,24 @@
       x.restore();
     }
 
+    /** O pânză de lucru, refolosită (curată) la fiecare pată, în loc de una nouă de fiecare dată. */
+    _curat(nume) {
+      const c = (this[nume] ||= panzaNoua(this.N));
+      const x = c.getContext('2d');
+      x.setTransform(1, 0, 0, 1, 0, 0);
+      x.globalCompositeOperation = 'source-over';
+      x.globalAlpha = 1;
+      x.filter = 'none';
+      x.clearRect(0, 0, c.width, c.height);
+      return c;
+    }
+
     /** Pata se usucă: pigmentul se adună pe margini, hârtia îi dă granulație, culoarea se așază peste celelalte. */
     usuca(apa = false) {
       const N = this.N;
       const u = this.umed;
       this.taie();
-      const blur = panzaNoua(N);
+      const blur = this._curat('_blur');
       const bx = blur.getContext('2d');
       bx.filter = `blur(${Math.round(3.5 * this.k)}px)`;
       bx.drawImage(u, 0, 0);
@@ -482,7 +494,7 @@
         v.drawImage(blur, 0, 0);
       } else {
         // marginea mai închisă: pata minus varianta ei încețoșată
-        const rama = panzaNoua(N);
+        const rama = this._curat('_rama');
         const rx = rama.getContext('2d');
         rx.drawImage(u, 0, 0);
         rx.globalCompositeOperation = 'destination-out';
@@ -513,19 +525,24 @@
       u.getContext('2d').clearRect(0, 0, N, N);
     }
 
+    // Pașii pentru „înapoi” se țin în memoria obișnuită (ImageData), nu ca pânze: pânzele stau în
+    // memoria plăcii video, iar pe tablele interactive (3 copii × 15 pași) aceasta se umplea și
+    // ecranul se înnegrea.
     salveazaPas() {
-      const c = panzaNoua(this.N);
-      c.getContext('2d').drawImage(this.vopsea, 0, 0);
-      this.istoric.push(c);
-      if (this.istoric.length > 15) this.istoric.shift();
+      this.istoric.push(this.vopsea.getContext('2d').getImageData(0, 0, this.N, this.N));
+      if (this.istoric.length > 10) this.istoric.shift();
     }
     inapoi() {
       const c = this.istoric.pop();
       if (!c) return false;
-      const v = this.vopsea.getContext('2d');
-      v.clearRect(0, 0, this.N, this.N);
-      v.drawImage(c, 0, 0);
+      this.vopsea.getContext('2d').putImageData(c, 0, 0);
       return true;
+    }
+    /** Eliberează pe loc memoria pânzelor (nu mai așteptăm curățenia browserului). */
+    elibereaza() {
+      this.blocat = true;
+      this.istoric = [];
+      for (const c of [this.hartie, this.vopsea, this.umed, this.contur, this.masca, this._blur, this._rama]) if (c) c.width = c.height = 0;
     }
     sterge() {
       this.salveazaPas();
@@ -696,6 +713,7 @@
     const p = new Plansa(desen, { marime: Math.max(200, marime * 2) });
     if (pictat) p.completeaza();
     const c = p.imagine(marime);
+    p.elibereaza();
     c.className = 'acuarela-mini';
     return c;
   }

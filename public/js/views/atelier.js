@@ -62,6 +62,7 @@ export async function atelierPagina({ params }) {
     const scena = h('div', { class: `atelier-scena n${cati}` });
     const inchide = () => {
       if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+      for (const k of colturi.children) k.elibereaza?.();
       scena.remove();
     };
     const colturi = h('div', { class: 'at-colturi' });
@@ -78,6 +79,7 @@ export async function atelierPagina({ params }) {
       colturi,
     );
     for (let i = 0; i < cati; i++) colturi.append(colt(i));
+    atingeriSimultane(scena);
     pagina.append(scena);
     scena.requestFullscreen?.().catch(() => {});
 
@@ -87,7 +89,10 @@ export async function atelierPagina({ params }) {
       let elev = null;
       let plansa = null;
       let salvat = false;
-      el.nesalvat = () => plansa && plansa.aPictat() && !salvat;
+      let neplecata = null; // pictura terminată care nu a ajuns încă pe server
+      el.nesalvat = () => !!neplecata || (plansa && plansa.aPictat() && !salvat);
+      const elibereaza = () => (plansa?.elibereaza(), (plansa = null));
+      el.elibereaza = elibereaza;
 
       function alegeNume() {
         el.replaceChildren(
@@ -100,13 +105,14 @@ export async function atelierPagina({ params }) {
       function alegeDesen() {
         el.replaceChildren(
           h('div', { class: 'at-sus' },
-            h('button', { class: 'btn btn-sm', onclick: () => (elev && ocupati.delete(elev.id), alegeNume()) }, '←'),
+            h('button', { class: 'btn btn-sm', onclick: () => (elev && ocupati.delete(elev.id), (neplecata = null), alegeNume()) }, '←'),
             h('h2', { class: 'at-titlu' }, elev ? `${numeElev(elev)}, ce pictezi?` : 'Ce pictezi?')),
           h('div', { class: 'at-desene' },
             [...A.inOrdine(), FOAIE].map((x) => h('button', { class: `at-desen-btn ${sezon.has(x) ? 'sezon' : ''}`, onclick: () => picteaza(x) }, A.miniatura(x, { marime: 140 }), h('span', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null))),
         );
       }
       function picteaza(desen) {
+        elibereaza();
         salvat = false;
         plansa = new A.Plansa(desen, { interactiv: true, raza: 14, culoare: A.CULORI[0].c });
         plansa.onPictat = () => btnInapoi.disabled = !plansa.istoric.length;
@@ -140,6 +146,7 @@ export async function atelierPagina({ params }) {
           h('div', { class: 'at-sus' },
             h('button', { class: 'btn btn-sm', title: 'Alt desen', onclick: async () => {
               if (plansa.aPictat() && !salvat && !(await confirmModal({ title: 'Alegi alt desen?', message: 'Pictura de acum nu s-a salvat. O lași baltă?', confirmLabel: 'Da, alt desen' }))) return;
+              elibereaza();
               alegeDesen();
             } }, '←'),
             h('b', { class: 'at-cine' }, elev ? numeElev(elev) : '🙂', ` · ${desen.icon} ${desen.nume}`),
@@ -155,6 +162,13 @@ export async function atelierPagina({ params }) {
       async function termina(desen) {
         if (!plansa.aPictat()) return toast('Pictează mai întâi ceva pe foaie. 🙂');
         const imagine = plansa.exporta('image/jpeg', 0.88);
+        elibereaza(); // pictura e acum în imagine: pânzele nu mai trebuie ținute în memoria tablei
+        if (elev) neplecata = imagine;
+        salveaza(desen, imagine);
+        sunet('fanfara');
+        confetti();
+      }
+      async function salveaza(desen, imagine) {
         const titlu = desen.id === 'liber' ? 'Pictura mea' : desen.nume;
         const stare = h('p', { class: 'at-stare' }, elev ? 'Se salvează…' : 'Pictura nu are nume, deci nu se salvează în galerie. O poți descărca.');
         const descarca = h('a', { class: 'btn', href: imagine, download: `${elev ? elev.first_name : 'pictura'}-${desen.id}.jpg` }, '⬇️ Descarcă');
@@ -163,14 +177,18 @@ export async function atelierPagina({ params }) {
             h('h2', { class: 'at-titlu' }, elev ? `Bravo, ${elev.first_name}! 🎉` : 'Bravo! 🎉'),
             h('img', { class: 'at-tablou', src: imagine, alt: titlu }),
             stare,
-            h('div', { class: 'at-final-btn' }, descarca, h('button', { class: 'btn btn-primary', onclick: () => (elev && ocupati.delete(elev.id), alegeNume()) }, '🎨 Urmează alt copil'))),
+            h('div', { class: 'at-final-btn' }, descarca, h('button', { class: 'btn btn-primary', onclick: async () => {
+              if (neplecata && !(await confirmModal({ title: 'Pictura nu s-a salvat', message: 'Dacă treci la alt copil, pictura de acum se pierde. O poți descărca înainte.', confirmLabel: 'Treci mai departe' }))) return;
+              neplecata = null;
+              if (elev) ocupati.delete(elev.id);
+              alegeNume();
+            } }, '🎨 Urmează alt copil'))),
         );
-        sunet('fanfara');
-        confetti();
         if (!elev) return;
         try {
           const r = await api.post('/desene', { student_id: elev.id, desen: desen.id, titlu, imagine, trimite: laParinti });
           salvat = true;
+          neplecata = null;
           stare.textContent = `✅ Salvată în galeria ${alCui(elev.first_name, elev.gender)}.` + (laParinti ? (r.parinti ? ' 📨 Am trimis-o și părinților.' : ' (Părinții nu au încă aplicația familiei.)') : '');
           for (const dp of r.diplome || []) {
             const fin = el.querySelector('.at-final');
@@ -180,7 +198,7 @@ export async function atelierPagina({ params }) {
           if (!r.diplome?.length && r.urmatoarea) stare.append(h('small', { class: 'at-pana' }, `🎨 ${r.total} ${r.total === 1 ? 'pictură' : 'picturi'} · încă ${r.urmatoarea.n - r.total} până la diploma „${r.urmatoarea.title.replace('!', '')}”`));
         } catch (e) {
           stare.textContent = `Nu am putut salva: ${e.message}`;
-          stare.append(' ', h('button', { class: 'btn btn-sm', onclick: () => termina(desen) }, 'Încearcă din nou'));
+          stare.append(' ', h('button', { class: 'btn btn-sm', onclick: () => salveaza(desen, imagine) }, 'Încearcă din nou'));
         }
       }
       alegeNume();
@@ -189,6 +207,33 @@ export async function atelierPagina({ params }) {
   }
 
   return pagina;
+}
+
+// Pe tablă pictează mai mulți copii deodată. Cât timp un copil ține degetul pe foaie, browserul
+// nu mai transformă atingerile celorlalți în „click” (click-ul vine doar de la primul deget de pe
+// ecran), deci butoanele lor (culori, pensule, „Am terminat”) nu răspundeau. Aici le apăsăm noi,
+// când degetul se ridică tot pe butonul pe care a coborât; un click venit totuși și de la browser
+// pentru aceeași atingere e ignorat, ca să nu se apese de două ori.
+function atingeriSimultane(scena) {
+  const jos = new Map();
+  scena.addEventListener('pointerdown', (e) => {
+    if (e.pointerType === 'mouse' || e.isPrimary) return;
+    const b = e.target.closest?.('button');
+    if (b && !b.disabled) jos.set(e.pointerId, b);
+  });
+  scena.addEventListener('pointerup', (e) => {
+    const b = jos.get(e.pointerId);
+    jos.delete(e.pointerId);
+    if (!b || b.disabled || !b.isConnected) return;
+    if (document.elementFromPoint(e.clientX, e.clientY)?.closest('button') !== b) return;
+    b._atinsLa = performance.now();
+    b.click();
+  });
+  scena.addEventListener('pointercancel', (e) => jos.delete(e.pointerId));
+  scena.addEventListener('click', (e) => {
+    const b = e.target.closest?.('button');
+    if (e.isTrusted && b && performance.now() - (b._atinsLa || -1e9) < 800) e.stopImmediatePropagation(), e.preventDefault();
+  }, true);
 }
 
 // ---------- expoziția: picturile, pe rând, ca într-o galerie de artă ----------
