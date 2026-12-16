@@ -4,12 +4,12 @@
 export const ID = 'peste-10';
 
 // ---------- lecția: un dialog, pas cu pas ----------
-// fiecare pas: cine vorbește (B = Bufnița, C = copilul), textul, poza personajului,
+// fiecare pas: cine vorbește (B = Cifo, profesorul, C = copilul), textul, poza personajului,
 // starea tablei (se adună de la un pas la altul, ca să se poată sări oriunde) și, uneori, o întrebare.
 export const CAPITOLE = ['Pornim', 'Facem 10', 'Încearcă tu', 'Regula'];
 export const PASI = [
-  { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Doamna Bufnița. Azi învățăm un truc grozav: cum adunăm când trecem peste zece.' },
-  { c: 'C', poza: 'saluta', t: 'Bună ziua, Doamna Bufnița! Am o problemă: cât face opt plus cinci? Nu am destule degete!', s: { creta: ['8 + 5 = ?'] } },
+  { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Cifo. Azi învățăm un truc grozav: cum adunăm când trecem peste zece.' },
+  { c: 'C', poza: 'saluta', t: 'Bună, Cifo! Am o problemă: cât face opt plus cinci? Nu am destule degete!', s: { creta: ['8 + 5 = ?'] } },
   { c: 'B', poza: 'arata', t: 'Hai să ne uităm la mere. Uite o cutie cu zece locuri. Punem în ea opt mere roșii.', s: { cadru: true, rosii: 8 } },
   { c: 'B', poza: 'arata', t: 'Și mai avem cinci mere verzi, aici, alături.', s: { verzi: 5 } },
   { c: 'C', poza: 'gandeste', t: 'Și acum le număr pe toate, unul câte unul?' },
@@ -44,7 +44,7 @@ export function rostire(t, gen) {
 export const pronunta = (t) => t.replace(/\s*\+\s*/g, ' plus ').replace(/\s*=\s*/g, ' egal ').replace(/\s+/g, ' ').trim();
 
 // Toate replicile care se aud, o singură dată fiecare: { cine, text }.
-// cine: B = Bufnița, CM = copilul (băiat), CF = copilul (fată).
+// cine: B = Cifo, CM = copilul (băiat), CF = copilul (fată).
 export function replici() {
   const r = new Map();
   const adauga = (cine, t) => r.set(`${cine}|${pronunta(t)}`, { cine, text: pronunta(t) });

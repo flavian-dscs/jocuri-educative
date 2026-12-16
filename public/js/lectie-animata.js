@@ -1,4 +1,4 @@
-// Lecția animată (de probă): Doamna Bufnița îl învață pe copil adunarea cu trecere peste 10.
+// Lecția animată (de probă): Cifo, mascota matematicii, îl învață pe copil adunarea cu trecere peste 10.
 // Copilul apare în lecție cu personajul lui (avatarul din aplicație), pune întrebări și răspunde.
 // Totul se desenează în pagină (nu e un fișier video): se poate opri, relua, sări la un capitol,
 // iar textul se poate corecta oricând. După lecție: 5 exerciții de recapitulare, apoi un joc.
@@ -22,26 +22,8 @@ const $ = (tag, props = {}, ...copii) => {
 const somn = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------- personajele ----------
-const BUFNITA = `<svg viewBox="0 0 220 300" width="100%" height="100%" overflow="visible">
-  <g stroke="#e08a00" stroke-width="7" stroke-linecap="round"><path d="M86 278v16M76 280l-8 12M96 280l8 12"/><path d="M134 278v16M124 280l-8 12M144 280l8 12"/></g>
-  <g class="bf-aripa st"><path d="M44 152Q6 214 42 266Q64 226 62 160Z" fill="#6d4c41"/></g>
-  <ellipse cx="110" cy="192" rx="76" ry="94" fill="#8d6e63"/>
-  <ellipse cx="110" cy="212" rx="52" ry="68" fill="#e7dcd4"/>
-  <g fill="none" stroke="#c9b6a9" stroke-width="3"><path d="M84 190q8 8 16 0M108 190q8 8 16 0M96 212q8 8 16 0M120 212q8 8 16 0M84 234q8 8 16 0M108 234q8 8 16 0"/></g>
-  <g class="bf-aripa dr"><path d="M176 152Q214 214 178 266Q156 226 158 160Z" fill="#6d4c41"/></g>
-  <path d="M44 66L58 18L86 56Z" fill="#6d4c41"/><path d="M176 66L162 18L134 56Z" fill="#6d4c41"/>
-  <ellipse cx="110" cy="86" rx="74" ry="60" fill="#8d6e63"/>
-  <ellipse cx="82" cy="88" rx="32" ry="31" fill="#f3ece6"/><ellipse cx="138" cy="88" rx="32" ry="31" fill="#f3ece6"/>
-  <g class="bf-ochi"><circle cx="82" cy="88" r="17" fill="#fff"/><circle cx="138" cy="88" r="17" fill="#fff"/>
-    <circle cx="86" cy="90" r="9.5" fill="#3e2723"/><circle cx="142" cy="90" r="9.5" fill="#3e2723"/>
-    <circle cx="89" cy="86" r="3.2" fill="#fff"/><circle cx="145" cy="86" r="3.2" fill="#fff"/></g>
-  <g fill="none" stroke="#37474f" stroke-width="4"><circle cx="82" cy="88" r="23"/><circle cx="138" cy="88" r="23"/><path d="M105 86q5 -5 10 0"/></g>
-  <path class="bf-jos" d="M101 110L119 110L110 128Z" fill="#ef8f00"/>
-  <path d="M98 100L122 100L110 118Z" fill="#ffb300"/>
-  <ellipse cx="62" cy="116" rx="10" ry="6" fill="#f4a3a3" opacity=".6"/><ellipse cx="158" cy="116" rx="10" ry="6" fill="#f4a3a3" opacity=".6"/>
-  <path d="M56 36L110 16L164 36L110 56Z" fill="#263238"/><rect x="86" y="40" width="48" height="16" rx="3" fill="#263238"/>
-  <path d="M110 36L160 44V70" stroke="#ffc61a" stroke-width="3" fill="none"/><circle cx="160" cy="74" r="6" fill="#ffc61a"/>
-</svg>`;
+// Profesorul lecției: mascota materiei (la matematică, Cifo).
+const PROFESOR = { nume: 'Cifo', img: '/img/mascote/cifo-512.webp' };
 const MAR = (c) => `<svg viewBox="0 0 40 40" width="100%" height="100%"><path d="M20 11c-4-4-15-3-15 8 0 10 7 18 15 16 8 2 15-6 15-16 0-11-11-12-15-8z" fill="${c}" stroke="rgba(0,0,0,.25)" stroke-width="1"/><path d="M20 11q1-6 5-8" stroke="#5d4037" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M21 8q6-5 11 0q-6 3-11 0z" fill="#4caf50"/><ellipse cx="12" cy="18" rx="3" ry="5" fill="#fff" opacity=".4"/></svg>`;
 
 const FUNDAL = `<svg viewBox="0 0 1600 900" width="100%" height="100%" preserveAspectRatio="none">
@@ -147,15 +129,14 @@ export async function porneste() {
   tabla.append(creta, regula);
   scena.append(tabla);
 
-  const bufnita = $('div', { class: 'personaj bufnita', html: BUFNITA });
-  bufnita.prepend($('div', { class: 'umbra' }));
+  const profesor = $('div', { class: 'personaj profesor' }, $('div', { class: 'umbra' }), $('img', { src: PROFESOR.img, alt: PROFESOR.nume, draggable: 'false' }));
   const pers = $('div', { class: 'personaj copil' }, $('div', { class: 'umbra' }), $('div', { class: 'gand' }, '🤔'), $('div', { class: 'mana' }, '👋'));
   const avatarEl = $('div', { class: 'avatar-svg', style: { width: '100%', height: '100%' } });
   pers.append(avatarEl);
-  scena.append(bufnita, pers);
-  const PERS = { B: bufnita, C: pers };
+  scena.append(profesor, pers);
+  const PERS = { B: profesor, C: pers };
 
-  const balon = { B: $('div', { class: 'balon b-bufnita' }), C: $('div', { class: 'balon b-copil' }) };
+  const balon = { B: $('div', { class: 'balon b-profesor' }), C: $('div', { class: 'balon b-copil' }) };
   scena.append(balon.B, balon.C);
   const intrebare = $('div', { class: 'intrebare' });
   scena.append(intrebare);
@@ -234,7 +215,7 @@ export async function porneste() {
     for (const p of Object.values(PERS)) p.classList.remove('vorbeste', 'arata', 'saluta', 'gandeste', 'bucuros');
   }
   async function vorbeste(cine, sablon, poza, tok) {
-    const nume = cine === 'B' ? 'Doamna Bufnița' : copil.nume || 'Eu';
+    const nume = cine === 'B' ? PROFESOR.nume : copil.nume || 'Eu';
     balon[cine].replaceChildren($('b', { class: 'cine' }, nume), text(sablon));
     balon[cine === 'B' ? 'C' : 'B'].classList.remove('vizibil');
     balon[cine].classList.add('vizibil');

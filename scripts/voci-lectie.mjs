@@ -57,7 +57,7 @@ if (comanda === 'voci') {
   const { voices } = await (await cere(`/v1/shared-voices?page_size=40&language=ro${gen}`)).json();
   for (const v of voices) console.log(`${v.voice_id}  ${v.name}  ·  ${[v.gender, v.age, v.accent, v.use_case].filter(Boolean).join(', ')}  ·  ${v.preview_url || ''}`);
 } else if (comanda === 'mostra') {
-  const [voce, text = 'Bună! Eu sunt Doamna Bufnița. Azi învățăm un truc grozav: cum adunăm când trecem peste zece.'] = rest;
+  const [voce, text = 'Bună! Eu sunt Cifo. Azi învățăm un truc grozav: cum adunăm când trecem peste zece.'] = rest;
   const a = argumente(rest.slice(2));
   const iesire = a.iesire || path.join(process.env.TMPDIR || '/tmp', `mostra-${voce}.mp3`);
   await writeFile(iesire, await tts(voce, text, a.model || 'eleven_multilingual_v2', SETARI.B));
@@ -67,7 +67,7 @@ if (comanda === 'voci') {
   const lectie = a.lectie || 'peste-10';
   const model = a.model || 'eleven_multilingual_v2';
   const voci = { B: a.B, CM: a.CM, CF: a.CF || a.CM };
-  if (!voci.B || !voci.CM) throw new Error('Lipsește --B (Bufnița) sau --CM (copilul).');
+  if (!voci.B || !voci.CM) throw new Error('Lipsește --B (profesorul) sau --CM (copilul).');
   const { replici, ID } = await import(`../public/js/lectii-animate/${lectie}.mjs`);
   const dosar = path.join(RADACINA, 'public/audio/lectii', ID);
   await mkdir(dosar, { recursive: true });

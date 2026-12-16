@@ -39,7 +39,10 @@
   .regula i { font-style: normal; display: inline-grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: #2c5a40; color: #fff; flex: none; }
   /* personajele */
   .personaj { position: absolute; bottom: 70px; transition: transform .4s; }
-  .bufnita { left: 70px; width: 330px; height: 450px; }
+  .profesor { left: 60px; width: 360px; height: 400px; transform-origin: 50% 100%; }
+  .profesor img { position: relative; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; filter: drop-shadow(0 10px 12px rgba(0,0,0,.18)); }
+  .profesor.arata img { transform: rotate(6deg) translateX(14px); transition: transform .4s; }
+  .profesor img { transition: transform .4s; }
   .copil { right: 90px; width: 300px; height: 400px; }
   .copil .avatar-svg { width: 100%; height: 100%; transform: scaleX(-1); }
   .personaj .umbra { position: absolute; left: 15%; right: 15%; bottom: -12px; height: 26px; border-radius: 50%; background: rgba(0,0,0,.18); }
@@ -50,16 +53,6 @@
   .personaj.gandeste { transform: rotate(-6deg); }
   .personaj.saluta { animation: saluta .6s ease-in-out 3; }
   @keyframes saluta { 25% { transform: rotate(-7deg); } 75% { transform: rotate(7deg); } }
-  .bf-ochi { transform-origin: 110px 86px; animation: clipeste 4.5s infinite; }
-  @keyframes clipeste { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.08); } }
-  .bf-jos { transition: transform .1s; }
-  .vorbeste .bf-jos { animation: cioc .22s infinite alternate; }
-  @keyframes cioc { to { transform: translateY(9px); } }
-  .bf-aripa { transition: transform .5s; transform-box: view-box; }
-  .bf-aripa.dr { transform-origin: 176px 168px; }
-  .arata .bf-aripa.dr { transform: rotate(-72deg); }
-  .saluta .bf-aripa.st, .bucuros .bf-aripa.st { animation: flutura .3s infinite alternate; transform-origin: 44px 168px; }
-  @keyframes flutura { to { transform: rotate(40deg); } }
   .mana { position: absolute; font-size: 70px; left: -10px; top: 120px; opacity: 0; transform-origin: bottom center; }
   .saluta .mana { opacity: 1; animation: saluta .6s ease-in-out 3; }
   .gand { position: absolute; right: 40px; top: -40px; font-size: 64px; opacity: 0; transition: opacity .3s; }
@@ -68,11 +61,11 @@
   .balon { position: absolute; max-width: 560px; padding: 20px 26px; border-radius: 26px; background: #fff; font-size: 29px; font-weight: 700; line-height: 1.28; color: #1f2937; box-shadow: 0 8px 24px rgba(0,0,0,.18); opacity: 0; transform: scale(.85); transition: .25s; }
   .balon.vizibil { opacity: 1; transform: none; }
   .balon b.cine { display: block; font-size: 19px; font-weight: 900; margin-bottom: 4px; }
-  .balon.b-bufnita { left: 24px; bottom: 505px; max-width: 430px; border-bottom-left-radius: 6px; }
-  .balon.b-bufnita::after, .balon.b-copil::after { content: ''; position: absolute; bottom: -22px; width: 0; height: 0; border: 12px solid transparent; border-top: 14px solid #fff; }
-  .balon.b-bufnita::after { left: 120px; }
+  .balon.b-profesor { left: 24px; bottom: 505px; max-width: 430px; border-bottom-left-radius: 6px; }
+  .balon.b-profesor::after, .balon.b-copil::after { content: ''; position: absolute; bottom: -22px; width: 0; height: 0; border: 12px solid transparent; border-top: 14px solid #fff; }
+  .balon.b-profesor::after { left: 120px; }
   .balon.b-copil::after { right: 130px; }
-  .balon.b-bufnita b.cine { color: #8d6e63; }
+  .balon.b-profesor b.cine { color: #2563c9; }
   .balon.b-copil { right: 24px; bottom: 440px; max-width: 430px; border-bottom-right-radius: 6px; }
   .balon.b-copil b.cine { color: #2563eb; }
   /* când vorbește cineva, celălalt balon dispare; baloanele stau deasupra personajelor de jos */
