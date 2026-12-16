@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa a II-a: Corpuri geometrice (cubul, sfera, cilindrul, conul). Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl2-corpuri', titlu: 'Corpurile geometrice', icon: '🧊', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-corpuri', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl2-corpuri', titlu: 'Corpurile geometrice', icon: '🧊', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-corpuri', joc: '/games/matematica-aventurilor/', programa: ['2-matematica-corpuri-desfasurare'] };
 export const CAPITOLE = ['Pornim', 'Corpurile', 'Încearcă tu', 'Regula'];
 
 // desene simple în trei dimensiuni (SVG)

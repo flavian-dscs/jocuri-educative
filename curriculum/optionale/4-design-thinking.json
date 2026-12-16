@@ -1,0 +1,142 @@
+{
+  "clasa": 4,
+  "materie": "design-thinking",
+  "disciplina": "Design Thinking – Eu fac schimbarea!",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 4 la OME nr. 4165/05.04.2024",
+    "fisier": "ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Metoda Design Thinking",
+      "domeniu": "Metoda Design Thinking",
+      "lectii": [
+        {
+          "id": "4-design-thinking-competente-in-context-actual",
+          "titlu": "Competențe de care avem nevoie azi",
+          "programa": "Competențe în context actual",
+          "competente": []
+        },
+        {
+          "id": "4-design-thinking-cei-5-pasi",
+          "titlu": "Cei 5 pași ai metodei Design Thinking",
+          "programa": "Pașii metodei Design Thinking: Empatizează, Imaginează, Acționează, Reflectează, Comunică",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Dezvoltare durabilă",
+      "domeniu": "Dezvoltare durabilă",
+      "lectii": [
+        {
+          "id": "4-design-thinking-obiectivele-dezvoltarii-durabile",
+          "titlu": "De ce contează Obiectivele de Dezvoltare Durabilă?",
+          "programa": "Noțiunea de nevoi ale comunității; analiza Obiectivelor de Dezvoltare Durabilă; importanța Obiectivelor de Dezvoltare Durabilă; încadrarea problemelor observate într-unul sau mai multe ODD",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-design-thinking-apa-aer-ecosisteme",
+          "titlu": "Apa, aerul și ecosistemele: resurse de folosit responsabil",
+          "programa": "Utilizarea responsabilă a resurselor: apă; aer; ecosisteme perturbate/distruse",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Inovare socială",
+      "domeniu": "Inovare socială",
+      "lectii": [
+        {
+          "id": "4-design-thinking-plimbarea-empatica",
+          "titlu": "Empatizează: localitatea mea, nevoile și problemele ei",
+          "programa": "Comunitatea socială: localitatea; Nevoile comunității; Problemele comunității; observarea mediului școlar/local (Plimbarea empatică), harta cu zone verzi, galbene și roșii; interviuri",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-design-thinking-situatia-ideala",
+          "titlu": "Viziunea pentru o lume mai bună: Care ar fi situația ideală?",
+          "programa": "Viziunea pentru o lume mai bună; Oportunitățile de schimbare; construirea unei viziuni comune pornind de la întrebarea „Care ar fi situația ideală?”",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "4-design-thinking-cauzele-problemei",
+          "titlu": "Găsim cauzele: cei 5 „De ce?” și arborele problemei",
+          "programa": "Identificarea cauzelor problemei folosind tehnica celor 5 De Ce? și diagrama de tip copac; realizarea unui arbore de problemă; selectarea unei cauze",
+          "competente": [
+            "1.3",
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-design-thinking-imagineaza-solutii",
+          "titlu": "Imaginează: brainstorming și alegerea soluției",
+          "programa": "Generarea de idei pe baza discuțiilor de grup (brainstorming); alegerea soluției folosind criterii prestabilite (efortul necesar, impactul generat)",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Acțiune colectivă",
+      "domeniu": "Acțiune colectivă",
+      "lectii": [
+        {
+          "id": "4-design-thinking-planul-de-actiune",
+          "titlu": "Acționează: proiectul de grup și distribuirea sarcinilor",
+          "programa": "Planificarea colaborativă: proiect de grup; Planul de acțiune colectivă – distribuirea sarcinilor (resurse, activități, responsabil, timp)",
+          "competente": [
+            "2.2",
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-design-thinking-implementarea-in-comunitate",
+          "titlu": "Implementăm proiectul împreună cu comunitatea",
+          "programa": "Implementarea proiectului în comunitatea socială; colaborarea cu membrii comunității (colegi, părinți, autorități, cadre didactice)",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-design-thinking-prezentarea-si-extinderea",
+          "titlu": "Reflectează și Comunică: prezentăm proiectul. Cum l-am putea extinde?",
+          "programa": "Prezentarea proiectului; Reflecțiile asupra proiectului: Cum am putea extinde proiectul?; comunicarea rezultatelor (bloguri, reviste, site-uri)",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cetățenie activă",
+      "domeniu": "Cetățenie activă",
+      "lectii": [
+        {
+          "id": "4-design-thinking-cetatenie-activa",
+          "titlu": "Rolul meu în comunitate: decizii democratice și participare activă",
+          "programa": "Rolul în comunitatea socială al elevului; imaginarea de soluții la nivelul școlii/comunității; organizarea și punerea în act a soluțiilor; luarea deciziilor în mod democratic; participarea activă în viața comunității",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa (Anexa nr. 4) are competențe și conținuturi separate pentru a III-a și a IV-a, dar nota de prezentare spune că opționalul se studiază „în clasele a III-a/a IV-a, pe durata unui an școlar” (deci un singur an, la una dintre clase). Opționalul e construit în jurul unui proiect de inovare socială pe cei 5 pași (un pas pe interval de învățare); lecțiile animate acoperă noțiunile și pașii, iar proiectul în sine se face la clasă. „Competențe în context actual” nu are o competență specifică explicită."
+}

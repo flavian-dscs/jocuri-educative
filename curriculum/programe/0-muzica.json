@@ -1,0 +1,183 @@
+{
+  "clasa": 0,
+  "materie": "muzica",
+  "disciplina": "Muzică și mișcare",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 2,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "document-2013-04-25-14689279-0-programa-muzica-miscare.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Cântăm împreună",
+      "domeniu": "Cântare vocală",
+      "lectii": [
+        {
+          "id": "0-muzica-cum-cantam",
+          "titlu": "Cum cântăm frumos: poziția, tonul și semnalul de început",
+          "programa": "Cântarea vocală în grup și individual. Poziția, emisia naturală, tonul, semnalul de început, dicția, sincronizarea; 2.1 reproducerea în colectiv a cântecelor însușite intuitiv, pronunțând corect cuvintele",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-muzica-cantecul-cu-miscari",
+          "titlu": "Cântecul cu mișcări: facem ce spun versurile",
+          "programa": "Mișcări sugerate de textul cântecului; 2.1 Cântarea în colectiv, asociind mișcarea sugerată de text – jocuri pe cântec cu executarea unor mișcări potrivite conținutului de idei al textului (acțiuni, personaje): „La moară”, „Moș Cioc-Boc” de L. Comes",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sunetele din jurul nostru",
+      "domeniu": "Elemente de limbaj muzical – timbrul",
+      "lectii": [
+        {
+          "id": "0-muzica-sunete-din-jur",
+          "titlu": "Sunetele din jurul nostru",
+          "programa": "Timbrul: sunete din mediul înconjurător; 1.1 Receptarea unor sunete din mediul înconjurător – jocuri de ascultare și comparare intuitivă a unor sunete emise de obiecte cunoscute, cu sonorități distincte",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-muzica-onomatopee",
+          "titlu": "Imităm sunetele: onomatopee",
+          "programa": "2.3 Emiterea unor onomatopee asemănătoare cu sunetele din mediul înconjurător, cu durate și intensități diferite – jocuri de recunoaștere auditivă a unor sonorități din mediul înconjurător și imitarea lor folosind onomatopee",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "0-muzica-vorbit-sau-cantat",
+          "titlu": "Vorbim sau cântăm? Sunete vorbite și sunete cântate",
+          "programa": "Timbrul: sunete vocale (vorbite sau cântate); 1.2 Diferențierea sunetelor vorbite sau cântate – ascultarea unei poezii, în comparație cu audierea unui cântec",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "0-muzica-jucariile-muzicale",
+          "titlu": "Jucăriile muzicale: toba și lemnele",
+          "programa": "Timbrul: sunete muzicale instrumentale; Mânuirea jucăriilor muzicale (tobe, lemne); 1.3 Receptarea sunetelor emise de jucăriile muzicale – observarea/familiarizarea cu aspectul jucăriilor muzicale; audiție: Leopold Mozart – „Simfonia jucăriilor”",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Lung sau scurt, tare sau încet",
+      "domeniu": "Elemente de limbaj muzical – ritmul și interpretarea",
+      "lectii": [
+        {
+          "id": "0-muzica-lung-scurt",
+          "titlu": "Sunete lungi și sunete scurte",
+          "programa": "Ritmul: sunete lungi/scurte; 1.1 jocuri de ascultare a unor sunete lungi sau scurte, emise tare sau încet de obiecte cunoscute; 2.3 onomatopee cu durate diferite",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "0-muzica-tare-incet",
+          "titlu": "Tare, încet sau mediu: nuanțele",
+          "programa": "Interpretarea: Nuanțe – tare/încet/mediu; 1.1 sunete cu intensități contrastante, emise tare sau încet de obiecte cunoscute; 2.3 onomatopee cu intensități diferite",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "0-muzica-vesel-trist",
+          "titlu": "Cântec vesel, cântec trist",
+          "programa": "Interpretarea: Cântec vesel/trist; 3.1 Manifestarea liberă, adecvată, pe muzică, apelând la diverse forme de exprimare (desenarea unor imagini sugerate de textele cântecelor)",
+          "competente": [
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Acompaniem cântecul",
+      "domeniu": "Cântare instrumentală",
+      "lectii": [
+        {
+          "id": "0-muzica-percutia-corporala",
+          "titlu": "Muzica din palme: percuția corporală",
+          "programa": "Percuția corporală (bătăi din palme, cu degetul pe bancă etc.); 2.2 Cântarea în colectiv, asociind acompaniamentul liber – acompanierea cântecelor cu percuție corporală",
+          "competente": [
+            "1.3",
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-muzica-acompaniament-jucarii",
+          "titlu": "Acompaniem cântecul cu jucării muzicale și obiecte din clasă",
+          "programa": "Jucării muzicale improvizate; Cântarea cu acompaniament – acompaniament de jucării muzicale realizat de copii; 2.2 acompanierea cântecelor cu jucării muzicale (tobe, lemne etc.); 3.3 Descoperirea și selectarea unor sonorități din mediul înconjurător (creioane, bețișoare, masă, podea, dulap etc.) pentru acompanierea cântecelor",
+          "competente": [
+            "2.2",
+            "3.3"
+          ]
+        },
+        {
+          "id": "0-muzica-ritmuri-din-silabe",
+          "titlu": "Inventăm ritmuri din silabe",
+          "programa": "3.4 Improvizarea unei combinații ritmice asemănătoare celor din folclorul copiilor și asocierea acesteia cu mișcări adecvate – crearea spontană a unor combinații ritmice de silabe onomatopeice, însoțite de mișcare",
+          "competente": [
+            "3.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cântece pentru copii",
+      "domeniu": "Elemente de limbaj muzical – melodia (genuri muzicale)",
+      "lectii": [
+        {
+          "id": "0-muzica-folclorul-copiilor",
+          "titlu": "Cântecele din folclorul copiilor: numărători și jocuri cu cântec",
+          "programa": "Melodia. Genuri muzicale: folclorul copiilor; 1.4 Receptarea cântecelor cu un ambitus cuprins între DO1–La, cu o structură ritmico-melodică asemănătoare cântecelor din folclorul copiilor (repertoriu: Huța, huța; Melc, melc; Căldărușă plină; Numărători)",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "0-muzica-colinde",
+          "titlu": "Colindele",
+          "programa": "Melodia. Genuri muzicale: colinde",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Ne mișcăm pe muzică",
+      "domeniu": "Mișcare pe muzică",
+      "lectii": [
+        {
+          "id": "0-muzica-miscari-libere",
+          "titlu": "Ne mișcăm liber pe muzică",
+          "programa": "Mișcări libere pe muzică; 3.1 exersarea mișcării spontane pe cântec („Fluturaș, fluturaș” – imitarea zborului; „Huța, huța” – balansul brațelor); audierea unor creații muzicale care declanșează mișcarea liberă, spontană: J. Haydn – Simfonia „Ceasornicul”, W.A. Mozart – „Mica serenadă”",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-muzica-dans-miscare-repetata",
+          "titlu": "Dansul cu o mișcare care se repetă",
+          "programa": "3.2 Executarea unui dans cu mișcare repetată, pe un cântec simplu, din folclorul copiilor – jocuri pe cântece cu caracter de dans, prin asocierea cu o mișcare simplă (pași, ridicări pe vârfuri etc.)",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa CP–II este centrată pe activități practice (cântare, joc, mișcare); conținuturile sunt liste scurte de noțiuni intuitive, fără ordine prescrisă. Le-am grupat pe domeniile din tabelul de conținuturi și am folosit competențele specifice pentru a numi lecțiile. Repertoriul de cântece și audițiile sunt doar „sugestii” – lecțiile nu depind de un cântec anume. Programa nu cere notație muzicală, nume de note sau familii de instrumente la CP. Lecția despre colinde are doar mențiunea „Genuri muzicale: colinde” (fără competență specifică dedicată); am pus 1.4 ca receptare de cântece. Dansul (3.2) apare la competențe, deși la conținuturi CP figurează doar „mișcări libere” și „mișcări sugerate de text”."
+}

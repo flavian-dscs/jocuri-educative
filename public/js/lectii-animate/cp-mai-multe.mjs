@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa pregătitoare: Mai multe, mai puține, tot atâtea. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-mai-multe', titlu: 'Mai multe, mai puține, tot atâtea', icon: '⚖️', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cp-mai-multe', titlu: 'Mai multe, mai puține, tot atâtea', icon: '⚖️', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/', programa: ['0-matematica-mai-multe-mai-putine'] };
 export const CAPITOLE = ['Pornim', 'Perechi', 'Tot atâtea', 'Regula'];
 
 // două rânduri unul sub altul, cu aceeași distanță, ca să se vadă perechile

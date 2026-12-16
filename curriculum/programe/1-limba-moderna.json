@@ -1,0 +1,112 @@
+{
+  "clasa": 1,
+  "materie": "limba-moderna",
+  "disciplina": "Comunicare în limba modernă 1",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "24_CL_moderna_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Saluturi și prezentări",
+      "domeniu": "Receptare și exprimare orală",
+      "lectii": [
+        {
+          "id": "1-limba-moderna-saluturile-zilei",
+          "titlu": "Saluturile zilei: Bună dimineața, Bună ziua, Bună seara, La revedere",
+          "programa": "Acte de vorbire: a saluta/răspunde la salutul familiar; 1.1 oferirea răspunsului la salut („Bună dimineața!”, „Bună ziua!”, „Bună seara!”, „La revedere!”)",
+          "competente": [
+            "1.1"
+          ],
+          "exemplu_en": "Good morning! Good afternoon! Good evening! Goodbye!"
+        },
+        {
+          "id": "1-limba-moderna-prezentam-pe-cineva",
+          "titlu": "Prezentarea: eu și prietenul meu (unde locuiesc, ce îmi place)",
+          "programa": "Acte de vorbire: a prezenta pe cineva (nume); 2.2 mesaje scurte de prezentare personală (hobby-uri, adresa): „Unde locuiești?” – „Locuiesc…”, „Care este hobby-ul tău?” – „Îmi place să…”; 2.3 dialoguri pentru prezentarea unui coleg/prieten, a unui personaj de desen animat",
+          "competente": [
+            "2.2",
+            "2.3"
+          ],
+          "exemplu_en": "This is my friend Tom. I live in Cluj. I like to play football."
+        }
+      ]
+    },
+    {
+      "titlu": "Lumea din jur",
+      "domeniu": "Receptare și exprimare orală",
+      "lectii": [
+        {
+          "id": "1-limba-moderna-culorile",
+          "titlu": "Culorile",
+          "programa": "Sugestii de contexte: culori; obiecte uzuale; 2.4 „Dă-mi creionul roșu!”",
+          "competente": [
+            "1.2",
+            "2.4"
+          ],
+          "exemplu_en": "red, blue, yellow, green, black, white – a red pencil"
+        },
+        {
+          "id": "1-limba-moderna-animalele-preferate",
+          "titlu": "Animalele preferate",
+          "programa": "Sugestii de contexte: animale preferate; 2.3 dialoguri pentru prezentarea animalului preferat; 4.1 desenarea animalului preferat cu eticheta oferită de profesor",
+          "competente": [
+            "2.3",
+            "4.1"
+          ],
+          "exemplu_en": "a cat, a dog, a rabbit, a fish, a bird – My favourite animal is the cat."
+        },
+        {
+          "id": "1-limba-moderna-aici-acolo-stanga-dreapta",
+          "titlu": "Aici, acolo, la stânga, la dreapta",
+          "programa": "Acte de vorbire: a localiza (aici, acolo, stânga, dreapta); 1.2 recunoașterea localizării elementare a unor obiecte; atingerea ochiului/urechii/mâinii stângi sau drepte; „Ușa este în stânga?”, „Caietul este aici?”; 3.1 „citirea” unui afiș mural cu etichete pentru poziții",
+          "competente": [
+            "1.2",
+            "3.1",
+            "4.1"
+          ],
+          "exemplu_en": "here, there, left, right – Touch your left ear! Raise your right hand!"
+        },
+        {
+          "id": "1-limba-moderna-da-mi-te-rog",
+          "titlu": "Dă-mi, te rog! Cerem politicos un obiect",
+          "programa": "Acte de vorbire: a cere un obiect din universul imediat; 2.4 „Dă-mi o gumă!”, „Dă-mi creionul din stânga!”; cereri politicoase între prieteni: „Dă-mi jucăria ta, te rog” – „Poftim” – „Mulțumesc frumos”",
+          "competente": [
+            "2.4"
+          ],
+          "exemplu_en": "Give me the rubber, please. – Here you are. – Thank you!"
+        },
+        {
+          "id": "1-limba-moderna-instructiuni-pantomima",
+          "titlu": "Instrucțiuni și pantomimă: Hai să sărim! Hai să dansăm!",
+          "programa": "Sugestii de contexte: activități curente, instrucțiuni; 1.1 îndeplinirea unei instrucțiuni simple, amuzante („Atinge-ți nasul, ridică mâna dreaptă, hai să sărim, hai să dansăm”); pantomimă: „Hai să ne prefacem că jucăm fotbal, ne cățărăm pe o scară”",
+          "competente": [
+            "1.1"
+          ],
+          "exemplu_en": "Let's jump! Let's dance! Let's play football! Let's draw a kitten!"
+        }
+      ]
+    },
+    {
+      "titlu": "Cântece, poezii, sărbători",
+      "domeniu": "Receptare și exprimare orală; Receptare și redactare de mesaje scrise",
+      "lectii": [
+        {
+          "id": "1-limba-moderna-cantece-sarbatori",
+          "titlu": "Cântece, poezii și sărbători",
+          "programa": "Sugestii de contexte: cântece și poezii pentru copii; sărbători; 2.1 recitarea unor poezii scurte, intonarea unor cântece, repetarea unor rime și ghicitori; 2.3 rime simple („I am here / You are near”, „Un, deux / voici un jeu”); 4.1 afișe pentru sărbători – Halloween (etichete pe bostan), Paște (etichete pentru iepure, ouă)",
+          "competente": [
+            "2.1",
+            "2.3",
+            "4.1"
+          ],
+          "exemplu_en": "I am here, you are near. Happy Easter! Halloween – pumpkin, egg, bunny"
+        }
+      ]
+    }
+  ],
+  "note": "Conținuturile clasei I: a saluta/răspunde la salutul familiar, a prezenta pe cineva (nume), a localiza (aici, acolo, stânga, dreapta), a cere un obiect din universul imediat; contexte: animale preferate, obiecte uzuale, activități curente, instrucțiuni, culori, poziții, cântece și poezii, sărbători. Culorile apar ca context abia la clasa I (nu la CP). Programa este unică pentru orice limbă modernă 1 (engleză, franceză, germană etc.), centrată pe acte de vorbire și contexte, nu pe liste de vocabular; titlurile sunt generice, iar „exemplu_en” dă vocabular orientativ în engleză (exemplele în engleză/franceză/germană din programă: „fox–box”, „zwei–drei”, „A fox in a box”). Sugestiile metodologice recomandă intuirea sensului prin gest, imagine și context, nu prin traducere în limba română. Registrul scris se reduce la atitudini (curiozitate pentru etichete, proiecte cu etichete oferite de profesor), nu la citit-scris propriu-zis."
+}

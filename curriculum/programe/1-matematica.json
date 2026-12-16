@@ -1,0 +1,508 @@
+{
+  "clasa": 1,
+  "materie": "matematica",
+  "disciplina": "Matematică și explorarea mediului",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 4,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "25_Matematica_explorarea_mediului_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Numerele naturale de la 0 la 100",
+      "domeniu": "Numere",
+      "lectii": [
+        {
+          "id": "1-matematica-numere-0-31",
+          "titlu": "Numerele până la 31: zeci și unități; comparăm cu <, >, =",
+          "programa": "Numere naturale 0-100: recunoaștere, formare, citire, scriere (cu cifre), comparare, ordonare – de la 0 la 31; 1.6 (<, >, =)",
+          "competente": [
+            "1.1",
+            "1.2",
+            "1.6"
+          ]
+        },
+        {
+          "id": "1-matematica-zeci-intregi-numere",
+          "titlu": "Zecile întregi: 10, 20, 30, …, 100",
+          "programa": "Numere naturale 0-100 – de la 31 la 100; „reprezentarea zecilor prin mănunchiuri de câte 10 bețișoare”",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1-matematica-numere-31-100",
+          "titlu": "Numerele de la 31 la 100: formare, citire, scriere",
+          "programa": "Numere naturale 0-100: recunoaștere, formare, citire, scriere (cu cifre) – de la 31 la 100; „reprezentarea numerelor de două cifre cu ajutorul numărătorii de poziționare”; „evidențierea cifrei unităților/zecilor”",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1-matematica-comparare-0-100",
+          "titlu": "Comparăm numerele până la 100",
+          "programa": "1.2. Compararea numerelor în concentrul 0-100 – „compararea a două numere naturale mai mici decât 100 … cu ajutorul … numărătorii de poziționare”; „identificarea «vecinilor» unui număr de la 0 la 100”",
+          "competente": [
+            "1.2",
+            "1.6"
+          ]
+        },
+        {
+          "id": "1-matematica-ordonare-axa-0-100",
+          "titlu": "Ordonăm numerele până la 100 pe axa numerelor",
+          "programa": "1.3. Ordonarea numerelor în concentrul 0-100, folosind poziționarea pe axa numerelor, estimări, aproximări",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "1-matematica-pare-impare",
+          "titlu": "Numere pare și numere impare",
+          "programa": "Numere naturale 0-100: … numere pare/impare; „identificarea numerelor pare și impare dintr-un șir (ex.: numerotarea clădirilor pe o stradă)”",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "1-matematica-rotunjire-zeci",
+          "titlu": "Rotunjim la zeci și estimăm",
+          "programa": "1.3 … estimări, aproximări – „rotunjirea la zeci a unui număr dat, prin adăugarea sau eliminarea unui număr de unități”; „estimarea ordinului de mărime a unor grupuri de obiecte”",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Adunarea și scăderea în concentrul 0–100",
+      "domeniu": "Numere",
+      "lectii": [
+        {
+          "id": "1-matematica-adunare-scadere-0-10",
+          "titlu": "Adunarea și scăderea până la 10; termenii, suma, diferența",
+          "programa": "Adunarea și scăderea în concentrul 0 – 10; 1.6 (termen, sumă, total, diferență)",
+          "competente": [
+            "1.4",
+            "1.6"
+          ]
+        },
+        {
+          "id": "1-matematica-proprietati-adunare",
+          "titlu": "Adunarea: schimbăm ordinea, grupăm termenii, adunăm cu 0",
+          "programa": "Evidențierea proprietăților adunării (comutativitate, asociativitate, element neutru – fără precizarea terminologiei)",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-matematica-adunare-scadere-0-20-fara",
+          "titlu": "Adunarea și scăderea până la 20, fără trecere peste 10",
+          "programa": "Adunarea și scăderea în concentrul 0 – 100, fără și cu trecere peste ordin (primul pas: 0-20, fără trecere)",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-matematica-adunare-0-20-cu",
+          "titlu": "Adunarea cu trecere peste 10: facem întâi 10",
+          "programa": "Adunarea și scăderea în concentrul 0 – 100, … cu trecere peste ordin (adunarea până la 20)",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-matematica-scadere-0-20-cu",
+          "titlu": "Scăderea cu trecere peste 10: coborâm întâi la 10",
+          "programa": "Adunarea și scăderea în concentrul 0 – 100, … cu trecere peste ordin (scăderea până la 20)",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-matematica-zeci-intregi",
+          "titlu": "Adunăm și scădem zeci întregi",
+          "programa": "Adunarea și scăderea în concentrul 0 – 100, fără trecere peste ordin (zeci întregi); „numărare cu pas dat (ex. din 10 în 10)”",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-matematica-adunare-0-100-fara",
+          "titlu": "Adunarea până la 100, fără trecere peste ordin (în scris)",
+          "programa": "Adunarea … în concentrul 0 – 100, fără trecere peste ordin; „respectând algoritmul și așezarea corectă a unităților și zecilor”",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-matematica-scadere-0-100-fara",
+          "titlu": "Scăderea până la 100, fără trecere peste ordin (în scris)",
+          "programa": "Scăderea … în concentrul 0 – 100, fără trecere peste ordin",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-matematica-adunare-0-100-cu",
+          "titlu": "Adunarea până la 100, cu trecere peste ordin",
+          "programa": "Adunarea … în concentrul 0 – 100, … cu trecere peste ordin",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-matematica-scadere-0-100-cu",
+          "titlu": "Scăderea până la 100, cu trecere peste ordin",
+          "programa": "Scăderea … în concentrul 0 – 100, … cu trecere peste ordin",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-matematica-proba",
+          "titlu": "Verificăm: proba adunării și proba scăderii",
+          "programa": "Proba adunării. Proba scăderii; „efectuarea de adunări și scăderi și verificarea cu obiecte sau prin operația inversă”",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-matematica-termen-necunoscut",
+          "titlu": "Numărul care lipsește: metoda balanței",
+          "programa": "1.6 – „aflarea unui termen necunoscut, folosind metoda balanței”; „compararea a două sume, două diferențe …”",
+          "competente": [
+            "1.6"
+          ]
+        },
+        {
+          "id": "1-matematica-adunari-repetate",
+          "titlu": "Adunări repetate și scăderi repetate (grupuri egale)",
+          "programa": "1.5. Efectuarea de adunări repetate/ scăderi repetate prin numărare și reprezentări obiectuale în concentrul 0-100",
+          "competente": [
+            "1.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Probleme",
+      "domeniu": "Numere",
+      "lectii": [
+        {
+          "id": "1-matematica-probleme-o-operatie",
+          "titlu": "Probleme care se rezolvă printr-o operație",
+          "programa": "Probleme care se rezolvă printr-o operație; 5.2. Rezolvarea de probleme simple … de adunare sau scădere în concentrul 0-100, cu sprijin în obiecte, imagini sau reprezentări schematice",
+          "competente": [
+            "5.2",
+            "1.6"
+          ]
+        },
+        {
+          "id": "1-matematica-probleme-doua-operatii",
+          "titlu": "Probleme care se rezolvă prin două operații",
+          "programa": "Probleme care se rezolvă prin două operații de adunare și/sau scădere",
+          "competente": [
+            "5.2",
+            "1.6"
+          ]
+        },
+        {
+          "id": "1-matematica-compunem-probleme",
+          "titlu": "Compunem probleme după imagini",
+          "programa": "1.6 – „crearea unor probleme simple după imagini/desene/scheme date”; „transformarea problemelor de adunare în probleme de scădere și invers”",
+          "competente": [
+            "1.6",
+            "5.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Orientare spațială, figuri și corpuri",
+      "domeniu": "Figuri și corpuri geometrice",
+      "lectii": [
+        {
+          "id": "1-matematica-pozitii-interior-exterior",
+          "titlu": "Poziții: vertical, orizontal, oblic; interior și exterior",
+          "programa": "Orientare spațială și localizări în spațiu. Poziții ale unui obiect: verticală, orizontală, oblică; interior, exterior",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "1-matematica-figuri-plane",
+          "titlu": "Figurile plane: pătrat, dreptunghi, triunghi, cerc – le desenăm",
+          "programa": "Figuri plane/2D. Pătrat, dreptunghi, triunghi, cerc: reprezentare grafică",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "1-matematica-corpuri-fete",
+          "titlu": "Cubul, cuboidul, cilindrul și sfera: fețele lor",
+          "programa": "Corpuri/3D. Cub, cuboid, cilindru, sferă: descriere (fețe – formă, număr)",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Măsurări",
+      "domeniu": "Măsurări",
+      "lectii": [
+        {
+          "id": "1-matematica-centimetrul",
+          "titlu": "Măsurăm cu rigla: centimetrul (1 m = 100 cm)",
+          "programa": "Lungime. Unități standard: centimetrul (1m = 100 cm). Instrumente de măsură: rigla",
+          "competente": [
+            "6.4",
+            "6.1"
+          ]
+        },
+        {
+          "id": "1-matematica-capacitatea-litrul",
+          "titlu": "Capacitatea: plin, gol, cu paharul; litrul",
+          "programa": "Capacitate. Unități nonstandard. Unități standard: litrul",
+          "competente": [
+            "6.1",
+            "6.4"
+          ]
+        },
+        {
+          "id": "1-matematica-ceasul-ora-fixa",
+          "titlu": "Ceasul: ora fixă",
+          "programa": "Timp. Ora (ora fixă, jumătatea de oră); „poziționarea acelor ceasului … «Ceasul arată ora 9 fix»”; „identificarea mai multor tipuri de ceas”",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "1-matematica-ceasul-jumatate",
+          "titlu": "Ceasul: jumătatea de oră",
+          "programa": "Timp. Ora (ora fixă, jumătatea de oră); „«Ceasul arată ora … 9 și jumătate»”; „corespondența între ceasul cu ace indicatoare și cel electronic”",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "1-matematica-ziua-saptamana",
+          "titlu": "Ziua și săptămâna: cât durează",
+          "programa": "Timp. Ziua, săptămâna, luna, anul: durată; „așezarea unor cartonașe reprezentând zilele săptămânii, în ordinea succesiunii lor”",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "1-matematica-luna-anul-calendar",
+          "titlu": "Luna și anul: calendarul meu",
+          "programa": "Timp. Ziua, săptămâna, luna, anul: durată; „completarea calendarului personal/al clasei”",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "1-matematica-anotimpuri-durata",
+          "titlu": "Anotimpurile: cât durează și ce luni au",
+          "programa": "Timp. Anotimpurile: durată; „precizarea lunilor specifice unui anotimp”",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "1-matematica-leul-banul",
+          "titlu": "Leul și banul: monede și bancnote până la 100 de lei",
+          "programa": "Bani. Leul (1 leu = 100 de bani); monede și bancnote (maxim 100 lei)",
+          "competente": [
+            "6.3"
+          ]
+        },
+        {
+          "id": "1-matematica-schimburi-0-100",
+          "titlu": "La piață: schimburi echivalente și cumpărături până la 100 de lei",
+          "programa": "Bani. Schimburi echivalente valoric în concentrul 0-100; „adunarea și scăderea în limitele 0-100, folosind bancnotele și monedele învățate”",
+          "competente": [
+            "6.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Date, regularități și logică",
+      "domeniu": "Date",
+      "lectii": [
+        {
+          "id": "1-matematica-date-colectare",
+          "titlu": "Colectăm, citim și înregistrăm date",
+          "programa": "Date. Colectarea, citirea și înregistrarea datelor",
+          "competente": [
+            "5.1"
+          ]
+        },
+        {
+          "id": "1-matematica-sortare-doua-criterii",
+          "titlu": "Sortăm după două criterii",
+          "programa": "5.1. Sortarea și clasificarea unor date din mediul apropiat pe baza a două criterii",
+          "competente": [
+            "5.1"
+          ]
+        },
+        {
+          "id": "1-matematica-siruri-reguli",
+          "titlu": "Șiruri de numere și obiecte după o regulă",
+          "programa": "3.1. Rezolvarea de probleme prin observarea unor regularități – „completarea de șiruri de numere/obiecte ordonate mai mici decât 100, respectând reguli precizate”; „găsirea «regulii» pentru o corespondență de tipul 3→7; 4→8”",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "1-matematica-si-sau-nu",
+          "titlu": "Jocuri cu „și”, „sau”, „nu”",
+          "programa": "4.1 … operatorii logici „și”, „sau”, „nu”; „jocuri logico-matematice referitoare la reuniunea a două mulțimi disjuncte”",
+          "competente": [
+            "4.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Corpul omenesc",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "1-matematica-scheletul",
+          "titlu": "Scheletul omului",
+          "programa": "Corpul omenesc. Scheletul … localizare și roluri",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "1-matematica-creierul-inima",
+          "titlu": "Organele corpului: creierul și inima",
+          "programa": "Organe majore ale corpului (creier, inimă, plămâni, stomac, rinichi); localizare și roluri",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "1-matematica-plamanii-stomacul-rinichii",
+          "titlu": "Organele corpului: plămânii, stomacul și rinichii",
+          "programa": "Organe majore ale corpului (creier, inimă, plămâni, stomac, rinichi); localizare și roluri",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Plante și animale",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "1-matematica-rolul-partilor-plantei",
+          "titlu": "La ce folosesc rădăcina, tulpina, frunza, floarea și fructul",
+          "programa": "Plante și animale. Rolul structurilor de bază la plante",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "1-matematica-scheletul-organele-animalelor",
+          "titlu": "Scheletul și organele animalelor",
+          "programa": "Scheletul și organele majore la animale (creier, inimă, plămâni, stomac, rinichi); localizare și roluri",
+          "competente": [
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Pământul și Universul",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "1-matematica-topire-solidificare",
+          "titlu": "Apa îngheață și gheața se topește",
+          "programa": "Pământul. Transformări ale apei: solidificare, topire",
+          "competente": [
+            "3.1",
+            "4.1"
+          ]
+        },
+        {
+          "id": "1-matematica-evaporare-condensare",
+          "titlu": "Apa fierbe, se evaporă și se condensează",
+          "programa": "Transformări ale apei: evaporare, fierbere, condensare",
+          "competente": [
+            "3.1",
+            "4.1"
+          ]
+        },
+        {
+          "id": "1-matematica-soarele",
+          "titlu": "Soarele: sursă de căldură și lumină",
+          "programa": "Universul. Soarele, sursă de căldură și lumină; „desenarea poziției Soarelui dimineața și la prânz”",
+          "competente": [
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Forțe, energie și sunete",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "1-matematica-caderea-libera",
+          "titlu": "De ce cad lucrurile? Căderea liberă a corpurilor",
+          "programa": "Forțe și mișcare. Căderea liberă a corpurilor",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "1-matematica-forme-energie",
+          "titlu": "Forme de energie: lumina, căldura, electricitatea",
+          "programa": "Forme și transfer de energie. Forme de energie (lumina, căldura, electricitatea)",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "1-matematica-surse-energie",
+          "titlu": "Surse de energie: soarele, apa, vântul, cărbunii, petrolul",
+          "programa": "Surse de energie (soarele, apa, vântul, cărbunii, petrolul) și utilizări în practică; 3.2 – „modalități de economisire a energiei”",
+          "competente": [
+            "3.1",
+            "3.2"
+          ]
+        },
+        {
+          "id": "1-matematica-sunetul-propagare",
+          "titlu": "Cum se produce și cum călătorește sunetul",
+          "programa": "Unde și vibrații: producerea și propagarea sunetelor",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "1-matematica-ingrijim-natura",
+          "titlu": "Îngrijim natura: spațiul verde și refolosirea materialelor",
+          "programa": "3.2. Manifestarea grijii pentru comportarea corectă în relație cu mediul natural",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Clasa I: concentrul 0-100 (programa împarte 0-31 și 31-100). Simbolurile <, > se introduc acum (1.6). Ceasul la clasa I: DOAR ora fixă și jumătatea de oră; minutele (pasul de 5 min) și sfertul de oră sunt la clasa a II-a. Lungime: doar centimetrul și rigla (metrul doar ca 1 m = 100 cm); capacitate: litrul; masa NU e la clasa I. Bani: 1 leu = 100 bani, monede și bancnote până la 100 lei. Împărțirea 0-20 a adunării/scăderii cu trecere este o etapă de predare (manuale), nu un conținut separat al programei. Programa nu are înmulțire la clasa I, doar adunări/scăderi repetate (1.5). Numărul de lecții depășește ținta orientativă pentru 4 ore deoarece disciplina integrează matematica și științele."
+}

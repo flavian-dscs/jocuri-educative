@@ -1,0 +1,252 @@
+{
+  "clasa": 3,
+  "materie": "stiinte",
+  "disciplina": "Științe ale naturii",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "STIINTE ALE NATURII III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Caracteristici ale lumii vii",
+      "domeniu": "Științele vieții",
+      "lectii": [
+        {
+          "id": "3-stiinte-caracteristici-vietuitoare",
+          "titlu": "Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire",
+          "programa": "Caracteristici ale viețuitoarelor (nevoi de bază - apă, aer, hrană; creștere; reacții la schimbările mediului; înmulțire)",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-stiinte-reactii-plante",
+          "titlu": "Cum reacționează plantele la schimbările mediului (lumină, apă, sol)",
+          "programa": "Reacții ale unei plante la diferite schimbări ale mediului",
+          "competente": [
+            "1.1",
+            "2.1",
+            "2.2",
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-stiinte-reactii-animale",
+          "titlu": "Cum reacționează animalele la frig, căldură, pericol și mișcare",
+          "programa": "Reacții ale corpului animal la schimbări ale mediului (temperatura) sau în diferite situații (pericol, mișcare)",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni",
+          "titlu": "Grupele de animale (I): insecte, pești, amfibieni",
+          "programa": "Principalele grupe de animale: insecte, pești, amfibieni, reptile, păsări, mamifere – caracteristici generale, exemple de reprezentanți din mediul de viață apropiat",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-stiinte-grupe-animale-reptile-pasari-mamifere",
+          "titlu": "Grupele de animale (II): reptile, păsări, mamifere",
+          "programa": "Principalele grupe de animale: insecte, pești, amfibieni, reptile, păsări, mamifere – caracteristici generale, exemple de reprezentanți din mediul de viață apropiat",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Omul – menținerea stării de sănătate",
+      "domeniu": "Științele vieții",
+      "lectii": [
+        {
+          "id": "3-stiinte-activitate-odihna",
+          "titlu": "Activitate și odihnă: somnul, odihna activă și programul zilei",
+          "programa": "Omul - menținerea stării de sănătate: Activitate și odihnă",
+          "competente": [
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Pământul – mediu de viață",
+      "domeniu": "Științele pământului",
+      "lectii": [
+        {
+          "id": "3-stiinte-apa-aer-sol",
+          "titlu": "Apa, aerul și solul. Surse de apă: tipuri și utilizări",
+          "programa": "Apa, aerul, solul. Surse de apă - tipuri, utilizări",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-stiinte-resurse-naturale",
+          "titlu": "Resursele naturale și folosirea lor responsabilă",
+          "programa": "Resurse naturale - tipuri, folosire responsabilă",
+          "competente": [
+            "1.1",
+            "3.2"
+          ]
+        },
+        {
+          "id": "3-stiinte-miscarea-apei",
+          "titlu": "Mișcarea apei pe suprafața Pământului",
+          "programa": "Mișcarea apei pe suprafața Pământului",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-stiinte-circuitul-apei",
+          "titlu": "Stările apei și circuitul apei în natură",
+          "programa": "Schimbări ale stării de agregare a apei. Circuitul apei",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "3-stiinte-fenomene-naturii",
+          "titlu": "Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet",
+          "programa": "Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Influența omului asupra mediului de viață",
+      "domeniu": "Științele pământului",
+      "lectii": [
+        {
+          "id": "3-stiinte-poluarea",
+          "titlu": "Poluarea apei, a solului și a aerului",
+          "programa": "Influența omului asupra mediului de viață: Poluarea apei, a solului, a aerului",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Corpuri – proprietăți",
+      "domeniu": "Științele fizicii",
+      "lectii": [
+        {
+          "id": "3-stiinte-proprietati-corpuri",
+          "titlu": "Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm)",
+          "programa": "Proprietăți ale corpurilor (formă, culoare, lungime, întindere, masă, volum)",
+          "competente": [
+            "1.1",
+            "1.2",
+            "2.2"
+          ]
+        },
+        {
+          "id": "3-stiinte-stari-de-agregare",
+          "titlu": "Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum",
+          "programa": "Stări de agregare (solid, lichid, gaz) - identificare în funcție de formă și volum",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-stiinte-metale",
+          "titlu": "Proprietățile unor metale și utilizările lor",
+          "programa": "Proprietățile unor metale. Utilizări",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-stiinte-interactiuni",
+          "titlu": "Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea",
+          "programa": "Interacțiuni dintre corpuri (gravitațională, magnetică, electrică, de contact - frecarea)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-stiinte-magneti-busola",
+          "titlu": "Magneții și utilizările lor. Busola",
+          "programa": "Magneți. Utilizări ale magneților. Busola",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Forțe și efecte",
+      "domeniu": "Științele fizicii",
+      "lectii": [
+        {
+          "id": "3-stiinte-efecte-interactiuni",
+          "titlu": "Efectele interacțiunilor: deformarea și punerea în mișcare",
+          "programa": "Efectele diferitelor interacțiuni dintre corpuri (deformare, mișcare)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-stiinte-miscare-repaus",
+          "titlu": "Mișcare și repaus: distanță, durată, rapiditate",
+          "programa": "Mișcare și repaus. Caracteristici ale mișcării (distanță, durată, rapiditate)",
+          "competente": [
+            "1.2",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Tipuri de transformări ale materiei",
+      "domeniu": "Științele fizicii",
+      "lectii": [
+        {
+          "id": "3-stiinte-topire-solidificare-vaporizare-condensare",
+          "titlu": "Transformări ale materiei: topire, solidificare, vaporizare, condensare",
+          "programa": "Tipuri de transformări ale materiei: Topire, solidificare, vaporizare, condensare",
+          "competente": [
+            "1.1",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Demersul investigativ",
+      "domeniu": "Competențe transversale (investigație)",
+      "lectii": [
+        {
+          "id": "3-stiinte-investigatie-plan-dat",
+          "titlu": "Micul cercetător: o investigație după un plan dat (de ex. „Planta are nevoie de lumină?”)",
+          "programa": "Competențele 2.1–2.5: identificarea etapelor unui demers investigativ pe baza unui plan dat, aplicarea planului, reprezentarea rezultatelor în tabele/diagrame, formularea și prezentarea concluziilor; Sugestii metodologice: cel puțin un experiment pe semestru",
+          "competente": [
+            "2.1",
+            "2.2",
+            "2.3",
+            "2.4",
+            "2.5"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa (OMEN 5003/2014) are 3 domenii: Științele vieții, Științele pământului, Științele fizicii; ordinea unităților urmează tabelul de conținuturi. Numărul de lecții (21) depășește ținta orientativă de 6–8 pentru 1 oră/săpt., pentru că tabelul de conținuturi are ~20 de itemi distincți; la 34 de ore/an fiecare lecție acoperă 1–2 ore. „Principalele grupe de animale” a fost împărțit în 2 lecții (6 grupe). Ultima lecție (demersul investigativ) nu e un conținut din tabel, ci acoperă competențele 2.1–2.5 și recomandarea din sugestiile metodologice; se poate integra în lecția despre reacțiile plantelor. „Stări de agregare” apare de două ori în programă (la apă – Științele pământului și la corpuri – Științele fizicii), plus transformările din „Tipuri de transformări ale materiei”: lecțiile circuitul-apei, stari-de-agregare și topire-... trebuie diferențiate (apa în natură / identificare după formă și volum / procesele de schimbare de stare)."
+}

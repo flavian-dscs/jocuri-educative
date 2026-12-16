@@ -1,0 +1,149 @@
+{
+  "clasa": 4,
+  "materie": "comunicare-relationala",
+  "disciplina": "Comunicare relațională",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 1 la OME nr. 4165/05.04.2024",
+    "fisier": "ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Comunicarea verbală și scrisă prin comunicare relațională",
+      "domeniu": "Comunicarea verbală, nonverbală, relațională",
+      "lectii": [
+        {
+          "id": "4-comunicare-relationala-eul-in-dialog",
+          "titlu": "Eu în dialog: scenarizarea conversației și poziționarea",
+          "programa": "Eul în dialog: scenarizarea conversației; tehnica poziționării în dialog (confirmare, feedback, ascultare, înțelegere, poziționare, acționare)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-comunicare-relationala-rolurile-si-cererea",
+          "titlu": "Cine e cine în dialog? Cum formulez o cerere",
+          "programa": "Tehnica identificării rolurilor protagoniștilor; tehnica formulării unei cereri în dialog (invit, propun, solicit)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-comunicare-relationala-cererea-scrisa",
+          "titlu": "Cererea scrisă: 9 pași spre succes",
+          "programa": "Tehnica cererii scrise (9 pași spre succes)",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Rolul meu și puterea mea în lume – Relațiile în societate",
+      "domeniu": "Relaționarea în contexte de comunicare cotidiene: școlare, amicale, familiale",
+      "lectii": [
+        {
+          "id": "4-comunicare-relationala-actor-receptor-observator",
+          "titlu": "Actor, receptor, observator. Cum mă adresez fiecăruia",
+          "programa": "Cele 3 roluri – actor, receptor, observator; cum mă adresez interlocutorului în funcție de statutul lui (exercitarea rolurilor)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-comunicare-relationala-fereastra-johari",
+          "titlu": "Fereastra Johari: eu din patru perspective",
+          "programa": "Personalitatea – fereastra Johari (eu-l din cele 4 perspective)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-comunicare-relationala-conflictul",
+          "titlu": "Într-un conflict: când sunt implicat și când sunt observator",
+          "programa": "Cum mă poziționez în cazul unui conflict în care sunt implicat (receptor-actor); cum mă poziționez în cazul unui conflict din rolul de observator (observator-receptor); gestionarea unui conflict în care elevul e implicat",
+          "competente": [
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cum mă împrietenesc cu emoțiile mele și ale celor din jur",
+      "domeniu": "Igiena corpului, emoțiilor",
+      "lectii": [
+        {
+          "id": "4-comunicare-relationala-gestionarea-emotiilor",
+          "titlu": "Mă împrietenesc cu emoțiile mele",
+          "programa": "Gestionarea emoțiilor: simbolizarea; lucrul cu emoțiile",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-comunicare-relationala-simpatie-empatie-compasiune",
+          "titlu": "Simpatie, empatie, compasiune",
+          "programa": "Înțelegerea emoțiilor celuilalt: diferențiere simpatie/empatie/compasiune",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Echilibrul în dimensiunile relației",
+      "domeniu": "Igiena relațională",
+      "lectii": [
+        {
+          "id": "4-comunicare-relationala-a-oferi-si-a-refuza",
+          "titlu": "Când ofer și când refuz? Voluntarul",
+          "programa": "Poziția mea în societate; cum și când ofer? rolul și misiunea voluntarului: a da; când și cum refuz? a refuza; dimensiunile a cere/a refuza/a primi/a oferi",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-comunicare-relationala-anturajul",
+          "titlu": "Restitui comportamentele negative. Anturajul și comportamentele nocive",
+          "programa": "Restituirea comportamentelor negative; poziționarea în raport cu anturajul și comportamentele nocive",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-comunicare-relationala-bullying",
+          "titlu": "Bullying-ul și atitudinea mea",
+          "programa": "Bullying-ul și atitudinea mea",
+          "competente": [
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Proiectul nostru",
+      "domeniu": "Poziționare, cooperare, consens",
+      "lectii": [
+        {
+          "id": "4-comunicare-relationala-proiectul-nostru",
+          "titlu": "Proiectul nostru: aliați, resurse, limite și prezentare",
+          "programa": "Elaborarea proiectului (aliați, resurse, limite, constrângeri); prezentarea proiectului (activ-activ, activ-pasiv, pasiv-pasiv, pasiv-activ)",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-comunicare-relationala-consensul-1-plus-1-egal-3",
+          "titlu": "Apoziție, opoziție și consens: regula 1+1=3",
+          "programa": "Apoziție/opoziție: diferențiere, punct de vedere, vizualizare; consensul: integrarea poziției celuilalt 1+1=3 (eu, tu și relația noastră)",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Doar conținuturile clasei a IV-a din Anexa nr. 1. „9 pași spre succes” (cererea scrisă) și cele patru tipuri de prezentare (activ-activ etc.) nu sunt detaliate în programă; trebuie documentate din resursele Institutului de Comunicare Relațională indicate în programă."
+}

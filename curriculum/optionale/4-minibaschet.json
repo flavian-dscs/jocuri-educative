@@ -1,0 +1,160 @@
+{
+  "clasa": 4,
+  "materie": "minibaschet",
+  "disciplina": "Educație prin minibaschet",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 1 la OMEC nr. 3595/20.03.2025",
+    "fisier": "67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf",
+    "url": "https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Pregătirea corpului pentru minibaschet",
+      "domeniu": "Indici somato-funcționali; Calități motrice specifice; Protecție individuală",
+      "lectii": [
+        {
+          "id": "4-minibaschet-calitati-motrice",
+          "titlu": "Viteză, forță, ambidextrie și echilibru pentru minibaschet",
+          "programa": "Indici somato-funcționali: troficitatea și tonicitatea tuturor grupelor musculare, capacitatea vitală, stabilitatea articulațiilor gleznelor și genunchilor, revenirea rapidă după eforturi anaerobe; calități motrice: viteza (inclusiv pe distanțe echivalente lungimii terenului), forța generală și explozivă, capacități coordinative (manevrarea obiectelor, ambidextrie, echilibru), rezistența la eforturi aerobe, mobilitatea coloanei vertebrale și a centurii scapulo-humerale",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "4-minibaschet-incalzirea-si-siguranta",
+          "titlu": "Încălzirea, respirația de refacere și ajutorul reciproc",
+          "programa": "Protecție individuală: modalități de atenuare a șocurilor; cunoștințe teoretice despre importanța „încălzirii”, respirația cu caracter de refacere, tehnicile de acordare reciprocă a ajutorului/sprijinului în execuții",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Procedee tehnice în atac",
+      "domeniu": "Elemente și procedee tehnice de bază",
+      "lectii": [
+        {
+          "id": "4-minibaschet-deplasari-fara-minge",
+          "titlu": "Mișcarea fără minge: alergare laterală, schimbări de direcție, sărituri",
+          "programa": "În jocul fără posesia mingii: poziția fundamentală (înaltă, medie, joasă); alergare de viteză; schimbarea tempoului; variații de ritm; alergare laterală; schimbările de direcție din alergarea normală și laterală; săriturile pe un picior și pe ambele picioare",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "4-minibaschet-pasele",
+          "titlu": "Pasele: de la piept, cu pământul și de deasupra capului",
+          "programa": "Pasele de pe loc și din deplasare: cu două mâini de la piept la piept; cu două mâini de la piept cu pământul; de deasupra capului; la diferite distanțe și în diferite unghiuri",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "4-minibaschet-driblingul-schimbare-directie",
+          "titlu": "Driblingul cu schimbare de direcție: prin față și printre picioare",
+          "programa": "Driblingul pe loc și în deplasare (variația înălțimii și tempoului, viteză maximă, mâna îndemânatică și neîndemânatică); driblingul cu schimbare de direcție: cu trecerea mingii prin față, cu trecerea mingii printre picioare; probă: dribling printre jaloane pe 20 m",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "4-minibaschet-oprirea-si-pivotarea",
+          "titlu": "Oprirea într-un timp și pivotarea",
+          "programa": "Oprirea și pivotarea: oprirea într-un timp",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "4-minibaschet-aruncarea-la-cos",
+          "titlu": "Aruncarea la coș din dribling și din alergare: cele două pășiri",
+          "programa": "Aruncările la coș: de pe loc cu o mână de deasupra capului; din dribling cu o mână de deasupra capului cu mâna îndemânatică (opțional și cu mâna neîndemânatică); din alergare cu o mână de deasupra capului; criterii de evaluare: prinderea mingii și executarea celor 2 pășiri, respectarea regulii pașilor",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Acțiuni tactice",
+      "domeniu": "Acțiuni tactice individuale în atac și în apărare",
+      "lectii": [
+        {
+          "id": "4-minibaschet-depasirea",
+          "titlu": "Depășirea: oprire, fentă de aruncare, dribling și aruncare la coș",
+          "programa": "Acțiuni tactice individuale în atac: respectarea regulilor de spațiu și timp în ocuparea locului în teren; demarcarea; depășirea și aruncarea la coș sau pasarea mingii; recuperarea după aruncarea nereușită; probă: structura oprire – fentă de aruncare – dribling – aruncare la coș din dribling",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "4-minibaschet-marcajul",
+          "titlu": "Trei feluri de marcaj în apărare",
+          "programa": "Acțiuni tactice individuale în apărare: marcajul între atacant și coș; marcajul la intercepție între atacant și minge; marcajul agresiv al jucătorului cu minge; procedee de deposedare a adversarului (scoaterea mingii din dribling, intercepția, smulgerea mingii); în apărare: deplasări cu pași adăugați, săriturile de pe două picioare",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Regulamentul de întrecere",
+      "domeniu": "Prevederi regulamentare",
+      "lectii": [
+        {
+          "id": "4-minibaschet-regulamentul-de-intrecere",
+          "titlu": "Regulamentul de întrecere: echipa, timpul de joc, punctele și schimbările",
+          "programa": "Regulamentul de întrecere (Regulament de joc, clasele III–IV): echipa, terenul, coșul, mingea nr. 5, timpul de joc (4 perioade de 8 minute), coșul reușit și valoarea lui, regimul schimbărilor 4+1, aruncările libere din pauză, echipamentul",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-minibaschet-abaterile-frecvente",
+          "titlu": "Abaterile frecvente: pașii și dublul dribling",
+          "programa": "Prevederi regulamentare: abaterile frecvente de la prevederile regulamentare; criterii de evaluare: respectarea regulii „dublului dribling”, respectarea regulii pașilor; descrierea consecințelor abaterilor",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-minibaschet-greseala-personala",
+          "titlu": "Greșeala personală",
+          "programa": "Prevederi regulamentare: greșeala personală (Regulament: jucătorul descalificat la 5 greșeli personale); descrierea consecințelor abaterilor de la prevederile regulamentare",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-minibaschet-arbitrul-si-rolurile",
+          "titlu": "Arbitrul, semnalizările și rolurile din echipă",
+          "programa": "Îndeplinirea rolului de arbitru; utilizarea semnalizărilor vizuale și auditive în rol de arbitru; îndeplinirea prin rotație a unor roluri de conducere și de subordonare (component al unei echipe, arbitru de linie, scorer etc.); respectarea deciziilor în rolurile de subordonare",
+          "competente": [
+            "1.1",
+            "1.2",
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Fair-play și comportament",
+      "domeniu": "Reguli de comportament",
+      "lectii": [
+        {
+          "id": "4-minibaschet-fair-play",
+          "titlu": "Fair-play: comunicare civilizată, acceptarea deciziilor, felicitarea adversarilor",
+          "programa": "Reguli de comportament: comportamentul în lecție, în afara lecției și în întreceri; respectarea responsabilităților în cadrul echipei; respectarea regulilor de comunicare civilizată cu coechipierii, adversarii, arbitrii, spectatorii; medierea conflictelor; acceptarea deciziilor arbitrilor; încurajarea coechipierilor și felicitarea adversarilor",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Doar conținuturile din coloana clasei a IV-a (Anexa nr. 1). Programa nu precizează numărul de ore; am pus 1 oră/săpt. (opțional din CDEOȘ). Elemente noi față de clasa a III-a: pasa de deasupra capului, driblingul printre picioare, oprirea și pivotarea, marcajul la intercepție și marcajul agresiv, abaterile frecvente și greșeala personală. „Pașii” și „dublul dribling” sunt numite doar în criteriile de evaluare, „5 greșeli personale” doar în regulament. Lecțiile despre încălzire și siguranță se repetă de la clasa a III-a (conținut identic în programă)."
+}

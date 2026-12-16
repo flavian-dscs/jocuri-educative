@@ -1,0 +1,169 @@
+{
+  "clasa": 1,
+  "clase": [
+    0,
+    1,
+    2
+  ],
+  "materie": "aventura-universului",
+  "disciplina": "Start în aventura cunoașterii Universului",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa la OME nr. 4096/22.06.2022 (Monitorul Oficial nr. 670/05.07.2022)",
+    "fisier": "Ordin-programa-astro-primar.pdf",
+    "url": "https://spotmedia.ro/wp-content/uploads/2023/02/Ordin-programa-astro-primar.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Timpul",
+      "domeniu": "Explorarea Sistemului Solar",
+      "lectii": [
+        {
+          "id": "1-aventura-universului-ziua-si-noaptea",
+          "titlu": "Ziua și noaptea: de ce e întuneric noaptea?",
+          "programa": "Timpul: Ziua și noaptea; Adaptabilitatea faunei și florei la alternanța zi-noapte (EAI: „De ce este întuneric noaptea? De ce răsare Soarele/Luna? Unde pleacă Soarele/Luna?”)",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "1-aventura-universului-anotimpurile-si-vremea",
+          "titlu": "Anotimpurile și vremea: cum se adaptează plantele și animalele",
+          "programa": "Timpul: Anotimpurile; Vremea; Adaptabilitatea faunei și florei la schimbarea anotimpurilor (EAI: „De ce este frig iarna/cald vara?”, calendarul naturii, reacția viețuitoarelor la lumină și la schimbările atmosferice)",
+          "competente": [
+            "1.1",
+            "1.3",
+            "2.1",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sistemul Solar",
+      "domeniu": "Explorarea Sistemului Solar",
+      "lectii": [
+        {
+          "id": "1-aventura-universului-sistemul-solar",
+          "titlu": "Sistemul Solar: Soarele și planetele",
+          "programa": "Sistemul Solar: Planetele Sistemului Solar (EAI: definirea unor elemente observabile — Pământ, Sistem Solar, Univers, stele; constelații — „Diamante pe cer”)",
+          "competente": [
+            "1.1",
+            "1.2",
+            "3.1"
+          ]
+        },
+        {
+          "id": "1-aventura-universului-pamantul",
+          "titlu": "Pământul, planeta noastră",
+          "programa": "Sistemul Solar: Pământul (EAI: macheta planetei Pământ; „Cum s-a format Pământul?”)",
+          "competente": [
+            "1.2",
+            "3.1"
+          ]
+        },
+        {
+          "id": "1-aventura-universului-luna",
+          "titlu": "Luna și fazele ei",
+          "programa": "Sistemul Solar: Luna (EAI: desenarea schematică a fazelor Lunii; „Cum s-a format Luna?”; „Hai pe Lună, împreună” de Florin Bican)",
+          "competente": [
+            "2.2",
+            "3.1",
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sunet, lumină",
+      "domeniu": "Explorarea Sistemului Solar",
+      "lectii": [
+        {
+          "id": "1-aventura-universului-surse-de-lumina-poluare",
+          "titlu": "Surse de lumină și poluarea luminoasă",
+          "programa": "Sunet, lumină: Surse de lumină; Poluarea luminoasă — cauze și efecte",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "1-aventura-universului-viteza-sunetului-luminii",
+          "titlu": "Cine ajunge primul? Viteza sunetului și viteza luminii",
+          "programa": "Sunet, lumină: Viteza sunetului. Viteza luminii",
+          "competente": [
+            "1.3",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Viața în spațiu",
+      "domeniu": "Călători și călătorii în spațiu",
+      "lectii": [
+        {
+          "id": "1-aventura-universului-conditiile-vietii",
+          "titlu": "Ce îi trebuie vieții? Apa, aerul, lumina",
+          "programa": "Viața în spațiu: Condițiile necesare vieții (EAI: condiții de viață în diferite medii, ciclul de viață; resurse: „Apa — singura sursă a vieții?”, căutarea apei pe alte planete)",
+          "competente": [
+            "1.3",
+            "2.1",
+            "3.3"
+          ]
+        },
+        {
+          "id": "1-aventura-universului-imponderabilitatea",
+          "titlu": "Plutind în spațiu: imponderabilitatea și hrana astronauților",
+          "programa": "Viața în spațiu: Supraviețuire și adaptabilitate în medii extreme. Imponderabilitatea (EAI: gustul în spațiu, transformări ale corpului uman în spațiu; resurse: Ce este gravitația? Cum și cu ce mă pot hrăni în spațiu?)",
+          "competente": [
+            "2.2",
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Roboți în spațiu",
+      "domeniu": "Călători și călătorii în spațiu",
+      "lectii": [
+        {
+          "id": "1-aventura-universului-sateliti-si-rachete",
+          "titlu": "Sateliți artificiali și rachete",
+          "programa": "Roboți în spațiu: Sateliți artificiali; Rachete. Construirea rachetelor (machete din materiale reciclabile)",
+          "competente": [
+            "1.2",
+            "2.2"
+          ]
+        },
+        {
+          "id": "1-aventura-universului-statia-spatiala",
+          "titlu": "Stația Spațială Internațională",
+          "programa": "Roboți în spațiu: Stația Spațială Internațională",
+          "competente": [
+            "1.1",
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Vreau să fiu astronaut!",
+      "domeniu": "Meseriile viitorului",
+      "lectii": [
+        {
+          "id": "1-aventura-universului-vreau-sa-fiu-astronaut",
+          "titlu": "Vreau să fiu astronaut! Astronaut, cosmonaut, taikonaut, costumul și meseriile spațiale",
+          "programa": "Vreau să fiu astronaut!: Astronaut, cosmonaut, taikonaut; Costumul de astronaut; Meseriile viitorului. Cariere spațiale (EAI: activități de pregătire ale astronauților; astrobiolog, astrofizician, controlor de zbor spațial)",
+          "competente": [
+            "3.1",
+            "3.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa e pentru doi ani de studiu (1 oră/săpt.): anul I la alegere în CP, clasa I sau clasa a II-a, anul II la alegere în clasa a III-a sau a IV-a. Conținuturile anului I sunt în acest fișier (clasa = 1, „clase”: [0, 1, 2], ca să nu se dubleze în trei fișiere); anul II e în 3-aventura-universului.json. Competențele specifice au aceleași coduri (1.1–3.3) la ambii ani, dar formulări diferite; atribuirea pe lecții e orientativă (programa leagă conținuturile de CG doar prin tabelul de resurse: Sistemul Solar, Sunet/lumină → CG1; Viața/Roboții în spațiu → CG2; Vreau să fiu astronaut! → CG3). Am grupat: adaptabilitatea faunei/florei împărțită între zi-noapte și anotimpuri; surse de lumină + poluarea luminoasă; sateliți + rachete; astronaut + costum + meserii. „Viteza sunetului. Viteza luminii” apare în PDF pe rândul coloanei CP–II (confirmat de tabelul de resurse)."
+}

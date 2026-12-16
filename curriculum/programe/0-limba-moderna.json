@@ -1,0 +1,115 @@
+{
+  "clasa": 0,
+  "materie": "limba-moderna",
+  "disciplina": "Comunicare în limba modernă 1",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 0,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "24_CL_moderna_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Salut, mă prezint",
+      "domeniu": "Receptare și exprimare orală",
+      "lectii": [
+        {
+          "id": "0-limba-moderna-salutul",
+          "titlu": "Salutul: Bună! Pa! Ce mai faci?",
+          "programa": "Acte de vorbire: a saluta persoane cunoscute; 1.1 oferirea răspunsului familiar la salutul uzual între prieteni („Bună!”, „Pa!”, formula „Ce mai faci?”); 2.1 repetarea formulelor de salut",
+          "competente": [
+            "1.1",
+            "2.1"
+          ],
+          "exemplu_en": "Hello! Hi! Bye! How are you? – I'm fine, thank you."
+        },
+        {
+          "id": "0-limba-moderna-ma-prezint",
+          "titlu": "Mă prezint: numele, vârsta, fată sau băiat",
+          "programa": "Acte de vorbire: a se prezenta (nume, gen, vârsta); 2.2 răspuns la întrebări simple de identificare: „Eu sunt/numele meu e…”; jocuri în lanț: „Eu sunt…, am… ani, sunt fetiță/băiat”",
+          "competente": [
+            "2.2"
+          ],
+          "exemplu_en": "I am Ana. My name is Ana. I'm six. I'm a girl. / I'm a boy."
+        }
+      ]
+    },
+    {
+      "titlu": "Universul imediat",
+      "domeniu": "Receptare și exprimare orală",
+      "lectii": [
+        {
+          "id": "0-limba-moderna-comenzi-simple",
+          "titlu": "Comenzi simple: Vino! Ridică-te! Stai jos! Atinge-ți nasul!",
+          "programa": "Sugestii de contexte: comenzi simple; 1.1 realizarea unei comenzi didactice simple, amuzante: „Vino aici!”, „Mergi la fereastră!”, „Ridică-te/stai jos!”, „Arată-mi cartea/jucăria!”, „Atinge-ți nasul!”; mimarea unei acțiuni („Ești un cățel – mimează!”)",
+          "competente": [
+            "1.1"
+          ],
+          "exemplu_en": "Come here! Stand up! Sit down! Show me the book! Touch your nose!"
+        },
+        {
+          "id": "0-limba-moderna-corpul",
+          "titlu": "Corpul meu: câteva părți ale corpului",
+          "programa": "Sugestii de contexte: corpul – câteva componente; 1.1 „Atinge-ți nasul!”",
+          "competente": [
+            "1.1",
+            "1.2"
+          ],
+          "exemplu_en": "head, eyes, ears, nose, mouth, hands – Touch your head!"
+        },
+        {
+          "id": "0-limba-moderna-ce-este-aceasta",
+          "titlu": "Ce este aceasta? Obiectele din clasă",
+          "programa": "Acte de vorbire: a identifica un obiect din universul imediat; contexte: obiecte din universul imediat (spațiul clasei); 1.2 recunoașterea denumirilor unor obiecte (carte, caiet, penar, creion, masă, scaun); 2.1 „Ce este aceasta? O jucărie.”; 2.2 răspuns la „Este aceasta…?”, „Ce este aceasta?”",
+          "competente": [
+            "1.2",
+            "2.1",
+            "2.2"
+          ],
+          "exemplu_en": "What is this? – A book. a pencil, a pencil case, a notebook, a table, a chair"
+        },
+        {
+          "id": "0-limba-moderna-jucarii-personaje",
+          "titlu": "Jucăriile mele și personajele din desene animate",
+          "programa": "Sugestii de contexte: jucării; personaje de desen animat; 1.2 desenarea obiectelor („Am un pisoi și o minge. Desenează-le!”); 2.2 ghicirea obiectului dintr-un desen/colaj; ghicirea animalului mimat de un coleg; 3.1 etichete cu denumirea jucăriei preferate; 4.1 desenarea jucăriei preferate cu eticheta oferită de profesor",
+          "competente": [
+            "1.2",
+            "2.2",
+            "3.1",
+            "4.1"
+          ],
+          "exemplu_en": "a ball, a doll, a teddy bear, a car; a cat, a dog – It's a ball!"
+        },
+        {
+          "id": "0-limba-moderna-numaram-1-10",
+          "titlu": "Numărăm de la 1 la 10",
+          "programa": "2.1 repetarea numerelor de la 1 la 10; 2.2 numărarea unor obiecte din clasă (creioane, caiete, jucării), a unor elemente vizuale din cărți uriașe; sugestii metodologice: numere de la 1 la 10 – crescător, descrescător, pe sărite",
+          "competente": [
+            "2.1",
+            "2.2"
+          ],
+          "exemplu_en": "one, two, three, four, five, six, seven, eight, nine, ten"
+        }
+      ]
+    },
+    {
+      "titlu": "Cântece și rime",
+      "domeniu": "Receptare și exprimare orală",
+      "lectii": [
+        {
+          "id": "0-limba-moderna-cantece-rime",
+          "titlu": "Cântece, rime și mesaje trăsnite",
+          "programa": "Sugestii de contexte: cântece simple, scurte; 1.3 ascultarea, mișcarea și mimarea unor cântece simple pentru copii; vizionarea unor clipuri de 2–3 minute din desene animate (fără traducere); 2.3 jocuri de pronunție („cu gurița ca un peștișor”); găsirea de cuvinte care rimează (fox–box, la–va, zwei–drei); mesaje trăsnite („Elefantul zboară.”)",
+          "competente": [
+            "1.3",
+            "2.1",
+            "2.3"
+          ],
+          "exemplu_en": "fox – box; The elephant flies! Head, shoulders, knees and toes"
+        }
+      ]
+    }
+  ],
+  "note": "Programa conține competențe specifice și conținuturi distincte pentru clasa pregătitoare (acte de vorbire: a saluta persoane cunoscute, a se prezenta – nume, gen, vârstă, a identifica un obiect din universul imediat) și precizează că „a fost structurată pentru o oră/săptămână”, dar planul-cadru OMEN 3371/2013 alocă limba modernă 1 doar de la clasa I; de aceea ore_pe_saptamana = 0. Programa este unică pentru orice limbă modernă 1 (engleză, franceză, germană etc.), centrată pe acte de vorbire și contexte, nu pe liste de vocabular; titlurile sunt generice, iar „exemplu_en” dă vocabular orientativ în engleză (exemplele în engleză/franceză/germană din programă: „fox–box”, „zwei–drei”, „A fox in a box”). Sugestiile metodologice recomandă intuirea sensului prin gest, imagine și context, nu prin traducere în limba română. Registrul scris se reduce la atitudini (curiozitate pentru etichete, proiecte cu etichete oferite de profesor), nu la citit-scris propriu-zis. Tip: planul-cadru nu dă ore de limbă modernă la clasa pregătitoare; programa există și se poate parcurge prin curriculum la decizia școlii."
+}

@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa I: Ceasul (ora fixă și jumătatea de oră). Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-ceasul', titlu: 'Ceasul: ora fixă și jumătate', icon: '🕒', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-masurari-1', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl1-ceasul', titlu: 'Ceasul: ora fixă și jumătate', icon: '🕒', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-masurari-1', joc: '/games/matematica-aventurilor/', programa: ['1-matematica-ceasul-ora-fixa', '1-matematica-ceasul-jumatate'] };
 export const CAPITOLE = ['Pornim', 'Ora fixă', 'Și jumătate', 'Regula'];
 
 // un ceas desenat (SVG): limba mică (orele) roșie și scurtă, limba mare (minutele) albastră și lungă

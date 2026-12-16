@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa I: Cuvântul și ordinea cuvintelor în propoziție. Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-ordinea-cuvintelor', titlu: 'Cuvintele își caută locul', icon: '🧩', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-cuvantul', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cl1-ordinea-cuvintelor', titlu: 'Cuvintele își caută locul', icon: '🧩', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-cuvantul', joc: '/games/academia-cuvintelor/', programa: ['1-romana-propozitia', '1-romana-cuvantul-sunete-inteles'] };
 export const CAPITOLE = ['Pornim', 'În ordine', 'Încearcă tu', 'Regula'];
 
 // cartonașe așezate după lățimea estimată a cuvintelor

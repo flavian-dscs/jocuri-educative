@@ -1,7 +1,7 @@
 // Arte vizuale, clasa a II-a: Culorile primare și secundare. Profesor: Penso.
 import { cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'arte-culori', titlu: 'Culorile primare și secundare', icon: '🎨', clasa: 2, materie: 'arte', mascota: 'penso', catalog: '2-arte-culori-secundare', joc: '/games/pictorii-isteti/' };
+export const LECTIE = { id: 'arte-culori', titlu: 'Culorile primare și secundare', icon: '🎨', clasa: 2, materie: 'arte', mascota: 'penso', catalog: '2-arte-culori-secundare', joc: '/games/pictorii-isteti/', programa: ['3-arte-culori-primare-binare'] };
 export const CAPITOLE = ['Pornim', 'Culorile primare', 'Amestecăm', 'Regula'];
 
 const pata = (k, e, l, x, y, alt = {}) => ({ k, e, l, x, y, m: 84, ...alt });

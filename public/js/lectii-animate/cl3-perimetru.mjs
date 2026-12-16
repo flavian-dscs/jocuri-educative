@@ -1,7 +1,7 @@
 // Matematică, clasa a III-a: Perimetrul. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl3-perimetru', titlu: 'Perimetrul: drumul din jurul figurii', icon: '📏', clasa: 3, materie: 'matematica', mascota: 'cifo', catalog: '3-matematica-perimetru-3', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl3-perimetru', titlu: 'Perimetrul: drumul din jurul figurii', icon: '📏', clasa: 3, materie: 'matematica', mascota: 'cifo', catalog: '3-matematica-perimetru-3', programa: ['3-matematica-perimetrul'], joc: '/games/matematica-aventurilor/' };
 export const CAPITOLE = ['Pornim', 'Perimetrul', 'Încearcă tu', 'Regula'];
 
 // o figură desenată cu laturile etichetate (SVG); lungimile sunt scrise lângă fiecare latură

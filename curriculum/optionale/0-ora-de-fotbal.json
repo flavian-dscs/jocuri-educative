@@ -1,0 +1,148 @@
+{
+  "clasa": 0,
+  "materie": "ora-de-fotbal",
+  "disciplina": "Ora de fotbal",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 1 la OMEC nr. 4442/30.06.2025",
+    "fisier": "Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Pregătirea pentru ora de fotbal",
+      "domeniu": "Protecție individuală",
+      "lectii": [
+        {
+          "id": "0-ora-de-fotbal-echipamentul",
+          "titlu": "Echipamentul pentru ora de fotbal: tricou, șort, încălțăminte și fără bijuterii",
+          "programa": "Protecție individuală: igiena echipamentului; 1.1 prezentarea regulilor cu privire la utilizarea, transportul și igiena echipamentului sportiv; regulament – echipamentul jucătorilor",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-ora-de-fotbal-igiena",
+          "titlu": "Igiena înainte, în timpul și după ora de fotbal",
+          "programa": "Protecție individuală: măsuri igienice minimale înainte, în timpul și după ora de fotbal; 1.1 verificarea stării igienice corespunzătoare pentru ora de fotbal",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Mișcare, viteză și coordonare",
+      "domeniu": "Deprinderi motrice",
+      "lectii": [
+        {
+          "id": "0-ora-de-fotbal-mers-alergare-sarituri",
+          "titlu": "Mersul, alergarea și săriturile micului fotbalist",
+          "programa": "Deprinderi de locomoție: variante de mers (pe vârfuri, ghemuit, pas fandat, pas adăugat), variante de alergare (tempo uniform moderat, accelerată, cu ocolire de obstacole, cu schimbare de direcție), sărituri (pe loc, de pe loc în lungime, peste obstacole, de pe unul pe două picioare, de pe două picioare pe un picior)",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-ora-de-fotbal-jocuri-stafete",
+          "titlu": "Jocuri dinamice și ștafete: viteza de reacție și coordonarea",
+          "programa": "Calități motrice: viteza de reacție la stimuli vizuali și tactili, viteza de deplasare pe distanțe scurte, coordonarea acțiunilor motrice, rezistența la efort aerob; 1.3 participarea la întreceri desfășurate sub forma de jocuri dinamice, pregătitoare și ștafete; Indici somato-funcționali: educarea actului respirator",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Primii pași cu mingea",
+      "domeniu": "Elemente și procedee tehnice de bază",
+      "lectii": [
+        {
+          "id": "0-ora-de-fotbal-lovirea-mingii",
+          "titlu": "Lovirea mingii cu piciorul",
+          "programa": "Elemente și procedee tehnice de bază: lovirea mingii cu piciorul",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-ora-de-fotbal-preluarea-mingii",
+          "titlu": "Preluarea (oprirea) mingii",
+          "programa": "Elemente și procedee tehnice de bază: preluarea mingii",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-ora-de-fotbal-conducerea-mingii",
+          "titlu": "Conducerea mingii",
+          "programa": "Elemente și procedee tehnice de bază: conducerea mingii",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-ora-de-fotbal-sutul-la-poarta",
+          "titlu": "Șutul la poartă",
+          "programa": "Elemente și procedee tehnice de bază: șutul la poartă",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-ora-de-fotbal-deposedarea-protejarea",
+          "titlu": "Deposedarea de minge și protejarea mingii",
+          "programa": "Elemente și procedee tehnice de bază: deposedarea de minge; protejarea mingii",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Jocul de fotbal",
+      "domeniu": "Prevederi regulamentare",
+      "lectii": [
+        {
+          "id": "0-ora-de-fotbal-jocul-bilateral",
+          "titlu": "Jocul de fotbal pe teren redus: terenul, porțile, mingea, echipele și golul",
+          "programa": "Joc bilateral pe teren redus cu reguli simplificate; Acțiuni tactice: jocuri pregătitoare pentru însușirea regulilor și tehnicilor de bază ale fotbalului, jocuri bilaterale; Prevederi regulamentare: noțiuni de regulament (teren 40×20 m, porți 3×2 m, minge nr. 4, 5 jucători de câmp și un portar)",
+          "competente": [
+            "1.2",
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Împreună, în echipă",
+      "domeniu": "Reguli de comportament",
+      "lectii": [
+        {
+          "id": "0-ora-de-fotbal-echipa-mea",
+          "titlu": "Echipa mea: locul meu în formație, comunicarea cu colegii și responsabilitățile în grupă",
+          "programa": "Reguli de comportament: respectarea responsabilităților în cadrul grupei; 2.1 integrarea în diferite grupuri; exersarea modalităților de comunicare verbală și nonverbală; ocuparea și păstrarea sistematică a locului în formațiile de adunare și de lucru",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-ora-de-fotbal-fair-play",
+          "titlu": "Fair-play: ne ajutăm, ne încurajăm, lăudăm ce e frumos",
+          "programa": "2.2 Manifestarea atitudinii de cooperare, întrajutorare și fair-play în timpul jocului de fotbal: acordarea și primirea ajutorului/sprijinului partenerului; recunoașterea și evidențierea comportamentelor lăudabile; încurajarea partenerilor de întrecere",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa nu precizează numărul de ore; opționalele din curriculumul la decizia elevului au de regulă 1 oră/săptămână. Programa recomandă ca cel puțin jumătate din timp să fie joc bilateral; lecțiile animate acoperă doar ce se poate explica (reguli, indicații tehnice, tactică, igienă, fair-play). Programa nu conține istoria fotbalului, deci nu există lecție pe această temă. „Noțiuni de regulament specifice jocului de fotbal” apar identic la CP, I și II, iar regulamentul anexat (teren 40×20 m, porți 3×2 m, minge nr. 4, 5 jucători + portar, reprize 2×10 min, lovitura de pedeapsă de la 7 m, fără ofsaid) este comun celor trei clase; l-am distribuit progresiv: CP – terenul, mingea, echipele, golul; I – începerea jocului și repunerea mingii; II – faulturi, lovituri libere, lovitura de pedeapsă, cartonașe. La CP programa enumeră procedeele tehnice doar generic (lovirea mingii cu piciorul, preluarea, șutul, deposedarea, conducerea, protejarea), fără a preciza suprafața de contact; lecțiile rămân la acest nivel. CP nu are probe de evaluare cu calificative. Sursa: Monitorul Oficial al României, Partea I, nr. 634 bis/7.07.2025."
+}

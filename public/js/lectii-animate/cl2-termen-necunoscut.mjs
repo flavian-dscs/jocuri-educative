@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa a II-a: Aflarea termenului necunoscut. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl2-termen-necunoscut', titlu: 'Numărul ascuns: aflăm termenul necunoscut', icon: '🔍', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-termen-necunoscut', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl2-termen-necunoscut', titlu: 'Numărul ascuns: aflăm termenul necunoscut', icon: '🔍', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-termen-necunoscut', joc: '/games/matematica-aventurilor/', programa: ['2-matematica-termen-necunoscut'] };
 export const CAPITOLE = ['Pornim', 'La adunare', 'La scădere', 'Regula'];
 
 // o cutie misterioasă care ascunde un număr

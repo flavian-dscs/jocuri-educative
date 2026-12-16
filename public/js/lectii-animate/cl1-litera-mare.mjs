@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa I: Scrierea cu literă mare. Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-litera-mare', titlu: 'Când scriem cu literă mare', icon: '🅰️', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-litera-mare', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cl1-litera-mare', titlu: 'Când scriem cu literă mare', icon: '🅰️', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-litera-mare', joc: '/games/academia-cuvintelor/', programa: ['1-romana-majuscula-propozitie-titlu', '1-romana-majuscula-nume'] };
 export const CAPITOLE = ['Pornim', 'Începutul', 'Numele', 'Regula'];
 
 export const PASI = [

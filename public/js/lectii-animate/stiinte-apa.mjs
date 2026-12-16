@@ -1,7 +1,7 @@
 // Explorarea mediului, clasa a II-a: Apa și stările ei. Profesor: Labo.
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'stiinte-apa', titlu: 'Apa și stările ei', icon: '💧', clasa: 2, materie: 'stiinte', mascota: 'labo', catalog: '2-explorare-apa-2', joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'stiinte-apa', titlu: 'Apa și stările ei', icon: '💧', clasa: 2, materie: 'stiinte', mascota: 'labo', catalog: '2-explorare-apa-2', joc: '/games/quiz-arena/', programa: ['1-matematica-topire-solidificare', '1-matematica-evaporare-condensare'] };
 export const CAPITOLE = ['Pornim', 'Trei stări', 'Ploaia', 'Regula'];
 
 const APA = { k: 'apa', e: '💧', l: 'apă', x: 312, y: 110, m: 96 };

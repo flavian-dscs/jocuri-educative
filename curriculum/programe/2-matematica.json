@@ -1,0 +1,587 @@
+{
+  "clasa": 2,
+  "materie": "matematica",
+  "disciplina": "Matematică și explorarea mediului",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 4,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "25_Matematica_explorarea_mediului_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Numerele naturale de la 0 la 1000",
+      "domeniu": "Numere",
+      "lectii": [
+        {
+          "id": "2-matematica-numere-0-100-litere",
+          "titlu": "Numerele până la 100, scrise cu cifre și cu litere",
+          "programa": "Numerele naturale 0-1000: recunoaștere, formare, citire, scriere (cu cifre și litere), comparare, ordonare – de la 0 la 100",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "2-matematica-sute-intregi",
+          "titlu": "Sutele întregi: 100, 200, …, 1000",
+          "programa": "Numerele naturale 0-1000 – de la 100 la 1000; „reprezentarea numerelor de trei cifre cu ajutorul numărătorii de poziționare”",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-matematica-numere-trei-cifre",
+          "titlu": "Numerele de trei cifre: sute, zeci, unități",
+          "programa": "Numerele naturale 0-1000: recunoaștere, formare, citire, scriere (cu cifre și litere) – de la 100 la 1000; „identificarea ordinelor și claselor; evidențierea cifrei unităților/zecilor/sutelor”",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-matematica-comparare-0-1000",
+          "titlu": "Comparăm numerele până la 1000",
+          "programa": "1.2. Compararea numerelor în concentrul 0-1000; „identificarea «vecinilor» unui număr de la 0 la 1000”",
+          "competente": [
+            "1.2",
+            "1.6"
+          ]
+        },
+        {
+          "id": "2-matematica-ordonare-0-1000",
+          "titlu": "Ordonăm numerele până la 1000; axa numerelor",
+          "programa": "1.3. Ordonarea numerelor în concentrul 0-1000, folosind poziționarea pe axa numerelor, estimări, aproximări",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-matematica-pare-impare",
+          "titlu": "Numere pare și impare până la 1000",
+          "programa": "Numerele naturale 0-1000: … numere pare/impare; „scrierea unui șir de numere pare/impare, având date limitele intervalului”",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-matematica-rotunjire-zeci-sute",
+          "titlu": "Rotunjim la zeci și la sute; estimăm rezultatul",
+          "programa": "1.3 – „rotunjirea la zeci și/sau sute a unui număr dat”; „estimarea rezultatului unui calcul fără efectuarea calculului”",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Adunarea și scăderea în concentrul 0–1000",
+      "domeniu": "Numere",
+      "lectii": [
+        {
+          "id": "2-matematica-sute-zeci-intregi",
+          "titlu": "Adunăm și scădem sute și zeci întregi",
+          "programa": "Adunarea și scăderea în concentrul 0 – 1000, fără trecere peste ordin; „numărare cu pas dat (din 20 în 20, din 100 în 100)”",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "2-matematica-adunare-0-1000-fara",
+          "titlu": "Adunarea până la 1000, fără trecere peste ordin",
+          "programa": "Adunarea și scăderea în concentrul 0 – 1000, fără trecere peste ordin; „așezarea corectă a unităților, zecilor și sutelor”; proprietățile adunării",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "2-matematica-scadere-0-1000-fara",
+          "titlu": "Scăderea până la 1000, fără trecere peste ordin",
+          "programa": "Adunarea și scăderea în concentrul 0 – 1000, fără trecere peste ordin",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "2-matematica-adunare-0-1000-cu",
+          "titlu": "Adunarea până la 1000, cu trecere peste ordin",
+          "programa": "Activitate la 1.4 (clasa a II-a): „efectuarea de adunări/scăderi cu numere mai mici decât 1000, fără și cu trecere peste ordin și verificarea prin operația inversă” (tabelul de conținuturi spune doar „fără trecere peste ordin”)",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "2-matematica-scadere-0-1000-cu",
+          "titlu": "Scăderea până la 1000, cu trecere peste ordin",
+          "programa": "Activitate la 1.4 (clasa a II-a): „… fără și cu trecere peste ordin și verificarea prin operația inversă” (vezi nota)",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "2-matematica-termen-necunoscut",
+          "titlu": "Aflăm termenul necunoscut",
+          "programa": "1.6 – „aflarea unui termen necunoscut, folosind metoda balanței, proba adunării/scăderii sau prin încercări”; termenii: descăzut, scăzător, rest",
+          "competente": [
+            "1.6",
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Înmulțirea și împărțirea în concentrul 0–100",
+      "domeniu": "Numere",
+      "lectii": [
+        {
+          "id": "2-matematica-inmultirea-adunare-repetata",
+          "titlu": "Înmulțirea ca adunare repetată: factori și produs",
+          "programa": "Înmulțirea în concentrul 0-100; 1.5 – „efectuarea de înmulțiri … prin adunări repetate”; 1.6 (produs, factorii unui produs, ·)",
+          "competente": [
+            "1.5",
+            "1.6"
+          ]
+        },
+        {
+          "id": "2-matematica-proprietati-inmultire",
+          "titlu": "Înmulțirea: schimbăm ordinea factorilor; înmulțim cu 1 și cu 0",
+          "programa": "Evidențierea proprietăților înmulțirii (comutativitate, asociativitate, element neutru – fără precizarea terminologiei)",
+          "competente": [
+            "1.5"
+          ]
+        },
+        {
+          "id": "2-matematica-inmultire-2-3",
+          "titlu": "Înmulțirea cu 2 și cu 3",
+          "programa": "Înmulțirea în concentrul 0-100",
+          "competente": [
+            "1.5"
+          ]
+        },
+        {
+          "id": "2-matematica-inmultire-4-5",
+          "titlu": "Înmulțirea cu 4 și cu 5",
+          "programa": "Înmulțirea în concentrul 0-100",
+          "competente": [
+            "1.5"
+          ]
+        },
+        {
+          "id": "2-matematica-inmultire-6-7",
+          "titlu": "Înmulțirea cu 6 și cu 7",
+          "programa": "Înmulțirea în concentrul 0-100",
+          "competente": [
+            "1.5"
+          ]
+        },
+        {
+          "id": "2-matematica-inmultire-8-9-10",
+          "titlu": "Înmulțirea cu 8, cu 9 și cu 10",
+          "programa": "Înmulțirea în concentrul 0-100",
+          "competente": [
+            "1.5"
+          ]
+        },
+        {
+          "id": "2-matematica-impartirea-parti-egale",
+          "titlu": "Împărțirea: împărțim în părți egale (scăderi repetate)",
+          "programa": "Împărțirea cu rest 0 în concentrul 0-100; „efectuarea de împărțiri cu rest 0 … prin scăderi repetate”; 1.6 (cât, deîmpărțit, împărțitor, :)",
+          "competente": [
+            "1.5",
+            "1.6"
+          ]
+        },
+        {
+          "id": "2-matematica-impartirea-cu-inmultirea",
+          "titlu": "Împărțim folosind tabla înmulțirii",
+          "programa": "Împărțirea cu rest 0 în concentrul 0-100 „… recurgând la înmulțire”",
+          "competente": [
+            "1.5"
+          ]
+        },
+        {
+          "id": "2-matematica-proba-inmultirii-impartirii",
+          "titlu": "Proba înmulțirii și proba împărțirii",
+          "programa": "Proba înmulțirii. Proba împărțirii",
+          "competente": [
+            "1.5"
+          ]
+        },
+        {
+          "id": "2-matematica-ordinea-operatiilor",
+          "titlu": "Ordinea efectuării operațiilor",
+          "programa": "1.5 – „rezolvarea de exerciții cu ordinea efectuării operațiilor”; „compararea rezultatelor obținute la exerciții cu operații de același ordin sau de ordine diferite”",
+          "competente": [
+            "1.5"
+          ]
+        },
+        {
+          "id": "2-matematica-jumatate-sfert",
+          "titlu": "Jumătatea și sfertul: ½ și ¼; dublul",
+          "programa": "Fracții: ½ (jumătate/doime), ¼ (sfert/pătrime); „Află … jumătatea/ sfertul/ dublul”",
+          "competente": [
+            "1.6",
+            "2.2"
+          ]
+        },
+        {
+          "id": "2-matematica-fractii-echivalente",
+          "titlu": "Fracții echivalente: ½ = 2/4",
+          "programa": "Fracții echivalente: ½ = 2/4",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Probleme",
+      "domeniu": "Numere",
+      "lectii": [
+        {
+          "id": "2-matematica-probleme-adunare-scadere",
+          "titlu": "Probleme cu una sau două operații de adunare și scădere",
+          "programa": "Probleme care se rezolvă prin una, două sau mai multe operații de adunare și/sau scădere; 5.2 (a±b=x; a±b±c=x în concentrul 0-1000)",
+          "competente": [
+            "5.2",
+            "1.6"
+          ]
+        },
+        {
+          "id": "2-matematica-probleme-inmultire-impartire",
+          "titlu": "Probleme cu înmulțire și împărțire",
+          "programa": "Probleme care se rezolvă prin … înmulțire, împărțire; 5.2 (a·b=x; a:b=x, în concentrul 0-100)",
+          "competente": [
+            "5.2",
+            "1.6"
+          ]
+        },
+        {
+          "id": "2-matematica-probleme-mai-multe-operatii",
+          "titlu": "Probleme cu mai multe operații; compunem probleme",
+          "programa": "Probleme care se rezolvă prin una, două sau mai multe operații …; 1.6 – „transformarea unei probleme prin extinderea/reducerea numărului de operații”",
+          "competente": [
+            "5.2",
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Figuri și corpuri geometrice",
+      "domeniu": "Figuri și corpuri geometrice",
+      "lectii": [
+        {
+          "id": "2-matematica-localizare-rand-coloana",
+          "titlu": "Unde se află? Rânduri, coloane și repere",
+          "programa": "2.1. Localizarea unor obiecte prin stabilirea unor coordonate în raport cu un sistem de referință dat – „cuvintele «rând» și «coloană»”",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-matematica-figuri-semicerc-simetrie",
+          "titlu": "Figurile plane, semicercul și axa de simetrie",
+          "programa": "Figuri plane/2D. Pătrat, dreptunghi, triunghi, cerc, semicerc: axa de simetrie",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "2-matematica-corpuri-desfasurare",
+          "titlu": "Cub, cuboid, cilindru, sferă, con: le construim din desfășurare",
+          "programa": "Corpuri/3D. Cub, cuboid, cilindru, sferă, con: construcție după desfășurare dată",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Măsurări",
+      "domeniu": "Măsurări",
+      "lectii": [
+        {
+          "id": "2-matematica-metrul-cm-mm",
+          "titlu": "Lungimea: metrul, centimetrul, milimetrul",
+          "programa": "Lungime. Unități standard: metrul, centimetrul, milimetru (1 m = 1000 mm); Instrumente de măsură: metrul de tâmplărie, panglica de croitorie, ruleta",
+          "competente": [
+            "6.4",
+            "6.1"
+          ]
+        },
+        {
+          "id": "2-matematica-litrul-mililitrul",
+          "titlu": "Capacitatea: litrul și mililitrul",
+          "programa": "Capacitate. Unități standard: litrul, mililitrul (1 l = 1000 ml)",
+          "competente": [
+            "6.4",
+            "6.1"
+          ]
+        },
+        {
+          "id": "2-matematica-kilogramul-gramul",
+          "titlu": "Masa: kilogramul, gramul; cântarul și balanța",
+          "programa": "Masă. Unități standard: kilogramul, gramul (1 kg = 1000 g); Instrumente de măsură: cântarul, balanța",
+          "competente": [
+            "6.4",
+            "6.1"
+          ]
+        },
+        {
+          "id": "2-matematica-ora-minutul",
+          "titlu": "Ora și minutele: 1 oră = 60 de minute, din 5 în 5",
+          "programa": "Timp. Ora (1 oră = 60 de minute; 5 minute …); „citirea orei indicate, folosind pasul de 5 minute (… ora 7 și 20 de minute)”; Instrumente de măsură: ceasul",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "2-matematica-jumatate-sfert-ora",
+          "titlu": "Jumătatea de oră și sfertul de oră",
+          "programa": "Timp. Ora (… jumătatea de oră, sfertul de oră); „marcarea pe cadrane de ceas desenate a jumătății și sfertului de oră”",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "2-matematica-calendarul",
+          "titlu": "Calendarul: alaltăieri, ieri, azi, mâine, poimâine; săptămâna, luna, anul",
+          "programa": "Timp. Ziua (ieri, alaltăieri, mâine, poimâine), săptămâna, luna, anul (calendarul); „calcularea numărului de ore/zile/săptămâni dintr-un interval dat”",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "2-matematica-anotimpuri-luni",
+          "titlu": "Anotimpurile și lunile lor",
+          "programa": "Timp. Anotimpurile: lunile corespunzătoare",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "2-matematica-lei-200-500",
+          "titlu": "Leul: bancnotele de 200 și 500 de lei; schimburi până la 1000",
+          "programa": "Bani. Leul: bancnote de 200 de lei, 500 de lei; Schimburi echivalente valoric în concentrul 0-1000",
+          "competente": [
+            "6.3"
+          ]
+        },
+        {
+          "id": "2-matematica-euro",
+          "titlu": "Euro și cenții",
+          "programa": "Bani. Euro (1 euro = 100 de cenți) monede și bancnote",
+          "competente": [
+            "6.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Date, regularități și logică",
+      "domeniu": "Date",
+      "lectii": [
+        {
+          "id": "2-matematica-tabele",
+          "titlu": "Organizăm datele în tabele",
+          "programa": "Date. Organizarea și reprezentarea datelor (tabele …); 5.1. Sortarea, clasificarea și înregistrarea prin desene și tabele",
+          "competente": [
+            "5.1"
+          ]
+        },
+        {
+          "id": "2-matematica-grafice-bare",
+          "titlu": "Graficul cu bare",
+          "programa": "Date. Organizarea și reprezentarea datelor (tabele, grafice cu bare)",
+          "competente": [
+            "5.1"
+          ]
+        },
+        {
+          "id": "2-matematica-siruri-reguli",
+          "titlu": "Șiruri cu regulă până la 1000",
+          "programa": "3.1 – „completarea de șiruri de numere mai mici decât 1000 sau de obiecte ordonate, respectând reguli precizate”; „identificarea «regulii» pentru o corespondență de tipul 62→68”",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "2-matematica-si-sau-nu",
+          "titlu": "Gândim logic: „și”, „sau”, „nu”",
+          "programa": "4.1. Descrierea unui plan de lucru folosind … operatorii logici „și”, „sau”, „nu” – „jocuri logico-matematice”",
+          "competente": [
+            "4.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Corpul omenesc și sănătatea",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "2-matematica-alimentatie-sanatoasa",
+          "titlu": "Sănătatea: alimentația sănătoasă",
+          "programa": "Corpul omenesc. Menținerea stării de sănătate – dietă …",
+          "competente": [
+            "4.2",
+            "3.2"
+          ]
+        },
+        {
+          "id": "2-matematica-igiena-miscare",
+          "titlu": "Sănătatea: igiena personală și mișcarea",
+          "programa": "Menținerea stării de sănătate – … igiena personală, exercițiul fizic etc.",
+          "competente": [
+            "4.2",
+            "3.2"
+          ]
+        },
+        {
+          "id": "2-matematica-boli-virusuri",
+          "titlu": "Bolile provocate de virusuri: cum ne ferim și cum ne tratăm",
+          "programa": "Boli provocate de virusuri – metode de prevenție și tratare; „investigarea cauzelor posibile pentru anumite boli (ex. gripa)”",
+          "competente": [
+            "4.2",
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Viețuitoarele și mediile de viață",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "2-matematica-ce-au-in-comun-vietuitoarele",
+          "titlu": "Ce au în comun viețuitoarele: cresc, se înmulțesc, au nevoie de aer, hrană și apă",
+          "programa": "Plante și animale. Caracteristici comune viețuitoarelor (reproducere, creștere, nevoi de bază: aer, hrană, apă)",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "2-matematica-balta-lacul",
+          "titlu": "Mediul de viață: lacul, iazul, balta",
+          "programa": "Medii de viață: lacul/iazul/balta",
+          "competente": [
+            "3.1",
+            "5.1"
+          ]
+        },
+        {
+          "id": "2-matematica-padurea",
+          "titlu": "Mediul de viață: pădurea",
+          "programa": "Medii de viață: … pădurea",
+          "competente": [
+            "3.1",
+            "5.1"
+          ]
+        },
+        {
+          "id": "2-matematica-delta-marea-neagra",
+          "titlu": "Delta Dunării și Marea Neagră",
+          "programa": "Medii de viață: … Delta Dunării, Marea Neagră",
+          "competente": [
+            "3.1",
+            "5.1"
+          ]
+        },
+        {
+          "id": "2-matematica-desertul-polii",
+          "titlu": "Deșertul, Polul Nord și Polul Sud",
+          "programa": "Medii de viață: … deșertul, Polul Nord, Polul Sud",
+          "competente": [
+            "3.1",
+            "5.1"
+          ]
+        },
+        {
+          "id": "2-matematica-ocrotim-mediul",
+          "titlu": "Ocrotim mediile de viață: reguli în pădure și la picnic",
+          "programa": "3.2. Manifestarea grijii pentru comportarea corectă în relație cu mediul natural și social – „identificarea consecințelor unor acțiuni ale omului asupra mediilor de viață explorate”",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Pământul și Universul",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "2-matematica-uscat-apa-aer",
+          "titlu": "Pământul: uscat, apă și atmosferă (aerul)",
+          "programa": "Pământul. Alcătuire: uscat, apă și atmosferă; „investigații referitoare la aer … «Cum putem vedea aerul?»”",
+          "competente": [
+            "3.1",
+            "4.1"
+          ]
+        },
+        {
+          "id": "2-matematica-forme-de-relief",
+          "titlu": "Formele de relief: munți, dealuri, câmpii",
+          "programa": "Forme de relief: munți, dealuri, câmpii",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "2-matematica-sistemul-solar",
+          "titlu": "Planetele Sistemului Solar",
+          "programa": "Universul. Planetele sistemului solar",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "2-matematica-zi-noapte",
+          "titlu": "De ce se fac zi și noapte?",
+          "programa": "Ciclul zi-noapte; „investigarea apariției zilei și nopții prin modelare – un glob se rotește … și este luminat cu o lanternă”",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Forțe, electricitate și sunete",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "2-matematica-magnetii",
+          "titlu": "Magneții: atracție și respingere",
+          "programa": "Forțe și mișcare. Forțe exercitate de magneți; „evidențierea polilor N și S și a atracției/respingerii”",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "2-matematica-conductori-izolatori",
+          "titlu": "Ce conduce electricitatea? Conductori și izolatori",
+          "programa": "Electricitate: corpuri și materiale care conduc electricitatea; „investigarea materialelor conductoare și izolatoare în cadrul unui circuit electric simplu”",
+          "competente": [
+            "3.1",
+            "4.1"
+          ]
+        },
+        {
+          "id": "2-matematica-sunete-tari-incete",
+          "titlu": "Sunete tari și sunete încete",
+          "programa": "Unde și vibrații: intensitatea și tăria sunetelor",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Clasa a II-a: numere 0-1000 (scriere cu cifre ȘI litere); înmulțirea și împărțirea (cu rest 0) doar în concentrul 0-100. Neconcordanță în programă: tabelul de conținuturi spune „Adunarea și scăderea în concentrul 0–1000, fără trecere peste ordin”, dar activitățile de la 1.4 (clasa a II-a) cer explicit „fără și cu trecere peste ordin”; am inclus două lecții cu trecere (adunare/scădere-0-1000-cu), marcate în câmpul programa. Adunarea/scăderea 0-100 cu trecere peste ordin este conținut de clasa I, nu de clasa a II-a. Timp: 1 oră = 60 min, pasul de 5 minute, jumătatea și sfertul de oră, calendarul. Ore/săptămână: planul-cadru 3371/2013 dă 4 ore (folosit aici), dar textul programei spune 5 ore la clasa a II-a. Numărul de lecții depășește ținta orientativă pentru 4 ore deoarece disciplina integrează matematica și științele."
+}

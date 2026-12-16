@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa a II-a: Împărțirea în părți egale. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl2-impartire', titlu: 'Împărțim frățește: părți egale', icon: '➗', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-impartire-2', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl2-impartire', titlu: 'Împărțim frățește: părți egale', icon: '➗', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-impartire-2', joc: '/games/matematica-aventurilor/', programa: ['2-matematica-impartirea-parti-egale', '2-matematica-proba-inmultirii-impartirii'] };
 export const CAPITOLE = ['Pornim', 'Împărțim', 'Încearcă tu', 'Regula'];
 
 // `n` obiecte împărțite la `copii` copii: fiecare copil are coloana lui

@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa pregătitoare: Primul sunet din cuvânt (a, o, u, e). Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-primul-sunet', titlu: 'Cu ce sunet începe cuvântul?', icon: '🔤', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cp-primul-sunet', titlu: 'Cu ce sunet începe cuvântul?', icon: '🔤', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['0-romana-sunetul-initial'] };
 export const CAPITOLE = ['Pornim', 'Ascultăm', 'Încearcă tu', 'Regula'];
 
 // desenele pe un rând și, alături, litera sunetului

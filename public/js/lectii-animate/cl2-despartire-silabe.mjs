@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa a II-a: Despărțirea cuvintelor în silabe. Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl2-despartire-silabe', titlu: 'Despărțim cuvintele în silabe', icon: '✂️', clasa: 2, materie: 'romana', mascota: 'bipo', catalog: '2-romana-despartire-silabe', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cl2-despartire-silabe', titlu: 'Despărțim cuvintele în silabe', icon: '✂️', clasa: 2, materie: 'romana', mascota: 'bipo', catalog: '2-romana-despartire-silabe', joc: '/games/academia-cuvintelor/', programa: ['2-romana-despartirea-capat-de-rand'] };
 export const CAPITOLE = ['Pornim', 'Regulile', 'Încearcă tu', 'Regula'];
 
 // silabele pe cartonașe, cu cratime între ele; vocalele (inima silabei) colorate

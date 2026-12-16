@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa I: Scăderea cu trecere peste ordin (0–20). Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-scadere-20', titlu: 'Scăderea cu trecere peste 10', icon: '➖', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-scadere-0-20-cu', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl1-scadere-20', titlu: 'Scăderea cu trecere peste 10', icon: '➖', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-scadere-0-20-cu', joc: '/games/matematica-aventurilor/', programa: ['1-matematica-scadere-0-20-cu'] };
 export const CAPITOLE = ['Pornim', 'Coborâm la 10', 'Încearcă tu', 'Regula'];
 
 // n bile: primele 10 pe rândul de sus, restul dedesubt; cele luate sunt tăiate (de la coadă spre început)

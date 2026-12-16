@@ -1,7 +1,7 @@
 // Istorie, clasa a IV-a: Geto-dacii. Burebista și Decebal. Profesor: Clepsi.
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'istorie-dacii', titlu: 'Geto-dacii. Burebista și Decebal', icon: '🏰', clasa: 4, materie: 'istorie', mascota: 'clepsi', catalog: '4-istorie-dacii', joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'istorie-dacii', titlu: 'Geto-dacii. Burebista și Decebal', icon: '🏰', clasa: 4, materie: 'istorie', mascota: 'clepsi', catalog: '4-istorie-dacii', joc: '/games/quiz-arena/', programa: ['4-istorie-dacii-in-scrierile-anticilor', '4-istorie-daci-si-romani'] };
 export const CAPITOLE = ['Pornim', 'Burebista', 'Decebal', 'Regula'];
 
 const VIATA = rand([['grau', '🌾', 'agricultori'], ['oi', '🐑', 'păstori'], ['scut', '🛡️', 'războinici']], 110, { m: 84 });

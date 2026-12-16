@@ -1,0 +1,173 @@
+{
+  "clasa": 0,
+  "materie": "educatie-fizica",
+  "disciplina": "Educație fizică",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 2,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "54_Educatie fizica_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/54_Educatie%20fizica_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Ora de educație fizică",
+      "domeniu": "Elemente de organizare a activităților motrice",
+      "lectii": [
+        {
+          "id": "0-educatie-fizica-reguli-ora-de-sport",
+          "titlu": "Ora de educație fizică: echipamentul și regulile, în sală și afară",
+          "programa": "Cerințele specifice și regulile participării la activitățile de educație psiho-motrică, în interior și în aer liber; 1.1 utilizarea echipamentului adecvat diferitelor anotimpuri",
+          "competente": [
+            "1.1",
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-educatie-fizica-drepti-repaus",
+          "titlu": "Pozițiile drepți, pe loc repaus și șezând",
+          "programa": "Poziții: drepți, pe loc repaus, șezând",
+          "competente": [
+            "1.2",
+            "3.2"
+          ]
+        },
+        {
+          "id": "0-educatie-fizica-formatii-cerc-linie-coloana",
+          "titlu": "Formații: cerc, semicerc, linie, coloană; întoarceri prin săritură",
+          "programa": "Formații de adunare: în cerc, în semicerc, în linie pe un rând; formații de deplasare: în cerc, în coloană câte unul; întoarceri prin săritură la stânga și la dreapta",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Corpul sănătos",
+      "domeniu": "Elemente ale dezvoltării fizice armonioase",
+      "lectii": [
+        {
+          "id": "0-educatie-fizica-postura-corecta",
+          "titlu": "Postura corectă: cum stăm drept",
+          "programa": "1.2 Identificarea principalelor caracteristici ale posturii corporale corecte: adoptarea posturii corecte în pozițiile de bază și derivate; adoptarea diferitelor poziții (stând, așezat, pe genunchi, culcat)",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "0-educatie-fizica-aer-soare-respiratie",
+          "titlu": "Aerul, soarele și respirația corectă",
+          "programa": "Băi de aer și de soare; educarea actului respirator; 1.1 recunoașterea influenței soarelui și a temperaturii asupra sănătății; exersarea tipului de respirație specific efortului în diferite anotimpuri",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-educatie-fizica-miscarile-segmentelor",
+          "titlu": "Mișcările corpului: cap, brațe, trunchi, picioare",
+          "programa": "Exerciții de influențare selectivă a aparatului locomotor; mobilitate și stabilitate articulară; 1.3 exersarea grupelor de mișcări specifice segmentelor corpului; exerciții de mobilitate în limitele anatomice",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Mergem, alergăm, sărim",
+      "domeniu": "Deprinderi motrice de bază / de locomoție, manipulare și stabilitate",
+      "lectii": [
+        {
+          "id": "0-educatie-fizica-mers-alergare",
+          "titlu": "Mersul și alergarea: pe vârfuri, ghemuit, cu ocolire, cu schimbare de direcție",
+          "programa": "Variante de mers: obișnuit, pe vârfuri, ghemuit; variante de alergare: în tempo uniform moderat, accelerată, cu ocolire de obstacole, cu schimbare de direcție; rezistența la eforturi aerobe",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-educatie-fizica-start-viteza-reactie",
+          "titlu": "Startul de sus, alergarea de viteză și reacția la semnal",
+          "programa": "Specifice atletismului: startul de sus, alergarea de viteză; viteza de reacție și de execuție la semnale acustice, vizuale și tactile; viteza de deplasare pe distanțe scurte (10–15 m)",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-educatie-fizica-sarituri",
+          "titlu": "Săriturile: pe loc, în lungime, peste obstacole",
+          "programa": "Sărituri: pe loc, de pe loc în lungime, peste obstacole; forța dinamică a membrelor inferioare; 2.1 exersarea săriturilor prin jocuri dinamice",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-educatie-fizica-banca-de-gimnastica",
+          "titlu": "Pe banca de gimnastică: echilibru, tracțiune, târâre",
+          "programa": "Deplasări în echilibru pe banca de gimnastică; tracțiuni pe banca de gimnastică, cu ajutorul brațelor și picioarelor; târâre pe genunchi și coate; forța dinamică a spatelui și a abdomenului",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Mingea și jocurile",
+      "domeniu": "Deprinderi motrice de bază / de locomoție, manipulare și stabilitate",
+      "lectii": [
+        {
+          "id": "0-educatie-fizica-mingea-prindere-pasare",
+          "titlu": "Mingea: prinderea la piept și pasarea",
+          "programa": "Manevrarea obiectelor (mingi de tenis, volei, fotbal); prindere cu două mâini la piept, din autoaruncări și de la partener; specifice jocurilor sportive: unu-două procedee de prindere și pasare a mingii; 2.1 exersarea aruncărilor și a prinderilor",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-educatie-fizica-gimnastica-pe-muzica",
+          "titlu": "Exprimăm prin mișcare: echilibru, gimnastică pe muzică, pantomimă",
+          "programa": "2.3 Redarea prin limbaj corporal a unor acțiuni/trăiri personale: echilibru pe un picior; exerciții cu obiecte (cerc, minge, eșarfă, steaguri); pantomimă; gimnastică ritmică și aerobică pe fond muzical; dansuri tematice; 1.3 acte motrice de expresivitate corporală pe fond muzical",
+          "competente": [
+            "2.3",
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-educatie-fizica-stafete-jocuri-reguli",
+          "titlu": "Ștafete și jocuri dinamice: respectăm regulile, ne încurajăm",
+          "programa": "Ștafete simple și jocuri dinamice; 2.2 jocuri dinamice de alergare, urmărire, schimbări de direcție („Ogarul și iepurele”, „Rațele și vânătorul”); 3.1 acceptarea și respectarea unui sistem de reguli simple; 3.2 încurajarea colegilor; 3.3 acordarea ajutorului partenerului, fair-play",
+          "competente": [
+            "2.2",
+            "3.1",
+            "3.2",
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Igienă și siguranță",
+      "domeniu": "Igienă și protecție individuală",
+      "lectii": [
+        {
+          "id": "0-educatie-fizica-igiena-dupa-efort",
+          "titlu": "Igiena după ora de sport și grija pentru echipament",
+          "programa": "Măsuri igienice minimale după lecția de educație fizică și sport; 1.4 efectuarea procedurilor minimale de igienă după efort; întreținerea, depozitarea și transportul în condiții de igienă a echipamentului sportiv",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "0-educatie-fizica-protejam-colegii",
+          "titlu": "Ne protejăm pe noi și pe colegi",
+          "programa": "Măsuri de protejare individuală și a colegilor/partenerilor",
+          "competente": [
+            "1.4",
+            "3.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Educația fizică se învață prin mișcare; lecțiile animate pot acoperi doar partea de „știu ce și de ce”: poziții și formații, postura, respirația, regulile jocurilor, siguranța, igiena, echipamentul. La CP programa nu are domeniile 6 (discipline sportive) și 7 (personalitate) ca rubrici separate; elementele de atletism (startul de sus, alergarea de viteză) și de jocuri sportive (1–2 procedee de prindere și pasare) apar în domeniul 4. Competențele 3.x (reguli, fair-play) le-am legat de lecția despre ștafete și jocuri dinamice."
+}

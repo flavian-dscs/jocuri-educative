@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa pregătitoare: Povestea în ordine (întâi, apoi, la sfârșit). Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-ordinea', titlu: 'Întâi, apoi, la sfârșit', icon: '🔢', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cp-ordinea', titlu: 'Întâi, apoi, la sfârșit', icon: '🔢', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['0-romana-intai-apoi-la-sfarsit'] };
 export const CAPITOLE = ['Pornim', 'În ordine', 'Încearcă tu', 'Regula'];
 
 // trei cadre ale unei povești, numerotate; `ascuns` = indicii cadrelor încă neafișate

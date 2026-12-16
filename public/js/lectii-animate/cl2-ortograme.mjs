@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa a II-a: Scrierea corectă: sa / s-a, sau / s-au. Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl2-ortograme', titlu: 'Sa sau s-a? Sau sau s-au?', icon: '✍️', clasa: 2, materie: 'romana', mascota: 'bipo', catalog: '2-romana-ortograme-2', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cl2-ortograme', titlu: 'Sa sau s-a? Sau sau s-au?', icon: '✍️', clasa: 2, materie: 'romana', mascota: 'bipo', catalog: '2-romana-ortograme-2', joc: '/games/academia-cuvintelor/', programa: ['2-romana-sa-s-a-sau-s-au'] };
 export const CAPITOLE = ['Pornim', 'sa și s-a', 'sau și s-au', 'Regula'];
 
 const doua = (a, b, ca, cb) => [

@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa I: Semnele de punctuație . ? ! Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-punctuatie', titlu: 'Punctul, semnul întrebării și semnul exclamării', icon: '❓', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-punctuatie-1', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cl1-punctuatie', titlu: 'Punctul, semnul întrebării și semnul exclamării', icon: '❓', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-punctuatie-1', joc: '/games/academia-cuvintelor/', programa: ['1-romana-punctul-semnul-intrebarii'] };
 export const CAPITOLE = ['Pornim', 'Cele trei semne', 'Încearcă tu', 'Regula'];
 
 const semn = (k, w, x, bg) => ({ k, w, box: true, bg, m: 70, x, y: 95 });

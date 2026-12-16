@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa I: Rezolvăm probleme (o singură operație). Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-probleme', titlu: 'Rezolvăm probleme', icon: '🧩', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-probleme-0-10', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl1-probleme', titlu: 'Rezolvăm probleme', icon: '🧩', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-probleme-0-10', joc: '/games/matematica-aventurilor/', programa: ['1-matematica-probleme-o-operatie'] };
 export const CAPITOLE = ['Pornim', 'Pașii', 'Încearcă tu', 'Regula'];
 
 const rand = (p, e, n, x0, y = 110, pas = 56) => Array.from({ length: n }, (_, i) => ({ k: `${p}${i}`, e, x: x0 + i * pas, y, m: 50 }));

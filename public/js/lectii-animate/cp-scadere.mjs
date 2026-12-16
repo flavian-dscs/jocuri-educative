@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa pregătitoare: Luăm (scăderea până la 10). Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-scadere', titlu: 'Luăm: scăderea până la 10', icon: '➖', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cp-scadere', titlu: 'Luăm: scăderea până la 10', icon: '➖', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/', programa: ['0-matematica-scaderea-0-10'] };
 export const CAPITOLE = ['Pornim', 'Scădem', 'Cu zero', 'Regula'];
 
 // n obiecte pe un rând; ultimele `luate` sunt tăiate cu o linie

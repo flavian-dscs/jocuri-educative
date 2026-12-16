@@ -1,0 +1,169 @@
+{
+  "clasa": 2,
+  "materie": "arte",
+  "disciplina": "Arte vizuale și abilități practice",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 2,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "37_AVAB_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/37_AVAB_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Mesaje vizuale și opere de artă",
+      "domeniu": "Explorarea mesajelor vizuale",
+      "lectii": [
+        {
+          "id": "2-arte-mesaj-practic-artistic",
+          "titlu": "Mesaj practic și mesaj artistic",
+          "programa": "1.1 Sesizarea diferenței dintre informația practică transmisă prin limbaj vizual și mesajul artistic: anunțul de la metrou „Nu vă sprijiniți de uși” și „Ciobănaș cu câine” de N. Grigorescu; culoarea roșie de la semafor și „Macii” lui Ș. Luchian",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-arte-linia-punctul-in-opere",
+          "titlu": "Ce exprimă liniile și punctele într-o operă de artă",
+          "programa": "1.2 Identificarea semnificației liniei, punctului în opere de artă: semnificația liniilor frânte/curbe/orizontale/verticale în desene; semnificația punctului în pictură, grafică, sculptură; efectul spațial al punctului în funcție de mărime, distanță, luminozitate",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "2-arte-ce-exprima-culorile",
+          "titlu": "Ce exprimă culorile și formele în tablouri",
+          "programa": "1.2 identificarea semnificației culorilor folosite în reproduceri/desene; compararea metaforică a culorilor, formelor (unele culori „reci ca apa”, unele forme „rele pentru că sunt ascuțite”); 1.1 efectele sugestive ale unei culori într-o reproducere",
+          "competente": [
+            "1.2",
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-arte-artisti-romani",
+          "titlu": "Artiști români și lucrările lor",
+          "programa": "1.3 observarea și analizarea unor lucrări de artă tradițională și modernă românească; audierea de povestiri sau vizionarea de documentare despre artiști români; proiecte despre viața și opera unor artiști români consacrați; întâlniri cu artiști/meșteșugari locali",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Desen și pictură",
+      "domeniu": "Desen; Pictură",
+      "lectii": [
+        {
+          "id": "2-arte-stilizare-gravura",
+          "titlu": "Desenul: stilizare și gravură",
+          "programa": "Desen – tehnici de lucru: hașurare, linie modulată, repetiție, caligrafie, stilizare, gravură; elemente de limbaj plastic: linia, punctul, forme regulate și neregulate",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "2-arte-pata-plata-vibrata",
+          "titlu": "Pata plată și pata vibrată",
+          "programa": "Pictură – elemente de limbaj plastic: pata plată, pata vibrată; tehnici: pensulație, colaj, amprentare, ștampilare, tamponare, pulverizare; sugestii: compoziții",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "2-arte-suporturi-pictura",
+          "titlu": "Pictăm pe pânză, sticlă, lemn și ceramică",
+          "programa": "Pictură – materiale și instrumente: acuarele, tușuri, guașe, tempera, acrilice, ulei; hârtie, pânză, sticlă, lemn, ceramică; 2.1 selectarea materialelor de lucru în funcție de scopul propus; compararea diferitelor tehnici („Ce se întâmplă dacă fac așa…”)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-arte-chipul-meu-emotii",
+          "titlu": "Chipul meu fericit, chipul meu trist",
+          "programa": "2.2 Exprimarea ideilor și trăirilor personale prin utilizarea liniei, punctului, culorii și formei: aplicații în oglindă – „Chipul meu atunci când sunt fericit/trist”, „Cum mă simt într-o zi ploioasă/senină”; lucrări colective „Mai multe mâini, un singur portret”; autoanaliza propriilor creații",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Modelaj",
+      "domeniu": "Modelaj",
+      "lectii": [
+        {
+          "id": "2-arte-coca-incizie-armaturi",
+          "titlu": "Modelaj din cocă: incizie, armături, gol și plin",
+          "programa": "Modelaj – plastilină, cocă; tehnici: presare, modelare liberă, incizie, armături, gravură; elemente de limbaj plastic: formă, volum (gol/plin); sugestii: obiecte decorative, figurine",
+          "competente": [
+            "2.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Hârtie, textile și materiale din natură",
+      "domeniu": "Colaj; Confecții și jucării",
+      "lectii": [
+        {
+          "id": "2-arte-origami-tangram",
+          "titlu": "Origami și tangram: îndoim și împletim hârtia",
+          "programa": "Colaj – tehnici de lucru: îndoirea, împletirea, origami, tangram; elemente de limbaj plastic: formă, volum (gol/plin); sugestii: obiecte decorative, bijuterii, jucării, figurine",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "2-arte-quilling",
+          "titlu": "Quilling: fâșii de hârtie rulate",
+          "programa": "2.4 Transformarea unui material prin tehnici variate: folosirea aparatului de tocat hârtia pentru a obține fâșii de hârtie ce pot fi rulate prin tehnica Quilling și transformate în podoabe sau obiecte de decor",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "2-arte-puncte-coasere-tesut",
+          "titlu": "Puncte de coasere și țesutul cu fire",
+          "programa": "Confecții și jucării – materiale: ac, foarfece, croșetă, ramă de țesut, tipar; tehnici: croit, cusut (puncte de coasere), țesut cu benzi de hârtie/fire; 2.4 transformarea resturilor textile în podoabe prin tăiere în fâșii, împletire",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "2-arte-felicitari-plante-presate",
+          "titlu": "Felicitări și invitații cu plante presate",
+          "programa": "2.1 uscare și presare de plante în vederea folosirii lor în confecționarea de colaje, tablouri, felicitări; 2.3 realizare de felicitări, invitații la zile de naștere sau onomastică, obiecte de design pentru sala de clasă",
+          "competente": [
+            "2.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "2-arte-macheta-poveste",
+          "titlu": "Machetă după o poveste: căsuțele celor trei purceluși",
+          "programa": "2.6 realizarea de machete, colaje, desene pentru a ilustra o scenă dintr-o poveste – căsuțele celor trei purceluși, fasolea fermecată din „Jack și vrejul de fasole”; confecționarea unui costum din materiale reciclate; 2.3 realizare de machete simple",
+          "competente": [
+            "2.6",
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Foto-film",
+      "domeniu": "Foto-film",
+      "lectii": [
+        {
+          "id": "2-arte-fotografii-filme",
+          "titlu": "Fotografii și filme scurte; ce ne transmite un film",
+          "programa": "Foto-film – vizionarea unor filme și fotografii; realizarea unor fotografii și filme scurte, neprelucrate tehnic; 1.1 participarea la discuții despre mesaje exprimate în diferite momente din filme pentru copii/filme de desene animate",
+          "competente": [
+            "1.1",
+            "1.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa clasei a II-a NU conține culori primare/binare (secundare), culori calde/reci ca terminologie sau amestecuri de culori – acestea apar în programa III–IV, la clasa a III-a. La clasa a II-a se lucrează semnificația culorilor în opere de artă (comparații metaforice: „culori reci ca apa”), pata plată și pata vibrată. Noutăți față de clasa I: stilizare, gravură, cocă, incizie, armături, croșetă, puncte de coasere, quilling, presarea plantelor, machete simple."
+}

@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa I: Adunarea și scăderea zecilor întregi. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-zeci-intregi', titlu: 'Adunăm și scădem zeci întregi', icon: '💯', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-zeci-intregi', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl1-zeci-intregi', titlu: 'Adunăm și scădem zeci întregi', icon: '💯', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-zeci-intregi', joc: '/games/matematica-aventurilor/', programa: ['1-matematica-zeci-intregi'] };
 export const CAPITOLE = ['Pornim', 'Adunăm zeci', 'Scădem zeci', 'Regula'];
 
 // cutii cu câte 10 ouă; cele luate sunt tăiate

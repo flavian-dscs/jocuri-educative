@@ -1,0 +1,167 @@
+{
+  "clasa": 4,
+  "materie": "viitorii-olimpioni",
+  "disciplina": "Viitorii olimpioni",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 3 la OMEC nr. 3595/20.03.2025",
+    "fisier": "67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf",
+    "url": "https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Jocurile Olimpice antice",
+      "domeniu": "Jocurile Olimpice antice și moderne",
+      "lectii": [
+        {
+          "id": "4-viitorii-olimpioni-geneza-jocurilor-antice",
+          "titlu": "Cum au apărut Jocurile Olimpice: mituri și dovezi istorice",
+          "programa": "Geneza Jocurilor Olimpice antice – mitologie și dovezi istorice; lecturarea unor legende sau povestiri istorice despre măreția J.O.",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-viitorii-olimpioni-olympia",
+          "titlu": "Grecia antică și Olympia",
+          "programa": "Grecia antică și Olimpia – simbolul apartenenței grecilor la același neam; localizarea sanctuarului de la Olympia; monumentele civice și religioase; complexul arheologic dedicat întrecerilor atletice",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-viitorii-olimpioni-atletii-si-probele",
+          "titlu": "Atleții, probele de concurs și ceremonialul olimpic antic",
+          "programa": "Atleții, probele de concurs, ceremonialul olimpic; premierea câștigătorului (olimpionului) la jocurile de la Olympia",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-viitorii-olimpioni-idealul-atletic-eroii",
+          "titlu": "Idealul atletic și eroii Jocurilor de la Olympia",
+          "programa": "Idealul atletic în Grecia antică; eroii Jocurilor de la Olimpia",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Jocurile Olimpice moderne și Paralimpice",
+      "domeniu": "Jocurile Olimpice antice și moderne",
+      "lectii": [
+        {
+          "id": "4-viitorii-olimpioni-jocurile-moderne",
+          "titlu": "Jocurile Olimpice moderne: Pierre de Coubertin, ediții de vară și de iarnă",
+          "programa": "Jocurile Olimpice moderne (de vară și de iarnă); personalitatea „părintelui” olimpismului modern, baronul Pierre de Coubertin; continentele, țările și orașele gazdă; scrierea edițiilor cu cifre romane; termenii olimpism, olimpiadă, discipline olimpice, Jocuri Olimpice",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-viitorii-olimpioni-jocurile-paralimpice",
+          "titlu": "Jocurile Paralimpice",
+          "programa": "Jocurile Paralimpice (de vară și de iarnă)",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Valorile olimpismului",
+      "domeniu": "Valorile olimpismului",
+      "lectii": [
+        {
+          "id": "4-viitorii-olimpioni-valorile-olimpismului",
+          "titlu": "Valorile olimpismului: fair-play, prietenie, excelență, curaj, egalitate și incluziune",
+          "programa": "Fairplay; Prietenie; Excelență motrică; Curaj; Egalitate și incluziune; valori morale în relațiile cu coechipierii și atitudinea de fair-play față de adversari",
+          "competente": [
+            "2.3",
+            "2.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Simbolurile olimpice",
+      "domeniu": "Simboluri olimpice",
+      "lectii": [
+        {
+          "id": "4-viitorii-olimpioni-cercurile-steagul-flacara",
+          "titlu": "Cercurile olimpice, steagul, flacăra și torța olimpică",
+          "programa": "Cercurile olimpice; Steagul olimpic; Flacăra și torța olimpică – năzuința spre perfecțiune, lupta pentru victorie, pacea și prietenia",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-viitorii-olimpioni-deviza-imnul-juramantul",
+          "titlu": "Porumbeii păcii, ramura de măslin, deviza, imnul și jurământul",
+          "programa": "Porumbeii păcii; Ramura de măslin; Deviza olimpică („Citius, Altius, Fortius”); Imnul olimpic; Jurământul sportivilor",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-viitorii-olimpioni-mascotele-si-medaliile",
+          "titlu": "Mascotele și medaliile olimpice",
+          "programa": "Mascotele olimpice (elemente din patrimoniul cultural al țărilor gazdă); Medaliile olimpice și semnificația lor",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Mișcarea olimpică",
+      "domeniu": "Mișcarea olimpică",
+      "lectii": [
+        {
+          "id": "4-viitorii-olimpioni-comitete-si-academii",
+          "titlu": "Comitetele olimpice și paralimpice și academiile olimpice",
+          "programa": "Comitete olimpice și paralimpice (internaționale și naționale); rolul Comitetului Internațional Olimpic (C.I.O.); Academia Olimpică Internațională; Academia Olimpică Română",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "4-viitorii-olimpioni-celebrarea-olimpismului",
+          "titlu": "Celebrăm olimpismul: Ziua Olimpică și Cercul Olimpic școlar",
+          "programa": "Modalități de celebrare a olimpismului: Ziua Olimpică și Săptămâna Olimpică; Ziua Olimpică în școală; Cercul Olimpic școlar",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "România la Jocurile Olimpice",
+      "domeniu": "România la Jocurile Olimpice",
+      "lectii": [
+        {
+          "id": "4-viitorii-olimpioni-comitetul-olimpic-roman",
+          "titlu": "Înființarea Comitetului Olimpic Român și participarea României la J.O.",
+          "programa": "Înființarea Comitetului Olimpic Român (George A. Plagino și George Bibescu); raportul C.O.R. – C.I.O.; participarea României la Jocurile Olimpice",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "4-viitorii-olimpioni-campionii-romaniei",
+          "titlu": "Palmaresul României și campionii olimpici români",
+          "programa": "Palmaresul României la Jocurile Olimpice; campionii și sportivii olimpici ai României: sportivi români cu cele mai multe medalii, sportivi români cu cele mai multe participări; disciplinele la care România s-a remarcat",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa (Anexa nr. 3) e doar pentru clasa a IV-a, 1 oră/săpt., opțional integrat. Ordinea urmează cele 5 domenii de conținut. Cele 5 valori ale olimpismului sunt într-o singură lecție; cele 9 simboluri sunt grupate în 3 lecții. Programa include și jocuri de mișcare/ștafete (Anexa 1 a programei) și evaluare motrică, care nu sunt lecții animate. Datele concrete (ediții, medalii, sportivi) nu sunt date în programă: trebuie verificate din surse oficiale (COSR/CIO) când se face lecția. Probele de evaluare sunt numite „Micii olimpioni” în titlul tabelului (greșeală în programă)."
+}

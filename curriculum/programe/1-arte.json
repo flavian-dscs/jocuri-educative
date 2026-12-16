@@ -1,0 +1,111 @@
+{
+  "clasa": 1,
+  "materie": "arte",
+  "disciplina": "Arte vizuale și abilități practice",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "37_AVAB_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/37_AVAB_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Privim și înțelegem imagini",
+      "domeniu": "Explorarea mesajelor vizuale",
+      "lectii": [
+        {
+          "id": "1-arte-detalii-forme-plane-spatiale",
+          "titlu": "Detaliile unei imagini; forme plane și forme spațiale",
+          "programa": "1.1 Sesizarea elementelor de detaliu ale unui mesaj vizual simplu (jocul „De două ori cinci” pe reproducerea „Pomi înfloriți” de I. Andreescu; „Găsește diferențele”); observarea diferențelor dintre formele plane și cele spațiale (pictură versus sculptură, felicitări bidimensionale și tridimensionale); 1.2 identificarea liniei, punctului, culorii și formei în contexte cunoscute",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Desen și pictură",
+      "domeniu": "Desen; Pictură",
+      "lectii": [
+        {
+          "id": "1-arte-hasurare-caligrafie",
+          "titlu": "Hașurarea și decorațiile care pregătesc scrisul",
+          "programa": "Desen – tehnici de lucru: hașurare, linie modulată, repetiție, caligrafie; elemente de limbaj plastic: linia, punctul, forme regulate și neregulate (fără terminologie); sugestii: desen liber, decorații (ce pregătesc scrisul)",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "1-arte-pata-tehnici-variate",
+          "titlu": "Pata de culoare în compoziții: ștampilare, tamponare, pulverizare",
+          "programa": "Pictură – tehnici: pensulație, colaj, amprentare, ștampilare, tamponare, pulverizare; elemente de limbaj plastic: pata; 2.2 compoziții individual/în perechi/în grup folosind tehnici variate; aplicații în oglindă: „Chipul meu atunci când sunt fericit/trist”",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Modelaj și colaj",
+      "domeniu": "Modelaj; Colaj",
+      "lectii": [
+        {
+          "id": "1-arte-modelaj-forma-volum",
+          "titlu": "Modelajul: forma și volumul",
+          "programa": "Modelaj – plastilină; presare, modelare liberă; elemente de limbaj plastic: formă, volum; sugestii: obiecte decorative, figurine",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "1-arte-colaj-plan-relief",
+          "titlu": "Colaje plane și în relief: decupare, rulare, împletire",
+          "programa": "Colaj – tehnici: mototolire, rupere, tăiere, decupare după contur, îndoire, împletire; formă, volum (gol/plin); 2.3 realizarea de colaje bidimensionale și tridimensionale din hârtie de diferite tipuri; decupare după contur, rularea hârtiei, origami",
+          "competente": [
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Confecții și jucării",
+      "domeniu": "Confecții și jucării",
+      "lectii": [
+        {
+          "id": "1-arte-cusut-tesut",
+          "titlu": "Coasem un nasture și țesem cu benzi de hârtie",
+          "programa": "Confecții și jucării – tehnici: origami, tangram, croit, cusut (cusutul nasturelui, cusutul înaintea și în urma acului), țesut cu benzi de hârtie/fire; 2.4 transformarea resturilor textile în podoabe prin tăiere în fâșii, împletire; exersarea utilizării corecte a acului și foarfecii",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "1-arte-papusi-teatru",
+          "titlu": "Păpuși pe băț și decoruri pentru teatrul de păpuși",
+          "programa": "2.3 confecționarea de păpuși pe băț sau pe mână precum și decoruri simple pentru o minipiesă de teatru de păpuși; confecționarea de jocuri și jucării („Omida”, „Albina”, „Țintar”); 2.6 scurte dramatizări prin teatru de umbre",
+          "competente": [
+            "2.3",
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Foto-film",
+      "domeniu": "Foto-film",
+      "lectii": [
+        {
+          "id": "1-arte-fotografii-filme-scurte",
+          "titlu": "Fotografii și filme scurte",
+          "programa": "Foto-film – vizionarea unor filme și fotografii; realizarea unor fotografii și filme scurte, neprelucrate tehnic; 1.3 vizionarea unor fragmente din filme de desene animate cu caracter educativ",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Clasa I are doar 1 oră/săptămână (plan-cadru OMEN 3371/2013; nota de prezentare a programei spune greșit 2 ore pentru clasa I). Am comprimat domeniile în 8 lecții. Față de CP apar: hașurare, caligrafie (decorații care pregătesc scrisul), forme regulate/neregulate (fără terminologie), volum (gol/plin), cusutul nasturelui, cusutul înaintea și în urma acului, țesutul cu benzi de hârtie/fire, filme scurte."
+}

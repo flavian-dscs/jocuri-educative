@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa I: Vocalele. Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-vocale', titlu: 'Vocalele: sunetele care cântă', icon: '🎶', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-vocale', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cl1-vocale', titlu: 'Vocalele: sunetele care cântă', icon: '🎶', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-vocale', joc: '/games/academia-cuvintelor/', programa: ['1-romana-sunete-care-se-canta'] };
 export const CAPITOLE = ['Pornim', 'Vocalele', 'Încearcă tu', 'Regula'];
 
 const VOC = ['a', 'ă', 'â', 'e', 'i', 'î', 'o', 'u'];

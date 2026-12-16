@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa pregătitoare: Punem împreună (adunarea până la 10). Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-adunare', titlu: 'Punem împreună: adunarea până la 10', icon: '➕', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cp-adunare', titlu: 'Punem împreună: adunarea până la 10', icon: '➕', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/', programa: ['0-matematica-adunarea-0-10'] };
 export const CAPITOLE = ['Pornim', 'Adunăm', 'Cu zero', 'Regula'];
 
 // un grup de n obiecte, începând de la x; pas mic dacă sunt multe

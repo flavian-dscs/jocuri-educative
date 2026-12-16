@@ -1,7 +1,7 @@
 // Educație civică, clasa a III-a: Relațiile cu ceilalți. Prietenia. Profesor: Bali.
 import { rand, randCuv, cu, FINAL, coloanaCuv } from './comun.mjs';
 
-export const LECTIE = { id: 'civica-prietenia', titlu: 'Prietenia', icon: '🤝', clasa: 3, materie: 'civica', mascota: 'bali', catalog: '3-civica-relatii', joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'civica-prietenia', titlu: 'Prietenia', icon: '🤝', clasa: 3, materie: 'civica', mascota: 'bali', catalog: '3-civica-relatii', joc: '/games/quiz-arena/', programa: ['3-civica-relatii-in-grup'] };
 export const CAPITOLE = ['Pornim', 'Ce e prietenia', 'Facem pace', 'Regula'];
 
 const VALORI = randCuv([['inc', 'încredere'], ['sin', 'sinceritate'], ['res', 'respect']], 290, { m: 28 });

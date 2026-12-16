@@ -1,0 +1,262 @@
+[
+ {
+  "lectie": "arte-culori",
+  "verdict": "alta clasa",
+  "observatii": "Lecția e marcată clasa a II-a, dar programa CP–II nu are culori primare/secundare și nici amestecuri de culori (la cl. a II-a: semnificația culorilor în opere de artă, pata plată/vibrată). Culorile primare și binare, cu amestecurile cromatice, sunt în programa III–IV, la clasa a III-a. Terminologia programei este „culori binare”, nu „secundare”. Conținutul (roșu+galben=portocaliu etc.) este corect pentru 3-arte-culori-primare-binare."
+ },
+ {
+  "lectie": "civica-prietenia",
+  "verdict": "partial",
+  "observatii": "Clasa și disciplina sunt corecte (Educație civică există la clasa a III-a). Programa nu are o temă «Prietenia»: aceasta e acoperită de «Grupuri mici din care facem parte (... grupul de prieteni ...) și relațiile dintre membrii acestora» și de trăsăturile morale sinceritate, respect, încredere, fiecare cu lecția ei. «Facem pace / ne cerem iertare» (rezolvarea conflictelor, comportamente conflictuale vs. prosociale) ține de programa clasei a IV-a («comportamente prosociale ... și antisociale (conflictuale)»). Catalogul «3-civica-relatii» nu corespunde unui id din listă; cea mai apropiată lecție este 3-civica-relatii-in-grup."
+ },
+ {
+  "lectie": "cl1-litera-mare",
+  "verdict": "partial",
+  "observatii": "Acoperă majuscula la început de propoziție și la nume proprii (fără terminologie — bine). Lipsește majuscula la începutul titlului, cerută explicit de programa clasei I."
+ },
+ {
+  "lectie": "cl1-probleme",
+  "verdict": "partial",
+  "observatii": "Acoperă doar problemele cu o operație, în 0-10 (după catalog). Clasa I cere concentrul 0-100 și probleme cu DOUĂ operații. Metoda „cuvinte-cheie → operație” e riscantă: programa cere chiar „înlocuirea cuvintelor care sugerează operația”."
+ },
+ {
+  "lectie": "cl1-punctuatie",
+  "verdict": "partial",
+  "observatii": "Programa clasei I are doar punctul, semnul întrebării și linia de dialog. Semnul exclamării e conținut de clasa a II-a (cu intonarea propozițiilor exclamative). Lipsește linia de dialog."
+ },
+ {
+  "lectie": "cl1-vecini",
+  "verdict": "partial",
+  "observatii": "Catalogul spune vecini 0-10, iar exemplul e 9-10-11. „Vecinii unui număr” fără limită apar la CP. La clasa I, programa cere „vecinii unui număr de la 0 la 100”. Lecția trebuie extinsă la numere de două cifre (ex. 39-40-41, 99-100)."
+ },
+ {
+  "lectie": "cl1-vocale",
+  "verdict": "partial",
+  "observatii": "Clasa I: „Articularea vocalelor și consoanelor (fără denumire)”. Termenul „vocale” și regula „fiecare silabă are cel puțin o vocală” sunt de clasa a II-a („Vocale și consoane”). Ori se scoate terminologia, ori lecția se mută la clasa a II-a."
+ },
+ {
+  "lectie": "cl2-corpuri",
+  "verdict": "partial",
+  "observatii": "Clasa a II-a cere „cub, cuboid, cilindru, sferă, con: construcție după desfășurare dată”. Lecția face doar recunoaștere/descriere și omite cuboidul. Descrierea fețelor e conținut de clasa I, unde însă conul nu apare."
+ },
+ {
+  "lectie": "cl2-parti-vorbire",
+  "verdict": "alta clasa",
+  "observatii": "Programa CP–II nu are părți de vorbire; „intuirea claselor morfologice – substantiv, adjectiv, verb” e conținut de clasa a III-a. La clasa a II-a există doar acordul de număr și gen „fără terminologie” (subiect–predicat, substantiv–adjectiv). Lecția clasifică cuvintele în ființe/lucruri, însușiri, acțiuni — de mutat la clasa a III-a sau reformulată ca exercițiu de acord."
+ },
+ {
+  "lectie": "cp-pozitii",
+  "verdict": "partial",
+  "observatii": "Acoperă sus/jos/stânga/dreapta. „Între” nu e în lista programei CP. Lipsesc: în, pe, deasupra, dedesubt, lângă, în fața, în spatele, orizontal, vertical, oblic."
+ },
+ {
+  "lectie": "cp-propozitia",
+  "verdict": "partial",
+  "observatii": "La CP propoziția se lucrează oral, „fără teoretizări” (numărăm cuvintele, poziția lor în propoziții de 3-4 cuvinte). Regula „începe cu literă mare, se termină cu punct” ține de scriere și e conținut de clasa I (majuscula, punctul); de scos din lecția CP sau mutat la clasa I."
+ },
+ {
+  "lectie": "engleza-food",
+  "verdict": "partial",
+  "observatii": "Hrana nu este context în programa de limba modernă 1 CP–II (contextele de la cl. a II-a: activități la școală și acasă, obiecte, dimensiuni, poziții, personaje, sărbători, concursuri). Pizza și sucul apar doar ca pantomimă la cl. a II-a, iar „ciocolata” într-un exemplu de prezentare („Lui îi place ciocolata”). „I like…” se potrivește cu prezentarea gusturilor („îmi place să…” la cl. I, „îi place…” la cl. a II-a). Lista de traduceri cuvânt–cuvânt (apple – măr) contrazice sugestiile metodologice, care recomandă intuirea sensului prin imagine și gest, nu prin traducere."
+ },
+ {
+  "lectie": "franceza-salut",
+  "verdict": "alta clasa",
+  "observatii": "Lecția e marcată clasa a II-a, dar salutul este act de vorbire la CP („a saluta persoane cunoscute”: Bună!/Pa!) și la clasa I („Bună dimineața, Bună ziua, Bună seara, La revedere”). Formulele de politețe (te rog, mulțumesc, poftim) sunt la clasa I, competența 2.4. Clasa a II-a nu mai are salutul în conținuturi. Pentru cl. a II-a francezul ar trebui să lucreze prezentarea unei persoane, localizarea (sur, sous, dans, devant, derrière), felicitarea. Traducerea în română a fiecărei formule merge împotriva sugestiilor metodologice."
+ },
+ {
+  "lectie": "geografie-orientare",
+  "verdict": "partial",
+  "observatii": "Clasa și disciplina sunt corecte (Geografie, clasa a IV-a, «Orizontul, linia orizontului, punctele cardinale»). Lecția acoperă doar punctele cardinale (pe hartă și după Soare). Lipsesc «orizontul» și «linia orizontului», care fac parte din același item. Lipsește și exprimarea poziției obiectelor după punctele cardinale în orizontul local (competența 3.1). «Est – dreapta, Vest – stânga» e corect doar pe hartă: trebuie precizat."
+ },
+ {
+  "lectie": "germana-culori",
+  "verdict": "alta clasa",
+  "observatii": "Culorile sunt context explicit doar la clasa I („Sugestii de contexte: culori”). La clasa a II-a culorile apar doar folosite într-o descriere („a descrie simplu (o calitate)”, „Cine are un creion verde?”), nu ca vocabular nou. Pentru cl. a II-a lecția ar trebui să le folosească în întrebări de tipul „Wer hat einen roten Bleistift?”. Lista de traduceri (rot – roșu) contrazice recomandarea programei de a evita traducerea."
+ },
+ {
+  "lectie": "istorie-dacii",
+  "verdict": "partial",
+  "observatii": "Clasa și disciplina sunt corecte (Istorie, clasa a IV-a). Programa 2014 NU numește Burebista sau Decebal; tema este «Legende și scrieri ale anticilor despre daci și romani», cu fragmente din Herodot, Strabon, Cassius Dio, plus «Popoare de ieri: dacii, romanii». Lecția prezintă personajele ca fapte, fără sursele antice. Pentru a se potrivi: legați Zalmoxis de Herodot, Burebista de Strabon și războaiele Decebal–Traian de Cassius Dio și arătați romanii ca popor, nu doar ca adversari. Termenul «geto-dacii» nu apare în programă (programa spune «dacii»)."
+ },
+ {
+  "lectie": "muzica-instrumente",
+  "verdict": "partial",
+  "observatii": "Clasa a II-a are un singur conținut despre instrumente: «Sunete muzicale instrumentale (toba, pianul, vioara)», cu competența 1.2 «Receptarea sunetelor emise de anumite instrumente muzicale» (jocul «Ghicește instrumentul!» – percuție, pian, vioară). Este deci o recunoaștere AUDITIVĂ. Lecția nu are niciun sunet de instrument, iar recunoașterea se face doar după imagine și după modul de acționare. Împărțirea pe «familii» (cu coarde / de suflat / de percuție) nu apare în programa CP–IV. Chitara, trompeta și saxofonul nu sunt cerute la clasa a II-a, iar «Regula» rezumatului este o clasificare care nu e în programă. Toba, pianul și vioara sunt corecte. Recomandare: puneți în centrul lecției sunetele tobei, pianului și viorii, cu joc «Ghicește instrumentul!» și «De unde se aude?» (direcția sunetului). Familiile pot rămâne doar ca o mențiune scurtă. La clasa a IV-a programa cere «diferențierea … anumitor instrumente muzicale» (timbru), tot auditiv, deci lecția se potrivește doar parțial și acolo. Catalogul «2-muzica-instrumente-2» nu corespunde unui id din programă."
+ },
+ {
+  "lectie": "peste-10",
+  "verdict": "alta clasa",
+  "observatii": "E marcată clasa a II-a (catalog 2-matematica-adunare-0-100-cu), dar adunarea cu trecere peste 10 („facem 10”) este conținut de clasa I („Adunarea și scăderea în concentrul 0-100, fără și cu trecere peste ordin”). La clasa a II-a programa are adunarea în 0-1000."
+ },
+ {
+  "lectie": "sport-sanatate",
+  "verdict": "partial",
+  "observatii": "Încălzirea înainte de efort este în programă (cl. I și a II-a, „Importanța pregătirii organismului pentru efort”); mișcarea zilnică corespunde „gimnasticii de înviorare” zilnice (1.3, cl. a II-a). Pe de altă parte, „cel puțin o oră de mișcare pe zi” e o recomandare de sănătate publică, nu din programă. Alimentația (apă, fructe, legume) și somnul nu sunt în programa de educație fizică CP–II. Lipsesc elementele specifice clasei a II-a: raportul activitate–repaus, odihna activă, rolul respirației în efort și refacere, protecția față de soare."
+ },
+ {
+  "lectie": "stiinte-apa",
+  "verdict": "alta clasa",
+  "observatii": "Marcată clasa a II-a, dar transformările apei (solidificare, topire, evaporare, fierbere, condensare) sunt la clasa I, iar apa în natură/precipitațiile la CP. La clasa a II-a programa are „Alcătuire: uscat, apă și atmosferă”. Termenii „stare solidă/lichidă/gazoasă” nu apar în programa MEM; ea vorbește de transformări. Lecția e pusă la clasa a II-a cu materia «stiinte» (catalog 2-explorare-apa-2), dar disciplina Științe ale naturii există în planul-cadru doar la clasele III–IV. La clasa a II-a lecția ține de Matematică și explorarea mediului (materie «matematica»), iar în programa MEM transformările apei (solidificare, topire, evaporare, fierbere, condensare) sunt la CLASA I, nu la a II-a (MEM II are: alcătuirea Pământului – uscat, apă, atmosferă; forme de relief). Recomandare: mutați lecția la MEM clasa I sau la Științe clasa a III-a. Terminologie: programa clasei a III-a spune «stări de agregare» (solid, lichid, gaz) și «vaporizare/condensare»; lecția folosește «solidă/lichidă/gazoasă» și «vapori» – e în regulă pentru clasa I, dar la clasa a III-a trebuie termenul «stare de agregare» și identificarea după formă și volum."
+ },
+ {
+  "lectie": "cl1-ce-ci-ge-gi",
+  "verdict": "ok",
+  "observatii": "Conținut clasa I (citire și ortografie). Corect."
+ },
+ {
+  "lectie": "cl1-ceasul",
+  "verdict": "ok",
+  "observatii": "Exact ce cere programa clasei I: ora fixă și jumătatea de oră. Fără minute și sfert, care sunt corect lăsate pentru clasa a II-a. Terminologie: programa spune „acele ceasului / ace indicatoare”, nu „limba mică/mare”. Lipsește corespondența cu ceasul electronic (activitate la 6.2)."
+ },
+ {
+  "lectie": "cl1-che-chi",
+  "verdict": "ok",
+  "observatii": "Conținut clasa I. Corect."
+ },
+ {
+  "lectie": "cl1-ordinea-cuvintelor",
+  "verdict": "ok",
+  "observatii": "Clasa I: stabilirea ordinii cuvintelor în propoziții de 3-5 cuvinte, ordonarea cuvintelor într-un enunț și scrierea lui, distanța dintre cuvinte. Formularea „cine, apoi ce face” e acceptabilă dacă nu introduce termenii subiect/predicat."
+ },
+ {
+  "lectie": "cl1-scadere-20",
+  "verdict": "ok",
+  "observatii": "Scăderea cu trecere peste ordin (0-100, prima etapă 0-20): conform clasei I. Lipsește proba prin adunare (Proba scăderii e conținut de clasa I)."
+ },
+ {
+  "lectie": "cl1-zeci-intregi",
+  "verdict": "ok",
+  "observatii": "Adunare/scădere fără trecere peste ordin în 0-100 (zeci întregi): conform clasei I."
+ },
+ {
+  "lectie": "cl1-zeci-unitati",
+  "verdict": "ok",
+  "observatii": "Clasa I începe cu 0-31 (zeci și unități). Lipsesc compararea cu <, >, = (nou la clasa I) și extinderea 31-100, care au lecții separate."
+ },
+ {
+  "lectie": "cl2-despartire-silabe",
+  "verdict": "ok",
+  "observatii": "Clasa a II-a: „Despărțirea cuvintelor în silabe la capăt de rând”. Lecția dă reguli și cratimă — potrivit; ar trebui arătat explicit contextul capătului de rând."
+ },
+ {
+  "lectie": "cl2-impartire",
+  "verdict": "ok",
+  "observatii": "Împărțirea cu rest 0 prin părți egale, verificată cu înmulțirea (= proba împărțirii): conform. Lipsesc termenii deîmpărțit, împărțitor, cât."
+ },
+ {
+  "lectie": "cl2-inmultirea",
+  "verdict": "ok",
+  "observatii": "Înmulțirea ca adunare repetată în 0-100: conform. Convenția 3 × 2 = 2 + 2 + 2 e corectă (manualele românești). Lipsesc termenii ceruți la 1.6: factori, produs."
+ },
+ {
+  "lectie": "cl2-ortograme",
+  "verdict": "ok",
+  "observatii": "Conținut explicit de clasa a II-a (sau/s-au, sa/s-a). Nepublicată."
+ },
+ {
+  "lectie": "cl2-pare-impare",
+  "verdict": "ok",
+  "observatii": "Numerele pare/impare apar și la clasa I (0-100), și la clasa a II-a (0-1000). Regula ultimei cifre e valabilă pentru ambele. Pentru clasa a II-a trebuie exemple cu numere de trei cifre."
+ },
+ {
+  "lectie": "cl2-sinonime",
+  "verdict": "ok",
+  "observatii": "„Cuvinte cu sens asemănător” — prezent la CP, I și II."
+ },
+ {
+  "lectie": "cl2-termen-necunoscut",
+  "verdict": "ok",
+  "observatii": "Clasa a II-a: metoda balanței, proba sau încercări. Lecția folosește operația inversă + verificare: ok. Exemplele sunt doar în 0-100, deci se potrivesc și cu clasa I. Pentru clasa a II-a ar trebui și numere de trei cifre și termenii descăzut/scăzător."
+ },
+ {
+  "lectie": "cl3-fractii",
+  "verdict": "ok",
+  "observatii": "Corectată: folosește termenii numărător/numitor; compararea se face doar între fracții cu același numitor (cerința clasei a III-a); scos exemplul 2/4 = jumătate."
+ },
+ {
+  "lectie": "cl3-perimetru",
+  "verdict": "ok",
+  "observatii": "Perimetrul este conținut al clasei a III-a (și reluat în a IV-a). Suma laturilor la triunghi, dreptunghi, pătrat și formula P = 4 × latura corespund activității „utilizarea unei formule de calcul (pentru calculul perimetrului)” (CS 1.2). Numerele (≤ 40) sunt în concentrul clasei; unitățile cm și m sunt folosite fără transformări, conform cerinței „fără transformări” de la clasa a III-a. Lipsește doar legătura cu instrumentele (măsurarea laturilor cu rigla), opțională."
+ },
+ {
+  "lectie": "cl3-substantivul",
+  "verdict": "ok",
+  "observatii": "Corectată: capitolul despre substantive comune/proprii (care nu e în programa 2014) a fost înlocuit cu găsirea substantivului în propoziție (cine?/ce?) și intuirea „unul sau mai mulți”."
+ },
+ {
+  "lectie": "cl3-verbul",
+  "verdict": "ok",
+  "observatii": "Corectată: capitolul despre timpurile verbului (conținut de clasa a IV-a) a fost înlocuit cu găsirea verbului în propoziție (ce face?/ce fac?)."
+ },
+ {
+  "lectie": "cp-adunare",
+  "verdict": "ok",
+  "observatii": "„Adunarea și scăderea în concentrul 0-10, prin numărare” + 1.6 (semnul +). Lipsește partea 0-31 (fără/cu trecere peste ordin, cu 1-5 unități), care are lecții separate în listă."
+ },
+ {
+  "lectie": "cp-forme",
+  "verdict": "ok",
+  "observatii": "CP cere doar denumire și conturare pentru pătrat, dreptunghi, triunghi, cerc. Numărarea laturilor/colțurilor depășește puțin cerința, dar e acceptabilă. Corpurile (cub, cuboid, sferă) nu sunt acoperite."
+ },
+ {
+  "lectie": "cp-intrebari",
+  "verdict": "ok",
+  "observatii": "Corespunde competenței 1.2 CP („Cine? Ce? Unde? Cum?”). Lecția are doar Cine/Ce face/Unde; ar putea adăuga „Cum?”."
+ },
+ {
+  "lectie": "cp-mai-multe",
+  "verdict": "ok",
+  "observatii": "Corespunde CP 1.2 (comparare prin punere în corespondență, „tot atâtea / mai multe / mai puține”). Corect fără simbolurile <, > (introduse abia la clasa I)."
+ },
+ {
+  "lectie": "cp-numaram-10",
+  "verdict": "ok",
+  "observatii": "Corespunde CP 1.1 (numărul de elemente = ultimul număr spus; cifrele 0-9). Concentrul 0-10 = prima etapă a concentrului CP 0-31."
+ },
+ {
+  "lectie": "cp-ordinea",
+  "verdict": "ok",
+  "observatii": "Conținut CP: „Ordonarea propozițiilor pe baza unui suport intuitiv” și repovestirea respectând succesiunea momentelor."
+ },
+ {
+  "lectie": "cp-primul-sunet",
+  "verdict": "ok",
+  "observatii": "Competența 1.3 CP: identificarea sunetului inițial. Sunetul final (tot 1.3) nu are încă lecție animată."
+ },
+ {
+  "lectie": "cp-rime",
+  "verdict": "ok",
+  "observatii": "Competența 1.3 CP: „construirea de rime pornind de la cuvinte date”."
+ },
+ {
+  "lectie": "cp-scadere",
+  "verdict": "ok",
+  "observatii": "Scăderea 0-10 prin numărare, cu obiecte tăiate: conform programei CP."
+ },
+ {
+  "lectie": "cp-silabe",
+  "verdict": "ok",
+  "observatii": "Conținut CP: despărțirea cuvintelor în silabe (bătăi din palme). Programa CP cere cuvinte de 1-3 silabe fără diftongi și fără grupurile ce/ci/ge/gi/che/chi/ghe/ghi — de verificat exemplele."
+ },
+ {
+  "lectie": "dezvoltare-emotii",
+  "verdict": "ok",
+  "observatii": "Se potrivește cu clasa a II-a: emoțiile de bază (bucurie, tristețe, frică, furie) exprimate în comportamente și „soluții proprii pentru exprimarea în mod sănătos a emoțiilor” (respir adânc, cer ajutor, spun în cuvinte). Lecția trebuie să numească explicit cele patru emoții de bază din programă și să lege emoția de comportament („Ce fac atunci când sunt…”). Recunoașterea emoțiilor (capitolul „Le recunoaștem”) este de nivel CP/cl. I, aici doar ca recapitulare."
+ },
+ {
+  "lectie": "logica-siruri",
+  "verdict": "ok",
+  "observatii": "Acoperită de competența 3.1 la toate cele trei clase: modele repetitive la CP; șiruri sub 100 la clasa I și sub 1000 la clasa a II-a. Programa nu are conținut separat în tabel. Pentru clasa a II-a trebuie numere până la 1000 și reguli de tipul 62→68."
+ },
+ {
+  "lectie": "romana-antonime",
+  "verdict": "ok",
+  "observatii": "„Cuvinte cu sens opus” (CP, I, II). Programa CP–II nu folosește termenul „antonime”; e preferabil „cuvinte cu sens opus” ca termen principal."
+ },
+ {
+  "lectie": "cultura-spatiul",
+  "verdict": "ok",
+  "observatii": "Corespunde temei „Planetele sistemului solar” din Matematică și explorarea mediului, clasa a II-a. Acoperă parțial și anul I al opționalului „Start în aventura cunoașterii Universului” (lipsesc fazele Lunii, Pământul, constelațiile)."
+ }
+]

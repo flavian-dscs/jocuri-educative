@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa a II-a: Înmulțirea ca adunare repetată. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl2-inmultirea', titlu: 'Înmulțirea: adunăm de mai multe ori', icon: '✖️', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-inmultire-adunare', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl2-inmultirea', titlu: 'Înmulțirea: adunăm de mai multe ori', icon: '✖️', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-inmultire-adunare', joc: '/games/matematica-aventurilor/', programa: ['2-matematica-inmultirea-adunare-repetata'] };
 export const CAPITOLE = ['Pornim', 'Grupuri egale', 'Încearcă tu', 'Regula'];
 
 // `grupuri` farfurii, fiecare cu `cate` obiecte

@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa pregătitoare: Sus, jos, stânga, dreapta, între. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-pozitii', titlu: 'Sus, jos, stânga, dreapta, între', icon: '🧭', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cp-pozitii', titlu: 'Sus, jos, stânga, dreapta, între', icon: '🧭', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/', programa: ['0-matematica-sus-jos-stanga-dreapta', '0-matematica-pozitii-in-pe-sub'] };
 export const CAPITOLE = ['Pornim', 'Sus și jos', 'Stânga și dreapta', 'Regula'];
 
 const COPAC = [{ k: 'copac', e: '🌳', x: 312, y: 190, m: 200 }, { k: 'pasare', e: '🐦', x: 312, y: 58, m: 56 }, { k: 'arici', e: '🦔', x: 312, y: 335, m: 60 }];

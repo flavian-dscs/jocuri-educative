@@ -1,0 +1,97 @@
+{
+  "clasa": 2,
+  "materie": "dezvoltare",
+  "disciplina": "Dezvoltare personală",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "55_Dezvoltare personala_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Eu, ceilalți și sănătatea",
+      "domeniu": "Autocunoaștere și stil de viață sănătos",
+      "lectii": [
+        {
+          "id": "2-dezvoltare-fiecare-e-unic",
+          "titlu": "Eu și ceilalți: asemănări, deosebiri; fiecare este unic",
+          "programa": "Eu și ceilalți. Asemănări și deosebiri dintre sine și ceilalți după criterii simple: aspecte fizice, gen, vârstă, tipuri de vestimentație (sport, elegant, tradițional); Diversitate. Fiecare este unic; diferențe individuale",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-dezvoltare-igiena-si-sanatatea",
+          "titlu": "Igiena în orice situație și sănătatea noastră",
+          "programa": "Norme de igienă în contexte variate; importanța normelor de igienă pentru sănătate, învățare și relațiile cu ceilalți; 1.2 (în programă: 1.3) jocuri de rol pentru comportamente de igienă; scurte descrieri despre efectele igienei asupra sănătății (spălarea mâinilor, folosirea săpunului, respectarea orelor de masă)",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Emoții și relații",
+      "domeniu": "Dezvoltare emoțională și socială",
+      "lectii": [
+        {
+          "id": "2-dezvoltare-emotii-si-comportamente",
+          "titlu": "Emoțiile și comportamentul: le exprimăm sănătos",
+          "programa": "Emoții de bază (bucurie, tristețe, frică, furie) exprimate în comportamente; 2.1 dialoguri pe imagini („Ce fac atunci când sunt…”); dezbateri despre legătura dintre emoții și comportamente; exerciții de identificare a soluțiilor proprii pentru exprimarea în mod sănătos a emoțiilor",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-dezvoltare-ascultarea-activa",
+          "titlu": "Ascultarea activă: contact vizual, postură, voce",
+          "programa": "Elemente de ascultare activă: contact vizual, postură, voce (intonație, accent); 2.2 identificarea expresiilor corporale, faciale, verbale care indică ascultarea activă; desene cu persoane care ascultă activ/nu ascultă activ",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "2-dezvoltare-respectul-cooperarea",
+          "titlu": "Respect, cooperare și compromis în prietenie",
+          "programa": "Abilități necesare și comportamente acceptate în relațiile cu ceilalți; respectul în relațiile cu ceilalți; 2.3 reguli de comportament în relația cu ceilalți; premise pentru a coopera (hobby-uri, interese comune); comportamente care contribuie sau nu la inițierea și păstrarea unei prietenii: cooperare, competiție, compromis; mesaje de mulțumire",
+          "competente": [
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Timpul, învățarea și meseriile",
+      "domeniu": "Aspecte specifice ale organizării învățării și pregătirii pentru viață la școlarul mic",
+      "lectii": [
+        {
+          "id": "2-dezvoltare-programul-zilnic",
+          "titlu": "Cum folosim timpul? Programul meu zilnic",
+          "programa": "Cum folosim timpul? Program zilnic de lucru; alternanța efort/relaxare (timp de lucru/timp liber); importanța timpului în învățare; 3.1 orar zilnic personalizat; lista „Ce fac azi?”; ordonarea activităților după succesiune, frecvență, dificultate, durată",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "2-dezvoltare-ce-ma-ajuta-sa-invat",
+          "titlu": "Ce mă ajută și ce mă încurcă atunci când învăț",
+          "programa": "Condițiile învățării: factori favorizanți/resurse, factori de stres/obstacole (instrumente, persoane, contexte); 3.2 postere „Cum învățăm?”; jurnalul învățării (cum învăț, ce îmi place să învăț, ușor și greu, cine mă ajută); „Cum învățau bunicii noștri?”",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "2-dezvoltare-la-ce-folosesc-meseriile",
+          "titlu": "La ce folosesc meseriile?",
+          "programa": "La ce folosesc meseriile? Utilitatea socială a meseriilor: produse realizate, beneficii pentru sine și pentru comunitate; 3.3 „mecanicul repară o mașină stricată, medicul ne tratează”; „Parada meseriilor”; pliant cu meseriile din zona în care locuiesc",
+          "competente": [
+            "3.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa numerotează greșit a doua competență specifică de la clasa a II-a („1.3. Respectarea unor reguli de igienă personală”, deși nu există 1.2 la clasa a II-a); am folosit codul 1.2. O lecție pentru fiecare subdomeniu (8). Emoțiile de bază sunt aceleași patru ca la CP și clasa I; noutatea la clasa a II-a este legătura emoție–comportament și găsirea unor soluții sănătoase de exprimare."
+}

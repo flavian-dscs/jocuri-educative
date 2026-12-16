@@ -1,0 +1,120 @@
+{
+  "clasa": 2,
+  "materie": "limba-moderna",
+  "disciplina": "Comunicare în limba modernă 1",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "24_CL_moderna_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Prezentăm pe cineva",
+      "domeniu": "Receptare și exprimare orală",
+      "lectii": [
+        {
+          "id": "2-limba-moderna-prezentam-o-persoana",
+          "titlu": "Prezentăm o persoană sau un personaj: nume, vârstă, ce îi place",
+          "programa": "Acte de vorbire: a face prezentări simple (nume, gen, vârsta, hobby); contexte: personaje îndrăgite; 2.2 prezentarea unei persoane/unui personaj cunoscut („Ea e păpușa mea Alice, are 4 ani. Îi plac florile.”; „El este colegul meu Marius. El are 8 ani. Hobby-ul este fotbalul.”); jocuri în lanț",
+          "competente": [
+            "2.2"
+          ],
+          "exemplu_en": "This is my friend Marius. He is eight. He likes football. She is my doll Alice. She likes flowers."
+        }
+      ]
+    },
+    {
+      "titlu": "Unde este?",
+      "domeniu": "Receptare și exprimare orală; Receptare și redactare de mesaje scrise",
+      "lectii": [
+        {
+          "id": "2-limba-moderna-pe-sub-in",
+          "titlu": "Unde este? Pe, sub, în",
+          "programa": "Acte de vorbire: a localiza (pe, sub, în); 1.2 recunoașterea pozițiilor de bază ale unor obiecte („un creion în penar, o gumă peste carte”); 2.4 „Unde e guma?” – „Iat-o aici, în penar”; 3.1 etichete pentru cuvintele care exprimă poziții",
+          "competente": [
+            "1.2",
+            "2.4",
+            "3.1"
+          ],
+          "exemplu_en": "Where is the rubber? – It's in the pencil case. on, under, in"
+        },
+        {
+          "id": "2-limba-moderna-in-fata-in-spatele",
+          "titlu": "În fața și în spatele: desenăm după instrucțiuni",
+          "programa": "Acte de vorbire: a localiza (în față, în spatele); 1.2 realizarea unui desen simplu („desenează un copac în fața unei case”); 2.4 „Este cățelul în spatele unui copac?”; 4.1 afiș cu colaje și etichete pentru poziții (în, sub, pe, în fața, în spatele)",
+          "competente": [
+            "1.2",
+            "2.4",
+            "4.1"
+          ],
+          "exemplu_en": "in front of, behind – Draw a tree in front of a house. Is the dog behind the tree?"
+        }
+      ]
+    },
+    {
+      "titlu": "Descriem și întrebăm",
+      "domeniu": "Receptare și exprimare orală",
+      "lectii": [
+        {
+          "id": "2-limba-moderna-mare-mic-lung-scurt",
+          "titlu": "Mare sau mic? Lung, scurt, înalt, scund",
+          "programa": "Acte de vorbire: a descrie simplu (o calitate); contexte: dimensiuni (mic, mare, lung, scurt, înalt, scund)",
+          "competente": [
+            "2.2",
+            "2.3"
+          ],
+          "exemplu_en": "big, small, long, short, tall – a big elephant, a short pencil"
+        },
+        {
+          "id": "2-limba-moderna-cine-are",
+          "titlu": "Cine are…? Ce ai în mână? Întrebăm și răspundem",
+          "programa": "Acte de vorbire: a cere și a oferi informații simple, uzuale; contexte: obiecte din clasă, școală, curte, de acasă; 1.1 răspunsuri la întrebări („Cine are un penar roșu?”, „Cine are o carte?”); 2.4 „Ce ai în mână?” – „O gumă”",
+          "competente": [
+            "1.1",
+            "2.4"
+          ],
+          "exemplu_en": "Who has got a red pencil case? – Me! What have you got in your hand? – A rubber."
+        },
+        {
+          "id": "2-limba-moderna-acasa-si-la-scoala",
+          "titlu": "Instrucțiuni pentru grup; activitățile mele la școală și acasă",
+          "programa": "Contexte: activități la școală și acasă; 1.1 îndeplinirea unei instrucțiuni adresate grupurilor („Toți băieții se ridică!”, „Toate fetele ridică mâinile!”, „Toți copiii iau un caiet”); pantomimă: „ne jucăm pe calculator, desenăm un elefant mare, mâncăm o pizza, bem un suc”",
+          "competente": [
+            "1.1"
+          ],
+          "exemplu_en": "All the boys, stand up! All the girls, raise your hands! Let's play on the computer!"
+        }
+      ]
+    },
+    {
+      "titlu": "Felicitări, cântece, concursuri",
+      "domeniu": "Receptare și exprimare orală; Receptare și redactare de mesaje scrise",
+      "lectii": [
+        {
+          "id": "2-limba-moderna-felicitarea",
+          "titlu": "Felicitarea: La mulți ani! Crăciun fericit!",
+          "programa": "Acte de vorbire: a face o felicitare simplă; contexte: serbări și sărbători; 3.1 asocierea unui mesaj cu imaginea unei cărți poștale („Crăciun fericit” – brad împodobit, „La mulți ani” – tort cu lumânări); 4.1 felicitare prin colaj/desen și redactarea unei urări prin lipirea unor cuvinte (ziua unui coleg, Crăciun, Paște, Ziua Copiilor)",
+          "competente": [
+            "3.1",
+            "4.1"
+          ],
+          "exemplu_en": "Happy birthday! Merry Christmas! Happy Easter! Happy Children's Day!"
+        },
+        {
+          "id": "2-limba-moderna-cantece-rime-concursuri",
+          "titlu": "Cântece, rime trăsnite și concursuri",
+          "programa": "Contexte: concursuri; 2.1 concurs de recitări, de interpretare de cântece pe grupe; cântece la ocazii deosebite; 2.3 rime trăsnite cu pantomimă („A fox in a box, a three in a tree”, „un bonbon sur un ballon”); joc de rol după o scenă dintr-un desen animat; 1.3 interpretarea unei scene vizionate",
+          "competente": [
+            "2.1",
+            "2.3",
+            "1.3"
+          ],
+          "exemplu_en": "A fox in a box, a three in a tree. Happy birthday to you!"
+        }
+      ]
+    }
+  ],
+  "note": "Conținuturile clasei a II-a: prezentări simple (nume, gen, vârstă, hobby), a localiza (pe, sub, în, în față, în spatele), a cere și a oferi informații simple, a descrie simplu (o calitate), a face o felicitare simplă; contexte: activități la școală și acasă, obiecte din clasă/școală/curte/acasă, dimensiuni, poziții, personaje îndrăgite, serbări și sărbători, concursuri. Salutul, culorile ca vocabular nou și „te rog/mulțumesc” sunt la CP și clasa I, nu la clasa a II-a. Hrana nu apare ca context; „îi place…” apare doar în prezentarea cuiva („Lui îi place ciocolata”). Programa este unică pentru orice limbă modernă 1 (engleză, franceză, germană etc.), centrată pe acte de vorbire și contexte, nu pe liste de vocabular; titlurile sunt generice, iar „exemplu_en” dă vocabular orientativ în engleză (exemplele în engleză/franceză/germană din programă: „fox–box”, „zwei–drei”, „A fox in a box”). Sugestiile metodologice recomandă intuirea sensului prin gest, imagine și context, nu prin traducere în limba română. Registrul scris se reduce la atitudini (curiozitate pentru etichete, proiecte cu etichete oferite de profesor), nu la citit-scris propriu-zis."
+}

@@ -1,0 +1,170 @@
+{
+  "clasa": 0,
+  "materie": "educatie-nutritionala",
+  "disciplina": "Educație nutrițională",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 6 la OMEC nr. 3595/20.03.2025",
+    "fisier": "67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf",
+    "url": "https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Grupele de alimente",
+      "domeniu": "Grupe de alimente",
+      "lectii": [
+        {
+          "id": "0-educatie-nutritionala-carne-peste-oua",
+          "titlu": "Carnea, peștele și ouăle",
+          "programa": "Carne, pește și preparate din carne și pește: carne roșie (vită, porc, miel), carne albă (pui, curcan), pește; Ouă: de găină, rață, gâscă",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-educatie-nutritionala-lactate-si-paine",
+          "titlu": "Laptele, lactatele și pâinea",
+          "programa": "Lapte și produse lactate: lapte de vacă, capră; produse lactate proaspete: iaurt, lapte bătut, brânză dulce; Pâinea și alte derivate cerealiere: pâine integrală, pâine albă, chifle, lipii, covrigi",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-educatie-nutritionala-legume-si-fructe",
+          "titlu": "Legumele și fructele. Ce e „de sezon”?",
+          "programa": "Legume rădăcinoase: morcovi, sfeclă, păstârnac; Fructe proaspete: mere, banane, citrice, fructe de pădure; Legume și fructe de sezon: roșii, castraveți, cireșe (vara), mere, dovleac (toamna)",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-educatie-nutritionala-dulciuri-si-bauturi",
+          "titlu": "Dulciurile și băuturile",
+          "programa": "Zahărul și produsele zaharoase: zahăr alb, zahăr brun, miere, prăjituri, biscuiți, bomboane, băuturi carbogazoase, sucuri îndulcite, înghețată; Apa și băuturile nealcoolice: apă (plată, minerală, aromatizată fără adaos de zahăr), ceaiuri, sucuri naturale, băuturi carbogazoase",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-educatie-nutritionala-piramida-alimentelor",
+          "titlu": "Piramida alimentelor",
+          "programa": "Piramida alimentelor; identificarea elementelor componente ale piramidei alimentelor",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Igiena alimentară de bază",
+      "domeniu": "Igiena alimentară de bază",
+      "lectii": [
+        {
+          "id": "0-educatie-nutritionala-maini-curate-dinti-curati",
+          "titlu": "Mâini curate și dinți curați: igiena înainte, în timpul și după masă",
+          "programa": "Igiena personală în timpul pregătirii alimentelor (spălarea corectă a mâinilor cu apă și săpun, curățarea unghiilor, evitarea atingerii alimentelor cu mâinile murdare); igiena personală înainte, în timpul și după servirea mesei; igiena comportamentului alimentar: mestecatul, înghițitul, băutul lichidelor; spălatul pe dinți după fiecare masă",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "0-educatie-nutritionala-alimente-spalate-si-pastrate",
+          "titlu": "Fructe spălate, alimente păstrate corect",
+          "programa": "Igiena alimentelor: spălarea legumelor, spălarea fructelor; păstrarea alimentelor în funcție de tipul acestora, în condiții corespunzătoare de igienă (frigider, ambalaje sigilate); beneficiile consumului de produse locale și de sezon",
+          "competente": [
+            "1.4",
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Locul și obiectele necesare pregătirii și servirii mesei",
+      "domeniu": "Locul și obiectele necesare pregătirii și servirii mesei",
+      "lectii": [
+        {
+          "id": "0-educatie-nutritionala-bucataria-si-obiectele-ei",
+          "titlu": "În bucătărie: obiecte, vase, veselă și tacâmuri",
+          "programa": "Obiectele din bucătărie și reguli pentru utilizarea acestora (chiuvetă, aragaz, frigider, mașina de spălat vase, cuptoare); norme de protecție în timpul folosirii obiectelor din bucătărie; mobilier pentru servirea mesei; ustensile (polonic, tel, mixer); vase (oală, tigaie, strecurătoare, tocător, ceaun); vesela (farfurii, castroane, platouri); tacâmurile (linguri, furculițe, cuțite)",
+          "competente": [
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Procedee de preparare a hranei",
+      "domeniu": "Procedee de preparare a hranei",
+      "lectii": [
+        {
+          "id": "0-educatie-nutritionala-preparate-simple",
+          "titlu": "Preparăm hrana: de la fructe curățate la gustări sănătoase",
+          "programa": "Decojirea, curățarea, tăierea, stoarcerea fructelor și legumelor; preparate reci (salate, sendvișuri); preparate calde (friptură de pui la grătar, supă de vită, păstrăv la cuptor etc.); ouă fierte tari/moi, omletă; produse din lapte (iaurt cu fructe, brânză proaspătă cu legume, lapte cu cacao natural); legume și fructe în salate, supe, compoturi; leguminoase (supă de linte, ciorbă de fasole); pregătirea ceaiului și a sucurilor; gustări dulci sănătoase (iaurt cu fructe, biscuiți din ovăz cu banane)",
+          "competente": []
+        }
+      ]
+    },
+    {
+      "titlu": "Comportamente alimentare sănătoase",
+      "domeniu": "Comportamente alimentare sănătoase",
+      "lectii": [
+        {
+          "id": "0-educatie-nutritionala-hidratarea",
+          "titlu": "Apa și hidratarea",
+          "programa": "Hidratarea și rolul acesteia pentru menținerea stării de sănătate",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "0-educatie-nutritionala-mesele-zilei",
+          "titlu": "Mesele zilei: mic dejun, prânz, cină și gustări",
+          "programa": "Mesele principale ale zilei: micul dejun, prânzul și cina; gustările dintre mese; orele de masă; meniul: feluri de mâncare și distribuirea lor pe mesele zilnice; jurnalul alimentar; utilizarea veselei și a tacâmurilor pentru diferite feluri de mâncare",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Obiceiuri alimentare socio-culturale",
+      "domeniu": "Obiceiuri alimentare socio-culturale",
+      "lectii": [
+        {
+          "id": "0-educatie-nutritionala-la-masa",
+          "titlu": "La masă: așezăm masa, servim și vorbim frumos",
+          "programa": "Așezatul și strânsul mesei (fața de masă, șervețele, ordinea de așezare a tacâmurilor); așezarea mesei obișnuite și a celei festive (pentru sărbători și alte evenimente); servirea mesei (ordinea de servire); folosirea mănușilor sau ustensilelor pentru servirea alimentelor; formule de adresare înainte, în timpul și după servirea mesei",
+          "competente": [
+            "2.6",
+            "2.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Relația alimentației cu celelalte componente ale stilului de viață",
+      "domeniu": "Relația alimentației cu celelalte componente ale stilului de viață",
+      "lectii": [
+        {
+          "id": "0-educatie-nutritionala-mancare-si-miscare",
+          "titlu": "Ce mâncăm când facem sport",
+          "programa": "Alimentație și exercițiul fizic: carbohidrați – principala sursă de energie pentru activități intense; proteine – pentru refacerea și creșterea masei musculare; grăsimi sănătoase – rezistența pe termen lung; consumul apei înainte și după efortul fizic",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-educatie-nutritionala-mancare-si-somn",
+          "titlu": "Ce mâncăm seara, ca să dormim bine",
+          "programa": "Alimentație și odihnă: recomandate înainte de culcare – alimente bogate în triptofan (lapte, iaurt, banane, nuci) și în magneziu (spanac, semințe, migdale); nerecomandate – alimente și băuturi cu cofeină (cafea, băuturi energizante, ciocolată), alimente grase, prăjite",
+          "competente": [
+            "2.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa (Anexa nr. 6) are conținuturile pe coloane CP | I | II; am reconstruit coloanele din PDF (tabel rotit, text amestecat la extragere). Aici doar coloana CP. 14 lecții pentru 1 oră/săpt. Competența 2.4 (alimente pentru capacitățile cognitive) nu are conținut corespondent la CP (efortul intelectual apare abia la clasa I), deci nu are lecție; 2.5 (obiceiuri și tradiții) e acoperită doar prin masa festivă. Procedeele de preparare (domeniul 4) nu au o competență specifică la CP (1.5 începe la clasa I). Sugestiile metodologice conțin și exemple de activități (impactul alimentației asupra mediului, alimentația și starea de bine) care nu sunt în tabelul de conținuturi; nu le-am făcut lecții."
+}

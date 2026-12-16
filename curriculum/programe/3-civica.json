@@ -1,0 +1,177 @@
+{
+  "clasa": 3,
+  "materie": "civica",
+  "disciplina": "Educație civică",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "EDUCATIE CIVICA III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Noțiunea de persoană",
+      "domeniu": "Persoana",
+      "lectii": [
+        {
+          "id": "3-civica-ce-inseamna-persoana",
+          "titlu": "Ce înseamnă să fim persoane?",
+          "programa": "Noțiunea de persoană: Ce înseamnă să fim persoane?",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-civica-persoana-mea-persoana-lui",
+          "titlu": "Persoana mea și persoana lui/ei: asemănări și deosebiri",
+          "programa": "Noțiunea de persoană: Persoana mea; Persoana lui/ei",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Trăsături morale ale persoanei",
+      "domeniu": "Persoana",
+      "lectii": [
+        {
+          "id": "3-civica-bunatatea",
+          "titlu": "Bunătatea opusă răutății",
+          "programa": "Trăsături morale ale persoanei: bunătatea opusă răutății",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-civica-respectul",
+          "titlu": "Respectul opus lipsei de respect",
+          "programa": "Trăsături morale ale persoanei: respectul opus lipsei de respect",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-civica-sinceritatea",
+          "titlu": "Sinceritatea opusă nesincerității",
+          "programa": "Trăsături morale ale persoanei: sinceritatea opusă nesincerității",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-civica-curajul",
+          "titlu": "Curajul opus lașității",
+          "programa": "Trăsături morale ale persoanei: curajul opus lașității",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-civica-modestia",
+          "titlu": "Modestia opusă lipsei de modestie",
+          "programa": "Trăsături morale ale persoanei: modestia opusă lipsei de modestie",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-civica-increderea",
+          "titlu": "Încrederea în sine și în ceilalți",
+          "programa": "Trăsături morale ale persoanei: încrederea în sine și în ceilalți opuse neîncrederii în sine și în ceilalți",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Raporturile noastre cu lucrurile",
+      "domeniu": "Raporturile noastre cu lucrurile și ființele",
+      "lectii": [
+        {
+          "id": "3-civica-lucrurile-nevoia-de-lucruri",
+          "titlu": "Ce sunt lucrurile? De ce avem nevoie de lucruri",
+          "programa": "Raporturile noastre cu lucrurile: Ce sunt lucrurile?; Nevoia de lucruri",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-civica-lucrurile-care-ne-exprima",
+          "titlu": "Lucrurile care ne exprimă: haine, jucării, cărți, colecții, camera mea",
+          "programa": "Lucrurile care ne exprimă: îmbrăcăminte, jucării și jocuri, cărți, colecții, camera mea",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-civica-grija-fata-de-lucruri",
+          "titlu": "Proprietatea. Grijă sau neglijență față de lucruri",
+          "programa": "Relații și atitudini față de lucruri: proprietate, grijă/neglijență",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Raporturile noastre cu animalele și plantele",
+      "domeniu": "Raporturile noastre cu lucrurile și ființele",
+      "lectii": [
+        {
+          "id": "3-civica-plante-animale-nevoia",
+          "titlu": "Ce sunt animalele și plantele? De ce avem nevoie de ele",
+          "programa": "Raporturile noastre cu animalele și plantele: Ce sunt animalele și plantele?; Nevoia de plante și animale",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-civica-atitudini-plante-animale",
+          "titlu": "Cum ne purtăm cu plantele și animalele: grijă, delicatețe, compasiune, respect",
+          "programa": "Atitudini față de plante și animale: atenție/neatenție, grijă/nepăsare, delicatețe/brutalitate, compasiune/lipsă de compasiune, curaj/frică, respect/lipsă de respect, iubire/ură",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Raporturile noastre cu ceilalți oameni",
+      "domeniu": "Raporturile noastre cu lucrurile și ființele",
+      "lectii": [
+        {
+          "id": "3-civica-grupuri-mici",
+          "titlu": "Grupurile din care fac parte: familia, prietenii, grupul de joacă, clasa",
+          "programa": "Grupuri mici din care facem parte (familia, grupul de prieteni, grupul de joacă, grupul de învățare)",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "3-civica-relatii-in-grup",
+          "titlu": "Relațiile dintre membrii unui grup. Cooperarea",
+          "programa": "Grupuri mici din care facem parte ... și relațiile dintre membrii acestora",
+          "competente": [
+            "2.3",
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-civica-reguli-drepturi-indatoriri",
+          "titlu": "Regulile grupului: drepturi și îndatoriri. Regulamentul clasei",
+          "programa": "Reguli ale grupului: drepturi și îndatoriri în cadrul grupurilor mici",
+          "competente": [
+            "1.3",
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Ordinea urmează tabelul de conținuturi (Persoana → Raporturile noastre cu lucrurile și ființele). Fiecare trăsătură morală din programă a primit o lecție (ca în manuale). 16 lecții, peste ținta de 6–8 pentru 1 oră/săpt., dar fiecare corespunde unui item explicit din programă. Competența *3.3 (proiecte) e marcată cu asterisc = opțională, fără lecție dedicată."
+}

@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa a II-a: Cuvinte cu sens asemănător (sinonime). Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl2-sinonime', titlu: 'Cuvinte cu sens asemănător', icon: '🤝', clasa: 2, materie: 'romana', mascota: 'bipo', catalog: '2-romana-sinonime', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cl2-sinonime', titlu: 'Cuvinte cu sens asemănător', icon: '🤝', clasa: 2, materie: 'romana', mascota: 'bipo', catalog: '2-romana-sinonime', joc: '/games/academia-cuvintelor/', programa: ['2-romana-sens-asemanator'] };
 export const CAPITOLE = ['Pornim', 'Gemenii', 'Încearcă tu', 'Regula'];
 
 // desenul la mijloc, iar sub el doi „gemeni”: cuvinte care înseamnă același lucru

@@ -1,0 +1,108 @@
+{
+  "clasa": 4,
+  "materie": "joc-miscare",
+  "disciplina": "Joc și mișcare",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "JOC SI MISCARE III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/JOC%20SI%20MISCARE%20III%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Jocuri cu deprinderi motrice",
+      "domeniu": "Capacitate psiho-motrică",
+      "lectii": [
+        {
+          "id": "4-joc-miscare-mers-alergare-directie",
+          "titlu": "Ștafete cu mers și alergare, cu schimbări de direcție (Naveta spațială, Figurile geometrice, Calculatoarele)",
+          "programa": "Jocuri de mișcare cuprinzând variantele de mers cu schimbări de direcție (ștafete cu deplasări în diferite variante de mers); jocuri și ștafete cu alergare în zig-zag, cu ocolire și trecere peste obstacole, cu transport, punere și culegere de obiecte (Naveta spațială, Vizitiul și doi cai, Figurile geometrice, Calculatoarele); 1.3 jocuri pentru consolidarea achizițiilor de la celelalte discipline",
+          "competente": [
+            "1.1",
+            "1.3"
+          ]
+        },
+        {
+          "id": "4-joc-miscare-sarituri",
+          "titlu": "Sărituri în lungime, înălțime și adâncime (Șotronul, Elasticul, Cercurile zburătoare)",
+          "programa": "Jocuri de mișcare și ștafete cuprinzând variante de sărituri cu desprindere de pe un picior și de pe ambele picioare, în lungime, înălțime și adâncime; cu coardă (Șotronul, Elasticul, Cercurile zburătoare)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-joc-miscare-aruncare-prindere-echipe",
+          "titlu": "Aruncări și prinderi între echipe (Suveica încrucișată, Mingea la căpitan, Între două focuri)",
+          "programa": "Jocuri de mișcare și ștafete cuprinzând aruncare azvârlită la distanță, la țintă și la partener; aruncare împinsă cu două mâini de la piept; prindere cu două mâini a obiectelor rostogolite și a mingii transmise de un partener (Suveica încrucișată, Mingea la căpitan, Între două focuri, Vânătorii și rațele); 1.2 manevrarea obiectelor în condiții de întrecere între echipe",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-joc-miscare-trasee-escaladare",
+          "titlu": "Trasee aplicative cu escaladare (Transportul rănitului, Remorcarea, Ancorăm corabia la mal)",
+          "programa": "Jocuri de mișcare, trasee aplicative și ștafete cuprinzând deprinderi motrice complexe: tracțiune-împingere, cățărare-coborâre, tracțiune, escaladare (Lupta cocoșilor, Transportul rănitului, Remorcarea, Ancorăm corabia la mal); jocuri pentru calități motrice combinate (Nu te lăsa frate – variantă); jocuri cu conținuturi complexe pentru capacitatea generală de efort",
+          "competente": [
+            "1.1",
+            "1.3"
+          ]
+        },
+        {
+          "id": "4-joc-miscare-coordonare-ochi-mana-picior",
+          "titlu": "Coordonarea ochi–mână și ochi–picior (Țintașii iscusiți, Vânătorii și rațele)",
+          "programa": "Jocuri pentru coordonare oculo-motorie: coordonare ochi–mână, ochi–picior, coordonare generală (Țintașii iscusiți, Vânătorii și rațele, Între două focuri)",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Comunicare și lucru în echipă",
+      "domeniu": "Deprinderi de comunicare și lucru în echipă",
+      "lectii": [
+        {
+          "id": "4-joc-miscare-comunicare-asertiva",
+          "titlu": "Comunicare asertivă în joc: ascult, încurajez, semnalez",
+          "programa": "Mesaje de tip asertiv în jocurile de mișcare (ascultarea opiniilor celorlalți; exprimarea deschisă a aprobării sau dezaprobării rezultatelor întrecerii); modalități de comunicare verbală și nonverbală elev–elev, în echipă, în întreceri (încurajarea, sprijinirea, stimularea, semnalarea)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-joc-miscare-roluri-drepturi-obligatii",
+          "titlu": "Roluri, drepturi și obligații în joc: conducător, executant, participant egal",
+          "programa": "Atribuțiile rolurilor în jocurile de mișcare (de subordonare, de conducere, de executant); drepturile și obligațiile participanților (participant în condiții egale la joc, respectarea regulilor și a celorlalți participanți); 2.1 îndeplinirea rolurilor de conducere/subordonare; participarea la constituirea echipelor",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-joc-miscare-organizam-un-joc",
+          "titlu": "Organizăm singuri un joc: terenul, materialele, echipele, tragerea la sorți",
+          "programa": "Responsabilitățile rolurilor de organizare a jocurilor (delimitarea spațiilor de joc, amplasarea materialelor, constituirea echipelor, tragerile de sorți) – Uliul și porumbeii, Păsărelele intră-n cuib, Năvodul, Coșulețul cu două toarte; 2.2 organizarea de jocuri cu efective și reguli diferite (simplificate, adaptate); acordarea de revanșe",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Mișcare în timpul liber",
+      "domeniu": "Stil de viață activ",
+      "lectii": [
+        {
+          "id": "4-joc-miscare-excursii-tabere-echipe",
+          "titlu": "Jocuri pentru excursii și tabere; echipamente; sportul în comunitate",
+          "programa": "Jocuri de mișcare pentru timpul liber desfășurate în excursii, tabere, drumeții; echipamente pentru jocuri de mișcare în activitățile extracurriculare; jocuri între echipe stabile (Ancorăm corabia la mal, Naveta spațială, Calculatoarele, Infanteriștii); ofertele școlilor și comunităților locale (concursuri școlare, centre de inițiere sportivă, serbări sportive); activități turistice; 2.2 adaptarea jocurilor la activități extracurriculare",
+          "competente": [
+            "2.2",
+            "1.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "La clasa a IV-a accentul trece pe întrecerea între echipe, coordonarea oculo-motorie, comunicarea asertivă, drepturile și obligațiile participanților și organizarea jocurilor de către elevi (competența 2.2). Jocurile numite sunt exemplele din tabelul de conținuturi; „Naveta spațială” și „Calculatoarele” consolidează cunoștințe de la alte discipline (cerință din competența 1.3)."
+}

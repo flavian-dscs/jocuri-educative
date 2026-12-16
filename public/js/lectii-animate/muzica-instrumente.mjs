@@ -1,7 +1,7 @@
 // Muzică și mișcare, clasa a II-a: Familii de instrumente. Profesor: Noti.
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'muzica-instrumente', titlu: 'Familiile instrumentelor', icon: '🎵', clasa: 2, materie: 'muzica', mascota: 'noti', catalog: '2-muzica-instrumente-2', joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'muzica-instrumente', titlu: 'Familiile instrumentelor', icon: '🎵', clasa: 2, materie: 'muzica', mascota: 'noti', catalog: '2-muzica-instrumente-2', joc: '/games/quiz-arena/', programa: ['2-muzica-ghiceste-instrumentul'] };
 export const CAPITOLE = ['Pornim', 'Trei familii', 'Pianul', 'Regula'];
 
 const COARDE = { k: 'coarde', w: 'cu coarde', box: true, m: 24, x: 110, y: 40 };

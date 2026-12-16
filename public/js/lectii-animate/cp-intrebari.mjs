@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa pregătitoare: Ascultăm o poveste (Cine? Ce face? Unde?). Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-intrebari', titlu: 'Ascultăm povestea: Cine? Ce face? Unde?', icon: '👂', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cp-intrebari', titlu: 'Ascultăm povestea: Cine? Ce face? Unde?', icon: '👂', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['0-romana-cine-ce-unde-cum'] };
 export const CAPITOLE = ['Pornim', 'Povestea', 'Întrebările', 'Regula'];
 
 const PADURE = [

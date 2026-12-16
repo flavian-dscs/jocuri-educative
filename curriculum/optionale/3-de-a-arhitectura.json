@@ -1,0 +1,157 @@
+{
+  "clasa": 3,
+  "clase": [
+    3,
+    4
+  ],
+  "materie": "de-a-arhitectura",
+  "disciplina": "De-a arhitectura. Educație pentru arhitectură și mediu construit",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa la OMEN nr. 4422/28.08.2014 (Monitorul Oficial nr. 657/2014)",
+    "fisier": "arhitectura.txt (text de pe legeaz.net)",
+    "url": "https://legeaz.net/monitorul-oficial-657-2014/ordinul-men-4422-2014/anexa-programa-scolara"
+  },
+  "unitati": [
+    {
+      "titlu": "Scara și proporțiile",
+      "domeniu": "Scara și proporțiile",
+      "lectii": [
+        {
+          "id": "3-de-a-arhitectura-arhitectura-si-arhitectul",
+          "titlu": "Ce este arhitectura? Mediul construit, arhitectul și urbanistul",
+          "programa": "Despre arhitectură și mediu construit, meseria de arhitect și de urbanist",
+          "competente": [
+            "1.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "3-de-a-arhitectura-reducerea-la-scara",
+          "titlu": "Lumea micșorată: reducerea la scară",
+          "programa": "Relația dintre dimensiunile mediului construit și dimensiunile oamenilor, reducerea la scară (EAI: sfoara împăturită până la omulețul de 4 cm, scara 1:32 → 1:30; măsurarea cu palma, cotul, pasul, copii ținându-se de mână)",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-de-a-arhitectura-proportii-ergonomie",
+          "titlu": "Pe măsura mea: proporțiile omului și ergonomia",
+          "programa": "Proporțiile omului și ergonomia (EAI: legătura dintre măsurile corpului uman și ale elementelor mediului construit; mobila din camera mea și dimensiunile mele)",
+          "competente": [
+            "2.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-de-a-arhitectura-uneltele-arhitectului",
+          "titlu": "Uneltele arhitectului: planul, fațada, macheta",
+          "programa": "Uneltele arhitectului (EAI: desenarea planului clasei la o scară dată, pe hârtie de matematică; noțiuni: scară, plan, fațadă, perspectivă; realizarea de mici machete)",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Spațiul și materialele",
+      "domeniu": "Spațiul și materialele",
+      "lectii": [
+        {
+          "id": "3-de-a-arhitectura-spatiul-in-arhitectura",
+          "titlu": "Spațiul în arhitectură: plin și gol, interior și exterior",
+          "programa": "Spațiul în arhitectură (EAI: machete pentru îmbunătățirea vederii în spațiu; noțiuni: proporție, simetrie-asimetrie, armonie)",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-de-a-arhitectura-lumina-umbra-culoarea",
+          "titlu": "Lumina, umbra și culoarea clădirilor",
+          "programa": "Lumina-umbra și culoarea (EAI: observarea și desenarea umbrelor pe fațada unei clădiri; materiale și culori în arhitectură)",
+          "competente": [
+            "1.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "3-de-a-arhitectura-materiale-texturi-detalii",
+          "titlu": "Din ce sunt făcute clădirile? Materiale, texturi și detalii arhitecturale",
+          "programa": "Materialele și texturile; Detaliile arhitecturale (EAI: ghicitoarea texturii prin atingere; uși, ferestre, balcoane, decorații)",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Locul",
+      "domeniu": "Locul",
+      "lectii": [
+        {
+          "id": "3-de-a-arhitectura-locul",
+          "titlu": "Fiecare loc e altfel: cadrul natural, specificul și memoria locului",
+          "programa": "Cadrul natural, geografic și climatic al unui loc; Specificul și memoria unui loc (EAI: povestea unui loc imaginar sau real; carte poștală care descrie specificul unui loc)",
+          "competente": [
+            "2.2",
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Localități mari și localități mici",
+      "domeniu": "Localități mari și localități mici",
+      "lectii": [
+        {
+          "id": "3-de-a-arhitectura-repere-alcatuirea-localitatii",
+          "titlu": "Localitatea mea: repere, orientare și alcătuire",
+          "programa": "Repere în localitate, orientare; Alcătuirea unei localități (EAI: orientare cu harta — traseu, clădiri reper, spații publice, spații verzi; spațiu public, spațiu verde, spațiu construit)",
+          "competente": [
+            "1.1",
+            "1.2",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-de-a-arhitectura-oras-si-sat",
+          "titlu": "Cum funcționează un oraș și cum funcționează un sat",
+          "programa": "Cum funcționează o localitate mare (de exemplu, oraș); Cum funcționează o localitate mică (de exemplu, sat)",
+          "competente": [
+            "2.1",
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-de-a-arhitectura-regulile-localitatilor",
+          "titlu": "Regulile localităților și spațiul public",
+          "programa": "Regulile localităților (EAI: joc de rol despre modul în care se stabilesc regulile urbane; efectele comportamentului în spațiul public; amenajarea/reamenajarea spațiului public)",
+          "competente": [
+            "3.1",
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Localități verzi",
+      "domeniu": "Localități verzi",
+      "lectii": [
+        {
+          "id": "3-de-a-arhitectura-localitati-verzi",
+          "titlu": "Localități verzi: dezvoltare echilibrată și energie regenerabilă",
+          "programa": "Ce înseamnă dezvoltarea echilibrată; Localitățile verzi și energia regenerabilă (EAI: monitorizarea consumului de resurse în familie și a gestionării deșeurilor; proiectarea comunității în care își doresc să trăiască — „Comunitatea noastră”)",
+          "competente": [
+            "3.2",
+            "3.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa e pentru un singur an, 1 oră/săpt., în clasa a III-a SAU a IV-a: clasa = 3, „clase”: [3, 4]. Conținuturile (15 teme în 5 domenii) nu au competențe asociate explicit; atribuirea e orientativă, după exemplele de activități. Grupări: materiale/texturi + detalii; cadrul natural + memoria locului; repere/orientare + alcătuirea localității; oraș + sat; dezvoltare echilibrată + energie regenerabilă. Proiectele practice („Casa mea”/„Casa omulețului de jucărie” în semestrul I, „Comunitatea noastră” în semestrul II), vizitele și machetele nu sunt lecții animate separate. Textul vine de pe legeaz.net (nu PDF oficial); antetul site-ului indică eronat „05 februarie 2014” pentru MO nr. 657/2014."
+}

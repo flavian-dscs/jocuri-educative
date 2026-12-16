@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa pregătitoare: Propoziția și cuvintele. Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-propozitia', titlu: 'Propoziția și cuvintele', icon: '💬', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cp-propozitia', titlu: 'Propoziția și cuvintele', icon: '💬', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['0-romana-propozitia-cuvinte'] };
 export const CAPITOLE = ['Pornim', 'Cuvintele', 'Încearcă tu', 'Regula'];
 
 // propoziția pe cartonașe (un cartonaș = un cuvânt), sub desen

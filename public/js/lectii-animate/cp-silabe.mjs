@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa pregătitoare: Silabele (batem din palme). Profesor: Bipo.
 import { randCuv, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-silabe', titlu: 'Silabele: batem din palme', icon: '👏', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cp-silabe', titlu: 'Silabele: batem din palme', icon: '👏', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['0-romana-silabe'] };
 export const CAPITOLE = ['Pornim', 'Silabele', 'Încearcă tu', 'Regula'];
 
 // desenul cuvântului, silabele pe cartonașe și câte o palmă pentru fiecare silabă

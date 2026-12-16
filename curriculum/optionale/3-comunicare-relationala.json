@@ -1,0 +1,134 @@
+{
+  "clasa": 3,
+  "materie": "comunicare-relationala",
+  "disciplina": "Comunicare relațională",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 1 la OME nr. 4165/05.04.2024",
+    "fisier": "ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Ascultarea și exprimarea prin comunicarea relațională",
+      "domeniu": "Comunicarea verbală, nonverbală, relațională",
+      "lectii": [
+        {
+          "id": "3-comunicare-relationala-cum-ascult",
+          "titlu": "Cum să ascult cu adevărat? Receptorul activ",
+          "programa": "Ascultarea și exprimarea prin comunicarea relațională. Cum să ascult cu adevărat? receptorul activ; contextul disponibilității (cei trei piloni ai ascultării); cele 3 registre ale ascultării",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-comunicare-relationala-fapte-trairi-rezonante-idei",
+          "titlu": "Ascult și mă poziționez: fapte, trăiri, rezonanțe, idei",
+          "programa": "Regula responsabilizării prin poziționare-ascultare: fapte, trăiri, rezonanțe, idei",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-comunicare-relationala-emitatorul",
+          "titlu": "Când vorbesc: cine, cui, ce, cum și de ce?",
+          "programa": "Emițătorul și responsabilizarea lui – vorbirea (Cine se adresează? Cui mă adresez? Ce adresez? Cum? De ce?); diferența dintre a se exprima și a comunica",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Eu, colegii și profesorii mei. Relațiile în mediul educațional",
+      "domeniu": "Relaționarea în contexte de comunicare cotidiene: școlare, amicale, familiale",
+      "lectii": [
+        {
+          "id": "3-comunicare-relationala-rolul-meu-la-scoala",
+          "titlu": "Rolul meu în comunitatea școlară. Relațiile colegiale",
+          "programa": "Rolul meu în comunitatea școlară; relațiile colegiale – simbolizare",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-comunicare-relationala-coleg-sau-prieten",
+          "titlu": "Coleg sau prieten? Autoritate și putere",
+          "programa": "Relațiile de subordonare/coordonare – autoritate versus putere, dominant/dominat; diferențierea între relațiile colegiale și relațiile amicale",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Emoțiile, comportamentele și gestionarea lor prin comunicarea relațională",
+      "domeniu": "Igiena corpului, emoțiilor",
+      "lectii": [
+        {
+          "id": "3-comunicare-relationala-emotiile-primare",
+          "titlu": "Cele 5 emoții primare. Emoția nu e comportament",
+          "programa": "Diferențierea emoțiilor de comportamente; cele 5 emoții primare – vizualizare și simbolizare; instrumentul borcanele cu emoții",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-comunicare-relationala-emotiile-secundare",
+          "titlu": "Emoțiile secundare: le spun și le scriu",
+          "programa": "Emoțiile secundare – expunere scrisă/verbală; exerciții de auto-dezvăluire",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cei patru piloni ai unei relații sănătoase",
+      "domeniu": "Igiena relațională",
+      "lectii": [
+        {
+          "id": "3-comunicare-relationala-a-cere-si-a-da",
+          "titlu": "A cere și a da",
+          "programa": "A cere: am nevoie, invit, propun, solicit verbal; a da: cuvinte, cadouri, servicii, îmbrățișări, timp, ajutor",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-comunicare-relationala-a-primi-si-a-refuza",
+          "titlu": "A primi și a refuza: carnețelul valorizărilor și pubela relațională",
+          "programa": "A primi: amplificarea, carnețelul valorizărilor, pubela relațională; a refuza: mulțumesc, declin, afirm; autodefinirea: nevoia de aprobare/afirmare",
+          "competente": [
+            "3.1",
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Lucrul în echipă",
+      "domeniu": "Poziționare, cooperare, consens",
+      "lectii": [
+        {
+          "id": "3-comunicare-relationala-echilibrul-in-echipa",
+          "titlu": "Lucrul în echipă: dominant, dominat sau echilibrat?",
+          "programa": "Raporturile echilibrate: dominant/dominat – iluzia atotputerniciei infantile, autoritate, autoritarism, putere; poziționarea – responsabilizare, angajament; jocuri de strategie de echipă",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "3-comunicare-relationala-negocierea-si-decizia",
+          "titlu": "Negociem și luăm decizii împreună",
+          "programa": "Negocierea – argumentare, convingere; luarea deciziilor: responsabilizarea, asumarea riscurilor și a beneficiilor",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Doar conținuturile clasei a III-a din Anexa nr. 1. Pubela relațională apare și la competența 1.1 (mesaje negative), și la conținutul „a primi”; am pus-o într-o singură lecție. Termenii „cei trei piloni ai ascultării” și „cele 3 registre ale ascultării” nu sunt explicați în programă (vin din metoda Institutului de Comunicare Relațională)."
+}

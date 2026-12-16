@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa I: Grupurile de litere che, chi, ghe, ghi. Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-che-chi', titlu: 'Grupurile de litere che, chi, ghe, ghi', icon: '🔠', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-che-chi-ghe-ghi', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cl1-che-chi', titlu: 'Grupurile de litere che, chi, ghe, ghi', icon: '🔠', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-che-chi-ghe-ghi', joc: '/games/academia-cuvintelor/', programa: ['1-romana-che-chi-ghe-ghi'] };
 export const CAPITOLE = ['Pornim', 'che, chi', 'ghe, ghi', 'Regula'];
 
 const desene = (lista) => lista.flatMap(([k, e, w], i, a) => {

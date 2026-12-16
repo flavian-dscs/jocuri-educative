@@ -1,0 +1,125 @@
+{
+  "clasa": 3,
+  "materie": "muzica",
+  "disciplina": "Muzică și mișcare",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa la OMEN nr. 5003/02.12.2014 (copie a variantei publicate în octombrie 2014)",
+    "fisier": "clasele-iii-programa-muzica-miscare.pdf",
+    "url": "https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Înălțimea și durata sunetelor",
+      "domeniu": "Elemente de limbaj muzical – melodia și ritmul",
+      "lectii": [
+        {
+          "id": "3-muzica-inalt-jos-lung-scurt",
+          "titlu": "Sunete înalte și joase, lungi și scurte în cântece",
+          "programa": "Melodia – diferențierea înălțimilor sunetelor; Ritmul – sunete lungi/scurte; 1.2 Sesizarea diferențelor de înălțime și durată între sunete, în audiția unor fragmente muzicale (observarea direcției înălțimilor și a diferențelor între durate)",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Notația muzicală",
+      "domeniu": "Elemente de limbaj muzical – elemente de notație",
+      "lectii": [
+        {
+          "id": "3-muzica-notele",
+          "titlu": "Notele muzicale: cântecul notelor",
+          "programa": "Melodia – elemente de notație; 1.3 Corelarea înălțimilor de note cu notația muzicală – audiție și învățare a cântecului notelor („Do, e-o doamnă prea frumoasă”)",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "3-muzica-portativul",
+          "titlu": "Portativul, cheia sol și notele de la do1 la do2",
+          "programa": "Elemente de notație: portativ, cheie de sol, note de la do1 la do2; 1.3 exersarea notației înălțimilor, cu utilizarea noțiunilor de portativ, cheie de sol, înălțimi de note de la do1 la do2; jocuri de recunoaștere a înălțimilor de note deja scrise",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "3-muzica-citim-notele",
+          "titlu": "Citim notele unui cântec cunoscut",
+          "programa": "2.2 Utilizarea notației înălțimilor sunetelor în însușirea unor cântece – exersarea citirii înălțimilor sunetelor din fragmente de melodii cunoscute; jocuri de citire în ștafetă; joc de poziționare a corpului în funcție de înălțimile sunetelor",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cântecul și interpretarea",
+      "domeniu": "Cântare vocală și instrumentală",
+      "lectii": [
+        {
+          "id": "3-muzica-strofa-refren",
+          "titlu": "Strofa și refrenul",
+          "programa": "Legătura dintre text și melodie – strofa/refrenul",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-muzica-cantam-cu-acompaniament",
+          "titlu": "Cântăm cu acompaniament: percuție corporală și orchestra de jucării",
+          "programa": "Cântare vocală în colectiv, în grupuri, individual (poziție, emisie naturală, ascultarea și preluarea tonului, semnal de debut, dicție, sincronizare); Percuție corporală diversă; Utilizarea de jucării muzicale, până la nivel de orchestră de jucării; 2.1 interpretarea cu aplauze ritmice, bătutul din picior; dialog solist/cor, ștafetă; acompanierea cu orchestra de jucării",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Ascultăm muzică",
+      "domeniu": "Elemente de limbaj muzical – timbrul, dinamica, genuri",
+      "lectii": [
+        {
+          "id": "3-muzica-ascultam-diferente",
+          "titlu": "Ascultăm muzică: lent sau rapid, tare sau încet, ce instrument cântă",
+          "programa": "Timbrul – sunete din mediul înconjurător, sunete muzicale vocale/instrumentale; Dinamica (nuanțe); 1.1 audierea unor piese muzicale de mici dimensiuni, cu observarea unor diferențieri de expresivitate, tempo (lent/rapid), aspecte dinamice și timbrale (ex. Prokofiev – „Petrică și lupul”)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-muzica-emotii-muzica",
+          "titlu": "Ce simțim când ascultăm muzică",
+          "programa": "3.1 Manifestarea unor reacții, emoții, sentimente sugerate de fragmente muzicale – jocuri de mimare; joc de alegere a unor măști în funcție de expresivitatea muzicii audiate; fragmente muzicale contrastante (desene animate)",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-muzica-folclor-colinde",
+          "titlu": "Folclorul copiilor și colindele",
+          "programa": "Genuri muzicale: folclorul copiilor, colinde; 1.1 Receptarea unor cântece din folclorul copiilor, colinde (repertoriu: Colinde de Crăciun și An Nou)",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Dansul",
+      "domeniu": "Mișcare pe muzică",
+      "lectii": [
+        {
+          "id": "3-muzica-dansuri-populare",
+          "titlu": "Dansuri populare: hora lentă, Ciuleandra, Brașoveanca",
+          "programa": "Genuri muzicale: dansuri; Mișcare pe muzică: dansuri populare, mișcări sugerate de ritm, mișcări libere; 3.2 Exprimarea prin mișcări corporale a unor lucrări/fragmente muzicale – dansuri populare cu caracteristici diverse; jocuri de recunoaștere și diferențiere a unor dansuri cunoscute",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Textul folosit este varianta publicată în octombrie 2014, înainte de aprobare (numărul ordinului e lăsat necompletat); programa aprobată face parte din OMEN nr. 5003/02.12.2014 – de verificat cu textul final. La clasa a III-a începe notația (portativ, cheie sol, do1–do2), doar pentru înălțimi; duratele de note se scriu abia în clasa a IV-a. Sugestiile metodologice spun explicit că noțiunile de notație nu trebuie să devină „titluri de lecție”, ci suport al activităților practice de cânt și dans – lecțiile de notație de aici sunt deci lecții animate de sprijin. Cu 1 oră/săptămână ținta ar fi 6–8 lecții; am păstrat 10 pentru a acoperi separat fiecare conținut."
+}

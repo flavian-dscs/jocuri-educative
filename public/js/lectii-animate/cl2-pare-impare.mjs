@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa a II-a: Numere pare și impare. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl2-pare-impare', titlu: 'Numere pare și impare', icon: '🧦', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-pare-impare', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl2-pare-impare', titlu: 'Numere pare și impare', icon: '🧦', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-pare-impare', joc: '/games/matematica-aventurilor/', programa: ['2-matematica-pare-impare'] };
 export const CAPITOLE = ['Pornim', 'Perechi', 'Încearcă tu', 'Regula'];
 
 // n șosete așezate în perechi (două câte două, una sub alta); șoseta fără pereche e luminată

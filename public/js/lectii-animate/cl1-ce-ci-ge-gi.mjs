@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa I: Grupurile de litere ce, ci, ge, gi. Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-ce-ci-ge-gi', titlu: 'Grupurile de litere ce, ci, ge, gi', icon: '🔤', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-ce-ci-ge-gi', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cl1-ce-ci-ge-gi', titlu: 'Grupurile de litere ce, ci, ge, gi', icon: '🔤', clasa: 1, materie: 'romana', mascota: 'bipo', catalog: '1-romana-ce-ci-ge-gi', joc: '/games/academia-cuvintelor/', programa: ['1-romana-ce-ci-ge-gi'] };
 export const CAPITOLE = ['Pornim', 'ce, ci', 'ge, gi', 'Regula'];
 
 // un rând de desene, cu cuvântul sub fiecare; grupul de litere e scris separat, pe cartonaș galben

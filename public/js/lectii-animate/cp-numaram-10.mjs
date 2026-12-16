@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa pregătitoare: Numărăm până la 10. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-numaram-10', titlu: 'Numărăm până la 10', icon: '🔢', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cp-numaram-10', titlu: 'Numărăm până la 10', icon: '🔢', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/', programa: ['0-matematica-numaram-0-10', '0-matematica-cifrele-0-9'] };
 export const CAPITOLE = ['Pornim', 'Numărăm', 'Cifrele', 'Regula'];
 
 // n obiecte pe un rând, centrate pe tablă; cu `nr`, sub fiecare apare numărul lui

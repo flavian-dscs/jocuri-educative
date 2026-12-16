@@ -1,7 +1,7 @@
 // Sport și olimpism, clasa a II-a: Mișcarea și sănătatea. Profesor: Iepu.
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'sport-sanatate', titlu: 'Mișcare și sănătate', icon: '⚽', clasa: 2, materie: 'sport', mascota: 'iepu', catalog: '2-sport-sanatate', joc: '/games/statuile/' };
+export const LECTIE = { id: 'sport-sanatate', titlu: 'Mișcare și sănătate', icon: '⚽', clasa: 2, materie: 'sport', mascota: 'iepu', catalog: '2-sport-sanatate', joc: '/games/statuile/', programa: ['2-educatie-fizica-respiratie-efort-odihna'] };
 export const CAPITOLE = ['Pornim', 'Mișcarea', 'Obiceiuri', 'Regula'];
 
 const OBICEIURI = rand([['apa', '💧', 'apă'], ['fructe', '🍎', 'fructe'], ['somn', '😴', 'somn']], 140, { m: 90 });

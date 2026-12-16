@@ -1,7 +1,7 @@
 // Geografie, clasa a IV-a: Orientarea. Punctele cardinale. Profesor: Globi.
 import { cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'geografie-orientare', titlu: 'Punctele cardinale', icon: '🧭', clasa: 4, materie: 'geografie', mascota: 'globi', catalog: '4-geografie-orientare', joc: '/games/tari-orase/' };
+export const LECTIE = { id: 'geografie-orientare', titlu: 'Punctele cardinale', icon: '🧭', clasa: 4, materie: 'geografie', mascota: 'globi', catalog: '4-geografie-orientare', joc: '/games/tari-orase/', programa: ['4-geografie-orizontul-punctele-cardinale'] };
 export const CAPITOLE = ['Pornim', 'Soarele', 'Pe hartă', 'Regula'];
 
 // roza vânturilor, în centrul tablei

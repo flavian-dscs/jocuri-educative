@@ -1,7 +1,7 @@
 // Comunicare în limba română, clasa pregătitoare: Cuvinte care rimează. Profesor: Bipo.
 import { randCuv, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-rime', titlu: 'Cuvinte care rimează', icon: '🎵', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cp-rime', titlu: 'Cuvinte care rimează', icon: '🎵', clasa: 0, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/', programa: ['0-romana-rime'] };
 export const CAPITOLE = ['Pornim', 'Rima', 'Încearcă tu', 'Regula'];
 
 // două desene cu cuvintele lor dedesubt; sfârșitul comun e scris cu galben

@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa I: Zeci și unități (numerele de la 10 la 31). Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl1-zeci-unitati', titlu: 'Zeci și unități: numerele până la 31', icon: '🔟', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-numere-0-31', joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cl1-zeci-unitati', titlu: 'Zeci și unități: numerele până la 31', icon: '🔟', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-numere-0-31', joc: '/games/matematica-aventurilor/', programa: ['1-matematica-numere-0-31'] };
 export const CAPITOLE = ['Pornim', 'O zece', 'Încearcă tu', 'Regula'];
 
 // zecile: cartonașe albastre „10”; unitățile: bile galbene

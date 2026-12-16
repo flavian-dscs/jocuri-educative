@@ -1,7 +1,7 @@
 // Matematică și explorarea mediului, clasa pregătitoare: Figurile geometrice. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cp-forme', titlu: 'Cercul, pătratul, triunghiul și dreptunghiul', icon: '🔷', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/' };
+export const LECTIE = { id: 'cp-forme', titlu: 'Cercul, pătratul, triunghiul și dreptunghiul', icon: '🔷', clasa: 0, materie: 'matematica', mascota: 'cifo', catalog: null, joc: '/games/matematica-aventurilor/', programa: ['0-matematica-figuri-plane'] };
 export const CAPITOLE = ['Pornim', 'Figurile', 'Încearcă tu', 'Regula'];
 
 // figurile desenate (SVG), pline de culoare, ca pe tablă
