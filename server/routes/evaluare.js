@@ -34,6 +34,13 @@ router.get('/classes/:id/evaluare', (req, res) => {
   res.json({ clasa: { id: cls.id, name: className(cls), grade: cls.grade }, unitati: Ev.unitati(cls), praguri: Ev.PRAGURI });
 });
 
+router.get('/classes/:id/greseli', async (req, res) => {
+  const cls = clasa(req);
+  await require('../lectii-animate').incarca(); // ca să știm ce lecții au lecție animată
+  const zile = [30, 90, 0].includes(Number(req.query.zile)) ? Number(req.query.zile) : 90;
+  res.json({ clasa: { id: cls.id, name: className(cls), grade: cls.grade }, ...Ev.hartaGreselilor(cls, zile) });
+});
+
 router.get('/teste/:id', (req, res) => res.json(Ev.rezultateTest(testul(req))));
 
 router.put('/teste/:id/calificative', (req, res) => {

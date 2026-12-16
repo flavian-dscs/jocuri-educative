@@ -206,4 +206,68 @@ function punePePerioada(cls, userId, perioadaId, subject, calificative) {
   return n;
 }
 
-module.exports = { CALIFICATIVE, NUME, PRAGURI, propune, perioade, unitati, rezultateTest, puneLaTest, calificativePerioada, punePePerioada, mediaCalificativelor };
+/**
+ * Harta greșelilor pe unități: pentru fiecare unitate din programa clasei, cât de bine merge clasa
+ * și fiecare copil (din răspunsurile din jocuri, teme, bilete și teste), lecțiile cele mai grele
+ * și copiii care au nevoie de ajutor. Unitățile nelucrate apar și ele, ca harta să arate toată programa.
+ */
+function hartaGreselilor(cls, zile = 90) {
+  const C = catalog();
+  const LA = require('./lectii-animate');
+  const dela = zile > 0 ? `-${zile} days` : '-100 years';
+  const elevi = elevii(cls.id);
+  const ids = new Set(elevi.map((s) => s.id));
+  const peLectie = new Map(all(
+    "SELECT lesson, COUNT(*) AS n, SUM(correct) AS ok, COUNT(DISTINCT student_id) AS copii FROM answers WHERE class_id = ? AND lesson IS NOT NULL AND created_at >= datetime('now', ?) GROUP BY lesson",
+    cls.id, dela,
+  ).map((r) => [r.lesson, r]));
+  const peElev = all(
+    "SELECT student_id, lesson, COUNT(*) AS n, SUM(correct) AS ok FROM answers WHERE class_id = ? AND lesson IS NOT NULL AND student_id IS NOT NULL AND created_at >= datetime('now', ?) GROUP BY student_id, lesson",
+    cls.id, dela,
+  );
+  // unitățile: ale clasei (toată programa) + cele din alte clase la care s-a lucrat (recapitulări)
+  const chei = [...C.unitati.keys()].filter((k) => k.startsWith(`${cls.grade}|`));
+  for (const l of peLectie.keys()) {
+    const k = C.lectii.get(l)?.cheieUnitate;
+    if (k && !chei.includes(k)) chei.push(k);
+  }
+  const unitati = new Map();
+  for (const cheie of chei) {
+    const [g, subject, unitate] = cheie.split('|');
+    const lectii = C.unitati.get(cheie).map((id) => {
+      const r = peLectie.get(id);
+      const a = LA.dupaCatalog(id);
+      return { id, titlu: C.lectii.get(id)?.titlu || id, n: r?.n || 0, procent: r ? procent(r.ok, r.n) : null, animata: a ? { id: a.id, titlu: a.titlu, icon: a.icon } : null };
+    });
+    const n = lectii.reduce((x, l) => x + l.n, 0);
+    const ok = lectii.reduce((x, l) => x + (peLectie.get(l.id)?.ok || 0), 0);
+    unitati.set(cheie, { cheie, grade: Number(g), subject, materie: C.nume[subject] || subject, unitate, lectii, n, procent: n ? procent(ok, n) : null, elevi: {}, deAjutat: [] });
+  }
+  for (const r of peElev) {
+    if (!ids.has(r.student_id)) continue;
+    const u = unitati.get(C.lectii.get(r.lesson)?.cheieUnitate);
+    if (!u) continue;
+    const e = (u.elevi[r.student_id] ||= { n: 0, ok: 0 });
+    e.n += r.n;
+    e.ok += r.ok;
+  }
+  for (const u of unitati.values()) {
+    for (const [id, e] of Object.entries(u.elevi)) {
+      e.procent = procent(e.ok, e.n);
+      delete e.ok;
+      if (e.n >= 3 && e.procent < 60) u.deAjutat.push(Number(id));
+    }
+    u.grele = u.lectii.filter((l) => l.n >= 3 && l.procent < 70).sort((a, b) => a.procent - b.procent).map((l) => l.id);
+  }
+  const ordine = [...new Set(chei.map((k) => k.split('|')[1]))];
+  const materii = ordine.map((subject) => {
+    const lista = [...unitati.values()].filter((u) => u.subject === subject).sort((a, b) => (a.grade === cls.grade) - (b.grade === cls.grade) || 0);
+    return { subject, materie: lista[0].materie, n: lista.reduce((x, u) => x + u.n, 0), unitati: lista };
+  });
+  // întâi materiile la care se lucrează; unitățile rămân în ordinea programei (recapitulările din alte clase la final)
+  materii.sort((a, b) => b.n - a.n);
+  for (const m of materii) m.unitati.sort((a, b) => (b.grade === cls.grade) - (a.grade === cls.grade));
+  return { zile, elevi: elevi.map((s) => ({ id: s.id, nume: numeElev(s), first_name: s.first_name, last_name: s.last_name, gender: s.gender })), materii };
+}
+
+module.exports = { hartaGreselilor, CALIFICATIVE, NUME, PRAGURI, propune, perioade, unitati, rezultateTest, puneLaTest, calificativePerioada, punePePerioada, mediaCalificativelor };

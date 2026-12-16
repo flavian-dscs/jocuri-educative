@@ -99,7 +99,7 @@ async function teste(c, corp, licenseOk) {
 }
 
 /** Fereastra „Test de unitate nou”. */
-function testNou(c, u, onDone) {
+export function testNou(c, u, onDone) {
   const alese = new Set(u.lectii.map((l) => l.id));
   const err = h('div', { class: 'form-error' });
   const titlu = h('input', { class: 'input', value: `Test: ${u.unitate}`.slice(0, 80), maxlength: 80 });
