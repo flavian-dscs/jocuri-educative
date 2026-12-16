@@ -31,6 +31,7 @@ const NUME_MATERII = {
   geografie: 'Geografie', civica: 'Educație civică', dezvoltare: 'Dezvoltare personală', muzica: 'Muzică', arte: 'Arte vizuale',
   rutiera: 'Educație rutieră', siguranta: 'Siguranță și prim ajutor', financiara: 'Educație financiară', ecologie: 'Educație ecologică',
   online: 'Siguranță online', cultura: 'Cultură generală', sah: 'Șah', traditii: 'Tradiții românești', sport: 'Sport și olimpism',
+  franceza: 'Limba franceză', germana: 'Limba germană', logica: 'Logică',
 };
 
 /** Lecția cu acest id (după incarca()), sau null. */
