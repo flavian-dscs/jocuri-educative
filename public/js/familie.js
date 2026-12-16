@@ -3,7 +3,6 @@
 import { h, cuOchi, alCui } from './ui.js';
 import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl } from './harta.js';
-import { imgMascota } from './mascote.js';
 
 const app = document.getElementById('app');
 const CLASE = { 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
@@ -191,7 +190,7 @@ function intrare(tab = 'nou') {
   };
   pagina(
     card(
-      h('div', { class: 'f-erou' }, h('div', { class: 'logo' }, imgMascota('kooli', 120)), h('div', { class: 'f-marca' }, 's', h('b', {}, 'KOOL'), 'play', h('small', {}, 'by sKOOLvers')), h('h1', {}, 'Învățăm acasă, prin joacă'), h('p', { class: 'f-sub' }, 'Lecțiile din programa clasele I–IV, pas cu pas. Copilul înaintează pe o hartă, iar tu vezi tot ce învață.')),
+      h('div', { class: 'f-erou' }, h('div', { class: 'logo' }, h('img', { class: 'f-sigla', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay' }), h('small', { class: 'f-by' }, 'by sKOOLvers')), h('h1', {}, 'Învățăm acasă, prin joacă'), h('p', { class: 'f-sub' }, 'Lecțiile din programa clasele I–IV, pas cu pas. Copilul înaintează pe o hartă, iar tu vezi tot ce învață.')),
       h('div', { class: 'f-tab', style: { marginTop: '14px' } },
         h('button', { type: 'button', class: nou ? 'ales' : '', onclick: () => intrare('nou') }, 'Cont nou'),
         h('button', { type: 'button', class: nou ? '' : 'ales', onclick: () => intrare('cont') }, 'Am deja cont')),
@@ -917,7 +916,7 @@ function diploma(c, d) {
   const titlu = F.loc && F.loc <= 3 ? `Locul ${['I', 'al II-lea', 'al III-lea'][F.loc - 1]}` : 'Finalist';
   const foaie = h('div', { class: 'f-tipar f-diploma' },
     h('div', { class: 'cadru' },
-      h('div', { class: 'sigla' }, imgMascota('kooli', 120)),
+      h('div', { class: 'sigla' }, h('img', { src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay' })),
       h('h1', {}, 'DIPLOMĂ'),
       h('p', {}, 'se acordă elevului / elevei'),
       h('h2', {}, c.first_name),

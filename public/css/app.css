@@ -59,15 +59,16 @@ p { margin: 0; }
   overflow-y: auto;
 }
 .logo { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 900; font-size: 1.1rem; padding: 4px 6px; }
-.logo-mark {
-  width: 40px; height: 40px; border-radius: 12px; background: #fff; flex: none;
-  display: grid; place-items: center; overflow: hidden; box-shadow: 0 0 0 2px var(--accent);
-}
-.logo-mark img { width: 36px; height: 36px; object-fit: contain; }
-.marca { display: inline-flex; flex-direction: column; line-height: 1.05; }
-.marca-nume { font-weight: 900; letter-spacing: -.01em; }
-.marca-nume b { color: var(--accent); font-weight: 900; }
-.marca-by { font-size: .62em; font-weight: 700; opacity: .7; letter-spacing: .02em; }
+.sigla { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.sigla-tot { display: block; width: 100%; height: auto; }
+.sigla-semn { display: none; width: 52px; height: 52px; }
+.sigla-by { font-size: .7rem; font-weight: 800; color: #64748b; letter-spacing: .03em; }
+/* în bara din stânga: sigla pe o plăcuță albă */
+.sigla.in-bara { background: #fff; border-radius: 16px; padding: 10px 12px 6px; width: 100%; box-shadow: 0 0 0 2px var(--accent); }
+.logo:has(.sigla) { flex: 1; min-width: 0; padding: 0; }
+.logo:hover { text-decoration: none; }
+.logo-mobil { display: inline-flex; align-items: center; margin-left: 12px; vertical-align: middle; }
+.logo-mobil img { height: 30px; width: auto; }
 .nav-section { display: flex; flex-direction: column; gap: 2px; }
 .nav-title { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: #93a0c0; padding: 0 10px 6px; font-weight: 800; }
 .nav-link {
@@ -90,7 +91,7 @@ p { margin: 0; }
 .actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 
 /* Meniul strâns doar la iconițe */
-.sidebar-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.sidebar-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; }
 .meniu-strange { flex: none; width: 32px; height: 32px; border-radius: 8px; border: 0; cursor: pointer; background: rgb(255 255 255 / 10%); color: #fff; font: inherit; font-weight: 900; font-size: 1.1rem; }
 .meniu-strange:hover { background: rgb(255 255 255 / 20%); }
 .meniu-strange span { display: inline-block; transition: transform .2s; }
@@ -101,7 +102,10 @@ p { margin: 0; }
   .meniu-mic .sidebar-top { flex-direction: column; }
   .meniu-mic .meniu-strange span { transform: rotate(180deg); }
   .meniu-mic .nav-text, .meniu-mic .nav-title, .meniu-mic .org-switch, .meniu-mic .me { display: none; }
-  .meniu-mic .logo { padding: 4px 0; }
+  .meniu-mic .logo { padding: 4px 0; flex: none; }
+  .meniu-mic .sigla.in-bara { padding: 4px; border-radius: 12px; width: auto; }
+  .meniu-mic .sigla-tot, .meniu-mic .sigla-by { display: none; }
+  .meniu-mic .sigla-semn { display: block; }
   .meniu-mic .nav-section, .meniu-mic .sidebar-footer { align-items: center; width: 100%; }
   .meniu-mic .nav-link { justify-content: center; padding: 10px 0; width: 48px; font-size: 1.25rem; }
   .meniu-mic .nav-link .ico { width: auto; }
@@ -207,11 +211,7 @@ legend { font-weight: 800; padding: 0 6px; }
   background: radial-gradient(circle at 20% 10%, #ffe7b8 0, transparent 40%), radial-gradient(circle at 90% 90%, #d6e4ff 0, transparent 40%), var(--bg); }
 .auth-card { width: min(420px, 100%); }
 .auth-card .logo { color: var(--ink); justify-content: center; font-size: 1.35rem; margin-bottom: 18px; }
-.auth-card .logo { flex-direction: column; gap: 4px; }
-.auth-card .marca { align-items: center; font-size: 1.5rem; }
-.auth-card .marca-nume b { color: var(--primary); }
-.auth-card .logo-mark { width: 120px; height: 120px; background: none; box-shadow: none; border-radius: 0; overflow: visible; }
-.auth-card .logo-mark img { width: 120px; height: 120px; filter: drop-shadow(0 6px 8px rgb(30 58 138 / 25%)); }
+.auth-card .logo .sigla { width: 230px; }
 
 /* ---------- Grafic ---------- */
 .chart { position: relative; }

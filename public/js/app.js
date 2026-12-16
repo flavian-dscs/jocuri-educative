@@ -24,10 +24,12 @@ import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
 import { pornesteContor, opresteContor } from './activitate.js';
-import { imgMascota } from './mascote.js';
 
-// Numele produsului: sKOOLplay, cu „by sKOOLvers” dedesubt.
-const marca = () => h('span', { class: 'marca' }, h('span', { class: 'marca-nume' }, 's', h('b', {}, 'KOOL'), 'play'), h('small', { class: 'marca-by' }, 'by sKOOLvers'));
+// Sigla sKOOLplay (Kooli pe butonul de „play”), cu „by sKOOLvers” dedesubt.
+const sigla = (cls = '') => h('span', { class: `sigla ${cls}`.trim() },
+  h('img', { class: 'sigla-tot', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay', draggable: 'false' }),
+  h('img', { class: 'sigla-semn', src: '/img/logo/skoolplay-semn-192.webp', alt: '', 'aria-hidden': 'true', draggable: 'false' }),
+  h('small', { class: 'sigla-by' }, 'by sKOOLvers'));
 
 const state = { user: null, orgs: [], orgId: null };
 const root = document.getElementById('app');
@@ -360,7 +362,7 @@ function layout(main, path, routeOrgId) {
     h(
       'div',
       { class: 'sidebar-top' },
-      h('a', { href: '/', 'data-link': '', class: 'logo' }, h('span', { class: 'logo-mark' }, imgMascota('kooli', 36)), h('span', { class: 'nav-text' }, marca())),
+      h('a', { href: '/', 'data-link': '', class: 'logo', title: 'sKOOLplay' }, sigla('in-bara')),
       h('button', { class: 'meniu-strange', title: 'Micșorează / mărește meniul', 'aria-label': 'Micșorează sau mărește meniul', onclick: strangeMeniul }, h('span', { 'aria-hidden': 'true' }, '«')),
     ),
     sections,
@@ -377,7 +379,7 @@ function layout(main, path, routeOrgId) {
   );
   sidebar.addEventListener('click', (e) => e.target.closest('a') && sidebar.classList.remove('open'));
   const toggle = h('button', { class: 'btn menu-toggle', onclick: () => sidebar.classList.toggle('open') }, '☰ Meniu');
-  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle), baraSus(path), main));
+  return h('div', { class: `layout ${meniuMic() ? 'meniu-mic' : ''}` }, sidebar, h('div', { class: 'coloana-main' }, h('div', { class: 'topbar-mobile' }, toggle, h('a', { href: '/', 'data-link': '', class: 'logo-mobil' }, h('img', { src: '/img/logo/skoolplay-text.webp', alt: 'sKOOLplay' }))), baraSus(path), main));
 }
 
 // ---------- „Clasa mea” în meniul din stânga ----------
@@ -586,7 +588,7 @@ function loginPage() {
     h(
       'div',
       { class: 'card auth-card' },
-      h('div', { class: 'logo' }, h('span', { class: 'logo-mark' }, imgMascota('kooli', 36)), marca()),
+      h('div', { class: 'logo' }, sigla()),
       form,
       h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '#', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Am uitat parola')),
       legal(),
@@ -599,7 +601,7 @@ const legal = () => [
   h('a', { class: 'auth-dscs', href: 'https://www.digitalitysmart.ro', target: '_blank', rel: 'noopener', title: 'DIGITALITY Smart Creative Solutions' }, h('span', {}, 'Dezvoltat de'), h('img', { src: '/img/dscs-logo.webp', alt: 'DIGITALITY Smart Creative Solutions' })),
 ];
 const caseta = (titlu, ...continut) =>
-  h('div', { class: 'auth-page' }, h('div', { class: 'card auth-card' }, h('div', { class: 'logo' }, h('span', { class: 'logo-mark' }, imgMascota('kooli', 36)), marca()), titlu ? h('h2', {}, titlu) : null, ...continut, legal()));
+  h('div', { class: 'auth-page' }, h('div', { class: 'card auth-card' }, h('div', { class: 'logo' }, sigla()), titlu ? h('h2', {}, titlu) : null, ...continut, legal()));
 const bifaAcord = () =>
   h('label', { class: 'acord' }, h('input', { type: 'checkbox', name: 'acord', required: true }), h('span', {}, 'Am citit și sunt de acord cu ', h('a', { href: '/termeni', target: '_blank' }, 'Termenii și condițiile'), ' și cu ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Politica de confidențialitate'), '.'));
 
@@ -720,7 +722,7 @@ function changePasswordPage() {
     h(
       'div',
       { class: 'card auth-card' },
-      h('div', { class: 'logo' }, h('span', { class: 'logo-mark' }, imgMascota('kooli', 36)), marca()),
+      h('div', { class: 'logo' }, sigla()),
       h('h2', {}, `Bun venit, ${state.user.name}!`),
       h('p', { class: 'muted', style: { margin: '6px 0 14px' } }, 'Pentru siguranță, alege o parolă nouă în locul celei temporare.'),
       passwordForm(() => {
