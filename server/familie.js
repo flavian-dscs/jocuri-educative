@@ -133,6 +133,8 @@ function unesteCopii(din, spre) {
     run('DELETE FROM student_stickers WHERE student_id = ?', din.id);
     run('UPDATE sticker_events SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE game_results SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    run('UPDATE stele_copil SET student_id = ? WHERE student_id = ?', spre.id, din.id); // steluțele și Promisiunea merg cu copilul
+    run('UPDATE promisiuni SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', din.xp, din.coins, spre.id);
     require('./comunitate').muta(din.id, spre.id);
     run('UPDATE OR IGNORE family_children SET student_id = ? WHERE student_id = ?', spre.id, din.id);

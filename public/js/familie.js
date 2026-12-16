@@ -139,6 +139,12 @@ async function porneste() {
     return cerePinDacaTrebuie(() => zonaParinte('Plata a fost anulată. Nu s-a plătit nimic.'));
   }
   if (!EU.copii.length) return zonaParinte();
+  // întoarcerea din lecția animată: direct la copil
+  const inapoi = EU.copii.find((c) => String(c.id) === new URLSearchParams(location.search).get('copil'));
+  if (inapoi) {
+    history.replaceState(null, '', '/familie');
+    return acasa(inapoi);
+  }
   return cineInvata();
 }
 
@@ -376,6 +382,8 @@ async function zonaParinte(mesajSus) {
         avatar(c, 52),
         h('div', { class: 'info' }, h('b', {}, c.first_name), h('div', {}, CLASE[c.grade], ` · Nivelul ${c.level} · 💰 ${c.coins}`), h('div', {}, c.clasa ? `🏫 ${c.clasa}` : 'Nelegat de o clasă'), p.premium ? null : h('div', {}, `⏱️ azi: ${min(c.ramas)} din ${min(EU.limita)} minute rămase`)),
         h('div', { class: 'act' },
+          h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
+          h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
           h('button', { class: 'btn-mic', onclick: () => drumParinte(c) }, '🗺️ Drumul'),
           c.clasa ? null : h('button', { class: 'btn-mic', onclick: () => leaga.replaceChildren(...legaForm(c.id)) }, '🏫 Leagă de școală'))),
       leaga);
@@ -1190,6 +1198,22 @@ async function incarcaMesaje(cardNotif) {
   const element = (n) => {
     const x = n.data;
     if (n.kind === 'desen') return mesajDesen(n, cand);
+    if (n.kind === 'saptamana' || n.kind === 'promisiune' || n.kind === 'animata') {
+      const copil = EU.copii.find((c) => c.id === n.student_id);
+      const ic = n.kind === 'saptamana' ? '📊' : n.kind === 'promisiune' ? '🎉' : x.icon || '🎬';
+      const sub = n.kind === 'saptamana' ? `${x.minute} minute · ${x.lectii.length + x.animate.length} lecții · ${cand(n.created_at)}` : n.kind === 'animata' ? `${stele(x.stele)} ${x.correct} din ${x.total} · ${x.materie} · ${cand(n.created_at)}` : `Promisiunea s-a împlinit · ${cand(n.created_at)}`;
+      return h('div', { class: `f-notif ${n.citita ? '' : 'noua'}` },
+        h('button', { onclick: () => {
+          if (!n.citita) api('/notificari/citite', { ids: [n.id] }).then((r) => (EU.necitite = r.necitite)).catch(() => {});
+          if (n.kind === 'saptamana' && copil) return raportParinte(copil, x.de);
+          if (n.kind === 'promisiune' && copil) return promisiuneParinte(copil);
+          n.citita = true;
+          incarcaMesaje(cardNotif);
+        } },
+          h('span', { class: 'ic' }, ic),
+          h('span', { class: 't' }, h('b', {}, n.title), h('small', {}, sub)),
+          h('span', {}, n.kind === 'animata' ? '' : '›')));
+    }
     const corp = h('div', { class: 'f-idei', hidden: true },
       (x.idei || []).map((i) => {
         const r = i.raspuns ? h('button', { class: 'f-link', onclick: (ev) => ev.currentTarget.replaceWith(h('b', { style: { color: '#137a48', display: 'inline' } }, `Răspuns: ${i.raspuns}`)) }, 'Vezi răspunsul') : null;
@@ -1224,6 +1248,129 @@ async function inchideZona() {
   await api('/pin/inchide', {}).catch(() => {});
   EU.zona = false;
   porneste();
+}
+
+// =================================================================== Promisiunea și raportul săptămânii
+const steluteText = (n) => (n === 1 ? 'o steluță' : `${n}${n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? ' de' : ''} steluțe`);
+/** Bara Promisiunii (premiul, câte steluțe are, câte mai are); se umple animat de la `inainte`. */
+function baraPromisiune(pr, inainte = pr.adunate, sarbatoare = false) {
+  const umple = h('i', { style: { width: `${Math.round((Math.max(0, Math.min(inainte, pr.tinta)) / pr.tinta) * 100)}%` } });
+  setTimeout(() => (umple.style.width = `${pr.procent}%`), 150);
+  if (sarbatoare) setTimeout(() => window.Joc?.sunet?.victorie?.(), 600);
+  return h('div', { class: `f-promisiune ${pr.atinsa ? 'atinsa' : ''}` },
+    h('div', { class: 'em' }, pr.emoji),
+    h('div', { class: 'txt' },
+      h('b', {}, pr.atinsa ? `Ai câștigat: ${pr.premiu}! 🎉` : `Promisiunea: ${pr.premiu}`),
+      h('div', { class: 'f-bara-progres' }, umple),
+      h('small', {}, pr.atinsa ? 'Ai adunat toate steluțele! Spune-i mamei sau tatălui. 🥳' : `${pr.adunate} din ${pr.tinta} ⭐ · mai ai ${steluteText(pr.ramas)}`)));
+}
+const promisiuneCopil = (c, pr) => baraPromisiune(pr);
+
+/** Zona părintelui: promisiunea copilului (pune, schimbă, „am dat premiul”). */
+async function promisiuneParinte(c) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  let d;
+  try {
+    d = await api(`/copii/${c.id}/promisiune`);
+  } catch (e) {
+    return pagina(card(eroare(e.message)));
+  }
+  const pr = d.promisiune;
+  const mesaj = h('div', {});
+  const bara = h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => zonaParinte() }, '←'), h('div', { class: 'nume' }, `🎁 Promisiunea pentru ${c.first_name}`, h('small', {}, 'un obiectiv cu premiu, pe care copilul îl vede crescând')));
+  const actiune = async (url, body, method, ok) => {
+    try {
+      const r = await api(url, body, method);
+      c.promisiune = r.promisiune;
+      zonaParinte(ok);
+    } catch (e) {
+      if (e.status === 403) return cerePin(() => promisiuneParinte(c));
+      mesaj.replaceChildren(eroare(e.message));
+    }
+  };
+  // formularul: premiul, emoji și câte steluțe
+  let emoji = pr?.emoji || '🎁';
+  const emojiuri = h('div', { class: 'f-emojiuri' }, d.emoji.map((e) => h('button', { type: 'button', class: e === emoji ? 'ales' : '', onclick: (ev) => ((emoji = e), ev.currentTarget.parentNode.querySelectorAll('button').forEach((b) => b.classList.toggle('ales', b === ev.currentTarget))) }, e)));
+  const tinta = h('input', { name: 'tinta', type: 'number', min: d.tinta.min, max: d.tinta.max, value: pr?.tinta || 100, required: true, inputMode: 'numeric' });
+  const estimare = h('small', { class: 'f-mic' });
+  const ritm = pr?.ritm ?? null;
+  const calcEst = () => {
+    const n = Number(tinta.value) || 0;
+    estimare.textContent = ritm ? `În ritmul de acum (~${String(ritm).replace('.', ',')} ⭐ pe zi), ar dura cam ${Math.max(1, Math.ceil(n / ritm))} zile.` : 'O lecție bine făcută aduce 1–3 steluțe. Cu 2–3 lecții pe zi, 100 de steluțe înseamnă cam 2–3 săptămâni.';
+  };
+  tinta.oninput = calcEst;
+  calcEst();
+  const repede = h('div', { class: 'f-alege-rapid' }, [30, 50, 100, 200, 300].map((n) => h('button', { type: 'button', class: 'btn-mic', onclick: () => ((tinta.value = n), calcEst()) }, `${n} ⭐`)));
+  const form = h('form', { class: 'f-form' },
+    h('label', {}, 'Premiul', h('input', { name: 'premiu', required: true, maxLength: 60, value: pr?.premiu || '', placeholder: 'de exemplu: bicicleta, o zi la parc, o înghețată', autocomplete: 'off' })),
+    h('div', {}, h('div', { class: 'f-eticheta' }, 'Iconița premiului'), emojiuri),
+    h('label', {}, 'Câte steluțe trebuie să adune', tinta), repede, estimare,
+    h('button', { class: 'f-btn', type: 'submit' }, pr ? '💾 Salvează schimbarea' : '🎁 Pune promisiunea'));
+  form.onsubmit = (ev) => {
+    ev.preventDefault();
+    const premiu = new FormData(form).get('premiu');
+    actiune(`/copii/${c.id}/promisiune`, { tinta: Number(tinta.value), premiu, emoji }, 'PUT', pr ? 'Promisiunea a fost schimbată. Progresul s-a păstrat.' : `Gata! ${c.first_name} vede promisiunea pe ecranul de start și cât mai are.`);
+  };
+  const istoric = d.istoric.length
+    ? card(h('h2', {}, '🏆 Promisiuni împlinite'), d.istoric.map((x) => h('div', { class: 'f-istoric' }, h('span', {}, x.emoji), h('b', {}, x.premiu), h('small', {}, `${x.tinta} ⭐ · ${new Date(x.atinsa_la.replace(' ', 'T') + 'Z').toLocaleDateString('ro-RO', { day: 'numeric', month: 'long' })}`))))
+    : null;
+  pagina(
+    bara,
+    mesaj,
+    pr ? card(baraPromisiune(pr), pr.atinsa
+      ? h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => actiune(`/copii/${c.id}/promisiune/primit`, {}, 'POST', `Bravo, ${c.first_name}! Acum puteți pune o promisiune nouă.`) }, '✓ Am dat premiul'))
+      : h('p', { class: 'f-mic f-centru' }, pr.zile ? `În ritmul de acum, mai are cam ${pr.zile} ${pr.zile === 1 ? 'zi' : 'zile'}.` : 'Steluțele vin din lecții (1–3 pentru fiecare lecție reușită), din fișe și din lecțiile animate.')) : null,
+    pr?.atinsa ? null : card(h('h2', {}, pr ? '✏️ Schimbă promisiunea' : '🎁 Pune o promisiune'),
+      pr ? null : h('p', { class: 'f-mic' }, `Alegeți un premiu și câte steluțe trebuie să adune ${c.first_name}. Copilul vede în aplicație cum se umple bara și cât mai are. Când ajunge, vă anunțăm.`),
+      form),
+    pr && !pr.atinsa ? h('p', { class: 'f-centru' }, h('button', { class: 'f-link', onclick: () => confirm('Anulați promisiunea? Steluțele adunate până acum nu se mai numără pentru ea.') && actiune(`/copii/${c.id}/promisiune/anuleaza`, {}, 'POST', 'Promisiunea a fost anulată.') }, 'Anulează promisiunea')) : null,
+    istoric,
+  );
+}
+
+/** Zona părintelui: raportul săptămânii (zilele, steluțele, lecțiile, ce a fost greu, ce s-a făcut la școală). */
+async function raportParinte(c, de = '') {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă raportul…')));
+  let r;
+  try {
+    r = await api(`/copii/${c.id}/raport${de ? `?de=${de}` : ''}`);
+  } catch (e) {
+    if (e.status === 403) return cerePin(() => raportParinte(c, de));
+    return pagina(card(eroare(e.message)));
+  }
+  const zi = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+  const muta = (n) => {
+    const d = new Date(`${r.de}T12:00:00Z`);
+    d.setUTCDate(d.getUTCDate() + 7 * n);
+    return d.toISOString().slice(0, 10);
+  };
+  const lista = (titlu, items) => (items.length ? card(h('h2', {}, titlu), items) : null);
+  const element = (ic, text, mic) => h('div', { class: 'f-rand-raport' }, h('span', { class: 'ic' }, ic), h('div', {}, h('b', {}, text), mic ? h('small', {}, mic) : null));
+  const a = c.gender === 'F' ? 'a' : 'ul';
+  const comp = r.stele_trecuta || r.stele ? (r.stele > r.stele_trecuta ? `📈 cu ${r.stele - r.stele_trecuta} mai multe decât săptămâna dinainte` : r.stele < r.stele_trecuta ? `săptămâna dinainte: ${r.stele_trecuta} ⭐` : 'la fel ca săptămâna dinainte') : '';
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => zonaParinte() }, '←'), h('div', { class: 'nume' }, `📊 Săptămâna lui ${c.first_name}`, h('small', {}, `${zi(r.de)} – ${zi(r.pana)}${r.curenta ? ' · în curs' : ''}`))),
+    h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mic', onclick: () => raportParinte(c, muta(-1)) }, '‹ Săptămâna dinainte'), r.curenta ? null : h('button', { class: 'btn-mic', onclick: () => raportParinte(c, muta(1)) }, 'Săptămâna următoare ›')),
+    card(
+      h('div', { class: 'f-sapt' }, r.zile.map((z) => h('div', { class: `zi ${z.activ ? 'activ' : ''}`, title: z.activ ? `${z.min} minute · ${z.stele} ⭐` : 'n-a învățat' }, h('i', {}, z.activ ? '✓' : ''), h('small', {}, z.nume)))),
+      h('div', { class: 'f-cifre' },
+        h('div', {}, h('b', {}, r.zile_active), h('small', {}, r.zile_active === 1 ? 'zi de învățat' : 'zile de învățat')),
+        h('div', {}, h('b', {}, r.minute), h('small', {}, 'minute')),
+        h('div', {}, h('b', {}, `${r.stele} ⭐`), h('small', {}, 'steluțe')),
+        h('div', {}, h('b', {}, r.lectii.length + r.animate.length), h('small', {}, 'lecții'))),
+      comp ? h('p', { class: 'f-mic f-centru' }, comp) : null,
+      r.promisiune ? baraPromisiune(r.promisiune) : h('p', { class: 'f-mic f-centru' }, h('button', { class: 'f-link', onclick: () => promisiuneParinte(c) }, `🎁 Puneți o promisiune: un premiu pentru care ${c.first_name} adună steluțe`)),
+      !r.zile_active && !r.stele ? h('p', { class: 'f-sub' }, r.curenta ? 'Săptămâna abia a început: aici apare tot ce face copilul în aplicație.' : 'În săptămâna asta nu a învățat în aplicație.') : null),
+    lista('📚 Lecții parcurse', [
+      ...r.lectii.map((l) => element('📗', l.titlu, `${'⭐'.repeat(l.stele)}${l.ori > 1 ? ` · de ${l.ori} ori` : ''}`)),
+      ...r.animate.map((l) => element(l.icon, l.titlu, `lecție animată · ${l.materie} · ${'⭐'.repeat(l.stele)}`)),
+      r.fise ? element('📝', `${r.fise} ${r.fise === 1 ? 'fișă terminată' : 'fișe terminate'}`) : null,
+    ].filter(Boolean)),
+    r.scoala ? lista('🏫 La școală', [...r.scoala.lectii.map((l) => element(l.icon, `La tablă: ${l.titlu}`, 'lecție animată predată la clasă')), ...r.scoala.stele.map((m) => element(m.icon, m.nume, 'steluță de la învățător'))]) : null,
+    lista('🎯 De exersat împreună', r.de_exersat.map((g) => element('🎯', `„${g.prompt}”`, `Răspuns: ${g.answer} · ${g.lectie}`))),
+    lista(`💬 Întrebați-${a === 'a' ? 'o' : 'l'} acasă`, r.idei.map((i) => element(i.icon, i.nume, i.text))),
+    h('p', { class: 'f-mic f-centru' }, 'Duminică seara primiți raportul și pe email (după alegerea de la ✉️ Emailuri) și pe telefon.'),
+  );
 }
 
 /** Drumul copilului văzut de părinte (cu deblocare, la Premium). */
@@ -1294,6 +1441,7 @@ function cronometruJoc(c, ramas, laFinal) {
 
 function jocuriCard(c) {
   return h('div', { class: 'f-jocuri' },
+    h('a', { class: 'f-joc lectii', href: `/lectie-animata.html?copil=${c.id}` }, h('span', { class: 'ic' }, '🎬'), h('b', {}, 'Lecții animate'), h('small', {}, 'Cu profesorii materiilor ⭐')),
     h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula')),
     h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!')),
     h('button', { class: 'f-joc animale', onclick: () => animaleEcran(c) }, h('span', { class: 'ic' }, '🥚'), h('b', {}, 'Animăluțele mele'), h('small', {}, 'Clocește și crește-le')),
@@ -1914,6 +2062,7 @@ async function acasa(c, mesaj) {
       h('div', { class: 'nume' }, d.elev.first_name, h('small', {}, `Nivelul ${d.elev.level} · 💰 ${d.elev.coins ?? 0}`)),
       h('div', { class: 'dreapta' }, timp, h('button', { class: 'btn-mic', title: 'Fișele mele', onclick: () => fiseEcran(c) }, '📝', c.fise_noi ? h('b', { class: 'f-nr' }, c.fise_noi) : null), h('button', { class: 'btn-mic', title: 'Picturile mele', onclick: () => galerieDesene(c) }, '🎨'), h('button', { class: 'btn-mic', title: 'Liga și prietenii', onclick: () => comunitate(c) }, '🏆', c.comunitate_noi ? h('b', { class: 'f-nr' }, c.comunitate_noi) : null), h('button', { class: 'btn-mic', title: 'Schimbă profilul', onclick: cineInvata }, '👥'))),
     mesaj || null,
+    d.promisiune && !d.offline ? promisiuneCopil(c, d.promisiune) : null,
     bannerConcurs(c),
     jocuriCard(c),
     d.ramas === 0 ? gataPeAzi(c, true) : null,
@@ -2062,7 +2211,8 @@ function rezultatLectie(c, l, m, r) {
     h('h1', {}, r.reusita ? (stele === 3 ? 'Excelent!' : 'Lecție parcursă!') : 'Mai încearcă o dată!'),
     h('p', { class: 'f-sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
     r.reusita ? null : h('p', { class: 'f-sub' }, `Ai nevoie de ${PRAG} corecte ca să deschizi lecția următoare. Poți s-o reiei acum!`),
-    h('div', { class: 'f-recompensa' }, h('span', {}, `+${r.xp} XP`), r.coins ? h('span', {}, `💰 +${r.coins} bănuți`) : null, r.levelUp ? h('span', {}, `🎉 Nivelul ${r.level}!`) : null),
+    h('div', { class: 'f-recompensa' }, r.stelute ? h('span', {}, `+${r.stelute} ⭐`) : null, h('span', {}, `+${r.xp} XP`), r.coins ? h('span', {}, `💰 +${r.coins} bănuți`) : null, r.levelUp ? h('span', {}, `🎉 Nivelul ${r.level}!`) : null),
+    r.promisiune ? baraPromisiune(r.promisiune, r.promisiune.adunate - (r.stelute || 0), r.promisiune_atinsa) : null,
     urm?.noua ? h('div', { class: 'f-deblocat' }, '🔓 S-a deschis lecția următoare: ', h('b', {}, urm.titlu)) : null,
     (r.diplome || []).map((x) => h('div', { class: 'f-deblocat' }, '🏆 Ai primit o diplomă: ', h('b', {}, `${x.emoji} ${x.title}`))),
     r.fisa
@@ -2180,7 +2330,8 @@ async function fisa(c, f) {
       if (r.correct >= 4) window.Joc.sunet.victorie();
       pagina(card(
         h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, r.correct === r.total ? '🏆' : '📝'), h('h1', {}, r.correct === r.total ? 'Fișă perfectă!' : 'Fișă terminată!'), h('p', { class: 'f-sub' }, `${r.correct} corecte din ${r.total}`)),
-        h('div', { class: 'f-recompensa' }, h('span', {}, `+${r.xp} XP`), r.coins ? h('span', {}, `💰 +${r.coins} bănuți`) : null),
+        h('div', { class: 'f-recompensa' }, r.stelute ? h('span', {}, `+${r.stelute} ⭐`) : null, h('span', {}, `+${r.xp} XP`), r.coins ? h('span', {}, `💰 +${r.coins} bănuți`) : null),
+        r.promisiune ? baraPromisiune(r.promisiune, r.promisiune.adunate - (r.stelute || 0), r.promisiune_atinsa) : null,
         h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => acasa(c) }, '🗺️ Drumul'), h('button', { class: 'f-btn alb', onclick: () => fiseEcran(c) }, '📝 Fișele'))));
     } catch (e) {
       pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => trimite(raspunsuri) }, 'Încearcă din nou'))));
