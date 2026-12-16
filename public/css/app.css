@@ -60,9 +60,10 @@ p { margin: 0; }
 }
 .logo { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 900; font-size: 1.1rem; padding: 4px 6px; }
 .logo-mark {
-  width: 34px; height: 34px; border-radius: 10px; background: var(--accent); color: var(--accent-ink);
-  display: grid; place-items: center; font-size: 1.2rem;
+  width: 40px; height: 40px; border-radius: 12px; background: #fff; flex: none;
+  display: grid; place-items: center; overflow: hidden; box-shadow: 0 0 0 2px var(--accent);
 }
+.logo-mark img { width: 36px; height: 36px; object-fit: contain; }
 .nav-section { display: flex; flex-direction: column; gap: 2px; }
 .nav-title { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: #93a0c0; padding: 0 10px 6px; font-weight: 800; }
 .nav-link {
@@ -202,6 +203,9 @@ legend { font-weight: 800; padding: 0 6px; }
   background: radial-gradient(circle at 20% 10%, #ffe7b8 0, transparent 40%), radial-gradient(circle at 90% 90%, #d6e4ff 0, transparent 40%), var(--bg); }
 .auth-card { width: min(420px, 100%); }
 .auth-card .logo { color: var(--ink); justify-content: center; font-size: 1.35rem; margin-bottom: 18px; }
+.auth-card .logo { flex-direction: column; gap: 4px; }
+.auth-card .logo-mark { width: 120px; height: 120px; background: none; box-shadow: none; border-radius: 0; overflow: visible; }
+.auth-card .logo-mark img { width: 120px; height: 120px; filter: drop-shadow(0 6px 8px rgb(30 58 138 / 25%)); }
 
 /* ---------- Grafic ---------- */
 .chart { position: relative; }
@@ -431,6 +435,7 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .fila { font: inherit; font-weight: 700; font-size: .92rem; padding: 8px 12px; border: 0; border-bottom: 3px solid transparent; margin-bottom: -2px; background: none; color: var(--muted); cursor: pointer; border-radius: 8px 8px 0 0; }
 .fila:hover { color: var(--ink); background: var(--bg); }
 .fila.activa { color: var(--primary); border-bottom-color: var(--primary); background: var(--info-bg); }
+.fila .fila-mascota { width: 28px; height: 28px; margin: -6px 2px -6px -4px; vertical-align: middle; }
 .fila-nr { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin-left: 6px; padding: 0 5px; border-radius: 99px; background: var(--good, #16a34a); color: #fff; font-size: .75rem; }
 .aviz { background: #fff8e1; border: 1px solid #f5d77a; border-radius: 10px; padding: 8px 12px; font-weight: 700; }
 .grup-bife { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
