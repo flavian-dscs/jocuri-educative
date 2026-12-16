@@ -1,0 +1,44 @@
+// Matematică și explorarea mediului, clasa a II-a: Corpuri geometrice (cubul, sfera, cilindrul, conul). Profesor: Cifo.
+import { FINAL } from './comun.mjs';
+
+export const LECTIE = { id: 'cl2-corpuri', titlu: 'Corpurile geometrice', icon: '🧊', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-corpuri', joc: '/games/matematica-aventurilor/' };
+export const CAPITOLE = ['Pornim', 'Corpurile', 'Încearcă tu', 'Regula'];
+
+// desene simple în trei dimensiuni (SVG)
+const svg = (corp) => `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">${corp}</svg>`)}`;
+const C = {
+  cub: svg('<polygon points="20,40 70,40 70,100 20,100" fill="#3b82f6"/><polygon points="20,40 45,18 95,18 70,40" fill="#93c5fd"/><polygon points="70,40 95,18 95,78 70,100" fill="#1d4ed8"/>'),
+  sfera: svg('<defs><radialGradient id="g" cx="35%" cy="35%"><stop offset="0" stop-color="#fecaca"/><stop offset="1" stop-color="#dc2626"/></radialGradient></defs><circle cx="60" cy="60" r="48" fill="url(#g)"/>'),
+  cilindru: svg('<rect x="28" y="22" width="64" height="76" fill="#16a34a"/><ellipse cx="60" cy="98" rx="32" ry="10" fill="#16a34a"/><ellipse cx="60" cy="22" rx="32" ry="10" fill="#86efac"/>'),
+  con: svg('<polygon points="60,10 22,96 98,96" fill="#f59e0b"/><ellipse cx="60" cy="96" rx="38" ry="11" fill="#d97706"/>'),
+};
+const corp = (k, x = 170, y = 140, alt = {}) => ({ k, img: C[k], x, y, m: 150, ...alt });
+const exemple = (lista) => lista.map(([k, e], i) => ({ k, e, x: 390 + i * 120, y: 140, m: 80 }));
+
+export const PASI = [
+  { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Cifo. Știi deja figurile plane, desenate pe hârtie. Azi cunoaștem corpurile: figuri pe care le poți ține în mână.' },
+  { c: 'C', poza: 'gandeste', t: 'Adică lucruri adevărate, nu desene?' },
+  { cap: 1, c: 'B', poza: 'arata', t: 'Exact! Acesta este cubul. Are șase fețe, toate pătrate. Un zar sau un cub de gheață sunt cuburi.', s: { obiecte: [corp('cub'), ...exemple([['zar', '🎲'], ['gheata', '🧊']])] } },
+  { c: 'B', poza: 'arata', t: 'Aceasta este sfera. Este rotundă peste tot și se rostogolește în orice direcție. Ca o minge sau ca Pământul.', s: { obiecte: [corp('sfera'), ...exemple([['minge', '⚽'], ['glob', '🌍']])] } },
+  { c: 'B', poza: 'arata', t: 'Acesta este cilindrul. Are două fețe rotunde, sus și jos. Ca o cutie de conserve sau ca o lumânare.', s: { obiecte: [corp('cilindru'), ...exemple([['cutie', '🥫'], ['lumanare', '🕯️']])] } },
+  { c: 'B', poza: 'arata', t: 'Și acesta este conul. Jos e rotund, iar sus se termină cu un vârf. Ca un con de înghețată sau ca un con de circulație.', s: { obiecte: [corp('con'), ...exemple([['ing', '🍦'], ['circ', '🚧']])] } },
+  { c: 'B', q: { text: 'Ce corp are 6 fețe pătrate?', rostit: 'Ce corp are șase fețe pătrate?', var: ['cubul', 'sfera', 'conul'], corect: 'cubul', bine: 'Bravo! Cubul are șase fețe pătrate.', rau: 'Cubul, ca un zar, are șase fețe pătrate.' }, s: { obiecte: [corp('cub', 140, 140, { m: 120 }), corp('sfera', 312, 140, { m: 120 }), corp('con', 484, 140, { m: 120 })] } },
+  { cap: 2, c: 'B', q: { text: 'Ce formă are mingea?', var: ['sferă', 'cub', 'cilindru'], corect: 'sferă', bine: 'Corect! Mingea este o sferă.', rau: 'Mingea este rotundă peste tot: este o sferă.' }, s: { obiecte: [{ k: 'm', e: '🏀', x: 312, y: 140, m: 140 }] } },
+  { c: 'B', q: { text: 'Ce formă are rola de hârtie?', var: ['con', 'cilindru', 'cub'], corect: 'cilindru', bine: 'Perfect! Rola de hârtie este un cilindru.', rau: 'Rola are două fețe rotunde, sus și jos: este un cilindru.' }, s: { obiecte: [{ k: 'cs', e: '🧻', x: 312, y: 140, m: 140 }] } },
+  { c: 'C', poza: 'bucuros', t: 'Și pălăria de vrăjitor e un con!', s: { obiecte: [{ k: 'vr', e: '🧙', x: 312, y: 140, m: 140 }] } },
+  { cap: 3, c: 'B', poza: 'arata', t: 'Ține minte cele patru corpuri.', s: { obiecte: [], card: { titlu: '⭐ Corpurile geometrice', randuri: ['Cubul: 6 fețe pătrate (zarul).', 'Sfera: rotundă peste tot (mingea).', 'Cilindrul (cutia de suc) și conul (cornetul).'] } } },
+  FINAL,
+];
+
+export function exercitii() {
+  const V = ['cub', 'sferă', 'cilindru', 'con'];
+  const e = (emoji, ce, corect) => ({ q: `Ce corp este? ${emoji}`, rostit: `Ce corp geometric este ${ce}?`, var: [corect, ...V.filter((v) => v !== corect).slice(0, 2)], corect, ajutor: 'Cub: fețe pătrate. Sferă: rotundă. Cilindru: două fețe rotunde. Con: are vârf.' });
+  return [
+    e('🎲', 'zarul', 'cub'),
+    e('🌍', 'globul', 'sferă'),
+    e('🥫', 'cutia de conserve', 'cilindru'),
+    e('🍦', 'cornetul de înghețată', 'con'),
+    e('🧊', 'cubul de gheață', 'cub'),
+    e('🎾', 'mingea de tenis', 'sferă'),
+  ];
+}
