@@ -55,3 +55,13 @@ Opționale încă fără programă aici (textul oficial nu a putut fi descărcat
   nr. 998/04.12.2026, se aplică din 2027–2028.
 - „Educație financiară” (primar) — OMEN nr. 4887/26.08.2013.
 - Celelalte opționale mai vechi din lista ROCNEE „Opționale aflate în oferta națională” (site-ul nu a răspuns).
+
+## Următorii pași (agreați)
+
+1. Corectăm lecțiile animate publicate marcate ⚠️ în STADIU.md („Lecții animate de corectat”, din `verificare.json`)
+   și le refacem vocile; după corectare verdictul devine `ok`.
+2. Terminăm lecțiile scrise dar nepublicate (🟡): `cl2-ortograme`, `cl3-substantivul`, `cl3-verbul`, `cl3-fractii`,
+   `cl3-perimetru` — voci, verificare vizuală, apoi în `LISTA`.
+3. Continuăm cu lecții noi de română și matematică, în ordinea din STADIU.md, de la clasa pregătitoare în sus.
+4. În paralel: completăm `optionale/` cu programele tuturor opționalelor din oferta națională (doar lista; lecțiile
+   de opțional vin după materiile obligatorii).
