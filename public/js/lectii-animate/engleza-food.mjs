@@ -1,7 +1,9 @@
 // Limba engleză, clasa a II-a: Mâncare și băuturi (Food). Profesor: Feni.
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'engleza-food', titlu: 'Food – Mâncarea în engleză', icon: '🍎', clasa: 2, materie: 'engleza', mascota: 'feni', catalog: '2-engleza-mancarea', joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'engleza-food', titlu: 'Food – Mâncarea în engleză', icon: '🍎', clasa: 2, materie: 'engleza', mascota: 'feni', limba: 'en', catalog: '2-engleza-mancarea', joc: '/games/quiz-arena/' };
+// cuvintele străine din replici: se rostesc cu pronunția limbii (scripts/voci-lectie.mjs)
+export const STRAINE = ['Hello', 'apple', 'apples', 'banana', 'bread', 'milk', 'cake', 'I like apples', 'I like cake', 'I like bread', 'I like', 'Yes', 'Very good', 'Perfect', 'Well done'];
 export const CAPITOLE = ['Pornim', 'Cuvinte noi', 'I like', 'Regula'];
 
 const M = { k: 'apple', e: '🍎', l: 'apple', x: 90, y: 100, m: 80 };
@@ -14,7 +16,7 @@ export const PASI = [
   { cap: 0, c: 'B', poza: 'saluta', t: 'Hello, {nume}! Eu sunt Feni, vulpița care vorbește multe limbi. Azi învățăm în engleză cum se numesc mâncărurile.' },
   { c: 'C', poza: 'bucuros', t: 'Super! Mi s-a făcut și foame!' },
   { cap: 1, c: 'B', poza: 'arata', t: 'Uite un măr. În engleză, mărul se numește apple. Spune cu mine: apple!', s: { obiecte: [M] } },
-  { c: 'B', poza: 'arata', t: 'Banana se spune aproape la fel ca la noi: banana!', s: { obiecte: [M, B] } },
+  { c: 'B', poza: 'arata', t: 'Pentru banană, cuvântul e aproape la fel ca la noi: banana!', s: { obiecte: [M, B] } },
   { c: 'B', poza: 'arata', t: 'Pâinea se numește bread. Iar laptele este milk.', s: { obiecte: [M, B, P, L] } },
   { c: 'B', q: { text: 'Cum se spune în engleză la „măr”?', rostit: 'Cum se spune în engleză la măr?', var: ['apple', 'bread', 'milk'], corect: 'apple', bine: 'Yes! Apple înseamnă măr.', rau: 'Mărul se spune apple.' }, s: { obiecte: cu([M, B, P, L], 'apple', { lumina: true, l: '?' }) } },
   { c: 'B', q: { text: 'Ce înseamnă „milk”?', rostit: 'Ce înseamnă milk?', var: ['lapte', 'pâine', 'apă'], corect: 'lapte', bine: 'Very good! Milk înseamnă lapte.', rau: 'Milk înseamnă lapte.' }, s: { obiecte: cu([M, B, P, L], 'milk', { lumina: true }) } },
