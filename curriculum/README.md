@@ -48,6 +48,10 @@ Opționale din oferta națională, cu programa aici:
 | Design thinking – eu fac schimbarea! | III, IV | OME nr. 4165/05.04.2024 |
 | Start în aventura cunoașterii Universului | un an în CP–II, un an în III/IV | OME nr. 4096/22.06.2022 |
 | De-a arhitectura. Educație pentru arhitectură și mediu construit | III sau IV | OMEN nr. 4422/28.08.2014 |
+| Educație pentru prevenirea riscului rutier | I, II, III, IV | OMECS nr. 3542/27.03.2015, anexa 2 |
+| Educație pentru sănătate (modulele I–II și III–IV) | I–IV | OMEC nr. 4496/11.08.2004 |
+| Aventuri în lumea sunetelor (din 2027–2028) | CP | OMEC nr. 6073/16.11.2026, anexa 1 |
+| Educație audiovizuală (din 2027–2028) | III sau IV | OMEC nr. 6073/16.11.2026, anexa 2 |
 
 Opționale încă fără programă aici: textul oficial e doar pe ROCNEE
 (rocnee.eu/images/rocnee/fisiere/programe_scolare/CDS/), iar site-ul nu răspunde din mediul de lucru.

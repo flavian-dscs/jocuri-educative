@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**50 din 1201 lecții din programă au lecție animată publicată (4%).**
+**50 din 1308 lecții din programă au lecție animată publicată (4%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -31,10 +31,14 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
+| Aventuri în lumea sunetelor | [0/14](#clasa-pregatitoare-aventuri-in-lumea-sunetelor) |  |  |  |  | 0/14 |
 | Comunicare relațională |  |  | [0/12](#clasa-a-ii-a-comunicare-relationala) | [0/11](#clasa-a-iii-a-comunicare-relationala) | [0/13](#clasa-a-iv-a-comunicare-relationala) | 0/36 |
 | De-a arhitectura. Educație pentru arhitectură și mediu construit |  |  |  | [0/12](#clasele-iiiiv-de-a-arhitectura-educatie-pentru-arhitectura-si-mediu-construit) | ↔ | 0/12 |
 | Design Thinking – Eu fac schimbarea! |  |  |  | [0/11](#clasa-a-iii-a-design-thinking-eu-fac-schimbarea) | [0/12](#clasa-a-iv-a-design-thinking-eu-fac-schimbarea) | 0/23 |
+| Educație audiovizuală |  |  |  | [0/15](#clasele-iiiiv-educatie-audiovizuala) | ↔ | 0/15 |
 | Educație nutrițională | [0/14](#clasa-pregatitoare-educatie-nutritionala) | [0/14](#clasa-i-educatie-nutritionala) | [0/14](#clasa-a-ii-a-educatie-nutritionala) |  |  | 0/42 |
+| Educație pentru prevenirea riscului rutier |  | [0/10](#clasa-i-educatie-pentru-prevenirea-riscului-rutier) | [0/10](#clasa-a-ii-a-educatie-pentru-prevenirea-riscului-rutier) | [0/8](#clasa-a-iii-a-educatie-pentru-prevenirea-riscului-rutier) | [0/9](#clasa-a-iv-a-educatie-pentru-prevenirea-riscului-rutier) | 0/37 |
+| Educație pentru sănătate |  | [0/21](#clasele-iii-educatie-pentru-sanatate) | ↔ | [0/20](#clasele-iiiiv-educatie-pentru-sanatate) | ↔ | 0/41 |
 | Educație prin minibaschet |  |  |  | [0/13](#clasa-a-iii-a-educatie-prin-minibaschet) | [0/14](#clasa-a-iv-a-educatie-prin-minibaschet) | 0/27 |
 | Minihandbal – mișcare, joc și fair-play |  |  |  | [0/13](#clasa-a-iii-a-minihandbal-miscare-joc-si-fair-play) | [0/13](#clasa-a-iv-a-minihandbal-miscare-joc-si-fair-play) | 0/26 |
 | Ora de fotbal | [0/12](#clasa-pregatitoare-ora-de-fotbal) | [0/12](#clasa-i-ora-de-fotbal) | [0/12](#clasa-a-ii-a-ora-de-fotbal) | [0/12](#clasa-a-iii-a-ora-de-fotbal) | [0/12](#clasa-a-iv-a-ora-de-fotbal) | 0/60 |
@@ -1898,6 +1902,39 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ## Opționale (oferta națională)
 
+### Clasa pregătitoare · Aventuri în lumea sunetelor
+
+0/14 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028](https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf)
+
+**Sunete din jurul nostru**
+
+- [ ] Sunetele din natură și glasurile animalelor <sub>`0-aventuri-lumea-sunetelor-sunetele-naturii`</sub>
+- [ ] Vocea fiecăruia sună altfel: timbrul vocal <sub>`0-aventuri-lumea-sunetelor-vocile-oamenilor`</sub>
+- [ ] Ghicește instrumentul după sunet <sub>`0-aventuri-lumea-sunetelor-glasul-instrumentelor`</sub>
+
+**Însușirile sunetelor**
+
+- [ ] Sunete sus, sunete jos: înălțimea <sub>`0-aventuri-lumea-sunetelor-sus-si-jos`</sub>
+- [ ] Sunete lungi și sunete scurte: ritmul <sub>`0-aventuri-lumea-sunetelor-lung-si-scurt`</sub>
+- [ ] Tare, încet sau mediu: intensitatea <sub>`0-aventuri-lumea-sunetelor-tare-incet`</sub>
+
+**Intonare vocală**
+
+- [ ] Cum cânt frumos: poziția corpului, respirația și vocea <sub>`0-aventuri-lumea-sunetelor-vocea-mea`</sub>
+- [ ] Jocul ecoului: repetăm ritmuri și melodii <sub>`0-aventuri-lumea-sunetelor-ecoul`</sub>
+
+**Cântare instrumentală**
+
+- [ ] Corpul meu e un instrument: palme, pași, degete <sub>`0-aventuri-lumea-sunetelor-percutia-corporala`</sub>
+- [ ] Acompaniem cântecul cu jucării muzicale <sub>`0-aventuri-lumea-sunetelor-jucarii-muzicale`</sub>
+- [ ] Două ritmuri deodată: cântăm în grup <sub>`0-aventuri-lumea-sunetelor-ritmuri-impreuna`</sub>
+
+**Cântece și expresivitate**
+
+- [ ] Cântece pentru copii: folclor, colinde, muzică din desene animate <sub>`0-aventuri-lumea-sunetelor-cantecele-copiilor`</sub>
+- [ ] Vesel, trist, duios sau de leagăn: caracterul cântecelor <sub>`0-aventuri-lumea-sunetelor-vesel-sau-trist`</sub>
+- [ ] Inventăm o poveste cu sunete <sub>`0-aventuri-lumea-sunetelor-povestea-sonora`</sub>
+
 ### Clasa pregătitoare · Educație nutrițională
 
 0/14 gata · 1 oră/săptămână · [Anexa nr. 6 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
@@ -2006,6 +2043,81 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [ ] Mâncarea, sportul și somnul <sub>`1-educatie-nutritionala-mancare-sport-somn`</sub>
 - [ ] Mâncarea pentru învățat <sub>`1-educatie-nutritionala-mancare-pentru-invatat`</sub>
+
+### Clasa I · Educație pentru prevenirea riscului rutier
+
+0/10 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+
+**Participant ca pieton la circulația rutieră**
+
+- [ ] Drumul public: stradă, șosea, carosabil, trotuar, intersecție <sub>`1-prevenirea-riscului-rutier-drumul-public`</sub>
+- [ ] Cine circulă pe stradă: pietoni, bicicliști, mașini, motociclete <sub>`1-prevenirea-riscului-rutier-participantii-la-trafic`</sub>
+- [ ] Indicatoare și marcaje pentru pietoni: ce ne spun <sub>`1-prevenirea-riscului-rutier-indicatoare-marcaje-pietoni`</sub>
+- [ ] Semaforul de la trecerea de pietoni (și ce faci dacă e defect) <sub>`1-prevenirea-riscului-rutier-semaforul-pietoni`</sub>
+- [ ] Pericole pe drumul spre școală <sub>`1-prevenirea-riscului-rutier-riscuri-pieton`</sub>
+
+**Reguli de circulație – norme de conduită ca pieton**
+
+- [ ] Pietonul merge pe trotuar <sub>`1-prevenirea-riscului-rutier-pe-trotuar`</sub>
+- [ ] Traversăm strada corect <sub>`1-prevenirea-riscului-rutier-traversarea-strazii`</sub>
+- [ ] Pietonul prevăzător: cum evit riscul pe stradă <sub>`1-prevenirea-riscului-rutier-conduita-preventiva`</sub>
+
+**Comportamente corecte/incorecte**
+
+- [ ] Respect și politețe pe stradă <sub>`1-prevenirea-riscului-rutier-politete-in-trafic`</sub>
+- [ ] Când strada nu e sigură: fără trecere, marcaje șterse, semafor stricat <sub>`1-prevenirea-riscului-rutier-locuri-nesigure`</sub>
+
+### Clasele I–II · Educație pentru sănătate
+
+0/21 gata · 1 oră/săptămână · [OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele I–a II-a”](https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf)
+
+**Noțiuni elementare de anatomie și fiziologie**
+
+- [ ] Corpul meu: părțile corpului și organele din interior <sub>`1-educatie-sanatate-corpul-uman`</sub>
+- [ ] Organele de simț: văd, aud, miros, gust, pipăi <sub>`1-educatie-sanatate-organele-de-simt`</sub>
+- [ ] Ce înseamnă să fii sănătos? Starea de sănătate și boala <sub>`1-educatie-sanatate-sanatos-bolnav`</sub>
+- [ ] Creștem și ne schimbăm: copilăria <sub>`1-educatie-sanatate-crestem`</sub>
+- [ ] Mă îngrijesc singur: deprinderi care îmi protejează sănătatea <sub>`1-educatie-sanatate-ma-ingrijesc-singur`</sub>
+
+**Igiena personală**
+
+- [ ] Dinți curați, dinți sănătoși: igiena gurii <sub>`1-educatie-sanatate-dintii`</sub>
+- [ ] Mâini, unghii și păr curate <sub>`1-educatie-sanatate-maini-unghii-par`</sub>
+- [ ] Corpul, hainele și încălțămintea curate <sub>`1-educatie-sanatate-corp-haine-incaltaminte`</sub>
+- [ ] Microbii și bolile mâinilor murdare <sub>`1-educatie-sanatate-boli-lipsa-igiena`</sub>
+- [ ] Gripa și răceala: cum ne ferim de viroze <sub>`1-educatie-sanatate-gripa-viroze`</sub>
+
+**Activitate și odihnă**
+
+- [ ] Programul meu zilnic: învățătură, joacă, mișcare și somn <sub>`1-educatie-sanatate-programul-zilei`</sub>
+
+**Sănătatea mediului**
+
+- [ ] Un mediu sănătos: curățenia în clasa și școala mea <sub>`1-educatie-sanatate-mediu-curat`</sub>
+
+**Sănătate mintală**
+
+- [ ] Cine sunt eu? Locul meu în colectiv <sub>`1-educatie-sanatate-eu-si-ceilalti`</sub>
+- [ ] Diferiți și totuși la fel: solidaritatea cu persoanele cu nevoi <sub>`1-educatie-sanatate-diferiti-la-fel`</sub>
+- [ ] Emoțiile mele: le recunosc și le controlez <sub>`1-educatie-sanatate-emotiile`</sub>
+
+**Sănătatea alimentației**
+
+- [ ] Alimente variate pentru un corp sănătos: vitamine și iod <sub>`1-educatie-sanatate-tipuri-alimente`</sub>
+- [ ] Termenul de valabilitate și păstrarea alimentelor <sub>`1-educatie-sanatate-termen-valabilitate`</sub>
+
+**Sănătatea reproducerii și a familiei**
+
+- [ ] Eu și familia mea: roluri în familie; fete și băieți <sub>`1-educatie-sanatate-familia`</sub>
+
+**Consumul și abuzul de substanțe toxice**
+
+- [ ] Substanțe care ne fac rău: le recunosc și le evit <sub>`1-educatie-sanatate-substante-daunatoare`</sub>
+
+**Accidente, violență, abuz fizic**
+
+- [ ] Cum previn accidentele acasă, la școală și pe stradă <sub>`1-educatie-sanatate-prevenirea-accidentelor`</sub>
+- [ ] Fără violență la școală: drepturile mele și ale colegilor <sub>`1-educatie-sanatate-agresivitate-drepturi`</sub>
 
 ### Clasa I · Ora de fotbal
 
@@ -2139,6 +2251,32 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [ ] Mâncarea pentru sport, pentru învățat și pentru somn <sub>`2-educatie-nutritionala-mancare-sport-invatat-somn`</sub>
 - [ ] La magazin și la piață: alegem alimente naturale <sub>`2-educatie-nutritionala-magazine-si-piete`</sub>
 
+### Clasa a II-a · Educație pentru prevenirea riscului rutier
+
+0/10 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+
+**Polițistul rutier**
+
+- [ ] Polițistul rutier: cum îl recunoaștem și cum ne ajută <sub>`2-prevenirea-riscului-rutier-politistul-rutier`</sub>
+- [ ] Semnalele polițistului rutier <sub>`2-prevenirea-riscului-rutier-semnalele-politistului`</sub>
+
+**Spații destinate circulației rutiere și spații de joacă**
+
+- [ ] Unde ne jucăm în siguranță <sub>`2-prevenirea-riscului-rutier-locuri-de-joaca`</sub>
+- [ ] De ce nu ne jucăm pe stradă <sub>`2-prevenirea-riscului-rutier-nu-ne-jucam-pe-strada`</sub>
+
+**Circulația cu bicicleta**
+
+- [ ] Indicatoare rutiere pentru bicicliști <sub>`2-prevenirea-riscului-rutier-indicatoare-biciclisti`</sub>
+- [ ] Pe bicicletă: reguli și pericole <sub>`2-prevenirea-riscului-rutier-reguli-bicicleta`</sub>
+- [ ] Biciclistul prevăzător <sub>`2-prevenirea-riscului-rutier-biciclistul-prevazator`</sub>
+
+**Deprinderi de comportament**
+
+- [ ] Cooperăm cu polițistul rutier <sub>`2-prevenirea-riscului-rutier-cooperarea-cu-politistul`</sub>
+- [ ] Când sunăm la 112 <sub>`2-prevenirea-riscului-rutier-numarul-112`</sub>
+- [ ] Toleranță și întrajutorare, nu agresivitate <sub>`2-prevenirea-riscului-rutier-toleranta-intrajutorare`</sub>
+
 ### Clasa a II-a · Ora de fotbal
 
 0/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
@@ -2257,6 +2395,115 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Cetățenie activă**
 
 - [ ] Rolul meu în clasă și în familie. Luăm decizii democratic <sub>`3-design-thinking-decizii-democratice`</sub>
+
+### Clasele III–IV · Educație audiovizuală
+
+0/15 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028](https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf)
+
+**Imaginea în audiovizual**
+
+- [ ] Ce este o imagine? Pictură, ilustrație, desen <sub>`3-educatie-audiovizuala-imaginea`</sub>
+- [ ] Fotografia: amintirile familiei și ale comunității <sub>`3-educatie-audiovizuala-fotografia`</sub>
+- [ ] Imaginea care se mișcă: de la jucării optice la camera de filmat <sub>`3-educatie-audiovizuala-imaginea-in-miscare`</sub>
+- [ ] Imagini care ne fac să simțim <sub>`3-educatie-audiovizuala-imagini-si-emotii`</sub>
+
+**Sunetul în audiovizual**
+
+- [ ] Sunetul: naturale sau construite, cum se produce și cum îl înregistrăm <sub>`3-educatie-audiovizuala-sunetul`</sub>
+- [ ] Sunete care ne fac să simțim <sub>`3-educatie-audiovizuala-sunete-si-emotii`</sub>
+
+**Povestea/narațiunea**
+
+- [ ] Povestea unui film: personaje, acțiune, loc și timp, mesaj <sub>`3-educatie-audiovizuala-povestea-filmului`</sub>
+
+**Elemente ale construcției audiovizuale**
+
+- [ ] Povestim fără cuvinte: gesturi, decor, lumină și culoare <sub>`3-educatie-audiovizuala-povestim-prin-imagini`</sub>
+- [ ] Imaginea și sunetul împreună: schimbăm coloana sonoră <sub>`3-educatie-audiovizuala-imagine-si-sunet`</sub>
+
+**Construcția audiovizuală artistică: persuasivă și informativă**
+
+- [ ] De la idee la film: scenariul și storyboard-ul <sub>`3-educatie-audiovizuala-scenariul`</sub>
+- [ ] Film inventat sau film despre realitate: ficțiune și documentar <sub>`3-educatie-audiovizuala-fictiune-documentar`</sub>
+- [ ] Reclame și clipuri: mesajul spus și mesajul ascuns <sub>`3-educatie-audiovizuala-reclame-mesaj-ascuns`</sub>
+
+**Rolul informării și dezinformării în lumea contemporană**
+
+- [ ] Adevărat sau fals? Imagini trucate și dezinformare <sub>`3-educatie-audiovizuala-dezinformarea`</sub>
+- [ ] Ecrane, rețele sociale și inteligența artificială <sub>`3-educatie-audiovizuala-noile-media-ia`</sub>
+- [ ] Ce simt când privesc: gestionarea emoțiilor în fața ecranului <sub>`3-educatie-audiovizuala-emotiile-spectatorului`</sub>
+
+### Clasa a III-a · Educație pentru prevenirea riscului rutier
+
+0/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+
+**Circulația cu mijloacele de transport în comun**
+
+- [ ] Mijloacele de transport în comun <sub>`3-prevenirea-riscului-rutier-mijloace-transport-comun`</sub>
+- [ ] Ce scrie pe ușile și în interiorul autobuzului <sub>`3-prevenirea-riscului-rutier-inscriptii-in-autobuz`</sub>
+- [ ] Pericole în autobuz, tramvai și metrou <sub>`3-prevenirea-riscului-rutier-riscuri-transport-comun`</sub>
+
+**Reguli de circulație – norme de conduită în circulația cu mijloacele de transport în comun**
+
+- [ ] În stație și la urcare <sub>`3-prevenirea-riscului-rutier-statia-si-urcarea`</sub>
+- [ ] În timpul călătoriei și la coborâre <sub>`3-prevenirea-riscului-rutier-calatoria-si-coborarea`</sub>
+- [ ] Călătorul prevăzător: autobuzul aglomerat <sub>`3-prevenirea-riscului-rutier-autobuz-aglomerat`</sub>
+
+**Fapte și comportamente**
+
+- [ ] Respect și politețe între călători <sub>`3-prevenirea-riscului-rutier-politete-calatori`</sub>
+- [ ] Așa DA, așa NU în mijloacele de transport în comun <sub>`3-prevenirea-riscului-rutier-asa-da-asa-nu`</sub>
+
+### Clasele III–IV · Educație pentru sănătate
+
+0/20 gata · 1 oră/săptămână · [OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele a III-a–a IV-a”](https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf)
+
+**Noțiuni elementare de anatomie și fiziologie**
+
+- [ ] Organele lucrează împreună: organismul, un tot unitar <sub>`3-educatie-sanatate-organele-in-corp`</sub>
+
+**Igienă personală**
+
+- [ ] Vaccinările și de ce sunt importante <sub>`3-educatie-sanatate-vaccinarile`</sub>
+- [ ] Igiena personală ne apără de bolile care se iau <sub>`3-educatie-sanatate-igiena-boli-transmisibile`</sub>
+- [ ] Paraziții și bolile transmise de animale <sub>`3-educatie-sanatate-paraziti-boli-animale`</sub>
+- [ ] La stomatolog: controlul periodic al dinților <sub>`3-educatie-sanatate-la-stomatolog`</sub>
+
+**Activitate și odihnă**
+
+- [ ] Sportul ne ajută să creștem armonios; refacerea după efort <sub>`3-educatie-sanatate-sport-si-refacere`</sub>
+- [ ] Efort fizic, efort intelectual și cum alungăm oboseala <sub>`3-educatie-sanatate-oboseala`</sub>
+
+**Sănătatea mediului**
+
+- [ ] Poluarea aerului: ce este, cine o produce și cum ne afectează <sub>`3-educatie-sanatate-poluarea-aerului`</sub>
+- [ ] Pentru o planetă sănătoasă: deșeurile pot deveni obiecte noi <sub>`3-educatie-sanatate-planeta-deseuri`</sub>
+
+**Sănătate mintală**
+
+- [ ] Pot și vreau! Calitățile mele, recompense și satisfacție <sub>`3-educatie-sanatate-pot-si-vreau`</sub>
+- [ ] Poreclele și etichetele dor <sub>`3-educatie-sanatate-porecle`</sub>
+- [ ] Când mi-e teamă: de învățător, de părinți, de note <sub>`3-educatie-sanatate-teama`</sub>
+
+**Sănătatea alimentației**
+
+- [ ] Alimente de origine vegetală și animală <sub>`3-educatie-sanatate-alimente-vegetale-animale`</sub>
+- [ ] Nu doar un fel de mâncare: alimentația unilaterală și excesul de dulciuri <sub>`3-educatie-sanatate-alimentatie-unilaterala-dulciuri`</sub>
+
+**Sănătatea reproducerii și a familiei**
+
+- [ ] Fete și băieți: cum ne vedem unii pe alții <sub>`3-educatie-sanatate-fete-si-baieti`</sub>
+- [ ] Corpul se schimbă: pubertatea. Cum am apărut eu pe lume? (clasa a IV-a) <sub>`3-educatie-sanatate-pubertatea`</sub>
+
+**Consumul și abuzul de substanțe toxice**
+
+- [ ] Medicamentele: folosire și abuz <sub>`3-educatie-sanatate-medicamente`</sub>
+- [ ] Cum spun NU când sunt îndemnat să consum <sub>`3-educatie-sanatate-spun-nu`</sub>
+
+**Accidente, violență, abuz, valori umanitare**
+
+- [ ] Jocul: între dinamism și agresivitate; cum răspund agresivității <sub>`3-educatie-sanatate-joc-si-agresivitate`</sub>
+- [ ] Abuzul adulților asupra copiilor: îl recunosc și cer ajutor <sub>`3-educatie-sanatate-abuzul-adultilor`</sub>
 
 ### Clasa a III-a · Educație prin minibaschet
 
@@ -2462,6 +2709,31 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Cetățenie activă**
 
 - [ ] Rolul meu în comunitate: decizii democratice și participare activă <sub>`4-design-thinking-cetatenie-activa`</sub>
+
+### Clasa a IV-a · Educație pentru prevenirea riscului rutier
+
+0/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+
+**Circulația în condiții speciale (vizibilitate redusă, pe timp de noapte)**
+
+- [ ] Pe ceață, noaptea, pe vânt și ploaie: riscuri pe drum <sub>`4-prevenirea-riscului-rutier-conditii-speciale`</sub>
+- [ ] Să fim văzuți: accesorii reflectorizante pentru pieton și bicicletă <sub>`4-prevenirea-riscului-rutier-sa-fim-vazuti`</sub>
+- [ ] Drumul spre școală pe vreme rea: reguli <sub>`4-prevenirea-riscului-rutier-reguli-vreme-rea`</sub>
+
+**Circulația în grup**
+
+- [ ] Mergem în grup: în coloană pe trotuar și la traversare <sub>`4-prevenirea-riscului-rutier-circulatia-in-grup`</sub>
+- [ ] Excursia clasei: riscuri și reguli de siguranță în grup <sub>`4-prevenirea-riscului-rutier-riscuri-in-grup`</sub>
+
+**Accidentul – eveniment rutier posibil**
+
+- [ ] De ce se produc accidentele: urmările nerespectării regulilor <sub>`4-prevenirea-riscului-rutier-accidentul`</sub>
+- [ ] Ce fac dacă văd un accident <sub>`4-prevenirea-riscului-rutier-ce-fac-la-accident`</sub>
+
+**Fapte și comportamente**
+
+- [ ] Patrulele școlare de circulație: și eu pot contribui <sub>`4-prevenirea-riscului-rutier-patrulele-scolare`</sub>
+- [ ] Atitudine preventivă: participanți responsabili la trafic <sub>`4-prevenirea-riscului-rutier-atitudine-preventiva`</sub>
 
 ### Clasa a IV-a · Educație prin minibaschet
 

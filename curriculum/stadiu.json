@@ -8014,6 +8014,139 @@
    "lucru": 0
   },
   {
+   "clasa": 0,
+   "clase": null,
+   "materie": "aventuri-lumea-sunetelor",
+   "disciplina": "Aventuri în lumea sunetelor",
+   "tip": "opțional",
+   "ore": 1,
+   "sursa": {
+    "act": "Anexa nr. 1 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028",
+    "fisier": "Monitorul-Oficial-Partea-I-nr.-998Bis.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf"
+   },
+   "fisier": "optionale/0-aventuri-lumea-sunetelor.json",
+   "unitati": [
+    {
+     "titlu": "Sunete din jurul nostru",
+     "domeniu": "Elemente de limbaj muzical",
+     "lectii": [
+      {
+       "id": "0-aventuri-lumea-sunetelor-sunetele-naturii",
+       "titlu": "Sunetele din natură și glasurile animalelor",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "0-aventuri-lumea-sunetelor-vocile-oamenilor",
+       "titlu": "Vocea fiecăruia sună altfel: timbrul vocal",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "0-aventuri-lumea-sunetelor-glasul-instrumentelor",
+       "titlu": "Ghicește instrumentul după sunet",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Însușirile sunetelor",
+     "domeniu": "Elemente de limbaj muzical",
+     "lectii": [
+      {
+       "id": "0-aventuri-lumea-sunetelor-sus-si-jos",
+       "titlu": "Sunete sus, sunete jos: înălțimea",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "0-aventuri-lumea-sunetelor-lung-si-scurt",
+       "titlu": "Sunete lungi și sunete scurte: ritmul",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "0-aventuri-lumea-sunetelor-tare-incet",
+       "titlu": "Tare, încet sau mediu: intensitatea",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Intonare vocală",
+     "domeniu": "Intonare vocală",
+     "lectii": [
+      {
+       "id": "0-aventuri-lumea-sunetelor-vocea-mea",
+       "titlu": "Cum cânt frumos: poziția corpului, respirația și vocea",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "0-aventuri-lumea-sunetelor-ecoul",
+       "titlu": "Jocul ecoului: repetăm ritmuri și melodii",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Cântare instrumentală",
+     "domeniu": "Cântare instrumentală",
+     "lectii": [
+      {
+       "id": "0-aventuri-lumea-sunetelor-percutia-corporala",
+       "titlu": "Corpul meu e un instrument: palme, pași, degete",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "0-aventuri-lumea-sunetelor-jucarii-muzicale",
+       "titlu": "Acompaniem cântecul cu jucării muzicale",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "0-aventuri-lumea-sunetelor-ritmuri-impreuna",
+       "titlu": "Două ritmuri deodată: cântăm în grup",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Cântece și expresivitate",
+     "domeniu": "Elemente de limbaj muzical",
+     "lectii": [
+      {
+       "id": "0-aventuri-lumea-sunetelor-cantecele-copiilor",
+       "titlu": "Cântece pentru copii: folclor, colinde, muzică din desene animate",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "0-aventuri-lumea-sunetelor-vesel-sau-trist",
+       "titlu": "Vesel, trist, duios sau de leagăn: caracterul cântecelor",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "0-aventuri-lumea-sunetelor-povestea-sonora",
+       "titlu": "Inventăm o poveste cu sunete",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    }
+   ],
+   "total": 14,
+   "gata": 0,
+   "lucru": 0
+  },
+  {
    "clasa": 2,
    "clase": null,
    "materie": "comunicare-relationala",
@@ -8737,6 +8870,154 @@
    "lucru": 0
   },
   {
+   "clasa": 3,
+   "clase": [
+    3,
+    4
+   ],
+   "materie": "educatie-audiovizuala",
+   "disciplina": "Educație audiovizuală",
+   "tip": "opțional",
+   "ore": 1,
+   "sursa": {
+    "act": "Anexa nr. 2 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028",
+    "fisier": "Monitorul-Oficial-Partea-I-nr.-998Bis.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf"
+   },
+   "fisier": "optionale/3-educatie-audiovizuala.json",
+   "unitati": [
+    {
+     "titlu": "Imaginea în audiovizual",
+     "domeniu": "Imaginea în audiovizual",
+     "lectii": [
+      {
+       "id": "3-educatie-audiovizuala-imaginea",
+       "titlu": "Ce este o imagine? Pictură, ilustrație, desen",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-audiovizuala-fotografia",
+       "titlu": "Fotografia: amintirile familiei și ale comunității",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-audiovizuala-imaginea-in-miscare",
+       "titlu": "Imaginea care se mișcă: de la jucării optice la camera de filmat",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-audiovizuala-imagini-si-emotii",
+       "titlu": "Imagini care ne fac să simțim",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Sunetul în audiovizual",
+     "domeniu": "Sunetul în audiovizual",
+     "lectii": [
+      {
+       "id": "3-educatie-audiovizuala-sunetul",
+       "titlu": "Sunetul: naturale sau construite, cum se produce și cum îl înregistrăm",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-audiovizuala-sunete-si-emotii",
+       "titlu": "Sunete care ne fac să simțim",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Povestea/narațiunea",
+     "domeniu": "Povestea/narațiunea",
+     "lectii": [
+      {
+       "id": "3-educatie-audiovizuala-povestea-filmului",
+       "titlu": "Povestea unui film: personaje, acțiune, loc și timp, mesaj",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Elemente ale construcției audiovizuale",
+     "domeniu": "Elemente ale construcției audiovizuale",
+     "lectii": [
+      {
+       "id": "3-educatie-audiovizuala-povestim-prin-imagini",
+       "titlu": "Povestim fără cuvinte: gesturi, decor, lumină și culoare",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-audiovizuala-imagine-si-sunet",
+       "titlu": "Imaginea și sunetul împreună: schimbăm coloana sonoră",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Construcția audiovizuală artistică: persuasivă și informativă",
+     "domeniu": "Construcția audiovizuală artistică: persuasivă și informativă",
+     "lectii": [
+      {
+       "id": "3-educatie-audiovizuala-scenariul",
+       "titlu": "De la idee la film: scenariul și storyboard-ul",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-audiovizuala-fictiune-documentar",
+       "titlu": "Film inventat sau film despre realitate: ficțiune și documentar",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-audiovizuala-reclame-mesaj-ascuns",
+       "titlu": "Reclame și clipuri: mesajul spus și mesajul ascuns",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Rolul informării și dezinformării în lumea contemporană",
+     "domeniu": "Rolul informării și dezinformării în lumea contemporană",
+     "lectii": [
+      {
+       "id": "3-educatie-audiovizuala-dezinformarea",
+       "titlu": "Adevărat sau fals? Imagini trucate și dezinformare",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-audiovizuala-noile-media-ia",
+       "titlu": "Ecrane, rețele sociale și inteligența artificială",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-audiovizuala-emotiile-spectatorului",
+       "titlu": "Ce simt când privesc: gestionarea emoțiilor în fața ecranului",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    }
+   ],
+   "total": 15,
+   "gata": 0,
+   "lucru": 0
+  },
+  {
    "clasa": 0,
    "clase": null,
    "materie": "educatie-nutritionala",
@@ -9168,6 +9449,786 @@
     }
    ],
    "total": 14,
+   "gata": 0,
+   "lucru": 0
+  },
+  {
+   "clasa": 1,
+   "clase": null,
+   "materie": "prevenirea-riscului-rutier",
+   "disciplina": "Educație pentru prevenirea riscului rutier",
+   "tip": "opțional",
+   "ore": 1,
+   "sursa": {
+    "act": "Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)",
+    "fisier": "educatie-prevenire-risc-rutier-OMECS3542-2015.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf"
+   },
+   "fisier": "optionale/1-prevenirea-riscului-rutier.json",
+   "unitati": [
+    {
+     "titlu": "Participant ca pieton la circulația rutieră",
+     "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+     "lectii": [
+      {
+       "id": "1-prevenirea-riscului-rutier-drumul-public",
+       "titlu": "Drumul public: stradă, șosea, carosabil, trotuar, intersecție",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-prevenirea-riscului-rutier-participantii-la-trafic",
+       "titlu": "Cine circulă pe stradă: pietoni, bicicliști, mașini, motociclete",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-prevenirea-riscului-rutier-indicatoare-marcaje-pietoni",
+       "titlu": "Indicatoare și marcaje pentru pietoni: ce ne spun",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-prevenirea-riscului-rutier-semaforul-pietoni",
+       "titlu": "Semaforul de la trecerea de pietoni (și ce faci dacă e defect)",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-prevenirea-riscului-rutier-riscuri-pieton",
+       "titlu": "Pericole pe drumul spre școală",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Reguli de circulație – norme de conduită ca pieton",
+     "domeniu": "Reguli de circulație – norme de conduită",
+     "lectii": [
+      {
+       "id": "1-prevenirea-riscului-rutier-pe-trotuar",
+       "titlu": "Pietonul merge pe trotuar",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-prevenirea-riscului-rutier-traversarea-strazii",
+       "titlu": "Traversăm strada corect",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-prevenirea-riscului-rutier-conduita-preventiva",
+       "titlu": "Pietonul prevăzător: cum evit riscul pe stradă",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Comportamente corecte/incorecte",
+     "domeniu": "Fapte și comportamente în circulația pe drumurile publice",
+     "lectii": [
+      {
+       "id": "1-prevenirea-riscului-rutier-politete-in-trafic",
+       "titlu": "Respect și politețe pe stradă",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-prevenirea-riscului-rutier-locuri-nesigure",
+       "titlu": "Când strada nu e sigură: fără trecere, marcaje șterse, semafor stricat",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    }
+   ],
+   "total": 10,
+   "gata": 0,
+   "lucru": 0
+  },
+  {
+   "clasa": 2,
+   "clase": null,
+   "materie": "prevenirea-riscului-rutier",
+   "disciplina": "Educație pentru prevenirea riscului rutier",
+   "tip": "opțional",
+   "ore": 1,
+   "sursa": {
+    "act": "Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)",
+    "fisier": "educatie-prevenire-risc-rutier-OMECS3542-2015.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf"
+   },
+   "fisier": "optionale/2-prevenirea-riscului-rutier.json",
+   "unitati": [
+    {
+     "titlu": "Polițistul rutier",
+     "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+     "lectii": [
+      {
+       "id": "2-prevenirea-riscului-rutier-politistul-rutier",
+       "titlu": "Polițistul rutier: cum îl recunoaștem și cum ne ajută",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "2-prevenirea-riscului-rutier-semnalele-politistului",
+       "titlu": "Semnalele polițistului rutier",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Spații destinate circulației rutiere și spații de joacă",
+     "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+     "lectii": [
+      {
+       "id": "2-prevenirea-riscului-rutier-locuri-de-joaca",
+       "titlu": "Unde ne jucăm în siguranță",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "2-prevenirea-riscului-rutier-nu-ne-jucam-pe-strada",
+       "titlu": "De ce nu ne jucăm pe stradă",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Circulația cu bicicleta",
+     "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+     "lectii": [
+      {
+       "id": "2-prevenirea-riscului-rutier-indicatoare-biciclisti",
+       "titlu": "Indicatoare rutiere pentru bicicliști",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "2-prevenirea-riscului-rutier-reguli-bicicleta",
+       "titlu": "Pe bicicletă: reguli și pericole",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "2-prevenirea-riscului-rutier-biciclistul-prevazator",
+       "titlu": "Biciclistul prevăzător",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Deprinderi de comportament",
+     "domeniu": "Fapte și comportamente în circulația pe drumurile publice",
+     "lectii": [
+      {
+       "id": "2-prevenirea-riscului-rutier-cooperarea-cu-politistul",
+       "titlu": "Cooperăm cu polițistul rutier",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "2-prevenirea-riscului-rutier-numarul-112",
+       "titlu": "Când sunăm la 112",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "2-prevenirea-riscului-rutier-toleranta-intrajutorare",
+       "titlu": "Toleranță și întrajutorare, nu agresivitate",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    }
+   ],
+   "total": 10,
+   "gata": 0,
+   "lucru": 0
+  },
+  {
+   "clasa": 3,
+   "clase": null,
+   "materie": "prevenirea-riscului-rutier",
+   "disciplina": "Educație pentru prevenirea riscului rutier",
+   "tip": "opțional",
+   "ore": 1,
+   "sursa": {
+    "act": "Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)",
+    "fisier": "educatie-prevenire-risc-rutier-OMECS3542-2015.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf"
+   },
+   "fisier": "optionale/3-prevenirea-riscului-rutier.json",
+   "unitati": [
+    {
+     "titlu": "Circulația cu mijloacele de transport în comun",
+     "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+     "lectii": [
+      {
+       "id": "3-prevenirea-riscului-rutier-mijloace-transport-comun",
+       "titlu": "Mijloacele de transport în comun",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-prevenirea-riscului-rutier-inscriptii-in-autobuz",
+       "titlu": "Ce scrie pe ușile și în interiorul autobuzului",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-prevenirea-riscului-rutier-riscuri-transport-comun",
+       "titlu": "Pericole în autobuz, tramvai și metrou",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Reguli de circulație – norme de conduită în circulația cu mijloacele de transport în comun",
+     "domeniu": "Reguli de circulație – norme de conduită",
+     "lectii": [
+      {
+       "id": "3-prevenirea-riscului-rutier-statia-si-urcarea",
+       "titlu": "În stație și la urcare",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-prevenirea-riscului-rutier-calatoria-si-coborarea",
+       "titlu": "În timpul călătoriei și la coborâre",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-prevenirea-riscului-rutier-autobuz-aglomerat",
+       "titlu": "Călătorul prevăzător: autobuzul aglomerat",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Fapte și comportamente",
+     "domeniu": "Fapte și comportamente în circulația pe drumurile publice",
+     "lectii": [
+      {
+       "id": "3-prevenirea-riscului-rutier-politete-calatori",
+       "titlu": "Respect și politețe între călători",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-prevenirea-riscului-rutier-asa-da-asa-nu",
+       "titlu": "Așa DA, așa NU în mijloacele de transport în comun",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    }
+   ],
+   "total": 8,
+   "gata": 0,
+   "lucru": 0
+  },
+  {
+   "clasa": 4,
+   "clase": null,
+   "materie": "prevenirea-riscului-rutier",
+   "disciplina": "Educație pentru prevenirea riscului rutier",
+   "tip": "opțional",
+   "ore": 1,
+   "sursa": {
+    "act": "Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)",
+    "fisier": "educatie-prevenire-risc-rutier-OMECS3542-2015.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf"
+   },
+   "fisier": "optionale/4-prevenirea-riscului-rutier.json",
+   "unitati": [
+    {
+     "titlu": "Circulația în condiții speciale (vizibilitate redusă, pe timp de noapte)",
+     "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+     "lectii": [
+      {
+       "id": "4-prevenirea-riscului-rutier-conditii-speciale",
+       "titlu": "Pe ceață, noaptea, pe vânt și ploaie: riscuri pe drum",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "4-prevenirea-riscului-rutier-sa-fim-vazuti",
+       "titlu": "Să fim văzuți: accesorii reflectorizante pentru pieton și bicicletă",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "4-prevenirea-riscului-rutier-reguli-vreme-rea",
+       "titlu": "Drumul spre școală pe vreme rea: reguli",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Circulația în grup",
+     "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+     "lectii": [
+      {
+       "id": "4-prevenirea-riscului-rutier-circulatia-in-grup",
+       "titlu": "Mergem în grup: în coloană pe trotuar și la traversare",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "4-prevenirea-riscului-rutier-riscuri-in-grup",
+       "titlu": "Excursia clasei: riscuri și reguli de siguranță în grup",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Accidentul – eveniment rutier posibil",
+     "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+     "lectii": [
+      {
+       "id": "4-prevenirea-riscului-rutier-accidentul",
+       "titlu": "De ce se produc accidentele: urmările nerespectării regulilor",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "4-prevenirea-riscului-rutier-ce-fac-la-accident",
+       "titlu": "Ce fac dacă văd un accident",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Fapte și comportamente",
+     "domeniu": "Fapte și comportamente în circulația pe drumurile publice",
+     "lectii": [
+      {
+       "id": "4-prevenirea-riscului-rutier-patrulele-scolare",
+       "titlu": "Patrulele școlare de circulație: și eu pot contribui",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "4-prevenirea-riscului-rutier-atitudine-preventiva",
+       "titlu": "Atitudine preventivă: participanți responsabili la trafic",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    }
+   ],
+   "total": 9,
+   "gata": 0,
+   "lucru": 0
+  },
+  {
+   "clasa": 1,
+   "clase": [
+    1,
+    2
+   ],
+   "materie": "educatie-sanatate",
+   "disciplina": "Educație pentru sănătate",
+   "tip": "opțional",
+   "ore": 1,
+   "sursa": {
+    "act": "OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele I–a II-a”",
+    "fisier": "Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf"
+   },
+   "fisier": "optionale/1-educatie-sanatate.json",
+   "unitati": [
+    {
+     "titlu": "Noțiuni elementare de anatomie și fiziologie",
+     "domeniu": "1. Noțiuni elementare de anatomie și fiziologie",
+     "lectii": [
+      {
+       "id": "1-educatie-sanatate-corpul-uman",
+       "titlu": "Corpul meu: părțile corpului și organele din interior",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-organele-de-simt",
+       "titlu": "Organele de simț: văd, aud, miros, gust, pipăi",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-sanatos-bolnav",
+       "titlu": "Ce înseamnă să fii sănătos? Starea de sănătate și boala",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-crestem",
+       "titlu": "Creștem și ne schimbăm: copilăria",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-ma-ingrijesc-singur",
+       "titlu": "Mă îngrijesc singur: deprinderi care îmi protejează sănătatea",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Igiena personală",
+     "domeniu": "2. Igiena personală",
+     "lectii": [
+      {
+       "id": "1-educatie-sanatate-dintii",
+       "titlu": "Dinți curați, dinți sănătoși: igiena gurii",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-maini-unghii-par",
+       "titlu": "Mâini, unghii și păr curate",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-corp-haine-incaltaminte",
+       "titlu": "Corpul, hainele și încălțămintea curate",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-boli-lipsa-igiena",
+       "titlu": "Microbii și bolile mâinilor murdare",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-gripa-viroze",
+       "titlu": "Gripa și răceala: cum ne ferim de viroze",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Activitate și odihnă",
+     "domeniu": "3. Activitate și odihnă",
+     "lectii": [
+      {
+       "id": "1-educatie-sanatate-programul-zilei",
+       "titlu": "Programul meu zilnic: învățătură, joacă, mișcare și somn",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Sănătatea mediului",
+     "domeniu": "4. Sănătatea mediului",
+     "lectii": [
+      {
+       "id": "1-educatie-sanatate-mediu-curat",
+       "titlu": "Un mediu sănătos: curățenia în clasa și școala mea",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Sănătate mintală",
+     "domeniu": "5. Sănătate mintală",
+     "lectii": [
+      {
+       "id": "1-educatie-sanatate-eu-si-ceilalti",
+       "titlu": "Cine sunt eu? Locul meu în colectiv",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-diferiti-la-fel",
+       "titlu": "Diferiți și totuși la fel: solidaritatea cu persoanele cu nevoi",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-emotiile",
+       "titlu": "Emoțiile mele: le recunosc și le controlez",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Sănătatea alimentației",
+     "domeniu": "6. Sănătatea alimentației",
+     "lectii": [
+      {
+       "id": "1-educatie-sanatate-tipuri-alimente",
+       "titlu": "Alimente variate pentru un corp sănătos: vitamine și iod",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-termen-valabilitate",
+       "titlu": "Termenul de valabilitate și păstrarea alimentelor",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Sănătatea reproducerii și a familiei",
+     "domeniu": "7. Sănătatea reproducerii și a familiei",
+     "lectii": [
+      {
+       "id": "1-educatie-sanatate-familia",
+       "titlu": "Eu și familia mea: roluri în familie; fete și băieți",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Consumul și abuzul de substanțe toxice",
+     "domeniu": "8. Consumul și abuzul de substanțe toxice",
+     "lectii": [
+      {
+       "id": "1-educatie-sanatate-substante-daunatoare",
+       "titlu": "Substanțe care ne fac rău: le recunosc și le evit",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Accidente, violență, abuz fizic",
+     "domeniu": "9. Accidente, violență, abuz fizic",
+     "lectii": [
+      {
+       "id": "1-educatie-sanatate-prevenirea-accidentelor",
+       "titlu": "Cum previn accidentele acasă, la școală și pe stradă",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "1-educatie-sanatate-agresivitate-drepturi",
+       "titlu": "Fără violență la școală: drepturile mele și ale colegilor",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    }
+   ],
+   "total": 21,
+   "gata": 0,
+   "lucru": 0
+  },
+  {
+   "clasa": 3,
+   "clase": [
+    3,
+    4
+   ],
+   "materie": "educatie-sanatate",
+   "disciplina": "Educație pentru sănătate",
+   "tip": "opțional",
+   "ore": 1,
+   "sursa": {
+    "act": "OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele a III-a–a IV-a”",
+    "fisier": "Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf"
+   },
+   "fisier": "optionale/3-educatie-sanatate.json",
+   "unitati": [
+    {
+     "titlu": "Noțiuni elementare de anatomie și fiziologie",
+     "domeniu": "1. Noțiuni elementare de anatomie și fiziologie",
+     "lectii": [
+      {
+       "id": "3-educatie-sanatate-organele-in-corp",
+       "titlu": "Organele lucrează împreună: organismul, un tot unitar",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Igienă personală",
+     "domeniu": "2. Igienă personală",
+     "lectii": [
+      {
+       "id": "3-educatie-sanatate-vaccinarile",
+       "titlu": "Vaccinările și de ce sunt importante",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-igiena-boli-transmisibile",
+       "titlu": "Igiena personală ne apără de bolile care se iau",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-paraziti-boli-animale",
+       "titlu": "Paraziții și bolile transmise de animale",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-la-stomatolog",
+       "titlu": "La stomatolog: controlul periodic al dinților",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Activitate și odihnă",
+     "domeniu": "3. Activitate și odihnă",
+     "lectii": [
+      {
+       "id": "3-educatie-sanatate-sport-si-refacere",
+       "titlu": "Sportul ne ajută să creștem armonios; refacerea după efort",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-oboseala",
+       "titlu": "Efort fizic, efort intelectual și cum alungăm oboseala",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Sănătatea mediului",
+     "domeniu": "4. Sănătatea mediului",
+     "lectii": [
+      {
+       "id": "3-educatie-sanatate-poluarea-aerului",
+       "titlu": "Poluarea aerului: ce este, cine o produce și cum ne afectează",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-planeta-deseuri",
+       "titlu": "Pentru o planetă sănătoasă: deșeurile pot deveni obiecte noi",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Sănătate mintală",
+     "domeniu": "5. Sănătate mintală",
+     "lectii": [
+      {
+       "id": "3-educatie-sanatate-pot-si-vreau",
+       "titlu": "Pot și vreau! Calitățile mele, recompense și satisfacție",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-porecle",
+       "titlu": "Poreclele și etichetele dor",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-teama",
+       "titlu": "Când mi-e teamă: de învățător, de părinți, de note",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Sănătatea alimentației",
+     "domeniu": "6. Sănătatea alimentației",
+     "lectii": [
+      {
+       "id": "3-educatie-sanatate-alimente-vegetale-animale",
+       "titlu": "Alimente de origine vegetală și animală",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-alimentatie-unilaterala-dulciuri",
+       "titlu": "Nu doar un fel de mâncare: alimentația unilaterală și excesul de dulciuri",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Sănătatea reproducerii și a familiei",
+     "domeniu": "7. Sănătatea reproducerii și a familiei",
+     "lectii": [
+      {
+       "id": "3-educatie-sanatate-fete-si-baieti",
+       "titlu": "Fete și băieți: cum ne vedem unii pe alții",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-pubertatea",
+       "titlu": "Corpul se schimbă: pubertatea. Cum am apărut eu pe lume? (clasa a IV-a)",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Consumul și abuzul de substanțe toxice",
+     "domeniu": "8. Consumul și abuzul de substanțe toxice",
+     "lectii": [
+      {
+       "id": "3-educatie-sanatate-medicamente",
+       "titlu": "Medicamentele: folosire și abuz",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-spun-nu",
+       "titlu": "Cum spun NU când sunt îndemnat să consum",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    },
+    {
+     "titlu": "Accidente, violență, abuz, valori umanitare",
+     "domeniu": "9. Accidente, violență, abuz, valori umanitare",
+     "lectii": [
+      {
+       "id": "3-educatie-sanatate-joc-si-agresivitate",
+       "titlu": "Jocul: între dinamism și agresivitate; cum răspund agresivității",
+       "stare": "de-facut",
+       "animate": []
+      },
+      {
+       "id": "3-educatie-sanatate-abuzul-adultilor",
+       "titlu": "Abuzul adulților asupra copiilor: îl recunosc și cer ajutor",
+       "stare": "de-facut",
+       "animate": []
+      }
+     ]
+    }
+   ],
+   "total": 20,
    "gata": 0,
    "lucru": 0
   },
