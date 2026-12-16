@@ -142,8 +142,9 @@ async function porneste() {
   // întoarcerea din lecția animată: direct la copil
   const inapoi = EU.copii.find((c) => String(c.id) === new URLSearchParams(location.search).get('copil'));
   if (inapoi) {
+    const lectiaDupa = new URLSearchParams(location.search).get('lectie');
     history.replaceState(null, '', '/familie');
-    return acasa(inapoi);
+    return acasa(inapoi, null, lectiaDupa);
   }
   return cineInvata();
 }
@@ -2038,13 +2039,21 @@ async function garderoba(c, slot = 'cap') {
   deseneaza();
 }
 
-async function acasa(c, mesaj) {
+async function acasa(c, mesaj, deschideLectia = null) {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
   let d;
   try {
     d = await drumul(c);
   } catch (e) {
     return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: cineInvata }, '← Înapoi'))));
+  }
+  // venim din lecția animată: direct la exercițiile lecției
+  if (deschideLectia && d.ramas !== 0) {
+    for (const m of d.materii)
+      for (const u of m.unitati) {
+        const l = u.lectii.find((x) => x.id === deschideLectia);
+        if (l && !l.blocata) return (materieAleasa[c.id] = m.subject), lectie(c, l, m);
+      }
   }
   if (d.offline) mesaj = h('div', {}, h('div', { class: 'f-ok galben' }, '📴 Fără internet acum. Poți face lecțiile deja deschise; rezultatele se trimit singure când revine conexiunea.'), mesaj || null);
   c.level = d.elev.level;
@@ -2071,6 +2080,7 @@ async function acasa(c, mesaj) {
       drum: true,
       materie: materieAleasa[c.id],
       onLectie: (l, m) => ((materieAleasa[c.id] = m.subject), lectie(c, l, m)),
+      onAnimata: (l, m) => ((materieAleasa[c.id] = m.subject), location.assign(`/lectie-animata.html?l=${l.animata.id}&copil=${c.id}&apoi=${encodeURIComponent(l.id)}`)),
       onSari: (m, ui, u) => ((materieAleasa[c.id] = m.subject), sari(c, m, ui, u)),
     })),
   );

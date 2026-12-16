@@ -36,5 +36,7 @@ const NUME_MATERII = {
 /** Lecția cu acest id (după incarca()), sau null. */
 const lectie = (id) => HARTA.get(id) || null;
 const materie = (k) => NUME_MATERII[k] || k;
+/** Lecția animată pentru o lecție din catalog (drumul din aplicația familiei), dacă există. */
+const dupaCatalog = (catalogId) => [...HARTA.values()].find((l) => l.catalog === catalogId) || null;
 
-module.exports = { incarca, lectie, materie };
+module.exports = { incarca, lectie, materie, dupaCatalog };
