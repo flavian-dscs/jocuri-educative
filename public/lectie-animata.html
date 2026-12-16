@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecție animată · Adunarea cu trecere peste 10</title>
+<link rel="icon" href="/img/icon-192.png">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #1d2433; font-family: "Nunito", "Segoe UI", Arial, sans-serif; overflow: hidden; }
+  button { font: inherit; cursor: pointer; }
+  #cadru { position: fixed; inset: 0; display: grid; place-items: center; }
+  /* scena are mereu 1600 × 900 și se micșorează cât e ecranul */
+  .scena { position: relative; width: 1600px; height: 900px; transform-origin: center; overflow: hidden; border-radius: 18px; user-select: none; }
+  .fundal { position: absolute; inset: 0; }
+  /* tabla */
+  .tabla { position: absolute; left: 470px; top: 90px; width: 660px; height: 440px; border-radius: 14px; background: radial-gradient(ellipse at 40% 30%, #3f7a57, #2c5a40 70%); border: 18px solid #a0703f; box-shadow: inset 0 0 40px rgba(0,0,0,.35), 0 10px 0 #7a5230, 0 18px 30px rgba(0,0,0,.25); }
+  .tabla::after { content: ''; position: absolute; left: 30%; right: 30%; bottom: -26px; height: 8px; background: #8b5e34; border-radius: 4px; }
+  .celula { position: absolute; width: 80px; height: 80px; border: 3px dashed rgba(255,255,255,.55); border-radius: 10px; transition: background .4s; }
+  .celula.pulseaza { animation: pulseaza 1s infinite; }
+  @keyframes pulseaza { 50% { background: rgba(255, 235, 120, .45); border-color: #ffe97a; } }
+  .cadru-10 { position: absolute; left: 34px; top: 30px; width: 434px; height: 182px; border: 4px solid rgba(255,255,255,.85); border-radius: 14px; opacity: 0; transition: opacity .6s; }
+  .cadru-10.vizibil { opacity: 1; }
+  .cadru-10 b { position: absolute; right: -2px; top: -34px; color: #fff; font: 700 22px "Segoe Print", "Comic Sans MS", cursive; opacity: .85; }
+  .mar { position: absolute; width: 70px; height: 70px; transition: left .9s cubic-bezier(.5,1.6,.5,1), top .9s cubic-bezier(.5,1.6,.5,1), transform .5s, opacity .5s; opacity: 0; transform: scale(.2); pointer-events: none; }
+  .mar.vizibil { opacity: 1; transform: scale(1); }
+  .mar.pulseaza { animation: tresare .8s infinite; }
+  @keyframes tresare { 50% { transform: scale(1.18) rotate(-6deg); } }
+  .creta { position: absolute; left: 34px; right: 20px; top: 232px; color: #fff; font: 700 44px "Segoe Print", "Comic Sans MS", cursive; text-shadow: 0 0 2px rgba(255,255,255,.6); }
+  .creta div { height: 58px; white-space: nowrap; }
+  .creta div.nou { animation: scrie .9s steps(18) both; overflow: hidden; }
+  @keyframes scrie { from { width: 0; } to { width: 100%; } }
+  .creta .mare { font-size: 62px; color: #ffe97a; }
+  .regula { position: absolute; inset: 18px; border-radius: 12px; background: #fffbea; padding: 22px 30px; display: flex; flex-direction: column; gap: 16px; justify-content: center; font-size: 34px; font-weight: 800; color: #2b2f3a; transform: scale(.4) rotate(-4deg); opacity: 0; transition: .7s cubic-bezier(.5,1.6,.5,1); pointer-events: none; }
+  .regula.vizibil { transform: none; opacity: 1; }
+  .regula h3 { margin: 0; font-size: 36px; color: #b45309; }
+  .tabla.cu-regula .mar, .tabla.cu-regula .creta, .tabla.cu-regula .cadru-10, .tabla.cu-regula .celula { opacity: 0 !important; }
+  .regula p { margin: 0; display: flex; gap: 14px; align-items: center; }
+  .regula i { font-style: normal; display: inline-grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: #2c5a40; color: #fff; flex: none; }
+  /* personajele */
+  .personaj { position: absolute; bottom: 70px; transition: transform .4s; }
+  .bufnita { left: 70px; width: 330px; height: 450px; }
+  .copil { right: 90px; width: 300px; height: 400px; }
+  .copil .avatar-svg { width: 100%; height: 100%; transform: scaleX(-1); }
+  .personaj .umbra { position: absolute; left: 15%; right: 15%; bottom: -12px; height: 26px; border-radius: 50%; background: rgba(0,0,0,.18); }
+  .personaj.vorbeste { animation: vorbire .5s ease-in-out infinite alternate; }
+  @keyframes vorbire { to { transform: translateY(-6px); } }
+  .personaj.bucuros { animation: sare .5s ease-in-out 3; }
+  @keyframes sare { 50% { transform: translateY(-40px) rotate(-3deg); } }
+  .personaj.gandeste { transform: rotate(-6deg); }
+  .personaj.saluta { animation: saluta .6s ease-in-out 3; }
+  @keyframes saluta { 25% { transform: rotate(-7deg); } 75% { transform: rotate(7deg); } }
+  .bf-ochi { transform-origin: 110px 86px; animation: clipeste 4.5s infinite; }
+  @keyframes clipeste { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.08); } }
+  .bf-jos { transition: transform .1s; }
+  .vorbeste .bf-jos { animation: cioc .22s infinite alternate; }
+  @keyframes cioc { to { transform: translateY(9px); } }
+  .bf-aripa { transition: transform .5s; transform-box: view-box; }
+  .bf-aripa.dr { transform-origin: 176px 168px; }
+  .arata .bf-aripa.dr { transform: rotate(-72deg); }
+  .saluta .bf-aripa.st, .bucuros .bf-aripa.st { animation: flutura .3s infinite alternate; transform-origin: 44px 168px; }
+  @keyframes flutura { to { transform: rotate(40deg); } }
+  .mana { position: absolute; font-size: 70px; left: -10px; top: 120px; opacity: 0; transform-origin: bottom center; }
+  .saluta .mana { opacity: 1; animation: saluta .6s ease-in-out 3; }
+  .gand { position: absolute; right: 40px; top: -40px; font-size: 64px; opacity: 0; transition: opacity .3s; }
+  .gandeste .gand { opacity: 1; animation: vorbire 1s infinite alternate; }
+  /* baloanele cu text */
+  .balon { position: absolute; max-width: 560px; padding: 20px 26px; border-radius: 26px; background: #fff; font-size: 29px; font-weight: 700; line-height: 1.28; color: #1f2937; box-shadow: 0 8px 24px rgba(0,0,0,.18); opacity: 0; transform: scale(.85); transition: .25s; }
+  .balon.vizibil { opacity: 1; transform: none; }
+  .balon b.cine { display: block; font-size: 19px; font-weight: 900; margin-bottom: 4px; }
+  .balon.b-bufnita { left: 24px; bottom: 505px; max-width: 430px; border-bottom-left-radius: 6px; }
+  .balon.b-bufnita::after, .balon.b-copil::after { content: ''; position: absolute; bottom: -22px; width: 0; height: 0; border: 12px solid transparent; border-top: 14px solid #fff; }
+  .balon.b-bufnita::after { left: 120px; }
+  .balon.b-copil::after { right: 130px; }
+  .balon.b-bufnita b.cine { color: #8d6e63; }
+  .balon.b-copil { right: 24px; bottom: 440px; max-width: 430px; border-bottom-right-radius: 6px; }
+  .balon.b-copil b.cine { color: #2563eb; }
+  /* când vorbește cineva, celălalt balon dispare; baloanele stau deasupra personajelor de jos */
+  /* întrebarea */
+  .intrebare { position: absolute; left: 50%; top: 560px; transform: translateX(-50%) scale(.8); opacity: 0; pointer-events: none; transition: .3s; background: #fff; border-radius: 26px; padding: 18px 26px 22px; box-shadow: 0 12px 40px rgba(0,0,0,.3); text-align: center; min-width: 620px; z-index: 5; }
+  .intrebare.vizibil { opacity: 1; transform: translateX(-50%); pointer-events: auto; }
+  .intrebare h2 { margin: 0 0 14px; font-size: 34px; color: #1f2937; }
+  .intrebare .var { display: flex; gap: 18px; justify-content: center; }
+  .intrebare .var button { min-width: 130px; padding: 14px 28px; font-size: 46px; font-weight: 900; border-radius: 20px; border: 0; background: #eef2ff; color: #1e3a8a; box-shadow: 0 6px 0 #c7d2fe; transition: transform .1s; }
+  .intrebare .var button:hover { transform: translateY(-3px); }
+  .intrebare .var button.bine { background: #22c55e; color: #fff; box-shadow: 0 6px 0 #15803d; }
+  .intrebare .var button.rau { background: #fecaca; color: #991b1b; box-shadow: 0 6px 0 #fca5a5; animation: nu .4s; }
+  @keyframes nu { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+  /* comenzile de jos */
+  .comenzi { position: absolute; left: 0; right: 0; bottom: 0; height: 62px; display: flex; align-items: center; gap: 12px; padding: 0 18px; background: rgba(20, 28, 45, .82); color: #fff; z-index: 6; }
+  .comenzi button { width: 46px; height: 46px; border-radius: 50%; border: 0; background: #fff; font-size: 21px; }
+  .capitole { flex: 1; display: flex; gap: 6px; }
+  .comenzi .capitol { flex: 1; position: relative; height: 34px; border-radius: 10px; background: rgba(255,255,255,.15); overflow: hidden; border: 0; color: #fff; font-size: 16px; font-weight: 800; width: auto !important; }
+  .comenzi .capitol span { position: relative; z-index: 1; }
+  .comenzi .capitol i { position: absolute; inset: 0 auto 0 0; background: #22c55e; width: 0; transition: width .4s; }
+  .titlu-lectie { font-weight: 900; white-space: nowrap; font-size: 18px; }
+  /* ecranul de start și cel final */
+  .ecran { position: absolute; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(15, 23, 42, .55); backdrop-filter: blur(3px); }
+  .ecran .card { background: #fff; border-radius: 30px; padding: 36px 48px; width: 980px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+  .ecran h1 { margin: 0 0 6px; font-size: 48px; color: #1f2937; }
+  .ecran .sub { color: #64748b; font-size: 24px; font-weight: 700; margin-bottom: 18px; }
+  .ecran label { font-size: 24px; font-weight: 800; color: #334155; }
+  .ecran input { font: inherit; font-size: 32px; padding: 10px 18px; border-radius: 16px; border: 3px solid #cbd5e1; width: 340px; text-align: center; }
+  .alegeri { display: flex; gap: 12px; justify-content: center; margin: 14px 0; }
+  .alegeri button { padding: 10px 22px; border-radius: 16px; border: 3px solid #e2e8f0; background: #fff; font-size: 24px; font-weight: 800; }
+  .alegeri button.ales { border-color: #2563eb; background: #eff6ff; }
+  .previzualizare { display: flex; gap: 24px; align-items: center; justify-content: center; margin: 10px 0 18px; }
+  .previzualizare .av { width: 150px; height: 200px; }
+  .btn-mare { padding: 16px 40px; border-radius: 20px; border: 0; background: #16a34a; color: #fff; font-size: 34px; font-weight: 900; box-shadow: 0 8px 0 #15803d; }
+  .btn-alb { padding: 14px 30px; border-radius: 18px; border: 3px solid #e2e8f0; background: #fff; font-size: 26px; font-weight: 800; color: #1f2937; text-decoration: none; display: inline-block; }
+  .stele { font-size: 80px; letter-spacing: 8px; margin: 6px 0; }
+  .stele span { display: inline-block; animation: stea .6s both; }
+  .stele span.gol { filter: grayscale(1); opacity: .3; }
+  .stele span:nth-child(2) { animation-delay: .3s; }
+  .stele span:nth-child(3) { animation-delay: .6s; }
+  @keyframes stea { from { transform: scale(0) rotate(-180deg); } }
+  .ex-progres { display: flex; gap: 8px; justify-content: center; margin-bottom: 12px; }
+  .ex-progres i { width: 22px; height: 22px; border-radius: 50%; background: #e2e8f0; }
+  .ex-progres i.bine { background: #22c55e; }
+  .ex-progres i.rau { background: #f87171; }
+  .ex-q { font-size: 76px; font-weight: 900; color: #1e3a8a; margin: 6px 0 16px; }
+  .ajutor { margin-top: 16px; font-size: 26px; color: #92400e; background: #fffbeb; border-radius: 16px; padding: 12px 16px; }
+  .nota { color: #94a3b8; font-size: 18px; margin-top: 14px; }
+</style>
+</head>
+<body>
+<div id="cadru"></div>
+<script type="module" src="/js/lectie-animata.js"></script>
+</body>
+</html>
