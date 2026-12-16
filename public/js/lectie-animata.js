@@ -5,6 +5,7 @@
 import { avatarSVG } from './avatar.js';
 import { voci, voceBuna } from './voce.js';
 import { sunet, confetti } from './sunete.js';
+import { CAPITOLE, PASI, ID, perechiExercitii, rostire, pronunta } from './lectii-animate/peste-10.mjs';
 
 const $ = (tag, props = {}, ...copii) => {
   const e = document.createElement(tag);
@@ -57,54 +58,51 @@ const FUNDAL = `<svg viewBox="0 0 1600 900" width="100%" height="100%" preserveA
   <g fill="#ffd23f"><circle cx="420" cy="760" r="4"/><circle cx="1110" cy="800" r="4"/><circle cx="760" cy="820" r="4"/></g>
 </svg>`;
 
-// ---------- lecția: un dialog, pas cu pas ----------
-// fiecare pas: cine vorbește (B = Bufnița, C = copilul), textul, poza personajului,
-// starea tablei (se adună de la un pas la altul, ca să se poată sări oriunde) și, uneori, o întrebare.
-const CAPITOLE = ['Pornim', 'Facem 10', 'Încearcă tu', 'Regula'];
-const PASI = [
-  { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Doamna Bufnița. Azi învățăm un truc grozav: cum adunăm când trecem peste zece.' },
-  { c: 'C', poza: 'saluta', t: 'Bună ziua, Doamna Bufnița! Am o problemă: cât face opt plus cinci? Nu am destule degete!', s: { creta: ['8 + 5 = ?'] } },
-  { c: 'B', poza: 'arata', t: 'Hai să ne uităm la mere. Uite o cutie cu zece locuri. Punem în ea opt mere roșii.', s: { cadru: true, rosii: 8 } },
-  { c: 'B', poza: 'arata', t: 'Și mai avem cinci mere verzi, aici, alături.', s: { verzi: 5 } },
-  { c: 'C', poza: 'gandeste', t: 'Și acum le număr pe toate, unul câte unul?' },
-  { cap: 1, c: 'B', poza: 'arata', t: 'Poți, dar avem un truc mai rapid! Mai întâi umplem cutia până la zece. Uită-te la locurile goale.', s: { lumina: 'goale' } },
-  { c: 'B', q: { text: 'Câte locuri goale sunt în cutie?', var: [1, 2, 3], corect: 2, bine: 'Exact! Sunt două locuri goale.', rau: 'Mai uită-te o dată: sunt două locuri goale.' } },
-  { c: 'B', poza: 'arata', t: 'Mutăm două mere verzi în cutie. Acum cutia e plină: opt și cu doi fac zece!', s: { lumina: null, mutate: 2, creta: ['8 + 5 = ?', '8 + 2 = 10'] } },
-  { c: 'C', poza: 'bucuros', t: 'Și din cele cinci mere verzi mi-au mai rămas trei!', s: { lumina: 'ramase' } },
-  { c: 'B', poza: 'arata', t: 'Foarte bine! Iar zece și cu trei fac...', s: { creta: ['8 + 5 = ?', '8 + 2 = 10', '10 + 3 = ?'] } },
-  { c: 'B', q: { text: 'Cât face 10 + 3?', var: [12, 13, 31], corect: 13, bine: 'Treisprezece! Bravo!', rau: 'Zece și cu trei fac treisprezece.' } },
-  { c: 'B', poza: 'bucuros', t: 'Deci opt plus cinci fac treisprezece!', s: { lumina: null, creta: ['8 + 2 = 10', '10 + 3 = 13', '!8 + 5 = 13'] } },
-  { cap: 2, c: 'B', poza: 'arata', t: 'Acum încearcă tu, {singur}: nouă plus patru.', s: { rosii: 9, verzi: 4, mutate: 0, creta: ['9 + 4 = ?'] } },
-  { c: 'B', q: { text: 'Câte mere îi lipsesc lui 9 până la 10?', var: [1, 2, 4], corect: 1, bine: 'Da! Îi lipsește un singur măr.', rau: 'Uite: e un singur loc gol. Îi lipsește un măr.' }, s: { lumina: 'goale' } },
-  { c: 'B', poza: 'arata', t: 'Mutăm un măr. Nouă și cu unu fac zece, și mai rămân trei.', s: { lumina: 'ramase', mutate: 1, creta: ['9 + 4 = ?', '9 + 1 = 10'] } },
-  { c: 'B', q: { text: 'Deci 9 + 4 = ?', var: [12, 13, 14], corect: 13, bine: 'Perfect! Nouă plus patru fac treisprezece.', rau: 'Zece și cu trei fac treisprezece.' }, s: { creta: ['9 + 4 = ?', '9 + 1 = 10', '10 + 3 = ?'] } },
-  { c: 'C', poza: 'bucuros', t: 'Am înțeles! Întâi fac zece, apoi adaug ce a rămas!', s: { lumina: null, creta: ['9 + 1 = 10', '10 + 3 = 13', '!9 + 4 = 13'] } },
-  { cap: 3, c: 'B', poza: 'arata', t: 'Exact! Asta e regula noastră. Unu: completăm până la zece. Doi: adăugăm ce a rămas.', s: { regula: true } },
-  { c: 'B', poza: 'bucuros', t: 'Bravo, {nume}! Acum hai la câteva exerciții, iar la final te așteaptă un joc!' },
-];
-
 // ---------- vocea ----------
+// 1) vocile înregistrate ale personajelor (fișiere audio, dacă au fost generate) – sună la fel pe orice dispozitiv;
+// 2) altfel, vocea în română a dispozitivului; 3) altfel, doar textul din balon.
 let VOCE = null;
 let cuVoce = true;
+let INREG = {}; // „cine|text” → fișier
+const DOSAR = `/audio/lectii/${ID}/`;
+const player = typeof Audio === 'function' ? new Audio() : null;
 const VOCI = { B: { pitch: 0.95, rate: 0.92 }, C: { pitch: 1.45, rate: 1.0 } };
-function spune(text, cine, laInceput) {
+function spune(text, cine, laInceput, gen = 'M') {
   return new Promise((gata) => {
     const durata = 1200 + text.length * 62; // dacă nu e voce: cât ar dura citit
     let terminat = false;
     const fin = () => !terminat && ((terminat = true), gata());
     laInceput?.();
-    if (!cuVoce || !VOCE) return void setTimeout(fin, durata);
-    const u = new SpeechSynthesisUtterance(text.replace(/[+]/g, ' plus '));
-    u.voice = VOCE;
-    u.lang = VOCE.lang;
-    Object.assign(u, VOCI[cine] || {});
-    u.onend = fin;
-    u.onerror = fin;
-    speechSynthesis.speak(u);
-    setTimeout(fin, durata * 2.5 + 4000); // siguranță, dacă vocea se blochează
+    if (!cuVoce) return void setTimeout(fin, durata);
+    const rostit = pronunta(text);
+    const fisier = INREG[`${cine === 'C' ? 'C' + gen : cine}|${rostit}`];
+    if (fisier && player) {
+      player.onended = fin;
+      player.onerror = () => vorbireDispozitiv();
+      player.src = DOSAR + fisier;
+      player.play().catch(() => vorbireDispozitiv());
+      setTimeout(fin, durata * 2.5 + 6000);
+      return;
+    }
+    vorbireDispozitiv();
+    function vorbireDispozitiv() {
+      if (terminat) return;
+      if (!VOCE) return void setTimeout(fin, durata);
+      const u = new SpeechSynthesisUtterance(rostit);
+      u.voice = VOCE;
+      u.lang = VOCE.lang;
+      Object.assign(u, VOCI[cine] || {});
+      u.onend = fin;
+      u.onerror = fin;
+      speechSynthesis.speak(u);
+      setTimeout(fin, durata * 2.5 + 4000); // siguranță, dacă vocea se blochează
+    }
   });
 }
-const tacere = () => 'speechSynthesis' in window && speechSynthesis.cancel();
+const tacere = () => {
+  if (player) (player.onended = null), player.pause();
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+};
 
 // ---------- pagina ----------
 export async function porneste() {
@@ -114,7 +112,11 @@ export async function porneste() {
   const potriveste = () => (scena.style.transform = `scale(${Math.min(innerWidth / 1600, innerHeight / 900)})`);
   addEventListener('resize', potriveste);
   potriveste();
-  VOCE = voceBuna(await voci());
+  [VOCE, INREG] = await Promise.all([
+    voci().then(voceBuna),
+    fetch(DOSAR + 'voci.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+  ]);
+  const areInregistrari = Object.keys(INREG).length > 0;
 
   const q = new URLSearchParams(location.search);
   const copil = { nume: q.get('nume') || '', gen: q.get('gen') === 'F' ? 'F' : 'M', nivel: Number(q.get('nivel')) || 8 };
@@ -231,15 +233,15 @@ export async function porneste() {
     intrebare.classList.remove('vizibil');
     for (const p of Object.values(PERS)) p.classList.remove('vorbeste', 'arata', 'saluta', 'gandeste', 'bucuros');
   }
-  async function vorbeste(cine, t, poza, tok) {
+  async function vorbeste(cine, sablon, poza, tok) {
     const nume = cine === 'B' ? 'Doamna Bufnița' : copil.nume || 'Eu';
-    balon[cine].replaceChildren($('b', { class: 'cine' }, nume), t);
+    balon[cine].replaceChildren($('b', { class: 'cine' }, nume), text(sablon));
     balon[cine === 'B' ? 'C' : 'B'].classList.remove('vizibil');
     balon[cine].classList.add('vizibil');
     PERS[cine].classList.remove('arata', 'saluta', 'gandeste', 'bucuros');
     void PERS[cine].offsetWidth;
     if (poza) PERS[cine].classList.add(poza);
-    await spune(t, cine, () => PERS[cine].classList.add('vorbeste'));
+    await spune(rostire(sablon, copil.gen), cine, () => PERS[cine].classList.add('vorbeste'), copil.gen);
     PERS[cine].classList.remove('vorbeste');
     if (tok === rulare) await somn(450);
   }
@@ -265,14 +267,14 @@ export async function porneste() {
     pers.classList.add(ok ? 'bucuros' : 'gandeste');
     await somn(900);
     intrebare.classList.remove('vizibil');
-    await vorbeste('B', text(ok ? bine : rau), ok ? 'bucuros' : 'arata', tok);
+    await vorbeste('B', ok ? bine : rau, ok ? 'bucuros' : 'arata', tok);
   }
   async function executa(k, tok) {
     const pas = PASI[k];
     deseneazaTabla(stareLa(k));
     arataCapitolul();
     if (pas.q) return intreaba(pas, tok);
-    await vorbeste(pas.c, text(pas.t), pas.poza, tok);
+    await vorbeste(pas.c, pas.t, pas.poza, tok);
   }
   async function ruleaza() {
     while (i < PASI.length) {
@@ -323,19 +325,16 @@ export async function porneste() {
         ecran.remove();
         // pe telefoane, vocea pornește doar după o atingere: o „trezim” acum
         if (VOCE && cuVoce) speechSynthesis.speak(Object.assign(new SpeechSynthesisUtterance(' '), { volume: 0 }));
+        if (player && areInregistrari) (player.src = DOSAR + Object.values(INREG)[0]), (player.muted = true), player.play().then(() => (player.pause(), (player.muted = false))).catch(() => (player.muted = false));
         ruleaza();
       } }, '▶ Pornește lecția'),
-      $('div', { class: 'nota' }, VOCE ? `Vocea: ${VOCE.name}` : 'Pe acest dispozitiv nu e voce în română: textul apare în baloane, de citit.')));
+      $('div', { class: 'nota' }, areInregistrari ? '🎙️ Cu vocile personajelor' : VOCE ? `Vocea: ${VOCE.name}` : 'Pe acest dispozitiv nu e voce în română: textul apare în baloane, de citit.')));
     scena.append(ecran);
   }
 
   // ---------- exercițiile de după lecție ----------
   function exercitii() {
-    const lista = [];
-    while (lista.length < 5) {
-      const a = 6 + Math.floor(Math.random() * 4), b = 11 - a + Math.floor(Math.random() * (a - 1));
-      if (a + b > 10 && b <= 9 && !lista.some((x) => x.a === a && x.b === b)) lista.push({ a, b });
-    }
+    const lista = perechiExercitii().sort(() => Math.random() - 0.5).slice(0, 5);
     let k = 0;
     const rezultate = [];
     const card = $('div', { class: 'card' });
@@ -364,7 +363,7 @@ export async function porneste() {
         } }, String(v))))),
         $('button', { class: 'btn-alb', style: { marginTop: '16px' }, onclick: () => (ajutor.style.display = 'block') }, '💡 Ajutor (regula)'),
         ajutor);
-      spune(`${a} plus ${b}`, 'B');
+      spune(`${a} + ${b}`, 'B');
     };
     urmatorul();
   }
