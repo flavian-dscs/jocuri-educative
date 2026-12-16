@@ -70,7 +70,7 @@ async function pornestePlata(parent, plan) {
     cancel_url: `${adresa()}/familie?plata=anulata`,
     locale: 'ro',
     allow_promotion_codes: 'true',
-    line_items: [{ quantity: 1, price_data: { currency: 'ron', unit_amount: P.bani, recurring: { interval: P.interval }, product_data: { name: `Jocuri educative Premium (${P.nume})` } } }],
+    line_items: [{ quantity: 1, price_data: { currency: 'ron', unit_amount: P.bani, recurring: { interval: P.interval }, product_data: { name: `sKOOLplay Premium (${P.nume})` } } }],
     subscription_data: { metadata: { parent_id: String(parent.id), plan } },
     metadata: { parent_id: String(parent.id), plan },
   };

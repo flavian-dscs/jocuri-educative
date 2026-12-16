@@ -57,8 +57,8 @@ export function adeverintaHtml(d, { cod, emisa_la, origine = location.origin } =
   <div class="antet"><img src="${origine}/img/dscs-logo.png" alt="DIGITALITY Smart Creative Solutions">
     <div class="firma"><b>DIGITALITY SMART CREATIVE SOLUTIONS S.R.L.</b><br>CUI RO45671871 · J2022003147409<br>Aleea Blăjel nr. 9B, Sector 3, București<br>contact@digitalitysmart.ro · www.digitalitysmart.ro</div></div>
   <h1>ADEVERINȚĂ</h1>
-  <p class="sub">de activitate pe platforma „Jocuri educative”${cod ? ` · nr. ${esc(cod)}` : ''}</p>
-  <p>Prin prezenta se adeverește că <b>${esc(d.nume)}</b>${d.scoli.length ? `, cadru didactic la <b>${d.scoli.map(esc).join(', ')}</b>,` : ''} a folosit platforma educațională „Jocuri educative” în anul școlar <b>${esc(d.an)}</b> (${data(d.perioada.de)} – ${data(d.perioada.pana)})${clase ? `, la ${clase}` : ''}, cu următoarea activitate:</p>
+  <p class="sub">de activitate pe platforma „sKOOLplay”${cod ? ` · nr. ${esc(cod)}` : ''}</p>
+  <p>Prin prezenta se adeverește că <b>${esc(d.nume)}</b>${d.scoli.length ? `, cadru didactic la <b>${d.scoli.map(esc).join(', ')}</b>,` : ''} a folosit platforma educațională „sKOOLplay” (sKOOLvers) în anul școlar <b>${esc(d.an)}</b> (${data(d.perioada.de)} – ${data(d.perioada.pana)})${clase ? `, la ${clase}` : ''}, cu următoarea activitate:</p>
   ${r.length ? `<table>${r.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</table>` : '<p class="gol">Nu există încă activitate înregistrată în această perioadă.</p>'}
   <p>Cifrele provin din înregistrările automate ale platformei${emisa_la ? `, la data de ${data(emisa_la)}` : ''}. Adeverința se eliberează la cererea titularului, pentru portofoliul profesional, și nu conține date despre elevi.</p>
   <div class="semn"><div>Emis de platformă, în format electronic<br><b>DIGITALITY SMART CREATIVE SOLUTIONS S.R.L.</b></div><div>Viza conducerii unității de învățământ (opțional)<div class="linie"></div></div></div>

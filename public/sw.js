@@ -74,7 +74,7 @@ self.addEventListener('push', (e) => {
     d = { body: e.data ? e.data.text() : '' };
   }
   e.waitUntil(
-    self.registration.showNotification(d.title || 'Jocuri educative', {
+    self.registration.showNotification(d.title || 'sKOOLplay', {
       body: d.body || '',
       icon: '/img/icon-192.png',
       badge: '/img/icon-192.png',

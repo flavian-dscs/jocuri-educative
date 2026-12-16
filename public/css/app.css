@@ -64,6 +64,10 @@ p { margin: 0; }
   display: grid; place-items: center; overflow: hidden; box-shadow: 0 0 0 2px var(--accent);
 }
 .logo-mark img { width: 36px; height: 36px; object-fit: contain; }
+.marca { display: inline-flex; flex-direction: column; line-height: 1.05; }
+.marca-nume { font-weight: 900; letter-spacing: -.01em; }
+.marca-nume b { color: var(--accent); font-weight: 900; }
+.marca-by { font-size: .62em; font-weight: 700; opacity: .7; letter-spacing: .02em; }
 .nav-section { display: flex; flex-direction: column; gap: 2px; }
 .nav-title { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: #93a0c0; padding: 0 10px 6px; font-weight: 800; }
 .nav-link {
@@ -204,6 +208,8 @@ legend { font-weight: 800; padding: 0 6px; }
 .auth-card { width: min(420px, 100%); }
 .auth-card .logo { color: var(--ink); justify-content: center; font-size: 1.35rem; margin-bottom: 18px; }
 .auth-card .logo { flex-direction: column; gap: 4px; }
+.auth-card .marca { align-items: center; font-size: 1.5rem; }
+.auth-card .marca-nume b { color: var(--primary); }
 .auth-card .logo-mark { width: 120px; height: 120px; background: none; box-shadow: none; border-radius: 0; overflow: visible; }
 .auth-card .logo-mark img { width: 120px; height: 120px; filter: drop-shadow(0 6px 8px rgb(30 58 138 / 25%)); }
 

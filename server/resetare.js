@@ -75,9 +75,9 @@ async function invita(req, user, { scoala, rol, deCine } = {}) {
   const unde = scoala ? ` la <b>${E.esc(scoala)}</b>` : '';
   return E.trimite({
     to: user.email,
-    subject: scoala ? `Invitație: ${scoala} pe Jocuri educative` : 'Invitație pe Jocuri educative',
-    html: E.sablon('Bun venit!', `<p>Bună, ${E.esc(user.name)}!</p><p>${deCine ? `${E.esc(deCine)} v-a adăugat` : 'Ați fost adăugat(ă)'} ca <b>${E.esc(rol || 'profesor')}</b>${unde} pe platforma Jocuri educative: jocuri cu întrebări din programă pentru clasă și pentru tabla interactivă.</p><p>Apăsați butonul ca să vă alegeți parola. Linkul este valabil 7 zile. Vă autentificați apoi cu adresa <b>${E.esc(user.email)}</b>.</p>`, link, 'Alege parola și intră'),
-    text: `Ați fost invitat(ă) pe Jocuri educative${scoala ? ` (${scoala})` : ''}. Alegeți parola aici (valabil 7 zile): ${link}`,
+    subject: scoala ? `Invitație: ${scoala} pe sKOOLplay` : 'Invitație pe sKOOLplay',
+    html: E.sablon('Bun venit!', `<p>Bună, ${E.esc(user.name)}!</p><p>${deCine ? `${E.esc(deCine)} v-a adăugat` : 'Ați fost adăugat(ă)'} ca <b>${E.esc(rol || 'profesor')}</b>${unde} pe platforma sKOOLplay: jocuri cu întrebări din programă pentru clasă și pentru tabla interactivă.</p><p>Apăsați butonul ca să vă alegeți parola. Linkul este valabil 7 zile. Vă autentificați apoi cu adresa <b>${E.esc(user.email)}</b>.</p>`, link, 'Alege parola și intră'),
+    text: `Ați fost invitat(ă) pe sKOOLplay${scoala ? ` (${scoala})` : ''}. Alegeți parola aici (valabil 7 zile): ${link}`,
   }).catch(() => false);
 }
 

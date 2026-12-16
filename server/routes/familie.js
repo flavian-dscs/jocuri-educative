@@ -657,7 +657,7 @@ router.post('/push/dezabonare', (req, res) => {
 });
 router.post('/push/test', async (req, res) => {
   const p = zonaParinte(req);
-  const n = await P.laParinte(p.id, { title: '🦉 Merge!', body: 'Așa vor arăta notificările de la Jocuri educative.', tag: 'test' });
+  const n = await P.laParinte(p.id, { title: '🦉 Merge!', body: 'Așa vor arăta notificările de la sKOOLplay.', tag: 'test' });
   res.json({ trimise: n });
 });
 router.put('/copii/:id/memento', (req, res) => {
