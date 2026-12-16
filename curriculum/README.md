@@ -10,6 +10,13 @@ toate disciplinele, plus opționalele din oferta națională) vrem o lecție ani
   `in afara programei`) și ce trebuie corectat.
 - `stadiu.json` — aceleași date ca STADIU.md, pentru aplicație.
 
+## Ordinea de lucru (hotărâre)
+
+1. Întâi **toate materiile obligatorii** (trunchi comun), CP–IV. Prioritate: română și matematică, de la clasa pregătitoare în sus.
+2. **Opționalele vin abia după ce sunt gata toate lecțiile obligatorii.** Până atunci nu facem nicio lecție de opțional
+   (nici din programele de mai jos, nici din materiile de tip opțional ale platformei: rutieră, financiară, șah etc.).
+   Lista lor stă aici doar ca evidență.
+
 ## Cum se bifează o lecție
 
 1. În modulul lecției animate (`public/js/lectii-animate/<id>.mjs`), `LECTIE.programa` primește id-urile
