@@ -15,6 +15,8 @@ const C = require('../comunitate');
 const Chat = require('../chat');
 const K = require('../concurs');
 const { className } = require('../domain');
+const Pr = require('../promisiune');
+const LA = require('../lectii-animate');
 
 const COOKIE = 'je_familie';
 const ZILE_SESIUNE = 60;
@@ -233,6 +235,7 @@ function copilOut(s) {
     memento_ora: s.memento_ora ?? null,
     comunitate_noi: C.nevazute(s.id),
     fise_noi: one('SELECT COUNT(*) AS n FROM fise_familie WHERE student_id = ? AND done_at IS NULL', s.id).n,
+    promisiune: Pr.stare(s.id),
   };
 }
 router.get('/eu', (req, res) => {
@@ -283,7 +286,8 @@ router.post('/copii/:id/leaga', (req, res) => {
 
 // ---------- drumul ----------
 router.get('/copii/:id/drum', (req, res) => {
-  res.json(F.drumCopil(copilul(req)));
+  const s = copilul(req);
+  res.json({ ...F.drumCopil(s), promisiune: Pr.stare(s.id) });
 });
 
 router.post('/copii/:id/lectie/:lesson/start', (req, res) => {
@@ -313,6 +317,8 @@ router.post('/copii/:id/lectie/:lesson/gata', (req, res) => {
   const r = F.rasplata(s, corecte, prima);
   if (reusita) C.adaugaXp(s, 0, { lectie: true }); // pentru provocările între prieteni
   let fisa = null;
+  let st = { adaugate: 0, promisiune: Pr.stare(s.id), atinsaAcum: false };
+  if (reusita) st = Pr.adaugaStele(s, N.stele(corecte, ale.length), 'lectie', x.l.id);
   if (reusita) {
     const greseli = ale.filter((a) => a.correct !== true).map((a) => ({ prompt: String(a.prompt || '').slice(0, 200), answer: String(a.answer || '').slice(0, 100) }));
     N.dupaLectie(s, x.l.id, { correct: corecte, total: ale.length, greseli });
@@ -332,6 +338,9 @@ router.post('/copii/:id/lectie/:lesson/gata', (req, res) => {
     urmatoarea: urm ? { id: urm.id, titlu: urm.titlu, noua: !!F.gasesteLectia(inainte, urm.id)?.l.blocata } : null,
     ramas: dupa.ramas,
     fisa,
+    stelute: st.adaugate,
+    promisiune: st.promisiune,
+    promisiune_atinsa: st.atinsaAcum,
     diplome: all('SELECT id, emoji, title, text FROM diplomas WHERE student_id = ? AND id > ?', s.id, diplomeInainte),
   });
 });
@@ -394,12 +403,67 @@ router.post('/copii/:id/fise/:fid/gata', (req, res) => {
   run("UPDATE fise_familie SET correct = ?, total = ?, done_at = datetime('now') WHERE id = ?", corecte, lista.length, f.id);
   const r = F.rasplata(s, corecte, false);
   let coins = 0;
+  let st = { adaugate: 0, promisiune: Pr.stare(s.id), atinsaAcum: false };
   if (prima) {
+    st = Pr.adaugaStele(s, N.stele(corecte, lista.length), 'fisa', f.lesson);
     coins = 2;
     run('UPDATE students SET coins = coins + 2 WHERE id = ?', s.id);
     N.dupaFisa(s, f.lesson, { correct: corecte, total: lista.length });
   }
-  res.json({ correct: corecte, total: lista.length, ...r, coins });
+  res.json({ correct: corecte, total: lista.length, ...r, coins, stelute: st.adaugate, promisiune: st.promisiune, promisiune_atinsa: st.atinsaAcum });
+});
+
+// ---------- Promisiunea (obiectivul pus de părinte) și raportul săptămânii ----------
+router.get('/copii/:id/promisiune', (req, res) => {
+  const s = copilul(req);
+  res.json({ promisiune: Pr.stare(s.id), istoric: Pr.istoric(s.id), emoji: Pr.EMOJI, tinta: Pr.TINTA });
+});
+router.put('/copii/:id/promisiune', (req, res) => {
+  const p = zonaParinte(req);
+  const r = Pr.seteaza(p.id, copilul(req, p), req.body);
+  if (r.eroare) throw new HttpError(400, r.eroare);
+  res.status(r.noua ? 201 : 200).json(r);
+});
+router.post('/copii/:id/promisiune/primit', (req, res) => {
+  const p = zonaParinte(req);
+  if (!Pr.primit(copilul(req, p))) throw new HttpError(400, 'Promisiunea nu este încă împlinită.');
+  res.json({ ok: true, promisiune: null });
+});
+router.post('/copii/:id/promisiune/anuleaza', (req, res) => {
+  const p = zonaParinte(req);
+  if (!Pr.anuleaza(copilul(req, p))) throw new HttpError(404, 'Nu există o promisiune în curs.');
+  res.json({ ok: true, promisiune: null });
+});
+router.get('/copii/:id/raport', (req, res) => {
+  const p = zonaParinte(req);
+  res.json(Pr.raport(copilul(req, p), String(req.query.de || '')));
+});
+
+// ---------- lecțiile animate, acasă (pagina /lectie-animata.html?copil=…) ----------
+router.get('/copii/:id/lectie-animata', (req, res) => {
+  const s = copilul(req);
+  const { withProgress } = require('../domain');
+  res.json({ copil: { id: s.id, first_name: s.first_name, gender: s.gender, level: withProgress(s).level, grade: F.gradeOf(s) }, ramas: F.ramas(s.id), promisiune: Pr.stare(s.id) });
+});
+router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
+  const s = copilul(req);
+  await LA.incarca();
+  const l = LA.lectie(req.params.lectie);
+  if (!l) throw new HttpError(404, 'Lecția nu există.');
+  const total = int(req.body?.total, 'Totalul', { min: 1, max: 30 });
+  const corecte = int(req.body?.corecte, 'Răspunsurile corecte', { min: 0, max: total });
+  F.adaugaTimp(s.id, req.body?.sec);
+  // o lecție urmărită până la capăt: 1–3 steluțe (o dată pe zi pentru aceeași lecție)
+  const n = corecte >= total - 1 ? 3 : corecte >= total * 0.6 ? 2 : 1;
+  const repetata = Pr.azi(s.id, 'animata', l.id);
+  let st = { adaugate: 0, promisiune: Pr.stare(s.id), atinsaAcum: false };
+  let r = { xp: 0, coins: 0 };
+  if (!repetata) {
+    r = F.rasplata(s, corecte, false);
+    st = Pr.adaugaStele(s, n, 'animata', l.id);
+    N.dupaAnimata(s, l, { correct: corecte, total, stele: n });
+  }
+  res.json({ stele: n, stelute: st.adaugate, repetata, xp: r.xp, levelUp: !!r.levelUp, level: r.level, promisiune: st.promisiune, promisiune_atinsa: st.atinsaAcum, ramas: F.ramas(s.id) });
 });
 
 // ---------- mesajele pentru părinte și setările ----------

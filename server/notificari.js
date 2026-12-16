@@ -14,7 +14,7 @@ const adresa = () => (process.env.PUBLIC_URL || 'https://jocuri.dscs.ro').replac
 /** „Întrebați-l” → „Întrebați-o” pentru fete. */
 function dupaGen(text, gender) {
   if (gender !== 'F') return text;
-  return text.replace(/(Întrebați|Rugați|Lăsați|Încurajați|Ajutați|Lăudați|Provocați|Invitați|Puneți)-l(?!\p{L})/gu, '$1-o');
+  return text.replace(/(Întrebați|Rugați|Lăsați|Încurajați|Ajutați|Lăudați|Provocați|Invitați|Puneți|Felicitați)-l(?!\p{L})/gu, '$1-o');
 }
 
 const parintii = (studentId) => all('SELECT p.* FROM family_children f JOIN parents p ON p.id = f.parent_id WHERE f.student_id = ?', studentId);
@@ -53,6 +53,31 @@ function dupaFisa(s, lessonId, { correct, total }) {
   });
 }
 
+/** După o lecție animată urmărită acasă (din aplicația familiei). */
+function dupaAnimata(s, l, { correct, total, stele: n }) {
+  const data = { lectie: l.id, titlu: l.titlu, icon: l.icon, materie: require('./lectii-animate').materie(l.materie), correct, total, stele: n };
+  const title = `${s.first_name} a urmărit lecția animată „${l.titlu}”`;
+  return parintii(s.id).map((p) => {
+    const id = Number(run("INSERT INTO notificari (parent_id, student_id, kind, title, data) VALUES (?, ?, 'animata', ?, ?)", p.id, s.id, title, JSON.stringify(data)).lastInsertRowid);
+    if (p.email_pref === 'fiecare') trimiteAcum(p, id);
+    if (p.push_lectii) P.laParinte(p.id, { title: `🎬 ${title}`, body: `${steleText(n)} ${correct} din ${total} răspunsuri corecte.`, tag: `animata-${s.id}` }).catch(() => {});
+    return id;
+  });
+}
+
+/** Promisiunea s-a împlinit: un mesaj (și email, dacă părintele primește emailuri) pentru fiecare părinte. */
+function promisiuneAtinsa(s, pr) {
+  const Pr = require('./promisiune');
+  const data = { tinta: pr.tinta, premiu: pr.premiu, emoji: pr.emoji };
+  const title = `${s.first_name} a adunat ${Pr.steluteText(pr.tinta)}: ${pr.emoji} ${pr.premiu}!`;
+  return parintii(s.id).map((p) => {
+    const id = Number(run("INSERT INTO notificari (parent_id, student_id, kind, title, data) VALUES (?, ?, 'promisiune', ?, ?)", p.id, s.id, title, JSON.stringify(data)).lastInsertRowid);
+    if (p.email_pref !== 'niciodata') trimiteAcum(p, id);
+    P.laParinte(p.id, { title: `🎉 ${title}`, body: dupaGen('Promisiunea s-a împlinit. Felicitați-l și dați-i premiul promis!', s.gender), tag: `promisiune-${s.id}` }).catch(() => {});
+    return id;
+  });
+}
+
 const out = (n) => ({ ...n, data: JSON.parse(n.data), citita: !!n.citita, emailed: !!n.emailed });
 function lista(parentId, limit = 30) {
   return all('SELECT * FROM notificari WHERE parent_id = ? ORDER BY id DESC LIMIT ?', parentId, limit).map(out);
@@ -63,6 +88,9 @@ const necitite = (parentId) => one('SELECT COUNT(*) AS n FROM notificari WHERE p
 const steleText = (n) => '⭐'.repeat(n) + '☆'.repeat(3 - n);
 function blocHtml(n) {
   const d = n.data;
+  if (n.kind === 'promisiune') return `<h3 style="margin:18px 0 4px;font-size:17px">🎉 ${E.esc(n.title)}</h3><div style="color:#667085">Promisiunea s-a împlinit! Lăudați copilul pentru efort și dați-i premiul promis. Apoi, în zona părintelui, apăsați „Am dat premiul” și puneți o promisiune nouă.</div>`;
+  if (n.kind === 'saptamana') return raportHtml(d);
+  if (n.kind === 'animata') return `<h3 style="margin:18px 0 4px;font-size:17px">${d.icon || '🎬'} ${E.esc(n.title)}</h3><div style="color:#667085">${E.esc(d.materie)} · ${steleText(d.stele)} ${d.correct} din ${d.total} răspunsuri corecte. Rugați copilul să vă povestească ce a învățat.</div>`;
   if (n.kind === 'desen') return `<h3 style="margin:18px 0 4px;font-size:17px">🎨 ${E.esc(n.title)}</h3><div style="color:#667085">Pictura a fost făcută la școală, în Atelierul de pictură. O găsiți în aplicația familiei, la mesaje și în galeria copilului.</div>`;
   const sus = `<h3 style="margin:18px 0 4px;font-size:17px">${n.kind === 'fisa' ? '📝' : d.subject === 'romana' ? '📖' : '🔢'} ${E.esc(n.title)}</h3>
 <div style="color:#667085">${E.esc(d.materie)} · ${steleText(d.stele)} ${d.correct} din ${d.total} răspunsuri corecte</div>`;
@@ -73,6 +101,9 @@ function blocHtml(n) {
 }
 function textSimplu(n) {
   const d = n.data;
+  if (n.kind === 'promisiune') return `${n.title}\nPromisiunea s-a împlinit: dați-i premiul promis!`;
+  if (n.kind === 'saptamana') return raportText(d);
+  if (n.kind === 'animata') return `${n.title}\n${d.materie} · ${d.correct} din ${d.total} corecte`;
   if (n.kind === 'desen') return `${n.title}\nPictura o găsiți în aplicația familiei.`;
   return [n.title, `${d.materie} · ${d.correct} din ${d.total} corecte`, ...(d.idei || []).map((x) => `- ${x.nume}: ${x.text}${x.raspuns ? ` (Răspuns: ${x.raspuns})` : ''}`)].join('\n');
 }
@@ -110,4 +141,64 @@ async function rezumatSeara({ fortat = false } = {}) {
   return trimise;
 }
 
-module.exports = { PREFERINTE, dupaLectie, dupaFisa, lista, necitite, rezumatSeara, trimiteAcum, dupaGen };
+// ---------- raportul săptămânal (duminică seara) ----------
+const ORA_RAPORT = 18;
+const dataScurta = (zi) => new Date(`${zi}T12:00:00Z`).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+function raportHtml(r) {
+  const Pr = require('./promisiune');
+  const nume = E.esc(r.copil.first_name);
+  const zile = r.zile.map((z) => `<td style="text-align:center;padding:4px"><div style="width:30px;height:30px;line-height:30px;border-radius:50%;margin:auto;background:${z.activ ? '#22c55e' : '#e5e7eb'};color:${z.activ ? '#fff' : '#667085'};font-weight:700">${z.activ ? '✓' : ''}</div><div style="font-size:12px;color:#667085">${z.nume}</div></td>`).join('');
+  const li = (x) => `<li style="margin:4px 0">${x}</li>`;
+  const lista = (titlu, items) => (items.length ? `<div style="margin-top:12px;font-weight:700">${titlu}</div><ul style="padding-left:18px;margin:4px 0">${items.map(li).join('')}</ul>` : '');
+  const pr = r.promisiune;
+  const promisiune = pr ? `<div style="margin-top:14px;padding:12px;border-radius:12px;background:#fff7d6"><b>${pr.emoji} Promisiunea: ${E.esc(pr.premiu)}</b><div style="margin:8px 0;height:14px;border-radius:7px;background:#fde68a;overflow:hidden"><div style="height:14px;width:${pr.procent}%;background:#f59e0b"></div></div>${pr.atinsa ? 'Împlinită! 🎉' : `${pr.adunate} din ${pr.tinta} ⭐ · mai are ${Pr.steluteText(pr.ramas)}${pr.zile ? ` (cam ${pr.zile} ${pr.zile === 1 ? 'zi' : 'zile'} în ritmul de acum)` : ''}`}</div>` : '';
+  const comp = r.stele > r.stele_trecuta ? ` (cu ${r.stele - r.stele_trecuta} mai multe decât săptămâna trecută 📈)` : '';
+  return `<h3 style="margin:18px 0 4px;font-size:18px">📊 Săptămâna lui ${nume} · ${dataScurta(r.de)} – ${dataScurta(r.pana)}</h3>
+<table style="border-collapse:collapse;margin:8px 0"><tr>${zile}</tr></table>
+<div>A învățat <b>${r.zile_active} ${r.zile_active === 1 ? 'zi' : 'zile'}</b> din 7 · <b>${r.minute} minute</b> · <b>${r.stele} ⭐</b>${comp}</div>
+${promisiune}
+${lista('📚 Lecții parcurse', r.lectii.map((l) => `${E.esc(l.titlu)} ${steleText(l.stele)}`))}
+${lista('🎬 Lecții animate', r.animate.map((l) => `${l.icon} ${E.esc(l.titlu)} <span style="color:#667085">(${E.esc(l.materie)})</span>`))}
+${r.fise ? `<div style="margin-top:8px">📝 Fișe terminate: <b>${r.fise}</b></div>` : ''}
+${r.scoala ? lista('🏫 La școală', [...r.scoala.lectii.map((l) => `${l.icon} La tablă: ${E.esc(l.titlu)}`), ...r.scoala.stele.map((m) => `${m.icon} Steluță de la învățător: ${E.esc(m.nume)}`)]) : ''}
+${lista('🎯 De exersat împreună', r.de_exersat.map((g) => `„${E.esc(g.prompt)}” (răspuns: ${E.esc(g.answer)})`))}
+${lista(dupaGen('💬 Întrebați-l acasă', r.copil.gender), r.idei.map((i) => `${i.icon} ${E.esc(i.text)}`))}`;
+}
+function raportText(r) {
+  const pr = r.promisiune;
+  return [
+    `Săptămâna lui ${r.copil.first_name} (${r.de} – ${r.pana})`,
+    `A învățat ${r.zile_active} zile din 7, ${r.minute} minute, ${r.stele} steluțe.`,
+    pr ? `Promisiunea (${pr.premiu}): ${pr.adunate} din ${pr.tinta} steluțe.` : '',
+    ...r.lectii.map((l) => `- Lecție: ${l.titlu}`),
+    ...r.animate.map((l) => `- Lecție animată: ${l.titlu}`),
+    ...r.de_exersat.map((g) => `- De exersat: ${g.prompt} (${g.answer})`),
+  ].filter(Boolean).join('\n');
+}
+
+/** Duminică seara: raportul săptămânii, pentru fiecare copil care a învățat (în aplicație, pe email și pe telefon). */
+async function raportSaptamanal({ fortat = false } = {}) {
+  const Pr = require('./promisiune');
+  const { zi, ora } = acumRo();
+  const duminica = new Date(`${zi}T12:00:00Z`).getUTCDay() === 0;
+  if (!fortat && (!duminica || ora < ORA_RAPORT)) return 0;
+  const luni = Pr.lunea(zi);
+  let trimise = 0;
+  const parinti = all('SELECT DISTINCT p.* FROM parents p JOIN family_children f ON f.parent_id = p.id WHERE p.raport_sapt_la IS NULL OR p.raport_sapt_la < ?', luni);
+  for (const p of parinti) {
+    run('UPDATE parents SET raport_sapt_la = ? WHERE id = ?', luni, p.id);
+    const copii = all('SELECT s.* FROM family_children f JOIN students s ON s.id = f.student_id WHERE f.parent_id = ? AND s.active = 1', p.id);
+    const rapoarte = copii.map((s) => Pr.raport(s, luni)).filter((r) => r.zile_active || r.stele);
+    if (!rapoarte.length) continue;
+    const ids = rapoarte.map((r) => Number(run("INSERT INTO notificari (parent_id, student_id, kind, title, data, emailed) VALUES (?, ?, 'saptamana', ?, ?, 1)", p.id, r.copil.id, `Săptămâna lui ${r.copil.first_name}: ${r.zile_active} ${r.zile_active === 1 ? 'zi' : 'zile'} de învățat, ${r.stele} ⭐`, JSON.stringify(r)).lastInsertRowid));
+    const nume = rapoarte.map((r) => r.copil.first_name).join(' și ');
+    P.laParinte(p.id, { title: `📊 Săptămâna lui ${nume}`, body: rapoarte.map((r) => `${r.copil.first_name}: ${r.zile_active} zile, ${r.stele} ⭐`).join(' · '), tag: 'saptamana' }).catch(() => {});
+    if (p.email_pref === 'niciodata' || !ids.length) continue;
+    const subject = `Săptămâna lui ${nume} în sKOOLplay 📊`;
+    const html = E.sablon(subject, `<p>Bună seara! Iată cum a fost săptămâna:</p>${rapoarte.map(raportHtml).join('<hr style="border:0;border-top:1px solid #e5e7eb;margin:20px 0">')}`, adresa());
+    if (await E.trimite({ to: p.email, subject, html, text: `${rapoarte.map(raportText).join('\n\n')}\n\n${adresa()}` })) trimise++;
+  }
+  return trimise;
+}
+
+module.exports = { PREFERINTE, dupaLectie, dupaFisa, dupaAnimata, promisiuneAtinsa, raportSaptamanal, raportHtml, stele, lista, necitite, rezumatSeara, trimiteAcum, dupaGen };

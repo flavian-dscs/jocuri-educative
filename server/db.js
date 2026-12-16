@@ -722,6 +722,33 @@ function open(file = DB_FILE) {
     created_at TEXT NOT NULL DEFAULT (datetime('now'))
   )`);
   db.exec('CREATE INDEX IF NOT EXISTS idx_lectii_predate ON class_lectii_predate(class_id, lectie)');
+  // steluțele câștigate în aplicația familiei (lecții, fișe, lecții animate): din ele crește Promisiunea
+  db.exec(`CREATE TABLE IF NOT EXISTS stele_copil (
+    id         INTEGER PRIMARY KEY AUTOINCREMENT,
+    student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+    n          INTEGER NOT NULL,
+    sursa      TEXT NOT NULL,
+    ref        TEXT NOT NULL DEFAULT '',
+    zi         TEXT NOT NULL,
+    created_at TEXT NOT NULL DEFAULT (datetime('now'))
+  )`);
+  db.exec('CREATE INDEX IF NOT EXISTS idx_stele_copil ON stele_copil(student_id, zi)');
+  // Promisiunea: obiectivul pus de părinte („300 de steluțe → bicicleta”); numără steluțele de după de_la
+  db.exec(`CREATE TABLE IF NOT EXISTS promisiuni (
+    id         INTEGER PRIMARY KEY AUTOINCREMENT,
+    student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+    parent_id  INTEGER REFERENCES parents(id) ON DELETE SET NULL,
+    tinta      INTEGER NOT NULL,
+    premiu     TEXT NOT NULL,
+    emoji      TEXT NOT NULL DEFAULT '🎁',
+    de_la      INTEGER NOT NULL DEFAULT 0,
+    created_at TEXT NOT NULL DEFAULT (datetime('now')),
+    atinsa_la  TEXT,
+    primita_la TEXT,
+    anulata_la TEXT
+  )`);
+  db.exec('CREATE INDEX IF NOT EXISTS idx_promisiuni ON promisiuni(student_id, id)');
+  if (!coloane('parents').includes('raport_sapt_la')) db.exec('ALTER TABLE parents ADD COLUMN raport_sapt_la TEXT'); // lunea ultimului raport săptămânal trimis
   // întrebări împărtășite cu învățătorii din alte școli (❤️ și copiere în școala ta)
   if (!coloane('questions').includes('shared_at')) db.exec('ALTER TABLE questions ADD COLUMN shared_at TEXT');
   if (!coloane('questions').includes('copiata_din')) db.exec('ALTER TABLE questions ADD COLUMN copiata_din INTEGER');

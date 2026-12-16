@@ -48,6 +48,40 @@
   .f-joc.garderoba { background: linear-gradient(135deg, #8b5cf6, #db2777); }
   .f-joc.animale { background: linear-gradient(135deg, #f59e0b, #84cc16); }
   .f-joc.magazin { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
+  .f-joc.lectii { background: linear-gradient(135deg, #2563c9, #f5a524); text-decoration: none; }
+  /* Promisiunea: premiul pus de părinte și bara de steluțe */
+  .f-promisiune { display: flex; gap: 12px; align-items: center; background: #fff7d6; border-radius: 20px; padding: 12px 16px; box-shadow: var(--umbra); margin: 10px 0; }
+  .f-card .f-promisiune { box-shadow: none; }
+  .f-promisiune .em { font-size: 2.6rem; line-height: 1; }
+  .f-promisiune .txt { flex: 1; min-width: 0; }
+  .f-promisiune .txt b { display: block; font-size: 1.05rem; }
+  .f-promisiune .txt small { color: #7c5a00; font-weight: 700; }
+  .f-promisiune.atinsa { background: #dcfce7; animation: f-salt 1s ease-in-out 2; }
+  .f-promisiune.atinsa .txt small { color: #137a48; }
+  .f-bara-progres { height: 16px; border-radius: 8px; background: #fde68a; overflow: hidden; margin: 6px 0 4px; }
+  .f-bara-progres i { display: block; height: 100%; border-radius: 8px; background: linear-gradient(90deg, #f59e0b, #f8d71e); transition: width 1.4s ease-out; }
+  .f-promisiune.atinsa .f-bara-progres i { background: linear-gradient(90deg, #22c55e, #86efac); }
+  @keyframes f-salt { 50% { transform: scale(1.03); } }
+  .f-emojiuri { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+  .f-emojiuri button { font-size: 1.5rem; width: 46px; height: 46px; border-radius: 12px; border: 2px solid #e5e7eb; background: #fff; cursor: pointer; }
+  .f-emojiuri button.ales { border-color: #f5a524; background: #fff7d6; }
+  .f-eticheta { font-weight: 800; font-size: .95rem; }
+  .f-alege-rapid { display: flex; flex-wrap: wrap; gap: 6px; }
+  .f-istoric { display: flex; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 1px solid #eef0f4; }
+  .f-istoric span { font-size: 1.5rem; }
+  .f-istoric small { margin-left: auto; color: var(--muted); font-weight: 700; }
+  /* raportul săptămânii */
+  .f-sapt { display: flex; justify-content: space-between; gap: 4px; margin: 4px 0 12px; }
+  .f-sapt .zi { display: grid; justify-items: center; gap: 3px; flex: 1; }
+  .f-sapt .zi i { width: 34px; height: 34px; line-height: 34px; text-align: center; border-radius: 50%; background: #eef0f4; color: #fff; font-style: normal; font-weight: 900; }
+  .f-sapt .zi.activ i { background: #22c55e; }
+  .f-sapt .zi small { color: var(--muted); font-weight: 800; font-size: .8rem; }
+  .f-cifre { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; text-align: center; }
+  .f-cifre b { display: block; font-size: 1.5rem; }
+  .f-cifre small { color: var(--muted); font-weight: 700; font-size: .78rem; }
+  .f-rand-raport { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; border-bottom: 1px solid #eef0f4; }
+  .f-rand-raport .ic { font-size: 1.4rem; }
+  .f-rand-raport small { display: block; color: var(--muted); font-weight: 600; }
   /* animăluțele */
   .f-animal { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 50% 40%, #fff, #e2e8f0); border: 3px solid #cbd5e1; margin: 0 auto; position: relative; }
   .f-animal .em { font-size: 2.2rem; line-height: 1; }

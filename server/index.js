@@ -178,6 +178,9 @@ if (require.main === module) {
   require('./copii-siguranta').porneste(); // o copie de siguranță a bazei de date în fiecare zi
   const N = require('./notificari');
   setInterval(() => N.rezumatSeara().catch((e) => console.error('Rezumat seara:', e.message)), 10 * 60e3).unref();
+  // duminică seara: raportul săptămânii pentru părinți (în aplicație, pe email și pe telefon)
+  setInterval(() => N.raportSaptamanal().catch((e) => console.error('Raport săptămânal:', e.message)), 10 * 60e3).unref();
+  require('./lectii-animate').incarca(); // titlurile lecțiilor animate, pentru mesaje și raport
   setInterval(() => require('./comunitate').incheie(), 30 * 60e3).unref(); // liga: încheie săptămâna trecută
   setInterval(() => require('./push').mementouri().catch((e) => console.error('Memento:', e.message)), 10 * 60e3).unref();
 }
