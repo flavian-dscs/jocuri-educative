@@ -29,7 +29,7 @@ async function cere(cale, optiuni = {}) {
 
 function argumente(lista) {
   const a = {};
-  for (let i = 0; i < lista.length; i++) if (lista[i].startsWith('--')) a[lista[i].slice(2)] = lista[++i];
+  for (let i = 0; i < lista.length; i++) if (lista[i].startsWith('--')) a[lista[i].slice(2)] = lista[i + 1] && !lista[i + 1].startsWith('--') ? lista[++i] : true;
   return a;
 }
 
