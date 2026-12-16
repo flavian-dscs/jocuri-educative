@@ -713,6 +713,15 @@ function open(file = DB_FILE) {
     updated_at TEXT NOT NULL DEFAULT (datetime('now')),
     PRIMARY KEY (class_id, zi)
   )`);
+  // lecțiile animate predate la clasă (Modul Predare): ce lecție, când și cine a predat-o
+  db.exec(`CREATE TABLE IF NOT EXISTS class_lectii_predate (
+    id         INTEGER PRIMARY KEY AUTOINCREMENT,
+    class_id   INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+    lectie     TEXT NOT NULL,
+    user_id    INTEGER REFERENCES users(id) ON DELETE SET NULL,
+    created_at TEXT NOT NULL DEFAULT (datetime('now'))
+  )`);
+  db.exec('CREATE INDEX IF NOT EXISTS idx_lectii_predate ON class_lectii_predate(class_id, lectie)');
   // întrebări împărtășite cu învățătorii din alte școli (❤️ și copiere în școala ta)
   if (!coloane('questions').includes('shared_at')) db.exec('ALTER TABLE questions ADD COLUMN shared_at TEXT');
   if (!coloane('questions').includes('copiata_din')) db.exec('ALTER TABLE questions ADD COLUMN copiata_din INTEGER');

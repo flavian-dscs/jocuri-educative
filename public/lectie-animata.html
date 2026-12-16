@@ -87,6 +87,24 @@
   .comenzi .capitol span { position: relative; z-index: 1; }
   .comenzi .capitol i { position: absolute; inset: 0 auto 0 0; background: #22c55e; width: 0; transition: width .4s; }
   .titlu-lectie { font-weight: 900; white-space: nowrap; font-size: 18px; }
+  /* Modul Predare */
+  .comenzi .btn-urmator { width: auto; height: 50px; padding: 0 26px; border-radius: 16px; background: #2563c9; color: #fff; font-size: 22px; font-weight: 900; box-shadow: 0 4px 0 #1e40af; }
+  .comenzi .btn-urmator.asteapta { background: #16a34a; box-shadow: 0 4px 0 #15803d; animation: cheama 1.4s ease-in-out infinite; }
+  @keyframes cheama { 50% { transform: scale(1.08); } }
+  .nr-pas { font-weight: 900; font-size: 18px; white-space: nowrap; opacity: .85; min-width: 64px; text-align: center; }
+  .arata-raspuns { margin-top: 14px; padding: 8px 18px; border-radius: 14px; border: 2px dashed #94a3b8; background: #fff; font-size: 20px; font-weight: 800; color: #475569; }
+  .eticheta-predare { display: inline-block; padding: 6px 16px; border-radius: 999px; background: #fde68a; color: #92400e; font-weight: 900; font-size: 20px; margin-bottom: 6px; }
+  .card-predare { width: 1060px; text-align: left; }
+  .card-predare h1, .card-predare .sub, .card-predare .eticheta-predare, .card-predare .nota { text-align: center; }
+  .card-predare .eticheta-predare { display: table; margin: 0 auto 6px; }
+  .pasi-predare { margin: 10px 0 18px; padding-left: 26px; font-size: 22px; color: #334155; line-height: 1.45; }
+  .pasi-predare li { margin: 6px 0; }
+  .optiuni-predare { display: flex; gap: 40px; justify-content: center; margin-bottom: 22px; }
+  .optiuni-predare label { display: block; font-weight: 800; color: #475569; margin-bottom: 6px; font-size: 18px; }
+  .filtre-lectii { justify-content: center; margin-bottom: 16px; }
+  .lectie-card { position: relative; }
+  .lectie-card.predata { border-color: #86efac; background: #f0fdf4; }
+  .lectie-card .bifa { position: absolute; top: 8px; right: 10px; font-style: normal; font-size: 14px; font-weight: 900; color: #15803d; background: #dcfce7; padding: 2px 8px; border-radius: 999px; }
   /* ecranul de start și cel final */
   .ecran { position: absolute; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(15, 23, 42, .55); backdrop-filter: blur(3px); }
   .ecran .card { background: #fff; border-radius: 30px; padding: 36px 48px; width: 980px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.35); }

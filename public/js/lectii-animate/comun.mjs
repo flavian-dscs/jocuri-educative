@@ -35,7 +35,16 @@ export const VOCE_FATA = 'HIWBd2mSw96eGLhUFLqm'; // Mira
 
 // Ce se aude (poate diferi de ce scrie în balon): numele copilului nu e înregistrat,
 // așa că vocea spune „prietene/prietenă”, iar balonul arată numele.
+// gen: M / F (un copil, acasă) sau P (toată clasa, în Modul Predare: „copii”, la plural).
 export function rostire(t, gen) {
+  if (gen === 'P')
+    return t
+      .replaceAll('încearcă tu', 'încercați voi')
+      .replaceAll('{nume}', 'copii')
+      .replaceAll('{singur}', 'singuri')
+      .replaceAll('{pregatit}', 'pregătiți')
+      .replaceAll('{atent}', 'atenți')
+      .replaceAll('{curios}', 'curioși');
   const f = gen === 'F';
   return t
     .replaceAll('{nume}', f ? 'prietenă' : 'prietene')
@@ -61,7 +70,8 @@ export function replici(M) {
       adauga('B', pas.q.rostit || pas.q.text);
       adauga('B', pas.q.bine);
       adauga('B', pas.q.rau);
-    } else for (const g of ['M', 'F']) adauga(pas.c === 'C' ? 'C' + g : 'B', rostire(pas.t, g));
+    } else if (pas.c === 'C') for (const g of ['M', 'F']) adauga('C' + g, rostire(pas.t, g));
+    else for (const g of ['M', 'F', 'P']) adauga('B', rostire(pas.t, g)); // P: profesorul vorbește clasei
   }
   for (const e of M.exercitii?.() || []) adauga('B', e.rostit || e.q);
   return [...r.values()];

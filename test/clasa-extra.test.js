@@ -69,6 +69,25 @@ test('steluțe, plan, fișă și comunitate', async () => {
     assert.equal(r.body.anterior.zi, zi);
     assert.equal(r.body.anterior.pasi[1].gata, false, 'copia pornește nebifată');
 
+    r = await api('PUT', `/classes/${cls}/plan`, { zi, pasi: [{ icon: '🎬', text: 'Lecție: Prietenia', minute: 10, link: `/lectie-animata.html?l=civica-prietenia&mod=predare&clasa=${cls}` }] });
+    assert.equal(r.status, 200, 'o lecție animată poate fi pas în plan');
+    assert.equal((await api('PUT', `/classes/${cls}/plan`, { zi, pasi: [{ icon: '🎬', text: 'X', minute: 1, link: '/lectie-animata.html?l=x&mod=predare&clasa=1&y=<script>' }] })).status, 400);
+
+    // ---------- lecțiile animate predate (Modul Predare) ----------
+    r = await api('GET', `/classes/${cls}/lectii-predate`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.clasa.grade, 2);
+    assert.ok(r.body.clasa.name, 'numele clasei, pentru titlul paginii');
+    assert.deepEqual(r.body.predate, []);
+    assert.equal((await api('POST', `/classes/${cls}/lectii-predate`, { lectie: '../x' })).status, 400);
+    r = await api('POST', `/classes/${cls}/lectii-predate`, { lectie: 'peste-10' });
+    assert.equal(r.status, 201);
+    r = await api('POST', `/classes/${cls}/lectii-predate`, { lectie: 'peste-10' });
+    assert.equal(r.status, 200, 'reluată în aceeași oră: o singură dată');
+    assert.equal(r.body.predate[0].ori, 1);
+    const altaClasa = one('SELECT id FROM classes WHERE org_id != ? LIMIT 1', org);
+    if (altaClasa) assert.equal((await api('GET', `/classes/${altaClasa.id}/lectii-predate`)).status, 403);
+
     // ---------- fișa pentru ședință ----------
     r = await api('GET', `/students/${elevi[0]}/sedinta?zile=90`);
     assert.equal(r.status, 200);
