@@ -27,6 +27,8 @@ const apiCopil = (url, body) =>
     return d;
   });
 const linkAcasa = () => `/familie?copil=${COPIL}`;
+// de pe drumul copilului: după lecția animată urmează exercițiile acelei lecții
+const APOI = /^[\w-]{1,80}$/.test(Q.get('apoi') || '') ? Q.get('apoi') : null;
 const steluteText = (n) => (n === 1 ? 'o steluță' : `${n}${n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? ' de' : ''} steluțe`);
 const linkLectie = (id) => `?l=${id}${PREDARE ? `&mod=predare${CLASA ? `&clasa=${CLASA}` : ''}` : COPIL ? `&copil=${COPIL}` : ''}`;
 const linkLista = () => (PREDARE ? `?mod=predare${CLASA ? `&clasa=${CLASA}` : ''}` : COPIL ? `?copil=${COPIL}` : '?');
@@ -605,8 +607,10 @@ export async function porneste() {
       $('div', { class: 'sub' }, `În lecție: ${scor.lectie} din ${nrLectie} · La exerciții: ${scor.exercitii} din ${nrExercitii}`),
       acasa || $('p', { style: { fontSize: '24px', color: '#334155' } }, 'În aplicație, steluțele se adună la obiectivul pus de părinte, iar părintele primește un mesaj cu ce ai învățat.'),
       $('div', { style: { display: 'flex', gap: '16px', justifyContent: 'center', marginTop: '10px', flexWrap: 'wrap' } }, ...[
-        $('a', { class: 'btn-mare', href: LECTIE.joc || '/games/quiz-arena/', style: { textDecoration: 'none' } }, '🎮 Acum un joc!'),
-        COPIL ? $('a', { class: 'btn-alb', href: linkLista() }, '📚 Altă lecție') : $('button', { class: 'btn-alb', onclick: () => location.reload() }, '🔁 Lecția din nou'),
+        COPIL && APOI
+          ? $('a', { class: 'btn-mare', href: `${linkAcasa()}&lectie=${encodeURIComponent(APOI)}`, style: { textDecoration: 'none' } }, '✏️ Acum exercițiile!')
+          : $('a', { class: 'btn-mare', href: LECTIE.joc || '/games/quiz-arena/', style: { textDecoration: 'none' } }, '🎮 Acum un joc!'),
+        COPIL && APOI ? null : COPIL ? $('a', { class: 'btn-alb', href: linkLista() }, '📚 Altă lecție') : $('button', { class: 'btn-alb', onclick: () => location.reload() }, '🔁 Lecția din nou'),
         COPIL ? $('a', { class: 'btn-alb', href: linkAcasa() }, '🏠 Acasă') : null,
       ].filter(Boolean)),
     ].filter(Boolean))));

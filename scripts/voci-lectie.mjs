@@ -13,6 +13,11 @@
 //   (opțional: --B <voce> --CM <voce> --CF <voce> --model eleven_multilingual_v2, ca să schimbi vocile)
 //
 // La „genereaza”: replicile deja generate (același text, aceeași voce) nu se mai plătesc a doua oară.
+//
+// Limbile străine: o lecție cu LECTIE.limba („fr”, „de”, „en”) și lista STRAINE (cuvintele străine din replici)
+// are replicile tăiate în bucăți: româna cu modelul obișnuit, cuvintele străine cu aceeași voce, dar cu limba
+// fixată (eleven_turbo_v2_5 + language_code), ca „Bonjour” să sune franțuzește, nu românește.
+// Bucățile se lipesc cu ffmpeg într-un singur fișier pe replică.
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile, access } from 'node:fs/promises';
 import path from 'node:path';
@@ -40,13 +45,70 @@ const SETARI = {
   C: { stability: 0.4, similarity_boost: 0.8, style: 0.4, use_speaker_boost: true, speed: 1.0 },
 };
 
-async function tts(voce, text, model, setari) {
+async function tts(voce, text, model, setari, { limba = 'ro', inainte, dupa } = {}) {
   const r = await cere(`/v1/text-to-speech/${voce}?output_format=mp3_44100_64`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', accept: 'audio/mpeg' },
-    body: JSON.stringify({ text, model_id: model, voice_settings: setari, ...(model === 'eleven_multilingual_v2' ? {} : { language_code: 'ro' }) }),
+    body: JSON.stringify({
+      text,
+      model_id: model,
+      voice_settings: setari,
+      ...(model === 'eleven_multilingual_v2' ? {} : { language_code: limba }),
+      ...(inainte ? { previous_text: inainte } : {}),
+      ...(dupa ? { next_text: dupa } : {}),
+    }),
   });
   return Buffer.from(await r.arrayBuffer());
+}
+
+const MODEL_STRAIN = 'eleven_turbo_v2_5';
+/** Taie replica în bucăți: [{ text, strain }]. Semnele dintre două cuvinte străine rămân cu cel străin. */
+function bucati(text, straine) {
+  if (!straine?.length) return [{ text, strain: false }];
+  const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]");
+  const re = new RegExp(`(?<!\\p{L})(${[...straine].sort((a, b) => b.length - a.length).map(esc).join('|')})(?!\\p{L})`, 'giu');
+  const out = [];
+  let i = 0;
+  for (const m of text.matchAll(re)) {
+    if (m.index > i) out.push({ text: text.slice(i, m.index), strain: false });
+    out.push({ text: m[0], strain: true });
+    i = m.index + m[0].length;
+  }
+  if (i < text.length) out.push({ text: text.slice(i), strain: false });
+  // bucățile fără litere (spații, virgule, semne) se lipesc de cea de dinainte
+  const lipite = [];
+  for (const b of out) {
+    if (!/\p{L}|\d/u.test(b.text) && lipite.length) lipite[lipite.length - 1].text += b.text;
+    else if (lipite.length && lipite[lipite.length - 1].strain === b.strain) lipite[lipite.length - 1].text += b.text;
+    else lipite.push({ ...b });
+  }
+  return lipite.map((b) => ({ ...b, text: b.text.trim() })).filter((b) => b.text);
+}
+
+/** O replică cu bucăți în două limbi: fiecare bucată separat, apoi lipite într-un mp3. */
+async function ttsMixt(voce, parti, model, setari, limba) {
+  if (parti.length === 1 && !parti[0].strain) return tts(voce, parti[0].text, model, setari);
+  const { mkdtemp, rm } = await import('node:fs/promises');
+  const { execFileSync } = await import('node:child_process');
+  const os = await import('node:os');
+  const tmp = await mkdtemp(path.join(os.tmpdir(), 'voce-'));
+  try {
+    const fisiere = [];
+    for (const [k, b] of parti.entries()) {
+      const opt = { limba, inainte: parti.slice(0, k).map((x) => x.text).join(' ') || undefined, dupa: parti.slice(k + 1).map((x) => x.text).join(' ') || undefined };
+      const audio = b.strain ? await tts(voce, b.text, MODEL_STRAIN, setari, opt) : await tts(voce, b.text, model, setari, opt);
+      const f = path.join(tmp, `${k}.mp3`);
+      await writeFile(f, audio);
+      fisiere.push(f);
+    }
+    const iesire = path.join(tmp, 'tot.mp3');
+    const intrari = fisiere.flatMap((f) => ['-i', f]);
+    const filtru = `${fisiere.map((_, k) => `[${k}:a]`).join('')}concat=n=${fisiere.length}:v=0:a=1`;
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...intrari, '-filter_complex', filtru, '-ar', '44100', '-ac', '1', '-b:a', '64k', iesire]);
+    return await readFile(iesire);
+  } finally {
+    await rm(tmp, { recursive: true, force: true });
+  }
 }
 
 const [comanda, ...rest] = process.argv.slice(2);
@@ -60,16 +122,23 @@ async function genereaza(id, a) {
   await mkdir(dosar, { recursive: true });
   const harta = {};
   let noi = 0, caractere = 0;
+  const limba = M.LECTIE.limba;
   for (const { cine, text } of C.replici(M)) {
     const voce = voci[cine];
-    const fisier = createHash('sha1').update(`${voce}|${model}|${text}`).digest('hex').slice(0, 14) + '.mp3';
+    const parti = limba ? bucati(text, M.STRAINE) : [{ text, strain: false }];
+    const mixt = parti.some((b) => b.strain);
+    const fisier = createHash('sha1').update(`${voce}|${model}|${text}${mixt ? `|${limba}|${MODEL_STRAIN}|${JSON.stringify(parti)}` : ''}`).digest('hex').slice(0, 14) + '.mp3';
     harta[`${cine}|${text}`] = fisier;
     const unde = path.join(dosar, fisier);
     if (await access(unde).then(() => true, () => false)) continue;
-    if (a.proba) { noi++, (caractere += text.length); continue; }
-    await writeFile(unde, await tts(voce, text, model, SETARI[cine[0]]));
+    if (a.proba) {
+      noi++, (caractere += text.length);
+      if (a.arata && mixt) console.log(`  ${cine}  ${parti.map((b) => (b.strain ? `[${b.text}]` : b.text)).join(' ')}`);
+      continue;
+    }
+    await writeFile(unde, mixt ? await ttsMixt(voce, parti, model, SETARI[cine[0]], limba) : await tts(voce, text, model, SETARI[cine[0]]));
     noi++, (caractere += text.length);
-    process.stdout.write(`✓ ${id} ${cine}  ${text.slice(0, 60)}\n`);
+    process.stdout.write(`✓ ${id} ${cine}  ${mixt ? parti.map((b) => (b.strain ? `[${b.text}]` : b.text)).join(' ') : text}`.slice(0, 160) + '\n');
   }
   if (!a.proba) {
     await writeFile(path.join(dosar, 'voci.json'), JSON.stringify(harta, null, 1) + '\n');

@@ -285,9 +285,19 @@ router.post('/copii/:id/leaga', (req, res) => {
 });
 
 // ---------- drumul ----------
-router.get('/copii/:id/drum', (req, res) => {
+router.get('/copii/:id/drum', async (req, res) => {
   const s = copilul(req);
-  res.json({ ...F.drumCopil(s), promisiune: Pr.stare(s.id) });
+  const d = F.drumCopil(s);
+  // „ușa Acasă”: lecțiile care au lecție animată o arată înaintea exercițiilor
+  await LA.incarca();
+  const vazute = new Set(all("SELECT DISTINCT ref FROM stele_copil WHERE student_id = ? AND sursa = 'animata'", s.id).map((r) => r.ref));
+  for (const m of d.materii)
+    for (const u of m.unitati)
+      for (const l of u.lectii) {
+        const a = LA.dupaCatalog(l.id);
+        if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id) };
+      }
+  res.json({ ...d, promisiune: Pr.stare(s.id) });
 });
 
 router.post('/copii/:id/lectie/:lesson/start', (req, res) => {
