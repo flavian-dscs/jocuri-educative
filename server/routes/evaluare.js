@@ -1,0 +1,59 @@
+'use strict';
+// Evaluarea clasei: testele de unitate (create ca „teme” de tip test) și calificativele propuse / puse.
+const express = require('express');
+const { one, log } = require('../db');
+const { HttpError, requireUser, getClassOr404, requireClassAccess } = require('../auth');
+const { className } = require('../domain');
+const Ev = require('../evaluare');
+
+const router = express.Router();
+router.use(requireUser);
+
+function clasa(req, id = req.params.id) {
+  const cls = getClassOr404(id);
+  requireClassAccess(req.user, cls);
+  return cls;
+}
+function testul(req) {
+  const h = one("SELECT * FROM homework WHERE id = ? AND kind = 'test'", Number(req.params.id));
+  if (!h) throw new HttpError(404, 'Testul nu există.');
+  clasa(req, h.class_id);
+  return h;
+}
+const prinde = (fn) => {
+  try {
+    return fn();
+  } catch (e) {
+    if (e.status) throw new HttpError(e.status, e.message);
+    throw e;
+  }
+};
+
+router.get('/classes/:id/evaluare', (req, res) => {
+  const cls = clasa(req);
+  res.json({ clasa: { id: cls.id, name: className(cls), grade: cls.grade }, unitati: Ev.unitati(cls), praguri: Ev.PRAGURI });
+});
+
+router.get('/teste/:id', (req, res) => res.json(Ev.rezultateTest(testul(req))));
+
+router.put('/teste/:id/calificative', (req, res) => {
+  const h = testul(req);
+  const n = prinde(() => Ev.puneLaTest(h, req.user.id, req.body?.calificative));
+  log(req.user.id, h.org_id, 'calificative la test', { test: h.title, puse: n });
+  res.json({ ok: true, puse: n, ...Ev.rezultateTest(h) });
+});
+
+router.get('/classes/:id/calificative', (req, res) => {
+  const cls = clasa(req);
+  res.json({ clasa: { id: cls.id, name: className(cls), grade: cls.grade }, ...Ev.calificativePerioada(cls, String(req.query.perioada || '')) });
+});
+
+router.put('/classes/:id/calificative', (req, res) => {
+  const cls = clasa(req);
+  const b = req.body || {};
+  const n = prinde(() => Ev.punePePerioada(cls, req.user.id, String(b.perioada || ''), String(b.subject || ''), b.calificative));
+  log(req.user.id, cls.org_id, 'calificative pe perioadă', { clasa: className(cls), materie: b.subject, perioada: b.perioada, puse: n });
+  res.json({ ok: true, puse: n, ...Ev.calificativePerioada(cls, String(b.perioada || '')) });
+});
+
+module.exports = router;

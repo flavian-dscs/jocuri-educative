@@ -6,6 +6,7 @@ import { numeMaterie, procentBara } from '../materii-nume.js';
 import { studentCell } from './school.js';
 import { temaNoua } from './teme.js';
 import { biletCard } from './bilet.js';
+import { calificativeCard } from './evaluare.js';
 import { fisaNoua } from './fisa.js';
 
 function go(path) {
@@ -106,6 +107,7 @@ export async function raportPage({ params }) {
       head,
       card('Perioada', perioada),
     biletCard(c, true),
+    calificativeCard(c),
       card(
         'Încă nu sunt răspunsuri',
         h(
@@ -128,6 +130,7 @@ export async function raportPage({ params }) {
     head,
     card('Perioada', perioada),
     biletCard(c, true),
+    calificativeCard(c),
     h(
       'div',
       { class: 'tiles' },

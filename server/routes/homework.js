@@ -31,6 +31,10 @@ const licentaOk = (orgId) => ['activa', 'expira_curand'].includes(licenseState(o
 
 /** Biletul de ieșire: puțin XP, doar pentru participare (nu contează câte sunt corecte). */
 const RECOMPENSA_BILET = { xp: 10, coins: 1 };
+/** Testul de unitate: tot pentru participare (nota o dă învățătorul, nu jocul). */
+const RECOMPENSA_TEST = { xp: 25, coins: 3 };
+/** Biletul și testul de unitate: aceleași întrebări pentru toți, trimise o singură dată. */
+const cuIntrebariFixe = (kind) => kind === 'bilet' || kind === 'test';
 const FEEDBACK = ['bine', 'aproape', 'greu'];
 const json = (v, implicit) => {
   try {
@@ -141,18 +145,28 @@ prof.post('/classes/:id/homework', (req, res) => {
   if (!licentaOk(cls.org_id)) throw new HttpError(402, 'Licența școlii nu este activă.');
   const b = req.body || {};
   const lessons = [...new Set(Array.isArray(b.lessons) ? b.lessons.map(String) : [])];
-  if (lessons.length > 12 || lessons.some((l) => !LECTIE.test(l))) throw new HttpError(400, 'Lecțiile alese nu sunt valide.');
+  if (lessons.length > (b.kind === 'test' ? 40 : 12) || lessons.some((l) => !LECTIE.test(l))) throw new HttpError(400, 'Lecțiile alese nu sunt valide.');
   const subjects = [...new Set(Array.isArray(b.subjects) ? b.subjects.map(String) : [])];
   if (subjects.some((s) => !MATERII.includes(s))) throw new HttpError(400, 'Materiile alese nu sunt valide.');
-  if (!lessons.length && !subjects.length) throw new HttpError(400, 'Alege cel puțin o lecție sau o materie.');
+  if (!lessons.length && !subjects.length && b.kind !== 'test') throw new HttpError(400, 'Alege cel puțin o lecție sau o materie.');
   const grade = cls.grade >= 1 && cls.grade <= 4 ? cls.grade : int(b.grade, 'Clasa', { min: 1, max: 4 });
-  const kind = oneOf(b.kind || 'tema', 'Tipul', ['tema', 'bilet', 'fisa']);
+  const kind = oneOf(b.kind || 'tema', 'Tipul', ['tema', 'bilet', 'fisa', 'test']);
   const bilet = kind === 'bilet';
   const fisa = kind === 'fisa';
+  const test = kind === 'test';
+  // testul de unitate: lecțiile unei unități din catalog, pentru clasa aceasta
+  let unitate = null;
+  if (test) {
+    const C = require('../catalog').catalog();
+    unitate = String(b.unitate || '');
+    const din = C.unitati.get(unitate);
+    if (!din || !unitate.startsWith(`${grade}|`)) throw new HttpError(400, 'Alege o unitate a clasei.');
+    lessons.splice(0, lessons.length, ...din.filter((id) => !lessons.length || lessons.includes(id)));
+  }
   // încălzirea de recapitulare = un bilet cu 5 întrebări din lecțiile de reluat
   const eRecap = bilet && b.recap === true;
   if (eRecap && !lessons.length) throw new HttpError(400, 'Alege lecțiile de recapitulat.');
-  const count = eRecap ? 5 : bilet ? oneOf(Number(b.count) || 3, 'Numărul de întrebări', [3, 5]) : fisa ? oneOf(Number(b.count) || 10, 'Numărul de exerciții', [6, 10, 15, 20]) : oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15, 20]);
+  const count = test ? oneOf(Number(b.count) || 10, 'Numărul de întrebări', [10, 15, 20]) : eRecap ? 5 : bilet ? oneOf(Number(b.count) || 3, 'Numărul de întrebări', [3, 5]) : fisa ? oneOf(Number(b.count) || 10, 'Numărul de exerciții', [6, 10, 15, 20]) : oneOf(Number(b.count) || 10, 'Numărul de întrebări', [5, 10, 15, 20]);
   const o = b.options || {};
   const options = fisa
     ? {
@@ -165,11 +179,13 @@ prof.post('/classes/:id/homework', (req, res) => {
       }
     : eRecap
       ? { recap: true }
-      : {};
+      : test
+        ? { unitate, subject: unitate.split('|')[1] }
+        : {};
   const level = oneOf(b.level || 'normal', 'Nivelul', ['normal', 'recapitulare']);
   const due = kind === 'tema' && b.due_on ? date(b.due_on, 'Termen') : null;
   if (due && due < azi()) throw new HttpError(400, 'Termenul nu poate fi în trecut.');
-  const title = str(b.title, bilet ? 'Titlul biletului' : fisa ? 'Titlul fișei' : 'Titlul temei', { max: 80 });
+  const title = str(b.title, bilet ? 'Titlul biletului' : fisa ? 'Titlul fișei' : test ? 'Titlul testului' : 'Titlul temei', { max: 80 });
   // după câte minute se închide singur biletul (0 = îl închide învățătorul)
   const minute = bilet ? oneOf(b.close_minutes == null ? 30 : Number(b.close_minutes), 'Închiderea biletului', [0, 10, 15, 20, 30, 45, 60]) : 0;
   // tema doar pentru unii elevi (ex. cei care au greșit la biletul de ieșire)
@@ -194,14 +210,14 @@ prof.post('/classes/:id/homework', (req, res) => {
     count,
     due,
     kind,
-    b.show_answers === false ? 0 : 1,
+    b.show_answers === false || (test && b.show_answers !== true) ? 0 : 1, // la test, răspunsurile se arată doar dacă vrea învățătorul
     bilet && !eRecap && b.feedback !== false ? 1 : 0,
     JSON.stringify(doar),
     bilet && minute ? new Date(Date.now() + minute * 60_000).toISOString() : null,
     JSON.stringify(options),
   );
-  if (!eRecap) recap.porneste(cls.id, lessons);
-  log(req.user.id, cls.org_id, eRecap ? 'recapitulare' : bilet ? 'bilet de ieșire' : fisa ? 'fișă de lucru' : 'temă creată', { [kind]: title, clasa: className(cls) });
+  if (!eRecap && !test) recap.porneste(cls.id, lessons);
+  log(req.user.id, cls.org_id, eRecap ? 'recapitulare' : bilet ? 'bilet de ieșire' : fisa ? 'fișă de lucru' : test ? 'test de unitate' : 'temă creată', { [kind]: title, clasa: className(cls) });
   res.status(201).json({ homework: temaOut(one('SELECT * FROM homework WHERE id = ?', Number(r.lastInsertRowid))) });
 });
 
@@ -395,7 +411,7 @@ prof.post('/homework/:id/hartie', (req, res) => {
   const h = getTema(req.params.id);
   const cls = getClassOr404(h.class_id);
   requireClassAccess(req.user, cls);
-  if (h.kind !== 'bilet') throw new HttpError(400, 'Doar biletele de ieșire au variantă pe hârtie.');
+  if (!cuIntrebariFixe(h.kind)) throw new HttpError(400, 'Doar biletele de ieșire și testele au variantă pe hârtie.');
   const intrebari = json(h.fixed, null);
   if (!intrebari) throw new HttpError(409, 'Întrebările biletului nu sunt încă pregătite. Deschide bilețelele sau proiecția și încearcă din nou.');
   const lista = Array.isArray(req.body?.rezultate) ? req.body.rezultate.slice(0, 200) : [];
@@ -496,7 +512,7 @@ function salveazaBilet(h, s, intrebari, alegeri, feedback, { suprascrie = false 
   const correct = alegeri.filter((v, i) => v === intrebari[i].correctIndex).length;
   const total = intrebari.length;
   const vechi = one('SELECT * FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id);
-  const reward = vechi ? { xp: 0, coins: 0 } : RECOMPENSA_BILET;
+  const reward = vechi ? { xp: 0, coins: 0 } : h.kind === 'test' ? RECOMPENSA_TEST : RECOMPENSA_BILET;
   answers.salveaza({ orgId: h.org_id, classId: h.class_id, studentId: s.id, homeworkId: h.id }, randuriBilet(intrebari, alegeri));
   if (vechi && suprascrie) {
     run("UPDATE homework_results SET correct = ?, total = ?, best_correct = ?, choices = ?, feedback = ?, last_at = datetime('now') WHERE homework_id = ? AND student_id = ?", correct, total, correct, JSON.stringify(alegeri), feedback, h.id, s.id);
@@ -531,7 +547,7 @@ pub.get('/tema/:code', (req, res) => {
   res.json({
     homework: { code: t.code, title: t.title, grade: t.grade, lessons: t.lessons, subjects: t.subjects, level: t.level, count: t.count, due_on: t.due_on, closed: t.closed || !licentaOk(h.org_id), kind: t.kind, show_answers: t.show_answers, feedback: t.feedback, options: t.options },
     class: { name: className(cls), school: one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name },
-    fixed: t.kind === 'bilet' || t.kind === 'fisa' || t.kind === 'tema' ? json(h.fixed, null) : null,
+    fixed: cuIntrebariFixe(t.kind) || t.kind === 'fisa' || t.kind === 'tema' ? json(h.fixed, null) : null,
     students: pentru.map((s) => ({ id: s.id, name: nume.get(s.id), varianta: varianta.get(s.id), gender: s.gender, level: progress(s.xp).level, done: facut.has(s.id) })),
     questions: prof,
   });
@@ -559,7 +575,7 @@ pub.post('/tema/:code/intrebari', (req, res) => {
     run('UPDATE homework SET fixed = ? WHERE id = ? AND fixed IS NULL', JSON.stringify(out), h.id);
     return res.json({ fixed: JSON.parse(one('SELECT fixed FROM homework WHERE id = ?', h.id).fixed) });
   }
-  if (h.kind !== 'bilet' && h.kind !== 'tema') throw new HttpError(400, 'Această temă nu are întrebări fixe.');
+  if (!cuIntrebariFixe(h.kind) && h.kind !== 'tema') throw new HttpError(400, 'Această temă nu are întrebări fixe.');
   if (h.fixed) return res.json({ fixed: JSON.parse(h.fixed) });
   const lista = (Array.isArray(req.body?.questions) ? req.body.questions : []).map((q) => answers.exercitiu({ ...q, potrivire: undefined })).filter(Boolean).map((x) => JSON.parse(x));
   if (lista.length !== h.count) throw new HttpError(400, 'Întrebările biletului nu sunt valide.');
@@ -600,22 +616,23 @@ pub.get('/qr.svg', async (req, res) => {
 pub.post('/tema/:code/trimite', (req, res) => {
   const h = temaDupaCod(req.params.code);
   const t = temaOut(h);
-  const bilet = t.kind === 'bilet';
+  const bilet = cuIntrebariFixe(t.kind);
+  const numeT = t.kind === 'test' ? 'Testul' : bilet ? 'Biletul' : 'Tema';
   if (t.kind === 'fisa') throw new HttpError(400, 'Fișa de lucru se completează pe hârtie.');
-  if (t.closed) throw new HttpError(409, bilet ? 'Biletul s-a închis.' : 'Tema s-a închis.');
+  if (t.closed) throw new HttpError(409, `${numeT} s-a închis.`);
   if (!licentaOk(h.org_id)) throw new HttpError(402, 'Tema nu mai poate fi trimisă.');
   const b = req.body || {};
   const s = one('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1', Number(b.student_id), h.class_id);
   if (!s || (t.only_students.length && !t.only_students.includes(s.id))) throw new HttpError(400, 'Alege-ți numele din listă.');
   if (bilet) {
     const intrebari = json(h.fixed, null);
-    if (!intrebari) throw new HttpError(409, 'Biletul nu este pregătit. Reîncarcă pagina.');
-    if (one('SELECT 1 FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id)) throw new HttpError(409, 'Ai trimis deja biletul. Mulțumesc!');
+    if (!intrebari) throw new HttpError(409, `${numeT} nu este pregătit. Reîncarcă pagina.`);
+    if (one('SELECT 1 FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id)) throw new HttpError(409, `Ai trimis deja ${numeT.toLowerCase()}. Mulțumesc!`);
     const alegeri = intrebari.map((q, i) => {
       const v = b.choices?.[i];
       return Number.isInteger(v) && v >= 0 && v < q.choices.length ? v : null;
     });
-    if (alegeri.some((v) => v == null)) throw new HttpError(400, 'Răspunde la toate întrebările înainte să trimiți biletul.');
+    if (alegeri.some((v) => v == null)) throw new HttpError(400, `Răspunde la toate întrebările înainte să trimiți ${numeT.toLowerCase()}.`);
     const fb = FEEDBACK.includes(b.feedback) ? b.feedback : null;
     const r = tx(() => salveazaBilet(h, s, intrebari, alegeri, fb));
     const before = progress(s.xp);

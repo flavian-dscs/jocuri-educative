@@ -71,6 +71,11 @@
   .biletel h3 { font-size: 14px; margin: 0 0 4px; }
   .biletel .q { margin-top: 6px; }
   .biletel .opt { display: inline-block; margin-right: 10px; }
+  .biletele.test { grid-template-columns: 1fr; }
+  .biletele.test .biletel { border: none; border-bottom: 1.5px dashed #888; padding: 6mm 4mm; font-size: 14px; break-after: page; }
+  .biletele.test .biletel h3 { font-size: 18px; }
+  .biletele.test .q { margin-top: 10px; }
+  .calif-loc { float: right; font-weight: 700; }
   .biletel .cerc { display: inline-block; width: 1.4em; height: 1.4em; border: 1.5px solid #000; border-radius: 50%; text-align: center; line-height: 1.3em; font-weight: 800; margin-right: 3px; }
   /* fișa de lucru */
   .fisa-pagina { background: #fff; color: #000; padding: 14px 18px; font-size: 14px; line-height: 1.45; break-after: page; max-width: 210mm; margin: 0 auto 14px; box-shadow: 0 1px 6px rgba(0,0,0,.15); }
@@ -196,7 +201,7 @@
       if (MOD === 'fisa' || MOD === 'pregateste') return fisaTipar(d);
       return arata(antet(d, e('p', { class: 'centru' }, 'Aceasta este o fișă de lucru pe hârtie. Cere-o de la învățător.')));
     }
-    if (t.kind === 'bilet') {
+    if (t.kind === 'bilet' || t.kind === 'test') {
       try {
         if (!d.fixed) d.fixed = await fixeaza(d);
       } catch (err) {
@@ -328,12 +333,17 @@
     return r.fixed;
   }
 
+  /** Iconița de lângă titlu: 🔥 provocarea, 🎟️ biletul, 🔁 încălzirea, 📋 testul de unitate, 📝 tema. */
+  function iconTema(t) {
+    return t.kind === 'zi' ? '🔥 ' : t.kind === 'test' ? '📋 ' : t.kind === 'bilet' ? (t.options?.recap ? '🔁 ' : '🎟️ ') : '📝 ';
+  }
+
   function antet(d, extra) {
-    return card(e('h1', {}, d.homework.kind === 'zi' ? '🔥 ' : d.homework.kind === 'bilet' ? (d.homework.options?.recap ? '🔁 ' : '🎟️ ') : '📝 ', d.homework.title), e('p', { class: 'sub' }, [d.class.name, d.class.school].filter(Boolean).join(' · ')), d.homework.due_on ? e('p', { class: 'sub' }, `Termen: ${new Date(d.homework.due_on + 'T12:00').toLocaleDateString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long' })}`) : null, extra);
+    return card(e('h1', {}, iconTema(d.homework), d.homework.title), e('p', { class: 'sub' }, [d.class.name, d.class.school].filter(Boolean).join(' · ')), d.homework.due_on ? e('p', { class: 'sub' }, `Termen: ${new Date(d.homework.due_on + 'T12:00').toLocaleDateString('ro-RO', { weekday: 'long', day: 'numeric', month: 'long' })}`) : null, extra);
   }
 
   function alegeNume(d) {
-    if (d.homework.kind === 'bilet') return alegeNumeBilet(d);
+    if (d.homework.kind === 'bilet' || d.homework.kind === 'test') return alegeNumeBilet(d);
     if (d.homework.closed) return arata(antet(d, e('p', { class: 'eroare' }, 'Tema s-a închis. Poți să o exersezi, dar nu se mai trimite.')), card(e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => intrebari(d, null) }, 'Exersează ▶'))));
     const ultim = Number(localStorage.getItem('je:tema-elev'));
     const zi = d.homework.kind === 'zi';
@@ -367,7 +377,7 @@
   function bara(d, elev) {
     const J = window.Joc;
     const btnCitire = e('button', { class: `btn-mic ${citireAuto(d.homework.grade) ? 'activ' : ''}`, title: 'Citește automat întrebările', onclick: (ev) => { localStorage.setItem('jocuri:citire', citireAuto(d.homework.grade) ? '0' : '1'); ev.currentTarget.classList.toggle('activ', citireAuto(d.homework.grade)); if (!citireAuto(d.homework.grade)) J.opresteVocea(); } }, '📢');
-    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, d.homework.kind === 'zi' ? '🔥 ' : d.homework.kind === 'bilet' ? (d.homework.options?.recap ? '🔁 ' : '🎟️ ') : '📝 ', elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, 'speechSynthesis' in window ? btnCitire : null, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
+    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, iconTema(d.homework), elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, 'speechSynthesis' in window ? btnCitire : null, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
   }
 
   function intrebari(d, elev, zi = null) {
@@ -589,9 +599,10 @@
 
   // =================================================================== 🎟️ BILETUL DE IEȘIRE
   function alegeNumeBilet(d) {
-    if (d.homework.closed) return arata(antet(d, e('p', { class: 'eroare' }, 'Biletul s-a închis. Mulțumesc!')));
+    const test = d.homework.kind === 'test';
+    if (d.homework.closed) return arata(antet(d, e('p', { class: 'eroare' }, test ? 'Testul s-a închis. Mulțumesc!' : 'Biletul s-a închis. Mulțumesc!')));
     arata(
-      antet(d, e('p', { class: 'centru' }, `${d.homework.count} întrebări despre lecția de azi. Răspunde singur, fără grabă.`)),
+      antet(d, e('p', { class: 'centru' }, test ? `Test de unitate: ${d.homework.count} întrebări. Citește cu atenție, răspunde singur și nu te grăbi. Poți schimba răspunsul până apeși „Următoarea”.` : `${d.homework.count} întrebări despre lecția de azi. Răspunde singur, fără grabă.`)),
       card(
         e('h2', { class: 'centru' }, 'Cine ești?'),
         e('div', { class: 'nume-grila' }, d.students.map((s) => e('button', { class: `nume-btn ${s.done ? 'facut' : ''}`, disabled: s.done, onclick: () => bilet(d, s) }, e('span', { class: 'av' }, s.gender === 'F' ? '👧' : '👦'), s.name, s.done ? e('small', {}, '✅ trimis') : null))),
@@ -635,7 +646,7 @@
       zona.replaceChildren(e('h2', { class: 'centru' }, 'Cum ți s-a părut lecția de azi?'), e('div', { class: 'fb-grila' }, FB.map(([k, em, txt]) => e('button', { class: 'fb-btn', onclick: () => trimite(k) }, e('b', {}, em), txt))));
     }
     async function trimite(feedback) {
-      zona.replaceChildren(e('p', { class: 'centru' }, 'Se trimite biletul…'));
+      zona.replaceChildren(e('p', { class: 'centru' }, t.kind === 'test' ? 'Se trimite testul…' : 'Se trimite biletul…'));
       const trimis = { code: t.code, student_id: elev.id, choices: alegeri, feedback };
       try {
         const r = await cere(`/api/tema/${encodeURIComponent(t.code)}/trimite`, trimis);
@@ -646,7 +657,7 @@
           const l = netrimise().filter((x) => !(x.code === trimis.code && x.student_id === trimis.student_id));
           localStorage.setItem(NETRIMISE, JSON.stringify([...l, trimis].slice(-10)));
         }
-        zona.replaceChildren(e('p', { class: 'eroare' }, err.message, err.offline ? ' Biletul e păstrat și se trimite singur când revine internetul.' : ''), e('div', { class: 'rand-btn' }, err.offline ? null : e('button', { class: 'btn-mare', onclick: () => trimite(feedback) }, 'Încearcă din nou'), e('button', { class: 'btn-mic', onclick: () => alegeNume(d) }, 'Înapoi')));
+        zona.replaceChildren(e('p', { class: 'eroare' }, err.message, err.offline ? (t.kind === 'test' ? ' Testul e păstrat și se trimite singur când revine internetul.' : ' Biletul e păstrat și se trimite singur când revine internetul.') : ''), e('div', { class: 'rand-btn' }, err.offline ? null : e('button', { class: 'btn-mare', onclick: () => trimite(feedback) }, 'Încearcă din nou'), e('button', { class: 'btn-mic', onclick: () => alegeNume(d) }, 'Înapoi')));
       }
     }
     urmatoarea();
@@ -658,9 +669,9 @@
     window.Joc.sunet.victorie();
     arata(
       card(
-        e('div', { class: 'icon-mare centru' }, t.options?.recap ? '🔁' : '🎟️'),
-        e('h1', {}, 'Mulțumesc!'),
-        e('p', { class: 'sub' }, t.options?.recap ? 'Răspunsurile au ajuns la învățător.' : 'Biletul a ajuns la învățător.'),
+        e('div', { class: 'icon-mare centru' }, iconTema(t).trim()),
+        e('h1', {}, t.kind === 'test' ? 'Bravo, ai terminat testul!' : 'Mulțumesc!'),
+        e('p', { class: 'sub' }, t.options?.recap ? 'Răspunsurile au ajuns la învățător.' : t.kind === 'test' ? 'Testul a ajuns la învățător.' : 'Biletul a ajuns la învățător.'),
         t.show_answers ? e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`) : null,
         r.xp ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `💰 +${r.coins}`)) : null,
         greseli.length
@@ -689,7 +700,7 @@
       } else {
         corp = [e('div', { class: 'enunt' }, 'Cum ți s-a părut lecția de azi?'), e('div', { class: 'lit-grila', style: { gridTemplateColumns: '1fr 1fr 1fr' } }, FB.map(([, em, txt]) => e('div', { class: 'lit', style: { flexDirection: 'column' } }, e('span', { style: { fontSize: '4rem' } }, em), txt))), e('p', { class: 'sub' }, 'Încercuiește pe bilețel.')];
       }
-      app.replaceChildren(e('header', { class: 'bara' }, e('div', { class: 'titlu' }, t.options?.recap ? '🔁 ' : '🎟️ ', t.title), e('div', { class: 'bara-dreapta' }, e('span', { class: 'muted' }, `cu tableta: ${location.host}/tema · cod ${t.code}`))), e('main', { class: 'proiectie' }, ...corp, nav));
+      app.replaceChildren(e('header', { class: 'bara' }, e('div', { class: 'titlu' }, iconTema(t), t.title), e('div', { class: 'bara-dreapta' }, e('span', { class: 'muted' }, `cu tableta: ${location.host}/tema · cod ${t.code}`))), e('main', { class: 'proiectie' }, ...corp, nav));
     }
     document.addEventListener('keydown', (ev) => {
       const pagini = lista.length + (t.feedback ? 1 : 0);
@@ -703,18 +714,19 @@
   /** Bilețelele de tipărit: câte unul pentru fiecare elev, cu întrebările și variantele de încercuit. */
   function biletele(d) {
     const t = d.homework;
+    const test = t.kind === 'test'; // testul: o foaie pentru fiecare elev
     const data = new Date().toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' });
     const unul = (nume) =>
       e(
         'div',
         { class: 'biletel' },
-        e('h3', {}, '🎟️ Bilet de ieșire · ', t.title),
-        e('div', {}, e('b', {}, nume || 'Nume: ______________________'), ` · ${data}`),
+        e('h3', {}, test ? '📋 Test de unitate · ' : '🎟️ Bilet de ieșire · ', t.title),
+        e('div', {}, e('b', {}, nume || 'Nume: ______________________'), ` · ${data}`, test ? e('span', { class: 'calif-loc' }, 'Calificativ: ______') : null),
         d.fixed.map((q, i) => e('div', { class: 'q' }, e('b', {}, `${i + 1}. `, q.visual ? `${q.visual} ` : '', q.prompt), e('div', {}, q.choices.map((c, j) => e('span', { class: 'opt' }, e('span', { class: 'cerc' }, LITERE[j]), c))))),
         t.feedback ? e('div', { class: 'q' }, e('b', {}, 'Cum ți s-a părut lecția? '), FB.map(([, em]) => e('span', { class: 'opt', style: { fontSize: '16px' } }, '◯ ', em))) : null,
       );
     app.replaceChildren(
-      e('main', { class: 'foaie' }, e('div', { class: 'nu-tipari rand-btn', style: { margin: '10px 0' } }, e('button', { class: 'btn-mare', onclick: () => print() }, '🖨️ Tipărește'), e('span', { class: 'muted' }, `${d.students.length} bilețele cu nume + 2 goale. Elevii încercuiesc litera; apoi treci răspunsurile în platformă.`)), e('div', { class: 'biletele' }, d.students.map((s) => unul(s.name)), unul(''), unul(''))),
+      e('main', { class: 'foaie' }, e('div', { class: 'nu-tipari rand-btn', style: { margin: '10px 0' } }, e('button', { class: 'btn-mare', onclick: () => print() }, '🖨️ Tipărește'), e('span', { class: 'muted' }, test ? `${d.students.length} foi de test cu nume + 2 goale. Elevii încercuiesc litera; apoi treci răspunsurile în platformă.` : `${d.students.length} bilețele cu nume + 2 goale. Elevii încercuiesc litera; apoi treci răspunsurile în platformă.`)), e('div', { class: `biletele ${test ? 'test' : ''}` }, d.students.map((s) => unul(s.name)), unul(''), unul(''))),
     );
   }
 

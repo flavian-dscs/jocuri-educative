@@ -749,6 +749,21 @@ function open(file = DB_FILE) {
   )`);
   db.exec('CREATE INDEX IF NOT EXISTS idx_promisiuni ON promisiuni(student_id, id)');
   if (!coloane('parents').includes('raport_sapt_la')) db.exec('ALTER TABLE parents ADD COLUMN raport_sapt_la TEXT'); // lunea ultimului raport săptămânal trimis
+  // calificativele: la fiecare test de unitate (homework_id) și pe o perioadă (modul / an școlar), puse de învățător
+  db.exec(`CREATE TABLE IF NOT EXISTS calificative (
+    id          INTEGER PRIMARY KEY AUTOINCREMENT,
+    class_id    INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+    student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+    subject     TEXT NOT NULL,
+    homework_id INTEGER REFERENCES homework(id) ON DELETE CASCADE,
+    perioada    TEXT,
+    calificativ TEXT NOT NULL CHECK (calificativ IN ('FB', 'B', 'S', 'I')),
+    user_id     INTEGER REFERENCES users(id) ON DELETE SET NULL,
+    updated_at  TEXT NOT NULL DEFAULT (datetime('now'))
+  )`);
+  db.exec('CREATE UNIQUE INDEX IF NOT EXISTS ux_calificative_test ON calificative(student_id, homework_id) WHERE homework_id IS NOT NULL');
+  db.exec('CREATE UNIQUE INDEX IF NOT EXISTS ux_calificative_perioada ON calificative(student_id, subject, perioada) WHERE perioada IS NOT NULL');
+  db.exec('CREATE INDEX IF NOT EXISTS idx_calificative_clasa ON calificative(class_id, subject)');
   // întrebări împărtășite cu învățătorii din alte școli (❤️ și copiere în școala ta)
   if (!coloane('questions').includes('shared_at')) db.exec('ALTER TABLE questions ADD COLUMN shared_at TEXT');
   if (!coloane('questions').includes('copiata_din')) db.exec('ALTER TABLE questions ADD COLUMN copiata_din INTEGER');

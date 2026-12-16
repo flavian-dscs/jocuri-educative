@@ -212,7 +212,7 @@ export async function biletLive(cls, id, onChange, opt = {}) {
 }
 
 /** Varianta pe hârtie: învățătorul bifează ce a încercuit fiecare elev. */
-function hartie(d, dupa) {
+export function hartie(d, dupa) {
   const qs = d.questions;
   const stare = new Map(d.students.map((s) => [s.id, { choices: qs.map((_, i) => s.result?.choices?.[i] ?? null), feedback: s.result?.feedback || null }]));
   const modificati = new Set();
@@ -237,7 +237,7 @@ function hartie(d, dupa) {
   const err = h('div', { class: 'form-error' });
   const salveaza = h('button', { class: 'btn btn-primary' }, '💾 Salvează');
   const m = modal({
-    title: '✍️ Răspunsurile de pe bilețele',
+    title: d.homework.kind === 'test' ? '✍️ Răspunsurile de pe foile de test' : '✍️ Răspunsurile de pe bilețele',
     wide: true,
     body: h('div', { class: 'stack' }, h('p', { class: 'muted' }, 'Apasă litera încercuită de fiecare elev (albastru = corect, roșu = greșit). Apasă din nou ca să ștergi. Elevii fără nicio literă nu sunt socotiți.'), tabel, err),
     actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță'), salveaza],
@@ -248,7 +248,7 @@ function hartie(d, dupa) {
     try {
       const rezultate = [...modificati].map((id) => ({ student_id: id, ...stare.get(id) }));
       const r = await api.post(`/homework/${d.homework.id}/hartie`, { rezultate });
-      toast(`Am salvat ${r.salvate} ${r.salvate === 1 ? 'bilet' : 'bilete'}.`);
+      toast(d.homework.kind === 'test' ? `Am salvat ${r.salvate} ${r.salvate === 1 ? 'test' : 'teste'}.` : `Am salvat ${r.salvate} ${r.salvate === 1 ? 'bilet' : 'bilete'}.`);
       m.close();
       dupa?.();
     } catch (ex) {

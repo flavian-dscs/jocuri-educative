@@ -20,6 +20,7 @@ import { adeverintaPagina } from './views/adeverinta.js';
 import { licentePagina } from './views/licente.js';
 import { jurnalPagina, utilizareScoala } from './views/utilizare.js';
 import { temePagina } from './views/teme-sezon.js';
+import { evaluarePagina } from './views/evaluare.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
@@ -67,6 +68,8 @@ const routes = [
   ['/clasa/:id/atelier', atelierPagina],
   ['/clasa/:id/galerie', galeriePagina],
   ...['recapitulare', 'teme', 'fise', 'bilet', 'provocarea-zilei', 'harta', 'diplome', 'parinti'].map((k) => [`/clasa/:id/${k}`, classroom.sectiuneClasa(k)]),
+  ['/clasa/:id/teste', evaluarePagina],
+  ['/clasa/:id/calificative', evaluarePagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
   ['/elev/:id', classroom.studentPage],
@@ -422,11 +425,13 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/teme`, '📝', 'Teme pentru acasă'),
       navLink(`${b}/fise`, '📄', 'Fișe de lucru'),
       navLink(`${b}/bilet`, '🎟️', 'Bilet de ieșire'),
+      navLink(`${b}/teste`, '📋', 'Teste de unitate'),
       navLink(`${b}/provocarea-zilei`, '🔥', 'Provocarea zilei'),
       navLink(`${b}/harta`, '🗺️', 'Harta clasei'),
       navLink(`${b}/diplome`, '🏆', 'Diplome'),
       titlu('Rapoarte și părinți'),
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
+      navLink(`${b}/calificative`, '🏅', 'Calificative'),
       navLink(`${b}/parinti`, '📬', 'Raport pentru părinți'),
       navLink(`${b}/sedinta`, '🗂️', 'Fișe pentru ședință'),
     ].filter(Boolean));
