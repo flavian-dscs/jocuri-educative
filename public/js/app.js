@@ -409,6 +409,8 @@ function meniuClasa(orgId, path, navLink) {
       navLink(b, '🏫', c && clase.length === 1 ? c.name : 'Pagina clasei', true),
       titlu('Pe tablă'),
       navLink(`${b}/azi`, '📋', 'Ce facem azi'),
+      // lecțiile animate sunt o pagină separată (pe tot ecranul), deci se deschid într-o filă nouă
+      h('a', { href: '/lectie-animata.html', target: '_blank', rel: 'noopener', title: 'Lecții animate', class: 'nav-link' }, h('span', { class: 'ico' }, '🎬'), h('span', { class: 'nav-text' }, 'Lecții animate')),
       navLink(`${b}/stele`, '⭐', 'Steluțele clasei'),
       navLink(`${b}/povesti`, '📚', 'Cărți de citit'),
       navLink(`${b}/scriem`, '✍️', 'Scriem literele'),

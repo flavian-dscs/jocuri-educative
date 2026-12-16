@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lecție animată · Adunarea cu trecere peste 10</title>
+<title>Lecții animate · sKOOLplay</title>
 <link rel="icon" href="/img/icon-192.png">
 <style>
   * { box-sizing: border-box; }
@@ -114,10 +114,31 @@
   .ex-q { font-size: 76px; font-weight: 900; color: #1e3a8a; margin: 6px 0 16px; }
   .ajutor { margin-top: 16px; font-size: 26px; color: #92400e; background: #fffbeb; border-radius: 16px; padding: 12px 16px; }
   .nota { color: #94a3b8; font-size: 18px; margin-top: 14px; }
+  /* tabla generală: obiecte (x, y = centrul) */
+  .ob { position: absolute; width: max-content; display: flex; flex-direction: column; align-items: center; gap: 2px; transform: translate(-50%, -50%) scale(.2); opacity: 0; transition: left .9s cubic-bezier(.5,1.4,.5,1), top .9s cubic-bezier(.5,1.4,.5,1), transform .5s, opacity .5s; pointer-events: none; color: #fff; text-align: center; }
+  .ob.vizibil { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  .ob .e { line-height: 1; filter: drop-shadow(0 3px 2px rgba(0,0,0,.25)); }
+  .ob img { object-fit: contain; filter: drop-shadow(0 3px 3px rgba(0,0,0,.3)); }
+  .ob .w { font-family: "Segoe Print", "Comic Sans MS", cursive; font-weight: 700; white-space: nowrap; text-shadow: 0 0 2px rgba(255,255,255,.5); }
+  .ob .w.box { font-family: inherit; font-weight: 900; background: #fffbea; color: #1f2937; padding: 6px 16px; border-radius: 14px; box-shadow: 0 4px 0 rgba(0,0,0,.25); text-shadow: none; }
+  .ob small { font: 700 22px "Segoe Print", "Comic Sans MS", cursive; color: #fff; opacity: .92; white-space: nowrap; }
+  .ob.pulseaza > * { animation: tresare .8s infinite; }
+  .ob.taiat::after { content: ''; position: absolute; left: -8px; right: -8px; top: 50%; height: 7px; background: #ef4444; border-radius: 4px; transform: rotate(-18deg); }
+  .var.lung button { font-size: 30px; min-width: 0; padding: 14px 22px; }
+  .ex-q.lung { font-size: 42px; line-height: 1.2; }
+  /* lista lecțiilor */
+  .lista-lectii .card { width: 1400px; max-height: 840px; overflow: auto; }
+  .grila-lectii { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: left; }
+  .lectie-card { display: grid; grid-template-columns: 86px 1fr; grid-template-rows: auto auto; column-gap: 12px; align-items: center; padding: 10px 14px; border-radius: 18px; border: 3px solid #e2e8f0; text-decoration: none; color: #1f2937; background: #fff; }
+  .lectie-card:hover { border-color: #2563c9; background: #eff6ff; }
+  .lectie-card img { grid-row: span 2; width: 86px; height: 86px; object-fit: contain; }
+  .lectie-card b { font-size: 21px; line-height: 1.15; align-self: end; }
+  .lectie-card small { font-size: 16px; color: #64748b; font-weight: 700; align-self: start; }
 </style>
 </head>
 <body>
 <div id="cadru"></div>
+<script src="/js/emoji-rezerva.js" defer></script>
 <script type="module" src="/js/lectie-animata.js"></script>
 </body>
 </html>
