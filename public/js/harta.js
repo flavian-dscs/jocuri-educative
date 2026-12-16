@@ -3,6 +3,7 @@
 // date vine de la /api/.../harta (vezi server/harta.js).
 import { avatar } from './avatar.js';
 import { numeMaterie } from './materii-nume.js';
+import { imgMascotaMaterie } from './mascote.js';
 
 const ICON = {
   matematica: '🔢', romana: '📖', stiinte: '🔬', engleza: '🇬🇧', istorie: '🏰', geografie: '🌍', civica: '🤝', dezvoltare: '🌱', muzica: '🎵', arte: '🎨',
@@ -27,6 +28,8 @@ const CSS = `
 .harta-unitate small { display: block; opacity: .85; font-weight: 700; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }
 .harta-unitate b { font-size: 1.05rem; }
 .harta-unitate .steag { font-size: 1.6rem; flex: none; }
+.harta-unitate .steag .mascota { display: block; width: 52px; height: 52px; margin: -10px -4px; filter: drop-shadow(0 2px 2px rgb(0 0 0 / 25%)); }
+.harta-materii button .mascota { width: 30px; height: 30px; margin: -4px 0; }
 .harta-unitate.gata { background: #16a34a; box-shadow: 0 4px 0 #166534; }
 .harta-rand.deschis { z-index: 10; }
 .harta-rand { display: flex; justify-content: center; position: relative; min-height: 96px; align-items: flex-start; }
@@ -94,7 +97,7 @@ export function hartaEl(h, date, opt = {}) {
     sus.replaceChildren(
       ...materii.map((x) =>
         h('button', { type: 'button', role: 'tab', class: x.subject === ales ? 'ales' : '', 'aria-selected': String(x.subject === ales), onclick: () => ((ales = x.subject), deseneaza()) },
-          iconMaterie(x.subject), ' ', x.nume || numeMaterie(x.subject),
+          imgMascotaMaterie(x.subject, 30), x.nume || numeMaterie(x.subject),
           clasa ? null : h('small', {}, `${x.stiute}/${x.total}`)),
       ),
     );
@@ -151,7 +154,7 @@ export function hartaEl(h, date, opt = {}) {
           h('div', {}, h('small', {}, `Unitatea ${ui + 1}`), h('b', {}, u.titlu)),
           clasa ? (u.gata ? h('span', { class: 'steag', title: `${u.gata} copii au terminat unitatea` }, `🏁 ${u.gata}`) : null)
             : u.sari && opt.onSari ? h('button', { type: 'button', class: 'harta-sari', onclick: () => opt.onSari(m, ui, u) }, '⏩ Sari aici')
-            : h('span', { class: 'steag' }, gata ? '🏁' : iconMaterie(m.subject))),
+            : h('span', { class: 'steag' }, gata ? '🏁' : imgMascotaMaterie(m.subject, 52))),
       );
       for (const l of u.lectii) {
         const x = ZIGZAG[i++ % ZIGZAG.length];

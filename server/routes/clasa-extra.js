@@ -1,11 +1,12 @@
 'use strict';
-// Pentru clasă, pe tablă: steluțele clasei și planul zilei („Ce facem azi”).
+// Pentru clasă, pe tablă: steluțele clasei, planul zilei („Ce facem azi”) și lecțiile animate predate.
 const express = require('express');
 const { one, all, run, log } = require('../db');
 const { HttpError, requireUser, getClassOr404, requireClassAccess, requireOrgAdmin } = require('../auth');
 const { str, int, oneOf } = require('../validate');
 const stele = require('../stele');
 const sedinta = require('../sedinta');
+const { className } = require('../domain');
 
 const router = express.Router();
 router.use(requireUser);
@@ -58,7 +59,9 @@ const ziDin = (v) => {
 function pasDin(p, i) {
   if (!p || typeof p !== 'object') throw new HttpError(400, `Pasul ${i + 1} nu este bun.`);
   const link = p.link == null || p.link === '' ? null : String(p.link);
-  if (link && !/^\/(clasa|elev)\/[\w/-]+$/.test(link)) throw new HttpError(400, `Pasul ${i + 1}: linkul nu este bun.`);
+  // linkuri doar în aplicație: paginile clasei sau ale elevului, ori o lecție animată în Modul Predare
+  const bun = /^\/(clasa|elev)\/[\w/-]+$/.test(link || '') || /^\/lectie-animata\.html\?l=[a-z0-9-]{2,40}&mod=predare&clasa=\d+$/.test(link || '');
+  if (link && !bun) throw new HttpError(400, `Pasul ${i + 1}: linkul nu este bun.`);
   return {
     icon: str(p.icon, 'Iconița', { required: false, max: 12 }) || '📌',
     text: str(p.text, `Pasul ${i + 1}`, { max: 80 }),
@@ -92,6 +95,36 @@ router.put('/classes/:id/plan', (req, res) => {
     cls.id, zi, JSON.stringify(pasi),
   );
   res.json({ zi, pasi });
+});
+
+// ---------- lecțiile animate predate la clasă (Modul Predare) ----------
+const LECTIE_ID = /^[a-z0-9]+(-[a-z0-9]+){0,5}$/;
+const lectiiPredate = (classId) =>
+  all(
+    `SELECT lectie, COUNT(*) AS ori, MAX(created_at) AS ultima FROM class_lectii_predate
+     WHERE class_id = ? GROUP BY lectie ORDER BY ultima DESC`,
+    classId,
+  );
+
+router.get('/classes/:id/lectii-predate', (req, res) => {
+  const cls = clasa(req);
+  res.json({ clasa: { id: cls.id, name: className(cls), grade: cls.grade }, predate: lectiiPredate(cls.id) });
+});
+
+router.post('/classes/:id/lectii-predate', (req, res) => {
+  const cls = clasa(req);
+  const lectie = String(req.body?.lectie || '');
+  if (lectie.length > 40 || !LECTIE_ID.test(lectie)) throw new HttpError(400, 'Lecția nu este bună.');
+  // aceeași lecție, reluată în aceeași oră, se socotește o singură dată
+  const recent = one(
+    "SELECT id FROM class_lectii_predate WHERE class_id = ? AND lectie = ? AND created_at > datetime('now', '-60 minutes')",
+    cls.id, lectie,
+  );
+  if (!recent) {
+    run('INSERT INTO class_lectii_predate (class_id, lectie, user_id) VALUES (?, ?, ?)', cls.id, lectie, req.user.id);
+    log(req.user.id, cls.org_id, 'lecție animată predată', { clasa: cls.id, lectie });
+  }
+  res.status(recent ? 200 : 201).json({ predate: lectiiPredate(cls.id) });
 });
 
 // ---------- fișa pentru ședința cu părinții ----------

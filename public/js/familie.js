@@ -190,7 +190,7 @@ function intrare(tab = 'nou') {
   };
   pagina(
     card(
-      h('div', { class: 'f-erou' }, h('div', { class: 'logo' }, '🦉'), h('h1', {}, 'Învățăm acasă, prin joacă'), h('p', { class: 'f-sub' }, 'Lecțiile din programa clasele I–IV, pas cu pas. Copilul înaintează pe o hartă, iar tu vezi tot ce învață.')),
+      h('div', { class: 'f-erou' }, h('div', { class: 'logo' }, h('img', { class: 'f-sigla', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay' }), h('small', { class: 'f-by' }, 'by sKOOLvers')), h('h1', {}, 'Învățăm acasă, prin joacă'), h('p', { class: 'f-sub' }, 'Lecțiile din programa clasele I–IV, pas cu pas. Copilul înaintează pe o hartă, iar tu vezi tot ce învață.')),
       h('div', { class: 'f-tab', style: { marginTop: '14px' } },
         h('button', { type: 'button', class: nou ? 'ales' : '', onclick: () => intrare('nou') }, 'Cont nou'),
         h('button', { type: 'button', class: nou ? '' : 'ales', onclick: () => intrare('cont') }, 'Am deja cont')),
@@ -916,14 +916,14 @@ function diploma(c, d) {
   const titlu = F.loc && F.loc <= 3 ? `Locul ${['I', 'al II-lea', 'al III-lea'][F.loc - 1]}` : 'Finalist';
   const foaie = h('div', { class: 'f-tipar f-diploma' },
     h('div', { class: 'cadru' },
-      h('div', { class: 'sigla' }, '🦉'),
+      h('div', { class: 'sigla' }, h('img', { src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay' })),
       h('h1', {}, 'DIPLOMĂ'),
       h('p', {}, 'se acordă elevului / elevei'),
       h('h2', {}, c.first_name),
       h('p', {}, `pentru ${titlu.toLowerCase().startsWith('locul') ? `obținerea ${titlu === 'Locul I' ? 'locului I' : titlu.replace('Locul', 'locului')}` : 'calificarea în finală'} la`),
       h('h3', {}, d.concurs.nume),
       h('p', {}, `${CLASE[d.grade]} · ${F.scor} din 20 de răspunsuri corecte`),
-      h('p', { class: 'mic' }, `Jocuri educative · ${new Date(d.concurs.finala_at).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' })}`)));
+      h('p', { class: 'mic' }, `sKOOLplay · ${new Date(d.concurs.finala_at).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' })}`)));
   document.querySelector('.f-tipar')?.remove();
   document.body.append(foaie);
   window.print();

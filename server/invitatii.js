@@ -66,9 +66,9 @@ prof.post('/invitatii', requireUser, async (req, res) => {
     try {
       await E.trimite({
         to: email,
-        subject: `${req.user.name} te invită pe platforma Jocuri educative`,
-        html: E.sablon('Te invită un coleg', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>${org ? ` (${E.esc(org.name)})` : ''} folosește la clasă <b>Jocuri educative</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei, cu lecțiile din programa claselor 0–IV.</p><p>Te invită să le încerci și tu: școala ta primește <b>o lună gratuită</b>. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep luna gratuită'),
-        text: `${req.user.name} te invită pe platforma Jocuri educative (o lună gratuită pentru școala ta): ${link}`,
+        subject: `${req.user.name} te invită pe platforma sKOOLplay`,
+        html: E.sablon('Te invită un coleg', `<p>${salut}</p><p><b>${E.esc(req.user.name)}</b>${org ? ` (${E.esc(org.name)})` : ''} folosește la clasă <b>sKOOLplay</b>: jocuri pe tabla interactivă pentru ultimele 5–10 minute ale orei, cu lecțiile din programa claselor 0–IV.</p><p>Te invită să le încerci și tu: școala ta primește <b>o lună gratuită</b>. Linkul e valabil ${ZILE_VALABILA} de zile.</p>`, link, 'Încep luna gratuită'),
+        text: `${req.user.name} te invită pe platforma sKOOLplay (o lună gratuită pentru școala ta): ${link}`,
       });
       trimis = true;
     } catch {

@@ -1,5 +1,5 @@
 'use strict';
-// Serverul platformei „Jocuri educative”.
+// Serverul platformei „sKOOLplay”.
 const path = require('node:path');
 const express = require('express');
 const cookieParser = require('cookie-parser');

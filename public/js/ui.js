@@ -97,7 +97,10 @@ export const PLAN_LABEL = { demo: 'Demo', standard: 'Standard', premium: 'Premiu
 // ---------- Notificări ----------
 let toastBox;
 export function toast(message, type = 'ok') {
-  toastBox ??= document.body.appendChild(h('div', { class: 'toasts' }));
+  toastBox ??= h('div', { class: 'toasts' });
+  // în modul ecran întreg se vede doar elementul pus pe tot ecranul: mesajele trebuie să fie în el
+  const unde = document.fullscreenElement || document.body;
+  if (toastBox.parentNode !== unde) unde.append(toastBox);
   const t = h('div', { class: `toast ${type === 'error' ? 'error' : ''}` }, message);
   toastBox.append(t);
   setTimeout(() => t.remove(), type === 'error' ? 6000 : 3500);
@@ -124,7 +127,7 @@ export function modal({ title, body, actions = [], wide = false, onClose }) {
     ),
   );
   document.addEventListener('keydown', onKey);
-  document.body.append(back);
+  (document.fullscreenElement || document.body).append(back);
   back.querySelector('input, select, textarea')?.focus();
   return { close, el: back };
 }

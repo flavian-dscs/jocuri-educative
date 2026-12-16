@@ -2,6 +2,7 @@
 import { h, toast } from '../ui.js';
 import { catalogLectii, lectiiPeMaterii } from '../lectii.js';
 import { numeMaterie } from '../materii-nume.js';
+import { imgMascotaMaterie } from '../mascote.js';
 
 /** Materiile cu întrebări în jocuri, pe clase (aceleași ca Q.disponibile din jocuri; verificat în test/materii.test.js). */
 export const MATERII_CLASA = {
@@ -124,6 +125,7 @@ export function alegereLectii(cls, profQuestions) {
         return h(
           'button',
           { class: `fila ${activ ? 'activa' : ''}`, role: 'tab', 'aria-selected': String(activ), title: eExtra(g.subject) ? 'Extracurricular' : null, onclick: () => ((materieActiva = g.subject), deseneazaLectii()) },
+          imgMascotaMaterie(g.subject, 28, 'fila-mascota'),
           eExtra(g.subject) ? '🌟 ' : '',
           g.nume,
           n ? h('span', { class: 'fila-nr' }, String(n)) : null,

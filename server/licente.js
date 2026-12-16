@@ -380,7 +380,7 @@ async function mementouri() {
         const ok = await E.trimite({
           to: u.email,
           subject: `Licența ${l.org_name} expiră în ${ramase} zile`,
-          html: E.sablon('Licența expiră curând', `<p>Bună ziua, ${E.esc(u.name)}!</p><p>Licența școlii <b>${E.esc(l.org_name)}</b> pe Jocuri educative expiră pe <b>${fmt(l.ends_on)}</b> (peste ${ramase} zile). După această dată, jocurile nu mai pot fi pornite la clasă.</p><p>Pentru reînnoire, scrieți-ne la <a href="mailto:contact@digitalitysmart.ro">contact@digitalitysmart.ro</a>. Dacă aveți deja un cod de licență, îl puteți introduce în pagina școlii.</p>`, `${adresa}/scoala/${l.org_id}`, 'Deschide pagina școlii'),
+          html: E.sablon('Licența expiră curând', `<p>Bună ziua, ${E.esc(u.name)}!</p><p>Licența școlii <b>${E.esc(l.org_name)}</b> pe sKOOLplay expiră pe <b>${fmt(l.ends_on)}</b> (peste ${ramase} zile). După această dată, jocurile nu mai pot fi pornite la clasă.</p><p>Pentru reînnoire, scrieți-ne la <a href="mailto:contact@digitalitysmart.ro">contact@digitalitysmart.ro</a>. Dacă aveți deja un cod de licență, îl puteți introduce în pagina școlii.</p>`, `${adresa}/scoala/${l.org_id}`, 'Deschide pagina școlii'),
           text: `Licența școlii ${l.org_name} expiră pe ${fmt(l.ends_on)}. Pentru reînnoire: contact@digitalitysmart.ro. Codul de licență se introduce în pagina școlii: ${adresa}/scoala/${l.org_id}`,
         }).catch(() => false);
         if (ok) trimise++;

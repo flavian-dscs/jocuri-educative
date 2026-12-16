@@ -564,7 +564,7 @@
 
   // ---------- aplicația ----------
   function porneste(joc) {
-    document.title = `${joc.titlu} – Jocuri educative`;
+    document.title = `${joc.titlu} – sKOOLplay`;
     const root = document.getElementById('app');
     // joc.materii: jocul folosește doar aceste materii (ex. doar matematică); alegerea profesorului pentru celelalte jocuri rămâne
     // la clasele I–II, „Științe” din programă se numește Explorarea mediului

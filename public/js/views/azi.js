@@ -5,8 +5,12 @@ import { bandaCalendar } from '../calendar-ui.js';
 import { h, pageHead, toast, modal } from '../ui.js';
 import { POVESTI } from '../povesti-date.js';
 import { sunet, confetti } from '../sunete.js';
+import { LISTA as LECTII_ANIMATE } from '../lectii-animate/index.mjs';
+import { numeMaterie } from '../materii-nume.js';
 
 function go(path) {
+  // lecțiile animate sunt o pagină separată (Modul Predare, pe tot ecranul)
+  if (path.startsWith('/lectie-animata')) return void (location.href = path);
   history.pushState(null, '', path);
   dispatchEvent(new PopStateEvent('popstate'));
 }
@@ -81,6 +85,16 @@ export async function aziPagina({ params }) {
         actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță')],
       });
     };
+    const alegeLectie = async () => {
+      const lectii = await Promise.all(LECTII_ANIMATE.map((id) => import(`../lectii-animate/${id}.mjs`).then((x) => x.LECTIE)));
+      const ale = lectii.filter((l) => l.clasa === c.grade);
+      const m = modal({
+        title: '🎬 Ce lecție animată predăm?',
+        wide: true,
+        body: h('div', { class: 'azi-jocuri' }, (ale.length ? ale : lectii).map((l) => h('button', { class: 'btn', title: numeMaterie(l.materie), onclick: () => (m.close(), adauga({ icon: '🎬', text: `Lecție: ${l.titlu}`.slice(0, 80), minute: 10, link: `/lectie-animata.html?l=${l.id}&mod=predare&clasa=${c.id}` })) }, `${l.icon} ${l.titlu}`))),
+        actions: [h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță')],
+      });
+    };
     const propriu = h('input', { placeholder: 'Scrie un pas al tău, ex. „Matematică: adunarea până la 100”', maxLength: 80 });
     const adaugaPropriu = () => {
       const t = propriu.value.trim();
@@ -101,6 +115,7 @@ export async function aziPagina({ params }) {
         h('div', { class: 'azi-sabloane' },
           h('button', { class: 'azi-sablon special', onclick: alegeJoc }, h('span', {}, '🎮'), 'Un joc cu clasa…'),
           h('button', { class: 'azi-sablon special', onclick: alegePoveste }, h('span', {}, '📚'), 'O poveste…'),
+          h('button', { class: 'azi-sablon special', onclick: alegeLectie }, h('span', {}, '🎬'), 'O lecție animată…'),
           SABLOANE.map((p) => h('button', { class: 'azi-sablon', onclick: () => adauga(p) }, h('span', {}, p.icon), p.text))),
         h('div', { class: 'azi-propriu' }, propriu, h('button', { class: 'btn btn-primary', onclick: adaugaPropriu }, 'Adaugă'))));
   }

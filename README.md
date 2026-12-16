@@ -1,4 +1,6 @@
-# Jocuri educative
+# sKOOLplay by sKOOLvers
+
+Platforma de jocuri educative pentru clasele 0–IV (Digitality, sub marca sKOOLvers).
 
 Platformă de jocuri educative în limba română pentru școli, cu portal de administrare, roluri pentru profesori și gamificare pentru elevi.
 

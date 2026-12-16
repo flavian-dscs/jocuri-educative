@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lecție animată · Adunarea cu trecere peste 10</title>
+<title>Lecții animate · sKOOLplay</title>
 <link rel="icon" href="/img/icon-192.png">
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; background: #1d2433; font-family: "Nunito", "Segoe UI", Arial, sans-serif; overflow: hidden; }
   button { font: inherit; cursor: pointer; }
-  #cadru { position: fixed; inset: 0; display: grid; place-items: center; }
+  #cadru { position: fixed; inset: 0; overflow: hidden; }
   /* scena are mereu 1600 × 900 și se micșorează cât e ecranul */
-  .scena { position: relative; width: 1600px; height: 900px; transform-origin: center; overflow: hidden; border-radius: 18px; user-select: none; }
+  .scena { position: absolute; left: 50%; top: 50%; margin: -450px 0 0 -800px; width: 1600px; height: 900px; transform-origin: center; overflow: hidden; border-radius: 18px; user-select: none; }
   .fundal { position: absolute; inset: 0; }
   /* tabla */
   .tabla { position: absolute; left: 470px; top: 90px; width: 660px; height: 440px; border-radius: 14px; background: radial-gradient(ellipse at 40% 30%, #3f7a57, #2c5a40 70%); border: 18px solid #a0703f; box-shadow: inset 0 0 40px rgba(0,0,0,.35), 0 10px 0 #7a5230, 0 18px 30px rgba(0,0,0,.25); }
@@ -39,7 +39,10 @@
   .regula i { font-style: normal; display: inline-grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: #2c5a40; color: #fff; flex: none; }
   /* personajele */
   .personaj { position: absolute; bottom: 70px; transition: transform .4s; }
-  .bufnita { left: 70px; width: 330px; height: 450px; }
+  .profesor { left: 60px; width: 360px; height: 400px; transform-origin: 50% 100%; }
+  .profesor img { position: relative; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; filter: drop-shadow(0 10px 12px rgba(0,0,0,.18)); }
+  .profesor.arata img { transform: rotate(6deg) translateX(14px); transition: transform .4s; }
+  .profesor img { transition: transform .4s; }
   .copil { right: 90px; width: 300px; height: 400px; }
   .copil .avatar-svg { width: 100%; height: 100%; transform: scaleX(-1); }
   .personaj .umbra { position: absolute; left: 15%; right: 15%; bottom: -12px; height: 26px; border-radius: 50%; background: rgba(0,0,0,.18); }
@@ -50,16 +53,6 @@
   .personaj.gandeste { transform: rotate(-6deg); }
   .personaj.saluta { animation: saluta .6s ease-in-out 3; }
   @keyframes saluta { 25% { transform: rotate(-7deg); } 75% { transform: rotate(7deg); } }
-  .bf-ochi { transform-origin: 110px 86px; animation: clipeste 4.5s infinite; }
-  @keyframes clipeste { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.08); } }
-  .bf-jos { transition: transform .1s; }
-  .vorbeste .bf-jos { animation: cioc .22s infinite alternate; }
-  @keyframes cioc { to { transform: translateY(9px); } }
-  .bf-aripa { transition: transform .5s; transform-box: view-box; }
-  .bf-aripa.dr { transform-origin: 176px 168px; }
-  .arata .bf-aripa.dr { transform: rotate(-72deg); }
-  .saluta .bf-aripa.st, .bucuros .bf-aripa.st { animation: flutura .3s infinite alternate; transform-origin: 44px 168px; }
-  @keyframes flutura { to { transform: rotate(40deg); } }
   .mana { position: absolute; font-size: 70px; left: -10px; top: 120px; opacity: 0; transform-origin: bottom center; }
   .saluta .mana { opacity: 1; animation: saluta .6s ease-in-out 3; }
   .gand { position: absolute; right: 40px; top: -40px; font-size: 64px; opacity: 0; transition: opacity .3s; }
@@ -68,11 +61,11 @@
   .balon { position: absolute; max-width: 560px; padding: 20px 26px; border-radius: 26px; background: #fff; font-size: 29px; font-weight: 700; line-height: 1.28; color: #1f2937; box-shadow: 0 8px 24px rgba(0,0,0,.18); opacity: 0; transform: scale(.85); transition: .25s; }
   .balon.vizibil { opacity: 1; transform: none; }
   .balon b.cine { display: block; font-size: 19px; font-weight: 900; margin-bottom: 4px; }
-  .balon.b-bufnita { left: 24px; bottom: 505px; max-width: 430px; border-bottom-left-radius: 6px; }
-  .balon.b-bufnita::after, .balon.b-copil::after { content: ''; position: absolute; bottom: -22px; width: 0; height: 0; border: 12px solid transparent; border-top: 14px solid #fff; }
-  .balon.b-bufnita::after { left: 120px; }
+  .balon.b-profesor { left: 24px; bottom: 505px; max-width: 430px; border-bottom-left-radius: 6px; }
+  .balon.b-profesor::after, .balon.b-copil::after { content: ''; position: absolute; bottom: -22px; width: 0; height: 0; border: 12px solid transparent; border-top: 14px solid #fff; }
+  .balon.b-profesor::after { left: 120px; }
   .balon.b-copil::after { right: 130px; }
-  .balon.b-bufnita b.cine { color: #8d6e63; }
+  .balon.b-profesor b.cine { color: #2563c9; }
   .balon.b-copil { right: 24px; bottom: 440px; max-width: 430px; border-bottom-right-radius: 6px; }
   .balon.b-copil b.cine { color: #2563eb; }
   /* când vorbește cineva, celălalt balon dispare; baloanele stau deasupra personajelor de jos */
@@ -94,6 +87,24 @@
   .comenzi .capitol span { position: relative; z-index: 1; }
   .comenzi .capitol i { position: absolute; inset: 0 auto 0 0; background: #22c55e; width: 0; transition: width .4s; }
   .titlu-lectie { font-weight: 900; white-space: nowrap; font-size: 18px; }
+  /* Modul Predare */
+  .comenzi .btn-urmator { width: auto; height: 50px; padding: 0 26px; border-radius: 16px; background: #2563c9; color: #fff; font-size: 22px; font-weight: 900; box-shadow: 0 4px 0 #1e40af; }
+  .comenzi .btn-urmator.asteapta { background: #16a34a; box-shadow: 0 4px 0 #15803d; animation: cheama 1.4s ease-in-out infinite; }
+  @keyframes cheama { 50% { transform: scale(1.08); } }
+  .nr-pas { font-weight: 900; font-size: 18px; white-space: nowrap; opacity: .85; min-width: 64px; text-align: center; }
+  .arata-raspuns { margin-top: 14px; padding: 8px 18px; border-radius: 14px; border: 2px dashed #94a3b8; background: #fff; font-size: 20px; font-weight: 800; color: #475569; }
+  .eticheta-predare { display: inline-block; padding: 6px 16px; border-radius: 999px; background: #fde68a; color: #92400e; font-weight: 900; font-size: 20px; margin-bottom: 6px; }
+  .card-predare { width: 1060px; text-align: left; }
+  .card-predare h1, .card-predare .sub, .card-predare .eticheta-predare, .card-predare .nota { text-align: center; }
+  .card-predare .eticheta-predare { display: table; margin: 0 auto 6px; }
+  .pasi-predare { margin: 10px 0 18px; padding-left: 26px; font-size: 22px; color: #334155; line-height: 1.45; }
+  .pasi-predare li { margin: 6px 0; }
+  .optiuni-predare { display: flex; gap: 40px; justify-content: center; margin-bottom: 22px; }
+  .optiuni-predare label { display: block; font-weight: 800; color: #475569; margin-bottom: 6px; font-size: 18px; }
+  .filtre-lectii { justify-content: center; margin-bottom: 16px; }
+  .lectie-card { position: relative; }
+  .lectie-card.predata { border-color: #86efac; background: #f0fdf4; }
+  .lectie-card .bifa { position: absolute; top: 8px; right: 10px; font-style: normal; font-size: 14px; font-weight: 900; color: #15803d; background: #dcfce7; padding: 2px 8px; border-radius: 999px; }
   /* ecranul de start și cel final */
   .ecran { position: absolute; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(15, 23, 42, .55); backdrop-filter: blur(3px); }
   .ecran .card { background: #fff; border-radius: 30px; padding: 36px 48px; width: 980px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
@@ -121,10 +132,31 @@
   .ex-q { font-size: 76px; font-weight: 900; color: #1e3a8a; margin: 6px 0 16px; }
   .ajutor { margin-top: 16px; font-size: 26px; color: #92400e; background: #fffbeb; border-radius: 16px; padding: 12px 16px; }
   .nota { color: #94a3b8; font-size: 18px; margin-top: 14px; }
+  /* tabla generală: obiecte (x, y = centrul) */
+  .ob { position: absolute; width: max-content; display: flex; flex-direction: column; align-items: center; gap: 2px; transform: translate(-50%, -50%) scale(.2); opacity: 0; transition: left .9s cubic-bezier(.5,1.4,.5,1), top .9s cubic-bezier(.5,1.4,.5,1), transform .5s, opacity .5s; pointer-events: none; color: #fff; text-align: center; }
+  .ob.vizibil { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  .ob .e { line-height: 1; filter: drop-shadow(0 3px 2px rgba(0,0,0,.25)); }
+  .ob img { object-fit: contain; filter: drop-shadow(0 3px 3px rgba(0,0,0,.3)); }
+  .ob .w { font-family: "Segoe Print", "Comic Sans MS", cursive; font-weight: 700; white-space: nowrap; text-shadow: 0 0 2px rgba(255,255,255,.5); }
+  .ob .w.box { font-family: inherit; font-weight: 900; background: #fffbea; color: #1f2937; padding: 6px 16px; border-radius: 14px; box-shadow: 0 4px 0 rgba(0,0,0,.25); text-shadow: none; }
+  .ob small { font: 700 22px "Segoe Print", "Comic Sans MS", cursive; color: #fff; opacity: .92; white-space: nowrap; }
+  .ob.pulseaza > * { animation: tresare .8s infinite; }
+  .ob.taiat::after { content: ''; position: absolute; left: -8px; right: -8px; top: 50%; height: 7px; background: #ef4444; border-radius: 4px; transform: rotate(-18deg); }
+  .var.lung button { font-size: 30px; min-width: 0; padding: 14px 22px; }
+  .ex-q.lung { font-size: 42px; line-height: 1.2; }
+  /* lista lecțiilor */
+  .lista-lectii .card { width: 1400px; max-height: 840px; overflow: auto; }
+  .grila-lectii { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: left; }
+  .lectie-card { display: grid; grid-template-columns: 86px 1fr; grid-template-rows: auto auto; column-gap: 12px; align-items: center; padding: 10px 14px; border-radius: 18px; border: 3px solid #e2e8f0; text-decoration: none; color: #1f2937; background: #fff; }
+  .lectie-card:hover { border-color: #2563c9; background: #eff6ff; }
+  .lectie-card img { grid-row: span 2; width: 86px; height: 86px; object-fit: contain; }
+  .lectie-card b { font-size: 21px; line-height: 1.15; align-self: end; }
+  .lectie-card small { font-size: 16px; color: #64748b; font-weight: 700; align-self: start; }
 </style>
 </head>
 <body>
 <div id="cadru"></div>
+<script src="/js/emoji-rezerva.js" defer></script>
 <script type="module" src="/js/lectie-animata.js"></script>
 </body>
 </html>
