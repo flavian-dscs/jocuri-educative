@@ -49,12 +49,22 @@ Opționale din oferta națională, cu programa aici:
 | Start în aventura cunoașterii Universului | un an în CP–II, un an în III/IV | OME nr. 4096/22.06.2022 |
 | De-a arhitectura. Educație pentru arhitectură și mediu construit | III sau IV | OMEN nr. 4422/28.08.2014 |
 
-Opționale încă fără programă aici (textul oficial nu a putut fi descărcat încă):
+Opționale încă fără programă aici: textul oficial e doar pe ROCNEE
+(rocnee.eu/images/rocnee/fisiere/programe_scolare/CDS/), iar site-ul nu răspunde din mediul de lucru.
+Se pot descărca din browser și încărca aici:
 
-- „Aventuri în lumea sunetelor” (CP) și „Educație audiovizuală” (III–IV) — OMEC nr. 6073/2026, Monitorul Oficial
-  nr. 998/04.12.2026, se aplică din 2027–2028.
-- „Educație financiară” (primar) — OMEN nr. 4887/26.08.2013.
-- Celelalte opționale mai vechi din lista ROCNEE „Opționale aflate în oferta națională” (site-ul nu a răspuns).
+| Opționalul | Clase | Actul |
+|---|---|---|
+| Educație pentru societate | CP, I, II | OMEN nr. 4887/26.08.2013 (de confirmat) |
+| Filosofie pentru copii | III sau IV | OMEN nr. 4887/2013 |
+| Educație financiară | III sau IV | OMEN nr. 4887/2013 |
+| Educație prin șah | primar | OMEN nr. 3249/31.03.2014 (de confirmat) |
+| Joc și mișcare (opțional) | CP, I, II | OMECS nr. 3542/27.03.2015, anexa 1 |
+| Educație europeană | III sau IV | OMEdC nr. 5208/25.09.2006 |
+| Consiliere și orientare | I–IV | OMEC nr. 5286/09.10.2006 |
+| Creează-ți mediul! | III–IV | ofertă națională din 2008 (ordinul de confirmat) |
+| Eu și scena | III sau IV | OMEC nr. 5530/08.09.2020 |
+| Limba ebraică (limba modernă) | III–IV | OMECI nr. 5098/2009 (de confirmat) |
 
 ## Următorii pași (agreați)
 
