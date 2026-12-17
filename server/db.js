@@ -712,6 +712,8 @@ function open(file = DB_FILE) {
   // Jocurile favorite ale fiecărui profesor (listă JSON de id-uri), ca să le găsească repede pe tabla interactivă.
   if (!coloane('users').includes('jocuri_favorite')) db.exec("ALTER TABLE users ADD COLUMN jocuri_favorite TEXT NOT NULL DEFAULT '[]'");
   if (!coloane('kooli_copil').includes('voce')) db.exec('ALTER TABLE kooli_copil ADD COLUMN voce TEXT');
+  // clipurile lui Kooli de dinainte de „v2” (cifrele citite greșit): se generează din nou, la cerere
+  db.exec("DELETE FROM voce_text WHERE text NOT LIKE 'v2|%'");
   if (!coloane('students').includes('chat_oprit')) db.exec('ALTER TABLE students ADD COLUMN chat_oprit INTEGER NOT NULL DEFAULT 0');
   if (!coloane('prietenii').includes('chat_blocat')) db.exec('ALTER TABLE prietenii ADD COLUMN chat_blocat INTEGER NOT NULL DEFAULT 0');
   if (!coloane('students').includes('liga')) db.exec('ALTER TABLE students ADD COLUMN liga INTEGER NOT NULL DEFAULT 0');

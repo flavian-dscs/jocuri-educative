@@ -63,7 +63,7 @@ test('Kooli: profilul copilului și salutul pe nume', async () => {
     assert.equal((await mp3('salut')).status, 404);
     assert.equal((await mp3('altceva')).status, 404);
     // înregistrat o dată (pentru oricare copil cu același prenume): îl primim
-    run('INSERT INTO voce_text (voce, text, mp3) VALUES (?, ?, ?)', Kooli.VOCI.M.id, 'Bună, Mara!', Buffer.alloc(800, 7));
+    run('INSERT INTO voce_text (voce, text, mp3) VALUES (?, ?, ?)', Kooli.VOCI.M.id, `${Kooli.VERSIUNE}Bună, Mara!`, Buffer.alloc(800, 7));
     assert.equal((await mp3('salut', '?v=F')).status, 404); // cu vocea cealaltă nu e înregistrat
     const s = await mp3('salut');
     assert.equal(s.status, 200);
@@ -88,4 +88,25 @@ test('Kooli: numele curățat și replicile înregistrate', async () => {
   for (const v of ['M', 'F']) for (const k of Object.keys(REPLICI)) assert.ok(fs.statSync(path.join(__dirname, '../public/audio/kooli', v, `${k}.mp3`)).size > 2000, `${v}/${k}`);
   assert.equal(Kooli.textCurat('  Câte <b>flori</b> sunt?  '), 'Câte b flori b sunt?');
   for (const g of [0, 1, 2, 3, 4]) assert.ok(PROBA_CITIT[g].split(' ').length >= 7);
+});
+
+test('Kooli: numerele se spun în cuvinte (cifrele singure, vocea le încurca)', () => {
+  const r = (t) => Kooli.deRostit(Kooli.textCurat(t));
+  assert.deepEqual(r('2'), { text: 'Doi.', norm: false, numar: true });
+  assert.equal(r('1').text, 'Unu.');
+  assert.equal(r('15').text, 'Cincisprezece.');
+  assert.equal(r('21').text, 'Douăzeci și unu.');
+  assert.equal(r('3 plus 4').text, 'Trei plus patru.');
+  assert.equal(r('1.000').text, 'O mie.');
+  assert.equal(r('2000').text, 'Două mii.');
+  assert.equal(r('2,5').text, 'Doi virgulă cinci.');
+  assert.equal(r('ce număr?').text, 'ce număr?'); // fără cifre: neschimbat
+  // în propoziție: le citește ElevenLabs (normalizarea lui pune genul corect: „o pară”, „două mere”)
+  assert.deepEqual(r('Ana are 2 mere.'), { text: 'Ana are 2 mere.', norm: true });
+  assert.deepEqual(r('Câte baloane sunt?'), { text: 'Câte baloane sunt?', norm: false });
+  // verificarea clipului (transcrierea): „Alo?” în loc de „Unu.” se reface
+  assert.equal(Kooli.seAude('Unu.', 'Unu.'), true);
+  assert.equal(Kooli.seAude('Cincisprezece.', '15.'), true);
+  assert.equal(Kooli.seAude('Unu.', 'Alo?'), false);
+  assert.equal(Kooli.seAude('Doi.', 'Dub.'), false);
 });
