@@ -240,6 +240,18 @@ export async function porneste() {
     }
   }
   const creta = $('div', { class: 'creta' });
+  // un rând prea lung nu iese din tablă: îl micșorăm cât să încapă, iar dacă rândurile ajung prea jos, le urcăm
+  const potrivesteCreta = () => {
+    for (const r of creta.children) {
+      r.style.fontSize = '';
+      const lat = creta.clientWidth;
+      if (lat && r.scrollWidth > lat) r.style.fontSize = `${Math.floor(parseFloat(getComputedStyle(r).fontSize) * (lat / r.scrollWidth) * 0.97)}px`;
+    }
+    const jos = creta.offsetTop + creta.offsetHeight;
+    const max = tabla.clientHeight - 12;
+    if (creta.children.length && jos > max) creta.style.top = `${Math.max(12, creta.offsetTop - (jos - max))}px`;
+  };
+  document.fonts?.ready.then(() => potrivesteCreta());
   const regula = $('div', { class: 'regula' }, $('h3', {}, '⭐ Regula pentru „peste 10”'), $('p', {}, $('i', {}, '1'), 'Completez până la 10.'), $('p', {}, $('i', {}, '2'), 'Adaug ce a rămas.'), $('p', { style: { fontSize: '30px', color: '#2c5a40' } }, '8 + 5 → 8 + 2 = 10 → 10 + 3 = 13'));
   tabla.append(creta, regula);
   scena.append(tabla);
@@ -361,6 +373,7 @@ export async function porneste() {
       cretaAcum = s.creta;
     }
     creta.style.top = s.cretaY != null ? s.cretaY + 'px' : '';
+    potrivesteCreta();
     deseneazaObiecte(s.obiecte || []);
     if (generala) {
       const sig = JSON.stringify(s.card);
