@@ -8,6 +8,7 @@ export const LISTA = [
   'cp-sens-asemanator', 'cp-sens-opus', 'cp-locul-cuvintelor', 'cp-axa-31', 'cp-adunare-31', 'cp-pas', 'cp-probleme',
   'cp-ziua', 'cp-saptamana', 'cp-lunile', 'cp-anotimpuri', 'cp-lungime', 'cp-ghicitori', 'cp-personajele', 'cp-litere-vocale',
   'cp-bani', 'cp-magazin', 'cp-peste-10-20', 'cp-sortare', 'cp-modele', 'cp-si-nu', 'cp-litere-consoane-1', 'cp-litere-consoane-2',
+  'cp-corpul', 'cp-simturile', 'cp-igiena', 'cp-hrana', 'cp-planta', 'cp-animale-corp', 'cp-conditii', 'cp-vremea',
   'cl1-zeci-unitati', 'cl1-probleme', 'cl1-ce-ci-ge-gi', 'cl1-punctuatie',
   'cl1-ceasul', 'cl1-vecini', 'cl1-che-chi', 'cl1-litera-mare',
   'cl1-scadere-20', 'cl1-zeci-intregi', 'cl1-vocale', 'cl1-ordinea-cuvintelor',

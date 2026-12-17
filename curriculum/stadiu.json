@@ -2590,8 +2590,10 @@
       {
        "id": "0-matematica-calendarul-vremii",
        "titlu": "Calendarul vremii: adunăm date despre vreme",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-vremea"
+       ]
       },
       {
        "id": "0-matematica-modele-repetitive",
@@ -2618,26 +2620,34 @@
       {
        "id": "0-matematica-partile-corpului",
        "titlu": "Părțile corpului omenesc și rolul lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-corpul"
+       ]
       },
       {
        "id": "0-matematica-simturile",
        "titlu": "Cele cinci simțuri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-simturile"
+       ]
       },
       {
        "id": "0-matematica-igiena-corpului",
        "titlu": "Igiena corpului: mâini curate, dinți curați",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-igiena"
+       ]
       },
       {
        "id": "0-matematica-hrana-sanatoasa",
        "titlu": "Hrana ne dă energie: alimentația sănătoasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-hrana"
+       ]
       }
      ]
     },
@@ -2648,20 +2658,26 @@
       {
        "id": "0-matematica-partile-plantei",
        "titlu": "Părțile unei plante",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-planta"
+       ]
       },
       {
        "id": "0-matematica-partile-animalelor",
        "titlu": "Părțile corpului la animale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-animale-corp"
+       ]
       },
       {
        "id": "0-matematica-conditii-de-viata",
        "titlu": "Ce le trebuie plantelor și animalelor ca să crească: hrană, apă, aer, lumină, căldură",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-conditii"
+       ]
       }
      ]
     },
@@ -2727,7 +2743,7 @@
     }
    ],
    "total": 44,
-   "gata": 28,
+   "gata": 36,
    "lucru": 0
   },
   {

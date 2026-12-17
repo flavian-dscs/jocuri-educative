@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**95 din 1308 lecții din programă au lecție animată publicată (7%).**
+**103 din 1308 lecții din programă au lecție animată publicată (8%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -14,7 +14,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Comunicare în limba română | [20/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 32/142 |
 | Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
 | Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
-| Matematică și explorarea mediului | [28/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 46/156 |
+| Matematică și explorarea mediului | [36/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 54/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
@@ -108,7 +108,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Matematică și explorarea mediului
 
-28/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+36/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
 
 **Numerele naturale de la 0 la 31**
 
@@ -150,22 +150,22 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Date, regularități și logică**
 
 - [x] Grupăm obiectele după formă, culoare, mărime <sub>`0-matematica-sortare-un-criteriu`</sub> → 🎬 `cp-sortare`
-- [ ] Calendarul vremii: adunăm date despre vreme <sub>`0-matematica-calendarul-vremii`</sub>
+- [x] Calendarul vremii: adunăm date despre vreme <sub>`0-matematica-calendarul-vremii`</sub> → 🎬 `cp-vremea`
 - [x] Ce urmează? Modele care se repetă și intrusul <sub>`0-matematica-modele-repetitive`</sub> → 🎬 `cp-modele`
 - [x] Jocuri cu „și” și „nu” <sub>`0-matematica-si-nu`</sub> → 🎬 `cp-si-nu`
 
 **Corpul omenesc**
 
-- [ ] Părțile corpului omenesc și rolul lor <sub>`0-matematica-partile-corpului`</sub>
-- [ ] Cele cinci simțuri <sub>`0-matematica-simturile`</sub>
-- [ ] Igiena corpului: mâini curate, dinți curați <sub>`0-matematica-igiena-corpului`</sub>
-- [ ] Hrana ne dă energie: alimentația sănătoasă <sub>`0-matematica-hrana-sanatoasa`</sub>
+- [x] Părțile corpului omenesc și rolul lor <sub>`0-matematica-partile-corpului`</sub> → 🎬 `cp-corpul`
+- [x] Cele cinci simțuri <sub>`0-matematica-simturile`</sub> → 🎬 `cp-simturile`
+- [x] Igiena corpului: mâini curate, dinți curați <sub>`0-matematica-igiena-corpului`</sub> → 🎬 `cp-igiena`
+- [x] Hrana ne dă energie: alimentația sănătoasă <sub>`0-matematica-hrana-sanatoasa`</sub> → 🎬 `cp-hrana`
 
 **Plante și animale**
 
-- [ ] Părțile unei plante <sub>`0-matematica-partile-plantei`</sub>
-- [ ] Părțile corpului la animale <sub>`0-matematica-partile-animalelor`</sub>
-- [ ] Ce le trebuie plantelor și animalelor ca să crească: hrană, apă, aer, lumină, căldură <sub>`0-matematica-conditii-de-viata`</sub>
+- [x] Părțile unei plante <sub>`0-matematica-partile-plantei`</sub> → 🎬 `cp-planta`
+- [x] Părțile corpului la animale <sub>`0-matematica-partile-animalelor`</sub> → 🎬 `cp-animale-corp`
+- [x] Ce le trebuie plantelor și animalelor ca să crească: hrană, apă, aer, lumină, căldură <sub>`0-matematica-conditii-de-viata`</sub> → 🎬 `cp-conditii`
 
 **Pământul și Universul**
 
