@@ -2688,20 +2688,26 @@
       {
        "id": "0-matematica-apa-in-natura",
        "titlu": "Apa în natură: ploaie, râuri, lacuri, mare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-apa-natura"
+       ]
       },
       {
        "id": "0-matematica-fenomene-natura",
        "titlu": "Fenomenele naturii: ploaia, ninsoarea, vântul, fulgerul, tunetul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-fenomene"
+       ]
       },
       {
        "id": "0-matematica-pamantul-soarele-luna",
        "titlu": "Pământul, Soarele și Luna",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-pamant-soare-luna"
+       ]
       }
      ]
     },
@@ -2712,38 +2718,48 @@
       {
        "id": "0-matematica-impingem-tragem",
        "titlu": "Împingem și tragem: ce fac forțele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-impingem-tragem"
+       ]
       },
       {
        "id": "0-matematica-deformare-rupere",
        "titlu": "Se mișcă, se îndoaie, se rupe: forma corpurilor se schimbă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-deformare"
+       ]
       },
       {
        "id": "0-matematica-electricitatea",
        "titlu": "Aparate care merg cu electricitate și reguli de siguranță",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-electricitatea"
+       ]
       },
       {
        "id": "0-matematica-sunetele",
        "titlu": "Cum se produc sunetele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sunetele"
+       ]
       },
       {
        "id": "0-matematica-mediu-curat",
        "titlu": "Un mediu curat: grija pentru clasă și casă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-mediu-curat"
+       ]
       }
      ]
     }
    ],
    "total": 44,
-   "gata": 36,
+   "gata": 44,
    "lucru": 0
   },
   {

@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**103 din 1308 lecții din programă au lecție animată publicată (8%).**
+**111 din 1308 lecții din programă au lecție animată publicată (8%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -14,7 +14,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Comunicare în limba română | [20/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 32/142 |
 | Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
 | Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
-| Matematică și explorarea mediului | [36/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 54/156 |
+| Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 62/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
@@ -108,7 +108,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Matematică și explorarea mediului
 
-36/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+44/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
 
 **Numerele naturale de la 0 la 31**
 
@@ -169,17 +169,17 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Pământul și Universul**
 
-- [ ] Apa în natură: ploaie, râuri, lacuri, mare <sub>`0-matematica-apa-in-natura`</sub>
-- [ ] Fenomenele naturii: ploaia, ninsoarea, vântul, fulgerul, tunetul <sub>`0-matematica-fenomene-natura`</sub>
-- [ ] Pământul, Soarele și Luna <sub>`0-matematica-pamantul-soarele-luna`</sub>
+- [x] Apa în natură: ploaie, râuri, lacuri, mare <sub>`0-matematica-apa-in-natura`</sub> → 🎬 `cp-apa-natura`
+- [x] Fenomenele naturii: ploaia, ninsoarea, vântul, fulgerul, tunetul <sub>`0-matematica-fenomene-natura`</sub> → 🎬 `cp-fenomene`
+- [x] Pământul, Soarele și Luna <sub>`0-matematica-pamantul-soarele-luna`</sub> → 🎬 `cp-pamant-soare-luna`
 
 **Forțe, energie și sunete**
 
-- [ ] Împingem și tragem: ce fac forțele <sub>`0-matematica-impingem-tragem`</sub>
-- [ ] Se mișcă, se îndoaie, se rupe: forma corpurilor se schimbă <sub>`0-matematica-deformare-rupere`</sub>
-- [ ] Aparate care merg cu electricitate și reguli de siguranță <sub>`0-matematica-electricitatea`</sub>
-- [ ] Cum se produc sunetele <sub>`0-matematica-sunetele`</sub>
-- [ ] Un mediu curat: grija pentru clasă și casă <sub>`0-matematica-mediu-curat`</sub>
+- [x] Împingem și tragem: ce fac forțele <sub>`0-matematica-impingem-tragem`</sub> → 🎬 `cp-impingem-tragem`
+- [x] Se mișcă, se îndoaie, se rupe: forma corpurilor se schimbă <sub>`0-matematica-deformare-rupere`</sub> → 🎬 `cp-deformare`
+- [x] Aparate care merg cu electricitate și reguli de siguranță <sub>`0-matematica-electricitatea`</sub> → 🎬 `cp-electricitatea`
+- [x] Cum se produc sunetele <sub>`0-matematica-sunetele`</sub> → 🎬 `cp-sunetele`
+- [x] Un mediu curat: grija pentru clasă și casă <sub>`0-matematica-mediu-curat`</sub> → 🎬 `cp-mediu-curat`
 
 ### Clasa pregătitoare · Dezvoltare personală
 
