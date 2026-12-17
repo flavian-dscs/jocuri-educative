@@ -76,6 +76,7 @@ function createApp() {
   });
   // picturile din atelier sunt imagini: pot trece de limita obișnuită
   app.post('/api/desene', express.json({ limit: '4mb' }));
+  app.post(/^\/api\/familie\/copii\/\d+\/desene$/, express.json({ limit: '4mb' }));
   app.use(express.json({ limit: '200kb' }));
   app.use(cookieParser());
   app.use(loadUser);

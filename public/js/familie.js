@@ -3,6 +3,7 @@
 import { h, cuOchi, alCui } from './ui.js';
 import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl } from './harta.js';
+import { atelierEcran } from './atelier-familie.js';
 
 const app = document.getElementById('app');
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
@@ -1181,13 +1182,18 @@ async function galerieDesene(c) {
   }
   const cand = (t) => new Date(t.replace(' ', 'T') + 'Z').toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' });
   pagina(
-    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '🎨 Picturile mele', h('small', {}, 'Din Atelierul de pictură de la școală'))),
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '🖼️ Picturile mele', h('small', {}, 'Din Atelierul de pictură, de acasă și de la școală')), h('div', { class: 'dreapta' }, h('button', { class: 'btn-mic', title: 'Atelierul de pictură', onclick: () => atelier(c) }, '🎨'))),
     card(d.desene.length
       ? h('div', { class: 'f-desene' }, d.desene.map((x) => {
           const src = srcDesen(c.id, x.id);
-          return h('figure', {}, h('a', { href: src, target: '_blank', rel: 'noopener' }, h('img', { src, alt: x.titlu, loading: 'lazy' })), h('figcaption', {}, h('b', {}, x.titlu), h('small', {}, cand(x.created_at)), h('a', { class: 'f-link', href: src, download: `${x.titlu}.jpg` }, '⬇️ Descarcă')));
+          const sterge = async (e) => {
+            if (!confirm(`Ștergi pictura „${x.titlu}”?`)) return;
+            await api(`/copii/${c.id}/desene/${x.id}`, null, 'DELETE').catch(() => {});
+            e.target.closest('figure').remove();
+          };
+          return h('figure', {}, h('a', { href: src, target: '_blank', rel: 'noopener' }, h('img', { src, alt: x.titlu, loading: 'lazy' })), h('figcaption', {}, h('b', {}, x.titlu), h('small', {}, `${x.acasa ? '🏠' : '🏫'} ${cand(x.created_at)}`), h('a', { class: 'f-link', href: src, download: `${x.titlu}.jpg` }, '⬇️ Descarcă'), x.acasa ? h('button', { class: 'f-link', onclick: sterge }, '🗑️ Șterge') : null));
         }))
-      : h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🎨'), h('p', { class: 'f-sub' }, 'Încă nu sunt picturi. Când pictezi la școală, în Atelierul de pictură, picturile tale apar aici.'))),
+      : h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🎨'), h('p', { class: 'f-sub' }, 'Încă nu sunt picturi. Intră în Atelierul de pictură și alege o planșă!'), h('button', { class: 'f-btn', onclick: () => atelier(c) }, '🎨 Atelierul de pictură'))),
   );
 }
 
@@ -1445,8 +1451,13 @@ function cronometruJoc(c, ramas, laFinal) {
   return { pill, opreste: () => ((oprit = true), clearInterval(t)) };
 }
 
+// uneltele de care are nevoie Atelierul de pictură (modulul atelier-familie.js)
+const unelteAtelier = () => ({ h, pagina, paginaCentrata, card, api, acasa, eroare, drumul, gataPeAzi, cronometruJoc, galerieDesene, incarcaMotor, genereaza });
+const atelier = (c) => atelierEcran(unelteAtelier(), c);
+
 function jocuriCard(c) {
   return h('div', { class: 'f-jocuri' },
+    h('button', { class: 'f-joc atelier', onclick: () => atelier(c) }, h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Atelierul de pictură'), h('small', {}, 'Sute de planșe de pictat')),
     h('a', { class: 'f-joc lectii', href: `/lectie-animata.html?copil=${c.id}` }, h('span', { class: 'ic' }, '🎬'), h('b', {}, 'Lecții animate'), h('small', {}, 'Cu profesorii materiilor ⭐')),
     h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula')),
     h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!')),

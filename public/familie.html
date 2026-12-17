@@ -51,6 +51,42 @@
   .f-joc.lume { background: linear-gradient(135deg, #3fa34d, #2b7a78); }
   .f-joc.traseu { background: linear-gradient(135deg, #f97316, #dc2626); }
   .f-joc.garderoba { background: linear-gradient(135deg, #8b5cf6, #db2777); }
+  .f-joc.atelier { background: linear-gradient(135deg, #f59e0b, #ec4899); grid-column: 1 / -1; }
+  /* Atelierul de pictură */
+  .at-moduri { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+  .at-mod { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: center; text-align: left; border: 3px solid #e3e7ef; background: #fff; border-radius: 16px; padding: 10px; font: inherit; cursor: pointer; }
+  .at-mod .ic { grid-row: span 2; font-size: 1.8rem; }
+  .at-mod b { font-size: 1rem; }
+  .at-mod small { color: var(--muted); font-size: .78rem; }
+  .at-mod.ales { border-color: var(--verde); background: #ecfdf3; box-shadow: 0 3px 0 #1fa46355; }
+  .at-chips { display: flex; gap: 6px; overflow-x: auto; padding: 2px 2px 10px; scrollbar-width: thin; }
+  .at-chip { flex: none; border: 2px solid #e3e7ef; background: #fff; border-radius: 99px; padding: 8px 14px; font: inherit; font-weight: 800; cursor: pointer; white-space: nowrap; }
+  .at-chip.ales { background: var(--albastru); border-color: var(--albastru); color: #fff; }
+  .at-grila { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+  .at-plansa { position: relative; display: grid; justify-items: center; gap: 2px; border: 0; background: #f8fafc; border-radius: 16px; padding: 10px 4px 8px; font: inherit; cursor: pointer; box-shadow: 0 3px 0 #e3e7ef; }
+  .at-plansa:active { transform: translateY(2px); box-shadow: 0 1px 0 #e3e7ef; }
+  .at-plansa .em { font-size: 2.6rem; line-height: 1.1; }
+  .at-plansa small { font-size: .72rem; font-weight: 700; color: #475569; line-height: 1.1; text-align: center; }
+  .at-plansa.facuta { background: #ecfdf3; }
+  .at-plansa .bifa { position: absolute; top: 4px; right: 6px; font-style: normal; font-weight: 900; color: var(--verde); }
+  .at-credit { margin-top: 12px; opacity: .7; }
+  .at-sevalet { width: min(100%, calc(100dvh - 330px)); min-width: min(100%, 280px); margin: 0 auto; }
+  .at-sevalet.mic { width: min(100%, calc(100dvh - 430px)); min-width: min(100%, 240px); }
+  .at-sevalet.trist { animation: at-clatina .5s; }
+  @keyframes at-clatina { 20%, 60% { transform: rotate(-2deg); } 40%, 80% { transform: rotate(2deg); } }
+  .at-cutie { background: #fff; border-radius: 18px; box-shadow: var(--umbra); padding: 10px; display: grid; gap: 8px; }
+  .at-paleta { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; }
+  .at-culoare { width: 38px; height: 38px; border-radius: 50%; border: 3px solid #fff; background: var(--c); box-shadow: 0 0 0 2px #e3e7ef; cursor: pointer; padding: 0; }
+  .at-culoare.aleasa { box-shadow: 0 0 0 3px #1f2937; transform: scale(1.12); }
+  .at-rand { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .at-marimi, .at-unelte { display: flex; gap: 6px; align-items: center; }
+  .at-marime { width: 42px; height: 42px; border-radius: 12px; border: 2px solid #e3e7ef; background: #fff; display: grid; place-items: center; cursor: pointer; padding: 0; }
+  .at-marime i { display: block; border-radius: 50%; background: #334155; }
+  .at-marime.aleasa { border-color: var(--verde); background: #ecfdf3; }
+  .at-unelte .btn-mic.ales { background: #ecfdf3; box-shadow: inset 0 0 0 2px var(--verde); }
+  .at-rezultat-img { width: min(100%, 360px); aspect-ratio: 1; border-radius: 12px; border: 8px solid #fff; box-shadow: 0 3px 14px rgba(60,40,20,.25); margin: 8px auto; display: block; }
+  .at-stele { font-size: 2.4rem; letter-spacing: 4px; color: #f59e0b; }
+  .at-bani { font-size: 1.5rem; font-weight: 900; color: #b45309; margin: 4px 0; }
   .f-joc.animale { background: linear-gradient(135deg, #f59e0b, #84cc16); }
   .f-joc.magazin { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
   .f-joc.lectii { background: linear-gradient(135deg, #2563c9, #f5a524); text-decoration: none; }

@@ -22,7 +22,7 @@ function desenul(req) {
   const s = elevul(req, d.student_id);
   return { d, s };
 }
-const iesire = (d) => ({ id: d.id, student_id: d.student_id, desen: d.desen, titlu: d.titlu, trimis: !!d.trimis, created_at: d.created_at });
+const iesire = (d) => ({ id: d.id, student_id: d.student_id, desen: d.desen, titlu: d.titlu, trimis: !!d.trimis, created_at: d.created_at, acasa: !!d.acasa });
 
 /** Un mesaj pentru fiecare părinte al copilului (în aplicație, pe e-mail și pe telefon, după preferințe). */
 function trimiteParintilor(s, d) {
@@ -95,7 +95,7 @@ prof.delete('/desene/:id', (req, res) => {
 });
 
 // ---------- aplicația familiei (copilul e deja verificat de familie.js) ----------
-const pentruCopil = (studentId) => all('SELECT id, student_id, desen, titlu, trimis, created_at FROM student_desene WHERE student_id = ? ORDER BY id DESC LIMIT 200', studentId).map(iesire);
+const pentruCopil = (studentId) => all('SELECT id, student_id, desen, titlu, trimis, created_at, user_id IS NULL AS acasa FROM student_desene WHERE student_id = ? ORDER BY id DESC LIMIT 200', studentId).map(iesire);
 function imaginePentruCopil(res, studentId, id) {
   const r = one('SELECT mime, imagine FROM student_desene WHERE id = ? AND student_id = ?', Number(id), studentId);
   if (!r) throw new HttpError(404, 'Pictura nu mai există.');
@@ -103,4 +103,4 @@ function imaginePentruCopil(res, studentId, id) {
   res.type(r.mime).send(Buffer.from(r.imagine));
 }
 
-module.exports = { prof, pentruCopil, imaginePentruCopil, trimiteParintilor };
+module.exports = { prof, pentruCopil, imaginePentruCopil, trimiteParintilor, imagineDin };

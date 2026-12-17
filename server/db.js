@@ -248,6 +248,14 @@ CREATE TABLE IF NOT EXISTS student_desene (
 );
 CREATE INDEX IF NOT EXISTS idx_student_desene ON student_desene(student_id, id);
 CREATE INDEX IF NOT EXISTS idx_student_desene_clasa ON student_desene(class_id, id);
+-- bănuții din Atelierul de pictură de acasă, pe zi (cu plafon)
+CREATE TABLE IF NOT EXISTS atelier_bani (
+  student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  zi          TEXT NOT NULL,
+  bani        INTEGER NOT NULL DEFAULT 0,
+  picturi     INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (student_id, zi)
+);
 
 -- recapitularea lecțiilor: după 1 zi, 1 săptămână, 1 lună (pasul crește doar dacă clasa a știut)
 CREATE TABLE IF NOT EXISTS recaps (

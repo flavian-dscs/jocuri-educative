@@ -294,4 +294,7 @@ function deschideFisa(s, fisaId) {
   return { fisa: one('SELECT * FROM fise_familie WHERE id = ?', f.id) };
 }
 
-module.exports = { FISA, zileLaRand, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, drumCopil, gasesteLectia, rasplata, unesteCopii, copilNou };
+// Atelierul de pictură: cel mult atâția bănuți pe zi; o pictură făcută în mai puțin de min_sec nu primește bănuți
+const ATELIER = { max_zi: 15, min_sec: 25 };
+
+module.exports = { ATELIER, FISA, zileLaRand, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, drumCopil, gasesteLectia, rasplata, unesteCopii, copilNou };

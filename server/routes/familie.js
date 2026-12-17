@@ -389,6 +389,38 @@ router.post('/copii/:id/deblocheaza', (req, res) => {
 
 // ---------- fișele ----------
 router.get('/copii/:id/desene', (req, res) => res.json({ desene: require('./desene').pentruCopil(copilul(req).id) }));
+// Atelierul de pictură de acasă: copilul salvează pictura și primește bănuți după cât de frumos a pictat
+router.post('/copii/:id/desene', (req, res) => {
+  const s = copilul(req);
+  const D = require('./desene');
+  const { mime, buf } = D.imagineDin(req.body?.imagine);
+  const desen = str(req.body?.desen, 'desen', { required: false, max: 40 }) || 'liber';
+  const titlu = str(req.body?.titlu, 'titlu', { required: false, max: 80 }) || 'Pictura mea';
+  const mod = ['cuminte', 'liber', 'intrebari'].includes(req.body?.mod) ? req.body.mod : 'cuminte';
+  const total = Math.max(0, Math.min(60, Number(req.body?.zone_total) || 0));
+  const pictate = Math.max(0, Math.min(total, Number(req.body?.zone_pictate) || 0));
+  const sec = Math.max(0, Number(req.body?.sec) || 0);
+  const id = Number(run('INSERT INTO student_desene (student_id, class_id, user_id, desen, titlu, mime, imagine) VALUES (?, ?, NULL, ?, ?, ?, ?)', s.id, s.class_id || null, desen, titlu, mime, buf).lastInsertRowid);
+  const B = F.ATELIER;
+  const zi = F.ziRo();
+  const azi = one('SELECT bani, picturi FROM atelier_bani WHERE student_id = ? AND zi = ?', s.id, zi) || { bani: 0, picturi: 0 };
+  // cât de bine: ce parte din desen e pictată; pictatul liber (fără pensula cuminte) e mai greu, deci primește în plus
+  const parte = total ? pictate / total : 0;
+  let bani = sec < B.min_sec ? 0 : parte >= 0.9 ? 3 : parte >= 0.6 ? 2 : parte >= 0.3 ? 1 : 0;
+  const iesit = Math.max(0, Math.min(1, Number(req.body?.iesit) || 0));
+  if (bani && mod === 'liber' && parte >= 0.9 && iesit < 0.2) bani += 2;
+  if (bani && mod === 'intrebari') bani += 1;
+  bani = Math.max(0, Math.min(bani, B.max_zi - azi.bani));
+  run('INSERT INTO atelier_bani (student_id, zi, bani, picturi) VALUES (?, ?, ?, 1) ON CONFLICT (student_id, zi) DO UPDATE SET bani = bani + excluded.bani, picturi = picturi + 1', s.id, zi, bani);
+  if (bani) run('UPDATE students SET coins = coins + ? WHERE id = ?', bani, s.id);
+  const nr = one('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ?', s.id).n;
+  res.status(201).json({ id, bani, plafon: azi.bani + bani >= B.max_zi, coins: one('SELECT coins FROM students WHERE id = ?', s.id).coins, total: nr });
+});
+router.delete('/copii/:id/desene/:did', (req, res) => {
+  const s = copilul(req);
+  run('DELETE FROM student_desene WHERE id = ? AND student_id = ? AND user_id IS NULL', Number(req.params.did), s.id);
+  res.json({ ok: true });
+});
 router.get('/copii/:id/desene/:did/imagine', (req, res) => require('./desene').imaginePentruCopil(res, copilul(req).id, req.params.did));
 
 router.get('/copii/:id/fise', (req, res) => {
