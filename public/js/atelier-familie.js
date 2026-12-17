@@ -240,7 +240,7 @@ async function pictezCuIntrebari(c, desen, d, lectii) {
   function urmatoarea() {
     if (gata) return;
     const ex = intrebari[q++ % intrebari.length];
-    if (!U.citesteSingur(c)) setTimeout(() => !gata && zona.firstChild?.isConnected && !zona.firstChild.classList.contains('raspuns-dat') && J.citeste(ex), 350);
+    if (!U.citesteSingur(c)) setTimeout(() => !gata && zona.firstChild?.isConnected && !zona.firstChild.classList.contains('raspuns-dat') && J.citeste(ex, zona.firstChild), 350);
     zona.replaceChildren(J.raspunsuri(ex, {
       taste: ['1', '2', '3', '4'],
       onRaspuns(corect) {

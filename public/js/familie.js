@@ -2225,7 +2225,7 @@ function intrebari(titlu, lista, gata, iesire, c = null) {
       },
     });
     zona.replaceChildren(nod);
-    if (citimNoi) setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && J.citeste(ex), 350);
+    if (citimNoi) setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && J.citeste(ex, nod), 350);
   }
   urmatoarea();
 }

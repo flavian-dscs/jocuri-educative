@@ -396,14 +396,25 @@ router.post('/copii/:id/kooli', (req, res) => {
   const b = req.body || {};
   const citeste = b.citeste === 0 || b.citeste === 1 ? b.citeste : undefined;
   const cuvinte = b.cuvinte_min == null ? null : Math.max(1, Math.min(400, Math.round(Number(b.cuvinte_min) || 0))) || null;
-  res.json({ kooli: require('../kooli').salveaza(s.id, { intro: b.intro === true, citeste, cuvinte_min: cuvinte }) });
+  res.json({ kooli: require('../kooli').salveaza(s.id, { intro: b.intro === true, citeste, cuvinte_min: cuvinte, voce: b.voce }) });
+});
+// vocea lui Kooli (cea aleasă de copil; ?v=M|F ca să le asculte pe amândouă la alegere)
+const voceaCeruta = (req, s) => (req.query.v === 'M' || req.query.v === 'F' ? req.query.v : require('../kooli').voceCopil(s.id, s.gender));
+const trimiteMp3 = (res, mp3, mesaj) => {
+  if (!mp3) return res.status(404).json({ error: mesaj });
+  res.set('Cache-Control', 'private, max-age=2592000');
+  res.type('audio/mpeg').send(mp3);
+};
+// orice text citit de Kooli: întrebarea, fiecare variantă de răspuns
+router.get('/copii/:id/voce.mp3', async (req, res) => {
+  const s = copilul(req);
+  // 503: serverul nu are vocea lui Kooli deloc (fără cheie): aplicația trece pe vocea dispozitivului
+  if (!process.env.ELEVENLABS_API_KEY) return res.status(503).json({ error: 'Vocea lui Kooli nu e disponibilă acum.' });
+  trimiteMp3(res, await require('../kooli').voceText(req.query.t, voceaCeruta(req, s), `copil:${s.id}`), 'Vocea lui Kooli nu e disponibilă acum.');
 });
 router.get('/copii/:id/kooli/:fel.mp3', async (req, res) => {
   const s = copilul(req);
-  const mp3 = await require('../kooli').vocePentru(req.params.fel, s.first_name);
-  if (!mp3) return res.status(404).json({ error: 'Salutul pe nume nu e disponibil.' });
-  res.set('Cache-Control', 'private, max-age=604800');
-  res.type('audio/mpeg').send(mp3);
+  trimiteMp3(res, await require('../kooli').vocePentru(req.params.fel, s.first_name, voceaCeruta(req, s), `copil:${s.id}`), 'Salutul pe nume nu e disponibil.');
 });
 
 // Atelierul de pictură de acasă: copilul salvează pictura și primește bănuți după cât de frumos a pictat

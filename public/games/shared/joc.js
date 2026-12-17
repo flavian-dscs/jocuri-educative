@@ -291,9 +291,15 @@
     return true;
   }
   if (VOCE) speechSynthesis.getVoices();
-  const opresteVocea = () => VOCE && speechSynthesis.cancel();
+  // Un cititor cu voce înregistrată (Kooli, în aplicația familiei) poate lua locul vocii dispozitivului:
+  // window.JocCititor = { citeste(ex, nod), opreste() }. nod = întrebarea afișată, ca să lumineze variantele.
+  const opresteVocea = () => {
+    window.JocCititor?.opreste?.();
+    if (VOCE) speechSynthesis.cancel();
+  };
   /** Citește întrebarea și variantele. La engleză, variantele în engleză se citesc cu voce englezească. */
-  function citesteCuVoce(ex) {
+  function citesteCuVoce(ex, nod = null) {
+    if (window.JocCititor && ex) return window.JocCititor.citeste(ex, nod);
     if (!VOCE || !ex) return;
     opresteVocea();
     if (lipsaVoce()) return;
@@ -329,7 +335,7 @@
     }, 60);
   }
   const butonCitire = (ex) =>
-    VOCE ? el('button', { class: 'citeste', type: 'button', title: 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), citesteCuVoce(ex)) }, '🔊') : null;
+    VOCE || window.JocCititor ? el('button', { class: 'citeste', type: 'button', title: 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), citesteCuVoce(ex, e.currentTarget.closest('.intrebare'))) }, '🔊') : null;
 
   // ---------- 🚩 raportează o întrebare greșită (fereastra e în raport.js) ----------
   function deschideRaport(ex) {
@@ -988,7 +994,7 @@
             },
           });
           if (citireAuto() && (joc.ecran === 'comun' || joc.mod === 'clasa')) {
-            timere.push(setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && !nod.classList.contains('blocat') && citesteCuVoce(ex), 350));
+            timere.push(setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && !nod.classList.contains('blocat') && citesteCuVoce(ex, nod), 350));
           }
           return nod;
         },
@@ -1217,5 +1223,5 @@
     parti[parti.length - 1] = /[cg]a$/i.test(ult) ? ult.slice(0, -1) + 'ăi' : /ea$/i.test(ult) ? ult.slice(0, -1) + 'i' : ult.slice(0, -1) + 'ei';
     return parti.join('');
   };
-  window.Joc = { porneste, el, sunet, raspunsuri, butonRaport, deschideRaport, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui };
+  window.Joc = { porneste, el, sunet, raspunsuri, butonRaport, deschideRaport, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui, vorbit };
 })();

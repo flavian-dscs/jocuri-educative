@@ -170,7 +170,7 @@ export async function porneste() {
   const cadru = document.getElementById('cadru');
   const scena = $('div', { class: 'scena' });
   cadru.append(scena);
-  const potriveste = () => (scena.style.transform = `scale(${Math.min(innerWidth / 1600, innerHeight / 900)})`);
+  const potriveste = () => (scena.style.transform = `scale(${Math.min((cadru.clientWidth || innerWidth) / 1600, (cadru.clientHeight || innerHeight) / 900)})`);
   addEventListener('resize', potriveste);
   potriveste();
   const q = Q;

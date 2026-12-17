@@ -1,0 +1,7 @@
+{
+  "_despre": "Vocile lui Kooli (băiat = M, fată = F), aceleași peste tot: turul, ajutorul și întrebările citite. Copilul alege vocea la prima intrare. Schimbi o voce aici → replicile se regenerează cu scripts/voci-kooli.mjs, iar textele citite se refac singure (cache-ul e pe id-ul vocii).",
+  "model": "eleven_multilingual_v2",
+  "setari": { "stability": 0.35, "similarity_boost": 0.8, "style": 0.6, "use_speaker_boost": true, "speed": 1.05 },
+  "M": { "id": "zCILCMwOsMNLnHI2W9lY", "nume": "Theodor" },
+  "F": { "id": "kzOjSddNpacn5uKPKxDC", "nume": "Anyella" }
+}

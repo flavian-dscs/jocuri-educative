@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script src="/js/nativ.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1fa463">
 <title>sKOOLplay – pentru acasă</title>
 <link rel="manifest" href="/familie.webmanifest">
@@ -19,9 +19,9 @@
   input, select { user-select: text; -webkit-user-select: text; }
   .f-pagina { width: min(640px, 100%); margin: 0 auto; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
   /* întrebările lecției: bara rămâne sus, întrebarea stă la mijlocul spațiului rămas (aproape de degete) */
-  .f-pagina.lectie { min-height: 100vh; min-height: 100dvh; box-sizing: border-box; }
+  .f-pagina.lectie { min-height: 100vh; min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); box-sizing: border-box; }
   .f-pagina.lectie > .f-card { margin-block: auto; }
-  .f-pagina.centru { min-height: 100vh; min-height: 100dvh; justify-content: center; box-sizing: border-box; padding-top: max(14px, env(safe-area-inset-top)); padding-bottom: max(14px, env(safe-area-inset-bottom)); }
+  .f-pagina.centru { min-height: 100vh; min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); justify-content: center; box-sizing: border-box; }
   .f-card { background: #fff; border-radius: 20px; box-shadow: var(--umbra); padding: 18px; }
   .f-card h1 { font-size: clamp(1.5rem, 6vw, 2rem); text-align: center; }
   .f-card h2 { font-size: 1.2rem; margin-bottom: 8px; }
@@ -287,7 +287,7 @@
   .f-profil { border: 0; background: #f4f6fb; border-radius: 20px; padding: 14px 8px; display: grid; justify-items: center; gap: 4px; font-weight: 900; font-size: 1.15rem; box-shadow: 0 4px 0 #dde3ee; }
   .f-profil small { font-weight: 700; color: var(--muted); font-size: .8rem; }
   .f-profil .parinte { font-size: 3.2rem; line-height: 1.2; }
-  .f-bara { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 18px; box-shadow: var(--umbra); padding: 8px 12px; position: sticky; top: 8px; z-index: 20; }
+  .f-bara { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 18px; box-shadow: var(--umbra); padding: 8px 12px; position: sticky; top: calc(8px + env(safe-area-inset-top)); z-index: 20; }
   .f-bara .nume { font-weight: 900; font-size: 1.1rem; line-height: 1.1; }
   .f-bara .nume small { display: block; color: var(--muted); font-size: .78rem; }
   .f-bara .dreapta { margin-left: auto; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; min-width: 0; }
