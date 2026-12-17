@@ -40,4 +40,7 @@ const materie = (k) => NUME_MATERII[k] || k;
 /** Lecția animată pentru o lecție din catalog (drumul din aplicația familiei), dacă există. */
 const dupaCatalog = (catalogId) => [...HARTA.values()].find((l) => l.catalog === catalogId) || null;
 
-module.exports = { incarca, lectie, materie, dupaCatalog };
+/** Toate lecțiile animate încărcate (după incarca()). */
+const toate = () => [...HARTA.values()];
+
+module.exports = { incarca, lectie, materie, dupaCatalog, toate };

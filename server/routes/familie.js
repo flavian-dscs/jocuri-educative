@@ -258,7 +258,7 @@ router.post('/copii', (req, res) => {
   if (one('SELECT COUNT(*) AS n FROM family_children WHERE parent_id = ?', p.id).n >= 8) throw new HttpError(400, 'Poți avea cel mult 8 copii în cont.');
   const s = F.copilNou(p.id, {
     first_name: str(req.body?.first_name, 'Prenumele', { max: 40 }),
-    grade: int(req.body?.grade, 'Clasa', { min: 1, max: 4 }),
+    grade: int(req.body?.grade, 'Clasa', { min: 0, max: 4 }),
     gender: oneOf(req.body?.gender, 'Fată sau băiat', ['F', 'M']),
   });
   res.status(201).json({ copil: copilOut(s) });
@@ -294,6 +294,7 @@ router.get('/copii/:id/drum', async (req, res) => {
   for (const m of d.materii)
     for (const u of m.unitati)
       for (const l of u.lectii) {
+        if (l.doarAnimata) continue; // pregătitoarea: lecțiile sunt chiar cele animate
         const a = LA.dupaCatalog(l.id);
         if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id) };
       }
@@ -468,6 +469,9 @@ router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
   const repetata = Pr.azi(s.id, 'animata', l.id);
   let st = { adaugate: 0, promisiune: Pr.stare(s.id), atinsaAcum: false };
   let r = { xp: 0, coins: 0 };
+  // pregătitoarea: lecția animată reușită (60% din răspunsuri) deschide lecția următoare de pe drum
+  if (F.gradeOf(s) === 0 && corecte >= Math.ceil(total * F.PRAG_LECTIE / F.INTREBARI))
+    run("INSERT INTO drum (student_id, lesson, facuta) VALUES (?, ?, 1) ON CONFLICT (student_id, lesson) DO UPDATE SET facuta = 1, at = datetime('now')", s.id, l.id);
   if (!repetata) {
     r = F.rasplata(s, corecte, false);
     st = Pr.adaugaStele(s, n, 'animata', l.id);

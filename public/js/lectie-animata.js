@@ -657,9 +657,11 @@ export async function porneste() {
       $('div', { style: { display: 'flex', gap: '16px', justifyContent: 'center', marginTop: '10px', flexWrap: 'wrap' } }, ...[
         COPIL && APOI
           ? $('a', { class: 'btn-mare', href: `${linkAcasa()}&lectie=${encodeURIComponent(APOI)}`, style: { textDecoration: 'none' } }, '✏️ Acum exercițiile!')
-          : $('a', { class: 'btn-mare', href: LECTIE.joc || '/games/quiz-arena/', style: { textDecoration: 'none' } }, '🎮 Acum un joc!'),
+          : COPIL && INFO?.copil.grade === 0
+            ? $('a', { class: 'btn-mare', href: linkAcasa(), style: { textDecoration: 'none' } }, '🗺️ Mai departe pe drum') // pregătitoarea: lecția următoare e pe drum
+            : $('a', { class: 'btn-mare', href: LECTIE.joc || '/games/quiz-arena/', style: { textDecoration: 'none' } }, '🎮 Acum un joc!'),
         COPIL && APOI ? null : COPIL ? $('a', { class: 'btn-alb', href: linkLista() }, '📚 Altă lecție') : $('button', { class: 'btn-alb', onclick: () => location.reload() }, '🔁 Lecția din nou'),
-        COPIL ? $('a', { class: 'btn-alb', href: linkAcasa() }, '🏠 Acasă') : null,
+        COPIL && INFO?.copil.grade !== 0 ? $('a', { class: 'btn-alb', href: linkAcasa() }, '🏠 Acasă') : null,
       ].filter(Boolean)),
     ].filter(Boolean))));
   }

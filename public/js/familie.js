@@ -5,7 +5,7 @@ import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl } from './harta.js';
 
 const app = document.getElementById('app');
-const CLASE = { 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
+const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
 const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'materii', 'vizual', 'intrebari', 'raport', 'joc'];
 let EU = null; // răspunsul de la /eu
 const PRAG = 6; // răspunsuri corecte din 10 ca să deschidă lecția următoare (la fel ca pe server)
@@ -197,7 +197,7 @@ function intrare(tab = 'nou') {
   };
   pagina(
     card(
-      h('div', { class: 'f-erou' }, h('div', { class: 'logo' }, h('img', { class: 'f-sigla', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay' }), h('small', { class: 'f-by' }, 'by sKOOLvers')), h('h1', {}, 'Învățăm acasă, prin joacă'), h('p', { class: 'f-sub' }, 'Lecțiile din programa clasele I–IV, pas cu pas. Copilul înaintează pe o hartă, iar tu vezi tot ce învață.')),
+      h('div', { class: 'f-erou' }, h('div', { class: 'logo' }, h('img', { class: 'f-sigla', src: '/img/logo/skoolplay.webp', alt: 'sKOOLplay' }), h('small', { class: 'f-by' }, 'by sKOOLvers')), h('h1', {}, 'Învățăm acasă, prin joacă'), h('p', { class: 'f-sub' }, 'Lecțiile din programă, de la clasa pregătitoare până în clasa a IV-a, pas cu pas. Copilul înaintează pe o hartă, iar tu vezi tot ce învață.')),
       h('div', { class: 'f-tab', style: { marginTop: '14px' } },
         h('button', { type: 'button', class: nou ? 'ales' : '', onclick: () => intrare('nou') }, 'Cont nou'),
         h('button', { type: 'button', class: nou ? '' : 'ales', onclick: () => intrare('cont') }, 'Am deja cont')),
@@ -347,7 +347,7 @@ async function zonaParinte(mesajSus) {
   const copilMesaj = h('div', {});
   const copilForm = h('form', { class: 'f-form' },
     h('label', {}, 'Prenumele copilului', h('input', { name: 'first_name', required: true, maxLength: 40, autocomplete: 'off' })),
-    h('label', {}, 'Clasa', h('select', { name: 'grade' }, [1, 2, 3, 4].map((g) => h('option', { value: g }, CLASE[g])))),
+    h('label', {}, 'Clasa', h('select', { name: 'grade' }, [0, 1, 2, 3, 4].map((g) => h('option', { value: g, selected: g === 1 }, CLASE[g])))),
     h('div', { class: 'f-gen' }, h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'F', required: true }), '👧 Fată'), h('label', {}, h('input', { type: 'radio', name: 'gender', value: 'M' }), '👦 Băiat')),
     h('button', { class: 'f-btn', type: 'submit' }, '+ Adaugă copilul'));
   copilForm.onsubmit = async (ev) => {
@@ -706,7 +706,7 @@ async function chatParinte(el) {
         e.target.checked = !e.target.checked;
         alert(err.message);
       }
-    } }), h('span', {}, `${c.first_name} poate folosi chatul`, h('small', {}, c.mod === 'text' ? 'Clasele III–IV: fraze gata făcute, emoji și text scurt (filtrat).' : 'Clasele I–II: doar fraze gata făcute și emoji.')));
+    } }), h('span', {}, `${c.first_name} poate folosi chatul`, h('small', {}, c.mod === 'text' ? 'Clasele III–IV: fraze gata făcute, emoji și text scurt (filtrat).' : 'Pregătitoare – clasa a II-a: doar fraze gata făcute și emoji.')));
     const conv = c.conversatii.map((v) => {
       const corp = h('div', { class: 'f-chat-lista parinte', hidden: true });
       return h('div', { class: 'f-conv' },
@@ -752,6 +752,7 @@ const timpK = (ms) => (ms >= 60000 ? `${Math.floor(ms / 60000)} min ${Math.round
 /** Pe harta copilului: un banner când e concurs (doar dacă e înscris sau se poate înscrie). */
 function bannerConcurs(c) {
   const el = h('div', {});
+  if (c.grade === 0) return el; // concursul e pentru clasele I–IV
   api(`/copii/${c.id}/concurs`).then((d) => {
     if (!d.concurs || (!d.inscris && !['anuntat', 'calificare'].includes(d.concurs.faza))) return;
     let text = FAZE_K[d.concurs.faza];
@@ -1085,7 +1086,7 @@ function cardPlan() {
 async function telefon(el) {
   const p = EU.parinte;
   const mesaj = h('div', {});
-  const arata = (k) => el.replaceChildren(h('h2', {}, '📲 Notificări pe telefon'), mesaj, ...k);
+  const arata = (k) => el.replaceChildren(h('h2', {}, '📲 Notificări pe telefon'), mesaj, ...k.filter((x) => x != null));
   const greseala = (e) => mesaj.replaceChildren(eroare(e.message));
   if (!pushPosibil()) {
     return arata([h('p', { class: 'f-mic' }, ios() && !instalata()
@@ -2080,7 +2081,7 @@ async function acasa(c, mesaj, deschideLectia = null) {
       drum: true,
       materie: materieAleasa[c.id],
       onLectie: (l, m) => ((materieAleasa[c.id] = m.subject), lectie(c, l, m)),
-      onAnimata: (l, m) => ((materieAleasa[c.id] = m.subject), location.assign(`/lectie-animata.html?l=${l.animata.id}&copil=${c.id}&apoi=${encodeURIComponent(l.id)}`)),
+      onAnimata: (l, m) => ((materieAleasa[c.id] = m.subject), location.assign(`/lectie-animata.html?l=${l.animata.id}&copil=${c.id}${l.doarAnimata ? '' : `&apoi=${encodeURIComponent(l.id)}`}`)),
       onSari: (m, ui, u) => ((materieAleasa[c.id] = m.subject), sari(c, m, ui, u)),
     })),
   );
