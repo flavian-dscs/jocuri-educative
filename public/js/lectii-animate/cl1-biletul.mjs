@@ -28,7 +28,7 @@ export const PASI = [
   { c: 'B', poza: 'bucuros', t: 'Sigur! Uite cum arată. Andrei, te rog, nu lua mașinuța mea roșie. Mulțumesc! Și semnezi cu numele tău.', s: { obiecte: bilet(['Andrei,', 'Te rog, nu lua mașinuța mea roșie.', 'Mulțumesc!', 'numele tău'], 3) } },
   { c: 'B', q: { text: 'Unde punem semnătura?', rostit: null, var: ['jos, în dreapta', 'sus, în stânga', 'în mijlocul mesajului'], corect: 'jos, în dreapta', bine: 'Bravo! Semnătura stă jos, în dreapta.', rau: 'Semnătura o punem la sfârșit, jos, în partea dreaptă.' } },
   { c: 'B', poza: 'arata', t: 'Acum scrie și tu un bilet pentru cineva din familie. Nu uita cele trei părți. Lasă-l la vedere, pe masă!' },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: biletul este un mesaj scurt, scris pentru cineva care nu e lângă noi.', s: { obiecte: [], card: { titlu: '⭐ Biletul', randuri: ['1. Cui îi scriem: Mamă,', '2. Mesajul: scurt și clar, cu alineat.', '3. Semnătura: numele nostru, jos, în dreapta.'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: biletul este un mesaj scurt, scris pentru cineva care nu e lângă noi.', s: { obiecte: [], card: { titlu: '⭐ Biletul', randuri: ['Cui îi scriem: Mamă,', 'Mesajul: scurt și clar, cu alineat.', 'Semnătura: numele nostru, jos, în dreapta.'] } } },
   FINAL,
 ];
 

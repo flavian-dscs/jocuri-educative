@@ -31,7 +31,7 @@ export const PASI = [
   { c: 'B', q: { text: 'Ce este alineatul?', rostit: null, var: ['spațiul de la început', 'o literă mare', 'un desen'], corect: 'spațiul de la început', bine: 'Perfect! Alineatul e spațiul lăsat la începutul primului rând.', rau: 'Alineatul este spațiul mic lăsat la începutul primului rând al textului.' } },
   { c: 'B', q: { text: 'Ce scriem primul pe pagină?', rostit: null, var: ['data', 'titlul', 'textul'], corect: 'data', bine: 'Bravo! Întâi data, apoi titlul, apoi textul.', rau: 'Ordinea este: data, titlul, apoi textul cu alineat.' }, s: { obiecte: pagina(['data', 'titlu', 'r1', 'r2', 'sag']) } },
   { c: 'B', poza: 'arata', t: 'Deschide caietul și încearcă: scrie data de azi, un titlu scurt și o propoziție cu alineat.' },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte locurile de pe pagina caietului.', s: { obiecte: [], card: { titlu: '⭐ Pagina caietului', randuri: ['1. Data: sus, în dreapta.', '2. Titlul: la mijlocul rândului.', '3. Textul: primul rând cu alineat.'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte locurile de pe pagina caietului.', s: { obiecte: [], card: { titlu: '⭐ Pagina caietului', randuri: ['Data: sus, în dreapta.', 'Titlul: la mijlocul rândului.', 'Textul: primul rând cu alineat.'] } } },
   FINAL,
 ];
 

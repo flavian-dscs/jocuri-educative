@@ -93,6 +93,7 @@ export function variantaRostita(v) {
     .replace(/(\d)\s*\/\s*(?=\d)/g, '$1 supra ') // fracțiile: „3/4” → „trei supra patru”
     .replace(/(\d)\s*[×·]\s*(?=\d)/g, '$1 ori ')
     .replace(/(\d)(?:\s+:\s+|\s*÷\s*)(?=\d)/g, '$1 împărțit la ')
+    .replace(/(\d)\s*[−–]\s*(?=\d)/g, '$1 - ') // minusul tipografic, ca cratima
     .replace(/\s*=\s*/g, ' egal ')
     .replace(/\s*([<>])\s*/g, (_, x) => (x === '<' ? ' mai mic decât ' : ' mai mare decât ')).replace(/\s+/g, ' ').trim();
   if (!/[\p{L}\p{N}]/u.test(t)) return '';

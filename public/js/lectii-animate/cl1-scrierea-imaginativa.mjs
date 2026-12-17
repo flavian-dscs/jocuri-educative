@@ -28,7 +28,7 @@ export const PASI = [
   { c: 'C', poza: 'bucuros', t: 'Acum știu ce scriu! Despre ziua când am făcut un om de zăpadă cu sora mea!' },
   { c: 'B', poza: 'bucuros', t: 'Minunat! Răspunde la întrebări, scrie propozițiile în ordine și pune-i un titlu. Apoi citește-le cu voce tare celor din familie.' },
   { c: 'B', q: { text: 'Câte propoziții scriem despre o întâmplare?', rostit: null, var: ['trei până la cinci', 'una', 'o sută'], corect: 'trei până la cinci', bine: 'Bravo! Trei, patru sau cinci propoziții ajung.', rau: 'Scriem trei, patru sau cinci propoziții, în ordine.' } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte pașii unei compuneri despre o întâmplare trăită.', s: { obiecte: [], card: { titlu: '⭐ Scriem o întâmplare', randuri: ['1. Răspundem: Când? Unde? Cine? Ce? Cum s-a terminat?', '2. Scriem 3–5 propoziții, în ordine.', '3. Punem un titlu potrivit.'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte pașii unei compuneri despre o întâmplare trăită.', s: { obiecte: [], card: { titlu: '⭐ Scriem o întâmplare', randuri: ['Răspundem: Când? Unde? Cine? Ce? Cum s-a terminat?', 'Scriem 3–5 propoziții, în ordine.', 'Punem un titlu potrivit.'] } } },
   FINAL,
 ];
 
