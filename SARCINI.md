@@ -65,7 +65,8 @@ Ce mai presupune:
 - [x] **De-a meseriile** (făcut): 20 de meserii – doctor, pompier, mecanic, polițist, vânzător, profesor, pilot, șofer de autobuz, bucătar, veterinar, constructor, frizer, fermier, astronaut, programator, cofetar, poștaș, pictor, fotbalist, muzician (fiecare cu 5 tipuri de sarcini pe clasă și uniforma ei).
   Ture de 5 sarcini pe măsura clasei, copilul poartă uniforma meseriei, Kooli citește pentru cei mici; stele, bănuți
   (plafon pe zi), iar la prima tură perfectă uniforma ajunge în garderobă + insigna meseriei.
-  - [ ] Nivelurile pe meserie („Doctor de nivel 2”); eventual: dentist, bibliotecar, pădurar, marinar, actor.
+  - [x] 10 niveluri pe fiecare meserie (Ucenic → Legendă): mai multe sarcini (5 → 10), numere mai mari în limita programei clasei, cronometru de la nivelul 4 (+15 s când citește Kooli); nivelul următor se deschide cu cel puțin 2 stele; bănuți la fiecare nivel nou, insigne la nivelurile 5 și 10. Stelele vechi au trecut la nivelul 1.
+  - [ ] Eventual: dentist, bibliotecar, pădurar, marinar, actor.
 - [x] **Duel live** (făcut): invitația ajunge la prieten oriunde în aplicație, duelul începe doar după ce acceptă,
   apoi amândoi joacă deodată. Duelul pe rând rămâne.
 - [x] **Personajele cu păr** (făcut): băiatul și fata aveau părul doar pe frunte și păreau chele.

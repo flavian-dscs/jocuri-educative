@@ -84,6 +84,22 @@
   .f-meserie .av .ic { position: absolute; right: -10px; bottom: 0; font-size: 1.6rem; }
   .f-meserie small { color: #59627a; }
   .f-meserie .stele { letter-spacing: .1em; }
+  .f-meserie.legenda { border-color: #a855f7; box-shadow: 0 4px 0 #a855f7; }
+  .f-nivel-bara { width: 80%; height: 7px; border-radius: 99px; background: #e2e8f0; overflow: hidden; margin-top: 2px; }
+  .f-nivel-bara span { display: block; height: 100%; background: linear-gradient(90deg, #22c55e, #f5b82e); border-radius: 99px; }
+  .f-niveluri { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+  .f-nivel { border: 3px solid #e3e7ef; background: #fff; border-radius: 18px; padding: 10px 6px; display: grid; justify-items: center; gap: 2px; font: inherit; cursor: pointer; box-shadow: 0 4px 0 #e3e7ef; }
+  .f-nivel .nr { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: #1f5fd1; color: #fff; font-weight: 900; font-size: 1.2rem; }
+  .f-nivel small { color: #59627a; }
+  .f-nivel.trecut { border-color: #22c55e; box-shadow: 0 4px 0 #22c55e; }
+  .f-nivel.trecut .nr { background: #22c55e; }
+  .f-nivel.acum { border-color: #f5b82e; box-shadow: 0 4px 0 #f5b82e, 0 0 0 4px #ffe58a; animation: f-nivel-puls 1.6s infinite; }
+  @keyframes f-nivel-puls { 50% { box-shadow: 0 4px 0 #f5b82e, 0 0 0 9px #ffe58a88; } }
+  .f-nivel.acum .nr { background: #f59e0b; }
+  .f-nivel.inchis { opacity: .55; cursor: not-allowed; }
+  .f-nivel.inchis .nr { background: #cbd5e1; }
+  .f-meserie-obiect.mic { font-size: 1.6rem; font-weight: 900; color: #1e293b; }
+  .f-meserie-scena.astronaut .f-meserie-obiect.mic, .f-meserie-scena.programator .f-meserie-obiect.mic { color: #fff; }
   .f-meserie-scena { position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 18px; min-height: 130px; border-radius: 18px; background: linear-gradient(#e0f2fe, #f0fdf4); padding: 8px; overflow: hidden; }
   .f-meserie-scena.pompier { background: linear-gradient(#fee2e2, #fff7ed); }
   .f-meserie-scena.politist, .f-meserie-scena.sofer { background: linear-gradient(#e0e7ff, #f1f5f9); }
