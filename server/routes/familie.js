@@ -751,6 +751,19 @@ router.get('/copii/:id/traseu/:tura/intrebare', (req, res) => res.json(Tr.intreb
 router.post('/copii/:id/traseu/:tura/raspuns', (req, res) => res.json(Tr.raspunde(copilul(req), req.params.tura, req.body?.ales)));
 router.post('/copii/:id/traseu/:tura/gata', (req, res) => res.json(Tr.gata(copilul(req), req.params.tura)));
 
+// ---------- „Traseul meu”: traseele construite de copii, jucate de prietenii lor ----------
+const TC = require('../trasee-copii');
+router.get('/copii/:id/trasee-mele', (req, res) => res.json(TC.pentruCopil(copilul(req))));
+router.post('/copii/:id/trasee-mele', (req, res) => res.status(201).json(TC.salveaza(copilul(req), null, req.body)));
+router.put('/copii/:id/trasee-mele/:tid', (req, res) => res.json(TC.salveaza(copilul(req), req.params.tid, req.body)));
+router.delete('/copii/:id/trasee-mele/:tid', (req, res) => res.json(TC.sterge(copilul(req), req.params.tid)));
+router.post('/copii/:id/trasee-mele/:tid/publica', (req, res) => res.json(TC.publica(copilul(req), req.params.tid, req.body?.publicat !== false)));
+router.post('/copii/:id/trasee-mele/:tid/stele', (req, res) => res.json(TC.stele(copilul(req), req.params.tid, req.body?.stele)));
+router.post('/copii/:id/trasee-mele/:tid/start', (req, res) => res.status(201).json(TC.start(copilul(req), req.params.tid)));
+router.get('/copii/:id/trasee-mele/tura/:tura/intrebare', (req, res) => res.json(TC.intrebare(copilul(req), req.params.tura)));
+router.post('/copii/:id/trasee-mele/tura/:tura/raspuns', (req, res) => res.json(TC.raspunde(copilul(req), req.params.tura, req.body?.ales)));
+router.post('/copii/:id/trasee-mele/tura/:tura/gata', (req, res) => res.json(TC.gata(copilul(req), req.params.tura)));
+
 // ---------- De-a meseriile (20 de meserii × 10 niveluri): ture de 5–10 sarcini, uniforma la prima tură perfectă ----------
 const Me = require('../meserii');
 router.get('/copii/:id/meserii', (req, res) => {

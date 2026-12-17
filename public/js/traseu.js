@@ -76,6 +76,62 @@ export function genereaza(seed, puncte, dif) {
   return { platforme: P, bare, lungime: z };
 }
 
+/**
+ * „Traseul meu”: traseul construit de copil din piese, în ordine (aceleași obstacole ca la traseul săptămânii,
+ * cu distanțe care se pot sări sigur). La sfârșit vine sosirea 🏆; fiecare 🚩 și sosirea au câte o întrebare.
+ */
+export function construieste(piese) {
+  const r = rng(piese.length * 7919 + 17);
+  const P = [];
+  const bare = [];
+  let z = 3;
+  let y = 0;
+  let x = 0;
+  let alt = false;
+  let k = 0;
+  const plat = (o) => P.push({ w: 2.4, d: 2.4, h: 0.6, tip: 'normal', ...o });
+  const culoare = () => ((alt = !alt) ? 'normal' : 'normal2');
+  plat({ x: 0, y: 0, z: 0, w: 6, d: 6, tip: 'start' });
+  for (const tip of piese) {
+    if (tip === 'salt' || tip === 'sus' || tip === 'jos' || tip === 'stanga' || tip === 'dreapta') {
+      const g = 1.9;
+      if (tip === 'sus') y = Math.min(14, y + 1);
+      if (tip === 'jos') y = Math.max(-1, y - 1);
+      if (tip === 'stanga') x = Math.max(-6, x - 2.2);
+      if (tip === 'dreapta') x = Math.min(6, x + 2.2);
+      plat({ x, y, z: z + g + 1.2, w: 2.4, d: 2.4, tip: culoare() });
+      z += g + 2.4;
+    } else if (tip === 'ingust') {
+      plat({ x, y, z: z + 1.4 + 2.5, w: 0.95, d: 5, tip: 'ingust' });
+      z += 1.4 + 5;
+    } else if (tip === 'trambulina') {
+      plat({ x, y, z: z + 1.4 + 1.2, w: 2.4, d: 2.4, tip: 'trambulina' });
+      z += 1.4 + 2.4;
+      y += 3.2;
+      plat({ x, y, z: z + 2.2 + 1.5, w: 3, d: 3, tip: culoare() });
+      z += 2.2 + 3;
+    } else if (tip === 'mobil') {
+      plat({ x, y, z: z + 1.5 + 1.3, w: 2.6, d: 2.6, tip: 'mobil', amp: 2.6, per: 3.2, faza: r() * 6.28 });
+      z += 1.5 + 2.6;
+    } else if (tip === 'dispare') {
+      for (let q = 0; q < 3; q++) {
+        plat({ x: x + (q % 2 ? 0.8 : -0.8), y, z: z + 1.5 + 1, w: 2, d: 2, tip: 'dispare' });
+        z += 1.5 + 2;
+      }
+    } else if (tip === 'bara') {
+      plat({ x, y, z: z + 1.5 + 3, w: 6, d: 6, tip: 'bara' });
+      bare.push({ x, y: y + 0.55, z: z + 1.5 + 3, len: 2.8, viteza: 1.6 * (r() < 0.5 ? 1 : -1), unghi: r() * 6.28 });
+      z += 1.5 + 6;
+    } else if (tip === 'punct') {
+      plat({ x, y, z: z + 1.6 + 2.5, w: 5, d: 5, tip: 'punct', punct: ++k });
+      z += 1.6 + 5;
+    }
+  }
+  plat({ x, y, z: z + 1.6 + 2.5, w: 5, d: 5, tip: 'final', punct: ++k });
+  z += 1.6 + 5;
+  return { platforme: P, bare, lungime: z, puncte: k };
+}
+
 function textSprite(text, marime = 1.4) {
   const cv = document.createElement('canvas');
   cv.width = cv.height = 128;
@@ -92,11 +148,12 @@ function textSprite(text, marime = 1.4) {
 }
 
 export class Traseu {
-  /** o: { seed, puncte, dificultate, avatarSVG, laPunct(k, final) -> Promise, laCadere() } */
+  /** o: { seed, puncte, dificultate | piese (Traseul meu), avatarSVG, laPunct(k, final) -> Promise, laCadere() } */
   constructor(el, o) {
     this.el = el;
     this.o = o;
-    const T = genereaza(o.seed, o.puncte, o.dificultate);
+    const T = o.piese ? construieste(o.piese) : genereaza(o.seed, o.puncte, o.dificultate);
+    if (o.piese) o.puncte = T.puncte;
     this.P = T.platforme;
     this.bare = T.bare;
     this.trecute = 0;

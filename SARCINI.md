@@ -71,8 +71,11 @@ Ce mai presupune:
   apoi amândoi joacă deodată. Duelul pe rând rămâne.
 - [x] **Personajele cu păr** (făcut): băiatul și fata aveau părul doar pe frunte și păreau chele.
 - [x] **Profesorul citește și variantele** în lecțiile animate, cu varianta citită luminată în galben.
-- [ ] **„Traseul meu”** (inspirat din jocurile de construit trasee): copilul își face traseul cu obstacole în editorul de cuburi
-  (lavă, trambulină, cub care dispare, punct de control cu întrebare), îl publică pentru prieteni / clasă, ei îl joacă.
+- [x] **„Traseul meu”** (făcut): copilul își face traseul din 11 piese (platforme, trepte, punte îngustă, trambulină,
+  platformă mobilă, cuburi care dispar, bară rotitoare, steag cu întrebare), cu nume ales din liste (nu scris liber).
+  Îl termină o dată ca să arate că se poate trece, apoi îl publică doar pentru prietenii aprobați. Prietenii îl joacă:
+  prima sosire dă 💰 2 bănuți (de 3 ori pe zi), autorul primește 💰 1 (până la 10 pe zi); prietenii dau 1–3 steluțe.
+  Dacă schimbă piesele, traseul redevine ciornă până îl termină din nou. Pentru clasă: mai târziu, cu B2G.
 - [ ] **„Orășelul sKOOLplay”**: o piață 3D cu porți spre jocuri (și spre clădirile meseriilor: spital, remiză, atelier,
   magazin, școală, aeroport, autogară); prietenii apar ca „umbre”. Apoi, mai târziu, joc împreună în direct.
   Siguranță: fără chat liber (doar replici gata făcute), doar prieteni aprobați de părinți.

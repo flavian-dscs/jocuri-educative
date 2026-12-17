@@ -50,6 +50,7 @@
   .f-joc small { font-size: .78rem; opacity: .9; }
   .f-joc.lume { background: linear-gradient(135deg, #3fa34d, #2b7a78); }
   .f-joc.traseu { background: linear-gradient(135deg, #f97316, #dc2626); }
+  .f-joc.traseu-meu { background: linear-gradient(135deg, #0ea5e9, #6d28d9); }
   .f-joc.joaca { background: linear-gradient(135deg, #f59e0b, #ef4444); }
   /* joacă acasă: singur / cu un prieten / cu mama-tata (fără echipe) */
   .f-joaca { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 10px; }
@@ -366,6 +367,30 @@
   .traseu-clasament .rand { display: grid; grid-template-columns: 30px 28px 1fr auto; gap: 8px; align-items: center; padding: 4px 8px; border-radius: 10px; }
   .traseu-clasament .rand.eu { background: #fef3c7; font-weight: 800; }
   .traseu-clasament .timp { font-variant-numeric: tabular-nums; font-weight: 800; }
+  /* Traseul meu: editorul și listele */
+  .tm-cap { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: space-between; }
+  .tm-cap h2 { margin: 0; font-size: 20px; }
+  .tm-publicat { background: #dbeafe; color: #1d4ed8; }
+  .tm-gata { background: #dcfce7; color: #15803d; }
+  .tm-mic { display: flex; flex-wrap: wrap; gap: 2px; font-size: 20px; margin: 8px 0 2px; }
+  .tm-nume-rand { display: flex; gap: 8px; flex-wrap: wrap; }
+  .tm-nume { flex: 1 1 160px; font: inherit; font-size: 18px; font-weight: 800; padding: 10px 12px; border-radius: 14px; border: 2px solid #c7d2fe; background: #fff; color: #1e293b; }
+  .tm-drum { display: flex; gap: 8px; overflow-x: auto; padding: 6px 2px 10px; scroll-snap-type: x proximity; }
+  .tm-paleta { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+  .tm-piesa { position: relative; flex: none; width: 92px; min-height: 92px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border: 3px solid #e2e8f0; border-radius: 18px; background: #f8fafc; color: #1e293b; font: inherit; cursor: pointer; padding: 6px 4px; scroll-snap-align: center; }
+  .tm-paleta .tm-piesa { width: auto; background: #fff; box-shadow: 0 3px 0 #cbd5e1; }
+  .tm-paleta .tm-piesa:active { transform: translateY(2px); box-shadow: 0 1px 0 #cbd5e1; }
+  .tm-piesa .ic { font-size: 34px; line-height: 1; }
+  .tm-piesa small { font-size: 12px; font-weight: 700; text-align: center; line-height: 1.15; }
+  .tm-piesa .nr { position: absolute; top: 3px; left: 7px; font-size: 12px; color: #64748b; }
+  .tm-piesa.fixa { background: #fef3c7; border-color: #fcd34d; cursor: default; }
+  .tm-piesa.aleasa { border-color: #2563eb; background: #dbeafe; box-shadow: 0 0 0 3px #93c5fd; }
+  .tm-piesa.punct { border-color: #fca5a5; }
+  .tm-actiuni { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; min-height: 44px; }
+  .tm-jos { position: sticky; bottom: max(8px, env(safe-area-inset-bottom)); background: #fffffff2; border-radius: 22px; box-shadow: 0 6px 24px #0f172a26; padding: 10px 10px 10px 92px; z-index: 5; margin-top: 10px; }
+  .tm-stele { text-align: center; margin: 12px 0 4px; }
+  .tm-stea { font-size: 40px; border: 0; background: none; cursor: pointer; filter: grayscale(1) opacity(.45); padding: 2px 6px; }
+  .tm-stea.aprinsa { filter: none; transform: scale(1.1); }
   .traseu-timp { font-size: 2.2rem; font-weight: 900; font-variant-numeric: tabular-nums; }
   .f-citeste { flex: none; width: 46px; height: 46px; border: 0; border-radius: 50%; background: #eef4ff; box-shadow: 0 3px 0 #c7d7f5; font-size: 1.35rem; cursor: pointer; display: grid; place-items: center; justify-self: end; }
   .f-citeste:active { transform: translateY(2px); box-shadow: 0 1px 0 #c7d7f5; }

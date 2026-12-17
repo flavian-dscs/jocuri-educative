@@ -2194,6 +2194,7 @@ function jocuriCard(c) {
     h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula')),
     h('button', { class: 'f-joc meserii', onclick: () => meseriiEcran(c) }, h('span', { class: 'ic' }, '👷'), h('b', {}, 'De-a meseriile'), h('small', {}, 'Doctor, pompier, pilot…')),
     h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!')),
+    h('button', { class: 'f-joc traseu-meu', onclick: () => traseeMeleEcran(c) }, h('span', { class: 'ic' }, '🛠️'), h('b', {}, 'Traseul meu'), h('small', {}, 'Fă-l tu, joacă-l cu prietenii')),
     h('button', { class: 'f-joc animale', onclick: () => animaleEcran(c) }, h('span', { class: 'ic' }, '🥚'), h('b', {}, 'Animăluțele mele'), h('small', {}, 'Clocește și crește-le')),
     h('button', { class: 'f-joc magazin', onclick: () => magazinEcran(c) }, h('span', { class: 'ic' }, '🏪'), h('b', {}, 'Magazinul meu'), h('small', {}, 'Vinde și dă restul')),
     h('button', { class: 'f-joc garderoba', onclick: () => garderoba(c) }, h('span', { class: 'ic' }, '👕'), h('b', {}, 'Garderoba'), h('small', {}, 'Îmbracă-ți personajul')));
@@ -2353,8 +2354,27 @@ async function traseuEcran(c) {
   );
 }
 
-/** Jocul propriu-zis, pe tot ecranul. */
-async function traseuJoc(c, d, n, t) {
+/** Jocul propriu-zis, pe tot ecranul (traseul săptămânii). */
+function traseuJoc(c, d, n, t) {
+  return jocTraseu(c, {
+    titlu: `${n.icon} Traseul ${n.nume}`,
+    ramas: d.ramas,
+    eu: d.eu,
+    motor: { seed: t.seed, puncte: t.puncte, dificultate: t.dificultate },
+    puncte: t.puncte,
+    baza: `/copii/${c.id}/traseu/${t.tura}`,
+    inapoi: () => traseuEcran(c),
+    inapoiText: 'Trasee',
+    recordText: 'Cel mai bun timp al tău săptămâna asta!',
+    dinNou: async () => {
+      const t2 = await api(`/copii/${c.id}/traseu/start`, { nivel: n.id });
+      return () => traseuJoc(c, d, n, t2);
+    },
+  });
+}
+
+/** Jocul pe un traseu 3D (al săptămânii sau construit de un copil): întrebări la 🚩, sosire, clasament. */
+async function jocTraseu(c, cfg) {
   let M;
   try {
     M = await import('./traseu.js');
@@ -2372,9 +2392,9 @@ async function traseuJoc(c, d, n, t) {
     document.body.classList.remove('lume-deschisa');
     unde();
   };
-  const ceas = cronometruJoc(c, d.ramas, () => iesi(() => gataPeAzi(c)));
+  const ceas = cronometruJoc(c, cfg.ramas, () => iesi(() => gataPeAzi(c)));
   const ecran = h('div', { class: 'lume-ecran traseu' },
-    h('div', { class: 'lume-sus' }, h('button', { class: 'lume-btn', onclick: () => iesi(() => traseuEcran(c)) }, '←'), h('div', { class: 'lume-titlu' }, `${n.icon} Traseul ${n.nume}`), h('div', { class: 'lume-dreapta' }, ceas.pill)),
+    h('div', { class: 'lume-sus' }, h('button', { class: 'lume-btn', onclick: () => iesi(cfg.inapoi) }, '←'), h('div', { class: 'lume-titlu' }, cfg.titlu), h('div', { class: 'lume-dreapta' }, ceas.pill)),
     scena, strat);
   document.body.append(ecran);
   document.body.classList.add('lume-deschisa');
@@ -2387,7 +2407,7 @@ async function traseuJoc(c, d, n, t) {
       panou.replaceChildren(h('p', { class: 'f-centru' }, '…'));
       let q;
       try {
-        q = await api(`/copii/${c.id}/traseu/${t.tura}/intrebare`);
+        q = await api(`${cfg.baza}/intrebare`);
       } catch (e) {
         return panou.replaceChildren(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => una(greseli) }, 'Încearcă din nou')));
       }
@@ -2395,7 +2415,7 @@ async function traseuJoc(c, d, n, t) {
         variante.forEach((b) => (b.disabled = true));
         let r;
         try {
-          r = await api(`/copii/${c.id}/traseu/${t.tura}/raspuns`, { ales: i });
+          r = await api(`${cfg.baza}/raspuns`, { ales: i });
         } catch (e) {
           return panou.firstChild.append(eroare(e.message));
         }
@@ -2413,7 +2433,7 @@ async function traseuJoc(c, d, n, t) {
         }, 700);
       } }, txt));
       panou.replaceChildren(h('div', { class: 'lume-mina' },
-        h('div', { class: 'lume-mina-sus' }, h('b', {}, final ? '🏆 Ultima întrebare!' : `🚩 Punctul ${k} din ${t.puncte}`), h('span', { class: 'f-dreapta' }, greseli ? h('span', { class: 'f-pill' }, `încercarea ${greseli + 1}`) : null, kooliCiteste(c, q, () => panou.firstChild))),
+        h('div', { class: 'lume-mina-sus' }, h('b', {}, final ? '🏆 Ultima întrebare!' : `🚩 Punctul ${k} din ${joc?.o.puncte ?? cfg.puncte}`), h('span', { class: 'f-dreapta' }, greseli ? h('span', { class: 'f-pill' }, `încercarea ${greseli + 1}`) : null, kooliCiteste(c, q, () => panou.firstChild))),
         q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null,
         h('h2', { class: 'f-intrebare' }, q.prompt),
         h('div', { class: 'f-variante' }, variante)));
@@ -2427,36 +2447,228 @@ async function traseuJoc(c, d, n, t) {
     strat.replaceChildren(panou);
     let r;
     try {
-      r = await api(`/copii/${c.id}/traseu/${t.tura}/gata`, {});
+      r = await api(`${cfg.baza}/gata`, {});
     } catch (e) {
-      return panou.replaceChildren(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => iesi(() => traseuEcran(c)) }, 'Înapoi la trasee')));
+      return panou.replaceChildren(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => iesi(cfg.inapoi) }, cfg.inapoiText || 'Înapoi')));
     }
+    const dinNou = h('button', { class: 'btn-mare', onclick: async () => {
+      dinNou.disabled = true;
+      try {
+        const urm = await cfg.dinNou();
+        iesi(urm);
+      } catch (e) {
+        dinNou.disabled = false;
+        panou.firstChild.append(eroare(e.message));
+      }
+    } }, '🔁 Încă o dată');
     panou.replaceChildren(h('div', { class: 'lume-mina' }, h('div', { class: 'f-intro' },
       h('div', { class: 'ic' }, r.record_nou ? '🏆' : '🏁'),
       h('h2', {}, r.record_nou ? 'Record nou!' : 'Ai terminat traseul!'),
       h('div', { class: 'traseu-timp' }, `⏱️ ${timpText(r.timp_ms)}`),
-      h('p', { class: 'f-sub' }, r.record_nou ? 'Cel mai bun timp al tău săptămâna asta! 🎉' : `Recordul tău: ${timpText(r.record)}`),
+      h('p', { class: 'f-sub' }, r.record_nou ? `${cfg.recordText || 'Cel mai bun timp al tău pe traseul ăsta!'} 🎉` : `Recordul tău: ${timpText(r.record)}`),
       r.bani ? h('div', { class: 'f-recompensa' }, h('span', {}, `💰 +${r.bani} bănuți`)) : null),
+      ...(cfg.dupaSosire ? [cfg.dupaSosire(r, iesi)] : []),
       r.clasament.length > 1 ? h('div', { class: 'traseu-clasament' }, h('b', {}, '🏅 Clasamentul prietenilor'), r.clasament.slice(0, 8).map((x) => h('div', { class: `rand ${x.eu ? 'eu' : ''}` }, h('span', { class: 'loc' }, x.loc <= 3 ? ['🥇', '🥈', '🥉'][x.loc - 1] : `${x.loc}.`), avatar(x, 26), h('span', { class: 'nume' }, x.eu ? 'Tu' : x.nume), h('span', { class: 'timp' }, timpText(x.timp_ms))))) : null,
-      h('div', { class: 'f-rand-btn' },
-        h('button', { class: 'btn-mare', onclick: async () => {
-          try {
-            const t2 = await api(`/copii/${c.id}/traseu/start`, { nivel: n.id });
-            iesi(() => traseuJoc(c, d, n, t2));
-          } catch (e) {
-            panou.firstChild.append(eroare(e.message));
-          }
-        } }, '🔁 Încă o dată'),
-        h('button', { class: 'f-btn alb', onclick: () => iesi(() => traseuEcran(c)) }, 'Trasee'))));
+      h('div', { class: 'f-rand-btn' }, dinNou, h('button', { class: 'f-btn alb', onclick: () => iesi(cfg.inapoi) }, cfg.inapoiText || 'Înapoi'))));
   }
 
   joc = new M.Traseu(scena, {
-    seed: t.seed,
-    puncte: t.puncte,
-    dificultate: t.dificultate,
-    avatarSVG: avatarSVG({ gender: d.eu.gender, level: d.eu.level, tinuta: d.eu.tinuta }),
-    animal: d.eu.animal,
+    ...cfg.motor,
+    avatarSVG: avatarSVG({ gender: cfg.eu.gender, level: cfg.eu.level, tinuta: cfg.eu.tinuta }),
+    animal: cfg.eu.animal,
     laPunct: (k, final) => intreaba(k, final),
+  });
+}
+
+// =================================================================== „Traseul meu”: traseele construite de copii
+const pieseMici = (piese, d) => h('div', { class: 'tm-mic' }, '🏁', piese.map((p) => d.piese.find((x) => x.id === p)?.icon || '▫️'), '🏆');
+const steluteMedie = (st) => (st.voturi ? `${'⭐'.repeat(Math.round(st.medie))} ${String(st.medie).replace('.', ',')} (${st.voturi})` : 'fără steluțe încă');
+async function traseeMeleEcran(c, tab = 'mele') {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  let d;
+  try {
+    d = await api(`/copii/${c.id}/trasee-mele`);
+  } catch (e) {
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Acasă'))));
+  }
+  if (d.ramas === 0) return gataPeAzi(c);
+  const mesaj = h('div', {});
+  const joaca = async (tr, b) => {
+    if (b) b.disabled = true;
+    try {
+      traseuMeuJoc(c, d, tr, await api(`/copii/${c.id}/trasee-mele/${tr.id}/start`, {}));
+    } catch (e) {
+      if (b) b.disabled = false;
+      mesaj.replaceChildren(eroare(e.message));
+    }
+  };
+  const publica = async (tr, da) => {
+    try {
+      await api(`/copii/${c.id}/trasee-mele/${tr.id}/publica`, { publicat: da });
+      traseeMeleEcran(c, 'mele');
+    } catch (e) {
+      mesaj.replaceChildren(eroare(e.message));
+    }
+  };
+  const stare = (tr) => (tr.publicat ? h('span', { class: 'f-pill tm-publicat' }, '📢 Publicat pentru prieteni') : tr.verificat ? h('span', { class: 'f-pill tm-gata' }, '✅ Se poate trece – publică-l!') : h('span', { class: 'f-pill' }, '🛠️ Ciornă – termină-l o dată'));
+  const cardMeu = (tr) => card(
+    h('div', { class: 'tm-cap' }, h('h2', {}, tr.nume), stare(tr)),
+    pieseMici(tr.piese, d),
+    h('p', { class: 'f-mic' }, `${tr.piese.length} piese · 🚩 ${tr.puncte - 1} steaguri · ${tr.record != null ? `recordul tău: ⏱️ ${timpText(tr.record)}` : 'încă nu l-ai terminat'}${tr.publicat ? ` · 👫 ${tr.jucatori === 1 ? 'un prieten l-a terminat' : `${tr.jucatori} prieteni l-au terminat`} · ${steluteMedie(tr.stele)}` : ''}`),
+    h('div', { class: 'f-rand-btn' },
+      h('button', { class: 'btn-mare mic', onclick: (e) => joaca(tr, e.currentTarget) }, '▶ Joacă'),
+      h('button', { class: 'f-btn', onclick: () => editorTraseu(c, d, tr) }, '✏️ Schimbă'),
+      tr.verificat && !tr.publicat ? h('button', { class: 'f-btn', onclick: () => publica(tr, true) }, '📢 Publică') : null,
+      tr.publicat ? h('button', { class: 'f-btn alb', onclick: () => publica(tr, false) }, '🙈 Ascunde') : null));
+  const cardPrieten = (tr) => card(
+    h('div', { class: 'tm-cap' }, avatar(tr.autor, 40), h('div', {}, h('h2', {}, tr.nume), h('div', { class: 'f-mic' }, `de ${tr.autor.first_name} · ${steluteMedie(tr.stele)}`))),
+    pieseMici(tr.piese, d),
+    h('p', { class: 'f-mic' }, `${tr.piese.length} piese · 🚩 ${tr.puncte - 1} steaguri · ${tr.record != null ? `recordul tău: ⏱️ ${timpText(tr.record)}` : `prima sosire: 💰 +${d.bani.prima_sosire} bănuți`}`),
+    h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare mic', onclick: (e) => joaca(tr, e.currentTarget) }, tr.record != null ? '🔁 Joacă din nou' : '▶ Joacă')));
+  const taburi = h('div', { class: 'f-tab' },
+    h('button', { class: tab === 'mele' ? 'ales' : '', onclick: () => traseeMeleEcran(c, 'mele') }, `🛠️ Traseele mele (${d.mele.length})`),
+    h('button', { class: tab === 'prieteni' ? 'ales' : '', onclick: () => traseeMeleEcran(c, 'prieteni') }, `👫 De la prieteni (${d.prieteni.length})`));
+  const continut = tab === 'mele'
+    ? [
+      card(h('p', { class: 'f-sub f-centru' }, 'Construiește-ți traseul cu obstacole din piese! Termină-l o dată, ca să arăți că se poate trece, apoi publică-l: prietenii îl joacă, iar tu primești 💰 bănuți când îl termină.'),
+        h('div', { class: 'f-rand-btn' }, d.mele.length < d.limite.trasee ? h('button', { class: 'btn-mare', onclick: () => editorTraseu(c, d, null) }, '➕ Traseu nou') : h('p', { class: 'f-mic' }, `Ai ${d.limite.trasee} trasee, cât se poate. Șterge unul ca să faci altul.`))),
+      ...d.mele.map(cardMeu),
+    ]
+    : d.prieteni.length
+      ? d.prieteni.map(cardPrieten)
+      : [card(h('p', { class: 'f-sub f-centru' }, 'Prietenii tăi n-au publicat încă niciun traseu. Fă tu unul și provoacă-i! 💪'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => comunitate(c, 'prieteni') }, '👫 Prietenii mei')))];
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '🛠️ Traseul meu', h('small', {}, 'Construiește și provoacă-ți prietenii')), h('div', { class: 'dreapta' }, mic(c, 40))),
+    taburi, mesaj, ...continut,
+  );
+}
+
+/** Editorul: copilul pune piese pe drum (de la 🏁 la 🏆), le mută sau le scoate, apoi îl încearcă. */
+function editorTraseu(c, d, tr) {
+  let piese = tr ? [...tr.piese] : ['salt', 'sus', 'salt', 'punct', 'salt'];
+  let a = tr ? tr.nume_a : Math.floor(Math.random() * d.nume.a.length);
+  let b = tr ? tr.nume_b : Math.floor(Math.random() * d.nume.b.length);
+  let ales = piese.length - 1;
+  let modificat = !tr;
+  const mesaj = h('div', {});
+  const drum = h('div', { class: 'tm-drum' });
+  const actiuni = h('div', { class: 'tm-actiuni' });
+  const contor = h('div', { class: 'f-mic f-centru' });
+  const piesa = (id) => d.piese.find((x) => x.id === id);
+  const steaguri = () => piese.filter((x) => x === 'punct').length;
+  const deseneaza = () => {
+    drum.replaceChildren(
+      h('div', { class: 'tm-piesa fixa' }, h('span', { class: 'ic' }, '🏁'), h('small', {}, 'Start')),
+      ...piese.map((id, i) => h('button', { class: `tm-piesa ${i === ales ? 'aleasa' : ''} ${id}`, onclick: () => ((ales = i === ales ? -1 : i), deseneaza()) }, h('b', { class: 'nr' }, i + 1), h('span', { class: 'ic' }, piesa(id).icon), h('small', {}, piesa(id).nume))),
+      h('div', { class: 'tm-piesa fixa' }, h('span', { class: 'ic' }, '🏆'), h('small', {}, 'Sosire')));
+    actiuni.replaceChildren(...(ales >= 0 && piese[ales]
+      ? [
+        h('span', { class: 'f-mic' }, `Piesa ${ales + 1}: ${piesa(piese[ales]).nume}`),
+        h('button', { class: 'f-btn alb', disabled: ales === 0, onclick: () => ([piese[ales - 1], piese[ales]] = [piese[ales], piese[ales - 1]], ales--, (modificat = true), deseneaza()) }, '◀ Mută'),
+        h('button', { class: 'f-btn alb', disabled: ales === piese.length - 1, onclick: () => ([piese[ales + 1], piese[ales]] = [piese[ales], piese[ales + 1]], ales++, (modificat = true), deseneaza()) }, 'Mută ▶'),
+        h('button', { class: 'f-btn rosu', onclick: () => (piese.splice(ales, 1), (ales = Math.min(ales, piese.length - 1)), (modificat = true), deseneaza()) }, '✖ Scoate'),
+      ]
+      : [h('span', { class: 'f-mic' }, 'Atinge o piesă de pe drum ca s-o muți sau s-o scoți. Piesele noi se pun după cea aleasă.')]));
+    contor.textContent = `${piese.length} din ${d.limite.piese_max} piese · 🚩 ${steaguri()} din ${d.limite.steaguri_max} steaguri`;
+    setTimeout(() => drum.querySelector('.aleasa')?.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' }), 30);
+  };
+  const adauga = (id) => {
+    mesaj.replaceChildren();
+    if (piese.length >= d.limite.piese_max) return mesaj.replaceChildren(eroare(`Un traseu are cel mult ${d.limite.piese_max} de piese.`));
+    if (id === 'punct' && steaguri() >= d.limite.steaguri_max) return mesaj.replaceChildren(eroare(`Cel mult ${d.limite.steaguri_max} steaguri 🚩.`));
+    const unde = ales >= 0 ? ales + 1 : piese.length;
+    piese.splice(unde, 0, id);
+    ales = unde;
+    modificat = true;
+    deseneaza();
+    Kooli.spuneText?.(piesa(id).nume).catch?.(() => {});
+  };
+  const alegere = (lista, val, laSchimb) => h('select', { class: 'tm-nume', onchange: (e) => ((modificat = true), laSchimb(Number(e.target.value))) }, lista.map((t, i) => h('option', { value: i, selected: i === val }, t)));
+  const salveaza = async () => {
+    const corp = { piese, nume_a: a, nume_b: b };
+    const r = tr ? await api(`/copii/${c.id}/trasee-mele/${tr.id}`, corp, 'PUT') : await api(`/copii/${c.id}/trasee-mele`, corp);
+    tr = r;
+    modificat = false;
+    return r;
+  };
+  const cuSalvare = (f) => async (e) => {
+    const btn = e.currentTarget;
+    btn.disabled = true;
+    try {
+      await f(await salveaza());
+    } catch (er) {
+      mesaj.replaceChildren(eroare(er.message));
+    } finally {
+      btn.disabled = false;
+    }
+  };
+  const inapoi = () => (!modificat || confirm('Ieși fără să salvezi traseul?')) && traseeMeleEcran(c, 'mele');
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: inapoi }, '←'), h('div', { class: 'nume' }, tr ? '✏️ Schimbă traseul' : '➕ Traseu nou', h('small', {}, 'De la 🏁 la 🏆, prin piesele tale'))),
+    card(h('p', { class: 'f-mic' }, 'Numele traseului'), h('div', { class: 'tm-nume-rand' }, alegere(d.nume.a, a, (v) => (a = v)), alegere(d.nume.b, b, (v) => (b = v)))),
+    card(h('p', { class: 'f-mic' }, 'Drumul tău'), drum, actiuni, contor),
+    mesaj,
+    card(h('p', { class: 'f-mic' }, 'Piesele: atinge una ca s-o pui pe drum'), h('div', { class: 'tm-paleta' }, d.piese.map((p) => h('button', { class: `tm-piesa ${p.id}`, onclick: () => adauga(p.id) }, h('span', { class: 'ic' }, p.icon), h('small', {}, p.nume))))),
+    h('div', { class: 'f-rand-btn tm-jos' },
+      h('button', { class: 'btn-mare', onclick: cuSalvare(async (t) => traseuMeuJoc(c, d, t, await api(`/copii/${c.id}/trasee-mele/${t.id}/start`, {}))) }, '▶ Încearcă-l'),
+      h('button', { class: 'f-btn', onclick: cuSalvare(async () => traseeMeleEcran(c, 'mele')) }, '💾 Salvează'),
+      tr ? h('button', { class: 'f-btn rosu', onclick: async () => {
+        if (!confirm('Ștergi traseul? Nu se mai poate juca nici de prieteni.')) return;
+        try {
+          await api(`/copii/${c.id}/trasee-mele/${tr.id}`, null, 'DELETE');
+          traseeMeleEcran(c, 'mele');
+        } catch (e) {
+          mesaj.replaceChildren(eroare(e.message));
+        }
+      } }, '🗑️ Șterge') : null),
+    Kooli.colt(c, 'acasa'),
+  );
+  deseneaza();
+  if (!Kooli.citesteSingur(c)) Kooli.spuneText('Construiește-ți traseul! Atinge piesele de jos ca să le pui pe drum. Apoi apasă pe Încearcă-l.').catch?.(() => {});
+}
+
+/** Jocul pe un traseu construit de copil (al lui, ca să-l verifice, sau al unui prieten). */
+function traseuMeuJoc(c, d, tr, t) {
+  return jocTraseu(c, {
+    titlu: t.nume,
+    ramas: d.ramas,
+    eu: d.eu,
+    motor: { piese: t.piese },
+    puncte: t.puncte,
+    baza: `/copii/${c.id}/trasee-mele/tura/${t.tura}`,
+    inapoi: () => traseeMeleEcran(c, t.al_meu ? 'mele' : 'prieteni'),
+    inapoiText: 'Traseele',
+    dinNou: async () => {
+      const t2 = await api(`/copii/${c.id}/trasee-mele/${t.traseu}/start`, {});
+      return () => traseuMeuJoc(c, d, tr, t2);
+    },
+    dupaSosire: (r, iesi) => {
+      if (r.autor) {
+        if (!r.verificat) return null;
+        const pub = h('button', { class: 'btn-mare', onclick: async () => {
+          pub.disabled = true;
+          try {
+            await api(`/copii/${c.id}/trasee-mele/${t.traseu}/publica`, { publicat: true });
+            pub.replaceWith(h('div', { class: 'f-ok' }, '📢 Gata! Prietenii tăi îți văd acum traseul.'));
+          } catch (e) {
+            pub.disabled = false;
+            pub.after(eroare(e.message));
+          }
+        } }, '📢 Publică-l pentru prieteni');
+        return h('div', { class: 'f-centru' }, h('div', { class: 'f-ok' }, r.verificat_acum ? '✅ Traseul tău se poate trece! Acum îl poți publica.' : '✅ Traseul tău se poate trece.'), tr?.publicat ? null : pub, h('button', { class: 'f-btn alb', onclick: () => iesi(() => editorTraseu(c, d, { ...tr, ...{ verificat: true } })) }, '✏️ Înapoi în editor'));
+      }
+      const zona = h('div', { class: 'tm-stele' });
+      const arata = (mea) => zona.replaceChildren(h('b', {}, `Cât de mult ți-a plăcut traseul?`), h('div', {}, [1, 2, 3].map((k) => h('button', { class: `tm-stea ${k <= mea ? 'aprinsa' : ''}`, onclick: async () => {
+        try {
+          const x = await api(`/copii/${c.id}/trasee-mele/${t.traseu}/stele`, { stele: k });
+          arata(x.steaua_mea);
+        } catch (e) {
+          zona.append(eroare(e.message));
+        }
+      } }, '⭐'))));
+      arata(tr?.steaua_mea || 0);
+      return zona;
+    },
   });
 }
 

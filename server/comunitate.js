@@ -306,6 +306,9 @@ function muta(dinId, spreId) {
   run('UPDATE dueluri SET b = ? WHERE b = ?', spreId, dinId);
   run('UPDATE dueluri SET castigator = ? WHERE castigator = ?', spreId, dinId);
   for (const c of ['a', 'b', 'castigator']) run(`UPDATE dueluri_live SET ${c} = ? WHERE ${c} = ?`, spreId, dinId);
+  for (const t of ['trasee_copii', 'trasee_copii_ture']) run(`UPDATE ${t} SET student_id = ? WHERE student_id = ?`, spreId, dinId);
+  run('UPDATE OR IGNORE trasee_copii_stele SET student_id = ? WHERE student_id = ?', spreId, dinId);
+  run('DELETE FROM trasee_copii_stele WHERE student_id = ?', dinId);
   run('UPDATE mesaje SET din = ? WHERE din = ?', spreId, dinId);
   run('UPDATE mesaje SET spre = ? WHERE spre = ?', spreId, dinId);
   run('UPDATE raportari SET de_la = ? WHERE de_la = ?', spreId, dinId);
