@@ -58,7 +58,7 @@ async function tts(voce, text, model, setari, { limba = 'ro', inainte, dupa } = 
       text: text.replace(/\bKooli\b/g, 'Kuli'), // numele asistentului se rostește „Kuli”
       model_id: model,
       voice_settings: setari,
-      ...(model === 'eleven_multilingual_v2' ? {} : { language_code: limba }),
+      ...(model === 'eleven_multilingual_v2' ? (/\d/.test(text) ? { apply_text_normalization: 'on' } : {}) : { language_code: limba }),
       ...(inainte ? { previous_text: inainte } : {}),
       ...(dupa ? { next_text: dupa } : {}),
     }),
@@ -139,8 +139,10 @@ async function seAude(audio, text, C) {
     fd.append('language_code', 'ro');
     fd.append('file', new Blob([audio], { type: 'audio/mpeg' }), 'v.mp3');
     const auzit = (await (await cere('/v1/speech-to-text', { method: 'POST', body: fd })).json()).text || '';
-    const a = simplu(text);
-    const b = simplu(auzit.replace(/\d+/g, (n) => C.inCuvinte(Number(n))));
+    // cifrele în cuvinte, de ambele părți; „două”/„o” = „doi”/„unu” (genul nu contează aici)
+    const norm = (x) => simplu(String(x).replace(/(\d):00\b/g, '$1').replace(/\bcm\b/g, 'centimetri').replace(/\bkg\b/g, 'kilograme').replace(/\d+/g, (n) => C.inCuvinte(Number(n)))).replace(/doua/g, 'doi').replace(/una/g, 'unu');
+    const a = norm(text);
+    const b = norm(auzit);
     return { ok: a === b || distanta(a, b) <= Math.max(1, Math.floor(a.length / 6)), auzit };
   } catch (e) {
     if (e.limita) throw e;
@@ -176,7 +178,7 @@ async function genereaza(id, a) {
     }
     let audio = mixt ? await ttsMixt(voce, parti, model, SETARI[cine[0]], limba) : await tts(voce, text, model, SETARI[cine[0]]);
     // ultima încercare: cu propoziția de dinainte ca „context” (nu se aude, dar ajută vocea să spună cuvântul scurt românește)
-    for (let n = 1; !mixt && text.length <= SCURT && n <= 4; n++) {
+    for (let n = 1; !mixt && text.length <= SCURT && simplu(text).length > 1 && n <= 4; n++) {
       const v = await seAude(audio, text, C);
       if (v.ok) break;
       if (n === 4) {

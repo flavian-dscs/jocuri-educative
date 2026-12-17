@@ -82,12 +82,19 @@ const numarCuvinte = (x) => {
   if (!(n <= 999999)) return x;
   return inCuvinte(n) + (z ? ` virgulă ${z.length > 2 ? [...z].map((c) => UNITATI[c]).join(' ') : inCuvinte(Number(z))}` : '');
 };
+const UNITATI_MASURA = { mm: ['milimetru', 'milimetri'], cm: ['centimetru', 'centimetri'], dm: ['decimetru', 'decimetri'], m: ['metru', 'metri'], km: ['kilometru', 'kilometri'], g: ['gram', 'grame', 1], kg: ['kilogram', 'kilograme', 1], l: ['litru', 'litri'], ml: ['mililitru', 'mililitri'] };
 const FARA_EMOJI = /\p{Extended_Pictographic}|\uFE0F|\u200D/gu;
 /** Cum se spune o variantă de răspuns („5” → „Cinci.”, „masă” → „masă.”); '' dacă nu are ce citi (doar emoji). */
 export function variantaRostita(v) {
   let t = pronunta(String(v).replace(FARA_EMOJI, ' ')).replace(/\s*([<>])\s*/g, (_, x) => (x === '<' ? ' mai mic decât ' : ' mai mare decât ')).replace(/\s+/g, ' ').trim();
   if (!/[\p{L}\p{N}]/u.test(t)) return '';
-  if (/\d/.test(t) && /^(?:[\d,.\s?-]|plus|minus|ori|egal|mai|mic|mare|decât)*$/iu.test(t)) {
+  // unitățile de măsură și ora: le spunem noi (normalizarea vocii le citea englezește: „seven centimeters”)
+  t = t.replace(/(\d+)\s*(cm|mm|dm|km|kg|m|g|l|ml)(?![\p{L}])/gu, (_, n, u) => {
+    const [unu, multe, neutru] = UNITATI_MASURA[u];
+    const x = Number(n);
+    return x === 1 ? `un ${unu}` : `${inCuvinte(x, !!neutru)} ${x >= 20 && (x % 100 === 0 || x % 100 >= 20) ? 'de ' : ''}${multe}`;
+  }).replace(/\b(ora) (\d{1,2})\b/gi, (_, o, n) => `${o} ${Number(n) === 1 ? 'unu' : inCuvinte(Number(n), true)}`);
+  if (/\d/.test(t) && /^(?:[\d,.\s?-]|plus|minus|ori|egal|mai|mic|mare|decât|și|sau)*$/iu.test(t)) {
     t = t.replace(/(\d)\.(?=\d{3}\b)/g, '$1').replace(/(\d)\s*-\s*(?=\d)/g, '$1 minus ').replace(/\d+(?:,\d+)?/g, numarCuvinte).replace(/\s+/g, ' ').trim();
     t = t[0].toUpperCase() + t.slice(1);
   }
