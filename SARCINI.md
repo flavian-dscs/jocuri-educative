@@ -92,3 +92,8 @@ Ce mai presupune:
 - [x] La finalul lecției animate, în aplicația familiei, „🎮 Acum un joc!” nu mai deschide jocul de clasă cu Echipa Roșie / Echipa Albastră, ci ecranul „Cu cine joci?”: 🎯 Singur (10 întrebări contra cronometrului, serii 🔥, record personal), ⚔️ Cu un prieten (duel live), 👪 Cu mama sau tata / bunicii / fratele, pe rând, pe același telefon (fratele primește întrebări de la clasa lui).
 - [x] Card nou acasă: „🎮 Hai la joacă”. Verificat: nu mai rămâne nicio cale din aplicația familiei spre jocurile pe echipe (acestea rămân doar pentru clasă / tablă).
 - [ ] Mai târziu: părintele cu contul lui, de pe telefonul lui (duel live părinte–copil pe două dispozitive).
+
+## Vocea: semnele și variantele sărite (făcut)
+- [x] Semnele din matematică se spun în cuvinte: „5 + 3” → „cinci plus trei”, „8 − 2”, „2 × 4” → „doi ori patru”, „12 : 3”, „5 < 7” → „cinci este mai mic decât șapte”; un semn singur, ca variantă: „Semnul mai mic / mai mare / egal”. (Serverul ștergea semnele înainte de voce.) Orele („7:30”) și anii („101–102”) rămân neatinse.
+- [x] Variantele nu se mai sar pe tăcute în aplicația de pe telefon: serverul pune cererile către ElevenLabs la rând (câte 3 deodată, cu reîncercare la „prea multe”), iar telefonul mai cere o dată vocea unei variante care n-a venit. Plafonul de texte noi pe zi/copil: 1000.
+- [x] „Hai la joacă”: singur sau cu un prieten, mama, tata, frate, soră, bunici.

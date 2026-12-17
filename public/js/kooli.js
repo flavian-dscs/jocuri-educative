@@ -499,8 +499,20 @@ function preia(url) {
     preluate.set(url, fetch(url, { credentials: 'same-origin' }).then((r) => {
       if (r.status === 503) faraServer = true;
       return r.ok ? r.blob().then((b) => URL.createObjectURL(b)) : null;
-    }).catch(() => null));
+    }).catch(() => null).then((f) => {
+      if (!f) preluate.delete(url); // n-a mers acum (rețea, serverul ocupat): data viitoare încercăm din nou
+      return f;
+    }));
   return preluate.get(url);
+}
+/** Ca preia, dar dacă n-a mers, mai încearcă de două ori, puțin mai târziu (altfel varianta s-ar sări pe tăcute). */
+async function preiaSigur(url, eIncaAici = () => true) {
+  for (let n = 0; n < 3; n++) {
+    const f = await preia(url);
+    if (f || faraServer || !eIncaAici()) return f;
+    await new Promise((ok) => setTimeout(ok, 800 * (n + 1)));
+  }
+  return null;
 }
 let oprireDispozitiv = 0; // Chrome tace dacă vorbim imediat după cancel(): așteptăm puțin
 const scorVoce = (x) => (/natural|neural|online/i.test(x.name) ? 3 : 0) + (/google|microsoft/i.test(x.name) ? 1 : 0);
@@ -532,7 +544,7 @@ export async function spuneText(t) {
   const id = citire;
   const v = (window.Joc?.vorbit || faraEmoji)(t).trim();
   if (!v) return;
-  const f = copil && !faraServer ? await preia(`/api/familie/copii/${copil.id}/voce.mp3?r=2&v=${voceKooli()}&t=${encodeURIComponent(v)}`) : null;
+  const f = copil && !faraServer ? await preiaSigur(`/api/familie/copii/${copil.id}/voce.mp3?r=2&v=${voceKooli()}&t=${encodeURIComponent(v)}`, () => id === citire) : null;
   if (id !== citire) return;
   if (f) await reda(f, v);
   else await vorbesteDispozitiv(v, 'ro-RO', id);
@@ -577,7 +589,7 @@ export const cititor = {
     // limbile străine le spune vocea dispozitivului (pronunția corectă contează mai mult)
     const voce = voceKooli();
     const url = (p) => (copil && !faraServer && p.lang === 'ro-RO' ? `/api/familie/copii/${copil.id}/voce.mp3?r=2&v=${voce}&t=${encodeURIComponent(p.t)}` : null);
-    const fisiere = parti.map((p) => (url(p) ? preia(url(p)) : Promise.resolve(null)));
+    const fisiere = parti.map((p) => (url(p) ? preiaSigur(url(p), () => id === citire) : Promise.resolve(null)));
     for (let i = 0; i < parti.length; i++) {
       if (id !== citire || nod?.classList.contains('raspuns-dat') || (nod && !nod.isConnected)) break;
       const p = parti[i];

@@ -248,15 +248,22 @@
   // ---------- citire cu voce tare (pentru cei mici, care încă silabisesc) ----------
   const VOCE = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   /** Textul de rostit: fără emoji, cu semnele de calcul spuse în cuvinte. */
+  // un semn singur, ca variantă de răspuns, îl spunem pe nume
+  const SEMN_SINGUR = { '<': 'Semnul mai mic', '>': 'Semnul mai mare', '=': 'Semnul: egal', '+': 'Semnul plus', '-': 'Semnul minus', '−': 'Semnul minus', '×': 'Semnul ori', ':': 'Semnul împărțit', '≤': 'Semnul mai mic sau egal', '≥': 'Semnul mai mare sau egal' };
   function vorbit(t) {
+    const singur = SEMN_SINGUR[String(t ?? '').trim()];
+    if (singur) return singur;
     return String(t ?? '')
+      .replace(/<\/?[a-z][^<>]*>/gi, ' ')
       .replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]/gu, ' ')
       .replace(/(\d)\s*[x×·]\s*(?=\d)/g, '$1 ori ')
-      .replace(/(\d)\s*:\s*(?=\d)/g, '$1 împărțit la ')
+      .replace(/(\d)(?:\s+:\s+|\s*÷\s*)(?=\d)/g, '$1 împărțit la ') // „7:30” e o oră
       .replace(/\+/g, ' plus ')
-      .replace(/([\d?])\s*[-−–]\s*(?=[\d?])/g, '$1 minus ')
+      .replace(/([\d?])(?:\s+[-−–]\s+|\s*−\s*)(?=[\d?])/g, '$1 minus ') // „101–102” (ani) rămâne
       .replace(/<=|≤/g, ' mai mic sau egal cu ')
       .replace(/>=|≥/g, ' mai mare sau egal cu ')
+      .replace(/(\d)\s*<\s*(?=\d)/g, '$1 este mai mic decât ')
+      .replace(/(\d)\s*>\s*(?=\d)/g, '$1 este mai mare decât ')
       .replace(/</g, ' mai mic decât ')
       .replace(/>/g, ' mai mare decât ')
       .replace(/[☐□▢⬜]/g, ' ... ')

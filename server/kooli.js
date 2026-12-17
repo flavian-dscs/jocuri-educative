@@ -10,7 +10,7 @@ const VOCI = require('./kooli-voci.json');
 
 const FELURI = { salut: (n) => `Bună, ${n}!`, revenit: (n) => `Bine ai revenit, ${n}!` };
 const LUNGIME_MAX = 240;
-const NOI_PE_ZI = 400; // texte noi (negenerate încă) pe care le poate cere un copil într-o zi
+const NOI_PE_ZI = 1000; // texte noi (negenerate încă) pe care le poate cere un copil într-o zi (cele gata făcute nu se numără)
 
 const vocea = (v) => (v === 'F' ? 'F' : 'M');
 /** Vocea lui Kooli pentru copil: cea aleasă; altfel, după copil (fetelor, Kooli fată). */
@@ -35,8 +35,33 @@ function salveaza(studentId, { intro, citeste, cuvinte_min, voce } = {}) {
 /** Prenumele, curățat: doar litere, spații și cratimă (ce ajunge la sinteza vocală). */
 const curat = (nume) => String(nume || '').normalize('NFC').replace(/[^\p{L}\s-]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 30);
 /** Un text de citit: litere, cifre și semnele obișnuite de punctuație; fără emoji și simboluri. */
+// Semnele din matematică, în cuvinte (altfel s-ar pierde la curățare: „5 + 3” ar ajunge „5 3”, iar „<” n-ar
+// mai avea nimic de spus). Un semn singur, ca variantă de răspuns, îl spunem pe nume: „Semnul mai mic.”
+const SEMN_SINGUR = { '<': 'Semnul mai mic', '>': 'Semnul mai mare', '=': 'Semnul: egal', '+': 'Semnul plus', '-': 'Semnul minus', '−': 'Semnul minus', '–': 'Semnul minus', '×': 'Semnul ori', x: 'Semnul ori', '·': 'Semnul ori', ':': 'Semnul împărțit', '÷': 'Semnul împărțit', '≤': 'Semnul mai mic sau egal', '≥': 'Semnul mai mare sau egal', '<=': 'Semnul mai mic sau egal', '>=': 'Semnul mai mare sau egal' };
+function semne(t) {
+  const s = String(t ?? '').replace(/<\/?[a-z][^<>]*>/gi, ' ').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, ' ').trim(); // fără etichete HTML („<b>”)
+  const singur = SEMN_SINGUR[s.replace(/[.!?]$/, '').trim()];
+  if (singur) return `${singur}.`;
+  return s
+    .replace(/(\d)\s*[x×·*]\s*(?=\d)/g, '$1 ori ')
+    .replace(/(\d)(?:\s+:\s+|\s*÷\s*)(?=\d)/g, '$1 împărțit la ') // „12 : 3” (cu spații; „7:30” e o oră)
+    .replace(/\+/g, ' plus ')
+    .replace(/([\d?])(?:\s+[-−–]\s+|\s*−\s*)(?=[\d?])/g, '$1 minus ') // „101–102” (ani) rămâne
+    .replace(/<=|≤/g, ' mai mic sau egal cu ')
+    .replace(/>=|≥/g, ' mai mare sau egal cu ')
+    .replace(/(\d)\s*<\s*(?=\d)/g, '$1 este mai mic decât ')
+    .replace(/(\d)\s*>\s*(?=\d)/g, '$1 este mai mare decât ')
+    .replace(/</g, ' mai mic decât ')
+    .replace(/>/g, ' mai mare decât ')
+    .replace(/[☐□▢⬜]/g, ' ... ')
+    .replace(/=\s*\?(?=[\s)]|$)/g, ' egal cât ')
+    .replace(/=/g, ' egal ')
+    .replace(/(^|[\s(])\?(?=[\s)]|$)/g, '$1 ce număr ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
 const textCurat = (t) =>
-  String(t || '').normalize('NFC').replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim().slice(0, LUNGIME_MAX);
+  semne(String(t || '').normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim().slice(0, LUNGIME_MAX);
 
 // Cifrele singure („2”, „15”, „3 plus 4”) ElevenLabs le citește greșit („Dub”, „Foarte”, „One”): le scriem
 // noi în cuvinte. În propoziții („Ana are 2 mere”) le lasă pe seama normalizării lui, care pune și genul corect.
@@ -63,7 +88,7 @@ const numar = (x) => {
   return inCuvinte(n) + (z ? ` virgulă ${z.length > 2 ? [...z].map((c) => UNITATI[c]).join(' ') : inCuvinte(Number(z))}` : '');
 };
 // doar numere și „operații” (variantele de răspuns, „3 plus 4”, „ce număr vine după 7”)
-const DOAR_CALCUL = /^(?:[\d,.\s?!:;()-]|plus|minus|ori|împărțit|la|egal|cât|cu|ce|număr|mai|mic|mare|decât|sau|și)*$/iu;
+const DOAR_CALCUL = /^(?:[\d,.\s?!:;()-]|plus|minus|ori|împărțit|la|egal|cât|cu|ce|număr|mai|mic|mare|decât|sau|și|este)*$/iu;
 /** Ce i se trimite lui ElevenLabs: `{ text, norm }` (norm: să citească el numerele din propoziție). */
 function deRostit(t) {
   if (!/\d/.test(t)) return { text: t, norm: false };
@@ -102,7 +127,7 @@ async function transcriere(mp3, cheie) {
     fd.append('model_id', 'scribe_v1');
     fd.append('language_code', 'ro');
     fd.append('file', new Blob([mp3], { type: 'audio/mpeg' }), 'voce.mp3');
-    const r = await fetch('https://api.elevenlabs.io/v1/speech-to-text', { method: 'POST', headers: { 'xi-api-key': cheie }, body: fd, signal: AbortSignal.timeout(15000) });
+    const r = await cerere('https://api.elevenlabs.io/v1/speech-to-text', { method: 'POST', headers: { 'xi-api-key': cheie }, body: fd });
     return r.ok ? (await r.json()).text ?? null : null;
   } catch {
     return null;
@@ -112,6 +137,30 @@ async function transcriere(mp3, cheie) {
 // cheia din baza de date: textul rostit; „v2|” = după ce am început să scriem numerele în cuvinte
 // (clipurile de dinainte se șterg la pornire, ca să nu mai fie citite cele greșite)
 const VERSIUNE = 'v2|';
+
+// ElevenLabs primește doar câteva cereri deodată (după abonament); telefonul cere întrebarea și toate variantele
+// odată, așa că le punem la rând aici. Dacă tot spune „prea multe” (429), mai încercăm puțin mai târziu.
+const DEODATA = 3;
+let ocupate = 0;
+const laRand = [];
+async function cuLoc(f) {
+  if (ocupate >= DEODATA) await new Promise((ok) => laRand.push(ok));
+  ocupate++;
+  try {
+    return await f();
+  } finally {
+    ocupate--;
+    laRand.shift()?.();
+  }
+}
+async function cerere(url, optiuni) {
+  for (let n = 0; ; n++) {
+    const r = await cuLoc(() => fetch(url, { ...optiuni, signal: AbortSignal.timeout(20000) }));
+    if (r.status !== 429 || n >= 3) return r;
+    await r.text().catch(() => {});
+    await new Promise((ok) => setTimeout(ok, 700 * (n + 1)));
+  }
+}
 
 const inLucru = new Map(); // același text cerut de mai mulți deodată: o singură cerere
 const noiAzi = { zi: '', pe: new Map() };
@@ -141,11 +190,10 @@ async function voceText(text, voce, cine = 'oricine') {
     inLucru.set(k, (async () => {
       try {
         const genereaza = async () => {
-          const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${id}?output_format=mp3_44100_64`, {
+          const r = await cerere(`https://api.elevenlabs.io/v1/text-to-speech/${id}?output_format=mp3_44100_64`, {
             method: 'POST',
             headers: { 'xi-api-key': cheie, 'content-type': 'application/json', accept: 'audio/mpeg' },
             body: JSON.stringify({ text: t.replace(/\bKooli\b/g, 'Kuli'), model_id: VOCI.model, voice_settings: numar ? { ...VOCI.setari, ...SETARI_NUMAR } : VOCI.setari, ...(norm ? { apply_text_normalization: 'on' } : {}) }), // se rostește „Kuli”
-            signal: AbortSignal.timeout(15000),
           });
           if (!r.ok) {
             console.warn('Kooli: vocea nu a mers', r.status, (await r.text()).slice(0, 200));
@@ -182,4 +230,4 @@ function vocePentru(fel, prenume, voce = 'M', cine) {
   return voceText(FELURI[fel](nume), voce, cine);
 }
 
-module.exports = { profil, salveaza, vocePentru, voceText, voceCopil, textCurat, deRostit, inCuvinte, seAude, VERSIUNE, FELURI, curat, VOCI };
+module.exports = { profil, salveaza, vocePentru, voceText, voceCopil, textCurat, semne, deRostit, inCuvinte, seAude, VERSIUNE, FELURI, curat, VOCI };

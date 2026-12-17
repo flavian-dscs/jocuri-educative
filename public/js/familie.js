@@ -2000,7 +2000,7 @@ function confettiSimplu() {
 // (duel live, fiecare pe telefonul lui) sau joacă pe rând cu mama, tata ori fratele, pe același telefon.
 const recordCheie = (c) => `joaca-record-${c.id}`;
 const recordul = (c) => Number(localStorage.getItem(recordCheie(c)) || 0);
-const PARTENERI = [['👩', 'Mama'], ['👨', 'Tata'], ['👵', 'Bunica'], ['👴', 'Bunicul']];
+const PARTENERI = [['👩', 'Mama'], ['👨', 'Tata'], ['👦', 'Fratele'], ['👧', 'Sora'], ['👵', 'Bunica'], ['👴', 'Bunicul']];
 const domeniuAles = {};
 async function joacaEcran(c, materie) {
   ascultaDueluri(c);
@@ -2023,12 +2023,12 @@ async function joacaEcran(c, materie) {
       h('div', { class: 'f-joaca' },
         h('button', { class: 'f-joaca-opt singur', onclick: () => joacaSingur(c) }, h('span', { class: 'ic' }, '🎯'), h('b', {}, 'Singur'), h('small', {}, rec ? `Bate-ți recordul: ${rec} puncte!` : 'Contra cronometrului')),
         h('button', { class: 'f-joaca-opt prieten', onclick: () => comunitate(c, 'prieteni') }, h('span', { class: 'ic' }, '⚔️'), h('b', {}, 'Cu un prieten'), h('small', {}, 'Duel live, fiecare pe telefonul lui')),
-        h('button', { class: 'f-joaca-opt familie', onclick: () => joacaCuCine(c) }, h('span', { class: 'ic' }, '👪'), h('b', {}, 'Cu mama sau tata'), h('small', {}, 'Pe rând, pe același telefon'))),
+        h('button', { class: 'f-joaca-opt familie', onclick: () => joacaCuCine(c) }, h('span', { class: 'ic' }, '👪'), h('b', {}, 'Cu familia'), h('small', {}, 'Mama, tata, fratele, sora sau bunicii – pe rând, pe același telefon'))),
     ),
     card(h('p', { class: 'f-mic' }, 'Din ce să fie întrebările?'), alegeri),
     Kooli.colt(c, 'acasa'),
   );
-  if (!Kooli.citesteSingur(c)) Kooli.spuneText('Cu cine joci acum? Singur, cu un prieten, sau cu mama și tata?').catch(() => {});
+  if (!Kooli.citesteSingur(c)) Kooli.spuneText('Cu cine joci acum? Singur, cu un prieten, cu mama, cu tata, cu fratele, cu sora sau cu bunicii?').catch(() => {});
 }
 
 /** Cu cine joacă pe același telefon: părinții, bunicii sau un frate (alt profil din familie). */
@@ -2036,7 +2036,7 @@ function joacaCuCine(c) {
   const frati = EU.copii.filter((x) => x.id !== c.id);
   let numeAlt;
   pagina(
-    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => joacaEcran(c) }, '←'), h('div', { class: 'nume' }, '👪 Cu cine joci?', h('small', {}, 'Pe rând, pe același telefon'))),
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => joacaEcran(c) }, '←'), h('div', { class: 'nume' }, '👪 Cu cine din familie joci?', h('small', {}, 'Pe rând, pe același telefon'))),
     card(
       h('div', { class: 'f-joaca parteneri' },
         PARTENERI.map(([ic, nume]) => h('button', { class: 'f-joaca-opt familie', onclick: () => joacaFamilie(c, { nume, ic }) }, h('span', { class: 'ic' }, ic), h('b', {}, nume))),
@@ -2188,7 +2188,7 @@ function joacaFamilieFinal(c, partener, scor, timp) {
 
 function jocuriCard(c) {
   return h('div', { class: 'f-jocuri' },
-    h('button', { class: 'f-joc joaca', onclick: () => joacaEcran(c) }, h('span', { class: 'ic' }, '🎮'), h('b', {}, 'Hai la joacă'), h('small', {}, 'Singur, cu un prieten sau cu mama')),
+    h('button', { class: 'f-joc joaca', onclick: () => joacaEcran(c) }, h('span', { class: 'ic' }, '🎮'), h('b', {}, 'Hai la joacă'), h('small', {}, 'Singur sau cu un prieten, mama, tata, frate, soră')),
     h('button', { class: 'f-joc atelier', onclick: () => atelier(c) }, h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Atelierul de pictură'), h('small', {}, 'Sute de planșe de pictat')),
     h('a', { class: 'f-joc lectii', href: `/lectie-animata.html?copil=${c.id}` }, h('span', { class: 'ic' }, '🎬'), h('b', {}, 'Lecții animate'), h('small', {}, 'Cu profesorii materiilor ⭐')),
     h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula')),
