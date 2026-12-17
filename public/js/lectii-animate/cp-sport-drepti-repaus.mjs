@@ -10,7 +10,7 @@ export const PASI = [
   { c: 'B', q: { text: 'La comanda drepți, cum stau brațele?', var: ['pe lângă corp', 'ridicate sus', 'în buzunare'], corect: 'pe lângă corp', bine: 'Corect! Brațele lipite de corp.', rau: 'La drepți, brațele stau pe lângă corp.' } },
   { cap: 2, c: 'B', poza: 'arata', t: 'Pe loc repaus! Ducem un picior puțin în lateral și ne relaxăm, dar rămânem pe loc și nu vorbim.' },
   { c: 'C', poza: 'gandeste', t: 'Deci la repaus mă pot odihni puțin?' },
-  { c: 'B', poza: 'bucuros', t: 'Da, te odihnești, dar rămâi pe loc și ești atent la următoarea comandă.' },
+  { c: 'B', poza: 'bucuros', t: 'Da, te odihnești, dar rămâi pe loc și ești {atent} la următoarea comandă.' },
   { c: 'B', q: { text: 'La pe loc repaus putem pleca de pe loc?', var: ['nu, rămânem pe loc', 'da, oriunde', 'da, afară'], corect: 'nu, rămânem pe loc', bine: 'Bravo! Ne relaxăm, dar rămânem pe loc.', rau: 'La repaus ne relaxăm, dar rămânem pe loc.' } },
   { cap: 3, c: 'B', poza: 'arata', t: 'Șezând! Ne așezăm pe sol, cu picioarele întinse înainte și spatele drept, sprijiniți ușor în palme.', s: { obiecte: [{ k: 'd', e: '🧘', x: 312, y: 150, m: 120 }] } },
   { c: 'B', q: { text: 'La comanda șezând, unde stăm?', var: ['pe sol, cu picioarele întinse', 'pe scaun', 'în picioare'], corect: 'pe sol, cu picioarele întinse', bine: 'Corect!', rau: 'La șezând ne așezăm pe sol, cu picioarele întinse.' } },
