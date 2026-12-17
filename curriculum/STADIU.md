@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**163 din 1308 lecții din programă au lecție animată publicată (12%).**
+**179 din 1308 lecții din programă au lecție animată publicată (14%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -23,7 +23,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Comunicare în limba modernă 1 | [0/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [2/8](#clasa-i-comunicare-in-limba-moderna-1) | [1/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 3/24 |
 | Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
 | Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [0/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 17/64 |
-| Muzică și mișcare | [0/16](#clasa-pregatitoare-muzica-si-miscare) | [0/16](#clasa-i-muzica-si-miscare) | [1/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 1/69 |
+| Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [0/16](#clasa-i-muzica-si-miscare) | [1/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 17/69 |
 | Educație fizică | [0/15](#clasa-pregatitoare-educatie-fizica) | [0/16](#clasa-i-educatie-fizica) | [1/15](#clasa-a-ii-a-educatie-fizica) | [0/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 1/102 |
 | Joc și mișcare |  |  |  | [0/9](#clasa-a-iii-a-joc-si-miscare) | [0/9](#clasa-a-iv-a-joc-si-miscare) | 0/18 |
 
@@ -292,41 +292,41 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Muzică și mișcare
 
-0/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf)
+16/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf)
 
 **Cântăm împreună**
 
-- [ ] Cum cântăm frumos: poziția, tonul și semnalul de început <sub>`0-muzica-cum-cantam`</sub>
-- [ ] Cântecul cu mișcări: facem ce spun versurile <sub>`0-muzica-cantecul-cu-miscari`</sub>
+- [x] Cum cântăm frumos: poziția, tonul și semnalul de început <sub>`0-muzica-cum-cantam`</sub> → 🎬 `cp-muzica-cum-cantam`
+- [x] Cântecul cu mișcări: facem ce spun versurile <sub>`0-muzica-cantecul-cu-miscari`</sub> → 🎬 `cp-muzica-cantec-miscari`
 
 **Sunetele din jurul nostru**
 
-- [ ] Sunetele din jurul nostru <sub>`0-muzica-sunete-din-jur`</sub>
-- [ ] Imităm sunetele: onomatopee <sub>`0-muzica-onomatopee`</sub>
-- [ ] Vorbim sau cântăm? Sunete vorbite și sunete cântate <sub>`0-muzica-vorbit-sau-cantat`</sub>
-- [ ] Jucăriile muzicale: toba și lemnele <sub>`0-muzica-jucariile-muzicale`</sub>
+- [x] Sunetele din jurul nostru <sub>`0-muzica-sunete-din-jur`</sub> → 🎬 `cp-muzica-sunete-din-jur`
+- [x] Imităm sunetele: onomatopee <sub>`0-muzica-onomatopee`</sub> → 🎬 `cp-muzica-onomatopee`
+- [x] Vorbim sau cântăm? Sunete vorbite și sunete cântate <sub>`0-muzica-vorbit-sau-cantat`</sub> → 🎬 `cp-muzica-vorbit-cantat`
+- [x] Jucăriile muzicale: toba și lemnele <sub>`0-muzica-jucariile-muzicale`</sub> → 🎬 `cp-muzica-jucarii-muzicale`
 
 **Lung sau scurt, tare sau încet**
 
-- [ ] Sunete lungi și sunete scurte <sub>`0-muzica-lung-scurt`</sub>
-- [ ] Tare, încet sau mediu: nuanțele <sub>`0-muzica-tare-incet`</sub>
-- [ ] Cântec vesel, cântec trist <sub>`0-muzica-vesel-trist`</sub>
+- [x] Sunete lungi și sunete scurte <sub>`0-muzica-lung-scurt`</sub> → 🎬 `cp-muzica-lung-scurt`
+- [x] Tare, încet sau mediu: nuanțele <sub>`0-muzica-tare-incet`</sub> → 🎬 `cp-muzica-tare-incet`
+- [x] Cântec vesel, cântec trist <sub>`0-muzica-vesel-trist`</sub> → 🎬 `cp-muzica-vesel-trist`
 
 **Acompaniem cântecul**
 
-- [ ] Muzica din palme: percuția corporală <sub>`0-muzica-percutia-corporala`</sub>
-- [ ] Acompaniem cântecul cu jucării muzicale și obiecte din clasă <sub>`0-muzica-acompaniament-jucarii`</sub>
-- [ ] Inventăm ritmuri din silabe <sub>`0-muzica-ritmuri-din-silabe`</sub>
+- [x] Muzica din palme: percuția corporală <sub>`0-muzica-percutia-corporala`</sub> → 🎬 `cp-muzica-percutie-corporala`
+- [x] Acompaniem cântecul cu jucării muzicale și obiecte din clasă <sub>`0-muzica-acompaniament-jucarii`</sub> → 🎬 `cp-muzica-acompaniament`
+- [x] Inventăm ritmuri din silabe <sub>`0-muzica-ritmuri-din-silabe`</sub> → 🎬 `cp-muzica-ritmuri-silabe`
 
 **Cântece pentru copii**
 
-- [ ] Cântecele din folclorul copiilor: numărători și jocuri cu cântec <sub>`0-muzica-folclorul-copiilor`</sub>
-- [ ] Colindele <sub>`0-muzica-colinde`</sub>
+- [x] Cântecele din folclorul copiilor: numărători și jocuri cu cântec <sub>`0-muzica-folclorul-copiilor`</sub> → 🎬 `cp-muzica-folclor-copii`
+- [x] Colindele <sub>`0-muzica-colinde`</sub> → 🎬 `cp-muzica-colinde`
 
 **Ne mișcăm pe muzică**
 
-- [ ] Ne mișcăm liber pe muzică <sub>`0-muzica-miscari-libere`</sub>
-- [ ] Dansul cu o mișcare care se repetă <sub>`0-muzica-dans-miscare-repetata`</sub>
+- [x] Ne mișcăm liber pe muzică <sub>`0-muzica-miscari-libere`</sub> → 🎬 `cp-muzica-miscari-libere`
+- [x] Dansul cu o mișcare care se repetă <sub>`0-muzica-dans-miscare-repetata`</sub> → 🎬 `cp-muzica-dans`
 
 ### Clasa pregătitoare · Educație fizică
 
@@ -2899,3 +2899,19 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cp-arte-papusi`
 - `cp-arte-pata-culoare`
 - `cp-arte-plastilina`
+- `cp-muzica-acompaniament`
+- `cp-muzica-cantec-miscari`
+- `cp-muzica-colinde`
+- `cp-muzica-cum-cantam`
+- `cp-muzica-dans`
+- `cp-muzica-folclor-copii`
+- `cp-muzica-jucarii-muzicale`
+- `cp-muzica-lung-scurt`
+- `cp-muzica-miscari-libere`
+- `cp-muzica-onomatopee`
+- `cp-muzica-percutie-corporala`
+- `cp-muzica-ritmuri-silabe`
+- `cp-muzica-sunete-din-jur`
+- `cp-muzica-tare-incet`
+- `cp-muzica-vesel-trist`
+- `cp-muzica-vorbit-cantat`

@@ -6474,14 +6474,18 @@
       {
        "id": "0-muzica-cum-cantam",
        "titlu": "Cum cântăm frumos: poziția, tonul și semnalul de început",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-cum-cantam"
+       ]
       },
       {
        "id": "0-muzica-cantecul-cu-miscari",
        "titlu": "Cântecul cu mișcări: facem ce spun versurile",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-cantec-miscari"
+       ]
       }
      ]
     },
@@ -6492,26 +6496,34 @@
       {
        "id": "0-muzica-sunete-din-jur",
        "titlu": "Sunetele din jurul nostru",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-sunete-din-jur"
+       ]
       },
       {
        "id": "0-muzica-onomatopee",
        "titlu": "Imităm sunetele: onomatopee",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-onomatopee"
+       ]
       },
       {
        "id": "0-muzica-vorbit-sau-cantat",
        "titlu": "Vorbim sau cântăm? Sunete vorbite și sunete cântate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-vorbit-cantat"
+       ]
       },
       {
        "id": "0-muzica-jucariile-muzicale",
        "titlu": "Jucăriile muzicale: toba și lemnele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-jucarii-muzicale"
+       ]
       }
      ]
     },
@@ -6522,20 +6534,26 @@
       {
        "id": "0-muzica-lung-scurt",
        "titlu": "Sunete lungi și sunete scurte",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-lung-scurt"
+       ]
       },
       {
        "id": "0-muzica-tare-incet",
        "titlu": "Tare, încet sau mediu: nuanțele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-tare-incet"
+       ]
       },
       {
        "id": "0-muzica-vesel-trist",
        "titlu": "Cântec vesel, cântec trist",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-vesel-trist"
+       ]
       }
      ]
     },
@@ -6546,20 +6564,26 @@
       {
        "id": "0-muzica-percutia-corporala",
        "titlu": "Muzica din palme: percuția corporală",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-percutie-corporala"
+       ]
       },
       {
        "id": "0-muzica-acompaniament-jucarii",
        "titlu": "Acompaniem cântecul cu jucării muzicale și obiecte din clasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-acompaniament"
+       ]
       },
       {
        "id": "0-muzica-ritmuri-din-silabe",
        "titlu": "Inventăm ritmuri din silabe",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-ritmuri-silabe"
+       ]
       }
      ]
     },
@@ -6570,14 +6594,18 @@
       {
        "id": "0-muzica-folclorul-copiilor",
        "titlu": "Cântecele din folclorul copiilor: numărători și jocuri cu cântec",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-folclor-copii"
+       ]
       },
       {
        "id": "0-muzica-colinde",
        "titlu": "Colindele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-colinde"
+       ]
       }
      ]
     },
@@ -6588,20 +6616,24 @@
       {
        "id": "0-muzica-miscari-libere",
        "titlu": "Ne mișcăm liber pe muzică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-miscari-libere"
+       ]
       },
       {
        "id": "0-muzica-dans-miscare-repetata",
        "titlu": "Dansul cu o mișcare care se repetă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-muzica-dans"
+       ]
       }
      ]
     }
    ],
    "total": 16,
-   "gata": 0,
+   "gata": 16,
    "lucru": 0
   },
   {
