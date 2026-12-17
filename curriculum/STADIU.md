@@ -3194,7 +3194,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cp-sport-drepti-repaus`
 - `cp-sport-gimnastica-muzica`
 - `cp-sport-igiena-efort`
-- `cp-sport-mers-alergare`
 - `cp-sport-miscarile-corpului`
 - `cp-sport-postura`
 - `cp-sport-protejam-colegii`
