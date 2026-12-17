@@ -3892,20 +3892,26 @@
       {
        "id": "2-matematica-alimentatie-sanatoasa",
        "titlu": "Sănătatea: alimentația sănătoasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-alimentatie-sanatoasa"
+       ]
       },
       {
        "id": "2-matematica-igiena-miscare",
        "titlu": "Sănătatea: igiena personală și mișcarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-igiena-miscare"
+       ]
       },
       {
        "id": "2-matematica-boli-virusuri",
        "titlu": "Bolile provocate de virusuri: cum ne ferim și cum ne tratăm",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-boli-virusuri"
+       ]
       }
      ]
     },
@@ -3916,38 +3922,50 @@
       {
        "id": "2-matematica-ce-au-in-comun-vietuitoarele",
        "titlu": "Ce au în comun viețuitoarele: cresc, se înmulțesc, au nevoie de aer, hrană și apă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-vietuitoarele"
+       ]
       },
       {
        "id": "2-matematica-balta-lacul",
        "titlu": "Mediul de viață: lacul, iazul, balta",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-balta-lacul"
+       ]
       },
       {
        "id": "2-matematica-padurea",
        "titlu": "Mediul de viață: pădurea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-padurea"
+       ]
       },
       {
        "id": "2-matematica-delta-marea-neagra",
        "titlu": "Delta Dunării și Marea Neagră",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-delta-marea-neagra"
+       ]
       },
       {
        "id": "2-matematica-desertul-polii",
        "titlu": "Deșertul, Polul Nord și Polul Sud",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-desertul-polii"
+       ]
       },
       {
        "id": "2-matematica-ocrotim-mediul",
        "titlu": "Ocrotim mediile de viață: reguli în pădure și la picnic",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-ocrotim-mediul"
+       ]
       }
      ]
     },
@@ -3958,14 +3976,18 @@
       {
        "id": "2-matematica-uscat-apa-aer",
        "titlu": "Pământul: uscat, apă și atmosferă (aerul)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-uscat-apa-aer"
+       ]
       },
       {
        "id": "2-matematica-forme-de-relief",
        "titlu": "Formele de relief: munți, dealuri, câmpii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-forme-de-relief"
+       ]
       },
       {
        "id": "2-matematica-sistemul-solar",
@@ -3978,8 +4000,10 @@
       {
        "id": "2-matematica-zi-noapte",
        "titlu": "De ce se fac zi și noapte?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-zi-noapte"
+       ]
       }
      ]
     },
@@ -3990,26 +4014,32 @@
       {
        "id": "2-matematica-magnetii",
        "titlu": "Magneții: atracție și respingere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-magnetii"
+       ]
       },
       {
        "id": "2-matematica-conductori-izolatori",
        "titlu": "Ce conduce electricitatea? Conductori și izolatori",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-conductori-izolatori"
+       ]
       },
       {
        "id": "2-matematica-sunete-tari-incete",
        "titlu": "Sunete tari și sunete încete",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sunete-tari-incete"
+       ]
       }
      ]
     }
    ],
    "total": 60,
-   "gata": 45,
+   "gata": 60,
    "lucru": 0
   },
   {
@@ -5521,14 +5551,18 @@
       {
        "id": "2-dezvoltare-fiecare-e-unic",
        "titlu": "Eu și ceilalți: asemănări, deosebiri; fiecare este unic",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-dp-fiecare-e-unic"
+       ]
       },
       {
        "id": "2-dezvoltare-igiena-si-sanatatea",
        "titlu": "Igiena în orice situație și sănătatea noastră",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-dp-igiena-sanatatea"
+       ]
       }
      ]
     },
@@ -5547,14 +5581,18 @@
       {
        "id": "2-dezvoltare-ascultarea-activa",
        "titlu": "Ascultarea activă: contact vizual, postură, voce",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-dp-ascultarea-activa"
+       ]
       },
       {
        "id": "2-dezvoltare-respectul-cooperarea",
        "titlu": "Respect, cooperare și compromis în prietenie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-dp-respect-cooperare"
+       ]
       }
      ]
     },
@@ -5565,26 +5603,32 @@
       {
        "id": "2-dezvoltare-programul-zilnic",
        "titlu": "Cum folosim timpul? Programul meu zilnic",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-dp-programul-zilnic"
+       ]
       },
       {
        "id": "2-dezvoltare-ce-ma-ajuta-sa-invat",
        "titlu": "Ce mă ajută și ce mă încurcă atunci când învăț",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-dp-ce-ma-ajuta-sa-invat"
+       ]
       },
       {
        "id": "2-dezvoltare-la-ce-folosesc-meseriile",
        "titlu": "La ce folosesc meseriile?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-dp-la-ce-folosesc-meseriile"
+       ]
       }
      ]
     }
    ],
    "total": 8,
-   "gata": 1,
+   "gata": 8,
    "lucru": 0
   },
   {
@@ -5824,14 +5868,18 @@
       {
        "id": "2-limba-moderna-pe-sub-in",
        "titlu": "Unde este? Pe, sub, în",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-engleza-on-under-in"
+       ]
       },
       {
        "id": "2-limba-moderna-in-fata-in-spatele",
        "titlu": "În fața și în spatele: desenăm după instrucțiuni",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-engleza-in-front-behind"
+       ]
       }
      ]
     },
@@ -5842,20 +5890,26 @@
       {
        "id": "2-limba-moderna-mare-mic-lung-scurt",
        "titlu": "Mare sau mic? Lung, scurt, înalt, scund",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-engleza-big-small"
+       ]
       },
       {
        "id": "2-limba-moderna-cine-are",
        "titlu": "Cine are…? Ce ai în mână? Întrebăm și răspundem",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-engleza-have-got"
+       ]
       },
       {
        "id": "2-limba-moderna-acasa-si-la-scoala",
        "titlu": "Instrucțiuni pentru grup; activitățile mele la școală și acasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-engleza-at-home-school"
+       ]
       }
      ]
     },
@@ -5866,20 +5920,24 @@
       {
        "id": "2-limba-moderna-felicitarea",
        "titlu": "Felicitarea: La mulți ani! Crăciun fericit!",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-engleza-felicitarea"
+       ]
       },
       {
        "id": "2-limba-moderna-cantece-rime-concursuri",
        "titlu": "Cântece, rime trăsnite și concursuri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-engleza-rime-concursuri"
+       ]
       }
      ]
     }
    ],
    "total": 8,
-   "gata": 1,
+   "gata": 8,
    "lucru": 0
   },
   {
@@ -6483,26 +6541,34 @@
       {
        "id": "2-arte-mesaj-practic-artistic",
        "titlu": "Mesaj practic și mesaj artistic",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-mesaj"
+       ]
       },
       {
        "id": "2-arte-linia-punctul-in-opere",
        "titlu": "Ce exprimă liniile și punctele într-o operă de artă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-linia-punctul"
+       ]
       },
       {
        "id": "2-arte-ce-exprima-culorile",
        "titlu": "Ce exprimă culorile și formele în tablouri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-culorile-exprima"
+       ]
       },
       {
        "id": "2-arte-artisti-romani",
        "titlu": "Artiști români și lucrările lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-artisti-romani"
+       ]
       }
      ]
     },
@@ -6513,26 +6579,34 @@
       {
        "id": "2-arte-stilizare-gravura",
        "titlu": "Desenul: stilizare și gravură",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-stilizare-gravura"
+       ]
       },
       {
        "id": "2-arte-pata-plata-vibrata",
        "titlu": "Pata plată și pata vibrată",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-pata-plata-vibrata"
+       ]
       },
       {
        "id": "2-arte-suporturi-pictura",
        "titlu": "Pictăm pe pânză, sticlă, lemn și ceramică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-suporturi"
+       ]
       },
       {
        "id": "2-arte-chipul-meu-emotii",
        "titlu": "Chipul meu fericit, chipul meu trist",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-chipul-meu"
+       ]
       }
      ]
     },
@@ -6543,8 +6617,10 @@
       {
        "id": "2-arte-coca-incizie-armaturi",
        "titlu": "Modelaj din cocă: incizie, armături, gol și plin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-coca"
+       ]
       }
      ]
     },
@@ -6555,32 +6631,42 @@
       {
        "id": "2-arte-origami-tangram",
        "titlu": "Origami și tangram: îndoim și împletim hârtia",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-origami-tangram"
+       ]
       },
       {
        "id": "2-arte-quilling",
        "titlu": "Quilling: fâșii de hârtie rulate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-quilling"
+       ]
       },
       {
        "id": "2-arte-puncte-coasere-tesut",
        "titlu": "Puncte de coasere și țesutul cu fire",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-coasere-tesut"
+       ]
       },
       {
        "id": "2-arte-felicitari-plante-presate",
        "titlu": "Felicitări și invitații cu plante presate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-plante-presate"
+       ]
       },
       {
        "id": "2-arte-macheta-poveste",
        "titlu": "Machetă după o poveste: căsuțele celor trei purceluși",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-macheta"
+       ]
       }
      ]
     },
@@ -6591,14 +6677,16 @@
       {
        "id": "2-arte-fotografii-filme",
        "titlu": "Fotografii și filme scurte; ce ne transmite un film",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-arte-fotografii-filme"
+       ]
       }
      ]
     }
    ],
    "total": 15,
-   "gata": 0,
+   "gata": 15,
    "lucru": 0
   },
   {
@@ -7238,26 +7326,34 @@
       {
        "id": "2-muzica-cantam-in-grup",
        "titlu": "Cântăm în colectiv, în grupuri mici și individual",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-cantam-in-grup"
+       ]
       },
       {
        "id": "2-muzica-dirijatul-intuitiv",
        "titlu": "Dirijăm cântecul: dirijatul intuitiv",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-dirijatul"
+       ]
       },
       {
        "id": "2-muzica-solist-cor-lant-dialog",
        "titlu": "Solist și cor, lanț, dialog, grupe alternative",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-lant-dialog"
+       ]
       },
       {
        "id": "2-muzica-auditia-interioara",
        "titlu": "Cântăm în gând: audiția interioară",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-cantam-in-gand"
+       ]
       }
      ]
     },
@@ -7282,26 +7378,34 @@
       {
        "id": "2-muzica-lung-scurt-jetoane",
        "titlu": "Sunet lung, sunet scurt: le arătăm cu jetoane",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-jetoane"
+       ]
       },
       {
        "id": "2-muzica-sunete-egale-pauza",
        "titlu": "Sunete egale și pauza",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-pauza"
+       ]
       },
       {
        "id": "2-muzica-marcam-ritmul",
        "titlu": "Marcăm ritmul și timpii egali",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-marcam-ritmul"
+       ]
       },
       {
        "id": "2-muzica-improvizam",
        "titlu": "Improvizăm ritmuri și mici melodii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-improvizam"
+       ]
       }
      ]
     },
@@ -7312,20 +7416,26 @@
       {
        "id": "2-muzica-inalt-jos-mersul-melodiei",
        "titlu": "Sunete înalte, sunete joase: mersul melodiei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-mersul-melodiei"
+       ]
       },
       {
        "id": "2-muzica-strofa-refren",
        "titlu": "Strofa și refrenul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-strofa-refren"
+       ]
       },
       {
        "id": "2-muzica-folclor-colinde",
        "titlu": "Folclorul copiilor și colindele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-folclor-colinde"
+       ]
       }
      ]
     },
@@ -7336,8 +7446,10 @@
       {
        "id": "2-muzica-nuante-caracter",
        "titlu": "Tare, încet, mediu; vesel sau trist",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-nuante-caracter"
+       ]
       }
      ]
     },
@@ -7348,8 +7460,10 @@
       {
        "id": "2-muzica-orchestra-jucarii",
        "titlu": "Orchestra de jucării și jucăriile din materiale naturale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-orchestra"
+       ]
       }
      ]
     },
@@ -7360,20 +7474,24 @@
       {
        "id": "2-muzica-marsul",
        "titlu": "Marșul: pasul cadențat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-marsul"
+       ]
       },
       {
        "id": "2-muzica-hora-dans-popular",
        "titlu": "Hora și dansul popular",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-muzica-hora"
+       ]
       }
      ]
     }
    ],
    "total": 16,
-   "gata": 1,
+   "gata": 16,
    "lucru": 0
   },
   {
@@ -7967,8 +8085,10 @@
       {
        "id": "2-educatie-fizica-formatii-comenzi",
        "titlu": "Formații și comenzi: alinierea, coloana câte doi, pornirea și oprirea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-formatii-comenzi"
+       ]
       }
      ]
     },
@@ -7979,14 +8099,18 @@
       {
        "id": "2-educatie-fizica-postura-in-miscare",
        "titlu": "Postura corectă în orice poziție și în mișcare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-postura-miscare"
+       ]
       },
       {
        "id": "2-educatie-fizica-gimnastica-de-inviorare",
        "titlu": "Gimnastica de înviorare: complexul meu zilnic",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-inviorare"
+       ]
       },
       {
        "id": "2-educatie-fizica-respiratie-efort-odihna",
@@ -7999,14 +8123,18 @@
       {
        "id": "2-educatie-fizica-calirea-protectia-solara",
        "titlu": "Călirea corpului și protecția față de soare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-calire-soare"
+       ]
       },
       {
        "id": "2-educatie-fizica-igiena-ajutor-reciproc",
        "titlu": "Igiena în sport și ajutorul reciproc în exerciții",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-igiena-ajutor"
+       ]
       }
      ]
     },
@@ -8017,20 +8145,26 @@
       {
        "id": "2-educatie-fizica-alergare-sarituri-coarda",
        "titlu": "Alergare șerpuită și peste obstacole; săritura la coardă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-alergare-coarda"
+       ]
       },
       {
        "id": "2-educatie-fizica-parcurs-aplicativ",
        "titlu": "Parcursul aplicativ: echilibru, escaladare, cățărare, tracțiune–împingere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-parcurs-aplicativ"
+       ]
       },
       {
        "id": "2-educatie-fizica-mingea-manipulare",
        "titlu": "Mingea: aruncare, voleibolare, ricoșare, prindere cu o mână",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-mingea"
+       ]
       }
      ]
     },
@@ -8041,32 +8175,42 @@
       {
        "id": "2-educatie-fizica-atletism",
        "titlu": "Atletism: rezistență, start din picioare, aruncarea mingii de oină",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-atletism"
+       ]
       },
       {
        "id": "2-educatie-fizica-gimnastica-acrobatica",
        "titlu": "Gimnastică acrobatică: rulări și rostogolirea înainte",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-acrobatica"
+       ]
       },
       {
        "id": "2-educatie-fizica-aerobica-dans-euritmie",
        "titlu": "Gimnastică aerobică, ritmică, euritmie și dans",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-aerobica-dans"
+       ]
       },
       {
        "id": "2-educatie-fizica-jocuri-sportive",
        "titlu": "Jocuri sportive: minifotbal, minibaschet, minihandbal, badminton, tenis – reguli",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-jocuri-sportive"
+       ]
       },
       {
        "id": "2-educatie-fizica-sporturile-anotimpurilor",
        "titlu": "Sporturile anotimpurilor: schi, patinaj, înot, sanie, șah",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-anotimpuri"
+       ]
       }
      ]
     },
@@ -8077,14 +8221,16 @@
       {
        "id": "2-educatie-fizica-echipa-decizii-emotii",
        "titlu": "În echipă: comunicăm, decidem, felicităm învingătorii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sport-echipa"
+       ]
       }
      ]
     }
    ],
    "total": 15,
-   "gata": 1,
+   "gata": 15,
    "lucru": 0
   },
   {

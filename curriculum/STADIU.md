@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**425 din 1308 lecții din programă au lecție animată publicată (32%).**
+**498 din 1308 lecții din programă au lecție animată publicată (38%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -14,17 +14,17 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
 | Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
 | Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
-| Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [45/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 141/156 |
+| Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [2/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 2/36 |
-| Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [8/8](#clasa-i-dezvoltare-personala) | [1/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 25/32 |
-| Comunicare în limba modernă 1 | [8/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [8/8](#clasa-i-comunicare-in-limba-moderna-1) | [1/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 17/24 |
+| Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [8/8](#clasa-i-dezvoltare-personala) | [8/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 32/32 |
+| Comunicare în limba modernă 1 | [8/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [8/8](#clasa-i-comunicare-in-limba-moderna-1) | [8/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 24/24 |
 | Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
-| Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [0/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 25/64 |
-| Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [16/16](#clasa-i-muzica-si-miscare) | [1/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 33/69 |
-| Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [16/16](#clasa-i-educatie-fizica) | [1/15](#clasa-a-ii-a-educatie-fizica) | [0/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 32/102 |
+| Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [15/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 40/64 |
+| Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [16/16](#clasa-i-muzica-si-miscare) | [16/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 48/69 |
+| Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [16/16](#clasa-i-educatie-fizica) | [15/15](#clasa-a-ii-a-educatie-fizica) | [0/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 46/102 |
 | Joc și mișcare |  |  |  | [0/9](#clasa-a-iii-a-joc-si-miscare) | [0/9](#clasa-a-iv-a-joc-si-miscare) | 0/18 |
 
 ## Rezumat — opționale
@@ -741,7 +741,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a II-a · Matematică și explorarea mediului
 
-45/60 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+60/60 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
 
 **Numerele naturale de la 0 la 1000**
 
@@ -810,56 +810,56 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Corpul omenesc și sănătatea**
 
-- [ ] Sănătatea: alimentația sănătoasă <sub>`2-matematica-alimentatie-sanatoasa`</sub>
-- [ ] Sănătatea: igiena personală și mișcarea <sub>`2-matematica-igiena-miscare`</sub>
-- [ ] Bolile provocate de virusuri: cum ne ferim și cum ne tratăm <sub>`2-matematica-boli-virusuri`</sub>
+- [x] Sănătatea: alimentația sănătoasă <sub>`2-matematica-alimentatie-sanatoasa`</sub> → 🎬 `cl2-alimentatie-sanatoasa`
+- [x] Sănătatea: igiena personală și mișcarea <sub>`2-matematica-igiena-miscare`</sub> → 🎬 `cl2-igiena-miscare`
+- [x] Bolile provocate de virusuri: cum ne ferim și cum ne tratăm <sub>`2-matematica-boli-virusuri`</sub> → 🎬 `cl2-boli-virusuri`
 
 **Viețuitoarele și mediile de viață**
 
-- [ ] Ce au în comun viețuitoarele: cresc, se înmulțesc, au nevoie de aer, hrană și apă <sub>`2-matematica-ce-au-in-comun-vietuitoarele`</sub>
-- [ ] Mediul de viață: lacul, iazul, balta <sub>`2-matematica-balta-lacul`</sub>
-- [ ] Mediul de viață: pădurea <sub>`2-matematica-padurea`</sub>
-- [ ] Delta Dunării și Marea Neagră <sub>`2-matematica-delta-marea-neagra`</sub>
-- [ ] Deșertul, Polul Nord și Polul Sud <sub>`2-matematica-desertul-polii`</sub>
-- [ ] Ocrotim mediile de viață: reguli în pădure și la picnic <sub>`2-matematica-ocrotim-mediul`</sub>
+- [x] Ce au în comun viețuitoarele: cresc, se înmulțesc, au nevoie de aer, hrană și apă <sub>`2-matematica-ce-au-in-comun-vietuitoarele`</sub> → 🎬 `cl2-vietuitoarele`
+- [x] Mediul de viață: lacul, iazul, balta <sub>`2-matematica-balta-lacul`</sub> → 🎬 `cl2-balta-lacul`
+- [x] Mediul de viață: pădurea <sub>`2-matematica-padurea`</sub> → 🎬 `cl2-padurea`
+- [x] Delta Dunării și Marea Neagră <sub>`2-matematica-delta-marea-neagra`</sub> → 🎬 `cl2-delta-marea-neagra`
+- [x] Deșertul, Polul Nord și Polul Sud <sub>`2-matematica-desertul-polii`</sub> → 🎬 `cl2-desertul-polii`
+- [x] Ocrotim mediile de viață: reguli în pădure și la picnic <sub>`2-matematica-ocrotim-mediul`</sub> → 🎬 `cl2-ocrotim-mediul`
 
 **Pământul și Universul**
 
-- [ ] Pământul: uscat, apă și atmosferă (aerul) <sub>`2-matematica-uscat-apa-aer`</sub>
-- [ ] Formele de relief: munți, dealuri, câmpii <sub>`2-matematica-forme-de-relief`</sub>
+- [x] Pământul: uscat, apă și atmosferă (aerul) <sub>`2-matematica-uscat-apa-aer`</sub> → 🎬 `cl2-uscat-apa-aer`
+- [x] Formele de relief: munți, dealuri, câmpii <sub>`2-matematica-forme-de-relief`</sub> → 🎬 `cl2-forme-de-relief`
 - [x] Planetele Sistemului Solar <sub>`2-matematica-sistemul-solar`</sub> → 🎬 `cultura-spatiul`
-- [ ] De ce se fac zi și noapte? <sub>`2-matematica-zi-noapte`</sub>
+- [x] De ce se fac zi și noapte? <sub>`2-matematica-zi-noapte`</sub> → 🎬 `cl2-zi-noapte`
 
 **Forțe, electricitate și sunete**
 
-- [ ] Magneții: atracție și respingere <sub>`2-matematica-magnetii`</sub>
-- [ ] Ce conduce electricitatea? Conductori și izolatori <sub>`2-matematica-conductori-izolatori`</sub>
-- [ ] Sunete tari și sunete încete <sub>`2-matematica-sunete-tari-incete`</sub>
+- [x] Magneții: atracție și respingere <sub>`2-matematica-magnetii`</sub> → 🎬 `cl2-magnetii`
+- [x] Ce conduce electricitatea? Conductori și izolatori <sub>`2-matematica-conductori-izolatori`</sub> → 🎬 `cl2-conductori-izolatori`
+- [x] Sunete tari și sunete încete <sub>`2-matematica-sunete-tari-incete`</sub> → 🎬 `cl2-sunete-tari-incete`
 
 ### Clasa a II-a · Dezvoltare personală
 
-1/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf)
+8/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf)
 
 **Eu, ceilalți și sănătatea**
 
-- [ ] Eu și ceilalți: asemănări, deosebiri; fiecare este unic <sub>`2-dezvoltare-fiecare-e-unic`</sub>
-- [ ] Igiena în orice situație și sănătatea noastră <sub>`2-dezvoltare-igiena-si-sanatatea`</sub>
+- [x] Eu și ceilalți: asemănări, deosebiri; fiecare este unic <sub>`2-dezvoltare-fiecare-e-unic`</sub> → 🎬 `cl2-dp-fiecare-e-unic`
+- [x] Igiena în orice situație și sănătatea noastră <sub>`2-dezvoltare-igiena-si-sanatatea`</sub> → 🎬 `cl2-dp-igiena-sanatatea`
 
 **Emoții și relații**
 
 - [x] Emoțiile și comportamentul: le exprimăm sănătos <sub>`2-dezvoltare-emotii-si-comportamente`</sub> → 🎬 `dezvoltare-emotii`
-- [ ] Ascultarea activă: contact vizual, postură, voce <sub>`2-dezvoltare-ascultarea-activa`</sub>
-- [ ] Respect, cooperare și compromis în prietenie <sub>`2-dezvoltare-respectul-cooperarea`</sub>
+- [x] Ascultarea activă: contact vizual, postură, voce <sub>`2-dezvoltare-ascultarea-activa`</sub> → 🎬 `cl2-dp-ascultarea-activa`
+- [x] Respect, cooperare și compromis în prietenie <sub>`2-dezvoltare-respectul-cooperarea`</sub> → 🎬 `cl2-dp-respect-cooperare`
 
 **Timpul, învățarea și meseriile**
 
-- [ ] Cum folosim timpul? Programul meu zilnic <sub>`2-dezvoltare-programul-zilnic`</sub>
-- [ ] Ce mă ajută și ce mă încurcă atunci când învăț <sub>`2-dezvoltare-ce-ma-ajuta-sa-invat`</sub>
-- [ ] La ce folosesc meseriile? <sub>`2-dezvoltare-la-ce-folosesc-meseriile`</sub>
+- [x] Cum folosim timpul? Programul meu zilnic <sub>`2-dezvoltare-programul-zilnic`</sub> → 🎬 `cl2-dp-programul-zilnic`
+- [x] Ce mă ajută și ce mă încurcă atunci când învăț <sub>`2-dezvoltare-ce-ma-ajuta-sa-invat`</sub> → 🎬 `cl2-dp-ce-ma-ajuta-sa-invat`
+- [x] La ce folosesc meseriile? <sub>`2-dezvoltare-la-ce-folosesc-meseriile`</sub> → 🎬 `cl2-dp-la-ce-folosesc-meseriile`
 
 ### Clasa a II-a · Comunicare în limba modernă 1
 
-1/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
+8/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
 
 **Prezentăm pe cineva**
 
@@ -867,64 +867,64 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Unde este?**
 
-- [ ] Unde este? Pe, sub, în <sub>`2-limba-moderna-pe-sub-in`</sub>
-- [ ] În fața și în spatele: desenăm după instrucțiuni <sub>`2-limba-moderna-in-fata-in-spatele`</sub>
+- [x] Unde este? Pe, sub, în <sub>`2-limba-moderna-pe-sub-in`</sub> → 🎬 `cl2-engleza-on-under-in`
+- [x] În fața și în spatele: desenăm după instrucțiuni <sub>`2-limba-moderna-in-fata-in-spatele`</sub> → 🎬 `cl2-engleza-in-front-behind`
 
 **Descriem și întrebăm**
 
-- [ ] Mare sau mic? Lung, scurt, înalt, scund <sub>`2-limba-moderna-mare-mic-lung-scurt`</sub>
-- [ ] Cine are…? Ce ai în mână? Întrebăm și răspundem <sub>`2-limba-moderna-cine-are`</sub>
-- [ ] Instrucțiuni pentru grup; activitățile mele la școală și acasă <sub>`2-limba-moderna-acasa-si-la-scoala`</sub>
+- [x] Mare sau mic? Lung, scurt, înalt, scund <sub>`2-limba-moderna-mare-mic-lung-scurt`</sub> → 🎬 `cl2-engleza-big-small`
+- [x] Cine are…? Ce ai în mână? Întrebăm și răspundem <sub>`2-limba-moderna-cine-are`</sub> → 🎬 `cl2-engleza-have-got`
+- [x] Instrucțiuni pentru grup; activitățile mele la școală și acasă <sub>`2-limba-moderna-acasa-si-la-scoala`</sub> → 🎬 `cl2-engleza-at-home-school`
 
 **Felicitări, cântece, concursuri**
 
-- [ ] Felicitarea: La mulți ani! Crăciun fericit! <sub>`2-limba-moderna-felicitarea`</sub>
-- [ ] Cântece, rime trăsnite și concursuri <sub>`2-limba-moderna-cantece-rime-concursuri`</sub>
+- [x] Felicitarea: La mulți ani! Crăciun fericit! <sub>`2-limba-moderna-felicitarea`</sub> → 🎬 `cl2-engleza-felicitarea`
+- [x] Cântece, rime trăsnite și concursuri <sub>`2-limba-moderna-cantece-rime-concursuri`</sub> → 🎬 `cl2-engleza-rime-concursuri`
 
 ### Clasa a II-a · Arte vizuale și abilități practice
 
-0/15 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/37_AVAB_CP_II_OMEN.pdf)
+15/15 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/37_AVAB_CP_II_OMEN.pdf)
 
 **Mesaje vizuale și opere de artă**
 
-- [ ] Mesaj practic și mesaj artistic <sub>`2-arte-mesaj-practic-artistic`</sub>
-- [ ] Ce exprimă liniile și punctele într-o operă de artă <sub>`2-arte-linia-punctul-in-opere`</sub>
-- [ ] Ce exprimă culorile și formele în tablouri <sub>`2-arte-ce-exprima-culorile`</sub>
-- [ ] Artiști români și lucrările lor <sub>`2-arte-artisti-romani`</sub>
+- [x] Mesaj practic și mesaj artistic <sub>`2-arte-mesaj-practic-artistic`</sub> → 🎬 `cl2-arte-mesaj`
+- [x] Ce exprimă liniile și punctele într-o operă de artă <sub>`2-arte-linia-punctul-in-opere`</sub> → 🎬 `cl2-arte-linia-punctul`
+- [x] Ce exprimă culorile și formele în tablouri <sub>`2-arte-ce-exprima-culorile`</sub> → 🎬 `cl2-arte-culorile-exprima`
+- [x] Artiști români și lucrările lor <sub>`2-arte-artisti-romani`</sub> → 🎬 `cl2-arte-artisti-romani`
 
 **Desen și pictură**
 
-- [ ] Desenul: stilizare și gravură <sub>`2-arte-stilizare-gravura`</sub>
-- [ ] Pata plată și pata vibrată <sub>`2-arte-pata-plata-vibrata`</sub>
-- [ ] Pictăm pe pânză, sticlă, lemn și ceramică <sub>`2-arte-suporturi-pictura`</sub>
-- [ ] Chipul meu fericit, chipul meu trist <sub>`2-arte-chipul-meu-emotii`</sub>
+- [x] Desenul: stilizare și gravură <sub>`2-arte-stilizare-gravura`</sub> → 🎬 `cl2-arte-stilizare-gravura`
+- [x] Pata plată și pata vibrată <sub>`2-arte-pata-plata-vibrata`</sub> → 🎬 `cl2-arte-pata-plata-vibrata`
+- [x] Pictăm pe pânză, sticlă, lemn și ceramică <sub>`2-arte-suporturi-pictura`</sub> → 🎬 `cl2-arte-suporturi`
+- [x] Chipul meu fericit, chipul meu trist <sub>`2-arte-chipul-meu-emotii`</sub> → 🎬 `cl2-arte-chipul-meu`
 
 **Modelaj**
 
-- [ ] Modelaj din cocă: incizie, armături, gol și plin <sub>`2-arte-coca-incizie-armaturi`</sub>
+- [x] Modelaj din cocă: incizie, armături, gol și plin <sub>`2-arte-coca-incizie-armaturi`</sub> → 🎬 `cl2-arte-coca`
 
 **Hârtie, textile și materiale din natură**
 
-- [ ] Origami și tangram: îndoim și împletim hârtia <sub>`2-arte-origami-tangram`</sub>
-- [ ] Quilling: fâșii de hârtie rulate <sub>`2-arte-quilling`</sub>
-- [ ] Puncte de coasere și țesutul cu fire <sub>`2-arte-puncte-coasere-tesut`</sub>
-- [ ] Felicitări și invitații cu plante presate <sub>`2-arte-felicitari-plante-presate`</sub>
-- [ ] Machetă după o poveste: căsuțele celor trei purceluși <sub>`2-arte-macheta-poveste`</sub>
+- [x] Origami și tangram: îndoim și împletim hârtia <sub>`2-arte-origami-tangram`</sub> → 🎬 `cl2-arte-origami-tangram`
+- [x] Quilling: fâșii de hârtie rulate <sub>`2-arte-quilling`</sub> → 🎬 `cl2-arte-quilling`
+- [x] Puncte de coasere și țesutul cu fire <sub>`2-arte-puncte-coasere-tesut`</sub> → 🎬 `cl2-arte-coasere-tesut`
+- [x] Felicitări și invitații cu plante presate <sub>`2-arte-felicitari-plante-presate`</sub> → 🎬 `cl2-arte-plante-presate`
+- [x] Machetă după o poveste: căsuțele celor trei purceluși <sub>`2-arte-macheta-poveste`</sub> → 🎬 `cl2-arte-macheta`
 
 **Foto-film**
 
-- [ ] Fotografii și filme scurte; ce ne transmite un film <sub>`2-arte-fotografii-filme`</sub>
+- [x] Fotografii și filme scurte; ce ne transmite un film <sub>`2-arte-fotografii-filme`</sub> → 🎬 `cl2-arte-fotografii-filme`
 
 ### Clasa a II-a · Muzică și mișcare
 
-1/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf)
+16/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf)
 
 **Cântăm și dirijăm**
 
-- [ ] Cântăm în colectiv, în grupuri mici și individual <sub>`2-muzica-cantam-in-grup`</sub>
-- [ ] Dirijăm cântecul: dirijatul intuitiv <sub>`2-muzica-dirijatul-intuitiv`</sub>
-- [ ] Solist și cor, lanț, dialog, grupe alternative <sub>`2-muzica-solist-cor-lant-dialog`</sub>
-- [ ] Cântăm în gând: audiția interioară <sub>`2-muzica-auditia-interioara`</sub>
+- [x] Cântăm în colectiv, în grupuri mici și individual <sub>`2-muzica-cantam-in-grup`</sub> → 🎬 `cl2-muzica-cantam-in-grup`
+- [x] Dirijăm cântecul: dirijatul intuitiv <sub>`2-muzica-dirijatul-intuitiv`</sub> → 🎬 `cl2-muzica-dirijatul`
+- [x] Solist și cor, lanț, dialog, grupe alternative <sub>`2-muzica-solist-cor-lant-dialog`</sub> → 🎬 `cl2-muzica-lant-dialog`
+- [x] Cântăm în gând: audiția interioară <sub>`2-muzica-auditia-interioara`</sub> → 🎬 `cl2-muzica-cantam-in-gand`
 
 **Sunete și instrumente**
 
@@ -932,63 +932,63 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Ritmul**
 
-- [ ] Sunet lung, sunet scurt: le arătăm cu jetoane <sub>`2-muzica-lung-scurt-jetoane`</sub>
-- [ ] Sunete egale și pauza <sub>`2-muzica-sunete-egale-pauza`</sub>
-- [ ] Marcăm ritmul și timpii egali <sub>`2-muzica-marcam-ritmul`</sub>
-- [ ] Improvizăm ritmuri și mici melodii <sub>`2-muzica-improvizam`</sub>
+- [x] Sunet lung, sunet scurt: le arătăm cu jetoane <sub>`2-muzica-lung-scurt-jetoane`</sub> → 🎬 `cl2-muzica-jetoane`
+- [x] Sunete egale și pauza <sub>`2-muzica-sunete-egale-pauza`</sub> → 🎬 `cl2-muzica-pauza`
+- [x] Marcăm ritmul și timpii egali <sub>`2-muzica-marcam-ritmul`</sub> → 🎬 `cl2-muzica-marcam-ritmul`
+- [x] Improvizăm ritmuri și mici melodii <sub>`2-muzica-improvizam`</sub> → 🎬 `cl2-muzica-improvizam`
 
 **Melodia**
 
-- [ ] Sunete înalte, sunete joase: mersul melodiei <sub>`2-muzica-inalt-jos-mersul-melodiei`</sub>
-- [ ] Strofa și refrenul <sub>`2-muzica-strofa-refren`</sub>
-- [ ] Folclorul copiilor și colindele <sub>`2-muzica-folclor-colinde`</sub>
+- [x] Sunete înalte, sunete joase: mersul melodiei <sub>`2-muzica-inalt-jos-mersul-melodiei`</sub> → 🎬 `cl2-muzica-mersul-melodiei`
+- [x] Strofa și refrenul <sub>`2-muzica-strofa-refren`</sub> → 🎬 `cl2-muzica-strofa-refren`
+- [x] Folclorul copiilor și colindele <sub>`2-muzica-folclor-colinde`</sub> → 🎬 `cl2-muzica-folclor-colinde`
 
 **Interpretarea**
 
-- [ ] Tare, încet, mediu; vesel sau trist <sub>`2-muzica-nuante-caracter`</sub>
+- [x] Tare, încet, mediu; vesel sau trist <sub>`2-muzica-nuante-caracter`</sub> → 🎬 `cl2-muzica-nuante-caracter`
 
 **Orchestra de jucării**
 
-- [ ] Orchestra de jucării și jucăriile din materiale naturale <sub>`2-muzica-orchestra-jucarii`</sub>
+- [x] Orchestra de jucării și jucăriile din materiale naturale <sub>`2-muzica-orchestra-jucarii`</sub> → 🎬 `cl2-muzica-orchestra`
 
 **Mișcare pe muzică**
 
-- [ ] Marșul: pasul cadențat <sub>`2-muzica-marsul`</sub>
-- [ ] Hora și dansul popular <sub>`2-muzica-hora-dans-popular`</sub>
+- [x] Marșul: pasul cadențat <sub>`2-muzica-marsul`</sub> → 🎬 `cl2-muzica-marsul`
+- [x] Hora și dansul popular <sub>`2-muzica-hora-dans-popular`</sub> → 🎬 `cl2-muzica-hora`
 
 ### Clasa a II-a · Educație fizică
 
-1/15 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/54_Educatie%20fizica_CP_II_OMEN.pdf)
+15/15 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/54_Educatie%20fizica_CP_II_OMEN.pdf)
 
 **Organizare**
 
-- [ ] Formații și comenzi: alinierea, coloana câte doi, pornirea și oprirea <sub>`2-educatie-fizica-formatii-comenzi`</sub>
+- [x] Formații și comenzi: alinierea, coloana câte doi, pornirea și oprirea <sub>`2-educatie-fizica-formatii-comenzi`</sub> → 🎬 `cl2-sport-formatii-comenzi`
 
 **Corpul sănătos**
 
-- [ ] Postura corectă în orice poziție și în mișcare <sub>`2-educatie-fizica-postura-in-miscare`</sub>
-- [ ] Gimnastica de înviorare: complexul meu zilnic <sub>`2-educatie-fizica-gimnastica-de-inviorare`</sub>
+- [x] Postura corectă în orice poziție și în mișcare <sub>`2-educatie-fizica-postura-in-miscare`</sub> → 🎬 `cl2-sport-postura-miscare`
+- [x] Gimnastica de înviorare: complexul meu zilnic <sub>`2-educatie-fizica-gimnastica-de-inviorare`</sub> → 🎬 `cl2-sport-inviorare`
 - [x] Respirația, încălzirea și odihna activă <sub>`2-educatie-fizica-respiratie-efort-odihna`</sub> → 🎬 `sport-sanatate`
-- [ ] Călirea corpului și protecția față de soare <sub>`2-educatie-fizica-calirea-protectia-solara`</sub>
-- [ ] Igiena în sport și ajutorul reciproc în exerciții <sub>`2-educatie-fizica-igiena-ajutor-reciproc`</sub>
+- [x] Călirea corpului și protecția față de soare <sub>`2-educatie-fizica-calirea-protectia-solara`</sub> → 🎬 `cl2-sport-calire-soare`
+- [x] Igiena în sport și ajutorul reciproc în exerciții <sub>`2-educatie-fizica-igiena-ajutor-reciproc`</sub> → 🎬 `cl2-sport-igiena-ajutor`
 
 **Deprinderi de locomoție, manipulare și stabilitate**
 
-- [ ] Alergare șerpuită și peste obstacole; săritura la coardă <sub>`2-educatie-fizica-alergare-sarituri-coarda`</sub>
-- [ ] Parcursul aplicativ: echilibru, escaladare, cățărare, tracțiune–împingere <sub>`2-educatie-fizica-parcurs-aplicativ`</sub>
-- [ ] Mingea: aruncare, voleibolare, ricoșare, prindere cu o mână <sub>`2-educatie-fizica-mingea-manipulare`</sub>
+- [x] Alergare șerpuită și peste obstacole; săritura la coardă <sub>`2-educatie-fizica-alergare-sarituri-coarda`</sub> → 🎬 `cl2-sport-alergare-coarda`
+- [x] Parcursul aplicativ: echilibru, escaladare, cățărare, tracțiune–împingere <sub>`2-educatie-fizica-parcurs-aplicativ`</sub> → 🎬 `cl2-sport-parcurs-aplicativ`
+- [x] Mingea: aruncare, voleibolare, ricoșare, prindere cu o mână <sub>`2-educatie-fizica-mingea-manipulare`</sub> → 🎬 `cl2-sport-mingea`
 
 **Sporturi**
 
-- [ ] Atletism: rezistență, start din picioare, aruncarea mingii de oină <sub>`2-educatie-fizica-atletism`</sub>
-- [ ] Gimnastică acrobatică: rulări și rostogolirea înainte <sub>`2-educatie-fizica-gimnastica-acrobatica`</sub>
-- [ ] Gimnastică aerobică, ritmică, euritmie și dans <sub>`2-educatie-fizica-aerobica-dans-euritmie`</sub>
-- [ ] Jocuri sportive: minifotbal, minibaschet, minihandbal, badminton, tenis – reguli <sub>`2-educatie-fizica-jocuri-sportive`</sub>
-- [ ] Sporturile anotimpurilor: schi, patinaj, înot, sanie, șah <sub>`2-educatie-fizica-sporturile-anotimpurilor`</sub>
+- [x] Atletism: rezistență, start din picioare, aruncarea mingii de oină <sub>`2-educatie-fizica-atletism`</sub> → 🎬 `cl2-sport-atletism`
+- [x] Gimnastică acrobatică: rulări și rostogolirea înainte <sub>`2-educatie-fizica-gimnastica-acrobatica`</sub> → 🎬 `cl2-sport-acrobatica`
+- [x] Gimnastică aerobică, ritmică, euritmie și dans <sub>`2-educatie-fizica-aerobica-dans-euritmie`</sub> → 🎬 `cl2-sport-aerobica-dans`
+- [x] Jocuri sportive: minifotbal, minibaschet, minihandbal, badminton, tenis – reguli <sub>`2-educatie-fizica-jocuri-sportive`</sub> → 🎬 `cl2-sport-jocuri-sportive`
+- [x] Sporturile anotimpurilor: schi, patinaj, înot, sanie, șah <sub>`2-educatie-fizica-sporturile-anotimpurilor`</sub> → 🎬 `cl2-sport-anotimpuri`
 
 **Echipa**
 
-- [ ] În echipă: comunicăm, decidem, felicităm învingătorii <sub>`2-educatie-fizica-echipa-decizii-emotii`</sub>
+- [x] În echipă: comunicăm, decidem, felicităm învingătorii <sub>`2-educatie-fizica-echipa-decizii-emotii`</sub> → 🎬 `cl2-sport-echipa`
 
 ### Clasa a III-a · Limba și literatura română
 
@@ -3034,29 +3034,66 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl2-adunare-1000-cu`
 - `cl2-adunare-1000-fara`
 - `cl2-afisul`
+- `cl2-alimentatie-sanatoasa`
 - `cl2-anotimpuri-luni`
+- `cl2-arte-artisti-romani`
+- `cl2-arte-chipul-meu`
+- `cl2-arte-coasere-tesut`
+- `cl2-arte-coca`
+- `cl2-arte-culorile-exprima`
+- `cl2-arte-fotografii-filme`
+- `cl2-arte-linia-punctul`
+- `cl2-arte-macheta`
+- `cl2-arte-mesaj`
+- `cl2-arte-origami-tangram`
+- `cl2-arte-pata-plata-vibrata`
+- `cl2-arte-plante-presate`
+- `cl2-arte-quilling`
+- `cl2-arte-stilizare-gravura`
+- `cl2-arte-suporturi`
 - `cl2-ascultam-textul`
 - `cl2-autobuz-spectacol`
+- `cl2-balta-lacul`
 - `cl2-biletul`
+- `cl2-boli-virusuri`
 - `cl2-calendarul`
 - `cl2-cerem-informatii`
 - `cl2-citim-cu-intonatie`
 - `cl2-comparare-1000`
 - `cl2-compunerea`
+- `cl2-conductori-izolatori`
 - `cl2-copiere-dictare`
 - `cl2-cuprinsul-cartii`
 - `cl2-cuvinte-de-legatura`
+- `cl2-delta-marea-neagra`
 - `cl2-descriem`
+- `cl2-desertul-polii`
 - `cl2-dialog-mediu-igiena`
 - `cl2-dialogul`
 - `cl2-diftongi`
 - `cl2-doua-puncte`
+- `cl2-dp-ascultarea-activa`
+- `cl2-dp-ce-ma-ajuta-sa-invat`
+- `cl2-dp-fiecare-e-unic`
+- `cl2-dp-igiena-sanatatea`
+- `cl2-dp-la-ce-folosesc-meseriile`
+- `cl2-dp-programul-zilnic`
+- `cl2-dp-respect-cooperare`
+- `cl2-engleza-at-home-school`
+- `cl2-engleza-big-small`
+- `cl2-engleza-felicitarea`
+- `cl2-engleza-have-got`
+- `cl2-engleza-in-front-behind`
+- `cl2-engleza-on-under-in`
+- `cl2-engleza-rime-concursuri`
 - `cl2-euro`
 - `cl2-felicitarea`
 - `cl2-figuri-simetrie`
+- `cl2-forme-de-relief`
 - `cl2-fractii-echivalente`
 - `cl2-grafice-bare`
 - `cl2-grupurile-de-litere`
+- `cl2-igiena-miscare`
 - `cl2-impartirea-tabla`
 - `cl2-inmultire-2-3`
 - `cl2-inmultire-4-5`
@@ -3071,14 +3108,32 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl2-litera-x`
 - `cl2-litrul-mililitrul`
 - `cl2-m-inainte-de-p-b`
+- `cl2-magnetii`
 - `cl2-metrul-cm-mm`
+- `cl2-muzica-cantam-in-gand`
+- `cl2-muzica-cantam-in-grup`
+- `cl2-muzica-dirijatul`
+- `cl2-muzica-folclor-colinde`
+- `cl2-muzica-hora`
+- `cl2-muzica-improvizam`
+- `cl2-muzica-jetoane`
+- `cl2-muzica-lant-dialog`
+- `cl2-muzica-marcam-ritmul`
+- `cl2-muzica-marsul`
+- `cl2-muzica-mersul-melodiei`
+- `cl2-muzica-nuante-caracter`
+- `cl2-muzica-orchestra`
+- `cl2-muzica-pauza`
+- `cl2-muzica-strofa-refren`
 - `cl2-ne-prezentam`
 - `cl2-numere-cu-litere`
 - `cl2-numere-trei-cifre`
+- `cl2-ocrotim-mediul`
 - `cl2-ora-minutul`
 - `cl2-ordinea-alfabetica`
 - `cl2-ordinea-operatiilor`
 - `cl2-ordonare-1000`
+- `cl2-padurea`
 - `cl2-pagina-caietului`
 - `cl2-parerea-mea`
 - `cl2-personajele`
@@ -3101,13 +3156,31 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl2-semnul-exclamarii`
 - `cl2-si-sau-nu`
 - `cl2-simboluri-coduri`
+- `cl2-sport-acrobatica`
+- `cl2-sport-aerobica-dans`
+- `cl2-sport-alergare-coarda`
+- `cl2-sport-anotimpuri`
+- `cl2-sport-atletism`
+- `cl2-sport-calire-soare`
+- `cl2-sport-echipa`
+- `cl2-sport-formatii-comenzi`
+- `cl2-sport-igiena-ajutor`
+- `cl2-sport-inviorare`
+- `cl2-sport-jocuri-sportive`
+- `cl2-sport-mingea`
+- `cl2-sport-parcurs-aplicativ`
+- `cl2-sport-postura-miscare`
+- `cl2-sunete-tari-incete`
 - `cl2-sute-intregi`
 - `cl2-sute-zeci-intregi`
 - `cl2-tabele`
 - `cl2-textul-asezare`
 - `cl2-textul-informativ`
 - `cl2-textul-liric`
+- `cl2-uscat-apa-aer`
+- `cl2-vietuitoarele`
 - `cl2-virgula`
+- `cl2-zi-noapte`
 - `cp-arte-amprente`
 - `cp-arte-colaj`
 - `cp-arte-felicitari`
