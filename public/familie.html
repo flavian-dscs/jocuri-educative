@@ -508,7 +508,10 @@
   .f-pill { background: #f1f3f7; border-radius: 99px; padding: 5px 10px; font-weight: 900; font-size: .9rem; white-space: nowrap; }
   .f-pill.timp { background: #e8f2fe; color: #1d5fb5; }
   .f-pill.timp.putin { background: #fff4e5; color: #b54708; }
-  .f-pill.premium { background: #fef3c7; color: #a16207; }
+  .f-pill.premium { background: #fef3c7 !important; color: #a16207; }
+  button.f-pill { border: 0; font-family: inherit; color: inherit; cursor: pointer; }
+  .f-bula-info { position: absolute; z-index: 60; width: 280px; background: #fff; border: 3px solid #ffd84d; border-radius: 18px; padding: 12px 14px; font-weight: 800; color: #1e3a8a; box-shadow: 0 10px 26px rgba(0,0,0,.2); animation: f-bula-apare .2s ease-out; }
+  @keyframes f-bula-apare { from { opacity: 0; transform: translateY(-6px); } }
   .f-progres { display: flex; align-items: center; gap: 10px; font-weight: 800; }
   .f-progres .bara-p { flex: 1; height: 14px; background: #eef0f4; border-radius: 99px; overflow: hidden; }
   .f-progres .bara-p span { display: block; height: 100%; background: var(--verde); border-radius: 99px; transition: width .3s; }

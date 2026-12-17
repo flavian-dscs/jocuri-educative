@@ -3329,6 +3329,17 @@ async function garderoba(c, slot = 'cap') {
   deseneaza();
 }
 
+/** O bulă mică sub un buton, cu o explicație (și Kooli o spune cu voce, pentru cei care nu citesc). */
+function bulaInfo(btn, text) {
+  document.querySelector('.f-bula-info')?.remove();
+  const r = btn.getBoundingClientRect();
+  const b = h('div', { class: 'f-bula-info', role: 'status', onclick: () => b.remove() }, text);
+  b.style.top = `${r.bottom + window.scrollY + 10}px`;
+  b.style.left = `${Math.max(10, Math.min(window.innerWidth - 290, r.left + r.width / 2 - 140))}px`;
+  document.body.append(b);
+  Kooli.spuneText(text).catch(() => {});
+  setTimeout(() => b.remove(), 6000);
+}
 async function acasa(c, mesaj, deschideLectia = null) {
   delete inapoiLa[c.id];
   ascultaDueluri(c);
@@ -3356,7 +3367,11 @@ async function acasa(c, mesaj, deschideLectia = null) {
     const b = document.querySelector('button[title="Fișele mele"]');
     if (b) b.replaceChildren('📝', n ? h('b', { class: 'f-nr' }, n) : '');
   }).catch(() => {});
-  const timp = d.ramas == null ? h('span', { class: 'f-pill premium' }, '⭐') : h('span', { class: `f-pill timp ${d.ramas < 180 ? 'putin' : ''}`, title: 'Timp rămas azi' }, `⏱️ ${min(d.ramas)} min`);
+  // ⭐ = timp nelimitat azi (Premium sau, până la lansare, fără limită): la atingere, Kooli explică
+  const nelimitat = EU?.parinte?.premium ? 'Ai Premium: înveți și te joci cât vrei, fără limită de timp!' : 'Azi nu ai limită de timp: înveți și te joci cât vrei!';
+  const timp = d.ramas == null
+    ? h('button', { class: 'f-pill premium', title: nelimitat, onclick: (e) => bulaInfo(e.currentTarget, `⭐ ${nelimitat}`) }, '⭐')
+    : h('button', { class: `f-pill timp ${d.ramas < 180 ? 'putin' : ''}`, title: 'Timp rămas azi', onclick: (e) => bulaInfo(e.currentTarget, `⏱️ Mai ai azi ${min(d.ramas)} minute de învățat și de joacă.`) }, `⏱️ ${min(d.ramas)} min`);
   pagina(
     h('div', { class: 'f-bara' },
       h('button', { class: 'f-av-btn', title: 'Garderoba', onclick: () => garderoba(c) }, avatar(d.elev, 40), h('span', { class: 'f-av-semn' }, '👕')),
