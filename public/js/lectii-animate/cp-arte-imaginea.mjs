@@ -24,7 +24,7 @@ export function exercitii() {
   return [
     e('🌙⭐ Pe cer sunt luna și stelele. Când e?', 'Pe cer sunt luna și stelele. Când se petrece?', 'noaptea', ['ziua', 'la prânz']),
     e('⛄❄️ Copiii fac un om de zăpadă. Ce anotimp e?', 'Copiii fac un om de zăpadă. Ce anotimp este?', 'iarna', ['vara', 'primăvara']),
-    e('🏖️ Copilul face castele de nisip. Unde este?', null, 'la mare', ['la școală', 'în pădure']),
+    e('🏖️ Copilul face castele de nisip. Unde este?', 'Copilul face castele de nisip. Unde este?', 'la mare', ['la școală', 'în pădure']),
     e('🍰🎈 Ce sărbătoare arată desenul?', 'Desenul are tort și baloane. Ce sărbătoare arată?', 'o zi de naștere', ['o zi de școală', 'o furtună']),
     e('Ca să povestim prin desen, desenăm...', null, 'ce s-a întâmplat', ['doar linii', 'nimic']),
   ];

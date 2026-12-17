@@ -24,6 +24,6 @@ export function exercitii() {
     e('Un tablou cu munți și copaci e un...', null, 'peisaj', ['portret', 'covor']),
     e('Un tablou cu chipul unei persoane e un...', null, 'portret', ['peisaj', 'vas']),
     e('🥚 Ce încondeiem de Paște?', 'Ce încondeiem de Paște?', 'ouă', ['mere', 'pietre']),
-    e('👚 Cămașa populară cusută cu flori se numește...', null, 'ie', ['geacă', 'pijama']),
+    e('👚 Cămașa populară cusută cu flori se numește...', 'Cămașa populară cusută cu flori se numește...', 'ie', ['geacă', 'pijama']),
   ];
 }
