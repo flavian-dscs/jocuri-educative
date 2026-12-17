@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**147 din 1308 lecții din programă au lecție animată publicată (11%).**
+**163 din 1308 lecții din programă au lecție animată publicată (12%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -22,7 +22,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [0/8](#clasa-i-dezvoltare-personala) | [1/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 17/32 |
 | Comunicare în limba modernă 1 | [0/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [2/8](#clasa-i-comunicare-in-limba-moderna-1) | [1/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 3/24 |
 | Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
-| Arte vizuale și abilități practice | [0/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [0/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 1/64 |
+| Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [0/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 17/64 |
 | Muzică și mișcare | [0/16](#clasa-pregatitoare-muzica-si-miscare) | [0/16](#clasa-i-muzica-si-miscare) | [1/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 1/69 |
 | Educație fizică | [0/15](#clasa-pregatitoare-educatie-fizica) | [0/16](#clasa-i-educatie-fizica) | [1/15](#clasa-a-ii-a-educatie-fizica) | [0/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 1/102 |
 | Joc și mișcare |  |  |  | [0/9](#clasa-a-iii-a-joc-si-miscare) | [0/9](#clasa-a-iv-a-joc-si-miscare) | 0/18 |
@@ -248,47 +248,47 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Arte vizuale și abilități practice
 
-0/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/37_AVAB_CP_II_OMEN.pdf)
+16/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/37_AVAB_CP_II_OMEN.pdf)
 
 **Descoperim limbajul imaginilor**
 
-- [ ] Ce ne spune o imagine? Povestim cu ajutorul desenului <sub>`0-arte-ce-spune-imaginea`</sub>
-- [ ] Linii, puncte, culori și forme în jurul nostru <sub>`0-arte-linia-punctul-culoarea-in-jur`</sub>
-- [ ] Materialele din jur: le pipăim și le sortăm <sub>`0-arte-materialele-sortam`</sub>
-- [ ] Lucrări de artă și meșteșuguri: ce reprezintă, cine le-a făcut, cum? <sub>`0-arte-lucrari-de-arta-mestesuguri`</sub>
+- [x] Ce ne spune o imagine? Povestim cu ajutorul desenului <sub>`0-arte-ce-spune-imaginea`</sub> → 🎬 `cp-arte-imaginea`
+- [x] Linii, puncte, culori și forme în jurul nostru <sub>`0-arte-linia-punctul-culoarea-in-jur`</sub> → 🎬 `cp-arte-linii-forme`
+- [x] Materialele din jur: le pipăim și le sortăm <sub>`0-arte-materialele-sortam`</sub> → 🎬 `cp-arte-materiale`
+- [x] Lucrări de artă și meșteșuguri: ce reprezintă, cine le-a făcut, cum? <sub>`0-arte-lucrari-de-arta-mestesuguri`</sub> → 🎬 `cp-arte-mestesuguri`
 
 **Desen**
 
-- [ ] Cum ținem creionul și pensula; grija pentru instrumente <sub>`0-arte-tinem-corect-instrumentele`</sub>
-- [ ] Desenăm cu linii: linia modulată, repetiția, decorații simple <sub>`0-arte-linia-modulata-decoratii`</sub>
+- [x] Cum ținem creionul și pensula; grija pentru instrumente <sub>`0-arte-tinem-corect-instrumentele`</sub> → 🎬 `cp-arte-instrumente`
+- [x] Desenăm cu linii: linia modulată, repetiția, decorații simple <sub>`0-arte-linia-modulata-decoratii`</sub> → 🎬 `cp-arte-linia-decor`
 
 **Pictură**
 
-- [ ] Pata de culoare: pictăm cu pensula, cu degetul, prin stropire și suflare <sub>`0-arte-pata-de-culoare`</sub>
-- [ ] Amprentare, ștampilare și tamponare cu frunze, fructe și legume <sub>`0-arte-amprentare-stampilare`</sub>
+- [x] Pata de culoare: pictăm cu pensula, cu degetul, prin stropire și suflare <sub>`0-arte-pata-de-culoare`</sub> → 🎬 `cp-arte-pata-culoare`
+- [x] Amprentare, ștampilare și tamponare cu frunze, fructe și legume <sub>`0-arte-amprentare-stampilare`</sub> → 🎬 `cp-arte-amprente`
 
 **Modelaj**
 
-- [ ] Modelăm plastilina: presare și modelare liberă <sub>`0-arte-plastilina`</sub>
+- [x] Modelăm plastilina: presare și modelare liberă <sub>`0-arte-plastilina`</sub> → 🎬 `cp-arte-plastilina`
 
 **Colaj**
 
-- [ ] Transformăm hârtia: mototolim, rupem, îndoim, răsucim <sub>`0-arte-transformam-hartia`</sub>
-- [ ] Decupăm după contur și lipim: primul colaj <sub>`0-arte-decupare-colaj`</sub>
+- [x] Transformăm hârtia: mototolim, rupem, îndoim, răsucim <sub>`0-arte-transformam-hartia`</sub> → 🎬 `cp-arte-hartia`
+- [x] Decupăm după contur și lipim: primul colaj <sub>`0-arte-decupare-colaj`</sub> → 🎬 `cp-arte-colaj`
 
 **Confecții și jucării**
 
-- [ ] Origami și tangram: morișca, bărcuța, puzzle-ul <sub>`0-arte-origami-tangram-jucarii`</sub>
-- [ ] Fire, mărgele și noduri: înșirare, croit și cusut <sub>`0-arte-fire-margele-cusut`</sub>
+- [x] Origami și tangram: morișca, bărcuța, puzzle-ul <sub>`0-arte-origami-tangram-jucarii`</sub> → 🎬 `cp-arte-origami`
+- [x] Fire, mărgele și noduri: înșirare, croit și cusut <sub>`0-arte-fire-margele-cusut`</sub> → 🎬 `cp-arte-fire-margele`
 
 **Foto-film**
 
-- [ ] Privim fotografii și filme; facem prima fotografie <sub>`0-arte-fotografia-filmul`</sub>
+- [x] Privim fotografii și filme; facem prima fotografie <sub>`0-arte-fotografia-filmul`</sub> → 🎬 `cp-arte-foto-film`
 
 **Creații pentru ocazii și povești**
 
-- [ ] Felicitări și cadouri pentru cei dragi <sub>`0-arte-felicitari-cadouri`</sub>
-- [ ] Păpuși pe băț și pe deget pentru o poveste <sub>`0-arte-papusi-poveste`</sub>
+- [x] Felicitări și cadouri pentru cei dragi <sub>`0-arte-felicitari-cadouri`</sub> → 🎬 `cp-arte-felicitari`
+- [x] Păpuși pe băț și pe deget pentru o poveste <sub>`0-arte-papusi-poveste`</sub> → 🎬 `cp-arte-papusi`
 
 ### Clasa pregătitoare · Muzică și mișcare
 
@@ -2882,3 +2882,22 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `sah-piesele` — Piesele de șah (Clasa a II-a, sah)
 - `siguranta-112` — Urgențe: sun la 112 (Clasa a II-a, siguranta)
 - `traditii-iarna` — Obiceiuri de iarnă (Clasa a II-a, traditii)
+
+## Publicate fără voci
+
+- `cp-arte-amprente`
+- `cp-arte-colaj`
+- `cp-arte-felicitari`
+- `cp-arte-fire-margele`
+- `cp-arte-foto-film`
+- `cp-arte-hartia`
+- `cp-arte-imaginea`
+- `cp-arte-instrumente`
+- `cp-arte-linia-decor`
+- `cp-arte-linii-forme`
+- `cp-arte-materiale`
+- `cp-arte-mestesuguri`
+- `cp-arte-origami`
+- `cp-arte-papusi`
+- `cp-arte-pata-culoare`
+- `cp-arte-plastilina`

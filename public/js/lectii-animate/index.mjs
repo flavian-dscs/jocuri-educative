@@ -15,6 +15,8 @@ export const LISTA = [
   'cp-zale-bucle', 'cp-ovale', 'cp-desenam-litere', 'cp-scriem-simboluri', 'cp-felicitarea', 'cp-biletul',
   'cp-sunt-scolar', 'cp-scoala-mea', 'cp-cine-sunt-eu', 'cp-corpul-meu', 'cp-obiecte-igiena', 'cp-ma-imbrac', 'cp-bucurie-tristete', 'cp-frica-furie',
   'cp-roata-emotiilor', 'cp-reguli-comunicare', 'cp-cuvinte-politicoase', 'cp-prietenii-mei', 'cp-pregatim-invatam', 'cp-orarul-meu', 'cp-hobby-uri', 'cp-100-de-zile',
+  'cp-arte-imaginea', 'cp-arte-linii-forme', 'cp-arte-materiale', 'cp-arte-mestesuguri', 'cp-arte-instrumente', 'cp-arte-linia-decor', 'cp-arte-pata-culoare', 'cp-arte-amprente',
+  'cp-arte-plastilina', 'cp-arte-hartia', 'cp-arte-colaj', 'cp-arte-origami', 'cp-arte-fire-margele', 'cp-arte-foto-film', 'cp-arte-felicitari', 'cp-arte-papusi',
   'cl1-zeci-unitati', 'cl1-probleme', 'cl1-ce-ci-ge-gi', 'cl1-punctuatie',
   'cl1-ceasul', 'cl1-vecini', 'cl1-che-chi', 'cl1-litera-mare',
   'cl1-scadere-20', 'cl1-zeci-intregi', 'cl1-vocale', 'cl1-ordinea-cuvintelor',

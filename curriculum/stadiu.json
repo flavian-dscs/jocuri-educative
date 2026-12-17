@@ -5793,26 +5793,34 @@
       {
        "id": "0-arte-ce-spune-imaginea",
        "titlu": "Ce ne spune o imagine? Povestim cu ajutorul desenului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-imaginea"
+       ]
       },
       {
        "id": "0-arte-linia-punctul-culoarea-in-jur",
        "titlu": "Linii, puncte, culori și forme în jurul nostru",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-linii-forme"
+       ]
       },
       {
        "id": "0-arte-materialele-sortam",
        "titlu": "Materialele din jur: le pipăim și le sortăm",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-materiale"
+       ]
       },
       {
        "id": "0-arte-lucrari-de-arta-mestesuguri",
        "titlu": "Lucrări de artă și meșteșuguri: ce reprezintă, cine le-a făcut, cum?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-mestesuguri"
+       ]
       }
      ]
     },
@@ -5823,14 +5831,18 @@
       {
        "id": "0-arte-tinem-corect-instrumentele",
        "titlu": "Cum ținem creionul și pensula; grija pentru instrumente",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-instrumente"
+       ]
       },
       {
        "id": "0-arte-linia-modulata-decoratii",
        "titlu": "Desenăm cu linii: linia modulată, repetiția, decorații simple",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-linia-decor"
+       ]
       }
      ]
     },
@@ -5841,14 +5853,18 @@
       {
        "id": "0-arte-pata-de-culoare",
        "titlu": "Pata de culoare: pictăm cu pensula, cu degetul, prin stropire și suflare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-pata-culoare"
+       ]
       },
       {
        "id": "0-arte-amprentare-stampilare",
        "titlu": "Amprentare, ștampilare și tamponare cu frunze, fructe și legume",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-amprente"
+       ]
       }
      ]
     },
@@ -5859,8 +5875,10 @@
       {
        "id": "0-arte-plastilina",
        "titlu": "Modelăm plastilina: presare și modelare liberă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-plastilina"
+       ]
       }
      ]
     },
@@ -5871,14 +5889,18 @@
       {
        "id": "0-arte-transformam-hartia",
        "titlu": "Transformăm hârtia: mototolim, rupem, îndoim, răsucim",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-hartia"
+       ]
       },
       {
        "id": "0-arte-decupare-colaj",
        "titlu": "Decupăm după contur și lipim: primul colaj",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-colaj"
+       ]
       }
      ]
     },
@@ -5889,14 +5911,18 @@
       {
        "id": "0-arte-origami-tangram-jucarii",
        "titlu": "Origami și tangram: morișca, bărcuța, puzzle-ul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-origami"
+       ]
       },
       {
        "id": "0-arte-fire-margele-cusut",
        "titlu": "Fire, mărgele și noduri: înșirare, croit și cusut",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-fire-margele"
+       ]
       }
      ]
     },
@@ -5907,8 +5933,10 @@
       {
        "id": "0-arte-fotografia-filmul",
        "titlu": "Privim fotografii și filme; facem prima fotografie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-foto-film"
+       ]
       }
      ]
     },
@@ -5919,20 +5947,24 @@
       {
        "id": "0-arte-felicitari-cadouri",
        "titlu": "Felicitări și cadouri pentru cei dragi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-felicitari"
+       ]
       },
       {
        "id": "0-arte-papusi-poveste",
        "titlu": "Păpuși pe băț și pe deget pentru o poveste",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-arte-papusi"
+       ]
       }
      ]
     }
    ],
    "total": 16,
-   "gata": 0,
+   "gata": 16,
    "lucru": 0
   },
   {
