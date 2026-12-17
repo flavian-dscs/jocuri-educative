@@ -624,6 +624,13 @@ router.post('/copii/:id/duel/:did/raspuns', (req, res) => {
 });
 router.post('/copii/:id/duel/:did/refuz', (req, res) => res.json(D.refuza(copilul(req), Number(req.params.did))));
 router.get('/copii/:id/duel/:did/rezultat', (req, res) => res.json(D.rezultat(copilul(req), Number(req.params.did))));
+// jocul de acasă, după lecție: singur sau cu părintele pe același telefon (fără echipe)
+router.get('/copii/:id/joc-acasa', (req, res) => {
+  const s = copilul(req);
+  const ramas = F.ramas(s.id);
+  if (ramas === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  res.json({ ...D.deAcasa(s, String(req.query.domeniu || 'amestec'), Number(req.query.n) || 10), ramas });
+});
 // duelul LIVE: invitație → prietenul acceptă → amândoi joacă deodată (telefoanele întreabă starea o dată pe secundă)
 const DL = require('../duel-live');
 router.get('/copii/:id/duel-live', (req, res) => res.json(DL.pentruCopil(copilul(req))));

@@ -86,3 +86,8 @@ Ce mai presupune:
 
 - [ ] Butonul „Înapoi” de pe Android: să închidă fereastra deschisă, nu toată aplicația.
 - [ ] Build-ul iOS automat (CI) și cheile pentru App Store / Google Play puse doar în GitHub Secrets.
+
+## Joacă acasă fără echipe (făcut)
+- [x] La finalul lecției animate, în aplicația familiei, „🎮 Acum un joc!” nu mai deschide jocul de clasă cu Echipa Roșie / Echipa Albastră, ci ecranul „Cu cine joci?”: 🎯 Singur (10 întrebări contra cronometrului, serii 🔥, record personal), ⚔️ Cu un prieten (duel live), 👪 Cu mama sau tata / bunicii / fratele, pe rând, pe același telefon (fratele primește întrebări de la clasa lui).
+- [x] Card nou acasă: „🎮 Hai la joacă”. Verificat: nu mai rămâne nicio cale din aplicația familiei spre jocurile pe echipe (acestea rămân doar pentru clasă / tablă).
+- [ ] Mai târziu: părintele cu contul lui, de pe telefonul lui (duel live părinte–copil pe două dispozitive).

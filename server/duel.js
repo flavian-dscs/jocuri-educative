@@ -12,6 +12,7 @@ const { one, all, run } = require('./db');
 const { HttpError } = require('./auth');
 
 const N = 5; // întrebări într-un duel
+const DUEL_N = N;
 const SEC = 25; // secunde pe întrebare (peste atât, răspunsul nu se mai socotește)
 const PE_ZI = 20; // dueluri noi pe zi pentru un copil
 const ZILE_VALABIL = 3; // după atâtea zile, un duel nejucat expiră
@@ -46,7 +47,7 @@ function domenii(clasa) {
 }
 
 /** Cele N întrebări ale duelului, generate din seed (aceleași pentru amândoi). */
-function intrebari(clasa, materie, seed) {
+function intrebari(clasa, materie, seed, N = DUEL_N) {
   const { rng, amesteca } = require('./concurs');
   const r = rng(seed);
   const materii = materie === 'amestec' ? domenii(clasa).map((d) => d.id).filter((x) => x !== 'amestec') : [materie];
@@ -119,6 +120,16 @@ function provoaca(s, spreId, materie) {
     JSON.stringify(q),
   );
   return pentruJoc(s, Number(lastInsertRowid));
+}
+
+/** Jocul de acasă, fără adversar de pe alt telefon (singur, sau cu părintele pe același ecran): n întrebări
+ * de la clasa copilului, cu răspunsul corect (nu se dau bănuți, deci nu are ce trișa). */
+function deAcasa(s, materie, n = 10) {
+  const clasa = F().gradeOf(s);
+  const dom = domenii(clasa);
+  const m = dom.some((d) => d.id === materie) ? materie : 'amestec';
+  const q = intrebari(clasa, m, crypto.randomInt(1, 2 ** 31), Math.max(3, Math.min(15, n)));
+  return { clasa, domeniu: { id: m, icon: numeLa(m, clasa)[0], nume: numeLa(m, clasa)[1] }, domenii: dom, intrebari: q.map((x) => ({ prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, corect: x.corect })) };
 }
 
 /** Ce primește telefonul ca să joace: enunțurile și variantele, fără răspunsurile corecte. */
@@ -275,4 +286,4 @@ const deJucat = (studentId) => {
   return one("SELECT COUNT(*) AS n FROM dueluri WHERE b = ? AND stare = 'asteapta'", studentId).n + one("SELECT COUNT(*) AS n FROM dueluri WHERE a = ? AND stare = 'gata' AND vazut_a = 0", studentId).n;
 };
 
-module.exports = { N, SEC, NUME, numeLa, castigate, domenii, intrebari, provoaca, pentruJoc, porneste, raspunde, refuza, rezultat, pentruCopil, deJucat, scorTotal };
+module.exports = { N, SEC, NUME, numeLa, castigate, deAcasa, domenii, intrebari, provoaca, pentruJoc, porneste, raspunde, refuza, rezultat, pentruCopil, deJucat, scorTotal };

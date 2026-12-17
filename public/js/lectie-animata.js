@@ -27,6 +27,7 @@ const apiCopil = (url, body) =>
     return d;
   });
 const linkAcasa = () => `/familie?copil=${COPIL}`;
+const linkJoaca = () => `/familie?copil=${COPIL}&joc=${encodeURIComponent(LECTIE?.materie || 'amestec')}`; // „Cu cine joci?” din aplicația familiei
 // de pe drumul copilului: după lecția animată urmează exercițiile acelei lecții
 const APOI = /^[\w-]{1,80}$/.test(Q.get('apoi') || '') ? Q.get('apoi') : null;
 const steluteText = (n) => (n === 1 ? 'o steluță' : `${n}${n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? ' de' : ''} steluțe`);
@@ -687,8 +688,11 @@ export async function porneste() {
           ? $('a', { class: 'btn-mare', href: `${linkAcasa()}&lectie=${encodeURIComponent(APOI)}`, style: { textDecoration: 'none' } }, '✏️ Acum exercițiile!')
           : COPIL && INFO?.copil.grade === 0
             ? $('a', { class: 'btn-mare', href: linkAcasa(), style: { textDecoration: 'none' } }, '🗺️ Mai departe pe drum') // pregătitoarea: lecția următoare e pe drum
-            : $('a', { class: 'btn-mare', href: LECTIE.joc || '/games/quiz-arena/', style: { textDecoration: 'none' } }, '🎮 Acum un joc!'),
+            : COPIL
+              ? $('a', { class: 'btn-mare', href: linkJoaca(), style: { textDecoration: 'none' } }, '🎮 Acum un joc!') // acasă: singur, cu un prieten sau cu mama/tata (fără echipe)
+              : $('a', { class: 'btn-mare', href: LECTIE.joc || '/games/quiz-arena/', style: { textDecoration: 'none' } }, '🎮 Acum un joc!'),
         COPIL && APOI ? null : COPIL ? $('a', { class: 'btn-alb', href: linkLista() }, '📚 Altă lecție') : $('button', { class: 'btn-alb', onclick: () => location.reload() }, '🔁 Lecția din nou'),
+        COPIL && INFO?.copil.grade === 0 && !APOI ? $('a', { class: 'btn-alb', href: linkJoaca() }, '🎮 Hai la joacă') : null,
         COPIL && INFO?.copil.grade !== 0 ? $('a', { class: 'btn-alb', href: linkAcasa() }, '🏠 Acasă') : null,
       ].filter(Boolean)),
     ].filter(Boolean))));
