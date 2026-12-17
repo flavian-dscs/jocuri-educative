@@ -322,7 +322,7 @@
     // Chrome tace dacă vorbim imediat după cancel(): o pauză scurtă
     setTimeout(() => {
       for (const [t, lang] of parti) {
-        const u = new SpeechSynthesisUtterance(t);
+        const u = new SpeechSynthesisUtterance(String(t).replace(/\bKooli\b/g, 'Kuli'));
         u.lang = lang;
         u.rate = 0.9;
         u.volume = volum;

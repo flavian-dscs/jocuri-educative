@@ -18,7 +18,7 @@ for (const voce of ['M', 'F']) {
   const fIndex = path.join(dosar, 'index.json');
   const index = fs.existsSync(fIndex) ? JSON.parse(fs.readFileSync(fIndex, 'utf8')) : {};
   for (const [cheie, r] of Object.entries(REPLICI)) {
-    const text = pentruVoce(r.rostit || r.text, voce);
+    const text = pentruVoce(r.rostit || r.text, voce).replace(/\bKooli\b/g, 'Kuli'); // „Kooli” se rostește „Kuli”
     const semn = createHash('sha1').update(`${VOCI[voce].id}|${VOCI.model}|${JSON.stringify(VOCI.setari)}|${text}`).digest('hex').slice(0, 12);
     const unde = path.join(dosar, cheie + '.mp3');
     if (!tot && index[cheie] === semn && fs.existsSync(unde)) continue;

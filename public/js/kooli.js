@@ -510,7 +510,7 @@ async function vorbesteDispozitiv(t, lang, id) {
   if (pauza > 0) await new Promise((ok) => setTimeout(ok, pauza));
   if (id !== citire) return;
   return new Promise((ok) => {
-    const u = new SpeechSynthesisUtterance(t);
+    const u = new SpeechSynthesisUtterance(String(t).replace(/\bKooli\b/g, 'Kuli'));
     u.lang = lang;
     u.rate = 0.95;
     const l = lang.slice(0, 2).toLowerCase();

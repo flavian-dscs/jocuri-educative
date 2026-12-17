@@ -69,7 +69,7 @@ export async function citeste(texte, { lang = 'ro-RO', rate = 0.9, onPropozitie,
     const t = String(texte[i] || '').trim();
     if (!t) continue;
     const pornit = await new Promise((gata) => {
-      const u = new SpeechSynthesisUtterance(t);
+      const u = new SpeechSynthesisUtterance(String(t).replace(/\bKooli\b/g, 'Kuli'));
       pastrate.push(u);
       u.lang = v?.lang || lang;
       if (v) u.voice = v;

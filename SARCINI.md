@@ -13,14 +13,14 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [x] **Kooli citește singur fiecare întrebare** copiilor care nu citesc (lecții, Mina, traseu, animăluțe, concurs, magazin);
   🔊 doar o repetă. Varianta citită se luminează cu galben.
 - [x] **Kooli se plimbă pe ecran**: ții apăsat pe el, îl muți oriunde; rămâne acolo, iar bula lui apare lângă el.
-- [ ] **Voce de adolescent** (fată și băiat: tânără, energică, entuziastă). Mostre trimise: băieți Dede / Bogdan / Andrei,
-  fete Mikidutza / Ailra / Madie. După alegere: schimbăm id-urile în `server/kooli-voci.json` și rulăm
-  `scripts/voci-kooli.mjs --tot`. Opțional: Voice Design (o voce creată special, „băiat/fată de 14 ani”) cere
-  permisiunea `voice_generation` pe cheia ElevenLabs.
+- [x] **Voce de adolescent**: băiatul = Dede, fata = Ailra (setări vioaie: style 0.7, viteză 1.1). Numele se rostește
+  **„Kuli”** peste tot unde vorbește o voce (replici, întrebări citite, lecții, vocea dispozitivului); scris rămâne „Kooli”.
 - [ ] **Cheia ElevenLabs pe Render** (`ELEVENLABS_API_KEY` în Environment). Fără ea, întrebările sunt citite cu vocea
   dispozitivului, iar pe televizoare / telefoane fără voce românească nu se aude nimic.
-- [ ] **Kooli prieten care vorbește** (copilul îl întreabă la microfon, Kooli răspunde cu vocea lui). Evaluarea e mai jos;
-  decizia (model, limită pe zi, abonament) e a ta, apoi construim un pilot.
+- [ ] **Kooli Prieten** (copilul îl întreabă la microfon, Kooli răspunde cu vocea lui) — **DUPĂ ce terminăm toate lecțiile.**
+  Decis: îl construim noi (varianta B/C de mai jos, nu platforma gata făcută) și e un **abonament „Kooli Prieten”**
+  cu limită pe zi: cu cât plătește mai mult, cu atât mai multe minute pe zi vorbește cu Kooli (de ex. 3 pachete).
+  De stabilit atunci: modelul AI (Opus 5.5 sau Haiku 5.5), prețurile pachetelor, plata prin App Store / Google Play.
 
 ### Evaluare: Kooli prieten care vorbește
 Cum ar funcționa: ții apăsat pe 🎤 în bula lui Kooli, vorbești, dai drumul. Telefonul transformă vorbirea în text,

@@ -55,7 +55,7 @@ async function tts(voce, text, model, setari, { limba = 'ro', inainte, dupa } = 
     method: 'POST',
     headers: { 'content-type': 'application/json', accept: 'audio/mpeg' },
     body: JSON.stringify({
-      text,
+      text: text.replace(/\bKooli\b/g, 'Kuli'), // numele asistentului se rostește „Kuli”
       model_id: model,
       voice_settings: setari,
       ...(model === 'eleven_multilingual_v2' ? {} : { language_code: limba }),
@@ -132,7 +132,7 @@ async function genereaza(id, a) {
     const voce = voci[cine];
     const parti = limba ? bucati(text, M.STRAINE) : [{ text, strain: false }];
     const mixt = parti.some((b) => b.strain);
-    const fisier = createHash('sha1').update(`${voce}|${model}|${text}${mixt ? `|${limba}|${MODEL_STRAIN}|${JSON.stringify(parti)}` : ''}`).digest('hex').slice(0, 14) + '.mp3';
+    const fisier = createHash('sha1').update(`${voce}|${model}|${text}${mixt ? `|${limba}|${MODEL_STRAIN}|${JSON.stringify(parti)}` : ''}`).digest('hex').slice(0, 14) + (/\bKooli\b/.test(text) ? 'k' : '') + '.mp3';
     harta[`${cine}|${text}`] = fisier;
     const unde = path.join(dosar, fisier);
     if (await access(unde).then(() => true, () => false)) continue;

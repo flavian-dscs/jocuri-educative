@@ -118,7 +118,7 @@ function spune(text, cine, laInceput, gen = 'M') {
     function vorbireDispozitiv() {
       if (terminat) return;
       if (!VOCE) return void setTimeout(fin, durata);
-      const u = new SpeechSynthesisUtterance(rostit);
+      const u = new SpeechSynthesisUtterance(String(rostit).replace(/\bKooli\b/g, 'Kuli'));
       u.voice = VOCE;
       u.lang = VOCE.lang;
       Object.assign(u, VOCI[cine] || {});
