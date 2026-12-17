@@ -1820,6 +1820,7 @@ async function lumeEcran(c, altId = null) {
     salveaza: (b) => api(`/copii/${c.id}/lume`, { blocuri: b }, 'PUT'),
     laInventar: (n) => !altId && faraCuburi(n),
     faraCuburi: (n) => !altId && faraCuburi(n),
+    laAlegere: (nume) => Kooli.spuneText(nume),
   });
   deseneazaModuri();
   if (!altId) {

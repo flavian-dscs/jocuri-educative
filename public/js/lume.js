@@ -101,6 +101,32 @@ function materiale() {
   return M;
 }
 
+// ---------- iconițele din bara de jos: cubul desenat în 3D, cu textura lui (fața de sus și cele din lateral) ----------
+const iconite = {};
+function iconita(mat, id) {
+  if (iconite[id]) return iconite[id];
+  const m = mat[id];
+  const fata = (i) => (Array.isArray(m) ? m[i] : m).map?.image;
+  const sus = fata(2);
+  const lat = fata(0);
+  const cv = document.createElement('canvas');
+  cv.width = cv.height = 48;
+  const g = cv.getContext('2d');
+  g.imageSmoothingEnabled = false;
+  // fața de sus (romb), stânga și dreapta; laturile puțin mai întunecate, ca să se vadă cubul
+  const pune = (img, a, b2, c, d, e, f, umbra) => {
+    g.setTransform(a, b2, c, d, e, f);
+    if (img) g.drawImage(img, 0, 0, 16, 16);
+    else (g.fillStyle = CULORI[id]), g.fillRect(0, 0, 16, 16);
+    if (umbra) (g.fillStyle = `rgba(0,0,0,${umbra})`), g.fillRect(0, 0, 16, 16);
+  };
+  pune(lat, 20 / 16, 10 / 16, 0, 24 / 16, 4, 14, 0.18);
+  pune(lat, 20 / 16, -10 / 16, 0, 24 / 16, 24, 24, 0.34);
+  pune(sus, 20 / 16, -10 / 16, 20 / 16, 10 / 16, 4, 14, 0);
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  return (iconite[id] = cv.toDataURL());
+}
+
 // ---------- lumea ----------
 export class Lume {
   /**
@@ -359,11 +385,15 @@ export class Lume {
         e.stopPropagation();
         this.unealta = cheie;
         this.deseneazaBara();
+        // copilul află ce a ales: scris pe ecran și spus de Kooli
+        if (cheie === 'sapa') this.mesaj('⛏️ Sapă: atinge un cub ca să-l iei înapoi.');
+        else this.mesaj(`${titlu}: ai ${this.inv[cheie]} ${this.inv[cheie] === 1 ? 'cub' : 'cuburi'}`);
+        this.o.laAlegere?.(cheie === 'sapa' ? 'Sapă' : titlu);
       };
       this.bara.append(b);
     };
     btn('sapa', '<span class="ic">⛏️</span><small>Sapă</small>', 'Sapă');
-    for (const t of tipuri) btn(t, `<span class="cub" style="background:${CULORI[t]}"></span><small>${this.inv[t]}</small>`, nume[t] || '');
+    for (const t of tipuri) btn(t, `<img class="cub" src="${iconita(this.mat, t)}" alt=""><small class="n">${nume[t] || ''}</small><b class="nr">${this.inv[t]}</b>`, nume[t] || '');
     if (!tipuri.length) {
       const s = document.createElement('div');
       s.className = 'lume-gol';

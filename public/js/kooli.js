@@ -400,6 +400,17 @@ function vorbesteDispozitiv(t, lang, id) {
   });
 }
 const lumineaza = (el, da) => el?.classList.toggle('kooli-citeste', da);
+/** Kooli spune un text scurt (de ex. numele cubului ales), cu vocea lui; fără voce pe server, vocea dispozitivului. */
+export async function spuneText(t) {
+  cititor.opreste();
+  const id = citire;
+  const v = (window.Joc?.vorbit || String)(t).trim();
+  if (!v) return;
+  const f = copil && !faraServer ? await preia(`/api/familie/copii/${copil.id}/voce.mp3?v=${voceKooli()}&t=${encodeURIComponent(v)}`) : null;
+  if (id !== citire) return;
+  if (f) await reda(f, v);
+  else await vorbesteDispozitiv(v, 'ro-RO', id);
+}
 export const cititor = {
   opreste() {
     citire++;
