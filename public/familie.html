@@ -78,6 +78,15 @@
   .at-paleta { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; }
   .at-culoare { width: 38px; height: 38px; border-radius: 50%; border: 3px solid #fff; background: var(--c); box-shadow: 0 0 0 2px #e3e7ef; cursor: pointer; padding: 0; }
   .at-culoare.aleasa { box-shadow: 0 0 0 3px #1f2937; transform: scale(1.12); }
+  .at-salvez { background: var(--verde) !important; color: #fff !important; font-weight: 900; white-space: nowrap; }
+  /* ecran lat (tablă, televizor, tabletă culcată): planșa în stânga, culorile și „salvez” în dreapta, totul fără derulare */
+  @media (min-aspect-ratio: 5/4) and (min-width: 760px) {
+    .f-pagina.at-pictez { width: min(1200px, 100%); display: grid; grid-template-columns: auto minmax(300px, 440px); grid-template-rows: auto auto 1fr; column-gap: 16px; align-items: start; justify-content: center; }
+    .at-pictez > .f-bara { grid-column: 1 / -1; }
+    .at-pictez > .at-sevalet { grid-row: 2 / span 2; width: min(calc(100dvh - 120px), calc(100vw - 500px)); min-width: 320px; margin: 0; }
+    .at-pictez > .at-cutie, .at-pictez > .f-rand-btn { grid-column: 2; }
+    .at-pictez .at-cutie-sus { flex-direction: column; }
+  }
   .at-cutie-sus { display: flex; gap: 10px; align-items: center; }
   .at-cutie-sus .at-paleta { flex: 1; }
   .at-model { flex: none; width: 76px; border: 0; padding: 4px; background: #fffbeb; border-radius: 14px; box-shadow: 0 0 0 2px #fde68a; display: grid; justify-items: center; gap: 2px; cursor: pointer; font: inherit; }

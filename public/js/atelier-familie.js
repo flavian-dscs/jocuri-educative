@@ -242,10 +242,10 @@ function pictez(c, desen, mod, d) {
     h('div', { class: 'f-bara' },
       h('button', { class: 'btn-mic', title: 'Înapoi la planșe', onclick: iesi }, '←'),
       h('div', { class: 'nume' }, `${desen.icon} ${desen.nume}`),
-      h('div', { class: 'dreapta' }, U.kooli(c, 'pictez', { inBara: true }), cron.pill)),
+      h('div', { class: 'dreapta' }, U.kooli(c, 'pictez', { inBara: true }), cron.pill, h('button', { class: 'btn-mic at-salvez', title: 'Am terminat: salvez pictura', onclick: termina }, '💾 Salvez'))),
     h('div', { class: 'at-sevalet' }, P.el),
     h('div', { class: 'at-cutie' }, h('div', { class: 'at-cutie-sus' }, butonModel, paleta), curcubeu, h('div', { class: 'at-rand' }, marimi, unelte)),
-    h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: termina }, '✅ Am terminat')),
+    h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: termina }, '✅ Am terminat, salvez')),
   );
   app().firstChild.classList.add('at-pictez');
   const zi = new Date().toLocaleDateString('en-CA');
