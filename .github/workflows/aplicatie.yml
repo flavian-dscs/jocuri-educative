@@ -1,8 +1,7 @@
 # Aplicația sKOOLplay pentru telefon și tabletă (Android + iOS), construită cu Capacitor din folderul aplicatie/.
 # - Android: la fiecare rulare iese un APK de test (se instalează direct pe tabletă) și, dacă există cheile
 #   de semnare în Secrets, un pachet AAB semnat, gata de urcat în Google Play.
-# - iOS: fără chei, doar verificăm că proiectul se compilează; cu cheile App Store Connect în Secrets,
-#   aplicația se arhivează, se semnează automat și se urcă în TestFlight.
+# iOS: publicăm în TestFlight doar din platforma. Distribuirea internă este configurată în App Store Connect.
 name: Aplicația (Android + iOS)
 
 on:
@@ -10,6 +9,9 @@ on:
   push:
     branches: [platforma, 'claude/**']
     paths: ['aplicatie/**', '.github/workflows/aplicatie.yml']
+
+permissions:
+  contents: read
 
 jobs:
   android:
@@ -49,39 +51,153 @@ jobs:
           path: aplicatie/android/app/build/outputs/bundle/release/*.aab
 
   ios:
-    runs-on: macos-latest
+    if: github.ref == 'refs/heads/platforma'
+    timeout-minutes: 40
+    concurrency:
+      group: skoolplay-testflight-upload
+      cancel-in-progress: false
+    outputs:
+      version: ${{ steps.upload.outputs.version }}
+    runs-on: macos-26-intel
     defaults: { run: { working-directory: aplicatie } }
-    env:
-      ASC_KEY: ${{ secrets.APP_STORE_CONNECT_KEY_BASE64 }}
-      ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
-      ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
-      TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with: { node-version: 24 }
       - run: npm ci
       - run: npx cap sync ios
-      - name: Verificare (simulator, fără semnare)
-        if: ${{ env.ASC_KEY == '' }}
-        run: xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
-      - name: Arhivare, semnare și urcare în TestFlight
-        if: ${{ env.ASC_KEY != '' }}
+      - name: Configurează conformitatea pentru HTTPS prin iOS
         run: |
+          # Dacă se adaugă criptografie în afara sistemului, reevaluați declarația înainte de publicare.
+          plist=ios/App/App/Info.plist
+          if /usr/libexec/PlistBuddy -c 'Print :ITSAppUsesNonExemptEncryption' "$plist" >/dev/null 2>&1; then
+            test "$(/usr/libexec/PlistBuddy -c 'Print :ITSAppUsesNonExemptEncryption' "$plist")" = false
+          else
+            /usr/libexec/PlistBuddy -c 'Add :ITSAppUsesNonExemptEncryption bool false' "$plist"
+          fi
+      - id: upload
+        name: Arhivare, semnare și urcare în TestFlight
+        env:
+          ASC_KEY: ${{ secrets.APP_STORE_CONNECT_KEY_BASE64 }}
+          ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          DIST_P12: ${{ secrets.IOS_DISTRIBUTION_P12 }}
+          DIST_PASS: ${{ secrets.IOS_DISTRIBUTION_PASSWORD }}
+        run: |
+          set -euo pipefail
+          umask 077
+          KC="$RUNNER_TEMP/skool.keychain-db"
+          KPW=$(openssl rand -hex 32)
+          trap 'security delete-keychain "$KC" || true; rm -f "$RUNNER_TEMP/sign.p12" "$HOME/.appstoreconnect/AuthKey.p8"' EXIT
+          security create-keychain -p "$KPW" "$KC"
+          security unlock-keychain -p "$KPW" "$KC"
+          security list-keychains -d user -s "$KC" "$HOME/Library/Keychains/login.keychain-db"
+          echo "$DIST_P12" | base64 -D > "$RUNNER_TEMP/sign.p12"
+          security import "$RUNNER_TEMP/sign.p12" -k "$KC" -P "$DIST_PASS" -T /usr/bin/codesign -T /usr/bin/security
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KPW" "$KC" >/dev/null
+          unset DIST_P12 DIST_PASS
+          node <<'NODE'
+          const crypto=require('node:crypto'),fs=require('node:fs'),env=process.env;
+          const enc=o=>Buffer.from(JSON.stringify(o)).toString('base64url');
+          const now=Math.floor(Date.now()/1000);
+          const msg=enc({alg:'ES256',kid:env.ASC_KEY_ID,typ:'JWT'})+'.'+enc({iss:env.ASC_ISSUER_ID,iat:now-5,exp:now+600,aud:'appstoreconnect-v1'});
+          const sig=crypto.sign('sha256',Buffer.from(msg),{key:Buffer.from(env.ASC_KEY,'base64'),dsaEncoding:'ieee-p1363'}).toString('base64url');
+          fetch('https://api.appstoreconnect.apple.com/v1/profiles/LXKNS9AHSG',{headers:{Authorization:'Bearer '+msg+'.'+sig}}).then(async r=>{
+            if(!r.ok)throw Error('Profile lookup '+r.status);
+            const p=(await r.json()).data.attributes;
+            if(p.name!=='sKOOLplay TestFlight Distribution'||p.profileState!=='ACTIVE')throw Error('Profile mismatch');
+            const dir=env.HOME+'/Library/Developer/Xcode/UserData/Provisioning Profiles';
+            fs.mkdirSync(dir,{recursive:true});
+            fs.writeFileSync(dir+'/'+p.uuid+'.mobileprovision',Buffer.from(p.profileContent,'base64'));
+            console.log('Distribution profile installed');
+          });
+          NODE
           mkdir -p ~/.appstoreconnect && echo "$ASC_KEY" | base64 -d > ~/.appstoreconnect/AuthKey.p8
           AUTH="-allowProvisioningUpdates -authenticationKeyPath $HOME/.appstoreconnect/AuthKey.p8 -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID"
+          sed -i '' -e 's/ProvisioningStyle = Automatic;/ProvisioningStyle = Manual;/' -e 's/CODE_SIGN_STYLE = Automatic;/CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "Apple Distribution"; PROVISIONING_PROFILE_SPECIFIER = "sKOOLplay TestFlight Distribution";/' ios/App/App.xcodeproj/project.pbxproj
           xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' \
-            -archivePath $RUNNER_TEMP/App.xcarchive DEVELOPMENT_TEAM=$TEAM_ID CODE_SIGN_STYLE=Automatic \
-            CURRENT_PROJECT_VERSION=${{ github.run_number }} $AUTH archive
+            -archivePath $RUNNER_TEMP/App.xcarchive DEVELOPMENT_TEAM=$TEAM_ID \
+            CURRENT_PROJECT_VERSION=${{ github.run_number }} archive
+          plist="$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app/Info.plist"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$plist")" = ro.skoolvers.skoolplay
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" = "$GITHUB_RUN_NUMBER"
+          echo "version=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")" >> "$GITHUB_OUTPUT"
           cat > $RUNNER_TEMP/export.plist <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0"><dict>
             <key>method</key><string>app-store-connect</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
             <key>destination</key><string>upload</string>
             <key>teamID</key><string>$TEAM_ID</string>
-            <key>signingStyle</key><string>automatic</string>
+            <key>signingStyle</key><string>manual</string>
+            <key>signingCertificate</key><string>Apple Distribution</string>
+            <key>provisioningProfiles</key><dict><key>ro.skoolvers.skoolplay</key><string>sKOOLplay TestFlight Distribution</string></dict>
           </dict></plist>
           PLIST
           xcodebuild -exportArchive -archivePath $RUNNER_TEMP/App.xcarchive -exportOptionsPlist $RUNNER_TEMP/export.plist \
             -exportPath $RUNNER_TEMP/export $AUTH
+
+  testflight:
+    name: Verifică distribuirea către Flavian și Alin
+    needs: ios
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - name: Așteaptă procesarea și confirmă grupul intern
+        env:
+          ASC_KEY: ${{ secrets.APP_STORE_CONNECT_KEY_BASE64 }}
+          ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          VERSION: ${{ needs.ios.outputs.version }}
+        run: |
+          node <<'NODE'
+          const crypto = require('node:crypto');
+          const env = process.env;
+          const app = '6848599230';
+          const group = 'c4b817bf-8a80-425b-bf98-21d0c3356495';
+          const number = env.GITHUB_RUN_NUMBER;
+          const enc = o => Buffer.from(JSON.stringify(o)).toString('base64url');
+          async function get(path) {
+            const now = Math.floor(Date.now()/1000);
+            const msg = enc({alg:'ES256',kid:env.ASC_KEY_ID,typ:'JWT'})+'.'+enc({iss:env.ASC_ISSUER_ID,iat:now-5,exp:now+600,aud:'appstoreconnect-v1'});
+            const sig = crypto.sign('sha256',Buffer.from(msg),{key:Buffer.from(env.ASC_KEY,'base64'),dsaEncoding:'ieee-p1363'}).toString('base64url');
+            const r = await fetch('https://api.appstoreconnect.apple.com/v1/'+path,{headers:{Authorization:'Bearer '+msg+'.'+sig},signal:AbortSignal.timeout(30000)});
+            if (r.status===429 || r.status>=500) throw new Error('Temporary Apple error '+r.status);
+            if (!r.ok) throw new Error('Apple API '+r.status+' '+(await r.json()).errors[0].detail);
+            return (await r.json()).data;
+          }
+          async function verify() {
+            const builds = await get('builds?filter[app]='+app+'&filter[version]='+number+'&filter[preReleaseVersion.version]='+encodeURIComponent(env.VERSION));
+            if (!builds.length) return console.log('Apple procesează încărcarea',env.VERSION,number);
+            const b = builds[0];
+            const state = b.attributes.processingState;
+            console.log('Build',number,state);
+            if (['INVALID','FAILED'].includes(state)) throw new Error('Apple rejected build '+number);
+            if (state!=='VALID') return false;
+            const assigned = await get('betaGroups/'+group+'/builds?limit=200');
+            if (!assigned.some(x=>x.id===b.id)) return false;
+            const testers = await get('betaGroups/'+group+'/betaTesters?limit=200');
+            if (testers.length!==2) throw new Error('Verifică membrii grupului intern.');
+            const details = await get('builds/'+b.id+'/buildBetaDetail');
+            const status = details.attributes.internalBuildState;
+            console.log('Stare internă:',status);
+            if (status==='MISSING_EXPORT_COMPLIANCE') throw new Error('Verifică declarația de criptare.');
+            return ['IN_BETA_TESTING','READY_FOR_BETA_TESTING','BETA_APPROVED'].includes(status);
+          }
+          (async()=>{
+            for (let i=0;i<55;i++) {
+              try {
+                if (await verify()) return console.log('Build verificat în grupul intern sKOOLplay – Flavian și Alin.');
+              } catch(e) {
+                if (!/Temporary|fetch failed|timeout/i.test(e.message)) throw e;
+                console.log(e.message);
+              }
+              await new Promise(resolve=>setTimeout(resolve,60000));
+            }
+            throw new Error('Distribuirea nu a fost confirmată în 55 min. Verifică TestFlight înainte de o nouă încărcare.');
+          })();
+          NODE
