@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**87 din 1308 lecții din programă au lecție animată publicată (7%).**
+**95 din 1308 lecții din programă au lecție animată publicată (7%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -11,10 +11,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| Comunicare în limba română | [18/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 30/142 |
+| Comunicare în limba română | [20/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 32/142 |
 | Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
 | Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
-| Matematică și explorarea mediului | [22/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 40/156 |
+| Matematică și explorarea mediului | [28/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 46/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
@@ -49,7 +49,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Comunicare în limba română
 
-18/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+20/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
 
 **Ne cunoaștem și vorbim împreună**
 
@@ -90,8 +90,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [ ] Cartea: copertă, foaie, pagină, text, ilustrații <sub>`0-romana-cartea`</sub>
 - [x] Litere mari și mici de tipar: A a, E e, I i, O o, U u, Ă ă, Î î, Â â <sub>`0-romana-litere-tipar-vocale`</sub> → 🎬 `cp-litere-vocale`
-- [ ] Litere de tipar (I): M, N, R, C, L, S, T, P, Ș, Ț <sub>`0-romana-litere-tipar-consoane-1`</sub>
-- [ ] Litere de tipar (II): D, V, Z, B, F, G, H, J, X, K, Q, W, Y <sub>`0-romana-litere-tipar-consoane-2`</sub>
+- [x] Litere de tipar (I): M, N, R, C, L, S, T, P, Ș, Ț <sub>`0-romana-litere-tipar-consoane-1`</sub> → 🎬 `cp-litere-consoane-1`
+- [x] Litere de tipar (II): D, V, Z, B, F, G, H, J, X, K, Q, W, Y <sub>`0-romana-litere-tipar-consoane-2`</sub> → 🎬 `cp-litere-consoane-2`
 - [ ] Citim cuvinte pe etichete și numele nostru <sub>`0-romana-etichete`</sub>
 - [ ] Simboluri din jurul nostru: metrou, intrare, ieșire, spital, trecere de pietoni <sub>`0-romana-simboluri`</sub>
 
@@ -108,7 +108,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Matematică și explorarea mediului
 
-22/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+28/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
 
 **Numerele naturale de la 0 la 31**
 
@@ -126,7 +126,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Scăderea până la 10, prin numărare: semnul − <sub>`0-matematica-scaderea-0-10`</sub> → 🎬 `cp-scadere`
 - [x] Compunem și descompunem numerele până la 10 <sub>`0-matematica-descompunere-0-10`</sub> → 🎬 `cp-descompunere`
 - [x] Adunăm și scădem 1–5 unități până la 31, fără trecere peste 10 <sub>`0-matematica-adunare-scadere-0-31-fara`</sub> → 🎬 `cp-adunare-31`
-- [ ] Adunăm și scădem trecând peste 10 și peste 20, cu obiecte <sub>`0-matematica-adunare-scadere-0-31-cu`</sub>
+- [x] Adunăm și scădem trecând peste 10 și peste 20, cu obiecte <sub>`0-matematica-adunare-scadere-0-31-cu`</sub> → 🎬 `cp-peste-10-20`
 - [x] Grupuri egale: adunări repetate și numărare cu pas <sub>`0-matematica-adunari-repetate`</sub> → 🎬 `cp-pas`
 - [x] Probleme simple de adunare și scădere, cu obiecte <sub>`0-matematica-probleme-1-5`</sub> → 🎬 `cp-probleme`
 
@@ -144,15 +144,15 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Zilele săptămânii <sub>`0-matematica-zilele-saptamanii`</sub> → 🎬 `cp-saptamana`
 - [x] Lunile anului <sub>`0-matematica-lunile-anului`</sub> → 🎬 `cp-lunile`
 - [x] Cele patru anotimpuri: denumire și ordine <sub>`0-matematica-anotimpurile`</sub> → 🎬 `cp-anotimpuri`
-- [ ] Banii noștri: bancnotele de 1 leu, 5 lei și 10 lei <sub>`0-matematica-bancnotele-1-5-10-lei`</sub>
-- [ ] La magazin: schimburi echivalente până la 31 de lei <sub>`0-matematica-la-magazin-0-31`</sub>
+- [x] Banii noștri: bancnotele de 1 leu, 5 lei și 10 lei <sub>`0-matematica-bancnotele-1-5-10-lei`</sub> → 🎬 `cp-bani`
+- [x] La magazin: schimburi echivalente până la 31 de lei <sub>`0-matematica-la-magazin-0-31`</sub> → 🎬 `cp-magazin`
 
 **Date, regularități și logică**
 
-- [ ] Grupăm obiectele după formă, culoare, mărime <sub>`0-matematica-sortare-un-criteriu`</sub>
+- [x] Grupăm obiectele după formă, culoare, mărime <sub>`0-matematica-sortare-un-criteriu`</sub> → 🎬 `cp-sortare`
 - [ ] Calendarul vremii: adunăm date despre vreme <sub>`0-matematica-calendarul-vremii`</sub>
-- [ ] Ce urmează? Modele care se repetă și intrusul <sub>`0-matematica-modele-repetitive`</sub>
-- [ ] Jocuri cu „și” și „nu” <sub>`0-matematica-si-nu`</sub>
+- [x] Ce urmează? Modele care se repetă și intrusul <sub>`0-matematica-modele-repetitive`</sub> → 🎬 `cp-modele`
+- [x] Jocuri cu „și” și „nu” <sub>`0-matematica-si-nu`</sub> → 🎬 `cp-si-nu`
 
 **Corpul omenesc**
 

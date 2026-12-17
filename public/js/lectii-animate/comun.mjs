@@ -92,5 +92,8 @@ export function coloanaCuv(items, y = 200, alt = {}, dy = 60, x = 312) {
 }
 // Aceeași listă, cu unele obiecte schimbate (de exemplu luminate sau mutate).
 export const cu = (lista, chei, props) => lista.map((o) => ([].concat(chei).includes(o.k) ? { ...o, ...props } : o));
+// O bancnotă (1 leu verde, 5 lei mov, 10 lei roșie), desenată ca un cartonaș colorat.
+const CULOARE_BANCNOTA = { 1: '#bbf7d0', 5: '#ddd6fe', 10: '#fecdd3' };
+export const nota = (k, v, x, y, m = 26) => ({ k, w: `${v} ${v === 1 ? 'LEU' : 'LEI'}`, box: true, bg: CULOARE_BANCNOTA[v], m, x, y });
 // Finalul obișnuit al unei lecții.
 export const FINAL = { c: 'B', poza: 'bucuros', t: 'Bravo, {nume}! Acum hai la câteva exerciții, iar la final te așteaptă un joc!' };
