@@ -60,6 +60,40 @@ export function textAfisat(t, copil) {
 export const pronunta = (t) =>
   String(t).replace(/\s*\+\s*/g, ' plus ').replace(/\s*=\s*/g, ' egal ').replace(/\b112\b/g, 'unu-unu-doi').replace(/\s+/g, ' ').trim();
 
+// Variantele de răspuns le citește și profesorul (pentru cei mici, care nu citesc încă), una câte una.
+// Numerele le scriem în cuvinte („Doi.”): o cifră singură, vocea o citea greșit („Dub”, „Foarte”).
+const UNITATI = ['zero', 'unu', 'doi', 'trei', 'patru', 'cinci', 'șase', 'șapte', 'opt', 'nouă'];
+const SPRE = ['zece', 'unsprezece', 'doisprezece', 'treisprezece', 'paisprezece', 'cincisprezece', 'șaisprezece', 'șaptesprezece', 'optsprezece', 'nouăsprezece'];
+const ZECI = ['', '', 'douăzeci', 'treizeci', 'patruzeci', 'cincizeci', 'șaizeci', 'șaptezeci', 'optzeci', 'nouăzeci'];
+export function inCuvinte(n, fem = false) {
+  if (n < 10) return fem && n === 2 ? 'două' : fem && n === 1 ? 'o' : UNITATI[n];
+  if (n < 20) return fem && n === 12 ? 'douăsprezece' : SPRE[n - 10];
+  if (n < 100) return ZECI[Math.floor(n / 10)] + (n % 10 ? ` și ${fem && n % 10 === 2 ? 'două' : fem && n % 10 === 1 ? 'una' : UNITATI[n % 10]}` : '');
+  if (n < 1000) {
+    const s = Math.floor(n / 100);
+    return (s === 1 ? 'o sută' : `${inCuvinte(s, true)} sute`) + (n % 100 ? ` ${inCuvinte(n % 100, fem)}` : '');
+  }
+  const m = Math.floor(n / 1000), d = m % 100;
+  return (m === 1 ? 'o mie' : `${inCuvinte(m, true)} ${m >= 20 && (d === 0 || d >= 20) ? 'de ' : ''}mii`) + (n % 1000 ? ` ${inCuvinte(n % 1000, fem)}` : '');
+}
+const numarCuvinte = (x) => {
+  const [i, z] = x.split(',');
+  const n = Number(i);
+  if (!(n <= 999999)) return x;
+  return inCuvinte(n) + (z ? ` virgulă ${z.length > 2 ? [...z].map((c) => UNITATI[c]).join(' ') : inCuvinte(Number(z))}` : '');
+};
+const FARA_EMOJI = /\p{Extended_Pictographic}|\uFE0F|\u200D/gu;
+/** Cum se spune o variantă de răspuns („5” → „Cinci.”, „masă” → „masă.”); '' dacă nu are ce citi (doar emoji). */
+export function variantaRostita(v) {
+  let t = pronunta(String(v).replace(FARA_EMOJI, ' ')).replace(/\s*([<>])\s*/g, (_, x) => (x === '<' ? ' mai mic decât ' : ' mai mare decât ')).replace(/\s+/g, ' ').trim();
+  if (!/[\p{L}\p{N}]/u.test(t)) return '';
+  if (/\d/.test(t) && /^(?:[\d,.\s?-]|plus|minus|ori|egal|mai|mic|mare|decât)*$/iu.test(t)) {
+    t = t.replace(/(\d)\.(?=\d{3}\b)/g, '$1').replace(/(\d)\s*-\s*(?=\d)/g, '$1 minus ').replace(/\d+(?:,\d+)?/g, numarCuvinte).replace(/\s+/g, ' ').trim();
+    t = t[0].toUpperCase() + t.slice(1);
+  }
+  return /[.!?]$/.test(t) ? t : `${t}.`;
+}
+
 // Toate replicile care se aud, o singură dată fiecare: { cine, text }.
 // cine: B = profesorul (mascota), CM = copilul (băiat), CF = copilul (fată).
 export function replici(M) {
@@ -68,12 +102,16 @@ export function replici(M) {
   for (const pas of M.PASI) {
     if (pas.q) {
       adauga('B', pas.q.rostit || pas.q.text);
+      for (const v of pas.q.var) if (variantaRostita(v)) adauga('B', variantaRostita(v));
       adauga('B', pas.q.bine);
       adauga('B', pas.q.rau);
     } else if (pas.c === 'C') for (const g of ['M', 'F']) adauga('C' + g, rostire(pas.t, g));
     else for (const g of ['M', 'F', 'P']) adauga('B', rostire(pas.t, g)); // P: profesorul vorbește clasei
   }
-  for (const e of M.exercitii?.() || []) adauga('B', e.rostit || e.q);
+  for (const e of M.exercitii?.() || []) {
+    adauga('B', e.rostit || e.q);
+    for (const v of e.var) if (variantaRostita(v)) adauga('B', variantaRostita(v));
+  }
   return [...r.values()];
 }
 

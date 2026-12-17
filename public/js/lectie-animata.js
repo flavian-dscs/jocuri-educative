@@ -9,7 +9,7 @@
 import { avatarSVG } from './avatar.js';
 import { voci, voceBuna } from './voce.js';
 import { sunet, confetti } from './sunete.js';
-import { rostire, pronunta, textAfisat } from './lectii-animate/comun.mjs';
+import { rostire, pronunta, textAfisat, variantaRostita } from './lectii-animate/comun.mjs';
 import { LISTA } from './lectii-animate/index.mjs';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
 import { numeMaterie } from './materii-nume.js';
@@ -62,6 +62,23 @@ const $ = (tag, props = {}, ...copii) => {
   return e;
 };
 const somn = (ms) => new Promise((r) => setTimeout(r, ms));
+// Profesorul citește și variantele de răspuns, una câte una; varianta citită se luminează în galben
+// (pentru cei mici, care nu știu încă să citească). `viu()`: nu s-a răspuns, nu s-a trecut mai departe.
+let citireVariante = 0;
+async function citesteVariante(butoane, valori, viu) {
+  const id = ++citireVariante;
+  const inca = () => id === citireVariante && viu();
+  for (let i = 0; i < butoane.length && inca(); i++) {
+    const t = variantaRostita(valori[i]);
+    if (!t) continue;
+    if (i) await somn(180);
+    if (!inca()) break;
+    butoane[i].classList.add('citeste');
+    await spune(t, 'B');
+    butoane[i].classList.remove('citeste');
+  }
+  butoane.forEach((b) => b.classList.remove('citeste'));
+}
 
 // ---------- personajele ----------
 
@@ -397,14 +414,18 @@ export async function porneste() {
     balon.C.classList.remove('vizibil');
     pers.classList.add('gandeste');
     const ales = await new Promise((alege) => {
-      const butoane = variante.map((v) => $('button', { onclick: (e) => alege({ v, b: e.currentTarget }) }, String(v)));
+      let raspuns = false;
+      const butoane = variante.map((v) => $('button', { onclick: (e) => ((raspuns = true), citireVariante++, alege({ v, b: e.currentTarget })) }, String(v)));
+      const viu = () => !raspuns && tok === rulare && intrebare.contains(butoane[0]);
+      const citesteTot = () => spune(pas.q.rostit || tq, 'B').then(() => viu() && citesteVariante(butoane, variante, viu));
       // în Modul Predare: clasa răspunde cu voce tare, iar învățătorul poate arăta direct răspunsul
       aratRaspunsul = () => alege({ v: corect, b: butoane[variante.indexOf(corect)], aratat: true });
-      const repeta = $('button', { class: 'btn-alb asculta', title: 'Ascultă întrebarea din nou', onclick: () => (tacere(), spune(pas.q.rostit || tq, 'B')) }, '🔊 Ascultă din nou');
+      const repeta = $('button', { class: 'btn-alb asculta', title: 'Ascultă întrebarea din nou', onclick: () => (tacere(), citireVariante++, citesteTot()) }, '🔊 Ascultă din nou');
       intrebare.replaceChildren(...[$('h2', {}, tq), pas.q.sunet ? butonAsculta(pas.q.sunet) : PREDARE ? null : repeta, $('div', { class: `var ${variante.some((v) => String(v).length > 4) ? 'lung' : ''}` }, butoane),
         PREDARE ? $('button', { class: 'arata-raspuns', title: 'Arată răspunsul (R)', onclick: () => aratRaspunsul() }, '👁 Arată răspunsul') : null].filter(Boolean));
       intrebare.classList.add('vizibil');
-      spune(pas.q.rostit || tq, 'B').then(() => pas.q.sunet && tok === rulare && intrebare.contains(butoane[0]) && canta(pas.q.sunet));
+      if (pas.q.sunet) spune(pas.q.rostit || tq, 'B').then(() => viu() && canta(pas.q.sunet)).then(() => viu() && citesteVariante(butoane, variante, viu));
+      else citesteTot();
       const veghe = setInterval(() => tok !== rulare && (clearInterval(veghe), alege(null)), 200);
     });
     aratRaspunsul = null;
@@ -574,6 +595,7 @@ export async function porneste() {
     const card = $('div', { class: 'card' });
     const ecran = $('div', { class: 'ecran' }, card);
     scena.append(ecran);
+    let citesteEx = () => {};
     const urmatorul = () => {
       if (k >= lista.length) return ecran.remove(), final();
       const ex = lista[k];
@@ -584,11 +606,12 @@ export async function porneste() {
         PREDARE ? $('div', { class: 'sub' }, 'Chemați câte un copil la tablă.') : null,
         $('div', { class: 'ex-progres' }, lista.map((_, j) => $('i', { class: rezultate[j] == null ? '' : rezultate[j] ? 'bine' : 'rau' }))),
         $('div', { class: `ex-q ${String(ex.q).length > 14 ? 'lung' : ''}` }, ex.q),
-        ex.sunet ? butonAsculta(ex.sunet) : $('button', { class: 'btn-alb asculta', title: 'Ascultă întrebarea din nou', onclick: () => (tacere(), spune(ex.rostit || ex.q, 'B')) }, '🔊 Ascultă din nou'),
+        ex.sunet ? butonAsculta(ex.sunet) : $('button', { class: 'btn-alb asculta', title: 'Ascultă întrebarea din nou', onclick: () => (tacere(), citireVariante++, citesteEx()) }, '🔊 Ascultă din nou'),
         $('div', { class: 'intrebare vizibil', style: { position: 'static', transform: 'none', boxShadow: 'none', minWidth: 0 } }, $('div', { class: `var ${variante.some((v) => String(v).length > 4) ? 'lung' : ''}` }, variante.map((v) => $('button', { onclick: (e) => {
           const ok = v === ex.corect;
           if (card.dataset.gata) return;
           card.dataset.gata = '1';
+          citireVariante++;
           if (ex.sunet) tacere();
           e.currentTarget.classList.add(ok ? 'bine' : 'rau');
           if (!ok) [...card.querySelectorAll('.var button')].find((x) => x.textContent === String(ex.corect))?.classList.add('bine');
@@ -601,7 +624,11 @@ export async function porneste() {
         ex.ajutor ? $('button', { class: 'btn-alb', style: { marginTop: '16px' }, onclick: () => (ajutor.style.display = 'block') }, '💡 Ajutor') : null,
         ajutor].filter(Boolean));
       const acum = k;
-      spune(ex.rostit || ex.q, 'B').then(() => ex.sunet && acum === k && !card.dataset.gata && canta(ex.sunet));
+      const viuEx = () => acum === k && !card.dataset.gata && card.isConnected;
+      const butEx = () => [...card.querySelectorAll('.var button')];
+      citesteEx = () => spune(ex.rostit || ex.q, 'B').then(() => viuEx() && citesteVariante(butEx(), variante, viuEx));
+      if (ex.sunet) spune(ex.rostit || ex.q, 'B').then(() => viuEx() && canta(ex.sunet)).then(() => viuEx() && citesteVariante(butEx(), variante, viuEx));
+      else citesteEx();
     };
     urmatorul();
   }

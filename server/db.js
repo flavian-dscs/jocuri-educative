@@ -492,6 +492,20 @@ CREATE TABLE IF NOT EXISTS dueluri_live (
 );
 CREATE INDEX IF NOT EXISTS idx_dueluri_live_a ON dueluri_live(a, stare);
 CREATE INDEX IF NOT EXISTS idx_dueluri_live_b ON dueluri_live(b, stare);
+-- „De-a meseriile”: cele mai multe stele pe meserie și turele cu bănuți de azi
+CREATE TABLE IF NOT EXISTS meserii (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  meserie    TEXT NOT NULL,
+  stele      INTEGER NOT NULL DEFAULT 0,
+  ture       INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (student_id, meserie)
+);
+CREATE TABLE IF NOT EXISTS meserii_zi (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  zi         TEXT NOT NULL,
+  n          INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (student_id, zi)
+);
 CREATE TABLE IF NOT EXISTS insigne (
   id         INTEGER PRIMARY KEY,
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,

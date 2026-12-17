@@ -50,6 +50,34 @@
   .f-joc small { font-size: .78rem; opacity: .9; }
   .f-joc.lume { background: linear-gradient(135deg, #3fa34d, #2b7a78); }
   .f-joc.traseu { background: linear-gradient(135deg, #f97316, #dc2626); }
+  .f-joc.meserii { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
+  .f-meserii { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .f-meserie { border: 3px solid #e3e7ef; background: #fff; border-radius: 20px; padding: 10px 8px 12px; display: grid; justify-items: center; gap: 3px; font: inherit; cursor: pointer; box-shadow: 0 4px 0 #e3e7ef; }
+  .f-meserie:hover { border-color: #1f5fd1; transform: translateY(-2px); }
+  .f-meserie.castigata { border-color: #f5b82e; box-shadow: 0 4px 0 #f5b82e; }
+  .f-meserie .av { position: relative; }
+  .f-meserie .av .ic { position: absolute; right: -10px; bottom: 0; font-size: 1.6rem; }
+  .f-meserie small { color: #59627a; }
+  .f-meserie .stele { letter-spacing: .1em; }
+  .f-meserie-scena { position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 18px; min-height: 130px; border-radius: 18px; background: linear-gradient(#e0f2fe, #f0fdf4); padding: 8px; overflow: hidden; }
+  .f-meserie-scena.pompier { background: linear-gradient(#fee2e2, #fff7ed); }
+  .f-meserie-scena.politist, .f-meserie-scena.sofer { background: linear-gradient(#e0e7ff, #f1f5f9); }
+  .f-meserie-scena.pilot { background: linear-gradient(#bae6fd, #f0f9ff); }
+  .f-meserie-scena.doctor { background: linear-gradient(#ecfeff, #fff); }
+  .f-meserie-scena .fundal { position: absolute; right: 10px; top: 6px; font-size: 2.6rem; opacity: .35; }
+  .f-meserie-obiect { font-size: 3rem; line-height: 1.1; max-width: 60%; text-align: center; word-break: break-word; align-self: center; }
+  .f-meserie-eu { transition: transform .3s; }
+  .f-meserie-eu.bucuros { animation: f-sare .5s 2; }
+  .f-meserie-eu.trist { transform: rotate(-6deg); }
+  .f-meserie-eu.mare { display: flex; justify-content: center; }
+  @keyframes f-sare { 50% { transform: translateY(-14px); } }
+  .f-meserie-progres { display: flex; justify-content: center; gap: 6px; margin: 10px 0 4px; }
+  .f-meserie-progres i { width: 28px; height: 8px; border-radius: 99px; background: #e2e8f0; }
+  .f-meserie-progres i.facut { background: #1fa463; }
+  .f-meserie-progres i.acum { background: #4f8df0; }
+  .f-stele-mari { font-size: 2.4rem; letter-spacing: .15em; }
+  .f-confetti { position: fixed; top: -40px; font-size: 1.8rem; z-index: 9999; pointer-events: none; animation: f-cade 2.4s ease-in forwards; }
+  @keyframes f-cade { to { transform: translateY(110vh) rotate(360deg); } }
   .f-joc.garderoba { background: linear-gradient(135deg, #8b5cf6, #db2777); }
   .f-joc.atelier { background: linear-gradient(135deg, #f59e0b, #ec4899); grid-column: 1 / -1; }
   /* Atelierul de pictură */

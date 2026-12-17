@@ -744,6 +744,18 @@ router.get('/copii/:id/traseu/:tura/intrebare', (req, res) => res.json(Tr.intreb
 router.post('/copii/:id/traseu/:tura/raspuns', (req, res) => res.json(Tr.raspunde(copilul(req), req.params.tura, req.body?.ales)));
 router.post('/copii/:id/traseu/:tura/gata', (req, res) => res.json(Tr.gata(copilul(req), req.params.tura)));
 
+// ---------- De-a meseriile (doctor, pompier, mecanic…): ture de 5 sarcini, uniforma la prima tură perfectă ----------
+const Me = require('../meserii');
+router.get('/copii/:id/meserii', (req, res) => {
+  const s = copilul(req);
+  res.json({ ...Me.pentruCopil(s), ramas: F.ramas(s.id) });
+});
+router.post('/copii/:id/meserii/start', (req, res) => res.status(201).json(Me.start(copilul(req), req.body?.meserie)));
+router.post('/copii/:id/meserii/raspuns', (req, res) => {
+  const ales = Number(req.body?.ales);
+  res.json(Me.raspunde(copilul(req), String(req.body?.tura || ''), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
+});
+
 // ---------- Animăluțele mele ----------
 const An = require('../animale');
 router.get('/copii/:id/animale', (req, res) => {
