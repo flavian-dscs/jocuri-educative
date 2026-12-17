@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**194 din 1308 lecții din programă au lecție animată publicată (15%).**
+**202 din 1308 lecții din programă au lecție animată publicată (15%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -20,7 +20,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [2/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 2/36 |
 | Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [0/8](#clasa-i-dezvoltare-personala) | [1/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 17/32 |
-| Comunicare în limba modernă 1 | [0/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [2/8](#clasa-i-comunicare-in-limba-moderna-1) | [1/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 3/24 |
+| Comunicare în limba modernă 1 | [8/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [2/8](#clasa-i-comunicare-in-limba-moderna-1) | [1/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 11/24 |
 | Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
 | Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [0/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 17/64 |
 | Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [0/16](#clasa-i-muzica-si-miscare) | [1/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 17/69 |
@@ -227,24 +227,24 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Comunicare în limba modernă 1
 
-0/8 gata · 0 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
+8/8 gata · 0 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
 
 **Salut, mă prezint**
 
-- [ ] Salutul: Bună! Pa! Ce mai faci? <sub>`0-limba-moderna-salutul`</sub>
-- [ ] Mă prezint: numele, vârsta, fată sau băiat <sub>`0-limba-moderna-ma-prezint`</sub>
+- [x] Salutul: Bună! Pa! Ce mai faci? <sub>`0-limba-moderna-salutul`</sub> → 🎬 `cp-engleza-salutul`
+- [x] Mă prezint: numele, vârsta, fată sau băiat <sub>`0-limba-moderna-ma-prezint`</sub> → 🎬 `cp-engleza-ma-prezint`
 
 **Universul imediat**
 
-- [ ] Comenzi simple: Vino! Ridică-te! Stai jos! Atinge-ți nasul! <sub>`0-limba-moderna-comenzi-simple`</sub>
-- [ ] Corpul meu: câteva părți ale corpului <sub>`0-limba-moderna-corpul`</sub>
-- [ ] Ce este aceasta? Obiectele din clasă <sub>`0-limba-moderna-ce-este-aceasta`</sub>
-- [ ] Jucăriile mele și personajele din desene animate <sub>`0-limba-moderna-jucarii-personaje`</sub>
-- [ ] Numărăm de la 1 la 10 <sub>`0-limba-moderna-numaram-1-10`</sub>
+- [x] Comenzi simple: Vino! Ridică-te! Stai jos! Atinge-ți nasul! <sub>`0-limba-moderna-comenzi-simple`</sub> → 🎬 `cp-engleza-comenzi`
+- [x] Corpul meu: câteva părți ale corpului <sub>`0-limba-moderna-corpul`</sub> → 🎬 `cp-engleza-corpul`
+- [x] Ce este aceasta? Obiectele din clasă <sub>`0-limba-moderna-ce-este-aceasta`</sub> → 🎬 `cp-engleza-clasa`
+- [x] Jucăriile mele și personajele din desene animate <sub>`0-limba-moderna-jucarii-personaje`</sub> → 🎬 `cp-engleza-jucarii`
+- [x] Numărăm de la 1 la 10 <sub>`0-limba-moderna-numaram-1-10`</sub> → 🎬 `cp-engleza-numere`
 
 **Cântece și rime**
 
-- [ ] Cântece, rime și mesaje trăsnite <sub>`0-limba-moderna-cantece-rime`</sub>
+- [x] Cântece, rime și mesaje trăsnite <sub>`0-limba-moderna-cantece-rime`</sub> → 🎬 `cp-engleza-cantece`
 
 ### Clasa pregătitoare · Arte vizuale și abilități practice
 
@@ -2899,6 +2899,14 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cp-arte-papusi`
 - `cp-arte-pata-culoare`
 - `cp-arte-plastilina`
+- `cp-engleza-cantece`
+- `cp-engleza-clasa`
+- `cp-engleza-comenzi`
+- `cp-engleza-corpul`
+- `cp-engleza-jucarii`
+- `cp-engleza-ma-prezint`
+- `cp-engleza-numere`
+- `cp-engleza-salutul`
 - `cp-muzica-acompaniament`
 - `cp-muzica-cantec-miscari`
 - `cp-muzica-colinde`

@@ -5254,14 +5254,18 @@
       {
        "id": "0-limba-moderna-salutul",
        "titlu": "Salutul: Bună! Pa! Ce mai faci?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-engleza-salutul"
+       ]
       },
       {
        "id": "0-limba-moderna-ma-prezint",
        "titlu": "Mă prezint: numele, vârsta, fată sau băiat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-engleza-ma-prezint"
+       ]
       }
      ]
     },
@@ -5272,32 +5276,42 @@
       {
        "id": "0-limba-moderna-comenzi-simple",
        "titlu": "Comenzi simple: Vino! Ridică-te! Stai jos! Atinge-ți nasul!",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-engleza-comenzi"
+       ]
       },
       {
        "id": "0-limba-moderna-corpul",
        "titlu": "Corpul meu: câteva părți ale corpului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-engleza-corpul"
+       ]
       },
       {
        "id": "0-limba-moderna-ce-este-aceasta",
        "titlu": "Ce este aceasta? Obiectele din clasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-engleza-clasa"
+       ]
       },
       {
        "id": "0-limba-moderna-jucarii-personaje",
        "titlu": "Jucăriile mele și personajele din desene animate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-engleza-jucarii"
+       ]
       },
       {
        "id": "0-limba-moderna-numaram-1-10",
        "titlu": "Numărăm de la 1 la 10",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-engleza-numere"
+       ]
       }
      ]
     },
@@ -5308,14 +5322,16 @@
       {
        "id": "0-limba-moderna-cantece-rime",
        "titlu": "Cântece, rime și mesaje trăsnite",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-engleza-cantece"
+       ]
       }
      ]
     }
    ],
    "total": 8,
-   "gata": 0,
+   "gata": 8,
    "lucru": 0
   },
   {
