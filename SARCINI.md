@@ -8,6 +8,45 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   (`PERIOADA_DE_TEST = true` în `server/familie.js`). La lansare: `PERIOADA_DE_TEST = false`, apoi PR în `platforma`.
   Merge și fără cod, din Render: variabila `LIMITA_ZILNICA=da` o pornește imediat.
 
+## Kooli (asistentul)
+
+- [x] **Kooli citește singur fiecare întrebare** copiilor care nu citesc (lecții, Mina, traseu, animăluțe, concurs, magazin);
+  🔊 doar o repetă. Varianta citită se luminează cu galben.
+- [x] **Kooli se plimbă pe ecran**: ții apăsat pe el, îl muți oriunde; rămâne acolo, iar bula lui apare lângă el.
+- [ ] **Voce de adolescent** (fată și băiat: tânără, energică, entuziastă). Mostre trimise: băieți Dede / Bogdan / Andrei,
+  fete Mikidutza / Ailra / Madie. După alegere: schimbăm id-urile în `server/kooli-voci.json` și rulăm
+  `scripts/voci-kooli.mjs --tot`. Opțional: Voice Design (o voce creată special, „băiat/fată de 14 ani”) cere
+  permisiunea `voice_generation` pe cheia ElevenLabs.
+- [ ] **Cheia ElevenLabs pe Render** (`ELEVENLABS_API_KEY` în Environment). Fără ea, întrebările sunt citite cu vocea
+  dispozitivului, iar pe televizoare / telefoane fără voce românească nu se aude nimic.
+- [ ] **Kooli prieten care vorbește** (copilul îl întreabă la microfon, Kooli răspunde cu vocea lui). Evaluarea e mai jos;
+  decizia (model, limită pe zi, abonament) e a ta, apoi construim un pilot.
+
+### Evaluare: Kooli prieten care vorbește
+Cum ar funcționa: ții apăsat pe 🎤 în bula lui Kooli, vorbești, dai drumul. Telefonul transformă vorbirea în text,
+serverul trimite textul la un model AI cu „personalitatea” lui Kooli (prietenos, scurt, doar subiecte potrivite vârstei),
+iar răspunsul e rostit cu vocea lui Kooli. Răspunsul vine în aproximativ 1–2 secunde.
+
+Costuri estimate pe minut de conversație (1 $ ≈ 4,5 lei):
+| Varianta | Ce plătim | $/minut | lei/minut |
+|---|---|---:|---:|
+| A. Platforma gata făcută ElevenLabs Agents | 0,08 $/min + modelul AI | ~0,09–0,11 | ~0,40–0,50 |
+| B. Construim noi: recunoaștere vocală + Claude Opus 5.5 + vocea Kooli | ~0,004 + ~0,03 + ~0,025 | ~0,06 | ~0,27 |
+| C. Ca B, dar cu modelul mic Claude Haiku 5.5 | ~0,004 + ~0,001 + ~0,025 | ~0,03 | ~0,14 |
+
+Recunoașterea vocii poate fi și cea a telefonului (gratuită, merge în română pe Android și iOS).
+Pe copil, pe lună: la 10 minute pe zi (300 min) → A ≈ 120–150 lei, B ≈ 80 lei, C ≈ 40 lei. Folosirea reală e de obicei
+mult sub limită (la 3 min/zi: B ≈ 25 lei, C ≈ 12 lei).
+Idee de abonament: „Kooli Prieten”, cu o limită pe zi (de ex. 10 minute) și o probă gratuită de câteva întrebări pe zi.
+În aplicațiile din App Store / Google Play abonamentul se plătește prin magazin (ei rețin 15–30%).
+
+Ce mai presupune:
+- **Siguranță**: Kooli vorbește doar despre lucruri potrivite copiilor; întrebările nepotrivite le întoarce politicos la părinți;
+  nu cere date personale; filtru pe răspunsuri; spune clar că e un personaj AI.
+- **Părinți și GDPR**: acordul părintelui înainte de prima folosire; înregistrările vocii NU se păstrează (doar textul,
+  opțional, ca părintele să vadă ce a întrebat copilul); un buton de oprire în contul părintelui.
+- **Lucru**: pilotul (microfon, server, personalitate, limite, acord părinte) ≈ 1–2 săptămâni; plata prin magazine, separat.
+
 ## Personaje
 
 - [ ] **Clepsi (Istorie) devine băiat.** Vocea lui Clepsi este de bărbat (Leon Ciobanu), iar vocea ne place și rămâne.
@@ -34,3 +73,14 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 - [ ] **„Orășelul sKOOLplay”**: o piață 3D cu porți spre jocuri (și spre clădirile meseriilor: spital, remiză, atelier,
   magazin, școală, aeroport, autogară); prietenii apar ca „umbre”. Apoi, mai târziu, joc împreună în direct.
   Siguranță: fără chat liber (doar replici gata făcute), doar prieteni aprobați de părinți.
+
+## Lecții (prioritatea: obligatoriile, de la pregătitoare în sus; opționalele abia după)
+
+- [ ] Pregătitoare, ce lipsește: Dezvoltare personală 0/16, Arte vizuale 0/16, Muzică și mișcare 0/16,
+  Educație fizică 0/15, Limba modernă 0/8 (stadiul exact: `curriculum/STADIU.md`).
+- [ ] Apoi clasa I (română 7/54, matematică 10/52, restul), apoi a II-a, a III-a, a IV-a.
+
+## Aplicația de pe telefon / tabletă
+
+- [ ] Butonul „Înapoi” de pe Android: să închidă fereastra deschisă, nu toată aplicația.
+- [ ] Build-ul iOS automat (CI) și cheile pentru App Store / Google Play puse doar în GitHub Secrets.
