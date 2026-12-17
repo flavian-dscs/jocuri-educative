@@ -473,6 +473,39 @@ CREATE TABLE IF NOT EXISTS dueluri (
 );
 CREATE INDEX IF NOT EXISTS idx_dueluri_a ON dueluri(a, stare);
 CREATE INDEX IF NOT EXISTS idx_dueluri_b ON dueluri(b, stare);
+-- duelul LIVE: amândoi joacă deodată, după ce prietenul acceptă invitația (deschis_la: ms, ceasul serverului)
+CREATE TABLE IF NOT EXISTS dueluri_live (
+  id          INTEGER PRIMARY KEY,
+  a           INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  b           INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  clasa       INTEGER NOT NULL,
+  materie     TEXT NOT NULL,
+  intrebari   TEXT NOT NULL,
+  stare       TEXT NOT NULL DEFAULT 'invitat' CHECK (stare IN ('invitat','joc','gata','refuzat','anulat','expirat')),
+  i           INTEGER NOT NULL DEFAULT 0,
+  deschis_la  INTEGER,
+  rasp_a      TEXT, scor_a INTEGER, timp_a INTEGER,
+  rasp_b      TEXT, scor_b INTEGER, timp_b INTEGER,
+  castigator  INTEGER,
+  terminat_la INTEGER,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_dueluri_live_a ON dueluri_live(a, stare);
+CREATE INDEX IF NOT EXISTS idx_dueluri_live_b ON dueluri_live(b, stare);
+-- „De-a meseriile”: cele mai multe stele pe meserie și turele cu bănuți de azi
+CREATE TABLE IF NOT EXISTS meserii (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  meserie    TEXT NOT NULL,
+  stele      INTEGER NOT NULL DEFAULT 0,
+  ture       INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (student_id, meserie)
+);
+CREATE TABLE IF NOT EXISTS meserii_zi (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  zi         TEXT NOT NULL,
+  n          INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (student_id, zi)
+);
 CREATE TABLE IF NOT EXISTS insigne (
   id         INTEGER PRIMARY KEY,
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
@@ -712,6 +745,8 @@ function open(file = DB_FILE) {
   // Jocurile favorite ale fiecărui profesor (listă JSON de id-uri), ca să le găsească repede pe tabla interactivă.
   if (!coloane('users').includes('jocuri_favorite')) db.exec("ALTER TABLE users ADD COLUMN jocuri_favorite TEXT NOT NULL DEFAULT '[]'");
   if (!coloane('kooli_copil').includes('voce')) db.exec('ALTER TABLE kooli_copil ADD COLUMN voce TEXT');
+  // clipurile lui Kooli de dinainte de „v2” (cifrele citite greșit): se generează din nou, la cerere
+  db.exec("DELETE FROM voce_text WHERE text NOT LIKE 'v2|%'");
   if (!coloane('students').includes('chat_oprit')) db.exec('ALTER TABLE students ADD COLUMN chat_oprit INTEGER NOT NULL DEFAULT 0');
   if (!coloane('prietenii').includes('chat_blocat')) db.exec('ALTER TABLE prietenii ADD COLUMN chat_blocat INTEGER NOT NULL DEFAULT 0');
   if (!coloane('students').includes('liga')) db.exec('ALTER TABLE students ADD COLUMN liga INTEGER NOT NULL DEFAULT 0');

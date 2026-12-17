@@ -58,7 +58,7 @@ async function tts(voce, text, model, setari, { limba = 'ro', inainte, dupa } = 
       text: text.replace(/\bKooli\b/g, 'Kuli'), // numele asistentului se rostește „Kuli”
       model_id: model,
       voice_settings: setari,
-      ...(model === 'eleven_multilingual_v2' ? {} : { language_code: limba }),
+      ...(model === 'eleven_multilingual_v2' ? (/\d/.test(text) ? { apply_text_normalization: 'on' } : {}) : { language_code: limba }),
       ...(inainte ? { previous_text: inainte } : {}),
       ...(dupa ? { next_text: dupa } : {}),
     }),
@@ -116,6 +116,41 @@ async function ttsMixt(voce, parti, model, setari, limba) {
   }
 }
 
+// Variantele de răspuns sunt replici foarte scurte („Doi.”, „masă.”), pe care vocea le mai încurcă: le ascultăm
+// o dată cu transcrierea ElevenLabs și le refacem (de cel mult 3 ori) dacă nu se aude ce trebuie.
+const simplu = (x) => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '');
+function distanta(a, b) {
+  const d = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    let prev = d[0];
+    d[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const t = d[j];
+      d[j] = Math.min(d[j] + 1, d[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = t;
+    }
+  }
+  return d[b.length];
+}
+async function seAude(audio, text, C) {
+  try {
+    const fd = new FormData();
+    fd.append('model_id', 'scribe_v1');
+    fd.append('language_code', 'ro');
+    fd.append('file', new Blob([audio], { type: 'audio/mpeg' }), 'v.mp3');
+    const auzit = (await (await cere('/v1/speech-to-text', { method: 'POST', body: fd })).json()).text || '';
+    // cifrele în cuvinte, de ambele părți; „două”/„o” = „doi”/„unu” (genul nu contează aici)
+    const norm = (x) => simplu(String(x).replace(/(\d):00\b/g, '$1').replace(/\bcm\b/g, 'centimetri').replace(/\bkg\b/g, 'kilograme').replace(/\d+/g, (n) => C.inCuvinte(Number(n)))).replace(/doua/g, 'doi').replace(/una/g, 'unu');
+    const a = norm(text);
+    const b = norm(auzit);
+    return { ok: a === b || distanta(a, b) <= Math.max(1, Math.floor(a.length / 6)), auzit };
+  } catch (e) {
+    if (e.limita) throw e;
+    return { ok: true, auzit: '?' }; // fără transcriere: păstrăm ce avem
+  }
+}
+const SCURT = 24; // replicile până la atâtea caractere se verifică
+
 const [comanda, ...rest] = process.argv.slice(2);
 
 async function genereaza(id, a) {
@@ -141,7 +176,19 @@ async function genereaza(id, a) {
       if (a.arata && mixt) console.log(`  ${cine}  ${parti.map((b) => (b.strain ? `[${b.text}]` : b.text)).join(' ')}`);
       continue;
     }
-    await writeFile(unde, mixt ? await ttsMixt(voce, parti, model, SETARI[cine[0]], limba) : await tts(voce, text, model, SETARI[cine[0]]));
+    let audio = mixt ? await ttsMixt(voce, parti, model, SETARI[cine[0]], limba) : await tts(voce, text, model, SETARI[cine[0]]);
+    // ultima încercare: cu propoziția de dinainte ca „context” (nu se aude, dar ajută vocea să spună cuvântul scurt românește)
+    for (let n = 1; !mixt && text.length <= SCURT && simplu(text).length > 1 && n <= 4; n++) {
+      const v = await seAude(audio, text, C);
+      if (v.ok) break;
+      if (n === 4) {
+        console.log(`  ⚠ „${text}” tot nu se aude bine („${v.auzit}”): rămâne așa, de ascultat`);
+        break;
+      }
+      console.log(`  ↻ „${text}” s-a auzit „${v.auzit}”, îl refac`);
+      audio = await tts(voce, text, model, n === 3 ? { ...SETARI[cine[0]], stability: 0.75, style: 0.1 } : SETARI[cine[0]], n === 3 ? { inainte: 'Răspunsul este:' } : {});
+    }
+    await writeFile(unde, audio);
     noi++, (caractere += text.length);
     process.stdout.write(`✓ ${id} ${cine}  ${mixt ? parti.map((b) => (b.strain ? `[${b.text}]` : b.text)).join(' ') : text}`.slice(0, 160) + '\n');
   }

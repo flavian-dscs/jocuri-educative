@@ -39,6 +39,27 @@ const LISTA = [
   ['palarie-vrajitor', 'cap', 'Pălărie de vrăjitor', 40],
   ['casca-cosmonaut', 'cap', 'Cască de cosmonaut', 60, { premium: true }],
   ['coroana', 'cap', 'Coroană', 80, { nivel: 12 }],
+  // uniformele din „De-a meseriile”: nu se cumpără, se câștigă (prima tură cu toate sarcinile corecte)
+  ['boneta-doctor', 'cap', 'Boneta de doctor', 0, { meserie: 'doctor' }],
+  ['casca-pompier', 'cap', 'Casca de pompier', 0, { meserie: 'pompier' }],
+  ['sapca-mecanic', 'cap', 'Șapca de mecanic', 0, { meserie: 'mecanic' }],
+  ['chipiu-politist', 'cap', 'Chipiul de polițist', 0, { meserie: 'politist' }],
+  ['cozoroc-vanzator', 'cap', 'Cozorocul de vânzător', 0, { meserie: 'vanzator' }],
+  ['toca-profesor', 'cap', 'Toca de profesor', 0, { meserie: 'profesor' }],
+  ['chipiu-pilot', 'cap', 'Chipiul de pilot', 0, { meserie: 'pilot' }],
+  ['sapca-sofer', 'cap', 'Șapca de șofer', 0, { meserie: 'sofer' }],
+  ['toca-bucatar', 'cap', 'Toca de bucătar', 0, { meserie: 'bucatar' }],
+  ['boneta-veterinar', 'cap', 'Boneta de veterinar', 0, { meserie: 'veterinar' }],
+  ['casca-constructor', 'cap', 'Casca de constructor', 0, { meserie: 'constructor' }],
+  ['bandana-frizer', 'cap', 'Bandana de frizer', 0, { meserie: 'frizer' }],
+  ['palarie-fermier', 'cap', 'Pălăria de fermier', 0, { meserie: 'fermier' }],
+  ['casca-astronaut', 'cap', 'Casca de astronaut', 0, { meserie: 'astronaut' }],
+  ['sapca-programator', 'cap', 'Șapca de programator', 0, { meserie: 'programator' }],
+  ['boneta-cofetar', 'cap', 'Boneta de cofetar', 0, { meserie: 'cofetar' }],
+  ['chipiu-postas', 'cap', 'Chipiul de poștaș', 0, { meserie: 'postas' }],
+  ['bereta-pictor', 'cap', 'Bereta de pictor', 0, { meserie: 'pictor' }],
+  ['bentita-fotbal', 'cap', 'Bentița de fotbalist', 0, { meserie: 'fotbalist' }],
+  ['palarie-muzician', 'cap', 'Jobenul de muzician', 0, { meserie: 'muzician' }],
 
   ['ochelari-soare', 'fata', 'Ochelari de soare', 12],
   ['ochelari-rotunzi', 'fata', 'Ochelari rotunzi', 12],
@@ -58,7 +79,9 @@ const LISTA = [
   ['aura-curcubeu', 'efect', 'Aură curcubeu', 60, { premium: true }],
   ['flacari', 'efect', 'Flăcări albastre', 80, { nivel: 15 }],
 ];
-const OBIECTE = LISTA.map(([id, slot, nume, pret, x = {}]) => ({ id, slot, nume, pret, nivel: x.nivel || 0, premium: !!x.premium }));
+const OBIECTE = LISTA.map(([id, slot, nume, pret, x = {}]) => ({ id, slot, nume, pret, nivel: x.nivel || 0, premium: !!x.premium, ...(x.meserie ? { meserie: x.meserie } : {}) }));
+/** Al tuturor (gratuit), sau doar al celor care l-au câștigat / cumpărat. */
+const gratuit = (o) => o.pret === 0 && !o.meserie;
 const DUPA_ID = new Map(OBIECTE.map((o) => [o.id, o]));
 const SLOTURI = ['piele', 'par', 'tricou', 'cap', 'fata', 'spate', 'efect'];
 
@@ -82,14 +105,15 @@ function pentruCopil(s, { nivel, premium }) {
     premium,
     tinuta: tinutaDe(s),
     sloturi: SLOTURI,
-    obiecte: OBIECTE.map((o) => ({ ...o, are: o.pret === 0 || are.has(o.id) })),
+    obiecte: OBIECTE.map((o) => ({ ...o, are: gratuit(o) || are.has(o.id) })),
   };
 }
 
 function cumpara(s, id, { nivel, premium }) {
   const o = DUPA_ID.get(String(id || ''));
   if (!o) throw new HttpError(404, 'Obiectul nu există.');
-  if (o.pret === 0 || aleLui(s.id).has(o.id)) return { ok: true, deja: true };
+  if (gratuit(o) || aleLui(s.id).has(o.id)) return { ok: true, deja: true };
+  if (o.meserie) throw new HttpError(403, 'Uniforma se câștigă în jocul „De-a meseriile”: fă o tură cu toate sarcinile corecte! 🏅');
   if (o.premium && !premium) throw new HttpError(403, 'Obiectul acesta este doar pentru Premium. ⭐');
   if (nivel < o.nivel) throw new HttpError(403, `Se deblochează la nivelul ${o.nivel}.`);
   const r = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', o.pret, s.id, o.pret);
@@ -106,7 +130,7 @@ function imbraca(s, tinuta) {
     if (!id) continue;
     const o = DUPA_ID.get(String(id));
     if (!o || o.slot !== k) throw new HttpError(400, 'Obiect necunoscut.');
-    if (o.pret > 0 && !are.has(o.id)) throw new HttpError(403, `Încă nu ai „${o.nume}”.`);
+    if (!gratuit(o) && !are.has(o.id)) throw new HttpError(403, `Încă nu ai „${o.nume}”.`);
     out[k] = o.id;
   }
   run('UPDATE students SET tinuta = ? WHERE id = ?', JSON.stringify(out), s.id);

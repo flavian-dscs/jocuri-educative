@@ -62,12 +62,14 @@ Ce mai presupune:
 
 ## Jocuri noi pentru acasă (idei aprobate de discutat, după lecțiile obligatorii sau când decidem)
 
-- [ ] **Jocuri pe meserii** („De-a…”): doctor, pompier, mecanic, polițist, vânzător, profesor, pilot, șofer de autobuz,
-  bucătar, veterinar, constructor, frizer. Fiecare meserie = o scenă cu personajul copilului îmbrăcat în uniforma ei
-  (din Garderobă) și 3–5 sarcini scurte, cu Kooli care explică totul cu voce (merge și pentru cei care nu citesc).
-  Fiecare sarcină leagă joaca de o lecție: doctorul numără bătăile inimii (matematică), vânzătorul dă restul (bani),
-  pompierul alege numărul 112 (siguranță), șoferul citește stațiile (citire), pilotul alege direcția (orientare).
-  Bănuți și insigne pe meserie („Doctor de nivel 2”), uniforme noi de câștigat.
+- [x] **De-a meseriile** (făcut): 20 de meserii – doctor, pompier, mecanic, polițist, vânzător, profesor, pilot, șofer de autobuz, bucătar, veterinar, constructor, frizer, fermier, astronaut, programator, cofetar, poștaș, pictor, fotbalist, muzician (fiecare cu 5 tipuri de sarcini pe clasă și uniforma ei).
+  Ture de 5 sarcini pe măsura clasei, copilul poartă uniforma meseriei, Kooli citește pentru cei mici; stele, bănuți
+  (plafon pe zi), iar la prima tură perfectă uniforma ajunge în garderobă + insigna meseriei.
+  - [ ] Nivelurile pe meserie („Doctor de nivel 2”); eventual: dentist, bibliotecar, pădurar, marinar, actor.
+- [x] **Duel live** (făcut): invitația ajunge la prieten oriunde în aplicație, duelul începe doar după ce acceptă,
+  apoi amândoi joacă deodată. Duelul pe rând rămâne.
+- [x] **Personajele cu păr** (făcut): băiatul și fata aveau părul doar pe frunte și păreau chele.
+- [x] **Profesorul citește și variantele** în lecțiile animate, cu varianta citită luminată în galben.
 - [ ] **„Traseul meu”** (inspirat din jocurile de construit trasee): copilul își face traseul cu obstacole în editorul de cuburi
   (lavă, trambulină, cub care dispare, punct de control cu întrebare), îl publică pentru prieteni / clasă, ei îl joacă.
 - [ ] **„Orășelul sKOOLplay”**: o piață 3D cu porți spre jocuri (și spre clădirile meseriilor: spital, remiză, atelier,
@@ -84,3 +86,8 @@ Ce mai presupune:
 
 - [ ] Butonul „Înapoi” de pe Android: să închidă fereastra deschisă, nu toată aplicația.
 - [ ] Build-ul iOS automat (CI) și cheile pentru App Store / Google Play puse doar în GitHub Secrets.
+
+## Joacă acasă fără echipe (făcut)
+- [x] La finalul lecției animate, în aplicația familiei, „🎮 Acum un joc!” nu mai deschide jocul de clasă cu Echipa Roșie / Echipa Albastră, ci ecranul „Cu cine joci?”: 🎯 Singur (10 întrebări contra cronometrului, serii 🔥, record personal), ⚔️ Cu un prieten (duel live), 👪 Cu mama sau tata / bunicii / fratele, pe rând, pe același telefon (fratele primește întrebări de la clasa lui).
+- [x] Card nou acasă: „🎮 Hai la joacă”. Verificat: nu mai rămâne nicio cale din aplicația familiei spre jocurile pe echipe (acestea rămân doar pentru clasă / tablă).
+- [ ] Mai târziu: părintele cu contul lui, de pe telefonul lui (duel live părinte–copil pe două dispozitive).

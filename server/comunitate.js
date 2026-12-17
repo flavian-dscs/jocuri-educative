@@ -305,6 +305,7 @@ function muta(dinId, spreId) {
   run('UPDATE dueluri SET a = ? WHERE a = ?', spreId, dinId);
   run('UPDATE dueluri SET b = ? WHERE b = ?', spreId, dinId);
   run('UPDATE dueluri SET castigator = ? WHERE castigator = ?', spreId, dinId);
+  for (const c of ['a', 'b', 'castigator']) run(`UPDATE dueluri_live SET ${c} = ? WHERE ${c} = ?`, spreId, dinId);
   run('UPDATE mesaje SET din = ? WHERE din = ?', spreId, dinId);
   run('UPDATE mesaje SET spre = ? WHERE spre = ?', spreId, dinId);
   run('UPDATE raportari SET de_la = ? WHERE de_la = ?', spreId, dinId);

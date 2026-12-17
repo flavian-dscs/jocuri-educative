@@ -12,6 +12,7 @@ const { one, all, run } = require('./db');
 const { HttpError } = require('./auth');
 
 const N = 5; // întrebări într-un duel
+const DUEL_N = N;
 const SEC = 25; // secunde pe întrebare (peste atât, răspunsul nu se mai socotește)
 const PE_ZI = 20; // dueluri noi pe zi pentru un copil
 const ZILE_VALABIL = 3; // după atâtea zile, un duel nejucat expiră
@@ -46,7 +47,7 @@ function domenii(clasa) {
 }
 
 /** Cele N întrebări ale duelului, generate din seed (aceleași pentru amândoi). */
-function intrebari(clasa, materie, seed) {
+function intrebari(clasa, materie, seed, N = DUEL_N) {
   const { rng, amesteca } = require('./concurs');
   const r = rng(seed);
   const materii = materie === 'amestec' ? domenii(clasa).map((d) => d.id).filter((x) => x !== 'amestec') : [materie];
@@ -121,6 +122,16 @@ function provoaca(s, spreId, materie) {
   return pentruJoc(s, Number(lastInsertRowid));
 }
 
+/** Jocul de acasă, fără adversar de pe alt telefon (singur, sau cu părintele pe același ecran): n întrebări
+ * de la clasa copilului, cu răspunsul corect (nu se dau bănuți, deci nu are ce trișa). */
+function deAcasa(s, materie, n = 10) {
+  const clasa = F().gradeOf(s);
+  const dom = domenii(clasa);
+  const m = dom.some((d) => d.id === materie) ? materie : 'amestec';
+  const q = intrebari(clasa, m, crypto.randomInt(1, 2 ** 31), Math.max(3, Math.min(15, n)));
+  return { clasa, domeniu: { id: m, icon: numeLa(m, clasa)[0], nume: numeLa(m, clasa)[1] }, domenii: dom, intrebari: q.map((x) => ({ prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, corect: x.corect })) };
+}
+
 /** Ce primește telefonul ca să joace: enunțurile și variantele, fără răspunsurile corecte. */
 function pentruJoc(s, id) {
   const d = alMeu(s, id);
@@ -165,8 +176,8 @@ function raspunde(s, id, i, ales) {
     }
     run(`UPDATE dueluri SET rasp_b = ?, scor_b = ?, timp_b = ?, stare = CASE WHEN ? THEN 'gata' ELSE stare END, castigator = ?, gata_la = CASE WHEN ? THEN datetime('now') ELSE gata_la END WHERE id = ?`, JSON.stringify(rasp), scor, timp, gata ? 1 : 0, castigator, gata ? 1 : 0, d.id);
     if (gata && castigator) {
-      const n = one("SELECT COUNT(*) AS n FROM dueluri WHERE castigator = ? AND stare = 'gata'", castigator).n;
-      if ([1, 5, 10, 25, 50].includes(n)) run('INSERT INTO insigne (student_id, cod, titlu) VALUES (?, ?, ?)', castigator, `duel-${n}`, n === 1 ? '⚔️ Primul duel câștigat' : `⚔️ ${n} dueluri câștigate`);
+      const n = castigate(castigator);
+      if ([1, 5, 10, 25, 50].includes(n) && !one('SELECT 1 AS x FROM insigne WHERE student_id = ? AND cod = ?', castigator, `duel-${n}`)) run('INSERT INTO insigne (student_id, cod, titlu) VALUES (?, ?, ?)', castigator, `duel-${n}`, n === 1 ? '⚔️ Primul duel câștigat' : `⚔️ ${n} dueluri câștigate`);
     }
   }
   return { corect, raspuns: q.corect, gata, ...(gata ? { rezultat: rezultat(s, d.id) } : {}) };
@@ -211,20 +222,24 @@ function rezultat(s, id) {
   };
 }
 
-/** Câte dueluri a câștigat fiecare, între cei doi prieteni. */
+/** Câte dueluri a câștigat fiecare, între cei doi prieteni (pe rând și live, la un loc). */
 function scorTotal(eu, el) {
-  const r = one(
-    `SELECT SUM(castigator = ?) AS eu, SUM(castigator = ?) AS el, COUNT(*) AS n FROM dueluri
-     WHERE stare = 'gata' AND ((a = ? AND b = ?) OR (a = ? AND b = ?))`,
-    eu,
-    el,
-    eu,
-    el,
-    el,
-    eu,
-  );
-  return { eu: r.eu || 0, el: r.el || 0, jucate: r.n || 0 };
+  const z = { eu: 0, el: 0, jucate: 0 };
+  for (const t of ['dueluri', 'dueluri_live']) {
+    const r = one(
+      `SELECT SUM(castigator = ?) AS eu, SUM(castigator = ?) AS el, COUNT(*) AS n FROM ${t}
+       WHERE stare = 'gata' AND ((a = ? AND b = ?) OR (a = ? AND b = ?))`,
+      eu, el, eu, el, el, eu,
+    );
+    z.eu += r.eu || 0;
+    z.el += r.el || 0;
+    z.jucate += r.n || 0;
+  }
+  return z;
 }
+/** Câte dueluri a câștigat copilul, în total (pentru insigne). */
+const castigate = (id) =>
+  one("SELECT COUNT(*) AS n FROM dueluri WHERE castigator = ? AND stare = 'gata'", id).n + one("SELECT COUNT(*) AS n FROM dueluri_live WHERE castigator = ? AND stare = 'gata'", id).n;
 
 /** Pentru ecranul Prieteni: duelurile deschise și ultimele rezultate, plus domeniile pentru fiecare prieten. */
 function pentruCopil(s) {
@@ -271,4 +286,4 @@ const deJucat = (studentId) => {
   return one("SELECT COUNT(*) AS n FROM dueluri WHERE b = ? AND stare = 'asteapta'", studentId).n + one("SELECT COUNT(*) AS n FROM dueluri WHERE a = ? AND stare = 'gata' AND vazut_a = 0", studentId).n;
 };
 
-module.exports = { N, SEC, domenii, intrebari, provoaca, pentruJoc, porneste, raspunde, refuza, rezultat, pentruCopil, deJucat, scorTotal };
+module.exports = { N, SEC, NUME, numeLa, castigate, deAcasa, domenii, intrebari, provoaca, pentruJoc, porneste, raspunde, refuza, rezultat, pentruCopil, deJucat, scorTotal };
