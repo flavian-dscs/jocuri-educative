@@ -240,11 +240,11 @@ export async function porneste() {
         obiecteEl.set(k, el);
         void el.offsetWidth;
       }
-      const sig = JSON.stringify([o.e, o.img, o.w, o.l, o.m, o.c, o.box, o.bg]);
+      const sig = JSON.stringify([o.e, o.img, o.w, o.l, o.m, o.h, o.c, o.box, o.bg]);
       if (el.dataset.sig !== sig) {
         el.dataset.sig = sig;
         el.replaceChildren(...[
-          o.img ? $('img', { src: o.img, alt: '', style: { width: (o.m || 90) + 'px', height: (o.m || 90) + 'px' } }) : null,
+          o.img ? $('img', { src: o.img, alt: '', style: { width: (o.m || 90) + 'px', height: (o.h || o.m || 90) + 'px' } }) : null,
           o.e ? $('span', { class: 'e', style: { fontSize: (o.m || 72) + 'px' } }, o.e) : null,
           o.w ? $('span', { class: o.box ? 'w box' : 'w', style: { fontSize: (o.m || 40) + 'px', color: o.c || null, background: o.bg || null } }, o.w) : null,
           o.l ? $('small', {}, o.l) : null].filter(Boolean));

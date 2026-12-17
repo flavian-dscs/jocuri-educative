@@ -177,8 +177,10 @@
       {
        "id": "0-romana-cuvantul",
        "titlu": "Cuvântul: fiecare cuvânt înseamnă ceva",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-cuvantul"
+       ]
       },
       {
        "id": "0-romana-silabe",
@@ -245,8 +247,10 @@
       {
        "id": "0-romana-cartea",
        "titlu": "Cartea: copertă, foaie, pagină, text, ilustrații",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-cartea"
+       ]
       },
       {
        "id": "0-romana-litere-tipar-vocale",
@@ -275,14 +279,18 @@
       {
        "id": "0-romana-etichete",
        "titlu": "Citim cuvinte pe etichete și numele nostru",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-etichete"
+       ]
       },
       {
        "id": "0-romana-simboluri",
        "titlu": "Simboluri din jurul nostru: metrou, intrare, ieșire, spital, trecere de pietoni",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-simboluri"
+       ]
       }
      ]
     },
@@ -293,56 +301,72 @@
       {
        "id": "0-romana-pozitia-la-scris",
        "titlu": "Cum stăm la scris: sus, jos, stânga, dreapta pe foaie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-pozitia-scris"
+       ]
       },
       {
        "id": "0-romana-linii-puncte-bastonase",
        "titlu": "Elemente grafice: linii, puncte, bastonașe",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-linii-puncte"
+       ]
       },
       {
        "id": "0-romana-zale-bucle",
        "titlu": "Elemente grafice: zale și bucle",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-zale-bucle"
+       ]
       },
       {
        "id": "0-romana-semiovale-ovale-nodulete",
        "titlu": "Elemente grafice: semiovale, ovale, nodulețe",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-ovale"
+       ]
       },
       {
        "id": "0-romana-desenam-litere-tipar",
        "titlu": "Desenăm literele de tipar",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-desenam-litere"
+       ]
       },
       {
        "id": "0-romana-scriem-cu-simboluri",
        "titlu": "Scriem cu desene și simboluri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-scriem-simboluri"
+       ]
       },
       {
        "id": "0-romana-felicitarea",
        "titlu": "Felicitarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-felicitarea"
+       ]
       },
       {
        "id": "0-romana-biletul",
        "titlu": "Biletul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-biletul"
+       ]
       }
      ]
     }
    ],
    "total": 40,
-   "gata": 28,
+   "gata": 40,
    "lucru": 0
   },
   {
