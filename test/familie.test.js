@@ -2,6 +2,7 @@
 // Aplicația pentru familii: cont, PIN, copii, drumul cu lecții deblocate pe rând, limita zilnică,
 // Premium (deblocare), „Sari aici” și legătura cu clasa de la școală.
 process.env.DB_FILE = ':memory:';
+process.env.LIMITA_ZILNICA = 'da'; // testele verifică și limita de timp (oprită în perioada de test)
 process.env.ADMIN_PASSWORD = 'parola-admin';
 
 const test = require('node:test');

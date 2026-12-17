@@ -16,6 +16,11 @@ LA.incarca(); // clasa pregătitoare: drumul e făcut din lecțiile animate (se 
 
 const MATERII = ['matematica', 'romana'];
 const LIMITA_SEC = 10 * 60;
+// PERIOADA DE TEST: conturile gratuite NU au limita de 10 minute pe zi, ca să putem testa aplicația.
+// LA LANSARE (când spunem „gata, publicăm pe live”): PERIOADA_DE_TEST = false. Pe Render se poate și fără
+// cod: LIMITA_ZILNICA=da pornește limita, LIMITA_ZILNICA=nu o oprește. Vezi SARCINI.md, „La lansare”.
+const PERIOADA_DE_TEST = true;
+const limitaActiva = () => (process.env.LIMITA_ZILNICA === 'da' ? true : process.env.LIMITA_ZILNICA === 'nu' ? false : !PERIOADA_DE_TEST);
 const INTREBARI = 10;
 const PRAG_LECTIE = 6;
 const SARI = { intrebari: 8, corecte: 7 };
@@ -55,7 +60,7 @@ function adaugaTimp(studentId, sec) {
 }
 /** Secunde rămase azi (null = fără limită). */
 function ramas(studentId, prem = premiumCopil(studentId)) {
-  return prem ? null : Math.max(0, LIMITA_SEC - timpAzi(studentId));
+  return prem || !limitaActiva() ? null : Math.max(0, LIMITA_SEC - timpAzi(studentId));
 }
 
 // ---------- clasa pregătitoare ----------

@@ -1,6 +1,7 @@
 'use strict';
 // „Invită un coleg”: invitația, contul colegului cu școala lui (o lună de încercare) și limitele.
 process.env.DB_FILE = ':memory:';
+process.env.LIMITA_ZILNICA = 'da'; // testele verifică și limita de timp (oprită în perioada de test)
 process.env.ADMIN_PASSWORD = 'parola-admin';
 
 const test = require('node:test');
