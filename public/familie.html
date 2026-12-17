@@ -18,6 +18,7 @@
   #app { height: auto; min-height: 100%; overflow: visible; }
   input, select { user-select: text; -webkit-user-select: text; }
   .f-pagina { width: min(640px, 100%); margin: 0 auto; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
+  .f-pagina.centru { min-height: 100vh; min-height: 100dvh; justify-content: center; box-sizing: border-box; padding-top: max(14px, env(safe-area-inset-top)); padding-bottom: max(14px, env(safe-area-inset-bottom)); }
   .f-card { background: #fff; border-radius: 20px; box-shadow: var(--umbra); padding: 18px; }
   .f-card h1 { font-size: clamp(1.5rem, 6vw, 2rem); text-align: center; }
   .f-card h2 { font-size: 1.2rem; margin-bottom: 8px; }
@@ -479,7 +480,7 @@
 <script src="/js/sezon.js" defer></script>
 </head>
 <body>
-<div id="app"><main class="f-pagina"><div class="f-card f-centru">Se încarcă…</div></main></div>
+<div id="app"><main class="f-pagina centru"><div class="f-card f-centru">Se încarcă…</div></main></div>
 <script type="module" src="/js/familie.js"></script>
 </body>
 </html>

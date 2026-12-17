@@ -12,6 +12,8 @@ const PRAG = 6; // răspunsuri corecte din 10 ca să deschidă lecția următoar
 let materieAleasa = {}; // pe copil: ultima materie deschisă
 
 const pagina = (...k) => app.replaceChildren(h('main', { class: 'f-pagina' }, ...k));
+// ecranele scurte (cine învață, PIN-ul): la mijlocul ecranului, aproape de degetele copiilor
+const paginaCentrata = (...k) => app.replaceChildren(h('main', { class: 'f-pagina centru' }, ...k));
 const card = (...k) => h('section', { class: 'f-card' }, ...k);
 const min = (sec) => Math.max(0, Math.ceil(sec / 60));
 
@@ -128,7 +130,7 @@ async function porneste() {
   try {
     EU = await api('/eu');
   } catch (e) {
-    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: porneste }, 'Încearcă din nou'))));
+    return paginaCentrata(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: porneste }, 'Încearcă din nou'))));
   }
   const resetare = new URLSearchParams(location.search).get('resetare');
   if (resetare) return parolaNoua(resetare);
@@ -157,7 +159,7 @@ async function asteaptaPremium(incercare) {
     EU = await api('/eu');
   } catch {}
   if (EU?.parinte?.plan?.abonament || incercare >= 6) return zonaParinte(EU?.parinte?.plan?.abonament ? '🎉 Mulțumim! Premium e activ pentru toată familia.' : 'Mulțumim! Plata se confirmă în câteva minute; Premium pornește singur.');
-  pagina(card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⏳'), h('h1', {}, 'Confirmăm plata…'), h('p', { class: 'f-sub' }, 'Durează doar câteva secunde.'))));
+  paginaCentrata(card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⏳'), h('h1', {}, 'Confirmăm plata…'), h('p', { class: 'f-sub' }, 'Durează doar câteva secunde.'))));
   setTimeout(() => asteaptaPremium(incercare + 1), 2000);
 }
 
@@ -229,7 +231,7 @@ function amUitat() {
       mesaj.replaceChildren(eroare(e.message));
     }
   };
-  pagina(card(h('h1', {}, 'Am uitat parola'), h('p', { class: 'f-sub' }, 'Îți trimitem pe email un link cu care îți alegi o parolă nouă.'), mesaj, f, h('button', { type: 'button', class: 'f-link', onclick: () => intrare('cont') }, '← Înapoi')), legaturiLegale());
+  paginaCentrata(card(h('h1', {}, 'Am uitat parola'), h('p', { class: 'f-sub' }, 'Îți trimitem pe email un link cu care îți alegi o parolă nouă.'), mesaj, f, h('button', { type: 'button', class: 'f-link', onclick: () => intrare('cont') }, '← Înapoi')), legaturiLegale());
 }
 
 async function parolaNoua(token) {
@@ -238,7 +240,7 @@ async function parolaNoua(token) {
     info = await api(`/resetare/${encodeURIComponent(token)}`);
   } catch (e) {
     history.replaceState(null, '', '/familie');
-    return pagina(card(h('h1', {}, 'Linkul nu mai merge'), eroare(e.message), h('button', { type: 'button', class: 'f-btn', onclick: amUitat }, 'Cere un link nou')));
+    return paginaCentrata(card(h('h1', {}, 'Linkul nu mai merge'), eroare(e.message), h('button', { type: 'button', class: 'f-btn', onclick: amUitat }, 'Cere un link nou')));
   }
   const mesaj = h('div', {});
   const f = h('form', { class: 'f-form' },
@@ -257,12 +259,12 @@ async function parolaNoua(token) {
       mesaj.replaceChildren(eroare(e.message));
     }
   };
-  pagina(card(h('h1', {}, 'Parolă nouă'), h('p', { class: 'f-sub' }, 'Pentru contul ', h('b', {}, info.email), '.'), mesaj, f));
+  paginaCentrata(card(h('h1', {}, 'Parolă nouă'), h('p', { class: 'f-sub' }, 'Pentru contul ', h('b', {}, info.email), '.'), mesaj, f));
 }
 
 // =================================================================== cine învață azi?
 function cineInvata() {
-  pagina(
+  paginaCentrata(
     bannerInstalare(),
     card(
       h('h1', {}, 'Cine învață azi?'),
@@ -297,7 +299,7 @@ function cerePin(apoi) {
     }
   }
   deseneaza();
-  pagina(
+  paginaCentrata(
     card(
       h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🔒'), h('h1', {}, 'Zona părintelui'), h('p', { class: 'f-sub' }, 'Scrie PIN-ul de 4 cifre.')),
       casute,
