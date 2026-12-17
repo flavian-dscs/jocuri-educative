@@ -13,6 +13,8 @@ export const LISTA = [
   'cp-dialog-jucarii', 'cp-dialog-familie', 'cp-dialog-igiena', 'cp-vorbim-clar', 'cp-intonatia', 'cp-adevarat-fals', 'cp-povestim-imagini', 'cp-formulam-propozitii',
   'cp-cuvantul', 'cp-cartea', 'cp-etichete', 'cp-simboluri', 'cp-pozitia-scris', 'cp-linii-puncte',
   'cp-zale-bucle', 'cp-ovale', 'cp-desenam-litere', 'cp-scriem-simboluri', 'cp-felicitarea', 'cp-biletul',
+  'cp-sunt-scolar', 'cp-scoala-mea', 'cp-cine-sunt-eu', 'cp-corpul-meu', 'cp-obiecte-igiena', 'cp-ma-imbrac', 'cp-bucurie-tristete', 'cp-frica-furie',
+  'cp-roata-emotiilor', 'cp-reguli-comunicare', 'cp-cuvinte-politicoase', 'cp-prietenii-mei', 'cp-pregatim-invatam', 'cp-orarul-meu', 'cp-hobby-uri', 'cp-100-de-zile',
   'cl1-zeci-unitati', 'cl1-probleme', 'cl1-ce-ci-ge-gi', 'cl1-punctuatie',
   'cl1-ceasul', 'cl1-vecini', 'cl1-che-chi', 'cl1-litera-mare',
   'cl1-scadere-20', 'cl1-zeci-intregi', 'cl1-vocale', 'cl1-ordinea-cuvintelor',

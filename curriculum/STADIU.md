@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**131 din 1308 lecții din programă au lecție animată publicată (10%).**
+**147 din 1308 lecții din programă au lecție animată publicată (11%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -19,7 +19,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [2/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 2/36 |
-| Dezvoltare personală | [0/16](#clasa-pregatitoare-dezvoltare-personala) | [0/8](#clasa-i-dezvoltare-personala) | [1/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 1/32 |
+| Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [0/8](#clasa-i-dezvoltare-personala) | [1/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 17/32 |
 | Comunicare în limba modernă 1 | [0/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [2/8](#clasa-i-comunicare-in-limba-moderna-1) | [1/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 3/24 |
 | Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
 | Arte vizuale și abilități practice | [0/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [0/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 1/64 |
@@ -183,47 +183,47 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Dezvoltare personală
 
-0/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf)
+16/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf)
 
 **Sunt școlar**
 
-- [ ] Sunt în clasa pregătitoare: orarul, pauzele, vacanțele <sub>`0-dezvoltare-sunt-scolar`</sub>
-- [ ] Școala mea: locuri, oameni și sarcinile mele în clasă <sub>`0-dezvoltare-scoala-mea`</sub>
+- [x] Sunt în clasa pregătitoare: orarul, pauzele, vacanțele <sub>`0-dezvoltare-sunt-scolar`</sub> → 🎬 `cp-sunt-scolar`
+- [x] Școala mea: locuri, oameni și sarcinile mele în clasă <sub>`0-dezvoltare-scoala-mea`</sub> → 🎬 `cp-scoala-mea`
 
 **Cine sunt eu?**
 
-- [ ] Cine sunt eu? Trăsăturile mele fizice <sub>`0-dezvoltare-cine-sunt-eu`</sub>
-- [ ] Corpul meu: părțile corpului și rolul lor <sub>`0-dezvoltare-corpul-meu`</sub>
+- [x] Cine sunt eu? Trăsăturile mele fizice <sub>`0-dezvoltare-cine-sunt-eu`</sub> → 🎬 `cp-cine-sunt-eu`
+- [x] Corpul meu: părțile corpului și rolul lor <sub>`0-dezvoltare-corpul-meu`</sub> → 🎬 `cp-corpul-meu`
 
 **Igiena personală**
 
-- [ ] Obiectele mele de igienă și spălarea mâinilor <sub>`0-dezvoltare-obiecte-de-igiena`</sub>
-- [ ] Mă îmbrac singur: nasturi, fermoar, șireturi, hainele în ordine <sub>`0-dezvoltare-ma-imbrac-singur`</sub>
+- [x] Obiectele mele de igienă și spălarea mâinilor <sub>`0-dezvoltare-obiecte-de-igiena`</sub> → 🎬 `cp-obiecte-igiena`
+- [x] Mă îmbrac singur: nasturi, fermoar, șireturi, hainele în ordine <sub>`0-dezvoltare-ma-imbrac-singur`</sub> → 🎬 `cp-ma-imbrac`
 
 **Emoțiile mele**
 
-- [ ] Bucuria și tristețea <sub>`0-dezvoltare-bucurie-tristete`</sub>
-- [ ] Frica și furia <sub>`0-dezvoltare-frica-furie`</sub>
-- [ ] Roata emoțiilor: cum m-am simțit? <sub>`0-dezvoltare-roata-emotiilor`</sub>
+- [x] Bucuria și tristețea <sub>`0-dezvoltare-bucurie-tristete`</sub> → 🎬 `cp-bucurie-tristete`
+- [x] Frica și furia <sub>`0-dezvoltare-frica-furie`</sub> → 🎬 `cp-frica-furie`
+- [x] Roata emoțiilor: cum m-am simțit? <sub>`0-dezvoltare-roata-emotiilor`</sub> → 🎬 `cp-roata-emotiilor`
 
 **Comunicăm la școală**
 
-- [ ] Reguli de comunicare în clasă: vorbim pe rând, ascultăm <sub>`0-dezvoltare-reguli-de-comunicare`</sub>
-- [ ] Cuvintele politicoase și purtarea frumoasă cu colegii <sub>`0-dezvoltare-cuvinte-politicoase`</sub>
+- [x] Reguli de comunicare în clasă: vorbim pe rând, ascultăm <sub>`0-dezvoltare-reguli-de-comunicare`</sub> → 🎬 `cp-reguli-comunicare`
+- [x] Cuvintele politicoase și purtarea frumoasă cu colegii <sub>`0-dezvoltare-cuvinte-politicoase`</sub> → 🎬 `cp-cuvinte-politicoase`
 
 **Prieteni și lucruri dragi**
 
-- [ ] Eu și prietenii mei; jucăria și animalul preferat <sub>`0-dezvoltare-fiinte-obiecte-preferate`</sub>
+- [x] Eu și prietenii mei; jucăria și animalul preferat <sub>`0-dezvoltare-fiinte-obiecte-preferate`</sub> → 🎬 `cp-prietenii-mei`
 
 **Învățăm să învățăm**
 
-- [ ] Cum ne pregătim să învățăm: materialele, atenția, pauza <sub>`0-dezvoltare-cum-ne-pregatim-sa-invatam`</sub>
-- [ ] Orarul meu în imagini <sub>`0-dezvoltare-orarul-meu`</sub>
+- [x] Cum ne pregătim să învățăm: materialele, atenția, pauza <sub>`0-dezvoltare-cum-ne-pregatim-sa-invatam`</sub> → 🎬 `cp-pregatim-invatam`
+- [x] Orarul meu în imagini <sub>`0-dezvoltare-orarul-meu`</sub> → 🎬 `cp-orarul-meu`
 
 **Ce îmi place să fac**
 
-- [ ] Ce îmi place să fac? Hobby-uri și talente <sub>`0-dezvoltare-hobby-uri-talente`</sub>
-- [ ] Portofoliul meu și primele 100 de zile de școală <sub>`0-dezvoltare-portofoliul-100-de-zile`</sub>
+- [x] Ce îmi place să fac? Hobby-uri și talente <sub>`0-dezvoltare-hobby-uri-talente`</sub> → 🎬 `cp-hobby-uri`
+- [x] Portofoliul meu și primele 100 de zile de școală <sub>`0-dezvoltare-portofoliul-100-de-zile`</sub> → 🎬 `cp-100-de-zile`
 
 ### Clasa pregătitoare · Comunicare în limba modernă 1
 
@@ -2882,3 +2882,22 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `sah-piesele` — Piesele de șah (Clasa a II-a, sah)
 - `siguranta-112` — Urgențe: sun la 112 (Clasa a II-a, siguranta)
 - `traditii-iarna` — Obiceiuri de iarnă (Clasa a II-a, traditii)
+
+## Publicate fără voci
+
+- `cp-100-de-zile`
+- `cp-bucurie-tristete`
+- `cp-cine-sunt-eu`
+- `cp-corpul-meu`
+- `cp-cuvinte-politicoase`
+- `cp-frica-furie`
+- `cp-hobby-uri`
+- `cp-ma-imbrac`
+- `cp-obiecte-igiena`
+- `cp-orarul-meu`
+- `cp-pregatim-invatam`
+- `cp-prietenii-mei`
+- `cp-reguli-comunicare`
+- `cp-roata-emotiilor`
+- `cp-scoala-mea`
+- `cp-sunt-scolar`

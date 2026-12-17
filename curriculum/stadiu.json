@@ -4887,14 +4887,18 @@
       {
        "id": "0-dezvoltare-sunt-scolar",
        "titlu": "Sunt în clasa pregătitoare: orarul, pauzele, vacanțele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sunt-scolar"
+       ]
       },
       {
        "id": "0-dezvoltare-scoala-mea",
        "titlu": "Școala mea: locuri, oameni și sarcinile mele în clasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-scoala-mea"
+       ]
       }
      ]
     },
@@ -4905,14 +4909,18 @@
       {
        "id": "0-dezvoltare-cine-sunt-eu",
        "titlu": "Cine sunt eu? Trăsăturile mele fizice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-cine-sunt-eu"
+       ]
       },
       {
        "id": "0-dezvoltare-corpul-meu",
        "titlu": "Corpul meu: părțile corpului și rolul lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-corpul-meu"
+       ]
       }
      ]
     },
@@ -4923,14 +4931,18 @@
       {
        "id": "0-dezvoltare-obiecte-de-igiena",
        "titlu": "Obiectele mele de igienă și spălarea mâinilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-obiecte-igiena"
+       ]
       },
       {
        "id": "0-dezvoltare-ma-imbrac-singur",
        "titlu": "Mă îmbrac singur: nasturi, fermoar, șireturi, hainele în ordine",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-ma-imbrac"
+       ]
       }
      ]
     },
@@ -4941,20 +4953,26 @@
       {
        "id": "0-dezvoltare-bucurie-tristete",
        "titlu": "Bucuria și tristețea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-bucurie-tristete"
+       ]
       },
       {
        "id": "0-dezvoltare-frica-furie",
        "titlu": "Frica și furia",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-frica-furie"
+       ]
       },
       {
        "id": "0-dezvoltare-roata-emotiilor",
        "titlu": "Roata emoțiilor: cum m-am simțit?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-roata-emotiilor"
+       ]
       }
      ]
     },
@@ -4965,14 +4983,18 @@
       {
        "id": "0-dezvoltare-reguli-de-comunicare",
        "titlu": "Reguli de comunicare în clasă: vorbim pe rând, ascultăm",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-reguli-comunicare"
+       ]
       },
       {
        "id": "0-dezvoltare-cuvinte-politicoase",
        "titlu": "Cuvintele politicoase și purtarea frumoasă cu colegii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-cuvinte-politicoase"
+       ]
       }
      ]
     },
@@ -4983,8 +5005,10 @@
       {
        "id": "0-dezvoltare-fiinte-obiecte-preferate",
        "titlu": "Eu și prietenii mei; jucăria și animalul preferat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-prietenii-mei"
+       ]
       }
      ]
     },
@@ -4995,14 +5019,18 @@
       {
        "id": "0-dezvoltare-cum-ne-pregatim-sa-invatam",
        "titlu": "Cum ne pregătim să învățăm: materialele, atenția, pauza",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-pregatim-invatam"
+       ]
       },
       {
        "id": "0-dezvoltare-orarul-meu",
        "titlu": "Orarul meu în imagini",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-orarul-meu"
+       ]
       }
      ]
     },
@@ -5013,20 +5041,24 @@
       {
        "id": "0-dezvoltare-hobby-uri-talente",
        "titlu": "Ce îmi place să fac? Hobby-uri și talente",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-hobby-uri"
+       ]
       },
       {
        "id": "0-dezvoltare-portofoliul-100-de-zile",
        "titlu": "Portofoliul meu și primele 100 de zile de școală",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-100-de-zile"
+       ]
       }
      ]
     }
    ],
    "total": 16,
-   "gata": 0,
+   "gata": 16,
    "lucru": 0
   },
   {
