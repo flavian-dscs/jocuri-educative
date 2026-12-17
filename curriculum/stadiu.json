@@ -103,8 +103,10 @@
       {
        "id": "0-romana-personajele",
        "titlu": "Personajele poveștilor: cum sunt, ce fac",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-personajele"
+       ]
       },
       {
        "id": "0-romana-intai-apoi-la-sfarsit",
@@ -123,8 +125,10 @@
       {
        "id": "0-romana-ghicitori",
        "titlu": "Ghicitori: descoperim mesajul ascuns",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-ghicitori"
+       ]
       }
      ]
     },
@@ -231,8 +235,10 @@
       {
        "id": "0-romana-litere-tipar-vocale",
        "titlu": "Litere mari și mici de tipar: A a, E e, I i, O o, U u, Ă ă, Î î, Â â",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-litere-vocale"
+       ]
       },
       {
        "id": "0-romana-litere-tipar-consoane-1",
@@ -316,7 +322,7 @@
     }
    ],
    "total": 40,
-   "gata": 15,
+   "gata": 18,
    "lucru": 0
   },
   {
@@ -2508,32 +2514,42 @@
       {
        "id": "0-matematica-lungime-nonstandard",
        "titlu": "Mai lung, mai scurt: măsurăm cu palma și cu creionul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-lungime"
+       ]
       },
       {
        "id": "0-matematica-ziua-ieri-azi-maine",
        "titlu": "Ziua: dimineața, prânzul, seara; ieri, azi, mâine",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-ziua"
+       ]
       },
       {
        "id": "0-matematica-zilele-saptamanii",
        "titlu": "Zilele săptămânii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-saptamana"
+       ]
       },
       {
        "id": "0-matematica-lunile-anului",
        "titlu": "Lunile anului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-lunile"
+       ]
       },
       {
        "id": "0-matematica-anotimpurile",
        "titlu": "Cele patru anotimpuri: denumire și ordine",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-anotimpuri"
+       ]
       },
       {
        "id": "0-matematica-bancnotele-1-5-10-lei",
@@ -2695,7 +2711,7 @@
     }
    ],
    "total": 44,
-   "gata": 17,
+   "gata": 22,
    "lucru": 0
   },
   {

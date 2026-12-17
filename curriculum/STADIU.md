@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**79 din 1308 lecții din programă au lecție animată publicată (6%).**
+**87 din 1308 lecții din programă au lecție animată publicată (7%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -11,10 +11,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| Comunicare în limba română | [15/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 27/142 |
+| Comunicare în limba română | [18/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 30/142 |
 | Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
 | Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
-| Matematică și explorarea mediului | [17/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 35/156 |
+| Matematică și explorarea mediului | [22/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 40/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
@@ -49,7 +49,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Comunicare în limba română
 
-15/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+18/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
 
 **Ne cunoaștem și vorbim împreună**
 
@@ -67,10 +67,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [ ] Despre ce este vorba? Adevărat sau fals <sub>`0-romana-despre-ce-este-vorba`</sub>
 - [x] Ascultăm povestea: Cine? Ce? Unde? Cum? <sub>`0-romana-cine-ce-unde-cum`</sub> → 🎬 `cp-intrebari`
-- [ ] Personajele poveștilor: cum sunt, ce fac <sub>`0-romana-personajele`</sub>
+- [x] Personajele poveștilor: cum sunt, ce fac <sub>`0-romana-personajele`</sub> → 🎬 `cp-personajele`
 - [x] Întâi, apoi, la sfârșit: ordonăm întâmplările <sub>`0-romana-intai-apoi-la-sfarsit`</sub> → 🎬 `cp-ordinea`
 - [ ] Povestim după imagini <sub>`0-romana-povestirea-dupa-imagini`</sub>
-- [ ] Ghicitori: descoperim mesajul ascuns <sub>`0-romana-ghicitori`</sub>
+- [x] Ghicitori: descoperim mesajul ascuns <sub>`0-romana-ghicitori`</sub> → 🎬 `cp-ghicitori`
 
 **Propoziția, cuvântul, silaba, sunetul**
 
@@ -89,7 +89,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Cartea, literele de tipar și simbolurile**
 
 - [ ] Cartea: copertă, foaie, pagină, text, ilustrații <sub>`0-romana-cartea`</sub>
-- [ ] Litere mari și mici de tipar: A a, E e, I i, O o, U u, Ă ă, Î î, Â â <sub>`0-romana-litere-tipar-vocale`</sub>
+- [x] Litere mari și mici de tipar: A a, E e, I i, O o, U u, Ă ă, Î î, Â â <sub>`0-romana-litere-tipar-vocale`</sub> → 🎬 `cp-litere-vocale`
 - [ ] Litere de tipar (I): M, N, R, C, L, S, T, P, Ș, Ț <sub>`0-romana-litere-tipar-consoane-1`</sub>
 - [ ] Litere de tipar (II): D, V, Z, B, F, G, H, J, X, K, Q, W, Y <sub>`0-romana-litere-tipar-consoane-2`</sub>
 - [ ] Citim cuvinte pe etichete și numele nostru <sub>`0-romana-etichete`</sub>
@@ -108,7 +108,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Matematică și explorarea mediului
 
-17/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+22/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
 
 **Numerele naturale de la 0 la 31**
 
@@ -139,11 +139,11 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Măsurări: lungime, timp, bani**
 
-- [ ] Mai lung, mai scurt: măsurăm cu palma și cu creionul <sub>`0-matematica-lungime-nonstandard`</sub>
-- [ ] Ziua: dimineața, prânzul, seara; ieri, azi, mâine <sub>`0-matematica-ziua-ieri-azi-maine`</sub>
-- [ ] Zilele săptămânii <sub>`0-matematica-zilele-saptamanii`</sub>
-- [ ] Lunile anului <sub>`0-matematica-lunile-anului`</sub>
-- [ ] Cele patru anotimpuri: denumire și ordine <sub>`0-matematica-anotimpurile`</sub>
+- [x] Mai lung, mai scurt: măsurăm cu palma și cu creionul <sub>`0-matematica-lungime-nonstandard`</sub> → 🎬 `cp-lungime`
+- [x] Ziua: dimineața, prânzul, seara; ieri, azi, mâine <sub>`0-matematica-ziua-ieri-azi-maine`</sub> → 🎬 `cp-ziua`
+- [x] Zilele săptămânii <sub>`0-matematica-zilele-saptamanii`</sub> → 🎬 `cp-saptamana`
+- [x] Lunile anului <sub>`0-matematica-lunile-anului`</sub> → 🎬 `cp-lunile`
+- [x] Cele patru anotimpuri: denumire și ordine <sub>`0-matematica-anotimpurile`</sub> → 🎬 `cp-anotimpuri`
 - [ ] Banii noștri: bancnotele de 1 leu, 5 lei și 10 lei <sub>`0-matematica-bancnotele-1-5-10-lei`</sub>
 - [ ] La magazin: schimburi echivalente până la 31 de lei <sub>`0-matematica-la-magazin-0-31`</sub>
 
