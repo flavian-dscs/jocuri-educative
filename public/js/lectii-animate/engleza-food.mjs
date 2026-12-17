@@ -21,10 +21,10 @@ export const PASI = [
   { cap: 2, c: 'B', poza: 'arata', t: 'Acum spunem câți ani are. Tom are șapte ani: He is seven.', s: { obiecte: [TOM, { k: 'n7', w: '7', box: true, m: 40, x: 180, y: 270 }], creta: [] } },
   { c: 'B', poza: 'arata', t: 'Pentru o fată spunem She. Ana are opt ani: She is eight.', s: { obiecte: [TOM, ANA, { k: 'n7', w: '7', box: true, m: 40, x: 180, y: 270 }, { k: 'n8', w: '8', box: true, m: 40, x: 444, y: 270 }] } },
   { c: 'B', q: { text: 'Pentru Tom spunem…', rostit: 'Pentru Tom spunem He sau She?', var: ['He', 'She'], corect: 'He', bine: 'Very good! Tom este băiat: He.', rau: 'Pentru un băiat spunem He, pentru o fată spunem She.' }, s: { obiecte: cu([TOM, ANA], 'tom', { lumina: true }) } },
-  { cap: 3, c: 'B', poza: 'arata', t: 'Și spunem ce îi place. Lui Tom îi plac merele: He likes apples.', s: { obiecte: [TOM, MERE], creta: ['He likes apples.'], cretaY: 40 } },
+  { cap: 3, c: 'B', poza: 'arata', t: 'Și spunem ce îi place. Lui Tom îi plac merele: He likes apples.', s: { obiecte: [{ ...TOM, x: 470 }, { ...MERE, x: 470, y: 270 }], creta: ['He likes apples.'], cretaY: 170 } },
   { c: 'C', poza: 'bucuros', t: 'Și Anei îi place tortul! She likes cake!', s: { obiecte: [TOM, ANA, MERE, TORT], creta: [] } },
-  { c: 'B', poza: 'bucuros', t: 'Perfect! Acum îi prezentăm pe toți: This is Ana. She is eight. She likes cake.', s: { obiecte: [{ ...ANA, x: 150 }, { ...TORT, x: 150 }], creta: ['This is Ana.', 'She is eight.', 'She likes cake.'], cretaY: 110 } },
-  { c: 'B', q: { text: '👦🍎 Ce îi place lui Tom?', rostit: 'Ce îi place lui Tom?', var: ['He likes apples.', 'She likes cake.', 'He is seven.'], corect: 'He likes apples.', bine: 'Well done! He likes apples.', rau: 'Lui Tom îi plac merele: He likes apples.' }, s: { obiecte: [TOM, MERE] } },
+  { c: 'B', poza: 'bucuros', t: 'Perfect! Acum îi prezentăm pe toți: This is Ana. She is eight. She likes cake.', s: { obiecte: [{ ...ANA, x: 480 }, { ...TORT, x: 480, y: 280 }], creta: ['This is Ana.', 'She is eight.', 'She likes cake.'], cretaY: 110 } },
+  { c: 'B', q: { text: '👦🍎 Ce îi place lui Tom?', rostit: 'Ce îi place lui Tom?', var: ['He likes apples.', 'She likes cake.', 'He is seven.'], corect: 'He likes apples.', bine: 'Well done! He likes apples.', rau: 'Lui Tom îi plac merele: He likes apples.' }, s: { obiecte: [TOM, MERE], creta: [] } },
   { cap: 4, c: 'B', poza: 'arata', t: 'Așa prezentăm un prieten: cum îl cheamă, câți ani are și ce îi place.', s: { obiecte: [], card: { titlu: '⭐ This is Tom!', randuri: ['This is Tom. 👦', 'He is seven. / She is eight.', 'He likes apples. / She likes cake.'] } } },
   FINAL,
 ];

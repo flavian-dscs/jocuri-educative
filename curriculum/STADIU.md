@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**54 din 1308 lecții din programă au lecție animată publicată (4%).**
+**66 din 1308 lecții din programă au lecție animată publicată (5%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -11,10 +11,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| Comunicare în limba română | [6/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [4/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 17/142 |
-| Limba și literatura română |  |  |  | [0/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 0/76 |
-| Matematică |  |  |  | [0/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 0/89 |
-| Matematică și explorarea mediului | [7/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 25/156 |
+| Comunicare în limba română | [9/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 21/142 |
+| Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
+| Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
+| Matematică și explorarea mediului | [10/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 28/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
@@ -49,12 +49,12 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Comunicare în limba română
 
-6/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+9/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
 
 **Ne cunoaștem și vorbim împreună**
 
-- [ ] Bună dimineața! La revedere! Salutăm persoanele cunoscute <sub>`0-romana-salutul`</sub>
-- [ ] Eu sunt...: mă prezint (nume, vârstă, familie) <sub>`0-romana-ne-prezentam`</sub>
+- [x] Bună dimineața! La revedere! Salutăm persoanele cunoscute <sub>`0-romana-salutul`</sub> → 🎬 `cp-salutul`
+- [x] Eu sunt...: mă prezint (nume, vârstă, familie) <sub>`0-romana-ne-prezentam`</sub> → 🎬 `cp-ne-prezentam`
 - [ ] Ce este? Cine este? Numim obiecte și persoane <sub>`0-romana-ce-este-cine-este`</sub>
 - [ ] Te rog și mulțumesc: formulăm o rugăminte <sub>`0-romana-te-rog-multumesc`</sub>
 - [ ] Dialog despre jocuri și jucării <sub>`0-romana-dialog-jocuri-jucarii`</sub>
@@ -81,7 +81,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Silabele: batem din palme <sub>`0-romana-silabe`</sub> → 🎬 `cp-silabe`
 - [ ] Cuvinte cu una, două sau trei silabe <sub>`0-romana-una-doua-trei-silabe`</sub>
 - [x] Cu ce sunet începe cuvântul? <sub>`0-romana-sunetul-initial`</sub> → 🎬 `cp-primul-sunet`
-- [ ] Cu ce sunet se termină cuvântul? <sub>`0-romana-sunetul-final`</sub>
+- [x] Cu ce sunet se termină cuvântul? <sub>`0-romana-sunetul-final`</sub> → 🎬 `cp-sunetul-final`
 - [x] Cuvinte care rimează <sub>`0-romana-rime`</sub> → 🎬 `cp-rime`
 - [ ] Cuvinte cu sens asemănător <sub>`0-romana-sens-asemanator`</sub>
 - [ ] Cuvinte cu sens opus <sub>`0-romana-sens-opus`</sub>
@@ -108,15 +108,15 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Matematică și explorarea mediului
 
-7/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+10/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
 
 **Numerele naturale de la 0 la 31**
 
 - [x] Numărăm obiecte până la 10: câte sunt? <sub>`0-matematica-numaram-0-10`</sub> → 🎬 `cp-numaram-10`
 - [x] Cifrele de la 0 la 9: recunoaștere și scriere <sub>`0-matematica-cifrele-0-9`</sub> → 🎬 `cp-numaram-10`
 - [x] Mai multe, mai puține, tot atâtea <sub>`0-matematica-mai-multe-mai-putine`</sub> → 🎬 `cp-mai-multe`
-- [ ] Comparăm și ordonăm numerele de la 0 la 10; vecinii unui număr <sub>`0-matematica-comparare-ordonare-0-10`</sub>
-- [ ] Numerele de la 10 la 20: o zece și unități <sub>`0-matematica-numere-10-20`</sub>
+- [x] Comparăm și ordonăm numerele de la 0 la 10; vecinii unui număr <sub>`0-matematica-comparare-ordonare-0-10`</sub> → 🎬 `cp-comparam-10`
+- [x] Numerele de la 10 la 20: o zece și unități <sub>`0-matematica-numere-10-20`</sub> → 🎬 `cp-numere-10-20`
 - [ ] Numerele de la 20 la 31 <sub>`0-matematica-numere-20-31`</sub>
 - [ ] Axa numerelor până la 31: ordonare crescătoare și descrescătoare <sub>`0-matematica-axa-numerelor-0-31`</sub>
 
@@ -124,7 +124,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Adunarea până la 10, prin numărare: semnul + <sub>`0-matematica-adunarea-0-10`</sub> → 🎬 `cp-adunare`
 - [x] Scăderea până la 10, prin numărare: semnul − <sub>`0-matematica-scaderea-0-10`</sub> → 🎬 `cp-scadere`
-- [ ] Compunem și descompunem numerele până la 10 <sub>`0-matematica-descompunere-0-10`</sub>
+- [x] Compunem și descompunem numerele până la 10 <sub>`0-matematica-descompunere-0-10`</sub> → 🎬 `cp-descompunere`
 - [ ] Adunăm și scădem 1–5 unități până la 31, fără trecere peste 10 <sub>`0-matematica-adunare-scadere-0-31-fara`</sub>
 - [ ] Adunăm și scădem trecând peste 10 și peste 20, cu obiecte <sub>`0-matematica-adunare-scadere-0-31-cu`</sub>
 - [ ] Grupuri egale: adunări repetate și numărare cu pas <sub>`0-matematica-adunari-repetate`</sub>
@@ -671,7 +671,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a II-a · Comunicare în limba română
 
-4/48 gata · 1 în lucru · 6 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+5/48 gata · 6 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
 
 **Comunicăm politicos**
 
@@ -723,7 +723,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [ ] â sau î? <sub>`2-romana-a-i-din`</sub>
 - [ ] Litera x: cs sau gz <sub>`2-romana-litera-x`</sub>
 - [ ] într-un, într-o, dintr-un, dintr-o <sub>`2-romana-intr-un-dintr-un`</sub>
-- [ ] 🟡 sa sau s-a? sau sau s-au? <sub>`2-romana-sa-s-a-sau-s-au`</sub> → 🎬 `cl2-ortograme`
+- [x] sa sau s-a? sau sau s-au? <sub>`2-romana-sa-s-a-sau-s-au`</sub> → 🎬 `cl2-ortograme`
 - [ ] Semnul exclamării <sub>`2-romana-semnul-exclamarii`</sub>
 - [ ] Virgula: când chemăm pe cineva și când enumerăm <sub>`2-romana-virgula`</sub>
 - [ ] Două puncte <sub>`2-romana-doua-puncte`</sub>
@@ -992,7 +992,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Limba și literatura română
 
-0/41 gata · 2 în lucru · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
+2/41 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
 
 **Citim și ascultăm cu atenție**
 
@@ -1046,16 +1046,16 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Observăm cum funcționează limba**
 
-- [ ] 🟡 Substantivul: cuvintele care numesc ființe, lucruri, fenomene <sub>`3-romana-substantivul`</sub> → 🎬 `cl3-substantivul`
+- [x] Substantivul: cuvintele care numesc ființe, lucruri, fenomene <sub>`3-romana-substantivul`</sub> → 🎬 `cl3-substantivul`
 - [ ] Unul sau mai mulți: numărul (singular, plural) <sub>`3-romana-numarul`</sub>
 - [ ] Un băiat, o fată: genul cuvintelor <sub>`3-romana-genul`</sub>
 - [ ] Adjectivul calificativ: cum este? <sub>`3-romana-adjectivul`</sub>
 - [ ] Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele <sub>`3-romana-pronumele-personal`</sub>
-- [ ] 🟡 Verbul: ce face? Cuvinte care arată acțiuni <sub>`3-romana-verbul`</sub> → 🎬 `cl3-verbul`
+- [x] Verbul: ce face? Cuvinte care arată acțiuni <sub>`3-romana-verbul`</sub> → 🎬 `cl3-verbul`
 
 ### Clasa a III-a · Matematică
 
-0/43 gata · 3 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+3/43 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 10 000**
 
@@ -1098,8 +1098,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Fracții subunitare și echiunitare cu numitorul mai mic sau egal cu 10**
 
-- [ ] 🟡 Părți ale întregului: doimea, treimea, sfertul… zecimea <sub>`3-matematica-diviziuni-intreg`</sub> → 🎬 `cl3-fractii`
-- [ ] 🟡 Fracția: numărătorul și numitorul; fracții subunitare și echiunitare <sub>`3-matematica-fractia-numarator-numitor`</sub> → 🎬 `cl3-fractii`
+- [x] Părți ale întregului: doimea, treimea, sfertul… zecimea <sub>`3-matematica-diviziuni-intreg`</sub> → 🎬 `cl3-fractii`
+- [x] Fracția: numărătorul și numitorul; fracții subunitare și echiunitare <sub>`3-matematica-fractia-numarator-numitor`</sub> → 🎬 `cl3-fractii`
 - [ ] Compararea și ordonarea fracțiilor cu același numitor <sub>`3-matematica-comparare-fractii-acelasi-numitor`</sub>
 - [ ] Fracții ca sumă de părți cu același numitor (intuitiv) <sub>`3-matematica-fractii-suma-intuitiv`</sub>
 
@@ -1110,7 +1110,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [ ] Unghiul <sub>`3-matematica-unghiul`</sub>
 - [ ] Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub>
 - [ ] Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub>
-- [ ] 🟡 Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru`
+- [x] Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru`
 - [ ] Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub>
 
 **Unități și instrumente de măsură**

@@ -21,14 +21,18 @@
       {
        "id": "0-romana-salutul",
        "titlu": "Bună dimineața! La revedere! Salutăm persoanele cunoscute",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-salutul"
+       ]
       },
       {
        "id": "0-romana-ne-prezentam",
        "titlu": "Eu sunt...: mă prezint (nume, vârstă, familie)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-ne-prezentam"
+       ]
       },
       {
        "id": "0-romana-ce-este-cine-este",
@@ -175,8 +179,10 @@
       {
        "id": "0-romana-sunetul-final",
        "titlu": "Cu ce sunet se termină cuvântul?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sunetul-final"
+       ]
       },
       {
        "id": "0-romana-rime",
@@ -298,7 +304,7 @@
     }
    ],
    "total": 40,
-   "gata": 6,
+   "gata": 9,
    "lucru": 0
   },
   {
@@ -969,7 +975,7 @@
       {
        "id": "2-romana-sa-s-a-sau-s-au",
        "titlu": "sa sau s-a? sau sau s-au?",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl2-ortograme"
        ]
@@ -1050,8 +1056,8 @@
     }
    ],
    "total": 48,
-   "gata": 4,
-   "lucru": 1
+   "gata": 5,
+   "lucru": 0
   },
   {
    "clasa": 3,
@@ -1314,7 +1320,7 @@
       {
        "id": "3-romana-substantivul",
        "titlu": "Substantivul: cuvintele care numesc ființe, lucruri, fenomene",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-substantivul"
        ]
@@ -1346,7 +1352,7 @@
       {
        "id": "3-romana-verbul",
        "titlu": "Verbul: ce face? Cuvinte care arată acțiuni",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-verbul"
        ]
@@ -1355,8 +1361,8 @@
     }
    ],
    "total": 41,
-   "gata": 0,
-   "lucru": 2
+   "gata": 2,
+   "lucru": 0
   },
   {
    "clasa": 4,
@@ -1818,7 +1824,7 @@
       {
        "id": "3-matematica-diviziuni-intreg",
        "titlu": "Părți ale întregului: doimea, treimea, sfertul… zecimea",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-fractii"
        ]
@@ -1826,7 +1832,7 @@
       {
        "id": "3-matematica-fractia-numarator-numitor",
        "titlu": "Fracția: numărătorul și numitorul; fracții subunitare și echiunitare",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-fractii"
        ]
@@ -1882,7 +1888,7 @@
       {
        "id": "3-matematica-perimetrul",
        "titlu": "Perimetrul",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-perimetru"
        ]
@@ -1957,8 +1963,8 @@
     }
    ],
    "total": 43,
-   "gata": 0,
-   "lucru": 3
+   "gata": 3,
+   "lucru": 0
   },
   {
    "clasa": 4,
@@ -2354,14 +2360,18 @@
       {
        "id": "0-matematica-comparare-ordonare-0-10",
        "titlu": "Comparăm și ordonăm numerele de la 0 la 10; vecinii unui număr",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-comparam-10"
+       ]
       },
       {
        "id": "0-matematica-numere-10-20",
        "titlu": "Numerele de la 10 la 20: o zece și unități",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-numere-10-20"
+       ]
       },
       {
        "id": "0-matematica-numere-20-31",
@@ -2400,8 +2410,10 @@
       {
        "id": "0-matematica-descompunere-0-10",
        "titlu": "Compunem și descompunem numerele până la 10",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-descompunere"
+       ]
       },
       {
        "id": "0-matematica-adunare-scadere-0-31-fara",
@@ -2657,7 +2669,7 @@
     }
    ],
    "total": 44,
-   "gata": 7,
+   "gata": 10,
    "lucru": 0
   },
   {

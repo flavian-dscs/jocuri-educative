@@ -6,7 +6,7 @@ export const CAPITOLE = ['Pornim', 'Părți egale', 'Încearcă tu', 'Regula'];
 
 // o pizza (cerc) tăiată în `n` felii egale, din care `col` sunt colorate
 const pizza = (n, col) => {
-  const felii = Array.from({ length: n }, (_, i) => {
+  const felii = n === 1 ? `<circle cx="60" cy="60" r="52" fill="${col ? '#f97316' : '#fef3c7'}" stroke="#7c2d12" stroke-width="2.5"/>` : Array.from({ length: n }, (_, i) => {
     const a0 = (i / n) * 2 * Math.PI - Math.PI / 2, a1 = ((i + 1) / n) * 2 * Math.PI - Math.PI / 2;
     const p = (a) => `${(60 + 52 * Math.cos(a)).toFixed(1)},${(60 + 52 * Math.sin(a)).toFixed(1)}`;
     return `<path d="M60,60 L${p(a0)} A52,52 0 ${1 / n > 0.5 ? 1 : 0} 1 ${p(a1)} Z" fill="${i < col ? '#f97316' : '#fef3c7'}" stroke="#7c2d12" stroke-width="2.5"/>`;
