@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**111 din 1308 lecții din programă au lecție animată publicată (8%).**
+**119 din 1308 lecții din programă au lecție animată publicată (9%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -11,7 +11,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| Comunicare în limba română | [20/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 32/142 |
+| Comunicare în limba română | [28/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 40/142 |
 | Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
 | Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 62/156 |
@@ -49,7 +49,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Comunicare în limba română
 
-20/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+28/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
 
 **Ne cunoaștem și vorbim împreună**
 
@@ -57,26 +57,26 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Eu sunt...: mă prezint (nume, vârstă, familie) <sub>`0-romana-ne-prezentam`</sub> → 🎬 `cp-ne-prezentam`
 - [x] Ce este? Cine este? Numim obiecte și persoane <sub>`0-romana-ce-este-cine-este`</sub> → 🎬 `cp-ce-este`
 - [x] Te rog și mulțumesc: formulăm o rugăminte <sub>`0-romana-te-rog-multumesc`</sub> → 🎬 `cp-te-rog`
-- [ ] Dialog despre jocuri și jucării <sub>`0-romana-dialog-jocuri-jucarii`</sub>
-- [ ] Dialog despre familie, prieteni și animale <sub>`0-romana-dialog-familie-prieteni-animale`</sub>
-- [ ] Dialog despre igienă: mâncăm sănătos, ne spălăm pe mâini <sub>`0-romana-dialog-igiena`</sub>
-- [ ] Vorbim clar: onomatopee, numărători și jocuri de dicție <sub>`0-romana-vorbim-clar`</sub>
-- [ ] Spunem, întrebăm, ne bucurăm: același mesaj cu altă intonație <sub>`0-romana-spunem-intrebam-ne-miram`</sub>
+- [x] Dialog despre jocuri și jucării <sub>`0-romana-dialog-jocuri-jucarii`</sub> → 🎬 `cp-dialog-jucarii`
+- [x] Dialog despre familie, prieteni și animale <sub>`0-romana-dialog-familie-prieteni-animale`</sub> → 🎬 `cp-dialog-familie`
+- [x] Dialog despre igienă: mâncăm sănătos, ne spălăm pe mâini <sub>`0-romana-dialog-igiena`</sub> → 🎬 `cp-dialog-igiena`
+- [x] Vorbim clar: onomatopee, numărători și jocuri de dicție <sub>`0-romana-vorbim-clar`</sub> → 🎬 `cp-vorbim-clar`
+- [x] Spunem, întrebăm, ne bucurăm: același mesaj cu altă intonație <sub>`0-romana-spunem-intrebam-ne-miram`</sub> → 🎬 `cp-intonatia`
 
 **Ascultăm și povestim**
 
-- [ ] Despre ce este vorba? Adevărat sau fals <sub>`0-romana-despre-ce-este-vorba`</sub>
+- [x] Despre ce este vorba? Adevărat sau fals <sub>`0-romana-despre-ce-este-vorba`</sub> → 🎬 `cp-adevarat-fals`
 - [x] Ascultăm povestea: Cine? Ce? Unde? Cum? <sub>`0-romana-cine-ce-unde-cum`</sub> → 🎬 `cp-intrebari`
 - [x] Personajele poveștilor: cum sunt, ce fac <sub>`0-romana-personajele`</sub> → 🎬 `cp-personajele`
 - [x] Întâi, apoi, la sfârșit: ordonăm întâmplările <sub>`0-romana-intai-apoi-la-sfarsit`</sub> → 🎬 `cp-ordinea`
-- [ ] Povestim după imagini <sub>`0-romana-povestirea-dupa-imagini`</sub>
+- [x] Povestim după imagini <sub>`0-romana-povestirea-dupa-imagini`</sub> → 🎬 `cp-povestim-imagini`
 - [x] Ghicitori: descoperim mesajul ascuns <sub>`0-romana-ghicitori`</sub> → 🎬 `cp-ghicitori`
 
 **Propoziția, cuvântul, silaba, sunetul**
 
 - [x] Propoziția și cuvintele: câte cuvinte am auzit? <sub>`0-romana-propozitia-cuvinte`</sub> → 🎬 `cp-propozitia`
 - [x] Locul cuvintelor în propoziție <sub>`0-romana-locul-cuvintelor`</sub> → 🎬 `cp-locul-cuvintelor`
-- [ ] Formulăm propoziții după imagini <sub>`0-romana-formulam-propozitii`</sub>
+- [x] Formulăm propoziții după imagini <sub>`0-romana-formulam-propozitii`</sub> → 🎬 `cp-formulam-propozitii`
 - [ ] Cuvântul: fiecare cuvânt înseamnă ceva <sub>`0-romana-cuvantul`</sub>
 - [x] Silabele: batem din palme <sub>`0-romana-silabe`</sub> → 🎬 `cp-silabe`
 - [x] Cuvinte cu una, două sau trei silabe <sub>`0-romana-una-doua-trei-silabe`</sub> → 🎬 `cp-silabe-sortam`

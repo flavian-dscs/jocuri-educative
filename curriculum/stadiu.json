@@ -53,32 +53,42 @@
       {
        "id": "0-romana-dialog-jocuri-jucarii",
        "titlu": "Dialog despre jocuri și jucării",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-dialog-jucarii"
+       ]
       },
       {
        "id": "0-romana-dialog-familie-prieteni-animale",
        "titlu": "Dialog despre familie, prieteni și animale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-dialog-familie"
+       ]
       },
       {
        "id": "0-romana-dialog-igiena",
        "titlu": "Dialog despre igienă: mâncăm sănătos, ne spălăm pe mâini",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-dialog-igiena"
+       ]
       },
       {
        "id": "0-romana-vorbim-clar",
        "titlu": "Vorbim clar: onomatopee, numărători și jocuri de dicție",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-vorbim-clar"
+       ]
       },
       {
        "id": "0-romana-spunem-intrebam-ne-miram",
        "titlu": "Spunem, întrebăm, ne bucurăm: același mesaj cu altă intonație",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-intonatia"
+       ]
       }
      ]
     },
@@ -89,8 +99,10 @@
       {
        "id": "0-romana-despre-ce-este-vorba",
        "titlu": "Despre ce este vorba? Adevărat sau fals",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-adevarat-fals"
+       ]
       },
       {
        "id": "0-romana-cine-ce-unde-cum",
@@ -119,8 +131,10 @@
       {
        "id": "0-romana-povestirea-dupa-imagini",
        "titlu": "Povestim după imagini",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-povestim-imagini"
+       ]
       },
       {
        "id": "0-romana-ghicitori",
@@ -155,8 +169,10 @@
       {
        "id": "0-romana-formulam-propozitii",
        "titlu": "Formulăm propoziții după imagini",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-formulam-propozitii"
+       ]
       },
       {
        "id": "0-romana-cuvantul",
@@ -326,7 +342,7 @@
     }
    ],
    "total": 40,
-   "gata": 20,
+   "gata": 28,
    "lucru": 0
   },
   {
