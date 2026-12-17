@@ -264,6 +264,7 @@
     return peLitere(String(t ?? '').replace(/_{2,}/g, ' ... '))
       .replace(/<\/?[a-z][^<>]*>/gi, ' ')
       .replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]/gu, ' ')
+      .replace(/(\d)\s*\/\s*(?=\d)/g, '$1 supra ') // fracțiile: „7/10” → „7 supra 10”
       .replace(/(\d)\s*[x×·]\s*(?=\d)/g, '$1 ori ')
       .replace(/(\d)(?:\s+:\s+|\s*÷\s*)(?=\d)/g, '$1 împărțit la ') // „7:30” e o oră
       .replace(/\+/g, ' plus ')

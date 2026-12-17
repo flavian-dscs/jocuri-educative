@@ -51,6 +51,7 @@ function semne(t) {
   const singur = SEMN_SINGUR[s.replace(/[.!?]$/, '').trim()];
   if (singur) return `${singur}.`;
   return s
+    .replace(/(\d)\s*\/\s*(?=\d)/g, '$1 supra ') // fracțiile: „7/10” → „7 supra 10” (altfel bara se pierdea: „șapte zece”)
     .replace(/(\d)\s*[x×·*]\s*(?=\d)/g, '$1 ori ')
     .replace(/(\d)(?:\s+:\s+|\s*÷\s*)(?=\d)/g, '$1 împărțit la ') // „12 : 3” (cu spații; „7:30” e o oră)
     .replace(/\+/g, ' plus ')
@@ -96,7 +97,7 @@ const numar = (x) => {
   return inCuvinte(n) + (z ? ` virgulă ${z.length > 2 ? [...z].map((c) => UNITATI[c]).join(' ') : inCuvinte(Number(z))}` : '');
 };
 // doar numere și „operații” (variantele de răspuns, „3 plus 4”, „ce număr vine după 7”)
-const DOAR_CALCUL = /^(?:[\d,.\s?!:;()-]|plus|minus|ori|împărțit|la|egal|cât|cu|ce|număr|mai|mic|mare|decât|sau|și|este)*$/iu;
+const DOAR_CALCUL = /^(?:[\d,.\s?!:;()-]|plus|minus|ori|împărțit|supra|la|egal|cât|cu|ce|număr|mai|mic|mare|decât|sau|și|este)*$/iu;
 /** Ce i se trimite lui ElevenLabs: `{ text, norm }` (norm: să citească el numerele din propoziție). */
 function deRostit(t) {
   if (!/\d/.test(t)) return { text: t, norm: false };

@@ -90,6 +90,7 @@ export function variantaRostita(v) {
   const singur = SEMN_SINGUR[String(v).trim()];
   if (singur) return `${singur}.`;
   let t = pronunta(String(v).replace(FARA_EMOJI, ' '))
+    .replace(/(\d)\s*\/\s*(?=\d)/g, '$1 supra ') // fracțiile: „3/4” → „trei supra patru”
     .replace(/(\d)\s*[×·]\s*(?=\d)/g, '$1 ori ')
     .replace(/(\d)(?:\s+:\s+|\s*÷\s*)(?=\d)/g, '$1 împărțit la ')
     .replace(/\s*=\s*/g, ' egal ')
@@ -101,7 +102,7 @@ export function variantaRostita(v) {
     const x = Number(n);
     return x === 1 ? `un ${unu}` : `${inCuvinte(x, !!neutru)} ${x >= 20 && (x % 100 === 0 || x % 100 >= 20) ? 'de ' : ''}${multe}`;
   }).replace(/\b(ora) (\d{1,2})\b/gi, (_, o, n) => `${o} ${Number(n) === 1 ? 'unu' : inCuvinte(Number(n), true)}`);
-  if (/\d/.test(t) && /^(?:[\d,.\s?-]|plus|minus|ori|împărțit|la|egal|mai|mic|mare|decât|și|sau)*$/iu.test(t)) {
+  if (/\d/.test(t) && /^(?:[\d,.\s?-]|plus|minus|ori|împărțit|supra|la|egal|mai|mic|mare|decât|și|sau)*$/iu.test(t)) {
     t = t.replace(/(\d)\.(?=\d{3}\b)/g, '$1').replace(/(\d)\s*-\s*(?=\d)/g, '$1 minus ').replace(/\d+(?:,\d+)?/g, numarCuvinte).replace(/\s+/g, ' ').trim();
     t = t[0].toUpperCase() + t.slice(1);
   }
