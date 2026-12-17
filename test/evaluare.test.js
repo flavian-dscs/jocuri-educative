@@ -173,7 +173,7 @@ test('testul de unitate: aceleași întrebări, rezultat pe fiecare copil, calif
     assert.ok(ua.deAjutat.includes(elevi[3].id), 'sub 60% → de ajutat');
     assert.ok(!ua.deAjutat.includes(elevi[4].id), '80% nu');
     assert.ok(!ua.deAjutat.includes(elevi[5].id), 'prea puține răspunsuri');
-    assert.equal(ua.lectii.find((l) => l.id === '2-matematica-adunare-0-100-cu').animata.id, 'peste-10', 'lecția animată a lecției');
+    assert.equal(ua.lectii.find((l) => l.id === '2-matematica-termen-necunoscut').animata.id, 'cl2-termen-necunoscut', 'lecția animată a lecției');
     assert.ok(um.unitati.some((x) => x.n === 0), 'unitățile nelucrate apar și ele');
 
 

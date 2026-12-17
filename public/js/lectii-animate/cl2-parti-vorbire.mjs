@@ -1,7 +1,7 @@
-// Comunicare în limba română, clasa a II-a: Cuvinte care denumesc obiecte, însușiri și acțiuni. Profesor: Bipo.
+// Limba și literatura română, clasa a III-a (introducere în părțile de vorbire): Cuvinte care denumesc obiecte, însușiri și acțiuni. Profesor: Bipo.
 import { FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cl2-parti-vorbire', titlu: 'Obiecte, însușiri și acțiuni', icon: '🏷️', clasa: 2, materie: 'romana', mascota: 'bipo', catalog: '2-romana-parti-vorbire-2', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'cl2-parti-vorbire', titlu: 'Obiecte, însușiri și acțiuni', icon: '🏷️', clasa: 3, materie: 'romana', mascota: 'bipo', catalog: null, joc: '/games/academia-cuvintelor/' };
 export const CAPITOLE = ['Pornim', 'Trei familii', 'Încearcă tu', 'Regula'];
 
 const CUL = { obiect: '#bfdbfe', insusire: '#fde68a', actiune: '#bbf7d0' };

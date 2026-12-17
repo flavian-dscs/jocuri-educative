@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**50 din 1308 lecții din programă au lecție animată publicată (4%).**
+**54 din 1308 lecții din programă au lecție animată publicată (4%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -11,16 +11,16 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| Comunicare în limba română | [6/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [8/54](#clasa-i-comunicare-in-limba-romana) | [3/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 17/142 |
+| Comunicare în limba română | [6/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [4/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 17/142 |
 | Limba și literatura română |  |  |  | [0/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 0/76 |
 | Matematică |  |  |  | [0/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 0/89 |
-| Matematică și explorarea mediului | [8/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [9/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 25/156 |
+| Matematică și explorarea mediului | [7/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 25/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
-| Educație civică |  |  |  | [1/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 1/36 |
+| Educație civică |  |  |  | [2/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 2/36 |
 | Dezvoltare personală | [0/16](#clasa-pregatitoare-dezvoltare-personala) | [0/8](#clasa-i-dezvoltare-personala) | [1/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 1/32 |
-| Comunicare în limba modernă 1 | [0/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [0/8](#clasa-i-comunicare-in-limba-moderna-1) | [0/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 0/24 |
+| Comunicare în limba modernă 1 | [0/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [2/8](#clasa-i-comunicare-in-limba-moderna-1) | [1/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 3/24 |
 | Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
 | Arte vizuale și abilități practice | [0/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [0/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 1/64 |
 | Muzică și mișcare | [0/16](#clasa-pregatitoare-muzica-si-miscare) | [0/16](#clasa-i-muzica-si-miscare) | [1/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 1/69 |
@@ -74,7 +74,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Propoziția, cuvântul, silaba, sunetul**
 
-- [x] Propoziția și cuvintele: câte cuvinte am auzit? <sub>`0-romana-propozitia-cuvinte`</sub> → 🎬 `cp-propozitia` ⚠️
+- [x] Propoziția și cuvintele: câte cuvinte am auzit? <sub>`0-romana-propozitia-cuvinte`</sub> → 🎬 `cp-propozitia`
 - [ ] Locul cuvintelor în propoziție <sub>`0-romana-locul-cuvintelor`</sub>
 - [ ] Formulăm propoziții după imagini <sub>`0-romana-formulam-propozitii`</sub>
 - [ ] Cuvântul: fiecare cuvânt înseamnă ceva <sub>`0-romana-cuvantul`</sub>
@@ -108,7 +108,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Matematică și explorarea mediului
 
-8/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+7/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
 
 **Numerele naturale de la 0 la 31**
 
@@ -132,8 +132,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Orientare spațială și figuri geometrice**
 
-- [x] Unde este? În, pe, deasupra, dedesubt, lângă, în față, în spate <sub>`0-matematica-pozitii-in-pe-sub`</sub> → 🎬 `cp-pozitii` ⚠️
-- [x] Sus, jos, stânga, dreapta; orizontal, vertical, oblic <sub>`0-matematica-sus-jos-stanga-dreapta`</sub> → 🎬 `cp-pozitii` ⚠️
+- [ ] Unde este? În, pe, deasupra, dedesubt, lângă, în față, în spate <sub>`0-matematica-pozitii-in-pe-sub`</sub>
+- [x] Sus, jos, stânga, dreapta; orizontal, vertical, oblic <sub>`0-matematica-sus-jos-stanga-dreapta`</sub> → 🎬 `cp-pozitii`
 - [x] Pătratul, dreptunghiul, triunghiul și cercul: denumire și conturare <sub>`0-matematica-figuri-plane`</sub> → 🎬 `cp-forme`
 - [ ] Cubul, cuboidul și sfera <sub>`0-matematica-corpuri`</sub>
 
@@ -364,7 +364,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa I · Comunicare în limba română
 
-8/54 gata · 7 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+7/54 gata · 7 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
 
 **Vorbim și ascultăm**
 
@@ -385,7 +385,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Cuvântul: un grup de sunete care are înțeles <sub>`1-romana-cuvantul-sunete-inteles`</sub> → 🎬 `cl1-ordinea-cuvintelor`
 - [ ] Silaba: despărțim cuvintele în silabe <sub>`1-romana-silaba`</sub>
 - [ ] Sunetele din cuvânt: primul, ultimul, al câtelea? <sub>`1-romana-sunetele-cuvantului`</sub>
-- [x] Sunete pe care le putem cânta și sunete care se opresc <sub>`1-romana-sunete-care-se-canta`</sub> → 🎬 `cl1-vocale` ⚠️
+- [ ] Sunete pe care le putem cânta și sunete care se opresc <sub>`1-romana-sunete-care-se-canta`</sub>
 - [ ] Schimbăm un sunet, se schimbă cuvântul <sub>`1-romana-schimbam-un-sunet`</sub>
 - [ ] Scriem pe liniatura tip I: elementele literelor de mână <sub>`1-romana-liniatura-tip-1`</sub>
 
@@ -421,9 +421,9 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Scriem corect**
 
-- [x] Literă mare la începutul propoziției și al titlului <sub>`1-romana-majuscula-propozitie-titlu`</sub> → 🎬 `cl1-litera-mare` ⚠️
-- [x] Literă mare la nume de persoane, animale și locuri <sub>`1-romana-majuscula-nume`</sub> → 🎬 `cl1-litera-mare` ⚠️
-- [x] Punctul și semnul întrebării <sub>`1-romana-punctul-semnul-intrebarii`</sub> → 🎬 `cl1-punctuatie` ⚠️
+- [x] Literă mare la începutul propoziției și al titlului <sub>`1-romana-majuscula-propozitie-titlu`</sub> → 🎬 `cl1-litera-mare`
+- [x] Literă mare la nume de persoane, animale și locuri <sub>`1-romana-majuscula-nume`</sub> → 🎬 `cl1-litera-mare`
+- [x] Punctul și semnul întrebării <sub>`1-romana-punctul-semnul-intrebarii`</sub> → 🎬 `cl1-punctuatie`
 - [ ] Linia de dialog: cine vorbește? <sub>`1-romana-linia-de-dialog`</sub>
 - [ ] Pagina caietului: data, titlul, alineatul <sub>`1-romana-pagina-caietului`</sub>
 - [ ] Copiem, transcriem, scriem după dictare <sub>`1-romana-copiem-transcriem-dictare`</sub>
@@ -443,7 +443,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa I · Matematică și explorarea mediului
 
-9/52 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+10/52 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
 
 **Numerele naturale de la 0 la 100**
 
@@ -451,7 +451,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [ ] Zecile întregi: 10, 20, 30, …, 100 <sub>`1-matematica-zeci-intregi-numere`</sub>
 - [ ] Numerele de la 31 la 100: formare, citire, scriere <sub>`1-matematica-numere-31-100`</sub>
 - [ ] Comparăm numerele până la 100 <sub>`1-matematica-comparare-0-100`</sub>
-- [ ] Ordonăm numerele până la 100 pe axa numerelor <sub>`1-matematica-ordonare-axa-0-100`</sub>
+- [x] Ordonăm numerele până la 100 pe axa numerelor <sub>`1-matematica-ordonare-axa-0-100`</sub> → 🎬 `cl1-vecini`
 - [ ] Numere pare și numere impare <sub>`1-matematica-pare-impare`</sub>
 - [ ] Rotunjim la zeci și estimăm <sub>`1-matematica-rotunjire-zeci`</sub>
 
@@ -460,7 +460,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [ ] Adunarea și scăderea până la 10; termenii, suma, diferența <sub>`1-matematica-adunare-scadere-0-10`</sub>
 - [ ] Adunarea: schimbăm ordinea, grupăm termenii, adunăm cu 0 <sub>`1-matematica-proprietati-adunare`</sub>
 - [ ] Adunarea și scăderea până la 20, fără trecere peste 10 <sub>`1-matematica-adunare-scadere-0-20-fara`</sub>
-- [x] Adunarea cu trecere peste 10: facem întâi 10 <sub>`1-matematica-adunare-0-20-cu`</sub> → 🎬 `peste-10` ⚠️
+- [x] Adunarea cu trecere peste 10: facem întâi 10 <sub>`1-matematica-adunare-0-20-cu`</sub> → 🎬 `peste-10`
 - [x] Scăderea cu trecere peste 10: coborâm întâi la 10 <sub>`1-matematica-scadere-0-20-cu`</sub> → 🎬 `cl1-scadere-20`
 - [x] Adunăm și scădem zeci întregi <sub>`1-matematica-zeci-intregi`</sub> → 🎬 `cl1-zeci-intregi`
 - [ ] Adunarea până la 100, fără trecere peste ordin (în scris) <sub>`1-matematica-adunare-0-100-fara`</sub>
@@ -473,7 +473,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Probleme**
 
-- [x] Probleme care se rezolvă printr-o operație <sub>`1-matematica-probleme-o-operatie`</sub> → 🎬 `cl1-probleme` ⚠️
+- [x] Probleme care se rezolvă printr-o operație <sub>`1-matematica-probleme-o-operatie`</sub> → 🎬 `cl1-probleme`
 - [ ] Probleme care se rezolvă prin două operații <sub>`1-matematica-probleme-doua-operatii`</sub>
 - [ ] Compunem probleme după imagini <sub>`1-matematica-compunem-probleme`</sub>
 
@@ -515,8 +515,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Pământul și Universul**
 
-- [x] Apa îngheață și gheața se topește <sub>`1-matematica-topire-solidificare`</sub> → 🎬 `stiinte-apa` ⚠️
-- [x] Apa fierbe, se evaporă și se condensează <sub>`1-matematica-evaporare-condensare`</sub> → 🎬 `stiinte-apa` ⚠️
+- [x] Apa îngheață și gheața se topește <sub>`1-matematica-topire-solidificare`</sub> → 🎬 `stiinte-apa`
+- [x] Apa fierbe, se evaporă și se condensează <sub>`1-matematica-evaporare-condensare`</sub> → 🎬 `stiinte-apa`
 - [ ] Soarele: sursă de căldură și lumină <sub>`1-matematica-soarele`</sub>
 
 **Forțe, energie și sunete**
@@ -550,16 +550,16 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa I · Comunicare în limba modernă 1
 
-0/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
+2/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
 
 **Saluturi și prezentări**
 
-- [ ] Saluturile zilei: Bună dimineața, Bună ziua, Bună seara, La revedere <sub>`1-limba-moderna-saluturile-zilei`</sub>
+- [x] Saluturile zilei: Bună dimineața, Bună ziua, Bună seara, La revedere <sub>`1-limba-moderna-saluturile-zilei`</sub> → 🎬 `franceza-salut`
 - [ ] Prezentarea: eu și prietenul meu (unde locuiesc, ce îmi place) <sub>`1-limba-moderna-prezentam-pe-cineva`</sub>
 
 **Lumea din jur**
 
-- [ ] Culorile <sub>`1-limba-moderna-culorile`</sub>
+- [x] Culorile <sub>`1-limba-moderna-culorile`</sub> → 🎬 `germana-culori`
 - [ ] Animalele preferate <sub>`1-limba-moderna-animalele-preferate`</sub>
 - [ ] Aici, acolo, la stânga, la dreapta <sub>`1-limba-moderna-aici-acolo-stanga-dreapta`</sub>
 - [ ] Dă-mi, te rog! Cerem politicos un obiect <sub>`1-limba-moderna-da-mi-te-rog`</sub>
@@ -671,7 +671,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a II-a · Comunicare în limba română
 
-3/48 gata · 1 în lucru · 6 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+4/48 gata · 1 în lucru · 6 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
 
 **Comunicăm politicos**
 
@@ -695,7 +695,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Sunete, silabe, cuvinte, propoziții**
 
-- [ ] Sunetele limbii române: vocale și consoane <sub>`2-romana-vocale-consoane`</sub>
+- [x] Sunetele limbii române: vocale și consoane <sub>`2-romana-vocale-consoane`</sub> → 🎬 `cl1-vocale`
 - [ ] Alfabetul și ordinea alfabetică <sub>`2-romana-alfabetul-ordinea-alfabetica`</sub>
 - [x] Despărțirea cuvintelor în silabe la capăt de rând <sub>`2-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl2-despartire-silabe`
 - [ ] Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte <sub>`2-romana-jocuri-cu-cuvinte`</sub>
@@ -787,7 +787,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [ ] Unde se află? Rânduri, coloane și repere <sub>`2-matematica-localizare-rand-coloana`</sub>
 - [ ] Figurile plane, semicercul și axa de simetrie <sub>`2-matematica-figuri-semicerc-simetrie`</sub>
-- [x] Cub, cuboid, cilindru, sferă, con: le construim din desfășurare <sub>`2-matematica-corpuri-desfasurare`</sub> → 🎬 `cl2-corpuri` ⚠️
+- [x] Cub, cuboid, cilindru, sferă, con: le construim din desfășurare <sub>`2-matematica-corpuri-desfasurare`</sub> → 🎬 `cl2-corpuri`
 
 **Măsurări**
 
@@ -859,11 +859,11 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a II-a · Comunicare în limba modernă 1
 
-0/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
+1/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
 
 **Prezentăm pe cineva**
 
-- [ ] Prezentăm o persoană sau un personaj: nume, vârstă, ce îi place <sub>`2-limba-moderna-prezentam-o-persoana`</sub>
+- [x] Prezentăm o persoană sau un personaj: nume, vârstă, ce îi place <sub>`2-limba-moderna-prezentam-o-persoana`</sub> → 🎬 `engleza-food`
 
 **Unde este?**
 
@@ -928,7 +928,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Sunete și instrumente**
 
-- [x] Ghicește instrumentul: toba, pianul, vioara. De unde se aude sunetul? <sub>`2-muzica-ghiceste-instrumentul`</sub> → 🎬 `muzica-instrumente` ⚠️
+- [x] Ghicește instrumentul: toba, pianul, vioara. De unde se aude sunetul? <sub>`2-muzica-ghiceste-instrumentul`</sub> → 🎬 `muzica-instrumente`
 
 **Ritmul**
 
@@ -968,7 +968,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [ ] Postura corectă în orice poziție și în mișcare <sub>`2-educatie-fizica-postura-in-miscare`</sub>
 - [ ] Gimnastica de înviorare: complexul meu zilnic <sub>`2-educatie-fizica-gimnastica-de-inviorare`</sub>
-- [x] Respirația, încălzirea și odihna activă <sub>`2-educatie-fizica-respiratie-efort-odihna`</sub> → 🎬 `sport-sanatate` ⚠️
+- [x] Respirația, încălzirea și odihna activă <sub>`2-educatie-fizica-respiratie-efort-odihna`</sub> → 🎬 `sport-sanatate`
 - [ ] Călirea corpului și protecția față de soare <sub>`2-educatie-fizica-calirea-protectia-solara`</sub>
 - [ ] Igiena în sport și ajutorul reciproc în exerciții <sub>`2-educatie-fizica-igiena-ajutor-reciproc`</sub>
 
@@ -1178,7 +1178,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Educație civică
 
-1/16 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf)
+2/16 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf)
 
 **Noțiunea de persoană**
 
@@ -1207,8 +1207,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Raporturile noastre cu ceilalți oameni**
 
-- [ ] Grupurile din care fac parte: familia, prietenii, grupul de joacă, clasa <sub>`3-civica-grupuri-mici`</sub>
-- [x] Relațiile dintre membrii unui grup. Cooperarea <sub>`3-civica-relatii-in-grup`</sub> → 🎬 `civica-prietenia` ⚠️
+- [x] Grupurile din care fac parte: familia, prietenii, grupul de joacă, clasa <sub>`3-civica-grupuri-mici`</sub> → 🎬 `civica-prietenia`
+- [x] Relațiile dintre membrii unui grup. Cooperarea <sub>`3-civica-relatii-in-grup`</sub> → 🎬 `civica-prietenia`
 - [ ] Regulile grupului: drepturi și îndatoriri. Regulamentul clasei <sub>`3-civica-reguli-drepturi-indatoriri`</sub>
 
 ### Clasa a III-a · Limba modernă
@@ -1259,7 +1259,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Culoarea**
 
-- [x] Culorile primare și culorile binare <sub>`3-arte-culori-primare-binare`</sub> → 🎬 `arte-culori` ⚠️
+- [x] Culorile primare și culorile binare <sub>`3-arte-culori-primare-binare`</sub> → 🎬 `arte-culori`
 - [ ] Culori calde și culori reci <sub>`3-arte-culori-calde-reci`</sub>
 - [ ] Nuanțe și tonuri; griuri colorate și neutre <sub>`3-arte-nuante-tonuri-griuri`</sub>
 - [ ] Transparență și opacitate: acuarelă, guașă, tempera <sub>`3-arte-transparenta-opacitate`</sub>
@@ -1608,8 +1608,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Antichitatea**
 
-- [x] Dacii în legende și în scrierile anticilor (Herodot, Strabon) <sub>`4-istorie-dacii-in-scrierile-anticilor`</sub> → 🎬 `istorie-dacii` ⚠️
-- [x] Dacii și romanii: Decebal și Traian în scrierile lui Cassius Dio <sub>`4-istorie-daci-si-romani`</sub> → 🎬 `istorie-dacii` ⚠️
+- [x] Dacii în legende și în scrierile anticilor (Herodot, Strabon) <sub>`4-istorie-dacii-in-scrierile-anticilor`</sub> → 🎬 `istorie-dacii`
+- [x] Dacii și romanii: Decebal și Traian în scrierile lui Cassius Dio <sub>`4-istorie-daci-si-romani`</sub> → 🎬 `istorie-dacii`
 
 **Evul Mediu**
 
@@ -1647,7 +1647,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Orizontul local**
 
-- [x] Orizontul, linia orizontului și punctele cardinale <sub>`4-geografie-orizontul-punctele-cardinale`</sub> → 🎬 `geografie-orientare` ⚠️
+- [x] Orizontul, linia orizontului și punctele cardinale <sub>`4-geografie-orizontul-punctele-cardinale`</sub> → 🎬 `geografie-orientare`
 - [ ] Hărți ale orizontului local: semne convenționale și scara <sub>`4-geografie-harta-semne-conventionale`</sub>
 - [ ] Orizontul local: relief, ape, vegetație <sub>`4-geografie-relief-ape-vegetatie-local`</sub>
 - [ ] Orizontul local: populație, așezări, activități ale oamenilor <sub>`4-geografie-populatie-asezari-local`</sub>
@@ -2870,42 +2870,13 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [ ] Înființarea Comitetului Olimpic Român și participarea României la J.O. <sub>`4-viitorii-olimpioni-comitetul-olimpic-roman`</sub>
 - [ ] Palmaresul României și campionii olimpici români <sub>`4-viitorii-olimpioni-campionii-romaniei`</sub>
 
-## Lecții animate de corectat
-
-Rezultatul comparației cu programa (`curriculum/verificare.json`); ⚠️ în listele de mai sus. După corectare, verdictul devine `ok`.
-
-- `arte-culori` — **alta clasa**: Lecția e marcată clasa a II-a, dar programa CP–II nu are culori primare/secundare și nici amestecuri de culori (la cl. a II-a: semnificația culorilor în opere de artă, pata plată/vibrată). Culorile primare și binare, cu amestecurile cromatice, sunt în programa III–IV, la clasa a III-a. Terminologia programei este „culori binare”, nu „secundare”. Conținutul (roșu+galben=portocaliu etc.) este corect pentru 3-arte-culori-primare-binare.
-- `civica-prietenia` — **partial**: Clasa și disciplina sunt corecte (Educație civică există la clasa a III-a). Programa nu are o temă «Prietenia»: aceasta e acoperită de «Grupuri mici din care facem parte (... grupul de prieteni ...) și relațiile dintre membrii acestora» și de trăsăturile morale sinceritate, respect, încredere, fiecare cu lecția ei. «Facem pace / ne cerem iertare» (rezolvarea conflictelor, comportamente conflictuale vs. prosociale) ține de programa clasei a IV-a («comportamente prosociale ... și antisociale (conflictuale)»). Catalogul «3-civica-relatii» nu corespunde unui id din listă; cea mai apropiată lecție este 3-civica-relatii-in-grup.
-- `cl1-litera-mare` — **partial**: Acoperă majuscula la început de propoziție și la nume proprii (fără terminologie — bine). Lipsește majuscula la începutul titlului, cerută explicit de programa clasei I.
-- `cl1-probleme` — **partial**: Acoperă doar problemele cu o operație, în 0-10 (după catalog). Clasa I cere concentrul 0-100 și probleme cu DOUĂ operații. Metoda „cuvinte-cheie → operație” e riscantă: programa cere chiar „înlocuirea cuvintelor care sugerează operația”.
-- `cl1-punctuatie` — **partial**: Programa clasei I are doar punctul, semnul întrebării și linia de dialog. Semnul exclamării e conținut de clasa a II-a (cu intonarea propozițiilor exclamative). Lipsește linia de dialog.
-- `cl1-vecini` — **partial**: Catalogul spune vecini 0-10, iar exemplul e 9-10-11. „Vecinii unui număr” fără limită apar la CP. La clasa I, programa cere „vecinii unui număr de la 0 la 100”. Lecția trebuie extinsă la numere de două cifre (ex. 39-40-41, 99-100).
-- `cl1-vocale` — **partial**: Clasa I: „Articularea vocalelor și consoanelor (fără denumire)”. Termenul „vocale” și regula „fiecare silabă are cel puțin o vocală” sunt de clasa a II-a („Vocale și consoane”). Ori se scoate terminologia, ori lecția se mută la clasa a II-a.
-- `cl2-corpuri` — **partial**: Clasa a II-a cere „cub, cuboid, cilindru, sferă, con: construcție după desfășurare dată”. Lecția face doar recunoaștere/descriere și omite cuboidul. Descrierea fețelor e conținut de clasa I, unde însă conul nu apare.
-- `cl2-parti-vorbire` — **alta clasa**: Programa CP–II nu are părți de vorbire; „intuirea claselor morfologice – substantiv, adjectiv, verb” e conținut de clasa a III-a. La clasa a II-a există doar acordul de număr și gen „fără terminologie” (subiect–predicat, substantiv–adjectiv). Lecția clasifică cuvintele în ființe/lucruri, însușiri, acțiuni — de mutat la clasa a III-a sau reformulată ca exercițiu de acord.
-- `cp-pozitii` — **partial**: Acoperă sus/jos/stânga/dreapta. „Între” nu e în lista programei CP. Lipsesc: în, pe, deasupra, dedesubt, lângă, în fața, în spatele, orizontal, vertical, oblic.
-- `cp-propozitia` — **partial**: La CP propoziția se lucrează oral, „fără teoretizări” (numărăm cuvintele, poziția lor în propoziții de 3-4 cuvinte). Regula „începe cu literă mare, se termină cu punct” ține de scriere și e conținut de clasa I (majuscula, punctul); de scos din lecția CP sau mutat la clasa I.
-- `engleza-food` — **partial**: Hrana nu este context în programa de limba modernă 1 CP–II (contextele de la cl. a II-a: activități la școală și acasă, obiecte, dimensiuni, poziții, personaje, sărbători, concursuri). Pizza și sucul apar doar ca pantomimă la cl. a II-a, iar „ciocolata” într-un exemplu de prezentare („Lui îi place ciocolata”). „I like…” se potrivește cu prezentarea gusturilor („îmi place să…” la cl. I, „îi place…” la cl. a II-a). Lista de traduceri cuvânt–cuvânt (apple – măr) contrazice sugestiile metodologice, care recomandă intuirea sensului prin imagine și gest, nu prin traducere.
-- `franceza-salut` — **alta clasa**: Lecția e marcată clasa a II-a, dar salutul este act de vorbire la CP („a saluta persoane cunoscute”: Bună!/Pa!) și la clasa I („Bună dimineața, Bună ziua, Bună seara, La revedere”). Formulele de politețe (te rog, mulțumesc, poftim) sunt la clasa I, competența 2.4. Clasa a II-a nu mai are salutul în conținuturi. Pentru cl. a II-a francezul ar trebui să lucreze prezentarea unei persoane, localizarea (sur, sous, dans, devant, derrière), felicitarea. Traducerea în română a fiecărei formule merge împotriva sugestiilor metodologice.
-- `geografie-orientare` — **partial**: Clasa și disciplina sunt corecte (Geografie, clasa a IV-a, «Orizontul, linia orizontului, punctele cardinale»). Lecția acoperă doar punctele cardinale (pe hartă și după Soare). Lipsesc «orizontul» și «linia orizontului», care fac parte din același item. Lipsește și exprimarea poziției obiectelor după punctele cardinale în orizontul local (competența 3.1). «Est – dreapta, Vest – stânga» e corect doar pe hartă: trebuie precizat.
-- `germana-culori` — **alta clasa**: Culorile sunt context explicit doar la clasa I („Sugestii de contexte: culori”). La clasa a II-a culorile apar doar folosite într-o descriere („a descrie simplu (o calitate)”, „Cine are un creion verde?”), nu ca vocabular nou. Pentru cl. a II-a lecția ar trebui să le folosească în întrebări de tipul „Wer hat einen roten Bleistift?”. Lista de traduceri (rot – roșu) contrazice recomandarea programei de a evita traducerea.
-- `istorie-dacii` — **partial**: Clasa și disciplina sunt corecte (Istorie, clasa a IV-a). Programa 2014 NU numește Burebista sau Decebal; tema este «Legende și scrieri ale anticilor despre daci și romani», cu fragmente din Herodot, Strabon, Cassius Dio, plus «Popoare de ieri: dacii, romanii». Lecția prezintă personajele ca fapte, fără sursele antice. Pentru a se potrivi: legați Zalmoxis de Herodot, Burebista de Strabon și războaiele Decebal–Traian de Cassius Dio și arătați romanii ca popor, nu doar ca adversari. Termenul «geto-dacii» nu apare în programă (programa spune «dacii»).
-- `muzica-instrumente` — **partial**: Clasa a II-a are un singur conținut despre instrumente: «Sunete muzicale instrumentale (toba, pianul, vioara)», cu competența 1.2 «Receptarea sunetelor emise de anumite instrumente muzicale» (jocul «Ghicește instrumentul!» – percuție, pian, vioară). Este deci o recunoaștere AUDITIVĂ. Lecția nu are niciun sunet de instrument, iar recunoașterea se face doar după imagine și după modul de acționare. Împărțirea pe «familii» (cu coarde / de suflat / de percuție) nu apare în programa CP–IV. Chitara, trompeta și saxofonul nu sunt cerute la clasa a II-a, iar «Regula» rezumatului este o clasificare care nu e în programă. Toba, pianul și vioara sunt corecte. Recomandare: puneți în centrul lecției sunetele tobei, pianului și viorii, cu joc «Ghicește instrumentul!» și «De unde se aude?» (direcția sunetului). Familiile pot rămâne doar ca o mențiune scurtă. La clasa a IV-a programa cere «diferențierea … anumitor instrumente muzicale» (timbru), tot auditiv, deci lecția se potrivește doar parțial și acolo. Catalogul «2-muzica-instrumente-2» nu corespunde unui id din programă.
-- `peste-10` — **alta clasa**: E marcată clasa a II-a (catalog 2-matematica-adunare-0-100-cu), dar adunarea cu trecere peste 10 („facem 10”) este conținut de clasa I („Adunarea și scăderea în concentrul 0-100, fără și cu trecere peste ordin”). La clasa a II-a programa are adunarea în 0-1000.
-- `sport-sanatate` — **partial**: Încălzirea înainte de efort este în programă (cl. I și a II-a, „Importanța pregătirii organismului pentru efort”); mișcarea zilnică corespunde „gimnasticii de înviorare” zilnice (1.3, cl. a II-a). Pe de altă parte, „cel puțin o oră de mișcare pe zi” e o recomandare de sănătate publică, nu din programă. Alimentația (apă, fructe, legume) și somnul nu sunt în programa de educație fizică CP–II. Lipsesc elementele specifice clasei a II-a: raportul activitate–repaus, odihna activă, rolul respirației în efort și refacere, protecția față de soare.
-- `stiinte-apa` — **alta clasa**: Marcată clasa a II-a, dar transformările apei (solidificare, topire, evaporare, fierbere, condensare) sunt la clasa I, iar apa în natură/precipitațiile la CP. La clasa a II-a programa are „Alcătuire: uscat, apă și atmosferă”. Termenii „stare solidă/lichidă/gazoasă” nu apar în programa MEM; ea vorbește de transformări. Lecția e pusă la clasa a II-a cu materia «stiinte» (catalog 2-explorare-apa-2), dar disciplina Științe ale naturii există în planul-cadru doar la clasele III–IV. La clasa a II-a lecția ține de Matematică și explorarea mediului (materie «matematica»), iar în programa MEM transformările apei (solidificare, topire, evaporare, fierbere, condensare) sunt la CLASA I, nu la a II-a (MEM II are: alcătuirea Pământului – uscat, apă, atmosferă; forme de relief). Recomandare: mutați lecția la MEM clasa I sau la Științe clasa a III-a. Terminologie: programa clasei a III-a spune «stări de agregare» (solid, lichid, gaz) și «vaporizare/condensare»; lecția folosește «solidă/lichidă/gazoasă» și «vapori» – e în regulă pentru clasa I, dar la clasa a III-a trebuie termenul «stare de agregare» și identificarea după formă și volum.
-
 ## Lecții animate fără legătură cu programa
 
 Lecții animate care nu au încă `programa` completat (sau sunt în afara programei: opționale vechi, recapitulări).
 
-- `cl1-vecini` — Vecinii numerelor (Clasa I, matematica)
-- `cl2-parti-vorbire` — Obiecte, însușiri și acțiuni (Clasa a II-a, romana)
+- `cl2-parti-vorbire` — Obiecte, însușiri și acțiuni (Clasa a III-a, romana)
 - `ecologie-reciclarea` — Reciclăm corect (Clasa a II-a, ecologie)
-- `engleza-food` — Food – Mâncarea în engleză (Clasa a II-a, engleza)
 - `financiara-economii` — Nevoi, dorințe și economii (Clasa a II-a, financiara)
-- `franceza-salut` — Bonjour! Salutul în franceză (Clasa a II-a, franceza)
-- `germana-culori` — Die Farben: culorile în germană (Clasa a II-a, germana)
 - `online-parolele` — Parola mea e secretă (Clasa a II-a, online)
 - `rutiera-traversarea` — Traversăm strada în siguranță (Clasa a II-a, rutiera)
 - `sah-piesele` — Piesele de șah (Clasa a II-a, sah)

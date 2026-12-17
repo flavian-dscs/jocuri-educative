@@ -1,7 +1,7 @@
-// Lecția „Adunarea cu trecere peste 10” (clasa a II-a): textul și pașii.
+// Lecția „Adunarea cu trecere peste 10” (clasa I): textul și pașii.
 // Stă separat de pagină ca să poată fi citit și de scriptul care generează vocile
 // (scripts/voci-lectie.mjs). Dacă schimbi un text, generează din nou vocile.
-export const LECTIE = { id: 'peste-10', titlu: 'Adunarea cu trecere peste 10', icon: '➕', clasa: 2, materie: 'matematica', mascota: 'cifo', catalog: '2-matematica-adunare-0-100-cu', joc: '/games/matematica-aventurilor/', programa: ['1-matematica-adunare-0-20-cu'] };
+export const LECTIE = { id: 'peste-10', titlu: 'Adunarea cu trecere peste 10', icon: '➕', clasa: 1, materie: 'matematica', mascota: 'cifo', catalog: '1-matematica-adunare-0-20-cu', joc: '/games/matematica-aventurilor/', programa: ['1-matematica-adunare-0-20-cu'] };
 export const ID = LECTIE.id;
 // Tabla cu cutia de 10 și merele are un desen special (în lectie-animata.js).
 export const TABLA = 'mere10';
