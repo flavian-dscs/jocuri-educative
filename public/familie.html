@@ -209,6 +209,8 @@
   .lume-btn.timp { background: #e8f2fe; color: #1d5fb5; }
   .lume-btn.timp.putin { background: #fee2e2; color: #b91c1c; }
   .lume-btn.mina { background: #fde68a; color: #78350f; }
+  .lume-btn.mina.sclipeste { animation: mina-sclipeste 1s ease-in-out infinite; }
+  @keyframes mina-sclipeste { 50% { box-shadow: 0 0 0 5px #ffd84d, 0 0 22px 6px #ffd84d; transform: scale(1.08); } }
   .lume-btn.inima.dat { background: #ffe4e6; }
   .lume-moduri { position: absolute; top: 64px; left: 50%; transform: translateX(-50%); z-index: 3; display: flex; gap: 4px; background: #ffffffd9; padding: 4px; border-radius: 14px; box-shadow: 0 2px 8px #0002; }
   .lume-moduri button { border: 0; background: transparent; padding: 8px 12px; border-radius: 10px; font: inherit; font-weight: 900; cursor: pointer; white-space: nowrap; }

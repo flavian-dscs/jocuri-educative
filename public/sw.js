@@ -1,6 +1,6 @@
 // Funcționare fără internet: paginile, scripturile și jocurile deschise o dată (sau descărcate dinainte) rămân în cache.
 // Mereu întâi rețeaua (ca să vină ultima versiune), cache-ul doar când nu e conexiune. API-ul nu se pune în cache.
-const CACHE = 'jocuri-v64';
+const CACHE = 'jocuri-v65';
 const ESENTIALE = ['/', '/index.html', '/tema.html', '/css/app.css', '/css/accesibil.css', '/js/app.js', '/js/api.js', '/js/ui.js', '/js/offline.js', '/js/outbox.js', '/games/shared/joc.css', '/games/shared/joc.js', '/games/shared/raport.js', '/games/shared/vizual.js', '/js/emoji-rezerva.js', '/familie.html', '/js/familie.js', '/js/atelier-familie.js', '/js/kooli.js', '/js/kooli-replici.mjs', '/img/mascote/kooli-512.webp', '/js/harta.js', '/js/avatar.js', '/js/mascote.js', '/familie.webmanifest', '/img/icon-192.png'];
 
 self.addEventListener('install', (e) => {

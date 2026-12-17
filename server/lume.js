@@ -109,7 +109,7 @@ function pentruCopil(s) {
     tipuri: BLOCURI.map((b, i) => (b ? { id: i, cheie: b[0], nume: b[1] } : null)).filter(Boolean),
     inventar: inventarDe(row),
     inimi: row.inimi,
-    mina: { azi: minaAzi(row), max: maxZi(s), pe_raspuns: PE_RASPUNS, serie: row.serie },
+    mina: { azi: minaAzi(row), max: maxZi(s), premium_max: MAX_ZI.premium, pe_raspuns: PE_RASPUNS, serie: row.serie },
     eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: G.tinutaDe(s), animal: require('./animale').companion(s) },
     prieteni,
   };

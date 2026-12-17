@@ -1775,7 +1775,20 @@ async function lumeEcran(c, altId = null) {
   const deseneazaModuri = () => moduri.replaceChildren(
     ...[['construieste', '🏗️', 'Construiește'], ['exploreaza', '🚶', 'Explorează']].map(([m, ic, t]) => h('button', { class: lume?.mod === m ? 'ales' : '', onclick: () => (lume.setMod(m), deseneazaModuri()) }, ic, h('span', {}, ` ${t}`))));
   const mina = h('button', { class: 'lume-btn mina', title: 'Mina: cuburi pentru răspunsuri corecte', onclick: () => minaEcran() });
-  const deseneazaMina = () => mina.replaceChildren(`⛏️ ${d.mina.azi}/${d.mina.max}`);
+  // contorul: câte răspunsuri corecte la Mină azi, din câte se pot; sclipește când copilul a rămas fără cuburi
+  const deseneazaMina = () => {
+    mina.replaceChildren(`⛏️ ${d.mina.azi}/${d.mina.max}`);
+    mina.title = `Mina: răspunde la întrebări și primești ${d.mina.pe_raspuns} cuburi la fiecare răspuns bun (azi: ${d.mina.azi} din ${d.mina.max})`;
+    mina.classList.toggle('sclipeste', !!lume && lume.cuburi() === 0 && d.mina.azi < d.mina.max);
+  };
+  let aSpusFaraCuburi = 0;
+  const faraCuburi = (n) => {
+    deseneazaMina();
+    if (n === 0 && d.mina.azi < d.mina.max && Date.now() - aSpusFaraCuburi > 60000) {
+      aSpusFaraCuburi = Date.now();
+      Kooli.explica(c, 'lume-fara-cuburi', mina);
+    }
+  };
   const dreapta = altId
     ? h('div', { class: 'lume-dreapta' }, ceas.pill, h('button', { class: `lume-btn inima ${d.dat_inima ? 'dat' : ''}`, onclick: async (e) => {
       try {
@@ -1786,7 +1799,7 @@ async function lumeEcran(c, altId = null) {
         lume?.mesaj(er.message);
       }
     } }, `${d.dat_inima ? '❤️' : '♡'} ${d.inimi}`))
-    : h('div', { class: 'lume-dreapta' }, ceas.pill, h('button', { class: 'lume-btn', title: 'Vizitează prietenii', onclick: () => prieteniLume() }, '👫'), mina);
+    : h('div', { class: 'lume-dreapta' }, Kooli.colt(c, 'lume', { inBara: true }), ceas.pill, h('button', { class: 'lume-btn', title: 'Vizitează prietenii', onclick: () => prieteniLume() }, '👫'), mina);
   const sus = h('div', { class: 'lume-sus' },
     h('button', { class: 'lume-btn', onclick: () => iesi(() => (altId ? lumeEcran(c) : acasa(c))) }, '←'),
     h('div', { class: 'lume-titlu' }, altId ? `🏝️ Insula ${alCui(d.gazda.first_name, d.gazda.gender)}` : '🏗️ Lumea mea', altId ? null : h('small', {}, `❤️ ${d.inimi} de la prieteni`)),
@@ -1805,9 +1818,15 @@ async function lumeEcran(c, altId = null) {
     avatarSVG: avatarSVG({ gender: eu.gender, level: eu.level, tinuta: eu.tinuta }),
     animal: altId ? null : d.eu.animal,
     salveaza: (b) => api(`/copii/${c.id}/lume`, { blocuri: b }, 'PUT'),
+    laInventar: (n) => !altId && faraCuburi(n),
+    faraCuburi: (n) => !altId && faraCuburi(n),
   });
   deseneazaModuri();
-  if (!altId) deseneazaMina();
+  if (!altId) {
+    deseneazaMina();
+    // prima dată în Lumea Cuburilor: Kooli arată Mina (copiii mici nu pot citi ce e ⛏️ 0/15)
+    setTimeout(() => (lume.cuburi() === 0 ? faraCuburi(0) : Kooli.explica(c, 'ajutor-lume', mina, { oData: 'lume' })), 600);
+  }
 
   function inchideStrat() {
     strat.replaceChildren();
@@ -1836,7 +1855,7 @@ async function lumeEcran(c, altId = null) {
         return panou.replaceChildren(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: inchideStrat }, 'Închide')));
       }
       if (q.gata) {
-        return panou.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⛏️'), h('h2', {}, 'Mina s-a închis pe azi'), h('p', { class: 'f-sub' }, `Ai săpat ${q.mina.azi} din ${q.mina.max}. Revino mâine pentru cuburi noi!${d.mina.max < 50 ? ' Cu Premium mina are 80 de cuburi pe zi. ⭐' : ''}`)), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: inchideStrat }, '🏗️ Construiește')));
+        return panou.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⛏️'), h('h2', {}, 'Mina s-a închis pe azi'), h('p', { class: 'f-sub' }, `Ai dat azi ${q.mina.azi} răspunsuri bune din ${q.mina.max}. Revino mâine pentru cuburi noi!${d.mina.premium_max > d.mina.max ? ` Cu Premium poți săpa de ${d.mina.premium_max} de ori pe zi (până la ${d.mina.premium_max * d.mina.pe_raspuns} de cuburi). ⭐` : ''}`)), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: inchideStrat }, '🏗️ Construiește')));
       }
       const variante = q.choices.map((t, k) => h('button', { class: 'f-varianta', onclick: async () => {
         variante.forEach((b) => (b.disabled = true));
@@ -1851,6 +1870,7 @@ async function lumeEcran(c, altId = null) {
         d.mina = { ...d.mina, ...r.mina };
         deseneazaMina();
         lume.setInventar(r.inventar);
+        deseneazaMina();
         const L2 = await import('./lume.js');
         panou.firstChild.append(h('div', { class: `lume-rezultat ${r.corect ? 'bine' : 'rau'}` },
           r.primit ? h('div', { class: 'premiu' }, h('span', { class: 'mare' }, L2.ICON[r.primit.id] || '🏗️'), h('b', {}, `+${r.primit.n} ${r.primit.nume}`), r.serie >= 2 ? h('small', {}, `🔥 ${r.serie} la rând!`) : null)

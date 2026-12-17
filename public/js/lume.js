@@ -283,7 +283,7 @@ export class Lume {
       const v = Number(this.unealta);
       const c = hit.prev;
       if (!c || c.x < 0 || c.z < 0 || c.x >= this.X || c.z >= this.Z || c.y < 1 || c.y >= this.Y) return;
-      if (!(this.inv[v] > 0)) return this.mesaj('Nu mai ai cuburi de felul ăsta. Mergi la ⛏️ Mină!');
+      if (!(this.inv[v] > 0)) return this.mesaj('Nu mai ai cuburi de felul ăsta. Mergi la ⛏️ Mină!'), this.o.faraCuburi?.(this.cuburi());
       if (this.mod === 'exploreaza' && v !== APA && this.atingeJucator(c)) return;
       this.b[this.i(c.x, c.y, c.z)] = v;
       this.inv[v]--;
@@ -292,6 +292,7 @@ export class Lume {
     this.reconstruieste();
     this.deseneazaBara();
     this.salveazaCurand();
+    this.o.laInventar?.(this.cuburi());
   }
   atingeJucator(c) {
     const p = this.p;
@@ -318,6 +319,10 @@ export class Lume {
   setInventar(inv) {
     this.inv = { ...inv };
     this.deseneazaBara();
+  }
+  /** Câte cuburi mai are copilul (de orice fel). */
+  cuburi() {
+    return Object.values(this.inv || {}).reduce((a, n) => a + (n > 0 ? n : 0), 0);
   }
 
   // ---------- interfața de peste joc ----------

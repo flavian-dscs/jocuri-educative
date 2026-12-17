@@ -21,6 +21,8 @@ export const REPLICI = {
   'ajutor-pictez': { text: 'Alege o culoare de jos și pictează cu degetul. Bagheta magică te ajută să nu ieși din contur. Când termini, apasă pe butonul verde.' },
   'ajutor-lectie': { text: 'Ascultă întrebarea și apasă pe răspunsul bun. Dacă vrei să o auzi din nou, apasă pe difuzor.' },
   'ajutor-cine': { text: 'Apasă pe poza ta ca să intri.' },
+  'ajutor-lume': { text: 'Aici îți construiești insula. Ca să primești cuburi, apasă pe târnăcopul galben și răspunde la întrebări. Fiecare răspuns bun îți aduce trei cuburi!' },
+  'lume-fara-cuburi': { text: 'Ai terminat cuburile! Apasă pe târnăcopul galben și răspunde la întrebări ca să primești altele.' },
   'stiu-citi': { text: 'Ai învățat să citești? Super! Hai să vedem cum citești acum.' },
   'nu-mai-citesc': { text: 'Bine! De acum îți citesc eu tot ce scrie.' },
 };

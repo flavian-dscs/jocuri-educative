@@ -24,7 +24,7 @@ function stil() {
 .kooli-colt.vorbeste, .kooli-mare.vorbeste { animation: kooli-vorbeste .5s ease-in-out infinite alternate; }
 @keyframes kooli-leagan { 50% { transform: translateY(-5px) rotate(-4deg); } }
 @keyframes kooli-vorbeste { from { transform: scale(1); } to { transform: scale(1.07) rotate(2deg); } }
-.kooli-bula { position: fixed; left: max(10px, env(safe-area-inset-left)); bottom: calc(max(10px, env(safe-area-inset-bottom)) + 88px); z-index: 61; max-width: min(320px, calc(100vw - 24px)); background: #fff; border-radius: 18px; padding: 12px 14px; box-shadow: 0 6px 24px #0f172a33; font-weight: 700; font-size: 1.02rem; line-height: 1.35; color: #1f2937; display: grid; gap: 8px; }
+.kooli-bula { position: fixed; left: max(10px, env(safe-area-inset-left)); bottom: calc(max(10px, env(safe-area-inset-bottom)) + 88px); z-index: 150; max-width: min(320px, calc(100vw - 24px)); background: #fff; border-radius: 18px; padding: 12px 14px; box-shadow: 0 6px 24px #0f172a33; font-weight: 700; font-size: 1.02rem; line-height: 1.35; color: #1f2937; display: grid; gap: 8px; }
 .kooli-bula::after { content: ''; position: absolute; left: 28px; bottom: -10px; border: 10px solid transparent; border-top-color: #fff; border-bottom: 0; }
 .kooli-bula .rand { display: flex; gap: 6px; flex-wrap: wrap; }
 .kooli-bula button { border: 0; background: #eef4ff; color: #1f5fd1; font: inherit; font-weight: 800; font-size: .92rem; padding: 8px 12px; border-radius: 12px; cursor: pointer; }
@@ -117,7 +117,7 @@ export function citesteSingur(c) {
 }
 
 // ------------------------------------------------------------------ Kooli în colț
-const AJUTOR = { cine: 'ajutor-cine', acasa: 'ajutor-acasa', atelier: 'ajutor-atelier', pictez: 'ajutor-pictez', lectie: 'ajutor-lectie' };
+const AJUTOR = { cine: 'ajutor-cine', acasa: 'ajutor-acasa', atelier: 'ajutor-atelier', pictez: 'ajutor-pictez', lectie: 'ajutor-lectie', lume: 'ajutor-lume' };
 /**
  * Butonul cu Kooli: în colțul de jos al ecranului sau, unde jos sunt butoanele copilului (lecția, pictura),
  * mic, în bara de sus (inBara). Se pune în pagină și dispare odată cu ea.
@@ -145,6 +145,26 @@ export function colt(c, ecran, { inBara = false } = {}) {
     spune(cheie);
   });
   return inBara ? btn : h('div', { class: 'kooli-loc' }, btn);
+}
+
+/**
+ * Kooli arată spre un buton și spune o replică (bula sus, cu mânuța pe buton). Se închide la atingere
+ * sau după ce a terminat de vorbit. Cu oData: doar prima dată pentru copilul ăsta.
+ */
+export async function explica(c, cheie, tinta, { oData = null } = {}) {
+  stil();
+  if (oData) {
+    const k = `kooli:${oData}:${c.id}`;
+    if (localStorage.getItem(k)) return;
+    localStorage.setItem(k, '1');
+  }
+  const bula = h('div', { class: 'kooli-bula sus' }, h('div', { style: { display: 'flex', gap: '10px', alignItems: 'center' } }, h('img', { src: POZA, alt: '', style: { width: '54px', height: '54px', objectFit: 'contain', flex: 'none' } }), REPLICI[cheie].text));
+  document.body.append(bula);
+  const stinge = arata(tinta);
+  const inchide = () => (bula.remove(), stinge(), document.removeEventListener('pointerdown', inchide, true));
+  document.addEventListener('pointerdown', inchide, true);
+  await spune(cheie);
+  setTimeout(inchide, 1500);
 }
 
 // ------------------------------------------------------------------ ferestre mari (tur, întrebări)
