@@ -66,7 +66,7 @@ async function voceText(text, voce, cine = 'oricine') {
         const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${id}?output_format=mp3_44100_64`, {
           method: 'POST',
           headers: { 'xi-api-key': cheie, 'content-type': 'application/json', accept: 'audio/mpeg' },
-          body: JSON.stringify({ text: t, model_id: VOCI.model, voice_settings: VOCI.setari }),
+          body: JSON.stringify({ text: t.replace(/\bKooli\b/g, 'Kuli'), model_id: VOCI.model, voice_settings: VOCI.setari }), // se rostește „Kuli”
           signal: AbortSignal.timeout(15000),
         });
         if (!r.ok) {

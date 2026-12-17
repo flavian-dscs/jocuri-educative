@@ -147,7 +147,7 @@ function intrebare(s) {
   coada.set(s.id, q);
   if (!x) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă din nou.');
   asteapta.set(s.id, { q: x, la: Date.now() });
-  return { prompt: x.prompt, visual: x.visual, choices: x.choices, materie: x.materie };
+  return { prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, materie: x.materie };
 }
 
 function alegeCub(r, serie) {

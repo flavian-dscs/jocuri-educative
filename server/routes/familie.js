@@ -608,6 +608,22 @@ router.post('/copii/:id/provocare/:pid', (req, res) => {
   if (!C.raspundeProvocare(s, Number(req.params.pid), !!req.body?.accepta)) throw new HttpError(404, 'Provocarea nu mai este valabilă.');
   res.json({ ok: true });
 });
+// ---------- duelul cu prietenul (cel care provoacă alege domeniul; întrebările de la clasa celui mai mic) ----------
+const D = require('../duel');
+router.get('/copii/:id/dueluri', (req, res) => res.json(D.pentruCopil(copilul(req))));
+router.post('/copii/:id/duel', (req, res) => {
+  const s = copilul(req);
+  res.status(201).json(D.provoaca(s, Number(req.body?.spre), String(req.body?.domeniu || '')));
+});
+router.get('/copii/:id/duel/:did', (req, res) => res.json(D.pentruJoc(copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel/:did/start', (req, res) => res.json(D.porneste(copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel/:did/raspuns', (req, res) => {
+  const s = copilul(req);
+  const ales = Number(req.body?.ales);
+  res.json(D.raspunde(s, Number(req.params.did), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
+});
+router.post('/copii/:id/duel/:did/refuz', (req, res) => res.json(D.refuza(copilul(req), Number(req.params.did))));
+router.get('/copii/:id/duel/:did/rezultat', (req, res) => res.json(D.rezultat(copilul(req), Number(req.params.did))));
 router.get('/prieteni', (req, res) => {
   const p = zonaParinte(req);
   res.json({ copii: C.pentruParinte(p.id) });

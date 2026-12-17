@@ -454,6 +454,25 @@ CREATE TABLE IF NOT EXISTS provocari (
   created_at TEXT NOT NULL DEFAULT (datetime('now')),
   UNIQUE (din, spre, saptamana)
 );
+-- duelul cu prietenul, acasă: cel care provoacă alege domeniul, amândoi răspund la aceleași întrebări
+CREATE TABLE IF NOT EXISTS dueluri (
+  id         INTEGER PRIMARY KEY,
+  a          INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  b          INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  clasa      INTEGER NOT NULL,
+  materie    TEXT NOT NULL,
+  intrebari  TEXT NOT NULL,
+  stare      TEXT NOT NULL DEFAULT 'pregatit' CHECK (stare IN ('pregatit','asteapta','gata','refuzat','expirat')),
+  rasp_a     TEXT, scor_a INTEGER, timp_a INTEGER, start_a TEXT, a_jucat_la TEXT,
+  rasp_b     TEXT, scor_b INTEGER, timp_b INTEGER, start_b TEXT,
+  castigator INTEGER,
+  vazut_a    INTEGER NOT NULL DEFAULT 0,
+  vazut_b    INTEGER NOT NULL DEFAULT 0,
+  gata_la    TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_dueluri_a ON dueluri(a, stare);
+CREATE INDEX IF NOT EXISTS idx_dueluri_b ON dueluri(b, stare);
 CREATE TABLE IF NOT EXISTS insigne (
   id         INTEGER PRIMARY KEY,
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,

@@ -322,7 +322,7 @@
     // Chrome tace dacă vorbim imediat după cancel(): o pauză scurtă
     setTimeout(() => {
       for (const [t, lang] of parti) {
-        const u = new SpeechSynthesisUtterance(t);
+        const u = new SpeechSynthesisUtterance(String(t).replace(/\bKooli\b/g, 'Kuli'));
         u.lang = lang;
         u.rate = 0.9;
         u.volume = volum;
@@ -1223,5 +1223,5 @@
     parti[parti.length - 1] = /[cg]a$/i.test(ult) ? ult.slice(0, -1) + 'ăi' : /ea$/i.test(ult) ? ult.slice(0, -1) + 'i' : ult.slice(0, -1) + 'ei';
     return parti.join('');
   };
-  window.Joc = { porneste, el, sunet, raspunsuri, butonRaport, deschideRaport, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui, vorbit };
+  window.Joc = { porneste, el, sunet, raspunsuri, butonRaport, deschideRaport, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui, vorbit, lipsaVoce: () => VOCE && lipsaVoce() };
 })();

@@ -49,6 +49,7 @@ function amesteca(arr, r) {
 }
 /** n întrebări cu variante, din lecțiile de Matematică și Română ale clasei, generate din `seed`. */
 function setIntrebari(grade, n, seed) {
+  if (grade === 0) return setCP(n, seed);
   const C = require('./catalog').catalog();
   const lectii = [...C.lectii.values()].filter((l) => l.grade === grade && MATERII.includes(l.subject));
   const r = rng(seed);
@@ -72,6 +73,15 @@ function setIntrebari(grade, n, seed) {
     out.push({ prompt: String(ex.prompt), visual: ex.visual ? String(ex.visual) : null, choices: ex.choices.map(String), corect: ex.correctIndex, materie: l.subject });
   }
   return out;
+}
+/** Pregătitoarea: exercițiile lecțiilor animate, cu variantele amestecate. */
+function setCP(n, seed) {
+  const r = rng(seed);
+  const tot = require('./cp-exercitii').exercitiiCP();
+  return amesteca(tot, r).slice(0, n).map((q) => {
+    const ord = amesteca(q.choices.map((_, i) => i), r);
+    return { ...q, choices: ord.map((i) => q.choices[i]), corect: ord.indexOf(q.corect) };
+  });
 }
 /** Aceleași întrebări, în altă ordine și cu variantele amestecate, pentru fiecare copil. */
 function pentruElev(intrebari, studentId) {
@@ -169,7 +179,7 @@ const inscriere = (c, studentId) => one('SELECT * FROM concurs_inscrieri WHERE c
 const publice = (x) => ({
   id: x.id,
   faza: x.faza,
-  intrebari: JSON.parse(x.intrebari).map((q) => ({ prompt: q.prompt, visual: q.visual, choices: q.choices })),
+  intrebari: JSON.parse(x.intrebari).map((q) => ({ prompt: q.prompt, rostit: q.rostit || undefined, visual: q.visual, choices: q.choices })),
   raspunsuri: Object.fromEntries(Object.entries(JSON.parse(x.raspunsuri)).map(([i, r]) => [i, r.ales])),
   ends_at: x.ends_at,
   acum: iso(acum()),
@@ -416,4 +426,4 @@ function exportCsv(c) {
   return '﻿' + linii.join('\n');
 }
 
-module.exports = { FAZE, START_MIN, ZILE, PRAG, FINALISTI, INCERCARI, NUME_CLASA, setIntrebari, pentruElev, curent, faza, clasament, calificati, clasamentFaza, start, raspunde, gata, finalizeaza, pentruCopil, pentruParinte, inscrie, contact, lista, clasamentAdmin, exportCsv, scoli };
+module.exports = { rng, amesteca, FAZE, START_MIN, ZILE, PRAG, FINALISTI, INCERCARI, NUME_CLASA, setIntrebari, pentruElev, curent, faza, clasament, calificati, clasamentFaza, start, raspunde, gata, finalizeaza, pentruCopil, pentruParinte, inscrie, contact, lista, clasamentAdmin, exportCsv, scoli };

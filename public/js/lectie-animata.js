@@ -118,7 +118,7 @@ function spune(text, cine, laInceput, gen = 'M') {
     function vorbireDispozitiv() {
       if (terminat) return;
       if (!VOCE) return void setTimeout(fin, durata);
-      const u = new SpeechSynthesisUtterance(rostit);
+      const u = new SpeechSynthesisUtterance(String(rostit).replace(/\bKooli\b/g, 'Kuli'));
       u.voice = VOCE;
       u.lang = VOCE.lang;
       Object.assign(u, VOCI[cine] || {});
@@ -269,7 +269,7 @@ export async function porneste() {
 
   // comenzile
   const btnPauza = $('button', { title: 'Pauză' }, '⏸');
-  const btnVoce = $('button', { title: 'Vocea pornită / oprită' }, '🔊');
+  const btnVoce = $('button', { title: 'Vocea personajului: pornită (atinge ca s-o oprești)' }, '🗣️');
   const glisorVolum = $('input', { type: 'range', class: 'volum', min: 0, max: 100, step: 5, title: 'Volumul', 'aria-label': 'Volumul' });
   glisorVolum.value = String(Math.round(VOLUM * 100));
   glisorVolum.addEventListener('input', () => puneVolum(glisorVolum.value / 100));
@@ -400,7 +400,8 @@ export async function porneste() {
       const butoane = variante.map((v) => $('button', { onclick: (e) => alege({ v, b: e.currentTarget }) }, String(v)));
       // în Modul Predare: clasa răspunde cu voce tare, iar învățătorul poate arăta direct răspunsul
       aratRaspunsul = () => alege({ v: corect, b: butoane[variante.indexOf(corect)], aratat: true });
-      intrebare.replaceChildren(...[$('h2', {}, tq), pas.q.sunet ? butonAsculta(pas.q.sunet) : null, $('div', { class: `var ${variante.some((v) => String(v).length > 4) ? 'lung' : ''}` }, butoane),
+      const repeta = $('button', { class: 'btn-alb asculta', title: 'Ascultă întrebarea din nou', onclick: () => (tacere(), spune(pas.q.rostit || tq, 'B')) }, '🔊 Ascultă din nou');
+      intrebare.replaceChildren(...[$('h2', {}, tq), pas.q.sunet ? butonAsculta(pas.q.sunet) : PREDARE ? null : repeta, $('div', { class: `var ${variante.some((v) => String(v).length > 4) ? 'lung' : ''}` }, butoane),
         PREDARE ? $('button', { class: 'arata-raspuns', title: 'Arată răspunsul (R)', onclick: () => aratRaspunsul() }, '👁 Arată răspunsul') : null].filter(Boolean));
       intrebare.classList.add('vizibil');
       spune(pas.q.rostit || tq, 'B').then(() => pas.q.sunet && tok === rulare && intrebare.contains(butoane[0]) && canta(pas.q.sunet));
@@ -499,7 +500,7 @@ export async function porneste() {
       else return;
       e.preventDefault();
     });
-  btnVoce.onclick = () => ((cuVoce = !cuVoce), (btnVoce.textContent = cuVoce ? '🔊' : '🔇'), cuVoce || tacere());
+  btnVoce.onclick = () => ((cuVoce = !cuVoce), (btnVoce.textContent = cuVoce ? '🗣️' : '🔇'), (btnVoce.title = cuVoce ? 'Vocea personajului: pornită (atinge ca s-o oprești)' : 'Vocea personajului: oprită (atinge ca s-o pornești)'), cuVoce || tacere());
   capitole.forEach((b, k) => (b.onclick = () => sari(PASI.findIndex((p) => p.cap === k))));
   const scor = { lectie: 0, exercitii: 0 };
   let nrExercitii = 0;
@@ -521,7 +522,7 @@ export async function porneste() {
       $('div', { class: 'optiuni-predare' },
         $('div', {}, $('label', {}, 'Ritmul lecției'), alege([[true, '▶️ Automat'], [false, '👆 Pas cu pas']], automat, (v) => schimbaRitmul(v))),
         $('div', {}, $('label', {}, 'Colegul din lecție'), alege([['M', `👦 ${COLEG.M}`], ['F', `👧 ${COLEG.F}`]], copil.gen, (g) => ((copil.gen = g), (copil.nume = COLEG[g]), (avatarEl.innerHTML = avatarSVG({ gender: g, level: copil.nivel }))))),
-        $('div', {}, $('label', {}, 'Vocea mascotei'), alege([[true, '🔊 Pornită'], [false, '🔇 Citesc eu']], cuVoce, (v) => ((cuVoce = v), (btnVoce.textContent = v ? '🔊' : '🔇'))))),
+        $('div', {}, $('label', {}, 'Vocea mascotei'), alege([[true, '🗣️ Pornită'], [false, '🔇 Citesc eu']], cuVoce, (v) => ((cuVoce = v), (btnVoce.textContent = v ? '🗣️' : '🔇'))))),
       $('div', { style: { display: 'flex', gap: '16px', justifyContent: 'center', alignItems: 'center' } },
         $('a', { class: 'btn-alb', href: linkLista() }, '← Alte lecții'),
         $('button', { class: 'btn-mare', onclick: () => {
@@ -583,7 +584,7 @@ export async function porneste() {
         PREDARE ? $('div', { class: 'sub' }, 'Chemați câte un copil la tablă.') : null,
         $('div', { class: 'ex-progres' }, lista.map((_, j) => $('i', { class: rezultate[j] == null ? '' : rezultate[j] ? 'bine' : 'rau' }))),
         $('div', { class: `ex-q ${String(ex.q).length > 14 ? 'lung' : ''}` }, ex.q),
-        ex.sunet ? butonAsculta(ex.sunet) : null,
+        ex.sunet ? butonAsculta(ex.sunet) : $('button', { class: 'btn-alb asculta', title: 'Ascultă întrebarea din nou', onclick: () => (tacere(), spune(ex.rostit || ex.q, 'B')) }, '🔊 Ascultă din nou'),
         $('div', { class: 'intrebare vizibil', style: { position: 'static', transform: 'none', boxShadow: 'none', minWidth: 0 } }, $('div', { class: `var ${variante.some((v) => String(v).length > 4) ? 'lung' : ''}` }, variante.map((v) => $('button', { onclick: (e) => {
           const ok = v === ex.corect;
           if (card.dataset.gata) return;

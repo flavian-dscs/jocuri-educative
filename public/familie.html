@@ -288,6 +288,10 @@
   .traseu-clasament .rand.eu { background: #fef3c7; font-weight: 800; }
   .traseu-clasament .timp { font-variant-numeric: tabular-nums; font-weight: 800; }
   .traseu-timp { font-size: 2.2rem; font-weight: 900; font-variant-numeric: tabular-nums; }
+  .f-citeste { flex: none; width: 46px; height: 46px; border: 0; border-radius: 50%; background: #eef4ff; box-shadow: 0 3px 0 #c7d7f5; font-size: 1.35rem; cursor: pointer; display: grid; place-items: center; justify-self: end; }
+  .f-citeste:active { transform: translateY(2px); box-shadow: 0 1px 0 #c7d7f5; }
+  .f-dreapta { display: flex; gap: 8px; align-items: center; }
+  .f-varianta.kooli-citeste { background: #fff3a3 !important; border-color: #f5c400 !important; box-shadow: 0 0 0 4px #ffd84d; }
   .lume-mina-sus { display: flex; justify-content: space-between; align-items: center; font-size: 1.2rem; }
   .lume-prieteni { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; }
   .lume-rezultat { display: grid; gap: 10px; justify-items: center; text-align: center; padding: 10px; border-radius: 16px; }
@@ -420,6 +424,15 @@
   .f-zona.jos { color: #e5484d; }
   .f-provocare { background: #f8f5ff; border-radius: 14px; padding: 10px 12px; display: grid; gap: 4px; margin-bottom: 8px; }
   .f-provocare.activa { background: #fff1f2; }
+  .f-provocare.duel { background: #eef4ff; }
+  .f-provocare.duel.nou { background: #fff7d6; box-shadow: 0 0 0 3px #ffd84d inset; }
+  .f-btn.duel { padding: 8px 12px; font-size: .95rem; white-space: nowrap; }
+  .f-btn.duel small { opacity: .85; font-weight: 700; }
+  .f-domenii { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; margin-top: 10px; }
+  .f-domeniu { border: 3px solid #e3e7ef; background: #f8fafc; border-radius: 18px; padding: 14px 8px; display: grid; justify-items: center; gap: 6px; font: inherit; cursor: pointer; box-shadow: 0 4px 0 #e3e7ef; }
+  .f-domeniu .ic { font-size: 2.2rem; }
+  .f-domeniu:hover { border-color: #1f5fd1; }
+  .f-domeniu:disabled { opacity: .5; }
   .f-scor { display: flex; justify-content: space-around; align-items: center; font-weight: 700; }
   .f-scor span { display: grid; justify-items: center; }
   .f-scor b { font-size: 1.6rem; }

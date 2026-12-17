@@ -80,7 +80,7 @@ function intrebare(s, id) {
   coada.set(s.id, q);
   if (!x) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă din nou.');
   asteapta.set(t.id, x);
-  return { prompt: x.prompt, visual: x.visual, choices: x.choices, materie: x.materie, punct: t.puncte + 1 };
+  return { prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, materie: x.materie, punct: t.puncte + 1 };
 }
 function raspunde(s, id, ales) {
   const t = tura(s, id);
