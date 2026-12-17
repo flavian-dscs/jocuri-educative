@@ -62,10 +62,10 @@ Ce mai presupune:
 
 ## Jocuri noi pentru acasă (idei aprobate de discutat, după lecțiile obligatorii sau când decidem)
 
-- [x] **De-a meseriile** (făcut): doctor, pompier, mecanic, polițist, vânzător, profesor, pilot, șofer de autobuz.
+- [x] **De-a meseriile** (făcut): 20 de meserii – doctor, pompier, mecanic, polițist, vânzător, profesor, pilot, șofer de autobuz, bucătar, veterinar, constructor, frizer, fermier, astronaut, programator, cofetar, poștaș, pictor, fotbalist, muzician (fiecare cu 5 tipuri de sarcini pe clasă și uniforma ei).
   Ture de 5 sarcini pe măsura clasei, copilul poartă uniforma meseriei, Kooli citește pentru cei mici; stele, bănuți
   (plafon pe zi), iar la prima tură perfectă uniforma ajunge în garderobă + insigna meseriei.
-  - [ ] De adăugat: bucătar, veterinar, constructor, frizer; nivelurile pe meserie („Doctor de nivel 2”).
+  - [ ] Nivelurile pe meserie („Doctor de nivel 2”); eventual: dentist, bibliotecar, pădurar, marinar, actor.
 - [x] **Duel live** (făcut): invitația ajunge la prieten oriunde în aplicație, duelul începe doar după ce acceptă,
   apoi amândoi joacă deodată. Duelul pe rând rămâne.
 - [x] **Personajele cu păr** (făcut): băiatul și fata aveau părul doar pe frunte și păreau chele.

@@ -1,6 +1,7 @@
 'use strict';
-// „De-a meseriile”: copilul intră în pielea unui doctor, pompier, mecanic, polițist, vânzător, profesor,
-// pilot sau șofer de autobuz și face o tură de lucru: 5 sarcini din meseria aleasă, pe măsura clasei lui
+// „De-a meseriile”: copilul intră în pielea unuia dintre cei 20 de meseriași (doctor, pompier, mecanic, polițist,
+// vânzător, profesor, pilot, șofer de autobuz, bucătar, veterinar, constructor, frizer, fermier, astronaut,
+// programator, cofetar, poștaș, pictor, fotbalist, muzician) și face o tură de lucru: 5 sarcini din meseria aleasă, pe măsura clasei lui
 // (numere până la 10 la pregătitoare, până la 1000 la a III-a…), plus ce trebuie să știe orice copil
 // (112, semaforul, ce mâncăm ca să fim sănătoși).
 //  - la fiecare tură, copilul poartă uniforma meseriei (casca, chipiul, boneta);
@@ -24,6 +25,18 @@ const MESERII = [
   { id: 'profesor', icon: '👩‍🏫', nume: 'Profesor', loc: 'Clasa', fundal: '📚', uniforma: 'toca-profesor', insigna: '👩‍🏫 Profesor înțelept' },
   { id: 'pilot', icon: '✈️', nume: 'Pilot', loc: 'Cabina avionului', fundal: '☁️', uniforma: 'chipiu-pilot', insigna: '✈️ Pilot de încredere' },
   { id: 'sofer', icon: '🚌', nume: 'Șofer de autobuz', loc: 'Autobuzul', fundal: '🚏', uniforma: 'sapca-sofer', insigna: '🚌 Șofer atent' },
+  { id: 'bucatar', icon: '👨‍🍳', nume: 'Bucătar', loc: 'Bucătăria restaurantului', fundal: '🍳', uniforma: 'toca-bucatar', insigna: '👨‍🍳 Bucătar priceput' },
+  { id: 'veterinar', icon: '🐾', nume: 'Veterinar', loc: 'Cabinetul veterinar', fundal: '🐶', uniforma: 'boneta-veterinar', insigna: '🐾 Veterinar blând' },
+  { id: 'constructor', icon: '👷', nume: 'Constructor', loc: 'Șantierul', fundal: '🏗️', uniforma: 'casca-constructor', insigna: '👷 Constructor harnic' },
+  { id: 'frizer', icon: '💇', nume: 'Frizer', loc: 'Salonul', fundal: '✂️', uniforma: 'bandana-frizer', insigna: '💇 Frizer cu stil' },
+  { id: 'fermier', icon: '🚜', nume: 'Fermier', loc: 'Ferma', fundal: '🌾', uniforma: 'palarie-fermier', insigna: '🚜 Fermier harnic' },
+  { id: 'astronaut', icon: '🚀', nume: 'Astronaut', loc: 'Stația spațială', fundal: '🪐', uniforma: 'casca-astronaut', insigna: '🚀 Astronaut îndrăzneț' },
+  { id: 'programator', icon: '💻', nume: 'Programator', loc: 'Biroul de programatori', fundal: '🖥️', uniforma: 'sapca-programator', insigna: '💻 Programator isteț' },
+  { id: 'cofetar', icon: '🧁', nume: 'Cofetar', loc: 'Cofetăria', fundal: '🎂', uniforma: 'boneta-cofetar', insigna: '🧁 Cofetar dulce' },
+  { id: 'postas', icon: '📮', nume: 'Poștaș', loc: 'Strada cu case', fundal: '✉️', uniforma: 'chipiu-postas', insigna: '📮 Poștaș de încredere' },
+  { id: 'pictor', icon: '🎨', nume: 'Pictor', loc: 'Atelierul pictorului', fundal: '🖼️', uniforma: 'bereta-pictor', insigna: '🎨 Pictor talentat' },
+  { id: 'fotbalist', icon: '⚽', nume: 'Fotbalist', loc: 'Stadionul', fundal: '🏟️', uniforma: 'bentita-fotbal', insigna: '⚽ Fotbalist fair-play' },
+  { id: 'muzician', icon: '🎵', nume: 'Muzician', loc: 'Sala de concert', fundal: '🎼', uniforma: 'palarie-muzician', insigna: '🎵 Muzician cu ureche' },
 ];
 const DUPA_ID = new Map(MESERII.map((m) => [m.id, m]));
 
@@ -74,6 +87,20 @@ const cunoaste = (r, l) => {
   const [text, corect, ...gresite] = alege(l, r);
   return { text, corect, gresite };
 };
+
+// „20 de găini”, „o găină”, „un câine”: numărul cu substantivul, corect în română
+const de = (n) => (n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? ' de' : '');
+const cate = (n, unu, multe, fem = true) => (n === 1 ? `${fem ? 'o' : 'un'} ${unu}` : `${n}${de(n)} ${multe}`);
+const lei = (n) => (n === 1 ? '1 leu' : `${n}${de(n)} lei`);
+/** Un șir care se repetă (AB AB A… sau ABC ABC…): ce urmează? */
+function model(r, g, set) {
+  const n = g >= 2 ? 3 : 2;
+  const elem = amesteca(set, r).slice(0, n);
+  const lung = 2 * n + nr(r, 0, n - 1);
+  const sir = Array.from({ length: lung }, (_, i) => elem[i % n]);
+  const urm = elem[lung % n];
+  return { sir: sir.join(' '), urm, alte: amesteca(set.filter((x) => x !== urm), r).slice(0, 2) };
+}
 
 // ---------------------------------------------------------------- sarcinile fiecărei meserii
 const SARCINI = {
@@ -310,6 +337,430 @@ const SARCINI = {
     (r) => sarcina(r, { scena: '🚦', ...cunoaste(r, [
       ['Semaforul e roșu. Ce face șoferul?', '🛑 Oprește', '💨 Accelerează', '🎵 Claxonează și trece'],
       ['Ce semn arată că pietonii traversează pe acolo?', '🦓 Trecerea de pietoni', '⛽ Benzinăria', '🅿️ Parcarea'],
+    ]) }),
+  ],
+  // ---------------------------------------------------------------- cele 12 meserii noi (20 în total)
+  bucatar: [
+    (r) => sarcina(r, { scena: '🍲', ...cunoaste(r, [
+      ['Ce pui în ciorbă?', '🥕 Morcovi', '🧸 Jucării', '🧦 Șosete'],
+      ['Din ce se face omleta?', '🥚 Din ouă', '🍌 Din banane', '🧊 Din gheață'],
+      ['Unde păstrăm laptele, ca să nu se strice?', '🧊 În frigider', '☀️ La soare', '🛏️ Sub pat'],
+      ['Ce faci înainte să gătești?', '🧼 Mă spăl pe mâini', '🎮 Mă joc pe telefon', '🐶 Mângâi cățelul'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🍅', n), text: 'Câte roșii ai pentru salată?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, Math.min(g, 2));
+      return sarcina(r, { scena: '🥚', text: `Pentru clătite îți trebuie ${cate(a, 'ou', 'ouă', false)}, iar pentru prăjitură ${cate(b, 'ou', 'ouă', false)}. Câte ouă îți trebuie în total?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      if (g >= 2) {
+        const k = nr(r, 2, 5);
+        const n = nr(r, 2, g >= 3 ? 9 : 5);
+        return sarcina(r, { scena: '🍽️', text: `Pe fiecare farfurie pui ${cate(k, 'chiftea', 'chiftele')}. Câte chiftele pui pe ${n} farfurii?`, corect: k * n, gresite: aproape(r, k * n) });
+      }
+      const { a, b, rez } = diferenta(r, g);
+      return sarcina(r, { scena: '🥞', text: `Ai făcut ${cate(a, 'clătită', 'clătite')}. Copiii au mâncat ${cate(b, 'clătită', 'clătite')}. Câte clătite au rămas?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      if (g === 0) return sarcina(r, { scena: '🍋', ...cunoaste(r, [['Ce gust are lămâia?', 'Acru', 'Dulce', 'Sărat'], ['Ce gust are mierea?', 'Dulce', 'Acru', 'Amar'], ['Ce gust are sarea?', 'Sărat', 'Dulce', 'Acru']]) });
+      const tot = alege([20, 30, 40, 45, 50, 60], r);
+      const a = 5 * nr(r, 1, tot / 5 - 1);
+      return sarcina(r, { scena: '⏲️', text: `Prăjitura stă în cuptor ${tot} de minute. A stat deja ${a}${de(a)} minute. Câte minute mai are?`, corect: tot - a, gresite: aproape(r, tot - a) });
+    },
+    (r) => sarcina(r, { scena: '🔥', ...cunoaste(r, [
+      ['Oala e fierbinte. Cu ce o iei de pe aragaz?', '🧤 Cu mănușa de bucătărie', '✋ Cu mâna goală', '📄 Cu o foaie'],
+      ['Ce mâncăm ca să creștem sănătoși?', '🥗 Legume, fructe și supă', '🍟 Doar cartofi prăjiți', '🍬 Doar bomboane'],
+      ['Ce facem cu resturile de coji de legume?', '♻️ Le punem la compost sau la gunoi', '🪟 Le aruncăm pe geam', '🛋️ Le ascundem sub canapea'],
+    ]) }),
+  ],
+  veterinar: [
+    (r) => sarcina(r, { scena: '🐰', ...cunoaste(r, [
+      ['Ce mănâncă iepurașul?', '🥕 Morcovi', '🍫 Ciocolată', '🍕 Pizza'],
+      ['Ce animal face „ham-ham”?', '🐶 Câinele', '🐱 Pisica', '🐮 Vaca'],
+      ['Cum se numește puiul vacii?', 'Vițel', 'Mânz', 'Ied'],
+      ['Cum se numește puiul calului?', 'Mânz', 'Vițel', 'Purcel'],
+      ['Ce animal are pene?', '🐔 Găina', '🐶 Câinele', '🐟 Peștele'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🐾', n), text: 'Câte lăbuțe vezi?', corect: n, gresite: aproape(r, n) });
+      }
+      if (g === 1) {
+        const n = nr(r, 2, 5);
+        return sarcina(r, { scena: emoji('🐔', n), text: `O găină are 2 picioare. Câte picioare au ${n} găini?`, corect: 2 * n, gresite: aproape(r, 2 * n) });
+      }
+      const n = nr(r, 2, 9);
+      return sarcina(r, { scena: '🐕', text: `Un câine are 4 lăbuțe. Câte lăbuțe au ${n} câini?`, corect: 4 * n, gresite: aproape(r, 4 * n) });
+    },
+    (r, g) => {
+      const { a, b, rez } = suma(r, Math.min(g, 1));
+      return sarcina(r, { scena: '🐱🐶', text: `Azi au venit la cabinet ${cate(a, 'pisică', 'pisici')} și ${cate(b, 'câine', 'câini', false)}. Câte animale au venit?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      const { a, b, rez } = diferenta(r, Math.min(g, 2));
+      return sarcina(r, { scena: '🦴', text: `Veterinarul avea ${cate(a, 'recompensă', 'recompense')} pentru cățeii cuminți. A dat ${cate(b, 'recompensă', 'recompense')}. Câte i-au rămas?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => sarcina(r, { scena: '🐠', ...cunoaste(r, [
+      ['Unde trăiește peștișorul?', '💧 În apă', '🌳 În copac', '🏜️ În nisip'],
+      ['Cât de des primește cățelul apă proaspătă?', 'În fiecare zi', 'O dată pe lună', 'Niciodată'],
+      ['Ce animal sălbatic trăiește în pădure?', '🐻 Ursul', '🐄 Vaca', '🐑 Oaia'],
+      ['Cum ne purtăm cu animalele?', '🤗 Cu blândețe', '🦶 Le lovim', '📢 Le speriem'],
+    ]) }),
+  ],
+  constructor: [
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🧱', n), text: 'Câte cărămizi sunt pe șantier?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, g);
+      return sarcina(r, { scena: '🧱', text: `Ieri ai zidit ${cate(a, 'cărămidă', 'cărămizi')}, iar azi ${cate(b, 'cărămidă', 'cărămizi')}. Câte cărămizi ai zidit?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => sarcina(r, { scena: '🏠', ...cunoaste(r, [
+      ['Ce formă are acoperișul casei?', '🔺 Triunghi', '⚪ Cerc', '⭐ Stea'],
+      ['Câte colțuri are un pătrat?', '4', '3', '5'],
+      ['Câte laturi are un triunghi?', '3', '4', '2'],
+      ['Ce formă are roata betonierei?', '⚪ Cerc', '🟥 Pătrat', '🔺 Triunghi'],
+    ]) }),
+    (r, g) => {
+      if (g >= 2) {
+        const n = nr(r, 2, g >= 3 ? 9 : 5);
+        const k = nr(r, 2, 6);
+        return sarcina(r, { scena: '🏢', text: `Blocul are ${n} etaje. Pe fiecare etaj sunt ${cate(k, 'fereastră', 'ferestre')}. Câte ferestre are blocul?`, corect: n * k, gresite: aproape(r, n * k) });
+      }
+      const { a, b, rez } = diferenta(r, g);
+      return sarcina(r, { scena: '🪣', text: `Pe șantier erau ${cate(a, 'sac', 'saci', false)} de ciment. S-au folosit ${cate(b, 'sac', 'saci', false)}. Câți saci au rămas?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      if (g === 0) return sarcina(r, { scena: '🔨', ...cunoaste(r, [['Cu ce bați un cui?', '🔨 Cu ciocanul', '🥄 Cu lingura', '🧸 Cu ursulețul'], ['Cu ce urci pe acoperiș?', '🪜 Cu scara', '🛝 Cu toboganul', '🛼 Cu patinele']]) });
+      const m = g >= 3 ? 100 : 20;
+      const a = nr(r, 6, m);
+      const b = nr(r, 2, a - 1);
+      return sarcina(r, { scena: '📏', text: `O scândură are ${a}${de(a)} metri, iar alta ${b}${de(b)} metri. Cu câți metri este mai lungă prima?`, corect: a - b, gresite: aproape(r, a - b) });
+    },
+    (r) => sarcina(r, { scena: '⛑️', ...cunoaste(r, [
+      ['Ce poartă constructorul pe cap?', '⛑️ Cască de protecție', '🎀 Fundiță', '👒 Pălărie de plajă'],
+      ['Cu ce măsori un perete?', '📏 Cu metrul', '⏰ Cu ceasul', '🌡️ Cu termometrul'],
+      ['Se joacă copiii pe un șantier?', '🚫 Nu, e periculos', '✅ Da, oricând', '🌙 Doar noaptea'],
+    ]) }),
+  ],
+  frizer: [
+    (r) => sarcina(r, { scena: '💈', ...cunoaste(r, [
+      ['Cu ce tunzi părul?', '✂️ Cu foarfeca', '🔨 Cu ciocanul', '🥄 Cu lingura'],
+      ['Cu ce usuci părul?', '💨 Cu uscătorul', '🧊 Cu gheața', '📚 Cu o carte'],
+      ['Cu ce piepteni părul?', '🪮 Cu pieptenele', '🍴 Cu furculița', '🖌️ Cu pensula'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🪑', n), text: 'Câte scaune sunt în salon?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, Math.min(g, 1));
+      return sarcina(r, { scena: '💇', text: `Dimineața au venit ${cate(a, 'client', 'clienți', false)}, iar după-amiaza ${cate(b, 'client', 'clienți', false)}. Câți clienți au venit azi?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      const m = Math.min(MAX[g], 10);
+      const a = nr(r, 1, m);
+      let b = nr(r, 1, m);
+      if (b === a) b = a === m ? a - 1 : a + 1;
+      return sarcina(r, { scena: '👧👨', text: `La coadă așteaptă ${cate(a, 'copil', 'copii', false)} și ${cate(b, 'adult', 'adulți', false)}. Cine sunt mai mulți?`, corect: a > b ? 'Copiii' : 'Adulții', gresite: [a > b ? 'Adulții' : 'Copiii', 'Sunt la fel de mulți'] });
+    },
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 8);
+        return sarcina(r, { scena: emoji('🪮', n), text: 'Câți piepteni are frizerul?', corect: n, gresite: aproape(r, n) });
+      }
+      const plata = g === 1 ? alege([10, 20], r) : alege([20, 50, 100], r);
+      const pret = nr(r, Math.max(1, plata / 4), plata - 1);
+      return sarcina(r, { scena: '💵', text: `Tunsoarea costă ${lei(pret)}. Clientul plătește cu ${lei(plata)}. Cât rest primește?`, corect: lei(plata - pret), gresite: aproape(r, plata - pret).map(lei) });
+    },
+    (r) => sarcina(r, { scena: '🧴', ...cunoaste(r, [
+      ['Cu ce ne spălăm pe cap?', '🧴 Cu șampon', '🧃 Cu suc', '🍯 Cu miere'],
+      ['Pieptenele nostru îl folosim…', 'Doar noi', 'Toți colegii', 'Doar cățelul'],
+      ['Ce faci ca să ai părul curat?', '🚿 Îl spăl des', '🙈 Nu-l spăl niciodată', '🍝 Pun sos pe el'],
+    ]) }),
+  ],
+  fermier: [
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🐔', n), text: 'Câte găini sunt în ogradă?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, g);
+      return sarcina(r, { scena: '🐔🦆', text: `În ogradă sunt ${cate(a, 'găină', 'găini')} și ${cate(b, 'rață', 'rațe')}. Câte păsări sunt?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => sarcina(r, { scena: '🐄', ...cunoaste(r, [
+      ['Ce ne dă vaca?', '🥛 Lapte', '🥚 Ouă', '🍯 Miere'],
+      ['Ce ne dă găina?', '🥚 Ouă', '🥛 Lapte', '🧶 Lână'],
+      ['Ce ne dă oaia?', '🧶 Lână', '🥚 Ouă', '🍯 Miere'],
+      ['Ce ne dă albina?', '🍯 Miere', '🥛 Lapte', '🧶 Lână'],
+    ]) }),
+    (r, g) => {
+      if (g >= 2) {
+        const n = nr(r, 2, g >= 3 ? 9 : 5);
+        const k = nr(r, 2, g >= 3 ? 10 : 5);
+        return sarcina(r, { scena: '🧺🍎', text: `Ai ${n} coșuri cu câte ${cate(k, 'măr', 'mere', false)}. Câte mere ai?`, corect: n * k, gresite: aproape(r, n * k) });
+      }
+      const { a, b, rez } = diferenta(r, g);
+      return sarcina(r, { scena: '🌳', text: `În pom erau ${cate(a, 'măr', 'mere', false)}. Ai cules ${cate(b, 'măr', 'mere', false)}. Câte mere au rămas în pom?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => sarcina(r, { scena: '🌱', ...cunoaste(r, [
+      ['În ce anotimp culegem strugurii?', '🍂 Toamna', '❄️ Iarna', '🌸 Primăvara'],
+      ['În ce anotimp înfloresc pomii?', '🌸 Primăvara', '🍂 Toamna', '❄️ Iarna'],
+      ['Ce îi trebuie unei plante ca să crească?', '💧☀️ Apă și soare', '🍫 Ciocolată', '🧊 Gheață'],
+      ['Cu ce ară fermierul câmpul?', '🚜 Cu tractorul', '🚲 Cu bicicleta', '🛴 Cu trotineta'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) return sarcina(r, { scena: '🐔', ...cunoaste(r, [['Câte picioare are o găină?', '2', '4', '6'], ['Câte picioare are o vacă?', '4', '2', '6']]) });
+      const n = nr(r, 2, g >= 2 ? 9 : 4);
+      return sarcina(r, { scena: emoji('🐑', Math.min(n, 9)), text: `O oaie are 4 picioare. Câte picioare au ${n} oi?`, corect: 4 * n, gresite: aproape(r, 4 * n) });
+    },
+  ],
+  astronaut: [
+    (r, g) => {
+      const pas = [1, 1, 2, 10, 100][g];
+      const s = pas * nr(r, 4, 9);
+      return sarcina(r, { scena: '🚀', text: `Numărătoarea inversă: ${s}, ${s - pas}, ${s - 2 * pas}, … Ce număr urmează?`, corect: s - 3 * pas, gresite: [s - 2 * pas, s - 4 * pas, s - 3 * pas + 1] });
+    },
+    (r) => sarcina(r, { scena: '🌍', ...cunoaste(r, [
+      ['Cum se numește planeta noastră?', '🌍 Pământul', '🔴 Marte', '🪐 Saturn'],
+      ['Ce stea ne dă lumină ziua?', '☀️ Soarele', '🌙 Luna', '☄️ Cometa'],
+      ['Ce vedem noaptea pe cer?', '🌙 Luna și stelele', '🌈 Curcubeul', '☀️ Soarele'],
+      ['Cu ce zboară astronautul în spațiu?', '🚀 Cu racheta', '🚲 Cu bicicleta', '⛵ Cu barca'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('⭐', n), text: 'Câte stele vede astronautul pe geam?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, g);
+      return sarcina(r, { scena: '🔭', text: `Astronautul a fotografiat ${cate(a, 'stea', 'stele')}, apoi încă ${cate(b, 'stea', 'stele')}. Câte stele a fotografiat?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => g >= 3
+      ? sarcina(r, { scena: '🪐', ...cunoaste(r, [['Câte planete are Sistemul Solar?', '8', '5', '12'], ['Care este cea mai mare planetă?', 'Jupiter', 'Marte', 'Mercur'], ['Care planetă are inele mari și frumoase?', 'Saturn', 'Marte', 'Venus'], ['Ce planetă este numită „planeta roșie”?', 'Marte', 'Neptun', 'Pământul']]) })
+      : sarcina(r, { scena: '👩‍🚀', ...cunoaste(r, [['Ce poartă astronautul în spațiu?', '👩‍🚀 Costum spațial', '🩳 Pantaloni scurți', '🧥 Geacă de ploaie'], ['Unde trăiesc astronauții în spațiu?', '🛰️ Pe stația spațială', '🏕️ Într-un cort', '🏰 Într-un castel']]) }),
+    (r, g) => {
+      const { a, b, rez } = diferenta(r, Math.min(g, 2));
+      return sarcina(r, { scena: '🥫', text: `Pe stația spațială erau ${cate(a, 'conservă', 'conserve')} cu mâncare. Astronauții au mâncat ${cate(b, 'conservă', 'conserve')}. Câte au rămas?`, corect: rez, gresite: aproape(r, rez) });
+    },
+  ],
+  programator: [
+    (r, g) => {
+      const m = model(r, g, ['🔴', '🔵', '🟢', '🟡', '🟣', '🟠']);
+      return sarcina(r, { scena: '🤖', text: `Ce urmează? ${m.sir} …`, rostit: 'Ce culoare urmează în șir?', corect: m.urm, gresite: m.alte });
+    },
+    (r, g) => {
+      const pas = alege([[1], [2, 1], [2, 5, 3], [10, 25, 5], [50, 100, 25]][g], r);
+      const a = nr(r, 0, Math.max(0, Math.floor(MAX[g] / 3) - 3 * pas));
+      return sarcina(r, { scena: '💻', text: `Ce număr urmează? ${a}, ${a + pas}, ${a + 2 * pas}, …`, corect: a + 3 * pas, gresite: [a + 3 * pas + 1, a + 4 * pas, a + 2 * pas] });
+    },
+    (r, g) => {
+      if (g === 0) {
+        const dreapta = r() < 0.5;
+        return sarcina(r, { scena: dreapta ? '🤖 ⬜ ⬜ ⭐' : '⭐ ⬜ ⬜ 🤖', text: 'Robotul vrea să ajungă la steluță. Încotro merge?', corect: dreapta ? '➡️ La dreapta' : '⬅️ La stânga', gresite: [dreapta ? '⬅️ La stânga' : '➡️ La dreapta', '⬆️ În sus'] });
+      }
+      const m = g >= 3 ? 30 : 10;
+      const f = nr(r, 3, m);
+      const b = nr(r, 1, f - 1);
+      return sarcina(r, { scena: '🤖', text: `Robotul face ${cate(f, 'pas', 'pași', false)} înainte, apoi ${cate(b, 'pas', 'pași', false)} înapoi. Cu câți pași a ajuns mai departe de start?`, corect: f - b, gresite: aproape(r, f - b) });
+    },
+    (r) => sarcina(r, { scena: '⌨️', ...cunoaste(r, [
+      ['Cu ce scrii pe calculator?', '⌨️ Cu tastatura', '🖨️ Cu imprimanta', '🔊 Cu boxele'],
+      ['Un necunoscut îți scrie pe internet. Ce faci?', '🙋 Spun unui adult', '🏠 Îi spun unde locuiesc', '🤫 Nu spun nimănui'],
+      ['Parola ta o spui…', 'Doar părinților', 'Tuturor colegilor', 'Oricui pe internet'],
+    ]) }),
+    (r) => sarcina(r, { scena: '🧠', ...cunoaste(r, [
+      ['Dacă plouă, robotul ia umbrela. Afară plouă. Ce face robotul?', '☂️ Ia umbrela', '🕶️ Ia ochelarii de soare', '🩴 Ia papucii'],
+      ['Robotul pune merele în coșul roșu și perele în coșul verde. Unde pune para?', '🟩 În coșul verde', '🟥 În coșul roșu', '🟦 În coșul albastru'],
+      ['Ce zi urmează: luni, marți, …?', 'miercuri', 'vineri', 'duminică'],
+    ]) }),
+  ],
+  cofetar: [
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🧁', n), text: 'Câte brioșe ai copt?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, Math.min(g, 2));
+      return sarcina(r, { scena: '🧁🍪', text: `Ai copt ${cate(a, 'brioșă', 'brioșe')} și ${cate(b, 'fursec', 'fursecuri', false)}. Câte prăjituri ai copt?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      if (g >= 2) {
+        const n = nr(r, 2, 5);
+        const k = nr(r, 2, g >= 3 ? 10 : 5);
+        return sarcina(r, { scena: '🍬', text: `Împarți ${n * k}${de(n * k)} bomboane la ${n} copii, în mod egal. Câte bomboane primește fiecare?`, corect: k, gresite: aproape(r, k) });
+      }
+      const { a, b, rez } = diferenta(r, g);
+      return sarcina(r, { scena: '🍰', text: `În vitrină erau ${cate(a, 'prăjitură', 'prăjituri')}. S-au vândut ${cate(b, 'prăjitură', 'prăjituri')}. Câte au rămas?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => {
+      const v = nr(r, 3, 10);
+      const p = nr(r, 1, v - 1);
+      return sarcina(r, { scena: '🎂', text: `Tortul este pentru o aniversare de ${v} ani. Ai pus ${cate(p, 'lumânare', 'lumânări')}. Câte lumânări mai trebuie?`, corect: v - p, gresite: aproape(r, v - p) });
+    },
+    (r, g) => g >= 2
+      ? sarcina(r, { scena: '🍰', ...cunoaste(r, [['Tortul e tăiat în 4 bucăți egale. Cum se numește o bucată?', 'Un sfert', 'O jumătate', 'O treime'], ['Tortul e tăiat în 2 bucăți egale. Cum se numește o bucată?', 'O jumătate', 'Un sfert', 'Un întreg']]) })
+      : sarcina(r, { scena: '🎂', ...cunoaste(r, [['Ce pui pe tort la ziua de naștere?', '🕯️ Lumânări', '🥕 Morcovi', '🧦 Șosete'], ['Ce gust are zahărul?', 'Dulce', 'Sărat', 'Acru']]) }),
+    (r) => sarcina(r, { scena: '🥣', ...cunoaste(r, [
+      ['Din ce se face aluatul de prăjitură?', '🌾 Din făină, ouă și lapte', '🪨 Din pietre', '🧱 Din cărămizi'],
+      ['Unde coace cofetarul prăjiturile?', '🔥 În cuptor', '🧊 În frigider', '🛁 În cadă'],
+      ['De ce nu mâncăm prea multe dulciuri?', '🦷 Ne strică dinții', '👂 Ne cresc urechile', '🦶 Ne cresc picioarele'],
+    ]) }),
+  ],
+  postas: [
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 1, 9);
+        return sarcina(r, { scena: '🏠', text: `Poștașul a ajuns la casa cu numărul ${n}. Ce număr are casa următoare?`, corect: n + 1, gresite: [n - 1 || n + 2, n + 2, n + 3].filter((x) => x !== n + 1) });
+      }
+      if (g <= 2) {
+        const k = 2 * nr(r, 1, g === 1 ? 8 : 40);
+        return sarcina(r, { scena: '🏘️', text: `Pe partea asta a străzii, casele au numere pare: 2, 4, 6, … Ce număr are casa de după ${k}?`, corect: k + 2, gresite: [k + 1, k + 3, k + 4] });
+      }
+      const v = [...new Set([nr(r, 100, MAX[g]), nr(r, 100, MAX[g]), nr(r, 100, MAX[g])])];
+      while (v.length < 3) v.push(v[v.length - 1] - nr(r, 1, 9));
+      const max = Math.max(...v);
+      return sarcina(r, { scena: '📦', text: 'Coletul merge la casa cu numărul cel mai mare. Care este?', corect: max, gresite: v.filter((x) => x !== max) });
+    },
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('✉️', n), text: 'Câte scrisori are poștașul în geantă?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, g);
+      return sarcina(r, { scena: '✉️📦', text: `Poștașul are ${cate(a, 'scrisoare', 'scrisori')} și ${cate(b, 'colet', 'colete', false)}. Câte lucruri are de dus?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      const { a, b, rez } = diferenta(r, g);
+      return sarcina(r, { scena: '📬', text: `Poștașul avea ${cate(a, 'scrisoare', 'scrisori')}. A pus ${cate(b, 'scrisoare', 'scrisori')} în cutii. Câte mai are?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => sarcina(r, { scena: '📮', ...cunoaste(r, [
+      ['Ce scrii pe plic, ca scrisoarea să ajungă?', '🏠 Adresa', '🎨 Un desen', '🍰 O rețetă'],
+      ['Ce lipești pe plic?', '📮 Un timbru', '🩹 Un plasture', '🍬 O bomboană'],
+      ['Ce aduce poștașul?', '✉️ Scrisori și colete', '🍕 Pizza', '🚒 Apă pentru foc'],
+    ]) }),
+    (r, g) => {
+      if (g >= 2) {
+        const n = nr(r, 2, g >= 3 ? 9 : 5);
+        const k = nr(r, 2, 9);
+        return sarcina(r, { scena: '🛣️', text: `Pe fiecare stradă duce ${cate(k, 'scrisoare', 'scrisori')}. Câte scrisori duce pe ${n} străzi?`, corect: n * k, gresite: aproape(r, n * k) });
+      }
+      return sarcina(r, { scena: '🐕', ...cunoaste(r, [['Un câine necunoscut latră. Ce faci?', '🧍 Stau liniștit și nu-l ating', '🤚 Îl mângâi repede', '🏃 Fug după el']]) });
+    },
+  ],
+  pictor: [
+    (r) => sarcina(r, { scena: '🎨', ...cunoaste(r, [
+      ['Galben amestecat cu albastru dă…', '🟢 Verde', '🟣 Mov', '🟠 Portocaliu'],
+      ['Roșu amestecat cu galben dă…', '🟠 Portocaliu', '🟢 Verde', '🟤 Maro'],
+      ['Roșu amestecat cu albastru dă…', '🟣 Mov', '🟢 Verde', '🟡 Galben'],
+      ['Alb amestecat cu roșu dă…', '🩷 Roz', '⚫ Negru', '🟢 Verde'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🖌️', n), text: 'Câte pensule are pictorul?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, Math.min(g, 1));
+      return sarcina(r, { scena: '🖍️', text: `Ai ${cate(a, 'tub', 'tuburi', false)} de culoare și mai cumperi ${cate(b, 'tub', 'tuburi', false)}. Câte tuburi ai acum?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => sarcina(r, { scena: '🖼️', ...cunoaste(r, [
+      ['Ce formă are soarele desenat?', '⚪ Cerc', '🟥 Pătrat', '🔺 Triunghi'],
+      ['Ce formă are o felie de pizza?', '🔺 Triunghi', '⚪ Cerc', '🟥 Pătrat'],
+      ['Câte laturi are un dreptunghi?', '4', '3', '6'],
+    ]) }),
+    (r, g) => {
+      if (g >= 2) {
+        const n = nr(r, 2, g >= 3 ? 9 : 5);
+        const k = nr(r, 2, 8);
+        return sarcina(r, { scena: '🌷', text: `Pe fiecare tablou ai pictat ${cate(k, 'floare', 'flori')}. Câte flori sunt pe ${n} tablouri?`, corect: n * k, gresite: aproape(r, n * k) });
+      }
+      const { a, b, rez } = diferenta(r, g);
+      return sarcina(r, { scena: '🖼️', text: `Ai pictat ${cate(a, 'tablou', 'tablouri', false)}. Ai dăruit ${cate(b, 'tablou', 'tablouri', false)}. Câte tablouri ți-au rămas?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => sarcina(r, { scena: '🌈', ...cunoaste(r, [
+      ['Ce culoare are cerul senin?', '🔵 Albastru', '🟢 Verde', '🟤 Maro'],
+      ['Ce culoare are iarba?', '🟢 Verde', '🔴 Roșu', '🟣 Mov'],
+      ['Cu ce pictăm?', '🖌️ Cu pensula', '🥄 Cu lingura', '🔧 Cu cheia'],
+      ['Ce faci după ce termini de pictat?', '🧽 Spăl pensulele', '🛋️ Pun pensulele pe canapea', '🚿 Pictez peretele'],
+    ]) }),
+  ],
+  fotbalist: [
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('⚽', n), text: 'Câte mingi sunt la antrenament?', corect: n, gresite: aproape(r, n) });
+      }
+      if (g === 1) {
+        const a = nr(r, 1, 5);
+        const b = nr(r, 1, 5);
+        return sarcina(r, { scena: '🥅', text: `Ai marcat ${cate(a, 'gol', 'goluri', false)} în prima repriză și ${cate(b, 'gol', 'goluri', false)} în a doua. Câte goluri ai marcat?`, corect: a + b, gresite: aproape(r, a + b) });
+      }
+      const { a, b, rez } = suma(r, g);
+      return sarcina(r, { scena: '🏟️', text: `La meci au venit ${cate(a, 'spectator', 'spectatori', false)}, apoi încă ${cate(b, 'spectator', 'spectatori', false)}. Câți spectatori sunt?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => {
+      const a = nr(r, 0, 5);
+      let b = nr(r, 0, 5);
+      if (r() < 0.25) b = a;
+      return sarcina(r, { scena: '⚽🥅', text: `Scorul este: noi ${a}, adversarii ${b}. Cine câștigă?`, corect: a === b ? 'E egal' : a > b ? 'Noi' : 'Adversarii', gresite: ['Noi', 'Adversarii', 'E egal'] });
+    },
+    (r, g) => {
+      if (g >= 2) {
+        const n = nr(r, 2, g >= 3 ? 9 : 5);
+        const k = alege([2, 3, 5, 10], r);
+        return sarcina(r, { scena: '⏱️', text: `Antrenamentul are ${n} exerciții de câte ${k} minute. Câte minute durează?`, corect: n * k, gresite: aproape(r, n * k) });
+      }
+      const { a, b, rez } = diferenta(r, g);
+      return sarcina(r, { scena: '⚽', text: `Erau ${cate(a, 'minge', 'mingi')} în plasă. ${b === 1 ? 'O minge s-a' : `${b} mingi s-au`} rostogolit afară. Câte mingi au rămas?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => sarcina(r, { scena: '🤝', ...cunoaste(r, [
+      ['Un coleg a căzut pe teren. Ce faci?', '🤝 Îl ajut să se ridice', '😂 Râd de el', '⚽ Joc mai departe'],
+      ['Ai pierdut meciul. Ce faci?', '🤝 Dau mâna cu adversarii', '😡 Mă supăr pe toți', '🦵 Lovesc mingea în ei'],
+      ['Ce bei după antrenament?', '💧 Apă', '🥤 Suc acidulat', '☕ Cafea'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) return sarcina(r, { scena: '⚽', ...cunoaste(r, [['Ce formă are mingea?', 'Rotundă', 'Pătrată', 'Triunghiulară'], ['Cu ce lovește fotbalistul mingea?', '🦶 Cu piciorul', '🏓 Cu paleta', '🏏 Cu bâta']]) });
+      const { a, b, rez } = diferenta(r, g);
+      return sarcina(r, { scena: '🏟️', text: `Pe stadion sunt ${cate(a, 'loc', 'locuri', false)}. ${b === 1 ? 'Un loc este ocupat' : `${b}${de(b)} locuri sunt ocupate`}. Câte locuri sunt libere?`, corect: rez, gresite: aproape(r, rez) });
+    },
+  ],
+  muzician: [
+    (r) => sarcina(r, { scena: '🎻', ...cunoaste(r, [
+      ['La ce instrument cânți cu arcușul?', '🎻 Vioara', '🥁 Toba', '🎺 Trompeta'],
+      ['La ce instrument bați cu bețe?', '🥁 Toba', '🎹 Pianul', '🎸 Chitara'],
+      ['Care instrument are clape albe și negre?', '🎹 Pianul', '🥁 Toba', '🎻 Vioara'],
+      ['În ce instrument sufli?', '🎺 Trompeta', '🥁 Toba', '🎸 Chitara'],
+    ]) }),
+    (r, g) => {
+      if (g === 0) {
+        const n = nr(r, 2, 9);
+        return sarcina(r, { scena: emoji('🎵', n), text: 'Câte note muzicale zboară?', corect: n, gresite: aproape(r, n) });
+      }
+      const { a, b, rez } = suma(r, Math.min(g, 1));
+      return sarcina(r, { scena: '🎻🪈', text: `În orchestră sunt ${cate(a, 'vioară', 'viori')} și ${cate(b, 'flaut', 'flaute', false)}. Câte instrumente sunt?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r, g) => {
+      const m = model(r, g, ['👏', '🥁', '🎵', '🔔', '🎺', '🎸']);
+      return sarcina(r, { scena: '🎼', text: `Ce urmează în ritm? ${m.sir} …`, rostit: 'Ce urmează în ritm?', corect: m.urm, gresite: m.alte });
+    },
+    (r, g) => {
+      if (g >= 2) {
+        const n = nr(r, 2, g >= 3 ? 6 : 4);
+        const k = alege([4, 5, 6, 8], r);
+        return sarcina(r, { scena: '📜', text: `Un cântec are ${n} strofe de câte ${k} versuri. Câte versuri are cântecul?`, corect: n * k, gresite: aproape(r, n * k) });
+      }
+      const { a, b, rez } = diferenta(r, g);
+      return sarcina(r, { scena: '🎤', text: `Ai învățat ${cate(a, 'cântec', 'cântece', false)}. ${b === 1 ? 'Un cântec l-ai' : `${b} cântece le-ai`} cântat deja la serbare. Câte mai ai de cântat?`, corect: rez, gresite: aproape(r, rez) });
+    },
+    (r) => sarcina(r, { scena: '🎶', ...cunoaste(r, [
+      ['Ce sunet este mai puternic?', '🦁 Leul care rage', '🐭 Șoricelul', '🍃 Frunza'],
+      ['Câte note sunt: do, re, mi, fa, sol, la, si?', '7', '5', '10'],
+      ['Ce faci la concert, când cântă alții?', '🤫 Ascult în liniște', '📢 Vorbesc tare', '🏃 Alerg prin sală'],
+      ['Ce notă urmează: do, re, mi, …?', 'fa', 'sol', 'do'],
     ]) }),
   ],
 };

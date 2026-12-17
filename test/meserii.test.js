@@ -44,7 +44,7 @@ test('tura de lucru: stele, bănuți, uniforma', async () => {
     await p('POST', '/inscriere', { email: 'm@ex.ro', password: 'parola123', acord: true });
     const c = (await p('POST', '/copii', { first_name: 'Matei', grade: 0, gender: 'M' })).body.copil;
     let d = (await p('GET', `/copii/${c.id}/meserii`)).body;
-    assert.equal(d.meserii.length, 8);
+    assert.equal(d.meserii.length, 20);
     assert.ok(d.meserii.every((m) => m.stele === 0));
 
     // uniforma nu se cumpără și nu se poartă înainte de a fi câștigată
@@ -99,7 +99,7 @@ test('tura de lucru: stele, bănuți, uniforma', async () => {
     // tura altui copil / sarcină sărită
     const t = (await p('POST', `/copii/${c.id}/meserii/start`, { meserie: 'pilot' })).body;
     assert.equal((await p('POST', `/copii/${c.id}/meserii/raspuns`, { tura: t.tura, i: 2, ales: 0 })).status, 409);
-    assert.equal((await p('POST', `/copii/${c.id}/meserii/start`, { meserie: 'astronaut' })).status, 404);
+    assert.equal((await p('POST', `/copii/${c.id}/meserii/start`, { meserie: 'vrajitor' })).status, 404);
   } finally {
     server.close();
   }
