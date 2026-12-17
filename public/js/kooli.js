@@ -41,7 +41,9 @@ function stil() {
 .kooli-strat { position: fixed; inset: 0; z-index: 200; background: #0f172acc; display: grid; place-items: center; padding: 18px; }
 .kooli-strat.transparent { background: #0f172a99; place-items: end center; pointer-events: none; }
 .kooli-strat.transparent > * { pointer-events: auto; }
-.kooli-panou { width: min(460px, 100%); background: #fff; border-radius: 26px; padding: 18px; display: grid; justify-items: center; gap: 12px; text-align: center; box-shadow: 0 12px 40px #0006; }
+.kooli-panou { position: relative; width: min(460px, 100%); max-height: calc(100dvh - 36px); overflow-y: auto; background: #fff; border-radius: 26px; padding: 18px; display: grid; justify-items: center; gap: 12px; text-align: center; box-shadow: 0 12px 40px #0006; }
+.kooli-x { position: absolute; top: 10px; right: 10px; z-index: 1; width: 46px; height: 46px; border-radius: 50%; border: 0; background: #eef2f7; color: #334155; font: inherit; font-size: 1.3rem; font-weight: 900; cursor: pointer; display: grid; place-items: center; }
+.kooli-x:hover, .kooli-x:focus-visible { background: #dbe4f0; outline: 3px solid #1f5fd1; }
 .kooli-mare { width: 150px; height: 150px; animation: kooli-leagan 3.2s ease-in-out infinite; }
 .kooli-panou .spune { font-size: 1.12rem; font-weight: 800; line-height: 1.35; color: #1f2937; }
 .kooli-panou .alegeri { display: flex; gap: 14px; justify-content: center; }
@@ -67,6 +69,21 @@ function stil() {
 @keyframes kooli-zboara { from { transform: scale(1.2) rotate(-8deg); } to { transform: scale(1.2) rotate(8deg); } }
 @keyframes kooli-aterizeaza { 0% { transform: scale(1.25) translateY(-10px); } 50% { transform: scale(.9, 1.1); } 75% { transform: scale(1.06, .94); } 100% { transform: scale(1); } }
 .kooli-sunet { border: 0; background: #1f5fd1; color: #fff; font: inherit; font-weight: 900; padding: 12px 18px; border-radius: 16px; cursor: pointer; }
+@media (orientation: landscape) and (max-height: 760px) {
+  .kooli-strat { padding: 10px; }
+  .kooli-panou { width: min(680px, 100%); max-height: calc(100dvh - 20px); padding: 12px 18px; gap: 8px; }
+  .kooli-mare { width: 92px; height: 92px; }
+  .kooli-proba { font-size: clamp(1.1rem, 3.6vh, 1.5rem); line-height: 1.4; padding: 10px 14px; }
+  .kooli-alege { width: 104px; height: 104px; font-size: 3rem; }
+  .kooli-btn { padding: 11px 22px; font-size: 1.1rem; }
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  .kooli-mare { width: 58px; height: 58px; }
+  .kooli-panou .spune { font-size: 1rem; }
+  .kooli-proba { font-size: 1.1rem; padding: 8px 12px; }
+  .kooli-alege { width: 84px; height: 84px; font-size: 2.4rem; }
+  .kooli-x { width: 40px; height: 40px; top: 6px; right: 6px; }
+}
 `));
 }
 
@@ -81,6 +98,7 @@ function opreste() {
 }
 /** Pornește un fișier; promite când s-a terminat (sau a eșuat). textul = cât să așteptăm fără sunet. */
 function reda(url, text = '') {
+  if (stratInchis) return Promise.resolve(false); // copilul a închis fereastra: Kooli nu mai vorbește
   opreste();
   return new Promise((ok) => {
     let terminat = false;
@@ -154,9 +172,9 @@ export function colt(c, ecran, { inBara = false } = {}) {
     const extra = [];
     if (c) {
       const k = profil(c);
-      if (k.citeste !== 1) extra.push(h('button', { onclick: () => (inchide(), stiuSaCitesc(c)) }, '📖 Știu să citesc'));
+      if (k.citeste !== 1) extra.push(h('button', { onclick: () => (inchide(), stiuSaCitesc(c).catch(ignoraInchis)) }, '📖 Știu să citesc'));
       else extra.push(h('button', { onclick: async () => (inchide(), await salveaza(c, { citeste: 0 }), spune('nu-mai-citesc')) }, '🙈 Citește-mi tu'));
-      extra.push(h('button', { onclick: () => (inchide(), opreste(), schimbaVoce(c)) }, '🗣️ Altă voce'));
+      extra.push(h('button', { onclick: () => (inchide(), opreste(), schimbaVoce(c).catch(ignoraInchis)) }, '🗣️ Altă voce'));
     }
     bula = h('div', { class: `kooli-bula ${inBara ? 'sus' : ''}` }, T(cheie), h('div', { class: 'rand' }, h('button', { onclick: () => spune(cheie) }, '🔁 Încă o dată'), ...extra));
     document.body.append(bula);
@@ -252,21 +270,45 @@ export async function explica(c, cheie, tinta, { oData = null } = {}) {
 }
 
 // ------------------------------------------------------------------ ferestre mari (tur, întrebări)
+/** Fereastra lui Kooli se poate închide oricând (✕, Esc, „Înapoi”): pașii rămași se opresc în liniște. */
+let stratInchis = false;
+class Inchis extends Error {}
+const ignoraInchis = (e) => { if (!(e instanceof Inchis)) throw e; };
 function strat(...continut) {
   stil();
+  stratInchis = false;
   const mare = h('div', { class: 'kooli-mare' }, h('img', { src: POZA, alt: 'Kooli' }));
   vorbitori.add(mare);
   const spuneEl = h('div', { class: 'spune' });
   const jos = h('div', { class: 'jos' });
-  const panou = h('div', { class: 'kooli-panou' }, mare, spuneEl, ...continut, jos);
+  const x = h('button', { class: 'kooli-x', title: 'Închide', 'aria-label': 'Închide' }, '✕');
+  const panou = h('div', { class: 'kooli-panou' }, x, mare, spuneEl, ...continut, jos);
   const s = h('div', { class: 'kooli-strat', role: 'dialog', 'aria-modal': 'true' }, panou);
   document.body.append(s);
+  const curatari = new Set(); // ce trebuie strâns la închidere (mânuța care arată, butoane blocate)
+  let inchis = false;
+  const tasta = (e) => (e.key === 'Escape' || e.key === 'GoBack' || e.key === 'BrowserBack') && (e.preventDefault(), inchide());
+  function inchide() {
+    if (inchis) return;
+    inchis = stratInchis = true;
+    opreste();
+    curatari.forEach((f) => f());
+    s.remove();
+    vorbitori.delete(mare);
+    laBlocare = null;
+    removeEventListener('keydown', tasta, true);
+    setTimeout(() => (stratInchis = false), 300); // pașii rămași au văzut deja că e închis
+  }
+  x.addEventListener('click', inchide);
+  addEventListener('keydown', tasta, true);
   // dacă browserul cere o atingere înainte de sunet
   laBlocare = (porneste) => jos.replaceChildren(h('button', { class: 'kooli-sunet', onclick: () => (jos.replaceChildren(), porneste()) }, '🔊 Apasă ca să-l auzi pe Kooli'));
+  const viu = () => { if (inchis) throw new Inchis(); };
   return {
-    s, panou, jos,
-    text: (t) => spuneEl.replaceChildren(t),
-    gata: () => (s.remove(), vorbitori.delete(mare), (laBlocare = null)),
+    s, panou, jos, viu,
+    curata: (f) => (curatari.add(f), () => (curatari.delete(f), f())),
+    text: (t) => (viu(), spuneEl.replaceChildren(t)),
+    gata: () => (s.remove(), vorbitori.delete(mare), (laBlocare = null), removeEventListener('keydown', tasta, true)),
   };
 }
 const asteaptaApasare = (el) => new Promise((ok) => el.addEventListener('click', ok, { once: true }));
@@ -356,7 +398,7 @@ export async function laAcasa(c, repere) {
   stil();
   pentruCopil(c);
   const k = profil(c);
-  if (!k.intro) return tur(c, repere);
+  if (!k.intro) return tur(c, repere).catch(ignoraInchis);
   const cheie = `kooli:revenit:${c.id}`;
   if (localStorage.getItem(cheie) === azi()) return;
   localStorage.setItem(cheie, azi());
@@ -369,6 +411,7 @@ export async function laAcasa(c, repere) {
 async function tur(c, repere) {
   localStorage.setItem(`kooli:revenit:${c.id}`, azi());
   const S = strat();
+  S.curata(() => salveaza(c, { intro: true })); // închis cu ✕: turul nu mai revine (Kooli rămâne în colț)
   // 1. salutul pe nume și prezentarea
   S.text(textSalut(c, 'salut'));
   await spunePeNume(c, 'salut');
@@ -380,14 +423,16 @@ async function tur(c, repere) {
   await intrebaCitit(c, S);
   await salveaza(c, { intro: true });
   // 4. jocurile, apoi steluța: fereastra coboară jos, ca să se vadă ecranul
+  S.viu();
   S.s.classList.add('transparent');
   if (repere?.jocuri) {
     S.s.style.pointerEvents = 'auto'; // la jocuri doar arătăm: nu intră încă în ele
-    const stinge = arata(repere.jocuri);
+    const stinge = S.curata(arata(repere.jocuri));
     S.text(T('tur-jocuri'));
     const mai = h('button', { class: 'kooli-btn alb' }, '👍 Am înțeles');
     S.jos.replaceChildren(mai);
     repere.jocuri.style.pointerEvents = 'none';
+    S.curata(() => (repere.jocuri.style.pointerEvents = ''));
     spune('tur-jocuri');
     await asteaptaApasare(mai);
     repere.jocuri.style.pointerEvents = '';
@@ -395,8 +440,9 @@ async function tur(c, repere) {
     stinge();
   }
   // steluța: copilul apasă pe ea și începe lecția (sau închide cu „Mai târziu”)
+  S.viu();
   S.s.style.pointerEvents = 'none';
-  const stinge = arata(repere?.steluta);
+  const stinge = S.curata(arata(repere?.steluta));
   S.text(T('tur-steluta'));
   const tarziu = h('button', { class: 'kooli-btn alb' }, 'Mai târziu');
   S.jos.replaceChildren(tarziu);
