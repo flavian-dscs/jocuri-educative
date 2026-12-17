@@ -61,6 +61,18 @@
   let sunetPornit = localStorage.getItem('jocuri:sunet') !== '0';
   // toate sunetele trec printr-un volum general (mai tare) și un compresor, ca să nu „pârâie”
   let iesire = null;
+  const CASTIG = 2.6;
+  // volumul (0–1), același ca în lecții: glisorul din bara de sus, ținut minte pe dispozitiv
+  const citesteVolum = () => {
+    const v = parseFloat(localStorage.getItem('je:volum'));
+    return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 1;
+  };
+  let volum = citesteVolum();
+  function puneVolum(v) {
+    volum = Math.min(1, Math.max(0, v));
+    localStorage.setItem('je:volum', String(volum));
+    if (iesire) iesire.gain.value = CASTIG * volum;
+  }
   function audio() {
     ac ??= new AudioContext();
     if (ac.state === 'suspended') ac.resume();
@@ -71,7 +83,7 @@
       comp.ratio.value = 20;
       comp.attack.value = 0.001;
       iesire = ac.createGain();
-      iesire.gain.value = 2.6;
+      iesire.gain.value = CASTIG * volum;
       iesire.connect(comp).connect(ac.destination);
     }
     return ac;
@@ -307,6 +319,7 @@
         const u = new SpeechSynthesisUtterance(t);
         u.lang = lang;
         u.rate = 0.9;
+        u.volume = volum;
         const v = voce(lang);
         if (v) u.voice = v;
         (window.__rostiri ||= []).push(u); // fără referință, Chrome o poate pierde
@@ -563,6 +576,115 @@
   }
 
   // ---------- aplicația ----------
+  // ---------- ieșirea din joc: mereu la îndemână, pe orice ecran ----------
+  // în platformă (iframe), platforma închide jocul și arată recompensele; altfel ne întoarcem acasă
+  // (în aplicația familiei, dacă de acolo am venit; altfel pe pagina principală a platformei)
+  function acasaUrl() {
+    try {
+      const r = document.referrer && new URL(document.referrer);
+      if (r && r.origin === location.origin && (r.pathname.startsWith('/familie') || r.searchParams.has('copil'))) return '/familie';
+    } catch {}
+    return '/';
+  }
+  let inMeci = false;
+  function butonAcasa() {
+    return el('button', {
+      class: 'btn-mic btn-acasa',
+      title: 'Ieși din joc',
+      'aria-label': 'Ieși din joc și mergi acasă',
+      onclick: () => {
+        if (inMeci && !confirm('Ieși din joc? Runda începută nu se mai termină.')) return;
+        opresteVocea();
+        if (window.parent !== window) {
+          try {
+            window.parent.postMessage({ type: 'jocuri:iesire' }, location.origin);
+            return;
+          } catch {}
+        }
+        location.href = acasaUrl();
+      },
+    }, '🏠 Acasă');
+  }
+
+  // ---------- elevii clasei (profesorul e în cont): clasele lui, apoi elevii, repartizați pe echipe ----------
+  const CLASA_ALEASA = 'jocuri:clasa-aleasa';
+  async function apiGet(url) {
+    const r = await fetch(`/api${url}`, { credentials: 'same-origin' });
+    if (!r.ok) throw Object.assign(new Error('api'), { status: r.status });
+    return r.json();
+  }
+  // „Ana P.”: prenumele și inițiala, cu mai multe litere doar când doi elevi s-ar numi la fel (ca în platformă)
+  function numeScurte(lista) {
+    const rez = new Map();
+    for (let n = 1; n <= 30; n++) {
+      const rest = lista.filter((x) => !rez.has(x.id));
+      if (!rest.length) break;
+      const et = (x) => `${x.first_name} ${(x.last_name || '').slice(0, n)}${(x.last_name || '').length > n ? '.' : ''}`.trim();
+      const cate = new Map();
+      for (const x of rest) cate.set(et(x), (cate.get(et(x)) || 0) + 1);
+      for (const x of rest) if (cate.get(et(x)) === 1 && ![...rez.values()].includes(et(x))) rez.set(x.id, et(x));
+        else if (n === 30) rez.set(x.id, `${x.first_name} ${x.last_name} (${x.id})`);
+    }
+    return lista.map((x) => rez.get(x.id));
+  }
+  function eleviClasei(S, actualizeaza, alegeClasa) {
+    const cutie = el('div', { class: 'elevi-clasa' });
+    let clase = null;
+    let aleasa = null;
+    let nume = [];
+    const echipaLui = (n) => SIDES.find((x) => S().teams[x].players.includes(n)) || null;
+    const muta = (n, spre) => {
+      for (const x of SIDES) S().teams[x].players = S().teams[x].players.filter((p) => p !== n);
+      if (spre) S().teams[spre].players.push(n);
+    };
+    function deseneaza() {
+      if (!clase) return;
+      if (!clase.length) return cutie.replaceChildren(el('p', { class: 'muted' }, 'Nu ești încă la nicio clasă. Scrie numele jucătorilor mai jos.'));
+      const butoaneClase = el('div', { class: 'pastile' }, clase.map((c) => el('button', { class: `pastila ${aleasa?.id === c.id ? 'activ' : ''}`, onclick: () => incarca(c) }, `👥 ${c.name}`)));
+      const parti = [el('div', { class: 'elevi-sus' }, el('b', {}, 'Elevii clasei mele:'), butoaneClase)];
+      if (aleasa && nume.length) {
+        parti.push(
+          el('p', { class: 'muted mic' }, 'Atinge un elev: întâi intră la roșii, a doua oară la albaștri, a treia oară iese din echipe.'),
+          el('div', { class: 'elevi-lista' }, nume.map((n) => {
+            const e = echipaLui(n);
+            return el('button', { class: `elev ${e || ''}`, onclick: () => (muta(n, e === null ? 'left' : e === 'left' ? 'right' : null), actualizeaza(), deseneaza()) }, e === 'left' ? '🔴 ' : e === 'right' ? '🔵 ' : '', n);
+          })),
+          el('div', { class: 'pastile' },
+            el('button', { class: 'pastila', onclick: () => { nume.forEach((n) => muta(n, null)); shuffle(nume).forEach((n, i) => muta(n, i % 2 ? 'right' : 'left')); actualizeaza(); deseneaza(); } }, '🔀 Împarte toată clasa'),
+            el('button', { class: 'pastila', onclick: () => { SIDES.forEach((x) => (S().teams[x].players = [])); actualizeaza(); deseneaza(); } }, '🧹 Golește echipele')),
+        );
+      } else if (aleasa) parti.push(el('p', { class: 'muted' }, 'Clasa nu are încă elevi.'));
+      cutie.replaceChildren(...parti);
+    }
+    async function incarca(c) {
+      aleasa = c;
+      nume = [];
+      localStorage.setItem(CLASA_ALEASA, String(c.id));
+      cutie.replaceChildren(el('p', { class: 'muted' }, `Se încarcă elevii din ${c.name}…`));
+      try {
+        const d = await apiGet(`/classes/${c.id}`);
+        nume = numeScurte((d.students || []).filter((x) => x.active !== 0));
+        alegeClasa?.(Number(c.grade));
+      } catch {
+        cutie.replaceChildren(el('p', { class: 'muted' }, 'Nu am putut încărca elevii (verifică internetul). Poți scrie numele mai jos.'));
+        return;
+      }
+      deseneaza();
+    }
+    (async () => {
+      try {
+        const me = await apiGet('/auth/me');
+        if (!me.user) return;
+        const liste = await Promise.all((me.orgs || []).map((o) => apiGet(`/orgs/${o.id}/classes?mine=1`).then((r) => r.classes || []).catch(() => [])));
+        clase = liste.flat();
+        const ultima = clase.find((c) => String(c.id) === localStorage.getItem(CLASA_ALEASA)) || (clase.length === 1 ? clase[0] : null);
+        if (ultima) incarca(ultima);
+        else deseneaza();
+      } catch {}
+    })();
+    return { el: cutie, deseneaza };
+  }
+
   function porneste(joc) {
     document.title = `${joc.titlu} – sKOOLplay`;
     const root = document.getElementById('app');
@@ -596,6 +718,12 @@
 
     function bara(extra, cuPauza) {
       const btnSunet = el('button', { class: 'btn-mic', title: 'Sunet', onclick: () => ((sunetPornit = !sunetPornit), localStorage.setItem('jocuri:sunet', sunetPornit ? '1' : '0'), (btnSunet.textContent = sunetPornit ? '🔊' : '🔇')) }, sunetPornit ? '🔊' : '🔇');
+      const glisor = el('input', { type: 'range', class: 'volum', min: 0, max: 100, step: 5, value: String(Math.round(volum * 100)), title: 'Volumul', 'aria-label': 'Volumul' });
+      glisor.addEventListener('input', () => {
+        puneVolum(glisor.value / 100);
+        if (!sunetPornit && volum > 0) btnSunet.click(); // ridici volumul: sunetul pornește
+      });
+      glisor.addEventListener('change', () => (glisor.blur(), sunetPornit && sunet.ok?.())); // un sunet scurt, ca să auzi cât de tare e
       const btnEcran = el('button', { class: 'btn-mic', title: 'Ecran complet', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()) }, '⛶');
       // citirea automată: doar când întrebarea e una singură pe ecran (nu pe ecranul împărțit)
       const btnCitire =
@@ -610,11 +738,12 @@
               },
             }, '📢')
           : null;
-      return el('header', { class: 'bara' }, el('div', { class: 'titlu' }, `${joc.icon} ${joc.titlu}`), el('div', { class: 'bara-dreapta' }, cuPauza && window.JocPauza ? window.JocPauza.buton() : null, extra, btnCitire, butonEcranMare(), btnSunet, btnEcran));
+      return el('header', { class: 'bara' }, el('div', { class: 'bara-stanga' }, butonAcasa(), el('div', { class: 'titlu' }, `${joc.icon} ${joc.titlu}`)), el('div', { class: 'bara-dreapta' }, cuPauza && window.JocPauza ? window.JocPauza.buton() : null, extra, btnCitire, butonEcranMare(), el('span', { class: 'volum-cutie' }, btnSunet, glisor), btnEcran));
     }
 
     function arata(...noduri) {
       opresteTot();
+      inMeci = noduri.some((n) => n?.classList?.contains('meci'));
       root.replaceChildren(...noduri);
     }
 
@@ -696,20 +825,26 @@
         );
       desenClase();
       desenMaterii();
+      const zone = {};
       const echipa = (side) => {
-        const t = setari.teams[side];
+        const t = () => setari.teams[side]; // setari se înlocuiește când se schimbă clasa
+        zone[side] = el('textarea', {
+          rows: 6,
+          placeholder: 'Câte un jucător pe rând\n(scrie nume noi sau alege-i mai sus din clasă)',
+          value: t().players.join('\n'),
+          oninput: (e) => ((t().players = e.target.value.split('\n').map((x) => x.trim()).filter(Boolean)), elevi.deseneaza()),
+        });
         return el(
           'div',
           { class: `echipa ${side}` },
-          el('input', { value: t.name, maxlength: 24, oninput: (e) => (t.name = e.target.value) }),
-          el('textarea', {
-            rows: 6,
-            placeholder: 'Câte un jucător pe rând\n(opțional)',
-            value: t.players.join('\n'),
-            oninput: (e) => (t.players = e.target.value.split('\n').map((x) => x.trim()).filter(Boolean)),
-          }),
+          el('input', { value: t().name, maxlength: 24, oninput: (e) => (t().name = e.target.value) }),
+          zone[side],
         );
       };
+      // elevii claselor mele: îi pun în echipe dintr-o atingere (numele noi se pot scrie oricând mai jos)
+      const elevi = eleviClasei(() => setari, () => SIDES.forEach((x) => zone[x] && (zone[x].value = setari.teams[x].players.join('\n'))), (g) => {
+        if ([1, 2, 3, 4].includes(g) && g !== setari.grade) ((setari = restrange(normalizeaza({ ...setari, grade: g }))), desenClase(), desenMaterii());
+      });
       arata(
         bara(),
         el(
@@ -719,7 +854,7 @@
           el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, joc.reguli.map((r) => el('li', {}, r)))),
           el('section', { class: 'card' }, el('h2', {}, 'Clasa'), clase, el('h2', {}, 'Materii'), pastile),
           alegereDurata(),
-          joc.mod === 'clasa' ? null : el('section', { class: 'card' }, el('h2', {}, 'Echipele'), el('div', { class: 'echipe' }, echipa('left'), echipa('right'))),
+          joc.mod === 'clasa' ? null : el('section', { class: 'card' }, el('h2', {}, 'Echipele'), elevi.el, el('div', { class: 'echipe' }, echipa('left'), echipa('right'))),
           el('button', { class: 'btn-mare', onclick: () => (salveaza(), joc.mod === 'clasa' ? ecranMeci() : ecranLobby()) }, '▶ Începe jocul'),
         ),
       );
@@ -911,10 +1046,11 @@
           el('div', { class: 'icon-mare' }, '🎉'),
           el('h1', {}, runde > 0 ? 'Bravo, clasă!' : 'Joc oprit'),
           el('p', {}, mesaj || (runde === 1 ? 'Ați jucat o rundă.' : `Ați jucat ${runde} runde.`)),
-          el('div', { style: { display: 'flex', gap: '10px' } }, el('button', { class: 'btn-mare', onclick: ecranMeci }, 'Încă o dată ▶'), el('button', { class: 'btn-mic', onclick: ecranSetari }, '⚙ Setări')),
+          el('div', { style: { display: 'flex', gap: '10px' } }, el('button', { class: 'btn-mare', onclick: ecranMeci }, 'Încă o dată ▶'), el('button', { class: 'btn-mic', onclick: ecranSetari }, '⚙ Setări'), butonAcasa()),
         ),
       );
       opresteTot();
+      inMeci = false;
       root.append(overlay);
       if (runde > 0) confetti(overlay);
     }
@@ -940,10 +1076,11 @@
           mesaj ? el('p', {}, mesaj) : null,
           extra || null,
           el('div', { class: 'scoruri' }, SIDES.map((s) => el('div', { class: `scor ${s}` }, el('b', {}, nume[s]), el('span', {}, sc[s] === 1 ? '1 corect' : `${sc[s]} corecte`)))),
-          el('button', { class: 'btn-mare', onclick: ecranLobby }, 'Următorul duel ▶'),
+          el('div', { style: { display: 'flex', gap: '10px', justifyContent: 'center', flexWrap: 'wrap' } }, el('button', { class: 'btn-mare', onclick: ecranLobby }, 'Următorul duel ▶'), butonAcasa()),
         ),
       );
       opresteTot();
+      inMeci = false;
       root.append(overlay);
       if (w !== 'egal') confetti(overlay);
       if (w !== 'egal' && viu) scenaViu(overlay, { ...viu, nume: nume[w], side: w, mesaj });

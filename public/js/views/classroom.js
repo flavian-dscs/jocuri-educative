@@ -745,6 +745,8 @@ export async function playPage({ params }) {
         }
         return;
       }
+      // „🏠 Acasă” din joc: jocul se încheie aici, ca la „Încheie și vezi recompensele”
+      if (m?.type === 'jocuri:iesire') return finish();
       if (m?.type !== 'jocuri:duel') return;
       const left = byName.get(m.players?.left);
       const right = byName.get(m.players?.right);

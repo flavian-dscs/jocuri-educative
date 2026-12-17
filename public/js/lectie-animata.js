@@ -88,6 +88,12 @@ let VOCE = null;
 let cuVoce = true;
 let INREG = {}; // „cine|text” → fișier
 const player = typeof Audio === 'function' ? new Audio() : null;
+// volumul (0–1), reglat din glisorul de jos; același pentru lecții și jocuri, ținut minte pe dispozitiv
+const citesteVolum = () => {
+  const v = parseFloat(localStorage.getItem('je:volum'));
+  return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 1;
+};
+let VOLUM = citesteVolum();
 const VOCI = { B: { pitch: 0.95, rate: 0.92 }, C: { pitch: 1.45, rate: 1.0 } };
 function spune(text, cine, laInceput, gen = 'M') {
   return new Promise((gata) => {
@@ -116,6 +122,7 @@ function spune(text, cine, laInceput, gen = 'M') {
       u.voice = VOCE;
       u.lang = VOCE.lang;
       Object.assign(u, VOCI[cine] || {});
+      u.volume = VOLUM;
       u.onend = fin;
       u.onerror = fin;
       speechSynthesis.speak(u);
@@ -125,6 +132,13 @@ function spune(text, cine, laInceput, gen = 'M') {
 }
 // sunete de ascultat din lecție (de ex. instrumentele muzicale): fișiere din /audio/sunete/
 const playerSunet = typeof Audio === 'function' ? new Audio() : null;
+function puneVolum(v) {
+  VOLUM = Math.min(1, Math.max(0, v));
+  if (player) player.volume = VOLUM;
+  if (playerSunet) playerSunet.volume = VOLUM;
+  localStorage.setItem('je:volum', String(VOLUM));
+}
+puneVolum(VOLUM);
 let sunetulCurent = null;
 function canta(fisier) {
   return new Promise((gata) => {
@@ -256,6 +270,10 @@ export async function porneste() {
   // comenzile
   const btnPauza = $('button', { title: 'Pauză' }, '⏸');
   const btnVoce = $('button', { title: 'Vocea pornită / oprită' }, '🔊');
+  const glisorVolum = $('input', { type: 'range', class: 'volum', min: 0, max: 100, step: 5, title: 'Volumul', 'aria-label': 'Volumul' });
+  glisorVolum.value = String(Math.round(VOLUM * 100));
+  glisorVolum.addEventListener('input', () => puneVolum(glisorVolum.value / 100));
+  glisorVolum.addEventListener('change', () => glisorVolum.blur()); // telecomanda și săgețile rămân la lecție
   const capitole = CAPITOLE.map((n, k) => $('button', { class: 'capitol', title: `Sari la: ${n}` }, $('i'), $('span', {}, `${k + 1}. ${n}`)));
   // Modul Predare: redare automată (lecția merge singură, se oprește la întrebări; învățătorul o oprește când vrea)
   // sau pas cu pas („Mai departe”). Alegerea se ține minte pe calculator.
@@ -266,7 +284,7 @@ export async function porneste() {
     btnUrmator.textContent = automat ? (pauza ? '▶ Continuă' : '⏸ Oprește') : 'Mai departe ▶';
     btnUrmator.title = automat ? 'Oprește / continuă (spațiu sau P)' : 'Mai departe (→, spațiu sau telecomanda)';
     btnUrmator.classList.toggle('oprit', automat && pauza);
-    btnRitm.textContent = automat ? '⏵ Automat' : '👆 Pas cu pas';
+    btnRitm.textContent = automat ? '▶️ Automat' : '👆 Pas cu pas';
     btnRitm.title = automat ? 'Lecția merge singură și se oprește la întrebări. Apăsați ca s-o conduceți pas cu pas (tasta A).' : 'Apăsați ca lecția să meargă singură (tasta A).';
   }
   function schimbaRitmul(a) {
@@ -280,6 +298,7 @@ export async function porneste() {
     btnPauza,
     $('button', { title: PREDARE ? 'Înapoi (←)' : 'Repetă', onclick: () => inapoi() }, PREDARE ? '◀' : '⏮'),
     btnVoce,
+    glisorVolum,
     $('div', { class: 'capitole' }, capitole),
     PREDARE ? nrPas : $('span', { class: 'titlu-lectie' }, `${LECTIE.icon} ${LECTIE.titlu} · ${numeClasa(LECTIE.clasa)}`),
     PREDARE ? btnRitm : null,
@@ -500,7 +519,7 @@ export async function porneste() {
         $('li', {}, $('b', {}, 'La întrebări, '), 'copiii răspund cu voce tare sau vin la tablă. „👁 Arată răspunsul” (tasta R) dă explicația.'),
         $('li', {}, $('b', {}, 'La final: '), 'exerciții la tablă, apoi jocul lecției. Lecția se notează la clasă.')),
       $('div', { class: 'optiuni-predare' },
-        $('div', {}, $('label', {}, 'Ritmul lecției'), alege([[true, '⏵ Automat'], [false, '👆 Pas cu pas']], automat, (v) => schimbaRitmul(v))),
+        $('div', {}, $('label', {}, 'Ritmul lecției'), alege([[true, '▶️ Automat'], [false, '👆 Pas cu pas']], automat, (v) => schimbaRitmul(v))),
         $('div', {}, $('label', {}, 'Colegul din lecție'), alege([['M', `👦 ${COLEG.M}`], ['F', `👧 ${COLEG.F}`]], copil.gen, (g) => ((copil.gen = g), (copil.nume = COLEG[g]), (avatarEl.innerHTML = avatarSVG({ gender: g, level: copil.nivel }))))),
         $('div', {}, $('label', {}, 'Vocea mascotei'), alege([[true, '🔊 Pornită'], [false, '🔇 Citesc eu']], cuVoce, (v) => ((cuVoce = v), (btnVoce.textContent = v ? '🔊' : '🔇'))))),
       $('div', { style: { display: 'flex', gap: '16px', justifyContent: 'center', alignItems: 'center' } },
