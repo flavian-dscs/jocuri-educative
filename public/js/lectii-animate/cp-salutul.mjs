@@ -5,7 +5,7 @@ export const LECTIE = { id: 'cp-salutul', titlu: 'Bună dimineața! La revedere!
 export const CAPITOLE = ['Pornim', 'Salutul zilei', 'Pe cine salutăm', 'Regula'];
 
 const scena = (e, w, x = 312, alt = {}) => [{ k: `e${w}`, e, x, y: 120, m: 110, ...alt }, { k: `w${w}`, w, box: true, m: 30, x, y: 250, ...alt }];
-const ZIUA = [...scena('🌅', 'Bună dimineața!', 120), ...scena('☀️', 'Bună ziua!', 312), ...scena('🌙', 'Bună seara!', 504)];
+const ZIUA = [...scena('🌅', 'Bună dimineața!', 110), ...scena('☀️', 'Bună ziua!', 312), ...scena('🌙', 'Bună seara!', 514)].map((o) => (o.box ? { ...o, m: 22 } : o));
 
 export const PASI = [
   { cap: 0, c: 'B', poza: 'saluta', t: 'Bună dimineața, {nume}! Eu sunt Bipo. Ai observat? Te-am salutat! Azi învățăm cum salutăm.' },

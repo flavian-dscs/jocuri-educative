@@ -37,14 +37,18 @@
       {
        "id": "0-romana-ce-este-cine-este",
        "titlu": "Ce este? Cine este? Numim obiecte și persoane",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-ce-este"
+       ]
       },
       {
        "id": "0-romana-te-rog-multumesc",
        "titlu": "Te rog și mulțumesc: formulăm o rugăminte",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-te-rog"
+       ]
       },
       {
        "id": "0-romana-dialog-jocuri-jucarii",
@@ -165,8 +169,10 @@
       {
        "id": "0-romana-una-doua-trei-silabe",
        "titlu": "Cuvinte cu una, două sau trei silabe",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-silabe-sortam"
+       ]
       },
       {
        "id": "0-romana-sunetul-initial",
@@ -304,7 +310,7 @@
     }
    ],
    "total": 40,
-   "gata": 9,
+   "gata": 12,
    "lucru": 0
   },
   {
@@ -2376,8 +2382,10 @@
       {
        "id": "0-matematica-numere-20-31",
        "titlu": "Numerele de la 20 la 31",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-numere-20-31"
+       ]
       },
       {
        "id": "0-matematica-axa-numerelor-0-31",
@@ -2448,8 +2456,10 @@
       {
        "id": "0-matematica-pozitii-in-pe-sub",
        "titlu": "Unde este? În, pe, deasupra, dedesubt, lângă, în față, în spate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-unde-este"
+       ]
       },
       {
        "id": "0-matematica-sus-jos-stanga-dreapta",
@@ -2470,8 +2480,10 @@
       {
        "id": "0-matematica-corpuri",
        "titlu": "Cubul, cuboidul și sfera",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-corpuri"
+       ]
       }
      ]
     },
@@ -2669,7 +2681,7 @@
     }
    ],
    "total": 44,
-   "gata": 10,
+   "gata": 13,
    "lucru": 0
   },
   {

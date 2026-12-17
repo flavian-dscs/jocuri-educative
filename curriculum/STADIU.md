@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**66 din 1308 lecții din programă au lecție animată publicată (5%).**
+**72 din 1308 lecții din programă au lecție animată publicată (6%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -11,10 +11,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| Comunicare în limba română | [9/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 21/142 |
+| Comunicare în limba română | [12/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 24/142 |
 | Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
 | Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
-| Matematică și explorarea mediului | [10/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 28/156 |
+| Matematică și explorarea mediului | [13/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 31/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
@@ -49,14 +49,14 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Comunicare în limba română
 
-9/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+12/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
 
 **Ne cunoaștem și vorbim împreună**
 
 - [x] Bună dimineața! La revedere! Salutăm persoanele cunoscute <sub>`0-romana-salutul`</sub> → 🎬 `cp-salutul`
 - [x] Eu sunt...: mă prezint (nume, vârstă, familie) <sub>`0-romana-ne-prezentam`</sub> → 🎬 `cp-ne-prezentam`
-- [ ] Ce este? Cine este? Numim obiecte și persoane <sub>`0-romana-ce-este-cine-este`</sub>
-- [ ] Te rog și mulțumesc: formulăm o rugăminte <sub>`0-romana-te-rog-multumesc`</sub>
+- [x] Ce este? Cine este? Numim obiecte și persoane <sub>`0-romana-ce-este-cine-este`</sub> → 🎬 `cp-ce-este`
+- [x] Te rog și mulțumesc: formulăm o rugăminte <sub>`0-romana-te-rog-multumesc`</sub> → 🎬 `cp-te-rog`
 - [ ] Dialog despre jocuri și jucării <sub>`0-romana-dialog-jocuri-jucarii`</sub>
 - [ ] Dialog despre familie, prieteni și animale <sub>`0-romana-dialog-familie-prieteni-animale`</sub>
 - [ ] Dialog despre igienă: mâncăm sănătos, ne spălăm pe mâini <sub>`0-romana-dialog-igiena`</sub>
@@ -79,7 +79,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [ ] Formulăm propoziții după imagini <sub>`0-romana-formulam-propozitii`</sub>
 - [ ] Cuvântul: fiecare cuvânt înseamnă ceva <sub>`0-romana-cuvantul`</sub>
 - [x] Silabele: batem din palme <sub>`0-romana-silabe`</sub> → 🎬 `cp-silabe`
-- [ ] Cuvinte cu una, două sau trei silabe <sub>`0-romana-una-doua-trei-silabe`</sub>
+- [x] Cuvinte cu una, două sau trei silabe <sub>`0-romana-una-doua-trei-silabe`</sub> → 🎬 `cp-silabe-sortam`
 - [x] Cu ce sunet începe cuvântul? <sub>`0-romana-sunetul-initial`</sub> → 🎬 `cp-primul-sunet`
 - [x] Cu ce sunet se termină cuvântul? <sub>`0-romana-sunetul-final`</sub> → 🎬 `cp-sunetul-final`
 - [x] Cuvinte care rimează <sub>`0-romana-rime`</sub> → 🎬 `cp-rime`
@@ -108,7 +108,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Matematică și explorarea mediului
 
-10/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+13/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
 
 **Numerele naturale de la 0 la 31**
 
@@ -117,7 +117,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Mai multe, mai puține, tot atâtea <sub>`0-matematica-mai-multe-mai-putine`</sub> → 🎬 `cp-mai-multe`
 - [x] Comparăm și ordonăm numerele de la 0 la 10; vecinii unui număr <sub>`0-matematica-comparare-ordonare-0-10`</sub> → 🎬 `cp-comparam-10`
 - [x] Numerele de la 10 la 20: o zece și unități <sub>`0-matematica-numere-10-20`</sub> → 🎬 `cp-numere-10-20`
-- [ ] Numerele de la 20 la 31 <sub>`0-matematica-numere-20-31`</sub>
+- [x] Numerele de la 20 la 31 <sub>`0-matematica-numere-20-31`</sub> → 🎬 `cp-numere-20-31`
 - [ ] Axa numerelor până la 31: ordonare crescătoare și descrescătoare <sub>`0-matematica-axa-numerelor-0-31`</sub>
 
 **Adunarea și scăderea**
@@ -132,10 +132,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Orientare spațială și figuri geometrice**
 
-- [ ] Unde este? În, pe, deasupra, dedesubt, lângă, în față, în spate <sub>`0-matematica-pozitii-in-pe-sub`</sub>
+- [x] Unde este? În, pe, deasupra, dedesubt, lângă, în față, în spate <sub>`0-matematica-pozitii-in-pe-sub`</sub> → 🎬 `cp-unde-este`
 - [x] Sus, jos, stânga, dreapta; orizontal, vertical, oblic <sub>`0-matematica-sus-jos-stanga-dreapta`</sub> → 🎬 `cp-pozitii`
 - [x] Pătratul, dreptunghiul, triunghiul și cercul: denumire și conturare <sub>`0-matematica-figuri-plane`</sub> → 🎬 `cp-forme`
-- [ ] Cubul, cuboidul și sfera <sub>`0-matematica-corpuri`</sub>
+- [x] Cubul, cuboidul și sfera <sub>`0-matematica-corpuri`</sub> → 🎬 `cp-corpuri`
 
 **Măsurări: lungime, timp, bani**
 

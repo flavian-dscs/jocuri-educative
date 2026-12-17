@@ -6,10 +6,10 @@ export const CAPITOLE = ['Pornim', 'Perimetrul', 'Încearcă tu', 'Regula'];
 
 // o figură desenată cu laturile etichetate (SVG); lungimile sunt scrise lângă fiecare latură
 const svg = (corp) => `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">${corp}</svg>`)}`;
-const t = (x, y, s) => `<text x="${x}" y="${y}" font-size="16" font-family="Arial" font-weight="700" fill="#fff" text-anchor="middle">${s}</text>`;
+const t = (x, y, s) => `<text x="${x}" y="${y}" font-size="19" font-family="Arial" font-weight="700" fill="#fff" text-anchor="middle">${s}</text>`;
 const dreptunghi = (a, b) => svg(`<rect x="30" y="25" width="140" height="80" fill="#22c55e" fill-opacity=".35" stroke="#fde68a" stroke-width="5"/>${t(100, 18, a)}${t(100, 126, a)}${t(14, 70, b)}${t(186, 70, b)}`);
 const triunghi = (a, b, c) => svg(`<polygon points="100,15 175,115 25,115" fill="#3b82f6" fill-opacity=".35" stroke="#fde68a" stroke-width="5" stroke-linejoin="round"/>${t(50, 60, a)}${t(152, 60, b)}${t(100, 136, c)}`);
-const fig = (img, x = 312, y = 140) => ({ k: 'fig', img, x, y, m: 250 });
+const fig = (img, x = 312, y = 135) => ({ k: 'fig', img, x, y, m: 360 });
 
 export const PASI = [
   { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Cifo. Azi aflăm cât de lung este drumul din jurul unei figuri. Acest drum se numește perimetru.' },

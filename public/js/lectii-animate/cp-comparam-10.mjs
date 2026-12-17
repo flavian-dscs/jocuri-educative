@@ -6,7 +6,7 @@ export const CAPITOLE = ['Pornim', 'Mai mare, mai mic', 'Axa și vecinii', 'În 
 
 // axa numerelor 0–10: căsuțe pe un rând; `lum` = numerele luminate, `ales` = numărul colorat, `ascunse` = cu „?”
 const axa = ({ lum = [], ales = null, ascunse = [], y = 300 } = {}) =>
-  Array.from({ length: 11 }, (_, i) => ({ k: `a${i}`, w: ascunse.includes(i) ? '?' : String(i), box: true, m: 30, x: 32 + i * 56, y, bg: i === ales ? '#fde68a' : '#fff', lumina: lum.includes(i) }));
+  Array.from({ length: 11 }, (_, i) => ({ k: `a${i}`, w: ascunse.includes(i) ? '?' : String(i), box: true, m: 26, x: 32 + i * 56, y, bg: i === ales ? '#fde68a' : '#fff', lumina: lum.includes(i) }));
 const rand = (p, e, n, y) => Array.from({ length: n }, (_, i) => ({ k: `${p}${i}`, e, x: 90 + i * 90, y, m: 60 }));
 
 export const PASI = [
