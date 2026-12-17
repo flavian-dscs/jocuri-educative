@@ -236,6 +236,7 @@ function copilOut(s) {
     comunitate_noi: C.nevazute(s.id),
     fise_noi: one('SELECT COUNT(*) AS n FROM fise_familie WHERE student_id = ? AND done_at IS NULL', s.id).n,
     promisiune: Pr.stare(s.id),
+    kooli: require('../kooli').profil(s.id),
   };
 }
 router.get('/eu', (req, res) => {
@@ -389,6 +390,22 @@ router.post('/copii/:id/deblocheaza', (req, res) => {
 
 // ---------- fișele ----------
 router.get('/copii/:id/desene', (req, res) => res.json({ desene: require('./desene').pentruCopil(copilul(req).id) }));
+// ---------- Kooli: turul de la prima intrare, „știi să citești?”, salutul pe nume ----------
+router.post('/copii/:id/kooli', (req, res) => {
+  const s = copilul(req);
+  const b = req.body || {};
+  const citeste = b.citeste === 0 || b.citeste === 1 ? b.citeste : undefined;
+  const cuvinte = b.cuvinte_min == null ? null : Math.max(1, Math.min(400, Math.round(Number(b.cuvinte_min) || 0))) || null;
+  res.json({ kooli: require('../kooli').salveaza(s.id, { intro: b.intro === true, citeste, cuvinte_min: cuvinte }) });
+});
+router.get('/copii/:id/kooli/:fel.mp3', async (req, res) => {
+  const s = copilul(req);
+  const mp3 = await require('../kooli').vocePentru(req.params.fel, s.first_name);
+  if (!mp3) return res.status(404).json({ error: 'Salutul pe nume nu e disponibil.' });
+  res.set('Cache-Control', 'private, max-age=604800');
+  res.type('audio/mpeg').send(mp3);
+});
+
 // Atelierul de pictură de acasă: copilul salvează pictura și primește bănuți după cât de frumos a pictat
 router.post('/copii/:id/desene', (req, res) => {
   const s = copilul(req);

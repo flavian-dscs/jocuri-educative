@@ -125,6 +125,7 @@ export async function atelierEcran(unelte, c) {
       h('div', { class: 'dreapta' }, cron.pill, h('button', { class: 'btn-mic', title: 'Picturile mele', onclick: () => (cron.opreste(), U.galerieDesene(c)) }, '🖼️'))),
     U.card(h('h2', {}, 'Cum pictezi azi?'), moduri),
     U.card(chips, grila, h('p', { class: 'f-mic f-centru at-credit' }, idx.credit)),
+    U.kooli(c, 'atelier'),
   );
   setTimeout(() => chips.querySelector('.ales')?.scrollIntoView({ inline: 'center', block: 'nearest' }), 50);
 }
@@ -182,7 +183,7 @@ function pictez(c, desen, mod, d) {
     h('div', { class: 'f-bara' },
       h('button', { class: 'btn-mic', title: 'Înapoi la planșe', onclick: iesi }, '←'),
       h('div', { class: 'nume' }, `${desen.icon} ${desen.nume}`),
-      h('div', { class: 'dreapta' }, cron.pill)),
+      h('div', { class: 'dreapta' }, U.kooli(c, 'pictez', { inBara: true }), cron.pill)),
     h('div', { class: 'at-sevalet' }, P.el),
     h('div', { class: 'at-cutie' }, paleta, h('div', { class: 'at-rand' }, marimi, unelte)),
     h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: termina }, '✅ Am terminat')),
@@ -230,7 +231,7 @@ async function pictezCuIntrebari(c, desen, d, lectii) {
     h('div', { class: 'f-bara' },
       h('button', { class: 'btn-mic', title: 'Înapoi la planșe', onclick: iesi }, '←'),
       h('div', { class: 'nume' }, `${desen.icon} ${desen.nume}`, h('small', {}, 'Răspunde și pictura se face singură')),
-      h('div', { class: 'dreapta' }, cron.pill)),
+      h('div', { class: 'dreapta' }, U.kooli(c, 'lectie', { inBara: true }), cron.pill)),
     sevalet,
     U.card(progres, zona),
   );
@@ -239,6 +240,7 @@ async function pictezCuIntrebari(c, desen, d, lectii) {
   function urmatoarea() {
     if (gata) return;
     const ex = intrebari[q++ % intrebari.length];
+    if (!U.citesteSingur(c)) setTimeout(() => !gata && zona.firstChild?.isConnected && !zona.firstChild.classList.contains('raspuns-dat') && J.citeste(ex), 350);
     zona.replaceChildren(J.raspunsuri(ex, {
       taste: ['1', '2', '3', '4'],
       onRaspuns(corect) {

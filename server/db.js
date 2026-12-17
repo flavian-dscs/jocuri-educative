@@ -248,6 +248,19 @@ CREATE TABLE IF NOT EXISTS student_desene (
 );
 CREATE INDEX IF NOT EXISTS idx_student_desene ON student_desene(student_id, id);
 CREATE INDEX IF NOT EXISTS idx_student_desene_clasa ON student_desene(class_id, id);
+-- Kooli, prietenul copilului acasă: turul de la prima intrare și dacă știe să citească
+CREATE TABLE IF NOT EXISTS kooli_copil (
+  student_id  INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  intro_la    TEXT,
+  citeste     INTEGER,
+  cuvinte_min INTEGER
+);
+-- salutul lui Kooli pe nume („Bună, Mara!”), generat o singură dată pentru fiecare frază
+CREATE TABLE IF NOT EXISTS voce_nume (
+  text        TEXT PRIMARY KEY,
+  mp3         BLOB NOT NULL,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
 -- bănuții din Atelierul de pictură de acasă, pe zi (cu plafon)
 CREATE TABLE IF NOT EXISTS atelier_bani (
   student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,

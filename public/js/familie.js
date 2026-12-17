@@ -4,6 +4,7 @@ import { h, cuOchi, alCui } from './ui.js';
 import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl } from './harta.js';
 import { atelierEcran } from './atelier-familie.js';
+import * as Kooli from './kooli.js';
 
 const app = document.getElementById('app');
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
@@ -17,6 +18,7 @@ const pagina = (...k) => app.replaceChildren(h('main', { class: 'f-pagina' }, ..
 const paginaCentrata = (...k) => app.replaceChildren(h('main', { class: 'f-pagina centru' }, ...k));
 const card = (...k) => h('section', { class: 'f-card' }, ...k);
 const min = (sec) => Math.max(0, Math.ceil(sec / 60));
+Kooli.configureaza({ api: (url, body, method) => api(url, body, method) });
 
 async function api(url, body, method) {
   let r;
@@ -273,6 +275,7 @@ function cineInvata() {
         EU.copii.map((c) => h('button', { class: 'f-profil', onclick: () => acasa(c) }, c.fise_noi ? h('span', { class: 'f-insigna', title: 'Fișe de făcut' }, `📝 ${c.fise_noi}`) : c.comunitate_noi ? h('span', { class: 'f-insigna', title: 'De la prieteni' }, `🏆 ${c.comunitate_noi}`) : null, avatar(c, 70), c.first_name, h('small', {}, CLASE[c.grade] || ''))),
         h('button', { class: 'f-profil', onclick: () => cerePin(zonaParinte) }, EU.necitite || EU.cereri_prieteni ? h('span', { class: 'f-insigna rosu', title: 'Mesaje și cereri noi' }, `🔔 ${EU.necitite + (EU.cereri_prieteni || 0)}`) : null, h('span', { class: 'parinte' }, '👪'), 'Părinte', h('small', {}, EU.parinte.are_pin ? '🔒 cu PIN' : 'setări'))),
     ),
+    EU.copii.length ? Kooli.colt(null, 'cine') : null,
   );
 }
 
@@ -319,6 +322,23 @@ async function iesi() {
 }
 
 // =================================================================== zona părintelui
+/** Zona părintelui: copilul citește singur întrebările sau i le citește Kooli? (copilul poate schimba și el, din Kooli) */
+function butonCitit(c) {
+  const eticheta = () => (Kooli.citesteSingur(c) ? '📖 Citește singur' : '🔊 Îi citește Kooli');
+  const b = h('button', { class: 'btn-mic', title: 'Întrebările: le citește singur sau i le citește Kooli cu voce tare. Apăsați ca să schimbați.', onclick: async () => {
+    const citeste = Kooli.citesteSingur(c) ? 0 : 1;
+    b.disabled = true;
+    try {
+      c.kooli = (await api(`/copii/${c.id}/kooli`, { citeste })).kooli;
+    } catch (e) {
+      alert(e.message);
+    }
+    b.disabled = false;
+    b.textContent = eticheta();
+  } }, eticheta());
+  return b;
+}
+
 async function zonaParinte(mesajSus) {
   try {
     EU = await api('/eu');
@@ -391,6 +411,7 @@ async function zonaParinte(mesajSus) {
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
           h('button', { class: 'btn-mic', onclick: () => drumParinte(c) }, '🗺️ Drumul'),
+          butonCitit(c),
           c.clasa ? null : h('button', { class: 'btn-mic', onclick: () => leaga.replaceChildren(...legaForm(c.id)) }, '🏫 Leagă de școală'))),
       leaga);
   });
@@ -1452,7 +1473,7 @@ function cronometruJoc(c, ramas, laFinal) {
 }
 
 // uneltele de care are nevoie Atelierul de pictură (modulul atelier-familie.js)
-const unelteAtelier = () => ({ h, pagina, paginaCentrata, card, api, acasa, eroare, drumul, gataPeAzi, cronometruJoc, galerieDesene, incarcaMotor, genereaza });
+const unelteAtelier = () => ({ h, pagina, paginaCentrata, card, api, acasa, eroare, drumul, gataPeAzi, cronometruJoc, galerieDesene, incarcaMotor, genereaza, kooli: Kooli.colt, citesteSingur: Kooli.citesteSingur });
 const atelier = (c) => atelierEcran(unelteAtelier(), c);
 
 function jocuriCard(c) {
@@ -2099,9 +2120,13 @@ async function acasa(c, mesaj, deschideLectia = null) {
       onAnimata: (l, m) => ((materieAleasa[c.id] = m.subject), location.assign(`/lectie-animata.html?l=${l.animata.id}&copil=${c.id}${l.doarAnimata ? '' : `&apoi=${encodeURIComponent(l.id)}`}`)),
       onSari: (m, ui, u) => ((materieAleasa[c.id] = m.subject), sari(c, m, ui, u)),
     })),
+    Kooli.colt(c, 'acasa'),
   );
-  // ne ducem la lecția de acum
-  setTimeout(() => document.querySelector('.harta-nod.aici')?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 150);
+  // ne ducem la lecția de acum; la prima intrare, Kooli face turul (altfel, o dată pe zi: „Bine ai revenit!”)
+  setTimeout(() => {
+    document.querySelector('.harta-nod.aici')?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    if (!d.offline) Kooli.laAcasa(c, { jocuri: document.querySelector('.f-jocuri'), steluta: document.querySelector('.harta-nod.aici') });
+  }, 150);
 }
 
 function gataPeAzi(c, mic) {
@@ -2151,7 +2176,7 @@ function genereaza(lectiiIds, count, rng = Math.random) {
 }
 
 /** Arată întrebările una câte una; la final cheamă gata(raspunsuri, secunde). */
-function intrebari(titlu, lista, gata, iesire) {
+function intrebari(titlu, lista, gata, iesire, c = null) {
   const J = window.Joc;
   const raspunsuri = [];
   const start = Date.now();
@@ -2159,7 +2184,9 @@ function intrebari(titlu, lista, gata, iesire) {
   const progres = h('div', { class: 'f-progres' });
   const zona = h('div', { class: 'f-zona' });
   const deseneazaProgres = () => progres.replaceChildren(h('span', {}, `${Math.min(i + 1, lista.length)} / ${lista.length}`), h('div', { class: 'bara-p' }, h('span', { style: { width: `${(100 * i) / lista.length}%` } })), h('span', {}, `⭐ ${raspunsuri.filter((r) => r.correct).length}`));
-  pagina(h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, titlu), h('div', { class: 'dreapta' }, J.butonEcranMare(), h('button', { class: 'btn-mic', onclick: () => confirm('Ieși din lecție? Ce ai răspuns acum nu se păstrează.') && (J.opresteVocea(), iesire()) }, '✖'))), card(progres, zona));
+  // copiilor care încă nu citesc (sau citesc încet), Kooli le citește fiecare întrebare
+  const citimNoi = c && !Kooli.citesteSingur(c);
+  pagina(h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, titlu), h('div', { class: 'dreapta' }, c ? Kooli.colt(c, 'lectie', { inBara: true }) : null, J.butonEcranMare(), h('button', { class: 'btn-mic', onclick: () => confirm('Ieși din lecție? Ce ai răspuns acum nu se păstrează.') && (J.opresteVocea(), iesire()) }, '✖'))), card(progres, zona));
   app.firstChild.classList.add('lectie');
   function urmatoarea() {
     deseneazaProgres();
@@ -2178,6 +2205,7 @@ function intrebari(titlu, lista, gata, iesire) {
       },
     });
     zona.replaceChildren(nod);
+    if (citimNoi) setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && J.citeste(ex), 350);
   }
   urmatoarea();
 }
@@ -2207,7 +2235,7 @@ async function lectie(c, l, m) {
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: start }, '▶ Începe'), h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))),
   ));
   function start() {
-    intrebari(`${m.subject === 'romana' ? '📖' : '🔢'} ${l.titlu}`, genereaza([l.id], 10), trimite, () => acasa(c));
+    intrebari(`${m.subject === 'romana' ? '📖' : '🔢'} ${l.titlu}`, genereaza([l.id], 10), trimite, () => acasa(c), c);
   }
   async function trimite(raspunsuri, sec) {
     paginaCentrata(card(h('p', { class: 'f-centru' }, 'Se salvează…')));
@@ -2264,7 +2292,7 @@ async function sari(c, m, ui, u) {
     h('div', { class: 'ic' }, '⏩'),
     h('h1', {}, `Sari la „${u.titlu}”`),
     h('p', { class: 'f-sub' }, `Știi deja lecțiile de dinainte? Un test de 8 întrebări din ${r.lectii.length === 1 ? 'lecția sărită' : `cele ${r.lectii.length} lecții sărite`}. Cu cel puțin 7 corecte, sari direct aici!`),
-    h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => intrebari('⏩ Testul de sărit', genereaza(r.lectii, 8), trimite, () => acasa(c)) }, '▶ Începe testul'), h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul')))));
+    h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => intrebari('⏩ Testul de sărit', genereaza(r.lectii, 8), trimite, () => acasa(c), c) }, '▶ Începe testul'), h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul')))));
   async function trimite(raspunsuri, sec) {
     pagina(card(h('p', { class: 'f-centru' }, 'Se salvează…')));
     try {
@@ -2347,7 +2375,7 @@ async function fisa(c, f) {
     h('h1', {}, f.titlu || L?.titlu),
     h('p', { class: 'f-sub' }, '6 exerciții, fără grabă. Nu consumă din timpul zilei. ⏱️'),
     h('div', { class: 'f-rand-btn' },
-      h('button', { class: 'btn-mare', onclick: () => intrebari(`📝 ${f.titlu || L?.titlu}`, lista, trimite, () => fiseEcran(c)) }, '▶ Pe tabletă'),
+      h('button', { class: 'btn-mare', onclick: () => intrebari(`📝 ${f.titlu || L?.titlu}`, lista, trimite, () => fiseEcran(c), c) }, '▶ Pe tabletă'),
       h('button', { class: 'f-btn alb', onclick: () => tipareste(f.titlu || L?.titlu, lista, c) }, '🖨️ Tipărește')),
     h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-link', onclick: () => fiseEcran(c) }, '← Fișele mele')))));
   async function trimite(raspunsuri) {
