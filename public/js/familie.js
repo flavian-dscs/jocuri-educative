@@ -2149,6 +2149,7 @@ function intrebari(titlu, lista, gata, iesire) {
   const zona = h('div', { class: 'f-zona' });
   const deseneazaProgres = () => progres.replaceChildren(h('span', {}, `${Math.min(i + 1, lista.length)} / ${lista.length}`), h('div', { class: 'bara-p' }, h('span', { style: { width: `${(100 * i) / lista.length}%` } })), h('span', {}, `⭐ ${raspunsuri.filter((r) => r.correct).length}`));
   pagina(h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, titlu), h('div', { class: 'dreapta' }, J.butonEcranMare(), h('button', { class: 'btn-mic', onclick: () => confirm('Ieși din lecție? Ce ai răspuns acum nu se păstrează.') && (J.opresteVocea(), iesire()) }, '✖'))), card(progres, zona));
+  app.firstChild.classList.add('lectie');
   function urmatoarea() {
     deseneazaProgres();
     if (i >= lista.length) return (J.opresteVocea(), gata(raspunsuri, Math.round((Date.now() - start) / 1000)));
@@ -2171,13 +2172,13 @@ function intrebari(titlu, lista, gata, iesire) {
 }
 
 async function pregateste(c, url, body) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se pregătește lecția…')));
+  paginaCentrata(card(h('p', { class: 'f-centru' }, 'Se pregătește lecția…')));
   try {
     const [r] = await Promise.all([api(url, body), incarcaMotor()]);
     return r;
   } catch (e) {
     if (e.status === 429) return gataPeAzi(c), null;
-    pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+    paginaCentrata(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
     return null;
   }
 }
@@ -2186,7 +2187,7 @@ async function pregateste(c, url, body) {
 async function lectie(c, l, m) {
   if (!(await pregateste(c, `/copii/${c.id}/lectie/${encodeURIComponent(l.id)}/start`, {}))) return;
   const L = window.JOCURI_LECTII.gaseste(l.id);
-  pagina(card(
+  paginaCentrata(card(
     h('div', { class: 'f-intro' },
       h('div', { class: 'ic' }, m.subject === 'romana' ? '📖' : '🔢'),
       h('p', { class: 'f-sub' }, L?.unitate || ''),
@@ -2198,7 +2199,7 @@ async function lectie(c, l, m) {
     intrebari(`${m.subject === 'romana' ? '📖' : '🔢'} ${l.titlu}`, genereaza([l.id], 10), trimite, () => acasa(c));
   }
   async function trimite(raspunsuri, sec) {
-    pagina(card(h('p', { class: 'f-centru' }, 'Se salvează…')));
+    paginaCentrata(card(h('p', { class: 'f-centru' }, 'Se salvează…')));
     let r;
     try {
       r = await api(`/copii/${c.id}/lectie/${encodeURIComponent(l.id)}/gata`, { answers: raspunsuri, sec });
@@ -2206,11 +2207,11 @@ async function lectie(c, l, m) {
       if (!e.status) {
         puneInCoada({ url: `/copii/${c.id}/lectie/${encodeURIComponent(l.id)}/gata`, body: { answers: raspunsuri, sec } });
         const bune = raspunsuri.filter((x) => x.correct).length;
-        return pagina(card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '📴'), h('h1', {}, `${bune} din ${raspunsuri.length} corecte!`),
+        return paginaCentrata(card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '📴'), h('h1', {}, `${bune} din ${raspunsuri.length} corecte!`),
           h('p', { class: 'f-sub' }, 'Nu e internet acum, dar am păstrat rezultatul pe telefon. Îl trimitem singuri când revine conexiunea, iar atunci se deschide și lecția următoare.'),
           h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => acasa(c) }, '🗺️ Drumul')))));
       }
-      return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => trimite(raspunsuri, sec) }, 'Încearcă din nou'))));
+      return paginaCentrata(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => trimite(raspunsuri, sec) }, 'Încearcă din nou'))));
     }
     rezultatLectie(c, l, m, r);
   }
@@ -2221,7 +2222,7 @@ function rezultatLectie(c, l, m, r) {
   const stele = r.correct >= 9 ? 3 : r.correct >= 7 ? 2 : r.correct >= 6 ? 1 : 0;
   if (r.reusita) J.sunet.victorie();
   const urm = r.urmatoarea;
-  pagina(card(
+  paginaCentrata(card(
     h('div', { class: 'f-stele' }, r.reusita ? '⭐'.repeat(stele) + '☆'.repeat(3 - stele) : '💪'),
     h('h1', {}, r.reusita ? (stele === 3 ? 'Excelent!' : 'Lecție parcursă!') : 'Mai încearcă o dată!'),
     h('p', { class: 'f-sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
