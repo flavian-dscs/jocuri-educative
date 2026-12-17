@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**179 din 1308 lecții din programă au lecție animată publicată (14%).**
+**194 din 1308 lecții din programă au lecție animată publicată (15%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -24,7 +24,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
 | Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [0/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 17/64 |
 | Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [0/16](#clasa-i-muzica-si-miscare) | [1/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 17/69 |
-| Educație fizică | [0/15](#clasa-pregatitoare-educatie-fizica) | [0/16](#clasa-i-educatie-fizica) | [1/15](#clasa-a-ii-a-educatie-fizica) | [0/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 1/102 |
+| Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [0/16](#clasa-i-educatie-fizica) | [1/15](#clasa-a-ii-a-educatie-fizica) | [0/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 16/102 |
 | Joc și mișcare |  |  |  | [0/9](#clasa-a-iii-a-joc-si-miscare) | [0/9](#clasa-a-iv-a-joc-si-miscare) | 0/18 |
 
 ## Rezumat — opționale
@@ -330,37 +330,37 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Educație fizică
 
-0/15 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/54_Educatie%20fizica_CP_II_OMEN.pdf)
+15/15 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/54_Educatie%20fizica_CP_II_OMEN.pdf)
 
 **Ora de educație fizică**
 
-- [ ] Ora de educație fizică: echipamentul și regulile, în sală și afară <sub>`0-educatie-fizica-reguli-ora-de-sport`</sub>
-- [ ] Pozițiile drepți, pe loc repaus și șezând <sub>`0-educatie-fizica-drepti-repaus`</sub>
-- [ ] Formații: cerc, semicerc, linie, coloană; întoarceri prin săritură <sub>`0-educatie-fizica-formatii-cerc-linie-coloana`</sub>
+- [x] Ora de educație fizică: echipamentul și regulile, în sală și afară <sub>`0-educatie-fizica-reguli-ora-de-sport`</sub> → 🎬 `cp-sport-ora-de-sport`
+- [x] Pozițiile drepți, pe loc repaus și șezând <sub>`0-educatie-fizica-drepti-repaus`</sub> → 🎬 `cp-sport-drepti-repaus`
+- [x] Formații: cerc, semicerc, linie, coloană; întoarceri prin săritură <sub>`0-educatie-fizica-formatii-cerc-linie-coloana`</sub> → 🎬 `cp-sport-formatii`
 
 **Corpul sănătos**
 
-- [ ] Postura corectă: cum stăm drept <sub>`0-educatie-fizica-postura-corecta`</sub>
-- [ ] Aerul, soarele și respirația corectă <sub>`0-educatie-fizica-aer-soare-respiratie`</sub>
-- [ ] Mișcările corpului: cap, brațe, trunchi, picioare <sub>`0-educatie-fizica-miscarile-segmentelor`</sub>
+- [x] Postura corectă: cum stăm drept <sub>`0-educatie-fizica-postura-corecta`</sub> → 🎬 `cp-sport-postura`
+- [x] Aerul, soarele și respirația corectă <sub>`0-educatie-fizica-aer-soare-respiratie`</sub> → 🎬 `cp-sport-aer-respiratie`
+- [x] Mișcările corpului: cap, brațe, trunchi, picioare <sub>`0-educatie-fizica-miscarile-segmentelor`</sub> → 🎬 `cp-sport-miscarile-corpului`
 
 **Mergem, alergăm, sărim**
 
-- [ ] Mersul și alergarea: pe vârfuri, ghemuit, cu ocolire, cu schimbare de direcție <sub>`0-educatie-fizica-mers-alergare`</sub>
-- [ ] Startul de sus, alergarea de viteză și reacția la semnal <sub>`0-educatie-fizica-start-viteza-reactie`</sub>
-- [ ] Săriturile: pe loc, în lungime, peste obstacole <sub>`0-educatie-fizica-sarituri`</sub>
-- [ ] Pe banca de gimnastică: echilibru, tracțiune, târâre <sub>`0-educatie-fizica-banca-de-gimnastica`</sub>
+- [x] Mersul și alergarea: pe vârfuri, ghemuit, cu ocolire, cu schimbare de direcție <sub>`0-educatie-fizica-mers-alergare`</sub> → 🎬 `cp-sport-mers-alergare`
+- [x] Startul de sus, alergarea de viteză și reacția la semnal <sub>`0-educatie-fizica-start-viteza-reactie`</sub> → 🎬 `cp-sport-start-viteza`
+- [x] Săriturile: pe loc, în lungime, peste obstacole <sub>`0-educatie-fizica-sarituri`</sub> → 🎬 `cp-sport-sarituri`
+- [x] Pe banca de gimnastică: echilibru, tracțiune, târâre <sub>`0-educatie-fizica-banca-de-gimnastica`</sub> → 🎬 `cp-sport-banca-gimnastica`
 
 **Mingea și jocurile**
 
-- [ ] Mingea: prinderea la piept și pasarea <sub>`0-educatie-fizica-mingea-prindere-pasare`</sub>
-- [ ] Exprimăm prin mișcare: echilibru, gimnastică pe muzică, pantomimă <sub>`0-educatie-fizica-gimnastica-pe-muzica`</sub>
-- [ ] Ștafete și jocuri dinamice: respectăm regulile, ne încurajăm <sub>`0-educatie-fizica-stafete-jocuri-reguli`</sub>
+- [x] Mingea: prinderea la piept și pasarea <sub>`0-educatie-fizica-mingea-prindere-pasare`</sub> → 🎬 `cp-sport-mingea`
+- [x] Exprimăm prin mișcare: echilibru, gimnastică pe muzică, pantomimă <sub>`0-educatie-fizica-gimnastica-pe-muzica`</sub> → 🎬 `cp-sport-gimnastica-muzica`
+- [x] Ștafete și jocuri dinamice: respectăm regulile, ne încurajăm <sub>`0-educatie-fizica-stafete-jocuri-reguli`</sub> → 🎬 `cp-sport-stafete`
 
 **Igienă și siguranță**
 
-- [ ] Igiena după ora de sport și grija pentru echipament <sub>`0-educatie-fizica-igiena-dupa-efort`</sub>
-- [ ] Ne protejăm pe noi și pe colegi <sub>`0-educatie-fizica-protejam-colegii`</sub>
+- [x] Igiena după ora de sport și grija pentru echipament <sub>`0-educatie-fizica-igiena-dupa-efort`</sub> → 🎬 `cp-sport-igiena-efort`
+- [x] Ne protejăm pe noi și pe colegi <sub>`0-educatie-fizica-protejam-colegii`</sub> → 🎬 `cp-sport-protejam-colegii`
 
 ### Clasa I · Comunicare în limba română
 
@@ -2915,3 +2915,18 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cp-muzica-tare-incet`
 - `cp-muzica-vesel-trist`
 - `cp-muzica-vorbit-cantat`
+- `cp-sport-aer-respiratie`
+- `cp-sport-banca-gimnastica`
+- `cp-sport-drepti-repaus`
+- `cp-sport-formatii`
+- `cp-sport-gimnastica-muzica`
+- `cp-sport-igiena-efort`
+- `cp-sport-mers-alergare`
+- `cp-sport-mingea`
+- `cp-sport-miscarile-corpului`
+- `cp-sport-ora-de-sport`
+- `cp-sport-postura`
+- `cp-sport-protejam-colegii`
+- `cp-sport-sarituri`
+- `cp-sport-stafete`
+- `cp-sport-start-viteza`

@@ -19,6 +19,8 @@ export const LISTA = [
   'cp-arte-plastilina', 'cp-arte-hartia', 'cp-arte-colaj', 'cp-arte-origami', 'cp-arte-fire-margele', 'cp-arte-foto-film', 'cp-arte-felicitari', 'cp-arte-papusi',
   'cp-muzica-cum-cantam', 'cp-muzica-cantec-miscari', 'cp-muzica-sunete-din-jur', 'cp-muzica-onomatopee', 'cp-muzica-vorbit-cantat', 'cp-muzica-jucarii-muzicale', 'cp-muzica-lung-scurt', 'cp-muzica-tare-incet',
   'cp-muzica-vesel-trist', 'cp-muzica-percutie-corporala', 'cp-muzica-acompaniament', 'cp-muzica-ritmuri-silabe', 'cp-muzica-folclor-copii', 'cp-muzica-colinde', 'cp-muzica-miscari-libere', 'cp-muzica-dans',
+  'cp-sport-ora-de-sport', 'cp-sport-drepti-repaus', 'cp-sport-formatii', 'cp-sport-postura', 'cp-sport-aer-respiratie', 'cp-sport-miscarile-corpului', 'cp-sport-mers-alergare', 'cp-sport-start-viteza',
+  'cp-sport-sarituri', 'cp-sport-banca-gimnastica', 'cp-sport-mingea', 'cp-sport-gimnastica-muzica', 'cp-sport-stafete', 'cp-sport-igiena-efort', 'cp-sport-protejam-colegii',
   'cl1-zeci-unitati', 'cl1-probleme', 'cl1-ce-ci-ge-gi', 'cl1-punctuatie',
   'cl1-ceasul', 'cl1-vecini', 'cl1-che-chi', 'cl1-litera-mare',
   'cl1-scadere-20', 'cl1-zeci-intregi', 'cl1-vocale', 'cl1-ordinea-cuvintelor',

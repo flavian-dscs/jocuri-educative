@@ -7191,20 +7191,26 @@
       {
        "id": "0-educatie-fizica-reguli-ora-de-sport",
        "titlu": "Ora de educație fizică: echipamentul și regulile, în sală și afară",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-ora-de-sport"
+       ]
       },
       {
        "id": "0-educatie-fizica-drepti-repaus",
        "titlu": "Pozițiile drepți, pe loc repaus și șezând",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-drepti-repaus"
+       ]
       },
       {
        "id": "0-educatie-fizica-formatii-cerc-linie-coloana",
        "titlu": "Formații: cerc, semicerc, linie, coloană; întoarceri prin săritură",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-formatii"
+       ]
       }
      ]
     },
@@ -7215,20 +7221,26 @@
       {
        "id": "0-educatie-fizica-postura-corecta",
        "titlu": "Postura corectă: cum stăm drept",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-postura"
+       ]
       },
       {
        "id": "0-educatie-fizica-aer-soare-respiratie",
        "titlu": "Aerul, soarele și respirația corectă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-aer-respiratie"
+       ]
       },
       {
        "id": "0-educatie-fizica-miscarile-segmentelor",
        "titlu": "Mișcările corpului: cap, brațe, trunchi, picioare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-miscarile-corpului"
+       ]
       }
      ]
     },
@@ -7239,26 +7251,34 @@
       {
        "id": "0-educatie-fizica-mers-alergare",
        "titlu": "Mersul și alergarea: pe vârfuri, ghemuit, cu ocolire, cu schimbare de direcție",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-mers-alergare"
+       ]
       },
       {
        "id": "0-educatie-fizica-start-viteza-reactie",
        "titlu": "Startul de sus, alergarea de viteză și reacția la semnal",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-start-viteza"
+       ]
       },
       {
        "id": "0-educatie-fizica-sarituri",
        "titlu": "Săriturile: pe loc, în lungime, peste obstacole",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-sarituri"
+       ]
       },
       {
        "id": "0-educatie-fizica-banca-de-gimnastica",
        "titlu": "Pe banca de gimnastică: echilibru, tracțiune, târâre",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-banca-gimnastica"
+       ]
       }
      ]
     },
@@ -7269,20 +7289,26 @@
       {
        "id": "0-educatie-fizica-mingea-prindere-pasare",
        "titlu": "Mingea: prinderea la piept și pasarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-mingea"
+       ]
       },
       {
        "id": "0-educatie-fizica-gimnastica-pe-muzica",
        "titlu": "Exprimăm prin mișcare: echilibru, gimnastică pe muzică, pantomimă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-gimnastica-muzica"
+       ]
       },
       {
        "id": "0-educatie-fizica-stafete-jocuri-reguli",
        "titlu": "Ștafete și jocuri dinamice: respectăm regulile, ne încurajăm",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-stafete"
+       ]
       }
      ]
     },
@@ -7293,20 +7319,24 @@
       {
        "id": "0-educatie-fizica-igiena-dupa-efort",
        "titlu": "Igiena după ora de sport și grija pentru echipament",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-igiena-efort"
+       ]
       },
       {
        "id": "0-educatie-fizica-protejam-colegii",
        "titlu": "Ne protejăm pe noi și pe colegi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sport-protejam-colegii"
+       ]
       }
      ]
     }
    ],
    "total": 15,
-   "gata": 0,
+   "gata": 15,
    "lucru": 0
   },
   {
