@@ -8,6 +8,11 @@ const crypto = require('node:crypto');
 const { one, all, run, tx } = require('./db');
 const { hartaElev } = require('./harta');
 const { withProgress } = require('./domain');
+const fs = require('node:fs');
+const path = require('node:path');
+const LA = require('./lectii-animate');
+
+LA.incarca(); // clasa pregătitoare: drumul e făcut din lecțiile animate (se citesc o dată, la pornire)
 
 const MATERII = ['matematica', 'romana'];
 const LIMITA_SEC = 10 * 60;
@@ -53,8 +58,83 @@ function ramas(studentId, prem = premiumCopil(studentId)) {
   return prem ? null : Math.max(0, LIMITA_SEC - timpAzi(studentId));
 }
 
+// ---------- clasa pregătitoare ----------
+// La pregătitoare nu sunt exerciții de joc: drumul e făcut din lecțiile animate (fiecare cu exercițiile ei),
+// pe materiile din trunchiul comun, în ordinea unităților și a lecțiilor din programă.
+const ORDINE_CP = ['matematica', 'romana', 'dezvoltare', 'limba-moderna', 'muzica', 'arte', 'educatie-fizica'];
+let programeCP = null;
+function programaCP() {
+  if (programeCP) return programeCP;
+  const dosar = path.join(__dirname, '..', 'curriculum', 'programe');
+  programeCP = fs.readdirSync(dosar).filter((f) => /^0-.*\.json$/.test(f))
+    .map((f) => JSON.parse(fs.readFileSync(path.join(dosar, f), 'utf8')))
+    .filter((p) => p.tip === 'trunchi comun')
+    .sort((a, b) => (ORDINE_CP.indexOf(a.materie) + 1 || 99) - (ORDINE_CP.indexOf(b.materie) + 1 || 99));
+  return programeCP;
+}
+/** Materiile de la pregătitoare, cu unitățile și lecțiile animate (doar cele care există deja). */
+function materiiCP() {
+  const pe = new Map(); // lecția din programă → lecțiile animate care o acoperă
+  for (const l of LA.toate()) if (l.clasa === 0) for (const p of l.programa || []) (pe.get(p) || pe.set(p, []).get(p)).push(l);
+  return programaCP().map((p) => {
+    const puse = new Set();
+    const unitati = p.unitati.map((u) => {
+      const lectii = [];
+      for (const lp of u.lectii) for (const a of pe.get(lp.id) || []) if (!puse.has(a.id)) (puse.add(a.id), lectii.push(a));
+      return { titlu: u.titlu, lectii };
+    }).filter((u) => u.lectii.length);
+    return { subject: p.materie, nume: p.disciplina, unitati };
+  }).filter((m) => m.unitati.length);
+}
+function drumCP(s) {
+  const prem = premiumCopil(s.id);
+  const h = hartaElev(s, 0);
+  const d = new Map(all('SELECT * FROM drum WHERE student_id = ?', s.id).map((r) => [r.lesson, r]));
+  const st = new Map(all("SELECT ref, MAX(n) AS n FROM stele_copil WHERE student_id = ? AND sursa = 'animata' GROUP BY ref", s.id).map((r) => [r.ref, r.n]));
+  let recenta = null;
+  const materii = materiiCP().map((m) => {
+    let deschis = true;
+    let aici = null;
+    let total = 0;
+    let stiute = 0;
+    const unitati = m.unitati.map((u) => {
+      const lectii = u.lectii.map((a) => {
+        const r = d.get(a.id);
+        const l = { id: a.id, titlu: a.titlu, stele: st.get(a.id) || 0, doarAnimata: true, animata: { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: st.has(a.id) } };
+        l.parcursa = !!r?.facuta;
+        l.sarita = false;
+        l.blocata = !deschis && !r?.deblocata;
+        l.deParinte = !deschis && !!r?.deblocata;
+        if (!aici && !l.blocata && !l.parcursa) aici = l.id;
+        if (r?.facuta && (!recenta || r.at > recenta.at)) recenta = { at: r.at, subject: m.subject };
+        deschis = l.parcursa;
+        total++;
+        if (l.stele === 3) stiute++;
+        return l;
+      });
+      return { titlu: u.titlu, gata: lectii.every((l) => l.parcursa), lectii };
+    });
+    return { subject: m.subject, nume: m.nume, total, stiute, unitatiGata: unitati.filter((u) => u.gata).length, aici, unitati };
+  });
+  const el = withProgress(s);
+  return {
+    ...h,
+    grade: 0,
+    deschide: recenta?.subject || materii[0]?.subject || null,
+    materii,
+    elev: { ...h.elev, level: el.level },
+    premium: prem,
+    ramas: ramas(s.id, prem),
+    limita: LIMITA_SEC,
+    intrebari: INTREBARI,
+    prag: PRAG_LECTIE,
+    sari: SARI,
+  };
+}
+
 /** Drumul copilului: harta (doar materiile aplicației), cu lecțiile blocate / deschise / parcurse. */
 function drumCopil(s) {
+  if (gradeOf(s) === 0) return drumCP(s);
   const prem = premiumCopil(s.id);
   const h = hartaElev(s, gradeOf(s));
   const d = new Map(all('SELECT * FROM drum WHERE student_id = ?', s.id).map((r) => [r.lesson, r]));

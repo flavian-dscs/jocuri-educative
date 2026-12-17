@@ -137,7 +137,10 @@ export function hartaEl(h, date, opt = {}) {
     return [
       h('div', { class: 'muted' }, stare, l.deParinte ? ' · deblocată de părinte' : ''),
       // lecția animată vine înaintea exercițiilor (până o vede o dată), apoi rămâne de revăzut
-      l.animata && opt.onAnimata && !l.animata.vazuta && !l.parcursa
+      // pregătitoarea: lecția e chiar cea animată (cu exercițiile ei), fără exerciții separate
+      l.doarAnimata
+        ? [opt.onAnimata ? h('button', { type: 'button', class: 'harta-btn', onclick: () => opt.onAnimata(l, m) }, l.parcursa ? '🔁 Revezi lecția' : '🎬 Începe lecția') : null]
+        : l.animata && opt.onAnimata && !l.animata.vazuta && !l.parcursa
         ? [h('button', { type: 'button', class: 'harta-btn', onclick: () => opt.onAnimata(l, m) }, `🎬 Începe cu lecția animată`),
            opt.onLectie ? h('button', { type: 'button', class: 'harta-btn gri', onclick: () => opt.onLectie(l, m) }, '✏️ Direct la exerciții') : null]
         : [opt.onLectie ? h('button', { type: 'button', class: 'harta-btn', onclick: () => opt.onLectie(l, m) }, l.parcursa ? '🔁 Repetă lecția' : '▶ Începe lecția') : null,

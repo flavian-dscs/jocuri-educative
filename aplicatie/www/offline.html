@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>sKOOLplay</title>
+<style>
+  html, body { height: 100%; margin: 0; }
+  body { display: flex; align-items: center; justify-content: center; background: #f3faf6; font-family: system-ui, sans-serif; color: #1f2937; text-align: center; padding: 24px; box-sizing: border-box; }
+  .cutie { max-width: 420px; display: grid; gap: 14px; justify-items: center; }
+  img { width: 150px; height: 150px; animation: leagan 2.4s ease-in-out infinite; }
+  @keyframes leagan { 50% { transform: rotate(-6deg) translateY(-6px); } }
+  h1 { font-size: 1.6rem; margin: 0; }
+  p { margin: 0; font-weight: 600; color: #475569; }
+  button { border: 0; background: #1fa463; color: #fff; font: inherit; font-weight: 900; font-size: 1.3rem; padding: 16px 26px; border-radius: 18px; box-shadow: 0 5px 0 #137a48; }
+  button:active { transform: translateY(4px); box-shadow: 0 1px 0 #137a48; }
+</style>
+</head>
+<body>
+<div class="cutie">
+  <img src="kooli.webp" alt="Kooli">
+  <h1>Nu ai internet</h1>
+  <p>Kooli te așteaptă! Cere-i unui adult să pornească internetul, apoi apasă butonul.</p>
+  <button id="iar">🔄 Încearcă din nou</button>
+</div>
+<script>
+  var ADRESA = 'https://www.jocuri.dscs.ro/familie';
+  document.getElementById('iar').onclick = function () { location.href = ADRESA; };
+  window.addEventListener('online', function () { location.href = ADRESA; });
+</script>
+</body>
+</html>

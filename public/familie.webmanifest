@@ -1,7 +1,7 @@
 {
   "name": "sKOOLplay – pentru acasă",
   "short_name": "sKOOLplay",
-  "description": "Drumul lecțiilor pentru copii (clasele I–IV), cu fișe și mesaje pentru părinți.",
+  "description": "Drumul lecțiilor pentru copii (de la clasa pregătitoare la clasa a IV-a), cu fișe și mesaje pentru părinți.",
   "id": "/familie",
   "start_url": "/familie",
   "scope": "/",

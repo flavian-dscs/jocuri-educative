@@ -1,0 +1,23 @@
+{
+  "appId": "ro.skoolvers.skoolplay",
+  "appName": "sKOOLplay",
+  "webDir": "www",
+  "appendUserAgent": "sKOOLplayApp",
+  "backgroundColor": "#ffffff",
+  "server": {
+    "url": "https://www.jocuri.dscs.ro/familie",
+    "errorPath": "offline.html",
+    "allowNavigation": ["www.jocuri.dscs.ro", "jocuri.dscs.ro"]
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "launchAutoHide": true,
+      "backgroundColor": "#ffffff",
+      "showSpinner": false
+    }
+  }
+}
