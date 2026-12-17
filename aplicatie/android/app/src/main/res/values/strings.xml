@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">sKOOLplay</string>
+    <string name="title_activity_main">sKOOLplay</string>
+    <string name="package_name">ro.skoolvers.skoolplay</string>
+    <string name="custom_url_scheme">ro.skoolvers.skoolplay</string>
+</resources>

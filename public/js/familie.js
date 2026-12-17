@@ -35,7 +35,8 @@ const eroare = (m) => h('div', { class: 'f-eroare' }, m);
 // =================================================================== aplicația pe telefon
 // instalarea: Android/Chrome ne dă un eveniment; pe iPhone se adaugă din meniul Share
 let promptInstalare = null;
-const instalata = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+// în aplicația din magazin (Capacitor) nu mai propunem instalarea
+const instalata = () => !!window.APLICATIE || matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 const ios = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
@@ -166,7 +167,8 @@ function intrare(tab = 'nou') {
   const mesaj = h('div', {}, err ? eroare(err) : null);
   const nou = tab === 'nou';
   const acord = h('input', { type: 'checkbox', name: 'acord', required: true });
-  const google = EU?.google ? h('a', { class: 'f-btn google', href: '/api/familie/google' }, h('b', { style: { color: '#4285f4' } }, 'G'), 'Continuă cu Google') : null;
+  // Google nu permite autentificarea din aplicații încorporate (WebView), deci în aplicație o ascundem
+  const google = EU?.google && !window.APLICATIE ? h('a', { class: 'f-btn google', href: '/api/familie/google' }, h('b', { style: { color: '#4285f4' } }, 'G'), 'Continuă cu Google') : null;
   if (google && nou) {
     google.onclick = (ev) => {
       if (!acord.checked) {
