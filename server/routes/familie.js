@@ -438,11 +438,15 @@ router.post('/copii/:id/desene', (req, res) => {
   const iesit = Math.max(0, Math.min(1, Number(req.body?.iesit) || 0));
   if (bani && mod === 'liber' && parte >= 0.9 && iesit < 0.2) bani += 2;
   if (bani && mod === 'intrebari') bani += 1;
+  // a pictat la fel ca modelul (culorile sugerate): încă un bănuț; și pictatul cu culorile lui primește bănuții obișnuiți
+  const caModelul = Math.max(0, Math.min(1, Number(req.body?.ca_modelul) || 0));
+  const model = Boolean(bani && mod !== 'intrebari' && parte >= 0.9 && caModelul >= 0.7 && iesit < 0.3);
+  if (model) bani += 1;
   bani = Math.max(0, Math.min(bani, B.max_zi - azi.bani));
   run('INSERT INTO atelier_bani (student_id, zi, bani, picturi) VALUES (?, ?, ?, 1) ON CONFLICT (student_id, zi) DO UPDATE SET bani = bani + excluded.bani, picturi = picturi + 1', s.id, zi, bani);
   if (bani) run('UPDATE students SET coins = coins + ? WHERE id = ?', bani, s.id);
   const nr = one('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ?', s.id).n;
-  res.status(201).json({ id, bani, plafon: azi.bani + bani >= B.max_zi, coins: one('SELECT coins FROM students WHERE id = ?', s.id).coins, total: nr });
+  res.status(201).json({ id, bani, model: model && bani > 0, plafon: azi.bani + bani >= B.max_zi, coins: one('SELECT coins FROM students WHERE id = ?', s.id).coins, total: nr });
 });
 router.delete('/copii/:id/desene/:did', (req, res) => {
   const s = copilul(req);

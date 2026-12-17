@@ -1473,7 +1473,7 @@ function cronometruJoc(c, ramas, laFinal) {
 }
 
 // uneltele de care are nevoie Atelierul de pictură (modulul atelier-familie.js)
-const unelteAtelier = () => ({ h, pagina, paginaCentrata, card, api, acasa, eroare, drumul, gataPeAzi, cronometruJoc, galerieDesene, incarcaMotor, genereaza, kooli: Kooli.colt, citesteSingur: Kooli.citesteSingur });
+const unelteAtelier = () => ({ h, pagina, paginaCentrata, card, api, acasa, eroare, drumul, gataPeAzi, cronometruJoc, galerieDesene, incarcaMotor, genereaza, kooli: Kooli.colt, citesteSingur: Kooli.citesteSingur, spune: Kooli.spuneText });
 const atelier = (c) => atelierEcran(unelteAtelier(), c);
 
 function jocuriCard(c) {

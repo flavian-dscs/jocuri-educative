@@ -143,14 +143,72 @@ function pictez(c, desen, mod, d) {
   const N = Math.min(1000, Math.max(600, Math.round(Math.min(innerWidth, innerHeight) * (devicePixelRatio || 1))));
   const P = new A.Plansa(desen, { marime: N, interactiv: true, peContur: mod !== 'liber', raza: 16 });
   const start = Date.now();
-  // culorile: cutia de acuarele + culorile desenului (ca să-l poată picta „ca în carte”)
-  const aleDesenului = [...new Set(desen.piese.filter((p) => !p.fix).map((p) => p.culoare.toLowerCase()))].filter((x) => !A.CULORI.some((k) => k.c.toLowerCase() === x)).slice(0, 8);
-  const culori = [...A.CULORI.map((k) => [k.c, k.nume]), ...aleDesenului.map((x) => [x, 'Culoarea desenului'])];
+  // culorile: întâi cele ale modelului (ca să-l poată picta „la fel”), apoi ➕ toată cutia, apoi 🌈 orice culoare
+  const deschisa = (cul) => { const [r, g, b] = [1, 3, 5].map((k) => parseInt(cul.slice(k, k + 2), 16)); return 0.2126 * r + 0.7152 * g + 0.0722 * b > 235; };
+  const aleModelului = [...new Set(desen.piese.filter((p) => !p.fix).map((p) => p.culoare.toLowerCase()))].filter((x) => /^#[0-9a-f]{6}$/.test(x) && !deschisa(x)).slice(0, 10);
+  const cutie = A.CULORI.map((k) => [k.c, k.nume]).filter(([x]) => !aleModelului.includes(x.toLowerCase()));
+  const aleMele = citeste(c, 'culori-mele', []).filter((x) => /^#[0-9a-f]{6}$/.test(x)).slice(0, 6);
+  if (aleModelului.length) P.culoare = aleModelului[0];
+  let toataCutia = !aleModelului.length;
   const paleta = h('div', { class: 'at-paleta' });
+  const curcubeu = h('div', { class: 'at-curcubeu-loc' });
+  const alege = (cul) => ((P.culoare = cul), (P.unealta = 'pensula'), desenPaleta(), desenUnelte());
+  const buton = ([cul, nume]) => h('button', { class: `at-culoare ${P.unealta === 'pensula' && P.culoare === cul ? 'aleasa' : ''}`, title: nume, 'aria-label': nume, style: { '--c': cul }, onclick: () => alege(cul) });
+  const desenPaleta = () =>
+    paleta.replaceChildren(
+      ...(aleModelului.length ? [h('span', { class: 'at-eticheta' }, '🖼️ Ca în model')] : []),
+      ...aleModelului.map((x) => buton([x, 'Culoarea din model'])),
+      ...(toataCutia ? [h('span', { class: 'at-eticheta' }, '🎨 Alte culori'), ...cutie.map(buton), ...aleMele.map((x) => buton([x, 'Culoarea mea']))] : []),
+      aleModelului.length ? h('button', { class: `at-culoare plus ${toataCutia ? 'deschis' : ''}`, title: toataCutia ? 'Mai puține culori' : 'Mai multe culori', 'aria-label': 'Mai multe culori', onclick: () => ((toataCutia = !toataCutia), desenPaleta()) }, toataCutia ? '−' : '➕') : null,
+      h('button', { class: 'at-culoare curcubeu', title: 'Alege orice culoare', 'aria-label': 'Alege orice culoare', onclick: () => arataCurcubeu() }, '🌈'),
+    );
+  // curcubeul: atingi și tragi cu degetul până găsești nuanța dorită
+  function arataCurcubeu() {
+    if (curcubeu.firstChild) return curcubeu.replaceChildren();
+    const W = 300, H = 150;
+    const cv = h('canvas', { class: 'at-curcubeu', width: W, height: H });
+    const x = cv.getContext('2d', { willReadFrequently: true });
+    for (let i = 0; i < W; i++) {
+      const g = x.createLinearGradient(0, 0, 0, H - 24);
+      g.addColorStop(0, `hsl(${(i / W) * 360},95%,88%)`);
+      g.addColorStop(0.5, `hsl(${(i / W) * 360},90%,52%)`);
+      g.addColorStop(1, `hsl(${(i / W) * 360},85%,22%)`);
+      x.fillStyle = g;
+      x.fillRect(i, 0, 1, H - 24);
+    }
+    const gri = x.createLinearGradient(0, 0, W, 0);
+    gri.addColorStop(0, '#ffffff');
+    gri.addColorStop(1, '#111111');
+    x.fillStyle = gri;
+    x.fillRect(0, H - 24, W, 24);
+    const mostra = h('span', { class: 'at-mostra', style: { background: P.culoare } });
+    let ales = null;
+    const ia = (e) => {
+      const r = cv.getBoundingClientRect();
+      const px = Math.max(0, Math.min(W - 1, ((e.clientX - r.left) / r.width) * W));
+      const py = Math.max(0, Math.min(H - 1, ((e.clientY - r.top) / r.height) * H));
+      const [R, G, B] = x.getImageData(px | 0, py | 0, 1, 1).data;
+      ales = '#' + [R, G, B].map((v) => v.toString(16).padStart(2, '0')).join('');
+      mostra.style.background = ales;
+    };
+    cv.addEventListener('pointerdown', (e) => (cv.setPointerCapture(e.pointerId), ia(e)));
+    cv.addEventListener('pointermove', (e) => e.buttons && ia(e));
+    const gata = h('button', { class: 'f-btn', onclick: () => {
+      if (!ales) return;
+      if (!aleMele.includes(ales)) aleMele.unshift(ales), aleMele.splice(6), scrie(c, 'culori-mele', aleMele);
+      toataCutia = true;
+      curcubeu.replaceChildren();
+      alege(ales);
+    } }, '✅ Asta vreau');
+    curcubeu.replaceChildren(h('div', { class: 'at-curcubeu-cutie' }, h('b', {}, '🌈 Atinge curcubeul și alege culoarea ta'), cv, h('div', { class: 'at-rand' }, mostra, h('div', { style: { display: 'flex', gap: '6px' } }, h('button', { class: 'f-btn alb', onclick: () => curcubeu.replaceChildren() }, 'Închide'), gata))));
+  }
+  // modelul: cum ar putea arăta la final (atingi ca să-l vezi mare)
+  const model = A.miniatura(desen, { marime: 240, pictat: true });
+  const modelMare = h('div', { class: 'at-model-mare', onclick: () => modelMare.remove() }, h('div', {}, h('b', {}, '🖼️ Modelul'), model.cloneNode(true), h('small', {}, 'Atinge ca să te întorci la pictat')));
+  modelMare.querySelector('canvas').getContext('2d').drawImage(model, 0, 0);
+  const butonModel = h('button', { class: 'at-model', title: 'Modelul: așa poate arăta la final', onclick: () => document.body.append(modelMare) }, model, h('small', {}, 'Modelul'));
   const marimi = h('div', { class: 'at-marimi' });
   const unelte = h('div', { class: 'at-unelte' });
-  const desenPaleta = () =>
-    paleta.replaceChildren(...culori.map(([cul, nume]) => h('button', { class: `at-culoare ${P.unealta === 'pensula' && P.culoare === cul ? 'aleasa' : ''}`, title: nume, 'aria-label': nume, style: { '--c': cul }, onclick: () => ((P.culoare = cul), (P.unealta = 'pensula'), desenPaleta(), desenUnelte()) })));
   const desenMarimi = () =>
     marimi.replaceChildren(...[[9, 'subțire'], [16, 'mijlocie'], [28, 'groasă']].map(([r, n]) => h('button', { class: `at-marime ${P.raza === r ? 'aleasa' : ''}`, title: `Pensula ${n}`, onclick: () => ((P.raza = r), desenMarimi()) }, h('i', { style: { width: `${r * 0.9}px`, height: `${r * 0.9}px` } }))));
   const desenUnelte = () =>
@@ -174,6 +232,7 @@ function pictez(c, desen, mod, d) {
     if (!P.aPictat()) return alert('Pictează puțin înainte! 🖌️');
     cron.opreste();
     const a = P.acoperire(0.9);
+    a.model = P.caModelul().parte;
     const imagine = P.exporta('image/jpeg', 0.86, Math.min(900, N));
     const lucru = Math.round((Date.now() - start) / 1000);
     P.elibereaza();
@@ -185,10 +244,15 @@ function pictez(c, desen, mod, d) {
       h('div', { class: 'nume' }, `${desen.icon} ${desen.nume}`),
       h('div', { class: 'dreapta' }, U.kooli(c, 'pictez', { inBara: true }), cron.pill)),
     h('div', { class: 'at-sevalet' }, P.el),
-    h('div', { class: 'at-cutie' }, paleta, h('div', { class: 'at-rand' }, marimi, unelte)),
+    h('div', { class: 'at-cutie' }, h('div', { class: 'at-cutie-sus' }, butonModel, paleta), curcubeu, h('div', { class: 'at-rand' }, marimi, unelte)),
     h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: termina }, '✅ Am terminat')),
   );
   app().firstChild.classList.add('at-pictez');
+  const zi = new Date().toLocaleDateString('en-CA');
+  if (citeste(c, 'model-spus', '') !== zi) {
+    scrie(c, 'model-spus', zi);
+    setTimeout(() => U.spune?.('Uite modelul! Poți să-l pictezi la fel, sau cu culorile tale. Cum îți place!'), 600);
+  }
 }
 const app = () => document.getElementById('app');
 
@@ -277,6 +341,8 @@ async function pictezCuIntrebari(c, desen, d, lectii) {
 }
 
 // ------------------------------------------------------------------ salvarea și bănuții
+const PRAG_MODEL = 0.7; // cât din desen trebuie să aibă culorile modelului ca să fie „la fel ca modelul”
+const A = () => window.Acuarela;
 async function salveaza(c, { imagine, desen, mod, a, sec }) {
   U.paginaCentrata(U.card(h('p', { class: 'f-centru' }, '🖼️ Punem pictura în ramă…')));
   // nota: cât din suprafața desenului e pictată (zonele mici nu cântăresc cât cele mari)
@@ -284,18 +350,31 @@ async function salveaza(c, { imagine, desen, mod, a, sec }) {
   const stele = parte >= 0.9 ? 3 : parte >= 0.6 ? 2 : parte >= 0.3 ? 1 : 0;
   let r;
   try {
-    r = await U.api(`/copii/${c.id}/desene`, { imagine, desen: desen.id, titlu: desen.nume, mod, zone_pictate: Math.round(parte * a.total), zone_total: a.total, iesit: Math.round(a.iesit * 100) / 100, sec });
+    r = await U.api(`/copii/${c.id}/desene`, { imagine, desen: desen.id, titlu: desen.nume, mod, zone_pictate: Math.round(parte * a.total), zone_total: a.total, iesit: Math.round(a.iesit * 100) / 100, ca_modelul: Math.round((a.model ?? 0) * 100) / 100, sec });
   } catch (e) {
     return U.paginaCentrata(U.card(U.eroare(e.message), h('img', { class: 'at-rezultat-img', src: imagine, alt: desen.nume }),
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => salveaza(c, { imagine, desen, mod, a, sec }) }, 'Încearcă din nou'), h('button', { class: 'f-btn alb', onclick: () => atelierEcran(U, c) }, 'Renunț'))));
   }
-  const mesaj = stele === 3 ? (mod === 'liber' && a.iesit < 0.12 ? 'Minunat! Ai pictat tot desenul, fără să ieși din contur!' : 'Bravo! Ai pictat tot desenul!') : stele === 2 ? 'Foarte frumos! Mai erau câteva bucăți albe.' : stele === 1 ? 'Frumos început! Data viitoare pictează tot desenul.' : 'Am păstrat pictura. Pictează mai mult ca să primești bănuți!';
+  // două drumuri bune: la fel ca modelul (cu un bănuț în plus) sau cu culorile lui (creativ)
+  const caModelul = mod !== 'intrebari' && stele === 3 && (a.model ?? 0) >= PRAG_MODEL && a.iesit < 0.3; // și fără mult fundal pictat
+  const mesaj = stele === 3
+    ? caModelul
+      ? 'Bravo, felicitări! Ai pictat exact ca modelul! 🎯'
+      : mod === 'intrebari'
+        ? 'Bravo! Ai pictat tot desenul!'
+        : `Bravo! Ai pictat tot desenul cu culorile tale. Ești creativ! 🌈${mod === 'liber' && a.iesit < 0.12 ? ' Și n-ai ieșit din contur!' : ''}`
+    : stele === 2 ? 'Foarte frumos! Mai erau câteva bucăți albe.' : stele === 1 ? 'Frumos început! Data viitoare pictează tot desenul.' : 'Am păstrat pictura. Pictează mai mult ca să primești bănuți!';
   if (r.bani) window.Joc?.sunet?.ok?.();
+  U.spune?.(mesaj);
   U.paginaCentrata(U.card(
     h('div', { class: 'f-intro' },
       h('div', { class: 'at-stele' }, '⭐'.repeat(stele) + '☆'.repeat(3 - stele)),
       h('h1', {}, mesaj),
-      h('img', { class: 'at-rezultat-img', src: imagine, alt: desen.nume }),
+      mod === 'intrebari' ? h('img', { class: 'at-rezultat-img', src: imagine, alt: desen.nume })
+        : h('div', { class: 'at-comparatie' },
+          h('figure', {}, h('img', { class: 'at-rezultat-img', src: imagine, alt: desen.nume }), h('figcaption', {}, 'Pictura ta')),
+          h('figure', { class: 'mic' }, A().miniatura(desen, { marime: 200, pictat: true }), h('figcaption', {}, 'Modelul'))),
+      r.model ? h('p', { class: 'f-sub' }, '🎯 +1 bănuț pentru că ai urmat modelul') : null,
       r.bani ? h('p', { class: 'at-bani' }, `+${r.bani} 🪙 bănuți`) : r.plafon ? h('p', { class: 'f-sub' }, 'Ai strâns toți bănuții de azi din atelier. Mâine primești alții! 🌙') : null,
       h('p', { class: 'f-sub' }, 'Pictura e în „Picturile mele”.')),
     h('div', { class: 'f-rand-btn' },
