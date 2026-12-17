@@ -53,7 +53,7 @@ export async function atelierPagina({ params }) {
       alegeri,
       h('label', { class: 'at-bifa' }, bifa, ' Trimite picturile și părinților (în aplicația familiei), când copilul apasă „Am terminat”'),
       h('button', { class: 'btn btn-primary btn-lg', onclick: () => porneste() }, '🎨 Începem să pictăm'),
-      h('p', { class: 'muted' }, 'Sfat: pe tablă, apăsați „Ecran întreg”. Fiecare copil își alege numele și desenul în colțul lui, apoi pictează cu degetul. „🪄 Pensula cuminte” nu iese din contur.')),
+      h('p', { class: 'muted' }, 'Sfat: pe tablă, apăsați „Ecran întreg”. Fiecare copil își alege numele și desenul în colțul lui, apoi pictează cu degetul. „🖍️ Pensula cuminte” nu iese din contur.')),
     h('section', { class: 'card' }, h('h2', {}, 'Desenele de colorat'), h('div', { class: 'at-mostre' }, A.inOrdine().map((x) => h('figure', { class: sezon.has(x) ? 'sezon' : '' }, A.miniatura(x, { marime: 120, pictat: true }), h('figcaption', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null)))),
   );
 
@@ -140,8 +140,8 @@ export async function atelierPagina({ params }) {
         const cuminte = h('button', { class: 'btn btn-sm ales', title: 'Pensula cuminte nu iese din contur', onclick: () => {
           plansa.peContur = !plansa.peContur;
           cuminte.classList.toggle('ales', plansa.peContur);
-          cuminte.textContent = plansa.peContur ? '🪄 Cuminte' : '🖌️ Liberă';
-        } }, '🪄 Cuminte');
+          cuminte.textContent = plansa.peContur ? '🖍️ Cuminte' : '🖌️ Liberă';
+        } }, '🖍️ Cuminte');
         el.replaceChildren(
           h('div', { class: 'at-sus' },
             h('button', { class: 'btn btn-sm', title: 'Alt desen', onclick: async () => {

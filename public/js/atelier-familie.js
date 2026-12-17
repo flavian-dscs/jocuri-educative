@@ -1,5 +1,5 @@
 // Atelierul de pictură de acasă: sute de planșe de colorat (pe categorii), pictat cu degetul, cu acuarele.
-// - „🪄 Pensula cuminte”: culoarea nu iese din contur; „🖐️ Pictez liber”: poate ieși (mai greu, mai mulți bănuți).
+// - „🖌️ Pensula cuminte”: culoarea nu iese din contur; „🖐️ Pictez liber”: poate ieși (mai greu, mai mulți bănuți).
 // - „❓ Pictez cu întrebări”: fiecare răspuns corect pictează singur o bucată din desen (ca „Pictorii isteți”).
 // Picturile se salvează în „Picturile mele”; pentru o pictură frumoasă copilul primește bănuți.
 let U; // unelte din familie.js: h, pagina, paginaCentrata, card, api, acasa, eroare, ...
@@ -92,7 +92,7 @@ export async function atelierEcran(unelte, c) {
   const desenModuri = () =>
     moduri.replaceChildren(
       ...[
-        ['cuminte', '🪄', 'Pensula cuminte', 'Culoarea nu iese din contur'],
+        ['cuminte', '🖌️', 'Pensula cuminte', 'Culoarea nu iese din contur'],
         ['liber', '🖐️', 'Pictez liber', 'Mai greu: +2 🪙 dacă e frumos'],
         cuIntrebari ? ['intrebari', '❓', 'Pictez cu întrebări', 'Răspunzi și se pictează singur'] : null,
       ].filter(Boolean).map(([m, ic, t, s]) => h('button', { class: `at-mod ${mod === m ? 'ales' : ''}`, onclick: () => ((mod = m), scrie(c, 'mod', m), desenModuri(), desenGrila()) }, h('span', { class: 'ic' }, ic), h('b', {}, t), h('small', {}, s))),
@@ -156,7 +156,7 @@ function pictez(c, desen, mod, d) {
   const desenUnelte = () =>
     unelte.replaceChildren(
       h('button', { class: `btn-mic ${P.unealta === 'apa' ? 'ales' : ''}`, title: 'Apa: deschide culoarea', onclick: () => ((P.unealta = P.unealta === 'apa' ? 'pensula' : 'apa'), desenUnelte(), desenPaleta()) }, '💧'),
-      h('button', { class: `btn-mic ${P.peContur ? 'ales' : ''}`, title: P.peContur ? 'Pensula cuminte: nu iese din contur' : 'Pictez liber', onclick: () => ((P.peContur = !P.peContur), (mod = P.peContur ? 'cuminte' : 'liber'), scrie(c, 'mod', mod), desenUnelte()) }, P.peContur ? '🪄' : '🖐️'),
+      h('button', { class: `btn-mic ${P.peContur ? 'ales' : ''}`, title: P.peContur ? 'Pensula cuminte: nu iese din contur' : 'Pictez liber', onclick: () => ((P.peContur = !P.peContur), (mod = P.peContur ? 'cuminte' : 'liber'), scrie(c, 'mod', mod), desenUnelte()) }, P.peContur ? '🖌️' : '🖐️'),
       h('button', { class: 'btn-mic', title: 'Înapoi un pas', onclick: () => P.inapoi() }, '↩️'),
       h('button', { class: 'btn-mic', title: 'Șterge tot', onclick: () => P.aPictat() && confirm('Ștergi toată pictura?') && P.sterge() }, '🗑️'),
     );
