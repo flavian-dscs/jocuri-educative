@@ -46,8 +46,58 @@ const peLitere = (t) => String(t).replace(/[„“"«]?(\p{L}*)_(\p{L}*)[”"»]
   const litere = (x) => [...x.toLowerCase()].map((l) => NUME_LITERE[l] || l);
   return ` ${[...litere(a), 'liniuță', ...litere(b)].join(', ')}. `;
 });
+// Cifrele romane și unitățile de măsură, spuse în română (vocea le citea englezește: „53 meters”,
+// „persoana I” → „inițiativă”). Același cod e și în server/kooli.js și în public/games/shared/joc.js.
+const rostireRo = (() => {
+  const U = ['zero', 'unu', 'doi', 'trei', 'patru', 'cinci', 'șase', 'șapte', 'opt', 'nouă'];
+  const S = ['zece', 'unsprezece', 'doisprezece', 'treisprezece', 'paisprezece', 'cincisprezece', 'șaisprezece', 'șaptesprezece', 'optsprezece', 'nouăsprezece'];
+  const Z = ['', '', 'douăzeci', 'treizeci', 'patruzeci', 'cincizeci', 'șaizeci', 'șaptezeci', 'optzeci', 'nouăzeci'];
+  const cuv = (n, f = false) => {
+    if (n < 10) return f && n === 2 ? 'două' : f && n === 1 ? 'o' : U[n];
+    if (n < 20) return f && n === 12 ? 'douăsprezece' : S[n - 10];
+    if (n < 100) return Z[Math.floor(n / 10)] + (n % 10 ? ` și ${f && n % 10 === 2 ? 'două' : f && n % 10 === 1 ? 'una' : U[n % 10]}` : '');
+    if (n < 1000) return (Math.floor(n / 100) === 1 ? 'o sută' : `${cuv(Math.floor(n / 100), true)} sute`) + (n % 100 ? ` ${cuv(n % 100, f)}` : '');
+    const m = Math.floor(n / 1000), r = n % 1000, d = m % 100;
+    return (m === 1 ? 'o mie' : `${cuv(m, true)} ${m >= 20 && (d === 0 || d >= 20) ? 'de ' : ''}mii`) + (r ? ` ${cuv(r, f)}` : '');
+  };
+  const de = (n) => (n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? 'de ' : '');
+  // [singular, plural, neutru (două grame), feminin (o sută)]
+  const MAS = { mm: ['milimetru', 'milimetri'], cm: ['centimetru', 'centimetri'], dm: ['decimetru', 'decimetri'], m: ['metru', 'metri'], km: ['kilometru', 'kilometri'], g: ['gram', 'grame', 1], kg: ['kilogram', 'kilograme', 1], mg: ['miligram', 'miligrame', 1], l: ['litru', 'litri'], dl: ['decilitru', 'decilitri'], cl: ['centilitru', 'centilitri'], ml: ['mililitru', 'mililitri'], h: ['oră', 'ore', 1, 1], min: ['minut', 'minute', 1] };
+  const cuUnitate = (n, z, [unu, multe, neutru, fem]) => {
+    if (z) return `${cuv(n)} virgulă ${z.length > 2 ? [...z].map((c) => U[c]).join(' ') : cuv(Number(z))} ${multe}`;
+    if (n === 1) return `${fem ? 'o' : 'un'} ${unu}`;
+    if (!(n <= 999999)) return `${n} ${multe}`;
+    return `${cuv(n, !!neutru)} ${de(n)}${multe}`;
+  };
+  const ROM = /^(?=[IVXLC])C{0,3}(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$/;
+  const VAL = { I: 1, V: 5, X: 10, L: 50, C: 100 };
+  const dinRoman = (r) => [...r].reduce((a, c, i, t) => (VAL[c] < (VAL[t[i + 1]] || 0) ? a - VAL[c] : a + VAL[c]), 0);
+  const ORD_F = ['', 'întâi', 'doua', 'treia', 'patra', 'cincea', 'șasea', 'șaptea', 'opta', 'noua', 'zecea', 'unsprezecea', 'douăsprezecea'];
+  const ordF = (n) => ORD_F[n] || `${cuv(n)}a`;
+  const ordM = (n) => (n === 1 ? 'întâi' : cuv(n).replace(/opt$/, 'optu') + 'lea');
+  const LITERA = { I: 'i', V: 've', X: 'ics', L: 'el', C: 'ce' };
+  return (t) => {
+    let s = String(t)
+      // „5 s, 2 z, 3 u” (sute, zeci, unități)
+      .replace(/(\d+)\s*s\s*,\s*(\d+)\s*z\s*,\s*(\d+)\s*u\b/g, (_, a, b, c) => [[a, 'sută', 'sute'], [b, 'zece', 'zeci'], [c, 'unitate', 'unități']].map(([n, u1, um]) => (Number(n) === 1 ? `o ${u1}` : `${cuv(Number(n), true)} ${de(Number(n))}${um}`)).join(', '))
+      // „= ? kg” → „= câte kilograme”
+      .replace(/\?\s*(mm|cm|dm|km|kg|mg|ml|dl|cl|min|m|g|l|h)(?![\p{L}\d²³])/gu, (_, u) => `${MAS[u][2] ? 'câte' : 'câți'} ${MAS[u][1]}`)
+      // unități de măsură: „53 m” → „cincizeci și trei de metri”, „6 m²” → „șase metri pătrați”
+      .replace(/(\d+)(?:,(\d+))?\s*(mm|cm|dm|km|m)²/g, (_, n, z, u) => `${cuUnitate(Number(n), z, MAS[u])} ${Number(n) === 1 && !z ? 'pătrat' : 'pătrați'}`)
+      .replace(/(\d+)(?:,(\d+))?\s*(mm|cm|dm|km|kg|mg|ml|dl|cl|min|m|g|l|h)(?![\p{L}\d²³])/gu, (_, n, z, u) => cuUnitate(Number(n), z, MAS[u]))
+      // cifrele romane: „al XV-lea”, „a III-a”, „persoana I”, „secolul XV”
+      .replace(/\bal ([IVXLC]+)-lea\b/g, (x, r) => (ROM.test(r) ? `al ${ordM(dinRoman(r))}` : x))
+      .replace(/\ba ([IVXLC]+)-a\b/g, (x, r) => (ROM.test(r) ? `a ${ordF(dinRoman(r))}` : x))
+      .replace(/\b([Pp]ersoana|[Cc]lasa|[Ss]ecolul|[Pp]artea|[Cc]apitolul|[Ll]ecția|[Ee]tapa|[Gg]rupa|[Vv]olumul|[Aa]ctul) I(?![\p{L}-])/gu, '$1 întâi')
+      .replace(/\b([Ss]ecolul|[Ss]ecolele) ([IVXLC]+)(?![\p{L}-])/gu, (x, w, r) => (ROM.test(r) ? `${w} al ${ordM(dinRoman(r))}` : x));
+    // celelalte cifre romane („XXIV”, „I sau VI”): pe litere, ca să nu dea răspunsul („ics, ics, i, ve”)
+    const romanesc = /[ăâîșțşţ]/i.test(s) || ROM.test(s.trim().replace(/[.?!]$/, ''));
+    s = s.replace(/(^|[^\p{L}\d-])([IVXLC]+)(?![\p{L}\d-])/gu, (x, a, r) => (ROM.test(r) && (r.length > 1 || romanesc) ? `${a}${[...r].map((c) => LITERA[c]).join(', ')}` : x));
+    return s;
+  };
+})();
 function semne(t) {
-  const s = peLitere(String(t ?? '').replace(/_{2,}/g, ' ... ')).replace(/<\/?[a-z][^<>]*>/gi, ' ').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, ' ').trim(); // fără etichete HTML („<b>”)
+  const s = rostireRo(peLitere(String(t ?? '').replace(/_{2,}/g, ' ... '))).replace(/<\/?[a-z][^<>]*>/gi, ' ').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, ' ').trim(); // fără etichete HTML („<b>”)
   const singur = SEMN_SINGUR[s.replace(/[.!?]$/, '').trim()];
   if (singur) return `${singur}.`;
   return s

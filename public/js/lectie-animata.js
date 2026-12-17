@@ -423,7 +423,7 @@ export async function porneste() {
       const fin = () => !terminat && ((terminat = true), gata());
       kooliAudio.onended = fin;
       kooliAudio.onerror = () => !terminat && ((terminat = true), dispozitiv());
-      kooliAudio.src = `/api/familie/copii/${COPIL}/voce.mp3?r=2&t=${encodeURIComponent(t)}`;
+      kooliAudio.src = `/api/familie/copii/${COPIL}/voce.mp3?r=3&t=${encodeURIComponent(t)}`;
       kooliAudio.volume = VOLUM;
       kooliAudio.play().catch(() => kooliAudio.onerror());
       setTimeout(fin, 4000 + t.length * 120);
