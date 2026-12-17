@@ -143,8 +143,10 @@
       {
        "id": "0-romana-locul-cuvintelor",
        "titlu": "Locul cuvintelor în propoziție",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-locul-cuvintelor"
+       ]
       },
       {
        "id": "0-romana-formulam-propozitii",
@@ -201,14 +203,18 @@
       {
        "id": "0-romana-sens-asemanator",
        "titlu": "Cuvinte cu sens asemănător",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sens-asemanator"
+       ]
       },
       {
        "id": "0-romana-sens-opus",
        "titlu": "Cuvinte cu sens opus",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-sens-opus"
+       ]
       }
      ]
     },
@@ -310,7 +316,7 @@
     }
    ],
    "total": 40,
-   "gata": 12,
+   "gata": 15,
    "lucru": 0
   },
   {
@@ -2390,8 +2396,10 @@
       {
        "id": "0-matematica-axa-numerelor-0-31",
        "titlu": "Axa numerelor până la 31: ordonare crescătoare și descrescătoare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-axa-31"
+       ]
       }
      ]
     },
@@ -2426,8 +2434,10 @@
       {
        "id": "0-matematica-adunare-scadere-0-31-fara",
        "titlu": "Adunăm și scădem 1–5 unități până la 31, fără trecere peste 10",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-adunare-31"
+       ]
       },
       {
        "id": "0-matematica-adunare-scadere-0-31-cu",
@@ -2438,14 +2448,18 @@
       {
        "id": "0-matematica-adunari-repetate",
        "titlu": "Grupuri egale: adunări repetate și numărare cu pas",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-pas"
+       ]
       },
       {
        "id": "0-matematica-probleme-1-5",
        "titlu": "Probleme simple de adunare și scădere, cu obiecte",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cp-probleme"
+       ]
       }
      ]
     },
@@ -2681,7 +2695,7 @@
     }
    ],
    "total": 44,
-   "gata": 13,
+   "gata": 17,
    "lucru": 0
   },
   {

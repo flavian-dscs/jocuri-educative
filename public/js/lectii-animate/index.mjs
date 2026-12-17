@@ -5,6 +5,7 @@ export const LISTA = [
   'cp-forme', 'cp-pozitii', 'cp-scadere', 'cp-rime', 'cp-ordinea', 'cp-intrebari',
   'cp-salutul', 'cp-ne-prezentam', 'cp-sunetul-final', 'cp-comparam-10', 'cp-numere-10-20', 'cp-descompunere',
   'cp-ce-este', 'cp-te-rog', 'cp-silabe-sortam', 'cp-numere-20-31', 'cp-unde-este', 'cp-corpuri',
+  'cp-sens-asemanator', 'cp-sens-opus', 'cp-locul-cuvintelor', 'cp-axa-31', 'cp-adunare-31', 'cp-pas', 'cp-probleme',
   'cl1-zeci-unitati', 'cl1-probleme', 'cl1-ce-ci-ge-gi', 'cl1-punctuatie',
   'cl1-ceasul', 'cl1-vecini', 'cl1-che-chi', 'cl1-litera-mare',
   'cl1-scadere-20', 'cl1-zeci-intregi', 'cl1-vocale', 'cl1-ordinea-cuvintelor',
