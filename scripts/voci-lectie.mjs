@@ -374,15 +374,52 @@ if (comanda === 'voci') {
     const sec = b.pana - b.de;
     return sec < 0.25 || litere / sec > 30 || (litere > 6 && litere / sec < 4);
   });
-  if (motiv || rele.length) {
-    console.log(`✗ lotul ${nr}: nu s-a tăiat (${motiv || `durate nepotrivite: ${rele.map((b) => `„${b.t.slice(0, 30)}”`).join(', ')}`})`);
+  const litereDe = (t) => simplu(t.replace(/\d+/g, (x) => ' ' + C.inCuvinte(Number(x)) + ' ')).length || 1;
+  const lungi = interior.filter((t) => t.lung >= 1);
+  if (motiv && lungi.length < n - 1 && n - 1 - lungi.length <= 6) {
+    // salvare parțială: vocea a sărit peste câteva pauze, deci unele bucăți au două replici lipite.
+    // Bucățile dintre pauzele lungi se potrivesc cu replicile după durată; se scriu doar replicile care
+    // ies singure în aceeași bucată în toate potrivirile aproape la fel de bune. Restul rămân lipsă.
+    const cap = [0, ...lungi.flatMap((t) => [t.de, t.pana]), durata];
+    const seg = lungi.map((_, i) => ({ de: cap[2 * i], pana: cap[2 * i + 1] })).concat([{ de: cap[2 * lungi.length], pana: durata }]);
+    const m = seg.length;
+    const lit = texte.map(litereDe);
+    const viteza = lit.reduce((a, b) => a + b, 0) / seg.reduce((a, b) => a + b.pana - b.de, 0);
+    const variante = [];
+    const cauta = (i, j, grupuri) => {
+      if (j === m) return i === n && variante.push(grupuri);
+      for (let k = 1; i + k <= n - (m - j - 1); k++) cauta(i + k, j + 1, [...grupuri, [i, k]]);
+    };
+    cauta(0, 0, []);
+    const cost = (g) => g.reduce((s, [i, k], j) => {
+      const astept = lit.slice(i, i + k).reduce((a, b) => a + b, 0) / viteza + 0.45 * (k - 1);
+      return s + Math.abs(Math.log((seg[j].pana - seg[j].de) / astept));
+    }, 0);
+    const cu = variante.map((g) => ({ g, c: cost(g) })).sort((a, b) => a.c - b.c);
+    const bune = cu.filter((v) => v.c <= cu[0].c + 0.5);
+    const sigure = cu[0].g.flatMap(([i, k], j) => (k === 1 && bune.every((v) => v.g[j][0] === i && v.g[j][1] === 1) ? [{ i, j }] : []))
+      .filter(({ i, j }) => {
+        const sec = seg[j].pana - seg[j].de;
+        const r = lit[i] / sec / viteza;
+        return sec >= 0.25 && lit[i] / sec <= 30 && !(lit[i] > 6 && lit[i] / sec < 4) && r > 0.55 && r < 1.8;
+      });
+    for (const { i, j } of sigure) {
+      const de = Math.max(0, seg[j].de - (j ? 0.12 : 0));
+      const pana = Math.min(durata, seg[j].pana + (j < m - 1 ? 0.2 : 0));
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', brut, '-ss', de.toFixed(3), '-to', pana.toFixed(3), '-ar', '44100', '-ac', '1', '-b:a', '64k', path.join(dosar, lot.chei[i] + '.mp3')]);
+    }
+    console.log(`◐ lotul ${nr}: ${sigure.length}/${n} replici salvate (${n - 1 - lungi.length} pauze sărite; restul se refac)`);
+  } else if (motiv) {
+    console.log(`✗ lotul ${nr}: nu s-a tăiat (${motiv})`);
   } else {
+    // pauzele se potrivesc: bucățile cu durată nepotrivită nu se scriu (se refac), celelalte da
     for (const [i, b] of bucati.entries()) {
+      if (rele.includes(b)) continue;
       const de = Math.max(0, b.de - (i ? 0.12 : 0));
       const pana = Math.min(durata, b.pana + (i < n - 1 ? 0.2 : 0));
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', brut, '-ss', de.toFixed(3), '-to', pana.toFixed(3), '-ar', '44100', '-ac', '1', '-b:a', '64k', path.join(dosar, lot.chei[i] + '.mp3')]);
     }
-    console.log(`✓ lotul ${nr}: ${n}/${lot.chei.length} replici (după pauze)`);
+    console.log(rele.length ? `◐ lotul ${nr}: ${n - rele.length}/${n} replici (durate nepotrivite: ${rele.map((b) => `„${b.t.slice(0, 30)}”`).join(', ')})` : `✓ lotul ${nr}: ${n}/${lot.chei.length} replici (după pauze)`);
   }
 } else if (comanda === 'importa') {
   // importa <dosar> <cheie>=<url> ...  → descarcă vocile făcute prin MCP și le trece la formatul lecțiilor (mp3 mono 64k)
