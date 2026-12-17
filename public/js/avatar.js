@@ -104,7 +104,7 @@ export function avatarSVG({ gender = 'M', level = 1, tinuta } = {}) {
 
   // Păr lung în spate (fată)
   if (girl) {
-    parts.push(`<path d="M23 50 C21 14 99 14 97 50 L99 94 C93 99 86 95 86 88 L86 62 L34 62 L34 88 C34 95 27 99 21 94 Z" fill="${hair}"/>`);
+    parts.push(`<path d="M22 50 C19 -2 101 -2 98 50 L100 94 C94 99 86 95 86 88 L86 62 L34 62 L34 88 C34 95 26 99 20 94 Z" fill="${hair}"/>`);
   }
 
   // Picioare și încălțări
@@ -153,11 +153,14 @@ export function avatarSVG({ gender = 'M', level = 1, tinuta } = {}) {
   const smile = t >= 3 ? 'M51 65 Q60 75 69 65 Q60 70 51 65 Z' : 'M52 66 Q60 72 68 66';
   parts.push(t >= 3 ? `<path d="${smile}" fill="#b8434b"/>` : `<path d="${smile}" fill="none" stroke="#b8434b" stroke-width="2.4" stroke-linecap="round"/>`);
 
-  // Păr (față)
+  // Păr (față): acoperă tot creștetul (altfel copiii par cheli), cu breton și o șuviță lucioasă
   if (girl) {
-    parts.push(`<path d="M28 52 C24 18 96 18 92 52 C86 40 72 33 57 37 C46 40 36 45 28 52 Z" fill="${hair}"/>`);
+    parts.push(`<path d="M26 56 C21 2 99 2 94 56 C90 44 80 36 64 38 C60 42 54 42 50 38 C40 40 31 46 26 56 Z" fill="${hair}"/>`);
+    parts.push(`<path d="M40 26 Q52 18 66 20" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-linecap="round"/>`);
   } else {
-    parts.push(`<path d="M27 52 C24 18 96 18 93 52 C88 42 82 38 76 40 C72 34 64 33 58 37 C52 33 44 35 40 41 C35 40 30 44 27 52 Z" fill="${hair}"/>`);
+    parts.push(`<path d="M26 54 C21 4 99 4 94 54 C91 45 86 40 80 42 C77 36 70 34 64 38 C58 33 50 34 46 40 C40 37 33 42 30 48 C29 50 27 52 26 54 Z" fill="${hair}"/>`);
+    if (!T.cap && t < 2) parts.push(`<path d="M56 18 Q60 10 66 14 M50 19 Q52 12 57 13" fill="none" stroke="${hair}" stroke-width="4" stroke-linecap="round"/>`); // moțul (nu iese de sub șapcă)
+    parts.push(`<path d="M40 27 Q50 20 62 21" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3" stroke-linecap="round"/>`);
   }
 
   // Ochelari / mască

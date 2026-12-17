@@ -473,6 +473,25 @@ CREATE TABLE IF NOT EXISTS dueluri (
 );
 CREATE INDEX IF NOT EXISTS idx_dueluri_a ON dueluri(a, stare);
 CREATE INDEX IF NOT EXISTS idx_dueluri_b ON dueluri(b, stare);
+-- duelul LIVE: amândoi joacă deodată, după ce prietenul acceptă invitația (deschis_la: ms, ceasul serverului)
+CREATE TABLE IF NOT EXISTS dueluri_live (
+  id          INTEGER PRIMARY KEY,
+  a           INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  b           INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  clasa       INTEGER NOT NULL,
+  materie     TEXT NOT NULL,
+  intrebari   TEXT NOT NULL,
+  stare       TEXT NOT NULL DEFAULT 'invitat' CHECK (stare IN ('invitat','joc','gata','refuzat','anulat','expirat')),
+  i           INTEGER NOT NULL DEFAULT 0,
+  deschis_la  INTEGER,
+  rasp_a      TEXT, scor_a INTEGER, timp_a INTEGER,
+  rasp_b      TEXT, scor_b INTEGER, timp_b INTEGER,
+  castigator  INTEGER,
+  terminat_la INTEGER,
+  created_at  TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_dueluri_live_a ON dueluri_live(a, stare);
+CREATE INDEX IF NOT EXISTS idx_dueluri_live_b ON dueluri_live(b, stare);
 CREATE TABLE IF NOT EXISTS insigne (
   id         INTEGER PRIMARY KEY,
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,

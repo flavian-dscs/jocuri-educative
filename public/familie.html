@@ -487,6 +487,34 @@
   .f-varianta.ales { border-color: #4f8df0; background: #e8f2fe; }
   .f-varianta.bine { border-color: #1fa463; background: #e8f7ef; }
   .f-varianta.rau { border-color: #e5484d; background: #fff1f2; }
+  /* duelul live */
+  .f-moduri { margin-bottom: 8px; }
+  .f-moduri button { font-size: 1.05rem; }
+  .f-live-scor { display: flex; align-items: center; justify-content: center; gap: 14px; margin-bottom: 10px; }
+  .f-live-scor > span { display: flex; align-items: center; gap: 8px; }
+  .f-live-scor b { font-size: 1.8rem; min-width: 1.2em; text-align: center; }
+  .f-live-scor .vs { font-weight: 800; color: #8a93a6; }
+  .f-live-astept { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 8px 0 4px; }
+  .f-live-astept .puncte { font-size: 2rem; animation: f-puls 1s ease-in-out infinite; }
+  @keyframes f-puls { 50% { transform: scale(1.3); } }
+  .f-live-numar { font-weight: 700; color: #59627a; }
+  .f-live-numaratoare .f-live-numar { font-size: 4.5rem; font-weight: 900; color: #1f5fd1; line-height: 1.1; animation: f-puls 1s ease-in-out infinite; }
+  .f-live-stare { text-align: center; font-weight: 700; color: #59627a; margin: 10px 0 0; min-height: 1.2em; }
+  .f-live-stare.el { color: #c2410c; }
+  .f-variante div.f-varianta { cursor: default; position: relative; }
+  .f-live-cine { position: absolute; top: -9px; padding: 1px 8px; border-radius: 99px; font-size: .75rem; color: #fff; }
+  .f-live-cine.eu { left: 8px; background: #1f5fd1; }
+  .f-live-cine.el { right: 8px; background: #c2410c; }
+  .f-live-verdict { display: grid; gap: 6px; margin-top: 12px; font-weight: 800; text-align: center; }
+  .f-live-verdict .bine { color: #15803d; }
+  .f-live-verdict .rau { color: #b91c1c; }
+  .f-invitatie { position: fixed; left: 50%; top: calc(env(safe-area-inset-top, 0px) + 12px); transform: translateX(-50%); z-index: 9000; width: min(560px, calc(100vw - 20px)); display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+    background: #fff; border: 3px solid #f5b82e; border-radius: 20px; padding: 12px 14px; box-shadow: 0 10px 30px #0003; animation: f-coboara .35s ease-out; }
+  .f-invitatie .ic { font-size: 2.2rem; }
+  .f-invitatie .txt { flex: 1; display: grid; gap: 2px; min-width: 180px; }
+  .f-invitatie .txt small { color: #59627a; }
+  .f-invitatie .btn { display: flex; gap: 8px; }
+  @keyframes f-coboara { from { transform: translate(-50%, -30px); opacity: 0; } }
   .f-recap { display: grid; gap: 6px; margin: 10px 0; }
   .f-recap-rand { display: flex; gap: 8px; padding: 8px 10px; border-radius: 12px; background: #f3fbf6; }
   .f-recap-rand.rau { background: #fff1f2; }

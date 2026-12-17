@@ -624,6 +624,17 @@ router.post('/copii/:id/duel/:did/raspuns', (req, res) => {
 });
 router.post('/copii/:id/duel/:did/refuz', (req, res) => res.json(D.refuza(copilul(req), Number(req.params.did))));
 router.get('/copii/:id/duel/:did/rezultat', (req, res) => res.json(D.rezultat(copilul(req), Number(req.params.did))));
+// duelul LIVE: invitație → prietenul acceptă → amândoi joacă deodată (telefoanele întreabă starea o dată pe secundă)
+const DL = require('../duel-live');
+router.get('/copii/:id/duel-live', (req, res) => res.json(DL.pentruCopil(copilul(req))));
+router.post('/copii/:id/duel-live', (req, res) => res.status(201).json(DL.invita(copilul(req), Number(req.body?.spre), String(req.body?.domeniu || ''))));
+router.get('/copii/:id/duel-live/:did', (req, res) => res.json(DL.stare(copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel-live/:did/accept', (req, res) => res.json(DL.accepta(copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel-live/:did/refuz', (req, res) => res.json(DL.refuza(copilul(req), Number(req.params.did))));
+router.post('/copii/:id/duel-live/:did/raspuns', (req, res) => {
+  const ales = Number(req.body?.ales);
+  res.json(DL.raspunde(copilul(req), Number(req.params.did), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
+});
 router.get('/prieteni', (req, res) => {
   const p = zonaParinte(req);
   res.json({ copii: C.pentruParinte(p.id) });

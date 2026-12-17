@@ -267,6 +267,7 @@ async function parolaNoua(token) {
 
 // =================================================================== cine învață azi?
 function cineInvata() {
+  opresteAscultarea();
   paginaCentrata(
     bannerInstalare(),
     card(
@@ -316,6 +317,7 @@ function cerePin(apoi) {
 }
 
 async function iesi() {
+  opresteAscultarea();
   await api('/logout', {}).catch(() => {});
   EU = null;
   porneste();
@@ -340,6 +342,7 @@ function butonCitit(c) {
 }
 
 async function zonaParinte(mesajSus) {
+  opresteAscultarea();
   try {
     EU = await api('/eu');
   } catch (e) {
@@ -624,19 +627,18 @@ async function comunitate(c, tab = 'liga') {
       const titlu = x.castigat === true ? `🏆 Ai câștigat duelul cu ${cu}!` : x.castigat === 'egal' ? `🤝 Egalitate cu ${cu}` : `⚔️ ${cu} a câștigat duelul`;
       const scor = duelCu.get(x.cu?.id)?.scor;
       return h('div', { class: `f-provocare duel ${x.nou ? 'nou' : ''}` }, h('b', {}, titlu), h('span', { class: 'f-mic' }, `${dom} · Tu ${x.eu} – ${x.el} ${cu}${scor ? ` · Scor general: ${scor.eu} – ${scor.el}` : ''}`),
-        x.revansa && duelCu.has(x.cu?.id) ? h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => duelAlege(c, x.cu, duelCu.get(x.cu.id)) }, '🔁 Revanșa! Alege tu domeniul')) : null);
+        x.revansa && duelCu.has(x.cu?.id) ? h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => duelAlege(c, x.cu, duelCu.get(x.cu.id), 'rand') }, '🔁 Revanșa! Alege tu domeniul')) : null);
     });
     const lista = d.prieteni.map((x) => {
       const activa = d.provocari.some((p) => p.cu?.id === x.id && ['propusa', 'acceptata'].includes(p.stare));
       const dx = duelCu.get(x.id);
-      const duelDeschis = du.dueluri.some((y) => y.cu?.id === x.id && ['pregatit', 'asteapta'].includes(y.stare));
       return h('div', { class: 'f-prieten mare' },
         mic(x, 44),
         h('div', { class: 'info' }, h('b', {}, x.nume), h('small', {}, `Nivelul ${x.level} · 🔥 ${x.serie} ${x.serie === 1 ? 'zi' : 'zile'} · ${x.lectii} lecții săptămâna asta`),
           x.reactie_azi
             ? h('small', { class: 'f-trimis' }, '✓ I-ai trimis o reacție azi')
             : h('div', { class: 'f-reactii' }, Object.entries(d.reactii).map(([tip, text]) => h('button', { title: text, onclick: () => api(`/copii/${c.id}/reactie`, { spre: x.id, tip }).then(() => comunitate(c, 'prieteni'), greseala) }, text.split(' ')[0])))),
-        dx && !duelDeschis ? h('button', { class: 'f-btn duel', title: `Duel cu ${x.first_name}: tu alegi domeniul`, onclick: () => duelAlege(c, x, dx) }, '⚔️ Duel', dx.scor.jucate ? h('small', {}, ` ${dx.scor.eu}–${dx.scor.el}`) : null) : null,
+        dx ? h('button', { class: 'f-btn duel', title: `Duel cu ${x.first_name}: live sau pe rând, tu alegi domeniul`, onclick: () => duelAlege(c, x, dx) }, '⚔️ Duel', dx.scor.jucate ? h('small', {}, ` ${dx.scor.eu}–${dx.scor.el}`) : null) : null,
         h('button', { class: 'btn-mic', title: `Chat cu ${x.first_name}`, onclick: () => chat(c, x) }, '💬', x.mesaje_noi ? h('b', { class: 'f-nr' }, x.mesaje_noi) : null),
         activa ? null : h('button', { class: `btn-mic ${d.premium ? '' : 'blocat'}`, title: d.premium ? 'Provocarea săptămânii: cine termină mai multe lecții până duminică' : 'Provocările sunt în Premium', onclick: () => (d.premium ? api(`/copii/${c.id}/provocare`, { spre: x.id }).then(() => comunitate(c, 'prieteni'), greseala) : mesaj.replaceChildren(h('div', { class: 'f-ok galben' }, '⭐ Provocările sunt în Premium. Roagă-ți părintele să încerce Premium!'))) }, d.premium ? '📚' : '📚⭐'));
     });
@@ -656,23 +658,30 @@ async function comunitate(c, tab = 'liga') {
 // =================================================================== duelul cu prietenul
 // Cel care provoacă alege domeniul; amândoi răspund la aceleași întrebări (de la clasa celui mai mic dintre ei).
 const NUME_CLASA = ['pregătitoare', 'clasa I', 'clasa a II-a', 'clasa a III-a', 'clasa a IV-a'];
-function duelAlege(c, prieten, info) {
+function duelAlege(c, prieten, info, mod = 'live') {
   const mesaj = h('div', {});
   const alege = async (dom, btn) => {
     btn.disabled = true;
     try {
-      duelJoc(c, null, await api(`/copii/${c.id}/duel`, { spre: prieten.id, domeniu: dom.id }));
+      if (mod === 'live') duelLive(c, (await api(`/copii/${c.id}/duel-live`, { spre: prieten.id, domeniu: dom.id })).id);
+      else duelJoc(c, null, await api(`/copii/${c.id}/duel`, { spre: prieten.id, domeniu: dom.id }));
     } catch (e) {
       btn.disabled = false;
       mesaj.replaceChildren(eroare(e.message));
     }
   };
   const corect = info.mai_mic ? ' Este clasa celui mai mic dintre voi, ca duelul să fie corect pentru amândoi.' : '';
+  const n = info.n || 5;
+  const MODURI = {
+    live: ['⚡ Live', `Jucați amândoi în același timp, fiecare pe telefonul lui. ${prieten.first_name} primește invitația și, după ce acceptă, începe duelul: ${n} întrebări, aceleași pentru amândoi.`],
+    rand: ['📨 Pe rând', `Răspunzi tu acum la ${n} întrebări, apoi ${prieten.first_name} răspunde la aceleași, când poate. Rezultatul îl vedeți după ce joacă amândoi.`],
+  };
   pagina(
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => comunitate(c, 'prieteni') }, '←'), h('div', { class: 'nume' }, `⚔️ Duel cu ${prieten.first_name}`, h('small', {}, 'Tu alegi domeniul'))),
     card(
-      h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⚔️'), h('h1', {}, 'Alege domeniul!'),
-        h('p', { class: 'f-sub' }, `Răspunzi primul la ${info.n || 5} întrebări, apoi ${prieten.first_name} răspunde la aceleași. Câștigă cine are mai multe corecte; la egalitate, cine e mai rapid.`),
+      h('div', { class: 'f-tab f-moduri' }, Object.entries(MODURI).map(([k, [t]]) => h('button', { class: k === mod ? 'ales' : '', onclick: () => duelAlege(c, prieten, info, k) }, t))),
+      h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, mod === 'live' ? '⚡' : '⚔️'), h('h1', {}, 'Alege domeniul!'),
+        h('p', { class: 'f-sub' }, `${MODURI[mod][1]} Câștigă cine are mai multe corecte; la egalitate, cine e mai rapid.`),
         h('p', { class: 'f-mic' }, `Întrebări de ${NUME_CLASA[info.clasa] || `clasa ${info.clasa}`}.${corect}`),
         info.scor.jucate ? h('p', { class: 'f-mic' }, `Scorul vostru: tu ${info.scor.eu} – ${info.scor.el} ${prieten.first_name}`) : null),
       mesaj,
@@ -683,6 +692,222 @@ function duelAlege(c, prieten, info) {
     ),
   );
 }
+
+// =================================================================== duelul LIVE
+// Invitația → prietenul acceptă → amândoi joacă deodată. Telefonul întreabă serverul starea cam o dată pe secundă;
+// ceasul e al serverului (ținem minte diferența față de ceasul telefonului).
+async function duelLive(c, id) {
+  document.body.classList.add('duel-live-deschis');
+  const radacina = h('div', { class: 'f-live' });
+  let st = null;
+  let dif = 0; // ceasul serverului - ceasul telefonului
+  let cheie = '';
+  let oprit = false;
+  let trimis = -1; // ultima întrebare la care am răspuns (până vine confirmarea)
+  const acum = () => Date.now() + dif;
+  const iesire = () => {
+    oprit = true;
+    document.body.classList.remove('duel-live-deschis');
+    Kooli.cititor.opreste();
+    comunitate(c, 'prieteni');
+  };
+  const inapoi = (t = '← La prieteni') => h('button', { class: 'f-btn alb', onclick: iesire }, t);
+  const bara = (titlu, mic_) => h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Ieși', onclick: iesire }, '←'), h('div', { class: 'nume' }, titlu, mic_ ? h('small', {}, mic_) : null));
+  const preia = async () => {
+    try {
+      const d = await api(`/copii/${c.id}/duel-live/${id}`);
+      dif = d.acum - Date.now();
+      st = d;
+    } catch (e) {
+      if (e.status === 404) return (oprit = true), pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, inapoi())));
+    }
+  };
+  const tabelaScor = () => h('div', { class: 'f-live-scor' },
+    h('span', { class: 'eu' }, mic(c, 38), h('b', {}, st.scor.eu)),
+    h('span', { class: 'vs' }, 'vs'),
+    h('span', { class: 'el' }, h('b', {}, st.scor.el), mic(st.cu, 38)));
+  const timp = h('div', { class: 'f-timp' }, h('span', {}));
+  const numar = h('div', { class: 'f-live-numar' });
+  const elRaspuns = h('p', { class: 'f-live-stare el' });
+  const faza = () => {
+    if (!st) return 'incarc';
+    if (st.stare !== 'joc') return st.stare;
+    if (st.intrebare) return st.ales != null || trimis === st.i ? 'astept' : 'intrebare';
+    return st.istoric.length ? 'rezultat' : 'start';
+  };
+  const deseneaza = () => {
+    const f = faza();
+    // „a răspuns și el” nu redesenează întrebarea (Kooli ar începe să citească din nou): se schimbă doar rândul de jos
+    const k = `${f}|${st?.i}|${st?.ales}|${f === 'astept' ? st?.el_a_raspuns : ''}|${st?.istoric.length}`;
+    if (k !== cheie) {
+      cheie = k;
+      const cu = st?.cu?.first_name || 'prietenul tău';
+      const dom = st ? `${st.domeniu.icon} ${st.domeniu.nume}` : '';
+      if (f === 'incarc') pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+      else if (f === 'invitat' && st.eu_am_provocat)
+        pagina(bara(`⚡ Duel live cu ${cu}`, dom), card(h('div', { class: 'f-intro' }, h('div', { class: 'f-live-astept' }, mic(c, 64), h('span', { class: 'puncte' }, '⚡'), mic(st.cu, 64)), h('h1', {}, `Așteptăm să accepte ${cu}…`),
+          h('p', { class: 'f-sub' }, `${cu} a primit invitația. Duelul începe când acceptă.`), numar),
+          h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => api(`/copii/${c.id}/duel-live/${id}/refuz`, {}).then(iesire, iesire) }, '✖ Renunț'))));
+      else if (f === 'invitat')
+        pagina(bara(`⚡ Duel live cu ${cu}`, dom), card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⚡'), h('h1', {}, `${cu} te provoacă la duel live!`), h('p', { class: 'f-sub' }, dom)),
+          h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => api(`/copii/${c.id}/duel-live/${id}/accept`, {}).then((d) => ((st = d), deseneaza()), (e) => alert(e.message)) }, '✅ Accept!'),
+            h('button', { class: 'f-btn alb', onclick: () => api(`/copii/${c.id}/duel-live/${id}/refuz`, {}).then(iesire, iesire) }, 'Nu acum'))));
+      else if (['refuzat', 'anulat', 'expirat'].includes(f)) {
+        oprit = true;
+        document.body.classList.remove('duel-live-deschis');
+        const text = f === 'refuzat' ? (st.eu_am_provocat ? `${cu} nu poate acum. Încearcă mai târziu sau provoacă-l la un duel pe rând!` : 'Ai refuzat invitația.')
+          : f === 'expirat' ? (st.eu_am_provocat ? `${cu} nu a răspuns la timp. Poate nu e acum în aplicație: încearcă un duel pe rând!` : 'Invitația a expirat.') : 'Invitația a fost anulată.';
+        pagina(card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⏳'), h('h1', {}, 'Duelul nu a început'), h('p', { class: 'f-sub' }, text)), h('div', { class: 'f-rand-btn' }, inapoi())));
+      } else if (f === 'start')
+        pagina(bara(`⚡ Duel live cu ${cu}`, dom), card(tabelaScor(), h('div', { class: 'f-intro' }, h('h1', {}, 'Pregătește-te!'), h('div', { class: 'f-live-numaratoare' }, numar), h('p', { class: 'f-sub' }, `${st.n} întrebări, ${st.sec} secunde fiecare. Cine răspunde corect și repede câștigă!`))));
+      else if (f === 'intrebare' || f === 'astept') {
+        const q = st.intrebare;
+        let nod = null;
+        const variante = q.choices.map((t, n) => h('button', { class: `f-varianta ${st.ales === n ? 'ales' : ''}`, disabled: f === 'astept', onclick: () => raspunde(n) }, t));
+        const stareEl = f === 'astept' ? h('p', { class: 'f-live-stare' }, st.el_a_raspuns ? '⏳ Ați răspuns amândoi…' : `⏳ Așteptăm răspunsul lui ${cu}…`) : elRaspuns;
+        elRaspuns.textContent = '';
+        pagina(bara(`⚡ ${dom}`, `Duel live cu ${cu} · întrebarea ${st.i + 1} din ${st.n}`),
+          (nod = card(tabelaScor(), timp, f === 'intrebare' ? kooliCiteste(c, q, () => nod) : null, q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt),
+            h('div', { class: `f-variante ${q.choices.length > 2 && q.choices.every((x) => String(x).length <= 28) ? 'doua' : ''}` }, variante), stareEl)));
+      } else if (f === 'rezultat') {
+        Kooli.cititor.opreste();
+        const r = st.istoric[st.istoric.length - 1];
+        const bineEu = r.eu === r.corect;
+        const bineEl = r.el === r.corect;
+        const variante = r.choices.map((t, n) => h('div', { class: `f-varianta ${n === r.corect ? 'bine' : n === r.eu ? 'rau' : ''}` }, t,
+          n === r.eu ? h('span', { class: 'f-live-cine eu' }, 'tu') : null, n === r.el ? h('span', { class: 'f-live-cine el' }, cu) : null));
+        const sec = (x) => (x == null ? '' : ` (${(x / 1000).toFixed(1)} s)`);
+        pagina(bara(`⚡ ${dom}`, `Duel live cu ${cu} · întrebarea ${st.istoric.length} din ${st.n}`),
+          card(tabelaScor(), h('h2', { class: 'f-intrebare' }, r.prompt), h('div', { class: 'f-variante' }, variante),
+            h('div', { class: 'f-live-verdict' },
+              h('span', { class: bineEu ? 'bine' : 'rau' }, bineEu ? `✅ Tu: corect${sec(r.eu_ms)}` : r.eu < 0 ? '⏰ Tu: fără răspuns' : '❌ Tu: greșit'),
+              h('span', { class: bineEl ? 'bine' : 'rau' }, bineEl ? `✅ ${cu}: corect${sec(r.el_ms)}` : r.el < 0 ? `⏰ ${cu}: fără răspuns` : `❌ ${cu}: greșit`)),
+            h('p', { class: 'f-mic f-centru' }, 'Urmează întrebarea următoare…')));
+      } else if (f === 'gata') {
+        oprit = true;
+        document.body.classList.remove('duel-live-deschis');
+        const R = st.rezultat;
+        const [ic, titlu] = R.castigat === true ? ['🏆', 'Ai câștigat duelul live!'] : R.castigat === 'egal' ? ['🤝', 'Egalitate!'] : ['💪', `${cu} a câștigat de data asta`];
+        const egal = st.scor.eu === st.scor.el;
+        const text = `Tu ${st.scor.eu} – ${st.scor.el} ${cu}${egal && R.castigat !== 'egal' ? (R.castigat ? ' (ai fost mai rapid!)' : ` (${cu} a fost mai rapid)`) : ''}`;
+        const s = R.scor_total;
+        pagina(card(
+          h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, ic), h('h1', {}, titlu), h('p', { class: 'f-sub' }, text), h('p', { class: 'f-mic' }, dom),
+            s.jucate ? h('div', { class: 'f-scor' }, h('span', {}, 'Tu', h('b', {}, s.eu)), h('span', {}, 'dueluri câștigate'), h('span', {}, cu, h('b', {}, s.el))) : null),
+          h('div', { class: 'f-rand-btn' },
+            h('button', { class: 'btn-mare', onclick: async () => {
+              const du = await api(`/copii/${c.id}/dueluri`).catch(() => null);
+              const info = du?.prieteni.find((x) => x.id === st.cu.id);
+              info ? duelAlege(c, st.cu, { ...info, n: du.n }, 'live') : comunitate(c, 'prieteni');
+            } }, '🔁 Încă un duel!'),
+            h('button', { class: 'f-btn alb', onclick: () => comunitate(c, 'prieteni') }, '👫 La prieteni')),
+        ));
+      }
+    }
+    // ce se schimbă în fiecare clipă: cronometrul, numărătoarea
+    if (!st) return;
+    if (f === 'invitat' && st.expira_la) numar.textContent = `Mai așteptăm ${Math.max(0, Math.ceil((st.expira_la - acum()) / 1000))} s`;
+    if (f === 'start') numar.textContent = String(Math.min(3, Math.max(1, Math.ceil((st.deschis_la - acum()) / 1000))));
+    if (f === 'intrebare') elRaspuns.textContent = st.el_a_raspuns ? `⚡ ${st.cu.first_name} a răspuns deja!` : '';
+    if (f === 'intrebare' || f === 'astept') {
+      const ramas = Math.max(0, st.deschis_la + st.sec * 1000 - acum());
+      timp.firstChild.style.width = `${(ramas / (st.sec * 1000)) * 100}%`;
+    }
+  };
+  const raspunde = async (n) => {
+    if (trimis === st.i) return;
+    trimis = st.i;
+    Kooli.cititor.opreste();
+    st = { ...st, ales: n };
+    deseneaza();
+    try {
+      const d = await api(`/copii/${c.id}/duel-live/${id}/raspuns`, { i: trimis, ales: n });
+      dif = d.acum - Date.now();
+      st = d;
+    } catch {
+      await preia();
+    }
+    deseneaza();
+  };
+  await preia();
+  deseneaza();
+  // bucla: întrebăm serverul des; desenăm de mai multe ori pe secundă (cronometrul)
+  let ultima = 0;
+  const pas = async () => {
+    if (oprit || !document.body.classList.contains('duel-live-deschis')) return;
+    if (!app.contains(document.querySelector('.f-pagina'))) return;
+    const f = faza();
+    const des = f === 'invitat' ? 1500 : 800;
+    // momentele hotărâte de ceas: începe întrebarea / se termină timpul
+    const urmeaza = st?.stare === 'joc' && ((f !== 'intrebare' && f !== 'astept' && acum() >= st.deschis_la) || ((f === 'intrebare' || f === 'astept') && acum() >= st.deschis_la + st.sec * 1000));
+    if (Date.now() - ultima > des || urmeaza) {
+      ultima = Date.now();
+      await preia();
+    }
+    if (oprit) return;
+    deseneaza();
+    setTimeout(pas, 200);
+  };
+  pas();
+}
+
+// =================================================================== invitațiile la duel live, oriunde ar fi copilul în aplicație
+let ascult = null;
+function ascultaDueluri(c) {
+  if (ascult?.id === c.id) return;
+  opresteAscultarea();
+  const a = { id: c.id, vazute: new Set(), t: null };
+  ascult = a;
+  const tic = async () => {
+    if (ascult !== a || document.hidden || document.body.classList.contains('duel-live-deschis') || document.querySelector('.f-invitatie')) return;
+    let d;
+    try {
+      d = await api(`/copii/${c.id}/duel-live`);
+    } catch {
+      return;
+    }
+    if (ascult !== a) return;
+    const inv = d.invitatii.find((x) => !a.vazute.has(x.id));
+    if (inv) {
+      a.vazute.add(inv.id);
+      arataInvitatia(c, inv, d.acum - Date.now());
+    } else if (d.in_joc && !a.vazute.has(`joc${d.in_joc}`)) {
+      a.vazute.add(`joc${d.in_joc}`);
+      arataInvitatia(c, { id: d.in_joc, reia: true });
+    }
+  };
+  a.t = setInterval(tic, 4000);
+  tic();
+}
+function opresteAscultarea() {
+  if (ascult) clearInterval(ascult.t);
+  ascult = null;
+  document.querySelector('.f-invitatie')?.remove();
+}
+function arataInvitatia(c, inv, dif = 0) {
+  const inchide = () => (clearInterval(t), el.remove());
+  const deschide = () => (inchide(), duelLive(c, inv.id));
+  const ceas = h('small', {});
+  const el = inv.reia
+    ? h('div', { class: 'f-invitatie', role: 'dialog' }, h('div', { class: 'ic' }, '⚡'), h('div', { class: 'txt' }, h('b', {}, 'Ai un duel live început!'), h('span', {}, 'Prietenul tău te așteaptă.')),
+      h('div', { class: 'btn' }, h('button', { class: 'f-btn', onclick: deschide }, '▶ Înapoi la duel'), h('button', { class: 'f-btn alb', onclick: inchide }, '✖')))
+    : h('div', { class: 'f-invitatie', role: 'dialog' }, mic(inv.cu, 52),
+      h('div', { class: 'txt' }, h('b', {}, `⚡ ${inv.cu.first_name} te provoacă la duel live!`), h('span', {}, `${inv.domeniu.icon} ${inv.domeniu.nume}`), ceas),
+      h('div', { class: 'btn' },
+        h('button', { class: 'f-btn', onclick: () => api(`/copii/${c.id}/duel-live/${inv.id}/accept`, {}).then(deschide, (e) => ((ceas.textContent = e.message), setTimeout(inchide, 2500))) }, '✅ Accept!'),
+        h('button', { class: 'f-btn alb', onclick: () => (api(`/copii/${c.id}/duel-live/${inv.id}/refuz`, {}).catch(() => {}), inchide()) }, 'Nu acum')));
+  const t = setInterval(() => {
+    if (!el.isConnected) return clearInterval(t);
+    if (inv.expira_la) {
+      const s = Math.ceil((inv.expira_la - (Date.now() + dif)) / 1000);
+      if (s <= 0) return inchide();
+      ceas.textContent = `Mai ai ${s} secunde să accepți`;
+    }
+  }, 500);
+  document.body.append(el);
+  if (!inv.reia) Kooli.spuneText(`${inv.cu.first_name} te provoacă la un duel live! Accepți?`).catch?.(() => {});
+}
+
 async function duelJoc(c, id, joc) {
   if (!joc) {
     pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
@@ -751,7 +976,7 @@ function duelRezultat(c, r) {
       r.revansa ? h('button', { class: 'btn-mare', onclick: async () => {
         const du = await api(`/copii/${c.id}/dueluri`).catch(() => null);
         const info = du?.prieteni.find((x) => x.id === r.cu.id);
-        info ? duelAlege(c, r.cu, { ...info, n: du.n }) : comunitate(c, 'prieteni');
+        info ? duelAlege(c, r.cu, { ...info, n: du.n }, 'rand') : comunitate(c, 'prieteni');
       } }, '🔁 Revanșa! Alege tu domeniul') : null,
       h('button', { class: r.revansa ? 'f-btn alb' : 'btn-mare', onclick: () => comunitate(c, 'prieteni') }, '👫 La prieteni')),
   ));
@@ -2234,6 +2459,7 @@ async function garderoba(c, slot = 'cap') {
 }
 
 async function acasa(c, mesaj, deschideLectia = null) {
+  ascultaDueluri(c);
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
   let d;
   try {
