@@ -372,7 +372,7 @@ if (comanda === 'voci') {
   const rele = motiv ? [] : bucati.filter((b) => {
     const litere = simplu(b.t.replace(/\d+/g, (x) => ' ' + C.inCuvinte(Number(x)) + ' ')).length || 1;
     const sec = b.pana - b.de;
-    return sec < 0.25 || litere / sec > 30 || (litere > 6 && litere / sec < 4);
+    return sec < 0.25 || litere / sec > 30 || (litere > 6 && litere / sec < 2.5);
   });
   const litereDe = (t) => simplu(t.replace(/\d+/g, (x) => ' ' + C.inCuvinte(Number(x)) + ' ')).length || 1;
   const lungi = interior.filter((t) => t.lung >= 1);
@@ -401,7 +401,7 @@ if (comanda === 'voci') {
       .filter(({ i, j }) => {
         const sec = seg[j].pana - seg[j].de;
         const r = lit[i] / sec / viteza;
-        return sec >= 0.25 && lit[i] / sec <= 30 && !(lit[i] > 6 && lit[i] / sec < 4) && r > 0.55 && r < 1.8;
+        return sec >= 0.25 && lit[i] / sec <= 30 && !(lit[i] > 6 && lit[i] / sec < 2.5) && r > 0.55 && r < 1.8;
       });
     for (const { i, j } of sigure) {
       const de = Math.max(0, seg[j].de - (j ? 0.12 : 0));
