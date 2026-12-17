@@ -1,71 +1,23 @@
-# Aplicația sKOOLplay pentru telefon și tabletă (Android + iOS), construită cu Capacitor din folderul aplicatie/.
-# - Android: la fiecare rulare iese un APK de test (se instalează direct pe tabletă) și, dacă există cheile
-#   de semnare în Secrets, un pachet AAB semnat, gata de urcat în Google Play.
-# - iOS: fără chei, doar verificăm că proiectul se compilează; cu cheile App Store Connect în Secrets,
-#   aplicația se arhivează, se semnează automat și se urcă în TestFlight.
-name: Aplicația (Android + iOS)
-
-on:
-  workflow_dispatch:
-  push:
-    branches: [platforma]
-    paths: ['aplicatie/**', '.github/workflows/aplicatie.yml']
-
+name: sKOOLplay iOS TestFlight
+on: workflow_dispatch
+permissions:
+  contents: read
 jobs:
-  android:
-    runs-on: ubuntu-latest
-    defaults: { run: { working-directory: aplicatie } }
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 24 }
-      - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: 21 }
-      - uses: android-actions/setup-android@v3
-      - run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
-      - run: npm ci
-      - run: npx cap sync android
-      - name: APK de test
-        run: cd android && ./gradlew assembleDebug --no-daemon
-      - uses: actions/upload-artifact@v4
-        with:
-          name: skoolplay-android-test
-          path: aplicatie/android/app/build/outputs/apk/debug/app-debug.apk
-      - name: AAB semnat pentru Google Play
-        if: ${{ env.KEYSTORE != '' }}
-        env:
-          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
-        run: |
-          echo "$KEYSTORE" | base64 -d > android/app/incarcare.jks
-          cd android && ./gradlew bundleRelease --no-daemon
-      - uses: actions/upload-artifact@v4
-        if: ${{ hashFiles('aplicatie/android/app/build/outputs/bundle/release/*.aab') != '' }}
-        with:
-          name: skoolplay-android-google-play
-          path: aplicatie/android/app/build/outputs/bundle/release/*.aab
-
   ios:
-    runs-on: macos-latest
+    runs-on: macos-26-intel
     defaults: { run: { working-directory: aplicatie } }
-    env:
-      ASC_KEY: ${{ secrets.APP_STORE_CONNECT_KEY_BASE64 }}
-      ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
-      ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
-      TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: npm ci
       - run: npx cap sync ios
-      - name: Verificare (simulator, fără semnare)
-        if: ${{ env.ASC_KEY == '' }}
-        run: xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
       - name: Arhivare, semnare și urcare în TestFlight
-        if: ${{ env.ASC_KEY != '' }}
+        env:
+          ASC_KEY: ${{ secrets.APP_STORE_CONNECT_KEY_BASE64 }}
+          ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
           mkdir -p ~/.appstoreconnect && echo "$ASC_KEY" | base64 -d > ~/.appstoreconnect/AuthKey.p8
           AUTH="-allowProvisioningUpdates -authenticationKeyPath $HOME/.appstoreconnect/AuthKey.p8 -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID"
