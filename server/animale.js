@@ -123,7 +123,7 @@ function intrebare(s, aid) {
   coada.set(s.id, q);
   if (!z) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă din nou.');
   asteapta.set(s.id, { q: z, aid: a.id });
-  return { prompt: z.prompt, visual: z.visual, choices: z.choices };
+  return { prompt: z.prompt, rostit: z.rostit || undefined, visual: z.visual, choices: z.choices };
 }
 function raspunde(s, aid, ales) {
   const p = asteapta.get(s.id);

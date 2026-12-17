@@ -895,6 +895,7 @@ function proba(c, inc) {
     if (i >= inc.intrebari.length) return termina();
     const q = inc.intrebari[i];
     const inceput = Date.now();
+    let cardQ = null;
     const variante = q.choices.map((t, k) => h('button', { class: 'f-varianta', onclick: async (e) => {
       variante.forEach((b) => (b.disabled = true));
       e.currentTarget.classList.add('ales');
@@ -914,7 +915,7 @@ function proba(c, inc) {
     } }, t));
     pagina(
       h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, titlu, h('small', {}, `Întrebarea ${i + 1} din ${inc.intrebari.length}`)), h('div', { class: 'dreapta' }, h('span', { class: 'f-pill timp' }, '⏱️ ', ramas))),
-      card(bara, q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), h('div', { class: 'f-variante' }, variante)),
+      (cardQ = card(bara, kooliCiteste(c, q, () => cardQ), q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), h('div', { class: 'f-variante' }, variante))),
       inc.faza === 'finala' ? liveEl : null,
     );
     // la calificare și antrenament: 30 de secunde pe întrebare, apoi trecem mai departe
@@ -1591,7 +1592,7 @@ async function animalEcran(c, a, d) {
         document.body.append(strat);
       }
     } }, t));
-    zona.replaceChildren(card(h('div', { class: 'lume-mina' }, h('div', { class: 'f-mic' }, `🍎 Răspunde corect ca să-l hrănești · ${d.hrana.azi}/${d.hrana.max} azi`), q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), h('div', { class: 'f-variante' }, variante))));
+    zona.replaceChildren(card(h('div', { class: 'lume-mina' }, kooliCiteste(c, q, () => zona.querySelector('.lume-mina')), h('div', { class: 'f-mic' }, `🍎 Răspunde corect ca să-l hrănești · ${d.hrana.azi}/${d.hrana.max} azi`), q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), h('div', { class: 'f-variante' }, variante))));
     zona.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
   deseneazaInfo();
@@ -1701,7 +1702,7 @@ async function traseuJoc(c, d, n, t) {
         }, 700);
       } }, txt));
       panou.replaceChildren(h('div', { class: 'lume-mina' },
-        h('div', { class: 'lume-mina-sus' }, h('b', {}, final ? '🏆 Ultima întrebare!' : `🚩 Punctul ${k} din ${t.puncte}`), greseli ? h('span', { class: 'f-pill' }, `încercarea ${greseli + 1}`) : null),
+        h('div', { class: 'lume-mina-sus' }, h('b', {}, final ? '🏆 Ultima întrebare!' : `🚩 Punctul ${k} din ${t.puncte}`), h('span', { class: 'f-dreapta' }, greseli ? h('span', { class: 'f-pill' }, `încercarea ${greseli + 1}`) : null, kooliCiteste(c, q, () => panou.firstChild))),
         q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null,
         h('h2', { class: 'f-intrebare' }, q.prompt),
         h('div', { class: 'f-variante' }, variante)));
@@ -1884,7 +1885,7 @@ async function lumeEcran(c, altId = null) {
         panou.scrollTop = 0;
       } }, t));
       panou.replaceChildren(h('div', { class: 'lume-mina' },
-        h('div', { class: 'lume-mina-sus' }, h('b', {}, '⛏️ Mina'), pastila),
+        h('div', { class: 'lume-mina-sus' }, h('b', {}, '⛏️ Mina'), h('span', { class: 'f-dreapta' }, pastila, kooliCiteste(c, q, () => panou.firstChild))),
         intro,
         q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null,
         h('h2', { class: 'f-intrebare' }, q.prompt),
@@ -1962,7 +1963,8 @@ async function magazinEcran(c, tab = 'vanzare') {
       setTimeout(() => rest(x, r.total), r.corect ? 900 : 2600);
     } }, sumaLei(v)));
     const b0 = (v) => variante[x.optiuni.indexOf(v)];
-    zona.replaceChildren(h('div', { class: 'lume-mina' }, h('h2', { class: 'f-intrebare' }, '🧮 Cât costă tot?'), detalii, h('div', { class: 'f-variante doua' }, variante)));
+    const qMag = { prompt: `${x.client.nume} vrea ${x.comanda.map((p) => `${p.cant} ${p.nume}, ${sumaLei(p.pret)} bucata`).join('; ')}. Cât costă tot?`, choices: x.optiuni.map(sumaLei) };
+    zona.replaceChildren(h('div', { class: 'lume-mina' }, h('div', { class: 'lume-mina-sus' }, h('h2', { class: 'f-intrebare' }, '🧮 Cât costă tot?'), kooliCiteste(c, qMag, () => zona.firstChild)), detalii, h('div', { class: 'f-variante doua' }, variante)));
   }
   function rest(x, total) {
     const tava = [];
@@ -1973,7 +1975,7 @@ async function magazinEcran(c, tab = 'vanzare') {
       suma.textContent = `Ai pus: ${sumaLei(tava.reduce((a, b) => a + b, 0))}`;
     };
     zona.replaceChildren(h('div', { class: 'lume-mina' },
-      h('h2', { class: 'f-intrebare' }, '💵 Dă restul'),
+      h('div', { class: 'lume-mina-sus' }, h('h2', { class: 'f-intrebare' }, '💵 Dă restul'), kooliCiteste(c, { prompt: `Dă restul. Totalul este ${sumaLei(total)}. ${x.client.nume} îți dă ${bancnotaText(x.plata)}. Cât rest îi dai? Atinge bancnotele de jos.` }, () => zona.firstChild)),
       h('p', { class: 'f-sub f-centru' }, `Totalul este ${sumaLei(total)}. ${x.client.nume} îți dă:`),
       h('div', { class: 'f-centru' }, bancnota(x.plata, () => {})),
       h('p', { class: 'f-sub f-centru' }, 'Cât rest îi dai?'),
@@ -2200,6 +2202,21 @@ function genereaza(lectiiIds, count, rng = Math.random) {
     out.push(ex);
   }
   return out;
+}
+
+/**
+ * Întrebările din jocurile familiei (Mina, traseul, animăluțele, magazinul, concursul): 🔊 ca s-o citească Kooli
+ * (din nou), iar copiilor care încă nu citesc, Kooli o citește singur, cu variantele luminate pe rând.
+ * nod() = întrebarea afișată (se face după buton).
+ */
+function kooliCiteste(c, q, nod) {
+  const ex = { subject: q.subject, visual: q.rostit ? null : q.visual, prompt: q.rostit || q.prompt, choices: q.choices || [] }; // rostit: cum se spune (fără emoji)
+  const citeste = () => {
+    const n = nod();
+    if (n?.isConnected) Kooli.cititor.citeste(ex, n);
+  };
+  if (c && !Kooli.citesteSingur(c)) setTimeout(citeste, 400);
+  return h('button', { class: 'f-citeste', type: 'button', title: 'Kooli citește întrebarea', 'aria-label': 'Kooli citește întrebarea', onclick: (e) => (e.stopPropagation(), citeste()) }, '🔊');
 }
 
 /** Arată întrebările una câte una; la final cheamă gata(raspunsuri, secunde). */

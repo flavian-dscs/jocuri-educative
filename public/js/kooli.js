@@ -34,7 +34,8 @@ function stil() {
 @keyframes kooli-leagan { 50% { transform: translateY(-5px) rotate(-4deg); } }
 @keyframes kooli-vorbeste { from { transform: scale(1); } to { transform: scale(1.07) rotate(2deg); } }
 .kooli-bula { position: fixed; left: max(10px, env(safe-area-inset-left)); bottom: calc(max(10px, env(safe-area-inset-bottom)) + 88px); z-index: 150; max-width: min(320px, calc(100vw - 24px)); background: #fff; border-radius: 18px; padding: 12px 14px; box-shadow: 0 6px 24px #0f172a33; font-weight: 700; font-size: 1.02rem; line-height: 1.35; color: #1f2937; display: grid; gap: 8px; }
-.kooli-bula::after { content: ''; position: absolute; left: 28px; bottom: -10px; border: 10px solid transparent; border-top-color: #fff; border-bottom: 0; }
+.kooli-bula::after { content: ''; position: absolute; left: var(--coada, 28px); bottom: -10px; border: 10px solid transparent; border-top-color: #fff; border-bottom: 0; }
+.kooli-bula.dedesubt::after { bottom: auto; top: -10px; border-top: 0; border-bottom: 10px solid #fff; }
 .kooli-bula .rand { display: flex; gap: 6px; flex-wrap: wrap; }
 .kooli-bula button { border: 0; background: #eef4ff; color: #1f5fd1; font: inherit; font-weight: 800; font-size: .92rem; padding: 8px 12px; border-radius: 12px; cursor: pointer; }
 .kooli-strat { position: fixed; inset: 0; z-index: 200; background: #0f172acc; display: grid; place-items: center; padding: 18px; }
@@ -61,6 +62,10 @@ function stil() {
 @keyframes kooli-apasa { 50% { transform: translate(-6px, -12px); } }
 .kooli-alege.voce.ales { border-color: #1f5fd1; background: #eef4ff; box-shadow: 0 5px 0 #1f5fd1; }
 .varianta.kooli-citeste, .pot-a.kooli-citeste { background: #fff3a3 !important; border-color: #f5c400 !important; box-shadow: 0 0 0 4px #ffd84d, 0 0 18px 4px #ffd84daa !important; transform: scale(1.04); transition: transform .15s, background .15s; }
+.kooli-colt.kooli-trag { animation: kooli-zboara .35s ease-in-out infinite alternate; transform: scale(1.2); box-shadow: 0 14px 30px #1f5fd166, 0 0 0 4px #ffd84d; cursor: grabbing; }
+.kooli-colt.kooli-aterizeaza { animation: kooli-aterizeaza .6s ease-out; }
+@keyframes kooli-zboara { from { transform: scale(1.2) rotate(-8deg); } to { transform: scale(1.2) rotate(8deg); } }
+@keyframes kooli-aterizeaza { 0% { transform: scale(1.25) translateY(-10px); } 50% { transform: scale(.9, 1.1); } 75% { transform: scale(1.06, .94); } 100% { transform: scale(1); } }
 .kooli-sunet { border: 0; background: #1f5fd1; color: #fff; font: inherit; font-weight: 900; padding: 12px 18px; border-radius: 16px; cursor: pointer; }
 `));
 }
@@ -141,7 +146,9 @@ export function colt(c, ecran, { inBara = false } = {}) {
   vorbitori.add(btn);
   let bula = null;
   const inchide = () => (bula?.remove(), (bula = null));
+  if (!inBara) mutabil(btn, () => (inchide(), opreste()));
   btn.addEventListener('click', () => {
+    if (btn.__mutat) return void (btn.__mutat = false);
     if (bula) return inchide(), opreste();
     const cheie = AJUTOR[ecran] || 'ajutor-acasa';
     const extra = [];
@@ -153,11 +160,75 @@ export function colt(c, ecran, { inBara = false } = {}) {
     }
     bula = h('div', { class: `kooli-bula ${inBara ? 'sus' : ''}` }, T(cheie), h('div', { class: 'rand' }, h('button', { onclick: () => spune(cheie) }, '🔁 Încă o dată'), ...extra));
     document.body.append(bula);
+    if (!inBara) langa(bula, btn);
     // bula pleacă odată cu ecranul
     const paza = setInterval(() => !btn.isConnected && (clearInterval(paza), inchide(), opreste()), 500);
     spune(cheie);
   });
   return inBara ? btn : h('div', { class: 'kooli-loc' }, btn);
+}
+
+/**
+ * Kooli se poate muta: ții apăsat pe el (o clipă), apoi îl plimbi pe ecran; rămâne unde l-ai lăsat
+ * (ținut minte pe dispozitiv). O atingere scurtă îl întreabă, ca înainte.
+ */
+const LOC = 'kooli:loc';
+function puneLa(btn, loc) {
+  if (!loc) return;
+  const w = btn.offsetWidth || 74, hh = btn.offsetHeight || 74;
+  const x = Math.max(4, Math.min(innerWidth - w - 4, loc.x * innerWidth - w / 2));
+  const y = Math.max(4, Math.min(innerHeight - hh - 4, loc.y * innerHeight - hh / 2));
+  Object.assign(btn.style, { left: `${x}px`, top: `${y}px`, bottom: 'auto', right: 'auto' });
+}
+/** Bula stă lângă Kooli, oriunde l-a mutat copilul (deasupra sau dedesubt, cât încape pe ecran). */
+function langa(bula, btn) {
+  if (!localStorage.getItem(LOC)) return; // Kooli e la locul lui: bula are deja locul ei
+  const k = btn.getBoundingClientRect(), b = bula.getBoundingClientRect();
+  const x = Math.max(8, Math.min(innerWidth - b.width - 8, k.left + k.width / 2 - b.width / 2));
+  const sus = k.top > b.height + 16;
+  const y = sus ? k.top - b.height - 10 : Math.min(innerHeight - b.height - 8, k.bottom + 10);
+  bula.classList.toggle('dedesubt', !sus);
+  bula.style.setProperty('--coada', `${Math.max(12, Math.min(b.width - 32, k.left + k.width / 2 - x - 10))}px`);
+  Object.assign(bula.style, { left: `${x}px`, top: `${y}px`, bottom: 'auto', right: 'auto' });
+}
+function mutabil(btn, laInceput) {
+  let tinut = null, trag = false, start = null;
+  const loc = () => { try { return JSON.parse(localStorage.getItem(LOC)); } catch { return null; } };
+  requestAnimationFrame(() => puneLa(btn, loc()));
+  addEventListener('resize', () => btn.isConnected && puneLa(btn, loc()));
+  btn.style.touchAction = 'none';
+  btn.addEventListener('contextmenu', (e) => e.preventDefault());
+  btn.addEventListener('pointerdown', (e) => {
+    start = { x: e.clientX, y: e.clientY, id: e.pointerId };
+    clearTimeout(tinut);
+    tinut = setTimeout(() => {
+      trag = true;
+      laInceput?.();
+      btn.setPointerCapture?.(start.id);
+      btn.classList.add('kooli-trag');
+      navigator.vibrate?.(30);
+    }, 350);
+  });
+  btn.addEventListener('pointermove', (e) => {
+    if (!start) return;
+    if (!trag && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 12) return clearTimeout(tinut), (start = null);
+    if (trag) puneLa(btn, { x: e.clientX / innerWidth, y: e.clientY / innerHeight });
+  });
+  const lasa = (e) => {
+    clearTimeout(tinut);
+    if (trag) {
+      const l = { x: e.clientX / innerWidth, y: e.clientY / innerHeight };
+      try { localStorage.setItem(LOC, JSON.stringify(l)); } catch { /* nu e grav */ }
+      btn.classList.remove('kooli-trag');
+      btn.classList.add('kooli-aterizeaza');
+      setTimeout(() => btn.classList.remove('kooli-aterizeaza'), 600);
+      btn.__mutat = true; // atingerea asta nu deschide bula
+    }
+    trag = false;
+    start = null;
+  };
+  btn.addEventListener('pointerup', lasa);
+  btn.addEventListener('pointercancel', lasa);
 }
 
 /**
@@ -385,14 +456,21 @@ function preia(url) {
     }).catch(() => null));
   return preluate.get(url);
 }
-function vorbesteDispozitiv(t, lang, id) {
+let oprireDispozitiv = 0; // Chrome tace dacă vorbim imediat după cancel(): așteptăm puțin
+const scorVoce = (x) => (/natural|neural|online/i.test(x.name) ? 3 : 0) + (/google|microsoft/i.test(x.name) ? 1 : 0);
+async function vorbesteDispozitiv(t, lang, id) {
+  if (!('speechSynthesis' in window) || id !== citire) return;
+  const pauza = 150 - (Date.now() - oprireDispozitiv);
+  if (pauza > 0) await new Promise((ok) => setTimeout(ok, pauza));
+  if (id !== citire) return;
   return new Promise((ok) => {
-    if (!('speechSynthesis' in window) || id !== citire) return ok();
     const u = new SpeechSynthesisUtterance(t);
     u.lang = lang;
     u.rate = 0.95;
-    const v = speechSynthesis.getVoices().find((x) => x.lang.replace('_', '-').toLowerCase().startsWith(lang.slice(0, 2).toLowerCase()));
+    const l = lang.slice(0, 2).toLowerCase();
+    const v = speechSynthesis.getVoices().filter((x) => x.lang.replace('_', '-').toLowerCase().startsWith(l)).sort((a, b) => scorVoce(b) - scorVoce(a))[0];
     if (v) u.voice = v;
+    else if (l === 'ro') window.Joc?.lipsaVoce?.(); // dispozitivul nu are voce românească: îi spunem părintelui ce să facă
     (window.__rostiri ||= []).push(u);
     u.onend = u.onerror = () => (window.__rostiri.splice(window.__rostiri.indexOf(u), 1), ok());
     speechSynthesis.speak(u);
@@ -400,11 +478,13 @@ function vorbesteDispozitiv(t, lang, id) {
   });
 }
 const lumineaza = (el, da) => el?.classList.toggle('kooli-citeste', da);
+const faraEmoji = (t) => String(t ?? '').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]/gu, ' ').replace(/\s+/g, ' ').trim();
+const VARIANTE = '.variante .varianta, .f-variante .f-varianta';
 /** Kooli spune un text scurt (de ex. numele cubului ales), cu vocea lui; fără voce pe server, vocea dispozitivului. */
 export async function spuneText(t) {
   cititor.opreste();
   const id = citire;
-  const v = (window.Joc?.vorbit || String)(t).trim();
+  const v = (window.Joc?.vorbit || faraEmoji)(t).trim();
   if (!v) return;
   const f = copil && !faraServer ? await preia(`/api/familie/copii/${copil.id}/voce.mp3?v=${voceKooli()}&t=${encodeURIComponent(v)}`) : null;
   if (id !== citire) return;
@@ -415,14 +495,14 @@ export const cititor = {
   opreste() {
     citire++;
     opreste();
-    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    if ('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) (speechSynthesis.cancel(), (oprireDispozitiv = Date.now()));
     document.querySelectorAll('.kooli-citeste').forEach((e) => e.classList.remove('kooli-citeste'));
   },
   async citeste(ex, nod) {
     cititor.opreste();
     const id = citire;
     stil();
-    const vorbit = window.Joc?.vorbit || ((t) => String(t ?? '').trim());
+    const vorbit = window.Joc?.vorbit || faraEmoji;
     const strain = STRAINE[ex.subject];
     const limba = (lista) => (strain && !lista.some((x) => DIACRITICE.test(x)) ? strain : 'ro-RO');
     const parti = []; // { t, lang, el }
@@ -440,7 +520,12 @@ export const cititor = {
       if (ex.visual) adauga(ex.visual);
       adauga(ex.prompt);
       const lang = limba(ex.choices || []);
-      const but = nod ? [...nod.querySelectorAll('.variante .varianta')] : [];
+      const but = nod ? [...nod.querySelectorAll(VARIANTE)] : [];
+      // copilul a ales: Kooli tace
+      if (nod && !nod.__kooliAscult) {
+        nod.__kooliAscult = true;
+        nod.addEventListener('pointerdown', (e) => e.target.closest?.(VARIANTE) && cititor.opreste(), true);
+      }
       (ex.choices || []).forEach((x, i) => adauga(x, lang, but[i]));
     }
     // limbile străine le spune vocea dispozitivului (pronunția corectă contează mai mult)
@@ -448,7 +533,7 @@ export const cititor = {
     const url = (p) => (copil && !faraServer && p.lang === 'ro-RO' ? `/api/familie/copii/${copil.id}/voce.mp3?v=${voce}&t=${encodeURIComponent(p.t)}` : null);
     const fisiere = parti.map((p) => (url(p) ? preia(url(p)) : Promise.resolve(null)));
     for (let i = 0; i < parti.length; i++) {
-      if (id !== citire || nod?.classList.contains('raspuns-dat')) break;
+      if (id !== citire || nod?.classList.contains('raspuns-dat') || (nod && !nod.isConnected)) break;
       const p = parti[i];
       lumineaza(p.el, true);
       const f = await fisiere[i];
