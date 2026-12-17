@@ -19,17 +19,18 @@ jobs:
           const now=Math.floor(Date.now()/1000);
           const msg=enc({alg:'ES256',kid:env.ASC_KEY_ID,typ:'JWT'})+'.'+enc({iss:env.ASC_ISSUER_ID,iat:now-5,exp:now+600,aud:'appstoreconnect-v1'});
           const sig=crypto.sign('sha256',Buffer.from(msg),{key:Buffer.from(env.ASC_KEY,'base64'),dsaEncoding:'ieee-p1363'}).toString('base64url');
-          async function get(path){
-            const r=await fetch('https://api.appstoreconnect.apple.com/v1/'+path,{headers:{Authorization:'Bearer '+msg+'.'+sig}});
-            if(!r.ok){console.log(path,r.status);return []}
-            return (await r.json()).data;
+          const headers={Authorization:'Bearer '+msg+'.'+sig,'Content-Type':'application/json'};
+          async function request(path,data){
+            const r=await fetch('https://api.appstoreconnect.apple.com/v1/'+path,{headers,method:data?'POST':'GET',body:data?JSON.stringify({data}):undefined});
+            const j=await r.json();
+            if(!r.ok)throw Error('ASC '+j.errors.map(e=>e.code+' '+e.detail).join('; '));
+            return j.data;
           }
           (async()=>{
-            const root='apps/6848599230/';
-            for (const p of ['buildUploads','builds','betaGroups']){
-              const items=await get(root+p);
-              console.log('ASC',p,items.length);
-              for(const {attributes:a,id} of items)console.log('ASC',p,id,a.version,a.cfBundleVersion,a.state,a.processingState,a.name,a.usesNonExemptEncryption);
-            }
+            const app={type:'apps',id:'6848599230'};
+            const groups=await request('apps/'+app.id+'/betaGroups');
+            const name='sKOOLplay Beta';
+            const group=groups.find(g=>g.attributes.name===name)||await request('betaGroups',{type:'betaGroups',attributes:{name,isInternalGroup:false,publicLinkEnabled:false},relationships:{app:{data:app}}});
+            console.log('ASC external group',group.id,group.attributes.isInternalGroup,group.attributes.publicLinkEnabled);
           })()
           NODE
