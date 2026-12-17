@@ -3362,10 +3362,71 @@ function intrebari(titlu, lista, gata, iesire, c = null) {
   urmatoarea();
 }
 
-async function pregateste(c, url, body) {
-  paginaCentrata(card(h('p', { class: 'f-centru' }, 'Se pregătește lecția…')));
+// ------------------------------------------------------------------- Kooli se gândește (în loc de „Se încarcă…”)
+// Cât se pregătește lecția, Kooli „gândește”: rotițe care se învârt în norul de deasupra capului, glume și replici
+// care se schimbă, iar dacă îl atingi, sare și spune altceva. La final se aprinde becul: „Am o idee!”.
+const GANDURI = [
+  'Hmm… pun rotițele la treabă! ⚙️',
+  'Ung rotițele cu ulei, să nu scârțâie! 🛢️',
+  'Caut cele mai frumoase întrebări pentru tine, {nume}!',
+  'Număr pe degete… stai, că am doar trei! 😄',
+  'Ascut creioanele… gata, sunt ascuțite! ✏️',
+  'Șterg tabla cu buretele… pfff, ce de cretă! 🧽',
+  'Stai liniștit, {nume}, urmează acum!',
+  'Rotițele mele merg repede, repede, repede! 🌀',
+  'Ce i-a spus zero lui opt? Frumoasă curea! 😆',
+  'De ce a luat elevul o scară la școală? Ca să urce în clasa următoare! 😄',
+  'Pun o glumă în buzunar, pentru mai târziu! 🤫',
+  'Încă o rotiță… și încă una… și gata aproape! ⚙️',
+];
+const VORBE_GAND = ['Hmm, stai să mă gândesc!', 'Pun rotițele la treabă!', 'Stai liniștit, urmează acum!', 'Ung rotițele, să nu scârțâie!'];
+async function kooliGandeste(c, munca, { ce = 'lecția' } = {}) {
+  const nume = c?.first_name || '';
+  const pune = (t) => t.replaceAll('{nume}', nume).replace(/, ,/g, ',').replace(/\s+([,!])/g, '$1');
+  const ordine = [...GANDURI].sort(() => Math.random() - 0.5);
+  let k = 0;
+  const text = h('div', { class: 'kg-text' }, pune(ordine[0]));
+  const bec = h('div', { class: 'kg-bec' }, '💡');
+  const nor = h('div', { class: 'kg-nor' }, h('span', { class: 'kg-roata mare' }, '⚙️'), h('span', { class: 'kg-roata mica' }, '⚙️'), h('span', { class: 'kg-roata mini' }, '⚙️'), bec);
+  const img = h('img', { src: '/img/mascote/kooli-512.webp', alt: 'Kooli' });
+  const cap = h('button', { class: 'kg-cap', type: 'button', 'aria-label': 'Kooli', onclick: () => {
+    cap.classList.remove('sare');
+    void cap.offsetWidth;
+    cap.classList.add('sare');
+    schimba();
+    Kooli.spuneText(['Hi-hi! Mă gâdili!', 'Hopa! Încă puțin!', 'Uite, se învârt rotițele!'][Math.floor(Math.random() * 3)]).catch(() => {});
+  } }, nor, img);
+  const schimba = () => {
+    k = (k + 1) % ordine.length;
+    text.classList.remove('nou');
+    void text.offsetWidth;
+    text.textContent = pune(ordine[k]);
+    text.classList.add('nou');
+  };
+  paginaCentrata(card(h('div', { class: 'kg' }, cap, text, h('div', { class: 'kg-bara' }, h('span', {})), h('div', { class: 'kg-mic' }, `Kooli pregătește ${ce}…`))));
+  const ceas = setInterval(schimba, 2600);
+  Kooli.spuneText(VORBE_GAND[Math.floor(Math.random() * VORBE_GAND.length)]).catch(() => {});
   try {
-    const [r] = await Promise.all([api(url, body), incarcaMotor()]);
+    // cel puțin o clipă, ca să se vadă (și să se audă) gândul lui Kooli
+    const [r] = await Promise.all([munca(), new Promise((ok) => setTimeout(ok, 1800))]);
+    clearInterval(ceas);
+    if (cap.isConnected) {
+      cap.classList.add('idee');
+      text.classList.remove('nou');
+      void text.offsetWidth;
+      text.textContent = 'Am o idee! Hai să începem! 🎉';
+      text.classList.add('nou');
+      await new Promise((ok) => setTimeout(ok, 900));
+    }
+    return r;
+  } finally {
+    clearInterval(ceas);
+  }
+}
+
+async function pregateste(c, url, body) {
+  try {
+    const [r] = await kooliGandeste(c, () => Promise.all([api(url, body), incarcaMotor()]));
     return r;
   } catch (e) {
     if (e.status === 429) return gataPeAzi(c), null;
@@ -3513,9 +3574,8 @@ async function fiseEcran(c) {
 
 /** O fișă: 6 exerciții din lecție, pe tabletă sau tipărite. */
 async function fisa(c, f) {
-  pagina(card(h('p', { class: 'f-centru' }, 'Se pregătește fișa…')));
   try {
-    await incarcaMotor();
+    await kooliGandeste(c, incarcaMotor, { ce: 'fișa' });
   } catch (e) {
     return pagina(card(eroare(e.message)));
   }

@@ -250,10 +250,18 @@
   /** Textul de rostit: fără emoji, cu semnele de calcul spuse în cuvinte. */
   // un semn singur, ca variantă de răspuns, îl spunem pe nume
   const SEMN_SINGUR = { '<': 'Semnul mai mic', '>': 'Semnul mai mare', '=': 'Semnul: egal', '+': 'Semnul plus', '-': 'Semnul minus', '−': 'Semnul minus', '×': 'Semnul ori', ':': 'Semnul împărțit', '≤': 'Semnul mai mic sau egal', '≥': 'Semnul mai mare sau egal' };
+  // „Ce literă lipsește? p_ine”: cuvântul cu o literă lipsă îl spunem pe litere, iar locul gol e „liniuță”
+  // („pe, liniuță, i, en, e”). Citit întreg, vocea lipea literele („pine”) sau inventa un cuvânt („sw_ng” → „switching”).
+  const NUME_LITERE = { a: 'a', b: 'be', c: 'ce', d: 'de', e: 'e', f: 'ef', g: 'ge', h: 'haș', i: 'i', j: 'je', k: 'ca', l: 'el', m: 'em', n: 'en', o: 'o', p: 'pe', q: 'chiu', r: 'er', s: 'es', t: 'te', u: 'u', v: 've', w: 'dublu ve', x: 'ics', y: 'i grec', z: 'ze', ă: 'ă', â: 'â', î: 'î', ș: 'șe', ş: 'șe', ț: 'țe', ţ: 'țe' };
+  const peLitere = (t) => String(t).replace(/[„“"«]?(\p{L}*)_(\p{L}*)[”"»]?/gu, (tot, a, b) => {
+    if (!a && !b) return tot;
+    const litere = (x) => [...x.toLowerCase()].map((l) => NUME_LITERE[l] || l);
+    return ` ${[...litere(a), 'liniuță', ...litere(b)].join(', ')}. `;
+  });
   function vorbit(t) {
     const singur = SEMN_SINGUR[String(t ?? '').trim()];
     if (singur) return singur;
-    return String(t ?? '')
+    return peLitere(String(t ?? '').replace(/_{2,}/g, ' ... '))
       .replace(/<\/?[a-z][^<>]*>/gi, ' ')
       .replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]/gu, ' ')
       .replace(/(\d)\s*[x×·]\s*(?=\d)/g, '$1 ori ')

@@ -63,6 +63,34 @@
   .f-joaca-opt.familie { background: linear-gradient(135deg, #10b981, #0e9f6e); }
   .f-joaca-opt.frate { background: linear-gradient(135deg, #ec4899, #8b5cf6); }
   .f-joaca-opt:active { transform: translateY(3px); box-shadow: 0 2px 0 #0002; }
+  /* Kooli se gândește (cât se pregătește lecția) */
+  .kg { display: grid; justify-items: center; gap: 14px; padding: 70px 8px 8px; }
+  .kg-cap { position: relative; width: 170px; height: 170px; border: 0; padding: 0; background: none; cursor: pointer; }
+  .kg-cap img { width: 100%; height: 100%; object-fit: contain; animation: kg-legan 1.8s ease-in-out infinite; transform-origin: 50% 90%; }
+  .kg-cap.sare img { animation: kg-sare .55s ease-out, kg-legan 1.8s ease-in-out .55s infinite; }
+  .kg-nor { position: absolute; top: -78px; right: -70px; width: 128px; height: 92px; background: #fff; border-radius: 50%; box-shadow: 0 6px 18px #1f5fd133, inset 0 0 0 3px #dbe7ff; display: grid; place-items: center; }
+  .kg-nor::before, .kg-nor::after { content: ''; position: absolute; background: #fff; border-radius: 50%; box-shadow: inset 0 0 0 3px #dbe7ff; }
+  .kg-nor::before { width: 22px; height: 22px; left: 8px; bottom: -16px; }
+  .kg-nor::after { width: 12px; height: 12px; left: -6px; bottom: -32px; }
+  .kg-roata { position: absolute; line-height: 1; animation: kg-roteste 2.2s linear infinite; }
+  .kg-roata.mare { font-size: 46px; left: 22px; top: 20px; }
+  .kg-roata.mica { font-size: 30px; right: 22px; top: 14px; animation-direction: reverse; animation-duration: 1.5s; }
+  .kg-roata.mini { font-size: 22px; right: 34px; bottom: 12px; animation-duration: 1.1s; }
+  .kg-bec { position: absolute; font-size: 54px; opacity: 0; transform: scale(.3); transition: .35s cubic-bezier(.5,1.8,.5,1); filter: drop-shadow(0 0 14px #ffd84d); }
+  .kg-cap.idee .kg-roata { opacity: 0; transition: opacity .2s; }
+  .kg-cap.idee .kg-bec { opacity: 1; transform: scale(1); }
+  .kg-cap.idee img { animation: kg-sare .55s ease-out; }
+  .kg-text { font-weight: 800; font-size: 1.3rem; text-align: center; min-height: 3em; max-width: 30em; color: #1e3a8a; display: grid; place-items: center; }
+  .kg-text.nou { animation: kg-apare .45s ease-out; }
+  .kg-bara { width: min(320px, 80%); height: 14px; border-radius: 999px; background: #e3ebff; overflow: hidden; }
+  .kg-bara span { display: block; height: 100%; width: 40%; border-radius: 999px; background: linear-gradient(90deg, #1f5fd1, #ffd84d); animation: kg-bara 1.3s ease-in-out infinite; }
+  .kg-mic { color: #64748b; font-weight: 700; }
+  @keyframes kg-legan { 0%, 100% { transform: rotate(-5deg) translateY(0); } 50% { transform: rotate(5deg) translateY(-8px); } }
+  @keyframes kg-sare { 0% { transform: translateY(0) scale(1); } 40% { transform: translateY(-34px) scale(1.08) rotate(-8deg); } 100% { transform: translateY(0) scale(1); } }
+  @keyframes kg-roteste { to { transform: rotate(360deg); } }
+  @keyframes kg-apare { from { opacity: 0; transform: translateY(10px) scale(.96); } to { opacity: 1; transform: none; } }
+  @keyframes kg-bara { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
+  @media (prefers-reduced-motion: reduce) { .kg-cap img, .kg-roata, .kg-bara span { animation: none !important; } }
   .f-joaca-opt.kooli, .f-joaca-opt.kooli-usor { background: linear-gradient(135deg, #1f5fd1, #0ea5e9); }
   .f-joaca-opt.kooli-mediu { background: linear-gradient(135deg, #f59e0b, #ea580c); }
   .f-joaca-opt.kooli-greu { background: linear-gradient(135deg, #7c3aed, #db2777); }
