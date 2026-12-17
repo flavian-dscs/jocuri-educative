@@ -500,6 +500,14 @@ CREATE TABLE IF NOT EXISTS meserii (
   ture       INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (student_id, meserie)
 );
+-- cele 10 niveluri ale fiecărei meserii: cele mai multe stele la fiecare nivel (nivelul următor se deschide cu cel puțin 2)
+CREATE TABLE IF NOT EXISTS meserii_nivele (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  meserie    TEXT NOT NULL,
+  nivel      INTEGER NOT NULL,
+  stele      INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (student_id, meserie, nivel)
+);
 CREATE TABLE IF NOT EXISTS meserii_zi (
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
   zi         TEXT NOT NULL,
@@ -699,6 +707,8 @@ function open(file = DB_FILE) {
   const db = new DatabaseSync(file);
   db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000;');
   db.exec(SCHEMA);
+  // meseriile jucate înainte de niveluri: stelele de atunci devin stelele nivelului 1
+  db.exec('INSERT OR IGNORE INTO meserii_nivele (student_id, meserie, nivel, stele) SELECT student_id, meserie, 1, stele FROM meserii WHERE stele > 0 AND student_id IN (SELECT id FROM students)');
   // bazele create înainte de coloana „lesson” (lecția din programă) o primesc acum
   if (!db.prepare('PRAGMA table_info(questions)').all().some((c) => c.name === 'lesson')) db.exec('ALTER TABLE questions ADD COLUMN lesson TEXT');
   // linkul secret prin care părinții văd progresul copilului

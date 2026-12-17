@@ -65,7 +65,8 @@ Ce mai presupune:
 - [x] **De-a meseriile** (făcut): 20 de meserii – doctor, pompier, mecanic, polițist, vânzător, profesor, pilot, șofer de autobuz, bucătar, veterinar, constructor, frizer, fermier, astronaut, programator, cofetar, poștaș, pictor, fotbalist, muzician (fiecare cu 5 tipuri de sarcini pe clasă și uniforma ei).
   Ture de 5 sarcini pe măsura clasei, copilul poartă uniforma meseriei, Kooli citește pentru cei mici; stele, bănuți
   (plafon pe zi), iar la prima tură perfectă uniforma ajunge în garderobă + insigna meseriei.
-  - [ ] Nivelurile pe meserie („Doctor de nivel 2”); eventual: dentist, bibliotecar, pădurar, marinar, actor.
+  - [x] 10 niveluri pe fiecare meserie (Ucenic → Legendă): mai multe sarcini (5 → 10), numere mai mari în limita programei clasei, cronometru de la nivelul 4 (+15 s când citește Kooli); nivelul următor se deschide cu cel puțin 2 stele; bănuți la fiecare nivel nou, insigne la nivelurile 5 și 10. Stelele vechi au trecut la nivelul 1.
+  - [ ] Eventual: dentist, bibliotecar, pădurar, marinar, actor.
 - [x] **Duel live** (făcut): invitația ajunge la prieten oriunde în aplicație, duelul începe doar după ce acceptă,
   apoi amândoi joacă deodată. Duelul pe rând rămâne.
 - [x] **Personajele cu păr** (făcut): băiatul și fata aveau părul doar pe frunte și păreau chele.
@@ -91,3 +92,8 @@ Ce mai presupune:
 - [x] La finalul lecției animate, în aplicația familiei, „🎮 Acum un joc!” nu mai deschide jocul de clasă cu Echipa Roșie / Echipa Albastră, ci ecranul „Cu cine joci?”: 🎯 Singur (10 întrebări contra cronometrului, serii 🔥, record personal), ⚔️ Cu un prieten (duel live), 👪 Cu mama sau tata / bunicii / fratele, pe rând, pe același telefon (fratele primește întrebări de la clasa lui).
 - [x] Card nou acasă: „🎮 Hai la joacă”. Verificat: nu mai rămâne nicio cale din aplicația familiei spre jocurile pe echipe (acestea rămân doar pentru clasă / tablă).
 - [ ] Mai târziu: părintele cu contul lui, de pe telefonul lui (duel live părinte–copil pe două dispozitive).
+
+## Vocea: semnele și variantele sărite (făcut)
+- [x] Semnele din matematică se spun în cuvinte: „5 + 3” → „cinci plus trei”, „8 − 2”, „2 × 4” → „doi ori patru”, „12 : 3”, „5 < 7” → „cinci este mai mic decât șapte”; un semn singur, ca variantă: „Semnul mai mic / mai mare / egal”. (Serverul ștergea semnele înainte de voce.) Orele („7:30”) și anii („101–102”) rămân neatinse.
+- [x] Variantele nu se mai sar pe tăcute în aplicația de pe telefon: serverul pune cererile către ElevenLabs la rând (câte 3 deodată, cu reîncercare la „prea multe”), iar telefonul mai cere o dată vocea unei variante care n-a venit. Plafonul de texte noi pe zi/copil: 1000.
+- [x] „Hai la joacă”: singur sau cu un prieten, mama, tata, frate, soră, bunici.

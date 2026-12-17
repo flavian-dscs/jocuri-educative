@@ -13,7 +13,17 @@ const crypto = require('node:crypto');
 const { one, all, run } = require('./db');
 const { HttpError } = require('./auth');
 
-const PE_TURA = 5;
+const PE_TURA = 5; // sarcinile la nivelul 1
+// Cele 10 niveluri ale fiecărei meserii: mai multe sarcini, numere mai mari, apoi cronometru (secunde pe sarcină).
+const NIVELE = [
+  { sarcini: 5, sec: 0 }, { sarcini: 5, sec: 0 }, { sarcini: 6, sec: 0 }, { sarcini: 6, sec: 45 }, { sarcini: 7, sec: 40 },
+  { sarcini: 7, sec: 35 }, { sarcini: 8, sec: 30 }, { sarcini: 8, sec: 30 }, { sarcini: 9, sec: 25 }, { sarcini: 10, sec: 25 },
+];
+const NR_NIVELE = NIVELE.length;
+const TITLURI = ['Ucenic', 'Ajutor', 'Începător', 'Harnic', 'Priceput', 'Iscusit', 'Expert', 'Maestru', 'Campion', 'Legendă'];
+const titlu = (terminate) => (terminate ? TITLURI[terminate - 1] : 'Nou venit');
+const BANI_NIVEL = 5; // bonus la prima trecere a unui nivel (o singură dată pe nivel)
+const BANI_NIVEL_10 = 25; // și încă o dată la ultimul
 const BANUTI = { pe_tura: 3, ture_pe_zi: 5 };
 
 const MESERII = [
@@ -41,7 +51,28 @@ const MESERII = [
 const DUPA_ID = new Map(MESERII.map((m) => [m.id, m]));
 
 // ---------------------------------------------------------------- unelte
-const MAX = [10, 20, 100, 1000, 1000]; // cât de mari pot fi numerele, pe clasă
+// Cât de mari pot fi numerele, pe clasă (rândul) și nivel (coloana), în limita programei:
+// pregătitoare 0–10, clasa I până la 100, a II-a până la 1000, a III-a și a IV-a cu numere mai mari, dar încă
+// potrivite poveștii (nu 50 000 de pasageri într-un avion).
+const PLAFON = [
+  [5, 6, 7, 8, 9, 10, 10, 10, 10, 10],
+  [10, 15, 20, 20, 30, 40, 50, 60, 80, 100],
+  [20, 30, 50, 80, 100, 200, 300, 500, 800, 1000],
+  [50, 100, 200, 300, 500, 600, 700, 800, 900, 1000],
+  [100, 200, 500, 1000, 1000, 2000, 3000, 5000, 8000, 10000],
+];
+const MAX_NIVEL = (nivel) => PLAFON.map((rand) => rand[nivel - 1]);
+let MAX = [10, 20, 100, 1000, 1000]; // se schimbă după nivelul turei (vezi cuNivel)
+/** Generează sarcinile cu numerele nivelului dat (sincron, deci fără amestec între ture). */
+function cuNivel(nivel, f) {
+  const inainte = MAX;
+  MAX = MAX_NIVEL(nivel);
+  try {
+    return f();
+  } finally {
+    MAX = inainte;
+  }
+}
 const nr = (r, a, b) => a + Math.floor(r() * (b - a + 1));
 const amesteca = (l, r) => {
   const a = [...l];
@@ -117,11 +148,11 @@ const SARCINI = {
         return sarcina(r, { scena: emoji('🧑‍🦱', n), text: 'Câți pacienți așteaptă la cabinet?', corect: n, gresite: aproape(r, n) });
       }
       const { a, b, rez } = suma(r, Math.min(g, 2));
-      return sarcina(r, { scena: '💊', text: `Pacientul ia ${a} pastile dimineața și ${b} seara. Câte pastile ia într-o zi?`, corect: rez, gresite: aproape(r, rez) });
+      return sarcina(r, { scena: '💊', text: `Pacientul ia ${cate(a, 'pastilă', 'pastile')} dimineața și ${cate(b, 'pastilă', 'pastile')} seara. Câte pastile ia într-o zi?`, corect: rez, gresite: aproape(r, rez) });
     },
     (r, g) => {
       const { a, b, rez } = diferenta(r, g);
-      return sarcina(r, { scena: '🪑', text: `În sala de așteptare sunt ${a} pacienți. ${b === 1 ? 'Intră unul' : `Intră ${b}`} la doctor. Câți mai așteaptă?`, corect: rez, gresite: aproape(r, rez) });
+      return sarcina(r, { scena: '🪑', text: `În sala de așteptare sunt ${cate(a, 'pacient', 'pacienți', false)}. ${b === 1 ? 'Intră unul' : `Intră ${b}`} la doctor. Câți mai așteaptă?`, corect: rez, gresite: aproape(r, rez) });
     },
     (r, g) => g === 0
       ? sarcina(r, { scena: '🌡️', ...cunoaste(r, [['Ce faci când ești răcit?', '🛌 Stau în pat și mă odihnesc', '⛄ Mă joc afară în zăpadă', '🍦 Mănânc înghețată']]) })
@@ -155,7 +186,7 @@ const SARCINI = {
     },
     (r, g) => {
       const { a, b, rez } = suma(r, g);
-      return sarcina(r, { scena: '🚒', text: `La remiză sunt ${a} pompieri. Mai vin ${b}. Câți pompieri sunt acum?`, corect: rez, gresite: aproape(r, rez) });
+      return sarcina(r, { scena: '🚒', text: `La remiză sunt ${cate(a, 'pompier', 'pompieri', false)}. Mai ${b === 1 ? 'vine unul' : `vin ${b}`}. Câți pompieri sunt acum?`, corect: rez, gresite: aproape(r, rez) });
     },
     (r) => sarcina(r, { scena: '🧯', ...cunoaste(r, [
       ['Ce nu are voie să facă un copil?', '🔥 Să se joace cu chibriturile', '📚 Să citească', '🎨 Să deseneze'],
@@ -178,11 +209,11 @@ const SARCINI = {
     ]) }),
     (r, g) => {
       const { a, b, rez } = suma(r, g);
-      return sarcina(r, { scena: '⛽', text: `Rezervorul are ${a} litri de benzină. Mecanicul mai pune ${b} litri. Câți litri sunt acum?`, corect: rez, gresite: aproape(r, rez) });
+      return sarcina(r, { scena: '⛽', text: `Rezervorul are ${cate(a, 'litru', 'litri', false)} de benzină. Mecanicul mai pune ${cate(b, 'litru', 'litri', false)}. Câți litri sunt acum?`, corect: rez, gresite: aproape(r, rez) });
     },
     (r, g) => {
       const { a, b, rez } = diferenta(r, g);
-      return sarcina(r, { scena: '🔩', text: `Mecanicul avea ${a} șuruburi. A folosit ${b}. Câte i-au rămas?`, corect: rez, gresite: aproape(r, rez) });
+      return sarcina(r, { scena: '🔩', text: `Mecanicul avea ${cate(a, 'șurub', 'șuruburi', false)}. A folosit ${cate(b, 'șurub', 'șuruburi', false)}. Câte i-au rămas?`, corect: rez, gresite: aproape(r, rez) });
     },
     (r) => sarcina(r, { scena: '🚦', ...cunoaste(r, [
       ['Ce trebuie să aibă o mașină noaptea?', '💡 Farurile aprinse', '🎈 Baloane', '🌸 Flori'],
@@ -219,13 +250,13 @@ const SARCINI = {
   vanzator: [
     (r, g) => {
       const { a, b, rez } = suma(r, g);
-      return sarcina(r, { scena: '🍎🥖', text: `Un client cumpără mere de ${a} lei și pâine de ${b} lei. Cât plătește în total?`, corect: `${rez} lei`, gresite: aproape(r, rez).map((x) => `${x} lei`) });
+      return sarcina(r, { scena: '🍎🥖', text: `Un client cumpără mere de ${lei(a)} și pâine de ${lei(b)}. Cât plătește în total?`, corect: lei(rez), gresite: aproape(r, rez).map(lei) });
     },
     (r, g) => {
       const m = MAX[Math.max(g, 1)];
       const plata = g === 0 ? 10 : alege([10, 20, 50, 100].filter((x) => x <= m), r);
       const pret = nr(r, 1, plata - 1);
-      return sarcina(r, { scena: '💵', text: `Produsul costă ${pret} lei. Clientul îți dă ${plata} lei. Cât rest îi dai?`, corect: `${plata - pret} lei`, gresite: aproape(r, plata - pret).map((x) => `${x} lei`) });
+      return sarcina(r, { scena: '💵', text: `Produsul costă ${lei(pret)}. Clientul îți dă ${lei(plata)}. Cât rest îi dai?`, corect: lei(plata - pret), gresite: aproape(r, plata - pret).map(lei) });
     },
     (r) => sarcina(r, { scena: '🧺', ...cunoaste(r, [
       ['Pe ce raft pui morcovul?', '🥕 La legume', '🍰 La prăjituri', '🧸 La jucării'],
@@ -237,7 +268,7 @@ const SARCINI = {
       p[1] = p[0] + nr(r, 1, 5);
       p[2] = p[1] + nr(r, 1, 5);
       const [ieftin] = p;
-      return sarcina(r, { scena: '🏷️', text: 'Care produs este cel mai ieftin?', corect: `Mingea de ${ieftin} lei`, gresite: [`Păpușa de ${p[1]} lei`, `Trenulețul de ${p[2]} lei`] });
+      return sarcina(r, { scena: '🏷️', text: 'Care produs este cel mai ieftin?', corect: `Mingea de ${lei(ieftin)}`, gresite: [`Păpușa de ${lei(p[1])}`, `Trenulețul de ${lei(p[2])}`] });
     },
     (r, g) => {
       const n = nr(r, 2, g === 0 ? 9 : 15);
@@ -266,7 +297,7 @@ const SARCINI = {
       ]) }),
     (r, g) => {
       const { a, b, rez } = suma(r, Math.min(g, 2));
-      return sarcina(r, { scena: '👧👦', text: `În clasă sunt ${a} fete și ${b} băieți. Câți elevi sunt în total?`, corect: rez, gresite: aproape(r, rez) });
+      return sarcina(r, { scena: '👧👦', text: `În clasă sunt ${cate(a, 'fată', 'fete')} și ${cate(b, 'băiat', 'băieți', false)}. Câți elevi sunt în total?`, corect: rez, gresite: aproape(r, rez) });
     },
     (r) => sarcina(r, { scena: '🏫', ...cunoaste(r, [
       ['Ce faci când vrei să spui ceva la oră?', '✋ Ridic mâna', '📢 Strig tare', '🙉 Vorbesc peste ceilalți'],
@@ -292,7 +323,7 @@ const SARCINI = {
     ]) }),
     (r, g) => {
       const { a, b, rez } = suma(r, g);
-      return sarcina(r, { scena: '🧳', text: `În avion urcă ${a} pasageri, apoi încă ${b}. Câți pasageri sunt în avion?`, corect: rez, gresite: aproape(r, rez) });
+      return sarcina(r, { scena: '🧳', text: `În avion urcă ${cate(a, 'pasager', 'pasageri', false)}, apoi încă ${cate(b, 'pasager', 'pasageri', false)}. Câți pasageri sunt în avion?`, corect: rez, gresite: aproape(r, rez) });
     },
     (r, g) => g >= 3
       ? sarcina(r, { scena: '🗺️', ...cunoaste(r, [['Care este capitala României?', 'București', 'Cluj-Napoca', 'Iași'], ['Ce mare se află lângă România?', 'Marea Neagră', 'Marea Roșie', 'Marea Albă'], ['Ce fluviu trece prin sudul României?', 'Dunărea', 'Nilul', 'Rinul']]) })
@@ -312,7 +343,7 @@ const SARCINI = {
       const coboara = nr(r, 1, a - 1);
       const urca = nr(r, 0, m - (a - coboara));
       const rez = a - coboara + urca;
-      return sarcina(r, { scena: '🚏', text: `În autobuz sunt ${a} călători. La stație coboară ${coboara} și urcă ${urca}. Câți călători sunt acum?`, corect: rez, gresite: aproape(r, rez) });
+      return sarcina(r, { scena: '🚏', text: `În autobuz sunt ${cate(a, 'călător', 'călători', false)}. La stație coboară ${coboara} și urcă ${urca}. Câți călători sunt acum?`, corect: rez, gresite: aproape(r, rez) });
     },
     (r) => sarcina(r, { scena: '🚌', ...cunoaste(r, [
       ['Ce faci în autobuz, când merge?', '🙋 Mă țin de bară', '🤸 Fac tumbe', '🗣️ Îl strig pe șofer'],
@@ -332,7 +363,7 @@ const SARCINI = {
       }
       const n = nr(r, 2, 9);
       const p = alege([2, 3, 4, 5], r);
-      return sarcina(r, { scena: '🎫', text: `Un bilet costă ${p} lei. Cât costă ${n} bilete?`, corect: `${n * p} lei`, gresite: aproape(r, n * p).map((x) => `${x} lei`) });
+      return sarcina(r, { scena: '🎫', text: `Un bilet costă ${lei(p)}. Cât costă ${n} bilete?`, corect: lei(n * p), gresite: aproape(r, n * p).map(lei) });
     },
     (r) => sarcina(r, { scena: '🚦', ...cunoaste(r, [
       ['Semaforul e roșu. Ce face șoferul?', '🛑 Oprește', '💨 Accelerează', '🎵 Claxonează și trece'],
@@ -780,38 +811,91 @@ function progres(studentId) {
   const m = new Map(all('SELECT meserie, stele, ture FROM meserii WHERE student_id = ?', studentId).map((x) => [x.meserie, x]));
   return m;
 }
+/** Stelele de la fiecare nivel al unei meserii: [stele nivel 1, …, stele nivel 10]. */
+function nivele(studentId, meserie) {
+  const st = Array(NR_NIVELE).fill(0);
+  for (const x of all('SELECT nivel, stele FROM meserii_nivele WHERE student_id = ? AND meserie = ?', studentId, meserie)) if (x.nivel >= 1 && x.nivel <= NR_NIVELE) st[x.nivel - 1] = x.stele;
+  return st;
+}
+/** Câte niveluri sunt trecute la rând (cu cel puțin 2 stele) și care e nivelul deschis acum. */
+function stadiu(st) {
+  let terminate = 0;
+  while (terminate < NR_NIVELE && st[terminate] >= 2) terminate++;
+  return { terminate, deschis: Math.min(NR_NIVELE, terminate + 1), titlu: titlu(terminate) };
+}
 
-/** Ecranul cu meseriile: stelele de până acum și uniformele câștigate. */
+/** Ecranul cu meseriile: nivelul fiecăreia, stelele pe niveluri și uniformele câștigate. */
 function pentruCopil(s) {
   const p = progres(s.id);
   const azi = one('SELECT n FROM meserii_zi WHERE student_id = ? AND zi = ?', s.id, ziRo())?.n || 0;
+  const toate = new Map();
+  for (const x of all('SELECT meserie, nivel, stele FROM meserii_nivele WHERE student_id = ?', s.id)) {
+    if (!toate.has(x.meserie)) toate.set(x.meserie, Array(NR_NIVELE).fill(0));
+    if (x.nivel >= 1 && x.nivel <= NR_NIVELE) toate.get(x.meserie)[x.nivel - 1] = x.stele;
+  }
   return {
-    meserii: MESERII.map((m) => ({ id: m.id, icon: m.icon, nume: m.nume, loc: m.loc, fundal: m.fundal, uniforma: m.uniforma, stele: p.get(m.id)?.stele || 0, ture: p.get(m.id)?.ture || 0 })),
-    banuti: { pe_tura: BANUTI.pe_tura, ramase_azi: Math.max(0, BANUTI.ture_pe_zi - azi) },
+    meserii: MESERII.map((m) => {
+      const st = toate.get(m.id) || Array(NR_NIVELE).fill(0);
+      return { id: m.id, icon: m.icon, nume: m.nume, loc: m.loc, fundal: m.fundal, uniforma: m.uniforma, stele: p.get(m.id)?.stele || 0, ture: p.get(m.id)?.ture || 0, niveluri: st, ...stadiu(st) };
+    }),
+    nivele: NIVELE.map((n, k) => ({ nivel: k + 1, sarcini: n.sarcini, sec: n.sec, titlu: TITLURI[k] })),
+    banuti: { pe_tura: BANUTI.pe_tura, ramase_azi: Math.max(0, BANUTI.ture_pe_zi - azi), nivel: BANI_NIVEL, nivel_10: BANI_NIVEL_10 },
     pe_tura: PE_TURA,
   };
 }
 
-/** Începe o tură: sarcinile meseriei, pe măsura clasei copilului. */
-function start(s, meserieId) {
+/** Sarcinile unei ture: din cele 5 tipuri ale meseriei, pe rând, fără aceeași întrebare de două ori. */
+function genereaza(m, g, nivel, r) {
+  const n = NIVELE[nivel - 1].sarcini;
+  return cuNivel(nivel, () => {
+    const out = [];
+    const vazute = new Set();
+    let tipuri = [];
+    for (let k = 0; out.length < n && k < n * 12; k++) {
+      if (!tipuri.length) tipuri = amesteca(SARCINI[m.id], r);
+      const x = tipuri.pop()(r, g);
+      const cheie = `${x.scena}|${x.text}`;
+      if (vazute.has(cheie) && k < n * 10) continue;
+      vazute.add(cheie);
+      out.push(x);
+    }
+    return out;
+  });
+}
+
+/** Începe o tură la nivelul cerut (doar unul deschis): sarcinile meseriei, pe măsura clasei și a nivelului. */
+function start(s, meserieId, nivelCerut) {
   const m = DUPA_ID.get(String(meserieId || ''));
   if (!m) throw new HttpError(404, 'Meseria nu există.');
   curata();
+  const { deschis } = stadiu(nivele(s.id, m.id));
+  const nivel = nivelCerut == null ? deschis : Number(nivelCerut);
+  if (!Number.isInteger(nivel) || nivel < 1 || nivel > NR_NIVELE) throw new HttpError(400, 'Nivelul nu există.');
+  if (nivel > deschis) throw new HttpError(403, `Nivelul ${nivel} se deschide după ce treci nivelul ${nivel - 1}.`);
   const g = Math.max(0, Math.min(4, F().gradeOf(s) ?? 1));
   const r = require('./concurs').rng(crypto.randomInt(1, 2 ** 31));
-  const sarcini = amesteca(SARCINI[m.id], r).slice(0, PE_TURA).map((f) => f(r, g));
+  const sarcini = genereaza(m, g, nivel, r);
   const id = crypto.randomBytes(9).toString('base64url');
-  ture.set(id, { student: s.id, meserie: m.id, sarcini, raspunsuri: [], creat: Date.now() });
+  ture.set(id, { student: s.id, meserie: m.id, nivel, sarcini, raspunsuri: [], creat: Date.now() });
   return {
     tura: id,
+    nivel,
+    titlu: TITLURI[nivel - 1],
+    sec: NIVELE[nivel - 1].sec,
     meserie: { id: m.id, icon: m.icon, nume: m.nume, loc: m.loc, fundal: m.fundal, uniforma: m.uniforma },
     sarcini: sarcini.map((x) => ({ scena: x.scena, text: x.text, rostit: x.rostit || undefined, choices: x.choices })),
   };
 }
 
-const stele = (corecte) => (corecte >= PE_TURA ? 3 : corecte >= PE_TURA - 1 ? 2 : corecte >= 3 ? 1 : 0);
+/** Stelele unei ture: toate corecte = 3, cel puțin 80% = 2 (nivelul e trecut), cel puțin 60% = 1. */
+const stele = (corecte, din = PE_TURA) => (corecte >= din ? 3 : corecte >= Math.ceil(din * 0.8) ? 2 : corecte >= Math.ceil(din * 0.6) ? 1 : 0);
+const insigna = (studentId, cod, text) => {
+  if (one('SELECT 1 AS x FROM insigne WHERE student_id = ? AND cod = ?', studentId, cod)) return null;
+  run('INSERT INTO insigne (student_id, cod, titlu) VALUES (?, ?, ?)', studentId, cod, text);
+  return text;
+};
 
-/** Răspunsul la sarcina i. La ultima: stelele, bănuții, uniforma (prima dată cu 3 stele). */
+/** Răspunsul la sarcina i. La ultima: stelele nivelului, nivelul următor, bănuții, uniforma (prima tură perfectă). */
 function raspunde(s, turaId, i, ales) {
   const t = ture.get(String(turaId || ''));
   if (!t || t.student !== s.id) throw new HttpError(404, 'Tura s-a terminat. Începe una nouă!');
@@ -822,34 +906,60 @@ function raspunde(s, turaId, i, ales) {
   if (t.raspunsuri.length < t.sarcini.length) return { corect, raspuns: x.corect, gata: false };
 
   ture.delete(String(turaId));
+  const din = t.sarcini.length;
   const corecte = t.raspunsuri.filter(Boolean).length;
-  const st = stele(corecte);
+  const st = stele(corecte, din);
   const m = DUPA_ID.get(t.meserie);
   const inainte = one('SELECT stele FROM meserii WHERE student_id = ? AND meserie = ?', s.id, m.id)?.stele || 0;
+  const nivelInainte = stadiu(nivele(s.id, m.id));
+  const steleNivelInainte = one('SELECT stele FROM meserii_nivele WHERE student_id = ? AND meserie = ? AND nivel = ?', s.id, m.id, t.nivel)?.stele || 0;
   run(
     `INSERT INTO meserii (student_id, meserie, stele, ture) VALUES (?, ?, ?, 1)
      ON CONFLICT (student_id, meserie) DO UPDATE SET stele = MAX(stele, excluded.stele), ture = ture + 1`,
     s.id, m.id, st,
   );
+  run(
+    `INSERT INTO meserii_nivele (student_id, meserie, nivel, stele) VALUES (?, ?, ?, ?)
+     ON CONFLICT (student_id, meserie, nivel) DO UPDATE SET stele = MAX(stele, excluded.stele)`,
+    s.id, m.id, t.nivel, st,
+  );
+  const dupa = stadiu(nivele(s.id, m.id));
   // bănuții: pentru o tură bună, de cel mult BANUTI.ture_pe_zi ori pe zi
   let bani = 0;
-  if (corecte >= 3) {
+  if (st >= 1) {
     const zi = ziRo();
     const azi = one('SELECT n FROM meserii_zi WHERE student_id = ? AND zi = ?', s.id, zi)?.n || 0;
     if (azi < BANUTI.ture_pe_zi) {
       bani = BANUTI.pe_tura;
       run('INSERT INTO meserii_zi (student_id, zi, n) VALUES (?, ?, 1) ON CONFLICT (student_id, zi) DO UPDATE SET n = n + 1', s.id, zi);
-      run('UPDATE students SET coins = coins + ? WHERE id = ?', bani, s.id);
     }
   }
+  // nivelul trecut prima dată: bonus (o singură dată pe nivel), iar la 5 și la 10, insigne
+  const trecutAcum = st >= 2 && steleNivelInainte < 2;
+  let baniNivel = 0;
+  const insigne = [];
+  if (trecutAcum) {
+    baniNivel = BANI_NIVEL + (t.nivel === NR_NIVELE ? BANI_NIVEL_10 : 0);
+    if (t.nivel === 5) insigne.push(insigna(s.id, `meserie-${m.id}-n5`, `⭐ ${m.nume}: nivelul 5 – ${TITLURI[4]}`));
+    if (t.nivel === NR_NIVELE) insigne.push(insigna(s.id, `meserie-${m.id}-n10`, `🏆 ${m.nume}: nivelul 10 – ${TITLURI[9]}`));
+  }
+  if (bani + baniNivel) run('UPDATE students SET coins = coins + ? WHERE id = ?', bani + baniNivel, s.id);
   // uniforma și insigna: prima tură perfectă
   let uniforma = null;
   if (st === 3 && inainte < 3) {
     run('INSERT OR IGNORE INTO avatar_obiecte (student_id, obiect) VALUES (?, ?)', s.id, m.uniforma);
-    if (!one('SELECT 1 AS x FROM insigne WHERE student_id = ? AND cod = ?', s.id, `meserie-${m.id}`)) run('INSERT INTO insigne (student_id, cod, titlu) VALUES (?, ?, ?)', s.id, `meserie-${m.id}`, m.insigna);
+    insigna(s.id, `meserie-${m.id}`, m.insigna);
     uniforma = { id: m.uniforma, insigna: m.insigna };
   }
-  return { corect, raspuns: x.corect, gata: true, rezultat: { corecte, din: t.sarcini.length, stele: st, bani, uniforma, coins: one('SELECT coins FROM students WHERE id = ?', s.id).coins } };
+  return {
+    corect, raspuns: x.corect, gata: true,
+    rezultat: {
+      corecte, din, stele: st, bani, uniforma, coins: one('SELECT coins FROM students WHERE id = ?', s.id).coins,
+      nivel: t.nivel, trecut: st >= 2, bani_nivel: baniNivel, insigne: insigne.filter(Boolean),
+      deblocat: dupa.deschis > nivelInainte.deschis ? dupa.deschis : null, ultimul: t.nivel === NR_NIVELE,
+      terminate: dupa.terminate, titlu: dupa.titlu, deschis: dupa.deschis,
+    },
+  };
 }
 
-module.exports = { MESERII, SARCINI, PE_TURA, BANUTI, pentruCopil, start, raspunde, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };
+module.exports = { MESERII, SARCINI, PE_TURA, BANUTI, NIVELE, NR_NIVELE, TITLURI, BANI_NIVEL, BANI_NIVEL_10, PLAFON, cuNivel, pentruCopil, start, raspunde, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };

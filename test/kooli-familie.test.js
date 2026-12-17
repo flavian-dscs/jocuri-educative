@@ -86,7 +86,7 @@ test('Kooli: numele curățat și replicile înregistrate', async () => {
   assert.equal(await Kooli.vocePentru('salut', '123'), null);
   const { REPLICI, PROBA_CITIT } = await import('../public/js/kooli-replici.mjs');
   for (const v of ['M', 'F']) for (const k of Object.keys(REPLICI)) assert.ok(fs.statSync(path.join(__dirname, '../public/audio/kooli', v, `${k}.mp3`)).size > 2000, `${v}/${k}`);
-  assert.equal(Kooli.textCurat('  Câte <b>flori</b> sunt?  '), 'Câte b flori b sunt?');
+  assert.equal(Kooli.textCurat('  Câte <b>flori</b> sunt?  '), 'Câte flori sunt?');
   for (const g of [0, 1, 2, 3, 4]) assert.ok(PROBA_CITIT[g].split(' ').length >= 7);
 });
 
@@ -109,4 +109,23 @@ test('Kooli: numerele se spun în cuvinte (cifrele singure, vocea le încurca)',
   assert.equal(Kooli.seAude('Cincisprezece.', '15.'), true);
   assert.equal(Kooli.seAude('Unu.', 'Alo?'), false);
   assert.equal(Kooli.seAude('Doi.', 'Dub.'), false);
+});
+
+test('Kooli: semnele din matematică se spun în cuvinte (nu se mai pierd la curățarea textului)', () => {
+  const r = (t) => Kooli.deRostit(Kooli.textCurat(t)).text;
+  assert.equal(r('<'), 'Semnul mai mic.');
+  assert.equal(r('>'), 'Semnul mai mare.');
+  assert.equal(r('='), 'Semnul: egal.');
+  assert.equal(r('+'), 'Semnul plus.');
+  assert.equal(r('5 + 3'), 'Cinci plus trei.');
+  assert.equal(r('8 − 2'), 'Opt minus doi.');
+  assert.equal(r('8 - 2'), 'Opt minus doi.');
+  assert.equal(r('5 < 7'), 'Cinci este mai mic decât șapte.');
+  assert.equal(r('9 > 4'), 'Nouă este mai mare decât patru.');
+  assert.equal(r('3 + 4 = 7'), 'Trei plus patru egal șapte.');
+  assert.equal(r('2 × 4'), 'Doi ori patru.');
+  assert.equal(r('12 : 3'), 'Doisprezece împărțit la trei.');
+  assert.equal(r('5 + ? = 8'), 'Cinci plus ce număr egal opt.');
+  assert.equal(r('☀️ Soarele'), 'Soarele');
+  assert.equal(Kooli.textCurat('ora 7:30'), 'ora 7:30'); // o oră, nu o împărțire
 });

@@ -1844,38 +1844,66 @@ async function meseriiEcran(c) {
     return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
   }
   if (d.ramas === 0) return gataPeAzi(c);
+  const castigate = d.meserii.filter((m) => m.stele === 3).length;
+  const niveluri = d.meserii.reduce((n, m) => n + m.terminate, 0);
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '👷 De-a meseriile', h('small', {}, `${castigate} din ${d.meserii.length} uniforme · ${niveluri} niveluri trecute`)), h('div', { class: 'dreapta' }, mic(c, 40))),
+    card(h('p', { class: 'f-sub f-centru' }, `Alege o meserie! Fiecare are ${d.nivele.length} niveluri, de la Ucenic la Legendă. Cu cel puțin 2 stele treci la nivelul următor, iar cu toate sarcinile corecte câștigi uniforma. ${d.banuti.ramase_azi ? `O tură bună: 💰 +${d.banuti.pe_tura} bănuți.` : 'Azi ai primit bănuții de ture; mâine primești din nou.'}`)),
+    h('div', { class: 'f-meserii' }, d.meserii.map((m) =>
+      h('button', { class: `f-meserie ${m.stele === 3 ? 'castigata' : ''} ${m.terminate === d.nivele.length ? 'legenda' : ''}`, onclick: () => meserieNiveluri(c, m, d) },
+        h('div', { class: 'av' }, avatar({ ...c, tinuta: { ...(c.tinuta || {}), cap: m.uniforma } }, 64), h('span', { class: 'ic' }, m.icon)),
+        h('b', {}, m.nume),
+        h('small', {}, m.terminate ? `Nivelul ${m.terminate} · ${m.titlu}` : m.loc),
+        h('div', { class: 'f-nivel-bara', title: `${m.terminate} din ${d.nivele.length} niveluri` }, h('span', { style: { width: `${(100 * m.terminate) / d.nivele.length}%` } })),
+        m.stele === 3 ? h('span', { class: 'f-pill' }, '🏅 Uniforma e a ta') : null))),
+  );
+  if (Kooli.citesteSingur && !Kooli.citesteSingur(c)) Kooli.spuneText('Ce vrei să fii azi? Alege o meserie!').catch?.(() => {});
+}
+
+/** Cele 10 niveluri ale unei meserii: stelele de la fiecare, lacăt la cele încă închise. */
+function meserieNiveluri(c, m, d) {
   const mesaj = h('div', {});
-  const porneste = async (m, b) => {
+  const porneste = async (nivel, b) => {
     b.disabled = true;
     try {
-      meserieTura(c, await api(`/copii/${c.id}/meserii/start`, { meserie: m.id }), d);
+      meserieTura(c, await api(`/copii/${c.id}/meserii/start`, { meserie: m.id, nivel }), d);
     } catch (e) {
       b.disabled = false;
       mesaj.replaceChildren(eroare(e.message));
     }
   };
-  const castigate = d.meserii.filter((m) => m.stele === 3).length;
+  const eu = { ...c, tinuta: { ...(c.tinuta || {}), cap: m.uniforma } };
   pagina(
-    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '👷 De-a meseriile', h('small', {}, `${castigate} din ${d.meserii.length} uniforme câștigate`)), h('div', { class: 'dreapta' }, mic(c, 40))),
-    card(h('p', { class: 'f-sub f-centru' }, `Alege o meserie și fă o tură de lucru: ${d.pe_tura} sarcini. Cu toate corecte câștigi uniforma pentru garderobă! ${d.banuti.ramase_azi ? `O tură bună: 💰 +${d.banuti.pe_tura} bănuți.` : 'Azi ai primit toți bănuții; mâine primești din nou.'}`)),
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Meseriile', onclick: () => meseriiEcran(c) }, '←'), h('div', { class: 'nume' }, `${m.icon} ${m.nume}`, h('small', {}, `${m.terminate} din ${d.nivele.length} niveluri · ${m.titlu}`))),
+    card(h('div', { class: `f-meserie-scena ${m.id}` }, h('div', { class: 'f-meserie-eu' }, avatar(eu, 96)), h('div', { class: 'f-meserie-obiect mic' }, m.titlu), h('span', { class: 'fundal' }, m.fundal)),
+      h('p', { class: 'f-mic f-centru' }, 'Treci un nivel cu cel puțin 2 stele ⭐⭐. La fiecare nivel nou primești bănuți, iar la nivelurile 5 și 10, câte o insignă!')),
     mesaj,
-    h('div', { class: 'f-meserii' }, d.meserii.map((m) => {
-      const b = h('button', { class: `f-meserie ${m.stele === 3 ? 'castigata' : ''}`, onclick: () => porneste(m, b) },
-        h('div', { class: 'av' }, avatar({ ...c, tinuta: { ...(c.tinuta || {}), cap: m.uniforma } }, 64), h('span', { class: 'ic' }, m.icon)),
-        h('b', {}, m.nume), h('small', {}, m.loc), h('span', { class: 'stele' }, steleText(m.stele)), m.stele === 3 ? h('span', { class: 'f-pill' }, '🏅 Uniforma e a ta') : null);
+    h('div', { class: 'f-niveluri' }, d.nivele.map((n) => {
+      const st = m.niveluri[n.nivel - 1];
+      const inchis = n.nivel > m.deschis;
+      const b = h('button', { class: `f-nivel ${inchis ? 'inchis' : ''} ${n.nivel === m.deschis && st < 2 ? 'acum' : ''} ${st >= 2 ? 'trecut' : ''}`, disabled: inchis, onclick: () => porneste(n.nivel, b) },
+        h('span', { class: 'nr' }, inchis ? '🔒' : n.nivel),
+        h('b', {}, n.titlu),
+        h('span', { class: 'stele' }, steleText(st)),
+        h('small', {}, `${n.sarcini} sarcini${n.sec ? ` · ⏱️ ${n.sec} s` : ''}`));
       return b;
     })),
   );
-  if (Kooli.citesteSingur && !Kooli.citesteSingur(c)) Kooli.spuneText('Ce vrei să fii azi? Alege o meserie!').catch?.(() => {});
+  setTimeout(() => document.querySelector('.f-nivel.acum')?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 150);
 }
+
 function meserieTura(c, t, info) {
   const m = t.meserie;
   const eu = { ...c, tinuta: { ...(c.tinuta || {}), cap: m.uniforma } }; // în tură poartă uniforma meseriei
   let i = 0;
   let corecte = 0;
   const ceas = cronometruJoc(c, info.ramas, () => gataPeAzi(c));
+  // de la nivelul 4 e cronometru; copiilor cărora le citește Kooli le dăm timp și pentru citit
+  const sec = t.sec ? t.sec + (Kooli.citesteSingur(c) ? 0 : 15) : 0;
+  const inapoi = () => (ceas.opreste(), Kooli.cititor.opreste(), meseriiEcran(c));
   const arata = () => {
     const x = t.sarcini[i];
+    const k = i;
     let raspuns = false;
     let nod = null;
     const trimite = async (n, btn) => {
@@ -1885,52 +1913,78 @@ function meserieTura(c, t, info) {
       variante.forEach((b) => (b.disabled = true));
       let r;
       try {
-        r = await api(`/copii/${c.id}/meserii/raspuns`, { tura: t.tura, i, ales: n });
+        r = await api(`/copii/${c.id}/meserii/raspuns`, { tura: t.tura, i: k, ales: n });
       } catch (e) {
-        return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => meseriiEcran(c) }, '← Meseriile'))));
+        return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: inapoi }, '← Meseriile'))));
       }
       if (r.corect) corecte++;
       variante[r.raspuns]?.classList.add('bine');
-      if (!r.corect) btn.classList.add('rau');
+      if (!r.corect) btn?.classList.add('rau');
       persoana.classList.add(r.corect ? 'bucuros' : 'trist');
       await new Promise((ok) => setTimeout(ok, r.corect ? 900 : 1800));
-      if (r.gata) return (ceas.opreste(), meserieFinal(c, m, r.rezultat));
+      if (r.gata) return (ceas.opreste(), meserieFinal(c, m, r.rezultat, info));
       i++;
       arata();
     };
     const variante = x.choices.map((v, n) => h('button', { class: 'f-varianta', onclick: (e) => trimite(n, e.currentTarget) }, v));
     const persoana = h('div', { class: 'f-meserie-eu' }, avatar(eu, 96));
+    const bara = sec ? h('div', { class: 'f-timp' }, h('span', {})) : null;
     pagina(
-      h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Ieși', onclick: () => (ceas.opreste(), meseriiEcran(c)) }, '←'), h('div', { class: 'nume' }, `${m.icon} ${m.nume}`, h('small', {}, `${m.loc} · sarcina ${i + 1} din ${t.sarcini.length}`)), h('div', { class: 'dreapta' }, ceas.pill, h('span', { class: 'f-pill' }, `✅ ${corecte}`))),
+      h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Ieși', onclick: inapoi }, '←'), h('div', { class: 'nume' }, `${m.icon} ${m.nume} · nivelul ${t.nivel}`, h('small', {}, `${m.loc} · sarcina ${i + 1} din ${t.sarcini.length}`)), h('div', { class: 'dreapta' }, ceas.pill, h('span', { class: 'f-pill' }, `✅ ${corecte}`))),
       (nod = card(
         h('div', { class: `f-meserie-scena ${m.id}` }, persoana, h('div', { class: 'f-meserie-obiect' }, x.scena), h('span', { class: 'fundal' }, m.fundal)),
-        h('div', { class: 'f-meserie-progres' }, t.sarcini.map((_, k) => h('i', { class: k < i ? 'facut' : k === i ? 'acum' : '' }))),
+        h('div', { class: 'f-meserie-progres' }, t.sarcini.map((_, k2) => h('i', { class: k2 < i ? 'facut' : k2 === i ? 'acum' : '' }))),
+        bara,
         kooliCiteste(c, { prompt: x.text, rostit: x.rostit, choices: x.choices }, () => nod),
         h('h2', { class: 'f-intrebare' }, x.text),
         h('div', { class: `f-variante ${x.choices.length > 2 && x.choices.every((v) => String(v).length <= 28) ? 'doua' : ''}` }, variante),
       )),
     );
+    if (sec) {
+      bara.firstChild.style.animation = `f-golire ${sec}s linear forwards`;
+      setTimeout(() => k === i && !raspuns && nod.isConnected && trimite(-1, null), sec * 1000);
+    }
   };
   arata();
 }
-function meserieFinal(c, m, r) {
+function meserieFinal(c, m, r, info) {
   if (r.coins != null) c.coins = r.coins;
   if (r.uniforma) c.tinuta = { ...(c.tinuta || {}) }; // uniforma e acum în garderobă (o îmbracă de acolo)
-  const [titlu, text] = r.stele === 3 ? ['Tură perfectă!', `Ai făcut toate cele ${r.din} sarcini corect. Ești un ${m.nume.toLowerCase()} adevărat!`]
-    : r.stele > 0 ? ['Bravo, tură bună!', `${r.corecte} din ${r.din} sarcini corecte. Mai încearcă o tură ca să câștigi toate stelele!`]
-      : ['Mai exersează puțin!', `${r.corecte} din ${r.din} sarcini corecte. Fiecare meserie se învață cu răbdare!`];
+  const [titlu, text] = r.stele === 3 ? ['Tură perfectă!', `Ai făcut toate cele ${r.din} sarcini corect.`]
+    : r.stele === 2 ? ['Bravo, nivel trecut!', `${r.corecte} din ${r.din} sarcini corecte. Pentru toate stelele, mai încearcă o dată!`]
+      : r.stele === 1 ? ['Aproape!', `${r.corecte} din ${r.din} sarcini corecte. Ai nevoie de 2 stele ca să treci nivelul. Mai încearcă!`]
+        : ['Mai exersează puțin!', `${r.corecte} din ${r.din} sarcini corecte. Fiecare meserie se învață cu răbdare!`];
+  const start = async (nivel, b) => {
+    b.disabled = true;
+    try {
+      meserieTura(c, await api(`/copii/${c.id}/meserii/start`, { meserie: m.id, nivel }), await api(`/copii/${c.id}/meserii`));
+    } catch (e) {
+      b.disabled = false;
+      b.after(eroare(e.message));
+    }
+  };
+  const btnUrm = r.deblocat ? h('button', { class: 'btn-mare', onclick: (e) => start(r.deblocat, e.currentTarget) }, `▶ Nivelul ${r.deblocat}`) : null;
+  const btnIar = h('button', { class: r.deblocat ? 'f-btn' : 'btn-mare', onclick: (e) => start(r.nivel, e.currentTarget) }, `🔁 Nivelul ${r.nivel} din nou`);
   pagina(card(
     h('div', { class: 'f-intro' },
       h('div', { class: 'f-meserie-eu mare' }, avatar({ ...c, tinuta: { ...(c.tinuta || {}), cap: m.uniforma } }, 130)),
+      h('p', { class: 'f-mic' }, `${m.icon} ${m.nume} · nivelul ${r.nivel}`),
       h('div', { class: 'f-stele-mari' }, steleText(r.stele)), h('h1', {}, titlu), h('p', { class: 'f-sub' }, text),
-      r.bani ? h('p', { class: 'f-ok' }, `💰 +${r.bani} bănuți!`) : null,
+      r.ultimul && r.trecut ? h('div', { class: 'f-ok galben' }, `🏆 Ai terminat toate nivelurile! Ești ${m.nume.toLowerCase()}: ${r.titlu}!`)
+        : r.deblocat ? h('div', { class: 'f-ok' }, `🔓 Ai deblocat nivelul ${r.deblocat}! Acum ești „${r.titlu}”.`) : null,
+      r.bani || r.bani_nivel ? h('p', { class: 'f-ok' }, `💰 +${r.bani + r.bani_nivel} bănuți!${r.bani_nivel ? ` (${r.bani_nivel} pentru nivelul nou)` : ''}`) : null,
+      ...(r.insigne || []).map((x) => h('div', { class: 'f-ok galben' }, `🎖️ Insignă nouă: „${x}”`)),
       r.uniforma ? h('div', { class: 'f-ok galben' }, `🏅 Ai câștigat uniforma de ${m.nume.toLowerCase()} și insigna „${r.uniforma.insigna}”! O găsești în garderobă.`) : null),
     h('div', { class: 'f-rand-btn' },
-      h('button', { class: 'btn-mare', onclick: async () => meserieTura(c, await api(`/copii/${c.id}/meserii/start`, { meserie: m.id }), await api(`/copii/${c.id}/meserii`)) }, '🔁 Încă o tură'),
+      btnUrm, btnIar,
       r.uniforma ? h('button', { class: 'f-btn', onclick: () => garderoba(c, 'cap') }, '👕 La garderobă') : null,
-      h('button', { class: 'f-btn alb', onclick: () => meseriiEcran(c) }, '👷 Altă meserie')),
+      h('button', { class: 'f-btn alb', onclick: async () => {
+        const d = await api(`/copii/${c.id}/meserii`).catch(() => null);
+        const x = d?.meserii.find((y) => y.id === m.id);
+        x ? meserieNiveluri(c, x, d) : meseriiEcran(c);
+      } }, '🗺️ Nivelurile')),
   ));
-  if (r.stele === 3) confettiSimplu();
+  if (r.stele === 3 || r.deblocat || (r.ultimul && r.trecut)) confettiSimplu();
 }
 // câteva steluțe care cad, fără bibliotecă
 function confettiSimplu() {
@@ -1946,7 +2000,7 @@ function confettiSimplu() {
 // (duel live, fiecare pe telefonul lui) sau joacă pe rând cu mama, tata ori fratele, pe același telefon.
 const recordCheie = (c) => `joaca-record-${c.id}`;
 const recordul = (c) => Number(localStorage.getItem(recordCheie(c)) || 0);
-const PARTENERI = [['👩', 'Mama'], ['👨', 'Tata'], ['👵', 'Bunica'], ['👴', 'Bunicul']];
+const PARTENERI = [['👩', 'Mama'], ['👨', 'Tata'], ['👦', 'Fratele'], ['👧', 'Sora'], ['👵', 'Bunica'], ['👴', 'Bunicul']];
 const domeniuAles = {};
 async function joacaEcran(c, materie) {
   ascultaDueluri(c);
@@ -1969,12 +2023,12 @@ async function joacaEcran(c, materie) {
       h('div', { class: 'f-joaca' },
         h('button', { class: 'f-joaca-opt singur', onclick: () => joacaSingur(c) }, h('span', { class: 'ic' }, '🎯'), h('b', {}, 'Singur'), h('small', {}, rec ? `Bate-ți recordul: ${rec} puncte!` : 'Contra cronometrului')),
         h('button', { class: 'f-joaca-opt prieten', onclick: () => comunitate(c, 'prieteni') }, h('span', { class: 'ic' }, '⚔️'), h('b', {}, 'Cu un prieten'), h('small', {}, 'Duel live, fiecare pe telefonul lui')),
-        h('button', { class: 'f-joaca-opt familie', onclick: () => joacaCuCine(c) }, h('span', { class: 'ic' }, '👪'), h('b', {}, 'Cu mama sau tata'), h('small', {}, 'Pe rând, pe același telefon'))),
+        h('button', { class: 'f-joaca-opt familie', onclick: () => joacaCuCine(c) }, h('span', { class: 'ic' }, '👪'), h('b', {}, 'Cu familia'), h('small', {}, 'Mama, tata, fratele, sora sau bunicii – pe rând, pe același telefon'))),
     ),
     card(h('p', { class: 'f-mic' }, 'Din ce să fie întrebările?'), alegeri),
     Kooli.colt(c, 'acasa'),
   );
-  if (!Kooli.citesteSingur(c)) Kooli.spuneText('Cu cine joci acum? Singur, cu un prieten, sau cu mama și tata?').catch(() => {});
+  if (!Kooli.citesteSingur(c)) Kooli.spuneText('Cu cine joci acum? Singur, cu un prieten, cu mama, cu tata, cu fratele, cu sora sau cu bunicii?').catch(() => {});
 }
 
 /** Cu cine joacă pe același telefon: părinții, bunicii sau un frate (alt profil din familie). */
@@ -1982,7 +2036,7 @@ function joacaCuCine(c) {
   const frati = EU.copii.filter((x) => x.id !== c.id);
   let numeAlt;
   pagina(
-    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => joacaEcran(c) }, '←'), h('div', { class: 'nume' }, '👪 Cu cine joci?', h('small', {}, 'Pe rând, pe același telefon'))),
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => joacaEcran(c) }, '←'), h('div', { class: 'nume' }, '👪 Cu cine din familie joci?', h('small', {}, 'Pe rând, pe același telefon'))),
     card(
       h('div', { class: 'f-joaca parteneri' },
         PARTENERI.map(([ic, nume]) => h('button', { class: 'f-joaca-opt familie', onclick: () => joacaFamilie(c, { nume, ic }) }, h('span', { class: 'ic' }, ic), h('b', {}, nume))),
@@ -2134,7 +2188,7 @@ function joacaFamilieFinal(c, partener, scor, timp) {
 
 function jocuriCard(c) {
   return h('div', { class: 'f-jocuri' },
-    h('button', { class: 'f-joc joaca', onclick: () => joacaEcran(c) }, h('span', { class: 'ic' }, '🎮'), h('b', {}, 'Hai la joacă'), h('small', {}, 'Singur, cu un prieten sau cu mama')),
+    h('button', { class: 'f-joc joaca', onclick: () => joacaEcran(c) }, h('span', { class: 'ic' }, '🎮'), h('b', {}, 'Hai la joacă'), h('small', {}, 'Singur sau cu un prieten, mama, tata, frate, soră')),
     h('button', { class: 'f-joc atelier', onclick: () => atelier(c) }, h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Atelierul de pictură'), h('small', {}, 'Sute de planșe de pictat')),
     h('a', { class: 'f-joc lectii', href: `/lectie-animata.html?copil=${c.id}` }, h('span', { class: 'ic' }, '🎬'), h('b', {}, 'Lecții animate'), h('small', {}, 'Cu profesorii materiilor ⭐')),
     h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula')),
