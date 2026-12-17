@@ -12,6 +12,12 @@
 //   node scripts/voci-lectie.mjs toate [--proba]                     → vocile tuturor lecțiilor din index.mjs
 //   (opțional: --B <voce> --CM <voce> --CF <voce> --model eleven_multilingual_v2, ca să schimbi vocile)
 //
+//   node scripts/voci-lectie.mjs genereaza --lectie <id> --din <dosar> [--lista lipsa.json]
+//       → fără API: ia vocile din <dosar>/<cheie>.mp3 (generate prin MCP-ul ElevenLabs, la jumătate de preț);
+//         ce lipsește scrie în lipsa.json ({ cheie, voce, model, text, setari, limba }), de generat prin MCP
+//         și pus în <dosar> cu `node scripts/voci-lectie.mjs importa <dosar> <cheie>=<url> ...`. Se rulează din nou
+//         până nu mai lipsește nimic (replicile scurte refăcute după transcriere apar ca încercări noi).
+//
 // La „genereaza”: replicile deja generate (același text, aceeași voce) nu se mai plătesc a doua oară.
 //
 // Limbile străine: o lecție cu LECTIE.limba („fr”, „de”, „en”) și lista STRAINE (cuvintele străine din replici)
@@ -50,7 +56,24 @@ const SETARI = {
   C: { stability: 0.4, similarity_boost: 0.8, style: 0.4, use_speaker_boost: true, speed: 1.0 },
 };
 
-async function tts(voce, text, model, setari, { limba = 'ro', inainte, dupa } = {}) {
+// Modul „--din”: vocile vin dintr-un dosar (generate prin MCP), nu din API.
+let DIN = null;
+const LIPSA = new Map();
+const cheieMcp = (o) => createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 16);
+async function ttsDin(voce, text, model, setari, { limba = 'ro', incercare = 1 } = {}) {
+  const job = { voce, model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari, ...(model === 'eleven_multilingual_v2' ? {} : { limba }), ...(incercare > 1 ? { incercare } : {}) };
+  const cheie = cheieMcp(job);
+  try {
+    return await readFile(path.join(DIN, cheie + '.mp3'));
+  } catch {
+    LIPSA.set(cheie, { cheie, ...job });
+    throw Object.assign(new Error('lipsă ' + cheie), { lipsa: true });
+  }
+}
+
+async function tts(voce, text, model, setari, optiuni = {}) {
+  if (DIN) return ttsDin(voce, text, model, setari, optiuni);
+  const { limba = 'ro', inainte, dupa } = optiuni;
   const r = await cere(`/v1/text-to-speech/${voce}?output_format=mp3_44100_64`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', accept: 'audio/mpeg' },
@@ -100,7 +123,7 @@ async function ttsMixt(voce, parti, model, setari, limba) {
   try {
     const fisiere = [];
     for (const [k, b] of parti.entries()) {
-      const opt = { limba, inainte: parti.slice(0, k).map((x) => x.text).join(' ') || undefined, dupa: parti.slice(k + 1).map((x) => x.text).join(' ') || undefined };
+      const opt = DIN ? { limba } : { limba, inainte: parti.slice(0, k).map((x) => x.text).join(' ') || undefined, dupa: parti.slice(k + 1).map((x) => x.text).join(' ') || undefined };
       const audio = b.strain ? await tts(voce, b.text, MODEL_STRAIN, setari, opt) : await tts(voce, b.text, model, setari, opt);
       const f = path.join(tmp, `${k}.mp3`);
       await writeFile(f, audio);
@@ -176,17 +199,25 @@ async function genereaza(id, a) {
       if (a.arata && mixt) console.log(`  ${cine}  ${parti.map((b) => (b.strain ? `[${b.text}]` : b.text)).join(' ')}`);
       continue;
     }
-    let audio = mixt ? await ttsMixt(voce, parti, model, SETARI[cine[0]], limba) : await tts(voce, text, model, SETARI[cine[0]]);
-    // ultima încercare: cu propoziția de dinainte ca „context” (nu se aude, dar ajută vocea să spună cuvântul scurt românește)
-    for (let n = 1; !mixt && text.length <= SCURT && simplu(text).length > 1 && n <= 4; n++) {
-      const v = await seAude(audio, text, C);
-      if (v.ok) break;
-      if (n === 4) {
-        console.log(`  ⚠ „${text}” tot nu se aude bine („${v.auzit}”): rămâne așa, de ascultat`);
-        break;
+    let audio;
+    try {
+      audio = mixt ? await ttsMixt(voce, parti, model, SETARI[cine[0]], limba) : await tts(voce, text, model, SETARI[cine[0]]);
+      // ultima încercare: cu propoziția de dinainte ca „context” (nu se aude, dar ajută vocea să spună cuvântul scurt românește)
+      // (prin MCP nu există „context”: a treia și a patra încercare sunt doar mai stabile)
+      for (let n = 1; !mixt && text.length <= SCURT && simplu(text).length > 1 && n <= 4; n++) {
+        const v = await seAude(audio, text, C);
+        if (v.ok) break;
+        if (n === 4) {
+          console.log(`  ⚠ „${text}” tot nu se aude bine („${v.auzit}”): rămâne așa, de ascultat`);
+          break;
+        }
+        console.log(`  ↻ „${text}” s-a auzit „${v.auzit}”, îl refac`);
+        audio = await tts(voce, text, model, n >= 3 ? { ...SETARI[cine[0]], stability: 0.75, style: 0.1 } : SETARI[cine[0]], { ...(n === 3 ? { inainte: 'Răspunsul este:' } : {}), incercare: n + 1 });
       }
-      console.log(`  ↻ „${text}” s-a auzit „${v.auzit}”, îl refac`);
-      audio = await tts(voce, text, model, n === 3 ? { ...SETARI[cine[0]], stability: 0.75, style: 0.1 } : SETARI[cine[0]], n === 3 ? { inainte: 'Răspunsul este:' } : {});
+    } catch (e) {
+      if (!e.lipsa) throw e;
+      delete harta[`${cine}|${text}`];
+      continue;
     }
     await writeFile(unde, audio);
     noi++, (caractere += text.length);
@@ -216,8 +247,25 @@ if (comanda === 'voci') {
   const iesire = a.iesire || path.join(process.env.TMPDIR || '/tmp', `mostra-${voce}.mp3`);
   await writeFile(iesire, await tts(voce, text, a.model || 'eleven_multilingual_v2', SETARI.B));
   console.log(iesire);
+} else if (comanda === 'importa') {
+  // importa <dosar> <cheie>=<url> ...  → descarcă vocile făcute prin MCP și le trece la formatul lecțiilor (mp3 mono 64k)
+  const [dosar, ...perechi] = rest;
+  const { execFileSync } = await import('node:child_process');
+  await mkdir(dosar, { recursive: true });
+  for (const p of perechi) {
+    const i = p.indexOf('=');
+    const cheie = p.slice(0, i), url = p.slice(i + 1);
+    const r = await fetch(url);
+    if (!r.ok) { console.error(`✗ ${cheie}: ${r.status}`); continue; }
+    const brut = path.join(dosar, cheie + '.brut.mp3');
+    await writeFile(brut, Buffer.from(await r.arrayBuffer()));
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', brut, '-ar', '44100', '-ac', '1', '-b:a', '64k', path.join(dosar, cheie + '.mp3')]);
+    (await import('node:fs/promises')).unlink(brut);
+    console.log(`✓ ${cheie}`);
+  }
 } else if (comanda === 'genereaza' || comanda === 'toate') {
   const a = argumente(rest);
+  if (a.din) DIN = path.resolve(a.din);
   const { LISTA } = await import('../public/js/lectii-animate/index.mjs');
   const ids = comanda === 'toate' ? LISTA : [a.lectie || 'peste-10'];
   let total = 0;
@@ -230,6 +278,11 @@ if (comanda === 'voci') {
     process.exit(3);
   }
   console.log(`\nÎn total: ${total} caractere ${a.proba ? 'de generat' : 'generate'}.`);
+  if (DIN) {
+    const lipsa = [...LIPSA.values()];
+    if (a.lista) await writeFile(a.lista, JSON.stringify(lipsa, null, 1) + '\n');
+    console.log(`Lipsesc ${lipsa.length} voci (${lipsa.reduce((n, j) => n + j.text.length, 0)} caractere)${a.lista ? ` → ${a.lista}` : ''}.`);
+  }
 } else {
   console.log(await readFile(fileURLToPath(import.meta.url), 'utf8').then((s) => s.split('\n').filter((l) => l.startsWith('//')).join('\n')));
 }
