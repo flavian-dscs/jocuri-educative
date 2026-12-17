@@ -601,6 +601,12 @@ function loginPage() {
       h('div', { class: 'logo' }, sigla()),
       form,
       h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '#', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Am uitat parola')),
+      // Conturile de aici sunt ale școlilor (create de director/administrator); părinții își fac singuri cont în aplicația pentru acasă.
+      h('div', { class: 'auth-familie' },
+        h('b', {}, '👨‍👩‍👧 Sunteți părinte?'),
+        h('span', { class: 'muted small' }, 'Creați gratuit un cont pentru copilul dumneavoastră și învățați acasă, prin joacă.'),
+        h('a', { class: 'btn btn-lg', href: '/familie' }, 'Creează cont de părinte')),
+      h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '10px' } }, 'Pentru școli: conturile profesorilor le creează directorul sau administratorul școlii.'),
       legal(),
     ),
   );
