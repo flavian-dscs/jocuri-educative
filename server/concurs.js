@@ -426,4 +426,4 @@ function exportCsv(c) {
   return '﻿' + linii.join('\n');
 }
 
-module.exports = { FAZE, START_MIN, ZILE, PRAG, FINALISTI, INCERCARI, NUME_CLASA, setIntrebari, pentruElev, curent, faza, clasament, calificati, clasamentFaza, start, raspunde, gata, finalizeaza, pentruCopil, pentruParinte, inscrie, contact, lista, clasamentAdmin, exportCsv, scoli };
+module.exports = { rng, amesteca, FAZE, START_MIN, ZILE, PRAG, FINALISTI, INCERCARI, NUME_CLASA, setIntrebari, pentruElev, curent, faza, clasament, calificati, clasamentFaza, start, raspunde, gata, finalizeaza, pentruCopil, pentruParinte, inscrie, contact, lista, clasamentAdmin, exportCsv, scoli };

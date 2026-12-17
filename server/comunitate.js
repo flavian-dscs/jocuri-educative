@@ -286,7 +286,8 @@ function pentruCopil(s, { premium }) {
 const nevazute = (studentId) =>
   require('./chat').necitite(studentId) +
   one('SELECT COUNT(*) AS n FROM reactii WHERE spre = ? AND vazuta = 0', studentId).n +
-  one("SELECT COUNT(*) AS n FROM provocari WHERE spre = ? AND stare = 'propusa' AND saptamana = ?", studentId, saptamana()).n;
+  one("SELECT COUNT(*) AS n FROM provocari WHERE spre = ? AND stare = 'propusa' AND saptamana = ?", studentId, saptamana()).n +
+  require('./duel').deJucat(studentId);
 
 /** Când doi copii se unesc (aplicație + școală), comunitatea trece la contul de la școală. */
 function muta(dinId, spreId) {
@@ -301,6 +302,9 @@ function muta(dinId, spreId) {
   run('UPDATE OR IGNORE liga_membri SET student_id = ? WHERE student_id = ?', spreId, dinId);
   run('DELETE FROM liga_membri WHERE student_id = ?', dinId);
   run('UPDATE insigne SET student_id = ? WHERE student_id = ?', spreId, dinId);
+  run('UPDATE dueluri SET a = ? WHERE a = ?', spreId, dinId);
+  run('UPDATE dueluri SET b = ? WHERE b = ?', spreId, dinId);
+  run('UPDATE dueluri SET castigator = ? WHERE castigator = ?', spreId, dinId);
   run('UPDATE mesaje SET din = ? WHERE din = ?', spreId, dinId);
   run('UPDATE mesaje SET spre = ? WHERE spre = ?', spreId, dinId);
   run('UPDATE raportari SET de_la = ? WHERE de_la = ?', spreId, dinId);
