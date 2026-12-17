@@ -11,6 +11,8 @@ export const LISTA = [
   'cp-corpul', 'cp-simturile', 'cp-igiena', 'cp-hrana', 'cp-planta', 'cp-animale-corp', 'cp-conditii', 'cp-vremea',
   'cp-apa-natura', 'cp-fenomene', 'cp-pamant-soare-luna', 'cp-impingem-tragem', 'cp-deformare', 'cp-electricitatea', 'cp-sunetele', 'cp-mediu-curat',
   'cp-dialog-jucarii', 'cp-dialog-familie', 'cp-dialog-igiena', 'cp-vorbim-clar', 'cp-intonatia', 'cp-adevarat-fals', 'cp-povestim-imagini', 'cp-formulam-propozitii',
+  'cp-cuvantul', 'cp-cartea', 'cp-etichete', 'cp-simboluri', 'cp-pozitia-scris', 'cp-linii-puncte',
+  'cp-zale-bucle', 'cp-ovale', 'cp-desenam-litere', 'cp-scriem-simboluri', 'cp-felicitarea', 'cp-biletul',
   'cl1-zeci-unitati', 'cl1-probleme', 'cl1-ce-ci-ge-gi', 'cl1-punctuatie',
   'cl1-ceasul', 'cl1-vecini', 'cl1-che-chi', 'cl1-litera-mare',
   'cl1-scadere-20', 'cl1-zeci-intregi', 'cl1-vocale', 'cl1-ordinea-cuvintelor',

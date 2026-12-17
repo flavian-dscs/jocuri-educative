@@ -396,14 +396,25 @@ router.post('/copii/:id/kooli', (req, res) => {
   const b = req.body || {};
   const citeste = b.citeste === 0 || b.citeste === 1 ? b.citeste : undefined;
   const cuvinte = b.cuvinte_min == null ? null : Math.max(1, Math.min(400, Math.round(Number(b.cuvinte_min) || 0))) || null;
-  res.json({ kooli: require('../kooli').salveaza(s.id, { intro: b.intro === true, citeste, cuvinte_min: cuvinte }) });
+  res.json({ kooli: require('../kooli').salveaza(s.id, { intro: b.intro === true, citeste, cuvinte_min: cuvinte, voce: b.voce }) });
+});
+// vocea lui Kooli (cea aleasă de copil; ?v=M|F ca să le asculte pe amândouă la alegere)
+const voceaCeruta = (req, s) => (req.query.v === 'M' || req.query.v === 'F' ? req.query.v : require('../kooli').voceCopil(s.id, s.gender));
+const trimiteMp3 = (res, mp3, mesaj) => {
+  if (!mp3) return res.status(404).json({ error: mesaj });
+  res.set('Cache-Control', 'private, max-age=2592000');
+  res.type('audio/mpeg').send(mp3);
+};
+// orice text citit de Kooli: întrebarea, fiecare variantă de răspuns
+router.get('/copii/:id/voce.mp3', async (req, res) => {
+  const s = copilul(req);
+  // 503: serverul nu are vocea lui Kooli deloc (fără cheie): aplicația trece pe vocea dispozitivului
+  if (!process.env.ELEVENLABS_API_KEY) return res.status(503).json({ error: 'Vocea lui Kooli nu e disponibilă acum.' });
+  trimiteMp3(res, await require('../kooli').voceText(req.query.t, voceaCeruta(req, s), `copil:${s.id}`), 'Vocea lui Kooli nu e disponibilă acum.');
 });
 router.get('/copii/:id/kooli/:fel.mp3', async (req, res) => {
   const s = copilul(req);
-  const mp3 = await require('../kooli').vocePentru(req.params.fel, s.first_name);
-  if (!mp3) return res.status(404).json({ error: 'Salutul pe nume nu e disponibil.' });
-  res.set('Cache-Control', 'private, max-age=604800');
-  res.type('audio/mpeg').send(mp3);
+  trimiteMp3(res, await require('../kooli').vocePentru(req.params.fel, s.first_name, voceaCeruta(req, s), `copil:${s.id}`), 'Salutul pe nume nu e disponibil.');
 });
 
 // Atelierul de pictură de acasă: copilul salvează pictura și primește bănuți după cât de frumos a pictat
@@ -427,11 +438,15 @@ router.post('/copii/:id/desene', (req, res) => {
   const iesit = Math.max(0, Math.min(1, Number(req.body?.iesit) || 0));
   if (bani && mod === 'liber' && parte >= 0.9 && iesit < 0.2) bani += 2;
   if (bani && mod === 'intrebari') bani += 1;
+  // a pictat la fel ca modelul (culorile sugerate): încă un bănuț; și pictatul cu culorile lui primește bănuții obișnuiți
+  const caModelul = Math.max(0, Math.min(1, Number(req.body?.ca_modelul) || 0));
+  const model = Boolean(bani && mod !== 'intrebari' && parte >= 0.9 && caModelul >= 0.7 && iesit < 0.3);
+  if (model) bani += 1;
   bani = Math.max(0, Math.min(bani, B.max_zi - azi.bani));
   run('INSERT INTO atelier_bani (student_id, zi, bani, picturi) VALUES (?, ?, ?, 1) ON CONFLICT (student_id, zi) DO UPDATE SET bani = bani + excluded.bani, picturi = picturi + 1', s.id, zi, bani);
   if (bani) run('UPDATE students SET coins = coins + ? WHERE id = ?', bani, s.id);
   const nr = one('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ?', s.id).n;
-  res.status(201).json({ id, bani, plafon: azi.bani + bani >= B.max_zi, coins: one('SELECT coins FROM students WHERE id = ?', s.id).coins, total: nr });
+  res.status(201).json({ id, bani, model: model && bani > 0, plafon: azi.bani + bani >= B.max_zi, coins: one('SELECT coins FROM students WHERE id = ?', s.id).coins, total: nr });
 });
 router.delete('/copii/:id/desene/:did', (req, res) => {
   const s = copilul(req);

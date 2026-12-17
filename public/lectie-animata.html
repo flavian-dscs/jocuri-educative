@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <script src="/js/nativ.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lecții animate · sKOOLplay</title>
 <link rel="icon" href="/img/icon-192.png">
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; background: #1d2433; font-family: "Nunito", "Segoe UI", Arial, sans-serif; overflow: hidden; }
   button { font: inherit; cursor: pointer; }
-  #cadru { position: fixed; inset: 0; overflow: hidden; }
+  #cadru { position: fixed; inset: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); overflow: hidden; }
   /* scena are mereu 1600 × 900 și se micșorează cât e ecranul */
   .scena { position: absolute; left: 50%; top: 50%; margin: -450px 0 0 -800px; width: 1600px; height: 900px; transform-origin: center; overflow: hidden; border-radius: 18px; user-select: none; }
   .fundal { position: absolute; inset: 0; }

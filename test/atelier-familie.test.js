@@ -52,6 +52,18 @@ test('atelierul de pictură de acasă', async () => {
     assert.equal(r.body.plafon, true);
     assert.equal(r.body.coins, F.ATELIER.max_zi);
 
+    // la fel ca modelul (culorile sugerate, fără fundal pictat): încă un bănuț; cu culorile lui: bănuții obișnuiți
+    const id2 = (await p('POST', '/copii', { first_name: 'Ilie', grade: 1, gender: 'M' })).body.copil.id;
+    const salveaza2 = (o) => p('POST', `/copii/${id2}/desene`, { imagine: IMG, desen: 'e1f34e', titlu: 'Mărul', mod: 'cuminte', zone_total: 10, zone_pictate: 10, sec: 60, ...o });
+    r = await salveaza2({ ca_modelul: 0.85, iesit: 0.05 });
+    assert.deepEqual([r.body.bani, r.body.model], [4, true]);
+    r = await salveaza2({ ca_modelul: 0.3 });
+    assert.deepEqual([r.body.bani, r.body.model], [3, false]);
+    r = await salveaza2({ ca_modelul: 0.9, iesit: 0.6 }); // a pictat și fundalul
+    assert.deepEqual([r.body.bani, r.body.model], [3, false]);
+    r = await salveaza2({ ca_modelul: 1, mod: 'intrebari' }); // la întrebări se pictează singur, cu modelul
+    assert.deepEqual([r.body.bani, r.body.model], [4, false]);
+
     // galeria: picturile de acasă, cu imaginea; ștergerea
     const g = (await p('GET', `/copii/${id}/desene`)).body.desene;
     assert.ok(g.length >= 10);

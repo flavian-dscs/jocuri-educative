@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script src="/js/nativ.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1fa463">
 <title>sKOOLplay – pentru acasă</title>
 <link rel="manifest" href="/familie.webmanifest">
@@ -19,9 +19,9 @@
   input, select { user-select: text; -webkit-user-select: text; }
   .f-pagina { width: min(640px, 100%); margin: 0 auto; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
   /* întrebările lecției: bara rămâne sus, întrebarea stă la mijlocul spațiului rămas (aproape de degete) */
-  .f-pagina.lectie { min-height: 100vh; min-height: 100dvh; box-sizing: border-box; }
+  .f-pagina.lectie { min-height: 100vh; min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); box-sizing: border-box; }
   .f-pagina.lectie > .f-card { margin-block: auto; }
-  .f-pagina.centru { min-height: 100vh; min-height: 100dvh; justify-content: center; box-sizing: border-box; padding-top: max(14px, env(safe-area-inset-top)); padding-bottom: max(14px, env(safe-area-inset-bottom)); }
+  .f-pagina.centru { min-height: 100vh; min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); justify-content: center; box-sizing: border-box; }
   .f-card { background: #fff; border-radius: 20px; box-shadow: var(--umbra); padding: 18px; }
   .f-card h1 { font-size: clamp(1.5rem, 6vw, 2rem); text-align: center; }
   .f-card h2 { font-size: 1.2rem; margin-bottom: 8px; }
@@ -78,6 +78,36 @@
   .at-paleta { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; }
   .at-culoare { width: 38px; height: 38px; border-radius: 50%; border: 3px solid #fff; background: var(--c); box-shadow: 0 0 0 2px #e3e7ef; cursor: pointer; padding: 0; }
   .at-culoare.aleasa { box-shadow: 0 0 0 3px #1f2937; transform: scale(1.12); }
+  .at-salvez { background: var(--verde) !important; color: #fff !important; font-weight: 900; white-space: nowrap; }
+  /* ecran lat (tablă, televizor, tabletă culcată): planșa în stânga, culorile și „salvez” în dreapta, totul fără derulare */
+  @media (min-aspect-ratio: 5/4) and (min-width: 760px) {
+    .f-pagina.at-pictez { width: min(1200px, 100%); display: grid; grid-template-columns: auto minmax(300px, 440px); grid-template-rows: auto auto 1fr; column-gap: 16px; align-items: start; justify-content: center; }
+    .at-pictez > .f-bara { grid-column: 1 / -1; }
+    .at-pictez > .at-sevalet { grid-row: 2 / span 2; width: min(calc(100dvh - 120px), calc(100vw - 500px)); min-width: 320px; margin: 0; }
+    .at-pictez > .at-cutie, .at-pictez > .f-rand-btn { grid-column: 2; }
+    .at-pictez .at-cutie-sus { flex-direction: column; }
+  }
+  .at-cutie-sus { display: flex; gap: 10px; align-items: center; }
+  .at-cutie-sus .at-paleta { flex: 1; }
+  .at-model { flex: none; width: 76px; border: 0; padding: 4px; background: #fffbeb; border-radius: 14px; box-shadow: 0 0 0 2px #fde68a; display: grid; justify-items: center; gap: 2px; cursor: pointer; font: inherit; }
+  .at-model canvas { width: 66px; height: 66px; border-radius: 8px; display: block; }
+  .at-model small { font-size: .68rem; font-weight: 900; color: #92400e; }
+  .at-model-mare { position: fixed; inset: 0; z-index: 120; background: #0f172acc; display: grid; place-items: center; padding: 18px; cursor: pointer; }
+  .at-model-mare > div { background: #fff; border-radius: 22px; padding: 14px; display: grid; gap: 8px; justify-items: center; text-align: center; width: min(92vw, 70vh, 460px); }
+  .at-model-mare canvas { width: 100%; height: auto; aspect-ratio: 1; border-radius: 12px; }
+  .at-model-mare small { color: var(--muted); font-weight: 700; }
+  .at-eticheta { flex-basis: 100%; text-align: center; font-size: .72rem; font-weight: 900; color: #64748b; margin-bottom: -3px; }
+  .at-culoare.plus, .at-culoare.curcubeu { background: #fff; box-shadow: 0 0 0 2px #cbd5e1; font-size: 1.05rem; display: grid; place-items: center; color: #1f2937; font-weight: 900; }
+  .at-culoare.curcubeu { background: conic-gradient(#ff3b3b, #ffb020, #ffe14d, #3ccf4e, #2fb6ff, #5b5bff, #c04bff, #ff3b3b); }
+  .at-curcubeu-cutie { display: grid; gap: 8px; justify-items: center; background: #f8fafc; border-radius: 14px; padding: 10px; }
+  .at-curcubeu { width: min(100%, 420px); height: auto; aspect-ratio: 2; border-radius: 12px; touch-action: none; cursor: crosshair; box-shadow: 0 0 0 2px #e3e7ef; }
+  .at-curcubeu-cutie .at-rand { width: min(100%, 420px); }
+  .at-mostra { width: 46px; height: 46px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 2px #cbd5e1; }
+  .at-comparatie { display: flex; gap: 10px; justify-content: center; align-items: flex-end; flex-wrap: wrap; }
+  .at-comparatie figure { margin: 0; display: grid; justify-items: center; gap: 2px; }
+  .at-comparatie figcaption { font-size: .8rem; font-weight: 800; color: var(--muted); }
+  .at-comparatie .at-rezultat-img { width: min(62vw, 300px); margin: 0; }
+  .at-comparatie .mic canvas { width: min(30vw, 140px); height: auto; border-radius: 10px; border: 5px solid #fff; box-shadow: 0 2px 8px rgba(60,40,20,.2); }
   .at-rand { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
   .at-marimi, .at-unelte { display: flex; gap: 6px; align-items: center; }
   .at-marime { width: 42px; height: 42px; border-radius: 12px; border: 2px solid #e3e7ef; background: #fff; display: grid; place-items: center; cursor: pointer; padding: 0; }
@@ -218,11 +248,13 @@
   .lume-scena { position: relative; flex: 1; overflow: hidden; }
   .lume-canvas { display: block; width: 100%; height: 100%; touch-action: none; }
   .lume-bara { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); display: flex; gap: 6px; max-width: calc(100% - 20px); overflow-x: auto; padding: 6px; background: #1e293bcc; border-radius: 16px; scrollbar-width: none; }
-  .lume-slot { flex: none; width: 52px; height: 58px; display: grid; justify-items: center; align-content: center; gap: 2px; border: 3px solid transparent; background: #ffffff22; border-radius: 12px; color: #fff; font: inherit; cursor: pointer; }
+  .lume-slot { position: relative; flex: none; width: 66px; height: 74px; display: grid; justify-items: center; align-content: center; gap: 1px; border: 3px solid transparent; background: #ffffff22; border-radius: 12px; color: #fff; font: inherit; cursor: pointer; padding: 2px; }
   .lume-slot.ales { border-color: #fde047; background: #ffffff44; }
   .lume-slot .ic { font-size: 1.4rem; }
-  .lume-slot .cub { width: 26px; height: 26px; border-radius: 5px; box-shadow: inset -4px -4px 0 #0003, inset 3px 3px 0 #fff4; }
+  .lume-slot .cub { width: 38px; height: 38px; image-rendering: pixelated; filter: drop-shadow(0 2px 2px #0006); }
   .lume-slot small { font-size: .72rem; font-weight: 900; }
+  .lume-slot small.n { font-size: .62rem; line-height: 1.05; text-align: center; max-width: 100%; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .lume-slot .nr { position: absolute; top: 2px; right: 3px; min-width: 20px; padding: 1px 4px; border-radius: 99px; background: #1e293b; color: #fde047; font-size: .7rem; font-weight: 900; line-height: 1.3; }
   .lume-gol { color: #fff; font-weight: 800; padding: 8px; white-space: nowrap; }
   .lume-stare { position: absolute; right: 10px; top: 60px; font-size: .75rem; font-weight: 800; color: #1e293b; opacity: .7; }
   .lume-mesaj, .lume-ajutor { position: absolute; left: 50%; transform: translateX(-50%); max-width: min(92%, 420px); background: #1e293be6; color: #fff; padding: 10px 14px; border-radius: 14px; font-weight: 700; font-size: .9rem; text-align: center; opacity: 0; transition: opacity .3s; pointer-events: none; }
@@ -239,6 +271,12 @@
   .lume-panou { background: #fff; border-radius: 22px; padding: 18px; width: min(100%, 460px); max-height: 100%; overflow-y: auto; display: grid; gap: 10px; touch-action: pan-y; }
   .lume-panou h2 { margin: 0; }
   .lume-mina { display: grid; gap: 10px; }
+  .lume-panou.mina { width: min(100%, 620px); padding: 14px 16px; gap: 8px; }
+  .lume-panou.mina .f-intrebare { margin: 2px 0 6px; font-size: clamp(1.1rem, 3.6vmin, 1.6rem); }
+  .lume-panou.mina .f-varianta { padding: 10px; }
+  .lume-panou.mina .lume-rezultat { padding: 8px; gap: 6px; }
+  .lume-panou.mina .lume-rezultat .mare { font-size: 2rem; }
+  @media (max-height: 560px) { .lume-panou.mina .f-vizual { font-size: 1.6rem; margin: 0; } }
   .lume-ecran.traseu { background: #ffd9b3; }
   .traseu-ceas { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); background: #1e293bd9; color: #fff; font-weight: 900; padding: 8px 14px; border-radius: 14px; white-space: pre; font-variant-numeric: tabular-nums; }
   .traseu-nivel { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; }
@@ -287,7 +325,7 @@
   .f-profil { border: 0; background: #f4f6fb; border-radius: 20px; padding: 14px 8px; display: grid; justify-items: center; gap: 4px; font-weight: 900; font-size: 1.15rem; box-shadow: 0 4px 0 #dde3ee; }
   .f-profil small { font-weight: 700; color: var(--muted); font-size: .8rem; }
   .f-profil .parinte { font-size: 3.2rem; line-height: 1.2; }
-  .f-bara { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 18px; box-shadow: var(--umbra); padding: 8px 12px; position: sticky; top: 8px; z-index: 20; }
+  .f-bara { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 18px; box-shadow: var(--umbra); padding: 8px 12px; position: sticky; top: calc(8px + env(safe-area-inset-top)); z-index: 20; }
   .f-bara .nume { font-weight: 900; font-size: 1.1rem; line-height: 1.1; }
   .f-bara .nume small { display: block; color: var(--muted); font-size: .78rem; }
   .f-bara .dreapta { margin-left: auto; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; min-width: 0; }

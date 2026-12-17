@@ -1473,7 +1473,7 @@ function cronometruJoc(c, ramas, laFinal) {
 }
 
 // uneltele de care are nevoie Atelierul de pictură (modulul atelier-familie.js)
-const unelteAtelier = () => ({ h, pagina, paginaCentrata, card, api, acasa, eroare, drumul, gataPeAzi, cronometruJoc, galerieDesene, incarcaMotor, genereaza, kooli: Kooli.colt, citesteSingur: Kooli.citesteSingur });
+const unelteAtelier = () => ({ h, pagina, paginaCentrata, card, api, acasa, eroare, drumul, gataPeAzi, cronometruJoc, galerieDesene, incarcaMotor, genereaza, kooli: Kooli.colt, citesteSingur: Kooli.citesteSingur, spune: Kooli.spuneText });
 const atelier = (c) => atelierEcran(unelteAtelier(), c);
 
 function jocuriCard(c) {
@@ -1820,6 +1820,7 @@ async function lumeEcran(c, altId = null) {
     salveaza: (b) => api(`/copii/${c.id}/lume`, { blocuri: b }, 'PUT'),
     laInventar: (n) => !altId && faraCuburi(n),
     faraCuburi: (n) => !altId && faraCuburi(n),
+    laAlegere: (nume) => Kooli.spuneText(nume),
   });
   deseneazaModuri();
   if (!altId) {
@@ -1857,6 +1858,7 @@ async function lumeEcran(c, altId = null) {
       if (q.gata) {
         return panou.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⛏️'), h('h2', {}, 'Mina s-a închis pe azi'), h('p', { class: 'f-sub' }, `Ai dat azi ${q.mina.azi} răspunsuri bune din ${q.mina.max}. Revino mâine pentru cuburi noi!${d.mina.premium_max > d.mina.max ? ` Cu Premium poți săpa de ${d.mina.premium_max} de ori pe zi (până la ${d.mina.premium_max * d.mina.pe_raspuns} de cuburi). ⭐` : ''}`)), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: inchideStrat }, '🏗️ Construiește')));
       }
+      const pastila = h('span', { class: 'f-pill' }, `${d.mina.azi}/${d.mina.max} azi`);
       const variante = q.choices.map((t, k) => h('button', { class: 'f-varianta', onclick: async () => {
         variante.forEach((b) => (b.disabled = true));
         let r;
@@ -1872,17 +1874,22 @@ async function lumeEcran(c, altId = null) {
         lume.setInventar(r.inventar);
         deseneazaMina();
         const L2 = await import('./lume.js');
-        panou.firstChild.append(h('div', { class: `lume-rezultat ${r.corect ? 'bine' : 'rau'}` },
+        // rezultatul și „Mai sap” iau locul explicației de sus: totul se vede fără derulare
+        const rezultat = h('div', { class: `lume-rezultat ${r.corect ? 'bine' : 'rau'}` },
           r.primit ? h('div', { class: 'premiu' }, h('span', { class: 'mare' }, L2.ICON[r.primit.id] || '🏗️'), h('b', {}, `+${r.primit.n} ${r.primit.nume}`), r.serie >= 2 ? h('small', {}, `🔥 ${r.serie} la rând!`) : null)
             : h('b', {}, r.corect ? 'Corect! 👏' : 'Nu e corect. Încearcă următoarea! 💪'),
-          h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: urmatoarea }, '⛏️ Mai sap'), h('button', { class: 'f-btn alb', onclick: inchideStrat }, '🏗️ Construiește'))));
+          h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: urmatoarea }, '⛏️ Mai sap'), h('button', { class: 'f-btn alb', onclick: inchideStrat }, '🏗️ Construiește')));
+        intro.replaceWith(rezultat);
+        pastila.textContent = `${d.mina.azi}/${d.mina.max} azi`;
+        panou.scrollTop = 0;
       } }, t));
       panou.replaceChildren(h('div', { class: 'lume-mina' },
-        h('div', { class: 'lume-mina-sus' }, h('b', {}, '⛏️ Mina'), h('span', { class: 'f-pill' }, `${d.mina.azi}/${d.mina.max} azi`)),
+        h('div', { class: 'lume-mina-sus' }, h('b', {}, '⛏️ Mina'), pastila),
         intro,
         q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null,
         h('h2', { class: 'f-intrebare' }, q.prompt),
-        h('div', { class: 'f-variante' }, variante)));
+        // variantele scurte: două pe rând, ca să încapă întrebarea întreagă pe ecran
+        h('div', { class: `f-variante ${q.choices.length > 2 && q.choices.every((x) => String(x).length <= 28) ? 'doua' : ''}` }, variante)));
     }
     urmatoarea();
   }
@@ -2225,7 +2232,7 @@ function intrebari(titlu, lista, gata, iesire, c = null) {
       },
     });
     zona.replaceChildren(nod);
-    if (citimNoi) setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && J.citeste(ex), 350);
+    if (citimNoi) setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && J.citeste(ex, nod), 350);
   }
   urmatoarea();
 }

@@ -261,6 +261,14 @@ CREATE TABLE IF NOT EXISTS voce_nume (
   mp3         BLOB NOT NULL,
   created_at  TEXT NOT NULL DEFAULT (datetime('now'))
 );
+-- tot ce citește Kooli cu vocea lui (întrebările, variantele, salutul pe nume), generat o singură dată pe voce
+CREATE TABLE IF NOT EXISTS voce_text (
+  voce TEXT NOT NULL,
+  text TEXT NOT NULL,
+  mp3 BLOB NOT NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (voce, text)
+);
 -- bănuții din Atelierul de pictură de acasă, pe zi (cu plafon)
 CREATE TABLE IF NOT EXISTS atelier_bani (
   student_id  INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
@@ -684,6 +692,7 @@ function open(file = DB_FILE) {
   }
   // Jocurile favorite ale fiecărui profesor (listă JSON de id-uri), ca să le găsească repede pe tabla interactivă.
   if (!coloane('users').includes('jocuri_favorite')) db.exec("ALTER TABLE users ADD COLUMN jocuri_favorite TEXT NOT NULL DEFAULT '[]'");
+  if (!coloane('kooli_copil').includes('voce')) db.exec('ALTER TABLE kooli_copil ADD COLUMN voce TEXT');
   if (!coloane('students').includes('chat_oprit')) db.exec('ALTER TABLE students ADD COLUMN chat_oprit INTEGER NOT NULL DEFAULT 0');
   if (!coloane('prietenii').includes('chat_blocat')) db.exec('ALTER TABLE prietenii ADD COLUMN chat_blocat INTEGER NOT NULL DEFAULT 0');
   if (!coloane('students').includes('liga')) db.exec('ALTER TABLE students ADD COLUMN liga INTEGER NOT NULL DEFAULT 0');

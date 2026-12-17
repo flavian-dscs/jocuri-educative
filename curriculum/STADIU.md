@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**119 din 1308 lecții din programă au lecție animată publicată (9%).**
+**131 din 1308 lecții din programă au lecție animată publicată (10%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -11,7 +11,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| Comunicare în limba română | [28/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 40/142 |
+| Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 52/142 |
 | Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
 | Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 62/156 |
@@ -49,7 +49,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa pregătitoare · Comunicare în limba română
 
-28/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+40/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
 
 **Ne cunoaștem și vorbim împreună**
 
@@ -77,7 +77,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Propoziția și cuvintele: câte cuvinte am auzit? <sub>`0-romana-propozitia-cuvinte`</sub> → 🎬 `cp-propozitia`
 - [x] Locul cuvintelor în propoziție <sub>`0-romana-locul-cuvintelor`</sub> → 🎬 `cp-locul-cuvintelor`
 - [x] Formulăm propoziții după imagini <sub>`0-romana-formulam-propozitii`</sub> → 🎬 `cp-formulam-propozitii`
-- [ ] Cuvântul: fiecare cuvânt înseamnă ceva <sub>`0-romana-cuvantul`</sub>
+- [x] Cuvântul: fiecare cuvânt înseamnă ceva <sub>`0-romana-cuvantul`</sub> → 🎬 `cp-cuvantul`
 - [x] Silabele: batem din palme <sub>`0-romana-silabe`</sub> → 🎬 `cp-silabe`
 - [x] Cuvinte cu una, două sau trei silabe <sub>`0-romana-una-doua-trei-silabe`</sub> → 🎬 `cp-silabe-sortam`
 - [x] Cu ce sunet începe cuvântul? <sub>`0-romana-sunetul-initial`</sub> → 🎬 `cp-primul-sunet`
@@ -88,23 +88,23 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Cartea, literele de tipar și simbolurile**
 
-- [ ] Cartea: copertă, foaie, pagină, text, ilustrații <sub>`0-romana-cartea`</sub>
+- [x] Cartea: copertă, foaie, pagină, text, ilustrații <sub>`0-romana-cartea`</sub> → 🎬 `cp-cartea`
 - [x] Litere mari și mici de tipar: A a, E e, I i, O o, U u, Ă ă, Î î, Â â <sub>`0-romana-litere-tipar-vocale`</sub> → 🎬 `cp-litere-vocale`
 - [x] Litere de tipar (I): M, N, R, C, L, S, T, P, Ș, Ț <sub>`0-romana-litere-tipar-consoane-1`</sub> → 🎬 `cp-litere-consoane-1`
 - [x] Litere de tipar (II): D, V, Z, B, F, G, H, J, X, K, Q, W, Y <sub>`0-romana-litere-tipar-consoane-2`</sub> → 🎬 `cp-litere-consoane-2`
-- [ ] Citim cuvinte pe etichete și numele nostru <sub>`0-romana-etichete`</sub>
-- [ ] Simboluri din jurul nostru: metrou, intrare, ieșire, spital, trecere de pietoni <sub>`0-romana-simboluri`</sub>
+- [x] Citim cuvinte pe etichete și numele nostru <sub>`0-romana-etichete`</sub> → 🎬 `cp-etichete`
+- [x] Simboluri din jurul nostru: metrou, intrare, ieșire, spital, trecere de pietoni <sub>`0-romana-simboluri`</sub> → 🎬 `cp-simboluri`
 
 **Pregătirea pentru scriere**
 
-- [ ] Cum stăm la scris: sus, jos, stânga, dreapta pe foaie <sub>`0-romana-pozitia-la-scris`</sub>
-- [ ] Elemente grafice: linii, puncte, bastonașe <sub>`0-romana-linii-puncte-bastonase`</sub>
-- [ ] Elemente grafice: zale și bucle <sub>`0-romana-zale-bucle`</sub>
-- [ ] Elemente grafice: semiovale, ovale, nodulețe <sub>`0-romana-semiovale-ovale-nodulete`</sub>
-- [ ] Desenăm literele de tipar <sub>`0-romana-desenam-litere-tipar`</sub>
-- [ ] Scriem cu desene și simboluri <sub>`0-romana-scriem-cu-simboluri`</sub>
-- [ ] Felicitarea <sub>`0-romana-felicitarea`</sub>
-- [ ] Biletul <sub>`0-romana-biletul`</sub>
+- [x] Cum stăm la scris: sus, jos, stânga, dreapta pe foaie <sub>`0-romana-pozitia-la-scris`</sub> → 🎬 `cp-pozitia-scris`
+- [x] Elemente grafice: linii, puncte, bastonașe <sub>`0-romana-linii-puncte-bastonase`</sub> → 🎬 `cp-linii-puncte`
+- [x] Elemente grafice: zale și bucle <sub>`0-romana-zale-bucle`</sub> → 🎬 `cp-zale-bucle`
+- [x] Elemente grafice: semiovale, ovale, nodulețe <sub>`0-romana-semiovale-ovale-nodulete`</sub> → 🎬 `cp-ovale`
+- [x] Desenăm literele de tipar <sub>`0-romana-desenam-litere-tipar`</sub> → 🎬 `cp-desenam-litere`
+- [x] Scriem cu desene și simboluri <sub>`0-romana-scriem-cu-simboluri`</sub> → 🎬 `cp-scriem-simboluri`
+- [x] Felicitarea <sub>`0-romana-felicitarea`</sub> → 🎬 `cp-felicitarea`
+- [x] Biletul <sub>`0-romana-biletul`</sub> → 🎬 `cp-biletul`
 
 ### Clasa pregătitoare · Matematică și explorarea mediului
 

@@ -329,6 +329,24 @@
     const [r, gg, b] = hex(c);
     return `rgba(${r},${gg},${b},${a})`;
   };
+  // culoarea în spațiul Lab (cum o vede ochiul): pentru comparația cu modelul
+  function lab([r, gg, b]) {
+    const f = (v) => ((v /= 255) > 0.04045 ? ((v + 0.055) / 1.055) ** 2.4 : v / 12.92);
+    const [R, G, B] = [f(r), f(gg), f(b)];
+    const X = (R * 0.4124 + G * 0.3576 + B * 0.1805) / 0.95047, Y = R * 0.2126 + G * 0.7152 + B * 0.0722, Z = (R * 0.0193 + G * 0.1192 + B * 0.9505) / 1.08883;
+    const t = (v) => (v > 0.008856 ? Math.cbrt(v) : 7.787 * v + 16 / 116);
+    return [116 * t(Y) - 16, 500 * (t(X) - t(Y)), 200 * (t(Y) - t(Z))];
+  }
+  /** E „aceeași culoare” ca în model? Îngăduitor (acuarela se amestecă, se închide când pui de două ori). */
+  function laFel(pictat, model) {
+    const [L1, a1, b1] = lab(pictat), [L2, a2, b2] = lab(model);
+    const c1 = Math.hypot(a1, b1), c2 = Math.hypot(a2, b2);
+    if (c2 < 18) return c1 < 26 && Math.abs(L1 - L2) < 40; // gri, negru, maro foarte stins: tot o culoare stinsă
+    if (c1 < 12) return false; // modelul e colorat, pictura e gri
+    let dh = Math.abs(Math.atan2(b1, a1) - Math.atan2(b2, a2)) * 180 / Math.PI;
+    if (dh > 180) dh = 360 - dh;
+    return dh < 34 && Math.abs(L1 - L2) < 42;
+  }
   const panzaNoua = (w, h = w) => {
     const c = document.createElement('canvas');
     c.width = w;
@@ -732,6 +750,45 @@
       return { pictate, total: zone.length, parte: arieTot ? arieBuna / arieTot : 0, iesit: vopseaTot ? vopseaAfara / vopseaTot : 0 };
     }
 
+    /**
+     * Cât seamănă pictura cu modelul (culorile desenului): ce parte din suprafață are culoarea sugerată.
+     * Zonele albe din model (ochi, sclipiri) nu se socotesc: pe hârtie albă rămân oricum albe.
+     */
+    caModelul() {
+      const M = 80;
+      const v = panzaNoua(M);
+      const vx = v.getContext('2d', { willReadFrequently: true });
+      vx.drawImage(this.vopsea, 0, 0, M, M);
+      const vd = vx.getImageData(0, 0, M, M).data;
+      const m = panzaNoua(M);
+      const mx = m.getContext('2d', { willReadFrequently: true });
+      let arieTot = 0, arieLaFel = 0, zoneLaFel = 0, zone = 0;
+      for (const i of this.desen.dePictat || []) {
+        const model = hex(this.desen.piese[i].culoare);
+        if (lab(model)[0] > 90) continue;
+        this.fa_masca(i, m);
+        const md = mx.getImageData(0, 0, M, M).data;
+        let arie = 0, acoperit = 0, r = 0, gg = 0, b = 0, gr = 0;
+        for (let k = 3; k < md.length; k += 4) {
+          if (md[k] <= 128) continue;
+          arie++;
+          const al = vd[k];
+          if (al > 40) {
+            acoperit++;
+            r += vd[k - 3] * al;
+            gg += vd[k - 2] * al;
+            b += vd[k - 1] * al;
+            gr += al;
+          }
+        }
+        if (!arie) continue;
+        zone++;
+        arieTot += arie;
+        if (acoperit / arie >= 0.5 && laFel([r / gr, gg / gr, b / gr], model)) (arieLaFel += arie), zoneLaFel++;
+      }
+      return { parte: arieTot ? arieLaFel / arieTot : 0, zone, laFel: zoneLaFel };
+    }
+
     /** Desenul întreg, cu toate piesele pictate (fără animație). */
     completeaza() {
       this.desen.piese.forEach((_, i) => this.picteazaPiesa(i, { durata: 0 }));
@@ -763,5 +820,5 @@
     return c;
   }
 
-  g.Acuarela = { DESENE, CULORI, deSezon, inOrdine, Plansa, miniatura, hartie, granula, pregateste };
+  g.Acuarela = { DESENE, CULORI, deSezon, inOrdine, Plansa, miniatura, hartie, granula, pregateste, laFel };
 })(typeof window !== 'undefined' ? window : globalThis);
