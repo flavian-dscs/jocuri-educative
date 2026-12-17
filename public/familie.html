@@ -239,6 +239,12 @@
   .lume-panou { background: #fff; border-radius: 22px; padding: 18px; width: min(100%, 460px); max-height: 100%; overflow-y: auto; display: grid; gap: 10px; touch-action: pan-y; }
   .lume-panou h2 { margin: 0; }
   .lume-mina { display: grid; gap: 10px; }
+  .lume-panou.mina { width: min(100%, 620px); padding: 14px 16px; gap: 8px; }
+  .lume-panou.mina .f-intrebare { margin: 2px 0 6px; font-size: clamp(1.1rem, 3.6vmin, 1.6rem); }
+  .lume-panou.mina .f-varianta { padding: 10px; }
+  .lume-panou.mina .lume-rezultat { padding: 8px; gap: 6px; }
+  .lume-panou.mina .lume-rezultat .mare { font-size: 2rem; }
+  @media (max-height: 560px) { .lume-panou.mina .f-vizual { font-size: 1.6rem; margin: 0; } }
   .lume-ecran.traseu { background: #ffd9b3; }
   .traseu-ceas { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); background: #1e293bd9; color: #fff; font-weight: 900; padding: 8px 14px; border-radius: 14px; white-space: pre; font-variant-numeric: tabular-nums; }
   .traseu-nivel { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; }
