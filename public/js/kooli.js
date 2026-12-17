@@ -544,7 +544,7 @@ export async function spuneText(t) {
   const id = citire;
   const v = (window.Joc?.vorbit || faraEmoji)(t).trim();
   if (!v) return;
-  const f = copil && !faraServer ? await preiaSigur(`/api/familie/copii/${copil.id}/voce.mp3?r=2&v=${voceKooli()}&t=${encodeURIComponent(v)}`, () => id === citire) : null;
+  const f = copil && !faraServer ? await preiaSigur(`/api/familie/copii/${copil.id}/voce.mp3?r=3&v=${voceKooli()}&t=${encodeURIComponent(v)}`, () => id === citire) : null;
   if (id !== citire) return;
   if (f) await reda(f, v);
   else await vorbesteDispozitiv(v, 'ro-RO', id);
@@ -588,7 +588,7 @@ export const cititor = {
     }
     // limbile străine le spune vocea dispozitivului (pronunția corectă contează mai mult)
     const voce = voceKooli();
-    const url = (p) => (copil && !faraServer && p.lang === 'ro-RO' ? `/api/familie/copii/${copil.id}/voce.mp3?r=2&v=${voce}&t=${encodeURIComponent(p.t)}` : null);
+    const url = (p) => (copil && !faraServer && p.lang === 'ro-RO' ? `/api/familie/copii/${copil.id}/voce.mp3?r=3&v=${voce}&t=${encodeURIComponent(p.t)}` : null);
     const fisiere = parti.map((p) => (url(p) ? preiaSigur(url(p), () => id === citire) : Promise.resolve(null)));
     for (let i = 0; i < parti.length; i++) {
       if (id !== citire || nod?.classList.contains('raspuns-dat') || (nod && !nod.isConnected)) break;

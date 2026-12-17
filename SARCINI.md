@@ -71,8 +71,11 @@ Ce mai presupune:
   apoi amândoi joacă deodată. Duelul pe rând rămâne.
 - [x] **Personajele cu păr** (făcut): băiatul și fata aveau părul doar pe frunte și păreau chele.
 - [x] **Profesorul citește și variantele** în lecțiile animate, cu varianta citită luminată în galben.
-- [ ] **„Traseul meu”** (inspirat din jocurile de construit trasee): copilul își face traseul cu obstacole în editorul de cuburi
-  (lavă, trambulină, cub care dispare, punct de control cu întrebare), îl publică pentru prieteni / clasă, ei îl joacă.
+- [x] **„Traseul meu”** (făcut): copilul își face traseul din 11 piese (platforme, trepte, punte îngustă, trambulină,
+  platformă mobilă, cuburi care dispar, bară rotitoare, steag cu întrebare), cu nume ales din liste (nu scris liber).
+  Îl termină o dată ca să arate că se poate trece, apoi îl publică doar pentru prietenii aprobați. Prietenii îl joacă:
+  prima sosire dă 💰 2 bănuți (de 3 ori pe zi), autorul primește 💰 1 (până la 10 pe zi); prietenii dau 1–3 steluțe.
+  Dacă schimbă piesele, traseul redevine ciornă până îl termină din nou. Pentru clasă: mai târziu, cu B2G.
 - [ ] **„Orășelul sKOOLplay”**: o piață 3D cu porți spre jocuri (și spre clădirile meseriilor: spital, remiză, atelier,
   magazin, școală, aeroport, autogară); prietenii apar ca „umbre”. Apoi, mai târziu, joc împreună în direct.
   Siguranță: fără chat liber (doar replici gata făcute), doar prieteni aprobați de părinți.
@@ -97,3 +100,19 @@ Ce mai presupune:
 - [x] Semnele din matematică se spun în cuvinte: „5 + 3” → „cinci plus trei”, „8 − 2”, „2 × 4” → „doi ori patru”, „12 : 3”, „5 < 7” → „cinci este mai mic decât șapte”; un semn singur, ca variantă: „Semnul mai mic / mai mare / egal”. (Serverul ștergea semnele înainte de voce.) Orele („7:30”) și anii („101–102”) rămân neatinse.
 - [x] Variantele nu se mai sar pe tăcute în aplicația de pe telefon: serverul pune cererile către ElevenLabs la rând (câte 3 deodată, cu reîncercare la „prea multe”), iar telefonul mai cere o dată vocea unei variante care n-a venit. Plafonul de texte noi pe zi/copil: 1000.
 - [x] „Hai la joacă”: singur sau cu un prieten, mama, tata, frate, soră, bunici.
+- [x] „Hai la joacă” → „🤖 Cu Kooli”: copilul joacă direct cu Kooli (calculatorul), la aceleași 10 întrebări; cine răspunde corect primul ia punctul. Trei niveluri: 🐣 începător, 🦊 isteț, 🚀 campion (Kooli e tot mai rapid și greșește tot mai rar). Dacă greșește copilul, Kooli are o șansă; dacă greșește Kooli, e rândul copilului. Copiilor care nu citesc, Kooli le citește întâi întrebarea și abia apoi începe să se gândească.
+- [x] Tabla din lecțiile animate: scrisul cu creta folosea fontul de mână al dispozitivului, care pe unele televizoare (Hisense) nu are ș, ț, ă, î, â („1 zece i 3 unit i”). Acum folosește fontul Kalam, inclus în aplicație, cu toate diacriticele.
+- [x] Tabla din lecțiile animate: rândurile mari (galbene) erau tăiate pe jumătate, iar un rând prea lung ieșea din tablă („30 = 3 zeci + 0 unități”). Acum rândurile au înălțimea potrivită, un rând prea lung se micșorează cât să încapă, iar dacă rândurile ar ieși pe jos, urcă. Verificat: toate cele 166 de rânduri cu creta din lecții încap.
+- [x] Recapitularea din lecțiile animate („Ține minte”): profesorul citește cu voce tare și cartonașul de pe tablă, titlul și fiecare rând, iar rândul citit se luminează în galben (pentru cei care nu știu încă să citească). Numerele și semnele se rostesc în cuvinte, la genul potrivit („2 zeci” → „două zeci”, „1 leu” → „un leu”, „2 × 3 = 6” → „doi ori trei egal șase”). 512 voci noi, la toate cele 129 de cartonașe.
+- [x] „Ce literă lipsește?”: vocea citea cuvântul cu litera lipsă lipit („p_ine” → „pine”) sau inventa unul („sw_ng” → „switching”). Acum îl spune pe litere, iar la locul gol spune „liniuță”: „pe, liniuță, i, en, e”.
+- [x] „Se pregătește lecția…” → Kooli se gândește: rotițe care se învârt în norul de deasupra capului, glume și replici care se schimbă (cu numele copilului), o replică spusă cu voce; dacă îl atingi, sare și spune altceva; la final se aprinde becul 💡 „Am o idee!”. La fel la fișe.
+
+## Jocurile după lecție: un ecosistem (făcut)
+- [x] După o lecție animată, „🎮 Acum un joc!” alege singur „📘 Din lecția de azi”: toate jocurile folosesc exercițiile și întrebările lecției (130 de lecții, toate au destule). Lecția rămâne aleasă 3 ore sau până alege copilul alt domeniu.
+- [x] „Singur” → „🎯 Ce joc alegi?”: ⚡ Întrebări rapide, ⛏️ Mina din Lumea Cuburilor, 🏃 Traseul cu obstacole, 🛠️ Traseele prietenilor, 🏪 Magazinul meu (clientul curios întreabă întâi ceva din lecție: bacșiș + cuburi), 🥚 Animăluțele. Cu Kooli și cu familia merg tot cu lecția. Din fiecare joc, „←” te întoarce la alegere.
+- [x] Comoara lecției: fiecare răspuns bun la întrebările lecției, în orice joc, aduce 🧱 +2 cuburi pentru insula din Lumea Cuburilor (20 de răspunsuri pe zi; 60 cu Premium). Mina dă deja cuburi. La întrebările rapide, răsplata e cel mult câte întrebări s-au dat. În Lumea mea se vede „🧱 N din lecții”.
+- [x] Kooli în lecția animată, în colț: la o întrebare îl atingi și „dă lecția înapoi” (mai ascultă explicația de dinainte, cel mult 3 replici, apoi revine la aceeași întrebare); la prima întrebare îi spune copilului că îl poate întreba. La exercițiile de la final, Kooli spune un indiciu. Fără costuri noi: replicile profesorului sunt deja înregistrate.
+- [ ] De discutat: aceeași comoară și pentru alte lumi (bănuți pentru garderobă, hrană pentru animăluțe), ca să fie o singură „monedă” vizibilă peste tot.
+- [x] Steluța aurie din bara copilului (timp nelimitat azi: Premium sau, până la lansare, fără limită) nu făcea nimic la atingere. Acum apare o bulă care explică, iar Kooli o spune cu voce; la fel pentru ⏱️ minutele rămase.
+- [x] Fracțiile („7/10”) se spuneau greșit: bara se pierdea și vocea zicea „șapte zece”. Acum se spun „șapte supra zece”, ca în lecția despre fracții, peste tot: vocea lui Kooli, vocea dispozitivului și variantele din lecția animată (15 voci refăcute în „Fracțiile”, verificate prin transcriere).
+- [x] Unitățile de măsură se spuneau în engleză („53 meters”): acum „cincizeci și trei de metri”, „două mii de grame egal câte kilograme”, „șase metri pătrați”. Cifrele romane: „persoana I” → „persoana întâi” (nu „inițiativă”), „a II-a” → „a doua”, „clasa a IV-a” → „a patra”, „secolul XV” → „secolul al cincisprezecelea”; numerele de recunoscut („XXIV”) se spun pe litere, ca să nu dea răspunsul. Verificat pe toate cele 63.000 de texte de exerciții și pe întrebările lecțiilor animate.

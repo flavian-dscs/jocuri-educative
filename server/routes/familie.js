@@ -541,6 +541,8 @@ router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
     st = Pr.adaugaStele(s, n, 'animata', l.id);
     N.dupaAnimata(s, l, { correct: corecte, total, stele: n });
   }
+  // jocurile de după lecție („Hai la joacă”) folosesc întrebările ei
+  await require('../lectie-joc').alege(s, l.id).catch(() => {});
   res.json({ stele: n, stelute: st.adaugate, repetata, xp: r.xp, levelUp: !!r.levelUp, level: r.level, promisiune: st.promisiune, promisiune_atinsa: st.atinsaAcum, ramas: F.ramas(s.id) });
 });
 
@@ -629,8 +631,14 @@ router.get('/copii/:id/joc-acasa', (req, res) => {
   const s = copilul(req);
   const ramas = F.ramas(s.id);
   if (ramas === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
-  res.json({ ...D.deAcasa(s, String(req.query.domeniu || 'amestec'), Number(req.query.n) || 10), ramas });
+  res.json({ ...D.deAcasa(s, String(req.query.domeniu || 'auto'), Number(req.query.n) || 10), ramas });
 });
+// „Din lecția de azi”: lecția aleasă pentru jocuri și comoara ei (cuburi pentru insulă)
+const LJ = require('../lectie-joc');
+router.get('/copii/:id/lectie-joc', (req, res) => res.json(LJ.stare(copilul(req))));
+router.post('/copii/:id/lectie-joc', async (req, res) => res.json(await LJ.alege(copilul(req), req.body?.lectie)));
+router.delete('/copii/:id/lectie-joc', (req, res) => res.json(LJ.opreste(copilul(req))));
+router.post('/copii/:id/lectie-joc/rasplata', (req, res) => res.json(LJ.rasplataJocAcasa(copilul(req), req.body?.corecte)));
 // duelul LIVE: invitație → prietenul acceptă → amândoi joacă deodată (telefoanele întreabă starea o dată pe secundă)
 const DL = require('../duel-live');
 router.get('/copii/:id/duel-live', (req, res) => res.json(DL.pentruCopil(copilul(req))));
@@ -751,6 +759,19 @@ router.get('/copii/:id/traseu/:tura/intrebare', (req, res) => res.json(Tr.intreb
 router.post('/copii/:id/traseu/:tura/raspuns', (req, res) => res.json(Tr.raspunde(copilul(req), req.params.tura, req.body?.ales)));
 router.post('/copii/:id/traseu/:tura/gata', (req, res) => res.json(Tr.gata(copilul(req), req.params.tura)));
 
+// ---------- „Traseul meu”: traseele construite de copii, jucate de prietenii lor ----------
+const TC = require('../trasee-copii');
+router.get('/copii/:id/trasee-mele', (req, res) => res.json(TC.pentruCopil(copilul(req))));
+router.post('/copii/:id/trasee-mele', (req, res) => res.status(201).json(TC.salveaza(copilul(req), null, req.body)));
+router.put('/copii/:id/trasee-mele/:tid', (req, res) => res.json(TC.salveaza(copilul(req), req.params.tid, req.body)));
+router.delete('/copii/:id/trasee-mele/:tid', (req, res) => res.json(TC.sterge(copilul(req), req.params.tid)));
+router.post('/copii/:id/trasee-mele/:tid/publica', (req, res) => res.json(TC.publica(copilul(req), req.params.tid, req.body?.publicat !== false)));
+router.post('/copii/:id/trasee-mele/:tid/stele', (req, res) => res.json(TC.stele(copilul(req), req.params.tid, req.body?.stele)));
+router.post('/copii/:id/trasee-mele/:tid/start', (req, res) => res.status(201).json(TC.start(copilul(req), req.params.tid)));
+router.get('/copii/:id/trasee-mele/tura/:tura/intrebare', (req, res) => res.json(TC.intrebare(copilul(req), req.params.tura)));
+router.post('/copii/:id/trasee-mele/tura/:tura/raspuns', (req, res) => res.json(TC.raspunde(copilul(req), req.params.tura, req.body?.ales)));
+router.post('/copii/:id/trasee-mele/tura/:tura/gata', (req, res) => res.json(TC.gata(copilul(req), req.params.tura)));
+
 // ---------- De-a meseriile (20 de meserii × 10 niveluri): ture de 5–10 sarcini, uniforma la prima tură perfectă ----------
 const Me = require('../meserii');
 router.get('/copii/:id/meserii', (req, res) => {
@@ -789,6 +810,7 @@ router.post('/copii/:id/magazin/client', (req, res) => {
   if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
   res.json(Mg.client(s));
 });
+router.post('/copii/:id/magazin/lectie', (req, res) => res.json(Mg.raspundeLectie(copilul(req), req.body?.ales)));
 router.post('/copii/:id/magazin/total', (req, res) => res.json(Mg.raspundeTotal(copilul(req), req.body?.total)));
 router.post('/copii/:id/magazin/raspuns', (req, res) => res.json(Mg.raspunde(copilul(req), req.body || {})));
 router.post('/copii/:id/magazin/cumpara', (req, res) => res.json(Mg.cumpara(copilul(req), req.body?.tip, req.body?.id)));

@@ -97,8 +97,28 @@ function client(s, r = Math.random) {
   for (const v of cand) if (v > 0 && variante.size < 4) variante.add(v);
   const optiuni = [...variante].sort(() => r() - 0.5);
   const [emoji, nume] = CLIENTI[Math.floor(r() * CLIENTI.length)];
-  asteapta.set(s.id, { total, plata, rest: plata - total });
-  return { client: { emoji, nume }, comanda, plata, optiuni };
+  // după o lecție, clientul curios întreabă ceva din lecție (bacșiș și cuburi pentru insulă, dacă răspunzi bine)
+  const lq = require('./lectie-joc').urmatoarea(s, 'magazin');
+  asteapta.set(s.id, { total, plata, rest: plata - total, lq });
+  const intrebare = lq ? { prompt: lq.prompt, rostit: lq.rostit || undefined, choices: lq.choices, sunet: lq.sunet || undefined, lectie: require('./lectie-joc').focus(s) } : undefined;
+  return { client: { emoji, nume }, comanda, plata, optiuni, intrebare };
+}
+
+/** Răspunsul la întrebarea din lecție a clientului: bacșiș (lei de joc) și cuburi pentru insulă. */
+const BACSIS_LECTIE = 3;
+function raspundeLectie(s, ales) {
+  const p = asteapta.get(s.id);
+  if (!p?.lq) throw new HttpError(409, 'Clientul nu are nicio întrebare.');
+  const q = p.lq;
+  p.lq = null;
+  const corect = Number(ales) === q.corect;
+  let comoara;
+  if (corect) {
+    stare(s);
+    run('UPDATE magazin SET lei = lei + ? WHERE student_id = ?', BACSIS_LECTIE, s.id);
+    comoara = require('./lectie-joc').rasplata(s, 1);
+  }
+  return { corect, corectIndex: q.corect, bacsis: corect ? BACSIS_LECTIE : 0, lei: stare(s).lei, comoara };
 }
 
 /** Pasul 1: cât costă tot. Copilul află imediat dacă a calculat bine (și totalul corect). */
@@ -170,4 +190,4 @@ function schimbaTema(s, id) {
   return { ok: true };
 }
 
-module.exports = { TEME, DECOR, PRETURI, BANCNOTE, CLIENTI_ZI, BANUTI, lei, pentruCopil, client, raspundeTotal, raspunde, cumpara, schimbaTema, _asteapta: asteapta };
+module.exports = { TEME, DECOR, PRETURI, BANCNOTE, CLIENTI_ZI, BANUTI, lei, pentruCopil, client, raspundeTotal, raspunde, cumpara, schimbaTema, raspundeLectie, _asteapta: asteapta };

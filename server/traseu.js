@@ -74,13 +74,17 @@ const asteapta = new Map(); // tura -> întrebarea
 const coada = new Map();
 function intrebare(s, id) {
   const t = tura(s, id);
-  let q = coada.get(s.id) || [];
-  if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 8, (Date.now() ^ (s.id * 104729)) >>> 0);
-  const x = q.shift();
-  coada.set(s.id, q);
+  const LJ = require('./lectie-joc');
+  let x = LJ.urmatoarea(s, 'traseu'); // după o lecție: întrebările lecției
+  if (!x) {
+    let q = coada.get(s.id) || [];
+    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 8, (Date.now() ^ (s.id * 104729)) >>> 0);
+    x = q.shift();
+    coada.set(s.id, q);
+  }
   if (!x) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă din nou.');
   asteapta.set(t.id, x);
-  return { prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, materie: x.materie, punct: t.puncte + 1 };
+  return { prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, materie: x.materie, sunet: x.sunet || undefined, lectie: x.lectie ? LJ.focus(s) : undefined, punct: t.puncte + 1 };
 }
 function raspunde(s, id, ales) {
   const t = tura(s, id);
@@ -89,7 +93,9 @@ function raspunde(s, id, ales) {
   asteapta.delete(t.id);
   const corect = Number(ales) === q.corect;
   if (corect) run('UPDATE traseu_ture SET puncte = puncte + 1 WHERE id = ?', t.id);
-  return { corect, corectIndex: q.corect, puncte: t.puncte + (corect ? 1 : 0) };
+  // întrebările lecției: cuburi pentru insulă
+  const comoara = corect && q.lectie ? require('./lectie-joc').rasplata(s, 1) : undefined;
+  return { corect, corectIndex: q.corect, puncte: t.puncte + (corect ? 1 : 0), comoara };
 }
 function gata(s, id) {
   const t = tura(s, id);

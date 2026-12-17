@@ -639,6 +639,47 @@ CREATE TABLE IF NOT EXISTS traseu_ture (
 );
 CREATE INDEX IF NOT EXISTS idx_traseu ON traseu_ture(saptamana, nivel, timp_ms);
 
+-- „Traseul meu”: traseele construite de copii (piesele, în ordine) și jocul prietenilor pe ele
+CREATE TABLE IF NOT EXISTS trasee_copii (
+  id         INTEGER PRIMARY KEY,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  nume_a     INTEGER NOT NULL DEFAULT 0,
+  nume_b     INTEGER NOT NULL DEFAULT 0,
+  piese      TEXT NOT NULL,
+  versiune   INTEGER NOT NULL DEFAULT 1,
+  verificat  INTEGER NOT NULL DEFAULT 0,
+  publicat   INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_trasee_copii ON trasee_copii(student_id, publicat);
+CREATE TABLE IF NOT EXISTS trasee_copii_ture (
+  id         INTEGER PRIMARY KEY,
+  traseu_id  INTEGER NOT NULL REFERENCES trasee_copii(id) ON DELETE CASCADE,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  versiune   INTEGER NOT NULL,
+  start_at   INTEGER NOT NULL,
+  puncte     INTEGER NOT NULL DEFAULT 0,
+  timp_ms    INTEGER,
+  zi         TEXT,
+  bani       INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS idx_trasee_copii_ture ON trasee_copii_ture(traseu_id, timp_ms);
+CREATE TABLE IF NOT EXISTS lectie_joc (
+  student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  lectie     TEXT,
+  pana       INTEGER NOT NULL DEFAULT 0,
+  zi         TEXT,
+  corecte_zi INTEGER NOT NULL DEFAULT 0,
+  cuburi_tot INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS trasee_copii_stele (
+  traseu_id  INTEGER NOT NULL REFERENCES trasee_copii(id) ON DELETE CASCADE,
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  stele      INTEGER NOT NULL,
+  PRIMARY KEY (traseu_id, student_id)
+);
+
 CREATE TABLE IF NOT EXISTS animale (
   id         INTEGER PRIMARY KEY,
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
