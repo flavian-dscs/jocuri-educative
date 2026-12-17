@@ -63,6 +63,27 @@
   .f-joaca-opt.familie { background: linear-gradient(135deg, #10b981, #0e9f6e); }
   .f-joaca-opt.frate { background: linear-gradient(135deg, #ec4899, #8b5cf6); }
   .f-joaca-opt:active { transform: translateY(3px); box-shadow: 0 2px 0 #0002; }
+  .f-joaca-opt.kooli, .f-joaca-opt.kooli-usor { background: linear-gradient(135deg, #1f5fd1, #0ea5e9); }
+  .f-joaca-opt.kooli-mediu { background: linear-gradient(135deg, #f59e0b, #ea580c); }
+  .f-joaca-opt.kooli-greu { background: linear-gradient(135deg, #7c3aed, #db2777); }
+  .f-joaca-opt.recomandat { box-shadow: 0 5px 0 #0002, 0 0 0 4px #ffd84d; }
+  .f-joaca-opt .ic-kooli { width: 64px; height: 64px; object-fit: contain; }
+  .f-kooli-batut { background: #fff3; border-radius: 999px; padding: 2px 10px; }
+  .f-kooli-intro { display: flex; gap: 12px; align-items: center; }
+  .f-kooli-intro img { width: 84px; height: 84px; object-fit: contain; flex: none; }
+  .f-kooli-intro p { margin: 0; font-weight: 700; font-size: 1.05rem; }
+  .f-joaca-kooli { width: 36px; height: 36px; object-fit: contain; }
+  .f-joaca-tabela .jucator.punct { animation: f-punct .6s ease-out; border-color: #22c55e; }
+  @keyframes f-punct { 40% { transform: scale(1.15); } }
+  .f-kooli-gand { display: flex; align-items: center; gap: 10px; background: #eef4ff; border: 2px solid #c7d7fb; border-radius: 18px; padding: 6px 12px 6px 6px; margin-bottom: 10px; font-weight: 700; min-height: 54px; }
+  .f-kooli-gand img { width: 44px; height: 44px; object-fit: contain; flex: none; animation: kooli-leagan 2.4s ease-in-out infinite; }
+  .f-kooli-gand.castiga { background: #fff4d6; border-color: #fcd34d; }
+  .f-kooli-gand.pierde { background: #e8f7ef; border-color: #86efac; }
+  .f-kooli-gand.gresit { background: #fdeaea; border-color: #fca5a5; }
+  .f-kooli-gand .puncte { font-style: normal; display: inline-block; width: 1.4em; overflow: hidden; vertical-align: bottom; animation: f-puncte 1.2s steps(4) infinite; white-space: nowrap; }
+  @keyframes f-puncte { from { width: 0; } to { width: 1.4em; } }
+  .f-varianta.kooli-ales { position: relative; }
+  .f-varianta.kooli-ales::after { content: '🤖'; position: absolute; top: -10px; right: -6px; font-size: 1.3rem; }
   .f-joaca.parteneri { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
   .f-joaca-alt { display: flex; gap: 8px; margin-top: 14px; }
   .f-joaca-alt input { flex: 1; min-width: 0; border: 2px solid #e2e8f0; border-radius: 14px; padding: 10px 12px; font: inherit; }
