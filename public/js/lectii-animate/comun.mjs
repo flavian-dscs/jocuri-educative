@@ -108,6 +108,90 @@ export function variantaRostita(v) {
   return /[.!?]$/.test(t) ? t : `${t}.`;
 }
 
+// Cartonașul de recapitulare („Ține minte”) îl citește și profesorul, rând cu rând, pentru cei care nu citesc încă.
+// Cum se spune un rând: semnele în cuvinte, numerele în cuvinte, la genul potrivit („2 zeci” → „două zeci”).
+// Unde regula generală nu se potrivește, rostirea e scrisă de mână în ROSTIRI_CARD.
+const FEMININ = /^(zece|zeci|unități|unitate|fețe|față|laturi|latură|colțuri|luni|lună|planete|piese|pătrate|părți|parte|cifre|cifră|litere|literă|sute|sută|bătăi|bătaie|ore|oră|mere|bile|grupuri|zile|zi|silabe|silabă|bancnote|monede|monedă)\b/i;
+const MASCULIN = /^(lei|leu|pioni|pion|ani|an|metri|centimetri)\b/i;
+const ROSTIRI_CARD = {
+  '1/2 = doime, 1/3 = treime, 1/4 = pătrime (sfert).': 'O doime, o treime, o pătrime, adică un sfert.',
+  'Pătrat: P = 4 × latura.': 'La pătrat, perimetrul este de patru ori latura.',
+  'Perimetrul = suma tuturor laturilor.': 'Perimetrul este suma tuturor laturilor.',
+  'Nu uita unitatea de măsură: cm, m.': 'Nu uita unitatea de măsură: centimetri, metri.',
+  'Punctul ( . ): la sfârșit, când spunem ceva.': 'Punctul: la sfârșit, când spunem ceva.',
+  'Semnul întrebării ( ? ): la sfârșit, când întrebăm.': 'Semnul întrebării: la sfârșit, când întrebăm.',
+  'Linia de dialog ( — ): la început, când vorbește cineva.': 'Linia de dialog: la început, când vorbește cineva.',
+  '? + 4 = 10: scădem, 10 − 4 = 6.': 'Ce număr plus patru egal zece? Scădem: zece minus patru egal șase.',
+  '? − 5 = 12: adunăm, 12 + 5 = 17.': 'Ce număr minus cinci egal doisprezece? Adunăm: doisprezece plus cinci egal șaptesprezece.',
+  '40 − ? = 30: scădem, 40 − 30 = 10. Apoi verificăm!': 'Patruzeci minus ce număr egal treizeci? Scădem: patruzeci minus treizeci egal zece. Apoi verificăm!',
+  '6 : 2 = 3 (fiecare primește 3).': 'Șase împărțit la doi egal trei: fiecare primește trei.',
+  'sa = a lui, a ei. s-a = ceva s-a întâmplat.': '„Sa”, scris legat, înseamnă: a lui, a ei. „S-a”, cu cratimă: ceva s-a întâmplat.',
+  'sau = ori. s-au = s-a întâmplat cu mai mulți.': '„Sau”, scris legat, înseamnă: ori. „S-au”, cu cratimă: s-a întâmplat cu mai mulți.',
+  'Încearcă să înlocuiești: s-a ↔ s-au.': 'Încearcă să înlocuiești: s-a cu s-au.',
+  'vesel = bucuros, repede = iute.': 'Vesel înseamnă bucuros. Repede înseamnă iute.',
+  'Adunăm: numărăm mai departe →': 'Adunăm: numărăm mai departe.',
+  'Scădem: numărăm înapoi ←': 'Scădem: numărăm înapoi.',
+  '12 + 3 = 15 · 18 − 4 = 14': 'Doisprezece plus trei egal cincisprezece. Optsprezece minus patru egal paisprezece.',
+  'Semnul + înseamnă „și încă”.': 'Semnul plus înseamnă: și încă.',
+  'În ordine: 0 1 2 3 4 5 6 7 8 9 10': 'În ordine: zero, unu, doi, trei, patru, cinci, șase, șapte, opt, nouă, zece.',
+  'Rare: X x, K k, Q q, W w, Y y': 'Literele rare: X, K, Q, W, Y.',
+  'L, T, H, E: linii drepte': 'L, T, H, E: linii drepte.',
+  'A, V, M, N: și linii oblice': 'A, V, M, N: și linii oblice.',
+  'O, C: linii rotunde': 'O, C: linii rotunde.',
+  '12 luni: ianuarie … decembrie': 'Douăsprezece luni: de la ianuarie până la decembrie.',
+  '6 decembrie – Moș Nicolae; 25 decembrie – Crăciunul': 'Șase decembrie: Moș Nicolae. Douăzeci și cinci decembrie: Crăciunul.',
+  'Colinde și Steaua; 31 decembrie – Plugușorul': 'Colinde și Steaua. Treizeci și unu decembrie: Plugușorul.',
+  '1 ianuarie – Sorcova': 'Întâi ianuarie: Sorcova.',
+  '8 + 5 → 8 + 2 + 3 = 13': 'Opt plus cinci: întâi opt plus doi fac zece, apoi încă trei fac treisprezece.',
+  '13 - 5 → 13 - 3 - 2 = 8': 'Treisprezece minus cinci: întâi minus trei fac zece, apoi minus încă doi fac opt.',
+  '20 și 4 fac 24.': 'Douăzeci, și încă patru, fac douăzeci și patru.',
+  'O zece și unități: 10 și 3 fac 13': 'O zece și unități: zece, și încă trei, fac treisprezece.',
+  'Trei zeci fac 30. 30 și 1 fac 31.': 'Trei zeci fac treizeci. Treizeci, și încă unu, fac treizeci și unu.',
+  'Punem împreună: 3 și 4 fac 7': 'Punem împreună: trei și patru fac șapte.',
+  '⭐ Urgențe – 112': 'Urgențe: unu-unu-doi.',
+  'Sun la 112 doar la urgențe adevărate': 'Sun la unu-unu-doi doar la urgențe adevărate.',
+  'a: avion · o: ou · u: urs · e: elefant': 'a, ca în avion. o, ca în ou. u, ca în urs. e, ca în elefant.',
+  'pom: m · cal: l · urs: s · lup: p': 'Pom se termină cu m. Cal, cu l. Urs, cu s. Lup, cu p.',
+  'Două bătăi: ca-să, lu-nă, ra-ță': 'Două bătăi: ca-să, lu-nă, ra-ță.',
+  'Trei bătăi: pi-si-că, ba-na-nă': 'Trei bătăi: pi-si-că, ba-na-nă.',
+  'O consoană între vocale trece mai departe: ca-să.': 'O consoană între vocale trece mai departe: ca-să.',
+  'Două consoane se despart: car-te. Punem cratimă.': 'Două consoane se despart: car-te. Punem cratimă.',
+  'Roșu și rotund: 🔴': 'Roșu și rotund: un cerc roșu.',
+  'Cubul: zarul 🎲': 'Cubul: ca zarul.',
+  'Cuboidul: cutia 📦': 'Cuboidul: ca o cutie.',
+  'Sfera: mingea ⚽': 'Sfera: ca mingea.',
+  '3. De la cine: Cu drag, Ana · 4. Un desen': 'Trei: de la cine. Cu drag, Ana. Patru: un desen.',
+};
+const faraEmojiRand = (t) => t.replace(FARA_EMOJI, ' ').replace(/\s+/g, ' ').trim();
+const numarRostit = (n, urm) => {
+  const fem = FEMININ.test(urm);
+  if (n === 1 && (fem || MASCULIN.test(urm))) return fem ? 'o' : 'un';
+  return inCuvinte(n, fem && !MASCULIN.test(urm));
+};
+export function randRostit(r) {
+  const brut = String(r).trim();
+  if (ROSTIRI_CARD[brut]) return ROSTIRI_CARD[brut];
+  let t = faraEmojiRand(brut);
+  t = t
+    .replace(/(\d)\s*[×·]\s*(?=\d)/g, '$1 ori ')
+    .replace(/(\d)\s+:\s+(?=\d)/g, '$1 împărțit la ')
+    .replace(/(\d)\s*[−-]\s*(?=\d)/g, '$1 minus ')
+    .replace(/\s*[→]\s*/g, ', ')
+    .replace(/\s*[←]\s*/g, ' ')
+    .replace(/\s*·\s*/g, '. ')
+    .replace(/\s+–\s+/g, ': ')
+    .replace(/\.?\s+\/\s+/g, '. ')
+    .replace(/(\d+)–(\d+)/g, '$1 – $2');
+  t = pronunta(t).replace(/(\d+) – (\d+)/g, (_, a, b) => `de la ${a} la ${b}`);
+  t = t.replace(/\d+/g, (x, poz, tot) => numarRostit(Number(x), tot.slice(poz + x.length).trim()));
+  t = t.replace(/\s+([,.:;!?])/g, '$1').replace(/([?!]),/g, '$1').replace(/\s+/g, ' ').trim().replace(/[,;:]+$/, '');
+  if (!/[\p{L}\p{N}]/u.test(t)) return '';
+  t = t[0].toUpperCase() + t.slice(1);
+  return /[.!?…]$/.test(t) ? t : `${t}.`;
+}
+/** Ce citește profesorul de pe cartonaș: titlul (fără ⭐) și rândurile. */
+export const cardRostit = (card) => [card.titlu, ...card.randuri].map(randRostit).filter(Boolean);
+
 // Toate replicile care se aud, o singură dată fiecare: { cine, text }.
 // cine: B = profesorul (mascota), CM = copilul (băiat), CF = copilul (fată).
 export function replici(M) {
@@ -121,6 +205,7 @@ export function replici(M) {
       adauga('B', pas.q.rau);
     } else if (pas.c === 'C') for (const g of ['M', 'F']) adauga('C' + g, rostire(pas.t, g));
     else for (const g of ['M', 'F', 'P']) adauga('B', rostire(pas.t, g)); // P: profesorul vorbește clasei
+    if (pas.s?.card) for (const r of cardRostit(pas.s.card)) adauga('B', r);
   }
   for (const e of M.exercitii?.() || []) {
     adauga('B', e.rostit || e.q);

@@ -9,7 +9,7 @@
 import { avatarSVG } from './avatar.js';
 import { voci, voceBuna } from './voce.js';
 import { sunet, confetti } from './sunete.js';
-import { rostire, pronunta, textAfisat, variantaRostita } from './lectii-animate/comun.mjs';
+import { rostire, pronunta, textAfisat, variantaRostita, randRostit } from './lectii-animate/comun.mjs';
 import { LISTA } from './lectii-animate/index.mjs';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
 import { numeMaterie } from './materii-nume.js';
@@ -420,6 +420,22 @@ export async function porneste() {
     PERS[cine].classList.remove('vorbeste');
     if (tok === rulare) await somn(450);
   }
+  // Cartonașul „Ține minte”: profesorul îl citește rând cu rând, iar rândul citit se luminează
+  // (pentru cei mici, care nu știu încă să citească).
+  async function citesteCartonas(card, tok) {
+    const randuri = [regula.querySelector('h3'), ...regula.querySelectorAll('p')];
+    const texte = [card.titlu, ...card.randuri].map(randRostit);
+    PERS.B.classList.add('arata');
+    for (let j = 0; j < texte.length && tok === rulare; j++) {
+      if (!texte[j] || !randuri[j]) continue;
+      randuri[j].classList.add('citeste');
+      await spune(texte[j], 'B', () => PERS.B.classList.add('vorbeste'));
+      PERS.B.classList.remove('vorbeste');
+      randuri[j].classList.remove('citeste');
+      if (tok === rulare) await somn(250);
+    }
+    randuri.forEach((r) => r?.classList.remove('citeste'));
+  }
   async function intreaba(pas, tok) {
     const { text: tq, corect, bine, rau } = pas.q;
     // la lecțiile generale, răspunsul corect nu stă mereu primul; la numere păstrăm ordinea crescătoare
@@ -470,6 +486,7 @@ export async function porneste() {
     arataCapitolul();
     if (pas.q) return intreaba(pas, tok);
     await vorbeste(pas.c, pas.t, pas.poza, tok);
+    if (generala && pas.s?.card && tok === rulare) await citesteCartonas(pas.s.card, tok);
     if (pas.sunet && tok === rulare) {
       PERS[pas.c].classList.add('asculta');
       await canta(pas.sunet);
