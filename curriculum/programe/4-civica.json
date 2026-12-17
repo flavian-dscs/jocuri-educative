@@ -1,0 +1,221 @@
+{
+  "clasa": 4,
+  "materie": "civica",
+  "disciplina": "Educație civică",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "EDUCATIE CIVICA III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Apartenența locală",
+      "domeniu": "Persoana – locuri de apartenență",
+      "lectii": [
+        {
+          "id": "4-civica-localitatea-domiciliul",
+          "titlu": "Localitatea și domiciliul meu",
+          "programa": "Apartenența locală: Localitatea și domiciliul",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-civica-traditii-locale",
+          "titlu": "Tradiții locale",
+          "programa": "Apartenența locală: Tradiții locale",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Apartenența națională",
+      "domeniu": "Persoana – locuri de apartenență",
+      "lectii": [
+        {
+          "id": "4-civica-tara-natala",
+          "titlu": "Țara natală (și țara în care locuim)",
+          "programa": "Apartenența națională: Țara natală și, după caz, țara în care locuim",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-civica-insemnele-tarii",
+          "titlu": "Însemnele țării: drapelul, imnul, stema, ziua națională",
+          "programa": "Însemnele țării: drapelul, imnul, stema, ziua națională",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-civica-dragostea-de-tara",
+          "titlu": "Dragostea față de țară",
+          "programa": "Apartenența națională: Dragostea față de țară",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Apartenența europeană",
+      "domeniu": "Persoana – locuri de apartenență",
+      "lectii": [
+        {
+          "id": "4-civica-romania-in-ue",
+          "titlu": "România, membră a Uniunii Europene",
+          "programa": "Apartenența europeană: România, membră a Uniunii Europene",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-civica-insemnele-ue",
+          "titlu": "Însemnele Uniunii Europene: drapelul, imnul european, Ziua Europei",
+          "programa": "Însemnele Uniunii Europene: drapelul european, imnul european, Ziua Europei",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Valori morale",
+      "domeniu": "Raporturile noastre cu ceilalți oameni. Valori, norme și comportamente moral-civice",
+      "lectii": [
+        {
+          "id": "4-civica-bine-rau",
+          "titlu": "Binele și răul",
+          "programa": "Valori morale: bine/rău",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-civica-altruism-egoism",
+          "titlu": "Altruismul și egoismul",
+          "programa": "Valori morale: altruism/egoism",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-civica-cinste",
+          "titlu": "Cinstea și necinstea",
+          "programa": "Valori morale: cinste/necinste",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-civica-respect",
+          "titlu": "Respectul și lipsa de respect",
+          "programa": "Valori morale: respect/lipsă de respect",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-civica-responsabilitate",
+          "titlu": "Responsabilitatea",
+          "programa": "Valori morale: responsabilitate/lipsă de responsabilitate",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-civica-solidaritate",
+          "titlu": "Solidaritatea",
+          "programa": "Valori morale: solidaritate/lipsă de solidaritate",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Norme morale",
+      "domeniu": "Raporturile noastre cu ceilalți oameni. Valori, norme și comportamente moral-civice",
+      "lectii": [
+        {
+          "id": "4-civica-norme-morale",
+          "titlu": "Normele morale: exemple și rolul lor",
+          "programa": "Norme morale: exemplificări ale normelor morale; rolul normelor morale",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Comportamente moral-civice",
+      "domeniu": "Raporturile noastre cu ceilalți oameni. Valori, norme și comportamente moral-civice",
+      "lectii": [
+        {
+          "id": "4-civica-comportament-familie-scoala",
+          "titlu": "Cum ne comportăm în familie și la școală",
+          "programa": "Viața morală cotidiană: comportamentul în familie; comportamentul în școală",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "4-civica-comportament-prieteni-locuri-publice",
+          "titlu": "Cum ne comportăm cu prietenii și în locuri publice",
+          "programa": "Viața morală cotidiană: comportamentul în grupul de prieteni; comportamentul în locuri publice",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "4-civica-comportamente-prosociale",
+          "titlu": "Comportamente prosociale: ajutorare, cooperare, competiție, toleranță, sprijin, voluntariat",
+          "programa": "Comportamente prosociale (ajutorare, cooperare, competiție, toleranță, sprijin, voluntariat)",
+          "competente": [
+            "2.3",
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-civica-comportamente-antisociale-schimbare",
+          "titlu": "Comportamente antisociale (conflicte, agresivitate) și schimbarea comportamentelor",
+          "programa": "Comportamente ... antisociale (conflictuale, agresive); schimbarea comportamentelor",
+          "competente": [
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Drepturile universale ale copilului",
+      "domeniu": "Raporturile noastre cu ceilalți oameni. Valori, norme și comportamente moral-civice",
+      "lectii": [
+        {
+          "id": "4-civica-drepturile-copilului",
+          "titlu": "Drepturile universale ale copilului și responsabilitățile mele",
+          "programa": "Drepturile universale ale copilului",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "4-civica-respectarea-drepturilor",
+          "titlu": "Când sunt respectate și când sunt încălcate drepturile copilului. Consiliul copiilor",
+          "programa": "Drepturile universale ale copilului (competențele 2.4 și 3.2: respectare/încălcare, simularea alegerii reprezentanților clasei, consiliul local al copiilor)",
+          "competente": [
+            "2.4",
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Ordinea urmează tabelul de conținuturi (Locuri de apartenență → Valori, norme și comportamente moral-civice → Drepturile copilului). La clasa a IV-a NU există conținuturi despre lucruri/plante/animale (acestea sunt doar la clasa a III-a). Fiecare valoare morală a primit o lecție. 20 de lecții, peste ținta de 6–8 pentru 1 oră/săpt., dar fiecare corespunde unui item explicit. Competența *3.3 (proiecte, inclusiv UNESCO) e opțională (asterisc), fără lecție."
+}

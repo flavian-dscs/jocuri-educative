@@ -1,0 +1,279 @@
+{
+  "clasa": 4,
+  "materie": "stiinte",
+  "disciplina": "Științe ale naturii",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "STIINTE ALE NATURII III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Cicluri de viață în lumea vie",
+      "domeniu": "Științele vieții",
+      "lectii": [
+        {
+          "id": "4-stiinte-parinti-urmasi",
+          "titlu": "Părinți și urmași în lumea vie: asemănări și deosebiri",
+          "programa": "Părinți și urmași în lumea vie: asemănări și deosebiri",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-stiinte-ciclul-viata-plante",
+          "titlu": "Ciclul de viață al plantelor: sămânță, încolțire, plantulă, plantă, sămânță",
+          "programa": "Principalele etape din ciclul de viață al plantelor și al animalelor",
+          "competente": [
+            "1.1",
+            "1.2",
+            "2.3"
+          ]
+        },
+        {
+          "id": "4-stiinte-ciclul-viata-animale",
+          "titlu": "Ciclul de viață al animalelor",
+          "programa": "Principalele etape din ciclul de viață al plantelor și al animalelor",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Relații dintre viețuitoare și mediul lor de viață",
+      "domeniu": "Științele vieții",
+      "lectii": [
+        {
+          "id": "4-stiinte-adaptari-pajiste-padure",
+          "titlu": "Adaptări ale viețuitoarelor: pajiștea și pădurea",
+          "programa": "Adaptări ale viețuitoarelor la condiții de viață din diferite medii (pajiște, pădure, râu, mare, deșert)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-stiinte-adaptari-rau-mare-desert",
+          "titlu": "Adaptări ale viețuitoarelor: râul, marea și deșertul",
+          "programa": "Adaptări ale viețuitoarelor la condiții de viață din diferite medii (pajiște, pădure, râu, mare, deșert)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-stiinte-lanturi-trofice",
+          "titlu": "Cine pe cine mănâncă? Lanțuri trofice simple",
+          "programa": "Relații de hrănire dintre viețuitoare (lanțuri trofice simple)",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Omul – menținerea stării de sănătate",
+      "domeniu": "Științele vieții",
+      "lectii": [
+        {
+          "id": "4-stiinte-dieta-echilibrata",
+          "titlu": "Dieta echilibrată: piramida alimentelor și eticheta produselor",
+          "programa": "Omul - menținerea stării de sănătate: Dietă echilibrată, mișcare",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-stiinte-miscare-igiena",
+          "titlu": "Mișcarea și regulile de igienă pentru o viață sănătoasă",
+          "programa": "Omul - menținerea stării de sănătate: Dietă echilibrată, mișcare (+ reguli de igienă din activitățile de la 3.1)",
+          "competente": [
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Pământul în Sistemul Solar",
+      "domeniu": "Științele pământului",
+      "lectii": [
+        {
+          "id": "4-stiinte-sistemul-solar",
+          "titlu": "Planetele Sistemului Solar",
+          "programa": "Planetele Sistemului Solar. Mișcările Pământului",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-stiinte-soarele-zi-noapte",
+          "titlu": "Soarele – sursă de căldură și lumină. Mișcările Pământului și ciclul zi–noapte",
+          "programa": "Planetele Sistemului Solar. Mișcările Pământului; Soarele - sursă de căldură și lumină. Ciclul zi - noapte",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-stiinte-anotimpuri-vremea",
+          "titlu": "Anotimpurile și modificările vremii",
+          "programa": "Soarele - sursă de căldură și lumină. Ciclul zi - noapte, anotimpuri. Modificările vremii",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-stiinte-ritmuri-vietuitoare",
+          "titlu": "Ritmuri zilnice și anuale în viața viețuitoarelor",
+          "programa": "Ritmuri cotidiene și anuale ale activităților viețuitoarelor",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-stiinte-fosilele",
+          "titlu": "Mărturii ale vieții din trecut: fosilele",
+          "programa": "Mărturii ale vieții din trecut. Fosilele",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Influența omului asupra mediului de viață",
+      "domeniu": "Științele pământului",
+      "lectii": [
+        {
+          "id": "4-stiinte-disparitia-speciilor",
+          "titlu": "Dispariția speciilor: vânătoarea și pescuitul excesiv",
+          "programa": "Influența omului asupra mediului de viață: Dispariția speciilor (vânătoare/ pescuit excesiv)",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-stiinte-protejarea-mediului",
+          "titlu": "Protejăm mediul: economisim resursele, colectăm selectiv deșeurile",
+          "programa": "Influența omului asupra mediului de viață: Protejarea mediului",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Corpuri – proprietăți",
+      "domeniu": "Științele fizicii",
+      "lectii": [
+        {
+          "id": "4-stiinte-plutirea-corpurilor",
+          "titlu": "Plutirea corpurilor în apă",
+          "programa": "Plutirea corpurilor în apă",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-stiinte-proprietatile-apei",
+          "titlu": "Proprietățile apei. Utilizări ale apei în diferite stări de agregare",
+          "programa": "Proprietățile apei. Utilizări ale apei în diferite stări de agregare",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Schimbări ale caracteristicilor corpurilor și materialelor",
+      "domeniu": "Științele fizicii",
+      "lectii": [
+        {
+          "id": "4-stiinte-amestecuri",
+          "titlu": "Amestecuri și separarea amestecurilor",
+          "programa": "Amestecuri și separarea amestecurilor",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-stiinte-dizolvarea",
+          "titlu": "Dizolvarea și influența temperaturii asupra ei",
+          "programa": "Dizolvarea. Influența temperaturii asupra procesului de dizolvare",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-stiinte-ardere-ruginire-putrezire",
+          "titlu": "Ardere, ruginire, putrezire, alterare, coacere",
+          "programa": "Ardere, ruginire, putrezire, alterare, coacere",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Energie – surse și efecte",
+      "domeniu": "Științele fizicii",
+      "lectii": [
+        {
+          "id": "4-stiinte-transferul-caldurii",
+          "titlu": "Transferul de căldură. Materiale conductoare și izolatoare de căldură",
+          "programa": "Transferul de căldură între obiecte. Materiale conductoare și izolatoare de căldură",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Curent electric. Lumină",
+      "domeniu": "Științele fizicii",
+      "lectii": [
+        {
+          "id": "4-stiinte-circuite-electrice",
+          "titlu": "Circuite electrice simple. Materiale care conduc curentul electric",
+          "programa": "Curent electric: Circuite electrice simple",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-stiinte-lumina",
+          "titlu": "Surse de lumină. Umbra, curcubeul, culorile, vizibilitatea corpurilor",
+          "programa": "Surse de lumină. Fenomene comune care implică lumina (umbra, curcubeul, culorile, vizibilitatea corpurilor)",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Demersul investigativ",
+      "domeniu": "Competențe transversale (investigație)",
+      "lectii": [
+        {
+          "id": "4-stiinte-investigatie-plan-propriu",
+          "titlu": "Micul cercetător: îmi fac propriul plan de investigație (de ex. încolțirea semințelor)",
+          "programa": "Competențele 2.1–2.5: elaborarea unui plan propriu de investigație, aplicarea lui, reprezentarea grafică a rezultatelor, formularea și prezentarea concluziilor",
+          "competente": [
+            "2.1",
+            "2.2",
+            "2.3",
+            "2.4",
+            "2.5"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Ordinea urmează tabelul de conținuturi (Științele vieții → pământului → fizicii). 24 de lecții, peste ținta de 6–8 pentru 1 oră/săpt., pentru că programa are ~22 de itemi distincți. „Mișcare” din „Dietă echilibrată, mișcare” a fost lecție separată, completată cu regulile de igienă din activitățile de la 3.1. „Mărturii ale vieții din trecut. Fosilele” e în tabel sub Științele pământului, fără marcaj de subunitate clar (pus aici în „Pământul în Sistemul Solar” doar ca poziție). Conductibilitatea electrică apare doar în competența 1.2 (clasificarea materialelor după conducerea curentului electric), de aceea e inclusă în lecția despre circuite."
+}

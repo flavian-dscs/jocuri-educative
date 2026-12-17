@@ -1,0 +1,180 @@
+{
+  "clasa": 3,
+  "clase": [
+    3,
+    4
+  ],
+  "materie": "educatie-audiovizuala",
+  "disciplina": "Educație audiovizuală",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028",
+    "fisier": "Monitorul-Oficial-Partea-I-nr.-998Bis.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Imaginea în audiovizual",
+      "domeniu": "Imaginea în audiovizual",
+      "lectii": [
+        {
+          "id": "3-educatie-audiovizuala-imaginea",
+          "titlu": "Ce este o imagine? Pictură, ilustrație, desen",
+          "programa": "Imaginea: definiție, caracteristici generale (simțul văzului). Imaginea statică – pictură, ilustrație, desen",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-educatie-audiovizuala-fotografia",
+          "titlu": "Fotografia: amintirile familiei și ale comunității",
+          "programa": "Fotografia ca mijloc de cunoaștere și arhivare a istoriei familiei, comunității, societății (EAI 3.2: colaj din fotografii de familie)",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "3-educatie-audiovizuala-imaginea-in-miscare",
+          "titlu": "Imaginea care se mișcă: de la jucării optice la camera de filmat",
+          "programa": "Imaginea în mișcare: jucării și dispozitive optice, instrumente de redare. Instrumente de înregistrare a imaginii (statice/în mișcare). Camera de filmare: istoric, funcție, caracteristici",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-educatie-audiovizuala-imagini-si-emotii",
+          "titlu": "Imagini care ne fac să simțim",
+          "programa": "Imagini și emoții: tipuri de emoții generate cu ajutorul imaginilor. Dezvoltarea empatiei și înțelegerea emoțiilor prin imagini (EAI 3.3: „stop cadru” pe expresii faciale și limbaj corporal)",
+          "competente": [
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sunetul în audiovizual",
+      "domeniu": "Sunetul în audiovizual",
+      "lectii": [
+        {
+          "id": "3-educatie-audiovizuala-sunetul",
+          "titlu": "Sunetul: naturale sau construite, cum se produce și cum îl înregistrăm",
+          "programa": "Sunet: definiție, caracteristici generale (simțul auzului), producere, propagare și recepție. Sunete: naturale (vânt, ploaie, foșnet de frunze, valurile mării, glas de păsări etc.), construite (sunete sintetizate, efecte sonore de tip ecou sau reverb, muzică instrumentală, zgomote artificiale: uși scârțâind, pași amplificați etc.). Instrumente de înregistrare și de redare a sunetului",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-educatie-audiovizuala-sunete-si-emotii",
+          "titlu": "Sunete care ne fac să simțim",
+          "programa": "Sunete și emoții (fericire, tristețe, teamă, furie, surprindere, dezgust): tipuri de emoții generate cu ajutorul sunetelor. Dezvoltarea empatiei prin sunete",
+          "competente": [
+            "2.1",
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Povestea/narațiunea",
+      "domeniu": "Povestea/narațiunea",
+      "lectii": [
+        {
+          "id": "3-educatie-audiovizuala-povestea-filmului",
+          "titlu": "Povestea unui film: personaje, acțiune, loc și timp, mesaj",
+          "programa": "Personaje: ficționale și non-ficționale, principale și secundare, relații între personaje. Acțiuni, relații între acțiuni (succesiune, continuitate, cauzalitate). Timpul și spațiul acțiunilor. Momentele acțiunii. Mesaj/semnificație",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Elemente ale construcției audiovizuale",
+      "domeniu": "Elemente ale construcției audiovizuale",
+      "lectii": [
+        {
+          "id": "3-educatie-audiovizuala-povestim-prin-imagini",
+          "titlu": "Povestim fără cuvinte: gesturi, decor, lumină și culoare",
+          "programa": "Narațiunea creată prin imagini: rolul limbajului corporal, scenografie, lumină, cromatică etc. (EAI 1.1: „stop cadru”, secvențe fără sunet)",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-educatie-audiovizuala-imagine-si-sunet",
+          "titlu": "Imaginea și sunetul împreună: schimbăm coloana sonoră",
+          "programa": "Vizual, auditiv, kinestezic; Narațiunea creată prin sunete: ritm, volum, intensitate, durată etc.; Narațiunea creată prin îmbinarea imaginilor cu sunetele; Asocieri imagini-sunet: senzații, emoții, idei (EAI 1.2: același scurtmetraj cu altă coloană sonoră)",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Construcția audiovizuală artistică: persuasivă și informativă",
+      "domeniu": "Construcția audiovizuală artistică: persuasivă și informativă",
+      "lectii": [
+        {
+          "id": "3-educatie-audiovizuala-scenariul",
+          "titlu": "De la idee la film: scenariul și storyboard-ul",
+          "programa": "Construcția audiovizuală ficțională: scenariu, mizanscenă (EAI 1.3: scenariu pe o temă dată pentru un posibil scurtmetraj; sugestii: storyboard prin desen)",
+          "competente": [
+            "1.3",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-educatie-audiovizuala-fictiune-documentar",
+          "titlu": "Film inventat sau film despre realitate: ficțiune și documentar",
+          "programa": "Construcția audiovizuală non-ficțională: raportul cu realitatea, stilizare; Diferențe între ficțiune și non-ficțiune: construcție, mesaj, ritm, personaje/persoane; emoții generate",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "3-educatie-audiovizuala-reclame-mesaj-ascuns",
+          "titlu": "Reclame și clipuri: mesajul spus și mesajul ascuns",
+          "programa": "Mesaj manifest/explicit și latent/ascuns în documentare, în filme de ficțiune, în reclame, pe rețele de socializare (EAI 2.2: reclamă comercială, videoclip de pe platforme, campanie de conștientizare)",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Rolul informării și dezinformării în lumea contemporană",
+      "domeniu": "Rolul informării și dezinformării în lumea contemporană",
+      "lectii": [
+        {
+          "id": "3-educatie-audiovizuala-dezinformarea",
+          "titlu": "Adevărat sau fals? Imagini trucate și dezinformare",
+          "programa": "Dezinformarea audiovizuală: definiție, tipuri, medii. Responsabilitatea. Strategii de identificare și de apărare împotriva dezinformării (EAI 2.3: imagini autentice vs. generate sau modificate digital, verificarea sursei)",
+          "competente": [
+            "2.3",
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-educatie-audiovizuala-noile-media-ia",
+          "titlu": "Ecrane, rețele sociale și inteligența artificială",
+          "programa": "Noile media, platformele de socializare și Inteligența Artificială: informare și dezinformare; Așteptările spectatorului – intențiile realizatorului (EAI 3.2: filme pe telefon, laptop, televizor, la cinematograf)",
+          "competente": [
+            "2.3",
+            "3.2"
+          ]
+        },
+        {
+          "id": "3-educatie-audiovizuala-emotiile-spectatorului",
+          "titlu": "Ce simt când privesc: gestionarea emoțiilor în fața ecranului",
+          "programa": "Gestionarea emoțiilor în receptarea informației audiovizuale (EAI 3.3: povestirea unui scurtmetraj prin acțiuni și prin ce au simțit personajele)",
+          "competente": [
+            "3.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Opțional integrat pentru clasa a III-a SAU a IV-a, un singur an, 1 oră/săpt.; programa e comună celor două clase (doar complexitatea sarcinilor diferă: la a III-a „observă și numește”, la a IV-a justificare, comparare, storyboard, secvență de 30–60 s), deci un singur fișier (clasa = 3, „clase”: [3, 4]). Se aplică abia din 2027–2028. Competențele specifice nu sunt legate explicit de conținuturi; atribuirea e orientativă. Conținuturile sunt formulate abstract (ex. „paradigme”, „mizanscenă”, „mesaj manifest/latent”); titlurile lecțiilor le traduc pe limba copiilor fără a adăuga teme noi. Dezinformarea și IA se tratează cu exemple pregătite de profesor, fără conturi pe platforme (cerință explicită a programei)."
+}

@@ -1,0 +1,163 @@
+{
+  "clasa": 4,
+  "materie": "minihandbal",
+  "disciplina": "Minihandbal – mișcare, joc și fair-play",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 5 la OMEC nr. 3595/20.03.2025",
+    "fisier": "67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf",
+    "url": "https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Pregătirea corpului pentru minihandbal",
+      "domeniu": "Indici somato-funcționali; Calități motrice specifice; Protecție individuală",
+      "lectii": [
+        {
+          "id": "4-minihandbal-calitati-motrice",
+          "titlu": "Viteză, forță și rezistență pentru minihandbal",
+          "programa": "Indici: troficitatea și tonicitatea tuturor grupelor musculare, capacitatea vitală, stabilitatea gleznelor și genunchilor, revenirea rapidă după eforturi anaerobe; calități motrice: viteza (inclusiv pe distanțe echivalente lungimii terenului de handbal), forța în regim de viteză și rezistență, forța explozivă, capacități coordinative (cu parteneri și adversari), rezistența (la efort mixt, în regim de viteză, în regim de îndemânare), mobilitatea articulară",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "4-minihandbal-hidratarea-si-siguranta",
+          "titlu": "Hidratarea, încălzirea și siguranța în joc",
+          "programa": "Protecție individuală: tehnici de reechilibrare hidroelectrolitică; modalități de atenuare a șocurilor; cunoștințe teoretice despre importanța „încălzirii”, respirația cu caracter de refacere, acordarea reciprocă a ajutorului în execuții",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Procedee tehnice în atac",
+      "domeniu": "Elemente și procedee tehnice de bază",
+      "lectii": [
+        {
+          "id": "4-minihandbal-miscarea-in-teren",
+          "titlu": "Mișcarea în teren: alergare șerpuită, schimbări de direcție, deplasări",
+          "programa": "În atac – mișcarea în teren: alergare de viteză; alergare șerpuită printre apărători; alergare cu schimbări de direcție; deplasări înainte, lateral, oblic, înapoi; sărituri cu bătaie pe un picior și pe ambele picioare",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "4-minihandbal-pasarea-zvarlita",
+          "titlu": "Ținerea mingii cu o mână și pasa zvârlită",
+          "programa": "Ținerea mingii cu o mână prin apucare și ducerea ei în diferite planuri; pasarea mingii: zvârlită de deasupra umărului; zvârlită din dreptul șoldului și mai jos",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "4-minihandbal-driblingul",
+          "titlu": "Driblingul pe loc și din deplasare. Dublul dribling",
+          "programa": "Driblingul: pe loc; din deplasare; probă: dribling printre jaloane pe 30 m, criteriu: respectarea regulii „dublului dribling”",
+          "competente": [
+            "1.4",
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-minihandbal-aruncarea-la-poarta",
+          "titlu": "Aruncarea la poartă zvârlită de deasupra umărului",
+          "programa": "Aruncarea la poartă zvârlită de deasupra umărului: din alergare; din săritură; cu sprijin pe sol precedată de elan cu pași încrucișați sau adăugați; probă: aruncarea la poartă din săritură cu elan de trei pași",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "4-minihandbal-fenta",
+          "titlu": "Fenta: schimbarea simplă și dublă de direcție",
+          "programa": "Fenta (mișcări înșelătoare): schimbare simplă de direcție și schimbare dublă de direcție",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Procedee tehnice în apărare",
+      "domeniu": "Elemente și procedee tehnice de bază",
+      "lectii": [
+        {
+          "id": "4-minihandbal-apararea-marcajul-strans",
+          "titlu": "În apărare: poziția, atacarea adversarului cu corpul și marcajul strâns",
+          "programa": "În apărare: poziția fundamentală și mișcarea în teren specifică; alergare cu fața, cu spatele; opriri, porniri, întoarceri; atacarea adversarului cu corpul; marcajul strâns; probă: deplasare în poziție fundamentală de apărare în formă de triunghi",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "4-minihandbal-scoaterea-mingii-predare-preluare",
+          "titlu": "Scoaterea mingii, închiderea culoarelor și schimbul de oameni",
+          "programa": "Scoaterea mingii din dribling prin atac din față, din lateral, din spate și din ținere echilibrată; închiderea culoarelor de pătrundere; predare, preluare și schimbul de oameni",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Postul de portar",
+      "domeniu": "Elemente și procedee tehnice de bază",
+      "lectii": [
+        {
+          "id": "4-minihandbal-portarul",
+          "titlu": "Portarul: plasamentul, respingerea mingii și lansarea contraatacului",
+          "programa": "Procedee tehnice specifice postului de portar: poziția fundamentală și plasamentul la aruncările de la distanță; lansarea contraatacului; deplasarea în poartă; respingerea mingii cu brațul, cu piciorul, cu brațul și piciorul, cu trunchiul; prinderea și pasarea mingii în pătrundere; driblingul simplu și multiplu",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Acțiuni tactice individuale",
+      "domeniu": "Acțiuni tactice individuale în atac și în apărare",
+      "lectii": [
+        {
+          "id": "4-minihandbal-tactica",
+          "titlu": "Demarcajul direct, angajarea pivotului, replierea și marcajul adversarului direct",
+          "programa": "Acțiuni tactice individuale în atac: demarcajul direct, angajarea pivotului, aruncarea la poartă; în apărare: replierea promptă și oportună, marcajul adversarului direct, respingerea mingii",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Regulamentul și arbitrajul",
+      "domeniu": "Prevederi regulamentare",
+      "lectii": [
+        {
+          "id": "4-minihandbal-regulamentul-si-arbitrul",
+          "titlu": "Regulamentul în joc și rolul de arbitru",
+          "programa": "Regulamentul jocului de minihandbal (schimbări fată cu fată/băiat cu băiat, eliminarea de 1 minut, reprize de 15 minute, arbitri); aplicarea regulilor de bază; prezentarea consecințelor abaterilor; îndeplinirea rolului de arbitru în jocurile de minihandbal-mixt; utilizarea semnalizărilor vizuale și auditive ale arbitrului",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Fair-play și comportament",
+      "domeniu": "Reguli de comportament",
+      "lectii": [
+        {
+          "id": "4-minihandbal-fair-play",
+          "titlu": "Fair-play: roluri în echipă, comunicare civilizată, medierea conflictelor",
+          "programa": "Reguli de comportament: comportamentul în lecție, în afara lecției și în întreceri; respectarea responsabilităților în cadrul echipei; roluri de conducere și de subordonare (component al echipei, arbitru de linie, scorer); comunicare civilizată cu adversarii, coechipierii, arbitrii, spectatorii; medierea conflictelor; acceptarea deciziilor arbitrilor; încurajarea coechipierilor și felicitarea adversarilor",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Doar coloana clasei a IV-a (Anexa nr. 5). Programa nu precizează numărul de ore; am pus 1 oră/săpt. (opțional din CDEOȘ). Elemente noi față de clasa a III-a: pasa și aruncarea zvârlită, fenta, marcajul strâns, predare-preluare, angajarea pivotului, lansarea contraatacului de către portar, reechilibrarea hidroelectrolitică. „Dublul dribling” apare doar în criteriile de evaluare."
+}

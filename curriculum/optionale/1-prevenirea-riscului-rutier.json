@@ -1,0 +1,116 @@
+{
+  "clasa": 1,
+  "materie": "prevenirea-riscului-rutier",
+  "disciplina": "Educație pentru prevenirea riscului rutier",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)",
+    "fisier": "educatie-prevenire-risc-rutier-OMECS3542-2015.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Participant ca pieton la circulația rutieră",
+      "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+      "lectii": [
+        {
+          "id": "1-prevenirea-riscului-rutier-drumul-public",
+          "titlu": "Drumul public: stradă, șosea, carosabil, trotuar, intersecție",
+          "programa": "Elemente de identificare ale drumului public (EAI: descrierea elementelor unui drum – stradă, șosea, carosabil, trotuar, intersecție; „Strada pe care locuiesc și circul ca pieton”; drumul spre școală)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1-prevenirea-riscului-rutier-participantii-la-trafic",
+          "titlu": "Cine circulă pe stradă: pietoni, bicicliști, mașini, motociclete",
+          "programa": "Categorii de utilizatori rutieri (pietoni, bicicliști, autovehicule, motocicliști, alții); stabilirea locului fiecărui utilizator rutier ca participant la trafic",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "1-prevenirea-riscului-rutier-indicatoare-marcaje-pietoni",
+          "titlu": "Indicatoare și marcaje pentru pietoni: ce ne spun",
+          "programa": "Indicatoare și marcaje rutiere pentru pietoni și mesaje asociate acestora; importanța indicatoarelor și marcajelor pentru siguranța deplasării",
+          "competente": [
+            "1.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "1-prevenirea-riscului-rutier-semaforul-pietoni",
+          "titlu": "Semaforul de la trecerea de pietoni (și ce faci dacă e defect)",
+          "programa": "Indicatoare și marcaje rutiere pentru pietoni și mesaje asociate (EAI: simulare „Ce faci dacă semaforul de la trecerea de pietoni este defect?”)",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "1-prevenirea-riscului-rutier-riscuri-pieton",
+          "titlu": "Pericole pe drumul spre școală",
+          "programa": "Riscuri asociate circulației pe drumurile publice (EAI: riscurile/pericolele/indicatoarele întâlnite în drum spre școală; situații de risc rutier pentru pietoni)",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Reguli de circulație – norme de conduită ca pieton",
+      "domeniu": "Reguli de circulație – norme de conduită",
+      "lectii": [
+        {
+          "id": "1-prevenirea-riscului-rutier-pe-trotuar",
+          "titlu": "Pietonul merge pe trotuar",
+          "programa": "Reguli de circulație elementare ca pieton: circulația pietonilor pe trotuar",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "1-prevenirea-riscului-rutier-traversarea-strazii",
+          "titlu": "Traversăm strada corect",
+          "programa": "Reguli de circulație elementare ca pieton: traversarea străzii",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "1-prevenirea-riscului-rutier-conduita-preventiva",
+          "titlu": "Pietonul prevăzător: cum evit riscul pe stradă",
+          "programa": "Evitarea riscului rutier în deplasarea ca pieton; norme de conduită preventivă în deplasarea pe drumurile publice (EAI: corelarea situațiilor de risc cu norme de conduită preventivă; „Așa DA, Așa NU”)",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Comportamente corecte/incorecte",
+      "domeniu": "Fapte și comportamente în circulația pe drumurile publice",
+      "lectii": [
+        {
+          "id": "1-prevenirea-riscului-rutier-politete-in-trafic",
+          "titlu": "Respect și politețe pe stradă",
+          "programa": "Comportamente bazate pe corectitudine, respect, politețe, respectarea regulilor de circulație, în opoziție cu comportamente bazate pe incorectitudine, lipsă de respect, comportament nepoliticos, nerespectarea regulilor (EAI: scenete pieton – pieton, pieton – șofer)",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "1-prevenirea-riscului-rutier-locuri-nesigure",
+          "titlu": "Când strada nu e sigură: fără trecere, marcaje șterse, semafor stricat",
+          "programa": "Punerea în practică a unor deprinderi corecte de comportament (EAI: corelarea unor contexte rutiere nesigure – lipsa trecerilor de pietoni, deteriorarea marcajelor, lipsa indicatoarelor, nefuncționarea semafoarelor – cu moduri de comportament adecvate)",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa are competențe și conținuturi separate pentru fiecare clasă (I–IV), 1 oră/săpt.; opționalul se poate studia într-un an și/sau doi ani (clasa I și/sau a II-a; clasa a III-a și/sau a IV-a). Clasa pregătitoare nu e cuprinsă. Ordinea conținuturilor e lăsată la alegerea cadrului didactic; am urmat ordinea domeniilor (elemente și riscuri → reguli → comportamente). Clasa I: participantul ca pieton. Semaforul nu apare distinct în conținuturi; lecția despre semafor se sprijină pe „indicatoare și marcaje rutiere pentru pietoni” și pe activitatea „Ce faci dacă semaforul de la trecerea de pietoni este defect?”. Programa nu dă reguli concrete de traversare (ex. „stânga–dreapta–stânga”); lecțiile trebuie să rămână la nivelul „reguli de circulație elementare ca pieton”."
+}

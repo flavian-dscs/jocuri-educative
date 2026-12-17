@@ -1,0 +1,2884 @@
+# Stadiul lecțiilor față de programa școlară
+
+> Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
+> (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
+
+**119 din 1308 lecții din programă au lecție animată publicată (9%).**
+
+Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
+
+## Rezumat — trunchi comun
+
+| Disciplina | CP | I | II | III | IV | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| Comunicare în limba română | [28/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [7/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 40/142 |
+| Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
+| Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
+| Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [10/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 62/156 |
+| Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
+| Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
+| Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
+| Educație civică |  |  |  | [2/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 2/36 |
+| Dezvoltare personală | [0/16](#clasa-pregatitoare-dezvoltare-personala) | [0/8](#clasa-i-dezvoltare-personala) | [1/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 1/32 |
+| Comunicare în limba modernă 1 | [0/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [2/8](#clasa-i-comunicare-in-limba-moderna-1) | [1/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 3/24 |
+| Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
+| Arte vizuale și abilități practice | [0/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [0/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 1/64 |
+| Muzică și mișcare | [0/16](#clasa-pregatitoare-muzica-si-miscare) | [0/16](#clasa-i-muzica-si-miscare) | [1/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 1/69 |
+| Educație fizică | [0/15](#clasa-pregatitoare-educatie-fizica) | [0/16](#clasa-i-educatie-fizica) | [1/15](#clasa-a-ii-a-educatie-fizica) | [0/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 1/102 |
+| Joc și mișcare |  |  |  | [0/9](#clasa-a-iii-a-joc-si-miscare) | [0/9](#clasa-a-iv-a-joc-si-miscare) | 0/18 |
+
+## Rezumat — opționale
+
+| Disciplina | CP | I | II | III | IV | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| Aventuri în lumea sunetelor | [0/14](#clasa-pregatitoare-aventuri-in-lumea-sunetelor) |  |  |  |  | 0/14 |
+| Comunicare relațională |  |  | [0/12](#clasa-a-ii-a-comunicare-relationala) | [0/11](#clasa-a-iii-a-comunicare-relationala) | [0/13](#clasa-a-iv-a-comunicare-relationala) | 0/36 |
+| De-a arhitectura. Educație pentru arhitectură și mediu construit |  |  |  | [0/12](#clasele-iiiiv-de-a-arhitectura-educatie-pentru-arhitectura-si-mediu-construit) | ↔ | 0/12 |
+| Design Thinking – Eu fac schimbarea! |  |  |  | [0/11](#clasa-a-iii-a-design-thinking-eu-fac-schimbarea) | [0/12](#clasa-a-iv-a-design-thinking-eu-fac-schimbarea) | 0/23 |
+| Educație audiovizuală |  |  |  | [0/15](#clasele-iiiiv-educatie-audiovizuala) | ↔ | 0/15 |
+| Educație nutrițională | [0/14](#clasa-pregatitoare-educatie-nutritionala) | [0/14](#clasa-i-educatie-nutritionala) | [0/14](#clasa-a-ii-a-educatie-nutritionala) |  |  | 0/42 |
+| Educație pentru prevenirea riscului rutier |  | [0/10](#clasa-i-educatie-pentru-prevenirea-riscului-rutier) | [0/10](#clasa-a-ii-a-educatie-pentru-prevenirea-riscului-rutier) | [0/8](#clasa-a-iii-a-educatie-pentru-prevenirea-riscului-rutier) | [0/9](#clasa-a-iv-a-educatie-pentru-prevenirea-riscului-rutier) | 0/37 |
+| Educație pentru sănătate |  | [0/21](#clasele-iii-educatie-pentru-sanatate) | ↔ | [0/20](#clasele-iiiiv-educatie-pentru-sanatate) | ↔ | 0/41 |
+| Educație prin minibaschet |  |  |  | [0/13](#clasa-a-iii-a-educatie-prin-minibaschet) | [0/14](#clasa-a-iv-a-educatie-prin-minibaschet) | 0/27 |
+| Minihandbal – mișcare, joc și fair-play |  |  |  | [0/13](#clasa-a-iii-a-minihandbal-miscare-joc-si-fair-play) | [0/13](#clasa-a-iv-a-minihandbal-miscare-joc-si-fair-play) | 0/26 |
+| Ora de fotbal | [0/12](#clasa-pregatitoare-ora-de-fotbal) | [0/12](#clasa-i-ora-de-fotbal) | [0/12](#clasa-a-ii-a-ora-de-fotbal) | [0/12](#clasa-a-iii-a-ora-de-fotbal) | [0/12](#clasa-a-iv-a-ora-de-fotbal) | 0/60 |
+| Start în aventura cunoașterii Universului | ↔ | [0/12](#clasele-cpii-start-in-aventura-cunoasterii-universului) | ↔ | [0/13](#clasele-iiiiv-start-in-aventura-cunoasterii-universului) | ↔ | 0/25 |
+| Viitorii olimpioni |  |  |  |  | [0/14](#clasa-a-iv-a-viitorii-olimpioni) | 0/14 |
+
+## Trunchi comun
+
+### Clasa pregătitoare · Comunicare în limba română
+
+28/40 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+
+**Ne cunoaștem și vorbim împreună**
+
+- [x] Bună dimineața! La revedere! Salutăm persoanele cunoscute <sub>`0-romana-salutul`</sub> → 🎬 `cp-salutul`
+- [x] Eu sunt...: mă prezint (nume, vârstă, familie) <sub>`0-romana-ne-prezentam`</sub> → 🎬 `cp-ne-prezentam`
+- [x] Ce este? Cine este? Numim obiecte și persoane <sub>`0-romana-ce-este-cine-este`</sub> → 🎬 `cp-ce-este`
+- [x] Te rog și mulțumesc: formulăm o rugăminte <sub>`0-romana-te-rog-multumesc`</sub> → 🎬 `cp-te-rog`
+- [x] Dialog despre jocuri și jucării <sub>`0-romana-dialog-jocuri-jucarii`</sub> → 🎬 `cp-dialog-jucarii`
+- [x] Dialog despre familie, prieteni și animale <sub>`0-romana-dialog-familie-prieteni-animale`</sub> → 🎬 `cp-dialog-familie`
+- [x] Dialog despre igienă: mâncăm sănătos, ne spălăm pe mâini <sub>`0-romana-dialog-igiena`</sub> → 🎬 `cp-dialog-igiena`
+- [x] Vorbim clar: onomatopee, numărători și jocuri de dicție <sub>`0-romana-vorbim-clar`</sub> → 🎬 `cp-vorbim-clar`
+- [x] Spunem, întrebăm, ne bucurăm: același mesaj cu altă intonație <sub>`0-romana-spunem-intrebam-ne-miram`</sub> → 🎬 `cp-intonatia`
+
+**Ascultăm și povestim**
+
+- [x] Despre ce este vorba? Adevărat sau fals <sub>`0-romana-despre-ce-este-vorba`</sub> → 🎬 `cp-adevarat-fals`
+- [x] Ascultăm povestea: Cine? Ce? Unde? Cum? <sub>`0-romana-cine-ce-unde-cum`</sub> → 🎬 `cp-intrebari`
+- [x] Personajele poveștilor: cum sunt, ce fac <sub>`0-romana-personajele`</sub> → 🎬 `cp-personajele`
+- [x] Întâi, apoi, la sfârșit: ordonăm întâmplările <sub>`0-romana-intai-apoi-la-sfarsit`</sub> → 🎬 `cp-ordinea`
+- [x] Povestim după imagini <sub>`0-romana-povestirea-dupa-imagini`</sub> → 🎬 `cp-povestim-imagini`
+- [x] Ghicitori: descoperim mesajul ascuns <sub>`0-romana-ghicitori`</sub> → 🎬 `cp-ghicitori`
+
+**Propoziția, cuvântul, silaba, sunetul**
+
+- [x] Propoziția și cuvintele: câte cuvinte am auzit? <sub>`0-romana-propozitia-cuvinte`</sub> → 🎬 `cp-propozitia`
+- [x] Locul cuvintelor în propoziție <sub>`0-romana-locul-cuvintelor`</sub> → 🎬 `cp-locul-cuvintelor`
+- [x] Formulăm propoziții după imagini <sub>`0-romana-formulam-propozitii`</sub> → 🎬 `cp-formulam-propozitii`
+- [ ] Cuvântul: fiecare cuvânt înseamnă ceva <sub>`0-romana-cuvantul`</sub>
+- [x] Silabele: batem din palme <sub>`0-romana-silabe`</sub> → 🎬 `cp-silabe`
+- [x] Cuvinte cu una, două sau trei silabe <sub>`0-romana-una-doua-trei-silabe`</sub> → 🎬 `cp-silabe-sortam`
+- [x] Cu ce sunet începe cuvântul? <sub>`0-romana-sunetul-initial`</sub> → 🎬 `cp-primul-sunet`
+- [x] Cu ce sunet se termină cuvântul? <sub>`0-romana-sunetul-final`</sub> → 🎬 `cp-sunetul-final`
+- [x] Cuvinte care rimează <sub>`0-romana-rime`</sub> → 🎬 `cp-rime`
+- [x] Cuvinte cu sens asemănător <sub>`0-romana-sens-asemanator`</sub> → 🎬 `cp-sens-asemanator`
+- [x] Cuvinte cu sens opus <sub>`0-romana-sens-opus`</sub> → 🎬 `cp-sens-opus`
+
+**Cartea, literele de tipar și simbolurile**
+
+- [ ] Cartea: copertă, foaie, pagină, text, ilustrații <sub>`0-romana-cartea`</sub>
+- [x] Litere mari și mici de tipar: A a, E e, I i, O o, U u, Ă ă, Î î, Â â <sub>`0-romana-litere-tipar-vocale`</sub> → 🎬 `cp-litere-vocale`
+- [x] Litere de tipar (I): M, N, R, C, L, S, T, P, Ș, Ț <sub>`0-romana-litere-tipar-consoane-1`</sub> → 🎬 `cp-litere-consoane-1`
+- [x] Litere de tipar (II): D, V, Z, B, F, G, H, J, X, K, Q, W, Y <sub>`0-romana-litere-tipar-consoane-2`</sub> → 🎬 `cp-litere-consoane-2`
+- [ ] Citim cuvinte pe etichete și numele nostru <sub>`0-romana-etichete`</sub>
+- [ ] Simboluri din jurul nostru: metrou, intrare, ieșire, spital, trecere de pietoni <sub>`0-romana-simboluri`</sub>
+
+**Pregătirea pentru scriere**
+
+- [ ] Cum stăm la scris: sus, jos, stânga, dreapta pe foaie <sub>`0-romana-pozitia-la-scris`</sub>
+- [ ] Elemente grafice: linii, puncte, bastonașe <sub>`0-romana-linii-puncte-bastonase`</sub>
+- [ ] Elemente grafice: zale și bucle <sub>`0-romana-zale-bucle`</sub>
+- [ ] Elemente grafice: semiovale, ovale, nodulețe <sub>`0-romana-semiovale-ovale-nodulete`</sub>
+- [ ] Desenăm literele de tipar <sub>`0-romana-desenam-litere-tipar`</sub>
+- [ ] Scriem cu desene și simboluri <sub>`0-romana-scriem-cu-simboluri`</sub>
+- [ ] Felicitarea <sub>`0-romana-felicitarea`</sub>
+- [ ] Biletul <sub>`0-romana-biletul`</sub>
+
+### Clasa pregătitoare · Matematică și explorarea mediului
+
+44/44 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+
+**Numerele naturale de la 0 la 31**
+
+- [x] Numărăm obiecte până la 10: câte sunt? <sub>`0-matematica-numaram-0-10`</sub> → 🎬 `cp-numaram-10`
+- [x] Cifrele de la 0 la 9: recunoaștere și scriere <sub>`0-matematica-cifrele-0-9`</sub> → 🎬 `cp-numaram-10`
+- [x] Mai multe, mai puține, tot atâtea <sub>`0-matematica-mai-multe-mai-putine`</sub> → 🎬 `cp-mai-multe`
+- [x] Comparăm și ordonăm numerele de la 0 la 10; vecinii unui număr <sub>`0-matematica-comparare-ordonare-0-10`</sub> → 🎬 `cp-comparam-10`
+- [x] Numerele de la 10 la 20: o zece și unități <sub>`0-matematica-numere-10-20`</sub> → 🎬 `cp-numere-10-20`
+- [x] Numerele de la 20 la 31 <sub>`0-matematica-numere-20-31`</sub> → 🎬 `cp-numere-20-31`
+- [x] Axa numerelor până la 31: ordonare crescătoare și descrescătoare <sub>`0-matematica-axa-numerelor-0-31`</sub> → 🎬 `cp-axa-31`
+
+**Adunarea și scăderea**
+
+- [x] Adunarea până la 10, prin numărare: semnul + <sub>`0-matematica-adunarea-0-10`</sub> → 🎬 `cp-adunare`
+- [x] Scăderea până la 10, prin numărare: semnul − <sub>`0-matematica-scaderea-0-10`</sub> → 🎬 `cp-scadere`
+- [x] Compunem și descompunem numerele până la 10 <sub>`0-matematica-descompunere-0-10`</sub> → 🎬 `cp-descompunere`
+- [x] Adunăm și scădem 1–5 unități până la 31, fără trecere peste 10 <sub>`0-matematica-adunare-scadere-0-31-fara`</sub> → 🎬 `cp-adunare-31`
+- [x] Adunăm și scădem trecând peste 10 și peste 20, cu obiecte <sub>`0-matematica-adunare-scadere-0-31-cu`</sub> → 🎬 `cp-peste-10-20`
+- [x] Grupuri egale: adunări repetate și numărare cu pas <sub>`0-matematica-adunari-repetate`</sub> → 🎬 `cp-pas`
+- [x] Probleme simple de adunare și scădere, cu obiecte <sub>`0-matematica-probleme-1-5`</sub> → 🎬 `cp-probleme`
+
+**Orientare spațială și figuri geometrice**
+
+- [x] Unde este? În, pe, deasupra, dedesubt, lângă, în față, în spate <sub>`0-matematica-pozitii-in-pe-sub`</sub> → 🎬 `cp-unde-este`
+- [x] Sus, jos, stânga, dreapta; orizontal, vertical, oblic <sub>`0-matematica-sus-jos-stanga-dreapta`</sub> → 🎬 `cp-pozitii`
+- [x] Pătratul, dreptunghiul, triunghiul și cercul: denumire și conturare <sub>`0-matematica-figuri-plane`</sub> → 🎬 `cp-forme`
+- [x] Cubul, cuboidul și sfera <sub>`0-matematica-corpuri`</sub> → 🎬 `cp-corpuri`
+
+**Măsurări: lungime, timp, bani**
+
+- [x] Mai lung, mai scurt: măsurăm cu palma și cu creionul <sub>`0-matematica-lungime-nonstandard`</sub> → 🎬 `cp-lungime`
+- [x] Ziua: dimineața, prânzul, seara; ieri, azi, mâine <sub>`0-matematica-ziua-ieri-azi-maine`</sub> → 🎬 `cp-ziua`
+- [x] Zilele săptămânii <sub>`0-matematica-zilele-saptamanii`</sub> → 🎬 `cp-saptamana`
+- [x] Lunile anului <sub>`0-matematica-lunile-anului`</sub> → 🎬 `cp-lunile`
+- [x] Cele patru anotimpuri: denumire și ordine <sub>`0-matematica-anotimpurile`</sub> → 🎬 `cp-anotimpuri`
+- [x] Banii noștri: bancnotele de 1 leu, 5 lei și 10 lei <sub>`0-matematica-bancnotele-1-5-10-lei`</sub> → 🎬 `cp-bani`
+- [x] La magazin: schimburi echivalente până la 31 de lei <sub>`0-matematica-la-magazin-0-31`</sub> → 🎬 `cp-magazin`
+
+**Date, regularități și logică**
+
+- [x] Grupăm obiectele după formă, culoare, mărime <sub>`0-matematica-sortare-un-criteriu`</sub> → 🎬 `cp-sortare`
+- [x] Calendarul vremii: adunăm date despre vreme <sub>`0-matematica-calendarul-vremii`</sub> → 🎬 `cp-vremea`
+- [x] Ce urmează? Modele care se repetă și intrusul <sub>`0-matematica-modele-repetitive`</sub> → 🎬 `cp-modele`
+- [x] Jocuri cu „și” și „nu” <sub>`0-matematica-si-nu`</sub> → 🎬 `cp-si-nu`
+
+**Corpul omenesc**
+
+- [x] Părțile corpului omenesc și rolul lor <sub>`0-matematica-partile-corpului`</sub> → 🎬 `cp-corpul`
+- [x] Cele cinci simțuri <sub>`0-matematica-simturile`</sub> → 🎬 `cp-simturile`
+- [x] Igiena corpului: mâini curate, dinți curați <sub>`0-matematica-igiena-corpului`</sub> → 🎬 `cp-igiena`
+- [x] Hrana ne dă energie: alimentația sănătoasă <sub>`0-matematica-hrana-sanatoasa`</sub> → 🎬 `cp-hrana`
+
+**Plante și animale**
+
+- [x] Părțile unei plante <sub>`0-matematica-partile-plantei`</sub> → 🎬 `cp-planta`
+- [x] Părțile corpului la animale <sub>`0-matematica-partile-animalelor`</sub> → 🎬 `cp-animale-corp`
+- [x] Ce le trebuie plantelor și animalelor ca să crească: hrană, apă, aer, lumină, căldură <sub>`0-matematica-conditii-de-viata`</sub> → 🎬 `cp-conditii`
+
+**Pământul și Universul**
+
+- [x] Apa în natură: ploaie, râuri, lacuri, mare <sub>`0-matematica-apa-in-natura`</sub> → 🎬 `cp-apa-natura`
+- [x] Fenomenele naturii: ploaia, ninsoarea, vântul, fulgerul, tunetul <sub>`0-matematica-fenomene-natura`</sub> → 🎬 `cp-fenomene`
+- [x] Pământul, Soarele și Luna <sub>`0-matematica-pamantul-soarele-luna`</sub> → 🎬 `cp-pamant-soare-luna`
+
+**Forțe, energie și sunete**
+
+- [x] Împingem și tragem: ce fac forțele <sub>`0-matematica-impingem-tragem`</sub> → 🎬 `cp-impingem-tragem`
+- [x] Se mișcă, se îndoaie, se rupe: forma corpurilor se schimbă <sub>`0-matematica-deformare-rupere`</sub> → 🎬 `cp-deformare`
+- [x] Aparate care merg cu electricitate și reguli de siguranță <sub>`0-matematica-electricitatea`</sub> → 🎬 `cp-electricitatea`
+- [x] Cum se produc sunetele <sub>`0-matematica-sunetele`</sub> → 🎬 `cp-sunetele`
+- [x] Un mediu curat: grija pentru clasă și casă <sub>`0-matematica-mediu-curat`</sub> → 🎬 `cp-mediu-curat`
+
+### Clasa pregătitoare · Dezvoltare personală
+
+0/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf)
+
+**Sunt școlar**
+
+- [ ] Sunt în clasa pregătitoare: orarul, pauzele, vacanțele <sub>`0-dezvoltare-sunt-scolar`</sub>
+- [ ] Școala mea: locuri, oameni și sarcinile mele în clasă <sub>`0-dezvoltare-scoala-mea`</sub>
+
+**Cine sunt eu?**
+
+- [ ] Cine sunt eu? Trăsăturile mele fizice <sub>`0-dezvoltare-cine-sunt-eu`</sub>
+- [ ] Corpul meu: părțile corpului și rolul lor <sub>`0-dezvoltare-corpul-meu`</sub>
+
+**Igiena personală**
+
+- [ ] Obiectele mele de igienă și spălarea mâinilor <sub>`0-dezvoltare-obiecte-de-igiena`</sub>
+- [ ] Mă îmbrac singur: nasturi, fermoar, șireturi, hainele în ordine <sub>`0-dezvoltare-ma-imbrac-singur`</sub>
+
+**Emoțiile mele**
+
+- [ ] Bucuria și tristețea <sub>`0-dezvoltare-bucurie-tristete`</sub>
+- [ ] Frica și furia <sub>`0-dezvoltare-frica-furie`</sub>
+- [ ] Roata emoțiilor: cum m-am simțit? <sub>`0-dezvoltare-roata-emotiilor`</sub>
+
+**Comunicăm la școală**
+
+- [ ] Reguli de comunicare în clasă: vorbim pe rând, ascultăm <sub>`0-dezvoltare-reguli-de-comunicare`</sub>
+- [ ] Cuvintele politicoase și purtarea frumoasă cu colegii <sub>`0-dezvoltare-cuvinte-politicoase`</sub>
+
+**Prieteni și lucruri dragi**
+
+- [ ] Eu și prietenii mei; jucăria și animalul preferat <sub>`0-dezvoltare-fiinte-obiecte-preferate`</sub>
+
+**Învățăm să învățăm**
+
+- [ ] Cum ne pregătim să învățăm: materialele, atenția, pauza <sub>`0-dezvoltare-cum-ne-pregatim-sa-invatam`</sub>
+- [ ] Orarul meu în imagini <sub>`0-dezvoltare-orarul-meu`</sub>
+
+**Ce îmi place să fac**
+
+- [ ] Ce îmi place să fac? Hobby-uri și talente <sub>`0-dezvoltare-hobby-uri-talente`</sub>
+- [ ] Portofoliul meu și primele 100 de zile de școală <sub>`0-dezvoltare-portofoliul-100-de-zile`</sub>
+
+### Clasa pregătitoare · Comunicare în limba modernă 1
+
+0/8 gata · 0 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
+
+**Salut, mă prezint**
+
+- [ ] Salutul: Bună! Pa! Ce mai faci? <sub>`0-limba-moderna-salutul`</sub>
+- [ ] Mă prezint: numele, vârsta, fată sau băiat <sub>`0-limba-moderna-ma-prezint`</sub>
+
+**Universul imediat**
+
+- [ ] Comenzi simple: Vino! Ridică-te! Stai jos! Atinge-ți nasul! <sub>`0-limba-moderna-comenzi-simple`</sub>
+- [ ] Corpul meu: câteva părți ale corpului <sub>`0-limba-moderna-corpul`</sub>
+- [ ] Ce este aceasta? Obiectele din clasă <sub>`0-limba-moderna-ce-este-aceasta`</sub>
+- [ ] Jucăriile mele și personajele din desene animate <sub>`0-limba-moderna-jucarii-personaje`</sub>
+- [ ] Numărăm de la 1 la 10 <sub>`0-limba-moderna-numaram-1-10`</sub>
+
+**Cântece și rime**
+
+- [ ] Cântece, rime și mesaje trăsnite <sub>`0-limba-moderna-cantece-rime`</sub>
+
+### Clasa pregătitoare · Arte vizuale și abilități practice
+
+0/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/37_AVAB_CP_II_OMEN.pdf)
+
+**Descoperim limbajul imaginilor**
+
+- [ ] Ce ne spune o imagine? Povestim cu ajutorul desenului <sub>`0-arte-ce-spune-imaginea`</sub>
+- [ ] Linii, puncte, culori și forme în jurul nostru <sub>`0-arte-linia-punctul-culoarea-in-jur`</sub>
+- [ ] Materialele din jur: le pipăim și le sortăm <sub>`0-arte-materialele-sortam`</sub>
+- [ ] Lucrări de artă și meșteșuguri: ce reprezintă, cine le-a făcut, cum? <sub>`0-arte-lucrari-de-arta-mestesuguri`</sub>
+
+**Desen**
+
+- [ ] Cum ținem creionul și pensula; grija pentru instrumente <sub>`0-arte-tinem-corect-instrumentele`</sub>
+- [ ] Desenăm cu linii: linia modulată, repetiția, decorații simple <sub>`0-arte-linia-modulata-decoratii`</sub>
+
+**Pictură**
+
+- [ ] Pata de culoare: pictăm cu pensula, cu degetul, prin stropire și suflare <sub>`0-arte-pata-de-culoare`</sub>
+- [ ] Amprentare, ștampilare și tamponare cu frunze, fructe și legume <sub>`0-arte-amprentare-stampilare`</sub>
+
+**Modelaj**
+
+- [ ] Modelăm plastilina: presare și modelare liberă <sub>`0-arte-plastilina`</sub>
+
+**Colaj**
+
+- [ ] Transformăm hârtia: mototolim, rupem, îndoim, răsucim <sub>`0-arte-transformam-hartia`</sub>
+- [ ] Decupăm după contur și lipim: primul colaj <sub>`0-arte-decupare-colaj`</sub>
+
+**Confecții și jucării**
+
+- [ ] Origami și tangram: morișca, bărcuța, puzzle-ul <sub>`0-arte-origami-tangram-jucarii`</sub>
+- [ ] Fire, mărgele și noduri: înșirare, croit și cusut <sub>`0-arte-fire-margele-cusut`</sub>
+
+**Foto-film**
+
+- [ ] Privim fotografii și filme; facem prima fotografie <sub>`0-arte-fotografia-filmul`</sub>
+
+**Creații pentru ocazii și povești**
+
+- [ ] Felicitări și cadouri pentru cei dragi <sub>`0-arte-felicitari-cadouri`</sub>
+- [ ] Păpuși pe băț și pe deget pentru o poveste <sub>`0-arte-papusi-poveste`</sub>
+
+### Clasa pregătitoare · Muzică și mișcare
+
+0/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf)
+
+**Cântăm împreună**
+
+- [ ] Cum cântăm frumos: poziția, tonul și semnalul de început <sub>`0-muzica-cum-cantam`</sub>
+- [ ] Cântecul cu mișcări: facem ce spun versurile <sub>`0-muzica-cantecul-cu-miscari`</sub>
+
+**Sunetele din jurul nostru**
+
+- [ ] Sunetele din jurul nostru <sub>`0-muzica-sunete-din-jur`</sub>
+- [ ] Imităm sunetele: onomatopee <sub>`0-muzica-onomatopee`</sub>
+- [ ] Vorbim sau cântăm? Sunete vorbite și sunete cântate <sub>`0-muzica-vorbit-sau-cantat`</sub>
+- [ ] Jucăriile muzicale: toba și lemnele <sub>`0-muzica-jucariile-muzicale`</sub>
+
+**Lung sau scurt, tare sau încet**
+
+- [ ] Sunete lungi și sunete scurte <sub>`0-muzica-lung-scurt`</sub>
+- [ ] Tare, încet sau mediu: nuanțele <sub>`0-muzica-tare-incet`</sub>
+- [ ] Cântec vesel, cântec trist <sub>`0-muzica-vesel-trist`</sub>
+
+**Acompaniem cântecul**
+
+- [ ] Muzica din palme: percuția corporală <sub>`0-muzica-percutia-corporala`</sub>
+- [ ] Acompaniem cântecul cu jucării muzicale și obiecte din clasă <sub>`0-muzica-acompaniament-jucarii`</sub>
+- [ ] Inventăm ritmuri din silabe <sub>`0-muzica-ritmuri-din-silabe`</sub>
+
+**Cântece pentru copii**
+
+- [ ] Cântecele din folclorul copiilor: numărători și jocuri cu cântec <sub>`0-muzica-folclorul-copiilor`</sub>
+- [ ] Colindele <sub>`0-muzica-colinde`</sub>
+
+**Ne mișcăm pe muzică**
+
+- [ ] Ne mișcăm liber pe muzică <sub>`0-muzica-miscari-libere`</sub>
+- [ ] Dansul cu o mișcare care se repetă <sub>`0-muzica-dans-miscare-repetata`</sub>
+
+### Clasa pregătitoare · Educație fizică
+
+0/15 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/54_Educatie%20fizica_CP_II_OMEN.pdf)
+
+**Ora de educație fizică**
+
+- [ ] Ora de educație fizică: echipamentul și regulile, în sală și afară <sub>`0-educatie-fizica-reguli-ora-de-sport`</sub>
+- [ ] Pozițiile drepți, pe loc repaus și șezând <sub>`0-educatie-fizica-drepti-repaus`</sub>
+- [ ] Formații: cerc, semicerc, linie, coloană; întoarceri prin săritură <sub>`0-educatie-fizica-formatii-cerc-linie-coloana`</sub>
+
+**Corpul sănătos**
+
+- [ ] Postura corectă: cum stăm drept <sub>`0-educatie-fizica-postura-corecta`</sub>
+- [ ] Aerul, soarele și respirația corectă <sub>`0-educatie-fizica-aer-soare-respiratie`</sub>
+- [ ] Mișcările corpului: cap, brațe, trunchi, picioare <sub>`0-educatie-fizica-miscarile-segmentelor`</sub>
+
+**Mergem, alergăm, sărim**
+
+- [ ] Mersul și alergarea: pe vârfuri, ghemuit, cu ocolire, cu schimbare de direcție <sub>`0-educatie-fizica-mers-alergare`</sub>
+- [ ] Startul de sus, alergarea de viteză și reacția la semnal <sub>`0-educatie-fizica-start-viteza-reactie`</sub>
+- [ ] Săriturile: pe loc, în lungime, peste obstacole <sub>`0-educatie-fizica-sarituri`</sub>
+- [ ] Pe banca de gimnastică: echilibru, tracțiune, târâre <sub>`0-educatie-fizica-banca-de-gimnastica`</sub>
+
+**Mingea și jocurile**
+
+- [ ] Mingea: prinderea la piept și pasarea <sub>`0-educatie-fizica-mingea-prindere-pasare`</sub>
+- [ ] Exprimăm prin mișcare: echilibru, gimnastică pe muzică, pantomimă <sub>`0-educatie-fizica-gimnastica-pe-muzica`</sub>
+- [ ] Ștafete și jocuri dinamice: respectăm regulile, ne încurajăm <sub>`0-educatie-fizica-stafete-jocuri-reguli`</sub>
+
+**Igienă și siguranță**
+
+- [ ] Igiena după ora de sport și grija pentru echipament <sub>`0-educatie-fizica-igiena-dupa-efort`</sub>
+- [ ] Ne protejăm pe noi și pe colegi <sub>`0-educatie-fizica-protejam-colegii`</sub>
+
+### Clasa I · Comunicare în limba română
+
+7/54 gata · 7 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+
+**Vorbim și ascultăm**
+
+- [ ] Salutăm și ne prezentăm <sub>`1-romana-salutam-ne-prezentam`</sub>
+- [ ] Te rog, aș vrea, eu cred că...: rugămintea, cererea, părerea <sub>`1-romana-rugamintea-cererea-parerea`</sub>
+- [ ] Vorbim pe rând, ascultăm, rămânem la subiect <sub>`1-romana-reguli-de-vorbire`</sub>
+- [ ] Dialog: eu, școala, familia și colegii <sub>`1-romana-dialog-scoala-familie`</sub>
+- [ ] Dialog: desene animate și filme pentru copii <sub>`1-romana-dialog-desene-animate`</sub>
+- [ ] Dialog: pe stradă, în natură, igiena personală <sub>`1-romana-dialog-strada-igiena`</sub>
+- [ ] Ascultăm un text: personaje, întâmplări, adevărat sau fals <sub>`1-romana-ascultam-textul`</sub>
+- [ ] Povestim o întâmplare trăită <sub>`1-romana-povestim-intamplari-traite`</sub>
+- [ ] Repovestim o întâmplare auzită <sub>`1-romana-repovestim`</sub>
+- [ ] Descriem un obiect sau o persoană <sub>`1-romana-descrierea`</sub>
+
+**Propoziția, cuvântul, silaba, sunetul (etapa preabecedară)**
+
+- [x] Propoziția: câte cuvinte are și în ce ordine sunt <sub>`1-romana-propozitia`</sub> → 🎬 `cl1-ordinea-cuvintelor`
+- [x] Cuvântul: un grup de sunete care are înțeles <sub>`1-romana-cuvantul-sunete-inteles`</sub> → 🎬 `cl1-ordinea-cuvintelor`
+- [ ] Silaba: despărțim cuvintele în silabe <sub>`1-romana-silaba`</sub>
+- [ ] Sunetele din cuvânt: primul, ultimul, al câtelea? <sub>`1-romana-sunetele-cuvantului`</sub>
+- [ ] Sunete pe care le putem cânta și sunete care se opresc <sub>`1-romana-sunete-care-se-canta`</sub>
+- [ ] Schimbăm un sunet, se schimbă cuvântul <sub>`1-romana-schimbam-un-sunet`</sub>
+- [ ] Scriem pe liniatura tip I: elementele literelor de mână <sub>`1-romana-liniatura-tip-1`</sub>
+
+**Literele limbii române (abecedarul)**
+
+- [ ] Literele M m și A a <sub>`1-romana-literele-m-a`</sub>
+- [ ] Literele N n și U u <sub>`1-romana-literele-n-u`</sub>
+- [ ] Literele E e și I i <sub>`1-romana-literele-e-i`</sub>
+- [ ] Literele R r și C c <sub>`1-romana-literele-r-c`</sub>
+- [ ] Literele O o și Ă ă <sub>`1-romana-literele-o-a-mic`</sub>
+- [ ] Literele L l și S s <sub>`1-romana-literele-l-s`</sub>
+- [ ] Literele T t și P p <sub>`1-romana-literele-t-p`</sub>
+- [ ] Literele Ș ș, Î î și Â â <sub>`1-romana-literele-s-virgula-i-circumflex`</sub>
+- [ ] Literele Ț ț și D d <sub>`1-romana-literele-t-virgula-d`</sub>
+- [ ] Literele V v și Z z <sub>`1-romana-literele-v-z`</sub>
+- [ ] Literele B b și F f <sub>`1-romana-literele-b-f`</sub>
+- [ ] Literele G g și H h <sub>`1-romana-literele-g-h`</sub>
+- [ ] Literele J j și X x <sub>`1-romana-literele-j-x`</sub>
+- [ ] Literele K k, Q q, W w, Y y (în cuvinte împrumutate) <sub>`1-romana-literele-k-q-w-y`</sub>
+- [x] Grupurile de litere ce, ci, ge, gi <sub>`1-romana-ce-ci-ge-gi`</sub> → 🎬 `cl1-ce-ci-ge-gi`
+- [x] Grupurile de litere che, chi, ghe, ghi <sub>`1-romana-che-chi-ghe-ghi`</sub> → 🎬 `cl1-che-chi`
+- [ ] Citim cuvinte cu oa și ea: soare, seară <sub>`1-romana-cuvinte-cu-oa-ea`</sub>
+- [ ] Citim cuvinte cu ia, ie, ua, uă: iarnă, iepure, piuă, două <sub>`1-romana-cuvinte-cu-ia-ie-ua-ua`</sub>
+- [ ] Alfabetul limbii române <sub>`1-romana-alfabetul`</sub>
+
+**Citim cărți și texte scurte**
+
+- [ ] Citim propoziții: spunem și întrebăm <sub>`1-romana-citim-propozitii`</sub>
+- [ ] Cartea: numerotarea paginilor, orientarea în pagină <sub>`1-romana-cartea-paginile`</sub>
+- [ ] Textul: titlu, autor, alineate <sub>`1-romana-titlu-autor-alineat`</sub>
+- [ ] Înțelegem textul citit: personaje, loc, timp <sub>`1-romana-textul-cine-unde-cand`</sub>
+- [ ] Simboluri și mesaje: M – metrou, P – parcare, I – informații <sub>`1-romana-simboluri`</sub>
+
+**Scriem corect**
+
+- [x] Literă mare la începutul propoziției și al titlului <sub>`1-romana-majuscula-propozitie-titlu`</sub> → 🎬 `cl1-litera-mare`
+- [x] Literă mare la nume de persoane, animale și locuri <sub>`1-romana-majuscula-nume`</sub> → 🎬 `cl1-litera-mare`
+- [x] Punctul și semnul întrebării <sub>`1-romana-punctul-semnul-intrebarii`</sub> → 🎬 `cl1-punctuatie`
+- [ ] Linia de dialog: cine vorbește? <sub>`1-romana-linia-de-dialog`</sub>
+- [ ] Pagina caietului: data, titlul, alineatul <sub>`1-romana-pagina-caietului`</sub>
+- [ ] Copiem, transcriem, scriem după dictare <sub>`1-romana-copiem-transcriem-dictare`</sub>
+
+**Cuvintele și înțelesul lor**
+
+- [ ] Cuvinte cu sens asemănător <sub>`1-romana-sens-asemanator`</sub>
+- [ ] Cuvinte cu sens opus <sub>`1-romana-sens-opus`</sub>
+- [ ] Același cuvânt, înțelesuri diferite: broască, toc, lac <sub>`1-romana-aceeasi-forma`</sub>
+
+**Scriem mesaje**
+
+- [ ] Biletul <sub>`1-romana-biletul`</sub>
+- [ ] Invitația și felicitarea <sub>`1-romana-invitatia-felicitarea`</sub>
+- [ ] Scrisoarea și jurnalul <sub>`1-romana-scrisoarea-jurnalul`</sub>
+- [ ] Scriem 3–5 propoziții despre o întâmplare trăită <sub>`1-romana-scrierea-imaginativa`</sub>
+
+### Clasa I · Matematică și explorarea mediului
+
+10/52 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+
+**Numerele naturale de la 0 la 100**
+
+- [x] Numerele până la 31: zeci și unități; comparăm cu <, >, = <sub>`1-matematica-numere-0-31`</sub> → 🎬 `cl1-zeci-unitati`
+- [ ] Zecile întregi: 10, 20, 30, …, 100 <sub>`1-matematica-zeci-intregi-numere`</sub>
+- [ ] Numerele de la 31 la 100: formare, citire, scriere <sub>`1-matematica-numere-31-100`</sub>
+- [ ] Comparăm numerele până la 100 <sub>`1-matematica-comparare-0-100`</sub>
+- [x] Ordonăm numerele până la 100 pe axa numerelor <sub>`1-matematica-ordonare-axa-0-100`</sub> → 🎬 `cl1-vecini`
+- [ ] Numere pare și numere impare <sub>`1-matematica-pare-impare`</sub>
+- [ ] Rotunjim la zeci și estimăm <sub>`1-matematica-rotunjire-zeci`</sub>
+
+**Adunarea și scăderea în concentrul 0–100**
+
+- [ ] Adunarea și scăderea până la 10; termenii, suma, diferența <sub>`1-matematica-adunare-scadere-0-10`</sub>
+- [ ] Adunarea: schimbăm ordinea, grupăm termenii, adunăm cu 0 <sub>`1-matematica-proprietati-adunare`</sub>
+- [ ] Adunarea și scăderea până la 20, fără trecere peste 10 <sub>`1-matematica-adunare-scadere-0-20-fara`</sub>
+- [x] Adunarea cu trecere peste 10: facem întâi 10 <sub>`1-matematica-adunare-0-20-cu`</sub> → 🎬 `peste-10`
+- [x] Scăderea cu trecere peste 10: coborâm întâi la 10 <sub>`1-matematica-scadere-0-20-cu`</sub> → 🎬 `cl1-scadere-20`
+- [x] Adunăm și scădem zeci întregi <sub>`1-matematica-zeci-intregi`</sub> → 🎬 `cl1-zeci-intregi`
+- [ ] Adunarea până la 100, fără trecere peste ordin (în scris) <sub>`1-matematica-adunare-0-100-fara`</sub>
+- [ ] Scăderea până la 100, fără trecere peste ordin (în scris) <sub>`1-matematica-scadere-0-100-fara`</sub>
+- [ ] Adunarea până la 100, cu trecere peste ordin <sub>`1-matematica-adunare-0-100-cu`</sub>
+- [ ] Scăderea până la 100, cu trecere peste ordin <sub>`1-matematica-scadere-0-100-cu`</sub>
+- [ ] Verificăm: proba adunării și proba scăderii <sub>`1-matematica-proba`</sub>
+- [ ] Numărul care lipsește: metoda balanței <sub>`1-matematica-termen-necunoscut`</sub>
+- [ ] Adunări repetate și scăderi repetate (grupuri egale) <sub>`1-matematica-adunari-repetate`</sub>
+
+**Probleme**
+
+- [x] Probleme care se rezolvă printr-o operație <sub>`1-matematica-probleme-o-operatie`</sub> → 🎬 `cl1-probleme`
+- [ ] Probleme care se rezolvă prin două operații <sub>`1-matematica-probleme-doua-operatii`</sub>
+- [ ] Compunem probleme după imagini <sub>`1-matematica-compunem-probleme`</sub>
+
+**Orientare spațială, figuri și corpuri**
+
+- [ ] Poziții: vertical, orizontal, oblic; interior și exterior <sub>`1-matematica-pozitii-interior-exterior`</sub>
+- [ ] Figurile plane: pătrat, dreptunghi, triunghi, cerc – le desenăm <sub>`1-matematica-figuri-plane`</sub>
+- [ ] Cubul, cuboidul, cilindrul și sfera: fețele lor <sub>`1-matematica-corpuri-fete`</sub>
+
+**Măsurări**
+
+- [ ] Măsurăm cu rigla: centimetrul (1 m = 100 cm) <sub>`1-matematica-centimetrul`</sub>
+- [ ] Capacitatea: plin, gol, cu paharul; litrul <sub>`1-matematica-capacitatea-litrul`</sub>
+- [x] Ceasul: ora fixă <sub>`1-matematica-ceasul-ora-fixa`</sub> → 🎬 `cl1-ceasul`
+- [x] Ceasul: jumătatea de oră <sub>`1-matematica-ceasul-jumatate`</sub> → 🎬 `cl1-ceasul`
+- [ ] Ziua și săptămâna: cât durează <sub>`1-matematica-ziua-saptamana`</sub>
+- [ ] Luna și anul: calendarul meu <sub>`1-matematica-luna-anul-calendar`</sub>
+- [ ] Anotimpurile: cât durează și ce luni au <sub>`1-matematica-anotimpuri-durata`</sub>
+- [ ] Leul și banul: monede și bancnote până la 100 de lei <sub>`1-matematica-leul-banul`</sub>
+- [ ] La piață: schimburi echivalente și cumpărături până la 100 de lei <sub>`1-matematica-schimburi-0-100`</sub>
+
+**Date, regularități și logică**
+
+- [ ] Colectăm, citim și înregistrăm date <sub>`1-matematica-date-colectare`</sub>
+- [ ] Sortăm după două criterii <sub>`1-matematica-sortare-doua-criterii`</sub>
+- [ ] Șiruri de numere și obiecte după o regulă <sub>`1-matematica-siruri-reguli`</sub>
+- [ ] Jocuri cu „și”, „sau”, „nu” <sub>`1-matematica-si-sau-nu`</sub>
+
+**Corpul omenesc**
+
+- [ ] Scheletul omului <sub>`1-matematica-scheletul`</sub>
+- [ ] Organele corpului: creierul și inima <sub>`1-matematica-creierul-inima`</sub>
+- [ ] Organele corpului: plămânii, stomacul și rinichii <sub>`1-matematica-plamanii-stomacul-rinichii`</sub>
+
+**Plante și animale**
+
+- [ ] La ce folosesc rădăcina, tulpina, frunza, floarea și fructul <sub>`1-matematica-rolul-partilor-plantei`</sub>
+- [ ] Scheletul și organele animalelor <sub>`1-matematica-scheletul-organele-animalelor`</sub>
+
+**Pământul și Universul**
+
+- [x] Apa îngheață și gheața se topește <sub>`1-matematica-topire-solidificare`</sub> → 🎬 `stiinte-apa`
+- [x] Apa fierbe, se evaporă și se condensează <sub>`1-matematica-evaporare-condensare`</sub> → 🎬 `stiinte-apa`
+- [ ] Soarele: sursă de căldură și lumină <sub>`1-matematica-soarele`</sub>
+
+**Forțe, energie și sunete**
+
+- [ ] De ce cad lucrurile? Căderea liberă a corpurilor <sub>`1-matematica-caderea-libera`</sub>
+- [ ] Forme de energie: lumina, căldura, electricitatea <sub>`1-matematica-forme-energie`</sub>
+- [ ] Surse de energie: soarele, apa, vântul, cărbunii, petrolul <sub>`1-matematica-surse-energie`</sub>
+- [ ] Cum se produce și cum călătorește sunetul <sub>`1-matematica-sunetul-propagare`</sub>
+- [ ] Îngrijim natura: spațiul verde și refolosirea materialelor <sub>`1-matematica-ingrijim-natura`</sub>
+
+### Clasa I · Dezvoltare personală
+
+0/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf)
+
+**Autocunoaștere și igienă**
+
+- [ ] Cine sunt eu? Ce știu să fac bine și ce vreau să învăț <sub>`1-dezvoltare-puncte-tari`</sub>
+- [ ] Reguli de igienă acasă și la școală <sub>`1-dezvoltare-igiena-acasa-scoala`</sub>
+
+**Emoții, comunicare, prietenie**
+
+- [ ] Emoțiile se văd: fața, corpul și vocea <sub>`1-dezvoltare-emotiile-se-vad`</sub>
+- [ ] Comunicăm cu și fără cuvinte <sub>`1-dezvoltare-comunicam-fara-cuvinte`</sub>
+- [ ] Ce înseamnă să fii un bun prieten? <sub>`1-dezvoltare-bun-prieten`</sub>
+
+**Învățare și meserii**
+
+- [ ] Sarcinile mele la școală și acasă: cât durează, cum le termin <sub>`1-dezvoltare-sarcini-de-lucru`</sub>
+- [ ] De ce învăț? Învățăm și din greșeli <sub>`1-dezvoltare-de-ce-invat`</sub>
+- [ ] Meserii cunoscute: ce fac oamenii, cu ce unelte, unde lucrează <sub>`1-dezvoltare-meserii-cunoscute`</sub>
+
+### Clasa I · Comunicare în limba modernă 1
+
+2/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
+
+**Saluturi și prezentări**
+
+- [x] Saluturile zilei: Bună dimineața, Bună ziua, Bună seara, La revedere <sub>`1-limba-moderna-saluturile-zilei`</sub> → 🎬 `franceza-salut`
+- [ ] Prezentarea: eu și prietenul meu (unde locuiesc, ce îmi place) <sub>`1-limba-moderna-prezentam-pe-cineva`</sub>
+
+**Lumea din jur**
+
+- [x] Culorile <sub>`1-limba-moderna-culorile`</sub> → 🎬 `germana-culori`
+- [ ] Animalele preferate <sub>`1-limba-moderna-animalele-preferate`</sub>
+- [ ] Aici, acolo, la stânga, la dreapta <sub>`1-limba-moderna-aici-acolo-stanga-dreapta`</sub>
+- [ ] Dă-mi, te rog! Cerem politicos un obiect <sub>`1-limba-moderna-da-mi-te-rog`</sub>
+- [ ] Instrucțiuni și pantomimă: Hai să sărim! Hai să dansăm! <sub>`1-limba-moderna-instructiuni-pantomima`</sub>
+
+**Cântece, poezii, sărbători**
+
+- [ ] Cântece, poezii și sărbători <sub>`1-limba-moderna-cantece-sarbatori`</sub>
+
+### Clasa I · Arte vizuale și abilități practice
+
+0/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/37_AVAB_CP_II_OMEN.pdf)
+
+**Privim și înțelegem imagini**
+
+- [ ] Detaliile unei imagini; forme plane și forme spațiale <sub>`1-arte-detalii-forme-plane-spatiale`</sub>
+
+**Desen și pictură**
+
+- [ ] Hașurarea și decorațiile care pregătesc scrisul <sub>`1-arte-hasurare-caligrafie`</sub>
+- [ ] Pata de culoare în compoziții: ștampilare, tamponare, pulverizare <sub>`1-arte-pata-tehnici-variate`</sub>
+
+**Modelaj și colaj**
+
+- [ ] Modelajul: forma și volumul <sub>`1-arte-modelaj-forma-volum`</sub>
+- [ ] Colaje plane și în relief: decupare, rulare, împletire <sub>`1-arte-colaj-plan-relief`</sub>
+
+**Confecții și jucării**
+
+- [ ] Coasem un nasture și țesem cu benzi de hârtie <sub>`1-arte-cusut-tesut`</sub>
+- [ ] Păpuși pe băț și decoruri pentru teatrul de păpuși <sub>`1-arte-papusi-teatru`</sub>
+
+**Foto-film**
+
+- [ ] Fotografii și filme scurte <sub>`1-arte-fotografii-filme-scurte`</sub>
+
+### Clasa I · Muzică și mișcare
+
+0/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf)
+
+**Cântăm împreună**
+
+- [ ] Cântăm frumos: poziția, tonul, dicția, sincronizarea <sub>`1-muzica-cantam-frumos`</sub>
+- [ ] Solist și cor, grupe care alternează <sub>`1-muzica-solist-cor`</sub>
+
+**Ascultăm sunetele**
+
+- [ ] Sunetele străzii, ale clasei și ale naturii <sub>`1-muzica-sunetele-strazii-naturii`</sub>
+- [ ] Cine cântă? Voce de bărbat, de femeie, de copil sau un instrument <sub>`1-muzica-cine-canta`</sub>
+- [ ] Jucăriile muzicale: tobița, triangul, maracasul, clopoțelul, tamburina <sub>`1-muzica-jucariile-muzicale`</sub>
+
+**Ritmul**
+
+- [ ] Sunete lungi și sunete scurte: jocul animalelor <sub>`1-muzica-lung-scurt`</sub>
+- [ ] Repede sau lent? Tempoul <sub>`1-muzica-repede-lent`</sub>
+- [ ] Bătem ritmul cântecului <sub>`1-muzica-batem-ritmul`</sub>
+- [ ] Improvizăm împreună: ritmuri și mici melodii <sub>`1-muzica-improvizam`</sub>
+
+**Melodia și interpretarea**
+
+- [ ] Sunete înalte și sunete joase <sub>`1-muzica-inalt-jos`</sub>
+- [ ] Tare, încet sau mediu: nuanțele <sub>`1-muzica-tare-incet`</sub>
+- [ ] Cântec vesel, cântec trist: ne mișcăm după caracterul muzicii <sub>`1-muzica-vesel-trist`</sub>
+- [ ] Cântece din folclorul copiilor, numărători și colinde <sub>`1-muzica-folclor-colinde`</sub>
+
+**Jucării muzicale făcute de noi**
+
+- [ ] Facem jucării muzicale din materiale refolosibile <sub>`1-muzica-jucarii-refolosibile`</sub>
+
+**Mișcare pe muzică**
+
+- [ ] Mișcări sugerate de text și de ritm <sub>`1-muzica-miscari-text-ritm`</sub>
+- [ ] Dansul cu pași egali <sub>`1-muzica-dansul`</sub>
+
+### Clasa I · Educație fizică
+
+0/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/54_Educatie%20fizica_CP_II_OMEN.pdf)
+
+**Organizare și pregătire**
+
+- [ ] Formații: în linie pe unul și pe două rânduri, în coloană câte unul <sub>`1-educatie-fizica-formatii-randuri`</sub>
+- [ ] Încălzirea: de ce pregătim corpul pentru efort <sub>`1-educatie-fizica-incalzirea`</sub>
+
+**Corpul sănătos**
+
+- [ ] Pozițiile de bază și postura corectă <sub>`1-educatie-fizica-pozitii-postura`</sub>
+- [ ] Complexul de dezvoltare fizică: exercițiile în ordine <sub>`1-educatie-fizica-complexul-de-dezvoltare-fizica`</sub>
+- [ ] Aerul și apa, prieteni ai sănătății; echipamentul după vreme <sub>`1-educatie-fizica-aer-apa-echipament`</sub>
+
+**Deprinderi de locomoție, manipulare și stabilitate**
+
+- [ ] Viteza de reacție: pornim la semnal văzut, auzit sau atins <sub>`1-educatie-fizica-viteza-de-reactie`</sub>
+- [ ] Mers fandat, alergare cu obiecte, sărituri de pe unul și ambele picioare <sub>`1-educatie-fizica-mers-alergare-sarituri`</sub>
+- [ ] Parcursul aplicativ: echilibru, escaladare, cățărare, târâre, tracțiune <sub>`1-educatie-fizica-catarare-escaladare-tarare`</sub>
+- [ ] Aruncăm, rostogolim, prindem și lovim mingea <sub>`1-educatie-fizica-aruncare-prindere-lovire`</sub>
+
+**Sporturi**
+
+- [ ] Atletism: alergarea de rezistență, startul din picioare, aruncarea mingii de oină <sub>`1-educatie-fizica-atletism`</sub>
+- [ ] Gimnastică acrobatică: cumpăna, semisfoara, podul, rulări, rostogolirea <sub>`1-educatie-fizica-gimnastica-acrobatica`</sub>
+- [ ] Gimnastică ritmică și aerobică pe muzică <sub>`1-educatie-fizica-ritmica-aerobica`</sub>
+- [ ] Jocuri cu mingea: minibaschet, minifotbal, minihandbal – reguli de bază <sub>`1-educatie-fizica-jocuri-sportive-minge`</sub>
+- [ ] Sporturi cu racheta și sporturile anotimpurilor <sub>`1-educatie-fizica-racheta-sporturi-sezon`</sub>
+
+**Echipa, igiena și siguranța**
+
+- [ ] Roluri în echipă și fair-play: combativ, dar nu agresiv <sub>`1-educatie-fizica-roluri-fair-play`</sub>
+- [ ] Igiena echipamentului și prevenirea accidentelor <sub>`1-educatie-fizica-igiena-echipament-accidente`</sub>
+
+### Clasa a II-a · Comunicare în limba română
+
+5/48 gata · 6 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+
+**Comunicăm politicos**
+
+- [ ] Mă prezint și îl prezint pe colegul meu <sub>`2-romana-ne-prezentam-prezentam-pe-cineva`</sub>
+- [ ] Cerem și dăm informații <sub>`2-romana-cerem-dam-informatii`</sub>
+- [ ] Părerea mea: formulăm o idee, o opinie, o solicitare <sub>`2-romana-parerea-mea`</sub>
+- [ ] Cuvintele politeții: salutul, cererea, respectarea opiniei celuilalt <sub>`2-romana-politetea-verbala`</sub>
+- [ ] Dialogul: cum îl începem, îl continuăm și îl încheiem <sub>`2-romana-dialogul-incepe-continua-incheie`</sub>
+- [ ] Dialog: mediul înconjurător, curățenia în clasă și acasă <sub>`2-romana-dialog-mediu-igiena`</sub>
+- [ ] Cum ne purtăm în autobuz și la spectacol <sub>`2-romana-comportarea-autobuz-spectacol`</sub>
+
+**Povestim și descriem**
+
+- [ ] Ascultăm un text: personaje, loc, timp, ordinea întâmplărilor <sub>`2-romana-ascultam-textul`</sub>
+- [ ] Povestim întâmplări trăite sau observate <sub>`2-romana-povestim-intamplari`</sub>
+- [ ] Repovestim un text citit <sub>`2-romana-repovestim-textul-citit`</sub>
+- [ ] Descriem un obiect, un fenomen, o persoană <sub>`2-romana-descriem`</sub>
+- [ ] Legăm propozițiile: și, atunci, însă, deoarece, dacă <sub>`2-romana-cuvinte-de-legatura`</sub>
+- [ ] Vorbim corect: unul sau mai mulți, el sau ea <sub>`2-romana-acordul`</sub>
+- [ ] Pronunție clară și intonație: propoziția exclamativă <sub>`2-romana-intonatia-exclamativa`</sub>
+
+**Sunete, silabe, cuvinte, propoziții**
+
+- [x] Sunetele limbii române: vocale și consoane <sub>`2-romana-vocale-consoane`</sub> → 🎬 `cl1-vocale`
+- [ ] Alfabetul și ordinea alfabetică <sub>`2-romana-alfabetul-ordinea-alfabetica`</sub>
+- [x] Despărțirea cuvintelor în silabe la capăt de rând <sub>`2-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl2-despartire-silabe`
+- [ ] Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte <sub>`2-romana-jocuri-cu-cuvinte`</sub>
+- [ ] Propoziția crescătoare: adăugăm, scoatem, mutăm cuvinte <sub>`2-romana-propozitia-creste`</sub>
+- [x] Cuvinte cu sens asemănător <sub>`2-romana-sens-asemanator`</sub> → 🎬 `cl2-sinonime`
+- [x] Cuvinte cu sens opus <sub>`2-romana-sens-opus`</sub> → 🎬 `romana-antonime`
+- [ ] Cuvinte care se scriu la fel, dar înseamnă altceva <sub>`2-romana-aceeasi-forma`</sub>
+
+**Citim texte**
+
+- [ ] Cuprinsul unei cărți <sub>`2-romana-cuprinsul-cartii`</sub>
+- [ ] Textul: titlu, autor, alineate, așezare în pagină <sub>`2-romana-textul-titlu-autor-alineate`</sub>
+- [ ] Citim cu intonație: punctul, întrebarea, exclamarea, dialogul <sub>`2-romana-citim-cu-intonatie`</sub>
+- [ ] Textul narativ: personajele <sub>`2-romana-textul-narativ-personaje`</sub>
+- [ ] Textul narativ: povestim ce am citit <sub>`2-romana-textul-narativ-povestirea`</sub>
+- [ ] Textul liric: poezii despre copilărie <sub>`2-romana-textul-liric`</sub>
+- [ ] Textul informativ: aflăm lucruri adevărate <sub>`2-romana-textul-informativ`</sub>
+- [ ] Simboluri, semne și coduri <sub>`2-romana-simboluri-si-coduri`</sub>
+
+**Scriem corect**
+
+- [ ] Recapitulăm grupurile ce, ci, ge, gi, che, chi, ghe, ghi <sub>`2-romana-grupurile-de-litere`</sub>
+- [ ] m înainte de p și b <sub>`2-romana-m-inainte-de-p-b`</sub>
+- [ ] Scriem corect cuvinte cu oa, ea, ia, ie, ua, uă <sub>`2-romana-diftongi`</sub>
+- [ ] â sau î? <sub>`2-romana-a-i-din`</sub>
+- [ ] Litera x: cs sau gz <sub>`2-romana-litera-x`</sub>
+- [ ] într-un, într-o, dintr-un, dintr-o <sub>`2-romana-intr-un-dintr-un`</sub>
+- [x] sa sau s-a? sau sau s-au? <sub>`2-romana-sa-s-a-sau-s-au`</sub> → 🎬 `cl2-ortograme`
+- [ ] Semnul exclamării <sub>`2-romana-semnul-exclamarii`</sub>
+- [ ] Virgula: când chemăm pe cineva și când enumerăm <sub>`2-romana-virgula`</sub>
+- [ ] Două puncte <sub>`2-romana-doua-puncte`</sub>
+- [ ] Pagina caietului: tip II, dictando, titlu, autor, alineat <sub>`2-romana-pagina-caietului`</sub>
+- [ ] Copiere, transcriere, dictare <sub>`2-romana-copiere-transcriere-dictare`</sub>
+
+**Scriem mesaje și texte**
+
+- [ ] Biletul de mulțumire, de informare, de solicitare <sub>`2-romana-biletul`</sub>
+- [ ] Felicitarea <sub>`2-romana-felicitarea`</sub>
+- [ ] Afișul <sub>`2-romana-afisul`</sub>
+- [ ] Răspundem în scris la întrebări <sub>`2-romana-raspundem-in-scris`</sub>
+- [ ] Compunem 3–7 propoziții după imagini sau după întrebări <sub>`2-romana-compunerea`</sub>
+- [ ] Cartea, ziarul sau revista clasei <sub>`2-romana-revista-clasei`</sub>
+
+### Clasa a II-a · Matematică și explorarea mediului
+
+8/60 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+
+**Numerele naturale de la 0 la 1000**
+
+- [ ] Numerele până la 100, scrise cu cifre și cu litere <sub>`2-matematica-numere-0-100-litere`</sub>
+- [ ] Sutele întregi: 100, 200, …, 1000 <sub>`2-matematica-sute-intregi`</sub>
+- [ ] Numerele de trei cifre: sute, zeci, unități <sub>`2-matematica-numere-trei-cifre`</sub>
+- [ ] Comparăm numerele până la 1000 <sub>`2-matematica-comparare-0-1000`</sub>
+- [ ] Ordonăm numerele până la 1000; axa numerelor <sub>`2-matematica-ordonare-0-1000`</sub>
+- [x] Numere pare și impare până la 1000 <sub>`2-matematica-pare-impare`</sub> → 🎬 `cl2-pare-impare`
+- [ ] Rotunjim la zeci și la sute; estimăm rezultatul <sub>`2-matematica-rotunjire-zeci-sute`</sub>
+
+**Adunarea și scăderea în concentrul 0–1000**
+
+- [ ] Adunăm și scădem sute și zeci întregi <sub>`2-matematica-sute-zeci-intregi`</sub>
+- [ ] Adunarea până la 1000, fără trecere peste ordin <sub>`2-matematica-adunare-0-1000-fara`</sub>
+- [ ] Scăderea până la 1000, fără trecere peste ordin <sub>`2-matematica-scadere-0-1000-fara`</sub>
+- [ ] Adunarea până la 1000, cu trecere peste ordin <sub>`2-matematica-adunare-0-1000-cu`</sub>
+- [ ] Scăderea până la 1000, cu trecere peste ordin <sub>`2-matematica-scadere-0-1000-cu`</sub>
+- [x] Aflăm termenul necunoscut <sub>`2-matematica-termen-necunoscut`</sub> → 🎬 `cl2-termen-necunoscut`
+
+**Înmulțirea și împărțirea în concentrul 0–100**
+
+- [x] Înmulțirea ca adunare repetată: factori și produs <sub>`2-matematica-inmultirea-adunare-repetata`</sub> → 🎬 `cl2-inmultirea`
+- [ ] Înmulțirea: schimbăm ordinea factorilor; înmulțim cu 1 și cu 0 <sub>`2-matematica-proprietati-inmultire`</sub>
+- [ ] Înmulțirea cu 2 și cu 3 <sub>`2-matematica-inmultire-2-3`</sub>
+- [ ] Înmulțirea cu 4 și cu 5 <sub>`2-matematica-inmultire-4-5`</sub>
+- [ ] Înmulțirea cu 6 și cu 7 <sub>`2-matematica-inmultire-6-7`</sub>
+- [ ] Înmulțirea cu 8, cu 9 și cu 10 <sub>`2-matematica-inmultire-8-9-10`</sub>
+- [x] Împărțirea: împărțim în părți egale (scăderi repetate) <sub>`2-matematica-impartirea-parti-egale`</sub> → 🎬 `cl2-impartire`
+- [ ] Împărțim folosind tabla înmulțirii <sub>`2-matematica-impartirea-cu-inmultirea`</sub>
+- [x] Proba înmulțirii și proba împărțirii <sub>`2-matematica-proba-inmultirii-impartirii`</sub> → 🎬 `cl2-impartire`
+- [ ] Ordinea efectuării operațiilor <sub>`2-matematica-ordinea-operatiilor`</sub>
+- [ ] Jumătatea și sfertul: ½ și ¼; dublul <sub>`2-matematica-jumatate-sfert`</sub>
+- [ ] Fracții echivalente: ½ = 2/4 <sub>`2-matematica-fractii-echivalente`</sub>
+
+**Probleme**
+
+- [ ] Probleme cu una sau două operații de adunare și scădere <sub>`2-matematica-probleme-adunare-scadere`</sub>
+- [ ] Probleme cu înmulțire și împărțire <sub>`2-matematica-probleme-inmultire-impartire`</sub>
+- [ ] Probleme cu mai multe operații; compunem probleme <sub>`2-matematica-probleme-mai-multe-operatii`</sub>
+
+**Figuri și corpuri geometrice**
+
+- [ ] Unde se află? Rânduri, coloane și repere <sub>`2-matematica-localizare-rand-coloana`</sub>
+- [ ] Figurile plane, semicercul și axa de simetrie <sub>`2-matematica-figuri-semicerc-simetrie`</sub>
+- [x] Cub, cuboid, cilindru, sferă, con: le construim din desfășurare <sub>`2-matematica-corpuri-desfasurare`</sub> → 🎬 `cl2-corpuri`
+
+**Măsurări**
+
+- [ ] Lungimea: metrul, centimetrul, milimetrul <sub>`2-matematica-metrul-cm-mm`</sub>
+- [ ] Capacitatea: litrul și mililitrul <sub>`2-matematica-litrul-mililitrul`</sub>
+- [ ] Masa: kilogramul, gramul; cântarul și balanța <sub>`2-matematica-kilogramul-gramul`</sub>
+- [ ] Ora și minutele: 1 oră = 60 de minute, din 5 în 5 <sub>`2-matematica-ora-minutul`</sub>
+- [ ] Jumătatea de oră și sfertul de oră <sub>`2-matematica-jumatate-sfert-ora`</sub>
+- [ ] Calendarul: alaltăieri, ieri, azi, mâine, poimâine; săptămâna, luna, anul <sub>`2-matematica-calendarul`</sub>
+- [ ] Anotimpurile și lunile lor <sub>`2-matematica-anotimpuri-luni`</sub>
+- [ ] Leul: bancnotele de 200 și 500 de lei; schimburi până la 1000 <sub>`2-matematica-lei-200-500`</sub>
+- [ ] Euro și cenții <sub>`2-matematica-euro`</sub>
+
+**Date, regularități și logică**
+
+- [ ] Organizăm datele în tabele <sub>`2-matematica-tabele`</sub>
+- [ ] Graficul cu bare <sub>`2-matematica-grafice-bare`</sub>
+- [x] Șiruri cu regulă până la 1000 <sub>`2-matematica-siruri-reguli`</sub> → 🎬 `logica-siruri`
+- [ ] Gândim logic: „și”, „sau”, „nu” <sub>`2-matematica-si-sau-nu`</sub>
+
+**Corpul omenesc și sănătatea**
+
+- [ ] Sănătatea: alimentația sănătoasă <sub>`2-matematica-alimentatie-sanatoasa`</sub>
+- [ ] Sănătatea: igiena personală și mișcarea <sub>`2-matematica-igiena-miscare`</sub>
+- [ ] Bolile provocate de virusuri: cum ne ferim și cum ne tratăm <sub>`2-matematica-boli-virusuri`</sub>
+
+**Viețuitoarele și mediile de viață**
+
+- [ ] Ce au în comun viețuitoarele: cresc, se înmulțesc, au nevoie de aer, hrană și apă <sub>`2-matematica-ce-au-in-comun-vietuitoarele`</sub>
+- [ ] Mediul de viață: lacul, iazul, balta <sub>`2-matematica-balta-lacul`</sub>
+- [ ] Mediul de viață: pădurea <sub>`2-matematica-padurea`</sub>
+- [ ] Delta Dunării și Marea Neagră <sub>`2-matematica-delta-marea-neagra`</sub>
+- [ ] Deșertul, Polul Nord și Polul Sud <sub>`2-matematica-desertul-polii`</sub>
+- [ ] Ocrotim mediile de viață: reguli în pădure și la picnic <sub>`2-matematica-ocrotim-mediul`</sub>
+
+**Pământul și Universul**
+
+- [ ] Pământul: uscat, apă și atmosferă (aerul) <sub>`2-matematica-uscat-apa-aer`</sub>
+- [ ] Formele de relief: munți, dealuri, câmpii <sub>`2-matematica-forme-de-relief`</sub>
+- [x] Planetele Sistemului Solar <sub>`2-matematica-sistemul-solar`</sub> → 🎬 `cultura-spatiul`
+- [ ] De ce se fac zi și noapte? <sub>`2-matematica-zi-noapte`</sub>
+
+**Forțe, electricitate și sunete**
+
+- [ ] Magneții: atracție și respingere <sub>`2-matematica-magnetii`</sub>
+- [ ] Ce conduce electricitatea? Conductori și izolatori <sub>`2-matematica-conductori-izolatori`</sub>
+- [ ] Sunete tari și sunete încete <sub>`2-matematica-sunete-tari-incete`</sub>
+
+### Clasa a II-a · Dezvoltare personală
+
+1/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf)
+
+**Eu, ceilalți și sănătatea**
+
+- [ ] Eu și ceilalți: asemănări, deosebiri; fiecare este unic <sub>`2-dezvoltare-fiecare-e-unic`</sub>
+- [ ] Igiena în orice situație și sănătatea noastră <sub>`2-dezvoltare-igiena-si-sanatatea`</sub>
+
+**Emoții și relații**
+
+- [x] Emoțiile și comportamentul: le exprimăm sănătos <sub>`2-dezvoltare-emotii-si-comportamente`</sub> → 🎬 `dezvoltare-emotii`
+- [ ] Ascultarea activă: contact vizual, postură, voce <sub>`2-dezvoltare-ascultarea-activa`</sub>
+- [ ] Respect, cooperare și compromis în prietenie <sub>`2-dezvoltare-respectul-cooperarea`</sub>
+
+**Timpul, învățarea și meseriile**
+
+- [ ] Cum folosim timpul? Programul meu zilnic <sub>`2-dezvoltare-programul-zilnic`</sub>
+- [ ] Ce mă ajută și ce mă încurcă atunci când învăț <sub>`2-dezvoltare-ce-ma-ajuta-sa-invat`</sub>
+- [ ] La ce folosesc meseriile? <sub>`2-dezvoltare-la-ce-folosesc-meseriile`</sub>
+
+### Clasa a II-a · Comunicare în limba modernă 1
+
+1/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/24_CL_moderna_CP_II_OMEN.pdf)
+
+**Prezentăm pe cineva**
+
+- [x] Prezentăm o persoană sau un personaj: nume, vârstă, ce îi place <sub>`2-limba-moderna-prezentam-o-persoana`</sub> → 🎬 `engleza-food`
+
+**Unde este?**
+
+- [ ] Unde este? Pe, sub, în <sub>`2-limba-moderna-pe-sub-in`</sub>
+- [ ] În fața și în spatele: desenăm după instrucțiuni <sub>`2-limba-moderna-in-fata-in-spatele`</sub>
+
+**Descriem și întrebăm**
+
+- [ ] Mare sau mic? Lung, scurt, înalt, scund <sub>`2-limba-moderna-mare-mic-lung-scurt`</sub>
+- [ ] Cine are…? Ce ai în mână? Întrebăm și răspundem <sub>`2-limba-moderna-cine-are`</sub>
+- [ ] Instrucțiuni pentru grup; activitățile mele la școală și acasă <sub>`2-limba-moderna-acasa-si-la-scoala`</sub>
+
+**Felicitări, cântece, concursuri**
+
+- [ ] Felicitarea: La mulți ani! Crăciun fericit! <sub>`2-limba-moderna-felicitarea`</sub>
+- [ ] Cântece, rime trăsnite și concursuri <sub>`2-limba-moderna-cantece-rime-concursuri`</sub>
+
+### Clasa a II-a · Arte vizuale și abilități practice
+
+0/15 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/37_AVAB_CP_II_OMEN.pdf)
+
+**Mesaje vizuale și opere de artă**
+
+- [ ] Mesaj practic și mesaj artistic <sub>`2-arte-mesaj-practic-artistic`</sub>
+- [ ] Ce exprimă liniile și punctele într-o operă de artă <sub>`2-arte-linia-punctul-in-opere`</sub>
+- [ ] Ce exprimă culorile și formele în tablouri <sub>`2-arte-ce-exprima-culorile`</sub>
+- [ ] Artiști români și lucrările lor <sub>`2-arte-artisti-romani`</sub>
+
+**Desen și pictură**
+
+- [ ] Desenul: stilizare și gravură <sub>`2-arte-stilizare-gravura`</sub>
+- [ ] Pata plată și pata vibrată <sub>`2-arte-pata-plata-vibrata`</sub>
+- [ ] Pictăm pe pânză, sticlă, lemn și ceramică <sub>`2-arte-suporturi-pictura`</sub>
+- [ ] Chipul meu fericit, chipul meu trist <sub>`2-arte-chipul-meu-emotii`</sub>
+
+**Modelaj**
+
+- [ ] Modelaj din cocă: incizie, armături, gol și plin <sub>`2-arte-coca-incizie-armaturi`</sub>
+
+**Hârtie, textile și materiale din natură**
+
+- [ ] Origami și tangram: îndoim și împletim hârtia <sub>`2-arte-origami-tangram`</sub>
+- [ ] Quilling: fâșii de hârtie rulate <sub>`2-arte-quilling`</sub>
+- [ ] Puncte de coasere și țesutul cu fire <sub>`2-arte-puncte-coasere-tesut`</sub>
+- [ ] Felicitări și invitații cu plante presate <sub>`2-arte-felicitari-plante-presate`</sub>
+- [ ] Machetă după o poveste: căsuțele celor trei purceluși <sub>`2-arte-macheta-poveste`</sub>
+
+**Foto-film**
+
+- [ ] Fotografii și filme scurte; ce ne transmite un film <sub>`2-arte-fotografii-filme`</sub>
+
+### Clasa a II-a · Muzică și mișcare
+
+1/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf)
+
+**Cântăm și dirijăm**
+
+- [ ] Cântăm în colectiv, în grupuri mici și individual <sub>`2-muzica-cantam-in-grup`</sub>
+- [ ] Dirijăm cântecul: dirijatul intuitiv <sub>`2-muzica-dirijatul-intuitiv`</sub>
+- [ ] Solist și cor, lanț, dialog, grupe alternative <sub>`2-muzica-solist-cor-lant-dialog`</sub>
+- [ ] Cântăm în gând: audiția interioară <sub>`2-muzica-auditia-interioara`</sub>
+
+**Sunete și instrumente**
+
+- [x] Ghicește instrumentul: toba, pianul, vioara. De unde se aude sunetul? <sub>`2-muzica-ghiceste-instrumentul`</sub> → 🎬 `muzica-instrumente`
+
+**Ritmul**
+
+- [ ] Sunet lung, sunet scurt: le arătăm cu jetoane <sub>`2-muzica-lung-scurt-jetoane`</sub>
+- [ ] Sunete egale și pauza <sub>`2-muzica-sunete-egale-pauza`</sub>
+- [ ] Marcăm ritmul și timpii egali <sub>`2-muzica-marcam-ritmul`</sub>
+- [ ] Improvizăm ritmuri și mici melodii <sub>`2-muzica-improvizam`</sub>
+
+**Melodia**
+
+- [ ] Sunete înalte, sunete joase: mersul melodiei <sub>`2-muzica-inalt-jos-mersul-melodiei`</sub>
+- [ ] Strofa și refrenul <sub>`2-muzica-strofa-refren`</sub>
+- [ ] Folclorul copiilor și colindele <sub>`2-muzica-folclor-colinde`</sub>
+
+**Interpretarea**
+
+- [ ] Tare, încet, mediu; vesel sau trist <sub>`2-muzica-nuante-caracter`</sub>
+
+**Orchestra de jucării**
+
+- [ ] Orchestra de jucării și jucăriile din materiale naturale <sub>`2-muzica-orchestra-jucarii`</sub>
+
+**Mișcare pe muzică**
+
+- [ ] Marșul: pasul cadențat <sub>`2-muzica-marsul`</sub>
+- [ ] Hora și dansul popular <sub>`2-muzica-hora-dans-popular`</sub>
+
+### Clasa a II-a · Educație fizică
+
+1/15 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/54_Educatie%20fizica_CP_II_OMEN.pdf)
+
+**Organizare**
+
+- [ ] Formații și comenzi: alinierea, coloana câte doi, pornirea și oprirea <sub>`2-educatie-fizica-formatii-comenzi`</sub>
+
+**Corpul sănătos**
+
+- [ ] Postura corectă în orice poziție și în mișcare <sub>`2-educatie-fizica-postura-in-miscare`</sub>
+- [ ] Gimnastica de înviorare: complexul meu zilnic <sub>`2-educatie-fizica-gimnastica-de-inviorare`</sub>
+- [x] Respirația, încălzirea și odihna activă <sub>`2-educatie-fizica-respiratie-efort-odihna`</sub> → 🎬 `sport-sanatate`
+- [ ] Călirea corpului și protecția față de soare <sub>`2-educatie-fizica-calirea-protectia-solara`</sub>
+- [ ] Igiena în sport și ajutorul reciproc în exerciții <sub>`2-educatie-fizica-igiena-ajutor-reciproc`</sub>
+
+**Deprinderi de locomoție, manipulare și stabilitate**
+
+- [ ] Alergare șerpuită și peste obstacole; săritura la coardă <sub>`2-educatie-fizica-alergare-sarituri-coarda`</sub>
+- [ ] Parcursul aplicativ: echilibru, escaladare, cățărare, tracțiune–împingere <sub>`2-educatie-fizica-parcurs-aplicativ`</sub>
+- [ ] Mingea: aruncare, voleibolare, ricoșare, prindere cu o mână <sub>`2-educatie-fizica-mingea-manipulare`</sub>
+
+**Sporturi**
+
+- [ ] Atletism: rezistență, start din picioare, aruncarea mingii de oină <sub>`2-educatie-fizica-atletism`</sub>
+- [ ] Gimnastică acrobatică: rulări și rostogolirea înainte <sub>`2-educatie-fizica-gimnastica-acrobatica`</sub>
+- [ ] Gimnastică aerobică, ritmică, euritmie și dans <sub>`2-educatie-fizica-aerobica-dans-euritmie`</sub>
+- [ ] Jocuri sportive: minifotbal, minibaschet, minihandbal, badminton, tenis – reguli <sub>`2-educatie-fizica-jocuri-sportive`</sub>
+- [ ] Sporturile anotimpurilor: schi, patinaj, înot, sanie, șah <sub>`2-educatie-fizica-sporturile-anotimpurilor`</sub>
+
+**Echipa**
+
+- [ ] În echipă: comunicăm, decidem, felicităm învingătorii <sub>`2-educatie-fizica-echipa-decizii-emotii`</sub>
+
+### Clasa a III-a · Limba și literatura română
+
+2/41 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
+
+**Citim și ascultăm cu atenție**
+
+- [ ] Citim cu creionul în mână: găsim informații de detaliu în text <sub>`3-romana-informatii-de-detaliu`</sub>
+- [ ] Harta textului: unde și când se petrece întâmplarea <sub>`3-romana-harta-textului`</sub>
+- [ ] Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text <sub>`3-romana-stiu-vreau-am-invatat`</sub>
+- [ ] Ascultăm și urmăm instrucțiuni: „Cum fac…?” <sub>`3-romana-instructiuni-audiate`</sub>
+- [ ] Ce înseamnă cuvântul? Aflăm sensul din mesaj <sub>`3-romana-sensul-cuvantului`</sub>
+- [ ] Cuvintele-cheie ale unui text <sub>`3-romana-cuvinte-cheie`</sub>
+
+**Textul literar**
+
+- [ ] Textul narativ: ce se întâmplă, unde și când <sub>`3-romana-textul-narativ`</sub>
+- [ ] Ordinea întâmplărilor dintr-o povestire <sub>`3-romana-ordinea-intamplarilor`</sub>
+- [ ] Personajele unei povestiri <sub>`3-romana-personajele`</sub>
+- [ ] Sunt de acord sau nu? Părerea mea despre faptele personajelor <sub>`3-romana-parerea-mea`</sub>
+- [ ] Ce simt când citesc? „Dacă aș fi personajul…” <sub>`3-romana-daca-as-fi-personajul`</sub>
+- [ ] Fragmentul descriptiv: cum arată locurile și ființele din text <sub>`3-romana-fragmentul-descriptiv`</sub>
+- [ ] Poezii scurte: citim, simțim și ilustrăm o poezie <sub>`3-romana-poezia`</sub>
+- [ ] Prețuim cărțile: biblioteca și colțul de lectură <sub>`3-romana-pretuim-cartile`</sub>
+
+**Textul de informare și textul funcțional**
+
+- [ ] Textul de informare: aflăm lucruri noi <sub>`3-romana-textul-de-informare`</sub>
+- [ ] Tabelul și organizatorul grafic <sub>`3-romana-tabelul-organizatorul`</sub>
+- [ ] Afișul: anunțăm o serbare sau un concurs <sub>`3-romana-afisul`</sub>
+- [ ] Fluturașul: comunicăm rezultatele unui proiect <sub>`3-romana-fluturasul`</sub>
+- [ ] Invitația <sub>`3-romana-invitatia`</sub>
+- [ ] Cartea poștală <sub>`3-romana-cartea-postala`</sub>
+- [ ] Emailul: un mesaj trimis pe calculator <sub>`3-romana-emailul`</sub>
+
+**Comunicăm oral**
+
+- [ ] Descriem un obiect după un plan simplu <sub>`3-romana-descrierea-obiectului`</sub>
+- [ ] Descriem o ființă: animalul preferat, colegul de bancă <sub>`3-romana-descrierea-fiintei`</sub>
+- [ ] Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce? <sub>`3-romana-relatarea`</sub>
+- [ ] Cerem și oferim informații <sub>`3-romana-informatii`</sub>
+- [ ] „Mai spune o dată!”: ce facem când nu înțelegem un mesaj <sub>`3-romana-nu-am-inteles`</sub>
+- [ ] Cererea simplă și cererea politicoasă <sub>`3-romana-cererea-politicoasa`</sub>
+- [ ] Prezentăm o persoană, o carte, o activitate <sub>`3-romana-prezentarea`</sub>
+- [ ] Începem o discuție și vorbim potrivit cu partenerul <sub>`3-romana-incepem-o-discutie`</sub>
+
+**Scriem corect și frumos**
+
+- [ ] Despărțirea în silabe la capăt de rând <sub>`3-romana-despartirea-capat-de-rand`</sub>
+- [ ] Scriem corect: verificăm ortografia textului <sub>`3-romana-ortografia`</sub>
+- [ ] Semnele de punctuație într-un text <sub>`3-romana-punctuatia`</sub>
+- [ ] Scriem o scurtă descriere pornind de la întrebări <sub>`3-romana-descrierea-scrisa`</sub>
+- [ ] Povestim în scris: mai întâi, apoi, în cele din urmă <sub>`3-romana-povestirea-scrisa`</sub>
+- [ ] Proiect: „Cartea mea” și jurnalul clasei <sub>`3-romana-cartea-mea`</sub>
+
+**Observăm cum funcționează limba**
+
+- [x] Substantivul: cuvintele care numesc ființe, lucruri, fenomene <sub>`3-romana-substantivul`</sub> → 🎬 `cl3-substantivul`
+- [ ] Unul sau mai mulți: numărul (singular, plural) <sub>`3-romana-numarul`</sub>
+- [ ] Un băiat, o fată: genul cuvintelor <sub>`3-romana-genul`</sub>
+- [ ] Adjectivul calificativ: cum este? <sub>`3-romana-adjectivul`</sub>
+- [ ] Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele <sub>`3-romana-pronumele-personal`</sub>
+- [x] Verbul: ce face? Cuvinte care arată acțiuni <sub>`3-romana-verbul`</sub> → 🎬 `cl3-verbul`
+
+### Clasa a III-a · Matematică
+
+3/43 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+
+**Numerele naturale de la 0 la 10 000**
+
+- [ ] Numerele de la 1 000 la 10 000: formare, citire, scriere <sub>`3-matematica-numere-0-10000`</sub>
+- [ ] Mii, sute, zeci și unități: compunerea și descompunerea numerelor <sub>`3-matematica-ordine-cifre-descompunere`</sub>
+- [ ] Compararea și ordonarea numerelor până la 10 000 <sub>`3-matematica-comparare-ordonare-10000`</sub>
+- [ ] Rotunjirea numerelor la zeci, sute, mii <sub>`3-matematica-rotunjire-10000`</sub>
+- [ ] Cifrele romane I, V, X <sub>`3-matematica-cifre-romane-i-v-x`</sub>
+- [ ] Șiruri de numere și modele repetitive: găsim regula <sub>`3-matematica-siruri-reguli`</sub>
+
+**Adunarea și scăderea numerelor naturale de la 0 la 10 000**
+
+- [ ] Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin <sub>`3-matematica-adunare-scadere-0-1000`</sub>
+- [ ] Adunarea și scăderea până la 10 000, fără trecere peste ordin <sub>`3-matematica-adunare-scadere-fara-trecere-10000`</sub>
+- [ ] Adunarea și scăderea până la 10 000, cu trecere peste ordin <sub>`3-matematica-adunare-scadere-cu-trecere-10000`</sub>
+- [ ] Proprietățile adunării, proba și estimarea rezultatului <sub>`3-matematica-proprietati-adunare-proba`</sub>
+- [ ] Aflarea numărului necunoscut: metoda balanței și mersul invers <sub>`3-matematica-numar-necunoscut`</sub>
+
+**Înmulțirea numerelor naturale de la 0 la 10 000**
+
+- [ ] Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10 <sub>`3-matematica-tabla-inmultirii-2-5`</sub>
+- [ ] Tabla înmulțirii cu 6, 7, 8 și 9 <sub>`3-matematica-tabla-inmultirii-6-9`</sub>
+- [ ] Proprietățile înmulțirii <sub>`3-matematica-proprietati-inmultire`</sub>
+- [ ] Înmulțirea cu 10 și cu 100 <sub>`3-matematica-inmultire-10-100`</sub>
+- [ ] Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră <sub>`3-matematica-inmultire-cu-o-cifra`</sub>
+- [ ] Înmulțirea a două numere de două cifre <sub>`3-matematica-inmultire-doua-cifre`</sub>
+
+**Împărțirea numerelor naturale de la 0 la 100**
+
+- [ ] Împărțirea: scădere repetată și operația inversă înmulțirii <sub>`3-matematica-impartirea-scadere-repetata`</sub>
+- [ ] Tabla împărțirii <sub>`3-matematica-tabla-impartirii`</sub>
+- [ ] Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin <sub>`3-matematica-dublu-jumatate-sfert`</sub>
+
+**Ordinea efectuării operațiilor și probleme**
+
+- [ ] Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub>
+- [ ] Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub>
+- [ ] Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub>
+- [ ] Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub>
+
+**Fracții subunitare și echiunitare cu numitorul mai mic sau egal cu 10**
+
+- [x] Părți ale întregului: doimea, treimea, sfertul… zecimea <sub>`3-matematica-diviziuni-intreg`</sub> → 🎬 `cl3-fractii`
+- [x] Fracția: numărătorul și numitorul; fracții subunitare și echiunitare <sub>`3-matematica-fractia-numarator-numitor`</sub> → 🎬 `cl3-fractii`
+- [ ] Compararea și ordonarea fracțiilor cu același numitor <sub>`3-matematica-comparare-fractii-acelasi-numitor`</sub>
+- [ ] Fracții ca sumă de părți cu același numitor (intuitiv) <sub>`3-matematica-fractii-suma-intuitiv`</sub>
+
+**Elemente intuitive de geometrie**
+
+- [ ] Rând, coloană și coordonate într-o rețea <sub>`3-matematica-localizare-retea`</sub>
+- [ ] Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment <sub>`3-matematica-punct-linii-segment`</sub>
+- [ ] Unghiul <sub>`3-matematica-unghiul`</sub>
+- [ ] Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub>
+- [ ] Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub>
+- [x] Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru`
+- [ ] Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub>
+
+**Unități și instrumente de măsură**
+
+- [ ] Măsurarea lungimii: metrul, multiplii și submultiplii <sub>`3-matematica-lungime-metrul`</sub>
+- [ ] Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub>
+- [ ] Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub>
+- [ ] Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub>
+- [ ] Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub>
+- [ ] Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub>
+
+**Organizarea și reprezentarea datelor**
+
+- [ ] Tabelul: rând, coloană, celulă; sortarea datelor <sub>`3-matematica-tabelul`</sub>
+- [ ] Graficul cu bare <sub>`3-matematica-grafice-cu-bare`</sub>
+
+### Clasa a III-a · Științe ale naturii
+
+0/21 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+
+**Caracteristici ale lumii vii**
+
+- [ ] Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub>
+- [ ] Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub>
+- [ ] Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub>
+- [ ] Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub>
+- [ ] Grupele de animale (II): reptile, păsări, mamifere <sub>`3-stiinte-grupe-animale-reptile-pasari-mamifere`</sub>
+
+**Omul – menținerea stării de sănătate**
+
+- [ ] Activitate și odihnă: somnul, odihna activă și programul zilei <sub>`3-stiinte-activitate-odihna`</sub>
+
+**Pământul – mediu de viață**
+
+- [ ] Apa, aerul și solul. Surse de apă: tipuri și utilizări <sub>`3-stiinte-apa-aer-sol`</sub>
+- [ ] Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub>
+- [ ] Mișcarea apei pe suprafața Pământului <sub>`3-stiinte-miscarea-apei`</sub>
+- [ ] Stările apei și circuitul apei în natură <sub>`3-stiinte-circuitul-apei`</sub>
+- [ ] Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet <sub>`3-stiinte-fenomene-naturii`</sub>
+
+**Influența omului asupra mediului de viață**
+
+- [ ] Poluarea apei, a solului și a aerului <sub>`3-stiinte-poluarea`</sub>
+
+**Corpuri – proprietăți**
+
+- [ ] Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub>
+- [ ] Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub>
+- [ ] Proprietățile unor metale și utilizările lor <sub>`3-stiinte-metale`</sub>
+- [ ] Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea <sub>`3-stiinte-interactiuni`</sub>
+- [ ] Magneții și utilizările lor. Busola <sub>`3-stiinte-magneti-busola`</sub>
+
+**Forțe și efecte**
+
+- [ ] Efectele interacțiunilor: deformarea și punerea în mișcare <sub>`3-stiinte-efecte-interactiuni`</sub>
+- [ ] Mișcare și repaus: distanță, durată, rapiditate <sub>`3-stiinte-miscare-repaus`</sub>
+
+**Tipuri de transformări ale materiei**
+
+- [ ] Transformări ale materiei: topire, solidificare, vaporizare, condensare <sub>`3-stiinte-topire-solidificare-vaporizare-condensare`</sub>
+
+**Demersul investigativ**
+
+- [ ] Micul cercetător: o investigație după un plan dat (de ex. „Planta are nevoie de lumină?”) <sub>`3-stiinte-investigatie-plan-dat`</sub>
+
+### Clasa a III-a · Educație civică
+
+2/16 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf)
+
+**Noțiunea de persoană**
+
+- [ ] Ce înseamnă să fim persoane? <sub>`3-civica-ce-inseamna-persoana`</sub>
+- [ ] Persoana mea și persoana lui/ei: asemănări și deosebiri <sub>`3-civica-persoana-mea-persoana-lui`</sub>
+
+**Trăsături morale ale persoanei**
+
+- [ ] Bunătatea opusă răutății <sub>`3-civica-bunatatea`</sub>
+- [ ] Respectul opus lipsei de respect <sub>`3-civica-respectul`</sub>
+- [ ] Sinceritatea opusă nesincerității <sub>`3-civica-sinceritatea`</sub>
+- [ ] Curajul opus lașității <sub>`3-civica-curajul`</sub>
+- [ ] Modestia opusă lipsei de modestie <sub>`3-civica-modestia`</sub>
+- [ ] Încrederea în sine și în ceilalți <sub>`3-civica-increderea`</sub>
+
+**Raporturile noastre cu lucrurile**
+
+- [ ] Ce sunt lucrurile? De ce avem nevoie de lucruri <sub>`3-civica-lucrurile-nevoia-de-lucruri`</sub>
+- [ ] Lucrurile care ne exprimă: haine, jucării, cărți, colecții, camera mea <sub>`3-civica-lucrurile-care-ne-exprima`</sub>
+- [ ] Proprietatea. Grijă sau neglijență față de lucruri <sub>`3-civica-grija-fata-de-lucruri`</sub>
+
+**Raporturile noastre cu animalele și plantele**
+
+- [ ] Ce sunt animalele și plantele? De ce avem nevoie de ele <sub>`3-civica-plante-animale-nevoia`</sub>
+- [ ] Cum ne purtăm cu plantele și animalele: grijă, delicatețe, compasiune, respect <sub>`3-civica-atitudini-plante-animale`</sub>
+
+**Raporturile noastre cu ceilalți oameni**
+
+- [x] Grupurile din care fac parte: familia, prietenii, grupul de joacă, clasa <sub>`3-civica-grupuri-mici`</sub> → 🎬 `civica-prietenia`
+- [x] Relațiile dintre membrii unui grup. Cooperarea <sub>`3-civica-relatii-in-grup`</sub> → 🎬 `civica-prietenia`
+- [ ] Regulile grupului: drepturi și îndatoriri. Regulamentul clasei <sub>`3-civica-reguli-drepturi-indatoriri`</sub>
+
+### Clasa a III-a · Limba modernă
+
+0/14 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://media.hotnews.ro/assets/document/2015/01/15/19107164-0.pdf)
+
+**Numere și ora**
+
+- [ ] Numerele: le auzim, le recunoaștem, le spunem <sub>`3-limba-moderna-numerele`</sub>
+- [ ] Cât este ceasul? Spunem ora <sub>`3-limba-moderna-cat-este-ceasul`</sub>
+
+**Cumpărături și îmbrăcăminte**
+
+- [ ] La magazin: cerem un produs <sub>`3-limba-moderna-la-magazin`</sub>
+- [ ] Cât costă? Prețuri și bani <sub>`3-limba-moderna-cat-costa`</sub>
+- [ ] Hainele mele: îmbrăcămintea și culorile <sub>`3-limba-moderna-imbracamintea`</sub>
+- [ ] Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc) <sub>`3-limba-moderna-imi-place-nu-imi-place`</sub>
+
+**Familia și sărbătorile**
+
+- [ ] Familia mea: al meu, a mea (exprimarea posesiei) <sub>`3-limba-moderna-familia-mea`</sub>
+- [ ] Sărbători în familie: ziua de naștere și Crăciunul <sub>`3-limba-moderna-sarbatori-in-familie`</sub>
+- [ ] Scriem o felicitare <sub>`3-limba-moderna-felicitarea`</sub>
+
+**Persoane și personaje**
+
+- [ ] Descriem o persoană: prietenul, colegul de bancă <sub>`3-limba-moderna-descriem-o-persoana`</sub>
+- [ ] Personaje de poveste: cine sunt, cum arată <sub>`3-limba-moderna-personaje-de-poveste`</sub>
+- [ ] Personaje din desene animate: urmărim și înțelegem <sub>`3-limba-moderna-personaje-din-filme`</sub>
+
+**Mesaje scrise din viața de zi cu zi**
+
+- [ ] Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator <sub>`3-limba-moderna-indicatoare-comenzi`</sub>
+- [ ] Mesaje scurte de la prieteni: SMS și e-mail <sub>`3-limba-moderna-mesaje-scurte`</sub>
+
+### Clasa a III-a · Arte vizuale și abilități practice
+
+1/17 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf)
+
+**Comunicarea prin imagini**
+
+- [ ] Comunicăm prin imagini: afișe, pliante, reclame <sub>`3-arte-comunicare-prin-imagine`</sub>
+- [ ] Patrimoniul local: construcții, port, obiceiuri <sub>`3-arte-patrimoniu-local`</sub>
+
+**Desen**
+
+- [ ] Linia expresivă: trasare, hașurare, schițe <sub>`3-arte-linia-expresiva`</sub>
+
+**Culoarea**
+
+- [x] Culorile primare și culorile binare <sub>`3-arte-culori-primare-binare`</sub> → 🎬 `arte-culori`
+- [ ] Culori calde și culori reci <sub>`3-arte-culori-calde-reci`</sub>
+- [ ] Nuanțe și tonuri; griuri colorate și neutre <sub>`3-arte-nuante-tonuri-griuri`</sub>
+- [ ] Transparență și opacitate: acuarelă, guașă, tempera <sub>`3-arte-transparenta-opacitate`</sub>
+- [ ] Forme spontane și dirijate: fuzionare, curgere, stropire, jet de aer, sfoară colorată <sub>`3-arte-forme-spontane`</sub>
+- [ ] Monotipia și tehnica batik <sub>`3-arte-monotipie-batik`</sub>
+
+**Texturi și modelaj**
+
+- [ ] Texturi de suprafață: cum se simt și cum arată lucrurile <sub>`3-arte-texturi`</sub>
+- [ ] Modelaj: volum, plan, linie <sub>`3-arte-modelaj-volum-plan`</sub>
+
+**Machete și modele**
+
+- [ ] Hârtia: origami, tangram, quilling, colaj <sub>`3-arte-origami-tangram-quilling`</sub>
+- [ ] Materiale textile: tăiere, croire, coasere, împletire <sub>`3-arte-textile-croire-coasere`</sub>
+- [ ] Obiecte noi din materiale reciclabile <sub>`3-arte-reciclare-creativa`</sub>
+- [ ] Decorăm tricouri, sacoșe și ceramică <sub>`3-arte-decoram-textil-ceramica`</sub>
+- [ ] Casa pe care mi-aș dori-o; decoruri pentru serbare <sub>`3-arte-casa-mea-decoruri`</sub>
+
+**Foto**
+
+- [ ] Fotografia: forma, lumina și culoarea <sub>`3-arte-foto-forma-lumina-culoare`</sub>
+
+### Clasa a III-a · Muzică și mișcare
+
+0/10 gata · 1 oră/săptămână · [Anexa la OMEN nr. 5003/02.12.2014 (copie a variantei publicate în octombrie 2014)](https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf)
+
+**Înălțimea și durata sunetelor**
+
+- [ ] Sunete înalte și joase, lungi și scurte în cântece <sub>`3-muzica-inalt-jos-lung-scurt`</sub>
+
+**Notația muzicală**
+
+- [ ] Notele muzicale: cântecul notelor <sub>`3-muzica-notele`</sub>
+- [ ] Portativul, cheia sol și notele de la do1 la do2 <sub>`3-muzica-portativul`</sub>
+- [ ] Citim notele unui cântec cunoscut <sub>`3-muzica-citim-notele`</sub>
+
+**Cântecul și interpretarea**
+
+- [ ] Strofa și refrenul <sub>`3-muzica-strofa-refren`</sub>
+- [ ] Cântăm cu acompaniament: percuție corporală și orchestra de jucării <sub>`3-muzica-cantam-cu-acompaniament`</sub>
+
+**Ascultăm muzică**
+
+- [ ] Ascultăm muzică: lent sau rapid, tare sau încet, ce instrument cântă <sub>`3-muzica-ascultam-diferente`</sub>
+- [ ] Ce simțim când ascultăm muzică <sub>`3-muzica-emotii-muzica`</sub>
+- [ ] Folclorul copiilor și colindele <sub>`3-muzica-folclor-colinde`</sub>
+
+**Dansul**
+
+- [ ] Dansuri populare: hora lentă, Ciuleandra, Brașoveanca <sub>`3-muzica-dansuri-populare`</sub>
+
+### Clasa a III-a · Educație fizică
+
+0/27 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf)
+
+**Organizarea lecției de educație fizică**
+
+- [ ] Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană <sub>`3-educatie-fizica-formatii-aliniere`</sub>
+- [ ] Comenzile lecției: „Drepți!”, „Pe loc repaus!”, raportul, întoarcerile și coloana de gimnastică <sub>`3-educatie-fizica-comenzi-drepti-repaus`</sub>
+
+**Igiena și pregătirea pentru efort**
+
+- [ ] Echipamentul sportiv și trusa de igienă personală <sub>`3-educatie-fizica-trusa-igiena-echipament`</sub>
+- [ ] Igiena înainte, în timpul și după ora de sport (corpul, materialele, sala) <sub>`3-educatie-fizica-igiena-inainte-dupa-efort`</sub>
+- [ ] Soarele, aerul și apa: călirea organismului și echiparea după vreme <sub>`3-educatie-fizica-calirea-organismului`</sub>
+- [ ] Încălzirea și respirația în efort <sub>`3-educatie-fizica-incalzirea-respiratia`</sub>
+
+**Corpul meu: postură și dezvoltare armonioasă**
+
+- [ ] Postura corectă: pozițiile de bază (stând, stând depărtat, pe genunchi, așezat, culcat) și abaterile de la ea <sub>`3-educatie-fizica-postura-corecta`</sub>
+- [ ] Exerciții corective și gimnastica de înviorare de fiecare zi <sub>`3-educatie-fizica-exercitii-corective-inviorare`</sub>
+- [ ] Jurnalul meu de sănătate: înălțimea, greutatea, pulsul și respirația <sub>`3-educatie-fizica-jurnalul-personal`</sub>
+
+**Calitățile motrice**
+
+- [ ] Viteza: de reacție, de execuție și de deplasare <sub>`3-educatie-fizica-viteza`</sub>
+- [ ] Îndemânarea: coordonare, ambidextrie, echilibru <sub>`3-educatie-fizica-indemanarea-echilibrul`</sub>
+- [ ] Forța, rezistența și mobilitatea corpului <sub>`3-educatie-fizica-forta-rezistenta-mobilitatea`</sub>
+
+**Deprinderile motrice fundamentale**
+
+- [ ] Mersul, alergarea și săritura: variante corecte <sub>`3-educatie-fizica-mers-alergare-saritura`</sub>
+- [ ] Escaladarea, cățărarea și târârea în siguranță <sub>`3-educatie-fizica-escaladare-catarare-tarare`</sub>
+- [ ] Aruncarea, lovirea și prinderea obiectelor <sub>`3-educatie-fizica-aruncare-prindere`</sub>
+- [ ] Parcursuri aplicative și ștafete pe echipe <sub>`3-educatie-fizica-parcursuri-stafete`</sub>
+
+**Atletism**
+
+- [ ] Școala alergării: alergarea de viteză cu start din picioare și alergarea de rezistență <sub>`3-educatie-fizica-atletism-alergare`</sub>
+- [ ] Săritura în lungime cu elan (procedeul ghemuit) și aruncarea mingii de oină <sub>`3-educatie-fizica-atletism-saritura-aruncare`</sub>
+
+**Gimnastică**
+
+- [ ] Gimnastică acrobatică: cumpăna, semisfoara, podul de jos, stând pe omoplați <sub>`3-educatie-fizica-gimnastica-acrobatica`</sub>
+- [ ] Rulări și rostogoliri înainte și înapoi <sub>`3-educatie-fizica-rostogoliri`</sub>
+- [ ] Gimnastică ritmică și aerobică pe muzică <sub>`3-educatie-fizica-gimnastica-ritmica-aerobica`</sub>
+
+**Jocuri sportive și reguli**
+
+- [ ] Jocurile cu mingea: minibaschet, minifotbal, minihandbal – reguli de bază <sub>`3-educatie-fizica-jocuri-sportive-minge`</sub>
+- [ ] Sporturi cu racheta și sporturi de sezon <sub>`3-educatie-fizica-sporturi-racheta-sezon`</sub>
+- [ ] Arbitrul și semnalele lui; regulile jocului <sub>`3-educatie-fizica-semnalele-arbitrului`</sub>
+
+**Împreună în echipă**
+
+- [ ] Ne ajutăm: sprijinul colegului la exerciții <sub>`3-educatie-fizica-ajutor-cooperare`</sub>
+- [ ] Căpitan, arbitru, starter, coechipier: roluri în lecție <sub>`3-educatie-fizica-roluri-in-echipa`</sub>
+- [ ] Emoții în întreceri: câștig, pierd, îmi încurajez colegii <sub>`3-educatie-fizica-emotii-incurajare`</sub>
+
+### Clasa a III-a · Joc și mișcare
+
+0/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/JOC%20SI%20MISCARE%20III%20IV%202014.pdf)
+
+**Jocuri cu deprinderi motrice**
+
+- [ ] Jocuri și ștafete cu mers și alergare (Vizitiul și căluțul, Șoarecele și pisica, Poșta merge) <sub>`3-joc-miscare-mers-alergare`</sub>
+- [ ] Jocuri cu sărituri și coardă (Elasticul, Ferește-ți picioarele) <sub>`3-joc-miscare-sarituri-coarda`</sub>
+- [ ] Jocuri de aruncare și prindere (Suveica dublă, Țintașii iscusiți, Ciobanul își apără oile) <sub>`3-joc-miscare-aruncare-prindere`</sub>
+- [ ] Trasee aplicative: tracțiune, împingere, cățărare (Derdelușul, Toboganul) <sub>`3-joc-miscare-trasee-aplicative`</sub>
+- [ ] Jocuri pentru viteză, forță, rezistență, inimă și respirație (Nu te lăsa frate, Uliul și porumbeii) <sub>`3-joc-miscare-viteza-forta-rezistenta`</sub>
+- [ ] Jocuri de orientare în spațiu și ritm (Ocupă locul, Cercurile zburătoare) <sub>`3-joc-miscare-orientare-spatiu-ritm`</sub>
+
+**Comunicare și lucru în echipă**
+
+- [ ] Comunicăm în joc prin gesturi, semne și semnale; ne sprijinim colegii <sub>`3-joc-miscare-comunicare-semnale-sprijin`</sub>
+- [ ] Căpitan, arbitru, starter: regulile echipei; acceptăm victoria și înfrângerea <sub>`3-joc-miscare-roluri-victorie-infrangere`</sub>
+
+**Mișcare în timpul liber**
+
+- [ ] Jocuri în aer liber, în timpul liber și în excursii <sub>`3-joc-miscare-joc-in-aer-liber`</sub>
+
+### Clasa a IV-a · Limba și literatura română
+
+0/35 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
+
+**Citim și ascultăm cu atenție**
+
+- [ ] Ce se va întâmpla mai departe? Facem predicții <sub>`4-romana-predictii`</sub>
+- [ ] Deducții și concluzii simple din text <sub>`4-romana-deductii-concluzii`</sub>
+- [ ] Sensul unui cuvânt aflat din context <sub>`4-romana-sensul-din-context`</sub>
+- [ ] Notăm ce este important dintr-un text audiat <sub>`4-romana-notam-ce-e-important`</sub>
+- [ ] Din text în tabel și din tabel în text <sub>`4-romana-text-si-tabel`</sub>
+- [ ] Diagrama Venn: asemănări și deosebiri <sub>`4-romana-diagrama-venn`</sub>
+
+**Textul literar**
+
+- [ ] Textul narativ: firul întâmplărilor <sub>`4-romana-textul-narativ`</sub>
+- [ ] Personajul: ce face, ce simte, cum este <sub>`4-romana-personajul`</sub>
+- [ ] Textul descriptiv de tip portret <sub>`4-romana-portretul`</sub>
+- [ ] Poezii scurte: citim și înțelegem o poezie <sub>`4-romana-poezia`</sub>
+- [ ] Textul și viața mea: legături cu experiențele proprii <sub>`4-romana-textul-si-viata-mea`</sub>
+- [ ] Îmi susțin părerea cu exemple din text <sub>`4-romana-opinia-cu-argumente`</sub>
+- [ ] Jurnalul de lectură <sub>`4-romana-jurnalul-de-lectura`</sub>
+
+**Textul de informare și textul funcțional**
+
+- [ ] Instrucțiunile de folosire <sub>`4-romana-instructiunile-de-folosire`</sub>
+- [ ] Harta și planul simplu de oraș; traseul turistic <sub>`4-romana-harta-si-planul`</sub>
+- [ ] Afișul care promovează un eveniment <sub>`4-romana-afisul`</sub>
+- [ ] Invitația: la o zi de naștere, la film, la picnic <sub>`4-romana-invitatia`</sub>
+- [ ] Cartea poștală și plicul: datele destinatarului <sub>`4-romana-cartea-postala-plicul`</sub>
+- [ ] Mesajul text și emailul <sub>`4-romana-mesajul-text-emailul`</sub>
+
+**Comunicăm oral**
+
+- [ ] Descriem un personaj din carte, din film sau imaginar <sub>`4-romana-descriem-un-personaj`</sub>
+- [ ] Relatăm o întâmplare imaginată: alt final, o continuare <sub>`4-romana-intamplarea-imaginata`</sub>
+- [ ] Oferim informații despre școală și activitățile noastre <sub>`4-romana-informatii-scoala`</sub>
+- [ ] Solicitări formale și informale <sub>`4-romana-solicitari`</sub>
+- [ ] Prezentăm un proiect în ordine logică și cronologică <sub>`4-romana-prezentarea-proiectului`</sub>
+- [ ] Pornim și menținem o conversație; ne spunem părerea <sub>`4-romana-conversatia`</sub>
+
+**Scriem corect și frumos**
+
+- [ ] Găsim și corectăm greșelile de ortografie <sub>`4-romana-ortografia`</sub>
+- [ ] Găsim și corectăm greșelile de punctuație <sub>`4-romana-punctuatia`</sub>
+- [ ] Scriem un portret după un plan simplu <sub>`4-romana-portretul-scris`</sub>
+- [ ] Ne prezentăm în scris cuiva necunoscut <sub>`4-romana-ne-prezentam-in-scris`</sub>
+- [ ] Povestim pe scurt o secvență dintr-o poveste sau dintr-un film <sub>`4-romana-povestirea-scrisa`</sub>
+- [ ] Banda desenată: desen și mesaje scrise <sub>`4-romana-banda-desenata`</sub>
+
+**Observăm cum funcționează limba**
+
+- [ ] Cine vorbește? Persoana (eu, tu, el…) <sub>`4-romana-persoana`</sub>
+- [ ] Când se petrece acțiunea? Trecut, prezent, viitor <sub>`4-romana-timpul`</sub>
+- [ ] Cine face? Ce face? Subiectul și predicatul <sub>`4-romana-subiect-predicat`</sub>
+- [ ] Se potrivesc? Observăm și corectăm dezacordul dintre subiect și predicat <sub>`4-romana-acordul`</sub>
+
+### Clasa a IV-a · Matematică
+
+0/46 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+
+**Numerele naturale de la 0 la 1 000 000**
+
+- [ ] Numerele până la 1 000 000: clasa unităților și clasa miilor <sub>`4-matematica-numere-0-1000000`</sub>
+- [ ] Ordinele numerelor: compunere și descompunere până la sute de mii <sub>`4-matematica-ordine-cifre-descompunere`</sub>
+- [ ] Compararea și ordonarea numerelor până la 1 000 000 <sub>`4-matematica-comparare-ordonare-1000000`</sub>
+- [ ] Rotunjirea numerelor la zeci, sute, mii, zeci de mii, sute de mii <sub>`4-matematica-rotunjire-1000000`</sub>
+- [ ] Cifrele romane I, V, X, L, C, D, M <sub>`4-matematica-cifre-romane`</sub>
+- [ ] Șiruri, reguli și corespondențe între numere <sub>`4-matematica-siruri-regularitati`</sub>
+
+**Adunarea și scăderea numerelor naturale de la 0 la 1 000 000**
+
+- [ ] Adunarea și scăderea până la 1 000 000, fără trecere peste ordin <sub>`4-matematica-adunare-scadere-fara-trecere`</sub>
+- [ ] Adunarea și scăderea până la 1 000 000, cu trecere peste ordin <sub>`4-matematica-adunare-scadere-cu-trecere`</sub>
+- [ ] Proprietățile adunării, estimare și calcul rapid <sub>`4-matematica-proprietati-adunare-calcul-rapid`</sub>
+- [ ] Aflarea numărului necunoscut: mersul invers și metoda balanței <sub>`4-matematica-numar-necunoscut`</sub>
+
+**Înmulțirea numerelor naturale de la 0 la 1 000 000**
+
+- [ ] Înmulțirea și împărțirea cu 10, 100, 1 000 <sub>`4-matematica-inmultire-impartire-10-100-1000`</sub>
+- [ ] Înmulțirea unui număr mai mic decât 1 000 000 cu un număr de o cifră <sub>`4-matematica-inmultire-cu-o-cifra`</sub>
+- [ ] Înmulțirea cu un număr de două cifre <sub>`4-matematica-inmultire-doua-cifre`</sub>
+- [ ] Înmulțirea când factorii au trei cifre <sub>`4-matematica-inmultire-trei-cifre`</sub>
+- [ ] Proprietățile înmulțirii și produsul mai multor factori <sub>`4-matematica-proprietati-inmultire`</sub>
+
+**Împărțirea numerelor naturale de la 0 la 1 000 000**
+
+- [ ] Împărțirea la un număr de o cifră (rest zero) <sub>`4-matematica-impartire-o-cifra-rest-zero`</sub>
+- [ ] Împărțirea cu rest și proba împărțirii <sub>`4-matematica-impartire-cu-rest`</sub>
+- [ ] Împărțirea la un număr de două cifre <sub>`4-matematica-impartire-doua-cifre`</sub>
+
+**Ordinea efectuării operațiilor și probleme**
+
+- [ ] Ordinea efectuării operațiilor: paranteze rotunde și pătrate <sub>`4-matematica-ordinea-operatiilor-paranteze`</sub>
+- [ ] Probleme: metoda reprezentării grafice <sub>`4-matematica-metoda-figurativa`</sub>
+- [ ] Probleme: metoda comparației <sub>`4-matematica-metoda-comparatiei`</sub>
+- [ ] Probleme: metoda mersului invers <sub>`4-matematica-metoda-mersului-invers`</sub>
+- [ ] Compunem și transformăm probleme <sub>`4-matematica-compunere-probleme`</sub>
+
+**Fracții cu numitorul mai mic sau egal cu 10 sau cu numitorul egal cu 100**
+
+- [ ] Fracții subunitare, echiunitare și supraunitare <sub>`4-matematica-fractii-sub-echi-supraunitare`</sub>
+- [ ] Zecimea și sutimea: fracții cu numitorul 10 și 100 <sub>`4-matematica-sutimea`</sub>
+- [ ] Compararea și ordonarea fracțiilor <sub>`4-matematica-comparare-fractii`</sub>
+- [ ] Adunarea și scăderea fracțiilor cu același numitor <sub>`4-matematica-adunare-scadere-fractii`</sub>
+- [ ] Jumătatea, sfertul, trei sferturi, zecimea, sutimea dintr-un număr <sub>`4-matematica-fractie-din-numar`</sub>
+- [ ] Procentele: 25%, 50%, 75% <sub>`4-matematica-procente-25-50-75`</sub>
+
+**Elemente intuitive de geometrie**
+
+- [ ] Drepte paralele și drepte perpendiculare <sub>`4-matematica-paralele-perpendiculare`</sub>
+- [ ] Unghiuri drepte, ascuțite și obtuze <sub>`4-matematica-tipuri-unghiuri`</sub>
+- [ ] Poligoane (pătrat, dreptunghi, romb, paralelogram, triunghi) și cercul <sub>`4-matematica-poligoane-cerc`</sub>
+- [ ] Axa de simetrie: găsim axa și completăm desenul <sub>`4-matematica-axa-simetrie`</sub>
+- [ ] Perimetrul poligoanelor <sub>`4-matematica-perimetrul`</sub>
+- [ ] Aria unei suprafețe, cu pătrățele de 1 cm <sub>`4-matematica-aria-retea`</sub>
+- [ ] Corpuri geometrice: cub, paralelipiped, piramidă, cilindru, sferă, con <sub>`4-matematica-corpuri-geometrice`</sub>
+- [ ] Volumul cubului și al paralelipipedului, cu cubulețe de 1 cm <sub>`4-matematica-volumul-cub-paralelipiped`</sub>
+- [ ] Coordonate în rețea, planuri și hărți <sub>`4-matematica-localizare-harti`</sub>
+
+**Unități și instrumente de măsură**
+
+- [ ] Unități de lungime: transformări <sub>`4-matematica-lungime-transformari`</sub>
+- [ ] Unități pentru volumul lichidelor: transformări <sub>`4-matematica-volum-transformari`</sub>
+- [ ] Unități de masă: kilogramul, tona, chintalul; transformări <sub>`4-matematica-masa-tona-chintal`</sub>
+- [ ] Timpul: intervale, transformări, ceasul și cronometrul <sub>`4-matematica-timp-transformari`</sub>
+- [ ] Calendarul și axa timpului <sub>`4-matematica-calendar-axa-timpului`</sub>
+- [ ] Banii: monede și bancnote, schimburi și cumpărături <sub>`4-matematica-banii`</sub>
+
+**Organizarea și reprezentarea datelor**
+
+- [ ] Date în tabele: analiză și interpretare <sub>`4-matematica-date-tabele`</sub>
+- [ ] Grafice cu bare și grafice liniare <sub>`4-matematica-grafice-bare-liniare`</sub>
+
+### Clasa a IV-a · Științe ale naturii
+
+0/24 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+
+**Cicluri de viață în lumea vie**
+
+- [ ] Părinți și urmași în lumea vie: asemănări și deosebiri <sub>`4-stiinte-parinti-urmasi`</sub>
+- [ ] Ciclul de viață al plantelor: sămânță, încolțire, plantulă, plantă, sămânță <sub>`4-stiinte-ciclul-viata-plante`</sub>
+- [ ] Ciclul de viață al animalelor <sub>`4-stiinte-ciclul-viata-animale`</sub>
+
+**Relații dintre viețuitoare și mediul lor de viață**
+
+- [ ] Adaptări ale viețuitoarelor: pajiștea și pădurea <sub>`4-stiinte-adaptari-pajiste-padure`</sub>
+- [ ] Adaptări ale viețuitoarelor: râul, marea și deșertul <sub>`4-stiinte-adaptari-rau-mare-desert`</sub>
+- [ ] Cine pe cine mănâncă? Lanțuri trofice simple <sub>`4-stiinte-lanturi-trofice`</sub>
+
+**Omul – menținerea stării de sănătate**
+
+- [ ] Dieta echilibrată: piramida alimentelor și eticheta produselor <sub>`4-stiinte-dieta-echilibrata`</sub>
+- [ ] Mișcarea și regulile de igienă pentru o viață sănătoasă <sub>`4-stiinte-miscare-igiena`</sub>
+
+**Pământul în Sistemul Solar**
+
+- [ ] Planetele Sistemului Solar <sub>`4-stiinte-sistemul-solar`</sub>
+- [ ] Soarele – sursă de căldură și lumină. Mișcările Pământului și ciclul zi–noapte <sub>`4-stiinte-soarele-zi-noapte`</sub>
+- [ ] Anotimpurile și modificările vremii <sub>`4-stiinte-anotimpuri-vremea`</sub>
+- [ ] Ritmuri zilnice și anuale în viața viețuitoarelor <sub>`4-stiinte-ritmuri-vietuitoare`</sub>
+- [ ] Mărturii ale vieții din trecut: fosilele <sub>`4-stiinte-fosilele`</sub>
+
+**Influența omului asupra mediului de viață**
+
+- [ ] Dispariția speciilor: vânătoarea și pescuitul excesiv <sub>`4-stiinte-disparitia-speciilor`</sub>
+- [ ] Protejăm mediul: economisim resursele, colectăm selectiv deșeurile <sub>`4-stiinte-protejarea-mediului`</sub>
+
+**Corpuri – proprietăți**
+
+- [ ] Plutirea corpurilor în apă <sub>`4-stiinte-plutirea-corpurilor`</sub>
+- [ ] Proprietățile apei. Utilizări ale apei în diferite stări de agregare <sub>`4-stiinte-proprietatile-apei`</sub>
+
+**Schimbări ale caracteristicilor corpurilor și materialelor**
+
+- [ ] Amestecuri și separarea amestecurilor <sub>`4-stiinte-amestecuri`</sub>
+- [ ] Dizolvarea și influența temperaturii asupra ei <sub>`4-stiinte-dizolvarea`</sub>
+- [ ] Ardere, ruginire, putrezire, alterare, coacere <sub>`4-stiinte-ardere-ruginire-putrezire`</sub>
+
+**Energie – surse și efecte**
+
+- [ ] Transferul de căldură. Materiale conductoare și izolatoare de căldură <sub>`4-stiinte-transferul-caldurii`</sub>
+
+**Curent electric. Lumină**
+
+- [ ] Circuite electrice simple. Materiale care conduc curentul electric <sub>`4-stiinte-circuite-electrice`</sub>
+- [ ] Surse de lumină. Umbra, curcubeul, culorile, vizibilitatea corpurilor <sub>`4-stiinte-lumina`</sub>
+
+**Demersul investigativ**
+
+- [ ] Micul cercetător: îmi fac propriul plan de investigație (de ex. încolțirea semințelor) <sub>`4-stiinte-investigatie-plan-propriu`</sub>
+
+### Clasa a IV-a · Istorie
+
+2/27 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
+
+**Noțiuni introductive**
+
+- [ ] Trecut și prezent: deceniu, secol, mileniu, epocă istorică. Axa timpului <sub>`4-istorie-timpul-istoric`</sub>
+- [ ] Spațiul istoric și sursele istorice: harta, documente, obiecte, muzee <sub>`4-istorie-spatiul-surse-istorice`</sub>
+
+**Familia și comunitatea**
+
+- [ ] Familia: trecutul familiei, arborele genealogic, sărbători și viața de zi cu zi <sub>`4-istorie-familia`</sub>
+- [ ] Comunitatea locală și națională: teritoriu, locuințe și viață cotidiană <sub>`4-istorie-comunitatea-locala`</sub>
+- [ ] Comunitatea: tradiții, sărbători, religie, monumente ale eroilor <sub>`4-istorie-comunitatea-traditii-eroi`</sub>
+- [ ] Comunități ale minorităților pe teritoriul de azi al României <sub>`4-istorie-minoritati`</sub>
+- [ ] Copilăria de ieri și de azi <sub>`4-istorie-copilaria`</sub>
+
+**Popoare și călători**
+
+- [ ] Popoare de ieri și de astăzi: unde trăiesc, ocupații, tradiții, sărbători <sub>`4-istorie-popoare`</sub>
+- [ ] Cunoașterea lumii prin călători: Marco Polo, Columb, Magellan și călători români <sub>`4-istorie-calatori`</sub>
+
+**Antichitatea**
+
+- [x] Dacii în legende și în scrierile anticilor (Herodot, Strabon) <sub>`4-istorie-dacii-in-scrierile-anticilor`</sub> → 🎬 `istorie-dacii`
+- [x] Dacii și romanii: Decebal și Traian în scrierile lui Cassius Dio <sub>`4-istorie-daci-si-romani`</sub> → 🎬 `istorie-dacii`
+
+**Evul Mediu**
+
+- [ ] Figuri legendare: Gelu, Dragoș, Basarab <sub>`4-istorie-gelu-dragos-basarab`</sub>
+- [ ] Mircea cel Bătrân și Iancu de Hunedoara <sub>`4-istorie-mircea-iancu`</sub>
+- [ ] Vlad Țepeș și Ștefan cel Mare <sub>`4-istorie-vlad-stefan`</sub>
+- [ ] Mihai Viteazul <sub>`4-istorie-mihai-viteazul`</sub>
+- [ ] Transilvania – spațiu multietnic. Satul și orașul în Transilvania medievală <sub>`4-istorie-transilvania-medievala`</sub>
+- [ ] Istorici și cronicari despre personalități ale minorităților <sub>`4-istorie-cronicari-minoritati`</sub>
+
+**Epoca modernă**
+
+- [ ] Alexandru Ioan Cuza și Unirea <sub>`4-istorie-cuza-unirea`</sub>
+- [ ] Carol I și independența. Carol Davila <sub>`4-istorie-carol-independenta-davila`</sub>
+- [ ] Eroi ai Primului Război Mondial <sub>`4-istorie-eroi-primul-razboi`</sub>
+- [ ] Ferdinand și Marea Unire <sub>`4-istorie-ferdinand-marea-unire`</sub>
+- [ ] România la cumpăna dintre milenii <sub>`4-istorie-cumpana-mileniilor`</sub>
+
+**Cultură și patrimoniu**
+
+- [ ] Locuri istorice din comunitate: mănăstiri, străzi și case istorice, monumente <sub>`4-istorie-locuri-istorice-comunitate`</sub>
+- [ ] Așezări și construcții dacice, grecești și romane. Orașele grecești de la Marea Neagră <sub>`4-istorie-asezari-dacice-grecesti-romane`</sub>
+- [ ] Castele și cetăți martore ale evenimentelor istorice <sub>`4-istorie-castele-cetati`</sub>
+- [ ] Construcții religioase și ctitorii lor <sub>`4-istorie-ctitorii`</sub>
+- [ ] Monumente și locuri din România în patrimoniul UNESCO <sub>`4-istorie-unesco`</sub>
+
+### Clasa a IV-a · Geografie
+
+1/26 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/GEOGRAFIE%20IV%202014.pdf)
+
+**Orizontul apropiat**
+
+- [ ] Clasa, școala, cartierul, localitatea. Orientarea și distanțele în jurul nostru <sub>`4-geografie-orizontul-apropiat`</sub>
+- [ ] Planul clasei, al locuinței, al școlii, al cartierului și al localității <sub>`4-geografie-planul`</sub>
+
+**Orizontul local**
+
+- [x] Orizontul, linia orizontului și punctele cardinale <sub>`4-geografie-orizontul-punctele-cardinale`</sub> → 🎬 `geografie-orientare`
+- [ ] Hărți ale orizontului local: semne convenționale și scara <sub>`4-geografie-harta-semne-conventionale`</sub>
+- [ ] Orizontul local: relief, ape, vegetație <sub>`4-geografie-relief-ape-vegetatie-local`</sub>
+- [ ] Orizontul local: populație, așezări, activități ale oamenilor <sub>`4-geografie-populatie-asezari-local`</sub>
+- [ ] Modificări observabile și repere de timp: ora, ziua, săptămâna, anul, calendarul <sub>`4-geografie-repere-de-timp`</sub>
+- [ ] De la localitatea natală la regiune și țară <sub>`4-geografie-de-la-orizont-la-tara`</sub>
+
+**Geografia generală a României**
+
+- [ ] România: limite și vecini <sub>`4-geografie-limite-vecini`</sub>
+- [ ] Relieful României: caracteristici generale și trepte de relief <sub>`4-geografie-relieful`</sub>
+- [ ] Clima și apele României <sub>`4-geografie-clima-ape`</sub>
+- [ ] Vegetația, animalele și solurile României <sub>`4-geografie-vegetatie-animale-soluri`</sub>
+- [ ] Locuitorii și așezările omenești ale României <sub>`4-geografie-locuitori-asezari`</sub>
+- [ ] Resurse și activități industriale <sub>`4-geografie-resurse-industrie`</sub>
+- [ ] Principalele produse agricole. Căi de comunicație <sub>`4-geografie-agricultura-cai-comunicatie`</sub>
+
+**Marile unități geografice ale României**
+
+- [ ] Carpații <sub>`4-geografie-carpatii`</sub>
+- [ ] Dealurile și podișurile <sub>`4-geografie-dealuri-podisuri`</sub>
+- [ ] Câmpiile și Delta Dunării <sub>`4-geografie-campii-delta`</sub>
+- [ ] Regiunea în care trăiesc: poziție, limite, natură, resurse, activități <sub>`4-geografie-regiunea-mea`</sub>
+
+**Organizarea administrativă a României**
+
+- [ ] Organizarea administrativă: județele. Județul și localitatea mea <sub>`4-geografie-judete-judetul-meu`</sub>
+- [ ] Orașul București – capitala României <sub>`4-geografie-bucuresti`</sub>
+
+**România în Europa**
+
+- [ ] Poziția României în Europa. Țările vecine și capitalele lor <sub>`4-geografie-romania-in-europa`</sub>
+- [ ] Europa – un continent al planetei. Ce au în comun Europa și România <sub>`4-geografie-europa`</sub>
+- [ ] Uniunea Europeană <sub>`4-geografie-uniunea-europeana`</sub>
+
+**Terra – planeta noastră**
+
+- [ ] Terra: formă, mărime, mișcări. O planetă a Sistemului Solar <sub>`4-geografie-terra`</sub>
+- [ ] Continente și oceane. Planiglobul – imaginea Terrei <sub>`4-geografie-continente-oceane-planiglob`</sub>
+
+### Clasa a IV-a · Educație civică
+
+0/20 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf)
+
+**Apartenența locală**
+
+- [ ] Localitatea și domiciliul meu <sub>`4-civica-localitatea-domiciliul`</sub>
+- [ ] Tradiții locale <sub>`4-civica-traditii-locale`</sub>
+
+**Apartenența națională**
+
+- [ ] Țara natală (și țara în care locuim) <sub>`4-civica-tara-natala`</sub>
+- [ ] Însemnele țării: drapelul, imnul, stema, ziua națională <sub>`4-civica-insemnele-tarii`</sub>
+- [ ] Dragostea față de țară <sub>`4-civica-dragostea-de-tara`</sub>
+
+**Apartenența europeană**
+
+- [ ] România, membră a Uniunii Europene <sub>`4-civica-romania-in-ue`</sub>
+- [ ] Însemnele Uniunii Europene: drapelul, imnul european, Ziua Europei <sub>`4-civica-insemnele-ue`</sub>
+
+**Valori morale**
+
+- [ ] Binele și răul <sub>`4-civica-bine-rau`</sub>
+- [ ] Altruismul și egoismul <sub>`4-civica-altruism-egoism`</sub>
+- [ ] Cinstea și necinstea <sub>`4-civica-cinste`</sub>
+- [ ] Respectul și lipsa de respect <sub>`4-civica-respect`</sub>
+- [ ] Responsabilitatea <sub>`4-civica-responsabilitate`</sub>
+- [ ] Solidaritatea <sub>`4-civica-solidaritate`</sub>
+
+**Norme morale**
+
+- [ ] Normele morale: exemple și rolul lor <sub>`4-civica-norme-morale`</sub>
+
+**Comportamente moral-civice**
+
+- [ ] Cum ne comportăm în familie și la școală <sub>`4-civica-comportament-familie-scoala`</sub>
+- [ ] Cum ne comportăm cu prietenii și în locuri publice <sub>`4-civica-comportament-prieteni-locuri-publice`</sub>
+- [ ] Comportamente prosociale: ajutorare, cooperare, competiție, toleranță, sprijin, voluntariat <sub>`4-civica-comportamente-prosociale`</sub>
+- [ ] Comportamente antisociale (conflicte, agresivitate) și schimbarea comportamentelor <sub>`4-civica-comportamente-antisociale-schimbare`</sub>
+
+**Drepturile universale ale copilului**
+
+- [ ] Drepturile universale ale copilului și responsabilitățile mele <sub>`4-civica-drepturile-copilului`</sub>
+- [ ] Când sunt respectate și când sunt încălcate drepturile copilului. Consiliul copiilor <sub>`4-civica-respectarea-drepturilor`</sub>
+
+### Clasa a IV-a · Limba modernă
+
+0/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://media.hotnews.ro/assets/document/2015/01/15/19107164-0.pdf)
+
+**Casa și familia**
+
+- [ ] Casa mea: camerele <sub>`4-limba-moderna-casa-mea`</sub>
+- [ ] Descriem camera mea: obiecte, culori, unde se află <sub>`4-limba-moderna-camera-mea`</sub>
+- [ ] Unde locuiești? Adresa <sub>`4-limba-moderna-adresa`</sub>
+- [ ] Familia și ocupațiile: ce lucrează părinții <sub>`4-limba-moderna-familia-ocupatii`</sub>
+- [ ] Feluri de mâncare și obiceiuri în familie <sub>`4-limba-moderna-mancare-obiceiuri`</sub>
+
+**Timpul: zile, anotimpuri, vremea, programul zilei**
+
+- [ ] Zilele săptămânii, lunile și anotimpurile <sub>`4-limba-moderna-zile-luni-anotimpuri`</sub>
+- [ ] Cum e vremea? <sub>`4-limba-moderna-vremea`</sub>
+- [ ] Momentele zilei și programul meu zilnic <sub>`4-limba-moderna-programul-zilnic`</sub>
+- [ ] Pasiunile mele și ce fac în weekend <sub>`4-limba-moderna-pasiuni-weekend`</sub>
+- [ ] Vacanța: unde mergem și ce facem <sub>`4-limba-moderna-vacanta`</sub>
+
+**Comunitatea: orașul și satul**
+
+- [ ] Orașul și satul meu: clădiri și locuri <sub>`4-limba-moderna-orasul-satul`</sub>
+- [ ] Cum ajung la...? Indicații de orientare și harta comorii <sub>`4-limba-moderna-indicatii-de-orientare`</sub>
+- [ ] Afișul și biletul: unde și când are loc evenimentul <sub>`4-limba-moderna-afisul-biletul`</sub>
+
+**Despre mine și despre alții**
+
+- [ ] Personajele unei povești ilustrate <sub>`4-limba-moderna-povestea-ilustrata`</sub>
+- [ ] Completăm un formular: nume, prenume, data nașterii, adresă <sub>`4-limba-moderna-formularul`</sub>
+- [ ] Un mesaj despre mine: autoportret pentru un prieten nou <sub>`4-limba-moderna-mesaj-despre-mine`</sub>
+
+### Clasa a IV-a · Arte vizuale și abilități practice
+
+0/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf)
+
+**Limbajul vizual în jurul nostru**
+
+- [ ] Portretul: același subiect, tehnici diferite <sub>`4-arte-portretul`</sub>
+- [ ] Formele clădirilor: arhitectura satului și a orașului <sub>`4-arte-cladiri-forme`</sub>
+- [ ] Elemente decorative în creațiile populare <sub>`4-arte-motive-populare`</sub>
+
+**Desen și pictură**
+
+- [ ] Punctul, linia și valoarea în desen <sub>`4-arte-punct-linie-valoare`</sub>
+- [ ] Compoziția și dominanta cromatică: zi însorită, zi ploioasă <sub>`4-arte-dominanta-cromatica`</sub>
+- [ ] Tehnici mixte și pictura pe textil <sub>`4-arte-tehnici-mixte-textil`</sub>
+
+**Modelaj, machete și modele**
+
+- [ ] Kirigami, machete și măști pentru scenete <sub>`4-arte-kirigami-machete-masti`</sub>
+
+**Foto**
+
+- [ ] Fotografia ca limbaj: unghiuri diferite, aceeași poveste <sub>`4-arte-fotografia-ca-limbaj`</sub>
+
+### Clasa a IV-a · Muzică și mișcare
+
+0/11 gata · 1 oră/săptămână · [Anexa la OMEN nr. 5003/02.12.2014 (copie a variantei publicate în octombrie 2014)](https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf)
+
+**Notația înălțimilor**
+
+- [ ] Notele de la sol (octava mică) la sol2 <sub>`4-muzica-note-sol-sol2`</sub>
+- [ ] Alterațiile: diezul, bemolul, becarul <sub>`4-muzica-alteratii`</sub>
+
+**Notația duratelor și măsura**
+
+- [ ] Duratele notelor și ale pauzelor <sub>`4-muzica-durate-note-pauze`</sub>
+- [ ] Măsurile de 2, 3 și 4 timpi <sub>`4-muzica-masura`</sub>
+- [ ] Citim și scriem o melodie cunoscută <sub>`4-muzica-citim-scriem-melodia`</sub>
+
+**Forma cântecului**
+
+- [ ] Strofa, refrenul, repetiția și semnul de repetiție <sub>`4-muzica-strofa-refren-repetitie`</sub>
+
+**Voci, instrumente și interpretare**
+
+- [ ] Vocile oamenilor și instrumentele muzicale <sub>`4-muzica-voci-instrumente`</sub>
+- [ ] Cântăm expresiv: nuanțe, tempo, gesturi <sub>`4-muzica-cantam-expresiv`</sub>
+
+**Ascultăm și dansăm**
+
+- [ ] Dansuri populare, de societate și moderne <sub>`4-muzica-dansuri`</sub>
+- [ ] Muzica povestește: Carnavalul animalelor și baletul <sub>`4-muzica-muzica-si-miscarea`</sub>
+- [ ] Inventăm mici melodii <sub>`4-muzica-improvizam-melodii`</sub>
+
+### Clasa a IV-a · Educație fizică
+
+0/29 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf)
+
+**Organizarea lecției de educație fizică**
+
+- [ ] Formații de adunare pe unul și pe două rânduri; alinierea la intervale și distanțe <sub>`4-educatie-fizica-formatii-aliniere`</sub>
+- [ ] Comenzile lecției: „Depărtat-repaus!”, raportul complet, „Stânga-împrejur!”, pornirea și oprirea în doi timpi <sub>`4-educatie-fizica-comenzi-raport-complet`</sub>
+
+**Igienă, efort și protecție**
+
+- [ ] Pregătirea organismului pentru efort și refacerea după efort <sub>`4-educatie-fizica-pregatire-refacere-efort`</sub>
+- [ ] Igiena personală și colectivă: semne de alarmă și măsuri <sub>`4-educatie-fizica-igiena-personala-colectiva`</sub>
+- [ ] Soare, frig, apă: călirea organismului, arsuri și degerături, echipamentul pentru drumeții și tabere <sub>`4-educatie-fizica-factori-mediu-arsuri-degeraturi`</sub>
+
+**Corpul meu: postură și dezvoltare armonioasă**
+
+- [ ] Ce ne strică postura? Postura corectă în bancă, la masa de lucru și în mișcare <sub>`4-educatie-fizica-postura-factori`</sub>
+- [ ] Exerciții corective și complexul de dezvoltare fizică pentru acasă <sub>`4-educatie-fizica-exercitii-corective-complexe`</sub>
+- [ ] Jurnalul de sănătate: mă compar cu valorile vârstei mele; pulsul după efort <sub>`4-educatie-fizica-jurnalul-valori-referinta`</sub>
+
+**Calitățile motrice**
+
+- [ ] Viteza: reacție, execuție, deplasare și viteza combinată cu alte calități <sub>`4-educatie-fizica-viteza`</sub>
+- [ ] Îndemânarea în acțiuni tot mai complexe, cu partener și adversar <sub>`4-educatie-fizica-indemanarea`</sub>
+- [ ] Forța, rezistența (aerobă și musculară) și mobilitatea pe muzică <sub>`4-educatie-fizica-forta-rezistenta-mobilitatea`</sub>
+
+**Deprinderile motrice fundamentale**
+
+- [ ] Mers cu schimbări de direcție, deplasări în echilibru, alergare și săritură în adâncime <sub>`4-educatie-fizica-mers-alergare-saritura`</sub>
+- [ ] Escaladarea, cățărarea pe scara fixă și târârea <sub>`4-educatie-fizica-escaladare-catarare-tarare`</sub>
+- [ ] Aruncări la țintă și la partener, prinderea și lovirea cu racheta, paleta sau crosa <sub>`4-educatie-fizica-aruncare-prindere-lovire`</sub>
+- [ ] Parcursuri aplicative și ștafete pe echipe <sub>`4-educatie-fizica-parcursuri-stafete`</sub>
+
+**Atletism**
+
+- [ ] Alergarea de viteză: startul din picioare, pasul de accelerare, pasul lansat <sub>`4-educatie-fizica-alergarea-de-viteza`</sub>
+- [ ] Alergarea de rezistență: pasul alergător de semifond <sub>`4-educatie-fizica-alergarea-de-rezistenta`</sub>
+- [ ] Săritura în lungime cu elan (fazele săriturii) și săritura în înălțime cu pășire <sub>`4-educatie-fizica-sariturile`</sub>
+- [ ] Aruncarea mingii de oină: fazele aruncării <sub>`4-educatie-fizica-aruncarea-oinei`</sub>
+
+**Gimnastică**
+
+- [ ] Gimnastică acrobatică: cumpăna, sfoara, podul de jos și podul de sus, stând pe omoplați <sub>`4-educatie-fizica-gimnastica-acrobatica`</sub>
+- [ ] Rostogoliri înainte și înapoi și legarea elementelor acrobatice <sub>`4-educatie-fizica-rostogoliri-legari`</sub>
+- [ ] Gimnastică ritmică, pași de dans și aerobic în ansamblu <sub>`4-educatie-fizica-gimnastica-ritmica-dans-aerobic`</sub>
+
+**Jocuri sportive, reguli și competiții**
+
+- [ ] Minibaschet, minifotbal, minihandbal: regulile și abaterile de la regulament <sub>`4-educatie-fizica-jocuri-sportive-minge`</sub>
+- [ ] Badminton, tenis, tenis de masă și sporturile de sezon <sub>`4-educatie-fizica-sporturi-racheta-sezon`</sub>
+- [ ] Arbitrul, scorerul, cronometrorul, tușierul: semnalele arbitrajului <sub>`4-educatie-fizica-arbitrajul`</sub>
+- [ ] Competiții sportive școlare și cluburile sportive din apropiere <sub>`4-educatie-fizica-competitii-cluburi`</sub>
+
+**Fair-play și spirit de echipă**
+
+- [ ] Fair-play: respect pentru coechipieri, adversari și arbitri <sub>`4-educatie-fizica-fair-play`</sub>
+- [ ] Pe rând conducător și coechipier: rolurile în competiție <sub>`4-educatie-fizica-roluri-conducere-subordonare`</sub>
+- [ ] Comunicare civilizată, emoții și medierea conflictelor în joc <sub>`4-educatie-fizica-comunicare-conflicte`</sub>
+
+### Clasa a IV-a · Joc și mișcare
+
+0/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/JOC%20SI%20MISCARE%20III%20IV%202014.pdf)
+
+**Jocuri cu deprinderi motrice**
+
+- [ ] Ștafete cu mers și alergare, cu schimbări de direcție (Naveta spațială, Figurile geometrice, Calculatoarele) <sub>`4-joc-miscare-mers-alergare-directie`</sub>
+- [ ] Sărituri în lungime, înălțime și adâncime (Șotronul, Elasticul, Cercurile zburătoare) <sub>`4-joc-miscare-sarituri`</sub>
+- [ ] Aruncări și prinderi între echipe (Suveica încrucișată, Mingea la căpitan, Între două focuri) <sub>`4-joc-miscare-aruncare-prindere-echipe`</sub>
+- [ ] Trasee aplicative cu escaladare (Transportul rănitului, Remorcarea, Ancorăm corabia la mal) <sub>`4-joc-miscare-trasee-escaladare`</sub>
+- [ ] Coordonarea ochi–mână și ochi–picior (Țintașii iscusiți, Vânătorii și rațele) <sub>`4-joc-miscare-coordonare-ochi-mana-picior`</sub>
+
+**Comunicare și lucru în echipă**
+
+- [ ] Comunicare asertivă în joc: ascult, încurajez, semnalez <sub>`4-joc-miscare-comunicare-asertiva`</sub>
+- [ ] Roluri, drepturi și obligații în joc: conducător, executant, participant egal <sub>`4-joc-miscare-roluri-drepturi-obligatii`</sub>
+- [ ] Organizăm singuri un joc: terenul, materialele, echipele, tragerea la sorți <sub>`4-joc-miscare-organizam-un-joc`</sub>
+
+**Mișcare în timpul liber**
+
+- [ ] Jocuri pentru excursii și tabere; echipamente; sportul în comunitate <sub>`4-joc-miscare-excursii-tabere-echipe`</sub>
+
+## Opționale (oferta națională)
+
+### Clasa pregătitoare · Aventuri în lumea sunetelor
+
+0/14 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028](https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf)
+
+**Sunete din jurul nostru**
+
+- [ ] Sunetele din natură și glasurile animalelor <sub>`0-aventuri-lumea-sunetelor-sunetele-naturii`</sub>
+- [ ] Vocea fiecăruia sună altfel: timbrul vocal <sub>`0-aventuri-lumea-sunetelor-vocile-oamenilor`</sub>
+- [ ] Ghicește instrumentul după sunet <sub>`0-aventuri-lumea-sunetelor-glasul-instrumentelor`</sub>
+
+**Însușirile sunetelor**
+
+- [ ] Sunete sus, sunete jos: înălțimea <sub>`0-aventuri-lumea-sunetelor-sus-si-jos`</sub>
+- [ ] Sunete lungi și sunete scurte: ritmul <sub>`0-aventuri-lumea-sunetelor-lung-si-scurt`</sub>
+- [ ] Tare, încet sau mediu: intensitatea <sub>`0-aventuri-lumea-sunetelor-tare-incet`</sub>
+
+**Intonare vocală**
+
+- [ ] Cum cânt frumos: poziția corpului, respirația și vocea <sub>`0-aventuri-lumea-sunetelor-vocea-mea`</sub>
+- [ ] Jocul ecoului: repetăm ritmuri și melodii <sub>`0-aventuri-lumea-sunetelor-ecoul`</sub>
+
+**Cântare instrumentală**
+
+- [ ] Corpul meu e un instrument: palme, pași, degete <sub>`0-aventuri-lumea-sunetelor-percutia-corporala`</sub>
+- [ ] Acompaniem cântecul cu jucării muzicale <sub>`0-aventuri-lumea-sunetelor-jucarii-muzicale`</sub>
+- [ ] Două ritmuri deodată: cântăm în grup <sub>`0-aventuri-lumea-sunetelor-ritmuri-impreuna`</sub>
+
+**Cântece și expresivitate**
+
+- [ ] Cântece pentru copii: folclor, colinde, muzică din desene animate <sub>`0-aventuri-lumea-sunetelor-cantecele-copiilor`</sub>
+- [ ] Vesel, trist, duios sau de leagăn: caracterul cântecelor <sub>`0-aventuri-lumea-sunetelor-vesel-sau-trist`</sub>
+- [ ] Inventăm o poveste cu sunete <sub>`0-aventuri-lumea-sunetelor-povestea-sonora`</sub>
+
+### Clasa pregătitoare · Educație nutrițională
+
+0/14 gata · 1 oră/săptămână · [Anexa nr. 6 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+
+**Grupele de alimente**
+
+- [ ] Carnea, peștele și ouăle <sub>`0-educatie-nutritionala-carne-peste-oua`</sub>
+- [ ] Laptele, lactatele și pâinea <sub>`0-educatie-nutritionala-lactate-si-paine`</sub>
+- [ ] Legumele și fructele. Ce e „de sezon”? <sub>`0-educatie-nutritionala-legume-si-fructe`</sub>
+- [ ] Dulciurile și băuturile <sub>`0-educatie-nutritionala-dulciuri-si-bauturi`</sub>
+- [ ] Piramida alimentelor <sub>`0-educatie-nutritionala-piramida-alimentelor`</sub>
+
+**Igiena alimentară de bază**
+
+- [ ] Mâini curate și dinți curați: igiena înainte, în timpul și după masă <sub>`0-educatie-nutritionala-maini-curate-dinti-curati`</sub>
+- [ ] Fructe spălate, alimente păstrate corect <sub>`0-educatie-nutritionala-alimente-spalate-si-pastrate`</sub>
+
+**Locul și obiectele necesare pregătirii și servirii mesei**
+
+- [ ] În bucătărie: obiecte, vase, veselă și tacâmuri <sub>`0-educatie-nutritionala-bucataria-si-obiectele-ei`</sub>
+
+**Procedee de preparare a hranei**
+
+- [ ] Preparăm hrana: de la fructe curățate la gustări sănătoase <sub>`0-educatie-nutritionala-preparate-simple`</sub>
+
+**Comportamente alimentare sănătoase**
+
+- [ ] Apa și hidratarea <sub>`0-educatie-nutritionala-hidratarea`</sub>
+- [ ] Mesele zilei: mic dejun, prânz, cină și gustări <sub>`0-educatie-nutritionala-mesele-zilei`</sub>
+
+**Obiceiuri alimentare socio-culturale**
+
+- [ ] La masă: așezăm masa, servim și vorbim frumos <sub>`0-educatie-nutritionala-la-masa`</sub>
+
+**Relația alimentației cu celelalte componente ale stilului de viață**
+
+- [ ] Ce mâncăm când facem sport <sub>`0-educatie-nutritionala-mancare-si-miscare`</sub>
+- [ ] Ce mâncăm seara, ca să dormim bine <sub>`0-educatie-nutritionala-mancare-si-somn`</sub>
+
+### Clasa pregătitoare · Ora de fotbal
+
+0/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
+
+**Pregătirea pentru ora de fotbal**
+
+- [ ] Echipamentul pentru ora de fotbal: tricou, șort, încălțăminte și fără bijuterii <sub>`0-ora-de-fotbal-echipamentul`</sub>
+- [ ] Igiena înainte, în timpul și după ora de fotbal <sub>`0-ora-de-fotbal-igiena`</sub>
+
+**Mișcare, viteză și coordonare**
+
+- [ ] Mersul, alergarea și săriturile micului fotbalist <sub>`0-ora-de-fotbal-mers-alergare-sarituri`</sub>
+- [ ] Jocuri dinamice și ștafete: viteza de reacție și coordonarea <sub>`0-ora-de-fotbal-jocuri-stafete`</sub>
+
+**Primii pași cu mingea**
+
+- [ ] Lovirea mingii cu piciorul <sub>`0-ora-de-fotbal-lovirea-mingii`</sub>
+- [ ] Preluarea (oprirea) mingii <sub>`0-ora-de-fotbal-preluarea-mingii`</sub>
+- [ ] Conducerea mingii <sub>`0-ora-de-fotbal-conducerea-mingii`</sub>
+- [ ] Șutul la poartă <sub>`0-ora-de-fotbal-sutul-la-poarta`</sub>
+- [ ] Deposedarea de minge și protejarea mingii <sub>`0-ora-de-fotbal-deposedarea-protejarea`</sub>
+
+**Jocul de fotbal**
+
+- [ ] Jocul de fotbal pe teren redus: terenul, porțile, mingea, echipele și golul <sub>`0-ora-de-fotbal-jocul-bilateral`</sub>
+
+**Împreună, în echipă**
+
+- [ ] Echipa mea: locul meu în formație, comunicarea cu colegii și responsabilitățile în grupă <sub>`0-ora-de-fotbal-echipa-mea`</sub>
+- [ ] Fair-play: ne ajutăm, ne încurajăm, lăudăm ce e frumos <sub>`0-ora-de-fotbal-fair-play`</sub>
+
+### Clasa I · Educație nutrițională
+
+0/14 gata · 1 oră/săptămână · [Anexa nr. 6 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+
+**Grupele de alimente**
+
+- [ ] Peștele, ouăle și lactatele <sub>`1-educatie-nutritionala-peste-oua-lactate`</sub>
+- [ ] Cerealele, legumele verzi, fructele uscate și leguminoasele <sub>`1-educatie-nutritionala-cereale-legume-leguminoase`</sub>
+- [ ] Zahărul și băuturile: ce bem în fiecare zi? <sub>`1-educatie-nutritionala-zahar-si-bauturi`</sub>
+- [ ] Piramida alimentelor: cât din fiecare grupă? <sub>`1-educatie-nutritionala-piramida-ponderea`</sub>
+
+**Igiena alimentară de bază**
+
+- [ ] Igiena la pregătirea mâncării, dinții și ambalajul verificat <sub>`1-educatie-nutritionala-igiena-si-ambalajul`</sub>
+- [ ] De unde vin fructele și legumele? Produse locale, de sezon și exotice <sub>`1-educatie-nutritionala-local-de-sezon-exotic`</sub>
+
+**Locul și obiectele necesare pregătirii și servirii mesei**
+
+- [ ] Bucătăria: aparate, ustensile, vase și curățenia lor <sub>`1-educatie-nutritionala-bucataria-curata`</sub>
+
+**Procedee de preparare a hranei**
+
+- [ ] Fierbem, coacem, prăjim: procedee și rețete simple <sub>`1-educatie-nutritionala-fierbem-coacem-prajim`</sub>
+- [ ] Fără risipă: cumpărăm și păstrăm cu grijă <sub>`1-educatie-nutritionala-fara-risipa`</sub>
+
+**Comportamente alimentare sănătoase**
+
+- [ ] Masa echilibrată, jurnalul alimentar și mâncatul fără ecrane <sub>`1-educatie-nutritionala-masa-echilibrata`</sub>
+- [ ] Alergenii alimentari: ce sunt și cum îi recunoaștem <sub>`1-educatie-nutritionala-alergeni`</sub>
+
+**Obiceiuri alimentare socio-culturale**
+
+- [ ] La masă acasă și în locuri publice <sub>`1-educatie-nutritionala-la-masa-acasa-si-in-oras`</sub>
+
+**Relația alimentației cu celelalte componente ale stilului de viață**
+
+- [ ] Mâncarea, sportul și somnul <sub>`1-educatie-nutritionala-mancare-sport-somn`</sub>
+- [ ] Mâncarea pentru învățat <sub>`1-educatie-nutritionala-mancare-pentru-invatat`</sub>
+
+### Clasa I · Educație pentru prevenirea riscului rutier
+
+0/10 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+
+**Participant ca pieton la circulația rutieră**
+
+- [ ] Drumul public: stradă, șosea, carosabil, trotuar, intersecție <sub>`1-prevenirea-riscului-rutier-drumul-public`</sub>
+- [ ] Cine circulă pe stradă: pietoni, bicicliști, mașini, motociclete <sub>`1-prevenirea-riscului-rutier-participantii-la-trafic`</sub>
+- [ ] Indicatoare și marcaje pentru pietoni: ce ne spun <sub>`1-prevenirea-riscului-rutier-indicatoare-marcaje-pietoni`</sub>
+- [ ] Semaforul de la trecerea de pietoni (și ce faci dacă e defect) <sub>`1-prevenirea-riscului-rutier-semaforul-pietoni`</sub>
+- [ ] Pericole pe drumul spre școală <sub>`1-prevenirea-riscului-rutier-riscuri-pieton`</sub>
+
+**Reguli de circulație – norme de conduită ca pieton**
+
+- [ ] Pietonul merge pe trotuar <sub>`1-prevenirea-riscului-rutier-pe-trotuar`</sub>
+- [ ] Traversăm strada corect <sub>`1-prevenirea-riscului-rutier-traversarea-strazii`</sub>
+- [ ] Pietonul prevăzător: cum evit riscul pe stradă <sub>`1-prevenirea-riscului-rutier-conduita-preventiva`</sub>
+
+**Comportamente corecte/incorecte**
+
+- [ ] Respect și politețe pe stradă <sub>`1-prevenirea-riscului-rutier-politete-in-trafic`</sub>
+- [ ] Când strada nu e sigură: fără trecere, marcaje șterse, semafor stricat <sub>`1-prevenirea-riscului-rutier-locuri-nesigure`</sub>
+
+### Clasele I–II · Educație pentru sănătate
+
+0/21 gata · 1 oră/săptămână · [OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele I–a II-a”](https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf)
+
+**Noțiuni elementare de anatomie și fiziologie**
+
+- [ ] Corpul meu: părțile corpului și organele din interior <sub>`1-educatie-sanatate-corpul-uman`</sub>
+- [ ] Organele de simț: văd, aud, miros, gust, pipăi <sub>`1-educatie-sanatate-organele-de-simt`</sub>
+- [ ] Ce înseamnă să fii sănătos? Starea de sănătate și boala <sub>`1-educatie-sanatate-sanatos-bolnav`</sub>
+- [ ] Creștem și ne schimbăm: copilăria <sub>`1-educatie-sanatate-crestem`</sub>
+- [ ] Mă îngrijesc singur: deprinderi care îmi protejează sănătatea <sub>`1-educatie-sanatate-ma-ingrijesc-singur`</sub>
+
+**Igiena personală**
+
+- [ ] Dinți curați, dinți sănătoși: igiena gurii <sub>`1-educatie-sanatate-dintii`</sub>
+- [ ] Mâini, unghii și păr curate <sub>`1-educatie-sanatate-maini-unghii-par`</sub>
+- [ ] Corpul, hainele și încălțămintea curate <sub>`1-educatie-sanatate-corp-haine-incaltaminte`</sub>
+- [ ] Microbii și bolile mâinilor murdare <sub>`1-educatie-sanatate-boli-lipsa-igiena`</sub>
+- [ ] Gripa și răceala: cum ne ferim de viroze <sub>`1-educatie-sanatate-gripa-viroze`</sub>
+
+**Activitate și odihnă**
+
+- [ ] Programul meu zilnic: învățătură, joacă, mișcare și somn <sub>`1-educatie-sanatate-programul-zilei`</sub>
+
+**Sănătatea mediului**
+
+- [ ] Un mediu sănătos: curățenia în clasa și școala mea <sub>`1-educatie-sanatate-mediu-curat`</sub>
+
+**Sănătate mintală**
+
+- [ ] Cine sunt eu? Locul meu în colectiv <sub>`1-educatie-sanatate-eu-si-ceilalti`</sub>
+- [ ] Diferiți și totuși la fel: solidaritatea cu persoanele cu nevoi <sub>`1-educatie-sanatate-diferiti-la-fel`</sub>
+- [ ] Emoțiile mele: le recunosc și le controlez <sub>`1-educatie-sanatate-emotiile`</sub>
+
+**Sănătatea alimentației**
+
+- [ ] Alimente variate pentru un corp sănătos: vitamine și iod <sub>`1-educatie-sanatate-tipuri-alimente`</sub>
+- [ ] Termenul de valabilitate și păstrarea alimentelor <sub>`1-educatie-sanatate-termen-valabilitate`</sub>
+
+**Sănătatea reproducerii și a familiei**
+
+- [ ] Eu și familia mea: roluri în familie; fete și băieți <sub>`1-educatie-sanatate-familia`</sub>
+
+**Consumul și abuzul de substanțe toxice**
+
+- [ ] Substanțe care ne fac rău: le recunosc și le evit <sub>`1-educatie-sanatate-substante-daunatoare`</sub>
+
+**Accidente, violență, abuz fizic**
+
+- [ ] Cum previn accidentele acasă, la școală și pe stradă <sub>`1-educatie-sanatate-prevenirea-accidentelor`</sub>
+- [ ] Fără violență la școală: drepturile mele și ale colegilor <sub>`1-educatie-sanatate-agresivitate-drepturi`</sub>
+
+### Clasa I · Ora de fotbal
+
+0/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
+
+**Corpul meu și siguranța**
+
+- [ ] Corpul meu: înălțimea, greutatea și regulile care ne feresc de pericole <sub>`1-ora-de-fotbal-corpul-meu`</sub>
+- [ ] Trasee aplicative și întreceri: viteză, forță, coordonare, precizie <sub>`1-ora-de-fotbal-trasee-aplicative`</sub>
+
+**Tehnica jocului**
+
+- [ ] Pasa cu interiorul labei piciorului (latul) <sub>`1-ora-de-fotbal-pasa-cu-latul`</sub>
+- [ ] Lovirea mingii cu șiretul plin <sub>`1-ora-de-fotbal-siretul-plin`</sub>
+- [ ] Preluarea mingii rostogolite cu interiorul labei și cu șiretul plin din amortizare <sub>`1-ora-de-fotbal-preluarea-mingii`</sub>
+- [ ] Conducerea mingii cu interiorul labei piciorului <sub>`1-ora-de-fotbal-conducerea-mingii`</sub>
+- [ ] Șutul la poartă de pe loc și din deplasare <sub>`1-ora-de-fotbal-sutul-la-poarta`</sub>
+- [ ] Deposedarea prin atac din față și protejarea mingii cu corpul <sub>`1-ora-de-fotbal-deposedarea-protejarea`</sub>
+- [ ] Jocul portarului: prinderea, repunerea și boxarea mingii <sub>`1-ora-de-fotbal-portarul`</sub>
+
+**Regulile jocului**
+
+- [ ] Lovitura de începere, mingea afară din joc, aruncarea de la margine, lovitura de la colț <sub>`1-ora-de-fotbal-inceperea-si-repunerea`</sub>
+
+**Coechipieri și adversari**
+
+- [ ] Ne ajutăm la exerciții și ne respectăm sarcinile în grupă <sub>`1-ora-de-fotbal-ajutor-reciproc`</sub>
+- [ ] Respect în întreceri: față de coechipieri, adversari, arbitri și spectatori <sub>`1-ora-de-fotbal-respect-in-intreceri`</sub>
+
+### Clasele CP–II · Start în aventura cunoașterii Universului
+
+0/12 gata · 1 oră/săptămână · [Anexa la OME nr. 4096/22.06.2022 (Monitorul Oficial nr. 670/05.07.2022)](https://spotmedia.ro/wp-content/uploads/2023/02/Ordin-programa-astro-primar.pdf)
+
+**Timpul**
+
+- [ ] Ziua și noaptea: de ce e întuneric noaptea? <sub>`1-aventura-universului-ziua-si-noaptea`</sub>
+- [ ] Anotimpurile și vremea: cum se adaptează plantele și animalele <sub>`1-aventura-universului-anotimpurile-si-vremea`</sub>
+
+**Sistemul Solar**
+
+- [ ] Sistemul Solar: Soarele și planetele <sub>`1-aventura-universului-sistemul-solar`</sub>
+- [ ] Pământul, planeta noastră <sub>`1-aventura-universului-pamantul`</sub>
+- [ ] Luna și fazele ei <sub>`1-aventura-universului-luna`</sub>
+
+**Sunet, lumină**
+
+- [ ] Surse de lumină și poluarea luminoasă <sub>`1-aventura-universului-surse-de-lumina-poluare`</sub>
+- [ ] Cine ajunge primul? Viteza sunetului și viteza luminii <sub>`1-aventura-universului-viteza-sunetului-luminii`</sub>
+
+**Viața în spațiu**
+
+- [ ] Ce îi trebuie vieții? Apa, aerul, lumina <sub>`1-aventura-universului-conditiile-vietii`</sub>
+- [ ] Plutind în spațiu: imponderabilitatea și hrana astronauților <sub>`1-aventura-universului-imponderabilitatea`</sub>
+
+**Roboți în spațiu**
+
+- [ ] Sateliți artificiali și rachete <sub>`1-aventura-universului-sateliti-si-rachete`</sub>
+- [ ] Stația Spațială Internațională <sub>`1-aventura-universului-statia-spatiala`</sub>
+
+**Vreau să fiu astronaut!**
+
+- [ ] Vreau să fiu astronaut! Astronaut, cosmonaut, taikonaut, costumul și meseriile spațiale <sub>`1-aventura-universului-vreau-sa-fiu-astronaut`</sub>
+
+### Clasa a II-a · Comunicare relațională
+
+0/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
+
+**Ce este comunicarea relațională? Instrumente, reguli și tehnici de bază**
+
+- [ ] Ce este comunicarea relațională? Comunicarea verbală și nonverbală <sub>`2-comunicare-relationala-ce-este-comunicarea-relationala`</sub>
+- [ ] Bastonul cuvântului și regula celor 3 C <sub>`2-comunicare-relationala-bastonul-cuvantului`</sub>
+- [ ] Mesaje pozitive și negative. Emițătorul și receptorul <sub>`2-comunicare-relationala-mesaje-emitator-receptor`</sub>
+- [ ] Comunicăm online și offline <sub>`2-comunicare-relationala-online-offline`</sub>
+
+**Universul meu relațional**
+
+- [ ] Universul meu relațional și rolurile mele: ecusoanele <sub>`2-comunicare-relationala-rolurile-mele`</sub>
+- [ ] Eu și celălalt: persoana nu este comportamentul ei <sub>`2-comunicare-relationala-persoana-si-comportamentul`</sub>
+
+**Corpul meu, nevoile și dorințele mele**
+
+- [ ] Nevoile corpului: respirație, hrană, hidratare, somn, mișcare <sub>`2-comunicare-relationala-nevoile-corpului`</sub>
+- [ ] Ce, cum și de ce învăț? Piramida nevoilor <sub>`2-comunicare-relationala-nevoile-de-invatare-maslow`</sub>
+- [ ] Nevoi relaționale și dorințe: carnețelul cu valorizări și cutia dorințelor <sub>`2-comunicare-relationala-nevoi-si-dorinte`</sub>
+
+**Cum mă comport eu și cum se comportă ceilalți?**
+
+- [ ] Comportamentele mele și ale celorlalți. Gândurile și emoțiile din spatele lor <sub>`2-comunicare-relationala-tipuri-de-comportamente`</sub>
+- [ ] Situația-problemă: tu ce ai fi spus? <sub>`2-comunicare-relationala-situatia-problema`</sub>
+
+**Eu, actorul în societate**
+
+- [ ] Eu, actorul în societate: devin ceea ce fac, sunt, gândesc <sub>`2-comunicare-relationala-eu-actorul-in-societate`</sub>
+
+### Clasa a II-a · Educație nutrițională
+
+0/14 gata · 1 oră/săptămână · [Anexa nr. 6 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+
+**Grupele de alimente**
+
+- [ ] Fructele de mare, ouăle și produsele cu ouă <sub>`2-educatie-nutritionala-fructe-de-mare-si-oua`</sub>
+- [ ] Brânzeturile maturate și cerealele <sub>`2-educatie-nutritionala-lactate-maturate-cereale`</sub>
+- [ ] Leguminoasele, soia și verdețurile; apa și băuturile <sub>`2-educatie-nutritionala-leguminoase-soia-verdeturi`</sub>
+- [ ] Piramida alimentelor și mesele zilei <sub>`2-educatie-nutritionala-piramida-mesele`</sub>
+
+**Igiena alimentară de bază**
+
+- [ ] Citim eticheta și verificăm prospețimea <sub>`2-educatie-nutritionala-eticheta-si-prospetimea`</sub>
+
+**Bucătăria curată**
+
+- [ ] Micul bucătar: echipament, curățenie și sortarea deșeurilor <sub>`2-educatie-nutritionala-micul-bucatar`</sub>
+
+**Procedee de preparare a hranei**
+
+- [ ] Salate de fructe și de legume: ornare și așezare pe platou <sub>`2-educatie-nutritionala-salate-si-platouri`</sub>
+- [ ] Clătite, brioșe și deserturi ușoare cu brânză sau iaurt <sub>`2-educatie-nutritionala-clatite-si-deserturi`</sub>
+
+**Comportamente alimentare sănătoase**
+
+- [ ] Jurnalul alimentar și regulile mele de masă <sub>`2-educatie-nutritionala-jurnalul-alimentar`</sub>
+- [ ] Alergii și intoleranțe: semnale de alarmă <sub>`2-educatie-nutritionala-alergii-si-intolerante`</sub>
+
+**Obiceiuri alimentare socio-culturale**
+
+- [ ] Mesele în familie, la sărbători și masa festivă <sub>`2-educatie-nutritionala-mesele-in-familie-si-sarbatori`</sub>
+- [ ] Mâncăruri tradiționale din regiunile României <sub>`2-educatie-nutritionala-bucataria-regiunilor`</sub>
+
+**Relația alimentației cu celelalte componente ale stilului de viață**
+
+- [ ] Mâncarea pentru sport, pentru învățat și pentru somn <sub>`2-educatie-nutritionala-mancare-sport-invatat-somn`</sub>
+- [ ] La magazin și la piață: alegem alimente naturale <sub>`2-educatie-nutritionala-magazine-si-piete`</sub>
+
+### Clasa a II-a · Educație pentru prevenirea riscului rutier
+
+0/10 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+
+**Polițistul rutier**
+
+- [ ] Polițistul rutier: cum îl recunoaștem și cum ne ajută <sub>`2-prevenirea-riscului-rutier-politistul-rutier`</sub>
+- [ ] Semnalele polițistului rutier <sub>`2-prevenirea-riscului-rutier-semnalele-politistului`</sub>
+
+**Spații destinate circulației rutiere și spații de joacă**
+
+- [ ] Unde ne jucăm în siguranță <sub>`2-prevenirea-riscului-rutier-locuri-de-joaca`</sub>
+- [ ] De ce nu ne jucăm pe stradă <sub>`2-prevenirea-riscului-rutier-nu-ne-jucam-pe-strada`</sub>
+
+**Circulația cu bicicleta**
+
+- [ ] Indicatoare rutiere pentru bicicliști <sub>`2-prevenirea-riscului-rutier-indicatoare-biciclisti`</sub>
+- [ ] Pe bicicletă: reguli și pericole <sub>`2-prevenirea-riscului-rutier-reguli-bicicleta`</sub>
+- [ ] Biciclistul prevăzător <sub>`2-prevenirea-riscului-rutier-biciclistul-prevazator`</sub>
+
+**Deprinderi de comportament**
+
+- [ ] Cooperăm cu polițistul rutier <sub>`2-prevenirea-riscului-rutier-cooperarea-cu-politistul`</sub>
+- [ ] Când sunăm la 112 <sub>`2-prevenirea-riscului-rutier-numarul-112`</sub>
+- [ ] Toleranță și întrajutorare, nu agresivitate <sub>`2-prevenirea-riscului-rutier-toleranta-intrajutorare`</sub>
+
+### Clasa a II-a · Ora de fotbal
+
+0/12 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
+
+**Corpul în efort și protecția**
+
+- [ ] Ce se întâmplă cu inima și respirația când alergăm; segmentele corpului și mișcările lor <sub>`2-ora-de-fotbal-inima-respiratia-efort`</sub>
+- [ ] Încălzirea înainte de joc, atenuarea șocurilor și protejarea colegilor <sub>`2-ora-de-fotbal-incalzirea-siguranta`</sub>
+
+**Tehnica jocului**
+
+- [ ] Trei feluri de a lovi mingea: latul, șiretul plin și exteriorul labei <sub>`2-ora-de-fotbal-lovirea-mingii-trei-feluri`</sub>
+- [ ] Preluarea mingii cu coapsa și cu pieptul prin amortizare <sub>`2-ora-de-fotbal-preluarea-coapsa-piept`</sub>
+- [ ] Conducerea mingii cu interiorul și cu șiretul plin, printre jaloane, urmată de șut <sub>`2-ora-de-fotbal-conducerea-printre-jaloane`</sub>
+- [ ] Protejarea mingii cu corpul și cu interiorul labei; deposedarea prin atac din față <sub>`2-ora-de-fotbal-protejarea-deposedarea`</sub>
+- [ ] Jocul portarului: prinderea, repunerea și boxarea mingii <sub>`2-ora-de-fotbal-portarul`</sub>
+
+**Tactica: atac și apărare**
+
+- [ ] Demarcajul și pasa: cum mă fac liber ca să primesc mingea <sub>`2-ora-de-fotbal-demarcajul-pasa`</sub>
+- [ ] Depășirea adversarului <sub>`2-ora-de-fotbal-depasirea-adversarului`</sub>
+- [ ] Marcajul: cum îmi urmăresc adversarul în apărare <sub>`2-ora-de-fotbal-marcajul`</sub>
+
+**Regulile și rolurile în joc**
+
+- [ ] Faulturile: lovitura liberă, lovitura de pedeapsă de la 7 m și cartonașele <sub>`2-ora-de-fotbal-faulturi-lovituri-libere`</sub>
+- [ ] Rolurile în joc: responsabil de grupă, arbitru, arbitru de linie, scorer; acceptăm deciziile arbitrului <sub>`2-ora-de-fotbal-roluri-arbitru`</sub>
+
+### Clasa a III-a · Comunicare relațională
+
+0/11 gata · 1 oră/săptămână · [Anexa nr. 1 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
+
+**Ascultarea și exprimarea prin comunicarea relațională**
+
+- [ ] Cum să ascult cu adevărat? Receptorul activ <sub>`3-comunicare-relationala-cum-ascult`</sub>
+- [ ] Ascult și mă poziționez: fapte, trăiri, rezonanțe, idei <sub>`3-comunicare-relationala-fapte-trairi-rezonante-idei`</sub>
+- [ ] Când vorbesc: cine, cui, ce, cum și de ce? <sub>`3-comunicare-relationala-emitatorul`</sub>
+
+**Eu, colegii și profesorii mei. Relațiile în mediul educațional**
+
+- [ ] Rolul meu în comunitatea școlară. Relațiile colegiale <sub>`3-comunicare-relationala-rolul-meu-la-scoala`</sub>
+- [ ] Coleg sau prieten? Autoritate și putere <sub>`3-comunicare-relationala-coleg-sau-prieten`</sub>
+
+**Emoțiile, comportamentele și gestionarea lor prin comunicarea relațională**
+
+- [ ] Cele 5 emoții primare. Emoția nu e comportament <sub>`3-comunicare-relationala-emotiile-primare`</sub>
+- [ ] Emoțiile secundare: le spun și le scriu <sub>`3-comunicare-relationala-emotiile-secundare`</sub>
+
+**Cei patru piloni ai unei relații sănătoase**
+
+- [ ] A cere și a da <sub>`3-comunicare-relationala-a-cere-si-a-da`</sub>
+- [ ] A primi și a refuza: carnețelul valorizărilor și pubela relațională <sub>`3-comunicare-relationala-a-primi-si-a-refuza`</sub>
+
+**Lucrul în echipă**
+
+- [ ] Lucrul în echipă: dominant, dominat sau echilibrat? <sub>`3-comunicare-relationala-echilibrul-in-echipa`</sub>
+- [ ] Negociem și luăm decizii împreună <sub>`3-comunicare-relationala-negocierea-si-decizia`</sub>
+
+### Clasele III–IV · De-a arhitectura. Educație pentru arhitectură și mediu construit
+
+0/12 gata · 1 oră/săptămână · [Anexa la OMEN nr. 4422/28.08.2014 (Monitorul Oficial nr. 657/2014)](https://legeaz.net/monitorul-oficial-657-2014/ordinul-men-4422-2014/anexa-programa-scolara)
+
+**Scara și proporțiile**
+
+- [ ] Ce este arhitectura? Mediul construit, arhitectul și urbanistul <sub>`3-de-a-arhitectura-arhitectura-si-arhitectul`</sub>
+- [ ] Lumea micșorată: reducerea la scară <sub>`3-de-a-arhitectura-reducerea-la-scara`</sub>
+- [ ] Pe măsura mea: proporțiile omului și ergonomia <sub>`3-de-a-arhitectura-proportii-ergonomie`</sub>
+- [ ] Uneltele arhitectului: planul, fațada, macheta <sub>`3-de-a-arhitectura-uneltele-arhitectului`</sub>
+
+**Spațiul și materialele**
+
+- [ ] Spațiul în arhitectură: plin și gol, interior și exterior <sub>`3-de-a-arhitectura-spatiul-in-arhitectura`</sub>
+- [ ] Lumina, umbra și culoarea clădirilor <sub>`3-de-a-arhitectura-lumina-umbra-culoarea`</sub>
+- [ ] Din ce sunt făcute clădirile? Materiale, texturi și detalii arhitecturale <sub>`3-de-a-arhitectura-materiale-texturi-detalii`</sub>
+
+**Locul**
+
+- [ ] Fiecare loc e altfel: cadrul natural, specificul și memoria locului <sub>`3-de-a-arhitectura-locul`</sub>
+
+**Localități mari și localități mici**
+
+- [ ] Localitatea mea: repere, orientare și alcătuire <sub>`3-de-a-arhitectura-repere-alcatuirea-localitatii`</sub>
+- [ ] Cum funcționează un oraș și cum funcționează un sat <sub>`3-de-a-arhitectura-oras-si-sat`</sub>
+- [ ] Regulile localităților și spațiul public <sub>`3-de-a-arhitectura-regulile-localitatilor`</sub>
+
+**Localități verzi**
+
+- [ ] Localități verzi: dezvoltare echilibrată și energie regenerabilă <sub>`3-de-a-arhitectura-localitati-verzi`</sub>
+
+### Clasa a III-a · Design Thinking – Eu fac schimbarea!
+
+0/11 gata · 1 oră/săptămână · [Anexa nr. 4 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
+
+**Metoda Design Thinking**
+
+- [ ] Ce sunt competențele-cheie? <sub>`3-design-thinking-competentele-cheie`</sub>
+- [ ] Cei 5 pași: Empatizează, Imaginează, Acționează, Reflectează, Comunică <sub>`3-design-thinking-cei-5-pasi`</sub>
+
+**Dezvoltare durabilă**
+
+- [ ] Ce nevoi au școala și familia mea? <sub>`3-design-thinking-nevoile-comunitatii-apropiate`</sub>
+- [ ] Obiectivele de Dezvoltare Durabilă <sub>`3-design-thinking-obiectivele-dezvoltarii-durabile`</sub>
+- [ ] Folosim resursele cu grijă: reutilizare creativă <sub>`3-design-thinking-reutilizare-creativa`</sub>
+
+**Inovare socială**
+
+- [ ] Empatizează: de la problemă la oportunitate de schimbare <sub>`3-design-thinking-de-la-problema-la-oportunitate`</sub>
+- [ ] Imaginează: găsim cauza și generăm idei <sub>`3-design-thinking-imagineaza-idei`</sub>
+
+**Acțiune colectivă**
+
+- [ ] Planificăm o petrecere: „Da, și...” <sub>`3-design-thinking-planificam-o-petrecere`</sub>
+- [ ] Acționează: planul de acțiune și rolurile în proiect <sub>`3-design-thinking-planul-de-actiune`</sub>
+- [ ] Reflectează și Comunică: prezentăm proiectul. Ce am putea face mai bine? <sub>`3-design-thinking-prezentarea-si-reflectia`</sub>
+
+**Cetățenie activă**
+
+- [ ] Rolul meu în clasă și în familie. Luăm decizii democratic <sub>`3-design-thinking-decizii-democratice`</sub>
+
+### Clasele III–IV · Educație audiovizuală
+
+0/15 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028](https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf)
+
+**Imaginea în audiovizual**
+
+- [ ] Ce este o imagine? Pictură, ilustrație, desen <sub>`3-educatie-audiovizuala-imaginea`</sub>
+- [ ] Fotografia: amintirile familiei și ale comunității <sub>`3-educatie-audiovizuala-fotografia`</sub>
+- [ ] Imaginea care se mișcă: de la jucării optice la camera de filmat <sub>`3-educatie-audiovizuala-imaginea-in-miscare`</sub>
+- [ ] Imagini care ne fac să simțim <sub>`3-educatie-audiovizuala-imagini-si-emotii`</sub>
+
+**Sunetul în audiovizual**
+
+- [ ] Sunetul: naturale sau construite, cum se produce și cum îl înregistrăm <sub>`3-educatie-audiovizuala-sunetul`</sub>
+- [ ] Sunete care ne fac să simțim <sub>`3-educatie-audiovizuala-sunete-si-emotii`</sub>
+
+**Povestea/narațiunea**
+
+- [ ] Povestea unui film: personaje, acțiune, loc și timp, mesaj <sub>`3-educatie-audiovizuala-povestea-filmului`</sub>
+
+**Elemente ale construcției audiovizuale**
+
+- [ ] Povestim fără cuvinte: gesturi, decor, lumină și culoare <sub>`3-educatie-audiovizuala-povestim-prin-imagini`</sub>
+- [ ] Imaginea și sunetul împreună: schimbăm coloana sonoră <sub>`3-educatie-audiovizuala-imagine-si-sunet`</sub>
+
+**Construcția audiovizuală artistică: persuasivă și informativă**
+
+- [ ] De la idee la film: scenariul și storyboard-ul <sub>`3-educatie-audiovizuala-scenariul`</sub>
+- [ ] Film inventat sau film despre realitate: ficțiune și documentar <sub>`3-educatie-audiovizuala-fictiune-documentar`</sub>
+- [ ] Reclame și clipuri: mesajul spus și mesajul ascuns <sub>`3-educatie-audiovizuala-reclame-mesaj-ascuns`</sub>
+
+**Rolul informării și dezinformării în lumea contemporană**
+
+- [ ] Adevărat sau fals? Imagini trucate și dezinformare <sub>`3-educatie-audiovizuala-dezinformarea`</sub>
+- [ ] Ecrane, rețele sociale și inteligența artificială <sub>`3-educatie-audiovizuala-noile-media-ia`</sub>
+- [ ] Ce simt când privesc: gestionarea emoțiilor în fața ecranului <sub>`3-educatie-audiovizuala-emotiile-spectatorului`</sub>
+
+### Clasa a III-a · Educație pentru prevenirea riscului rutier
+
+0/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+
+**Circulația cu mijloacele de transport în comun**
+
+- [ ] Mijloacele de transport în comun <sub>`3-prevenirea-riscului-rutier-mijloace-transport-comun`</sub>
+- [ ] Ce scrie pe ușile și în interiorul autobuzului <sub>`3-prevenirea-riscului-rutier-inscriptii-in-autobuz`</sub>
+- [ ] Pericole în autobuz, tramvai și metrou <sub>`3-prevenirea-riscului-rutier-riscuri-transport-comun`</sub>
+
+**Reguli de circulație – norme de conduită în circulația cu mijloacele de transport în comun**
+
+- [ ] În stație și la urcare <sub>`3-prevenirea-riscului-rutier-statia-si-urcarea`</sub>
+- [ ] În timpul călătoriei și la coborâre <sub>`3-prevenirea-riscului-rutier-calatoria-si-coborarea`</sub>
+- [ ] Călătorul prevăzător: autobuzul aglomerat <sub>`3-prevenirea-riscului-rutier-autobuz-aglomerat`</sub>
+
+**Fapte și comportamente**
+
+- [ ] Respect și politețe între călători <sub>`3-prevenirea-riscului-rutier-politete-calatori`</sub>
+- [ ] Așa DA, așa NU în mijloacele de transport în comun <sub>`3-prevenirea-riscului-rutier-asa-da-asa-nu`</sub>
+
+### Clasele III–IV · Educație pentru sănătate
+
+0/20 gata · 1 oră/săptămână · [OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele a III-a–a IV-a”](https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf)
+
+**Noțiuni elementare de anatomie și fiziologie**
+
+- [ ] Organele lucrează împreună: organismul, un tot unitar <sub>`3-educatie-sanatate-organele-in-corp`</sub>
+
+**Igienă personală**
+
+- [ ] Vaccinările și de ce sunt importante <sub>`3-educatie-sanatate-vaccinarile`</sub>
+- [ ] Igiena personală ne apără de bolile care se iau <sub>`3-educatie-sanatate-igiena-boli-transmisibile`</sub>
+- [ ] Paraziții și bolile transmise de animale <sub>`3-educatie-sanatate-paraziti-boli-animale`</sub>
+- [ ] La stomatolog: controlul periodic al dinților <sub>`3-educatie-sanatate-la-stomatolog`</sub>
+
+**Activitate și odihnă**
+
+- [ ] Sportul ne ajută să creștem armonios; refacerea după efort <sub>`3-educatie-sanatate-sport-si-refacere`</sub>
+- [ ] Efort fizic, efort intelectual și cum alungăm oboseala <sub>`3-educatie-sanatate-oboseala`</sub>
+
+**Sănătatea mediului**
+
+- [ ] Poluarea aerului: ce este, cine o produce și cum ne afectează <sub>`3-educatie-sanatate-poluarea-aerului`</sub>
+- [ ] Pentru o planetă sănătoasă: deșeurile pot deveni obiecte noi <sub>`3-educatie-sanatate-planeta-deseuri`</sub>
+
+**Sănătate mintală**
+
+- [ ] Pot și vreau! Calitățile mele, recompense și satisfacție <sub>`3-educatie-sanatate-pot-si-vreau`</sub>
+- [ ] Poreclele și etichetele dor <sub>`3-educatie-sanatate-porecle`</sub>
+- [ ] Când mi-e teamă: de învățător, de părinți, de note <sub>`3-educatie-sanatate-teama`</sub>
+
+**Sănătatea alimentației**
+
+- [ ] Alimente de origine vegetală și animală <sub>`3-educatie-sanatate-alimente-vegetale-animale`</sub>
+- [ ] Nu doar un fel de mâncare: alimentația unilaterală și excesul de dulciuri <sub>`3-educatie-sanatate-alimentatie-unilaterala-dulciuri`</sub>
+
+**Sănătatea reproducerii și a familiei**
+
+- [ ] Fete și băieți: cum ne vedem unii pe alții <sub>`3-educatie-sanatate-fete-si-baieti`</sub>
+- [ ] Corpul se schimbă: pubertatea. Cum am apărut eu pe lume? (clasa a IV-a) <sub>`3-educatie-sanatate-pubertatea`</sub>
+
+**Consumul și abuzul de substanțe toxice**
+
+- [ ] Medicamentele: folosire și abuz <sub>`3-educatie-sanatate-medicamente`</sub>
+- [ ] Cum spun NU când sunt îndemnat să consum <sub>`3-educatie-sanatate-spun-nu`</sub>
+
+**Accidente, violență, abuz, valori umanitare**
+
+- [ ] Jocul: între dinamism și agresivitate; cum răspund agresivității <sub>`3-educatie-sanatate-joc-si-agresivitate`</sub>
+- [ ] Abuzul adulților asupra copiilor: îl recunosc și cer ajutor <sub>`3-educatie-sanatate-abuzul-adultilor`</sub>
+
+### Clasa a III-a · Educație prin minibaschet
+
+0/13 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+
+**Jocul de minibaschet**
+
+- [ ] Ce este minibaschetul? Echipa, terenul, coșul și mingea <sub>`3-minibaschet-ce-este-minibaschetul`</sub>
+
+**Pregătirea corpului pentru minibaschet**
+
+- [ ] Ce ne trebuie pentru minibaschet: viteză, forță, coordonare, rezistență <sub>`3-minibaschet-calitati-motrice`</sub>
+- [ ] Încălzirea, respirația și siguranța în joc <sub>`3-minibaschet-incalzirea-si-siguranta`</sub>
+
+**Procedee tehnice în atac**
+
+- [ ] Poziția fundamentală și deplasările fără minge <sub>`3-minibaschet-pozitia-fundamentala-deplasari`</sub>
+- [ ] Pasele cu două mâini de la piept: directă și cu pământul <sub>`3-minibaschet-pasele-de-la-piept`</sub>
+- [ ] Driblingul pe loc, în deplasare și cu schimbare de direcție <sub>`3-minibaschet-driblingul`</sub>
+- [ ] Aruncarea la coș de pe loc, cu o mână de deasupra capului <sub>`3-minibaschet-aruncarea-de-pe-loc`</sub>
+- [ ] Aruncarea la coș din dribling și din alergare. Regula pașilor <sub>`3-minibaschet-aruncarea-din-dribling-si-alergare`</sub>
+
+**Procedee tehnice în apărare**
+
+- [ ] În apărare: poziția, pașii adăugați și marcajul între atacant și coș <sub>`3-minibaschet-apararea-marcajul`</sub>
+
+**Acțiuni tactice în atac**
+
+- [ ] Cum atacăm: locul în teren, demarcarea, depășirea și recuperarea <sub>`3-minibaschet-tactica-in-atac`</sub>
+
+**Regulamentul jocului**
+
+- [ ] Cum se desfășoară meciul: timpul de joc, coșul reușit și valoarea lui <sub>`3-minibaschet-timpul-si-punctele`</sub>
+- [ ] Schimbările de jucători (regula 4+1) și echipamentul <sub>`3-minibaschet-schimbari-si-echipament`</sub>
+
+**Fair-play și comportament**
+
+- [ ] Fair-play în minibaschet: colegi, adversari, arbitri și spectatori <sub>`3-minibaschet-fair-play`</sub>
+
+### Clasa a III-a · Minihandbal – mișcare, joc și fair-play
+
+0/13 gata · 1 oră/săptămână · [Anexa nr. 5 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+
+**Jocul de minihandbal**
+
+- [ ] Ce este minihandbalul? Echipa, terenul, poarta și mingea <sub>`3-minihandbal-ce-este-minihandbalul`</sub>
+
+**Pregătirea corpului pentru minihandbal**
+
+- [ ] Viteză, forță și coordonare pentru minihandbal <sub>`3-minihandbal-calitati-motrice`</sub>
+- [ ] Încălzirea, respirația și siguranța în joc <sub>`3-minihandbal-incalzirea-si-siguranta`</sub>
+
+**Procedee tehnice în atac**
+
+- [ ] Poziția fundamentală și mișcarea în teren <sub>`3-minihandbal-miscarea-in-teren`</sub>
+- [ ] Școala mingii: ținerea și prinderea mingii <sub>`3-minihandbal-tinerea-si-prinderea-mingii`</sub>
+- [ ] Pasarea mingii cu o mână <sub>`3-minihandbal-pasarea-mingii`</sub>
+- [ ] Driblingul simplu și multiplu <sub>`3-minihandbal-driblingul`</sub>
+- [ ] Aruncarea la poartă: de pe loc, din alergare, din săritură <sub>`3-minihandbal-aruncarea-la-poarta`</sub>
+
+**Procedee tehnice în apărare**
+
+- [ ] În apărare: poziția, deplasările, scoaterea mingii și închiderea culoarelor <sub>`3-minihandbal-apararea`</sub>
+
+**Postul de portar**
+
+- [ ] Portarul: poziția, deplasarea în poartă, prinderea și respingerea mingii <sub>`3-minihandbal-portarul`</sub>
+
+**Acțiuni tactice individuale**
+
+- [ ] Posturile din echipă, demarcajul, replierea și marcajul <sub>`3-minihandbal-tactica`</sub>
+
+**Regulamentul jocului**
+
+- [ ] Regulile meciului: reprizele, schimbările fată cu fată, eliminarea de 1 minut <sub>`3-minihandbal-regulamentul`</sub>
+
+**Fair-play și comportament**
+
+- [ ] Fair-play în minihandbal: respect, încurajare, responsabilitate în echipă <sub>`3-minihandbal-fair-play`</sub>
+
+### Clasa a III-a · Ora de fotbal
+
+0/12 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
+
+**Sănătate și igienă**
+
+- [ ] Corpul fotbalistului: ținuta corectă, respirația și semnele că nu ne simțim bine <sub>`3-ora-de-fotbal-postura-sanatatea`</sub>
+- [ ] Igiena echipamentului și măsurile igienice înainte, în timpul și după ora de fotbal <sub>`3-ora-de-fotbal-igiena`</sub>
+
+**Tehnica jocului**
+
+- [ ] Patru feluri de a lovi mingea: latul, șiretul plin, exteriorul și vârful labei <sub>`3-ora-de-fotbal-lovirea-varf-exterior`</sub>
+- [ ] Preluarea mingii: rostogolite, cu șiretul plin și cu coapsa prin amortizare <sub>`3-ora-de-fotbal-preluarea-mingii`</sub>
+- [ ] Conducerea mingii cu interiorul, exteriorul și șiretul plin, printre jaloane, urmată de șut <sub>`3-ora-de-fotbal-conducerea-printre-jaloane`</sub>
+- [ ] Deposedarea din față și din lateral; protejarea mingii pe loc și din mișcare <sub>`3-ora-de-fotbal-deposedarea-protejarea`</sub>
+- [ ] Mișcarea înșelătoare (fenta) cu trunchiul <sub>`3-ora-de-fotbal-fenta-cu-trunchiul`</sub>
+- [ ] Jocul portarului: prinderea, boxarea și repunerea mingii cu mâna și cu piciorul <sub>`3-ora-de-fotbal-portarul`</sub>
+
+**Tactica: atac și apărare**
+
+- [ ] Demarcajul și depășirea adversarului <sub>`3-ora-de-fotbal-demarcaj-depasire`</sub>
+- [ ] Pasa și combinația „un-doi” <sub>`3-ora-de-fotbal-pasa-un-doi`</sub>
+- [ ] Apărarea: marcajul și dublajul <sub>`3-ora-de-fotbal-marcaj-dublaj`</sub>
+
+**Meciul 6×6: reguli și fair-play**
+
+- [ ] Meciul de fotbal 6×6: durata, înlocuirile, echipamentul, arbitrul și repunerea mingii în joc <sub>`3-ora-de-fotbal-regulile-meciului`</sub>
+
+### Clasele III–IV · Start în aventura cunoașterii Universului
+
+0/13 gata · 1 oră/săptămână · [Anexa la OME nr. 4096/22.06.2022 (Monitorul Oficial nr. 670/05.07.2022)](https://spotmedia.ro/wp-content/uploads/2023/02/Ordin-programa-astro-primar.pdf)
+
+**Timpul**
+
+- [ ] Mișcările Pământului: rotația (zi și noapte) și revoluția (anotimpuri) <sub>`3-aventura-universului-miscarile-pamantului`</sub>
+- [ ] Vremea: fenomene meteorologice, cauze și efecte <sub>`3-aventura-universului-fenomene-meteorologice`</sub>
+
+**Sistemul Solar**
+
+- [ ] Planetele Sistemului Solar: le comparăm <sub>`3-aventura-universului-planetele`</sub>
+- [ ] Dincolo de Sistemul Solar: stele, constelații, galaxii, exoplanete <sub>`3-aventura-universului-exoplanete-galaxii-constelatii`</sub>
+- [ ] Eclipsele de Soare și de Lună <sub>`3-aventura-universului-eclipsele`</sub>
+
+**Sunet, lumină**
+
+- [ ] Cum călătorește sunetul? Ecoul <sub>`3-aventura-universului-sunetul-ecoul`</sub>
+- [ ] Drumul luminii: curcubeul, reflexia și refracția <sub>`3-aventura-universului-lumina-curcubeul`</sub>
+- [ ] Poluarea luminoasă și cum o combatem <sub>`3-aventura-universului-poluarea-luminoasa`</sub>
+
+**Viața în spațiu**
+
+- [ ] Viața în spațiu: microgravitația, echipamentele și modulul lunar <sub>`3-aventura-universului-viata-in-spatiu`</sub>
+
+**Roboți în spațiu**
+
+- [ ] Sateliții artificiali: misiune, rol, comunicații și GPS <sub>`3-aventura-universului-sateliti-gps`</sub>
+- [ ] Lander și rover: cum explorăm alte lumi <sub>`3-aventura-universului-lander-rover`</sub>
+- [ ] Misiuni spațiale: ISS, Voyager, Hubble, Rosetta, James Webb <sub>`3-aventura-universului-misiuni-spatiale`</sub>
+
+**Vreau să fiu astronaut!**
+
+- [ ] Vreau să fiu astronaut! Racheta, distanțele în spațiu, costumul și carierele spațiale <sub>`3-aventura-universului-vreau-sa-fiu-astronaut`</sub>
+
+### Clasa a IV-a · Comunicare relațională
+
+0/13 gata · 1 oră/săptămână · [Anexa nr. 1 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
+
+**Comunicarea verbală și scrisă prin comunicare relațională**
+
+- [ ] Eu în dialog: scenarizarea conversației și poziționarea <sub>`4-comunicare-relationala-eul-in-dialog`</sub>
+- [ ] Cine e cine în dialog? Cum formulez o cerere <sub>`4-comunicare-relationala-rolurile-si-cererea`</sub>
+- [ ] Cererea scrisă: 9 pași spre succes <sub>`4-comunicare-relationala-cererea-scrisa`</sub>
+
+**Rolul meu și puterea mea în lume – Relațiile în societate**
+
+- [ ] Actor, receptor, observator. Cum mă adresez fiecăruia <sub>`4-comunicare-relationala-actor-receptor-observator`</sub>
+- [ ] Fereastra Johari: eu din patru perspective <sub>`4-comunicare-relationala-fereastra-johari`</sub>
+- [ ] Într-un conflict: când sunt implicat și când sunt observator <sub>`4-comunicare-relationala-conflictul`</sub>
+
+**Cum mă împrietenesc cu emoțiile mele și ale celor din jur**
+
+- [ ] Mă împrietenesc cu emoțiile mele <sub>`4-comunicare-relationala-gestionarea-emotiilor`</sub>
+- [ ] Simpatie, empatie, compasiune <sub>`4-comunicare-relationala-simpatie-empatie-compasiune`</sub>
+
+**Echilibrul în dimensiunile relației**
+
+- [ ] Când ofer și când refuz? Voluntarul <sub>`4-comunicare-relationala-a-oferi-si-a-refuza`</sub>
+- [ ] Restitui comportamentele negative. Anturajul și comportamentele nocive <sub>`4-comunicare-relationala-anturajul`</sub>
+- [ ] Bullying-ul și atitudinea mea <sub>`4-comunicare-relationala-bullying`</sub>
+
+**Proiectul nostru**
+
+- [ ] Proiectul nostru: aliați, resurse, limite și prezentare <sub>`4-comunicare-relationala-proiectul-nostru`</sub>
+- [ ] Apoziție, opoziție și consens: regula 1+1=3 <sub>`4-comunicare-relationala-consensul-1-plus-1-egal-3`</sub>
+
+### Clasa a IV-a · Design Thinking – Eu fac schimbarea!
+
+0/12 gata · 1 oră/săptămână · [Anexa nr. 4 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
+
+**Metoda Design Thinking**
+
+- [ ] Competențe de care avem nevoie azi <sub>`4-design-thinking-competente-in-context-actual`</sub>
+- [ ] Cei 5 pași ai metodei Design Thinking <sub>`4-design-thinking-cei-5-pasi`</sub>
+
+**Dezvoltare durabilă**
+
+- [ ] De ce contează Obiectivele de Dezvoltare Durabilă? <sub>`4-design-thinking-obiectivele-dezvoltarii-durabile`</sub>
+- [ ] Apa, aerul și ecosistemele: resurse de folosit responsabil <sub>`4-design-thinking-apa-aer-ecosisteme`</sub>
+
+**Inovare socială**
+
+- [ ] Empatizează: localitatea mea, nevoile și problemele ei <sub>`4-design-thinking-plimbarea-empatica`</sub>
+- [ ] Viziunea pentru o lume mai bună: Care ar fi situația ideală? <sub>`4-design-thinking-situatia-ideala`</sub>
+- [ ] Găsim cauzele: cei 5 „De ce?” și arborele problemei <sub>`4-design-thinking-cauzele-problemei`</sub>
+- [ ] Imaginează: brainstorming și alegerea soluției <sub>`4-design-thinking-imagineaza-solutii`</sub>
+
+**Acțiune colectivă**
+
+- [ ] Acționează: proiectul de grup și distribuirea sarcinilor <sub>`4-design-thinking-planul-de-actiune`</sub>
+- [ ] Implementăm proiectul împreună cu comunitatea <sub>`4-design-thinking-implementarea-in-comunitate`</sub>
+- [ ] Reflectează și Comunică: prezentăm proiectul. Cum l-am putea extinde? <sub>`4-design-thinking-prezentarea-si-extinderea`</sub>
+
+**Cetățenie activă**
+
+- [ ] Rolul meu în comunitate: decizii democratice și participare activă <sub>`4-design-thinking-cetatenie-activa`</sub>
+
+### Clasa a IV-a · Educație pentru prevenirea riscului rutier
+
+0/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+
+**Circulația în condiții speciale (vizibilitate redusă, pe timp de noapte)**
+
+- [ ] Pe ceață, noaptea, pe vânt și ploaie: riscuri pe drum <sub>`4-prevenirea-riscului-rutier-conditii-speciale`</sub>
+- [ ] Să fim văzuți: accesorii reflectorizante pentru pieton și bicicletă <sub>`4-prevenirea-riscului-rutier-sa-fim-vazuti`</sub>
+- [ ] Drumul spre școală pe vreme rea: reguli <sub>`4-prevenirea-riscului-rutier-reguli-vreme-rea`</sub>
+
+**Circulația în grup**
+
+- [ ] Mergem în grup: în coloană pe trotuar și la traversare <sub>`4-prevenirea-riscului-rutier-circulatia-in-grup`</sub>
+- [ ] Excursia clasei: riscuri și reguli de siguranță în grup <sub>`4-prevenirea-riscului-rutier-riscuri-in-grup`</sub>
+
+**Accidentul – eveniment rutier posibil**
+
+- [ ] De ce se produc accidentele: urmările nerespectării regulilor <sub>`4-prevenirea-riscului-rutier-accidentul`</sub>
+- [ ] Ce fac dacă văd un accident <sub>`4-prevenirea-riscului-rutier-ce-fac-la-accident`</sub>
+
+**Fapte și comportamente**
+
+- [ ] Patrulele școlare de circulație: și eu pot contribui <sub>`4-prevenirea-riscului-rutier-patrulele-scolare`</sub>
+- [ ] Atitudine preventivă: participanți responsabili la trafic <sub>`4-prevenirea-riscului-rutier-atitudine-preventiva`</sub>
+
+### Clasa a IV-a · Educație prin minibaschet
+
+0/14 gata · 1 oră/săptămână · [Anexa nr. 1 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+
+**Pregătirea corpului pentru minibaschet**
+
+- [ ] Viteză, forță, ambidextrie și echilibru pentru minibaschet <sub>`4-minibaschet-calitati-motrice`</sub>
+- [ ] Încălzirea, respirația de refacere și ajutorul reciproc <sub>`4-minibaschet-incalzirea-si-siguranta`</sub>
+
+**Procedee tehnice în atac**
+
+- [ ] Mișcarea fără minge: alergare laterală, schimbări de direcție, sărituri <sub>`4-minibaschet-deplasari-fara-minge`</sub>
+- [ ] Pasele: de la piept, cu pământul și de deasupra capului <sub>`4-minibaschet-pasele`</sub>
+- [ ] Driblingul cu schimbare de direcție: prin față și printre picioare <sub>`4-minibaschet-driblingul-schimbare-directie`</sub>
+- [ ] Oprirea într-un timp și pivotarea <sub>`4-minibaschet-oprirea-si-pivotarea`</sub>
+- [ ] Aruncarea la coș din dribling și din alergare: cele două pășiri <sub>`4-minibaschet-aruncarea-la-cos`</sub>
+
+**Acțiuni tactice**
+
+- [ ] Depășirea: oprire, fentă de aruncare, dribling și aruncare la coș <sub>`4-minibaschet-depasirea`</sub>
+- [ ] Trei feluri de marcaj în apărare <sub>`4-minibaschet-marcajul`</sub>
+
+**Regulamentul de întrecere**
+
+- [ ] Regulamentul de întrecere: echipa, timpul de joc, punctele și schimbările <sub>`4-minibaschet-regulamentul-de-intrecere`</sub>
+- [ ] Abaterile frecvente: pașii și dublul dribling <sub>`4-minibaschet-abaterile-frecvente`</sub>
+- [ ] Greșeala personală <sub>`4-minibaschet-greseala-personala`</sub>
+- [ ] Arbitrul, semnalizările și rolurile din echipă <sub>`4-minibaschet-arbitrul-si-rolurile`</sub>
+
+**Fair-play și comportament**
+
+- [ ] Fair-play: comunicare civilizată, acceptarea deciziilor, felicitarea adversarilor <sub>`4-minibaschet-fair-play`</sub>
+
+### Clasa a IV-a · Minihandbal – mișcare, joc și fair-play
+
+0/13 gata · 1 oră/săptămână · [Anexa nr. 5 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+
+**Pregătirea corpului pentru minihandbal**
+
+- [ ] Viteză, forță și rezistență pentru minihandbal <sub>`4-minihandbal-calitati-motrice`</sub>
+- [ ] Hidratarea, încălzirea și siguranța în joc <sub>`4-minihandbal-hidratarea-si-siguranta`</sub>
+
+**Procedee tehnice în atac**
+
+- [ ] Mișcarea în teren: alergare șerpuită, schimbări de direcție, deplasări <sub>`4-minihandbal-miscarea-in-teren`</sub>
+- [ ] Ținerea mingii cu o mână și pasa zvârlită <sub>`4-minihandbal-pasarea-zvarlita`</sub>
+- [ ] Driblingul pe loc și din deplasare. Dublul dribling <sub>`4-minihandbal-driblingul`</sub>
+- [ ] Aruncarea la poartă zvârlită de deasupra umărului <sub>`4-minihandbal-aruncarea-la-poarta`</sub>
+- [ ] Fenta: schimbarea simplă și dublă de direcție <sub>`4-minihandbal-fenta`</sub>
+
+**Procedee tehnice în apărare**
+
+- [ ] În apărare: poziția, atacarea adversarului cu corpul și marcajul strâns <sub>`4-minihandbal-apararea-marcajul-strans`</sub>
+- [ ] Scoaterea mingii, închiderea culoarelor și schimbul de oameni <sub>`4-minihandbal-scoaterea-mingii-predare-preluare`</sub>
+
+**Postul de portar**
+
+- [ ] Portarul: plasamentul, respingerea mingii și lansarea contraatacului <sub>`4-minihandbal-portarul`</sub>
+
+**Acțiuni tactice individuale**
+
+- [ ] Demarcajul direct, angajarea pivotului, replierea și marcajul adversarului direct <sub>`4-minihandbal-tactica`</sub>
+
+**Regulamentul și arbitrajul**
+
+- [ ] Regulamentul în joc și rolul de arbitru <sub>`4-minihandbal-regulamentul-si-arbitrul`</sub>
+
+**Fair-play și comportament**
+
+- [ ] Fair-play: roluri în echipă, comunicare civilizată, medierea conflictelor <sub>`4-minihandbal-fair-play`</sub>
+
+### Clasa a IV-a · Ora de fotbal
+
+0/12 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEC nr. 4442/30.06.2025](https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf)
+
+**Sănătate și efort**
+
+- [ ] Mă măsor și mă compar: parametrii corpului meu și valorile normale pentru vârsta mea <sub>`4-ora-de-fotbal-masuratori-corp`</sub>
+- [ ] Rolul respirației în efort și în refacere; ne ajutăm la exerciții <sub>`4-ora-de-fotbal-respiratia-efort-refacere`</sub>
+
+**Tehnica jocului**
+
+- [ ] Lovirea mingii cu genunchiul (și recapitularea celorlalte suprafețe de lovire) <sub>`4-ora-de-fotbal-lovirea-genunchi`</sub>
+- [ ] Preluarea mingii cu pieptul și cu coapsa prin amortizare <sub>`4-ora-de-fotbal-preluarea-piept-coapsa`</sub>
+- [ ] Mișcări înșelătoare cu piciorul, din poziție statică și din deplasare <sub>`4-ora-de-fotbal-fenta-cu-piciorul`</sub>
+- [ ] Jocul portarului: repunerea mingii în joc cu mâna și cu piciorul <sub>`4-ora-de-fotbal-portarul`</sub>
+
+**Tactica: atac și apărare**
+
+- [ ] Pasele în doi din alergare <sub>`4-ora-de-fotbal-pase-in-doi`</sub>
+- [ ] Un-doi și combinațiile între doi-trei jucători, încheiate cu șut la poartă <sub>`4-ora-de-fotbal-combinatii-un-doi`</sub>
+- [ ] Apărarea: marcajul, dublajul și deposedarea din lateral <sub>`4-ora-de-fotbal-marcaj-dublaj`</sub>
+
+**Regulament, organizare și comportament**
+
+- [ ] Faulturile: lovitura liberă directă și indirectă, lovitura de pedeapsă, cartonașele <sub>`4-ora-de-fotbal-faulturi-sanctiuni`</sub>
+- [ ] Organizăm un turneu: roluri (arbitru de linie, scorer), punctajul 3-1-0 și departajarea <sub>`4-ora-de-fotbal-organizam-un-turneu`</sub>
+- [ ] Comportamentul în lecție, în afara lecției și în întreceri; responsabilitățile în echipă <sub>`4-ora-de-fotbal-comportament`</sub>
+
+### Clasa a IV-a · Viitorii olimpioni
+
+0/14 gata · 1 oră/săptămână · [Anexa nr. 3 la OMEC nr. 3595/20.03.2025](https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf)
+
+**Jocurile Olimpice antice**
+
+- [ ] Cum au apărut Jocurile Olimpice: mituri și dovezi istorice <sub>`4-viitorii-olimpioni-geneza-jocurilor-antice`</sub>
+- [ ] Grecia antică și Olympia <sub>`4-viitorii-olimpioni-olympia`</sub>
+- [ ] Atleții, probele de concurs și ceremonialul olimpic antic <sub>`4-viitorii-olimpioni-atletii-si-probele`</sub>
+- [ ] Idealul atletic și eroii Jocurilor de la Olympia <sub>`4-viitorii-olimpioni-idealul-atletic-eroii`</sub>
+
+**Jocurile Olimpice moderne și Paralimpice**
+
+- [ ] Jocurile Olimpice moderne: Pierre de Coubertin, ediții de vară și de iarnă <sub>`4-viitorii-olimpioni-jocurile-moderne`</sub>
+- [ ] Jocurile Paralimpice <sub>`4-viitorii-olimpioni-jocurile-paralimpice`</sub>
+
+**Valorile olimpismului**
+
+- [ ] Valorile olimpismului: fair-play, prietenie, excelență, curaj, egalitate și incluziune <sub>`4-viitorii-olimpioni-valorile-olimpismului`</sub>
+
+**Simbolurile olimpice**
+
+- [ ] Cercurile olimpice, steagul, flacăra și torța olimpică <sub>`4-viitorii-olimpioni-cercurile-steagul-flacara`</sub>
+- [ ] Porumbeii păcii, ramura de măslin, deviza, imnul și jurământul <sub>`4-viitorii-olimpioni-deviza-imnul-juramantul`</sub>
+- [ ] Mascotele și medaliile olimpice <sub>`4-viitorii-olimpioni-mascotele-si-medaliile`</sub>
+
+**Mișcarea olimpică**
+
+- [ ] Comitetele olimpice și paralimpice și academiile olimpice <sub>`4-viitorii-olimpioni-comitete-si-academii`</sub>
+- [ ] Celebrăm olimpismul: Ziua Olimpică și Cercul Olimpic școlar <sub>`4-viitorii-olimpioni-celebrarea-olimpismului`</sub>
+
+**România la Jocurile Olimpice**
+
+- [ ] Înființarea Comitetului Olimpic Român și participarea României la J.O. <sub>`4-viitorii-olimpioni-comitetul-olimpic-roman`</sub>
+- [ ] Palmaresul României și campionii olimpici români <sub>`4-viitorii-olimpioni-campionii-romaniei`</sub>
+
+## Lecții animate fără legătură cu programa
+
+Lecții animate care nu au încă `programa` completat (sau sunt în afara programei: opționale vechi, recapitulări).
+
+- `cl2-parti-vorbire` — Obiecte, însușiri și acțiuni (Clasa a III-a, romana)
+- `ecologie-reciclarea` — Reciclăm corect (Clasa a II-a, ecologie)
+- `financiara-economii` — Nevoi, dorințe și economii (Clasa a II-a, financiara)
+- `online-parolele` — Parola mea e secretă (Clasa a II-a, online)
+- `rutiera-traversarea` — Traversăm strada în siguranță (Clasa a II-a, rutiera)
+- `sah-piesele` — Piesele de șah (Clasa a II-a, sah)
+- `siguranta-112` — Urgențe: sun la 112 (Clasa a II-a, siguranta)
+- `traditii-iarna` — Obiceiuri de iarnă (Clasa a II-a, traditii)

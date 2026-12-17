@@ -1,7 +1,7 @@
-// Arte vizuale, clasa a II-a: Culorile primare și secundare. Profesor: Penso.
+// Arte vizuale și abilități practice, clasa a III-a: Culorile primare și binare. Profesor: Penso.
 import { cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'arte-culori', titlu: 'Culorile primare și secundare', icon: '🎨', clasa: 2, materie: 'arte', mascota: 'penso', catalog: '2-arte-culori-secundare', joc: '/games/pictorii-isteti/' };
+export const LECTIE = { id: 'arte-culori', titlu: 'Culorile primare și binare', icon: '🎨', clasa: 3, materie: 'arte', mascota: 'penso', catalog: null, joc: '/games/pictorii-isteti/', programa: ['3-arte-culori-primare-binare'] };
 export const CAPITOLE = ['Pornim', 'Culorile primare', 'Amestecăm', 'Regula'];
 
 const pata = (k, e, l, x, y, alt = {}) => ({ k, e, l, x, y, m: 84, ...alt });
@@ -24,7 +24,7 @@ export const PASI = [
   { c: 'C', poza: 'bucuros', t: 'Uau! Ca iarba!' },
   { c: 'B', poza: 'arata', t: 'Roșu cu galben ne dă portocaliu.', s: { obiecte: amestec(ROSU, GALBEN, 'portocaliu', '🟠', 'portocaliu') } },
   { c: 'B', poza: 'arata', t: 'Iar roșu cu albastru ne dă mov, adică violet.', s: { obiecte: amestec(ROSU, ALBASTRU, 'mov', '🟣', 'violet') } },
-  { c: 'B', poza: 'arata', t: 'Verde, portocaliu și violet se numesc culori secundare, pentru că le obținem amestecând două culori primare.', s: { obiecte: [pata('verde', '🟢', 'verde', 156, 110), pata('portocaliu', '🟠', 'portocaliu', 312, 110), pata('mov', '🟣', 'violet', 468, 110)] } },
+  { c: 'B', poza: 'arata', t: 'Verde, portocaliu și violet se numesc culori binare, pentru că le obținem amestecând două culori primare.', s: { obiecte: [pata('verde', '🟢', 'verde', 156, 110), pata('portocaliu', '🟠', 'portocaliu', 312, 110), pata('mov', '🟣', 'violet', 468, 110)] } },
   { c: 'B', q: { text: 'Ce obținem din roșu și galben?', var: ['portocaliu', 'verde', 'violet'], corect: 'portocaliu', bine: 'Bravo! Roșu cu galben dă portocaliu.', rau: 'Roșu amestecat cu galben ne dă portocaliu.' }, s: { obiecte: [{ ...ROSU, x: 200 }, { k: 'plus', w: '+', x: 312, y: 110, m: 50 }, { ...GALBEN, x: 424 }] } },
   { c: 'B', q: { text: 'Ce obținem din galben și albastru?', var: ['verde', 'portocaliu', 'roz'], corect: 'verde', bine: 'Perfect! Galben cu albastru dă verde.', rau: 'Galben amestecat cu albastru ne dă verde.' }, s: { obiecte: [{ ...GALBEN, x: 200 }, { k: 'plus', w: '+', x: 312, y: 110, m: 50 }, { ...ALBASTRU, x: 424 }] } },
   { cap: 3, c: 'B', poza: 'arata', t: 'Ține minte: trei culori primare, și din ele faci toate celelalte!', s: { obiecte: [], card: { titlu: '⭐ Culorile', randuri: ['Primare: roșu, galben, albastru', 'galben + albastru = verde', 'roșu + galben = portocaliu, roșu + albastru = violet'] } } },
@@ -38,7 +38,7 @@ export function exercitii() {
     e('roșu + galben = ?', 'Roșu și galben dau...', 'portocaliu', ['verde', 'violet']),
     e('roșu + albastru = ?', 'Roșu și albastru dau...', 'violet', ['verde', 'portocaliu']),
     e('Care culoare este primară?', 'Care culoare este primară?', 'galben', ['verde', 'portocaliu']),
-    e('Care culoare este secundară?', 'Care culoare este secundară?', 'verde', ['roșu', 'albastru']),
+    e('Care culoare este binară?', 'Care culoare este binară?', 'verde', ['roșu', 'albastru']),
     e('Câte culori primare sunt?', 'Câte culori primare sunt?', '3', ['2', '5']),
   ];
 }

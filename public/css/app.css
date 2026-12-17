@@ -471,6 +471,8 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .acord { display: flex; gap: 10px; align-items: flex-start; font-size: .92rem; line-height: 1.4; cursor: pointer; }
 .acord input { width: 20px; height: 20px; flex: none; margin-top: 1px; }
 .auth-legal { text-align: center; margin-top: 16px; }
+.auth-familie { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; margin-top: 18px; padding: 14px; border-radius: 14px; background: #f0fdf4; border: 1px solid #bbf7d0; }
+.auth-familie .btn { margin-top: 4px; width: 100%; }
 .nota-ok { background: #e8f7ef; border: 1px solid #b7e4c7; border-radius: 10px; padding: 10px 12px; }
 .lans-banner { background: #fff4e0; border: 1px solid #f3c77a; border-radius: 12px; padding: 12px 16px; font-weight: 700; margin-bottom: 16px; }
 .lans-banner.ok { background: #e8f7ef; border-color: #b7e4c7; }
@@ -955,3 +957,23 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
   .evaluare .card { break-inside: avoid; box-shadow: none; border: 1px solid #999; }
   .calif { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* ---------- Harta greșelilor pe unități ---------- */
+.greseli-rezumat { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 10px 0 14px; }
+.greseli-legenda { display: inline-flex; flex-wrap: wrap; gap: 12px; font-size: .85rem; color: var(--muted); }
+.greseli-legenda span { display: inline-flex; align-items: center; gap: 5px; }
+.greseli-legenda .gc { width: 16px; height: 16px; }
+.greseli-wrap { overflow-x: auto; }
+.greseli-tabel { border-collapse: separate; border-spacing: 3px; width: max-content; min-width: 100%; }
+.greseli-tabel th { font-size: .75rem; font-weight: 800; color: var(--muted); text-align: left; vertical-align: bottom; padding: 4px; }
+.greseli-tabel th.greseli-elev { width: 30px; height: 96px; padding: 0 0 4px; }
+.greseli-tabel th.greseli-elev span { display: block; writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; margin: 0 auto; }
+.greseli-tabel td.greseli-unitate, .greseli-tabel th.greseli-unitate { position: sticky; left: 0; background: var(--card, #fff); z-index: 1; min-width: 220px; max-width: 280px; padding: 6px 8px; }
+.greseli-tabel td.greseli-clasa { min-width: 140px; padding: 0 8px; }
+.greseli-tabel tbody tr { cursor: pointer; }
+.greseli-tabel tbody tr:hover td { background: var(--bg, #f5f7fb); }
+.greseli-tabel tbody tr.nelucrat { opacity: .6; }
+.greseli-celula { padding: 0; text-align: center; }
+.gc { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 7px; font-style: normal; font-size: .68rem; font-weight: 800; color: #fff; background: #eceff4; }
+.gc.bine { background: #22a55a; } .gc.aproape { background: #f2b01e; color: #4a3500; } .gc.greu { background: #e04848; }
+.gc.putin { background: repeating-linear-gradient(45deg, #eceff4 0 4px, #dfe3ea 4px 8px); }

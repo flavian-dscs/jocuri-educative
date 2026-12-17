@@ -1,0 +1,171 @@
+{
+  "clasa": 3,
+  "materie": "minihandbal",
+  "disciplina": "Minihandbal – mișcare, joc și fair-play",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 5 la OMEC nr. 3595/20.03.2025",
+    "fisier": "67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf",
+    "url": "https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Jocul de minihandbal",
+      "domeniu": "Prevederi regulamentare",
+      "lectii": [
+        {
+          "id": "3-minihandbal-ce-este-minihandbalul",
+          "titlu": "Ce este minihandbalul? Echipa, terenul, poarta și mingea",
+          "programa": "Notă de prezentare: handbal simplificat, în echipe mixte; Regulamentul de joc: echipe de max. 16 jucători; în teren 4 jucători de câmp (2 băieți și 2 fete) și un portar; terenul de 20–24 m x 12–16 m; porți de 1,70 x 3 m sau 1,60 x 2 m; semicerc cu raza de 5 m; mingea mărimea 0 (44–49 cm)",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Pregătirea corpului pentru minihandbal",
+      "domeniu": "Indici somato-funcționali; Calități motrice specifice; Protecție individuală",
+      "lectii": [
+        {
+          "id": "3-minihandbal-calitati-motrice",
+          "titlu": "Viteză, forță și coordonare pentru minihandbal",
+          "programa": "Calități motrice specifice: viteza (de reacție, de execuție, de deplasare pe distanțe scurte); forța (dinamică segmentară, explozivă a brațului de aruncare, statică a membrelor inferioare); capacități coordinative (precizie în manevrarea mingii și în corelarea acțiunilor cu partenerii); rezistența la efort mixt; mobilitatea articulară; indici: capacitatea maximă aerobă, revenirea după efort",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "3-minihandbal-incalzirea-si-siguranta",
+          "titlu": "Încălzirea, respirația și siguranța în joc",
+          "programa": "Protecție individuală: modalități de atenuare a șocurilor; cunoștințe teoretice despre importanța „încălzirii”, respirația cu caracter de refacere, tehnicile de acordare reciprocă a ajutorului/sprijinului în execuții",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Procedee tehnice în atac",
+      "domeniu": "Elemente și procedee tehnice de bază",
+      "lectii": [
+        {
+          "id": "3-minihandbal-miscarea-in-teren",
+          "titlu": "Poziția fundamentală și mișcarea în teren",
+          "programa": "În atac: poziția fundamentală (înaltă, medie); mișcarea în teren: alergarea lansată; schimbarea de direcții – simplă și dublă; sărituri de pe loc și cu elan, cu bătaie pe un picior și pe ambele picioare; opriri, porniri, întoarceri",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "3-minihandbal-tinerea-si-prinderea-mingii",
+          "titlu": "Școala mingii: ținerea și prinderea mingii",
+          "programa": "Școala mingii: ținerea mingii cu două mâini și cu o mână prin apucare; prinderea mingii de pe loc, din săritură, din lateral",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "3-minihandbal-pasarea-mingii",
+          "titlu": "Pasarea mingii cu o mână",
+          "programa": "Pasarea mingii cu o mână de pe loc, din alergare, precedată de elan cu pași adăugați; probă: pase în doi din alergare, pe lungimea terenului",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "3-minihandbal-driblingul",
+          "titlu": "Driblingul simplu și multiplu",
+          "programa": "Driblingul: simplu – de pe loc; multiplu – din alergare cu mâna îndemânatică",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "3-minihandbal-aruncarea-la-poarta",
+          "titlu": "Aruncarea la poartă: de pe loc, din alergare, din săritură",
+          "programa": "Aruncarea la poartă: de pe loc; din alergare; precedată de pași adăugați; din săritură; criterii de evaluare: precizia și forța aruncării, respectarea regulii pașilor",
+          "competente": [
+            "1.4",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Procedee tehnice în apărare",
+      "domeniu": "Elemente și procedee tehnice de bază",
+      "lectii": [
+        {
+          "id": "3-minihandbal-apararea",
+          "titlu": "În apărare: poziția, deplasările, scoaterea mingii și închiderea culoarelor",
+          "programa": "În apărare: poziția fundamentală (înaltă, medie, joasă); mișcarea în teren (alergare cu fața, sprint pe 2–5 m, alergare cu spatele, săritura cu bătaie); scoaterea mingii de la adversar din dribling prin atac din lateral și din față; atacarea adversarului cu corpul; închiderea culoarelor de pătrundere; probă: deplasare în poziție fundamentală pe semicercul de 6 m",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Postul de portar",
+      "domeniu": "Elemente și procedee tehnice de bază",
+      "lectii": [
+        {
+          "id": "3-minihandbal-portarul",
+          "titlu": "Portarul: poziția, deplasarea în poartă, prinderea și respingerea mingii",
+          "programa": "Procedee tehnice specifice postului de portar: poziția fundamentală (la aruncarea de la distanță, la aruncarea de la semicerc); deplasarea în spațiul de poartă; prinderea mingilor înalte, medii, joase; respingerea mingilor cu brațul/brațele, cu piciorul, cu brațul și piciorul; recuperarea și degajarea mingii",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Acțiuni tactice individuale",
+      "domeniu": "Acțiuni tactice individuale în atac și în apărare",
+      "lectii": [
+        {
+          "id": "3-minihandbal-tactica",
+          "titlu": "Posturile din echipă, demarcajul, replierea și marcajul",
+          "programa": "Acțiuni tactice individuale în atac: respectarea posturilor din echipă, demarcajul; în apărare: replierea promptă și oportună, marcajul, respingerea mingii",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Regulamentul jocului",
+      "domeniu": "Prevederi regulamentare",
+      "lectii": [
+        {
+          "id": "3-minihandbal-regulamentul",
+          "titlu": "Regulile meciului: reprizele, schimbările fată cu fată, eliminarea de 1 minut",
+          "programa": "Regulamentul jocului de minihandbal: timpul de joc 2 reprize x 15 minute; schimbările jucătorilor de câmp obligatoriu „fată cu fată” și/sau „băiat cu băiat”, iar la portar necondiționat; eliminarea de 1 minut (jucătorul sancționat e înlocuit); arbitrii (unu/doi la centru și unul la foaie; nu arbitrează profesorul uneia dintre echipe); acționarea în acord cu semnalizările arbitrului",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Fair-play și comportament",
+      "domeniu": "Reguli de comportament",
+      "lectii": [
+        {
+          "id": "3-minihandbal-fair-play",
+          "titlu": "Fair-play în minihandbal: respect, încurajare, responsabilitate în echipă",
+          "programa": "Reguli de comportament: comportamentul în lecție, în afara lecției și în întreceri; respectarea responsabilităților în cadrul echipei; comunicarea verbală și nonverbală cu partenerii; respectul față de partenerii de întrecere, arbitri și spectatori; roluri: arbitru, căpitan de echipă",
+          "competente": [
+            "2.1",
+            "2.2",
+            "1.1"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Numele oficial: „Minihandbal – mișcare, joc și fair-play” (Anexa nr. 5; în art. 5 al ordinului cu linie de pauză lungă). Doar coloana clasei a III-a. Programa nu precizează numărul de ore; am pus 1 oră/săpt. (opțional din CDEOȘ). „Regula pașilor” apare doar în criteriile de evaluare. Regulamentul de joc e comun claselor III–IV."
+}

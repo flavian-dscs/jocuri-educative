@@ -1,0 +1,163 @@
+{
+  "clasa": 0,
+  "materie": "aventuri-lumea-sunetelor",
+  "disciplina": "Aventuri în lumea sunetelor",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 1 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028",
+    "fisier": "Monitorul-Oficial-Partea-I-nr.-998Bis.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Sunete din jurul nostru",
+      "domeniu": "Elemente de limbaj muzical",
+      "lectii": [
+        {
+          "id": "0-aventuri-lumea-sunetelor-sunetele-naturii",
+          "titlu": "Sunetele din natură și glasurile animalelor",
+          "programa": "Sunete din mediul înconjurător (CS 1.1: identificarea unor sunete din natură; a sunetelor emise de diferite animale)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-aventuri-lumea-sunetelor-vocile-oamenilor",
+          "titlu": "Vocea fiecăruia sună altfel: timbrul vocal",
+          "programa": "Sunete vocale; Timbrul: vocal (CS 1.1: identificarea timbrului vocii umane)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-aventuri-lumea-sunetelor-glasul-instrumentelor",
+          "titlu": "Ghicește instrumentul după sunet",
+          "programa": "Sunete muzicale instrumentale; Timbrul: instrumental (CS 1.1: identificarea timbrului sunetelor emise de instrumente muzicale)",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Însușirile sunetelor",
+      "domeniu": "Elemente de limbaj muzical",
+      "lectii": [
+        {
+          "id": "0-aventuri-lumea-sunetelor-sus-si-jos",
+          "titlu": "Sunete sus, sunete jos: înălțimea",
+          "programa": "CS 2.2: diferențierea înălțimii sunetelor muzicale; CS 3.2: intuirea înălțimii sunetelor (sugestii metodologice: plasarea simbolurilor mai sus sau mai jos)",
+          "competente": [
+            "2.2",
+            "3.2"
+          ]
+        },
+        {
+          "id": "0-aventuri-lumea-sunetelor-lung-si-scurt",
+          "titlu": "Sunete lungi și sunete scurte: ritmul",
+          "programa": "Ritmul: durate și sunete lungi/scurte (CS 2.2: recunoașterea și redarea duratei sunetelor; sugestii: sunet lung = linie, sunet scurt = punct)",
+          "competente": [
+            "2.2",
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-aventuri-lumea-sunetelor-tare-incet",
+          "titlu": "Tare, încet sau mediu: intensitatea",
+          "programa": "Intensitate: tare / încet / mediu (CS 2.2: recunoașterea și redarea intensității; CS 3.2: evidențierea sunetelor contrastante tare-încet)",
+          "competente": [
+            "2.2",
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Intonare vocală",
+      "domeniu": "Intonare vocală",
+      "lectii": [
+        {
+          "id": "0-aventuri-lumea-sunetelor-vocea-mea",
+          "titlu": "Cum cânt frumos: poziția corpului, respirația și vocea",
+          "programa": "Intonare vocală în grup și individual; Poziția corpului, emisia naturală, tonul (CS 2.1: exerciții-joc de respirație cu emiterea vocalelor/silabelor deschise aaa-eee-iii, maaa-meee-miii; intonație; dicție)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-aventuri-lumea-sunetelor-ecoul",
+          "titlu": "Jocul ecoului: repetăm ritmuri și melodii",
+          "programa": "CS 1.2: reproducerea prin voce și mișcare de succesiuni ritmice și melodice simple; CS 3.2: intonarea unui fragment melodic pornind de pe diferite sunete (sugestii: ecou ritmic și melodic)",
+          "competente": [
+            "1.2",
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cântare instrumentală",
+      "domeniu": "Cântare instrumentală",
+      "lectii": [
+        {
+          "id": "0-aventuri-lumea-sunetelor-percutia-corporala",
+          "titlu": "Corpul meu e un instrument: palme, pași, degete",
+          "programa": "Percuția corporală (bătăi din palme, bătăi din picioare, pasul, degetul/creionul pe bancă etc.); CS 3.1: asocierea mișcării corpului cu sunetele, pași pe ritmul dominant („Dacă vesel se trăiește”)",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-aventuri-lumea-sunetelor-jucarii-muzicale",
+          "titlu": "Acompaniem cântecul cu jucării muzicale",
+          "programa": "Jucării muzicale; Cântarea cu acompaniament (acompaniament instrumental realizat de cadrul didactic, acompaniament de jucării muzicale realizat de copii); CS 4.1",
+          "competente": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "0-aventuri-lumea-sunetelor-ritmuri-impreuna",
+          "titlu": "Două ritmuri deodată: cântăm în grup",
+          "programa": "CS 3.3: redarea unui fragment ritmic suprapus cu tactarea timpilor sau cu un alt ritm simplu; fragmente ritmice suprapuse în grup; două voci cântând simultan",
+          "competente": [
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cântece și expresivitate",
+      "domeniu": "Elemente de limbaj muzical",
+      "lectii": [
+        {
+          "id": "0-aventuri-lumea-sunetelor-cantecele-copiilor",
+          "titlu": "Cântece pentru copii: folclor, colinde, muzică din desene animate",
+          "programa": "Genuri muzicale: folclorul copiilor, colinde, muzică pentru desene animate/spectacole/teatru de păpuși/filme artistice; Interpretarea vocală (CS 1.3, 4.1: recunoașterea în audiții și memorarea unor cântece)",
+          "competente": [
+            "1.3",
+            "4.1"
+          ]
+        },
+        {
+          "id": "0-aventuri-lumea-sunetelor-vesel-sau-trist",
+          "titlu": "Vesel, trist, duios sau de leagăn: caracterul cântecelor",
+          "programa": "CS 4.2: recunoașterea caracterului specific al cântecelor și melodiilor – vesel, trist, duios, de joc, de leagăn, de drumeție/excursie; asocierea cântecului cu mimica și mișcările sugerate de text",
+          "competente": [
+            "4.2"
+          ]
+        },
+        {
+          "id": "0-aventuri-lumea-sunetelor-povestea-sonora",
+          "titlu": "Inventăm o poveste cu sunete",
+          "programa": "CS 2.3: completarea unor fragmente muzicale scurte, improvizația unor melodii din 3–5 sunete; CS 4.3: jocuri muzicale pentru creativitate și exprimare spontană (sugestii: povești sonore)",
+          "competente": [
+            "2.3",
+            "4.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Opțional integrat, clasa pregătitoare, un an, 1 oră/săpt. Pagina de titlu precizează „curriculum la decizia elevului din oferta școlii pentru învățământul primar cu program integrat și suplimentar de artă – muzică” (adică gândit pentru școli/clase cu profil muzical), deși nota de prezentare nu mai repetă restricția. Se aplică abia din 2027–2028. Conținuturile sunt doar o listă scurtă pe trei domenii (Intonare vocală, Cântare instrumentală, Elemente de limbaj muzical); lecțiile urmează competențele specifice și exemplele de activități, legate de aceste conținuturi. Programa cere explicit să nu se folosească notația muzicală convențională și citirea; reprezentarea sunetului se face intuitiv (punct = sunet scurt, linie = sunet lung, sus/jos = înălțime). Nu există repertoriu obligatoriu de cântece. Unele exemple (cântat pe 2 voci, acompaniament de pian) sunt greu de redat într-o lecție animată, dar sunt în programă (CS 3.3)."
+}

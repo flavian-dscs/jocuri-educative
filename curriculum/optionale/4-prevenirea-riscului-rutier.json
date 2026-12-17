@@ -1,0 +1,116 @@
+{
+  "clasa": 4,
+  "materie": "prevenirea-riscului-rutier",
+  "disciplina": "Educație pentru prevenirea riscului rutier",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)",
+    "fisier": "educatie-prevenire-risc-rutier-OMECS3542-2015.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Circulația în condiții speciale (vizibilitate redusă, pe timp de noapte)",
+      "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+      "lectii": [
+        {
+          "id": "4-prevenirea-riscului-rutier-conditii-speciale",
+          "titlu": "Pe ceață, noaptea, pe vânt și ploaie: riscuri pe drum",
+          "programa": "Circulația în condiții speciale (vizibilitate redusă, pe timp de noapte); situații de risc în deplasarea pe drumurile publice în condiții speciale (EAI: ceață, vânt puternic și ploaie)",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-prevenirea-riscului-rutier-sa-fim-vazuti",
+          "titlu": "Să fim văzuți: accesorii reflectorizante pentru pieton și bicicletă",
+          "programa": "Mijloace de protecție în timpul deplasării în condiții speciale (EAI: mijloace de protecție personală și accesorii reflectorizante; echiparea bicicletei cu accesorii reflectorizante pe timp de noapte)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-prevenirea-riscului-rutier-reguli-vreme-rea",
+          "titlu": "Drumul spre școală pe vreme rea: reguli",
+          "programa": "Reguli ale deplasării în condiții speciale; evitarea riscului și norme de conduită preventivă în deplasarea în condiții speciale",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Circulația în grup",
+      "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+      "lectii": [
+        {
+          "id": "4-prevenirea-riscului-rutier-circulatia-in-grup",
+          "titlu": "Mergem în grup: în coloană pe trotuar și la traversare",
+          "programa": "Circulația în grup – mod de realizare; reguli ale deplasării în grup organizat (EAI: mersul în coloană pe trotuar, traversarea străzii, deplasarea pe trecerea de pietoni)",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-prevenirea-riscului-rutier-riscuri-in-grup",
+          "titlu": "Excursia clasei: riscuri și reguli de siguranță în grup",
+          "programa": "Riscuri ale circulației în grup; evitarea riscului și norme de conduită preventivă în deplasarea în grup (EAI: deplasarea pe trotuar a elevilor unei clase pentru a vizita un obiectiv turistic/un muzeu)",
+          "competente": [
+            "1.2",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Accidentul – eveniment rutier posibil",
+      "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+      "lectii": [
+        {
+          "id": "4-prevenirea-riscului-rutier-accidentul",
+          "titlu": "De ce se produc accidentele: urmările nerespectării regulilor",
+          "programa": "Accidentul – eveniment rutier posibil: riscuri/consecințe ale nerespectării regulilor de circulație (EAI: urmările pozitive/negative ale comportamentelor în circulație)",
+          "competente": [
+            "1.2",
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-prevenirea-riscului-rutier-ce-fac-la-accident",
+          "titlu": "Ce fac dacă văd un accident",
+          "programa": "Modul de acțiune în cazul producerii unui accident (EAI: simularea unei situații ce necesită implicare în situația producerii unui accident)",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Fapte și comportamente",
+      "domeniu": "Fapte și comportamente în circulația pe drumurile publice",
+      "lectii": [
+        {
+          "id": "4-prevenirea-riscului-rutier-patrulele-scolare",
+          "titlu": "Patrulele școlare de circulație: și eu pot contribui",
+          "programa": "Patrulele școlare de circulație; participare la acțiuni de siguranță rutieră (EAI: „Și eu pot contribui la siguranța circulației pe drumurile publice”)",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-prevenirea-riscului-rutier-atitudine-preventiva",
+          "titlu": "Atitudine preventivă: participanți responsabili la trafic",
+          "programa": "Comportamente bazate pe respectarea regulilor de circulație și atitudine preventivă, în opoziție cu comportamente bazate pe nerespectarea regulilor și atitudine nepreventivă (EAI: dialoguri între categorii de participanți la trafic; studii de caz)",
+          "competente": [
+            "3.1"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa are competențe și conținuturi separate pentru fiecare clasă (I–IV), 1 oră/săpt.; opționalul se poate studia într-un an și/sau doi ani (clasa I și/sau a II-a; clasa a III-a și/sau a IV-a). Clasa pregătitoare nu e cuprinsă. Ordinea conținuturilor e lăsată la alegerea cadrului didactic; am urmat ordinea domeniilor (elemente și riscuri → reguli → comportamente). Clasa a IV-a: circulația în condiții speciale, în grup și accidentul rutier. În PDF, a doua competență specifică a clasei a IV-a e numerotată greșit „1.1. Examinarea potențialelor riscuri…”; am folosit codul corect 1.2. Programa nu detaliază primul ajutor; „modul de acțiune în cazul producerii unui accident” trebuie tratat ca anunțarea/cerere de ajutor (112), fără proceduri medicale neprevăzute."
+}

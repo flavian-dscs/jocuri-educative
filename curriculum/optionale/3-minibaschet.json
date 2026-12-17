@@ -1,0 +1,165 @@
+{
+  "clasa": 3,
+  "materie": "minibaschet",
+  "disciplina": "Educație prin minibaschet",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 1 la OMEC nr. 3595/20.03.2025",
+    "fisier": "67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf",
+    "url": "https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Jocul de minibaschet",
+      "domeniu": "Prevederi regulamentare",
+      "lectii": [
+        {
+          "id": "3-minibaschet-ce-este-minibaschetul",
+          "titlu": "Ce este minibaschetul? Echipa, terenul, coșul și mingea",
+          "programa": "Notă de prezentare: minibaschetul – joc de baschet simplificat, pentru băieți și fete, în echipe mixte; Regulament de joc: echipa (max. 12 jucători, min. 8, cel puțin o fată în teren), terenul de joc (28 x 15 m, min. 24 x 12 m), panourile (coșul la 3,05 m, min. 2,60 m), mingea nr. 5",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Pregătirea corpului pentru minibaschet",
+      "domeniu": "Indici somato-funcționali; Calități motrice specifice; Protecție individuală",
+      "lectii": [
+        {
+          "id": "3-minibaschet-calitati-motrice",
+          "titlu": "Ce ne trebuie pentru minibaschet: viteză, forță, coordonare, rezistență",
+          "programa": "Calități motrice specifice: viteza (de reacție la stimuli vizuali și tactili, de execuție, de deplasare pe distanțe scurte); forța (explozivă a membrelor inferioare și a brațelor, statică, dinamică segmentară); capacități coordinative (precizie în manevrarea mingii, coordonare cu partenerii); rezistența la efort mixt; mobilitatea coxofemurală și scapulohumerală; indici somato-funcționali: capacitatea aerobă, revenirea după efort",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "3-minibaschet-incalzirea-si-siguranta",
+          "titlu": "Încălzirea, respirația și siguranța în joc",
+          "programa": "Protecție individuală: modalități de atenuare a șocurilor; cunoștințe teoretice despre importanța „încălzirii”, respirația cu caracter de refacere, tehnicile de acordare reciprocă a ajutorului/sprijinului în execuții",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Procedee tehnice în atac",
+      "domeniu": "Elemente și procedee tehnice de bază",
+      "lectii": [
+        {
+          "id": "3-minibaschet-pozitia-fundamentala-deplasari",
+          "titlu": "Poziția fundamentală și deplasările fără minge",
+          "programa": "În jocul fără posesia mingii: poziția fundamentală (înaltă, medie, joasă); alergare de viteză; schimbarea tempoului; variații de ritm; deplasare laterală/oblică; schimbările de direcție din alergarea normală; săriturile pe un picior din deplasare și pe ambele picioare",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "3-minibaschet-pasele-de-la-piept",
+          "titlu": "Pasele cu două mâini de la piept: directă și cu pământul",
+          "programa": "Pasele de pe loc și din deplasare: cu două mâini de la piept la piept; cu două mâini de la piept cu pământul; la diferite distanțe și în diferite unghiuri",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "3-minibaschet-driblingul",
+          "titlu": "Driblingul pe loc, în deplasare și cu schimbare de direcție",
+          "programa": "Driblingul pe loc și în deplasare: cu variația înălțimii și a tempoului, cu mâna îndemânatică și neîndemânatică, cu viteză maximă; driblingul cu schimbare de direcție: cu trecerea mingii prin față",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "3-minibaschet-aruncarea-de-pe-loc",
+          "titlu": "Aruncarea la coș de pe loc, cu o mână de deasupra capului",
+          "programa": "Aruncările la coș: de pe loc cu o mână de deasupra capului (probă de evaluare: poziția corectă de ținere a mingii, coordonarea membrelor inferioare și superioare)",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "3-minibaschet-aruncarea-din-dribling-si-alergare",
+          "titlu": "Aruncarea la coș din dribling și din alergare. Regula pașilor",
+          "programa": "Aruncările la coș: din dribling cu o mână de deasupra capului, cu mâna îndemânatică; din alergare cu o mână de deasupra capului, cu mâna îndemânatică; criteriu de evaluare: respectarea regulii pașilor",
+          "competente": [
+            "1.4",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Procedee tehnice în apărare",
+      "domeniu": "Elemente și procedee tehnice de bază; Procedee tehnice specifice; Acțiuni tactice individuale în apărare",
+      "lectii": [
+        {
+          "id": "3-minibaschet-apararea-marcajul",
+          "titlu": "În apărare: poziția, pașii adăugați și marcajul între atacant și coș",
+          "programa": "În apărare: poziția fundamentală (înaltă, medie, joasă); deplasare laterală cu pași adăugați spre dreapta și spre stânga, înainte și înapoi; alergare laterală; schimbarea direcției; săriturile pe un picior; acțiuni tactice individuale în apărare: marcajul între atacant și coș; procedee de deposedare a adversarului (scoaterea mingii din dribling, intercepția, smulgerea mingii)",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Acțiuni tactice în atac",
+      "domeniu": "Acțiuni tactice individuale în atac",
+      "lectii": [
+        {
+          "id": "3-minibaschet-tactica-in-atac",
+          "titlu": "Cum atacăm: locul în teren, demarcarea, depășirea și recuperarea",
+          "programa": "Respectarea regulilor de spațiu și timp în ocuparea locului în teren; demarcarea pentru intrarea în posesia mingii; depășirea și aruncarea la coș sau pasarea mingii; recuperarea după aruncarea la coș nereușită, proprie și a coechipierilor",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Regulamentul jocului",
+      "domeniu": "Prevederi regulamentare",
+      "lectii": [
+        {
+          "id": "3-minibaschet-timpul-si-punctele",
+          "titlu": "Cum se desfășoară meciul: timpul de joc, coșul reușit și valoarea lui",
+          "programa": "Regulamentul jocului de minibaschet: timpul de joc (4 perioade de câte 8 minute, în 2 reprize, pauze, prelungiri de 5 minute, întreruperea timpului); coșul reușit și valoarea lui (2 puncte, 3 puncte, 1 punct din aruncare liberă); repunerea mingii din spatele liniei de fund în 5 secunde",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-minibaschet-schimbari-si-echipament",
+          "titlu": "Schimbările de jucători (regula 4+1) și echipamentul",
+          "programa": "Regulamentul jocului de minibaschet: înlocuirea jucătorilor (fiecare jucător joacă minimum o perioadă integrală în primele două sferturi); regimul schimbărilor – regula 4+1; aruncarea liberă a fiecărui jucător în pauza dintre reprize; echipamentul de joc (seturi deschise/închise, maiouri numerotate, fără bijuterii)",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Fair-play și comportament",
+      "domeniu": "Reguli de comportament",
+      "lectii": [
+        {
+          "id": "3-minibaschet-fair-play",
+          "titlu": "Fair-play în minibaschet: colegi, adversari, arbitri și spectatori",
+          "programa": "Reguli de comportament: comportamentul în lecție, în afara lecției și în întreceri; respectarea responsabilităților în cadrul echipei; manifestarea atitudinii de respect față de partenerii de întrecere, arbitri și spectatori; încurajarea partenerilor; comunicarea verbală și nonverbală cu partenerii; roluri: arbitru, căpitan de echipă",
+          "competente": [
+            "2.1",
+            "2.2",
+            "1.1"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa (Anexa nr. 1) are coloane separate pentru clasele a III-a și a IV-a; aici doar conținuturile clasei a III-a. Programa nu precizează numărul de ore; am pus 1 oră/săpt. (opțional din CDEOȘ). Lecțiile animate acoperă partea care se poate explica (reguli, repere tehnice, siguranță, fair-play); exersarea motrică rămâne la sală. „Regula pașilor” apare doar în criteriile de evaluare; regulamentul complet (timp, puncte, regula 4+1, echipament) e comun claselor III–IV, așa că la clasa a III-a l-am împărțit în două lecții de bază. Domeniul „Procedee tehnice specifice, recomandate individual” (deplasare, manevrare, finalizare, deposedare) e inclus în lecțiile de tehnică."
+}

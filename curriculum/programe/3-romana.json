@@ -1,0 +1,397 @@
+{
+  "clasa": 3,
+  "materie": "romana",
+  "disciplina": "Limba și literatura română",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 5,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "LB ROMANA III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Citim și ascultăm cu atenție",
+      "domeniu": "Textul / Receptarea mesajelor orale și scrise",
+      "lectii": [
+        {
+          "id": "3-romana-informatii-de-detaliu",
+          "titlu": "Citim cu creionul în mână: găsim informații de detaliu în text",
+          "programa": "CS 3.1/1.1: Extragerea unor informații de detaliu din texte informative sau literare; lectură activă, cu creionul în mână",
+          "competente": [
+            "1.1",
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-romana-harta-textului",
+          "titlu": "Harta textului: unde și când se petrece întâmplarea",
+          "programa": "CS 3.1: utilizarea unor organizatori grafici – hărți ale textului – pentru identificarea unor elemente privind locul, timpul, spațiul acțiunii",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-romana-stiu-vreau-am-invatat",
+          "titlu": "Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text",
+          "programa": "CS 3.1: utilizarea tehnicii SVÎ; formularea de întrebări și răspunsuri prin diferite procedee",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-romana-instructiuni-audiate",
+          "titlu": "Ascultăm și urmăm instrucțiuni: „Cum fac…?”",
+          "programa": "CS 1.1: îndeplinirea unor instrucțiuni audiate (figurină origami, regulile unui joc nou, construirea unui obiect pe baza unor pași simpli)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-romana-sensul-cuvantului",
+          "titlu": "Ce înseamnă cuvântul? Aflăm sensul din mesaj",
+          "programa": "CS 1.2: Deducerea sensului unui cuvânt prin raportare la mesajul audiat în contexte de comunicare familiare; explicarea sensului cuvântului pornind de la context",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-romana-cuvinte-cheie",
+          "titlu": "Cuvintele-cheie ale unui text",
+          "programa": "CS 3.4: Evaluarea conținutului unui text pentru a evidenția cuvinte-cheie și alte aspecte importante ale acestuia",
+          "competente": [
+            "3.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Textul literar",
+      "domeniu": "Textul",
+      "lectii": [
+        {
+          "id": "3-romana-textul-narativ",
+          "titlu": "Textul narativ: ce se întâmplă, unde și când",
+          "programa": "Textul: textul literar: cu precădere narativ; textul pentru lectură are minimum 450 de cuvinte",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-romana-ordinea-intamplarilor",
+          "titlu": "Ordinea întâmplărilor dintr-o povestire",
+          "programa": "Textul literar narativ; CS 3.4: realizarea de tabele/diagrame pentru a evidenția relații între elemente de structură sau de conținut",
+          "competente": [
+            "3.1",
+            "3.4"
+          ]
+        },
+        {
+          "id": "3-romana-personajele",
+          "titlu": "Personajele unei povestiri",
+          "programa": "CS 3.3: Formularea unei păreri despre o povestire/personajele acesteia",
+          "competente": [
+            "3.1",
+            "3.3"
+          ]
+        },
+        {
+          "id": "3-romana-parerea-mea",
+          "titlu": "Sunt de acord sau nu? Părerea mea despre faptele personajelor",
+          "programa": "CS 3.3: exprimarea acordului/dezacordului față de acțiunile, atitudinile unor personaje",
+          "competente": [
+            "3.3"
+          ]
+        },
+        {
+          "id": "3-romana-daca-as-fi-personajul",
+          "titlu": "Ce simt când citesc? „Dacă aș fi personajul…”",
+          "programa": "CS 3.2: Formularea unui răspuns emoțional față de textul literar citit; exerciții de tipul „dacă aș fi (personajul)… m-aș simți/aș fi…”",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "3-romana-fragmentul-descriptiv",
+          "titlu": "Fragmentul descriptiv: cum arată locurile și ființele din text",
+          "programa": "Textul: fragmente descriptive scurte",
+          "competente": [
+            "3.1",
+            "3.4"
+          ]
+        },
+        {
+          "id": "3-romana-poezia",
+          "titlu": "Poezii scurte: citim, simțim și ilustrăm o poezie",
+          "programa": "Textul: poezii scurte adecvate nivelului de vârstă; CS 3.2: exprimarea primelor reacții (desen, mimă, ritm/melodie)",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "3-romana-pretuim-cartile",
+          "titlu": "Prețuim cărțile: biblioteca și colțul de lectură",
+          "programa": "CS 3.6: Aprecierea valorii cărților – activități la bibliotecă, amenajarea unui colț de lectură, proiecte de lectură",
+          "competente": [
+            "3.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Textul de informare și textul funcțional",
+      "domeniu": "Textul",
+      "lectii": [
+        {
+          "id": "3-romana-textul-de-informare",
+          "titlu": "Textul de informare: aflăm lucruri noi",
+          "programa": "Textul: text de informare și funcțional; CS 3.1: Extragerea unor informații de detaliu din texte informative",
+          "competente": [
+            "3.1",
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-romana-tabelul-organizatorul",
+          "titlu": "Tabelul și organizatorul grafic",
+          "programa": "Textul: tabel sau alt tip de organizator grafic; CS 1.1: completarea unor tabele/scheme/organizatori grafici cu informații din texte",
+          "competente": [
+            "1.1",
+            "3.4"
+          ]
+        },
+        {
+          "id": "3-romana-afisul",
+          "titlu": "Afișul: anunțăm o serbare sau un concurs",
+          "programa": "Textul: afiș; CS 4.2: realizarea unui afiș pentru promovarea unei serbări/a unui concurs/a unui proiect/a unei tombole",
+          "competente": [
+            "4.2"
+          ]
+        },
+        {
+          "id": "3-romana-fluturasul",
+          "titlu": "Fluturașul: comunicăm rezultatele unui proiect",
+          "programa": "Textul: fluturaș; CS 4.2: elaborarea unui fluturaș pentru comunicarea rezultatelor unui proiect",
+          "competente": [
+            "4.2"
+          ]
+        },
+        {
+          "id": "3-romana-invitatia",
+          "titlu": "Invitația",
+          "programa": "Textul: text funcțional – invitație",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "3-romana-cartea-postala",
+          "titlu": "Cartea poștală",
+          "programa": "Textul: text funcțional – carte poștală",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "3-romana-emailul",
+          "titlu": "Emailul: un mesaj trimis pe calculator",
+          "programa": "Textul: în funcție de dotări – email",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Comunicăm oral",
+      "domeniu": "Funcții ale limbii (acte de vorbire)",
+      "lectii": [
+        {
+          "id": "3-romana-descrierea-obiectului",
+          "titlu": "Descriem un obiect după un plan simplu",
+          "programa": "Descrierea (de obiecte din universul imediat); CS 2.1: Descrierea unui obiect/unei ființe din universul apropiat pe baza unui plan simplu",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-romana-descrierea-fiintei",
+          "titlu": "Descriem o ființă: animalul preferat, colegul de bancă",
+          "programa": "Descrierea (de ființe din universul imediat); CS 2.1: descrierea colegului de bancă",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-romana-relatarea",
+          "titlu": "Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce?",
+          "programa": "Relatarea unei acțiuni/întâmplări cunoscute (trăite, vizionate, citite); CS 2.2: relatarea după întrebările investigatorului perfect",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "3-romana-informatii",
+          "titlu": "Cerem și oferim informații",
+          "programa": "Oferirea de informații; solicitarea de informații (referitoare la universul apropiat)",
+          "competente": [
+            "2.4",
+            "2.5"
+          ]
+        },
+        {
+          "id": "3-romana-nu-am-inteles",
+          "titlu": "„Mai spune o dată!”: ce facem când nu înțelegem un mesaj",
+          "programa": "CS 1.5: Manifestarea unei atitudini deschise față de comunicare în condițiile neînțelegerii mesajului audiat – solicitarea repetării unui mesaj, solicitarea unei explicații",
+          "competente": [
+            "1.5"
+          ]
+        },
+        {
+          "id": "3-romana-cererea-politicoasa",
+          "titlu": "Cererea simplă și cererea politicoasă",
+          "programa": "Cererea simplă familiară, cerere politicoasă",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "3-romana-prezentarea",
+          "titlu": "Prezentăm o persoană, o carte, o activitate",
+          "programa": "Prezentarea (de persoane, de cărți, a unor activități); CS 2.3: Prezentarea unei activități realizate individual sau în grup",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "3-romana-incepem-o-discutie",
+          "titlu": "Începem o discuție și vorbim potrivit cu partenerul",
+          "programa": "Inițierea unui schimb verbal; CS 2.5: Adaptarea vorbirii la diferite situații de comunicare în funcție de partenerul de dialog",
+          "competente": [
+            "2.4",
+            "2.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Scriem corect și frumos",
+      "domeniu": "Redactarea de mesaje",
+      "lectii": [
+        {
+          "id": "3-romana-despartirea-capat-de-rand",
+          "titlu": "Despărțirea în silabe la capăt de rând",
+          "programa": "CS 4.1: Aplicarea regulilor de despărțire în silabe la capăt de rând",
+          "competente": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "3-romana-ortografia",
+          "titlu": "Scriem corect: verificăm ortografia textului",
+          "programa": "CS 4.1: Aplicarea regulilor de ortografie în redactarea de text; interevaluarea și revizuirea textelor scrise",
+          "competente": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "3-romana-punctuatia",
+          "titlu": "Semnele de punctuație într-un text",
+          "programa": "CS 4.1: Aplicarea regulilor de punctuație; completarea semnelor de punctuație într-un text fără punctuație",
+          "competente": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "3-romana-descrierea-scrisa",
+          "titlu": "Scriem o scurtă descriere pornind de la întrebări",
+          "programa": "CS 4.3: Realizarea unei scurte descrieri a unor elemente din mediul apropiat pornind de la întrebări de sprijin („Cum este guma? La ce folosește?”)",
+          "competente": [
+            "4.3"
+          ]
+        },
+        {
+          "id": "3-romana-povestirea-scrisa",
+          "titlu": "Povestim în scris: mai întâi, apoi, în cele din urmă",
+          "programa": "CS 4.4: Povestirea pe scurt a unei întâmplări imaginate/trăite; scrierea unui paragraf cu conectori de tipul: mai întâi, apoi, în cele din urmă",
+          "competente": [
+            "4.4"
+          ]
+        },
+        {
+          "id": "3-romana-cartea-mea",
+          "titlu": "Proiect: „Cartea mea” și jurnalul clasei",
+          "programa": "CS 4.4/4.5: proiect „Cartea mea”; participarea la realizarea unui jurnal al clasei, a programului unei serbări",
+          "competente": [
+            "4.4",
+            "4.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Observăm cum funcționează limba",
+      "domeniu": "Variabilitatea limbii și a comunicării în contexte diferite",
+      "lectii": [
+        {
+          "id": "3-romana-substantivul",
+          "titlu": "Substantivul: cuvintele care numesc ființe, lucruri, fenomene",
+          "programa": "Intuirea claselor morfologice – substantiv",
+          "competente": [
+            "1.3",
+            "3.5"
+          ]
+        },
+        {
+          "id": "3-romana-numarul",
+          "titlu": "Unul sau mai mulți: numărul (singular, plural)",
+          "programa": "Intuirea numărului; CS 1.3/3.5: observarea unor mărci specifice (plural/gen)",
+          "competente": [
+            "1.3",
+            "3.5"
+          ]
+        },
+        {
+          "id": "3-romana-genul",
+          "titlu": "Un băiat, o fată: genul cuvintelor",
+          "programa": "Intuirea genului; CS 1.3/3.5: observarea unor mărci specifice (plural/gen)",
+          "competente": [
+            "1.3",
+            "3.5"
+          ]
+        },
+        {
+          "id": "3-romana-adjectivul",
+          "titlu": "Adjectivul calificativ: cum este?",
+          "programa": "Intuirea claselor morfologice – adjectiv calificativ",
+          "competente": [
+            "1.3",
+            "3.5"
+          ]
+        },
+        {
+          "id": "3-romana-pronumele-personal",
+          "titlu": "Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele",
+          "programa": "Intuirea claselor morfologice – pronume personal",
+          "competente": [
+            "1.3",
+            "3.5"
+          ]
+        },
+        {
+          "id": "3-romana-verbul",
+          "titlu": "Verbul: ce face? Cuvinte care arată acțiuni",
+          "programa": "Intuirea claselor morfologice – verb",
+          "competente": [
+            "1.3",
+            "3.5"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa (OMEN 5003/2014) dă conținuturi foarte scurte și cere explicit „conținuturile nu se tratează în sine; se va evita metalimbajul”; de aceea multe lecții sunt formulate pornind de la competențele specifice (citate în câmpul programa cu „CS”). Ortografia, punctuația și despărțirea la capăt de rând apar doar în CS 4.1, fără listă de reguli – lecțiile de ortografie/punctuație sunt generice. Gramatica se face prin „intuire”: substantiv, adjectiv calificativ, pronume personal, verb, număr și gen; tipurile de substantive (comune/proprii), timpurile verbului, persoana și părțile de propoziție NU sunt la clasa a III-a (persoana, timpul și relația subiect–predicat sunt la clasa a IV-a). Programa nu numește versul/strofa/rima; lecția de poezie e formulată pe receptare. Am grupat cererea/oferirea de informații într-o lecție. Numerotarea competențelor e cea a clasei a III-a."
+}

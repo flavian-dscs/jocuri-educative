@@ -1,0 +1,138 @@
+{
+  "clasa": 4,
+  "materie": "muzica",
+  "disciplina": "Muzică și mișcare",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa la OMEN nr. 5003/02.12.2014 (copie a variantei publicate în octombrie 2014)",
+    "fisier": "clasele-iii-programa-muzica-miscare.pdf",
+    "url": "https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Notația înălțimilor",
+      "domeniu": "Elemente de limbaj muzical – melodia (elemente de notație)",
+      "lectii": [
+        {
+          "id": "4-muzica-note-sol-sol2",
+          "titlu": "Notele de la sol (octava mică) la sol2",
+          "programa": "Melodia – elemente de notație: portativ, cheie de sol, note de la sol (octava mică) la sol2; 1.2 exersarea notației înălțimilor; jocuri de recunoaștere a înălțimilor de note deja scrise",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-muzica-alteratii",
+          "titlu": "Alterațiile: diezul, bemolul, becarul",
+          "programa": "Elemente de notație: alterații (diez, bemol, becar); 1.2 exersarea notației înălțimilor, cu utilizarea noțiunilor de alterații",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Notația duratelor și măsura",
+      "domeniu": "Elemente de limbaj muzical – ritmul",
+      "lectii": [
+        {
+          "id": "4-muzica-durate-note-pauze",
+          "titlu": "Duratele notelor și ale pauzelor",
+          "programa": "Ritmul: durate de note (notă întreagă, doime, pătrime, optime) și pauze (de pătrime și optime); 1.2 exersarea notației duratelor; jocuri de diferențiere a duratelor prin mișcări (pătrimile și optimile din „Melc, melc”: un pas mare și doi pași mici)",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "4-muzica-masura",
+          "titlu": "Măsurile de 2, 3 și 4 timpi",
+          "programa": "Ritmul: măsurile de 2, 3 și 4 timpi; Mișcare pe muzică: mișcări de tactare a măsurii; 1.1 observarea diferențierilor de măsură (binară/ternară); 3.2 diferențierea mișcărilor între dansuri binare/ternare",
+          "competente": [
+            "1.1",
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-muzica-citim-scriem-melodia",
+          "titlu": "Citim și scriem o melodie cunoscută",
+          "programa": "2.2 Utilizarea notației înălțimilor și duratelor sunetelor și pauzelor pentru însușirea unor cântece – citirea fragmentelor de melodii cunoscute (înălțimi, apoi durate, apoi ambele); exersarea scrierii unor melodii simple; 1.2 urmărirea pe portativ a notelor și pauzelor unor cântece simple",
+          "competente": [
+            "1.2",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Forma cântecului",
+      "domeniu": "Elemente de limbaj muzical – elemente de formă",
+      "lectii": [
+        {
+          "id": "4-muzica-strofa-refren-repetitie",
+          "titlu": "Strofa, refrenul, repetiția și semnul de repetiție",
+          "programa": "Legătura dintre text și melodie – strofa/refrenul; Semnul de repetiție; Elemente de formă: strofă/refren, repetiție/schimbare; 1.3 Sesizarea în cadrul cântecelor a unor elemente de formă – separarea cântecelor în strofe, recunoașterea refrenului",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Voci, instrumente și interpretare",
+      "domeniu": "Elemente de limbaj muzical – timbrul, dinamica; Cântare vocală și instrumentală",
+      "lectii": [
+        {
+          "id": "4-muzica-voci-instrumente",
+          "titlu": "Vocile oamenilor și instrumentele muzicale",
+          "programa": "Timbrul: sunete din mediul înconjurător, diferențierea tipurilor de voce umană (copil, femeie, bărbat), a anumitor instrumente muzicale; Utilizarea de jucării muzicale, instrumente muzicale simple până la nivel de ansamblu orchestral; 1.1 observarea aspectelor timbrale",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-muzica-cantam-expresiv",
+          "titlu": "Cântăm expresiv: nuanțe, tempo, gesturi",
+          "programa": "Dinamica (nuanțe); Cântare vocală în colectiv, în grupuri, individual; 2.1 interpretarea vocală a cântecelor cu diferențieri expresive datorate nuanțelor, tempo-ului, sugestiilor mimice, gesturilor coregrafice; momente sincretice – scurte scenete",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Ascultăm și dansăm",
+      "domeniu": "Genuri muzicale; Mișcare pe muzică",
+      "lectii": [
+        {
+          "id": "4-muzica-dansuri",
+          "titlu": "Dansuri populare, de societate și moderne",
+          "programa": "Genuri muzicale: folclorul copiilor, colinde, dansuri, genuri clasice/de divertisment; Mișcare pe muzică: dansuri populare, dansuri de societate și moderne; 3.2 jocuri de diferențiere a mișcărilor între dansuri lente/rapide, binare/ternare, individuale/colective (Hora lentă, Hora rapidă, Sârba, Alunelu, Brâul; vals, menuet; pop, hip-hop, samba)",
+          "competente": [
+            "3.2",
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-muzica-muzica-si-miscarea",
+          "titlu": "Muzica povestește: Carnavalul animalelor și baletul",
+          "programa": "1.1 vizionarea unor spectacole de muzică și balet, a unor desene animate cu suport muzical; exprimarea unor păreri personale; 3.1 Manifestarea unor reacții, emoții, sentimente sugerate de fragmente muzicale însoțite de dans – imitarea grației lebedelor față de mișcarea greoaie a ursului; Carnavalul animalelor de C. Saint-Saëns",
+          "competente": [
+            "1.1",
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-muzica-improvizam-melodii",
+          "titlu": "Inventăm mici melodii",
+          "programa": "3.3 Improvizarea unor melodii, asociate cu mișcări corporale – plecând de la un grup de înălțimi de sunete date sau de la un ritm dat; crearea unor fragmente melodico-ritmice simple, utilizând programe informatice",
+          "competente": [
+            "3.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Textul folosit este varianta publicată în octombrie 2014, înainte de aprobare (numărul ordinului e lăsat necompletat); programa aprobată face parte din OMEN nr. 5003/02.12.2014 – de verificat cu textul final. La clasa a IV-a se adaugă: note de la sol (octava mică) la sol2, alterații, durate și pauze, măsurile de 2, 3 și 4 timpi, semnul de repetiție, timbrul vocilor. Programa nu numește familii de instrumente sau instrumente populare anume („anumitor instrumente muzicale”). Sugestiile metodologice cer ca notația să nu devină „titlu de lecție”, ci suport pentru cânt și dans. Cu 1 oră/săptămână ținta ar fi 6–8 lecții; am păstrat 11 pentru a acoperi distinct fiecare conținut nou."
+}

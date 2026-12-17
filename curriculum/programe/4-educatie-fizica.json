@@ -1,0 +1,315 @@
+{
+  "clasa": 4,
+  "materie": "educatie-fizica",
+  "disciplina": "Educație fizică",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 2,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf",
+    "url": "https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Organizarea lecției de educație fizică",
+      "domeniu": "Elemente de organizare a activităților motrice",
+      "lectii": [
+        {
+          "id": "4-educatie-fizica-formatii-aliniere",
+          "titlu": "Formații de adunare pe unul și pe două rânduri; alinierea la intervale și distanțe",
+          "programa": "formații de adunare (în linie pe unul și pe două rânduri); alinierea în linie și în coloană, la diferite intervale și distanțe; variante de formare și strângere a coloanei de gimnastică",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-comenzi-raport-complet",
+          "titlu": "Comenzile lecției: „Depărtat-repaus!”, raportul complet, „Stânga-împrejur!”, pornirea și oprirea în doi timpi",
+          "programa": "pozițiile „drepți” și „pe loc repaus”; poziția „depărtat-repaus”; raportul complet; întoarceri la stânga și la dreapta, la stânga-împrejur; pornire și oprire din mers, în doi timpi; CS 1.1: conducerea unor secvențe de lecție",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Igienă, efort și protecție",
+      "domeniu": "Igienă și protecție individuală",
+      "lectii": [
+        {
+          "id": "4-educatie-fizica-pregatire-refacere-efort",
+          "titlu": "Pregătirea organismului pentru efort și refacerea după efort",
+          "programa": "exerciții și reguli pentru pregătirea organismului pentru efort; exerciții și reguli pentru refacerea organismului după efort; exerciții pentru educarea actului respirator și reglarea respirației în efort",
+          "competente": [
+            "2.1",
+            "2.5"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-igiena-personala-colectiva",
+          "titlu": "Igiena personală și colectivă: semne de alarmă și măsuri",
+          "programa": "regulile de igienă colectivă; semnele deteriorării igienei personale și colective; măsurile de menținere a igienei personale și colective; măsurile de igienizare a spațiilor, instalațiilor și aparatelor utilizate; CS 2.1: alcătuirea și utilizarea constantă a trusei de igienă personală, igienizarea echipamentului sportiv după fiecare activitate",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-factori-mediu-arsuri-degeraturi",
+          "titlu": "Soare, frig, apă: călirea organismului, arsuri și degerături, echipamentul pentru drumeții și tabere",
+          "programa": "factorii de mediu valorificați în călirea organismului și măsuri de evitare a influențelor nocive ale acestora; CS 2.2: echiparea corespunzătoare condițiilor variate de mediu; depistarea efectelor nocive (arsuri, degerături etc.) și adoptarea măsurilor de tratare; pregătirea echipamentului pentru excursii, drumeții, tabere",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Corpul meu: postură și dezvoltare armonioasă",
+      "domeniu": "Elemente ale dezvoltării fizice armonioase",
+      "lectii": [
+        {
+          "id": "4-educatie-fizica-postura-factori",
+          "titlu": "Ce ne strică postura? Postura corectă în bancă, la masa de lucru și în mișcare",
+          "programa": "postura corectă în pozițiile de bază și în acțiuni motrice variate; pozițiile de bază și derivate; CS 2.3: identificarea factorilor care pot genera abateri de la postura corporală corectă; adoptarea și menținerea posturii corporale în toate împrejurările (în bancă, la masa de lucru de acasă, în activități curente etc.)",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-exercitii-corective-complexe",
+          "titlu": "Exerciții corective și complexul de dezvoltare fizică pentru acasă",
+          "programa": "exerciții libere, cu obiecte și cu partener de influențare selectivă a aparatului locomotor; exerciții corective pentru atitudinile deficiente segmentare și posturale; complexe de dezvoltare fizică armonioasă (libere, cu obiecte portative, cu/fără fond muzical, cu partener); CS 2.4: selectarea și efectuarea complexelor de dezvoltare fizică, în funcție de condițiile locuinței proprii",
+          "competente": [
+            "2.3",
+            "2.4"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-jurnalul-valori-referinta",
+          "titlu": "Jurnalul de sănătate: mă compar cu valorile vârstei mele; pulsul după efort",
+          "programa": "principalii indicatori morfologici și funcționali ai organismului; valorile de referință ale indicatorilor morfologici în funcție de vârstă și gen; determinări și înregistrări în jurnalul personal a indicatorilor morfologici și funcționali și comparări cu valori de referință specifice vârstei și sexului; CS 2.4: măsurarea frecvenței cardiace și respiratorii, după efort; responsabilitatea față de propria stare de sănătate",
+          "competente": [
+            "2.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Calitățile motrice",
+      "domeniu": "Calități motrice",
+      "lectii": [
+        {
+          "id": "4-educatie-fizica-viteza",
+          "titlu": "Viteza: reacție, execuție, deplasare și viteza combinată cu alte calități",
+          "programa": "viteza de reacție la stimuli vizuali, auditivi, tactili; viteza de execuție și repetiție în acțiuni motrice complexe; viteza de deplasare pe distanțe și direcții variate, în funcție de repere și parteneri de întrecere; viteza în regimul celorlalte calități motrice",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-indemanarea",
+          "titlu": "Îndemânarea în acțiuni tot mai complexe, cu partener și adversar",
+          "programa": "coordonarea segmentelor corpului în acțiuni cu complexitate crescândă; coordonarea acțiunilor motrice în relație cu partener/adversar; coordonare în manevrarea obiectelor specifice disciplinelor sportive; ambidextrie; coordonare oculo-motorie în sarcini motrice complexe; echilibru; capacități coordinative în regimul altor calități motrice",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-forta-rezistenta-mobilitatea",
+          "titlu": "Forța, rezistența (aerobă și musculară) și mobilitatea pe muzică",
+          "programa": "forță dinamică (izotonică) segmentară și generală; forță explozivă; forța dinamică segmentară, în regimul celorlalte calități motrice; rezistența generală la eforturi aerobe și mixte; rezistența musculară locală; mobilitatea coloanei vertebrale și a articulațiilor coxo-femurale; stabilitatea articulațiilor umărului, cotului, genunchiului și gleznei; elasticitate musculară (CS 2.5: pe fond muzical)",
+          "competente": [
+            "2.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Deprinderile motrice fundamentale",
+      "domeniu": "Deprinderi motrice",
+      "lectii": [
+        {
+          "id": "4-educatie-fizica-mers-alergare-saritura",
+          "titlu": "Mers cu schimbări de direcție, deplasări în echilibru, alergare și săritură în adâncime",
+          "programa": "mers: variante combinate cu alte acțiuni motrice; mers cu schimbarea direcției; deplasări în echilibru pe suprafețe înguste și înălțate progresiv, cu purtare de obiecte, cu întoarcere 90°, 180°, 360°, cu pășire peste obiecte; alergare laterală cu pas încrucișat, cu schimbări de direcție, în tempo uniform moderat, variabil, accelerată, în relație cu un partener/adversar; săritură în adâncime de pe suprafețe înălțate; cu desprindere de pe unul și de pe ambele picioare; la coardă",
+          "competente": [
+            "2.6"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-escaladare-catarare-tarare",
+          "titlu": "Escaladarea, cățărarea pe scara fixă și târârea",
+          "programa": "escaladări prin apucare, sprijin și pășire pe obstacol / rulare pe partea anterioară a corpului; cățărare–coborâre pe banca de gimnastică înclinată; cățărare pe scara fixă din două în două trepte, deplasare laterală pe scara alăturată și coborâre din două în două trepte; târâre: tracțiunea alternativă cu brațele din culcat facial/dorsal pe bancă, împingeri simultane și alternative, târârea joasă pe o latură, pe sub obstacole",
+          "competente": [
+            "2.6"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-aruncare-prindere-lovire",
+          "titlu": "Aruncări la țintă și la partener, prinderea și lovirea cu racheta, paleta sau crosa",
+          "programa": "manipulare de tip propulsie: aruncări azvârlite, la țintă, la distanță, la partener; aruncare, ricoșare, lovire cu mâna și cu piciorul; lovire cu obiecte: rachetă, paletă, crosă etc.; de tip absorbție: prindere cu o mână și cu două mâini a obiectelor din domeniul disciplinelor sportive studiate; transport de obiecte în perechi sau în grup",
+          "competente": [
+            "2.6"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-parcursuri-stafete",
+          "titlu": "Parcursuri aplicative și ștafete pe echipe",
+          "programa": "deprinderi de stabilitate: îndoire, întindere, răsucire, întoarcere, balansare (cu obiecte, partener); posturi ortostatice, rostogoliri, starturi; parcursuri aplicative și ștafete conținând deprinderi de locomoție, de manipulare și de stabilitate formate (sub formă de întrecere pe echipe)",
+          "competente": [
+            "2.6",
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Atletism",
+      "domeniu": "Deprinderi motrice",
+      "lectii": [
+        {
+          "id": "4-educatie-fizica-alergarea-de-viteza",
+          "titlu": "Alergarea de viteză: startul din picioare, pasul de accelerare, pasul lansat",
+          "programa": "școala alergării; alergarea de viteză cu start din picioare: pasul alergător de accelerare, pasul alergător lansat de viteză, startul din picioare",
+          "competente": [
+            "2.6"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-alergarea-de-rezistenta",
+          "titlu": "Alergarea de rezistență: pasul alergător de semifond",
+          "programa": "alergarea de rezistență: pasul alergător de semifond, startul din picioare",
+          "competente": [
+            "2.6",
+            "2.5"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-sariturile",
+          "titlu": "Săritura în lungime cu elan (fazele săriturii) și săritura în înălțime cu pășire",
+          "programa": "școala săriturii; săritura în lungime cu elan, procedeul ghemuit – fazele săriturii; săritura în înălțime cu pășire",
+          "competente": [
+            "2.6"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-aruncarea-oinei",
+          "titlu": "Aruncarea mingii de oină: fazele aruncării",
+          "programa": "școala aruncării; aruncarea mingii de oină de pe loc, la distanță – fazele aruncării",
+          "competente": [
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Gimnastică",
+      "domeniu": "Deprinderi motrice",
+      "lectii": [
+        {
+          "id": "4-educatie-fizica-gimnastica-acrobatica",
+          "titlu": "Gimnastică acrobatică: cumpăna, sfoara, podul de jos și podul de sus, stând pe omoplați",
+          "programa": "specifice gimnasticii – acrobatice: cumpănă pe un picior; sfoara; podul de jos, podul de sus; stând pe omoplați",
+          "competente": [
+            "2.6",
+            "2.7"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-rostogoliri-legari",
+          "titlu": "Rostogoliri înainte și înapoi și legarea elementelor acrobatice",
+          "programa": "rulări; rostogolire înainte din ghemuit în ghemuit, din depărtat în ghemuit, din ghemuit în depărtat; rostogolire înapoi din ghemuit în depărtat, din depărtat în ghemuit; legări de elemente acrobatice; tehnicile de acordare reciprocă a ajutorului/sprijinului în execuțiile actelor motrice cu un grad crescut de dificultate",
+          "competente": [
+            "2.6",
+            "2.7",
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-gimnastica-ritmica-dans-aerobic",
+          "titlu": "Gimnastică ritmică, pași de dans și aerobic în ansamblu",
+          "programa": "ritmice: variații de pași specifici, balansări de brațe, elemente de echilibru-passé, întoarcerea cu pași succesivi, săritură dreaptă, pași de dans clasic și modern, legări de elemente pe fond muzical; aerobice: pași aerobici de bază și de legătură, structuri în 8 timpi, ansambluri; exerciții de expresivitate corporală, efectuate pe fond muzical, sub formă de ansamblu",
+          "competente": [
+            "2.4",
+            "2.7"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Jocuri sportive, reguli și competiții",
+      "domeniu": "Deprinderi motrice",
+      "lectii": [
+        {
+          "id": "4-educatie-fizica-jocuri-sportive-minge",
+          "titlu": "Minibaschet, minifotbal, minihandbal: regulile și abaterile de la regulament",
+          "programa": "jocuri dinamice și pregătitoare specifice fiecărui joc sportiv: minibaschet, minifotbal, minihandbal; regulile de bază ale sporturilor predate; CS 1.2: aplicarea în întreceri a regulilor însușite, descrierea consecințelor abaterilor de la prevederile regulamentelor",
+          "competente": [
+            "1.2",
+            "2.6"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-sporturi-racheta-sezon",
+          "titlu": "Badminton, tenis, tenis de masă și sporturile de sezon",
+          "programa": "badminton, tenis de masă, tenis; specifice disciplinelor sportive alternative (de sezon): schi, patinaj role/gheață, sanie, înot, șah, rugby; regulile de bază ale sporturilor predate",
+          "competente": [
+            "1.2",
+            "2.6"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-arbitrajul",
+          "titlu": "Arbitrul, scorerul, cronometrorul, tușierul: semnalele arbitrajului",
+          "programa": "semnalizări vizuale și auditive realizate de arbitru; CS 1.2: îndeplinirea rolului de arbitru (scorer, cronometror, tușier, starter etc.); utilizarea sistemului de semnale vizuale și auditive specifice arbitrajului din disciplinele sportive însușite",
+          "competente": [
+            "1.2",
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-competitii-cluburi",
+          "titlu": "Competiții sportive școlare și cluburile sportive din apropiere",
+          "programa": "informații sportive; calendarul competițiilor sportive școlare (locale, naționale, după caz); calendarul serbărilor cultural-artistice; unități sportive specializate din proximitatea școlii și oferta de discipline sportive a acestora; CS 1.1: comentarea unor evenimente sportive; CS 2.6: urmărirea competițiilor sportive locale, naționale și internaționale",
+          "competente": [
+            "1.1",
+            "2.6",
+            "2.7"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Fair-play și spirit de echipă",
+      "domeniu": "Componente ale personalității",
+      "lectii": [
+        {
+          "id": "4-educatie-fizica-fair-play",
+          "titlu": "Fair-play: respect pentru coechipieri, adversari și arbitri",
+          "programa": "forme de manifestare a fair-play-ului în activitățile motrice competiționale și necompetiționale; atitudini și comportamente acceptate în activități sportive competiționale; forme de încurajare a coechipierilor și felicitare a adversarilor; CS 3.1: acționarea în spiritul respectării diferențelor de gen",
+          "competente": [
+            "3.1",
+            "3.3"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-roluri-conducere-subordonare",
+          "titlu": "Pe rând conducător și coechipier: rolurile în competiție",
+          "programa": "atribuțiile rolurilor de conducere și de subordonare îndeplinite de elevi în practicarea disciplinelor sportive; CS 3.2: îndeplinirea prin rotație a unor roluri de conducere și de subordonare; respectarea deciziilor în rolurile de subordonare; deprinderi de relaționare și lucru în grup între componenții unei echipe",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-educatie-fizica-comunicare-conflicte",
+          "titlu": "Comunicare civilizată, emoții și medierea conflictelor în joc",
+          "programa": "norme și deprinderi de comunicare între elevi, parteneri, adversari, arbitri, spectatori; stările și reacțiile emoționale survenite în întreceri sportive; modalități de mediere a conflictelor apărute în timpul activităților sportive; criterii obiective în aprecierea valorii partenerilor și adversarilor; CS 3.3: acceptarea deciziilor arbitrilor",
+          "competente": [
+            "3.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Educația fizică e predominant practică: lecțiile animate acoperă partea de cunoaștere (reguli, comenzi, fazele unei tehnici, siguranță, igienă, cunoașterea corpului). Numărul (29) depășește ținta orientativă de 12–16 fiindcă programa are 6 domenii; la cl. a IV-a atletismul are faze tehnice distincte (start, pas de accelerare, fazele săriturii și ale aruncării) potrivite pentru animație, de aceea l-am împărțit în 4 lecții. „SRugby” din textul extras = rugby. Tehnicile de ajutor/sprijin cu grad crescut de dificultate (domeniul 5 la cl. IV) au fost integrate în lecția de rostogoliri. Competențele sunt atribuite după corespondența activitate–conținut (programa nu le leagă explicit)."
+}

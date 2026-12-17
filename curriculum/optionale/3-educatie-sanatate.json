@@ -1,0 +1,242 @@
+{
+  "clasa": 3,
+  "clase": [
+    3,
+    4
+  ],
+  "materie": "educatie-sanatate",
+  "disciplina": "Educație pentru sănătate",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele a III-a–a IV-a”",
+    "fisier": "Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Noțiuni elementare de anatomie și fiziologie",
+      "domeniu": "1. Noțiuni elementare de anatomie și fiziologie",
+      "lectii": [
+        {
+          "id": "3-educatie-sanatate-organele-in-corp",
+          "titlu": "Organele lucrează împreună: organismul, un tot unitar",
+          "programa": "1.1. Rolul organelor în corp; 1.2. Organismul – un tot unitar",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Igienă personală",
+      "domeniu": "2. Igienă personală",
+      "lectii": [
+        {
+          "id": "3-educatie-sanatate-vaccinarile",
+          "titlu": "Vaccinările și de ce sunt importante",
+          "programa": "2.1. Vaccinările și importanța lor",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-igiena-boli-transmisibile",
+          "titlu": "Igiena personală ne apără de bolile care se iau",
+          "programa": "2.2. Reguli de igienă intimă; 2.3. Rolul igienei personale în prevenirea bolilor transmisibile",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-paraziti-boli-animale",
+          "titlu": "Paraziții și bolile transmise de animale",
+          "programa": "2.4. Parazitozele frecvente la copii. Bolile transmise de animale",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-la-stomatolog",
+          "titlu": "La stomatolog: controlul periodic al dinților",
+          "programa": "2.5. Controlul stomatologic periodic",
+          "competente": [
+            "2.3",
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Activitate și odihnă",
+      "domeniu": "3. Activitate și odihnă",
+      "lectii": [
+        {
+          "id": "3-educatie-sanatate-sport-si-refacere",
+          "titlu": "Sportul ne ajută să creștem armonios; refacerea după efort",
+          "programa": "3.1. Rolul educației fizice și sportive în dezvoltarea armonioasă a organismului; 3.2. Refacerea după efort",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-oboseala",
+          "titlu": "Efort fizic, efort intelectual și cum alungăm oboseala",
+          "programa": "3.3. Efort fizic / efort intelectual; 3.4. Modalități de diminuare a oboselii",
+          "competente": [
+            "1.2",
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sănătatea mediului",
+      "domeniu": "4. Sănătatea mediului",
+      "lectii": [
+        {
+          "id": "3-educatie-sanatate-poluarea-aerului",
+          "titlu": "Poluarea aerului: ce este, cine o produce și cum ne afectează",
+          "programa": "4.1. Poluarea aerului – ce este și cine o produce? Cum influențează poluarea sănătatea?",
+          "competente": [
+            "1.3",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-planeta-deseuri",
+          "titlu": "Pentru o planetă sănătoasă: deșeurile pot deveni obiecte noi",
+          "programa": "4.2. Pentru o planetă sănătoasă; 4.3. Obiectele noi devin deșeuri. Dar deșeurile pot deveni obiecte noi?",
+          "competente": [
+            "1.3",
+            "2.7"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sănătate mintală",
+      "domeniu": "5. Sănătate mintală",
+      "lectii": [
+        {
+          "id": "3-educatie-sanatate-pot-si-vreau",
+          "titlu": "Pot și vreau! Calitățile mele, recompense și satisfacție",
+          "programa": "5.1. Recompense și satisfacție; 5.3. Calități ale copiilor (Activități de tip „Pot și vreau!”)",
+          "competente": [
+            "2.6"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-porecle",
+          "titlu": "Poreclele și etichetele dor",
+          "programa": "5.2. Porecle și etichetări",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-teama",
+          "titlu": "Când mi-e teamă: de învățător, de părinți, de note",
+          "programa": "5.4. Reacții la teamă: față de învățător, părinți, note",
+          "competente": [
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sănătatea alimentației",
+      "domeniu": "6. Sănătatea alimentației",
+      "lectii": [
+        {
+          "id": "3-educatie-sanatate-alimente-vegetale-animale",
+          "titlu": "Alimente de origine vegetală și animală",
+          "programa": "6.1. Influența alimentelor de origine vegetală și animală",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-alimentatie-unilaterala-dulciuri",
+          "titlu": "Nu doar un fel de mâncare: alimentația unilaterală și excesul de dulciuri",
+          "programa": "6.2. Efectele alimentației unilaterale; 6.3. Consecințele excesului de dulciuri",
+          "competente": [
+            "1.2",
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sănătatea reproducerii și a familiei",
+      "domeniu": "7. Sănătatea reproducerii și a familiei",
+      "lectii": [
+        {
+          "id": "3-educatie-sanatate-fete-si-baieti",
+          "titlu": "Fete și băieți: cum ne vedem unii pe alții",
+          "programa": "7.1. Percepții reciproce ale băieților și fetelor",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-pubertatea",
+          "titlu": "Corpul se schimbă: pubertatea. Cum am apărut eu pe lume? (clasa a IV-a)",
+          "programa": "7.2. Modificări corporale la pubertate; 7.3. Cum am apărut eu pe lume? (nota de prezentare: tema „Diferențe fizice dintre perioada copilăriei și pubertate” se poate realiza la clasa a IV-a)",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Consumul și abuzul de substanțe toxice",
+      "domeniu": "8. Consumul și abuzul de substanțe toxice",
+      "lectii": [
+        {
+          "id": "3-educatie-sanatate-medicamente",
+          "titlu": "Medicamentele: folosire și abuz",
+          "programa": "8.1. Uzul și abuzul de substanțe: medicamente etc.",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-spun-nu",
+          "titlu": "Cum spun NU când sunt îndemnat să consum",
+          "programa": "8.2. Cum să spunem NU! îndemnului de a consuma",
+          "competente": [
+            "2.5",
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Accidente, violență, abuz, valori umanitare",
+      "domeniu": "9. Accidente, violență, abuz, valori umanitare",
+      "lectii": [
+        {
+          "id": "3-educatie-sanatate-joc-si-agresivitate",
+          "titlu": "Jocul: între dinamism și agresivitate; cum răspund agresivității",
+          "programa": "9.1. Jocul – între dinamism și agresivitate; 9.2. Răspunsul la agresivitatea celorlalți",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-educatie-sanatate-abuzul-adultilor",
+          "titlu": "Abuzul adulților asupra copiilor: îl recunosc și cer ajutor",
+          "programa": "9.3. Abuzul adulților asupra copiilor",
+          "competente": [
+            "2.4"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programă veche (2004), construită pe obiective cadru și obiective de referință (nu pe competențe); în „competente” sunt codurile obiectivelor de referință ale modulului III–IV (OR 1.1–1.3, 2.1–2.7), atribuite orientativ. În PDF, primul obiectiv cadru al modulului apare numerotat greșit „3.”; e același ca la I–II („Utilizarea limbajului specific educației pentru sănătate”). Modulul e comun claselor a III-a și a IV-a (fără conținut separat pe clase), deci un singur fișier (clasa = 3, „clase”: [3, 4]); poate fi parcurs într-un an sau în doi; am făcut lecții pentru toate temele (20), deci lista acoperă și varianta pe doi ani. Recomandări din programă: la clasa a III-a prioritare Igienă personală, Sănătatea alimentației, Sănătate mintală; la clasa a IV-a Activitate și odihnă, Sănătatea mediului; tema „Diferențe fizice dintre perioada copilăriei și pubertate” se poate aborda la clasa a IV-a, în grupuri mixte (lecția „pubertatea” e marcată pentru clasa a IV-a). Temele sensibile (igienă intimă, pubertate, „Cum am apărut eu pe lume?”, abuzul adulților) sunt în programă; lecțiile animate trebuie făcute cu grijă, adecvat vârstei. Programa nu precizează numărul de ore; am pus 1 oră/săpt."
+}

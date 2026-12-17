@@ -1,0 +1,439 @@
+{
+  "clasa": 0,
+  "materie": "matematica",
+  "disciplina": "Matematică și explorarea mediului",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 4,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "25_Matematica_explorarea_mediului_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Numerele naturale de la 0 la 31",
+      "domeniu": "Numere",
+      "lectii": [
+        {
+          "id": "0-matematica-numaram-0-10",
+          "titlu": "Numărăm obiecte până la 10: câte sunt?",
+          "programa": "Numerele naturale 0-31: recunoaștere, formare, citire, scriere (cu cifre) – de la 0 la 10; „numărarea elementelor unei mulțimi … numărul de elemente … este dat de ultimul număr din succesiunea 1, 2, … x”",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-matematica-cifrele-0-9",
+          "titlu": "Cifrele de la 0 la 9: recunoaștere și scriere",
+          "programa": "Numerele naturale 0-31 – de la 0 la 10: recunoaștere, scriere (cu cifre); „recunoașterea cifrelor de la 0 la 9, ca simboluri convenționale ale numerelor mai mici decât 10”",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-matematica-mai-multe-mai-putine",
+          "titlu": "Mai multe, mai puține, tot atâtea",
+          "programa": "1.2. Compararea numerelor în concentrul 0-31 – „compararea grupurilor de obiecte … prin figurarea lor unele sub altele”; „construiește o mulțime cu tot atâtea/ cu mai multe/ cu mai puține”",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "0-matematica-comparare-ordonare-0-10",
+          "titlu": "Comparăm și ordonăm numerele de la 0 la 10; vecinii unui număr",
+          "programa": "Numerele naturale 0-31: comparare, ordonare – de la 0 la 10; 1.3. Ordonarea numerelor … folosind poziționarea pe axa numerelor; „identificarea «vecinilor» unui număr”",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-matematica-numere-10-20",
+          "titlu": "Numerele de la 10 la 20: o zece și unități",
+          "programa": "Numerele naturale 0-31: recunoaștere, formare, citire, scriere (cu cifre), comparare, ordonare – de la 10 la 20",
+          "competente": [
+            "1.1",
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-matematica-numere-20-31",
+          "titlu": "Numerele de la 20 la 31",
+          "programa": "Numerele naturale 0-31: recunoaștere, formare, citire, scriere (cu cifre), comparare, ordonare – de la 20 la 31",
+          "competente": [
+            "1.1",
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-matematica-axa-numerelor-0-31",
+          "titlu": "Axa numerelor până la 31: ordonare crescătoare și descrescătoare",
+          "programa": "1.3. Ordonarea numerelor în concentrul 0-31, folosind poziționarea pe axa numerelor – „ordonarea unor numere date, crescător sau descrescător; completarea unor serii numerice; identificarea numerelor lipsă de pe axa numerelor”",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Adunarea și scăderea",
+      "domeniu": "Numere",
+      "lectii": [
+        {
+          "id": "0-matematica-adunarea-0-10",
+          "titlu": "Adunarea până la 10, prin numărare: semnul +",
+          "programa": "Adunarea și scăderea în concentrul 0 – 10, prin numărare; 1.6 (sumă, total, =, +)",
+          "competente": [
+            "1.4",
+            "1.6"
+          ]
+        },
+        {
+          "id": "0-matematica-scaderea-0-10",
+          "titlu": "Scăderea până la 10, prin numărare: semnul −",
+          "programa": "Adunarea și scăderea în concentrul 0 – 10, prin numărare; 1.6 (diferență, =, −)",
+          "competente": [
+            "1.4",
+            "1.6"
+          ]
+        },
+        {
+          "id": "0-matematica-descompunere-0-10",
+          "titlu": "Compunem și descompunem numerele până la 10",
+          "programa": "1.4 – „compunerea și descompunerea unor mulțimi de obiecte având drept cardinal un număr de elemente mai mic decât 10; mai mic decât 31”",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "0-matematica-adunare-scadere-0-31-fara",
+          "titlu": "Adunăm și scădem 1–5 unități până la 31, fără trecere peste 10",
+          "programa": "Adunarea și scăderea în concentrul 0 – 31 fără și cu trecere peste ordin, prin numărare/cu suport intuitiv; 1.4 … prin adăugarea/extragerea a 1-5 elemente dintr-o mulțime dată",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "0-matematica-adunare-scadere-0-31-cu",
+          "titlu": "Adunăm și scădem trecând peste 10 și peste 20, cu obiecte",
+          "programa": "Adunarea și scăderea în concentrul 0 – 31 fără și cu trecere peste ordin, prin numărare/cu suport intuitiv",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "0-matematica-adunari-repetate",
+          "titlu": "Grupuri egale: adunări repetate și numărare cu pas",
+          "programa": "1.5. Efectuarea de adunări repetate/ scăderi repetate prin numărare și reprezentări obiectuale în concentrul 0-31; „numărare cu pas dat (ex. din 2 în 2, din 3 în 3)”",
+          "competente": [
+            "1.5",
+            "1.4"
+          ]
+        },
+        {
+          "id": "0-matematica-probleme-1-5",
+          "titlu": "Probleme simple de adunare și scădere, cu obiecte",
+          "programa": "Probleme simple de adunare sau scădere cu 1-5 unități în concentrul 0-31, cu suport intuitiv",
+          "competente": [
+            "5.2",
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Orientare spațială și figuri geometrice",
+      "domeniu": "Figuri și corpuri geometrice",
+      "lectii": [
+        {
+          "id": "0-matematica-pozitii-in-pe-sub",
+          "titlu": "Unde este? În, pe, deasupra, dedesubt, lângă, în față, în spate",
+          "programa": "Orientare spațială și localizări în spațiu. Repere/direcții în spațiu: în, pe, deasupra, dedesubt, lângă, în fața, în spatele",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-matematica-sus-jos-stanga-dreapta",
+          "titlu": "Sus, jos, stânga, dreapta; orizontal, vertical, oblic",
+          "programa": "Repere/direcții în spațiu: sus, jos, stânga, dreapta, orizontal, vertical, oblic",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-matematica-figuri-plane",
+          "titlu": "Pătratul, dreptunghiul, triunghiul și cercul: denumire și conturare",
+          "programa": "Figuri plane/2D. Pătrat, dreptunghi, triunghi, cerc: denumire; conturare",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-matematica-corpuri",
+          "titlu": "Cubul, cuboidul și sfera",
+          "programa": "Corpuri/3D. Cub, cuboid, sferă: denumire",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Măsurări: lungime, timp, bani",
+      "domeniu": "Măsurări",
+      "lectii": [
+        {
+          "id": "0-matematica-lungime-nonstandard",
+          "titlu": "Mai lung, mai scurt: măsurăm cu palma și cu creionul",
+          "programa": "Lungime. Unități nonstandard; 6.1. Utilizarea unor măsuri neconvenționale pentru determinarea și compararea lungimilor",
+          "competente": [
+            "6.1"
+          ]
+        },
+        {
+          "id": "0-matematica-ziua-ieri-azi-maine",
+          "titlu": "Ziua: dimineața, prânzul, seara; ieri, azi, mâine",
+          "programa": "Timp. Ziua … denumire, ordonare; „așezarea unor imagini în ordinea derulării evenimentelor dintr-o zi”; „plasarea unui eveniment în timp, utilizând repere cronologice (ieri, azi, mâine)”",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "0-matematica-zilele-saptamanii",
+          "titlu": "Zilele săptămânii",
+          "programa": "Timp. Ziua, săptămâna, luna: denumire, ordonare; „marcarea unei săptămâni pe calendar”; „realizarea unui orar săptămânal”",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "0-matematica-lunile-anului",
+          "titlu": "Lunile anului",
+          "programa": "Timp. Ziua, săptămâna, luna: denumire, ordonare",
+          "competente": [
+            "6.2"
+          ]
+        },
+        {
+          "id": "0-matematica-anotimpurile",
+          "titlu": "Cele patru anotimpuri: denumire și ordine",
+          "programa": "Timp. Anotimpurile: denumire, ordonare; „ordonarea cronologică a anotimpurilor”; „diferențierea anotimpurilor, două câte două”",
+          "competente": [
+            "6.2",
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-matematica-bancnotele-1-5-10-lei",
+          "titlu": "Banii noștri: bancnotele de 1 leu, 5 lei și 10 lei",
+          "programa": "Bani. Leul (bancnotele de 1 leu, 5 lei, 10 lei)",
+          "competente": [
+            "6.3"
+          ]
+        },
+        {
+          "id": "0-matematica-la-magazin-0-31",
+          "titlu": "La magazin: schimburi echivalente până la 31 de lei",
+          "programa": "Bani. Schimburi echivalente valoric în concentrul 0-31; „jocuri de utilizare a banilor (ex.: «La magazin»…)”",
+          "competente": [
+            "6.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Date, regularități și logică",
+      "domeniu": "Date",
+      "lectii": [
+        {
+          "id": "0-matematica-sortare-un-criteriu",
+          "titlu": "Grupăm obiectele după formă, culoare, mărime",
+          "programa": "Date. Colectarea și gruparea datelor; 5.1. Sortarea/clasificarea unor obiecte/materiale etc., pe baza unui criteriu dat",
+          "competente": [
+            "5.1"
+          ]
+        },
+        {
+          "id": "0-matematica-calendarul-vremii",
+          "titlu": "Calendarul vremii: adunăm date despre vreme",
+          "programa": "Date. Colectarea și gruparea datelor; „completarea unui calendar pe o săptămână/lună cu starea vremii, prin lipirea/desenarea unor simboluri”",
+          "competente": [
+            "5.1",
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-matematica-modele-repetitive",
+          "titlu": "Ce urmează? Modele care se repetă și intrusul",
+          "programa": "3.1. Descrierea unor fenomene/procese/structuri repetitive simple … – „continuarea unor modele repetitive reprezentate prin obiecte, desene sau numere; descoperirea «intrusului»”",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-matematica-si-nu",
+          "titlu": "Jocuri cu „și” și „nu”",
+          "programa": "4.1. Formularea unor observații … folosind … operatorii logici „și”, „nu” – „Copiii care au ochi verzi și păr blond să ridice mâna”",
+          "competente": [
+            "4.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Corpul omenesc",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "0-matematica-partile-corpului",
+          "titlu": "Părțile corpului omenesc și rolul lor",
+          "programa": "Corpul omenesc. Părți componente și rolul lor",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-matematica-simturile",
+          "titlu": "Cele cinci simțuri",
+          "programa": "Corpul omenesc. Simțurile; „identificarea simțurilor și utilizarea acestora în explorarea mediului înconjurător”",
+          "competente": [
+            "3.1",
+            "4.1"
+          ]
+        },
+        {
+          "id": "0-matematica-igiena-corpului",
+          "titlu": "Igiena corpului: mâini curate, dinți curați",
+          "programa": "Corpul omenesc. Igiena corpului",
+          "competente": [
+            "3.2",
+            "4.2"
+          ]
+        },
+        {
+          "id": "0-matematica-hrana-sanatoasa",
+          "titlu": "Hrana ne dă energie: alimentația sănătoasă",
+          "programa": "Hrana ca sursă de energie: importanța hranei pentru creștere și dezvoltare; igiena alimentației",
+          "competente": [
+            "4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Plante și animale",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "0-matematica-partile-plantei",
+          "titlu": "Părțile unei plante",
+          "programa": "Plante și animale. Părți componente",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-matematica-partile-animalelor",
+          "titlu": "Părțile corpului la animale",
+          "programa": "Plante și animale. Părți componente",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-matematica-conditii-de-viata",
+          "titlu": "Ce le trebuie plantelor și animalelor ca să crească: hrană, apă, aer, lumină, căldură",
+          "programa": "Hrana ca sursă de energie: importanța hranei pentru creștere și dezvoltare; Condiții de viață (apă, aer, lumină, căldură)",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Pământul și Universul",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "0-matematica-apa-in-natura",
+          "titlu": "Apa în natură: ploaie, râuri, lacuri, mare",
+          "programa": "Pământul. Prezența apei în natură sub diverse forme (precipitații, râuri, lacuri, mare etc.)",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-matematica-fenomene-natura",
+          "titlu": "Fenomenele naturii: ploaia, ninsoarea, vântul, fulgerul, tunetul",
+          "programa": "Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "0-matematica-pamantul-soarele-luna",
+          "titlu": "Pământul, Soarele și Luna",
+          "programa": "Universul. Pământul, Soarele și Luna: recunoaștere în modele simple",
+          "competente": [
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Forțe, energie și sunete",
+      "domeniu": "Explorarea mediului",
+      "lectii": [
+        {
+          "id": "0-matematica-impingem-tragem",
+          "titlu": "Împingem și tragem: ce fac forțele",
+          "programa": "Forțe și mișcare. Efecte observabile ale forțelor: împingere, tragere",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "0-matematica-deformare-rupere",
+          "titlu": "Se mișcă, se îndoaie, se rupe: forma corpurilor se schimbă",
+          "programa": "Mișcarea corpurilor și schimbarea formei: deformare, rupere",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "0-matematica-electricitatea",
+          "titlu": "Aparate care merg cu electricitate și reguli de siguranță",
+          "programa": "Forme și transfer de energie. Electricitate: aparate care utilizează electricitatea și reguli de siguranță în mânuirea aparatelor electrice",
+          "competente": [
+            "3.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "0-matematica-sunetele",
+          "titlu": "Cum se produc sunetele",
+          "programa": "Unde și vibrații: producerea sunetelor; „utilizarea jucăriilor muzicale pentru producerea sunetelor (identificarea relației vibrație – sunet)”",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-matematica-mediu-curat",
+          "titlu": "Un mediu curat: grija pentru clasă și casă",
+          "programa": "3.2. Manifestarea grijii pentru comportarea corectă în relație cu mediul familiar – „participarea la acțiuni care implică un mediu curat și prietenos în cadrul clasei”",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Clasa pregătitoare: concentrul 0-31. Simbolurile <, > apar abia la clasa I (1.6 CP enumeră doar =, +, −), deci comparările la CP sunt verbale (mai mare/mai mic). Timpul la CP: doar ziua, săptămâna, luna și anotimpurile (denumire, ordonare) – ceasul NU este în programa CP. Bani: doar bancnotele de 1, 5, 10 lei. Activitatea „aflarea unui termen necunoscut, folosind metoda balanței” apare și la CP (1.6), dar nu în tabelul de conținuturi; n-am făcut lecție separată. Competențele 3.1, 3.2, 4.1, 4.2, 5.1 nu au conținuturi proprii în tabel; lecțiile de regularități/logică sunt construite din activitățile lor. Numărul de lecții depășește ținta orientativă pentru 4 ore deoarece disciplina integrează matematica și științele."
+}

@@ -1,7 +1,7 @@
 // Logică, clasa a II-a: Șiruri cu o regulă (ce urmează?). Profesor: Kooli.
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'logica-siruri', titlu: 'Ce urmează? Șiruri cu o regulă', icon: '🧩', clasa: 2, materie: 'logica', mascota: 'kooli', catalog: null, joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'logica-siruri', titlu: 'Ce urmează? Șiruri cu o regulă', icon: '🧩', clasa: 2, materie: 'logica', mascota: 'kooli', catalog: null, joc: '/games/quiz-arena/', programa: ['2-matematica-siruri-reguli'] };
 export const CAPITOLE = ['Pornim', 'Modele', 'Numere', 'Regula'];
 
 const sir = (simboluri, y = 150, m = simboluri.length > 5 ? 62 : 76) => rand(simboluri.map((e, i) => [`s${i}`, e, '']), y, { m });

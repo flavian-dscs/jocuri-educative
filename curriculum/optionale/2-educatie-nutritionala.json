@@ -1,0 +1,175 @@
+{
+  "clasa": 2,
+  "materie": "educatie-nutritionala",
+  "disciplina": "Educație nutrițională",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 6 la OMEC nr. 3595/20.03.2025",
+    "fisier": "67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf",
+    "url": "https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Grupele de alimente",
+      "domeniu": "Grupe de alimente",
+      "lectii": [
+        {
+          "id": "2-educatie-nutritionala-fructe-de-mare-si-oua",
+          "titlu": "Fructele de mare, ouăle și produsele cu ouă",
+          "programa": "Carne, pește și preparate: fructe de mare (creveți, midii, calamari); Ouă: de găină, de prepeliță, rață, gâscă; produse care conțin ouă (paste, prăjituri, maioneză)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-educatie-nutritionala-lactate-maturate-cereale",
+          "titlu": "Brânzeturile maturate și cerealele",
+          "programa": "Produse lactate maturate: brânză, telemea, cașcaval, parmezan; Pâinea și alte derivate cerealiere: paste din grâu dur, orez, fulgi de ovăz, quinoa; biscuiți, cereale pentru micul dejun",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-educatie-nutritionala-leguminoase-soia-verdeturi",
+          "titlu": "Leguminoasele, soia și verdețurile; apa și băuturile",
+          "programa": "Leguminoase, zarzavaturi: fasole, linte, năut, mazăre, soia și derivate din soia (tofu, lapte de soia); pătrunjel, leuștean, mărar; beneficiile consumului de alimente locale și de sezon; Apa și băuturile nealcoolice (apă, ceaiuri, sucuri naturale, carbogazoase, energizante)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-educatie-nutritionala-piramida-mesele",
+          "titlu": "Piramida alimentelor și mesele zilei",
+          "programa": "Piramida alimentelor: ponderea alimentelor din fiecare grupă în meniul zilnic; alcătuirea conținutului meselor principale ale zilei în funcție de piramida alimentelor; explicarea relației dintre alimente și starea de sănătate",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Igiena alimentară de bază",
+      "domeniu": "Igiena alimentară de bază",
+      "lectii": [
+        {
+          "id": "2-educatie-nutritionala-eticheta-si-prospetimea",
+          "titlu": "Citim eticheta și verificăm prospețimea",
+          "programa": "Citirea termenului de valabilitate; identificarea produselor proaspete (culoare, miros, textură); importanța evitării produselor cu aditivi și conservanți; păstrarea alimentelor în funcție de tipul lor (frigider, ambalaje sigilate); aliment natural și aliment procesat; citirea etichetelor",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Bucătăria curată",
+      "domeniu": "Igiena alimentară de bază; Locul și obiectele necesare pregătirii și servirii mesei; Procedee de preparare a hranei",
+      "lectii": [
+        {
+          "id": "2-educatie-nutritionala-micul-bucatar",
+          "titlu": "Micul bucătar: echipament, curățenie și sortarea deșeurilor",
+          "programa": "Igiena personală în timpul pregătirii alimentelor: prinderea părului, purtarea echipamentului de protecție (șorț, bonetă); curățarea bucătăriei înainte și după prepararea hranei, dezinfectarea periodică; sortarea deșeurilor rezultate în urma preparării hranei (sticla, hârtia, plasticul, fracție umedă)",
+          "competente": [
+            "1.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Procedee de preparare a hranei",
+      "domeniu": "Procedee de preparare a hranei",
+      "lectii": [
+        {
+          "id": "2-educatie-nutritionala-salate-si-platouri",
+          "titlu": "Salate de fructe și de legume: ornare și așezare pe platou",
+          "programa": "Preparate reci: salata de fructe, salata de legume, ornarea preparatelor, așezarea pe platou",
+          "competente": [
+            "1.5",
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-educatie-nutritionala-clatite-si-deserturi",
+          "titlu": "Clătite, brioșe și deserturi ușoare cu brânză sau iaurt",
+          "programa": "Preparate pe bază de ouă: clătite, brioșe, sufleuri; produse din lapte: deserturi ușoare cu brânză sau iaurt (plăcintă, budincă)",
+          "competente": [
+            "1.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Comportamente alimentare sănătoase",
+      "domeniu": "Comportamente alimentare sănătoase",
+      "lectii": [
+        {
+          "id": "2-educatie-nutritionala-jurnalul-alimentar",
+          "titlu": "Jurnalul alimentar și regulile mele de masă",
+          "programa": "Jurnalul alimentar; respectarea regulilor privind comportamentele alimentare (orele de masă, hidratarea, reguli alimentare personale)",
+          "competente": [
+            "1.4"
+          ]
+        },
+        {
+          "id": "2-educatie-nutritionala-alergii-si-intolerante",
+          "titlu": "Alergii și intoleranțe: semnale de alarmă",
+          "programa": "Simptomele alergiilor: erupții cutanate, mâncărimi, dificultăți de respirație, umflarea feței sau a gâtului; simptome gastrointestinale: greață, vărsături, diaree; identificarea celor mai comune intoleranțe alimentare (produse fără lactoză, fără gluten, fără zahăr adăugat); solicitarea ajutorului unui adult/cadru medical",
+          "competente": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Obiceiuri alimentare socio-culturale",
+      "domeniu": "Obiceiuri alimentare socio-culturale",
+      "lectii": [
+        {
+          "id": "2-educatie-nutritionala-mesele-in-familie-si-sarbatori",
+          "titlu": "Mesele în familie, la sărbători și masa festivă",
+          "programa": "Prepararea hranei și servirea mesei în familie; alimentele și locul lor în obiceiurile tradiționale din familie (aniversări, nunți, botezuri), sărbători religioase: Paște (cozonac, drob, ouă roșii, friptură de miel), Crăciun (sarmale, cârnați, piftie, prăjituri); așezarea și strângerea mesei festive",
+          "competente": [
+            "2.5",
+            "2.6"
+          ]
+        },
+        {
+          "id": "2-educatie-nutritionala-bucataria-regiunilor",
+          "titlu": "Mâncăruri tradiționale din regiunile României",
+          "programa": "Alimente tradiționale în diferite regiuni: preparate specifice regiunilor din România: Transilvania (tocănițe, jumări), Moldova (plăcinte „Poale-n brâu”), Dobrogea (pește, mâncăruri cu influențe balcanice)",
+          "competente": [
+            "2.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Relația alimentației cu celelalte componente ale stilului de viață",
+      "domeniu": "Relația alimentației cu celelalte componente ale stilului de viață",
+      "lectii": [
+        {
+          "id": "2-educatie-nutritionala-mancare-sport-invatat-somn",
+          "titlu": "Mâncarea pentru sport, pentru învățat și pentru somn",
+          "programa": "Alimentație și exercițiul fizic: carbohidrați, proteine, grăsimi sănătoase; Alimentație și efort intelectual: recomandate – vitamine și antioxidanți (fructe de pădure, citrice, legume verzi); nerecomandate – băuturi energizante sau carbogazoase cu cofeină; alcătuirea meselor în funcție de programul de odihnă",
+          "competente": [
+            "2.2",
+            "2.3",
+            "2.4"
+          ]
+        },
+        {
+          "id": "2-educatie-nutritionala-magazine-si-piete",
+          "titlu": "La magazin și la piață: alegem alimente naturale",
+          "programa": "Magazine și piețe pentru procurarea alimentelor; crearea unui ghid despre cum pot fi alese alimentele naturale la cumpărături",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Doar coloana clasei a II-a din Anexa nr. 6 (tabel rotit, reconstruit pe coloane din PDF). Competența 2.3 (odihnă) nu are conținut explicit la clasa a II-a; am inclus-o în lecția despre mâncare și stilul de viață. Lecția despre magazine combină conținutul „Magazine și piețe” cu o activitate a competenței 1.1. Sortarea deșeurilor (domeniul 4) e în lecția despre bucătăria curată."
+}

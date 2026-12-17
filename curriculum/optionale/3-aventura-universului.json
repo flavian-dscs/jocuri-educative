@@ -1,0 +1,173 @@
+{
+  "clasa": 3,
+  "clase": [
+    3,
+    4
+  ],
+  "materie": "aventura-universului",
+  "disciplina": "Start în aventura cunoașterii Universului",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa la OME nr. 4096/22.06.2022 (Monitorul Oficial nr. 670/05.07.2022)",
+    "fisier": "Ordin-programa-astro-primar.pdf",
+    "url": "https://spotmedia.ro/wp-content/uploads/2023/02/Ordin-programa-astro-primar.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Timpul",
+      "domeniu": "Explorarea Sistemului Solar",
+      "lectii": [
+        {
+          "id": "3-aventura-universului-miscarile-pamantului",
+          "titlu": "Mișcările Pământului: rotația (zi și noapte) și revoluția (anotimpuri)",
+          "programa": "Timpul: Mișcările Pământului: mișcarea de rotație, mișcarea de revoluție (EAI: „De ce se învârte Pământul? Cum se formează zilele și nopțile/anotimpurile? Unde se duce Soarele noaptea?”; machete ale mișcării de rotație și de revoluție)",
+          "competente": [
+            "1.2",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-aventura-universului-fenomene-meteorologice",
+          "titlu": "Vremea: fenomene meteorologice, cauze și efecte",
+          "programa": "Timpul: Vremea. Fenomene meteorologice — cauze și efecte",
+          "competente": [
+            "1.1",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sistemul Solar",
+      "domeniu": "Explorarea Sistemului Solar",
+      "lectii": [
+        {
+          "id": "3-aventura-universului-planetele",
+          "titlu": "Planetele Sistemului Solar: le comparăm",
+          "programa": "Sistemul Solar: Planetele Sistemului Solar (EAI: compararea planetelor după viteza de deplasare pe orbită, după structură; cel mai aproape de Soare, Marte — Planeta Roșie, Gigantul Jupiter)",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "3-aventura-universului-exoplanete-galaxii-constelatii",
+          "titlu": "Dincolo de Sistemul Solar: stele, constelații, galaxii, exoplanete",
+          "programa": "Sistemul Solar: Exoplanetele, galaxiile, constelațiile (EAI: jurnalul nașterii și evoluției unei stele, în funcție de mărimea sa; „În căutarea unei planete”)",
+          "competente": [
+            "1.2",
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-aventura-universului-eclipsele",
+          "titlu": "Eclipsele de Soare și de Lună",
+          "programa": "Sistemul Solar: Eclipsele de Soare și de Lună (EAI: machete — fazele Lunii, eclipsele)",
+          "competente": [
+            "1.2",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sunet, lumină",
+      "domeniu": "Explorarea Sistemului Solar",
+      "lectii": [
+        {
+          "id": "3-aventura-universului-sunetul-ecoul",
+          "titlu": "Cum călătorește sunetul? Ecoul",
+          "programa": "Sunet, lumină: Propagarea sunetului. Ecoul",
+          "competente": [
+            "1.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "3-aventura-universului-lumina-curcubeul",
+          "titlu": "Drumul luminii: curcubeul, reflexia și refracția",
+          "programa": "Sunet, lumină: Propagarea luminii. Curcubeul, spectrul luminii; Reflexia și refracția luminii",
+          "competente": [
+            "1.1",
+            "2.2",
+            "2.3"
+          ]
+        },
+        {
+          "id": "3-aventura-universului-poluarea-luminoasa",
+          "titlu": "Poluarea luminoasă și cum o combatem",
+          "programa": "Sunet, lumină: Poluarea luminoasă. Modalități de combatere a poluării luminoase",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Viața în spațiu",
+      "domeniu": "Călători și călătorii în spațiu",
+      "lectii": [
+        {
+          "id": "3-aventura-universului-viata-in-spatiu",
+          "titlu": "Viața în spațiu: microgravitația, echipamentele și modulul lunar",
+          "programa": "Viața în spațiu: Supraviețuire și adaptabilitate în spațiu. Microgravitația; Echipamente în spațiu. Modulul lunar (EAI: simulări privind viața în spațiu — mânuirea obiectelor, deplasarea corpului; „Cum ne hrănim în spațiu?”; Adăpostul lunar)",
+          "competente": [
+            "1.3",
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Roboți în spațiu",
+      "domeniu": "Călători și călătorii în spațiu",
+      "lectii": [
+        {
+          "id": "3-aventura-universului-sateliti-gps",
+          "titlu": "Sateliții artificiali: misiune, rol, comunicații și GPS",
+          "programa": "Roboți în spațiu: Sateliți artificiali. Misiunea și rolul sateliților. Construirea sateliților; Sisteme de comunicație, GPS",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-aventura-universului-lander-rover",
+          "titlu": "Lander și rover: cum explorăm alte lumi",
+          "programa": "Roboți în spațiu: Lander, Rover. Modalități de realizare",
+          "competente": [
+            "1.3",
+            "2.2"
+          ]
+        },
+        {
+          "id": "3-aventura-universului-misiuni-spatiale",
+          "titlu": "Misiuni spațiale: ISS, Voyager, Hubble, Rosetta, James Webb",
+          "programa": "Viața în spațiu: Misiuni spațiale; Roboți în spațiu: Stația Spațială Internațională. Misiuni în spațiu; Misiuni desfășurate de NASA și ESA (Voyager, Hubble, Rosetta, James Webb etc.) (EAI: axa cronologică a misiunilor spațiale, scopurile misiunilor)",
+          "competente": [
+            "3.1",
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Vreau să fiu astronaut!",
+      "domeniu": "Meseriile viitorului",
+      "lectii": [
+        {
+          "id": "3-aventura-universului-vreau-sa-fiu-astronaut",
+          "titlu": "Vreau să fiu astronaut! Racheta, distanțele în spațiu, costumul și carierele spațiale",
+          "programa": "Vreau să fiu astronaut!: Rachetă — construcție și lansare. Distanțe în spațiu; Cosmonaut, astronaut, taikonaut — confecționarea unui costum de astronaut; Meseriile viitorului. Cariere spațiale (EAI: astrobiolog, astrofizician, controlor de zbor spațial; turismul spațial)",
+          "competente": [
+            "3.2",
+            "3.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Anul II de studiu al programei (1 oră/săpt.), la alegere în clasa a III-a sau a IV-a: clasa = 3, „clase”: [3, 4]; anul I e în 1-aventura-universului.json. Atribuirea competențelor pe lecții e orientativă. Grupări: propagarea luminii/curcubeul + reflexia și refracția într-o lecție; microgravitație + echipamente/modulul lunar; ISS + „Misiuni spațiale” (domeniul Viața în spațiu) + misiunile NASA/ESA într-o singură lecție de misiuni; rachetă/distanțe + costum + cariere într-o lecție. Programa recomandă ca anul II să aprofundeze temele anului I (zi/noapte, anotimpuri, planete, sateliți, ISS, astronaut), deci lecțiile reiau temele la nivel explicativ (cauze, comparații), nu le dublează."
+}

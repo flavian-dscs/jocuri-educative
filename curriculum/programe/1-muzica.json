@@ -1,0 +1,183 @@
+{
+  "clasa": 1,
+  "materie": "muzica",
+  "disciplina": "Muzică și mișcare",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 2,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "document-2013-04-25-14689279-0-programa-muzica-miscare.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Cântăm împreună",
+      "domeniu": "Cântare vocală",
+      "lectii": [
+        {
+          "id": "1-muzica-cantam-frumos",
+          "titlu": "Cântăm frumos: poziția, tonul, dicția, sincronizarea",
+          "programa": "Cântarea vocală în grup și individual. Poziția, emisia naturală, tonul, semnalul de început, dicția, sincronizarea; 2.1 reproducerea în grup a cântecelor însușite intuitiv, respectând sincronizarea",
+          "competente": [
+            "2.1",
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-muzica-solist-cor",
+          "titlu": "Solist și cor, grupe care alternează",
+          "programa": "Interpretarea: Procedee armonico-polifonice (solist-cor, grupe alternative); 2.1 dialog între grupe, sugerat de textul cântecului",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Ascultăm sunetele",
+      "domeniu": "Elemente de limbaj muzical – timbrul",
+      "lectii": [
+        {
+          "id": "1-muzica-sunetele-strazii-naturii",
+          "titlu": "Sunetele străzii, ale clasei și ale naturii",
+          "programa": "Timbrul: sunete din mediul înconjurător; 1.1 Receptarea unor sunete din mediul înconjurător și din natură – joc de recunoaștere a sunetelor străzii și ale clasei, a sunetelor din natură (ciripitul păsărelelor, lătratul câinelui etc.)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1-muzica-cine-canta",
+          "titlu": "Cine cântă? Voce de bărbat, de femeie, de copil sau un instrument",
+          "programa": "Timbrul: sunete muzicale vocale, sunete muzicale instrumentale; 1.2 Diferențierea sunetelor cântate vocal sau instrumental – jocul „Recunoaște interpretul!” (bărbat, femeie, copil sau un instrument)",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "1-muzica-jucariile-muzicale",
+          "titlu": "Jucăriile muzicale: tobița, triangul, maracasul, clopoțelul, tamburina",
+          "programa": "Acompaniament de jucării muzicale realizat de copii (trianglu, maracas, clopoțel, tamburină); 1.3 Recunoașterea sunetelor emise de jucăriile muzicale – jocul „Perechile jucăriilor”; jocul „Ploaia și vântul”",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Ritmul",
+      "domeniu": "Elemente de limbaj muzical – ritmul",
+      "lectii": [
+        {
+          "id": "1-muzica-lung-scurt",
+          "titlu": "Sunete lungi și sunete scurte: jocul animalelor",
+          "programa": "Ritmul: sunete lungi/scurte; 2.3 imitarea unor animale sau a unor fenomene ale naturii cu onomatopee lungi-scurte („Jocul animalelor”, jocul silabelor muzicale ma, me, mi, mo, mu)",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "1-muzica-repede-lent",
+          "titlu": "Repede sau lent? Tempoul",
+          "programa": "Ritmul: tempo-ul în audiții; 1.1 sunete cu viteză de succesiune contrastantă; 2.3 „Mergi cum îți spun!” – joc de mișcare cu deplasare repede-lent",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "1-muzica-batem-ritmul",
+          "titlu": "Bătem ritmul cântecului",
+          "programa": "Percuția corporală (bătăi din palme, cu degetul în bancă, cu palmele pe genunchi); 2.2 Cântarea asociind acompaniamentul sugerat de ritm – marcarea structurii ritmice a cântecului cu jucării muzicale sau percuție corporală; alegerea instrumentului potrivit pentru fiecare cântec",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "1-muzica-improvizam",
+          "titlu": "Improvizăm împreună: ritmuri și mici melodii",
+          "programa": "Ritmul: improvizația spontană colectivă; 3.4 Crearea unor linii melodice simple sau a unor combinații ritmice de silabe onomatopeice, însoțite de mișcare",
+          "competente": [
+            "3.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Melodia și interpretarea",
+      "domeniu": "Elemente de limbaj muzical – melodia și interpretarea",
+      "lectii": [
+        {
+          "id": "1-muzica-inalt-jos",
+          "titlu": "Sunete înalte și sunete joase",
+          "programa": "Melodia: sunete înalte/joase",
+          "competente": []
+        },
+        {
+          "id": "1-muzica-tare-incet",
+          "titlu": "Tare, încet sau mediu: nuanțele",
+          "programa": "Interpretarea: Nuanțe – tare, încet, mediu; 2.3 onomatopee cântate tare-încet; „Mergi cum îți spun!” – tare-încet",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "1-muzica-vesel-trist",
+          "titlu": "Cântec vesel, cântec trist: ne mișcăm după caracterul muzicii",
+          "programa": "Interpretarea: Cântec vesel/trist; 3.1 Manifestarea liberă, adecvată, pe muzică, în funcție de conținutul și caracterul muzicii – jocul perechilor pe muzica audiată (J. Strauss – „Marșul persan”); mișcare liberă pe muzică de facturi diferite (W.A. Mozart – „Flautul fermecat”, „Rondo à la Turc”)",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "1-muzica-folclor-colinde",
+          "titlu": "Cântece din folclorul copiilor, numărători și colinde",
+          "programa": "Genuri muzicale: folclorul copiilor; colinde; 1.4 Receptarea cântecelor cu un ambitus cuprins între DO1–DO2, alcătuite din formule ritmico-melodice simple și repetate; 2.3 numărători",
+          "competente": [
+            "1.4",
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Jucării muzicale făcute de noi",
+      "domeniu": "Cântare instrumentală",
+      "lectii": [
+        {
+          "id": "1-muzica-jucarii-refolosibile",
+          "titlu": "Facem jucării muzicale din materiale refolosibile",
+          "programa": "Jucării muzicale din materiale și obiecte refolosibile; 3.3 Confecționarea de jucării muzicale din materiale și obiecte refolosibile (cutii/sticle cu pietricele, nisip sau nasturi; linguri de lemn decorate) și acompanierea cântecelor cu ele",
+          "competente": [
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Mișcare pe muzică",
+      "domeniu": "Mișcare pe muzică",
+      "lectii": [
+        {
+          "id": "1-muzica-miscari-text-ritm",
+          "titlu": "Mișcări sugerate de text și de ritm",
+          "programa": "Mișcări libere; Mișcări sugerate de text; Mișcări sugerate de ritm; 2.1 Cântarea asociind mișcarea sugerată de text și de ritm (deplasarea pe cântecele „Codobelcul” de L. Comes, „Voiniceii” de A. Ivășcanu); 3.1 joc liber „Barza și broaștele”",
+          "competente": [
+            "2.1",
+            "3.1"
+          ]
+        },
+        {
+          "id": "1-muzica-dansul",
+          "titlu": "Dansul cu pași egali",
+          "programa": "Dansul; 3.2 Executarea unui dans cu mișcare repetată, pe un cântec simplu sau pe audiție – dans cu pași egali pe cântec; dans liber pe muzică populară din zonă",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa clasei I adaugă față de CP: sunete înalte/joase, tempoul, improvizația, procedeele solist-cor/grupe alternative, dansul și jucăriile din materiale refolosibile. La conținuturi, „Tempo-ul în audiții?” apare chiar cu semnul întrebării în textul oficial; l-am tratat ca tempo repede/lent (susținut de competențele 1.1 și 2.3). „Sunete înalte/joase” nu are o competență specifică explicită la clasa I (competente lăsate goale). Repertoriul și audițiile sunt sugestii. Programa nu cere notație, nume de note sau familii de instrumente la clasa I."
+}

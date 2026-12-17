@@ -1,0 +1,140 @@
+{
+  "clasa": 2,
+  "materie": "comunicare-relationala",
+  "disciplina": "Comunicare relațională",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 1 la OME nr. 4165/05.04.2024",
+    "fisier": "ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Ce este comunicarea relațională? Instrumente, reguli și tehnici de bază",
+      "domeniu": "Comunicarea verbală, nonverbală, relațională",
+      "lectii": [
+        {
+          "id": "2-comunicare-relationala-ce-este-comunicarea-relationala",
+          "titlu": "Ce este comunicarea relațională? Comunicarea verbală și nonverbală",
+          "programa": "Ce este comunicarea relațională? Instrumente, reguli și tehnici de bază: comunicarea verbală și nonverbală; relația interpersonală",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-comunicare-relationala-bastonul-cuvantului",
+          "titlu": "Bastonul cuvântului și regula celor 3 C",
+          "programa": "Instrument: bastonul cuvântului (regulator al dialogului la clasă și în familie); regula celor 3 C",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-comunicare-relationala-mesaje-emitator-receptor",
+          "titlu": "Mesaje pozitive și negative. Emițătorul și receptorul",
+          "programa": "Tipurile de mesaje verbale (pozitive, negative); instanțe ale comunicării verbale: emițătorul și receptorul",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-comunicare-relationala-online-offline",
+          "titlu": "Comunicăm online și offline",
+          "programa": "Canale de comunicare: online, offline; joc de rol pentru exersarea regulilor comunicării prin diferite canale",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Universul meu relațional",
+      "domeniu": "Relaționarea în contexte de comunicare cotidiene: școlare, amicale, familiale",
+      "lectii": [
+        {
+          "id": "2-comunicare-relationala-rolurile-mele",
+          "titlu": "Universul meu relațional și rolurile mele: ecusoanele",
+          "programa": "Universul relațional – vizualizare externă și prin desen; instrument: ecusoanele, rolul/rolurile mele în mediile familial, școlar, amical; rolurile mele – joc în cerc: eu sunt, eu nu sunt; relațiile familiale – simbolizare prin desen și figurine",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-comunicare-relationala-persoana-si-comportamentul",
+          "titlu": "Eu și celălalt: persoana nu este comportamentul ei",
+          "programa": "Construcția identității – afirmarea; celălalt și comportamentele lui; diferențierea persoanei de comportament",
+          "competente": [
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Corpul meu, nevoile și dorințele mele",
+      "domeniu": "Igiena corpului, emoțiilor",
+      "lectii": [
+        {
+          "id": "2-comunicare-relationala-nevoile-corpului",
+          "titlu": "Nevoile corpului: respirație, hrană, hidratare, somn, mișcare",
+          "programa": "Nevoile fiziologice: corpul fizic; monitorizarea celor 5 elemente (respirație, hrană, hidratare, somn, mișcare)",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "2-comunicare-relationala-nevoile-de-invatare-maslow",
+          "titlu": "Ce, cum și de ce învăț? Piramida nevoilor",
+          "programa": "Nevoile educaționale: corpul mental (ce învăț, cum învăț, de ce învăț, cu cine învăț?); piramida nevoilor lui Maslow (nevoile de bază)",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "2-comunicare-relationala-nevoi-si-dorinte",
+          "titlu": "Nevoi relaționale și dorințe: carnețelul cu valorizări și cutia dorințelor",
+          "programa": "Nevoile relaționale, dorințele; diferențierea nevoilor de dorințe; instrumentele carnețelul cu valorizări și cutia dorințelor",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cum mă comport eu și cum se comportă ceilalți?",
+      "domeniu": "Igiena relațională",
+      "lectii": [
+        {
+          "id": "2-comunicare-relationala-tipuri-de-comportamente",
+          "titlu": "Comportamentele mele și ale celorlalți. Gândurile și emoțiile din spatele lor",
+          "programa": "Tipurile de comportamente; gândurile, spațiul mental și structurarea ideilor; emoțiile ca factor de influență asupra acțiunilor mele",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "2-comunicare-relationala-situatia-problema",
+          "titlu": "Situația-problemă: tu ce ai fi spus?",
+          "programa": "Monitorizarea comportamentelor mele și ale interlocutorului; identificarea situațiilor-problemă și poziționarea în raport cu acestea (Tu ce ai fi spus? Cum ai fi putut spune altfel?)",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Eu, actorul în societate",
+      "domeniu": "Poziționare, cooperare, consens",
+      "lectii": [
+        {
+          "id": "2-comunicare-relationala-eu-actorul-in-societate",
+          "titlu": "Eu, actorul în societate: devin ceea ce fac, sunt, gândesc",
+          "programa": "Construcția conștientă a identității; piramida conștiinței și integrarea ei în perspectiva contextului societal; devin ceea ce fac, sunt, gândesc (triunghiul relațional, consolidarea inteligenței relaționale)",
+          "competente": []
+        }
+      ]
+    }
+  ],
+  "note": "Programa (Anexa nr. 1) are competențe și conținuturi separate pentru clasele II, III, IV; aici doar clasa a II-a. Programa nu explică „regula celor 3 C”, „piramida conștiinței” și „triunghiul relațional” (concepte ale metodei Institutului de Comunicare Relațională); lecțiile trebuie documentate din resursele indicate în programă. Ultima unitate (Poziționare, cooperare, consens) nu are o competență specifică asociată explicit la clasa a II-a."
+}

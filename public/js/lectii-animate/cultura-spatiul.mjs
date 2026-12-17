@@ -1,7 +1,7 @@
 // Cultură generală („Știați că?”), clasa a II-a: Sistemul Solar. Profesor: Bufi.
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'cultura-spatiul', titlu: 'Călătorie în Sistemul Solar', icon: '🪐', clasa: 2, materie: 'cultura', mascota: 'bufi', catalog: '2-cultura-spatiul', joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'cultura-spatiul', titlu: 'Călătorie în Sistemul Solar', icon: '🪐', clasa: 2, materie: 'cultura', mascota: 'bufi', catalog: '2-cultura-spatiul', joc: '/games/quiz-arena/', programa: ['2-matematica-sistemul-solar'] };
 export const CAPITOLE = ['Pornim', 'Soarele', 'Planetele', 'Regula'];
 
 const SOARE = { k: 'soare', e: '☀️', l: 'Soarele', x: 70, y: 150, m: 120 };

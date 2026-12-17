@@ -30,7 +30,12 @@ const CHEIE = process.env.ELEVENLABS_API_KEY || 'cheia-din-setarile-mediului';
 
 async function cere(cale, optiuni = {}) {
   const r = await fetch(API + cale, { ...optiuni, headers: { 'xi-api-key': CHEIE, ...(optiuni.headers || {}) } });
-  if (!r.ok) throw new Error(`${r.status} ${cale}: ${(await r.text()).slice(0, 300)}`);
+  if (!r.ok) {
+    const text = (await r.text()).slice(0, 300);
+    // abonamentul ElevenLabs și-a terminat caracterele din luna aceasta
+    if (/quota_exceeded|exceeds your quota|character_limit/i.test(text)) throw Object.assign(new Error(`LIMITA: ${text}`), { limita: true });
+    throw new Error(`${r.status} ${cale}: ${text}`);
+  }
   return r;
 }
 
@@ -169,7 +174,14 @@ if (comanda === 'voci') {
   const { LISTA } = await import('../public/js/lectii-animate/index.mjs');
   const ids = comanda === 'toate' ? LISTA : [a.lectie || 'peste-10'];
   let total = 0;
-  for (const id of ids) total += await genereaza(id, a);
+  try {
+    for (const id of ids) total += await genereaza(id, a);
+  } catch (e) {
+    if (!e.limita) throw e;
+    // replicile generate până acum rămân pe disc și nu se mai plătesc la următoarea rulare
+    console.error(`\n⛔ LIMITA ELEVENLABS ATINSĂ după ${total} caractere: ${e.message.slice(7)}`);
+    process.exit(3);
+  }
   console.log(`\nÎn total: ${total} caractere ${a.proba ? 'de generat' : 'generate'}.`);
 } else {
   console.log(await readFile(fileURLToPath(import.meta.url), 'utf8').then((s) => s.split('\n').filter((l) => l.startsWith('//')).join('\n')));

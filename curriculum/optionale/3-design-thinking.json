@@ -1,0 +1,133 @@
+{
+  "clasa": 3,
+  "materie": "design-thinking",
+  "disciplina": "Design Thinking – Eu fac schimbarea!",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 4 la OME nr. 4165/05.04.2024",
+    "fisier": "ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Metoda Design Thinking",
+      "domeniu": "Metoda Design Thinking",
+      "lectii": [
+        {
+          "id": "3-design-thinking-competentele-cheie",
+          "titlu": "Ce sunt competențele-cheie?",
+          "programa": "Prezentarea competențelor-cheie stabilite la nivel european",
+          "competente": []
+        },
+        {
+          "id": "3-design-thinking-cei-5-pasi",
+          "titlu": "Cei 5 pași: Empatizează, Imaginează, Acționează, Reflectează, Comunică",
+          "programa": "Pașii metodei Design Thinking: Empatizează, Imaginează, Acționează, Reflectează, Comunică",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Dezvoltare durabilă",
+      "domeniu": "Dezvoltare durabilă",
+      "lectii": [
+        {
+          "id": "3-design-thinking-nevoile-comunitatii-apropiate",
+          "titlu": "Ce nevoi au școala și familia mea?",
+          "programa": "Noțiunea de nevoi ale comunității apropiate: mediul școlar, familie; Comunitatea apropiată: școala și familia; Nevoile comunității apropiate: nevoile elevilor, ale familiei",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-design-thinking-obiectivele-dezvoltarii-durabile",
+          "titlu": "Obiectivele de Dezvoltare Durabilă",
+          "programa": "Identificarea Obiectivelor de Dezvoltare Durabilă; vizionarea unor filme documentare despre ODD",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-design-thinking-reutilizare-creativa",
+          "titlu": "Folosim resursele cu grijă: reutilizare creativă",
+          "programa": "Utilizarea responsabilă a resurselor: reutilizare creativă",
+          "competente": []
+        }
+      ]
+    },
+    {
+      "titlu": "Inovare socială",
+      "domeniu": "Inovare socială",
+      "lectii": [
+        {
+          "id": "3-design-thinking-de-la-problema-la-oportunitate",
+          "titlu": "Empatizează: de la problemă la oportunitate de schimbare",
+          "programa": "Observarea unor fenomene din realitatea socială imediată (școală, familie); definirea conceptului de problemă; Oportunitățile de schimbare: idei de proiecte care vin în întâmpinarea nevoilor identificate",
+          "competente": [
+            "1.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "3-design-thinking-imagineaza-idei",
+          "titlu": "Imaginează: găsim cauza și generăm idei",
+          "programa": "Alegerea unei probleme; descoperirea cauzei problemei; generarea de idei folosind artefacte (desene, machete, LEGO, plastilină); selectarea ideii pe baza resurselor disponibile",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Acțiune colectivă",
+      "domeniu": "Acțiune colectivă",
+      "lectii": [
+        {
+          "id": "3-design-thinking-planificam-o-petrecere",
+          "titlu": "Planificăm o petrecere: „Da, și...”",
+          "programa": "Planificarea colaborativă: planificarea unei petreceri (activitatea „Planificăm o petrecere” – „Nu va merge pentru că...” versus „Da, și...”)",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-design-thinking-planul-de-actiune",
+          "titlu": "Acționează: planul de acțiune și rolurile în proiect",
+          "programa": "Planul de acțiune colectivă: asumarea rolurilor în proiect; realizarea unui plan de acțiune ce creează valoare socială (resurse, activități, responsabil, timp)",
+          "competente": [
+            "2.2",
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-design-thinking-prezentarea-si-reflectia",
+          "titlu": "Reflectează și Comunică: prezentăm proiectul. Ce am putea face mai bine?",
+          "programa": "Prezentarea proiectului realizat; Reflecții asupra proiectului: Ce am putea face mai bine?",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cetățenie activă",
+      "domeniu": "Cetățenie activă",
+      "lectii": [
+        {
+          "id": "3-design-thinking-decizii-democratice",
+          "titlu": "Rolul meu în clasă și în familie. Luăm decizii democratic",
+          "programa": "Rolul în grupul clasei/familial; imaginarea de soluții la nivelul familiei și al clasei; organizarea și punerea în act a soluțiilor; luarea deciziilor în mod democratic",
+          "competente": [
+            "2.1",
+            "3.1"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa (Anexa nr. 4) are competențe și conținuturi separate pentru a III-a și a IV-a, dar nota de prezentare spune că opționalul se studiază „în clasele a III-a/a IV-a, pe durata unui an școlar” (deci un singur an, la una dintre clase). Opționalul e construit în jurul unui proiect de inovare socială pe cei 5 pași (un pas pe interval de învățare); lecțiile animate acoperă noțiunile și pașii, iar proiectul în sine se face la clasă. Competențele-cheie și reutilizarea creativă nu au o competență specifică explicită."
+}

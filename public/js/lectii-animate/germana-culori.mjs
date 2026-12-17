@@ -1,7 +1,7 @@
-// Limba germană, clasa a II-a: Culorile. Profesor: Feni.
+// Limba germană, clasa I: Culorile. Profesor: Feni.
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'germana-culori', titlu: 'Die Farben: culorile în germană', icon: '🇩🇪', clasa: 2, materie: 'germana', mascota: 'feni', limba: 'de', catalog: '2-germana-culori', joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'germana-culori', titlu: 'Die Farben: culorile în germană', icon: '🇩🇪', clasa: 1, materie: 'germana', mascota: 'feni', limba: 'de', catalog: '1-germana-culori', joc: '/games/quiz-arena/', programa: ['1-limba-moderna-culorile'] };
 // cuvintele străine din replici: se rostesc cu pronunția limbii (scripts/voci-lectie.mjs)
 export const STRAINE = ['Hallo', 'die Farben', 'rot', 'blau', 'gelb', 'grün', 'schwarz', 'weiß', 'ist', 'Der Apfel ist rot', 'der Apfel', 'Sehr gut', 'Richtig'];
 export const CAPITOLE = ['Pornim', 'Culori', 'Ce culoare?', 'Regula'];

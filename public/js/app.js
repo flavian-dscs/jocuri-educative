@@ -21,6 +21,7 @@ import { licentePagina } from './views/licente.js';
 import { jurnalPagina, utilizareScoala } from './views/utilizare.js';
 import { temePagina } from './views/teme-sezon.js';
 import { evaluarePagina } from './views/evaluare.js';
+import { greseliPagina } from './views/greseli.js';
 import { invitaPagina, invitatiePagina } from './views/invita.js';
 import { sunetePornite, comutaSunete } from './sunete.js';
 import { pornesteGhid, ghidLaPrimaIntrare } from './ghid.js';
@@ -70,6 +71,7 @@ const routes = [
   ...['recapitulare', 'teme', 'fise', 'bilet', 'provocarea-zilei', 'harta', 'diplome', 'parinti'].map((k) => [`/clasa/:id/${k}`, classroom.sectiuneClasa(k)]),
   ['/clasa/:id/teste', evaluarePagina],
   ['/clasa/:id/calificative', evaluarePagina],
+  ['/clasa/:id/greseli', greseliPagina],
   ['/clasa/:id/sedinta', sedintaClasa],
   ['/elev/:id/sedinta', sedintaElev],
   ['/elev/:id', classroom.studentPage],
@@ -431,6 +433,7 @@ function meniuClasa(orgId, path, navLink) {
       navLink(`${b}/diplome`, '🏆', 'Diplome'),
       titlu('Rapoarte și părinți'),
       navLink(`${b}/raport`, '📊', 'Ce le e greu'),
+      navLink(`${b}/greseli`, '🧭', 'Harta greșelilor'),
       navLink(`${b}/calificative`, '🏅', 'Calificative'),
       navLink(`${b}/parinti`, '📬', 'Raport pentru părinți'),
       navLink(`${b}/sedinta`, '🗂️', 'Fișe pentru ședință'),
@@ -598,6 +601,12 @@ function loginPage() {
       h('div', { class: 'logo' }, sigla()),
       form,
       h('p', { style: { marginTop: '14px', textAlign: 'center' } }, h('a', { href: '#', onclick: (e) => (e.preventDefault(), root.replaceChildren(amUitatPage())) }, 'Am uitat parola')),
+      // Conturile de aici sunt ale școlilor (create de director/administrator); părinții își fac singuri cont în aplicația pentru acasă.
+      h('div', { class: 'auth-familie' },
+        h('b', {}, '👨‍👩‍👧 Sunteți părinte?'),
+        h('span', { class: 'muted small' }, 'Creați gratuit un cont pentru copilul dumneavoastră și învățați acasă, prin joacă.'),
+        h('a', { class: 'btn btn-lg', href: '/familie' }, 'Creează cont de părinte')),
+      h('p', { class: 'muted small', style: { textAlign: 'center', marginTop: '10px' } }, 'Pentru școli: conturile profesorilor le creează directorul sau administratorul școlii.'),
       legal(),
     ),
   );

@@ -1,0 +1,172 @@
+{
+  "clasa": 1,
+  "materie": "educatie-nutritionala",
+  "disciplina": "Educație nutrițională",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 6 la OMEC nr. 3595/20.03.2025",
+    "fisier": "67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf",
+    "url": "https://isjilfov.ro/img/atasamente/67f75a6a7759f_anexele_nr._1-7_la_omec_nr._3.595-2025.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Grupele de alimente",
+      "domeniu": "Grupe de alimente",
+      "lectii": [
+        {
+          "id": "1-educatie-nutritionala-peste-oua-lactate",
+          "titlu": "Peștele, ouăle și lactatele",
+          "programa": "Carne, pește și preparate: pește de apă dulce și sărată (somon, păstrăv, ton, sardine); Ouă: de prepeliță, rață, gâscă; Lapte și produse lactate: lapte de bivoliță, ovine; produse lactate proaspete: chefir, lapte bătut",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1-educatie-nutritionala-cereale-legume-leguminoase",
+          "titlu": "Cerealele, legumele verzi, fructele uscate și leguminoasele",
+          "programa": "Pâinea și derivatele cerealiere: paste din grâu dur, orez, fulgi de ovăz; biscuiți, făină; Legume verzi: broccoli, spanac, salată verde; Fructe uscate: stafide, smochine, curmale; Leguminoase, zarzavaturi: fasole albă, roșie, neagră, boabe; linte (verde, roșie, galbenă), mazăre",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1-educatie-nutritionala-zahar-si-bauturi",
+          "titlu": "Zahărul și băuturile: ce bem în fiecare zi?",
+          "programa": "Zahărul și produsele zaharoase: sirop de arțar, melasă; Apa și băuturile nealcoolice: apă (plată, minerală, aromatizată fără adaos de zahăr), ceaiuri, sucuri naturale, băuturi carbogazoase, băuturi energizante",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1-educatie-nutritionala-piramida-ponderea",
+          "titlu": "Piramida alimentelor: cât din fiecare grupă?",
+          "programa": "Piramida alimentelor (ponderea alimentelor din fiecare grupă în meniul zilnic); descrierea relației dintre alimente și locul lor în piramida alimentelor",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Igiena alimentară de bază",
+      "domeniu": "Igiena alimentară de bază",
+      "lectii": [
+        {
+          "id": "1-educatie-nutritionala-igiena-si-ambalajul",
+          "titlu": "Igiena la pregătirea mâncării, dinții și ambalajul verificat",
+          "programa": "Igiena personală în timpul pregătirii alimentelor; spălatul pe dinți după fiecare masă, utilizarea apei de gură sau a aței dentare pentru igienă suplimentară; verificarea integrității ambalajului (lipsa deteriorărilor sau a semnelor de contaminare)",
+          "competente": [
+            "1.4",
+            "1.5"
+          ]
+        },
+        {
+          "id": "1-educatie-nutritionala-local-de-sezon-exotic",
+          "titlu": "De unde vin fructele și legumele? Produse locale, de sezon și exotice",
+          "programa": "Beneficiile consumului de produse locale și de sezon; asocierea fructelor și legumelor cu zona geografică de proveniență (fructe exotice: banane, kiwi; harta alimentară a României)",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Locul și obiectele necesare pregătirii și servirii mesei",
+      "domeniu": "Locul și obiectele necesare pregătirii și servirii mesei",
+      "lectii": [
+        {
+          "id": "1-educatie-nutritionala-bucataria-curata",
+          "titlu": "Bucătăria: aparate, ustensile, vase și curățenia lor",
+          "programa": "Obiectele din bucătărie și reguli de utilizare (friteuză, grill, filtru de cafea, fierbător, ceainic, storcător de fructe); norme de protecție; ustensile și vase – utilizarea și curățarea lor; vesela; detergenți de vase și de bucătărie, bureți, prosoape; tacâmurile – spălarea și ștergerea lor",
+          "competente": [
+            "1.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Procedee de preparare a hranei",
+      "domeniu": "Procedee de preparare a hranei",
+      "lectii": [
+        {
+          "id": "1-educatie-nutritionala-fierbem-coacem-prajim",
+          "titlu": "Fierbem, coacem, prăjim: procedee și rețete simple",
+          "programa": "Prepararea hranei: fierberea, coacerea, prăjirea alimentelor; utilizarea procedeelor de preparare în funcție de categoria de alimente; ouă poșate, omletă, ouă pane; produse din lapte (iaurt cu fructe, brânză proaspătă cu legume); leguminoase: hummus, salată de năut cu legume, chiftele de linte",
+          "competente": [
+            "1.5"
+          ]
+        },
+        {
+          "id": "1-educatie-nutritionala-fara-risipa",
+          "titlu": "Fără risipă: cumpărăm și păstrăm cu grijă",
+          "programa": "Evitarea risipei alimentare, prin achiziționare și depozitare adecvate",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Comportamente alimentare sănătoase",
+      "domeniu": "Comportamente alimentare sănătoase",
+      "lectii": [
+        {
+          "id": "1-educatie-nutritionala-masa-echilibrata",
+          "titlu": "Masa echilibrată, jurnalul alimentar și mâncatul fără ecrane",
+          "programa": "Raportul dintre alimentele aparținând unor grupe alimentare diferite (masa echilibrată); identificarea alimentelor pentru mesele principale; jurnalul alimentar; mâncatul conștient, fără elemente de distragere (telefon, tabletă, televizor, laptop)",
+          "competente": [
+            "1.3",
+            "1.4"
+          ]
+        },
+        {
+          "id": "1-educatie-nutritionala-alergeni",
+          "titlu": "Alergenii alimentari: ce sunt și cum îi recunoaștem",
+          "programa": "Alergenii și intoleranțele alimentare: substanțe care pot provoca reacții alergice (anumite proteine din lapte, ouă, alune, gluten, pește); simptomele alergiilor alimentare",
+          "competente": [
+            "1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Obiceiuri alimentare socio-culturale",
+      "domeniu": "Obiceiuri alimentare socio-culturale",
+      "lectii": [
+        {
+          "id": "1-educatie-nutritionala-la-masa-acasa-si-in-oras",
+          "titlu": "La masă acasă și în locuri publice",
+          "programa": "Așezatul și strânsul mesei: așezarea la masă și folosirea veselei și a tacâmurilor; servirea mesei: împărțirea hranei și respectul față de cei de la masă; servitul mesei în locuri publice, modalități de adresare în spații de alimentație publică; formule de adresare înainte, în timpul și după masă",
+          "competente": [
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Relația alimentației cu celelalte componente ale stilului de viață",
+      "domeniu": "Relația alimentației cu celelalte componente ale stilului de viață",
+      "lectii": [
+        {
+          "id": "1-educatie-nutritionala-mancare-sport-somn",
+          "titlu": "Mâncarea, sportul și somnul",
+          "programa": "Alimentație și exercițiul fizic: carbohidrați; Alimentație și odihnă; explicarea modului în care alimentele influențează efortul fizic și odihna",
+          "competente": [
+            "2.2",
+            "2.3"
+          ]
+        },
+        {
+          "id": "1-educatie-nutritionala-mancare-pentru-invatat",
+          "titlu": "Mâncarea pentru învățat",
+          "programa": "Alimentație și efort intelectual: recomandate – surse de carbohidrați complecși (ovăz, pâine integrală, orez brun), alimente bogate în acizi grași Omega-3 (somon, macrou, nuci, semințe de in); nerecomandate – alimente bogate în zahăr rafinat, care duc la fluctuații ale glicemiei",
+          "competente": [
+            "2.4"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Doar coloana clasei I din Anexa nr. 6 (tabel rotit, reconstruit pe coloane din PDF). Competența 2.5 (obiceiuri alimentare asociate tradițiilor) nu are conținut explicit în coloana clasei I; nu are lecție separată. Lecția despre fructele exotice/harta alimentară vine din activitățile competenței 2.1, legată de conținutul „beneficiile consumului de produse locale și de sezon”. Procedeele și rețetele (domeniul 4) sunt într-o singură lecție."
+}

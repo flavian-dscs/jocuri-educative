@@ -1,0 +1,287 @@
+{
+  "clasa": 4,
+  "materie": "geografie",
+  "disciplina": "Geografie",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "GEOGRAFIE IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/GEOGRAFIE%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Orizontul apropiat",
+      "domeniu": "Elemente de geografie a orizontului local și apropiat",
+      "lectii": [
+        {
+          "id": "4-geografie-orizontul-apropiat",
+          "titlu": "Clasa, școala, cartierul, localitatea. Orientarea și distanțele în jurul nostru",
+          "programa": "Orizontul apropiat: Clasa, școala, cartierul, localitatea; Orientarea și distanțele în orizontul apropiat",
+          "competente": [
+            "2.1",
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-geografie-planul",
+          "titlu": "Planul clasei, al locuinței, al școlii, al cartierului și al localității",
+          "programa": "Planul clasei, al locuinței, școlii, cartierului și localității",
+          "competente": [
+            "2.1",
+            "3.1",
+            "3.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Orizontul local",
+      "domeniu": "Elemente de geografie a orizontului local și apropiat",
+      "lectii": [
+        {
+          "id": "4-geografie-orizontul-punctele-cardinale",
+          "titlu": "Orizontul, linia orizontului și punctele cardinale",
+          "programa": "Orizontul local: Orizontul, linia orizontului, punctele cardinale",
+          "competente": [
+            "1.2",
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-geografie-harta-semne-conventionale",
+          "titlu": "Hărți ale orizontului local: semne convenționale și scara",
+          "programa": "Hărți ale orizontului local",
+          "competente": [
+            "2.1",
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-geografie-relief-ape-vegetatie-local",
+          "titlu": "Orizontul local: relief, ape, vegetație",
+          "programa": "Caracteristici generale observabile ale orizontului local: Relief, hidrografie, vegetație",
+          "competente": [
+            "1.3",
+            "2.3"
+          ]
+        },
+        {
+          "id": "4-geografie-populatie-asezari-local",
+          "titlu": "Orizontul local: populație, așezări, activități ale oamenilor",
+          "programa": "Caracteristici generale observabile ale orizontului local: Populație, așezări, activități ale oamenilor",
+          "competente": [
+            "1.3",
+            "2.3"
+          ]
+        },
+        {
+          "id": "4-geografie-repere-de-timp",
+          "titlu": "Modificări observabile și repere de timp: ora, ziua, săptămâna, anul, calendarul",
+          "programa": "Modificări observabile și repere de timp: Modificări observabile în realitatea înconjurătoare; Ora, ziua, săptămâna, anul; Calendarul",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "4-geografie-de-la-orizont-la-tara",
+          "titlu": "De la localitatea natală la regiune și țară",
+          "programa": "De la orizontul local la țară: Localitatea natală; Regiunea înconjurătoare; De la orizontul local la regiune și țară",
+          "competente": [
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Geografia generală a României",
+      "domeniu": "Elemente de geografie a României",
+      "lectii": [
+        {
+          "id": "4-geografie-limite-vecini",
+          "titlu": "România: limite și vecini",
+          "programa": "Limite și vecini",
+          "competente": [
+            "3.1",
+            "3.3"
+          ]
+        },
+        {
+          "id": "4-geografie-relieful",
+          "titlu": "Relieful României: caracteristici generale și trepte de relief",
+          "programa": "Relieful: caracteristici generale și trepte de relief",
+          "competente": [
+            "1.2",
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-geografie-clima-ape",
+          "titlu": "Clima și apele României",
+          "programa": "Clima, apele, vegetația, animalele și solurile",
+          "competente": [
+            "1.2",
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-geografie-vegetatie-animale-soluri",
+          "titlu": "Vegetația, animalele și solurile României",
+          "programa": "Clima, apele, vegetația, animalele și solurile",
+          "competente": [
+            "1.2",
+            "4.3"
+          ]
+        },
+        {
+          "id": "4-geografie-locuitori-asezari",
+          "titlu": "Locuitorii și așezările omenești ale României",
+          "programa": "Locuitorii și așezările omenești",
+          "competente": [
+            "1.3",
+            "4.3"
+          ]
+        },
+        {
+          "id": "4-geografie-resurse-industrie",
+          "titlu": "Resurse și activități industriale",
+          "programa": "Activități economice: Resurse și activități industriale",
+          "competente": [
+            "1.3",
+            "3.2"
+          ]
+        },
+        {
+          "id": "4-geografie-agricultura-cai-comunicatie",
+          "titlu": "Principalele produse agricole. Căi de comunicație",
+          "programa": "Activități economice: Principalele produse agricole; Căi de comunicație",
+          "competente": [
+            "1.3",
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Marile unități geografice ale României",
+      "domeniu": "Elemente de geografie a României (regională)",
+      "lectii": [
+        {
+          "id": "4-geografie-carpatii",
+          "titlu": "Carpații",
+          "programa": "Marile unități geografice ale României – caracteristici generale (pe trepte de relief): Carpații",
+          "competente": [
+            "2.3",
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-geografie-dealuri-podisuri",
+          "titlu": "Dealurile și podișurile",
+          "programa": "Marile unități geografice ale României – caracteristici generale (pe trepte de relief): Dealurile și podișurile",
+          "competente": [
+            "2.3",
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-geografie-campii-delta",
+          "titlu": "Câmpiile și Delta Dunării",
+          "programa": "Marile unități geografice ale României – caracteristici generale (pe trepte de relief): Câmpiile (inclusiv Delta Dunării)",
+          "competente": [
+            "2.3",
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-geografie-regiunea-mea",
+          "titlu": "Regiunea în care trăiesc: poziție, limite, natură, resurse, activități",
+          "programa": "Caracteristici geografice ale regiunii în care este situat orizontul local: elemente de prezentare ale unei regiuni (poziție, limite, caracteristici naturale, resurse și activități economice); caracterizarea regiunii (sau a regiunilor) din jurul orizontului local",
+          "competente": [
+            "2.3",
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Organizarea administrativă a României",
+      "domeniu": "Elemente de geografie a României (regională)",
+      "lectii": [
+        {
+          "id": "4-geografie-judete-judetul-meu",
+          "titlu": "Organizarea administrativă: județele. Județul și localitatea mea",
+          "programa": "Organizarea administrativă actuală; Caracterizarea geografică a județului și a localității în care este situat orizontul local",
+          "competente": [
+            "3.1",
+            "3.3"
+          ]
+        },
+        {
+          "id": "4-geografie-bucuresti",
+          "titlu": "Orașul București – capitala României",
+          "programa": "Orașul București – caracterizare geografică",
+          "competente": [
+            "3.1",
+            "4.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "România în Europa",
+      "domeniu": "România în Europa și pe glob",
+      "lectii": [
+        {
+          "id": "4-geografie-romania-in-europa",
+          "titlu": "Poziția României în Europa. Țările vecine și capitalele lor",
+          "programa": "Poziția geografică a României în Europa: limite și vecini; Țările vecine: denumire, capitală",
+          "competente": [
+            "3.3"
+          ]
+        },
+        {
+          "id": "4-geografie-europa",
+          "titlu": "Europa – un continent al planetei. Ce au în comun Europa și România",
+          "programa": "Europa – scurtă caracterizare geografică; Europa și România – elemente comune",
+          "competente": [
+            "2.3",
+            "4.3"
+          ]
+        },
+        {
+          "id": "4-geografie-uniunea-europeana",
+          "titlu": "Uniunea Europeană",
+          "programa": "Uniunea Europeană",
+          "competente": [
+            "4.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Terra – planeta noastră",
+      "domeniu": "România în Europa și pe glob",
+      "lectii": [
+        {
+          "id": "4-geografie-terra",
+          "titlu": "Terra: formă, mărime, mișcări. O planetă a Sistemului Solar",
+          "programa": "Terra – planeta noastră: Caracteristici generale (formă, mărime, mișcări); Terra – o planetă a sistemului solar",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "4-geografie-continente-oceane-planiglob",
+          "titlu": "Continente și oceane. Planiglobul – imaginea Terrei",
+          "programa": "Continente și oceane; Planiglobul – imaginea Terrei",
+          "competente": [
+            "3.1",
+            "3.4"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Structură concentrică cerută de programă: orizont apropiat → orizont local → regiune → țară → Europa → Terra. „Limite și vecini” apare de două ori (la geografia generală a României și la „România în Europa”): prima lecție = granițele pe harta României, a doua = poziția în Europa + țările vecine cu capitalele. „Clima, apele, vegetația, animalele și solurile” (un singur item) a fost împărțit în 2 lecții. „Hărți ale orizontului local” – semnele convenționale și scara vin din competențele 2.1 și 3.2. 26 de lecții, peste ținta de 6–8/an pentru 1 oră/săpt., pentru că programa are ~30 de subteme; câteva au fost comasate."
+}

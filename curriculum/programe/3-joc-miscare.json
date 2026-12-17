@@ -1,0 +1,107 @@
+{
+  "clasa": 3,
+  "materie": "joc-miscare",
+  "disciplina": "Joc și mișcare",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "JOC SI MISCARE III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/JOC%20SI%20MISCARE%20III%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Jocuri cu deprinderi motrice",
+      "domeniu": "Capacitate psiho-motrică",
+      "lectii": [
+        {
+          "id": "3-joc-miscare-mers-alergare",
+          "titlu": "Jocuri și ștafete cu mers și alergare (Vizitiul și căluțul, Șoarecele și pisica, Poșta merge)",
+          "programa": "Jocuri de mișcare cuprinzând variante de mers, cu purtări de obiecte (Măsurătorii); jocuri și ștafete cuprinzând variante de alergare: în zig-zag, cu ocolire de obstacole, cu trecere peste obstacole, cu transport și punere de obiecte (Vizitiul și căluțul, Troica, Vânătorul, vrabia și albina, Șoarecele și pisica, Poșta merge)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-joc-miscare-sarituri-coarda",
+          "titlu": "Jocuri cu sărituri și coardă (Elasticul, Ferește-ți picioarele)",
+          "programa": "Jocuri de mișcare și ștafete cuprinzând variante de sărituri cu desprindere de pe un picior și de pe ambele picioare; cu coardă (Elasticul, Ferește-ți picioarele)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-joc-miscare-aruncare-prindere",
+          "titlu": "Jocuri de aruncare și prindere (Suveica dublă, Țintașii iscusiți, Ciobanul își apără oile)",
+          "programa": "Jocuri de mișcare și ștafete cuprinzând variante de aruncare și prindere: aruncare lansată cu două mâini înainte, în sus și pe deasupra capului; prindere cu o mână prin apucare; aruncare azvârlită la distanță și la țintă (Suveica dublă, Vânătorii și rațele, Ciobanul își apără oile, Țintașii iscusiți); 1.2 manevrarea obiectelor în cooperare intra-grup și întrecere inter-grupe",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-joc-miscare-trasee-aplicative",
+          "titlu": "Trasee aplicative: tracțiune, împingere, cățărare (Derdelușul, Toboganul)",
+          "programa": "Jocuri de mișcare, trasee aplicative și ștafete cuprinzând deprinderi motrice complexe (utilitar-aplicative): tracțiune-împingere, cățărare-coborâre, tracțiune (Derdelușul, Toboganul, Avionul); 1.3 parcurgerea de trasee aplicativ-utilitare; ștafete cu solicitări de eforturi diferite",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "3-joc-miscare-viteza-forta-rezistenta",
+          "titlu": "Jocuri pentru viteză, forță, rezistență, inimă și respirație (Nu te lăsa frate, Uliul și porumbeii)",
+          "programa": "Jocuri și ștafete vizând dezvoltarea calităților motrice: viteza de deplasare în relație cu un partener, forța dinamică a trunchiului și abdomenului, rezistența generală (Vânătorul, vrabia și albina, Nu te lăsa frate); jocuri de mișcare pentru dezvoltarea funcțiilor cardiace și respiratorii (Uliul și porumbeii, Năvodul, Leapșa pe ghemuite)",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "3-joc-miscare-orientare-spatiu-ritm",
+          "titlu": "Jocuri de orientare în spațiu și ritm (Ocupă locul, Cercurile zburătoare)",
+          "programa": "Jocuri pentru orientare spațio-temporală: repere statice, dinamice; ritm (Ocupă locul, Poșta merge, Cercurile zburătoare); 1.3 participarea la jocuri de orientare în spațiu",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Comunicare și lucru în echipă",
+      "domeniu": "Deprinderi de comunicare și lucru în echipă",
+      "lectii": [
+        {
+          "id": "3-joc-miscare-comunicare-semnale-sprijin",
+          "titlu": "Comunicăm în joc prin gesturi, semne și semnale; ne sprijinim colegii",
+          "programa": "Tehnici de comunicare eficientă în jocuri de mișcare (gesturi, semne, semnale); adoptarea unor serii de roluri pentru oferirea de sprijin necondiționat (acțiuni în perechi, grupuri mici, cu schimbarea rolurilor); ascultarea și acceptarea opiniilor celorlalți; 2.1 sarcini de colaborare; evitarea/medierea conflictelor",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-joc-miscare-roluri-victorie-infrangere",
+          "titlu": "Căpitan, arbitru, starter: regulile echipei; acceptăm victoria și înfrângerea",
+          "programa": "Responsabilitățile rolurilor de conducere (supravegherea respectării regulilor și a ordinii); reguli de interacțiune inter-grup (respectarea echipei adverse, recunoașterea rezultatului întrecerii) – Remorcarea, Ancorăm corabia la mal, Între două focuri; 2.2 stabilirea rolurilor (căpitan de echipă, starter, arbitru, scorer); tragerea la sorți; felicitarea coechipierilor/adversarilor; autoanaliza randamentului propriu",
+          "competente": [
+            "2.2",
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Mișcare în timpul liber",
+      "domeniu": "Stil de viață activ",
+      "lectii": [
+        {
+          "id": "3-joc-miscare-joc-in-aer-liber",
+          "titlu": "Jocuri în aer liber, în timpul liber și în excursii",
+          "programa": "Jocuri de mișcare desfășurate în diferite anotimpuri, în aer liber (Derdelușul, Cărăușii, Țintașii iscusiți, Cursa pe numere); jocuri constituite spontan, în timpul liber, incluzând întrecerea între grupuri; jocuri pentru excursii, tabere, drumeții; ofertele școlilor și comunităților locale de practicare a activităților fizice; activități turistice",
+          "competente": [
+            "1.1",
+            "2.1"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Jocurile numite în titluri sunt exemplele din tabelul de conținuturi al programei (descrise în anexa „Descrierea jocurilor de mișcare”); învățătorul poate folosi și alte jocuri. Jocul „Măsurătorii” (deplasări cu numărarea pașilor și transport de obiecte) apare doar în tabel, fără descriere în anexă. Lecțiile animate pot prezenta regulile jocului, rolurile și comunicarea; regula programei „nu se vor utiliza jocuri care presupun eliminarea elevilor” trebuie respectată și în animații."
+}

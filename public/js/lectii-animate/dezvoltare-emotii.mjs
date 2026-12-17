@@ -1,7 +1,7 @@
 // Dezvoltare personală, clasa a II-a: Emoțiile – cum le recunosc și ce fac cu ele. Profesor: Inimi.
 import { rand, randCuv, cu, FINAL, coloanaCuv } from './comun.mjs';
 
-export const LECTIE = { id: 'dezvoltare-emotii', titlu: 'Emoțiile mele', icon: '💛', clasa: 2, materie: 'dezvoltare', mascota: 'inimi', catalog: '2-dezvoltare-emotii-2', joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'dezvoltare-emotii', titlu: 'Emoțiile mele', icon: '💛', clasa: 2, materie: 'dezvoltare', mascota: 'inimi', catalog: '2-dezvoltare-emotii-2', joc: '/games/quiz-arena/', programa: ['2-dezvoltare-emotii-si-comportamente'] };
 export const CAPITOLE = ['Pornim', 'Le recunoaștem', 'Ce facem', 'Regula'];
 
 const FETE = rand([['bucurie', '😊', 'bucurie'], ['tristete', '😢', 'tristețe'], ['frica', '😨', 'frică'], ['furie', '😠', 'furie']], 120, { m: 86 });

@@ -1,0 +1,300 @@
+{
+  "clasa": 4,
+  "materie": "istorie",
+  "disciplina": "Istorie",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "ISTORIE IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Noțiuni introductive",
+      "domeniu": "Trecutul și prezentul din jurul nostru",
+      "lectii": [
+        {
+          "id": "4-istorie-timpul-istoric",
+          "titlu": "Trecut și prezent: deceniu, secol, mileniu, epocă istorică. Axa timpului",
+          "programa": "Noțiuni introductive: trecut-prezent (mileniu, secol, deceniu, epocă istorică)",
+          "competente": [
+            "1.1",
+            "1.3"
+          ]
+        },
+        {
+          "id": "4-istorie-spatiul-surse-istorice",
+          "titlu": "Spațiul istoric și sursele istorice: harta, documente, obiecte, muzee",
+          "programa": "Noțiuni introductive: spațiu istoric, surse istorice",
+          "competente": [
+            "1.2",
+            "2.1",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Familia și comunitatea",
+      "domeniu": "Trecutul și prezentul din jurul nostru",
+      "lectii": [
+        {
+          "id": "4-istorie-familia",
+          "titlu": "Familia: trecutul familiei, arborele genealogic, sărbători și viața de zi cu zi",
+          "programa": "Familia: trecutul familiei, sărbători de familie, timpul liber, activitățile cotidiene",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "4-istorie-comunitatea-locala",
+          "titlu": "Comunitatea locală și națională: teritoriu, locuințe și viață cotidiană",
+          "programa": "Comunitatea locală și națională: teritoriu, locuințe și viață cotidiană",
+          "competente": [
+            "1.2",
+            "2.3"
+          ]
+        },
+        {
+          "id": "4-istorie-comunitatea-traditii-eroi",
+          "titlu": "Comunitatea: tradiții, sărbători, religie, monumente ale eroilor",
+          "programa": "Comunitatea locală și națională: tradiții, sărbători, religie, monumente ale eroilor",
+          "competente": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "4-istorie-minoritati",
+          "titlu": "Comunități ale minorităților pe teritoriul de azi al României",
+          "programa": "Comunități ale minorităților pe teritoriul de azi al României",
+          "competente": [
+            "4.2"
+          ]
+        },
+        {
+          "id": "4-istorie-copilaria",
+          "titlu": "Copilăria de ieri și de azi",
+          "programa": "Copilăria de ieri și de azi în comunitatea locală",
+          "competente": [
+            "2.3",
+            "4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Popoare și călători",
+      "domeniu": "Trecutul și prezentul din jurul nostru",
+      "lectii": [
+        {
+          "id": "4-istorie-popoare",
+          "titlu": "Popoare de ieri și de astăzi: unde trăiesc, ocupații, tradiții, sărbători",
+          "programa": "Popoare de ieri și de astăzi: localizare pe hartă, ocupații, tradiții, obiceiuri, sărbători (recomandat: dacii, romanii, grecii, galii, slavii, turcii, românii, francezii, ungurii, germanii, rușii, sârbii, bulgarii)",
+          "competente": [
+            "1.2",
+            "4.2"
+          ]
+        },
+        {
+          "id": "4-istorie-calatori",
+          "titlu": "Cunoașterea lumii prin călători: Marco Polo, Columb, Magellan și călători români",
+          "programa": "Cunoașterea lumii prin călători (recomandat: Marco Polo, Cristofor Columb, Magellan, Badea Cârțan, Spătarul Milescu, Emil Racoviță, Alexander Csoma de Korosi, exploratori ai secolului XX)",
+          "competente": [
+            "1.2",
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Antichitatea",
+      "domeniu": "Epoci, evenimente și personalități",
+      "lectii": [
+        {
+          "id": "4-istorie-dacii-in-scrierile-anticilor",
+          "titlu": "Dacii în legende și în scrierile anticilor (Herodot, Strabon)",
+          "programa": "Antichitatea: Legende și scrieri ale anticilor despre daci și romani (fragmente din Herodot, Strabon, Cassius Dio)",
+          "competente": [
+            "2.2",
+            "3.1"
+          ]
+        },
+        {
+          "id": "4-istorie-daci-si-romani",
+          "titlu": "Dacii și romanii: Decebal și Traian în scrierile lui Cassius Dio",
+          "programa": "Antichitatea: Legende și scrieri ale anticilor despre daci și romani (fragmente din Herodot, Strabon, Cassius Dio)",
+          "competente": [
+            "2.2",
+            "2.3",
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Evul Mediu",
+      "domeniu": "Epoci, evenimente și personalități",
+      "lectii": [
+        {
+          "id": "4-istorie-gelu-dragos-basarab",
+          "titlu": "Figuri legendare: Gelu, Dragoș, Basarab",
+          "programa": "Figuri legendare de voievozi, domnitori și conducători locali în opere literare și istorice (Gelu, Dragoș, Basarab ...)",
+          "competente": [
+            "3.2",
+            "4.1"
+          ]
+        },
+        {
+          "id": "4-istorie-mircea-iancu",
+          "titlu": "Mircea cel Bătrân și Iancu de Hunedoara",
+          "programa": "Figuri legendare de voievozi, domnitori și conducători locali în opere literare și istorice (... Mircea cel Bătrân, Iancu de Hunedoara ...)",
+          "competente": [
+            "3.2",
+            "4.1"
+          ]
+        },
+        {
+          "id": "4-istorie-vlad-stefan",
+          "titlu": "Vlad Țepeș și Ștefan cel Mare",
+          "programa": "Figuri legendare de voievozi, domnitori și conducători locali în opere literare și istorice (... Vlad Țepeș, Ștefan cel Mare ...)",
+          "competente": [
+            "3.2",
+            "4.1"
+          ]
+        },
+        {
+          "id": "4-istorie-mihai-viteazul",
+          "titlu": "Mihai Viteazul",
+          "programa": "Figuri legendare de voievozi, domnitori și conducători locali în opere literare și istorice (... Mihai Viteazul)",
+          "competente": [
+            "3.2",
+            "4.1"
+          ]
+        },
+        {
+          "id": "4-istorie-transilvania-medievala",
+          "titlu": "Transilvania – spațiu multietnic. Satul și orașul în Transilvania medievală",
+          "programa": "Transilvania - spațiu multietnic. Sat și oraș în Transilvania medievală",
+          "competente": [
+            "2.3",
+            "4.2"
+          ]
+        },
+        {
+          "id": "4-istorie-cronicari-minoritati",
+          "titlu": "Istorici și cronicari despre personalități ale minorităților",
+          "programa": "Istorici și cronicari despre personalități ale minorităților",
+          "competente": [
+            "2.2",
+            "4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Epoca modernă",
+      "domeniu": "Epoci, evenimente și personalități",
+      "lectii": [
+        {
+          "id": "4-istorie-cuza-unirea",
+          "titlu": "Alexandru Ioan Cuza și Unirea",
+          "programa": "Al.I. Cuza și Unirea",
+          "competente": [
+            "1.1",
+            "4.1"
+          ]
+        },
+        {
+          "id": "4-istorie-carol-independenta-davila",
+          "titlu": "Carol I și independența. Carol Davila",
+          "programa": "Carol I și independența, Carol Davila",
+          "competente": [
+            "1.1",
+            "4.1"
+          ]
+        },
+        {
+          "id": "4-istorie-eroi-primul-razboi",
+          "titlu": "Eroi ai Primului Război Mondial",
+          "programa": "Eroi ai Primului Război Mondial",
+          "competente": [
+            "4.1",
+            "4.3"
+          ]
+        },
+        {
+          "id": "4-istorie-ferdinand-marea-unire",
+          "titlu": "Ferdinand și Marea Unire",
+          "programa": "Ferdinand și Marea Unire",
+          "competente": [
+            "1.1",
+            "4.1"
+          ]
+        },
+        {
+          "id": "4-istorie-cumpana-mileniilor",
+          "titlu": "România la cumpăna dintre milenii",
+          "programa": "România la cumpăna dintre milenii",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cultură și patrimoniu",
+      "domeniu": "Cultură și patrimoniu",
+      "lectii": [
+        {
+          "id": "4-istorie-locuri-istorice-comunitate",
+          "titlu": "Locuri istorice din comunitate: mănăstiri, străzi și case istorice, monumente",
+          "programa": "Locuri istorice din comunitate: mănăstiri, străzi și case istorice din comunitate, monumente ale eroilor, monumente reprezentative ale comunităților etnice din România",
+          "competente": [
+            "1.2",
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-istorie-asezari-dacice-grecesti-romane",
+          "titlu": "Așezări și construcții dacice, grecești și romane. Orașele grecești de la Marea Neagră",
+          "programa": "Locuri cu importanță istorică pentru România: Așezări și construcții dacice, grecești si romane (orașele grecești de pe malul Mării Negre)",
+          "competente": [
+            "1.2",
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-istorie-castele-cetati",
+          "titlu": "Castele și cetăți martore ale evenimentelor istorice",
+          "programa": "Locuri cu importanță istorică pentru România: Castele și cetăți martore ale evenimentelor istorice",
+          "competente": [
+            "1.2",
+            "2.3"
+          ]
+        },
+        {
+          "id": "4-istorie-ctitorii",
+          "titlu": "Construcții religioase și ctitorii lor",
+          "programa": "Construcții religioase și ctitorii lor (recomandat: Mircea cel Bătrân, Ștefan cel Mare, Petru Rareș, Neagoe Basarab, Antim Ivireanu, Constantin Brâncoveanu)",
+          "competente": [
+            "2.1",
+            "4.1"
+          ]
+        },
+        {
+          "id": "4-istorie-unesco",
+          "titlu": "Monumente și locuri din România în patrimoniul UNESCO",
+          "programa": "Monumente și locuri incluse în patrimoniul UNESCO (recomandat: fortificațiile dacice din Munții Orăștie, așezările săsești cu biserici fortificate din Transilvania, orașul Sighișoara, bisericile de lemn din Maramureș, bisericile pictate din nordul Moldovei)",
+          "competente": [
+            "1.2",
+            "4.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa are 3 domenii: „Trecutul și prezentul din jurul nostru”, „Epoci, evenimente și personalități”, „Cultură și patrimoniu”. Mai multe teme sunt formulate general, iar programa cere alegerea a cel puțin unui conținut din listele „recomandate” (popoare, călători, voievozi, ctitori, UNESCO) – lecțiile folosesc aceste liste. Programa NU numește explicit Burebista sau Decebal: tema este „Legende și scrieri ale anticilor despre daci și romani” (Herodot, Strabon, Cassius Dio); personajele apar prin aceste surse. Voievozii au fost grupați câte doi. Cele 27 de lecții depășesc ținta de 6–8 pentru 1 oră/săpt. pentru că programa enumeră ~25 de teme distincte; anii „1859”/„1877”/„1918” nu apar în programă și nu au fost adăugați în titluri. Competențele sunt atribuite orientativ (programa nu leagă competențele de conținuturi)."
+}

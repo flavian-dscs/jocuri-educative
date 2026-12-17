@@ -155,7 +155,28 @@ test('testul de unitate: aceleași întrebări, rezultat pe fiecare copil, calif
     r = await inv('PUT', `/classes/${cls}/calificative`, { perioada: '2026-2027-m2', subject: 'matematica', calificative: { [elevi[2].id]: 'S' } });
     assert.equal(r.body.materii.find((m) => m.subject === 'matematica').elevi.find((e) => e.id === elevi[2].id).calificativ, 'S', 'schimbarea înlocuiește');
 
-    // alt învățător (altă școală) nu are acces
+    // harta greșelilor pe unități: elevul 3 greșește la scădere, clasa merge bine la adunare
+    const ins = (sid, lesson, ok, n) => {
+      for (let k = 0; k < n; k++) run("INSERT INTO answers (org_id, class_id, student_id, subject, lesson, cheie, prompt, correct) VALUES (?, ?, ?, 'matematica', ?, ?, ?, ?)", org, cls, sid, lesson, `${lesson}-${sid}-${k}`, `întrebarea ${k}`, k < ok ? 1 : 0);
+    };
+    ins(elevi[3].id, '2-matematica-scadere-0-100-cu', 1, 5);
+    ins(elevi[4].id, '2-matematica-scadere-0-100-cu', 4, 5);
+    ins(elevi[5].id, '2-matematica-adunare-0-100-cu', 1, 2);
+    r = await inv('GET', `/classes/${cls}/greseli?zile=30`);
+    assert.equal(r.status, 200);
+    assert.equal(r.body.zile, 30);
+    const um = r.body.materii[0];
+    assert.equal(um.subject, 'matematica', 'întâi materia la care se lucrează');
+    const ua = um.unitati.find((x) => x.cheie === unitate);
+    assert.ok(ua.n > 0);
+    assert.deepEqual(ua.elevi[elevi[3].id], { n: 5, procent: 20 });
+    assert.ok(ua.deAjutat.includes(elevi[3].id), 'sub 60% → de ajutat');
+    assert.ok(!ua.deAjutat.includes(elevi[4].id), '80% nu');
+    assert.ok(!ua.deAjutat.includes(elevi[5].id), 'prea puține răspunsuri');
+    assert.equal(ua.lectii.find((l) => l.id === '2-matematica-termen-necunoscut').animata.id, 'cl2-termen-necunoscut', 'lecția animată a lecției');
+    assert.ok(um.unitati.some((x) => x.n === 0), 'unitățile nelucrate apar și ele');
+
+
     const strain = sesiune();
     assert.equal((await strain('GET', `/teste/${t.id}`)).status, 401);
 

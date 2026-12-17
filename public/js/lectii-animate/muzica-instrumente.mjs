@@ -1,42 +1,48 @@
-// Muzică și mișcare, clasa a II-a: Familii de instrumente. Profesor: Noti.
-import { rand, cu, FINAL } from './comun.mjs';
+// Muzică și mișcare, clasa a II-a: Sunete muzicale instrumentale – toba, pianul, vioara.
+// Jocurile „Ghicește instrumentul!” și „De unde se aude?” (competențele 1.1 și 1.2). Profesor: Noti.
+// Sunetele instrumentelor sunt în /audio/sunete/instrumente/ (pasul le cântă după replică).
+import { cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'muzica-instrumente', titlu: 'Familiile instrumentelor', icon: '🎵', clasa: 2, materie: 'muzica', mascota: 'noti', catalog: '2-muzica-instrumente-2', joc: '/games/quiz-arena/' };
-export const CAPITOLE = ['Pornim', 'Trei familii', 'Pianul', 'Regula'];
+export const LECTIE = { id: 'muzica-instrumente', titlu: 'Ghicește instrumentul: toba, pianul, vioara', icon: '🎵', clasa: 2, materie: 'muzica', mascota: 'noti', catalog: '2-muzica-instrumente-2', joc: '/games/quiz-arena/', programa: ['2-muzica-ghiceste-instrumentul'] };
+export const CAPITOLE = ['Pornim', 'Ascultăm instrumentele', 'Ghicește instrumentul!', 'De unde se aude?', 'Regula'];
 
-const COARDE = { k: 'coarde', w: 'cu coarde', box: true, m: 24, x: 110, y: 40 };
-const SUFLAT = { k: 'suflat', w: 'de suflat', box: true, m: 24, x: 312, y: 40 };
-const PERC = { k: 'perc', w: 'de percuție', box: true, m: 24, x: 514, y: 40 };
-const VIOARA = { k: 'vioara', e: '🎻', l: 'vioara', x: 70, y: 150, m: 72 };
-const CHITARA = { k: 'chitara', e: '🎸', l: 'chitara', x: 160, y: 150, m: 72 };
-const TROMPETA = { k: 'trompeta', e: '🎺', l: 'trompeta', x: 262, y: 150, m: 72 };
-const SAXOFON = { k: 'saxofon', e: '🎷', l: 'saxofonul', x: 366, y: 150, m: 72 };
-const TOBA = { k: 'toba', e: '🥁', l: 'toba', x: 514, y: 150, m: 80 };
-const TOATE = [COARDE, VIOARA, CHITARA, SUFLAT, TROMPETA, SAXOFON, PERC, TOBA];
+const S = (f) => `instrumente/${f}.mp3`;
+const TOBA = { k: 'toba', e: '🥁', l: 'toba', x: 140, y: 150, m: 100 };
+const PIAN = { k: 'pian', e: '🎹', l: 'pianul', x: 312, y: 150, m: 100 };
+const VIOARA = { k: 'vioara', e: '🎻', l: 'vioara', x: 484, y: 150, m: 100 };
+const TREI = [TOBA, PIAN, VIOARA];
+const ASCUNS = [{ k: 'ochi', e: '🙈', x: 312, y: 110, m: 110 }, { k: 'ureche', e: '👂', l: 'ascultă bine', x: 312, y: 250, m: 70 }];
+const STANGA = { k: 'st', w: '⬅️ stânga', box: true, m: 30, x: 150, y: 200 };
+const DREAPTA = { k: 'dr', w: 'dreapta ➡️', box: true, m: 30, x: 474, y: 200 };
+const VAR = ['toba', 'pianul', 'vioara'];
 
 export const PASI = [
-  { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Noti. Azi cunoaștem instrumentele muzicale și familiile lor!' },
-  { c: 'C', poza: 'gandeste', t: 'Instrumentele au și ele familii?' },
-  { cap: 1, c: 'B', poza: 'arata', t: 'Da! Le grupăm după cum scot sunetul. Prima familie: instrumentele cu coarde. Vioara și chitara cântă când ciupim sau frecăm corzile.', s: { obiecte: [COARDE, VIOARA, CHITARA] } },
-  { c: 'B', poza: 'arata', t: 'A doua familie: instrumentele de suflat. Trompeta și saxofonul cântă când suflăm în ele.', s: { obiecte: [COARDE, VIOARA, CHITARA, SUFLAT, TROMPETA, SAXOFON] } },
-  { c: 'B', poza: 'arata', t: 'A treia familie: instrumentele de percuție. Toba cântă când o lovim cu bețele.', s: { obiecte: TOATE } },
-  { c: 'B', q: { text: 'Din ce familie face parte toba?', var: ['de percuție', 'de suflat', 'cu coarde'], corect: 'de percuție', bine: 'Corect! Toba este un instrument de percuție.', rau: 'Toba se lovește, deci este instrument de percuție.' }, s: { obiecte: cu(TOATE, 'toba', { lumina: true }) } },
-  { cap: 2, c: 'B', poza: 'arata', t: 'Și pianul are clape. Când apăsăm o clapă, un ciocănel mic lovește o coardă din interiorul lui.', s: { obiecte: [{ k: 'pian', e: '🎹', l: 'pianul', x: 312, y: 140, m: 120 }] } },
-  { c: 'C', poza: 'bucuros', t: 'Eu vreau să cânt la chitară!', s: { obiecte: [{ ...CHITARA, x: 312, y: 140, m: 110 }] } },
-  { c: 'B', poza: 'bucuros', t: 'Super alegere! Chitara este din familia instrumentelor cu coarde.' },
-  { c: 'B', q: { text: 'Care instrument este de suflat?', var: ['trompeta', 'chitara', 'toba'], corect: 'trompeta', bine: 'Bravo! În trompetă suflăm.', rau: 'Trompeta este instrumentul de suflat.' }, s: { obiecte: [] } },
-  { c: 'B', q: { text: 'Cum cântă vioara?', var: ['cu arcușul', 'suflând', 'lovind-o'], corect: 'cu arcușul', bine: 'Exact! Frecăm corzile viorii cu arcușul.', rau: 'La vioară, frecăm corzile cu arcușul.' }, s: { obiecte: [{ ...VIOARA, x: 312, y: 140, m: 110 }] } },
-  { cap: 3, c: 'B', poza: 'arata', t: 'Ține minte cele trei familii de instrumente!', s: { obiecte: [], card: { titlu: '⭐ Familiile instrumentelor', randuri: ['Cu coarde: vioara, chitara', 'De suflat: trompeta, saxofonul', 'De percuție: toba'] } } },
+  { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Noti. Azi ascultăm trei instrumente muzicale: toba, pianul și vioara.', s: { obiecte: TREI } },
+  { c: 'C', poza: 'gandeste', t: 'Și o să le recunosc doar după sunet?' },
+  { cap: 1, c: 'B', poza: 'arata', t: 'Da! Mai întâi le ascultăm pe rând. Aceasta este toba. Ascultă!', sunet: S('toba'), s: { obiecte: cu(TREI, 'toba', { lumina: true }) } },
+  { c: 'B', poza: 'arata', t: 'Toba bate ritmul: bum, bum, bum! O lovim cu bețele.' },
+  { c: 'B', poza: 'arata', t: 'Acesta este pianul. Apăsăm clapele și se aude așa:', sunet: S('pian'), s: { obiecte: cu(TREI, 'pian', { lumina: true }) } },
+  { c: 'B', poza: 'arata', t: 'Și aceasta este vioara. Frecăm corzile cu arcușul, iar ea cântă lin, ca o voce.', sunet: S('vioara'), s: { obiecte: cu(TREI, 'vioara', { lumina: true }) } },
+  { c: 'C', poza: 'bucuros', t: 'Fiecare are sunetul lui! Pe toate le recunosc!' },
+  { cap: 2, c: 'B', poza: 'arata', t: 'Atunci jucăm „Ghicește instrumentul!”. Închide ochii și ascultă bine.', s: { obiecte: ASCUNS } },
+  { c: 'B', q: { text: '🔊 Ce instrument ai auzit?', rostit: 'Ascultă! Ce instrument ai auzit?', sunet: S('pian'), var: VAR, corect: 'pianul', bine: 'Bravo! Ai auzit pianul.', rau: 'A fost pianul. Ascultă-i notele clare, de la clape.' } },
+  { c: 'B', q: { text: '🔊 Ce instrument ai auzit acum?', rostit: 'Ascultă din nou! Ce instrument ai auzit acum?', sunet: S('toba'), var: VAR, corect: 'toba', bine: 'Corect! Toba face bum, bum!', rau: 'A fost toba. Bate ritmul: bum, bum!' } },
+  { c: 'B', q: { text: '🔊 Și acum?', rostit: 'Și acum? Ce instrument ai auzit?', sunet: S('vioara'), var: VAR, corect: 'vioara', bine: 'Excelent! Vioara cântă lin, cu arcușul.', rau: 'A fost vioara. Ea cântă lin, ca o voce.' } },
+  { cap: 3, c: 'B', poza: 'arata', t: 'Acum alt joc: „De unde se aude?”. Sunetul vine din stânga sau din dreapta. Ascultă!', s: { obiecte: [STANGA, DREAPTA, { ...ASCUNS[1], y: 110 }] } },
+  { c: 'B', q: { text: '🔊 De unde se aude toba?', rostit: 'De unde se aude toba?', sunet: S('toba-stanga'), var: ['din stânga', 'din dreapta'], corect: 'din stânga', bine: 'Da! Toba s-a auzit din stânga.', rau: 'Toba s-a auzit din stânga. Mai ascultă o dată!' }, s: { obiecte: [STANGA, DREAPTA] } },
+  { c: 'B', q: { text: '🔊 De unde se aude pianul?', rostit: 'Și pianul? De unde se aude?', sunet: S('pian-dreapta'), var: ['din stânga', 'din dreapta'], corect: 'din dreapta', bine: 'Corect! Pianul s-a auzit din dreapta.', rau: 'Pianul s-a auzit din dreapta.' }, s: { obiecte: [STANGA, DREAPTA] } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: fiecare instrument are sunetul lui, iar urechile ne spun și de unde vine.', s: { obiecte: [], card: { titlu: '⭐ Ghicește instrumentul!', randuri: ['Toba: bum, bum! O lovim cu bețele', 'Pianul: note clare, de la clape', 'Vioara: cântă lin, cu arcușul'] } } },
   FINAL,
 ];
 
 export function exercitii() {
-  const e = (q, rostit, corect, alte) => ({ q, rostit, var: [corect, ...alte], corect, ajutor: 'Coarde: vioara, chitara. Suflat: trompeta, saxofonul. Percuție: toba.' });
+  const e = (q, rostit, corect, alte, sunet) => ({ q, rostit, var: [corect, ...alte], corect, sunet, ajutor: 'Toba bate ritmul, pianul are note clare, vioara cântă lin, cu arcușul.' });
   return [
-    e('🎸 Chitara este un instrument...', 'Chitara este un instrument...', 'cu coarde', ['de suflat', 'de percuție']),
-    e('🎺 Trompeta este un instrument...', 'Trompeta este un instrument...', 'de suflat', ['cu coarde', 'de percuție']),
-    e('🥁 Toba este un instrument...', 'Toba este un instrument...', 'de percuție', ['de suflat', 'cu coarde']),
-    e('🎻 Vioara este un instrument...', 'Vioara este un instrument...', 'cu coarde', ['de percuție', 'de suflat']),
-    e('Ce instrument are clape?', 'Ce instrument are clape?', 'pianul', ['toba', 'trompeta']),
+    e('🔊 Ce instrument ai auzit?', 'Ascultă! Ce instrument ai auzit?', 'toba', ['pianul', 'vioara'], S('toba')),
+    e('🔊 Ce instrument ai auzit?', 'Ascultă! Ce instrument ai auzit?', 'pianul', ['toba', 'vioara'], S('pian')),
+    e('🔊 Ce instrument ai auzit?', 'Ascultă! Ce instrument ai auzit?', 'vioara', ['toba', 'pianul'], S('vioara')),
+    e('Ce instrument are clape?', 'Ce instrument are clape?', 'pianul', ['toba', 'vioara']),
+    e('La ce instrument folosim arcușul?', 'La ce instrument folosim arcușul?', 'vioara', ['toba', 'pianul']),
+    e('Ce instrument lovim cu bețele?', 'Ce instrument lovim cu bețele?', 'toba', ['vioara', 'pianul']),
   ];
 }

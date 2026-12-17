@@ -1,7 +1,7 @@
 // Limba română, clasa a II-a: Cuvinte cu sens opus (antonime). Profesor: Bipo.
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'romana-antonime', titlu: 'Cuvinte cu sens opus', icon: '📖', clasa: 2, materie: 'romana', mascota: 'bipo', catalog: '2-romana-antonime', joc: '/games/academia-cuvintelor/' };
+export const LECTIE = { id: 'romana-antonime', titlu: 'Cuvinte cu sens opus', icon: '📖', clasa: 2, materie: 'romana', mascota: 'bipo', catalog: '2-romana-antonime', joc: '/games/academia-cuvintelor/', programa: ['2-romana-sens-opus'] };
 export const CAPITOLE = ['Pornim', 'Antonimele', 'Încearcă tu', 'Regula'];
 
 const ZI = rand([['zi', '☀️', 'zi'], ['noapte', '🌙', 'noapte']], 110, { m: 96 });

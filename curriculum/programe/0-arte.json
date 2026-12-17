@@ -1,0 +1,195 @@
+{
+  "clasa": 0,
+  "materie": "arte",
+  "disciplina": "Arte vizuale și abilități practice",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 2,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "37_AVAB_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/37_AVAB_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Descoperim limbajul imaginilor",
+      "domeniu": "Explorarea mesajelor vizuale",
+      "lectii": [
+        {
+          "id": "0-arte-ce-spune-imaginea",
+          "titlu": "Ce ne spune o imagine? Povestim cu ajutorul desenului",
+          "programa": "1.1 Sesizarea semnificației unui mesaj vizual simplu, exprimat prin desen/pictură/modelaj/colaj/film/desen animat, care reflectă un context familiar; povestirea unui eveniment cu ajutorul desenului, picturii, modelajului, colajului",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-arte-linia-punctul-culoarea-in-jur",
+          "titlu": "Linii, puncte, culori și forme în jurul nostru",
+          "programa": "1.2 Identificarea liniei, a punctului, a culorii și a formei în ipostaze familiare, în spațiul înconjurător: precizarea culorilor obiectelor personale, recunoașterea diferitelor tipuri de linii și puncte, jocuri de sortare după formă, culoare (Desen – elemente de limbaj plastic: linia, punctul, forma, fără terminologie)",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "0-arte-materialele-sortam",
+          "titlu": "Materialele din jur: le pipăim și le sortăm",
+          "programa": "2.1 Observarea unor caracteristici simple ale materialelor întâlnite în mediul familiar: textura, culoarea, dimensiunea, forma, grosimea; gruparea materialelor după criterii date (jocul „Cenușăreasa”); jocul „Săculețul fermecat”",
+          "competente": [
+            "2.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "0-arte-lucrari-de-arta-mestesuguri",
+          "titlu": "Lucrări de artă și meșteșuguri: ce reprezintă, cine le-a făcut, cum?",
+          "programa": "1.3 Manifestarea curiozității față de explorarea de mesaje artistice simple: expunerea, observarea și analizarea unor lucrări artistice și meșteșugărești (ce reprezintă, cine le-a realizat, când, cum, în ce scop?); observarea modului diferit de ilustrare a aceluiași subiect – „Autoportret” prin desen, pictură, modelaj, colaj",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Desen",
+      "domeniu": "Desen",
+      "lectii": [
+        {
+          "id": "0-arte-tinem-corect-instrumentele",
+          "titlu": "Cum ținem creionul și pensula; grija pentru instrumente",
+          "programa": "2.4 Utilizarea corectă a instrumentelor de lucru: copilul ține corect creionul, pensula, aparatul foto; exersarea modului de îngrijire/păstrare a instrumentelor și materialelor de lucru (Desen – materiale și instrumente: hârtie, creion grafit, creioane colorate)",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "0-arte-linia-modulata-decoratii",
+          "titlu": "Desenăm cu linii: linia modulată, repetiția, decorații simple",
+          "programa": "Desen – tehnici de lucru: linie modulată, repetiție; sugestii de creații: desen liber, decorații simple; 2.2 folosirea liniei cu scop de contur și cu scop decorativ în aplicații/compoziții liber alese",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Pictură",
+      "domeniu": "Pictură",
+      "lectii": [
+        {
+          "id": "0-arte-pata-de-culoare",
+          "titlu": "Pata de culoare: pictăm cu pensula, cu degetul, prin stropire și suflare",
+          "programa": "Pictură – tehnici de lucru: pensulație, pulverizare; elemente de limbaj plastic: pata; 2.2 compoziții folosind culori la alegere și tehnici improvizate: stropire, suflare, dactilopictură",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-arte-amprentare-stampilare",
+          "titlu": "Amprentare, ștampilare și tamponare cu frunze, fructe și legume",
+          "programa": "Pictură – tehnici de lucru: amprentare, ștampilare, tamponare; 2.2 ștampilare, tragere și zgâriere, amprentare cu frunze, fructe, legume, obținerea formelor spontane prin presarea hârtiei",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Modelaj",
+      "domeniu": "Modelaj",
+      "lectii": [
+        {
+          "id": "0-arte-plastilina",
+          "titlu": "Modelăm plastilina: presare și modelare liberă",
+          "programa": "Modelaj – plastilină; tehnici: presare, modelare liberă; elemente de limbaj plastic: formă; sugestii: obiecte decorative, figurine; 2.4 modelarea plastilinei, a lutului; formularea de întrebări simple despre cele observate",
+          "competente": [
+            "2.4",
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Colaj",
+      "domeniu": "Colaj",
+      "lectii": [
+        {
+          "id": "0-arte-transformam-hartia",
+          "titlu": "Transformăm hârtia: mototolim, rupem, îndoim, răsucim",
+          "programa": "Colaj – tehnici de lucru: mototolire, rupere, tăiere, îndoire, răsucire; 2.4 identificarea unei operații simple la care a fost supus un material, prin comparare cu starea inițială (jocul „Spune ce observi”: hârtie ruptă, tăiată, mototolită, îndoită, lipită)",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "0-arte-decupare-colaj",
+          "titlu": "Decupăm după contur și lipim: primul colaj",
+          "programa": "Colaj – materiale: foarfece, lipici, fire, mărgele, hârtie; tehnici: decupare după contur, lipire; elemente de limbaj plastic: formă, volum; 2.3 utilizarea unor tehnici simple de îndoire, pliere, înșirare, răsucire, lipire, rupere, tăiere, decupare după contur",
+          "competente": [
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Confecții și jucării",
+      "domeniu": "Confecții și jucării",
+      "lectii": [
+        {
+          "id": "0-arte-origami-tangram-jucarii",
+          "titlu": "Origami și tangram: morișca, bărcuța, puzzle-ul",
+          "programa": "Confecții și jucării – tehnici de lucru: origami, tangram; 2.3 confecționarea de jocuri și jucării simple – „Morișca”, „Bărcuța”, „Cubul”, „Puzzle”, „Cărți de joc”, „Loto cu imagini”",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "0-arte-fire-margele-cusut",
+          "titlu": "Fire, mărgele și noduri: înșirare, croit și cusut",
+          "programa": "Confecții și jucării – tehnici: croit, cusut; elemente de limbaj plastic: punct, linie, nod, formă; sugestii: obiecte decorative și de îmbrăcăminte pentru păpuși; 2.4 înșirarea mărgelelor, tăierea firelor și a materialului textil, confecționarea de obiecte prin tehnici simple: „Rochița păpușii”, „Pălăria”, „Batista”",
+          "competente": [
+            "2.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Foto-film",
+      "domeniu": "Foto-film",
+      "lectii": [
+        {
+          "id": "0-arte-fotografia-filmul",
+          "titlu": "Privim fotografii și filme; facem prima fotografie",
+          "programa": "Foto-film – aparate de redare și înregistrare (telefon, aparat foto, PC, tabletă); sugestii: vizionarea unor filme și fotografii, realizarea unor fotografii; 1.3 vizionarea unor fragmente din filme de desene animate cu caracter educativ și formularea de răspunsuri la întrebări legate de mesaj",
+          "competente": [
+            "1.3",
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Creații pentru ocazii și povești",
+      "domeniu": "Activități integrate",
+      "lectii": [
+        {
+          "id": "0-arte-felicitari-cadouri",
+          "titlu": "Felicitări și cadouri pentru cei dragi",
+          "programa": "2.2 realizarea unor cadouri, felicitări pentru cei dragi și explicarea alegerilor făcute („Decorez un globuleț pentru prietenul meu deoarece…”); 2.5 exprimarea utilității obiectelor realizate prin efort propriu; expoziții „Mărțișor”, „Paști”, „Crăciun”",
+          "competente": [
+            "2.2",
+            "2.5"
+          ]
+        },
+        {
+          "id": "0-arte-papusi-poveste",
+          "titlu": "Păpuși pe băț și pe deget pentru o poveste",
+          "programa": "2.6 Participarea la activități integrate: realizarea de scurte dramatizări (fragmente din povești) cu ajutorul păpușilor pe băț, pe deget sau pe mână; ilustrarea unei povești cunoscute prin desen sau prin cântec",
+          "competente": [
+            "2.6"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa CP–II grupează conținuturile pe domeniile Desen, Pictură, Confecții și jucării, Modelaj, Colaj, Foto-film (nota de prezentare mai numește „Textile și hârtie” și „Construcții”, dar tabelul de conținuturi folosește denumirile de mai sus). La CP elementele de limbaj plastic (linia, punctul, forma) se lucrează „fără terminologie”, deci lecțiile animate nu trebuie să ceară definiții. Competențele 1.x nu au conținuturi proprii în tabel; le-am legat de lecțiile de explorare (unitatea 1). Am păstrat câte 1–2 lecții pentru fiecare din cele 6 domenii."
+}

@@ -1,0 +1,141 @@
+{
+  "clasa": 2,
+  "materie": "ora-de-fotbal",
+  "disciplina": "Ora de fotbal",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 1 la OMEC nr. 4442/30.06.2025",
+    "fisier": "Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2025/07/Optional-Ora-de-fotbal-Monitorul-Oficial-Partea-I-nr.-634Bis.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Corpul în efort și protecția",
+      "domeniu": "Indici somato-funcționali",
+      "lectii": [
+        {
+          "id": "2-ora-de-fotbal-inima-respiratia-efort",
+          "titlu": "Ce se întâmplă cu inima și respirația când alergăm; segmentele corpului și mișcările lor",
+          "programa": "1.1 Determinarea indicilor morfo-funcționali proprii: observarea reacțiilor cardio-vasculare și respiratorii în timpul efortului; identificarea principalelor segmente ale corpului și mișcările specifice ale acestora",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-ora-de-fotbal-incalzirea-siguranta",
+          "titlu": "Încălzirea înainte de joc, atenuarea șocurilor și protejarea colegilor",
+          "programa": "Protecție individuală: modalități de atenuare a șocurilor; cunoștințe teoretice despre importanța „încălzirii”, tehnicile de acordare reciprocă a ajutorului/sprijinului în execuții; măsuri de protejare individuală a colegilor/partenerilor",
+          "competente": [
+            "1.1",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Tehnica jocului",
+      "domeniu": "Elemente și procedee tehnice de bază",
+      "lectii": [
+        {
+          "id": "2-ora-de-fotbal-lovirea-mingii-trei-feluri",
+          "titlu": "Trei feluri de a lovi mingea: latul, șiretul plin și exteriorul labei",
+          "programa": "Lovirea mingii cu piciorul: cu interiorul labei piciorului (latul), cu șiretul plin, cu exteriorul labei piciorului; proba de evaluare: lovirea mingii cu șiretul plin către un partener",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-ora-de-fotbal-preluarea-coapsa-piept",
+          "titlu": "Preluarea mingii cu coapsa și cu pieptul prin amortizare",
+          "programa": "Preluarea mingii: rostogolite cu interiorul labei piciorului; cu șiretul plin din amortizare; cu coapsa prin amortizare; cu pieptul prin amortizare",
+          "competente": [
+            "1.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-ora-de-fotbal-conducerea-printre-jaloane",
+          "titlu": "Conducerea mingii cu interiorul și cu șiretul plin, printre jaloane, urmată de șut",
+          "programa": "Conducerea mingii: cu interiorul labei piciorului, cu șiretul plin; Șutul la poartă de pe loc și din deplasare; proba de evaluare: conducerea mingii printre 3 jaloane aflate la 2 metri unul de celălalt, urmată de șutul la poartă din deplasare",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-ora-de-fotbal-protejarea-deposedarea",
+          "titlu": "Protejarea mingii cu corpul și cu interiorul labei; deposedarea prin atac din față",
+          "programa": "Protejarea mingii: cu corpul și interiorul labei piciorului; Deposedarea de minge: prin atac din față",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-ora-de-fotbal-portarul",
+          "titlu": "Jocul portarului: prinderea, repunerea și boxarea mingii",
+          "programa": "Jocul portarului: prinderea, repunerea și boxarea mingii",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Tactica: atac și apărare",
+      "domeniu": "Acțiuni tactice individuale, în atac și apărare",
+      "lectii": [
+        {
+          "id": "2-ora-de-fotbal-demarcajul-pasa",
+          "titlu": "Demarcajul și pasa: cum mă fac liber ca să primesc mingea",
+          "programa": "Acțiuni tactice de atac: individuale (demarcajul); colective (pasa); jocuri bilaterale cu temă",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-ora-de-fotbal-depasirea-adversarului",
+          "titlu": "Depășirea adversarului",
+          "programa": "Acțiuni tactice de atac: individuale (depășirea adversarului)",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-ora-de-fotbal-marcajul",
+          "titlu": "Marcajul: cum îmi urmăresc adversarul în apărare",
+          "programa": "Acțiuni tactice de apărare: individuale (marcajul); jocuri bilaterale cu temă și jocuri școală",
+          "competente": [
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Regulile și rolurile în joc",
+      "domeniu": "Prevederi regulamentare",
+      "lectii": [
+        {
+          "id": "2-ora-de-fotbal-faulturi-lovituri-libere",
+          "titlu": "Faulturile: lovitura liberă, lovitura de pedeapsă de la 7 m și cartonașele",
+          "programa": "Prevederi regulamentare: noțiuni de regulament specifice jocului de fotbal (faulturi și comportament incorect: lovitura liberă directă, lovitura de pedeapsă de la 7 metri, cartonașe galbene și roșii)",
+          "competente": [
+            "1.2",
+            "2.2"
+          ]
+        },
+        {
+          "id": "2-ora-de-fotbal-roluri-arbitru",
+          "titlu": "Rolurile în joc: responsabil de grupă, arbitru, arbitru de linie, scorer; acceptăm deciziile arbitrului",
+          "programa": "Reguli de comportament: relații de subordonare; caracteristicile rolurilor de responsabil de grupă și arbitru; comportamentul în concurs; 2.1 îndeplinirea prin rotație a unor roluri de conducere și de subordonare (component al unei echipe, arbitru de linie, scorer); 2.2 comunicare civilizată, medierea conflictelor, acceptarea deciziilor arbitrilor, încurajarea coechipierilor și felicitarea adversarilor",
+          "competente": [
+            "1.2",
+            "2.1",
+            "2.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa nu precizează numărul de ore; opționalele din curriculumul la decizia elevului au de regulă 1 oră/săptămână. Programa recomandă ca cel puțin jumătate din timp să fie joc bilateral; lecțiile animate acoperă doar ce se poate explica (reguli, indicații tehnice, tactică, igienă, fair-play). Programa nu conține istoria fotbalului, deci nu există lecție pe această temă. „Noțiuni de regulament specifice jocului de fotbal” apar identic la CP, I și II, iar regulamentul anexat (teren 40×20 m, porți 3×2 m, minge nr. 4, 5 jucători + portar, reprize 2×10 min, lovitura de pedeapsă de la 7 m, fără ofsaid) este comun celor trei clase; l-am distribuit progresiv: CP – terenul, mingea, echipele, golul; I – începerea jocului și repunerea mingii; II – faulturi, lovituri libere, lovitura de pedeapsă, cartonașe. Recapitularea procedeelor din clasa I (latul, șiretul plin, preluarea rostogolite) e inclusă în lecțiile clasei a II-a, unde programa le reia alături de cele noi (exteriorul labei, coapsa, pieptul, conducerea cu șiretul plin). Sursa: Monitorul Oficial al României, Partea I, nr. 634 bis/7.07.2025."
+}

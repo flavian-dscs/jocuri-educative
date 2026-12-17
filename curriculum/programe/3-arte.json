@@ -1,0 +1,195 @@
+{
+  "clasa": 3,
+  "materie": "arte",
+  "disciplina": "Arte vizuale și abilități practice",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 2,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "ARTE VIZ SI ABILIT PRACT III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Comunicarea prin imagini",
+      "domeniu": "Explorarea mesajelor vizuale",
+      "lectii": [
+        {
+          "id": "3-arte-comunicare-prin-imagine",
+          "titlu": "Comunicăm prin imagini: afișe, pliante, reclame",
+          "programa": "1.1 Recunoașterea unor mesaje comunicate prin imagini în contexte familiare: imaginea ca document; identificarea rolului mesajelor vizuale prin studierea de broșuri, pliante, albume de artă, filme, clipuri, reclame; întrebări privind diversitatea mesajelor exprimate prin publicitatea stradală",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-arte-patrimoniu-local",
+          "titlu": "Patrimoniul local: construcții, port, obiceiuri",
+          "programa": "1.1 discuții despre patrimoniul local: construcții reprezentative și ambient urban/rural, vestimentație, obiceiuri, colecții, obiecte de patrimoniu; 1.3 audierea de povestiri sau vizionarea de documentare despre artiști români cunoscuți",
+          "competente": [
+            "1.1",
+            "1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Desen",
+      "domeniu": "Desen",
+      "lectii": [
+        {
+          "id": "3-arte-linia-expresiva",
+          "titlu": "Linia expresivă: trasare, hașurare, schițe",
+          "programa": "Desen – tehnici de lucru: trasare, hașurare; elemente de limbaj plastic: punctul, linia, forma; 2.3 explorarea ipostazelor liniei în reprezentări grafice; exerciții de schițare, prin linie expresivă, a unor forme ușor de recunoscut",
+          "competente": [
+            "2.3",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Culoarea",
+      "domeniu": "Pictură",
+      "lectii": [
+        {
+          "id": "3-arte-culori-primare-binare",
+          "titlu": "Culorile primare și culorile binare",
+          "programa": "Pictură – elemente de limbaj plastic: culoarea (culori primare, culori binare); tehnici: amestecuri cromatice",
+          "competente": [
+            "1.2",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-arte-culori-calde-reci",
+          "titlu": "Culori calde și culori reci",
+          "programa": "Pictură – elemente de limbaj plastic: culoarea (culori reci, culori calde); 1.2 diferențierea caracteristicilor expresive ale elementelor de limbaj plastic în compoziții și în mediul înconjurător",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-arte-nuante-tonuri-griuri",
+          "titlu": "Nuanțe și tonuri; griuri colorate și neutre",
+          "programa": "Pictură – culoarea (nuanțe și tonuri); amestecuri cromatice și acromatice; 1.2 exerciții-joc de observare a culorilor și a griurilor colorate și neutre în spațiul înconjurător și în compoziții plastice",
+          "competente": [
+            "1.2",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-arte-transparenta-opacitate",
+          "titlu": "Transparență și opacitate: acuarelă, guașă, tempera",
+          "programa": "Pictură – tehnici specifice de aplicare a culorilor (efectul de transparență/opacitate); 2.1 exerciții de obținere a efectului de transparență sau opacitate prin tehnici ale culorilor de apă (acuarelă, guașe, tempera)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-arte-forme-spontane",
+          "titlu": "Forme spontane și dirijate: fuzionare, curgere, stropire, jet de aer, sfoară colorată",
+          "programa": "Pictură – obținere de forme spontane/dirijate prin: fuzionare, curgere liberă, stropire forțată, scurgere aderentă, dirijarea jetului de aer, sfoară colorată; 1.2 identificarea elementelor de expresie în forme plastice plane realizate prin aceste procedee",
+          "competente": [
+            "2.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "3-arte-monotipie-batik",
+          "titlu": "Monotipia și tehnica batik",
+          "programa": "Pictură – obținere de forme prin monotipie; 2.2 procedee de decorare: imprimarea cu materiale textile îmbibate cu culoare, plierea hârtiei, suprapunerea foliei de plastic, decolorarea cu pic, tehnica Batik (introducerea unei coli îndoite în culoare), dactilopictura",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Texturi și modelaj",
+      "domeniu": "Modelaj; Machete și modele",
+      "lectii": [
+        {
+          "id": "3-arte-texturi",
+          "titlu": "Texturi de suprafață: cum se simt și cum arată lucrurile",
+          "programa": "2.1 realizarea de texturi de suprafață folosind tehnici și materiale diferite; 2.4 explorarea relației dintre modul în care lucrurile se simt și modul în care arată (textura obiectelor naturale și fabricate); Machete și modele – elemente de limbaj plastic: texturi",
+          "competente": [
+            "2.1",
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-arte-modelaj-volum-plan",
+          "titlu": "Modelaj: volum, plan, linie",
+          "programa": "Modelaj – lut, cocă, plastilină; tehnici: modelare liberă, presare; elemente de limbaj plastic: volum, plan, linie; sugestii: obiecte decorative, figurine",
+          "competente": [
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Machete și modele",
+      "domeniu": "Machete și modele",
+      "lectii": [
+        {
+          "id": "3-arte-origami-tangram-quilling",
+          "titlu": "Hârtia: origami, tangram, quilling, colaj",
+          "programa": "Machete și modele – tehnici de lucru cu hârtie: Origami, Tangram, Quilling, colaj; forme plane și spațiale; 2.3 realizarea de produse din diferite tipuri de hârtie (carton, creponată, ondulată, cerată) cu scop decorativ, cu ocazia sărbătorilor",
+          "competente": [
+            "2.3",
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-arte-textile-croire-coasere",
+          "titlu": "Materiale textile: tăiere, croire, coasere, împletire",
+          "programa": "Machete și modele – tehnici cu materiale textile: împletire, tăiere, croire, coasere, lipire; 2.4 confecționarea unui costum din haine vechi (coaserea unui șiret sau a unei benzi pentru a realiza o mantie); schimbarea funcției unui articol de vestimentație",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-arte-reciclare-creativa",
+          "titlu": "Obiecte noi din materiale reciclabile",
+          "programa": "2.4 realizarea de produse (podoabe pom, jucării, obiecte de vestimentație, obiecte de decor) utilizând materiale reciclabile (hârtie, plastic, fire, doze de aluminiu); utilizarea tehnicilor tradiționale și moderne de reciclare a materialelor",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-arte-decoram-textil-ceramica",
+          "titlu": "Decorăm tricouri, sacoșe și ceramică",
+          "programa": "2.2 Realizarea de creații funcționale pe diferite suporturi: decorarea/personalizarea de tricouri și sacoșe prin pictare cu pigmenți-coloranți cu termofixare; decorarea unor seturi cană–farfurie și compoziții pe plăci de faianță; confecționarea de marionete/jocuri pentru clasă",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "3-arte-casa-mea-decoruri",
+          "titlu": "Casa pe care mi-aș dori-o; decoruri pentru serbare",
+          "programa": "2.5 realizarea de compoziții plastice, obiecte și machete după povești, poezii, cântece, teatru; imaginarea și schițarea unui complex cu o varietate de spații („casa pe care mi-aș dori-o”); schițarea și crearea de decoruri pentru serbări școlare",
+          "competente": [
+            "2.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Foto",
+      "domeniu": "Foto",
+      "lectii": [
+        {
+          "id": "3-arte-foto-forma-lumina-culoare",
+          "titlu": "Fotografia: forma, lumina și culoarea",
+          "programa": "Foto – elemente de limbaj: forma, lumina și culoarea; 1.3 asemănări și deosebiri dintre exprimarea în limbaj fotografic și limbajul artelor plastice pe aceeași temă; colecții de fotografii cu o temă dată; 2.5 fotografierea unor momente din evenimente și realizarea de albume, expoziții foto",
+          "competente": [
+            "1.3",
+            "2.5"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa III–IV (OMEN 5003/2014) are domeniile Desen, Pictură, Modelaj, Machete și modele, Foto. Culorile primare, binare (programa folosește „binare”, nu „secundare”), calde, reci, nuanțe și tonuri sunt listate identic la clasele a III-a și a IV-a; le-am pus ca lecții noi la clasa a III-a și ca aplicare (dominantă cromatică, tehnici mixte) la clasa a IV-a. Competențele 1.3 și 2.5 de la clasa a III-a nu au corespondent la clasa a IV-a. 17 lecții, ușor peste ținta de 12–16, pentru că programa clasei a III-a detaliază mult tehnicile picturii."
+}

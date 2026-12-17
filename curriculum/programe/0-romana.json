@@ -1,0 +1,384 @@
+{
+  "clasa": 0,
+  "materie": "romana",
+  "disciplina": "Comunicare în limba română",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 5,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "Lb romana P I II.pdf",
+    "url": "https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Ne cunoaștem și vorbim împreună",
+      "domeniu": "Comunicare orală",
+      "lectii": [
+        {
+          "id": "0-romana-salutul",
+          "titlu": "Bună dimineața! La revedere! Salutăm persoanele cunoscute",
+          "programa": "Acte de vorbire: a saluta persoane cunoscute; exersarea unor formule de salut, de adresare, prezentare și solicitare, adecvate contextului",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "0-romana-ne-prezentam",
+          "titlu": "Eu sunt...: mă prezint (nume, vârstă, familie)",
+          "programa": "Acte de vorbire: a se prezenta; formularea de mesaje despre sine (nume, vârstă, adresă), despre familie, colegi, animalul preferat, culoarea preferată",
+          "competente": [
+            "2.2",
+            "2.3"
+          ]
+        },
+        {
+          "id": "0-romana-ce-este-cine-este",
+          "titlu": "Ce este? Cine este? Numim obiecte și persoane",
+          "programa": "Acte de vorbire: a identifica un obiect, o persoană; alegerea cuvintelor potrivite pentru numirea și descrierea unor lucruri și evenimente familiare",
+          "competente": [
+            "2.2",
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-romana-te-rog-multumesc",
+          "titlu": "Te rog și mulțumesc: formulăm o rugăminte",
+          "programa": "Acte de vorbire: a formula o rugăminte; sesizarea utilizării formulelor specifice în situații concrete de tipul: invitație, urare, prezentarea unor scuze",
+          "competente": [
+            "2.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "0-romana-dialog-jocuri-jucarii",
+          "titlu": "Dialog despre jocuri și jucării",
+          "programa": "Dialogul. Formularea de întrebări și răspunsuri despre: jocuri și jucării",
+          "competente": [
+            "2.3",
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-romana-dialog-familie-prieteni-animale",
+          "titlu": "Dialog despre familie, prieteni și animale",
+          "programa": "Dialogul. Formularea de întrebări și răspunsuri despre: membrii familiei, prieteni, animale",
+          "competente": [
+            "2.3",
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-romana-dialog-igiena",
+          "titlu": "Dialog despre igienă: mâncăm sănătos, ne spălăm pe mâini",
+          "programa": "Dialogul. Formularea de întrebări și răspunsuri despre: reguli de igienă alimentară și personală",
+          "competente": [
+            "2.3",
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-romana-vorbim-clar",
+          "titlu": "Vorbim clar: onomatopee, numărători și jocuri de dicție",
+          "programa": "Pronunțarea clară a sunetelor și a cuvintelor în enunțuri simple: exerciții–joc de dicție, cântece, numărători ritmate; asocierea unor imagini sau obiecte cu onomatopeele corespunzătoare",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-romana-spunem-intrebam-ne-miram",
+          "titlu": "Spunem, întrebăm, ne bucurăm: același mesaj cu altă intonație",
+          "programa": "Reproducerea unui mesaj scurt cu schimbarea intonației, în funcție de intenția de comunicare (aserțiune, întrebare, exclamație, supărare, bucurie); reglarea tonului, volumului și vitezei vorbirii",
+          "competente": [
+            "2.1",
+            "2.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Ascultăm și povestim",
+      "domeniu": "Comunicare orală",
+      "lectii": [
+        {
+          "id": "0-romana-despre-ce-este-vorba",
+          "titlu": "Despre ce este vorba? Adevărat sau fals",
+          "programa": "Identificarea semnificației unui mesaj scurt, pe teme familiare, rostit clar și rar: selectarea unei imagini dintr-un set; aprecierea ca adevărate sau false a unor enunțuri scurte care testează înțelegerea textului audiat",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-romana-cine-ce-unde-cum",
+          "titlu": "Ascultăm povestea: Cine? Ce? Unde? Cum?",
+          "programa": "Identificarea unor informații variate dintr-un mesaj scurt: numirea personajului/ personajelor dintr-un fragment de poveste audiat; răspunsuri la cererea elementară de informații „Cine? Ce? Unde? Cum?”",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "0-romana-personajele",
+          "titlu": "Personajele poveștilor: cum sunt, ce fac",
+          "programa": "Identificarea a cel puțin două trăsături ale unor personaje de desene animate/ benzi desenate/ povești cunoscute; discuții privind comportamentul unor personaje",
+          "competente": [
+            "1.2",
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-romana-intai-apoi-la-sfarsit",
+          "titlu": "Întâi, apoi, la sfârșit: ordonăm întâmplările",
+          "programa": "Ordonarea propozițiilor pe baza unui suport intuitiv; repovestirea textului audiat, respectând succesiunea momentelor prezentate",
+          "competente": [
+            "1.1",
+            "3.2"
+          ]
+        },
+        {
+          "id": "0-romana-povestirea-dupa-imagini",
+          "titlu": "Povestim după imagini",
+          "programa": "Forme ale discursului oral: Povestirea după imagini; lectură după una sau mai multe ilustrații/ benzi desenate; continuarea unei povești pe baza imaginilor selectate",
+          "competente": [
+            "2.2",
+            "3.2",
+            "2.4"
+          ]
+        },
+        {
+          "id": "0-romana-ghicitori",
+          "titlu": "Ghicitori: descoperim mesajul ascuns",
+          "programa": "Decodificarea mesajului încifrat în ghicitori; formulare de răspunsuri la ghicitori; recunoașterea unui obiect prin formularea de întrebări despre caracteristicile acestuia („Cutiuța fermecată”)",
+          "competente": [
+            "1.1",
+            "2.1",
+            "2.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Propoziția, cuvântul, silaba, sunetul",
+      "domeniu": "Elemente de construcție a comunicării",
+      "lectii": [
+        {
+          "id": "0-romana-propozitia-cuvinte",
+          "titlu": "Propoziția și cuvintele: câte cuvinte am auzit?",
+          "programa": "Propoziția/ enunțul (fără teoretizări); numărarea cuvintelor dintr-un enunț scurt; „Pune pe masă atâtea jetoane câte cuvinte ai auzit”",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-romana-locul-cuvintelor",
+          "titlu": "Locul cuvintelor în propoziție",
+          "programa": "Stabilirea poziției sau succesiunii cuvintelor din propoziții orale de 3-4 cuvinte",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-romana-formulam-propozitii",
+          "titlu": "Formulăm propoziții după imagini",
+          "programa": "Formularea de propoziții cu suport intuitiv; combinarea unor propoziții simple prin folosirea unor cuvinte de legătură",
+          "competente": [
+            "2.2",
+            "2.4"
+          ]
+        },
+        {
+          "id": "0-romana-cuvantul",
+          "titlu": "Cuvântul: fiecare cuvânt înseamnă ceva",
+          "programa": "Vocabular: Cuvântul. Utilizarea cuvintelor noi în enunțuri adecvate; punerea în corespondență a unui cuvânt rostit cu imaginea potrivită; identificarea sensului unui cuvânt rostit",
+          "competente": [
+            "1.3",
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-romana-silabe",
+          "titlu": "Silabele: batem din palme",
+          "programa": "Fonetică: Despărțirea cuvintelor în silabe; rostirea cuvintelor pe silabe, în jocuri, cântece sau numărători ritmate",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-romana-una-doua-trei-silabe",
+          "titlu": "Cuvinte cu una, două sau trei silabe",
+          "programa": "Cuvinte alcătuite din una, două sau trei silabe, care nu conțin diftongi, triftongi sau grupurile de litere ce, ci, ge, gi, che, chi, ghe, ghi; sortarea jetoanelor după numărul de silabe",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-romana-sunetul-initial",
+          "titlu": "Cu ce sunet începe cuvântul?",
+          "programa": "Identificarea sunetului inițial dintr-un cuvânt; Sunete specifice limbii române; discriminarea sunetelor din natură și a sunetelor din cuvinte; identificarea, dintr-un șir, a cuvintelor care încep cu un anumit sunet",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-romana-sunetul-final",
+          "titlu": "Cu ce sunet se termină cuvântul?",
+          "programa": "Identificarea sunetului final dintr-un cuvânt; identificarea, dintr-un șir, a cuvintelor care se termină cu un anumit sunet; sortarea jetoanelor după sunetul final",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "0-romana-rime",
+          "titlu": "Cuvinte care rimează",
+          "programa": "Construirea de rime pornind de la cuvinte date",
+          "competente": [
+            "1.3",
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-romana-sens-asemanator",
+          "titlu": "Cuvinte cu sens asemănător",
+          "programa": "Vocabular: Cuvinte cu sens asemănător",
+          "competente": [
+            "1.3",
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-romana-sens-opus",
+          "titlu": "Cuvinte cu sens opus",
+          "programa": "Vocabular: Cuvinte cu sens opus",
+          "competente": [
+            "1.3",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cartea, literele de tipar și simbolurile",
+      "domeniu": "Citire/ lectură",
+      "lectii": [
+        {
+          "id": "0-romana-cartea",
+          "titlu": "Cartea: copertă, foaie, pagină, text, ilustrații",
+          "programa": "Cartea: Coperte, foaie, pagină, text, ilustrații; observarea (intuitivă) a cărților de diverse forme, dimensiuni; observarea amplasării imaginilor în raport cu textul",
+          "competente": [
+            "3.4"
+          ]
+        },
+        {
+          "id": "0-romana-litere-tipar-vocale",
+          "titlu": "Litere mari și mici de tipar: A a, E e, I i, O o, U u, Ă ă, Î î, Â â",
+          "programa": "Literele mici și mari de tipar; recunoașterea și numirea literelor mari și mici de tipar pe diferite suporturi; asocierea unor litere și sunete",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-romana-litere-tipar-consoane-1",
+          "titlu": "Litere de tipar (I): M, N, R, C, L, S, T, P, Ș, Ț",
+          "programa": "Literele mici și mari de tipar; recunoașterea și numirea literelor mari și mici de tipar; asocierea unor litere și sunete",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-romana-litere-tipar-consoane-2",
+          "titlu": "Litere de tipar (II): D, V, Z, B, F, G, H, J, X, K, Q, W, Y",
+          "programa": "Literele mici și mari de tipar; recunoașterea și numirea literelor mari și mici de tipar; asocierea unor litere și sunete",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-romana-etichete",
+          "titlu": "Citim cuvinte pe etichete și numele nostru",
+          "programa": "Citirea cuvintelor pe etichete asociate unor imagini sau obiecte; citirea globală a numelui scris cu litere de tipar; punerea în corespondență a unor cuvinte formate din 1-2 silabe cu imagini potrivite",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-romana-simboluri",
+          "titlu": "Simboluri din jurul nostru: metrou, intrare, ieșire, spital, trecere de pietoni",
+          "programa": "Simboluri uzuale din universul apropiat: metrou, intrare, ieșire, spital, trecere de pietoni; identificarea semnificației unor simboluri întâlnite în situații cotidiene (M – metrou, H – spital, I – informații, farmacie, semafor)",
+          "competente": [
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Pregătirea pentru scriere",
+      "domeniu": "Scriere/ redactare",
+      "lectii": [
+        {
+          "id": "0-romana-pozitia-la-scris",
+          "titlu": "Cum stăm la scris: sus, jos, stânga, dreapta pe foaie",
+          "programa": "Poziționarea corectă a suportului de scriere, în raport cu propriul corp; orientarea în spațiul scrierii, prin joc: sus, jos, dreapta, stânga; exersarea poziției corecte la scris; utilizarea corectă a instrumentelor de scris",
+          "competente": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "0-romana-linii-puncte-bastonase",
+          "titlu": "Elemente grafice: linii, puncte, bastonașe",
+          "programa": "Elemente grafice care intră în componența literelor de mână: linii, puncte, bastonașe",
+          "competente": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "0-romana-zale-bucle",
+          "titlu": "Elemente grafice: zale și bucle",
+          "programa": "Elemente grafice care intră în componența literelor de mână: zale, bucle",
+          "competente": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "0-romana-semiovale-ovale-nodulete",
+          "titlu": "Elemente grafice: semiovale, ovale, nodulețe",
+          "programa": "Elemente grafice care intră în componența literelor de mână: semiovale, ovale, nodulețe",
+          "competente": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "0-romana-desenam-litere-tipar",
+          "titlu": "Desenăm literele de tipar",
+          "programa": "Desenarea literelor de tipar; construirea literelor din plastilină, „fir” de hârtie; decorarea literelor mari și mici de tipar; trasarea literelor de tipar după contur dat sau prin unirea punctelor",
+          "competente": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "0-romana-scriem-cu-simboluri",
+          "titlu": "Scriem cu desene și simboluri",
+          "programa": "Simboluri neconvenționale folosite în exprimarea scrisă; „scrierea” unor bilețele cu mesaje diverse, folosind desene, simboluri; exprimarea răspunsului la anumite întrebări cu ajutorul desenului",
+          "competente": [
+            "4.3"
+          ]
+        },
+        {
+          "id": "0-romana-felicitarea",
+          "titlu": "Felicitarea",
+          "programa": "Scrierea funcțională folosind desene, simboluri: Felicitarea; confecționarea unor felicitări cu litere de tipar rupte sau decupate din reviste",
+          "competente": [
+            "4.2"
+          ]
+        },
+        {
+          "id": "0-romana-biletul",
+          "titlu": "Biletul",
+          "programa": "Scrierea funcțională folosind desene, simboluri: Biletul; „scrierea” unor bilețele folosind diferite semne, linii curbe, linii frânte și „citirea” mesajului",
+          "competente": [
+            "4.2",
+            "4.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa CP pune accent pe comunicarea orală, sunete, silabe, cuvinte, propoziții (fără teoretizări) și pregătirea pentru scris. Totuși, la Citire/lectură, conținuturile CP includ explicit „Literele mici și mari de tipar” (recunoaștere, asociere literă–sunet, citire globală pe etichete) și „Desenarea literelor de tipar”; literele de mână, majuscula, punctuația și scrierea propriu-zisă sunt abia la clasa I. Programa nu fixează ordinea literelor: gruparea în 3 lecții (vocale, consoane frecvente, restul) e a noastră. Intonația și onomatopeele vin din competența 2.1 (nu apar la Conținuturi). Lecțiile de dialog urmează lista de teme din Conținuturi."
+}

@@ -1,0 +1,194 @@
+{
+  "clasa": 0,
+  "materie": "dezvoltare",
+  "disciplina": "Dezvoltare personală",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 2,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "55_Dezvoltare personala_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Sunt școlar",
+      "domeniu": "Aspecte specifice ale organizării învățării și pregătirii pentru viață la școlarul mic",
+      "lectii": [
+        {
+          "id": "0-dezvoltare-sunt-scolar",
+          "titlu": "Sunt în clasa pregătitoare: orarul, pauzele, vacanțele",
+          "programa": "Reguli elementare ale noilor rutine specifice activității clasei pregătitoare; 3.1 discuții despre noile rutine (orar zilnic, orar săptămânal, pauze, vacanțe), despre statutul de preșcolar/școlar; teatru de marionete „Sunt în clasa pregătitoare”",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "0-dezvoltare-scoala-mea",
+          "titlu": "Școala mea: locuri, oameni și sarcinile mele în clasă",
+          "programa": "3.2 vizite în școală (biroul directorului, cancelaria, cabinetul de consiliere, toaleta, biblioteca, sala de sport, cabinetul medical); distribuirea și asumarea unor sarcini în clasă (aranjarea jucăriilor, udatul florilor, ștergerea tablei)",
+          "competente": [
+            "3.2",
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Cine sunt eu?",
+      "domeniu": "Autocunoaștere și stil de viață sănătos",
+      "lectii": [
+        {
+          "id": "0-dezvoltare-cine-sunt-eu",
+          "titlu": "Cine sunt eu? Trăsăturile mele fizice",
+          "programa": "Cine sunt eu? Trăsături fizice; 1.1 jocuri de identificare și denumire a trăsăturilor fizice (culoarea ochilor, lungimea părului, înălțimea, greutatea); autoportret; prezentarea fotografiei proprii la vârste diferite",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "0-dezvoltare-corpul-meu",
+          "titlu": "Corpul meu: părțile corpului și rolul lor",
+          "programa": "Schema corporală: alcătuirea și denumirea părților corpului; 1.1 desenarea conturului corpului în mărime naturală; vizualizarea în oglindă a elementelor corporale și denumirea acestora; povești despre părțile corpului și rolul acestora",
+          "competente": [
+            "1.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Igiena personală",
+      "domeniu": "Autocunoaștere și stil de viață sănătos",
+      "lectii": [
+        {
+          "id": "0-dezvoltare-obiecte-de-igiena",
+          "titlu": "Obiectele mele de igienă și spălarea mâinilor",
+          "programa": "Obiecte și activități zilnice de igienă personală; 1.2 jocuri de identificare a obiectelor de igienă personală și explicarea modului de folosire; spălarea mâinilor înainte de servirea mesei, după utilizarea toaletei; ghicitori, poezii, cântece despre obiecte de igienă",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "0-dezvoltare-ma-imbrac-singur",
+          "titlu": "Mă îmbrac singur: nasturi, fermoar, șireturi, hainele în ordine",
+          "programa": "1.2 activități practice de exersare a acțiunilor de îmbrăcare/dezbrăcare sau legarea șireturilor, ordonarea hainelor, aranjarea/împachetarea hainelor, închiderea fermoarului, nasturilor, în vederea dezvoltării independenței față de adult",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Emoțiile mele",
+      "domeniu": "Dezvoltare emoțională și socială",
+      "lectii": [
+        {
+          "id": "0-dezvoltare-bucurie-tristete",
+          "titlu": "Bucuria și tristețea",
+          "programa": "Emoții de bază denumite prin cuvinte (bucurie, tristețe, frică, furie) în activități/contexte familiare; 2.1 identificarea și denumirea emoțiilor personajelor din desene animate și povești („împăratul fericit”); completarea frazelor lacunare („Băiețelul a terminat de colorat un desen frumos și este… bucuros”)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-dezvoltare-frica-furie",
+          "titlu": "Frica și furia",
+          "programa": "Emoții de bază denumite prin cuvinte (frică, furie); 2.1 identificarea emoțiilor personajelor („cocoșul supărat, iedul fricos, albina curajoasă”); „Fetița a spart o cană și este… supărată”",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "0-dezvoltare-roata-emotiilor",
+          "titlu": "Roata emoțiilor: cum m-am simțit?",
+          "programa": "2.1 jocuri de tipul „Roata emoțiilor” pentru aprecierea emoțiilor în diferite situații: prima zi de școală, întâlnirea cu noii colegi, când este încurajat/certat de părinți, ziua de naștere, apariția unui nou membru în familie",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Comunicăm la școală",
+      "domeniu": "Dezvoltare emoțională și socială",
+      "lectii": [
+        {
+          "id": "0-dezvoltare-reguli-de-comunicare",
+          "titlu": "Reguli de comunicare în clasă: vorbim pe rând, ascultăm",
+          "programa": "Reguli de comunicare în activitatea școlară; 2.2 anunțarea răspunsului, așteptarea rândului, completarea răspunsurilor colegilor după ce aceștia au încheiat, exprimarea opiniei personale, criticarea ideii, nu a colegului; „vorbim pe rând, ascultăm activ, adresăm întrebări”",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "0-dezvoltare-cuvinte-politicoase",
+          "titlu": "Cuvintele politicoase și purtarea frumoasă cu colegii",
+          "programa": "Comunicarea cu colegii și cadrele didactice; 2.2 jocuri de rol cu marionete ilustrând modalități pozitive/negative de interacțiune verbală sau fizică: se ajută unii pe ceilalți, se exprimă politicos (te rog, mulțumesc), se întrerup, se lovesc, se împing; jetoane Da/Nu",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Prieteni și lucruri dragi",
+      "domeniu": "Dezvoltare emoțională și socială",
+      "lectii": [
+        {
+          "id": "0-dezvoltare-fiinte-obiecte-preferate",
+          "titlu": "Eu și prietenii mei; jucăria și animalul preferat",
+          "programa": "Ființe și obiecte preferate; caracteristicile acestora; 2.3 jocuri „Pot să te prezint eu?” (colegul, jucăria preferată, animalul preferat, activități preferate); jurnal în imagini „Eu și prietenul/prietenii mei”; „Prietenul secret”",
+          "competente": [
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Învățăm să învățăm",
+      "domeniu": "Aspecte specifice ale organizării învățării și pregătirii pentru viață la școlarul mic",
+      "lectii": [
+        {
+          "id": "0-dezvoltare-cum-ne-pregatim-sa-invatam",
+          "titlu": "Cum ne pregătim să învățăm: materialele, atenția, pauza",
+          "programa": "Tehnici simple care sprijină învățarea; reguli de organizare a învățării; 3.2 identificarea în imagini a organizării învățării: întreruperea jocului, pregătirea materialelor, concentrarea asupra sarcinilor, eliminarea surselor de perturbare a atenției, momente de relaxare",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "0-dezvoltare-orarul-meu",
+          "titlu": "Orarul meu în imagini",
+          "programa": "3.2 organizarea orarului prin lipirea imaginilor cu activitățile zilnice și săptămânale; personalizarea orarului (desen, colaj, pictură); desenarea momentelor specifice unei zile obișnuite de școală",
+          "competente": [
+            "3.2",
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Ce îmi place să fac",
+      "domeniu": "Aspecte specifice ale organizării învățării și pregătirii pentru viață la școlarul mic",
+      "lectii": [
+        {
+          "id": "0-dezvoltare-hobby-uri-talente",
+          "titlu": "Ce îmi place să fac? Hobby-uri și talente",
+          "programa": "Hobby-uri și activități preferate; 3.3 ghicitori, colaje despre hobby-uri: „Ce îmi place să fac?”; „Micul colecționar”; identificarea talentelor copiilor în muzică, dans, sport, desen, matematică, relaționare (cântat, desenat, sărit coarda, a fi curajos, a fi politicos)",
+          "competente": [
+            "3.3"
+          ]
+        },
+        {
+          "id": "0-dezvoltare-portofoliul-100-de-zile",
+          "titlu": "Portofoliul meu și primele 100 de zile de școală",
+          "programa": "Portofoliul personal cu rezultate/evidențe ale învățării; 3.3 albume, agende, portofolii cu activități preferate, aptitudini, realizări; 3.2 sărbătorirea primelor 100 de zile de școală prin desene, lucruri interesante învățate",
+          "competente": [
+            "3.3",
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa organizează conținuturile pe 3 domenii și 8 subdomenii; ordinea lecțiilor urmează începutul de an (rutine, școala) și apoi domeniile. Emoțiile de bază sunt patru (bucurie, tristețe, frică, furie) – le-am împărțit în două lecții plus „Roata emoțiilor”. Disciplina e centrată pe atitudini și abilități, nu pe definiții: lecțiile animate trebuie să pună copilul în situații, nu să ceară memorare."
+}

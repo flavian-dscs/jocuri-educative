@@ -1,0 +1,436 @@
+{
+  "clasa": 3,
+  "materie": "matematica",
+  "disciplina": "Matematică",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 4,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "MATEMATICA III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Numerele naturale de la 0 la 10 000",
+      "domeniu": "Numere și operații cu numere",
+      "lectii": [
+        {
+          "id": "3-matematica-numere-0-10000",
+          "titlu": "Numerele de la 1 000 la 10 000: formare, citire, scriere",
+          "programa": "Numerele naturale cuprinse între 0 - 10 000: formare, citire, scriere; citirea unui număr și scrierea numerelor de la 0 la 10 000 cu cifre / litere",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-matematica-ordine-cifre-descompunere",
+          "titlu": "Mii, sute, zeci și unități: compunerea și descompunerea numerelor",
+          "programa": "identificarea, într-un număr, a cifrei unităților / zecilor / sutelor / miilor; compunerea și descompunerea numerelor în / din mii, sute, zeci și unități; generarea unor numere mai mici decât 10 000 ale căror cifre îndeplinesc condiții date",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-matematica-comparare-ordonare-10000",
+          "titlu": "Compararea și ordonarea numerelor până la 10 000",
+          "programa": "comparare, ordonare; compararea unor numere mai mici sau egale cu 10 000 utilizând algoritmul de comparare; semnele <, >, =; precizarea succesorului și/sau a predecesorului unui număr; ordonarea crescătoare/descrescătoare",
+          "competente": [
+            "2.2",
+            "2.3",
+            "5.1"
+          ]
+        },
+        {
+          "id": "3-matematica-rotunjire-10000",
+          "titlu": "Rotunjirea numerelor la zeci, sute, mii",
+          "programa": "rotunjire; aproximarea (rotunjirea) numerelor naturale la diferite ordine; rotunjirea/aproximarea numerelor în contexte similare unor situații din viața cotidiană",
+          "competente": [
+            "2.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "3-matematica-cifre-romane-i-v-x",
+          "titlu": "Cifrele romane I, V, X",
+          "programa": "formarea, citirea, scrierea numerelor cu cifrele romane I, V, X; utilizarea cifrelor romane în situații uzuale (de exemplu, scrierea datei)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-matematica-siruri-reguli",
+          "titlu": "Șiruri de numere și modele repetitive: găsim regula",
+          "programa": "numărare crescătoare și descrescătoare din 1 în 1, din 2 în 2, din 3 în 3; identificarea regulii de construcție a unui șir de simboluri sau numere; generarea/completarea unor șiruri de simboluri sau de numere folosind o regulă dată",
+          "competente": [
+            "1.1",
+            "1.2",
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Adunarea și scăderea numerelor naturale de la 0 la 10 000",
+      "domeniu": "Numere și operații cu numere",
+      "lectii": [
+        {
+          "id": "3-matematica-adunare-scadere-0-1000",
+          "titlu": "Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin",
+          "programa": "efectuarea de adunări/scăderi de numere naturale, fără trecere și cu trecere peste ordin, în concentrul 0 – 1 000; descompunerea numerelor în concentrul 0 – 1 000, utilizând adunarea și scăderea",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-matematica-adunare-scadere-fara-trecere-10000",
+          "titlu": "Adunarea și scăderea până la 10 000, fără trecere peste ordin",
+          "programa": "Adunarea și scăderea numerelor naturale în concentrul 0 – 10 000, fără trecere peste ordin; utilizând algoritmi de calcul, descompuneri numerice",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-matematica-adunare-scadere-cu-trecere-10000",
+          "titlu": "Adunarea și scăderea până la 10 000, cu trecere peste ordin",
+          "programa": "Adunarea și scăderea numerelor naturale în concentrul 0 – 10 000, cu trecere peste ordin; efectuarea de adunări/scăderi cu trecere peste ordin, utilizând algoritmi de calcul",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-matematica-proprietati-adunare-proba",
+          "titlu": "Proprietățile adunării, proba și estimarea rezultatului",
+          "programa": "proprietăți ale adunării (comutativitate, asociativitate, element neutru); efectuarea probei operației de adunare, respectiv de scădere; estimarea rezultatului unui calcul din concentrul 0 – 10 000, fără efectuarea lui; tehnici de calcul rapid",
+          "competente": [
+            "2.4"
+          ]
+        },
+        {
+          "id": "3-matematica-numar-necunoscut",
+          "titlu": "Aflarea numărului necunoscut: metoda balanței și mersul invers",
+          "programa": "număr necunoscut: aflare prin diverse metode (metoda mersului invers, metoda balanței); aflarea unui termen necunoscut folosind metoda balanței sau prin efectuarea probei adunării/scăderii",
+          "competente": [
+            "1.2",
+            "2.4",
+            "5.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Înmulțirea numerelor naturale de la 0 la 10 000",
+      "domeniu": "Numere și operații cu numere",
+      "lectii": [
+        {
+          "id": "3-matematica-tabla-inmultirii-2-5",
+          "titlu": "Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10",
+          "programa": "înmulțirea a două numere de o cifră (tabla înmulțirii); rezolvarea de exerciții folosind tabla înmulțirii",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "3-matematica-tabla-inmultirii-6-9",
+          "titlu": "Tabla înmulțirii cu 6, 7, 8 și 9",
+          "programa": "înmulțirea a două numere de o cifră (tabla înmulțirii); rezolvarea de exerciții folosind tabla înmulțirii",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "3-matematica-proprietati-inmultire",
+          "titlu": "Proprietățile înmulțirii",
+          "programa": "proprietățile înmulțirii; utilizarea unor proprietăți ale înmulțirii în calcule; scrierea unui număr ca produs de doi sau trei factori",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "3-matematica-inmultire-10-100",
+          "titlu": "Înmulțirea cu 10 și cu 100",
+          "programa": "înmulțirea unui număr cu 10, 100",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "3-matematica-inmultire-cu-o-cifra",
+          "titlu": "Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră",
+          "programa": "înmulțirea a două numere dintre care unul este scris cu o cifră; efectuarea de înmulțiri între numere formate cu două sau trei cifre și numere formate cu o cifră; efectuarea probei",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "3-matematica-inmultire-doua-cifre",
+          "titlu": "Înmulțirea a două numere de două cifre",
+          "programa": "înmulțirea când factorii au cel puțin două cifre și rezultatul nu depășește 10.000; efectuarea de înmulțiri între numere formate cu două cifre; estimarea ordinului de mărime a rezultatului",
+          "competente": [
+            "2.5"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Împărțirea numerelor naturale de la 0 la 100",
+      "domeniu": "Numere și operații cu numere",
+      "lectii": [
+        {
+          "id": "3-matematica-impartirea-scadere-repetata",
+          "titlu": "Împărțirea: scădere repetată și operația inversă înmulțirii",
+          "programa": "Împărțirea numerelor naturale în concentrul 0 - 100 (exemplul de proiectare: împărțirea prin scădere repetată; împărțirea – ca operație inversă a înmulțirii)",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "3-matematica-tabla-impartirii",
+          "titlu": "Tabla împărțirii",
+          "programa": "împărțirea numerelor de două cifre la un număr de o cifră cu rest 0 (tabla împărțirii dedusă din tabla înmulțirii); rezolvarea de exerciții folosind tabla împărțirii; efectuarea probei unei operații de înmulțire/împărțire",
+          "competente": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "3-matematica-dublu-jumatate-sfert",
+          "titlu": "Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin",
+          "programa": "rezolvarea de exerciții de tipul: „Află produsul/ câtul/ jumătatea/ sfertul/ dublul etc.”; cuvinte care sugerează operații (de două ori mai mult, a distribuit în mod egal)",
+          "competente": [
+            "2.5",
+            "5.1",
+            "5.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Ordinea efectuării operațiilor și probleme",
+      "domeniu": "Numere și operații cu numere",
+      "lectii": [
+        {
+          "id": "3-matematica-ordinea-operatiilor",
+          "titlu": "Ordinea efectuării operațiilor și parantezele rotunde",
+          "programa": "Ordinea efectuării operațiilor și folosirea parantezelor rotunde; identificarea rolului parantezelor rotunde asupra rezultatului final al unui exercițiu",
+          "competente": [
+            "2.5",
+            "5.1"
+          ]
+        },
+        {
+          "id": "3-matematica-probleme-mai-multe-operatii",
+          "titlu": "Probleme cu două sau mai multe operații",
+          "programa": "Probleme care se rezolvă prin operațiile aritmetice cunoscute; rezolvarea de probleme cu operații de același ordin/ de ordine diferite; identificarea și analiza datelor din ipoteza unei probleme; verificarea rezultatelor",
+          "competente": [
+            "5.1",
+            "5.3"
+          ]
+        },
+        {
+          "id": "3-matematica-metoda-figurativa",
+          "titlu": "Metoda reprezentării grafice (figurativă)",
+          "programa": "Probleme care se rezolvă prin operațiile aritmetice cunoscute; metoda reprezentării grafice",
+          "competente": [
+            "2.5",
+            "5.3"
+          ]
+        },
+        {
+          "id": "3-matematica-compunere-probleme",
+          "titlu": "Compunem și transformăm probleme",
+          "programa": "transformarea unei probleme rezolvate prin schimbarea datelor numerice sau a întrebării; transformarea problemelor de adunare în probleme de scădere, a problemelor de înmulțire în probleme de împărțire și invers; formularea de probleme pornind de la situații concrete, reprezentări, exerciții",
+          "competente": [
+            "5.1",
+            "5.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Fracții subunitare și echiunitare cu numitorul mai mic sau egal cu 10",
+      "domeniu": "Numere și operații cu numere",
+      "lectii": [
+        {
+          "id": "3-matematica-diviziuni-intreg",
+          "titlu": "Părți ale întregului: doimea, treimea, sfertul… zecimea",
+          "programa": "diviziuni ale unui întreg: doime, treime, ..., zecime; reprezentări prin desene; identificarea unor fracții, utilizând suport concret sau desene (pizza, tort, măr, pâine, tablete de ciocolată)",
+          "competente": [
+            "2.1",
+            "5.1"
+          ]
+        },
+        {
+          "id": "3-matematica-fractia-numarator-numitor",
+          "titlu": "Fracția: numărătorul și numitorul; fracții subunitare și echiunitare",
+          "programa": "terminologie specifică: fracție, numitor, numărător; citirea și scrierea fracțiilor subunitare și a celor echiunitare; scrierea unor fracții subunitare pornind de la mulțimi de obiecte, de la un desen sau de la un text",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-matematica-comparare-fractii-acelasi-numitor",
+          "titlu": "Compararea și ordonarea fracțiilor cu același numitor",
+          "programa": "compararea, ordonarea fracțiilor subunitare cu același numitor; completarea numărătorului unei fracții cu respectarea unor condiții date (de exemplu, 3/7 ≤ □/7)",
+          "competente": [
+            "2.2",
+            "2.3"
+          ]
+        },
+        {
+          "id": "3-matematica-fractii-suma-intuitiv",
+          "titlu": "Fracții ca sumă de părți cu același numitor (intuitiv)",
+          "programa": "intuirea echivalenței unei fracții subunitare cu o sumă sau cu o diferență de fracții cu același numitor, cu ajutorul unor reprezentări grafice sau exemple familiare",
+          "competente": [
+            "2.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Elemente intuitive de geometrie",
+      "domeniu": "Elemente intuitive de geometrie",
+      "lectii": [
+        {
+          "id": "3-matematica-localizare-retea",
+          "titlu": "Rând, coloană și coordonate într-o rețea",
+          "programa": "Localizarea unor obiecte: coordonate într-o reprezentare grafică sub formă de rețea; realizarea și completarea unor tabele folosind cuvintele „rând” și „coloană”; jocuri de orientare în spațiu",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-matematica-punct-linii-segment",
+          "titlu": "Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment",
+          "programa": "Figuri geometrice: punct, linie dreaptă, linie frântă, linie curbă, semidreaptă, segment",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "3-matematica-unghiul",
+          "titlu": "Unghiul",
+          "programa": "Figuri geometrice: unghi; compararea unor unghiuri prin suprapunere",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "3-matematica-poligoane-cerc",
+          "titlu": "Poligoane (pătrat, dreptunghi, triunghi) și cercul",
+          "programa": "poligoane: pătrat, dreptunghi, triunghi; cerc; conturarea figurilor geometrice plane cu ajutorul instrumentelor de geometrie/șabloanelor; identificarea numărului de figuri dintr-un desen; gruparea după număr de laturi, de unghiuri",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "3-matematica-axa-simetrie",
+          "titlu": "Axa de simetrie",
+          "programa": "Axa de simetrie; identificarea, prin pliere, a axei/axelor de simetrie ale figurilor geometrice",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "3-matematica-perimetrul",
+          "titlu": "Perimetrul",
+          "programa": "Perimetrul; utilizarea unei formule de calcul (de exemplu: pentru calculul perimetrului)",
+          "competente": [
+            "1.2",
+            "3.2",
+            "4.2"
+          ]
+        },
+        {
+          "id": "3-matematica-corpuri-geometrice",
+          "titlu": "Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con",
+          "programa": "Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con (recunoaștere, identificarea unor elemente specifice: fețe, vârfuri, muchii); decuparea după contur a desfășurării unui corp geometric dat",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Unități și instrumente de măsură",
+      "domeniu": "Unități și instrumente de măsură",
+      "lectii": [
+        {
+          "id": "3-matematica-lungime-metrul",
+          "titlu": "Măsurarea lungimii: metrul, multiplii și submultiplii",
+          "programa": "Unități de măsură pentru lungime: metrul, cu submultiplii, multiplii; instrumente de măsură: riglă, metrul de tâmplărie, metrul de croitorie, ruleta; operații cu unitățile de măsură pentru lungime (fără transformări)",
+          "competente": [
+            "4.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "3-matematica-volum-litrul",
+          "titlu": "Măsurarea volumului lichidelor: litrul, multiplii și submultiplii",
+          "programa": "Unități de măsură pentru volumul lichidelor: litrul cu multiplii și submultiplii; operații cu unitățile de măsură pentru volumul lichidelor (fără transformări)",
+          "competente": [
+            "4.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "3-matematica-masa-kilogramul",
+          "titlu": "Măsurarea masei: kilogramul, cântarul și balanța",
+          "programa": "Unități de măsură pentru masă: kilogramul cu multiplii și submultiplii; instrumente de măsură: cântarul, balanța; operații cu unitățile de măsură pentru masă (fără transformări)",
+          "competente": [
+            "4.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "3-matematica-ceasul",
+          "titlu": "Ora și citirea ceasului",
+          "programa": "Unități de măsură pentru timp: ora (citirea ceasului); instrument de măsură: ceasul; alegerea unităților de măsură adecvate pentru a măsura durate de timp",
+          "competente": [
+            "4.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "3-matematica-zi-saptamana-an",
+          "titlu": "Ziua, săptămâna, anul: ordonăm evenimente în timp",
+          "programa": "Unități de măsură pentru timp: ziua, săptămâna, anul; ordonarea unor date în funcție de succesiunea derulării lor în timp (activități într-o zi/ săptămână)",
+          "competente": [
+            "4.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "3-matematica-banii",
+          "titlu": "Banii: leul și banul, euro și eurocentul",
+          "programa": "Unități de măsură monetare: leul și banul, euro și eurocentul; schimburi monetare echivalente în aceeași unitate monetară; identificarea și compararea valorilor monedelor și a bancnotelor",
+          "competente": [
+            "4.1",
+            "4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Organizarea și reprezentarea datelor",
+      "domeniu": "Organizarea și reprezentarea datelor",
+      "lectii": [
+        {
+          "id": "3-matematica-tabelul",
+          "titlu": "Tabelul: rând, coloană, celulă; sortarea datelor",
+          "programa": "tabel: rând, coloană, celulă a tabelului, date din tabel; date din tabele: sortare, extragere, ordonare; înregistrarea în tabele a observațiilor din investigații",
+          "competente": [
+            "5.2"
+          ]
+        },
+        {
+          "id": "3-matematica-grafice-cu-bare",
+          "titlu": "Graficul cu bare",
+          "programa": "grafice cu bare: construire, extragerea unor informații; identificarea datelor din grafice cu bare",
+          "competente": [
+            "5.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Text pdftotext clar. Ordinea urmează tabelul de conținuturi. La clasa a III-a: împărțirea doar în concentrul 0–100 (tabla împărțirii, rest 0); cifre romane doar I, V, X; fracții doar subunitare și echiunitare cu numitor ≤ 10, comparate doar cu același numitor; unitățile de măsură fără transformări; fără paralel/perpendicular, tipuri de unghiuri, arie, volum sau procente (sunt la clasa a IV-a). „Adunarea și scăderea 0–1 000” apare explicit în activitățile competenței 2.4, deci are o lecție proprie înainte de 0–10 000. „Fracții ca sumă” provine doar din activitățile 2.4 (intuitiv), nu din lista de conținuturi. 43 de lecții: puțin peste ținta orientativă, programa având multe conținuturi distincte."
+}

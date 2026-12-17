@@ -1,0 +1,192 @@
+{
+  "clasa": 2,
+  "materie": "muzica",
+  "disciplina": "Muzică și mișcare",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 2,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "document-2013-04-25-14689279-0-programa-muzica-miscare.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Cântăm și dirijăm",
+      "domeniu": "Cântare vocală",
+      "lectii": [
+        {
+          "id": "2-muzica-cantam-in-grup",
+          "titlu": "Cântăm în colectiv, în grupuri mici și individual",
+          "programa": "Cântarea vocală în colectiv, în grupuri mici și individual. Poziția, emisia naturală, tonul, semnalul de început, dicția, sincronizarea; 2.1 însușirea cântecelor pe traseul colectiv – grupuri mici – colectiv",
+          "competente": [
+            "2.1",
+            "1.4"
+          ]
+        },
+        {
+          "id": "2-muzica-dirijatul-intuitiv",
+          "titlu": "Dirijăm cântecul: dirijatul intuitiv",
+          "programa": "Mișcare pe muzică: dirijatul intuitiv; 2.1 interpretarea cântecelor însoțită de dirijarea cu ambele brațe, urmând o mișcare egală jos-sus",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-muzica-solist-cor-lant-dialog",
+          "titlu": "Solist și cor, lanț, dialog, grupe alternative",
+          "programa": "Interpretarea: Procedee armonico-polifonice (solist-cor, lanț, dialog, grupe alternative); 2.1 interpretarea cu solist și cor a cântecelor cu refren",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-muzica-auditia-interioara",
+          "titlu": "Cântăm în gând: audiția interioară",
+          "programa": "Ritmul: audiția interioară; 2.1 audiție interioară (un vers cântat cu vocea, un vers – în gând) însoțită de dirijat intuitiv sau cu acompaniamentul jucăriilor muzicale",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sunete și instrumente",
+      "domeniu": "Elemente de limbaj muzical – timbrul",
+      "lectii": [
+        {
+          "id": "2-muzica-ghiceste-instrumentul",
+          "titlu": "Ghicește instrumentul: toba, pianul, vioara. De unde se aude sunetul?",
+          "programa": "Timbrul: sunete din mediul înconjurător, sunete muzicale vocale, sunete muzicale instrumentale (toba, pianul, vioara); 1.2 Receptarea sunetelor emise de anumite instrumente muzicale și identificarea direcției de propagare a sunetului – jocul „Ghicește instrumentul!” (percuție, pian, vioară), jocul „De unde se aude?”; 1.1 jocul „Ghici de unde se aude sunetul?”",
+          "competente": [
+            "1.1",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Ritmul",
+      "domeniu": "Elemente de limbaj muzical – ritmul",
+      "lectii": [
+        {
+          "id": "2-muzica-lung-scurt-jetoane",
+          "titlu": "Sunet lung, sunet scurt: le arătăm cu jetoane",
+          "programa": "Ritmul: sunet lung/scurt; 2.3 Reprezentarea unor calități ale sunetelor prin semne convenționale – joc pentru diferențierea în cântecele simple a duratelor (jetoane – ca simboluri convenționale); 1.1 audiția-joc pentru diferențierea intuitivă a duratelor; jocul „Mergi cum se cântă!”",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "2-muzica-sunete-egale-pauza",
+          "titlu": "Sunete egale și pauza",
+          "programa": "1.3 Recunoașterea sunetelor emise de jucăriile muzicale, în corelarea lor auditivă cu anumite calități ale sunetelor muzicale – marcarea intuitivă a unor elemente de limbaj muzical din cântece cu jucării muzicale sau percuție corporală: sunete egale, pauza de pătrime, intensități diferite",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-muzica-marcam-ritmul",
+          "titlu": "Marcăm ritmul și timpii egali",
+          "programa": "Ritmul: marcarea structurilor ritmice; Mișcări sugerate de ritm; 2.2 acompaniamentul sugerat de ritm și de măsură, cu percuție corporală diversă care să marcheze fie ritmul, fie timpii egali; 2.1 reproducerea unor structuri ritmice din cântece",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "2-muzica-improvizam",
+          "titlu": "Improvizăm ritmuri și mici melodii",
+          "programa": "Ritmul: improvizația ritmică spontană; 3.4 Crearea unor linii melodice simple și a unor combinații ritmice, asociate cu mișcări adecvate – selectarea și organizarea unor sunete pentru crearea unei idei muzicale proprii",
+          "competente": [
+            "3.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Melodia",
+      "domeniu": "Elemente de limbaj muzical – melodia",
+      "lectii": [
+        {
+          "id": "2-muzica-inalt-jos-mersul-melodiei",
+          "titlu": "Sunete înalte, sunete joase: mersul melodiei",
+          "programa": "Melodia: sunete înalte/joase, mersul melodiei; 1.1 mișcarea brațelor sus-jos la sunetele de înălțimi diferite (cântecul „Coroana” de Gr. Teodosiu); 2.3 diferențierea înălțimilor sunetelor muzicale cu jetoane",
+          "competente": [
+            "1.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "2-muzica-strofa-refren",
+          "titlu": "Strofa și refrenul",
+          "programa": "Melodia: legătura dintre text și melodie (strofa și refrenul); 2.1 interpretarea cu solist și cor a cântecelor cu refren („În poiană”, „Floarea mea”)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-muzica-folclor-colinde",
+          "titlu": "Folclorul copiilor și colindele",
+          "programa": "Genuri muzicale: folclorul copiilor; colinde",
+          "competente": [
+            "1.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Interpretarea",
+      "domeniu": "Elemente de limbaj muzical – interpretarea",
+      "lectii": [
+        {
+          "id": "2-muzica-nuante-caracter",
+          "titlu": "Tare, încet, mediu; vesel sau trist",
+          "programa": "Interpretarea: Nuanțe – tare, încet, mediu; Cântec vesel/trist; 3.1 Manifestarea adecvată pe muzică, sugerată de anumite elemente de limbaj muzical – joc pe audiție: mișcarea diferențiată în funcție de nuanță sau tempo; desenarea unui personaj din cântec („Leneșul”, „Azi Grivei e mânios”)",
+          "competente": [
+            "1.1",
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Orchestra de jucării",
+      "domeniu": "Cântare instrumentală",
+      "lectii": [
+        {
+          "id": "2-muzica-orchestra-jucarii",
+          "titlu": "Orchestra de jucării și jucăriile din materiale naturale",
+          "programa": "Jucării muzicale din materiale naturale; Orchestra de jucării; Percuția corporală diversă; 3.3 Confecționarea de jucării muzicale din materiale naturale (șiragul de nuci, castanieta) și acompanierea cântecelor cu ele; 2.2 acompanierea cântecelor cu orchestra de jucării muzicale",
+          "competente": [
+            "2.2",
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Mișcare pe muzică",
+      "domeniu": "Mișcare pe muzică",
+      "lectii": [
+        {
+          "id": "2-muzica-marsul",
+          "titlu": "Marșul: pasul cadențat",
+          "programa": "Mișcare pe muzică: pasul cadențat/marșul; 3.1 marșul – pas egal pe muzică (audiție: J. Strauss – Radetzky Marsch)",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "2-muzica-hora-dans-popular",
+          "titlu": "Hora și dansul popular",
+          "programa": "Dansul; 3.2 Executarea unui dans/joc pe muzică, inițiat și organizat în colectiv – dans popular liber pe cântecul „Hora” (din folclorul copiilor); dans popular pe un cântec de joc din zonă; sincronizarea mișcărilor în perechi",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Competența specifică 1.4 a clasei a II-a este trunchiată chiar în PDF-ul sursă („Receptarea cântecelor cu un ambitus cuprins între c”) – ambitusul nu se poate stabili din acest text. Clasa a II-a este singura dintre CP–II care cere semne convenționale (jetoane) pentru durată și înălțime (2.3) și menționează „pauza de pătrime” (1.3), dar doar ca marcare intuitivă, nu ca notație pe portativ. Instrumentele numite sunt doar toba, pianul și vioara, recunoscute auditiv; programa nu cere împărțirea instrumentelor pe familii. Repertoriul și audițiile sunt sugestii."
+}

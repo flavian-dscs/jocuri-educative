@@ -1,0 +1,97 @@
+{
+  "clasa": 1,
+  "materie": "dezvoltare",
+  "disciplina": "Dezvoltare personală",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "55_Dezvoltare personala_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Autocunoaștere și igienă",
+      "domeniu": "Autocunoaștere și stil de viață sănătos",
+      "lectii": [
+        {
+          "id": "1-dezvoltare-puncte-tari",
+          "titlu": "Cine sunt eu? Ce știu să fac bine și ce vreau să învăț",
+          "programa": "Cine sunt eu? Caracteristici personale simple, puncte tari și limite observabile în activitățile școlare și de timp liber; 1.1 ecusoane personalizate; continuarea frazelor „Eu pot să…”, „Îmi place de mine pentru că…”, „Sunt mândru de mine atunci când…”",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1-dezvoltare-igiena-acasa-scoala",
+          "titlu": "Reguli de igienă acasă și la școală",
+          "programa": "Norme de igienă la școală și acasă; igiena locuinței, a sălii de clasă; 1.2 recunoașterea în imagini a respectării/încălcării regulilor de igienă personală; „Ce s-ar întâmpla dacă nu ar exista săpunul?”",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Emoții, comunicare, prietenie",
+      "domeniu": "Dezvoltare emoțională și socială",
+      "lectii": [
+        {
+          "id": "1-dezvoltare-emotiile-se-vad",
+          "titlu": "Emoțiile se văd: fața, corpul și vocea",
+          "programa": "Emoții de bază (bucurie, tristețe, frică, furie) și elemente simple de limbaj nonverbal (expresii faciale, postură) și paraverbal (intonație); 2.1 selectarea imaginilor cu personaje care exprimă emoții; recitarea unei poezii în diferite ipostaze (vesel, speriat, uimit); jocuri de mimă; „Cum te simți astăzi?”",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "1-dezvoltare-comunicam-fara-cuvinte",
+          "titlu": "Comunicăm cu și fără cuvinte",
+          "programa": "Abilități de comunicare de bază; mesaje verbale, nonverbale, paraverbale simple; 2.2 prezentarea unei experiențe personale; jocuri de mimă emițător–receptor („mă doare măseaua”, „am primit un cadou”); afirmații pozitive despre sine și ceilalți; „Eu cred că…”",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "1-dezvoltare-bun-prieten",
+          "titlu": "Ce înseamnă să fii un bun prieten?",
+          "programa": "Prietenia; caracteristicile unui bun prieten; Ce este un bun prieten?; 2.3 povești despre prietenie; identificarea în imagini a comportamentelor prietenoase/neprietenoase dintr-un grup; jocuri de rol: În clasă, În parc, Ziua de naștere",
+          "competente": [
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Învățare și meserii",
+      "domeniu": "Aspecte specifice ale organizării învățării și pregătirii pentru viață la școlarul mic",
+      "lectii": [
+        {
+          "id": "1-dezvoltare-sarcini-de-lucru",
+          "titlu": "Sarcinile mele la școală și acasă: cât durează, cum le termin",
+          "programa": "Sarcini de lucru în activitatea școlară și acasă: tipuri de sarcini, încadrare în timp, finalizare; 3.1 bifarea sarcinilor dintr-o listă; aprecierea timpului de lucru (mai mult, mai puțin); plasarea etichetelor cu sarcini pe cadranul unui ceas",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "1-dezvoltare-de-ce-invat",
+          "titlu": "De ce învăț? Învățăm și din greșeli",
+          "programa": "Importanța învățării; tehnici simple de monitorizare a achizițiilor învățării; 3.2 „Pentru mine este important să învăț deoarece…”; Cadranul învățării (Ce am aflat nou; Ce vreau să știu; Ce mi-a plăcut); greșeala ca parte a procesului de învățare („Putem învăța din propriile greșeli?”)",
+          "competente": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "1-dezvoltare-meserii-cunoscute",
+          "titlu": "Meserii cunoscute: ce fac oamenii, cu ce unelte, unde lucrează",
+          "programa": "Meserii cunoscute: denumire, activități principale, unelte și instrumente, loc de desfășurare; 3.3 jocuri de rol despre meserii; ghicitori de identificare a instrumentelor specifice unor meserii (medic, pictor, polițist, pompier, mecanic); „Carnavalul meseriilor”",
+          "competente": [
+            "3.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "O lecție pentru fiecare subdomeniu al programei (8 subdomenii = 8 lecții), în ordinea domeniilor. Noutăți față de CP: puncte tari și limite, igiena locuinței și a clasei, limbaj nonverbal și paraverbal, prietenia, încadrarea sarcinilor în timp, greșeala ca parte a învățării, meseriile."
+}

@@ -66,7 +66,9 @@ test('promisiunea și raportul săptămânii', async () => {
     const mate = d.materii[0].unitati.flatMap((u) => u.lectii);
     // ușa Acasă: lecțiile cu lecție animată o au pe drum, înaintea exercițiilor
     const cuFilm = () => d.materii.flatMap((m) => m.unitati.flatMap((u) => u.lectii)).filter((l) => l.animata);
-    assert.deepEqual(cuFilm().map((l) => [l.id, l.animata.id, l.animata.vazuta]).sort(), [['2-matematica-adunare-0-100-cu', 'peste-10', false], ['2-romana-antonime', 'romana-antonime', false]]);
+    const filme = cuFilm().map((l) => [l.id, l.animata.id, l.animata.vazuta]);
+    for (const f of [['2-matematica-termen-necunoscut', 'cl2-termen-necunoscut', false], ['2-romana-antonime', 'romana-antonime', false]]) assert.deepEqual(filme.find((x) => x[0] === f[0]), f);
+    assert.ok(filme.every(([id, , vazuta]) => id.startsWith('2-') && vazuta === false), 'doar lecții de clasa a II-a, încă nevăzute');
 
     // o lecție reușită: 10 din 10 → 3 steluțe
     const rasp = (lesson, ok) => Array.from({ length: 10 }, (_, k) => ({ subject: 'matematica', topic: 't', lesson, prompt: `${lesson} întrebarea ${k}`, answer: 'a', correct: k < ok }));
@@ -138,7 +140,7 @@ test('promisiunea și raportul săptămânii', async () => {
     assert.equal(rap.stele, 3 + 3 + 3 + 3 + 3);
     assert.equal(rap.lectii.length, 1);
     assert.equal(rap.lectii[0].stele, 3);
-    assert.deepEqual(rap.animate.map((l) => l.titlu).sort(), ['Apa și stările ei', 'Cuvinte cu sens opus', 'Food – Mâncarea în engleză', 'Geto-dacii. Burebista și Decebal'].sort());
+    assert.deepEqual(rap.animate.map((l) => l.titlu).sort(), ['Apa și stările ei', 'Cuvinte cu sens opus', 'This is Tom! Prezentăm un prieten', 'Dacii: scrieri ale anticilor, Burebista și Decebal'].sort());
     assert.equal(rap.animate.find((l) => l.id === 'stiinte-apa').materie, 'Științe');
     assert.equal(rap.promisiune.premiu, 'înghețată');
     assert.equal(rap.curenta, true);

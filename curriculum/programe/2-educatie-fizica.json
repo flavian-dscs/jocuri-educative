@@ -1,0 +1,173 @@
+{
+  "clasa": 2,
+  "materie": "educatie-fizica",
+  "disciplina": "Educație fizică",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 2,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 3418/19.03.2013",
+    "fisier": "54_Educatie fizica_CP_II_OMEN.pdf",
+    "url": "https://www.edums.ro/invprimar/54_Educatie%20fizica_CP_II_OMEN.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Organizare",
+      "domeniu": "Elemente de organizare a activităților motrice",
+      "lectii": [
+        {
+          "id": "2-educatie-fizica-formatii-comenzi",
+          "titlu": "Formații și comenzi: alinierea, coloana câte doi, pornirea și oprirea",
+          "programa": "Formații de adunare în linie pe unul și pe două rânduri; formații de deplasare în coloană câte unul și câte doi; alinierea în linie și în coloană; pozițiile drepți și pe loc repaus; întoarceri la stânga și la dreapta; pornire cu mers pe loc și oprire",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Corpul sănătos",
+      "domeniu": "Elemente ale dezvoltării fizice armonioase; Igienă și protecție individuală",
+      "lectii": [
+        {
+          "id": "2-educatie-fizica-postura-in-miscare",
+          "titlu": "Postura corectă în orice poziție și în mișcare",
+          "programa": "Postura corectă în poziții și acțiuni motrice variate; pozițiile: stând, stând depărtat, stând pe genunchi, așezat, culcat; 1.2 menținerea posturii corecte în acțiuni statice și dinamice; sesizarea diferențelor dintre posturile corecte și abaterile de la acestea",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "2-educatie-fizica-gimnastica-de-inviorare",
+          "titlu": "Gimnastica de înviorare: complexul meu zilnic",
+          "programa": "Exerciții de prelucrare selectivă a segmentelor corpului; complexe de dezvoltare fizică, cu/fără fond muzical; 1.3 efectuarea zilnică a complexului de dezvoltare fizică însușit; utilizarea lui ca „gimnastică de înviorare” zilnică",
+          "competente": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-educatie-fizica-respiratie-efort-odihna",
+          "titlu": "Respirația, încălzirea și odihna activă",
+          "programa": "Educarea actului respirator (inspirații profunde, expirații forțate, fazele actului respirator); rolul respirației în efort și refacere; igiena efortului – raportul funcțional între activitate și repaus; odihna activă; importanța pregătirii organismului pentru efort (încălzire)",
+          "competente": [
+            "1.1",
+            "1.3"
+          ]
+        },
+        {
+          "id": "2-educatie-fizica-calirea-protectia-solara",
+          "titlu": "Călirea corpului și protecția față de soare",
+          "programa": "1.1 Aplicarea unor reguli de bază în folosirea factorilor naturali pentru călirea corpului: exersarea tipurilor de respirație în condiții atmosferice variate; măsuri de protecție față de radiațiile solare; echiparea corespunzătoare și dezechiparea parțială pe parcursul lecției",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-educatie-fizica-igiena-ajutor-reciproc",
+          "titlu": "Igiena în sport și ajutorul reciproc în exerciții",
+          "programa": "Tehnicile de acordare reciprocă a ajutorului/sprijinului în execuții; 1.4 aplicarea măsurilor de igienă în timpul și după activitățile motrice; autoverificări și verificări reciproce ale stării de igienă a echipamentului",
+          "competente": [
+            "1.4",
+            "3.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Deprinderi de locomoție, manipulare și stabilitate",
+      "domeniu": "Deprinderi motrice de bază / de locomoție, manipulare și stabilitate",
+      "lectii": [
+        {
+          "id": "2-educatie-fizica-alergare-sarituri-coarda",
+          "titlu": "Alergare șerpuită și peste obstacole; săritura la coardă",
+          "programa": "Mersul: pe vârfuri, ghemuit, cu pas adăugat; alergarea: șerpuită, cu ocoliri de obstacole, cu purtare de obiecte, cu trecere peste obstacole; săritura cu desprindere de pe un picior și de pe ambele picioare (pe loc și cu deplasare), la coardă; viteza de reacție la stimuli vizuali, auditivi și tactili",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "2-educatie-fizica-parcurs-aplicativ",
+          "titlu": "Parcursul aplicativ: echilibru, escaladare, cățărare, tracțiune–împingere",
+          "programa": "Deplasări în echilibru pe suprafețe înguste și înălțate, orizontale și înclinate; escaladarea prin apucare și pășire, prin apucare și rulare; tracțiunea–împingerea unui obiect sau partener; cățărarea–coborârea la scara fixă, pe banca de gimnastică înclinată; târârea pe palme și pe genunchi, pe antebrațe și pe genunchi; transport de obiecte ușoare; parcursuri aplicative și ștafete",
+          "competente": [
+            "2.2",
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-educatie-fizica-mingea-manipulare",
+          "titlu": "Mingea: aruncare, voleibolare, ricoșare, prindere cu o mână",
+          "programa": "Deprinderi de manipulare de tip propulsie: aruncare, voleibolare și ricoșare; lovire cu mâna și cu piciorul; lovire cu obiecte (racheta, paleta, crosă); de tip absorbție: prindere cu o mână și cu două mâini, de pe loc și din deplasare, din autoaruncări și de la partener",
+          "competente": [
+            "2.1",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sporturi",
+      "domeniu": "Deprinderi motrice specifice disciplinelor sportive",
+      "lectii": [
+        {
+          "id": "2-educatie-fizica-atletism",
+          "titlu": "Atletism: rezistență, start din picioare, aruncarea mingii de oină",
+          "programa": "Specifice atletismului: alergarea de rezistență; alergarea de viteză cu start din picioare; aruncarea mingii de oină de pe loc, la distanță; rezistența generală la eforturi aerobe",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-educatie-fizica-gimnastica-acrobatica",
+          "titlu": "Gimnastică acrobatică: rulări și rostogolirea înainte",
+          "programa": "Specifice gimnasticii acrobatice: cumpănă pe un genunchi; semisfoara; podul de jos; rulări; rostogolire înainte din ghemuit în ghemuit; deprinderi de stabilitate de tip axial: îndoire, întindere, răsucire, întoarcere, balansare",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "2-educatie-fizica-aerobica-dans-euritmie",
+          "titlu": "Gimnastică aerobică, ritmică, euritmie și dans",
+          "programa": "Specifice gimnasticii ritmice: balansări de brațe, variații de pași, întoarceri pe loc; specifice gimnasticii aerobice: pași de bază; 2.3 integrarea activă în activitățile motrice cu componente estetice (dans, euritmie, gimnastică ritmică); complexe de exerciții individual și în grup",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "2-educatie-fizica-jocuri-sportive",
+          "titlu": "Jocuri sportive: minifotbal, minibaschet, minihandbal, badminton, tenis – reguli",
+          "programa": "Specifice jocurilor sportive – jocuri dinamice și pregătitoare: minibaschet; minifotbal; minihandbal; badminton; tenis de masă; tenis de câmp; regulile de bază ale sporturilor predate; informații sportive; 3.2 formarea echipelor pentru întreceri (mini-fotbal/baschet)",
+          "competente": [
+            "2.3",
+            "3.2"
+          ]
+        },
+        {
+          "id": "2-educatie-fizica-sporturile-anotimpurilor",
+          "titlu": "Sporturile anotimpurilor: schi, patinaj, înot, sanie, șah",
+          "programa": "Specifice sporturilor sezoniere: schi; patinaj role/gheață; înot; șah; sanie; regulile de bază ale sporturilor predate",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Echipa",
+      "domeniu": "Dezvoltarea trăsăturilor de personalitate",
+      "lectii": [
+        {
+          "id": "2-educatie-fizica-echipa-decizii-emotii",
+          "titlu": "În echipă: comunicăm, decidem, felicităm învingătorii",
+          "programa": "Rolurile atribuite elevilor; capacitatea de decizie corectă; comunicarea între colegi; cunoașterea și explicarea stărilor și a reacțiilor emoționale; cerințele comportamentului în întreceri; relațiile dintre componenții unei echipe; 3.1 stabilirea unor reguli „ad-hoc” ale întrecerilor; 3.3 recunoașterea meritelor învingătorilor; roluri de conducere și subordonare",
+          "competente": [
+            "3.1",
+            "3.2",
+            "3.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Noutăți față de clasa I: coloana câte doi, alinierea, pornirea cu mers pe loc și oprirea; fazele actului respirator; complexul de dezvoltare fizică ca „gimnastică de înviorare” zilnică; protecția față de radiațiile solare; igiena efortului (activitate–repaus, odihna activă); rolul respirației în efort și refacere; ajutorul reciproc în execuții; săritura la coardă; voleibolarea, ricoșarea, crosa; prinderea cu o mână; capacitatea de decizie, comunicarea între colegi, stările emoționale. Conținuturile de la jocuri sportive și sporturi sezoniere sunt identice cu clasa I."
+}

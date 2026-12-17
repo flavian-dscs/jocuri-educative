@@ -1,0 +1,97 @@
+{
+  "clasa": 3,
+  "materie": "prevenirea-riscului-rutier",
+  "disciplina": "Educație pentru prevenirea riscului rutier",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)",
+    "fisier": "educatie-prevenire-risc-rutier-OMECS3542-2015.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Circulația cu mijloacele de transport în comun",
+      "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+      "lectii": [
+        {
+          "id": "3-prevenirea-riscului-rutier-mijloace-transport-comun",
+          "titlu": "Mijloacele de transport în comun",
+          "programa": "Mijloace de transport în comun (EAI: mijloacele de transport cu care copiii se deplasează spre școală, marcajele/indicatoarele rutiere asociate)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-prevenirea-riscului-rutier-inscriptii-in-autobuz",
+          "titlu": "Ce scrie pe ușile și în interiorul autobuzului",
+          "programa": "Mijloace de transport în comun (EAI: recunoașterea semnificației textelor și inscripționărilor aflate pe ușile sau în interiorul mijloacelor de transport în comun)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "3-prevenirea-riscului-rutier-riscuri-transport-comun",
+          "titlu": "Pericole în autobuz, tramvai și metrou",
+          "programa": "Riscuri în circulația cu mijloacele de transport în comun",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Reguli de circulație – norme de conduită în circulația cu mijloacele de transport în comun",
+      "domeniu": "Reguli de circulație – norme de conduită",
+      "lectii": [
+        {
+          "id": "3-prevenirea-riscului-rutier-statia-si-urcarea",
+          "titlu": "În stație și la urcare",
+          "programa": "Reguli în deplasarea cu mijloacele de transport în comun (EAI: regulile referitoare la așteptarea în stație, urcare)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-prevenirea-riscului-rutier-calatoria-si-coborarea",
+          "titlu": "În timpul călătoriei și la coborâre",
+          "programa": "Reguli în deplasarea cu mijloacele de transport în comun (EAI: regulile referitoare la călătoria propriu-zisă, coborâre)",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3-prevenirea-riscului-rutier-autobuz-aglomerat",
+          "titlu": "Călătorul prevăzător: autobuzul aglomerat",
+          "programa": "Evitarea riscului rutier în deplasarea cu mijloacele de transport în comun; norme de conduită preventivă (EAI: simularea unei călătorii cu autobuzul aglomerat; „Cum mă comport în autobuz?”)",
+          "competente": [
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Fapte și comportamente",
+      "domeniu": "Fapte și comportamente în circulația pe drumurile publice",
+      "lectii": [
+        {
+          "id": "3-prevenirea-riscului-rutier-politete-calatori",
+          "titlu": "Respect și politețe între călători",
+          "programa": "Comportamente bazate pe respect și politețe în deplasarea cu mijloacele de transport în comun, în opoziție cu comportamente bazate pe lipsă de respect și de politețe (EAI: scenete călător – călător, șofer – călător, șofer – polițist rutier)",
+          "competente": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3-prevenirea-riscului-rutier-asa-da-asa-nu",
+          "titlu": "Așa DA, așa NU în mijloacele de transport în comun",
+          "programa": "Respectarea / nerespectarea regulilor în deplasarea cu mijloacele de transport în comun (EAI: „Așa DA – Așa NU”, îndreptarea comportamentelor incorecte)",
+          "competente": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa are competențe și conținuturi separate pentru fiecare clasă (I–IV), 1 oră/săpt.; opționalul se poate studia într-un an și/sau doi ani (clasa I și/sau a II-a; clasa a III-a și/sau a IV-a). Clasa pregătitoare nu e cuprinsă. Ordinea conținuturilor e lăsată la alegerea cadrului didactic; am urmat ordinea domeniilor (elemente și riscuri → reguli → comportamente). Clasa a III-a: circulația cu mijloacele de transport în comun. Reguli detaliate pe etape (așteptarea în stație, urcare, călătoria propriu-zisă, coborâre) apar în exemplele de activități pentru CS 2.1; le-am împărțit în două lecții."
+}

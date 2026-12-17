@@ -1,0 +1,127 @@
+{
+  "clasa": 2,
+  "materie": "prevenirea-riscului-rutier",
+  "disciplina": "Educație pentru prevenirea riscului rutier",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)",
+    "fisier": "educatie-prevenire-risc-rutier-OMECS3542-2015.pdf",
+    "url": "https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Polițistul rutier",
+      "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+      "lectii": [
+        {
+          "id": "2-prevenirea-riscului-rutier-politistul-rutier",
+          "titlu": "Polițistul rutier: cum îl recunoaștem și cum ne ajută",
+          "programa": "Polițistul rutier; rolul polițistului rutier (EAI: elementele de recunoaștere ale unui polițist rutier și utilitatea lui pentru siguranța circulației)",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "2-prevenirea-riscului-rutier-semnalele-politistului",
+          "titlu": "Semnalele polițistului rutier",
+          "programa": "Mesaje non verbale ale polițistului rutier; semnificația semnalelor polițistului rutier (EAI: exerciții de respectare a mesajelor transmise nonverbal de polițistul rutier)",
+          "competente": [
+            "1.1",
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Spații destinate circulației rutiere și spații de joacă",
+      "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+      "lectii": [
+        {
+          "id": "2-prevenirea-riscului-rutier-locuri-de-joaca",
+          "titlu": "Unde ne jucăm în siguranță",
+          "programa": "Spații rutiere nesigure; locuri de joacă în siguranță; evitarea riscurilor prin alegerea locurilor de joacă (EAI: locuri de joacă sigure, cele destinate plimbării cu bicicleta/rolele/patinele și sania)",
+          "competente": [
+            "1.2",
+            "2.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "2-prevenirea-riscului-rutier-nu-ne-jucam-pe-strada",
+          "titlu": "De ce nu ne jucăm pe stradă",
+          "programa": "Riscuri ale utilizării incorecte a spațiilor destinate circulației rutiere (EAI: reguli minimale de siguranță în spațiile din vecinătatea traficului rutier)",
+          "competente": [
+            "1.2",
+            "2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Circulația cu bicicleta",
+      "domeniu": "Circulația rutieră – elemente specifice și riscuri",
+      "lectii": [
+        {
+          "id": "2-prevenirea-riscului-rutier-indicatoare-biciclisti",
+          "titlu": "Indicatoare rutiere pentru bicicliști",
+          "programa": "Indicatoare rutiere pentru bicicliști (EAI: exerciții-joc de recunoaștere a semnificației indicatoarelor rutiere pentru deplasarea cu bicicleta)",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "2-prevenirea-riscului-rutier-reguli-bicicleta",
+          "titlu": "Pe bicicletă: reguli și pericole",
+          "programa": "Riscuri în circulația cu bicicleta; reguli în deplasarea cu bicicleta",
+          "competente": [
+            "1.2",
+            "2.1"
+          ]
+        },
+        {
+          "id": "2-prevenirea-riscului-rutier-biciclistul-prevazator",
+          "titlu": "Biciclistul prevăzător",
+          "programa": "Norme de conduită preventivă în deplasarea cu bicicleta (EAI: finalizarea unei povestiri care presupune aplicarea unor norme de prevenire a riscului în plimbarea cu bicicleta; traseul unui concurs de biciclete în siguranță)",
+          "competente": [
+            "2.2",
+            "3.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Deprinderi de comportament",
+      "domeniu": "Fapte și comportamente în circulația pe drumurile publice",
+      "lectii": [
+        {
+          "id": "2-prevenirea-riscului-rutier-cooperarea-cu-politistul",
+          "titlu": "Cooperăm cu polițistul rutier",
+          "programa": "Cooperarea cu polițistul rutier (EAI: situații în care copiii trebuie să coopereze cu polițistul rutier; dialoguri pieton – polițist rutier)",
+          "competente": [
+            "3.1",
+            "3.2"
+          ]
+        },
+        {
+          "id": "2-prevenirea-riscului-rutier-numarul-112",
+          "titlu": "Când sunăm la 112",
+          "programa": "Situații de utilizare a numărului de urgență „112”",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "2-prevenirea-riscului-rutier-toleranta-intrajutorare",
+          "titlu": "Toleranță și întrajutorare, nu agresivitate",
+          "programa": "Comportament favorabil siguranței circulației (toleranță, spirit civic, întrajutorare) în opoziție cu deprinderi de comportament incorect, nefavorabil siguranței circulației (intoleranță, agresivitate, lipsă de respect)",
+          "competente": [
+            "3.1",
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programa are competențe și conținuturi separate pentru fiecare clasă (I–IV), 1 oră/săpt.; opționalul se poate studia într-un an și/sau doi ani (clasa I și/sau a II-a; clasa a III-a și/sau a IV-a). Clasa pregătitoare nu e cuprinsă. Ordinea conținuturilor e lăsată la alegerea cadrului didactic; am urmat ordinea domeniilor (elemente și riscuri → reguli → comportamente). Clasa a II-a: polițistul rutier, spațiile de joacă și circulația cu bicicleta. Programa nu menționează casca sau echipamentul de protecție pentru bicicletă la clasa a II-a (accesoriile reflectorizante apar la clasa a IV-a); nu le-am pus."
+}

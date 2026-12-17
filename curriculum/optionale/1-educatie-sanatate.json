@@ -1,0 +1,247 @@
+{
+  "clasa": 1,
+  "clase": [
+    1,
+    2
+  ],
+  "materie": "educatie-sanatate",
+  "disciplina": "Educație pentru sănătate",
+  "tip": "opțional",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele I–a II-a”",
+    "fisier": "Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf",
+    "url": "https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Noțiuni elementare de anatomie și fiziologie",
+      "domeniu": "1. Noțiuni elementare de anatomie și fiziologie",
+      "lectii": [
+        {
+          "id": "1-educatie-sanatate-corpul-uman",
+          "titlu": "Corpul meu: părțile corpului și organele din interior",
+          "programa": "1.1. Corpul uman: părți componente, localizarea organelor interne",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-organele-de-simt",
+          "titlu": "Organele de simț: văd, aud, miros, gust, pipăi",
+          "programa": "1.2. Organele de simț",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-sanatos-bolnav",
+          "titlu": "Ce înseamnă să fii sănătos? Starea de sănătate și boala",
+          "programa": "1.3. Starea de sănătate și boala. Ce înseamnă să fii sănătos?",
+          "competente": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-crestem",
+          "titlu": "Creștem și ne schimbăm: copilăria",
+          "programa": "1.4. Creșterea și dezvoltarea în perioada copilăriei",
+          "competente": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-ma-ingrijesc-singur",
+          "titlu": "Mă îngrijesc singur: deprinderi care îmi protejează sănătatea",
+          "programa": "1.5. Abilități personale cu rol protector pentru sănătate (autonomie în igienă și autoîngrijire la fete și băieți)",
+          "competente": [
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Igiena personală",
+      "domeniu": "2. Igiena personală",
+      "lectii": [
+        {
+          "id": "1-educatie-sanatate-dintii",
+          "titlu": "Dinți curați, dinți sănătoși: igiena gurii",
+          "programa": "2.1. Igiena cavității bucale",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-maini-unghii-par",
+          "titlu": "Mâini, unghii și păr curate",
+          "programa": "2.2. Igiena mâinilor și a unghiilor; 2.3. Igiena părului",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-corp-haine-incaltaminte",
+          "titlu": "Corpul, hainele și încălțămintea curate",
+          "programa": "2.4. Igiena corpului; 2.5. Igiena îmbrăcămintei; 2.6. Igiena încălțămintei",
+          "competente": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-boli-lipsa-igiena",
+          "titlu": "Microbii și bolile mâinilor murdare",
+          "programa": "2.7. Boli cauzate de lipsa de igienă (diareile, hepatita, parazitozele etc.); 2.9. Importanța igienei pentru sănătate (în prevenirea îmbolnăvirilor: HIV/SIDA, TBC etc.)",
+          "competente": [
+            "2.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-gripa-viroze",
+          "titlu": "Gripa și răceala: cum ne ferim de viroze",
+          "programa": "2.8. Gripa și virozele respiratorii",
+          "competente": [
+            "2.1",
+            "2.3"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Activitate și odihnă",
+      "domeniu": "3. Activitate și odihnă",
+      "lectii": [
+        {
+          "id": "1-educatie-sanatate-programul-zilei",
+          "titlu": "Programul meu zilnic: învățătură, joacă, mișcare și somn",
+          "programa": "3.1. Regimul de activitate și odihnă în perioada copilăriei; 3.2. Timpul liber: activități școlare și extrașcolare",
+          "competente": [
+            "2.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sănătatea mediului",
+      "domeniu": "4. Sănătatea mediului",
+      "lectii": [
+        {
+          "id": "1-educatie-sanatate-mediu-curat",
+          "titlu": "Un mediu sănătos: curățenia în clasa și școala mea",
+          "programa": "4.1. Mediul înconjurător, mediu sănătos; 4.2. Curățenia în clasa și școala mea",
+          "competente": [
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sănătate mintală",
+      "domeniu": "5. Sănătate mintală",
+      "lectii": [
+        {
+          "id": "1-educatie-sanatate-eu-si-ceilalti",
+          "titlu": "Cine sunt eu? Locul meu în colectiv",
+          "programa": "5.1. Autocunoașterea; 5.2. Eu și ceilalți, locul meu în colectiv",
+          "competente": [
+            "2.7"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-diferiti-la-fel",
+          "titlu": "Diferiți și totuși la fel: solidaritatea cu persoanele cu nevoi",
+          "programa": "5.3. Diferiți și, totuși, la fel. Solidaritatea cu persoanele cu nevoi",
+          "competente": [
+            "2.7"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-emotiile",
+          "titlu": "Emoțiile mele: le recunosc și le controlez",
+          "programa": "5.4. Identificarea și controlul emoțiilor",
+          "competente": [
+            "2.7"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sănătatea alimentației",
+      "domeniu": "6. Sănătatea alimentației",
+      "lectii": [
+        {
+          "id": "1-educatie-sanatate-tipuri-alimente",
+          "titlu": "Alimente variate pentru un corp sănătos: vitamine și iod",
+          "programa": "6.1. Tipuri de alimente; 6.3. Diversitatea alimentelor – condiție a sănătății (importanța vitaminelor, a iodului în alimentație etc.)",
+          "competente": [
+            "2.1",
+            "2.6"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-termen-valabilitate",
+          "titlu": "Termenul de valabilitate și păstrarea alimentelor",
+          "programa": "6.2. Termenul de valabilitate al alimentelor. Reguli de păstrare a acestora",
+          "competente": [
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Sănătatea reproducerii și a familiei",
+      "domeniu": "7. Sănătatea reproducerii și a familiei",
+      "lectii": [
+        {
+          "id": "1-educatie-sanatate-familia",
+          "titlu": "Eu și familia mea: roluri în familie; fete și băieți",
+          "programa": "7.1. Eu și familia mea. Roluri în familie; 7.2. Diferențele între fată / băiat (relații sociale)",
+          "competente": [
+            "2.7"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Consumul și abuzul de substanțe toxice",
+      "domeniu": "8. Consumul și abuzul de substanțe toxice",
+      "lectii": [
+        {
+          "id": "1-educatie-sanatate-substante-daunatoare",
+          "titlu": "Substanțe care ne fac rău: le recunosc și le evit",
+          "programa": "8.1. Substanțe dăunătoare sănătății",
+          "competente": [
+            "2.1",
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Accidente, violență, abuz fizic",
+      "domeniu": "9. Accidente, violență, abuz fizic",
+      "lectii": [
+        {
+          "id": "1-educatie-sanatate-prevenirea-accidentelor",
+          "titlu": "Cum previn accidentele acasă, la școală și pe stradă",
+          "programa": "9.1. Modalități de prevenire a accidentelor",
+          "competente": [
+            "2.5",
+            "2.6"
+          ]
+        },
+        {
+          "id": "1-educatie-sanatate-agresivitate-drepturi",
+          "titlu": "Fără violență la școală: drepturile mele și ale colegilor",
+          "programa": "9.2. Forme de agresivitate frecvente în mediul școlar; 9.3. Drepturile mele / drepturile colegilor",
+          "competente": [
+            "2.2",
+            "2.5"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Programă veche (2004), construită pe obiective cadru și obiective de referință (nu pe competențe); în „competente” sunt trecute codurile obiectivelor de referință (OR 1.1–1.2, 2.1–2.7) ale modulului I–II, atribuite orientativ (programa nu leagă OR de conținuturi). Modulul nu are conținut separat pe clase: poate fi parcurs în clasa I, în clasa a II-a sau în ambele (prin departajarea OR), de aceea un singur fișier (clasa = 1, „clase”: [1, 2]). Lista de conținuturi e orientativă, dar e obligatorie cel puțin o temă din fiecare din cele 9 domenii; am făcut lecții pentru toate temele, grupând temele mici (de aceea 21 de lecții, gândite pentru 1–2 ani de studiu, nu pentru un singur an). Recomandare din programă: la clasa I accent pe Igienă personală și Sănătatea alimentației; la clasa a II-a pe Creștere și dezvoltare, Boli cauzate de lipsa de igienă, Sănătate mintală. Programa nu precizează numărul de ore; am pus 1 oră/săpt. (opțional CDS uzual). Punctul 10 „Modalități de evaluare” nu e conținut și nu are lecție. Recomandarea ca stima de sine, asertivitatea și negocierea conflictelor să apară în toate modulele e acoperită integrat (lecțiile de sănătate mintală și agresivitate)."
+}

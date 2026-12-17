@@ -1,0 +1,105 @@
+{
+  "clasa": 4,
+  "materie": "arte",
+  "disciplina": "Arte vizuale și abilități practice",
+  "tip": "trunchi comun",
+  "ore_pe_saptamana": 1,
+  "sursa": {
+    "act": "Anexa nr. 2 la OMEN nr. 5003/02.12.2014",
+    "fisier": "ARTE VIZ SI ABILIT PRACT III IV 2014.pdf",
+    "url": "https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf"
+  },
+  "unitati": [
+    {
+      "titlu": "Limbajul vizual în jurul nostru",
+      "domeniu": "Explorarea mesajelor vizuale",
+      "lectii": [
+        {
+          "id": "4-arte-portretul",
+          "titlu": "Portretul: același subiect, tehnici diferite",
+          "programa": "1.1 Exprimarea de opinii proprii referitoare la mesajele comunicate prin limbaj vizual: analiza de portret – subiecte comune, tehnici și mijloace de expresie diferite",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-arte-cladiri-forme",
+          "titlu": "Formele clădirilor: arhitectura satului și a orașului",
+          "programa": "1.1 observarea spațiului ambiental urban/rural pe baza identificării unor similitudini între formele clădirilor și formele geometrice/formele naturale („Observăm o anumită regulă în desenul fațadelor?”); asumarea de roluri (ghid, arhitect, reporter); vizite virtuale la Muzeul Satului",
+          "competente": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "4-arte-motive-populare",
+          "titlu": "Elemente decorative în creațiile populare",
+          "programa": "1.2 Evidențierea caracteristicilor diferitelor categorii de elemente de limbaj plastic: identificarea unor elemente decorative în creații populare diverse; ipostazele punctului și liniei în compoziții plastice și în mediul înconjurător",
+          "competente": [
+            "1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Desen și pictură",
+      "domeniu": "Desen; Pictură",
+      "lectii": [
+        {
+          "id": "4-arte-punct-linie-valoare",
+          "titlu": "Punctul, linia și valoarea în desen",
+          "programa": "Desen – tehnici de lucru: trasare, hașurare; elemente de limbaj plastic: punctul, linia, valoarea, forma; 1.2 elemente din natură sugerate prin linii: verticale, orizontale, oblice, groase, subțiri, curbe, frânte",
+          "competente": [
+            "1.2",
+            "2.1"
+          ]
+        },
+        {
+          "id": "4-arte-dominanta-cromatica",
+          "titlu": "Compoziția și dominanta cromatică: zi însorită, zi ploioasă",
+          "programa": "2.2 Realizarea de compoziții la alegere: organizarea compozițională după reguli stabilite inițial; obținerea efectului sugestiv intenționat prin dominantă cromatică (zi însorită – zi ploioasă); compoziții pornind de la cuvinte-cheie; compoziții simple folosind aplicații informatice; Pictură – culoarea (primare, binare, calde, reci, nuanțe și tonuri)",
+          "competente": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "4-arte-tehnici-mixte-textil",
+          "titlu": "Tehnici mixte și pictura pe textil",
+          "programa": "Pictură – tehnici de lucru: tehnici mixte (creioane colorate–acuarele), pictura pe suport textil cu coloranți cu termofixare; 2.1 valorificarea unor materiale și tehnici adecvate pentru exprimarea clară a unui mesaj intenționat: pictura pe ceramică, sticlă, textil, lemn",
+          "competente": [
+            "2.1"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Modelaj, machete și modele",
+      "domeniu": "Modelaj; Machete și modele",
+      "lectii": [
+        {
+          "id": "4-arte-kirigami-machete-masti",
+          "titlu": "Kirigami, machete și măști pentru scenete",
+          "programa": "Machete și modele – tehnici: îndoirea, împletirea, Kirigami; forma, linia (ca intersecție de planuri), texturi; Modelaj – modelare liberă; 2.3 realizarea de machete (medii de viață, forme de relief, comunitatea locală), a unui decor scenografic; schițarea și confecționarea unor măști și costume pentru scenete; 2.4 bijuterii realizate manual, decorarea cu cusături și mărgele",
+          "competente": [
+            "2.3",
+            "2.4"
+          ]
+        }
+      ]
+    },
+    {
+      "titlu": "Foto",
+      "domeniu": "Foto",
+      "lectii": [
+        {
+          "id": "4-arte-fotografia-ca-limbaj",
+          "titlu": "Fotografia ca limbaj: unghiuri diferite, aceeași poveste",
+          "programa": "Foto – fotografia ca limbaj; 2.3 realizarea de desene cu aspecte ale mediului văzut din unghiuri diferite (de sus/jos, lateral, față/spate); realizarea de scenarii și derularea lor prin schițare sau fotografiere",
+          "competente": [
+            "2.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Clasa a IV-a are 1 oră/săptămână, deci 8 lecții. Noutăți față de clasa a III-a: valoarea (în desen), tehnici mixte (creioane colorate–acuarele), pictura pe textil cu coloranți cu termofixare, Kirigami, linia ca intersecție de planuri, fotografia ca limbaj, compoziții simple cu aplicații informatice. Culorile (primare, binare, calde, reci, nuanțe, tonuri) sunt repetate din clasa a III-a; aici sunt folosite în dominanta cromatică."
+}

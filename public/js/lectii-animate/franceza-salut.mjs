@@ -1,7 +1,7 @@
-// Limba franceză, clasa a II-a: Salutul și politețea. Profesor: Feni.
+// Limba franceză, clasa I: Salutul și politețea. Profesor: Feni.
 import { coloanaCuv, cu } from './comun.mjs';
 
-export const LECTIE = { id: 'franceza-salut', titlu: 'Bonjour! Salutul în franceză', icon: '🇫🇷', clasa: 2, materie: 'franceza', mascota: 'feni', limba: 'fr', catalog: '2-franceza-salut', joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'franceza-salut', titlu: 'Bonjour! Salutul în franceză', icon: '🇫🇷', clasa: 1, materie: 'franceza', mascota: 'feni', limba: 'fr', catalog: '1-franceza-salut', joc: '/games/quiz-arena/', programa: ['1-limba-moderna-saluturile-zilei'] };
 // cuvintele străine din replici: se rostesc cu pronunția limbii (scripts/voci-lectie.mjs)
 export const STRAINE = ['Bonjour', 'Au revoir', 'Merci', 's’il vous plaît', 'oui', 'non', 'Très bien', 'Parfait'];
 export const CAPITOLE = ['Pornim', 'Salutăm', 'Politețea', 'Regula'];
