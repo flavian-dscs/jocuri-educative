@@ -8,7 +8,7 @@ name: Aplicația (Android + iOS)
 on:
   workflow_dispatch:
   push:
-    branches: [platforma]
+    branches: [platforma, 'claude/**']
     paths: ['aplicatie/**', '.github/workflows/aplicatie.yml']
 
 jobs:
@@ -16,18 +16,19 @@ jobs:
     runs-on: ubuntu-latest
     defaults: { run: { working-directory: aplicatie } }
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with: { node-version: 24 }
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with: { distribution: temurin, java-version: 21 }
-      - uses: android-actions/setup-android@v3
-      - run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
+      # mașinile GitHub au deja Android SDK; adăugăm doar platforma de care avem nevoie
+      - run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+      - run: '"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" "build-tools;37.0.0" > /dev/null'
       - run: npm ci
       - run: npx cap sync android
       - name: APK de test
         run: cd android && ./gradlew assembleDebug --no-daemon
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: skoolplay-android-test
           path: aplicatie/android/app/build/outputs/apk/debug/app-debug.apk
@@ -41,7 +42,7 @@ jobs:
         run: |
           echo "$KEYSTORE" | base64 -d > android/app/incarcare.jks
           cd android && ./gradlew bundleRelease --no-daemon
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: ${{ hashFiles('aplicatie/android/app/build/outputs/bundle/release/*.aab') != '' }}
         with:
           name: skoolplay-android-google-play
@@ -56,8 +57,8 @@ jobs:
       ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
       TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with: { node-version: 24 }
       - run: npm ci
       - run: npx cap sync ios

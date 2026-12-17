@@ -250,10 +250,16 @@
     const s = deSezon(luna);
     return [...s, ...DESENE.filter((d) => !s.includes(d))];
   }
-  for (const d of DESENE) {
-    d.piese = d.piese.map(([nume, cale, culoare]) => ({ nume, cale, culoare }));
+  /** Desen în forma compactă ([nume, cale, culoare, fix]) → forma Plansei. „fix” = rămâne desenat, nu se pictează. */
+  function pregateste(d) {
+    if (d._gata) return d;
+    d.piese = d.piese.map((p) => (Array.isArray(p) ? { nume: p[0], cale: p[1], culoare: p[2], fix: !!p[3] } : p));
     d.linii = d.linii || [];
+    d.dePictat = d.piese.map((p, i) => (p.fix ? -1 : i)).filter((i) => i >= 0);
+    d._gata = true;
+    return d;
   }
+  DESENE.forEach(pregateste);
 
   // Culorile din cutia de acuarele
   const CULORI = [
@@ -337,7 +343,7 @@
    */
   class Plansa {
     constructor(desen, o = {}) {
-      this.desen = desen;
+      this.desen = desen = pregateste(desen);
       this.N = o.marime || 800;
       this.k = this.N / L;
       this.culoare = o.culoare || CULORI[5].c;
@@ -377,12 +383,20 @@
       x.strokeStyle = '#3b3631';
       x.lineWidth = 3;
       // fiecare piesă acoperă liniile celor de sub ea, apoi își trage conturul
-      for (const p of this.cai) {
+      this.cai.forEach((p, i) => {
+        const piesa = this.desen.piese[i];
+        if (piesa.fix) {
+          // detaliile mici (ochi, mustăți, sclipiri) rămân desenate, în culoarea lor
+          x.globalCompositeOperation = 'source-over';
+          x.fillStyle = piesa.culoare;
+          x.fill(p);
+          return;
+        }
         x.globalCompositeOperation = 'destination-out';
         x.fill(p);
         x.globalCompositeOperation = 'source-over';
         x.stroke(p);
-      }
+      });
       for (const l of this.desen.linii) x.stroke(new Path2D(l));
       x.restore();
     }
@@ -390,7 +404,7 @@
     /** Ce piesă e sub punctul (x, y) din foaia de 400: cea de deasupra; -1 = fundalul. */
     piesaLa(x, y) {
       const t = (Plansa._test ||= panzaNoua(1).getContext('2d'));
-      for (let i = this.cai.length - 1; i >= 0; i--) if (t.isPointInPath(this.cai[i], x, y)) return i;
+      for (let i = this.cai.length - 1; i >= 0; i--) if (!this.desen.piese[i].fix && t.isPointInPath(this.cai[i], x, y)) return i;
       return -1;
     }
 
@@ -632,6 +646,7 @@
       if (this.pictate.has(i)) return Promise.resolve();
       this.pictate.add(i);
       const p = this.desen.piese[i];
+      if (p.fix) return Promise.resolve();
       culoare = culoare || p.culoare;
       const b = this.cutie(i);
       if (!b) return Promise.resolve();
@@ -687,6 +702,36 @@
       });
     }
 
+    /**
+     * Cât de bine e pictat: câte zone sunt acoperite cel puțin pe jumătate și ce parte din vopsea
+     * a ieșit în afara desenului (pe fundal). Măsurat pe o grilă mică, ca să fie rapid.
+     */
+    acoperire(prag = 0.5) {
+      const M = 80;
+      const v = panzaNoua(M);
+      const vx = v.getContext('2d', { willReadFrequently: true });
+      vx.drawImage(this.vopsea, 0, 0, M, M);
+      const vd = vx.getImageData(0, 0, M, M).data;
+      const m = panzaNoua(M);
+      const mx = m.getContext('2d', { willReadFrequently: true });
+      let pictate = 0, vopseaTot = 0, vopseaAfara = 0, arieTot = 0, arieBuna = 0;
+      const zone = this.desen.dePictat || this.desen.piese.map((_, i) => i);
+      for (const i of zone) {
+        this.fa_masca(i, m);
+        const md = mx.getImageData(0, 0, M, M).data;
+        let arie = 0, acoperit = 0;
+        for (let k = 3; k < md.length; k += 4) if (md[k] > 128) { arie++; if (vd[k] > 40) acoperit++; }
+        if (arie && acoperit / arie >= prag) pictate++;
+        // după suprafață: o zonă pictată cel puțin pe jumătate contează întreagă
+        arieTot += arie;
+        arieBuna += arie && acoperit / arie >= prag ? arie : acoperit;
+      }
+      this.fa_masca(-1, m);
+      const fd = mx.getImageData(0, 0, M, M).data;
+      for (let k = 3; k < vd.length; k += 4) if (vd[k] > 40) { vopseaTot++; if (fd[k] > 128) vopseaAfara++; }
+      return { pictate, total: zone.length, parte: arieTot ? arieBuna / arieTot : 0, iesit: vopseaTot ? vopseaAfara / vopseaTot : 0 };
+    }
+
     /** Desenul întreg, cu toate piesele pictate (fără animație). */
     completeaza() {
       this.desen.piese.forEach((_, i) => this.picteazaPiesa(i, { durata: 0 }));
@@ -718,5 +763,5 @@
     return c;
   }
 
-  g.Acuarela = { DESENE, CULORI, deSezon, inOrdine, Plansa, miniatura, hartie, granula };
+  g.Acuarela = { DESENE, CULORI, deSezon, inOrdine, Plansa, miniatura, hartie, granula, pregateste };
 })(typeof window !== 'undefined' ? window : globalThis);

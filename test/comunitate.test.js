@@ -1,6 +1,7 @@
 'use strict';
 // Comunitatea: prieteni aprobați de părinți, reacții, liga săptămânală și provocările între prieteni.
 process.env.DB_FILE = ':memory:';
+process.env.LIMITA_ZILNICA = 'da'; // testele verifică și limita de timp (oprită în perioada de test)
 process.env.ADMIN_PASSWORD = 'parola-admin';
 
 const test = require('node:test');

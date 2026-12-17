@@ -2,6 +2,7 @@
 // Traseul cu obstacole: start, puncte de salvare cu întrebări, timp măsurat pe server, bănuți, clasament.
 // Plus: timpul petrecut în jocuri intră în limita zilnică a contului gratuit.
 process.env.DB_FILE = ':memory:';
+process.env.LIMITA_ZILNICA = 'da'; // testele verifică și limita de timp (oprită în perioada de test)
 process.env.ADMIN_PASSWORD = 'parola-admin';
 
 const test = require('node:test');

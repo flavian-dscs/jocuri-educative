@@ -1,6 +1,7 @@
 'use strict';
 // Magazinul meu: clienți, totalul comenzii, restul, câștiguri în lei de joc, deblocări, limite zilnice.
 process.env.DB_FILE = ':memory:';
+process.env.LIMITA_ZILNICA = 'da'; // testele verifică și limita de timp (oprită în perioada de test)
 process.env.ADMIN_PASSWORD = 'parola-admin';
 
 const test = require('node:test');
