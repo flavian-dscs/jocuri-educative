@@ -110,6 +110,7 @@ function pentruCopil(s) {
     inventar: inventarDe(row),
     inimi: row.inimi,
     mina: { azi: minaAzi(row), max: maxZi(s), premium_max: MAX_ZI.premium, pe_raspuns: PE_RASPUNS, serie: row.serie },
+    din_lectii: one('SELECT cuburi_tot FROM lectie_joc WHERE student_id = ?', s.id)?.cuburi_tot || 0, // comoara lecțiilor
     eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: G.tinutaDe(s), animal: require('./animale').companion(s) },
     prieteni,
   };
@@ -141,13 +142,18 @@ const coada = new Map(); // studentId -> întrebări pregătite
 function intrebare(s) {
   const row = lumea(s);
   if (minaAzi(row) >= maxZi(s)) return { gata: true, mina: { azi: minaAzi(row), max: maxZi(s) } };
-  let q = coada.get(s.id) || [];
-  if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 10, (Date.now() ^ (s.id * 7919)) >>> 0);
-  const x = q.shift();
-  coada.set(s.id, q);
+  // după o lecție: întrebările lecției
+  const LJ = require('./lectie-joc');
+  let x = LJ.urmatoarea(s, 'mina');
+  if (!x) {
+    let q = coada.get(s.id) || [];
+    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 10, (Date.now() ^ (s.id * 7919)) >>> 0);
+    x = q.shift();
+    coada.set(s.id, q);
+  }
   if (!x) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă din nou.');
   asteapta.set(s.id, { q: x, la: Date.now() });
-  return { prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, materie: x.materie };
+  return { prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, materie: x.materie, sunet: x.sunet || undefined, lectie: x.lectie ? LJ.focus(s) : undefined };
 }
 
 function alegeCub(r, serie) {
@@ -203,4 +209,4 @@ function inima(s, altId) {
   return { inimi: one('SELECT inimi FROM lumi WHERE student_id = ?', Number(altId)).inimi, dat_inima: true };
 }
 
-module.exports = { X, Y, Z, BLOCURI, MAX_ZI, PE_RASPUNS, genereaza, pentruCopil, salveaza, intrebare, raspunde, vizita, inima, _asteapta: asteapta };
+module.exports = { X, Y, Z, BLOCURI, MAX_ZI, PE_RASPUNS, lumea, inventarDe, alegeCub, genereaza, pentruCopil, salveaza, intrebare, raspunde, vizita, inima, _asteapta: asteapta };

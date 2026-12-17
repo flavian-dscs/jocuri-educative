@@ -117,13 +117,16 @@ function intrebare(s, aid) {
   const max = F.premiumCopil(s.id) ? HRANA_ZI.premium : HRANA_ZI.gratuit;
   if (hranaAzi(x) >= max) return { satul: true, hrana: { azi: hranaAzi(x), max } };
   if (a.xp >= XP_MAX) return { maxim: true };
-  let q = coada.get(s.id) || [];
-  if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 8, (Date.now() ^ (s.id * 31337)) >>> 0);
-  const z = q.shift();
-  coada.set(s.id, q);
+  let z = require('./lectie-joc').urmatoarea(s, 'animale'); // după o lecție: întrebările lecției
+  if (!z) {
+    let q = coada.get(s.id) || [];
+    if (!q.length) q = require('./concurs').setIntrebari(F.gradeOf(s), 8, (Date.now() ^ (s.id * 31337)) >>> 0);
+    z = q.shift();
+    coada.set(s.id, q);
+  }
   if (!z) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă din nou.');
   asteapta.set(s.id, { q: z, aid: a.id });
-  return { prompt: z.prompt, rostit: z.rostit || undefined, visual: z.visual, choices: z.choices };
+  return { prompt: z.prompt, rostit: z.rostit || undefined, visual: z.visual, choices: z.choices, sunet: z.sunet || undefined };
 }
 function raspunde(s, aid, ales) {
   const p = asteapta.get(s.id);

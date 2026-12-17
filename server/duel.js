@@ -126,10 +126,20 @@ function provoaca(s, spreId, materie) {
  * de la clasa copilului, cu răspunsul corect (nu se dau bănuți, deci nu are ce trișa). */
 function deAcasa(s, materie, n = 10) {
   const clasa = F().gradeOf(s);
-  const dom = domenii(clasa);
-  const m = dom.some((d) => d.id === materie) ? materie : 'amestec';
-  const q = intrebari(clasa, m, crypto.randomInt(1, 2 ** 31), Math.max(3, Math.min(15, n)));
-  return { clasa, domeniu: { id: m, icon: numeLa(m, clasa)[0], nume: numeLa(m, clasa)[1] }, domenii: dom, intrebari: q.map((x) => ({ prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, corect: x.corect })) };
+  const LJ = require('./lectie-joc');
+  const lectie = LJ.focus(s);
+  // după o lecție, primul domeniu e „Din lecția de azi” (și e ales singur, dacă nu s-a ales altul)
+  const dom = [...(lectie ? [{ id: 'lectie', icon: lectie.icon, nume: `Din lecția de azi: ${lectie.titlu}`, lectie: true }] : []), ...domenii(clasa)];
+  const cate = Math.max(3, Math.min(15, n));
+  const curat = (x) => ({ prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, corect: x.corect, sunet: x.sunet || undefined });
+  if (lectie && (materie === 'lectie' || materie === 'auto' || !materie)) {
+    const q = LJ.intrebari(s, cate);
+    if (cate >= 5) LJ.dateInJocAcasa(s, q.length); // cele 3 de pe ecranul „Cu cine joci?” nu se joacă
+    return { clasa, domeniu: { id: 'lectie', icon: lectie.icon, nume: lectie.titlu }, lectie, comoara: LJ.stare(s).comoara, domenii: dom, intrebari: q.map(curat) };
+  }
+  const m = dom.some((d) => d.id === materie && !d.lectie) ? materie : 'amestec';
+  const q = intrebari(clasa, m, crypto.randomInt(1, 2 ** 31), cate);
+  return { clasa, domeniu: { id: m, icon: numeLa(m, clasa)[0], nume: numeLa(m, clasa)[1] }, lectie, domenii: dom, intrebari: q.map(curat) };
 }
 
 /** Ce primește telefonul ca să joace: enunțurile și variantele, fără răspunsurile corecte. */

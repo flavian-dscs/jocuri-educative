@@ -665,6 +665,14 @@ CREATE TABLE IF NOT EXISTS trasee_copii_ture (
   bani       INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS idx_trasee_copii_ture ON trasee_copii_ture(traseu_id, timp_ms);
+CREATE TABLE IF NOT EXISTS lectie_joc (
+  student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  lectie     TEXT,
+  pana       INTEGER NOT NULL DEFAULT 0,
+  zi         TEXT,
+  corecte_zi INTEGER NOT NULL DEFAULT 0,
+  cuburi_tot INTEGER NOT NULL DEFAULT 0
+);
 CREATE TABLE IF NOT EXISTS trasee_copii_stele (
   traseu_id  INTEGER NOT NULL REFERENCES trasee_copii(id) ON DELETE CASCADE,
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
