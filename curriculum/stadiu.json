@@ -883,44 +883,58 @@
       {
        "id": "2-romana-ne-prezentam-prezentam-pe-cineva",
        "titlu": "Mă prezint și îl prezint pe colegul meu",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-ne-prezentam"
+       ]
       },
       {
        "id": "2-romana-cerem-dam-informatii",
        "titlu": "Cerem și dăm informații",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-cerem-informatii"
+       ]
       },
       {
        "id": "2-romana-parerea-mea",
        "titlu": "Părerea mea: formulăm o idee, o opinie, o solicitare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-parerea-mea"
+       ]
       },
       {
        "id": "2-romana-politetea-verbala",
        "titlu": "Cuvintele politeții: salutul, cererea, respectarea opiniei celuilalt",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-politetea-verbala"
+       ]
       },
       {
        "id": "2-romana-dialogul-incepe-continua-incheie",
        "titlu": "Dialogul: cum îl începem, îl continuăm și îl încheiem",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-dialogul"
+       ]
       },
       {
        "id": "2-romana-dialog-mediu-igiena",
        "titlu": "Dialog: mediul înconjurător, curățenia în clasă și acasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-dialog-mediu-igiena"
+       ]
       },
       {
        "id": "2-romana-comportarea-autobuz-spectacol",
        "titlu": "Cum ne purtăm în autobuz și la spectacol",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-autobuz-spectacol"
+       ]
       }
      ]
     },
@@ -931,44 +945,58 @@
       {
        "id": "2-romana-ascultam-textul",
        "titlu": "Ascultăm un text: personaje, loc, timp, ordinea întâmplărilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-ascultam-textul"
+       ]
       },
       {
        "id": "2-romana-povestim-intamplari",
        "titlu": "Povestim întâmplări trăite sau observate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-povestim-intamplari"
+       ]
       },
       {
        "id": "2-romana-repovestim-textul-citit",
        "titlu": "Repovestim un text citit",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-repovestim"
+       ]
       },
       {
        "id": "2-romana-descriem",
        "titlu": "Descriem un obiect, un fenomen, o persoană",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-descriem"
+       ]
       },
       {
        "id": "2-romana-cuvinte-de-legatura",
        "titlu": "Legăm propozițiile: și, atunci, însă, deoarece, dacă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-cuvinte-de-legatura"
+       ]
       },
       {
        "id": "2-romana-acordul",
        "titlu": "Vorbim corect: unul sau mai mulți, el sau ea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-acordul"
+       ]
       },
       {
        "id": "2-romana-intonatia-exclamativa",
        "titlu": "Pronunție clară și intonație: propoziția exclamativă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-propozitia-exclamativa"
+       ]
       }
      ]
     },
@@ -987,8 +1015,10 @@
       {
        "id": "2-romana-alfabetul-ordinea-alfabetica",
        "titlu": "Alfabetul și ordinea alfabetică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-ordinea-alfabetica"
+       ]
       },
       {
        "id": "2-romana-despartirea-capat-de-rand",
@@ -1001,14 +1031,18 @@
       {
        "id": "2-romana-jocuri-cu-cuvinte",
        "titlu": "Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-jocuri-cu-cuvinte"
+       ]
       },
       {
        "id": "2-romana-propozitia-creste",
        "titlu": "Propoziția crescătoare: adăugăm, scoatem, mutăm cuvinte",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-propozitia-creste"
+       ]
       },
       {
        "id": "2-romana-sens-asemanator",
@@ -1029,8 +1063,10 @@
       {
        "id": "2-romana-aceeasi-forma",
        "titlu": "Cuvinte care se scriu la fel, dar înseamnă altceva",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-aceeasi-forma"
+       ]
       }
      ]
     },
@@ -1041,50 +1077,66 @@
       {
        "id": "2-romana-cuprinsul-cartii",
        "titlu": "Cuprinsul unei cărți",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-cuprinsul-cartii"
+       ]
       },
       {
        "id": "2-romana-textul-titlu-autor-alineate",
        "titlu": "Textul: titlu, autor, alineate, așezare în pagină",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-textul-asezare"
+       ]
       },
       {
        "id": "2-romana-citim-cu-intonatie",
        "titlu": "Citim cu intonație: punctul, întrebarea, exclamarea, dialogul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-citim-cu-intonatie"
+       ]
       },
       {
        "id": "2-romana-textul-narativ-personaje",
        "titlu": "Textul narativ: personajele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-personajele"
+       ]
       },
       {
        "id": "2-romana-textul-narativ-povestirea",
        "titlu": "Textul narativ: povestim ce am citit",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-povestirea-textului"
+       ]
       },
       {
        "id": "2-romana-textul-liric",
        "titlu": "Textul liric: poezii despre copilărie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-textul-liric"
+       ]
       },
       {
        "id": "2-romana-textul-informativ",
        "titlu": "Textul informativ: aflăm lucruri adevărate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-textul-informativ"
+       ]
       },
       {
        "id": "2-romana-simboluri-si-coduri",
        "titlu": "Simboluri, semne și coduri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-simboluri-coduri"
+       ]
       }
      ]
     },
@@ -1095,38 +1147,50 @@
       {
        "id": "2-romana-grupurile-de-litere",
        "titlu": "Recapitulăm grupurile ce, ci, ge, gi, che, chi, ghe, ghi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-grupurile-de-litere"
+       ]
       },
       {
        "id": "2-romana-m-inainte-de-p-b",
        "titlu": "m înainte de p și b",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-m-inainte-de-p-b"
+       ]
       },
       {
        "id": "2-romana-diftongi",
        "titlu": "Scriem corect cuvinte cu oa, ea, ia, ie, ua, uă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-diftongi"
+       ]
       },
       {
        "id": "2-romana-a-i-din",
        "titlu": "â sau î?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-a-sau-i"
+       ]
       },
       {
        "id": "2-romana-litera-x",
        "titlu": "Litera x: cs sau gz",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-litera-x"
+       ]
       },
       {
        "id": "2-romana-intr-un-dintr-un",
        "titlu": "într-un, într-o, dintr-un, dintr-o",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-intr-un-dintr-un"
+       ]
       },
       {
        "id": "2-romana-sa-s-a-sau-s-au",
@@ -1139,32 +1203,42 @@
       {
        "id": "2-romana-semnul-exclamarii",
        "titlu": "Semnul exclamării",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-semnul-exclamarii"
+       ]
       },
       {
        "id": "2-romana-virgula",
        "titlu": "Virgula: când chemăm pe cineva și când enumerăm",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-virgula"
+       ]
       },
       {
        "id": "2-romana-doua-puncte",
        "titlu": "Două puncte",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-doua-puncte"
+       ]
       },
       {
        "id": "2-romana-pagina-caietului",
        "titlu": "Pagina caietului: tip II, dictando, titlu, autor, alineat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-pagina-caietului"
+       ]
       },
       {
        "id": "2-romana-copiere-transcriere-dictare",
        "titlu": "Copiere, transcriere, dictare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-copiere-dictare"
+       ]
       }
      ]
     },
@@ -1175,44 +1249,56 @@
       {
        "id": "2-romana-biletul",
        "titlu": "Biletul de mulțumire, de informare, de solicitare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-biletul"
+       ]
       },
       {
        "id": "2-romana-felicitarea",
        "titlu": "Felicitarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-felicitarea"
+       ]
       },
       {
        "id": "2-romana-afisul",
        "titlu": "Afișul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-afisul"
+       ]
       },
       {
        "id": "2-romana-raspundem-in-scris",
        "titlu": "Răspundem în scris la întrebări",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-raspundem-in-scris"
+       ]
       },
       {
        "id": "2-romana-compunerea",
        "titlu": "Compunem 3–7 propoziții după imagini sau după întrebări",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-compunerea"
+       ]
       },
       {
        "id": "2-romana-revista-clasei",
        "titlu": "Cartea, ziarul sau revista clasei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-revista-clasei"
+       ]
       }
      ]
     }
    ],
    "total": 48,
-   "gata": 5,
+   "gata": 48,
    "lucru": 0
   },
   {
@@ -3412,32 +3498,42 @@
       {
        "id": "2-matematica-numere-0-100-litere",
        "titlu": "Numerele până la 100, scrise cu cifre și cu litere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-numere-cu-litere"
+       ]
       },
       {
        "id": "2-matematica-sute-intregi",
        "titlu": "Sutele întregi: 100, 200, …, 1000",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sute-intregi"
+       ]
       },
       {
        "id": "2-matematica-numere-trei-cifre",
        "titlu": "Numerele de trei cifre: sute, zeci, unități",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-numere-trei-cifre"
+       ]
       },
       {
        "id": "2-matematica-comparare-0-1000",
        "titlu": "Comparăm numerele până la 1000",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-comparare-1000"
+       ]
       },
       {
        "id": "2-matematica-ordonare-0-1000",
        "titlu": "Ordonăm numerele până la 1000; axa numerelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-ordonare-1000"
+       ]
       },
       {
        "id": "2-matematica-pare-impare",
@@ -3450,8 +3546,10 @@
       {
        "id": "2-matematica-rotunjire-zeci-sute",
        "titlu": "Rotunjim la zeci și la sute; estimăm rezultatul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-rotunjire-zeci-sute"
+       ]
       }
      ]
     },
@@ -3462,32 +3560,42 @@
       {
        "id": "2-matematica-sute-zeci-intregi",
        "titlu": "Adunăm și scădem sute și zeci întregi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-sute-zeci-intregi"
+       ]
       },
       {
        "id": "2-matematica-adunare-0-1000-fara",
        "titlu": "Adunarea până la 1000, fără trecere peste ordin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-adunare-1000-fara"
+       ]
       },
       {
        "id": "2-matematica-scadere-0-1000-fara",
        "titlu": "Scăderea până la 1000, fără trecere peste ordin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-scadere-1000-fara"
+       ]
       },
       {
        "id": "2-matematica-adunare-0-1000-cu",
        "titlu": "Adunarea până la 1000, cu trecere peste ordin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-adunare-1000-cu"
+       ]
       },
       {
        "id": "2-matematica-scadere-0-1000-cu",
        "titlu": "Scăderea până la 1000, cu trecere peste ordin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-scadere-1000-cu"
+       ]
       },
       {
        "id": "2-matematica-termen-necunoscut",
@@ -3514,32 +3622,42 @@
       {
        "id": "2-matematica-proprietati-inmultire",
        "titlu": "Înmulțirea: schimbăm ordinea factorilor; înmulțim cu 1 și cu 0",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-proprietati-inmultire"
+       ]
       },
       {
        "id": "2-matematica-inmultire-2-3",
        "titlu": "Înmulțirea cu 2 și cu 3",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-inmultire-2-3"
+       ]
       },
       {
        "id": "2-matematica-inmultire-4-5",
        "titlu": "Înmulțirea cu 4 și cu 5",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-inmultire-4-5"
+       ]
       },
       {
        "id": "2-matematica-inmultire-6-7",
        "titlu": "Înmulțirea cu 6 și cu 7",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-inmultire-6-7"
+       ]
       },
       {
        "id": "2-matematica-inmultire-8-9-10",
        "titlu": "Înmulțirea cu 8, cu 9 și cu 10",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-inmultire-8-9-10"
+       ]
       },
       {
        "id": "2-matematica-impartirea-parti-egale",
@@ -3552,8 +3670,10 @@
       {
        "id": "2-matematica-impartirea-cu-inmultirea",
        "titlu": "Împărțim folosind tabla înmulțirii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-impartirea-tabla"
+       ]
       },
       {
        "id": "2-matematica-proba-inmultirii-impartirii",
@@ -3566,20 +3686,26 @@
       {
        "id": "2-matematica-ordinea-operatiilor",
        "titlu": "Ordinea efectuării operațiilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-ordinea-operatiilor"
+       ]
       },
       {
        "id": "2-matematica-jumatate-sfert",
        "titlu": "Jumătatea și sfertul: ½ și ¼; dublul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-jumatate-sfert"
+       ]
       },
       {
        "id": "2-matematica-fractii-echivalente",
        "titlu": "Fracții echivalente: ½ = 2/4",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-fractii-echivalente"
+       ]
       }
      ]
     },
@@ -3590,20 +3716,26 @@
       {
        "id": "2-matematica-probleme-adunare-scadere",
        "titlu": "Probleme cu una sau două operații de adunare și scădere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-probleme-adunare-scadere"
+       ]
       },
       {
        "id": "2-matematica-probleme-inmultire-impartire",
        "titlu": "Probleme cu înmulțire și împărțire",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-probleme-inmultire"
+       ]
       },
       {
        "id": "2-matematica-probleme-mai-multe-operatii",
        "titlu": "Probleme cu mai multe operații; compunem probleme",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-probleme-mai-multe"
+       ]
       }
      ]
     },
@@ -3614,14 +3746,18 @@
       {
        "id": "2-matematica-localizare-rand-coloana",
        "titlu": "Unde se află? Rânduri, coloane și repere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-rand-coloana"
+       ]
       },
       {
        "id": "2-matematica-figuri-semicerc-simetrie",
        "titlu": "Figurile plane, semicercul și axa de simetrie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-figuri-simetrie"
+       ]
       },
       {
        "id": "2-matematica-corpuri-desfasurare",
@@ -3640,56 +3776,74 @@
       {
        "id": "2-matematica-metrul-cm-mm",
        "titlu": "Lungimea: metrul, centimetrul, milimetrul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-metrul-cm-mm"
+       ]
       },
       {
        "id": "2-matematica-litrul-mililitrul",
        "titlu": "Capacitatea: litrul și mililitrul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-litrul-mililitrul"
+       ]
       },
       {
        "id": "2-matematica-kilogramul-gramul",
        "titlu": "Masa: kilogramul, gramul; cântarul și balanța",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-kilogramul-gramul"
+       ]
       },
       {
        "id": "2-matematica-ora-minutul",
        "titlu": "Ora și minutele: 1 oră = 60 de minute, din 5 în 5",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-ora-minutul"
+       ]
       },
       {
        "id": "2-matematica-jumatate-sfert-ora",
        "titlu": "Jumătatea de oră și sfertul de oră",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-jumatate-sfert-ora"
+       ]
       },
       {
        "id": "2-matematica-calendarul",
        "titlu": "Calendarul: alaltăieri, ieri, azi, mâine, poimâine; săptămâna, luna, anul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-calendarul"
+       ]
       },
       {
        "id": "2-matematica-anotimpuri-luni",
        "titlu": "Anotimpurile și lunile lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-anotimpuri-luni"
+       ]
       },
       {
        "id": "2-matematica-lei-200-500",
        "titlu": "Leul: bancnotele de 200 și 500 de lei; schimburi până la 1000",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-lei-200-500"
+       ]
       },
       {
        "id": "2-matematica-euro",
        "titlu": "Euro și cenții",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-euro"
+       ]
       }
      ]
     },
@@ -3700,14 +3854,18 @@
       {
        "id": "2-matematica-tabele",
        "titlu": "Organizăm datele în tabele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-tabele"
+       ]
       },
       {
        "id": "2-matematica-grafice-bare",
        "titlu": "Graficul cu bare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-grafice-bare"
+       ]
       },
       {
        "id": "2-matematica-siruri-reguli",
@@ -3720,8 +3878,10 @@
       {
        "id": "2-matematica-si-sau-nu",
        "titlu": "Gândim logic: „și”, „sau”, „nu”",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl2-si-sau-nu"
+       ]
       }
      ]
     },
@@ -3849,7 +4009,7 @@
     }
    ],
    "total": 60,
-   "gata": 8,
+   "gata": 45,
    "lucru": 0
   },
   {

@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**345 din 1308 lecții din programă au lecție animată publicată (26%).**
+**425 din 1308 lecții din programă au lecție animată publicată (32%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -11,10 +11,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [5/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 99/142 |
+| Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
 | Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
 | Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
-| Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [8/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 104/156 |
+| Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [45/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 141/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
@@ -671,142 +671,142 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a II-a · Comunicare în limba română
 
-5/48 gata · 6 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
+48/48 gata · 6 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf)
 
 **Comunicăm politicos**
 
-- [ ] Mă prezint și îl prezint pe colegul meu <sub>`2-romana-ne-prezentam-prezentam-pe-cineva`</sub>
-- [ ] Cerem și dăm informații <sub>`2-romana-cerem-dam-informatii`</sub>
-- [ ] Părerea mea: formulăm o idee, o opinie, o solicitare <sub>`2-romana-parerea-mea`</sub>
-- [ ] Cuvintele politeții: salutul, cererea, respectarea opiniei celuilalt <sub>`2-romana-politetea-verbala`</sub>
-- [ ] Dialogul: cum îl începem, îl continuăm și îl încheiem <sub>`2-romana-dialogul-incepe-continua-incheie`</sub>
-- [ ] Dialog: mediul înconjurător, curățenia în clasă și acasă <sub>`2-romana-dialog-mediu-igiena`</sub>
-- [ ] Cum ne purtăm în autobuz și la spectacol <sub>`2-romana-comportarea-autobuz-spectacol`</sub>
+- [x] Mă prezint și îl prezint pe colegul meu <sub>`2-romana-ne-prezentam-prezentam-pe-cineva`</sub> → 🎬 `cl2-ne-prezentam`
+- [x] Cerem și dăm informații <sub>`2-romana-cerem-dam-informatii`</sub> → 🎬 `cl2-cerem-informatii`
+- [x] Părerea mea: formulăm o idee, o opinie, o solicitare <sub>`2-romana-parerea-mea`</sub> → 🎬 `cl2-parerea-mea`
+- [x] Cuvintele politeții: salutul, cererea, respectarea opiniei celuilalt <sub>`2-romana-politetea-verbala`</sub> → 🎬 `cl2-politetea-verbala`
+- [x] Dialogul: cum îl începem, îl continuăm și îl încheiem <sub>`2-romana-dialogul-incepe-continua-incheie`</sub> → 🎬 `cl2-dialogul`
+- [x] Dialog: mediul înconjurător, curățenia în clasă și acasă <sub>`2-romana-dialog-mediu-igiena`</sub> → 🎬 `cl2-dialog-mediu-igiena`
+- [x] Cum ne purtăm în autobuz și la spectacol <sub>`2-romana-comportarea-autobuz-spectacol`</sub> → 🎬 `cl2-autobuz-spectacol`
 
 **Povestim și descriem**
 
-- [ ] Ascultăm un text: personaje, loc, timp, ordinea întâmplărilor <sub>`2-romana-ascultam-textul`</sub>
-- [ ] Povestim întâmplări trăite sau observate <sub>`2-romana-povestim-intamplari`</sub>
-- [ ] Repovestim un text citit <sub>`2-romana-repovestim-textul-citit`</sub>
-- [ ] Descriem un obiect, un fenomen, o persoană <sub>`2-romana-descriem`</sub>
-- [ ] Legăm propozițiile: și, atunci, însă, deoarece, dacă <sub>`2-romana-cuvinte-de-legatura`</sub>
-- [ ] Vorbim corect: unul sau mai mulți, el sau ea <sub>`2-romana-acordul`</sub>
-- [ ] Pronunție clară și intonație: propoziția exclamativă <sub>`2-romana-intonatia-exclamativa`</sub>
+- [x] Ascultăm un text: personaje, loc, timp, ordinea întâmplărilor <sub>`2-romana-ascultam-textul`</sub> → 🎬 `cl2-ascultam-textul`
+- [x] Povestim întâmplări trăite sau observate <sub>`2-romana-povestim-intamplari`</sub> → 🎬 `cl2-povestim-intamplari`
+- [x] Repovestim un text citit <sub>`2-romana-repovestim-textul-citit`</sub> → 🎬 `cl2-repovestim`
+- [x] Descriem un obiect, un fenomen, o persoană <sub>`2-romana-descriem`</sub> → 🎬 `cl2-descriem`
+- [x] Legăm propozițiile: și, atunci, însă, deoarece, dacă <sub>`2-romana-cuvinte-de-legatura`</sub> → 🎬 `cl2-cuvinte-de-legatura`
+- [x] Vorbim corect: unul sau mai mulți, el sau ea <sub>`2-romana-acordul`</sub> → 🎬 `cl2-acordul`
+- [x] Pronunție clară și intonație: propoziția exclamativă <sub>`2-romana-intonatia-exclamativa`</sub> → 🎬 `cl2-propozitia-exclamativa`
 
 **Sunete, silabe, cuvinte, propoziții**
 
 - [x] Sunetele limbii române: vocale și consoane <sub>`2-romana-vocale-consoane`</sub> → 🎬 `cl1-vocale`
-- [ ] Alfabetul și ordinea alfabetică <sub>`2-romana-alfabetul-ordinea-alfabetica`</sub>
+- [x] Alfabetul și ordinea alfabetică <sub>`2-romana-alfabetul-ordinea-alfabetica`</sub> → 🎬 `cl2-ordinea-alfabetica`
 - [x] Despărțirea cuvintelor în silabe la capăt de rând <sub>`2-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl2-despartire-silabe`
-- [ ] Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte <sub>`2-romana-jocuri-cu-cuvinte`</sub>
-- [ ] Propoziția crescătoare: adăugăm, scoatem, mutăm cuvinte <sub>`2-romana-propozitia-creste`</sub>
+- [x] Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte <sub>`2-romana-jocuri-cu-cuvinte`</sub> → 🎬 `cl2-jocuri-cu-cuvinte`
+- [x] Propoziția crescătoare: adăugăm, scoatem, mutăm cuvinte <sub>`2-romana-propozitia-creste`</sub> → 🎬 `cl2-propozitia-creste`
 - [x] Cuvinte cu sens asemănător <sub>`2-romana-sens-asemanator`</sub> → 🎬 `cl2-sinonime`
 - [x] Cuvinte cu sens opus <sub>`2-romana-sens-opus`</sub> → 🎬 `romana-antonime`
-- [ ] Cuvinte care se scriu la fel, dar înseamnă altceva <sub>`2-romana-aceeasi-forma`</sub>
+- [x] Cuvinte care se scriu la fel, dar înseamnă altceva <sub>`2-romana-aceeasi-forma`</sub> → 🎬 `cl2-aceeasi-forma`
 
 **Citim texte**
 
-- [ ] Cuprinsul unei cărți <sub>`2-romana-cuprinsul-cartii`</sub>
-- [ ] Textul: titlu, autor, alineate, așezare în pagină <sub>`2-romana-textul-titlu-autor-alineate`</sub>
-- [ ] Citim cu intonație: punctul, întrebarea, exclamarea, dialogul <sub>`2-romana-citim-cu-intonatie`</sub>
-- [ ] Textul narativ: personajele <sub>`2-romana-textul-narativ-personaje`</sub>
-- [ ] Textul narativ: povestim ce am citit <sub>`2-romana-textul-narativ-povestirea`</sub>
-- [ ] Textul liric: poezii despre copilărie <sub>`2-romana-textul-liric`</sub>
-- [ ] Textul informativ: aflăm lucruri adevărate <sub>`2-romana-textul-informativ`</sub>
-- [ ] Simboluri, semne și coduri <sub>`2-romana-simboluri-si-coduri`</sub>
+- [x] Cuprinsul unei cărți <sub>`2-romana-cuprinsul-cartii`</sub> → 🎬 `cl2-cuprinsul-cartii`
+- [x] Textul: titlu, autor, alineate, așezare în pagină <sub>`2-romana-textul-titlu-autor-alineate`</sub> → 🎬 `cl2-textul-asezare`
+- [x] Citim cu intonație: punctul, întrebarea, exclamarea, dialogul <sub>`2-romana-citim-cu-intonatie`</sub> → 🎬 `cl2-citim-cu-intonatie`
+- [x] Textul narativ: personajele <sub>`2-romana-textul-narativ-personaje`</sub> → 🎬 `cl2-personajele`
+- [x] Textul narativ: povestim ce am citit <sub>`2-romana-textul-narativ-povestirea`</sub> → 🎬 `cl2-povestirea-textului`
+- [x] Textul liric: poezii despre copilărie <sub>`2-romana-textul-liric`</sub> → 🎬 `cl2-textul-liric`
+- [x] Textul informativ: aflăm lucruri adevărate <sub>`2-romana-textul-informativ`</sub> → 🎬 `cl2-textul-informativ`
+- [x] Simboluri, semne și coduri <sub>`2-romana-simboluri-si-coduri`</sub> → 🎬 `cl2-simboluri-coduri`
 
 **Scriem corect**
 
-- [ ] Recapitulăm grupurile ce, ci, ge, gi, che, chi, ghe, ghi <sub>`2-romana-grupurile-de-litere`</sub>
-- [ ] m înainte de p și b <sub>`2-romana-m-inainte-de-p-b`</sub>
-- [ ] Scriem corect cuvinte cu oa, ea, ia, ie, ua, uă <sub>`2-romana-diftongi`</sub>
-- [ ] â sau î? <sub>`2-romana-a-i-din`</sub>
-- [ ] Litera x: cs sau gz <sub>`2-romana-litera-x`</sub>
-- [ ] într-un, într-o, dintr-un, dintr-o <sub>`2-romana-intr-un-dintr-un`</sub>
+- [x] Recapitulăm grupurile ce, ci, ge, gi, che, chi, ghe, ghi <sub>`2-romana-grupurile-de-litere`</sub> → 🎬 `cl2-grupurile-de-litere`
+- [x] m înainte de p și b <sub>`2-romana-m-inainte-de-p-b`</sub> → 🎬 `cl2-m-inainte-de-p-b`
+- [x] Scriem corect cuvinte cu oa, ea, ia, ie, ua, uă <sub>`2-romana-diftongi`</sub> → 🎬 `cl2-diftongi`
+- [x] â sau î? <sub>`2-romana-a-i-din`</sub> → 🎬 `cl2-a-sau-i`
+- [x] Litera x: cs sau gz <sub>`2-romana-litera-x`</sub> → 🎬 `cl2-litera-x`
+- [x] într-un, într-o, dintr-un, dintr-o <sub>`2-romana-intr-un-dintr-un`</sub> → 🎬 `cl2-intr-un-dintr-un`
 - [x] sa sau s-a? sau sau s-au? <sub>`2-romana-sa-s-a-sau-s-au`</sub> → 🎬 `cl2-ortograme`
-- [ ] Semnul exclamării <sub>`2-romana-semnul-exclamarii`</sub>
-- [ ] Virgula: când chemăm pe cineva și când enumerăm <sub>`2-romana-virgula`</sub>
-- [ ] Două puncte <sub>`2-romana-doua-puncte`</sub>
-- [ ] Pagina caietului: tip II, dictando, titlu, autor, alineat <sub>`2-romana-pagina-caietului`</sub>
-- [ ] Copiere, transcriere, dictare <sub>`2-romana-copiere-transcriere-dictare`</sub>
+- [x] Semnul exclamării <sub>`2-romana-semnul-exclamarii`</sub> → 🎬 `cl2-semnul-exclamarii`
+- [x] Virgula: când chemăm pe cineva și când enumerăm <sub>`2-romana-virgula`</sub> → 🎬 `cl2-virgula`
+- [x] Două puncte <sub>`2-romana-doua-puncte`</sub> → 🎬 `cl2-doua-puncte`
+- [x] Pagina caietului: tip II, dictando, titlu, autor, alineat <sub>`2-romana-pagina-caietului`</sub> → 🎬 `cl2-pagina-caietului`
+- [x] Copiere, transcriere, dictare <sub>`2-romana-copiere-transcriere-dictare`</sub> → 🎬 `cl2-copiere-dictare`
 
 **Scriem mesaje și texte**
 
-- [ ] Biletul de mulțumire, de informare, de solicitare <sub>`2-romana-biletul`</sub>
-- [ ] Felicitarea <sub>`2-romana-felicitarea`</sub>
-- [ ] Afișul <sub>`2-romana-afisul`</sub>
-- [ ] Răspundem în scris la întrebări <sub>`2-romana-raspundem-in-scris`</sub>
-- [ ] Compunem 3–7 propoziții după imagini sau după întrebări <sub>`2-romana-compunerea`</sub>
-- [ ] Cartea, ziarul sau revista clasei <sub>`2-romana-revista-clasei`</sub>
+- [x] Biletul de mulțumire, de informare, de solicitare <sub>`2-romana-biletul`</sub> → 🎬 `cl2-biletul`
+- [x] Felicitarea <sub>`2-romana-felicitarea`</sub> → 🎬 `cl2-felicitarea`
+- [x] Afișul <sub>`2-romana-afisul`</sub> → 🎬 `cl2-afisul`
+- [x] Răspundem în scris la întrebări <sub>`2-romana-raspundem-in-scris`</sub> → 🎬 `cl2-raspundem-in-scris`
+- [x] Compunem 3–7 propoziții după imagini sau după întrebări <sub>`2-romana-compunerea`</sub> → 🎬 `cl2-compunerea`
+- [x] Cartea, ziarul sau revista clasei <sub>`2-romana-revista-clasei`</sub> → 🎬 `cl2-revista-clasei`
 
 ### Clasa a II-a · Matematică și explorarea mediului
 
-8/60 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
+45/60 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 3418/19.03.2013](https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf)
 
 **Numerele naturale de la 0 la 1000**
 
-- [ ] Numerele până la 100, scrise cu cifre și cu litere <sub>`2-matematica-numere-0-100-litere`</sub>
-- [ ] Sutele întregi: 100, 200, …, 1000 <sub>`2-matematica-sute-intregi`</sub>
-- [ ] Numerele de trei cifre: sute, zeci, unități <sub>`2-matematica-numere-trei-cifre`</sub>
-- [ ] Comparăm numerele până la 1000 <sub>`2-matematica-comparare-0-1000`</sub>
-- [ ] Ordonăm numerele până la 1000; axa numerelor <sub>`2-matematica-ordonare-0-1000`</sub>
+- [x] Numerele până la 100, scrise cu cifre și cu litere <sub>`2-matematica-numere-0-100-litere`</sub> → 🎬 `cl2-numere-cu-litere`
+- [x] Sutele întregi: 100, 200, …, 1000 <sub>`2-matematica-sute-intregi`</sub> → 🎬 `cl2-sute-intregi`
+- [x] Numerele de trei cifre: sute, zeci, unități <sub>`2-matematica-numere-trei-cifre`</sub> → 🎬 `cl2-numere-trei-cifre`
+- [x] Comparăm numerele până la 1000 <sub>`2-matematica-comparare-0-1000`</sub> → 🎬 `cl2-comparare-1000`
+- [x] Ordonăm numerele până la 1000; axa numerelor <sub>`2-matematica-ordonare-0-1000`</sub> → 🎬 `cl2-ordonare-1000`
 - [x] Numere pare și impare până la 1000 <sub>`2-matematica-pare-impare`</sub> → 🎬 `cl2-pare-impare`
-- [ ] Rotunjim la zeci și la sute; estimăm rezultatul <sub>`2-matematica-rotunjire-zeci-sute`</sub>
+- [x] Rotunjim la zeci și la sute; estimăm rezultatul <sub>`2-matematica-rotunjire-zeci-sute`</sub> → 🎬 `cl2-rotunjire-zeci-sute`
 
 **Adunarea și scăderea în concentrul 0–1000**
 
-- [ ] Adunăm și scădem sute și zeci întregi <sub>`2-matematica-sute-zeci-intregi`</sub>
-- [ ] Adunarea până la 1000, fără trecere peste ordin <sub>`2-matematica-adunare-0-1000-fara`</sub>
-- [ ] Scăderea până la 1000, fără trecere peste ordin <sub>`2-matematica-scadere-0-1000-fara`</sub>
-- [ ] Adunarea până la 1000, cu trecere peste ordin <sub>`2-matematica-adunare-0-1000-cu`</sub>
-- [ ] Scăderea până la 1000, cu trecere peste ordin <sub>`2-matematica-scadere-0-1000-cu`</sub>
+- [x] Adunăm și scădem sute și zeci întregi <sub>`2-matematica-sute-zeci-intregi`</sub> → 🎬 `cl2-sute-zeci-intregi`
+- [x] Adunarea până la 1000, fără trecere peste ordin <sub>`2-matematica-adunare-0-1000-fara`</sub> → 🎬 `cl2-adunare-1000-fara`
+- [x] Scăderea până la 1000, fără trecere peste ordin <sub>`2-matematica-scadere-0-1000-fara`</sub> → 🎬 `cl2-scadere-1000-fara`
+- [x] Adunarea până la 1000, cu trecere peste ordin <sub>`2-matematica-adunare-0-1000-cu`</sub> → 🎬 `cl2-adunare-1000-cu`
+- [x] Scăderea până la 1000, cu trecere peste ordin <sub>`2-matematica-scadere-0-1000-cu`</sub> → 🎬 `cl2-scadere-1000-cu`
 - [x] Aflăm termenul necunoscut <sub>`2-matematica-termen-necunoscut`</sub> → 🎬 `cl2-termen-necunoscut`
 
 **Înmulțirea și împărțirea în concentrul 0–100**
 
 - [x] Înmulțirea ca adunare repetată: factori și produs <sub>`2-matematica-inmultirea-adunare-repetata`</sub> → 🎬 `cl2-inmultirea`
-- [ ] Înmulțirea: schimbăm ordinea factorilor; înmulțim cu 1 și cu 0 <sub>`2-matematica-proprietati-inmultire`</sub>
-- [ ] Înmulțirea cu 2 și cu 3 <sub>`2-matematica-inmultire-2-3`</sub>
-- [ ] Înmulțirea cu 4 și cu 5 <sub>`2-matematica-inmultire-4-5`</sub>
-- [ ] Înmulțirea cu 6 și cu 7 <sub>`2-matematica-inmultire-6-7`</sub>
-- [ ] Înmulțirea cu 8, cu 9 și cu 10 <sub>`2-matematica-inmultire-8-9-10`</sub>
+- [x] Înmulțirea: schimbăm ordinea factorilor; înmulțim cu 1 și cu 0 <sub>`2-matematica-proprietati-inmultire`</sub> → 🎬 `cl2-proprietati-inmultire`
+- [x] Înmulțirea cu 2 și cu 3 <sub>`2-matematica-inmultire-2-3`</sub> → 🎬 `cl2-inmultire-2-3`
+- [x] Înmulțirea cu 4 și cu 5 <sub>`2-matematica-inmultire-4-5`</sub> → 🎬 `cl2-inmultire-4-5`
+- [x] Înmulțirea cu 6 și cu 7 <sub>`2-matematica-inmultire-6-7`</sub> → 🎬 `cl2-inmultire-6-7`
+- [x] Înmulțirea cu 8, cu 9 și cu 10 <sub>`2-matematica-inmultire-8-9-10`</sub> → 🎬 `cl2-inmultire-8-9-10`
 - [x] Împărțirea: împărțim în părți egale (scăderi repetate) <sub>`2-matematica-impartirea-parti-egale`</sub> → 🎬 `cl2-impartire`
-- [ ] Împărțim folosind tabla înmulțirii <sub>`2-matematica-impartirea-cu-inmultirea`</sub>
+- [x] Împărțim folosind tabla înmulțirii <sub>`2-matematica-impartirea-cu-inmultirea`</sub> → 🎬 `cl2-impartirea-tabla`
 - [x] Proba înmulțirii și proba împărțirii <sub>`2-matematica-proba-inmultirii-impartirii`</sub> → 🎬 `cl2-impartire`
-- [ ] Ordinea efectuării operațiilor <sub>`2-matematica-ordinea-operatiilor`</sub>
-- [ ] Jumătatea și sfertul: ½ și ¼; dublul <sub>`2-matematica-jumatate-sfert`</sub>
-- [ ] Fracții echivalente: ½ = 2/4 <sub>`2-matematica-fractii-echivalente`</sub>
+- [x] Ordinea efectuării operațiilor <sub>`2-matematica-ordinea-operatiilor`</sub> → 🎬 `cl2-ordinea-operatiilor`
+- [x] Jumătatea și sfertul: ½ și ¼; dublul <sub>`2-matematica-jumatate-sfert`</sub> → 🎬 `cl2-jumatate-sfert`
+- [x] Fracții echivalente: ½ = 2/4 <sub>`2-matematica-fractii-echivalente`</sub> → 🎬 `cl2-fractii-echivalente`
 
 **Probleme**
 
-- [ ] Probleme cu una sau două operații de adunare și scădere <sub>`2-matematica-probleme-adunare-scadere`</sub>
-- [ ] Probleme cu înmulțire și împărțire <sub>`2-matematica-probleme-inmultire-impartire`</sub>
-- [ ] Probleme cu mai multe operații; compunem probleme <sub>`2-matematica-probleme-mai-multe-operatii`</sub>
+- [x] Probleme cu una sau două operații de adunare și scădere <sub>`2-matematica-probleme-adunare-scadere`</sub> → 🎬 `cl2-probleme-adunare-scadere`
+- [x] Probleme cu înmulțire și împărțire <sub>`2-matematica-probleme-inmultire-impartire`</sub> → 🎬 `cl2-probleme-inmultire`
+- [x] Probleme cu mai multe operații; compunem probleme <sub>`2-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl2-probleme-mai-multe`
 
 **Figuri și corpuri geometrice**
 
-- [ ] Unde se află? Rânduri, coloane și repere <sub>`2-matematica-localizare-rand-coloana`</sub>
-- [ ] Figurile plane, semicercul și axa de simetrie <sub>`2-matematica-figuri-semicerc-simetrie`</sub>
+- [x] Unde se află? Rânduri, coloane și repere <sub>`2-matematica-localizare-rand-coloana`</sub> → 🎬 `cl2-rand-coloana`
+- [x] Figurile plane, semicercul și axa de simetrie <sub>`2-matematica-figuri-semicerc-simetrie`</sub> → 🎬 `cl2-figuri-simetrie`
 - [x] Cub, cuboid, cilindru, sferă, con: le construim din desfășurare <sub>`2-matematica-corpuri-desfasurare`</sub> → 🎬 `cl2-corpuri`
 
 **Măsurări**
 
-- [ ] Lungimea: metrul, centimetrul, milimetrul <sub>`2-matematica-metrul-cm-mm`</sub>
-- [ ] Capacitatea: litrul și mililitrul <sub>`2-matematica-litrul-mililitrul`</sub>
-- [ ] Masa: kilogramul, gramul; cântarul și balanța <sub>`2-matematica-kilogramul-gramul`</sub>
-- [ ] Ora și minutele: 1 oră = 60 de minute, din 5 în 5 <sub>`2-matematica-ora-minutul`</sub>
-- [ ] Jumătatea de oră și sfertul de oră <sub>`2-matematica-jumatate-sfert-ora`</sub>
-- [ ] Calendarul: alaltăieri, ieri, azi, mâine, poimâine; săptămâna, luna, anul <sub>`2-matematica-calendarul`</sub>
-- [ ] Anotimpurile și lunile lor <sub>`2-matematica-anotimpuri-luni`</sub>
-- [ ] Leul: bancnotele de 200 și 500 de lei; schimburi până la 1000 <sub>`2-matematica-lei-200-500`</sub>
-- [ ] Euro și cenții <sub>`2-matematica-euro`</sub>
+- [x] Lungimea: metrul, centimetrul, milimetrul <sub>`2-matematica-metrul-cm-mm`</sub> → 🎬 `cl2-metrul-cm-mm`
+- [x] Capacitatea: litrul și mililitrul <sub>`2-matematica-litrul-mililitrul`</sub> → 🎬 `cl2-litrul-mililitrul`
+- [x] Masa: kilogramul, gramul; cântarul și balanța <sub>`2-matematica-kilogramul-gramul`</sub> → 🎬 `cl2-kilogramul-gramul`
+- [x] Ora și minutele: 1 oră = 60 de minute, din 5 în 5 <sub>`2-matematica-ora-minutul`</sub> → 🎬 `cl2-ora-minutul`
+- [x] Jumătatea de oră și sfertul de oră <sub>`2-matematica-jumatate-sfert-ora`</sub> → 🎬 `cl2-jumatate-sfert-ora`
+- [x] Calendarul: alaltăieri, ieri, azi, mâine, poimâine; săptămâna, luna, anul <sub>`2-matematica-calendarul`</sub> → 🎬 `cl2-calendarul`
+- [x] Anotimpurile și lunile lor <sub>`2-matematica-anotimpuri-luni`</sub> → 🎬 `cl2-anotimpuri-luni`
+- [x] Leul: bancnotele de 200 și 500 de lei; schimburi până la 1000 <sub>`2-matematica-lei-200-500`</sub> → 🎬 `cl2-lei-200-500`
+- [x] Euro și cenții <sub>`2-matematica-euro`</sub> → 🎬 `cl2-euro`
 
 **Date, regularități și logică**
 
-- [ ] Organizăm datele în tabele <sub>`2-matematica-tabele`</sub>
-- [ ] Graficul cu bare <sub>`2-matematica-grafice-bare`</sub>
+- [x] Organizăm datele în tabele <sub>`2-matematica-tabele`</sub> → 🎬 `cl2-tabele`
+- [x] Graficul cu bare <sub>`2-matematica-grafice-bare`</sub> → 🎬 `cl2-grafice-bare`
 - [x] Șiruri cu regulă până la 1000 <sub>`2-matematica-siruri-reguli`</sub> → 🎬 `logica-siruri`
-- [ ] Gândim logic: „și”, „sau”, „nu” <sub>`2-matematica-si-sau-nu`</sub>
+- [x] Gândim logic: „și”, „sau”, „nu” <sub>`2-matematica-si-sau-nu`</sub> → 🎬 `cl2-si-sau-nu`
 
 **Corpul omenesc și sănătatea**
 
@@ -3028,6 +3028,86 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-titlu-autor-alineat`
 - `cl1-zeci-intregi-numere`
 - `cl1-ziua-saptamana`
+- `cl2-a-sau-i`
+- `cl2-aceeasi-forma`
+- `cl2-acordul`
+- `cl2-adunare-1000-cu`
+- `cl2-adunare-1000-fara`
+- `cl2-afisul`
+- `cl2-anotimpuri-luni`
+- `cl2-ascultam-textul`
+- `cl2-autobuz-spectacol`
+- `cl2-biletul`
+- `cl2-calendarul`
+- `cl2-cerem-informatii`
+- `cl2-citim-cu-intonatie`
+- `cl2-comparare-1000`
+- `cl2-compunerea`
+- `cl2-copiere-dictare`
+- `cl2-cuprinsul-cartii`
+- `cl2-cuvinte-de-legatura`
+- `cl2-descriem`
+- `cl2-dialog-mediu-igiena`
+- `cl2-dialogul`
+- `cl2-diftongi`
+- `cl2-doua-puncte`
+- `cl2-euro`
+- `cl2-felicitarea`
+- `cl2-figuri-simetrie`
+- `cl2-fractii-echivalente`
+- `cl2-grafice-bare`
+- `cl2-grupurile-de-litere`
+- `cl2-impartirea-tabla`
+- `cl2-inmultire-2-3`
+- `cl2-inmultire-4-5`
+- `cl2-inmultire-6-7`
+- `cl2-inmultire-8-9-10`
+- `cl2-intr-un-dintr-un`
+- `cl2-jocuri-cu-cuvinte`
+- `cl2-jumatate-sfert-ora`
+- `cl2-jumatate-sfert`
+- `cl2-kilogramul-gramul`
+- `cl2-lei-200-500`
+- `cl2-litera-x`
+- `cl2-litrul-mililitrul`
+- `cl2-m-inainte-de-p-b`
+- `cl2-metrul-cm-mm`
+- `cl2-ne-prezentam`
+- `cl2-numere-cu-litere`
+- `cl2-numere-trei-cifre`
+- `cl2-ora-minutul`
+- `cl2-ordinea-alfabetica`
+- `cl2-ordinea-operatiilor`
+- `cl2-ordonare-1000`
+- `cl2-pagina-caietului`
+- `cl2-parerea-mea`
+- `cl2-personajele`
+- `cl2-politetea-verbala`
+- `cl2-povestim-intamplari`
+- `cl2-povestirea-textului`
+- `cl2-probleme-adunare-scadere`
+- `cl2-probleme-inmultire`
+- `cl2-probleme-mai-multe`
+- `cl2-propozitia-creste`
+- `cl2-propozitia-exclamativa`
+- `cl2-proprietati-inmultire`
+- `cl2-rand-coloana`
+- `cl2-raspundem-in-scris`
+- `cl2-repovestim`
+- `cl2-revista-clasei`
+- `cl2-rotunjire-zeci-sute`
+- `cl2-scadere-1000-cu`
+- `cl2-scadere-1000-fara`
+- `cl2-semnul-exclamarii`
+- `cl2-si-sau-nu`
+- `cl2-simboluri-coduri`
+- `cl2-sute-intregi`
+- `cl2-sute-zeci-intregi`
+- `cl2-tabele`
+- `cl2-textul-asezare`
+- `cl2-textul-informativ`
+- `cl2-textul-liric`
+- `cl2-virgula`
 - `cp-arte-amprente`
 - `cp-arte-colaj`
 - `cp-arte-felicitari`
