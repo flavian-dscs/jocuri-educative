@@ -332,6 +332,58 @@ if (comanda === 'voci') {
   const { unlink } = await import('node:fs/promises');
   for (const [i, b] of bucati.entries()) if (!b.ok) await unlink(path.join(dosar, lot.chei[i] + '.mp3')).catch(() => {});
   console.log(`✓ lotul ${nr}: ${scrise}/${lot.chei.length} replici${rele.length ? ` · de refăcut: ${rele.map((t) => `„${t}”`).join(', ')}` : ''}`);
+} else if (comanda === 'taie-tacere') {
+  // taie-tacere <dosar> <loturi.json> <lot> <url|->  → ca „taie”, dar fără transcriere: împarte lotul după pauzele
+  // lungi (<break time="1.5s"/>) găsite de ffmpeg. Lotul se scrie doar dacă sunt exact atâtea pauze lungi câte
+  // despărțiri are și dacă fiecare bucată are o durată potrivită cu textul ei; altfel nu se scrie nimic (se reface).
+  const [dosar, fisLoturi, nr, url] = rest;
+  const lot = JSON.parse(await readFile(fisLoturi, 'utf8')).find((l) => String(l.lot) === String(nr));
+  const { execFileSync } = await import('node:child_process');
+  const brut = path.join(dosar, `lot-${nr}.mp3`);
+  if (url !== '-') {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error(`descărcare ${r.status}`);
+    await writeFile(brut, Buffer.from(await r.arrayBuffer()));
+  }
+  const durata = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', brut], { encoding: 'utf8' }));
+  // ffmpeg scrie tăcerile găsite în stderr
+  const { spawnSync } = await import('node:child_process');
+  const err = spawnSync('ffmpeg', ['-hide_banner', '-i', brut, '-af', 'silencedetect=noise=-38dB:d=0.35', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
+  const C = await import('../public/js/lectii-animate/comun.mjs');
+  const tacere = [];
+  let start = null;
+  for (const l of err.split('\n')) {
+    const s = l.match(/silence_start: ([\d.]+)/);
+    const e = l.match(/silence_end: ([\d.]+)/);
+    if (s) start = Number(s[1]);
+    if (e && start != null) tacere.push({ de: Math.max(0, start), pana: Number(e[1]), lung: Number(e[1]) - Math.max(0, start) }), (start = null);
+  }
+  // tăcerile de la început și de la sfârșit nu despart replici
+  const interior = tacere.filter((t) => t.de > 0.05 && t.pana < durata - 0.05);
+  const texte = lot.prompt.split(PAUZA.trim()).map((t) => t.trim());
+  const n = texte.length;
+  const alese = [...interior].sort((a, b) => b.lung - a.lung).slice(0, n - 1).sort((a, b) => a.de - b.de);
+  const urmatoarea = [...interior].sort((a, b) => b.lung - a.lung)[n - 1];
+  const prag = alese.length ? Math.min(...alese.map((t) => t.lung)) : Infinity;
+  const motiv = alese.length !== n - 1 ? `${interior.length} pauze, trebuie ${n - 1}` : prag < 0.9 ? `pauză prea scurtă (${prag.toFixed(2)}s)` : urmatoarea && urmatoarea.lung > prag - 0.25 ? `pauze ambigue (${urmatoarea.lung.toFixed(2)}s / ${prag.toFixed(2)}s)` : null;
+  const capete = [0, ...alese.flatMap((t) => [t.de, t.pana]), durata];
+  const bucati = texte.map((t, i) => ({ t, de: capete[2 * i], pana: capete[2 * i + 1] }));
+  // fiecare bucată: durata vorbită trebuie să se potrivească (aproximativ) cu lungimea textului
+  const rele = motiv ? [] : bucati.filter((b) => {
+    const litere = simplu(b.t.replace(/\d+/g, (x) => ' ' + C.inCuvinte(Number(x)) + ' ')).length || 1;
+    const sec = b.pana - b.de;
+    return sec < 0.25 || litere / sec > 30 || (litere > 6 && litere / sec < 4);
+  });
+  if (motiv || rele.length) {
+    console.log(`✗ lotul ${nr}: nu s-a tăiat (${motiv || `durate nepotrivite: ${rele.map((b) => `„${b.t.slice(0, 30)}”`).join(', ')}`})`);
+  } else {
+    for (const [i, b] of bucati.entries()) {
+      const de = Math.max(0, b.de - (i ? 0.12 : 0));
+      const pana = Math.min(durata, b.pana + (i < n - 1 ? 0.2 : 0));
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', brut, '-ss', de.toFixed(3), '-to', pana.toFixed(3), '-ar', '44100', '-ac', '1', '-b:a', '64k', path.join(dosar, lot.chei[i] + '.mp3')]);
+    }
+    console.log(`✓ lotul ${nr}: ${n}/${lot.chei.length} replici (după pauze)`);
+  }
 } else if (comanda === 'importa') {
   // importa <dosar> <cheie>=<url> ...  → descarcă vocile făcute prin MCP și le trece la formatul lecțiilor (mp3 mono 64k)
   const [dosar, ...perechi] = rest;
