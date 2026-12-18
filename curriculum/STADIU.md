@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**577 din 1308 lecții din programă au lecție animată publicată (44%).**
+**598 din 1308 lecții din programă au lecție animată publicată (46%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -15,7 +15,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 41/76 |
 | Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 43/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
-| Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
+| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 21/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [2/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 2/36 |
@@ -1129,52 +1129,52 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Științe ale naturii
 
-0/21 gata · 11 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+21/21 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
 
 **Caracteristici ale lumii vii**
 
-- [ ] 🟡 Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub> → 🎬 `cl3-vietuitoarele`
-- [ ] 🟡 Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub> → 🎬 `cl3-plantele-reactioneaza`
-- [ ] 🟡 Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub> → 🎬 `cl3-animalele-reactioneaza`
-- [ ] 🟡 Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub> → 🎬 `cl3-insecte-pesti-amfibieni`
-- [ ] 🟡 Grupele de animale (II): reptile, păsări, mamifere <sub>`3-stiinte-grupe-animale-reptile-pasari-mamifere`</sub> → 🎬 `cl3-reptile-pasari-mamifere`
+- [x] Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub> → 🎬 `cl3-vietuitoarele`
+- [x] Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub> → 🎬 `cl3-plantele-reactioneaza`
+- [x] Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub> → 🎬 `cl3-animalele-reactioneaza`
+- [x] Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub> → 🎬 `cl3-insecte-pesti-amfibieni`
+- [x] Grupele de animale (II): reptile, păsări, mamifere <sub>`3-stiinte-grupe-animale-reptile-pasari-mamifere`</sub> → 🎬 `cl3-reptile-pasari-mamifere`
 
 **Omul – menținerea stării de sănătate**
 
-- [ ] 🟡 Activitate și odihnă: somnul, odihna activă și programul zilei <sub>`3-stiinte-activitate-odihna`</sub> → 🎬 `cl3-activitate-odihna`
+- [x] Activitate și odihnă: somnul, odihna activă și programul zilei <sub>`3-stiinte-activitate-odihna`</sub> → 🎬 `cl3-activitate-odihna`
 
 **Pământul – mediu de viață**
 
-- [ ] 🟡 Apa, aerul și solul. Surse de apă: tipuri și utilizări <sub>`3-stiinte-apa-aer-sol`</sub> → 🎬 `cl3-apa-aer-sol`
-- [ ] 🟡 Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub> → 🎬 `cl3-resurse-naturale`
-- [ ] Mișcarea apei pe suprafața Pământului <sub>`3-stiinte-miscarea-apei`</sub>
-- [ ] Stările apei și circuitul apei în natură <sub>`3-stiinte-circuitul-apei`</sub>
-- [ ] Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet <sub>`3-stiinte-fenomene-naturii`</sub>
+- [x] Apa, aerul și solul. Surse de apă: tipuri și utilizări <sub>`3-stiinte-apa-aer-sol`</sub> → 🎬 `cl3-apa-aer-sol`
+- [x] Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub> → 🎬 `cl3-resurse-naturale`
+- [x] Mișcarea apei pe suprafața Pământului <sub>`3-stiinte-miscarea-apei`</sub> → 🎬 `cl3-miscarea-apei`
+- [x] Stările apei și circuitul apei în natură <sub>`3-stiinte-circuitul-apei`</sub> → 🎬 `cl3-circuitul-apei`
+- [x] Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet <sub>`3-stiinte-fenomene-naturii`</sub> → 🎬 `cl3-fenomene-naturii`
 
 **Influența omului asupra mediului de viață**
 
-- [ ] 🟡 Poluarea apei, a solului și a aerului <sub>`3-stiinte-poluarea`</sub> → 🎬 `cl3-poluarea`
+- [x] Poluarea apei, a solului și a aerului <sub>`3-stiinte-poluarea`</sub> → 🎬 `cl3-poluarea`
 
 **Corpuri – proprietăți**
 
-- [ ] 🟡 Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub> → 🎬 `cl3-proprietati-corpuri`
-- [ ] 🟡 Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub> → 🎬 `cl3-stari-de-agregare`
-- [ ] Proprietățile unor metale și utilizările lor <sub>`3-stiinte-metale`</sub>
-- [ ] Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea <sub>`3-stiinte-interactiuni`</sub>
-- [ ] Magneții și utilizările lor. Busola <sub>`3-stiinte-magneti-busola`</sub>
+- [x] Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub> → 🎬 `cl3-proprietati-corpuri`
+- [x] Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub> → 🎬 `cl3-stari-de-agregare`
+- [x] Proprietățile unor metale și utilizările lor <sub>`3-stiinte-metale`</sub> → 🎬 `cl3-metale`
+- [x] Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea <sub>`3-stiinte-interactiuni`</sub> → 🎬 `cl3-interactiuni`
+- [x] Magneții și utilizările lor. Busola <sub>`3-stiinte-magneti-busola`</sub> → 🎬 `cl3-magneti-busola`
 
 **Forțe și efecte**
 
-- [ ] Efectele interacțiunilor: deformarea și punerea în mișcare <sub>`3-stiinte-efecte-interactiuni`</sub>
-- [ ] Mișcare și repaus: distanță, durată, rapiditate <sub>`3-stiinte-miscare-repaus`</sub>
+- [x] Efectele interacțiunilor: deformarea și punerea în mișcare <sub>`3-stiinte-efecte-interactiuni`</sub> → 🎬 `cl3-efecte-interactiuni`
+- [x] Mișcare și repaus: distanță, durată, rapiditate <sub>`3-stiinte-miscare-repaus`</sub> → 🎬 `cl3-miscare-repaus`
 
 **Tipuri de transformări ale materiei**
 
-- [ ] Transformări ale materiei: topire, solidificare, vaporizare, condensare <sub>`3-stiinte-topire-solidificare-vaporizare-condensare`</sub>
+- [x] Transformări ale materiei: topire, solidificare, vaporizare, condensare <sub>`3-stiinte-topire-solidificare-vaporizare-condensare`</sub> → 🎬 `cl3-transformari-materie`
 
 **Demersul investigativ**
 
-- [ ] Micul cercetător: o investigație după un plan dat (de ex. „Planta are nevoie de lumină?”) <sub>`3-stiinte-investigatie-plan-dat`</sub>
+- [x] Micul cercetător: o investigație după un plan dat (de ex. „Planta are nevoie de lumină?”) <sub>`3-stiinte-investigatie-plan-dat`</sub> → 🎬 `cl3-micul-cercetator`
 
 ### Clasa a III-a · Educație civică
 
@@ -3169,11 +3169,14 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl2-vietuitoarele`
 - `cl2-virgula`
 - `cl2-zi-noapte`
+- `cl3-activitate-odihna`
 - `cl3-adjectivul`
 - `cl3-adunare-scadere-1000`
 - `cl3-adunare-scadere-cu-10000`
 - `cl3-adunare-scadere-fara-10000`
 - `cl3-afisul`
+- `cl3-animalele-reactioneaza`
+- `cl3-apa-aer-sol`
 - `cl3-banii`
 - `cl3-capat-de-rand`
 - `cl3-cartea-mea`
@@ -3181,6 +3184,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-ceasul`
 - `cl3-cererea`
 - `cl3-cifre-romane`
+- `cl3-circuitul-apei`
 - `cl3-comparare-10000`
 - `cl3-comparare-fractii`
 - `cl3-compunere-probleme`
@@ -3192,7 +3196,9 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-descrierea-scrisa`
 - `cl3-discutia`
 - `cl3-dublu-jumatate-sfert`
+- `cl3-efecte-interactiuni`
 - `cl3-emailul`
+- `cl3-fenomene-naturii`
 - `cl3-fluturasul`
 - `cl3-fractii-suma`
 - `cl3-fragmentul-descriptiv`
@@ -3205,14 +3211,21 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-inmultire-10-100`
 - `cl3-inmultire-cu-o-cifra`
 - `cl3-inmultire-doua-cifre`
+- `cl3-insecte-pesti-amfibieni`
 - `cl3-instructiuni`
+- `cl3-interactiuni`
 - `cl3-invitatia`
 - `cl3-kilogramul`
 - `cl3-linii`
 - `cl3-litrul`
+- `cl3-magneti-busola`
+- `cl3-metale`
 - `cl3-metoda-figurativa`
 - `cl3-metrul`
+- `cl3-micul-cercetator`
 - `cl3-mii-sute-zeci-unitati`
+- `cl3-miscare-repaus`
+- `cl3-miscarea-apei`
 - `cl3-nu-am-inteles`
 - `cl3-numar-necunoscut`
 - `cl3-numarul`
@@ -3222,22 +3235,28 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-ortografia`
 - `cl3-parerea-mea`
 - `cl3-personajele`
+- `cl3-plantele-reactioneaza`
 - `cl3-poezia`
 - `cl3-poligoane`
+- `cl3-poluarea`
 - `cl3-povestirea-scrisa`
 - `cl3-pretuim-cartile`
 - `cl3-prezentarea`
 - `cl3-probleme-operatii`
 - `cl3-pronumele`
 - `cl3-proprietati-adunare`
+- `cl3-proprietati-corpuri`
 - `cl3-proprietati-inmultire`
 - `cl3-punctuatia`
 - `cl3-relatarea`
+- `cl3-reptile-pasari-mamifere`
+- `cl3-resurse-naturale`
 - `cl3-retea`
 - `cl3-rotunjire-10000`
 - `cl3-sensul-cuvantului`
 - `cl3-simetrie`
 - `cl3-siruri-reguli`
+- `cl3-stari-de-agregare`
 - `cl3-stiu-vreau-am-invatat`
 - `cl3-tabelul-organizatorul`
 - `cl3-tabelul`
@@ -3247,4 +3266,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-textul-de-informare`
 - `cl3-textul-narativ`
 - `cl3-timpul`
+- `cl3-transformari-materie`
 - `cl3-unghiul`
+- `cl3-vietuitoarele`

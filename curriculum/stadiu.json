@@ -4221,7 +4221,7 @@
       {
        "id": "3-stiinte-caracteristici-vietuitoare",
        "titlu": "Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-vietuitoarele"
        ]
@@ -4229,7 +4229,7 @@
       {
        "id": "3-stiinte-reactii-plante",
        "titlu": "Cum reacționează plantele la schimbările mediului (lumină, apă, sol)",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-plantele-reactioneaza"
        ]
@@ -4237,7 +4237,7 @@
       {
        "id": "3-stiinte-reactii-animale",
        "titlu": "Cum reacționează animalele la frig, căldură, pericol și mișcare",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-animalele-reactioneaza"
        ]
@@ -4245,7 +4245,7 @@
       {
        "id": "3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni",
        "titlu": "Grupele de animale (I): insecte, pești, amfibieni",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-insecte-pesti-amfibieni"
        ]
@@ -4253,7 +4253,7 @@
       {
        "id": "3-stiinte-grupe-animale-reptile-pasari-mamifere",
        "titlu": "Grupele de animale (II): reptile, păsări, mamifere",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-reptile-pasari-mamifere"
        ]
@@ -4267,7 +4267,7 @@
       {
        "id": "3-stiinte-activitate-odihna",
        "titlu": "Activitate și odihnă: somnul, odihna activă și programul zilei",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-activitate-odihna"
        ]
@@ -4281,7 +4281,7 @@
       {
        "id": "3-stiinte-apa-aer-sol",
        "titlu": "Apa, aerul și solul. Surse de apă: tipuri și utilizări",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-apa-aer-sol"
        ]
@@ -4289,7 +4289,7 @@
       {
        "id": "3-stiinte-resurse-naturale",
        "titlu": "Resursele naturale și folosirea lor responsabilă",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-resurse-naturale"
        ]
@@ -4297,20 +4297,26 @@
       {
        "id": "3-stiinte-miscarea-apei",
        "titlu": "Mișcarea apei pe suprafața Pământului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-miscarea-apei"
+       ]
       },
       {
        "id": "3-stiinte-circuitul-apei",
        "titlu": "Stările apei și circuitul apei în natură",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-circuitul-apei"
+       ]
       },
       {
        "id": "3-stiinte-fenomene-naturii",
        "titlu": "Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-fenomene-naturii"
+       ]
       }
      ]
     },
@@ -4321,7 +4327,7 @@
       {
        "id": "3-stiinte-poluarea",
        "titlu": "Poluarea apei, a solului și a aerului",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-poluarea"
        ]
@@ -4335,7 +4341,7 @@
       {
        "id": "3-stiinte-proprietati-corpuri",
        "titlu": "Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm)",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-proprietati-corpuri"
        ]
@@ -4343,7 +4349,7 @@
       {
        "id": "3-stiinte-stari-de-agregare",
        "titlu": "Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-stari-de-agregare"
        ]
@@ -4351,20 +4357,26 @@
       {
        "id": "3-stiinte-metale",
        "titlu": "Proprietățile unor metale și utilizările lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-metale"
+       ]
       },
       {
        "id": "3-stiinte-interactiuni",
        "titlu": "Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-interactiuni"
+       ]
       },
       {
        "id": "3-stiinte-magneti-busola",
        "titlu": "Magneții și utilizările lor. Busola",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-magneti-busola"
+       ]
       }
      ]
     },
@@ -4375,14 +4387,18 @@
       {
        "id": "3-stiinte-efecte-interactiuni",
        "titlu": "Efectele interacțiunilor: deformarea și punerea în mișcare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-efecte-interactiuni"
+       ]
       },
       {
        "id": "3-stiinte-miscare-repaus",
        "titlu": "Mișcare și repaus: distanță, durată, rapiditate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-miscare-repaus"
+       ]
       }
      ]
     },
@@ -4393,8 +4409,10 @@
       {
        "id": "3-stiinte-topire-solidificare-vaporizare-condensare",
        "titlu": "Transformări ale materiei: topire, solidificare, vaporizare, condensare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-transformari-materie"
+       ]
       }
      ]
     },
@@ -4405,15 +4423,17 @@
       {
        "id": "3-stiinte-investigatie-plan-dat",
        "titlu": "Micul cercetător: o investigație după un plan dat (de ex. „Planta are nevoie de lumină?”)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-micul-cercetator"
+       ]
       }
      ]
     }
    ],
    "total": 21,
-   "gata": 0,
-   "lucru": 11
+   "gata": 21,
+   "lucru": 0
   },
   {
    "clasa": 4,
