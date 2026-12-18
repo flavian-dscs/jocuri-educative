@@ -3,7 +3,7 @@
 import { FINAL } from './comun.mjs';
 
 export const LECTIE = { id: 'cp-engleza-cantece', titlu: 'Rhymes: cântece și rime în engleză', icon: '🎵', clasa: 0, materie: 'engleza', mascota: 'feni', limba: 'en', catalog: null, joc: '/games/quiz-arena/', programa: ['0-limba-moderna-cantece-rime'] };
-export const STRAINE = ['One, two, buckle my shoe', 'Three, four, knock at the door', 'Rain, rain, go away', 'buckle my shoe', 'knock at the door', 'go away', 'shoe', 'door', 'rain', 'Very good', 'Yes', 'Hello'];
+export const STRAINE = ['Rhymes', 'One, two, buckle my shoe', 'Three, four, knock at the door', 'Rain, rain, go away', 'buckle my shoe', 'knock at the door', 'go away', 'shoe', 'door', 'rain', 'Very good', 'Yes', 'Hello', 'Three, four', 'one', 'two', 'three', 'four'];
 export const CAPITOLE = ['Pornim', 'Rima cu numere', 'Rima ploii', 'Regula'];
 
 export const PASI = [

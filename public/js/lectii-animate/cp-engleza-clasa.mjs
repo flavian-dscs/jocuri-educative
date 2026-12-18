@@ -2,7 +2,7 @@
 import { FINAL } from './comun.mjs';
 
 export const LECTIE = { id: 'cp-engleza-clasa', titlu: 'What is this? Obiectele din clasă', icon: '✏️', clasa: 0, materie: 'engleza', mascota: 'feni', limba: 'en', catalog: null, joc: '/games/quiz-arena/', programa: ['0-limba-moderna-ce-este-aceasta'] };
-export const STRAINE = ['What is this', "It's a pencil", "It's a book", "It's a bag", "It's a chair", "It's a", 'a pencil', 'a book', 'a bag', 'a chair', 'pencil', 'book', 'bag', 'chair', 'Very good', 'Yes', 'Hello'];
+export const STRAINE = ['What is this', "It's a pencil", "It's a book", "It's a bag", "It's a chair", "It's a", 'a pencil', 'a book', 'a bag', 'a chair', 'pencil', 'book', 'bag', 'chair', 'Very good', 'Yes', 'Hello', 'Goodbye', 'Jump'];
 export const CAPITOLE = ['Pornim', 'Lucrurile din clasă', 'What is this?', 'Regula'];
 
 const ob = (k, e, l, x) => ({ k, e, l, x, y: 130, m: 80 });

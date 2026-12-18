@@ -178,6 +178,16 @@ const PAUZA = ' <break time="1.5s"/> '; // replicile până la atâtea caractere
 
 const [comanda, ...rest] = process.argv.slice(2);
 
+// Replicile foarte scurte, fără diacritice (variantele de răspuns: „car.”, „pat.”, „con.”, literele, silabele):
+// modelul multilingv nu ține cont de limbă și le citește uneori englezește. Le facem cu modelul care
+// respectă limba (eleven_turbo_v2_5 + language_code „ro”), cu aceeași voce.
+const DIACRITICE_RO = /[ăâîșțşţ]/i;
+function scurtaFaraDiacritice(text) {
+  if (DIACRITICE_RO.test(text) || /\d/.test(text)) return false;
+  const cuvinte = text.replace(/[^\p{L}\s]/gu, ' ').trim().split(/\s+/).filter(Boolean);
+  return cuvinte.length > 0 && cuvinte.length <= 2;
+}
+
 async function genereaza(id, a) {
   const model = a.model || 'eleven_multilingual_v2';
   const C = await import('../public/js/lectii-animate/comun.mjs');
@@ -192,7 +202,10 @@ async function genereaza(id, a) {
     const voce = voci[cine];
     const parti = limba ? bucati(text, M.STRAINE) : [{ text, strain: false }];
     const mixt = parti.some((b) => b.strain);
-    const fisier = createHash('sha1').update(`${voce}|${model}|${text}${mixt ? `|${limba}|${MODEL_STRAIN}|${JSON.stringify(parti)}` : ''}`).digest('hex').slice(0, 14) + (/\bKooli\b/.test(text) ? 'k' : '') + '.mp3';
+    const fixatRo = !mixt && scurtaFaraDiacritice(text);
+    const modelR = fixatRo ? MODEL_STRAIN : model;
+    const optR = fixatRo ? { limba: 'ro' } : {};
+    const fisier = createHash('sha1').update(`${voce}|${modelR}|${text}${mixt ? `|${limba}|${MODEL_STRAIN}|${JSON.stringify(parti)}` : ''}${fixatRo ? '|ro' : ''}`).digest('hex').slice(0, 14) + (/\bKooli\b/.test(text) ? 'k' : '') + '.mp3';
     harta[`${cine}|${text}`] = fisier;
     const unde = path.join(dosar, fisier);
     if (await access(unde).then(() => true, () => false)) continue;
@@ -203,7 +216,7 @@ async function genereaza(id, a) {
     }
     let audio;
     try {
-      audio = mixt ? await ttsMixt(voce, parti, model, SETARI[cine[0]], limba) : await tts(voce, text, model, SETARI[cine[0]]);
+      audio = mixt ? await ttsMixt(voce, parti, model, SETARI[cine[0]], limba) : await tts(voce, text, modelR, SETARI[cine[0]], optR);
       // ultima încercare: cu propoziția de dinainte ca „context” (nu se aude, dar ajută vocea să spună cuvântul scurt românește)
       // (prin MCP nu există „context”: a treia și a patra încercare sunt doar mai stabile)
       for (let n = 1; !mixt && text.length <= SCURT && simplu(text).length > 1 && n <= 4; n++) {
@@ -214,7 +227,7 @@ async function genereaza(id, a) {
           break;
         }
         console.log(`  ↻ „${text}” s-a auzit „${v.auzit}”, îl refac`);
-        audio = await tts(voce, text, model, n >= 3 ? { ...SETARI[cine[0]], stability: 0.75, style: 0.1 } : SETARI[cine[0]], { ...(n === 3 ? { inainte: 'Răspunsul este:' } : {}), incercare: n + 1 });
+        audio = await tts(voce, text, modelR, n >= 3 ? { ...SETARI[cine[0]], stability: 0.75, style: 0.1 } : SETARI[cine[0]], { ...optR, ...(n === 3 ? { inainte: 'Răspunsul este:' } : {}), incercare: n + 1 });
       }
     } catch (e) {
       if (!e.lipsa) throw e;
@@ -258,18 +271,19 @@ if (comanda === 'voci') {
   const max = Number(a.max) || 12;
   const grupe = new Map();
   for (const f of fis) for (const j of JSON.parse(await readFile(f, 'utf8'))) {
-    if ((j.incercare && !a.reincercari) || j.model !== 'eleven_multilingual_v2') continue; // bucățile străine: separat
-    const g = JSON.stringify([j.voce, j.model, j.setari]);
+    if (j.incercare && !a.reincercari) continue;
+    // bucățile străine (cuvintele englezești, cu modelul lor și limba fixată) intră în loturi separate, după limbă
+    const g = JSON.stringify([j.voce, j.model, j.setari, j.limba || null]);
     if (!grupe.has(g)) grupe.set(g, new Map());
     grupe.get(g).set(j.cheie, j);
   }
   const loturi = [];
   for (const [g, jobs] of grupe) {
-    const [voce, model, setari] = JSON.parse(g);
+    const [voce, model, setari, limba] = JSON.parse(g);
     const l = [...jobs.values()];
     for (let i = 0; i < l.length; i += max) {
       const bucata = l.slice(i, i + max);
-      loturi.push({ lot: loturi.length + 1, voce, model, setari, chei: bucata.map((j) => j.cheie), prompt: bucata.map((j) => j.text).join(PAUZA) });
+      loturi.push({ lot: loturi.length + 1, voce, model, setari, ...(limba ? { limba } : {}), chei: bucata.map((j) => j.cheie), prompt: bucata.map((j) => j.text).join(PAUZA) });
     }
   }
   await writeFile(iesire, JSON.stringify(loturi, null, 1) + '\n');
@@ -339,7 +353,7 @@ if (comanda === 'voci') {
   const [dosar, fisLoturi, nr, url] = rest;
   const lot = JSON.parse(await readFile(fisLoturi, 'utf8')).find((l) => String(l.lot) === String(nr));
   const { execFileSync } = await import('node:child_process');
-  const brut = path.join(dosar, `lot-${nr}.mp3`);
+  const brut = path.join(dosar, `lot-${path.basename(fisLoturi, ".json")}-${nr}.mp3`);
   if (url !== '-') {
     const r = await fetch(url);
     if (!r.ok) throw new Error(`descărcare ${r.status}`);

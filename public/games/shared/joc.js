@@ -28,7 +28,7 @@
   const Q = window.JOCURI_INTREBARI;
   const MAT = window.JOCURI_MATERII || {};
   const KEY = 'jocuri:setari';
-  const CLASE = { 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
+  const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
   const SIDES = ['left', 'right'];
 
   // ---------- utilitare DOM ----------
@@ -433,7 +433,7 @@
     }
   }
   function normalizeaza(s) {
-    const grade = [1, 2, 3, 4].includes(Number(s.grade)) ? Number(s.grade) : 2;
+    const grade = [0, 1, 2, 3, 4].includes(Number(s.grade)) ? Number(s.grade) : 2;
     const disp = Q.disponibile(grade);
     let subjects = (Array.isArray(s.subjects) ? s.subjects : []).filter((x) => disp.includes(x));
     if (!subjects.length) subjects = disp.slice(0, 2);
@@ -770,6 +770,13 @@
       return { ...s, subjects: sub.length ? sub : disponibile(s.grade).length ? disponibile(s.grade) : joc.materii.slice(0, 1) };
     };
     let setari = restrange(normalizeaza(citeste()));
+    // venit din lecție (?clasa=0&materie=romana): pornim la clasa și materia lecției
+    const dinUrl = new URLSearchParams(location.search);
+    const clasaUrl = dinUrl.has('clasa') && [0, 1, 2, 3, 4].includes(Number(dinUrl.get('clasa'))) && disponibile(Number(dinUrl.get('clasa'))).length ? Number(dinUrl.get('clasa')) : null;
+    if (clasaUrl !== null) {
+      const m = dinUrl.get('materie');
+      setari = restrange(normalizeaza({ ...setari, grade: clasaUrl, subjects: m && disponibile(clasaUrl).includes(m) ? [m] : setari.subjects }));
+    }
     const salveaza = () => localStorage.setItem(KEY, JSON.stringify(joc.materii ? { ...setari, subjects: normalizeaza(citeste()).subjects } : setari));
     const ordine = { left: 0, right: 0 };
     const victorii = { left: 0, right: 0 };
@@ -822,7 +829,7 @@
     // citirea automată e pornită implicit la clasa I
     const citireAuto = () => {
       const v = localStorage.getItem('jocuri:citire');
-      return v ? v === '1' : setari.grade === 1;
+      return v ? v === '1' : setari.grade <= 1;
     };
 
     const jucatori = (side) => {
@@ -874,7 +881,7 @@
       const clase = el('div', { class: 'pastile' });
       const desenClase = () =>
         clase.replaceChildren(
-          ...[1, 2, 3, 4].map((g) =>
+          ...[0, 1, 2, 3, 4].filter((g) => disponibile(g).length).map((g) =>
             el('button', { class: `pastila ${setari.grade === g ? 'activ' : ''}`, onclick: () => ((setari = restrange(normalizeaza({ ...setari, grade: g }))), desenClase(), desenMaterii()) }, CLASE[g]),
           ),
         );
@@ -915,7 +922,8 @@
       };
       // elevii claselor mele: îi pun în echipe dintr-o atingere (numele noi se pot scrie oricând mai jos)
       const elevi = eleviClasei(() => setari, () => SIDES.forEach((x) => zone[x] && (zone[x].value = setari.teams[x].players.join('\n'))), (g) => {
-        if ([1, 2, 3, 4].includes(g) && g !== setari.grade) ((setari = restrange(normalizeaza({ ...setari, grade: g }))), desenClase(), desenMaterii());
+        // clasa venită din lecție are întâietate față de clasa elevilor aleși
+        if (clasaUrl === null && [0, 1, 2, 3, 4].includes(g) && g !== setari.grade && disponibile(g).length) ((setari = restrange(normalizeaza({ ...setari, grade: g }))), desenClase(), desenMaterii());
       });
       arata(
         bara(),

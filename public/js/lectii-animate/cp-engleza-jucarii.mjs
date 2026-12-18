@@ -2,7 +2,7 @@
 import { FINAL } from './comun.mjs';
 
 export const LECTIE = { id: 'cp-engleza-jucarii', titlu: 'My toys: jucăriile mele', icon: '🧸', clasa: 0, materie: 'engleza', mascota: 'feni', limba: 'en', catalog: null, joc: '/games/quiz-arena/', programa: ['0-limba-moderna-jucarii-personaje'] };
-export const STRAINE = ['I like my teddy bear', 'I like', 'teddy bear', 'ball', 'doll', 'car', 'train', 'cat', 'dog', 'Very good', 'Yes', 'Hello'];
+export const STRAINE = ['I like my teddy bear', 'I like', 'teddy bear', 'ball', 'doll', 'car', 'train', 'cat', 'dog', 'Very good', 'Yes', 'Hello', 'My toys'];
 export const CAPITOLE = ['Pornim', 'Jucăriile', 'Personajele', 'Regula'];
 
 const ob = (k, e, l, x) => ({ k, e, l, x, y: 130, m: 80 });

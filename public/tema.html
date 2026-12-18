@@ -111,7 +111,7 @@
   const ZI_TOKEN = ZI && PARTI[2] === 'p' ? PARTI[3] || '' : null;
   if (ZI) document.title = 'Provocarea zilei – sKOOLplay';
   const cod = (ZI_TOKEN != null ? '' : PARTI[2] || new URLSearchParams(location.search).get('cod') || '').toUpperCase();
-  const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'materii', 'vizual', 'intrebari', 'raport', 'joc'];
+  const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'vizual', 'intrebari', 'raport', 'joc'];
   const NETRIMISE = 'je:teme-netrimise';
   const MOD = new URLSearchParams(location.search).get('mod') || ''; // proiectie | bilete | pregateste
   const LITERE = 'ABCD';
