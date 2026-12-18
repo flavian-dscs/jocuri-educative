@@ -1006,17 +1006,17 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Textul literar**
 
 - [x] Textul narativ: ce se întâmplă, unde și când <sub>`3-romana-textul-narativ`</sub> → 🎬 `cl3-textul-narativ` 🚀
-- [x] Ordinea întâmplărilor dintr-o povestire <sub>`3-romana-ordinea-intamplarilor`</sub> → 🎬 `cl3-ordinea-intamplarilor`
-- [x] Personajele unei povestiri <sub>`3-romana-personajele`</sub> → 🎬 `cl3-personajele`
+- [x] Ordinea întâmplărilor dintr-o povestire <sub>`3-romana-ordinea-intamplarilor`</sub> → 🎬 `cl3-ordinea-intamplarilor` 🚀
+- [x] Personajele unei povestiri <sub>`3-romana-personajele`</sub> → 🎬 `cl3-personajele` 🚀
 - [x] Sunt de acord sau nu? Părerea mea despre faptele personajelor <sub>`3-romana-parerea-mea`</sub> → 🎬 `cl3-parerea-mea`
 - [x] Ce simt când citesc? „Dacă aș fi personajul…” <sub>`3-romana-daca-as-fi-personajul`</sub> → 🎬 `cl3-daca-as-fi-personajul`
 - [x] Fragmentul descriptiv: cum arată locurile și ființele din text <sub>`3-romana-fragmentul-descriptiv`</sub> → 🎬 `cl3-fragmentul-descriptiv`
-- [x] Poezii scurte: citim, simțim și ilustrăm o poezie <sub>`3-romana-poezia`</sub> → 🎬 `cl3-poezia`
+- [x] Poezii scurte: citim, simțim și ilustrăm o poezie <sub>`3-romana-poezia`</sub> → 🎬 `cl3-poezia` 🚀
 - [x] Prețuim cărțile: biblioteca și colțul de lectură <sub>`3-romana-pretuim-cartile`</sub> → 🎬 `cl3-pretuim-cartile`
 
 **Textul de informare și textul funcțional**
 
-- [x] Textul de informare: aflăm lucruri noi <sub>`3-romana-textul-de-informare`</sub> → 🎬 `cl3-textul-de-informare`
+- [x] Textul de informare: aflăm lucruri noi <sub>`3-romana-textul-de-informare`</sub> → 🎬 `cl3-textul-de-informare` 🚀
 - [x] Tabelul și organizatorul grafic <sub>`3-romana-tabelul-organizatorul`</sub> → 🎬 `cl3-tabelul-organizatorul`
 - [x] Afișul: anunțăm o serbare sau un concurs <sub>`3-romana-afisul`</sub> → 🎬 `cl3-afisul`
 - [x] Fluturașul: comunicăm rezultatele unui proiect <sub>`3-romana-fluturasul`</sub> → 🎬 `cl3-fluturasul`
@@ -1046,12 +1046,12 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Observăm cum funcționează limba**
 
-- [x] Substantivul: cuvintele care numesc ființe, lucruri, fenomene <sub>`3-romana-substantivul`</sub> → 🎬 `cl3-substantivul`
+- [x] Substantivul: cuvintele care numesc ființe, lucruri, fenomene <sub>`3-romana-substantivul`</sub> → 🎬 `cl3-substantivul` 🚀
 - [x] Unul sau mai mulți: numărul (singular, plural) <sub>`3-romana-numarul`</sub> → 🎬 `cl3-numarul`
 - [x] Un băiat, o fată: genul cuvintelor <sub>`3-romana-genul`</sub> → 🎬 `cl3-genul`
-- [x] Adjectivul calificativ: cum este? <sub>`3-romana-adjectivul`</sub> → 🎬 `cl3-adjectivul`
-- [x] Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele <sub>`3-romana-pronumele-personal`</sub> → 🎬 `cl3-pronumele`
-- [x] Verbul: ce face? Cuvinte care arată acțiuni <sub>`3-romana-verbul`</sub> → 🎬 `cl3-verbul`
+- [x] Adjectivul calificativ: cum este? <sub>`3-romana-adjectivul`</sub> → 🎬 `cl3-adjectivul` 🚀
+- [x] Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele <sub>`3-romana-pronumele-personal`</sub> → 🎬 `cl3-pronumele` 🚀
+- [x] Verbul: ce face? Cuvinte care arată acțiuni <sub>`3-romana-verbul`</sub> → 🎬 `cl3-verbul` 🚀
 
 ### Clasa a III-a · Matematică
 
@@ -1085,21 +1085,21 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Împărțirea numerelor naturale de la 0 la 100**
 
-- [x] Împărțirea: scădere repetată și operația inversă înmulțirii <sub>`3-matematica-impartirea-scadere-repetata`</sub> → 🎬 `cl3-impartirea`
+- [x] Împărțirea: scădere repetată și operația inversă înmulțirii <sub>`3-matematica-impartirea-scadere-repetata`</sub> → 🎬 `cl3-impartirea` 🚀
 - [x] Tabla împărțirii <sub>`3-matematica-tabla-impartirii`</sub> → 🎬 `cl3-tabla-impartirii`
 - [x] Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin <sub>`3-matematica-dublu-jumatate-sfert`</sub> → 🎬 `cl3-dublu-jumatate-sfert`
 
 **Ordinea efectuării operațiilor și probleme**
 
-- [x] Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub> → 🎬 `cl3-ordinea-operatiilor`
+- [x] Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub> → 🎬 `cl3-ordinea-operatiilor` 🚀
 - [x] Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl3-probleme-operatii`
 - [x] Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub> → 🎬 `cl3-metoda-figurativa`
 - [x] Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub> → 🎬 `cl3-compunere-probleme`
 
 **Fracții subunitare și echiunitare cu numitorul mai mic sau egal cu 10**
 
-- [x] Părți ale întregului: doimea, treimea, sfertul… zecimea <sub>`3-matematica-diviziuni-intreg`</sub> → 🎬 `cl3-fractii`
-- [x] Fracția: numărătorul și numitorul; fracții subunitare și echiunitare <sub>`3-matematica-fractia-numarator-numitor`</sub> → 🎬 `cl3-fractii`
+- [x] Părți ale întregului: doimea, treimea, sfertul… zecimea <sub>`3-matematica-diviziuni-intreg`</sub> → 🎬 `cl3-fractii` 🚀
+- [x] Fracția: numărătorul și numitorul; fracții subunitare și echiunitare <sub>`3-matematica-fractia-numarator-numitor`</sub> → 🎬 `cl3-fractii` 🚀
 - [x] Compararea și ordonarea fracțiilor cu același numitor <sub>`3-matematica-comparare-fractii-acelasi-numitor`</sub> → 🎬 `cl3-comparare-fractii`
 - [x] Fracții ca sumă de părți cu același numitor (intuitiv) <sub>`3-matematica-fractii-suma-intuitiv`</sub> → 🎬 `cl3-fractii-suma`
 
@@ -1110,7 +1110,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Unghiul <sub>`3-matematica-unghiul`</sub> → 🎬 `cl3-unghiul`
 - [x] Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub> → 🎬 `cl3-poligoane`
 - [x] Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub> → 🎬 `cl3-simetrie`
-- [x] Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru`
+- [x] Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru` 🚀
 - [x] Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub> → 🎬 `cl3-corpuri`
 
 **Unități și instrumente de măsură**

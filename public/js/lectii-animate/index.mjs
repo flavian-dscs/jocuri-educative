@@ -107,4 +107,19 @@ export const LISTA = [
 
 // Lecțiile (de la clasa a II-a în sus) care au și varianta Completă: `<id>-complet.mjs`, mai pe larg,
 // cu întrebări simple și mai grele. Varianta De bază rămâne lecția din LISTA (id-ul public al lecției).
-export const COMPLETE = ['cl3-inmultire-cu-o-cifra', 'cl3-textul-narativ'];
+export const COMPLETE = [
+  'cl3-substantivul',
+  'cl3-verbul',
+  'cl3-fractii',
+  'cl3-perimetru',
+  'cl3-textul-narativ',
+  'cl3-ordinea-intamplarilor',
+  'cl3-personajele',
+  'cl3-poezia',
+  'cl3-textul-de-informare',
+  'cl3-adjectivul',
+  'cl3-pronumele',
+  'cl3-inmultire-cu-o-cifra',
+  'cl3-impartirea',
+  'cl3-ordinea-operatiilor',
+];

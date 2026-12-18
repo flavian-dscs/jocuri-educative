@@ -32,6 +32,7 @@ test('variantele Complete: fișiere, legătura cu lecția De bază și întrebă
     assert.equal(C.LECTIE.id, `${id}-complet`);
     assert.equal(C.LECTIE.baza, id);
     assert.equal(B.LECTIE.baza, undefined, `${id}: lecția De bază nu are câmpul baza`);
+    assert.equal(C.LECTIE.catalog ?? null, null, `${id}: doar varianta De bază se leagă de catalog (harta)`);
     assert.ok(B.LECTIE.clasa >= 2 && C.LECTIE.clasa === B.LECTIE.clasa, `${id}: variantele sunt doar de la clasa a II-a`);
     for (const k of ['materie', 'mascota']) assert.equal(C.LECTIE[k], B.LECTIE[k], `${id}: ${k} diferă`);
     assert.deepEqual(C.LECTIE.programa, B.LECTIE.programa, `${id}: programa diferă`);
@@ -139,7 +140,7 @@ test('acasă: Completă dă mai multe steluțe și bănuți; De bază după Comp
     assert.equal(i.body.nivel, 'baza');
     assert.equal(i.body.bonus, 0);
     assert.equal(i.body.banuti, F.ANIMATA.banuti.baza);
-    i = await p('POST', `/copii/${ion.id}/lectie-animata/cl3-verbul/gata`, { corecte: 15, total: 15, nivel: 'complet' });
+    i = await p('POST', `/copii/${ion.id}/lectie-animata/cl3-informatii-detaliu/gata`, { corecte: 15, total: 15, nivel: 'complet' });
     assert.equal(i.body.nivel, 'baza');
 
     // pagina lecțiilor (și drumul) știe ce nivel a făcut copilul
