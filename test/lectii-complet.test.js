@@ -140,7 +140,9 @@ test('acasă: Completă dă mai multe steluțe și bănuți; De bază după Comp
     assert.equal(i.body.nivel, 'baza');
     assert.equal(i.body.bonus, 0);
     assert.equal(i.body.banuti, F.ANIMATA.banuti.baza);
-    i = await p('POST', `/copii/${ion.id}/lectie-animata/cl3-informatii-detaliu/gata`, { corecte: 15, total: 15, nivel: 'complet' });
+    const { LISTA, COMPLETE } = await import('../public/js/lectii-animate/index.mjs');
+    const faraComplet = LISTA.find((id) => id.startsWith('cl3-') && !COMPLETE.includes(id));
+    i = await p('POST', `/copii/${ion.id}/lectie-animata/${faraComplet}/gata`, { corecte: 15, total: 15, nivel: 'complet' });
     assert.equal(i.body.nivel, 'baza');
 
     // pagina lecțiilor (și drumul) știe ce nivel a făcut copilul

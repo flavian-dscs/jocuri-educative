@@ -996,12 +996,12 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Citim și ascultăm cu atenție**
 
-- [x] Citim cu creionul în mână: găsim informații de detaliu în text <sub>`3-romana-informatii-de-detaliu`</sub> → 🎬 `cl3-informatii-detaliu`
-- [x] Harta textului: unde și când se petrece întâmplarea <sub>`3-romana-harta-textului`</sub> → 🎬 `cl3-harta-textului`
+- [x] Citim cu creionul în mână: găsim informații de detaliu în text <sub>`3-romana-informatii-de-detaliu`</sub> → 🎬 `cl3-informatii-detaliu` 🚀
+- [x] Harta textului: unde și când se petrece întâmplarea <sub>`3-romana-harta-textului`</sub> → 🎬 `cl3-harta-textului` 🚀
 - [x] Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text <sub>`3-romana-stiu-vreau-am-invatat`</sub> → 🎬 `cl3-stiu-vreau-am-invatat`
 - [x] Ascultăm și urmăm instrucțiuni: „Cum fac…?” <sub>`3-romana-instructiuni-audiate`</sub> → 🎬 `cl3-instructiuni`
-- [x] Ce înseamnă cuvântul? Aflăm sensul din mesaj <sub>`3-romana-sensul-cuvantului`</sub> → 🎬 `cl3-sensul-cuvantului`
-- [x] Cuvintele-cheie ale unui text <sub>`3-romana-cuvinte-cheie`</sub> → 🎬 `cl3-cuvinte-cheie`
+- [x] Ce înseamnă cuvântul? Aflăm sensul din mesaj <sub>`3-romana-sensul-cuvantului`</sub> → 🎬 `cl3-sensul-cuvantului` 🚀
+- [x] Cuvintele-cheie ale unui text <sub>`3-romana-cuvinte-cheie`</sub> → 🎬 `cl3-cuvinte-cheie` 🚀
 
 **Textul literar**
 
@@ -1010,7 +1010,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Personajele unei povestiri <sub>`3-romana-personajele`</sub> → 🎬 `cl3-personajele` 🚀
 - [x] Sunt de acord sau nu? Părerea mea despre faptele personajelor <sub>`3-romana-parerea-mea`</sub> → 🎬 `cl3-parerea-mea`
 - [x] Ce simt când citesc? „Dacă aș fi personajul…” <sub>`3-romana-daca-as-fi-personajul`</sub> → 🎬 `cl3-daca-as-fi-personajul`
-- [x] Fragmentul descriptiv: cum arată locurile și ființele din text <sub>`3-romana-fragmentul-descriptiv`</sub> → 🎬 `cl3-fragmentul-descriptiv`
+- [x] Fragmentul descriptiv: cum arată locurile și ființele din text <sub>`3-romana-fragmentul-descriptiv`</sub> → 🎬 `cl3-fragmentul-descriptiv` 🚀
 - [x] Poezii scurte: citim, simțim și ilustrăm o poezie <sub>`3-romana-poezia`</sub> → 🎬 `cl3-poezia` 🚀
 - [x] Prețuim cărțile: biblioteca și colțul de lectură <sub>`3-romana-pretuim-cartile`</sub> → 🎬 `cl3-pretuim-cartile`
 
@@ -1026,7 +1026,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Comunicăm oral**
 
-- [x] Descriem un obiect după un plan simplu <sub>`3-romana-descrierea-obiectului`</sub> → 🎬 `cl3-descrierea-obiectului`
+- [x] Descriem un obiect după un plan simplu <sub>`3-romana-descrierea-obiectului`</sub> → 🎬 `cl3-descrierea-obiectului` 🚀
 - [x] Descriem o ființă: animalul preferat, colegul de bancă <sub>`3-romana-descrierea-fiintei`</sub> → 🎬 `cl3-descrierea-fiintei`
 - [x] Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce? <sub>`3-romana-relatarea`</sub> → 🎬 `cl3-relatarea`
 - [x] Cerem și oferim informații <sub>`3-romana-informatii`</sub> → 🎬 `cl3-informatii`
@@ -1047,8 +1047,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Observăm cum funcționează limba**
 
 - [x] Substantivul: cuvintele care numesc ființe, lucruri, fenomene <sub>`3-romana-substantivul`</sub> → 🎬 `cl3-substantivul` 🚀
-- [x] Unul sau mai mulți: numărul (singular, plural) <sub>`3-romana-numarul`</sub> → 🎬 `cl3-numarul`
-- [x] Un băiat, o fată: genul cuvintelor <sub>`3-romana-genul`</sub> → 🎬 `cl3-genul`
+- [x] Unul sau mai mulți: numărul (singular, plural) <sub>`3-romana-numarul`</sub> → 🎬 `cl3-numarul` 🚀
+- [x] Un băiat, o fată: genul cuvintelor <sub>`3-romana-genul`</sub> → 🎬 `cl3-genul` 🚀
 - [x] Adjectivul calificativ: cum este? <sub>`3-romana-adjectivul`</sub> → 🎬 `cl3-adjectivul` 🚀
 - [x] Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele <sub>`3-romana-pronumele-personal`</sub> → 🎬 `cl3-pronumele` 🚀
 - [x] Verbul: ce face? Cuvinte care arată acțiuni <sub>`3-romana-verbul`</sub> → 🎬 `cl3-verbul` 🚀
@@ -1059,8 +1059,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Numerele naturale de la 0 la 10 000**
 
-- [x] Numerele de la 1 000 la 10 000: formare, citire, scriere <sub>`3-matematica-numere-0-10000`</sub> → 🎬 `cl3-numere-10000`
-- [x] Mii, sute, zeci și unități: compunerea și descompunerea numerelor <sub>`3-matematica-ordine-cifre-descompunere`</sub> → 🎬 `cl3-mii-sute-zeci-unitati`
+- [x] Numerele de la 1 000 la 10 000: formare, citire, scriere <sub>`3-matematica-numere-0-10000`</sub> → 🎬 `cl3-numere-10000` 🚀
+- [x] Mii, sute, zeci și unități: compunerea și descompunerea numerelor <sub>`3-matematica-ordine-cifre-descompunere`</sub> → 🎬 `cl3-mii-sute-zeci-unitati` 🚀
 - [x] Compararea și ordonarea numerelor până la 10 000 <sub>`3-matematica-comparare-ordonare-10000`</sub> → 🎬 `cl3-comparare-10000`
 - [x] Rotunjirea numerelor la zeci, sute, mii <sub>`3-matematica-rotunjire-10000`</sub> → 🎬 `cl3-rotunjire-10000`
 - [x] Cifrele romane I, V, X <sub>`3-matematica-cifre-romane-i-v-x`</sub> → 🎬 `cl3-cifre-romane`
@@ -1070,13 +1070,13 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin <sub>`3-matematica-adunare-scadere-0-1000`</sub> → 🎬 `cl3-adunare-scadere-1000`
 - [x] Adunarea și scăderea până la 10 000, fără trecere peste ordin <sub>`3-matematica-adunare-scadere-fara-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-fara-10000`
-- [x] Adunarea și scăderea până la 10 000, cu trecere peste ordin <sub>`3-matematica-adunare-scadere-cu-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-cu-10000`
+- [x] Adunarea și scăderea până la 10 000, cu trecere peste ordin <sub>`3-matematica-adunare-scadere-cu-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-cu-10000` 🚀
 - [x] Proprietățile adunării, proba și estimarea rezultatului <sub>`3-matematica-proprietati-adunare-proba`</sub> → 🎬 `cl3-proprietati-adunare`
 - [x] Aflarea numărului necunoscut: metoda balanței și mersul invers <sub>`3-matematica-numar-necunoscut`</sub> → 🎬 `cl3-numar-necunoscut`
 
 **Înmulțirea numerelor naturale de la 0 la 10 000**
 
-- [x] Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10 <sub>`3-matematica-tabla-inmultirii-2-5`</sub> → 🎬 `cl3-tabla-inmultirii-0-5`
+- [x] Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10 <sub>`3-matematica-tabla-inmultirii-2-5`</sub> → 🎬 `cl3-tabla-inmultirii-0-5` 🚀
 - [x] Tabla înmulțirii cu 6, 7, 8 și 9 <sub>`3-matematica-tabla-inmultirii-6-9`</sub> → 🎬 `cl3-tabla-inmultirii-6-9`
 - [x] Proprietățile înmulțirii <sub>`3-matematica-proprietati-inmultire`</sub> → 🎬 `cl3-proprietati-inmultire`
 - [x] Înmulțirea cu 10 și cu 100 <sub>`3-matematica-inmultire-10-100`</sub> → 🎬 `cl3-inmultire-10-100`
