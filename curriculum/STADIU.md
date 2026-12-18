@@ -1314,11 +1314,11 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Educație fizică
 
-0/27 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf)
+0/27 gata · 1 în lucru · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf)
 
 **Organizarea lecției de educație fizică**
 
-- [ ] Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană <sub>`3-educatie-fizica-formatii-aliniere`</sub>
+- [ ] 🟡 Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană <sub>`3-educatie-fizica-formatii-aliniere`</sub> → 🎬 `cl3-sport-formatii-aliniere`
 - [ ] Comenzile lecției: „Drepți!”, „Pe loc repaus!”, raportul, întoarcerile și coloana de gimnastică <sub>`3-educatie-fizica-comenzi-drepti-repaus`</sub>
 
 **Igiena și pregătirea pentru efort**
@@ -2897,7 +2897,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-arte-modelaj`
 - `cl1-arte-papusi-teatru`
 - `cl1-arte-pata-tehnici`
-- `cl1-ascultam-textul`
 - `cl1-biletul`
 - `cl1-caderea-libera`
 - `cl1-capacitatea-litrul`
@@ -2912,9 +2911,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-cuvinte-ia-ie-ua`
 - `cl1-cuvinte-oa-ea`
 - `cl1-date-colectare`
-- `cl1-descrierea`
 - `cl1-dialog-desene-animate`
-- `cl1-dialog-scoala-familie`
 - `cl1-dialog-strada-igiena`
 - `cl1-dp-bun-prieten`
 - `cl1-dp-comunicam-fara-cuvinte`
@@ -2936,7 +2933,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-invitatia-felicitarea`
 - `cl1-leul-banul`
 - `cl1-linia-de-dialog`
-- `cl1-liniatura-tip-1`
 - `cl1-literele-b-f`
 - `cl1-literele-e-i`
 - `cl1-literele-g-h`
@@ -2981,14 +2977,12 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-rugamintea-parerea`
 - `cl1-salutam-ne-prezentam`
 - `cl1-scheletul`
-- `cl1-schimbam-un-sunet`
 - `cl1-schimburi-100`
 - `cl1-scrierea-imaginativa`
 - `cl1-scrisoarea-jurnalul`
 - `cl1-sens-asemanator`
 - `cl1-sens-opus`
 - `cl1-si-sau-nu`
-- `cl1-silaba`
 - `cl1-simboluri`
 - `cl1-siruri-reguli`
 - `cl1-soarele`

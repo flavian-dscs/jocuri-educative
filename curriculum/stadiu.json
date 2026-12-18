@@ -8454,8 +8454,10 @@
       {
        "id": "3-educatie-fizica-formatii-aliniere",
        "titlu": "Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-sport-formatii-aliniere"
+       ]
       },
       {
        "id": "3-educatie-fizica-comenzi-drepti-repaus",
@@ -8666,7 +8668,7 @@
    ],
    "total": 27,
    "gata": 0,
-   "lucru": 0
+   "lucru": 1
   },
   {
    "clasa": 4,
