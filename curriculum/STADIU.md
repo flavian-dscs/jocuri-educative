@@ -1020,18 +1020,18 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Tabelul și organizatorul grafic <sub>`3-romana-tabelul-organizatorul`</sub> → 🎬 `cl3-tabelul-organizatorul`
 - [x] Afișul: anunțăm o serbare sau un concurs <sub>`3-romana-afisul`</sub> → 🎬 `cl3-afisul`
 - [x] Fluturașul: comunicăm rezultatele unui proiect <sub>`3-romana-fluturasul`</sub> → 🎬 `cl3-fluturasul`
-- [x] Invitația <sub>`3-romana-invitatia`</sub> → 🎬 `cl3-invitatia`
+- [x] Invitația <sub>`3-romana-invitatia`</sub> → 🎬 `cl3-invitatia` 🚀
 - [x] Cartea poștală <sub>`3-romana-cartea-postala`</sub> → 🎬 `cl3-cartea-postala`
-- [x] Emailul: un mesaj trimis pe calculator <sub>`3-romana-emailul`</sub> → 🎬 `cl3-emailul`
+- [x] Emailul: un mesaj trimis pe calculator <sub>`3-romana-emailul`</sub> → 🎬 `cl3-emailul` 🚀
 
 **Comunicăm oral**
 
 - [x] Descriem un obiect după un plan simplu <sub>`3-romana-descrierea-obiectului`</sub> → 🎬 `cl3-descrierea-obiectului` 🚀
 - [x] Descriem o ființă: animalul preferat, colegul de bancă <sub>`3-romana-descrierea-fiintei`</sub> → 🎬 `cl3-descrierea-fiintei` 🚀
 - [x] Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce? <sub>`3-romana-relatarea`</sub> → 🎬 `cl3-relatarea` 🚀
-- [x] Cerem și oferim informații <sub>`3-romana-informatii`</sub> → 🎬 `cl3-informatii`
+- [x] Cerem și oferim informații <sub>`3-romana-informatii`</sub> → 🎬 `cl3-informatii` 🚀
 - [x] „Mai spune o dată!”: ce facem când nu înțelegem un mesaj <sub>`3-romana-nu-am-inteles`</sub> → 🎬 `cl3-nu-am-inteles`
-- [x] Cererea simplă și cererea politicoasă <sub>`3-romana-cererea-politicoasa`</sub> → 🎬 `cl3-cererea`
+- [x] Cererea simplă și cererea politicoasă <sub>`3-romana-cererea-politicoasa`</sub> → 🎬 `cl3-cererea` 🚀
 - [x] Prezentăm o persoană, o carte, o activitate <sub>`3-romana-prezentarea`</sub> → 🎬 `cl3-prezentarea`
 - [x] Începem o discuție și vorbim potrivit cu partenerul <sub>`3-romana-incepem-o-discutie`</sub> → 🎬 `cl3-discutia`
 
@@ -1068,8 +1068,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Adunarea și scăderea numerelor naturale de la 0 la 10 000**
 
-- [x] Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin <sub>`3-matematica-adunare-scadere-0-1000`</sub> → 🎬 `cl3-adunare-scadere-1000`
-- [x] Adunarea și scăderea până la 10 000, fără trecere peste ordin <sub>`3-matematica-adunare-scadere-fara-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-fara-10000`
+- [x] Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin <sub>`3-matematica-adunare-scadere-0-1000`</sub> → 🎬 `cl3-adunare-scadere-1000` 🚀
+- [x] Adunarea și scăderea până la 10 000, fără trecere peste ordin <sub>`3-matematica-adunare-scadere-fara-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-fara-10000` 🚀
 - [x] Adunarea și scăderea până la 10 000, cu trecere peste ordin <sub>`3-matematica-adunare-scadere-cu-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-cu-10000` 🚀
 - [x] Proprietățile adunării, proba și estimarea rezultatului <sub>`3-matematica-proprietati-adunare-proba`</sub> → 🎬 `cl3-proprietati-adunare` 🚀
 - [x] Aflarea numărului necunoscut: metoda balanței și mersul invers <sub>`3-matematica-numar-necunoscut`</sub> → 🎬 `cl3-numar-necunoscut` 🚀
@@ -1094,7 +1094,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub> → 🎬 `cl3-ordinea-operatiilor` 🚀
 - [x] Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl3-probleme-operatii` 🚀
 - [x] Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub> → 🎬 `cl3-metoda-figurativa` 🚀
-- [x] Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub> → 🎬 `cl3-compunere-probleme`
+- [x] Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub> → 🎬 `cl3-compunere-probleme` 🚀
 
 **Fracții subunitare și echiunitare cu numitorul mai mic sau egal cu 10**
 
@@ -1107,18 +1107,18 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Rând, coloană și coordonate într-o rețea <sub>`3-matematica-localizare-retea`</sub> → 🎬 `cl3-retea`
 - [x] Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment <sub>`3-matematica-punct-linii-segment`</sub> → 🎬 `cl3-linii`
-- [x] Unghiul <sub>`3-matematica-unghiul`</sub> → 🎬 `cl3-unghiul`
-- [x] Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub> → 🎬 `cl3-poligoane`
-- [x] Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub> → 🎬 `cl3-simetrie`
+- [x] Unghiul <sub>`3-matematica-unghiul`</sub> → 🎬 `cl3-unghiul` 🚀
+- [x] Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub> → 🎬 `cl3-poligoane` 🚀
+- [x] Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub> → 🎬 `cl3-simetrie` 🚀
 - [x] Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru` 🚀
 - [x] Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub> → 🎬 `cl3-corpuri`
 
 **Unități și instrumente de măsură**
 
-- [x] Măsurarea lungimii: metrul, multiplii și submultiplii <sub>`3-matematica-lungime-metrul`</sub> → 🎬 `cl3-metrul`
+- [x] Măsurarea lungimii: metrul, multiplii și submultiplii <sub>`3-matematica-lungime-metrul`</sub> → 🎬 `cl3-metrul` 🚀
 - [x] Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub> → 🎬 `cl3-litrul`
 - [x] Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub> → 🎬 `cl3-kilogramul`
-- [x] Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub> → 🎬 `cl3-ceasul`
+- [x] Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub> → 🎬 `cl3-ceasul` 🚀
 - [x] Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub> → 🎬 `cl3-timpul`
 - [x] Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub> → 🎬 `cl3-banii`
 
