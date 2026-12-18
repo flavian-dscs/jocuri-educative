@@ -2,7 +2,7 @@
 import { FINAL } from './comun.mjs';
 
 export const LECTIE = { id: 'cp-engleza-corpul', titlu: 'My body: părțile corpului', icon: '🙂', clasa: 0, materie: 'engleza', mascota: 'feni', limba: 'en', catalog: null, joc: '/games/quiz-arena/', programa: ['0-limba-moderna-corpul'] };
-export const STRAINE = ['Head, shoulders, knees and toes', 'head', 'eyes', 'nose', 'mouth', 'ears', 'hands', 'shoulders', 'knees', 'toes', 'Touch your nose', 'Very good', 'Yes', 'Hello'];
+export const STRAINE = ['Head, shoulders, knees and toes', 'head', 'eyes', 'nose', 'mouth', 'ears', 'hands', 'shoulders', 'knees', 'toes', 'Touch your nose', 'Very good', 'Yes', 'Hello', 'My body'];
 export const CAPITOLE = ['Pornim', 'Fața', 'Mâinile și cântecul', 'Regula'];
 
 export const PASI = [

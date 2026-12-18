@@ -2,7 +2,7 @@
 import { FINAL } from './comun.mjs';
 
 export const LECTIE = { id: 'cp-engleza-ma-prezint', titlu: 'My name is… Mă prezint', icon: '🙋', clasa: 0, materie: 'engleza', mascota: 'feni', limba: 'en', catalog: null, joc: '/games/quiz-arena/', programa: ['0-limba-moderna-ma-prezint'] };
-export const STRAINE = ["What's your name", 'My name is Feni', 'My name is Tom', 'My name is Ana', 'My name is', 'How old are you', "I'm six", "I'm seven", "I'm a boy", "I'm a girl", 'six', 'seven', 'a boy', 'a girl', 'boy', 'girl', 'Hello', 'Very good', 'Yes'];
+export const STRAINE = ["What's your name", 'My name is Feni', 'My name is Tom', 'My name is Ana', 'My name is', 'How old are you', "I'm six", "I'm seven", "I'm a boy", "I'm a girl", 'six', 'seven', 'a boy', 'a girl', 'boy', 'girl', 'Hello', 'Very good', 'Yes', "I'm a"];
 export const CAPITOLE = ['Pornim', 'Numele', 'Vârsta', 'Băiat sau fată', 'Regula'];
 
 const TOM = { k: 'tom', e: '👦', l: 'Tom', x: 200, y: 120, m: 110 };
