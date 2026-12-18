@@ -43,7 +43,7 @@
   .f-btn.albastru { background: var(--albastru); box-shadow: 0 4px 0 #1d5fb5; }
   .f-btn.google { background: #fff; color: #1f2937; border: 2px solid #e3e7ef; box-shadow: 0 3px 0 #e3e7ef; display: flex; gap: 10px; align-items: center; justify-content: center; text-decoration: none; }
   /* jocurile de pe drum */
-  .f-jocuri { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .f-jocuri { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .f-joc { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; text-align: left; border: 0; border-radius: 18px; padding: 12px; font: inherit; color: #fff; cursor: pointer; box-shadow: 0 4px 0 #0002; }
   .f-joc .ic { grid-row: span 2; font-size: 2rem; }
   .f-joc b { font-size: 1rem; line-height: 1.1; }
@@ -197,7 +197,7 @@
   .f-confetti { position: fixed; top: -40px; font-size: 1.8rem; z-index: 9999; pointer-events: none; animation: f-cade 2.4s ease-in forwards; }
   @keyframes f-cade { to { transform: translateY(110vh) rotate(360deg); } }
   .f-joc.garderoba { background: linear-gradient(135deg, #8b5cf6, #db2777); }
-  .f-joc.atelier { background: linear-gradient(135deg, #f59e0b, #ec4899); grid-column: 1 / -1; }
+  .f-joc.atelier { background: linear-gradient(135deg, #f59e0b, #ec4899); }
   /* Atelierul de pictură */
   .at-moduri { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
   .at-mod { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: center; text-align: left; border: 3px solid #e3e7ef; background: #fff; border-radius: 16px; padding: 10px; font: inherit; cursor: pointer; }
