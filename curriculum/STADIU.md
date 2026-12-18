@@ -1255,27 +1255,27 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Desen**
 
-- [x] Linia expresivă: trasare, hașurare, schițe <sub>`3-arte-linia-expresiva`</sub> → 🎬 `cl3-arte-linia-expresiva`
+- [x] Linia expresivă: trasare, hașurare, schițe <sub>`3-arte-linia-expresiva`</sub> → 🎬 `cl3-arte-linia-expresiva` 🚀
 
 **Culoarea**
 
 - [x] Culorile primare și culorile binare <sub>`3-arte-culori-primare-binare`</sub> → 🎬 `arte-culori`
-- [x] Culori calde și culori reci <sub>`3-arte-culori-calde-reci`</sub> → 🎬 `cl3-arte-calde-reci`
-- [x] Nuanțe și tonuri; griuri colorate și neutre <sub>`3-arte-nuante-tonuri-griuri`</sub> → 🎬 `cl3-arte-nuante-tonuri`
-- [x] Transparență și opacitate: acuarelă, guașă, tempera <sub>`3-arte-transparenta-opacitate`</sub> → 🎬 `cl3-arte-transparenta`
+- [x] Culori calde și culori reci <sub>`3-arte-culori-calde-reci`</sub> → 🎬 `cl3-arte-calde-reci` 🚀
+- [x] Nuanțe și tonuri; griuri colorate și neutre <sub>`3-arte-nuante-tonuri-griuri`</sub> → 🎬 `cl3-arte-nuante-tonuri` 🚀
+- [x] Transparență și opacitate: acuarelă, guașă, tempera <sub>`3-arte-transparenta-opacitate`</sub> → 🎬 `cl3-arte-transparenta` 🚀
 - [x] Forme spontane și dirijate: fuzionare, curgere, stropire, jet de aer, sfoară colorată <sub>`3-arte-forme-spontane`</sub> → 🎬 `cl3-arte-forme-spontane`
-- [x] Monotipia și tehnica batik <sub>`3-arte-monotipie-batik`</sub> → 🎬 `cl3-arte-monotipie-batik`
+- [x] Monotipia și tehnica batik <sub>`3-arte-monotipie-batik`</sub> → 🎬 `cl3-arte-monotipie-batik` 🚀
 
 **Texturi și modelaj**
 
-- [x] Texturi de suprafață: cum se simt și cum arată lucrurile <sub>`3-arte-texturi`</sub> → 🎬 `cl3-arte-texturi`
-- [x] Modelaj: volum, plan, linie <sub>`3-arte-modelaj-volum-plan`</sub> → 🎬 `cl3-arte-modelaj`
+- [x] Texturi de suprafață: cum se simt și cum arată lucrurile <sub>`3-arte-texturi`</sub> → 🎬 `cl3-arte-texturi` 🚀
+- [x] Modelaj: volum, plan, linie <sub>`3-arte-modelaj-volum-plan`</sub> → 🎬 `cl3-arte-modelaj` 🚀
 
 **Machete și modele**
 
-- [x] Hârtia: origami, tangram, quilling, colaj <sub>`3-arte-origami-tangram-quilling`</sub> → 🎬 `cl3-arte-hartia`
-- [x] Materiale textile: tăiere, croire, coasere, împletire <sub>`3-arte-textile-croire-coasere`</sub> → 🎬 `cl3-arte-textile`
-- [x] Obiecte noi din materiale reciclabile <sub>`3-arte-reciclare-creativa`</sub> → 🎬 `cl3-arte-reciclare`
+- [x] Hârtia: origami, tangram, quilling, colaj <sub>`3-arte-origami-tangram-quilling`</sub> → 🎬 `cl3-arte-hartia` 🚀
+- [x] Materiale textile: tăiere, croire, coasere, împletire <sub>`3-arte-textile-croire-coasere`</sub> → 🎬 `cl3-arte-textile` 🚀
+- [x] Obiecte noi din materiale reciclabile <sub>`3-arte-reciclare-creativa`</sub> → 🎬 `cl3-arte-reciclare` 🚀
 - [x] Decorăm tricouri, sacoșe și ceramică <sub>`3-arte-decoram-textil-ceramica`</sub> → 🎬 `cl3-arte-decoram`
 - [x] Casa pe care mi-aș dori-o; decoruri pentru serbare <sub>`3-arte-casa-mea-decoruri`</sub> → 🎬 `cl3-arte-casa-decoruri`
 
@@ -1289,17 +1289,17 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Înălțimea și durata sunetelor**
 
-- [x] Sunete înalte și joase, lungi și scurte în cântece <sub>`3-muzica-inalt-jos-lung-scurt`</sub> → 🎬 `cl3-muzica-inalt-jos-lung-scurt`
+- [x] Sunete înalte și joase, lungi și scurte în cântece <sub>`3-muzica-inalt-jos-lung-scurt`</sub> → 🎬 `cl3-muzica-inalt-jos-lung-scurt` 🚀
 
 **Notația muzicală**
 
-- [x] Notele muzicale: cântecul notelor <sub>`3-muzica-notele`</sub> → 🎬 `cl3-muzica-notele`
-- [x] Portativul, cheia sol și notele de la do1 la do2 <sub>`3-muzica-portativul`</sub> → 🎬 `cl3-muzica-portativul`
-- [x] Citim notele unui cântec cunoscut <sub>`3-muzica-citim-notele`</sub> → 🎬 `cl3-muzica-citim-notele`
+- [x] Notele muzicale: cântecul notelor <sub>`3-muzica-notele`</sub> → 🎬 `cl3-muzica-notele` 🚀
+- [x] Portativul, cheia sol și notele de la do1 la do2 <sub>`3-muzica-portativul`</sub> → 🎬 `cl3-muzica-portativul` 🚀
+- [x] Citim notele unui cântec cunoscut <sub>`3-muzica-citim-notele`</sub> → 🎬 `cl3-muzica-citim-notele` 🚀
 
 **Cântecul și interpretarea**
 
-- [x] Strofa și refrenul <sub>`3-muzica-strofa-refren`</sub> → 🎬 `cl3-muzica-strofa-refren`
+- [x] Strofa și refrenul <sub>`3-muzica-strofa-refren`</sub> → 🎬 `cl3-muzica-strofa-refren` 🚀
 - [x] Cântăm cu acompaniament: percuție corporală și orchestra de jucării <sub>`3-muzica-cantam-cu-acompaniament`</sub> → 🎬 `cl3-muzica-cantam-cu-acompaniament`
 
 **Ascultăm muzică**
