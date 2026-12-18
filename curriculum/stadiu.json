@@ -2230,7 +2230,7 @@
       {
        "id": "3-matematica-localizare-retea",
        "titlu": "Rând, coloană și coordonate într-o rețea",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-retea"
        ]
@@ -2238,7 +2238,7 @@
       {
        "id": "3-matematica-punct-linii-segment",
        "titlu": "Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-linii"
        ]
@@ -2246,7 +2246,7 @@
       {
        "id": "3-matematica-unghiul",
        "titlu": "Unghiul",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-unghiul"
        ]
@@ -2254,7 +2254,7 @@
       {
        "id": "3-matematica-poligoane-cerc",
        "titlu": "Poligoane (pătrat, dreptunghi, triunghi) și cercul",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-poligoane"
        ]
@@ -2262,7 +2262,7 @@
       {
        "id": "3-matematica-axa-simetrie",
        "titlu": "Axa de simetrie",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-simetrie"
        ]
@@ -2278,7 +2278,7 @@
       {
        "id": "3-matematica-corpuri-geometrice",
        "titlu": "Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-corpuri"
        ]
@@ -2292,7 +2292,7 @@
       {
        "id": "3-matematica-lungime-metrul",
        "titlu": "Măsurarea lungimii: metrul, multiplii și submultiplii",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-metrul"
        ]
@@ -2300,7 +2300,7 @@
       {
        "id": "3-matematica-volum-litrul",
        "titlu": "Măsurarea volumului lichidelor: litrul, multiplii și submultiplii",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-litrul"
        ]
@@ -2308,7 +2308,7 @@
       {
        "id": "3-matematica-masa-kilogramul",
        "titlu": "Măsurarea masei: kilogramul, cântarul și balanța",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-kilogramul"
        ]
@@ -2316,7 +2316,7 @@
       {
        "id": "3-matematica-ceasul",
        "titlu": "Ora și citirea ceasului",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-ceasul"
        ]
@@ -2324,7 +2324,7 @@
       {
        "id": "3-matematica-zi-saptamana-an",
        "titlu": "Ziua, săptămâna, anul: ordonăm evenimente în timp",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-timpul"
        ]
@@ -2332,7 +2332,7 @@
       {
        "id": "3-matematica-banii",
        "titlu": "Banii: leul și banul, euro și eurocentul",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-banii"
        ]
@@ -2346,7 +2346,7 @@
       {
        "id": "3-matematica-tabelul",
        "titlu": "Tabelul: rând, coloană, celulă; sortarea datelor",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-tabelul"
        ]
@@ -2354,15 +2354,17 @@
       {
        "id": "3-matematica-grafice-cu-bare",
        "titlu": "Graficul cu bare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-grafice-bare"
+       ]
       }
      ]
     }
    ],
    "total": 43,
-   "gata": 29,
-   "lucru": 13
+   "gata": 43,
+   "lucru": 0
   },
   {
    "clasa": 4,
@@ -4235,20 +4237,26 @@
       {
        "id": "3-stiinte-reactii-animale",
        "titlu": "Cum reacționează animalele la frig, căldură, pericol și mișcare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-animalele-reactioneaza"
+       ]
       },
       {
        "id": "3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni",
        "titlu": "Grupele de animale (I): insecte, pești, amfibieni",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-insecte-pesti-amfibieni"
+       ]
       },
       {
        "id": "3-stiinte-grupe-animale-reptile-pasari-mamifere",
        "titlu": "Grupele de animale (II): reptile, păsări, mamifere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-reptile-pasari-mamifere"
+       ]
       }
      ]
     },
@@ -4259,8 +4267,10 @@
       {
        "id": "3-stiinte-activitate-odihna",
        "titlu": "Activitate și odihnă: somnul, odihna activă și programul zilei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-activitate-odihna"
+       ]
       }
      ]
     },
@@ -4271,14 +4281,18 @@
       {
        "id": "3-stiinte-apa-aer-sol",
        "titlu": "Apa, aerul și solul. Surse de apă: tipuri și utilizări",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-apa-aer-sol"
+       ]
       },
       {
        "id": "3-stiinte-resurse-naturale",
        "titlu": "Resursele naturale și folosirea lor responsabilă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-resurse-naturale"
+       ]
       },
       {
        "id": "3-stiinte-miscarea-apei",
@@ -4307,8 +4321,10 @@
       {
        "id": "3-stiinte-poluarea",
        "titlu": "Poluarea apei, a solului și a aerului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-poluarea"
+       ]
       }
      ]
     },
@@ -4319,14 +4335,18 @@
       {
        "id": "3-stiinte-proprietati-corpuri",
        "titlu": "Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-proprietati-corpuri"
+       ]
       },
       {
        "id": "3-stiinte-stari-de-agregare",
        "titlu": "Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-stari-de-agregare"
+       ]
       },
       {
        "id": "3-stiinte-metale",
@@ -4393,7 +4413,7 @@
    ],
    "total": 21,
    "gata": 0,
-   "lucru": 2
+   "lucru": 11
   },
   {
    "clasa": 4,

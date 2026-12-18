@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**563 din 1308 lecții din programă au lecție animată publicată (43%).**
+**577 din 1308 lecții din programă au lecție animată publicată (44%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -13,7 +13,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 41/76 |
-| Matematică |  |  |  | [29/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 29/89 |
+| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 43/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
@@ -1055,7 +1055,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Matematică
 
-29/43 gata · 13 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+43/43 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 10 000**
 
@@ -1105,60 +1105,60 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Elemente intuitive de geometrie**
 
-- [ ] 🟡 Rând, coloană și coordonate într-o rețea <sub>`3-matematica-localizare-retea`</sub> → 🎬 `cl3-retea`
-- [ ] 🟡 Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment <sub>`3-matematica-punct-linii-segment`</sub> → 🎬 `cl3-linii`
-- [ ] 🟡 Unghiul <sub>`3-matematica-unghiul`</sub> → 🎬 `cl3-unghiul`
-- [ ] 🟡 Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub> → 🎬 `cl3-poligoane`
-- [ ] 🟡 Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub> → 🎬 `cl3-simetrie`
+- [x] Rând, coloană și coordonate într-o rețea <sub>`3-matematica-localizare-retea`</sub> → 🎬 `cl3-retea`
+- [x] Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment <sub>`3-matematica-punct-linii-segment`</sub> → 🎬 `cl3-linii`
+- [x] Unghiul <sub>`3-matematica-unghiul`</sub> → 🎬 `cl3-unghiul`
+- [x] Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub> → 🎬 `cl3-poligoane`
+- [x] Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub> → 🎬 `cl3-simetrie`
 - [x] Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru`
-- [ ] 🟡 Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub> → 🎬 `cl3-corpuri`
+- [x] Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub> → 🎬 `cl3-corpuri`
 
 **Unități și instrumente de măsură**
 
-- [ ] 🟡 Măsurarea lungimii: metrul, multiplii și submultiplii <sub>`3-matematica-lungime-metrul`</sub> → 🎬 `cl3-metrul`
-- [ ] 🟡 Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub> → 🎬 `cl3-litrul`
-- [ ] 🟡 Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub> → 🎬 `cl3-kilogramul`
-- [ ] 🟡 Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub> → 🎬 `cl3-ceasul`
-- [ ] 🟡 Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub> → 🎬 `cl3-timpul`
-- [ ] 🟡 Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub> → 🎬 `cl3-banii`
+- [x] Măsurarea lungimii: metrul, multiplii și submultiplii <sub>`3-matematica-lungime-metrul`</sub> → 🎬 `cl3-metrul`
+- [x] Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub> → 🎬 `cl3-litrul`
+- [x] Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub> → 🎬 `cl3-kilogramul`
+- [x] Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub> → 🎬 `cl3-ceasul`
+- [x] Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub> → 🎬 `cl3-timpul`
+- [x] Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub> → 🎬 `cl3-banii`
 
 **Organizarea și reprezentarea datelor**
 
-- [ ] 🟡 Tabelul: rând, coloană, celulă; sortarea datelor <sub>`3-matematica-tabelul`</sub> → 🎬 `cl3-tabelul`
-- [ ] Graficul cu bare <sub>`3-matematica-grafice-cu-bare`</sub>
+- [x] Tabelul: rând, coloană, celulă; sortarea datelor <sub>`3-matematica-tabelul`</sub> → 🎬 `cl3-tabelul`
+- [x] Graficul cu bare <sub>`3-matematica-grafice-cu-bare`</sub> → 🎬 `cl3-grafice-bare`
 
 ### Clasa a III-a · Științe ale naturii
 
-0/21 gata · 2 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+0/21 gata · 11 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
 
 **Caracteristici ale lumii vii**
 
 - [ ] 🟡 Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub> → 🎬 `cl3-vietuitoarele`
 - [ ] 🟡 Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub> → 🎬 `cl3-plantele-reactioneaza`
-- [ ] Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub>
-- [ ] Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub>
-- [ ] Grupele de animale (II): reptile, păsări, mamifere <sub>`3-stiinte-grupe-animale-reptile-pasari-mamifere`</sub>
+- [ ] 🟡 Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub> → 🎬 `cl3-animalele-reactioneaza`
+- [ ] 🟡 Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub> → 🎬 `cl3-insecte-pesti-amfibieni`
+- [ ] 🟡 Grupele de animale (II): reptile, păsări, mamifere <sub>`3-stiinte-grupe-animale-reptile-pasari-mamifere`</sub> → 🎬 `cl3-reptile-pasari-mamifere`
 
 **Omul – menținerea stării de sănătate**
 
-- [ ] Activitate și odihnă: somnul, odihna activă și programul zilei <sub>`3-stiinte-activitate-odihna`</sub>
+- [ ] 🟡 Activitate și odihnă: somnul, odihna activă și programul zilei <sub>`3-stiinte-activitate-odihna`</sub> → 🎬 `cl3-activitate-odihna`
 
 **Pământul – mediu de viață**
 
-- [ ] Apa, aerul și solul. Surse de apă: tipuri și utilizări <sub>`3-stiinte-apa-aer-sol`</sub>
-- [ ] Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub>
+- [ ] 🟡 Apa, aerul și solul. Surse de apă: tipuri și utilizări <sub>`3-stiinte-apa-aer-sol`</sub> → 🎬 `cl3-apa-aer-sol`
+- [ ] 🟡 Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub> → 🎬 `cl3-resurse-naturale`
 - [ ] Mișcarea apei pe suprafața Pământului <sub>`3-stiinte-miscarea-apei`</sub>
 - [ ] Stările apei și circuitul apei în natură <sub>`3-stiinte-circuitul-apei`</sub>
 - [ ] Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet <sub>`3-stiinte-fenomene-naturii`</sub>
 
 **Influența omului asupra mediului de viață**
 
-- [ ] Poluarea apei, a solului și a aerului <sub>`3-stiinte-poluarea`</sub>
+- [ ] 🟡 Poluarea apei, a solului și a aerului <sub>`3-stiinte-poluarea`</sub> → 🎬 `cl3-poluarea`
 
 **Corpuri – proprietăți**
 
-- [ ] Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub>
-- [ ] Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub>
+- [ ] 🟡 Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub> → 🎬 `cl3-proprietati-corpuri`
+- [ ] 🟡 Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub> → 🎬 `cl3-stari-de-agregare`
 - [ ] Proprietățile unor metale și utilizările lor <sub>`3-stiinte-metale`</sub>
 - [ ] Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea <sub>`3-stiinte-interactiuni`</sub>
 - [ ] Magneții și utilizările lor. Busola <sub>`3-stiinte-magneti-busola`</sub>
@@ -3174,14 +3174,17 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-adunare-scadere-cu-10000`
 - `cl3-adunare-scadere-fara-10000`
 - `cl3-afisul`
+- `cl3-banii`
 - `cl3-capat-de-rand`
 - `cl3-cartea-mea`
 - `cl3-cartea-postala`
+- `cl3-ceasul`
 - `cl3-cererea`
 - `cl3-cifre-romane`
 - `cl3-comparare-10000`
 - `cl3-comparare-fractii`
 - `cl3-compunere-probleme`
+- `cl3-corpuri`
 - `cl3-cuvinte-cheie`
 - `cl3-daca-as-fi-personajul`
 - `cl3-descrierea-fiintei`
@@ -3194,6 +3197,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-fractii-suma`
 - `cl3-fragmentul-descriptiv`
 - `cl3-genul`
+- `cl3-grafice-bare`
 - `cl3-harta-textului`
 - `cl3-impartirea`
 - `cl3-informatii-detaliu`
@@ -3203,7 +3207,11 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-inmultire-doua-cifre`
 - `cl3-instructiuni`
 - `cl3-invitatia`
+- `cl3-kilogramul`
+- `cl3-linii`
+- `cl3-litrul`
 - `cl3-metoda-figurativa`
+- `cl3-metrul`
 - `cl3-mii-sute-zeci-unitati`
 - `cl3-nu-am-inteles`
 - `cl3-numar-necunoscut`
@@ -3215,6 +3223,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-parerea-mea`
 - `cl3-personajele`
 - `cl3-poezia`
+- `cl3-poligoane`
 - `cl3-povestirea-scrisa`
 - `cl3-pretuim-cartile`
 - `cl3-prezentarea`
@@ -3224,13 +3233,18 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-proprietati-inmultire`
 - `cl3-punctuatia`
 - `cl3-relatarea`
+- `cl3-retea`
 - `cl3-rotunjire-10000`
 - `cl3-sensul-cuvantului`
+- `cl3-simetrie`
 - `cl3-siruri-reguli`
 - `cl3-stiu-vreau-am-invatat`
 - `cl3-tabelul-organizatorul`
+- `cl3-tabelul`
 - `cl3-tabla-impartirii`
 - `cl3-tabla-inmultirii-0-5`
 - `cl3-tabla-inmultirii-6-9`
 - `cl3-textul-de-informare`
 - `cl3-textul-narativ`
+- `cl3-timpul`
+- `cl3-unghiul`

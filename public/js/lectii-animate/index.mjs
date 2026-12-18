@@ -77,6 +77,8 @@ export const LISTA = [
   'cl3-adunare-scadere-cu-10000', 'cl3-proprietati-adunare', 'cl3-numar-necunoscut', 'cl3-tabla-inmultirii-0-5', 'cl3-tabla-inmultirii-6-9',
   'cl3-proprietati-inmultire', 'cl3-inmultire-10-100', 'cl3-inmultire-cu-o-cifra', 'cl3-inmultire-doua-cifre', 'cl3-impartirea', 'cl3-tabla-impartirii', 'cl3-dublu-jumatate-sfert', 'cl3-ordinea-operatiilor',
   'cl3-probleme-operatii', 'cl3-metoda-figurativa', 'cl3-compunere-probleme', 'cl3-comparare-fractii', 'cl3-fractii-suma',
+  'cl3-retea', 'cl3-linii', 'cl3-unghiul', 'cl3-poligoane', 'cl3-simetrie', 'cl3-corpuri', 'cl3-metrul', 'cl3-litrul',
+  'cl3-kilogramul', 'cl3-ceasul', 'cl3-timpul', 'cl3-banii', 'cl3-tabelul', 'cl3-grafice-bare',
   'peste-10', 'romana-antonime', 'stiinte-apa', 'engleza-food',
   'istorie-dacii', 'geografie-orientare', 'civica-prietenia', 'dezvoltare-emotii', 'muzica-instrumente', 'arte-culori',
   'rutiera-traversarea', 'siguranta-112', 'financiara-economii', 'ecologie-reciclarea', 'online-parolele',
