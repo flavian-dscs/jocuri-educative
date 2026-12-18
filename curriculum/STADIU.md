@@ -1230,19 +1230,19 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Familia și sărbătorile**
 
 - [x] Familia mea: al meu, a mea (exprimarea posesiei) <sub>`3-limba-moderna-familia-mea`</sub> → 🎬 `cl3-engleza-familia` 🚀
-- [x] Sărbători în familie: ziua de naștere și Crăciunul <sub>`3-limba-moderna-sarbatori-in-familie`</sub> → 🎬 `cl3-engleza-sarbatori`
-- [x] Scriem o felicitare <sub>`3-limba-moderna-felicitarea`</sub> → 🎬 `cl3-engleza-felicitarea`
+- [x] Sărbători în familie: ziua de naștere și Crăciunul <sub>`3-limba-moderna-sarbatori-in-familie`</sub> → 🎬 `cl3-engleza-sarbatori` 🚀
+- [x] Scriem o felicitare <sub>`3-limba-moderna-felicitarea`</sub> → 🎬 `cl3-engleza-felicitarea` 🚀
 
 **Persoane și personaje**
 
 - [x] Descriem o persoană: prietenul, colegul de bancă <sub>`3-limba-moderna-descriem-o-persoana`</sub> → 🎬 `cl3-engleza-descriem`
-- [x] Personaje de poveste: cine sunt, cum arată <sub>`3-limba-moderna-personaje-de-poveste`</sub> → 🎬 `cl3-engleza-personaje-poveste`
-- [x] Personaje din desene animate: urmărim și înțelegem <sub>`3-limba-moderna-personaje-din-filme`</sub> → 🎬 `cl3-engleza-desene-animate`
+- [x] Personaje de poveste: cine sunt, cum arată <sub>`3-limba-moderna-personaje-de-poveste`</sub> → 🎬 `cl3-engleza-personaje-poveste` 🚀
+- [x] Personaje din desene animate: urmărim și înțelegem <sub>`3-limba-moderna-personaje-din-filme`</sub> → 🎬 `cl3-engleza-desene-animate` 🚀
 
 **Mesaje scrise din viața de zi cu zi**
 
-- [x] Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator <sub>`3-limba-moderna-indicatoare-comenzi`</sub> → 🎬 `cl3-engleza-indicatoare`
-- [x] Mesaje scurte de la prieteni: SMS și e-mail <sub>`3-limba-moderna-mesaje-scurte`</sub> → 🎬 `cl3-engleza-mesaje`
+- [x] Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator <sub>`3-limba-moderna-indicatoare-comenzi`</sub> → 🎬 `cl3-engleza-indicatoare` 🚀
+- [x] Mesaje scurte de la prieteni: SMS și e-mail <sub>`3-limba-moderna-mesaje-scurte`</sub> → 🎬 `cl3-engleza-mesaje` 🚀
 
 ### Clasa a III-a · Arte vizuale și abilități practice
 
