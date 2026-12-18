@@ -179,7 +179,13 @@ export async function porneste() {
   const scena = $('div', { class: 'scena' });
   cadru.append(scena);
   const potriveste = () => (scena.style.transform = `scale(${Math.min((cadru.clientWidth || innerWidth) / 1600, (cadru.clientHeight || innerHeight) / 900)})`);
-  addEventListener('resize', potriveste);
+  // pe iPhone, la rotire, „resize” vine uneori înainte ca marginile sigure (env safe-area) să se schimbe:
+  // urmărim direct cadrul și mai măsurăm o dată după ce se așază ecranul
+  const repotriveste = () => { potriveste(); requestAnimationFrame(potriveste); setTimeout(potriveste, 300); };
+  addEventListener('resize', repotriveste);
+  addEventListener('orientationchange', repotriveste);
+  visualViewport?.addEventListener('resize', repotriveste);
+  if (typeof ResizeObserver === 'function') new ResizeObserver(potriveste).observe(cadru);
   potriveste();
   const q = Q;
   const id = q.get('l');
