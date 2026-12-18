@@ -13,6 +13,7 @@ import { rostire, pronunta, textAfisat, variantaRostita, randRostit } from './le
 import { LISTA } from './lectii-animate/index.mjs';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
 import { numeMaterie } from './materii-nume.js';
+import { fundalMaterie, FUNDAL_PAJISTE } from './fundaluri-lectii.js';
 
 const Q = new URLSearchParams(location.search);
 const PREDARE = Q.get('mod') === 'predare';
@@ -86,19 +87,7 @@ async function citesteVariante(butoane, valori, viu) {
 
 const MAR = (c) => `<svg viewBox="0 0 40 40" width="100%" height="100%"><path d="M20 11c-4-4-15-3-15 8 0 10 7 18 15 16 8 2 15-6 15-16 0-11-11-12-15-8z" fill="${c}" stroke="rgba(0,0,0,.25)" stroke-width="1"/><path d="M20 11q1-6 5-8" stroke="#5d4037" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M21 8q6-5 11 0q-6 3-11 0z" fill="#4caf50"/><ellipse cx="12" cy="18" rx="3" ry="5" fill="#fff" opacity=".4"/></svg>`;
 
-const FUNDAL = `<svg viewBox="0 0 1600 900" width="100%" height="100%" preserveAspectRatio="none">
-  <defs><linearGradient id="cer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6ff"/><stop offset="1" stop-color="#eaf7ff"/></linearGradient></defs>
-  <rect width="1600" height="900" fill="url(#cer)"/>
-  <circle cx="1450" cy="110" r="60" fill="#ffe37a"/><circle cx="1450" cy="110" r="84" fill="#ffe37a" opacity=".25"/>
-  <g fill="#fff" opacity=".9"><ellipse cx="240" cy="120" rx="80" ry="30"/><ellipse cx="290" cy="100" rx="60" ry="34"/><ellipse cx="1250" cy="200" rx="70" ry="24"/><ellipse cx="1290" cy="186" rx="50" ry="26"/></g>
-  <path d="M0 560Q300 470 620 540T1250 520T1600 540V900H0Z" fill="#9bd77a"/>
-  <path d="M0 640Q400 590 800 630T1600 620V900H0Z" fill="#7cc35e"/>
-  <g><rect x="1320" y="380" width="26" height="170" fill="#8b5a2b"/><circle cx="1333" cy="350" r="80" fill="#5fb85a"/><circle cx="1290" cy="390" r="50" fill="#54ad50"/><circle cx="1380" cy="385" r="52" fill="#54ad50"/>
-    <circle cx="1300" cy="340" r="9" fill="#e63946"/><circle cx="1360" cy="330" r="9" fill="#e63946"/><circle cx="1340" cy="392" r="9" fill="#e63946"/></g>
-  <g><rect x="150" y="360" width="24" height="170" fill="#8b5a2b"/><circle cx="162" cy="330" r="74" fill="#5fb85a"/><circle cx="120" cy="368" r="46" fill="#54ad50"/></g>
-  <g fill="#ff8fc0"><circle cx="420" cy="760" r="9"/><circle cx="1110" cy="800" r="9"/><circle cx="760" cy="820" r="9"/></g>
-  <g fill="#ffd23f"><circle cx="420" cy="760" r="4"/><circle cx="1110" cy="800" r="4"/><circle cx="760" cy="820" r="4"/></g>
-</svg>`;
+const FUNDAL = FUNDAL_PAJISTE; // ecranele fără lecție (lista, „gata pe azi”)
 
 // ---------- vocea ----------
 // 1) vocile înregistrate ale personajelor (fișiere audio, dacă au fost generate) – sună la fel pe orice dispozitiv;
@@ -190,7 +179,13 @@ export async function porneste() {
   const scena = $('div', { class: 'scena' });
   cadru.append(scena);
   const potriveste = () => (scena.style.transform = `scale(${Math.min((cadru.clientWidth || innerWidth) / 1600, (cadru.clientHeight || innerHeight) / 900)})`);
-  addEventListener('resize', potriveste);
+  // pe iPhone, la rotire, „resize” vine uneori înainte ca marginile sigure (env safe-area) să se schimbe:
+  // urmărim direct cadrul și mai măsurăm o dată după ce se așază ecranul
+  const repotriveste = () => { potriveste(); requestAnimationFrame(potriveste); setTimeout(potriveste, 300); };
+  addEventListener('resize', repotriveste);
+  addEventListener('orientationchange', repotriveste);
+  visualViewport?.addEventListener('resize', repotriveste);
+  if (typeof ResizeObserver === 'function') new ResizeObserver(potriveste).observe(cadru);
   potriveste();
   const q = Q;
   const id = q.get('l');
@@ -221,7 +216,7 @@ export async function porneste() {
   const genRostire = (cine) => (PREDARE && cine === 'B' ? 'P' : copil.gen);
 
   // fundal, tablă, personaje
-  scena.append($('div', { class: 'fundal', html: FUNDAL }));
+  scena.append($('div', { class: `fundal fundal-${LECTIE.materie}`, html: fundalMaterie(LECTIE.materie) }));
   const tabla = $('div', { class: 'tabla' });
   const cadru10 = $('div', { class: 'cadru-10' }, $('b', {}, 'cutia cu 10'));
   tabla.append(cadru10);

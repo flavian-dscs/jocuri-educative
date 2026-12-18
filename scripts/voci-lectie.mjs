@@ -12,6 +12,12 @@
 //   node scripts/voci-lectie.mjs toate [--proba]                     → vocile tuturor lecțiilor din index.mjs
 //   (opțional: --B <voce> --CM <voce> --CF <voce> --model eleven_multilingual_v2, ca să schimbi vocile)
 //
+//   node scripts/voci-lectie.mjs genereaza --lectie <id> --din <dosar> [--lista lipsa.json]
+//       → fără API: ia vocile din <dosar>/<cheie>.mp3 (generate prin MCP-ul ElevenLabs, la jumătate de preț);
+//         ce lipsește scrie în lipsa.json ({ cheie, voce, model, text, setari, limba }), de generat prin MCP
+//         și pus în <dosar> cu `node scripts/voci-lectie.mjs importa <dosar> <cheie>=<url> ...`. Se rulează din nou
+//         până nu mai lipsește nimic (replicile scurte refăcute după transcriere apar ca încercări noi).
+//
 // La „genereaza”: replicile deja generate (același text, aceeași voce) nu se mai plătesc a doua oară.
 //
 // Limbile străine: o lecție cu LECTIE.limba („fr”, „de”, „en”) și lista STRAINE (cuvintele străine din replici)
@@ -50,7 +56,24 @@ const SETARI = {
   C: { stability: 0.4, similarity_boost: 0.8, style: 0.4, use_speaker_boost: true, speed: 1.0 },
 };
 
-async function tts(voce, text, model, setari, { limba = 'ro', inainte, dupa } = {}) {
+// Modul „--din”: vocile vin dintr-un dosar (generate prin MCP), nu din API.
+let DIN = null;
+const LIPSA = new Map();
+const cheieMcp = (o) => createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 16);
+async function ttsDin(voce, text, model, setari, { limba = 'ro', incercare = 1 } = {}) {
+  const job = { voce, model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari, ...(model === 'eleven_multilingual_v2' ? {} : { limba }), ...(incercare > 1 ? { incercare } : {}) };
+  const cheie = cheieMcp(job);
+  try {
+    return await readFile(path.join(DIN, cheie + '.mp3'));
+  } catch {
+    LIPSA.set(cheie, { cheie, ...job });
+    throw Object.assign(new Error('lipsă ' + cheie), { lipsa: true });
+  }
+}
+
+async function tts(voce, text, model, setari, optiuni = {}) {
+  if (DIN) return ttsDin(voce, text, model, setari, optiuni);
+  const { limba = 'ro', inainte, dupa } = optiuni;
   const r = await cere(`/v1/text-to-speech/${voce}?output_format=mp3_44100_64`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', accept: 'audio/mpeg' },
@@ -100,7 +123,7 @@ async function ttsMixt(voce, parti, model, setari, limba) {
   try {
     const fisiere = [];
     for (const [k, b] of parti.entries()) {
-      const opt = { limba, inainte: parti.slice(0, k).map((x) => x.text).join(' ') || undefined, dupa: parti.slice(k + 1).map((x) => x.text).join(' ') || undefined };
+      const opt = DIN ? { limba } : { limba, inainte: parti.slice(0, k).map((x) => x.text).join(' ') || undefined, dupa: parti.slice(k + 1).map((x) => x.text).join(' ') || undefined };
       const audio = b.strain ? await tts(voce, b.text, MODEL_STRAIN, setari, opt) : await tts(voce, b.text, model, setari, opt);
       const f = path.join(tmp, `${k}.mp3`);
       await writeFile(f, audio);
@@ -149,7 +172,9 @@ async function seAude(audio, text, C) {
     return { ok: true, auzit: '?' }; // fără transcriere: păstrăm ce avem
   }
 }
-const SCURT = 24; // replicile până la atâtea caractere se verifică
+const SCURT = 24;
+// Pauza dintre replicile unui lot (generare MCP cu mai multe replici deodată), după care tăiem audio-ul.
+const PAUZA = ' <break time="1.5s"/> '; // replicile până la atâtea caractere se verifică
 
 const [comanda, ...rest] = process.argv.slice(2);
 
@@ -176,17 +201,25 @@ async function genereaza(id, a) {
       if (a.arata && mixt) console.log(`  ${cine}  ${parti.map((b) => (b.strain ? `[${b.text}]` : b.text)).join(' ')}`);
       continue;
     }
-    let audio = mixt ? await ttsMixt(voce, parti, model, SETARI[cine[0]], limba) : await tts(voce, text, model, SETARI[cine[0]]);
-    // ultima încercare: cu propoziția de dinainte ca „context” (nu se aude, dar ajută vocea să spună cuvântul scurt românește)
-    for (let n = 1; !mixt && text.length <= SCURT && simplu(text).length > 1 && n <= 4; n++) {
-      const v = await seAude(audio, text, C);
-      if (v.ok) break;
-      if (n === 4) {
-        console.log(`  ⚠ „${text}” tot nu se aude bine („${v.auzit}”): rămâne așa, de ascultat`);
-        break;
+    let audio;
+    try {
+      audio = mixt ? await ttsMixt(voce, parti, model, SETARI[cine[0]], limba) : await tts(voce, text, model, SETARI[cine[0]]);
+      // ultima încercare: cu propoziția de dinainte ca „context” (nu se aude, dar ajută vocea să spună cuvântul scurt românește)
+      // (prin MCP nu există „context”: a treia și a patra încercare sunt doar mai stabile)
+      for (let n = 1; !mixt && text.length <= SCURT && simplu(text).length > 1 && n <= 4; n++) {
+        const v = await seAude(audio, text, C);
+        if (v.ok) break;
+        if (n === 4) {
+          console.log(`  ⚠ „${text}” tot nu se aude bine („${v.auzit}”): rămâne așa, de ascultat`);
+          break;
+        }
+        console.log(`  ↻ „${text}” s-a auzit „${v.auzit}”, îl refac`);
+        audio = await tts(voce, text, model, n >= 3 ? { ...SETARI[cine[0]], stability: 0.75, style: 0.1 } : SETARI[cine[0]], { ...(n === 3 ? { inainte: 'Răspunsul este:' } : {}), incercare: n + 1 });
       }
-      console.log(`  ↻ „${text}” s-a auzit „${v.auzit}”, îl refac`);
-      audio = await tts(voce, text, model, n === 3 ? { ...SETARI[cine[0]], stability: 0.75, style: 0.1 } : SETARI[cine[0]], n === 3 ? { inainte: 'Răspunsul este:' } : {});
+    } catch (e) {
+      if (!e.lipsa) throw e;
+      delete harta[`${cine}|${text}`];
+      continue;
     }
     await writeFile(unde, audio);
     noi++, (caractere += text.length);
@@ -216,8 +249,197 @@ if (comanda === 'voci') {
   const iesire = a.iesire || path.join(process.env.TMPDIR || '/tmp', `mostra-${voce}.mp3`);
   await writeFile(iesire, await tts(voce, text, a.model || 'eleven_multilingual_v2', SETARI.B));
   console.log(iesire);
+} else if (comanda === 'loturi') {
+  // loturi <iesire.json> <lipsa.json> ... [--max 12] [--reincercari]  → replicile lipsă, grupate pe voce și setări, câte cel
+  // mult --max într-o singură generare MCP (despărțite de pauze lungi), ca să nu facem câte un apel pentru fiecare replică.
+  // Cu --reincercari intră și replicile care trebuie refăcute (au propria cheie, deci nu se amestecă cu prima încercare).
+  const [iesire, ...fis] = rest.filter((x, i, l) => !x.startsWith('--') && !(l[i - 1] || '').startsWith('--'));
+  const a = argumente(rest);
+  const max = Number(a.max) || 12;
+  const grupe = new Map();
+  for (const f of fis) for (const j of JSON.parse(await readFile(f, 'utf8'))) {
+    if ((j.incercare && !a.reincercari) || j.model !== 'eleven_multilingual_v2') continue; // bucățile străine: separat
+    const g = JSON.stringify([j.voce, j.model, j.setari]);
+    if (!grupe.has(g)) grupe.set(g, new Map());
+    grupe.get(g).set(j.cheie, j);
+  }
+  const loturi = [];
+  for (const [g, jobs] of grupe) {
+    const [voce, model, setari] = JSON.parse(g);
+    const l = [...jobs.values()];
+    for (let i = 0; i < l.length; i += max) {
+      const bucata = l.slice(i, i + max);
+      loturi.push({ lot: loturi.length + 1, voce, model, setari, chei: bucata.map((j) => j.cheie), prompt: bucata.map((j) => j.text).join(PAUZA) });
+    }
+  }
+  await writeFile(iesire, JSON.stringify(loturi, null, 1) + '\n');
+  console.log(`${loturi.length} loturi, ${loturi.reduce((n, l) => n + l.chei.length, 0)} replici → ${iesire}`);
+} else if (comanda === 'taie') {
+  // taie <dosar> <loturi.json> <lot> <url|->  → descarcă generarea unui lot (sau ia lot-<n>.mp3 deja descărcat, cu „-”),
+  // o ascultă cu transcrierea ElevenLabs și o taie pe replici după cuvinte; zgomotele dintre replici rămân pe dinafară,
+  // iar replicile care nu se aud cum trebuie nu se scriu (apar ca lipsă și se refac separat).
+  const [dosar, fisLoturi, nr, url] = rest;
+  const lot = JSON.parse(await readFile(fisLoturi, 'utf8')).find((l) => String(l.lot) === String(nr));
+  const { execFileSync } = await import('node:child_process');
+  const brut = path.join(dosar, `lot-${nr}.mp3`);
+  if (url !== '-') {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error(`descărcare ${r.status}`);
+    await writeFile(brut, Buffer.from(await r.arrayBuffer()));
+  }
+  const durata = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', brut], { encoding: 'utf8' }));
+  const C = await import('../public/js/lectii-animate/comun.mjs');
+  const jet = (t) => simplu(String(t).replace(/\d+/g, (n) => ' ' + C.inCuvinte(Number(n)) + ' ')).length ? String(t).replace(/\d+/g, (n) => ' ' + C.inCuvinte(Number(n)) + ' ').split(/\s+/).map(simplu).filter(Boolean) : [];
+  const texte = lot.prompt.split(PAUZA.trim()).map((t) => t.trim());
+  const fd = new FormData();
+  fd.append('model_id', 'scribe_v1');
+  fd.append('language_code', 'ro');
+  fd.append('file', new Blob([await readFile(brut)], { type: 'audio/mpeg' }), 'v.mp3');
+  const auzite = [];
+  for (const w of ((await (await cere('/v1/speech-to-text', { method: 'POST', body: fd })).json()).words || []).filter((w) => w.type === 'word'))
+    for (const j of jet(w.text)) auzite.push({ j, start: w.start, end: w.end });
+  const seamana = (a, b) => a === b || (Math.max(a.length, b.length) >= 3 && distanta(a, b) <= Math.max(1, Math.floor(Math.max(a.length, b.length) / 3)));
+  // potrivim, pe rând, cuvintele fiecărei replici cu cele auzite (căutăm puțin înainte, peste zgomote)
+  let k = 0;
+  const bucati = texte.map((t) => {
+    const asteptate = jet(t);
+    const gasite = [];
+    for (const a of asteptate) {
+      for (let d = 0; d < 6 && k + d < auzite.length; d++)
+        if (seamana(a, auzite[k + d].j)) {
+          gasite.push(auzite[k + d]);
+          k += d + 1;
+          break;
+        }
+    }
+    return { t, ok: asteptate.length > 0 && gasite.length >= Math.ceil(asteptate.length * 0.75), de: gasite[0]?.start, pana: gasite[gasite.length - 1]?.end };
+  });
+  let scrise = 0;
+  const rele = [];
+  for (const [i, b] of bucati.entries()) {
+    if (!b.ok) {
+      rele.push(b.t);
+      continue;
+    }
+    const inainte = bucati.slice(0, i).reverse().find((x) => x.pana != null)?.pana ?? 0;
+    const dupa = bucati.slice(i + 1).find((x) => x.de != null)?.de ?? durata;
+    const de = Math.max(inainte + 0.05, b.de - 0.15, 0);
+    const pana = Math.min(dupa - 0.05, b.pana + 0.25, durata);
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', brut, '-ss', de.toFixed(3), '-to', pana.toFixed(3), '-ar', '44100', '-ac', '1', '-b:a', '64k', path.join(dosar, lot.chei[i] + '.mp3')]);
+    scrise++;
+  }
+  // replicile rele: le ștergem din cache (dacă un tăiat anterior le scrisese), ca să fie refăcute
+  const { unlink } = await import('node:fs/promises');
+  for (const [i, b] of bucati.entries()) if (!b.ok) await unlink(path.join(dosar, lot.chei[i] + '.mp3')).catch(() => {});
+  console.log(`✓ lotul ${nr}: ${scrise}/${lot.chei.length} replici${rele.length ? ` · de refăcut: ${rele.map((t) => `„${t}”`).join(', ')}` : ''}`);
+} else if (comanda === 'taie-tacere') {
+  // taie-tacere <dosar> <loturi.json> <lot> <url|->  → ca „taie”, dar fără transcriere: împarte lotul după pauzele
+  // lungi (<break time="1.5s"/>) găsite de ffmpeg. Lotul se scrie doar dacă sunt exact atâtea pauze lungi câte
+  // despărțiri are și dacă fiecare bucată are o durată potrivită cu textul ei; altfel nu se scrie nimic (se reface).
+  const [dosar, fisLoturi, nr, url] = rest;
+  const lot = JSON.parse(await readFile(fisLoturi, 'utf8')).find((l) => String(l.lot) === String(nr));
+  const { execFileSync } = await import('node:child_process');
+  const brut = path.join(dosar, `lot-${nr}.mp3`);
+  if (url !== '-') {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error(`descărcare ${r.status}`);
+    await writeFile(brut, Buffer.from(await r.arrayBuffer()));
+  }
+  const durata = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', brut], { encoding: 'utf8' }));
+  // ffmpeg scrie tăcerile găsite în stderr
+  const { spawnSync } = await import('node:child_process');
+  const err = spawnSync('ffmpeg', ['-hide_banner', '-i', brut, '-af', 'silencedetect=noise=-38dB:d=0.35', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
+  const C = await import('../public/js/lectii-animate/comun.mjs');
+  const tacere = [];
+  let start = null;
+  for (const l of err.split('\n')) {
+    const s = l.match(/silence_start: ([\d.]+)/);
+    const e = l.match(/silence_end: ([\d.]+)/);
+    if (s) start = Number(s[1]);
+    if (e && start != null) tacere.push({ de: Math.max(0, start), pana: Number(e[1]), lung: Number(e[1]) - Math.max(0, start) }), (start = null);
+  }
+  // tăcerile de la început și de la sfârșit nu despart replici
+  const interior = tacere.filter((t) => t.de > 0.05 && t.pana < durata - 0.05);
+  const texte = lot.prompt.split(PAUZA.trim()).map((t) => t.trim());
+  const n = texte.length;
+  const alese = [...interior].sort((a, b) => b.lung - a.lung).slice(0, n - 1).sort((a, b) => a.de - b.de);
+  const urmatoarea = [...interior].sort((a, b) => b.lung - a.lung)[n - 1];
+  const prag = alese.length ? Math.min(...alese.map((t) => t.lung)) : Infinity;
+  const motiv = alese.length !== n - 1 ? `${interior.length} pauze, trebuie ${n - 1}` : prag < 0.9 ? `pauză prea scurtă (${prag.toFixed(2)}s)` : urmatoarea && urmatoarea.lung > prag - 0.25 ? `pauze ambigue (${urmatoarea.lung.toFixed(2)}s / ${prag.toFixed(2)}s)` : null;
+  const capete = [0, ...alese.flatMap((t) => [t.de, t.pana]), durata];
+  const bucati = texte.map((t, i) => ({ t, de: capete[2 * i], pana: capete[2 * i + 1] }));
+  // fiecare bucată: durata vorbită trebuie să se potrivească (aproximativ) cu lungimea textului
+  const rele = motiv ? [] : bucati.filter((b) => {
+    const litere = simplu(b.t.replace(/\d+/g, (x) => ' ' + C.inCuvinte(Number(x)) + ' ')).length || 1;
+    const sec = b.pana - b.de;
+    return sec < 0.25 || litere / sec > 30 || (litere > 6 && litere / sec < 2.5);
+  });
+  const litereDe = (t) => simplu(t.replace(/\d+/g, (x) => ' ' + C.inCuvinte(Number(x)) + ' ')).length || 1;
+  const lungi = interior.filter((t) => t.lung >= 1);
+  if (motiv && lungi.length < n - 1 && n - 1 - lungi.length <= 6) {
+    // salvare parțială: vocea a sărit peste câteva pauze, deci unele bucăți au două replici lipite.
+    // Bucățile dintre pauzele lungi se potrivesc cu replicile după durată; se scriu doar replicile care
+    // ies singure în aceeași bucată în toate potrivirile aproape la fel de bune. Restul rămân lipsă.
+    const cap = [0, ...lungi.flatMap((t) => [t.de, t.pana]), durata];
+    const seg = lungi.map((_, i) => ({ de: cap[2 * i], pana: cap[2 * i + 1] })).concat([{ de: cap[2 * lungi.length], pana: durata }]);
+    const m = seg.length;
+    const lit = texte.map(litereDe);
+    const viteza = lit.reduce((a, b) => a + b, 0) / seg.reduce((a, b) => a + b.pana - b.de, 0);
+    const variante = [];
+    const cauta = (i, j, grupuri) => {
+      if (j === m) return i === n && variante.push(grupuri);
+      for (let k = 1; i + k <= n - (m - j - 1); k++) cauta(i + k, j + 1, [...grupuri, [i, k]]);
+    };
+    cauta(0, 0, []);
+    const cost = (g) => g.reduce((s, [i, k], j) => {
+      const astept = lit.slice(i, i + k).reduce((a, b) => a + b, 0) / viteza + 0.45 * (k - 1);
+      return s + Math.abs(Math.log((seg[j].pana - seg[j].de) / astept));
+    }, 0);
+    const cu = variante.map((g) => ({ g, c: cost(g) })).sort((a, b) => a.c - b.c);
+    const bune = cu.filter((v) => v.c <= cu[0].c + 0.5);
+    const sigure = cu[0].g.flatMap(([i, k], j) => (k === 1 && bune.every((v) => v.g[j][0] === i && v.g[j][1] === 1) ? [{ i, j }] : []))
+      .filter(({ i, j }) => {
+        const sec = seg[j].pana - seg[j].de;
+        const r = lit[i] / sec / viteza;
+        return sec >= 0.25 && lit[i] / sec <= 30 && !(lit[i] > 6 && lit[i] / sec < 2.5) && r > 0.55 && r < 1.8;
+      });
+    for (const { i, j } of sigure) {
+      const de = Math.max(0, seg[j].de - (j ? 0.12 : 0));
+      const pana = Math.min(durata, seg[j].pana + (j < m - 1 ? 0.2 : 0));
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', brut, '-ss', de.toFixed(3), '-to', pana.toFixed(3), '-ar', '44100', '-ac', '1', '-b:a', '64k', path.join(dosar, lot.chei[i] + '.mp3')]);
+    }
+    console.log(`◐ lotul ${nr}: ${sigure.length}/${n} replici salvate (${n - 1 - lungi.length} pauze sărite; restul se refac)`);
+  } else if (motiv) {
+    console.log(`✗ lotul ${nr}: nu s-a tăiat (${motiv})`);
+  } else {
+    // pauzele se potrivesc: bucățile cu durată nepotrivită nu se scriu (se refac), celelalte da
+    for (const [i, b] of bucati.entries()) {
+      if (rele.includes(b)) continue;
+      const de = Math.max(0, b.de - (i ? 0.12 : 0));
+      const pana = Math.min(durata, b.pana + (i < n - 1 ? 0.2 : 0));
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', brut, '-ss', de.toFixed(3), '-to', pana.toFixed(3), '-ar', '44100', '-ac', '1', '-b:a', '64k', path.join(dosar, lot.chei[i] + '.mp3')]);
+    }
+    console.log(rele.length ? `◐ lotul ${nr}: ${n - rele.length}/${n} replici (durate nepotrivite: ${rele.map((b) => `„${b.t.slice(0, 30)}”`).join(', ')})` : `✓ lotul ${nr}: ${n}/${lot.chei.length} replici (după pauze)`);
+  }
+} else if (comanda === 'importa') {
+  // importa <dosar> <cheie>=<url> ...  → descarcă vocile făcute prin MCP și le trece la formatul lecțiilor (mp3 mono 64k)
+  const [dosar, ...perechi] = rest;
+  const { execFileSync } = await import('node:child_process');
+  await mkdir(dosar, { recursive: true });
+  for (const p of perechi) {
+    const i = p.indexOf('=');
+    const cheie = p.slice(0, i), url = p.slice(i + 1);
+    const r = await fetch(url);
+    if (!r.ok) { console.error(`✗ ${cheie}: ${r.status}`); continue; }
+    const brut = path.join(dosar, cheie + '.brut.mp3');
+    await writeFile(brut, Buffer.from(await r.arrayBuffer()));
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', brut, '-ar', '44100', '-ac', '1', '-b:a', '64k', path.join(dosar, cheie + '.mp3')]);
+    (await import('node:fs/promises')).unlink(brut);
+    console.log(`✓ ${cheie}`);
+  }
 } else if (comanda === 'genereaza' || comanda === 'toate') {
   const a = argumente(rest);
+  if (a.din) DIN = path.resolve(a.din);
   const { LISTA } = await import('../public/js/lectii-animate/index.mjs');
   const ids = comanda === 'toate' ? LISTA : [a.lectie || 'peste-10'];
   let total = 0;
@@ -230,6 +452,11 @@ if (comanda === 'voci') {
     process.exit(3);
   }
   console.log(`\nÎn total: ${total} caractere ${a.proba ? 'de generat' : 'generate'}.`);
+  if (DIN) {
+    const lipsa = [...LIPSA.values()];
+    if (a.lista) await writeFile(a.lista, JSON.stringify(lipsa, null, 1) + '\n');
+    console.log(`Lipsesc ${lipsa.length} voci (${lipsa.reduce((n, j) => n + j.text.length, 0)} caractere)${a.lista ? ` → ${a.lista}` : ''}.`);
+  }
 } else {
   console.log(await readFile(fileURLToPath(import.meta.url), 'utf8').then((s) => s.split('\n').filter((l) => l.startsWith('//')).join('\n')));
 }

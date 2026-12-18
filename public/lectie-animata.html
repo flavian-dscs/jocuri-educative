@@ -17,6 +17,17 @@
   /* scena are mereu 1600 × 900 și se micșorează cât e ecranul */
   .scena { position: absolute; left: 50%; top: 50%; margin: -450px 0 0 -800px; width: 1600px; height: 900px; transform-origin: center; overflow: hidden; border-radius: 18px; user-select: none; }
   .fundal { position: absolute; inset: 0; }
+  /* mici mișcări în fundal (note, inimioare, bule), doar dacă dispozitivul nu cere mișcare redusă; cu „translate”, ca să păstreze poziția din atributul transform al desenului */
+  @media (prefers-reduced-motion: no-preference) {
+    .fundal .pluteste { animation: f-pluteste 5s ease-in-out infinite; }
+    .fundal .pluteste.lent { animation-duration: 7s; animation-delay: -2s; }
+    .fundal .bula { animation: f-bula 2.6s ease-in infinite; }
+    .fundal .bula.b2 { animation-delay: -1.3s; }
+    .fundal .steag { animation: f-steag 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: left center; }
+  }
+  @keyframes f-pluteste { 50% { translate: 0 -12px; } }
+  @keyframes f-bula { 0% { translate: 0 0; opacity: .8; } 100% { translate: 0 -34px; opacity: 0; } }
+  @keyframes f-steag { 50% { transform: scaleX(.86) skewY(3deg); } }
   /* tabla */
   .tabla { position: absolute; left: 470px; top: 90px; width: 660px; height: 440px; border-radius: 14px; background: radial-gradient(ellipse at 40% 30%, #3f7a57, #2c5a40 70%); border: 18px solid #a0703f; box-shadow: inset 0 0 40px rgba(0,0,0,.35), 0 10px 0 #7a5230, 0 18px 30px rgba(0,0,0,.25); }
   .tabla::after { content: ''; position: absolute; left: 30%; right: 30%; bottom: -26px; height: 8px; background: #8b5e34; border-radius: 4px; }
