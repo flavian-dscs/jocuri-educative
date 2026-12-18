@@ -148,14 +148,17 @@ async function porneste() {
   // întoarcerea din lecția animată: direct la copil
   const inapoi = EU.copii.find((c) => String(c.id) === new URLSearchParams(location.search).get('copil'));
   if (inapoi) {
-    const lectiaDupa = new URLSearchParams(location.search).get('lectie');
-    const joc = new URLSearchParams(location.search).get('joc');
+    const q = new URLSearchParams(location.search);
+    const lectiaDupa = q.get('lectie');
+    const joc = q.get('joc');
+    const din = q.get('din');
+    // varianta lecției animate de dinainte (De bază: întrebări simple; Completă: simple și mai grele)
+    const nivel = q.get('nivel') === 'complet' ? 'complet' : q.get('nivel') === 'baza' ? 'baza' : null;
     history.replaceState(null, '', '/familie');
-    const din = new URLSearchParams(location.search).get('din');
     // după lecția animată: „Cu cine joci?”, cu întrebările lecției
-    if (joc === 'lectie' && /^[\w-]{1,80}$/.test(din || '')) return api(`/copii/${inapoi.id}/lectie-joc`, { lectie: din }).catch(() => {}).then(() => joacaEcran(inapoi, 'lectie'));
+    if (joc === 'lectie' && /^[\w-]{1,80}$/.test(din || '')) return api(`/copii/${inapoi.id}/lectie-joc`, { lectie: din, nivel: nivel || 'baza' }).catch(() => {}).then(() => joacaEcran(inapoi, 'lectie'));
     if (joc) return joacaEcran(inapoi, /^[a-z]{2,20}$/.test(joc) ? joc : 'auto');
-    return acasa(inapoi, null, lectiaDupa);
+    return acasa(inapoi, null, lectiaDupa, nivel);
   }
   return cineInvata();
 }
@@ -3340,7 +3343,7 @@ function bulaInfo(btn, text) {
   Kooli.spuneText(text).catch(() => {});
   setTimeout(() => b.remove(), 6000);
 }
-async function acasa(c, mesaj, deschideLectia = null) {
+async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
   delete inapoiLa[c.id];
   ascultaDueluri(c);
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
@@ -3355,7 +3358,7 @@ async function acasa(c, mesaj, deschideLectia = null) {
     for (const m of d.materii)
       for (const u of m.unitati) {
         const l = u.lectii.find((x) => x.id === deschideLectia);
-        if (l && !l.blocata) return (materieAleasa[c.id] = m.subject), lectie(c, l, m);
+        if (l && !l.blocata) return (materieAleasa[c.id] = m.subject), lectie(c, l, m, nivel);
       }
   }
   if (d.offline) mesaj = h('div', {}, h('div', { class: 'f-ok galben' }, '📴 Fără internet acum. Poți face lecțiile deja deschise; rezultatele se trimit singure când revine conexiunea.'), mesaj || null);
@@ -3387,7 +3390,7 @@ async function acasa(c, mesaj, deschideLectia = null) {
       drum: true,
       materie: materieAleasa[c.id],
       onLectie: (l, m) => ((materieAleasa[c.id] = m.subject), lectie(c, l, m)),
-      onAnimata: (l, m) => ((materieAleasa[c.id] = m.subject), location.assign(`/lectie-animata.html?l=${l.animata.id}&copil=${c.id}${l.doarAnimata ? '' : `&apoi=${encodeURIComponent(l.id)}`}`)),
+      onAnimata: (l, m, nivel) => ((materieAleasa[c.id] = m.subject), location.assign(`/lectie-animata.html?l=${l.animata.id}&copil=${c.id}${l.doarAnimata ? '' : `&apoi=${encodeURIComponent(l.id)}`}${nivel ? `&nivel=${nivel}` : ''}`)),
       onSari: (m, ui, u) => ((materieAleasa[c.id] = m.subject), sari(c, m, ui, u)),
     })),
     Kooli.colt(c, 'acasa'),
@@ -3429,14 +3432,17 @@ function incarcaMotor() {
   return motor;
 }
 
-/** count întrebări din lecțiile date, fără repetări (pe rând din fiecare lecție). */
-function genereaza(lectiiIds, count, rng = Math.random) {
+/** count întrebări din lecțiile date, fără repetări (pe rând din fiecare lecție).
+ * nivel (după o lecție animată cu două variante): 'baza' → doar întrebări simple (ca la recapitulare);
+ * 'complet' → amestec: una obișnuită, una mai grea. Fără nivel: ca până acum. */
+function genereaza(lectiiIds, count, rng = Math.random, nivel = null) {
   const L = window.JOCURI_LECTII;
   const lectii = lectiiIds.map((id) => L.gaseste(id)).filter(Boolean);
   const out = [];
   const vazute = new Set();
   for (let k = 0; out.length < count && k < count * 6; k++) {
-    const ex = L.exercitiu(lectii[k % lectii.length], rng);
+    const l = lectii[k % lectii.length];
+    const ex = nivel === 'baza' ? L.exercitiu(l, rng, true) : nivel === 'complet' ? L.exercitiu(l, rng, false, k % 2 === 1) : L.exercitiu(l, rng);
     const cheie = ex.prompt + (ex.visual || '');
     if (vazute.has(cheie) && k < count * 4) continue;
     vazute.add(cheie);
@@ -3569,7 +3575,7 @@ async function pregateste(c, url, body) {
 }
 
 // =================================================================== o lecție
-async function lectie(c, l, m) {
+async function lectie(c, l, m, nivel = null) {
   if (!(await pregateste(c, `/copii/${c.id}/lectie/${encodeURIComponent(l.id)}/start`, {}))) return;
   const L = window.JOCURI_LECTII.gaseste(l.id);
   paginaCentrata(card(
@@ -3578,10 +3584,11 @@ async function lectie(c, l, m) {
       h('p', { class: 'f-sub' }, L?.unitate || ''),
       h('h1', {}, l.titlu),
       h('p', { class: 'f-sub' }, `10 întrebări · ai nevoie de ${PRAG} răspunsuri corecte ca să deschizi lecția următoare`),
+      nivel ? h('p', { class: 'f-sub' }, nivel === 'complet' ? '🚀 După lecția Completă: întrebări simple și mai grele' : '🌱 După lecția De bază: întrebări simple') : null,
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: start }, '▶ Începe'), h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))),
   ));
   function start() {
-    intrebari(`${m.subject === 'romana' ? '📖' : '🔢'} ${l.titlu}`, genereaza([l.id], 10), trimite, () => acasa(c), c);
+    intrebari(`${m.subject === 'romana' ? '📖' : '🔢'} ${l.titlu}`, genereaza([l.id], 10, Math.random, nivel), trimite, () => acasa(c), c);
   }
   async function trimite(raspunsuri, sec) {
     paginaCentrata(card(h('p', { class: 'f-centru' }, 'Se salvează…')));

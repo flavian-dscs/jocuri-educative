@@ -912,6 +912,16 @@ function open(file = DB_FILE) {
   if (!coloane('parents').includes('acord_la')) db.exec('ALTER TABLE parents ADD COLUMN acord_la TEXT');
   if (!coloane('users').includes('acord_la')) db.exec('ALTER TABLE users ADD COLUMN acord_la TEXT');
   if (!coloane('organizations').includes('vacanta_mobila')) db.exec('ALTER TABLE organizations ADD COLUMN vacanta_mobila TEXT'); // lunea vacanței intersemestriale (calendar.js)
+  // lecțiile animate în două variante (de la clasa a II-a): cel mai mare nivel terminat (1 = De bază, 2 = Completă)
+  db.exec(`CREATE TABLE IF NOT EXISTS animata_nivel (
+    student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+    lectie     TEXT NOT NULL,
+    nivel      INTEGER NOT NULL,
+    at         TEXT NOT NULL DEFAULT (datetime('now')),
+    PRIMARY KEY (student_id, lectie)
+  )`);
+  if (!coloane('lectie_joc').includes('nivel')) db.exec("ALTER TABLE lectie_joc ADD COLUMN nivel TEXT NOT NULL DEFAULT 'baza'");
+  if (!coloane('class_lectii_predate').includes('nivel')) db.exec("ALTER TABLE class_lectii_predate ADD COLUMN nivel TEXT NOT NULL DEFAULT 'baza'");
   return db;
 }
 

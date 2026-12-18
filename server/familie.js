@@ -25,6 +25,10 @@ const INTREBARI = 10;
 const PRAG_LECTIE = 6;
 const SARI = { intrebari: 8, corecte: 7 };
 const XP = { prima: 10, pe_corect: 2, banuti: 5 };
+// lecțiile animate cu două variante (de la clasa a II-a): bănuți prima dată când copilul ajunge la un nivel,
+// steluțe în plus pentru varianta Completă; nivelul 2 (Completă) îl acoperă și pe 1 (De bază)
+const ANIMATA = { banuti: { baza: 3, complet: 8 }, bonus_complet: 2, min_complet: 12 };
+const NIVEL_ANIMATA = { baza: 1, complet: 2 };
 
 const ziRo = (d = new Date()) => process.env.ZI_AZI || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(d);
 
@@ -201,13 +205,36 @@ function rasplata(s, corecte, prima) {
   return { xp, coins, level: dupa.level, levelUp: dupa.level > inainte };
 }
 
+/** Cel mai mare nivel terminat al unei lecții animate (0 = deloc, 1 = De bază, 2 = Completă). */
+const nivelAnimata = (studentId, lectie) => one('SELECT nivel FROM animata_nivel WHERE student_id = ? AND lectie = ?', studentId, lectie)?.nivel || 0;
+/** Nivelurile terminate ale tuturor lecțiilor animate ale copilului: lecție → 1 / 2. */
+const niveluriAnimate = (studentId) => new Map(all('SELECT lectie, nivel FROM animata_nivel WHERE student_id = ?', studentId).map((r) => [r.lectie, r.nivel]));
+
+/**
+ * Răsplata pentru o lecție animată terminată, după nivel ('baza' / 'complet'): XP ca la lecții (fără bănuți),
+ * plus bănuți doar prima dată când copilul ajunge la acel nivel (Completă îi dă chiar dacă a făcut De bază;
+ * De bază după Completă nu mai dă). Ține minte cel mai mare nivel atins.
+ */
+function rasplataAnimata(s, lectie, nivel, corecte) {
+  const r = rasplata(s, corecte, false);
+  const n = NIVEL_ANIMATA[nivel] || 1;
+  const inainte = nivelAnimata(s.id, lectie);
+  const banuti = n > inainte ? ANIMATA.banuti[n === 2 ? 'complet' : 'baza'] : 0;
+  if (banuti) run('UPDATE students SET coins = coins + ? WHERE id = ?', banuti, s.id);
+  run(
+    "INSERT INTO animata_nivel (student_id, lectie, nivel) VALUES (?, ?, ?) ON CONFLICT (student_id, lectie) DO UPDATE SET nivel = MAX(nivel, excluded.nivel), at = datetime('now')",
+    s.id, lectie, n,
+  );
+  return { ...r, coins: r.coins + banuti, banuti, nivel: Math.max(n, inainte) };
+}
+
 /** Mută tot ce a făcut copilul din aplicație (fără clasă) la contul lui de la școală. */
 function unesteCopii(din, spre) {
   if (din.id === spre.id) return;
   tx(() => {
     run('UPDATE answers SET student_id = ?, org_id = ? WHERE student_id = ?', spre.id, spre.org_id, din.id);
     run('UPDATE notificari SET student_id = ? WHERE student_id = ?', spre.id, din.id);
-    for (const t of ['drum', 'timp_zi', 'daily', 'fise_familie']) {
+    for (const t of ['drum', 'timp_zi', 'daily', 'fise_familie', 'animata_nivel']) {
       run(`UPDATE OR IGNORE ${t} SET student_id = ? WHERE student_id = ?`, spre.id, din.id);
       run(`DELETE FROM ${t} WHERE student_id = ?`, din.id);
     }
@@ -302,4 +329,4 @@ function deschideFisa(s, fisaId) {
 // Atelierul de pictură: cel mult atâția bănuți pe zi; o pictură făcută în mai puțin de min_sec nu primește bănuți
 const ATELIER = { max_zi: 15, min_sec: 25 };
 
-module.exports = { ATELIER, FISA, zileLaRand, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, drumCopil, gasesteLectia, rasplata, unesteCopii, copilNou };
+module.exports = { ATELIER, FISA, zileLaRand, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, drumCopil, gasesteLectia, rasplata, ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };

@@ -10,7 +10,7 @@ const { catalog } = require('./catalog');
 
 const EMOJI = ['🎁', '🚲', '🛴', '🎮', '🧸', '🍦', '🍕', '🎡', '⚽', '🎨', '📚', '🎬', '🏊', '🐶', '🎂', '🏕️', '🎢', '🧩'];
 const TINTA = { min: 10, max: 2000 };
-const SURSE = ['lectie', 'fisa', 'animata'];
+const SURSE = ['lectie', 'fisa', 'animata', 'complet']; // complet: steluțele în plus pentru varianta Completă a unei lecții animate
 
 /** „o steluță”, „15 steluțe”, „300 de steluțe” (cu „de” de la 20 în sus). */
 function steluteText(n) {

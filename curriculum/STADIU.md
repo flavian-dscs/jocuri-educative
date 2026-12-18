@@ -5,7 +5,7 @@
 
 **688 din 1308 lecții din programă au lecție animată publicată (53%).**
 
-Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
+Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
 ## Rezumat — trunchi comun
 
@@ -1005,7 +1005,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Textul literar**
 
-- [x] Textul narativ: ce se întâmplă, unde și când <sub>`3-romana-textul-narativ`</sub> → 🎬 `cl3-textul-narativ`
+- [x] Textul narativ: ce se întâmplă, unde și când <sub>`3-romana-textul-narativ`</sub> → 🎬 `cl3-textul-narativ` 🚀
 - [x] Ordinea întâmplărilor dintr-o povestire <sub>`3-romana-ordinea-intamplarilor`</sub> → 🎬 `cl3-ordinea-intamplarilor`
 - [x] Personajele unei povestiri <sub>`3-romana-personajele`</sub> → 🎬 `cl3-personajele`
 - [x] Sunt de acord sau nu? Părerea mea despre faptele personajelor <sub>`3-romana-parerea-mea`</sub> → 🎬 `cl3-parerea-mea`
@@ -1080,7 +1080,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Tabla înmulțirii cu 6, 7, 8 și 9 <sub>`3-matematica-tabla-inmultirii-6-9`</sub> → 🎬 `cl3-tabla-inmultirii-6-9`
 - [x] Proprietățile înmulțirii <sub>`3-matematica-proprietati-inmultire`</sub> → 🎬 `cl3-proprietati-inmultire`
 - [x] Înmulțirea cu 10 și cu 100 <sub>`3-matematica-inmultire-10-100`</sub> → 🎬 `cl3-inmultire-10-100`
-- [x] Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră <sub>`3-matematica-inmultire-cu-o-cifra`</sub> → 🎬 `cl3-inmultire-cu-o-cifra`
+- [x] Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră <sub>`3-matematica-inmultire-cu-o-cifra`</sub> → 🎬 `cl3-inmultire-cu-o-cifra` 🚀
 - [x] Înmulțirea a două numere de două cifre <sub>`3-matematica-inmultire-doua-cifre`</sub> → 🎬 `cl3-inmultire-doua-cifre`
 
 **Împărțirea numerelor naturale de la 0 la 100**
@@ -2946,7 +2946,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-scheletul`
 - `cl1-schimburi-100`
 - `cl1-scrierea-imaginativa`
-- `cl1-scrisoarea-jurnalul`
 - `cl1-si-sau-nu`
 - `cl1-siruri-reguli`
 - `cl1-soarele`

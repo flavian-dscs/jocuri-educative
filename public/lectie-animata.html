@@ -134,6 +134,7 @@
   .arata-raspuns { margin-top: 14px; padding: 8px 18px; border-radius: 14px; border: 2px dashed #94a3b8; background: #fff; font-size: 20px; font-weight: 800; color: #475569; }
   .eticheta-predare { display: inline-block; padding: 6px 16px; border-radius: 999px; background: #fde68a; color: #92400e; font-weight: 900; font-size: 20px; margin-bottom: 6px; }
   .card-predare { width: 1060px; text-align: left; }
+  .ecran .card-predare.cu-variante { width: 1320px; } /* încă o opțiune (varianta lecției): încap toate pe un rând */
   .card-predare h1, .card-predare .sub, .card-predare .eticheta-predare, .card-predare .nota { text-align: center; }
   .card-predare .eticheta-predare { display: table; margin: 0 auto 6px; }
   .pasi-predare { margin: 10px 0 18px; padding-left: 26px; font-size: 22px; color: #334155; line-height: 1.45; }
@@ -145,6 +146,19 @@
   .lectie-card { position: relative; }
   .lectie-card.predata { border-color: #86efac; background: #f0fdf4; }
   .lectie-card .bifa { position: absolute; top: 8px; right: 10px; font-style: normal; font-size: 14px; font-weight: 900; color: #15803d; background: #dcfce7; padding: 2px 8px; border-radius: 999px; }
+  .lectie-card .racheta { position: absolute; bottom: 8px; right: 10px; font-style: normal; font-size: 14px; font-weight: 900; color: #6d28d9; background: #ede9fe; padding: 2px 8px; border-radius: 999px; }
+  .lectie-card .racheta.facuta { color: #fff; background: #7c3aed; }
+  /* alegerea variantei lecției: De bază sau Completă */
+  .card-nivel { position: relative; }
+  .card-nivel .mascota-nivel { width: 130px; height: 130px; object-fit: contain; margin: -8px 0 4px; }
+  .nivel-alegeri { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 18px 0 4px; }
+  .nivel-opt { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 24px 22px 26px; border-radius: 26px; border: 4px solid #bbf7d0; background: #f0fdf4; color: #14532d; box-shadow: 0 8px 0 #86efac; transition: transform .15s; }
+  .nivel-opt:hover, .nivel-opt:focus-visible { transform: translateY(-4px); }
+  .nivel-opt .ic { font-size: 72px; line-height: 1; }
+  .nivel-opt b { font-size: 40px; font-weight: 900; }
+  .nivel-opt .txt { font-size: 22px; font-weight: 700; line-height: 1.25; }
+  .nivel-opt.nivel-complet { border-color: #ddd6fe; background: #f5f3ff; color: #4c1d95; box-shadow: 0 8px 0 #c4b5fd; }
+  .nivel-opt .gata { position: absolute; top: 12px; right: 14px; font-size: 16px; font-weight: 900; color: #fff; background: #16a34a; padding: 3px 10px; border-radius: 999px; }
   /* ecranul de start și cel final */
   .ecran { position: absolute; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(15, 23, 42, .55); backdrop-filter: blur(3px); }
   .ecran .card { background: #fff; border-radius: 30px; padding: 36px 48px; width: 980px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.35); }

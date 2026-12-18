@@ -20,13 +20,14 @@ const randul = (s) => one('SELECT * FROM lectie_joc WHERE student_id = ?', s.id)
 const maxZi = (s) => (F.premiumCopil(s.id) ? MAX_ZI.premium : MAX_ZI.gratuit);
 const aziDin = (row) => (row?.zi === F.ziRo() ? row.corecte_zi : 0);
 
-/** Lecția aleasă acum (sau null): { id, titlu, icon, materie }. */
+/** Lecția aleasă acum (sau null): { id, titlu, icon, materie, nivel }. nivel: 'baza' (doar întrebări simple)
+ * sau 'complet' (după varianta Completă: întrebări simple și mai grele, amestecate). */
 function focus(s) {
   const row = randul(s);
   if (!row?.lectie || !(row.pana > Date.now())) return null;
   const l = LA.lectie(row.lectie);
   if (!l || !LA.intrebari(l.id).length) return null;
-  return { id: l.id, titlu: l.titlu, icon: l.icon || '📘', materie: l.materie };
+  return { id: l.id, titlu: l.titlu, icon: l.icon || '📘', materie: l.materie, nivel: LA.nivelValid(l.id, row.nivel) };
 }
 
 function comoara(s, row = randul(s)) {
@@ -36,13 +37,13 @@ function stare(s) {
   return { lectie: focus(s), comoara: comoara(s) };
 }
 
-async function alege(s, lectieId) {
+async function alege(s, lectieId, nivel = 'baza') {
   await LA.incarca();
   const l = LA.lectie(String(lectieId || ''));
   if (!l || !LA.intrebari(l.id).length) throw new HttpError(404, 'Lecția nu există.');
   run(
-    'INSERT INTO lectie_joc (student_id, lectie, pana) VALUES (?, ?, ?) ON CONFLICT (student_id) DO UPDATE SET lectie = excluded.lectie, pana = excluded.pana',
-    s.id, l.id, Date.now() + ORE * 3600e3,
+    'INSERT INTO lectie_joc (student_id, lectie, pana, nivel) VALUES (?, ?, ?, ?) ON CONFLICT (student_id) DO UPDATE SET lectie = excluded.lectie, pana = excluded.pana, nivel = excluded.nivel',
+    s.id, l.id, Date.now() + ORE * 3600e3, LA.nivelValid(l.id, nivel),
   );
   emise.delete(s.id);
   return stare(s);
@@ -70,20 +71,21 @@ function amestecata(q) {
 function intrebari(s, n) {
   const f = focus(s);
   if (!f) return null;
-  const tot = LA.intrebari(f.id);
+  const tot = LA.intrebari(f.id, f.nivel);
   const out = [];
   while (out.length < n) out.push(...amesteca([...tot]).slice(0, n - out.length));
   return out.map(amestecata);
 }
 // fiecare joc are coada lui, ca să nu primească aceeași întrebare de două ori la rând
-const cozi = new Map(); // `${student}|${joc}` → { lectie, q }
+const cozi = new Map(); // `${student}|${joc}` → { lectie, q } (lectie = `${id}|${nivel}`)
 function urmatoarea(s, joc) {
   const f = focus(s);
   if (!f) return null;
   const cheie = `${s.id}|${joc}`;
+  const lectie = `${f.id}|${f.nivel}`;
   let c = cozi.get(cheie);
-  if (!c || c.lectie !== f.id || !c.q.length) {
-    c = { lectie: f.id, q: amesteca(LA.intrebari(f.id).map(amestecata)) };
+  if (!c || c.lectie !== lectie || !c.q.length) {
+    c = { lectie, q: amesteca(LA.intrebari(f.id, f.nivel).map(amestecata)) };
     cozi.set(cheie, c);
   }
   return c.q.shift() || null;

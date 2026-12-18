@@ -42,17 +42,19 @@ function programe() {
   return toate.sort((a, b) => (a.tip === b.tip ? 0 : a.tip === 'trunchi comun' ? -1 : 1) || ord(a) - ord(b) || String(a.disciplina).localeCompare(String(b.disciplina), 'ro') || a.clasa - b.clasa);
 }
 
-/** Lecțiile animate scrise (publicate = în LISTA din index.mjs; restul sunt în lucru). */
+/** Lecțiile animate scrise (publicate = în LISTA din index.mjs; restul sunt în lucru).
+ * Variantele Complete (`<id>-complet.mjs`, cu LECTIE.baza) nu sunt lecții în plus: doar marchează lecția De bază (🚀). */
 async function lectiiAnimate() {
-  const { LISTA } = await import(pathToFileURL(join(LECTII, 'index.mjs')).href);
+  const { LISTA, COMPLETE = [] } = await import(pathToFileURL(join(LECTII, 'index.mjs')).href);
   const out = [];
   for (const f of readdirSync(LECTII).filter((f) => f.endsWith('.mjs') && !['index.mjs', 'comun.mjs'].includes(f)).sort()) {
     const { LECTIE } = await import(pathToFileURL(join(LECTII, f)).href);
-    if (!LECTIE) continue;
+    if (!LECTIE || LECTIE.baza) continue;
     out.push({
       id: LECTIE.id, titlu: LECTIE.titlu, clasa: LECTIE.clasa, materie: LECTIE.materie,
       programa: LECTIE.programa || [],
       publicata: LISTA.includes(LECTIE.id),
+      complet: COMPLETE.includes(LECTIE.id) && existsSync(join(LECTII, `${LECTIE.id}-complet.mjs`)),
       voci: existsSync(join(AUDIO, LECTIE.id, 'voci.json')),
     });
   }
@@ -99,12 +101,13 @@ const ancora = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/
 
 function markdown({ discipline, faraProgram, animate, deCorectat }) {
   const r = [];
+  const complete = new Set(animate.filter((a) => a.complet).map((a) => a.id)); // au și varianta Completă
   const total = discipline.reduce((s, d) => s + d.total, 0), gata = discipline.reduce((s, d) => s + d.gata, 0);
   r.push('# Stadiul lecțiilor față de programa școlară', '');
   r.push('> Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate');
   r.push('> (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.', '');
   r.push(`**${gata} din ${total} lecții din programă au lecție animată publicată (${procent(gata, total)}).**`, '');
-  r.push('Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).', '');
+  r.push('Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).', '');
 
   for (const tip of ['trunchi comun', 'opțional']) {
     const ds = discipline.filter((d) => d.tip === tip);
@@ -138,7 +141,7 @@ function markdown({ discipline, faraProgram, animate, deCorectat }) {
         for (const u of d.unitati) {
           r.push(`**${u.titlu}**`, '');
           for (const l of u.lectii) {
-            const film = l.animate.length ? ` → 🎬 ${l.animate.map((x) => `\`${x}\`${verdict(x) && verdict(x).verdict !== 'ok' ? ' ⚠️' : ''}`).join(', ')}` : '';
+            const film = l.animate.length ? ` → 🎬 ${l.animate.map((x) => `\`${x}\`${complete.has(x) ? ' 🚀' : ''}${verdict(x) && verdict(x).verdict !== 'ok' ? ' ⚠️' : ''}`).join(', ')}` : '';
             r.push(`- [${l.stare === 'gata' ? 'x' : ' '}] ${l.stare === 'lucru' ? '🟡 ' : ''}${l.titlu} <sub>\`${l.id}\`</sub>${film}`);
           }
           r.push('');

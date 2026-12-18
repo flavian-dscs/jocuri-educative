@@ -292,12 +292,14 @@ router.get('/copii/:id/drum', async (req, res) => {
   // „ușa Acasă”: lecțiile care au lecție animată o arată înaintea exercițiilor
   await LA.incarca();
   const vazute = new Set(all("SELECT DISTINCT ref FROM stele_copil WHERE student_id = ? AND sursa = 'animata'", s.id).map((r) => r.ref));
+  const niveluri = F.niveluriAnimate(s.id);
   for (const m of d.materii)
     for (const u of m.unitati)
       for (const l of u.lectii) {
         if (l.doarAnimata) continue; // pregătitoarea: lecțiile sunt chiar cele animate
         const a = LA.dupaCatalog(l.id);
-        if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id) };
+        // complet: lecția are și varianta Completă (copilul alege); nivel: cel mai mare terminat (1 / 2)
+        if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id), complet: LA.areComplet(a.id), nivel: niveluri.get(a.id) || 0 };
       }
   res.json({ ...d, promisiune: Pr.stare(s.id) });
 });
@@ -515,10 +517,13 @@ router.get('/copii/:id/raport', (req, res) => {
 });
 
 // ---------- lecțiile animate, acasă (pagina /lectie-animata.html?copil=…) ----------
-router.get('/copii/:id/lectie-animata', (req, res) => {
+router.get('/copii/:id/lectie-animata', async (req, res) => {
   const s = copilul(req);
   const { withProgress } = require('../domain');
-  res.json({ copil: { id: s.id, first_name: s.first_name, gender: s.gender, level: withProgress(s).level, grade: F.gradeOf(s) }, ramas: F.ramas(s.id), promisiune: Pr.stare(s.id) });
+  await LA.incarca();
+  // lecțiile cu două variante: ce nivel a terminat copilul (1 = De bază, 2 = Completă)
+  const niveluri = Object.fromEntries(F.niveluriAnimate(s.id));
+  res.json({ copil: { id: s.id, first_name: s.first_name, gender: s.gender, level: withProgress(s).level, grade: F.gradeOf(s) }, ramas: F.ramas(s.id), promisiune: Pr.stare(s.id), niveluri });
 });
 router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
   const s = copilul(req);
@@ -527,23 +532,37 @@ router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
   if (!l) throw new HttpError(404, 'Lecția nu există.');
   const total = int(req.body?.total, 'Totalul', { min: 1, max: 30 });
   const corecte = int(req.body?.corecte, 'Răspunsurile corecte', { min: 0, max: total });
+  // varianta Completă se socotește doar dacă lecția o are și dacă s-au dat destule întrebări; altfel, De bază
+  const nivel = LA.nivelValid(l.id, req.body?.nivel) === 'complet' && total >= F.ANIMATA.min_complet ? 'complet' : 'baza';
   F.adaugaTimp(s.id, req.body?.sec);
-  // o lecție urmărită până la capăt: 1–3 steluțe (o dată pe zi pentru aceeași lecție)
+  // o lecție urmărită până la capăt: 1–3 steluțe (o dată pe zi pentru aceeași lecție);
+  // varianta Completă: încă 2 steluțe (tot o dată pe zi), ca registru separat, ca 1–3 să rămână nota lecției
   const n = corecte >= total - 1 ? 3 : corecte >= total * 0.6 ? 2 : 1;
-  const repetata = Pr.azi(s.id, 'animata', l.id);
+  const dejaBaza = Pr.azi(s.id, 'animata', l.id);
+  const dejaComplet = nivel === 'complet' && Pr.azi(s.id, 'complet', l.id);
+  const repetata = nivel === 'complet' ? dejaBaza && dejaComplet : dejaBaza;
   let st = { adaugate: 0, promisiune: Pr.stare(s.id), atinsaAcum: false };
-  let r = { xp: 0, coins: 0 };
+  let r = { xp: 0, coins: 0, banuti: 0 };
+  let bonus = 0;
   // pregătitoarea: lecția animată reușită (60% din răspunsuri) deschide lecția următoare de pe drum
   if (F.gradeOf(s) === 0 && corecte >= Math.ceil(total * F.PRAG_LECTIE / F.INTREBARI))
     run("INSERT INTO drum (student_id, lesson, facuta) VALUES (?, ?, 1) ON CONFLICT (student_id, lesson) DO UPDATE SET facuta = 1, at = datetime('now')", s.id, l.id);
   if (!repetata) {
-    r = F.rasplata(s, corecte, false);
-    st = Pr.adaugaStele(s, n, 'animata', l.id);
+    r = F.rasplataAnimata(s, l.id, nivel, corecte);
+    if (!dejaBaza) st = Pr.adaugaStele(s, n, 'animata', l.id);
+    if (nivel === 'complet' && !dejaComplet) {
+      const b = Pr.adaugaStele(s, F.ANIMATA.bonus_complet, 'complet', l.id);
+      bonus = b.adaugate;
+      st = { adaugate: st.adaugate + b.adaugate, promisiune: b.promisiune, atinsaAcum: st.atinsaAcum || b.atinsaAcum };
+    }
     N.dupaAnimata(s, l, { correct: corecte, total, stele: n });
   }
-  // jocurile de după lecție („Hai la joacă”) folosesc întrebările ei
-  await require('../lectie-joc').alege(s, l.id).catch(() => {});
-  res.json({ stele: n, stelute: st.adaugate, repetata, xp: r.xp, levelUp: !!r.levelUp, level: r.level, promisiune: st.promisiune, promisiune_atinsa: st.atinsaAcum, ramas: F.ramas(s.id) });
+  // jocurile de după lecție („Hai la joacă”) folosesc întrebările ei (la Completă: simple și mai grele)
+  await require('../lectie-joc').alege(s, l.id, nivel).catch(() => {});
+  res.json({
+    stele: n, stelute: st.adaugate, bonus, repetata, nivel, nivel_atins: F.nivelAnimata(s.id, l.id), banuti: r.banuti || 0,
+    xp: r.xp, levelUp: !!r.levelUp, level: r.level, promisiune: st.promisiune, promisiune_atinsa: st.atinsaAcum, ramas: F.ramas(s.id),
+  });
 });
 
 // ---------- mesajele pentru părinte și setările ----------
@@ -636,7 +655,7 @@ router.get('/copii/:id/joc-acasa', (req, res) => {
 // „Din lecția de azi”: lecția aleasă pentru jocuri și comoara ei (cuburi pentru insulă)
 const LJ = require('../lectie-joc');
 router.get('/copii/:id/lectie-joc', (req, res) => res.json(LJ.stare(copilul(req))));
-router.post('/copii/:id/lectie-joc', async (req, res) => res.json(await LJ.alege(copilul(req), req.body?.lectie)));
+router.post('/copii/:id/lectie-joc', async (req, res) => res.json(await LJ.alege(copilul(req), req.body?.lectie, req.body?.nivel)));
 router.delete('/copii/:id/lectie-joc', (req, res) => res.json(LJ.opreste(copilul(req))));
 router.post('/copii/:id/lectie-joc/rasplata', (req, res) => res.json(LJ.rasplataJocAcasa(copilul(req), req.body?.corecte)));
 // duelul LIVE: invitație → prietenul acceptă → amândoi joacă deodată (telefoanele întreabă starea o dată pe secundă)

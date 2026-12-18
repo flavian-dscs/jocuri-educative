@@ -9,7 +9,8 @@
 //   node scripts/voci-lectie.mjs cauta [femeie|barbat|copil] → voci în română din biblioteca publică
 //   node scripts/voci-lectie.mjs mostra <voce_id> "text"    → o mostră în scratch, de ascultat
 //   node scripts/voci-lectie.mjs genereaza --lectie <id> [--proba]   → vocile unei lecții (profesorul = mascota materiei)
-//   node scripts/voci-lectie.mjs toate [--proba]                     → vocile tuturor lecțiilor din index.mjs
+//   node scripts/voci-lectie.mjs toate [--proba]                     → vocile tuturor lecțiilor din index.mjs (și ale variantelor Complete)
+//   (varianta Completă a unei lecții: --lectie <id>-complet; vocile ei stau în dosarul public/audio/lectii/<id>-complet/)
 //   (opțional: --B <voce> --CM <voce> --CF <voce> --model eleven_multilingual_v2, ca să schimbi vocile)
 //
 //   node scripts/voci-lectie.mjs genereaza --lectie <id> --din <dosar> [--lista lipsa.json]
@@ -454,8 +455,9 @@ if (comanda === 'voci') {
 } else if (comanda === 'genereaza' || comanda === 'toate') {
   const a = argumente(rest);
   if (a.din) DIN = path.resolve(a.din);
-  const { LISTA } = await import('../public/js/lectii-animate/index.mjs');
-  const ids = comanda === 'toate' ? LISTA : [a.lectie || 'peste-10'];
+  const { LISTA, COMPLETE = [] } = await import('../public/js/lectii-animate/index.mjs');
+  // „toate”: și variantele Complete (`<id>-complet`, cu vocile în dosarul lor)
+  const ids = comanda === 'toate' ? [...LISTA, ...COMPLETE.map((id) => `${id}-complet`)] : [a.lectie || 'peste-10'];
   let total = 0;
   try {
     for (const id of ids) total += await genereaza(id, a);

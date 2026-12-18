@@ -7,6 +7,7 @@ const { str, int, oneOf } = require('../validate');
 const stele = require('../stele');
 const sedinta = require('../sedinta');
 const { className } = require('../domain');
+const LA = require('../lectii-animate');
 
 const router = express.Router();
 router.use(requireUser);
@@ -49,6 +50,7 @@ router.put('/classes/:id/stele/tinta', (req, res) => {
 });
 
 // ---------- planul zilei ----------
+const LINK_PREDARE = /^\/lectie-animata\.html\?l=[a-z0-9-]{2,40}&mod=predare&clasa=\d+(&nivel=(baza|complet))?$/;
 const ZI = /^\d{4}-\d{2}-\d{2}$/;
 const ziDin = (v) => {
   const zi = String(v || '');
@@ -60,7 +62,8 @@ function pasDin(p, i) {
   if (!p || typeof p !== 'object') throw new HttpError(400, `Pasul ${i + 1} nu este bun.`);
   const link = p.link == null || p.link === '' ? null : String(p.link);
   // linkuri doar în aplicație: paginile clasei sau ale elevului, ori o lecție animată în Modul Predare
-  const bun = /^\/(clasa|elev)\/[\w/-]+$/.test(link || '') || /^\/lectie-animata\.html\?l=[a-z0-9-]{2,40}&mod=predare&clasa=\d+$/.test(link || '');
+  // (cu varianta lecției, dacă a fost aleasă: &nivel=baza / &nivel=complet)
+  const bun = /^\/(clasa|elev)\/[\w/-]+$/.test(link || '') || LINK_PREDARE.test(link || '');
   if (link && !bun) throw new HttpError(400, `Pasul ${i + 1}: linkul nu este bun.`);
   return {
     icon: str(p.icon, 'Iconița', { required: false, max: 12 }) || '📌',
@@ -99,9 +102,10 @@ router.put('/classes/:id/plan', (req, res) => {
 
 // ---------- lecțiile animate predate la clasă (Modul Predare) ----------
 const LECTIE_ID = /^[a-z0-9]+(-[a-z0-9]+){0,5}$/;
+// complet: de câte ori s-a predat varianta Completă (lecțiile care o au, de la clasa a II-a)
 const lectiiPredate = (classId) =>
   all(
-    `SELECT lectie, COUNT(*) AS ori, MAX(created_at) AS ultima FROM class_lectii_predate
+    `SELECT lectie, COUNT(*) AS ori, MAX(created_at) AS ultima, SUM(nivel = 'complet') AS complet FROM class_lectii_predate
      WHERE class_id = ? GROUP BY lectie ORDER BY ultima DESC`,
     classId,
   );
@@ -111,18 +115,22 @@ router.get('/classes/:id/lectii-predate', (req, res) => {
   res.json({ clasa: { id: cls.id, name: className(cls), grade: cls.grade }, predate: lectiiPredate(cls.id) });
 });
 
-router.post('/classes/:id/lectii-predate', (req, res) => {
+router.post('/classes/:id/lectii-predate', async (req, res) => {
   const cls = clasa(req);
   const lectie = String(req.body?.lectie || '');
   if (lectie.length > 40 || !LECTIE_ID.test(lectie)) throw new HttpError(400, 'Lecția nu este bună.');
-  // aceeași lecție, reluată în aceeași oră, se socotește o singură dată
+  // varianta Completă se notează doar la lecțiile care o au
+  await LA.incarca();
+  const nivel = LA.nivelValid(lectie, req.body?.nivel);
+  // aceeași lecție, reluată în aceeași oră, se socotește o singură dată (Completă după De bază: se trece Completă)
   const recent = one(
-    "SELECT id FROM class_lectii_predate WHERE class_id = ? AND lectie = ? AND created_at > datetime('now', '-60 minutes')",
+    "SELECT id, nivel FROM class_lectii_predate WHERE class_id = ? AND lectie = ? AND created_at > datetime('now', '-60 minutes')",
     cls.id, lectie,
   );
+  if (recent && nivel === 'complet' && recent.nivel !== 'complet') run("UPDATE class_lectii_predate SET nivel = 'complet' WHERE id = ?", recent.id);
   if (!recent) {
-    run('INSERT INTO class_lectii_predate (class_id, lectie, user_id) VALUES (?, ?, ?)', cls.id, lectie, req.user.id);
-    log(req.user.id, cls.org_id, 'lecție animată predată', { clasa: cls.id, lectie });
+    run('INSERT INTO class_lectii_predate (class_id, lectie, user_id, nivel) VALUES (?, ?, ?, ?)', cls.id, lectie, req.user.id, nivel);
+    log(req.user.id, cls.org_id, 'lecție animată predată', { clasa: cls.id, lectie, nivel });
   }
   res.status(recent ? 200 : 201).json({ predate: lectiiPredate(cls.id) });
 });

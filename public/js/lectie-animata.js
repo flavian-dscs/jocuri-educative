@@ -6,10 +6,13 @@
 // Modul Predare (?mod=predare&clasa=<id>): învățătorul predă lecția la tablă și dă el ritmul
 // (butonul „Mai departe”, săgețile sau telecomanda de prezentare); mascota vorbește clasei, la plural,
 // iar la final lecția se notează la clasă.
+// Două variante (de la clasa a II-a, pentru lecțiile din COMPLETE): ?nivel=baza (De bază: lecția scurtă, întrebări simple)
+// sau ?nivel=complet (Completă: lecția pe larg, din `<id>-complet.mjs`, cu întrebări simple și mai grele).
+// Fără ?nivel, copilul alege întâi varianta. Id-ul public al lecției (steluțe, drum, clasă) rămâne cel De bază.
 import { avatarSVG } from './avatar.js';
 import { sunet, confetti } from './sunete.js';
 import { rostire, pronunta, textAfisat, variantaRostita, randRostit, grupeCate5 } from './lectii-animate/comun.mjs';
-import { LISTA } from './lectii-animate/index.mjs';
+import { LISTA, COMPLETE } from './lectii-animate/index.mjs';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
 import { numeMaterie } from './materii-nume.js';
 import { fundalMaterie, FUNDAL_PAJISTE } from './fundaluri-lectii.js';
@@ -17,6 +20,11 @@ import { fundalMaterie, FUNDAL_PAJISTE } from './fundaluri-lectii.js';
 const Q = new URLSearchParams(location.search);
 const PREDARE = Q.get('mod') === 'predare';
 const CLASA = Number(Q.get('clasa')) || null;
+// varianta lecției aleasă (null = încă nealeasă); se păstrează în toate linkurile de după lecție
+const NIVEL_CERUT = ['baza', 'complet'].includes(Q.get('nivel')) ? Q.get('nivel') : null;
+let NIVEL = 'baza'; // varianta în care rulează lecția (se stabilește în porneste)
+let CU_VARIANTE = false; // lecția are și varianta Completă
+const paramNivel = () => (CU_VARIANTE ? `&nivel=${NIVEL}` : '');
 // acasă, din aplicația familiei (?copil=…): copilul e cunoscut, iar steluțele se adună la Promisiunea pusă de părinte
 let COPIL = (!PREDARE && Number(Q.get('copil'))) || null;
 let INFO = null; // { copil, ramas, promisiune } de la /api/familie
@@ -28,7 +36,7 @@ const apiCopil = (url, body) =>
   });
 const linkAcasa = () => `/familie?copil=${COPIL}`;
 // „Cu cine joci?” din aplicația familiei, cu întrebările acestei lecții (Mina, traseul, magazinul le folosesc și ele)
-const linkJoaca = () => `/familie?copil=${COPIL}&joc=lectie&din=${encodeURIComponent(LECTIE?.id || '')}`;
+const linkJoaca = () => `/familie?copil=${COPIL}&joc=lectie&din=${encodeURIComponent(ID || '')}${paramNivel()}`;
 // de pe drumul copilului: după lecția animată urmează exercițiile acelei lecții
 const APOI = /^[\w-]{1,80}$/.test(Q.get('apoi') || '') ? Q.get('apoi') : null;
 const steluteText = (n) => (n === 1 ? 'o steluță' : `${n}${n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? ' de' : ''} steluțe`);
@@ -48,8 +56,12 @@ function baraPromisiune(pr, inainte = pr.adunate) {
 }
 const ROMAN = ['pregătitoare', 'I', 'a II-a', 'a III-a', 'a IV-a'];
 const numeClasa = (c) => (c === 0 ? 'Clasa pregătitoare' : `Clasa ${ROMAN[c]}`);
-// lecția aleasă (se încarcă în porneste)
-let M, LECTIE, CAPITOLE, PASI, DOSAR, PROFESOR;
+// lecția aleasă (se încarcă în porneste); ID = id-ul public (cel De bază), chiar și în varianta Completă
+let M, MB, LECTIE, CAPITOLE, PASI, DOSAR, PROFESOR, ID;
+const NIVELURI = {
+  baza: { icon: '🌱', nume: 'De bază', text: 'Lecția scurtă, cu întrebări simple.' },
+  complet: { icon: '🚀', nume: 'Completă', text: 'Lecția pe larg, cu întrebări simple și mai grele. Mai multe ⭐ și bănuți!' },
+};
 
 const $ = (tag, props = {}, ...copii) => {
   const e = document.createElement(tag);
@@ -92,7 +104,8 @@ const FUNDAL = FUNDAL_PAJISTE; // ecranele fără lecție (lista, „gata pe azi
 // Doar vocile înregistrate ale personajelor (fișierele audio ale lecției) – sună la fel pe orice dispozitiv.
 // Vocea browserului NU se folosește niciodată în lecții: unde nu e înregistrare, textul rămâne în balon.
 let cuVoce = true;
-let INREG = {}; // „cine|text” → fișier
+let INREG = {}; // „cine|text” → fișier (din dosarul lecției, sau cu cale întreagă, de ex. vocile lecției De bază)
+const srcVoce = (fisier) => (fisier.startsWith('/') ? fisier : DOSAR + fisier);
 const player = typeof Audio === 'function' ? new Audio() : null;
 // volumul (0–1), reglat din glisorul de jos; același pentru lecții și jocuri, ținut minte pe dispozitiv
 const citesteVolum = () => {
@@ -114,7 +127,7 @@ function spune(text, cine, laInceput, gen = 'M') {
     if (fisier && player) {
       player.onended = fin;
       player.onerror = () => doarText();
-      player.src = DOSAR + fisier;
+      player.src = srcVoce(fisier);
       player.play().catch(() => doarText());
       setTimeout(fin, durata * 2.5 + 6000);
       return;
@@ -187,14 +200,31 @@ export async function porneste() {
   if (COPIL) INFO = await apiCopil('/lectie-animata').catch(() => ((COPIL = null), null));
   if (INFO && INFO.ramas === 0) return gataPeAzi(scena);
   if (!id || !LISTA.includes(id)) return alegeLectia(scena);
-  M = await import(`./lectii-animate/${id}.mjs`);
+  MB = M = await import(`./lectii-animate/${id}.mjs`);
+  ID = id;
+  CU_VARIANTE = COMPLETE.includes(id) && MB.LECTIE.clasa >= 2;
+  // lecția are două variante, iar copilul n-a ales încă: întâi alegerea (în Modul Predare se alege pe ecranul de start)
+  if (CU_VARIANTE && !NIVEL_CERUT && !PREDARE) return alegeNivelul(scena, MB.LECTIE);
+  NIVEL = CU_VARIANTE && NIVEL_CERUT === 'complet' ? 'complet' : 'baza';
+  if (NIVEL === 'complet') M = await import(`./lectii-animate/${id}-complet.mjs`).catch(() => ((NIVEL = 'baza'), MB));
   ({ LECTIE, CAPITOLE, PASI } = M);
   DOSAR = `/audio/lectii/${LECTIE.id}/`;
   PROFESOR = { nume: NUME_MASCOTA[LECTIE.mascota], img: srcMascota(LECTIE.mascota, true) };
   document.title = `${LECTIE.titlu} · sKOOLplay`;
   const generala = M.TABLA !== 'mere10';
-  INREG = await fetch(DOSAR + 'voci.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  const vociDin = (dosar) => fetch(dosar + 'voci.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  INREG = await vociDin(DOSAR);
+  // în varianta Completă, exercițiile luate din lecția De bază își păstrează vocile (din dosarul ei)
+  if (NIVEL === 'complet') {
+    const dosarBaza = `/audio/lectii/${ID}/`;
+    for (const [k, f] of Object.entries(await vociDin(dosarBaza))) if (!(k in INREG)) INREG[k] = dosarBaza + f;
+  }
   const areInregistrari = Object.keys(INREG).length > 0;
+  const trezesteVocea = () => {
+    // pe telefoane, vocea pornește doar după o atingere: o „trezim” acum
+    if (player && areInregistrari) (player.src = srcVoce(Object.values(INREG)[0])), (player.muted = true), player.play().then(() => (player.pause(), (player.muted = false))).catch(() => (player.muted = false));
+  };
+  const eticNivel = CU_VARIANTE ? ` · ${NIVELURI[NIVEL].icon} ${NIVELURI[NIVEL].nume}` : '';
 
   const copil = INFO
     ? { nume: INFO.copil.first_name, gen: INFO.copil.gender === 'F' ? 'F' : 'M', nivel: INFO.copil.level || 1 }
@@ -318,7 +348,7 @@ export async function porneste() {
     btnVoce,
     glisorVolum,
     $('div', { class: 'capitole' }, capitole),
-    PREDARE ? nrPas : $('span', { class: 'titlu-lectie' }, `${LECTIE.icon} ${LECTIE.titlu} · ${numeClasa(LECTIE.clasa)}`),
+    PREDARE ? nrPas : $('span', { class: 'titlu-lectie' }, `${LECTIE.icon} ${LECTIE.titlu} · ${numeClasa(LECTIE.clasa)}${eticNivel}`),
     PREDARE ? btnRitm : null,
     PREDARE ? btnUrmator : null,
     $('button', { title: 'Ecran întreg', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()).catch?.(() => {}) }, '⛶')));
@@ -640,10 +670,10 @@ export async function porneste() {
     etichete();
     avatarEl.innerHTML = avatarSVG({ gender: copil.gen, level: copil.nivel });
     const alege = (opt, ales, la) => $('div', { class: 'alegeri' }, opt.map(([v, n]) => $('button', { class: v === ales ? 'ales' : '', onclick: (e) => (la(v), e.currentTarget.parentNode.querySelectorAll('button').forEach((b) => b.classList.toggle('ales', b === e.currentTarget))) }, n)));
-    const ecran = $('div', { class: 'ecran' }, $('div', { class: 'card card-predare' },
+    const ecran = $('div', { class: 'ecran' }, $('div', { class: `card card-predare ${CU_VARIANTE ? 'cu-variante' : ''}` },
       $('div', { class: 'eticheta-predare' }, '🧑‍🏫 Modul Predare'),
       $('h1', {}, `${LECTIE.icon} ${LECTIE.titlu}`),
-      $('div', { class: 'sub' }, `${numeClasa(LECTIE.clasa)} · ${numeMaterie(LECTIE.materie)} · predă ${PROFESOR.nume}, împreună cu dumneavoastră`),
+      $('div', { class: 'sub' }, `${numeClasa(LECTIE.clasa)} · ${numeMaterie(LECTIE.materie)}${eticNivel} · predă ${PROFESOR.nume}, împreună cu dumneavoastră`),
       $('ul', { class: 'pasi-predare' },
         $('li', {}, $('b', {}, 'Automat: '), 'lecția merge singură, ca un film, și se oprește la fiecare întrebare. „⏸ Oprește” (sau spațiu) când vreți să explicați ceva.'),
         $('li', {}, $('b', {}, 'Pas cu pas: '), 'după fiecare replică apăsați „Mai departe ▶”, săgeata → sau telecomanda. ← înapoi. Se schimbă oricând din bară (tasta A).'),
@@ -652,12 +682,14 @@ export async function porneste() {
       $('div', { class: 'optiuni-predare' },
         $('div', {}, $('label', {}, 'Ritmul lecției'), alege([[true, '▶️ Automat'], [false, '👆 Pas cu pas']], automat, (v) => schimbaRitmul(v))),
         $('div', {}, $('label', {}, 'Colegul din lecție'), alege([['M', `👦 ${COLEG.M}`], ['F', `👧 ${COLEG.F}`]], copil.gen, (g) => ((copil.gen = g), (copil.nume = COLEG[g]), (avatarEl.innerHTML = avatarSVG({ gender: g, level: copil.nivel }))))),
-        $('div', {}, $('label', {}, 'Vocea mascotei'), alege([[true, '🗣️ Pornită'], [false, '🔇 Citesc eu']], cuVoce, (v) => ((cuVoce = v), (btnVoce.textContent = v ? '🗣️' : '🔇'))))),
+        $('div', {}, $('label', {}, 'Vocea mascotei'), alege([[true, '🗣️ Pornită'], [false, '🔇 Citesc eu']], cuVoce, (v) => ((cuVoce = v), (btnVoce.textContent = v ? '🗣️' : '🔇')))),
+        // lecțiile cu două variante: De bază (scurtă) sau Completă (pe larg); se reîncarcă pagina cu varianta aleasă
+        CU_VARIANTE ? $('div', {}, $('label', {}, 'Varianta lecției'), alege(Object.entries(NIVELURI).map(([v, n]) => [v, `${n.icon} ${n.nume}`]), NIVEL, (v) => v !== NIVEL && location.replace(cuNivel(v)))) : null),
       $('div', { style: { display: 'flex', gap: '16px', justifyContent: 'center', alignItems: 'center' } },
         $('a', { class: 'btn-alb', href: linkLista() }, '← Alte lecții'),
         $('button', { class: 'btn-mare', onclick: () => {
           ecran.remove();
-          if (player && areInregistrari) (player.src = DOSAR + Object.values(INREG)[0]), (player.muted = true), player.play().then(() => (player.pause(), (player.muted = false))).catch(() => (player.muted = false));
+          trezesteVocea();
           inLectie = true;
           ruleaza();
         } }, '▶ Începe lecția')),
@@ -678,14 +710,13 @@ export async function porneste() {
     deseneaza();
     const ecran = $('div', { class: 'ecran' }, $('div', { class: 'card' },
       $('h1', {}, `${LECTIE.icon} ${LECTIE.titlu}`),
-      $('div', { class: 'sub' }, `${numeClasa(LECTIE.clasa)} · ${numeMaterie(LECTIE.materie)} · cu ${PROFESOR.nume} · lecție animată (~4 minute)`),
+      $('div', { class: 'sub' }, `${numeClasa(LECTIE.clasa)} · ${numeMaterie(LECTIE.materie)} · cu ${PROFESOR.nume} · lecție animată (~${NIVEL === 'complet' ? 8 : 4} minute)${eticNivel}`),
       $('div', { class: 'previzualizare' }, prev, $('div', {}, $('label', {}, 'Cum te cheamă?'), $('div', {}, intrare), gen, $('label', {}, 'Personajul tău (crește cu nivelul):'), niv)),
       $('button', { class: 'btn-mare', onclick: () => {
         copil.nume = intrare.value.trim().replace(/^\p{Ll}/u, (c) => c.toUpperCase());
         ecran.remove();
         inceput = Date.now();
-        // pe telefoane, vocea pornește doar după o atingere: o „trezim” acum
-        if (player && areInregistrari) (player.src = DOSAR + Object.values(INREG)[0]), (player.muted = true), player.play().then(() => (player.pause(), (player.muted = false))).catch(() => (player.muted = false));
+        trezesteVocea();
         ruleaza();
       } }, '▶ Pornește lecția'),
       $('div', { class: 'nota' }, areInregistrari ? '🎙️ Cu vocile personajelor' : 'Vocile acestei lecții sunt în pregătire: deocamdată textul apare în baloane.')));
@@ -693,8 +724,31 @@ export async function porneste() {
   }
 
   // ---------- exercițiile de după lecție ----------
+  // De bază: 5 exerciții simple, amestecate. Completă: 3 simple (din lecția De bază), apoi 5 din varianta
+  // Completă, de la ușor la greu (ordinea din lecție), fără să se repete aceeași întrebare.
+  function listaExercitii() {
+    const amestecate = (m) => {
+      try {
+        return (m.exercitii?.() || []).sort(() => Math.random() - 0.5);
+      } catch {
+        return [];
+      }
+    };
+    if (NIVEL !== 'complet') return amestecate(M).slice(0, 5);
+    const simple = amestecate(MB).slice(0, 3);
+    const luate = new Set(simple.map((e) => String(e.q)));
+    let grele = [];
+    try {
+      grele = (M.exercitii?.() || []).filter((e) => !luate.has(String(e.q)));
+    } catch {
+      /* exercițiile stricate nu opresc lecția */
+    }
+    // câte 5, răspândite pe toată scara (ușor → greu), în ordinea din lecție
+    if (grele.length > 5) grele = [0, 1, 2, 3, 4].map((k) => grele[Math.round((k * (grele.length - 1)) / 4)]);
+    return [...simple, ...grele];
+  }
   function exercitii() {
-    const lista = (M.exercitii?.() || []).sort(() => Math.random() - 0.5).slice(0, 5);
+    const lista = listaExercitii();
     if (!lista.length) return final();
     nrExercitii = lista.length;
     let k = 0;
@@ -749,12 +803,12 @@ export async function porneste() {
     confetti(120);
     const nota = $('div', { class: 'nota' }, CLASA ? 'Se notează lecția la clasă…' : '');
     if (CLASA)
-      fetch(`/api/classes/${CLASA}/lectii-predate`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lectie: LECTIE.id }) })
+      fetch(`/api/classes/${CLASA}/lectii-predate`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lectie: ID, nivel: NIVEL }) })
         .then((r) => (nota.textContent = r.ok ? '✓ Am notat lecția la clasă.' : 'Lecția nu s-a putut nota (sunteți conectat la cont?).'))
         .catch(() => (nota.textContent = 'Fără internet: lecția nu s-a putut nota acum.'));
     scena.append($('div', { class: 'ecran' }, $('div', { class: 'card' },
       $('h1', {}, 'Bravo, copii! Lecția s-a încheiat 🎉'),
-      $('div', { class: 'sub' }, `${LECTIE.icon} ${LECTIE.titlu} · Clasa a răspuns corect: în lecție ${scor.lectie} din ${nrLectie}, la exerciții ${scor.exercitii} din ${nrExercitii}`),
+      $('div', { class: 'sub' }, `${LECTIE.icon} ${LECTIE.titlu}${eticNivel} · Clasa a răspuns corect: în lecție ${scor.lectie} din ${nrLectie}, la exerciții ${scor.exercitii} din ${nrExercitii}`),
       $('div', { style: { display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap', marginTop: '14px' } },
         $('a', { class: 'btn-mare', href: linkJocTabla(), style: { textDecoration: 'none' } }, '🎮 Jocul la tablă'),
         $('button', { class: 'btn-alb', onclick: () => location.reload() }, '🔁 Reia lecția'),
@@ -777,13 +831,16 @@ export async function porneste() {
     let acasa = null;
     if (COPIL) {
       acasa = $('div', { class: 'acasa-rezultat' }, 'Se adună steluțele…');
-      apiCopil(`/lectie-animata/${LECTIE.id}/gata`, { corecte: Math.min(total, din), total: Math.max(1, din), sec: Math.round((Date.now() - inceput) / 1000) })
+      apiCopil(`/lectie-animata/${ID}/gata`, { corecte: Math.min(total, din), total: Math.max(1, din), sec: Math.round((Date.now() - inceput) / 1000), nivel: NIVEL })
         .then((r) => {
           if (r.promisiune_atinsa) (sunet('fanfara'), confetti(200));
           acasa.replaceChildren(...[
             r.repetata
               ? $('div', {}, 'Ai mai făcut lecția asta azi, steluțele s-au adunat deja. 🙂')
-              : $('div', { class: 'plus' }, `+${r.stelute} ⭐`, r.xp ? $('span', { style: { color: '#2563c9', marginLeft: '18px' } }, `+${r.xp} XP`) : null),
+              : $('div', { class: 'plus' }, `+${r.stelute} ⭐`,
+                r.banuti ? $('span', { style: { color: '#a16207', marginLeft: '18px' } }, `+${r.banuti} 💰`) : null,
+                r.xp ? $('span', { style: { color: '#2563c9', marginLeft: '18px' } }, `+${r.xp} XP`) : null),
+            !r.repetata && r.bonus ? $('div', {}, `🚀 Ai făcut lecția Completă: ${r.bonus} steluțe în plus!`) : null,
             r.promisiune ? baraPromisiune(r.promisiune, r.promisiune.adunate - r.stelute) : $('div', {}, 'Steluțele tale se adună! Roagă-ți părinții să-ți pună o promisiune. 🎁'),
           ].filter(Boolean));
         })
@@ -792,11 +849,11 @@ export async function porneste() {
     scena.append($('div', { class: 'ecran' }, $('div', { class: 'card' }, ...[
       $('h1', {}, `Bravo, ${copil.nume || 'campionule'}! 🎉`),
       $('div', { class: 'stele' }, [0, 1, 2].map((k) => $('span', { class: k < stele ? '' : 'gol' }, '⭐'))),
-      $('div', { class: 'sub' }, `În lecție: ${scor.lectie} din ${nrLectie} · La exerciții: ${scor.exercitii} din ${nrExercitii}`),
+      $('div', { class: 'sub' }, `${CU_VARIANTE ? `${NIVELURI[NIVEL].icon} Lecția ${NIVELURI[NIVEL].nume} · ` : ''}În lecție: ${scor.lectie} din ${nrLectie} · La exerciții: ${scor.exercitii} din ${nrExercitii}`),
       acasa || $('p', { style: { fontSize: '24px', color: '#334155' } }, 'În aplicație, steluțele se adună la obiectivul pus de părinte, iar părintele primește un mesaj cu ce ai învățat.'),
       $('div', { style: { display: 'flex', gap: '16px', justifyContent: 'center', marginTop: '10px', flexWrap: 'wrap' } }, ...[
         COPIL && APOI
-          ? $('a', { class: 'btn-mare', href: `${linkAcasa()}&lectie=${encodeURIComponent(APOI)}`, style: { textDecoration: 'none' } }, '✏️ Acum exercițiile!')
+          ? $('a', { class: 'btn-mare', href: `${linkAcasa()}&lectie=${encodeURIComponent(APOI)}${paramNivel()}`, style: { textDecoration: 'none' } }, '✏️ Acum exercițiile!')
           : COPIL && INFO?.copil.grade === 0
             ? $('a', { class: 'btn-mare', href: linkAcasa(), style: { textDecoration: 'none' } }, '🗺️ Mai departe pe drum') // pregătitoarea: lecția următoare e pe drum
             : COPIL
@@ -811,6 +868,32 @@ export async function porneste() {
 
   gataLectia = () => ((inLectie = false), setTimeout(exercitii, 600));
   PREDARE ? ecranPredare() : ecranStart();
+}
+
+// ---------- alegerea variantei: De bază sau Completă (lecțiile cu două variante, de la clasa a II-a) ----------
+/** Linkul paginii de acum, cu varianta aleasă. */
+function cuNivel(nivel) {
+  const u = new URLSearchParams(location.search);
+  u.set('nivel', nivel);
+  return `?${u}`;
+}
+function alegeNivelul(scena, l) {
+  document.title = `${l.titlu} · sKOOLplay`;
+  const facuta = INFO?.niveluri?.[l.id] || 0; // 1 = De bază, 2 = Completă
+  const optiune = (v, extra) => $('button', { class: `nivel-opt nivel-${v}`, onclick: () => (sunet('clic'), location.replace(cuNivel(v))) },
+    $('span', { class: 'ic' }, NIVELURI[v].icon),
+    $('b', {}, NIVELURI[v].nume),
+    $('span', { class: 'txt' }, NIVELURI[v].text),
+    extra ? $('span', { class: 'gata' }, extra) : null);
+  scena.append($('div', { class: `fundal fundal-${l.materie}`, html: fundalMaterie(l.materie) }), $('div', { class: 'ecran' }, $('div', { class: 'card card-nivel' },
+    $('img', { class: 'mascota-nivel', src: srcMascota(l.mascota, true), alt: NUME_MASCOTA[l.mascota] || '' }),
+    $('h1', {}, `${l.icon} ${l.titlu}`),
+    $('div', { class: 'sub' }, `${numeClasa(l.clasa)} · ${numeMaterie(l.materie)} · Cum vrei să faci lecția?`),
+    $('div', { class: 'nivel-alegeri' },
+      optiune('baza', facuta >= 1 ? '✓ Făcută' : null),
+      optiune('complet', facuta === 2 ? '✓ Făcută' : null)),
+    $('div', { class: 'nota' }, 'Lecția Completă o cuprinde și pe cea De bază.'),
+    $('a', { class: 'btn-alb', href: linkLista(), style: { display: 'inline-block', marginTop: '14px' } }, '← Alte lecții'))));
 }
 
 // ---------- acasă, contul gratuit: timpul de azi s-a terminat ----------
@@ -839,6 +922,8 @@ async function alegeLectia(scena) {
         $('img', { src: srcMascota(l.mascota), alt: '' }),
         $('b', {}, l.titlu),
         $('small', {}, `${numeMaterie(l.materie)} · ${numeClasa(l.clasa)} · ${NUME_MASCOTA[l.mascota]}`),
+        // lecțiile cu varianta Completă (🚀); acasă, bifată dacă copilul a terminat-o
+        COMPLETE.includes(l.id) && l.clasa >= 2 ? $('em', { class: `racheta ${INFO?.niveluri?.[l.id] === 2 ? 'facuta' : ''}`, title: INFO?.niveluri?.[l.id] === 2 ? 'Ai făcut lecția Completă' : 'Are și varianta Completă' }, INFO?.niveluri?.[l.id] === 2 ? '🚀 ✓' : '🚀') : null,
         p ? $('em', { class: 'bifa', title: `Predată de ${p.ori} ${p.ori === 1 ? 'dată' : 'ori'}` }, `✓ predată ${cand(p.ultima)}`) : null);
     }));
   // în Modul Predare, la o clasă (sau acasă, pentru copil): întâi lecțiile anului lui (dacă sunt)
