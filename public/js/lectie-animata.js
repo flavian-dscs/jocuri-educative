@@ -7,7 +7,6 @@
 // (butonul „Mai departe”, săgețile sau telecomanda de prezentare); mascota vorbește clasei, la plural,
 // iar la final lecția se notează la clasă.
 import { avatarSVG } from './avatar.js';
-import { voci, voceBuna } from './voce.js';
 import { sunet, confetti } from './sunete.js';
 import { rostire, pronunta, textAfisat, variantaRostita, randRostit } from './lectii-animate/comun.mjs';
 import { LISTA } from './lectii-animate/index.mjs';
@@ -90,9 +89,8 @@ const MAR = (c) => `<svg viewBox="0 0 40 40" width="100%" height="100%"><path d=
 const FUNDAL = FUNDAL_PAJISTE; // ecranele fără lecție (lista, „gata pe azi”)
 
 // ---------- vocea ----------
-// 1) vocile înregistrate ale personajelor (fișiere audio, dacă au fost generate) – sună la fel pe orice dispozitiv;
-// 2) altfel, vocea în română a dispozitivului; 3) altfel, doar textul din balon.
-let VOCE = null;
+// Doar vocile înregistrate ale personajelor (fișierele audio ale lecției) – sună la fel pe orice dispozitiv.
+// Vocea browserului NU se folosește niciodată în lecții: unde nu e înregistrare, textul rămâne în balon.
 let cuVoce = true;
 let INREG = {}; // „cine|text” → fișier
 const player = typeof Audio === 'function' ? new Audio() : null;
@@ -102,7 +100,6 @@ const citesteVolum = () => {
   return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 1;
 };
 let VOLUM = citesteVolum();
-const VOCI = { B: { pitch: 0.95, rate: 0.92 }, C: { pitch: 1.45, rate: 1.0 } };
 function spune(text, cine, laInceput, gen = 'M') {
   return new Promise((gata) => {
     const durata = 1200 + text.length * 62; // dacă nu e voce: cât ar dura citit
@@ -116,25 +113,16 @@ function spune(text, cine, laInceput, gen = 'M') {
     const fisier = INREG[`${cine === 'C' ? 'C' + gen : cine}|${rostit}`];
     if (fisier && player) {
       player.onended = fin;
-      player.onerror = () => vorbireDispozitiv();
+      player.onerror = () => doarText();
       player.src = DOSAR + fisier;
-      player.play().catch(() => vorbireDispozitiv());
+      player.play().catch(() => doarText());
       setTimeout(fin, durata * 2.5 + 6000);
       return;
     }
-    vorbireDispozitiv();
-    function vorbireDispozitiv() {
-      if (terminat) return;
-      if (!VOCE) return void setTimeout(fin, durata);
-      const u = new SpeechSynthesisUtterance(String(rostit).replace(/\bKooli\b/g, 'Kuli'));
-      u.voice = VOCE;
-      u.lang = VOCE.lang;
-      Object.assign(u, VOCI[cine] || {});
-      u.volume = VOLUM;
-      u.onend = fin;
-      u.onerror = fin;
-      speechSynthesis.speak(u);
-      setTimeout(fin, durata * 2.5 + 4000); // siguranță, dacă vocea se blochează
+    doarText();
+    // fără înregistrare: replica stă în balon cât ar dura citită
+    function doarText() {
+      if (!terminat) setTimeout(fin, durata);
     }
   });
 }
@@ -174,14 +162,14 @@ const tacere = () => {
 };
 
 // ---------- pagina ----------
-export async /** Jocul de la tablă al lecției, deschis direct la clasa și materia ei (ex. clasa pregătitoare). */
+/** Jocul de la tablă al lecției, deschis direct la clasa și materia ei (ex. clasa pregătitoare). */
 function linkJocTabla() {
   const u = LECTIE.joc || '/games/quiz-arena/';
   if (LECTIE.clasa == null) return u;
   return `${u}${u.includes('?') ? '&' : '?'}clasa=${encodeURIComponent(LECTIE.clasa)}${LECTIE.materie ? `&materie=${encodeURIComponent(LECTIE.materie)}` : ''}`;
 }
 
-function porneste() {
+export async function porneste() {
   const cadru = document.getElementById('cadru');
   const scena = $('div', { class: 'scena' });
   cadru.append(scena);
@@ -205,10 +193,7 @@ function porneste() {
   PROFESOR = { nume: NUME_MASCOTA[LECTIE.mascota], img: srcMascota(LECTIE.mascota, true) };
   document.title = `${LECTIE.titlu} · sKOOLplay`;
   const generala = M.TABLA !== 'mere10';
-  [VOCE, INREG] = await Promise.all([
-    voci().then(voceBuna),
-    fetch(DOSAR + 'voci.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
-  ]);
+  INREG = await fetch(DOSAR + 'voci.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   const areInregistrari = Object.keys(INREG).length > 0;
 
   const copil = INFO
@@ -416,7 +401,7 @@ function porneste() {
     if (cls) kooliEl.classList.add(cls);
     kooliBula.textContent = text || '';
   };
-  // vocea lui Kooli (aceeași ca în aplicație); fără ea, vocea dispozitivului
+  // vocea lui Kooli (aceeași ca în aplicație); fără ea, înregistrarea din lecție sau doar textul
   function vorbesteKooli(t) {
     return new Promise((gata) => {
       const dispozitiv = () => spune(t, 'C', null, copil.gen).then(gata, gata);
@@ -672,12 +657,11 @@ function porneste() {
         $('a', { class: 'btn-alb', href: linkLista() }, '← Alte lecții'),
         $('button', { class: 'btn-mare', onclick: () => {
           ecran.remove();
-          if (VOCE && cuVoce) speechSynthesis.speak(Object.assign(new SpeechSynthesisUtterance(' '), { volume: 0 }));
           if (player && areInregistrari) (player.src = DOSAR + Object.values(INREG)[0]), (player.muted = true), player.play().then(() => (player.pause(), (player.muted = false))).catch(() => (player.muted = false));
           inLectie = true;
           ruleaza();
         } }, '▶ Începe lecția')),
-      $('div', { class: 'nota' }, areInregistrari ? '🎙️ Cu vocile personajelor · ecran întreg: ⛶ jos, în dreapta' : 'Pe acest calculator nu sunt vocile înregistrate: textul apare în baloane.')));
+      $('div', { class: 'nota' }, areInregistrari ? '🎙️ Cu vocile personajelor · ecran întreg: ⛶ jos, în dreapta' : 'Vocile acestei lecții sunt în pregătire: deocamdată textul apare în baloane.')));
     scena.append(ecran);
   }
 
@@ -701,11 +685,10 @@ function porneste() {
         ecran.remove();
         inceput = Date.now();
         // pe telefoane, vocea pornește doar după o atingere: o „trezim” acum
-        if (VOCE && cuVoce) speechSynthesis.speak(Object.assign(new SpeechSynthesisUtterance(' '), { volume: 0 }));
         if (player && areInregistrari) (player.src = DOSAR + Object.values(INREG)[0]), (player.muted = true), player.play().then(() => (player.pause(), (player.muted = false))).catch(() => (player.muted = false));
         ruleaza();
       } }, '▶ Pornește lecția'),
-      $('div', { class: 'nota' }, areInregistrari ? '🎙️ Cu vocile personajelor' : VOCE ? `Vocea: ${VOCE.name}` : 'Pe acest dispozitiv nu e voce în română: textul apare în baloane, de citit.')));
+      $('div', { class: 'nota' }, areInregistrari ? '🎙️ Cu vocile personajelor' : 'Vocile acestei lecții sunt în pregătire: deocamdată textul apare în baloane.')));
     scena.append(ecran);
   }
 
