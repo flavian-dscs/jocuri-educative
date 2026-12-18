@@ -2886,7 +2886,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 ## Publicate fără voci
 
 - `cl1-adunari-repetate`
-- `cl1-alfabetul`
 - `cl1-anotimpuri-durata`
 - `cl1-arte-colaj-relief`
 - `cl1-arte-cusut-tesut`
@@ -2896,15 +2895,12 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-arte-modelaj`
 - `cl1-arte-papusi-teatru`
 - `cl1-arte-pata-tehnici`
-- `cl1-biletul`
 - `cl1-caderea-libera`
 - `cl1-capacitatea-litrul`
 - `cl1-centimetrul`
-- `cl1-cine-unde-cand`
 - `cl1-compunem-probleme`
 - `cl1-corpuri-fete`
 - `cl1-creierul-inima`
-- `cl1-cuvinte-ia-ie-ua`
 - `cl1-date-colectare`
 - `cl1-dp-bun-prieten`
 - `cl1-dp-comunicam-fara-cuvinte`
@@ -2923,16 +2919,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-figuri-plane`
 - `cl1-forme-energie`
 - `cl1-ingrijim-natura`
-- `cl1-invitatia-felicitarea`
 - `cl1-leul-banul`
-- `cl1-linia-de-dialog`
-- `cl1-literele-b-f`
-- `cl1-literele-j-x`
-- `cl1-literele-o-a`
-- `cl1-literele-s-i-a`
-- `cl1-literele-t-d`
-- `cl1-literele-t-p`
-- `cl1-literele-v-z`
 - `cl1-luna-anul`
 - `cl1-muzica-batem-ritmul`
 - `cl1-muzica-cantam-frumos`
@@ -2960,7 +2947,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-schimburi-100`
 - `cl1-scrierea-imaginativa`
 - `cl1-scrisoarea-jurnalul`
-- `cl1-sens-asemanator`
 - `cl1-si-sau-nu`
 - `cl1-siruri-reguli`
 - `cl1-soarele`
@@ -2984,7 +2970,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-sunetul`
 - `cl1-surse-energie`
 - `cl1-termen-necunoscut`
-- `cl1-titlu-autor-alineat`
 - `cl1-ziua-saptamana`
 - `cl2-a-sau-i`
 - `cl2-aceeasi-forma`
