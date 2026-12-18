@@ -1134,10 +1134,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Caracteristici ale lumii vii**
 
 - [x] Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub> → 🎬 `cl3-vietuitoarele` 🚀
-- [x] Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub> → 🎬 `cl3-plantele-reactioneaza`
-- [x] Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub> → 🎬 `cl3-animalele-reactioneaza`
-- [x] Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub> → 🎬 `cl3-insecte-pesti-amfibieni`
-- [x] Grupele de animale (II): reptile, păsări, mamifere <sub>`3-stiinte-grupe-animale-reptile-pasari-mamifere`</sub> → 🎬 `cl3-reptile-pasari-mamifere`
+- [x] Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub> → 🎬 `cl3-plantele-reactioneaza` 🚀
+- [x] Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub> → 🎬 `cl3-animalele-reactioneaza` 🚀
+- [x] Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub> → 🎬 `cl3-insecte-pesti-amfibieni` 🚀
+- [x] Grupele de animale (II): reptile, păsări, mamifere <sub>`3-stiinte-grupe-animale-reptile-pasari-mamifere`</sub> → 🎬 `cl3-reptile-pasari-mamifere` 🚀
 
 **Omul – menținerea stării de sănătate**
 
@@ -1145,32 +1145,32 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Pământul – mediu de viață**
 
-- [x] Apa, aerul și solul. Surse de apă: tipuri și utilizări <sub>`3-stiinte-apa-aer-sol`</sub> → 🎬 `cl3-apa-aer-sol`
-- [x] Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub> → 🎬 `cl3-resurse-naturale`
-- [x] Mișcarea apei pe suprafața Pământului <sub>`3-stiinte-miscarea-apei`</sub> → 🎬 `cl3-miscarea-apei`
+- [x] Apa, aerul și solul. Surse de apă: tipuri și utilizări <sub>`3-stiinte-apa-aer-sol`</sub> → 🎬 `cl3-apa-aer-sol` 🚀
+- [x] Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub> → 🎬 `cl3-resurse-naturale` 🚀
+- [x] Mișcarea apei pe suprafața Pământului <sub>`3-stiinte-miscarea-apei`</sub> → 🎬 `cl3-miscarea-apei` 🚀
 - [x] Stările apei și circuitul apei în natură <sub>`3-stiinte-circuitul-apei`</sub> → 🎬 `cl3-circuitul-apei` 🚀
 - [x] Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet <sub>`3-stiinte-fenomene-naturii`</sub> → 🎬 `cl3-fenomene-naturii`
 
 **Influența omului asupra mediului de viață**
 
-- [x] Poluarea apei, a solului și a aerului <sub>`3-stiinte-poluarea`</sub> → 🎬 `cl3-poluarea`
+- [x] Poluarea apei, a solului și a aerului <sub>`3-stiinte-poluarea`</sub> → 🎬 `cl3-poluarea` 🚀
 
 **Corpuri – proprietăți**
 
 - [x] Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub> → 🎬 `cl3-proprietati-corpuri` 🚀
 - [x] Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub> → 🎬 `cl3-stari-de-agregare` 🚀
-- [x] Proprietățile unor metale și utilizările lor <sub>`3-stiinte-metale`</sub> → 🎬 `cl3-metale`
+- [x] Proprietățile unor metale și utilizările lor <sub>`3-stiinte-metale`</sub> → 🎬 `cl3-metale` 🚀
 - [x] Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea <sub>`3-stiinte-interactiuni`</sub> → 🎬 `cl3-interactiuni`
-- [x] Magneții și utilizările lor. Busola <sub>`3-stiinte-magneti-busola`</sub> → 🎬 `cl3-magneti-busola`
+- [x] Magneții și utilizările lor. Busola <sub>`3-stiinte-magneti-busola`</sub> → 🎬 `cl3-magneti-busola` 🚀
 
 **Forțe și efecte**
 
 - [x] Efectele interacțiunilor: deformarea și punerea în mișcare <sub>`3-stiinte-efecte-interactiuni`</sub> → 🎬 `cl3-efecte-interactiuni`
-- [x] Mișcare și repaus: distanță, durată, rapiditate <sub>`3-stiinte-miscare-repaus`</sub> → 🎬 `cl3-miscare-repaus`
+- [x] Mișcare și repaus: distanță, durată, rapiditate <sub>`3-stiinte-miscare-repaus`</sub> → 🎬 `cl3-miscare-repaus` 🚀
 
 **Tipuri de transformări ale materiei**
 
-- [x] Transformări ale materiei: topire, solidificare, vaporizare, condensare <sub>`3-stiinte-topire-solidificare-vaporizare-condensare`</sub> → 🎬 `cl3-transformari-materie`
+- [x] Transformări ale materiei: topire, solidificare, vaporizare, condensare <sub>`3-stiinte-topire-solidificare-vaporizare-condensare`</sub> → 🎬 `cl3-transformari-materie` 🚀
 
 **Demersul investigativ**
 
