@@ -1182,14 +1182,14 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Noțiunea de persoană**
 
-- [x] Ce înseamnă să fim persoane? <sub>`3-civica-ce-inseamna-persoana`</sub> → 🎬 `cl3-civica-persoana`
+- [x] Ce înseamnă să fim persoane? <sub>`3-civica-ce-inseamna-persoana`</sub> → 🎬 `cl3-civica-persoana` 🚀
 - [x] Persoana mea și persoana lui/ei: asemănări și deosebiri <sub>`3-civica-persoana-mea-persoana-lui`</sub> → 🎬 `cl3-civica-eu-si-celalalt` 🚀
 
 **Trăsături morale ale persoanei**
 
 - [x] Bunătatea opusă răutății <sub>`3-civica-bunatatea`</sub> → 🎬 `cl3-civica-bunatatea` 🚀
-- [x] Respectul opus lipsei de respect <sub>`3-civica-respectul`</sub> → 🎬 `cl3-civica-respectul`
-- [x] Sinceritatea opusă nesincerității <sub>`3-civica-sinceritatea`</sub> → 🎬 `cl3-civica-sinceritatea`
+- [x] Respectul opus lipsei de respect <sub>`3-civica-respectul`</sub> → 🎬 `cl3-civica-respectul` 🚀
+- [x] Sinceritatea opusă nesincerității <sub>`3-civica-sinceritatea`</sub> → 🎬 `cl3-civica-sinceritatea` 🚀
 - [x] Curajul opus lașității <sub>`3-civica-curajul`</sub> → 🎬 `cl3-civica-curajul` 🚀
 - [x] Modestia opusă lipsei de modestie <sub>`3-civica-modestia`</sub> → 🎬 `cl3-civica-modestia` 🚀
 - [x] Încrederea în sine și în ceilalți <sub>`3-civica-increderea`</sub> → 🎬 `cl3-civica-increderea` 🚀
@@ -1202,14 +1202,14 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Raporturile noastre cu animalele și plantele**
 
-- [x] Ce sunt animalele și plantele? De ce avem nevoie de ele <sub>`3-civica-plante-animale-nevoia`</sub> → 🎬 `cl3-civica-plante-animale`
-- [x] Cum ne purtăm cu plantele și animalele: grijă, delicatețe, compasiune, respect <sub>`3-civica-atitudini-plante-animale`</sub> → 🎬 `cl3-civica-ocrotim-vietuitoare`
+- [x] Ce sunt animalele și plantele? De ce avem nevoie de ele <sub>`3-civica-plante-animale-nevoia`</sub> → 🎬 `cl3-civica-plante-animale` 🚀
+- [x] Cum ne purtăm cu plantele și animalele: grijă, delicatețe, compasiune, respect <sub>`3-civica-atitudini-plante-animale`</sub> → 🎬 `cl3-civica-ocrotim-vietuitoare` 🚀
 
 **Raporturile noastre cu ceilalți oameni**
 
 - [x] Grupurile din care fac parte: familia, prietenii, grupul de joacă, clasa <sub>`3-civica-grupuri-mici`</sub> → 🎬 `civica-prietenia`
 - [x] Relațiile dintre membrii unui grup. Cooperarea <sub>`3-civica-relatii-in-grup`</sub> → 🎬 `civica-prietenia`
-- [x] Regulile grupului: drepturi și îndatoriri. Regulamentul clasei <sub>`3-civica-reguli-drepturi-indatoriri`</sub> → 🎬 `cl3-civica-regulile-clasei`
+- [x] Regulile grupului: drepturi și îndatoriri. Regulamentul clasei <sub>`3-civica-reguli-drepturi-indatoriri`</sub> → 🎬 `cl3-civica-regulile-clasei` 🚀
 
 ### Clasa a III-a · Limba modernă
 
@@ -1217,19 +1217,19 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Numere și ora**
 
-- [x] Numerele: le auzim, le recunoaștem, le spunem <sub>`3-limba-moderna-numerele`</sub> → 🎬 `cl3-engleza-numerele`
-- [x] Cât este ceasul? Spunem ora <sub>`3-limba-moderna-cat-este-ceasul`</sub> → 🎬 `cl3-engleza-ceasul`
+- [x] Numerele: le auzim, le recunoaștem, le spunem <sub>`3-limba-moderna-numerele`</sub> → 🎬 `cl3-engleza-numerele` 🚀
+- [x] Cât este ceasul? Spunem ora <sub>`3-limba-moderna-cat-este-ceasul`</sub> → 🎬 `cl3-engleza-ceasul` 🚀
 
 **Cumpărături și îmbrăcăminte**
 
 - [x] La magazin: cerem un produs <sub>`3-limba-moderna-la-magazin`</sub> → 🎬 `cl3-engleza-la-magazin`
 - [x] Cât costă? Prețuri și bani <sub>`3-limba-moderna-cat-costa`</sub> → 🎬 `cl3-engleza-cat-costa`
-- [x] Hainele mele: îmbrăcămintea și culorile <sub>`3-limba-moderna-imbracamintea`</sub> → 🎬 `cl3-engleza-hainele`
+- [x] Hainele mele: îmbrăcămintea și culorile <sub>`3-limba-moderna-imbracamintea`</sub> → 🎬 `cl3-engleza-hainele` 🚀
 - [x] Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc) <sub>`3-limba-moderna-imi-place-nu-imi-place`</sub> → 🎬 `cl3-engleza-imi-place`
 
 **Familia și sărbătorile**
 
-- [x] Familia mea: al meu, a mea (exprimarea posesiei) <sub>`3-limba-moderna-familia-mea`</sub> → 🎬 `cl3-engleza-familia`
+- [x] Familia mea: al meu, a mea (exprimarea posesiei) <sub>`3-limba-moderna-familia-mea`</sub> → 🎬 `cl3-engleza-familia` 🚀
 - [x] Sărbători în familie: ziua de naștere și Crăciunul <sub>`3-limba-moderna-sarbatori-in-familie`</sub> → 🎬 `cl3-engleza-sarbatori`
 - [x] Scriem o felicitare <sub>`3-limba-moderna-felicitarea`</sub> → 🎬 `cl3-engleza-felicitarea`
 
