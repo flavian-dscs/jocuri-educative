@@ -59,7 +59,7 @@ test('materiile apar la clasele potrivite', () => {
 });
 
 test('cardul „Ce exersăm azi?” arată aceleași materii ca jocurile, la fiecare clasă', async () => {
-  const fisiere = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'materii', 'intrebari'];
+  const fisiere = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'intrebari'];
   const ctx = { localStorage: { getItem: () => null, setItem() {} } };
   ctx.window = ctx;
   vm.createContext(ctx);
@@ -68,4 +68,28 @@ test('cardul „Ce exersăm azi?” arată aceleași materii ca jocurile, la fie
   const bloc = sursa.match(/export const MATERII_CLASA = (\{[\s\S]*?\n\});/)[1];
   const MATERII_CLASA = vm.runInNewContext(`(${bloc})`);
   for (const g of [1, 2, 3, 4]) assert.deepEqual([...MATERII_CLASA[g]].sort(), [...ctx.JOCURI_INTREBARI.disponibile(g)].sort(), `clasa ${g}`);
+});
+
+test('clasa pregătitoare: jocurile de la tablă au întrebări din lecțiile CP, iar banca e la zi', async () => {
+  const { construieste, FISIER } = await import('../scripts/banca-cp.mjs');
+  assert.equal(fs.readFileSync(FISIER, 'utf8'), await construieste(), 'rulează node scripts/banca-cp.mjs');
+  const fisiere = ['banca', 'banca-romana', 'banca-cp', 'materii', 'intrebari'];
+  const ctx = { localStorage: { getItem: () => null, setItem() {} } };
+  ctx.window = ctx;
+  vm.createContext(ctx);
+  for (const f of fisiere) vm.runInContext(fs.readFileSync(path.join(__dirname, `../public/games/shared/${f}.js`), 'utf8'), ctx);
+  const disp = [...ctx.JOCURI_INTREBARI.disponibile(0)];
+  for (const m of ['romana', 'matematica', 'stiinte']) assert.ok(disp.includes(m), `CP are ${m}`);
+  const cp = ctx.JOCURI_BANCA.generatoare.filter((g) => g.grades.includes(0));
+  assert.ok(cp.length > 100);
+  let rng = 1;
+  const r = () => ((rng = (rng * 16807) % 2147483647) / 2147483647);
+  for (const g of cp) {
+    for (let i = 0; i < 20; i++) {
+      const e = g.generate(0, r);
+      assert.ok(e.choices.length >= 2 && e.choices.length <= 4, g.id);
+      assert.equal(new Set(e.choices).size, e.choices.length, g.id);
+      assert.ok(e.correctIndex >= 0, g.id);
+    }
+  }
 });

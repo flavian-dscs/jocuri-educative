@@ -174,7 +174,14 @@ const tacere = () => {
 };
 
 // ---------- pagina ----------
-export async function porneste() {
+export async /** Jocul de la tablă al lecției, deschis direct la clasa și materia ei (ex. clasa pregătitoare). */
+function linkJocTabla() {
+  const u = LECTIE.joc || '/games/quiz-arena/';
+  if (LECTIE.clasa == null) return u;
+  return `${u}${u.includes('?') ? '&' : '?'}clasa=${encodeURIComponent(LECTIE.clasa)}${LECTIE.materie ? `&materie=${encodeURIComponent(LECTIE.materie)}` : ''}`;
+}
+
+function porneste() {
   const cadru = document.getElementById('cadru');
   const scena = $('div', { class: 'scena' });
   cadru.append(scena);
@@ -766,7 +773,7 @@ export async function porneste() {
       $('h1', {}, 'Bravo, copii! Lecția s-a încheiat 🎉'),
       $('div', { class: 'sub' }, `${LECTIE.icon} ${LECTIE.titlu} · Clasa a răspuns corect: în lecție ${scor.lectie} din ${nrLectie}, la exerciții ${scor.exercitii} din ${nrExercitii}`),
       $('div', { style: { display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap', marginTop: '14px' } },
-        $('a', { class: 'btn-mare', href: LECTIE.joc || '/games/quiz-arena/', style: { textDecoration: 'none' } }, '🎮 Jocul la tablă'),
+        $('a', { class: 'btn-mare', href: linkJocTabla(), style: { textDecoration: 'none' } }, '🎮 Jocul la tablă'),
         $('button', { class: 'btn-alb', onclick: () => location.reload() }, '🔁 Reia lecția'),
         $('a', { class: 'btn-alb', href: linkLista() }, '📚 Altă lecție'),
         CLASA ? $('a', { class: 'btn-alb', href: `/clasa/${CLASA}` }, '🏫 Înapoi la clasă') : null),
@@ -811,7 +818,7 @@ export async function porneste() {
             ? $('a', { class: 'btn-mare', href: linkAcasa(), style: { textDecoration: 'none' } }, '🗺️ Mai departe pe drum') // pregătitoarea: lecția următoare e pe drum
             : COPIL
               ? $('a', { class: 'btn-mare', href: linkJoaca(), style: { textDecoration: 'none' } }, '🎮 Acum un joc!') // acasă: singur, cu un prieten sau cu mama/tata (fără echipe)
-              : $('a', { class: 'btn-mare', href: LECTIE.joc || '/games/quiz-arena/', style: { textDecoration: 'none' } }, '🎮 Acum un joc!'),
+              : $('a', { class: 'btn-mare', href: linkJocTabla(), style: { textDecoration: 'none' } }, '🎮 Acum un joc!'),
         COPIL && APOI ? null : COPIL ? $('a', { class: 'btn-alb', href: linkLista() }, '📚 Altă lecție') : $('button', { class: 'btn-alb', onclick: () => location.reload() }, '🔁 Lecția din nou'),
         COPIL && INFO?.copil.grade === 0 && !APOI ? $('a', { class: 'btn-alb', href: linkJoaca() }, '🎮 Hai la joacă') : null,
         COPIL && INFO?.copil.grade !== 0 ? $('a', { class: 'btn-alb', href: linkAcasa() }, '🏠 Acasă') : null,
