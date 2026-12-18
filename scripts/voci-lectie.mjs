@@ -258,18 +258,19 @@ if (comanda === 'voci') {
   const max = Number(a.max) || 12;
   const grupe = new Map();
   for (const f of fis) for (const j of JSON.parse(await readFile(f, 'utf8'))) {
-    if ((j.incercare && !a.reincercari) || j.model !== 'eleven_multilingual_v2') continue; // bucățile străine: separat
-    const g = JSON.stringify([j.voce, j.model, j.setari]);
+    if (j.incercare && !a.reincercari) continue;
+    // bucățile străine (cuvintele englezești, cu modelul lor și limba fixată) intră în loturi separate, după limbă
+    const g = JSON.stringify([j.voce, j.model, j.setari, j.limba || null]);
     if (!grupe.has(g)) grupe.set(g, new Map());
     grupe.get(g).set(j.cheie, j);
   }
   const loturi = [];
   for (const [g, jobs] of grupe) {
-    const [voce, model, setari] = JSON.parse(g);
+    const [voce, model, setari, limba] = JSON.parse(g);
     const l = [...jobs.values()];
     for (let i = 0; i < l.length; i += max) {
       const bucata = l.slice(i, i + max);
-      loturi.push({ lot: loturi.length + 1, voce, model, setari, chei: bucata.map((j) => j.cheie), prompt: bucata.map((j) => j.text).join(PAUZA) });
+      loturi.push({ lot: loturi.length + 1, voce, model, setari, ...(limba ? { limba } : {}), chei: bucata.map((j) => j.cheie), prompt: bucata.map((j) => j.text).join(PAUZA) });
     }
   }
   await writeFile(iesire, JSON.stringify(loturi, null, 1) + '\n');
@@ -339,7 +340,7 @@ if (comanda === 'voci') {
   const [dosar, fisLoturi, nr, url] = rest;
   const lot = JSON.parse(await readFile(fisLoturi, 'utf8')).find((l) => String(l.lot) === String(nr));
   const { execFileSync } = await import('node:child_process');
-  const brut = path.join(dosar, `lot-${nr}.mp3`);
+  const brut = path.join(dosar, `lot-${path.basename(fisLoturi, ".json")}-${nr}.mp3`);
   if (url !== '-') {
     const r = await fetch(url);
     if (!r.ok) throw new Error(`descărcare ${r.status}`);
