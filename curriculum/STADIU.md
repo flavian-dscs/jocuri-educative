@@ -1018,10 +1018,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Textul de informare: aflăm lucruri noi <sub>`3-romana-textul-de-informare`</sub> → 🎬 `cl3-textul-de-informare` 🚀
 - [x] Tabelul și organizatorul grafic <sub>`3-romana-tabelul-organizatorul`</sub> → 🎬 `cl3-tabelul-organizatorul`
-- [x] Afișul: anunțăm o serbare sau un concurs <sub>`3-romana-afisul`</sub> → 🎬 `cl3-afisul`
-- [x] Fluturașul: comunicăm rezultatele unui proiect <sub>`3-romana-fluturasul`</sub> → 🎬 `cl3-fluturasul`
+- [x] Afișul: anunțăm o serbare sau un concurs <sub>`3-romana-afisul`</sub> → 🎬 `cl3-afisul` 🚀
+- [x] Fluturașul: comunicăm rezultatele unui proiect <sub>`3-romana-fluturasul`</sub> → 🎬 `cl3-fluturasul` 🚀
 - [x] Invitația <sub>`3-romana-invitatia`</sub> → 🎬 `cl3-invitatia` 🚀
-- [x] Cartea poștală <sub>`3-romana-cartea-postala`</sub> → 🎬 `cl3-cartea-postala`
+- [x] Cartea poștală <sub>`3-romana-cartea-postala`</sub> → 🎬 `cl3-cartea-postala` 🚀
 - [x] Emailul: un mesaj trimis pe calculator <sub>`3-romana-emailul`</sub> → 🎬 `cl3-emailul` 🚀
 
 **Comunicăm oral**
@@ -1032,7 +1032,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Cerem și oferim informații <sub>`3-romana-informatii`</sub> → 🎬 `cl3-informatii` 🚀
 - [x] „Mai spune o dată!”: ce facem când nu înțelegem un mesaj <sub>`3-romana-nu-am-inteles`</sub> → 🎬 `cl3-nu-am-inteles`
 - [x] Cererea simplă și cererea politicoasă <sub>`3-romana-cererea-politicoasa`</sub> → 🎬 `cl3-cererea` 🚀
-- [x] Prezentăm o persoană, o carte, o activitate <sub>`3-romana-prezentarea`</sub> → 🎬 `cl3-prezentarea`
+- [x] Prezentăm o persoană, o carte, o activitate <sub>`3-romana-prezentarea`</sub> → 🎬 `cl3-prezentarea` 🚀
 - [x] Începem o discuție și vorbim potrivit cu partenerul <sub>`3-romana-incepem-o-discutie`</sub> → 🎬 `cl3-discutia`
 
 **Scriem corect și frumos**
@@ -1105,26 +1105,26 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Elemente intuitive de geometrie**
 
-- [x] Rând, coloană și coordonate într-o rețea <sub>`3-matematica-localizare-retea`</sub> → 🎬 `cl3-retea`
-- [x] Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment <sub>`3-matematica-punct-linii-segment`</sub> → 🎬 `cl3-linii`
+- [x] Rând, coloană și coordonate într-o rețea <sub>`3-matematica-localizare-retea`</sub> → 🎬 `cl3-retea` 🚀
+- [x] Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment <sub>`3-matematica-punct-linii-segment`</sub> → 🎬 `cl3-linii` 🚀
 - [x] Unghiul <sub>`3-matematica-unghiul`</sub> → 🎬 `cl3-unghiul` 🚀
 - [x] Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub> → 🎬 `cl3-poligoane` 🚀
 - [x] Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub> → 🎬 `cl3-simetrie` 🚀
 - [x] Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru` 🚀
-- [x] Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub> → 🎬 `cl3-corpuri`
+- [x] Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub> → 🎬 `cl3-corpuri` 🚀
 
 **Unități și instrumente de măsură**
 
 - [x] Măsurarea lungimii: metrul, multiplii și submultiplii <sub>`3-matematica-lungime-metrul`</sub> → 🎬 `cl3-metrul` 🚀
-- [x] Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub> → 🎬 `cl3-litrul`
-- [x] Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub> → 🎬 `cl3-kilogramul`
+- [x] Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub> → 🎬 `cl3-litrul` 🚀
+- [x] Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub> → 🎬 `cl3-kilogramul` 🚀
 - [x] Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub> → 🎬 `cl3-ceasul` 🚀
-- [x] Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub> → 🎬 `cl3-timpul`
-- [x] Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub> → 🎬 `cl3-banii`
+- [x] Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub> → 🎬 `cl3-timpul` 🚀
+- [x] Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub> → 🎬 `cl3-banii` 🚀
 
 **Organizarea și reprezentarea datelor**
 
-- [x] Tabelul: rând, coloană, celulă; sortarea datelor <sub>`3-matematica-tabelul`</sub> → 🎬 `cl3-tabelul`
+- [x] Tabelul: rând, coloană, celulă; sortarea datelor <sub>`3-matematica-tabelul`</sub> → 🎬 `cl3-tabelul` 🚀
 - [x] Graficul cu bare <sub>`3-matematica-grafice-cu-bare`</sub> → 🎬 `cl3-grafice-bare`
 
 ### Clasa a III-a · Științe ale naturii
