@@ -1141,7 +1141,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Omul – menținerea stării de sănătate**
 
-- [x] Activitate și odihnă: somnul, odihna activă și programul zilei <sub>`3-stiinte-activitate-odihna`</sub> → 🎬 `cl3-activitate-odihna`
+- [x] Activitate și odihnă: somnul, odihna activă și programul zilei <sub>`3-stiinte-activitate-odihna`</sub> → 🎬 `cl3-activitate-odihna` 🚀
 
 **Pământul – mediu de viață**
 
@@ -1149,7 +1149,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub> → 🎬 `cl3-resurse-naturale` 🚀
 - [x] Mișcarea apei pe suprafața Pământului <sub>`3-stiinte-miscarea-apei`</sub> → 🎬 `cl3-miscarea-apei` 🚀
 - [x] Stările apei și circuitul apei în natură <sub>`3-stiinte-circuitul-apei`</sub> → 🎬 `cl3-circuitul-apei` 🚀
-- [x] Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet <sub>`3-stiinte-fenomene-naturii`</sub> → 🎬 `cl3-fenomene-naturii`
+- [x] Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet <sub>`3-stiinte-fenomene-naturii`</sub> → 🎬 `cl3-fenomene-naturii` 🚀
 
 **Influența omului asupra mediului de viață**
 
@@ -1160,12 +1160,12 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub> → 🎬 `cl3-proprietati-corpuri` 🚀
 - [x] Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub> → 🎬 `cl3-stari-de-agregare` 🚀
 - [x] Proprietățile unor metale și utilizările lor <sub>`3-stiinte-metale`</sub> → 🎬 `cl3-metale` 🚀
-- [x] Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea <sub>`3-stiinte-interactiuni`</sub> → 🎬 `cl3-interactiuni`
+- [x] Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea <sub>`3-stiinte-interactiuni`</sub> → 🎬 `cl3-interactiuni` 🚀
 - [x] Magneții și utilizările lor. Busola <sub>`3-stiinte-magneti-busola`</sub> → 🎬 `cl3-magneti-busola` 🚀
 
 **Forțe și efecte**
 
-- [x] Efectele interacțiunilor: deformarea și punerea în mișcare <sub>`3-stiinte-efecte-interactiuni`</sub> → 🎬 `cl3-efecte-interactiuni`
+- [x] Efectele interacțiunilor: deformarea și punerea în mișcare <sub>`3-stiinte-efecte-interactiuni`</sub> → 🎬 `cl3-efecte-interactiuni` 🚀
 - [x] Mișcare și repaus: distanță, durată, rapiditate <sub>`3-stiinte-miscare-repaus`</sub> → 🎬 `cl3-miscare-repaus` 🚀
 
 **Tipuri de transformări ale materiei**
@@ -1174,7 +1174,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Demersul investigativ**
 
-- [x] Micul cercetător: o investigație după un plan dat (de ex. „Planta are nevoie de lumină?”) <sub>`3-stiinte-investigatie-plan-dat`</sub> → 🎬 `cl3-micul-cercetator`
+- [x] Micul cercetător: o investigație după un plan dat (de ex. „Planta are nevoie de lumină?”) <sub>`3-stiinte-investigatie-plan-dat`</sub> → 🎬 `cl3-micul-cercetator` 🚀
 
 ### Clasa a III-a · Educație civică
 
@@ -1183,22 +1183,22 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Noțiunea de persoană**
 
 - [x] Ce înseamnă să fim persoane? <sub>`3-civica-ce-inseamna-persoana`</sub> → 🎬 `cl3-civica-persoana`
-- [x] Persoana mea și persoana lui/ei: asemănări și deosebiri <sub>`3-civica-persoana-mea-persoana-lui`</sub> → 🎬 `cl3-civica-eu-si-celalalt`
+- [x] Persoana mea și persoana lui/ei: asemănări și deosebiri <sub>`3-civica-persoana-mea-persoana-lui`</sub> → 🎬 `cl3-civica-eu-si-celalalt` 🚀
 
 **Trăsături morale ale persoanei**
 
-- [x] Bunătatea opusă răutății <sub>`3-civica-bunatatea`</sub> → 🎬 `cl3-civica-bunatatea`
+- [x] Bunătatea opusă răutății <sub>`3-civica-bunatatea`</sub> → 🎬 `cl3-civica-bunatatea` 🚀
 - [x] Respectul opus lipsei de respect <sub>`3-civica-respectul`</sub> → 🎬 `cl3-civica-respectul`
 - [x] Sinceritatea opusă nesincerității <sub>`3-civica-sinceritatea`</sub> → 🎬 `cl3-civica-sinceritatea`
-- [x] Curajul opus lașității <sub>`3-civica-curajul`</sub> → 🎬 `cl3-civica-curajul`
-- [x] Modestia opusă lipsei de modestie <sub>`3-civica-modestia`</sub> → 🎬 `cl3-civica-modestia`
-- [x] Încrederea în sine și în ceilalți <sub>`3-civica-increderea`</sub> → 🎬 `cl3-civica-increderea`
+- [x] Curajul opus lașității <sub>`3-civica-curajul`</sub> → 🎬 `cl3-civica-curajul` 🚀
+- [x] Modestia opusă lipsei de modestie <sub>`3-civica-modestia`</sub> → 🎬 `cl3-civica-modestia` 🚀
+- [x] Încrederea în sine și în ceilalți <sub>`3-civica-increderea`</sub> → 🎬 `cl3-civica-increderea` 🚀
 
 **Raporturile noastre cu lucrurile**
 
-- [x] Ce sunt lucrurile? De ce avem nevoie de lucruri <sub>`3-civica-lucrurile-nevoia-de-lucruri`</sub> → 🎬 `cl3-civica-lucrurile`
-- [x] Lucrurile care ne exprimă: haine, jucării, cărți, colecții, camera mea <sub>`3-civica-lucrurile-care-ne-exprima`</sub> → 🎬 `cl3-civica-lucruri-ne-exprima`
-- [x] Proprietatea. Grijă sau neglijență față de lucruri <sub>`3-civica-grija-fata-de-lucruri`</sub> → 🎬 `cl3-civica-grija-lucruri`
+- [x] Ce sunt lucrurile? De ce avem nevoie de lucruri <sub>`3-civica-lucrurile-nevoia-de-lucruri`</sub> → 🎬 `cl3-civica-lucrurile` 🚀
+- [x] Lucrurile care ne exprimă: haine, jucării, cărți, colecții, camera mea <sub>`3-civica-lucrurile-care-ne-exprima`</sub> → 🎬 `cl3-civica-lucruri-ne-exprima` 🚀
+- [x] Proprietatea. Grijă sau neglijență față de lucruri <sub>`3-civica-grija-fata-de-lucruri`</sub> → 🎬 `cl3-civica-grija-lucruri` 🚀
 
 **Raporturile noastre cu animalele și plantele**
 
