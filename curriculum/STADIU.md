@@ -1222,10 +1222,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Cumpărături și îmbrăcăminte**
 
-- [x] La magazin: cerem un produs <sub>`3-limba-moderna-la-magazin`</sub> → 🎬 `cl3-engleza-la-magazin`
-- [x] Cât costă? Prețuri și bani <sub>`3-limba-moderna-cat-costa`</sub> → 🎬 `cl3-engleza-cat-costa`
+- [x] La magazin: cerem un produs <sub>`3-limba-moderna-la-magazin`</sub> → 🎬 `cl3-engleza-la-magazin` 🚀
+- [x] Cât costă? Prețuri și bani <sub>`3-limba-moderna-cat-costa`</sub> → 🎬 `cl3-engleza-cat-costa` 🚀
 - [x] Hainele mele: îmbrăcămintea și culorile <sub>`3-limba-moderna-imbracamintea`</sub> → 🎬 `cl3-engleza-hainele` 🚀
-- [x] Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc) <sub>`3-limba-moderna-imi-place-nu-imi-place`</sub> → 🎬 `cl3-engleza-imi-place`
+- [x] Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc) <sub>`3-limba-moderna-imi-place-nu-imi-place`</sub> → 🎬 `cl3-engleza-imi-place` 🚀
 
 **Familia și sărbătorile**
 
@@ -1235,7 +1235,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Persoane și personaje**
 
-- [x] Descriem o persoană: prietenul, colegul de bancă <sub>`3-limba-moderna-descriem-o-persoana`</sub> → 🎬 `cl3-engleza-descriem`
+- [x] Descriem o persoană: prietenul, colegul de bancă <sub>`3-limba-moderna-descriem-o-persoana`</sub> → 🎬 `cl3-engleza-descriem` 🚀
 - [x] Personaje de poveste: cine sunt, cum arată <sub>`3-limba-moderna-personaje-de-poveste`</sub> → 🎬 `cl3-engleza-personaje-poveste` 🚀
 - [x] Personaje din desene animate: urmărim și înțelegem <sub>`3-limba-moderna-personaje-din-filme`</sub> → 🎬 `cl3-engleza-desene-animate` 🚀
 
