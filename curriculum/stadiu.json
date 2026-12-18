@@ -6189,7 +6189,7 @@
       {
        "id": "3-limba-moderna-numerele",
        "titlu": "Numerele: le auzim, le recunoaștem, le spunem",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-numerele"
        ]
@@ -6197,7 +6197,7 @@
       {
        "id": "3-limba-moderna-cat-este-ceasul",
        "titlu": "Cât este ceasul? Spunem ora",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-ceasul"
        ]
@@ -6211,7 +6211,7 @@
       {
        "id": "3-limba-moderna-la-magazin",
        "titlu": "La magazin: cerem un produs",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-la-magazin"
        ]
@@ -6219,7 +6219,7 @@
       {
        "id": "3-limba-moderna-cat-costa",
        "titlu": "Cât costă? Prețuri și bani",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-cat-costa"
        ]
@@ -6227,7 +6227,7 @@
       {
        "id": "3-limba-moderna-imbracamintea",
        "titlu": "Hainele mele: îmbrăcămintea și culorile",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-hainele"
        ]
@@ -6235,7 +6235,7 @@
       {
        "id": "3-limba-moderna-imi-place-nu-imi-place",
        "titlu": "Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc)",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-imi-place"
        ]
@@ -6249,7 +6249,7 @@
       {
        "id": "3-limba-moderna-familia-mea",
        "titlu": "Familia mea: al meu, a mea (exprimarea posesiei)",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-familia"
        ]
@@ -6257,7 +6257,7 @@
       {
        "id": "3-limba-moderna-sarbatori-in-familie",
        "titlu": "Sărbători în familie: ziua de naștere și Crăciunul",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-sarbatori"
        ]
@@ -6265,7 +6265,7 @@
       {
        "id": "3-limba-moderna-felicitarea",
        "titlu": "Scriem o felicitare",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-felicitarea"
        ]
@@ -6279,7 +6279,7 @@
       {
        "id": "3-limba-moderna-descriem-o-persoana",
        "titlu": "Descriem o persoană: prietenul, colegul de bancă",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-descriem"
        ]
@@ -6287,7 +6287,7 @@
       {
        "id": "3-limba-moderna-personaje-de-poveste",
        "titlu": "Personaje de poveste: cine sunt, cum arată",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-personaje-poveste"
        ]
@@ -6295,7 +6295,7 @@
       {
        "id": "3-limba-moderna-personaje-din-filme",
        "titlu": "Personaje din desene animate: urmărim și înțelegem",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-desene-animate"
        ]
@@ -6309,7 +6309,7 @@
       {
        "id": "3-limba-moderna-indicatoare-comenzi",
        "titlu": "Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-indicatoare"
        ]
@@ -6317,7 +6317,7 @@
       {
        "id": "3-limba-moderna-mesaje-scurte",
        "titlu": "Mesaje scurte de la prieteni: SMS și e-mail",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-engleza-mesaje"
        ]
@@ -6326,8 +6326,8 @@
     }
    ],
    "total": 14,
-   "gata": 0,
-   "lucru": 14
+   "gata": 14,
+   "lucru": 0
   },
   {
    "clasa": 4,

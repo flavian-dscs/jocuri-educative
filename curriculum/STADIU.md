@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**674 din 1308 lecții din programă au lecție animată publicată (52%).**
+**688 din 1308 lecții din programă au lecție animată publicată (53%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -21,7 +21,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
 | Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [8/8](#clasa-i-dezvoltare-personala) | [8/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 32/32 |
 | Comunicare în limba modernă 1 | [8/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [8/8](#clasa-i-comunicare-in-limba-moderna-1) | [8/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 24/24 |
-| Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
+| Limba modernă |  |  |  | [14/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 14/30 |
 | Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [15/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [17/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 56/64 |
 | Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [16/16](#clasa-i-muzica-si-miscare) | [16/16](#clasa-a-ii-a-muzica-si-miscare) | [10/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 58/69 |
 | Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [16/16](#clasa-i-educatie-fizica) | [15/15](#clasa-a-ii-a-educatie-fizica) | [27/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 73/102 |
@@ -1213,36 +1213,36 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Limba modernă
 
-0/14 gata · 14 în lucru · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://media.hotnews.ro/assets/document/2015/01/15/19107164-0.pdf)
+14/14 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://media.hotnews.ro/assets/document/2015/01/15/19107164-0.pdf)
 
 **Numere și ora**
 
-- [ ] 🟡 Numerele: le auzim, le recunoaștem, le spunem <sub>`3-limba-moderna-numerele`</sub> → 🎬 `cl3-engleza-numerele`
-- [ ] 🟡 Cât este ceasul? Spunem ora <sub>`3-limba-moderna-cat-este-ceasul`</sub> → 🎬 `cl3-engleza-ceasul`
+- [x] Numerele: le auzim, le recunoaștem, le spunem <sub>`3-limba-moderna-numerele`</sub> → 🎬 `cl3-engleza-numerele`
+- [x] Cât este ceasul? Spunem ora <sub>`3-limba-moderna-cat-este-ceasul`</sub> → 🎬 `cl3-engleza-ceasul`
 
 **Cumpărături și îmbrăcăminte**
 
-- [ ] 🟡 La magazin: cerem un produs <sub>`3-limba-moderna-la-magazin`</sub> → 🎬 `cl3-engleza-la-magazin`
-- [ ] 🟡 Cât costă? Prețuri și bani <sub>`3-limba-moderna-cat-costa`</sub> → 🎬 `cl3-engleza-cat-costa`
-- [ ] 🟡 Hainele mele: îmbrăcămintea și culorile <sub>`3-limba-moderna-imbracamintea`</sub> → 🎬 `cl3-engleza-hainele`
-- [ ] 🟡 Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc) <sub>`3-limba-moderna-imi-place-nu-imi-place`</sub> → 🎬 `cl3-engleza-imi-place`
+- [x] La magazin: cerem un produs <sub>`3-limba-moderna-la-magazin`</sub> → 🎬 `cl3-engleza-la-magazin`
+- [x] Cât costă? Prețuri și bani <sub>`3-limba-moderna-cat-costa`</sub> → 🎬 `cl3-engleza-cat-costa`
+- [x] Hainele mele: îmbrăcămintea și culorile <sub>`3-limba-moderna-imbracamintea`</sub> → 🎬 `cl3-engleza-hainele`
+- [x] Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc) <sub>`3-limba-moderna-imi-place-nu-imi-place`</sub> → 🎬 `cl3-engleza-imi-place`
 
 **Familia și sărbătorile**
 
-- [ ] 🟡 Familia mea: al meu, a mea (exprimarea posesiei) <sub>`3-limba-moderna-familia-mea`</sub> → 🎬 `cl3-engleza-familia`
-- [ ] 🟡 Sărbători în familie: ziua de naștere și Crăciunul <sub>`3-limba-moderna-sarbatori-in-familie`</sub> → 🎬 `cl3-engleza-sarbatori`
-- [ ] 🟡 Scriem o felicitare <sub>`3-limba-moderna-felicitarea`</sub> → 🎬 `cl3-engleza-felicitarea`
+- [x] Familia mea: al meu, a mea (exprimarea posesiei) <sub>`3-limba-moderna-familia-mea`</sub> → 🎬 `cl3-engleza-familia`
+- [x] Sărbători în familie: ziua de naștere și Crăciunul <sub>`3-limba-moderna-sarbatori-in-familie`</sub> → 🎬 `cl3-engleza-sarbatori`
+- [x] Scriem o felicitare <sub>`3-limba-moderna-felicitarea`</sub> → 🎬 `cl3-engleza-felicitarea`
 
 **Persoane și personaje**
 
-- [ ] 🟡 Descriem o persoană: prietenul, colegul de bancă <sub>`3-limba-moderna-descriem-o-persoana`</sub> → 🎬 `cl3-engleza-descriem`
-- [ ] 🟡 Personaje de poveste: cine sunt, cum arată <sub>`3-limba-moderna-personaje-de-poveste`</sub> → 🎬 `cl3-engleza-personaje-poveste`
-- [ ] 🟡 Personaje din desene animate: urmărim și înțelegem <sub>`3-limba-moderna-personaje-din-filme`</sub> → 🎬 `cl3-engleza-desene-animate`
+- [x] Descriem o persoană: prietenul, colegul de bancă <sub>`3-limba-moderna-descriem-o-persoana`</sub> → 🎬 `cl3-engleza-descriem`
+- [x] Personaje de poveste: cine sunt, cum arată <sub>`3-limba-moderna-personaje-de-poveste`</sub> → 🎬 `cl3-engleza-personaje-poveste`
+- [x] Personaje din desene animate: urmărim și înțelegem <sub>`3-limba-moderna-personaje-din-filme`</sub> → 🎬 `cl3-engleza-desene-animate`
 
 **Mesaje scrise din viața de zi cu zi**
 
-- [ ] 🟡 Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator <sub>`3-limba-moderna-indicatoare-comenzi`</sub> → 🎬 `cl3-engleza-indicatoare`
-- [ ] 🟡 Mesaje scurte de la prieteni: SMS și e-mail <sub>`3-limba-moderna-mesaje-scurte`</sub> → 🎬 `cl3-engleza-mesaje`
+- [x] Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator <sub>`3-limba-moderna-indicatoare-comenzi`</sub> → 🎬 `cl3-engleza-indicatoare`
+- [x] Mesaje scurte de la prieteni: SMS și e-mail <sub>`3-limba-moderna-mesaje-scurte`</sub> → 🎬 `cl3-engleza-mesaje`
 
 ### Clasa a III-a · Arte vizuale și abilități practice
 
@@ -3210,6 +3210,20 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-dublu-jumatate-sfert`
 - `cl3-efecte-interactiuni`
 - `cl3-emailul`
+- `cl3-engleza-cat-costa`
+- `cl3-engleza-ceasul`
+- `cl3-engleza-descriem`
+- `cl3-engleza-desene-animate`
+- `cl3-engleza-familia`
+- `cl3-engleza-felicitarea`
+- `cl3-engleza-hainele`
+- `cl3-engleza-imi-place`
+- `cl3-engleza-indicatoare`
+- `cl3-engleza-la-magazin`
+- `cl3-engleza-mesaje`
+- `cl3-engleza-numerele`
+- `cl3-engleza-personaje-poveste`
+- `cl3-engleza-sarbatori`
 - `cl3-fenomene-naturii`
 - `cl3-fluturasul`
 - `cl3-fractii-suma`
