@@ -1250,8 +1250,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Comunicarea prin imagini**
 
-- [x] Comunicăm prin imagini: afișe, pliante, reclame <sub>`3-arte-comunicare-prin-imagine`</sub> → 🎬 `cl3-arte-comunicare`
-- [x] Patrimoniul local: construcții, port, obiceiuri <sub>`3-arte-patrimoniu-local`</sub> → 🎬 `cl3-arte-patrimoniu`
+- [x] Comunicăm prin imagini: afișe, pliante, reclame <sub>`3-arte-comunicare-prin-imagine`</sub> → 🎬 `cl3-arte-comunicare` 🚀
+- [x] Patrimoniul local: construcții, port, obiceiuri <sub>`3-arte-patrimoniu-local`</sub> → 🎬 `cl3-arte-patrimoniu` 🚀
 
 **Desen**
 
@@ -1263,7 +1263,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Culori calde și culori reci <sub>`3-arte-culori-calde-reci`</sub> → 🎬 `cl3-arte-calde-reci` 🚀
 - [x] Nuanțe și tonuri; griuri colorate și neutre <sub>`3-arte-nuante-tonuri-griuri`</sub> → 🎬 `cl3-arte-nuante-tonuri` 🚀
 - [x] Transparență și opacitate: acuarelă, guașă, tempera <sub>`3-arte-transparenta-opacitate`</sub> → 🎬 `cl3-arte-transparenta` 🚀
-- [x] Forme spontane și dirijate: fuzionare, curgere, stropire, jet de aer, sfoară colorată <sub>`3-arte-forme-spontane`</sub> → 🎬 `cl3-arte-forme-spontane`
+- [x] Forme spontane și dirijate: fuzionare, curgere, stropire, jet de aer, sfoară colorată <sub>`3-arte-forme-spontane`</sub> → 🎬 `cl3-arte-forme-spontane` 🚀
 - [x] Monotipia și tehnica batik <sub>`3-arte-monotipie-batik`</sub> → 🎬 `cl3-arte-monotipie-batik` 🚀
 
 **Texturi și modelaj**
@@ -1276,12 +1276,12 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Hârtia: origami, tangram, quilling, colaj <sub>`3-arte-origami-tangram-quilling`</sub> → 🎬 `cl3-arte-hartia` 🚀
 - [x] Materiale textile: tăiere, croire, coasere, împletire <sub>`3-arte-textile-croire-coasere`</sub> → 🎬 `cl3-arte-textile` 🚀
 - [x] Obiecte noi din materiale reciclabile <sub>`3-arte-reciclare-creativa`</sub> → 🎬 `cl3-arte-reciclare` 🚀
-- [x] Decorăm tricouri, sacoșe și ceramică <sub>`3-arte-decoram-textil-ceramica`</sub> → 🎬 `cl3-arte-decoram`
-- [x] Casa pe care mi-aș dori-o; decoruri pentru serbare <sub>`3-arte-casa-mea-decoruri`</sub> → 🎬 `cl3-arte-casa-decoruri`
+- [x] Decorăm tricouri, sacoșe și ceramică <sub>`3-arte-decoram-textil-ceramica`</sub> → 🎬 `cl3-arte-decoram` 🚀
+- [x] Casa pe care mi-aș dori-o; decoruri pentru serbare <sub>`3-arte-casa-mea-decoruri`</sub> → 🎬 `cl3-arte-casa-decoruri` 🚀
 
 **Foto**
 
-- [x] Fotografia: forma, lumina și culoarea <sub>`3-arte-foto-forma-lumina-culoare`</sub> → 🎬 `cl3-arte-foto`
+- [x] Fotografia: forma, lumina și culoarea <sub>`3-arte-foto-forma-lumina-culoare`</sub> → 🎬 `cl3-arte-foto` 🚀
 
 ### Clasa a III-a · Muzică și mișcare
 
@@ -1300,17 +1300,17 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Cântecul și interpretarea**
 
 - [x] Strofa și refrenul <sub>`3-muzica-strofa-refren`</sub> → 🎬 `cl3-muzica-strofa-refren` 🚀
-- [x] Cântăm cu acompaniament: percuție corporală și orchestra de jucării <sub>`3-muzica-cantam-cu-acompaniament`</sub> → 🎬 `cl3-muzica-cantam-cu-acompaniament`
+- [x] Cântăm cu acompaniament: percuție corporală și orchestra de jucării <sub>`3-muzica-cantam-cu-acompaniament`</sub> → 🎬 `cl3-muzica-cantam-cu-acompaniament` 🚀
 
 **Ascultăm muzică**
 
-- [x] Ascultăm muzică: lent sau rapid, tare sau încet, ce instrument cântă <sub>`3-muzica-ascultam-diferente`</sub> → 🎬 `cl3-muzica-ascultam-diferente`
-- [x] Ce simțim când ascultăm muzică <sub>`3-muzica-emotii-muzica`</sub> → 🎬 `cl3-muzica-emotii-muzica`
-- [x] Folclorul copiilor și colindele <sub>`3-muzica-folclor-colinde`</sub> → 🎬 `cl3-muzica-folclor-colinde`
+- [x] Ascultăm muzică: lent sau rapid, tare sau încet, ce instrument cântă <sub>`3-muzica-ascultam-diferente`</sub> → 🎬 `cl3-muzica-ascultam-diferente` 🚀
+- [x] Ce simțim când ascultăm muzică <sub>`3-muzica-emotii-muzica`</sub> → 🎬 `cl3-muzica-emotii-muzica` 🚀
+- [x] Folclorul copiilor și colindele <sub>`3-muzica-folclor-colinde`</sub> → 🎬 `cl3-muzica-folclor-colinde` 🚀
 
 **Dansul**
 
-- [x] Dansuri populare: hora lentă, Ciuleandra, Brașoveanca <sub>`3-muzica-dansuri-populare`</sub> → 🎬 `cl3-muzica-dansuri-populare`
+- [x] Dansuri populare: hora lentă, Ciuleandra, Brașoveanca <sub>`3-muzica-dansuri-populare`</sub> → 🎬 `cl3-muzica-dansuri-populare` 🚀
 
 ### Clasa a III-a · Educație fizică
 
