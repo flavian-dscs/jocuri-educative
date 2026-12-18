@@ -998,7 +998,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Citim cu creionul în mână: găsim informații de detaliu în text <sub>`3-romana-informatii-de-detaliu`</sub> → 🎬 `cl3-informatii-detaliu` 🚀
 - [x] Harta textului: unde și când se petrece întâmplarea <sub>`3-romana-harta-textului`</sub> → 🎬 `cl3-harta-textului` 🚀
-- [x] Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text <sub>`3-romana-stiu-vreau-am-invatat`</sub> → 🎬 `cl3-stiu-vreau-am-invatat`
+- [x] Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text <sub>`3-romana-stiu-vreau-am-invatat`</sub> → 🎬 `cl3-stiu-vreau-am-invatat` 🚀
 - [x] Ascultăm și urmăm instrucțiuni: „Cum fac…?” <sub>`3-romana-instructiuni-audiate`</sub> → 🎬 `cl3-instructiuni` 🚀
 - [x] Ce înseamnă cuvântul? Aflăm sensul din mesaj <sub>`3-romana-sensul-cuvantului`</sub> → 🎬 `cl3-sensul-cuvantului` 🚀
 - [x] Cuvintele-cheie ale unui text <sub>`3-romana-cuvinte-cheie`</sub> → 🎬 `cl3-cuvinte-cheie` 🚀
@@ -1009,15 +1009,15 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Ordinea întâmplărilor dintr-o povestire <sub>`3-romana-ordinea-intamplarilor`</sub> → 🎬 `cl3-ordinea-intamplarilor` 🚀
 - [x] Personajele unei povestiri <sub>`3-romana-personajele`</sub> → 🎬 `cl3-personajele` 🚀
 - [x] Sunt de acord sau nu? Părerea mea despre faptele personajelor <sub>`3-romana-parerea-mea`</sub> → 🎬 `cl3-parerea-mea` 🚀
-- [x] Ce simt când citesc? „Dacă aș fi personajul…” <sub>`3-romana-daca-as-fi-personajul`</sub> → 🎬 `cl3-daca-as-fi-personajul`
+- [x] Ce simt când citesc? „Dacă aș fi personajul…” <sub>`3-romana-daca-as-fi-personajul`</sub> → 🎬 `cl3-daca-as-fi-personajul` 🚀
 - [x] Fragmentul descriptiv: cum arată locurile și ființele din text <sub>`3-romana-fragmentul-descriptiv`</sub> → 🎬 `cl3-fragmentul-descriptiv` 🚀
 - [x] Poezii scurte: citim, simțim și ilustrăm o poezie <sub>`3-romana-poezia`</sub> → 🎬 `cl3-poezia` 🚀
-- [x] Prețuim cărțile: biblioteca și colțul de lectură <sub>`3-romana-pretuim-cartile`</sub> → 🎬 `cl3-pretuim-cartile`
+- [x] Prețuim cărțile: biblioteca și colțul de lectură <sub>`3-romana-pretuim-cartile`</sub> → 🎬 `cl3-pretuim-cartile` 🚀
 
 **Textul de informare și textul funcțional**
 
 - [x] Textul de informare: aflăm lucruri noi <sub>`3-romana-textul-de-informare`</sub> → 🎬 `cl3-textul-de-informare` 🚀
-- [x] Tabelul și organizatorul grafic <sub>`3-romana-tabelul-organizatorul`</sub> → 🎬 `cl3-tabelul-organizatorul`
+- [x] Tabelul și organizatorul grafic <sub>`3-romana-tabelul-organizatorul`</sub> → 🎬 `cl3-tabelul-organizatorul` 🚀
 - [x] Afișul: anunțăm o serbare sau un concurs <sub>`3-romana-afisul`</sub> → 🎬 `cl3-afisul` 🚀
 - [x] Fluturașul: comunicăm rezultatele unui proiect <sub>`3-romana-fluturasul`</sub> → 🎬 `cl3-fluturasul` 🚀
 - [x] Invitația <sub>`3-romana-invitatia`</sub> → 🎬 `cl3-invitatia` 🚀
@@ -1030,19 +1030,19 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Descriem o ființă: animalul preferat, colegul de bancă <sub>`3-romana-descrierea-fiintei`</sub> → 🎬 `cl3-descrierea-fiintei` 🚀
 - [x] Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce? <sub>`3-romana-relatarea`</sub> → 🎬 `cl3-relatarea` 🚀
 - [x] Cerem și oferim informații <sub>`3-romana-informatii`</sub> → 🎬 `cl3-informatii` 🚀
-- [x] „Mai spune o dată!”: ce facem când nu înțelegem un mesaj <sub>`3-romana-nu-am-inteles`</sub> → 🎬 `cl3-nu-am-inteles`
+- [x] „Mai spune o dată!”: ce facem când nu înțelegem un mesaj <sub>`3-romana-nu-am-inteles`</sub> → 🎬 `cl3-nu-am-inteles` 🚀
 - [x] Cererea simplă și cererea politicoasă <sub>`3-romana-cererea-politicoasa`</sub> → 🎬 `cl3-cererea` 🚀
 - [x] Prezentăm o persoană, o carte, o activitate <sub>`3-romana-prezentarea`</sub> → 🎬 `cl3-prezentarea` 🚀
-- [x] Începem o discuție și vorbim potrivit cu partenerul <sub>`3-romana-incepem-o-discutie`</sub> → 🎬 `cl3-discutia`
+- [x] Începem o discuție și vorbim potrivit cu partenerul <sub>`3-romana-incepem-o-discutie`</sub> → 🎬 `cl3-discutia` 🚀
 
 **Scriem corect și frumos**
 
-- [x] Despărțirea în silabe la capăt de rând <sub>`3-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl3-capat-de-rand`
+- [x] Despărțirea în silabe la capăt de rând <sub>`3-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl3-capat-de-rand` 🚀
 - [x] Scriem corect: verificăm ortografia textului <sub>`3-romana-ortografia`</sub> → 🎬 `cl3-ortografia` 🚀
 - [x] Semnele de punctuație într-un text <sub>`3-romana-punctuatia`</sub> → 🎬 `cl3-punctuatia` 🚀
 - [x] Scriem o scurtă descriere pornind de la întrebări <sub>`3-romana-descrierea-scrisa`</sub> → 🎬 `cl3-descrierea-scrisa` 🚀
 - [x] Povestim în scris: mai întâi, apoi, în cele din urmă <sub>`3-romana-povestirea-scrisa`</sub> → 🎬 `cl3-povestirea-scrisa` 🚀
-- [x] Proiect: „Cartea mea” și jurnalul clasei <sub>`3-romana-cartea-mea`</sub> → 🎬 `cl3-cartea-mea`
+- [x] Proiect: „Cartea mea” și jurnalul clasei <sub>`3-romana-cartea-mea`</sub> → 🎬 `cl3-cartea-mea` 🚀
 
 **Observăm cum funcționează limba**
 
@@ -1125,7 +1125,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Organizarea și reprezentarea datelor**
 
 - [x] Tabelul: rând, coloană, celulă; sortarea datelor <sub>`3-matematica-tabelul`</sub> → 🎬 `cl3-tabelul` 🚀
-- [x] Graficul cu bare <sub>`3-matematica-grafice-cu-bare`</sub> → 🎬 `cl3-grafice-bare`
+- [x] Graficul cu bare <sub>`3-matematica-grafice-cu-bare`</sub> → 🎬 `cl3-grafice-bare` 🚀
 
 ### Clasa a III-a · Științe ale naturii
 
@@ -1133,7 +1133,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Caracteristici ale lumii vii**
 
-- [x] Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub> → 🎬 `cl3-vietuitoarele`
+- [x] Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub> → 🎬 `cl3-vietuitoarele` 🚀
 - [x] Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub> → 🎬 `cl3-plantele-reactioneaza`
 - [x] Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub> → 🎬 `cl3-animalele-reactioneaza`
 - [x] Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub> → 🎬 `cl3-insecte-pesti-amfibieni`
@@ -1148,7 +1148,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Apa, aerul și solul. Surse de apă: tipuri și utilizări <sub>`3-stiinte-apa-aer-sol`</sub> → 🎬 `cl3-apa-aer-sol`
 - [x] Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub> → 🎬 `cl3-resurse-naturale`
 - [x] Mișcarea apei pe suprafața Pământului <sub>`3-stiinte-miscarea-apei`</sub> → 🎬 `cl3-miscarea-apei`
-- [x] Stările apei și circuitul apei în natură <sub>`3-stiinte-circuitul-apei`</sub> → 🎬 `cl3-circuitul-apei`
+- [x] Stările apei și circuitul apei în natură <sub>`3-stiinte-circuitul-apei`</sub> → 🎬 `cl3-circuitul-apei` 🚀
 - [x] Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet <sub>`3-stiinte-fenomene-naturii`</sub> → 🎬 `cl3-fenomene-naturii`
 
 **Influența omului asupra mediului de viață**
@@ -1157,8 +1157,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Corpuri – proprietăți**
 
-- [x] Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub> → 🎬 `cl3-proprietati-corpuri`
-- [x] Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub> → 🎬 `cl3-stari-de-agregare`
+- [x] Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub> → 🎬 `cl3-proprietati-corpuri` 🚀
+- [x] Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub> → 🎬 `cl3-stari-de-agregare` 🚀
 - [x] Proprietățile unor metale și utilizările lor <sub>`3-stiinte-metale`</sub> → 🎬 `cl3-metale`
 - [x] Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea <sub>`3-stiinte-interactiuni`</sub> → 🎬 `cl3-interactiuni`
 - [x] Magneții și utilizările lor. Busola <sub>`3-stiinte-magneti-busola`</sub> → 🎬 `cl3-magneti-busola`
