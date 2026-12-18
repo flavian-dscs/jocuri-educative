@@ -1322,38 +1322,50 @@
       {
        "id": "3-romana-informatii-de-detaliu",
        "titlu": "Citim cu creionul în mână: găsim informații de detaliu în text",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-informatii-detaliu"
+       ]
       },
       {
        "id": "3-romana-harta-textului",
        "titlu": "Harta textului: unde și când se petrece întâmplarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-harta-textului"
+       ]
       },
       {
        "id": "3-romana-stiu-vreau-am-invatat",
        "titlu": "Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-stiu-vreau-am-invatat"
+       ]
       },
       {
        "id": "3-romana-instructiuni-audiate",
        "titlu": "Ascultăm și urmăm instrucțiuni: „Cum fac…?”",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-instructiuni"
+       ]
       },
       {
        "id": "3-romana-sensul-cuvantului",
        "titlu": "Ce înseamnă cuvântul? Aflăm sensul din mesaj",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sensul-cuvantului"
+       ]
       },
       {
        "id": "3-romana-cuvinte-cheie",
        "titlu": "Cuvintele-cheie ale unui text",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-cuvinte-cheie"
+       ]
       }
      ]
     },
@@ -1364,50 +1376,66 @@
       {
        "id": "3-romana-textul-narativ",
        "titlu": "Textul narativ: ce se întâmplă, unde și când",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-textul-narativ"
+       ]
       },
       {
        "id": "3-romana-ordinea-intamplarilor",
        "titlu": "Ordinea întâmplărilor dintr-o povestire",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-ordinea-intamplarilor"
+       ]
       },
       {
        "id": "3-romana-personajele",
        "titlu": "Personajele unei povestiri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-personajele"
+       ]
       },
       {
        "id": "3-romana-parerea-mea",
        "titlu": "Sunt de acord sau nu? Părerea mea despre faptele personajelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-parerea-mea"
+       ]
       },
       {
        "id": "3-romana-daca-as-fi-personajul",
        "titlu": "Ce simt când citesc? „Dacă aș fi personajul…”",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-daca-as-fi-personajul"
+       ]
       },
       {
        "id": "3-romana-fragmentul-descriptiv",
        "titlu": "Fragmentul descriptiv: cum arată locurile și ființele din text",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-fragmentul-descriptiv"
+       ]
       },
       {
        "id": "3-romana-poezia",
        "titlu": "Poezii scurte: citim, simțim și ilustrăm o poezie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-poezia"
+       ]
       },
       {
        "id": "3-romana-pretuim-cartile",
        "titlu": "Prețuim cărțile: biblioteca și colțul de lectură",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-pretuim-cartile"
+       ]
       }
      ]
     },
@@ -1418,44 +1446,58 @@
       {
        "id": "3-romana-textul-de-informare",
        "titlu": "Textul de informare: aflăm lucruri noi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-textul-de-informare"
+       ]
       },
       {
        "id": "3-romana-tabelul-organizatorul",
        "titlu": "Tabelul și organizatorul grafic",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-tabelul-organizatorul"
+       ]
       },
       {
        "id": "3-romana-afisul",
        "titlu": "Afișul: anunțăm o serbare sau un concurs",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-afisul"
+       ]
       },
       {
        "id": "3-romana-fluturasul",
        "titlu": "Fluturașul: comunicăm rezultatele unui proiect",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-fluturasul"
+       ]
       },
       {
        "id": "3-romana-invitatia",
        "titlu": "Invitația",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-invitatia"
+       ]
       },
       {
        "id": "3-romana-cartea-postala",
        "titlu": "Cartea poștală",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-cartea-postala"
+       ]
       },
       {
        "id": "3-romana-emailul",
        "titlu": "Emailul: un mesaj trimis pe calculator",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-emailul"
+       ]
       }
      ]
     },
@@ -1466,50 +1508,66 @@
       {
        "id": "3-romana-descrierea-obiectului",
        "titlu": "Descriem un obiect după un plan simplu",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-descrierea-obiectului"
+       ]
       },
       {
        "id": "3-romana-descrierea-fiintei",
        "titlu": "Descriem o ființă: animalul preferat, colegul de bancă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-descrierea-fiintei"
+       ]
       },
       {
        "id": "3-romana-relatarea",
        "titlu": "Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-relatarea"
+       ]
       },
       {
        "id": "3-romana-informatii",
        "titlu": "Cerem și oferim informații",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-informatii"
+       ]
       },
       {
        "id": "3-romana-nu-am-inteles",
        "titlu": "„Mai spune o dată!”: ce facem când nu înțelegem un mesaj",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-nu-am-inteles"
+       ]
       },
       {
        "id": "3-romana-cererea-politicoasa",
        "titlu": "Cererea simplă și cererea politicoasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-cererea"
+       ]
       },
       {
        "id": "3-romana-prezentarea",
        "titlu": "Prezentăm o persoană, o carte, o activitate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-prezentarea"
+       ]
       },
       {
        "id": "3-romana-incepem-o-discutie",
        "titlu": "Începem o discuție și vorbim potrivit cu partenerul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-discutia"
+       ]
       }
      ]
     },
@@ -1520,38 +1578,50 @@
       {
        "id": "3-romana-despartirea-capat-de-rand",
        "titlu": "Despărțirea în silabe la capăt de rând",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-capat-de-rand"
+       ]
       },
       {
        "id": "3-romana-ortografia",
        "titlu": "Scriem corect: verificăm ortografia textului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-ortografia"
+       ]
       },
       {
        "id": "3-romana-punctuatia",
        "titlu": "Semnele de punctuație într-un text",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-punctuatia"
+       ]
       },
       {
        "id": "3-romana-descrierea-scrisa",
        "titlu": "Scriem o scurtă descriere pornind de la întrebări",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-descrierea-scrisa"
+       ]
       },
       {
        "id": "3-romana-povestirea-scrisa",
        "titlu": "Povestim în scris: mai întâi, apoi, în cele din urmă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-povestirea-scrisa"
+       ]
       },
       {
        "id": "3-romana-cartea-mea",
        "titlu": "Proiect: „Cartea mea” și jurnalul clasei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-cartea-mea"
+       ]
       }
      ]
     },
@@ -1570,26 +1640,34 @@
       {
        "id": "3-romana-numarul",
        "titlu": "Unul sau mai mulți: numărul (singular, plural)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-numarul"
+       ]
       },
       {
        "id": "3-romana-genul",
        "titlu": "Un băiat, o fată: genul cuvintelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-genul"
+       ]
       },
       {
        "id": "3-romana-adjectivul",
        "titlu": "Adjectivul calificativ: cum este?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-adjectivul"
+       ]
       },
       {
        "id": "3-romana-pronumele-personal",
        "titlu": "Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-pronumele"
+       ]
       },
       {
        "id": "3-romana-verbul",
@@ -1603,7 +1681,7 @@
     }
    ],
    "total": 41,
-   "gata": 2,
+   "gata": 41,
    "lucru": 0
   },
   {
@@ -1892,38 +1970,50 @@
       {
        "id": "3-matematica-numere-0-10000",
        "titlu": "Numerele de la 1 000 la 10 000: formare, citire, scriere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-numere-10000"
+       ]
       },
       {
        "id": "3-matematica-ordine-cifre-descompunere",
        "titlu": "Mii, sute, zeci și unități: compunerea și descompunerea numerelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-mii-sute-zeci-unitati"
+       ]
       },
       {
        "id": "3-matematica-comparare-ordonare-10000",
        "titlu": "Compararea și ordonarea numerelor până la 10 000",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-comparare-10000"
+       ]
       },
       {
        "id": "3-matematica-rotunjire-10000",
        "titlu": "Rotunjirea numerelor la zeci, sute, mii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-rotunjire-10000"
+       ]
       },
       {
        "id": "3-matematica-cifre-romane-i-v-x",
        "titlu": "Cifrele romane I, V, X",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-cifre-romane"
+       ]
       },
       {
        "id": "3-matematica-siruri-reguli",
        "titlu": "Șiruri de numere și modele repetitive: găsim regula",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-siruri-reguli"
+       ]
       }
      ]
     },
@@ -1934,32 +2024,42 @@
       {
        "id": "3-matematica-adunare-scadere-0-1000",
        "titlu": "Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-adunare-scadere-1000"
+       ]
       },
       {
        "id": "3-matematica-adunare-scadere-fara-trecere-10000",
        "titlu": "Adunarea și scăderea până la 10 000, fără trecere peste ordin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-adunare-scadere-fara-10000"
+       ]
       },
       {
        "id": "3-matematica-adunare-scadere-cu-trecere-10000",
        "titlu": "Adunarea și scăderea până la 10 000, cu trecere peste ordin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-adunare-scadere-cu-10000"
+       ]
       },
       {
        "id": "3-matematica-proprietati-adunare-proba",
        "titlu": "Proprietățile adunării, proba și estimarea rezultatului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-proprietati-adunare"
+       ]
       },
       {
        "id": "3-matematica-numar-necunoscut",
        "titlu": "Aflarea numărului necunoscut: metoda balanței și mersul invers",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-numar-necunoscut"
+       ]
       }
      ]
     },
@@ -1970,38 +2070,50 @@
       {
        "id": "3-matematica-tabla-inmultirii-2-5",
        "titlu": "Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-tabla-inmultirii-0-5"
+       ]
       },
       {
        "id": "3-matematica-tabla-inmultirii-6-9",
        "titlu": "Tabla înmulțirii cu 6, 7, 8 și 9",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-tabla-inmultirii-6-9"
+       ]
       },
       {
        "id": "3-matematica-proprietati-inmultire",
        "titlu": "Proprietățile înmulțirii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-proprietati-inmultire"
+       ]
       },
       {
        "id": "3-matematica-inmultire-10-100",
        "titlu": "Înmulțirea cu 10 și cu 100",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-inmultire-10-100"
+       ]
       },
       {
        "id": "3-matematica-inmultire-cu-o-cifra",
        "titlu": "Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-inmultire-cu-o-cifra"
+       ]
       },
       {
        "id": "3-matematica-inmultire-doua-cifre",
        "titlu": "Înmulțirea a două numere de două cifre",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-inmultire-doua-cifre"
+       ]
       }
      ]
     },
@@ -2012,20 +2124,26 @@
       {
        "id": "3-matematica-impartirea-scadere-repetata",
        "titlu": "Împărțirea: scădere repetată și operația inversă înmulțirii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-impartirea"
+       ]
       },
       {
        "id": "3-matematica-tabla-impartirii",
        "titlu": "Tabla împărțirii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-tabla-impartirii"
+       ]
       },
       {
        "id": "3-matematica-dublu-jumatate-sfert",
        "titlu": "Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-dublu-jumatate-sfert"
+       ]
       }
      ]
     },
@@ -2036,26 +2154,34 @@
       {
        "id": "3-matematica-ordinea-operatiilor",
        "titlu": "Ordinea efectuării operațiilor și parantezele rotunde",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-ordinea-operatiilor"
+       ]
       },
       {
        "id": "3-matematica-probleme-mai-multe-operatii",
        "titlu": "Probleme cu două sau mai multe operații",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-probleme-operatii"
+       ]
       },
       {
        "id": "3-matematica-metoda-figurativa",
        "titlu": "Metoda reprezentării grafice (figurativă)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-metoda-figurativa"
+       ]
       },
       {
        "id": "3-matematica-compunere-probleme",
        "titlu": "Compunem și transformăm probleme",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-compunere-probleme"
+       ]
       }
      ]
     },
@@ -2082,8 +2208,10 @@
       {
        "id": "3-matematica-comparare-fractii-acelasi-numitor",
        "titlu": "Compararea și ordonarea fracțiilor cu același numitor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-comparare-fractii"
+       ]
       },
       {
        "id": "3-matematica-fractii-suma-intuitiv",
@@ -2100,32 +2228,42 @@
       {
        "id": "3-matematica-localizare-retea",
        "titlu": "Rând, coloană și coordonate într-o rețea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-retea"
+       ]
       },
       {
        "id": "3-matematica-punct-linii-segment",
        "titlu": "Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-linii"
+       ]
       },
       {
        "id": "3-matematica-unghiul",
        "titlu": "Unghiul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-unghiul"
+       ]
       },
       {
        "id": "3-matematica-poligoane-cerc",
        "titlu": "Poligoane (pătrat, dreptunghi, triunghi) și cercul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-poligoane"
+       ]
       },
       {
        "id": "3-matematica-axa-simetrie",
        "titlu": "Axa de simetrie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-simetrie"
+       ]
       },
       {
        "id": "3-matematica-perimetrul",
@@ -2138,8 +2276,10 @@
       {
        "id": "3-matematica-corpuri-geometrice",
        "titlu": "Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-corpuri"
+       ]
       }
      ]
     },
@@ -2150,26 +2290,34 @@
       {
        "id": "3-matematica-lungime-metrul",
        "titlu": "Măsurarea lungimii: metrul, multiplii și submultiplii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-metrul"
+       ]
       },
       {
        "id": "3-matematica-volum-litrul",
        "titlu": "Măsurarea volumului lichidelor: litrul, multiplii și submultiplii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-litrul"
+       ]
       },
       {
        "id": "3-matematica-masa-kilogramul",
        "titlu": "Măsurarea masei: kilogramul, cântarul și balanța",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-kilogramul"
+       ]
       },
       {
        "id": "3-matematica-ceasul",
        "titlu": "Ora și citirea ceasului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-ceasul"
+       ]
       },
       {
        "id": "3-matematica-zi-saptamana-an",
@@ -2205,8 +2353,8 @@
     }
    ],
    "total": 43,
-   "gata": 3,
-   "lucru": 0
+   "gata": 16,
+   "lucru": 22
   },
   {
    "clasa": 4,

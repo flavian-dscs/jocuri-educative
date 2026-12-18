@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**498 din 1308 lecții din programă au lecție animată publicată (38%).**
+**550 din 1308 lecții din programă au lecție animată publicată (42%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -12,8 +12,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
-| Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
-| Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
+| Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 41/76 |
+| Matematică |  |  |  | [16/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 16/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
@@ -992,133 +992,133 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Limba și literatura română
 
-2/41 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
+41/41 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
 
 **Citim și ascultăm cu atenție**
 
-- [ ] Citim cu creionul în mână: găsim informații de detaliu în text <sub>`3-romana-informatii-de-detaliu`</sub>
-- [ ] Harta textului: unde și când se petrece întâmplarea <sub>`3-romana-harta-textului`</sub>
-- [ ] Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text <sub>`3-romana-stiu-vreau-am-invatat`</sub>
-- [ ] Ascultăm și urmăm instrucțiuni: „Cum fac…?” <sub>`3-romana-instructiuni-audiate`</sub>
-- [ ] Ce înseamnă cuvântul? Aflăm sensul din mesaj <sub>`3-romana-sensul-cuvantului`</sub>
-- [ ] Cuvintele-cheie ale unui text <sub>`3-romana-cuvinte-cheie`</sub>
+- [x] Citim cu creionul în mână: găsim informații de detaliu în text <sub>`3-romana-informatii-de-detaliu`</sub> → 🎬 `cl3-informatii-detaliu`
+- [x] Harta textului: unde și când se petrece întâmplarea <sub>`3-romana-harta-textului`</sub> → 🎬 `cl3-harta-textului`
+- [x] Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text <sub>`3-romana-stiu-vreau-am-invatat`</sub> → 🎬 `cl3-stiu-vreau-am-invatat`
+- [x] Ascultăm și urmăm instrucțiuni: „Cum fac…?” <sub>`3-romana-instructiuni-audiate`</sub> → 🎬 `cl3-instructiuni`
+- [x] Ce înseamnă cuvântul? Aflăm sensul din mesaj <sub>`3-romana-sensul-cuvantului`</sub> → 🎬 `cl3-sensul-cuvantului`
+- [x] Cuvintele-cheie ale unui text <sub>`3-romana-cuvinte-cheie`</sub> → 🎬 `cl3-cuvinte-cheie`
 
 **Textul literar**
 
-- [ ] Textul narativ: ce se întâmplă, unde și când <sub>`3-romana-textul-narativ`</sub>
-- [ ] Ordinea întâmplărilor dintr-o povestire <sub>`3-romana-ordinea-intamplarilor`</sub>
-- [ ] Personajele unei povestiri <sub>`3-romana-personajele`</sub>
-- [ ] Sunt de acord sau nu? Părerea mea despre faptele personajelor <sub>`3-romana-parerea-mea`</sub>
-- [ ] Ce simt când citesc? „Dacă aș fi personajul…” <sub>`3-romana-daca-as-fi-personajul`</sub>
-- [ ] Fragmentul descriptiv: cum arată locurile și ființele din text <sub>`3-romana-fragmentul-descriptiv`</sub>
-- [ ] Poezii scurte: citim, simțim și ilustrăm o poezie <sub>`3-romana-poezia`</sub>
-- [ ] Prețuim cărțile: biblioteca și colțul de lectură <sub>`3-romana-pretuim-cartile`</sub>
+- [x] Textul narativ: ce se întâmplă, unde și când <sub>`3-romana-textul-narativ`</sub> → 🎬 `cl3-textul-narativ`
+- [x] Ordinea întâmplărilor dintr-o povestire <sub>`3-romana-ordinea-intamplarilor`</sub> → 🎬 `cl3-ordinea-intamplarilor`
+- [x] Personajele unei povestiri <sub>`3-romana-personajele`</sub> → 🎬 `cl3-personajele`
+- [x] Sunt de acord sau nu? Părerea mea despre faptele personajelor <sub>`3-romana-parerea-mea`</sub> → 🎬 `cl3-parerea-mea`
+- [x] Ce simt când citesc? „Dacă aș fi personajul…” <sub>`3-romana-daca-as-fi-personajul`</sub> → 🎬 `cl3-daca-as-fi-personajul`
+- [x] Fragmentul descriptiv: cum arată locurile și ființele din text <sub>`3-romana-fragmentul-descriptiv`</sub> → 🎬 `cl3-fragmentul-descriptiv`
+- [x] Poezii scurte: citim, simțim și ilustrăm o poezie <sub>`3-romana-poezia`</sub> → 🎬 `cl3-poezia`
+- [x] Prețuim cărțile: biblioteca și colțul de lectură <sub>`3-romana-pretuim-cartile`</sub> → 🎬 `cl3-pretuim-cartile`
 
 **Textul de informare și textul funcțional**
 
-- [ ] Textul de informare: aflăm lucruri noi <sub>`3-romana-textul-de-informare`</sub>
-- [ ] Tabelul și organizatorul grafic <sub>`3-romana-tabelul-organizatorul`</sub>
-- [ ] Afișul: anunțăm o serbare sau un concurs <sub>`3-romana-afisul`</sub>
-- [ ] Fluturașul: comunicăm rezultatele unui proiect <sub>`3-romana-fluturasul`</sub>
-- [ ] Invitația <sub>`3-romana-invitatia`</sub>
-- [ ] Cartea poștală <sub>`3-romana-cartea-postala`</sub>
-- [ ] Emailul: un mesaj trimis pe calculator <sub>`3-romana-emailul`</sub>
+- [x] Textul de informare: aflăm lucruri noi <sub>`3-romana-textul-de-informare`</sub> → 🎬 `cl3-textul-de-informare`
+- [x] Tabelul și organizatorul grafic <sub>`3-romana-tabelul-organizatorul`</sub> → 🎬 `cl3-tabelul-organizatorul`
+- [x] Afișul: anunțăm o serbare sau un concurs <sub>`3-romana-afisul`</sub> → 🎬 `cl3-afisul`
+- [x] Fluturașul: comunicăm rezultatele unui proiect <sub>`3-romana-fluturasul`</sub> → 🎬 `cl3-fluturasul`
+- [x] Invitația <sub>`3-romana-invitatia`</sub> → 🎬 `cl3-invitatia`
+- [x] Cartea poștală <sub>`3-romana-cartea-postala`</sub> → 🎬 `cl3-cartea-postala`
+- [x] Emailul: un mesaj trimis pe calculator <sub>`3-romana-emailul`</sub> → 🎬 `cl3-emailul`
 
 **Comunicăm oral**
 
-- [ ] Descriem un obiect după un plan simplu <sub>`3-romana-descrierea-obiectului`</sub>
-- [ ] Descriem o ființă: animalul preferat, colegul de bancă <sub>`3-romana-descrierea-fiintei`</sub>
-- [ ] Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce? <sub>`3-romana-relatarea`</sub>
-- [ ] Cerem și oferim informații <sub>`3-romana-informatii`</sub>
-- [ ] „Mai spune o dată!”: ce facem când nu înțelegem un mesaj <sub>`3-romana-nu-am-inteles`</sub>
-- [ ] Cererea simplă și cererea politicoasă <sub>`3-romana-cererea-politicoasa`</sub>
-- [ ] Prezentăm o persoană, o carte, o activitate <sub>`3-romana-prezentarea`</sub>
-- [ ] Începem o discuție și vorbim potrivit cu partenerul <sub>`3-romana-incepem-o-discutie`</sub>
+- [x] Descriem un obiect după un plan simplu <sub>`3-romana-descrierea-obiectului`</sub> → 🎬 `cl3-descrierea-obiectului`
+- [x] Descriem o ființă: animalul preferat, colegul de bancă <sub>`3-romana-descrierea-fiintei`</sub> → 🎬 `cl3-descrierea-fiintei`
+- [x] Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce? <sub>`3-romana-relatarea`</sub> → 🎬 `cl3-relatarea`
+- [x] Cerem și oferim informații <sub>`3-romana-informatii`</sub> → 🎬 `cl3-informatii`
+- [x] „Mai spune o dată!”: ce facem când nu înțelegem un mesaj <sub>`3-romana-nu-am-inteles`</sub> → 🎬 `cl3-nu-am-inteles`
+- [x] Cererea simplă și cererea politicoasă <sub>`3-romana-cererea-politicoasa`</sub> → 🎬 `cl3-cererea`
+- [x] Prezentăm o persoană, o carte, o activitate <sub>`3-romana-prezentarea`</sub> → 🎬 `cl3-prezentarea`
+- [x] Începem o discuție și vorbim potrivit cu partenerul <sub>`3-romana-incepem-o-discutie`</sub> → 🎬 `cl3-discutia`
 
 **Scriem corect și frumos**
 
-- [ ] Despărțirea în silabe la capăt de rând <sub>`3-romana-despartirea-capat-de-rand`</sub>
-- [ ] Scriem corect: verificăm ortografia textului <sub>`3-romana-ortografia`</sub>
-- [ ] Semnele de punctuație într-un text <sub>`3-romana-punctuatia`</sub>
-- [ ] Scriem o scurtă descriere pornind de la întrebări <sub>`3-romana-descrierea-scrisa`</sub>
-- [ ] Povestim în scris: mai întâi, apoi, în cele din urmă <sub>`3-romana-povestirea-scrisa`</sub>
-- [ ] Proiect: „Cartea mea” și jurnalul clasei <sub>`3-romana-cartea-mea`</sub>
+- [x] Despărțirea în silabe la capăt de rând <sub>`3-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl3-capat-de-rand`
+- [x] Scriem corect: verificăm ortografia textului <sub>`3-romana-ortografia`</sub> → 🎬 `cl3-ortografia`
+- [x] Semnele de punctuație într-un text <sub>`3-romana-punctuatia`</sub> → 🎬 `cl3-punctuatia`
+- [x] Scriem o scurtă descriere pornind de la întrebări <sub>`3-romana-descrierea-scrisa`</sub> → 🎬 `cl3-descrierea-scrisa`
+- [x] Povestim în scris: mai întâi, apoi, în cele din urmă <sub>`3-romana-povestirea-scrisa`</sub> → 🎬 `cl3-povestirea-scrisa`
+- [x] Proiect: „Cartea mea” și jurnalul clasei <sub>`3-romana-cartea-mea`</sub> → 🎬 `cl3-cartea-mea`
 
 **Observăm cum funcționează limba**
 
 - [x] Substantivul: cuvintele care numesc ființe, lucruri, fenomene <sub>`3-romana-substantivul`</sub> → 🎬 `cl3-substantivul`
-- [ ] Unul sau mai mulți: numărul (singular, plural) <sub>`3-romana-numarul`</sub>
-- [ ] Un băiat, o fată: genul cuvintelor <sub>`3-romana-genul`</sub>
-- [ ] Adjectivul calificativ: cum este? <sub>`3-romana-adjectivul`</sub>
-- [ ] Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele <sub>`3-romana-pronumele-personal`</sub>
+- [x] Unul sau mai mulți: numărul (singular, plural) <sub>`3-romana-numarul`</sub> → 🎬 `cl3-numarul`
+- [x] Un băiat, o fată: genul cuvintelor <sub>`3-romana-genul`</sub> → 🎬 `cl3-genul`
+- [x] Adjectivul calificativ: cum este? <sub>`3-romana-adjectivul`</sub> → 🎬 `cl3-adjectivul`
+- [x] Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele <sub>`3-romana-pronumele-personal`</sub> → 🎬 `cl3-pronumele`
 - [x] Verbul: ce face? Cuvinte care arată acțiuni <sub>`3-romana-verbul`</sub> → 🎬 `cl3-verbul`
 
 ### Clasa a III-a · Matematică
 
-3/43 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+16/43 gata · 22 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 10 000**
 
-- [ ] Numerele de la 1 000 la 10 000: formare, citire, scriere <sub>`3-matematica-numere-0-10000`</sub>
-- [ ] Mii, sute, zeci și unități: compunerea și descompunerea numerelor <sub>`3-matematica-ordine-cifre-descompunere`</sub>
-- [ ] Compararea și ordonarea numerelor până la 10 000 <sub>`3-matematica-comparare-ordonare-10000`</sub>
-- [ ] Rotunjirea numerelor la zeci, sute, mii <sub>`3-matematica-rotunjire-10000`</sub>
-- [ ] Cifrele romane I, V, X <sub>`3-matematica-cifre-romane-i-v-x`</sub>
-- [ ] Șiruri de numere și modele repetitive: găsim regula <sub>`3-matematica-siruri-reguli`</sub>
+- [x] Numerele de la 1 000 la 10 000: formare, citire, scriere <sub>`3-matematica-numere-0-10000`</sub> → 🎬 `cl3-numere-10000`
+- [x] Mii, sute, zeci și unități: compunerea și descompunerea numerelor <sub>`3-matematica-ordine-cifre-descompunere`</sub> → 🎬 `cl3-mii-sute-zeci-unitati`
+- [x] Compararea și ordonarea numerelor până la 10 000 <sub>`3-matematica-comparare-ordonare-10000`</sub> → 🎬 `cl3-comparare-10000`
+- [x] Rotunjirea numerelor la zeci, sute, mii <sub>`3-matematica-rotunjire-10000`</sub> → 🎬 `cl3-rotunjire-10000`
+- [x] Cifrele romane I, V, X <sub>`3-matematica-cifre-romane-i-v-x`</sub> → 🎬 `cl3-cifre-romane`
+- [x] Șiruri de numere și modele repetitive: găsim regula <sub>`3-matematica-siruri-reguli`</sub> → 🎬 `cl3-siruri-reguli`
 
 **Adunarea și scăderea numerelor naturale de la 0 la 10 000**
 
-- [ ] Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin <sub>`3-matematica-adunare-scadere-0-1000`</sub>
-- [ ] Adunarea și scăderea până la 10 000, fără trecere peste ordin <sub>`3-matematica-adunare-scadere-fara-trecere-10000`</sub>
-- [ ] Adunarea și scăderea până la 10 000, cu trecere peste ordin <sub>`3-matematica-adunare-scadere-cu-trecere-10000`</sub>
-- [ ] Proprietățile adunării, proba și estimarea rezultatului <sub>`3-matematica-proprietati-adunare-proba`</sub>
-- [ ] Aflarea numărului necunoscut: metoda balanței și mersul invers <sub>`3-matematica-numar-necunoscut`</sub>
+- [x] Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin <sub>`3-matematica-adunare-scadere-0-1000`</sub> → 🎬 `cl3-adunare-scadere-1000`
+- [x] Adunarea și scăderea până la 10 000, fără trecere peste ordin <sub>`3-matematica-adunare-scadere-fara-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-fara-10000`
+- [x] Adunarea și scăderea până la 10 000, cu trecere peste ordin <sub>`3-matematica-adunare-scadere-cu-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-cu-10000`
+- [x] Proprietățile adunării, proba și estimarea rezultatului <sub>`3-matematica-proprietati-adunare-proba`</sub> → 🎬 `cl3-proprietati-adunare`
+- [x] Aflarea numărului necunoscut: metoda balanței și mersul invers <sub>`3-matematica-numar-necunoscut`</sub> → 🎬 `cl3-numar-necunoscut`
 
 **Înmulțirea numerelor naturale de la 0 la 10 000**
 
-- [ ] Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10 <sub>`3-matematica-tabla-inmultirii-2-5`</sub>
-- [ ] Tabla înmulțirii cu 6, 7, 8 și 9 <sub>`3-matematica-tabla-inmultirii-6-9`</sub>
-- [ ] Proprietățile înmulțirii <sub>`3-matematica-proprietati-inmultire`</sub>
-- [ ] Înmulțirea cu 10 și cu 100 <sub>`3-matematica-inmultire-10-100`</sub>
-- [ ] Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră <sub>`3-matematica-inmultire-cu-o-cifra`</sub>
-- [ ] Înmulțirea a două numere de două cifre <sub>`3-matematica-inmultire-doua-cifre`</sub>
+- [x] Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10 <sub>`3-matematica-tabla-inmultirii-2-5`</sub> → 🎬 `cl3-tabla-inmultirii-0-5`
+- [x] Tabla înmulțirii cu 6, 7, 8 și 9 <sub>`3-matematica-tabla-inmultirii-6-9`</sub> → 🎬 `cl3-tabla-inmultirii-6-9`
+- [ ] 🟡 Proprietățile înmulțirii <sub>`3-matematica-proprietati-inmultire`</sub> → 🎬 `cl3-proprietati-inmultire`
+- [ ] 🟡 Înmulțirea cu 10 și cu 100 <sub>`3-matematica-inmultire-10-100`</sub> → 🎬 `cl3-inmultire-10-100`
+- [ ] 🟡 Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră <sub>`3-matematica-inmultire-cu-o-cifra`</sub> → 🎬 `cl3-inmultire-cu-o-cifra`
+- [ ] 🟡 Înmulțirea a două numere de două cifre <sub>`3-matematica-inmultire-doua-cifre`</sub> → 🎬 `cl3-inmultire-doua-cifre`
 
 **Împărțirea numerelor naturale de la 0 la 100**
 
-- [ ] Împărțirea: scădere repetată și operația inversă înmulțirii <sub>`3-matematica-impartirea-scadere-repetata`</sub>
-- [ ] Tabla împărțirii <sub>`3-matematica-tabla-impartirii`</sub>
-- [ ] Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin <sub>`3-matematica-dublu-jumatate-sfert`</sub>
+- [ ] 🟡 Împărțirea: scădere repetată și operația inversă înmulțirii <sub>`3-matematica-impartirea-scadere-repetata`</sub> → 🎬 `cl3-impartirea`
+- [ ] 🟡 Tabla împărțirii <sub>`3-matematica-tabla-impartirii`</sub> → 🎬 `cl3-tabla-impartirii`
+- [ ] 🟡 Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin <sub>`3-matematica-dublu-jumatate-sfert`</sub> → 🎬 `cl3-dublu-jumatate-sfert`
 
 **Ordinea efectuării operațiilor și probleme**
 
-- [ ] Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub>
-- [ ] Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub>
-- [ ] Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub>
-- [ ] Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub>
+- [ ] 🟡 Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub> → 🎬 `cl3-ordinea-operatiilor`
+- [ ] 🟡 Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl3-probleme-operatii`
+- [ ] 🟡 Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub> → 🎬 `cl3-metoda-figurativa`
+- [ ] 🟡 Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub> → 🎬 `cl3-compunere-probleme`
 
 **Fracții subunitare și echiunitare cu numitorul mai mic sau egal cu 10**
 
 - [x] Părți ale întregului: doimea, treimea, sfertul… zecimea <sub>`3-matematica-diviziuni-intreg`</sub> → 🎬 `cl3-fractii`
 - [x] Fracția: numărătorul și numitorul; fracții subunitare și echiunitare <sub>`3-matematica-fractia-numarator-numitor`</sub> → 🎬 `cl3-fractii`
-- [ ] Compararea și ordonarea fracțiilor cu același numitor <sub>`3-matematica-comparare-fractii-acelasi-numitor`</sub>
+- [ ] 🟡 Compararea și ordonarea fracțiilor cu același numitor <sub>`3-matematica-comparare-fractii-acelasi-numitor`</sub> → 🎬 `cl3-comparare-fractii`
 - [ ] Fracții ca sumă de părți cu același numitor (intuitiv) <sub>`3-matematica-fractii-suma-intuitiv`</sub>
 
 **Elemente intuitive de geometrie**
 
-- [ ] Rând, coloană și coordonate într-o rețea <sub>`3-matematica-localizare-retea`</sub>
-- [ ] Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment <sub>`3-matematica-punct-linii-segment`</sub>
-- [ ] Unghiul <sub>`3-matematica-unghiul`</sub>
-- [ ] Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub>
-- [ ] Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub>
+- [ ] 🟡 Rând, coloană și coordonate într-o rețea <sub>`3-matematica-localizare-retea`</sub> → 🎬 `cl3-retea`
+- [ ] 🟡 Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment <sub>`3-matematica-punct-linii-segment`</sub> → 🎬 `cl3-linii`
+- [ ] 🟡 Unghiul <sub>`3-matematica-unghiul`</sub> → 🎬 `cl3-unghiul`
+- [ ] 🟡 Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub> → 🎬 `cl3-poligoane`
+- [ ] 🟡 Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub> → 🎬 `cl3-simetrie`
 - [x] Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru`
-- [ ] Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub>
+- [ ] 🟡 Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub> → 🎬 `cl3-corpuri`
 
 **Unități și instrumente de măsură**
 
-- [ ] Măsurarea lungimii: metrul, multiplii și submultiplii <sub>`3-matematica-lungime-metrul`</sub>
-- [ ] Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub>
-- [ ] Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub>
-- [ ] Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub>
+- [ ] 🟡 Măsurarea lungimii: metrul, multiplii și submultiplii <sub>`3-matematica-lungime-metrul`</sub> → 🎬 `cl3-metrul`
+- [ ] 🟡 Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub> → 🎬 `cl3-litrul`
+- [ ] 🟡 Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub> → 🎬 `cl3-kilogramul`
+- [ ] 🟡 Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub> → 🎬 `cl3-ceasul`
 - [ ] Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub>
 - [ ] Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub>
 
@@ -3169,3 +3169,55 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl2-vietuitoarele`
 - `cl2-virgula`
 - `cl2-zi-noapte`
+- `cl3-adjectivul`
+- `cl3-adunare-scadere-1000`
+- `cl3-adunare-scadere-cu-10000`
+- `cl3-adunare-scadere-fara-10000`
+- `cl3-afisul`
+- `cl3-capat-de-rand`
+- `cl3-cartea-mea`
+- `cl3-cartea-postala`
+- `cl3-cererea`
+- `cl3-cifre-romane`
+- `cl3-comparare-10000`
+- `cl3-cuvinte-cheie`
+- `cl3-daca-as-fi-personajul`
+- `cl3-descrierea-fiintei`
+- `cl3-descrierea-obiectului`
+- `cl3-descrierea-scrisa`
+- `cl3-discutia`
+- `cl3-emailul`
+- `cl3-fluturasul`
+- `cl3-fragmentul-descriptiv`
+- `cl3-genul`
+- `cl3-harta-textului`
+- `cl3-informatii-detaliu`
+- `cl3-informatii`
+- `cl3-instructiuni`
+- `cl3-invitatia`
+- `cl3-mii-sute-zeci-unitati`
+- `cl3-nu-am-inteles`
+- `cl3-numar-necunoscut`
+- `cl3-numarul`
+- `cl3-numere-10000`
+- `cl3-ordinea-intamplarilor`
+- `cl3-ortografia`
+- `cl3-parerea-mea`
+- `cl3-personajele`
+- `cl3-poezia`
+- `cl3-povestirea-scrisa`
+- `cl3-pretuim-cartile`
+- `cl3-prezentarea`
+- `cl3-pronumele`
+- `cl3-proprietati-adunare`
+- `cl3-punctuatia`
+- `cl3-relatarea`
+- `cl3-rotunjire-10000`
+- `cl3-sensul-cuvantului`
+- `cl3-siruri-reguli`
+- `cl3-stiu-vreau-am-invatat`
+- `cl3-tabelul-organizatorul`
+- `cl3-tabla-inmultirii-0-5`
+- `cl3-tabla-inmultirii-6-9`
+- `cl3-textul-de-informare`
+- `cl3-textul-narativ`
