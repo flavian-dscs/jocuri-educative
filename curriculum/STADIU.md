@@ -1027,7 +1027,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Comunicăm oral**
 
 - [x] Descriem un obiect după un plan simplu <sub>`3-romana-descrierea-obiectului`</sub> → 🎬 `cl3-descrierea-obiectului` 🚀
-- [x] Descriem o ființă: animalul preferat, colegul de bancă <sub>`3-romana-descrierea-fiintei`</sub> → 🎬 `cl3-descrierea-fiintei`
+- [x] Descriem o ființă: animalul preferat, colegul de bancă <sub>`3-romana-descrierea-fiintei`</sub> → 🎬 `cl3-descrierea-fiintei` 🚀
 - [x] Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce? <sub>`3-romana-relatarea`</sub> → 🎬 `cl3-relatarea`
 - [x] Cerem și oferim informații <sub>`3-romana-informatii`</sub> → 🎬 `cl3-informatii`
 - [x] „Mai spune o dată!”: ce facem când nu înțelegem un mesaj <sub>`3-romana-nu-am-inteles`</sub> → 🎬 `cl3-nu-am-inteles`
@@ -1038,10 +1038,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Scriem corect și frumos**
 
 - [x] Despărțirea în silabe la capăt de rând <sub>`3-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl3-capat-de-rand`
-- [x] Scriem corect: verificăm ortografia textului <sub>`3-romana-ortografia`</sub> → 🎬 `cl3-ortografia`
-- [x] Semnele de punctuație într-un text <sub>`3-romana-punctuatia`</sub> → 🎬 `cl3-punctuatia`
+- [x] Scriem corect: verificăm ortografia textului <sub>`3-romana-ortografia`</sub> → 🎬 `cl3-ortografia` 🚀
+- [x] Semnele de punctuație într-un text <sub>`3-romana-punctuatia`</sub> → 🎬 `cl3-punctuatia` 🚀
 - [x] Scriem o scurtă descriere pornind de la întrebări <sub>`3-romana-descrierea-scrisa`</sub> → 🎬 `cl3-descrierea-scrisa`
-- [x] Povestim în scris: mai întâi, apoi, în cele din urmă <sub>`3-romana-povestirea-scrisa`</sub> → 🎬 `cl3-povestirea-scrisa`
+- [x] Povestim în scris: mai întâi, apoi, în cele din urmă <sub>`3-romana-povestirea-scrisa`</sub> → 🎬 `cl3-povestirea-scrisa` 🚀
 - [x] Proiect: „Cartea mea” și jurnalul clasei <sub>`3-romana-cartea-mea`</sub> → 🎬 `cl3-cartea-mea`
 
 **Observăm cum funcționează limba**
@@ -1061,8 +1061,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Numerele de la 1 000 la 10 000: formare, citire, scriere <sub>`3-matematica-numere-0-10000`</sub> → 🎬 `cl3-numere-10000` 🚀
 - [x] Mii, sute, zeci și unități: compunerea și descompunerea numerelor <sub>`3-matematica-ordine-cifre-descompunere`</sub> → 🎬 `cl3-mii-sute-zeci-unitati` 🚀
-- [x] Compararea și ordonarea numerelor până la 10 000 <sub>`3-matematica-comparare-ordonare-10000`</sub> → 🎬 `cl3-comparare-10000`
-- [x] Rotunjirea numerelor la zeci, sute, mii <sub>`3-matematica-rotunjire-10000`</sub> → 🎬 `cl3-rotunjire-10000`
+- [x] Compararea și ordonarea numerelor până la 10 000 <sub>`3-matematica-comparare-ordonare-10000`</sub> → 🎬 `cl3-comparare-10000` 🚀
+- [x] Rotunjirea numerelor la zeci, sute, mii <sub>`3-matematica-rotunjire-10000`</sub> → 🎬 `cl3-rotunjire-10000` 🚀
 - [x] Cifrele romane I, V, X <sub>`3-matematica-cifre-romane-i-v-x`</sub> → 🎬 `cl3-cifre-romane`
 - [x] Șiruri de numere și modele repetitive: găsim regula <sub>`3-matematica-siruri-reguli`</sub> → 🎬 `cl3-siruri-reguli`
 
@@ -1072,28 +1072,28 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Adunarea și scăderea până la 10 000, fără trecere peste ordin <sub>`3-matematica-adunare-scadere-fara-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-fara-10000`
 - [x] Adunarea și scăderea până la 10 000, cu trecere peste ordin <sub>`3-matematica-adunare-scadere-cu-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-cu-10000` 🚀
 - [x] Proprietățile adunării, proba și estimarea rezultatului <sub>`3-matematica-proprietati-adunare-proba`</sub> → 🎬 `cl3-proprietati-adunare`
-- [x] Aflarea numărului necunoscut: metoda balanței și mersul invers <sub>`3-matematica-numar-necunoscut`</sub> → 🎬 `cl3-numar-necunoscut`
+- [x] Aflarea numărului necunoscut: metoda balanței și mersul invers <sub>`3-matematica-numar-necunoscut`</sub> → 🎬 `cl3-numar-necunoscut` 🚀
 
 **Înmulțirea numerelor naturale de la 0 la 10 000**
 
 - [x] Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10 <sub>`3-matematica-tabla-inmultirii-2-5`</sub> → 🎬 `cl3-tabla-inmultirii-0-5` 🚀
-- [x] Tabla înmulțirii cu 6, 7, 8 și 9 <sub>`3-matematica-tabla-inmultirii-6-9`</sub> → 🎬 `cl3-tabla-inmultirii-6-9`
+- [x] Tabla înmulțirii cu 6, 7, 8 și 9 <sub>`3-matematica-tabla-inmultirii-6-9`</sub> → 🎬 `cl3-tabla-inmultirii-6-9` 🚀
 - [x] Proprietățile înmulțirii <sub>`3-matematica-proprietati-inmultire`</sub> → 🎬 `cl3-proprietati-inmultire`
 - [x] Înmulțirea cu 10 și cu 100 <sub>`3-matematica-inmultire-10-100`</sub> → 🎬 `cl3-inmultire-10-100`
 - [x] Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră <sub>`3-matematica-inmultire-cu-o-cifra`</sub> → 🎬 `cl3-inmultire-cu-o-cifra` 🚀
-- [x] Înmulțirea a două numere de două cifre <sub>`3-matematica-inmultire-doua-cifre`</sub> → 🎬 `cl3-inmultire-doua-cifre`
+- [x] Înmulțirea a două numere de două cifre <sub>`3-matematica-inmultire-doua-cifre`</sub> → 🎬 `cl3-inmultire-doua-cifre` 🚀
 
 **Împărțirea numerelor naturale de la 0 la 100**
 
 - [x] Împărțirea: scădere repetată și operația inversă înmulțirii <sub>`3-matematica-impartirea-scadere-repetata`</sub> → 🎬 `cl3-impartirea` 🚀
-- [x] Tabla împărțirii <sub>`3-matematica-tabla-impartirii`</sub> → 🎬 `cl3-tabla-impartirii`
+- [x] Tabla împărțirii <sub>`3-matematica-tabla-impartirii`</sub> → 🎬 `cl3-tabla-impartirii` 🚀
 - [x] Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin <sub>`3-matematica-dublu-jumatate-sfert`</sub> → 🎬 `cl3-dublu-jumatate-sfert`
 
 **Ordinea efectuării operațiilor și probleme**
 
 - [x] Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub> → 🎬 `cl3-ordinea-operatiilor` 🚀
-- [x] Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl3-probleme-operatii`
-- [x] Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub> → 🎬 `cl3-metoda-figurativa`
+- [x] Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl3-probleme-operatii` 🚀
+- [x] Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub> → 🎬 `cl3-metoda-figurativa` 🚀
 - [x] Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub> → 🎬 `cl3-compunere-probleme`
 
 **Fracții subunitare și echiunitare cu numitorul mai mic sau egal cu 10**
