@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**550 din 1308 lecții din programă au lecție animată publicată (42%).**
+**563 din 1308 lecții din programă au lecție animată publicată (43%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -13,7 +13,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 41/76 |
-| Matematică |  |  |  | [16/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 16/89 |
+| Matematică |  |  |  | [29/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 29/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
@@ -1055,7 +1055,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Matematică
 
-16/43 gata · 22 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+29/43 gata · 13 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 10 000**
 
@@ -1078,30 +1078,30 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10 <sub>`3-matematica-tabla-inmultirii-2-5`</sub> → 🎬 `cl3-tabla-inmultirii-0-5`
 - [x] Tabla înmulțirii cu 6, 7, 8 și 9 <sub>`3-matematica-tabla-inmultirii-6-9`</sub> → 🎬 `cl3-tabla-inmultirii-6-9`
-- [ ] 🟡 Proprietățile înmulțirii <sub>`3-matematica-proprietati-inmultire`</sub> → 🎬 `cl3-proprietati-inmultire`
-- [ ] 🟡 Înmulțirea cu 10 și cu 100 <sub>`3-matematica-inmultire-10-100`</sub> → 🎬 `cl3-inmultire-10-100`
-- [ ] 🟡 Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră <sub>`3-matematica-inmultire-cu-o-cifra`</sub> → 🎬 `cl3-inmultire-cu-o-cifra`
-- [ ] 🟡 Înmulțirea a două numere de două cifre <sub>`3-matematica-inmultire-doua-cifre`</sub> → 🎬 `cl3-inmultire-doua-cifre`
+- [x] Proprietățile înmulțirii <sub>`3-matematica-proprietati-inmultire`</sub> → 🎬 `cl3-proprietati-inmultire`
+- [x] Înmulțirea cu 10 și cu 100 <sub>`3-matematica-inmultire-10-100`</sub> → 🎬 `cl3-inmultire-10-100`
+- [x] Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră <sub>`3-matematica-inmultire-cu-o-cifra`</sub> → 🎬 `cl3-inmultire-cu-o-cifra`
+- [x] Înmulțirea a două numere de două cifre <sub>`3-matematica-inmultire-doua-cifre`</sub> → 🎬 `cl3-inmultire-doua-cifre`
 
 **Împărțirea numerelor naturale de la 0 la 100**
 
-- [ ] 🟡 Împărțirea: scădere repetată și operația inversă înmulțirii <sub>`3-matematica-impartirea-scadere-repetata`</sub> → 🎬 `cl3-impartirea`
-- [ ] 🟡 Tabla împărțirii <sub>`3-matematica-tabla-impartirii`</sub> → 🎬 `cl3-tabla-impartirii`
-- [ ] 🟡 Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin <sub>`3-matematica-dublu-jumatate-sfert`</sub> → 🎬 `cl3-dublu-jumatate-sfert`
+- [x] Împărțirea: scădere repetată și operația inversă înmulțirii <sub>`3-matematica-impartirea-scadere-repetata`</sub> → 🎬 `cl3-impartirea`
+- [x] Tabla împărțirii <sub>`3-matematica-tabla-impartirii`</sub> → 🎬 `cl3-tabla-impartirii`
+- [x] Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin <sub>`3-matematica-dublu-jumatate-sfert`</sub> → 🎬 `cl3-dublu-jumatate-sfert`
 
 **Ordinea efectuării operațiilor și probleme**
 
-- [ ] 🟡 Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub> → 🎬 `cl3-ordinea-operatiilor`
-- [ ] 🟡 Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl3-probleme-operatii`
-- [ ] 🟡 Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub> → 🎬 `cl3-metoda-figurativa`
-- [ ] 🟡 Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub> → 🎬 `cl3-compunere-probleme`
+- [x] Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub> → 🎬 `cl3-ordinea-operatiilor`
+- [x] Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl3-probleme-operatii`
+- [x] Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub> → 🎬 `cl3-metoda-figurativa`
+- [x] Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub> → 🎬 `cl3-compunere-probleme`
 
 **Fracții subunitare și echiunitare cu numitorul mai mic sau egal cu 10**
 
 - [x] Părți ale întregului: doimea, treimea, sfertul… zecimea <sub>`3-matematica-diviziuni-intreg`</sub> → 🎬 `cl3-fractii`
 - [x] Fracția: numărătorul și numitorul; fracții subunitare și echiunitare <sub>`3-matematica-fractia-numarator-numitor`</sub> → 🎬 `cl3-fractii`
-- [ ] 🟡 Compararea și ordonarea fracțiilor cu același numitor <sub>`3-matematica-comparare-fractii-acelasi-numitor`</sub> → 🎬 `cl3-comparare-fractii`
-- [ ] Fracții ca sumă de părți cu același numitor (intuitiv) <sub>`3-matematica-fractii-suma-intuitiv`</sub>
+- [x] Compararea și ordonarea fracțiilor cu același numitor <sub>`3-matematica-comparare-fractii-acelasi-numitor`</sub> → 🎬 `cl3-comparare-fractii`
+- [x] Fracții ca sumă de părți cu același numitor (intuitiv) <sub>`3-matematica-fractii-suma-intuitiv`</sub> → 🎬 `cl3-fractii-suma`
 
 **Elemente intuitive de geometrie**
 
@@ -1119,22 +1119,22 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [ ] 🟡 Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub> → 🎬 `cl3-litrul`
 - [ ] 🟡 Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub> → 🎬 `cl3-kilogramul`
 - [ ] 🟡 Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub> → 🎬 `cl3-ceasul`
-- [ ] Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub>
-- [ ] Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub>
+- [ ] 🟡 Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub> → 🎬 `cl3-timpul`
+- [ ] 🟡 Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub> → 🎬 `cl3-banii`
 
 **Organizarea și reprezentarea datelor**
 
-- [ ] Tabelul: rând, coloană, celulă; sortarea datelor <sub>`3-matematica-tabelul`</sub>
+- [ ] 🟡 Tabelul: rând, coloană, celulă; sortarea datelor <sub>`3-matematica-tabelul`</sub> → 🎬 `cl3-tabelul`
 - [ ] Graficul cu bare <sub>`3-matematica-grafice-cu-bare`</sub>
 
 ### Clasa a III-a · Științe ale naturii
 
-0/21 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+0/21 gata · 2 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
 
 **Caracteristici ale lumii vii**
 
-- [ ] Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub>
-- [ ] Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub>
+- [ ] 🟡 Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub> → 🎬 `cl3-vietuitoarele`
+- [ ] 🟡 Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub> → 🎬 `cl3-plantele-reactioneaza`
 - [ ] Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub>
 - [ ] Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub>
 - [ ] Grupele de animale (II): reptile, păsări, mamifere <sub>`3-stiinte-grupe-animale-reptile-pasari-mamifere`</sub>
@@ -3180,27 +3180,37 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-cererea`
 - `cl3-cifre-romane`
 - `cl3-comparare-10000`
+- `cl3-comparare-fractii`
+- `cl3-compunere-probleme`
 - `cl3-cuvinte-cheie`
 - `cl3-daca-as-fi-personajul`
 - `cl3-descrierea-fiintei`
 - `cl3-descrierea-obiectului`
 - `cl3-descrierea-scrisa`
 - `cl3-discutia`
+- `cl3-dublu-jumatate-sfert`
 - `cl3-emailul`
 - `cl3-fluturasul`
+- `cl3-fractii-suma`
 - `cl3-fragmentul-descriptiv`
 - `cl3-genul`
 - `cl3-harta-textului`
+- `cl3-impartirea`
 - `cl3-informatii-detaliu`
 - `cl3-informatii`
+- `cl3-inmultire-10-100`
+- `cl3-inmultire-cu-o-cifra`
+- `cl3-inmultire-doua-cifre`
 - `cl3-instructiuni`
 - `cl3-invitatia`
+- `cl3-metoda-figurativa`
 - `cl3-mii-sute-zeci-unitati`
 - `cl3-nu-am-inteles`
 - `cl3-numar-necunoscut`
 - `cl3-numarul`
 - `cl3-numere-10000`
 - `cl3-ordinea-intamplarilor`
+- `cl3-ordinea-operatiilor`
 - `cl3-ortografia`
 - `cl3-parerea-mea`
 - `cl3-personajele`
@@ -3208,8 +3218,10 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-povestirea-scrisa`
 - `cl3-pretuim-cartile`
 - `cl3-prezentarea`
+- `cl3-probleme-operatii`
 - `cl3-pronumele`
 - `cl3-proprietati-adunare`
+- `cl3-proprietati-inmultire`
 - `cl3-punctuatia`
 - `cl3-relatarea`
 - `cl3-rotunjire-10000`
@@ -3217,6 +3229,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-siruri-reguli`
 - `cl3-stiu-vreau-am-invatat`
 - `cl3-tabelul-organizatorul`
+- `cl3-tabla-impartirii`
 - `cl3-tabla-inmultirii-0-5`
 - `cl3-tabla-inmultirii-6-9`
 - `cl3-textul-de-informare`

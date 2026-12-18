@@ -2086,7 +2086,7 @@
       {
        "id": "3-matematica-proprietati-inmultire",
        "titlu": "Proprietățile înmulțirii",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-proprietati-inmultire"
        ]
@@ -2094,7 +2094,7 @@
       {
        "id": "3-matematica-inmultire-10-100",
        "titlu": "Înmulțirea cu 10 și cu 100",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-inmultire-10-100"
        ]
@@ -2102,7 +2102,7 @@
       {
        "id": "3-matematica-inmultire-cu-o-cifra",
        "titlu": "Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-inmultire-cu-o-cifra"
        ]
@@ -2110,7 +2110,7 @@
       {
        "id": "3-matematica-inmultire-doua-cifre",
        "titlu": "Înmulțirea a două numere de două cifre",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-inmultire-doua-cifre"
        ]
@@ -2124,7 +2124,7 @@
       {
        "id": "3-matematica-impartirea-scadere-repetata",
        "titlu": "Împărțirea: scădere repetată și operația inversă înmulțirii",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-impartirea"
        ]
@@ -2132,7 +2132,7 @@
       {
        "id": "3-matematica-tabla-impartirii",
        "titlu": "Tabla împărțirii",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-tabla-impartirii"
        ]
@@ -2140,7 +2140,7 @@
       {
        "id": "3-matematica-dublu-jumatate-sfert",
        "titlu": "Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-dublu-jumatate-sfert"
        ]
@@ -2154,7 +2154,7 @@
       {
        "id": "3-matematica-ordinea-operatiilor",
        "titlu": "Ordinea efectuării operațiilor și parantezele rotunde",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-ordinea-operatiilor"
        ]
@@ -2162,7 +2162,7 @@
       {
        "id": "3-matematica-probleme-mai-multe-operatii",
        "titlu": "Probleme cu două sau mai multe operații",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-probleme-operatii"
        ]
@@ -2170,7 +2170,7 @@
       {
        "id": "3-matematica-metoda-figurativa",
        "titlu": "Metoda reprezentării grafice (figurativă)",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-metoda-figurativa"
        ]
@@ -2178,7 +2178,7 @@
       {
        "id": "3-matematica-compunere-probleme",
        "titlu": "Compunem și transformăm probleme",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-compunere-probleme"
        ]
@@ -2208,7 +2208,7 @@
       {
        "id": "3-matematica-comparare-fractii-acelasi-numitor",
        "titlu": "Compararea și ordonarea fracțiilor cu același numitor",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-comparare-fractii"
        ]
@@ -2216,8 +2216,10 @@
       {
        "id": "3-matematica-fractii-suma-intuitiv",
        "titlu": "Fracții ca sumă de părți cu același numitor (intuitiv)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-fractii-suma"
+       ]
       }
      ]
     },
@@ -2322,14 +2324,18 @@
       {
        "id": "3-matematica-zi-saptamana-an",
        "titlu": "Ziua, săptămâna, anul: ordonăm evenimente în timp",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-timpul"
+       ]
       },
       {
        "id": "3-matematica-banii",
        "titlu": "Banii: leul și banul, euro și eurocentul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-banii"
+       ]
       }
      ]
     },
@@ -2340,8 +2346,10 @@
       {
        "id": "3-matematica-tabelul",
        "titlu": "Tabelul: rând, coloană, celulă; sortarea datelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-tabelul"
+       ]
       },
       {
        "id": "3-matematica-grafice-cu-bare",
@@ -2353,8 +2361,8 @@
     }
    ],
    "total": 43,
-   "gata": 16,
-   "lucru": 22
+   "gata": 29,
+   "lucru": 13
   },
   {
    "clasa": 4,
@@ -4211,14 +4219,18 @@
       {
        "id": "3-stiinte-caracteristici-vietuitoare",
        "titlu": "Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-vietuitoarele"
+       ]
       },
       {
        "id": "3-stiinte-reactii-plante",
        "titlu": "Cum reacționează plantele la schimbările mediului (lumină, apă, sol)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-plantele-reactioneaza"
+       ]
       },
       {
        "id": "3-stiinte-reactii-animale",
@@ -4381,7 +4393,7 @@
    ],
    "total": 21,
    "gata": 0,
-   "lucru": 0
+   "lucru": 2
   },
   {
    "clasa": 4,
