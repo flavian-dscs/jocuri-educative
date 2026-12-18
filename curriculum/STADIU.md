@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**598 din 1308 lecții din programă au lecție animată publicată (46%).**
+**674 din 1308 lecții din programă au lecție animată publicată (52%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
 
@@ -18,14 +18,14 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 21/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
-| Educație civică |  |  |  | [2/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 2/36 |
+| Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
 | Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [8/8](#clasa-i-dezvoltare-personala) | [8/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 32/32 |
 | Comunicare în limba modernă 1 | [8/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [8/8](#clasa-i-comunicare-in-limba-moderna-1) | [8/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 24/24 |
 | Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
-| Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [15/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 40/64 |
-| Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [16/16](#clasa-i-muzica-si-miscare) | [16/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 48/69 |
-| Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [16/16](#clasa-i-educatie-fizica) | [15/15](#clasa-a-ii-a-educatie-fizica) | [0/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 46/102 |
-| Joc și mișcare |  |  |  | [0/9](#clasa-a-iii-a-joc-si-miscare) | [0/9](#clasa-a-iv-a-joc-si-miscare) | 0/18 |
+| Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [15/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [17/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 56/64 |
+| Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [16/16](#clasa-i-muzica-si-miscare) | [16/16](#clasa-a-ii-a-muzica-si-miscare) | [10/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 58/69 |
+| Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [16/16](#clasa-i-educatie-fizica) | [15/15](#clasa-a-ii-a-educatie-fizica) | [27/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 73/102 |
+| Joc și mișcare |  |  |  | [9/9](#clasa-a-iii-a-joc-si-miscare) | [0/9](#clasa-a-iv-a-joc-si-miscare) | 9/18 |
 
 ## Rezumat — opționale
 
@@ -1178,219 +1178,219 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Educație civică
 
-2/16 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf)
+16/16 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf)
 
 **Noțiunea de persoană**
 
-- [ ] Ce înseamnă să fim persoane? <sub>`3-civica-ce-inseamna-persoana`</sub>
-- [ ] Persoana mea și persoana lui/ei: asemănări și deosebiri <sub>`3-civica-persoana-mea-persoana-lui`</sub>
+- [x] Ce înseamnă să fim persoane? <sub>`3-civica-ce-inseamna-persoana`</sub> → 🎬 `cl3-civica-persoana`
+- [x] Persoana mea și persoana lui/ei: asemănări și deosebiri <sub>`3-civica-persoana-mea-persoana-lui`</sub> → 🎬 `cl3-civica-eu-si-celalalt`
 
 **Trăsături morale ale persoanei**
 
-- [ ] Bunătatea opusă răutății <sub>`3-civica-bunatatea`</sub>
-- [ ] Respectul opus lipsei de respect <sub>`3-civica-respectul`</sub>
-- [ ] Sinceritatea opusă nesincerității <sub>`3-civica-sinceritatea`</sub>
-- [ ] Curajul opus lașității <sub>`3-civica-curajul`</sub>
-- [ ] Modestia opusă lipsei de modestie <sub>`3-civica-modestia`</sub>
-- [ ] Încrederea în sine și în ceilalți <sub>`3-civica-increderea`</sub>
+- [x] Bunătatea opusă răutății <sub>`3-civica-bunatatea`</sub> → 🎬 `cl3-civica-bunatatea`
+- [x] Respectul opus lipsei de respect <sub>`3-civica-respectul`</sub> → 🎬 `cl3-civica-respectul`
+- [x] Sinceritatea opusă nesincerității <sub>`3-civica-sinceritatea`</sub> → 🎬 `cl3-civica-sinceritatea`
+- [x] Curajul opus lașității <sub>`3-civica-curajul`</sub> → 🎬 `cl3-civica-curajul`
+- [x] Modestia opusă lipsei de modestie <sub>`3-civica-modestia`</sub> → 🎬 `cl3-civica-modestia`
+- [x] Încrederea în sine și în ceilalți <sub>`3-civica-increderea`</sub> → 🎬 `cl3-civica-increderea`
 
 **Raporturile noastre cu lucrurile**
 
-- [ ] Ce sunt lucrurile? De ce avem nevoie de lucruri <sub>`3-civica-lucrurile-nevoia-de-lucruri`</sub>
-- [ ] Lucrurile care ne exprimă: haine, jucării, cărți, colecții, camera mea <sub>`3-civica-lucrurile-care-ne-exprima`</sub>
-- [ ] Proprietatea. Grijă sau neglijență față de lucruri <sub>`3-civica-grija-fata-de-lucruri`</sub>
+- [x] Ce sunt lucrurile? De ce avem nevoie de lucruri <sub>`3-civica-lucrurile-nevoia-de-lucruri`</sub> → 🎬 `cl3-civica-lucrurile`
+- [x] Lucrurile care ne exprimă: haine, jucării, cărți, colecții, camera mea <sub>`3-civica-lucrurile-care-ne-exprima`</sub> → 🎬 `cl3-civica-lucruri-ne-exprima`
+- [x] Proprietatea. Grijă sau neglijență față de lucruri <sub>`3-civica-grija-fata-de-lucruri`</sub> → 🎬 `cl3-civica-grija-lucruri`
 
 **Raporturile noastre cu animalele și plantele**
 
-- [ ] Ce sunt animalele și plantele? De ce avem nevoie de ele <sub>`3-civica-plante-animale-nevoia`</sub>
-- [ ] Cum ne purtăm cu plantele și animalele: grijă, delicatețe, compasiune, respect <sub>`3-civica-atitudini-plante-animale`</sub>
+- [x] Ce sunt animalele și plantele? De ce avem nevoie de ele <sub>`3-civica-plante-animale-nevoia`</sub> → 🎬 `cl3-civica-plante-animale`
+- [x] Cum ne purtăm cu plantele și animalele: grijă, delicatețe, compasiune, respect <sub>`3-civica-atitudini-plante-animale`</sub> → 🎬 `cl3-civica-ocrotim-vietuitoare`
 
 **Raporturile noastre cu ceilalți oameni**
 
 - [x] Grupurile din care fac parte: familia, prietenii, grupul de joacă, clasa <sub>`3-civica-grupuri-mici`</sub> → 🎬 `civica-prietenia`
 - [x] Relațiile dintre membrii unui grup. Cooperarea <sub>`3-civica-relatii-in-grup`</sub> → 🎬 `civica-prietenia`
-- [ ] Regulile grupului: drepturi și îndatoriri. Regulamentul clasei <sub>`3-civica-reguli-drepturi-indatoriri`</sub>
+- [x] Regulile grupului: drepturi și îndatoriri. Regulamentul clasei <sub>`3-civica-reguli-drepturi-indatoriri`</sub> → 🎬 `cl3-civica-regulile-clasei`
 
 ### Clasa a III-a · Limba modernă
 
-0/14 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://media.hotnews.ro/assets/document/2015/01/15/19107164-0.pdf)
+0/14 gata · 14 în lucru · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://media.hotnews.ro/assets/document/2015/01/15/19107164-0.pdf)
 
 **Numere și ora**
 
-- [ ] Numerele: le auzim, le recunoaștem, le spunem <sub>`3-limba-moderna-numerele`</sub>
-- [ ] Cât este ceasul? Spunem ora <sub>`3-limba-moderna-cat-este-ceasul`</sub>
+- [ ] 🟡 Numerele: le auzim, le recunoaștem, le spunem <sub>`3-limba-moderna-numerele`</sub> → 🎬 `cl3-engleza-numerele`
+- [ ] 🟡 Cât este ceasul? Spunem ora <sub>`3-limba-moderna-cat-este-ceasul`</sub> → 🎬 `cl3-engleza-ceasul`
 
 **Cumpărături și îmbrăcăminte**
 
-- [ ] La magazin: cerem un produs <sub>`3-limba-moderna-la-magazin`</sub>
-- [ ] Cât costă? Prețuri și bani <sub>`3-limba-moderna-cat-costa`</sub>
-- [ ] Hainele mele: îmbrăcămintea și culorile <sub>`3-limba-moderna-imbracamintea`</sub>
-- [ ] Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc) <sub>`3-limba-moderna-imi-place-nu-imi-place`</sub>
+- [ ] 🟡 La magazin: cerem un produs <sub>`3-limba-moderna-la-magazin`</sub> → 🎬 `cl3-engleza-la-magazin`
+- [ ] 🟡 Cât costă? Prețuri și bani <sub>`3-limba-moderna-cat-costa`</sub> → 🎬 `cl3-engleza-cat-costa`
+- [ ] 🟡 Hainele mele: îmbrăcămintea și culorile <sub>`3-limba-moderna-imbracamintea`</sub> → 🎬 `cl3-engleza-hainele`
+- [ ] 🟡 Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc) <sub>`3-limba-moderna-imi-place-nu-imi-place`</sub> → 🎬 `cl3-engleza-imi-place`
 
 **Familia și sărbătorile**
 
-- [ ] Familia mea: al meu, a mea (exprimarea posesiei) <sub>`3-limba-moderna-familia-mea`</sub>
-- [ ] Sărbători în familie: ziua de naștere și Crăciunul <sub>`3-limba-moderna-sarbatori-in-familie`</sub>
-- [ ] Scriem o felicitare <sub>`3-limba-moderna-felicitarea`</sub>
+- [ ] 🟡 Familia mea: al meu, a mea (exprimarea posesiei) <sub>`3-limba-moderna-familia-mea`</sub> → 🎬 `cl3-engleza-familia`
+- [ ] 🟡 Sărbători în familie: ziua de naștere și Crăciunul <sub>`3-limba-moderna-sarbatori-in-familie`</sub> → 🎬 `cl3-engleza-sarbatori`
+- [ ] 🟡 Scriem o felicitare <sub>`3-limba-moderna-felicitarea`</sub> → 🎬 `cl3-engleza-felicitarea`
 
 **Persoane și personaje**
 
-- [ ] Descriem o persoană: prietenul, colegul de bancă <sub>`3-limba-moderna-descriem-o-persoana`</sub>
-- [ ] Personaje de poveste: cine sunt, cum arată <sub>`3-limba-moderna-personaje-de-poveste`</sub>
-- [ ] Personaje din desene animate: urmărim și înțelegem <sub>`3-limba-moderna-personaje-din-filme`</sub>
+- [ ] 🟡 Descriem o persoană: prietenul, colegul de bancă <sub>`3-limba-moderna-descriem-o-persoana`</sub> → 🎬 `cl3-engleza-descriem`
+- [ ] 🟡 Personaje de poveste: cine sunt, cum arată <sub>`3-limba-moderna-personaje-de-poveste`</sub> → 🎬 `cl3-engleza-personaje-poveste`
+- [ ] 🟡 Personaje din desene animate: urmărim și înțelegem <sub>`3-limba-moderna-personaje-din-filme`</sub> → 🎬 `cl3-engleza-desene-animate`
 
 **Mesaje scrise din viața de zi cu zi**
 
-- [ ] Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator <sub>`3-limba-moderna-indicatoare-comenzi`</sub>
-- [ ] Mesaje scurte de la prieteni: SMS și e-mail <sub>`3-limba-moderna-mesaje-scurte`</sub>
+- [ ] 🟡 Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator <sub>`3-limba-moderna-indicatoare-comenzi`</sub> → 🎬 `cl3-engleza-indicatoare`
+- [ ] 🟡 Mesaje scurte de la prieteni: SMS și e-mail <sub>`3-limba-moderna-mesaje-scurte`</sub> → 🎬 `cl3-engleza-mesaje`
 
 ### Clasa a III-a · Arte vizuale și abilități practice
 
-1/17 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf)
+17/17 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf)
 
 **Comunicarea prin imagini**
 
-- [ ] Comunicăm prin imagini: afișe, pliante, reclame <sub>`3-arte-comunicare-prin-imagine`</sub>
-- [ ] Patrimoniul local: construcții, port, obiceiuri <sub>`3-arte-patrimoniu-local`</sub>
+- [x] Comunicăm prin imagini: afișe, pliante, reclame <sub>`3-arte-comunicare-prin-imagine`</sub> → 🎬 `cl3-arte-comunicare`
+- [x] Patrimoniul local: construcții, port, obiceiuri <sub>`3-arte-patrimoniu-local`</sub> → 🎬 `cl3-arte-patrimoniu`
 
 **Desen**
 
-- [ ] Linia expresivă: trasare, hașurare, schițe <sub>`3-arte-linia-expresiva`</sub>
+- [x] Linia expresivă: trasare, hașurare, schițe <sub>`3-arte-linia-expresiva`</sub> → 🎬 `cl3-arte-linia-expresiva`
 
 **Culoarea**
 
 - [x] Culorile primare și culorile binare <sub>`3-arte-culori-primare-binare`</sub> → 🎬 `arte-culori`
-- [ ] Culori calde și culori reci <sub>`3-arte-culori-calde-reci`</sub>
-- [ ] Nuanțe și tonuri; griuri colorate și neutre <sub>`3-arte-nuante-tonuri-griuri`</sub>
-- [ ] Transparență și opacitate: acuarelă, guașă, tempera <sub>`3-arte-transparenta-opacitate`</sub>
-- [ ] Forme spontane și dirijate: fuzionare, curgere, stropire, jet de aer, sfoară colorată <sub>`3-arte-forme-spontane`</sub>
-- [ ] Monotipia și tehnica batik <sub>`3-arte-monotipie-batik`</sub>
+- [x] Culori calde și culori reci <sub>`3-arte-culori-calde-reci`</sub> → 🎬 `cl3-arte-calde-reci`
+- [x] Nuanțe și tonuri; griuri colorate și neutre <sub>`3-arte-nuante-tonuri-griuri`</sub> → 🎬 `cl3-arte-nuante-tonuri`
+- [x] Transparență și opacitate: acuarelă, guașă, tempera <sub>`3-arte-transparenta-opacitate`</sub> → 🎬 `cl3-arte-transparenta`
+- [x] Forme spontane și dirijate: fuzionare, curgere, stropire, jet de aer, sfoară colorată <sub>`3-arte-forme-spontane`</sub> → 🎬 `cl3-arte-forme-spontane`
+- [x] Monotipia și tehnica batik <sub>`3-arte-monotipie-batik`</sub> → 🎬 `cl3-arte-monotipie-batik`
 
 **Texturi și modelaj**
 
-- [ ] Texturi de suprafață: cum se simt și cum arată lucrurile <sub>`3-arte-texturi`</sub>
-- [ ] Modelaj: volum, plan, linie <sub>`3-arte-modelaj-volum-plan`</sub>
+- [x] Texturi de suprafață: cum se simt și cum arată lucrurile <sub>`3-arte-texturi`</sub> → 🎬 `cl3-arte-texturi`
+- [x] Modelaj: volum, plan, linie <sub>`3-arte-modelaj-volum-plan`</sub> → 🎬 `cl3-arte-modelaj`
 
 **Machete și modele**
 
-- [ ] Hârtia: origami, tangram, quilling, colaj <sub>`3-arte-origami-tangram-quilling`</sub>
-- [ ] Materiale textile: tăiere, croire, coasere, împletire <sub>`3-arte-textile-croire-coasere`</sub>
-- [ ] Obiecte noi din materiale reciclabile <sub>`3-arte-reciclare-creativa`</sub>
-- [ ] Decorăm tricouri, sacoșe și ceramică <sub>`3-arte-decoram-textil-ceramica`</sub>
-- [ ] Casa pe care mi-aș dori-o; decoruri pentru serbare <sub>`3-arte-casa-mea-decoruri`</sub>
+- [x] Hârtia: origami, tangram, quilling, colaj <sub>`3-arte-origami-tangram-quilling`</sub> → 🎬 `cl3-arte-hartia`
+- [x] Materiale textile: tăiere, croire, coasere, împletire <sub>`3-arte-textile-croire-coasere`</sub> → 🎬 `cl3-arte-textile`
+- [x] Obiecte noi din materiale reciclabile <sub>`3-arte-reciclare-creativa`</sub> → 🎬 `cl3-arte-reciclare`
+- [x] Decorăm tricouri, sacoșe și ceramică <sub>`3-arte-decoram-textil-ceramica`</sub> → 🎬 `cl3-arte-decoram`
+- [x] Casa pe care mi-aș dori-o; decoruri pentru serbare <sub>`3-arte-casa-mea-decoruri`</sub> → 🎬 `cl3-arte-casa-decoruri`
 
 **Foto**
 
-- [ ] Fotografia: forma, lumina și culoarea <sub>`3-arte-foto-forma-lumina-culoare`</sub>
+- [x] Fotografia: forma, lumina și culoarea <sub>`3-arte-foto-forma-lumina-culoare`</sub> → 🎬 `cl3-arte-foto`
 
 ### Clasa a III-a · Muzică și mișcare
 
-0/10 gata · 1 oră/săptămână · [Anexa la OMEN nr. 5003/02.12.2014 (copie a variantei publicate în octombrie 2014)](https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf)
+10/10 gata · 1 oră/săptămână · [Anexa la OMEN nr. 5003/02.12.2014 (copie a variantei publicate în octombrie 2014)](https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf)
 
 **Înălțimea și durata sunetelor**
 
-- [ ] Sunete înalte și joase, lungi și scurte în cântece <sub>`3-muzica-inalt-jos-lung-scurt`</sub>
+- [x] Sunete înalte și joase, lungi și scurte în cântece <sub>`3-muzica-inalt-jos-lung-scurt`</sub> → 🎬 `cl3-muzica-inalt-jos-lung-scurt`
 
 **Notația muzicală**
 
-- [ ] Notele muzicale: cântecul notelor <sub>`3-muzica-notele`</sub>
-- [ ] Portativul, cheia sol și notele de la do1 la do2 <sub>`3-muzica-portativul`</sub>
-- [ ] Citim notele unui cântec cunoscut <sub>`3-muzica-citim-notele`</sub>
+- [x] Notele muzicale: cântecul notelor <sub>`3-muzica-notele`</sub> → 🎬 `cl3-muzica-notele`
+- [x] Portativul, cheia sol și notele de la do1 la do2 <sub>`3-muzica-portativul`</sub> → 🎬 `cl3-muzica-portativul`
+- [x] Citim notele unui cântec cunoscut <sub>`3-muzica-citim-notele`</sub> → 🎬 `cl3-muzica-citim-notele`
 
 **Cântecul și interpretarea**
 
-- [ ] Strofa și refrenul <sub>`3-muzica-strofa-refren`</sub>
-- [ ] Cântăm cu acompaniament: percuție corporală și orchestra de jucării <sub>`3-muzica-cantam-cu-acompaniament`</sub>
+- [x] Strofa și refrenul <sub>`3-muzica-strofa-refren`</sub> → 🎬 `cl3-muzica-strofa-refren`
+- [x] Cântăm cu acompaniament: percuție corporală și orchestra de jucării <sub>`3-muzica-cantam-cu-acompaniament`</sub> → 🎬 `cl3-muzica-cantam-cu-acompaniament`
 
 **Ascultăm muzică**
 
-- [ ] Ascultăm muzică: lent sau rapid, tare sau încet, ce instrument cântă <sub>`3-muzica-ascultam-diferente`</sub>
-- [ ] Ce simțim când ascultăm muzică <sub>`3-muzica-emotii-muzica`</sub>
-- [ ] Folclorul copiilor și colindele <sub>`3-muzica-folclor-colinde`</sub>
+- [x] Ascultăm muzică: lent sau rapid, tare sau încet, ce instrument cântă <sub>`3-muzica-ascultam-diferente`</sub> → 🎬 `cl3-muzica-ascultam-diferente`
+- [x] Ce simțim când ascultăm muzică <sub>`3-muzica-emotii-muzica`</sub> → 🎬 `cl3-muzica-emotii-muzica`
+- [x] Folclorul copiilor și colindele <sub>`3-muzica-folclor-colinde`</sub> → 🎬 `cl3-muzica-folclor-colinde`
 
 **Dansul**
 
-- [ ] Dansuri populare: hora lentă, Ciuleandra, Brașoveanca <sub>`3-muzica-dansuri-populare`</sub>
+- [x] Dansuri populare: hora lentă, Ciuleandra, Brașoveanca <sub>`3-muzica-dansuri-populare`</sub> → 🎬 `cl3-muzica-dansuri-populare`
 
 ### Clasa a III-a · Educație fizică
 
-0/27 gata · 1 în lucru · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf)
+27/27 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf)
 
 **Organizarea lecției de educație fizică**
 
-- [ ] 🟡 Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană <sub>`3-educatie-fizica-formatii-aliniere`</sub> → 🎬 `cl3-sport-formatii-aliniere`
-- [ ] Comenzile lecției: „Drepți!”, „Pe loc repaus!”, raportul, întoarcerile și coloana de gimnastică <sub>`3-educatie-fizica-comenzi-drepti-repaus`</sub>
+- [x] Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană <sub>`3-educatie-fizica-formatii-aliniere`</sub> → 🎬 `cl3-sport-formatii-aliniere`
+- [x] Comenzile lecției: „Drepți!”, „Pe loc repaus!”, raportul, întoarcerile și coloana de gimnastică <sub>`3-educatie-fizica-comenzi-drepti-repaus`</sub> → 🎬 `cl3-sport-comenzi-drepti-repaus`
 
 **Igiena și pregătirea pentru efort**
 
-- [ ] Echipamentul sportiv și trusa de igienă personală <sub>`3-educatie-fizica-trusa-igiena-echipament`</sub>
-- [ ] Igiena înainte, în timpul și după ora de sport (corpul, materialele, sala) <sub>`3-educatie-fizica-igiena-inainte-dupa-efort`</sub>
-- [ ] Soarele, aerul și apa: călirea organismului și echiparea după vreme <sub>`3-educatie-fizica-calirea-organismului`</sub>
-- [ ] Încălzirea și respirația în efort <sub>`3-educatie-fizica-incalzirea-respiratia`</sub>
+- [x] Echipamentul sportiv și trusa de igienă personală <sub>`3-educatie-fizica-trusa-igiena-echipament`</sub> → 🎬 `cl3-sport-trusa-igiena-echipament`
+- [x] Igiena înainte, în timpul și după ora de sport (corpul, materialele, sala) <sub>`3-educatie-fizica-igiena-inainte-dupa-efort`</sub> → 🎬 `cl3-sport-igiena-inainte-dupa-efort`
+- [x] Soarele, aerul și apa: călirea organismului și echiparea după vreme <sub>`3-educatie-fizica-calirea-organismului`</sub> → 🎬 `cl3-sport-calirea-organismului`
+- [x] Încălzirea și respirația în efort <sub>`3-educatie-fizica-incalzirea-respiratia`</sub> → 🎬 `cl3-sport-incalzirea-respiratia`
 
 **Corpul meu: postură și dezvoltare armonioasă**
 
-- [ ] Postura corectă: pozițiile de bază (stând, stând depărtat, pe genunchi, așezat, culcat) și abaterile de la ea <sub>`3-educatie-fizica-postura-corecta`</sub>
-- [ ] Exerciții corective și gimnastica de înviorare de fiecare zi <sub>`3-educatie-fizica-exercitii-corective-inviorare`</sub>
-- [ ] Jurnalul meu de sănătate: înălțimea, greutatea, pulsul și respirația <sub>`3-educatie-fizica-jurnalul-personal`</sub>
+- [x] Postura corectă: pozițiile de bază (stând, stând depărtat, pe genunchi, așezat, culcat) și abaterile de la ea <sub>`3-educatie-fizica-postura-corecta`</sub> → 🎬 `cl3-sport-postura-corecta`
+- [x] Exerciții corective și gimnastica de înviorare de fiecare zi <sub>`3-educatie-fizica-exercitii-corective-inviorare`</sub> → 🎬 `cl3-sport-exercitii-corective-inviorare`
+- [x] Jurnalul meu de sănătate: înălțimea, greutatea, pulsul și respirația <sub>`3-educatie-fizica-jurnalul-personal`</sub> → 🎬 `cl3-sport-jurnalul-personal`
 
 **Calitățile motrice**
 
-- [ ] Viteza: de reacție, de execuție și de deplasare <sub>`3-educatie-fizica-viteza`</sub>
-- [ ] Îndemânarea: coordonare, ambidextrie, echilibru <sub>`3-educatie-fizica-indemanarea-echilibrul`</sub>
-- [ ] Forța, rezistența și mobilitatea corpului <sub>`3-educatie-fizica-forta-rezistenta-mobilitatea`</sub>
+- [x] Viteza: de reacție, de execuție și de deplasare <sub>`3-educatie-fizica-viteza`</sub> → 🎬 `cl3-sport-viteza`
+- [x] Îndemânarea: coordonare, ambidextrie, echilibru <sub>`3-educatie-fizica-indemanarea-echilibrul`</sub> → 🎬 `cl3-sport-indemanarea-echilibrul`
+- [x] Forța, rezistența și mobilitatea corpului <sub>`3-educatie-fizica-forta-rezistenta-mobilitatea`</sub> → 🎬 `cl3-sport-forta-rezistenta-mobilitatea`
 
 **Deprinderile motrice fundamentale**
 
-- [ ] Mersul, alergarea și săritura: variante corecte <sub>`3-educatie-fizica-mers-alergare-saritura`</sub>
-- [ ] Escaladarea, cățărarea și târârea în siguranță <sub>`3-educatie-fizica-escaladare-catarare-tarare`</sub>
-- [ ] Aruncarea, lovirea și prinderea obiectelor <sub>`3-educatie-fizica-aruncare-prindere`</sub>
-- [ ] Parcursuri aplicative și ștafete pe echipe <sub>`3-educatie-fizica-parcursuri-stafete`</sub>
+- [x] Mersul, alergarea și săritura: variante corecte <sub>`3-educatie-fizica-mers-alergare-saritura`</sub> → 🎬 `cl3-sport-mers-alergare-saritura`
+- [x] Escaladarea, cățărarea și târârea în siguranță <sub>`3-educatie-fizica-escaladare-catarare-tarare`</sub> → 🎬 `cl3-sport-escaladare-catarare-tarare`
+- [x] Aruncarea, lovirea și prinderea obiectelor <sub>`3-educatie-fizica-aruncare-prindere`</sub> → 🎬 `cl3-sport-aruncare-lovire-prindere`
+- [x] Parcursuri aplicative și ștafete pe echipe <sub>`3-educatie-fizica-parcursuri-stafete`</sub> → 🎬 `cl3-sport-stafete-pe-echipe`
 
 **Atletism**
 
-- [ ] Școala alergării: alergarea de viteză cu start din picioare și alergarea de rezistență <sub>`3-educatie-fizica-atletism-alergare`</sub>
-- [ ] Săritura în lungime cu elan (procedeul ghemuit) și aruncarea mingii de oină <sub>`3-educatie-fizica-atletism-saritura-aruncare`</sub>
+- [x] Școala alergării: alergarea de viteză cu start din picioare și alergarea de rezistență <sub>`3-educatie-fizica-atletism-alergare`</sub> → 🎬 `cl3-sport-scoala-alergarii`
+- [x] Săritura în lungime cu elan (procedeul ghemuit) și aruncarea mingii de oină <sub>`3-educatie-fizica-atletism-saritura-aruncare`</sub> → 🎬 `cl3-sport-saritura-lungime-oina`
 
 **Gimnastică**
 
-- [ ] Gimnastică acrobatică: cumpăna, semisfoara, podul de jos, stând pe omoplați <sub>`3-educatie-fizica-gimnastica-acrobatica`</sub>
-- [ ] Rulări și rostogoliri înainte și înapoi <sub>`3-educatie-fizica-rostogoliri`</sub>
-- [ ] Gimnastică ritmică și aerobică pe muzică <sub>`3-educatie-fizica-gimnastica-ritmica-aerobica`</sub>
+- [x] Gimnastică acrobatică: cumpăna, semisfoara, podul de jos, stând pe omoplați <sub>`3-educatie-fizica-gimnastica-acrobatica`</sub> → 🎬 `cl3-sport-cumpana-pod-lumanare`
+- [x] Rulări și rostogoliri înainte și înapoi <sub>`3-educatie-fizica-rostogoliri`</sub> → 🎬 `cl3-sport-rostogoliri-inainte-inapoi`
+- [x] Gimnastică ritmică și aerobică pe muzică <sub>`3-educatie-fizica-gimnastica-ritmica-aerobica`</sub> → 🎬 `cl3-sport-ritmica-aerobica-coregrafie`
 
 **Jocuri sportive și reguli**
 
-- [ ] Jocurile cu mingea: minibaschet, minifotbal, minihandbal – reguli de bază <sub>`3-educatie-fizica-jocuri-sportive-minge`</sub>
-- [ ] Sporturi cu racheta și sporturi de sezon <sub>`3-educatie-fizica-sporturi-racheta-sezon`</sub>
-- [ ] Arbitrul și semnalele lui; regulile jocului <sub>`3-educatie-fizica-semnalele-arbitrului`</sub>
+- [x] Jocurile cu mingea: minibaschet, minifotbal, minihandbal – reguli de bază <sub>`3-educatie-fizica-jocuri-sportive-minge`</sub> → 🎬 `cl3-sport-jocuri-minge-atac-aparare`
+- [x] Sporturi cu racheta și sporturi de sezon <sub>`3-educatie-fizica-sporturi-racheta-sezon`</sub> → 🎬 `cl3-sport-racheta-si-sezon`
+- [x] Arbitrul și semnalele lui; regulile jocului <sub>`3-educatie-fizica-semnalele-arbitrului`</sub> → 🎬 `cl3-sport-arbitrul-semnale`
 
 **Împreună în echipă**
 
-- [ ] Ne ajutăm: sprijinul colegului la exerciții <sub>`3-educatie-fizica-ajutor-cooperare`</sub>
-- [ ] Căpitan, arbitru, starter, coechipier: roluri în lecție <sub>`3-educatie-fizica-roluri-in-echipa`</sub>
-- [ ] Emoții în întreceri: câștig, pierd, îmi încurajez colegii <sub>`3-educatie-fizica-emotii-incurajare`</sub>
+- [x] Ne ajutăm: sprijinul colegului la exerciții <sub>`3-educatie-fizica-ajutor-cooperare`</sub> → 🎬 `cl3-sport-ajutor-coleg`
+- [x] Căpitan, arbitru, starter, coechipier: roluri în lecție <sub>`3-educatie-fizica-roluri-in-echipa`</sub> → 🎬 `cl3-sport-roluri-lectie`
+- [x] Emoții în întreceri: câștig, pierd, îmi încurajez colegii <sub>`3-educatie-fizica-emotii-incurajare`</sub> → 🎬 `cl3-sport-emotii-intreceri`
 
 ### Clasa a III-a · Joc și mișcare
 
-0/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/JOC%20SI%20MISCARE%20III%20IV%202014.pdf)
+9/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/JOC%20SI%20MISCARE%20III%20IV%202014.pdf)
 
 **Jocuri cu deprinderi motrice**
 
-- [ ] Jocuri și ștafete cu mers și alergare (Vizitiul și căluțul, Șoarecele și pisica, Poșta merge) <sub>`3-joc-miscare-mers-alergare`</sub>
-- [ ] Jocuri cu sărituri și coardă (Elasticul, Ferește-ți picioarele) <sub>`3-joc-miscare-sarituri-coarda`</sub>
-- [ ] Jocuri de aruncare și prindere (Suveica dublă, Țintașii iscusiți, Ciobanul își apără oile) <sub>`3-joc-miscare-aruncare-prindere`</sub>
-- [ ] Trasee aplicative: tracțiune, împingere, cățărare (Derdelușul, Toboganul) <sub>`3-joc-miscare-trasee-aplicative`</sub>
-- [ ] Jocuri pentru viteză, forță, rezistență, inimă și respirație (Nu te lăsa frate, Uliul și porumbeii) <sub>`3-joc-miscare-viteza-forta-rezistenta`</sub>
-- [ ] Jocuri de orientare în spațiu și ritm (Ocupă locul, Cercurile zburătoare) <sub>`3-joc-miscare-orientare-spatiu-ritm`</sub>
+- [x] Jocuri și ștafete cu mers și alergare (Vizitiul și căluțul, Șoarecele și pisica, Poșta merge) <sub>`3-joc-miscare-mers-alergare`</sub> → 🎬 `cl3-joc-mers-alergare`
+- [x] Jocuri cu sărituri și coardă (Elasticul, Ferește-ți picioarele) <sub>`3-joc-miscare-sarituri-coarda`</sub> → 🎬 `cl3-joc-sarituri-coarda`
+- [x] Jocuri de aruncare și prindere (Suveica dublă, Țintașii iscusiți, Ciobanul își apără oile) <sub>`3-joc-miscare-aruncare-prindere`</sub> → 🎬 `cl3-joc-aruncare-prindere`
+- [x] Trasee aplicative: tracțiune, împingere, cățărare (Derdelușul, Toboganul) <sub>`3-joc-miscare-trasee-aplicative`</sub> → 🎬 `cl3-joc-trasee-aplicative`
+- [x] Jocuri pentru viteză, forță, rezistență, inimă și respirație (Nu te lăsa frate, Uliul și porumbeii) <sub>`3-joc-miscare-viteza-forta-rezistenta`</sub> → 🎬 `cl3-joc-viteza-forta-rezistenta`
+- [x] Jocuri de orientare în spațiu și ritm (Ocupă locul, Cercurile zburătoare) <sub>`3-joc-miscare-orientare-spatiu-ritm`</sub> → 🎬 `cl3-joc-orientare-spatiu-ritm`
 
 **Comunicare și lucru în echipă**
 
-- [ ] Comunicăm în joc prin gesturi, semne și semnale; ne sprijinim colegii <sub>`3-joc-miscare-comunicare-semnale-sprijin`</sub>
-- [ ] Căpitan, arbitru, starter: regulile echipei; acceptăm victoria și înfrângerea <sub>`3-joc-miscare-roluri-victorie-infrangere`</sub>
+- [x] Comunicăm în joc prin gesturi, semne și semnale; ne sprijinim colegii <sub>`3-joc-miscare-comunicare-semnale-sprijin`</sub> → 🎬 `cl3-joc-comunicare-semnale`
+- [x] Căpitan, arbitru, starter: regulile echipei; acceptăm victoria și înfrângerea <sub>`3-joc-miscare-roluri-victorie-infrangere`</sub> → 🎬 `cl3-joc-roluri-victorie`
 
 **Mișcare în timpul liber**
 
-- [ ] Jocuri în aer liber, în timpul liber și în excursii <sub>`3-joc-miscare-joc-in-aer-liber`</sub>
+- [x] Jocuri în aer liber, în timpul liber și în excursii <sub>`3-joc-miscare-joc-in-aer-liber`</sub> → 🎬 `cl3-joc-in-aer-liber`
 
 ### Clasa a IV-a · Limba și literatura română
 
@@ -2911,8 +2911,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-cuvinte-ia-ie-ua`
 - `cl1-cuvinte-oa-ea`
 - `cl1-date-colectare`
-- `cl1-dialog-desene-animate`
-- `cl1-dialog-strada-igiena`
 - `cl1-dp-bun-prieten`
 - `cl1-dp-comunicam-fara-cuvinte`
 - `cl1-dp-de-ce-invat`
@@ -2934,13 +2932,10 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-leul-banul`
 - `cl1-linia-de-dialog`
 - `cl1-literele-b-f`
-- `cl1-literele-e-i`
 - `cl1-literele-g-h`
 - `cl1-literele-j-x`
 - `cl1-literele-k-q-w-y`
 - `cl1-literele-l-s`
-- `cl1-literele-m-a`
-- `cl1-literele-n-u`
 - `cl1-literele-o-a`
 - `cl1-literele-r-c`
 - `cl1-literele-s-i-a`
@@ -2968,14 +2963,9 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-pagina-caietului`
 - `cl1-partile-plantei`
 - `cl1-plamanii-stomacul`
-- `cl1-povestim-intamplari`
 - `cl1-pozitii-interior-exterior`
 - `cl1-proba`
 - `cl1-probleme-doua-operatii`
-- `cl1-reguli-de-vorbire`
-- `cl1-repovestim`
-- `cl1-rugamintea-parerea`
-- `cl1-salutam-ne-prezentam`
 - `cl1-scheletul`
 - `cl1-schimburi-100`
 - `cl1-scrierea-imaginativa`
@@ -3003,8 +2993,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-sport-racheta-anotimpuri`
 - `cl1-sport-ritmica-aerobica`
 - `cl1-sport-viteza-de-reactie`
-- `cl1-sunete-care-se-canta`
-- `cl1-sunetele-cuvantului`
 - `cl1-sunetul`
 - `cl1-surse-energie`
 - `cl1-termen-necunoscut`
@@ -3171,6 +3159,22 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-afisul`
 - `cl3-animalele-reactioneaza`
 - `cl3-apa-aer-sol`
+- `cl3-arte-calde-reci`
+- `cl3-arte-casa-decoruri`
+- `cl3-arte-comunicare`
+- `cl3-arte-decoram`
+- `cl3-arte-forme-spontane`
+- `cl3-arte-foto`
+- `cl3-arte-hartia`
+- `cl3-arte-linia-expresiva`
+- `cl3-arte-modelaj`
+- `cl3-arte-monotipie-batik`
+- `cl3-arte-nuante-tonuri`
+- `cl3-arte-patrimoniu`
+- `cl3-arte-reciclare`
+- `cl3-arte-textile`
+- `cl3-arte-texturi`
+- `cl3-arte-transparenta`
 - `cl3-banii`
 - `cl3-capat-de-rand`
 - `cl3-cartea-mea`
@@ -3179,6 +3183,20 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-cererea`
 - `cl3-cifre-romane`
 - `cl3-circuitul-apei`
+- `cl3-civica-bunatatea`
+- `cl3-civica-curajul`
+- `cl3-civica-eu-si-celalalt`
+- `cl3-civica-grija-lucruri`
+- `cl3-civica-increderea`
+- `cl3-civica-lucruri-ne-exprima`
+- `cl3-civica-lucrurile`
+- `cl3-civica-modestia`
+- `cl3-civica-ocrotim-vietuitoare`
+- `cl3-civica-persoana`
+- `cl3-civica-plante-animale`
+- `cl3-civica-regulile-clasei`
+- `cl3-civica-respectul`
+- `cl3-civica-sinceritatea`
 - `cl3-comparare-10000`
 - `cl3-comparare-fractii`
 - `cl3-compunere-probleme`
@@ -3209,6 +3227,15 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-instructiuni`
 - `cl3-interactiuni`
 - `cl3-invitatia`
+- `cl3-joc-aruncare-prindere`
+- `cl3-joc-comunicare-semnale`
+- `cl3-joc-in-aer-liber`
+- `cl3-joc-mers-alergare`
+- `cl3-joc-orientare-spatiu-ritm`
+- `cl3-joc-roluri-victorie`
+- `cl3-joc-sarituri-coarda`
+- `cl3-joc-trasee-aplicative`
+- `cl3-joc-viteza-forta-rezistenta`
 - `cl3-kilogramul`
 - `cl3-linii`
 - `cl3-litrul`
@@ -3220,6 +3247,16 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-mii-sute-zeci-unitati`
 - `cl3-miscare-repaus`
 - `cl3-miscarea-apei`
+- `cl3-muzica-ascultam-diferente`
+- `cl3-muzica-cantam-cu-acompaniament`
+- `cl3-muzica-citim-notele`
+- `cl3-muzica-dansuri-populare`
+- `cl3-muzica-emotii-muzica`
+- `cl3-muzica-folclor-colinde`
+- `cl3-muzica-inalt-jos-lung-scurt`
+- `cl3-muzica-notele`
+- `cl3-muzica-portativul`
+- `cl3-muzica-strofa-refren`
 - `cl3-nu-am-inteles`
 - `cl3-numar-necunoscut`
 - `cl3-numarul`
@@ -3250,6 +3287,33 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-sensul-cuvantului`
 - `cl3-simetrie`
 - `cl3-siruri-reguli`
+- `cl3-sport-ajutor-coleg`
+- `cl3-sport-arbitrul-semnale`
+- `cl3-sport-aruncare-lovire-prindere`
+- `cl3-sport-calirea-organismului`
+- `cl3-sport-comenzi-drepti-repaus`
+- `cl3-sport-cumpana-pod-lumanare`
+- `cl3-sport-emotii-intreceri`
+- `cl3-sport-escaladare-catarare-tarare`
+- `cl3-sport-exercitii-corective-inviorare`
+- `cl3-sport-formatii-aliniere`
+- `cl3-sport-forta-rezistenta-mobilitatea`
+- `cl3-sport-igiena-inainte-dupa-efort`
+- `cl3-sport-incalzirea-respiratia`
+- `cl3-sport-indemanarea-echilibrul`
+- `cl3-sport-jocuri-minge-atac-aparare`
+- `cl3-sport-jurnalul-personal`
+- `cl3-sport-mers-alergare-saritura`
+- `cl3-sport-postura-corecta`
+- `cl3-sport-racheta-si-sezon`
+- `cl3-sport-ritmica-aerobica-coregrafie`
+- `cl3-sport-roluri-lectie`
+- `cl3-sport-rostogoliri-inainte-inapoi`
+- `cl3-sport-saritura-lungime-oina`
+- `cl3-sport-scoala-alergarii`
+- `cl3-sport-stafete-pe-echipe`
+- `cl3-sport-trusa-igiena-echipament`
+- `cl3-sport-viteza`
 - `cl3-stari-de-agregare`
 - `cl3-stiu-vreau-am-invatat`
 - `cl3-tabelul-organizatorul`

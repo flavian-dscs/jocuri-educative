@@ -5125,14 +5125,18 @@
       {
        "id": "3-civica-ce-inseamna-persoana",
        "titlu": "Ce înseamnă să fim persoane?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-persoana"
+       ]
       },
       {
        "id": "3-civica-persoana-mea-persoana-lui",
        "titlu": "Persoana mea și persoana lui/ei: asemănări și deosebiri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-eu-si-celalalt"
+       ]
       }
      ]
     },
@@ -5143,38 +5147,50 @@
       {
        "id": "3-civica-bunatatea",
        "titlu": "Bunătatea opusă răutății",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-bunatatea"
+       ]
       },
       {
        "id": "3-civica-respectul",
        "titlu": "Respectul opus lipsei de respect",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-respectul"
+       ]
       },
       {
        "id": "3-civica-sinceritatea",
        "titlu": "Sinceritatea opusă nesincerității",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-sinceritatea"
+       ]
       },
       {
        "id": "3-civica-curajul",
        "titlu": "Curajul opus lașității",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-curajul"
+       ]
       },
       {
        "id": "3-civica-modestia",
        "titlu": "Modestia opusă lipsei de modestie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-modestia"
+       ]
       },
       {
        "id": "3-civica-increderea",
        "titlu": "Încrederea în sine și în ceilalți",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-increderea"
+       ]
       }
      ]
     },
@@ -5185,20 +5201,26 @@
       {
        "id": "3-civica-lucrurile-nevoia-de-lucruri",
        "titlu": "Ce sunt lucrurile? De ce avem nevoie de lucruri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-lucrurile"
+       ]
       },
       {
        "id": "3-civica-lucrurile-care-ne-exprima",
        "titlu": "Lucrurile care ne exprimă: haine, jucării, cărți, colecții, camera mea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-lucruri-ne-exprima"
+       ]
       },
       {
        "id": "3-civica-grija-fata-de-lucruri",
        "titlu": "Proprietatea. Grijă sau neglijență față de lucruri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-grija-lucruri"
+       ]
       }
      ]
     },
@@ -5209,14 +5231,18 @@
       {
        "id": "3-civica-plante-animale-nevoia",
        "titlu": "Ce sunt animalele și plantele? De ce avem nevoie de ele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-plante-animale"
+       ]
       },
       {
        "id": "3-civica-atitudini-plante-animale",
        "titlu": "Cum ne purtăm cu plantele și animalele: grijă, delicatețe, compasiune, respect",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-ocrotim-vietuitoare"
+       ]
       }
      ]
     },
@@ -5243,14 +5269,16 @@
       {
        "id": "3-civica-reguli-drepturi-indatoriri",
        "titlu": "Regulile grupului: drepturi și îndatoriri. Regulamentul clasei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-civica-regulile-clasei"
+       ]
       }
      ]
     }
    ],
    "total": 16,
-   "gata": 2,
+   "gata": 16,
    "lucru": 0
   },
   {
@@ -6161,14 +6189,18 @@
       {
        "id": "3-limba-moderna-numerele",
        "titlu": "Numerele: le auzim, le recunoaștem, le spunem",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-numerele"
+       ]
       },
       {
        "id": "3-limba-moderna-cat-este-ceasul",
        "titlu": "Cât este ceasul? Spunem ora",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-ceasul"
+       ]
       }
      ]
     },
@@ -6179,26 +6211,34 @@
       {
        "id": "3-limba-moderna-la-magazin",
        "titlu": "La magazin: cerem un produs",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-la-magazin"
+       ]
       },
       {
        "id": "3-limba-moderna-cat-costa",
        "titlu": "Cât costă? Prețuri și bani",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-cat-costa"
+       ]
       },
       {
        "id": "3-limba-moderna-imbracamintea",
        "titlu": "Hainele mele: îmbrăcămintea și culorile",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-hainele"
+       ]
       },
       {
        "id": "3-limba-moderna-imi-place-nu-imi-place",
        "titlu": "Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-imi-place"
+       ]
       }
      ]
     },
@@ -6209,20 +6249,26 @@
       {
        "id": "3-limba-moderna-familia-mea",
        "titlu": "Familia mea: al meu, a mea (exprimarea posesiei)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-familia"
+       ]
       },
       {
        "id": "3-limba-moderna-sarbatori-in-familie",
        "titlu": "Sărbători în familie: ziua de naștere și Crăciunul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-sarbatori"
+       ]
       },
       {
        "id": "3-limba-moderna-felicitarea",
        "titlu": "Scriem o felicitare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-felicitarea"
+       ]
       }
      ]
     },
@@ -6233,20 +6279,26 @@
       {
        "id": "3-limba-moderna-descriem-o-persoana",
        "titlu": "Descriem o persoană: prietenul, colegul de bancă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-descriem"
+       ]
       },
       {
        "id": "3-limba-moderna-personaje-de-poveste",
        "titlu": "Personaje de poveste: cine sunt, cum arată",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-personaje-poveste"
+       ]
       },
       {
        "id": "3-limba-moderna-personaje-din-filme",
        "titlu": "Personaje din desene animate: urmărim și înțelegem",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-desene-animate"
+       ]
       }
      ]
     },
@@ -6257,21 +6309,25 @@
       {
        "id": "3-limba-moderna-indicatoare-comenzi",
        "titlu": "Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-indicatoare"
+       ]
       },
       {
        "id": "3-limba-moderna-mesaje-scurte",
        "titlu": "Mesaje scurte de la prieteni: SMS și e-mail",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl3-engleza-mesaje"
+       ]
       }
      ]
     }
    ],
    "total": 14,
    "gata": 0,
-   "lucru": 0
+   "lucru": 14
   },
   {
    "clasa": 4,
@@ -6910,14 +6966,18 @@
       {
        "id": "3-arte-comunicare-prin-imagine",
        "titlu": "Comunicăm prin imagini: afișe, pliante, reclame",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-comunicare"
+       ]
       },
       {
        "id": "3-arte-patrimoniu-local",
        "titlu": "Patrimoniul local: construcții, port, obiceiuri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-patrimoniu"
+       ]
       }
      ]
     },
@@ -6928,8 +6988,10 @@
       {
        "id": "3-arte-linia-expresiva",
        "titlu": "Linia expresivă: trasare, hașurare, schițe",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-linia-expresiva"
+       ]
       }
      ]
     },
@@ -6948,32 +7010,42 @@
       {
        "id": "3-arte-culori-calde-reci",
        "titlu": "Culori calde și culori reci",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-calde-reci"
+       ]
       },
       {
        "id": "3-arte-nuante-tonuri-griuri",
        "titlu": "Nuanțe și tonuri; griuri colorate și neutre",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-nuante-tonuri"
+       ]
       },
       {
        "id": "3-arte-transparenta-opacitate",
        "titlu": "Transparență și opacitate: acuarelă, guașă, tempera",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-transparenta"
+       ]
       },
       {
        "id": "3-arte-forme-spontane",
        "titlu": "Forme spontane și dirijate: fuzionare, curgere, stropire, jet de aer, sfoară colorată",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-forme-spontane"
+       ]
       },
       {
        "id": "3-arte-monotipie-batik",
        "titlu": "Monotipia și tehnica batik",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-monotipie-batik"
+       ]
       }
      ]
     },
@@ -6984,14 +7056,18 @@
       {
        "id": "3-arte-texturi",
        "titlu": "Texturi de suprafață: cum se simt și cum arată lucrurile",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-texturi"
+       ]
       },
       {
        "id": "3-arte-modelaj-volum-plan",
        "titlu": "Modelaj: volum, plan, linie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-modelaj"
+       ]
       }
      ]
     },
@@ -7002,32 +7078,42 @@
       {
        "id": "3-arte-origami-tangram-quilling",
        "titlu": "Hârtia: origami, tangram, quilling, colaj",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-hartia"
+       ]
       },
       {
        "id": "3-arte-textile-croire-coasere",
        "titlu": "Materiale textile: tăiere, croire, coasere, împletire",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-textile"
+       ]
       },
       {
        "id": "3-arte-reciclare-creativa",
        "titlu": "Obiecte noi din materiale reciclabile",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-reciclare"
+       ]
       },
       {
        "id": "3-arte-decoram-textil-ceramica",
        "titlu": "Decorăm tricouri, sacoșe și ceramică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-decoram"
+       ]
       },
       {
        "id": "3-arte-casa-mea-decoruri",
        "titlu": "Casa pe care mi-aș dori-o; decoruri pentru serbare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-casa-decoruri"
+       ]
       }
      ]
     },
@@ -7038,14 +7124,16 @@
       {
        "id": "3-arte-foto-forma-lumina-culoare",
        "titlu": "Fotografia: forma, lumina și culoarea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-arte-foto"
+       ]
       }
      ]
     }
    ],
    "total": 17,
-   "gata": 1,
+   "gata": 17,
    "lucru": 0
   },
   {
@@ -7715,8 +7803,10 @@
       {
        "id": "3-muzica-inalt-jos-lung-scurt",
        "titlu": "Sunete înalte și joase, lungi și scurte în cântece",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-muzica-inalt-jos-lung-scurt"
+       ]
       }
      ]
     },
@@ -7727,20 +7817,26 @@
       {
        "id": "3-muzica-notele",
        "titlu": "Notele muzicale: cântecul notelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-muzica-notele"
+       ]
       },
       {
        "id": "3-muzica-portativul",
        "titlu": "Portativul, cheia sol și notele de la do1 la do2",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-muzica-portativul"
+       ]
       },
       {
        "id": "3-muzica-citim-notele",
        "titlu": "Citim notele unui cântec cunoscut",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-muzica-citim-notele"
+       ]
       }
      ]
     },
@@ -7751,14 +7847,18 @@
       {
        "id": "3-muzica-strofa-refren",
        "titlu": "Strofa și refrenul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-muzica-strofa-refren"
+       ]
       },
       {
        "id": "3-muzica-cantam-cu-acompaniament",
        "titlu": "Cântăm cu acompaniament: percuție corporală și orchestra de jucării",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-muzica-cantam-cu-acompaniament"
+       ]
       }
      ]
     },
@@ -7769,20 +7869,26 @@
       {
        "id": "3-muzica-ascultam-diferente",
        "titlu": "Ascultăm muzică: lent sau rapid, tare sau încet, ce instrument cântă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-muzica-ascultam-diferente"
+       ]
       },
       {
        "id": "3-muzica-emotii-muzica",
        "titlu": "Ce simțim când ascultăm muzică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-muzica-emotii-muzica"
+       ]
       },
       {
        "id": "3-muzica-folclor-colinde",
        "titlu": "Folclorul copiilor și colindele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-muzica-folclor-colinde"
+       ]
       }
      ]
     },
@@ -7793,14 +7899,16 @@
       {
        "id": "3-muzica-dansuri-populare",
        "titlu": "Dansuri populare: hora lentă, Ciuleandra, Brașoveanca",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-muzica-dansuri-populare"
+       ]
       }
      ]
     }
    ],
    "total": 10,
-   "gata": 0,
+   "gata": 10,
    "lucru": 0
   },
   {
@@ -8454,7 +8562,7 @@
       {
        "id": "3-educatie-fizica-formatii-aliniere",
        "titlu": "Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl3-sport-formatii-aliniere"
        ]
@@ -8462,8 +8570,10 @@
       {
        "id": "3-educatie-fizica-comenzi-drepti-repaus",
        "titlu": "Comenzile lecției: „Drepți!”, „Pe loc repaus!”, raportul, întoarcerile și coloana de gimnastică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-comenzi-drepti-repaus"
+       ]
       }
      ]
     },
@@ -8474,26 +8584,34 @@
       {
        "id": "3-educatie-fizica-trusa-igiena-echipament",
        "titlu": "Echipamentul sportiv și trusa de igienă personală",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-trusa-igiena-echipament"
+       ]
       },
       {
        "id": "3-educatie-fizica-igiena-inainte-dupa-efort",
        "titlu": "Igiena înainte, în timpul și după ora de sport (corpul, materialele, sala)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-igiena-inainte-dupa-efort"
+       ]
       },
       {
        "id": "3-educatie-fizica-calirea-organismului",
        "titlu": "Soarele, aerul și apa: călirea organismului și echiparea după vreme",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-calirea-organismului"
+       ]
       },
       {
        "id": "3-educatie-fizica-incalzirea-respiratia",
        "titlu": "Încălzirea și respirația în efort",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-incalzirea-respiratia"
+       ]
       }
      ]
     },
@@ -8504,20 +8622,26 @@
       {
        "id": "3-educatie-fizica-postura-corecta",
        "titlu": "Postura corectă: pozițiile de bază (stând, stând depărtat, pe genunchi, așezat, culcat) și abaterile de la ea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-postura-corecta"
+       ]
       },
       {
        "id": "3-educatie-fizica-exercitii-corective-inviorare",
        "titlu": "Exerciții corective și gimnastica de înviorare de fiecare zi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-exercitii-corective-inviorare"
+       ]
       },
       {
        "id": "3-educatie-fizica-jurnalul-personal",
        "titlu": "Jurnalul meu de sănătate: înălțimea, greutatea, pulsul și respirația",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-jurnalul-personal"
+       ]
       }
      ]
     },
@@ -8528,20 +8652,26 @@
       {
        "id": "3-educatie-fizica-viteza",
        "titlu": "Viteza: de reacție, de execuție și de deplasare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-viteza"
+       ]
       },
       {
        "id": "3-educatie-fizica-indemanarea-echilibrul",
        "titlu": "Îndemânarea: coordonare, ambidextrie, echilibru",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-indemanarea-echilibrul"
+       ]
       },
       {
        "id": "3-educatie-fizica-forta-rezistenta-mobilitatea",
        "titlu": "Forța, rezistența și mobilitatea corpului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-forta-rezistenta-mobilitatea"
+       ]
       }
      ]
     },
@@ -8552,26 +8682,34 @@
       {
        "id": "3-educatie-fizica-mers-alergare-saritura",
        "titlu": "Mersul, alergarea și săritura: variante corecte",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-mers-alergare-saritura"
+       ]
       },
       {
        "id": "3-educatie-fizica-escaladare-catarare-tarare",
        "titlu": "Escaladarea, cățărarea și târârea în siguranță",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-escaladare-catarare-tarare"
+       ]
       },
       {
        "id": "3-educatie-fizica-aruncare-prindere",
        "titlu": "Aruncarea, lovirea și prinderea obiectelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-aruncare-lovire-prindere"
+       ]
       },
       {
        "id": "3-educatie-fizica-parcursuri-stafete",
        "titlu": "Parcursuri aplicative și ștafete pe echipe",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-stafete-pe-echipe"
+       ]
       }
      ]
     },
@@ -8582,14 +8720,18 @@
       {
        "id": "3-educatie-fizica-atletism-alergare",
        "titlu": "Școala alergării: alergarea de viteză cu start din picioare și alergarea de rezistență",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-scoala-alergarii"
+       ]
       },
       {
        "id": "3-educatie-fizica-atletism-saritura-aruncare",
        "titlu": "Săritura în lungime cu elan (procedeul ghemuit) și aruncarea mingii de oină",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-saritura-lungime-oina"
+       ]
       }
      ]
     },
@@ -8600,20 +8742,26 @@
       {
        "id": "3-educatie-fizica-gimnastica-acrobatica",
        "titlu": "Gimnastică acrobatică: cumpăna, semisfoara, podul de jos, stând pe omoplați",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-cumpana-pod-lumanare"
+       ]
       },
       {
        "id": "3-educatie-fizica-rostogoliri",
        "titlu": "Rulări și rostogoliri înainte și înapoi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-rostogoliri-inainte-inapoi"
+       ]
       },
       {
        "id": "3-educatie-fizica-gimnastica-ritmica-aerobica",
        "titlu": "Gimnastică ritmică și aerobică pe muzică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-ritmica-aerobica-coregrafie"
+       ]
       }
      ]
     },
@@ -8624,20 +8772,26 @@
       {
        "id": "3-educatie-fizica-jocuri-sportive-minge",
        "titlu": "Jocurile cu mingea: minibaschet, minifotbal, minihandbal – reguli de bază",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-jocuri-minge-atac-aparare"
+       ]
       },
       {
        "id": "3-educatie-fizica-sporturi-racheta-sezon",
        "titlu": "Sporturi cu racheta și sporturi de sezon",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-racheta-si-sezon"
+       ]
       },
       {
        "id": "3-educatie-fizica-semnalele-arbitrului",
        "titlu": "Arbitrul și semnalele lui; regulile jocului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-arbitrul-semnale"
+       ]
       }
      ]
     },
@@ -8648,27 +8802,33 @@
       {
        "id": "3-educatie-fizica-ajutor-cooperare",
        "titlu": "Ne ajutăm: sprijinul colegului la exerciții",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-ajutor-coleg"
+       ]
       },
       {
        "id": "3-educatie-fizica-roluri-in-echipa",
        "titlu": "Căpitan, arbitru, starter, coechipier: roluri în lecție",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-roluri-lectie"
+       ]
       },
       {
        "id": "3-educatie-fizica-emotii-incurajare",
        "titlu": "Emoții în întreceri: câștig, pierd, îmi încurajez colegii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-sport-emotii-intreceri"
+       ]
       }
      ]
     }
    ],
    "total": 27,
-   "gata": 0,
-   "lucru": 1
+   "gata": 27,
+   "lucru": 0
   },
   {
    "clasa": 4,
@@ -8938,38 +9098,50 @@
       {
        "id": "3-joc-miscare-mers-alergare",
        "titlu": "Jocuri și ștafete cu mers și alergare (Vizitiul și căluțul, Șoarecele și pisica, Poșta merge)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-joc-mers-alergare"
+       ]
       },
       {
        "id": "3-joc-miscare-sarituri-coarda",
        "titlu": "Jocuri cu sărituri și coardă (Elasticul, Ferește-ți picioarele)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-joc-sarituri-coarda"
+       ]
       },
       {
        "id": "3-joc-miscare-aruncare-prindere",
        "titlu": "Jocuri de aruncare și prindere (Suveica dublă, Țintașii iscusiți, Ciobanul își apără oile)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-joc-aruncare-prindere"
+       ]
       },
       {
        "id": "3-joc-miscare-trasee-aplicative",
        "titlu": "Trasee aplicative: tracțiune, împingere, cățărare (Derdelușul, Toboganul)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-joc-trasee-aplicative"
+       ]
       },
       {
        "id": "3-joc-miscare-viteza-forta-rezistenta",
        "titlu": "Jocuri pentru viteză, forță, rezistență, inimă și respirație (Nu te lăsa frate, Uliul și porumbeii)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-joc-viteza-forta-rezistenta"
+       ]
       },
       {
        "id": "3-joc-miscare-orientare-spatiu-ritm",
        "titlu": "Jocuri de orientare în spațiu și ritm (Ocupă locul, Cercurile zburătoare)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-joc-orientare-spatiu-ritm"
+       ]
       }
      ]
     },
@@ -8980,14 +9152,18 @@
       {
        "id": "3-joc-miscare-comunicare-semnale-sprijin",
        "titlu": "Comunicăm în joc prin gesturi, semne și semnale; ne sprijinim colegii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-joc-comunicare-semnale"
+       ]
       },
       {
        "id": "3-joc-miscare-roluri-victorie-infrangere",
        "titlu": "Căpitan, arbitru, starter: regulile echipei; acceptăm victoria și înfrângerea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-joc-roluri-victorie"
+       ]
       }
      ]
     },
@@ -8998,14 +9174,16 @@
       {
        "id": "3-joc-miscare-joc-in-aer-liber",
        "titlu": "Jocuri în aer liber, în timpul liber și în excursii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl3-joc-in-aer-liber"
+       ]
       }
      ]
     }
    ],
    "total": 9,
-   "gata": 0,
+   "gata": 9,
    "lucru": 0
   },
   {
