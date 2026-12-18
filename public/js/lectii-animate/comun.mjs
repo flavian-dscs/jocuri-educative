@@ -236,3 +236,29 @@ const CULOARE_BANCNOTA = { 1: '#bbf7d0', 5: '#ddd6fe', 10: '#fecdd3' };
 export const nota = (k, v, x, y, m = 26) => ({ k, w: `${v} ${v === 1 ? 'LEU' : 'LEI'}`, box: true, bg: CULOARE_BANCNOTA[v], m, x, y });
 // Finalul obișnuit al unei lecții.
 export const FINAL = { c: 'B', poza: 'bucuros', t: 'Bravo, {nume}! Acum hai la câteva exerciții, iar la final te așteaptă un joc!' };
+
+// Obiectele de numărat stau în grupe de câte 5 (ca pe o tablă de zece): „🍓🍓🍓🍓🍓 🍓🍓🍓”.
+// Un șir de cel puțin 6 emoji identice (lipite sau cu câte un spațiu) se rupe din 5 în 5;
+// copilul vede dintr-o privire „5 și încă 3”. Aceeași regulă e în games/shared/vizual.js.
+const GOL_GRUPA = '\u2002'; // spațiu între grupe
+const LIPIT = '\u2060'; // în interiorul grupei: rândul nu se rupe la mijlocul unei grupe
+export function grupeCate5(text) {
+  if (typeof text !== 'string' || text.length < 6) return text;
+  const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? [...new Intl.Segmenter('ro', { granularity: 'grapheme' }).segment(text)].map((s) => s.segment) : [...text];
+  const emoji = (g) => /\p{Extended_Pictographic}|\p{Regional_Indicator}/u.test(g) && !/^[0-9#*]/.test(g);
+  let out = '';
+  for (let i = 0; i < seg.length;) {
+    const g = seg[i];
+    if (!emoji(g)) { out += g; i++; continue; }
+    let j = i + 1, n = 1, cap = i + 1;
+    while (j < seg.length) {
+      if (seg[j] === g) { n++; j++; cap = j; continue; }
+      if (seg[j] === ' ' && seg[j + 1] === g) { j++; continue; }
+      break;
+    }
+    if (n < 6) { out += seg.slice(i, cap).join(''); i = cap; continue; }
+    for (let k = 0; k < n; k++) out += (k ? (k % 5 === 0 ? GOL_GRUPA : LIPIT) : '') + g;
+    i = cap;
+  }
+  return out;
+}

@@ -261,8 +261,36 @@
     tehnologie: '🛠️',
   };
 
+  // Obiectele de numărat stau în grupe de câte 5 (ca pe o tablă de zece): „🍓🍓🍓🍓🍓 🍓🍓🍓”.
+  // Aceeași regulă ca grupeCate5 din js/lectii-animate/comun.mjs.
+  const SEGMENT = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter('ro', { granularity: 'grapheme' }) : null;
+  const eEmoji = (g) => /\p{Extended_Pictographic}|\p{Regional_Indicator}/u.test(g) && !/^[0-9#*]/.test(g);
+  function grupe(text) {
+    if (typeof text !== 'string' || text.length < 6) return text;
+    const seg = SEGMENT ? [...SEGMENT.segment(text)].map((s) => s.segment) : [...text];
+    let out = '';
+    for (let i = 0; i < seg.length;) {
+      const g = seg[i];
+      if (!eEmoji(g)) { out += g; i++; continue; }
+      let j = i + 1, n = 1, cap = i + 1;
+      while (j < seg.length) {
+        if (seg[j] === g) { n++; j++; cap = j; continue; }
+        if (seg[j] === ' ' && seg[j + 1] === g) { j++; continue; }
+        break;
+      }
+      if (n < 6) out += seg.slice(i, cap).join('');
+      else for (let k = 0; k < n; k++) out += (k ? (k % 5 === 0 ? '\u2002' : '\u2060') : '') + g;
+      i = cap;
+    }
+    return out;
+  }
+  window.JOCURI_GRUPE = grupe;
+
   function vizual(ex) {
-    if (!ex || ex.visual || ex.potrivire) return ex;
+    if (!ex) return ex;
+    if (typeof ex.visual === 'string') ex.visual = grupe(ex.visual);
+    if (typeof ex.prompt === 'string') ex.prompt = grupe(ex.prompt);
+    if (ex.visual || ex.potrivire) return ex;
     let em = dinIntrebare(ex);
     if (!em) {
       const cheie = fara(`${ex.gen || ''} ${ex.lectie || ''} ${ex.topic || ''}`).replace(/\s+/g, ' ');

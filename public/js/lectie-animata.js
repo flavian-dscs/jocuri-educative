@@ -8,7 +8,7 @@
 // iar la final lecția se notează la clasă.
 import { avatarSVG } from './avatar.js';
 import { sunet, confetti } from './sunete.js';
-import { rostire, pronunta, textAfisat, variantaRostita, randRostit } from './lectii-animate/comun.mjs';
+import { rostire, pronunta, textAfisat, variantaRostita, randRostit, grupeCate5 } from './lectii-animate/comun.mjs';
 import { LISTA } from './lectii-animate/index.mjs';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
 import { numeMaterie } from './materii-nume.js';
@@ -204,7 +204,7 @@ export async function porneste() {
   const COLEG = { M: 'Matei', F: 'Ioana' };
   if (PREDARE && !copil.nume) copil.nume = COLEG[copil.gen];
   const CLASA_INTREAGA = { nume: 'copii', gen: 'P' };
-  const text = (t, cine = 'C') => textAfisat(t, PREDARE && cine === 'B' ? CLASA_INTREAGA : copil);
+  const text = (t, cine = 'C') => grupeCate5(textAfisat(t, PREDARE && cine === 'B' ? CLASA_INTREAGA : copil));
   const genRostire = (cine) => (PREDARE && cine === 'B' ? 'P' : copil.gen);
 
   // fundal, tablă, personaje
@@ -263,8 +263,8 @@ export async function porneste() {
         el.dataset.sig = sig;
         el.replaceChildren(...[
           o.img ? $('img', { src: o.img, alt: '', style: { width: (o.m || 90) + 'px', height: (o.h || o.m || 90) + 'px' } }) : null,
-          o.e ? $('span', { class: 'e', style: { fontSize: (o.m || 72) + 'px' } }, o.e) : null,
-          o.w ? $('span', { class: o.box ? 'w box' : 'w', style: { fontSize: (o.m || 40) + 'px', color: o.c || null, background: o.bg || null } }, o.w) : null,
+          o.e ? $('span', { class: 'e', style: { fontSize: (o.m || 72) + 'px' } }, grupeCate5(o.e)) : null,
+          o.w ? $('span', { class: o.box ? 'w box' : 'w', style: { fontSize: (o.m || 40) + 'px', color: o.c || null, background: o.bg || null } }, grupeCate5(o.w)) : null,
           o.l ? $('small', {}, o.l) : null].filter(Boolean));
       }
       Object.assign(el.style, { left: o.x + 'px', top: o.y + 'px', transitionDelay: (o.d || 0) + 's' });
@@ -513,13 +513,13 @@ export async function porneste() {
     stareKooli('intreaba', 'Nu ești sigur? Atinge-mă și mai ascultăm o dată! 👂');
     const ales = await new Promise((alege) => {
       let raspuns = false;
-      const butoane = variante.map((v) => $('button', { onclick: (e) => ((raspuns = true), citireVariante++, alege({ v, b: e.currentTarget })) }, String(v)));
+      const butoane = variante.map((v) => $('button', { onclick: (e) => ((raspuns = true), citireVariante++, alege({ v, b: e.currentTarget })) }, grupeCate5(String(v))));
       const viu = () => !raspuns && tok === rulare && intrebare.contains(butoane[0]);
       const citesteTot = () => spune(pas.q.rostit || tq, 'B').then(() => viu() && citesteVariante(butoane, variante, viu));
       // în Modul Predare: clasa răspunde cu voce tare, iar învățătorul poate arăta direct răspunsul
       aratRaspunsul = () => alege({ v: corect, b: butoane[variante.indexOf(corect)], aratat: true });
       const repeta = $('button', { class: 'btn-alb asculta', title: 'Ascultă întrebarea din nou', onclick: () => (tacere(), citireVariante++, citesteTot()) }, '🔊 Ascultă din nou');
-      intrebare.replaceChildren(...[$('h2', {}, tq), pas.q.sunet ? butonAsculta(pas.q.sunet) : PREDARE ? null : repeta, $('div', { class: `var ${variante.some((v) => String(v).length > 4) ? 'lung' : ''}` }, butoane),
+      intrebare.replaceChildren(...[$('h2', {}, grupeCate5(tq)), pas.q.sunet ? butonAsculta(pas.q.sunet) : PREDARE ? null : repeta, $('div', { class: `var ${variante.some((v) => String(v).length > 4) ? 'lung' : ''}` }, butoane),
         PREDARE ? $('button', { class: 'arata-raspuns', title: 'Arată răspunsul (R)', onclick: () => aratRaspunsul() }, '👁 Arată răspunsul') : null].filter(Boolean));
       intrebare.classList.add('vizibil');
       if (pas.q.sunet) spune(pas.q.rostit || tq, 'B').then(() => viu() && canta(pas.q.sunet)).then(() => viu() && citesteVariante(butoane, variante, viu)).then(() => indemnKooli(viu));
@@ -541,7 +541,7 @@ export async function porneste() {
     }
     const ok = ales.v === corect;
     ales.b.classList.add(ok ? 'bine' : 'rau');
-    if (!ok) [...intrebare.querySelectorAll('button')].find((b) => b.textContent === String(corect))?.classList.add('bine');
+    if (!ok) [...intrebare.querySelectorAll('button')].find((b) => b.textContent === grupeCate5(String(corect)))?.classList.add('bine');
     sunet(ok ? 'corect' : 'gresit');
     if (ok) scor.lectie++;
     pers.classList.remove('gandeste');
@@ -712,7 +712,7 @@ export async function porneste() {
         $('h1', {}, PREDARE ? '✏️ Exerciții la tablă' : '✏️ Exerciții de recapitulare'),
         PREDARE ? $('div', { class: 'sub' }, 'Chemați câte un copil la tablă.') : null,
         $('div', { class: 'ex-progres' }, lista.map((_, j) => $('i', { class: rezultate[j] == null ? '' : rezultate[j] ? 'bine' : 'rau' }))),
-        $('div', { class: `ex-q ${String(ex.q).length > 14 ? 'lung' : ''}` }, ex.q),
+        $('div', { class: `ex-q ${String(ex.q).length > 14 ? 'lung' : ''}` }, grupeCate5(String(ex.q))),
         ex.sunet ? butonAsculta(ex.sunet) : $('button', { class: 'btn-alb asculta', title: 'Ascultă întrebarea din nou', onclick: () => (tacere(), citireVariante++, citesteEx()) }, '🔊 Ascultă din nou'),
         $('div', { class: 'intrebare vizibil', style: { position: 'static', transform: 'none', boxShadow: 'none', minWidth: 0 } }, $('div', { class: `var ${variante.some((v) => String(v).length > 4) ? 'lung' : ''}` }, variante.map((v) => $('button', { onclick: (e) => {
           const ok = v === ex.corect;
@@ -721,13 +721,13 @@ export async function porneste() {
           citireVariante++;
           if (ex.sunet) tacere();
           e.currentTarget.classList.add(ok ? 'bine' : 'rau');
-          if (!ok) [...card.querySelectorAll('.var button')].find((x) => x.textContent === String(ex.corect))?.classList.add('bine');
+          if (!ok) [...card.querySelectorAll('.var button')].find((x) => x.textContent === grupeCate5(String(ex.corect)))?.classList.add('bine');
           sunet(ok ? 'corect' : 'gresit');
           rezultate[k] = ok;
           if (ok) scor.exercitii++;
           else if (ex.ajutor) ajutor.style.display = 'block';
           setTimeout(() => (delete card.dataset.gata, k++, urmatorul()), ok ? 900 : 2800);
-        } }, String(v))))),
+        } }, grupeCate5(String(v)))))),
         ex.ajutor ? $('button', { class: 'btn-alb', style: { marginTop: '16px' }, onclick: () => (ajutor.style.display = 'block') }, '💡 Ajutor') : null,
         ajutor].filter(Boolean));
       const acum = k;
