@@ -16,7 +16,7 @@ const creioane = (n, y = 110) => Array.from({ length: n }, (_, i) => ({ k: `c${i
 export const PASI = [
   { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Cifo. Azi învățăm cum sunt făcute numerele mai mari decât zece.' },
   { c: 'C', poza: 'gandeste', t: 'Am treisprezece creioane. Cum le număr mai repede?', s: { obiecte: creioane(13) } },
-  { cap: 1, c: 'B', poza: 'arata', t: 'Facem un pachet cu zece creioane. Zece unități fac o zece!', s: { obiecte: creioane(13).map((o, i) => (i < 10 ? { ...o, lumina: true } : o)), creta: ['10 unități = 1 zece'], cretaY: 250 } },
+  { cap: 1, c: 'B', poza: 'arata', t: 'Facem un pachet cu zece creioane. Zece unități formează un grup de zece!', s: { obiecte: creioane(13).map((o, i) => (i < 10 ? { ...o, lumina: true } : o)), creta: ['10 unități = 1 grup de zece'], cretaY: 250 } },
   { c: 'B', poza: 'arata', t: 'Pachetul de zece îl desenăm ca un cartonaș albastru. Creioanele rămase sunt unități: bile galbene.', s: { obiecte: numar('a', 1, 3), creta: ['1 zece și 3 unități'] } },
   { c: 'B', poza: 'arata', t: 'O zece și trei unități fac treisprezece. Cifra din stânga ne spune zecile, cifra din dreapta, unitățile.', s: { creta: ['1 zece și 3 unități', '!13 = 10 + 3'] } },
   { c: 'B', q: { text: 'Ce număr este?', rostit: 'Două zeci și cinci unități. Ce număr este?', var: [25, 52, 7], corect: 25, bine: 'Bravo! Două zeci și cinci unități fac douăzeci și cinci.', rau: 'Zecile se scriu primele: doi, apoi unitățile: cinci. Douăzeci și cinci.' }, s: { obiecte: numar('b', 2, 5), creta: ['? zeci și ? unități'] } },

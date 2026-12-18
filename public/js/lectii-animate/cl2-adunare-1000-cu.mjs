@@ -46,7 +46,7 @@ export const PASI = [
   { c: 'B', q: { text: '1 + 7 + 5 = ?', rostit: 'Zecile: unu plus șapte plus cinci. Cât fac?', var: [12, 13, 14], corect: 13, bine: 'Corect! Treisprezece zeci: scriem trei și mutăm o sută la sute.', rau: 'Unu plus șapte fac opt, și încă cinci fac treisprezece. Scriem trei și mutăm o sută.' }, s: { obiecte: coloana(476, 258, { sus: { z: 1 }, r: { u: 4 }, lum: 'z' }) } },
   { c: 'B', q: { text: '1 + 4 + 2 = ?', rostit: 'Sutele: unu plus patru plus doi. Cât fac?', var: [6, 7, 8], corect: 7, bine: 'Super! Șapte sute.', rau: 'Cu suta mutată: unu plus patru plus doi fac șapte.' }, s: { obiecte: coloana(476, 258, { sus: { z: 1, s: 1 }, r: { u: 4, z: 3 }, lum: 's' }) } },
   { c: 'C', poza: 'bucuros', t: 'Patru sute șaptezeci și șase plus două sute cincizeci și opt egal șapte sute treizeci și patru!', s: { obiecte: coloana(476, 258, { sus: { z: 1, s: 1 }, r: { u: 4, z: 3, s: 7 } }), creta: ['!476 + 258 = 734'] } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte cum adunăm în coloană numerele mari.', s: { obiecte: [], creta: [], card: { titlu: '⭐ Adunarea până la 1000', randuri: ['Scriem sutele sub sute, zecile sub zeci, unitățile sub unități.', 'Începem cu unitățile. Zece unități fac o zece, zece zeci fac o sută.', 'Ce mutăm adunăm în coloana următoare: 476 + 258 = 734.'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte cum adunăm în coloană numerele mari.', s: { obiecte: [], creta: [], card: { titlu: '⭐ Adunarea până la 1000', randuri: ['Scriem sutele sub sute, zecile sub zeci, unitățile sub unități.', 'Începem cu unitățile. Zece unități formează un grup de zece, zece zeci fac o sută.', 'Ce mutăm adunăm în coloana următoare: 476 + 258 = 734.'] } } },
   FINAL,
 ];
 

@@ -17,7 +17,7 @@ const toate = (lum = []) => Array.from({ length: 10 }, (_, i) => ({ k: `t${i}`, 
 export const PASI = [
   { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Cifo. În clasa întâi am numărat până la o sută. Azi mergem mai departe, din sută în sută, până la o mie!' },
   { c: 'C', poza: 'gandeste', t: 'O mie? E foarte mult! Cum număr atât de departe?' },
-  { cap: 1, c: 'B', poza: 'arata', t: 'Îți amintești? Zece unități fac o zece. Uite acum zece cartonașe, fiecare cu câte o zece.', s: { obiecte: zeci(), creta: ['10 zeci = ?'], cretaY: 260 } },
+  { cap: 1, c: 'B', poza: 'arata', t: 'Îți amintești? Zece unități formează un grup de zece. Uite acum zece cartonașe, fiecare cu câte un grup de zece.', s: { obiecte: zeci(), creta: ['10 zeci = ?'], cretaY: 260 } },
   { c: 'B', poza: 'arata', t: 'Le strângem pe toate într-un cartonaș mare și albastru. Zece zeci fac o sută!', s: { obiecte: [{ k: 's0', w: '100', box: true, bg: '#93c5fd', m: 60, x: 312, y: 120, lumina: true }], creta: ['!10 zeci = 100'] } },
   { cap: 2, c: 'B', poza: 'arata', t: 'Acum numărăm cartonașele mari, din sută în sută: o sută, două sute, trei sute.', s: { obiecte: sute(3), creta: ['100, 200, 300'], cretaY: 260 } },
   { c: 'B', poza: 'arata', t: 'Mergem mai departe: patru sute, cinci sute, șase sute, șapte sute, opt sute, nouă sute.', s: { obiecte: toate([400, 500, 600, 700, 800, 900]).slice(0, 9), creta: [] } },

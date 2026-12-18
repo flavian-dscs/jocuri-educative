@@ -50,7 +50,7 @@ export const PASI = [
   { c: 'C', poza: 'gandeste', t: 'Treizeci și opt plus douăzeci și cinci? Dar opt plus cinci face mai mult de zece!', s: { creta: ['38 + 25 = ?'], cretaY: 300 } },
   { cap: 1, c: 'B', poza: 'arata', t: 'Hai să le construim. Treizeci și opt are trei zeci și opt unități. Douăzeci și cinci are două zeci și cinci unități.', s: { obiecte: SEPARAT } },
   { c: 'B', q: { text: '8 + 5 = ?', rostit: 'Câte unități avem împreună? Opt plus cinci.', var: [13, 12, 3], corect: 13, bine: 'Bravo! Opt plus cinci fac treisprezece unități.', rau: 'Opt și încă cinci: nouă, zece, unsprezece, doisprezece, treisprezece.' }, s: { obiecte: IMPREUNA } },
-  { c: 'B', poza: 'arata', t: 'Treisprezece unități sunt prea multe. Din zece unități facem o zece nouă și o mutăm la zeci. Rămân trei unități.', s: { obiecte: DUPA_MUTARE } },
+  { c: 'B', poza: 'arata', t: 'Treisprezece unități sunt prea multe. Zece unități formează un grup de zece, pe care îl mutăm la zeci. Rămân trei unități.', s: { obiecte: DUPA_MUTARE } },
   { c: 'B', q: { text: '3 + 2 + 1 = ?', rostit: 'Câte zeci avem acum? Trei plus doi, plus zecea mutată.', var: [5, 6, 7], corect: 6, bine: 'Corect! Trei plus doi plus unu fac șase zeci.', rau: 'Nu uita zecea nouă, cea galbenă: trei plus doi plus unu fac șase zeci.' } },
   { c: 'B', poza: 'bucuros', t: 'Șase zeci și trei unități înseamnă șaizeci și trei. Deci treizeci și opt plus douăzeci și cinci egal șaizeci și trei!', s: { creta: ['!38 + 25 = 63'] } },
   { cap: 2, c: 'B', poza: 'arata', t: 'În caiet scriem adunarea în coloană: zecile sub zeci, unitățile sub unități.', s: { obiecte: coloana(38, 25), creta: [] } },

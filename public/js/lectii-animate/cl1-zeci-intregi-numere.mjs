@@ -14,7 +14,7 @@ const zecile = (lum = []) => Array.from({ length: 10 }, (_, i) => ({ k: `z${i}`,
 export const PASI = [
   { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Cifo. Azi numărăm din zece în zece, până la o sută.' },
   { c: 'C', poza: 'gandeste', t: 'Am cules foarte multe mere. Cum le număr fără să greșesc?', s: { obiecte: mere(30) } },
-  { cap: 1, c: 'B', poza: 'arata', t: 'Le punem în coșuri. În fiecare coș încap exact zece mere. Zece unități fac o zece.', s: { obiecte: mere(30, 10), creta: ['10 mere = 1 zece'], cretaY: 250 } },
+  { cap: 1, c: 'B', poza: 'arata', t: 'Le punem în coșuri. În fiecare coș încap exact zece mere. Zece unități formează un grup de zece.', s: { obiecte: mere(30, 10), creta: ['10 mere = 1 grup de zece'], cretaY: 250 } },
   { c: 'B', poza: 'arata', t: 'Avem trei coșuri pline. Numărăm coșurile din zece în zece: zece, douăzeci, treizeci. Avem treizeci de mere!', s: { obiecte: cosuri(3), creta: ['10, 20, 30'] } },
   { c: 'B', q: { text: 'Câte mere sunt în 5 coșuri?', rostit: 'Avem cinci coșuri pline, fiecare cu zece mere. Câte mere sunt?', var: [50, 5, 15], corect: 50, bine: 'Bravo! Zece, douăzeci, treizeci, patruzeci, cincizeci.', rau: 'Numărăm coșurile din zece în zece: zece, douăzeci, treizeci, patruzeci, cincizeci.' }, s: { obiecte: cosuri(5), creta: ['5 coșuri = ? mere'] } },
   { cap: 2, c: 'B', poza: 'arata', t: 'Acum numărăm toate zecile: zece, douăzeci, treizeci, patruzeci, cincizeci, șaizeci, șaptezeci, optzeci, nouăzeci, o sută!', s: { obiecte: zecile(), creta: [] } },

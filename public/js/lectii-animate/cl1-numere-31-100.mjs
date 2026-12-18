@@ -17,7 +17,7 @@ export const PASI = [
   { c: 'C', poza: 'gandeste', t: 'Știu numerele până la treizeci și unu. Dar mai departe?' },
   { cap: 1, c: 'B', poza: 'arata', t: 'Cartonașul albastru este o zece, iar bila galbenă este o unitate. Trei zeci și o unitate fac treizeci și unu. Mai punem o unitate: treizeci și doi.', s: { obiecte: numar(3, 2), creta: ['31, 32, 33, …'], cretaY: 250 } },
   { c: 'B', poza: 'arata', t: 'Mergem mai departe, până la treizeci și nouă: trei zeci și nouă unități. Dacă mai vine o unitate, avem zece unități!', s: { obiecte: numar(3, 9), creta: ['39 + 1 = ?'] } },
-  { c: 'B', poza: 'arata', t: 'Zece unități le strângem într-o zece nouă. Acum avem patru zeci: patruzeci!', s: { obiecte: numar(4, 0), creta: ['!39 + 1 = 40'] } },
+  { c: 'B', poza: 'arata', t: 'Zece unități formează un grup de zece. Acum avem patru zeci: patruzeci!', s: { obiecte: numar(4, 0), creta: ['!39 + 1 = 40'] } },
   { c: 'B', q: { text: 'Ce număr este?', rostit: 'Cinci zeci și șapte unități. Ce număr este?', var: [57, 75, 12], corect: 57, bine: 'Bravo! Cinci zeci și șapte unități fac cincizeci și șapte.', rau: 'Întâi zecile: cinci zeci înseamnă cincizeci. Apoi unitățile: șapte. Cincizeci și șapte.' }, s: { obiecte: numar(5, 7), creta: ['? zeci și ? unități'] } },
   { cap: 2, c: 'B', poza: 'arata', t: 'Când scriem, punem întâi cifra zecilor, apoi cifra unităților. Șase zeci și patru unități se scriu așa: șase, apoi patru.', s: { obiecte: numar(6, 4), creta: ['6 zeci și 4 unități', '!64'] } },
   { c: 'B', poza: 'arata', t: 'Când citim, spunem întâi zecile, apoi cuvântul și, apoi unitățile: șaizeci și patru.', s: { obiecte: [nr('n1', '64', 312, 110, 'șaizeci și patru')], creta: [] } },
