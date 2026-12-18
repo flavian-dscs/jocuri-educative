@@ -2885,7 +2885,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 
 ## Publicate fără voci
 
-- `cl1-aceeasi-forma`
 - `cl1-adunari-repetate`
 - `cl1-alfabetul`
 - `cl1-anotimpuri-durata`
@@ -2900,16 +2899,12 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-biletul`
 - `cl1-caderea-libera`
 - `cl1-capacitatea-litrul`
-- `cl1-cartea-paginile`
 - `cl1-centimetrul`
 - `cl1-cine-unde-cand`
-- `cl1-citim-propozitii`
 - `cl1-compunem-probleme`
-- `cl1-copiem-transcriem`
 - `cl1-corpuri-fete`
 - `cl1-creierul-inima`
 - `cl1-cuvinte-ia-ie-ua`
-- `cl1-cuvinte-oa-ea`
 - `cl1-date-colectare`
 - `cl1-dp-bun-prieten`
 - `cl1-dp-comunicam-fara-cuvinte`
@@ -2932,12 +2927,8 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-leul-banul`
 - `cl1-linia-de-dialog`
 - `cl1-literele-b-f`
-- `cl1-literele-g-h`
 - `cl1-literele-j-x`
-- `cl1-literele-k-q-w-y`
-- `cl1-literele-l-s`
 - `cl1-literele-o-a`
-- `cl1-literele-r-c`
 - `cl1-literele-s-i-a`
 - `cl1-literele-t-d`
 - `cl1-literele-t-p`
@@ -2960,7 +2951,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-muzica-tare-incet`
 - `cl1-muzica-vesel-trist`
 - `cl1-organele-animalelor`
-- `cl1-pagina-caietului`
 - `cl1-partile-plantei`
 - `cl1-plamanii-stomacul`
 - `cl1-pozitii-interior-exterior`
@@ -2971,9 +2961,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-scrierea-imaginativa`
 - `cl1-scrisoarea-jurnalul`
 - `cl1-sens-asemanator`
-- `cl1-sens-opus`
 - `cl1-si-sau-nu`
-- `cl1-simboluri`
 - `cl1-siruri-reguli`
 - `cl1-soarele`
 - `cl1-sortare-doua-criterii`
