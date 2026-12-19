@@ -23,7 +23,7 @@ export function mesajParinti(r, prenume, link, titlu, gen) {
   const facute = r.teme.filter((x) => x.facuta).length;
   return [
     `📬 Săptămâna ${intervalSaptamana(r.week, r.pana)} – ${prenume}`,
-    `🔥 Provocarea zilei: ${r.provocare.zile} din ${r.provocare.din} zile${r.provocare.serie > 1 ? ` (seria: ${r.provocare.serie} zile la rând)` : ''}`,
+    `🔥 Provocarea zilei: ${r.provocare.zile} din ${r.provocare.din} zile${r.provocare.total ? ` (în total: ${r.provocare.total === 1 ? 'o zi' : `${r.provocare.total} zile`})` : ''}`,
     r.teme.length ? `📝 Teme: ${facute} din ${r.teme.length} făcute${r.teme.filter((x) => !x.facuta).length ? ` (de făcut: ${r.teme.filter((x) => !x.facuta).map((x) => x.title).join(', ')})` : ''}` : null,
     r.lectii.length ? `📚 Am lucrat: ${r.lectii.map(titlu).filter(Boolean).join(', ')}` : null,
     r.bine.length ? `⭐ Îi merge bine: ${r.bine.map(t).join(', ')}` : null,

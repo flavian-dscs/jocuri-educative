@@ -1,0 +1,87 @@
+'use strict';
+// Setările de siguranță și de accesibilitate ale unui copil, puse de părinte în zona părintelui (cu PIN).
+// Implicit sunt alese după vârstă, ca recomandările din analiza psihologică:
+// - liga săptămânală: oprită (o pornește doar părintele); fără retrogradare până în clasa a II-a;
+// - fără cronometru: implicit la pregătitoare și clasa I; părintele îl poate porni pentru orice copil
+//   (dislexie, ADHD, anxietate) sau îl poate opri;
+// - limita pe zi: aleasă de părinte (și la Premium); la contul gratuit nu poate trece de limita contului;
+// - scris pentru dislexie, contrast mare, voce mai lentă: pentru copiii care au nevoie.
+const { one, run, db } = require('./db');
+
+db.exec(`CREATE TABLE IF NOT EXISTS setari_copil (
+  student_id  INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  liga        INTEGER NOT NULL DEFAULT 0,
+  fara_timp   INTEGER,              -- NULL = după clasă (CP și clasa I fără cronometru); 0/1 = ales de părinte
+  limita_min  INTEGER,              -- NULL = implicit (contul gratuit: limita contului; Premium: fără limită); 0 = fără limită
+  dislexie    INTEGER NOT NULL DEFAULT 0,
+  contrast    INTEGER NOT NULL DEFAULT 0,
+  voce_lenta  INTEGER NOT NULL DEFAULT 0,
+  updated_at  TEXT NOT NULL DEFAULT (datetime('now'))
+)`);
+
+// minutele pe care le poate alege părintele; 0 = fără limită (doar cu Premium)
+const LIMITE_MIN = [10, 15, 20, 30, 45, 60, 0];
+/** Recomandarea pentru timpul pe zi, după clasă (0 = pregătitoare). */
+const recomandare = (grade) => (grade <= 1 ? '15–20 de minute' : grade === 2 ? '20–30 de minute' : '30–45 de minute');
+
+const bool = (v) => (v === true || v === 1 || v === '1' ? 1 : v === false || v === 0 || v === '0' ? 0 : undefined);
+
+/** Ce a ales părintele (fără valorile implicite). */
+function alese(studentId) {
+  const r = one('SELECT * FROM setari_copil WHERE student_id = ?', studentId);
+  return {
+    liga: r?.liga ?? 0,
+    fara_timp: r?.fara_timp ?? null,
+    limita_min: r?.limita_min ?? null,
+    dislexie: r?.dislexie ?? 0,
+    contrast: r?.contrast ?? 0,
+    voce_lenta: r?.voce_lenta ?? 0,
+  };
+}
+
+/**
+ * Setările de folosit pentru copil (cu valorile implicite după clasă).
+ * grade: clasa copilului (0 = pregătitoare).
+ */
+function pentru(studentId, grade = 1) {
+  const a = alese(studentId);
+  const g = Number(grade) || 0;
+  return {
+    liga: !!a.liga,
+    // fără retrogradare în ligă la pregătitoare, clasa I și clasa a II-a
+    liga_fara_coborare: g <= 2,
+    fara_timp: a.fara_timp == null ? g <= 1 : !!a.fara_timp,
+    fara_timp_ales: a.fara_timp, // null = după clasă
+    limita_min: a.limita_min,
+    dislexie: !!a.dislexie,
+    contrast: !!a.contrast,
+    voce_lenta: !!a.voce_lenta,
+    recomandare: recomandare(g),
+  };
+}
+
+/** Salvează ce a ales părintele; câmpurile lipsă rămân cum erau. */
+function salveaza(studentId, b = {}) {
+  run('INSERT INTO setari_copil (student_id) VALUES (?) ON CONFLICT (student_id) DO NOTHING', studentId);
+  const sets = [];
+  const vals = [];
+  for (const c of ['liga', 'dislexie', 'contrast', 'voce_lenta']) {
+    const v = bool(b[c]);
+    if (v !== undefined) { sets.push(`${c} = ?`); vals.push(v); }
+  }
+  if ('fara_timp' in b) {
+    const v = b.fara_timp === null || b.fara_timp === 'auto' ? null : bool(b.fara_timp);
+    if (v !== undefined) { sets.push('fara_timp = ?'); vals.push(v); }
+  }
+  if ('limita_min' in b) {
+    const n = b.limita_min === null || b.limita_min === 'implicit' ? null : Number(b.limita_min);
+    if (n === null || LIMITE_MIN.includes(n)) { sets.push('limita_min = ?'); vals.push(n); }
+  }
+  if (sets.length) run(`UPDATE setari_copil SET ${sets.join(', ')}, updated_at = datetime('now') WHERE student_id = ?`, ...vals, studentId);
+  return alese(studentId);
+}
+
+/** Liga e pornită de părinte pentru copil? */
+const ligaPornita = (studentId) => !!one('SELECT liga FROM setari_copil WHERE student_id = ?', studentId)?.liga;
+
+module.exports = { pentru, alese, salveaza, ligaPornita, LIMITE_MIN, recomandare };

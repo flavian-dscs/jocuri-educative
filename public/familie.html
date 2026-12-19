@@ -13,6 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="sKOOLplay">
 <link rel="stylesheet" href="/games/shared/joc.css">
+<link rel="stylesheet" href="/css/accesibil.css">
 <style>
   body { overflow: auto; }
   #app { height: auto; min-height: 100%; overflow: visible; }
@@ -43,7 +44,7 @@
   .f-btn.albastru { background: var(--albastru); box-shadow: 0 4px 0 #1d5fb5; }
   .f-btn.google { background: #fff; color: #1f2937; border: 2px solid #e3e7ef; box-shadow: 0 3px 0 #e3e7ef; display: flex; gap: 10px; align-items: center; justify-content: center; text-decoration: none; }
   /* jocurile de pe drum */
-  .f-jocuri { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .f-jocuri { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .f-joc { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; text-align: left; border: 0; border-radius: 18px; padding: 12px; font: inherit; color: #fff; cursor: pointer; box-shadow: 0 4px 0 #0002; }
   .f-joc .ic { grid-row: span 2; font-size: 2rem; }
   .f-joc b { font-size: 1rem; line-height: 1.1; }
@@ -197,7 +198,7 @@
   .f-confetti { position: fixed; top: -40px; font-size: 1.8rem; z-index: 9999; pointer-events: none; animation: f-cade 2.4s ease-in forwards; }
   @keyframes f-cade { to { transform: translateY(110vh) rotate(360deg); } }
   .f-joc.garderoba { background: linear-gradient(135deg, #8b5cf6, #db2777); }
-  .f-joc.atelier { background: linear-gradient(135deg, #f59e0b, #ec4899); grid-column: 1 / -1; }
+  .f-joc.atelier { background: linear-gradient(135deg, #f59e0b, #ec4899); }
   /* Atelierul de pictură */
   .at-moduri { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
   .at-mod { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: center; text-align: left; border: 3px solid #e3e7ef; background: #fff; border-radius: 16px; padding: 10px; font: inherit; cursor: pointer; }
@@ -264,6 +265,17 @@
   .at-stele { font-size: 2.4rem; letter-spacing: 4px; color: #f59e0b; }
   .at-bani { font-size: 1.5rem; font-weight: 900; color: #b45309; margin: 4px 0; }
   .f-joc.animale { background: linear-gradient(135deg, #f59e0b, #84cc16); }
+  .f-joc.abtibilduri { background: linear-gradient(135deg, #ec4899, #f59e0b); }
+  .f-abtibilduri { display: grid; grid-template-columns: repeat(auto-fill, minmax(86px, 1fr)); gap: 8px; margin: 8px 0; }
+  .f-abtibild { display: grid; justify-items: center; gap: 2px; padding: 8px 4px; border-radius: 14px; background: #fff; border: 3px solid #e5e9f2; font: inherit; color: inherit; text-align: center; cursor: pointer; }
+  .f-abtibild span { font-size: 2rem; }
+  .f-abtibild small { font-size: .68rem; font-weight: 800; line-height: 1.1; }
+  .f-abtibild.pagina { border-color: #f5b301; background: linear-gradient(160deg, #fffbe6, #ffe58a); }
+  .f-abtibild.gol { background: #f8fafc; border-style: dashed; cursor: default; color: #94a3b8; }
+  .f-abtibild.gol span { font-size: 1.1rem; font-weight: 900; }
+  .f-file-album { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .f-abtibild-nou { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 8px; text-align: left; border: 0; font: inherit; cursor: pointer; width: 100%; }
+  .f-abtibild-em { font-size: 2rem; }
   .f-joc.magazin { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
   .f-joc.lectii { background: linear-gradient(135deg, #2563c9, #f5a524); text-decoration: none; }
   /* Promisiunea: premiul pus de părinte și bara de steluțe */
@@ -303,7 +315,7 @@
   .f-animal { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 50% 40%, #fff, #e2e8f0); border: 3px solid #cbd5e1; margin: 0 auto; position: relative; }
   .f-animal .em { font-size: 2.2rem; line-height: 1; }
   .f-animal.rar { border-color: #60a5fa; background: radial-gradient(circle at 50% 40%, #fff, #dbeafe); }
-  .f-animal.legendar { border-color: #f59e0b; background: radial-gradient(circle at 50% 40%, #fff7d6, #fde68a); box-shadow: 0 0 14px #fbbf24aa; }
+  .f-animal.legendar, .f-animal.special { border-color: #f59e0b; background: radial-gradient(circle at 50% 40%, #fff7d6, #fde68a); box-shadow: 0 0 14px #fbbf24aa; }
   .f-animal.etapa3::after { content: '✨'; position: absolute; top: -6px; right: -4px; font-size: 1.1rem; }
   .f-animal.mare { width: 150px; height: 150px; border-width: 5px; animation: f-sus-jos 2.2s ease-in-out infinite; }
   .f-animal.mare .em { font-size: 5.2rem; }
@@ -331,8 +343,10 @@
   .f-album-loc span { font-size: 1.8rem; }
   .f-album-loc small { font-size: .62rem; line-height: 1.1; }
   .f-album-loc.rar { border-color: #bfdbfe; }
-  .f-album-loc.legendar { border-color: #fcd34d; }
+  .f-album-loc.legendar, .f-album-loc.special { border-color: #fcd34d; }
   .f-album-loc.gol span { filter: grayscale(1); opacity: .5; }
+  button.f-album-loc { cursor: pointer; font: inherit; color: inherit; }
+  .f-clocire-card .f-album-animale { width: 100%; max-height: 55vh; overflow-y: auto; padding: 2px; }
   .f-clocire { position: fixed; inset: 0; z-index: 120; background: #0f172acc; display: grid; place-items: center; align-content: center; gap: 10px; color: #fff; padding: 16px; }
   .f-clocire .f-ou { font-size: 7rem; animation: f-clatina .35s ease-in-out infinite; }
   .f-clocire-card { background: #fff; color: #1e293b; border-radius: 24px; padding: 22px; display: grid; gap: 10px; justify-items: center; text-align: center; width: min(100%, 360px); animation: f-salt .5s; }
@@ -385,6 +399,12 @@
   .lume-btn.timp { background: #e8f2fe; color: #1d5fb5; }
   .lume-btn.timp.putin { background: #fee2e2; color: #b91c1c; }
   .lume-btn.mina { background: #fde68a; color: #78350f; }
+  .lume-btn.bani { background: #dcfce7; color: #166534; }
+  .lume-magazin { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+  .lume-magazin .f-obiect { display: grid; justify-items: center; gap: 2px; padding: 8px 4px; }
+  .lume-magazin .ic { font-size: 1.7rem; }
+  .lume-magazin .n { font-weight: 800; font-size: .8rem; }
+  .lume-magazin .p { font-size: .78rem; color: #166534; font-weight: 800; }
   .lume-btn.mina.sclipeste { animation: mina-sclipeste 1s ease-in-out infinite; }
   @keyframes mina-sclipeste { 50% { box-shadow: 0 0 0 5px #ffd84d, 0 0 22px 6px #ffd84d; transform: scale(1.08); } }
   .lume-btn.inima.dat { background: #ffe4e6; }
@@ -522,6 +542,26 @@
   .f-recompensa span { background: #fff8e1; border-radius: 99px; padding: 6px 12px; font-weight: 900; }
   .f-rand-btn { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
   .f-deblocat { background: #e8f7ef; border: 2px dashed #1fa463; border-radius: 16px; padding: 10px 14px; margin-top: 12px; text-align: center; font-weight: 800; }
+  /* drumul de lecții și recapitularea: lauda după răspuns, „Ce ai făcut bine”, „Ce să reții”, întrebarea scrisă, cardul de recapitulare */
+  .f-lauda { margin: 10px auto 0; max-width: 520px; text-align: center; font-weight: 900; font-size: 1.15rem; border-radius: 14px; padding: 8px 14px; animation: apare-expl .3s; }
+  .f-lauda.bine { color: #137a48; background: #e8f7ef; }
+  .f-lauda.bland { color: #7a4b00; background: #fff8e1; font-weight: 800; }
+  .f-bine { background: #e8f7ef; border-radius: 16px; padding: 10px 14px; margin-top: 12px; text-align: left; line-height: 1.5; }
+  .f-bine b, .f-retine > b { display: block; margin-bottom: 4px; }
+  .f-retine { background: #fff8e1; border: 2px solid #f5d76e; border-radius: 16px; padding: 10px 14px; margin-top: 12px; text-align: left; }
+  .f-retine-q { padding: 8px 0; border-top: 1px dashed #f5d76e; }
+  .f-retine-q:first-of-type { border-top: 0; }
+  .f-retine-q .q { font-weight: 700; }
+  .f-retine-q .r { margin-top: 2px; }
+  .f-retine-q .e { margin-top: 2px; color: #555; font-size: .95rem; }
+  .intrebare.scrisa .f-scrie { text-align: center; font-weight: 800; color: #2f5bb7; }
+  .f-recap { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .f-recap .ic { font-size: 2.4rem; }
+  .f-recap .txt { flex: 1 1 200px; line-height: 1.4; }
+  .f-recap .txt b { font-size: 1.2rem; }
+  .f-recap .txt small { display: block; color: #6b5b00; font-weight: 700; margin-top: 2px; }
+  .f-recap .btn-mare { font-size: 1.15rem; padding: 12px 24px; }
+  html.contrast-mare .f-bine, html.contrast-mare .f-retine, html.contrast-mare .f-lauda { border: 2px solid #000; color: #000; background: #fff; }
   .f-luna { font-size: 4rem; text-align: center; }
   .f-copil { display: flex; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid #eef0f4; flex-wrap: wrap; }
   .f-copil:last-child { border-bottom: 0; }
@@ -754,6 +794,9 @@
   .f-idee { background: #f8fafc; border-radius: 12px; padding: 8px 10px; font-size: .95rem; }
   .f-idee b { display: block; font-size: .85rem; color: #475467; }
   .f-alege { display: grid; gap: 8px; margin-top: 8px; }
+  .f-comutator { display: flex; gap: 10px; align-items: flex-start; border: 2px solid #e3e7ef; border-radius: 12px; padding: 10px 12px; margin-top: 8px; cursor: pointer; }
+  .f-comutator input { width: 22px; height: 22px; flex: none; margin-top: 2px; }
+  .f-comutator small { display: block; font-weight: 400; color: #5b6475; }
   .f-alege label { display: flex; gap: 10px; align-items: flex-start; border: 2px solid #e3e7ef; border-radius: 12px; padding: 10px 12px; cursor: pointer; font-weight: 700; }
   .f-alege label small { display: block; color: var(--muted); font-weight: 600; }
   .f-tipar { display: none; }

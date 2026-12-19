@@ -38,14 +38,14 @@
   .exersare { align-self: center; background: #eef4ff; color: #1d4ed8; border-radius: 99px; padding: 4px 14px; font-weight: 800; }
   /* provocarea zilei */
   .serie-mare { text-align: center; font-size: clamp(1.6rem, 6vw, 2.4rem); font-weight: 900; color: #ea580c; margin: 6px 0; }
-  .nume-btn .serie-mica { color: #ea580c; }
   .plic-zi { background: #fff6d6; border-radius: 16px; padding: 12px; text-align: center; margin-top: 10px; }
   .plic-lista { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 8px; font-weight: 800; }
   .plic-lista span { background: #fff; border-radius: 12px; padding: 6px 10px; }
-  .clasament-zi { list-style: decimal; padding-left: 1.6em; margin: 8px 0 0; }
-  .clasament-zi li { display: list-item; padding: 6px 4px; border-bottom: 1px solid #eef0f4; }
-  .clasament-zi li span { display: inline-block; min-width: 60%; font-weight: 800; }
-  .clasament-zi li.eu { background: #fff2e6; border-radius: 10px; }
+  .zile-sapt { display: flex; gap: 8px; justify-content: center; margin: 6px 0; font-size: 1.6rem; }
+  .zile-sapt span { width: 44px; height: 44px; border-radius: 50%; background: #f1f3f7; display: grid; place-items: center; }
+  .zile-sapt span.da { background: #ffedd5; }
+  .obiectiv-bara { height: 16px; background: #eef0f4; border-radius: 99px; overflow: hidden; margin: 8px 0 4px; }
+  .obiectiv-bara i { display: block; height: 100%; background: linear-gradient(90deg, #22c55e, #16a34a); border-radius: 99px; }
   /* biletul de ieșire */
   .varianta.ales { outline: 5px solid var(--albastru); background: #eef4ff; }
   .fb-grila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px; }
@@ -348,7 +348,7 @@
     const ultim = Number(localStorage.getItem('je:tema-elev'));
     const zi = d.homework.kind === 'zi';
     arata(
-      antet(d, e('p', { class: 'centru' }, zi ? '5 întrebări pe zi, de luni până vineri. Fă-o în fiecare zi de școală și crește-ți seria 🔥!' : `${d.homework.count} întrebări. Răspunde în liniște, citește explicațiile, iar la sfârșit poți repara greșelile.`)),
+      antet(d, e('p', { class: 'centru' }, zi ? '5 întrebări pe zi, de luni până vineri. Fiecare zi făcută se adună și nu se pierde 🔥!' : `${d.homework.count} întrebări. Răspunde în liniște, citește explicațiile, iar la sfârșit poți repara greșelile.`)),
       card(
         e('h2', { class: 'centru' }, 'Cine ești?'),
         e(
@@ -361,7 +361,6 @@
               e('span', { class: 'av' }, s.gender === 'F' ? '👧' : '👦'),
               s.name,
               s.done ? e('small', {}, zi ? '✅ făcută azi' : '✅ trimisă') : null,
-              zi && s.serie ? e('small', { class: 'serie-mica' }, `🔥 ${s.serie}`) : null,
             ),
           ),
         ),
@@ -437,7 +436,8 @@
         try {
           const r = await cere(ZI_TOKEN != null ? `/api/zi/p/${encodeURIComponent(ZI_TOKEN)}/trimite` : `/api/zi/${encodeURIComponent(cod)}/trimite`, { student_id: elev.id, answers: raspunsuri });
           elev.done = true;
-          elev.serie = r.serie;
+          elev.sapt = r.sapt;
+          elev.total = r.zile;
           return rezultatZi(d, elev, r, gresite);
         } catch (err) {
           return zona.replaceChildren(e('p', { class: 'eroare' }, err.message), e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: gata }, 'Încearcă din nou')));
@@ -489,27 +489,34 @@
 
   // =================================================================== 🔥 PROVOCAREA ZILEI
   const zileText = (n) => (n === 1 ? 'o zi' : `${n} zile`);
+  // zilele de școală ale săptămânii: 🔥 cele făcute (fără să se piardă ceva dacă una lipsește)
+  const zileSapt = (s) => e('div', { class: 'zile-sapt', 'aria-hidden': 'true' }, Array.from({ length: s.din }, (_, i) => e('span', { class: i < s.facute ? 'da' : '' }, i < s.facute ? '🔥' : '·')));
+  const provocariText = (n) => (n === 1 ? 'o provocare' : n === 0 || (n % 100 >= 1 && n % 100 <= 19) ? `${n} provocări` : `${n} de provocări`);
   async function startZi(d, elev) {
     arata(card(e('p', { class: 'centru' }, 'Se încarcă…')));
     let info;
     try {
-      info = d.zi.personal ? { greseli: d.greseli || [], serie: elev.serie || 0, done: elev.done } : await cere(`/api/zi/${encodeURIComponent(cod)}/elev/${elev.id}`);
+      info = d.zi.personal ? { greseli: d.greseli || [], sapt: elev.sapt, total: elev.total || 0, done: elev.done } : await cere(`/api/zi/${encodeURIComponent(cod)}/elev/${elev.id}`);
     } catch (err) {
       return arata(card(e('p', { class: 'eroare' }, err.message), e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mic', onclick: () => alegeNume(d) }, 'Înapoi'))));
     }
-    elev.serie = info.serie;
+    const sapt = info.sapt || { facute: 0, din: 5 };
+    elev.sapt = sapt;
+    elev.total = info.total || 0;
     elev.done = info.done;
     const weekend = !d.zi.deScoala;
     const exersare = weekend || info.done || d.homework.closed;
-    const urm = d.zi.praguri.find((p) => p > info.serie);
+    const urm = d.zi.praguri.find((p) => p > elev.total);
     arata(
       card(
-        e('div', { class: 'icon-mare centru' }, info.serie ? '🔥' : '👋'),
+        e('div', { class: 'icon-mare centru' }, elev.total ? '🔥' : '👋'),
         e('h1', {}, `Bună, ${elev.name.split(' ')[0]}!`),
-        e('div', { class: 'serie-mare' }, info.serie ? `🔥 ${zileText(info.serie)} la rând` : weekend ? 'La următoarea zi de școală începi o serie 🔥' : 'Începe azi o serie 🔥'),
-        urm && !info.done ? e('p', { class: 'sub' }, `La ${urm} zile la rând primești un plic cu abțibilduri 🎁`) : null,
+        sapt.din ? zileSapt(sapt) : null,
+        e('div', { class: 'serie-mare' }, sapt.din ? `${sapt.facute} din ${sapt.din} zile săptămâna asta` : 'Săptămână de pauză 🌞'),
+        elev.total ? e('p', { class: 'sub centru' }, `⭐ În total ai făcut provocarea în ${zileText(elev.total)}.`) : null,
+        urm && !info.done ? e('p', { class: 'sub' }, `La ${urm} zile de provocare primești un plic cu abțibilduri 🎁 (mai ai ${zileText(urm - elev.total)})`) : null,
         weekend
-          ? e('p', { class: 'sub' }, d.zi.pauza ? `🌞 ${d.zi.pauza} Seria ta rămâne.` : '🌞 E weekend! Provocarea revine luni, iar seria ta rămâne. Poți să exersezi, dar nu se trimite.')
+          ? e('p', { class: 'sub' }, d.zi.pauza ? `🌞 ${d.zi.pauza} Zilele tale făcute rămân.` : '🌞 E weekend! Provocarea revine luni, iar zilele tale făcute rămân. Poți să exersezi, dar nu se trimite.')
           : info.done
             ? e('p', { class: 'sub' }, '✅ Ai făcut provocarea de azi. Ne vedem mâine! Poți să mai exersezi (nu se mai notează).')
             : e('p', { class: 'sub' }, `5 întrebări, cam 5 minute.${info.greseli.length ? ' Printre ele sunt și câteva la care ai greșit data trecută.' : ''}`),
@@ -545,19 +552,22 @@
     arata(
       card(
         e('div', { class: 'icon-mare centru' }, '🔥'),
-        e('h1', {}, r.first ? (r.serie > 1 ? `${zileText(r.serie)} la rând!` : 'Gata pe azi!') : 'Ai exersat din nou!'),
+        e('h1', {}, r.first ? 'Gata pe azi!' : 'Ai exersat din nou!'),
+        r.sapt?.din ? zileSapt(r.sapt) : null,
+        r.sapt?.din ? e('p', { class: 'sub centru' }, `🔥 ${r.sapt.facute} din ${r.sapt.din} zile săptămâna asta${r.zile ? ` · ⭐ ${zileText(r.zile)} în total` : ''}`) : null,
         e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
         r.first ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `💰 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null) : e('p', { class: 'sub' }, 'Recompensa se primește o dată pe zi.'),
         (r.diplome || []).map((x) => e('div', { class: 'plic-zi' }, e('div', { style: { fontSize: '3rem' } }, '🏆'), e('b', {}, `Ai primit o diplomă: ${x.emoji} ${x.title}`), e('div', { class: 'muted' }, x.text, '. Învățătorul și părinții tăi o pot tipări.'))),
         r.plic
-          ? e('div', { class: 'plic-zi' }, e('b', {}, `🎁 ${r.serie} zile la rând: un plic cu abțibilduri!`), e('div', { class: 'plic-lista' }, r.plic.stickers.map((x) => e('span', { title: x.fact }, x.icon, ' ', x.name, x.isNew ? ' ✨' : ''))))
+          ? e('div', { class: 'plic-zi' }, e('b', {}, `🎁 ${r.plic.prag} zile de provocare: un plic cu abțibilduri!`), e('div', { class: 'plic-lista' }, r.plic.stickers.map((x) => e('span', { title: x.fact }, x.icon, ' ', x.name, x.isNew ? ' ✨' : ''))))
           : null,
         e('div', { class: 'rand-btn' }, gresite.length ? e('button', { class: 'btn-mare', onclick: () => repara(d, elev, gresite) }, `🔁 Repară greșelile (${gresite.length})`) : null, e('button', { class: 'btn-mic', onclick: () => inapoi(d, elev) }, 'Înapoi')),
       ),
-      r.clasament?.length
+      r.obiectiv?.tinta
         ? card(
-            e('h2', { class: 'centru' }, '🔥 Seriile clasei'),
-            e('ol', { class: 'clasament-zi' }, r.clasament.map((x) => e('li', { class: x.id === elev.id ? 'eu' : '' }, e('span', {}, x.name, x.azi ? ' ✅' : ''), e('b', {}, `🔥 ${x.serie}`)))),
+            e('h2', { class: 'centru' }, `🎯 Împreună, clasa a făcut ${provocariText(r.obiectiv.facute)} săptămâna asta`),
+            e('div', { class: 'obiectiv-bara' }, e('i', { style: { width: `${Math.min(100, Math.round((100 * r.obiectiv.facute) / r.obiectiv.tinta))}%` } })),
+            e('p', { class: 'sub centru' }, r.obiectiv.facute >= r.obiectiv.tinta ? `🎉 Ați atins ținta clasei: ${r.obiectiv.tinta}! Bravo tuturor!` : `Ținta clasei: ${r.obiectiv.tinta}. Fiecare provocare făcută ajută toată clasa!`),
           )
         : null,
     );

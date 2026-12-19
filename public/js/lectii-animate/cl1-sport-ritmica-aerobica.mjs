@@ -22,7 +22,7 @@ export const PASI = [
   { c: 'B', poza: 'arata', t: 'Pe fiecare timp facem un pas. După opt timpi schimbăm mișcarea, toți odată.' },
   { c: 'C', poza: 'bucuros', t: 'Opt pași pe loc, apoi opt pași laterali!' },
   { c: 'B', q: { text: 'Câți timpi numărăm la aerobică?', var: ['opt', 'trei', 'douăzeci'], corect: 'opt', bine: 'Corect! Numărăm câte opt timpi.', rau: 'La aerobică numărăm câte opt timpi.' } },
-  { c: 'B', poza: 'arata', t: 'La început ne încălzim cu mișcări ușoare. La final ne liniștim: muzică lentă, respirăm adânc și ne întindem.' },
+  { c: 'B', poza: 'arata', t: 'La început ne încălzim cu mișcări ușoare. La final ne liniștim: muzică lentă, respirăm adânc și ne întindem.', s: { creta: [] } },
   { c: 'B', q: { text: 'Ce facem la finalul aerobicii?', var: ['ne liniștim', 'alergăm tare', 'sărim mult'], corect: 'ne liniștim', bine: 'Bravo! Respirăm adânc și ne întindem.', rau: 'La final ne liniștim, pe muzică lentă.' } },
   { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: la ritmică mișcăm obiectele pe muzică, iar la aerobică facem pașii pe timpi, numărând până la opt.', s: { obiecte: [], card: { titlu: '⭐ Pe muzică', randuri: ['Ritmică: panglică, cerc, minge', 'Aerobică: pași pe ritm', 'Număr timpii până la 8'] } } },
   FINAL,

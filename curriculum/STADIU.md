@@ -3,29 +3,29 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**498 din 1308 lecții din programă au lecție animată publicată (38%).**
+**801 din 1308 lecții din programă au lecție animată publicată (61%).**
 
-Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”).
+Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
 ## Rezumat — trunchi comun
 
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
-| Limba și literatura română |  |  |  | [2/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 2/76 |
-| Matematică |  |  |  | [3/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 3/89 |
+| Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [35/35](#clasa-a-iv-a-limba-si-literatura-romana) | 76/76 |
+| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [46/46](#clasa-a-iv-a-matematica) | 89/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
-| Științe ale naturii |  |  |  | [0/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 0/45 |
-| Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
+| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [24/24](#clasa-a-iv-a-stiinte-ale-naturii) | 45/45 |
+| Istorie |  |  |  |  | [10/27](#clasa-a-iv-a-istorie) | 10/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
-| Educație civică |  |  |  | [2/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 2/36 |
+| Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
 | Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [8/8](#clasa-i-dezvoltare-personala) | [8/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 32/32 |
 | Comunicare în limba modernă 1 | [8/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [8/8](#clasa-i-comunicare-in-limba-moderna-1) | [8/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 24/24 |
-| Limba modernă |  |  |  | [0/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 0/30 |
-| Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [15/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [1/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 40/64 |
-| Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [16/16](#clasa-i-muzica-si-miscare) | [16/16](#clasa-a-ii-a-muzica-si-miscare) | [0/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 48/69 |
-| Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [16/16](#clasa-i-educatie-fizica) | [15/15](#clasa-a-ii-a-educatie-fizica) | [0/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 46/102 |
-| Joc și mișcare |  |  |  | [0/9](#clasa-a-iii-a-joc-si-miscare) | [0/9](#clasa-a-iv-a-joc-si-miscare) | 0/18 |
+| Limba modernă |  |  |  | [14/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 14/30 |
+| Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [15/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [17/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 56/64 |
+| Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [16/16](#clasa-i-muzica-si-miscare) | [16/16](#clasa-a-ii-a-muzica-si-miscare) | [10/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 58/69 |
+| Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [16/16](#clasa-i-educatie-fizica) | [15/15](#clasa-a-ii-a-educatie-fizica) | [27/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 73/102 |
+| Joc și mișcare |  |  |  | [9/9](#clasa-a-iii-a-joc-si-miscare) | [0/9](#clasa-a-iv-a-joc-si-miscare) | 9/18 |
 
 ## Rezumat — opționale
 
@@ -675,69 +675,69 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Comunicăm politicos**
 
-- [x] Mă prezint și îl prezint pe colegul meu <sub>`2-romana-ne-prezentam-prezentam-pe-cineva`</sub> → 🎬 `cl2-ne-prezentam`
-- [x] Cerem și dăm informații <sub>`2-romana-cerem-dam-informatii`</sub> → 🎬 `cl2-cerem-informatii`
-- [x] Părerea mea: formulăm o idee, o opinie, o solicitare <sub>`2-romana-parerea-mea`</sub> → 🎬 `cl2-parerea-mea`
-- [x] Cuvintele politeții: salutul, cererea, respectarea opiniei celuilalt <sub>`2-romana-politetea-verbala`</sub> → 🎬 `cl2-politetea-verbala`
-- [x] Dialogul: cum îl începem, îl continuăm și îl încheiem <sub>`2-romana-dialogul-incepe-continua-incheie`</sub> → 🎬 `cl2-dialogul`
-- [x] Dialog: mediul înconjurător, curățenia în clasă și acasă <sub>`2-romana-dialog-mediu-igiena`</sub> → 🎬 `cl2-dialog-mediu-igiena`
-- [x] Cum ne purtăm în autobuz și la spectacol <sub>`2-romana-comportarea-autobuz-spectacol`</sub> → 🎬 `cl2-autobuz-spectacol`
+- [x] Mă prezint și îl prezint pe colegul meu <sub>`2-romana-ne-prezentam-prezentam-pe-cineva`</sub> → 🎬 `cl2-ne-prezentam` 🚀
+- [x] Cerem și dăm informații <sub>`2-romana-cerem-dam-informatii`</sub> → 🎬 `cl2-cerem-informatii` 🚀
+- [x] Părerea mea: formulăm o idee, o opinie, o solicitare <sub>`2-romana-parerea-mea`</sub> → 🎬 `cl2-parerea-mea` 🚀
+- [x] Cuvintele politeții: salutul, cererea, respectarea opiniei celuilalt <sub>`2-romana-politetea-verbala`</sub> → 🎬 `cl2-politetea-verbala` 🚀
+- [x] Dialogul: cum îl începem, îl continuăm și îl încheiem <sub>`2-romana-dialogul-incepe-continua-incheie`</sub> → 🎬 `cl2-dialogul` 🚀
+- [x] Dialog: mediul înconjurător, curățenia în clasă și acasă <sub>`2-romana-dialog-mediu-igiena`</sub> → 🎬 `cl2-dialog-mediu-igiena` 🚀
+- [x] Cum ne purtăm în autobuz și la spectacol <sub>`2-romana-comportarea-autobuz-spectacol`</sub> → 🎬 `cl2-autobuz-spectacol` 🚀
 
 **Povestim și descriem**
 
-- [x] Ascultăm un text: personaje, loc, timp, ordinea întâmplărilor <sub>`2-romana-ascultam-textul`</sub> → 🎬 `cl2-ascultam-textul`
-- [x] Povestim întâmplări trăite sau observate <sub>`2-romana-povestim-intamplari`</sub> → 🎬 `cl2-povestim-intamplari`
-- [x] Repovestim un text citit <sub>`2-romana-repovestim-textul-citit`</sub> → 🎬 `cl2-repovestim`
-- [x] Descriem un obiect, un fenomen, o persoană <sub>`2-romana-descriem`</sub> → 🎬 `cl2-descriem`
-- [x] Legăm propozițiile: și, atunci, însă, deoarece, dacă <sub>`2-romana-cuvinte-de-legatura`</sub> → 🎬 `cl2-cuvinte-de-legatura`
-- [x] Vorbim corect: unul sau mai mulți, el sau ea <sub>`2-romana-acordul`</sub> → 🎬 `cl2-acordul`
-- [x] Pronunție clară și intonație: propoziția exclamativă <sub>`2-romana-intonatia-exclamativa`</sub> → 🎬 `cl2-propozitia-exclamativa`
+- [x] Ascultăm un text: personaje, loc, timp, ordinea întâmplărilor <sub>`2-romana-ascultam-textul`</sub> → 🎬 `cl2-ascultam-textul` 🚀
+- [x] Povestim întâmplări trăite sau observate <sub>`2-romana-povestim-intamplari`</sub> → 🎬 `cl2-povestim-intamplari` 🚀
+- [x] Repovestim un text citit <sub>`2-romana-repovestim-textul-citit`</sub> → 🎬 `cl2-repovestim` 🚀
+- [x] Descriem un obiect, un fenomen, o persoană <sub>`2-romana-descriem`</sub> → 🎬 `cl2-descriem` 🚀
+- [x] Legăm propozițiile: și, atunci, însă, deoarece, dacă <sub>`2-romana-cuvinte-de-legatura`</sub> → 🎬 `cl2-cuvinte-de-legatura` 🚀
+- [x] Vorbim corect: unul sau mai mulți, el sau ea <sub>`2-romana-acordul`</sub> → 🎬 `cl2-acordul` 🚀
+- [x] Pronunție clară și intonație: propoziția exclamativă <sub>`2-romana-intonatia-exclamativa`</sub> → 🎬 `cl2-propozitia-exclamativa` 🚀
 
 **Sunete, silabe, cuvinte, propoziții**
 
 - [x] Sunetele limbii române: vocale și consoane <sub>`2-romana-vocale-consoane`</sub> → 🎬 `cl1-vocale`
-- [x] Alfabetul și ordinea alfabetică <sub>`2-romana-alfabetul-ordinea-alfabetica`</sub> → 🎬 `cl2-ordinea-alfabetica`
-- [x] Despărțirea cuvintelor în silabe la capăt de rând <sub>`2-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl2-despartire-silabe`
-- [x] Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte <sub>`2-romana-jocuri-cu-cuvinte`</sub> → 🎬 `cl2-jocuri-cu-cuvinte`
-- [x] Propoziția crescătoare: adăugăm, scoatem, mutăm cuvinte <sub>`2-romana-propozitia-creste`</sub> → 🎬 `cl2-propozitia-creste`
-- [x] Cuvinte cu sens asemănător <sub>`2-romana-sens-asemanator`</sub> → 🎬 `cl2-sinonime`
+- [x] Alfabetul și ordinea alfabetică <sub>`2-romana-alfabetul-ordinea-alfabetica`</sub> → 🎬 `cl2-ordinea-alfabetica` 🚀
+- [x] Despărțirea cuvintelor în silabe la capăt de rând <sub>`2-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl2-despartire-silabe` 🚀
+- [x] Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte <sub>`2-romana-jocuri-cu-cuvinte`</sub> → 🎬 `cl2-jocuri-cu-cuvinte` 🚀
+- [x] Propoziția crescătoare: adăugăm, scoatem, mutăm cuvinte <sub>`2-romana-propozitia-creste`</sub> → 🎬 `cl2-propozitia-creste` 🚀
+- [x] Cuvinte cu sens asemănător <sub>`2-romana-sens-asemanator`</sub> → 🎬 `cl2-sinonime` 🚀
 - [x] Cuvinte cu sens opus <sub>`2-romana-sens-opus`</sub> → 🎬 `romana-antonime`
-- [x] Cuvinte care se scriu la fel, dar înseamnă altceva <sub>`2-romana-aceeasi-forma`</sub> → 🎬 `cl2-aceeasi-forma`
+- [x] Cuvinte care se scriu la fel, dar înseamnă altceva <sub>`2-romana-aceeasi-forma`</sub> → 🎬 `cl2-aceeasi-forma` 🚀
 
 **Citim texte**
 
-- [x] Cuprinsul unei cărți <sub>`2-romana-cuprinsul-cartii`</sub> → 🎬 `cl2-cuprinsul-cartii`
-- [x] Textul: titlu, autor, alineate, așezare în pagină <sub>`2-romana-textul-titlu-autor-alineate`</sub> → 🎬 `cl2-textul-asezare`
-- [x] Citim cu intonație: punctul, întrebarea, exclamarea, dialogul <sub>`2-romana-citim-cu-intonatie`</sub> → 🎬 `cl2-citim-cu-intonatie`
-- [x] Textul narativ: personajele <sub>`2-romana-textul-narativ-personaje`</sub> → 🎬 `cl2-personajele`
-- [x] Textul narativ: povestim ce am citit <sub>`2-romana-textul-narativ-povestirea`</sub> → 🎬 `cl2-povestirea-textului`
-- [x] Textul liric: poezii despre copilărie <sub>`2-romana-textul-liric`</sub> → 🎬 `cl2-textul-liric`
-- [x] Textul informativ: aflăm lucruri adevărate <sub>`2-romana-textul-informativ`</sub> → 🎬 `cl2-textul-informativ`
-- [x] Simboluri, semne și coduri <sub>`2-romana-simboluri-si-coduri`</sub> → 🎬 `cl2-simboluri-coduri`
+- [x] Cuprinsul unei cărți <sub>`2-romana-cuprinsul-cartii`</sub> → 🎬 `cl2-cuprinsul-cartii` 🚀
+- [x] Textul: titlu, autor, alineate, așezare în pagină <sub>`2-romana-textul-titlu-autor-alineate`</sub> → 🎬 `cl2-textul-asezare` 🚀
+- [x] Citim cu intonație: punctul, întrebarea, exclamarea, dialogul <sub>`2-romana-citim-cu-intonatie`</sub> → 🎬 `cl2-citim-cu-intonatie` 🚀
+- [x] Textul narativ: personajele <sub>`2-romana-textul-narativ-personaje`</sub> → 🎬 `cl2-personajele` 🚀
+- [x] Textul narativ: povestim ce am citit <sub>`2-romana-textul-narativ-povestirea`</sub> → 🎬 `cl2-povestirea-textului` 🚀
+- [x] Textul liric: poezii despre copilărie <sub>`2-romana-textul-liric`</sub> → 🎬 `cl2-textul-liric` 🚀
+- [x] Textul informativ: aflăm lucruri adevărate <sub>`2-romana-textul-informativ`</sub> → 🎬 `cl2-textul-informativ` 🚀
+- [x] Simboluri, semne și coduri <sub>`2-romana-simboluri-si-coduri`</sub> → 🎬 `cl2-simboluri-coduri` 🚀
 
 **Scriem corect**
 
-- [x] Recapitulăm grupurile ce, ci, ge, gi, che, chi, ghe, ghi <sub>`2-romana-grupurile-de-litere`</sub> → 🎬 `cl2-grupurile-de-litere`
-- [x] m înainte de p și b <sub>`2-romana-m-inainte-de-p-b`</sub> → 🎬 `cl2-m-inainte-de-p-b`
-- [x] Scriem corect cuvinte cu oa, ea, ia, ie, ua, uă <sub>`2-romana-diftongi`</sub> → 🎬 `cl2-diftongi`
-- [x] â sau î? <sub>`2-romana-a-i-din`</sub> → 🎬 `cl2-a-sau-i`
-- [x] Litera x: cs sau gz <sub>`2-romana-litera-x`</sub> → 🎬 `cl2-litera-x`
-- [x] într-un, într-o, dintr-un, dintr-o <sub>`2-romana-intr-un-dintr-un`</sub> → 🎬 `cl2-intr-un-dintr-un`
-- [x] sa sau s-a? sau sau s-au? <sub>`2-romana-sa-s-a-sau-s-au`</sub> → 🎬 `cl2-ortograme`
-- [x] Semnul exclamării <sub>`2-romana-semnul-exclamarii`</sub> → 🎬 `cl2-semnul-exclamarii`
-- [x] Virgula: când chemăm pe cineva și când enumerăm <sub>`2-romana-virgula`</sub> → 🎬 `cl2-virgula`
-- [x] Două puncte <sub>`2-romana-doua-puncte`</sub> → 🎬 `cl2-doua-puncte`
-- [x] Pagina caietului: tip II, dictando, titlu, autor, alineat <sub>`2-romana-pagina-caietului`</sub> → 🎬 `cl2-pagina-caietului`
-- [x] Copiere, transcriere, dictare <sub>`2-romana-copiere-transcriere-dictare`</sub> → 🎬 `cl2-copiere-dictare`
+- [x] Recapitulăm grupurile ce, ci, ge, gi, che, chi, ghe, ghi <sub>`2-romana-grupurile-de-litere`</sub> → 🎬 `cl2-grupurile-de-litere` 🚀
+- [x] m înainte de p și b <sub>`2-romana-m-inainte-de-p-b`</sub> → 🎬 `cl2-m-inainte-de-p-b` 🚀
+- [x] Scriem corect cuvinte cu oa, ea, ia, ie, ua, uă <sub>`2-romana-diftongi`</sub> → 🎬 `cl2-diftongi` 🚀
+- [x] â sau î? <sub>`2-romana-a-i-din`</sub> → 🎬 `cl2-a-sau-i` 🚀
+- [x] Litera x: cs sau gz <sub>`2-romana-litera-x`</sub> → 🎬 `cl2-litera-x` 🚀
+- [x] într-un, într-o, dintr-un, dintr-o <sub>`2-romana-intr-un-dintr-un`</sub> → 🎬 `cl2-intr-un-dintr-un` 🚀
+- [x] sa sau s-a? sau sau s-au? <sub>`2-romana-sa-s-a-sau-s-au`</sub> → 🎬 `cl2-ortograme` 🚀
+- [x] Semnul exclamării <sub>`2-romana-semnul-exclamarii`</sub> → 🎬 `cl2-semnul-exclamarii` 🚀
+- [x] Virgula: când chemăm pe cineva și când enumerăm <sub>`2-romana-virgula`</sub> → 🎬 `cl2-virgula` 🚀
+- [x] Două puncte <sub>`2-romana-doua-puncte`</sub> → 🎬 `cl2-doua-puncte` 🚀
+- [x] Pagina caietului: tip II, dictando, titlu, autor, alineat <sub>`2-romana-pagina-caietului`</sub> → 🎬 `cl2-pagina-caietului` 🚀
+- [x] Copiere, transcriere, dictare <sub>`2-romana-copiere-transcriere-dictare`</sub> → 🎬 `cl2-copiere-dictare` 🚀
 
 **Scriem mesaje și texte**
 
-- [x] Biletul de mulțumire, de informare, de solicitare <sub>`2-romana-biletul`</sub> → 🎬 `cl2-biletul`
-- [x] Felicitarea <sub>`2-romana-felicitarea`</sub> → 🎬 `cl2-felicitarea`
-- [x] Afișul <sub>`2-romana-afisul`</sub> → 🎬 `cl2-afisul`
-- [x] Răspundem în scris la întrebări <sub>`2-romana-raspundem-in-scris`</sub> → 🎬 `cl2-raspundem-in-scris`
-- [x] Compunem 3–7 propoziții după imagini sau după întrebări <sub>`2-romana-compunerea`</sub> → 🎬 `cl2-compunerea`
-- [x] Cartea, ziarul sau revista clasei <sub>`2-romana-revista-clasei`</sub> → 🎬 `cl2-revista-clasei`
+- [x] Biletul de mulțumire, de informare, de solicitare <sub>`2-romana-biletul`</sub> → 🎬 `cl2-biletul` 🚀
+- [x] Felicitarea <sub>`2-romana-felicitarea`</sub> → 🎬 `cl2-felicitarea` 🚀
+- [x] Afișul <sub>`2-romana-afisul`</sub> → 🎬 `cl2-afisul` 🚀
+- [x] Răspundem în scris la întrebări <sub>`2-romana-raspundem-in-scris`</sub> → 🎬 `cl2-raspundem-in-scris` 🚀
+- [x] Compunem 3–7 propoziții după imagini sau după întrebări <sub>`2-romana-compunerea`</sub> → 🎬 `cl2-compunerea` 🚀
+- [x] Cartea, ziarul sau revista clasei <sub>`2-romana-revista-clasei`</sub> → 🎬 `cl2-revista-clasei` 🚀
 
 ### Clasa a II-a · Matematică și explorarea mediului
 
@@ -745,96 +745,96 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Numerele naturale de la 0 la 1000**
 
-- [x] Numerele până la 100, scrise cu cifre și cu litere <sub>`2-matematica-numere-0-100-litere`</sub> → 🎬 `cl2-numere-cu-litere`
-- [x] Sutele întregi: 100, 200, …, 1000 <sub>`2-matematica-sute-intregi`</sub> → 🎬 `cl2-sute-intregi`
-- [x] Numerele de trei cifre: sute, zeci, unități <sub>`2-matematica-numere-trei-cifre`</sub> → 🎬 `cl2-numere-trei-cifre`
-- [x] Comparăm numerele până la 1000 <sub>`2-matematica-comparare-0-1000`</sub> → 🎬 `cl2-comparare-1000`
-- [x] Ordonăm numerele până la 1000; axa numerelor <sub>`2-matematica-ordonare-0-1000`</sub> → 🎬 `cl2-ordonare-1000`
-- [x] Numere pare și impare până la 1000 <sub>`2-matematica-pare-impare`</sub> → 🎬 `cl2-pare-impare`
-- [x] Rotunjim la zeci și la sute; estimăm rezultatul <sub>`2-matematica-rotunjire-zeci-sute`</sub> → 🎬 `cl2-rotunjire-zeci-sute`
+- [x] Numerele până la 100, scrise cu cifre și cu litere <sub>`2-matematica-numere-0-100-litere`</sub> → 🎬 `cl2-numere-cu-litere` 🚀
+- [x] Sutele întregi: 100, 200, …, 1000 <sub>`2-matematica-sute-intregi`</sub> → 🎬 `cl2-sute-intregi` 🚀
+- [x] Numerele de trei cifre: sute, zeci, unități <sub>`2-matematica-numere-trei-cifre`</sub> → 🎬 `cl2-numere-trei-cifre` 🚀
+- [x] Comparăm numerele până la 1000 <sub>`2-matematica-comparare-0-1000`</sub> → 🎬 `cl2-comparare-1000` 🚀
+- [x] Ordonăm numerele până la 1000; axa numerelor <sub>`2-matematica-ordonare-0-1000`</sub> → 🎬 `cl2-ordonare-1000` 🚀
+- [x] Numere pare și impare până la 1000 <sub>`2-matematica-pare-impare`</sub> → 🎬 `cl2-pare-impare` 🚀
+- [x] Rotunjim la zeci și la sute; estimăm rezultatul <sub>`2-matematica-rotunjire-zeci-sute`</sub> → 🎬 `cl2-rotunjire-zeci-sute` 🚀
 
 **Adunarea și scăderea în concentrul 0–1000**
 
-- [x] Adunăm și scădem sute și zeci întregi <sub>`2-matematica-sute-zeci-intregi`</sub> → 🎬 `cl2-sute-zeci-intregi`
-- [x] Adunarea până la 1000, fără trecere peste ordin <sub>`2-matematica-adunare-0-1000-fara`</sub> → 🎬 `cl2-adunare-1000-fara`
-- [x] Scăderea până la 1000, fără trecere peste ordin <sub>`2-matematica-scadere-0-1000-fara`</sub> → 🎬 `cl2-scadere-1000-fara`
-- [x] Adunarea până la 1000, cu trecere peste ordin <sub>`2-matematica-adunare-0-1000-cu`</sub> → 🎬 `cl2-adunare-1000-cu`
-- [x] Scăderea până la 1000, cu trecere peste ordin <sub>`2-matematica-scadere-0-1000-cu`</sub> → 🎬 `cl2-scadere-1000-cu`
-- [x] Aflăm termenul necunoscut <sub>`2-matematica-termen-necunoscut`</sub> → 🎬 `cl2-termen-necunoscut`
+- [x] Adunăm și scădem sute și zeci întregi <sub>`2-matematica-sute-zeci-intregi`</sub> → 🎬 `cl2-sute-zeci-intregi` 🚀
+- [x] Adunarea până la 1000, fără trecere peste ordin <sub>`2-matematica-adunare-0-1000-fara`</sub> → 🎬 `cl2-adunare-1000-fara` 🚀
+- [x] Scăderea până la 1000, fără trecere peste ordin <sub>`2-matematica-scadere-0-1000-fara`</sub> → 🎬 `cl2-scadere-1000-fara` 🚀
+- [x] Adunarea până la 1000, cu trecere peste ordin <sub>`2-matematica-adunare-0-1000-cu`</sub> → 🎬 `cl2-adunare-1000-cu` 🚀
+- [x] Scăderea până la 1000, cu trecere peste ordin <sub>`2-matematica-scadere-0-1000-cu`</sub> → 🎬 `cl2-scadere-1000-cu` 🚀
+- [x] Aflăm termenul necunoscut <sub>`2-matematica-termen-necunoscut`</sub> → 🎬 `cl2-termen-necunoscut` 🚀
 
 **Înmulțirea și împărțirea în concentrul 0–100**
 
-- [x] Înmulțirea ca adunare repetată: factori și produs <sub>`2-matematica-inmultirea-adunare-repetata`</sub> → 🎬 `cl2-inmultirea`
-- [x] Înmulțirea: schimbăm ordinea factorilor; înmulțim cu 1 și cu 0 <sub>`2-matematica-proprietati-inmultire`</sub> → 🎬 `cl2-proprietati-inmultire`
-- [x] Înmulțirea cu 2 și cu 3 <sub>`2-matematica-inmultire-2-3`</sub> → 🎬 `cl2-inmultire-2-3`
-- [x] Înmulțirea cu 4 și cu 5 <sub>`2-matematica-inmultire-4-5`</sub> → 🎬 `cl2-inmultire-4-5`
-- [x] Înmulțirea cu 6 și cu 7 <sub>`2-matematica-inmultire-6-7`</sub> → 🎬 `cl2-inmultire-6-7`
-- [x] Înmulțirea cu 8, cu 9 și cu 10 <sub>`2-matematica-inmultire-8-9-10`</sub> → 🎬 `cl2-inmultire-8-9-10`
-- [x] Împărțirea: împărțim în părți egale (scăderi repetate) <sub>`2-matematica-impartirea-parti-egale`</sub> → 🎬 `cl2-impartire`
-- [x] Împărțim folosind tabla înmulțirii <sub>`2-matematica-impartirea-cu-inmultirea`</sub> → 🎬 `cl2-impartirea-tabla`
-- [x] Proba înmulțirii și proba împărțirii <sub>`2-matematica-proba-inmultirii-impartirii`</sub> → 🎬 `cl2-impartire`
-- [x] Ordinea efectuării operațiilor <sub>`2-matematica-ordinea-operatiilor`</sub> → 🎬 `cl2-ordinea-operatiilor`
-- [x] Jumătatea și sfertul: ½ și ¼; dublul <sub>`2-matematica-jumatate-sfert`</sub> → 🎬 `cl2-jumatate-sfert`
-- [x] Fracții echivalente: ½ = 2/4 <sub>`2-matematica-fractii-echivalente`</sub> → 🎬 `cl2-fractii-echivalente`
+- [x] Înmulțirea ca adunare repetată: factori și produs <sub>`2-matematica-inmultirea-adunare-repetata`</sub> → 🎬 `cl2-inmultirea` 🚀
+- [x] Înmulțirea: schimbăm ordinea factorilor; înmulțim cu 1 și cu 0 <sub>`2-matematica-proprietati-inmultire`</sub> → 🎬 `cl2-proprietati-inmultire` 🚀
+- [x] Înmulțirea cu 2 și cu 3 <sub>`2-matematica-inmultire-2-3`</sub> → 🎬 `cl2-inmultire-2-3` 🚀
+- [x] Înmulțirea cu 4 și cu 5 <sub>`2-matematica-inmultire-4-5`</sub> → 🎬 `cl2-inmultire-4-5` 🚀
+- [x] Înmulțirea cu 6 și cu 7 <sub>`2-matematica-inmultire-6-7`</sub> → 🎬 `cl2-inmultire-6-7` 🚀
+- [x] Înmulțirea cu 8, cu 9 și cu 10 <sub>`2-matematica-inmultire-8-9-10`</sub> → 🎬 `cl2-inmultire-8-9-10` 🚀
+- [x] Împărțirea: împărțim în părți egale (scăderi repetate) <sub>`2-matematica-impartirea-parti-egale`</sub> → 🎬 `cl2-impartire` 🚀
+- [x] Împărțim folosind tabla înmulțirii <sub>`2-matematica-impartirea-cu-inmultirea`</sub> → 🎬 `cl2-impartirea-tabla` 🚀
+- [x] Proba înmulțirii și proba împărțirii <sub>`2-matematica-proba-inmultirii-impartirii`</sub> → 🎬 `cl2-impartire` 🚀
+- [x] Ordinea efectuării operațiilor <sub>`2-matematica-ordinea-operatiilor`</sub> → 🎬 `cl2-ordinea-operatiilor` 🚀
+- [x] Jumătatea și sfertul: ½ și ¼; dublul <sub>`2-matematica-jumatate-sfert`</sub> → 🎬 `cl2-jumatate-sfert` 🚀
+- [x] Fracții echivalente: ½ = 2/4 <sub>`2-matematica-fractii-echivalente`</sub> → 🎬 `cl2-fractii-echivalente` 🚀
 
 **Probleme**
 
-- [x] Probleme cu una sau două operații de adunare și scădere <sub>`2-matematica-probleme-adunare-scadere`</sub> → 🎬 `cl2-probleme-adunare-scadere`
-- [x] Probleme cu înmulțire și împărțire <sub>`2-matematica-probleme-inmultire-impartire`</sub> → 🎬 `cl2-probleme-inmultire`
-- [x] Probleme cu mai multe operații; compunem probleme <sub>`2-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl2-probleme-mai-multe`
+- [x] Probleme cu una sau două operații de adunare și scădere <sub>`2-matematica-probleme-adunare-scadere`</sub> → 🎬 `cl2-probleme-adunare-scadere` 🚀
+- [x] Probleme cu înmulțire și împărțire <sub>`2-matematica-probleme-inmultire-impartire`</sub> → 🎬 `cl2-probleme-inmultire` 🚀
+- [x] Probleme cu mai multe operații; compunem probleme <sub>`2-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl2-probleme-mai-multe` 🚀
 
 **Figuri și corpuri geometrice**
 
-- [x] Unde se află? Rânduri, coloane și repere <sub>`2-matematica-localizare-rand-coloana`</sub> → 🎬 `cl2-rand-coloana`
-- [x] Figurile plane, semicercul și axa de simetrie <sub>`2-matematica-figuri-semicerc-simetrie`</sub> → 🎬 `cl2-figuri-simetrie`
-- [x] Cub, cuboid, cilindru, sferă, con: le construim din desfășurare <sub>`2-matematica-corpuri-desfasurare`</sub> → 🎬 `cl2-corpuri`
+- [x] Unde se află? Rânduri, coloane și repere <sub>`2-matematica-localizare-rand-coloana`</sub> → 🎬 `cl2-rand-coloana` 🚀
+- [x] Figurile plane, semicercul și axa de simetrie <sub>`2-matematica-figuri-semicerc-simetrie`</sub> → 🎬 `cl2-figuri-simetrie` 🚀
+- [x] Cub, cuboid, cilindru, sferă, con: le construim din desfășurare <sub>`2-matematica-corpuri-desfasurare`</sub> → 🎬 `cl2-corpuri` 🚀
 
 **Măsurări**
 
-- [x] Lungimea: metrul, centimetrul, milimetrul <sub>`2-matematica-metrul-cm-mm`</sub> → 🎬 `cl2-metrul-cm-mm`
-- [x] Capacitatea: litrul și mililitrul <sub>`2-matematica-litrul-mililitrul`</sub> → 🎬 `cl2-litrul-mililitrul`
-- [x] Masa: kilogramul, gramul; cântarul și balanța <sub>`2-matematica-kilogramul-gramul`</sub> → 🎬 `cl2-kilogramul-gramul`
-- [x] Ora și minutele: 1 oră = 60 de minute, din 5 în 5 <sub>`2-matematica-ora-minutul`</sub> → 🎬 `cl2-ora-minutul`
-- [x] Jumătatea de oră și sfertul de oră <sub>`2-matematica-jumatate-sfert-ora`</sub> → 🎬 `cl2-jumatate-sfert-ora`
-- [x] Calendarul: alaltăieri, ieri, azi, mâine, poimâine; săptămâna, luna, anul <sub>`2-matematica-calendarul`</sub> → 🎬 `cl2-calendarul`
-- [x] Anotimpurile și lunile lor <sub>`2-matematica-anotimpuri-luni`</sub> → 🎬 `cl2-anotimpuri-luni`
-- [x] Leul: bancnotele de 200 și 500 de lei; schimburi până la 1000 <sub>`2-matematica-lei-200-500`</sub> → 🎬 `cl2-lei-200-500`
-- [x] Euro și cenții <sub>`2-matematica-euro`</sub> → 🎬 `cl2-euro`
+- [x] Lungimea: metrul, centimetrul, milimetrul <sub>`2-matematica-metrul-cm-mm`</sub> → 🎬 `cl2-metrul-cm-mm` 🚀
+- [x] Capacitatea: litrul și mililitrul <sub>`2-matematica-litrul-mililitrul`</sub> → 🎬 `cl2-litrul-mililitrul` 🚀
+- [x] Masa: kilogramul, gramul; cântarul și balanța <sub>`2-matematica-kilogramul-gramul`</sub> → 🎬 `cl2-kilogramul-gramul` 🚀
+- [x] Ora și minutele: 1 oră = 60 de minute, din 5 în 5 <sub>`2-matematica-ora-minutul`</sub> → 🎬 `cl2-ora-minutul` 🚀
+- [x] Jumătatea de oră și sfertul de oră <sub>`2-matematica-jumatate-sfert-ora`</sub> → 🎬 `cl2-jumatate-sfert-ora` 🚀
+- [x] Calendarul: alaltăieri, ieri, azi, mâine, poimâine; săptămâna, luna, anul <sub>`2-matematica-calendarul`</sub> → 🎬 `cl2-calendarul` 🚀
+- [x] Anotimpurile și lunile lor <sub>`2-matematica-anotimpuri-luni`</sub> → 🎬 `cl2-anotimpuri-luni` 🚀
+- [x] Leul: bancnotele de 200 și 500 de lei; schimburi până la 1000 <sub>`2-matematica-lei-200-500`</sub> → 🎬 `cl2-lei-200-500` 🚀
+- [x] Euro și cenții <sub>`2-matematica-euro`</sub> → 🎬 `cl2-euro` 🚀
 
 **Date, regularități și logică**
 
-- [x] Organizăm datele în tabele <sub>`2-matematica-tabele`</sub> → 🎬 `cl2-tabele`
-- [x] Graficul cu bare <sub>`2-matematica-grafice-bare`</sub> → 🎬 `cl2-grafice-bare`
+- [x] Organizăm datele în tabele <sub>`2-matematica-tabele`</sub> → 🎬 `cl2-tabele` 🚀
+- [x] Graficul cu bare <sub>`2-matematica-grafice-bare`</sub> → 🎬 `cl2-grafice-bare` 🚀
 - [x] Șiruri cu regulă până la 1000 <sub>`2-matematica-siruri-reguli`</sub> → 🎬 `logica-siruri`
-- [x] Gândim logic: „și”, „sau”, „nu” <sub>`2-matematica-si-sau-nu`</sub> → 🎬 `cl2-si-sau-nu`
+- [x] Gândim logic: „și”, „sau”, „nu” <sub>`2-matematica-si-sau-nu`</sub> → 🎬 `cl2-si-sau-nu` 🚀
 
 **Corpul omenesc și sănătatea**
 
-- [x] Sănătatea: alimentația sănătoasă <sub>`2-matematica-alimentatie-sanatoasa`</sub> → 🎬 `cl2-alimentatie-sanatoasa`
-- [x] Sănătatea: igiena personală și mișcarea <sub>`2-matematica-igiena-miscare`</sub> → 🎬 `cl2-igiena-miscare`
-- [x] Bolile provocate de virusuri: cum ne ferim și cum ne tratăm <sub>`2-matematica-boli-virusuri`</sub> → 🎬 `cl2-boli-virusuri`
+- [x] Sănătatea: alimentația sănătoasă <sub>`2-matematica-alimentatie-sanatoasa`</sub> → 🎬 `cl2-alimentatie-sanatoasa` 🚀
+- [x] Sănătatea: igiena personală și mișcarea <sub>`2-matematica-igiena-miscare`</sub> → 🎬 `cl2-igiena-miscare` 🚀
+- [x] Bolile provocate de virusuri: cum ne ferim și cum ne tratăm <sub>`2-matematica-boli-virusuri`</sub> → 🎬 `cl2-boli-virusuri` 🚀
 
 **Viețuitoarele și mediile de viață**
 
-- [x] Ce au în comun viețuitoarele: cresc, se înmulțesc, au nevoie de aer, hrană și apă <sub>`2-matematica-ce-au-in-comun-vietuitoarele`</sub> → 🎬 `cl2-vietuitoarele`
-- [x] Mediul de viață: lacul, iazul, balta <sub>`2-matematica-balta-lacul`</sub> → 🎬 `cl2-balta-lacul`
-- [x] Mediul de viață: pădurea <sub>`2-matematica-padurea`</sub> → 🎬 `cl2-padurea`
-- [x] Delta Dunării și Marea Neagră <sub>`2-matematica-delta-marea-neagra`</sub> → 🎬 `cl2-delta-marea-neagra`
-- [x] Deșertul, Polul Nord și Polul Sud <sub>`2-matematica-desertul-polii`</sub> → 🎬 `cl2-desertul-polii`
-- [x] Ocrotim mediile de viață: reguli în pădure și la picnic <sub>`2-matematica-ocrotim-mediul`</sub> → 🎬 `cl2-ocrotim-mediul`
+- [x] Ce au în comun viețuitoarele: cresc, se înmulțesc, au nevoie de aer, hrană și apă <sub>`2-matematica-ce-au-in-comun-vietuitoarele`</sub> → 🎬 `cl2-vietuitoarele` 🚀
+- [x] Mediul de viață: lacul, iazul, balta <sub>`2-matematica-balta-lacul`</sub> → 🎬 `cl2-balta-lacul` 🚀
+- [x] Mediul de viață: pădurea <sub>`2-matematica-padurea`</sub> → 🎬 `cl2-padurea` 🚀
+- [x] Delta Dunării și Marea Neagră <sub>`2-matematica-delta-marea-neagra`</sub> → 🎬 `cl2-delta-marea-neagra` 🚀
+- [x] Deșertul, Polul Nord și Polul Sud <sub>`2-matematica-desertul-polii`</sub> → 🎬 `cl2-desertul-polii` 🚀
+- [x] Ocrotim mediile de viață: reguli în pădure și la picnic <sub>`2-matematica-ocrotim-mediul`</sub> → 🎬 `cl2-ocrotim-mediul` 🚀
 
 **Pământul și Universul**
 
-- [x] Pământul: uscat, apă și atmosferă (aerul) <sub>`2-matematica-uscat-apa-aer`</sub> → 🎬 `cl2-uscat-apa-aer`
-- [x] Formele de relief: munți, dealuri, câmpii <sub>`2-matematica-forme-de-relief`</sub> → 🎬 `cl2-forme-de-relief`
+- [x] Pământul: uscat, apă și atmosferă (aerul) <sub>`2-matematica-uscat-apa-aer`</sub> → 🎬 `cl2-uscat-apa-aer` 🚀
+- [x] Formele de relief: munți, dealuri, câmpii <sub>`2-matematica-forme-de-relief`</sub> → 🎬 `cl2-forme-de-relief` 🚀
 - [x] Planetele Sistemului Solar <sub>`2-matematica-sistemul-solar`</sub> → 🎬 `cultura-spatiul`
-- [x] De ce se fac zi și noapte? <sub>`2-matematica-zi-noapte`</sub> → 🎬 `cl2-zi-noapte`
+- [x] De ce se fac zi și noapte? <sub>`2-matematica-zi-noapte`</sub> → 🎬 `cl2-zi-noapte` 🚀
 
 **Forțe, electricitate și sunete**
 
-- [x] Magneții: atracție și respingere <sub>`2-matematica-magnetii`</sub> → 🎬 `cl2-magnetii`
-- [x] Ce conduce electricitatea? Conductori și izolatori <sub>`2-matematica-conductori-izolatori`</sub> → 🎬 `cl2-conductori-izolatori`
-- [x] Sunete tari și sunete încete <sub>`2-matematica-sunete-tari-incete`</sub> → 🎬 `cl2-sunete-tari-incete`
+- [x] Magneții: atracție și respingere <sub>`2-matematica-magnetii`</sub> → 🎬 `cl2-magnetii` 🚀
+- [x] Ce conduce electricitatea? Conductori și izolatori <sub>`2-matematica-conductori-izolatori`</sub> → 🎬 `cl2-conductori-izolatori` 🚀
+- [x] Sunete tari și sunete încete <sub>`2-matematica-sunete-tari-incete`</sub> → 🎬 `cl2-sunete-tari-incete` 🚀
 
 ### Clasa a II-a · Dezvoltare personală
 
@@ -842,20 +842,20 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Eu, ceilalți și sănătatea**
 
-- [x] Eu și ceilalți: asemănări, deosebiri; fiecare este unic <sub>`2-dezvoltare-fiecare-e-unic`</sub> → 🎬 `cl2-dp-fiecare-e-unic`
-- [x] Igiena în orice situație și sănătatea noastră <sub>`2-dezvoltare-igiena-si-sanatatea`</sub> → 🎬 `cl2-dp-igiena-sanatatea`
+- [x] Eu și ceilalți: asemănări, deosebiri; fiecare este unic <sub>`2-dezvoltare-fiecare-e-unic`</sub> → 🎬 `cl2-dp-fiecare-e-unic` 🚀
+- [x] Igiena în orice situație și sănătatea noastră <sub>`2-dezvoltare-igiena-si-sanatatea`</sub> → 🎬 `cl2-dp-igiena-sanatatea` 🚀
 
 **Emoții și relații**
 
 - [x] Emoțiile și comportamentul: le exprimăm sănătos <sub>`2-dezvoltare-emotii-si-comportamente`</sub> → 🎬 `dezvoltare-emotii`
-- [x] Ascultarea activă: contact vizual, postură, voce <sub>`2-dezvoltare-ascultarea-activa`</sub> → 🎬 `cl2-dp-ascultarea-activa`
-- [x] Respect, cooperare și compromis în prietenie <sub>`2-dezvoltare-respectul-cooperarea`</sub> → 🎬 `cl2-dp-respect-cooperare`
+- [x] Ascultarea activă: contact vizual, postură, voce <sub>`2-dezvoltare-ascultarea-activa`</sub> → 🎬 `cl2-dp-ascultarea-activa` 🚀
+- [x] Respect, cooperare și compromis în prietenie <sub>`2-dezvoltare-respectul-cooperarea`</sub> → 🎬 `cl2-dp-respect-cooperare` 🚀
 
 **Timpul, învățarea și meseriile**
 
-- [x] Cum folosim timpul? Programul meu zilnic <sub>`2-dezvoltare-programul-zilnic`</sub> → 🎬 `cl2-dp-programul-zilnic`
-- [x] Ce mă ajută și ce mă încurcă atunci când învăț <sub>`2-dezvoltare-ce-ma-ajuta-sa-invat`</sub> → 🎬 `cl2-dp-ce-ma-ajuta-sa-invat`
-- [x] La ce folosesc meseriile? <sub>`2-dezvoltare-la-ce-folosesc-meseriile`</sub> → 🎬 `cl2-dp-la-ce-folosesc-meseriile`
+- [x] Cum folosim timpul? Programul meu zilnic <sub>`2-dezvoltare-programul-zilnic`</sub> → 🎬 `cl2-dp-programul-zilnic` 🚀
+- [x] Ce mă ajută și ce mă încurcă atunci când învăț <sub>`2-dezvoltare-ce-ma-ajuta-sa-invat`</sub> → 🎬 `cl2-dp-ce-ma-ajuta-sa-invat` 🚀
+- [x] La ce folosesc meseriile? <sub>`2-dezvoltare-la-ce-folosesc-meseriile`</sub> → 🎬 `cl2-dp-la-ce-folosesc-meseriile` 🚀
 
 ### Clasa a II-a · Comunicare în limba modernă 1
 
@@ -867,19 +867,19 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Unde este?**
 
-- [x] Unde este? Pe, sub, în <sub>`2-limba-moderna-pe-sub-in`</sub> → 🎬 `cl2-engleza-on-under-in`
-- [x] În fața și în spatele: desenăm după instrucțiuni <sub>`2-limba-moderna-in-fata-in-spatele`</sub> → 🎬 `cl2-engleza-in-front-behind`
+- [x] Unde este? Pe, sub, în <sub>`2-limba-moderna-pe-sub-in`</sub> → 🎬 `cl2-engleza-on-under-in` 🚀
+- [x] În fața și în spatele: desenăm după instrucțiuni <sub>`2-limba-moderna-in-fata-in-spatele`</sub> → 🎬 `cl2-engleza-in-front-behind` 🚀
 
 **Descriem și întrebăm**
 
-- [x] Mare sau mic? Lung, scurt, înalt, scund <sub>`2-limba-moderna-mare-mic-lung-scurt`</sub> → 🎬 `cl2-engleza-big-small`
-- [x] Cine are…? Ce ai în mână? Întrebăm și răspundem <sub>`2-limba-moderna-cine-are`</sub> → 🎬 `cl2-engleza-have-got`
-- [x] Instrucțiuni pentru grup; activitățile mele la școală și acasă <sub>`2-limba-moderna-acasa-si-la-scoala`</sub> → 🎬 `cl2-engleza-at-home-school`
+- [x] Mare sau mic? Lung, scurt, înalt, scund <sub>`2-limba-moderna-mare-mic-lung-scurt`</sub> → 🎬 `cl2-engleza-big-small` 🚀
+- [x] Cine are…? Ce ai în mână? Întrebăm și răspundem <sub>`2-limba-moderna-cine-are`</sub> → 🎬 `cl2-engleza-have-got` 🚀
+- [x] Instrucțiuni pentru grup; activitățile mele la școală și acasă <sub>`2-limba-moderna-acasa-si-la-scoala`</sub> → 🎬 `cl2-engleza-at-home-school` 🚀
 
 **Felicitări, cântece, concursuri**
 
-- [x] Felicitarea: La mulți ani! Crăciun fericit! <sub>`2-limba-moderna-felicitarea`</sub> → 🎬 `cl2-engleza-felicitarea`
-- [x] Cântece, rime trăsnite și concursuri <sub>`2-limba-moderna-cantece-rime-concursuri`</sub> → 🎬 `cl2-engleza-rime-concursuri`
+- [x] Felicitarea: La mulți ani! Crăciun fericit! <sub>`2-limba-moderna-felicitarea`</sub> → 🎬 `cl2-engleza-felicitarea` 🚀
+- [x] Cântece, rime trăsnite și concursuri <sub>`2-limba-moderna-cantece-rime-concursuri`</sub> → 🎬 `cl2-engleza-rime-concursuri` 🚀
 
 ### Clasa a II-a · Arte vizuale și abilități practice
 
@@ -887,33 +887,33 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Mesaje vizuale și opere de artă**
 
-- [x] Mesaj practic și mesaj artistic <sub>`2-arte-mesaj-practic-artistic`</sub> → 🎬 `cl2-arte-mesaj`
-- [x] Ce exprimă liniile și punctele într-o operă de artă <sub>`2-arte-linia-punctul-in-opere`</sub> → 🎬 `cl2-arte-linia-punctul`
-- [x] Ce exprimă culorile și formele în tablouri <sub>`2-arte-ce-exprima-culorile`</sub> → 🎬 `cl2-arte-culorile-exprima`
-- [x] Artiști români și lucrările lor <sub>`2-arte-artisti-romani`</sub> → 🎬 `cl2-arte-artisti-romani`
+- [x] Mesaj practic și mesaj artistic <sub>`2-arte-mesaj-practic-artistic`</sub> → 🎬 `cl2-arte-mesaj` 🚀
+- [x] Ce exprimă liniile și punctele într-o operă de artă <sub>`2-arte-linia-punctul-in-opere`</sub> → 🎬 `cl2-arte-linia-punctul` 🚀
+- [x] Ce exprimă culorile și formele în tablouri <sub>`2-arte-ce-exprima-culorile`</sub> → 🎬 `cl2-arte-culorile-exprima` 🚀
+- [x] Artiști români și lucrările lor <sub>`2-arte-artisti-romani`</sub> → 🎬 `cl2-arte-artisti-romani` 🚀
 
 **Desen și pictură**
 
-- [x] Desenul: stilizare și gravură <sub>`2-arte-stilizare-gravura`</sub> → 🎬 `cl2-arte-stilizare-gravura`
-- [x] Pata plată și pata vibrată <sub>`2-arte-pata-plata-vibrata`</sub> → 🎬 `cl2-arte-pata-plata-vibrata`
-- [x] Pictăm pe pânză, sticlă, lemn și ceramică <sub>`2-arte-suporturi-pictura`</sub> → 🎬 `cl2-arte-suporturi`
-- [x] Chipul meu fericit, chipul meu trist <sub>`2-arte-chipul-meu-emotii`</sub> → 🎬 `cl2-arte-chipul-meu`
+- [x] Desenul: stilizare și gravură <sub>`2-arte-stilizare-gravura`</sub> → 🎬 `cl2-arte-stilizare-gravura` 🚀
+- [x] Pata plată și pata vibrată <sub>`2-arte-pata-plata-vibrata`</sub> → 🎬 `cl2-arte-pata-plata-vibrata` 🚀
+- [x] Pictăm pe pânză, sticlă, lemn și ceramică <sub>`2-arte-suporturi-pictura`</sub> → 🎬 `cl2-arte-suporturi` 🚀
+- [x] Chipul meu fericit, chipul meu trist <sub>`2-arte-chipul-meu-emotii`</sub> → 🎬 `cl2-arte-chipul-meu` 🚀
 
 **Modelaj**
 
-- [x] Modelaj din cocă: incizie, armături, gol și plin <sub>`2-arte-coca-incizie-armaturi`</sub> → 🎬 `cl2-arte-coca`
+- [x] Modelaj din cocă: incizie, armături, gol și plin <sub>`2-arte-coca-incizie-armaturi`</sub> → 🎬 `cl2-arte-coca` 🚀
 
 **Hârtie, textile și materiale din natură**
 
-- [x] Origami și tangram: îndoim și împletim hârtia <sub>`2-arte-origami-tangram`</sub> → 🎬 `cl2-arte-origami-tangram`
-- [x] Quilling: fâșii de hârtie rulate <sub>`2-arte-quilling`</sub> → 🎬 `cl2-arte-quilling`
-- [x] Puncte de coasere și țesutul cu fire <sub>`2-arte-puncte-coasere-tesut`</sub> → 🎬 `cl2-arte-coasere-tesut`
-- [x] Felicitări și invitații cu plante presate <sub>`2-arte-felicitari-plante-presate`</sub> → 🎬 `cl2-arte-plante-presate`
-- [x] Machetă după o poveste: căsuțele celor trei purceluși <sub>`2-arte-macheta-poveste`</sub> → 🎬 `cl2-arte-macheta`
+- [x] Origami și tangram: îndoim și împletim hârtia <sub>`2-arte-origami-tangram`</sub> → 🎬 `cl2-arte-origami-tangram` 🚀
+- [x] Quilling: fâșii de hârtie rulate <sub>`2-arte-quilling`</sub> → 🎬 `cl2-arte-quilling` 🚀
+- [x] Puncte de coasere și țesutul cu fire <sub>`2-arte-puncte-coasere-tesut`</sub> → 🎬 `cl2-arte-coasere-tesut` 🚀
+- [x] Felicitări și invitații cu plante presate <sub>`2-arte-felicitari-plante-presate`</sub> → 🎬 `cl2-arte-plante-presate` 🚀
+- [x] Machetă după o poveste: căsuțele celor trei purceluși <sub>`2-arte-macheta-poveste`</sub> → 🎬 `cl2-arte-macheta` 🚀
 
 **Foto-film**
 
-- [x] Fotografii și filme scurte; ce ne transmite un film <sub>`2-arte-fotografii-filme`</sub> → 🎬 `cl2-arte-fotografii-filme`
+- [x] Fotografii și filme scurte; ce ne transmite un film <sub>`2-arte-fotografii-filme`</sub> → 🎬 `cl2-arte-fotografii-filme` 🚀
 
 ### Clasa a II-a · Muzică și mișcare
 
@@ -921,10 +921,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Cântăm și dirijăm**
 
-- [x] Cântăm în colectiv, în grupuri mici și individual <sub>`2-muzica-cantam-in-grup`</sub> → 🎬 `cl2-muzica-cantam-in-grup`
-- [x] Dirijăm cântecul: dirijatul intuitiv <sub>`2-muzica-dirijatul-intuitiv`</sub> → 🎬 `cl2-muzica-dirijatul`
-- [x] Solist și cor, lanț, dialog, grupe alternative <sub>`2-muzica-solist-cor-lant-dialog`</sub> → 🎬 `cl2-muzica-lant-dialog`
-- [x] Cântăm în gând: audiția interioară <sub>`2-muzica-auditia-interioara`</sub> → 🎬 `cl2-muzica-cantam-in-gand`
+- [x] Cântăm în colectiv, în grupuri mici și individual <sub>`2-muzica-cantam-in-grup`</sub> → 🎬 `cl2-muzica-cantam-in-grup` 🚀
+- [x] Dirijăm cântecul: dirijatul intuitiv <sub>`2-muzica-dirijatul-intuitiv`</sub> → 🎬 `cl2-muzica-dirijatul` 🚀
+- [x] Solist și cor, lanț, dialog, grupe alternative <sub>`2-muzica-solist-cor-lant-dialog`</sub> → 🎬 `cl2-muzica-lant-dialog` 🚀
+- [x] Cântăm în gând: audiția interioară <sub>`2-muzica-auditia-interioara`</sub> → 🎬 `cl2-muzica-cantam-in-gand` 🚀
 
 **Sunete și instrumente**
 
@@ -932,29 +932,29 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Ritmul**
 
-- [x] Sunet lung, sunet scurt: le arătăm cu jetoane <sub>`2-muzica-lung-scurt-jetoane`</sub> → 🎬 `cl2-muzica-jetoane`
-- [x] Sunete egale și pauza <sub>`2-muzica-sunete-egale-pauza`</sub> → 🎬 `cl2-muzica-pauza`
-- [x] Marcăm ritmul și timpii egali <sub>`2-muzica-marcam-ritmul`</sub> → 🎬 `cl2-muzica-marcam-ritmul`
-- [x] Improvizăm ritmuri și mici melodii <sub>`2-muzica-improvizam`</sub> → 🎬 `cl2-muzica-improvizam`
+- [x] Sunet lung, sunet scurt: le arătăm cu jetoane <sub>`2-muzica-lung-scurt-jetoane`</sub> → 🎬 `cl2-muzica-jetoane` 🚀
+- [x] Sunete egale și pauza <sub>`2-muzica-sunete-egale-pauza`</sub> → 🎬 `cl2-muzica-pauza` 🚀
+- [x] Marcăm ritmul și timpii egali <sub>`2-muzica-marcam-ritmul`</sub> → 🎬 `cl2-muzica-marcam-ritmul` 🚀
+- [x] Improvizăm ritmuri și mici melodii <sub>`2-muzica-improvizam`</sub> → 🎬 `cl2-muzica-improvizam` 🚀
 
 **Melodia**
 
-- [x] Sunete înalte, sunete joase: mersul melodiei <sub>`2-muzica-inalt-jos-mersul-melodiei`</sub> → 🎬 `cl2-muzica-mersul-melodiei`
-- [x] Strofa și refrenul <sub>`2-muzica-strofa-refren`</sub> → 🎬 `cl2-muzica-strofa-refren`
-- [x] Folclorul copiilor și colindele <sub>`2-muzica-folclor-colinde`</sub> → 🎬 `cl2-muzica-folclor-colinde`
+- [x] Sunete înalte, sunete joase: mersul melodiei <sub>`2-muzica-inalt-jos-mersul-melodiei`</sub> → 🎬 `cl2-muzica-mersul-melodiei` 🚀
+- [x] Strofa și refrenul <sub>`2-muzica-strofa-refren`</sub> → 🎬 `cl2-muzica-strofa-refren` 🚀
+- [x] Folclorul copiilor și colindele <sub>`2-muzica-folclor-colinde`</sub> → 🎬 `cl2-muzica-folclor-colinde` 🚀
 
 **Interpretarea**
 
-- [x] Tare, încet, mediu; vesel sau trist <sub>`2-muzica-nuante-caracter`</sub> → 🎬 `cl2-muzica-nuante-caracter`
+- [x] Tare, încet, mediu; vesel sau trist <sub>`2-muzica-nuante-caracter`</sub> → 🎬 `cl2-muzica-nuante-caracter` 🚀
 
 **Orchestra de jucării**
 
-- [x] Orchestra de jucării și jucăriile din materiale naturale <sub>`2-muzica-orchestra-jucarii`</sub> → 🎬 `cl2-muzica-orchestra`
+- [x] Orchestra de jucării și jucăriile din materiale naturale <sub>`2-muzica-orchestra-jucarii`</sub> → 🎬 `cl2-muzica-orchestra` 🚀
 
 **Mișcare pe muzică**
 
-- [x] Marșul: pasul cadențat <sub>`2-muzica-marsul`</sub> → 🎬 `cl2-muzica-marsul`
-- [x] Hora și dansul popular <sub>`2-muzica-hora-dans-popular`</sub> → 🎬 `cl2-muzica-hora`
+- [x] Marșul: pasul cadențat <sub>`2-muzica-marsul`</sub> → 🎬 `cl2-muzica-marsul` 🚀
+- [x] Hora și dansul popular <sub>`2-muzica-hora-dans-popular`</sub> → 🎬 `cl2-muzica-hora` 🚀
 
 ### Clasa a II-a · Educație fizică
 
@@ -962,648 +962,648 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Organizare**
 
-- [x] Formații și comenzi: alinierea, coloana câte doi, pornirea și oprirea <sub>`2-educatie-fizica-formatii-comenzi`</sub> → 🎬 `cl2-sport-formatii-comenzi`
+- [x] Formații și comenzi: alinierea, coloana câte doi, pornirea și oprirea <sub>`2-educatie-fizica-formatii-comenzi`</sub> → 🎬 `cl2-sport-formatii-comenzi` 🚀
 
 **Corpul sănătos**
 
-- [x] Postura corectă în orice poziție și în mișcare <sub>`2-educatie-fizica-postura-in-miscare`</sub> → 🎬 `cl2-sport-postura-miscare`
-- [x] Gimnastica de înviorare: complexul meu zilnic <sub>`2-educatie-fizica-gimnastica-de-inviorare`</sub> → 🎬 `cl2-sport-inviorare`
+- [x] Postura corectă în orice poziție și în mișcare <sub>`2-educatie-fizica-postura-in-miscare`</sub> → 🎬 `cl2-sport-postura-miscare` 🚀
+- [x] Gimnastica de înviorare: complexul meu zilnic <sub>`2-educatie-fizica-gimnastica-de-inviorare`</sub> → 🎬 `cl2-sport-inviorare` 🚀
 - [x] Respirația, încălzirea și odihna activă <sub>`2-educatie-fizica-respiratie-efort-odihna`</sub> → 🎬 `sport-sanatate`
-- [x] Călirea corpului și protecția față de soare <sub>`2-educatie-fizica-calirea-protectia-solara`</sub> → 🎬 `cl2-sport-calire-soare`
-- [x] Igiena în sport și ajutorul reciproc în exerciții <sub>`2-educatie-fizica-igiena-ajutor-reciproc`</sub> → 🎬 `cl2-sport-igiena-ajutor`
+- [x] Călirea corpului și protecția față de soare <sub>`2-educatie-fizica-calirea-protectia-solara`</sub> → 🎬 `cl2-sport-calire-soare` 🚀
+- [x] Igiena în sport și ajutorul reciproc în exerciții <sub>`2-educatie-fizica-igiena-ajutor-reciproc`</sub> → 🎬 `cl2-sport-igiena-ajutor` 🚀
 
 **Deprinderi de locomoție, manipulare și stabilitate**
 
-- [x] Alergare șerpuită și peste obstacole; săritura la coardă <sub>`2-educatie-fizica-alergare-sarituri-coarda`</sub> → 🎬 `cl2-sport-alergare-coarda`
-- [x] Parcursul aplicativ: echilibru, escaladare, cățărare, tracțiune–împingere <sub>`2-educatie-fizica-parcurs-aplicativ`</sub> → 🎬 `cl2-sport-parcurs-aplicativ`
-- [x] Mingea: aruncare, voleibolare, ricoșare, prindere cu o mână <sub>`2-educatie-fizica-mingea-manipulare`</sub> → 🎬 `cl2-sport-mingea`
+- [x] Alergare șerpuită și peste obstacole; săritura la coardă <sub>`2-educatie-fizica-alergare-sarituri-coarda`</sub> → 🎬 `cl2-sport-alergare-coarda` 🚀
+- [x] Parcursul aplicativ: echilibru, escaladare, cățărare, tracțiune–împingere <sub>`2-educatie-fizica-parcurs-aplicativ`</sub> → 🎬 `cl2-sport-parcurs-aplicativ` 🚀
+- [x] Mingea: aruncare, voleibolare, ricoșare, prindere cu o mână <sub>`2-educatie-fizica-mingea-manipulare`</sub> → 🎬 `cl2-sport-mingea` 🚀
 
 **Sporturi**
 
-- [x] Atletism: rezistență, start din picioare, aruncarea mingii de oină <sub>`2-educatie-fizica-atletism`</sub> → 🎬 `cl2-sport-atletism`
-- [x] Gimnastică acrobatică: rulări și rostogolirea înainte <sub>`2-educatie-fizica-gimnastica-acrobatica`</sub> → 🎬 `cl2-sport-acrobatica`
-- [x] Gimnastică aerobică, ritmică, euritmie și dans <sub>`2-educatie-fizica-aerobica-dans-euritmie`</sub> → 🎬 `cl2-sport-aerobica-dans`
-- [x] Jocuri sportive: minifotbal, minibaschet, minihandbal, badminton, tenis – reguli <sub>`2-educatie-fizica-jocuri-sportive`</sub> → 🎬 `cl2-sport-jocuri-sportive`
-- [x] Sporturile anotimpurilor: schi, patinaj, înot, sanie, șah <sub>`2-educatie-fizica-sporturile-anotimpurilor`</sub> → 🎬 `cl2-sport-anotimpuri`
+- [x] Atletism: rezistență, start din picioare, aruncarea mingii de oină <sub>`2-educatie-fizica-atletism`</sub> → 🎬 `cl2-sport-atletism` 🚀
+- [x] Gimnastică acrobatică: rulări și rostogolirea înainte <sub>`2-educatie-fizica-gimnastica-acrobatica`</sub> → 🎬 `cl2-sport-acrobatica` 🚀
+- [x] Gimnastică aerobică, ritmică, euritmie și dans <sub>`2-educatie-fizica-aerobica-dans-euritmie`</sub> → 🎬 `cl2-sport-aerobica-dans` 🚀
+- [x] Jocuri sportive: minifotbal, minibaschet, minihandbal, badminton, tenis – reguli <sub>`2-educatie-fizica-jocuri-sportive`</sub> → 🎬 `cl2-sport-jocuri-sportive` 🚀
+- [x] Sporturile anotimpurilor: schi, patinaj, înot, sanie, șah <sub>`2-educatie-fizica-sporturile-anotimpurilor`</sub> → 🎬 `cl2-sport-anotimpuri` 🚀
 
 **Echipa**
 
-- [x] În echipă: comunicăm, decidem, felicităm învingătorii <sub>`2-educatie-fizica-echipa-decizii-emotii`</sub> → 🎬 `cl2-sport-echipa`
+- [x] În echipă: comunicăm, decidem, felicităm învingătorii <sub>`2-educatie-fizica-echipa-decizii-emotii`</sub> → 🎬 `cl2-sport-echipa` 🚀
 
 ### Clasa a III-a · Limba și literatura română
 
-2/41 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
+41/41 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
 
 **Citim și ascultăm cu atenție**
 
-- [ ] Citim cu creionul în mână: găsim informații de detaliu în text <sub>`3-romana-informatii-de-detaliu`</sub>
-- [ ] Harta textului: unde și când se petrece întâmplarea <sub>`3-romana-harta-textului`</sub>
-- [ ] Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text <sub>`3-romana-stiu-vreau-am-invatat`</sub>
-- [ ] Ascultăm și urmăm instrucțiuni: „Cum fac…?” <sub>`3-romana-instructiuni-audiate`</sub>
-- [ ] Ce înseamnă cuvântul? Aflăm sensul din mesaj <sub>`3-romana-sensul-cuvantului`</sub>
-- [ ] Cuvintele-cheie ale unui text <sub>`3-romana-cuvinte-cheie`</sub>
+- [x] Citim cu creionul în mână: găsim informații de detaliu în text <sub>`3-romana-informatii-de-detaliu`</sub> → 🎬 `cl3-informatii-detaliu` 🚀
+- [x] Harta textului: unde și când se petrece întâmplarea <sub>`3-romana-harta-textului`</sub> → 🎬 `cl3-harta-textului` 🚀
+- [x] Știu – Vreau să știu – Am învățat: întrebări și răspunsuri despre text <sub>`3-romana-stiu-vreau-am-invatat`</sub> → 🎬 `cl3-stiu-vreau-am-invatat` 🚀
+- [x] Ascultăm și urmăm instrucțiuni: „Cum fac…?” <sub>`3-romana-instructiuni-audiate`</sub> → 🎬 `cl3-instructiuni` 🚀
+- [x] Ce înseamnă cuvântul? Aflăm sensul din mesaj <sub>`3-romana-sensul-cuvantului`</sub> → 🎬 `cl3-sensul-cuvantului` 🚀
+- [x] Cuvintele-cheie ale unui text <sub>`3-romana-cuvinte-cheie`</sub> → 🎬 `cl3-cuvinte-cheie` 🚀
 
 **Textul literar**
 
-- [ ] Textul narativ: ce se întâmplă, unde și când <sub>`3-romana-textul-narativ`</sub>
-- [ ] Ordinea întâmplărilor dintr-o povestire <sub>`3-romana-ordinea-intamplarilor`</sub>
-- [ ] Personajele unei povestiri <sub>`3-romana-personajele`</sub>
-- [ ] Sunt de acord sau nu? Părerea mea despre faptele personajelor <sub>`3-romana-parerea-mea`</sub>
-- [ ] Ce simt când citesc? „Dacă aș fi personajul…” <sub>`3-romana-daca-as-fi-personajul`</sub>
-- [ ] Fragmentul descriptiv: cum arată locurile și ființele din text <sub>`3-romana-fragmentul-descriptiv`</sub>
-- [ ] Poezii scurte: citim, simțim și ilustrăm o poezie <sub>`3-romana-poezia`</sub>
-- [ ] Prețuim cărțile: biblioteca și colțul de lectură <sub>`3-romana-pretuim-cartile`</sub>
+- [x] Textul narativ: ce se întâmplă, unde și când <sub>`3-romana-textul-narativ`</sub> → 🎬 `cl3-textul-narativ` 🚀
+- [x] Ordinea întâmplărilor dintr-o povestire <sub>`3-romana-ordinea-intamplarilor`</sub> → 🎬 `cl3-ordinea-intamplarilor` 🚀
+- [x] Personajele unei povestiri <sub>`3-romana-personajele`</sub> → 🎬 `cl3-personajele` 🚀
+- [x] Sunt de acord sau nu? Părerea mea despre faptele personajelor <sub>`3-romana-parerea-mea`</sub> → 🎬 `cl3-parerea-mea` 🚀
+- [x] Ce simt când citesc? „Dacă aș fi personajul…” <sub>`3-romana-daca-as-fi-personajul`</sub> → 🎬 `cl3-daca-as-fi-personajul` 🚀
+- [x] Fragmentul descriptiv: cum arată locurile și ființele din text <sub>`3-romana-fragmentul-descriptiv`</sub> → 🎬 `cl3-fragmentul-descriptiv` 🚀
+- [x] Poezii scurte: citim, simțim și ilustrăm o poezie <sub>`3-romana-poezia`</sub> → 🎬 `cl3-poezia` 🚀
+- [x] Prețuim cărțile: biblioteca și colțul de lectură <sub>`3-romana-pretuim-cartile`</sub> → 🎬 `cl3-pretuim-cartile` 🚀
 
 **Textul de informare și textul funcțional**
 
-- [ ] Textul de informare: aflăm lucruri noi <sub>`3-romana-textul-de-informare`</sub>
-- [ ] Tabelul și organizatorul grafic <sub>`3-romana-tabelul-organizatorul`</sub>
-- [ ] Afișul: anunțăm o serbare sau un concurs <sub>`3-romana-afisul`</sub>
-- [ ] Fluturașul: comunicăm rezultatele unui proiect <sub>`3-romana-fluturasul`</sub>
-- [ ] Invitația <sub>`3-romana-invitatia`</sub>
-- [ ] Cartea poștală <sub>`3-romana-cartea-postala`</sub>
-- [ ] Emailul: un mesaj trimis pe calculator <sub>`3-romana-emailul`</sub>
+- [x] Textul de informare: aflăm lucruri noi <sub>`3-romana-textul-de-informare`</sub> → 🎬 `cl3-textul-de-informare` 🚀
+- [x] Tabelul și organizatorul grafic <sub>`3-romana-tabelul-organizatorul`</sub> → 🎬 `cl3-tabelul-organizatorul` 🚀
+- [x] Afișul: anunțăm o serbare sau un concurs <sub>`3-romana-afisul`</sub> → 🎬 `cl3-afisul` 🚀
+- [x] Fluturașul: comunicăm rezultatele unui proiect <sub>`3-romana-fluturasul`</sub> → 🎬 `cl3-fluturasul` 🚀
+- [x] Invitația <sub>`3-romana-invitatia`</sub> → 🎬 `cl3-invitatia` 🚀
+- [x] Cartea poștală <sub>`3-romana-cartea-postala`</sub> → 🎬 `cl3-cartea-postala` 🚀
+- [x] Emailul: un mesaj trimis pe calculator <sub>`3-romana-emailul`</sub> → 🎬 `cl3-emailul` 🚀
 
 **Comunicăm oral**
 
-- [ ] Descriem un obiect după un plan simplu <sub>`3-romana-descrierea-obiectului`</sub>
-- [ ] Descriem o ființă: animalul preferat, colegul de bancă <sub>`3-romana-descrierea-fiintei`</sub>
-- [ ] Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce? <sub>`3-romana-relatarea`</sub>
-- [ ] Cerem și oferim informații <sub>`3-romana-informatii`</sub>
-- [ ] „Mai spune o dată!”: ce facem când nu înțelegem un mesaj <sub>`3-romana-nu-am-inteles`</sub>
-- [ ] Cererea simplă și cererea politicoasă <sub>`3-romana-cererea-politicoasa`</sub>
-- [ ] Prezentăm o persoană, o carte, o activitate <sub>`3-romana-prezentarea`</sub>
-- [ ] Începem o discuție și vorbim potrivit cu partenerul <sub>`3-romana-incepem-o-discutie`</sub>
+- [x] Descriem un obiect după un plan simplu <sub>`3-romana-descrierea-obiectului`</sub> → 🎬 `cl3-descrierea-obiectului` 🚀
+- [x] Descriem o ființă: animalul preferat, colegul de bancă <sub>`3-romana-descrierea-fiintei`</sub> → 🎬 `cl3-descrierea-fiintei` 🚀
+- [x] Povestim o întâmplare: Cine? Ce? Unde? Când? Cum? De ce? <sub>`3-romana-relatarea`</sub> → 🎬 `cl3-relatarea` 🚀
+- [x] Cerem și oferim informații <sub>`3-romana-informatii`</sub> → 🎬 `cl3-informatii` 🚀
+- [x] „Mai spune o dată!”: ce facem când nu înțelegem un mesaj <sub>`3-romana-nu-am-inteles`</sub> → 🎬 `cl3-nu-am-inteles` 🚀
+- [x] Cererea simplă și cererea politicoasă <sub>`3-romana-cererea-politicoasa`</sub> → 🎬 `cl3-cererea` 🚀
+- [x] Prezentăm o persoană, o carte, o activitate <sub>`3-romana-prezentarea`</sub> → 🎬 `cl3-prezentarea` 🚀
+- [x] Începem o discuție și vorbim potrivit cu partenerul <sub>`3-romana-incepem-o-discutie`</sub> → 🎬 `cl3-discutia` 🚀
 
 **Scriem corect și frumos**
 
-- [ ] Despărțirea în silabe la capăt de rând <sub>`3-romana-despartirea-capat-de-rand`</sub>
-- [ ] Scriem corect: verificăm ortografia textului <sub>`3-romana-ortografia`</sub>
-- [ ] Semnele de punctuație într-un text <sub>`3-romana-punctuatia`</sub>
-- [ ] Scriem o scurtă descriere pornind de la întrebări <sub>`3-romana-descrierea-scrisa`</sub>
-- [ ] Povestim în scris: mai întâi, apoi, în cele din urmă <sub>`3-romana-povestirea-scrisa`</sub>
-- [ ] Proiect: „Cartea mea” și jurnalul clasei <sub>`3-romana-cartea-mea`</sub>
+- [x] Despărțirea în silabe la capăt de rând <sub>`3-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl3-capat-de-rand` 🚀
+- [x] Scriem corect: verificăm ortografia textului <sub>`3-romana-ortografia`</sub> → 🎬 `cl3-ortografia` 🚀
+- [x] Semnele de punctuație într-un text <sub>`3-romana-punctuatia`</sub> → 🎬 `cl3-punctuatia` 🚀
+- [x] Scriem o scurtă descriere pornind de la întrebări <sub>`3-romana-descrierea-scrisa`</sub> → 🎬 `cl3-descrierea-scrisa` 🚀
+- [x] Povestim în scris: mai întâi, apoi, în cele din urmă <sub>`3-romana-povestirea-scrisa`</sub> → 🎬 `cl3-povestirea-scrisa` 🚀
+- [x] Proiect: „Cartea mea” și jurnalul clasei <sub>`3-romana-cartea-mea`</sub> → 🎬 `cl3-cartea-mea` 🚀
 
 **Observăm cum funcționează limba**
 
-- [x] Substantivul: cuvintele care numesc ființe, lucruri, fenomene <sub>`3-romana-substantivul`</sub> → 🎬 `cl3-substantivul`
-- [ ] Unul sau mai mulți: numărul (singular, plural) <sub>`3-romana-numarul`</sub>
-- [ ] Un băiat, o fată: genul cuvintelor <sub>`3-romana-genul`</sub>
-- [ ] Adjectivul calificativ: cum este? <sub>`3-romana-adjectivul`</sub>
-- [ ] Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele <sub>`3-romana-pronumele-personal`</sub>
-- [x] Verbul: ce face? Cuvinte care arată acțiuni <sub>`3-romana-verbul`</sub> → 🎬 `cl3-verbul`
+- [x] Substantivul: cuvintele care numesc ființe, lucruri, fenomene <sub>`3-romana-substantivul`</sub> → 🎬 `cl3-substantivul` 🚀
+- [x] Unul sau mai mulți: numărul (singular, plural) <sub>`3-romana-numarul`</sub> → 🎬 `cl3-numarul` 🚀
+- [x] Un băiat, o fată: genul cuvintelor <sub>`3-romana-genul`</sub> → 🎬 `cl3-genul` 🚀
+- [x] Adjectivul calificativ: cum este? <sub>`3-romana-adjectivul`</sub> → 🎬 `cl3-adjectivul` 🚀
+- [x] Pronumele personal: eu, tu, el, ea, noi, voi, ei, ele <sub>`3-romana-pronumele-personal`</sub> → 🎬 `cl3-pronumele` 🚀
+- [x] Verbul: ce face? Cuvinte care arată acțiuni <sub>`3-romana-verbul`</sub> → 🎬 `cl3-verbul` 🚀
 
 ### Clasa a III-a · Matematică
 
-3/43 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+43/43 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 10 000**
 
-- [ ] Numerele de la 1 000 la 10 000: formare, citire, scriere <sub>`3-matematica-numere-0-10000`</sub>
-- [ ] Mii, sute, zeci și unități: compunerea și descompunerea numerelor <sub>`3-matematica-ordine-cifre-descompunere`</sub>
-- [ ] Compararea și ordonarea numerelor până la 10 000 <sub>`3-matematica-comparare-ordonare-10000`</sub>
-- [ ] Rotunjirea numerelor la zeci, sute, mii <sub>`3-matematica-rotunjire-10000`</sub>
-- [ ] Cifrele romane I, V, X <sub>`3-matematica-cifre-romane-i-v-x`</sub>
-- [ ] Șiruri de numere și modele repetitive: găsim regula <sub>`3-matematica-siruri-reguli`</sub>
+- [x] Numerele de la 1 000 la 10 000: formare, citire, scriere <sub>`3-matematica-numere-0-10000`</sub> → 🎬 `cl3-numere-10000` 🚀
+- [x] Mii, sute, zeci și unități: compunerea și descompunerea numerelor <sub>`3-matematica-ordine-cifre-descompunere`</sub> → 🎬 `cl3-mii-sute-zeci-unitati` 🚀
+- [x] Compararea și ordonarea numerelor până la 10 000 <sub>`3-matematica-comparare-ordonare-10000`</sub> → 🎬 `cl3-comparare-10000` 🚀
+- [x] Rotunjirea numerelor la zeci, sute, mii <sub>`3-matematica-rotunjire-10000`</sub> → 🎬 `cl3-rotunjire-10000` 🚀
+- [x] Cifrele romane I, V, X <sub>`3-matematica-cifre-romane-i-v-x`</sub> → 🎬 `cl3-cifre-romane` 🚀
+- [x] Șiruri de numere și modele repetitive: găsim regula <sub>`3-matematica-siruri-reguli`</sub> → 🎬 `cl3-siruri-reguli` 🚀
 
 **Adunarea și scăderea numerelor naturale de la 0 la 10 000**
 
-- [ ] Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin <sub>`3-matematica-adunare-scadere-0-1000`</sub>
-- [ ] Adunarea și scăderea până la 10 000, fără trecere peste ordin <sub>`3-matematica-adunare-scadere-fara-trecere-10000`</sub>
-- [ ] Adunarea și scăderea până la 10 000, cu trecere peste ordin <sub>`3-matematica-adunare-scadere-cu-trecere-10000`</sub>
-- [ ] Proprietățile adunării, proba și estimarea rezultatului <sub>`3-matematica-proprietati-adunare-proba`</sub>
-- [ ] Aflarea numărului necunoscut: metoda balanței și mersul invers <sub>`3-matematica-numar-necunoscut`</sub>
+- [x] Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin <sub>`3-matematica-adunare-scadere-0-1000`</sub> → 🎬 `cl3-adunare-scadere-1000` 🚀
+- [x] Adunarea și scăderea până la 10 000, fără trecere peste ordin <sub>`3-matematica-adunare-scadere-fara-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-fara-10000` 🚀
+- [x] Adunarea și scăderea până la 10 000, cu trecere peste ordin <sub>`3-matematica-adunare-scadere-cu-trecere-10000`</sub> → 🎬 `cl3-adunare-scadere-cu-10000` 🚀
+- [x] Proprietățile adunării, proba și estimarea rezultatului <sub>`3-matematica-proprietati-adunare-proba`</sub> → 🎬 `cl3-proprietati-adunare` 🚀
+- [x] Aflarea numărului necunoscut: metoda balanței și mersul invers <sub>`3-matematica-numar-necunoscut`</sub> → 🎬 `cl3-numar-necunoscut` 🚀
 
 **Înmulțirea numerelor naturale de la 0 la 10 000**
 
-- [ ] Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10 <sub>`3-matematica-tabla-inmultirii-2-5`</sub>
-- [ ] Tabla înmulțirii cu 6, 7, 8 și 9 <sub>`3-matematica-tabla-inmultirii-6-9`</sub>
-- [ ] Proprietățile înmulțirii <sub>`3-matematica-proprietati-inmultire`</sub>
-- [ ] Înmulțirea cu 10 și cu 100 <sub>`3-matematica-inmultire-10-100`</sub>
-- [ ] Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră <sub>`3-matematica-inmultire-cu-o-cifra`</sub>
-- [ ] Înmulțirea a două numere de două cifre <sub>`3-matematica-inmultire-doua-cifre`</sub>
+- [x] Tabla înmulțirii cu 0, 1, 2, 3, 4, 5 și 10 <sub>`3-matematica-tabla-inmultirii-2-5`</sub> → 🎬 `cl3-tabla-inmultirii-0-5` 🚀
+- [x] Tabla înmulțirii cu 6, 7, 8 și 9 <sub>`3-matematica-tabla-inmultirii-6-9`</sub> → 🎬 `cl3-tabla-inmultirii-6-9` 🚀
+- [x] Proprietățile înmulțirii <sub>`3-matematica-proprietati-inmultire`</sub> → 🎬 `cl3-proprietati-inmultire` 🚀
+- [x] Înmulțirea cu 10 și cu 100 <sub>`3-matematica-inmultire-10-100`</sub> → 🎬 `cl3-inmultire-10-100` 🚀
+- [x] Înmulțirea unui număr de două sau trei cifre cu un număr de o cifră <sub>`3-matematica-inmultire-cu-o-cifra`</sub> → 🎬 `cl3-inmultire-cu-o-cifra` 🚀
+- [x] Înmulțirea a două numere de două cifre <sub>`3-matematica-inmultire-doua-cifre`</sub> → 🎬 `cl3-inmultire-doua-cifre` 🚀
 
 **Împărțirea numerelor naturale de la 0 la 100**
 
-- [ ] Împărțirea: scădere repetată și operația inversă înmulțirii <sub>`3-matematica-impartirea-scadere-repetata`</sub>
-- [ ] Tabla împărțirii <sub>`3-matematica-tabla-impartirii`</sub>
-- [ ] Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin <sub>`3-matematica-dublu-jumatate-sfert`</sub>
+- [x] Împărțirea: scădere repetată și operația inversă înmulțirii <sub>`3-matematica-impartirea-scadere-repetata`</sub> → 🎬 `cl3-impartirea` 🚀
+- [x] Tabla împărțirii <sub>`3-matematica-tabla-impartirii`</sub> → 🎬 `cl3-tabla-impartirii` 🚀
+- [x] Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin <sub>`3-matematica-dublu-jumatate-sfert`</sub> → 🎬 `cl3-dublu-jumatate-sfert` 🚀
 
 **Ordinea efectuării operațiilor și probleme**
 
-- [ ] Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub>
-- [ ] Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub>
-- [ ] Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub>
-- [ ] Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub>
+- [x] Ordinea efectuării operațiilor și parantezele rotunde <sub>`3-matematica-ordinea-operatiilor`</sub> → 🎬 `cl3-ordinea-operatiilor` 🚀
+- [x] Probleme cu două sau mai multe operații <sub>`3-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl3-probleme-operatii` 🚀
+- [x] Metoda reprezentării grafice (figurativă) <sub>`3-matematica-metoda-figurativa`</sub> → 🎬 `cl3-metoda-figurativa` 🚀
+- [x] Compunem și transformăm probleme <sub>`3-matematica-compunere-probleme`</sub> → 🎬 `cl3-compunere-probleme` 🚀
 
 **Fracții subunitare și echiunitare cu numitorul mai mic sau egal cu 10**
 
-- [x] Părți ale întregului: doimea, treimea, sfertul… zecimea <sub>`3-matematica-diviziuni-intreg`</sub> → 🎬 `cl3-fractii`
-- [x] Fracția: numărătorul și numitorul; fracții subunitare și echiunitare <sub>`3-matematica-fractia-numarator-numitor`</sub> → 🎬 `cl3-fractii`
-- [ ] Compararea și ordonarea fracțiilor cu același numitor <sub>`3-matematica-comparare-fractii-acelasi-numitor`</sub>
-- [ ] Fracții ca sumă de părți cu același numitor (intuitiv) <sub>`3-matematica-fractii-suma-intuitiv`</sub>
+- [x] Părți ale întregului: doimea, treimea, sfertul… zecimea <sub>`3-matematica-diviziuni-intreg`</sub> → 🎬 `cl3-fractii` 🚀
+- [x] Fracția: numărătorul și numitorul; fracții subunitare și echiunitare <sub>`3-matematica-fractia-numarator-numitor`</sub> → 🎬 `cl3-fractii` 🚀
+- [x] Compararea și ordonarea fracțiilor cu același numitor <sub>`3-matematica-comparare-fractii-acelasi-numitor`</sub> → 🎬 `cl3-comparare-fractii` 🚀
+- [x] Fracții ca sumă de părți cu același numitor (intuitiv) <sub>`3-matematica-fractii-suma-intuitiv`</sub> → 🎬 `cl3-fractii-suma` 🚀
 
 **Elemente intuitive de geometrie**
 
-- [ ] Rând, coloană și coordonate într-o rețea <sub>`3-matematica-localizare-retea`</sub>
-- [ ] Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment <sub>`3-matematica-punct-linii-segment`</sub>
-- [ ] Unghiul <sub>`3-matematica-unghiul`</sub>
-- [ ] Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub>
-- [ ] Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub>
-- [x] Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru`
-- [ ] Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub>
+- [x] Rând, coloană și coordonate într-o rețea <sub>`3-matematica-localizare-retea`</sub> → 🎬 `cl3-retea` 🚀
+- [x] Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment <sub>`3-matematica-punct-linii-segment`</sub> → 🎬 `cl3-linii` 🚀
+- [x] Unghiul <sub>`3-matematica-unghiul`</sub> → 🎬 `cl3-unghiul` 🚀
+- [x] Poligoane (pătrat, dreptunghi, triunghi) și cercul <sub>`3-matematica-poligoane-cerc`</sub> → 🎬 `cl3-poligoane` 🚀
+- [x] Axa de simetrie <sub>`3-matematica-axa-simetrie`</sub> → 🎬 `cl3-simetrie` 🚀
+- [x] Perimetrul <sub>`3-matematica-perimetrul`</sub> → 🎬 `cl3-perimetru` 🚀
+- [x] Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con <sub>`3-matematica-corpuri-geometrice`</sub> → 🎬 `cl3-corpuri` 🚀
 
 **Unități și instrumente de măsură**
 
-- [ ] Măsurarea lungimii: metrul, multiplii și submultiplii <sub>`3-matematica-lungime-metrul`</sub>
-- [ ] Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub>
-- [ ] Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub>
-- [ ] Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub>
-- [ ] Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub>
-- [ ] Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub>
+- [x] Măsurarea lungimii: metrul, multiplii și submultiplii <sub>`3-matematica-lungime-metrul`</sub> → 🎬 `cl3-metrul` 🚀
+- [x] Măsurarea volumului lichidelor: litrul, multiplii și submultiplii <sub>`3-matematica-volum-litrul`</sub> → 🎬 `cl3-litrul` 🚀
+- [x] Măsurarea masei: kilogramul, cântarul și balanța <sub>`3-matematica-masa-kilogramul`</sub> → 🎬 `cl3-kilogramul` 🚀
+- [x] Ora și citirea ceasului <sub>`3-matematica-ceasul`</sub> → 🎬 `cl3-ceasul` 🚀
+- [x] Ziua, săptămâna, anul: ordonăm evenimente în timp <sub>`3-matematica-zi-saptamana-an`</sub> → 🎬 `cl3-timpul` 🚀
+- [x] Banii: leul și banul, euro și eurocentul <sub>`3-matematica-banii`</sub> → 🎬 `cl3-banii` 🚀
 
 **Organizarea și reprezentarea datelor**
 
-- [ ] Tabelul: rând, coloană, celulă; sortarea datelor <sub>`3-matematica-tabelul`</sub>
-- [ ] Graficul cu bare <sub>`3-matematica-grafice-cu-bare`</sub>
+- [x] Tabelul: rând, coloană, celulă; sortarea datelor <sub>`3-matematica-tabelul`</sub> → 🎬 `cl3-tabelul` 🚀
+- [x] Graficul cu bare <sub>`3-matematica-grafice-cu-bare`</sub> → 🎬 `cl3-grafice-bare` 🚀
 
 ### Clasa a III-a · Științe ale naturii
 
-0/21 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+21/21 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
 
 **Caracteristici ale lumii vii**
 
-- [ ] Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub>
-- [ ] Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub>
-- [ ] Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub>
-- [ ] Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub>
-- [ ] Grupele de animale (II): reptile, păsări, mamifere <sub>`3-stiinte-grupe-animale-reptile-pasari-mamifere`</sub>
+- [x] Ce au în comun viețuitoarele: nevoi de bază, creștere, înmulțire <sub>`3-stiinte-caracteristici-vietuitoare`</sub> → 🎬 `cl3-vietuitoarele` 🚀
+- [x] Cum reacționează plantele la schimbările mediului (lumină, apă, sol) <sub>`3-stiinte-reactii-plante`</sub> → 🎬 `cl3-plantele-reactioneaza` 🚀
+- [x] Cum reacționează animalele la frig, căldură, pericol și mișcare <sub>`3-stiinte-reactii-animale`</sub> → 🎬 `cl3-animalele-reactioneaza` 🚀
+- [x] Grupele de animale (I): insecte, pești, amfibieni <sub>`3-stiinte-grupe-animale-nevertebrate-pesti-amfibieni`</sub> → 🎬 `cl3-insecte-pesti-amfibieni` 🚀
+- [x] Grupele de animale (II): reptile, păsări, mamifere <sub>`3-stiinte-grupe-animale-reptile-pasari-mamifere`</sub> → 🎬 `cl3-reptile-pasari-mamifere` 🚀
 
 **Omul – menținerea stării de sănătate**
 
-- [ ] Activitate și odihnă: somnul, odihna activă și programul zilei <sub>`3-stiinte-activitate-odihna`</sub>
+- [x] Activitate și odihnă: somnul, odihna activă și programul zilei <sub>`3-stiinte-activitate-odihna`</sub> → 🎬 `cl3-activitate-odihna` 🚀
 
 **Pământul – mediu de viață**
 
-- [ ] Apa, aerul și solul. Surse de apă: tipuri și utilizări <sub>`3-stiinte-apa-aer-sol`</sub>
-- [ ] Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub>
-- [ ] Mișcarea apei pe suprafața Pământului <sub>`3-stiinte-miscarea-apei`</sub>
-- [ ] Stările apei și circuitul apei în natură <sub>`3-stiinte-circuitul-apei`</sub>
-- [ ] Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet <sub>`3-stiinte-fenomene-naturii`</sub>
+- [x] Apa, aerul și solul. Surse de apă: tipuri și utilizări <sub>`3-stiinte-apa-aer-sol`</sub> → 🎬 `cl3-apa-aer-sol` 🚀
+- [x] Resursele naturale și folosirea lor responsabilă <sub>`3-stiinte-resurse-naturale`</sub> → 🎬 `cl3-resurse-naturale` 🚀
+- [x] Mișcarea apei pe suprafața Pământului <sub>`3-stiinte-miscarea-apei`</sub> → 🎬 `cl3-miscarea-apei` 🚀
+- [x] Stările apei și circuitul apei în natură <sub>`3-stiinte-circuitul-apei`</sub> → 🎬 `cl3-circuitul-apei` 🚀
+- [x] Fenomene ale naturii: ploaie, ninsoare, vânt, fulger, tunet <sub>`3-stiinte-fenomene-naturii`</sub> → 🎬 `cl3-fenomene-naturii` 🚀
 
 **Influența omului asupra mediului de viață**
 
-- [ ] Poluarea apei, a solului și a aerului <sub>`3-stiinte-poluarea`</sub>
+- [x] Poluarea apei, a solului și a aerului <sub>`3-stiinte-poluarea`</sub> → 🎬 `cl3-poluarea` 🚀
 
 **Corpuri – proprietăți**
 
-- [ ] Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub>
-- [ ] Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub>
-- [ ] Proprietățile unor metale și utilizările lor <sub>`3-stiinte-metale`</sub>
-- [ ] Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea <sub>`3-stiinte-interactiuni`</sub>
-- [ ] Magneții și utilizările lor. Busola <sub>`3-stiinte-magneti-busola`</sub>
+- [x] Proprietăți ale corpurilor: formă, culoare, lungime, întindere, masă, volum (măsurăm) <sub>`3-stiinte-proprietati-corpuri`</sub> → 🎬 `cl3-proprietati-corpuri` 🚀
+- [x] Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum <sub>`3-stiinte-stari-de-agregare`</sub> → 🎬 `cl3-stari-de-agregare` 🚀
+- [x] Proprietățile unor metale și utilizările lor <sub>`3-stiinte-metale`</sub> → 🎬 `cl3-metale` 🚀
+- [x] Interacțiuni între corpuri: gravitațională, magnetică, electrică, frecarea <sub>`3-stiinte-interactiuni`</sub> → 🎬 `cl3-interactiuni` 🚀
+- [x] Magneții și utilizările lor. Busola <sub>`3-stiinte-magneti-busola`</sub> → 🎬 `cl3-magneti-busola` 🚀
 
 **Forțe și efecte**
 
-- [ ] Efectele interacțiunilor: deformarea și punerea în mișcare <sub>`3-stiinte-efecte-interactiuni`</sub>
-- [ ] Mișcare și repaus: distanță, durată, rapiditate <sub>`3-stiinte-miscare-repaus`</sub>
+- [x] Efectele interacțiunilor: deformarea și punerea în mișcare <sub>`3-stiinte-efecte-interactiuni`</sub> → 🎬 `cl3-efecte-interactiuni` 🚀
+- [x] Mișcare și repaus: distanță, durată, rapiditate <sub>`3-stiinte-miscare-repaus`</sub> → 🎬 `cl3-miscare-repaus` 🚀
 
 **Tipuri de transformări ale materiei**
 
-- [ ] Transformări ale materiei: topire, solidificare, vaporizare, condensare <sub>`3-stiinte-topire-solidificare-vaporizare-condensare`</sub>
+- [x] Transformări ale materiei: topire, solidificare, vaporizare, condensare <sub>`3-stiinte-topire-solidificare-vaporizare-condensare`</sub> → 🎬 `cl3-transformari-materie` 🚀
 
 **Demersul investigativ**
 
-- [ ] Micul cercetător: o investigație după un plan dat (de ex. „Planta are nevoie de lumină?”) <sub>`3-stiinte-investigatie-plan-dat`</sub>
+- [x] Micul cercetător: o investigație după un plan dat (de ex. „Planta are nevoie de lumină?”) <sub>`3-stiinte-investigatie-plan-dat`</sub> → 🎬 `cl3-micul-cercetator` 🚀
 
 ### Clasa a III-a · Educație civică
 
-2/16 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf)
+16/16 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf)
 
 **Noțiunea de persoană**
 
-- [ ] Ce înseamnă să fim persoane? <sub>`3-civica-ce-inseamna-persoana`</sub>
-- [ ] Persoana mea și persoana lui/ei: asemănări și deosebiri <sub>`3-civica-persoana-mea-persoana-lui`</sub>
+- [x] Ce înseamnă să fim persoane? <sub>`3-civica-ce-inseamna-persoana`</sub> → 🎬 `cl3-civica-persoana` 🚀
+- [x] Persoana mea și persoana lui/ei: asemănări și deosebiri <sub>`3-civica-persoana-mea-persoana-lui`</sub> → 🎬 `cl3-civica-eu-si-celalalt` 🚀
 
 **Trăsături morale ale persoanei**
 
-- [ ] Bunătatea opusă răutății <sub>`3-civica-bunatatea`</sub>
-- [ ] Respectul opus lipsei de respect <sub>`3-civica-respectul`</sub>
-- [ ] Sinceritatea opusă nesincerității <sub>`3-civica-sinceritatea`</sub>
-- [ ] Curajul opus lașității <sub>`3-civica-curajul`</sub>
-- [ ] Modestia opusă lipsei de modestie <sub>`3-civica-modestia`</sub>
-- [ ] Încrederea în sine și în ceilalți <sub>`3-civica-increderea`</sub>
+- [x] Bunătatea opusă răutății <sub>`3-civica-bunatatea`</sub> → 🎬 `cl3-civica-bunatatea` 🚀
+- [x] Respectul opus lipsei de respect <sub>`3-civica-respectul`</sub> → 🎬 `cl3-civica-respectul` 🚀
+- [x] Sinceritatea opusă nesincerității <sub>`3-civica-sinceritatea`</sub> → 🎬 `cl3-civica-sinceritatea` 🚀
+- [x] Curajul opus lașității <sub>`3-civica-curajul`</sub> → 🎬 `cl3-civica-curajul` 🚀
+- [x] Modestia opusă lipsei de modestie <sub>`3-civica-modestia`</sub> → 🎬 `cl3-civica-modestia` 🚀
+- [x] Încrederea în sine și în ceilalți <sub>`3-civica-increderea`</sub> → 🎬 `cl3-civica-increderea` 🚀
 
 **Raporturile noastre cu lucrurile**
 
-- [ ] Ce sunt lucrurile? De ce avem nevoie de lucruri <sub>`3-civica-lucrurile-nevoia-de-lucruri`</sub>
-- [ ] Lucrurile care ne exprimă: haine, jucării, cărți, colecții, camera mea <sub>`3-civica-lucrurile-care-ne-exprima`</sub>
-- [ ] Proprietatea. Grijă sau neglijență față de lucruri <sub>`3-civica-grija-fata-de-lucruri`</sub>
+- [x] Ce sunt lucrurile? De ce avem nevoie de lucruri <sub>`3-civica-lucrurile-nevoia-de-lucruri`</sub> → 🎬 `cl3-civica-lucrurile` 🚀
+- [x] Lucrurile care ne exprimă: haine, jucării, cărți, colecții, camera mea <sub>`3-civica-lucrurile-care-ne-exprima`</sub> → 🎬 `cl3-civica-lucruri-ne-exprima` 🚀
+- [x] Proprietatea. Grijă sau neglijență față de lucruri <sub>`3-civica-grija-fata-de-lucruri`</sub> → 🎬 `cl3-civica-grija-lucruri` 🚀
 
 **Raporturile noastre cu animalele și plantele**
 
-- [ ] Ce sunt animalele și plantele? De ce avem nevoie de ele <sub>`3-civica-plante-animale-nevoia`</sub>
-- [ ] Cum ne purtăm cu plantele și animalele: grijă, delicatețe, compasiune, respect <sub>`3-civica-atitudini-plante-animale`</sub>
+- [x] Ce sunt animalele și plantele? De ce avem nevoie de ele <sub>`3-civica-plante-animale-nevoia`</sub> → 🎬 `cl3-civica-plante-animale` 🚀
+- [x] Cum ne purtăm cu plantele și animalele: grijă, delicatețe, compasiune, respect <sub>`3-civica-atitudini-plante-animale`</sub> → 🎬 `cl3-civica-ocrotim-vietuitoare` 🚀
 
 **Raporturile noastre cu ceilalți oameni**
 
 - [x] Grupurile din care fac parte: familia, prietenii, grupul de joacă, clasa <sub>`3-civica-grupuri-mici`</sub> → 🎬 `civica-prietenia`
 - [x] Relațiile dintre membrii unui grup. Cooperarea <sub>`3-civica-relatii-in-grup`</sub> → 🎬 `civica-prietenia`
-- [ ] Regulile grupului: drepturi și îndatoriri. Regulamentul clasei <sub>`3-civica-reguli-drepturi-indatoriri`</sub>
+- [x] Regulile grupului: drepturi și îndatoriri. Regulamentul clasei <sub>`3-civica-reguli-drepturi-indatoriri`</sub> → 🎬 `cl3-civica-regulile-clasei` 🚀
 
 ### Clasa a III-a · Limba modernă
 
-0/14 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://media.hotnews.ro/assets/document/2015/01/15/19107164-0.pdf)
+14/14 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://media.hotnews.ro/assets/document/2015/01/15/19107164-0.pdf)
 
 **Numere și ora**
 
-- [ ] Numerele: le auzim, le recunoaștem, le spunem <sub>`3-limba-moderna-numerele`</sub>
-- [ ] Cât este ceasul? Spunem ora <sub>`3-limba-moderna-cat-este-ceasul`</sub>
+- [x] Numerele: le auzim, le recunoaștem, le spunem <sub>`3-limba-moderna-numerele`</sub> → 🎬 `cl3-engleza-numerele` 🚀
+- [x] Cât este ceasul? Spunem ora <sub>`3-limba-moderna-cat-este-ceasul`</sub> → 🎬 `cl3-engleza-ceasul` 🚀
 
 **Cumpărături și îmbrăcăminte**
 
-- [ ] La magazin: cerem un produs <sub>`3-limba-moderna-la-magazin`</sub>
-- [ ] Cât costă? Prețuri și bani <sub>`3-limba-moderna-cat-costa`</sub>
-- [ ] Hainele mele: îmbrăcămintea și culorile <sub>`3-limba-moderna-imbracamintea`</sub>
-- [ ] Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc) <sub>`3-limba-moderna-imi-place-nu-imi-place`</sub>
+- [x] La magazin: cerem un produs <sub>`3-limba-moderna-la-magazin`</sub> → 🎬 `cl3-engleza-la-magazin` 🚀
+- [x] Cât costă? Prețuri și bani <sub>`3-limba-moderna-cat-costa`</sub> → 🎬 `cl3-engleza-cat-costa` 🚀
+- [x] Hainele mele: îmbrăcămintea și culorile <sub>`3-limba-moderna-imbracamintea`</sub> → 🎬 `cl3-engleza-hainele` 🚀
+- [x] Ce îmi place și ce nu-mi place (la masă, la cumpărături, în parc) <sub>`3-limba-moderna-imi-place-nu-imi-place`</sub> → 🎬 `cl3-engleza-imi-place` 🚀
 
 **Familia și sărbătorile**
 
-- [ ] Familia mea: al meu, a mea (exprimarea posesiei) <sub>`3-limba-moderna-familia-mea`</sub>
-- [ ] Sărbători în familie: ziua de naștere și Crăciunul <sub>`3-limba-moderna-sarbatori-in-familie`</sub>
-- [ ] Scriem o felicitare <sub>`3-limba-moderna-felicitarea`</sub>
+- [x] Familia mea: al meu, a mea (exprimarea posesiei) <sub>`3-limba-moderna-familia-mea`</sub> → 🎬 `cl3-engleza-familia` 🚀
+- [x] Sărbători în familie: ziua de naștere și Crăciunul <sub>`3-limba-moderna-sarbatori-in-familie`</sub> → 🎬 `cl3-engleza-sarbatori` 🚀
+- [x] Scriem o felicitare <sub>`3-limba-moderna-felicitarea`</sub> → 🎬 `cl3-engleza-felicitarea` 🚀
 
 **Persoane și personaje**
 
-- [ ] Descriem o persoană: prietenul, colegul de bancă <sub>`3-limba-moderna-descriem-o-persoana`</sub>
-- [ ] Personaje de poveste: cine sunt, cum arată <sub>`3-limba-moderna-personaje-de-poveste`</sub>
-- [ ] Personaje din desene animate: urmărim și înțelegem <sub>`3-limba-moderna-personaje-din-filme`</sub>
+- [x] Descriem o persoană: prietenul, colegul de bancă <sub>`3-limba-moderna-descriem-o-persoana`</sub> → 🎬 `cl3-engleza-descriem` 🚀
+- [x] Personaje de poveste: cine sunt, cum arată <sub>`3-limba-moderna-personaje-de-poveste`</sub> → 🎬 `cl3-engleza-personaje-poveste` 🚀
+- [x] Personaje din desene animate: urmărim și înțelegem <sub>`3-limba-moderna-personaje-din-filme`</sub> → 🎬 `cl3-engleza-desene-animate` 🚀
 
 **Mesaje scrise din viața de zi cu zi**
 
-- [ ] Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator <sub>`3-limba-moderna-indicatoare-comenzi`</sub>
-- [ ] Mesaje scurte de la prieteni: SMS și e-mail <sub>`3-limba-moderna-mesaje-scurte`</sub>
+- [x] Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator <sub>`3-limba-moderna-indicatoare-comenzi`</sub> → 🎬 `cl3-engleza-indicatoare` 🚀
+- [x] Mesaje scurte de la prieteni: SMS și e-mail <sub>`3-limba-moderna-mesaje-scurte`</sub> → 🎬 `cl3-engleza-mesaje` 🚀
 
 ### Clasa a III-a · Arte vizuale și abilități practice
 
-1/17 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf)
+17/17 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf)
 
 **Comunicarea prin imagini**
 
-- [ ] Comunicăm prin imagini: afișe, pliante, reclame <sub>`3-arte-comunicare-prin-imagine`</sub>
-- [ ] Patrimoniul local: construcții, port, obiceiuri <sub>`3-arte-patrimoniu-local`</sub>
+- [x] Comunicăm prin imagini: afișe, pliante, reclame <sub>`3-arte-comunicare-prin-imagine`</sub> → 🎬 `cl3-arte-comunicare` 🚀
+- [x] Patrimoniul local: construcții, port, obiceiuri <sub>`3-arte-patrimoniu-local`</sub> → 🎬 `cl3-arte-patrimoniu` 🚀
 
 **Desen**
 
-- [ ] Linia expresivă: trasare, hașurare, schițe <sub>`3-arte-linia-expresiva`</sub>
+- [x] Linia expresivă: trasare, hașurare, schițe <sub>`3-arte-linia-expresiva`</sub> → 🎬 `cl3-arte-linia-expresiva` 🚀
 
 **Culoarea**
 
 - [x] Culorile primare și culorile binare <sub>`3-arte-culori-primare-binare`</sub> → 🎬 `arte-culori`
-- [ ] Culori calde și culori reci <sub>`3-arte-culori-calde-reci`</sub>
-- [ ] Nuanțe și tonuri; griuri colorate și neutre <sub>`3-arte-nuante-tonuri-griuri`</sub>
-- [ ] Transparență și opacitate: acuarelă, guașă, tempera <sub>`3-arte-transparenta-opacitate`</sub>
-- [ ] Forme spontane și dirijate: fuzionare, curgere, stropire, jet de aer, sfoară colorată <sub>`3-arte-forme-spontane`</sub>
-- [ ] Monotipia și tehnica batik <sub>`3-arte-monotipie-batik`</sub>
+- [x] Culori calde și culori reci <sub>`3-arte-culori-calde-reci`</sub> → 🎬 `cl3-arte-calde-reci` 🚀
+- [x] Nuanțe și tonuri; griuri colorate și neutre <sub>`3-arte-nuante-tonuri-griuri`</sub> → 🎬 `cl3-arte-nuante-tonuri` 🚀
+- [x] Transparență și opacitate: acuarelă, guașă, tempera <sub>`3-arte-transparenta-opacitate`</sub> → 🎬 `cl3-arte-transparenta` 🚀
+- [x] Forme spontane și dirijate: fuzionare, curgere, stropire, jet de aer, sfoară colorată <sub>`3-arte-forme-spontane`</sub> → 🎬 `cl3-arte-forme-spontane` 🚀
+- [x] Monotipia și tehnica batik <sub>`3-arte-monotipie-batik`</sub> → 🎬 `cl3-arte-monotipie-batik` 🚀
 
 **Texturi și modelaj**
 
-- [ ] Texturi de suprafață: cum se simt și cum arată lucrurile <sub>`3-arte-texturi`</sub>
-- [ ] Modelaj: volum, plan, linie <sub>`3-arte-modelaj-volum-plan`</sub>
+- [x] Texturi de suprafață: cum se simt și cum arată lucrurile <sub>`3-arte-texturi`</sub> → 🎬 `cl3-arte-texturi` 🚀
+- [x] Modelaj: volum, plan, linie <sub>`3-arte-modelaj-volum-plan`</sub> → 🎬 `cl3-arte-modelaj` 🚀
 
 **Machete și modele**
 
-- [ ] Hârtia: origami, tangram, quilling, colaj <sub>`3-arte-origami-tangram-quilling`</sub>
-- [ ] Materiale textile: tăiere, croire, coasere, împletire <sub>`3-arte-textile-croire-coasere`</sub>
-- [ ] Obiecte noi din materiale reciclabile <sub>`3-arte-reciclare-creativa`</sub>
-- [ ] Decorăm tricouri, sacoșe și ceramică <sub>`3-arte-decoram-textil-ceramica`</sub>
-- [ ] Casa pe care mi-aș dori-o; decoruri pentru serbare <sub>`3-arte-casa-mea-decoruri`</sub>
+- [x] Hârtia: origami, tangram, quilling, colaj <sub>`3-arte-origami-tangram-quilling`</sub> → 🎬 `cl3-arte-hartia` 🚀
+- [x] Materiale textile: tăiere, croire, coasere, împletire <sub>`3-arte-textile-croire-coasere`</sub> → 🎬 `cl3-arte-textile` 🚀
+- [x] Obiecte noi din materiale reciclabile <sub>`3-arte-reciclare-creativa`</sub> → 🎬 `cl3-arte-reciclare` 🚀
+- [x] Decorăm tricouri, sacoșe și ceramică <sub>`3-arte-decoram-textil-ceramica`</sub> → 🎬 `cl3-arte-decoram` 🚀
+- [x] Casa pe care mi-aș dori-o; decoruri pentru serbare <sub>`3-arte-casa-mea-decoruri`</sub> → 🎬 `cl3-arte-casa-decoruri` 🚀
 
 **Foto**
 
-- [ ] Fotografia: forma, lumina și culoarea <sub>`3-arte-foto-forma-lumina-culoare`</sub>
+- [x] Fotografia: forma, lumina și culoarea <sub>`3-arte-foto-forma-lumina-culoare`</sub> → 🎬 `cl3-arte-foto` 🚀
 
 ### Clasa a III-a · Muzică și mișcare
 
-0/10 gata · 1 oră/săptămână · [Anexa la OMEN nr. 5003/02.12.2014 (copie a variantei publicate în octombrie 2014)](https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf)
+10/10 gata · 1 oră/săptămână · [Anexa la OMEN nr. 5003/02.12.2014 (copie a variantei publicate în octombrie 2014)](https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf)
 
 **Înălțimea și durata sunetelor**
 
-- [ ] Sunete înalte și joase, lungi și scurte în cântece <sub>`3-muzica-inalt-jos-lung-scurt`</sub>
+- [x] Sunete înalte și joase, lungi și scurte în cântece <sub>`3-muzica-inalt-jos-lung-scurt`</sub> → 🎬 `cl3-muzica-inalt-jos-lung-scurt` 🚀
 
 **Notația muzicală**
 
-- [ ] Notele muzicale: cântecul notelor <sub>`3-muzica-notele`</sub>
-- [ ] Portativul, cheia sol și notele de la do1 la do2 <sub>`3-muzica-portativul`</sub>
-- [ ] Citim notele unui cântec cunoscut <sub>`3-muzica-citim-notele`</sub>
+- [x] Notele muzicale: cântecul notelor <sub>`3-muzica-notele`</sub> → 🎬 `cl3-muzica-notele` 🚀
+- [x] Portativul, cheia sol și notele de la do1 la do2 <sub>`3-muzica-portativul`</sub> → 🎬 `cl3-muzica-portativul` 🚀
+- [x] Citim notele unui cântec cunoscut <sub>`3-muzica-citim-notele`</sub> → 🎬 `cl3-muzica-citim-notele` 🚀
 
 **Cântecul și interpretarea**
 
-- [ ] Strofa și refrenul <sub>`3-muzica-strofa-refren`</sub>
-- [ ] Cântăm cu acompaniament: percuție corporală și orchestra de jucării <sub>`3-muzica-cantam-cu-acompaniament`</sub>
+- [x] Strofa și refrenul <sub>`3-muzica-strofa-refren`</sub> → 🎬 `cl3-muzica-strofa-refren` 🚀
+- [x] Cântăm cu acompaniament: percuție corporală și orchestra de jucării <sub>`3-muzica-cantam-cu-acompaniament`</sub> → 🎬 `cl3-muzica-cantam-cu-acompaniament` 🚀
 
 **Ascultăm muzică**
 
-- [ ] Ascultăm muzică: lent sau rapid, tare sau încet, ce instrument cântă <sub>`3-muzica-ascultam-diferente`</sub>
-- [ ] Ce simțim când ascultăm muzică <sub>`3-muzica-emotii-muzica`</sub>
-- [ ] Folclorul copiilor și colindele <sub>`3-muzica-folclor-colinde`</sub>
+- [x] Ascultăm muzică: lent sau rapid, tare sau încet, ce instrument cântă <sub>`3-muzica-ascultam-diferente`</sub> → 🎬 `cl3-muzica-ascultam-diferente` 🚀
+- [x] Ce simțim când ascultăm muzică <sub>`3-muzica-emotii-muzica`</sub> → 🎬 `cl3-muzica-emotii-muzica` 🚀
+- [x] Folclorul copiilor și colindele <sub>`3-muzica-folclor-colinde`</sub> → 🎬 `cl3-muzica-folclor-colinde` 🚀
 
 **Dansul**
 
-- [ ] Dansuri populare: hora lentă, Ciuleandra, Brașoveanca <sub>`3-muzica-dansuri-populare`</sub>
+- [x] Dansuri populare: hora lentă, Ciuleandra, Brașoveanca <sub>`3-muzica-dansuri-populare`</sub> → 🎬 `cl3-muzica-dansuri-populare` 🚀
 
 ### Clasa a III-a · Educație fizică
 
-0/27 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf)
+27/27 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf)
 
 **Organizarea lecției de educație fizică**
 
-- [ ] Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană <sub>`3-educatie-fizica-formatii-aliniere`</sub>
-- [ ] Comenzile lecției: „Drepți!”, „Pe loc repaus!”, raportul, întoarcerile și coloana de gimnastică <sub>`3-educatie-fizica-comenzi-drepti-repaus`</sub>
+- [x] Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană <sub>`3-educatie-fizica-formatii-aliniere`</sub> → 🎬 `cl3-sport-formatii-aliniere` 🚀
+- [x] Comenzile lecției: „Drepți!”, „Pe loc repaus!”, raportul, întoarcerile și coloana de gimnastică <sub>`3-educatie-fizica-comenzi-drepti-repaus`</sub> → 🎬 `cl3-sport-comenzi-drepti-repaus` 🚀
 
 **Igiena și pregătirea pentru efort**
 
-- [ ] Echipamentul sportiv și trusa de igienă personală <sub>`3-educatie-fizica-trusa-igiena-echipament`</sub>
-- [ ] Igiena înainte, în timpul și după ora de sport (corpul, materialele, sala) <sub>`3-educatie-fizica-igiena-inainte-dupa-efort`</sub>
-- [ ] Soarele, aerul și apa: călirea organismului și echiparea după vreme <sub>`3-educatie-fizica-calirea-organismului`</sub>
-- [ ] Încălzirea și respirația în efort <sub>`3-educatie-fizica-incalzirea-respiratia`</sub>
+- [x] Echipamentul sportiv și trusa de igienă personală <sub>`3-educatie-fizica-trusa-igiena-echipament`</sub> → 🎬 `cl3-sport-trusa-igiena-echipament` 🚀
+- [x] Igiena înainte, în timpul și după ora de sport (corpul, materialele, sala) <sub>`3-educatie-fizica-igiena-inainte-dupa-efort`</sub> → 🎬 `cl3-sport-igiena-inainte-dupa-efort` 🚀
+- [x] Soarele, aerul și apa: călirea organismului și echiparea după vreme <sub>`3-educatie-fizica-calirea-organismului`</sub> → 🎬 `cl3-sport-calirea-organismului` 🚀
+- [x] Încălzirea și respirația în efort <sub>`3-educatie-fizica-incalzirea-respiratia`</sub> → 🎬 `cl3-sport-incalzirea-respiratia` 🚀
 
 **Corpul meu: postură și dezvoltare armonioasă**
 
-- [ ] Postura corectă: pozițiile de bază (stând, stând depărtat, pe genunchi, așezat, culcat) și abaterile de la ea <sub>`3-educatie-fizica-postura-corecta`</sub>
-- [ ] Exerciții corective și gimnastica de înviorare de fiecare zi <sub>`3-educatie-fizica-exercitii-corective-inviorare`</sub>
-- [ ] Jurnalul meu de sănătate: înălțimea, greutatea, pulsul și respirația <sub>`3-educatie-fizica-jurnalul-personal`</sub>
+- [x] Postura corectă: pozițiile de bază (stând, stând depărtat, pe genunchi, așezat, culcat) și abaterile de la ea <sub>`3-educatie-fizica-postura-corecta`</sub> → 🎬 `cl3-sport-postura-corecta` 🚀
+- [x] Exerciții corective și gimnastica de înviorare de fiecare zi <sub>`3-educatie-fizica-exercitii-corective-inviorare`</sub> → 🎬 `cl3-sport-exercitii-corective-inviorare` 🚀
+- [x] Jurnalul meu de sănătate: înălțimea, greutatea, pulsul și respirația <sub>`3-educatie-fizica-jurnalul-personal`</sub> → 🎬 `cl3-sport-jurnalul-personal` 🚀
 
 **Calitățile motrice**
 
-- [ ] Viteza: de reacție, de execuție și de deplasare <sub>`3-educatie-fizica-viteza`</sub>
-- [ ] Îndemânarea: coordonare, ambidextrie, echilibru <sub>`3-educatie-fizica-indemanarea-echilibrul`</sub>
-- [ ] Forța, rezistența și mobilitatea corpului <sub>`3-educatie-fizica-forta-rezistenta-mobilitatea`</sub>
+- [x] Viteza: de reacție, de execuție și de deplasare <sub>`3-educatie-fizica-viteza`</sub> → 🎬 `cl3-sport-viteza` 🚀
+- [x] Îndemânarea: coordonare, ambidextrie, echilibru <sub>`3-educatie-fizica-indemanarea-echilibrul`</sub> → 🎬 `cl3-sport-indemanarea-echilibrul` 🚀
+- [x] Forța, rezistența și mobilitatea corpului <sub>`3-educatie-fizica-forta-rezistenta-mobilitatea`</sub> → 🎬 `cl3-sport-forta-rezistenta-mobilitatea` 🚀
 
 **Deprinderile motrice fundamentale**
 
-- [ ] Mersul, alergarea și săritura: variante corecte <sub>`3-educatie-fizica-mers-alergare-saritura`</sub>
-- [ ] Escaladarea, cățărarea și târârea în siguranță <sub>`3-educatie-fizica-escaladare-catarare-tarare`</sub>
-- [ ] Aruncarea, lovirea și prinderea obiectelor <sub>`3-educatie-fizica-aruncare-prindere`</sub>
-- [ ] Parcursuri aplicative și ștafete pe echipe <sub>`3-educatie-fizica-parcursuri-stafete`</sub>
+- [x] Mersul, alergarea și săritura: variante corecte <sub>`3-educatie-fizica-mers-alergare-saritura`</sub> → 🎬 `cl3-sport-mers-alergare-saritura` 🚀
+- [x] Escaladarea, cățărarea și târârea în siguranță <sub>`3-educatie-fizica-escaladare-catarare-tarare`</sub> → 🎬 `cl3-sport-escaladare-catarare-tarare` 🚀
+- [x] Aruncarea, lovirea și prinderea obiectelor <sub>`3-educatie-fizica-aruncare-prindere`</sub> → 🎬 `cl3-sport-aruncare-lovire-prindere` 🚀
+- [x] Parcursuri aplicative și ștafete pe echipe <sub>`3-educatie-fizica-parcursuri-stafete`</sub> → 🎬 `cl3-sport-stafete-pe-echipe` 🚀
 
 **Atletism**
 
-- [ ] Școala alergării: alergarea de viteză cu start din picioare și alergarea de rezistență <sub>`3-educatie-fizica-atletism-alergare`</sub>
-- [ ] Săritura în lungime cu elan (procedeul ghemuit) și aruncarea mingii de oină <sub>`3-educatie-fizica-atletism-saritura-aruncare`</sub>
+- [x] Școala alergării: alergarea de viteză cu start din picioare și alergarea de rezistență <sub>`3-educatie-fizica-atletism-alergare`</sub> → 🎬 `cl3-sport-scoala-alergarii` 🚀
+- [x] Săritura în lungime cu elan (procedeul ghemuit) și aruncarea mingii de oină <sub>`3-educatie-fizica-atletism-saritura-aruncare`</sub> → 🎬 `cl3-sport-saritura-lungime-oina` 🚀
 
 **Gimnastică**
 
-- [ ] Gimnastică acrobatică: cumpăna, semisfoara, podul de jos, stând pe omoplați <sub>`3-educatie-fizica-gimnastica-acrobatica`</sub>
-- [ ] Rulări și rostogoliri înainte și înapoi <sub>`3-educatie-fizica-rostogoliri`</sub>
-- [ ] Gimnastică ritmică și aerobică pe muzică <sub>`3-educatie-fizica-gimnastica-ritmica-aerobica`</sub>
+- [x] Gimnastică acrobatică: cumpăna, semisfoara, podul de jos, stând pe omoplați <sub>`3-educatie-fizica-gimnastica-acrobatica`</sub> → 🎬 `cl3-sport-cumpana-pod-lumanare` 🚀
+- [x] Rulări și rostogoliri înainte și înapoi <sub>`3-educatie-fizica-rostogoliri`</sub> → 🎬 `cl3-sport-rostogoliri-inainte-inapoi` 🚀
+- [x] Gimnastică ritmică și aerobică pe muzică <sub>`3-educatie-fizica-gimnastica-ritmica-aerobica`</sub> → 🎬 `cl3-sport-ritmica-aerobica-coregrafie` 🚀
 
 **Jocuri sportive și reguli**
 
-- [ ] Jocurile cu mingea: minibaschet, minifotbal, minihandbal – reguli de bază <sub>`3-educatie-fizica-jocuri-sportive-minge`</sub>
-- [ ] Sporturi cu racheta și sporturi de sezon <sub>`3-educatie-fizica-sporturi-racheta-sezon`</sub>
-- [ ] Arbitrul și semnalele lui; regulile jocului <sub>`3-educatie-fizica-semnalele-arbitrului`</sub>
+- [x] Jocurile cu mingea: minibaschet, minifotbal, minihandbal – reguli de bază <sub>`3-educatie-fizica-jocuri-sportive-minge`</sub> → 🎬 `cl3-sport-jocuri-minge-atac-aparare` 🚀
+- [x] Sporturi cu racheta și sporturi de sezon <sub>`3-educatie-fizica-sporturi-racheta-sezon`</sub> → 🎬 `cl3-sport-racheta-si-sezon` 🚀
+- [x] Arbitrul și semnalele lui; regulile jocului <sub>`3-educatie-fizica-semnalele-arbitrului`</sub> → 🎬 `cl3-sport-arbitrul-semnale` 🚀
 
 **Împreună în echipă**
 
-- [ ] Ne ajutăm: sprijinul colegului la exerciții <sub>`3-educatie-fizica-ajutor-cooperare`</sub>
-- [ ] Căpitan, arbitru, starter, coechipier: roluri în lecție <sub>`3-educatie-fizica-roluri-in-echipa`</sub>
-- [ ] Emoții în întreceri: câștig, pierd, îmi încurajez colegii <sub>`3-educatie-fizica-emotii-incurajare`</sub>
+- [x] Ne ajutăm: sprijinul colegului la exerciții <sub>`3-educatie-fizica-ajutor-cooperare`</sub> → 🎬 `cl3-sport-ajutor-coleg` 🚀
+- [x] Căpitan, arbitru, starter, coechipier: roluri în lecție <sub>`3-educatie-fizica-roluri-in-echipa`</sub> → 🎬 `cl3-sport-roluri-lectie` 🚀
+- [x] Emoții în întreceri: câștig, pierd, îmi încurajez colegii <sub>`3-educatie-fizica-emotii-incurajare`</sub> → 🎬 `cl3-sport-emotii-intreceri` 🚀
 
 ### Clasa a III-a · Joc și mișcare
 
-0/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/JOC%20SI%20MISCARE%20III%20IV%202014.pdf)
+9/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/JOC%20SI%20MISCARE%20III%20IV%202014.pdf)
 
 **Jocuri cu deprinderi motrice**
 
-- [ ] Jocuri și ștafete cu mers și alergare (Vizitiul și căluțul, Șoarecele și pisica, Poșta merge) <sub>`3-joc-miscare-mers-alergare`</sub>
-- [ ] Jocuri cu sărituri și coardă (Elasticul, Ferește-ți picioarele) <sub>`3-joc-miscare-sarituri-coarda`</sub>
-- [ ] Jocuri de aruncare și prindere (Suveica dublă, Țintașii iscusiți, Ciobanul își apără oile) <sub>`3-joc-miscare-aruncare-prindere`</sub>
-- [ ] Trasee aplicative: tracțiune, împingere, cățărare (Derdelușul, Toboganul) <sub>`3-joc-miscare-trasee-aplicative`</sub>
-- [ ] Jocuri pentru viteză, forță, rezistență, inimă și respirație (Nu te lăsa frate, Uliul și porumbeii) <sub>`3-joc-miscare-viteza-forta-rezistenta`</sub>
-- [ ] Jocuri de orientare în spațiu și ritm (Ocupă locul, Cercurile zburătoare) <sub>`3-joc-miscare-orientare-spatiu-ritm`</sub>
+- [x] Jocuri și ștafete cu mers și alergare (Vizitiul și căluțul, Șoarecele și pisica, Poșta merge) <sub>`3-joc-miscare-mers-alergare`</sub> → 🎬 `cl3-joc-mers-alergare` 🚀
+- [x] Jocuri cu sărituri și coardă (Elasticul, Ferește-ți picioarele) <sub>`3-joc-miscare-sarituri-coarda`</sub> → 🎬 `cl3-joc-sarituri-coarda` 🚀
+- [x] Jocuri de aruncare și prindere (Suveica dublă, Țintașii iscusiți, Ciobanul își apără oile) <sub>`3-joc-miscare-aruncare-prindere`</sub> → 🎬 `cl3-joc-aruncare-prindere` 🚀
+- [x] Trasee aplicative: tracțiune, împingere, cățărare (Derdelușul, Toboganul) <sub>`3-joc-miscare-trasee-aplicative`</sub> → 🎬 `cl3-joc-trasee-aplicative` 🚀
+- [x] Jocuri pentru viteză, forță, rezistență, inimă și respirație (Nu te lăsa frate, Uliul și porumbeii) <sub>`3-joc-miscare-viteza-forta-rezistenta`</sub> → 🎬 `cl3-joc-viteza-forta-rezistenta` 🚀
+- [x] Jocuri de orientare în spațiu și ritm (Ocupă locul, Cercurile zburătoare) <sub>`3-joc-miscare-orientare-spatiu-ritm`</sub> → 🎬 `cl3-joc-orientare-spatiu-ritm` 🚀
 
 **Comunicare și lucru în echipă**
 
-- [ ] Comunicăm în joc prin gesturi, semne și semnale; ne sprijinim colegii <sub>`3-joc-miscare-comunicare-semnale-sprijin`</sub>
-- [ ] Căpitan, arbitru, starter: regulile echipei; acceptăm victoria și înfrângerea <sub>`3-joc-miscare-roluri-victorie-infrangere`</sub>
+- [x] Comunicăm în joc prin gesturi, semne și semnale; ne sprijinim colegii <sub>`3-joc-miscare-comunicare-semnale-sprijin`</sub> → 🎬 `cl3-joc-comunicare-semnale` 🚀
+- [x] Căpitan, arbitru, starter: regulile echipei; acceptăm victoria și înfrângerea <sub>`3-joc-miscare-roluri-victorie-infrangere`</sub> → 🎬 `cl3-joc-roluri-victorie` 🚀
 
 **Mișcare în timpul liber**
 
-- [ ] Jocuri în aer liber, în timpul liber și în excursii <sub>`3-joc-miscare-joc-in-aer-liber`</sub>
+- [x] Jocuri în aer liber, în timpul liber și în excursii <sub>`3-joc-miscare-joc-in-aer-liber`</sub> → 🎬 `cl3-joc-in-aer-liber` 🚀
 
 ### Clasa a IV-a · Limba și literatura română
 
-0/35 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
+35/35 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
 
 **Citim și ascultăm cu atenție**
 
-- [ ] Ce se va întâmpla mai departe? Facem predicții <sub>`4-romana-predictii`</sub>
-- [ ] Deducții și concluzii simple din text <sub>`4-romana-deductii-concluzii`</sub>
-- [ ] Sensul unui cuvânt aflat din context <sub>`4-romana-sensul-din-context`</sub>
-- [ ] Notăm ce este important dintr-un text audiat <sub>`4-romana-notam-ce-e-important`</sub>
-- [ ] Din text în tabel și din tabel în text <sub>`4-romana-text-si-tabel`</sub>
-- [ ] Diagrama Venn: asemănări și deosebiri <sub>`4-romana-diagrama-venn`</sub>
+- [x] Ce se va întâmpla mai departe? Facem predicții <sub>`4-romana-predictii`</sub> → 🎬 `cl4-predictii` 🚀
+- [x] Deducții și concluzii simple din text <sub>`4-romana-deductii-concluzii`</sub> → 🎬 `cl4-deductii-concluzii` 🚀
+- [x] Sensul unui cuvânt aflat din context <sub>`4-romana-sensul-din-context`</sub> → 🎬 `cl4-sensul-din-context` 🚀
+- [x] Notăm ce este important dintr-un text audiat <sub>`4-romana-notam-ce-e-important`</sub> → 🎬 `cl4-notam-ce-e-important` 🚀
+- [x] Din text în tabel și din tabel în text <sub>`4-romana-text-si-tabel`</sub> → 🎬 `cl4-text-si-tabel` 🚀
+- [x] Diagrama Venn: asemănări și deosebiri <sub>`4-romana-diagrama-venn`</sub> → 🎬 `cl4-diagrama-venn` 🚀
 
 **Textul literar**
 
-- [ ] Textul narativ: firul întâmplărilor <sub>`4-romana-textul-narativ`</sub>
-- [ ] Personajul: ce face, ce simte, cum este <sub>`4-romana-personajul`</sub>
-- [ ] Textul descriptiv de tip portret <sub>`4-romana-portretul`</sub>
-- [ ] Poezii scurte: citim și înțelegem o poezie <sub>`4-romana-poezia`</sub>
-- [ ] Textul și viața mea: legături cu experiențele proprii <sub>`4-romana-textul-si-viata-mea`</sub>
-- [ ] Îmi susțin părerea cu exemple din text <sub>`4-romana-opinia-cu-argumente`</sub>
-- [ ] Jurnalul de lectură <sub>`4-romana-jurnalul-de-lectura`</sub>
+- [x] Textul narativ: firul întâmplărilor <sub>`4-romana-textul-narativ`</sub> → 🎬 `cl4-textul-narativ` 🚀
+- [x] Personajul: ce face, ce simte, cum este <sub>`4-romana-personajul`</sub> → 🎬 `cl4-personajul` 🚀
+- [x] Textul descriptiv de tip portret <sub>`4-romana-portretul`</sub> → 🎬 `cl4-portretul` 🚀
+- [x] Poezii scurte: citim și înțelegem o poezie <sub>`4-romana-poezia`</sub> → 🎬 `cl4-poezia` 🚀
+- [x] Textul și viața mea: legături cu experiențele proprii <sub>`4-romana-textul-si-viata-mea`</sub> → 🎬 `cl4-textul-si-viata-mea` 🚀
+- [x] Îmi susțin părerea cu exemple din text <sub>`4-romana-opinia-cu-argumente`</sub> → 🎬 `cl4-opinia-cu-argumente` 🚀
+- [x] Jurnalul de lectură <sub>`4-romana-jurnalul-de-lectura`</sub> → 🎬 `cl4-jurnalul-de-lectura` 🚀
 
 **Textul de informare și textul funcțional**
 
-- [ ] Instrucțiunile de folosire <sub>`4-romana-instructiunile-de-folosire`</sub>
-- [ ] Harta și planul simplu de oraș; traseul turistic <sub>`4-romana-harta-si-planul`</sub>
-- [ ] Afișul care promovează un eveniment <sub>`4-romana-afisul`</sub>
-- [ ] Invitația: la o zi de naștere, la film, la picnic <sub>`4-romana-invitatia`</sub>
-- [ ] Cartea poștală și plicul: datele destinatarului <sub>`4-romana-cartea-postala-plicul`</sub>
-- [ ] Mesajul text și emailul <sub>`4-romana-mesajul-text-emailul`</sub>
+- [x] Instrucțiunile de folosire <sub>`4-romana-instructiunile-de-folosire`</sub> → 🎬 `cl4-instructiunile-de-folosire` 🚀
+- [x] Harta și planul simplu de oraș; traseul turistic <sub>`4-romana-harta-si-planul`</sub> → 🎬 `cl4-harta-si-planul` 🚀
+- [x] Afișul care promovează un eveniment <sub>`4-romana-afisul`</sub> → 🎬 `cl4-afisul` 🚀
+- [x] Invitația: la o zi de naștere, la film, la picnic <sub>`4-romana-invitatia`</sub> → 🎬 `cl4-invitatia` 🚀
+- [x] Cartea poștală și plicul: datele destinatarului <sub>`4-romana-cartea-postala-plicul`</sub> → 🎬 `cl4-cartea-postala-plicul` 🚀
+- [x] Mesajul text și emailul <sub>`4-romana-mesajul-text-emailul`</sub> → 🎬 `cl4-mesajul-text-emailul` 🚀
 
 **Comunicăm oral**
 
-- [ ] Descriem un personaj din carte, din film sau imaginar <sub>`4-romana-descriem-un-personaj`</sub>
-- [ ] Relatăm o întâmplare imaginată: alt final, o continuare <sub>`4-romana-intamplarea-imaginata`</sub>
-- [ ] Oferim informații despre școală și activitățile noastre <sub>`4-romana-informatii-scoala`</sub>
-- [ ] Solicitări formale și informale <sub>`4-romana-solicitari`</sub>
-- [ ] Prezentăm un proiect în ordine logică și cronologică <sub>`4-romana-prezentarea-proiectului`</sub>
-- [ ] Pornim și menținem o conversație; ne spunem părerea <sub>`4-romana-conversatia`</sub>
+- [x] Descriem un personaj din carte, din film sau imaginar <sub>`4-romana-descriem-un-personaj`</sub> → 🎬 `cl4-descriem-un-personaj` 🚀
+- [x] Relatăm o întâmplare imaginată: alt final, o continuare <sub>`4-romana-intamplarea-imaginata`</sub> → 🎬 `cl4-intamplarea-imaginata` 🚀
+- [x] Oferim informații despre școală și activitățile noastre <sub>`4-romana-informatii-scoala`</sub> → 🎬 `cl4-informatii-scoala` 🚀
+- [x] Solicitări formale și informale <sub>`4-romana-solicitari`</sub> → 🎬 `cl4-solicitari` 🚀
+- [x] Prezentăm un proiect în ordine logică și cronologică <sub>`4-romana-prezentarea-proiectului`</sub> → 🎬 `cl4-prezentarea-proiectului` 🚀
+- [x] Pornim și menținem o conversație; ne spunem părerea <sub>`4-romana-conversatia`</sub> → 🎬 `cl4-conversatia` 🚀
 
 **Scriem corect și frumos**
 
-- [ ] Găsim și corectăm greșelile de ortografie <sub>`4-romana-ortografia`</sub>
-- [ ] Găsim și corectăm greșelile de punctuație <sub>`4-romana-punctuatia`</sub>
-- [ ] Scriem un portret după un plan simplu <sub>`4-romana-portretul-scris`</sub>
-- [ ] Ne prezentăm în scris cuiva necunoscut <sub>`4-romana-ne-prezentam-in-scris`</sub>
-- [ ] Povestim pe scurt o secvență dintr-o poveste sau dintr-un film <sub>`4-romana-povestirea-scrisa`</sub>
-- [ ] Banda desenată: desen și mesaje scrise <sub>`4-romana-banda-desenata`</sub>
+- [x] Găsim și corectăm greșelile de ortografie <sub>`4-romana-ortografia`</sub> → 🎬 `cl4-ortografia` 🚀
+- [x] Găsim și corectăm greșelile de punctuație <sub>`4-romana-punctuatia`</sub> → 🎬 `cl4-punctuatia` 🚀
+- [x] Scriem un portret după un plan simplu <sub>`4-romana-portretul-scris`</sub> → 🎬 `cl4-portretul-scris` 🚀
+- [x] Ne prezentăm în scris cuiva necunoscut <sub>`4-romana-ne-prezentam-in-scris`</sub> → 🎬 `cl4-ne-prezentam-in-scris` 🚀
+- [x] Povestim pe scurt o secvență dintr-o poveste sau dintr-un film <sub>`4-romana-povestirea-scrisa`</sub> → 🎬 `cl4-povestirea-scrisa` 🚀
+- [x] Banda desenată: desen și mesaje scrise <sub>`4-romana-banda-desenata`</sub> → 🎬 `cl4-banda-desenata` 🚀
 
 **Observăm cum funcționează limba**
 
-- [ ] Cine vorbește? Persoana (eu, tu, el…) <sub>`4-romana-persoana`</sub>
-- [ ] Când se petrece acțiunea? Trecut, prezent, viitor <sub>`4-romana-timpul`</sub>
-- [ ] Cine face? Ce face? Subiectul și predicatul <sub>`4-romana-subiect-predicat`</sub>
-- [ ] Se potrivesc? Observăm și corectăm dezacordul dintre subiect și predicat <sub>`4-romana-acordul`</sub>
+- [x] Cine vorbește? Persoana (eu, tu, el…) <sub>`4-romana-persoana`</sub> → 🎬 `cl4-persoana` 🚀
+- [x] Când se petrece acțiunea? Trecut, prezent, viitor <sub>`4-romana-timpul`</sub> → 🎬 `cl4-timpul` 🚀
+- [x] Cine face? Ce face? Subiectul și predicatul <sub>`4-romana-subiect-predicat`</sub> → 🎬 `cl4-subiect-predicat` 🚀
+- [x] Se potrivesc? Observăm și corectăm dezacordul dintre subiect și predicat <sub>`4-romana-acordul`</sub> → 🎬 `cl4-acordul` 🚀
 
 ### Clasa a IV-a · Matematică
 
-0/46 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+46/46 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 1 000 000**
 
-- [ ] Numerele până la 1 000 000: clasa unităților și clasa miilor <sub>`4-matematica-numere-0-1000000`</sub>
-- [ ] Ordinele numerelor: compunere și descompunere până la sute de mii <sub>`4-matematica-ordine-cifre-descompunere`</sub>
-- [ ] Compararea și ordonarea numerelor până la 1 000 000 <sub>`4-matematica-comparare-ordonare-1000000`</sub>
-- [ ] Rotunjirea numerelor la zeci, sute, mii, zeci de mii, sute de mii <sub>`4-matematica-rotunjire-1000000`</sub>
-- [ ] Cifrele romane I, V, X, L, C, D, M <sub>`4-matematica-cifre-romane`</sub>
-- [ ] Șiruri, reguli și corespondențe între numere <sub>`4-matematica-siruri-regularitati`</sub>
+- [x] Numerele până la 1 000 000: clasa unităților și clasa miilor <sub>`4-matematica-numere-0-1000000`</sub> → 🎬 `cl4-numere-0-1000000` 🚀
+- [x] Ordinele numerelor: compunere și descompunere până la sute de mii <sub>`4-matematica-ordine-cifre-descompunere`</sub> → 🎬 `cl4-ordine-cifre-descompunere` 🚀
+- [x] Compararea și ordonarea numerelor până la 1 000 000 <sub>`4-matematica-comparare-ordonare-1000000`</sub> → 🎬 `cl4-comparare-1000000` 🚀
+- [x] Rotunjirea numerelor la zeci, sute, mii, zeci de mii, sute de mii <sub>`4-matematica-rotunjire-1000000`</sub> → 🎬 `cl4-rotunjire-1000000` 🚀
+- [x] Cifrele romane I, V, X, L, C, D, M <sub>`4-matematica-cifre-romane`</sub> → 🎬 `cl4-cifre-romane` 🚀
+- [x] Șiruri, reguli și corespondențe între numere <sub>`4-matematica-siruri-regularitati`</sub> → 🎬 `cl4-siruri-regularitati` 🚀
 
 **Adunarea și scăderea numerelor naturale de la 0 la 1 000 000**
 
-- [ ] Adunarea și scăderea până la 1 000 000, fără trecere peste ordin <sub>`4-matematica-adunare-scadere-fara-trecere`</sub>
-- [ ] Adunarea și scăderea până la 1 000 000, cu trecere peste ordin <sub>`4-matematica-adunare-scadere-cu-trecere`</sub>
-- [ ] Proprietățile adunării, estimare și calcul rapid <sub>`4-matematica-proprietati-adunare-calcul-rapid`</sub>
-- [ ] Aflarea numărului necunoscut: mersul invers și metoda balanței <sub>`4-matematica-numar-necunoscut`</sub>
+- [x] Adunarea și scăderea până la 1 000 000, fără trecere peste ordin <sub>`4-matematica-adunare-scadere-fara-trecere`</sub> → 🎬 `cl4-adunare-scadere-fara-trecere` 🚀
+- [x] Adunarea și scăderea până la 1 000 000, cu trecere peste ordin <sub>`4-matematica-adunare-scadere-cu-trecere`</sub> → 🎬 `cl4-adunare-scadere-cu-trecere` 🚀
+- [x] Proprietățile adunării, estimare și calcul rapid <sub>`4-matematica-proprietati-adunare-calcul-rapid`</sub> → 🎬 `cl4-proprietati-adunare` 🚀
+- [x] Aflarea numărului necunoscut: mersul invers și metoda balanței <sub>`4-matematica-numar-necunoscut`</sub> → 🎬 `cl4-numar-necunoscut` 🚀
 
 **Înmulțirea numerelor naturale de la 0 la 1 000 000**
 
-- [ ] Înmulțirea și împărțirea cu 10, 100, 1 000 <sub>`4-matematica-inmultire-impartire-10-100-1000`</sub>
-- [ ] Înmulțirea unui număr mai mic decât 1 000 000 cu un număr de o cifră <sub>`4-matematica-inmultire-cu-o-cifra`</sub>
-- [ ] Înmulțirea cu un număr de două cifre <sub>`4-matematica-inmultire-doua-cifre`</sub>
-- [ ] Înmulțirea când factorii au trei cifre <sub>`4-matematica-inmultire-trei-cifre`</sub>
-- [ ] Proprietățile înmulțirii și produsul mai multor factori <sub>`4-matematica-proprietati-inmultire`</sub>
+- [x] Înmulțirea și împărțirea cu 10, 100, 1 000 <sub>`4-matematica-inmultire-impartire-10-100-1000`</sub> → 🎬 `cl4-inmultire-impartire-10-100-1000` 🚀
+- [x] Înmulțirea unui număr mai mic decât 1 000 000 cu un număr de o cifră <sub>`4-matematica-inmultire-cu-o-cifra`</sub> → 🎬 `cl4-inmultire-cu-o-cifra` 🚀
+- [x] Înmulțirea cu un număr de două cifre <sub>`4-matematica-inmultire-doua-cifre`</sub> → 🎬 `cl4-inmultire-doua-cifre` 🚀
+- [x] Înmulțirea când factorii au trei cifre <sub>`4-matematica-inmultire-trei-cifre`</sub> → 🎬 `cl4-inmultire-trei-cifre` 🚀
+- [x] Proprietățile înmulțirii și produsul mai multor factori <sub>`4-matematica-proprietati-inmultire`</sub> → 🎬 `cl4-proprietati-inmultire` 🚀
 
 **Împărțirea numerelor naturale de la 0 la 1 000 000**
 
-- [ ] Împărțirea la un număr de o cifră (rest zero) <sub>`4-matematica-impartire-o-cifra-rest-zero`</sub>
-- [ ] Împărțirea cu rest și proba împărțirii <sub>`4-matematica-impartire-cu-rest`</sub>
-- [ ] Împărțirea la un număr de două cifre <sub>`4-matematica-impartire-doua-cifre`</sub>
+- [x] Împărțirea la un număr de o cifră (rest zero) <sub>`4-matematica-impartire-o-cifra-rest-zero`</sub> → 🎬 `cl4-impartire-o-cifra` 🚀
+- [x] Împărțirea cu rest și proba împărțirii <sub>`4-matematica-impartire-cu-rest`</sub> → 🎬 `cl4-impartire-cu-rest` 🚀
+- [x] Împărțirea la un număr de două cifre <sub>`4-matematica-impartire-doua-cifre`</sub> → 🎬 `cl4-impartire-doua-cifre` 🚀
 
 **Ordinea efectuării operațiilor și probleme**
 
-- [ ] Ordinea efectuării operațiilor: paranteze rotunde și pătrate <sub>`4-matematica-ordinea-operatiilor-paranteze`</sub>
-- [ ] Probleme: metoda reprezentării grafice <sub>`4-matematica-metoda-figurativa`</sub>
-- [ ] Probleme: metoda comparației <sub>`4-matematica-metoda-comparatiei`</sub>
-- [ ] Probleme: metoda mersului invers <sub>`4-matematica-metoda-mersului-invers`</sub>
-- [ ] Compunem și transformăm probleme <sub>`4-matematica-compunere-probleme`</sub>
+- [x] Ordinea efectuării operațiilor: paranteze rotunde și pătrate <sub>`4-matematica-ordinea-operatiilor-paranteze`</sub> → 🎬 `cl4-ordinea-operatiilor` 🚀
+- [x] Probleme: metoda reprezentării grafice <sub>`4-matematica-metoda-figurativa`</sub> → 🎬 `cl4-metoda-figurativa` 🚀
+- [x] Probleme: metoda comparației <sub>`4-matematica-metoda-comparatiei`</sub> → 🎬 `cl4-metoda-comparatiei` 🚀
+- [x] Probleme: metoda mersului invers <sub>`4-matematica-metoda-mersului-invers`</sub> → 🎬 `cl4-mersul-invers` 🚀
+- [x] Compunem și transformăm probleme <sub>`4-matematica-compunere-probleme`</sub> → 🎬 `cl4-compunere-probleme` 🚀
 
 **Fracții cu numitorul mai mic sau egal cu 10 sau cu numitorul egal cu 100**
 
-- [ ] Fracții subunitare, echiunitare și supraunitare <sub>`4-matematica-fractii-sub-echi-supraunitare`</sub>
-- [ ] Zecimea și sutimea: fracții cu numitorul 10 și 100 <sub>`4-matematica-sutimea`</sub>
-- [ ] Compararea și ordonarea fracțiilor <sub>`4-matematica-comparare-fractii`</sub>
-- [ ] Adunarea și scăderea fracțiilor cu același numitor <sub>`4-matematica-adunare-scadere-fractii`</sub>
-- [ ] Jumătatea, sfertul, trei sferturi, zecimea, sutimea dintr-un număr <sub>`4-matematica-fractie-din-numar`</sub>
-- [ ] Procentele: 25%, 50%, 75% <sub>`4-matematica-procente-25-50-75`</sub>
+- [x] Fracții subunitare, echiunitare și supraunitare <sub>`4-matematica-fractii-sub-echi-supraunitare`</sub> → 🎬 `cl4-fractii-unitare` 🚀
+- [x] Zecimea și sutimea: fracții cu numitorul 10 și 100 <sub>`4-matematica-sutimea`</sub> → 🎬 `cl4-zecimea-sutimea` 🚀
+- [x] Compararea și ordonarea fracțiilor <sub>`4-matematica-comparare-fractii`</sub> → 🎬 `cl4-comparare-fractii` 🚀
+- [x] Adunarea și scăderea fracțiilor cu același numitor <sub>`4-matematica-adunare-scadere-fractii`</sub> → 🎬 `cl4-adunare-scadere-fractii` 🚀
+- [x] Jumătatea, sfertul, trei sferturi, zecimea, sutimea dintr-un număr <sub>`4-matematica-fractie-din-numar`</sub> → 🎬 `cl4-fractie-din-numar` 🚀
+- [x] Procentele: 25%, 50%, 75% <sub>`4-matematica-procente-25-50-75`</sub> → 🎬 `cl4-procente` 🚀
 
 **Elemente intuitive de geometrie**
 
-- [ ] Drepte paralele și drepte perpendiculare <sub>`4-matematica-paralele-perpendiculare`</sub>
-- [ ] Unghiuri drepte, ascuțite și obtuze <sub>`4-matematica-tipuri-unghiuri`</sub>
-- [ ] Poligoane (pătrat, dreptunghi, romb, paralelogram, triunghi) și cercul <sub>`4-matematica-poligoane-cerc`</sub>
-- [ ] Axa de simetrie: găsim axa și completăm desenul <sub>`4-matematica-axa-simetrie`</sub>
-- [ ] Perimetrul poligoanelor <sub>`4-matematica-perimetrul`</sub>
-- [ ] Aria unei suprafețe, cu pătrățele de 1 cm <sub>`4-matematica-aria-retea`</sub>
-- [ ] Corpuri geometrice: cub, paralelipiped, piramidă, cilindru, sferă, con <sub>`4-matematica-corpuri-geometrice`</sub>
-- [ ] Volumul cubului și al paralelipipedului, cu cubulețe de 1 cm <sub>`4-matematica-volumul-cub-paralelipiped`</sub>
-- [ ] Coordonate în rețea, planuri și hărți <sub>`4-matematica-localizare-harti`</sub>
+- [x] Drepte paralele și drepte perpendiculare <sub>`4-matematica-paralele-perpendiculare`</sub> → 🎬 `cl4-paralele-perpendiculare` 🚀
+- [x] Unghiuri drepte, ascuțite și obtuze <sub>`4-matematica-tipuri-unghiuri`</sub> → 🎬 `cl4-tipuri-unghiuri` 🚀
+- [x] Poligoane (pătrat, dreptunghi, romb, paralelogram, triunghi) și cercul <sub>`4-matematica-poligoane-cerc`</sub> → 🎬 `cl4-poligoane-cerc` 🚀
+- [x] Axa de simetrie: găsim axa și completăm desenul <sub>`4-matematica-axa-simetrie`</sub> → 🎬 `cl4-axa-simetrie` 🚀
+- [x] Perimetrul poligoanelor <sub>`4-matematica-perimetrul`</sub> → 🎬 `cl4-perimetrul` 🚀
+- [x] Aria unei suprafețe, cu pătrățele de 1 cm <sub>`4-matematica-aria-retea`</sub> → 🎬 `cl4-aria` 🚀
+- [x] Corpuri geometrice: cub, paralelipiped, piramidă, cilindru, sferă, con <sub>`4-matematica-corpuri-geometrice`</sub> → 🎬 `cl4-corpuri-geometrice` 🚀
+- [x] Volumul cubului și al paralelipipedului, cu cubulețe de 1 cm <sub>`4-matematica-volumul-cub-paralelipiped`</sub> → 🎬 `cl4-volumul` 🚀
+- [x] Coordonate în rețea, planuri și hărți <sub>`4-matematica-localizare-harti`</sub> → 🎬 `cl4-coordonate-harti` 🚀
 
 **Unități și instrumente de măsură**
 
-- [ ] Unități de lungime: transformări <sub>`4-matematica-lungime-transformari`</sub>
-- [ ] Unități pentru volumul lichidelor: transformări <sub>`4-matematica-volum-transformari`</sub>
-- [ ] Unități de masă: kilogramul, tona, chintalul; transformări <sub>`4-matematica-masa-tona-chintal`</sub>
-- [ ] Timpul: intervale, transformări, ceasul și cronometrul <sub>`4-matematica-timp-transformari`</sub>
-- [ ] Calendarul și axa timpului <sub>`4-matematica-calendar-axa-timpului`</sub>
-- [ ] Banii: monede și bancnote, schimburi și cumpărături <sub>`4-matematica-banii`</sub>
+- [x] Unități de lungime: transformări <sub>`4-matematica-lungime-transformari`</sub> → 🎬 `cl4-lungime-transformari` 🚀
+- [x] Unități pentru volumul lichidelor: transformări <sub>`4-matematica-volum-transformari`</sub> → 🎬 `cl4-capacitate-transformari` 🚀
+- [x] Unități de masă: kilogramul, tona, chintalul; transformări <sub>`4-matematica-masa-tona-chintal`</sub> → 🎬 `cl4-masa-transformari` 🚀
+- [x] Timpul: intervale, transformări, ceasul și cronometrul <sub>`4-matematica-timp-transformari`</sub> → 🎬 `cl4-timp-transformari` 🚀
+- [x] Calendarul și axa timpului <sub>`4-matematica-calendar-axa-timpului`</sub> → 🎬 `cl4-calendar-axa-timpului` 🚀
+- [x] Banii: monede și bancnote, schimburi și cumpărături <sub>`4-matematica-banii`</sub> → 🎬 `cl4-banii` 🚀
 
 **Organizarea și reprezentarea datelor**
 
-- [ ] Date în tabele: analiză și interpretare <sub>`4-matematica-date-tabele`</sub>
-- [ ] Grafice cu bare și grafice liniare <sub>`4-matematica-grafice-bare-liniare`</sub>
+- [x] Date în tabele: analiză și interpretare <sub>`4-matematica-date-tabele`</sub> → 🎬 `cl4-date-tabele` 🚀
+- [x] Grafice cu bare și grafice liniare <sub>`4-matematica-grafice-bare-liniare`</sub> → 🎬 `cl4-grafice` 🚀
 
 ### Clasa a IV-a · Științe ale naturii
 
-0/24 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+24/24 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
 
 **Cicluri de viață în lumea vie**
 
-- [ ] Părinți și urmași în lumea vie: asemănări și deosebiri <sub>`4-stiinte-parinti-urmasi`</sub>
-- [ ] Ciclul de viață al plantelor: sămânță, încolțire, plantulă, plantă, sămânță <sub>`4-stiinte-ciclul-viata-plante`</sub>
-- [ ] Ciclul de viață al animalelor <sub>`4-stiinte-ciclul-viata-animale`</sub>
+- [x] Părinți și urmași în lumea vie: asemănări și deosebiri <sub>`4-stiinte-parinti-urmasi`</sub> → 🎬 `cl4-parinti-urmasi` 🚀
+- [x] Ciclul de viață al plantelor: sămânță, încolțire, plantulă, plantă, sămânță <sub>`4-stiinte-ciclul-viata-plante`</sub> → 🎬 `cl4-ciclul-viata-plante` 🚀
+- [x] Ciclul de viață al animalelor <sub>`4-stiinte-ciclul-viata-animale`</sub> → 🎬 `cl4-ciclul-viata-animale` 🚀
 
 **Relații dintre viețuitoare și mediul lor de viață**
 
-- [ ] Adaptări ale viețuitoarelor: pajiștea și pădurea <sub>`4-stiinte-adaptari-pajiste-padure`</sub>
-- [ ] Adaptări ale viețuitoarelor: râul, marea și deșertul <sub>`4-stiinte-adaptari-rau-mare-desert`</sub>
-- [ ] Cine pe cine mănâncă? Lanțuri trofice simple <sub>`4-stiinte-lanturi-trofice`</sub>
+- [x] Adaptări ale viețuitoarelor: pajiștea și pădurea <sub>`4-stiinte-adaptari-pajiste-padure`</sub> → 🎬 `cl4-adaptari-pajiste-padure` 🚀
+- [x] Adaptări ale viețuitoarelor: râul, marea și deșertul <sub>`4-stiinte-adaptari-rau-mare-desert`</sub> → 🎬 `cl4-adaptari-apa-desert` 🚀
+- [x] Cine pe cine mănâncă? Lanțuri trofice simple <sub>`4-stiinte-lanturi-trofice`</sub> → 🎬 `cl4-lanturi-trofice` 🚀
 
 **Omul – menținerea stării de sănătate**
 
-- [ ] Dieta echilibrată: piramida alimentelor și eticheta produselor <sub>`4-stiinte-dieta-echilibrata`</sub>
-- [ ] Mișcarea și regulile de igienă pentru o viață sănătoasă <sub>`4-stiinte-miscare-igiena`</sub>
+- [x] Dieta echilibrată: piramida alimentelor și eticheta produselor <sub>`4-stiinte-dieta-echilibrata`</sub> → 🎬 `cl4-dieta-echilibrata` 🚀
+- [x] Mișcarea și regulile de igienă pentru o viață sănătoasă <sub>`4-stiinte-miscare-igiena`</sub> → 🎬 `cl4-miscare-igiena` 🚀
 
 **Pământul în Sistemul Solar**
 
-- [ ] Planetele Sistemului Solar <sub>`4-stiinte-sistemul-solar`</sub>
-- [ ] Soarele – sursă de căldură și lumină. Mișcările Pământului și ciclul zi–noapte <sub>`4-stiinte-soarele-zi-noapte`</sub>
-- [ ] Anotimpurile și modificările vremii <sub>`4-stiinte-anotimpuri-vremea`</sub>
-- [ ] Ritmuri zilnice și anuale în viața viețuitoarelor <sub>`4-stiinte-ritmuri-vietuitoare`</sub>
-- [ ] Mărturii ale vieții din trecut: fosilele <sub>`4-stiinte-fosilele`</sub>
+- [x] Planetele Sistemului Solar <sub>`4-stiinte-sistemul-solar`</sub> → 🎬 `cl4-sistemul-solar` 🚀
+- [x] Soarele – sursă de căldură și lumină. Mișcările Pământului și ciclul zi–noapte <sub>`4-stiinte-soarele-zi-noapte`</sub> → 🎬 `cl4-soarele-zi-noapte` 🚀
+- [x] Anotimpurile și modificările vremii <sub>`4-stiinte-anotimpuri-vremea`</sub> → 🎬 `cl4-anotimpuri-vremea` 🚀
+- [x] Ritmuri zilnice și anuale în viața viețuitoarelor <sub>`4-stiinte-ritmuri-vietuitoare`</sub> → 🎬 `cl4-ritmuri-vietuitoare` 🚀
+- [x] Mărturii ale vieții din trecut: fosilele <sub>`4-stiinte-fosilele`</sub> → 🎬 `cl4-fosilele` 🚀
 
 **Influența omului asupra mediului de viață**
 
-- [ ] Dispariția speciilor: vânătoarea și pescuitul excesiv <sub>`4-stiinte-disparitia-speciilor`</sub>
-- [ ] Protejăm mediul: economisim resursele, colectăm selectiv deșeurile <sub>`4-stiinte-protejarea-mediului`</sub>
+- [x] Dispariția speciilor: vânătoarea și pescuitul excesiv <sub>`4-stiinte-disparitia-speciilor`</sub> → 🎬 `cl4-disparitia-speciilor` 🚀
+- [x] Protejăm mediul: economisim resursele, colectăm selectiv deșeurile <sub>`4-stiinte-protejarea-mediului`</sub> → 🎬 `cl4-protejarea-mediului` 🚀
 
 **Corpuri – proprietăți**
 
-- [ ] Plutirea corpurilor în apă <sub>`4-stiinte-plutirea-corpurilor`</sub>
-- [ ] Proprietățile apei. Utilizări ale apei în diferite stări de agregare <sub>`4-stiinte-proprietatile-apei`</sub>
+- [x] Plutirea corpurilor în apă <sub>`4-stiinte-plutirea-corpurilor`</sub> → 🎬 `cl4-plutirea-corpurilor` 🚀
+- [x] Proprietățile apei. Utilizări ale apei în diferite stări de agregare <sub>`4-stiinte-proprietatile-apei`</sub> → 🎬 `cl4-proprietatile-apei` 🚀
 
 **Schimbări ale caracteristicilor corpurilor și materialelor**
 
-- [ ] Amestecuri și separarea amestecurilor <sub>`4-stiinte-amestecuri`</sub>
-- [ ] Dizolvarea și influența temperaturii asupra ei <sub>`4-stiinte-dizolvarea`</sub>
-- [ ] Ardere, ruginire, putrezire, alterare, coacere <sub>`4-stiinte-ardere-ruginire-putrezire`</sub>
+- [x] Amestecuri și separarea amestecurilor <sub>`4-stiinte-amestecuri`</sub> → 🎬 `cl4-amestecuri` 🚀
+- [x] Dizolvarea și influența temperaturii asupra ei <sub>`4-stiinte-dizolvarea`</sub> → 🎬 `cl4-dizolvarea` 🚀
+- [x] Ardere, ruginire, putrezire, alterare, coacere <sub>`4-stiinte-ardere-ruginire-putrezire`</sub> → 🎬 `cl4-ardere-ruginire` 🚀
 
 **Energie – surse și efecte**
 
-- [ ] Transferul de căldură. Materiale conductoare și izolatoare de căldură <sub>`4-stiinte-transferul-caldurii`</sub>
+- [x] Transferul de căldură. Materiale conductoare și izolatoare de căldură <sub>`4-stiinte-transferul-caldurii`</sub> → 🎬 `cl4-transferul-caldurii` 🚀
 
 **Curent electric. Lumină**
 
-- [ ] Circuite electrice simple. Materiale care conduc curentul electric <sub>`4-stiinte-circuite-electrice`</sub>
-- [ ] Surse de lumină. Umbra, curcubeul, culorile, vizibilitatea corpurilor <sub>`4-stiinte-lumina`</sub>
+- [x] Circuite electrice simple. Materiale care conduc curentul electric <sub>`4-stiinte-circuite-electrice`</sub> → 🎬 `cl4-circuite-electrice` 🚀
+- [x] Surse de lumină. Umbra, curcubeul, culorile, vizibilitatea corpurilor <sub>`4-stiinte-lumina`</sub> → 🎬 `cl4-lumina` 🚀
 
 **Demersul investigativ**
 
-- [ ] Micul cercetător: îmi fac propriul plan de investigație (de ex. încolțirea semințelor) <sub>`4-stiinte-investigatie-plan-propriu`</sub>
+- [x] Micul cercetător: îmi fac propriul plan de investigație (de ex. încolțirea semințelor) <sub>`4-stiinte-investigatie-plan-propriu`</sub> → 🎬 `cl4-investigatie` 🚀
 
 ### Clasa a IV-a · Istorie
 
-2/27 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
+10/27 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
 
 **Noțiuni introductive**
 
-- [ ] Trecut și prezent: deceniu, secol, mileniu, epocă istorică. Axa timpului <sub>`4-istorie-timpul-istoric`</sub>
-- [ ] Spațiul istoric și sursele istorice: harta, documente, obiecte, muzee <sub>`4-istorie-spatiul-surse-istorice`</sub>
+- [x] Trecut și prezent: deceniu, secol, mileniu, epocă istorică. Axa timpului <sub>`4-istorie-timpul-istoric`</sub> → 🎬 `cl4-timpul-istoric` 🚀
+- [x] Spațiul istoric și sursele istorice: harta, documente, obiecte, muzee <sub>`4-istorie-spatiul-surse-istorice`</sub> → 🎬 `cl4-surse-istorice` 🚀
 
 **Familia și comunitatea**
 
-- [ ] Familia: trecutul familiei, arborele genealogic, sărbători și viața de zi cu zi <sub>`4-istorie-familia`</sub>
-- [ ] Comunitatea locală și națională: teritoriu, locuințe și viață cotidiană <sub>`4-istorie-comunitatea-locala`</sub>
-- [ ] Comunitatea: tradiții, sărbători, religie, monumente ale eroilor <sub>`4-istorie-comunitatea-traditii-eroi`</sub>
-- [ ] Comunități ale minorităților pe teritoriul de azi al României <sub>`4-istorie-minoritati`</sub>
-- [ ] Copilăria de ieri și de azi <sub>`4-istorie-copilaria`</sub>
+- [x] Familia: trecutul familiei, arborele genealogic, sărbători și viața de zi cu zi <sub>`4-istorie-familia`</sub> → 🎬 `cl4-istoria-familiei` 🚀
+- [x] Comunitatea locală și națională: teritoriu, locuințe și viață cotidiană <sub>`4-istorie-comunitatea-locala`</sub> → 🎬 `cl4-comunitatea-locala` 🚀
+- [x] Comunitatea: tradiții, sărbători, religie, monumente ale eroilor <sub>`4-istorie-comunitatea-traditii-eroi`</sub> → 🎬 `cl4-traditii-eroi` 🚀
+- [x] Comunități ale minorităților pe teritoriul de azi al României <sub>`4-istorie-minoritati`</sub> → 🎬 `cl4-minoritati` 🚀
+- [x] Copilăria de ieri și de azi <sub>`4-istorie-copilaria`</sub> → 🎬 `cl4-copilaria-ieri-azi` 🚀
 
 **Popoare și călători**
 
-- [ ] Popoare de ieri și de astăzi: unde trăiesc, ocupații, tradiții, sărbători <sub>`4-istorie-popoare`</sub>
+- [x] Popoare de ieri și de astăzi: unde trăiesc, ocupații, tradiții, sărbători <sub>`4-istorie-popoare`</sub> → 🎬 `cl4-popoare` 🚀
 - [ ] Cunoașterea lumii prin călători: Marco Polo, Columb, Magellan și călători români <sub>`4-istorie-calatori`</sub>
 
 **Antichitatea**
@@ -2885,9 +2885,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 
 ## Publicate fără voci
 
-- `cl1-aceeasi-forma`
 - `cl1-adunari-repetate`
-- `cl1-alfabetul`
 - `cl1-anotimpuri-durata`
 - `cl1-arte-colaj-relief`
 - `cl1-arte-cusut-tesut`
@@ -2897,25 +2895,13 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-arte-modelaj`
 - `cl1-arte-papusi-teatru`
 - `cl1-arte-pata-tehnici`
-- `cl1-ascultam-textul`
-- `cl1-biletul`
 - `cl1-caderea-libera`
 - `cl1-capacitatea-litrul`
-- `cl1-cartea-paginile`
 - `cl1-centimetrul`
-- `cl1-cine-unde-cand`
-- `cl1-citim-propozitii`
 - `cl1-compunem-probleme`
-- `cl1-copiem-transcriem`
 - `cl1-corpuri-fete`
 - `cl1-creierul-inima`
-- `cl1-cuvinte-ia-ie-ua`
-- `cl1-cuvinte-oa-ea`
 - `cl1-date-colectare`
-- `cl1-descrierea`
-- `cl1-dialog-desene-animate`
-- `cl1-dialog-scoala-familie`
-- `cl1-dialog-strada-igiena`
 - `cl1-dp-bun-prieten`
 - `cl1-dp-comunicam-fara-cuvinte`
 - `cl1-dp-de-ce-invat`
@@ -2933,24 +2919,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-figuri-plane`
 - `cl1-forme-energie`
 - `cl1-ingrijim-natura`
-- `cl1-invitatia-felicitarea`
 - `cl1-leul-banul`
-- `cl1-linia-de-dialog`
-- `cl1-liniatura-tip-1`
-- `cl1-literele-b-f`
-- `cl1-literele-e-i`
-- `cl1-literele-g-h`
-- `cl1-literele-j-x`
-- `cl1-literele-k-q-w-y`
-- `cl1-literele-l-s`
-- `cl1-literele-m-a`
-- `cl1-literele-n-u`
-- `cl1-literele-o-a`
-- `cl1-literele-r-c`
-- `cl1-literele-s-i-a`
-- `cl1-literele-t-d`
-- `cl1-literele-t-p`
-- `cl1-literele-v-z`
 - `cl1-luna-anul`
 - `cl1-muzica-batem-ritmul`
 - `cl1-muzica-cantam-frumos`
@@ -2969,27 +2938,15 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-muzica-tare-incet`
 - `cl1-muzica-vesel-trist`
 - `cl1-organele-animalelor`
-- `cl1-pagina-caietului`
 - `cl1-partile-plantei`
 - `cl1-plamanii-stomacul`
-- `cl1-povestim-intamplari`
 - `cl1-pozitii-interior-exterior`
 - `cl1-proba`
 - `cl1-probleme-doua-operatii`
-- `cl1-reguli-de-vorbire`
-- `cl1-repovestim`
-- `cl1-rugamintea-parerea`
-- `cl1-salutam-ne-prezentam`
 - `cl1-scheletul`
-- `cl1-schimbam-un-sunet`
 - `cl1-schimburi-100`
 - `cl1-scrierea-imaginativa`
-- `cl1-scrisoarea-jurnalul`
-- `cl1-sens-asemanator`
-- `cl1-sens-opus`
 - `cl1-si-sau-nu`
-- `cl1-silaba`
-- `cl1-simboluri`
 - `cl1-siruri-reguli`
 - `cl1-soarele`
 - `cl1-sortare-doua-criterii`
@@ -3009,12 +2966,9 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl1-sport-racheta-anotimpuri`
 - `cl1-sport-ritmica-aerobica`
 - `cl1-sport-viteza-de-reactie`
-- `cl1-sunete-care-se-canta`
-- `cl1-sunetele-cuvantului`
 - `cl1-sunetul`
 - `cl1-surse-energie`
 - `cl1-termen-necunoscut`
-- `cl1-titlu-autor-alineat`
 - `cl1-ziua-saptamana`
 - `cl2-a-sau-i`
 - `cl2-aceeasi-forma`
@@ -3169,3 +3123,306 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl2-vietuitoarele`
 - `cl2-virgula`
 - `cl2-zi-noapte`
+- `cl3-activitate-odihna`
+- `cl3-adjectivul`
+- `cl3-adunare-scadere-1000`
+- `cl3-adunare-scadere-cu-10000`
+- `cl3-adunare-scadere-fara-10000`
+- `cl3-afisul`
+- `cl3-animalele-reactioneaza`
+- `cl3-apa-aer-sol`
+- `cl3-arte-calde-reci`
+- `cl3-arte-casa-decoruri`
+- `cl3-arte-comunicare`
+- `cl3-arte-decoram`
+- `cl3-arte-forme-spontane`
+- `cl3-arte-foto`
+- `cl3-arte-hartia`
+- `cl3-arte-linia-expresiva`
+- `cl3-arte-modelaj`
+- `cl3-arte-monotipie-batik`
+- `cl3-arte-nuante-tonuri`
+- `cl3-arte-patrimoniu`
+- `cl3-arte-reciclare`
+- `cl3-arte-textile`
+- `cl3-arte-texturi`
+- `cl3-arte-transparenta`
+- `cl3-banii`
+- `cl3-capat-de-rand`
+- `cl3-cartea-mea`
+- `cl3-cartea-postala`
+- `cl3-ceasul`
+- `cl3-cererea`
+- `cl3-cifre-romane`
+- `cl3-circuitul-apei`
+- `cl3-civica-bunatatea`
+- `cl3-civica-curajul`
+- `cl3-civica-eu-si-celalalt`
+- `cl3-civica-grija-lucruri`
+- `cl3-civica-increderea`
+- `cl3-civica-lucruri-ne-exprima`
+- `cl3-civica-lucrurile`
+- `cl3-civica-modestia`
+- `cl3-civica-ocrotim-vietuitoare`
+- `cl3-civica-persoana`
+- `cl3-civica-plante-animale`
+- `cl3-civica-regulile-clasei`
+- `cl3-civica-respectul`
+- `cl3-civica-sinceritatea`
+- `cl3-comparare-10000`
+- `cl3-comparare-fractii`
+- `cl3-compunere-probleme`
+- `cl3-corpuri`
+- `cl3-cuvinte-cheie`
+- `cl3-daca-as-fi-personajul`
+- `cl3-descrierea-fiintei`
+- `cl3-descrierea-obiectului`
+- `cl3-descrierea-scrisa`
+- `cl3-discutia`
+- `cl3-dublu-jumatate-sfert`
+- `cl3-efecte-interactiuni`
+- `cl3-emailul`
+- `cl3-engleza-cat-costa`
+- `cl3-engleza-ceasul`
+- `cl3-engleza-descriem`
+- `cl3-engleza-desene-animate`
+- `cl3-engleza-familia`
+- `cl3-engleza-felicitarea`
+- `cl3-engleza-hainele`
+- `cl3-engleza-imi-place`
+- `cl3-engleza-indicatoare`
+- `cl3-engleza-la-magazin`
+- `cl3-engleza-mesaje`
+- `cl3-engleza-numerele`
+- `cl3-engleza-personaje-poveste`
+- `cl3-engleza-sarbatori`
+- `cl3-fenomene-naturii`
+- `cl3-fluturasul`
+- `cl3-fractii-suma`
+- `cl3-fragmentul-descriptiv`
+- `cl3-genul`
+- `cl3-grafice-bare`
+- `cl3-harta-textului`
+- `cl3-impartirea`
+- `cl3-informatii-detaliu`
+- `cl3-informatii`
+- `cl3-inmultire-10-100`
+- `cl3-inmultire-cu-o-cifra`
+- `cl3-inmultire-doua-cifre`
+- `cl3-insecte-pesti-amfibieni`
+- `cl3-instructiuni`
+- `cl3-interactiuni`
+- `cl3-invitatia`
+- `cl3-joc-aruncare-prindere`
+- `cl3-joc-comunicare-semnale`
+- `cl3-joc-in-aer-liber`
+- `cl3-joc-mers-alergare`
+- `cl3-joc-orientare-spatiu-ritm`
+- `cl3-joc-roluri-victorie`
+- `cl3-joc-sarituri-coarda`
+- `cl3-joc-trasee-aplicative`
+- `cl3-joc-viteza-forta-rezistenta`
+- `cl3-kilogramul`
+- `cl3-linii`
+- `cl3-litrul`
+- `cl3-magneti-busola`
+- `cl3-metale`
+- `cl3-metoda-figurativa`
+- `cl3-metrul`
+- `cl3-micul-cercetator`
+- `cl3-mii-sute-zeci-unitati`
+- `cl3-miscare-repaus`
+- `cl3-miscarea-apei`
+- `cl3-muzica-ascultam-diferente`
+- `cl3-muzica-cantam-cu-acompaniament`
+- `cl3-muzica-citim-notele`
+- `cl3-muzica-dansuri-populare`
+- `cl3-muzica-emotii-muzica`
+- `cl3-muzica-folclor-colinde`
+- `cl3-muzica-inalt-jos-lung-scurt`
+- `cl3-muzica-notele`
+- `cl3-muzica-portativul`
+- `cl3-muzica-strofa-refren`
+- `cl3-nu-am-inteles`
+- `cl3-numar-necunoscut`
+- `cl3-numarul`
+- `cl3-numere-10000`
+- `cl3-ordinea-intamplarilor`
+- `cl3-ordinea-operatiilor`
+- `cl3-ortografia`
+- `cl3-parerea-mea`
+- `cl3-personajele`
+- `cl3-plantele-reactioneaza`
+- `cl3-poezia`
+- `cl3-poligoane`
+- `cl3-poluarea`
+- `cl3-povestirea-scrisa`
+- `cl3-pretuim-cartile`
+- `cl3-prezentarea`
+- `cl3-probleme-operatii`
+- `cl3-pronumele`
+- `cl3-proprietati-adunare`
+- `cl3-proprietati-corpuri`
+- `cl3-proprietati-inmultire`
+- `cl3-punctuatia`
+- `cl3-relatarea`
+- `cl3-reptile-pasari-mamifere`
+- `cl3-resurse-naturale`
+- `cl3-retea`
+- `cl3-rotunjire-10000`
+- `cl3-sensul-cuvantului`
+- `cl3-simetrie`
+- `cl3-siruri-reguli`
+- `cl3-sport-ajutor-coleg`
+- `cl3-sport-arbitrul-semnale`
+- `cl3-sport-aruncare-lovire-prindere`
+- `cl3-sport-calirea-organismului`
+- `cl3-sport-comenzi-drepti-repaus`
+- `cl3-sport-cumpana-pod-lumanare`
+- `cl3-sport-emotii-intreceri`
+- `cl3-sport-escaladare-catarare-tarare`
+- `cl3-sport-exercitii-corective-inviorare`
+- `cl3-sport-formatii-aliniere`
+- `cl3-sport-forta-rezistenta-mobilitatea`
+- `cl3-sport-igiena-inainte-dupa-efort`
+- `cl3-sport-incalzirea-respiratia`
+- `cl3-sport-indemanarea-echilibrul`
+- `cl3-sport-jocuri-minge-atac-aparare`
+- `cl3-sport-jurnalul-personal`
+- `cl3-sport-mers-alergare-saritura`
+- `cl3-sport-postura-corecta`
+- `cl3-sport-racheta-si-sezon`
+- `cl3-sport-ritmica-aerobica-coregrafie`
+- `cl3-sport-roluri-lectie`
+- `cl3-sport-rostogoliri-inainte-inapoi`
+- `cl3-sport-saritura-lungime-oina`
+- `cl3-sport-scoala-alergarii`
+- `cl3-sport-stafete-pe-echipe`
+- `cl3-sport-trusa-igiena-echipament`
+- `cl3-sport-viteza`
+- `cl3-stari-de-agregare`
+- `cl3-stiu-vreau-am-invatat`
+- `cl3-tabelul-organizatorul`
+- `cl3-tabelul`
+- `cl3-tabla-impartirii`
+- `cl3-tabla-inmultirii-0-5`
+- `cl3-tabla-inmultirii-6-9`
+- `cl3-textul-de-informare`
+- `cl3-textul-narativ`
+- `cl3-timpul`
+- `cl3-transformari-materie`
+- `cl3-unghiul`
+- `cl3-vietuitoarele`
+- `cl4-acordul`
+- `cl4-adaptari-apa-desert`
+- `cl4-adaptari-pajiste-padure`
+- `cl4-adunare-scadere-cu-trecere`
+- `cl4-adunare-scadere-fara-trecere`
+- `cl4-adunare-scadere-fractii`
+- `cl4-afisul`
+- `cl4-amestecuri`
+- `cl4-anotimpuri-vremea`
+- `cl4-ardere-ruginire`
+- `cl4-aria`
+- `cl4-axa-simetrie`
+- `cl4-banda-desenata`
+- `cl4-banii`
+- `cl4-calendar-axa-timpului`
+- `cl4-capacitate-transformari`
+- `cl4-cartea-postala-plicul`
+- `cl4-ciclul-viata-animale`
+- `cl4-ciclul-viata-plante`
+- `cl4-cifre-romane`
+- `cl4-circuite-electrice`
+- `cl4-comparare-1000000`
+- `cl4-comparare-fractii`
+- `cl4-compunere-probleme`
+- `cl4-comunitatea-locala`
+- `cl4-conversatia`
+- `cl4-coordonate-harti`
+- `cl4-copilaria-ieri-azi`
+- `cl4-corpuri-geometrice`
+- `cl4-date-tabele`
+- `cl4-deductii-concluzii`
+- `cl4-descriem-un-personaj`
+- `cl4-diagrama-venn`
+- `cl4-dieta-echilibrata`
+- `cl4-disparitia-speciilor`
+- `cl4-dizolvarea`
+- `cl4-fosilele`
+- `cl4-fractie-din-numar`
+- `cl4-fractii-unitare`
+- `cl4-grafice`
+- `cl4-harta-si-planul`
+- `cl4-impartire-cu-rest`
+- `cl4-impartire-doua-cifre`
+- `cl4-impartire-o-cifra`
+- `cl4-informatii-scoala`
+- `cl4-inmultire-cu-o-cifra`
+- `cl4-inmultire-doua-cifre`
+- `cl4-inmultire-impartire-10-100-1000`
+- `cl4-inmultire-trei-cifre`
+- `cl4-instructiunile-de-folosire`
+- `cl4-intamplarea-imaginata`
+- `cl4-investigatie`
+- `cl4-invitatia`
+- `cl4-istoria-familiei`
+- `cl4-jurnalul-de-lectura`
+- `cl4-lanturi-trofice`
+- `cl4-lumina`
+- `cl4-lungime-transformari`
+- `cl4-masa-transformari`
+- `cl4-mersul-invers`
+- `cl4-mesajul-text-emailul`
+- `cl4-metoda-comparatiei`
+- `cl4-metoda-figurativa`
+- `cl4-minoritati`
+- `cl4-miscare-igiena`
+- `cl4-ne-prezentam-in-scris`
+- `cl4-notam-ce-e-important`
+- `cl4-numar-necunoscut`
+- `cl4-numere-0-1000000`
+- `cl4-opinia-cu-argumente`
+- `cl4-ordine-cifre-descompunere`
+- `cl4-ordinea-operatiilor`
+- `cl4-ortografia`
+- `cl4-paralele-perpendiculare`
+- `cl4-parinti-urmasi`
+- `cl4-perimetrul`
+- `cl4-persoana`
+- `cl4-personajul`
+- `cl4-plutirea-corpurilor`
+- `cl4-poezia`
+- `cl4-poligoane-cerc`
+- `cl4-popoare`
+- `cl4-portretul-scris`
+- `cl4-portretul`
+- `cl4-povestirea-scrisa`
+- `cl4-predictii`
+- `cl4-prezentarea-proiectului`
+- `cl4-procente`
+- `cl4-proprietati-adunare`
+- `cl4-proprietati-inmultire`
+- `cl4-proprietatile-apei`
+- `cl4-protejarea-mediului`
+- `cl4-punctuatia`
+- `cl4-ritmuri-vietuitoare`
+- `cl4-rotunjire-1000000`
+- `cl4-sensul-din-context`
+- `cl4-siruri-regularitati`
+- `cl4-sistemul-solar`
+- `cl4-soarele-zi-noapte`
+- `cl4-solicitari`
+- `cl4-subiect-predicat`
+- `cl4-surse-istorice`
+- `cl4-text-si-tabel`
+- `cl4-textul-narativ`
+- `cl4-textul-si-viata-mea`
+- `cl4-timp-transformari`
+- `cl4-timpul-istoric`
+- `cl4-timpul`
+- `cl4-tipuri-unghiuri`
+- `cl4-traditii-eroi`
+- `cl4-transferul-caldurii`
+- `cl4-volumul`
+- `cl4-zecimea-sutimea`

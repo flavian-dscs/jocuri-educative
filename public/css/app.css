@@ -315,7 +315,7 @@ details.table-view summary { cursor: pointer; color: var(--muted); font-size: .8
 .sticker .dubluri { position: absolute; top: 6px; right: 8px; background: var(--pag); color: #fff; border-radius: 99px; padding: 1px 7px; font-size: .75rem; font-weight: 900; }
 .sticker .raritate { font-size: .72rem; font-weight: 800; color: color-mix(in srgb, var(--pag) 80%, black); }
 .sticker.rar { box-shadow: 0 0 0 3px #9ca3af, 0 3px 0 4px #6b7280, 0 6px 16px rgba(0,0,0,.12); background: linear-gradient(160deg, #fff 0 35%, #e5e7eb 70%, color-mix(in srgb, var(--pag) 25%, white)); }
-.sticker.legendar { box-shadow: 0 0 0 3px #f5b301, 0 3px 0 4px #c98a00, 0 0 22px rgba(245,179,1,.55); background: linear-gradient(160deg, #fffbe6 0 30%, #ffe58a 65%, #ffd23f); animation: straluceste 2.4s ease-in-out infinite; }
+.sticker.legendar, .sticker.pagina { box-shadow: 0 0 0 3px #f5b301, 0 3px 0 4px #c98a00, 0 0 22px rgba(245,179,1,.55); background: linear-gradient(160deg, #fffbe6 0 30%, #ffe58a 65%, #ffd23f); animation: straluceste 2.4s ease-in-out infinite; }
 @keyframes straluceste { 50% { box-shadow: 0 0 0 3px #f5b301, 0 3px 0 4px #c98a00, 0 0 34px rgba(245,179,1,.85); } }
 .sticker.gol { cursor: default; background: repeating-linear-gradient(45deg, #f4f1ea 0 10px, #efebe2 10px 20px); box-shadow: none; outline: 2px dashed #d6cfbf; outline-offset: -2px; color: #a8a294; }
 .sticker.gol:hover { transform: none; }

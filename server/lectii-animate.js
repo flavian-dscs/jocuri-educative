@@ -7,15 +7,26 @@ const { pathToFileURL } = require('node:url');
 const DOSAR = path.join(__dirname, '..', 'public', 'js', 'lectii-animate');
 const HARTA = new Map();
 const MODULE = new Map(); // id → modulul lecției (pentru exercițiile ei)
+const COMPLET = new Map(); // id (De bază) → modulul variantei Complete (`<id>-complet.mjs`)
 let gata = null;
 
 function incarca() {
   if (!gata)
     gata = import(pathToFileURL(path.join(DOSAR, 'index.mjs')).href)
-      .then(async ({ LISTA }) => {
+      .then(async ({ LISTA, COMPLETE = [] }) => {
         for (const id of LISTA) {
           const m = await import(pathToFileURL(path.join(DOSAR, `${id}.mjs`)).href);
           if (m.LECTIE) HARTA.set(id, m.LECTIE), MODULE.set(id, m);
+        }
+        // varianta Completă (de la clasa a II-a): doar pentru lecțiile din LISTA, cu `baza` = id-ul lecției
+        for (const id of COMPLETE) {
+          if (!HARTA.has(id) || !(HARTA.get(id).clasa >= 2)) continue;
+          try {
+            const m = await import(pathToFileURL(path.join(DOSAR, `${id}-complet.mjs`)).href);
+            if (m.LECTIE?.baza === id) COMPLET.set(id, m);
+          } catch (e) {
+            console.error(`Varianta Completă a lecției ${id} nu s-a putut citi:`, e.message);
+          }
         }
         return HARTA;
       })
@@ -44,13 +55,24 @@ const dupaCatalog = (catalogId) => [...HARTA.values()].find((l) => l.catalog ===
 /** Toate lecțiile animate încărcate (după incarca()). */
 const toate = () => [...HARTA.values()];
 
+/** Are lecția și varianta Completă? (după incarca()) */
+const areComplet = (id) => COMPLET.has(id);
+/** Nivelul cerut, valabil pentru lecție: 'complet' doar dacă lecția are varianta Completă, altfel 'baza'. */
+const nivelValid = (id, nivel) => (nivel === 'complet' && areComplet(id) ? 'complet' : 'baza');
+
 /** Întrebările unei lecții, pentru jocuri: exercițiile de după lecție și întrebările din lecție,
- * ca { prompt, rostit, choices, corect, sunet }. Variantele rămân în ordinea din lecție. */
-function intrebari(id) {
+ * ca { prompt, rostit, choices, corect, sunet }. Variantele rămân în ordinea din lecție.
+ * nivel 'baza': doar întrebările simple (lecția De bază); 'complet': cele simple plus cele din varianta
+ * Completă, amestecate de jocuri (o lecție fără variantă Completă dă tot întrebările De bază). */
+function intrebari(id, nivel = 'baza') {
   const m = MODULE.get(id);
   if (!m) return [];
   const out = [];
   const vazute = new Set();
+  for (const mod of nivelValid(id, nivel) === 'complet' ? [m, COMPLET.get(id)] : [m]) adauga(mod, id, out, vazute);
+  return out;
+}
+function adauga(m, id, out, vazute) {
   const pune = (q, rostit, varr, corect, sunet) => {
     const choices = [...new Set((varr || []).map(String))];
     const k = choices.indexOf(String(corect));
@@ -64,7 +86,6 @@ function intrebari(id) {
     /* exercițiile stricate nu opresc restul */
   }
   for (const p of m.PASI || []) if (p.q) pune(p.q.text, p.q.rostit, p.q.var, p.q.corect, p.q.sunet && `/audio/sunete/${p.q.sunet}`);
-  return out;
 }
 
-module.exports = { incarca, lectie, materie, dupaCatalog, toate, intrebari };
+module.exports = { incarca, lectie, materie, dupaCatalog, toate, intrebari, areComplet, nivelValid };

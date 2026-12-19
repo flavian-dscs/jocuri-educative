@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lecții animate · sKOOLplay</title>
 <link rel="icon" href="/img/icon-192.png">
+<link rel="stylesheet" href="/css/accesibil.css">
 <style>
   * { box-sizing: border-box; }
   /* scrisul cu creta: Kalam (are ș, ț, ă, î, â); se încarcă local, nu depinde de fonturile televizorului */
@@ -70,7 +71,7 @@
   @keyframes kooli-cheama { 0%, 60%, 100% { transform: rotate(0) scale(1); } 70% { transform: rotate(-8deg) scale(1.08); } 80% { transform: rotate(8deg) scale(1.08); } 90% { transform: rotate(-4deg) scale(1.04); } }
   @keyframes kooli-vorbeste { to { transform: scale(1.06) translateY(-4px); } }
   @media (prefers-reduced-motion: reduce) { .kooli-lectie img { animation: none !important; } }
-  .regula i { font-style: normal; display: inline-grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: #2c5a40; color: #fff; flex: none; }
+  .regula i { font-style: normal; display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 50%; background: #2c5a40; color: #fff; flex: none; }
   /* personajele */
   .personaj { position: absolute; bottom: 70px; transition: transform .4s; }
   .profesor { left: 60px; width: 360px; height: 400px; transform-origin: 50% 100%; }
@@ -134,6 +135,7 @@
   .arata-raspuns { margin-top: 14px; padding: 8px 18px; border-radius: 14px; border: 2px dashed #94a3b8; background: #fff; font-size: 20px; font-weight: 800; color: #475569; }
   .eticheta-predare { display: inline-block; padding: 6px 16px; border-radius: 999px; background: #fde68a; color: #92400e; font-weight: 900; font-size: 20px; margin-bottom: 6px; }
   .card-predare { width: 1060px; text-align: left; }
+  .ecran .card-predare.cu-variante { width: 1320px; } /* încă o opțiune (varianta lecției): încap toate pe un rând */
   .card-predare h1, .card-predare .sub, .card-predare .eticheta-predare, .card-predare .nota { text-align: center; }
   .card-predare .eticheta-predare { display: table; margin: 0 auto 6px; }
   .pasi-predare { margin: 10px 0 18px; padding-left: 26px; font-size: 22px; color: #334155; line-height: 1.45; }
@@ -145,6 +147,19 @@
   .lectie-card { position: relative; }
   .lectie-card.predata { border-color: #86efac; background: #f0fdf4; }
   .lectie-card .bifa { position: absolute; top: 8px; right: 10px; font-style: normal; font-size: 14px; font-weight: 900; color: #15803d; background: #dcfce7; padding: 2px 8px; border-radius: 999px; }
+  .lectie-card .racheta { position: absolute; bottom: 8px; right: 10px; font-style: normal; font-size: 14px; font-weight: 900; color: #6d28d9; background: #ede9fe; padding: 2px 8px; border-radius: 999px; }
+  .lectie-card .racheta.facuta { color: #fff; background: #7c3aed; }
+  /* alegerea variantei lecției: De bază sau Completă */
+  .card-nivel { position: relative; }
+  .card-nivel .mascota-nivel { width: 130px; height: 130px; object-fit: contain; margin: -8px 0 4px; }
+  .nivel-alegeri { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 18px 0 4px; }
+  .nivel-opt { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 24px 22px 26px; border-radius: 26px; border: 4px solid #bbf7d0; background: #f0fdf4; color: #14532d; box-shadow: 0 8px 0 #86efac; transition: transform .15s; }
+  .nivel-opt:hover, .nivel-opt:focus-visible { transform: translateY(-4px); }
+  .nivel-opt .ic { font-size: 72px; line-height: 1; }
+  .nivel-opt b { font-size: 40px; font-weight: 900; }
+  .nivel-opt .txt { font-size: 22px; font-weight: 700; line-height: 1.25; }
+  .nivel-opt.nivel-complet { border-color: #ddd6fe; background: #f5f3ff; color: #4c1d95; box-shadow: 0 8px 0 #c4b5fd; }
+  .nivel-opt .gata { position: absolute; top: 12px; right: 14px; font-size: 16px; font-weight: 900; color: #fff; background: #16a34a; padding: 3px 10px; border-radius: 999px; }
   /* ecranul de start și cel final */
   .ecran { position: absolute; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(15, 23, 42, .55); backdrop-filter: blur(3px); }
   .ecran .card { background: #fff; border-radius: 30px; padding: 36px 48px; width: 980px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
@@ -207,6 +222,69 @@
   .lectie-card img { grid-row: span 2; width: 86px; height: 86px; object-fit: contain; }
   .lectie-card b { font-size: 21px; line-height: 1.15; align-self: end; }
   .lectie-card small { font-size: 16px; color: #64748b; font-weight: 700; align-self: start; }
+  /* exercițiile: a doua încercare, lauda, răspunsul scris la tastatură */
+  .intrebare .var button:disabled { cursor: default; opacity: .75; }
+  .ex-progres i.reparat { background: #f59e0b; }
+  .lauda { min-height: 46px; margin-top: 10px; font-size: 32px; font-weight: 900; color: #15803d; opacity: 0; transform: scale(.8); transition: .25s; }
+  .lauda.vizibil { opacity: 1; transform: none; }
+  .lauda.inca { color: #b45309; }
+  .ex-scrie { display: flex; gap: 48px; align-items: center; justify-content: center; }
+  .ex-scrie .ex-q { margin: 0; }
+  .ex-scrie .stanga { flex: 1; min-width: 0; }
+  .eticheta-scrie { font-size: 24px; font-weight: 900; color: #1e3a8a; margin-bottom: 4px; }
+  .ecran .tn { margin: 0; max-width: none; gap: 12px; }
+  .ecran .tn-ecran { min-width: 260px; min-height: 80px; font-size: 54px; border-width: 4px; border-radius: 18px; }
+  .ecran .tn-taste { grid-template-columns: repeat(3, 100px); gap: 10px; }
+  .ecran .tn-taste button { height: 74px; font-size: 38px; border-radius: 18px; }
+  .raspuns-corect { margin-top: 8px; font-size: 26px; font-weight: 800; color: #334155; }
+  /* ecranul final: ce a făcut bine copilul, ce să rețină, „spune de ce” */
+  .bine-azi { margin: 10px auto 6px; max-width: 760px; text-align: left; background: #f0fdf4; border-radius: 20px; padding: 12px 22px; }
+  .bine-azi b { display: block; font-size: 24px; color: #166534; margin-bottom: 4px; }
+  .bine-azi div { font-size: 22px; font-weight: 700; color: #1f2937; line-height: 1.4; }
+  .spune-de-ce { margin: 10px auto; max-width: 760px; text-align: left; background: #eff6ff; border-radius: 20px; padding: 10px 22px; font-size: 21px; font-weight: 700; line-height: 1.35; color: #1e3a8a; }
+  .de-retinut { margin: 10px auto; max-width: 820px; text-align: left; background: #fffbeb; border-radius: 20px; padding: 12px 22px; max-height: 300px; overflow: auto; }
+  .de-retinut > b { display: block; font-size: 24px; color: #92400e; margin-bottom: 6px; }
+  .de-retinut .rand { padding: 6px 0; border-top: 2px dashed #fde68a; font-size: 22px; color: #1f2937; }
+  .de-retinut .rand:first-of-type { border-top: 0; }
+  .de-retinut .rand strong { color: #15803d; }
+  .de-retinut .rand small { display: block; color: #92400e; font-size: 20px; font-weight: 700; }
+  .prag-text { font-size: 25px; font-weight: 800; color: #334155; margin: 6px auto 10px; max-width: 820px; }
+  /* reluarea de la capitolul la care a rămas copilul */
+  .reluare-cap { margin: 4px auto 14px; padding: 14px 20px; max-width: 760px; border-radius: 20px; background: #eff6ff; font-size: 26px; font-weight: 800; color: #1e3a8a; }
+  .reluare-btn { display: flex; gap: 16px; justify-content: center; align-items: center; margin-top: 10px; }
+  .reluare-btn .btn-mare { font-size: 28px; padding: 12px 30px; }
+  /* pauza de mișcare (CP – clasa a II-a, lecțiile lungi) */
+  .pauza-miscare { text-align: center; }
+  .pauza-miscare .miscare { display: flex; align-items: center; justify-content: center; gap: 40px; margin: 10px 0 18px; }
+  .pauza-miscare .em-miscare { font-size: 150px; line-height: 1; }
+  @media (prefers-reduced-motion: no-preference) { .pauza-miscare .em-miscare { animation: sare 1.2s ease-in-out infinite; } }
+  .pauza-miscare .txt-miscare { font-size: 40px; font-weight: 900; color: #1f2937; max-width: 520px; text-align: left; line-height: 1.2; }
+  .cerc-timp { position: relative; width: 170px; height: 170px; flex: none; }
+  .cerc-timp svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .cerc-timp circle { fill: none; stroke-width: 14; }
+  .cerc-timp .fond { stroke: #e2e8f0; }
+  .cerc-timp .arc { stroke: #22c55e; stroke-linecap: round; transition: stroke-dashoffset .3s linear; }
+  .cerc-timp span { position: absolute; inset: 0; display: grid; place-items: center; font-size: 48px; font-weight: 900; color: #166534; }
+  .puncte-miscari { display: flex; gap: 10px; justify-content: center; margin-bottom: 16px; }
+  .puncte-miscari i { width: 16px; height: 16px; border-radius: 50%; background: #e2e8f0; }
+  .puncte-miscari i.acum { background: #22c55e; }
+  .btn-mare:disabled { background: #94a3b8; box-shadow: 0 8px 0 #64748b; cursor: default; }
+  /* accesibilitatea pusă de părinte: scrisul pentru dislexie înlocuiește și creta; contrast mare */
+  html.scris-dislexie :is(.creta, .cadru-10 b, .ob .w, .ob small) { font-family: 'Lexend', 'Segoe UI', sans-serif !important; letter-spacing: .02em; }
+  html.scris-dislexie .creta { font-size: 38px; }
+  html.contrast-mare .tabla { background: #173d2a; }
+  html.contrast-mare .creta, html.contrast-mare .ob .w, html.contrast-mare .ob small { text-shadow: none; }
+  html.contrast-mare .balon { color: #000; border: 3px solid #000; }
+  html.contrast-mare .ecran { background: rgba(0, 0, 0, .7); }
+  html.contrast-mare :is(.ecran .sub, .nota, .lectie-card small, .acasa-rezultat, .raspuns-corect) { color: #1f2733 !important; }
+  html.contrast-mare .ajutor { color: #000; background: #fff3c4; border: 2px solid #000; }
+  html.contrast-mare .intrebare .var button { background: #fff; color: #000; border: 3px solid #000; }
+  html.contrast-mare .intrebare .var button.bine { background: #0b6b33; color: #fff; }
+  html.contrast-mare .intrebare .var button.rau { background: #fff; color: #a3170d; border-color: #a3170d; }
+  html.contrast-mare .regula { color: #000; }
+  html.contrast-mare .comenzi { background: #000; }
+  html.contrast-mare a.btn-alb { text-decoration: none !important; }
+  html.scris-dislexie .ecran .card { line-height: 1.4; }
 </style>
 </head>
 <body>

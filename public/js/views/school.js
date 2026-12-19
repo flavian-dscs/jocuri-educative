@@ -138,14 +138,14 @@ function setariScoala(org) {
     onchange: async (e) => {
       try {
         await api.put(`/orgs/${org.id}/setari`, { zi_clasament: e.target.checked });
-        toast(e.target.checked ? 'Elevii văd seriile colegilor la provocarea zilei.' : 'Fiecare elev își vede doar seria lui.');
+        toast(e.target.checked ? 'Elevii văd obiectivul comun al clasei la provocarea zilei.' : 'Fiecare elev își vede doar zilele lui.');
       } catch (ex) {
         e.target.checked = !e.target.checked;
         toast(ex.message, 'error');
       }
     },
   });
-  return card('⚙️ Setările școlii', h('div', { class: 'stack' }, h('label', { class: 'lectie-opt' }, bifa, h('span', {}, h('b', {}, '🔥 La provocarea zilei, elevii văd seriile colegilor'), h('div', { class: 'muted small' }, 'Clasamentul îi motivează pe mulți. Dacă îl oprești, fiecare copil își vede doar seria lui; învățătorii văd mereu toate seriile.'))), alegereVacanta(org)));
+  return card('⚙️ Setările școlii', h('div', { class: 'stack' }, h('label', { class: 'lectie-opt' }, bifa, h('span', {}, h('b', {}, '🎯 La provocarea zilei, elevii văd obiectivul comun al clasei'), h('div', { class: 'muted small' }, '„Împreună, clasa a făcut 37 de provocări săptămâna aceasta.” Elevii nu văd zilele colegilor, doar ce face clasa împreună. Dacă îl oprești, fiecare copil își vede doar zilele lui; învățătorii văd mereu zilele fiecărui elev.'))), alegereVacanta(org)));
 }
 
 // ---------- Profesori ----------

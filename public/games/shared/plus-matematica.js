@@ -10,7 +10,7 @@
   const M = 'matematica';
   const ex = (prompt, corect, gresite, rng, extra) => exercitiu(M, null, prompt, String(corect), gresite.map(String), rng, extra);
   /** Variante greșite apropiate, fără negative și fără răspunsul corect. */
-  const langa = (n, rng, pas = 1, min = 0) => shuffle(rng, [n + pas, n - pas, n + 2 * pas, n - 2 * pas, n + 10, n - 10, n + 1, n - 1].filter((x) => x >= min && x !== n)).slice(0, 4);
+  const langa = (n, rng, pas = 1, min = 0, max = Infinity) => shuffle(rng, [...new Set([n + pas, n - pas, n + 2 * pas, n - 2 * pas, n + 10, n - 10, n + 1, n - 1])].filter((x) => x >= min && x <= max && x !== n)).slice(0, 4);
 
   const NUME = ['Ana', 'Mihai', 'Ioana', 'Radu', 'Maria', 'Andrei', 'Elena', 'Matei', 'Sofia', 'Luca', 'Daria', 'Tudor', 'Bianca', 'Vlad', 'Irina', 'Ștefan', 'Alina', 'Victor', 'Carla', 'Paul'];
   const LUCRURI = [['mere', '🍎'], ['pere', '🍐'], ['baloane', '🎈'], ['creioane', '✏️'], ['bomboane', '🍬'], ['cărți', '📚'], ['flori', '🌷'], ['mașinuțe', '🚗'], ['nuci', '🌰'], ['timbre', '📮'], ['abțibilduri', '⭐'], ['bile', '🔵'], ['ouă', '🥚'], ['scoici', '🐚'], ['căpșuni', '🍓'], ['cireșe', '🍒'], ['jetoane', '🪙'], ['cuburi', '🧱']];
@@ -101,8 +101,8 @@
     const n = range(1, 9, rng);
     const f = Math.floor(rng() * 6);
     if (f === 0) return ex(`Care sunt vecinii numărului ${n}?`, `${n - 1} și ${n + 1}`, [`${n} și ${n + 1}`, `${n - 2} și ${n + 2}`, `${n - 1} și ${n}`, `${n + 1} și ${n + 2}`].filter((x) => !x.includes('-')), rng, { explicatie: `Vecinii sunt numărul dinainte (${n - 1}) și cel de după (${n + 1}).` });
-    if (f === 1) return ex(`Ce număr se află între ${n - 1} și ${n + 1}?`, n, langa(n, rng).filter((x) => x <= 10), rng);
-    if (f === 2) return ex(`Ce număr lipsește?  ${n - 1}, ___, ${n + 1}`, n, langa(n, rng).filter((x) => x <= 10), rng);
+    if (f === 1) return ex(`Ce număr se află între ${n - 1} și ${n + 1}?`, n, langa(n, rng, 1, 0, 10), rng);
+    if (f === 2) return ex(`Ce număr lipsește?  ${n - 1}, ___, ${n + 1}`, n, langa(n, rng, 1, 0, 10), rng);
     if (f === 3) {
       const [o, e] = pick(rng, LUCRURI);
       return ex(`Câte ${o} sunt cu una mai multe decât acestea?`, n + 1, langa(n + 1, rng), rng, { visual: e.repeat(n), explicatie: `Sunt ${n}; cu una mai multe: ${n + 1}.` });
@@ -121,7 +121,7 @@
   L.extinde('1-matematica-numere-0-31', (rng) => {
     const n = range(0, 31, rng);
     const f = Math.floor(rng() * 6);
-    const alte = langa(n, rng).filter((x) => x <= 31);
+    const alte = langa(n, rng, 1, 0, 31);
     if (f === 0) return ex(`Cum se scrie cu cifre numărul „${cuvant(n)}”?`, n, alte, rng);
     if (f === 1) return ex(`Cum se citește numărul ${n}?`, cuvant(n), alte.map(cuvant), rng);
     if (f === 2 && n >= 10) return ex(`Câte zeci și câte unități are numărul ${n}?`, `${Math.floor(n / 10)} zeci și ${n % 10} unități`, [`${n % 10} zeci și ${Math.floor(n / 10)} unități`, `${Math.floor(n / 10) + 1} zeci și ${n % 10} unități`, `${Math.floor(n / 10)} zeci și ${(n % 10) + 1} unități`].filter((x, i, a) => a.indexOf(x) === i), rng);

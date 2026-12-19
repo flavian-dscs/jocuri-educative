@@ -1,7 +1,9 @@
 'use strict';
 // Albumul cu abțibilduri: catalogul și regulile (plicuri, dubluri, pagini complete).
 // Fiecare abțibild are pe spate o informație adevărată, legată de lecții.
-// rarity: 'comun' | 'rar' | 'legendar'. Fiecare pagină are 6 comune, 3 rare și 1 legendar.
+// Fără noroc: plicurile și lecțiile dau abțibildurile care lipsesc, în ordinea albumului, fără dubluri.
+// Ultimul abțibild al fiecărei pagini este „abțibildul paginii” (cu ramă aurie): îl primești când termini pagina.
+// (În catalogul de mai jos, coloana a patra spune doar care e abțibildul paginii: 'legendar'; 'rar' nu mai contează.)
 
 const PAGES = [
   {
@@ -132,7 +134,9 @@ const PAGES = [
   },
 ].map((p, pi) => ({
   ...p,
-  stickers: p.stickers.map(([id, name, icon, rarity, fact], i) => ({ id, page: p.id, no: pi * 10 + i + 1, name, icon, rarity, fact })),
+  // abțibildul paginii trece la sfârșit: e ultimul primit, când pagina se completează
+  stickers: [...p.stickers.filter((x) => x[3] !== 'legendar'), ...p.stickers.filter((x) => x[3] === 'legendar')]
+    .map(([id, name, icon, rarity, fact], i) => ({ id, page: p.id, no: pi * 10 + i + 1, name, icon, rarity: rarity === 'legendar' ? 'pagina' : 'comun', fact })),
 }));
 
 const ALL = PAGES.flatMap((p) => p.stickers);
@@ -141,15 +145,49 @@ const PACK_PRICE = 20; // bănuți pentru un plic
 const PACK_SIZE = 4; // abțibilduri într-un plic
 const SWAP_COST = 3; // dubluri date pentru un abțibild lipsă
 const PAGE_XP = 100; // XP o singură dată, pentru fiecare pagină completă
-const CHANCE = { legendar: 0.05, rar: 0.22 }; // restul: comun
+/**
+ * Paginile legate de fiecare materie: la prima trecere a unei lecții, copilul primește abțibildul următor
+ * din prima pagină încă necompletată a materiei (istorie → „Eroi și domnitori”, științe → animale, apoi
+ * Sistemul Solar etc.). O materie fără pagină a ei (ex. engleză) dă abțibildul următor din album.
+ */
+const PAGINI_MATERIE = {
+  istorie: ['istorie'],
+  civica: ['istorie', 'locuri'],
+  stiinte: ['animale', 'spatiu'],
+  ecologie: ['animale', 'locuri'],
+  geografie: ['locuri', 'spatiu'],
+  romana: ['cultura'],
+  arte: ['cultura'],
+  muzica: ['cultura'],
+  matematica: ['mari-romani', 'spatiu'],
+  logica: ['mari-romani'],
+  sah: ['mari-romani'],
+  financiara: ['mari-romani'],
+  sport: ['mari-romani'],
+  traditii: ['iarna'],
+};
 
-function drawOne(rand = Math.random) {
-  const r = rand();
-  const rarity = r < CHANCE.legendar ? 'legendar' : r < CHANCE.legendar + CHANCE.rar ? 'rar' : 'comun';
-  const pool = ALL.filter((s) => s.rarity === rarity);
-  return pool[Math.floor(rand() * pool.length)];
+const areId = (owned, id) => (owned instanceof Map || owned instanceof Set ? owned.has(id) : false);
+
+/** Abțibildurile care lipsesc, în ordinea albumului (pagină cu pagină), cel mult n; întâi paginile date. */
+function lipsa(owned = new Set(), n = Infinity, pagini = []) {
+  const ordine = [...pagini.map((id) => PAGES.find((p) => p.id === id)).filter(Boolean), ...PAGES];
+  const out = [];
+  const vazute = new Set();
+  for (const p of ordine)
+    for (const st of p.stickers) {
+      if (out.length >= n) return out;
+      if (vazute.has(st.id) || areId(owned, st.id)) continue;
+      vazute.add(st.id);
+      out.push(st);
+    }
+  return out;
 }
 
-const drawPack = (rand = Math.random) => Array.from({ length: PACK_SIZE }, () => drawOne(rand));
+/** Plicul: următoarele PACK_SIZE abțibilduri lipsă, în ordine, fără dubluri (gol dacă albumul e complet). */
+const drawPack = (owned) => lipsa(owned, PACK_SIZE);
 
-module.exports = { PAGES, ALL, BY_ID, PACK_PRICE, PACK_SIZE, SWAP_COST, PAGE_XP, CHANCE, drawOne, drawPack };
+/** Abțibildul pentru o lecție trecută prima dată, după materia ei (sau null dacă albumul e complet). */
+const pentruLectie = (owned, materie) => lipsa(owned, 1, PAGINI_MATERIE[materie] || [])[0] || null;
+
+module.exports = { PAGES, ALL, BY_ID, PACK_PRICE, PACK_SIZE, SWAP_COST, PAGE_XP, PAGINI_MATERIE, lipsa, drawPack, pentruLectie };

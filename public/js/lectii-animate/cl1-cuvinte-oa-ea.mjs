@@ -22,7 +22,7 @@ export const PASI = [
   { cap: 2, c: 'B', poza: 'arata', t: 'Acum ascultă: sea-ră, stea, fe-reas-tră. Aici stau împreună vocalele e și a.', s: { obiecte: [...desene([['seara', '🌆', 'sea-ră'], ['stea', '⭐', 'stea'], ['fereastra', '🪟', 'fe-reas-tră']]), grup('ea')] } },
   { c: 'C', poza: 'bucuros', t: 'Stea are o singură silabă, deși are două vocale!' },
   { c: 'B', poza: 'bucuros', t: 'Bine ai observat! Pentru că ea se citește dintr-o suflare, stea are o singură silabă.' },
-  { c: 'B', q: { text: '⭐ Ce grup lipsește? st__', rostit: 'Ce grup de litere lipsește din cuvântul stea?', var: ['oa', 'ea', 'ae'], corect: 'ea', bine: 'Corect! Stea se scrie cu ea.', rau: 'Ascultă: stea. La sfârșit auzim ea.' }, s: { obiecte: intrebare('⭐', 'st__') } },
+  { c: 'B', q: { text: '⭐ Ce grup lipsește? st__', rostit: 'Ce grup de litere lipsește din cuvântul stea?', var: ['oa', 'ea', 'ia'], corect: 'ea', bine: 'Corect! Stea se scrie cu ea.', rau: 'Ascultă: stea. La sfârșit auzim ea.' }, s: { obiecte: intrebare('⭐', 'st__') } },
   { c: 'B', q: { text: '☀️ Câte silabe are „soare”?', rostit: 'Câte silabe are cuvântul soare?', var: ['două', 'trei', 'una'], corect: 'două', bine: 'Bravo! Soa-re are două silabe, pentru că oa stă într-o singură silabă.', rau: 'Bate din palme: soa-re. Sunt două silabe.' }, s: { obiecte: intrebare('☀️', 'soa - re') } },
   { cap: 3, c: 'B', poza: 'arata', t: 'Hai să citim împreună o propoziție. Seara, soarele apune și apare prima stea.', s: { obiecte: [{ k: 'pe', e: '🌇⭐', x: 312, y: 110, m: 90 }, { k: 'pw', w: 'Seara, soarele apune și apare prima stea.', box: true, m: 24, x: 312, y: 260 }] } },
   { c: 'B', q: { text: 'Câte cuvinte cu ea sau oa are propoziția?', rostit: 'Câte cuvinte cu ea sau cu oa are propoziția: Seara, soarele apune și apare prima stea?', var: ['trei', 'unul', 'cinci'], corect: 'trei', bine: 'Perfect! Seara, soarele și stea.', rau: 'Caută-le: seara, soarele și stea. Sunt trei.' } },
@@ -35,7 +35,7 @@ export function exercitii() {
   const e = (q, rostit, corect, alte, ajutor = 'Spune cuvântul rar și ascultă: oa sau ea?') => ({ q, rostit, var: [corect, ...alte], corect, ajutor });
   return [
     e('🏫 Ce grup lipsește? șc__lă', 'Ce grup de litere lipsește din cuvântul școală?', 'oa', ['ea', 'ao']),
-    e('🌆 Ce grup lipsește? s__ră', 'Ce grup de litere lipsește din cuvântul seară?', 'ea', ['oa', 'ae']),
+    e('🌆 Ce grup lipsește? s__ră', 'Ce grup de litere lipsește din cuvântul seară?', 'ea', ['oa', 'ia']),
     e('🪟 Ce grup lipsește? fer__stră', 'Ce grup de litere lipsește din cuvântul fereastră?', 'ea', ['oa', 'ia']),
     e('🐸 Ce grup lipsește? br__scă', 'Ce grup de litere lipsește din cuvântul broască?', 'oa', ['ea', 'ua']),
     e('Cum despărțim „floare”?', 'Cum despărțim în silabe cuvântul floare?', 'floa-re', ['flo-a-re', 'fl-oa-re']),

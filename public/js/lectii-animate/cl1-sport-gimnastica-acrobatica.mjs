@@ -12,7 +12,7 @@ export const PASI = [
   { c: 'C', poza: 'gandeste', t: 'Nici pe pat sau pe covor nu am voie?' },
   { c: 'B', poza: 'arata', t: 'Nu! Patul se mișcă, iar podeaua e tare. Ne putem lovi la cap sau la gât. Salteaua de gimnastică și profesorul ne țin în siguranță.' },
   { c: 'B', q: { text: 'Unde facem rostogolirea?', var: ['pe saltea, la sală', 'pe pat', 'pe podea'], corect: 'pe saltea, la sală', bine: 'Corect! Pe saltea și cu profesorul lângă noi.', rau: 'Rostogolirea o facem doar pe saltea, la sala de sport, cu profesorul.' } },
-  { cap: 1, c: 'B', poza: 'arata', t: 'Cumpăna: stăm pe un picior, aplecăm trunchiul înainte și ridicăm celălalt picior, întins, înapoi. Arătăm ca un avion!', s: { obiecte: [{ k: 'd', e: '✈️', x: 312, y: 150, m: 120 }] } },
+  { cap: 1, c: 'B', poza: 'arata', t: 'Cumpăna: stăm pe un picior, aplecăm trunchiul înainte și ridicăm celălalt picior, întins, înapoi. Arătăm ca un avion!', s: { creta: [], obiecte: [{ k: 'd', e: '✈️', x: 312, y: 150, m: 120 }] } },
   { c: 'B', poza: 'arata', t: 'Cumpăna o putem încerca și acasă, în varianta sigură: lângă perete, cu o mână sprijinită de el. Mergem încet, fără grabă.', s: { obiecte: [{ k: 'perete', w: 'mâna pe perete', box: true, m: 28, x: 312, y: 110, bg: '#bbf7d0' }, { k: 'loc', w: 'loc liber în jur', box: true, m: 28, x: 312, y: 200, bg: '#bbf7d0' }] } },
   { c: 'C', poza: 'bucuros', t: 'Stau lângă perete, țin o mână pe el și număr până la cinci!' },
   { c: 'B', q: { text: 'Cum încercăm cumpăna acasă?', var: ['cu mâna pe perete', 'pe pat', 'sărind'], corect: 'cu mâna pe perete', bine: 'Bravo! Peretele ne ajută să nu cădem.', rau: 'Acasă facem cumpăna doar lângă perete, cu o mână sprijinită de el.' } },

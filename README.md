@@ -265,7 +265,7 @@ La `/familie`, părinții își fac cont (email și parolă sau „Continuă cu 
 Copilul își alege profilul („Cine învață azi?”), iar zona părintelui e protejată cu un PIN de 4 cifre.
 
 - **Drumul copilului**: Matematică și Limba română, lecție cu lecție, pe harta progresului. Lecția
-  următoare se deschide după ce copilul o parcurge pe cea de acum (10 întrebări, cel puțin 6 corecte)
+  următoare se deschide după ce copilul o parcurge pe cea de acum (10 întrebări, cel puțin 8 corecte)
   sau dacă o știe deja (3 stele, de exemplu de la școală).
 - **„Sari aici”**: un test de 8 întrebări din lecțiile de dinainte; cu cel puțin 7 corecte, sare direct la unitatea aleasă.
 - **Gratuit**: 10 minute pe zi pentru fiecare copil (o lecție începută se poate termina), lecțiile în ordine.

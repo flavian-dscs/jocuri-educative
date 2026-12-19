@@ -28,7 +28,11 @@ test('animăluțele mele', async () => {
     let d = (await p('GET', `/copii/${ana.id}/animale`)).body;
     assert.equal(d.animale.length, 0);
     assert.equal(d.album.length, A.SPECII.length);
-    assert.ok(d.album.every((x) => x.nume === '???'));
+    assert.ok(d.album.every((x) => !x.are && x.nume !== '???'), 'copilul vede toate animăluțele, ca să aleagă');
+    assert.ok(!d.album.some((x) => ['rar', 'legendar'].includes(x.raritate)), 'fără rar / legendar');
+    // cele speciale se deblochează precis, după lecții; la început se pot alege doar cele obișnuite
+    assert.deepEqual(d.album.filter((x) => x.raritate === 'special').map((x) => x.dupa), [10, 20, 30]);
+    assert.deepEqual(d.disponibile, A.SPECII.filter((x) => !x.dupa).map((x) => x.id));
     assert.deepEqual(d.ou, { caldura: 0, necesar: A.OU.gratuit, gata: false });
     assert.equal((await p('POST', `/copii/${ana.id}/animale/clocire`, {})).status, 409, 'oul nu e gata');
 
@@ -36,8 +40,12 @@ test('animăluțele mele', async () => {
     for (let k = 0; k < A.OU.gratuit; k++) A.caldura({ id: ana.id });
     d = (await p('GET', `/copii/${ana.id}/animale`)).body;
     assert.equal(d.ou.gata, true);
-    let r = (await p('POST', `/copii/${ana.id}/animale/clocire`, {})).body;
+    // copilul alege ce animăluț clocește: nu poate alege unul special încă blocat
+    assert.equal((await p('POST', `/copii/${ana.id}/animale/clocire`, { specie: 'dragon' })).status, 400);
+    assert.equal(one('SELECT ou_caldura FROM students WHERE id = ?', ana.id).ou_caldura, A.OU.gratuit, 'oul rămâne cald');
+    let r = (await p('POST', `/copii/${ana.id}/animale/clocire`, { specie: 'panda' })).body;
     assert.ok(r.animal.id && r.nou);
+    assert.equal(r.animal.specie, 'panda');
     assert.equal(r.animal.etapa, 1);
     assert.equal(r.animal.ales, true, 'primul animăluț devine însoțitor');
     assert.equal(one('SELECT ou_caldura FROM students WHERE id = ?', ana.id).ou_caldura, 0);
@@ -46,12 +54,21 @@ test('animăluțele mele', async () => {
     // ou cumpărat cu bănuți
     assert.equal((await p('POST', `/copii/${ana.id}/animale/clocire`, { cumpara: true })).status, 400, 'fără bănuți');
     run('UPDATE students SET coins = 35 WHERE id = ?', ana.id);
+    assert.equal((await p('POST', `/copii/${ana.id}/animale/clocire`, { cumpara: true, specie: 'panda' })).status, 400, 'pe cel pe care îl are nu-l mai alege');
+    assert.equal(one('SELECT coins FROM students WHERE id = ?', ana.id).coins, 35, 'nu se plătește degeaba');
     r = (await p('POST', `/copii/${ana.id}/animale/clocire`, { cumpara: true })).body;
     assert.equal(r.bani, 35 - A.PRET_OU);
+    assert.equal(r.animal.specie, A.SPECII[0].id, 'fără alegere: următorul din album, în ordine');
     assert.equal(r.animal.ales, false);
     d = (await p('GET', `/copii/${ana.id}/animale`)).body;
     assert.equal(d.animale.length, 2);
-    assert.equal(d.album.filter((x) => x.nume !== '???').length >= 1, true);
+    assert.deepEqual(d.album.filter((x) => x.are).map((x) => x.id).sort(), ['panda', A.SPECII[0].id].sort());
+    assert.ok(!d.disponibile.includes('panda'));
+    // după 10 lecții terminate se deblochează primul animăluț special (fără noroc)
+    for (let k = 0; k < 10; k++) run('INSERT INTO drum (student_id, lesson, facuta) VALUES (?, ?, 1)', ana.id, `test-lectia-${k}`);
+    d = (await p('GET', `/copii/${ana.id}/animale`)).body;
+    assert.equal(d.lectii, 10);
+    assert.ok(d.disponibile.includes('dragon') && !d.disponibile.includes('unicorn'));
     assert.equal((await p('POST', `/copii/${ana.id}/animale/${r.animal.id}/alege`, {})).status, 200);
     d = (await p('GET', `/copii/${ana.id}/animale`)).body;
     assert.equal(d.animale.find((a) => a.id === r.animal.id).ales, true);

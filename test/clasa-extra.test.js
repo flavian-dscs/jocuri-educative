@@ -72,6 +72,12 @@ test('steluțe, plan, fișă și comunitate', async () => {
     r = await api('PUT', `/classes/${cls}/plan`, { zi, pasi: [{ icon: '🎬', text: 'Lecție: Prietenia', minute: 10, link: `/lectie-animata.html?l=civica-prietenia&mod=predare&clasa=${cls}` }] });
     assert.equal(r.status, 200, 'o lecție animată poate fi pas în plan');
     assert.equal((await api('PUT', `/classes/${cls}/plan`, { zi, pasi: [{ icon: '🎬', text: 'X', minute: 1, link: '/lectie-animata.html?l=x&mod=predare&clasa=1&y=<script>' }] })).status, 400);
+    // lecțiile cu două variante: linkul poate cere varianta (De bază / Completă)
+    for (const nivel of ['complet', 'baza']) {
+      r = await api('PUT', `/classes/${cls}/plan`, { zi, pasi: [{ icon: '🚀', text: 'Lecție: Înmulțim', minute: 15, link: `/lectie-animata.html?l=cl3-inmultire-cu-o-cifra&mod=predare&clasa=${cls}&nivel=${nivel}` }] });
+      assert.equal(r.status, 200, `linkul cu &nivel=${nivel}`);
+    }
+    assert.equal((await api('PUT', `/classes/${cls}/plan`, { zi, pasi: [{ icon: '🎬', text: 'X', minute: 1, link: `/lectie-animata.html?l=cl3-verbul&mod=predare&clasa=${cls}&nivel=greu` }] })).status, 400);
 
     // ---------- lecțiile animate predate (Modul Predare) ----------
     r = await api('GET', `/classes/${cls}/lectii-predate`);
@@ -85,6 +91,16 @@ test('steluțe, plan, fișă și comunitate', async () => {
     r = await api('POST', `/classes/${cls}/lectii-predate`, { lectie: 'peste-10' });
     assert.equal(r.status, 200, 'reluată în aceeași oră: o singură dată');
     assert.equal(r.body.predate[0].ori, 1);
+    assert.equal(r.body.predate[0].complet, 0);
+    // varianta Completă se notează (aceeași lecție, aceeași oră: tot o dată, dar ca Completă)
+    r = await api('POST', `/classes/${cls}/lectii-predate`, { lectie: 'cl3-inmultire-cu-o-cifra', nivel: 'complet' });
+    assert.equal(r.status, 201);
+    assert.equal(r.body.predate.find((x) => x.lectie === 'cl3-inmultire-cu-o-cifra').complet, 1);
+    r = await api('POST', `/classes/${cls}/lectii-predate`, { lectie: 'peste-10', nivel: 'complet' });
+    assert.equal(r.status, 200);
+    assert.equal(r.body.predate.find((x) => x.lectie === 'peste-10').ori, 1);
+    assert.equal(r.body.predate.find((x) => x.lectie === 'peste-10').complet, 0, 'fără variantă Completă: rămâne De bază');
+    assert.equal(one("SELECT nivel FROM class_lectii_predate WHERE class_id = ? AND lectie = 'cl3-inmultire-cu-o-cifra'", cls).nivel, 'complet');
     const altaClasa = one('SELECT id FROM classes WHERE org_id != ? LIMIT 1', org);
     if (altaClasa) assert.equal((await api('GET', `/classes/${altaClasa.id}/lectii-predate`)).status, 403);
 

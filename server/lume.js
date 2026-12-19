@@ -1,6 +1,8 @@
 'use strict';
 // Lumea Cuburilor: fiecare copil are o insulă din cuburi (24 × 24, 16 înălțime).
-// Cuburile se câștigă la „Mină”, răspunzând corect la întrebări de Mate și Română (verificate pe server).
+// Cuburile se câștigă la „Mină”, răspunzând corect la întrebări de Mate și Română (verificate pe server),
+// într-o ordine fixă, știută dinainte (fără noroc și fără bonus de viteză/serie), sau se cumpără cu bănuți
+// în magazinul de cuburi. Bănuții 💰 sunt singura monedă pe care o vede copilul; cuburile sunt material de construcție.
 // Când copilul salvează, serverul verifică diferența: nu poți pune mai multe cuburi decât ai.
 const { one, all, run } = require('./db');
 const { HttpError } = require('./auth');
@@ -21,9 +23,12 @@ const BLOCURI = [
 const MAX_ID = BLOCURI.length - 1;
 const AUR = 15;
 const DIAMANT = 16;
-// ce poți găsi la mină (greutăți)
-const MINA = [[2, 14], [3, 14], [4, 9], [5, 9], [7, 12], [8, 10], [9, 8], [6, 5], [11, 5], [12, 5], [13, 5], [14, 5], [10, 4], [17, 3], [1, 6]];
+// ce sapi la mină, în ordine (se reia de la capăt); la fiecare al 10-lea răspuns bun: aur, la al 20-lea: diamant
+const ORDINE = [2, 7, 3, 5, 4, 8, 9, 6, 1, 12, 13, 14, 11, 10, 17];
 const PE_RASPUNS = 3; // câte cuburi primești la un răspuns corect
+const EFORT = 1; // cub în plus când răspunzi bine la o întrebare la care greșiseși mai devreme
+// magazinul de cuburi: 1 bănuț = 3 cuburi obișnuite sau 1 cub de aur / diamant
+const MAGAZIN = { pret: 1, cuburi: 3, pretioase: 1, max_pachete: 10 };
 const MAX_ZI = { gratuit: 15, premium: 80 }; // răspunsuri corecte care aduc cuburi, pe zi
 const START = { 2: 10, 7: 12, 9: 6, 12: 4, 13: 4 };
 
@@ -109,8 +114,9 @@ function pentruCopil(s) {
     tipuri: BLOCURI.map((b, i) => (b ? { id: i, cheie: b[0], nume: b[1] } : null)).filter(Boolean),
     inventar: inventarDe(row),
     inimi: row.inimi,
-    mina: { azi: minaAzi(row), max: maxZi(s), premium_max: MAX_ZI.premium, pe_raspuns: PE_RASPUNS, serie: row.serie },
-    din_lectii: one('SELECT cuburi_tot FROM lectie_joc WHERE student_id = ?', s.id)?.cuburi_tot || 0, // comoara lecțiilor
+    mina: { azi: minaAzi(row), max: maxZi(s), premium_max: MAX_ZI.premium, pe_raspuns: PE_RASPUNS, efort: EFORT, ...urmatorul(row) },
+    bani: one('SELECT coins FROM students WHERE id = ?', s.id)?.coins || 0,
+    magazin: { pret: MAGAZIN.pret, cuburi: MAGAZIN.cuburi, pretioase: MAGAZIN.pretioase, max_pachete: MAGAZIN.max_pachete },
     eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: G.tinutaDe(s), animal: require('./animale').companion(s) },
     prieteni,
   };
@@ -137,11 +143,20 @@ function salveaza(s, base64) {
 }
 
 // ---------- mina: întrebări verificate pe server ----------
-const asteapta = new Map(); // studentId -> { q, la }
+const asteapta = new Map(); // studentId -> { q, la, reluata }
 const coada = new Map(); // studentId -> întrebări pregătite
+const reluare = new Map(); // studentId -> { q, peste }: întrebarea greșită revine după 2 întrebări
 function intrebare(s) {
   const row = lumea(s);
   if (minaAzi(row) >= maxZi(s)) return { gata: true, mina: { azi: minaAzi(row), max: maxZi(s) } };
+  // efortul: întrebarea greșită revine puțin mai târziu, ca s-o poată repara
+  const rel = reluare.get(s.id);
+  if (rel && --rel.peste <= 0) {
+    reluare.delete(s.id);
+    asteapta.set(s.id, { q: rel.q, la: Date.now(), reluata: true });
+    const q = rel.q;
+    return { prompt: q.prompt, rostit: q.rostit || undefined, visual: q.visual, choices: q.choices, materie: q.materie, sunet: q.sunet || undefined, reluata: true, ...urmatorul(row) };
+  }
   // după o lecție: întrebările lecției
   const LJ = require('./lectie-joc');
   let x = LJ.urmatoarea(s, 'mina');
@@ -153,36 +168,63 @@ function intrebare(s) {
   }
   if (!x) throw new HttpError(503, 'Nu am găsit întrebări acum. Încearcă din nou.');
   asteapta.set(s.id, { q: x, la: Date.now() });
-  return { prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, materie: x.materie, sunet: x.sunet || undefined, lectie: x.lectie ? LJ.focus(s) : undefined };
+  return { prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, materie: x.materie, sunet: x.sunet || undefined, lectie: x.lectie ? LJ.focus(s) : undefined, ...urmatorul(row) };
 }
 
-function alegeCub(r, serie) {
-  if (serie > 0 && serie % 5 === 0) return DIAMANT;
-  if (serie > 0 && serie % 3 === 0) return AUR;
-  const tot = MINA.reduce((a, [, w]) => a + w, 0);
-  let k = r() * tot;
-  for (const [id, w] of MINA) if ((k -= w) < 0) return id;
-  return 2;
+/** Cubul de la al n-lea răspuns bun la Mină (n de la 1): ordine fixă; aur la fiecare al 10-lea, diamant la al 20-lea. */
+function cubNr(n) {
+  if (n % 20 === 0) return DIAMANT;
+  if (n % 10 === 0) return AUR;
+  return ORDINE[(n - 1) % ORDINE.length];
+}
+/** Ce sapă copilul la următorul răspuns bun și câte răspunsuri bune mai are până la aur / diamant. */
+function urmatorul(row) {
+  const tot = row.mina_tot || 0;
+  const t = cubNr(tot + 1);
+  // câte răspunsuri bune mai trebuie (cu tot cu cel care aduce aurul / diamantul)
+  return { urmator: { id: t, nume: BLOCURI[t][1] }, pana_la_aur: 10 - (tot % 10), pana_la_diamant: 20 - (tot % 20) };
 }
 
-function raspunde(s, ales, r = Math.random) {
+function raspunde(s, ales) {
   const p = asteapta.get(s.id);
   if (!p) throw new HttpError(409, 'Cere mai întâi o întrebare.');
   asteapta.delete(s.id);
   const row = lumea(s);
   const corect = Number(ales) === p.q.corect;
   let primit = null;
-  let serie = corect ? row.serie + 1 : 0;
+  let efort = 0;
   let azi = minaAzi(row);
+  let tot = row.mina_tot || 0;
   const inv = inventarDe(row);
   if (corect && azi < maxZi(s)) {
-    const t = alegeCub(r, serie);
-    inv[t] = (inv[t] || 0) + PE_RASPUNS;
-    primit = { id: t, nume: BLOCURI[t][1], n: PE_RASPUNS };
+    tot++;
+    const t = cubNr(tot);
+    efort = p.reluata ? EFORT : 0; // a reparat o greșeală: un cub în plus
+    inv[t] = (inv[t] || 0) + PE_RASPUNS + efort;
+    primit = { id: t, nume: BLOCURI[t][1], n: PE_RASPUNS + efort };
     azi++;
   }
-  run('UPDATE lumi SET inventar = ?, serie = ?, mina_zi = ?, mina_n = ? WHERE student_id = ?', JSON.stringify(inv), serie, F.ziRo(), azi, s.id);
-  return { corect, corectIndex: p.q.corect, primit, inventar: inv, serie, mina: { azi, max: maxZi(s) } };
+  // greșeala nu se pierde: întrebarea revine după alte 2 (o singură dată)
+  if (!corect && !p.reluata) reluare.set(s.id, { q: p.q, peste: 3 });
+  run('UPDATE lumi SET inventar = ?, mina_zi = ?, mina_n = ?, mina_tot = ? WHERE student_id = ?', JSON.stringify(inv), F.ziRo(), azi, tot, s.id);
+  return { corect, corectIndex: p.q.corect, primit, efort, inventar: inv, mina: { azi, max: maxZi(s), ...urmatorul({ mina_tot: tot }) } };
+}
+
+// ---------- magazinul de cuburi: cuburi pe bănuți ----------
+function cumpara(s, { tip, pachete = 1 } = {}) {
+  const t = Number(tip);
+  if (!Number.isInteger(t) || t < 1 || t > MAX_ID) throw new HttpError(400, 'Cub necunoscut.');
+  const k = Math.floor(Number(pachete) || 1);
+  if (k < 1 || k > MAGAZIN.max_pachete) throw new HttpError(400, `Poți cumpăra de la 1 la ${MAGAZIN.max_pachete} pachete deodată.`);
+  const pret = k * MAGAZIN.pret;
+  const n = k * (t === AUR || t === DIAMANT ? MAGAZIN.pretioase : MAGAZIN.cuburi);
+  const row = lumea(s);
+  const u = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', pret, s.id, pret);
+  if (!u.changes) throw new HttpError(400, `Ai nevoie de ${pret} ${pret === 1 ? 'bănuț' : 'bănuți'}. Bănuții îi câștigi din lecții și jocuri. 💰`);
+  const inv = inventarDe(row);
+  inv[t] = (inv[t] || 0) + n;
+  run("UPDATE lumi SET inventar = ?, updated_at = datetime('now') WHERE student_id = ?", JSON.stringify(inv), s.id);
+  return { primit: { id: t, nume: BLOCURI[t][1], n }, pret, inventar: inv, bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins };
 }
 
 // ---------- vizite la prieteni ----------
@@ -209,4 +251,4 @@ function inima(s, altId) {
   return { inimi: one('SELECT inimi FROM lumi WHERE student_id = ?', Number(altId)).inimi, dat_inima: true };
 }
 
-module.exports = { X, Y, Z, BLOCURI, MAX_ZI, PE_RASPUNS, lumea, inventarDe, alegeCub, genereaza, pentruCopil, salveaza, intrebare, raspunde, vizita, inima, _asteapta: asteapta };
+module.exports = { X, Y, Z, BLOCURI, MAX_ZI, PE_RASPUNS, EFORT, MAGAZIN, ORDINE, AUR, DIAMANT, lumea, inventarDe, cubNr, genereaza, pentruCopil, salveaza, intrebare, raspunde, cumpara, vizita, inima, _asteapta: asteapta, _reluare: reluare };

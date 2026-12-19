@@ -8,6 +8,12 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   (`PERIOADA_DE_TEST = true` în `server/familie.js`). La lansare: `PERIOADA_DE_TEST = false`, apoi PR în `platforma`.
   Merge și fără cod, din Render: variabila `LIMITA_ZILNICA=da` o pornește imediat.
 
+- [ ] **Testarea înainte de lansarea către publicul larg** (decis: începem imediat ce terminăm dezvoltarea, înainte de lansare).
+  În câteva clase care folosesc aplicația și câteva care nu o folosesc, cu acordul scris al părinților:
+  un test de cunoștințe la început și același tip de test după 6–8 săptămâni, pe aceeași materie.
+  Comparăm progresul celor două grupuri și urmărim ce funcții ajută cu adevărat (recapitularea, lecțiile Complete, jocurile).
+  Datele copiilor se folosesc anonimizat. Rezultatul îl folosim la școli, la minister și la părinți.
+
 ## Kooli (asistentul)
 
 - [x] **Kooli citește singur fiecare întrebare** copiilor care nu citesc (lecții, Mina, traseu, animăluțe, concurs, magazin);
@@ -21,6 +27,20 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
   Decis: îl construim noi (varianta B/C de mai jos, nu platforma gata făcută) și e un **abonament „Kooli Prieten”**
   cu limită pe zi: cu cât plătește mai mult, cu atât mai multe minute pe zi vorbește cu Kooli (de ex. 3 pachete).
   De stabilit atunci: modelul AI (Opus 5.5 sau Haiku 5.5), prețurile pachetelor, plata prin App Store / Google Play.
+
+  **Reguli obligatorii pentru Kooli Prieten (decise în urma analizei psihologice):**
+  - **Protocol pentru situațiile grave**, scris și testat împreună cu un psiholog de copii, înainte de lansare.
+    Kooli recunoaște când copilul vorbește despre abuz („tata o bate pe mama”), despre rănirea lui sau dorința de a nu mai trăi,
+    despre un străin care îi cere poze, întâlniri sau secrete. Atunci: nu continuă subiectul, îi spune blând copilului
+    că e bine că a spus și că trebuie să vorbească acum cu un adult de încredere (părinte, învățător) și îi dă
+    **Telefonul Copilului, 116 111** (gratuit); în pericol imediat, **112**. Părintele primește imediat o notificare
+    în zona părintelui (fără să fie arătat copilului ca „pârâre”). Răspunsurile din protocol sunt fixe, scrise de om,
+    nu generate de AI. Lista de situații și cuvinte-cheie se revizuiește periodic cu psihologul.
+  - **Fără memorie emoțională**: Kooli nu ține minte nimic despre sentimentele, familia sau secretele copilului de la o
+    conversație la alta (doar prenumele și clasa, pentru lecții). Nu spune „mi-a fost dor de tine”, „sunt cel mai bun
+    prieten al tău” și nu cere să fie ținut ceva secret față de părinți.
+  - **Părintele vede tot**: în zona părintelui (cu PIN) apare textul tuturor conversațiilor copilului cu Kooli.
+    Vocea copilului nu se înregistrează și nu se păstrează.
 
 ### Evaluare: Kooli prieten care vorbește
 Cum ar funcționa: ții apăsat pe 🎤 în bula lui Kooli, vorbești, dai drumul. Telefonul transformă vorbirea în text,

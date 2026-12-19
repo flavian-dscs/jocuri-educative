@@ -10,6 +10,7 @@ const { createApp, ensureSuperadmin } = require('../server/index');
 const { one, run } = require('../server/db');
 const C = require('../server/comunitate');
 const F = require('../server/familie');
+const SC = require('../server/setari-copil');
 
 test('prieteni, reacții, ligă și provocări', async () => {
   ensureSuperadmin();
@@ -81,9 +82,12 @@ test('prieteni, reacții, ligă și provocări', async () => {
     assert.equal(dd.primite[0].de_la.nume, 'Ana-Maria');
     assert.equal((await tata('GET', `/copii/${dan.id}/comunitate`)).body.reactii_noi, 0, 'se marchează ca văzute');
 
-    // liga: intră cine câștigă XP în săptămână
+    // liga: oprită implicit; fără acordul părintelui copilul nu intră în nicio grupă
     assert.equal(d.liga.inscris, false);
+    assert.equal(d.liga.pornita, false);
     assert.equal(d.liga.nume, 'Bronz');
+    assert.equal(d.prieteni[0].serie, undefined, 'prietenii nu văd seria/zilele celuilalt');
+    assert.deepEqual(d.saptamana, { zile: 0, tinta: 3, reusite: 0 });
     const lectie = async (sesiune, copil, ok = 9) => {
       const dr = (await sesiune('GET', `/copii/${copil.id}/drum`)).body;
       const l = dr.materii[0].unitati.flatMap((u) => u.lectii).find((x) => !x.blocata && !x.parcursa) || dr.materii[0].unitati[0].lectii[0];
@@ -91,9 +95,23 @@ test('prieteni, reacții, ligă și provocări', async () => {
       return (await sesiune('POST', `/copii/${copil.id}/lectie/${l.id}/gata`, { answers: rasp, sec: 30 })).body;
     };
     await lectie(mama, ana);
+    d = (await mama('GET', `/copii/${ana.id}/comunitate`)).body;
+    assert.equal(d.liga.inscris, false, 'fără liga pornită nu intră în grupă');
+    assert.equal(one('SELECT COUNT(*) AS n FROM liga_membri WHERE student_id = ?', ana.id).n, 0);
+    assert.equal(d.record.acum.lectii, 1, 'săptămâna se socotește și fără ligă');
+    assert.equal(d.record.cea_mai_buna, null);
+    assert.deepEqual(d.impreuna, { lectii: 1, tinta: 9, copii: 3 });
+    assert.deepEqual(d.saptamana, { zile: 1, tinta: 3, reusite: 0 });
+    // părinții pornesc liga din ⚙️ Setări
+    SC.salveaza(ana.id, { liga: 1 });
+    SC.salveaza(dan.id, { liga: 1 });
     await lectie(mama, ana);
     await lectie(tata, dan);
     d = (await mama('GET', `/copii/${ana.id}/comunitate`)).body;
+    assert.equal(d.liga.pornita, true);
+    assert.equal(d.liga.fara_coborare, true, 'clasa a II-a: fără retrogradare');
+    assert.equal(d.liga.coboara, 0);
+    assert.equal(d.impreuna.lectii, 3);
     assert.equal(d.liga.inscris, true);
     assert.equal(d.liga.membri.length, 2, 'Ana și Dan, în aceeași grupă (clasa a II-a, Bronz)');
     assert.equal(d.liga.membri[0].eu, true);
@@ -127,8 +145,13 @@ test('prieteni, reacții, ligă și provocări', async () => {
 
     // grupele: cel mult 20, separate pe clasă și ligă
     zi('2027-01-12');
+    // Ana are acum un record: săptămâna trecută
+    d = (await mama('GET', `/copii/${ana.id}/comunitate`)).body;
+    assert.equal(d.record.cea_mai_buna.lectii, 2);
+    assert.equal(d.record.cea_mai_buna.saptamana, '2027-01-04');
     const copii = [];
     for (let i = 0; i < 22; i++) copii.push(F.copilNou(one("SELECT id FROM parents WHERE email = 'tata@ex.ro'").id, { first_name: `Copil${i}`, grade: 3, gender: 'M' }));
+    copii.forEach((c) => SC.salveaza(c.id, { liga: 1 }));
     copii.forEach((c) => C.adaugaXp(c, 10 + c.id));
     const grupe = new Set(copii.map((c) => one('SELECT grupa FROM liga_membri WHERE student_id = ? AND saptamana = ?', c.id, C.saptamana()).grupa));
     assert.equal(grupe.size, 2);
@@ -138,6 +161,38 @@ test('prieteni, reacții, ligă și provocări', async () => {
     const mari = one('SELECT grupa FROM liga_membri WHERE student_id = ?', copii[0].id).grupa;
     const urca = one("SELECT COUNT(*) AS n FROM liga_membri WHERE grupa = ? AND rezultat = 'urca'", mari).n;
     assert.equal(urca, 5);
+
+    // în Argint: la clasa a III-a ultimii 3 coboară, la clasa a II-a nu coboară nimeni
+    zi('2027-01-19');
+    const parinte = one("SELECT id FROM parents WHERE email = 'tata@ex.ro'").id;
+    const grupaDe = (grade) => {
+      const l = [];
+      for (let i = 0; i < 9; i++) l.push(F.copilNou(parinte, { first_name: `G${grade}x${i}`, grade, gender: 'F' }));
+      for (const c of l) {
+        run('UPDATE students SET liga = 1 WHERE id = ?', c.id);
+        SC.salveaza(c.id, { liga: 1 });
+        C.adaugaXp(c, 5 + l.indexOf(c));
+      }
+      return l;
+    };
+    const mici = grupaDe(2);
+    const mari3 = grupaDe(3);
+    // un copil fără ligă pornită nu intră deloc
+    const faraLiga = F.copilNou(parinte, { first_name: 'Fara', grade: 3, gender: 'F' });
+    C.adaugaXp(faraLiga, 500);
+    assert.equal(one('SELECT COUNT(*) AS n FROM liga_membri WHERE student_id = ?', faraLiga.id).n, 0);
+    // părintele oprește liga în timpul săptămânii: copilul iese din clasamentul grupei
+    SC.salveaza(mari3[8].id, { liga: 0 });
+    zi('2027-01-25');
+    C.incheie();
+    const rez = (l) => l.map((c) => one('SELECT rezultat FROM liga_membri WHERE student_id = ? AND saptamana = ?', c.id, '2027-01-18').rezultat);
+    assert.equal(rez(mici).filter((x) => x === 'coboara').length, 0, 'clasa a II-a: nu coboară nimeni');
+    assert.equal(rez(mici).filter((x) => x === 'urca').length, 5);
+    const r3 = rez(mari3);
+    assert.equal(r3[8], null, 'cine a oprit liga nu mai e în clasament');
+    assert.equal(r3.filter((x) => x === 'coboara').length, 3, 'clasa a III-a: ultimii 3 coboară');
+    assert.equal(one('SELECT liga FROM students WHERE id = ?', mari3[8].id).liga, 1, 'nivelul lui rămâne');
+    assert.equal(one("SELECT COUNT(*) AS n FROM insigne WHERE student_id = ? AND cod = 'liga-1'", mari3[8].id).n, 0);
 
     // părintele scoate un prieten
     await mama('POST', '/prieteni/sterge', { copil: ana.id, prieten: dan.id });

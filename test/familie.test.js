@@ -80,6 +80,19 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.equal(r.body.reusita, false, '5 din 10 nu ajunge');
     assert.equal(r.body.prima, false);
     assert.equal(r.body.coins, 0);
+    // pragul: 8 din 10 (7 nu ajung)
+    assert.equal(F.PRAG_LECTIE, 8);
+    assert.equal((await p('GET', `/copii/${ana.id}/drum`)).body.prag, 8);
+    r = await p('POST', `/copii/${ana.id}/lectie/${mate[0].id}/gata`, { answers: rasp(mate[0].id, 7), sec: 0 });
+    assert.equal(r.body.reusita, false, '7 din 10 nu ajung');
+    // răspunsul scris la tastatură: serverul îl verifică singur, fără să conteze spațiile, punctele sau zerourile din față
+    const scrise = rasp(mate[0].id, 0).map((x, k) => ({ ...x, answer: k < 3 ? '1 000' : '25', scris: ['1000', '1.000', '01 000', '25', ' 25 ', '025', '26', 'abc', '', '250'][k], correct: k === 6 }));
+    r = await p('POST', `/copii/${ana.id}/lectie/${mate[0].id}/gata`, { answers: scrise, sec: 0 });
+    assert.equal(r.body.correct, 6, '1000 = 1 000 = 1.000 = 01 000, 25 = 025; 26, abc, gol și 250 nu (chiar dacă clientul zice „corect”)');
+    assert.equal(r.body.reusita, false);
+    assert.equal(one("SELECT COUNT(*) AS n FROM answers WHERE student_id = ? AND answer IN ('1 000', '25') AND correct = 1", ana.id).n, 6);
+    r = await p('POST', `/copii/${ana.id}/lectie/${mate[0].id}/start`, {});
+    assert.ok(r.body.greseli.includes(`${mate[0].id} întrebarea 9`), 'întrebările greșite recent vin la start');
     r = await p('POST', `/copii/${ana.id}/lectie/${mate[0].id}/gata`, { answers: rasp(mate[0].id, 8), sec: 120 });
     assert.equal(r.body.reusita, true);
     assert.equal(r.body.prima, true);
@@ -111,6 +124,30 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.equal(d.premium, true);
     assert.equal(d.ramas, null);
     assert.equal((await p('POST', `/copii/${ana.id}/lectie/${mate[1].id}/start`, {})).status, 200);
+
+    // limita pusă de părinte (A5): se aplică și la Premium; 0 = fără limită
+    const SC = require('../server/setari-copil');
+    const copilEu = async () => (await p('GET', '/eu')).body.copii.find((x) => x.id === ana.id);
+    assert.equal((await copilEu()).limita_sec, null, 'Premium fără limită pusă');
+    let timpInainte = F.timpAzi(ana.id);
+    await p('POST', `/copii/${ana.id}/joc/timp`, { sec: 20 });
+    assert.equal(F.timpAzi(ana.id), timpInainte, 'Premium fără limită: timpul din jocuri nu se numără');
+    SC.salveaza(ana.id, { limita_min: 30 });
+    assert.equal(F.limitaSec(ana.id), 1800);
+    assert.equal(F.ramas(ana.id), Math.max(0, 1800 - F.timpAzi(ana.id)));
+    assert.equal((await copilEu()).limita_sec, 1800);
+    timpInainte = F.timpAzi(ana.id);
+    await p('POST', `/copii/${ana.id}/joc/timp`, { sec: 20 });
+    assert.ok(F.timpAzi(ana.id) > timpInainte, 'Premium cu limită pusă: și jocurile intră în timp');
+    run('UPDATE timp_zi SET sec = ? WHERE student_id = ? AND day = ?', 1800, ana.id, F.ziRo());
+    assert.equal((await p('GET', `/copii/${ana.id}/drum`)).body.ramas, 0);
+    assert.equal((await p('POST', `/copii/${ana.id}/lectie/${mate[1].id}/start`, {})).status, 429, 'limita părintelui oprește și la Premium');
+    SC.salveaza(ana.id, { limita_min: 0 });
+    assert.equal(F.ramas(ana.id), null, '0 = fără limită');
+    assert.equal((await copilEu()).limita_sec, null);
+    assert.equal((await p('POST', `/copii/${ana.id}/lectie/${mate[1].id}/start`, {})).status, 200);
+    SC.salveaza(ana.id, { limita_min: 'implicit' });
+    assert.equal(F.ramas(ana.id), null, 'implicit la Premium: fără limită');
     r = await p('POST', `/copii/${ana.id}/deblocheaza`, { lesson: lm[5].id });
     assert.equal(r.status, 200);
     lm = r.body.materii[0].unitati.flatMap((u) => u.lectii);
@@ -192,5 +229,44 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.ok(!all("SELECT * FROM organizations WHERE type != 'familie'").some((o) => o.name.startsWith('Familii')));
   } finally {
     server.close();
+  }
+});
+
+test('limita pe zi: cea pusă de părinte se aplică și la Premium și în perioada de test; 0 = fără limită', () => {
+  const SC = require('../server/setari-copil');
+  const parinte = Number(run("INSERT INTO parents (email) VALUES ('limita@ex.ro')").lastInsertRowid);
+  const s = F.copilNou(parinte, { first_name: 'Lia', grade: 1, gender: 'F' });
+  const vechi = process.env.LIMITA_ZILNICA;
+  try {
+    // contul gratuit, limita pornită: limita contului
+    process.env.LIMITA_ZILNICA = 'da';
+    assert.equal(F.limitaSec(s.id), F.LIMITA_SEC);
+    assert.equal(F.ramas(s.id), F.LIMITA_SEC);
+    // perioada de test (limita oprită): fără limită, dar limita pusă de părinte se aplică
+    process.env.LIMITA_ZILNICA = 'nu';
+    assert.equal(F.ramas(s.id), null);
+    SC.salveaza(s.id, { limita_min: 10 });
+    assert.equal(F.limitaSec(s.id), 600);
+    F.adaugaTimp(s.id, 200);
+    assert.equal(F.ramas(s.id), 400);
+    F.adaugaTimp(s.id, 500);
+    assert.equal(F.ramas(s.id), 0, 'nu coboară sub 0');
+    // Premium: limita pusă de părinte se aplică; „implicit” = fără limită
+    run('UPDATE parents SET premium_until = ? WHERE id = ?', new Date(Date.now() + 864e5).toISOString(), parinte);
+    SC.salveaza(s.id, { limita_min: 45 });
+    assert.equal(F.ramas(s.id), 45 * 60 - 700);
+    assert.equal(F.ramas(s.id, true), 45 * 60 - 700, 'și când premium e dat de apelant');
+    SC.salveaza(s.id, { limita_min: 0 });
+    assert.equal(F.limitaSec(s.id), null, '0 = fără limită');
+    assert.equal(F.ramas(s.id), null);
+    SC.salveaza(s.id, { limita_min: 'implicit' });
+    assert.equal(F.ramas(s.id), null);
+    process.env.LIMITA_ZILNICA = 'da';
+    assert.equal(F.ramas(s.id), null, 'Premium fără limită pusă');
+    assert.equal(F.limitaSec(s.id, false), F.LIMITA_SEC, 'fără Premium: limita contului');
+    assert.equal(F.ramas(s.id, false), 0, 'cele 700 s de azi depășesc limita contului');
+  } finally {
+    if (vechi === undefined) delete process.env.LIMITA_ZILNICA;
+    else process.env.LIMITA_ZILNICA = vechi;
   }
 });

@@ -85,8 +85,8 @@ async function mementouri() {
   for (const r of rows) {
     run('UPDATE family_children SET memento_la = ? WHERE parent_id = ? AND student_id = ?', zi, r.parent_id, r.student_id);
     if (F.timpAzi(r.student_id) > 0) continue; // a învățat deja azi
-    const serie = F.zileLaRand(r.student_id);
-    const body = serie >= 2 ? `Ai ${serie} zile la rând 🔥 Nu-ți pierde seria: o lecție de 5 minute și gata!` : 'Harta te așteaptă! O lecție de 5 minute și mai faci un pas. 🗺️';
+    // mesaj blând: fără „nu-ți pierde seria”; doar când mai lipsește o zi până la ținta săptămânii
+    const body = F.zileSaptamana(r.student_id) === F.TINTA_ZILE - 1 ? 'Încă o zi și ajungi la ținta săptămânii! 🎯 O lecție de 5 minute și gata.' : 'Harta te așteaptă! O lecție de 5 minute și mai faci un pas. 🗺️';
     trimise += await laParinte(r.parent_id, { title: `🦉 ${r.first_name}, e timpul pentru o lecție!`, body, tag: `memento-${r.student_id}` });
   }
   return trimise;

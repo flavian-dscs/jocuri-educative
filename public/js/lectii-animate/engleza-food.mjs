@@ -17,7 +17,7 @@ export const PASI = [
   { c: 'C', poza: 'bucuros', t: 'Vreau să-mi prezint și eu prietenii!' },
   { cap: 1, c: 'B', poza: 'arata', t: 'Uite un băiat. Arătăm spre el și spunem: This is Tom!', s: { obiecte: [TOM], creta: ['This is Tom.'], cretaY: 290 } },
   { c: 'B', poza: 'arata', t: 'Și uite o fată: This is Ana!', s: { obiecte: [TOM, ANA], creta: ['This is Ana.'], cretaY: 290 } },
-  { c: 'B', q: { text: '👧 Cum o prezinți pe Ana?', rostit: 'Cum o prezinți pe Ana?', var: ['This is Ana.', 'This is Tom.', 'Hello, Tom.'], corect: 'This is Ana.', bine: 'Yes! This is Ana.', rau: 'Arătăm spre ea și spunem: This is Ana.' }, s: { obiecte: cu([TOM, ANA], 'ana', { lumina: true }) } },
+  { c: 'B', q: { text: '👧 Cum o prezinți pe Ana?', rostit: 'Cum o prezinți pe Ana?', var: ['This is Ana.', 'This is Tom.', 'Hello, Tom.'], corect: 'This is Ana.', bine: 'Yes! This is Ana.', rau: 'Arătăm spre ea și spunem: This is Ana.' }, s: { creta: [], obiecte: cu([TOM, ANA], 'ana', { lumina: true }) } },
   { cap: 2, c: 'B', poza: 'arata', t: 'Acum spunem câți ani are. Tom are șapte ani: He is seven.', s: { obiecte: [TOM, { k: 'n7', w: '7', box: true, m: 40, x: 180, y: 270 }], creta: [] } },
   { c: 'B', poza: 'arata', t: 'Pentru o fată spunem She. Ana are opt ani: She is eight.', s: { obiecte: [TOM, ANA, { k: 'n7', w: '7', box: true, m: 40, x: 180, y: 270 }, { k: 'n8', w: '8', box: true, m: 40, x: 444, y: 270 }] } },
   { c: 'B', q: { text: 'Pentru Tom spunem…', rostit: 'Pentru Tom spunem He sau She?', var: ['He', 'She'], corect: 'He', bine: 'Very good! Tom este băiat: He.', rau: 'Pentru un băiat spunem He, pentru o fată spunem She.' }, s: { obiecte: cu([TOM, ANA], 'tom', { lumina: true }) } },

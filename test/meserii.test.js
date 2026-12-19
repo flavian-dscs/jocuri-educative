@@ -120,7 +120,16 @@ test('tura de lucru: stele, bănuți, uniforma', async () => {
     assert.equal(r.rezultat.titlu, 'Legendă');
     assert.equal(r.rezultat.bani_nivel, Me.BANI_NIVEL + Me.BANI_NIVEL_10);
     assert.ok(one("SELECT 1 AS x FROM insigne WHERE student_id = ? AND cod = 'meserie-pompier-n10'", c.id));
+    // fără cronometru (A3): la pregătitoare, implicit nicio limită pe sarcină
+    assert.equal((await p('POST', `/copii/${c.id}/meserii/start`, { meserie: 'pompier', nivel: 10 })).body.sec, 0);
+    d = (await p('GET', `/copii/${c.id}/meserii`)).body;
+    assert.equal(d.fara_timp, true);
+    assert.ok(d.nivele.every((n) => n.sec === 0));
+    // părintele pornește cronometrul: de la nivelul 4 există timp pe sarcină
+    require('../server/setari-copil').salveaza(c.id, { fara_timp: 0 });
     assert.ok((await p('POST', `/copii/${c.id}/meserii/start`, { meserie: 'pompier', nivel: 10 })).body.sec > 0);
+    assert.equal((await p('GET', `/copii/${c.id}/meserii`)).body.fara_timp, false);
+    require('../server/setari-copil').salveaza(c.id, { fara_timp: 'auto' });
     // plafonul de bănuți pe zi
     for (let k = 0; k < Me.BANUTI.ture_pe_zi; k++) r = await perfecta('doctor');
     assert.equal(r.rezultat.bani, 0);
