@@ -970,25 +970,25 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Gimnastica de înviorare: complexul meu zilnic <sub>`2-educatie-fizica-gimnastica-de-inviorare`</sub> → 🎬 `cl2-sport-inviorare` 🚀
 - [x] Respirația, încălzirea și odihna activă <sub>`2-educatie-fizica-respiratie-efort-odihna`</sub> → 🎬 `sport-sanatate`
 - [x] Călirea corpului și protecția față de soare <sub>`2-educatie-fizica-calirea-protectia-solara`</sub> → 🎬 `cl2-sport-calire-soare` 🚀
-- [x] Igiena în sport și ajutorul reciproc în exerciții <sub>`2-educatie-fizica-igiena-ajutor-reciproc`</sub> → 🎬 `cl2-sport-igiena-ajutor`
+- [x] Igiena în sport și ajutorul reciproc în exerciții <sub>`2-educatie-fizica-igiena-ajutor-reciproc`</sub> → 🎬 `cl2-sport-igiena-ajutor` 🚀
 
 **Deprinderi de locomoție, manipulare și stabilitate**
 
-- [x] Alergare șerpuită și peste obstacole; săritura la coardă <sub>`2-educatie-fizica-alergare-sarituri-coarda`</sub> → 🎬 `cl2-sport-alergare-coarda`
-- [x] Parcursul aplicativ: echilibru, escaladare, cățărare, tracțiune–împingere <sub>`2-educatie-fizica-parcurs-aplicativ`</sub> → 🎬 `cl2-sport-parcurs-aplicativ`
-- [x] Mingea: aruncare, voleibolare, ricoșare, prindere cu o mână <sub>`2-educatie-fizica-mingea-manipulare`</sub> → 🎬 `cl2-sport-mingea`
+- [x] Alergare șerpuită și peste obstacole; săritura la coardă <sub>`2-educatie-fizica-alergare-sarituri-coarda`</sub> → 🎬 `cl2-sport-alergare-coarda` 🚀
+- [x] Parcursul aplicativ: echilibru, escaladare, cățărare, tracțiune–împingere <sub>`2-educatie-fizica-parcurs-aplicativ`</sub> → 🎬 `cl2-sport-parcurs-aplicativ` 🚀
+- [x] Mingea: aruncare, voleibolare, ricoșare, prindere cu o mână <sub>`2-educatie-fizica-mingea-manipulare`</sub> → 🎬 `cl2-sport-mingea` 🚀
 
 **Sporturi**
 
-- [x] Atletism: rezistență, start din picioare, aruncarea mingii de oină <sub>`2-educatie-fizica-atletism`</sub> → 🎬 `cl2-sport-atletism`
-- [x] Gimnastică acrobatică: rulări și rostogolirea înainte <sub>`2-educatie-fizica-gimnastica-acrobatica`</sub> → 🎬 `cl2-sport-acrobatica`
-- [x] Gimnastică aerobică, ritmică, euritmie și dans <sub>`2-educatie-fizica-aerobica-dans-euritmie`</sub> → 🎬 `cl2-sport-aerobica-dans`
-- [x] Jocuri sportive: minifotbal, minibaschet, minihandbal, badminton, tenis – reguli <sub>`2-educatie-fizica-jocuri-sportive`</sub> → 🎬 `cl2-sport-jocuri-sportive`
-- [x] Sporturile anotimpurilor: schi, patinaj, înot, sanie, șah <sub>`2-educatie-fizica-sporturile-anotimpurilor`</sub> → 🎬 `cl2-sport-anotimpuri`
+- [x] Atletism: rezistență, start din picioare, aruncarea mingii de oină <sub>`2-educatie-fizica-atletism`</sub> → 🎬 `cl2-sport-atletism` 🚀
+- [x] Gimnastică acrobatică: rulări și rostogolirea înainte <sub>`2-educatie-fizica-gimnastica-acrobatica`</sub> → 🎬 `cl2-sport-acrobatica` 🚀
+- [x] Gimnastică aerobică, ritmică, euritmie și dans <sub>`2-educatie-fizica-aerobica-dans-euritmie`</sub> → 🎬 `cl2-sport-aerobica-dans` 🚀
+- [x] Jocuri sportive: minifotbal, minibaschet, minihandbal, badminton, tenis – reguli <sub>`2-educatie-fizica-jocuri-sportive`</sub> → 🎬 `cl2-sport-jocuri-sportive` 🚀
+- [x] Sporturile anotimpurilor: schi, patinaj, înot, sanie, șah <sub>`2-educatie-fizica-sporturile-anotimpurilor`</sub> → 🎬 `cl2-sport-anotimpuri` 🚀
 
 **Echipa**
 
-- [x] În echipă: comunicăm, decidem, felicităm învingătorii <sub>`2-educatie-fizica-echipa-decizii-emotii`</sub> → 🎬 `cl2-sport-echipa`
+- [x] În echipă: comunicăm, decidem, felicităm învingătorii <sub>`2-educatie-fizica-echipa-decizii-emotii`</sub> → 🎬 `cl2-sport-echipa` 🚀
 
 ### Clasa a III-a · Limba și literatura română
 
