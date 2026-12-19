@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**799 din 1308 lecții din programă au lecție animată publicată (61%).**
+**801 din 1308 lecții din programă au lecție animată publicată (61%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -16,7 +16,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [46/46](#clasa-a-iv-a-matematica) | 89/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [24/24](#clasa-a-iv-a-stiinte-ale-naturii) | 45/45 |
-| Istorie |  |  |  |  | [8/27](#clasa-a-iv-a-istorie) | 8/27 |
+| Istorie |  |  |  |  | [10/27](#clasa-a-iv-a-istorie) | 10/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
 | Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [8/8](#clasa-i-dezvoltare-personala) | [8/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 32/32 |
@@ -1586,12 +1586,12 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Istorie
 
-8/27 gata · 2 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
+10/27 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
 
 **Noțiuni introductive**
 
-- [ ] 🟡 Trecut și prezent: deceniu, secol, mileniu, epocă istorică. Axa timpului <sub>`4-istorie-timpul-istoric`</sub> → 🎬 `cl4-timpul-istoric`
-- [ ] 🟡 Spațiul istoric și sursele istorice: harta, documente, obiecte, muzee <sub>`4-istorie-spatiul-surse-istorice`</sub> → 🎬 `cl4-surse-istorice`
+- [x] Trecut și prezent: deceniu, secol, mileniu, epocă istorică. Axa timpului <sub>`4-istorie-timpul-istoric`</sub> → 🎬 `cl4-timpul-istoric` 🚀
+- [x] Spațiul istoric și sursele istorice: harta, documente, obiecte, muzee <sub>`4-istorie-spatiul-surse-istorice`</sub> → 🎬 `cl4-surse-istorice` 🚀
 
 **Familia și comunitatea**
 
@@ -3414,10 +3414,12 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-soarele-zi-noapte`
 - `cl4-solicitari`
 - `cl4-subiect-predicat`
+- `cl4-surse-istorice`
 - `cl4-text-si-tabel`
 - `cl4-textul-narativ`
 - `cl4-textul-si-viata-mea`
 - `cl4-timp-transformari`
+- `cl4-timpul-istoric`
 - `cl4-timpul`
 - `cl4-tipuri-unghiuri`
 - `cl4-traditii-eroi`

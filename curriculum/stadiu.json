@@ -4889,7 +4889,7 @@
       {
        "id": "4-istorie-timpul-istoric",
        "titlu": "Trecut și prezent: deceniu, secol, mileniu, epocă istorică. Axa timpului",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-timpul-istoric"
        ]
@@ -4897,7 +4897,7 @@
       {
        "id": "4-istorie-spatiul-surse-istorice",
        "titlu": "Spațiul istoric și sursele istorice: harta, documente, obiecte, muzee",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-surse-istorice"
        ]
@@ -5108,8 +5108,8 @@
     }
    ],
    "total": 27,
-   "gata": 8,
-   "lucru": 2
+   "gata": 10,
+   "lucru": 0
   },
   {
    "clasa": 4,
