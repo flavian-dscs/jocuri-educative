@@ -13,7 +13,7 @@ export const PASI = [
   { c: 'C', poza: 'gandeste', t: 'Cât timp îl țin?' },
   { c: 'B', poza: 'bucuros', t: 'La început două-trei secunde, numărate în gând. Cu timpul, mai mult. Contează să stai liniștit și drept, nu să te clatini.' },
   { cap: 1, c: 'B', poza: 'arata', t: 'Cumpăna pe un picior: stăm pe un picior, aplecăm trunchiul înainte și ridicăm celălalt picior întins, înapoi, până când trunchiul și piciorul ajung pe aceeași linie. Brațele stau lateral, ca aripile unui avion.', s: { obiecte: [{ k: 'cump', e: '✈️', x: 312, y: 150, m: 110, l: 'cumpăna' }] } },
-  { c: 'B', poza: 'arata', t: 'Acasă o exersăm lângă un perete, cu o mână sprijinită de el. Privim un punct fix pe podea, puțin în față, și strângem mușchii abdomenului.' },
+  { c: 'B', poza: 'arata', t: 'Cumpăna întreagă o facem doar la sală, cu profesorul. Acasă exersăm doar statul într-un picior, lângă un perete, cu o mână sprijinită de el. Privim un punct fix pe podea, puțin în față, și strângem mușchii abdomenului.' },
   { c: 'B', q: { text: 'Cum arată cumpăna pe un picior?', var: ['ca un avion', 'ca o minge', 'ca un arc'], corect: 'ca un avion', bine: 'Bravo! Trunchiul și piciorul ridicat fac o linie, iar brațele sunt aripile.', rau: 'La cumpănă, trunchiul și piciorul întins înapoi fac o linie, iar brațele stau lateral, ca la un avion.' } },
   { c: 'B', poza: 'arata', t: 'Semisfoara: pe saltea, un picior e întins înainte, iar celălalt e îndoit înapoi. Coborâm încet, cu palmele pe saltea, de o parte și de alta, doar până unde nu doare.', s: { obiecte: [{ k: 'semi', e: '🧘', x: 312, y: 150, m: 110, l: 'semisfoara' }] } },
   { c: 'B', poza: 'arata', t: 'Întinderea se face lent, fără arcuiri și fără ca un coleg să ne apese. Mușchii se lungesc puțin câte puțin, de la o oră la alta.' },
@@ -36,7 +36,7 @@ export function exercitii() {
     e('Un element pe care îl ținem nemișcat câteva secunde este...', null, 'static', ['dinamic', 'rapid']),
     e('🕯️ Stând pe omoplați se mai numește...', 'Cum se mai numește elementul stând pe omoplați?', 'lumânarea', ['podul', 'cumpăna']),
     e('La lumânare, capul stă...', null, 'drept', ['întors într-o parte', 'pe spate']),
-    e('Acasă exersăm cumpăna...', null, 'lângă perete', ['pe pat', 'pe masă']),
+    e('Acasă exersăm echilibrul...', null, 'lângă perete', ['pe pat', 'pe masă']),
     e('La semisfoară coborâm până unde...', null, 'nu doare', ['ne apasă colegul', 'atingem tavanul']),
     e('La podul de jos, degetele de la mâini privesc spre...', null, 'umeri', ['picioare', 'tavan']),
   ];

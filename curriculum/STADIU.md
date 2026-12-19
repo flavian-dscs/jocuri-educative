@@ -1318,44 +1318,44 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Organizarea lecției de educație fizică**
 
-- [x] Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană <sub>`3-educatie-fizica-formatii-aliniere`</sub> → 🎬 `cl3-sport-formatii-aliniere`
-- [x] Comenzile lecției: „Drepți!”, „Pe loc repaus!”, raportul, întoarcerile și coloana de gimnastică <sub>`3-educatie-fizica-comenzi-drepti-repaus`</sub> → 🎬 `cl3-sport-comenzi-drepti-repaus`
+- [x] Formații de adunare: în linie, în cerc, în semicerc; alinierea în linie și în coloană <sub>`3-educatie-fizica-formatii-aliniere`</sub> → 🎬 `cl3-sport-formatii-aliniere` 🚀
+- [x] Comenzile lecției: „Drepți!”, „Pe loc repaus!”, raportul, întoarcerile și coloana de gimnastică <sub>`3-educatie-fizica-comenzi-drepti-repaus`</sub> → 🎬 `cl3-sport-comenzi-drepti-repaus` 🚀
 
 **Igiena și pregătirea pentru efort**
 
-- [x] Echipamentul sportiv și trusa de igienă personală <sub>`3-educatie-fizica-trusa-igiena-echipament`</sub> → 🎬 `cl3-sport-trusa-igiena-echipament`
-- [x] Igiena înainte, în timpul și după ora de sport (corpul, materialele, sala) <sub>`3-educatie-fizica-igiena-inainte-dupa-efort`</sub> → 🎬 `cl3-sport-igiena-inainte-dupa-efort`
+- [x] Echipamentul sportiv și trusa de igienă personală <sub>`3-educatie-fizica-trusa-igiena-echipament`</sub> → 🎬 `cl3-sport-trusa-igiena-echipament` 🚀
+- [x] Igiena înainte, în timpul și după ora de sport (corpul, materialele, sala) <sub>`3-educatie-fizica-igiena-inainte-dupa-efort`</sub> → 🎬 `cl3-sport-igiena-inainte-dupa-efort` 🚀
 - [x] Soarele, aerul și apa: călirea organismului și echiparea după vreme <sub>`3-educatie-fizica-calirea-organismului`</sub> → 🎬 `cl3-sport-calirea-organismului`
-- [x] Încălzirea și respirația în efort <sub>`3-educatie-fizica-incalzirea-respiratia`</sub> → 🎬 `cl3-sport-incalzirea-respiratia`
+- [x] Încălzirea și respirația în efort <sub>`3-educatie-fizica-incalzirea-respiratia`</sub> → 🎬 `cl3-sport-incalzirea-respiratia` 🚀
 
 **Corpul meu: postură și dezvoltare armonioasă**
 
-- [x] Postura corectă: pozițiile de bază (stând, stând depărtat, pe genunchi, așezat, culcat) și abaterile de la ea <sub>`3-educatie-fizica-postura-corecta`</sub> → 🎬 `cl3-sport-postura-corecta`
+- [x] Postura corectă: pozițiile de bază (stând, stând depărtat, pe genunchi, așezat, culcat) și abaterile de la ea <sub>`3-educatie-fizica-postura-corecta`</sub> → 🎬 `cl3-sport-postura-corecta` 🚀
 - [x] Exerciții corective și gimnastica de înviorare de fiecare zi <sub>`3-educatie-fizica-exercitii-corective-inviorare`</sub> → 🎬 `cl3-sport-exercitii-corective-inviorare`
 - [x] Jurnalul meu de sănătate: înălțimea, greutatea, pulsul și respirația <sub>`3-educatie-fizica-jurnalul-personal`</sub> → 🎬 `cl3-sport-jurnalul-personal`
 
 **Calitățile motrice**
 
 - [x] Viteza: de reacție, de execuție și de deplasare <sub>`3-educatie-fizica-viteza`</sub> → 🎬 `cl3-sport-viteza`
-- [x] Îndemânarea: coordonare, ambidextrie, echilibru <sub>`3-educatie-fizica-indemanarea-echilibrul`</sub> → 🎬 `cl3-sport-indemanarea-echilibrul`
+- [x] Îndemânarea: coordonare, ambidextrie, echilibru <sub>`3-educatie-fizica-indemanarea-echilibrul`</sub> → 🎬 `cl3-sport-indemanarea-echilibrul` 🚀
 - [x] Forța, rezistența și mobilitatea corpului <sub>`3-educatie-fizica-forta-rezistenta-mobilitatea`</sub> → 🎬 `cl3-sport-forta-rezistenta-mobilitatea`
 
 **Deprinderile motrice fundamentale**
 
-- [x] Mersul, alergarea și săritura: variante corecte <sub>`3-educatie-fizica-mers-alergare-saritura`</sub> → 🎬 `cl3-sport-mers-alergare-saritura`
-- [x] Escaladarea, cățărarea și târârea în siguranță <sub>`3-educatie-fizica-escaladare-catarare-tarare`</sub> → 🎬 `cl3-sport-escaladare-catarare-tarare`
+- [x] Mersul, alergarea și săritura: variante corecte <sub>`3-educatie-fizica-mers-alergare-saritura`</sub> → 🎬 `cl3-sport-mers-alergare-saritura` 🚀
+- [x] Escaladarea, cățărarea și târârea în siguranță <sub>`3-educatie-fizica-escaladare-catarare-tarare`</sub> → 🎬 `cl3-sport-escaladare-catarare-tarare` 🚀
 - [x] Aruncarea, lovirea și prinderea obiectelor <sub>`3-educatie-fizica-aruncare-prindere`</sub> → 🎬 `cl3-sport-aruncare-lovire-prindere`
 - [x] Parcursuri aplicative și ștafete pe echipe <sub>`3-educatie-fizica-parcursuri-stafete`</sub> → 🎬 `cl3-sport-stafete-pe-echipe`
 
 **Atletism**
 
-- [x] Școala alergării: alergarea de viteză cu start din picioare și alergarea de rezistență <sub>`3-educatie-fizica-atletism-alergare`</sub> → 🎬 `cl3-sport-scoala-alergarii`
+- [x] Școala alergării: alergarea de viteză cu start din picioare și alergarea de rezistență <sub>`3-educatie-fizica-atletism-alergare`</sub> → 🎬 `cl3-sport-scoala-alergarii` 🚀
 - [x] Săritura în lungime cu elan (procedeul ghemuit) și aruncarea mingii de oină <sub>`3-educatie-fizica-atletism-saritura-aruncare`</sub> → 🎬 `cl3-sport-saritura-lungime-oina`
 
 **Gimnastică**
 
-- [x] Gimnastică acrobatică: cumpăna, semisfoara, podul de jos, stând pe omoplați <sub>`3-educatie-fizica-gimnastica-acrobatica`</sub> → 🎬 `cl3-sport-cumpana-pod-lumanare`
-- [x] Rulări și rostogoliri înainte și înapoi <sub>`3-educatie-fizica-rostogoliri`</sub> → 🎬 `cl3-sport-rostogoliri-inainte-inapoi`
+- [x] Gimnastică acrobatică: cumpăna, semisfoara, podul de jos, stând pe omoplați <sub>`3-educatie-fizica-gimnastica-acrobatica`</sub> → 🎬 `cl3-sport-cumpana-pod-lumanare` 🚀
+- [x] Rulări și rostogoliri înainte și înapoi <sub>`3-educatie-fizica-rostogoliri`</sub> → 🎬 `cl3-sport-rostogoliri-inainte-inapoi` 🚀
 - [x] Gimnastică ritmică și aerobică pe muzică <sub>`3-educatie-fizica-gimnastica-ritmica-aerobica`</sub> → 🎬 `cl3-sport-ritmica-aerobica-coregrafie`
 
 **Jocuri sportive și reguli**
