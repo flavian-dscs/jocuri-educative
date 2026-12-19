@@ -2565,7 +2565,7 @@
       {
        "id": "4-matematica-inmultire-doua-cifre",
        "titlu": "Înmulțirea cu un număr de două cifre",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-inmultire-doua-cifre"
        ]
@@ -2573,7 +2573,7 @@
       {
        "id": "4-matematica-inmultire-trei-cifre",
        "titlu": "Înmulțirea când factorii au trei cifre",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-inmultire-trei-cifre"
        ]
@@ -2595,8 +2595,10 @@
       {
        "id": "4-matematica-impartire-o-cifra-rest-zero",
        "titlu": "Împărțirea la un număr de o cifră (rest zero)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-impartire-o-cifra"
+       ]
       },
       {
        "id": "4-matematica-impartire-cu-rest",
@@ -2609,8 +2611,10 @@
       {
        "id": "4-matematica-impartire-doua-cifre",
        "titlu": "Împărțirea la un număr de două cifre",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-impartire-doua-cifre"
+       ]
       }
      ]
     },
@@ -2629,14 +2633,18 @@
       {
        "id": "4-matematica-metoda-figurativa",
        "titlu": "Probleme: metoda reprezentării grafice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-metoda-figurativa"
+       ]
       },
       {
        "id": "4-matematica-metoda-comparatiei",
        "titlu": "Probleme: metoda comparației",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-metoda-comparatiei"
+       ]
       },
       {
        "id": "4-matematica-metoda-mersului-invers",
@@ -2816,8 +2824,8 @@
     }
    ],
    "total": 46,
-   "gata": 10,
-   "lucru": 7
+   "gata": 12,
+   "lucru": 9
   },
   {
    "clasa": 0,

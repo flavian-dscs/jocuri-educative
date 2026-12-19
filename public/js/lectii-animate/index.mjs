@@ -105,7 +105,7 @@ export const LISTA = [
   'cl4-invitatia', 'cl4-cartea-postala-plicul', 'cl4-mesajul-text-emailul', 'cl4-descriem-un-personaj', 'cl4-intamplarea-imaginata', 'cl4-informatii-scoala', 'cl4-solicitari', 'cl4-prezentarea-proiectului',
   'cl4-conversatia', 'cl4-ortografia', 'cl4-punctuatia', 'cl4-portretul-scris', 'cl4-ne-prezentam-in-scris', 'cl4-povestirea-scrisa', 'cl4-banda-desenata', 'cl4-persoana',
   'cl4-timpul', 'cl4-subiect-predicat', 'cl4-acordul', 'cl4-numere-0-1000000', 'cl4-ordine-cifre-descompunere', 'cl4-comparare-1000000', 'cl4-rotunjire-1000000', 'cl4-cifre-romane',
-  'cl4-siruri-regularitati', 'cl4-adunare-scadere-fara-trecere', 'cl4-adunare-scadere-cu-trecere', 'cl4-inmultire-impartire-10-100-1000', 'cl4-inmultire-cu-o-cifra',
+  'cl4-siruri-regularitati', 'cl4-adunare-scadere-fara-trecere', 'cl4-adunare-scadere-cu-trecere', 'cl4-inmultire-impartire-10-100-1000', 'cl4-inmultire-cu-o-cifra', 'cl4-inmultire-doua-cifre', 'cl4-inmultire-trei-cifre',
   'peste-10', 'romana-antonime', 'stiinte-apa', 'engleza-food',
   'istorie-dacii', 'geografie-orientare', 'civica-prietenia', 'dezvoltare-emotii', 'muzica-instrumente', 'arte-culori',
   'rutiera-traversarea', 'siguranta-112', 'financiara-economii', 'ecologie-reciclarea', 'online-parolele',
@@ -516,4 +516,6 @@ export const COMPLETE = [
   'cl4-adunare-scadere-cu-trecere',
   'cl4-inmultire-impartire-10-100-1000',
   'cl4-inmultire-cu-o-cifra',
+  'cl4-inmultire-doua-cifre',
+  'cl4-inmultire-trei-cifre',
 ];
