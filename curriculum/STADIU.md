@@ -853,9 +853,9 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Timpul, învățarea și meseriile**
 
-- [x] Cum folosim timpul? Programul meu zilnic <sub>`2-dezvoltare-programul-zilnic`</sub> → 🎬 `cl2-dp-programul-zilnic`
-- [x] Ce mă ajută și ce mă încurcă atunci când învăț <sub>`2-dezvoltare-ce-ma-ajuta-sa-invat`</sub> → 🎬 `cl2-dp-ce-ma-ajuta-sa-invat`
-- [x] La ce folosesc meseriile? <sub>`2-dezvoltare-la-ce-folosesc-meseriile`</sub> → 🎬 `cl2-dp-la-ce-folosesc-meseriile`
+- [x] Cum folosim timpul? Programul meu zilnic <sub>`2-dezvoltare-programul-zilnic`</sub> → 🎬 `cl2-dp-programul-zilnic` 🚀
+- [x] Ce mă ajută și ce mă încurcă atunci când învăț <sub>`2-dezvoltare-ce-ma-ajuta-sa-invat`</sub> → 🎬 `cl2-dp-ce-ma-ajuta-sa-invat` 🚀
+- [x] La ce folosesc meseriile? <sub>`2-dezvoltare-la-ce-folosesc-meseriile`</sub> → 🎬 `cl2-dp-la-ce-folosesc-meseriile` 🚀
 
 ### Clasa a II-a · Comunicare în limba modernă 1
 
@@ -867,19 +867,19 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Unde este?**
 
-- [x] Unde este? Pe, sub, în <sub>`2-limba-moderna-pe-sub-in`</sub> → 🎬 `cl2-engleza-on-under-in`
-- [x] În fața și în spatele: desenăm după instrucțiuni <sub>`2-limba-moderna-in-fata-in-spatele`</sub> → 🎬 `cl2-engleza-in-front-behind`
+- [x] Unde este? Pe, sub, în <sub>`2-limba-moderna-pe-sub-in`</sub> → 🎬 `cl2-engleza-on-under-in` 🚀
+- [x] În fața și în spatele: desenăm după instrucțiuni <sub>`2-limba-moderna-in-fata-in-spatele`</sub> → 🎬 `cl2-engleza-in-front-behind` 🚀
 
 **Descriem și întrebăm**
 
-- [x] Mare sau mic? Lung, scurt, înalt, scund <sub>`2-limba-moderna-mare-mic-lung-scurt`</sub> → 🎬 `cl2-engleza-big-small`
-- [x] Cine are…? Ce ai în mână? Întrebăm și răspundem <sub>`2-limba-moderna-cine-are`</sub> → 🎬 `cl2-engleza-have-got`
-- [x] Instrucțiuni pentru grup; activitățile mele la școală și acasă <sub>`2-limba-moderna-acasa-si-la-scoala`</sub> → 🎬 `cl2-engleza-at-home-school`
+- [x] Mare sau mic? Lung, scurt, înalt, scund <sub>`2-limba-moderna-mare-mic-lung-scurt`</sub> → 🎬 `cl2-engleza-big-small` 🚀
+- [x] Cine are…? Ce ai în mână? Întrebăm și răspundem <sub>`2-limba-moderna-cine-are`</sub> → 🎬 `cl2-engleza-have-got` 🚀
+- [x] Instrucțiuni pentru grup; activitățile mele la școală și acasă <sub>`2-limba-moderna-acasa-si-la-scoala`</sub> → 🎬 `cl2-engleza-at-home-school` 🚀
 
 **Felicitări, cântece, concursuri**
 
-- [x] Felicitarea: La mulți ani! Crăciun fericit! <sub>`2-limba-moderna-felicitarea`</sub> → 🎬 `cl2-engleza-felicitarea`
-- [x] Cântece, rime trăsnite și concursuri <sub>`2-limba-moderna-cantece-rime-concursuri`</sub> → 🎬 `cl2-engleza-rime-concursuri`
+- [x] Felicitarea: La mulți ani! Crăciun fericit! <sub>`2-limba-moderna-felicitarea`</sub> → 🎬 `cl2-engleza-felicitarea` 🚀
+- [x] Cântece, rime trăsnite și concursuri <sub>`2-limba-moderna-cantece-rime-concursuri`</sub> → 🎬 `cl2-engleza-rime-concursuri` 🚀
 
 ### Clasa a II-a · Arte vizuale și abilități practice
 
