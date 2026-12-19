@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**783 din 1308 lecții din programă au lecție animată publicată (60%).**
+**787 din 1308 lecții din programă au lecție animată publicată (60%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -15,7 +15,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [35/35](#clasa-a-iv-a-limba-si-literatura-romana) | 76/76 |
 | Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [46/46](#clasa-a-iv-a-matematica) | 89/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
-| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [14/24](#clasa-a-iv-a-stiinte-ale-naturii) | 35/45 |
+| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [18/24](#clasa-a-iv-a-stiinte-ale-naturii) | 39/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
@@ -1528,7 +1528,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Științe ale naturii
 
-14/24 gata · 7 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+18/24 gata · 5 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
 
 **Cicluri de viață în lumea vie**
 
@@ -1551,8 +1551,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Planetele Sistemului Solar <sub>`4-stiinte-sistemul-solar`</sub> → 🎬 `cl4-sistemul-solar` 🚀
 - [x] Soarele – sursă de căldură și lumină. Mișcările Pământului și ciclul zi–noapte <sub>`4-stiinte-soarele-zi-noapte`</sub> → 🎬 `cl4-soarele-zi-noapte` 🚀
-- [ ] 🟡 Anotimpurile și modificările vremii <sub>`4-stiinte-anotimpuri-vremea`</sub> → 🎬 `cl4-anotimpuri-vremea`
-- [ ] 🟡 Ritmuri zilnice și anuale în viața viețuitoarelor <sub>`4-stiinte-ritmuri-vietuitoare`</sub> → 🎬 `cl4-ritmuri-vietuitoare`
+- [x] Anotimpurile și modificările vremii <sub>`4-stiinte-anotimpuri-vremea`</sub> → 🎬 `cl4-anotimpuri-vremea` 🚀
+- [x] Ritmuri zilnice și anuale în viața viețuitoarelor <sub>`4-stiinte-ritmuri-vietuitoare`</sub> → 🎬 `cl4-ritmuri-vietuitoare` 🚀
 - [x] Mărturii ale vieții din trecut: fosilele <sub>`4-stiinte-fosilele`</sub> → 🎬 `cl4-fosilele` 🚀
 
 **Influența omului asupra mediului de viață**
@@ -1563,11 +1563,11 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Corpuri – proprietăți**
 
 - [ ] 🟡 Plutirea corpurilor în apă <sub>`4-stiinte-plutirea-corpurilor`</sub> → 🎬 `cl4-plutirea-corpurilor`
-- [ ] 🟡 Proprietățile apei. Utilizări ale apei în diferite stări de agregare <sub>`4-stiinte-proprietatile-apei`</sub> → 🎬 `cl4-proprietatile-apei`
+- [x] Proprietățile apei. Utilizări ale apei în diferite stări de agregare <sub>`4-stiinte-proprietatile-apei`</sub> → 🎬 `cl4-proprietatile-apei` 🚀
 
 **Schimbări ale caracteristicilor corpurilor și materialelor**
 
-- [ ] 🟡 Amestecuri și separarea amestecurilor <sub>`4-stiinte-amestecuri`</sub> → 🎬 `cl4-amestecuri`
+- [x] Amestecuri și separarea amestecurilor <sub>`4-stiinte-amestecuri`</sub> → 🎬 `cl4-amestecuri` 🚀
 - [x] Dizolvarea și influența temperaturii asupra ei <sub>`4-stiinte-dizolvarea`</sub> → 🎬 `cl4-dizolvarea` 🚀
 - [x] Ardere, ruginire, putrezire, alterare, coacere <sub>`4-stiinte-ardere-ruginire-putrezire`</sub> → 🎬 `cl4-ardere-ruginire` 🚀
 
@@ -1577,8 +1577,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Curent electric. Lumină**
 
-- [ ] Circuite electrice simple. Materiale care conduc curentul electric <sub>`4-stiinte-circuite-electrice`</sub>
-- [ ] Surse de lumină. Umbra, curcubeul, culorile, vizibilitatea corpurilor <sub>`4-stiinte-lumina`</sub>
+- [ ] 🟡 Circuite electrice simple. Materiale care conduc curentul electric <sub>`4-stiinte-circuite-electrice`</sub> → 🎬 `cl4-circuite-electrice`
+- [ ] 🟡 Surse de lumină. Umbra, curcubeul, culorile, vizibilitatea corpurilor <sub>`4-stiinte-lumina`</sub> → 🎬 `cl4-lumina`
 
 **Demersul investigativ**
 
@@ -3320,6 +3320,8 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-adunare-scadere-fara-trecere`
 - `cl4-adunare-scadere-fractii`
 - `cl4-afisul`
+- `cl4-amestecuri`
+- `cl4-anotimpuri-vremea`
 - `cl4-ardere-ruginire`
 - `cl4-aria`
 - `cl4-axa-simetrie`
@@ -3392,7 +3394,9 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-procente`
 - `cl4-proprietati-adunare`
 - `cl4-proprietati-inmultire`
+- `cl4-proprietatile-apei`
 - `cl4-punctuatia`
+- `cl4-ritmuri-vietuitoare`
 - `cl4-rotunjire-1000000`
 - `cl4-sensul-din-context`
 - `cl4-siruri-regularitati`
