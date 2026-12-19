@@ -64,13 +64,29 @@ test('albumul lecțiilor, pe clase, și abțibildurile din jocuri', async () => 
     for (const l of cl4.slice(0, -1)) run('INSERT INTO drum (student_id, lesson, facuta) VALUES (?, ?, 1)', ana.id, l.id);
     // lecția animată de științe terminată (ruta reală): abțibildul ei, o singură dată
     const stiinte = anim4.find((a) => a.materie === 'stiinte');
-    let g = await p('POST', `/copii/${ana.id}/lectie-animata/${stiinte.id}/gata`, { corecte: 6, total: 10, sec: 200 });
+    // sub jumătate din răspunsuri bune: fără abțibild (și nu apare câștigat în album)
+    let g = await p('POST', `/copii/${ana.id}/lectie-animata/${stiinte.id}/gata`, { corecte: 4, total: 10, sec: 200 });
+    assert.equal(g.status, 200, JSON.stringify(g.body));
+    assert.equal(g.body.abtibild, null, '4 din 10: fără abțibild');
+    assert.equal(g.body.reusita, false);
+    d = (await p('GET', `/copii/${ana.id}/abtibilduri`)).body;
+    assert.equal(d.clase.find((c) => c.grade === 4).materii.find((m) => m.subject === 'stiinte').abtibilduri.find((x) => x.id === stiinte.id).are, false);
+    // jumătate: abțibildul
+    g = await p('POST', `/copii/${ana.id}/lectie-animata/${stiinte.id}/gata`, { corecte: 5, total: 10, sec: 200 });
+    assert.equal(g.body.reusita, true);
     assert.equal(g.status, 200, JSON.stringify(g.body));
     assert.deepEqual([g.body.abtibild.id, g.body.abtibild.page, g.body.abtibild.icon], [stiinte.id, 'stiinte', stiinte.icon]);
     g = await p('POST', `/copii/${ana.id}/lectie-animata/${stiinte.id}/gata`, { corecte: 9, total: 12, nivel: 'complet', sec: 200 });
     assert.equal(g.body.abtibild, null, 'varianta Completă nu dă al doilea abțibild');
-    // celelalte lecții animate: terminate înainte (urma din animata_nivel) → apar câștigate
-    for (const a of anim4) if (a.id !== stiinte.id) run('INSERT OR IGNORE INTO animata_nivel (student_id, lectie, nivel) VALUES (?, ?, 1)', ana.id, a.id);
+    // celelalte lecții animate: terminate înainte cu cel puțin 2 steluțe (≥ 60%) → apar câștigate;
+    // urma fără rezultat (animata_nivel) sau o singură steluță nu ajung
+    const [prima4, ...restul4] = anim4.filter((a) => a.id !== stiinte.id);
+    run("INSERT INTO stele_copil (student_id, n, sursa, ref, zi) VALUES (?, 1, 'animata', ?, '2026-01-05')", ana.id, prima4.id);
+    run('INSERT OR IGNORE INTO animata_nivel (student_id, lectie, nivel) VALUES (?, ?, 1)', ana.id, prima4.id);
+    d = (await p('GET', `/copii/${ana.id}/abtibilduri`)).body;
+    assert.equal(d.clase.find((c) => c.grade === 4).materii.flatMap((m) => m.abtibilduri).find((x) => x.id === prima4.id).are, false, 'o steluță: fără abțibild');
+    run("INSERT INTO stele_copil (student_id, n, sursa, ref, zi) VALUES (?, 2, 'animata', ?, '2026-01-06')", ana.id, prima4.id);
+    for (const a of restul4) run("INSERT INTO stele_copil (student_id, n, sursa, ref, zi) VALUES (?, 3, 'animata', ?, '2026-01-05')", ana.id, a.id);
     d = (await p('GET', `/copii/${ana.id}/abtibilduri`)).body;
     assert.deepEqual(d.clase.map((c) => [c.grade, c.curenta, c.castigate]), [[3, false, 1], [4, true, cl4.length - 1 + anim4.length]], 'albumul clasei a III-a rămâne');
     assert.equal(d.clase[1].total, cl4.length + anim4.length);
