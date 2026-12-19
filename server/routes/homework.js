@@ -712,7 +712,7 @@ pub.get('/parinte/:token', (req, res) => {
   res.json({
     saptamana: cls ? require('./saptamana').pentruParinti(cls, s) : null,
     diplome: require('./diplome').lista(all('SELECT * FROM diplomas WHERE student_id = ? ORDER BY id DESC', s.id)).map(({ id, emoji, title, text, created_at }) => ({ id, emoji, title, text, created_at })),
-    zi: cls ? (() => { const lunea = require('../calendar').mobilaScolii(cls.org_id); return { link: `/zi/p/${Z.tokenElev(s)}`, serie: Z.serie(zile, ziAzi, lunea), azi: zile.has(ziAzi), deScoala: Z.deScoala(ziAzi, lunea), facute: zile.size }; })() : null,
+    zi: cls ? (() => { const lunea = require('../calendar').mobilaScolii(cls.org_id); return { link: `/zi/p/${Z.tokenElev(s)}`, sapt: Z.saptamanaElev(zile, ziAzi, lunea), total: Z.totalZile(s.id), azi: zile.has(ziAzi), deScoala: Z.deScoala(ziAzi, lunea), facute: zile.size }; })() : null,
     student: { first_name: s.first_name, gender: s.gender, level: elev.level, rank: elev.rank, xp: s.xp, coins: s.coins, levelXp: elev.levelXp, levelSize: elev.levelSize },
     class: cls ? { name: className(cls), school: one('SELECT name FROM organizations WHERE id = ?', cls.org_id)?.name } : null,
     jocuri,

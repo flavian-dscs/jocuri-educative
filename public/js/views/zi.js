@@ -32,7 +32,7 @@ export function ziCard(c, licenseOk) {
     }
     const link = `${location.origin}/zi/${d.code}`;
     const facut = d.elevi.filter((s) => s.azi).length;
-    const elevi = [...d.elevi].sort((a, b) => b.serie - a.serie || a.first_name.localeCompare(b.first_name, 'ro'));
+    const elevi = [...d.elevi].sort((a, b) => b.sapt.facute - a.sapt.facute || b.total - a.total || a.first_name.localeCompare(b.first_name, 'ro'));
     body.replaceChildren(...[
       h('div', { class: 'zi-mod' },
         h('b', {}, 'Cum intră copiii: '),
@@ -48,7 +48,7 @@ export function ziCard(c, licenseOk) {
               h('div', { class: 'tema-cod', style: { fontSize: '1.6rem' } }, d.code),
               h('div', { class: 'small' }, h('a', { href: link, target: '_blank', rel: 'noopener' }, link)),
               h('div', { class: 'actions', style: { marginTop: '6px' } },
-                h('button', { class: 'btn btn-sm', onclick: () => copiaza(`🔥 Provocarea zilei: în fiecare zi de școală, 5 întrebări (cam 5 minute) din ce am învățat. Intrați pe ${link} și alegeți numele copilului. Dacă o face zi de zi, crește seria și primește abțibilduri!`, 'Am copiat mesajul pentru părinți.') }, '📋 Copiază mesajul pentru părinți'),
+                h('button', { class: 'btn btn-sm', onclick: () => copiaza(`🔥 Provocarea zilei: în fiecare zi de școală, 5 întrebări (cam 5 minute) din ce am învățat. Intrați pe ${link} și alegeți numele copilului. Zilele făcute se adună (nu se pierd), iar la 5, 10, 20… zile primește un plic cu abțibilduri!`, 'Am copiat mesajul pentru părinți.') }, '📋 Copiază mesajul pentru părinți'),
               ),
             ),
             h('img', { class: 'bilet-qr', style: { width: '110px', height: '110px' }, src: `/api/qr.svg?text=${encodeURIComponent(link)}`, alt: `Cod QR pentru ${link}` }),
@@ -68,14 +68,16 @@ export function ziCard(c, licenseOk) {
         h('button', { class: 'btn btn-sm', disabled: !licenseOk, onclick: () => alegeLectii(d) }, '✏️ Alege lecțiile'),
       ),
       h('p', { style: { margin: '12px 0 6px' } },
-        d.deScoala ? [h('b', {}, `Azi: ${facut} din ${d.elevi.length}`), ' copii au făcut provocarea.'] : '🌞 Azi e weekend: provocarea revine luni, iar seriile rămân.',
-        h('span', { class: 'muted small' }, d.clasament ? ' · Copiii văd seriile colegilor.' : ' · Copiii își văd doar seria lor (setarea școlii).'),
+        d.deScoala ? [h('b', {}, `Azi: ${facut} din ${d.elevi.length}`), ' copii au făcut provocarea.'] : '🌞 Azi e weekend: provocarea revine luni, iar zilele făcute rămân.',
+        d.obiectiv ? h('span', {}, ` 🎯 Săptămâna aceasta, clasa a făcut ${d.obiectiv.facute} din ${d.obiectiv.tinta} provocări.`) : null,
+        h('span', { class: 'muted small' }, d.clasament ? ' · Copiii văd obiectivul comun al clasei (fără zilele colegilor).' : ' · Copiii își văd doar zilele lor (setarea școlii).'),
       ),
       d.elevi.length
         ? table(
             [
               { label: 'Elev', render: (s) => studentCell(s, 26) },
-              { label: '🔥 Serie', class: 'num', render: (s) => (s.serie ? h('b', { class: 'zi-serie' }, `🔥 ${s.serie}`) : h('span', { class: 'muted' }, '—')) },
+              { label: '🔥 Săptămâna', class: 'num', render: (s) => (s.sapt.facute ? h('b', { class: 'zi-serie' }, `${s.sapt.facute} / ${s.sapt.din}`) : h('span', { class: 'muted' }, `0 / ${s.sapt.din}`)) },
+              { label: 'Total', class: 'num', render: (s) => (s.total ? String(s.total) : h('span', { class: 'muted' }, '—')) },
               ...d.zile.map((z, i) => ({ label: ziScurta(z), class: 'num', render: (s) => (s.ultimele[i] ? '✅' : h('span', { class: 'muted' }, '·')) })),
             ],
             elevi,

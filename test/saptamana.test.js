@@ -69,7 +69,7 @@ test('raportul săptămânal: copilul, clasa, mesajele, comparația', async () =
     assert.equal(r.body.lectii[0], L1, 'cea mai lucrată lecție prima');
     assert.equal(r.body.intreaba.prompt, '47 + 8 = ?', 'întrebarea greșită cel mai des');
     const ra = r.body.elevi.find((x) => x.id === a.id).raport;
-    assert.deepEqual(ra.provocare, { zile: 3, din: 5, serie: 1 });
+    assert.deepEqual(ra.provocare, { zile: 3, din: 5, total: 3 }, 'zilele din săptămână și totalul, fără serie');
     assert.equal(ra.raspunsuri, 10, 'doar săptămâna aceasta');
     assert.equal(ra.teme[0].facuta, true);
     assert.equal(r.body.elevi.find((x) => x.id === b.id).raport.teme[0].facuta, false);

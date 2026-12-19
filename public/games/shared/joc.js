@@ -847,10 +847,15 @@
     // timpul de gândire la fiecare întrebare (alege profesorul; implicit „Mai mult”, pentru că la primar se citește încet)
     // 0 = fără limită: timpul devine practic nelimitat (de 30 de ori), iar bara de timp se ascunde
     const GANDIRE = [[1, '⚡ Normal'], [2, '🙂 Mai mult (de 2 ori)'], [3, '🐢 Foarte mult (de 3 ori)'], [0, '🔁 Fără limită']];
+    // dacă învățătorul n-a ales încă: la pregătitoare și clasa I, implicit „Fără limită” (fără cronometru, A3);
+    // alegerea lui explicită rămâne
     const gandireAleasa = () => {
-      const v = Number(localStorage.getItem('jocuri:gandire') || 2);
+      const scris = localStorage.getItem('jocuri:gandire');
+      if (scris == null) return setari.grade <= 1 ? 0 : 2;
+      const v = Number(scris);
       return [0, 1, 2, 3].includes(v) ? v : 2;
     };
+    let reimprospateazaGandire = () => {};
     function alegereDurata() {
       const butoane = DURATE.map((m) =>
         el('button', {
@@ -870,9 +875,12 @@
           },
         }, txt),
       );
+      // la schimbarea clasei, implicitul se poate schimba (pregătitoare și clasa I: fără limită)
+      reimprospateazaGandire = () => gand.forEach((b, i) => b.classList.toggle('activ', GANDIRE[i][0] === gandireAleasa()));
       return el('section', { class: 'card durata' }, el('h2', {}, '⏱ Cât durează jocul?'), el('div', { class: 'pastile' }, butoane),
         el('p', { class: 'muted' }, 'Până la capăt: jocul se termină când cineva atinge ținta. Pe timp: la final câștigă cine are mai multe puncte.'),
-        el('h2', { class: 'h-gandire' }, '🐢 Cât timp au copiii la fiecare întrebare?'), el('div', { class: 'pastile' }, gand));
+        el('h2', { class: 'h-gandire' }, '🐢 Cât timp au copiii la fiecare întrebare?'), el('div', { class: 'pastile' }, gand),
+        el('p', { class: 'muted' }, 'Recomandat fără limită la pregătitoare și clasa I.'));
     }
 
     // ---- ecranul de setări ----
@@ -880,11 +888,11 @@
       const pastile = el('div', { class: 'pastile' });
       const clase = el('div', { class: 'pastile' });
       const desenClase = () =>
-        clase.replaceChildren(
+        (reimprospateazaGandire(), clase.replaceChildren(
           ...[0, 1, 2, 3, 4].filter((g) => disponibile(g).length).map((g) =>
             el('button', { class: `pastila ${setari.grade === g ? 'activ' : ''}`, onclick: () => ((setari = restrange(normalizeaza({ ...setari, grade: g }))), desenClase(), desenMaterii()) }, CLASE[g]),
           ),
-        );
+        ));
       const desenMaterii = () =>
         pastile.replaceChildren(
           ...disponibile(setari.grade).map((m) =>

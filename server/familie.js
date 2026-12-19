@@ -1,7 +1,7 @@
 'use strict';
 // Aplicația pentru familii (B2C): drumul copilului prin lecții, deblocate pe rând, și limita zilnică.
 //  - Lecțiile se deschid în ordine: următoarea se deblochează când copilul o parcurge pe cea de acum
-//    (cel puțin 6 din 10 corecte), o sare printr-un test, sau o știe deja (3 stele, de exemplu de la școală).
+//    (cel puțin 8 din 10 corecte), o sare printr-un test, sau o știe deja (3 stele, de exemplu de la școală).
 //  - Cu Premium, părintele poate debloca orice lecție și nu există limită de timp.
 //  - Gratuit: 10 minute pe zi. O lecție începută se poate termina chiar dacă timpul s-a scurs.
 const crypto = require('node:crypto');
@@ -22,12 +22,14 @@ const LIMITA_SEC = 10 * 60;
 const PERIOADA_DE_TEST = true;
 const limitaActiva = () => (process.env.LIMITA_ZILNICA === 'da' ? true : process.env.LIMITA_ZILNICA === 'nu' ? false : !PERIOADA_DE_TEST);
 const INTREBARI = 10;
-const PRAG_LECTIE = 6;
+const PRAG_LECTIE = 8; // din 10 (C3: dacă nu trece, vede „Ce să reții” și primește o a doua încercare)
 const SARI = { intrebari: 8, corecte: 7 };
 const XP = { prima: 10, pe_corect: 2, banuti: 5 };
 // lecțiile animate cu două variante (de la clasa a II-a): bănuți prima dată când copilul ajunge la un nivel,
 // steluțe în plus pentru varianta Completă; nivelul 2 (Completă) îl acoperă și pe 1 (De bază)
-const ANIMATA = { banuti: { baza: 3, complet: 8 }, bonus_complet: 2, min_complet: 12 };
+// prag_cp: la pregătitoare, lecția animată deschide lecția următoare de la 8 răspunsuri bune din 10;
+// efort_max: bănuți pentru greșelile reparate (1 pe greșeală), cel mult atâția pe lecție, o dată pe zi
+const ANIMATA = { banuti: { baza: 3, complet: 8 }, bonus_complet: 2, min_complet: 12, prag_cp: 8, efort_max: 3 };
 const NIVEL_ANIMATA = { baza: 1, complet: 2 };
 
 const ziRo = (d = new Date()) => process.env.ZI_AZI || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(d);
@@ -62,9 +64,21 @@ function adaugaTimp(studentId, sec) {
   const s = Math.max(0, Math.min(15 * 60, Math.round(Number(sec) || 0)));
   run('INSERT INTO timp_zi (student_id, day, sec) VALUES (?, ?, ?) ON CONFLICT (student_id, day) DO UPDATE SET sec = sec + excluded.sec', studentId, ziRo(), s);
 }
+/**
+ * Limita de azi a copilului, în secunde (null = fără limită).
+ * Limita pusă de părinte în setări se aplică mereu (și la Premium, și în perioada de test); 0 = fără limită.
+ * Fără limită pusă: contul gratuit are LIMITA_SEC (când limita e pornită), Premium nu are limită.
+ */
+function limitaSec(studentId, prem) {
+  const aleasa = require('./setari-copil').alese(studentId).limita_min;
+  if (aleasa != null) return aleasa > 0 ? aleasa * 60 : null;
+  if (prem === undefined) prem = premiumCopil(studentId);
+  return prem || !limitaActiva() ? null : LIMITA_SEC;
+}
 /** Secunde rămase azi (null = fără limită). */
-function ramas(studentId, prem = premiumCopil(studentId)) {
-  return prem || !limitaActiva() ? null : Math.max(0, LIMITA_SEC - timpAzi(studentId));
+function ramas(studentId, prem) {
+  const lim = limitaSec(studentId, prem);
+  return lim == null ? null : Math.max(0, lim - timpAzi(studentId));
 }
 
 // ---------- clasa pregătitoare ----------
@@ -188,21 +202,37 @@ function drumCopil(s) {
   };
 }
 
+/** Numărul scris de copil („1 000”, „1.000”, „01000”) în forma curată, ca tastatura din public/js/tastatura-numere.js. */
+const numarCurat = (v) => {
+  const t = String(v ?? '').replace(/[\s.\u00a0\u202f]/g, '');
+  return /^\d{1,9}$/.test(t) ? t.replace(/^0+(?=\d)/, '') : null;
+};
+/** Răspunsurile scrise la tastatură (au `scris`): corecte dacă numărul scris e răspunsul corect, fără să conteze spațiile și zerourile din față. */
+function verificaScrise(lista) {
+  return lista.map((a) => {
+    if (!a || typeof a !== 'object' || a.scris == null) return a;
+    const n = numarCurat(a.scris);
+    return { ...a, scris: String(a.scris).slice(0, 12), correct: n !== null && n === numarCurat(a.answer) };
+  });
+}
+
 function gasesteLectia(drum, lessonId) {
   for (const m of drum.materii) for (const u of m.unitati) for (const l of u.lectii) if (l.id === lessonId) return { m, u, l };
   return null;
 }
 
 /** Răsplata pentru o lecție (XP la fiecare reluare, bănuți doar prima dată). */
-function rasplata(s, corecte, prima) {
+function rasplata(s, corecte, prima, lectie = null) {
   const xp = XP.pe_corect * corecte + (prima ? XP.prima : 0);
   const coins = prima ? XP.banuti : 0;
   const inainte = withProgress(s).level;
   run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', xp, coins, s.id);
   require('./comunitate').adaugaXp(s, xp); // liga săptămânală
   if (prima) require('./animale').caldura(s); // oul animăluțului se încălzește
+  // prima trecere a unei lecții: abțibildul următor din pagina materiei ei (fără noroc)
+  const abtibild = prima && lectie ? require('./routes/album').pentruLectie(s, lectie) : null;
   const dupa = withProgress(one('SELECT * FROM students WHERE id = ?', s.id));
-  return { xp, coins, level: dupa.level, levelUp: dupa.level > inainte };
+  return { xp, coins, level: dupa.level, levelUp: dupa.level > inainte, abtibild };
 }
 
 /** Cel mai mare nivel terminat al unei lecții animate (0 = deloc, 1 = De bază, 2 = Completă). */
@@ -234,7 +264,8 @@ function unesteCopii(din, spre) {
   tx(() => {
     run('UPDATE answers SET student_id = ?, org_id = ? WHERE student_id = ?', spre.id, spre.org_id, din.id);
     run('UPDATE notificari SET student_id = ? WHERE student_id = ?', spre.id, din.id);
-    for (const t of ['drum', 'timp_zi', 'daily', 'fise_familie', 'animata_nivel']) {
+    require('./recap-familie'); // tabelele recapitulării (se creează la prima folosire)
+    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi']) {
       run(`UPDATE OR IGNORE ${t} SET student_id = ? WHERE student_id = ?`, spre.id, din.id);
       run(`DELETE FROM ${t} WHERE student_id = ?`, din.id);
     }
@@ -265,8 +296,8 @@ function copilNou(parentId, { first_name, grade, gender }) {
 
 // ---------- fișele ----------
 // După prima parcurgere a unei lecții, copilul primește o fișă pe lecția aceea (6 exerciții).
-// Premium: toate fișele. Gratuit: o fișă pe săptămână, dacă a învățat cel puțin 5 zile la rând.
-const FISA = { exercitii: 6, zile: 5 };
+// Premium: toate fișele. Gratuit: o fișă pe săptămână, dacă a învățat cel puțin 3 zile în săptămâna aceea.
+const FISA = { exercitii: 6, zile: 3 };
 const plusZile = (zi, n) => {
   const d = new Date(`${zi}T12:00:00Z`);
   d.setUTCDate(d.getUTCDate() + n);
@@ -274,20 +305,32 @@ const plusZile = (zi, n) => {
 };
 const luniDin = (zi) => plusZile(zi, -((new Date(`${zi}T12:00:00Z`).getUTCDay() + 6) % 7));
 
-/** Câte zile la rând a învățat (azi sau până ieri). */
-function zileLaRand(studentId) {
-  const zile = new Set(all('SELECT day FROM timp_zi WHERE student_id = ? AND sec > 0', studentId).map((r) => r.day));
-  let z = ziRo();
-  if (!zile.has(z)) z = plusZile(z, -1);
-  let n = 0;
-  while (zile.has(z)) {
-    n++;
-    z = plusZile(z, -1);
-  }
-  return n;
+// ---------- ținta săptămânii (în locul seriei de zile la rând, care se putea pierde) ----------
+// O zi e activă dacă copilul a învățat sau s-a jucat în aplicație (timp_zi), sau dacă a fost marcată separat
+// (jocurile unui copil Premium nu intră în limita zilnică, dar ziua contează). Ținta: 3 zile active pe săptămână
+// (luni–duminică, ora României). Săptămânile reușite se adună și nu scad niciodată.
+const TINTA_ZILE = 3;
+require('./db').db.exec('CREATE TABLE IF NOT EXISTS zile_active (student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE, day TEXT NOT NULL, PRIMARY KEY (student_id, day))');
+/** Marchează azi ca zi activă (fără să adauge timp la limita zilnică). */
+function ziActiva(studentId) {
+  run('INSERT OR IGNORE INTO zile_active (student_id, day) VALUES (?, ?)', studentId, ziRo());
 }
+/** Zilele active ale copilului (de la `de` încolo, dacă e dat). */
+const zileActive = (studentId, de = '0000-00-00') =>
+  new Set(all('SELECT day FROM timp_zi WHERE student_id = ? AND sec > 0 AND day >= ? UNION SELECT day FROM zile_active WHERE student_id = ? AND day >= ?', studentId, de, studentId, de).map((r) => r.day));
+/** Câte zile active are copilul în săptămâna curentă. */
+const zileSaptamana = (studentId) => zileActive(studentId, luniDin(ziRo())).size;
+/** Câte săptămâni (inclusiv cea curentă, dacă a ajuns deja la țintă) au avut cel puțin 3 zile active. */
+function saptamaniReusite(studentId) {
+  const pe = new Map();
+  for (const z of zileActive(studentId)) pe.set(luniDin(z), (pe.get(luniDin(z)) || 0) + 1);
+  return [...pe.values()].filter((n) => n >= TINTA_ZILE).length;
+}
+/** Ce vede copilul: „🔥 2 din 3 zile săptămâna asta · ⭐ 5 săptămâni reușite”. */
+const tintaSaptamana = (studentId) => ({ zile: Math.min(zileSaptamana(studentId), 7), tinta: TINTA_ZILE, reusite: saptamaniReusite(studentId) });
+
 function gratuit(studentId) {
-  const zile = zileLaRand(studentId);
+  const zile = zileSaptamana(studentId);
   const folosita = !!one('SELECT 1 AS x FROM fise_familie WHERE student_id = ? AND gratuita = 1 AND deschisa_la >= ?', studentId, luniDin(ziRo()));
   return { zile, trebuie: FISA.zile, folosita, poate: zile >= FISA.zile && !folosita };
 }
@@ -329,4 +372,4 @@ function deschideFisa(s, fisaId) {
 // Atelierul de pictură: cel mult atâția bănuți pe zi; o pictură făcută în mai puțin de min_sec nu primește bănuți
 const ATELIER = { max_zi: 15, min_sec: 25 };
 
-module.exports = { ATELIER, FISA, zileLaRand, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, drumCopil, gasesteLectia, rasplata, ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };
+module.exports = { ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };

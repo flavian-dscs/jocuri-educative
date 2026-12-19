@@ -1,7 +1,7 @@
 'use strict';
 // Diplomele elevilor. Cele automate se dau o singură dată pe elev (cheie unică):
 //  - unitate învățată: toate lecțiile unității au cel puțin 3 răspunsuri, cu cel puțin 80% corecte;
-//  - serie la provocarea zilei: 10, 30 și 100 de zile de școală la rând;
+//  - provocarea zilei: 10, 30 și 100 de zile făcute în total (nu la rând; cheia rămâne `serie:N`, deci nu se dă de două ori);
 //  - o pagină completă în albumul cu abțibilduri;
 //  - picturi în Atelierul de pictură: 5, 15 și 30.
 const crypto = require('node:crypto');
@@ -41,9 +41,10 @@ function verificaUnitati(studentId, lessons) {
   return noi;
 }
 
-function verificaSerie(studentId, serie) {
-  if (!SERII.includes(serie)) return [];
-  const d = acorda(studentId, { kind: 'serie', key: `serie:${serie}`, emoji: '🔥', title: `${serie} zile la rând!`, text: `pentru că a făcut Provocarea zilei ${serie} zile de școală la rând` });
+/** Diploma pentru totalul zilelor în care elevul a făcut Provocarea zilei (10, 30, 100). */
+function verificaSerie(studentId, zile) {
+  if (!SERII.includes(zile)) return [];
+  const d = acorda(studentId, { kind: 'serie', key: `serie:${zile}`, emoji: '🔥', title: `${zile} zile de provocare!`, text: `pentru că a făcut Provocarea zilei în ${zile} zile de școală` });
   return d ? [d] : [];
 }
 

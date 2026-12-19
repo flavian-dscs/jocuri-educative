@@ -4,7 +4,8 @@ import { h, toast, modal, pageHead, card, fmtNum, alCui } from '../ui.js';
 import { avatar } from '../avatar.js';
 import { coins } from './school.js';
 
-const RARITY = { comun: 'Comun', rar: 'Rar ★', legendar: 'Legendar 👑' };
+// fără noroc: abțibildurile vin în ordinea albumului; ultimul de pe fiecare pagină e „abțibildul paginii”
+const RARITY = { comun: 'Abțibild', pagina: 'Abțibildul paginii 🏅' };
 
 /** Un abțibild lipit (sau locul gol din album, dacă elevul nu îl are). */
 function sticker(st, color, { onclick, big } = {}) {
@@ -107,7 +108,7 @@ export async function albumPage({ params }) {
   function deseneaza() {
     const s = d.student;
     const p = d.pages.find((x) => x.id === pagina);
-    const poatePlic = s.coins >= d.rules.packPrice && s.active;
+    const poatePlic = s.coins >= d.rules.packPrice && s.active && d.owned < d.total;
     const poateSchimb = d.duplicates >= d.rules.swapCost && d.owned < d.total && s.active;
     root.replaceChildren(
       pageHead(`📒 Albumul ${alCui(s.first_name, s.gender)}`, {
@@ -130,7 +131,7 @@ export async function albumPage({ params }) {
         h(
           'div',
           { class: 'actions' },
-          h('button', { class: 'btn btn-accent btn-lg', disabled: !poatePlic, onclick: deschidePlic, title: poatePlic ? '' : `Un plic costă ${d.rules.packPrice} bănuți` }, `🎁 Deschide un plic · ${d.rules.packPrice} 💰`),
+          h('button', { class: 'btn btn-accent btn-lg', disabled: !poatePlic, onclick: deschidePlic, title: poatePlic ? '' : d.owned >= d.total ? 'Albumul este complet!' : `Un plic costă ${d.rules.packPrice} bănuți` }, `🎁 Deschide un plic · ${d.rules.packPrice} 💰`),
           h('button', { class: 'btn', disabled: !poateSchimb, onclick: schimba, title: `${d.rules.swapCost} dubluri = un abțibild care lipsește` }, `🔁 Schimbă ${d.rules.swapCost} dubluri`),
         ),
       ),
@@ -154,17 +155,17 @@ export async function albumPage({ params }) {
           { class: 'album-pagina', style: { '--pag': p.color } },
           p.stickers.map((st) => sticker(st, p.color, { onclick: () => arataSpatele(st, p.color) })),
         ),
-        h('span', { class: 'muted small' }, p.owned === p.total ? `Pagină completă! 🎉` : `Pagina completă aduce +${d.rules.pageXp} XP`),
+        h('span', { class: 'muted small' }, p.owned === p.total ? `Pagină completă! 🎉` : 'Ultimul abțibild, cu ramă aurie, vine când termini pagina. 🏅'),
       ),
       card(
         'Cum funcționează',
         h(
           'ul',
           {},
-          h('li', {}, `Un plic costă ${d.rules.packPrice} bănuți și are ${d.rules.packSize} abțibilduri.`),
-          h('li', {}, 'Unele abțibilduri sunt rare ★ sau legendare 👑 și apar mai greu.'),
-          h('li', {}, `Abțibildurile care se repetă sunt dubluri. ${d.rules.swapCost} dubluri se pot schimba pe un abțibild care lipsește.`),
-          h('li', {}, `Fiecare pagină completă aduce +${d.rules.pageXp} XP.`),
+          h('li', {}, `Un plic costă ${d.rules.packPrice} bănuți și are următoarele ${d.rules.packSize} abțibilduri care lipsesc, în ordinea albumului. Fără noroc și fără dubluri.`),
+          h('li', {}, 'Ultimul abțibild de pe fiecare pagină (cu ramă aurie 🏅) vine când termini pagina.'),
+          h('li', {}, `Dublurile mai vechi se pot schimba: ${d.rules.swapCost} dubluri pe abțibildul următor care lipsește.`),
+          h('li', {}, 'O pagină completă te ajută să urci de nivel.'),
           h('li', {}, 'Apasă pe un abțibild lipit ca să citești ce scrie pe spatele lui.'),
         ),
       ),

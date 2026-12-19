@@ -78,7 +78,7 @@ function raportElev(cls, s, week, C = clasaSaptamana(cls, week), N = note(cls.id
   return {
     week,
     pana: Z.plus(week, 4),
-    provocare: { zile: lucratoare.filter((z) => zile.has(z)).length, din: lucratoare.length, serie: Z.serie(zile, azi, require('../calendar').mobilaScolii(cls.org_id)) },
+    provocare: { zile: lucratoare.filter((z) => zile.has(z)).length, din: lucratoare.length, total: Z.totalZile(s.id) },
     teme: C.teme.map((h) => ({ title: h.title, due_on: h.due_on, facuta: rezTeme.has(h.id), corecte: rezTeme.get(h.id)?.best_correct ?? null, total: rezTeme.get(h.id)?.total ?? null })),
     lectii: C.lectii,
     raspunsuri: tot.n,

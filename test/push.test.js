@@ -90,18 +90,33 @@ test('notificări pe telefon și memento zilnic', async () => {
     process.env.ZI_AZI = maine;
     process.env.ZI_ORA = '17';
     assert.equal(await P.mementouri(), 0);
-    // la ora aleasă: un memento, cu seria de zile
+    // la ora aleasă: un memento blând (fără „nu-ți pierde seria”)
     process.env.ZI_ORA = '18';
     assert.equal(await P.mementouri(), 1);
     assert.match(trimise[0].title, /Ana, e timpul/);
     assert.match(trimise[0].body, /lecție/);
+    assert.doesNotMatch(trimise[0].body, /serie|pierde/);
     // o singură dată pe zi
     process.env.ZI_ORA = '20';
     assert.equal(await P.mementouri(), 0);
 
+    // când mai lipsește o singură zi până la ținta săptămânii (3 zile): „Încă o zi și ajungi la ținta săptămânii!”
+    const F = require('../server/familie');
+    const poimaine = F.plusZile(maine, 1);
+    process.env.ZI_AZI = poimaine;
+    process.env.ZI_ORA = '18';
+    run('DELETE FROM zile_active WHERE student_id = ?', ana.id);
+    run('DELETE FROM timp_zi WHERE student_id = ?', ana.id);
+    const sapt = [0, 1, 2, 3, 4, 5, 6].map((i) => F.plusZile(F.luniDin(poimaine), i)).filter((z) => z !== poimaine);
+    run('INSERT INTO zile_active (student_id, day) VALUES (?, ?), (?, ?)', ana.id, sapt[0], ana.id, sapt[1]);
+    assert.equal(F.zileSaptamana(ana.id), 2);
+    trimise.length = 0;
+    assert.equal(await P.mementouri(), 1);
+    assert.match(trimise[0].body, /Încă o zi și ajungi la ținta săptămânii/);
+
     // memento oprit
     await p('PUT', `/copii/${ana.id}/memento`, { ora: null });
-    process.env.ZI_AZI = new Date(new Date(maine + 'T12:00:00Z').getTime() + 864e5).toISOString().slice(0, 10);
+    process.env.ZI_AZI = new Date(new Date(maine + 'T12:00:00Z').getTime() + 2 * 864e5).toISOString().slice(0, 10);
     assert.equal(await P.mementouri(), 0);
 
     // telefonul a dezinstalat aplicația: abonamentul dispare

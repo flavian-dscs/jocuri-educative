@@ -805,6 +805,8 @@ function curata() {
 }
 
 const F = () => require('./familie');
+/** „Fără cronometru” (A3): implicit la pregătitoare și clasa I, sau ales de părinte → nicio limită pe sarcină. */
+const faraTimp = (s) => !!require('./setari-copil').pentru(s.id, F().gradeOf(s)).fara_timp;
 const ziRo = () => F().ziRo();
 
 function progres(studentId) {
@@ -828,6 +830,7 @@ function stadiu(st) {
 function pentruCopil(s) {
   const p = progres(s.id);
   const azi = one('SELECT n FROM meserii_zi WHERE student_id = ? AND zi = ?', s.id, ziRo())?.n || 0;
+  const fara = faraTimp(s);
   const toate = new Map();
   for (const x of all('SELECT meserie, nivel, stele FROM meserii_nivele WHERE student_id = ?', s.id)) {
     if (!toate.has(x.meserie)) toate.set(x.meserie, Array(NR_NIVELE).fill(0));
@@ -838,7 +841,8 @@ function pentruCopil(s) {
       const st = toate.get(m.id) || Array(NR_NIVELE).fill(0);
       return { id: m.id, icon: m.icon, nume: m.nume, loc: m.loc, fundal: m.fundal, uniforma: m.uniforma, stele: p.get(m.id)?.stele || 0, ture: p.get(m.id)?.ture || 0, niveluri: st, ...stadiu(st) };
     }),
-    nivele: NIVELE.map((n, k) => ({ nivel: k + 1, sarcini: n.sarcini, sec: n.sec, titlu: TITLURI[k] })),
+    nivele: NIVELE.map((n, k) => ({ nivel: k + 1, sarcini: n.sarcini, sec: fara ? 0 : n.sec, titlu: TITLURI[k] })),
+    fara_timp: fara,
     banuti: { pe_tura: BANUTI.pe_tura, ramase_azi: Math.max(0, BANUTI.ture_pe_zi - azi), nivel: BANI_NIVEL, nivel_10: BANI_NIVEL_10 },
     pe_tura: PE_TURA,
   };
@@ -881,7 +885,8 @@ function start(s, meserieId, nivelCerut) {
     tura: id,
     nivel,
     titlu: TITLURI[nivel - 1],
-    sec: NIVELE[nivel - 1].sec,
+    // fără cronometru: nicio limită pe sarcină (serverul nu verifică timpul, deci răspunsul vine fără penalizare)
+    sec: faraTimp(s) ? 0 : NIVELE[nivel - 1].sec,
     meserie: { id: m.id, icon: m.icon, nume: m.nume, loc: m.loc, fundal: m.fundal, uniforma: m.uniforma },
     sarcini: sarcini.map((x) => ({ scena: x.scena, text: x.text, rostit: x.rostit || undefined, choices: x.choices })),
   };

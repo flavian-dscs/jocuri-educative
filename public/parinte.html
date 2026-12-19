@@ -73,7 +73,7 @@ try {
     return h('section', { class: 'p-card p-sapt' },
       h('h2', {}, `📬 Săptămâna ${interval(r.week, r.pana)}`),
       r.nota_clasa || r.nota_elev ? h('div', { class: 'p-nota' }, h('b', {}, '✏️ De la învățător'), r.nota_elev ? h('p', {}, r.nota_elev) : null, r.nota_clasa ? h('p', {}, r.nota_clasa) : null) : null,
-      rand('🔥', 'Provocarea zilei', `${r.provocare.zile} din ${r.provocare.din} zile`, r.provocare.serie > 1 ? ` · seria: ${r.provocare.serie} zile la rând` : ''),
+      rand('🔥', 'Provocarea zilei', `${r.provocare.zile} din ${r.provocare.din} zile`, r.provocare.total ? ` · în total: ${r.provocare.total === 1 ? 'o zi' : `${r.provocare.total} zile`}` : ''),
       r.teme.length ? rand('📝', 'Teme', `${facute} din ${r.teme.length} făcute`, ...r.teme.map((t) => h('div', { class: 'muted' }, t.facuta ? '✅ ' : '⬜ ', t.title, t.facuta && t.total ? ` (${t.corecte} / ${t.total})` : ''))) : null,
       r.lectii.length ? rand('📚', 'Am lucrat la școală', r.lectii.map((l) => L?.gaseste(l)?.titlu).filter(Boolean).join(', ')) : null,
       r.bine.length ? rand('⭐', 'Îi merge bine', r.bine.map(titlu).join(', ')) : null,
@@ -119,8 +119,8 @@ try {
     d.zi
       ? h('section', { class: 'p-card p-zi' },
           h('h2', {}, '🔥 Provocarea zilei'),
-          h('p', {}, d.zi.serie ? h('b', {}, `🔥 ${d.zi.serie === 1 ? 'o zi' : `${d.zi.serie} zile`} la rând`) : 'Încă nu are o serie începută.', d.zi.azi ? ' · ✅ făcută azi' : ''),
-          h('p', { class: 'muted small' }, '5 întrebări pe zi, de luni până vineri (cam 5 minute). Printre ele revin și greșelile copilului. La 5, 10, 20 și 30 de zile la rând primește un plic cu abțibilduri.'),
+          h('p', {}, h('b', {}, `🔥 ${d.zi.sapt.facute} din ${d.zi.sapt.din} zile săptămâna aceasta`), d.zi.total ? ` · în total: ${d.zi.total === 1 ? 'o zi' : `${d.zi.total} zile`}` : '', d.zi.azi ? ' · ✅ făcută azi' : ''),
+          h('p', { class: 'muted small' }, '5 întrebări pe zi, de luni până vineri (cam 5 minute). Printre ele revin și greșelile copilului. Zilele făcute se adună și nu se pierd: la 5, 10, 20 și 30 de zile primește un plic cu abțibilduri.'),
           h('a', { class: 'p-buton', href: d.zi.link }, d.zi.azi ? '▶ Exersează din nou' : d.zi.deScoala ? '▶ Începe provocarea de azi' : '▶ Exersează (provocarea revine luni)'),
         )
       : null,

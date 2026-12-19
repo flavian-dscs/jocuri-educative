@@ -57,15 +57,17 @@ test('diplome: automate, date de învățător, tipărire', async () => {
     answers.salveaza(ctx, [8, 9].map((k) => rand(ids[0], k, true)));
     assert.equal(one('SELECT COUNT(*) AS n FROM diplomas WHERE student_id = ?', a.id).n, 1, 'o singură dată');
 
-    // seria la provocare: 10 zile de școală la rând
+    // provocarea zilei: 10 zile făcute în total (nu la rând: o zi de școală da, una nu)
     process.env.ZI_AZI = '2026-12-11';
     const zile = [];
-    for (let z = new Date('2026-12-10T12:00:00Z'); zile.length < 9; z.setUTCDate(z.getUTCDate() - 1)) if (require('../server/calendar').deScoala(z.toISOString().slice(0, 10))) zile.push(z.toISOString().slice(0, 10)); // fără 30 noiembrie și 1 decembrie (zile libere)
+    for (let z = new Date('2026-12-09T12:00:00Z'); zile.length < 9; z.setUTCDate(z.getUTCDate() - 2)) if (require('../server/calendar').deScoala(z.toISOString().slice(0, 10))) zile.push(z.toISOString().slice(0, 10));
     zile.forEach((z) => run('INSERT INTO daily (student_id, day) VALUES (?, ?)', b.id, z));
     const code = (await inv('GET', `/classes/${cls.id}/zi`)).body.code;
     const r = await anonim('POST', `/zi/${code}/trimite`, { student_id: b.id, answers: [1, 2, 3, 4, 5].map((k) => rand('2-matematica-adunare-0-100-cu', k, true)) });
-    assert.equal(r.body.serie, 10);
-    assert.ok(r.body.diplome.some((x) => x.title === '10 zile la rând!'), JSON.stringify(r.body.diplome));
+    assert.equal(r.body.zile, 10);
+    assert.ok(r.body.diplome.some((x) => x.title === '10 zile de provocare!' && x.key === undefined), JSON.stringify(r.body.diplome));
+    assert.equal(one("SELECT COUNT(*) AS n FROM diplomas WHERE student_id = ? AND key = 'serie:10'", b.id).n, 1);
+    assert.equal(D.verificaSerie(b.id, 10).length, 0, 'aceeași diplomă nu se dă de două ori (cheia rămâne serie:10)');
     delete process.env.ZI_AZI;
 
     // album

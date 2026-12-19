@@ -1,30 +1,31 @@
 'use strict';
-// Animăluțele mele: lecțiile noi încălzesc un ou; când e gata, din el iese un animăluț (comun, rar sau legendar).
+// Animăluțele mele: lecțiile noi încălzesc un ou; când e gata, copilul alege ce animăluț iese din el,
+// dintre cele pe care nu le are încă (fără noroc). Cele 3 animăluțe speciale se deblochează precis:
+// după 10, 20 și 30 de lecții terminate.
 // Animăluțul crește când copilul îl „hrănește” răspunzând corect la întrebări (verificate pe server)
 // și evoluează în 3 etape. Animăluțul ales îl însoțește pe insulă și pe traseu.
 const { one, all, run } = require('./db');
 const { HttpError } = require('./auth');
 const F = require('./familie');
 
-// [id, nume, raritate, [etapa1, etapa2, etapa3]]
+// [id, nume, lecții terminate necesare (0 = oricând; altfel animăluț special), [etapa1, etapa2, etapa3]]
 const SPECII = [
-  ['pisi', 'Pisicuța Miau', 'comun', ['🐱', '🐈', '🐆']],
-  ['catel', 'Cățelul Hau', 'comun', ['🐶', '🐕', '🐺']],
-  ['iepuras', 'Iepurașul Țup', 'comun', ['🐰', '🐇', '🦘']],
-  ['broscuta', 'Broscuța Oac', 'comun', ['🐸', '🐊', '🦖']],
-  ['puisor', 'Puișorul Piu', 'comun', ['🐣', '🐥', '🐓']],
-  ['testoasa', 'Țestoasa Leneșă', 'comun', ['🐢', '🦎', '🦕']],
-  ['hamster', 'Hamsterul Ronț', 'comun', ['🐹', '🐿️', '🦫']],
-  ['delfin', 'Delfinul Stropitor', 'rar', ['🐟', '🐬', '🐋']],
-  ['bufnita', 'Bufnița Înțeleaptă', 'rar', ['🐦', '🦉', '🦅']],
-  ['panda', 'Ursulețul Panda', 'rar', ['🐼', '🐻', '🐻‍❄️']],
-  ['fluture', 'Fluturașul Zbor', 'rar', ['🐛', '🐝', '🦋']],
-  ['dragon', 'Dragonelul Fulger', 'legendar', ['🦎', '🐉', '🐲']],
-  ['unicorn', 'Unicornul Curcubeu', 'legendar', ['🐴', '🦄', '🦄']],
-  ['pasare-foc', 'Pasărea de Foc', 'legendar', ['🐤', '🦜', '🦅']],
-].map(([id, nume, raritate, etape]) => ({ id, nume, raritate, etape }));
+  ['pisi', 'Pisicuța Miau', 0, ['🐱', '🐈', '🐆']],
+  ['catel', 'Cățelul Hau', 0, ['🐶', '🐕', '🐺']],
+  ['iepuras', 'Iepurașul Țup', 0, ['🐰', '🐇', '🦘']],
+  ['broscuta', 'Broscuța Oac', 0, ['🐸', '🐊', '🦖']],
+  ['puisor', 'Puișorul Piu', 0, ['🐣', '🐥', '🐓']],
+  ['testoasa', 'Țestoasa Leneșă', 0, ['🐢', '🦎', '🦕']],
+  ['hamster', 'Hamsterul Ronț', 0, ['🐹', '🐿️', '🦫']],
+  ['delfin', 'Delfinul Stropitor', 0, ['🐟', '🐬', '🐋']],
+  ['bufnita', 'Bufnița Înțeleaptă', 0, ['🐦', '🦉', '🦅']],
+  ['panda', 'Ursulețul Panda', 0, ['🐼', '🐻', '🐻‍❄️']],
+  ['fluture', 'Fluturașul Zbor', 0, ['🐛', '🐝', '🦋']],
+  ['dragon', 'Dragonelul Fulger', 10, ['🦎', '🐉', '🐲']],
+  ['unicorn', 'Unicornul Curcubeu', 20, ['🐴', '🦄', '🦄']],
+  ['pasare-foc', 'Pasărea de Foc', 30, ['🐤', '🦜', '🦅']],
+].map(([id, nume, dupa, etape]) => ({ id, nume, dupa, raritate: dupa ? 'special' : 'obisnuit', etape }));
 const DUPA_ID = new Map(SPECII.map((x) => [x.id, x]));
-const SANSE = { legendar: 0.06, rar: 0.26 }; // restul: comun
 const PRAG = [0, 100, 300]; // XP pentru etapele 1, 2, 3
 const XP_MAX = 600;
 const XP_CORECT = 20;
@@ -55,6 +56,18 @@ function caldura(s) {
   run('UPDATE students SET ou_caldura = MIN(ou_caldura + 1, 9) WHERE id = ?', s.id);
 }
 
+/** Câte lecții diferite a terminat copilul (drumul și lecțiile animate): deblochează animăluțele speciale. */
+const lectiiTerminate = (s) =>
+  one('SELECT COUNT(*) AS n FROM (SELECT lesson FROM drum WHERE student_id = ? AND facuta = 1 UNION SELECT lectie FROM animata_nivel WHERE student_id = ?)', s.id, s.id).n;
+
+/** Ce animăluțe poate alege copilul acum: cele deblocate pe care nu le are; dacă le are pe toate, oricare deblocat. */
+function disponibile(s, lectii = lectiiTerminate(s)) {
+  const are = new Set(all('SELECT specie FROM animale WHERE student_id = ?', s.id).map((a) => a.specie));
+  const deblocate = SPECII.filter((sp) => lectii >= sp.dupa);
+  const noi = deblocate.filter((sp) => !are.has(sp.id));
+  return noi.length ? noi : deblocate;
+}
+
 function hranaAzi(x) {
   return x.hrana_zi === F.ziRo() ? x.hrana_n : 0;
 }
@@ -63,6 +76,7 @@ function pentruCopil(s) {
   const premium = F.premiumCopil(s.id);
   const animale = all('SELECT * FROM animale WHERE student_id = ? ORDER BY id DESC', s.id).map((a) => out(a, x.animal_ales));
   const are = new Set(animale.map((a) => a.specie));
+  const lectii = lectiiTerminate(s);
   return {
     ou: { caldura: Math.min(x.ou_caldura, necesar(s)), necesar: necesar(s), gata: x.ou_caldura >= necesar(s) },
     pret_ou: PRET_OU,
@@ -70,12 +84,19 @@ function pentruCopil(s) {
     premium,
     hrana: { azi: hranaAzi(x), max: premium ? HRANA_ZI.premium : HRANA_ZI.gratuit, corect: XP_CORECT },
     animale,
-    album: SPECII.map((sp) => ({ id: sp.id, nume: are.has(sp.id) ? sp.nume : '???', raritate: sp.raritate, emoji: are.has(sp.id) ? sp.etape[0] : null })),
+    lectii,
+    // toate animăluțele se văd de la început (copilul alege ce clocește); cele speciale au pragul lor de lecții
+    album: SPECII.map((sp) => ({ id: sp.id, nume: sp.nume, raritate: sp.raritate, dupa: sp.dupa, deblocat: lectii >= sp.dupa, are: are.has(sp.id), emoji: sp.etape[0] })),
+    disponibile: disponibile(s, lectii).map((sp) => sp.id),
   };
 }
 
-function clocire(s, { cumpara = false } = {}, r = Math.random) {
+function clocire(s, { cumpara = false, specie = null } = {}) {
   const x = elev(s);
+  // fără noroc: copilul alege animăluțul (dacă nu alege, primește următorul din album, în ordine)
+  const lista = disponibile(s);
+  const sp = specie ? lista.find((y) => y.id === specie) : lista[0];
+  if (!sp) throw new HttpError(400, DUPA_ID.has(specie) ? 'Alege un animăluț pe care nu-l ai încă (sau unul deblocat). 🐾' : 'Animăluțul nu există.');
   if (one('SELECT COUNT(*) AS n FROM animale WHERE student_id = ?', s.id).n >= MAX_ANIMALE) throw new HttpError(400, 'Ai deja foarte multe animăluțe! 🐾');
   if (cumpara) {
     const u = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', PRET_OU, s.id, PRET_OU);
@@ -84,14 +105,7 @@ function clocire(s, { cumpara = false } = {}, r = Math.random) {
     if (x.ou_caldura < necesar(s)) throw new HttpError(409, `Oul mai are nevoie de ${necesar(s) - x.ou_caldura} lecții noi ca să se clocească. 🥚`);
     run('UPDATE students SET ou_caldura = ou_caldura - ? WHERE id = ?', necesar(s), s.id);
   }
-  const k = r();
-  const raritate = k < SANSE.legendar ? 'legendar' : k < SANSE.legendar + SANSE.rar ? 'rar' : 'comun';
-  const lista = SPECII.filter((sp) => sp.raritate === raritate);
-  // întâi speciile pe care nu le are
   const are = new Set(all('SELECT specie FROM animale WHERE student_id = ?', s.id).map((a) => a.specie));
-  const noi = lista.filter((sp) => !are.has(sp.id));
-  const din = noi.length && r() < 0.75 ? noi : lista;
-  const sp = din[Math.floor(r() * din.length)] || lista[0];
   const id = Number(run('INSERT INTO animale (student_id, specie) VALUES (?, ?)', s.id, sp.id).lastInsertRowid);
   if (!x.animal_ales) run('UPDATE students SET animal_ales = ? WHERE id = ?', id, s.id);
   const a = one('SELECT * FROM animale WHERE id = ?', id);
@@ -144,4 +158,4 @@ function raspunde(s, aid, ales) {
   return { corect, corectIndex: p.q.corect, animal: dupa, evoluat: dupa.etapa > inainte, hrana: { azi: n, max: F.premiumCopil(s.id) ? HRANA_ZI.premium : HRANA_ZI.gratuit } };
 }
 
-module.exports = { SPECII, PRAG, XP_MAX, XP_CORECT, OU, PRET_OU, HRANA_ZI, etapa, companion, caldura, pentruCopil, clocire, alege, intrebare, raspunde, _asteapta: asteapta };
+module.exports = { SPECII, PRAG, XP_MAX, XP_CORECT, OU, PRET_OU, HRANA_ZI, etapa, companion, caldura, lectiiTerminate, disponibile, pentruCopil, clocire, alege, intrebare, raspunde, _asteapta: asteapta };

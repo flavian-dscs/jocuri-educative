@@ -1,6 +1,6 @@
 'use strict';
 // Aplicația pentru familii la clasa pregătitoare: drumul e făcut din lecțiile animate, în ordinea programei;
-// lecția reușită (60%) o deschide pe următoarea, iar Premium deblochează în orice ordine.
+// lecția reușită (8 din 10) o deschide pe următoarea, iar Premium deblochează în orice ordine.
 process.env.DB_FILE = ':memory:';
 process.env.ADMIN_PASSWORD = 'parola-admin';
 
@@ -43,12 +43,18 @@ test('familie: drumul de la clasa pregătitoare', async () => {
     assert.equal(l1.blocata, false);
     assert.equal(l2.blocata, true);
 
-    // sub 60%: lecția rămâne de refăcut; peste: se deschide următoarea
-    await p('POST', `/copii/${id}/lectie-animata/${l1.id}/gata`, { total: 10, corecte: 5 });
+    // sub 8 din 10: lecția rămâne de refăcut (a doua încercare: doar exercițiile); de la 8 din 10 se deschide următoarea
+    let g = await p('POST', `/copii/${id}/lectie-animata/${l1.id}/gata`, { total: 10, corecte: 5 });
+    assert.equal(g.body.trecuta, false);
+    g = await p('POST', `/copii/${id}/lectie-animata/${l1.id}/gata`, { total: 10, corecte: 7 });
+    assert.equal(g.body.trecuta, false);
     d = (await p('GET', `/copii/${id}/drum`)).body;
     assert.equal(rom()[0].parcursa, false);
     assert.equal(rom()[1].blocata, true);
-    await p('POST', `/copii/${id}/lectie-animata/${l1.id}/gata`, { total: 10, corecte: 9 });
+    // a doua încercare (doar exercițiile): 3 din 5 nu ajung, 4 din 5 da
+    assert.equal((await p('POST', `/copii/${id}/lectie-animata/${l1.id}/gata`, { total: 5, corecte: 3 })).body.trecuta, false);
+    g = await p('POST', `/copii/${id}/lectie-animata/${l1.id}/gata`, { total: 10, corecte: 8 });
+    assert.equal(g.body.trecuta, true);
     d = (await p('GET', `/copii/${id}/drum`)).body;
     assert.equal(rom()[0].parcursa, true);
     assert.equal(rom()[1].blocata, false);

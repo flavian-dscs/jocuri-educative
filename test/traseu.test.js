@@ -75,6 +75,8 @@ test('traseul cu obstacole și timpul în jocuri', async () => {
     assert.equal((await p('GET', `/copii/${ana.id}/lume`)).body.ramas, 0);
     assert.equal((await p('GET', `/copii/${ana.id}/lume/intrebare`)).status, 429);
     assert.equal((await p('POST', `/copii/${ana.id}/traseu/start`, { nivel: 'usor' })).status, 429);
+    // meseriile: tura începută se termină, dar una nouă nu mai pornește
+    assert.equal((await p('POST', `/copii/${ana.id}/meserii/start`, { meserie: 'pompier' })).status, 429);
   } finally {
     delete process.env.ZI_AZI;
     server.close();

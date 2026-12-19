@@ -111,16 +111,24 @@ test('notificări, discuții, emailuri și fișe', async () => {
     assert.equal(ales[0].topic, 'intrebare');
     assert.ok(ales.every((x) => x.text.startsWith('Idee')));
 
-    // fișele: gratuit = una pe săptămână, după 5 zile la rând
+    // fișele: gratuit = una pe săptămână, după 3 zile active în săptămâna aceea (oricare, nu neapărat la rând)
     let fs = (await p('GET', `/copii/${ana.id}/fise`)).body;
     assert.equal(fs.fise.length, 1);
     const f1 = fs.fise[0];
     assert.equal(f1.deschisa, false);
     assert.equal(fs.gratuit.poate, false);
     assert.equal((await p('POST', `/copii/${ana.id}/fise/${f1.id}/deschide`, {})).status, 402);
-    for (let k = 1; k <= 4; k++) run('INSERT INTO timp_zi (student_id, day, sec) VALUES (?, ?, 60)', ana.id, F.plusZile(F.ziRo(), -k));
+    // zilele din săptămâna de acum (luni–duminică), altele decât azi
+    const alteZile = [0, 1, 2, 3, 4, 5, 6].map((i) => F.plusZile(F.luniDin(F.ziRo()), i)).filter((z) => z !== F.ziRo());
+    run('INSERT INTO timp_zi (student_id, day, sec) VALUES (?, ?, 60)', ana.id, alteZile[0]);
+    run('INSERT INTO timp_zi (student_id, day, sec) VALUES (?, ?, 60)', ana.id, F.plusZile(F.luniDin(F.ziRo()), -3)); // săptămâna trecută: nu contează
     fs = (await p('GET', `/copii/${ana.id}/fise`)).body;
-    assert.equal(fs.gratuit.zile, 5);
+    assert.equal(fs.gratuit.zile, 2);
+    assert.equal(fs.gratuit.poate, false);
+    run('INSERT INTO zile_active (student_id, day) VALUES (?, ?)', ana.id, alteZile[3]); // de ex. o zi cu jocuri
+    fs = (await p('GET', `/copii/${ana.id}/fise`)).body;
+    assert.equal(fs.gratuit.trebuie, 3);
+    assert.equal(fs.gratuit.zile, 3);
     assert.equal(fs.gratuit.poate, true);
     assert.equal((await p('POST', `/copii/${ana.id}/fise/${f1.id}/deschide`, {})).status, 200);
     assert.equal(one('SELECT gratuita FROM fise_familie WHERE id = ?', f1.id).gratuita, 1);

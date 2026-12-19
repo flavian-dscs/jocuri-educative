@@ -10,16 +10,45 @@ const { seedDemo } = require('../server/seed-demo');
 const { run, one, all } = require('../server/db');
 const S = require('../server/stickers');
 
-test('catalogul: 7 pagini × 10, câte 6 comune, 3 rare, 1 legendar, cu informații', () => {
+test('catalogul: 7 pagini × 10, fiecare cu abțibildul paginii la sfârșit, cu informații', () => {
   assert.equal(S.PAGES.length, 7);
   assert.equal(new Set(S.ALL.map((s) => s.id)).size, S.ALL.length);
   for (const p of S.PAGES) {
     const n = (r) => p.stickers.filter((s) => s.rarity === r).length;
-    assert.deepEqual([p.stickers.length, n('comun'), n('rar'), n('legendar')], [10, 6, 3, 1], p.id);
+    assert.deepEqual([p.stickers.length, n('comun'), n('pagina')], [10, 9, 1], p.id);
+    assert.equal(p.stickers[9].rarity, 'pagina', 'abțibildul paginii e ultimul');
     for (const s of p.stickers) assert.ok(s.fact.length > 30 && s.name && s.icon, s.id);
   }
-  const pack = S.drawPack();
-  assert.equal(pack.length, S.PACK_SIZE);
+  assert.equal(S.CHANCE, undefined, 'fără șanse');
+  // materiile au paginile lor
+  for (const pagini of Object.values(S.PAGINI_MATERIE)) for (const id of pagini) assert.ok(S.PAGES.some((p) => p.id === id), id);
+});
+
+test('plicul: abțibildurile lipsă în ordinea albumului, fără dubluri și fără noroc', () => {
+  const pack = S.drawPack(new Set());
+  assert.deepEqual(pack.map((x) => x.id), S.ALL.slice(0, S.PACK_SIZE).map((x) => x.id));
+  // același album → același plic (nu e la noroc)
+  assert.deepEqual(S.drawPack(new Set()).map((x) => x.id), pack.map((x) => x.id));
+  // sare peste ce are deja, trece pe pagina următoare
+  const are = new Set(S.ALL.slice(0, 8).map((x) => x.id));
+  are.add(S.ALL[9].id);
+  assert.deepEqual(S.drawPack(are).map((x) => x.id), [S.ALL[8].id, S.ALL[10].id, S.ALL[11].id, S.ALL[12].id]);
+  // tot albumul, plic cu plic: fiecare abțibild o singură dată
+  const lipite = new Set();
+  for (let k = 0; k < 30; k++) {
+    const p = S.drawPack(lipite);
+    for (const x of p) {
+      assert.ok(!lipite.has(x.id), `dublură: ${x.id}`);
+      lipite.add(x.id);
+    }
+  }
+  assert.equal(lipite.size, S.ALL.length);
+  assert.deepEqual(S.drawPack(lipite), [], 'albumul complet: plicul e gol');
+  // lecția: pagina materiei ei
+  assert.equal(S.pentruLectie(new Set(), 'istorie').page, 'istorie');
+  assert.equal(S.pentruLectie(new Set(), 'stiinte').page, 'animale');
+  assert.equal(S.pentruLectie(new Set(S.PAGES[1].stickers.map((x) => x.id)), 'stiinte').page, 'spatiu', 'pagina plină: următoarea a materiei');
+  assert.equal(S.pentruLectie(new Set(), 'engleza').id, S.ALL[0].id, 'materie fără pagină: ordinea albumului');
 });
 
 test('plicuri, schimb de dubluri și pagină completă', async () => {
@@ -53,7 +82,8 @@ test('plicuri, schimb de dubluri și pagină completă', async () => {
     assert.equal(r.status, 200, JSON.stringify(r.body));
     assert.equal(r.body.student.coins, 10);
     assert.equal(r.body.opened.stickers.length, 4);
-    assert.ok(r.body.opened.stickers[0].isNew);
+    assert.ok(r.body.opened.stickers.every((x) => x.isNew), 'fără dubluri');
+    assert.deepEqual(r.body.opened.stickers.map((x) => x.id), S.ALL.slice(0, 4).map((x) => x.id), 'în ordinea albumului');
 
     r = await call('POST', `/students/${st.id}/album/plic`);
     assert.equal(r.status, 400, 'fără destui bănuți');
@@ -64,6 +94,7 @@ test('plicuri, schimb de dubluri și pagină completă', async () => {
     run("INSERT INTO student_stickers (student_id, sticker_id, count) VALUES (?, 'urs', 4)", st.id);
     r = await call('POST', `/students/${st.id}/album/schimb`);
     assert.equal(r.status, 200, JSON.stringify(r.body));
+    assert.equal(r.body.swapped.stickers[0].id, S.ALL[0].id, 'schimbul dă abțibildul următor din album');
     assert.equal(r.body.owned, 2);
     assert.equal(r.body.duplicates, 0);
     assert.equal((await call('POST', `/students/${st.id}/album/schimb`)).status, 400);
@@ -81,6 +112,10 @@ test('plicuri, schimb de dubluri și pagină completă', async () => {
     assert.deepEqual(r.body.swapped.completed.map((p) => p.id), [S.PAGES[0].id]);
     assert.equal(one('SELECT xp FROM students WHERE id = ?', st.id).xp, xp0 + S.PAGE_XP);
     assert.equal(r.body.owned, 70);
+    run('UPDATE students SET coins = 100 WHERE id = ?', st.id);
+    r = await call('POST', `/students/${st.id}/album/plic`);
+    assert.equal(r.status, 400, 'albumul complet: nu se mai cumpără plicuri');
+    assert.equal(one('SELECT coins FROM students WHERE id = ?', st.id).coins, 100);
     assert.equal(all("SELECT * FROM sticker_events WHERE student_id = ? AND kind = 'pagina'", st.id).length, 1);
 
     // joc cu toată clasa (Statuile): recompensă pentru prezenți, o singură dată

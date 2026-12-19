@@ -89,10 +89,12 @@ router.post('/students/:id/album/plic', (req, res) => {
   if (!s.active) throw new HttpError(400, 'Elevul nu mai este în clasă.');
   const out = tx(() => {
     const cur = one('SELECT * FROM students WHERE id = ?', s.id);
+    const pack = S.drawPack(ownedMap(s.id));
+    if (!pack.length) throw new HttpError(400, 'Albumul este complet! Nu mai lipsește niciun abțibild.');
     if (cur.coins < S.PACK_PRICE) throw new HttpError(400, `Un plic costă ${S.PACK_PRICE} bănuți, iar ${cur.first_name} are doar ${cur.coins}.`);
     run('UPDATE students SET coins = coins - ? WHERE id = ?', S.PACK_PRICE, s.id);
     const before = progress(cur.xp);
-    const r = addStickers(cur, S.drawPack(), req.user.id);
+    const r = addStickers(cur, pack, req.user.id);
     run("INSERT INTO sticker_events (student_id, user_id, kind, detail, coins, xp) VALUES (?, ?, 'plic', ?, ?, ?)",
       s.id, req.user.id, r.stickers.map((x) => x.id).join(','), -S.PACK_PRICE, r.completed.length * S.PAGE_XP);
     const after = progress(one('SELECT xp FROM students WHERE id = ?', s.id).xp);
@@ -109,7 +111,7 @@ router.post('/students/:id/album/schimb', (req, res) => {
     const owned = ownedMap(s.id);
     const dups = [...owned.entries()].filter(([, c]) => c > 1).sort((a, b) => b[1] - a[1]);
     if (dups.reduce((a, [, c]) => a + c - 1, 0) < S.SWAP_COST) throw new HttpError(400, `Pentru un schimb sunt necesare ${S.SWAP_COST} dubluri.`);
-    const missing = S.ALL.filter((x) => !owned.has(x.id));
+    const missing = S.lipsa(owned, 1);
     if (!missing.length) throw new HttpError(400, 'Albumul este complet! Nu mai lipsește niciun abțibild.');
     // dăm dublurile, începând cu cele pe care le are de cele mai multe ori
     let left = S.SWAP_COST;
@@ -123,7 +125,7 @@ router.post('/students/:id/album/schimb', (req, res) => {
       left--;
     }
     const before = progress(one('SELECT xp FROM students WHERE id = ?', s.id).xp);
-    const pick = missing[Math.floor(Math.random() * missing.length)];
+    const pick = missing[0]; // abțibildul următor din album, fără noroc
     const r = addStickers(s, [pick], req.user.id);
     run("INSERT INTO sticker_events (student_id, user_id, kind, detail, xp) VALUES (?, ?, 'schimb', ?, ?)",
       s.id, req.user.id, `${given.join(',')}>${pick.id}`, r.completed.length * S.PAGE_XP);
@@ -133,5 +135,39 @@ router.post('/students/:id/album/schimb', (req, res) => {
   respond(res, s, cls, req, { swapped: out });
 });
 
+/**
+ * La prima trecere a unei lecții: abțibildul următor din pagina materiei lecției (vezi S.PAGINI_MATERIE).
+ * O singură dată pe lecție (după id). Întoarce { id, name, icon, page, pagina, lectie, completed }
+ * sau null (lecția a mai dat un abțibild sau albumul e complet).
+ */
+function pentruLectie(student, { id, titlu, materie } = {}) {
+  const cheie = `lectie:${id}:`;
+  if (id && one("SELECT 1 AS x FROM sticker_events WHERE student_id = ? AND kind = 'plic' AND substr(detail, 1, length(?)) = ?", student.id, cheie, cheie)) return null;
+  const st = S.pentruLectie(ownedMap(student.id), materie);
+  if (!st) return null;
+  const r = addStickers(student, [st], null);
+  run("INSERT INTO sticker_events (student_id, kind, detail, xp) VALUES (?, 'plic', ?, ?)", student.id, `${cheie}${st.id}`, r.completed.length * S.PAGE_XP);
+  const p = S.PAGES.find((x) => x.id === st.page);
+  return { id: st.id, name: st.name, icon: st.icon, fact: st.fact, rarity: st.rarity, page: st.page, pagina: p.title, lectie: titlu || null, completed: r.completed };
+}
+
+/** Plicul cumpărat de copil în aplicația familiei: următoarele abțibilduri lipsă, pe bănuți. */
+function cumparaPlic(student) {
+  return tx(() => {
+    const cur = one('SELECT * FROM students WHERE id = ?', student.id);
+    const pack = S.drawPack(ownedMap(cur.id));
+    if (!pack.length) throw new HttpError(400, 'Albumul este complet! Nu mai lipsește niciun abțibild. 🎉');
+    const u = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', S.PACK_PRICE, cur.id, S.PACK_PRICE);
+    if (!u.changes) throw new HttpError(400, `Un plic costă ${S.PACK_PRICE} bănuți, iar tu ai ${cur.coins}. 💰`);
+    const r = addStickers(cur, pack, null);
+    run("INSERT INTO sticker_events (student_id, kind, detail, coins, xp) VALUES (?, 'plic', ?, ?, ?)", cur.id, r.stickers.map((x) => x.id).join(','), -S.PACK_PRICE, r.completed.length * S.PAGE_XP);
+    return r;
+  });
+}
+
 module.exports = router;
 module.exports.addStickers = addStickers;
+module.exports.cumparaPlic = cumparaPlic;
+module.exports.albumState = albumState;
+module.exports.ownedMap = ownedMap;
+module.exports.pentruLectie = pentruLectie;

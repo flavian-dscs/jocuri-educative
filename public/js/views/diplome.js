@@ -60,7 +60,7 @@ export function diplomaCard(c) {
         mic(model.id, 0.12),
         h('div', { style: { flex: 1 } },
           h('div', {}, h('b', {}, 'Modelul clasei: '), `${model.id}. ${model.nume}`),
-          h('div', { class: 'muted small' }, 'Diplomele vin singure când un copil învață o unitate întreagă, face provocarea zilei 10, 30 sau 100 de zile la rând ori completează o pagină din album. Le poți da și tu, pentru orice motiv.'),
+          h('div', { class: 'muted small' }, 'Diplomele vin singure când un copil învață o unitate întreagă, face provocarea zilei în 10, 30 sau 100 de zile (în total, nu neapărat la rând) ori completează o pagină din album. Le poți da și tu, pentru orice motiv.'),
           h('div', { class: 'actions', style: { marginTop: '8px' } },
             h('button', { class: 'btn btn-sm', onclick: () => alegeModel(d.model, async (id) => (await api.put(`/classes/${c.id}/diplome/model`, { model: id }), toast('Am schimbat modelul clasei.'), incarca())) }, '🎨 Schimbă modelul'),
             h('button', { class: 'btn btn-sm btn-primary', onclick: () => diplomaNoua() }, '+ Diplomă'),

@@ -26,7 +26,7 @@ test('seria: doar zilele de școală, weekendul nu o strică', () => {
   assert.equal(Z.deScoala('2026-12-12'), false);
 });
 
-test('provocarea zilei: link comun, link personal, recompensă o dată pe zi, serii', async () => {
+test('provocarea zilei: link comun, link personal, recompensă o dată pe zi, zile pe săptămână și total', async () => {
   ensureSuperadmin();
   const log = console.log;
   console.log = () => {};
@@ -60,7 +60,8 @@ test('provocarea zilei: link comun, link personal, recompensă o dată pe zi, se
     assert.equal(code.length, 7);
     assert.equal(r.body.mod, 'comun');
     assert.equal(r.body.zile.length, 5);
-    assert.equal(r.body.clasament, true, 'implicit seriile se văd');
+    assert.equal(r.body.clasament, true, 'implicit obiectivul comun se vede');
+    assert.equal(r.body.obiectiv.facute, 0);
 
     // lecțiile săptămânii alese de învățător
     assert.equal((await inv('PUT', `/classes/${cls}/zi`, { lessons: ['gresit'] })).status, 400);
@@ -76,12 +77,15 @@ test('provocarea zilei: link comun, link personal, recompensă o dată pe zi, se
     assert.deepEqual(r.body.homework.lessons, [L1]);
     const elevi = r.body.students;
     assert.ok(elevi.length > 3);
-    assert.equal(elevi[0].serie, 0, 'seriile se văd');
+    assert.equal(elevi[0].serie, undefined, 'colegii nu își văd seriile');
+    assert.equal(elevi[0].sapt, undefined, 'nici zilele');
+    assert.equal(r.body.zi.obiectiv.tinta, 3 * elevi.length, 'ținta clasei: 3 × numărul elevilor');
 
     // o greșeală veche a elevului revine
     run("INSERT INTO answers (org_id, class_id, student_id, subject, lesson, cheie, prompt, answer, correct, exercise) VALUES (?, ?, ?, 'matematica', ?, 'g', '7 + 7 = ?', '15', 0, ?)", org, cls, elevi[0].id, L1, JSON.stringify({ subject: 'matematica', prompt: '7 + 7 = ?', choices: ['14', '15'], correctIndex: 0 }));
     r = await anonim('GET', `/zi/${code}/elev/${elevi[0].id}`);
     assert.equal(r.body.greseli[0].prompt, '7 + 7 = ?');
+    assert.deepEqual([r.body.sapt, r.body.total], [{ facute: 0, din: 5 }, 0]);
 
     const lista = [raspuns(1, true), raspuns(2, true), raspuns(3, true), raspuns(4, false), raspuns(5, true)];
     process.env.ZI_AZI = '2026-12-12'; // sâmbătă
@@ -90,15 +94,33 @@ test('provocarea zilei: link comun, link personal, recompensă o dată pe zi, se
     r = await anonim('POST', `/zi/${code}/trimite`, { student_id: elevi[0].id, answers: lista });
     {
       assert.equal(r.status, 201, JSON.stringify(r.body));
-      assert.deepEqual([r.body.correct, r.body.xp, r.body.coins, r.body.serie, r.body.first], [4, 18, 2, 1, true]);
-      assert.ok(Array.isArray(r.body.clasament));
+      assert.deepEqual([r.body.correct, r.body.xp, r.body.coins, r.body.zile, r.body.first], [4, 18, 2, 1, true]);
+      assert.deepEqual(r.body.sapt, { facute: 1, din: 5 });
+      assert.equal(r.body.serie, undefined);
+      assert.equal(r.body.clasament, undefined, 'fără clasamentul seriilor');
+      assert.deepEqual([r.body.obiectiv.facute, r.body.obiectiv.tinta], [1, 3 * elevi.length]);
       r = await anonim('POST', `/zi/${code}/trimite`, { student_id: elevi[0].id, answers: lista });
       assert.deepEqual([r.body.first, r.body.xp], [false, 0], 'o singură recompensă pe zi');
-      // seria de 5 zile aduce un plic
-      for (let z = Z.plus(azi, -1), n = 0; n < 4; z = Z.plus(z, -1)) if (Z.deScoala(z)) (run('INSERT INTO daily (student_id, day) VALUES (?, ?)', elevi[1].id, z), n++);
+      // 5 zile făcute în total (nu la rând: cu goluri între ele) aduc un plic
+      const zileCuGoluri = (n) => {
+        const l = [];
+        for (let z = Z.plus(azi, -2); l.length < n; z = Z.plus(z, -2)) if (Z.deScoala(z)) l.push(z);
+        return l;
+      };
+      for (const z of zileCuGoluri(4)) run('INSERT INTO daily (student_id, day) VALUES (?, ?)', elevi[1].id, z);
+      assert.equal(Z.serie(Z.zileFacute([elevi[1].id], azi).get(elevi[1].id), azi), 0, 'nu are zile la rând');
       r = await anonim('POST', `/zi/${code}/trimite`, { student_id: elevi[1].id, answers: lista });
-      assert.equal(r.body.serie, 5);
+      assert.equal(r.body.zile, 5);
+      assert.equal(r.body.plic.prag, 5);
       assert.equal(r.body.plic.stickers.length, 4);
+      // cine a primit deja plicul pentru 5 (pe vremea seriei) nu-l primește a doua oară
+      for (const z of zileCuGoluri(4)) run('INSERT INTO daily (student_id, day) VALUES (?, ?)', elevi[3].id, z);
+      run("INSERT INTO sticker_events (student_id, kind, detail) VALUES (?, 'plic', 'serie-5')", elevi[3].id);
+      r = await anonim('POST', `/zi/${code}/trimite`, { student_id: elevi[3].id, answers: lista });
+      assert.equal(r.body.zile, 5);
+      assert.equal(r.body.plic, null, 'același prag nu se dă de două ori');
+      // săptămâna nu se „pierde”: elevul vede câte zile a făcut în săptămâna asta (luni, miercuri și azi, vineri)
+      assert.deepEqual(r.body.sapt, { facute: 3, din: 5 });
     }
 
     // link personal; în modul „personal” linkul comun nu mai merge
@@ -116,7 +138,7 @@ test('provocarea zilei: link comun, link personal, recompensă o dată pe zi, se
     assert.notEqual(nou, tok);
     assert.equal((await anonim('GET', `/zi/p/${tok}`)).status, 404, 'linkul vechi nu mai merge');
 
-    // directorul ascunde seriile colegilor
+    // directorul ascunde obiectivul comun
     assert.equal((await inv('PUT', `/orgs/${org}/setari`, { zi_clasament: false })).status, 403, 'doar directorul');
     const dir = sesiune();
     assert.equal((await dir('POST', '/auth/login', { email: 'director@scoala-demo.ro', password: 'demo1234' })).status, 200);
@@ -125,18 +147,23 @@ test('provocarea zilei: link comun, link personal, recompensă o dată pe zi, se
     await inv('PUT', `/classes/${cls}/zi`, { mod: 'comun' });
     r = await anonim('GET', `/zi/${code}`);
     assert.equal(r.body.students[0].serie, undefined, 'fără serii ale colegilor');
+    assert.equal(r.body.zi.obiectiv, null, 'fără obiectivul comun');
     r = await anonim('GET', `/zi/p/${nou}`);
-    assert.equal(typeof r.body.students[0].serie, 'number', 'seria lui o vede mereu');
+    assert.deepEqual(r.body.students[0].sapt, { facute: 1, din: 5 }, 'zilele lui le vede mereu');
+    assert.equal(r.body.students[0].total, 1);
 
     // pagina părinților are linkul personal și seria
     const pt = 'p'.repeat(24);
     run('UPDATE students SET parent_token = ? WHERE id = ?', pt, elevi[2].id);
     r = await anonim('GET', `/parinte/${pt}`);
     assert.equal(r.body.zi.link, `/zi/p/${nou}`);
+    assert.deepEqual([r.body.zi.sapt, r.body.zi.total, r.body.zi.serie], [{ facute: 1, din: 5 }, 1, undefined]);
 
-    // profesorul vede seriile clasei
+    // învățătorul vede zilele fiecărui elev (săptămâna și totalul)
     r = await inv('GET', `/classes/${cls}/zi`);
-    if (scoala) assert.equal(r.body.elevi.find((x) => x.id === elevi[1].id).serie, 5);
+    const e1 = r.body.elevi.find((x) => x.id === elevi[1].id);
+    assert.deepEqual([e1.sapt, e1.total], [{ facute: 3, din: 5 }, 5]);
+    assert.equal(r.body.obiectiv.facute, 8, 'clasa: 8 provocări săptămâna asta');
   } finally {
     delete process.env.ZI_AZI;
     server.close();
