@@ -32,6 +32,25 @@ function deschideSesiune(res, parentId) {
   run('INSERT INTO parent_sessions (token, parent_id, expires_at, parinte_pana) VALUES (?, ?, ?, ?)', token, parentId, expires.toISOString(), new Date(Date.now() + MIN_PARINTE * 60e3).toISOString());
   res.cookie(COOKIE, token, { httpOnly: true, sameSite: 'lax', secure: process.env.COOKIE_SECURE === '1', expires, path: '/' });
 }
+// abțibildurile din jocuri: după o acțiune reușită într-un joc (POST/PUT), serverul verifică pragurile jocului
+// și adaugă în răspuns abțibildurile câștigate acum (`abtibilduri_noi`), ca jocul să spună „Ai câștigat abțibildul…”
+router.use('/copii/:id', (req, res, next) => {
+  const grupuri = req.method === 'GET' ? null : require('../album-copil').grupRuta(req.path);
+  if (!grupuri) return next();
+  const json = res.json.bind(res);
+  res.json = (body) => {
+    if (res.statusCode < 300 && body && typeof body === 'object' && !Array.isArray(body)) {
+      try {
+        const noi = require('../album-copil').verificaJocuri(Number(req.params.id), grupuri);
+        if (noi.length) body = { ...body, abtibilduri_noi: noi };
+      } catch (e) {
+        console.error('Abțibildurile din jocuri:', e.message);
+      }
+    }
+    return json(body);
+  };
+  next();
+});
 router.use((req, _res, next) => {
   req.parinte = null;
   const t = req.cookies?.[COOKIE];
@@ -612,7 +631,7 @@ router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
     N.dupaAnimata(s, l, { correct: corecte, total, stele: n });
   }
   // prima trecere a lecției (la pregătitoare: cu pragul ei): abțibildul următor din pagina materiei, o dată pe lecție
-  const abtibild = trecuta !== false ? require('./album').pentruLectie(s, { id: l.id, titlu: l.titlu, materie: l.materie }) : null;
+  const abtibild = trecuta !== false ? require('../album-copil').pentruLectie(s, { id: l.id }) : null;
   // jocurile de după lecție („Hai la joacă”) folosesc întrebările ei (la Completă: simple și mai grele)
   await require('../lectie-joc').alege(s, l.id, nivel).catch(() => {});
   res.json({
@@ -825,12 +844,21 @@ router.get('/copii/:id/lume/intrebare', (req, res) => {
 router.post('/copii/:id/lume/raspuns', (req, res) => res.json(Lu.raspunde(copilul(req), req.body?.ales)));
 router.post('/copii/:id/lume/magazin', (req, res) => res.json(Lu.cumpara(copilul(req), { tip: req.body?.tip, pachete: req.body?.pachete }))); // cuburi pe bănuți
 // albumul cu abțibilduri al copilului (fără noroc: lecțiile și plicurile dau abțibildurile lipsă, în ordine)
-const albumCopil = (s) => ({ ...require('./album').albumState(s.id), bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins, reguli: { plic: require('../stickers').PACK_PRICE, marime: require('../stickers').PACK_SIZE } });
-router.get('/copii/:id/abtibilduri', (req, res) => res.json(albumCopil(copilul(req))));
+// albumul copilului: lecțiile pe clase (câte un abțibild pentru fiecare lecție din drum), jocurile și colecțiile
+const colectii = (s) => ({ ...require('./album').albumState(s.id), reguli: { plic: require('../stickers').PACK_PRICE, marime: require('../stickers').PACK_SIZE } });
+const albumCopil = (s) => {
+  const AC = require('../album-copil');
+  return { clase: AC.albumeLectii(s), jocuri: AC.paginaJocuri(s.id), colectii: colectii(s), bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins };
+};
+router.get('/copii/:id/abtibilduri', async (req, res) => {
+  const s = copilul(req);
+  await LA.incarca(); // pregătitoarea: drumul e făcut din lecțiile animate
+  res.json(albumCopil(s));
+});
 router.post('/copii/:id/abtibilduri/plic', (req, res) => {
   const s = copilul(req);
   const deschis = require('./album').cumparaPlic(s);
-  res.json({ ...albumCopil(s), deschis });
+  res.json({ colectii: colectii(s), bani: one('SELECT coins FROM students WHERE id = ?', s.id).coins, deschis });
 });
 router.get('/copii/:id/lume/vizita/:alt', (req, res) => {
   const s = copilul(req);

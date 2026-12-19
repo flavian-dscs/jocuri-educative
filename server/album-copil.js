@@ -1,0 +1,211 @@
+'use strict';
+// „📒 Albumul meu” din aplicația familiei:
+//  1. Albumul lecțiilor, pe clase: câte un abțibild pentru FIECARE lecție a clasei: lecțiile din drum (la
+//     pregătitoare: lecțiile animate din drum) și toate lecțiile animate ale clasei din celelalte materii
+//     (științe, istorie, engleză…). O lecție animată legată de o lecție din drum (câmpul `catalog`, legătura
+//     folosită și de drum) e același abțibild. Se câștigă la prima trecere a lecției din drum (`parcursa`) sau
+//     când copilul termină lecția animată (De bază sau Completă; urma: animata_nivel / steluțele / album_lectii),
+//     deci „toate lecțiile terminate” înseamnă „album complet”. Pagini pe materii. Albumele altor clase rămân.
+//  2. Pagina „🎮 Jocuri”: abțibilduri pentru praguri precise în jocuri (efort și progres, nu viteză sau victorii
+//     asupra altora), date o singură dată, pe server, când pragul e atins.
+//  3. Colecțiile tematice (cele 70 din server/stickers.js) rămân ca pagini bonus, cu plicurile pe bănuți.
+// Fără noroc nicăieri.
+const { one, all, run, db } = require('./db');
+const LA = require('./lectii-animate');
+
+db.exec(`CREATE TABLE IF NOT EXISTS album_lectii (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  lesson     TEXT NOT NULL,                 -- lecția pentru care copilul a văzut mesajul „Ai primit abțibildul…”
+  at         TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (student_id, lesson)
+)`);
+db.exec(`CREATE TABLE IF NOT EXISTS abtibilduri_joc (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  cheie      TEXT NOT NULL,
+  at         TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (student_id, cheie)
+)`);
+
+const F = () => require('./familie');
+const NUME_CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
+const CULORI = {
+  matematica: '#2563eb', romana: '#dc2626', dezvoltare: '#16a34a', 'limba-moderna': '#7c3aed', engleza: '#7c3aed',
+  franceza: '#6d28d9', germana: '#5b21b6', muzica: '#db2777', arte: '#ea580c', 'educatie-fizica': '#0891b2', sport: '#0891b2',
+  stiinte: '#059669', istorie: '#b45309', geografie: '#0e7490', civica: '#4f46e5',
+};
+// ordinea paginilor după cele din drum (celelalte materii, la sfârșit, în ordinea asta)
+const ORDINE_MATERII = ['stiinte', 'istorie', 'geografie', 'civica', 'engleza', 'franceza', 'germana', 'dezvoltare', 'muzica', 'arte', 'sport'];
+const locMaterie = (m) => (ORDINE_MATERII.includes(m) ? ORDINE_MATERII.indexOf(m) : ORDINE_MATERII.length);
+// emoji-ul lecțiilor fără lecție animată: după temă (cuvinte din titlu), altfel unul fix din lista materiei
+const TEME = [
+  [/adun/i, '➕'], [/scăd/i, '➖'], [/înmulț/i, '✖️'], [/împărț/i, '➗'], [/fracți/i, '🍕'], [/num[eă]r|cifr|clase și ordine/i, '🔢'],
+  [/ordin|compar/i, '⚖️'], [/problem/i, '🧩'], [/lungim|măsur/i, '📏'], [/mas[aăe]\b|kilogram/i, '🏋️'], [/capacit|litru/i, '🥛'],
+  [/timp|ceas|or[ăa]\b|calendar/i, '🕒'], [/ban[ie]|leu|lei/i, '🪙'], [/figur|geometr|form[eă]|corp/i, '🔷'], [/date|tabel|grafic/i, '📊'],
+  [/sunet|liter|alfabet/i, '🔤'], [/silab/i, '👏'], [/propoz|enunț/i, '💬'], [/cuv[âi]nt/i, '🗨️'], [/substantiv/i, '🏷️'], [/verb/i, '🏃'],
+  [/adjectiv/i, '🎨'], [/pronume/i, '👉'], [/numeral/i, '🔢'], [/ortogra|punctua|semne/i, '✏️'], [/poez|vers/i, '🎵'],
+  [/povest|text|citi|lectur|basm/i, '📚'], [/scri|compun/i, '✍️'], [/comunic|dialog|vorbi|ascult/i, '🗣️'], [/scrisoar|felicit|invita/i, '✉️'],
+];
+const EMOJI_MATERIE = {
+  matematica: ['🔢', '🧮', '📐', '🎲', '🔷'], romana: ['📖', '✍️', '🔤', '📚', '💬'], dezvoltare: ['🌱', '😊', '🤝'],
+  'limba-moderna': ['🌍', '🗣️', '🇬🇧'], muzica: ['🎵', '🥁', '🎶'], arte: ['🎨', '🖍️', '✂️'], 'educatie-fizica': ['⚽', '🤸', '🏃'],
+};
+const hash = (t) => [...String(t)].reduce((a, ch) => (a * 31 + ch.codePointAt(0)) >>> 0, 7);
+function iconLectie(l, subject) {
+  const a = l.animata?.icon || LA.lectie(l.id)?.icon || LA.dupaCatalog(l.id)?.icon;
+  if (a) return a;
+  const t = TEME.find(([re]) => re.test(l.titlu || ''));
+  if (t) return t[1];
+  const lista = EMOJI_MATERIE[subject] || ['⭐', '🌟', '✨'];
+  return lista[hash(l.id) % lista.length];
+}
+
+/** Lecțiile animate terminate de copil (orice variantă): urmele din animata_nivel, steluțe și album_lectii. */
+function animateTerminate(studentId) {
+  const ids = new Set(all('SELECT lectie AS id FROM animata_nivel WHERE student_id = ? AND nivel >= 1', studentId).map((r) => r.id));
+  for (const r of all("SELECT DISTINCT ref AS id FROM stele_copil WHERE student_id = ? AND sursa IN ('animata', 'complet')", studentId)) ids.add(r.id);
+  for (const r of all('SELECT lesson AS id FROM album_lectii WHERE student_id = ?', studentId)) ids.add(r.id);
+  return ids;
+}
+
+/** Albumul lecțiilor la o clasă: pagini pe materii, cu abțibildul fiecărei lecții (din drum și animate). */
+function albumClasa(s, grade, terminate = animateTerminate(s.id)) {
+  const d = F().drumCopil(s, grade);
+  const pagini = d.materii.map((m) => ({
+    subject: m.subject, nume: m.nume,
+    abtibilduri: m.unitati.flatMap((u) => u.lectii).map((l) => {
+      const a = l.animata?.id ? null : LA.dupaCatalog(l.id); // lecția animată legată de lecția din drum: același abțibild
+      return { id: l.id, titlu: l.titlu, icon: iconLectie(l, m.subject), anim: a?.id, are: !!l.parcursa || (!!a && terminate.has(a.id)) };
+    }),
+  }));
+  const puse = new Set(pagini.flatMap((p) => p.abtibilduri.flatMap((x) => [x.id, x.anim].filter(Boolean))));
+  // toate celelalte lecții animate ale clasei, pe materii (fără variantele Complete: sunt aceeași lecție)
+  const alte = LA.toate().filter((a) => a.clasa === grade && !puse.has(a.id)).sort((a, b) => locMaterie(a.materie) - locMaterie(b.materie));
+  for (const a of alte) {
+    let p = pagini.find((x) => x.subject === a.materie);
+    if (!p) pagini.push((p = { subject: a.materie, nume: LA.materie(a.materie), abtibilduri: [] }));
+    p.abtibilduri.push({ id: a.id, titlu: a.titlu, icon: a.icon || iconLectie({ id: a.id, titlu: a.titlu }, a.materie), anim: a.id, are: terminate.has(a.id) });
+  }
+  const materii = pagini.map((m) => {
+    const castigate = m.abtibilduri.filter((x) => x.are).length;
+    return { ...m, culoare: CULORI[m.subject] || '#475569', total: m.abtibilduri.length, castigate, completa: castigate === m.abtibilduri.length && m.abtibilduri.length > 0 };
+  }).filter((m) => m.total);
+  const total = materii.reduce((a, m) => a + m.total, 0);
+  const castigate = materii.reduce((a, m) => a + m.castigate, 0);
+  return { grade, nume: NUME_CLASE[grade] || `Clasa ${grade}`, total, castigate, complet: total > 0 && castigate === total, materii };
+}
+
+/** Albumele de lecții: clasa de acum și celelalte clase la care copilul are măcar un abțibild. */
+function albumeLectii(s) {
+  const acum = F().gradeOf(s);
+  const terminate = animateTerminate(s.id);
+  const clase = [];
+  for (let g = 0; g <= 4; g++) {
+    const a = albumClasa(s, g, terminate);
+    if (g === acum || a.castigate) clase.push({ ...a, curenta: g === acum });
+  }
+  return clase;
+}
+
+/**
+ * Abțibildul unei lecții tocmai trecute (prima dată): { id, name, icon, page, pagina, lectie, completed }
+ * în formatul afișat după lecție. O singură dată pe lecție; null dacă lecția nu e în albumul clasei copilului.
+ */
+function pentruLectie(s, { id } = {}) {
+  if (!id) return null;
+  const la = LA.lectie(id); // lecția animată: în albumul clasei ei
+  const a = albumClasa(s, la && la.clasa >= 0 && la.clasa <= 4 ? la.clasa : F().gradeOf(s));
+  for (const m of a.materii) {
+    const x = m.abtibilduri.find((y) => y.id === id || y.anim === id);
+    if (!x) continue;
+    if (!x.are) return null; // lecția nu e încă trecută
+    if (!run('INSERT OR IGNORE INTO album_lectii (student_id, lesson) VALUES (?, ?)', s.id, x.id).changes) return null;
+    if (x.anim && x.anim !== x.id) run('INSERT OR IGNORE INTO album_lectii (student_id, lesson) VALUES (?, ?)', s.id, x.anim);
+    return {
+      id: x.id, name: x.titlu, icon: x.icon, page: m.subject, pagina: `${m.nume} · ${a.nume}`, lectie: x.titlu,
+      contor: { castigate: a.castigate, total: a.total },
+      completed: m.completa ? [{ id: m.subject, title: m.nume }] : [],
+    };
+  }
+  return null;
+}
+
+// ---------- abțibildurile din jocuri ----------
+const n = (sql, ...p) => {
+  try {
+    return one(sql, ...p)?.n || 0;
+  } catch {
+    return 0; // tabelul jocului nu există încă
+  }
+};
+const ture = (id) => n('SELECT COUNT(*) AS n FROM traseu_ture WHERE student_id = ? AND timp_ms IS NOT NULL', id) + n('SELECT COUNT(*) AS n FROM trasee_copii_ture WHERE student_id = ? AND timp_ms IS NOT NULL', id);
+const nivelMeserie = (id) => n('SELECT MAX(k) AS n FROM (SELECT COUNT(*) AS k FROM meserii_nivele WHERE student_id = ? AND stele >= 2 GROUP BY meserie)', id);
+const animale = (id) => n('SELECT COUNT(*) AS n FROM animale WHERE student_id = ?', id);
+const dueluri = (id) =>
+  n('SELECT COUNT(*) AS n FROM dueluri WHERE (a = ? AND scor_a IS NOT NULL) OR (b = ? AND scor_b IS NOT NULL)', id, id) +
+  n("SELECT COUNT(*) AS n FROM dueluri_live WHERE (a = ? OR b = ?) AND stare = 'gata'", id, id);
+// [cheie, grup (prefixul rutei), emoji, nume, ce ai făcut, cât ai făcut acum (studentId) → număr, prag]
+const JOCURI = [
+  ['meserie-prima', 'meserii', '👷', 'Prima meserie', 'ai terminat o tură la o meserie', (id) => n('SELECT COUNT(*) AS n FROM meserii WHERE student_id = ?', id), 1],
+  ['meserie-3', 'meserii', '🧰', 'Trei meserii', 'ai încercat 3 meserii', (id) => n('SELECT COUNT(*) AS n FROM meserii WHERE student_id = ?', id), 3],
+  ['meserie-nivel-3', 'meserii', '🥉', 'Nivelul 3 la o meserie', 'ai ajuns la nivelul 3 la o meserie', nivelMeserie, 3],
+  ['meserie-nivel-5', 'meserii', '🥈', 'Nivelul 5 la o meserie', 'ai ajuns la nivelul 5 la o meserie', nivelMeserie, 5],
+  ['meserie-nivel-7', 'meserii', '🏅', 'Nivelul 7 la o meserie', 'ai ajuns la nivelul 7 la o meserie', nivelMeserie, 7],
+  ['traseu-1', 'traseu', '🏁', 'Primul traseu', 'ai terminat un traseu cu obstacole', ture, 1],
+  ['traseu-5', 'traseu', '🏃', '5 trasee', 'ai terminat 5 trasee', ture, 5],
+  ['traseu-10', 'traseu', '🏆', '10 trasee', 'ai terminat 10 trasee', ture, 10],
+  ['traseu-construit', 'trasee-mele', '🛠️', 'Constructor de trasee', 'ai construit un traseu care se poate trece', (id) => n('SELECT COUNT(*) AS n FROM trasee_copii WHERE student_id = ? AND verificat = 1', id), 1],
+  ['lume-cub', 'lume', '🧱', 'Primul cub', 'ai așezat primul cub pe insula ta', (id) => n('SELECT puse AS n FROM lumi WHERE student_id = ?', id), 1],
+  ['lume-100', 'lume', '🏠', '100 de cuburi', 'ai construit cu 100 de cuburi', (id) => n('SELECT puse AS n FROM lumi WHERE student_id = ?', id), 100],
+  ['lume-500', 'lume', '🏰', '500 de cuburi', 'ai construit cu 500 de cuburi', (id) => n('SELECT puse AS n FROM lumi WHERE student_id = ?', id), 500],
+  ['mina-aur', 'lume', '🥇', 'Primul aur', 'ai săpat primul aur în mină (10 răspunsuri bune)', (id) => n('SELECT mina_tot AS n FROM lumi WHERE student_id = ?', id), 10],
+  ['mina-diamant', 'lume', '💎', 'Primul diamant', 'ai săpat primul diamant în mină (20 de răspunsuri bune)', (id) => n('SELECT mina_tot AS n FROM lumi WHERE student_id = ?', id), 20],
+  ['animal-primul', 'animale', '🐣', 'Primul animăluț', 'ai clocit primul animăluț', animale, 1],
+  ['animal-mare', 'animale', '🦁', 'Animăluț crescut mare', 'ai crescut un animăluț până la ultima etapă', (id) => n('SELECT COUNT(*) AS n FROM animale WHERE student_id = ? AND xp >= ?', id, require('./animale').PRAG[2]), 1],
+  ['animale-5', 'animale', '🐾', '5 animăluțe', 'ai 5 animăluțe', animale, 5],
+  ['animale-10', 'animale', '🏡', '10 animăluțe', 'ai 10 animăluțe', animale, 10],
+  ['magazin-10', 'magazin', '🧁', '10 clienți', 'ai servit corect 10 clienți în magazin', (id) => n('SELECT stele AS n FROM magazin WHERE student_id = ?', id), 10],
+  ['magazin-50', 'magazin', '🏪', '50 de clienți', 'ai servit corect 50 de clienți în magazin', (id) => n('SELECT stele AS n FROM magazin WHERE student_id = ?', id), 50],
+  ['pictura-1', 'desene', '🎨', 'Primul desen', 'ai pictat prima planșă', (id) => n('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ? AND user_id IS NULL', id), 1],
+  ['pictura-10', 'desene', '🖼️', '10 desene', 'ai pictat 10 planșe', (id) => n('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ? AND user_id IS NULL', id), 10],
+  ['duel-primul', 'duel', '🤝', 'Primul duel', 'ai jucat primul duel cu un prieten', dueluri, 1],
+  ['recap-5', 'recapitulare', '🔁', '5 recapitulări', 'ai făcut 5 recapitulări', (id) => n('SELECT COUNT(*) AS n FROM recap_familie_zi WHERE student_id = ?', id), 5],
+  ['recap-20', 'recapitulare', '🧠', '20 de recapitulări', 'ai făcut 20 de recapitulări', (id) => n('SELECT COUNT(*) AS n FROM recap_familie_zi WHERE student_id = ?', id), 20],
+].map(([cheie, grup, icon, nume, descriere, cate, prag]) => ({ cheie, grup, icon, nume, descriere, cate, prag }));
+const JOC = new Map(JOCURI.map((x) => [x.cheie, x]));
+const out = (x) => ({ cheie: x.cheie, icon: x.icon, name: x.nume, descriere: x.descriere, prag: x.prag });
+
+/** Dă abțibildul de joc `cheie` (o singură dată). Întoarce abțibildul dacă e nou, altfel null. */
+function abtibildJoc(studentId, cheie) {
+  const x = JOC.get(cheie);
+  if (!x) return null;
+  return run('INSERT OR IGNORE INTO abtibilduri_joc (student_id, cheie) VALUES (?, ?)', studentId, cheie).changes ? out(x) : null;
+}
+/** Verifică pragurile (ale unor grupuri de jocuri sau toate) și dă abțibildurile atinse acum. Întoarce cele noi. */
+function verificaJocuri(studentId, grupuri = null) {
+  const are = new Set(all('SELECT cheie FROM abtibilduri_joc WHERE student_id = ?', studentId).map((r) => r.cheie));
+  const noi = [];
+  for (const x of JOCURI) {
+    if ((grupuri && !grupuri.includes(x.grup)) || are.has(x.cheie)) continue;
+    if (x.cate(studentId) >= x.prag) {
+      const a = abtibildJoc(studentId, x.cheie);
+      if (a) noi.push(a);
+    }
+  }
+  return noi;
+}
+/** Grupurile de jocuri ale unei rute (`/meserii/…`, `/lume/…`), ca abțibildurile să se verifice după fiecare acțiune. */
+const RUTE = {
+  meserii: ['meserii'], traseu: ['traseu'], 'trasee-mele': ['traseu', 'trasee-mele'], lume: ['lume'], animale: ['animale'],
+  magazin: ['magazin'], desene: ['desene'], duel: ['duel'], 'duel-live': ['duel'], recapitulare: ['recapitulare'],
+};
+const grupRuta = (cale) => RUTE[String(cale || '').split('/').filter(Boolean)[0]] || null;
+
+/** Pagina „🎮 Jocuri”: toate abțibildurile de joc, cu cele câștigate (și cât mai e până la prag). */
+function paginaJocuri(studentId) {
+  verificaJocuri(studentId); // pragurile atinse înainte de album apar fără „cadou” cu animație
+  const are = new Map(all('SELECT cheie, at FROM abtibilduri_joc WHERE student_id = ?', studentId).map((r) => [r.cheie, r.at]));
+  const abtibilduri = JOCURI.map((x) => ({ ...out(x), are: are.has(x.cheie), acum: are.has(x.cheie) ? x.prag : Math.min(x.prag, x.cate(studentId)) }));
+  return { total: abtibilduri.length, castigate: abtibilduri.filter((x) => x.are).length, abtibilduri };
+}
+
+module.exports = { NUME_CLASE, CULORI, JOCURI, iconLectie, albumClasa, albumeLectii, pentruLectie, abtibildJoc, verificaJocuri, grupRuta, paginaJocuri };

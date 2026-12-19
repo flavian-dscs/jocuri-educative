@@ -135,22 +135,6 @@ router.post('/students/:id/album/schimb', (req, res) => {
   respond(res, s, cls, req, { swapped: out });
 });
 
-/**
- * La prima trecere a unei lecții: abțibildul următor din pagina materiei lecției (vezi S.PAGINI_MATERIE).
- * O singură dată pe lecție (după id). Întoarce { id, name, icon, page, pagina, lectie, completed }
- * sau null (lecția a mai dat un abțibild sau albumul e complet).
- */
-function pentruLectie(student, { id, titlu, materie } = {}) {
-  const cheie = `lectie:${id}:`;
-  if (id && one("SELECT 1 AS x FROM sticker_events WHERE student_id = ? AND kind = 'plic' AND substr(detail, 1, length(?)) = ?", student.id, cheie, cheie)) return null;
-  const st = S.pentruLectie(ownedMap(student.id), materie);
-  if (!st) return null;
-  const r = addStickers(student, [st], null);
-  run("INSERT INTO sticker_events (student_id, kind, detail, xp) VALUES (?, 'plic', ?, ?)", student.id, `${cheie}${st.id}`, r.completed.length * S.PAGE_XP);
-  const p = S.PAGES.find((x) => x.id === st.page);
-  return { id: st.id, name: st.name, icon: st.icon, fact: st.fact, rarity: st.rarity, page: st.page, pagina: p.title, lectie: titlu || null, completed: r.completed };
-}
-
 /** Plicul cumpărat de copil în aplicația familiei: următoarele abțibilduri lipsă, pe bănuți. */
 function cumparaPlic(student) {
   return tx(() => {
@@ -170,4 +154,3 @@ module.exports.addStickers = addStickers;
 module.exports.cumparaPlic = cumparaPlic;
 module.exports.albumState = albumState;
 module.exports.ownedMap = ownedMap;
-module.exports.pentruLectie = pentruLectie;

@@ -156,10 +156,10 @@ function drumCP(s) {
 }
 
 /** Drumul copilului: harta (doar materiile aplicației), cu lecțiile blocate / deschise / parcurse. */
-function drumCopil(s) {
-  if (gradeOf(s) === 0) return drumCP(s);
+function drumCopil(s, grade = gradeOf(s)) {
+  if (grade === 0) return drumCP(s);
   const prem = premiumCopil(s.id);
-  const h = hartaElev(s, gradeOf(s));
+  const h = hartaElev(s, grade); // altă clasă decât a copilului: albumul claselor trecute
   const d = new Map(all('SELECT * FROM drum WHERE student_id = ?', s.id).map((r) => [r.lesson, r]));
   h.materii = h.materii.filter((m) => MATERII.includes(m.subject));
   for (const m of h.materii) {
@@ -229,8 +229,8 @@ function rasplata(s, corecte, prima, lectie = null) {
   run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', xp, coins, s.id);
   require('./comunitate').adaugaXp(s, xp); // liga săptămânală
   if (prima) require('./animale').caldura(s); // oul animăluțului se încălzește
-  // prima trecere a unei lecții: abțibildul următor din pagina materiei ei (fără noroc)
-  const abtibild = prima && lectie ? require('./routes/album').pentruLectie(s, lectie) : null;
+  // prima trecere a unei lecții: abțibildul ei din „Albumul meu” (fiecare lecție din drum are abțibildul ei)
+  const abtibild = prima && lectie ? require('./album-copil').pentruLectie(s, lectie) : null;
   const dupa = withProgress(one('SELECT * FROM students WHERE id = ?', s.id));
   return { xp, coins, level: dupa.level, levelUp: dupa.level > inainte, abtibild };
 }
@@ -265,7 +265,8 @@ function unesteCopii(din, spre) {
     run('UPDATE answers SET student_id = ?, org_id = ? WHERE student_id = ?', spre.id, spre.org_id, din.id);
     run('UPDATE notificari SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     require('./recap-familie'); // tabelele recapitulării (se creează la prima folosire)
-    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi']) {
+    require('./album-copil'); // tabelele albumului (abțibildurile lecțiilor văzute și cele din jocuri)
+    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi', 'album_lectii', 'abtibilduri_joc']) {
       run(`UPDATE OR IGNORE ${t} SET student_id = ? WHERE student_id = ?`, spre.id, din.id);
       run(`DELETE FROM ${t} WHERE student_id = ?`, din.id);
     }

@@ -20,8 +20,6 @@ test('catalogul: 7 pagini × 10, fiecare cu abțibildul paginii la sfârșit, cu
     for (const s of p.stickers) assert.ok(s.fact.length > 30 && s.name && s.icon, s.id);
   }
   assert.equal(S.CHANCE, undefined, 'fără șanse');
-  // materiile au paginile lor
-  for (const pagini of Object.values(S.PAGINI_MATERIE)) for (const id of pagini) assert.ok(S.PAGES.some((p) => p.id === id), id);
 });
 
 test('plicul: abțibildurile lipsă în ordinea albumului, fără dubluri și fără noroc', () => {
@@ -44,11 +42,6 @@ test('plicul: abțibildurile lipsă în ordinea albumului, fără dubluri și f�
   }
   assert.equal(lipite.size, S.ALL.length);
   assert.deepEqual(S.drawPack(lipite), [], 'albumul complet: plicul e gol');
-  // lecția: pagina materiei ei
-  assert.equal(S.pentruLectie(new Set(), 'istorie').page, 'istorie');
-  assert.equal(S.pentruLectie(new Set(), 'stiinte').page, 'animale');
-  assert.equal(S.pentruLectie(new Set(S.PAGES[1].stickers.map((x) => x.id)), 'stiinte').page, 'spatiu', 'pagina plină: următoarea a materiei');
-  assert.equal(S.pentruLectie(new Set(), 'engleza').id, S.ALL[0].id, 'materie fără pagină: ordinea albumului');
 });
 
 test('plicuri, schimb de dubluri și pagină completă', async () => {
