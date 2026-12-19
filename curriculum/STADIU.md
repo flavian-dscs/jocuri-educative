@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**765 din 1308 lecții din programă au lecție animată publicată (58%).**
+**769 din 1308 lecții din programă au lecție animată publicată (59%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -13,9 +13,9 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [35/35](#clasa-a-iv-a-limba-si-literatura-romana) | 76/76 |
-| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [42/46](#clasa-a-iv-a-matematica) | 85/89 |
+| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [44/46](#clasa-a-iv-a-matematica) | 87/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
-| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 21/45 |
+| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [2/24](#clasa-a-iv-a-stiinte-ale-naturii) | 23/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
@@ -1451,7 +1451,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Matematică
 
-42/46 gata · 2 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+44/46 gata · 2 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 1 000 000**
 
@@ -1519,32 +1519,32 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Unități de masă: kilogramul, tona, chintalul; transformări <sub>`4-matematica-masa-tona-chintal`</sub> → 🎬 `cl4-masa-transformari` 🚀
 - [x] Timpul: intervale, transformări, ceasul și cronometrul <sub>`4-matematica-timp-transformari`</sub> → 🎬 `cl4-timp-transformari` 🚀
 - [ ] 🟡 Calendarul și axa timpului <sub>`4-matematica-calendar-axa-timpului`</sub> → 🎬 `cl4-calendar-axa-timpului`
-- [ ] Banii: monede și bancnote, schimburi și cumpărături <sub>`4-matematica-banii`</sub>
+- [ ] 🟡 Banii: monede și bancnote, schimburi și cumpărături <sub>`4-matematica-banii`</sub> → 🎬 `cl4-banii`
 
 **Organizarea și reprezentarea datelor**
 
-- [ ] Date în tabele: analiză și interpretare <sub>`4-matematica-date-tabele`</sub>
-- [ ] 🟡 Grafice cu bare și grafice liniare <sub>`4-matematica-grafice-bare-liniare`</sub> → 🎬 `cl4-grafice`
+- [x] Date în tabele: analiză și interpretare <sub>`4-matematica-date-tabele`</sub> → 🎬 `cl4-date-tabele` 🚀
+- [x] Grafice cu bare și grafice liniare <sub>`4-matematica-grafice-bare-liniare`</sub> → 🎬 `cl4-grafice` 🚀
 
 ### Clasa a IV-a · Științe ale naturii
 
-0/24 gata · 1 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+2/24 gata · 5 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
 
 **Cicluri de viață în lumea vie**
 
-- [ ] 🟡 Părinți și urmași în lumea vie: asemănări și deosebiri <sub>`4-stiinte-parinti-urmasi`</sub> → 🎬 `cl4-parinti-urmasi`
-- [ ] Ciclul de viață al plantelor: sămânță, încolțire, plantulă, plantă, sămânță <sub>`4-stiinte-ciclul-viata-plante`</sub>
-- [ ] Ciclul de viață al animalelor <sub>`4-stiinte-ciclul-viata-animale`</sub>
+- [x] Părinți și urmași în lumea vie: asemănări și deosebiri <sub>`4-stiinte-parinti-urmasi`</sub> → 🎬 `cl4-parinti-urmasi` 🚀
+- [x] Ciclul de viață al plantelor: sămânță, încolțire, plantulă, plantă, sămânță <sub>`4-stiinte-ciclul-viata-plante`</sub> → 🎬 `cl4-ciclul-viata-plante` 🚀
+- [ ] 🟡 Ciclul de viață al animalelor <sub>`4-stiinte-ciclul-viata-animale`</sub> → 🎬 `cl4-ciclul-viata-animale`
 
 **Relații dintre viețuitoare și mediul lor de viață**
 
-- [ ] Adaptări ale viețuitoarelor: pajiștea și pădurea <sub>`4-stiinte-adaptari-pajiste-padure`</sub>
-- [ ] Adaptări ale viețuitoarelor: râul, marea și deșertul <sub>`4-stiinte-adaptari-rau-mare-desert`</sub>
-- [ ] Cine pe cine mănâncă? Lanțuri trofice simple <sub>`4-stiinte-lanturi-trofice`</sub>
+- [ ] 🟡 Adaptări ale viețuitoarelor: pajiștea și pădurea <sub>`4-stiinte-adaptari-pajiste-padure`</sub> → 🎬 `cl4-adaptari-pajiste-padure`
+- [ ] 🟡 Adaptări ale viețuitoarelor: râul, marea și deșertul <sub>`4-stiinte-adaptari-rau-mare-desert`</sub> → 🎬 `cl4-adaptari-apa-desert`
+- [ ] 🟡 Cine pe cine mănâncă? Lanțuri trofice simple <sub>`4-stiinte-lanturi-trofice`</sub> → 🎬 `cl4-lanturi-trofice`
 
 **Omul – menținerea stării de sănătate**
 
-- [ ] Dieta echilibrată: piramida alimentelor și eticheta produselor <sub>`4-stiinte-dieta-echilibrata`</sub>
+- [ ] 🟡 Dieta echilibrată: piramida alimentelor și eticheta produselor <sub>`4-stiinte-dieta-echilibrata`</sub> → 🎬 `cl4-dieta-echilibrata`
 - [ ] Mișcarea și regulile de igienă pentru o viață sănătoasă <sub>`4-stiinte-miscare-igiena`</sub>
 
 **Pământul în Sistemul Solar**
@@ -3323,6 +3323,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-banda-desenata`
 - `cl4-capacitate-transformari`
 - `cl4-cartea-postala-plicul`
+- `cl4-ciclul-viata-plante`
 - `cl4-cifre-romane`
 - `cl4-comparare-1000000`
 - `cl4-comparare-fractii`
@@ -3330,11 +3331,13 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-conversatia`
 - `cl4-coordonate-harti`
 - `cl4-corpuri-geometrice`
+- `cl4-date-tabele`
 - `cl4-deductii-concluzii`
 - `cl4-descriem-un-personaj`
 - `cl4-diagrama-venn`
 - `cl4-fractie-din-numar`
 - `cl4-fractii-unitare`
+- `cl4-grafice`
 - `cl4-harta-si-planul`
 - `cl4-impartire-cu-rest`
 - `cl4-impartire-doua-cifre`
@@ -3363,6 +3366,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-ordinea-operatiilor`
 - `cl4-ortografia`
 - `cl4-paralele-perpendiculare`
+- `cl4-parinti-urmasi`
 - `cl4-perimetrul`
 - `cl4-persoana`
 - `cl4-personajul`
