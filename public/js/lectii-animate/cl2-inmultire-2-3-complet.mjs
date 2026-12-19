@@ -1,5 +1,5 @@
 // Matematică și explorarea mediului, clasa a II-a (varianta Completă): Tabla înmulțirii cu 2 și cu 3, pe larg:
-// factorii și produsul, ori 2 = dublul, ori 3 = triplul, schimbarea ordinii factorilor, rezultatele cu 2 sunt pare,
+// factorii și produsul, ori 2 = dublul, ori 3 = numărul luat de trei ori, schimbarea ordinii factorilor, rezultatele cu 2 sunt pare,
 // rândul cu 3 crește din 3 în 3, capcanele (ori 2 nu e plus 2, dublul și jumătatea, înmulțirea cu 1 și cu 0),
 // proba prin adunare repetată, probleme din viața reală și „de 2 ori mai mult”. Profesor: Cifo.
 import { FINAL } from './comun.mjs';
@@ -55,7 +55,7 @@ export const PASI = [
   { c: 'B', poza: 'arata', t: 'Privește acum tot rândul cu doi. Toate rezultatele sunt numere pare: se termină cu zero, doi, patru, șase sau opt.', s: { obiecte: randTabla(2), creta: [] } },
   { c: 'B', q: { text: 'Care număr NU poate fi în rândul cu 2?', rostit: 'Care număr nu poate fi în rândul cu doi?', var: [15, 16, 18], corect: 15, bine: 'Bravo! Cincisprezece se termină cu cinci, deci este impar. Rezultatele înmulțirii cu doi sunt mereu pare.', rau: 'Rezultatele cu doi sunt numere pare. Cincisprezece se termină cu cinci, deci este impar și nu poate fi acolo.' }, s: { obiecte: [], creta: [] } },
   { c: 'B', poza: 'arata', t: 'Acum trei. Trei ori cinci înseamnă trei rânduri de câte cinci căpșuni. Primele două rânduri fac dublul lui cinci, adică zece. Al treilea mai adaugă cinci: cincisprezece.', s: { obiecte: randuri(3, 5, '🍓', { sume: 3 }), creta: ['3 × 5 = 5 + 5 + 5 = 15'], cretaY: 200 } },
-  { c: 'B', poza: 'arata', t: 'Un număr luat de trei ori se numește triplul lui. Triplul lui cinci este cincisprezece. Deci a înmulți cu trei înseamnă a afla triplul.', s: { creta: ['3 × 5 = 5 + 5 + 5 = 15', '!triplul lui 5 = 15'] } },
+  { c: 'B', poza: 'arata', t: 'A înmulți cu trei înseamnă a lua numărul de trei ori. Cinci luat de trei ori este cincisprezece.', s: { creta: ['3 × 5 = 5 + 5 + 5 = 15', '!5 luat de 3 ori = 15'] } },
   { c: 'B', poza: 'arata', t: 'Rândul cu trei crește din trei în trei. Dacă știi că trei ori șase egal optsprezece, afli ușor trei ori șapte: optsprezece plus trei, douăzeci și unu.', s: { obiecte: randTabla(3, { lum: [6, 7] }), creta: ['3 × 7 = 3 × 6 + 3 = 21'], cretaY: 320 } },
   { c: 'B', q: { text: '3 × 8 = 24. Atunci 3 × 9 = ?', rostit: 'Trei ori opt egal douăzeci și patru. Atunci trei ori nouă cât face?', var: [27, 25, 32], corect: 27, bine: 'Corect! Mai adaugi un trei: douăzeci și patru plus trei, douăzeci și șapte.', rau: 'Fiecare rezultat din rândul cu trei e cu trei mai mare decât cel dinainte. Douăzeci și patru plus trei egal douăzeci și șapte.' }, s: { obiecte: randTabla(3, { lum: [8, 9], ascunse: [9] }), creta: [] } },
 
@@ -78,15 +78,15 @@ export const PASI = [
   { c: 'B', q: { text: 'Câți lei plătește Ioana?', rostit: null, var: [15, 12, 7], corect: 15, bine: 'Bravo! Sunt cinci acadele: una pentru Ioana și patru pentru prietene. Cinci ori trei, cincisprezece lei.', rau: 'Nu uita de Ioana! Sunt cinci acadele, deci cinci ori trei egal cincisprezece lei.' }, s: { creta: ['5 × 3 = ?'], cretaY: 250 } },
   { c: 'B', poza: 'arata', t: 'În probleme apare des: de două ori mai mult. Matei are șase cartonașe cu fotbaliști. Sora lui are de două ori mai multe.', s: { obiecte: FRATII, creta: [] } },
   { c: 'B', q: { text: 'Câte cartonașe are sora lui Matei?', rostit: null, var: [12, 8, 3], corect: 12, bine: 'Corect! De două ori mai mult înseamnă dublul: doi ori șase, doisprezece.', rau: 'De două ori mai mult nu înseamnă cu doi mai mult. Facem dublul: doi ori șase egal doisprezece.' }, s: { creta: ['de 2 ori mai mult: 2 × 6 = ?'], cretaY: 250 } },
-  { c: 'C', poza: 'bucuros', t: 'Am înțeles! De două ori mai mult e dublul, iar de trei ori mai mult e triplul.', s: { creta: ['de 2 ori mai mult = dublul', 'de 3 ori mai mult = triplul'], cretaY: 230 } },
+  { c: 'C', poza: 'bucuros', t: 'Am înțeles! De două ori mai mult e dublul, iar de trei ori mai mult înseamnă că înmulțim cu trei.', s: { creta: ['de 2 ori mai mult = dublul', 'de 3 ori mai mult = × 3'], cretaY: 230 } },
 
   // Regula
-  { cap: 5, c: 'B', poza: 'arata', t: 'Ține minte ce ai învățat azi despre înmulțirea cu doi și cu trei.', s: { obiecte: [], creta: [], card: { titlu: '⭐ Ori 2 și ori 3', randuri: ['Ori 2 înseamnă dublul: 2 × 8 = 8 + 8 = 16.', 'Ori 3 înseamnă triplul: 3 × 8 = 8 + 8 + 8 = 24.', 'Rezultatele cu 2 sunt numere pare.', 'Rândul cu 3 crește din 3 în 3: 3 × 7 = 3 × 6 + 3.', 'Proba: 3 × 7 = 7 + 7 + 7 = 21.'] } } },
+  { cap: 5, c: 'B', poza: 'arata', t: 'Ține minte ce ai învățat azi despre înmulțirea cu doi și cu trei.', s: { obiecte: [], creta: [], card: { titlu: '⭐ Ori 2 și ori 3', randuri: ['Ori 2 înseamnă dublul: 2 × 8 = 8 + 8 = 16.', 'Ori 3 înseamnă de 3 ori: 3 × 8 = 8 + 8 + 8 = 24.', 'Rezultatele cu 2 sunt numere pare.', 'Rândul cu 3 crește din 3 în 3: 3 × 7 = 3 × 6 + 3.', 'Proba: 3 × 7 = 7 + 7 + 7 = 21.'] } } },
   FINAL,
 ];
 
 export function exercitii() {
-  const e = (q, rostit, corect, alte, ajutor = 'Ori doi: fă dublul. Ori trei: fă triplul, adică adună numărul de trei ori.') => ({ q, rostit, var: [corect, ...alte], corect, ajutor });
+  const e = (q, rostit, corect, alte, ajutor = 'Ori doi: fă dublul. Ori trei: adună numărul de trei ori.') => ({ q, rostit, var: [corect, ...alte], corect, ajutor });
   const b = (...x) => ({ ...e(...x), nivel: 'baza' });
   return [
     // ușor
@@ -95,7 +95,7 @@ export function exercitii() {
     b('Dublul lui 9 este ?', 'Cât este dublul lui nouă?', 18, [11, 27], 'Dublul înseamnă numărul adunat cu el însuși.'),
     // mediu
     e('3 × 10 = ?', 'Trei ori zece. Cât fac?', 30, [13, 27], 'Trei zeci.'),
-    e('Triplul lui 6 este ?', 'Cât este triplul lui șase?', 18, [9, 12], 'Triplul înseamnă numărul luat de trei ori.'),
+    e('6 luat de 3 ori este ?', 'Cât este șase luat de trei ori?', 18, [9, 12], 'Adunăm șase de trei ori: 6 + 6 + 6.'),
     e('👟 7 perechi de pantofi. Câți pantofi?', 'Sunt șapte perechi de pantofi. Câți pantofi sunt în total?', 14, [9, 21], 'O pereche are doi pantofi. Fă dublul lui șapte.'),
     // de gândire
     e('Radu are 7 timbre. Ana are de 3 ori mai multe. Câte are Ana?', 'Radu are șapte timbre. Ana are de trei ori mai multe. Câte timbre are Ana?', 21, [10, 14], 'De trei ori mai mult înseamnă că înmulțim cu trei.'),
