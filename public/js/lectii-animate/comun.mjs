@@ -162,10 +162,14 @@ const ROSTIRI_CARD = {
   'Cubul: zarul 🎲': 'Cubul: ca zarul.',
   'Cuboidul: cutia 📦': 'Cuboidul: ca o cutie.',
   'Sfera: mingea ⚽': 'Sfera: ca mingea.',
+  // înregistrat deja așa; de reînregistrat cu „treizeci și una” când avem credite, apoi se șterge rândul acesta
+  '31 de litere, de la A la Z': 'Treizeci și unu de litere, de la A la Z.',
   '3. De la cine: Cu drag, Ana · 4. Un desen': 'Trei: de la cine. Cu drag, Ana. Patru: un desen.',
 };
 const faraEmojiRand = (t) => t.replace(FARA_EMOJI, ' ').replace(/\s+/g, ' ').trim();
 const numarRostit = (n, urm) => {
+  // „21 de zile” → „douăzeci și una de zile”: genul îl dă substantivul de după „de”
+  if (n >= 20) urm = urm.replace(/^de\s+/i, '');
   const fem = FEMININ.test(urm);
   if (n === 1 && (fem || MASCULIN.test(urm))) return fem ? 'o' : 'un';
   return inCuvinte(n, fem && !MASCULIN.test(urm));

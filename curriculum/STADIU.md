@@ -779,25 +779,25 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Probleme**
 
-- [x] Probleme cu una sau două operații de adunare și scădere <sub>`2-matematica-probleme-adunare-scadere`</sub> → 🎬 `cl2-probleme-adunare-scadere`
-- [x] Probleme cu înmulțire și împărțire <sub>`2-matematica-probleme-inmultire-impartire`</sub> → 🎬 `cl2-probleme-inmultire`
-- [x] Probleme cu mai multe operații; compunem probleme <sub>`2-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl2-probleme-mai-multe`
+- [x] Probleme cu una sau două operații de adunare și scădere <sub>`2-matematica-probleme-adunare-scadere`</sub> → 🎬 `cl2-probleme-adunare-scadere` 🚀
+- [x] Probleme cu înmulțire și împărțire <sub>`2-matematica-probleme-inmultire-impartire`</sub> → 🎬 `cl2-probleme-inmultire` 🚀
+- [x] Probleme cu mai multe operații; compunem probleme <sub>`2-matematica-probleme-mai-multe-operatii`</sub> → 🎬 `cl2-probleme-mai-multe` 🚀
 
 **Figuri și corpuri geometrice**
 
-- [x] Unde se află? Rânduri, coloane și repere <sub>`2-matematica-localizare-rand-coloana`</sub> → 🎬 `cl2-rand-coloana`
-- [x] Figurile plane, semicercul și axa de simetrie <sub>`2-matematica-figuri-semicerc-simetrie`</sub> → 🎬 `cl2-figuri-simetrie`
+- [x] Unde se află? Rânduri, coloane și repere <sub>`2-matematica-localizare-rand-coloana`</sub> → 🎬 `cl2-rand-coloana` 🚀
+- [x] Figurile plane, semicercul și axa de simetrie <sub>`2-matematica-figuri-semicerc-simetrie`</sub> → 🎬 `cl2-figuri-simetrie` 🚀
 - [x] Cub, cuboid, cilindru, sferă, con: le construim din desfășurare <sub>`2-matematica-corpuri-desfasurare`</sub> → 🎬 `cl2-corpuri` 🚀
 
 **Măsurări**
 
-- [x] Lungimea: metrul, centimetrul, milimetrul <sub>`2-matematica-metrul-cm-mm`</sub> → 🎬 `cl2-metrul-cm-mm`
-- [x] Capacitatea: litrul și mililitrul <sub>`2-matematica-litrul-mililitrul`</sub> → 🎬 `cl2-litrul-mililitrul`
-- [x] Masa: kilogramul, gramul; cântarul și balanța <sub>`2-matematica-kilogramul-gramul`</sub> → 🎬 `cl2-kilogramul-gramul`
-- [x] Ora și minutele: 1 oră = 60 de minute, din 5 în 5 <sub>`2-matematica-ora-minutul`</sub> → 🎬 `cl2-ora-minutul`
-- [x] Jumătatea de oră și sfertul de oră <sub>`2-matematica-jumatate-sfert-ora`</sub> → 🎬 `cl2-jumatate-sfert-ora`
-- [x] Calendarul: alaltăieri, ieri, azi, mâine, poimâine; săptămâna, luna, anul <sub>`2-matematica-calendarul`</sub> → 🎬 `cl2-calendarul`
-- [x] Anotimpurile și lunile lor <sub>`2-matematica-anotimpuri-luni`</sub> → 🎬 `cl2-anotimpuri-luni`
+- [x] Lungimea: metrul, centimetrul, milimetrul <sub>`2-matematica-metrul-cm-mm`</sub> → 🎬 `cl2-metrul-cm-mm` 🚀
+- [x] Capacitatea: litrul și mililitrul <sub>`2-matematica-litrul-mililitrul`</sub> → 🎬 `cl2-litrul-mililitrul` 🚀
+- [x] Masa: kilogramul, gramul; cântarul și balanța <sub>`2-matematica-kilogramul-gramul`</sub> → 🎬 `cl2-kilogramul-gramul` 🚀
+- [x] Ora și minutele: 1 oră = 60 de minute, din 5 în 5 <sub>`2-matematica-ora-minutul`</sub> → 🎬 `cl2-ora-minutul` 🚀
+- [x] Jumătatea de oră și sfertul de oră <sub>`2-matematica-jumatate-sfert-ora`</sub> → 🎬 `cl2-jumatate-sfert-ora` 🚀
+- [x] Calendarul: alaltăieri, ieri, azi, mâine, poimâine; săptămâna, luna, anul <sub>`2-matematica-calendarul`</sub> → 🎬 `cl2-calendarul` 🚀
+- [x] Anotimpurile și lunile lor <sub>`2-matematica-anotimpuri-luni`</sub> → 🎬 `cl2-anotimpuri-luni` 🚀
 - [x] Leul: bancnotele de 200 și 500 de lei; schimburi până la 1000 <sub>`2-matematica-lei-200-500`</sub> → 🎬 `cl2-lei-200-500`
 - [x] Euro și cenții <sub>`2-matematica-euro`</sub> → 🎬 `cl2-euro`
 
