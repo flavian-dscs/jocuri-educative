@@ -698,26 +698,26 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Sunetele limbii române: vocale și consoane <sub>`2-romana-vocale-consoane`</sub> → 🎬 `cl1-vocale`
 - [x] Alfabetul și ordinea alfabetică <sub>`2-romana-alfabetul-ordinea-alfabetica`</sub> → 🎬 `cl2-ordinea-alfabetica` 🚀
 - [x] Despărțirea cuvintelor în silabe la capăt de rând <sub>`2-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl2-despartire-silabe` 🚀
-- [x] Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte <sub>`2-romana-jocuri-cu-cuvinte`</sub> → 🎬 `cl2-jocuri-cu-cuvinte`
-- [x] Propoziția crescătoare: adăugăm, scoatem, mutăm cuvinte <sub>`2-romana-propozitia-creste`</sub> → 🎬 `cl2-propozitia-creste`
+- [x] Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte <sub>`2-romana-jocuri-cu-cuvinte`</sub> → 🎬 `cl2-jocuri-cu-cuvinte` 🚀
+- [x] Propoziția crescătoare: adăugăm, scoatem, mutăm cuvinte <sub>`2-romana-propozitia-creste`</sub> → 🎬 `cl2-propozitia-creste` 🚀
 - [x] Cuvinte cu sens asemănător <sub>`2-romana-sens-asemanator`</sub> → 🎬 `cl2-sinonime` 🚀
 - [x] Cuvinte cu sens opus <sub>`2-romana-sens-opus`</sub> → 🎬 `romana-antonime`
-- [x] Cuvinte care se scriu la fel, dar înseamnă altceva <sub>`2-romana-aceeasi-forma`</sub> → 🎬 `cl2-aceeasi-forma`
+- [x] Cuvinte care se scriu la fel, dar înseamnă altceva <sub>`2-romana-aceeasi-forma`</sub> → 🎬 `cl2-aceeasi-forma` 🚀
 
 **Citim texte**
 
-- [x] Cuprinsul unei cărți <sub>`2-romana-cuprinsul-cartii`</sub> → 🎬 `cl2-cuprinsul-cartii`
-- [x] Textul: titlu, autor, alineate, așezare în pagină <sub>`2-romana-textul-titlu-autor-alineate`</sub> → 🎬 `cl2-textul-asezare`
-- [x] Citim cu intonație: punctul, întrebarea, exclamarea, dialogul <sub>`2-romana-citim-cu-intonatie`</sub> → 🎬 `cl2-citim-cu-intonatie`
-- [x] Textul narativ: personajele <sub>`2-romana-textul-narativ-personaje`</sub> → 🎬 `cl2-personajele`
-- [x] Textul narativ: povestim ce am citit <sub>`2-romana-textul-narativ-povestirea`</sub> → 🎬 `cl2-povestirea-textului`
-- [x] Textul liric: poezii despre copilărie <sub>`2-romana-textul-liric`</sub> → 🎬 `cl2-textul-liric`
-- [x] Textul informativ: aflăm lucruri adevărate <sub>`2-romana-textul-informativ`</sub> → 🎬 `cl2-textul-informativ`
-- [x] Simboluri, semne și coduri <sub>`2-romana-simboluri-si-coduri`</sub> → 🎬 `cl2-simboluri-coduri`
+- [x] Cuprinsul unei cărți <sub>`2-romana-cuprinsul-cartii`</sub> → 🎬 `cl2-cuprinsul-cartii` 🚀
+- [x] Textul: titlu, autor, alineate, așezare în pagină <sub>`2-romana-textul-titlu-autor-alineate`</sub> → 🎬 `cl2-textul-asezare` 🚀
+- [x] Citim cu intonație: punctul, întrebarea, exclamarea, dialogul <sub>`2-romana-citim-cu-intonatie`</sub> → 🎬 `cl2-citim-cu-intonatie` 🚀
+- [x] Textul narativ: personajele <sub>`2-romana-textul-narativ-personaje`</sub> → 🎬 `cl2-personajele` 🚀
+- [x] Textul narativ: povestim ce am citit <sub>`2-romana-textul-narativ-povestirea`</sub> → 🎬 `cl2-povestirea-textului` 🚀
+- [x] Textul liric: poezii despre copilărie <sub>`2-romana-textul-liric`</sub> → 🎬 `cl2-textul-liric` 🚀
+- [x] Textul informativ: aflăm lucruri adevărate <sub>`2-romana-textul-informativ`</sub> → 🎬 `cl2-textul-informativ` 🚀
+- [x] Simboluri, semne și coduri <sub>`2-romana-simboluri-si-coduri`</sub> → 🎬 `cl2-simboluri-coduri` 🚀
 
 **Scriem corect**
 
-- [x] Recapitulăm grupurile ce, ci, ge, gi, che, chi, ghe, ghi <sub>`2-romana-grupurile-de-litere`</sub> → 🎬 `cl2-grupurile-de-litere`
+- [x] Recapitulăm grupurile ce, ci, ge, gi, che, chi, ghe, ghi <sub>`2-romana-grupurile-de-litere`</sub> → 🎬 `cl2-grupurile-de-litere` 🚀
 - [x] m înainte de p și b <sub>`2-romana-m-inainte-de-p-b`</sub> → 🎬 `cl2-m-inainte-de-p-b`
 - [x] Scriem corect cuvinte cu oa, ea, ia, ie, ua, uă <sub>`2-romana-diftongi`</sub> → 🎬 `cl2-diftongi`
 - [x] â sau î? <sub>`2-romana-a-i-din`</sub> → 🎬 `cl2-a-sau-i`
