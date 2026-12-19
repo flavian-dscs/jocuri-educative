@@ -67,6 +67,9 @@ function animateTerminate(studentId) {
   return ids;
 }
 
+// materiile fără abțibilduri în album (decizia proprietarului: fără sport / educație fizică / joc și mișcare)
+const FARA_ALBUM = new Set(['sport', 'educatie-fizica', 'joc-miscare']);
+
 /** Albumul lecțiilor la o clasă: pagini pe materii, cu abțibildul fiecărei lecții (din drum și animate). */
 function albumClasa(s, grade, terminate = animateTerminate(s.id)) {
   const d = F().drumCopil(s, grade);
@@ -88,7 +91,7 @@ function albumClasa(s, grade, terminate = animateTerminate(s.id)) {
   const materii = pagini.map((m) => {
     const castigate = m.abtibilduri.filter((x) => x.are).length;
     return { ...m, culoare: CULORI[m.subject] || '#475569', total: m.abtibilduri.length, castigate, completa: castigate === m.abtibilduri.length && m.abtibilduri.length > 0 };
-  }).filter((m) => m.total);
+  }).filter((m) => m.total && !FARA_ALBUM.has(m.subject));
   const total = materii.reduce((a, m) => a + m.total, 0);
   const castigate = materii.reduce((a, m) => a + m.castigate, 0);
   return { grade, nume: NUME_CLASE[grade] || `Clasa ${grade}`, total, castigate, complet: total > 0 && castigate === total, materii };
@@ -208,4 +211,4 @@ function paginaJocuri(studentId) {
   return { total: abtibilduri.length, castigate: abtibilduri.filter((x) => x.are).length, abtibilduri };
 }
 
-module.exports = { NUME_CLASE, CULORI, JOCURI, iconLectie, albumClasa, albumeLectii, pentruLectie, abtibildJoc, verificaJocuri, grupRuta, paginaJocuri };
+module.exports = { FARA_ALBUM, NUME_CLASE, CULORI, JOCURI, iconLectie, albumClasa, albumeLectii, pentruLectie, abtibildJoc, verificaJocuri, grupRuta, paginaJocuri };
