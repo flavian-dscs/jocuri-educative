@@ -2835,7 +2835,7 @@
       {
        "id": "4-matematica-calendar-axa-timpului",
        "titlu": "Calendarul și axa timpului",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-calendar-axa-timpului"
        ]
@@ -2843,7 +2843,7 @@
       {
        "id": "4-matematica-banii",
        "titlu": "Banii: monede și bancnote, schimburi și cumpărături",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-banii"
        ]
@@ -2874,8 +2874,8 @@
     }
    ],
    "total": 46,
-   "gata": 44,
-   "lucru": 2
+   "gata": 46,
+   "lucru": 0
   },
   {
    "clasa": 0,
@@ -4686,8 +4686,10 @@
       {
        "id": "4-stiinte-miscare-igiena",
        "titlu": "Mișcarea și regulile de igienă pentru o viață sănătoasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-miscare-igiena"
+       ]
       }
      ]
     },
@@ -4698,8 +4700,10 @@
       {
        "id": "4-stiinte-sistemul-solar",
        "titlu": "Planetele Sistemului Solar",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-sistemul-solar"
+       ]
       },
       {
        "id": "4-stiinte-soarele-zi-noapte",
@@ -4832,7 +4836,7 @@
    ],
    "total": 24,
    "gata": 6,
-   "lucru": 1
+   "lucru": 3
   },
   {
    "clasa": 4,

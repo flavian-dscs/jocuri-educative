@@ -94,8 +94,16 @@ const UNITATI_MASURA = { mm: ['milimetru', 'milimetri'], cm: ['centimetru', 'cen
 /** Numeralul la neutru: ca femininul („două grame”), dar „douăzeci și unu de grame”, „o sută unu grame”. */
 const inCuvinteNeutru = (n) => { const w = inCuvinte(n, true); return n > 1 && n % 10 === 1 && n % 100 !== 11 ? w.replace(/una$/, 'unu') : w; };
 const UNITATE = /(\d+)\s*(dam|dal|cm|mm|dm|hm|km|kg|mg|hl|kl|dl|cl|min|m|g|l|ml|q|t|h|s)(?![\p{L}\d])/gu;
+const cuDe = (x) => (x >= 20 && (x % 100 === 0 || x % 100 >= 20) ? 'de ' : '');
+const lei = (x) => (x === 1 ? 'un leu' : `${inCuvinte(x)} ${cuDe(x)}lei`);
+const bani = (x) => (x === 1 ? 'un ban' : `${inCuvinte(x, true)} ${cuDe(x)}bani`);
+const LUNI = 'ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie';
+/** Prețurile cu virgulă: „2,50 lei” → „doi lei și cincizeci de bani” (fără virgulă, numerele cu lei le citește vocea singură). */
+const preturi = (t) => t.replace(/(\d+),(\d{2})\s*lei(?![\p{L}])/gu, (_, l, b) => (Number(b) ? `${lei(Number(l))} și ${bani(Number(b))}` : lei(Number(l))));
+/** „1 decembrie” → „întâi decembrie” (dar „cu 1 mai mic” rămâne). */
+const intaiLuna = (t) => t.replace(new RegExp(`(^|[^\\d,])1 (${LUNI})(?![\\p{L}])(?!\\s+(?:mic|mare|mult|puțin))`, 'gu'), '$1întâi $2');
 /** „7 cm” → „șapte centimetri”, „1 t” → „o tonă”, „21 kg” → „douăzeci și unu de kilograme”. */
-const unitatiInCuvinte = (t) => t.replace(UNITATE, (_, n, u) => {
+const unitatiInCuvinte = (t) => preturi(t).replace(UNITATE, (_, n, u) => {
   const [unu, multe, gen = 0] = UNITATI_MASURA[u];
   const x = Number(n);
   if (x === 1) return `${gen === 2 ? 'o' : 'un'} ${unu}`;
@@ -130,7 +138,7 @@ export function variantaRostita(v) {
 // Unde regula generală nu se potrivește, rostirea e scrisă de mână în ROSTIRI_CARD.
 const FEMININ = /^(tone|tonă|chintale|secole|milenii|decenii|mii|mie|milioane|zece|zeci|unități|unitate|fețe|față|laturi|latură|colțuri|luni|lună|planete|piese|pătrate|părți|parte|cifre|cifră|litere|literă|sute|sută|bătăi|bătaie|ore|oră|mere|bile|grupuri|zile|zi|silabe|silabă|bancnote|monede|monedă|minute|secunde|secundă|săptămâni|săptămână|pagini|pagină|grame|kilograme|puncte|cuvinte|case|casă|cărți|carte|flori|floare|mașini|mașină|propoziții|propoziție|persoane|persoană|picioare|ouă|creioane|bomboane|bucăți|bucată|felii|felie|linguri|lingură|lingurițe|linguriță|găini|găină|pisici|pisică|fete|fată|rațe|rață|vaci|vacă|oi|oaie|capre|capră)(?!\p{L})/iu;
 const NEUTRU = /^(grame|kilograme|miligrame|chintale|minute|puncte|cuvinte|ouă|creioane|picioare|mere|grupuri|colțuri|pătrate|secole|milenii|decenii)(?!\p{L})/iu;
-const MASCULIN = /^(milion|chintal|secol|mileniu|deceniu|lei|leu|pioni|pion|ani|an|metri|metru|centimetri|centimetru|milimetri|milimetru|kilometri|kilometru|litri|litru|mililitri|mililitru|minut|gram|kilogram|copii|copil|băieți|băiat|câini|câine|pești|pește|elevi|elev|frați|frate|pomi|pom|nori|nor|cai|cal|iepuri|iepure|urși|urs|lupi|lup|pui|ou|punct|cuvânt|creion|măr)(?!\p{L})/iu;
+const MASCULIN = /^(ban|bani|euro|eurocenți|eurocent|milion|chintal|secol|mileniu|deceniu|lei|leu|pioni|pion|ani|an|metri|metru|centimetri|centimetru|milimetri|milimetru|kilometri|kilometru|litri|litru|mililitri|mililitru|minut|gram|kilogram|copii|copil|băieți|băiat|câini|câine|pești|pește|elevi|elev|frați|frate|pomi|pom|nori|nor|cai|cal|iepuri|iepure|urși|urs|lupi|lup|pui|ou|punct|cuvânt|creion|măr)(?!\p{L})/iu;
 const ROSTIRI_CARD = {
   '1/2 = doime, 1/3 = treime, 1/4 = pătrime (sfert).': 'O doime, o treime, o pătrime, adică un sfert.',
   'Pătrat: P = 4 × latura.': 'La pătrat, perimetrul este de patru ori latura.',
@@ -208,7 +216,7 @@ export function randRostit(r) {
     .replace(/\.?\s+\/\s+/g, '. ')
     .replace(/(\d+)–(\d+)/g, '$1 – $2');
   t = pronunta(t).replace(/(\d+) – (\d+)/g, (_, a, b) => `de la ${a} la ${b}`);
-  t = unitatiInCuvinte(t);
+  t = intaiLuna(unitatiInCuvinte(t));
   t = t.replace(/\d+/g, (x, poz, tot) => numarRostit(Number(x), tot.slice(poz + x.length).trim()));
   t = t.replace(/\s+([,.:;!?])/g, '$1').replace(/([?!]),/g, '$1').replace(/\s+/g, ' ').trim().replace(/[,;:]+$/, '');
   if (!/[\p{L}\p{N}]/u.test(t)) return '';
