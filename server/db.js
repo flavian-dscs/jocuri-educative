@@ -924,6 +924,7 @@ function open(file = DB_FILE) {
   // recompense fără noroc: comoara lecției dă bănuți (totalul lor); Mina dă cuburile într-o ordine fixă (câte a săpat)
   if (!coloane('lectie_joc').includes('banuti_tot')) db.exec('ALTER TABLE lectie_joc ADD COLUMN banuti_tot INTEGER NOT NULL DEFAULT 0');
   if (!coloane('lumi').includes('mina_tot')) db.exec('ALTER TABLE lumi ADD COLUMN mina_tot INTEGER NOT NULL DEFAULT 0');
+  if (!coloane('lumi').includes('puse')) db.exec('ALTER TABLE lumi ADD COLUMN puse INTEGER NOT NULL DEFAULT 0'); // cuburi așezate (abțibildurile din jocuri)
   // lecțiile animate: bănuții pentru efort (greșelile reparate la a doua încercare), o dată pe zi pe lecție
   db.exec(`CREATE TABLE IF NOT EXISTS animata_efort (
     student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,

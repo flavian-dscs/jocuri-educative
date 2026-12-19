@@ -132,13 +132,15 @@ function salveaza(s, base64) {
   const vechi = numara(Buffer.from(row.blocuri, 'base64'));
   const acum = numara(nou);
   const inv = inventarDe(row);
+  let puse = 0; // cuburi așezate acum (pentru abțibildurile „Primul cub”, „100 de cuburi”…)
   for (let t = 1; t <= MAX_ID; t++) {
+    puse += Math.max(0, acum[t] - vechi[t]);
     const rest = (inv[t] || 0) - (acum[t] - vechi[t]);
     if (rest < 0) throw new HttpError(400, `Nu ai destule cuburi de ${BLOCURI[t][1].toLowerCase()}.`);
     if (rest) inv[t] = rest;
     else delete inv[t];
   }
-  run("UPDATE lumi SET blocuri = ?, inventar = ?, updated_at = datetime('now') WHERE student_id = ?", nou.toString('base64'), JSON.stringify(inv), s.id);
+  run("UPDATE lumi SET blocuri = ?, inventar = ?, puse = puse + ?, updated_at = datetime('now') WHERE student_id = ?", nou.toString('base64'), JSON.stringify(inv), puse, s.id);
   return { inventar: inv };
 }
 

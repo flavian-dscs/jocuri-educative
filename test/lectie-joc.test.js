@@ -8,7 +8,6 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { createApp, ensureSuperadmin } = require('../server/index');
 const { run, one } = require('../server/db');
-const S = require('../server/stickers');
 const LA = require('../server/lectii-animate');
 const LJ = require('../server/lectie-joc');
 const Lu = require('../server/lume');
@@ -57,18 +56,8 @@ test('după lecție: întrebările lecției în toate jocurile și bănuți din 
     // termină lecția animată → lecția e aleasă singură pentru jocuri
     const g = await p('POST', `/copii/${ana.id}/lectie-animata/${lectia}/gata`, { corecte: 8, total: 9, sec: 200 });
     assert.equal(g.status, 200);
-    // prima trecere: abțibildul următor din pagina materiei (matematică → „Inventatori și sportivi”), fără noroc
-    assert.equal(g.body.abtibild.page, S.PAGINI_MATERIE.matematica[0]);
-    assert.equal(g.body.abtibild.id, S.PAGES.find((x) => x.id === g.body.abtibild.page).stickers[0].id);
-    assert.equal(g.body.abtibild.lectie, LA.lectie(lectia).titlu);
-    assert.equal(one('SELECT count FROM student_stickers WHERE student_id = ? AND sticker_id = ?', ana.id, g.body.abtibild.id).count, 1);
-    const g2 = await p('POST', `/copii/${ana.id}/lectie-animata/${lectia}/gata`, { corecte: 9, total: 9, sec: 200 });
-    assert.equal(g2.body.abtibild, null, 'o lecție dă un singur abțibild');
-    // lecția de pe drum (F.rasplata la prima trecere): pagina materiei ei, cu titlul lecției
-    const F = require('../server/familie');
-    const ra = F.rasplata(one('SELECT * FROM students WHERE id = ?', ana.id), 8, true, { id: 'test-istorie', titlu: 'Burebista și dacii', materie: 'istorie' });
-    assert.deepEqual([ra.abtibild.page, ra.abtibild.id, ra.abtibild.lectie], ['istorie', S.PAGES[0].stickers[0].id, 'Burebista și dacii']);
-    assert.equal(F.rasplata(one('SELECT * FROM students WHERE id = ?', ana.id), 8, false, { id: 'test-istorie2', materie: 'istorie' }).abtibild, null, 'reluarea nu dă abțibild');
+    // lecția animată terminată: abțibildul ei în albumul clasei (legată de o lecție din drum: același abțibild)
+    assert.equal(g.body.abtibild?.id, LA.lectie(lectia).catalog || lectia);
     let st = (await p('GET', `/copii/${ana.id}/lectie-joc`)).body;
     assert.equal(st.lectie.id, lectia);
     assert.equal(st.comoara.banuti, 0);

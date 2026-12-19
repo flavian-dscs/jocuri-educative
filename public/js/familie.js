@@ -34,6 +34,7 @@ async function api(url, body, method) {
     e.status = r.status;
     throw e;
   }
+  if (d?.abtibilduri_noi?.length) arataAbtibilduriNoi(d.abtibilduri_noi); // abțibilduri câștigate acum într-un joc
   return d;
 }
 const eroare = (m) => h('div', { class: 'f-eroare' }, m);
@@ -2651,23 +2652,40 @@ function jocuriCard(c) {
     h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!')),
     h('button', { class: 'f-joc traseu-meu', onclick: () => traseeMeleEcran(c) }, h('span', { class: 'ic' }, '🛠️'), h('b', {}, 'Traseul meu'), h('small', {}, 'Fă-l tu, joacă-l cu prietenii')),
     h('button', { class: 'f-joc animale', onclick: () => animaleEcran(c) }, h('span', { class: 'ic' }, '🥚'), h('b', {}, 'Animăluțele mele'), h('small', {}, 'Clocește și crește-le')),
-    h('button', { class: 'f-joc abtibilduri', onclick: () => abtibildeEcran(c) }, h('span', { class: 'ic' }, '📒'), h('b', {}, 'Albumul meu'), h('small', {}, 'Abțibilduri din lecții')),
+    h('button', { class: 'f-joc abtibilduri', onclick: () => abtibildeEcran(c) }, h('span', { class: 'ic' }, '📒'), h('b', {}, 'Albumul meu'), h('small', {}, 'Un abțibild pentru fiecare lecție')),
     h('button', { class: 'f-joc magazin', onclick: () => magazinEcran(c) }, h('span', { class: 'ic' }, '🏪'), h('b', {}, 'Magazinul meu'), h('small', {}, 'Vinde și dă restul')),
     h('button', { class: 'f-joc garderoba', onclick: () => garderoba(c) }, h('span', { class: 'ic' }, '👕'), h('b', {}, 'Garderoba'), h('small', {}, 'Îmbracă-ți personajul')));
 }
 
 // =================================================================== albumul cu abțibilduri
-// Fără noroc: la prima trecere a unei lecții, copilul primește abțibildul următor din pagina materiei ei;
-// plicurile (pe bănuți) dau următoarele abțibilduri care lipsesc, în ordinea albumului, fără dubluri.
+// „📒 Albumul meu”: câte un abțibild pentru fiecare lecție din drum (album complet = toate lecțiile parcurse),
+// pe clase; abțibildurile din jocuri (praguri precise); colecțiile tematice, cu plicuri pe bănuți. Fără noroc.
 /** Mesajul de după o lecție: „Ai terminat lecția «…» → abțibildul «…»”. */
 function abtibildPrimit(c, a) {
   if (!a) return null;
-  return h('button', { class: 'f-deblocat f-abtibild-nou', onclick: () => abtibildeEcran(c, a.page) },
+  return h('button', { class: 'f-deblocat f-abtibild-nou', onclick: () => abtibildeEcran(c, { materie: a.page }) },
     h('span', { class: 'f-abtibild-em' }, a.icon),
-    h('span', {}, a.lectie ? `Ai terminat lecția „${a.lectie}” → abțibildul ` : 'Abțibild nou: ', h('b', {}, `„${a.name}”`), ` în album, la „${a.pagina}”! 📒`),
+    h('span', {}, a.lectie ? `Ai terminat lecția „${a.lectie}” → abțibildul ei e în album! 📒` : `Abțibild nou: „${a.name}” 📒`,
+      a.contor ? h('small', { class: 'f-abtibild-contor' }, `${a.contor.castigate} din ${a.contor.total} lecții`) : null),
     (a.completed || []).length ? h('div', {}, `🎉 Ai completat pagina „${a.completed[0].title}”!`) : null);
 }
-async function abtibildeEcran(c, paginaId = null) {
+/** Abțibildurile câștigate acum într-un joc (vin de la server în `abtibilduri_noi`): un mesaj scurt, sus. */
+function arataAbtibilduriNoi(lista) {
+  for (const [k, a] of lista.entries())
+    setTimeout(() => {
+      const t = h('div', { class: 'f-abtibild-toast', role: 'status' }, h('span', { class: 'f-abtibild-em' }, a.icon), h('span', {}, 'Ai câștigat abțibildul ', h('b', {}, `„${a.name}”`), '! 📒', h('small', {}, a.descriere ? `Pentru că ${a.descriere}.` : '')));
+      document.body.append(t);
+      try {
+        window.Joc?.sunet?.victorie?.();
+      } catch {
+        /* fără sunet */
+      }
+      setTimeout(() => t.classList.add('pleaca'), 3600);
+      setTimeout(() => t.remove(), 4200);
+    }, k * 4300);
+}
+const lectiiText = (n) => (n === 1 ? 'o lecție' : `${n}${n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? ' de' : ''} lecții`);
+async function abtibildeEcran(c, { materie = null, tab = null } = {}) {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă albumul… 📒')));
   let d;
   try {
@@ -2675,18 +2693,57 @@ async function abtibildeEcran(c, paginaId = null) {
   } catch (e) {
     return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
   }
-  let pag = paginaId || (d.pages.find((p) => p.owned < p.total) || d.pages[0]).id;
+  const curenta = d.clase.find((x) => x.curenta) || d.clase[d.clase.length - 1];
+  let ales = tab || `clasa-${curenta.grade}`; // clasa-N, „jocuri” sau „colectii”
+  const paginaMat = {}; // clasa → materia deschisă
+  if (materie) paginaMat[curenta.grade] = materie;
+  let pagCol = (d.colectii.pages.find((p) => p.owned < p.total) || d.colectii.pages[0]).id;
   const mesaj = h('div', {});
   const spate = h('div', {});
-  const deseneaza = (deschis) => {
-    const p = d.pages.find((x) => x.id === pag);
-    const lipsa = d.owned < d.total;
-    pagina(
-      h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => inapoiSau(c) }, '←'), h('div', { class: 'nume' }, '📒 Albumul meu', h('small', {}, `${d.owned}/${d.total} abțibilduri`)), h('div', { class: 'dreapta' }, h('span', { class: 'f-pill bani' }, `💰 ${d.bani}`))),
+  const scurt = (cl) => (cl.grade === 0 ? 'CP' : cl.nume.replace('Clasa ', 'Cl. '));
+  function taburi() {
+    return h('div', { class: 'f-file-album' },
+      d.clase.map((cl) => h('button', { class: `f-btn ${ales === `clasa-${cl.grade}` ? '' : 'alb'}`, onclick: () => ((ales = `clasa-${cl.grade}`), spate.replaceChildren(), deseneaza()) }, `📘 ${scurt(cl)} ${cl.complet ? '🏆' : `${cl.castigate}/${cl.total}`}`)),
+      h('button', { class: `f-btn ${ales === 'jocuri' ? '' : 'alb'}`, onclick: () => ((ales = 'jocuri'), deseneaza()) }, `🎮 Jocuri ${d.jocuri.castigate}/${d.jocuri.total}`),
+      h('button', { class: `f-btn ${ales === 'colectii' ? '' : 'alb'}`, onclick: () => ((ales = 'colectii'), spate.replaceChildren(), deseneaza()) }, `🎁 Colecții ${d.colectii.owned}/${d.colectii.total}`));
+  }
+  function clasa(cl) {
+    const m = cl.materii.find((x) => x.subject === paginaMat[cl.grade]) || cl.materii.find((x) => !x.completa) || cl.materii[0];
+    return [
+      card(
+        h('h2', {}, `📘 ${cl.nume}`),
+        h('p', { class: 'f-sub' }, cl.complet ? `🏆 Album complet! Ai terminat toate cele ${lectiiText(cl.total)}.` : `${cl.castigate} din ${lectiiText(cl.total)} · albumul e complet când le termini pe toate`),
+        h('div', { class: 'f-bara-xp' }, h('span', { style: { width: `${cl.total ? (100 * cl.castigate) / cl.total : 0}%` } })),
+        h('div', { class: 'f-file-album' }, cl.materii.map((x) => h('button', { class: `f-mat ${x.subject === m.subject ? 'ales' : ''} ${x.completa ? 'completa' : ''}`, style: { '--mat': x.culoare }, onclick: () => ((paginaMat[cl.grade] = x.subject), spate.replaceChildren(), deseneaza()) }, `${x.completa ? '🏅 ' : ''}${x.nume} ${x.castigate}/${x.total}`)))),
+      card(
+        h('div', { class: `f-pagina-lectii ${m.completa ? 'completa' : ''}`, style: { '--mat': m.culoare } },
+          h('h2', {}, m.nume, h('small', {}, ` · ${m.castigate}/${m.total}`)),
+          m.completa ? h('div', { class: 'f-ok' }, '🎉 Pagină completă! Ai terminat toate lecțiile acestei materii. Bravo!') : null,
+          h('div', { class: 'f-abtibilduri' }, m.abtibilduri.map((x, k) => (x.are
+            ? h('button', { class: 'f-abtibild lectie', onclick: () => spate.replaceChildren(card(h('h3', {}, `${x.icon} ${x.titlu}`), h('p', { class: 'f-mic' }, `Abțibildul lecției ${k + 1} de la ${m.nume}. L-ai câștigat când ai terminat lecția.`))) }, h('span', {}, x.icon), h('small', {}, x.titlu))
+            : h('div', { class: 'f-abtibild lectie gol', title: x.titlu }, h('span', {}, `${k + 1}`), h('small', {}, x.titlu)))))),
+        h('p', { class: 'f-mic' }, 'Fiecare lecție are abțibildul ei: lecțiile de pe drum și lecțiile animate. Îl primești când termini lecția prima dată.')),
+      spate,
+    ];
+  }
+  function jocuri() {
+    return [card(
+      h('h2', {}, '🎮 Abțibildurile din jocuri'),
+      h('p', { class: 'f-sub' }, `${d.jocuri.castigate} din ${d.jocuri.total}. Le câștigi exersând în jocuri: un nivel nou, un traseu terminat, un animăluț crescut…`),
+      h('div', { class: 'f-abtibilduri' }, d.jocuri.abtibilduri.map((x) => h('div', { class: `f-abtibild joc ${x.are ? '' : 'gol'}`, title: x.descriere },
+        h('span', {}, x.are ? x.icon : '🔒'), h('small', {}, x.name), x.are ? null : h('small', { class: 'f-cat' }, `${x.acum}/${x.prag}`)))),
+      h('p', { class: 'f-mic' }, 'Nu contează viteza și nici dacă îi întreci pe alții: contează că exersezi.'))];
+  }
+  function colectii(deschis) {
+    const C = d.colectii;
+    const p = C.pages.find((x) => x.id === pagCol);
+    const lipsa = C.owned < C.total;
+    return [
       deschis ? card(h('h2', {}, '🎁 Din plic:'), h('div', { class: 'f-abtibilduri' }, deschis.stickers.map((x) => h('div', { class: `f-abtibild ${x.rarity}` }, h('span', {}, x.icon), h('small', {}, x.name)))),
         deschis.completed.length ? h('div', { class: 'f-ok' }, `🎉 Ai completat pagina „${deschis.completed[0].title}”!`) : null) : null,
       card(
-        h('div', { class: 'f-file-album' }, d.pages.map((x) => h('button', { class: `f-btn ${x.id === pag ? '' : 'alb'}`, onclick: () => ((pag = x.id), spate.replaceChildren(), deseneaza()) }, `${x.icon} ${x.owned}/${x.total}`))),
+        h('p', { class: 'f-mic' }, 'Colecții bonus: eroi, animale, planete, scriitori… Pe spatele fiecărui abțibild e ceva de învățat. Plicurile dau abțibildurile care lipsesc, în ordine, fără dubluri.'),
+        h('div', { class: 'f-file-album' }, C.pages.map((x) => h('button', { class: `f-btn ${x.id === pagCol ? '' : 'alb'}`, onclick: () => ((pagCol = x.id), spate.replaceChildren(), deseneaza()) }, `${x.icon} ${x.owned}/${x.total}`))),
         h('h2', {}, `${p.icon} ${p.title}`),
         h('div', { class: 'f-abtibilduri' }, p.stickers.map((st) => (st.count
           ? h('button', { class: `f-abtibild ${st.rarity}`, onclick: () => spate.replaceChildren(card(h('h3', {}, `${st.icon} ${st.name}`), h('p', {}, st.fact))) }, h('span', {}, st.icon), h('small', {}, st.name))
@@ -2694,21 +2751,27 @@ async function abtibildeEcran(c, paginaId = null) {
         h('p', { class: 'f-mic' }, 'Atinge un abțibild ca să citești ce scrie pe spatele lui. Ultimul de pe pagină (🏅) vine când termini pagina.')),
       spate,
       card(
-        h('p', { class: 'f-mic' }, 'Fiecare lecție nouă terminată îți aduce abțibildul următor din pagina materiei ei (istoria → „Eroi și domnitori”, științele → animalele și planetele, româna → scriitorii, matematica → inventatorii). Fără noroc și fără dubluri.'),
-        lipsa ? h('button', { class: 'btn-mare', disabled: d.bani < d.reguli.plic, onclick: async () => {
+        lipsa ? h('button', { class: 'btn-mare', disabled: d.bani < C.reguli.plic, onclick: async () => {
           try {
             const r = await api(`/copii/${c.id}/abtibilduri/plic`, {});
-            d = r;
+            d = { ...d, colectii: r.colectii, bani: r.bani };
             c.coins = r.bani;
-            const p0 = r.deschis.stickers[0];
-            if (p0) pag = p0.page;
+            if (r.deschis.stickers[0]) pagCol = r.deschis.stickers[0].page;
             deseneaza(r.deschis);
           } catch (e) {
             mesaj.replaceChildren(eroare(e.message));
           }
-        } }, `🎁 Plic cu următoarele ${d.reguli.marime} abțibilduri · 💰 ${d.reguli.plic}`) : h('div', { class: 'f-ok' }, '🏆 Albumul e complet! Bravo!'),
-        mesaj));
-  };
+        } }, `🎁 Plic cu următoarele ${C.reguli.marime} abțibilduri · 💰 ${C.reguli.plic}`) : h('div', { class: 'f-ok' }, '🏆 Colecțiile sunt complete! Bravo!'),
+        mesaj),
+    ];
+  }
+  function deseneaza(deschis) {
+    const cl = d.clase.find((x) => `clasa-${x.grade}` === ales);
+    pagina(
+      h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => inapoiSau(c) }, '←'), h('div', { class: 'nume' }, '📒 Albumul meu', h('small', {}, `${curenta.castigate} din ${lectiiText(curenta.total)}`)), h('div', { class: 'dreapta' }, h('span', { class: 'f-pill bani' }, `💰 ${d.bani}`))),
+      card(taburi()),
+      ...(cl ? clasa(cl) : ales === 'jocuri' ? jocuri() : colectii(deschis)));
+  }
   deseneaza();
 }
 

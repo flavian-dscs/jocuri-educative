@@ -276,6 +276,23 @@
   .f-file-album { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
   .f-abtibild-nou { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 8px; text-align: left; border: 0; font: inherit; cursor: pointer; width: 100%; }
   .f-abtibild-em { font-size: 2rem; }
+  .f-abtibild.lectie { border-color: var(--mat); background: color-mix(in srgb, var(--mat) 8%, white); }
+  .f-abtibild.lectie.gol { border-color: color-mix(in srgb, var(--mat) 35%, white); background: #f8fafc; }
+  .f-abtibild.lectie small { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .f-pagina-lectii { border-radius: 18px; padding: 4px; }
+  .f-pagina-lectii h2 { color: var(--mat); margin: 4px 0; }
+  .f-pagina-lectii.completa { box-shadow: 0 0 0 4px #f5b301, 0 0 22px rgba(245,179,1,.45); background: linear-gradient(160deg, #fffbe6, #fff); }
+  .f-pagina-lectii.completa .f-abtibild.lectie { border-color: #f5b301; }
+  .f-mat { border: 3px solid var(--mat); background: #fff; color: var(--mat); border-radius: 999px; padding: 6px 12px; font: inherit; font-weight: 800; font-size: .85rem; cursor: pointer; }
+  .f-mat.ales { background: var(--mat); color: #fff; }
+  .f-mat.completa { border-color: #f5b301; }
+  .f-abtibild.joc { cursor: default; border-color: #a78bfa; background: #f5f3ff; }
+  .f-abtibild.joc.gol { border-color: #e5e9f2; background: #f8fafc; }
+  .f-abtibild .f-cat { color: #64748b; font-weight: 700; }
+  .f-abtibild-contor { display: block; font-weight: 700; color: #475569; }
+  .f-abtibild-toast { position: fixed; left: 0; right: 0; margin: 0 auto; top: 14px; z-index: 400; display: flex; gap: 10px; align-items: center; background: #fff; border: 3px solid #f5b301; border-radius: 18px; padding: 10px 16px; box-shadow: 0 10px 30px #0003; font-weight: 700; width: min(92vw, 420px); animation: f-salt .5s; transition: opacity .5s; }
+  .f-abtibild-toast small { display: block; font-weight: 600; color: #475569; }
+  .f-abtibild-toast.pleaca { opacity: 0; }
   .f-joc.magazin { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
   .f-joc.lectii { background: linear-gradient(135deg, #2563c9, #f5a524); text-decoration: none; }
   /* Promisiunea: premiul pus de părinte și bara de steluțe */
