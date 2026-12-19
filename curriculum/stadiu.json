@@ -2527,7 +2527,7 @@
       {
        "id": "4-matematica-proprietati-adunare-calcul-rapid",
        "titlu": "Proprietățile adunării, estimare și calcul rapid",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-proprietati-adunare"
        ]
@@ -2535,7 +2535,7 @@
       {
        "id": "4-matematica-numar-necunoscut",
        "titlu": "Aflarea numărului necunoscut: mersul invers și metoda balanței",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-numar-necunoscut"
        ]
@@ -2625,7 +2625,7 @@
       {
        "id": "4-matematica-ordinea-operatiilor-paranteze",
        "titlu": "Ordinea efectuării operațiilor: paranteze rotunde și pătrate",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-ordinea-operatiilor"
        ]
@@ -2633,7 +2633,7 @@
       {
        "id": "4-matematica-metoda-figurativa",
        "titlu": "Probleme: metoda reprezentării grafice",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-metoda-figurativa"
        ]
@@ -2641,7 +2641,7 @@
       {
        "id": "4-matematica-metoda-comparatiei",
        "titlu": "Probleme: metoda comparației",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-metoda-comparatiei"
        ]
@@ -2649,7 +2649,7 @@
       {
        "id": "4-matematica-metoda-mersului-invers",
        "titlu": "Probleme: metoda mersului invers",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-mersul-invers"
        ]
@@ -2657,8 +2657,10 @@
       {
        "id": "4-matematica-compunere-probleme",
        "titlu": "Compunem și transformăm probleme",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-compunere-probleme"
+       ]
       }
      ]
     },
@@ -2675,8 +2677,10 @@
       {
        "id": "4-matematica-sutimea",
        "titlu": "Zecimea și sutimea: fracții cu numitorul 10 și 100",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-zecimea-sutimea"
+       ]
       },
       {
        "id": "4-matematica-comparare-fractii",
@@ -2826,8 +2830,8 @@
     }
    ],
    "total": 46,
-   "gata": 16,
-   "lucru": 6
+   "gata": 22,
+   "lucru": 2
   },
   {
    "clasa": 0,

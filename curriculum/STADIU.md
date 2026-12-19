@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**739 din 1308 lecții din programă au lecție animată publicată (56%).**
+**745 din 1308 lecții din programă au lecție animată publicată (57%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -13,7 +13,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [35/35](#clasa-a-iv-a-limba-si-literatura-romana) | 76/76 |
-| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [16/46](#clasa-a-iv-a-matematica) | 59/89 |
+| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [22/46](#clasa-a-iv-a-matematica) | 65/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 21/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
@@ -1451,7 +1451,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Matematică
 
-16/46 gata · 6 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+22/46 gata · 2 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 1 000 000**
 
@@ -1466,8 +1466,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Adunarea și scăderea până la 1 000 000, fără trecere peste ordin <sub>`4-matematica-adunare-scadere-fara-trecere`</sub> → 🎬 `cl4-adunare-scadere-fara-trecere` 🚀
 - [x] Adunarea și scăderea până la 1 000 000, cu trecere peste ordin <sub>`4-matematica-adunare-scadere-cu-trecere`</sub> → 🎬 `cl4-adunare-scadere-cu-trecere` 🚀
-- [ ] 🟡 Proprietățile adunării, estimare și calcul rapid <sub>`4-matematica-proprietati-adunare-calcul-rapid`</sub> → 🎬 `cl4-proprietati-adunare`
-- [ ] 🟡 Aflarea numărului necunoscut: mersul invers și metoda balanței <sub>`4-matematica-numar-necunoscut`</sub> → 🎬 `cl4-numar-necunoscut`
+- [x] Proprietățile adunării, estimare și calcul rapid <sub>`4-matematica-proprietati-adunare-calcul-rapid`</sub> → 🎬 `cl4-proprietati-adunare` 🚀
+- [x] Aflarea numărului necunoscut: mersul invers și metoda balanței <sub>`4-matematica-numar-necunoscut`</sub> → 🎬 `cl4-numar-necunoscut` 🚀
 
 **Înmulțirea numerelor naturale de la 0 la 1 000 000**
 
@@ -1485,16 +1485,16 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Ordinea efectuării operațiilor și probleme**
 
-- [ ] 🟡 Ordinea efectuării operațiilor: paranteze rotunde și pătrate <sub>`4-matematica-ordinea-operatiilor-paranteze`</sub> → 🎬 `cl4-ordinea-operatiilor`
-- [ ] 🟡 Probleme: metoda reprezentării grafice <sub>`4-matematica-metoda-figurativa`</sub> → 🎬 `cl4-metoda-figurativa`
-- [ ] 🟡 Probleme: metoda comparației <sub>`4-matematica-metoda-comparatiei`</sub> → 🎬 `cl4-metoda-comparatiei`
-- [ ] 🟡 Probleme: metoda mersului invers <sub>`4-matematica-metoda-mersului-invers`</sub> → 🎬 `cl4-mersul-invers`
-- [ ] Compunem și transformăm probleme <sub>`4-matematica-compunere-probleme`</sub>
+- [x] Ordinea efectuării operațiilor: paranteze rotunde și pătrate <sub>`4-matematica-ordinea-operatiilor-paranteze`</sub> → 🎬 `cl4-ordinea-operatiilor` 🚀
+- [x] Probleme: metoda reprezentării grafice <sub>`4-matematica-metoda-figurativa`</sub> → 🎬 `cl4-metoda-figurativa` 🚀
+- [x] Probleme: metoda comparației <sub>`4-matematica-metoda-comparatiei`</sub> → 🎬 `cl4-metoda-comparatiei` 🚀
+- [x] Probleme: metoda mersului invers <sub>`4-matematica-metoda-mersului-invers`</sub> → 🎬 `cl4-mersul-invers` 🚀
+- [ ] 🟡 Compunem și transformăm probleme <sub>`4-matematica-compunere-probleme`</sub> → 🎬 `cl4-compunere-probleme`
 
 **Fracții cu numitorul mai mic sau egal cu 10 sau cu numitorul egal cu 100**
 
 - [ ] Fracții subunitare, echiunitare și supraunitare <sub>`4-matematica-fractii-sub-echi-supraunitare`</sub>
-- [ ] Zecimea și sutimea: fracții cu numitorul 10 și 100 <sub>`4-matematica-sutimea`</sub>
+- [ ] 🟡 Zecimea și sutimea: fracții cu numitorul 10 și 100 <sub>`4-matematica-sutimea`</sub> → 🎬 `cl4-zecimea-sutimea`
 - [ ] Compararea și ordonarea fracțiilor <sub>`4-matematica-comparare-fractii`</sub>
 - [ ] Adunarea și scăderea fracțiilor cu același numitor <sub>`4-matematica-adunare-scadere-fractii`</sub>
 - [ ] Jumătatea, sfertul, trei sferturi, zecimea, sutimea dintr-un număr <sub>`4-matematica-fractie-din-numar`</sub>
@@ -3338,12 +3338,17 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-intamplarea-imaginata`
 - `cl4-invitatia`
 - `cl4-jurnalul-de-lectura`
+- `cl4-mersul-invers`
 - `cl4-mesajul-text-emailul`
+- `cl4-metoda-comparatiei`
+- `cl4-metoda-figurativa`
 - `cl4-ne-prezentam-in-scris`
 - `cl4-notam-ce-e-important`
+- `cl4-numar-necunoscut`
 - `cl4-numere-0-1000000`
 - `cl4-opinia-cu-argumente`
 - `cl4-ordine-cifre-descompunere`
+- `cl4-ordinea-operatiilor`
 - `cl4-ortografia`
 - `cl4-persoana`
 - `cl4-personajul`
@@ -3353,6 +3358,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-povestirea-scrisa`
 - `cl4-predictii`
 - `cl4-prezentarea-proiectului`
+- `cl4-proprietati-adunare`
 - `cl4-proprietati-inmultire`
 - `cl4-punctuatia`
 - `cl4-rotunjire-1000000`
