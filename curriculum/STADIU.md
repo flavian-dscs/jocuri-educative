@@ -939,22 +939,22 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Melodia**
 
-- [x] Sunete înalte, sunete joase: mersul melodiei <sub>`2-muzica-inalt-jos-mersul-melodiei`</sub> → 🎬 `cl2-muzica-mersul-melodiei`
-- [x] Strofa și refrenul <sub>`2-muzica-strofa-refren`</sub> → 🎬 `cl2-muzica-strofa-refren`
-- [x] Folclorul copiilor și colindele <sub>`2-muzica-folclor-colinde`</sub> → 🎬 `cl2-muzica-folclor-colinde`
+- [x] Sunete înalte, sunete joase: mersul melodiei <sub>`2-muzica-inalt-jos-mersul-melodiei`</sub> → 🎬 `cl2-muzica-mersul-melodiei` 🚀
+- [x] Strofa și refrenul <sub>`2-muzica-strofa-refren`</sub> → 🎬 `cl2-muzica-strofa-refren` 🚀
+- [x] Folclorul copiilor și colindele <sub>`2-muzica-folclor-colinde`</sub> → 🎬 `cl2-muzica-folclor-colinde` 🚀
 
 **Interpretarea**
 
-- [x] Tare, încet, mediu; vesel sau trist <sub>`2-muzica-nuante-caracter`</sub> → 🎬 `cl2-muzica-nuante-caracter`
+- [x] Tare, încet, mediu; vesel sau trist <sub>`2-muzica-nuante-caracter`</sub> → 🎬 `cl2-muzica-nuante-caracter` 🚀
 
 **Orchestra de jucării**
 
-- [x] Orchestra de jucării și jucăriile din materiale naturale <sub>`2-muzica-orchestra-jucarii`</sub> → 🎬 `cl2-muzica-orchestra`
+- [x] Orchestra de jucării și jucăriile din materiale naturale <sub>`2-muzica-orchestra-jucarii`</sub> → 🎬 `cl2-muzica-orchestra` 🚀
 
 **Mișcare pe muzică**
 
-- [x] Marșul: pasul cadențat <sub>`2-muzica-marsul`</sub> → 🎬 `cl2-muzica-marsul`
-- [x] Hora și dansul popular <sub>`2-muzica-hora-dans-popular`</sub> → 🎬 `cl2-muzica-hora`
+- [x] Marșul: pasul cadențat <sub>`2-muzica-marsul`</sub> → 🎬 `cl2-muzica-marsul` 🚀
+- [x] Hora și dansul popular <sub>`2-muzica-hora-dans-popular`</sub> → 🎬 `cl2-muzica-hora` 🚀
 
 ### Clasa a II-a · Educație fizică
 
@@ -962,14 +962,14 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Organizare**
 
-- [x] Formații și comenzi: alinierea, coloana câte doi, pornirea și oprirea <sub>`2-educatie-fizica-formatii-comenzi`</sub> → 🎬 `cl2-sport-formatii-comenzi`
+- [x] Formații și comenzi: alinierea, coloana câte doi, pornirea și oprirea <sub>`2-educatie-fizica-formatii-comenzi`</sub> → 🎬 `cl2-sport-formatii-comenzi` 🚀
 
 **Corpul sănătos**
 
-- [x] Postura corectă în orice poziție și în mișcare <sub>`2-educatie-fizica-postura-in-miscare`</sub> → 🎬 `cl2-sport-postura-miscare`
-- [x] Gimnastica de înviorare: complexul meu zilnic <sub>`2-educatie-fizica-gimnastica-de-inviorare`</sub> → 🎬 `cl2-sport-inviorare`
+- [x] Postura corectă în orice poziție și în mișcare <sub>`2-educatie-fizica-postura-in-miscare`</sub> → 🎬 `cl2-sport-postura-miscare` 🚀
+- [x] Gimnastica de înviorare: complexul meu zilnic <sub>`2-educatie-fizica-gimnastica-de-inviorare`</sub> → 🎬 `cl2-sport-inviorare` 🚀
 - [x] Respirația, încălzirea și odihna activă <sub>`2-educatie-fizica-respiratie-efort-odihna`</sub> → 🎬 `sport-sanatate`
-- [x] Călirea corpului și protecția față de soare <sub>`2-educatie-fizica-calirea-protectia-solara`</sub> → 🎬 `cl2-sport-calire-soare`
+- [x] Călirea corpului și protecția față de soare <sub>`2-educatie-fizica-calirea-protectia-solara`</sub> → 🎬 `cl2-sport-calire-soare` 🚀
 - [x] Igiena în sport și ajutorul reciproc în exerciții <sub>`2-educatie-fizica-igiena-ajutor-reciproc`</sub> → 🎬 `cl2-sport-igiena-ajutor`
 
 **Deprinderi de locomoție, manipulare și stabilitate**
