@@ -398,6 +398,15 @@ export async function porneste() {
       if (s.card && regula.dataset.sig !== sig) {
         regula.dataset.sig = sig;
         regula.replaceChildren($('h3', {}, s.card.titlu), ...s.card.randuri.map((r, j) => $('p', {}, $('i', {}, String(j + 1)), r)));
+        // rândurile lungi nu ies din cartonaș: micșorăm scrisul doar cât e nevoie
+        // (fără animație cât măsurăm, altfel citim mărimea veche)
+        const h3 = regula.querySelector('h3');
+        regula.style.transition = 'none';
+        regula.style.fontSize = h3.style.fontSize = regula.style.gap = '';
+        for (let px = 32; regula.scrollHeight > regula.clientHeight + 1 && px >= 20; px -= 2)
+          (regula.style.fontSize = `${px}px`), (h3.style.fontSize = `${px + 2}px`), (regula.style.gap = `${Math.round(px / 2.6)}px`);
+        void regula.offsetHeight;
+        regula.style.transition = '';
       }
       s.regula = !!s.card;
     }

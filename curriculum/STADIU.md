@@ -798,28 +798,28 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Jumătatea de oră și sfertul de oră <sub>`2-matematica-jumatate-sfert-ora`</sub> → 🎬 `cl2-jumatate-sfert-ora` 🚀
 - [x] Calendarul: alaltăieri, ieri, azi, mâine, poimâine; săptămâna, luna, anul <sub>`2-matematica-calendarul`</sub> → 🎬 `cl2-calendarul` 🚀
 - [x] Anotimpurile și lunile lor <sub>`2-matematica-anotimpuri-luni`</sub> → 🎬 `cl2-anotimpuri-luni` 🚀
-- [x] Leul: bancnotele de 200 și 500 de lei; schimburi până la 1000 <sub>`2-matematica-lei-200-500`</sub> → 🎬 `cl2-lei-200-500`
-- [x] Euro și cenții <sub>`2-matematica-euro`</sub> → 🎬 `cl2-euro`
+- [x] Leul: bancnotele de 200 și 500 de lei; schimburi până la 1000 <sub>`2-matematica-lei-200-500`</sub> → 🎬 `cl2-lei-200-500` 🚀
+- [x] Euro și cenții <sub>`2-matematica-euro`</sub> → 🎬 `cl2-euro` 🚀
 
 **Date, regularități și logică**
 
-- [x] Organizăm datele în tabele <sub>`2-matematica-tabele`</sub> → 🎬 `cl2-tabele`
-- [x] Graficul cu bare <sub>`2-matematica-grafice-bare`</sub> → 🎬 `cl2-grafice-bare`
+- [x] Organizăm datele în tabele <sub>`2-matematica-tabele`</sub> → 🎬 `cl2-tabele` 🚀
+- [x] Graficul cu bare <sub>`2-matematica-grafice-bare`</sub> → 🎬 `cl2-grafice-bare` 🚀
 - [x] Șiruri cu regulă până la 1000 <sub>`2-matematica-siruri-reguli`</sub> → 🎬 `logica-siruri`
-- [x] Gândim logic: „și”, „sau”, „nu” <sub>`2-matematica-si-sau-nu`</sub> → 🎬 `cl2-si-sau-nu`
+- [x] Gândim logic: „și”, „sau”, „nu” <sub>`2-matematica-si-sau-nu`</sub> → 🎬 `cl2-si-sau-nu` 🚀
 
 **Corpul omenesc și sănătatea**
 
-- [x] Sănătatea: alimentația sănătoasă <sub>`2-matematica-alimentatie-sanatoasa`</sub> → 🎬 `cl2-alimentatie-sanatoasa`
-- [x] Sănătatea: igiena personală și mișcarea <sub>`2-matematica-igiena-miscare`</sub> → 🎬 `cl2-igiena-miscare`
-- [x] Bolile provocate de virusuri: cum ne ferim și cum ne tratăm <sub>`2-matematica-boli-virusuri`</sub> → 🎬 `cl2-boli-virusuri`
+- [x] Sănătatea: alimentația sănătoasă <sub>`2-matematica-alimentatie-sanatoasa`</sub> → 🎬 `cl2-alimentatie-sanatoasa` 🚀
+- [x] Sănătatea: igiena personală și mișcarea <sub>`2-matematica-igiena-miscare`</sub> → 🎬 `cl2-igiena-miscare` 🚀
+- [x] Bolile provocate de virusuri: cum ne ferim și cum ne tratăm <sub>`2-matematica-boli-virusuri`</sub> → 🎬 `cl2-boli-virusuri` 🚀
 
 **Viețuitoarele și mediile de viață**
 
-- [x] Ce au în comun viețuitoarele: cresc, se înmulțesc, au nevoie de aer, hrană și apă <sub>`2-matematica-ce-au-in-comun-vietuitoarele`</sub> → 🎬 `cl2-vietuitoarele`
-- [x] Mediul de viață: lacul, iazul, balta <sub>`2-matematica-balta-lacul`</sub> → 🎬 `cl2-balta-lacul`
-- [x] Mediul de viață: pădurea <sub>`2-matematica-padurea`</sub> → 🎬 `cl2-padurea`
-- [x] Delta Dunării și Marea Neagră <sub>`2-matematica-delta-marea-neagra`</sub> → 🎬 `cl2-delta-marea-neagra`
+- [x] Ce au în comun viețuitoarele: cresc, se înmulțesc, au nevoie de aer, hrană și apă <sub>`2-matematica-ce-au-in-comun-vietuitoarele`</sub> → 🎬 `cl2-vietuitoarele` 🚀
+- [x] Mediul de viață: lacul, iazul, balta <sub>`2-matematica-balta-lacul`</sub> → 🎬 `cl2-balta-lacul` 🚀
+- [x] Mediul de viață: pădurea <sub>`2-matematica-padurea`</sub> → 🎬 `cl2-padurea` 🚀
+- [x] Delta Dunării și Marea Neagră <sub>`2-matematica-delta-marea-neagra`</sub> → 🎬 `cl2-delta-marea-neagra` 🚀
 - [x] Deșertul, Polul Nord și Polul Sud <sub>`2-matematica-desertul-polii`</sub> → 🎬 `cl2-desertul-polii`
 - [x] Ocrotim mediile de viață: reguli în pădure și la picnic <sub>`2-matematica-ocrotim-mediul`</sub> → 🎬 `cl2-ocrotim-mediul`
 
