@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**789 din 1308 lecții din programă au lecție animată publicată (60%).**
+**791 din 1308 lecții din programă au lecție animată publicată (60%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -15,7 +15,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [35/35](#clasa-a-iv-a-limba-si-literatura-romana) | 76/76 |
 | Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [46/46](#clasa-a-iv-a-matematica) | 89/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
-| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [20/24](#clasa-a-iv-a-stiinte-ale-naturii) | 41/45 |
+| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [22/24](#clasa-a-iv-a-stiinte-ale-naturii) | 43/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
@@ -1528,7 +1528,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Științe ale naturii
 
-20/24 gata · 3 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+22/24 gata · 1 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
 
 **Cicluri de viață în lumea vie**
 
@@ -1573,11 +1573,11 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Energie – surse și efecte**
 
-- [ ] 🟡 Transferul de căldură. Materiale conductoare și izolatoare de căldură <sub>`4-stiinte-transferul-caldurii`</sub> → 🎬 `cl4-transferul-caldurii`
+- [x] Transferul de căldură. Materiale conductoare și izolatoare de căldură <sub>`4-stiinte-transferul-caldurii`</sub> → 🎬 `cl4-transferul-caldurii` 🚀
 
 **Curent electric. Lumină**
 
-- [ ] 🟡 Circuite electrice simple. Materiale care conduc curentul electric <sub>`4-stiinte-circuite-electrice`</sub> → 🎬 `cl4-circuite-electrice`
+- [x] Circuite electrice simple. Materiale care conduc curentul electric <sub>`4-stiinte-circuite-electrice`</sub> → 🎬 `cl4-circuite-electrice` 🚀
 - [ ] 🟡 Surse de lumină. Umbra, curcubeul, culorile, vizibilitatea corpurilor <sub>`4-stiinte-lumina`</sub> → 🎬 `cl4-lumina`
 
 **Demersul investigativ**
@@ -3333,6 +3333,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-ciclul-viata-animale`
 - `cl4-ciclul-viata-plante`
 - `cl4-cifre-romane`
+- `cl4-circuite-electrice`
 - `cl4-comparare-1000000`
 - `cl4-comparare-fractii`
 - `cl4-compunere-probleme`
@@ -3412,5 +3413,6 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-timp-transformari`
 - `cl4-timpul`
 - `cl4-tipuri-unghiuri`
+- `cl4-transferul-caldurii`
 - `cl4-volumul`
 - `cl4-zecimea-sutimea`

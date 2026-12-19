@@ -112,7 +112,7 @@ export const LISTA = [
   'cl4-coordonate-harti', 'cl4-lungime-transformari', 'cl4-capacitate-transformari', 'cl4-masa-transformari', 'cl4-timp-transformari', 'cl4-calendar-axa-timpului', 'cl4-banii', 'cl4-date-tabele',
   'cl4-grafice', 'cl4-parinti-urmasi', 'cl4-ciclul-viata-plante', 'cl4-ciclul-viata-animale', 'cl4-adaptari-pajiste-padure', 'cl4-adaptari-apa-desert', 'cl4-lanturi-trofice', 'cl4-dieta-echilibrata',
   'cl4-miscare-igiena', 'cl4-sistemul-solar', 'cl4-soarele-zi-noapte', 'cl4-anotimpuri-vremea', 'cl4-ritmuri-vietuitoare', 'cl4-fosilele', 'cl4-disparitia-speciilor', 'cl4-protejarea-mediului',
-  'cl4-plutirea-corpurilor', 'cl4-proprietatile-apei', 'cl4-amestecuri', 'cl4-dizolvarea', 'cl4-ardere-ruginire',
+  'cl4-plutirea-corpurilor', 'cl4-proprietatile-apei', 'cl4-amestecuri', 'cl4-dizolvarea', 'cl4-ardere-ruginire', 'cl4-transferul-caldurii', 'cl4-circuite-electrice',
   'peste-10', 'romana-antonime', 'stiinte-apa', 'engleza-food',
   'istorie-dacii', 'geografie-orientare', 'civica-prietenia', 'dezvoltare-emotii', 'muzica-instrumente', 'arte-culori',
   'rutiera-traversarea', 'siguranta-112', 'financiara-economii', 'ecologie-reciclarea', 'online-parolele',
@@ -579,4 +579,6 @@ export const COMPLETE = [
   'cl4-amestecuri',
   'cl4-dizolvarea',
   'cl4-ardere-ruginire',
+  'cl4-transferul-caldurii',
+  'cl4-circuite-electrice',
 ];

@@ -4820,7 +4820,7 @@
       {
        "id": "4-stiinte-transferul-caldurii",
        "titlu": "Transferul de căldură. Materiale conductoare și izolatoare de căldură",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-transferul-caldurii"
        ]
@@ -4834,7 +4834,7 @@
       {
        "id": "4-stiinte-circuite-electrice",
        "titlu": "Circuite electrice simple. Materiale care conduc curentul electric",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-circuite-electrice"
        ]
@@ -4863,8 +4863,8 @@
     }
    ],
    "total": 24,
-   "gata": 20,
-   "lucru": 3
+   "gata": 22,
+   "lucru": 1
   },
   {
    "clasa": 4,
