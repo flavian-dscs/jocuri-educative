@@ -718,22 +718,22 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Scriem corect**
 
 - [x] Recapitulăm grupurile ce, ci, ge, gi, che, chi, ghe, ghi <sub>`2-romana-grupurile-de-litere`</sub> → 🎬 `cl2-grupurile-de-litere` 🚀
-- [x] m înainte de p și b <sub>`2-romana-m-inainte-de-p-b`</sub> → 🎬 `cl2-m-inainte-de-p-b`
-- [x] Scriem corect cuvinte cu oa, ea, ia, ie, ua, uă <sub>`2-romana-diftongi`</sub> → 🎬 `cl2-diftongi`
-- [x] â sau î? <sub>`2-romana-a-i-din`</sub> → 🎬 `cl2-a-sau-i`
-- [x] Litera x: cs sau gz <sub>`2-romana-litera-x`</sub> → 🎬 `cl2-litera-x`
-- [x] într-un, într-o, dintr-un, dintr-o <sub>`2-romana-intr-un-dintr-un`</sub> → 🎬 `cl2-intr-un-dintr-un`
+- [x] m înainte de p și b <sub>`2-romana-m-inainte-de-p-b`</sub> → 🎬 `cl2-m-inainte-de-p-b` 🚀
+- [x] Scriem corect cuvinte cu oa, ea, ia, ie, ua, uă <sub>`2-romana-diftongi`</sub> → 🎬 `cl2-diftongi` 🚀
+- [x] â sau î? <sub>`2-romana-a-i-din`</sub> → 🎬 `cl2-a-sau-i` 🚀
+- [x] Litera x: cs sau gz <sub>`2-romana-litera-x`</sub> → 🎬 `cl2-litera-x` 🚀
+- [x] într-un, într-o, dintr-un, dintr-o <sub>`2-romana-intr-un-dintr-un`</sub> → 🎬 `cl2-intr-un-dintr-un` 🚀
 - [x] sa sau s-a? sau sau s-au? <sub>`2-romana-sa-s-a-sau-s-au`</sub> → 🎬 `cl2-ortograme` 🚀
-- [x] Semnul exclamării <sub>`2-romana-semnul-exclamarii`</sub> → 🎬 `cl2-semnul-exclamarii`
-- [x] Virgula: când chemăm pe cineva și când enumerăm <sub>`2-romana-virgula`</sub> → 🎬 `cl2-virgula`
-- [x] Două puncte <sub>`2-romana-doua-puncte`</sub> → 🎬 `cl2-doua-puncte`
-- [x] Pagina caietului: tip II, dictando, titlu, autor, alineat <sub>`2-romana-pagina-caietului`</sub> → 🎬 `cl2-pagina-caietului`
-- [x] Copiere, transcriere, dictare <sub>`2-romana-copiere-transcriere-dictare`</sub> → 🎬 `cl2-copiere-dictare`
+- [x] Semnul exclamării <sub>`2-romana-semnul-exclamarii`</sub> → 🎬 `cl2-semnul-exclamarii` 🚀
+- [x] Virgula: când chemăm pe cineva și când enumerăm <sub>`2-romana-virgula`</sub> → 🎬 `cl2-virgula` 🚀
+- [x] Două puncte <sub>`2-romana-doua-puncte`</sub> → 🎬 `cl2-doua-puncte` 🚀
+- [x] Pagina caietului: tip II, dictando, titlu, autor, alineat <sub>`2-romana-pagina-caietului`</sub> → 🎬 `cl2-pagina-caietului` 🚀
+- [x] Copiere, transcriere, dictare <sub>`2-romana-copiere-transcriere-dictare`</sub> → 🎬 `cl2-copiere-dictare` 🚀
 
 **Scriem mesaje și texte**
 
-- [x] Biletul de mulțumire, de informare, de solicitare <sub>`2-romana-biletul`</sub> → 🎬 `cl2-biletul`
-- [x] Felicitarea <sub>`2-romana-felicitarea`</sub> → 🎬 `cl2-felicitarea`
+- [x] Biletul de mulțumire, de informare, de solicitare <sub>`2-romana-biletul`</sub> → 🎬 `cl2-biletul` 🚀
+- [x] Felicitarea <sub>`2-romana-felicitarea`</sub> → 🎬 `cl2-felicitarea` 🚀
 - [x] Afișul <sub>`2-romana-afisul`</sub> → 🎬 `cl2-afisul`
 - [x] Răspundem în scris la întrebări <sub>`2-romana-raspundem-in-scris`</sub> → 🎬 `cl2-raspundem-in-scris`
 - [x] Compunem 3–7 propoziții după imagini sau după întrebări <sub>`2-romana-compunerea`</sub> → 🎬 `cl2-compunerea`
