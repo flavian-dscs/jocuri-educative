@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**745 din 1308 lecții din programă au lecție animată publicată (57%).**
+**747 din 1308 lecții din programă au lecție animată publicată (57%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -13,7 +13,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [35/35](#clasa-a-iv-a-limba-si-literatura-romana) | 76/76 |
-| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [22/46](#clasa-a-iv-a-matematica) | 65/89 |
+| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [24/46](#clasa-a-iv-a-matematica) | 67/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 21/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
@@ -1451,7 +1451,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Matematică
 
-22/46 gata · 2 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+24/46 gata · 4 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 1 000 000**
 
@@ -1489,21 +1489,21 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Probleme: metoda reprezentării grafice <sub>`4-matematica-metoda-figurativa`</sub> → 🎬 `cl4-metoda-figurativa` 🚀
 - [x] Probleme: metoda comparației <sub>`4-matematica-metoda-comparatiei`</sub> → 🎬 `cl4-metoda-comparatiei` 🚀
 - [x] Probleme: metoda mersului invers <sub>`4-matematica-metoda-mersului-invers`</sub> → 🎬 `cl4-mersul-invers` 🚀
-- [ ] 🟡 Compunem și transformăm probleme <sub>`4-matematica-compunere-probleme`</sub> → 🎬 `cl4-compunere-probleme`
+- [x] Compunem și transformăm probleme <sub>`4-matematica-compunere-probleme`</sub> → 🎬 `cl4-compunere-probleme` 🚀
 
 **Fracții cu numitorul mai mic sau egal cu 10 sau cu numitorul egal cu 100**
 
-- [ ] Fracții subunitare, echiunitare și supraunitare <sub>`4-matematica-fractii-sub-echi-supraunitare`</sub>
+- [x] Fracții subunitare, echiunitare și supraunitare <sub>`4-matematica-fractii-sub-echi-supraunitare`</sub> → 🎬 `cl4-fractii-unitare` 🚀
 - [ ] 🟡 Zecimea și sutimea: fracții cu numitorul 10 și 100 <sub>`4-matematica-sutimea`</sub> → 🎬 `cl4-zecimea-sutimea`
-- [ ] Compararea și ordonarea fracțiilor <sub>`4-matematica-comparare-fractii`</sub>
-- [ ] Adunarea și scăderea fracțiilor cu același numitor <sub>`4-matematica-adunare-scadere-fractii`</sub>
+- [ ] 🟡 Compararea și ordonarea fracțiilor <sub>`4-matematica-comparare-fractii`</sub> → 🎬 `cl4-comparare-fractii`
+- [ ] 🟡 Adunarea și scăderea fracțiilor cu același numitor <sub>`4-matematica-adunare-scadere-fractii`</sub> → 🎬 `cl4-adunare-scadere-fractii`
 - [ ] Jumătatea, sfertul, trei sferturi, zecimea, sutimea dintr-un număr <sub>`4-matematica-fractie-din-numar`</sub>
 - [ ] Procentele: 25%, 50%, 75% <sub>`4-matematica-procente-25-50-75`</sub>
 
 **Elemente intuitive de geometrie**
 
 - [ ] Drepte paralele și drepte perpendiculare <sub>`4-matematica-paralele-perpendiculare`</sub>
-- [ ] Unghiuri drepte, ascuțite și obtuze <sub>`4-matematica-tipuri-unghiuri`</sub>
+- [ ] 🟡 Unghiuri drepte, ascuțite și obtuze <sub>`4-matematica-tipuri-unghiuri`</sub> → 🎬 `cl4-tipuri-unghiuri`
 - [ ] Poligoane (pătrat, dreptunghi, romb, paralelogram, triunghi) și cercul <sub>`4-matematica-poligoane-cerc`</sub>
 - [ ] Axa de simetrie: găsim axa și completăm desenul <sub>`4-matematica-axa-simetrie`</sub>
 - [ ] Perimetrul poligoanelor <sub>`4-matematica-perimetrul`</sub>
@@ -3321,10 +3321,12 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-cartea-postala-plicul`
 - `cl4-cifre-romane`
 - `cl4-comparare-1000000`
+- `cl4-compunere-probleme`
 - `cl4-conversatia`
 - `cl4-deductii-concluzii`
 - `cl4-descriem-un-personaj`
 - `cl4-diagrama-venn`
+- `cl4-fractii-unitare`
 - `cl4-harta-si-planul`
 - `cl4-impartire-cu-rest`
 - `cl4-impartire-doua-cifre`

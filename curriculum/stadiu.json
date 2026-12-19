@@ -2657,7 +2657,7 @@
       {
        "id": "4-matematica-compunere-probleme",
        "titlu": "Compunem și transformăm probleme",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-compunere-probleme"
        ]
@@ -2671,8 +2671,10 @@
       {
        "id": "4-matematica-fractii-sub-echi-supraunitare",
        "titlu": "Fracții subunitare, echiunitare și supraunitare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-fractii-unitare"
+       ]
       },
       {
        "id": "4-matematica-sutimea",
@@ -2685,14 +2687,18 @@
       {
        "id": "4-matematica-comparare-fractii",
        "titlu": "Compararea și ordonarea fracțiilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-comparare-fractii"
+       ]
       },
       {
        "id": "4-matematica-adunare-scadere-fractii",
        "titlu": "Adunarea și scăderea fracțiilor cu același numitor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-adunare-scadere-fractii"
+       ]
       },
       {
        "id": "4-matematica-fractie-din-numar",
@@ -2721,8 +2727,10 @@
       {
        "id": "4-matematica-tipuri-unghiuri",
        "titlu": "Unghiuri drepte, ascuțite și obtuze",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-tipuri-unghiuri"
+       ]
       },
       {
        "id": "4-matematica-poligoane-cerc",
@@ -2830,8 +2838,8 @@
     }
    ],
    "total": 46,
-   "gata": 22,
-   "lucru": 2
+   "gata": 24,
+   "lucru": 4
   },
   {
    "clasa": 0,
