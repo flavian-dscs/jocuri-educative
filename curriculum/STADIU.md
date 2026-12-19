@@ -887,27 +887,27 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Mesaje vizuale și opere de artă**
 
-- [x] Mesaj practic și mesaj artistic <sub>`2-arte-mesaj-practic-artistic`</sub> → 🎬 `cl2-arte-mesaj`
-- [x] Ce exprimă liniile și punctele într-o operă de artă <sub>`2-arte-linia-punctul-in-opere`</sub> → 🎬 `cl2-arte-linia-punctul`
-- [x] Ce exprimă culorile și formele în tablouri <sub>`2-arte-ce-exprima-culorile`</sub> → 🎬 `cl2-arte-culorile-exprima`
-- [x] Artiști români și lucrările lor <sub>`2-arte-artisti-romani`</sub> → 🎬 `cl2-arte-artisti-romani`
+- [x] Mesaj practic și mesaj artistic <sub>`2-arte-mesaj-practic-artistic`</sub> → 🎬 `cl2-arte-mesaj` 🚀
+- [x] Ce exprimă liniile și punctele într-o operă de artă <sub>`2-arte-linia-punctul-in-opere`</sub> → 🎬 `cl2-arte-linia-punctul` 🚀
+- [x] Ce exprimă culorile și formele în tablouri <sub>`2-arte-ce-exprima-culorile`</sub> → 🎬 `cl2-arte-culorile-exprima` 🚀
+- [x] Artiști români și lucrările lor <sub>`2-arte-artisti-romani`</sub> → 🎬 `cl2-arte-artisti-romani` 🚀
 
 **Desen și pictură**
 
-- [x] Desenul: stilizare și gravură <sub>`2-arte-stilizare-gravura`</sub> → 🎬 `cl2-arte-stilizare-gravura`
-- [x] Pata plată și pata vibrată <sub>`2-arte-pata-plata-vibrata`</sub> → 🎬 `cl2-arte-pata-plata-vibrata`
-- [x] Pictăm pe pânză, sticlă, lemn și ceramică <sub>`2-arte-suporturi-pictura`</sub> → 🎬 `cl2-arte-suporturi`
-- [x] Chipul meu fericit, chipul meu trist <sub>`2-arte-chipul-meu-emotii`</sub> → 🎬 `cl2-arte-chipul-meu`
+- [x] Desenul: stilizare și gravură <sub>`2-arte-stilizare-gravura`</sub> → 🎬 `cl2-arte-stilizare-gravura` 🚀
+- [x] Pata plată și pata vibrată <sub>`2-arte-pata-plata-vibrata`</sub> → 🎬 `cl2-arte-pata-plata-vibrata` 🚀
+- [x] Pictăm pe pânză, sticlă, lemn și ceramică <sub>`2-arte-suporturi-pictura`</sub> → 🎬 `cl2-arte-suporturi` 🚀
+- [x] Chipul meu fericit, chipul meu trist <sub>`2-arte-chipul-meu-emotii`</sub> → 🎬 `cl2-arte-chipul-meu` 🚀
 
 **Modelaj**
 
-- [x] Modelaj din cocă: incizie, armături, gol și plin <sub>`2-arte-coca-incizie-armaturi`</sub> → 🎬 `cl2-arte-coca`
+- [x] Modelaj din cocă: incizie, armături, gol și plin <sub>`2-arte-coca-incizie-armaturi`</sub> → 🎬 `cl2-arte-coca` 🚀
 
 **Hârtie, textile și materiale din natură**
 
-- [x] Origami și tangram: îndoim și împletim hârtia <sub>`2-arte-origami-tangram`</sub> → 🎬 `cl2-arte-origami-tangram`
-- [x] Quilling: fâșii de hârtie rulate <sub>`2-arte-quilling`</sub> → 🎬 `cl2-arte-quilling`
-- [x] Puncte de coasere și țesutul cu fire <sub>`2-arte-puncte-coasere-tesut`</sub> → 🎬 `cl2-arte-coasere-tesut`
+- [x] Origami și tangram: îndoim și împletim hârtia <sub>`2-arte-origami-tangram`</sub> → 🎬 `cl2-arte-origami-tangram` 🚀
+- [x] Quilling: fâșii de hârtie rulate <sub>`2-arte-quilling`</sub> → 🎬 `cl2-arte-quilling` 🚀
+- [x] Puncte de coasere și țesutul cu fire <sub>`2-arte-puncte-coasere-tesut`</sub> → 🎬 `cl2-arte-coasere-tesut` 🚀
 - [x] Felicitări și invitații cu plante presate <sub>`2-arte-felicitari-plante-presate`</sub> → 🎬 `cl2-arte-plante-presate`
 - [x] Machetă după o poveste: căsuțele celor trei purceluși <sub>`2-arte-macheta-poveste`</sub> → 🎬 `cl2-arte-macheta`
 
