@@ -1332,7 +1332,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Postura corectă: pozițiile de bază (stând, stând depărtat, pe genunchi, așezat, culcat) și abaterile de la ea <sub>`3-educatie-fizica-postura-corecta`</sub> → 🎬 `cl3-sport-postura-corecta` 🚀
 - [x] Exerciții corective și gimnastica de înviorare de fiecare zi <sub>`3-educatie-fizica-exercitii-corective-inviorare`</sub> → 🎬 `cl3-sport-exercitii-corective-inviorare` 🚀
-- [x] Jurnalul meu de sănătate: înălțimea, greutatea, pulsul și respirația <sub>`3-educatie-fizica-jurnalul-personal`</sub> → 🎬 `cl3-sport-jurnalul-personal`
+- [x] Jurnalul meu de sănătate: înălțimea, greutatea, pulsul și respirația <sub>`3-educatie-fizica-jurnalul-personal`</sub> → 🎬 `cl3-sport-jurnalul-personal` 🚀
 
 **Calitățile motrice**
 
@@ -1366,9 +1366,9 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Împreună în echipă**
 
-- [x] Ne ajutăm: sprijinul colegului la exerciții <sub>`3-educatie-fizica-ajutor-cooperare`</sub> → 🎬 `cl3-sport-ajutor-coleg`
+- [x] Ne ajutăm: sprijinul colegului la exerciții <sub>`3-educatie-fizica-ajutor-cooperare`</sub> → 🎬 `cl3-sport-ajutor-coleg` 🚀
 - [x] Căpitan, arbitru, starter, coechipier: roluri în lecție <sub>`3-educatie-fizica-roluri-in-echipa`</sub> → 🎬 `cl3-sport-roluri-lectie` 🚀
-- [x] Emoții în întreceri: câștig, pierd, îmi încurajez colegii <sub>`3-educatie-fizica-emotii-incurajare`</sub> → 🎬 `cl3-sport-emotii-intreceri`
+- [x] Emoții în întreceri: câștig, pierd, îmi încurajez colegii <sub>`3-educatie-fizica-emotii-incurajare`</sub> → 🎬 `cl3-sport-emotii-intreceri` 🚀
 
 ### Clasa a III-a · Joc și mișcare
 
@@ -1376,21 +1376,21 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Jocuri cu deprinderi motrice**
 
-- [x] Jocuri și ștafete cu mers și alergare (Vizitiul și căluțul, Șoarecele și pisica, Poșta merge) <sub>`3-joc-miscare-mers-alergare`</sub> → 🎬 `cl3-joc-mers-alergare`
-- [x] Jocuri cu sărituri și coardă (Elasticul, Ferește-ți picioarele) <sub>`3-joc-miscare-sarituri-coarda`</sub> → 🎬 `cl3-joc-sarituri-coarda`
-- [x] Jocuri de aruncare și prindere (Suveica dublă, Țintașii iscusiți, Ciobanul își apără oile) <sub>`3-joc-miscare-aruncare-prindere`</sub> → 🎬 `cl3-joc-aruncare-prindere`
-- [x] Trasee aplicative: tracțiune, împingere, cățărare (Derdelușul, Toboganul) <sub>`3-joc-miscare-trasee-aplicative`</sub> → 🎬 `cl3-joc-trasee-aplicative`
-- [x] Jocuri pentru viteză, forță, rezistență, inimă și respirație (Nu te lăsa frate, Uliul și porumbeii) <sub>`3-joc-miscare-viteza-forta-rezistenta`</sub> → 🎬 `cl3-joc-viteza-forta-rezistenta`
-- [x] Jocuri de orientare în spațiu și ritm (Ocupă locul, Cercurile zburătoare) <sub>`3-joc-miscare-orientare-spatiu-ritm`</sub> → 🎬 `cl3-joc-orientare-spatiu-ritm`
+- [x] Jocuri și ștafete cu mers și alergare (Vizitiul și căluțul, Șoarecele și pisica, Poșta merge) <sub>`3-joc-miscare-mers-alergare`</sub> → 🎬 `cl3-joc-mers-alergare` 🚀
+- [x] Jocuri cu sărituri și coardă (Elasticul, Ferește-ți picioarele) <sub>`3-joc-miscare-sarituri-coarda`</sub> → 🎬 `cl3-joc-sarituri-coarda` 🚀
+- [x] Jocuri de aruncare și prindere (Suveica dublă, Țintașii iscusiți, Ciobanul își apără oile) <sub>`3-joc-miscare-aruncare-prindere`</sub> → 🎬 `cl3-joc-aruncare-prindere` 🚀
+- [x] Trasee aplicative: tracțiune, împingere, cățărare (Derdelușul, Toboganul) <sub>`3-joc-miscare-trasee-aplicative`</sub> → 🎬 `cl3-joc-trasee-aplicative` 🚀
+- [x] Jocuri pentru viteză, forță, rezistență, inimă și respirație (Nu te lăsa frate, Uliul și porumbeii) <sub>`3-joc-miscare-viteza-forta-rezistenta`</sub> → 🎬 `cl3-joc-viteza-forta-rezistenta` 🚀
+- [x] Jocuri de orientare în spațiu și ritm (Ocupă locul, Cercurile zburătoare) <sub>`3-joc-miscare-orientare-spatiu-ritm`</sub> → 🎬 `cl3-joc-orientare-spatiu-ritm` 🚀
 
 **Comunicare și lucru în echipă**
 
-- [x] Comunicăm în joc prin gesturi, semne și semnale; ne sprijinim colegii <sub>`3-joc-miscare-comunicare-semnale-sprijin`</sub> → 🎬 `cl3-joc-comunicare-semnale`
-- [x] Căpitan, arbitru, starter: regulile echipei; acceptăm victoria și înfrângerea <sub>`3-joc-miscare-roluri-victorie-infrangere`</sub> → 🎬 `cl3-joc-roluri-victorie`
+- [x] Comunicăm în joc prin gesturi, semne și semnale; ne sprijinim colegii <sub>`3-joc-miscare-comunicare-semnale-sprijin`</sub> → 🎬 `cl3-joc-comunicare-semnale` 🚀
+- [x] Căpitan, arbitru, starter: regulile echipei; acceptăm victoria și înfrângerea <sub>`3-joc-miscare-roluri-victorie-infrangere`</sub> → 🎬 `cl3-joc-roluri-victorie` 🚀
 
 **Mișcare în timpul liber**
 
-- [x] Jocuri în aer liber, în timpul liber și în excursii <sub>`3-joc-miscare-joc-in-aer-liber`</sub> → 🎬 `cl3-joc-in-aer-liber`
+- [x] Jocuri în aer liber, în timpul liber și în excursii <sub>`3-joc-miscare-joc-in-aer-liber`</sub> → 🎬 `cl3-joc-in-aer-liber` 🚀
 
 ### Clasa a IV-a · Limba și literatura română
 
