@@ -1737,14 +1737,18 @@
       {
        "id": "4-romana-text-si-tabel",
        "titlu": "Din text în tabel și din tabel în text",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-text-si-tabel"
+       ]
       },
       {
        "id": "4-romana-diagrama-venn",
        "titlu": "Diagrama Venn: asemănări și deosebiri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-diagrama-venn"
+       ]
       }
      ]
     },
@@ -1755,44 +1759,58 @@
       {
        "id": "4-romana-textul-narativ",
        "titlu": "Textul narativ: firul întâmplărilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-textul-narativ"
+       ]
       },
       {
        "id": "4-romana-personajul",
        "titlu": "Personajul: ce face, ce simte, cum este",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-personajul"
+       ]
       },
       {
        "id": "4-romana-portretul",
        "titlu": "Textul descriptiv de tip portret",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-portretul"
+       ]
       },
       {
        "id": "4-romana-poezia",
        "titlu": "Poezii scurte: citim și înțelegem o poezie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-poezia"
+       ]
       },
       {
        "id": "4-romana-textul-si-viata-mea",
        "titlu": "Textul și viața mea: legături cu experiențele proprii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-textul-si-viata-mea"
+       ]
       },
       {
        "id": "4-romana-opinia-cu-argumente",
        "titlu": "Îmi susțin părerea cu exemple din text",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-opinia-cu-argumente"
+       ]
       },
       {
        "id": "4-romana-jurnalul-de-lectura",
        "titlu": "Jurnalul de lectură",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-jurnalul-de-lectura"
+       ]
       }
      ]
     },
@@ -1803,20 +1821,26 @@
       {
        "id": "4-romana-instructiunile-de-folosire",
        "titlu": "Instrucțiunile de folosire",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-instructiunile-de-folosire"
+       ]
       },
       {
        "id": "4-romana-harta-si-planul",
        "titlu": "Harta și planul simplu de oraș; traseul turistic",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-harta-si-planul"
+       ]
       },
       {
        "id": "4-romana-afisul",
        "titlu": "Afișul care promovează un eveniment",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-afisul"
+       ]
       },
       {
        "id": "4-romana-invitatia",
@@ -1954,8 +1978,8 @@
     }
    ],
    "total": 35,
-   "gata": 4,
-   "lucru": 0
+   "gata": 12,
+   "lucru": 4
   },
   {
    "clasa": 3,
