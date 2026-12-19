@@ -4754,7 +4754,7 @@
       {
        "id": "4-stiinte-protejarea-mediului",
        "titlu": "Protejăm mediul: economisim resursele, colectăm selectiv deșeurile",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-protejarea-mediului"
        ]
@@ -4768,7 +4768,7 @@
       {
        "id": "4-stiinte-plutirea-corpurilor",
        "titlu": "Plutirea corpurilor în apă",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-plutirea-corpurilor"
        ]
@@ -4863,8 +4863,8 @@
     }
    ],
    "total": 24,
-   "gata": 18,
-   "lucru": 5
+   "gata": 20,
+   "lucru": 3
   },
   {
    "clasa": 4,

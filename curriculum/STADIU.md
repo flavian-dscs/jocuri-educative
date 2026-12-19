@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**787 din 1308 lecții din programă au lecție animată publicată (60%).**
+**789 din 1308 lecții din programă au lecție animată publicată (60%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -15,7 +15,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [35/35](#clasa-a-iv-a-limba-si-literatura-romana) | 76/76 |
 | Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [46/46](#clasa-a-iv-a-matematica) | 89/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
-| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [18/24](#clasa-a-iv-a-stiinte-ale-naturii) | 39/45 |
+| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [20/24](#clasa-a-iv-a-stiinte-ale-naturii) | 41/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
@@ -1528,7 +1528,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Științe ale naturii
 
-18/24 gata · 5 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+20/24 gata · 3 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
 
 **Cicluri de viață în lumea vie**
 
@@ -1558,11 +1558,11 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Influența omului asupra mediului de viață**
 
 - [x] Dispariția speciilor: vânătoarea și pescuitul excesiv <sub>`4-stiinte-disparitia-speciilor`</sub> → 🎬 `cl4-disparitia-speciilor` 🚀
-- [ ] 🟡 Protejăm mediul: economisim resursele, colectăm selectiv deșeurile <sub>`4-stiinte-protejarea-mediului`</sub> → 🎬 `cl4-protejarea-mediului`
+- [x] Protejăm mediul: economisim resursele, colectăm selectiv deșeurile <sub>`4-stiinte-protejarea-mediului`</sub> → 🎬 `cl4-protejarea-mediului` 🚀
 
 **Corpuri – proprietăți**
 
-- [ ] 🟡 Plutirea corpurilor în apă <sub>`4-stiinte-plutirea-corpurilor`</sub> → 🎬 `cl4-plutirea-corpurilor`
+- [x] Plutirea corpurilor în apă <sub>`4-stiinte-plutirea-corpurilor`</sub> → 🎬 `cl4-plutirea-corpurilor` 🚀
 - [x] Proprietățile apei. Utilizări ale apei în diferite stări de agregare <sub>`4-stiinte-proprietatile-apei`</sub> → 🎬 `cl4-proprietatile-apei` 🚀
 
 **Schimbări ale caracteristicilor corpurilor și materialelor**
@@ -3384,6 +3384,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-perimetrul`
 - `cl4-persoana`
 - `cl4-personajul`
+- `cl4-plutirea-corpurilor`
 - `cl4-poezia`
 - `cl4-poligoane-cerc`
 - `cl4-portretul-scris`
@@ -3395,6 +3396,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-proprietati-adunare`
 - `cl4-proprietati-inmultire`
 - `cl4-proprietatile-apei`
+- `cl4-protejarea-mediului`
 - `cl4-punctuatia`
 - `cl4-ritmuri-vietuitoare`
 - `cl4-rotunjire-1000000`
