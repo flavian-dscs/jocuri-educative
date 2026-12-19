@@ -2819,7 +2819,7 @@
       {
        "id": "4-matematica-masa-tona-chintal",
        "titlu": "Unități de masă: kilogramul, tona, chintalul; transformări",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-masa-transformari"
        ]
@@ -2827,7 +2827,7 @@
       {
        "id": "4-matematica-timp-transformari",
        "titlu": "Timpul: intervale, transformări, ceasul și cronometrul",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-timp-transformari"
        ]
@@ -2835,8 +2835,10 @@
       {
        "id": "4-matematica-calendar-axa-timpului",
        "titlu": "Calendarul și axa timpului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-calendar-axa-timpului"
+       ]
       },
       {
        "id": "4-matematica-banii",
@@ -2859,14 +2861,16 @@
       {
        "id": "4-matematica-grafice-bare-liniare",
        "titlu": "Grafice cu bare și grafice liniare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-grafice"
+       ]
       }
      ]
     }
    ],
    "total": 46,
-   "gata": 40,
+   "gata": 42,
    "lucru": 2
   },
   {
@@ -4610,8 +4614,10 @@
       {
        "id": "4-stiinte-parinti-urmasi",
        "titlu": "Părinți și urmași în lumea vie: asemănări și deosebiri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-parinti-urmasi"
+       ]
       },
       {
        "id": "4-stiinte-ciclul-viata-plante",
@@ -4810,7 +4816,7 @@
    ],
    "total": 24,
    "gata": 0,
-   "lucru": 0
+   "lucru": 1
   },
   {
    "clasa": 4,
