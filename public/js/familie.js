@@ -349,6 +349,63 @@ function butonCitit(c) {
   return b;
 }
 
+/** Setările de siguranță și accesibilitate ale unui copil (zona părintelui). */
+async function setariCopil(c) {
+  let d;
+  try {
+    d = await api(`/copii/${c.id}/setari`);
+  } catch (e) {
+    return pagina(card(eroare(e.message)));
+  }
+  const mesaj = h('div', {});
+  const salveaza = async (camp, v) => {
+    try {
+      const r = await api(`/copii/${c.id}/setari`, { [camp]: v }, 'PUT');
+      d.setari = r.setari;
+      d.alese = r.alese;
+      c.setari = r.setari;
+      mesaj.replaceChildren(h('div', { class: 'f-ok' }, 'Salvat ✓'));
+      aplicaAccesibilitate(c);
+    } catch (e) {
+      mesaj.replaceChildren(eroare(e.message));
+      setTimeout(() => setariCopil(c), 1500);
+    }
+  };
+  const comutator = (camp, titlu, desc) => h('label', { class: 'f-comutator' },
+    h('input', { type: 'checkbox', checked: !!d.alese[camp], onchange: (ev) => salveaza(camp, ev.target.checked ? 1 : 0) }),
+    h('span', {}, h('b', {}, titlu), h('small', {}, desc)));
+  const radio = (camp, valoare, curent, titlu, desc, dezactivat) => h('label', {},
+    h('input', { type: 'radio', name: camp, value: String(valoare), checked: curent === valoare, disabled: !!dezactivat, onchange: () => salveaza(camp, valoare) }),
+    h('span', {}, titlu, desc ? h('small', {}, desc) : null));
+  const ft = d.alese.fara_timp;
+  const lim = d.alese.limita_min;
+  const minGratuit = Math.round(EU.limita / 60);
+  const optLimita = d.limite.map((m) => {
+    const blocat = !d.premium && (m === 0 || m > minGratuit);
+    return radio('limita_min', m, lim, m === 0 ? 'Fără limită' : `${m} minute pe zi`, blocat ? 'cu Premium' : null, blocat);
+  });
+  pagina(
+    h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, `⚙️ Setări pentru ${c.first_name}`, h('small', {}, CLASE[c.grade])), h('div', { class: 'dreapta' }, h('button', { class: 'f-btn', onclick: () => zonaParinte() }, '← Înapoi'))),
+    mesaj,
+    card(h('h2', {}, '⏱️ Timpul pe zi'),
+      h('p', { class: 'f-mic' }, `Recomandat pentru vârsta lui ${c.first_name}: ${d.setari.recomandare}. Cu 2 minute înainte de final, copilul e anunțat, iar ce a început termină liniștit.`),
+      h('div', { class: 'f-alege' }, radio('limita_min', null, lim, d.premium ? 'Implicit: fără limită' : `Implicit: ${minGratuit} minute pe zi`, null), ...optLimita)),
+    card(h('h2', {}, '🐢 Fără cronometru'),
+      h('p', { class: 'f-mic' }, 'Fără bara de timp la întrebări și fără puncte pentru viteză. Ajută copiii care gândesc mai încet, pe cei cu dislexie, ADHD sau emoții la teste. Implicit e pornit la pregătitoare și clasa I.'),
+      h('div', { class: 'f-alege' },
+        radio('fara_timp', null, ft, `După vârstă (acum: ${d.setari.fara_timp ? 'fără cronometru' : 'cu cronometru'})`),
+        radio('fara_timp', 1, ft, 'Mereu fără cronometru'),
+        radio('fara_timp', 0, ft, 'Cu cronometru'))),
+    card(h('h2', {}, '🏆 Liga săptămânală'),
+      h('p', { class: 'f-mic' }, 'Liga compară copilul cu alți copii de aceeași vârstă. E oprită implicit: copilul își vede recordul personal și ce a reușit împreună cu prietenii. Până în clasa a II-a nu se coboară niciodată în ligă.'),
+      comutator('liga', 'Pornește liga', 'copilul intră în ligă de săptămâna aceasta')),
+    card(h('h2', {}, '👓 Citit și auzit mai ușor'),
+      comutator('dislexie', 'Scris pentru dislexie', 'litere mai rotunde, rânduri și spații mai mari'),
+      comutator('contrast', 'Contrast mare', 'culori mai puternice, contur la butoane'),
+      comutator('voce_lenta', 'Voce mai lentă', 'vocile din lecții și jocuri vorbesc mai rar')),
+  );
+}
+
 async function zonaParinte(mesajSus) {
   opresteAscultarea();
   try {
@@ -423,6 +480,7 @@ async function zonaParinte(mesajSus) {
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
           h('button', { class: 'btn-mic', onclick: () => drumParinte(c) }, '🗺️ Drumul'),
           butonCitit(c),
+          h('button', { class: 'btn-mic', onclick: () => setariCopil(c) }, '⚙️ Setări'),
           c.clasa ? null : h('button', { class: 'btn-mic', onclick: () => leaga.replaceChildren(...legaForm(c.id)) }, '🏫 Leagă de școală'))),
       leaga);
   });
@@ -3343,7 +3401,24 @@ function bulaInfo(btn, text) {
   Kooli.spuneText(text).catch(() => {});
   setTimeout(() => b.remove(), 6000);
 }
+/**
+ * Accesibilitatea copilului (aleasă de părinte în ⚙️ Setări): scris pentru dislexie, contrast mare, voce mai lentă.
+ * Se aplică pe <html> și se ține minte pe dispozitiv, ca s-o folosească și lecția animată și jocurile.
+ */
+function aplicaAccesibilitate(c) {
+  const st = c?.setari || {};
+  const perechi = [['je:dislexie', 'scris-dislexie', st.dislexie], ['je:contrast', 'contrast-mare', st.contrast], ['je:voce-lenta', 'voce-lenta', st.voce_lenta]];
+  for (const [cheie, clasa, pornit] of perechi) {
+    document.documentElement.classList.toggle(clasa, !!pornit);
+    try {
+      if (pornit) localStorage.setItem(cheie, '1');
+      else localStorage.removeItem(cheie);
+    } catch {}
+  }
+}
+
 async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
+  aplicaAccesibilitate(c);
   delete inapoiLa[c.id];
   ascultaDueluri(c);
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));

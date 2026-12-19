@@ -17,6 +17,7 @@ const K = require('../concurs');
 const { className } = require('../domain');
 const Pr = require('../promisiune');
 const LA = require('../lectii-animate');
+const SC = require('../setari-copil');
 
 const COOKIE = 'je_familie';
 const ZILE_SESIUNE = 60;
@@ -237,6 +238,7 @@ function copilOut(s) {
     fise_noi: one('SELECT COUNT(*) AS n FROM fise_familie WHERE student_id = ? AND done_at IS NULL', s.id).n,
     promisiune: Pr.stare(s.id),
     kooli: require('../kooli').profil(s.id),
+    setari: SC.pentru(s.id, F.gradeOf(s)),
   };
 }
 router.get('/eu', (req, res) => {
@@ -392,6 +394,24 @@ router.post('/copii/:id/deblocheaza', (req, res) => {
 
 // ---------- fișele ----------
 router.get('/copii/:id/desene', (req, res) => res.json({ desene: require('./desene').pentruCopil(copilul(req).id) }));
+// ---------- setările copilului (siguranță și accesibilitate), doar din zona părintelui ----------
+router.get('/copii/:id/setari', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p);
+  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, premium: F.premium(p.id) });
+});
+router.put('/copii/:id/setari', (req, res) => {
+  const p = zonaParinte(req);
+  const s = copilul(req, p);
+  const b = { ...(req.body || {}) };
+  // fără Premium, limita pe zi nu poate trece de limita contului gratuit
+  if ('limita_min' in b && b.limita_min !== null && !F.premium(p.id)) {
+    const n = Number(b.limita_min);
+    if (n === 0 || n * 60 > F.LIMITA_SEC) throw new HttpError(402, 'Mai mult timp pe zi e disponibil cu Premium.');
+  }
+  SC.salveaza(s.id, b);
+  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id) });
+});
 // ---------- Kooli: turul de la prima intrare, „știi să citești?”, salutul pe nume ----------
 router.post('/copii/:id/kooli', (req, res) => {
   const s = copilul(req);
