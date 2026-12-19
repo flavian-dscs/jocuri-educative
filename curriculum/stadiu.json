@@ -2679,7 +2679,7 @@
       {
        "id": "4-matematica-sutimea",
        "titlu": "Zecimea și sutimea: fracții cu numitorul 10 și 100",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-zecimea-sutimea"
        ]
@@ -2687,7 +2687,7 @@
       {
        "id": "4-matematica-comparare-fractii",
        "titlu": "Compararea și ordonarea fracțiilor",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-comparare-fractii"
        ]
@@ -2703,14 +2703,18 @@
       {
        "id": "4-matematica-fractie-din-numar",
        "titlu": "Jumătatea, sfertul, trei sferturi, zecimea, sutimea dintr-un număr",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-fractie-din-numar"
+       ]
       },
       {
        "id": "4-matematica-procente-25-50-75",
        "titlu": "Procentele: 25%, 50%, 75%",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-procente"
+       ]
       }
      ]
     },
@@ -2753,8 +2757,10 @@
       {
        "id": "4-matematica-aria-retea",
        "titlu": "Aria unei suprafețe, cu pătrățele de 1 cm",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-aria"
+       ]
       },
       {
        "id": "4-matematica-corpuri-geometrice",
@@ -2838,8 +2844,8 @@
     }
    ],
    "total": 46,
-   "gata": 24,
-   "lucru": 4
+   "gata": 26,
+   "lucru": 5
   },
   {
    "clasa": 0,
