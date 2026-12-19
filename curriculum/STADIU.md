@@ -908,12 +908,12 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Origami și tangram: îndoim și împletim hârtia <sub>`2-arte-origami-tangram`</sub> → 🎬 `cl2-arte-origami-tangram` 🚀
 - [x] Quilling: fâșii de hârtie rulate <sub>`2-arte-quilling`</sub> → 🎬 `cl2-arte-quilling` 🚀
 - [x] Puncte de coasere și țesutul cu fire <sub>`2-arte-puncte-coasere-tesut`</sub> → 🎬 `cl2-arte-coasere-tesut` 🚀
-- [x] Felicitări și invitații cu plante presate <sub>`2-arte-felicitari-plante-presate`</sub> → 🎬 `cl2-arte-plante-presate`
-- [x] Machetă după o poveste: căsuțele celor trei purceluși <sub>`2-arte-macheta-poveste`</sub> → 🎬 `cl2-arte-macheta`
+- [x] Felicitări și invitații cu plante presate <sub>`2-arte-felicitari-plante-presate`</sub> → 🎬 `cl2-arte-plante-presate` 🚀
+- [x] Machetă după o poveste: căsuțele celor trei purceluși <sub>`2-arte-macheta-poveste`</sub> → 🎬 `cl2-arte-macheta` 🚀
 
 **Foto-film**
 
-- [x] Fotografii și filme scurte; ce ne transmite un film <sub>`2-arte-fotografii-filme`</sub> → 🎬 `cl2-arte-fotografii-filme`
+- [x] Fotografii și filme scurte; ce ne transmite un film <sub>`2-arte-fotografii-filme`</sub> → 🎬 `cl2-arte-fotografii-filme` 🚀
 
 ### Clasa a II-a · Muzică și mișcare
 
@@ -921,10 +921,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Cântăm și dirijăm**
 
-- [x] Cântăm în colectiv, în grupuri mici și individual <sub>`2-muzica-cantam-in-grup`</sub> → 🎬 `cl2-muzica-cantam-in-grup`
-- [x] Dirijăm cântecul: dirijatul intuitiv <sub>`2-muzica-dirijatul-intuitiv`</sub> → 🎬 `cl2-muzica-dirijatul`
-- [x] Solist și cor, lanț, dialog, grupe alternative <sub>`2-muzica-solist-cor-lant-dialog`</sub> → 🎬 `cl2-muzica-lant-dialog`
-- [x] Cântăm în gând: audiția interioară <sub>`2-muzica-auditia-interioara`</sub> → 🎬 `cl2-muzica-cantam-in-gand`
+- [x] Cântăm în colectiv, în grupuri mici și individual <sub>`2-muzica-cantam-in-grup`</sub> → 🎬 `cl2-muzica-cantam-in-grup` 🚀
+- [x] Dirijăm cântecul: dirijatul intuitiv <sub>`2-muzica-dirijatul-intuitiv`</sub> → 🎬 `cl2-muzica-dirijatul` 🚀
+- [x] Solist și cor, lanț, dialog, grupe alternative <sub>`2-muzica-solist-cor-lant-dialog`</sub> → 🎬 `cl2-muzica-lant-dialog` 🚀
+- [x] Cântăm în gând: audiția interioară <sub>`2-muzica-auditia-interioara`</sub> → 🎬 `cl2-muzica-cantam-in-gand` 🚀
 
 **Sunete și instrumente**
 
@@ -932,10 +932,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Ritmul**
 
-- [x] Sunet lung, sunet scurt: le arătăm cu jetoane <sub>`2-muzica-lung-scurt-jetoane`</sub> → 🎬 `cl2-muzica-jetoane`
-- [x] Sunete egale și pauza <sub>`2-muzica-sunete-egale-pauza`</sub> → 🎬 `cl2-muzica-pauza`
-- [x] Marcăm ritmul și timpii egali <sub>`2-muzica-marcam-ritmul`</sub> → 🎬 `cl2-muzica-marcam-ritmul`
-- [x] Improvizăm ritmuri și mici melodii <sub>`2-muzica-improvizam`</sub> → 🎬 `cl2-muzica-improvizam`
+- [x] Sunet lung, sunet scurt: le arătăm cu jetoane <sub>`2-muzica-lung-scurt-jetoane`</sub> → 🎬 `cl2-muzica-jetoane` 🚀
+- [x] Sunete egale și pauza <sub>`2-muzica-sunete-egale-pauza`</sub> → 🎬 `cl2-muzica-pauza` 🚀
+- [x] Marcăm ritmul și timpii egali <sub>`2-muzica-marcam-ritmul`</sub> → 🎬 `cl2-muzica-marcam-ritmul` 🚀
+- [x] Improvizăm ritmuri și mici melodii <sub>`2-muzica-improvizam`</sub> → 🎬 `cl2-muzica-improvizam` 🚀
 
 **Melodia**
 
