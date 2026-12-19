@@ -820,21 +820,21 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Mediul de viață: lacul, iazul, balta <sub>`2-matematica-balta-lacul`</sub> → 🎬 `cl2-balta-lacul` 🚀
 - [x] Mediul de viață: pădurea <sub>`2-matematica-padurea`</sub> → 🎬 `cl2-padurea` 🚀
 - [x] Delta Dunării și Marea Neagră <sub>`2-matematica-delta-marea-neagra`</sub> → 🎬 `cl2-delta-marea-neagra` 🚀
-- [x] Deșertul, Polul Nord și Polul Sud <sub>`2-matematica-desertul-polii`</sub> → 🎬 `cl2-desertul-polii`
-- [x] Ocrotim mediile de viață: reguli în pădure și la picnic <sub>`2-matematica-ocrotim-mediul`</sub> → 🎬 `cl2-ocrotim-mediul`
+- [x] Deșertul, Polul Nord și Polul Sud <sub>`2-matematica-desertul-polii`</sub> → 🎬 `cl2-desertul-polii` 🚀
+- [x] Ocrotim mediile de viață: reguli în pădure și la picnic <sub>`2-matematica-ocrotim-mediul`</sub> → 🎬 `cl2-ocrotim-mediul` 🚀
 
 **Pământul și Universul**
 
-- [x] Pământul: uscat, apă și atmosferă (aerul) <sub>`2-matematica-uscat-apa-aer`</sub> → 🎬 `cl2-uscat-apa-aer`
-- [x] Formele de relief: munți, dealuri, câmpii <sub>`2-matematica-forme-de-relief`</sub> → 🎬 `cl2-forme-de-relief`
+- [x] Pământul: uscat, apă și atmosferă (aerul) <sub>`2-matematica-uscat-apa-aer`</sub> → 🎬 `cl2-uscat-apa-aer` 🚀
+- [x] Formele de relief: munți, dealuri, câmpii <sub>`2-matematica-forme-de-relief`</sub> → 🎬 `cl2-forme-de-relief` 🚀
 - [x] Planetele Sistemului Solar <sub>`2-matematica-sistemul-solar`</sub> → 🎬 `cultura-spatiul`
-- [x] De ce se fac zi și noapte? <sub>`2-matematica-zi-noapte`</sub> → 🎬 `cl2-zi-noapte`
+- [x] De ce se fac zi și noapte? <sub>`2-matematica-zi-noapte`</sub> → 🎬 `cl2-zi-noapte` 🚀
 
 **Forțe, electricitate și sunete**
 
-- [x] Magneții: atracție și respingere <sub>`2-matematica-magnetii`</sub> → 🎬 `cl2-magnetii`
-- [x] Ce conduce electricitatea? Conductori și izolatori <sub>`2-matematica-conductori-izolatori`</sub> → 🎬 `cl2-conductori-izolatori`
-- [x] Sunete tari și sunete încete <sub>`2-matematica-sunete-tari-incete`</sub> → 🎬 `cl2-sunete-tari-incete`
+- [x] Magneții: atracție și respingere <sub>`2-matematica-magnetii`</sub> → 🎬 `cl2-magnetii` 🚀
+- [x] Ce conduce electricitatea? Conductori și izolatori <sub>`2-matematica-conductori-izolatori`</sub> → 🎬 `cl2-conductori-izolatori` 🚀
+- [x] Sunete tari și sunete încete <sub>`2-matematica-sunete-tari-incete`</sub> → 🎬 `cl2-sunete-tari-incete` 🚀
 
 ### Clasa a II-a · Dezvoltare personală
 
@@ -842,14 +842,14 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Eu, ceilalți și sănătatea**
 
-- [x] Eu și ceilalți: asemănări, deosebiri; fiecare este unic <sub>`2-dezvoltare-fiecare-e-unic`</sub> → 🎬 `cl2-dp-fiecare-e-unic`
-- [x] Igiena în orice situație și sănătatea noastră <sub>`2-dezvoltare-igiena-si-sanatatea`</sub> → 🎬 `cl2-dp-igiena-sanatatea`
+- [x] Eu și ceilalți: asemănări, deosebiri; fiecare este unic <sub>`2-dezvoltare-fiecare-e-unic`</sub> → 🎬 `cl2-dp-fiecare-e-unic` 🚀
+- [x] Igiena în orice situație și sănătatea noastră <sub>`2-dezvoltare-igiena-si-sanatatea`</sub> → 🎬 `cl2-dp-igiena-sanatatea` 🚀
 
 **Emoții și relații**
 
 - [x] Emoțiile și comportamentul: le exprimăm sănătos <sub>`2-dezvoltare-emotii-si-comportamente`</sub> → 🎬 `dezvoltare-emotii`
-- [x] Ascultarea activă: contact vizual, postură, voce <sub>`2-dezvoltare-ascultarea-activa`</sub> → 🎬 `cl2-dp-ascultarea-activa`
-- [x] Respect, cooperare și compromis în prietenie <sub>`2-dezvoltare-respectul-cooperarea`</sub> → 🎬 `cl2-dp-respect-cooperare`
+- [x] Ascultarea activă: contact vizual, postură, voce <sub>`2-dezvoltare-ascultarea-activa`</sub> → 🎬 `cl2-dp-ascultarea-activa` 🚀
+- [x] Respect, cooperare și compromis în prietenie <sub>`2-dezvoltare-respectul-cooperarea`</sub> → 🎬 `cl2-dp-respect-cooperare` 🚀
 
 **Timpul, învățarea și meseriile**
 
