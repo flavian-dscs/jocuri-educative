@@ -4943,7 +4943,7 @@
       {
        "id": "4-istorie-copilaria",
        "titlu": "Copilăria de ieri și de azi",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-copilaria-ieri-azi"
        ]
@@ -4957,7 +4957,7 @@
       {
        "id": "4-istorie-popoare",
        "titlu": "Popoare de ieri și de astăzi: unde trăiesc, ocupații, tradiții, sărbători",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-popoare"
        ]
@@ -5108,8 +5108,8 @@
     }
    ],
    "total": 27,
-   "gata": 4,
-   "lucru": 6
+   "gata": 6,
+   "lucru": 4
   },
   {
    "clasa": 4,
