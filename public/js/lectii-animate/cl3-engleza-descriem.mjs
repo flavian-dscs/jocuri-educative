@@ -26,7 +26,7 @@ export const PASI = [
   { c: 'B', q: { text: 'Ce fel de păr are Ioana?', var: ['lung și blond', 'scurt și negru', 'lung și roșcat'], corect: 'lung și blond', bine: 'Very good! long blonde hair, păr lung și blond.', rau: 'Mia scrie: She’s got long blonde hair. Adică păr lung și blond.' } },
   { c: 'C', poza: 'bucuros', t: 'My best friend is funny and kind!' },
   { c: 'B', poza: 'arata', t: 'Acum e rândul tău! Gândește-te la colegul de bancă: e tall sau short? Ce păr are? Ce ochi are? Spune totul în engleză!' },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: spunem înălțimea cu He’s sau She’s, iar părul și ochii cu He’s got sau She’s got. La sfârșit spunem cum e la suflet.', s: { obiecte: [], card: { titlu: '⭐ Descriem o persoană', randuri: ['He’s tall. She’s short.', 'She’s got long brown hair and blue eyes.', 'He’s got short black hair.', 'kind, funny, clever'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: spunem înălțimea cu He’s sau She’s, iar părul și ochii cu He’s got sau She’s got. La sfârșit spunem cum e la suflet.', s: { creta: [], obiecte: [], card: { titlu: '⭐ Descriem o persoană', randuri: ['He’s tall. She’s short.', 'She’s got long brown hair and blue eyes.', 'He’s got short black hair.', 'kind, funny, clever'] } } },
   FINAL,
 ];
 

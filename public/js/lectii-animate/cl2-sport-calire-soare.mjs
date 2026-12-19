@@ -27,7 +27,7 @@ export const PASI = [
   { c: 'B', poza: 'arata', t: 'Un truc: privește-ți umbra. Dacă umbra e mai scurtă decât tine, soarele e foarte puternic. E timpul să mergi la umbră!', s: { obiecte: [{ k: 'om', e: '🧍', l: 'eu', x: 230, y: 150, m: 120 }, { k: 'umbra2', w: 'umbra mea', box: true, bg: '#94a3b8', m: 22, x: 400, y: 200 }], creta: ['Umbra mai scurtă decât mine: merg la umbră!'], cretaY: 320 } },
   { c: 'C', poza: 'bucuros', t: 'Și nu mă uit niciodată direct la soare, ca să nu îmi fac rău la ochi!' },
   { c: 'B', q: { text: 'Umbra ta e mai scurtă decât tine. Ce faci?', var: ['merg la umbră', 'alerg la soare', 'mă culc la soare'], corect: 'merg la umbră', bine: 'Corect! Soarele e prea puternic acum.', rau: 'Umbra scurtă arată că soarele e foarte puternic. Mergem la umbră.' } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: ne călim treptat, cu aer, apă și soare, iar vara ne apărăm cu pălărie, cremă, apă și umbră la prânz.', s: { obiecte: [], card: { titlu: '⭐ Călirea și soarele', randuri: ['Călirea: treptat, zilnic, fără febră', 'Vara: pălărie, cremă, apă', 'La prânz stau la umbră'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: ne călim treptat, cu aer, apă și soare, iar vara ne apărăm cu pălărie, cremă, apă și umbră la prânz.', s: { creta: [], obiecte: [], card: { titlu: '⭐ Călirea și soarele', randuri: ['Călirea: treptat, zilnic, fără febră', 'Vara: pălărie, cremă, apă', 'La prânz stau la umbră'] } } },
   FINAL,
 ];
 

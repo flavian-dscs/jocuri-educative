@@ -27,7 +27,7 @@ export const PASI = [
   { c: 'B', q: { text: '🦒 Girafa e foarte înaltă. The giraffe is...', rostit: 'Girafa e foarte înaltă. Ce cuvânt alegi?', var: ['tall', 'short', 'small'], corect: 'tall', bine: 'Well done! The giraffe is tall.', rau: 'Înalt se spune tall: The giraffe is tall.' }, s: { obiecte: [{ k: 'girafa', e: '🦒', x: 312, y: 150, m: 160, lumina: true }], creta: [] } },
   { c: 'B', q: { text: 'The boy is short. Ce înseamnă aici short?', var: ['scund', 'lung', 'mare'], corect: 'scund', bine: 'Very good! Pentru oameni, short înseamnă scund.', rau: 'Când vorbim despre oameni, short înseamnă scund.' }, s: { obiecte: [TATA, { ...BAIAT, lumina: true }] } },
   { c: 'B', poza: 'arata', t: 'Acum citește cu mine: The elephant is big. The mouse is small. The giraffe is tall.', s: { obiecte: [{ k: 'elefant', e: '🐘', x: 150, y: 90, m: 80 }, { k: 'soarece', e: '🐭', x: 312, y: 90, m: 50 }, { k: 'girafa', e: '🦒', x: 474, y: 90, m: 80 }], creta: ['The elephant is big.', 'The mouse is small.', 'The giraffe is tall.'], cretaY: 220 } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte perechile: big și small, long și short, tall și short. Short înseamnă scurt sau scund.', s: { obiecte: [], card: { titlu: '⭐ Big or small?', randuri: ['big: mare, small: mic', 'long: lung, short: scurt', 'tall: înalt, short: scund'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte perechile: big și small, long și short, tall și short. Short înseamnă scurt sau scund.', s: { creta: [], obiecte: [], card: { titlu: '⭐ Big or small?', randuri: ['big: mare, small: mic', 'long: lung, short: scurt', 'tall: înalt, short: scund'] } } },
   FINAL,
 ];
 

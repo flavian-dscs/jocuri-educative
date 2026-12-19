@@ -23,7 +23,7 @@ export const PASI = [
   { c: 'B', poza: 'arata', t: 'Între obstacole facem pași egali, ca să păstrăm același ritm. Dacă un obstacol cade, alergăm mai departe și îl punem la loc la final.', s: { obiecte: cu(OBSTACOLE, 'om', { x: 330, y: 150 }) } },
   { c: 'B', q: { text: 'Cum trecem peste un obstacol mic?', var: ['pășim peste el', 'ne oprim', 'îl lovim'], corect: 'pășim peste el', bine: 'Bravo! Din alergare, cu genunchiul sus.', rau: 'Pășim peste obstacol din alergare, fără să ne oprim.' } },
   { cap: 3, c: 'B', poza: 'arata', t: 'La coardă, întâi alegem coarda potrivită. Călcăm pe mijlocul ei cu ambele picioare: mânerele trebuie să ajungă aproape de subraț.', s: { obiecte: [{ k: 'coarda', e: '🪢', x: 312, y: 150, m: 130 }], creta: ['Mânerele ajung la subraț'], cretaY: 310 } },
-  { c: 'B', poza: 'arata', t: 'Rotim coarda din încheieturile mâinilor, nu din tot brațul. Coatele stau lângă corp.', s: { obiecte: cu(COARDA, ['c1', 'c2'], { lumina: true }) } },
+  { c: 'B', poza: 'arata', t: 'Rotim coarda din încheieturile mâinilor, nu din tot brațul. Coatele stau lângă corp.', s: { creta: [], obiecte: cu(COARDA, ['c1', 'c2'], { lumina: true }) } },
   { c: 'B', poza: 'arata', t: 'Sărim mic, pe vârfuri, cu genunchii ușor îndoiți, doar cât să treacă coarda pe sub tălpi. Întâi pe ambele picioare, apoi alternat, ca la alergare.', s: { obiecte: cu(COARDA, ['c3', 'c4'], { lumina: true }) } },
   { c: 'B', q: { text: 'Din ce rotim coarda?', var: ['din încheieturi', 'din umeri', 'din genunchi'], corect: 'din încheieturi', bine: 'Corect! Coatele stau lângă corp.', rau: 'Coarda o rotim din încheieturile mâinilor, cu coatele lângă corp.' }, s: { obiecte: COARDA } },
   { c: 'C', poza: 'gandeste', t: 'Pot să sar la coardă în sufragerie?' },

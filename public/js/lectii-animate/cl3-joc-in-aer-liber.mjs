@@ -22,7 +22,7 @@ export const PASI = [
   { c: 'C', poza: 'gandeste', t: 'O oră pe zi? Pot s-o adun din mai multe bucăți?' },
   { c: 'B', poza: 'bucuros', t: 'Da! Drumul pe jos spre școală, joaca din pauză, o tură de bicicletă cu casca pe cap, toate se adună. O oră de mișcare face mai mult decât o oră în fața ecranului.', s: { obiecte: ZI } },
   { c: 'B', q: { text: 'Cât ar trebui să ne mișcăm în fiecare zi?', var: ['cel puțin o oră', 'cinci minute', 'o dată pe lună'], corect: 'cel puțin o oră', bine: 'Corect! Și poate fi adunată din mai multe jocuri.', rau: 'Medicii spun: cel puțin o oră de mișcare pe zi.' } },
-  { cap: 1, c: 'B', poza: 'arata', t: 'Sunt jocuri vechi, pe care le știau și bunicii: șotronul, leapșa, de-a v-ați ascunselea, rațele și vânătorii. Ne trebuie doar o cretă, o minge și prieteni.', s: { obiecte: JOCURI } },
+  { cap: 1, c: 'B', poza: 'arata', t: 'Sunt jocuri vechi, pe care le știau și bunicii: șotronul, leapșa, de-a v-ați ascunselea, rațele și vânătorii. Ne trebuie doar o cretă, o minge și prieteni.', s: { creta: [], obiecte: JOCURI } },
   { c: 'B', poza: 'arata', t: 'Înainte de joc, alegem locul: un parc, un teren de joacă sau curtea, departe de stradă și de mașini. Un adult știe mereu unde suntem și cu cine.' },
   { c: 'C', poza: 'gandeste', t: 'Și dacă mingea fuge în stradă?' },
   { c: 'B', poza: 'arata', t: 'Nu alergăm după ea! Ne oprim pe trotuar și chemăm un adult să o aducă. Nicio minge nu e mai importantă decât noi.', s: { obiecte: [{ k: 'minge', e: '⚽', m: 70, x: 450, y: 220 }, { k: 'masina', e: '🚗', m: 90, x: 560, y: 220 }, { k: 'stop', e: '✋', m: 90, x: 180, y: 200, l: 'stop, chem un adult' }] } },

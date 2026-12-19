@@ -26,7 +26,7 @@ export const PASI = [
   { c: 'B', poza: 'arata', t: 'Când spatele e drept, peretele atinge patru locuri: ceafa, omoplații, fesele și călcâiele. Apoi faci un pas în față și păstrezi poziția, ca o statuie.', s: { obiecte: cu(PERETE, ['p1', 'p2', 'p3', 'p4'], { lumina: true }), creta: ['Proba peretelui'], cretaY: 330 } },
   { c: 'C', poza: 'bucuros', t: 'Am încercat! Ceafa, omoplații, fesele și călcâiele ating peretele.' },
   { c: 'B', q: { text: 'La proba peretelui, ce atinge peretele?', var: ['ceafa și călcâiele', 'doar nasul', 'doar palmele'], corect: 'ceafa și călcâiele', bine: 'Bravo! Și omoplații, și fesele: patru locuri.', rau: 'Peretele atinge patru locuri: ceafa, omoplații, fesele și călcâiele.' } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: la mers capul e sus și brațele se balansează, ghiozdanul stă pe ambii umeri, iar peretele ne arată dacă spatele e drept.', s: { obiecte: [], card: { titlu: '⭐ Postura în mișcare', randuri: ['Mers: capul sus, brațele în opoziție', 'Ghiozdanul pe ambii umeri', 'Proba peretelui: 4 locuri ating peretele'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: la mers capul e sus și brațele se balansează, ghiozdanul stă pe ambii umeri, iar peretele ne arată dacă spatele e drept.', s: { creta: [], obiecte: [], card: { titlu: '⭐ Postura în mișcare', randuri: ['Mers: capul sus, brațele în opoziție', 'Ghiozdanul pe ambii umeri', 'Proba peretelui: 4 locuri ating peretele'] } } },
   FINAL,
 ];
 

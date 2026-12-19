@@ -19,7 +19,7 @@ export const PASI = [
   { c: 'B', q: { text: 'Câți timpi ține pasul încrucișat?', var: ['patru', 'doi', 'zece'], corect: 'patru', bine: 'Bravo! Pas, încrucișat, pas, apropiat: patru timpi.', rau: 'Pasul încrucișat ține patru timpi: pas, încrucișat, pas și apropiat.' } },
   { c: 'B', poza: 'arata', t: 'Pașii îi legăm într-un complex: opt timpi mers pe loc, opt timpi pasul V, opt timpi pasul încrucișat. Toată grupa începe odată și schimbă pasul odată.', s: { obiecte: PASI_NOI, creta: ['8 + 8 + 8 timpi, toți odată'], cretaY: 320 } },
   { c: 'C', poza: 'bucuros', t: 'Număr până la opt în gând și schimb pasul odată cu ceilalți!' },
-  { cap: 3, c: 'B', poza: 'arata', t: 'Euritmia înseamnă mișcare frumoasă și armonioasă, care urmează muzica. Când muzica e lentă, mișcările sunt largi și lente. Când e rapidă, sunt mici și vioaie.', s: { obiecte: TEMPO } },
+  { cap: 3, c: 'B', poza: 'arata', t: 'Euritmia înseamnă mișcare frumoasă și armonioasă, care urmează muzica. Când muzica e lentă, mișcările sunt largi și lente. Când e rapidă, sunt mici și vioaie.', s: { creta: [], obiecte: TEMPO } },
   { c: 'B', q: { text: 'Muzica devine lentă. Cum ne mișcăm?', var: ['larg și lent', 'repede și mărunt', 'deloc'], corect: 'larg și lent', bine: 'Corect! Mișcarea urmează muzica.', rau: 'Pe muzică lentă ne mișcăm larg și lent.' } },
   { c: 'B', poza: 'arata', t: 'Și dansul! Hora e un dans popular românesc: ne prindem de mâini într-un cerc mare și pășim toți în același ritm. La horă nimeni nu rămâne pe dinafară.', s: { obiecte: [{ k: 'hora', e: '🧑‍🤝‍🧑', x: 312, y: 150, m: 120, l: 'hora, în cerc' }] } },
   { c: 'C', poza: 'bucuros', t: 'La horă ne ținem de mâini și pășim toți odată!' },

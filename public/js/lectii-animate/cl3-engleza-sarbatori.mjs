@@ -23,7 +23,7 @@ export const PASI = [
   { c: 'B', poza: 'arata', t: 'Ana povestește cum e Crăciunul la ea acasă: At Christmas, my family is at home. We decorate the tree and we sing carols. Santa brings presents!', s: { obiecte: [{ k: 'ana', e: '👧', l: 'Ana', x: 560, y: 60, m: 70 }], creta: ['At Christmas, my family is at home.', 'We decorate the tree', 'and we sing carols.', 'Santa brings presents!'], cretaY: 100 } },
   { c: 'B', q: { text: 'Ce face familia Anei de Crăciun?', var: ['cântă colinde', 'suflă în lumânări', 'merge la mare'], corect: 'cântă colinde', bine: 'Very good! We sing carols, cântăm colinde.', rau: 'Ana spune: We sing carols. Adică: cântăm colinde.' } },
   { c: 'C', poza: 'bucuros', t: 'Merry Christmas, Mum! Merry Christmas, Dad!' },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: la ziua de naștere avem tort, lumânări, baloane și cadouri. De Crăciun împodobim bradul și cântăm colinde.', s: { obiecte: [], card: { titlu: '⭐ Birthday and Christmas', randuri: ['birthday cake, candles, balloons, presents', 'When is your birthday? My birthday is in May.', 'We decorate the Christmas tree and sing carols.', 'Happy birthday! Merry Christmas!'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: la ziua de naștere avem tort, lumânări, baloane și cadouri. De Crăciun împodobim bradul și cântăm colinde.', s: { creta: [], obiecte: [], card: { titlu: '⭐ Birthday and Christmas', randuri: ['birthday cake, candles, balloons, presents', 'When is your birthday? My birthday is in May.', 'We decorate the Christmas tree and sing carols.', 'Happy birthday! Merry Christmas!'] } } },
   FINAL,
 ];
 

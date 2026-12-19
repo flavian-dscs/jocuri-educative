@@ -21,7 +21,7 @@ export const PASI = [
   { c: 'B', poza: 'arata', t: 'În fața porții e o zonă în formă de semicerc. Acolo intră doar portarul. Ceilalți jucători aruncă din afara ei.' },
   { c: 'C', poza: 'bucuros', t: 'Deci la handbal pasez repede, după cel mult trei pași!' },
   { c: 'B', q: { text: 'Câți pași poți face cu mingea în mână la handbal?', var: ['cel mult trei', 'zece', 'câți vreau'], corect: 'cel mult trei', bine: 'Corect! Apoi pasăm, aruncăm sau driblăm.', rau: 'La handbal faci cel mult trei pași cu mingea în mână.' } },
-  { c: 'B', poza: 'arata', t: 'La toate trei jocurile ne oprim când fluieră arbitrul. Nu împingem și nu tragem colegii de tricou.', s: { obiecte: JOCURI } },
+  { c: 'B', poza: 'arata', t: 'La toate trei jocurile ne oprim când fluieră arbitrul. Nu împingem și nu tragem colegii de tricou.', s: { creta: [], obiecte: JOCURI } },
   { c: 'B', q: { text: 'La care joc mingea se joacă cu piciorul?', var: ['minifotbal', 'minibaschet', 'minihandbal'], corect: 'minifotbal', bine: 'Bravo! La fotbal lovim mingea cu piciorul.', rau: 'Cu piciorul se joacă la minifotbal.' } },
   { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: la baschet driblăm și aruncăm la coș, la fotbal jucăm cu piciorul, iar la handbal facem cel mult trei pași cu mingea în mână.', s: { obiecte: [], card: { titlu: '⭐ Jocuri cu mingea', randuri: ['Baschet: dribling și coș', 'Fotbal: cu piciorul; portarul, cu mâna', 'Handbal: cel mult 3 pași'] } } },
   FINAL,

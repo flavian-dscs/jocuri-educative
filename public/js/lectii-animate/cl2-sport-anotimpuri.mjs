@@ -26,7 +26,7 @@ export const PASI = [
   { c: 'B', poza: 'arata', t: 'Albul mută primul, apoi jucătorii mută pe rând. Scopul jocului este să-i dăm șah-mat regelui adversarului. La început și la final, jucătorii își strâng mâna.', s: { obiecte: cu(SAH, 'rege', { lumina: true }) } },
   { c: 'C', poza: 'bucuros', t: 'Deci și la șah mutăm pe rând și strângem mâna, ca la orice sport!' },
   { c: 'B', q: { text: 'Cine mută primul la șah?', var: ['albul', 'negrul', 'cel mai mic'], corect: 'albul', bine: 'Bravo! Apoi mută negrul, pe rând.', rau: 'La șah, albul mută primul.' } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: schi și sanie doar pe pârtii amenajate, cu cască; patinaj pe patinoar, în același sens; înot doar cu un adult; iar șahul e sportul minții.', s: { obiecte: [], card: { titlu: '⭐ Sporturile anotimpurilor', randuri: ['Schi și sanie: pe pârtie amenajată, cu cască', 'Patinaj: pe patinoar, în același sens', 'Înot: doar cu un adult', 'Șahul: sportul minții'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: schi și sanie doar pe pârtii amenajate, cu cască; patinaj pe patinoar, în același sens; înot doar cu un adult; iar șahul e sportul minții.', s: { creta: [], obiecte: [], card: { titlu: '⭐ Sporturile anotimpurilor', randuri: ['Schi și sanie: pe pârtie amenajată, cu cască', 'Patinaj: pe patinoar, în același sens', 'Înot: doar cu un adult', 'Șahul: sportul minții'] } } },
   FINAL,
 ];
 

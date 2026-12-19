@@ -26,7 +26,7 @@ export const PASI = [
   { c: 'B', poza: 'arata', t: 'Tom a scris despre familia lui. Ascultă: This is my family. My dad is Paul and my mum is Maria. I have got a sister. Her name is Lily. My grandpa has got a dog!', s: { obiecte: [{ k: 'tom', e: '👦', l: 'Tom', x: 560, y: 60, m: 70 }], creta: ['This is my family.', 'My dad is Paul and my mum is Maria.', 'I have got a sister.', 'Her name is Lily.', 'My grandpa has got a dog!'], cretaY: 110 } },
   { c: 'B', q: { text: 'Cum o cheamă pe sora lui Tom?', var: ['Lily', 'Maria', 'Ana'], corect: 'Lily', bine: 'Well done! Her name is Lily. Maria este mama lui Tom.', rau: 'Tom scrie: I have got a sister. Her name is Lily. Maria este mama lui.' } },
   { c: 'C', poza: 'bucuros', t: 'This is my family. I love my family!' },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: my, al meu; your, al tău; his, al lui; her, al ei. Iar după un nume punem apostrof și S: Tom’s dad.', s: { obiecte: [], card: { titlu: '⭐ My family', randuri: ['mum, dad, brother, sister, grandma, grandpa, aunt, uncle', 'my: al meu, a mea · your: al tău, a ta', 'his: al lui · her: al ei', 'Tom’s dad: tatăl lui Tom'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: my, al meu; your, al tău; his, al lui; her, al ei. Iar după un nume punem apostrof și S: Tom’s dad.', s: { creta: [], obiecte: [], card: { titlu: '⭐ My family', randuri: ['mum, dad, brother, sister, grandma, grandpa, aunt, uncle', 'my: al meu, a mea · your: al tău, a ta', 'his: al lui · her: al ei', 'Tom’s dad: tatăl lui Tom'] } } },
   FINAL,
 ];
 

@@ -1394,13 +1394,13 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Limba și literatura română
 
-0/35 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
+0/35 gata · 1 în lucru · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
 
 **Citim și ascultăm cu atenție**
 
 - [ ] Ce se va întâmpla mai departe? Facem predicții <sub>`4-romana-predictii`</sub>
 - [ ] Deducții și concluzii simple din text <sub>`4-romana-deductii-concluzii`</sub>
-- [ ] Sensul unui cuvânt aflat din context <sub>`4-romana-sensul-din-context`</sub>
+- [ ] 🟡 Sensul unui cuvânt aflat din context <sub>`4-romana-sensul-din-context`</sub> → 🎬 `cl4-sensul-din-context`
 - [ ] Notăm ce este important dintr-un text audiat <sub>`4-romana-notam-ce-e-important`</sub>
 - [ ] Din text în tabel și din tabel în text <sub>`4-romana-text-si-tabel`</sub>
 - [ ] Diagrama Venn: asemănări și deosebiri <sub>`4-romana-diagrama-venn`</sub>

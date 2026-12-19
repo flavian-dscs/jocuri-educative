@@ -22,7 +22,7 @@ export const PASI = [
   { c: 'C', poza: 'gandeste', t: 'Deci dacă pornesc la prima parte, am pornit prea devreme?' },
   { c: 'B', poza: 'bucuros', t: 'Exact! Ascultăm comanda până la capăt. La fel e și la „La dreapta... aliniați!”: abia la „aliniați” întoarcem capul și ne potrivim locul.', s: { obiecte: comanda('La dreapta...', 'aliniați!', 2), creta: ['pregătire ... execuție!'], cretaY: 290 } },
   { c: 'B', q: { text: 'Când facem primul pas la comanda „Înainte... marș!”?', rostit: 'Când facem primul pas la comanda Înainte, marș?', var: ['la marș', 'la înainte', 'oricând vrem'], corect: 'la marș', bine: 'Corect! Prima parte ne pregătește, a doua ne pornește.', rau: 'Abia la marș facem primul pas. Prima parte doar ne pregătește.' } },
-  { cap: 2, c: 'B', poza: 'arata', t: 'Din coloana câte unul facem coloana câte doi. Întâi numărăm din față spre spate: unu, doi, unu, doi.', s: { obiecte: coloana1 } },
+  { cap: 2, c: 'B', poza: 'arata', t: 'Din coloana câte unul facem coloana câte doi. Întâi numărăm din față spre spate: unu, doi, unu, doi.', s: { creta: [], obiecte: coloana1 } },
   { c: 'B', poza: 'arata', t: 'La comandă, cei cu doi fac un pas oblic înainte și se așază lângă colegul cu unu din fața lor. Acum stăm câte doi, umăr lângă umăr.', s: { obiecte: coloana2(true) } },
   { c: 'C', poza: 'gandeste', t: 'Și cu perechea mea trebuie să merg în pas?' },
   { c: 'B', poza: 'bucuros', t: 'Da! Pornim amândoi cu același picior și păstrăm distanța de un braț față de perechea din față.', s: { obiecte: coloana2() } },
@@ -33,7 +33,7 @@ export const PASI = [
   { c: 'C', poza: 'bucuros', t: 'Pot să exersez acasă, pe loc: înainte, marș, apoi stai!' },
   { c: 'B', poza: 'bucuros', t: 'Sigur! Faci mers pe loc, cu genunchii sus, într-un loc liber, fără mobilă în jur. Roagă un adult să îți dea comenzile.', s: { obiecte: [{ k: 'loc', e: '🚶', l: 'mers pe loc', x: 312, y: 170, m: 120 }] } },
   { c: 'B', q: { text: 'La comanda „Grupa... stai!”, ce facem?', rostit: 'La comanda Grupa, stai, ce facem?', var: ['un pas și alipim', 'ne așezăm jos', 'alergăm mai departe'], corect: 'un pas și alipim', bine: 'Bravo! Un pas, alipim piciorul și stăm drepți.', rau: 'La stai mai facem un pas și alipim celălalt picior.' } },
-  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: ascultăm comanda până la capăt, facem coloana câte doi numărând unu, doi și pornim cu piciorul stâng.', s: { obiecte: [], card: { titlu: '⭐ Comenzile', randuri: ['Comanda: pregătire... execuție!', 'Câte doi: cei cu 2 vin lângă cei cu 1', 'Marș: pornim cu stângul. Stai: alipim'] } } },
+  { cap: 4, c: 'B', poza: 'arata', t: 'Ține minte: ascultăm comanda până la capăt, facem coloana câte doi numărând unu, doi și pornim cu piciorul stâng.', s: { creta: [], obiecte: [], card: { titlu: '⭐ Comenzile', randuri: ['Comanda: pregătire... execuție!', 'Câte doi: cei cu 2 vin lângă cei cu 1', 'Marș: pornim cu stângul. Stai: alipim'] } } },
   FINAL,
 ];
 
