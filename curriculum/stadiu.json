@@ -4634,7 +4634,7 @@
       {
        "id": "4-stiinte-ciclul-viata-animale",
        "titlu": "Ciclul de viață al animalelor",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-ciclul-viata-animale"
        ]
@@ -4648,7 +4648,7 @@
       {
        "id": "4-stiinte-adaptari-pajiste-padure",
        "titlu": "Adaptări ale viețuitoarelor: pajiștea și pădurea",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-adaptari-pajiste-padure"
        ]
@@ -4656,7 +4656,7 @@
       {
        "id": "4-stiinte-adaptari-rau-mare-desert",
        "titlu": "Adaptări ale viețuitoarelor: râul, marea și deșertul",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-adaptari-apa-desert"
        ]
@@ -4664,7 +4664,7 @@
       {
        "id": "4-stiinte-lanturi-trofice",
        "titlu": "Cine pe cine mănâncă? Lanțuri trofice simple",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-lanturi-trofice"
        ]
@@ -4831,8 +4831,8 @@
     }
    ],
    "total": 24,
-   "gata": 2,
-   "lucru": 5
+   "gata": 6,
+   "lucru": 1
   },
   {
    "clasa": 4,

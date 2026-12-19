@@ -110,7 +110,7 @@ export const LISTA = [
   'cl4-mersul-invers', 'cl4-compunere-probleme', 'cl4-fractii-unitare', 'cl4-zecimea-sutimea', 'cl4-comparare-fractii', 'cl4-adunare-scadere-fractii', 'cl4-fractie-din-numar', 'cl4-procente',
   'cl4-paralele-perpendiculare', 'cl4-tipuri-unghiuri', 'cl4-poligoane-cerc', 'cl4-axa-simetrie', 'cl4-perimetrul', 'cl4-aria', 'cl4-corpuri-geometrice', 'cl4-volumul',
   'cl4-coordonate-harti', 'cl4-lungime-transformari', 'cl4-capacitate-transformari', 'cl4-masa-transformari', 'cl4-timp-transformari', 'cl4-date-tabele', 'cl4-grafice', 'cl4-parinti-urmasi',
-  'cl4-ciclul-viata-plante',
+  'cl4-ciclul-viata-plante', 'cl4-ciclul-viata-animale', 'cl4-adaptari-pajiste-padure', 'cl4-adaptari-apa-desert', 'cl4-lanturi-trofice',
   'peste-10', 'romana-antonime', 'stiinte-apa', 'engleza-food',
   'istorie-dacii', 'geografie-orientare', 'civica-prietenia', 'dezvoltare-emotii', 'muzica-instrumente', 'arte-culori',
   'rutiera-traversarea', 'siguranta-112', 'financiara-economii', 'ecologie-reciclarea', 'online-parolele',
@@ -557,4 +557,8 @@ export const COMPLETE = [
   'cl4-grafice',
   'cl4-parinti-urmasi',
   'cl4-ciclul-viata-plante',
+  'cl4-ciclul-viata-animale',
+  'cl4-adaptari-pajiste-padure',
+  'cl4-adaptari-apa-desert',
+  'cl4-lanturi-trofice',
 ];
