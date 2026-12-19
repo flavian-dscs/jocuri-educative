@@ -2711,7 +2711,7 @@
       {
        "id": "4-matematica-procente-25-50-75",
        "titlu": "Procentele: 25%, 50%, 75%",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-procente"
        ]
@@ -2725,7 +2725,7 @@
       {
        "id": "4-matematica-paralele-perpendiculare",
        "titlu": "Drepte paralele și drepte perpendiculare",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-paralele-perpendiculare"
        ]
@@ -2763,7 +2763,7 @@
       {
        "id": "4-matematica-aria-retea",
        "titlu": "Aria unei suprafețe, cu pătrățele de 1 cm",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-aria"
        ]
@@ -2771,7 +2771,7 @@
       {
        "id": "4-matematica-corpuri-geometrice",
        "titlu": "Corpuri geometrice: cub, paralelipiped, piramidă, cilindru, sferă, con",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-corpuri-geometrice"
        ]
@@ -2787,8 +2787,10 @@
       {
        "id": "4-matematica-localizare-harti",
        "titlu": "Coordonate în rețea, planuri și hărți",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-coordonate-harti"
+       ]
       }
      ]
     },
@@ -2856,8 +2858,8 @@
     }
    ],
    "total": 46,
-   "gata": 30,
-   "lucru": 7
+   "gata": 34,
+   "lucru": 4
   },
   {
    "clasa": 0,

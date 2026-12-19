@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**753 din 1308 lecții din programă au lecție animată publicată (58%).**
+**757 din 1308 lecții din programă au lecție animată publicată (58%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -13,7 +13,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [35/35](#clasa-a-iv-a-limba-si-literatura-romana) | 76/76 |
-| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [30/46](#clasa-a-iv-a-matematica) | 73/89 |
+| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [34/46](#clasa-a-iv-a-matematica) | 77/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 21/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
@@ -1451,7 +1451,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Matematică
 
-30/46 gata · 7 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+34/46 gata · 4 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 1 000 000**
 
@@ -1498,19 +1498,19 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Compararea și ordonarea fracțiilor <sub>`4-matematica-comparare-fractii`</sub> → 🎬 `cl4-comparare-fractii` 🚀
 - [x] Adunarea și scăderea fracțiilor cu același numitor <sub>`4-matematica-adunare-scadere-fractii`</sub> → 🎬 `cl4-adunare-scadere-fractii` 🚀
 - [x] Jumătatea, sfertul, trei sferturi, zecimea, sutimea dintr-un număr <sub>`4-matematica-fractie-din-numar`</sub> → 🎬 `cl4-fractie-din-numar` 🚀
-- [ ] 🟡 Procentele: 25%, 50%, 75% <sub>`4-matematica-procente-25-50-75`</sub> → 🎬 `cl4-procente`
+- [x] Procentele: 25%, 50%, 75% <sub>`4-matematica-procente-25-50-75`</sub> → 🎬 `cl4-procente` 🚀
 
 **Elemente intuitive de geometrie**
 
-- [ ] 🟡 Drepte paralele și drepte perpendiculare <sub>`4-matematica-paralele-perpendiculare`</sub> → 🎬 `cl4-paralele-perpendiculare`
+- [x] Drepte paralele și drepte perpendiculare <sub>`4-matematica-paralele-perpendiculare`</sub> → 🎬 `cl4-paralele-perpendiculare` 🚀
 - [x] Unghiuri drepte, ascuțite și obtuze <sub>`4-matematica-tipuri-unghiuri`</sub> → 🎬 `cl4-tipuri-unghiuri` 🚀
 - [x] Poligoane (pătrat, dreptunghi, romb, paralelogram, triunghi) și cercul <sub>`4-matematica-poligoane-cerc`</sub> → 🎬 `cl4-poligoane-cerc` 🚀
 - [ ] 🟡 Axa de simetrie: găsim axa și completăm desenul <sub>`4-matematica-axa-simetrie`</sub> → 🎬 `cl4-axa-simetrie`
 - [ ] Perimetrul poligoanelor <sub>`4-matematica-perimetrul`</sub>
-- [ ] 🟡 Aria unei suprafețe, cu pătrățele de 1 cm <sub>`4-matematica-aria-retea`</sub> → 🎬 `cl4-aria`
-- [ ] 🟡 Corpuri geometrice: cub, paralelipiped, piramidă, cilindru, sferă, con <sub>`4-matematica-corpuri-geometrice`</sub> → 🎬 `cl4-corpuri-geometrice`
+- [x] Aria unei suprafețe, cu pătrățele de 1 cm <sub>`4-matematica-aria-retea`</sub> → 🎬 `cl4-aria` 🚀
+- [x] Corpuri geometrice: cub, paralelipiped, piramidă, cilindru, sferă, con <sub>`4-matematica-corpuri-geometrice`</sub> → 🎬 `cl4-corpuri-geometrice` 🚀
 - [ ] 🟡 Volumul cubului și al paralelipipedului, cu cubulețe de 1 cm <sub>`4-matematica-volumul-cub-paralelipiped`</sub> → 🎬 `cl4-volumul`
-- [ ] Coordonate în rețea, planuri și hărți <sub>`4-matematica-localizare-harti`</sub>
+- [ ] 🟡 Coordonate în rețea, planuri și hărți <sub>`4-matematica-localizare-harti`</sub> → 🎬 `cl4-coordonate-harti`
 
 **Unități și instrumente de măsură**
 
@@ -3318,6 +3318,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-adunare-scadere-fara-trecere`
 - `cl4-adunare-scadere-fractii`
 - `cl4-afisul`
+- `cl4-aria`
 - `cl4-banda-desenata`
 - `cl4-cartea-postala-plicul`
 - `cl4-cifre-romane`
@@ -3325,6 +3326,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-comparare-fractii`
 - `cl4-compunere-probleme`
 - `cl4-conversatia`
+- `cl4-corpuri-geometrice`
 - `cl4-deductii-concluzii`
 - `cl4-descriem-un-personaj`
 - `cl4-diagrama-venn`
@@ -3355,6 +3357,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-ordine-cifre-descompunere`
 - `cl4-ordinea-operatiilor`
 - `cl4-ortografia`
+- `cl4-paralele-perpendiculare`
 - `cl4-persoana`
 - `cl4-personajul`
 - `cl4-poezia`
@@ -3364,6 +3367,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-povestirea-scrisa`
 - `cl4-predictii`
 - `cl4-prezentarea-proiectului`
+- `cl4-procente`
 - `cl4-proprietati-adunare`
 - `cl4-proprietati-inmultire`
 - `cl4-punctuatia`

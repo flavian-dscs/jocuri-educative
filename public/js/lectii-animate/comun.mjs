@@ -59,6 +59,7 @@ export function textAfisat(t, copil) {
 }
 export const pronunta = (t) =>
   String(t).replace(/(\d)[ \u00a0\u202f](?=\d{3}(?!\d))/g, '$1') // „345 000” → „345000” (grupele de câte trei cifre)
+    .replace(/(\d)\s*%/g, '$1 la sută') // „25%” → „25 la sută”
     .replace(/\s*\+\s*/g, ' plus ').replace(/\s*=\s*/g, ' egal ').replace(/\b112\b/g, 'unu-unu-doi').replace(/\s+/g, ' ').trim();
 
 // Variantele de răspuns le citește și profesorul (pentru cei mici, care nu citesc încă), una câte una.
@@ -86,7 +87,7 @@ const numarCuvinte = (x) => {
   const [i, z] = x.split(',');
   const n = Number(i);
   if (!(n <= 999999999)) return x;
-  return inCuvinte(n) + (z ? ` virgulă ${z.length > 2 ? [...z].map((c) => UNITATI[c]).join(' ') : inCuvinte(Number(z))}` : '');
+  return inCuvinte(n) + (z ? ` virgulă ${z.length > 2 || (z.length > 1 && z[0] === '0') ? [...z].map((c) => UNITATI[c]).join(' ') : inCuvinte(Number(z))}` : '');
 };
 const UNITATI_MASURA = { mm: ['milimetru', 'milimetri'], cm: ['centimetru', 'centimetri'], dm: ['decimetru', 'decimetri'], m: ['metru', 'metri'], km: ['kilometru', 'kilometri'], g: ['gram', 'grame', 1], kg: ['kilogram', 'kilograme', 1], l: ['litru', 'litri'], ml: ['mililitru', 'mililitri'] };
 const FARA_EMOJI = /\p{Extended_Pictographic}|\uFE0F|\u200D/gu;
@@ -109,7 +110,7 @@ export function variantaRostita(v) {
     const x = Number(n);
     return x === 1 ? `un ${unu}` : `${inCuvinte(x, !!neutru)} ${x >= 20 && (x % 100 === 0 || x % 100 >= 20) ? 'de ' : ''}${multe}`;
   }).replace(/\b(ora) (\d{1,2})\b/gi, (_, o, n) => `${o} ${Number(n) === 1 ? 'unu' : inCuvinte(Number(n), true)}`);
-  if (/\d/.test(t) && /^(?:[\d,.\s?-]|plus|minus|ori|împărțit|supra|la|egal|mai|mic|mare|decât|și|sau)*$/iu.test(t)) {
+  if (/\d/.test(t) && /^(?:[\d,.\s?-]|plus|minus|ori|împărțit|supra|la|egal|mai|mic|mare|decât|și|sau|sută)*$/iu.test(t)) {
     t = t.replace(/(\d)\.(?=\d{3}\b)/g, '$1').replace(/(\d)\s*-\s*(?=\d)/g, '$1 minus ').replace(/\d+(?:,\d+)?/g, numarCuvinte).replace(/\s+/g, ' ').trim();
     t = t[0].toUpperCase() + t.slice(1);
   }
