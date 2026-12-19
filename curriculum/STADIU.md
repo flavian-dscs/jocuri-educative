@@ -757,25 +757,25 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Adunăm și scădem sute și zeci întregi <sub>`2-matematica-sute-zeci-intregi`</sub> → 🎬 `cl2-sute-zeci-intregi` 🚀
 - [x] Adunarea până la 1000, fără trecere peste ordin <sub>`2-matematica-adunare-0-1000-fara`</sub> → 🎬 `cl2-adunare-1000-fara` 🚀
-- [x] Scăderea până la 1000, fără trecere peste ordin <sub>`2-matematica-scadere-0-1000-fara`</sub> → 🎬 `cl2-scadere-1000-fara`
-- [x] Adunarea până la 1000, cu trecere peste ordin <sub>`2-matematica-adunare-0-1000-cu`</sub> → 🎬 `cl2-adunare-1000-cu`
-- [x] Scăderea până la 1000, cu trecere peste ordin <sub>`2-matematica-scadere-0-1000-cu`</sub> → 🎬 `cl2-scadere-1000-cu`
+- [x] Scăderea până la 1000, fără trecere peste ordin <sub>`2-matematica-scadere-0-1000-fara`</sub> → 🎬 `cl2-scadere-1000-fara` 🚀
+- [x] Adunarea până la 1000, cu trecere peste ordin <sub>`2-matematica-adunare-0-1000-cu`</sub> → 🎬 `cl2-adunare-1000-cu` 🚀
+- [x] Scăderea până la 1000, cu trecere peste ordin <sub>`2-matematica-scadere-0-1000-cu`</sub> → 🎬 `cl2-scadere-1000-cu` 🚀
 - [x] Aflăm termenul necunoscut <sub>`2-matematica-termen-necunoscut`</sub> → 🎬 `cl2-termen-necunoscut` 🚀
 
 **Înmulțirea și împărțirea în concentrul 0–100**
 
 - [x] Înmulțirea ca adunare repetată: factori și produs <sub>`2-matematica-inmultirea-adunare-repetata`</sub> → 🎬 `cl2-inmultirea` 🚀
-- [x] Înmulțirea: schimbăm ordinea factorilor; înmulțim cu 1 și cu 0 <sub>`2-matematica-proprietati-inmultire`</sub> → 🎬 `cl2-proprietati-inmultire`
-- [x] Înmulțirea cu 2 și cu 3 <sub>`2-matematica-inmultire-2-3`</sub> → 🎬 `cl2-inmultire-2-3`
-- [x] Înmulțirea cu 4 și cu 5 <sub>`2-matematica-inmultire-4-5`</sub> → 🎬 `cl2-inmultire-4-5`
-- [x] Înmulțirea cu 6 și cu 7 <sub>`2-matematica-inmultire-6-7`</sub> → 🎬 `cl2-inmultire-6-7`
-- [x] Înmulțirea cu 8, cu 9 și cu 10 <sub>`2-matematica-inmultire-8-9-10`</sub> → 🎬 `cl2-inmultire-8-9-10`
+- [x] Înmulțirea: schimbăm ordinea factorilor; înmulțim cu 1 și cu 0 <sub>`2-matematica-proprietati-inmultire`</sub> → 🎬 `cl2-proprietati-inmultire` 🚀
+- [x] Înmulțirea cu 2 și cu 3 <sub>`2-matematica-inmultire-2-3`</sub> → 🎬 `cl2-inmultire-2-3` 🚀
+- [x] Înmulțirea cu 4 și cu 5 <sub>`2-matematica-inmultire-4-5`</sub> → 🎬 `cl2-inmultire-4-5` 🚀
+- [x] Înmulțirea cu 6 și cu 7 <sub>`2-matematica-inmultire-6-7`</sub> → 🎬 `cl2-inmultire-6-7` 🚀
+- [x] Înmulțirea cu 8, cu 9 și cu 10 <sub>`2-matematica-inmultire-8-9-10`</sub> → 🎬 `cl2-inmultire-8-9-10` 🚀
 - [x] Împărțirea: împărțim în părți egale (scăderi repetate) <sub>`2-matematica-impartirea-parti-egale`</sub> → 🎬 `cl2-impartire` 🚀
-- [x] Împărțim folosind tabla înmulțirii <sub>`2-matematica-impartirea-cu-inmultirea`</sub> → 🎬 `cl2-impartirea-tabla`
+- [x] Împărțim folosind tabla înmulțirii <sub>`2-matematica-impartirea-cu-inmultirea`</sub> → 🎬 `cl2-impartirea-tabla` 🚀
 - [x] Proba înmulțirii și proba împărțirii <sub>`2-matematica-proba-inmultirii-impartirii`</sub> → 🎬 `cl2-impartire` 🚀
-- [x] Ordinea efectuării operațiilor <sub>`2-matematica-ordinea-operatiilor`</sub> → 🎬 `cl2-ordinea-operatiilor`
-- [x] Jumătatea și sfertul: ½ și ¼; dublul <sub>`2-matematica-jumatate-sfert`</sub> → 🎬 `cl2-jumatate-sfert`
-- [x] Fracții echivalente: ½ = 2/4 <sub>`2-matematica-fractii-echivalente`</sub> → 🎬 `cl2-fractii-echivalente`
+- [x] Ordinea efectuării operațiilor <sub>`2-matematica-ordinea-operatiilor`</sub> → 🎬 `cl2-ordinea-operatiilor` 🚀
+- [x] Jumătatea și sfertul: ½ și ¼; dublul <sub>`2-matematica-jumatate-sfert`</sub> → 🎬 `cl2-jumatate-sfert` 🚀
+- [x] Fracții echivalente: ½ = 2/4 <sub>`2-matematica-fractii-echivalente`</sub> → 🎬 `cl2-fractii-echivalente` 🚀
 
 **Probleme**
 
