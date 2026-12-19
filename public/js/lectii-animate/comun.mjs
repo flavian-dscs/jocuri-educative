@@ -66,20 +66,21 @@ export const pronunta = (t) =>
 const UNITATI = ['zero', 'unu', 'doi', 'trei', 'patru', 'cinci', 'șase', 'șapte', 'opt', 'nouă'];
 const SPRE = ['zece', 'unsprezece', 'doisprezece', 'treisprezece', 'paisprezece', 'cincisprezece', 'șaisprezece', 'șaptesprezece', 'optsprezece', 'nouăsprezece'];
 const ZECI = ['', '', 'douăzeci', 'treizeci', 'patruzeci', 'cincizeci', 'șaizeci', 'șaptezeci', 'optzeci', 'nouăzeci'];
+const unaInCompus = (r, fem) => (fem && r === 1 ? 'una' : inCuvinte(r, fem)); // „o sută una”, nu „o sută o”
 export function inCuvinte(n, fem = false) {
   if (n < 10) return fem && n === 2 ? 'două' : fem && n === 1 ? 'o' : UNITATI[n];
   if (n < 20) return fem && n === 12 ? 'douăsprezece' : SPRE[n - 10];
   if (n < 100) return ZECI[Math.floor(n / 10)] + (n % 10 ? ` și ${fem && n % 10 === 2 ? 'două' : fem && n % 10 === 1 ? 'una' : UNITATI[n % 10]}` : '');
   if (n < 1000) {
     const s = Math.floor(n / 100);
-    return (s === 1 ? 'o sută' : `${inCuvinte(s, true)} sute`) + (n % 100 ? ` ${inCuvinte(n % 100, fem)}` : '');
+    return (s === 1 ? 'o sută' : `${inCuvinte(s, true)} sute`) + (n % 100 ? ` ${unaInCompus(n % 100, fem)}` : '');
   }
   if (n >= 1000000) {
     const mil = Math.floor(n / 1000000), dm = mil % 100;
-    return (mil === 1 ? 'un milion' : `${inCuvinte(mil, mil % 10 !== 1)} ${mil >= 20 && (dm === 0 || dm >= 20) ? 'de ' : ''}milioane`) + (n % 1000000 ? ` ${inCuvinte(n % 1000000, fem)}` : '');
+    return (mil === 1 ? 'un milion' : `${inCuvinte(mil, mil % 10 !== 1)} ${mil >= 20 && (dm === 0 || dm >= 20) ? 'de ' : ''}milioane`) + (n % 1000000 ? ` ${unaInCompus(n % 1000000, fem)}` : '');
   }
   const m = Math.floor(n / 1000), d = m % 100;
-  return (m === 1 ? 'o mie' : `${inCuvinte(m, true)} ${m >= 20 && (d === 0 || d >= 20) ? 'de ' : ''}mii`) + (n % 1000 ? ` ${inCuvinte(n % 1000, fem)}` : '');
+  return (m === 1 ? 'o mie' : `${inCuvinte(m, true)} ${m >= 20 && (d === 0 || d >= 20) ? 'de ' : ''}mii`) + (n % 1000 ? ` ${unaInCompus(n % 1000, fem)}` : '');
 }
 const numarCuvinte = (x) => {
   const [i, z] = x.split(',');

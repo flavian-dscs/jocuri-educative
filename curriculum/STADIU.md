@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**720 din 1308 lecții din programă au lecție animată publicată (55%).**
+**725 din 1308 lecții din programă au lecție animată publicată (55%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -12,8 +12,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
-| Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [30/35](#clasa-a-iv-a-limba-si-literatura-romana) | 71/76 |
-| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [2/46](#clasa-a-iv-a-matematica) | 45/89 |
+| Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [33/35](#clasa-a-iv-a-limba-si-literatura-romana) | 74/76 |
+| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [4/46](#clasa-a-iv-a-matematica) | 47/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 21/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
@@ -1394,7 +1394,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Limba și literatura română
 
-30/35 gata · 5 în lucru · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
+33/35 gata · 2 în lucru · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
 
 **Citim și ascultăm cu atenție**
 
@@ -1445,27 +1445,27 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Observăm cum funcționează limba**
 
 - [ ] 🟡 Cine vorbește? Persoana (eu, tu, el…) <sub>`4-romana-persoana`</sub> → 🎬 `cl4-persoana`
-- [ ] 🟡 Când se petrece acțiunea? Trecut, prezent, viitor <sub>`4-romana-timpul`</sub> → 🎬 `cl4-timpul`
-- [ ] 🟡 Cine face? Ce face? Subiectul și predicatul <sub>`4-romana-subiect-predicat`</sub> → 🎬 `cl4-subiect-predicat`
-- [ ] 🟡 Se potrivesc? Observăm și corectăm dezacordul dintre subiect și predicat <sub>`4-romana-acordul`</sub> → 🎬 `cl4-acordul`
+- [x] Când se petrece acțiunea? Trecut, prezent, viitor <sub>`4-romana-timpul`</sub> → 🎬 `cl4-timpul` 🚀
+- [x] Cine face? Ce face? Subiectul și predicatul <sub>`4-romana-subiect-predicat`</sub> → 🎬 `cl4-subiect-predicat` 🚀
+- [x] Se potrivesc? Observăm și corectăm dezacordul dintre subiect și predicat <sub>`4-romana-acordul`</sub> → 🎬 `cl4-acordul` 🚀
 
 ### Clasa a IV-a · Matematică
 
-2/46 gata · 4 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+4/46 gata · 4 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 1 000 000**
 
 - [x] Numerele până la 1 000 000: clasa unităților și clasa miilor <sub>`4-matematica-numere-0-1000000`</sub> → 🎬 `cl4-numere-0-1000000` 🚀
 - [x] Ordinele numerelor: compunere și descompunere până la sute de mii <sub>`4-matematica-ordine-cifre-descompunere`</sub> → 🎬 `cl4-ordine-cifre-descompunere` 🚀
-- [ ] 🟡 Compararea și ordonarea numerelor până la 1 000 000 <sub>`4-matematica-comparare-ordonare-1000000`</sub> → 🎬 `cl4-comparare-1000000`
-- [ ] 🟡 Rotunjirea numerelor la zeci, sute, mii, zeci de mii, sute de mii <sub>`4-matematica-rotunjire-1000000`</sub> → 🎬 `cl4-rotunjire-1000000`
+- [x] Compararea și ordonarea numerelor până la 1 000 000 <sub>`4-matematica-comparare-ordonare-1000000`</sub> → 🎬 `cl4-comparare-1000000` 🚀
+- [x] Rotunjirea numerelor la zeci, sute, mii, zeci de mii, sute de mii <sub>`4-matematica-rotunjire-1000000`</sub> → 🎬 `cl4-rotunjire-1000000` 🚀
 - [ ] 🟡 Cifrele romane I, V, X, L, C, D, M <sub>`4-matematica-cifre-romane`</sub> → 🎬 `cl4-cifre-romane`
-- [ ] Șiruri, reguli și corespondențe între numere <sub>`4-matematica-siruri-regularitati`</sub>
+- [ ] 🟡 Șiruri, reguli și corespondențe între numere <sub>`4-matematica-siruri-regularitati`</sub> → 🎬 `cl4-siruri-regularitati`
 
 **Adunarea și scăderea numerelor naturale de la 0 la 1 000 000**
 
 - [ ] 🟡 Adunarea și scăderea până la 1 000 000, fără trecere peste ordin <sub>`4-matematica-adunare-scadere-fara-trecere`</sub> → 🎬 `cl4-adunare-scadere-fara-trecere`
-- [ ] Adunarea și scăderea până la 1 000 000, cu trecere peste ordin <sub>`4-matematica-adunare-scadere-cu-trecere`</sub>
+- [ ] 🟡 Adunarea și scăderea până la 1 000 000, cu trecere peste ordin <sub>`4-matematica-adunare-scadere-cu-trecere`</sub> → 🎬 `cl4-adunare-scadere-cu-trecere`
 - [ ] Proprietățile adunării, estimare și calcul rapid <sub>`4-matematica-proprietati-adunare-calcul-rapid`</sub>
 - [ ] Aflarea numărului necunoscut: mersul invers și metoda balanței <sub>`4-matematica-numar-necunoscut`</sub>
 
@@ -3313,8 +3313,10 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-transformari-materie`
 - `cl3-unghiul`
 - `cl3-vietuitoarele`
+- `cl4-acordul`
 - `cl4-afisul`
 - `cl4-cartea-postala-plicul`
+- `cl4-comparare-1000000`
 - `cl4-conversatia`
 - `cl4-deductii-concluzii`
 - `cl4-descriem-un-personaj`
@@ -3340,8 +3342,11 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-predictii`
 - `cl4-prezentarea-proiectului`
 - `cl4-punctuatia`
+- `cl4-rotunjire-1000000`
 - `cl4-sensul-din-context`
 - `cl4-solicitari`
+- `cl4-subiect-predicat`
 - `cl4-text-si-tabel`
 - `cl4-textul-narativ`
 - `cl4-textul-si-viata-mea`
+- `cl4-timpul`
