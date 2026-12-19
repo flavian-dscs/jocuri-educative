@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**735 din 1308 lecții din programă au lecție animată publicată (56%).**
+**739 din 1308 lecții din programă au lecție animată publicată (56%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -13,7 +13,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [35/35](#clasa-a-iv-a-limba-si-literatura-romana) | 76/76 |
-| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [12/46](#clasa-a-iv-a-matematica) | 55/89 |
+| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [16/46](#clasa-a-iv-a-matematica) | 59/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 21/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
@@ -1451,7 +1451,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Matematică
 
-12/46 gata · 9 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+16/46 gata · 6 în lucru · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 1 000 000**
 
@@ -1475,20 +1475,20 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Înmulțirea unui număr mai mic decât 1 000 000 cu un număr de o cifră <sub>`4-matematica-inmultire-cu-o-cifra`</sub> → 🎬 `cl4-inmultire-cu-o-cifra` 🚀
 - [x] Înmulțirea cu un număr de două cifre <sub>`4-matematica-inmultire-doua-cifre`</sub> → 🎬 `cl4-inmultire-doua-cifre` 🚀
 - [x] Înmulțirea când factorii au trei cifre <sub>`4-matematica-inmultire-trei-cifre`</sub> → 🎬 `cl4-inmultire-trei-cifre` 🚀
-- [ ] 🟡 Proprietățile înmulțirii și produsul mai multor factori <sub>`4-matematica-proprietati-inmultire`</sub> → 🎬 `cl4-proprietati-inmultire`
+- [x] Proprietățile înmulțirii și produsul mai multor factori <sub>`4-matematica-proprietati-inmultire`</sub> → 🎬 `cl4-proprietati-inmultire` 🚀
 
 **Împărțirea numerelor naturale de la 0 la 1 000 000**
 
-- [ ] 🟡 Împărțirea la un număr de o cifră (rest zero) <sub>`4-matematica-impartire-o-cifra-rest-zero`</sub> → 🎬 `cl4-impartire-o-cifra`
-- [ ] 🟡 Împărțirea cu rest și proba împărțirii <sub>`4-matematica-impartire-cu-rest`</sub> → 🎬 `cl4-impartire-cu-rest`
-- [ ] 🟡 Împărțirea la un număr de două cifre <sub>`4-matematica-impartire-doua-cifre`</sub> → 🎬 `cl4-impartire-doua-cifre`
+- [x] Împărțirea la un număr de o cifră (rest zero) <sub>`4-matematica-impartire-o-cifra-rest-zero`</sub> → 🎬 `cl4-impartire-o-cifra` 🚀
+- [x] Împărțirea cu rest și proba împărțirii <sub>`4-matematica-impartire-cu-rest`</sub> → 🎬 `cl4-impartire-cu-rest` 🚀
+- [x] Împărțirea la un număr de două cifre <sub>`4-matematica-impartire-doua-cifre`</sub> → 🎬 `cl4-impartire-doua-cifre` 🚀
 
 **Ordinea efectuării operațiilor și probleme**
 
 - [ ] 🟡 Ordinea efectuării operațiilor: paranteze rotunde și pătrate <sub>`4-matematica-ordinea-operatiilor-paranteze`</sub> → 🎬 `cl4-ordinea-operatiilor`
 - [ ] 🟡 Probleme: metoda reprezentării grafice <sub>`4-matematica-metoda-figurativa`</sub> → 🎬 `cl4-metoda-figurativa`
 - [ ] 🟡 Probleme: metoda comparației <sub>`4-matematica-metoda-comparatiei`</sub> → 🎬 `cl4-metoda-comparatiei`
-- [ ] Probleme: metoda mersului invers <sub>`4-matematica-metoda-mersului-invers`</sub>
+- [ ] 🟡 Probleme: metoda mersului invers <sub>`4-matematica-metoda-mersului-invers`</sub> → 🎬 `cl4-mersul-invers`
 - [ ] Compunem și transformăm probleme <sub>`4-matematica-compunere-probleme`</sub>
 
 **Fracții cu numitorul mai mic sau egal cu 10 sau cu numitorul egal cu 100**
@@ -3326,6 +3326,9 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-descriem-un-personaj`
 - `cl4-diagrama-venn`
 - `cl4-harta-si-planul`
+- `cl4-impartire-cu-rest`
+- `cl4-impartire-doua-cifre`
+- `cl4-impartire-o-cifra`
 - `cl4-informatii-scoala`
 - `cl4-inmultire-cu-o-cifra`
 - `cl4-inmultire-doua-cifre`
@@ -3350,6 +3353,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-povestirea-scrisa`
 - `cl4-predictii`
 - `cl4-prezentarea-proiectului`
+- `cl4-proprietati-inmultire`
 - `cl4-punctuatia`
 - `cl4-rotunjire-1000000`
 - `cl4-sensul-din-context`
