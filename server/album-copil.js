@@ -4,7 +4,8 @@
 //     pregătitoare: lecțiile animate din drum) și toate lecțiile animate ale clasei din celelalte materii
 //     (științe, istorie, engleză…). O lecție animată legată de o lecție din drum (câmpul `catalog`, legătura
 //     folosită și de drum) e același abțibild. Se câștigă la prima trecere a lecției din drum (`parcursa`) sau
-//     când copilul termină lecția animată (De bază sau Completă; urma: animata_nivel / steluțele / album_lectii),
+//     când copilul termină lecția animată cu cel puțin jumătate din răspunsuri bune (De bază sau Completă; urma:
+//     album_animate; pentru lecțiile de dinainte: steluțele de cel puțin 2, adică ≥ 60%),
 //     deci „toate lecțiile terminate” înseamnă „album complet”. Pagini pe materii. Albumele altor clase rămân.
 //  2. Pagina „🎮 Jocuri”: abțibilduri pentru praguri precise în jocuri (efort și progres, nu viteză sau victorii
 //     asupra altora), date o singură dată, pe server, când pragul e atins.
@@ -18,6 +19,13 @@ db.exec(`CREATE TABLE IF NOT EXISTS album_lectii (
   lesson     TEXT NOT NULL,                 -- lecția pentru care copilul a văzut mesajul „Ai primit abțibildul…”
   at         TEXT NOT NULL DEFAULT (datetime('now')),
   PRIMARY KEY (student_id, lesson)
+)`);
+// lecțiile animate reușite (cel puțin jumătate din răspunsuri bune; la pregătitoare: pragul drumului)
+db.exec(`CREATE TABLE IF NOT EXISTS album_animate (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  lectie     TEXT NOT NULL,
+  at         TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (student_id, lectie)
 )`);
 db.exec(`CREATE TABLE IF NOT EXISTS abtibilduri_joc (
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
@@ -59,10 +67,19 @@ function iconLectie(l, subject) {
   return lista[hash(l.id) % lista.length];
 }
 
-/** Lecțiile animate terminate de copil (orice variantă): urmele din animata_nivel, steluțe și album_lectii. */
+/** Pragul pentru abțibildul unei lecții animate (clasele I–IV): cel puțin jumătate din răspunsuri bune. */
+const reusitaAnimata = (corecte, total) => corecte >= Math.ceil(total / 2);
+/** Lecția animată a fost reușită: intră în album. */
+function animataReusita(studentId, lectie) {
+  run('INSERT OR IGNORE INTO album_animate (student_id, lectie) VALUES (?, ?)', studentId, lectie);
+}
+/**
+ * Lecțiile animate reușite de copil (orice variantă): album_animate, abțibildurile deja primite (album_lectii)
+ * și, pentru lecțiile de dinainte de prag, steluțele de cel puțin 2 (rezultat de cel puțin 60%).
+ */
 function animateTerminate(studentId) {
-  const ids = new Set(all('SELECT lectie AS id FROM animata_nivel WHERE student_id = ? AND nivel >= 1', studentId).map((r) => r.id));
-  for (const r of all("SELECT DISTINCT ref AS id FROM stele_copil WHERE student_id = ? AND sursa IN ('animata', 'complet')", studentId)) ids.add(r.id);
+  const ids = new Set(all('SELECT lectie AS id FROM album_animate WHERE student_id = ?', studentId).map((r) => r.id));
+  for (const r of all("SELECT DISTINCT ref AS id FROM stele_copil WHERE student_id = ? AND sursa = 'animata' AND n >= 2", studentId)) ids.add(r.id);
   for (const r of all('SELECT lesson AS id FROM album_lectii WHERE student_id = ?', studentId)) ids.add(r.id);
   return ids;
 }
@@ -211,4 +228,4 @@ function paginaJocuri(studentId) {
   return { total: abtibilduri.length, castigate: abtibilduri.filter((x) => x.are).length, abtibilduri };
 }
 
-module.exports = { FARA_ALBUM, NUME_CLASE, CULORI, JOCURI, iconLectie, albumClasa, albumeLectii, pentruLectie, abtibildJoc, verificaJocuri, grupRuta, paginaJocuri };
+module.exports = { FARA_ALBUM, reusitaAnimata, animataReusita, NUME_CLASE, CULORI, JOCURI, iconLectie, albumClasa, albumeLectii, pentruLectie, abtibildJoc, verificaJocuri, grupRuta, paginaJocuri };

@@ -1116,6 +1116,7 @@ export async function porneste() {
             // o singură monedă vizibilă (💰): XP-ul nu se mai arată, doar nivelul nou, dacă e cazul
             r.levelUp && r.level ? $('div', {}, `🎉 Nivelul ${r.level}!`) : null,
             r.abtibild ? $('div', {}, `📒 Ai primit abțibildul ${r.abtibild.icon || ''} „${r.abtibild.name}”${r.abtibild.pagina ? `, în album la „${r.abtibild.pagina}”` : ''}!`) : null,
+            r.reusita === false && r.trecuta === null ? $('div', {}, '📒 Abțibildul lecției îl primești când ai cel puțin jumătate din răspunsuri bune. Poți reface lecția oricând – poți! 💪') : null,
             r.efort ? $('div', {}, `+${r.efort} 💰 pentru ${r.efort === 1 ? 'greșeala reparată' : 'greșelile reparate'}: efortul contează! 🔧`) : null,
             !r.repetata && r.bonus ? $('div', {}, `🚀 Ai făcut lecția Completă: ${r.bonus} steluțe în plus!`) : null,
             r.promisiune ? baraPromisiune(r.promisiune, r.promisiune.adunate - r.stelute) : $('div', {}, 'Steluțele tale se adună! Roagă-ți părinții să-ți pună o promisiune. 🎁'),

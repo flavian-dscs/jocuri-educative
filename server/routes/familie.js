@@ -630,14 +630,18 @@ router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
     }
     N.dupaAnimata(s, l, { correct: corecte, total, stele: n });
   }
-  // prima trecere a lecției (la pregătitoare: cu pragul ei): abțibildul următor din pagina materiei, o dată pe lecție
-  const abtibild = trecuta !== false ? require('../album-copil').pentruLectie(s, { id: l.id }) : null;
+  // abțibildul lecției, o dată pe lecție: la pregătitoare cu pragul drumului, la clasele I–IV cu cel puțin
+  // jumătate din răspunsuri bune
+  const AC = require('../album-copil');
+  const reusita = trecuta ?? AC.reusitaAnimata(corecte, total);
+  if (reusita) AC.animataReusita(s.id, l.id);
+  const abtibild = reusita ? AC.pentruLectie(s, { id: l.id }) : null;
   // jocurile de după lecție („Hai la joacă”) folosesc întrebările ei (la Completă: simple și mai grele)
   await require('../lectie-joc').alege(s, l.id, nivel).catch(() => {});
   res.json({
     stele: n, stelute: st.adaugate, bonus, repetata, nivel, nivel_atins: F.nivelAnimata(s.id, l.id), banuti: r.banuti || 0,
     xp: r.xp, levelUp: !!r.levelUp, level: r.level, promisiune: st.promisiune, promisiune_atinsa: st.atinsaAcum, ramas: F.ramas(s.id),
-    trecuta, efort, abtibild,
+    trecuta, reusita, efort, abtibild,
   });
 });
 
