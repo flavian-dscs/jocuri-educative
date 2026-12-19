@@ -4724,13 +4724,15 @@
       {
        "id": "4-stiinte-ritmuri-vietuitoare",
        "titlu": "Ritmuri zilnice și anuale în viața viețuitoarelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-ritmuri-vietuitoare"
+       ]
       },
       {
        "id": "4-stiinte-fosilele",
        "titlu": "Mărturii ale vieții din trecut: fosilele",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-fosilele"
        ]
@@ -4744,14 +4746,18 @@
       {
        "id": "4-stiinte-disparitia-speciilor",
        "titlu": "Dispariția speciilor: vânătoarea și pescuitul excesiv",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-disparitia-speciilor"
+       ]
       },
       {
        "id": "4-stiinte-protejarea-mediului",
        "titlu": "Protejăm mediul: economisim resursele, colectăm selectiv deșeurile",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-protejarea-mediului"
+       ]
       }
      ]
     },
@@ -4762,14 +4768,18 @@
       {
        "id": "4-stiinte-plutirea-corpurilor",
        "titlu": "Plutirea corpurilor în apă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-plutirea-corpurilor"
+       ]
       },
       {
        "id": "4-stiinte-proprietatile-apei",
        "titlu": "Proprietățile apei. Utilizări ale apei în diferite stări de agregare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-proprietatile-apei"
+       ]
       }
      ]
     },
@@ -4780,20 +4790,26 @@
       {
        "id": "4-stiinte-amestecuri",
        "titlu": "Amestecuri și separarea amestecurilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-amestecuri"
+       ]
       },
       {
        "id": "4-stiinte-dizolvarea",
        "titlu": "Dizolvarea și influența temperaturii asupra ei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-dizolvarea"
+       ]
       },
       {
        "id": "4-stiinte-ardere-ruginire-putrezire",
        "titlu": "Ardere, ruginire, putrezire, alterare, coacere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-ardere-ruginire"
+       ]
       }
      ]
     },
@@ -4804,8 +4820,10 @@
       {
        "id": "4-stiinte-transferul-caldurii",
        "titlu": "Transferul de căldură. Materiale conductoare și izolatoare de căldură",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-transferul-caldurii"
+       ]
       }
      ]
     },
@@ -4841,8 +4859,8 @@
     }
    ],
    "total": 24,
-   "gata": 10,
-   "lucru": 2
+   "gata": 14,
+   "lucru": 7
   },
   {
    "clasa": 4,
