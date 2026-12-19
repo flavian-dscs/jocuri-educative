@@ -4897,8 +4897,10 @@
       {
        "id": "4-istorie-spatiul-surse-istorice",
        "titlu": "Spațiul istoric și sursele istorice: harta, documente, obiecte, muzee",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-surse-istorice"
+       ]
       }
      ]
     },
@@ -4909,7 +4911,7 @@
       {
        "id": "4-istorie-familia",
        "titlu": "Familia: trecutul familiei, arborele genealogic, sărbători și viața de zi cu zi",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-istoria-familiei"
        ]
@@ -4917,8 +4919,10 @@
       {
        "id": "4-istorie-comunitatea-locala",
        "titlu": "Comunitatea locală și națională: teritoriu, locuințe și viață cotidiană",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-comunitatea-locala"
+       ]
       },
       {
        "id": "4-istorie-comunitatea-traditii-eroi",
@@ -4931,8 +4935,10 @@
       {
        "id": "4-istorie-minoritati",
        "titlu": "Comunități ale minorităților pe teritoriul de azi al României",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-minoritati"
+       ]
       },
       {
        "id": "4-istorie-copilaria",
@@ -4951,8 +4957,10 @@
       {
        "id": "4-istorie-popoare",
        "titlu": "Popoare de ieri și de astăzi: unde trăiesc, ocupații, tradiții, sărbători",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-popoare"
+       ]
       },
       {
        "id": "4-istorie-calatori",
@@ -5100,8 +5108,8 @@
     }
    ],
    "total": 27,
-   "gata": 2,
-   "lucru": 4
+   "gata": 4,
+   "lucru": 6
   },
   {
    "clasa": 4,
