@@ -663,12 +663,13 @@ export async function porneste() {
   let aratRaspunsul = null;
   let inLectie = false;
 
-  // ---------- pauza de mișcare (CP – clasa a II-a, doar la lecțiile lungi) ----------
+  // ---------- pauza de mișcare (doar clasa a II-a, la lecțiile lungi) ----------
   // La trecerea spre un capitol nou: un minut de mișcare. Prima pauză după cel puțin 2 minute și jumătate de lecție
   // (pe la mijlocul unei lecții lungi), următoarea abia după încă ~5 minute: chiar dacă unele capitole sunt scurte,
   // nu e pauză după fiecare. Acasă, „Continuăm” se deblochează după 20 de secunde; la clasă, imediat (decide învățătorul).
   const CLASA_COPIL = PREDARE ? LECTIE.clasa : INFO?.copil.grade ?? LECTIE.clasa;
-  const CU_PAUZA = CLASA_COPIL <= 2 && (PASI.length >= 20 || NIVEL === 'complet');
+  // doar la clasa a II-a (proprietarul: fără pauză la pregătitoare și clasa I)
+  const CU_PAUZA = CLASA_COPIL === 2 && (PASI.length >= 20 || NIVEL === 'complet');
   const PAUZA_MS = 60 * 1000;
   let ultimaPauza = Date.now();
   let pauzeFacute = 0;

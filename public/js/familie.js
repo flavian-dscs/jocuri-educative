@@ -2145,7 +2145,7 @@ async function joacaEcran(c, materie) {
         h('button', { class: 'f-joaca-opt singur', onclick: () => alegeJoc(c) }, h('span', { class: 'ic' }, '🎯'), h('b', {}, 'Singur'), h('small', {}, 'Alegi jocul: întrebări, Mina, traseu sau magazin')),
         h('button', { class: 'f-joaca-opt prieten', onclick: () => comunitate(c, 'prieteni') }, h('span', { class: 'ic' }, '⚔️'), h('b', {}, 'Cu un prieten'), h('small', {}, 'Duel live, fiecare pe telefonul lui')),
         h('button', { class: 'f-joaca-opt familie', onclick: () => joacaCuCine(c) }, h('span', { class: 'ic' }, '👪'), h('b', {}, 'Cu familia'), h('small', {}, 'Mama, tata, fratele, sora sau bunicii – pe rând, pe același telefon')),
-        h('button', { class: 'f-joaca-opt kooli', onclick: () => joacaKooliNivel(c) }, h('img', { class: 'ic-kooli', src: KOOLI_POZA, alt: '' }), h('b', {}, 'Cu Kooli'), h('small', {}, faraTimp(c) ? 'Răspundeți amândoi, fiecare în ritmul lui: fiecare răspuns corect e un punct!' : 'Întrece-te cu Kooli: cine răspunde corect primul ia punctul!'))),
+        h('button', { class: 'f-joaca-opt kooli', onclick: () => joacaKooliNivel(c) }, h('img', { class: 'ic-kooli', src: KOOLI_POZA, alt: '' }), h('b', {}, 'Cu Kooli'), h('small', {}, 'Fiecare în ritmul lui sau cursă: alegi tu!'))),
     ),
     card(h('p', { class: 'f-mic' }, 'Din ce să fie întrebările?'), alegeri),
     Kooli.colt(c, 'acasa'),
@@ -2398,15 +2398,24 @@ function joacaFamilieFinal(c, partener, scor, eu) {
 }
 
 // ------------------------------------------------------------------- joacă cu Kooli (calculatorul)
-// Copilul și Kooli răspund la aceeași întrebare: cine răspunde corect primul ia punctul. Kooli „se gândește”
-// un timp și uneori greșește, după nivelul ales. Copiilor care nu citesc încă, Kooli le citește întâi
-// întrebarea și abia apoi începe să se gândească.
+// Copilul alege cum joacă (se ține minte pe dispozitiv, pe copil):
+//  - 🐢 „Fiecare în ritmul lui” (implicit): copilul alege primul, apoi Kooli își spune răspunsul; fiecare răspuns corect e un punct;
+//  - ⚡ „Cursă”: cine răspunde corect primul ia punctul; Kooli răspunde după timpii nivelului, cu bară de timp.
+// Kooli greșește uneori, după nivelul ales. Copiilor care nu citesc încă, Kooli le citește întâi întrebarea.
 const KOOLI_POZA = '/img/mascote/kooli-512.webp';
 const KOOLI_NIVELE = [
-  { id: 'usor', ic: '🐣', nume: 'Kooli începător', desc: 'Se gândește mai încet și mai greșește', corect: 0.6, sec: [10, 15] },
-  { id: 'mediu', ic: '🦊', nume: 'Kooli isteț', desc: 'Rapid și atent', corect: 0.75, sec: [7, 11] },
-  { id: 'greu', ic: '🚀', nume: 'Kooli campion', desc: 'Foarte rapid, greșește rar', corect: 0.9, sec: [4, 7.5] },
+  { id: 'usor', ic: '🐣', nume: 'Kooli începător', desc: 'Mai greșește și el', corect: 0.6, sec: [10, 15] },
+  { id: 'mediu', ic: '🦊', nume: 'Kooli isteț', desc: 'Atent, greșește mai rar', corect: 0.75, sec: [7, 11] },
+  { id: 'greu', ic: '🚀', nume: 'Kooli campion', desc: 'Știe aproape tot, greșește foarte rar', corect: 0.9, sec: [4, 7.5] },
 ];
+// cum joacă copilul cu Kooli: 'calm' (implicit) sau 'cursa'
+const modKooli = (c) => {
+  try {
+    return localStorage.getItem(`kooli-mod-${c.id}`) === 'cursa' ? 'cursa' : 'calm';
+  } catch {
+    return 'calm';
+  }
+};
 const KOOLI_N = 10;
 const victoriiKooli = (c) => {
   try {
@@ -2419,19 +2428,31 @@ function joacaKooliNivel(c) {
   const v = victoriiKooli(c);
   // îl îndemnăm spre nivelul următor pe care nu l-a bătut încă
   const recomandat = KOOLI_NIVELE.find((n) => !v[n.id]) || KOOLI_NIVELE[2];
-  const calm = faraTimp(c); // fără cronometru: Kooli nu se grăbește, răspunde după copil
+  const cursa = modKooli(c) === 'cursa';
+  const alegeMod = (m) => {
+    try {
+      localStorage.setItem(`kooli-mod-${c.id}`, m);
+    } catch {}
+    joacaKooliNivel(c);
+  };
+  const moduri = h('div', { class: 'f-rand-btn' },
+    h('button', { class: cursa ? 'f-btn alb' : 'f-btn', 'aria-pressed': String(!cursa), onclick: () => alegeMod('calm') }, '🐢 Fiecare în ritmul lui'),
+    h('button', { class: cursa ? 'f-btn' : 'f-btn alb', 'aria-pressed': String(cursa), onclick: () => alegeMod('cursa') }, '⚡ Cursă: cine răspunde corect primul ia punctul'));
   pagina(
-    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => joacaEcran(c) }, '←'), h('div', { class: 'nume' }, '🤖 Joci cu Kooli', h('small', {}, calm ? 'Fiecare răspuns corect e un punct' : 'Cine răspunde corect primul ia punctul'))),
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => joacaEcran(c) }, '←'), h('div', { class: 'nume' }, '🤖 Joci cu Kooli', h('small', {}, cursa ? 'Cine răspunde corect primul ia punctul' : 'Fiecare răspuns corect e un punct'))),
     card(
-      h('div', { class: 'f-kooli-intro' }, h('img', { src: KOOLI_POZA, alt: 'Kooli' }), h('p', {}, calm
-        ? `Hai, ${c.first_name}, să ne jucăm! Răspundem amândoi la aceleași ${KOOLI_N} întrebări. Tu alegi primul, fără grabă, apoi spun și eu. Fiecare răspuns corect e un punct!`
-        : `Hai, ${c.first_name}, să vedem cine e mai rapid! Răspundem amândoi la aceleași ${KOOLI_N} întrebări. Dacă răspunzi corect înaintea mea, punctul e al tău!`)),
+      h('p', { class: 'f-mic' }, 'Cum vrei să jucăm?'), moduri,
+      // copilul fără cronometru poate alege și cursa; doar îi spunem blând ce e mai ușor
+      faraTimp(c) ? h('p', { class: 'f-mic f-centru' }, 'Fără grabă e mai ușor de gândit 🙂') : null),
+    card(
+      h('div', { class: 'f-kooli-intro' }, h('img', { src: KOOLI_POZA, alt: 'Kooli' }), h('p', {}, cursa
+        ? `Hai, ${c.first_name}, să vedem cine e mai rapid! Răspundem amândoi la aceleași ${KOOLI_N} întrebări. Dacă răspunzi corect înaintea mea, punctul e al tău!`
+        : `Hai, ${c.first_name}, să ne jucăm! Răspundem amândoi la aceleași ${KOOLI_N} întrebări. Tu alegi primul, fără grabă, apoi spun și eu. Fiecare răspuns corect e un punct!`)),
       h('div', { class: 'f-joaca' }, KOOLI_NIVELE.map((n) => h('button', { class: `f-joaca-opt kooli-${n.id} ${n === recomandat ? 'recomandat' : ''}`, onclick: () => joacaCuKooli(c, n) },
         h('span', { class: 'ic' }, n.ic), h('b', {}, n.nume), h('small', {}, n.desc),
         v[n.id] ? h('small', { class: 'f-kooli-batut' }, `🏆 L-ai bătut ${v[n.id] === 1 ? 'o dată' : v[n.id] === 2 ? 'de două ori' : `de ${v[n.id]} ori`}`) : n === recomandat ? h('small', { class: 'f-kooli-batut' }, '👉 Încearcă aici!') : null))),
     ),
   );
-  if (!calm && !Kooli.citesteSingur(c)) Kooli.spuneText('Hai să vedem cine e mai rapid! Alege cât de tare să joc: începător, isteț sau campion.').catch(() => {});
 }
 
 async function joacaCuKooli(c, niv) {
@@ -2446,20 +2467,20 @@ async function joacaCuKooli(c, niv) {
   incarcaMotor().catch(() => {});
   const ceas = cronometruJoc(c, d.ramas, () => gataPeAzi(c), { tura: true });
   const citimNoi = !Kooli.citesteSingur(c);
-  // fără cronometru (A3): copilul răspunde primul, în ritmul lui; Kooli își spune răspunsul abia după el
+  // implicit fără cursă (B3): copilul răspunde primul, în ritmul lui; Kooli își spune răspunsul abia după el
   // (după o pauză lungă doar anunță că a ales, fără să-l arate). Fiecare răspuns corect e un punct.
-  const calm = faraTimp(c);
+  // Dacă și-a ales „cursa”: cine răspunde corect primul ia punctul (Kooli răspunde după timpii nivelului).
+  const cursa = modKooli(c) === 'cursa';
   const scor = [0, 0]; // [copilul, Kooli]
-  const timp = [0, 0];
   let i = 0;
   const pas = () => {
-    if (i >= d.intrebari.length) return (ceas.opreste(), joacaKooliFinal(c, niv, scor, timp, d));
+    if (i >= d.intrebari.length) return (ceas.opreste(), joacaKooliFinal(c, niv, scor, d, cursa));
     const q = d.intrebari[i];
     let gata = false;
-    let kooliGresit = -1;
     let ceasKooli = null;
     let ceasLimita = null;
-    const start = Date.now();
+    let kooliGresit = -1;
+    const bara = cursa ? h('div', { class: 'f-timp' }, h('span', {})) : null;
     const tabela = h('div', { class: 'f-joaca-tabela' },
       h('div', { class: 'jucator' }, avatar(c, 36), h('span', { class: 'cine' }, c.first_name), h('b', {}, scor[0])),
       h('div', { class: 'vs' }, `${i + 1}/${d.intrebari.length}`),
@@ -2467,8 +2488,14 @@ async function joacaCuKooli(c, niv) {
     const gand = h('div', { class: 'f-kooli-gand' }, h('img', { src: KOOLI_POZA, alt: '' }), h('span', {}, citimNoi ? '👂 Ascultă întrebarea…' : ['Mă gândesc', h('i', { class: 'puncte' }, '...')]));
     const kooliZice = (text, fel = '') => {
       gand.className = `f-kooli-gand ${fel}`;
-      gand.lastChild.replaceChildren(text);
+      gand.lastChild.replaceChildren(...[].concat(text)); // text sau listă (text + puncte animate)
     };
+    const punct = (k) => {
+      scor[k]++;
+      tabela.children[k === 0 ? 0 : 2].classList.add('punct');
+      tabela.children[k === 0 ? 0 : 2].querySelector('b').textContent = scor[k];
+    };
+    // ---- cursa: Kooli răspunde singur după timpii nivelului; dacă greșește, copilul mai are o șansă ----
     const inchide = (castigator) => {
       gata = true;
       clearTimeout(ceasKooli);
@@ -2476,15 +2503,10 @@ async function joacaCuKooli(c, niv) {
       Kooli.cititor.opreste();
       variante.forEach((b) => (b.disabled = true));
       variante[q.corect]?.classList.add('bine');
-      if (castigator != null) {
-        scor[castigator]++;
-        timp[castigator] += (Date.now() - start) / 1000;
-        tabela.children[castigator === 0 ? 0 : 2].classList.add('punct');
-        tabela.children[castigator === 0 ? 0 : 2].querySelector('b').textContent = scor[castigator];
-      }
+      if (bara) bara.firstChild.style.animationPlayState = 'paused';
+      if (castigator != null) punct(castigator);
       setTimeout(() => nod.isConnected && (i++, pas()), castigator === 0 ? 1300 : 2100);
     };
-    // Kooli răspunde (cu probabilitatea nivelului; nu alege din nou o variantă greșită deja)
     const raspundeKooli = () => {
       if (gata) return;
       const altele = q.choices.map((_, k) => k).filter((k) => k !== q.corect && !variante[k].classList.contains('rau'));
@@ -2498,56 +2520,23 @@ async function joacaCuKooli(c, niv) {
         kooliGresit = ales;
         variante[ales].classList.add('rau');
         variante[ales].disabled = true;
-        kooliZice(h('b', {}, `Hopa, am greșit! Acum e rândul tău! 🙈`), 'gresit');
+        kooliZice(h('b', {}, 'Hopa, am greșit! Acum e rândul tău! 🙈'), 'gresit');
       }
     };
-    const punct = (k) => {
-      scor[k]++;
-      tabela.children[k === 0 ? 0 : 2].classList.add('punct');
-      tabela.children[k === 0 ? 0 : 2].querySelector('b').textContent = scor[k];
-    };
-    const pornesteKooli = () => {
-      if (gata) return;
-      if (calm) {
-        kooliZice('Răspunde liniștit, nu ne grăbim! Apoi spun și eu. 🙂');
-        ceasKooli = setTimeout(() => !gata && kooliZice('Eu am ales! Aștept să alegi și tu, cât ai nevoie. 😊'), 40000);
-        return;
-      }
+    const pornesteCursa = () => {
       kooliZice(['Mă gândesc', h('i', { class: 'puncte' }, '...')]);
       const [a, b] = niv.sec;
+      const limita = SEC_JOACA + 5;
+      bara.firstChild.style.animation = `f-golire ${limita}s linear forwards`;
       ceasKooli = setTimeout(raspundeKooli, (a + Math.random() * (b - a)) * 1000);
       ceasLimita = setTimeout(() => {
         if (gata) return;
         kooliZice('Timpul a trecut! Nimeni nu ia punctul.', 'gresit');
         inchide(null);
-      }, (SEC_JOACA + 5) * 1000);
+      }, limita * 1000);
     };
-    const alegeCalm = (n, btn) => {
-      gata = true;
-      clearTimeout(ceasKooli);
-      Kooli.cititor.opreste();
-      variante.forEach((b) => (b.disabled = true));
-      const ok = n === q.corect;
-      window.Joc?.sunet?.[ok ? 'ok' : 'gresit']?.();
-      if (!ok) btn.classList.add('rau');
-      kooliZice(['Acum spun și eu', h('i', { class: 'puncte' }, '...')]);
-      setTimeout(() => {
-        if (!nod.isConnected) return;
-        const altele = q.choices.map((_, k) => k).filter((k) => k !== q.corect);
-        const ales = Math.random() < niv.corect || !altele.length ? q.corect : altele[Math.floor(Math.random() * altele.length)];
-        const kOk = ales === q.corect;
-        variante[ales].classList.add('kooli-ales');
-        variante[q.corect]?.classList.add('bine');
-        if (ok) punct(0);
-        if (kOk) punct(1);
-        const eu = q.choices[ales];
-        kooliZice(h('b', {}, ok && kOk ? `Și eu am zis: ${eu}! Câte un punct pentru fiecare! 🤝` : ok ? `Eu am zis: ${eu}. Tu ai știut! Bravo! 👏` : kOk ? `Eu am zis: ${eu}. Data viitoare o știi și tu! 💪` : 'Am greșit amândoi! Uite răspunsul corect. 🤝'), ok ? 'pierde' : kOk ? 'castiga' : 'gresit');
-        setTimeout(() => nod.isConnected && (i++, pas()), 2300);
-      }, 1100);
-    };
-    const alege = (n, btn) => {
-      if (gata || n === kooliGresit) return;
-      if (calm) return alegeCalm(n, btn);
+    const alegeCursa = (n, btn) => {
+      if (n === kooliGresit) return;
       if (n === q.corect) {
         window.Joc?.sunet?.ok?.();
         kooliZice(h('b', {}, kooliGresit >= 0 ? 'Bravo, tu ai știut! 👏' : 'Ai fost mai rapid ca mine! 😮'), 'pierde');
@@ -2575,16 +2564,47 @@ async function joacaCuKooli(c, niv) {
         }
       }, 1200);
     };
+    const pornesteKooli = () => {
+      if (gata) return;
+      if (cursa) return pornesteCursa();
+      kooliZice('Răspunde liniștit, nu ne grăbim! Apoi spun și eu. 🙂');
+      ceasKooli = setTimeout(() => !gata && kooliZice('Eu am ales! Aștept să alegi și tu, cât ai nevoie. 😊'), 40000);
+    };
+    const alege = (n, btn) => {
+      if (gata) return;
+      if (cursa) return alegeCursa(n, btn);
+      gata = true;
+      clearTimeout(ceasKooli);
+      Kooli.cititor.opreste();
+      variante.forEach((b) => (b.disabled = true));
+      const ok = n === q.corect;
+      window.Joc?.sunet?.[ok ? 'ok' : 'gresit']?.();
+      if (!ok) btn.classList.add('rau');
+      kooliZice(['Acum spun și eu', h('i', { class: 'puncte' }, '...')]);
+      setTimeout(() => {
+        if (!nod.isConnected) return;
+        const altele = q.choices.map((_, k) => k).filter((k) => k !== q.corect);
+        const ales = Math.random() < niv.corect || !altele.length ? q.corect : altele[Math.floor(Math.random() * altele.length)];
+        const kOk = ales === q.corect;
+        variante[ales].classList.add('kooli-ales');
+        variante[q.corect]?.classList.add('bine');
+        if (ok) punct(0);
+        if (kOk) punct(1);
+        const eu = q.choices[ales];
+        kooliZice(h('b', {}, ok && kOk ? `Și eu am zis: ${eu}! Câte un punct pentru fiecare! 🤝` : ok ? `Eu am zis: ${eu}. Tu ai știut! Bravo! 👏` : kOk ? `Eu am zis: ${eu}. Data viitoare o știi și tu! 💪` : 'Am greșit amândoi! Uite răspunsul corect. 🤝'), ok ? 'pierde' : kOk ? 'castiga' : 'gresit');
+        setTimeout(() => nod.isConnected && (i++, pas()), 2300);
+      }, 1100);
+    };
     const variante = q.choices.map((v, n) => h('button', { class: 'f-varianta', onclick: (e) => alege(n, e.currentTarget) }, v));
     const sus = [h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Ieși', onclick: () => ((gata = true), clearTimeout(ceasKooli), clearTimeout(ceasLimita), ceas.opreste(), Kooli.cititor.opreste(), joacaKooliNivel(c)) }, '←'),
       h('div', { class: 'nume' }, `🤖 ${niv.ic} ${niv.nume}`, h('small', {}, `${d.domeniu.icon} ${d.domeniu.nume}`)), h('div', { class: 'dreapta' }, ceas.pill)), tabela];
     const ex = { subject: q.subject, visual: q.rostit ? null : q.visual, prompt: q.rostit || q.prompt, choices: q.choices || [] };
     const buton = h('button', { class: 'f-citeste', type: 'button', title: 'Kooli citește întrebarea', 'aria-label': 'Kooli citește întrebarea', onclick: (e) => (e.stopPropagation(), Kooli.cititor.citeste(ex, nod)) }, '🔊');
-    const nod = card(gand, buton, etichetaLectie(q), q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), butonSunet(q),
+    const nod = card(bara, gand, buton, etichetaLectie(q), q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), butonSunet(q),
       h('div', { class: `f-variante ${q.choices.length > 2 && q.choices.every((x) => String(x).length <= 28) ? 'doua' : ''}` }, variante));
     pagina(...sus, nod);
     if (citimNoi) {
-      // Kooli începe să se gândească abia după ce a terminat de citit (altfel n-ar fi corect)
+      // întâi Kooli citește întrebarea, apoi pornește (la cursă, abia atunci începe să se gândească: altfel n-ar fi corect)
       setTimeout(() => {
         if (gata || !nod.isConnected) return;
         Promise.race([Kooli.cititor.citeste(ex, nod), new Promise((ok) => setTimeout(ok, 25000))]).catch(() => {}).then(() => nod.isConnected && pornesteKooli());
@@ -2593,7 +2613,7 @@ async function joacaCuKooli(c, niv) {
   };
   pas();
 }
-function joacaKooliFinal(c, niv, scor, timp, d) {
+function joacaKooliFinal(c, niv, scor, d, cursa = false) {
   const [a, b] = scor;
   const castiga = a !== b ? (a > b ? 0 : 1) : -1;
   if (castiga === 0) {
@@ -2603,9 +2623,9 @@ function joacaKooliFinal(c, niv, scor, timp, d) {
   }
   const urm = KOOLI_NIVELE[KOOLI_NIVELE.indexOf(niv) + 1];
   const [ic, titlu, sub] = castiga === 0
-    ? ['🏆', `L-ai bătut pe Kooli, ${c.first_name}!`, urm ? `${faraTimp(c) ? 'Ai știut mai multe răspunsuri decât' : 'Ești mai rapid ca'} ${niv.nume}! Încearcă acum ${urm.nume} ${urm.ic}!` : 'L-ai bătut chiar pe Kooli campion! Ești un adevărat campion!']
+    ? ['🏆', `L-ai bătut pe Kooli, ${c.first_name}!`, urm ? `${cursa ? 'Ai fost mai rapid ca' : 'Ai știut mai multe răspunsuri decât'} ${niv.nume}! Încearcă acum ${urm.nume} ${urm.ic}!` : 'L-ai bătut chiar pe Kooli campion! Ești un adevărat campion!']
     : castiga === 1
-      ? ['🤖', 'Kooli a câștigat de data asta!', faraTimp(c) ? 'Mai încearcă: cu fiecare joc știi tot mai multe! 💪' : 'Mai încearcă: cu fiecare joc devii tot mai rapid! 💪']
+      ? ['🤖', 'Kooli a câștigat de data asta!', 'Mai încearcă: cu fiecare joc știi tot mai multe! 💪']
       : ['🤝', 'Egalitate!', 'Sunteți la fel de buni! Cine câștigă revanșa?'];
   pagina(card(
     h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, ic), h('h1', {}, titlu), h('p', { class: 'f-sub' }, sub),
