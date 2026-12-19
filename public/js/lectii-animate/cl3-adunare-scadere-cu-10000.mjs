@@ -7,7 +7,7 @@ export const CAPITOLE = ['Pornim', 'Adunăm', 'Scădem', 'Cu zerouri', 'Regula']
 // calculul în coloană, cu mii (M), sute (S), zeci (Z) și unități (U)
 // sus = cifrele mici scrise deasupra (ce mutăm sau ce rămâne după ce desfacem); tai = cifrele de sus tăiate; r = rezultatul; lum = coloana luminată
 const svg = (corp, w, h) => `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">${corp}</svg>`)}`;
-const LINIE = svg('<rect width="100" height="6" rx="3" fill="#ffffff"/>', 100, 6);
+const LINIE = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 6" preserveAspectRatio="none"><rect width="100" height="6" rx="3" fill="#ffffff"/></svg>')}`; // se întinde pe toată lățimea
 const P = ['m', 's', 'z', 'u'];
 const X = { m: 100, s: 160, z: 220, u: 280 };
 const CUL = { m: '#86efac', s: '#f9a8d4', z: '#93c5fd', u: '#fde68a' };

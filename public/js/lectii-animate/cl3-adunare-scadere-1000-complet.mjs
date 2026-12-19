@@ -11,7 +11,7 @@ export const CAPITOLE = ['Pornim', 'Descoperim', 'Exersăm împreună', 'Capcane
 // calculul în coloană, cu sute (S), zeci (Z) și unități (U); zerourile din fața numărului nu se scriu
 // sus = cifrele mici scrise deasupra (ce mutăm sau ce rămâne după ce desfacem); tai = cifrele de sus tăiate; r = rezultatul; lum = coloana luminată
 const svg = (corp, w, h) => `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">${corp}</svg>`)}`;
-const LINIE = svg('<rect width="100" height="6" rx="3" fill="#ffffff"/>', 100, 6);
+const LINIE = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 6" preserveAspectRatio="none"><rect width="100" height="6" rx="3" fill="#ffffff"/></svg>')}`; // se întinde pe toată lățimea
 const P = ['s', 'z', 'u'];
 const X = { s: 120, z: 180, u: 240 };
 const CUL = { s: '#f9a8d4', z: '#93c5fd', u: '#fde68a' };

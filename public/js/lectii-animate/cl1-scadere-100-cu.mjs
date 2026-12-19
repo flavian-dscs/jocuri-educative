@@ -16,7 +16,7 @@ const DESFACUT = [...ZECI(4), ...unitati12()];
 
 // calculul în coloană; „susZ”/„susU” = cifrele mici scrise deasupra, după ce mutăm o zece
 const svg = (corp, w, h) => `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">${corp}</svg>`)}`;
-const LINIE = svg('<rect width="100" height="6" rx="3" fill="#ffffff"/>', 100, 6);
+const LINIE = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 6" preserveAspectRatio="none"><rect width="100" height="6" rx="3" fill="#ffffff"/></svg>')}`; // se întinde pe toată lățimea
 const ZX = 150, UX = 210;
 const cif = (k, v, x, y, alt = {}) => ({ k, w: String(v), m: 52, x, y, ...alt });
 const coloana = (a, b, { ru = null, rz = null, mutat = false, lumU = false, lumZ = false } = {}) => [

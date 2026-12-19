@@ -2535,8 +2535,10 @@
       {
        "id": "4-matematica-numar-necunoscut",
        "titlu": "Aflarea numărului necunoscut: mersul invers și metoda balanței",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-numar-necunoscut"
+       ]
       }
      ]
     },
@@ -2547,7 +2549,7 @@
       {
        "id": "4-matematica-inmultire-impartire-10-100-1000",
        "titlu": "Înmulțirea și împărțirea cu 10, 100, 1 000",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-inmultire-impartire-10-100-1000"
        ]
@@ -2555,7 +2557,7 @@
       {
        "id": "4-matematica-inmultire-cu-o-cifra",
        "titlu": "Înmulțirea unui număr mai mic decât 1 000 000 cu un număr de o cifră",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-inmultire-cu-o-cifra"
        ]
@@ -2571,14 +2573,18 @@
       {
        "id": "4-matematica-inmultire-trei-cifre",
        "titlu": "Înmulțirea când factorii au trei cifre",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-inmultire-trei-cifre"
+       ]
       },
       {
        "id": "4-matematica-proprietati-inmultire",
        "titlu": "Proprietățile înmulțirii și produsul mai multor factori",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-proprietati-inmultire"
+       ]
       }
      ]
     },
@@ -2595,8 +2601,10 @@
       {
        "id": "4-matematica-impartire-cu-rest",
        "titlu": "Împărțirea cu rest și proba împărțirii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-impartire-cu-rest"
+       ]
       },
       {
        "id": "4-matematica-impartire-doua-cifre",
@@ -2613,8 +2621,10 @@
       {
        "id": "4-matematica-ordinea-operatiilor-paranteze",
        "titlu": "Ordinea efectuării operațiilor: paranteze rotunde și pătrate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-ordinea-operatiilor"
+       ]
       },
       {
        "id": "4-matematica-metoda-figurativa",
@@ -2806,8 +2816,8 @@
     }
    ],
    "total": 46,
-   "gata": 8,
-   "lucru": 4
+   "gata": 10,
+   "lucru": 7
   },
   {
    "clasa": 0,

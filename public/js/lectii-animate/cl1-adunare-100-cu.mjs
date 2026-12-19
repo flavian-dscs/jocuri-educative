@@ -28,7 +28,7 @@ const DUPA_MUTARE = [
 
 // calculul în coloană: zecile sub zeci, unitățile sub unități; „sus” = zecea mutată, scrisă mică deasupra zecilor
 const svg = (corp, w, h) => `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">${corp}</svg>`)}`;
-const LINIE = svg('<rect width="100" height="6" rx="3" fill="#ffffff"/>', 100, 6);
+const LINIE = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 6" preserveAspectRatio="none"><rect width="100" height="6" rx="3" fill="#ffffff"/></svg>')}`; // se întinde pe toată lățimea
 const ZX = 150, UX = 205;
 const cif = (k, v, x, y, alt = {}) => ({ k, w: String(v), m: 52, x, y, ...alt });
 const coloana = (a, b, { ru = null, rz = null, sus = false, lumU = false, lumZ = false } = {}) => [

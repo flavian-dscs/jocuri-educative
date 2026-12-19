@@ -10,7 +10,7 @@ export const CAPITOLE = ['Pornim', 'Descoperim', 'Exersăm împreună', 'Capcane
 // calculul în coloană, cu sute (S), zeci (Z) și unități (U); cifrele din fața numărului (zerourile) nu se scriu.
 // sus = cifrele noi, scrise mic deasupra după ce desfacem ({ z: 4, u: 12 }); tai = cifrele de sus tăiate; r = rezultatul; lum = coloana luminată
 const svg = (corp, w, h) => `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">${corp}</svg>`)}`;
-const LINIE = svg('<rect width="100" height="6" rx="3" fill="#ffffff"/>', 100, 6);
+const LINIE = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 6" preserveAspectRatio="none"><rect width="100" height="6" rx="3" fill="#ffffff"/></svg>')}`; // se întinde pe toată lățimea
 const X = { s: 120, z: 180, u: 240 };
 const LOC = { s: 100, z: 10, u: 1 };
 const cif = (k, v, x, y, alt = {}) => ({ k, w: String(v), m: 52, x, y, ...alt });

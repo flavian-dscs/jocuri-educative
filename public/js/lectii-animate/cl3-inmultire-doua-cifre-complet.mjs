@@ -25,7 +25,7 @@ const gradina = (patru) => ({ k: 'grad', img: GRADINA(patru), m: 410, h: 232, x:
 
 // înmulțirea în coloană: a × b, cu primul produs parțial (a × unitățile lui b), al doilea (a × zecile lui b) și totalul
 const XC = [450, 395, 340]; // unități, zeci, sute
-const LINIE = svg('<rect x="0" y="3" width="100" height="4" rx="2" fill="#fde68a"/>', 100, 10);
+const LINIE = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 10" preserveAspectRatio="none"><rect x="0" y="3" width="100" height="4" rx="2" fill="#fde68a"/></svg>')}`; // se întinde pe toată lățimea
 const cifre = (k, nr, y, alt = {}) => String(nr).split('').reverse().map((d, i) => ({ k: `${k}${i}`, w: d, m: 40, x: XC[i], y, ...alt }));
 const coloana = (p, a, b, pasi = 0) => {
   const u = b % 10, z = b - u;

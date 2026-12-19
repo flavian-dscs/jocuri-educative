@@ -8,7 +8,7 @@ export const CAPITOLE = ['Pornim', 'Pe clase', 'În coloană', 'Încearcă tu', 
 // calculul în coloană, cu șase coloane: clasa miilor (SM, ZM, UM, albastru) și clasa unităților (S, Z, U, verde)
 // nums = numerele scrise unul sub altul; r = cifrele rezultatului ({ u, z, s, um, zm, sm }); lum = coloana luminată; rTai = cifre tăiate
 const svg = (corp, w, h) => `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">${corp}</svg>`)}`;
-const LINIE = svg('<rect width="100" height="6" rx="3" fill="#ffffff"/>', 100, 6);
+const LINIE = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 6" preserveAspectRatio="none"><rect width="100" height="6" rx="3" fill="#ffffff"/></svg>')}`; // se întinde pe toată lățimea
 const P = ['sm', 'zm', 'um', 's', 'z', 'u'];
 const X = { sm: 70, zm: 120, um: 170, s: 240, z: 290, u: 340 };
 const CUL = { sm: '#93c5fd', zm: '#93c5fd', um: '#93c5fd', s: '#86efac', z: '#86efac', u: '#86efac' };
