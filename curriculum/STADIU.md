@@ -675,9 +675,9 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Comunicăm politicos**
 
-- [x] Mă prezint și îl prezint pe colegul meu <sub>`2-romana-ne-prezentam-prezentam-pe-cineva`</sub> → 🎬 `cl2-ne-prezentam`
-- [x] Cerem și dăm informații <sub>`2-romana-cerem-dam-informatii`</sub> → 🎬 `cl2-cerem-informatii`
-- [x] Părerea mea: formulăm o idee, o opinie, o solicitare <sub>`2-romana-parerea-mea`</sub> → 🎬 `cl2-parerea-mea`
+- [x] Mă prezint și îl prezint pe colegul meu <sub>`2-romana-ne-prezentam-prezentam-pe-cineva`</sub> → 🎬 `cl2-ne-prezentam` 🚀
+- [x] Cerem și dăm informații <sub>`2-romana-cerem-dam-informatii`</sub> → 🎬 `cl2-cerem-informatii` 🚀
+- [x] Părerea mea: formulăm o idee, o opinie, o solicitare <sub>`2-romana-parerea-mea`</sub> → 🎬 `cl2-parerea-mea` 🚀
 - [x] Cuvintele politeții: salutul, cererea, respectarea opiniei celuilalt <sub>`2-romana-politetea-verbala`</sub> → 🎬 `cl2-politetea-verbala`
 - [x] Dialogul: cum îl începem, îl continuăm și îl încheiem <sub>`2-romana-dialogul-incepe-continua-incheie`</sub> → 🎬 `cl2-dialogul`
 - [x] Dialog: mediul înconjurător, curățenia în clasă și acasă <sub>`2-romana-dialog-mediu-igiena`</sub> → 🎬 `cl2-dialog-mediu-igiena`
@@ -697,10 +697,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Sunetele limbii române: vocale și consoane <sub>`2-romana-vocale-consoane`</sub> → 🎬 `cl1-vocale`
 - [x] Alfabetul și ordinea alfabetică <sub>`2-romana-alfabetul-ordinea-alfabetica`</sub> → 🎬 `cl2-ordinea-alfabetica`
-- [x] Despărțirea cuvintelor în silabe la capăt de rând <sub>`2-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl2-despartire-silabe`
+- [x] Despărțirea cuvintelor în silabe la capăt de rând <sub>`2-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl2-despartire-silabe` 🚀
 - [x] Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte <sub>`2-romana-jocuri-cu-cuvinte`</sub> → 🎬 `cl2-jocuri-cu-cuvinte`
 - [x] Propoziția crescătoare: adăugăm, scoatem, mutăm cuvinte <sub>`2-romana-propozitia-creste`</sub> → 🎬 `cl2-propozitia-creste`
-- [x] Cuvinte cu sens asemănător <sub>`2-romana-sens-asemanator`</sub> → 🎬 `cl2-sinonime`
+- [x] Cuvinte cu sens asemănător <sub>`2-romana-sens-asemanator`</sub> → 🎬 `cl2-sinonime` 🚀
 - [x] Cuvinte cu sens opus <sub>`2-romana-sens-opus`</sub> → 🎬 `romana-antonime`
 - [x] Cuvinte care se scriu la fel, dar înseamnă altceva <sub>`2-romana-aceeasi-forma`</sub> → 🎬 `cl2-aceeasi-forma`
 
@@ -723,7 +723,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] â sau î? <sub>`2-romana-a-i-din`</sub> → 🎬 `cl2-a-sau-i`
 - [x] Litera x: cs sau gz <sub>`2-romana-litera-x`</sub> → 🎬 `cl2-litera-x`
 - [x] într-un, într-o, dintr-un, dintr-o <sub>`2-romana-intr-un-dintr-un`</sub> → 🎬 `cl2-intr-un-dintr-un`
-- [x] sa sau s-a? sau sau s-au? <sub>`2-romana-sa-s-a-sau-s-au`</sub> → 🎬 `cl2-ortograme`
+- [x] sa sau s-a? sau sau s-au? <sub>`2-romana-sa-s-a-sau-s-au`</sub> → 🎬 `cl2-ortograme` 🚀
 - [x] Semnul exclamării <sub>`2-romana-semnul-exclamarii`</sub> → 🎬 `cl2-semnul-exclamarii`
 - [x] Virgula: când chemăm pe cineva și când enumerăm <sub>`2-romana-virgula`</sub> → 🎬 `cl2-virgula`
 - [x] Două puncte <sub>`2-romana-doua-puncte`</sub> → 🎬 `cl2-doua-puncte`
@@ -750,7 +750,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Numerele de trei cifre: sute, zeci, unități <sub>`2-matematica-numere-trei-cifre`</sub> → 🎬 `cl2-numere-trei-cifre`
 - [x] Comparăm numerele până la 1000 <sub>`2-matematica-comparare-0-1000`</sub> → 🎬 `cl2-comparare-1000`
 - [x] Ordonăm numerele până la 1000; axa numerelor <sub>`2-matematica-ordonare-0-1000`</sub> → 🎬 `cl2-ordonare-1000`
-- [x] Numere pare și impare până la 1000 <sub>`2-matematica-pare-impare`</sub> → 🎬 `cl2-pare-impare`
+- [x] Numere pare și impare până la 1000 <sub>`2-matematica-pare-impare`</sub> → 🎬 `cl2-pare-impare` 🚀
 - [x] Rotunjim la zeci și la sute; estimăm rezultatul <sub>`2-matematica-rotunjire-zeci-sute`</sub> → 🎬 `cl2-rotunjire-zeci-sute`
 
 **Adunarea și scăderea în concentrul 0–1000**
@@ -760,19 +760,19 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Scăderea până la 1000, fără trecere peste ordin <sub>`2-matematica-scadere-0-1000-fara`</sub> → 🎬 `cl2-scadere-1000-fara`
 - [x] Adunarea până la 1000, cu trecere peste ordin <sub>`2-matematica-adunare-0-1000-cu`</sub> → 🎬 `cl2-adunare-1000-cu`
 - [x] Scăderea până la 1000, cu trecere peste ordin <sub>`2-matematica-scadere-0-1000-cu`</sub> → 🎬 `cl2-scadere-1000-cu`
-- [x] Aflăm termenul necunoscut <sub>`2-matematica-termen-necunoscut`</sub> → 🎬 `cl2-termen-necunoscut`
+- [x] Aflăm termenul necunoscut <sub>`2-matematica-termen-necunoscut`</sub> → 🎬 `cl2-termen-necunoscut` 🚀
 
 **Înmulțirea și împărțirea în concentrul 0–100**
 
-- [x] Înmulțirea ca adunare repetată: factori și produs <sub>`2-matematica-inmultirea-adunare-repetata`</sub> → 🎬 `cl2-inmultirea`
+- [x] Înmulțirea ca adunare repetată: factori și produs <sub>`2-matematica-inmultirea-adunare-repetata`</sub> → 🎬 `cl2-inmultirea` 🚀
 - [x] Înmulțirea: schimbăm ordinea factorilor; înmulțim cu 1 și cu 0 <sub>`2-matematica-proprietati-inmultire`</sub> → 🎬 `cl2-proprietati-inmultire`
 - [x] Înmulțirea cu 2 și cu 3 <sub>`2-matematica-inmultire-2-3`</sub> → 🎬 `cl2-inmultire-2-3`
 - [x] Înmulțirea cu 4 și cu 5 <sub>`2-matematica-inmultire-4-5`</sub> → 🎬 `cl2-inmultire-4-5`
 - [x] Înmulțirea cu 6 și cu 7 <sub>`2-matematica-inmultire-6-7`</sub> → 🎬 `cl2-inmultire-6-7`
 - [x] Înmulțirea cu 8, cu 9 și cu 10 <sub>`2-matematica-inmultire-8-9-10`</sub> → 🎬 `cl2-inmultire-8-9-10`
-- [x] Împărțirea: împărțim în părți egale (scăderi repetate) <sub>`2-matematica-impartirea-parti-egale`</sub> → 🎬 `cl2-impartire`
+- [x] Împărțirea: împărțim în părți egale (scăderi repetate) <sub>`2-matematica-impartirea-parti-egale`</sub> → 🎬 `cl2-impartire` 🚀
 - [x] Împărțim folosind tabla înmulțirii <sub>`2-matematica-impartirea-cu-inmultirea`</sub> → 🎬 `cl2-impartirea-tabla`
-- [x] Proba înmulțirii și proba împărțirii <sub>`2-matematica-proba-inmultirii-impartirii`</sub> → 🎬 `cl2-impartire`
+- [x] Proba înmulțirii și proba împărțirii <sub>`2-matematica-proba-inmultirii-impartirii`</sub> → 🎬 `cl2-impartire` 🚀
 - [x] Ordinea efectuării operațiilor <sub>`2-matematica-ordinea-operatiilor`</sub> → 🎬 `cl2-ordinea-operatiilor`
 - [x] Jumătatea și sfertul: ½ și ¼; dublul <sub>`2-matematica-jumatate-sfert`</sub> → 🎬 `cl2-jumatate-sfert`
 - [x] Fracții echivalente: ½ = 2/4 <sub>`2-matematica-fractii-echivalente`</sub> → 🎬 `cl2-fractii-echivalente`
@@ -787,7 +787,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Unde se află? Rânduri, coloane și repere <sub>`2-matematica-localizare-rand-coloana`</sub> → 🎬 `cl2-rand-coloana`
 - [x] Figurile plane, semicercul și axa de simetrie <sub>`2-matematica-figuri-semicerc-simetrie`</sub> → 🎬 `cl2-figuri-simetrie`
-- [x] Cub, cuboid, cilindru, sferă, con: le construim din desfășurare <sub>`2-matematica-corpuri-desfasurare`</sub> → 🎬 `cl2-corpuri`
+- [x] Cub, cuboid, cilindru, sferă, con: le construim din desfășurare <sub>`2-matematica-corpuri-desfasurare`</sub> → 🎬 `cl2-corpuri` 🚀
 
 **Măsurări**
 

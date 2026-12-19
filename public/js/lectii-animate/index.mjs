@@ -108,6 +108,18 @@ export const LISTA = [
 // Lecțiile (de la clasa a II-a în sus) care au și varianta Completă: `<id>-complet.mjs`, mai pe larg,
 // cu întrebări simple și mai grele. Varianta De bază rămâne lecția din LISTA (id-ul public al lecției).
 export const COMPLETE = [
+  'cl2-inmultirea',
+  'cl2-pare-impare',
+  'cl2-sinonime',
+  'cl2-parti-vorbire',
+  'cl2-impartire',
+  'cl2-termen-necunoscut',
+  'cl2-corpuri',
+  'cl2-despartire-silabe',
+  'cl2-ortograme',
+  'cl2-ne-prezentam',
+  'cl2-cerem-informatii',
+  'cl2-parerea-mea',
   'cl3-substantivul',
   'cl3-verbul',
   'cl3-fractii',
