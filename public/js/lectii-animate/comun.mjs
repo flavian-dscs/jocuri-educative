@@ -113,8 +113,8 @@ export function variantaRostita(v) {
 // Cartonașul de recapitulare („Ține minte”) îl citește și profesorul, rând cu rând, pentru cei care nu citesc încă.
 // Cum se spune un rând: semnele în cuvinte, numerele în cuvinte, la genul potrivit („2 zeci” → „două zeci”).
 // Unde regula generală nu se potrivește, rostirea e scrisă de mână în ROSTIRI_CARD.
-const FEMININ = /^(zece|zeci|unități|unitate|fețe|față|laturi|latură|colțuri|luni|lună|planete|piese|pătrate|părți|parte|cifre|cifră|litere|literă|sute|sută|bătăi|bătaie|ore|oră|mere|bile|grupuri|zile|zi|silabe|silabă|bancnote|monede|monedă)(?!\p{L})/iu;
-const MASCULIN = /^(lei|leu|pioni|pion|ani|an|metri|centimetri)(?!\p{L})/iu;
+const FEMININ = /^(zece|zeci|unități|unitate|fețe|față|laturi|latură|colțuri|luni|lună|planete|piese|pătrate|părți|parte|cifre|cifră|litere|literă|sute|sută|bătăi|bătaie|ore|oră|mere|bile|grupuri|zile|zi|silabe|silabă|bancnote|monede|monedă|minute|secunde|secundă|săptămâni|săptămână|pagini|pagină|grame|kilograme|puncte|cuvinte|case|casă|cărți|carte|flori|floare|mașini|mașină|propoziții|propoziție|persoane|persoană|picioare|ouă|creioane|bomboane|bucăți|bucată|felii|felie|linguri|lingură|lingurițe|linguriță|găini|găină|pisici|pisică|fete|fată|rațe|rață|vaci|vacă|oi|oaie|capre|capră)(?!\p{L})/iu;
+const MASCULIN = /^(lei|leu|pioni|pion|ani|an|metri|metru|centimetri|centimetru|milimetri|milimetru|kilometri|kilometru|litri|litru|mililitri|mililitru|minut|gram|kilogram|copii|copil|băieți|băiat|câini|câine|pești|pește|elevi|elev|frați|frate|pomi|pom|nori|nor|cai|cal|iepuri|iepure|urși|urs|lupi|lup|pui|ou|punct|cuvânt|creion|măr)(?!\p{L})/iu;
 const ROSTIRI_CARD = {
   '1/2 = doime, 1/3 = treime, 1/4 = pătrime (sfert).': 'O doime, o treime, o pătrime, adică un sfert.',
   'Pătrat: P = 4 × latura.': 'La pătrat, perimetrul este de patru ori latura.',
