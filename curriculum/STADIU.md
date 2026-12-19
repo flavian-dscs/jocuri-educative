@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**688 din 1308 lecții din programă au lecție animată publicată (53%).**
+**694 din 1308 lecții din programă au lecție animată publicată (53%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -12,8 +12,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
-| Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [0/35](#clasa-a-iv-a-limba-si-literatura-romana) | 41/76 |
-| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [0/46](#clasa-a-iv-a-matematica) | 43/89 |
+| Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [4/35](#clasa-a-iv-a-limba-si-literatura-romana) | 45/76 |
+| Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [2/46](#clasa-a-iv-a-matematica) | 45/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 21/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
@@ -1394,14 +1394,14 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Limba și literatura română
 
-0/35 gata · 1 în lucru · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
+4/35 gata · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
 
 **Citim și ascultăm cu atenție**
 
-- [ ] Ce se va întâmpla mai departe? Facem predicții <sub>`4-romana-predictii`</sub>
-- [ ] Deducții și concluzii simple din text <sub>`4-romana-deductii-concluzii`</sub>
-- [ ] 🟡 Sensul unui cuvânt aflat din context <sub>`4-romana-sensul-din-context`</sub> → 🎬 `cl4-sensul-din-context`
-- [ ] Notăm ce este important dintr-un text audiat <sub>`4-romana-notam-ce-e-important`</sub>
+- [x] Ce se va întâmpla mai departe? Facem predicții <sub>`4-romana-predictii`</sub> → 🎬 `cl4-predictii` 🚀
+- [x] Deducții și concluzii simple din text <sub>`4-romana-deductii-concluzii`</sub> → 🎬 `cl4-deductii-concluzii` 🚀
+- [x] Sensul unui cuvânt aflat din context <sub>`4-romana-sensul-din-context`</sub> → 🎬 `cl4-sensul-din-context` 🚀
+- [x] Notăm ce este important dintr-un text audiat <sub>`4-romana-notam-ce-e-important`</sub> → 🎬 `cl4-notam-ce-e-important` 🚀
 - [ ] Din text în tabel și din tabel în text <sub>`4-romana-text-si-tabel`</sub>
 - [ ] Diagrama Venn: asemănări și deosebiri <sub>`4-romana-diagrama-venn`</sub>
 
@@ -1451,12 +1451,12 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Matematică
 
-0/46 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
+2/46 gata · 4 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf)
 
 **Numerele naturale de la 0 la 1 000 000**
 
-- [ ] Numerele până la 1 000 000: clasa unităților și clasa miilor <sub>`4-matematica-numere-0-1000000`</sub>
-- [ ] Ordinele numerelor: compunere și descompunere până la sute de mii <sub>`4-matematica-ordine-cifre-descompunere`</sub>
+- [x] Numerele până la 1 000 000: clasa unităților și clasa miilor <sub>`4-matematica-numere-0-1000000`</sub> → 🎬 `cl4-numere-0-1000000` 🚀
+- [x] Ordinele numerelor: compunere și descompunere până la sute de mii <sub>`4-matematica-ordine-cifre-descompunere`</sub> → 🎬 `cl4-ordine-cifre-descompunere` 🚀
 - [ ] Compararea și ordonarea numerelor până la 1 000 000 <sub>`4-matematica-comparare-ordonare-1000000`</sub>
 - [ ] Rotunjirea numerelor la zeci, sute, mii, zeci de mii, sute de mii <sub>`4-matematica-rotunjire-1000000`</sub>
 - [ ] Cifrele romane I, V, X, L, C, D, M <sub>`4-matematica-cifre-romane`</sub>
@@ -3313,3 +3313,9 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-transformari-materie`
 - `cl3-unghiul`
 - `cl3-vietuitoarele`
+- `cl4-deductii-concluzii`
+- `cl4-notam-ce-e-important`
+- `cl4-numere-0-1000000`
+- `cl4-ordine-cifre-descompunere`
+- `cl4-predictii`
+- `cl4-sensul-din-context`

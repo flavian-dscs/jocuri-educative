@@ -58,7 +58,8 @@ export function textAfisat(t, copil) {
   return rostire(t.replaceAll('{nume}', copil.nume || (copil.gen === 'F' ? 'prietenă' : 'prietene')), copil.gen);
 }
 export const pronunta = (t) =>
-  String(t).replace(/\s*\+\s*/g, ' plus ').replace(/\s*=\s*/g, ' egal ').replace(/\b112\b/g, 'unu-unu-doi').replace(/\s+/g, ' ').trim();
+  String(t).replace(/(\d)[ \u00a0\u202f](?=\d{3}(?!\d))/g, '$1') // „345 000” → „345000” (grupele de câte trei cifre)
+    .replace(/\s*\+\s*/g, ' plus ').replace(/\s*=\s*/g, ' egal ').replace(/\b112\b/g, 'unu-unu-doi').replace(/\s+/g, ' ').trim();
 
 // Variantele de răspuns le citește și profesorul (pentru cei mici, care nu citesc încă), una câte una.
 // Numerele le scriem în cuvinte („Doi.”): o cifră singură, vocea o citea greșit („Dub”, „Foarte”).
@@ -73,13 +74,17 @@ export function inCuvinte(n, fem = false) {
     const s = Math.floor(n / 100);
     return (s === 1 ? 'o sută' : `${inCuvinte(s, true)} sute`) + (n % 100 ? ` ${inCuvinte(n % 100, fem)}` : '');
   }
+  if (n >= 1000000) {
+    const mil = Math.floor(n / 1000000), dm = mil % 100;
+    return (mil === 1 ? 'un milion' : `${inCuvinte(mil, mil % 10 !== 1)} ${mil >= 20 && (dm === 0 || dm >= 20) ? 'de ' : ''}milioane`) + (n % 1000000 ? ` ${inCuvinte(n % 1000000, fem)}` : '');
+  }
   const m = Math.floor(n / 1000), d = m % 100;
   return (m === 1 ? 'o mie' : `${inCuvinte(m, true)} ${m >= 20 && (d === 0 || d >= 20) ? 'de ' : ''}mii`) + (n % 1000 ? ` ${inCuvinte(n % 1000, fem)}` : '');
 }
 const numarCuvinte = (x) => {
   const [i, z] = x.split(',');
   const n = Number(i);
-  if (!(n <= 999999)) return x;
+  if (!(n <= 999999999)) return x;
   return inCuvinte(n) + (z ? ` virgulă ${z.length > 2 ? [...z].map((c) => UNITATI[c]).join(' ') : inCuvinte(Number(z))}` : '');
 };
 const UNITATI_MASURA = { mm: ['milimetru', 'milimetri'], cm: ['centimetru', 'centimetri'], dm: ['decimetru', 'decimetri'], m: ['metru', 'metri'], km: ['kilometru', 'kilometri'], g: ['gram', 'grame', 1], kg: ['kilogram', 'kilograme', 1], l: ['litru', 'litri'], ml: ['mililitru', 'mililitri'] };
@@ -113,8 +118,8 @@ export function variantaRostita(v) {
 // Cartonașul de recapitulare („Ține minte”) îl citește și profesorul, rând cu rând, pentru cei care nu citesc încă.
 // Cum se spune un rând: semnele în cuvinte, numerele în cuvinte, la genul potrivit („2 zeci” → „două zeci”).
 // Unde regula generală nu se potrivește, rostirea e scrisă de mână în ROSTIRI_CARD.
-const FEMININ = /^(zece|zeci|unități|unitate|fețe|față|laturi|latură|colțuri|luni|lună|planete|piese|pătrate|părți|parte|cifre|cifră|litere|literă|sute|sută|bătăi|bătaie|ore|oră|mere|bile|grupuri|zile|zi|silabe|silabă|bancnote|monede|monedă|minute|secunde|secundă|săptămâni|săptămână|pagini|pagină|grame|kilograme|puncte|cuvinte|case|casă|cărți|carte|flori|floare|mașini|mașină|propoziții|propoziție|persoane|persoană|picioare|ouă|creioane|bomboane|bucăți|bucată|felii|felie|linguri|lingură|lingurițe|linguriță|găini|găină|pisici|pisică|fete|fată|rațe|rață|vaci|vacă|oi|oaie|capre|capră)(?!\p{L})/iu;
-const MASCULIN = /^(lei|leu|pioni|pion|ani|an|metri|metru|centimetri|centimetru|milimetri|milimetru|kilometri|kilometru|litri|litru|mililitri|mililitru|minut|gram|kilogram|copii|copil|băieți|băiat|câini|câine|pești|pește|elevi|elev|frați|frate|pomi|pom|nori|nor|cai|cal|iepuri|iepure|urși|urs|lupi|lup|pui|ou|punct|cuvânt|creion|măr)(?!\p{L})/iu;
+const FEMININ = /^(mii|mie|milioane|zece|zeci|unități|unitate|fețe|față|laturi|latură|colțuri|luni|lună|planete|piese|pătrate|părți|parte|cifre|cifră|litere|literă|sute|sută|bătăi|bătaie|ore|oră|mere|bile|grupuri|zile|zi|silabe|silabă|bancnote|monede|monedă|minute|secunde|secundă|săptămâni|săptămână|pagini|pagină|grame|kilograme|puncte|cuvinte|case|casă|cărți|carte|flori|floare|mașini|mașină|propoziții|propoziție|persoane|persoană|picioare|ouă|creioane|bomboane|bucăți|bucată|felii|felie|linguri|lingură|lingurițe|linguriță|găini|găină|pisici|pisică|fete|fată|rațe|rață|vaci|vacă|oi|oaie|capre|capră)(?!\p{L})/iu;
+const MASCULIN = /^(milion|lei|leu|pioni|pion|ani|an|metri|metru|centimetri|centimetru|milimetri|milimetru|kilometri|kilometru|litri|litru|mililitri|mililitru|minut|gram|kilogram|copii|copil|băieți|băiat|câini|câine|pești|pește|elevi|elev|frați|frate|pomi|pom|nori|nor|cai|cal|iepuri|iepure|urși|urs|lupi|lup|pui|ou|punct|cuvânt|creion|măr)(?!\p{L})/iu;
 const ROSTIRI_CARD = {
   '1/2 = doime, 1/3 = treime, 1/4 = pătrime (sfert).': 'O doime, o treime, o pătrime, adică un sfert.',
   'Pătrat: P = 4 × latura.': 'La pătrat, perimetrul este de patru ori latura.',
@@ -169,6 +174,8 @@ const ROSTIRI_CARD = {
 const faraEmojiRand = (t) => t.replace(FARA_EMOJI, ' ').replace(/\s+/g, ' ').trim();
 const numarRostit = (n, urm) => {
   // „21 de zile” → „douăzeci și una de zile”: genul îl dă substantivul de după „de”
+  // „345 mii” → „trei sute patruzeci și cinci de mii” (de la douăzeci în sus, ca în „20 de mii”)
+  if (n >= 20 && (n % 100 === 0 || n % 100 >= 20) && /^(?:mii|milioane)(?!\p{L})/u.test(urm)) return `${inCuvinte(n, true)} de`;
   if (n >= 20) urm = urm.replace(/^de\s+/i, '');
   const fem = FEMININ.test(urm);
   if (n === 1 && (fem || MASCULIN.test(urm))) return fem ? 'o' : 'un';

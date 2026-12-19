@@ -1705,26 +1705,34 @@
       {
        "id": "4-romana-predictii",
        "titlu": "Ce se va întâmpla mai departe? Facem predicții",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-predictii"
+       ]
       },
       {
        "id": "4-romana-deductii-concluzii",
        "titlu": "Deducții și concluzii simple din text",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-deductii-concluzii"
+       ]
       },
       {
        "id": "4-romana-sensul-din-context",
        "titlu": "Sensul unui cuvânt aflat din context",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sensul-din-context"
+       ]
       },
       {
        "id": "4-romana-notam-ce-e-important",
        "titlu": "Notăm ce este important dintr-un text audiat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-notam-ce-e-important"
+       ]
       },
       {
        "id": "4-romana-text-si-tabel",
@@ -1946,7 +1954,7 @@
     }
    ],
    "total": 35,
-   "gata": 0,
+   "gata": 4,
    "lucru": 0
   },
   {
@@ -2387,14 +2395,18 @@
       {
        "id": "4-matematica-numere-0-1000000",
        "titlu": "Numerele până la 1 000 000: clasa unităților și clasa miilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-numere-0-1000000"
+       ]
       },
       {
        "id": "4-matematica-ordine-cifre-descompunere",
        "titlu": "Ordinele numerelor: compunere și descompunere până la sute de mii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-ordine-cifre-descompunere"
+       ]
       },
       {
        "id": "4-matematica-comparare-ordonare-1000000",
@@ -2712,7 +2724,7 @@
     }
    ],
    "total": 46,
-   "gata": 0,
+   "gata": 2,
    "lucru": 0
   },
   {

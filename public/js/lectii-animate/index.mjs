@@ -99,6 +99,8 @@ export const LISTA = [
   'cl3-sport-racheta-si-sezon', 'cl3-sport-arbitrul-semnale', 'cl3-sport-ajutor-coleg', 'cl3-sport-roluri-lectie', 'cl3-sport-emotii-intreceri', 'cl3-joc-mers-alergare',
   'cl3-joc-sarituri-coarda', 'cl3-joc-aruncare-prindere', 'cl3-joc-trasee-aplicative', 'cl3-joc-viteza-forta-rezistenta', 'cl3-joc-orientare-spatiu-ritm', 'cl3-joc-comunicare-semnale',
   'cl3-joc-roluri-victorie', 'cl3-joc-in-aer-liber',
+  // clasa a IV-a
+  'cl4-predictii', 'cl4-deductii-concluzii', 'cl4-sensul-din-context', 'cl4-notam-ce-e-important', 'cl4-numere-0-1000000', 'cl4-ordine-cifre-descompunere',
   'peste-10', 'romana-antonime', 'stiinte-apa', 'engleza-food',
   'istorie-dacii', 'geografie-orientare', 'civica-prietenia', 'dezvoltare-emotii', 'muzica-instrumente', 'arte-culori',
   'rutiera-traversarea', 'siguranta-112', 'financiara-economii', 'ecologie-reciclarea', 'online-parolele',
@@ -464,4 +466,10 @@ export const COMPLETE = [
   'cl3-joc-comunicare-semnale',
   'cl3-joc-roluri-victorie',
   'cl3-joc-in-aer-liber',
+  'cl4-predictii',
+  'cl4-deductii-concluzii',
+  'cl4-sensul-din-context',
+  'cl4-notam-ce-e-important',
+  'cl4-numere-0-1000000',
+  'cl4-ordine-cifre-descompunere',
 ];
