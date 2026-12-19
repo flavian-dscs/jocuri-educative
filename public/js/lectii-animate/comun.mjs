@@ -89,7 +89,7 @@ const numarCuvinte = (x) => {
   if (!(n <= 999999999)) return x;
   return inCuvinte(n) + (z ? ` virgulă ${z.length > 2 || (z.length > 1 && z[0] === '0') ? [...z].map((c) => UNITATI[c]).join(' ') : inCuvinte(Number(z))}` : '');
 };
-const UNITATI_MASURA = { mm: ['milimetru', 'milimetri'], cm: ['centimetru', 'centimetri'], dm: ['decimetru', 'decimetri'], m: ['metru', 'metri'], km: ['kilometru', 'kilometri'], g: ['gram', 'grame', 1], kg: ['kilogram', 'kilograme', 1], l: ['litru', 'litri'], ml: ['mililitru', 'mililitri'] };
+const UNITATI_MASURA = { mm: ['milimetru', 'milimetri'], cm: ['centimetru', 'centimetri'], dm: ['decimetru', 'decimetri'], m: ['metru', 'metri'], km: ['kilometru', 'kilometri'], g: ['gram', 'grame', 1], kg: ['kilogram', 'kilograme', 1], l: ['litru', 'litri'], ml: ['mililitru', 'mililitri'], dam: ['decametru', 'decametri'], hm: ['hectometru', 'hectometri'], dal: ['decalitru', 'decalitri'], hl: ['hectolitru', 'hectolitri'], kl: ['kilolitru', 'kilolitri'], dl: ['decilitru', 'decilitri'], cl: ['centilitru', 'centilitri'] };
 const FARA_EMOJI = /\p{Extended_Pictographic}|\uFE0F|\u200D/gu;
 /** Cum se spune o variantă de răspuns („5” → „Cinci.”, „masă” → „masă.”); '' dacă nu are ce citi (doar emoji). */
 const SEMN_SINGUR = { '<': 'Semnul mai mic', '>': 'Semnul mai mare', '=': 'Semnul: egal', '+': 'Semnul plus', '-': 'Semnul minus', '−': 'Semnul minus', '×': 'Semnul ori', ':': 'Semnul împărțit' };
@@ -105,7 +105,7 @@ export function variantaRostita(v) {
     .replace(/\s*([<>])\s*/g, (_, x) => (x === '<' ? ' mai mic decât ' : ' mai mare decât ')).replace(/\s+/g, ' ').trim();
   if (!/[\p{L}\p{N}]/u.test(t)) return '';
   // unitățile de măsură și ora: le spunem noi (normalizarea vocii le citea englezește: „seven centimeters”)
-  t = t.replace(/(\d+)\s*(cm|mm|dm|km|kg|m|g|l|ml)(?![\p{L}])/gu, (_, n, u) => {
+  t = t.replace(/(\d+)\s*(dam|dal|cm|mm|dm|hm|km|kg|hl|kl|dl|cl|m|g|l|ml)(?![\p{L}])/gu, (_, n, u) => {
     const [unu, multe, neutru] = UNITATI_MASURA[u];
     const x = Number(n);
     return x === 1 ? `un ${unu}` : `${inCuvinte(x, !!neutru)} ${x >= 20 && (x % 100 === 0 || x % 100 >= 20) ? 'de ' : ''}${multe}`;
