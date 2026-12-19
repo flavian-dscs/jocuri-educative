@@ -1883,7 +1883,7 @@
       {
        "id": "4-romana-intamplarea-imaginata",
        "titlu": "Relatăm o întâmplare imaginată: alt final, o continuare",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-intamplarea-imaginata"
        ]
@@ -1891,7 +1891,7 @@
       {
        "id": "4-romana-informatii-scoala",
        "titlu": "Oferim informații despre școală și activitățile noastre",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-informatii-scoala"
        ]
@@ -1915,7 +1915,7 @@
       {
        "id": "4-romana-conversatia",
        "titlu": "Pornim și menținem o conversație; ne spunem părerea",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-conversatia"
        ]
@@ -1929,7 +1929,7 @@
       {
        "id": "4-romana-ortografia",
        "titlu": "Găsim și corectăm greșelile de ortografie",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-ortografia"
        ]
@@ -1937,7 +1937,7 @@
       {
        "id": "4-romana-punctuatia",
        "titlu": "Găsim și corectăm greșelile de punctuație",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-punctuatia"
        ]
@@ -1945,7 +1945,7 @@
       {
        "id": "4-romana-portretul-scris",
        "titlu": "Scriem un portret după un plan simplu",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-portretul-scris"
        ]
@@ -1953,20 +1953,26 @@
       {
        "id": "4-romana-ne-prezentam-in-scris",
        "titlu": "Ne prezentăm în scris cuiva necunoscut",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-ne-prezentam-in-scris"
+       ]
       },
       {
        "id": "4-romana-povestirea-scrisa",
        "titlu": "Povestim pe scurt o secvență dintr-o poveste sau dintr-un film",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-povestirea-scrisa"
+       ]
       },
       {
        "id": "4-romana-banda-desenata",
        "titlu": "Banda desenată: desen și mesaje scrise",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-banda-desenata"
+       ]
       }
      ]
     },
@@ -1977,33 +1983,41 @@
       {
        "id": "4-romana-persoana",
        "titlu": "Cine vorbește? Persoana (eu, tu, el…)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-persoana"
+       ]
       },
       {
        "id": "4-romana-timpul",
        "titlu": "Când se petrece acțiunea? Trecut, prezent, viitor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-timpul"
+       ]
       },
       {
        "id": "4-romana-subiect-predicat",
        "titlu": "Cine face? Ce face? Subiectul și predicatul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-subiect-predicat"
+       ]
       },
       {
        "id": "4-romana-acordul",
        "titlu": "Se potrivesc? Observăm și corectăm dezacordul dintre subiect și predicat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-acordul"
+       ]
       }
      ]
     }
    ],
    "total": 35,
-   "gata": 22,
-   "lucru": 6
+   "gata": 30,
+   "lucru": 5
   },
   {
    "clasa": 3,
@@ -2459,20 +2473,26 @@
       {
        "id": "4-matematica-comparare-ordonare-1000000",
        "titlu": "Compararea și ordonarea numerelor până la 1 000 000",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-comparare-1000000"
+       ]
       },
       {
        "id": "4-matematica-rotunjire-1000000",
        "titlu": "Rotunjirea numerelor la zeci, sute, mii, zeci de mii, sute de mii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-rotunjire-1000000"
+       ]
       },
       {
        "id": "4-matematica-cifre-romane",
        "titlu": "Cifrele romane I, V, X, L, C, D, M",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-cifre-romane"
+       ]
       },
       {
        "id": "4-matematica-siruri-regularitati",
@@ -2489,8 +2509,10 @@
       {
        "id": "4-matematica-adunare-scadere-fara-trecere",
        "titlu": "Adunarea și scăderea până la 1 000 000, fără trecere peste ordin",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-adunare-scadere-fara-trecere"
+       ]
       },
       {
        "id": "4-matematica-adunare-scadere-cu-trecere",
@@ -2773,7 +2795,7 @@
    ],
    "total": 46,
    "gata": 2,
-   "lucru": 0
+   "lucru": 4
   },
   {
    "clasa": 0,
