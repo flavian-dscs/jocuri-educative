@@ -113,8 +113,8 @@ export function variantaRostita(v) {
 // Cartonașul de recapitulare („Ține minte”) îl citește și profesorul, rând cu rând, pentru cei care nu citesc încă.
 // Cum se spune un rând: semnele în cuvinte, numerele în cuvinte, la genul potrivit („2 zeci” → „două zeci”).
 // Unde regula generală nu se potrivește, rostirea e scrisă de mână în ROSTIRI_CARD.
-const FEMININ = /^(zece|zeci|unități|unitate|fețe|față|laturi|latură|colțuri|luni|lună|planete|piese|pătrate|părți|parte|cifre|cifră|litere|literă|sute|sută|bătăi|bătaie|ore|oră|mere|bile|grupuri|zile|zi|silabe|silabă|bancnote|monede|monedă)\b/i;
-const MASCULIN = /^(lei|leu|pioni|pion|ani|an|metri|centimetri)\b/i;
+const FEMININ = /^(zece|zeci|unități|unitate|fețe|față|laturi|latură|colțuri|luni|lună|planete|piese|pătrate|părți|parte|cifre|cifră|litere|literă|sute|sută|bătăi|bătaie|ore|oră|mere|bile|grupuri|zile|zi|silabe|silabă|bancnote|monede|monedă)(?!\p{L})/iu;
+const MASCULIN = /^(lei|leu|pioni|pion|ani|an|metri|centimetri)(?!\p{L})/iu;
 const ROSTIRI_CARD = {
   '1/2 = doime, 1/3 = treime, 1/4 = pătrime (sfert).': 'O doime, o treime, o pătrime, adică un sfert.',
   'Pătrat: P = 4 × latura.': 'La pătrat, perimetrul este de patru ori latura.',

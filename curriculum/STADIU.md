@@ -734,10 +734,10 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Biletul de mulțumire, de informare, de solicitare <sub>`2-romana-biletul`</sub> → 🎬 `cl2-biletul` 🚀
 - [x] Felicitarea <sub>`2-romana-felicitarea`</sub> → 🎬 `cl2-felicitarea` 🚀
-- [x] Afișul <sub>`2-romana-afisul`</sub> → 🎬 `cl2-afisul`
-- [x] Răspundem în scris la întrebări <sub>`2-romana-raspundem-in-scris`</sub> → 🎬 `cl2-raspundem-in-scris`
-- [x] Compunem 3–7 propoziții după imagini sau după întrebări <sub>`2-romana-compunerea`</sub> → 🎬 `cl2-compunerea`
-- [x] Cartea, ziarul sau revista clasei <sub>`2-romana-revista-clasei`</sub> → 🎬 `cl2-revista-clasei`
+- [x] Afișul <sub>`2-romana-afisul`</sub> → 🎬 `cl2-afisul` 🚀
+- [x] Răspundem în scris la întrebări <sub>`2-romana-raspundem-in-scris`</sub> → 🎬 `cl2-raspundem-in-scris` 🚀
+- [x] Compunem 3–7 propoziții după imagini sau după întrebări <sub>`2-romana-compunerea`</sub> → 🎬 `cl2-compunerea` 🚀
+- [x] Cartea, ziarul sau revista clasei <sub>`2-romana-revista-clasei`</sub> → 🎬 `cl2-revista-clasei` 🚀
 
 ### Clasa a II-a · Matematică și explorarea mediului
 
@@ -745,18 +745,18 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Numerele naturale de la 0 la 1000**
 
-- [x] Numerele până la 100, scrise cu cifre și cu litere <sub>`2-matematica-numere-0-100-litere`</sub> → 🎬 `cl2-numere-cu-litere`
-- [x] Sutele întregi: 100, 200, …, 1000 <sub>`2-matematica-sute-intregi`</sub> → 🎬 `cl2-sute-intregi`
-- [x] Numerele de trei cifre: sute, zeci, unități <sub>`2-matematica-numere-trei-cifre`</sub> → 🎬 `cl2-numere-trei-cifre`
-- [x] Comparăm numerele până la 1000 <sub>`2-matematica-comparare-0-1000`</sub> → 🎬 `cl2-comparare-1000`
-- [x] Ordonăm numerele până la 1000; axa numerelor <sub>`2-matematica-ordonare-0-1000`</sub> → 🎬 `cl2-ordonare-1000`
+- [x] Numerele până la 100, scrise cu cifre și cu litere <sub>`2-matematica-numere-0-100-litere`</sub> → 🎬 `cl2-numere-cu-litere` 🚀
+- [x] Sutele întregi: 100, 200, …, 1000 <sub>`2-matematica-sute-intregi`</sub> → 🎬 `cl2-sute-intregi` 🚀
+- [x] Numerele de trei cifre: sute, zeci, unități <sub>`2-matematica-numere-trei-cifre`</sub> → 🎬 `cl2-numere-trei-cifre` 🚀
+- [x] Comparăm numerele până la 1000 <sub>`2-matematica-comparare-0-1000`</sub> → 🎬 `cl2-comparare-1000` 🚀
+- [x] Ordonăm numerele până la 1000; axa numerelor <sub>`2-matematica-ordonare-0-1000`</sub> → 🎬 `cl2-ordonare-1000` 🚀
 - [x] Numere pare și impare până la 1000 <sub>`2-matematica-pare-impare`</sub> → 🎬 `cl2-pare-impare` 🚀
-- [x] Rotunjim la zeci și la sute; estimăm rezultatul <sub>`2-matematica-rotunjire-zeci-sute`</sub> → 🎬 `cl2-rotunjire-zeci-sute`
+- [x] Rotunjim la zeci și la sute; estimăm rezultatul <sub>`2-matematica-rotunjire-zeci-sute`</sub> → 🎬 `cl2-rotunjire-zeci-sute` 🚀
 
 **Adunarea și scăderea în concentrul 0–1000**
 
-- [x] Adunăm și scădem sute și zeci întregi <sub>`2-matematica-sute-zeci-intregi`</sub> → 🎬 `cl2-sute-zeci-intregi`
-- [x] Adunarea până la 1000, fără trecere peste ordin <sub>`2-matematica-adunare-0-1000-fara`</sub> → 🎬 `cl2-adunare-1000-fara`
+- [x] Adunăm și scădem sute și zeci întregi <sub>`2-matematica-sute-zeci-intregi`</sub> → 🎬 `cl2-sute-zeci-intregi` 🚀
+- [x] Adunarea până la 1000, fără trecere peste ordin <sub>`2-matematica-adunare-0-1000-fara`</sub> → 🎬 `cl2-adunare-1000-fara` 🚀
 - [x] Scăderea până la 1000, fără trecere peste ordin <sub>`2-matematica-scadere-0-1000-fara`</sub> → 🎬 `cl2-scadere-1000-fara`
 - [x] Adunarea până la 1000, cu trecere peste ordin <sub>`2-matematica-adunare-0-1000-cu`</sub> → 🎬 `cl2-adunare-1000-cu`
 - [x] Scăderea până la 1000, cu trecere peste ordin <sub>`2-matematica-scadere-0-1000-cu`</sub> → 🎬 `cl2-scadere-1000-cu`
