@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**791 din 1308 lecții din programă au lecție animată publicată (60%).**
+**793 din 1308 lecții din programă au lecție animată publicată (61%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -15,7 +15,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [35/35](#clasa-a-iv-a-limba-si-literatura-romana) | 76/76 |
 | Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [46/46](#clasa-a-iv-a-matematica) | 89/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
-| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [22/24](#clasa-a-iv-a-stiinte-ale-naturii) | 43/45 |
+| Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [24/24](#clasa-a-iv-a-stiinte-ale-naturii) | 45/45 |
 | Istorie |  |  |  |  | [2/27](#clasa-a-iv-a-istorie) | 2/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
@@ -1528,7 +1528,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Științe ale naturii
 
-22/24 gata · 1 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
+24/24 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf)
 
 **Cicluri de viață în lumea vie**
 
@@ -1578,28 +1578,28 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Curent electric. Lumină**
 
 - [x] Circuite electrice simple. Materiale care conduc curentul electric <sub>`4-stiinte-circuite-electrice`</sub> → 🎬 `cl4-circuite-electrice` 🚀
-- [ ] 🟡 Surse de lumină. Umbra, curcubeul, culorile, vizibilitatea corpurilor <sub>`4-stiinte-lumina`</sub> → 🎬 `cl4-lumina`
+- [x] Surse de lumină. Umbra, curcubeul, culorile, vizibilitatea corpurilor <sub>`4-stiinte-lumina`</sub> → 🎬 `cl4-lumina` 🚀
 
 **Demersul investigativ**
 
-- [ ] Micul cercetător: îmi fac propriul plan de investigație (de ex. încolțirea semințelor) <sub>`4-stiinte-investigatie-plan-propriu`</sub>
+- [x] Micul cercetător: îmi fac propriul plan de investigație (de ex. încolțirea semințelor) <sub>`4-stiinte-investigatie-plan-propriu`</sub> → 🎬 `cl4-investigatie` 🚀
 
 ### Clasa a IV-a · Istorie
 
-2/27 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
+2/27 gata · 4 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
 
 **Noțiuni introductive**
 
-- [ ] Trecut și prezent: deceniu, secol, mileniu, epocă istorică. Axa timpului <sub>`4-istorie-timpul-istoric`</sub>
+- [ ] 🟡 Trecut și prezent: deceniu, secol, mileniu, epocă istorică. Axa timpului <sub>`4-istorie-timpul-istoric`</sub> → 🎬 `cl4-timpul-istoric`
 - [ ] Spațiul istoric și sursele istorice: harta, documente, obiecte, muzee <sub>`4-istorie-spatiul-surse-istorice`</sub>
 
 **Familia și comunitatea**
 
-- [ ] Familia: trecutul familiei, arborele genealogic, sărbători și viața de zi cu zi <sub>`4-istorie-familia`</sub>
+- [ ] 🟡 Familia: trecutul familiei, arborele genealogic, sărbători și viața de zi cu zi <sub>`4-istorie-familia`</sub> → 🎬 `cl4-istoria-familiei`
 - [ ] Comunitatea locală și națională: teritoriu, locuințe și viață cotidiană <sub>`4-istorie-comunitatea-locala`</sub>
-- [ ] Comunitatea: tradiții, sărbători, religie, monumente ale eroilor <sub>`4-istorie-comunitatea-traditii-eroi`</sub>
+- [ ] 🟡 Comunitatea: tradiții, sărbători, religie, monumente ale eroilor <sub>`4-istorie-comunitatea-traditii-eroi`</sub> → 🎬 `cl4-traditii-eroi`
 - [ ] Comunități ale minorităților pe teritoriul de azi al României <sub>`4-istorie-minoritati`</sub>
-- [ ] Copilăria de ieri și de azi <sub>`4-istorie-copilaria`</sub>
+- [ ] 🟡 Copilăria de ieri și de azi <sub>`4-istorie-copilaria`</sub> → 🎬 `cl4-copilaria-ieri-azi`
 
 **Popoare și călători**
 
@@ -3362,9 +3362,11 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-inmultire-trei-cifre`
 - `cl4-instructiunile-de-folosire`
 - `cl4-intamplarea-imaginata`
+- `cl4-investigatie`
 - `cl4-invitatia`
 - `cl4-jurnalul-de-lectura`
 - `cl4-lanturi-trofice`
+- `cl4-lumina`
 - `cl4-lungime-transformari`
 - `cl4-masa-transformari`
 - `cl4-mersul-invers`
