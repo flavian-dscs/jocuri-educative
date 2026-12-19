@@ -678,25 +678,25 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Mă prezint și îl prezint pe colegul meu <sub>`2-romana-ne-prezentam-prezentam-pe-cineva`</sub> → 🎬 `cl2-ne-prezentam` 🚀
 - [x] Cerem și dăm informații <sub>`2-romana-cerem-dam-informatii`</sub> → 🎬 `cl2-cerem-informatii` 🚀
 - [x] Părerea mea: formulăm o idee, o opinie, o solicitare <sub>`2-romana-parerea-mea`</sub> → 🎬 `cl2-parerea-mea` 🚀
-- [x] Cuvintele politeții: salutul, cererea, respectarea opiniei celuilalt <sub>`2-romana-politetea-verbala`</sub> → 🎬 `cl2-politetea-verbala`
-- [x] Dialogul: cum îl începem, îl continuăm și îl încheiem <sub>`2-romana-dialogul-incepe-continua-incheie`</sub> → 🎬 `cl2-dialogul`
-- [x] Dialog: mediul înconjurător, curățenia în clasă și acasă <sub>`2-romana-dialog-mediu-igiena`</sub> → 🎬 `cl2-dialog-mediu-igiena`
-- [x] Cum ne purtăm în autobuz și la spectacol <sub>`2-romana-comportarea-autobuz-spectacol`</sub> → 🎬 `cl2-autobuz-spectacol`
+- [x] Cuvintele politeții: salutul, cererea, respectarea opiniei celuilalt <sub>`2-romana-politetea-verbala`</sub> → 🎬 `cl2-politetea-verbala` 🚀
+- [x] Dialogul: cum îl începem, îl continuăm și îl încheiem <sub>`2-romana-dialogul-incepe-continua-incheie`</sub> → 🎬 `cl2-dialogul` 🚀
+- [x] Dialog: mediul înconjurător, curățenia în clasă și acasă <sub>`2-romana-dialog-mediu-igiena`</sub> → 🎬 `cl2-dialog-mediu-igiena` 🚀
+- [x] Cum ne purtăm în autobuz și la spectacol <sub>`2-romana-comportarea-autobuz-spectacol`</sub> → 🎬 `cl2-autobuz-spectacol` 🚀
 
 **Povestim și descriem**
 
-- [x] Ascultăm un text: personaje, loc, timp, ordinea întâmplărilor <sub>`2-romana-ascultam-textul`</sub> → 🎬 `cl2-ascultam-textul`
-- [x] Povestim întâmplări trăite sau observate <sub>`2-romana-povestim-intamplari`</sub> → 🎬 `cl2-povestim-intamplari`
-- [x] Repovestim un text citit <sub>`2-romana-repovestim-textul-citit`</sub> → 🎬 `cl2-repovestim`
-- [x] Descriem un obiect, un fenomen, o persoană <sub>`2-romana-descriem`</sub> → 🎬 `cl2-descriem`
-- [x] Legăm propozițiile: și, atunci, însă, deoarece, dacă <sub>`2-romana-cuvinte-de-legatura`</sub> → 🎬 `cl2-cuvinte-de-legatura`
-- [x] Vorbim corect: unul sau mai mulți, el sau ea <sub>`2-romana-acordul`</sub> → 🎬 `cl2-acordul`
-- [x] Pronunție clară și intonație: propoziția exclamativă <sub>`2-romana-intonatia-exclamativa`</sub> → 🎬 `cl2-propozitia-exclamativa`
+- [x] Ascultăm un text: personaje, loc, timp, ordinea întâmplărilor <sub>`2-romana-ascultam-textul`</sub> → 🎬 `cl2-ascultam-textul` 🚀
+- [x] Povestim întâmplări trăite sau observate <sub>`2-romana-povestim-intamplari`</sub> → 🎬 `cl2-povestim-intamplari` 🚀
+- [x] Repovestim un text citit <sub>`2-romana-repovestim-textul-citit`</sub> → 🎬 `cl2-repovestim` 🚀
+- [x] Descriem un obiect, un fenomen, o persoană <sub>`2-romana-descriem`</sub> → 🎬 `cl2-descriem` 🚀
+- [x] Legăm propozițiile: și, atunci, însă, deoarece, dacă <sub>`2-romana-cuvinte-de-legatura`</sub> → 🎬 `cl2-cuvinte-de-legatura` 🚀
+- [x] Vorbim corect: unul sau mai mulți, el sau ea <sub>`2-romana-acordul`</sub> → 🎬 `cl2-acordul` 🚀
+- [x] Pronunție clară și intonație: propoziția exclamativă <sub>`2-romana-intonatia-exclamativa`</sub> → 🎬 `cl2-propozitia-exclamativa` 🚀
 
 **Sunete, silabe, cuvinte, propoziții**
 
 - [x] Sunetele limbii române: vocale și consoane <sub>`2-romana-vocale-consoane`</sub> → 🎬 `cl1-vocale`
-- [x] Alfabetul și ordinea alfabetică <sub>`2-romana-alfabetul-ordinea-alfabetica`</sub> → 🎬 `cl2-ordinea-alfabetica`
+- [x] Alfabetul și ordinea alfabetică <sub>`2-romana-alfabetul-ordinea-alfabetica`</sub> → 🎬 `cl2-ordinea-alfabetica` 🚀
 - [x] Despărțirea cuvintelor în silabe la capăt de rând <sub>`2-romana-despartirea-capat-de-rand`</sub> → 🎬 `cl2-despartire-silabe` 🚀
 - [x] Jocuri cu cuvinte: schimbăm o silabă, alintăm cuvinte <sub>`2-romana-jocuri-cu-cuvinte`</sub> → 🎬 `cl2-jocuri-cu-cuvinte`
 - [x] Propoziția crescătoare: adăugăm, scoatem, mutăm cuvinte <sub>`2-romana-propozitia-creste`</sub> → 🎬 `cl2-propozitia-creste`
