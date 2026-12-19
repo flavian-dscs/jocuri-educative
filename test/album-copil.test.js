@@ -26,11 +26,13 @@ test('albumul lecțiilor, pe clase, și abțibildurile din jocuri', async () => 
     return { status: res.status, body: await res.json() };
   };
   const elev = (id) => one('SELECT * FROM students WHERE id = ?', id);
-  const lectiiDrum = (id, grade) => F.drumCopil(elev(id), grade).materii.flatMap((m) => m.unitati.flatMap((u) => u.lectii));
+  const { FARA_ALBUM } = require('../server/album-copil');
+  // lecțiile din drum care au abțibild (fără sport)
+  const lectiiDrum = (id, grade) => F.drumCopil(elev(id), grade).materii.filter((m) => !FARA_ALBUM.has(m.subject)).flatMap((m) => m.unitati.flatMap((u) => u.lectii));
   // lecțiile animate ale clasei care nu sunt deja în drum (legătura `catalog` = aceeași lecție)
   const animateAlte = (drum, grade) => {
     const ids = new Set(drum.map((l) => l.id));
-    return LA.toate().filter((a) => a.clasa === grade && !ids.has(a.id) && !(a.catalog && ids.has(a.catalog)));
+    return LA.toate().filter((a) => a.clasa === grade && !ids.has(a.id) && !(a.catalog && ids.has(a.catalog)) && !FARA_ALBUM.has(a.materie));
   };
   try {
     await p('POST', '/inscriere', { email: 'album@ex.ro', password: 'parola123', acord: true });
@@ -48,6 +50,8 @@ test('albumul lecțiilor, pe clase, și abțibildurile din jocuri', async () => 
     assert.deepEqual(toate3.filter((id) => cl3.some((l) => l.id === id)), cl3.map((l) => l.id), 'lecțiile drumului, în ordinea din drum');
     assert.ok(!toate3.some((id) => /-complet$/.test(id)), 'varianta Completă nu e abțibild separat');
     assert.ok(d.clase[0].materii.some((m) => m.subject === 'stiinte'), 'pagină pentru științe');
+    assert.ok(!d.clase[0].materii.some((m) => FARA_ALBUM.has(m.subject)), 'fără sport în album');
+    assert.ok(LA.toate().some((a) => a.clasa === 3 && a.materie === 'sport'), 'există lecții de sport (care nu intră în album)');
     assert.equal(d.clase[0].castigate, 0);
     assert.ok(d.clase[0].materii.every((m) => m.abtibilduri.every((x) => x.icon && x.titlu)));
     run('INSERT INTO drum (student_id, lesson, facuta) VALUES (?, ?, 1)', ana.id, cl3[0].id);
