@@ -141,7 +141,8 @@ test('acasă: Completă dă mai multe steluțe și bănuți; De bază după Comp
     assert.equal(i.body.bonus, 0);
     assert.equal(i.body.banuti, F.ANIMATA.banuti.baza);
     const { LISTA, COMPLETE } = await import('../public/js/lectii-animate/index.mjs');
-    const faraComplet = LISTA.find((id) => id.startsWith('cl3-') && !COMPLETE.includes(id));
+    const faraComplet = LISTA.find((id) => id.startsWith('cl1-') && !COMPLETE.includes(id));
+    assert.ok(faraComplet, 'trebuie să existe o lecție fără variantă Completă (clasa I nu are)');
     i = await p('POST', `/copii/${ion.id}/lectie-animata/${faraComplet}/gata`, { corecte: 15, total: 15, nivel: 'complet' });
     assert.equal(i.body.nivel, 'baza');
 
