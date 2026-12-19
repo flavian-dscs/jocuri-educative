@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**797 din 1308 lecții din programă au lecție animată publicată (61%).**
+**799 din 1308 lecții din programă au lecție animată publicată (61%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -16,7 +16,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [46/46](#clasa-a-iv-a-matematica) | 89/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [24/24](#clasa-a-iv-a-stiinte-ale-naturii) | 45/45 |
-| Istorie |  |  |  |  | [6/27](#clasa-a-iv-a-istorie) | 6/27 |
+| Istorie |  |  |  |  | [8/27](#clasa-a-iv-a-istorie) | 8/27 |
 | Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
 | Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
 | Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [8/8](#clasa-i-dezvoltare-personala) | [8/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 32/32 |
@@ -1586,7 +1586,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Istorie
 
-6/27 gata · 4 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
+8/27 gata · 2 în lucru · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
 
 **Noțiuni introductive**
 
@@ -1597,8 +1597,8 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 - [x] Familia: trecutul familiei, arborele genealogic, sărbători și viața de zi cu zi <sub>`4-istorie-familia`</sub> → 🎬 `cl4-istoria-familiei` 🚀
 - [x] Comunitatea locală și națională: teritoriu, locuințe și viață cotidiană <sub>`4-istorie-comunitatea-locala`</sub> → 🎬 `cl4-comunitatea-locala` 🚀
-- [ ] 🟡 Comunitatea: tradiții, sărbători, religie, monumente ale eroilor <sub>`4-istorie-comunitatea-traditii-eroi`</sub> → 🎬 `cl4-traditii-eroi`
-- [ ] 🟡 Comunități ale minorităților pe teritoriul de azi al României <sub>`4-istorie-minoritati`</sub> → 🎬 `cl4-minoritati`
+- [x] Comunitatea: tradiții, sărbători, religie, monumente ale eroilor <sub>`4-istorie-comunitatea-traditii-eroi`</sub> → 🎬 `cl4-traditii-eroi` 🚀
+- [x] Comunități ale minorităților pe teritoriul de azi al României <sub>`4-istorie-minoritati`</sub> → 🎬 `cl4-minoritati` 🚀
 - [x] Copilăria de ieri și de azi <sub>`4-istorie-copilaria`</sub> → 🎬 `cl4-copilaria-ieri-azi` 🚀
 
 **Popoare și călători**
@@ -3376,6 +3376,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-mesajul-text-emailul`
 - `cl4-metoda-comparatiei`
 - `cl4-metoda-figurativa`
+- `cl4-minoritati`
 - `cl4-miscare-igiena`
 - `cl4-ne-prezentam-in-scris`
 - `cl4-notam-ce-e-important`
@@ -3419,6 +3420,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-timp-transformari`
 - `cl4-timpul`
 - `cl4-tipuri-unghiuri`
+- `cl4-traditii-eroi`
 - `cl4-transferul-caldurii`
 - `cl4-volumul`
 - `cl4-zecimea-sutimea`

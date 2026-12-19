@@ -4927,7 +4927,7 @@
       {
        "id": "4-istorie-comunitatea-traditii-eroi",
        "titlu": "Comunitatea: tradiții, sărbători, religie, monumente ale eroilor",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-traditii-eroi"
        ]
@@ -4935,7 +4935,7 @@
       {
        "id": "4-istorie-minoritati",
        "titlu": "Comunități ale minorităților pe teritoriul de azi al României",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-minoritati"
        ]
@@ -5108,8 +5108,8 @@
     }
    ],
    "total": 27,
-   "gata": 6,
-   "lucru": 4
+   "gata": 8,
+   "lucru": 2
   },
   {
    "clasa": 4,
