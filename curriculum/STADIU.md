@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**702 din 1308 lecții din programă au lecție animată publicată (54%).**
+**712 din 1308 lecții din programă au lecție animată publicată (54%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -12,7 +12,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | Comunicare în limba română | [40/40](#clasa-pregatitoare-comunicare-in-limba-romana) | [54/54](#clasa-i-comunicare-in-limba-romana) | [48/48](#clasa-a-ii-a-comunicare-in-limba-romana) |  |  | 142/142 |
-| Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [12/35](#clasa-a-iv-a-limba-si-literatura-romana) | 53/76 |
+| Limba și literatura română |  |  |  | [41/41](#clasa-a-iii-a-limba-si-literatura-romana) | [22/35](#clasa-a-iv-a-limba-si-literatura-romana) | 63/76 |
 | Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [2/46](#clasa-a-iv-a-matematica) | 45/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [0/24](#clasa-a-iv-a-stiinte-ale-naturii) | 21/45 |
@@ -1394,7 +1394,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Limba și literatura română
 
-12/35 gata · 4 în lucru · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
+22/35 gata · 6 în lucru · 5 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/LB%20ROMANA%20III%20IV%202014.pdf)
 
 **Citim și ascultăm cu atenție**
 
@@ -1413,31 +1413,31 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 - [x] Poezii scurte: citim și înțelegem o poezie <sub>`4-romana-poezia`</sub> → 🎬 `cl4-poezia` 🚀
 - [x] Textul și viața mea: legături cu experiențele proprii <sub>`4-romana-textul-si-viata-mea`</sub> → 🎬 `cl4-textul-si-viata-mea` 🚀
 - [x] Îmi susțin părerea cu exemple din text <sub>`4-romana-opinia-cu-argumente`</sub> → 🎬 `cl4-opinia-cu-argumente` 🚀
-- [ ] 🟡 Jurnalul de lectură <sub>`4-romana-jurnalul-de-lectura`</sub> → 🎬 `cl4-jurnalul-de-lectura`
+- [x] Jurnalul de lectură <sub>`4-romana-jurnalul-de-lectura`</sub> → 🎬 `cl4-jurnalul-de-lectura` 🚀
 
 **Textul de informare și textul funcțional**
 
-- [ ] 🟡 Instrucțiunile de folosire <sub>`4-romana-instructiunile-de-folosire`</sub> → 🎬 `cl4-instructiunile-de-folosire`
-- [ ] 🟡 Harta și planul simplu de oraș; traseul turistic <sub>`4-romana-harta-si-planul`</sub> → 🎬 `cl4-harta-si-planul`
-- [ ] 🟡 Afișul care promovează un eveniment <sub>`4-romana-afisul`</sub> → 🎬 `cl4-afisul`
-- [ ] Invitația: la o zi de naștere, la film, la picnic <sub>`4-romana-invitatia`</sub>
-- [ ] Cartea poștală și plicul: datele destinatarului <sub>`4-romana-cartea-postala-plicul`</sub>
-- [ ] Mesajul text și emailul <sub>`4-romana-mesajul-text-emailul`</sub>
+- [x] Instrucțiunile de folosire <sub>`4-romana-instructiunile-de-folosire`</sub> → 🎬 `cl4-instructiunile-de-folosire` 🚀
+- [x] Harta și planul simplu de oraș; traseul turistic <sub>`4-romana-harta-si-planul`</sub> → 🎬 `cl4-harta-si-planul` 🚀
+- [x] Afișul care promovează un eveniment <sub>`4-romana-afisul`</sub> → 🎬 `cl4-afisul` 🚀
+- [x] Invitația: la o zi de naștere, la film, la picnic <sub>`4-romana-invitatia`</sub> → 🎬 `cl4-invitatia` 🚀
+- [x] Cartea poștală și plicul: datele destinatarului <sub>`4-romana-cartea-postala-plicul`</sub> → 🎬 `cl4-cartea-postala-plicul` 🚀
+- [x] Mesajul text și emailul <sub>`4-romana-mesajul-text-emailul`</sub> → 🎬 `cl4-mesajul-text-emailul` 🚀
 
 **Comunicăm oral**
 
-- [ ] Descriem un personaj din carte, din film sau imaginar <sub>`4-romana-descriem-un-personaj`</sub>
-- [ ] Relatăm o întâmplare imaginată: alt final, o continuare <sub>`4-romana-intamplarea-imaginata`</sub>
-- [ ] Oferim informații despre școală și activitățile noastre <sub>`4-romana-informatii-scoala`</sub>
-- [ ] Solicitări formale și informale <sub>`4-romana-solicitari`</sub>
-- [ ] Prezentăm un proiect în ordine logică și cronologică <sub>`4-romana-prezentarea-proiectului`</sub>
-- [ ] Pornim și menținem o conversație; ne spunem părerea <sub>`4-romana-conversatia`</sub>
+- [x] Descriem un personaj din carte, din film sau imaginar <sub>`4-romana-descriem-un-personaj`</sub> → 🎬 `cl4-descriem-un-personaj` 🚀
+- [ ] 🟡 Relatăm o întâmplare imaginată: alt final, o continuare <sub>`4-romana-intamplarea-imaginata`</sub> → 🎬 `cl4-intamplarea-imaginata`
+- [ ] 🟡 Oferim informații despre școală și activitățile noastre <sub>`4-romana-informatii-scoala`</sub> → 🎬 `cl4-informatii-scoala`
+- [x] Solicitări formale și informale <sub>`4-romana-solicitari`</sub> → 🎬 `cl4-solicitari` 🚀
+- [x] Prezentăm un proiect în ordine logică și cronologică <sub>`4-romana-prezentarea-proiectului`</sub> → 🎬 `cl4-prezentarea-proiectului` 🚀
+- [ ] 🟡 Pornim și menținem o conversație; ne spunem părerea <sub>`4-romana-conversatia`</sub> → 🎬 `cl4-conversatia`
 
 **Scriem corect și frumos**
 
-- [ ] Găsim și corectăm greșelile de ortografie <sub>`4-romana-ortografia`</sub>
-- [ ] Găsim și corectăm greșelile de punctuație <sub>`4-romana-punctuatia`</sub>
-- [ ] Scriem un portret după un plan simplu <sub>`4-romana-portretul-scris`</sub>
+- [ ] 🟡 Găsim și corectăm greșelile de ortografie <sub>`4-romana-ortografia`</sub> → 🎬 `cl4-ortografia`
+- [ ] 🟡 Găsim și corectăm greșelile de punctuație <sub>`4-romana-punctuatia`</sub> → 🎬 `cl4-punctuatia`
+- [ ] 🟡 Scriem un portret după un plan simplu <sub>`4-romana-portretul-scris`</sub> → 🎬 `cl4-portretul-scris`
 - [ ] Ne prezentăm în scris cuiva necunoscut <sub>`4-romana-ne-prezentam-in-scris`</sub>
 - [ ] Povestim pe scurt o secvență dintr-o poveste sau dintr-un film <sub>`4-romana-povestirea-scrisa`</sub>
 - [ ] Banda desenată: desen și mesaje scrise <sub>`4-romana-banda-desenata`</sub>
@@ -3313,8 +3313,16 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl3-transformari-materie`
 - `cl3-unghiul`
 - `cl3-vietuitoarele`
+- `cl4-afisul`
+- `cl4-cartea-postala-plicul`
 - `cl4-deductii-concluzii`
+- `cl4-descriem-un-personaj`
 - `cl4-diagrama-venn`
+- `cl4-harta-si-planul`
+- `cl4-instructiunile-de-folosire`
+- `cl4-invitatia`
+- `cl4-jurnalul-de-lectura`
+- `cl4-mesajul-text-emailul`
 - `cl4-notam-ce-e-important`
 - `cl4-numere-0-1000000`
 - `cl4-opinia-cu-argumente`
@@ -3323,7 +3331,9 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-poezia`
 - `cl4-portretul`
 - `cl4-predictii`
+- `cl4-prezentarea-proiectului`
 - `cl4-sensul-din-context`
+- `cl4-solicitari`
 - `cl4-text-si-tabel`
 - `cl4-textul-narativ`
 - `cl4-textul-si-viata-mea`

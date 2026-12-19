@@ -1807,7 +1807,7 @@
       {
        "id": "4-romana-jurnalul-de-lectura",
        "titlu": "Jurnalul de lectură",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-jurnalul-de-lectura"
        ]
@@ -1821,7 +1821,7 @@
       {
        "id": "4-romana-instructiunile-de-folosire",
        "titlu": "Instrucțiunile de folosire",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-instructiunile-de-folosire"
        ]
@@ -1829,7 +1829,7 @@
       {
        "id": "4-romana-harta-si-planul",
        "titlu": "Harta și planul simplu de oraș; traseul turistic",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-harta-si-planul"
        ]
@@ -1837,7 +1837,7 @@
       {
        "id": "4-romana-afisul",
        "titlu": "Afișul care promovează un eveniment",
-       "stare": "lucru",
+       "stare": "gata",
        "animate": [
         "cl4-afisul"
        ]
@@ -1845,20 +1845,26 @@
       {
        "id": "4-romana-invitatia",
        "titlu": "Invitația: la o zi de naștere, la film, la picnic",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-invitatia"
+       ]
       },
       {
        "id": "4-romana-cartea-postala-plicul",
        "titlu": "Cartea poștală și plicul: datele destinatarului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-cartea-postala-plicul"
+       ]
       },
       {
        "id": "4-romana-mesajul-text-emailul",
        "titlu": "Mesajul text și emailul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-mesajul-text-emailul"
+       ]
       }
      ]
     },
@@ -1869,38 +1875,50 @@
       {
        "id": "4-romana-descriem-un-personaj",
        "titlu": "Descriem un personaj din carte, din film sau imaginar",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-descriem-un-personaj"
+       ]
       },
       {
        "id": "4-romana-intamplarea-imaginata",
        "titlu": "Relatăm o întâmplare imaginată: alt final, o continuare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-intamplarea-imaginata"
+       ]
       },
       {
        "id": "4-romana-informatii-scoala",
        "titlu": "Oferim informații despre școală și activitățile noastre",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-informatii-scoala"
+       ]
       },
       {
        "id": "4-romana-solicitari",
        "titlu": "Solicitări formale și informale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-solicitari"
+       ]
       },
       {
        "id": "4-romana-prezentarea-proiectului",
        "titlu": "Prezentăm un proiect în ordine logică și cronologică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-prezentarea-proiectului"
+       ]
       },
       {
        "id": "4-romana-conversatia",
        "titlu": "Pornim și menținem o conversație; ne spunem părerea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-conversatia"
+       ]
       }
      ]
     },
@@ -1911,20 +1929,26 @@
       {
        "id": "4-romana-ortografia",
        "titlu": "Găsim și corectăm greșelile de ortografie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-ortografia"
+       ]
       },
       {
        "id": "4-romana-punctuatia",
        "titlu": "Găsim și corectăm greșelile de punctuație",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-punctuatia"
+       ]
       },
       {
        "id": "4-romana-portretul-scris",
        "titlu": "Scriem un portret după un plan simplu",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "lucru",
+       "animate": [
+        "cl4-portretul-scris"
+       ]
       },
       {
        "id": "4-romana-ne-prezentam-in-scris",
@@ -1978,8 +2002,8 @@
     }
    ],
    "total": 35,
-   "gata": 12,
-   "lucru": 4
+   "gata": 22,
+   "lucru": 6
   },
   {
    "clasa": 3,
