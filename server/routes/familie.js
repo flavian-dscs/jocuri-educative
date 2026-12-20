@@ -486,6 +486,7 @@ router.post('/copii/:id/exerseaza', (req, res) => {
 });
 // ---------- 🏛️ Muzeul meu: sălile, vitrina copilului, exponatele vizitate ----------
 router.get('/copii/:id/muzeu', (req, res) => res.json(require('../muzeu').stare(copilul(req))));
+router.post('/copii/:id/muzeu/duel', (req, res) => res.json(require('../muzeu').duel(copilul(req), req.body || {})));
 router.post('/copii/:id/muzeu/:sala/:exponat', (req, res) => res.json(require('../muzeu').gata(copilul(req), req.params.sala, req.params.exponat, req.body || {})));
 // ---------- 💡 „Știai că?” al zilei (Sclipi) ----------
 router.get('/copii/:id/stiai-azi', (req, res) => res.json({ fapt: require('../stiai').azi(copilul(req)) }));

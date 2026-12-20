@@ -17,6 +17,15 @@ db.exec(`CREATE TABLE IF NOT EXISTS muzeu_exponate (
   PRIMARY KEY (student_id, sala, exponat)
 )`);
 
+// „Duelul uriașilor” (jocul de cărți cu dinozauri): câte jocuri, câte câștigate, câte răsplătite azi
+db.exec(`CREATE TABLE IF NOT EXISTS muzeu_duel (
+  student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+  jucate     INTEGER NOT NULL DEFAULT 0,
+  castigate  INTEGER NOT NULL DEFAULT 0,
+  zi         TEXT,
+  rasplatite INTEGER NOT NULL DEFAULT 0   -- jocuri câștigate răsplătite cu bănuți în ziua „zi”
+)`);
+
 const F = () => require('./familie');
 // sălile muzeului (deocamdată una); celelalte apar pe rând (animale, plante, arheologie, spațiu…)
 const SALI = [{ id: 'dinozauri', nume: 'Lumea dinozaurilor', icon: '🦖', fisier: 'dinozauri/specii.json' }];
@@ -72,4 +81,24 @@ function gata(s, sala, exponat, { corecte, total, sec } = {}) {
   return { corecte, total, stele, nou, banuti, vazute, din: lista.length, ramas: F().ramas(s.id) };
 }
 
-module.exports = { SALI, exponate, stare, gata };
+const DUEL_BANUTI = 3;
+const DUEL_PE_ZI = 3; // câte jocuri câștigate pe zi aduc bănuți (jocul rămâne deschis oricât)
+
+/** S-a terminat un joc „Duelul uriașilor” (copilul contra lui Kooli). */
+function duel(s, { castigat, sec } = {}) {
+  F().adaugaTimp(s.id, sec);
+  const zi = F().ziRo();
+  run('INSERT OR IGNORE INTO muzeu_duel (student_id) VALUES (?)', s.id);
+  run('UPDATE muzeu_duel SET rasplatite = 0, zi = ? WHERE student_id = ? AND (zi IS NULL OR zi <> ?)', zi, s.id, zi);
+  run('UPDATE muzeu_duel SET jucate = jucate + 1, castigate = castigate + ? WHERE student_id = ?', castigat ? 1 : 0, s.id);
+  let banuti = 0;
+  if (castigat && one('SELECT rasplatite FROM muzeu_duel WHERE student_id = ?', s.id).rasplatite < DUEL_PE_ZI) {
+    banuti = DUEL_BANUTI;
+    run('UPDATE muzeu_duel SET rasplatite = rasplatite + 1 WHERE student_id = ?', s.id);
+    run('UPDATE students SET coins = coins + ?, xp = xp + 5 WHERE id = ?', banuti, s.id);
+  }
+  const r = one('SELECT jucate, castigate FROM muzeu_duel WHERE student_id = ?', s.id);
+  return { ...r, banuti, ramas: F().ramas(s.id) };
+}
+
+module.exports = { SALI, exponate, stare, gata, duel };
