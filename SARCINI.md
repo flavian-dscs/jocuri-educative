@@ -68,11 +68,16 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    - [ ] Etapa 3: partide cu Pioni (3 niveluri) și cu familia; treapta 5 (strategii), centura albastră.
    - [ ] Etapa 4: partide cu prietenii, live și pe rând, cu reacții din listă.
    - Lipsesc: emoțiile animate ale lui Pioni; vocile lecțiilor (după 18 ianuarie 2027).
-3b. [ ] Stropitorii lui Kooli: joc 3D de ochit pentru 6–11 ani, fără sânge și fără moarte (cerut de Flavian pe
-   20 decembrie 2026). Stropitori de apă, vopsea și bule; Mâzglii de noroi care se spală și devin flori. Joacă
-   liberă + Laboratorul (întrebări din clasă → cristale → stropitori, abilități, costume). Propunerea:
-   https://claude.ai/artifact/5uHAcCzJ6ec42f6sNXjqs5. Așteaptă deciziile lui Flavian (nume, în cine se ochește,
-   din ce sunt întrebările, când începem, personaje).
+3b. [~] 💦 Bătălia Culorilor: joc 3D de ochit pentru 6–11 ani, fără sânge și fără moarte (cerut de Flavian pe
+   20 decembrie 2026). Propunerea: https://claude.ai/artifact/5uHAcCzJ6ec42f6sNXjqs5.
+   Deciziile lui Flavian: numele „Bătălia Culorilor” (îi plac toate, se poate schimba); se ochește în toate cele
+   4 feluri de ținte (pete de noroi, monștri din baloane, roboței, extratereștri pufoși); întrebările sunt din
+   toată materia clasei copilului; Kooli îl însoțește pe copil, Labo ține Laboratorul.
+   - [x] Etapa 1: parcul cu 10 valuri și steluțe (3/6/10), Laboratorul lui Labo (5 întrebări pe set, un cristal
+     pe răspuns bun, 20 pe zi; 60 pe perioada testării), 3 stropitori (pistol, dublă, tun cu baloane) și 3
+     abilități (salt dublu, role, scut-umbrelă) deblocate pentru totdeauna, recorduri, 8 abțibilduri, în cufăr.
+   - [ ] Etapa 2–4: încă 4 lumi cu „șefi” prietenoși, restul stropitorilor și abilităților, Lada-întrebare,
+     costume; joc în doi (co-op); arena „Pictează”.
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
 5. [ ] Grădina mea + sezonul lunar.
 6. [ ] Desenul meu animat (copilul își alege personajul; după creditele de voce).

@@ -1,0 +1,116 @@
+/* 💦 Bătălia Culorilor: meniul, Laboratorul lui Labo, echipamentul și butoanele din parc */
+
+.f-btn.verde { background: #16a34a; color: #fff; box-shadow: 0 4px 0 #15803d; }
+.f-btn:disabled { opacity: .55; cursor: not-allowed; }
+
+.cul-bara .nume { font-weight: 900; }
+.cul-cristale { background: #ede9fe; color: #5b21b6; }
+.cul-cristale.cul-plus { animation: cul-plus .7s ease; }
+@keyframes cul-plus { 0% { transform: scale(1); } 40% { transform: scale(1.35); background: #c4b5fd; } 100% { transform: scale(1); } }
+
+/* personajul care vorbește (Kooli sau Labo) */
+.cul-vorbitor { display: flex; gap: 10px; align-items: center; background: #fff; border-radius: 18px; padding: 10px 12px; margin: 10px 0; box-shadow: 0 2px 10px #0f172a14; }
+.cul-vorbitor-img { flex: none; width: 64px; height: 64px; display: grid; place-items: center; }
+.cul-vorbitor-img img { width: 64px; height: 64px; object-fit: contain; }
+.cul-vorbitor b { display: block; color: #7c3aed; font-size: .85rem; }
+.cul-bula { font-weight: 700; line-height: 1.35; }
+.cul-bula.nou { animation: cul-bula .35s ease; }
+@keyframes cul-bula { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.cul-testare { background: #fef9c3; color: #854d0e; border-radius: 12px; padding: 8px 12px; font-weight: 700; font-size: .85rem; margin: 6px 0; }
+
+/* butonul mare de joacă și cele două carduri */
+.cul-joaca { width: 100%; border: 0; cursor: pointer; font-family: inherit; color: #fff; text-align: left; display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 14px; align-items: center; padding: 18px 20px; border-radius: 22px; margin: 10px 0; background: linear-gradient(135deg, #0ea5e9, #a855f7 60%, #f97316); box-shadow: 0 6px 0 #7e22ce55; transition: transform .1s; }
+.cul-joaca:active { transform: translateY(3px); }
+.cul-joaca .ic { grid-row: span 2; font-size: 2.6rem; }
+.cul-joaca b { font-size: 1.4rem; }
+.cul-joaca small { opacity: .92; font-weight: 700; }
+.cul-doua { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+@media (max-width: 420px) { .cul-doua { grid-template-columns: 1fr; } }
+.cul-card { border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 4px; color: #1e293b; box-shadow: 0 3px 0 #0f172a1a; }
+.cul-card .ic { font-size: 1.8rem; }
+.cul-card b { font-size: 1.05rem; }
+.cul-card small { color: #475569; font-weight: 600; }
+.cul-card.lab { background: #ecfeff; }
+.cul-card.ech { background: #fff7ed; }
+
+.cul-h { margin: 0 0 10px; font-size: 1.05rem; }
+.cul-mic { font-size: .85rem; color: #64748b; margin: 8px 0 0; }
+.cul-recorduri { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
+@media (max-width: 460px) { .cul-recorduri { grid-template-columns: repeat(2, 1fr); } }
+.cul-recorduri div { background: #f8fafc; border-radius: 14px; padding: 10px 6px; }
+.cul-recorduri b { display: block; font-size: 1.2rem; }
+.cul-recorduri small { color: #64748b; font-weight: 600; font-size: .75rem; }
+.cul-tinte { display: grid; gap: 8px; }
+.cul-tinta { display: flex; gap: 10px; align-items: center; background: #f8fafc; border-radius: 14px; padding: 8px 10px; }
+.cul-tinta .ic { font-size: 1.8rem; flex: none; }
+.cul-tinta small { display: block; color: #475569; font-size: .82rem; }
+
+/* laboratorul */
+.cul-progres { display: flex; justify-content: space-between; gap: 8px; font-weight: 800; font-size: .85rem; color: #64748b; margin-bottom: 6px; }
+
+/* echipamentul */
+.cul-obiect { display: flex; gap: 10px; align-items: center; padding: 10px; border-radius: 14px; background: #f8fafc; margin-bottom: 8px; border: 2px solid transparent; }
+.cul-obiect.ales { border-color: #16a34a; background: #f0fdf4; }
+.cul-obiect.inchis .ic { filter: grayscale(.6); opacity: .75; }
+.cul-obiect .ic { font-size: 2rem; flex: none; width: 44px; text-align: center; }
+.cul-obiect .txt { flex: 1; min-width: 0; }
+.cul-obiect .txt small { display: block; color: #475569; font-size: .82rem; }
+.cul-obiect .txt small.cul-lipsa { color: #7c3aed; font-weight: 700; }
+.cul-obiect > button, .cul-ales { flex: none; }
+.cul-ales { font-weight: 800; color: #15803d; font-size: .9rem; }
+.cul-viitoare { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 4px; opacity: .7; }
+.cul-viitoare span { background: #f1f5f9; border-radius: 99px; padding: 3px 9px; font-size: .8rem; font-weight: 700; }
+
+/* ---------------------------------------------------------------- în parc */
+.lume-ecran.culori .lume-scena { cursor: crosshair; }
+.cul-picaturi { display: flex; gap: 0; padding-inline: 8px; font-size: .85rem; }
+.cul-picaturi span.gol { opacity: .25; filter: grayscale(1); }
+
+/* ținta din mijloc: se face verde când ești pe o țintă */
+.cul-cruce { position: absolute; left: 50%; top: 50%; width: 30px; height: 30px; transform: translate(-50%, -50%); pointer-events: none; }
+.cul-cruce::before, .cul-cruce::after { content: ''; position: absolute; background: #fff; border-radius: 2px; box-shadow: 0 0 3px #0008; }
+.cul-cruce::before { left: 14px; top: 3px; width: 3px; height: 24px; }
+.cul-cruce::after { top: 14px; left: 3px; height: 3px; width: 24px; }
+.cul-cruce span { position: absolute; inset: 0; border: 3px solid #ffffffcc; border-radius: 50%; transition: transform .12s, border-color .12s; }
+.cul-cruce.pe-tinta span { border-color: #22c55e; transform: scale(1.25); }
+.cul-cruce.pe-tinta::before, .cul-cruce.pe-tinta::after { background: #22c55e; }
+
+/* stropii de noroi/vopsea pe ecran când te murdărește cineva */
+.cul-pete { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.cul-pata { position: absolute; width: 120px; height: 100px; background: var(--c, #7c4a21); border-radius: 48% 52% 40% 60% / 55% 45% 60% 40%; opacity: .8; animation: cul-pata 1.4s ease-out forwards; box-shadow: 22px 18px 0 -28px var(--c), -26px 30px 0 -34px var(--c); }
+@keyframes cul-pata { 0% { transform: scale(.3); opacity: .95; } 15% { transform: scale(1); } 100% { transform: scale(1.05) translateY(30px); opacity: 0; } }
+
+/* butonul mare de stropit, cu rezervorul de apă în el */
+.cul-foc { position: absolute; right: calc(18px + env(safe-area-inset-right)); bottom: calc(96px + env(safe-area-inset-bottom)); width: 96px; height: 96px; border-radius: 50%; overflow: hidden; background: #ffffffb3; border: 4px solid #fff; box-shadow: 0 4px 14px #0f172a40; display: grid; place-items: center; touch-action: none; cursor: pointer; user-select: none; -webkit-user-select: none; }
+.cul-foc span { position: relative; z-index: 1; font-size: 2.4rem; }
+.cul-foc i { position: absolute; left: 0; right: 0; bottom: 0; height: var(--plin, 100%); background: linear-gradient(#38bdf8, #0284c7); opacity: .7; transition: height .1s linear; }
+.cul-foc.apasat { transform: scale(.94); }
+.cul-foc.gol { animation: cul-gol .5s ease 2; }
+@keyframes cul-gol { 50% { border-color: #f97316; } }
+/* săritul stă deasupra-stânga butonului de stropit */
+.lume-ecran.culori .cul-sari { right: calc(124px + env(safe-area-inset-right)); bottom: calc(150px + env(safe-area-inset-bottom)); width: 62px; height: 62px; font-size: 1.7rem; }
+
+/* abilitatea: se încarcă în cerc (--r = cât mai e de așteptat) */
+.cul-abil { position: absolute; right: calc(30px + env(safe-area-inset-right)); bottom: calc(206px + env(safe-area-inset-bottom)); width: 66px; height: 66px; border-radius: 50%; display: grid; place-items: center; font-size: 1.8rem; cursor: pointer; touch-action: none; border: 3px solid #fff; background: conic-gradient(#0f172a99 var(--r, 0deg), #ffffffc0 0); box-shadow: 0 3px 10px #0f172a40; }
+.cul-abil.gata { border-color: #facc15; animation: cul-abil 1.4s ease-in-out infinite; }
+@keyframes cul-abil { 50% { box-shadow: 0 0 0 6px #facc1555; } }
+
+.lume-ecran.culori .lume-ajutor { bottom: auto; top: 84px; } /* e în scenă, sub bară */
+/* Kooli vorbește sus, sub bară: jos sunt butoanele și copilul */
+.lume-ecran.culori .oras-kooli { right: auto; bottom: auto; top: calc(62px + env(safe-area-inset-top)); left: calc(10px + env(safe-area-inset-left)); flex-direction: row-reverse; align-items: flex-start; }
+.lume-ecran.culori .oras-kooli-text { border-radius: 4px 16px 16px 16px; }
+
+@media (hover: hover) and (pointer: fine) {
+  .cul-foc { width: 74px; height: 74px; bottom: calc(18px + env(safe-area-inset-bottom)); }
+  .cul-foc span { font-size: 1.8rem; }
+  .cul-abil { bottom: calc(104px + env(safe-area-inset-bottom)); right: calc(22px + env(safe-area-inset-right)); }
+}
+
+/* telefonul ținut pe lat: totul mai jos și mai mic */
+@media (max-height: 500px) {
+  .cul-foc { width: 80px; height: 80px; bottom: calc(14px + env(safe-area-inset-bottom)); }
+  .lume-ecran.culori .cul-sari { right: calc(108px + env(safe-area-inset-right)); bottom: calc(18px + env(safe-area-inset-bottom)); width: 56px; height: 56px; }
+  .cul-abil { right: calc(26px + env(safe-area-inset-right)); bottom: calc(104px + env(safe-area-inset-bottom)); width: 56px; height: 56px; font-size: 1.5rem; }
+  .lume-ecran.culori .oras-kooli { top: calc(58px + env(safe-area-inset-top)); max-width: 42%; }
+  .lume-ecran.culori .lume-ajutor { top: 8px; left: auto; right: calc(12px + env(safe-area-inset-right)); transform: none; max-width: 38%; }
+}

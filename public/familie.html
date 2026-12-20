@@ -176,6 +176,7 @@
   .f-joc.meserii { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
   .f-joc.oras { background: linear-gradient(135deg, #f97316, #0ea5e9); }
   .f-joc.sah { background: linear-gradient(135deg, #334155, #16a34a); }
+  .f-joc.culori { background: linear-gradient(135deg, #0ea5e9, #a855f7 60%, #f97316); }
   .f-meserii { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
   .f-meserie { border: 3px solid #e3e7ef; background: #fff; border-radius: 20px; padding: 10px 8px 12px; display: grid; justify-items: center; gap: 3px; font: inherit; cursor: pointer; box-shadow: 0 4px 0 #e3e7ef; }
   .f-meserie:hover { border-color: #1f5fd1; transform: translateY(-2px); }
@@ -516,13 +517,6 @@
   .oras-kooli-text { background: #fff; color: #1e293b; border-radius: 16px 16px 4px 16px; padding: 8px 12px; font-weight: 700; font-size: .88rem; box-shadow: 0 2px 8px #0003; order: -1; }
   .lume-ecran.oras .lume-ajutor { bottom: auto; top: 56px; }
   @media (max-width: 760px) { .lume-ecran.oras .lume-ajutor { top: 96px; } }
-  /* telefonul culcat: ecranul e scund, joystick-ul coboară ca să nu acopere tura */
-  @media (max-height: 500px) {
-    .lume-joy { bottom: calc(14px + env(safe-area-inset-bottom)); }
-    .lume-sari { bottom: calc(20px + env(safe-area-inset-bottom)); }
-    .lume-slot { width: 56px; height: 60px; }
-    .lume-slot .cub { width: 30px; height: 30px; }
-  }
   .oras-harta-rand { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
   .oras-harta-cl { border: 2px solid #1e293b22; border-radius: 12px; padding: 6px 4px; display: grid; justify-items: center; gap: 2px; cursor: pointer; font: inherit; color: #1e293b; }
   .oras-harta-cl .ic { font-size: 1.5rem; }
@@ -563,6 +557,13 @@
   @media (hover: hover) and (pointer: fine) { .lume-joy, .lume-sari { display: none !important; } }
   .lume-joy-b { width: 46px; height: 46px; border-radius: 50%; background: #ffffffd9; box-shadow: 0 2px 6px #0004; pointer-events: none; }
   .lume-sari { position: absolute; right: calc(22px + env(safe-area-inset-right)); bottom: calc(110px + env(safe-area-inset-bottom)); width: 70px; height: 70px; border-radius: 50%; background: #ffffffb3; display: grid; place-items: center; font-size: 2rem; font-weight: 900; color: #1e293b; touch-action: none; cursor: pointer; }
+  /* telefonul culcat: ecranul e scund, joystick-ul coboară ca să nu acopere tura */
+  @media (max-height: 500px) {
+    .lume-joy { bottom: calc(14px + env(safe-area-inset-bottom)); }
+    .lume-sari { bottom: calc(20px + env(safe-area-inset-bottom)); }
+    .lume-slot { width: 56px; height: 60px; }
+    .lume-slot .cub { width: 30px; height: 30px; }
+  }
   .lume-strat { position: absolute; inset: 0; z-index: 5; display: none; align-items: center; justify-content: center; background: #0f172a66; padding: 12px; }
   .lume-strat.deschis { display: flex; }
   .lume-panou { background: #fff; border-radius: 22px; padding: 18px; width: min(100%, 460px); max-height: 100%; overflow-y: auto; display: grid; gap: 10px; touch-action: pan-y; }
