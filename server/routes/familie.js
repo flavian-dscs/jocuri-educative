@@ -477,6 +477,10 @@ router.get('/copii/:id/trofee', (req, res) => res.json(TS.vitrina(copilul(req).i
 // poveștile citite acasă: steluțe, bănuți pentru steluțele noi; poveștile de noapte bună doar se țin minte
 router.get('/copii/:id/povesti', (req, res) => res.json(require('../povesti-copil').stare(copilul(req))));
 router.post('/copii/:id/povesti', (req, res) => res.json(require('../povesti-copil').citita(copilul(req), req.body)));
+// 🗝️ Cufărul cu jocuri: ce e deschis, descoperirile, jocurile alese cu chei
+router.get('/copii/:id/cufar', (req, res) => res.json(require('../cufar').stare(copilul(req))));
+router.post('/copii/:id/cufar/deschide', (req, res) => res.json(require('../cufar').deschide(copilul(req), String(req.body?.joc || ''))));
+router.post('/copii/:id/cufar/vazut', (req, res) => res.json(require('../cufar').vazut(copilul(req))));
 router.post('/copii/:id/scriem', (req, res) => res.json(require('../povesti-copil').scris(copilul(req), req.body)));
 router.post('/copii/:id/timp-bonus/:sid', (req, res) => res.json(TB.raspunde(copilul(req), req.params.sid, req.body?.raspunsuri)));
 // ---------- Kooli: turul de la prima intrare, „știi să citești?”, salutul pe nume ----------

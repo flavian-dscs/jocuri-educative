@@ -19,6 +19,11 @@ db.exec(`CREATE TABLE IF NOT EXISTS setari_copil (
   updated_at  TEXT NOT NULL DEFAULT (datetime('now'))
 )`);
 
+// „Toate jocurile deschise”: părintele poate sări peste deblocarea treptată din Cufărul cu jocuri
+{
+  const col = db.prepare('PRAGMA table_info(setari_copil)').all().map((c) => c.name);
+  if (col.length && !col.includes('toate_jocurile')) db.exec('ALTER TABLE setari_copil ADD COLUMN toate_jocurile INTEGER NOT NULL DEFAULT 0');
+}
 // minutele pe care le poate alege părintele; 0 = fără limită (doar cu Premium)
 const LIMITE_MIN = [10, 15, 20, 30, 45, 60, 0];
 /** Recomandarea pentru timpul pe zi, după clasă (0 = pregătitoare). */
@@ -36,6 +41,7 @@ function alese(studentId) {
     dislexie: r?.dislexie ?? 0,
     contrast: r?.contrast ?? 0,
     voce_lenta: r?.voce_lenta ?? 0,
+    toate_jocurile: r?.toate_jocurile ?? 0,
   };
 }
 
@@ -56,6 +62,7 @@ function pentru(studentId, grade = 1) {
     dislexie: !!a.dislexie,
     contrast: !!a.contrast,
     voce_lenta: !!a.voce_lenta,
+    toate_jocurile: !!a.toate_jocurile,
     recomandare: recomandare(g),
   };
 }
@@ -65,7 +72,7 @@ function salveaza(studentId, b = {}) {
   run('INSERT INTO setari_copil (student_id) VALUES (?) ON CONFLICT (student_id) DO NOTHING', studentId);
   const sets = [];
   const vals = [];
-  for (const c of ['liga', 'dislexie', 'contrast', 'voce_lenta']) {
+  for (const c of ['liga', 'dislexie', 'contrast', 'voce_lenta', 'toate_jocurile']) {
     const v = bool(b[c]);
     if (v !== undefined) { sets.push(`${c} = ?`); vals.push(v); }
   }
