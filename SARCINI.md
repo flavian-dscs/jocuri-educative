@@ -18,14 +18,16 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
 5. [ ] Grădina mea + sezonul lunar.
 6. [ ] Desenul meu animat (copilul își alege personajul; după creditele de voce).
-7. [ ] Regulile sporturilor — Flavian a spus „Fără sport”: nu le facem până nu spune altfel.
+7. [ ] Regulile sporturilor (confirmat de Flavian: le facem). „Fără sport” însemna fără lecțiile de educație fizică,
+   nu fără regulile sporturilor.
 
 **În așteptare (depind de Flavian)**
 - [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni, Cifo. Lipsesc GIF-urile pentru Labo, Clepsi,
   Globi, Noti, Penso, Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
-- [ ] Lecțiile rămase din clasa a IV-a (135): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
-  Muzică 11, Ed. fizică 29, Joc și mișcare 9 — după refacerea cu emoții.
+- [ ] Lecțiile rămase din clasa a IV-a (106): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
+  Muzică 11 — după refacerea cu emoții. Fără lecțiile de sport (Ed. fizică 29): Flavian a spus „fără lecțiile la sport”.
+  De confirmat: Joc și mișcare (9) intră tot la sport? Și ce facem cu lecțiile de sport deja făcute (CP–III)?
 - [ ] Vocile lecțiilor fără voce (după reîncărcarea creditelor ElevenLabs, reînnoire 18 ian. 2027).
 - [ ] Muzeul meu: Sala Animalelor (cu sunetele animalelor; are nevoie de credite de voce), apoi Plante, Arheologie,
   Spațiu, Roci, Satul, Invenții. Dinozaurii: pozele de la Nano Banana.
