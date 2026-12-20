@@ -32,9 +32,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti.
   Lipsesc GIF-urile pentru Penso, Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
-- [ ] Lecțiile rămase din clasa a IV-a (106): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
-  Muzică 11 — după refacerea cu emoții. Fără lecțiile de sport (Ed. fizică 29): Flavian a spus „fără lecțiile la sport”.
-  De confirmat: Joc și mișcare (9) intră tot la sport? Și ce facem cu lecțiile de sport deja făcute (CP–III)?
+- [ ] Lecțiile rămase din clasa a IV-a: Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
+  Muzică 11, Joc și mișcare 9 — după refacerea cu emoții. Fără lecțiile noi de Ed. fizică (29): „fără lecțiile la sport”.
+  Decis de Flavian (20 dec.): nu eliminăm nimic deocamdată — lecțiile de sport deja făcute (CP–III) și Joc și mișcare rămân.
 - [ ] Vocile lecțiilor fără voce (după reîncărcarea creditelor ElevenLabs, reînnoire 18 ian. 2027).
 - [ ] Muzeul meu, ce mai rămâne: sunetele animalelor (credite de voce), vocea faptelor din sălile noi (credite),
   pozele dinozaurilor de la Nano Banana.
