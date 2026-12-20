@@ -2874,11 +2874,12 @@ async function joacaCuKooli(c, niv) {
       h('div', { class: 'vs' }, `${i + 1}/${d.intrebari.length}`),
       h('div', { class: 'jucator' }, h('img', { class: 'f-joaca-kooli', src: Kooli.pozaKooli(), alt: '' }), h('span', { class: 'cine' }, 'Kooli'), h('b', {}, scor[1])));
     const gand = h('div', { class: 'f-kooli-gand' }, h('img', { src: Kooli.pozaKooli(), alt: '' }), h('span', {}, citimNoi ? '👂 Ascultă întrebarea…' : ['Mă gândesc', h('i', { class: 'puncte' }, '...')]));
-    // Kooli își arată emoția: se gândește, se bucură de punct, te aplaudă când câștigi (în joc nu e niciodată trist)
+    // Kooli își arată emoția: se gândește, se bucură de punct, te aplaudă când câștigi.
+    // E trist doar când are un motiv: chiar el a greșit sau n-a știut răspunsul.
     const EMOTIE_JOC = { '': 'ganditor', castiga: 'fericit', gresit: 'curios', pierde: 'bravo' };
-    const kooliZice = (text, fel = '') => {
+    const kooliZice = (text, fel = '', stare = EMOTIE_JOC[fel]) => {
       gand.className = `f-kooli-gand ${fel}`;
-      arataEmotie(gand.firstChild, Kooli.personajKooli(c), EMOTIE_JOC[fel] ?? null, { mare: false });
+      arataEmotie(gand.firstChild, Kooli.personajKooli(c), stare ?? null, { mare: false });
       gand.lastChild.replaceChildren(...[].concat(text)); // text sau listă (text + puncte animate)
     };
     const punct = (k) => {
@@ -2911,7 +2912,7 @@ async function joacaCuKooli(c, niv) {
         kooliGresit = ales;
         variante[ales].classList.add('rau');
         variante[ales].disabled = true;
-        kooliZice(h('b', {}, 'Hopa, am greșit! Acum e rândul tău! 🙈'), 'gresit');
+        kooliZice(h('b', {}, 'Hopa, am greșit! Acum e rândul tău! 🙈'), 'gresit', 'trist');
       }
     };
     const pornesteCursa = () => {
@@ -2942,7 +2943,7 @@ async function joacaCuKooli(c, niv) {
       Kooli.cititor.opreste();
       variante.forEach((b) => (b.disabled = true));
       if (kooliGresit >= 0) {
-        kooliZice('Am greșit amândoi! Uite răspunsul corect. 🤝', 'gresit');
+        kooliZice('Am greșit amândoi! Uite răspunsul corect. 🤝', 'gresit', 'trist');
         return inchide(null);
       }
       kooliZice(['Hmm, acum încerc eu', h('i', { class: 'puncte' }, '...')]);
@@ -2950,7 +2951,7 @@ async function joacaCuKooli(c, niv) {
         gata = false;
         raspundeKooli();
         if (!gata) {
-          kooliZice('Nici eu n-am știut! Uite răspunsul corect. 🤝', 'gresit');
+          kooliZice('Nici eu n-am știut! Uite răspunsul corect. 🤝', 'gresit', 'trist');
           inchide(null);
         }
       }, 1200);
@@ -2982,7 +2983,7 @@ async function joacaCuKooli(c, niv) {
         if (ok) punct(0);
         if (kOk) punct(1);
         const eu = q.choices[ales];
-        kooliZice(h('b', {}, ok && kOk ? `Și eu am zis: ${eu}! Câte un punct pentru fiecare! 🤝` : ok ? `Eu am zis: ${eu}. Tu ai știut! Bravo! 👏` : kOk ? `Eu am zis: ${eu}. Data viitoare o știi și tu! 💪` : 'Am greșit amândoi! Uite răspunsul corect. 🤝'), ok ? 'pierde' : kOk ? 'castiga' : 'gresit');
+        kooliZice(h('b', {}, ok && kOk ? `Și eu am zis: ${eu}! Câte un punct pentru fiecare! 🤝` : ok ? `Eu am zis: ${eu}. Tu ai știut! Bravo! 👏` : kOk ? `Eu am zis: ${eu}. Data viitoare o știi și tu! 💪` : 'Am greșit amândoi! Uite răspunsul corect. 🤝'), ok ? 'pierde' : kOk ? 'castiga' : 'gresit', !ok && !kOk ? 'trist' : undefined);
         setTimeout(() => nod.isConnected && (i++, pas()), 2300);
       }, 1100);
     };
