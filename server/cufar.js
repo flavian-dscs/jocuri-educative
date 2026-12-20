@@ -20,6 +20,7 @@ const APP = {
   lume: ['Lumea Cuburilor', '🏗️'],
   meserii: ['De-a meseriile', '👷'],
   'traseu-meu': ['Traseul meu', '🛠️'],
+  oras: ['Orașul Isteț', '🏙️'],
 };
 const START = ['animale', 'traseu', 'x-si-0', 'sotron'];
 // [lecții terminate, joc]
@@ -28,6 +29,7 @@ const DESCOPERIRI = [
   [4, 'spanzuratoarea'],
   [6, 'lume'],
   [9, 'nu-te-supara-frate'],
+  [10, 'oras'],
   [12, 'meserii'],
   [16, 'escape-classroom'],
   [20, 'traseu-meu'],

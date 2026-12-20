@@ -21,6 +21,17 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 
 **Urmează (ordinea confirmată)**
 2. [ ] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
+   Propunerea: doc-ul „Orașul Isteț — propunere”. Decis de Flavian (20 dec.): mai multe clădiri și meserii (20 în centru,
+   18 în 3 cartiere, 36 de meserii); „De-a meseriile” rămâne și joc separat.
+   - [x] Etapa 1, centrul (pe ramură, nepublicat): 20 de clădiri (Casa mea, Gara, 18 meserii: 13 din „De-a meseriile”
+     și 5 noi: bibliotecar, casier, farmacist, brutar, ghid de muzeu), mașina cu copilul la volan și Kooli în dreapta,
+     săgeata ghid, 3 semafoare cu treceri de pietoni (la roșu mașina nu intră), ture de 3–5 sarcini, stele de oraș,
+     bănuți (3/tură, 5 ture pe zi), insigne și uniforme la prima tură perfectă, 6 abțibilduri (Permis de conducere,
+     Poștașul orașului, Cumpărătorul isteț, Erou la urgențe…). Se descoperă în cufăr după 10 lecții.
+   - [ ] Etapa 2: gara și cartierele (Parcul și Lacul, Portul și Aeroportul, Satul), cu cele 7 meserii din
+     „De-a meseriile” rămase și 11 noi; vopsitul mașinii, vehicule noi.
+   - [ ] Etapa 3: cu prietenii (reacții, fără chat).
+   - De hotărât: Premium pentru cartiere? (la final, cu restul Premium).
 3. [ ] Școala de șah a lui Kooli (lecții: piesele, mutările, strategii simple).
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
 5. [ ] Grădina mea + sezonul lunar.

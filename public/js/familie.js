@@ -2242,6 +2242,239 @@ function meserieFinal(c, m, r, info) {
   ));
   if (r.stele === 3 || r.deblocat || (r.ultimul && r.trecut)) confettiSimplu();
 }
+// =================================================================== 🏙️ Orașul Isteț
+// Copilul conduce prin centrul orașului (3D, modulul oras.js). La o clădire cu meserie începe o tură de lucru:
+// la fiecare sarcină conduce până la clădirea arătată de săgeată și acolo răspunde la o întrebare.
+// Kooli stă în dreapta, în mașină, și îi spune ce are de făcut (cu emoțiile lui; trist doar la un răspuns greșit).
+async function orasEcran(c) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă orașul… 🏙️')));
+  let d;
+  let M;
+  try {
+    [d, M] = await Promise.all([api(`/copii/${c.id}/oras`), import('./oras.js')]);
+  } catch (e) {
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
+  }
+  if (d.ramas === 0) return gataPeAzi(c);
+  document.querySelector('.lume-ecran')?.remove();
+  const persK = Kooli.personajKooli(c);
+  const scena = h('div', { class: 'lume-scena' });
+  const strat = h('div', { class: 'lume-strat' });
+  const dupaId = new Map(d.cladiri.map((x) => [x.id, x]));
+  const meserieLa = (cl) => d.meserii.find((m) => m.cladire === cl.id);
+  const st3 = (n) => '⭐'.repeat(n) + '☆'.repeat(3 - n);
+  let joc = null;
+  let tura = null; // { t, k, corecte }
+  const ceas = cronometruJoc(c, d.ramas, () => iesi(() => gataPeAzi(c)));
+  const iesi = (unde) => {
+    ceas.opreste();
+    joc?.distruge();
+    ecran.remove();
+    document.body.classList.remove('lume-deschisa');
+    unde();
+  };
+  // Kooli, în colț: o replică scurtă, cu emoția potrivită
+  const kooliFata = h('div', { class: 'oras-kooli-fata' });
+  const kooliText = h('div', { class: 'oras-kooli-text' });
+  const kooliEl = h('div', { class: 'oras-kooli' }, kooliFata, kooliText);
+  let ultimaStare = null;
+  const spune = (text, stare = 'salut') => {
+    kooliText.textContent = text;
+    if (stare !== ultimaStare) {
+      ultimaStare = stare;
+      kooliFata.replaceChildren(imgEmotie(persK, stare, 58));
+    }
+    kooliEl.classList.add('vizibil');
+  };
+  const steleEl = h('small', {});
+  const deseneazaStele = () => steleEl.replaceChildren(`⭐ ${d.stele} din ${d.stele_max} · 🚦 ${d.semafor.opriri}/${d.semafor.permis}`);
+  deseneazaStele();
+  const turaEl = h('div', { class: 'oras-tura' });
+  const sus = h('div', { class: 'lume-sus' },
+    h('button', { class: 'lume-btn', title: 'Ieși din oraș', onclick: () => iesi(() => inapoiSau(c)) }, '←'),
+    h('div', { class: 'lume-titlu' }, '🏙️ Orașul Isteț', steleEl),
+    h('div', { class: 'lume-dreapta' }, ceas.pill, h('button', { class: 'lume-btn', title: 'Harta: alege unde mergi', onclick: () => harta() }, '🗺️')));
+  const ecran = h('div', { class: 'lume-ecran oras' }, sus, scena, turaEl, kooliEl, strat);
+  document.body.append(ecran);
+  document.body.classList.add('lume-deschisa');
+
+  const panou = (...copii) => {
+    joc?.setPauza(true);
+    strat.classList.add('deschis');
+    const p = h('div', { class: 'lume-panou' }, ...copii);
+    strat.replaceChildren(p);
+    return p;
+  };
+  const inchide = () => {
+    strat.classList.remove('deschis');
+    strat.replaceChildren();
+    joc?.setPauza(false);
+  };
+  const deseneazaTura = () => {
+    if (!tura) return turaEl.classList.remove('vizibil');
+    const m = tura.t.meserie;
+    turaEl.replaceChildren(h('b', {}, `${m.icon} ${m.nume}`), h('span', {}, ` · sarcina ${Math.min(tura.k + 1, tura.t.sarcini.length)} din ${tura.t.sarcini.length}`));
+    turaEl.classList.add('vizibil');
+  };
+
+  // 🗺️ harta: toate clădirile, pe rânduri, ca pe stradă; atingi una și săgeata te duce acolo
+  function harta() {
+    if (tura) return spune('Mai întâi terminăm tura! Urmează săgeata portocalie. 🧡', 'curios');
+    const rand = (r) => h('div', { class: 'oras-harta-rand' }, d.cladiri.filter((x) => x.rand === r).sort((a, b) => a.col - b.col).map((x) => {
+      const m = meserieLa(x);
+      return h('button', { class: 'oras-harta-cl', style: { background: x.culoare }, onclick: () => {
+        inchide();
+        joc.setTinta(x.id);
+        spune(`Mergem la ${x.icon} ${x.nume}! Urmează săgeata portocalie.`, 'curios');
+      } }, h('span', { class: 'ic' }, x.icon), h('b', {}, x.nume), m ? h('small', {}, st3(m.stele)) : null);
+    }));
+    panou(h('h2', {}, '🗺️ Unde mergem?'),
+      rand(0), rand(1), h('div', { class: 'oras-bulevard' }, '🚦 Bulevardul Meseriilor 🚦'), rand(2), rand(3), rand(4),
+      h('button', { class: 'f-btn alb', onclick: inchide }, 'Înapoi la volan'));
+  }
+
+  // ajuns la o clădire (fără tură)
+  function laCladire(cl) {
+    if (joc.tinta?.id === cl.id) joc.setTinta(null);
+    if (cl.id === 'casa') {
+      const facute = d.meserii.filter((m) => m.ture);
+      return panou(h('h2', {}, '🏠 Casa mea'),
+        h('p', {}, facute.length ? 'Meseriile în care ai lucrat în oraș:' : 'Încă n-ai lucrat în nicio meserie. Mergi la o clădire și începe o tură!'),
+        facute.length ? h('div', { class: 'oras-insigne' }, facute.map((m) => h('span', { class: 'f-pill' }, `${m.icon} ${m.nume} ${st3(m.stele)}`))) : null,
+        h('button', { class: 'btn-mare', onclick: inchide }, '🚗 La volan'));
+    }
+    if (cl.id === 'gara') {
+      return panou(h('h2', {}, '🚉 Gara'),
+        h('p', {}, 'De aici vor pleca trenurile spre cartierele noi: 🌳 Parcul și Lacul, ⚓ Portul și Aeroportul, 🌾 Satul de lângă oraș. Vin în curând!'),
+        h('button', { class: 'btn-mare', onclick: inchide }, '🚗 La volan'));
+    }
+    const m = meserieLa(cl);
+    if (!m) return;
+    spune(`Am ajuns la ${cl.icon} ${cl.nume}! Vrei să fii ${m.nume.toLowerCase()}?`, 'curios');
+    const mesaj = h('div', {});
+    panou(h('div', { class: 'oras-cl-sus', style: { background: cl.culoare } }, h('span', { class: 'ic' }, cl.icon), h('div', {}, h('h2', {}, cl.nume), h('div', {}, `Meseria: ${m.icon} ${m.nume}`))),
+      h('p', { class: 'f-centru oras-stele' }, st3(m.stele)),
+      h('p', {}, `O tură de lucru: ${d.sarcini_pe_tura} sarcini prin oraș. La fiecare, conduci până unde arată săgeata și răspunzi la o întrebare.`),
+      d.banuti.ramase_azi ? h('p', { class: 'f-mic' }, `💰 +${d.banuti.pe_tura} bănuți pentru o tură bună (încă ${d.banuti.ramase_azi} azi)`) : h('p', { class: 'f-mic' }, 'Azi ai adunat toți bănuții din oraș. Stelele se adună în continuare! ⭐'),
+      mesaj,
+      h('div', { class: 'f-rand-btn' },
+        h('button', { class: 'btn-mare', onclick: async (e) => {
+          e.currentTarget.disabled = true;
+          try {
+            incepeTura(await api(`/copii/${c.id}/oras/start`, { meserie: m.id }));
+          } catch (er) {
+            e.currentTarget.disabled = false;
+            mesaj.replaceChildren(eroare(er.message));
+          }
+        } }, '▶ Începe tura'),
+        h('button', { class: 'f-btn alb', onclick: () => (inchide(), spune('Bine, ne plimbăm! Alege altă clădire.', 'salut')) }, 'Mai târziu')));
+  }
+
+  function incepeTura(t) {
+    tura = { t, k: 0, corecte: 0 };
+    inchide();
+    urmatoarea();
+  }
+  function urmatoarea() {
+    const x = tura.t.sarcini[tura.k];
+    const cl = dupaId.get(x.la);
+    joc.setTinta(cl.id, { tura: true });
+    deseneazaTura();
+    spune(`${tura.t.drum} ${cl.icon} ${cl.nume}! Urmează săgeata portocalie.`, tura.k ? 'curios' : 'salut');
+  }
+
+  // ajuns la clădirea sarcinii: întrebarea
+  function laTinta() {
+    const k = tura.k;
+    const x = tura.t.sarcini[k];
+    const variante = x.choices.map((txt, i) => h('button', { class: 'f-varianta', onclick: async () => {
+      variante.forEach((b) => (b.disabled = true));
+      let r;
+      try {
+        r = await api(`/copii/${c.id}/oras/raspuns`, { tura: tura.t.tura, i: k, ales: i });
+      } catch (e) {
+        variante.forEach((b) => (b.disabled = false));
+        return p.append(eroare(e.message));
+      }
+      variante[r.raspuns]?.classList.add('bine');
+      window.Joc?.sunet?.[r.corect ? 'ok' : 'gresit']?.();
+      if (r.corect) {
+        tura.corecte++;
+        spune(['Bravo! 🎉', 'Perfect!', 'Așa da!', 'Ești un adevărat profesionist!'][k % 4], 'bravo');
+      } else {
+        variante[i].classList.add('rau');
+        spune(`Nu-i nimic! Răspunsul bun era: ${x.choices[r.raspuns]}. Data viitoare iese! 💪`, 'trist');
+      }
+      tura.k++;
+      const gata = () => (r.gata ? rezultat(r.rezultat) : (inchide(), urmatoarea()));
+      if (r.corect && !r.gata) setTimeout(gata, 900);
+      else p.append(h('button', { class: 'btn-mare', onclick: gata }, r.gata ? 'Vezi cum a mers tura' : 'Mai departe 🚗'));
+    } }, txt));
+    spune('Hai să ne gândim împreună… 🤔', 'ganditor');
+    const p = panou(
+      h('div', { class: 'lume-mina-sus' }, h('b', {}, `${tura.t.meserie.icon} Sarcina ${k + 1} din ${tura.t.sarcini.length}`)),
+      x.scena ? h('div', { class: 'f-vizual' }, x.scena) : null,
+      h('h2', { class: 'f-intrebare' }, x.text),
+      h('div', { class: 'f-variante' }, variante));
+    p.classList.add('mina');
+  }
+
+  async function rezultat(r) {
+    const m = tura.t.meserie;
+    tura = null;
+    deseneazaTura();
+    joc.setTinta(null);
+    try {
+      Object.assign(d, await api(`/copii/${c.id}/oras`));
+      deseneazaStele();
+    } catch {
+      /* rămân stelele de dinainte */
+    }
+    spune(r.stele === 3 ? 'Tură perfectă! Sunt mândru de tine! 🏆' : r.stele ? 'Tură reușită! Mai facem una?' : 'Am terminat tura. Data viitoare iese și mai bine!', r.stele ? 'fericit' : 'salut');
+    panou(h('div', { class: 'f-centru' }, imgEmotie(persK, r.stele ? 'bravo' : 'salut', 110)),
+      h('h2', { class: 'f-centru' }, `${m.icon} ${m.nume}: tura e gata!`),
+      h('p', { class: 'f-centru oras-stele' }, st3(r.stele)),
+      h('p', { class: 'f-centru' }, `${r.corecte} din ${r.din} răspunsuri bune`),
+      r.bani ? h('div', { class: 'lume-rezultat' }, h('span', { class: 'mare' }, `💰 +${r.bani}`), h('b', {}, 'bănuți pentru tura bună!')) : null,
+      r.insigna ? h('div', { class: 'lume-rezultat' }, h('span', { class: 'mare' }, '🏅'), h('b', {}, `Insignă nouă: ${r.insigna}`)) : null,
+      r.uniforma ? h('p', { class: 'f-centru' }, '👕 Ai primit și uniforma meseriei! O găsești la garderobă.') : null,
+      h('div', { class: 'f-rand-btn' },
+        h('button', { class: 'btn-mare', onclick: async (e) => {
+          e.currentTarget.disabled = true;
+          try {
+            incepeTura(await api(`/copii/${c.id}/oras/start`, { meserie: m.id }));
+          } catch (er) {
+            e.currentTarget.replaceWith(eroare(er.message));
+          }
+        } }, '🔁 Încă o tură'),
+        h('button', { class: 'f-btn alb', onclick: () => (inchide(), spune('Unde mergem acum? Alege o clădire sau deschide harta 🗺️.', 'curios')) }, '🚗 Plimbă-te prin oraș')));
+    if (r.stele === 3) confettiSimplu();
+  }
+
+  const eu = d.eu;
+  joc = new M.Oras(scena, {
+    cladiri: d.cladiri,
+    avatarSVG: eu.emoji ? null : avatarSVG({ gender: eu.gender, level: eu.level, tinuta: eu.tinuta }),
+    emoji: eu.emoji,
+    kooliSrc: Kooli.pozaKooli(c),
+    laCladire,
+    laTinta,
+    laMesaj: (t, stare) => spune(t, stare),
+    laSemafor: async () => {
+      try {
+        const r = await api(`/copii/${c.id}/oras/semafor`, { opriri: 1 });
+        d.semafor = { opriri: r.opriri, permis: r.permis };
+        deseneazaStele();
+        spune(r.opriri >= r.permis ? 'Ai oprit frumos la roșu. Ești un șofer de nota 10! 🪪' : `Bravo, ai așteptat verdele! 🚦 (${r.opriri} din ${r.permis} pentru Permisul de conducere)`, 'bravo');
+      } catch {
+        /* fără internet: doar nu numărăm */
+      }
+    },
+  });
+  ecran.__joc = joc; // pentru testele din browser
+  spune(`Bună, ${c.first_name}! Eu stau lângă tine, în dreapta. Condu până la o clădire și oprește în cercul galben! 🚗`, 'salut');
+}
+
 // câteva steluțe care cad, fără bibliotecă
 function confettiSimplu() {
   for (let k = 0; k < 24; k++) {
@@ -2621,6 +2854,7 @@ async function jocuriPentruRoata(c, mod, partener) {
     if (jocDeschis('lume')) app('mina', '⛏️', 'Mina din Lumea Cuburilor', () => ((inapoiLa[c.id] = () => joacaEcran(c)), lumeEcran(c, null, { mina: true })));
     if (jocDeschis('traseu')) app('traseu', '🏃', 'Traseul cu obstacole', () => ((inapoiLa[c.id] = () => joacaEcran(c)), traseuEcran(c)));
     if (jocDeschis('magazin')) app('magazin', '🏪', 'Magazinul meu', () => ((inapoiLa[c.id] = () => joacaEcran(c)), magazinEcran(c)));
+    if (jocDeschis('oras')) app('oras', '🏙️', 'Orașul Isteț', () => ((inapoiLa[c.id] = () => joacaEcran(c)), orasEcran(c)));
   }
   if (mod === 'oricare' || mod === 'kooli') {
     const v = victoriiKooli(c);
@@ -3099,7 +3333,7 @@ const deschideJocCufar = (c, j) => {
     deschideJocClasic(c, g, { mod: m, cu: m === 'kooli' ? 'Kooli' : '' }, () => cufarEcran(c));
   });
   inapoiLa[c.id] = () => cufarEcran(c);
-  return ({ animale: animaleEcran, traseu: traseuEcran, magazin: magazinEcran, lume: lumeEcran, meserii: meseriiEcran, 'traseu-meu': traseeMeleEcran })[j.id]?.(c);
+  return ({ animale: animaleEcran, traseu: traseuEcran, magazin: magazinEcran, lume: lumeEcran, meserii: meseriiEcran, 'traseu-meu': traseeMeleEcran, oras: orasEcran })[j.id]?.(c);
 };
 /** Ecranul cufărului: cheile, următoarea descoperire, jocurile deschise și cele încă închise. */
 async function cufarEcran(c, deschisAcum = null) {
@@ -3204,6 +3438,7 @@ function jocuriCard(c) {
     h('button', { class: 'f-joc scriem', onclick: () => scriemFamilie(c) }, h('span', { class: 'ic' }, '✍️'), h('b', {}, 'Scriem'), h('small', {}, 'Litere și cifre cu degetul')),
     h('button', { class: 'f-joc muzeu', onclick: () => muzeuEcran(c, { pagina, api, acasa, confetti: confettiSimplu }) }, h('span', { class: 'ic' }, '🏛️'), h('b', {}, 'Muzeul meu'), h('small', {}, 'Dinozauri și multe altele')),
     daca('lume', h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula'))),
+    daca('oras', h('button', { class: 'f-joc oras', onclick: () => orasEcran(c) }, h('span', { class: 'ic' }, '🏙️'), h('b', {}, 'Orașul Isteț'), h('small', {}, 'Condu prin oraș și lucrează'))),
     daca('meserii', h('button', { class: 'f-joc meserii', onclick: () => meseriiEcran(c) }, h('span', { class: 'ic' }, '👷'), h('b', {}, 'De-a meseriile'), h('small', {}, 'Doctor, pompier, pilot…'))),
     daca('traseu', h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!'))),
     daca('traseu-meu', h('button', { class: 'f-joc traseu-meu', onclick: () => traseeMeleEcran(c) }, h('span', { class: 'ic' }, '🛠️'), h('b', {}, 'Traseul meu'), h('small', {}, 'Fă-l tu, joacă-l cu prietenii'))),
