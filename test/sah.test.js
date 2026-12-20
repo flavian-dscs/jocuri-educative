@@ -221,3 +221,97 @@ test('serverul: lecțiile pe rând, steluțele, bănuții, centura, Războiul pi
     server.close();
   }
 });
+
+test('problemele zilei: o singură rezolvare fiecare, niveluri cu centuri, steluțe, indiciu, bănuți, seria zilelor', async () => {
+  const P = require('../public/js/sah-probleme.mjs');
+  const pp = ([fen, tip]) => ({ tip, poz: { fen } });
+  const bune = (x) => {
+    const poz = S.pozitie(x);
+    return R.legale(poz).map((m) => ({ de: R.nume(poz, m.de), la: R.nume(poz, m.la), promo: m.promo })).filter((m) => S.verifica(x, m));
+  };
+  // banca: 5 niveluri, fiecare problemă cu exact o rezolvare
+  assert.strictEqual(P.NIVELURI.length, 5);
+  for (const lista of P.PROBLEME) {
+    assert.ok(lista.length >= 30);
+    for (const x of lista) assert.strictEqual(new Set(bune(pp(x)).map((m) => m.de + m.la)).size, 1, x[0]);
+  }
+
+  const { createApp } = require('../server/index');
+  const { run } = require('../server/db');
+  const Sah = require('../server/sah');
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  let cookie = '';
+  const p = async (method, url, body) => {
+    const res = await fetch(root + '/api/familie' + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+    const set = res.headers.get('set-cookie');
+    if (set) cookie = set.split(';')[0];
+    return { status: res.status, body: await res.json() };
+  };
+  const zi = (d) => (process.env.ZI_AZI = d);
+  try {
+    zi('2027-03-01');
+    await p('POST', '/inscriere', { email: 'sah-probleme@ex.ro', password: 'parola123', acord: true });
+    const c = (await p('POST', '/copii', { first_name: 'Ioana', grade: 3, gender: 'F' })).body.copil;
+    const u = `/copii/${c.id}/sah`;
+    const sol = (n, k) => {
+      const x = Sah.__problema(process.env.ZI_AZI, n, k);
+      return bune({ tip: x.tip, poz: { fen: x.fen } })[0];
+    };
+    const gresita = (n, k) => {
+      const x = Sah.__problema(process.env.ZI_AZI, n, k);
+      const poz = R.din(x.fen);
+      const s = sol(n, k);
+      const m = R.legale(poz).find((y) => R.nume(poz, y.de) + R.nume(poz, y.la) !== s.de + s.la);
+      return { de: R.nume(poz, m.de), la: R.nume(poz, m.la) };
+    };
+    let st = (await p('GET', u)).body;
+    assert.strictEqual(st.probleme.niveluri.length, 5);
+    assert.strictEqual(st.probleme.niveluri[0].deschis, false);
+    assert.strictEqual(st.probleme.niveluri[0].probleme[0].fen, undefined, 'nivelul închis nu arată pozițiile');
+    assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).status, 403);
+
+    // centura albă deschide nivelul 1
+    run("INSERT INTO sah_centuri (student_id, centura) VALUES (?, 'alba')", c.id);
+    st = (await p('GET', u)).body;
+    assert.strictEqual(st.probleme.niveluri[0].deschis, true);
+    assert.strictEqual(st.probleme.niveluri[0].probleme.length, 3);
+    assert.strictEqual(st.probleme.niveluri[1].deschis, false);
+    assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: { de: 'a1', la: 'h8' } })).status, 400);
+
+    // o greșeală, apoi bine: 2 steluțe, 2 bănuți, primul abțibild
+    let r = (await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: gresita(1, 0) })).body;
+    assert.strictEqual(r.corect, false);
+    r = (await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).body;
+    assert.deepStrictEqual([r.corect, r.stele, r.bani, r.serie], [true, 2, 2, 1]);
+    assert.ok(r.abtibilduri_noi.some((a) => a.cheie === 'sah-problema'));
+    assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).body.deja, true);
+    // indiciul arată piesa bună și lasă cel mult 2 steluțe
+    assert.strictEqual((await p('POST', `${u}/indiciu`, { nivel: 1, k: 1 })).body.de, sol(1, 1).de);
+    assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 1, mutare: sol(1, 1) })).body.stele, 2);
+    assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 2, mutare: sol(1, 2) })).body.stele, 3);
+
+    // bănuți cel mult pentru 6 probleme pe zi
+    run("INSERT INTO sah_centuri (student_id, centura) VALUES (?, 'galbena'), (?, 'portocalie')", c.id, c.id);
+    const plati = [];
+    for (const [n, k] of [[2, 0], [2, 1], [2, 2], [3, 0]]) plati.push((await p('POST', `${u}/problema`, { nivel: n, k, mutare: sol(n, k) })).body.bani);
+    assert.deepStrictEqual(plati, [2, 2, 2, 0]);
+
+    // seria: 3 zile la rând → +5 bănuți; o zi sărită o resetează
+    zi('2027-03-02');
+    r = (await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).body;
+    assert.strictEqual(r.serie, 2);
+    zi('2027-03-03');
+    r = (await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).body;
+    assert.deepStrictEqual([r.serie, r.premii, r.bani], [3, [{ zile: 3, bani: 5 }], 7]);
+    zi('2027-03-05');
+    st = (await p('GET', u)).body;
+    assert.deepStrictEqual([st.probleme.serie, st.probleme.serie_azi], [0, false]);
+    // problemele se schimbă de la o zi la alta
+    assert.notStrictEqual(Sah.__problema('2027-03-05', 1, 0).fen, Sah.__problema('2027-03-06', 1, 0).fen);
+  } finally {
+    delete process.env.ZI_AZI;
+    server.close();
+  }
+});

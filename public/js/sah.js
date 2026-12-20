@@ -223,6 +223,7 @@ function scoala(c, st, mesaj = null) {
     pioni,
     st.testare ? h('p', { class: 'sah-testare' }, '🧪 Toate lecțiile sunt deschise pentru testare.') : null,
     centuri,
+    problemeZilei(c, st),
     h('div', { class: 'sah-jocuri' },
       h('button', { class: `sah-joc${R_.deschis ? '' : ' inchis'}`, disabled: !R_.deschis, onclick: () => razboiEcran(c, st) },
         h('span', { class: 'ic' }, R_.deschis ? '🏁' : '🔒'), h('b', {}, 'Războiul pionilor'),
@@ -230,6 +231,128 @@ function scoala(c, st, mesaj = null) {
       h('button', { class: 'sah-joc', onclick: () => colectieEcran(c, st) }, h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Colecția mea'), h('small', {}, 'Table și piese noi, pe bănuți'))),
     ...trepte,
   );
+}
+
+// ---------------------------------------------------------------- 🧩 problemele zilei
+function problemeZilei(c, st) {
+  const P = st.probleme;
+  if (!P) return null;
+  const facute = P.niveluri.reduce((n, x) => n + x.probleme.filter((p) => p.stele).length, 0);
+  const urm = P.praguri.find((x) => !x.luat);
+  return h('section', { class: 'sah-zilei' },
+    h('div', { class: 'sah-zilei-cap' },
+      h('div', {}, h('b', {}, '🧩 Problemele zilei'), h('small', {}, `Câte 3 pe fiecare nivel, noi în fiecare zi · azi ai rezolvat ${facute}`)),
+      h('div', { class: `sah-serie${P.serie_azi ? ' azi' : ''}`, title: 'Zile la rând cu cel puțin o problemă rezolvată' }, h('b', {}, `🔥 ${P.serie}`), h('small', {}, P.serie === 1 ? 'zi la rând' : 'zile la rând'))),
+    !P.serie_azi && P.serie ? h('p', { class: 'sah-zilei-nota' }, `Rezolvă o problemă azi ca să nu pierzi seria de ${P.serie} ${P.serie === 1 ? 'zi' : 'zile'}! 🔥`) : null,
+    urm ? h('p', { class: 'sah-zilei-nota mic' }, `La ${urm.zile} zile la rând: +${urm.bani} 💰`) : null,
+    h('div', { class: 'sah-niveluri' }, ...P.niveluri.map((n) => h('button', {
+      class: `sah-nivel${n.deschis ? '' : ' inchis'}`,
+      style: `--nivel:${n.culoare}`,
+      disabled: !n.deschis,
+      onclick: () => (st.ramas === 0 ? U.gataPeAzi(c) : problemeEcran(c, st, n.id)),
+    }, h('span', { class: 'ic' }, n.deschis ? n.icon : '🔒'), h('b', {}, `${n.id}. ${n.titlu}`),
+      h('small', {}, n.deschis ? n.probleme.map((p) => (p.stele ? '⭐' : '◻️')).join(' ') : `Se deschide cu ${String(n.cere || '').toLowerCase()}`)))));
+}
+
+function problemeEcran(c, st, nivelId, kStart = null) {
+  const n = () => st.probleme.niveluri.find((x) => x.id === nivelId);
+  let k = kStart ?? Math.max(0, n().probleme.findIndex((p) => !p.stele));
+  let poz;
+  let sel = null;
+  let ocupat = false;
+  const ceas = U.cronometruJoc(c, st.ramas, () => U.gataPeAzi(c), { tura: true });
+  const pioni = vorbitor('pioni', 'pioni', '');
+  const tabla = tablaEl(R.din('8/8/8/8/8/8/8/8'), { atinge: (x) => atinge(x) });
+  const puncte = h('div', { class: 'sah-puncte' });
+  const jos = h('div', { class: 'sah-actiuni' });
+  const iesi = () => (ceas.opreste(), sahEcran(c, U));
+  U.pagina(bara(`${n().icon} ${n().titlu}`, iesi, ceas.pill), pioni, puncte, h('div', { class: 'sah-loc' }, tabla.el), jos);
+  const marc = (extra = {}) => tabla.marcaje({ ales: sel, puncte: sel === null ? [] : R.legale(poz, sel).map((m) => m.la), ...extra });
+  const desenPuncte = () => puncte.replaceChildren(...n().probleme.map((p, i) => h('button', {
+    class: `sah-punct${i === k ? ' acum' : ''}${p.stele ? ' gata' : ''}`,
+    onclick: () => (ocupat ? null : (k = i, arata())),
+  }, p.stele ? '⭐'.repeat(p.stele) : `${i + 1}`)));
+  function arata() {
+    const p = n().probleme[k];
+    poz = R.din(p.fen);
+    sel = null;
+    tabla.deseneaza(poz);
+    tabla.sageti([]);
+    marc();
+    desenPuncte();
+    jos.replaceChildren(
+      p.stele ? null : h('button', { class: 'f-btn alb', onclick: () => indiciu() }, '💡 Indiciu'),
+      h('button', { class: 'f-btn alb', onclick: iesi }, '♟️ Școala de șah'));
+    pioni.spune(p.stele ? `Ai rezolvat-o deja: ${'⭐'.repeat(p.stele)}. Alege alt număr de sus.` : `${p.text}${p.gresite ? ' Mai încearcă!' : ''}`, 'curios');
+  }
+  async function indiciu() {
+    if (ocupat) return;
+    try {
+      const r = await U.api(`/copii/${c.id}/sah/indiciu`, { nivel: nivelId, k });
+      n().probleme[k].indiciu = true;
+      sel = R.idx(poz, r.de);
+      marc({ lum: [r.de] });
+      pioni.spune(`Uite, mută piesa de pe ${r.de}. Unde o duci? 🤔`, 'ganditor');
+    } catch (e) {
+      pioni.spune(e.message);
+    }
+  }
+  async function trimite(m) {
+    ocupat = true;
+    const inainte = poz;
+    poz = R.muta(poz, m);
+    tabla.deseneaza(poz, { anim: m.la });
+    sel = null;
+    marc({ ultima: [m.de, m.la] });
+    let r;
+    try {
+      r = await U.api(`/copii/${c.id}/sah/problema`, { nivel: nivelId, k, mutare: { de: R.nume(inainte, m.de), la: R.nume(inainte, m.la), promo: m.promo } });
+    } catch (e) {
+      ocupat = false;
+      poz = inainte;
+      tabla.deseneaza(poz);
+      marc();
+      return pioni.spune(e.message);
+    }
+    st.probleme = r.probleme;
+    if (r.coins != null) st.coins = r.coins;
+    if (!r.corect) {
+      marc({ gresit: m.la, ultima: [m.de, m.la] });
+      pioni.spune(['Nu e asta. Mai uită-te o dată! 🤔', 'Aproape! Mai încearcă.', 'Hmm, nu. Gândește-te ce poate face negrul.'][n().probleme[k].gresite % 3], 'ganditor');
+      return setTimeout(() => {
+        poz = inainte;
+        tabla.deseneaza(poz);
+        marc();
+        ocupat = false;
+      }, 1100);
+    }
+    marc({ bun: m.la, ultima: [m.de, m.la] });
+    window.Joc?.sunet?.ok?.();
+    desenPuncte();
+    const lipsa = n().probleme.findIndex((p) => !p.stele);
+    const premiu = (r.premii || []).map((x) => ` Seria de ${x.zile} zile: +${x.bani} 💰!`).join('');
+    if (r.premii?.length) U.confetti?.();
+    pioni.spune(`${r.deja ? 'Bravo!' : `Bravo, ${c.first_name}! ${'⭐'.repeat(r.stele)}`}${r.bani ? ` +${r.bani} 💰` : ''}${premiu}${lipsa < 0 ? ' Ai terminat problemele nivelului pe azi!' : ''}`, 'bravo');
+    jos.replaceChildren(
+      lipsa >= 0 ? h('button', { class: 'f-btn verde', onclick: () => ((k = lipsa), (ocupat = false), arata()) }, '➡️ Următoarea') : null,
+      h('button', { class: 'f-btn alb', onclick: iesi }, '♟️ Școala de șah'));
+  }
+  function atinge(x) {
+    if (ocupat || n().probleme[k].stele) return;
+    const p = poz.b[x];
+    if (p && R.culoare(p) === 'w') {
+      sel = x;
+      return marc();
+    }
+    if (sel === null) return;
+    const m = R.gaseste(poz, sel, x);
+    if (!m) {
+      marc({ gresit: x });
+      return pioni.spune(`${R.NUME[R.tip(poz.b[sel])][0].toUpperCase()}${R.NUME[R.tip(poz.b[sel])].slice(1)} nu poate merge acolo.`);
+    }
+    trimite(m);
+  }
+  arata();
 }
 
 async function deschideLectie(c, st, id) {

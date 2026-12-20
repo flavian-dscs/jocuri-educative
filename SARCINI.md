@@ -64,7 +64,10 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      transformare, luarea în trecere), verificate pe server. Centurile albă, galbenă, portocalie și verde, cu diplomă.
      Războiul pionilor cu Kooli (3 bănuți pe victorie, cel mult 5 pe zi). Colecția: 8 table și 6 seturi de piese, pe
      bănuți. 9 abțibilduri noi. În cufăr: se descoperă la 8 lecții.
-   - [ ] Etapa 2: problemele zilei (5 niveluri, seria zilelor).
+   - [x] Etapa 2: problemele zilei. 5 niveluri (Ia fără să pierzi, Vânătoarea de piese, Șah!, Mat într-o mutare,
+     Matul ascuns), deschise de centuri; câte 3 pe zi pe nivel, aceleași pentru toți copiii; 90 pe nivel, fiecare cu
+     o singură rezolvare (scripts/sah-probleme.mjs). Indiciu de la Pioni, 2 bănuți pe problemă (6 pe zi), seria
+     zilelor cu premii la 3/7/14/30 zile, 3 abțibilduri noi.
    - [ ] Etapa 3: partide cu Pioni (3 niveluri) și cu familia; treapta 5 (strategii), centura albastră.
    - [ ] Etapa 4: partide cu prietenii, live și pe rând, cu reacții din listă.
    - Lipsesc: emoțiile animate ale lui Pioni; vocile lecțiilor (după 18 ianuarie 2027).
