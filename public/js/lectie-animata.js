@@ -632,8 +632,10 @@ export async function porneste() {
     if (ok) scor.lectie++;
     pers.classList.remove('gandeste');
     pers.classList.add(ok ? 'bucuros' : 'gandeste');
+    // Tristețea apare doar aici: copilul a greșit la o întrebare din lecție (profesorul și colegul).
+    emotie('B', ok ? 'fericit' : 'trist');
     emotie('C', ok ? 'fericit' : 'trist');
-    await somn(900);
+    await somn(ok ? 900 : 1700);
     intrebare.classList.remove('vizibil');
     await vorbeste('B', ok ? bine : rau, ok ? 'bucuros' : 'arata', tok);
   }

@@ -2874,8 +2874,8 @@ async function joacaCuKooli(c, niv) {
       h('div', { class: 'vs' }, `${i + 1}/${d.intrebari.length}`),
       h('div', { class: 'jucator' }, h('img', { class: 'f-joaca-kooli', src: Kooli.pozaKooli(), alt: '' }), h('span', { class: 'cine' }, 'Kooli'), h('b', {}, scor[1])));
     const gand = h('div', { class: 'f-kooli-gand' }, h('img', { src: Kooli.pozaKooli(), alt: '' }), h('span', {}, citimNoi ? '👂 Ascultă întrebarea…' : ['Mă gândesc', h('i', { class: 'puncte' }, '...')]));
-    // Kooli își arată emoția: se gândește, se bucură de punct, e trist când greșește, te aplaudă când câștigi
-    const EMOTIE_JOC = { '': 'ganditor', castiga: 'fericit', gresit: 'trist', pierde: 'bravo' };
+    // Kooli își arată emoția: se gândește, se bucură de punct, te aplaudă când câștigi (în joc nu e niciodată trist)
+    const EMOTIE_JOC = { '': 'ganditor', castiga: 'fericit', gresit: 'curios', pierde: 'bravo' };
     const kooliZice = (text, fel = '') => {
       gand.className = `f-kooli-gand ${fel}`;
       arataEmotie(gand.firstChild, Kooli.personajKooli(c), EMOTIE_JOC[fel] ?? null, { mare: false });

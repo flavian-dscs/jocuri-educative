@@ -14,7 +14,7 @@ export const STARI = {
 };
 
 // pozițiile din lecțiile animate → starea animată
-export const DIN_POZA = { saluta: 'salut', gandeste: 'ganditor', bucuros: 'bravo', intreaba: 'curios', fericit: 'fericit', trist: 'trist' };
+export const DIN_POZA = { saluta: 'salut', gandeste: 'ganditor', bucuros: 'bravo', intreaba: 'curios', fericit: 'fericit' }; // „trist” nu vine din poze: doar la răspunsul greșit din lecție
 
 let lista = null;
 let gata = {};
