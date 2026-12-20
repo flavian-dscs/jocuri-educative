@@ -271,9 +271,11 @@ function unesteCopii(din, spre) {
     require('./test-saptamana');
     require('./povesti-copil');
     require('./cufar');
+    require('./test-unitate');
     run('UPDATE timp_bonus SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE test_saptamana SET student_id = ? WHERE student_id = ?', spre.id, din.id);
-    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi', 'album_lectii', 'album_animate', 'abtibilduri_joc', 'trofee_saptamana', 'povesti_copil', 'povesti_zi', 'scriem_copil', 'cufar_jocuri']) {
+    run('UPDATE test_unitate SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi', 'album_lectii', 'album_animate', 'abtibilduri_joc', 'trofee_saptamana', 'povesti_copil', 'povesti_zi', 'scriem_copil', 'cufar_jocuri', 'unitati_copil']) {
       run(`UPDATE OR IGNORE ${t} SET student_id = ? WHERE student_id = ?`, spre.id, din.id);
       run(`DELETE FROM ${t} WHERE student_id = ?`, din.id);
     }

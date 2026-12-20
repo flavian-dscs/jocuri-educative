@@ -326,6 +326,7 @@ router.get('/copii/:id/drum', async (req, res) => {
         // complet: lecția are și varianta Completă (copilul alege); nivel: cel mai mare terminat (1 / 2)
         if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id), complet: LA.areComplet(a.id), nivel: niveluri.get(a.id) || 0 };
       }
+  require('../test-unitate').peDrum(s, d); // 🎓 testul de la finalul fiecărei unități
   res.json({ ...d, promisiune: Pr.stare(s.id), saptamana: F.tintaSaptamana(s.id) });
 });
 
@@ -473,6 +474,10 @@ router.post('/copii/:id/marea-provocare', (req, res) => {
   res.json(TS.porneste(s));
 });
 router.post('/copii/:id/marea-provocare/:tid', (req, res) => res.json(TS.raspunde(copilul(req), req.params.tid, req.body?.raspunsuri)));
+// ---------- 🎓 Testul unității: 10 întrebări după ultima lecție a unității, cu calificativ și diplomă ----------
+router.post('/copii/:id/test-unitate', (req, res) => res.json(require('../test-unitate').porneste(copilul(req), String(req.body?.materie || ''), String(req.body?.unitate || ''))));
+router.post('/copii/:id/test-unitate/:tid', (req, res) => res.json(require('../test-unitate').raspunde(copilul(req), req.params.tid, req.body?.raspunsuri)));
+router.get('/copii/:id/diploma-unitate/:did', (req, res) => res.json(require('../test-unitate').diploma(copilul(req), req.params.did)));
 router.get('/copii/:id/trofee', (req, res) => res.json(TS.vitrina(copilul(req).id)));
 // poveștile citite acasă: steluțe, bănuți pentru steluțele noi; poveștile de noapte bună doar se țin minte
 router.get('/copii/:id/povesti', (req, res) => res.json(require('../povesti-copil').stare(copilul(req))));
@@ -610,7 +615,8 @@ router.get('/copii/:id/raport', (req, res) => {
   const prov = TS.pentruParinte(s.id, 60).find((x) => x.saptamana === r.de) || null;
   const bonus = one('SELECT COUNT(*) AS seturi, COALESCE(SUM(trecut), 0) AS castigate, COALESCE(SUM(sec), 0) / 60 AS minute FROM timp_bonus WHERE student_id = ? AND zi BETWEEN ? AND ? AND corecte IS NOT NULL', s.id, r.de, r.pana);
   const povesti = require('../povesti-copil').pentruParinte(s.id, r.de, r.pana);
-  res.json({ ...r, provocare: prov, timp_bonus: bonus.seturi ? bonus : null, povesti: povesti.citite ? povesti : null });
+  const unitati = require('../test-unitate').pentruParinte(s.id).filter((x) => x.la.slice(0, 10) >= r.de && x.la.slice(0, 10) <= r.pana);
+  res.json({ ...r, provocare: prov, timp_bonus: bonus.seturi ? bonus : null, povesti: povesti.citite ? povesti : null, unitati: unitati.length ? unitati : null });
 });
 
 // ---------- lecțiile animate, acasă (pagina /lectie-animata.html?copil=…) ----------

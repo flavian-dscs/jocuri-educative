@@ -911,6 +911,17 @@
   .f-concurs-form input[name=oras] { padding: 10px 12px; border-radius: 12px; border: 1px solid #cbd5e1; font: inherit; }
   .f-acord { display: flex; gap: 8px; font-size: .85rem; color: #5b6573; align-items: flex-start; }
   .f-diploma { display: none; }
+  /* 🎓 testul unității */
+  .f-tu-praguri { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0; }
+  .f-tu-praguri > div { display: grid; justify-items: center; gap: 2px; background: #f8fafc; border: 2px solid #eef0f4; border-radius: 14px; padding: 10px 6px; }
+  .f-tu-praguri > div.al-meu { border-color: #f5a524; background: #fffbeb; }
+  .f-tu-praguri .ic { font-size: 1.8rem; }
+  .f-tu-praguri b { text-align: center; line-height: 1.15; }
+  .f-tu-praguri small { color: #5b6573; }
+  .f-tu-mare { font-size: 4.5rem; animation: f-roata-pop .6s ease-out; }
+  .f-tu-premii { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0; }
+  .f-tu-premii span { background: #fef3c7; color: #78350f; font-weight: 800; border-radius: 999px; padding: 6px 12px; }
+  .f-tu-reluare { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; margin: 8px 0; }
   @media print {
     .f-diploma { display: block; }
     .f-tipar.f-diploma .cadru { border: 10px double #f5a524; padding: 50px 40px; text-align: center; font-family: Georgia, serif; min-height: 85vh; box-sizing: border-box; }
@@ -1066,6 +1077,7 @@
     @page { size: A4; margin: 14mm; }
     body { background: #fff; }
     #app { display: none !important; }
+    .f-confetti, .f-descoperire, .kooli-colt, .f-kooli { display: none !important; }
     .f-tipar { display: block; font-family: Arial, sans-serif; color: #000; font-size: 13pt; }
     .f-tipar h1 { font-size: 18pt; margin: 0 0 6px; }
     .f-tipar ol { padding-left: 20px; }

@@ -277,4 +277,4 @@ function pentruParinte(studentId, cate = 6) {
   ).map((r) => ({ ...r, medalie: r.medalie ? dupaId(r.medalie) : null, total: N }));
 }
 
-module.exports = { N, INCERCARI, MEDALII, CAMPION, TROFEE, nrTrofeu, medalia, stare, porneste, raspunde, vitrina, pentruParinte, lectiiLucrate };
+module.exports = { N, INCERCARI, MEDALII, CAMPION, TROFEE, nrTrofeu, medalia, stare, porneste, raspunde, vitrina, pentruParinte, lectiiLucrate, intrebareDin };

@@ -70,6 +70,13 @@ function medalii(studentId) {
     return 0;
   }
 }
+function cheiTeste(studentId) {
+  try {
+    return require('./test-unitate').chei(studentId);
+  } catch {
+    return 0;
+  }
+}
 const toateDeschise = (studentId) => !!one('SELECT toate_jocurile FROM setari_copil WHERE student_id = ?', studentId)?.toate_jocurile;
 
 /**
@@ -79,7 +86,7 @@ const toateDeschise = (studentId) => !!one('SELECT toate_jocurile FROM setari_co
 function stare(s) {
   const n = lectii(s.id);
   const randuri = new Map(all('SELECT joc, cum, chei FROM cufar_jocuri WHERE student_id = ?', s.id).map((r) => [r.joc, r]));
-  const castigate = n + 2 * medalii(s.id);
+  const castigate = n + 2 * medalii(s.id) + cheiTeste(s.id); // + cheile de la testele unităților (Bine 1, Foarte bine 2)
   const cheltuite = [...randuri.values()].reduce((x, r) => x + (r.cum === 'ales' ? r.chei : 0), 0);
   const toate = toateDeschise(s.id);
   const jocuri = [];
