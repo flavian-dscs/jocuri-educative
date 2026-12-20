@@ -202,6 +202,16 @@ const JOCURI = [
   ['oras-impreuna', 'oras', '🤝', 'Orașul cu prietenii', 'ai condus prin Orașul Isteț împreună cu un prieten', (id) => n('SELECT impreuna AS n FROM oras_stare WHERE student_id = ?', id), 1],
   ['oras-gasca', 'oras', '🚙', 'Gașca din oraș', 'ai condus prin oraș cu prietenii de 5 ori', (id) => n('SELECT impreuna AS n FROM oras_stare WHERE student_id = ?', id), 5],
   ['oras-10', 'oras', '🏙️', '10 meserii în oraș', 'ai lucrat în 10 meserii din Orașul Isteț', (id) => n('SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ?', id), 10],
+  // ♟️ Școala de șah
+  ['sah-prima', 'sah', '♟️', 'Primul pion', 'ai terminat prima lecție de șah', (id) => n('SELECT COUNT(*) AS n FROM sah_lectii WHERE student_id = ?', id), 1],
+  ['sah-calul', 'sah', '🐴', 'Calul săritor', 'ai învățat cum sare calul', (id) => n("SELECT COUNT(*) AS n FROM sah_lectii WHERE student_id = ? AND lectie = 'calul'", id), 1],
+  ['sah-sah', 'sah', '⚠️', 'Primul șah', 'ai dat primul șah, în lecția despre șah', (id) => n("SELECT COUNT(*) AS n FROM sah_lectii WHERE student_id = ? AND lectie = 'sahul'", id), 1],
+  ['sah-mat', 'sah', '🏆', 'Primul mat', 'ai dat primul șah mat', (id) => n("SELECT COUNT(*) AS n FROM sah_lectii WHERE student_id = ? AND lectie = 'matul'", id), 1],
+  ['sah-rocada', 'sah', '🏯', 'Rocada', 'ai făcut prima rocadă', (id) => n("SELECT COUNT(*) AS n FROM sah_lectii WHERE student_id = ? AND lectie = 'rocada'", id), 1],
+  ['sah-razboi', 'sah', '🏁', 'Războiul pionilor', 'ai câștigat Războiul pionilor cu Kooli', (id) => n('SELECT razboi_castigate AS n FROM sah_stare WHERE student_id = ?', id), 1],
+  ['sah-centura-galbena', 'sah', '🟡', 'Centura galbenă', 'ai luat centura galbenă la șah', (id) => n("SELECT COUNT(*) AS n FROM sah_centuri WHERE student_id = ? AND centura = 'galbena'", id), 1],
+  ['sah-centura-verde', 'sah', '🟢', 'Centura verde', 'ai învățat toate regulile șahului', (id) => n("SELECT COUNT(*) AS n FROM sah_centuri WHERE student_id = ? AND centura = 'verde'", id), 1],
+  ['sah-colectie', 'sah', '🎨', 'Tabla mea de șah', 'ți-ai cumpărat o tablă sau un set de piese', (id) => n('SELECT COUNT(*) AS n FROM sah_colectie WHERE student_id = ?', id), 1],
   // 💡 „Știai că?”: abțibildurile sclipitoare (faptul zilei, la 7 zile; lecțiile curiozităților)
   ['stiai-7', 'stiai', '💡', 'O săptămână de curiozități', 'ai aflat 7 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 7],
   ['stiai-14', 'stiai', '🔭', 'Două săptămâni de curiozități', 'ai aflat 14 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 14],
@@ -249,7 +259,7 @@ function verificaJocuri(studentId, grupuri = null) {
 const RUTE = {
   meserii: ['meserii'], traseu: ['traseu'], 'trasee-mele': ['traseu', 'trasee-mele'], lume: ['lume'], animale: ['animale'],
   magazin: ['magazin'], desene: ['desene'], duel: ['duel'], 'duel-live': ['duel'], recapitulare: ['recapitulare'],
-  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'],
+  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'],
 };
 const grupRuta = (cale) => RUTE[String(cale || '').split('/').filter(Boolean)[0]] || null;
 

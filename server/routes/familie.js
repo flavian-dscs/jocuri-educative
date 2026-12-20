@@ -1007,6 +1007,13 @@ router.post('/copii/:id/oras/raspuns', (req, res) => {
 });
 router.post('/copii/:id/oras/semafor', (req, res) => res.json(Or.semafor(copilul(req), req.body?.opriri)));
 
+// ---------- ♟️ Școala de șah: lecțiile cu Pioni, centurile, Războiul pionilor, colecția ----------
+const Sah = require('../sah');
+router.get('/copii/:id/sah', (req, res) => res.json(Sah.pentruCopil(copilul(req))));
+router.post('/copii/:id/sah/lectie', (req, res) => res.json(Sah.lectie(copilul(req), req.body || {})));
+router.post('/copii/:id/sah/razboi', (req, res) => res.json(Sah.razboi(copilul(req), req.body || {})));
+router.post('/copii/:id/sah/colectie', (req, res) => res.json(Sah.colectie(copilul(req), req.body || {})));
+
 // ---------- Animăluțele mele ----------
 const An = require('../animale');
 router.get('/copii/:id/animale', (req, res) => {

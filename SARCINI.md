@@ -57,7 +57,17 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      plus „📍 Mergi la prieten”, cu săgeata până lângă el. Mișcările nu se salvează. 2 abțibilduri noi: Orașul cu
      prietenii, Gașca din oraș (5 orașe cu prietenii).
    - De hotărât: Premium pentru cartiere? (la final, cu restul Premium).
-3. [ ] Școala de șah a lui Kooli (lecții: piesele, mutările, strategii simple).
+3. [ ] Școala de șah a lui Kooli (propunerea aprobată de Flavian: centuri, colecția de table și piese, partide cu
+   prietenii live și pe rând, doar cu reacții din listă, fără chat).
+   - [x] Etapa 1 (nepublicată încă): tabla, piesele și lecțiile treptelor 1–4 (17 lecții cu Pioni; Kooli greșește
+     ca să-l corecteze copilul). Tabla crește 4×4 → 6×6 → 8×8. Regulile complete (șah, mat, pat, rocadă,
+     transformare, luarea în trecere), verificate pe server. Centurile albă, galbenă, portocalie și verde, cu diplomă.
+     Războiul pionilor cu Kooli (3 bănuți pe victorie, cel mult 5 pe zi). Colecția: 8 table și 6 seturi de piese, pe
+     bănuți. 9 abțibilduri noi. În cufăr: se descoperă la 8 lecții.
+   - [ ] Etapa 2: problemele zilei (5 niveluri, seria zilelor).
+   - [ ] Etapa 3: partide cu Pioni (3 niveluri) și cu familia; treapta 5 (strategii), centura albastră.
+   - [ ] Etapa 4: partide cu prietenii, live și pe rând, cu reacții din listă.
+   - Lipsesc: emoțiile animate ale lui Pioni; vocile lecțiilor (după 18 ianuarie 2027).
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
 5. [ ] Grădina mea + sezonul lunar.
 6. [ ] Desenul meu animat (copilul își alege personajul; după creditele de voce).
