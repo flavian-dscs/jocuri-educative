@@ -11,7 +11,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const STARI = ['salut', 'ganditor', 'fericit', 'curios', 'bravo', 'trist', 'doarme'];
+const STARI = ['salut', 'ganditor', 'fericit', 'curios', 'bravo', 'trist', 'doarme', 'repaus'];
 const SINONIME = {
   buna: 'salut', saluta: 'salut', hello: 'salut',
   gandeste: 'ganditor', ganditoare: 'ganditor',
@@ -52,8 +52,11 @@ for (const f of fs.readdirSync(sursa).sort()) {
     continue;
   }
   const out = path.join(IESIRE, `${nume}-${stare}.webp`);
-  execFileSync('python3', [path.join(RADACINA, 'scripts/emotii-fundal.py'), path.join(sursa, f), out], { stdio: 'inherit' });
-  lista[nume] = [...new Set([...(lista[nume] || []), stare])].sort((a, b) => STARI.indexOf(a) - STARI.indexOf(b));
+  // „repaus” = personajul liniștit (primul cadru, de preferat din salut): stă între animații fără să-și schimbe mărimea
+  const cuRepaus = stare === 'salut' || !lista[nume]?.includes('repaus');
+  const argRepaus = cuRepaus ? [`--repaus=${path.join(IESIRE, `${nume}-repaus.webp`)}`] : [];
+  execFileSync('python3', [path.join(RADACINA, 'scripts/emotii-fundal.py'), path.join(sursa, f), out, ...argRepaus], { stdio: 'inherit' });
+  lista[nume] = [...new Set([...(lista[nume] || []), stare, ...(cuRepaus ? ['repaus'] : [])])].sort((a, b) => STARI.indexOf(a) - STARI.indexOf(b));
   const kb = Math.round(fs.statSync(out).size / 1024);
   console.log(`✓ ${f} → ${path.relative(RADACINA, out)} (${kb} KB)`);
   facute++;

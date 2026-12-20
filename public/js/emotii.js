@@ -43,8 +43,9 @@ export const srcEmotie = (nume, stare) => `/img/mascote/emotii/${nume}-${stare}.
  */
 export function puneEmotie(img, nume, stare, mare = true) {
   if (!img) return false;
-  const anim = !!stare && areEmotie(nume, stare);
-  const src = anim ? srcEmotie(nume, stare) : srcMascota(nume, mare);
+  const anim = !!stare && stare !== 'repaus' && areEmotie(nume, stare);
+  // fără animație: poza „în repaus” (aceeași încadrare ca animațiile), altfel poza obișnuită
+  const src = anim ? srcEmotie(nume, stare) : areEmotie(nume, 'repaus') ? srcEmotie(nume, 'repaus') : srcMascota(nume, mare);
   if (!img.src.endsWith(src)) img.src = src;
   img.classList.toggle('emotie', anim);
   return anim;
@@ -70,8 +71,13 @@ export function imgEmotie(nume, stare, px, { apoi = 0, cls = '' } = {}) {
 /** Pune starea pe un <img> deja făcut (când lista e gata); cu `apoi`, revine la imaginea obișnuită. */
 export function arataEmotie(img, nume, stare, { apoi = 0, mare = true } = {}) {
   incarcaEmotii().then(() => {
+    const fix = img.src; // poza de dinainte: la final revine exact la ea
     if (!puneEmotie(img, nume, stare, mare) || !apoi) return;
-    setTimeout(() => img.src.includes(`-${stare}.webp`) && puneEmotie(img, nume, null, mare), apoi);
+    setTimeout(() => {
+      if (!img.src.includes(`-${stare}.webp`)) return;
+      img.src = fix;
+      img.classList.remove('emotie');
+    }, apoi);
   });
   return img;
 }

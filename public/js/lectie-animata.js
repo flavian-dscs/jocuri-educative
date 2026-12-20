@@ -335,11 +335,17 @@ export async function porneste() {
   const colegImg = $('img', { class: 'coleg-emotie', alt: '', draggable: 'false' });
   pers.append(colegImg);
   function emotie(cine, stare) {
-    if (cine === 'B') return profesor.classList.toggle('cu-emotie', puneEmotie(profesor.querySelector('img'), LECTIE.mascota, stare));
+    if (cine === 'B') {
+      const img = profesor.querySelector('img');
+      profesor.classList.toggle('cu-emotie', puneEmotie(img, LECTIE.mascota, stare));
+      profesor.classList.toggle('umbra-proprie', img.src.includes('/emotii/')); // animațiile au umbra lor
+      return;
+    }
     const nume = colegul(copil.gen);
     const anim = !!stare && areEmotie(nume, stare);
     if (anim && !colegImg.src.endsWith(srcEmotie(nume, stare))) colegImg.src = srcEmotie(nume, stare);
     pers.classList.toggle('cu-emotie', anim);
+    pers.classList.toggle('umbra-proprie', anim);
   }
 
   const balon = { B: $('div', { class: 'balon b-profesor' }), C: $('div', { class: 'balon b-copil' }) };

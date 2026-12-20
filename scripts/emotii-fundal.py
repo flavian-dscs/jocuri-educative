@@ -16,12 +16,17 @@ from scipy import ndimage
 
 
 
+PRAG_LUMINA = 200
+
+
 def fara_fundal(rgb):
     a = rgb.astype(np.int16)
     mn, mx = a.min(axis=2), a.max(axis=2)
     lum = a.mean(axis=2)
     # pixeli „de fundal”: deschiși și fără culoare (aura albastră a lui Kooli are culoare, deci rămâne)
-    deschis = (mn >= 150) & ((mx - mn) <= 24)
+    gri = (mx - mn) <= 24
+    # + lumina palidă colorată din jurul personajului (strălucirea becului lui Sclipi)
+    deschis = ((mn >= 150) & gri) | (mn >= PRAG_LUMINA)
     etichete, _ = ndimage.label(deschis)
     margine = np.unique(np.concatenate([etichete[0], etichete[-1], etichete[:, 0], etichete[:, -1]]))
     fundal = np.isin(etichete, margine[margine > 0])
@@ -37,6 +42,20 @@ def fara_fundal(rgb):
     alfa[fundal] = umbra[fundal] * 255
     rez = np.dstack([a, alfa]).astype(np.float32)
     rez[fundal, :3] = [20, 24, 40]  # umbra e închisă la culoare, nu gri-albă
+    # lumina colorată devine transparentă treptat („culoare în alfa” față de alb): strălucește pe orice fundal
+    lumina = fundal & ~gri
+    if lumina.any():
+        W = 250.0
+        neted = ndimage.gaussian_filter(a.astype(np.float32), sigma=(1.6, 1.6, 0))  # fără „puricii” GIF-ului
+        c = neted[lumina]
+        al = np.clip(((W - c) / W).max(axis=1), 0, 1)
+        culoare = np.clip(W - (W - c) / np.maximum(al[:, None], 1e-3), 0, 255)
+        # o singură culoare pentru toată strălucirea (mediana), ca aura să fie lină, nu pătată
+        tare = al > 0.12
+        nuanta = np.median(culoare[tare], axis=0) if tare.sum() > 20 else np.array([255, 220, 110])
+        nuanta = nuanta * (255 / max(nuanta.max(), 1))  # strălucirea e luminoasă, nu tulbure
+        rez[lumina, :3] = nuanta
+        rez[lumina, 3] = np.clip(al * 1.6 - 0.03, 0, 1) * 255
     # marginea personajului: pixelii de lângă fundal sunt amestecați cu alb; îi „curățăm” puțin
     lang = ndimage.binary_dilation(fundal, iterations=1) & ~fundal
     alb = np.clip((lum - 200) / 55, 0, 1)
@@ -59,7 +78,7 @@ def imagine_fixa(intrare, baza):
         patrat.resize((px, px), Image.LANCZOS).save(f'{baza}-{px}.webp', quality=85, alpha_quality=90, method=6)
 
 
-def animatie(intrare, iesire, latura=320):
+def animatie(intrare, iesire, latura=320, repaus=None):
     src = Image.open(intrare)
     cadre, durate = [], []
     for c in ImageSequence.Iterator(src):
@@ -75,6 +94,8 @@ def animatie(intrare, iesire, latura=320):
         cadre.append(img.resize((latura, latura), Image.LANCZOS))
 
     # alfa cu pierderi (alpha_quality) face fișierul de ~2-3 ori mai mic, fără diferență la vedere
+    if repaus:  # primul cadru = personajul liniștit, cu aceeași încadrare ca animațiile (nu „sare” la schimbare)
+        cadre[0].save(repaus, quality=80, alpha_quality=80, method=6)
     cadre[0].save(iesire, save_all=True, append_images=cadre[1:], duration=durate, loop=0,
                   quality=68, alpha_quality=50, method=4, lossless=False)
 
@@ -83,4 +104,5 @@ if __name__ == '__main__':
     if sys.argv[1] == '--fix':
         imagine_fixa(sys.argv[2], sys.argv[3])
     else:
-        animatie(sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 320)
+        animatie(sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3].isdigit() else 320,
+                 next((a[9:] for a in sys.argv[3:] if a.startswith('--repaus=')), None))

@@ -1,6 +1,8 @@
 {
  "bipo": [
-  "salut"
+  "salut",
+  "ganditor",
+  "repaus"
  ],
  "kooli": [
   "salut",
@@ -8,7 +10,8 @@
   "fericit",
   "curios",
   "bravo",
-  "trist"
+  "trist",
+  "repaus"
  ],
  "koolif": [
   "salut",
@@ -16,6 +19,16 @@
   "fericit",
   "curios",
   "bravo",
-  "trist"
+  "trist",
+  "repaus"
+ ],
+ "sclipi": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "repaus"
  ]
 }

@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const DOSAR = path.join(__dirname, '..', 'public/img/mascote/emotii');
-const STARI = ['salut', 'ganditor', 'fericit', 'curios', 'bravo', 'trist', 'doarme'];
+const STARI = ['salut', 'ganditor', 'fericit', 'curios', 'bravo', 'trist', 'doarme', 'repaus'];
 
 test('emotii.json: doar personaje și stări cunoscute, cu fișierele lor', () => {
   const lista = JSON.parse(fs.readFileSync(path.join(DOSAR, 'emotii.json'), 'utf8'));

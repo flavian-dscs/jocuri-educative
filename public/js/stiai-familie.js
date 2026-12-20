@@ -21,7 +21,7 @@ const CSS = `
 .st-azi .asculta { background:#fff; color:#1d4ed8; }
 .st-azi .zile { font-size:.85rem; color:#92400e; margin-top:8px; }
 .st-azi .raspuns { font-weight:800; color:#065f46; margin:2px 0 8px; }
-@media (max-width:520px) { .st-azi { align-items:flex-start; gap:8px; padding:14px; } .st-azi .sclipi { --sclipi:64px !important; } .st-azi .fapt { font-size:1.05rem; } .st-azi .butoane button { padding:8px 11px; font-size:.95rem; } .st-azi .eticheta small { display:none; } }
+@media (max-width:520px) { .st-azi { align-items:flex-start; gap:8px; padding:14px; } .st-azi .sclipi { --sclipi:84px !important; } .st-azi .fapt { font-size:1.05rem; } .st-azi .butoane button { padding:8px 11px; font-size:.95rem; } .st-azi .eticheta small { display:none; } }
 
 .st-ecran { max-width:640px; margin:0 auto; display:flex; flex-direction:column; gap:14px; align-items:center; text-align:center; }
 .st-sus { display:flex; justify-content:space-between; align-items:center; width:100%; gap:8px; }
@@ -79,7 +79,7 @@ const deCitit = (text) => `Știai că? ${text}`;
 export function cardStiaiAzi(c, x, u) {
   if (!x) return null;
   puneStil();
-  const bec = sclipi({ px: 96, aprins: !!x.raspuns });
+  const bec = sclipi({ px: 118, aprins: !!x.raspuns });
   const zona = h('div', { class: 'txt' });
   const sec = h('section', { class: 'f-card st-azi', 'aria-label': 'Știai că? – curiozitatea zilei' }, bec, zona);
   const asculta = () => {
@@ -104,7 +104,7 @@ export function cardStiaiAzi(c, x, u) {
     ].filter(Boolean));
   };
   async function raspunde(r) {
-    aprinde(bec);
+    aprinde(bec, r === 'stiam' ? 'bravo' : 'fericit'); // „Știam!” → te aplaudă; „Nu știam!” → se bucură
     scantei(bec);
     window.Joc?.sunet?.clopotel?.(1568);
     try {
@@ -136,7 +136,7 @@ export function fapteLectie(c, l, info, u) {
   puneStil();
   const fapte = info.fapte || [];
   let i = 0;
-  const bec = sclipi({ px: 150, aprins: false });
+  const bec = sclipi({ px: 190, aprins: false });
   const puncte = h('div', { class: 'st-puncte' }, ...fapte.map(() => h('i')));
   let bula = h('div', { class: 'st-bula' });
   const urm = h('button', { class: 'btn-mare' });
@@ -149,7 +149,7 @@ export function fapteLectie(c, l, info, u) {
     bula.replaceWith(noua); // o bulă nouă: animația pornește din nou
     bula = noua;
     urm.textContent = i < fapte.length - 1 ? 'Următoarea ▶' : '▶ La întrebări!';
-    aprinde(bec);
+    aprinde(bec, i ? 'curios' : 'salut', i ? 3600 : 4500); // te salută la prima, apoi îți arată fiecare curiozitate
     if (i) scantei(bec);
     window.Joc?.sunet?.clopotel?.(1568);
     if (citesteAuto) asculta();
