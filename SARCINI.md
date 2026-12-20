@@ -2,6 +2,48 @@
 
 Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul lucrurilor de făcut.
 
+## Lista mare, în ordine (actualizată la 20 decembrie 2026)
+
+Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „în așteptare” depinde de el.
+
+**În lucru acum**
+1. [ ] Traseul, Mina și Magazinul în doi (cu Kooli, cu familia, cu un prieten online). Design aprobat: Traseu = cursă
+   (Kooli umbră / familia pe rând +5 s la greșeală / online deodată); Mina = săpăm împreună până la aur;
+   Magazin = familia joc de rol (părintele e clientul), Kooli / online = două magazine, cine servește corect mai mulți în 3 min.
+
+**Urmează (ordinea confirmată)**
+2. [ ] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
+3. [ ] Școala de șah a lui Kooli (lecții: piesele, mutările, strategii simple).
+4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
+5. [ ] Grădina mea + sezonul lunar.
+6. [ ] Desenul meu animat (copilul își alege personajul; după creditele de voce).
+7. [ ] Regulile sporturilor — Flavian a spus „Fără sport”: nu le facem până nu spune altfel.
+
+**În așteptare (depind de Flavian)**
+- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni, Cifo. Lipsesc GIF-urile pentru Labo, Clepsi,
+  Globi, Noti, Penso, Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
+- [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
+- [ ] Lecțiile rămase din clasa a IV-a (135): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
+  Muzică 11, Ed. fizică 29, Joc și mișcare 9 — după refacerea cu emoții.
+- [ ] Vocile lecțiilor fără voce (după reîncărcarea creditelor ElevenLabs, reînnoire 18 ian. 2027).
+- [ ] Muzeul meu: Sala Animalelor (cu sunetele animalelor; are nevoie de credite de voce), apoi Plante, Arheologie,
+  Spațiu, Roci, Satul, Invenții. Dinozaurii: pozele de la Nano Banana.
+- [ ] „Știai că?” cu Sclipi: mai multe lecții și curiozități pe vârste.
+- [ ] Clepsi refăcut ca băiat (desen nou).
+
+**După toate lecțiile obligatorii**
+- [ ] Opționalele (372 de lecții, programele sunt în `curriculum/optionale/`).
+- [ ] Limbi străine: spaniolă și italiană (pe lângă engleză, franceză, germană) + copilul repetă la microfon și verificăm
+  pronunția (vocea copilului nu se păstrează).
+- [ ] Kooli Prieten (copilul vorbește cu Kooli la microfon), abonament separat — vezi mai jos.
+
+**La final / la lansare**
+- [ ] Prețurile și ce oferă Premium (analiză după ce avem toate modulele).
+- [ ] Limita de 10 minute pe zi pornită la lansare (vezi mai jos).
+- [ ] Testarea cu clase înainte de publicul larg.
+- [ ] Aplicațiile din magazine: butonul Înapoi pe Android, build iOS, cheile doar în GitHub Secrets.
+- [ ] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil).
+
 ## La lansare (când spunem „gata, publicăm pe live”)
 
 - [ ] **Pornim limita de 10 minute pe zi pentru conturile gratuite.** Acum e oprită, cât testăm
