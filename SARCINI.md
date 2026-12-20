@@ -6,6 +6,15 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 
 Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „în așteptare” depinde de el.
 
+**Publicat pe live (jocuri-v112, 20 decembrie 2026)**
+1. [x] Orașul Isteț, etapa 1 (centrul, 18 meserii, semafoare, stele, bănuți, insigne, 6 abțibilduri).
+1. [x] Emoțiile lui Penso.
+1. [x] Toate jocurile deschise din prima, cât testăm (la lansare: `CUFAR_TREPTAT=1`).
+1. [x] Defect iPhone (raportat de Flavian): în Atelierul de pictură, două atingeri rapide măreau ecranul și nu se mai
+   putea reveni (telefonul în landscape). Acum: fără zoom la atingere dublă și cu două degete pe paginile copiilor
+   (și în jocurile clasei), fără mărirea textului în landscape, iar dacă ecranul rămâne totuși mărit, revine singur
+   (`public/js/fara-zoom.js`). Pagina părintelui păstrează zoom-ul.
+
 **Publicat pe live (jocuri-v111, 20 decembrie 2026)**
 1. [x] Traseul, Mina și Magazinul în doi (cu Kooli, cu familia, cu un prieten online): Traseu = cursă (Kooli pe traseu /
    familia pe rând cu „umbra” copilului / online deodată); Mina = săpăm împreună până la comoară (pe rând cu Kooli, care
@@ -18,13 +27,12 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    I: Mașini și vehicule, Sunete și muzică; II: Animale din România, Apa; III: Hărți, busole și exploratori, Animalele
    și anotimpurile; IV: Energia și electricitatea, Clima și grija pentru planetă. Vocea lor vine după reînnoirea creditelor.
 1. [x] Emoțiile lui Globi și Noti.
-1. [x] Emoțiile lui Penso (20 dec., pe ramură; poza fixă rămâne, are același desen).
 
 **Urmează (ordinea confirmată)**
 2. [ ] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
    Propunerea: doc-ul „Orașul Isteț — propunere”. Decis de Flavian (20 dec.): mai multe clădiri și meserii (20 în centru,
    18 în 3 cartiere, 36 de meserii); „De-a meseriile” rămâne și joc separat.
-   - [x] Etapa 1, centrul (pe ramură, nepublicat): 20 de clădiri (Casa mea, Gara, 18 meserii: 13 din „De-a meseriile”
+   - [x] Etapa 1, centrul (publicat în v112): 20 de clădiri (Casa mea, Gara, 18 meserii: 13 din „De-a meseriile”
      și 5 noi: bibliotecar, casier, farmacist, brutar, ghid de muzeu), mașina cu copilul la volan și Kooli în dreapta,
      săgeata ghid, 3 semafoare cu treceri de pietoni (la roșu mașina nu intră), ture de 3–5 sarcini, stele de oraș,
      bănuți (3/tură, 5 ture pe zi), insigne și uniforme la prima tură perfectă, 6 abțibilduri (Permis de conducere,
