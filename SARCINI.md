@@ -78,6 +78,11 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      abilități (salt dublu, role, scut-umbrelă) deblocate pentru totdeauna, recorduri, 8 abțibilduri, în cufăr.
    - [ ] Etapa 2–4: încă 4 lumi cu „șefi” prietenoși, restul stropitorilor și abilităților, Lada-întrebare,
      costume; joc în doi (co-op); arena „Pictează”.
+3c. [ ] Orașul Isteț și Lumea Cuburilor online cu mai mulți prieteni (cerut de Flavian pe 20 decembrie 2026).
+   Azi: orașul merge online doar cu un prieten; în Lumea Cuburilor sunt doar vizite. Propunerea (până la 4 copii,
+   construit în direct, doar prieteni aprobați de părinți, fără chat):
+   https://claude.ai/artifact/ApYNa9NFCb21rZZSPFSmpP. Așteaptă deciziile lui Flavian (câți copii, cine intră,
+   cuburile musafirilor, ordinea, când începem).
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
 5. [ ] Grădina mea + sezonul lunar.
 6. [ ] Desenul meu animat (copilul își alege personajul; după creditele de voce).
