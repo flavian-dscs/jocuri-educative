@@ -59,7 +59,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    - De hotărât: Premium pentru cartiere? (la final, cu restul Premium).
 3. [ ] Școala de șah a lui Kooli (propunerea aprobată de Flavian: centuri, colecția de table și piese, partide cu
    prietenii live și pe rând, doar cu reacții din listă, fără chat).
-   - [x] Etapa 1 (nepublicată încă): tabla, piesele și lecțiile treptelor 1–4 (17 lecții cu Pioni; Kooli greșește
+   - [x] Etapa 1 (publicată pe live): tabla, piesele și lecțiile treptelor 1–4 (17 lecții cu Pioni; Kooli greșește
      ca să-l corecteze copilul). Tabla crește 4×4 → 6×6 → 8×8. Regulile complete (șah, mat, pat, rocadă,
      transformare, luarea în trecere), verificate pe server. Centurile albă, galbenă, portocalie și verde, cu diplomă.
      Războiul pionilor cu Kooli (3 bănuți pe victorie, cel mult 5 pe zi). Colecția: 8 table și 6 seturi de piese, pe
