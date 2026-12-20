@@ -832,10 +832,12 @@ function duelAlege(c, prieten, info, mod = 'live') {
   };
   if (mod === 'joc') {
     const grila = h('div', { class: 'f-joaca jocuri clasice' }, h('p', { class: 'f-centru' }, 'Se încarcă…'));
-    catalogJocuri('online').then((l) => grila.replaceChildren(...(l.length ? l.map((g) => {
+    // jocurile aplicației (cursa pe traseu), apoi jocurile copilăriei
+    const aleAplicatiei = () => [h('button', { class: 'f-joaca-opt clasic', onclick: () => traseuDoiNivel(c, 'online', prieten, () => duelAlege(c, prieten, info, 'joc')) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Cursă pe traseu'), h('small', {}, 'Traseul cu obstacole: cine ajunge primul?'))];
+    catalogJocuri('online').then((l) => grila.replaceChildren(...aleAplicatiei(), ...l.map((g) => {
       const b = h('button', { class: 'f-joaca-opt clasic', onclick: () => invitaLaJoc(c, prieten, g, b) }, h('span', { class: 'ic' }, g.icon), h('b', {}, g.titlu), h('small', {}, g.descriere));
       return b;
-    }) : [h('p', { class: 'f-mic' }, 'Jocurile online vin în curând!')])));
+    })));
     return pagina(
       h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => comunitate(c, 'prieteni') }, '←'), h('div', { class: 'nume' }, `🎲 Joc cu ${prieten.first_name}`, h('small', {}, 'Online, fiecare pe telefonul lui'))),
       card(
@@ -2737,7 +2739,8 @@ function familieCeJucam(c, partener) {
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => joacaCuCine(c) }, '←'), h('div', { class: 'nume' }, `👪 Joci cu ${partener.nume}`, h('small', {}, 'Ce jucați? Pe rând, pe același telefon'))),
     card(butonRoata(c, 'familie', partener, `Roata alege ce jucați tu și ${partener.nume}!`)),
     card(h('div', { class: 'f-joaca jocuri' },
-      h('button', { class: 'f-joaca-opt familie', onclick: () => joacaFamilie(c, partener) }, h('span', { class: 'ic' }, '❓'), h('b', {}, 'Întrebări pe rând'), h('small', {}, 'Câte 5 întrebări fiecare')))),
+      h('button', { class: 'f-joaca-opt familie', onclick: () => joacaFamilie(c, partener) }, h('span', { class: 'ic' }, '❓'), h('b', {}, 'Întrebări pe rând'), h('small', {}, 'Câte 5 întrebări fiecare')),
+      jocDeschis('traseu') ? h('button', { class: 'f-joaca-opt familie', onclick: () => traseuDoiNivel(c, 'familie', partener, () => familieCeJucam(c, partener)) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Cursă pe traseu'), h('small', {}, 'Pe rând: câștigă timpul mai bun')) : null)),
     cardJocuri('familie', (g) => deschideJocClasic(c, g, { mod: 'familie', cu: partener.nume }, () => familieCeJucam(c, partener))),
   );
 }
@@ -2760,6 +2763,7 @@ function arataInvitatiaLaJoc(c, inv, dif = 0) {
     try {
       const st = await api(`/copii/${c.id}/joc-online/${inv.id}/accept`, {});
       inchide();
+      if (st.joc === 'traseu') return traseuOnline(c, st);
       const g = (await catalogJocuri(null, { toate: true })).find((x) => x.id === st.joc) || { id: st.joc, titlu: st.titlu };
       deschideJocClasic(c, g, { mod: 'online', cu: inv.cu.first_name, online: st });
     } catch (e) {
@@ -2839,6 +2843,8 @@ function joacaKooliNivel(c) {
         v[n.id] ? h('small', { class: 'f-kooli-batut' }, `🏆 L-ai bătut ${v[n.id] === 1 ? 'o dată' : v[n.id] === 2 ? 'de două ori' : `de ${v[n.id]} ori`}`) : n === recomandat ? h('small', { class: 'f-kooli-batut' }, '👉 Încearcă aici!') : null))),
     ),
     card(butonRoata(c, 'kooli', null, 'Roata alege ce jucăm noi doi!')),
+    jocDeschis('traseu') ? card(h('div', { class: 'f-joaca jocuri' },
+      h('button', { class: 'f-joaca-opt kooli', onclick: () => traseuDoiNivel(c, 'kooli', null, () => joacaKooliNivel(c)) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Cursă pe traseu'), h('small', {}, 'Cine ajunge primul la 🏆?')))) : null,
     cardJocuri('kooli', (g) => deschideJocClasic(c, g, { mod: 'kooli', cu: 'Kooli' }, () => joacaKooliNivel(c)), '🎲 Sau un joc al copilăriei cu Kooli'),
   );
 }
@@ -3466,6 +3472,10 @@ async function traseuEcran(c) {
   pagina(
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => inapoiSau(c) }, '←'), h('div', { class: 'nume' }, '🏃 Traseul cu obstacole', h('small', {}, 'Trasee noi în fiecare luni')), h('div', { class: 'dreapta' }, mic(c, 40))),
     card(h('p', { class: 'f-sub f-centru' }, 'Sari din platformă în platformă peste lavă. La fiecare 🚩 răspunzi la o întrebare. Prima sosire din săptămână: 💰 +10 bănuți!')),
+    card(h('h2', { class: 'f-centru' }, '🏁 Cursă în doi'), h('div', { class: 'f-joaca' },
+      h('button', { class: 'f-joaca-opt kooli', onclick: () => traseuDoiNivel(c, 'kooli', null, () => traseuEcran(c)) }, h('img', { class: 'ic-kooli', src: Kooli.pozaKooli(c), alt: '' }), h('b', {}, 'Cu Kooli'), h('small', {}, 'Aleargă și el pe traseu')),
+      h('button', { class: 'f-joaca-opt familie', onclick: () => joacaCuCine(c) }, h('span', { class: 'ic' }, '👪'), h('b', {}, 'Cu familia'), h('small', {}, 'Pe rând, pe același telefon')),
+      h('button', { class: 'f-joaca-opt prieten', onclick: () => comunitate(c, 'prieteni') }, h('span', { class: 'ic' }, '🌐'), h('b', {}, 'Cu un prieten'), h('small', {}, 'Online: alegi prietenul, apoi „🎲 Un joc”')))),
     mesaj,
     ...d.niveluri.map(nivelCard),
   );
@@ -3488,6 +3498,349 @@ function traseuJoc(c, d, n, t) {
       return () => traseuJoc(c, d, n, t2);
     },
   });
+}
+
+// =================================================================== Traseul în doi
+// 🤖 Cu Kooli: Kooli aleargă pe același traseu (umbra lui), cine ajunge primul la 🏆 câștigă.
+// 👪 Cu familia, pe același telefon: întâi copilul, apoi partenerul, pe același traseu; partenerul își vede „umbra”
+//    copilului (drumul lui, înregistrat) și câștigă timpul mai bun.
+// 🌐 Cu un prieten, online: pornesc deodată (după 3, 2, 1), fiecare pe telefonul lui, și se văd unul pe altul.
+// Kooli după traseu: Ușor → începător, Mediu → isteț, Greu → campion.
+const TRASEU_KOOLI = {
+  usor: { viteza: 3.3, raspuns: [7, 12], greseala: 0.35, cadere: 0.07 },
+  mediu: { viteza: 4.3, raspuns: [5, 9], greseala: 0.2, cadere: 0.03 },
+  greu: { viteza: 5.3, raspuns: [3.5, 6.5], greseala: 0.08, cadere: 0 },
+};
+const NUME_KOOLI_TRASEU = { usor: '🐣 Kooli începător', mediu: '🦊 Kooli isteț', greu: '🚀 Kooli campion' };
+const timpScurt = (sec) => timpText(Math.round(sec * 1000));
+
+/** Alegerea traseului (nivelul) pentru o cursă în doi. */
+async function traseuDoiNivel(c, cum, partener, inapoi) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  let d;
+  try {
+    d = await api(`/copii/${c.id}/traseu`);
+  } catch (e) {
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: inapoi }, '← Înapoi'))));
+  }
+  if (d.ramas === 0) return gataPeAzi(c);
+  const mesaj = h('div', {});
+  // online: doar traseele pe care le poate juca oricine (Greu e în Premium)
+  const niveluri = d.niveluri.filter((n) => !(cum === 'online' && n.premium));
+  const [titlu, sub] = cum === 'kooli' ? ['🤖 Cursă cu Kooli', 'Cine ajunge primul la 🏆 câștigă!']
+    : cum === 'familie' ? [`👪 Cursă cu ${partener.nume}`, 'Pe rând, pe același telefon: câștigă timpul mai bun']
+      : [`🌐 Cursă cu ${partener.first_name}`, 'Online: porniți deodată, fiecare pe telefonul lui'];
+  const porneste = async (n, b) => {
+    b.disabled = true;
+    try {
+      if (cum === 'kooli') await traseuCuKooli(c, d, n);
+      else if (cum === 'familie') await traseuFamilie(c, d, n, partener);
+      else await traseuOnlineInvita(c, d, n, partener);
+    } catch (e) {
+      b.disabled = false;
+      mesaj.replaceChildren(eroare(e.message));
+    }
+  };
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: inapoi }, '←'), h('div', { class: 'nume' }, titlu, h('small', {}, sub)), h('div', { class: 'dreapta' }, mic(c, 40))),
+    cum === 'kooli' ? card(h('div', { class: 'f-kooli-intro' }, imgEmotie(Kooli.personajKooli(c), 'salut', 96, { apoi: 4500 }), h('p', {}, `Hai, ${c.first_name}, la întrecere! Alergăm amândoi pe același traseu. Tu răspunzi la 🚩, iar eu mă gândesc și eu la întrebare. Cine ajunge primul la 🏆?`))) : null,
+    cum === 'familie' ? card(h('p', { class: 'f-sub f-centru' }, `Întâi alergi tu, ${c.first_name}, apoi ${partener.nume}, pe același traseu. ${partener.nume} o să-ți vadă „umbra” alergând alături. La 🚩 răspunde fiecare la întrebarea lui. Câștigă timpul mai bun!`)) : null,
+    cum === 'online' ? card(h('p', { class: 'f-sub f-centru' }, `${partener.first_name} primește invitația. După ce acceptă, numărăm 3, 2, 1 și porniți amândoi. Vă vedeți unul pe altul pe traseu!`)) : null,
+    mesaj,
+    ...niveluri.map((n) => card(h('div', { class: 'traseu-nivel' },
+      h('div', { class: 'ic' }, n.icon),
+      h('div', {}, h('h2', {}, `Traseul ${n.nume}`), h('div', { class: 'f-mic' }, cum === 'kooli' ? `cu ${NUME_KOOLI_TRASEU[n.id]} · ${n.puncte} 🚩` : `${n.puncte} puncte 🚩`)),
+      n.blocat ? h('span', { class: 'f-pill' }, '⭐ Premium') : h('button', { class: 'btn-mare mic', onclick: (e) => porneste(n, e.currentTarget) }, cum === 'online' ? '📨 Invită' : '▶ Start')))),
+  );
+}
+
+/** Configurația comună a unei ture pe traseul săptămânii (server: întrebări, timp, record). */
+const cfgTraseu = (c, d, n, t, extra) => ({
+  titlu: `${n.icon} Traseul ${n.nume}`,
+  ramas: d.ramas,
+  eu: d.eu,
+  motor: { seed: t.seed, puncte: t.puncte, dificultate: t.dificultate },
+  puncte: t.puncte,
+  baza: `/copii/${c.id}/traseu/${t.tura}`,
+  inapoiText: 'Înapoi',
+  ...extra,
+});
+
+/** 🤖 Cursa cu Kooli. */
+async function traseuCuKooli(c, d, n) {
+  const t = await api(`/copii/${c.id}/traseu/start`, { nivel: n.id });
+  let kooliTimp = null;
+  let euGata = false;
+  const persK = Kooli.personajKooli(c);
+  jocTraseu(c, cfgTraseu(c, d, n, t, {
+    titlu: `🤖 Cursă cu Kooli · ${n.nume}`,
+    inapoi: () => traseuDoiNivel(c, 'kooli', null, () => joacaKooliNivel(c)),
+    dinNou: async () => () => traseuCuKooli(c, d, n),
+    laJoc: (joc) => {
+      joc.rival({ src: Kooli.pozaKooli(c), nume: 'Kooli' });
+      joc.kooli({
+        ...TRASEU_KOOLI[n.id],
+        laPunct: (k) => !euGata && joc.mesaj(k === n.puncte ? '🤖 Kooli e la ultima întrebare!' : `🤖 Kooli a ajuns la 🚩 ${k} și se gândește…`),
+        laCadere: () => !euGata && joc.mesaj('🤖 Oops! Kooli a căzut în lavă! 🔥'),
+        laSosire: (tm) => {
+          kooliTimp = tm;
+          if (!euGata) joc.mesaj('🤖 Kooli a ajuns la 🏆! Hai, termină și tu!');
+        },
+      });
+    },
+    dupaSosire: (r, iesi, joc) => {
+      euGata = true;
+      const eu = joc.timp;
+      const castig = kooliTimp == null || eu < kooliTimp;
+      try {
+        if (castig) {
+          const v = victoriiKooli(c);
+          localStorage.setItem(`kooli-victorii-${c.id}`, JSON.stringify({ ...v, [`traseu-${n.id}`]: (v[`traseu-${n.id}`] || 0) + 1 }));
+        }
+      } catch {}
+      if (castig) confettiSimplu();
+      Kooli.spuneText(castig ? `Bravo, ${c.first_name}! Ai ajuns înaintea mea!` : `Am ajuns eu primul de data asta! Mai încercăm?`).catch?.(() => {});
+      return h('div', { class: `f-cursa-rez ${castig ? 'castig' : ''}` },
+        imgEmotie(persK, castig ? 'bravo' : 'fericit', 110),
+        h('div', {}, h('b', {}, castig ? `🏆 Ai câștigat cursa, ${c.first_name}!` : '🤖 Kooli a ajuns primul!'),
+          h('div', { class: 'f-mic' }, kooliTimp == null ? 'Kooli încă aleargă 🏃' : `Kooli a ajuns în ⏱️ ${timpScurt(kooliTimp)}`),
+          castig ? null : h('div', { class: 'f-mic' }, 'Data viitoare îl prinzi! 💪')));
+    },
+  }));
+}
+
+/** 👪 Cursa cu familia: întâi copilul (tura lui, cu timpul în clasament), apoi partenerul. */
+async function traseuFamilie(c, d, n, partener) {
+  const t = await api(`/copii/${c.id}/traseu/start`, { nivel: n.id });
+  const drum = [];
+  jocTraseu(c, cfgTraseu(c, d, n, t, {
+    titlu: `👪 ${c.first_name} aleargă · ${n.nume}`,
+    inapoi: () => familieCeJucam(c, partener),
+    dinNou: async () => () => traseuFamilie(c, d, n, partener),
+    motor: { seed: t.seed, puncte: t.puncte, dificultate: t.dificultate, pasPozitie: 0.12, laPozitie: (p) => drum.length < 4000 && drum.push(p) },
+    dupaSosire: (r, iesi) => {
+      const timpCopil = r.timp_ms / 1000; // timpul oficial (cel din clasament)
+      return h('div', { class: 'f-cursa-rez' },
+        h('div', {}, h('b', {}, `Acum aleargă ${partener.nume}!`), h('div', { class: 'f-mic' }, `Timpul tău de bătut: ⏱️ ${timpScurt(timpCopil)}`)),
+        h('button', { class: 'btn-mare', onclick: () => iesi(() => traseuPartener(c, d, n, t, partener, drum, timpCopil)) }, `▶ ${partener.nume} pornește`));
+    },
+  }));
+}
+
+/** Tura partenerului (mama, tata, fratele): întrebările vin de pe telefon, timpul nu intră în clasament. */
+async function traseuPartener(c, d, n, t, partener, drum, timpCopil) {
+  const pentru = partener.copil || c;
+  let rez;
+  try {
+    rez = await api(`/copii/${pentru.id}/joc-acasa?domeniu=${encodeURIComponent(domeniuAles[c.id] || 'auto')}&n=${t.puncte * 4}`);
+  } catch (e) {
+    if (e.status === 429) return gataPeAzi(c);
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => familieCeJucam(c, partener) }, '← Înapoi'))));
+  }
+  const lista = rez.intrebari.slice();
+  let k = 0;
+  let iCopil = 0;
+  let joc0 = null;
+  const eu = partener.copil
+    ? { gender: partener.copil.gender, level: partener.copil.level, tinuta: partener.copil.tinuta }
+    : { emoji: partener.ic || '🙂' };
+  jocTraseu(c, {
+    titlu: `👪 ${partener.nume} aleargă · ${n.nume}`,
+    ramas: d.ramas,
+    eu,
+    motor: {
+      seed: t.seed, puncte: t.puncte, dificultate: t.dificultate, pasPozitie: 0.06,
+      // umbra copilului: drumul lui, în același ritm
+      laPozitie: (p) => {
+        while (iCopil < drum.length - 1 && drum[iCopil + 1].t <= p.t) iCopil++;
+        const x = drum[iCopil];
+        if (x) joc0?.pozitieRival(x.x, x.y, x.z);
+      },
+    },
+    puncte: t.puncte,
+    inapoi: () => familieCeJucam(c, partener),
+    intrebare: async () => {
+      const q = lista[k++ % lista.length];
+      return { ...q, choices: q.choices };
+    },
+    raspunde: async (q, i) => ({ corect: i === q.corect, corectIndex: q.corect }),
+    laJoc: (joc) => {
+      joc0 = joc;
+      joc.rival({ svg: avatarSVG({ gender: d.eu.gender, level: d.eu.level, tinuta: d.eu.tinuta }), nume: c.first_name });
+    },
+    sosire: ({ panou, iesi, joc }) => {
+      const el = joc.timp;
+      const castigaCopil = timpCopil <= el;
+      if (castigaCopil) confettiSimplu();
+      panou.replaceChildren(h('div', { class: 'lume-mina' }, h('div', { class: 'f-intro' },
+        h('div', { class: 'ic' }, castigaCopil ? '🏆' : '🎉'),
+        h('h2', {}, castigaCopil ? `A câștigat ${c.first_name}!` : `A câștigat ${partener.nume}!`),
+        h('div', { class: 'f-scor' }, h('span', {}, c.first_name, h('b', {}, timpScurt(timpCopil))), h('span', {}, '⏱️'), h('span', {}, partener.nume, h('b', {}, timpScurt(el)))),
+        h('p', { class: 'f-sub' }, castigaCopil ? 'Bravo! Ce zici, mai faceți o cursă?' : 'Cere revanșa! 💪')),
+        h('div', { class: 'f-rand-btn' },
+          h('button', { class: 'btn-mare', onclick: () => iesi(() => traseuFamilie(c, d, n, partener).catch((e) => alert(e.message))) }, '🔁 Revanșa!'),
+          h('button', { class: 'f-btn alb', onclick: () => iesi(() => familieCeJucam(c, partener)) }, '👪 Alt joc'))));
+    },
+  });
+}
+
+/** 🌐 Invitația la cursă: traseul ales pleacă la prieten odată cu invitația. */
+async function traseuOnlineInvita(c, d, n, prieten) {
+  const st = await api(`/copii/${c.id}/joc-online`, { spre: prieten.id, joc: 'traseu' });
+  await api(`/copii/${c.id}/joc-online/${st.id}/ev`, { date: { tip: 'nivel', nivel: n.id } });
+  traseuOnline(c, st, d);
+}
+
+/** 🌐 Cursa online (amândoi ajung aici: cel care invită și prietenul care acceptă). */
+async function traseuOnline(c, st, d = null) {
+  const cu = st.cu?.first_name || 'prietenul tău';
+  let dupa = 0;
+  let inchis = false;
+  let nivelId = null;
+  let elPregatit = false;
+  let euPregatit = false;
+  let elLook = null;
+  let elSosire = null;
+  let euSosire = null;
+  let joc = null;
+  let pornit = false;
+  let cfg = null;
+  const final = { arata: null };
+  const pleaca = () => {
+    if (inchis) return;
+    inchis = true;
+    api(`/copii/${c.id}/joc-online/${st.id}/iesire`, {}).catch(() => {});
+  };
+  const trimite = (date) => api(`/copii/${c.id}/joc-online/${st.id}/ev`, { date }).catch(() => {});
+  const asteptare = h('p', { class: 'f-sub f-centru' }, st.stare === 'invitat' ? `Am trimis invitația. Îl așteptăm pe ${cu}…` : 'Pregătim traseul…');
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => (pleaca(), comunitate(c, 'prieteni')) }, '←'), h('div', { class: 'nume' }, `🌐 Cursă cu ${cu}`, h('small', {}, 'Traseul cu obstacole, online'))),
+    card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🏃'), asteptare,
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => (pleaca(), comunitate(c, 'prieteni')) }, 'Renunț')))),
+  );
+  if (!d) {
+    try {
+      d = await api(`/copii/${c.id}/traseu`);
+    } catch (e) {
+      return asteptare.replaceWith(eroare(e.message));
+    }
+  }
+  const pregatit = () => {
+    if (!joc || euPregatit) return;
+    euPregatit = true;
+    trimite({ tip: 'eu', look: { gender: d.eu.gender, level: d.eu.level, tinuta: d.eu.tinuta } });
+    trimite({ tip: 'pregatit' });
+    numara();
+  };
+  const numara = async () => {
+    if (!euPregatit || !elPregatit || pornit) return;
+    pornit = true;
+    const n = d.niveluri.find((x) => x.id === nivelId);
+    for (const x of ['3', '2', '1']) {
+      joc.mesaj(`${x}…`);
+      await new Promise((r) => setTimeout(r, 900));
+      if (inchis) return;
+    }
+    let t;
+    try {
+      t = await api(`/copii/${c.id}/traseu/start`, { nivel: n.id });
+    } catch (e) {
+      joc.mesaj(e.message);
+      return;
+    }
+    cfg.baza = `/copii/${c.id}/traseu/${t.tura}`;
+    joc.mesaj('Start! 🏃');
+    joc.porneste();
+  };
+  const deschideScena = () => {
+    const n = d.niveluri.find((x) => x.id === nivelId) || d.niveluri[0];
+    nivelId = n.id;
+    jocTraseu(c, cfg = {
+      titlu: `🌐 Cursă cu ${cu} · ${n.nume}`,
+      ramas: d.ramas,
+      eu: d.eu,
+      motor: {
+        seed: n.seed, puncte: n.puncte, dificultate: n.dificultate, asteapta: true, pasPozitie: 0.3,
+        laPozitie: (p) => !inchis && trimite({ tip: 'p', ...p }),
+      },
+      puncte: n.puncte,
+      baza: null,
+      inapoi: () => (pleaca(), comunitate(c, 'prieteni')),
+      inapoiText: '👫 Prietenii',
+      dinNou: async () => () => (pleaca(), duelAlege(c, st.cu, { n: 5 }, 'joc')),
+      laJoc: (j) => {
+        joc = j;
+        j.rival({ emoji: '🏃', nume: cu });
+        if (elLook) reface();
+        j.mesaj(`Așteptăm să fie gata și ${cu}…`);
+        pregatit();
+      },
+      dupaSosire: (r, iesi, j) => {
+        euSosire = j.timp;
+        trimite({ tip: 'sosire', timp: euSosire });
+        const loc = h('div', { class: 'f-cursa-rez' });
+        final.arata = () => {
+          const castig = elSosire == null || euSosire <= elSosire;
+          if (castig) confettiSimplu();
+          loc.className = `f-cursa-rez ${castig ? 'castig' : ''}`;
+          loc.replaceChildren(h('div', {}, h('b', {}, castig ? `🏆 Ai câștigat cursa cu ${cu}!` : `🏁 ${cu} a ajuns primul!`),
+            h('div', { class: 'f-mic' }, elSosire == null ? (inchis ? `${cu} a ieșit din cursă` : `${cu} încă aleargă 🏃`) : `${cu} a ajuns în ⏱️ ${timpScurt(elSosire)}`)));
+          if (castig || elSosire != null) api(`/copii/${c.id}/joc-online/${st.id}/rezultat`, { castigator: castig ? st.eu : st.eu === 'left' ? 'right' : 'left', scor: {} }).catch(() => {});
+        };
+        final.arata();
+        return loc;
+      },
+    });
+  };
+  const reface = () => {
+    // avatarul adevărat al prietenului, când îl aflăm
+    if (!joc?.rv || !elLook) return;
+    joc.scene.remove(joc.rv.g);
+    const tinta = joc.rv.tinta.clone();
+    joc.rival({ svg: avatarSVG(elLook), nume: cu });
+    joc.rv.tinta.copy(tinta);
+    joc.rv.g.position.copy(tinta);
+  };
+  // evenimentele de la celălalt telefon (cerere „lungă”, ca la jocurile clasei)
+  while (!inchis) {
+    let r;
+    try {
+      r = await api(`/copii/${c.id}/joc-online/${st.id}/ev?dupa=${dupa}`);
+    } catch {
+      await new Promise((x) => setTimeout(x, 2000));
+      continue;
+    }
+    for (const e of r.ev) {
+      dupa = e.n;
+      if (e.cine === st.eu) {
+        if (e.date?.tip === 'nivel') nivelId = e.date.nivel;
+        continue;
+      }
+      const x = e.date || {};
+      if (x.tip === 'nivel') nivelId = x.nivel;
+      else if (x.tip === 'eu') (elLook = x.look), reface();
+      else if (x.tip === 'pregatit') (elPregatit = true), numara();
+      else if (x.tip === 'p') joc?.pozitieRival(x.x, x.y, x.z);
+      else if (x.tip === 'sosire') {
+        elSosire = x.timp;
+        if (euSosire == null) joc?.mesaj(`🏁 ${cu} a ajuns la 🏆! Hai, termină și tu!`);
+        else final.arata?.();
+      }
+    }
+    const s = r.stare.stare;
+    if (s === 'refuzat' || s === 'expirat' || s === 'anulat') {
+      inchis = true;
+      asteptare.textContent = s === 'refuzat' ? `${cu} nu poate acum. Încearcă mai târziu! 🙂` : 'Invitația a expirat.';
+      break;
+    }
+    if (s === 'abandonat') {
+      inchis = true;
+      if (joc && euSosire == null) joc.mesaj(`${cu} a ieșit din cursă. Termină traseul! 💪`);
+      else final.arata?.();
+      break;
+    }
+    if (s === 'joc' && !joc && nivelId) deschideScena();
+  }
 }
 
 /** Jocul pe un traseu 3D (al săptămânii sau construit de un copil): întrebări la 🚩, sosire, clasament. */
@@ -3524,7 +3877,7 @@ async function jocTraseu(c, cfg) {
       panou.replaceChildren(h('p', { class: 'f-centru' }, '…'));
       let q;
       try {
-        q = await api(`${cfg.baza}/intrebare`);
+        q = cfg.intrebare ? await cfg.intrebare() : await api(`${cfg.baza}/intrebare`);
       } catch (e) {
         return panou.replaceChildren(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => una(greseli) }, 'Încearcă din nou')));
       }
@@ -3532,11 +3885,12 @@ async function jocTraseu(c, cfg) {
         variante.forEach((b) => (b.disabled = true));
         let r;
         try {
-          r = await api(`${cfg.baza}/raspuns`, { ales: i });
+          r = cfg.raspunde ? await cfg.raspunde(q, i) : await api(`${cfg.baza}/raspuns`, { ales: i });
         } catch (e) {
           return panou.firstChild.append(eroare(e.message));
         }
         variante[r.corectIndex].classList.add('bine');
+        window.Joc?.sunet?.[r.corect ? 'ok' : 'gresit']?.();
         if (!r.corect) {
           variante[i].classList.add('rau');
           panou.firstChild.append(h('div', { class: 'lume-rezultat rau' }, h('b', {}, 'Nu e corect. Încă o întrebare și treci! 💪'), h('button', { class: 'btn-mare', onclick: () => una(greseli + 1) }, 'Următoarea')));
@@ -3566,6 +3920,7 @@ async function jocTraseu(c, cfg) {
     strat.classList.add('deschis');
     const panou = h('div', { class: 'lume-panou' }, h('p', { class: 'f-centru' }, '🏁 …'));
     strat.replaceChildren(panou);
+    if (cfg.sosire) return cfg.sosire({ panou, iesi, joc });
     let r;
     try {
       r = await api(`${cfg.baza}/gata`, {});
@@ -3588,17 +3943,19 @@ async function jocTraseu(c, cfg) {
       h('div', { class: 'traseu-timp' }, `⏱️ ${timpText(r.timp_ms)}`),
       h('p', { class: 'f-sub' }, r.record_nou ? `${cfg.recordText || 'Cel mai bun timp al tău pe traseul ăsta!'} 🎉` : `Recordul tău: ${timpText(r.record)}`),
       r.bani ? h('div', { class: 'f-recompensa' }, h('span', {}, `💰 +${r.bani} bănuți`)) : null),
-      ...(cfg.dupaSosire ? [cfg.dupaSosire(r, iesi)] : []),
+      ...(cfg.dupaSosire ? [cfg.dupaSosire(r, iesi, joc)] : []),
       r.clasament.length > 1 ? h('div', { class: 'traseu-clasament' }, h('b', {}, '🏅 Clasamentul prietenilor'), r.clasament.slice(0, 8).map((x) => h('div', { class: `rand ${x.eu ? 'eu' : ''}` }, h('span', { class: 'loc' }, x.loc <= 3 ? ['🥇', '🥈', '🥉'][x.loc - 1] : `${x.loc}.`), avatar(x, 26), h('span', { class: 'nume' }, x.eu ? 'Tu' : x.nume), h('span', { class: 'timp' }, timpText(x.timp_ms))))) : null,
       h('div', { class: 'f-rand-btn' }, dinNou, h('button', { class: 'f-btn alb', onclick: () => iesi(cfg.inapoi) }, cfg.inapoiText || 'Înapoi'))));
   }
 
   joc = new M.Traseu(scena, {
     ...cfg.motor,
-    avatarSVG: avatarSVG({ gender: cfg.eu.gender, level: cfg.eu.level, tinuta: cfg.eu.tinuta }),
+    avatarSVG: cfg.eu.emoji ? null : avatarSVG({ gender: cfg.eu.gender, level: cfg.eu.level, tinuta: cfg.eu.tinuta }),
+    emoji: cfg.eu.emoji,
     animal: cfg.eu.animal,
     laPunct: (k, final) => intreaba(k, final),
   });
+  cfg.laJoc?.(joc, { iesi, strat });
 }
 
 // =================================================================== „Traseul meu”: traseele construite de copii
