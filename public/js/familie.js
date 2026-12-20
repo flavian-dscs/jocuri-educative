@@ -2290,10 +2290,15 @@ const ORAS_LOCURI = {
 };
 /** 👫 Invitația în oraș: prietenul primește invitația, iar orașul se deschide și îl așteaptă. */
 async function orasOnlineInvita(c, prieten) {
-  const st = await api(`/copii/${c.id}/joc-online`, { spre: prieten.id, joc: 'oras' });
-  orasEcran(c, 'centru', { online: st });
+  await orasGrup(c, 'centru', prieten.id);
 }
-async function orasEcran(c, cartierId = 'centru', { online = null } = {}) {
+/** 👫 Orașul cu prietenii (până la 20): gazda deschide camera, invită (pe cine a ales sau din panou) și intră. */
+async function orasGrup(c, cartierId = 'centru', spre = null) {
+  const cam = await api(`/copii/${c.id}/grup`, { joc: 'oras' });
+  if (spre) await api(`/copii/${c.id}/grup/${cam.id}/invita`, { spre });
+  orasEcran(c, cartierId, { grup: cam.id, invita: !spre && !cam.membri.length });
+}
+async function orasEcran(c, cartierId = 'centru', { grup = null, invita = false } = {}) {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă orașul… 🏙️')));
   let d;
   let M;
@@ -2302,10 +2307,7 @@ async function orasEcran(c, cartierId = 'centru', { online = null } = {}) {
   } catch (e) {
     return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
   }
-  if (d.ramas === 0) {
-    if (online) api(`/copii/${c.id}/joc-online/${online.id}/iesire`, {}).catch(() => {});
-    return gataPeAzi(c);
-  }
+  if (d.ramas === 0) return gataPeAzi(c);
   document.querySelector('.lume-ecran')?.remove();
   const persK = Kooli.personajKooli(c);
   const scena = h('div', { class: 'lume-scena' });
@@ -2315,16 +2317,16 @@ async function orasEcran(c, cartierId = 'centru', { online = null } = {}) {
   const st3 = (n) => '⭐'.repeat(n) + '☆'.repeat(3 - n);
   let joc = null;
   let tura = null; // { t, k, corecte }
-  const impreuna = { gata: false, dupa: 0, coada: [], cu: online?.cu || null, conectat: false, avatar: null };
-  const numeEl = () => impreuna.cu?.first_name || 'prietenul tău';
-  const fata = () => impreuna.cu?.gender === 'F';
-  const asteptam = () => `${fata() ? 'O' : 'Îl'} așteptăm pe ${numeEl()}…`;
+  // 👫 cu prietenii (în grup): cine e în oraș și unde e fiecare
+  const G = grup ? { gid: grup, leg: null, d: null, membri: new Map(), poz: new Map(), avatare: new Map(), gata: false, tPoz: null, ultima: '' } : null;
+  const numeDe = (id) => G?.membri.get(id)?.first_name || 'prietenul tău';
   const ceas = cronometruJoc(c, d.ramas, () => iesi(() => gataPeAzi(c)));
   const iesi = (unde) => {
     ceas.opreste();
-    if (online && !impreuna.gata) {
-      impreuna.gata = true;
-      api(`/copii/${c.id}/joc-online/${online.id}/iesire`, {}).catch(() => {});
+    if (G && !G.gata) {
+      G.gata = true;
+      clearInterval(G.tPoz);
+      G.leg?.inchide();
     }
     joc?.distruge();
     ecran.remove();
@@ -2355,14 +2357,26 @@ async function orasEcran(c, cartierId = 'centru', { online = null } = {}) {
     h('button', { class: 'lume-btn', title: 'Ieși din oraș', onclick: () => iesi(() => inapoiSau(c)) }, '←'),
     h('div', { class: 'lume-titlu' }, titluEl, steleEl),
     h('div', { class: 'lume-dreapta' }, ceas.pill,
-      online ? h('button', { class: 'lume-btn', title: 'Reacții pentru prietenul tău', onclick: () => reactii() }, '😊') : null,
+      G ? h('button', { class: 'lume-btn', title: 'Reacții pentru prieteni', onclick: () => reactii() }, '😊') : null,
+      G ? h('button', { class: 'lume-btn', title: 'Cine e în oraș', onclick: () => membriPanou() }, '👫')
+        : h('button', { class: 'lume-btn impreuna', title: 'Joacă în oraș cu prietenii', onclick: async (e) => {
+          e.currentTarget.disabled = true;
+          try {
+            const cart = d.cartier.id;
+            const cam = await api(`/copii/${c.id}/grup`, { joc: 'oras' });
+            iesi(() => orasEcran(c, cart, { grup: cam.id, invita: !cam.membri.length }));
+          } catch (er) {
+            e.currentTarget.disabled = false;
+            spune(er.message, 'ganditor');
+          }
+        } }, '👫', h('span', { class: 't' }, ' Împreună')),
       h('button', { class: 'lume-btn', title: 'Harta: alege unde mergi', onclick: () => harta() }, '🗺️')));
-  // 👫 cu un prieten: unde e el și reacțiile (fără chat)
+  // 👫 cu prietenii: câți sunt în oraș și reacțiile (fără chat)
   const prietenEl = h('div', { class: 'oras-prieten' });
   const reactiiEl = h('div', { class: 'oras-reactii' });
-  // sub bara de sus: scena 3D și etichetele ei (tura, prietenul, reacțiile), măsurate de la marginea scenei
-  const zona = h('div', { class: 'oras-zona' }, scena, turaEl, online ? prietenEl : null, online ? reactiiEl : null);
-  const ecran = h('div', { class: 'lume-ecran oras' }, sus, zona, kooliEl, strat);
+  // sub bara de sus: scena 3D și etichetele ei (tura, prietenii, reacțiile), măsurate de la marginea scenei
+  const zona = h('div', { class: 'oras-zona' }, scena, turaEl, G ? prietenEl : null, G ? reactiiEl : null);
+  const ecran = h('div', { class: `lume-ecran oras ${G ? 'grup' : ''}` }, sus, zona, kooliEl, strat);
   document.body.append(ecran);
   document.body.classList.add('lume-deschisa');
 
@@ -2475,7 +2489,11 @@ async function orasEcran(c, cartierId = 'centru', { online = null } = {}) {
     dupaId = new Map(d.cladiri.map((x) => [x.id, x]));
     joc?.distruge();
     joc = creeazaJoc(d.cladiri.find((x) => x.id.startsWith('gara'))?.id);
-    if (online) impreuna.coada.push({ anunt: { tip: 'cartier', cartier: d.cartier.id } });
+    if (G) {
+      trimiteG({ t: 'anunt', tip: 'cartier', cartier: d.cartier.id });
+      for (const id of G.membri.keys()) aplicaAmic(id);
+      deseneazaGrup();
+    }
     deseneazaTitlu();
     deseneazaStele();
     inchide();
@@ -2530,72 +2548,125 @@ async function orasEcran(c, cartierId = 'centru', { online = null } = {}) {
   // 😊 reacțiile: o listă fixă, fără text scris (nu oprește jocul)
   function reactii() {
     if (reactiiEl.classList.toggle('vizibil') === false) return;
+    const aici = [...G.membri.values()].filter((x) => joc.vadAmic(x.id));
     reactiiEl.replaceChildren(
-      ...Object.entries(d.reactii || {}).map(([k, t]) => h('button', { class: 'oras-reactie', onclick: () => {
-        impreuna.coada.push({ reactie: k });
+      ...Object.entries(G.d?.reactii || {}).map(([k, t]) => h('button', { class: 'oras-reactie', onclick: () => {
+        trimiteG({ t: 'r', k });
         reactiiEl.classList.remove('vizibil');
-        spune(`I-ai trimis lui ${numeEl()}: ${t}`, 'fericit');
+        spune(`Le-ai trimis prietenilor: ${t}`, 'fericit');
       } }, t)),
-      h('button', { class: 'oras-reactie mergi', onclick: () => {
+      ...aici.slice(0, 3).map((x) => h('button', { class: 'oras-reactie mergi', onclick: () => {
         reactiiEl.classList.remove('vizibil');
         if (tura) return spune('Mai întâi terminăm tura! Urmează săgeata portocalie. 🧡', 'curios');
-        if (joc.urmeazaPrieten(true)) spune(`Mergem la ${numeEl()}! Urmează săgeata portocalie. 👫`, 'curios');
-        else spune(impreuna.conectat && impreuna.unde ? `${numeEl()} e în ${impreuna.unde.icon} ${impreuna.unde.nume}. Luăm trenul de la gară! 🚉` : `${numeEl()} nu e încă în oraș.`, 'ganditor');
-      } }, `📍 Mergi la ${numeEl()}`));
+        if (joc.urmeazaPrieten(true, x.id)) spune(`Mergem la ${x.first_name}! Urmează săgeata portocalie. 👫`, 'curios');
+      } }, `📍 Mergi la ${x.first_name}`)),
+      !aici.length && G.membri.size ? h('small', { class: 'oras-reactii-nota' }, 'Prietenii sunt în alt cartier. Luați trenul de la gară! 🚉') : null);
   }
-  const deseneazaPrieten = () => {
-    const n = numeEl();
-    prietenEl.replaceChildren(impreuna.avatar ? avatar(impreuna.cu, 26) : h('span', {}, '👫'),
-      h('span', {}, !impreuna.conectat ? (impreuna.gata && !impreuna.asteapta ? `${n} a ieșit din oraș` : asteptam())
-        : impreuna.unde && impreuna.unde.id !== d.cartier.id ? `${n} e în ${impreuna.unde.icon} ${impreuna.unde.nume}` : `${n} e aici, în oraș cu tine`));
+  // 👫 cine e în oraș; gazda invită și poate trimite pe cineva acasă
+  async function membriPanou() {
+    if (!G.d) return spune('Încă intrăm în oraș… 📶', 'ganditor');
+    const GC = await import('./grup-comun.js');
+    panou(GC.panouMembri({
+      U: unelteGrup(), c, gid: G.gid, d: G.d, membri: G.membri,
+      unde: 'în oraș',
+      despre: `Conduceți împreună prin orașul ${G.d.gazda.gender === 'F' ? 'ei' : 'lui'} ${G.d.gazda.first_name}. Vă vedeți mașinile când sunteți în același cartier. Fiecare își face turele lui și își câștigă stelele lui.`,
+      alunga: (id) => {
+        trimiteG({ t: 'alunga', id });
+        G.membri.delete(id);
+        joc.scoateAmic(id);
+        deseneazaGrup();
+      },
+      inapoi: ['🚗 La volan', inchide],
+    }));
+  }
+  const avatarDe = (x) => {
+    if (!G.avatare.has(x.id)) G.avatare.set(x.id, avatarSVG({ gender: x.gender, level: x.level, tinuta: x.tinuta }));
+    return G.avatare.get(x.id);
+  };
+  // mașina unui prieten: doar dacă e în același cartier cu mine
+  function aplicaAmic(id) {
+    const x = G.membri.get(id);
+    const p = G.poz.get(id);
+    if (!x || !joc) return;
+    joc.setAmic(id, p && p.cartier === d.cartier.id ? p : null, { nume: x.first_name, avatarSVG: avatarDe(x) });
+  }
+  const deseneazaGrup = () => {
+    if (!G) return;
+    const n = G.membri.size + 1;
+    const aici = [...G.poz.entries()].filter(([id, p]) => G.membri.has(id) && p.cartier === d.cartier.id).length;
+    prietenEl.replaceChildren(h('span', {}, '👫'),
+      h('span', {}, !G.d ? 'Intrăm în oraș…' : n === 1 ? (G.d.eu_gazda ? 'Apasă 👫 ca să inviți prieteni' : 'Doar tu, deocamdată') : `${n} copii în oraș${aici ? ` · ${aici} aici` : ''}`));
     prietenEl.classList.add('vizibil');
   };
-  async function sincronizeaza() {
-    if (!online || impreuna.gata || !ecran.isConnected) return;
-    const x = impreuna.coada.shift() || {};
-    let r;
-    try {
-      r = await api(`/copii/${c.id}/oras-impreuna/${online.id}`, {
-        poz: { ...joc.pozitie(), cartier: d.cartier.id, vehicul: d.garaj.vehicul, culoare: d.garaj.culoare },
-        dupa: impreuna.dupa,
-        ...x,
-      });
-    } catch (e) {
-      if (e.status === 404) impreuna.gata = true;
-      return setTimeout(sincronizeaza, 1500);
-    }
-    if (!ecran.isConnected) return;
-    if (r.cu && !impreuna.avatar) {
-      impreuna.cu = r.cu;
-      impreuna.avatar = avatarSVG({ gender: r.cu.gender, level: r.cu.level, tinuta: r.cu.tinuta });
-    }
-    impreuna.asteapta = r.stare === 'invitat';
-    const fusese = impreuna.conectat;
-    impreuna.conectat = r.stare === 'joc' && !!r.el;
-    if (r.el) impreuna.unde = d.cartiere.find((k) => k.id === r.el.cartier) || null;
-    if (!fusese && impreuna.conectat && !impreuna.salutat) {
-      impreuna.salutat = true;
-      spune(`A venit ${numeEl()}! Mașina cu numele ${fata() ? 'ei' : 'lui'} e ${fata() ? 'prietena ta' : 'prietenul tău'}. Apasă 😊 ca să-i trimiți o reacție.`, 'fericit');
-    }
-    joc.setPrieten(r.el && r.el.cartier === d.cartier.id ? r.el : null, { nume: numeEl(), avatarSVG: impreuna.avatar });
-    for (const e of r.ev || []) {
-      if (e.tip === 'reactie') {
-        joc.reactiePrieten(e.text);
-        spune(`${numeEl()}: ${e.text}`, 'fericit');
-      } else if (e.tip === 'tura') spune(`${numeEl()} a terminat o tură de ${e.meserie.icon} ${e.meserie.nume}: ${st3(e.stele)}`, e.stele ? 'bravo' : 'salut');
-      else if (e.tip === 'cartier') spune(`${numeEl()} a plecat cu trenul în ${e.cartier.icon} ${e.cartier.nume}. 🚆`, 'curios');
-    }
-    impreuna.dupa = Math.max(impreuna.dupa, r.n || 0);
-    if (!['invitat', 'joc'].includes(r.stare)) {
-      impreuna.gata = true;
-      impreuna.conectat = false;
-      joc.setPrieten(null);
-      deseneazaPrieten();
-      spune(r.stare === 'refuzat' ? `${numeEl()} nu poate acum. Ne plimbăm noi doi! 🚗` : r.stare === 'expirat' ? `${numeEl()} n-a intrat la timp. Îl invităm altă dată! 🚗` : `${numeEl()} a plecat din oraș. Ne plimbăm mai departe! 🚗`, 'salut');
-      return;
-    }
-    deseneazaPrieten();
-    setTimeout(sincronizeaza, 350);
+  const trimiteG = (x) => G?.leg?.trimite(x);
+  const plecat = (text) => iesi(() => pagina(card(h('p', { class: 'f-centru' }, text), h('div', { class: 'f-rand-btn' },
+    h('button', { class: 'btn-mare', onclick: () => orasEcran(c) }, '🏙️ Orașul meu'),
+    h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul')))));
+  async function conecteazaGrup() {
+    const GC = await import('./grup-comun.js');
+    if (G.gata) return;
+    G.leg = GC.legatura(c, G.gid, {
+      bun: (m, prima) => {
+        G.d = m;
+        if (m.ramas === 0) return iesi(() => gataPeAzi(c));
+        const ramasi = new Set(m.membri.map((x) => x.id));
+        for (const id of G.membri.keys()) if (!ramasi.has(id)) joc.scoateAmic(id);
+        G.membri.clear();
+        for (const x of m.membri) if (x.id !== m.eu.id) G.membri.set(x.id, x);
+        for (const [id, x, z, hh, v, cartier, vehicul, hex] of m.pozitii || []) G.poz.set(id, { x, z, h: hh, v, cartier, vehicul, hex });
+        for (const id of G.membri.keys()) aplicaAmic(id);
+        deseneazaGrup();
+        if (!prima) return spune('✓ Suntem din nou în oraș cu prietenii!', 'fericit');
+        spune(m.eu_gazda ? (G.membri.size ? 'Orașul tău e deschis pentru prieteni! Apasă 😊 ca să le trimiți o reacție.' : 'Orașul tău e deschis pentru prieteni! Apasă 👫 ca să-i inviți.')
+          : `Ai venit în oraș cu ${m.gazda.first_name}! Mașinile cu nume sunt ale prietenilor. Apasă 😊 ca să le trimiți o reacție.`, 'fericit');
+        if (invita && m.eu_gazda && !G.membri.size) setTimeout(membriPanou, 400);
+      },
+      mesaj: (m) => {
+        if (m.t === 'intra') {
+          G.membri.set(m.m.id, m.m);
+          aplicaAmic(m.m.id);
+          spune(`👋 A venit ${m.m.first_name} în oraș!`, 'fericit');
+        } else if (m.t === 'iese') {
+          const x = G.membri.get(m.id);
+          G.membri.delete(m.id);
+          G.poz.delete(m.id);
+          joc.scoateAmic(m.id);
+          if (x) spune(`${x.first_name} a plecat din oraș. 👋`, 'salut');
+        } else if (m.t === 'poz') {
+          for (const [id, x, z, hh, v, cartier, vehicul, hex] of m.l) {
+            const fost = G.poz.get(id)?.cartier;
+            G.poz.set(id, { x, z, h: hh, v, cartier, vehicul, hex });
+            aplicaAmic(id);
+            if (fost !== cartier) deseneazaGrup();
+          }
+          return;
+        } else if (m.t === 'r') {
+          joc.reactiePrieten(m.text, m.id);
+          if (m.id !== G.d.eu.id) spune(`${numeDe(m.id)}: ${m.text}`, 'fericit');
+        } else if (m.t === 'anunt') {
+          if (m.tip === 'tura') spune(`${numeDe(m.id)} a terminat o tură de ${m.meserie.icon} ${m.meserie.nume}: ${st3(m.stele)}`, m.stele ? 'bravo' : 'salut');
+          else if (m.tip === 'cartier') spune(`${numeDe(m.id)} a plecat cu trenul în ${m.cartier.icon} ${m.cartier.nume}. 🚆`, 'curios');
+        } else if (m.t === 'abtibilduri') {
+          arataAbtibilduriNoi(m.noi);
+        } else if (m.t === 'alungat') {
+          return plecat(`${G.d.gazda.first_name} te-a trimis acasă din oraș. Poți conduce în orașul tău! 🏙️`);
+        } else if (m.t === 'inchis') {
+          return plecat(m.motiv === 'gazda' ? `${G.d.gazda.first_name} a plecat, așa că orașul cu prietenii s-a închis. Mulțumim că ați condus împreună! 👫` : 'Orașul cu prietenii s-a închis.');
+        }
+        deseneazaGrup();
+      },
+      cade: (text) => plecat(text.replace('Nu am putut intra.', 'Nu am putut intra în oraș.')),
+      reconectez: () => spune('📶 Reconectez…', 'ganditor'),
+    });
+    // unde sunt: de câteva ori pe secundă, doar când m-am mișcat
+    G.tPoz = setInterval(() => {
+      if (!joc) return;
+      const p = { t: 'p', ...joc.pozitie(), cartier: d.cartier.id, vehicul: d.garaj.vehicul, culoare: d.garaj.culoare };
+      const k = JSON.stringify(p);
+      if (k === G.ultima) return;
+      G.ultima = k;
+      trimiteG(p);
+    }, 150);
   }
 
   function incepeTura(t) {
@@ -2651,7 +2722,7 @@ async function orasEcran(c, cartierId = 'centru', { online = null } = {}) {
     const m = tura.t.meserie;
     tura = null;
     deseneazaTura();
-    if (online) impreuna.coada.push({ anunt: { tip: 'tura', meserie: m.id, stele: r.stele } });
+    if (G) trimiteG({ t: 'anunt', tip: 'tura', meserie: m.id, stele: r.stele });
     joc.setTinta(null);
     try {
       Object.assign(d, await api(`/copii/${c.id}/oras?cartier=${d.cartier.id}`));
@@ -2687,8 +2758,9 @@ async function orasEcran(c, cartierId = 'centru', { online = null } = {}) {
     start,
     vehicul: d.garaj?.vehicul,
     culoare: d.garaj?.hex,
-    dx: online?.eu === 'right' ? 14 : 0, // cu un prieten: cel invitat pornește puțin mai încolo
-    laPrieten: () => spune(`Ai ajuns lângă ${numeEl()}! 🤝 Trimite-i o reacție cu 😊.`, 'fericit'),
+    dx: G ? (c.id % 6) * 4 : 0, // cu prietenii: fiecare pornește puțin mai încolo, să nu stea unul peste altul
+    laPrieten: (id) => spune(`Ai ajuns lângă ${numeDe(id)}! 🤝 Trimite-i o reacție cu 😊.`, 'fericit'),
+    numeAmic: numeDe,
     avatarSVG: eu.emoji ? null : avatarSVG({ gender: eu.gender, level: eu.level, tinuta: eu.tinuta }),
     emoji: eu.emoji,
     kooliSrc: Kooli.pozaKooli(c),
@@ -2708,13 +2780,12 @@ async function orasEcran(c, cartierId = 'centru', { online = null } = {}) {
   });
   joc = creeazaJoc(d.cartier.id === 'centru' ? 'casa' : d.cladiri.find((x) => x.id.startsWith('gara'))?.id);
   Object.defineProperty(ecran, '__joc', { get: () => joc }); // pentru testele din browser
-  if (online) {
-    impreuna.asteapta = online.stare === 'invitat';
-    deseneazaPrieten();
-    sincronizeaza();
-  }
-  if (online) spune(online.stare === 'invitat' ? `I-am trimis invitația lui ${numeEl()}. Până vine, ne plimbăm! 🚗` : `Hai în oraș cu ${numeEl()}! Apasă 😊 ca să-i trimiți o reacție.`, 'fericit');
-  else spune(`Bună, ${c.first_name}! Eu stau lângă tine, în dreapta. Condu până la o clădire și oprește în cercul galben! 🚗`, 'salut');
+  if (G) {
+    Object.defineProperty(ecran, '__grup', { get: () => G }); // pentru testele din browser
+    deseneazaGrup();
+    conecteazaGrup();
+    spune('Intrăm în oraș cu prietenii… 👫', 'salut');
+  } else spune(`Bună, ${c.first_name}! Eu stau lângă tine, în dreapta. Condu până la o clădire și oprește în cercul galben! 🚗`, 'salut');
 }
 
 // câteva steluțe care cad, fără bibliotecă
@@ -3264,7 +3335,7 @@ function arataInvitatiaLaJoc(c, inv, dif = 0) {
       if (st.joc === 'traseu') return traseuOnline(c, st);
       if (st.joc === 'mina') return minaOnline(c, st);
       if (st.joc === 'magazin') return magazinOnline(c, st);
-      if (st.joc === 'oras') return orasEcran(c, 'centru', { online: st });
+      if (st.joc === 'oras') return orasEcran(c); // (invitațiile vechi, în doi; acum orașul se joacă în grup)
       const g = (await catalogJocuri(null, { toate: true })).find((x) => x.id === st.joc) || { id: st.joc, titlu: st.titlu };
       deschideJocClasic(c, g, { mod: 'online', cu: inv.cu.first_name, online: st });
     } catch (e) {
@@ -4977,14 +5048,23 @@ async function lumeGrup(c, gid = null) {
 function arataInvitatiaLaGrup(c, inv, dif = 0) {
   const inchide = () => (clearInterval(t), el.remove());
   const ceas = h('small', {});
+  const oras = inv.joc === 'oras';
+  const lui = inv.cu.gender === 'F' ? 'ei' : 'lui';
+  const ce = oras ? 'Conduceți' : 'Construiți';
   const el = h('div', { class: 'f-invitatie', role: 'dialog' }, mic(inv.cu, 52),
-    h('div', { class: 'txt' }, h('b', {}, `${inv.icon} ${inv.cu.first_name} te invită pe insula ${inv.cu.gender === 'F' ? 'ei' : 'lui'}!`), h('span', {}, inv.membri > 1 ? `Construiți împreună · sunt deja ${inv.membri} copii` : 'Construiți împreună, fiecare pe telefonul lui'), ceas),
+    h('div', { class: 'txt' }, h('b', {}, `${inv.icon} ${inv.cu.first_name} te invită ${oras ? `în orașul ${lui}` : `pe insula ${lui}`}!`), h('span', {}, inv.membri > 1 ? `${ce} împreună · sunt deja ${inv.membri} copii` : `${ce} împreună, fiecare pe telefonul lui`), ceas),
     h('div', { class: 'btn' },
       h('button', { class: 'f-btn', onclick: () => {
         inchide();
-        document.querySelector('.lume-ecran')?.remove();
+        // jocul 3D deschis acum (oraș sau insulă) se închide curat, prin butonul lui de ieșire
+        const deschis = document.querySelector('.lume-ecran');
+        if (deschis) {
+          deschis.__joc?.distruge?.();
+          deschis.remove();
+        }
         document.body.classList.remove('lume-deschisa');
-        lumeGrup(c, inv.id);
+        if (oras) orasEcran(c, 'centru', { grup: inv.id });
+        else lumeGrup(c, inv.id);
       } }, '✅ Vin!'),
       h('button', { class: 'f-btn alb', onclick: () => (api(`/copii/${c.id}/grup/${inv.id}/refuz`, {}).catch(() => {}), inchide()) }, 'Nu acum')));
   const t = setInterval(() => {
@@ -4994,7 +5074,7 @@ function arataInvitatiaLaGrup(c, inv, dif = 0) {
     ceas.textContent = s < 120 ? `Mai ai ${s} secunde să intri` : '';
   }, 500);
   document.body.append(el);
-  Kooli.spuneText(`${inv.cu.first_name} te invită să construiți împreună! Vii?`).catch?.(() => {});
+  Kooli.spuneText(`${inv.cu.first_name} te invită să ${oras ? 'conduceți prin oraș' : 'construiți'} împreună! Vii?`).catch?.(() => {});
 }
 
 async function lumeEcran(c, altId = null, { mina: cuMina = false } = {}) {

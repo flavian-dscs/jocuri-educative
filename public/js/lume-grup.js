@@ -2,10 +2,9 @@
 // Legătura e un WebSocket (/ws/grup); serverul verifică fiecare cub (din inventarul cui îl pune; un musafir
 // scoate doar cuburile puse de el) și îl arată tuturor. Fără chat: doar reacții dintr-o listă.
 import { h, alCui } from './ui.js';
+import { legatura, panouMembri, copii } from './grup-comun.js';
 
 let U = null; // uneltele din familie.js
-
-const adresa = (c, gid) => `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws/grup?copil=${c.id}&camera=${encodeURIComponent(gid)}`;
 
 /** Gazda deschide insula pentru prieteni (sau o regăsește pe cea deschisă) și intră în ea. */
 export async function deschideInsula(c, unelte) {
@@ -28,12 +27,11 @@ export async function lumeImpreuna(c, gid, unelte, { invita = false } = {}) {
   } catch {
     return eroare(c, 'Jocul nu s-a putut încărca. Verifică internetul.');
   }
-  let ws = null;
+  let leg = null;
   let lume = null;
   let ecran = null;
   let d = null; // ce a spus serverul la intrare
   let iesit = false;
-  let incercari = 0;
   let ceas = null;
   const membri = new Map(); // id → info
   const aleMele = new Set(); // celulele cu cuburi puse de mine (doar pe acelea le pot scoate ca musafir)
@@ -45,11 +43,7 @@ export async function lumeImpreuna(c, gid, unelte, { invita = false } = {}) {
     iesit = true;
     clearInterval(tPoz);
     ceas?.opreste();
-    try {
-      ws?.close(1000);
-    } catch {
-      /* deja închis */
-    }
+    leg?.inchide();
     lume?.distruge();
     ecran?.remove();
     document.body.classList.remove('lume-deschisa');
@@ -58,65 +52,49 @@ export async function lumeImpreuna(c, gid, unelte, { invita = false } = {}) {
   };
   const acasaLume = () => U.lumeEcran(c);
 
+  const laMesaj = (m) => {
+    if (!lume) return;
+    if (m.t === 'intra') {
+      membri.set(m.m.id, m.m);
+      lume.jucator(m.m.id, { nume: m.m.first_name, avatarSVG: U.avatarSVG({ gender: m.m.gender, level: m.m.level, tinuta: m.m.tinuta }) });
+      lume.mesaj(`👋 ${m.m.first_name} a venit pe insulă!`);
+      deseneazaTitlu();
+    } else if (m.t === 'iese') {
+      const x = membri.get(m.id);
+      membri.delete(m.id);
+      lume.scoateJucator(m.id);
+      if (x) lume.mesaj(`${x.first_name} a plecat acasă. 👋`);
+      deseneazaTitlu();
+    } else if (m.t === 'poz') {
+      for (const [id, x, y, z, yaw] of m.l) lume.mutaJucator(id, x, y, z, yaw);
+    } else if (m.t === 'cub') {
+      if (m.de === d.eu.id) {
+        if (m.v) aleMele.add(m.i);
+        else aleMele.delete(m.i);
+      } else aleMele.delete(m.i);
+      lume.aplicaCub(m.i, m.v);
+    } else if (m.t === 'inv') {
+      lume.setInventar(m.inv);
+    } else if (m.t === 'nu') {
+      if (m.i != null) lume.aplicaCub(m.i, m.v);
+      if (m.mesaj) lume.mesaj(m.mesaj);
+    } else if (m.t === 'r') {
+      lume.reactieJucator(m.id, m.text);
+      const x = membri.get(m.id);
+      if (x) lume.mesaj(`${x.first_name}: ${m.text}`);
+    } else if (m.t === 'alungat') {
+      iesi(acasaLume, `${d.gazda.first_name} te-a trimis acasă de pe insulă. Poți construi pe insula ta! 🏝️`);
+    } else if (m.t === 'inchis') {
+      iesi(acasaLume, m.motiv === 'gazda' ? `${d.gazda.first_name} a plecat, așa că insula s-a închis. Mulțumim că ați construit împreună! 👫` : 'Insula s-a închis.');
+    }
+  };
   const leaga = () => {
-    ws = new WebSocket(adresa(c, gid));
-    let aIntrat = false;
-    ws.onmessage = (e) => {
-      let m;
-      try {
-        m = JSON.parse(e.data);
-      } catch {
-        return;
-      }
-      if (m.t === 'bun') {
-        aIntrat = true;
-        incercari = 0;
-        return lume ? reintrare(m) : porneste(m);
-      }
-      if (!lume) return;
-      if (m.t === 'intra') {
-        membri.set(m.m.id, m.m);
-        lume.jucator(m.m.id, { nume: m.m.first_name, avatarSVG: U.avatarSVG({ gender: m.m.gender, level: m.m.level, tinuta: m.m.tinuta }) });
-        lume.mesaj(`👋 ${m.m.first_name} a venit pe insulă!`);
-        deseneazaTitlu();
-      } else if (m.t === 'iese') {
-        const x = membri.get(m.id);
-        membri.delete(m.id);
-        lume.scoateJucator(m.id);
-        if (x) lume.mesaj(`${x.first_name} a plecat acasă. 👋`);
-        deseneazaTitlu();
-      } else if (m.t === 'poz') {
-        for (const [id, x, y, z, yaw] of m.l) lume.mutaJucator(id, x, y, z, yaw);
-      } else if (m.t === 'cub') {
-        if (m.de === d.eu.id) {
-          if (m.v) aleMele.add(m.i);
-          else aleMele.delete(m.i);
-        } else aleMele.delete(m.i);
-        lume.aplicaCub(m.i, m.v);
-      } else if (m.t === 'inv') {
-        lume.setInventar(m.inv);
-      } else if (m.t === 'nu') {
-        if (m.i != null) lume.aplicaCub(m.i, m.v);
-        if (m.mesaj) lume.mesaj(m.mesaj);
-      } else if (m.t === 'r') {
-        lume.reactieJucator(m.id, m.text);
-        const x = membri.get(m.id);
-        if (x) lume.mesaj(`${x.first_name}: ${m.text}`);
-      } else if (m.t === 'alungat') {
-        iesi(acasaLume, `${d.gazda.first_name} te-a trimis acasă de pe insulă. Poți construi pe insula ta! 🏝️`);
-      } else if (m.t === 'inchis') {
-        iesi(acasaLume, m.motiv === 'gazda' ? `${d.gazda.first_name} a plecat, așa că insula s-a închis. Mulțumim că ați construit împreună! 👫` : 'Insula s-a închis.');
-      }
-    };
-    ws.onclose = (e) => {
-      if (iesit) return;
-      if (!aIntrat && !lume) return iesi(acasaLume, 'Nu am putut intra pe insulă. Poate s-a închis sau invitația a expirat.');
-      if (e.reason === 'alt telefon') return iesi(acasaLume, 'Ai intrat pe insulă de pe alt telefon.');
-      // semnalul a căzut: încercăm din nou
-      if (++incercari > 6) return iesi(acasaLume, 'Am pierdut legătura cu insula. Verifică internetul.');
-      lume?.mesaj('📶 Reconectez…');
-      setTimeout(() => !iesit && leaga(), 1500 * incercari);
-    };
+    leg = legatura(c, gid, {
+      bun: (m) => (lume ? reintrare(m) : porneste(m)),
+      mesaj: laMesaj,
+      cade: (text) => iesi(acasaLume, text.replace('Nu am putut intra.', 'Nu am putut intra pe insulă.')),
+      reconectez: () => lume?.mesaj('📶 Reconectez…'),
+    });
   };
 
   function reintrare(m) {
@@ -146,7 +124,7 @@ export async function lumeImpreuna(c, gid, unelte, { invita = false } = {}) {
     if (!d) return;
     titluEl.textContent = d.eu_gazda ? '🏝️ Insula mea, cu prietenii' : `🏝️ Insula ${alCui(d.gazda.first_name, d.gazda.gender)}`;
     const n = membri.size + 1;
-    ceiEl.textContent = `👫 ${n} ${n === 1 ? 'copil' : 'copii'} pe insulă · cel mult ${d.max}`;
+    ceiEl.textContent = `👫 ${copii(n)} pe insulă · cel mult ${d.max}`;
   }
 
   function porneste(m) {
@@ -176,44 +154,18 @@ export async function lumeImpreuna(c, gid, unelte, { invita = false } = {}) {
     // 👫 cine e pe insulă; gazda invită și poate trimite pe cineva acasă
     const prieteni = () => {
       strat.classList.add('deschis');
-      const panou = h('div', { class: 'lume-panou' });
-      const mesaj = h('div', {});
-      const deseneaza = (invitati = []) => {
-        const aici = [...membri.values()];
-        panou.replaceChildren(
-          h('h2', {}, '👫 Pe insulă'),
-          h('div', { class: 'grup-lista' },
-            h('div', { class: 'grup-rand' }, U.avatar(m.eu, 40), h('b', {}, `${m.eu.first_name} (tu)`), m.eu_gazda ? h('small', {}, '🏠 gazda') : null),
-            ...aici.map((x) => h('div', { class: 'grup-rand' }, U.avatar(x, 40), h('b', {}, x.nume || x.first_name), x.id === m.gazda.id ? h('small', {}, '🏠 gazda') : null,
-              m.eu_gazda ? h('button', { class: 'f-btn alb mic', onclick: () => {
-                if (!confirm(`Îl trimiți pe ${x.first_name} acasă? Nu mai poate intra pe insulă azi, în camera asta.`)) return;
-                trimite({ t: 'alunga', id: x.id });
-                membri.delete(x.id);
-                lume.scoateJucator(x.id);
-                deseneazaTitlu();
-                deseneaza(invitati);
-              } }, '🏠 Trimite acasă') : null))),
-          m.eu_gazda
-            ? h('div', {}, h('h2', {}, '✉️ Invită prieteni'),
-              (m.prieteni || []).length
-                ? h('div', { class: 'grup-lista' }, m.prieteni.filter((p) => !membri.has(p.id)).map((p) => h('div', { class: 'grup-rand' }, U.avatar(p, 40), h('b', {}, p.nume),
-                  invitati.includes(p.id) ? h('small', {}, '✉️ invitat') : h('button', { class: 'f-btn mic', onclick: async (e) => {
-                    e.currentTarget.disabled = true;
-                    try {
-                      const r = await U.api(`/copii/${c.id}/grup/${gid}/invita`, { spre: p.id });
-                      deseneaza(r.invitati);
-                    } catch (er) {
-                      mesaj.replaceChildren(U.eroare(er.message));
-                    }
-                  } }, 'Invită'))))
-                : h('p', { class: 'f-mic' }, 'Încă nu ai prieteni în aplicație. Roagă-ți părinții să adauge un prieten (în zona părinților, la „Prieteni”).'),
-              h('p', { class: 'f-mic' }, `Pot intra cel mult ${m.max} copii. Intră doar prietenii pe care îi inviți.`))
-            : h('p', { class: 'f-mic' }, `Construiți împreună pe insula ${alCui(m.gazda.first_name, m.gazda.gender)}. Cuburile le aduci din inventarul tău și rămân pe insulă, ca un cadou. Poți scoate doar cuburile puse de tine.`),
-          mesaj,
-          h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: inchideStrat }, '🏗️ Construiește')));
-      };
-      strat.replaceChildren(panou);
-      deseneaza(d.invitati || []);
+      strat.replaceChildren(panouMembri({
+        U, c, gid, d, membri,
+        unde: 'pe insulă',
+        despre: `Construiți împreună pe insula ${alCui(m.gazda.first_name, m.gazda.gender)}. Cuburile le aduci din inventarul tău și rămân pe insulă, ca un cadou. Poți scoate doar cuburile puse de tine.`,
+        alunga: (id) => {
+          trimite({ t: 'alunga', id });
+          membri.delete(id);
+          lume.scoateJucator(id);
+          deseneazaTitlu();
+        },
+        inapoi: ['🏗️ Construiește', inchideStrat],
+      }));
     };
     const sus = h('div', { class: 'lume-sus' },
       h('button', { class: 'lume-btn', title: 'Ieși de pe insulă', onclick: () => iesi(acasaLume) }, '←'),
@@ -254,9 +206,7 @@ export async function lumeImpreuna(c, gid, unelte, { invita = false } = {}) {
     if (invita && m.eu_gazda) setTimeout(prieteni, 400);
   }
 
-  const trimite = (x) => {
-    if (ws?.readyState === 1) ws.send(JSON.stringify(x));
-  };
+  const trimite = (x) => leg?.trimite(x);
   leaga();
 }
 

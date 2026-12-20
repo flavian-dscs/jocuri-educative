@@ -1,5 +1,5 @@
 'use strict';
-// 👫 Jocurile în grup, în direct: până la 20 de copii în aceeași cameră (Lumea Cuburilor; Orașul urmează).
+// 👫 Jocurile în grup, în direct: până la 20 de copii în aceeași cameră (Lumea Cuburilor și Orașul Isteț).
 //  - gazda deschide camera și își invită prietenii (doar prietenii aprobați de părinți); intră doar cei invitați;
 //  - fără chat: doar reacții dintr-o listă fixă; copiii apar cu prenumele, inițiala și avatarul;
 //  - gazda poate trimite pe oricine acasă (nu mai poate intra în camera asta);
@@ -7,6 +7,8 @@
 //  - în Lumea Cuburilor fiecare cub e verificat aici: cine îl pune îl plătește din inventarul lui, iar un musafir
 //    poate scoate doar cuburile puse de el. Insula gazdei stă în memorie cât e camera deschisă și se scrie în
 //    baza de date la câteva secunde și la închidere.
+//  - în Orașul Isteț fiecare își conduce mașina în orașul lui (același plan pentru toți); se văd mașinile celor din
+//    același cartier, reacțiile și anunțurile jocului (o tură terminată, un drum cu trenul).
 const crypto = require('node:crypto');
 const { one, run } = require('./db');
 const { HttpError } = require('./auth');
@@ -21,11 +23,13 @@ const REACTII = {
   salut: '👋 Salut!', hai: '🏃 Hai după mine!', uite: '👀 Uite aici!', bravo: '👏 Bravo!',
   super: '🤩 Super!', haha: '😄 Haha!', inima: '❤️', stea: '⭐', ajutor: '🧱 Mă ajuți?', casa: '🏠 Facem o casă?',
 };
-const JOCURI = { lume: { titlu: 'Lumea Cuburilor împreună', icon: '🏝️' } };
+const JOCURI = { lume: { titlu: 'Lumea Cuburilor împreună', icon: '🏝️' }, oras: { titlu: 'Orașul Isteț împreună', icon: '🏙️' } };
+const reactiiPentru = (joc) => (joc === 'oras' ? Or().REACTII : REACTII);
 
 const L = () => require('./lume');
 const CO = () => require('./comunitate');
 const F = () => require('./familie');
+const Or = () => require('./oras');
 
 const camere = new Map(); // id → cameră
 
@@ -192,8 +196,15 @@ function mesaj(c, m, d) {
   c.atins = acum;
   m.t = acum;
   if (d.t === 'p') {
-    const n = (k, lim) => Math.max(-lim, Math.min(lim, Number(d[k]) || 0));
-    m.poz = [n('x', 200), n('y', 200), n('z', 200), n('yaw', 100)].map((k) => Math.round(k * 100) / 100);
+    const n = (k, lim) => Math.round(Math.max(-lim, Math.min(lim, Number(d[k]) || 0)) * 100) / 100;
+    if (c.joc === 'oras') {
+      // [x, z, direcția, viteza, cartierul, vehiculul, culoarea]
+      const O = Or();
+      const v = O.VEHICULE.find((x) => x.id === d.vehicul) || O.VEHICULE[0];
+      const cul = O.CULORI.find((x) => x.id === d.culoare) || O.CULORI[0];
+      const k = O.CARTIERE.some((x) => x.id === d.cartier) ? d.cartier : 'centru';
+      m.poz = [n('x', 200), n('z', 200), n('h', 1000), n('v', 20), k, v.id, cul.hex];
+    } else m.poz = [n('x', 200), n('y', 200), n('z', 200), n('yaw', 100)];
     m.pozNoua = true;
   } else if (d.t === 'cub' && c.joc === 'lume') {
     // cel mult 10 cuburi pe secundă de la un copil
@@ -209,9 +220,22 @@ function mesaj(c, m, d) {
     tuturor(c, { t: 'cub', i: r.i, v: r.v, de: m.info.id });
     trimite(m, { t: 'inv', inv: m.inv });
   } else if (d.t === 'r') {
-    if (!REACTII[d.k] || acum - (m.r || 0) < 1200) return;
+    const R = reactiiPentru(c.joc);
+    if (!R[d.k] || acum - (m.r || 0) < 1200) return;
     m.r = acum;
-    tuturor(c, { t: 'r', id: m.info.id, text: REACTII[d.k] });
+    tuturor(c, { t: 'r', id: m.info.id, text: R[d.k] });
+  } else if (d.t === 'anunt' && c.joc === 'oras') {
+    // anunțurile le face jocul (nu copilul): o tură terminată, un drum cu trenul
+    if (acum - (m.a || 0) < 1000) return;
+    m.a = acum;
+    const O = Or();
+    if (d.tip === 'tura') {
+      const x = O.MESERII_ORAS.find((y) => y.id === d.meserie);
+      if (x) tuturor(c, { t: 'anunt', id: m.info.id, tip: 'tura', meserie: { id: x.id, icon: x.icon, nume: x.nume }, stele: Math.max(0, Math.min(3, Math.round(Number(d.stele) || 0))) }, m.info.id);
+    } else if (d.tip === 'cartier') {
+      const k = O.CARTIERE.find((y) => y.id === d.cartier);
+      if (k) tuturor(c, { t: 'anunt', id: m.info.id, tip: 'cartier', cartier: { id: k.id, icon: k.icon, nume: k.nume } }, m.info.id);
+    }
   } else if (d.t === 'alunga') {
     if (m.info.id !== c.gazda) return;
     const al = c.membri.get(Number(d.id));
@@ -240,12 +264,13 @@ function intra(c, s, ws) {
     t: 'bun', ...st, eu: m.info,
     ...(c.joc === 'lume' ? { marime: { X: L().X, Y: L().Y, Z: L().Z }, blocuri: Buffer.from(c.b).toString('base64'), inventar: inventar(s.id), ale_mele: [...c.alCui].filter(([, cine]) => cine === s.id).map(([i]) => i) } : {}),
     pozitii: [...c.membri.values()].filter((x) => x.poz && x !== m).map((x) => [x.info.id, ...x.poz]),
-    reactii: REACTII,
+    reactii: reactiiPentru(c.joc),
     ramas: F().ramas(s.id),
     // gazda își vede prietenii, ca să-i poată invita din joc
     ...(s.id === c.gazda ? { prieteni: CO().prieteniDe(s.id).map((p) => CO().public_(p)) } : {}),
   });
   tuturor(c, { t: 'intra', m: m.info }, s.id);
+  if (c.joc === 'oras') numaraOras(c);
   ws.on('message', (raw) => {
     if (raw.length > 2000) return;
     let d;
@@ -269,6 +294,19 @@ function intra(c, s, ws) {
     if (s.id === c.gazda && !c.inchisa) c.tGazda = setTimeout(() => !c.membri.has(c.gazda) && inchide(c, 'gazda'), GAZDA_PLEACA_MS);
     scrie(c);
   });
+}
+
+/** Un oraș cu prietenii (pentru abțibilduri): o dată pe cameră pentru fiecare copil, când sunt cel puțin doi. */
+function numaraOras(c) {
+  if (c.membri.size < 2) return;
+  c.numarati ||= new Set();
+  for (const m of c.membri.values()) {
+    if (c.numarati.has(m.info.id)) continue;
+    c.numarati.add(m.info.id);
+    run('INSERT INTO oras_stare (student_id, impreuna) VALUES (?, 1) ON CONFLICT (student_id) DO UPDATE SET impreuna = impreuna + 1', m.info.id);
+    const noi = require('./album-copil').verificaJocuri(m.info.id, ['oras']);
+    if (noi.length) trimite(m, { t: 'abtibilduri', noi });
+  }
 }
 
 // pozițiile, de câteva ori pe secundă; camerele uitate se închid

@@ -155,6 +155,37 @@ test('Lumea Cuburilor împreună: invitații, cuburi verificate, trimis acasă, 
     await new Promise((r) => setTimeout(r, 200));
     const b = Buffer.from(one('SELECT blocuri FROM lumi WHERE student_id = ?', ana.id).blocuri, 'base64');
     assert.strictEqual(b[2 + 2 * Lu.X + sus * Lu.X * Lu.Z], 8);
+
+    // 🏙️ Orașul Isteț împreună: altă cameră, aceleași reguli (Dan poate veni aici, a fost trimis acasă doar de pe insulă)
+    const oras = (await A.p('POST', `/copii/${ana.id}/grup`, { joc: 'oras' })).body;
+    assert.strictEqual(oras.joc, 'oras');
+    assert.notStrictEqual(oras.id, cam.id);
+    await A.p('POST', `/copii/${ana.id}/grup/${oras.id}/invita`, { spre: dan.id });
+    assert.strictEqual((await B.p('GET', `/copii/${dan.id}/joc-online`)).body.grupuri[0].joc, 'oras');
+    const oa = await leaga(A, ana.id, oras.id);
+    legaturi.push(oa);
+    const bunOa = await oa.astept((d) => d.t === 'bun');
+    assert.ok(bunOa.reactii.vin, 'reacțiile orașului');
+    assert.strictEqual(bunOa.blocuri, undefined);
+    const ob = await leaga(B, dan.id, oras.id);
+    legaturi.push(ob);
+    await ob.astept((d) => d.t === 'bun');
+    // mașina lui Dan: poziția, cartierul, vehiculul și culoarea (verificate)
+    ob.trimite({ t: 'p', x: 12.5, z: -4, h: 1.5, v: 3, cartier: 'nu-exista', vehicul: 'racheta', culoare: 'x' });
+    const pozO = await oa.astept((d) => d.t === 'poz');
+    const [id, x, z, hh, v, cartier, vehicul, hex] = pozO.l[0];
+    assert.deepStrictEqual([id, x, z, hh, v, cartier], [dan.id, 12.5, -4, 1.5, 3, 'centru']);
+    assert.ok(vehicul && /^#/.test(hex), 'vehicul și culoare din listă');
+    // anunțurile jocului și reacțiile orașului
+    ob.trimite({ t: 'anunt', tip: 'tura', meserie: 'nu-exista' });
+    ob.trimite({ t: 'r', k: 'vin' });
+    assert.strictEqual((await oa.astept((d) => d.t === 'r')).text, '📍 Vin la tine!');
+    // doi copii în oraș: un „oraș cu prietenii” pentru fiecare
+    assert.strictEqual(one('SELECT impreuna FROM oras_stare WHERE student_id = ?', ana.id).impreuna, 1);
+    assert.strictEqual(one('SELECT impreuna FROM oras_stare WHERE student_id = ?', dan.id).impreuna, 1);
+    // cuburile nu au ce căuta în oraș
+    ob.trimite({ t: 'cub', x: 2, y: 5, z: 2, v: 8 });
+    await assert.rejects(oa.astept((d) => d.t === 'cub', 400));
   } finally {
     for (const w of legaturi) w.terminate();
     server.close();
