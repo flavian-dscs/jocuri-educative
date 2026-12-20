@@ -911,6 +911,33 @@
   .f-concurs-form input[name=oras] { padding: 10px 12px; border-radius: 12px; border: 1px solid #cbd5e1; font: inherit; }
   .f-acord { display: flex; gap: 8px; font-size: .85rem; color: #5b6573; align-items: flex-start; }
   .f-diploma { display: none; }
+  /* 🧭 Harta mea (părinte) + De exersat azi (copil) */
+  .f-hm-tab { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+  .f-hm-chip { flex: none; border: 2px solid #e2e8f0; background: #fff; border-radius: 999px; padding: 6px 12px; font: inherit; font-weight: 800; cursor: pointer; display: flex; gap: 6px; align-items: center; }
+  .f-hm-chip.activ { border-color: #2563eb; background: #eff6ff; color: #1d4ed8; }
+  .f-hm-chip b { font-size: .75rem; background: #dcfce7; color: #166534; border-radius: 999px; padding: 1px 7px; }
+  .f-hm-chip b.galben { background: #fef3c7; color: #92400e; }
+  .f-hm-legenda { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .8rem; color: #5b6573; margin: 8px 0; }
+  .f-hm-lista { display: grid; gap: 8px; }
+  .f-hm-unit { border-radius: 16px; padding: 10px 12px; border: 2px solid; display: grid; gap: 6px; }
+  .f-hm-unit.verde { background: #f0fdf4; border-color: #86efac; }
+  .f-hm-unit.galben { background: #fffbeb; border-color: #fcd34d; }
+  .f-hm-unit.albastru { background: #eff6ff; border-color: #93c5fd; }
+  .f-hm-unit.gri { background: #f8fafc; border-color: #e2e8f0; color: #94a3b8; }
+  .f-hm-cap { display: flex; gap: 10px; align-items: center; }
+  .f-hm-cap > div { display: grid; }
+  .f-hm-cap small { color: #5b6573; }
+  .f-hm-nr { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-weight: 900; color: #fff; background: #94a3b8; }
+  .verde .f-hm-nr { background: #16a34a; } .galben .f-hm-nr { background: #d97706; } .albastru .f-hm-nr { background: #2563eb; }
+  .f-hm-detalii { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .82rem; color: #334155; }
+  .f-hm-act { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .f-hm-act:empty { display: none; }
+  .f-hm-ex { background: #f59e0b !important; color: #fff !important; border-color: #d97706 !important; }
+  .f-hm-trimis { font-weight: 800; color: #92400e; font-size: .85rem; }
+  .f-exerseaza { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: linear-gradient(135deg, #fffbeb, #fef3c7); border: 2px solid #fcd34d; }
+  .f-exerseaza .ic { font-size: 2.4rem; }
+  .f-exerseaza .txt { flex: 1 1 180px; display: grid; gap: 2px; }
+  .f-exerseaza small { color: #92400e; }
   /* 🎓 testul unității */
   .f-tu-praguri { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0; }
   .f-tu-praguri > div { display: grid; justify-items: center; gap: 2px; background: #f8fafc; border: 2px solid #eef0f4; border-radius: 14px; padding: 10px 6px; }

@@ -327,7 +327,7 @@ router.get('/copii/:id/drum', async (req, res) => {
         if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id), complet: LA.areComplet(a.id), nivel: niveluri.get(a.id) || 0 };
       }
   require('../test-unitate').peDrum(s, d); // 🎓 testul de la finalul fiecărei unități
-  res.json({ ...d, promisiune: Pr.stare(s.id), saptamana: F.tintaSaptamana(s.id) });
+  res.json({ ...d, promisiune: Pr.stare(s.id), saptamana: F.tintaSaptamana(s.id), exerseaza: require('../harta-mea').pentruCopil(s, d) });
 });
 
 router.post('/copii/:id/lectie/:lesson/start', (req, res) => {
@@ -478,6 +478,12 @@ router.post('/copii/:id/marea-provocare/:tid', (req, res) => res.json(TS.raspund
 router.post('/copii/:id/test-unitate', (req, res) => res.json(require('../test-unitate').porneste(copilul(req), String(req.body?.materie || ''), String(req.body?.unitate || ''))));
 router.post('/copii/:id/test-unitate/:tid', (req, res) => res.json(require('../test-unitate').raspunde(copilul(req), req.params.tid, req.body?.raspunsuri)));
 router.get('/copii/:id/diploma-unitate/:did', (req, res) => res.json(require('../test-unitate').diploma(copilul(req), req.params.did)));
+// ---------- 🧭 Harta mea (părintele): unitățile colorate și „Exersează asta” ----------
+router.get('/copii/:id/harta-mea', (req, res) => res.json(require('../harta-mea').harta(copilul(req, zonaParinte(req)))));
+router.post('/copii/:id/exerseaza', (req, res) => {
+  const s = copilul(req, zonaParinte(req));
+  res.json(require('../harta-mea').exerseaza(s, String(req.body?.materie || ''), String(req.body?.unitate || '')));
+});
 router.get('/copii/:id/trofee', (req, res) => res.json(TS.vitrina(copilul(req).id)));
 // poveștile citite acasă: steluțe, bănuți pentru steluțele noi; poveștile de noapte bună doar se țin minte
 router.get('/copii/:id/povesti', (req, res) => res.json(require('../povesti-copil').stare(copilul(req))));
