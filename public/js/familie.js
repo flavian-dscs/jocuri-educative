@@ -2874,8 +2874,11 @@ async function joacaCuKooli(c, niv) {
       h('div', { class: 'vs' }, `${i + 1}/${d.intrebari.length}`),
       h('div', { class: 'jucator' }, h('img', { class: 'f-joaca-kooli', src: Kooli.pozaKooli(), alt: '' }), h('span', { class: 'cine' }, 'Kooli'), h('b', {}, scor[1])));
     const gand = h('div', { class: 'f-kooli-gand' }, h('img', { src: Kooli.pozaKooli(), alt: '' }), h('span', {}, citimNoi ? '👂 Ascultă întrebarea…' : ['Mă gândesc', h('i', { class: 'puncte' }, '...')]));
+    // Kooli își arată emoția: se gândește, se bucură de punct, e trist când greșește, te aplaudă când câștigi
+    const EMOTIE_JOC = { '': 'ganditor', castiga: 'fericit', gresit: 'trist', pierde: 'bravo' };
     const kooliZice = (text, fel = '') => {
       gand.className = `f-kooli-gand ${fel}`;
+      arataEmotie(gand.firstChild, Kooli.personajKooli(c), EMOTIE_JOC[fel] ?? null, { mare: false });
       gand.lastChild.replaceChildren(...[].concat(text)); // text sau listă (text + puncte animate)
     };
     const punct = (k) => {
@@ -3016,7 +3019,7 @@ function joacaKooliFinal(c, niv, scor, d, cursa = false) {
       ? ['🤖', 'Kooli a câștigat de data asta!', 'Mai încearcă: cu fiecare joc știi tot mai multe! 💪']
       : ['🤝', 'Egalitate!', 'Sunteți la fel de buni! Cine câștigă revanșa?'];
   pagina(card(
-    h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, ic), h('h1', {}, titlu), h('p', { class: 'f-sub' }, sub),
+    h('div', { class: 'f-intro' }, h('div', { class: 'ic f-kooli-final' }, imgEmotie(Kooli.personajKooli(c), castiga === 0 ? 'bravo' : 'fericit', 140), h('span', {}, ic)), h('h1', {}, titlu), h('p', { class: 'f-sub' }, sub),
       h('div', { class: 'f-scor' }, h('span', {}, c.first_name, h('b', {}, a)), h('span', {}, 'puncte'), h('span', {}, 'Kooli', h('b', {}, b)))),
     comoaraFinal(c, d, a),
     h('div', { class: 'f-rand-btn' },
