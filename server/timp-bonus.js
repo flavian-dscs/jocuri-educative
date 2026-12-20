@@ -77,7 +77,7 @@ function stare(studentId) {
   const castigate = azi.filter((r) => r.trecut).length;
   const incercari = azi.filter((r) => r.corecte != null).length;
   const areLimita = F().limitaSec(studentId) != null;
-  const poate = st.activ && areLimita && castigate < st.seturi && incercari < st.seturi * 2;
+  const poate = st.activ && areLimita && !require('./setari-copil').noapte(studentId) && castigate < st.seturi && incercari < st.seturi * 2;
   return { ...st, n: N, castigate, incercari, poate, min_castigate: Math.round(secAzi(studentId) / 60) };
 }
 

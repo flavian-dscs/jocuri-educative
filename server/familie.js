@@ -77,6 +77,7 @@ function limitaSec(studentId, prem) {
 }
 /** Secunde rămase azi (null = fără limită). */
 function ramas(studentId, prem) {
+  if (require('./setari-copil').noapte(studentId)) return 0; // 🌙 ora de culcare: aplicația se închide până dimineață
   const lim = limitaSec(studentId, prem);
   // timpul câștigat azi cu întrebări (dacă părintele l-a pornit) se adună la limită
   return lim == null ? null : Math.max(0, lim + require('./timp-bonus').secAzi(studentId) - timpAzi(studentId));

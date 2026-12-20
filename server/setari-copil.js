@@ -24,6 +24,28 @@ db.exec(`CREATE TABLE IF NOT EXISTS setari_copil (
   const col = db.prepare('PRAGMA table_info(setari_copil)').all().map((c) => c.name);
   if (col.length && !col.includes('toate_jocurile')) db.exec('ALTER TABLE setari_copil ADD COLUMN toate_jocurile INTEGER NOT NULL DEFAULT 0');
 }
+// 🌙 Ora de culcare: de la ora aleasă până dimineața (ora de trezire), aplicația copilului se închide singură
+{
+  const col = db.prepare('PRAGMA table_info(setari_copil)').all().map((c) => c.name);
+  if (col.length && !col.includes('culcare')) db.exec('ALTER TABLE setari_copil ADD COLUMN culcare TEXT'); // 'HH:MM' sau NULL (oprită)
+  if (col.length && !col.includes('trezire')) db.exec('ALTER TABLE setari_copil ADD COLUMN trezire TEXT');
+}
+const CULCARE_OPT = ['19:00', '19:30', '20:00', '20:30', '21:00', '21:30', '22:00'];
+const TREZIRE_OPT = ['06:00', '06:30', '07:00', '07:30', '08:00'];
+const TREZIRE_IMPLICIT = '07:00';
+const ORA = /^([01]\d|2[0-3]):[0-5]\d$/;
+/** Ora de acum în România, „HH:MM” (ORA_ACUM o fixează în teste). */
+const oraRo = (d = new Date()) => process.env.ORA_ACUM || new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Bucharest', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(d);
+/** E ora de somn pentru copil? Întoarce { culcare, trezire } sau null. */
+function noapte(studentId, acum = oraRo()) {
+  const r = one('SELECT culcare, trezire FROM setari_copil WHERE student_id = ?', studentId);
+  if (!r?.culcare) return null;
+  const tr = r.trezire || TREZIRE_IMPLICIT;
+  // fereastra trece de miezul nopții (20:30 → 07:00); dacă cineva alege culcarea după trezire, tot așa o citim
+  const inFereastra = r.culcare > tr ? acum >= r.culcare || acum < tr : acum >= r.culcare && acum < tr;
+  return inFereastra ? { culcare: r.culcare, trezire: tr } : null;
+}
+
 // minutele pe care le poate alege părintele; 0 = fără limită (doar cu Premium)
 const LIMITE_MIN = [10, 15, 20, 30, 45, 60, 0];
 /** Recomandarea pentru timpul pe zi, după clasă (0 = pregătitoare). */
@@ -42,6 +64,8 @@ function alese(studentId) {
     contrast: r?.contrast ?? 0,
     voce_lenta: r?.voce_lenta ?? 0,
     toate_jocurile: r?.toate_jocurile ?? 0,
+    culcare: r?.culcare ?? null,
+    trezire: r?.trezire ?? TREZIRE_IMPLICIT,
   };
 }
 
@@ -63,6 +87,8 @@ function pentru(studentId, grade = 1) {
     contrast: !!a.contrast,
     voce_lenta: !!a.voce_lenta,
     toate_jocurile: !!a.toate_jocurile,
+    culcare: a.culcare,
+    trezire: a.trezire,
     recomandare: recomandare(g),
   };
 }
@@ -84,6 +110,11 @@ function salveaza(studentId, b = {}) {
     const n = b.limita_min === null || b.limita_min === 'implicit' ? null : Number(b.limita_min);
     if (n === null || LIMITE_MIN.includes(n)) { sets.push('limita_min = ?'); vals.push(n); }
   }
+  for (const c of ['culcare', 'trezire']) {
+    if (!(c in b)) continue;
+    const v = b[c] === null || b[c] === '' || b[c] === 'nu' ? null : String(b[c]);
+    if (v === null || ORA.test(v)) { sets.push(`${c} = ?`); vals.push(v); }
+  }
   if (sets.length) run(`UPDATE setari_copil SET ${sets.join(', ')}, updated_at = datetime('now') WHERE student_id = ?`, ...vals, studentId);
   return alese(studentId);
 }
@@ -91,4 +122,4 @@ function salveaza(studentId, b = {}) {
 /** Liga e pornită de părinte pentru copil? */
 const ligaPornita = (studentId) => !!one('SELECT liga FROM setari_copil WHERE student_id = ?', studentId)?.liga;
 
-module.exports = { pentru, alese, salveaza, ligaPornita, LIMITE_MIN, recomandare };
+module.exports = { pentru, alese, salveaza, ligaPornita, noapte, oraRo, LIMITE_MIN, CULCARE_OPT, TREZIRE_OPT, recomandare };

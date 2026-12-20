@@ -9,6 +9,7 @@ import { raftPovesti, noapteBunaParinte, noapteEcran, noapteBlocata } from './po
 import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
 import { muzeuEcran } from './muzeu.js';
+import { imgMascota } from './mascote.js';
 
 const app = document.getElementById('app');
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
@@ -375,7 +376,7 @@ async function setariCopil(c) {
       d.alese = r.alese;
       c.setari = r.setari;
       if (r.bonus) Object.assign(d.bonus, r.bonus);
-      if (camp === 'bonus') return setariCopil(c);
+      if (camp === 'bonus' || camp === 'culcare') return setariCopil(c);
       mesaj.replaceChildren(h('div', { class: 'f-ok' }, 'Salvat ✓'));
       aplicaAccesibilitate(c);
     } catch (e) {
@@ -403,6 +404,13 @@ async function setariCopil(c) {
       h('p', { class: 'f-mic' }, `Recomandat pentru vârsta lui ${c.first_name}: ${d.setari.recomandare}. Cu 2 minute înainte de final, copilul e anunțat, iar ce a început termină liniștit.`),
       h('div', { class: 'f-alege' }, radio('limita_min', null, lim, d.premium ? 'Implicit: fără limită' : `Implicit: ${minGratuit} minute pe zi`, null), ...optLimita)),
     cardTimpBonus(c, d, salveaza, radio),
+    card(h('h2', {}, '🌙 Ora de culcare'),
+      h('p', { class: 'f-mic' }, `De la ora aleasă și până dimineață, aplicația lui ${c.first_name} se închide singură: în loc de lecții și jocuri apare „Noapte bună”, cu Kooli care doarme. Somnul bun ajută la învățat.`),
+      h('div', { class: 'f-alege' },
+        radio('culcare', null, d.alese.culcare, 'Oprită'),
+        ...(d.culcare_opt || []).map((t) => radio('culcare', t, d.alese.culcare, `de la ${oraScrisa(t)}`))),
+      d.alese.culcare ? h('div', {}, h('h3', {}, 'Se redeschide dimineața la'),
+        h('div', { class: 'f-alege' }, ...(d.trezire_opt || []).map((t) => radio('trezire', t, d.alese.trezire, oraScrisa(t))))) : null),
     card(h('h2', {}, '🐢 Fără cronometru'),
       h('p', { class: 'f-mic' }, 'Fără bara de timp la întrebări și fără puncte pentru viteză. Ajută copiii care gândesc mai încet, pe cei cu dislexie, ADHD sau emoții la teste. Implicit e pornit la pregătitoare și clasa I.'),
       h('div', { class: 'f-alege' },
@@ -4242,6 +4250,8 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
   } catch (e) {
     return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: cineInvata }, '← Înapoi'))));
   }
+  c.noapte = d.noapte || null;
+  if (c.noapte) return ecranNoapte(c);
   // venim din lecția animată: direct la exercițiile lecției
   if (deschideLectia && d.ramas !== 0) {
     for (const m of d.materii)
@@ -4344,6 +4354,9 @@ function avertismentTimp(c, ramas) {
   bulaTimp('Mai ai timp de vreo 2 întrebări. Termină liniștit ce ai început! ⏳');
 }
 function gataPeAzi(c, mic) {
+  if (c?.noapte && !mic) return ecranNoapte(c);
+  // poate că tocmai a venit ora de culcare (în timpul unui joc): verificăm și, dacă da, arătăm „Noapte bună”
+  if (c?.id && !mic) api(`/copii/${c.id}/noapte`).then((r) => { if (r.noapte) (c.noapte = r.noapte), ecranNoapte(c); }).catch(() => {});
   // limita a fost pusă de părinte (sau e Premium): nu-i propunem copilului Premium
   const pusaDeParinte = c?.setari?.limita_min != null || EU?.parinte?.premium;
   const continut = [
@@ -4362,6 +4375,34 @@ function gataPeAzi(c, mic) {
   if (mic) return card(...continut);
   pagina(card(...continut, h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => acasa(c) }, '🗺️ Vezi drumul'), h('button', { class: 'f-btn alb', onclick: cineInvata }, '👥 Profiluri'))));
 }
+// 🌙 Ora de culcare (aleasă de părinte): aplicația copilului se închide până dimineață
+const ORE_CUVINTE = ['douăsprezece', 'unu', 'două', 'trei', 'patru', 'cinci', 'șase', 'șapte', 'opt', 'nouă', 'zece', 'unsprezece'];
+/** „07:30” → „7:30” (pe ecran) și „ora șapte și jumătate” (pentru voce). */
+const oraScrisa = (t) => t.replace(/^0/, '');
+function oraRostita(t) {
+  const [hh, mm] = t.split(':').map(Number);
+  const ora = `ora ${ORE_CUVINTE[hh % 12]}`;
+  return mm === 0 ? ora : mm === 30 ? `${ora} și jumătate` : mm === 15 ? `${ora} și un sfert` : `${ora} și ${mm} de minute`;
+}
+function ecranNoapte(c) {
+  const n = c.noapte;
+  const stele = h('div', { class: 'f-noapte-stele', 'aria-hidden': 'true' }, ...Array.from({ length: 14 }, (_, i) => h('span', { style: { left: `${(i * 37) % 100}%`, top: `${(i * 23) % 22}%`, animationDelay: `${(i % 5) * 0.6}s` } }, i % 3 ? '✦' : '⭐')));
+  pagina(h('div', { class: 'f-noapte' }, stele,
+    h('div', { class: 'f-noapte-kooli' }, imgMascota('kooli', 150), h('span', { class: 'zzz' }, 'Z', h('small', {}, 'z'), h('small', {}, 'z'))),
+    h('h1', {}, `Noapte bună, ${c.first_name}! 🌙`),
+    h('p', {}, `E ora de culcare. Și eu mă duc la somn! Ne vedem mâine dimineață, de la ora ${oraScrisa(n.trezire)}.`),
+    h('div', { class: 'f-noapte-idei' },
+      h('p', {}, '🗣️ Spune-i mamei sau tatălui ce ți-a plăcut azi.'),
+      h('p', {}, '📖 Roagă-i să-ți citească o poveste de noapte bună.'),
+      h('p', {}, '🧸 Pregătește-ți ghiozdanul și hainele pentru mâine.')),
+    h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: cineInvata }, '👥 Profiluri'))));
+  const cheie = `noapte-spus-${c.id}-${new Date().toDateString()}`;
+  if (!localStorage.getItem(cheie)) {
+    localStorage.setItem(cheie, '1');
+    Kooli.spuneText(`Noapte bună, ${c.first_name}! E ora de culcare. Ne vedem mâine dimineață, de la ${oraRostita(n.trezire)}.`).catch?.(() => {});
+  }
+}
+
 const ofertaTimpBonus = (c, b) => h('div', { class: 'f-bonus-oferta' },
   h('div', { class: 'ic' }, '🎯'),
   h('div', {}, h('b', {}, `Mai vrei ${b.minute} minute?`), h('small', {}, `Răspunde bine la ${b.prag} din ${b.n} întrebări și le câștigi!${b.castigate ? ` (azi ai câștigat deja ${b.min_castigate} min)` : ''}`)),

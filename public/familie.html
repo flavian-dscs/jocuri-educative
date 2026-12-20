@@ -597,6 +597,21 @@
   .f-recap .btn-mare { font-size: 1.15rem; padding: 12px 24px; }
   html.contrast-mare .f-bine, html.contrast-mare .f-retine, html.contrast-mare .f-lauda { border: 2px solid #000; color: #000; background: #fff; }
   .f-luna { font-size: 4rem; text-align: center; }
+  .f-noapte { position: relative; overflow: hidden; max-width: 560px; margin: 0 auto; border-radius: 28px; padding: 28px 20px; text-align: center; color: #e0e7ff; background: linear-gradient(180deg, #1e1b4b, #312e81 60%, #4338ca); box-shadow: 0 10px 30px rgba(30, 27, 75, .35); display: grid; gap: 12px; }
+  .f-noapte > :not(.f-noapte-stele) { position: relative; z-index: 1; }
+  .f-noapte h1 { margin: 0; color: #fff; }
+  .f-noapte p { margin: 0; font-weight: 700; line-height: 1.4; }
+  .f-noapte-stele span { position: absolute; color: #fde68a; font-size: 14px; animation: f-sclipeste 2.4s ease-in-out infinite; }
+  @keyframes f-sclipeste { 0%, 100% { opacity: .25; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.1); } }
+  .f-noapte-kooli { position: relative; justify-self: center; }
+  .f-noapte-kooli img { width: 150px; height: 150px; object-fit: contain; filter: brightness(.85) saturate(.9); transform: rotate(-8deg); animation: f-respira-somn 4s ease-in-out infinite; }
+  @keyframes f-respira-somn { 0%, 100% { transform: rotate(-8deg) scale(1); } 50% { transform: rotate(-8deg) scale(1.04); } }
+  .f-noapte-kooli .zzz { position: absolute; right: -10px; top: 0; font-weight: 900; font-size: 1.8rem; color: #c7d2fe; animation: f-zzz 3s ease-in-out infinite; }
+  .f-noapte-kooli .zzz small { font-size: .7em; margin-left: 2px; }
+  @keyframes f-zzz { 0% { opacity: 0; transform: translate(0, 10px); } 30% { opacity: 1; } 100% { opacity: 0; transform: translate(14px, -24px); } }
+  .f-noapte-idei { background: rgba(255, 255, 255, .1); border-radius: 18px; padding: 12px; display: grid; gap: 6px; text-align: left; position: relative; }
+  .f-noapte .f-rand-btn { position: relative; }
+  @media (prefers-reduced-motion: reduce) { .f-noapte * { animation: none !important; } }
   .f-copil { display: flex; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid #eef0f4; flex-wrap: wrap; }
   .f-copil:last-child { border-bottom: 0; }
   .f-copil .info { flex: 1; min-width: 150px; }
