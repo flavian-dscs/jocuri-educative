@@ -56,6 +56,18 @@ test('muzeul: vitrina, bănuții la prima vizită, abțibildul', async () => {
     assert.equal(r.banuti, 0, 'bănuții doar prima dată');
     st = (await p('GET', `/copii/${c.id}/muzeu`)).body;
     assert.deepEqual(st.sali[0].vitrina, { 't-rex': 3 }, 'cel mai bun rezultat');
+
+    // 🃏 Duelul uriașilor: un joc pierdut nu dă nimic; câștigatele dau bănuți de cel mult 3 ori pe zi
+    r = (await p('POST', `/copii/${c.id}/muzeu/duel`, { castigat: false, sec: 60 })).body;
+    assert.deepEqual([r.jucate, r.castigate, r.banuti], [1, 0, 0]);
+    const b0 = one('SELECT coins FROM students WHERE id = ?', c.id).coins;
+    r = (await p('POST', `/copii/${c.id}/muzeu/duel`, { castigat: true, sec: 60 })).body;
+    assert.equal(r.banuti, 3);
+    assert.ok(r.abtibilduri_noi?.some((a) => a.cheie === 'muzeu-duel-1'), 'abțibildul primului duel câștigat');
+    for (let i = 0; i < 3; i++) r = (await p('POST', `/copii/${c.id}/muzeu/duel`, { castigat: true })).body;
+    assert.equal(r.banuti, 0, 'al patrulea câștig din zi nu mai dă bănuți');
+    assert.deepEqual([r.jucate, r.castigate], [5, 4]);
+    assert.equal(one('SELECT coins FROM students WHERE id = ?', c.id).coins, b0 + 9);
   } finally {
     server.close();
   }

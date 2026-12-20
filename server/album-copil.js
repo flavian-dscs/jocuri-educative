@@ -200,6 +200,8 @@ const JOCURI = [
   // 🏛️ Muzeul meu
   ['muzeu-1', 'muzeu', '🦴', 'Primul exponat', 'ai pus primul exponat în vitrina muzeului tău', (id) => n('SELECT COUNT(*) AS n FROM muzeu_exponate WHERE student_id = ?', id), 1],
   ['muzeu-10', 'muzeu', '🦕', '10 exponate', 'ai 10 exponate în muzeul tău', (id) => n('SELECT COUNT(*) AS n FROM muzeu_exponate WHERE student_id = ?', id), 10],
+  ['muzeu-duel-1', 'muzeu', '🃏', 'Primul duel', 'ai câștigat primul joc „Duelul uriașilor”', (id) => n('SELECT castigate AS n FROM muzeu_duel WHERE student_id = ?', id), 1],
+  ['muzeu-duel-10', 'muzeu', '🏆', 'Campion la cărți', 'ai câștigat 10 jocuri „Duelul uriașilor”', (id) => n('SELECT castigate AS n FROM muzeu_duel WHERE student_id = ?', id), 10],
   ['muzeu-dino', 'muzeu', '🦖', 'Paleontolog', 'ai vizitat toți dinozaurii din muzeu', (id) => n("SELECT COUNT(*) AS n FROM muzeu_exponate WHERE student_id = ? AND sala = 'dinozauri'", id), require('./muzeu').exponate('dinozauri').length],
   ['recap-20', 'recapitulare', '🧠', '20 de recapitulări', 'ai făcut 20 de recapitulări', (id) => n('SELECT COUNT(*) AS n FROM recap_familie_zi WHERE student_id = ?', id), 20],
 ].map(([cheie, grup, icon, nume, descriere, cate, prag]) => ({ cheie, grup, icon, nume, descriere, cate, prag }));
