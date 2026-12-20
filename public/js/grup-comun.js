@@ -96,7 +96,7 @@ export function panouMembri(o) {
                   mesaj.replaceChildren(U.eroare(er.message));
                 }
               } }, 'Invită')))),
-          h('p', { class: 'f-mic' }, `Pot intra cel mult ${d.max} copii. Intră doar prietenii pe care îi inviți.`))
+          h('p', { class: 'f-mic' }, `Pot fi cel mult ${d.max} copii, cu tine cu tot. Intră doar prietenii pe care îi inviți.`))
         : h('p', { class: 'f-mic' }, o.despre),
       mesaj,
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: o.inapoi[1] }, o.inapoi[0])));
