@@ -468,6 +468,14 @@
   body.lume-deschisa { overflow: hidden; }
   .lume-ecran { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; background: #9fd8ff; touch-action: none; user-select: none; -webkit-user-select: none; }
   .lume-sus { display: flex; align-items: center; gap: 8px; padding: calc(8px + env(safe-area-inset-top)) calc(10px + env(safe-area-inset-right)) 8px calc(10px + env(safe-area-inset-left)); background: #ffffffe6; box-shadow: 0 2px 8px #0002; z-index: 3; }
+  /* 👫 Lumea Cuburilor împreună */
+  .lume-btn.impreuna { background: #dcfce7; color: #166534; font-weight: 900; }
+  @media (max-width: 760px) { .lume-btn.impreuna .t { display: none; } }
+  .grup-lista { display: grid; gap: 6px; margin: 8px 0 12px; max-height: 40vh; overflow: auto; }
+  .grup-rand { display: flex; align-items: center; gap: 10px; background: #f8fafc; border-radius: 14px; padding: 6px 10px; }
+  .grup-rand b { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .grup-rand small { color: #64748b; font-weight: 700; }
+  .grup-reactii { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin: 10px 0; }
   .lume-titlu { font-weight: 900; line-height: 1.1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .lume-titlu small { display: block; font-size: .75rem; color: #64748b; font-weight: 700; }
   .lume-dreapta { margin-left: auto; display: flex; gap: 6px; }

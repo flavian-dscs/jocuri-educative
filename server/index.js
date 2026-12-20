@@ -161,6 +161,13 @@ function createApp() {
     res.status(status).json({ error: message });
   });
 
+  // jocurile în grup, în direct (/ws/grup): se leagă de orice server pornit cu app.listen
+  const listen = app.listen.bind(app);
+  app.listen = (...args) => {
+    const server = listen(...args);
+    require('./grup').ataseaza(server);
+    return server;
+  };
   return app;
 }
 

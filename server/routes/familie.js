@@ -816,7 +816,15 @@ router.get('/jocuri-clasice', (req, res) => {
   res.json({ jocuri: GAMES.filter((g) => g.acasa?.length).map((g) => ({ id: g.id, titlu: g.title, icon: g.icon, descriere: g.description, moduri: g.acasa, materii: g.materiiAcasa || null, url: g.urlAcasa })) });
 });
 router.post('/copii/:id/joc-clasic/rezultat', (req, res) => res.json(JO.rezultatAcasa(copilul(req), req.body || {})));
-router.get('/copii/:id/joc-online', (req, res) => res.json(JO.pentruCopil(copilul(req))));
+router.get('/copii/:id/joc-online', (req, res) => {
+  const s = copilul(req);
+  res.json({ ...JO.pentruCopil(s), grupuri: require('../grup').invitatii(s) });
+});
+// 👫 jocurile în grup (până la 20 de copii): gazda deschide camera și invită; intrarea e pe /ws/grup
+const Gr = require('../grup');
+router.post('/copii/:id/grup', (req, res) => res.json(Gr.deschide(copilul(req), String(req.body?.joc || ''))));
+router.post('/copii/:id/grup/:gid/invita', (req, res) => res.json(Gr.invita(copilul(req), req.params.gid, req.body?.spre)));
+router.post('/copii/:id/grup/:gid/refuz', (req, res) => res.json(Gr.refuza(copilul(req), req.params.gid)));
 router.post('/copii/:id/joc-online', (req, res) => res.status(201).json(JO.invita(copilul(req), Number(req.body?.spre), String(req.body?.joc || ''))));
 router.get('/copii/:id/joc-online/:jid', (req, res) => res.json(JO.stare(copilul(req), Number(req.params.jid))));
 router.post('/copii/:id/joc-online/:jid/accept', (req, res) => res.json(JO.accepta(copilul(req), Number(req.params.jid))));

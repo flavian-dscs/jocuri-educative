@@ -123,6 +123,8 @@ function pentruCopil(s) {
 }
 
 function salveaza(s, base64) {
+  // insula e deschisă cu prietenii: cuburile se salvează acolo, cub cu cub
+  if (require('./grup').insulaDeschisa(s.id)) throw new HttpError(409, 'Insula ta e deschisă cu prietenii. Construiți împreună acolo! 👫');
   const row = lumea(s);
   const nou = Buffer.from(String(base64 || ''), 'base64');
   if (nou.length !== N) throw new HttpError(400, 'Lumea nu are mărimea bună.');

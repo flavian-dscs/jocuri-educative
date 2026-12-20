@@ -1068,7 +1068,13 @@ function ascultaDueluri(c) {
     if (ascult !== a) return;
     const inv = d.invitatii.find((x) => !a.vazute.has(x.id));
     const invJoc = jo?.invitatii.find((x) => !a.vazute.has(`o${x.id}`));
-    if (invJoc && !inv) {
+    const invGrup = jo?.grupuri?.find((x) => !a.vazute.has(`g${x.id}`));
+    // deja pe insula aceea: nu-l mai invităm
+    if (invGrup && document.querySelector('.lume-ecran.grup')) a.vazute.add(`g${invGrup.id}`);
+    else if (invGrup && !inv && !invJoc) {
+      a.vazute.add(`g${invGrup.id}`);
+      arataInvitatiaLaGrup(c, invGrup, jo.acum - Date.now());
+    } else if (invJoc && !inv) {
       a.vazute.add(`o${invJoc.id}`);
       arataInvitatiaLaJoc(c, invJoc, jo.acum - Date.now());
     } else if (inv) {
@@ -4957,6 +4963,40 @@ function traseuMeuJoc(c, d, tr, t) {
 }
 
 /** Lumea Cuburilor: insula copilului (sau a unui prieten, la vizită), pe tot ecranul. */
+// 👫 Lumea Cuburilor împreună (până la 20 de prieteni, în direct): modulul lume-grup.js
+const unelteGrup = () => ({ pagina, card, eroare, api, acasa, cronometruJoc, gataPeAzi, avatarSVG, avatar, lumeEcran, spune: (t) => Kooli.spuneText(t) });
+async function lumeGrup(c, gid = null) {
+  try {
+    const M = await import('./lume-grup.js');
+    return gid ? M.lumeImpreuna(c, gid, unelteGrup()) : M.deschideInsula(c, unelteGrup());
+  } catch (e) {
+    console.error(e);
+    pagina(card(eroare('Nu am putut deschide insula. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))));
+  }
+}
+function arataInvitatiaLaGrup(c, inv, dif = 0) {
+  const inchide = () => (clearInterval(t), el.remove());
+  const ceas = h('small', {});
+  const el = h('div', { class: 'f-invitatie', role: 'dialog' }, mic(inv.cu, 52),
+    h('div', { class: 'txt' }, h('b', {}, `${inv.icon} ${inv.cu.first_name} te invită pe insula ${inv.cu.gender === 'F' ? 'ei' : 'lui'}!`), h('span', {}, inv.membri > 1 ? `Construiți împreună · sunt deja ${inv.membri} copii` : 'Construiți împreună, fiecare pe telefonul lui'), ceas),
+    h('div', { class: 'btn' },
+      h('button', { class: 'f-btn', onclick: () => {
+        inchide();
+        document.querySelector('.lume-ecran')?.remove();
+        document.body.classList.remove('lume-deschisa');
+        lumeGrup(c, inv.id);
+      } }, '✅ Vin!'),
+      h('button', { class: 'f-btn alb', onclick: () => (api(`/copii/${c.id}/grup/${inv.id}/refuz`, {}).catch(() => {}), inchide()) }, 'Nu acum')));
+  const t = setInterval(() => {
+    if (!el.isConnected) return clearInterval(t);
+    const s = Math.ceil((inv.expira_la - (Date.now() + dif)) / 1000);
+    if (s <= 0) return inchide();
+    ceas.textContent = s < 120 ? `Mai ai ${s} secunde să intri` : '';
+  }, 500);
+  document.body.append(el);
+  Kooli.spuneText(`${inv.cu.first_name} te invită să construiți împreună! Vii?`).catch?.(() => {});
+}
+
 async function lumeEcran(c, altId = null, { mina: cuMina = false } = {}) {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă lumea… 🏗️')));
   let d;
@@ -5011,7 +5051,9 @@ async function lumeEcran(c, altId = null, { mina: cuMina = false } = {}) {
         lume?.mesaj(er.message);
       }
     } }, `${d.dat_inima ? '❤️' : '♡'} ${d.inimi}`))
-    : h('div', { class: 'lume-dreapta' }, Kooli.colt(c, 'lume', { inBara: true }), ceas.pill, h('button', { class: 'lume-btn', title: 'Vizitează prietenii', onclick: () => prieteniLume() }, '👫'), baniBtn, mina);
+    : h('div', { class: 'lume-dreapta' }, Kooli.colt(c, 'lume', { inBara: true }), ceas.pill,
+      h('button', { class: 'lume-btn impreuna', title: 'Construiește împreună cu prietenii', onclick: () => iesi(() => lumeGrup(c)) }, '👫', h('span', { class: 't' }, ' Împreună')),
+      h('button', { class: 'lume-btn', title: 'Vizitează insulele prietenilor', onclick: () => prieteniLume() }, '🏝️'), baniBtn, mina);
   const sus = h('div', { class: 'lume-sus' },
     h('button', { class: 'lume-btn', onclick: () => iesi(() => (altId ? lumeEcran(c) : inapoiSau(c))) }, '←'),
     h('div', { class: 'lume-titlu' }, altId ? `🏝️ Insula ${alCui(d.gazda.first_name, d.gazda.gender)}` : '🏗️ Lumea mea', altId ? null : h('small', {}, `❤️ ${d.inimi} de la prieteni`)),
