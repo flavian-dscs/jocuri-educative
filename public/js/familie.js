@@ -5,6 +5,7 @@ import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl } from './harta.js';
 import { atelierEcran } from './atelier-familie.js';
 import * as Kooli from './kooli.js';
+import { raftPovesti, noapteBunaParinte, noapteEcran, noapteBlocata } from './povesti-familie.js';
 import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 
 const app = document.getElementById('app');
@@ -147,6 +148,9 @@ async function porneste() {
     return cerePinDacaTrebuie(() => zonaParinte('Plata a fost anulată. Nu s-a plătit nimic.'));
   }
   if (!EU.copii.length) return zonaParinte();
+  // 🌙 povestea de noapte bună blocată rămâne blocată și după o reîncărcare a paginii
+  const noapte = noapteBlocata();
+  if (noapte) return noapteEcran(ctxNoapte(), noapte);
   // întoarcerea din lecția animată: direct la copil
   const inapoi = EU.copii.find((c) => String(c.id) === new URLSearchParams(location.search).get('copil'));
   if (inapoi) {
@@ -506,6 +510,7 @@ async function zonaParinte(mesajSus) {
         h('div', { class: 'act' },
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
+          h('button', { class: 'btn-mic', onclick: () => noapteBunaParinte(ctxNoapte(), { copilId: c.id }) }, '🌙 Noapte bună'),
           h('button', { class: 'btn-mic', onclick: () => drumParinte(c) }, '🗺️ Drumul'),
           butonCitit(c),
           h('button', { class: 'btn-mic', onclick: () => setariCopil(c) }, '⚙️ Setări'),
@@ -2959,11 +2964,36 @@ function joacaKooliFinal(c, niv, scor, d, cursa = false) {
   Kooli.spuneText(castiga === 0 ? `Bravo, ${c.first_name}! M-ai bătut!` : castiga === 1 ? 'Am câștigat eu de data asta! Mai jucăm?' : 'Egalitate! Mai jucăm o dată?').catch(() => {});
 }
 
+// 📚 Povești și ✍️ Scriem (module separate; aici doar le dăm uneltele aplicației)
+const ctxPovesti = (c) => ({ pagina, card, api, inapoi: () => acasa(c), voceKooli: Kooli.voceKooli, confetti: confettiSimplu, kooliPoza: KOOLI_POZA });
+const povestiEcran = (c) => (Kooli.cititor?.opreste?.(), raftPovesti(c, ctxPovesti(c)));
+/** Uneltele ecranului de noapte bună (pornit de părinte, ieșire cu PIN). */
+const ctxNoapte = () => ({
+  ...ctxPovesti(null),
+  inapoi: () => zonaParinte(),
+  copii: EU.copii,
+  arePin: () => !!EU.parinte?.are_pin,
+  setPin: async (pin) => (await api('/pin', { pin }, 'PUT'), (EU.parinte.are_pin = true)),
+  inchideZona: async () => (await api('/pin/inchide', {}).catch(() => {}), (EU.zona = false)),
+  zonaDeschisa: () => (EU.zona = true),
+  dupaIesire: () => zonaParinte(),
+});
+async function scriemFamilie(c) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  try {
+    const { scriemEcran } = await import('./scriem-familie.js');
+    await scriemEcran(c, { pagina, card, inapoi: () => acasa(c), spune: (t) => Kooli.spuneText(t), confetti: confettiSimplu, gata: (x) => api(`/copii/${c.id}/scriem`, x).catch(() => null) });
+  } catch {
+    pagina(card(h('p', { class: 'f-centru' }, '✍️ „Scriem” vine curând!'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+  }
+}
 function jocuriCard(c) {
   return h('div', { class: 'f-jocuri' },
     h('button', { class: 'f-joc joaca', onclick: () => joacaEcran(c) }, h('span', { class: 'ic' }, '🎮'), h('b', {}, 'Hai la joacă'), h('small', {}, 'Singur, cu Kooli, cu un prieten sau cu familia')),
     h('button', { class: 'f-joc atelier', onclick: () => atelier(c) }, h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Atelierul de pictură'), h('small', {}, 'Sute de planșe de pictat')),
     h('a', { class: 'f-joc lectii', href: `/lectie-animata.html?copil=${c.id}` }, h('span', { class: 'ic' }, '🎬'), h('b', {}, 'Lecții animate'), h('small', {}, 'Cu profesorii materiilor ⭐')),
+    h('button', { class: 'f-joc povesti', onclick: () => povestiEcran(c) }, h('span', { class: 'ic' }, '📚'), h('b', {}, 'Povești'), h('small', {}, 'Ascultă, citește, răspunde')),
+    h('button', { class: 'f-joc scriem', onclick: () => scriemFamilie(c) }, h('span', { class: 'ic' }, '✍️'), h('b', {}, 'Scriem'), h('small', {}, 'Litere și cifre cu degetul')),
     h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula')),
     h('button', { class: 'f-joc meserii', onclick: () => meseriiEcran(c) }, h('span', { class: 'ic' }, '👷'), h('b', {}, 'De-a meseriile'), h('small', {}, 'Doctor, pompier, pilot…')),
     h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!')),

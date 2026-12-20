@@ -474,6 +474,10 @@ router.post('/copii/:id/marea-provocare', (req, res) => {
 });
 router.post('/copii/:id/marea-provocare/:tid', (req, res) => res.json(TS.raspunde(copilul(req), req.params.tid, req.body?.raspunsuri)));
 router.get('/copii/:id/trofee', (req, res) => res.json(TS.vitrina(copilul(req).id)));
+// poveștile citite acasă: steluțe, bănuți pentru steluțele noi; poveștile de noapte bună doar se țin minte
+router.get('/copii/:id/povesti', (req, res) => res.json(require('../povesti-copil').stare(copilul(req))));
+router.post('/copii/:id/povesti', (req, res) => res.json(require('../povesti-copil').citita(copilul(req), req.body)));
+router.post('/copii/:id/scriem', (req, res) => res.json(require('../povesti-copil').scris(copilul(req), req.body)));
 router.post('/copii/:id/timp-bonus/:sid', (req, res) => res.json(TB.raspunde(copilul(req), req.params.sid, req.body?.raspunsuri)));
 // ---------- Kooli: turul de la prima intrare, „știi să citești?”, salutul pe nume ----------
 router.post('/copii/:id/kooli', (req, res) => {
@@ -484,7 +488,7 @@ router.post('/copii/:id/kooli', (req, res) => {
   res.json({ kooli: require('../kooli').salveaza(s.id, { intro: b.intro === true, citeste, cuvinte_min: cuvinte, voce: b.voce }) });
 });
 // vocea lui Kooli (cea aleasă de copil; ?v=M|F ca să le asculte pe amândouă la alegere)
-const voceaCeruta = (req, s) => (req.query.v === 'M' || req.query.v === 'F' ? req.query.v : require('../kooli').voceCopil(s.id, s.gender));
+const voceaCeruta = (req, s) => (['M', 'F', 'P', 'B'].includes(req.query.v) ? req.query.v : require('../kooli').voceCopil(s.id, s.gender));
 const trimiteMp3 = (res, mp3, mesaj) => {
   if (!mp3) return res.status(404).json({ error: mesaj });
   res.set('Cache-Control', 'private, max-age=2592000');
@@ -601,7 +605,8 @@ router.get('/copii/:id/raport', (req, res) => {
   // Marea provocare a săptămânii și minutele câștigate cu întrebări, în săptămâna raportului
   const prov = TS.pentruParinte(s.id, 60).find((x) => x.saptamana === r.de) || null;
   const bonus = one('SELECT COUNT(*) AS seturi, COALESCE(SUM(trecut), 0) AS castigate, COALESCE(SUM(sec), 0) / 60 AS minute FROM timp_bonus WHERE student_id = ? AND zi BETWEEN ? AND ? AND corecte IS NOT NULL', s.id, r.de, r.pana);
-  res.json({ ...r, provocare: prov, timp_bonus: bonus.seturi ? bonus : null });
+  const povesti = require('../povesti-copil').pentruParinte(s.id, r.de, r.pana);
+  res.json({ ...r, provocare: prov, timp_bonus: bonus.seturi ? bonus : null, povesti: povesti.citite ? povesti : null });
 });
 
 // ---------- lecțiile animate, acasă (pagina /lectie-animata.html?copil=…) ----------

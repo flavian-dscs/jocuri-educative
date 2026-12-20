@@ -13,6 +13,8 @@ const LUNGIME_MAX = 240;
 const NOI_PE_ZI = 1000; // texte noi (negenerate încă) pe care le poate cere un copil într-o zi (cele gata făcute nu se numără)
 
 const vocea = (v) => (v === 'F' ? 'F' : 'M');
+/** Vocea unui text: Kooli (M / F) sau, la povești, un povestitor (P = femeie, B = bărbat), cu setările lui. */
+const voceCfg = (v) => (v === 'P' || v === 'B' ? VOCI[v] : VOCI[vocea(v)]);
 /** Vocea lui Kooli pentru copil: cea aleasă; altfel, după copil (fetelor, Kooli fată). */
 function voceCopil(studentId, gen) {
   const r = one('SELECT voce FROM kooli_copil WHERE student_id = ?', studentId);
@@ -238,7 +240,9 @@ async function voceText(text, voce, cine = 'oricine') {
   if (!curatat || !/[\p{L}\p{N}]/u.test(curatat)) return null;
   const { text: t, norm, numar } = deRostit(curatat);
   const cheieDb = `${VERSIUNE}${norm ? 'n|' : ''}${t}`;
-  const id = VOCI[vocea(voce)].id;
+  const cfg = voceCfg(voce);
+  const id = cfg.id;
+  const setari = cfg.setari || VOCI.setari;
   const gata = one('SELECT mp3 FROM voce_text WHERE voce = ? AND text = ?', id, cheieDb);
   if (gata) return Buffer.from(gata.mp3);
   const cheie = process.env.ELEVENLABS_API_KEY;
@@ -252,7 +256,7 @@ async function voceText(text, voce, cine = 'oricine') {
           const r = await cerere(`https://api.elevenlabs.io/v1/text-to-speech/${id}?output_format=mp3_44100_64`, {
             method: 'POST',
             headers: { 'xi-api-key': cheie, 'content-type': 'application/json', accept: 'audio/mpeg' },
-            body: JSON.stringify({ text: t.replace(/\bKooli\b/g, 'Kuli'), model_id: VOCI.model, voice_settings: numar ? { ...VOCI.setari, ...SETARI_NUMAR } : VOCI.setari, ...(norm ? { apply_text_normalization: 'on' } : {}) }), // se rostește „Kuli”
+            body: JSON.stringify({ text: t.replace(/\bKooli\b/g, 'Kuli'), model_id: VOCI.model, voice_settings: numar ? { ...setari, ...SETARI_NUMAR } : setari, ...(norm ? { apply_text_normalization: 'on' } : {}) }), // se rostește „Kuli”
           });
           if (!r.ok) {
             console.warn('Kooli: vocea nu a mers', r.status, (await r.text()).slice(0, 200));
