@@ -5006,6 +5006,7 @@ async function lumeEcran(c, altId = null, { mina: cuMina = false } = {}) {
     moduri, dreapta);
   const strat = h('div', { class: 'lume-strat' });
   const ecran = h('div', { class: 'lume-ecran' }, sus, scena, strat);
+  Object.defineProperty(ecran, '__joc', { get: () => lume }); // pentru testele din browser
   document.body.append(ecran);
   document.body.classList.add('lume-deschisa');
   const eu = altId ? d.gazda : d.eu;
