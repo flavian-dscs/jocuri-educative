@@ -77,6 +77,7 @@ function limitaSec(studentId, prem) {
 }
 /** Secunde rămase azi (null = fără limită). */
 function ramas(studentId, prem) {
+  if (require('./setari-copil').noapte(studentId)) return 0; // 🌙 ora de culcare: aplicația se închide până dimineață
   const lim = limitaSec(studentId, prem);
   // timpul câștigat azi cu întrebări (dacă părintele l-a pornit) se adună la limită
   return lim == null ? null : Math.max(0, lim + require('./timp-bonus').secAzi(studentId) - timpAzi(studentId));
@@ -284,7 +285,7 @@ function unesteCopii(din, spre) {
     run('UPDATE timp_bonus SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE test_saptamana SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE test_unitate SET student_id = ? WHERE student_id = ?', spre.id, din.id);
-    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi', 'album_lectii', 'album_animate', 'abtibilduri_joc', 'trofee_saptamana', 'povesti_copil', 'povesti_zi', 'scriem_copil', 'cufar_jocuri', 'unitati_copil', 'recomandare_parinte', 'stiai_zi', 'muzeu_exponate', 'muzeu_duel']) {
+    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi', 'album_lectii', 'album_animate', 'abtibilduri_joc', 'trofee_saptamana', 'povesti_copil', 'povesti_zi', 'scriem_copil', 'cufar_jocuri', 'unitati_copil', 'recomandare_parinte', 'stiai_zi', 'muzeu_exponate', 'muzeu_duel', 'noapte_povesti']) {
       run(`UPDATE OR IGNORE ${t} SET student_id = ? WHERE student_id = ?`, spre.id, din.id);
       run(`DELETE FROM ${t} WHERE student_id = ?`, din.id);
     }

@@ -63,7 +63,7 @@ function citita(s, body = {}) {
     s.id, poveste, fel, stele, corecte, total,
   );
   run('INSERT INTO povesti_zi (student_id, zi, citite) VALUES (?, ?, 1) ON CONFLICT (student_id, zi) DO UPDATE SET citite = citite + 1', s.id, zi);
-  if (fel === 'noapte') return { stele: 0, stele_noi: 0, banuti: 0, xp: 0 };
+  if (fel === 'noapte') return { stele: 0, stele_noi: 0, banuti: 0, xp: 0, noapte: require('./setari-copil').povesteNoapte(s.id) };
   const azi = one('SELECT banuti FROM povesti_zi WHERE student_id = ? AND zi = ?', s.id, zi).banuti;
   const stele_noi = Math.max(0, stele - inainte);
   const banuti = Math.min(stele_noi * BANUTI_STEA, Math.max(0, BANUTI_ZI - azi));

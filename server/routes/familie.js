@@ -311,9 +311,12 @@ router.post('/copii/:id/leaga', (req, res) => {
 });
 
 // ---------- drumul ----------
+// 🌙 e ora de culcare? (ecranul „Noapte bună” al copilului)
+router.get('/copii/:id/noapte', (req, res) => res.json({ noapte: SC.noapte(copilul(req).id) }));
 router.get('/copii/:id/drum', async (req, res) => {
   const s = copilul(req);
   const d = F.drumCopil(s);
+  d.noapte = SC.noapte(s.id);
   // „ușa Acasă”: lecțiile care au lecție animată o arată înaintea exercițiilor
   await LA.incarca();
   const vazute = new Set(all("SELECT DISTINCT ref FROM stele_copil WHERE student_id = ? AND sursa = 'animata'", s.id).map((r) => r.ref));
@@ -445,7 +448,7 @@ router.get('/copii/:id/desene', (req, res) => res.json({ desene: require('./dese
 router.get('/copii/:id/setari', (req, res) => {
   const p = zonaParinte(req);
   const s = copilul(req, p);
-  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, premium: F.premium(p.id), bonus: { ...TB.setari(s.id), praguri: TB.PRAGURI, minute_opt: TB.MINUTE, seturi_opt: TB.SETURI, istoric: TB.istoric(s.id) } });
+  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, culcare_opt: SC.CULCARE_OPT, trezire_opt: SC.TREZIRE_OPT, premium: F.premium(p.id), bonus: { ...TB.setari(s.id), praguri: TB.PRAGURI, minute_opt: TB.MINUTE, seturi_opt: TB.SETURI, istoric: TB.istoric(s.id) } });
 });
 router.put('/copii/:id/setari', (req, res) => {
   const p = zonaParinte(req);

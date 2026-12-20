@@ -491,6 +491,38 @@ export async function noapteBunaParinte(ctx, { copilId = null } = {}) {
   deseneaza();
 }
 
+/**
+ * La ora de culcare, copilul își alege singur poveștile de noapte bună (cât îi mai rămân în seara asta, cel mult 3).
+ * ctx: ca la noapteBunaParinte; ramase: câte mai poate asculta.
+ */
+export async function noapteBunaCopil(ctx, c, ramase) {
+  const toate = await povestiNoapte();
+  const max = Math.max(1, Math.min(3, ramase));
+  const alese = new Set();
+  let v = voceAleasa(c);
+  const deseneaza = () => {
+    const lista = h('div', { class: 'pov-raft' }, toate.map((p) => h('button', {
+      class: `pov-carte noapte ${alese.has(p.id) ? 'aleasa' : ''}`,
+      onclick: () => {
+        if (alese.has(p.id)) alese.delete(p.id);
+        else if (alese.size < max) alese.add(p.id);
+        deseneaza();
+      },
+    }, h('span', { class: 'ic' }, p.icon), h('b', {}, p.titlu), h('small', {}, `${p.minute} min`, alese.has(p.id) ? ` · ✔ ${[...alese].indexOf(p.id) + 1}` : ''))));
+    ctx.pagina(
+      h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: ctx.inapoi }, '←'), h('div', { class: 'nume' }, '🌙 Povești de noapte bună', h('small', {}, max === 1 ? 'Mai poți asculta o poveste în seara asta' : `Poți alege până la ${max} povești în seara asta`))),
+      ctx.card(h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb mic', onclick: () => { alese.clear(); amesteca(toate).slice(0, max).forEach((p) => alese.add(p.id)); deseneaza(); } }, '🎲 Alege Kooli')), lista),
+      ctx.card(h('p', { class: 'f-mic' }, 'Cine citește?'), alegeVoce(c, (k) => (v = k))),
+      h('button', { class: 'btn-mare', disabled: !alese.size, onclick: () => {
+        salveazaVocea(c, v);
+        const st = { copil: c.id, povesti: [...alese], voce: v, blocat: false, i: 0, pagina: 0, la: Date.now() };
+        noapteEcran(ctx, st, true);
+      } }, alese.size ? '🌙 Pornește' : 'Alege o poveste'),
+    );
+  };
+  deseneaza();
+}
+
 let blocajActiv = null;
 /** Ecranul de noapte (peste tot, deasupra aplicației). porneste = avem o atingere a părintelui (sunetul poate porni). */
 export async function noapteEcran(ctx, s, porneste = false) {
