@@ -49,6 +49,7 @@ CREATE TABLE IF NOT EXISTS oras_garaj (
   const col = all('PRAGMA table_info(oras_stare)').map((c) => c.name);
   if (!col.includes('vehicul')) db.exec("ALTER TABLE oras_stare ADD COLUMN vehicul TEXT NOT NULL DEFAULT 'masina'");
   if (!col.includes('culoare')) db.exec("ALTER TABLE oras_stare ADD COLUMN culoare TEXT NOT NULL DEFAULT 'rosu'");
+  if (!col.includes('impreuna')) db.exec('ALTER TABLE oras_stare ADD COLUMN impreuna INTEGER NOT NULL DEFAULT 0'); // orașe cu prietenii
 }
 
 const BANUTI = { pe_tura: 3, ture_pe_zi: 5 };
@@ -272,6 +273,7 @@ function pentruCopil(s, cartierId = 'centru') {
     semafor: { opriri: Math.min(PERMIS, opriri(s.id)), permis: PERMIS },
     garaj: stareGaraj(s.id),
     coins: one('SELECT coins FROM students WHERE id = ?', s.id)?.coins ?? 0,
+    reactii: REACTII,
     eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: require('./garderoba').tinutaDe(s) },
   };
 }
@@ -379,4 +381,76 @@ function semafor(s, n) {
   return { opriri: Math.min(PERMIS, o), permis: PERMIS, are_permis: o >= PERMIS };
 }
 
-module.exports = { CLADIRI, CARTIERE, MESERII_ORAS, NOI, SARCINI_NOI, BANUTI, PERMIS, VEHICULE, CULORI, pentruCopil, start, raspunde, semafor, garaj, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };
+// ---------------------------------------------------------------- 👫 etapa 3: orașul cu un prieten
+// Invitația, acceptarea și ieșirea sunt ale jocurilor online (joc-online.js, jocul 'oras'). Mișcările nu se scriu în baza
+// de date: fiecare telefon trimite de câteva ori pe secundă unde e (cartier, poziție, vehicul) și primește unde e prietenul.
+// Fără chat: doar reacții alese dintr-o listă și anunțuri făcute de joc (o tură terminată, un drum cu trenul).
+const REACTII = {
+  salut: '👋 Salut!', hai: '🚗 Hai după mine!', vin: '📍 Vin la tine!', bravo: '👏 Bravo!',
+  super: '🤩 Super!', haha: '😄 Haha!', inima: '❤️', stea: '⭐',
+};
+const camere = new Map(); // id joc → { left, right, ev, n, numarat, atins }
+const PROASPAT_MS = 6000; // după atât fără vești, mașina prietenului dispare
+const VIATA_CAMERA = 2 * 3600 * 1000;
+const JO = () => require('./joc-online');
+const numar = (v, m) => Math.max(-m, Math.min(m, Number(v) || 0));
+
+function impreuna(s, jid, { poz, reactie, anunt, dupa } = {}) {
+  const j = JO().prezent(s, Number(jid));
+  if (j.joc !== 'oras') throw new HttpError(400, 'Nu e un joc în oraș.');
+  const eu = j.a === s.id ? 'left' : 'right';
+  const el = eu === 'left' ? 'right' : 'left';
+  const acum = Date.now();
+  for (const [k, c] of camere) if (acum - c.atins > VIATA_CAMERA) camere.delete(k);
+  let c = camere.get(j.id);
+  if (!c) camere.set(j.id, (c = { ev: [], n: 0, numarat: false }));
+  c.atins = acum;
+  const deschis = ['invitat', 'joc'].includes(j.stare);
+  if (deschis && poz && typeof poz === 'object') {
+    const v = VEHICULE.find((x) => x.id === poz.vehicul) || VEHICULE[0];
+    const cul = CULORI.find((x) => x.id === poz.culoare) || CULORI[0];
+    c[eu] = {
+      cartier: CARTIER.has(poz.cartier) ? poz.cartier : 'centru',
+      x: numar(poz.x, 200), z: numar(poz.z, 200), h: numar(poz.h, 1000), v: numar(poz.v, 20),
+      vehicul: v.id, culoare: cul.id, hex: cul.hex, t: acum,
+    };
+  }
+  const adauga = (x) => {
+    c.ev.push({ n: ++c.n, cine: eu, ...x });
+    if (c.ev.length > 40) c.ev.shift();
+  };
+  if (deschis && reactie) {
+    if (!REACTII[reactie]) throw new HttpError(400, 'Reacție necunoscută.');
+    if (acum - (c[`r_${eu}`] || 0) < 1200) throw new HttpError(429, 'Mai încet, o reacție pe rând! 🙂');
+    c[`r_${eu}`] = acum;
+    adauga({ tip: 'reactie', reactie, text: REACTII[reactie] });
+  }
+  if (deschis && anunt && typeof anunt === 'object') {
+    if (anunt.tip === 'tura') {
+      const m = meserie(String(anunt.meserie || ''));
+      if (m) adauga({ tip: 'tura', meserie: { id: m.id, icon: m.icon, nume: m.nume }, stele: Math.max(0, Math.min(3, Math.round(Number(anunt.stele) || 0))) });
+    } else if (anunt.tip === 'cartier' && CARTIER.has(anunt.cartier)) {
+      const k = CARTIER.get(anunt.cartier);
+      adauga({ tip: 'cartier', cartier: { id: k.id, icon: k.icon, nume: k.nume } });
+    }
+  }
+  // prima dată când sunt amândoi în oraș: un oraș cu prietenii, pentru abțibilduri
+  let noi = [];
+  if (!c.numarat && c.left && c.right && j.stare === 'joc') {
+    c.numarat = true;
+    for (const id of [j.a, j.b]) run('INSERT INTO oras_stare (student_id, impreuna) VALUES (?, 1) ON CONFLICT (student_id) DO UPDATE SET impreuna = impreuna + 1', id);
+    noi = require('./album-copil').verificaJocuri(s.id, ['oras']);
+  }
+  const p = c[el];
+  const st = JO().stare(s, j.id);
+  return {
+    stare: st.stare,
+    cu: st.cu,
+    el: p && acum - p.t < PROASPAT_MS ? { ...p, t: undefined } : null,
+    ev: c.ev.filter((x) => x.n > (Number(dupa) || 0) && x.cine === el),
+    n: c.n,
+    ...(noi.length ? { abtibilduri_noi: noi } : {}),
+  };
+}
+
+module.exports = { REACTII, impreuna, CLADIRI, CARTIERE, MESERII_ORAS, NOI, SARCINI_NOI, BANUTI, PERMIS, VEHICULE, CULORI, pentruCopil, start, raspunde, semafor, garaj, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };

@@ -164,3 +164,71 @@ test('orașul: tura de lucru, stelele, bănuții, insigna, semafoarele și abți
     server.close();
   }
 });
+
+test('orașul cu un prieten: invitația, pozițiile, reacțiile din listă, anunțurile, abțibildul și ieșirea', async () => {
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  let cookie = '';
+  const p = async (method, url, body) => {
+    const res = await fetch(root + '/api/familie' + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+    const set = res.headers.get('set-cookie');
+    if (set) cookie = set.split(';')[0];
+    return { status: res.status, body: await res.json() };
+  };
+  try {
+    await p('POST', '/inscriere', { email: 'oras2@ex.ro', password: 'parola123', acord: true });
+    const ana = (await p('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
+    const dan = (await p('POST', '/copii', { first_name: 'Dan', grade: 3, gender: 'M' })).body.copil;
+    const ion = (await p('POST', '/copii', { first_name: 'Ion', grade: 3, gender: 'M' })).body.copil;
+    const pm = (await p('GET', '/prieteni')).body.copii;
+    await p('POST', '/prieteni/cerere', { copil: ana.id, cod: pm.find((c) => c.id === dan.id).cod });
+
+    const inv = (await p('POST', `/copii/${ana.id}/joc-online`, { spre: dan.id, joc: 'oras' })).body;
+    assert.equal(inv.stare, 'invitat');
+    assert.equal(inv.titlu, 'Orașul Isteț împreună');
+    const sync = (cine, corp) => p('POST', `/copii/${cine.id}/oras-impreuna/${inv.id}`, corp);
+    // până acceptă Dan, Ana se plimbă singură
+    let r = (await sync(ana, { poz: { cartier: 'centru', x: -36, z: -36, h: 1.57, vehicul: 'masina', culoare: 'rosu' } })).body;
+    assert.equal(r.stare, 'invitat');
+    assert.equal(r.el, null);
+    assert.equal((await sync(ion, {})).status, 404, 'doar cei doi din joc');
+
+    await p('POST', `/copii/${dan.id}/joc-online/${inv.id}/accept`);
+    r = (await sync(dan, { poz: { cartier: 'parc', x: 5, z: 999, h: 0, vehicul: 'racheta', culoare: 'auriu' } })).body;
+    assert.equal(r.stare, 'joc');
+    assert.equal(r.el.cartier, 'centru');
+    assert.equal(r.el.x, -36);
+    assert.equal(r.cu.first_name, 'Ana');
+    assert.ok(r.abtibilduri_noi?.some((a) => a.cheie === 'oras-impreuna'), 'primul oraș cu un prieten');
+    r = (await sync(ana, {})).body;
+    assert.equal(r.el.cartier, 'parc');
+    assert.equal(r.el.z, 200, 'poziția e ținută în hartă');
+    assert.equal(r.el.vehicul, 'masina', 'vehicul necunoscut → mașina');
+    assert.equal(r.el.culoare, 'rosu');
+    assert.equal(one('SELECT impreuna FROM oras_stare WHERE student_id = ?', dan.id).impreuna, 1);
+    assert.equal(one('SELECT impreuna FROM oras_stare WHERE student_id = ?', ana.id).impreuna, 1, 'se numără o singură dată pe joc');
+
+    // reacțiile: doar din listă, nu prea des; anunțurile: doar cele ale jocului
+    assert.equal((await sync(ana, { reactie: 'un text oarecare' })).status, 400);
+    assert.equal((await sync(ana, { reactie: 'salut' })).status, 200);
+    assert.equal((await sync(ana, { reactie: 'bravo' })).status, 429);
+    await sync(ana, { anunt: { tip: 'tura', meserie: 'postas', stele: 9 } });
+    await sync(ana, { anunt: { tip: 'tura', meserie: 'hacker', stele: 3 } });
+    await sync(ana, { anunt: { tip: 'cartier', cartier: 'port' } });
+    r = (await sync(dan, { dupa: 0 })).body;
+    assert.deepEqual(r.ev.map((e) => e.tip), ['reactie', 'tura', 'cartier']);
+    assert.equal(r.ev[0].text, O.REACTII.salut);
+    assert.equal(r.ev[1].stele, 3);
+    assert.equal(r.ev[1].meserie.nume, 'Poștaș');
+    assert.equal((await sync(dan, { dupa: r.n })).body.ev.length, 0);
+    assert.equal((await sync(ana, { dupa: 0 })).body.ev.length, 0, 'Ana nu își vede propriile reacții');
+
+    // Ana iese: Dan află
+    await p('POST', `/copii/${ana.id}/joc-online/${inv.id}/iesire`);
+    r = (await sync(dan, {})).body;
+    assert.equal(r.stare, 'abandonat');
+  } finally {
+    server.close();
+  }
+});

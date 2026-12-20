@@ -174,7 +174,7 @@ export class Oras {
 
     const deLa = this.cladiri.find((c) => c.id === o.start) || this.cladiri.find((c) => c.id === 'casa') || this.cladiri[0];
     const start = oprire(deLa, this.g);
-    this.p = { x: start.x, z: start.z + 1.5, h: Math.PI / 2, v: 0 }; // h: direcția (0 = spre +z); pornește spre est, de-a lungul străzii
+    this.p = { x: start.x + (o.dx || 0), z: start.z + 1.5, h: Math.PI / 2, v: 0 }; // h: direcția (0 = spre +z); pornește spre est, de-a lungul străzii
     this.tinta = null;
     this.tura = false;
     this.pauza = false;
@@ -506,13 +506,24 @@ export class Oras {
     }
   }
 
-  /** Vehiculul ales în garaj: mașina, bicicleta, autobuzul turistic sau mașina de pompieri. */
+  /** Vehiculul ales în garaj (al copilului), fără să pornească alt joc. */
   vehicul(tip = 'masina', culoare = '#ef4444') {
     if (this.car) this.scene.remove(this.car);
-    this.tip = VMAX[tip] ? tip : 'masina';
-    const g = (this.car = new THREE.Group());
+    const m = this.model(tip, culoare, this.o);
+    this.car = m.g;
+    this.tip = m.tip;
+    this.girofar = m.girofar;
+    if (this.p) {
+      this.car.position.set(this.p.x, 0, this.p.z);
+      this.car.rotation.y = this.p.h;
+    }
+  }
+  /** Modelul unui vehicul: mașina, bicicleta, autobuzul turistic sau mașina de pompieri, cu copilul și Kooli. */
+  model(tipCerut = 'masina', culoare = '#ef4444', cine = {}) {
+    const tip = VMAX[tipCerut] ? tipCerut : 'masina';
+    const g = new THREE.Group();
     const L = (cul) => new THREE.MeshLambertMaterial({ color: cul });
-    const mCorp = L(this.tip === 'pompieri' ? '#dc2626' : culoare || '#ef4444');
+    const mCorp = L(tip === 'pompieri' ? '#dc2626' : culoare || '#ef4444');
     const box = (w, h, d, m, x, y, z) => {
       const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
       b.position.set(x, y, z);
@@ -539,8 +550,8 @@ export class Oras {
     };
     // unde stau copilul (stânga, x local pozitiv: văzut din spate e în stânga) și Kooli (dreapta)
     let loc = { copil: [0.55, 1.95, -0.2], kooli: [-0.6, 1.9, -0.2] };
-    this.girofar = null;
-    if (this.tip === 'bicicleta') {
+    let girofar = null;
+    if (tip === 'bicicleta') {
       const roata = new THREE.TorusGeometry(0.6, 0.09, 8, 20);
       const mr = L('#111827');
       for (const z of [0.95, -0.95]) {
@@ -556,7 +567,7 @@ export class Oras {
       box(0.5, 0.12, 0.5, L('#1f2937'), 0, 1.35, -0.3);
       box(0.7, 0.4, 0.6, L('#fbbf24'), 0, 1.2, -1.05); // scăunelul lui Kooli, în spate
       loc = { copil: [0, 2.4, -0.2], kooli: [0.15, 1.72, -1.15], k: 0.85 };
-    } else if (this.tip === 'autobuz') {
+    } else if (tip === 'autobuz') {
       const tex = ferestre(culoare || '#facc15');
       tex.repeat.set(3, 1);
       const mF = new THREE.MeshLambertMaterial({ map: tex });
@@ -572,7 +583,7 @@ export class Oras {
       roti([[-1.3, 2], [1.3, 2], [-1.3, -2], [1.3, -2]], 0.5);
       faruri(0.9, 3.02, 0.9);
       loc = { copil: [0.55, 2.85, 1.9], kooli: [-0.6, 2.8, 1.9] };
-    } else if (this.tip === 'pompieri') {
+    } else if (tip === 'pompieri') {
       box(2.4, 1.5, 1.8, mCorp, 0, 1.25, 1.6);
       box(2.4, 1.1, 3.2, mCorp, 0, 1.05, -0.9);
       const parbriz = box(2.2, 0.7, 0.1, L('#bfe3ff'), 0, 1.5, 2.52);
@@ -581,7 +592,7 @@ export class Oras {
       const scara = box(0.9, 0.15, 3.6, L('#cbd5e1'), 0, 1.75, -0.8);
       scara.rotation.x = 0.05;
       for (let k = -1.4; k <= 0.4; k += 0.45) box(0.9, 0.08, 0.08, L('#94a3b8'), 0, 1.86, k - 0.4);
-      this.girofar = box(0.8, 0.25, 0.4, new THREE.MeshBasicMaterial({ color: '#3b82f6' }), 0, 2.12, 1.6);
+      girofar = box(0.8, 0.25, 0.4, new THREE.MeshBasicMaterial({ color: '#3b82f6' }), 0, 2.12, 1.6);
       roti([[-1.2, 1.5], [1.2, 1.5], [-1.2, -1.5], [1.2, -1.5]], 0.5);
       faruri(0.95, 2.52);
       loc = { copil: [0.55, 2.75, 1.2], kooli: [-0.6, 2.7, 1.2] };
@@ -594,25 +605,76 @@ export class Oras {
       faruri(0.95, 2.16);
     }
     this.scene.add(g);
-    if (this.p) {
-      g.position.set(this.p.x, 0, this.p.z);
-      g.rotation.y = this.p.h;
-    }
-    if (this.o.emoji) {
-      const s = textSprite(this.o.emoji, 1.2);
+    if (cine.emoji) {
+      const s = textSprite(cine.emoji, 1.2);
       s.position.set(...loc.copil);
       g.add(s);
-    } else if (this.o.avatarSVG) {
-      imagineSprite(`data:image/svg+xml;charset=utf-8,${encodeURIComponent(this.o.avatarSVG)}`, 1.05, 1.22, (s) => {
+    } else if (cine.avatarSVG) {
+      imagineSprite(`data:image/svg+xml;charset=utf-8,${encodeURIComponent(cine.avatarSVG)}`, 1.05, 1.22, (s) => {
         s.position.set(...loc.copil);
         g.add(s);
       });
     }
-    if (this.o.kooliSrc)
-      imagineSprite(this.o.kooliSrc, 1.1 * (loc.k || 1), 1.1 * (loc.k || 1), (s) => {
+    if (cine.kooliSrc)
+      imagineSprite(cine.kooliSrc, 1.1 * (loc.k || 1), 1.1 * (loc.k || 1), (s) => {
         s.position.set(...loc.kooli);
         g.add(s);
       });
+    return { g, tip, girofar, sus: loc.copil[1] + 1.1 };
+  }
+
+  // ---------------------------------------------------------------- 👫 prietenul (etapa 3)
+  /** Mașina prietenului: p = { x, z, h, vehicul, hex } sau null (e în alt cartier / a plecat). info = { nume, avatarSVG, emoji }. */
+  setPrieten(p, info = {}) {
+    const a = this.amic;
+    if (!p) {
+      if (a) a.m.g.visible = false;
+      if (this.urmez) this.urmeazaPrieten(false);
+      return;
+    }
+    if (!a || a.vehicul !== p.vehicul || a.hex !== p.hex) {
+      if (a) this.scene.remove(a.m.g);
+      const m = this.model(p.vehicul, p.hex, { avatarSVG: info.avatarSVG, emoji: info.emoji });
+      const tag = firma(info.emoji || '👫', info.nume || 'Prietenul');
+      tag.scale.set(4.6, 1.45, 1);
+      tag.position.set(0, m.sus + 0.9, 0);
+      m.g.add(tag);
+      this.amic = { m, vehicul: p.vehicul, hex: p.hex, x: p.x, z: p.z, h: p.h, tx: p.x, tz: p.z, th: p.h };
+      m.g.position.set(p.x, 0, p.z);
+      m.g.rotation.y = p.h;
+    } else {
+      a.m.g.visible = true;
+      // la o săritură mare (tren, altă stradă) mutăm direct; altfel alunecă lin spre noua poziție
+      if (Math.hypot(p.x - a.x, p.z - a.z) > 20) Object.assign(a, { x: p.x, z: p.z, h: p.h });
+      Object.assign(a, { tx: p.x, tz: p.z, th: p.h });
+    }
+  }
+  /** O reacție a prietenului, deasupra mașinii lui, câteva secunde. */
+  reactiePrieten(text) {
+    const a = this.amic;
+    if (!a || !a.m.g.visible) return;
+    if (a.bula) a.m.g.remove(a.bula);
+    const b = (a.bula = firma('💬', text));
+    b.scale.set(5.6, 1.75, 1);
+    b.position.set(0, a.m.sus + 2.8, 0);
+    a.m.g.add(b);
+    clearTimeout(a.tBula);
+    a.tBula = setTimeout(() => a.m.g.remove(b), 3500);
+  }
+  /** Săgeata arată spre prieten (în același cartier); se oprește lângă el. */
+  urmeazaPrieten(da = true) {
+    this.urmez = !!(da && this.amic?.m.g.visible);
+    if (this.urmez) {
+      this.tinta = null;
+      this.far.visible = false;
+    }
+    this.ghid.visible = this.urmez || !!this.tinta;
+    if (!this.urmez && !this.tinta) this.tintaEl.classList.remove('vizibil');
+    return this.urmez;
+  }
+  /** Unde e copilul acum (pentru prieten). */
+  pozitie() {
+    return { x: Math.round(this.p.x * 100) / 100, z: Math.round(this.p.z * 100) / 100, h: Math.round(this.p.h * 1000) / 1000, v: Math.round(this.p.v * 10) / 10 };
   }
   /** Schimbă vehiculul (din garaj), fără să pornească alt joc. */
   setVehicul(tip, culoare) {
@@ -706,6 +768,7 @@ export class Oras {
   /** Ținta: clădirea spre care arată săgeata (în tură, doar acolo se oprește copilul). */
   setTinta(id, { tura = false } = {}) {
     this.tinta = id ? this.cladiri.find((c) => c.id === id) || null : null;
+    if (this.tinta) this.urmez = false;
     this.tura = !!(tura && this.tinta);
     if (this.tura && this.laOprire === id) this.laOprire = null; // e deja acolo: sarcina începe pe loc
     this.ghid.visible = !!this.tinta;
@@ -785,6 +848,32 @@ export class Oras {
     const dorit = new THREE.Vector3(p.x - fx * 10, 6.5, p.z - fz * 10);
     this.camera.position.lerp(dorit, Math.min(1, dt * 4));
     this.camera.lookAt(p.x + fx * 4, 1.2, p.z + fz * 4);
+    // prietenul: alunecă spre ultima poziție primită
+    const a = this.amic;
+    if (a && a.m.g.visible) {
+      const k = Math.min(1, dt * 6);
+      a.x += (a.tx - a.x) * k;
+      a.z += (a.tz - a.z) * k;
+      let dh = a.th - a.h;
+      dh = Math.atan2(Math.sin(dh), Math.cos(dh));
+      a.h += dh * k;
+      a.m.g.position.set(a.x, 0, a.z);
+      a.m.g.rotation.y = a.h;
+      // chiar lângă cameră (în spatele nostru) ar acoperi tot ecranul: atunci nu o desenăm
+      a.m.g.traverse((x) => { if (x.isSprite || x.isMesh) x.visible = this.camera.position.distanceTo(a.m.g.position) > 6; });
+      if (a.m.girofar) a.m.girofar.material.color.set(Math.sin(t * 10) > 0 ? '#3b82f6' : '#ef4444');
+    }
+    if (this.urmez && a) {
+      const d = Math.hypot(a.x - p.x, a.z - p.z);
+      this.ghid.position.set(p.x, 3.3 + Math.sin(t * 4) * 0.12, p.z);
+      this.ghid.rotation.y = Math.atan2(a.x - p.x, a.z - p.z);
+      this.tintaEl.textContent = `👫 Spre prietenul tău · ${Math.round(d)} m`;
+      this.tintaEl.classList.add('vizibil');
+      if (d < 7) {
+        this.urmeazaPrieten(false);
+        this.o.laPrieten?.();
+      }
+    }
     // săgeata deasupra mașinii, spre țintă
     if (this.tinta) {
       const o = oprire(this.tinta, this.g);

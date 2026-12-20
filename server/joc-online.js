@@ -57,7 +57,7 @@ const CONECTAT_MS = 35000; // fără nicio cerere de atâta timp: prietenul a î
 // jocurile clasei care se pot juca online (restul doar singur, cu Kooli sau cu familia)
 const JOCURI = () => require('./games').GAMES.filter((g) => g.acasa?.includes('online')).map((g) => g.id);
 // jocurile aplicației jucate online în doi (aceeași invitație și aceleași evenimente)
-const ALE_APLICATIEI = { traseu: { title: 'Cursa pe traseu', icon: '🏃' }, mina: { title: 'Mina împreună', icon: '⛏️' }, magazin: { title: 'Magazinul în doi', icon: '🏪' } };
+const ALE_APLICATIEI = { traseu: { title: 'Cursa pe traseu', icon: '🏃' }, mina: { title: 'Mina împreună', icon: '⛏️' }, magazin: { title: 'Magazinul în doi', icon: '🏪' }, oras: { title: 'Orașul Isteț împreună', icon: '🏙️' } };
 const joculDin = (id) => require('./games').getGame(id) || ALE_APLICATIEI[id] || null;
 
 const CO = () => require('./comunitate');
@@ -244,4 +244,11 @@ function pentruCopil(s) {
   return { invitatii, acum: Date.now() };
 }
 
-module.exports = { INVITATIE_SEC, MODURI, rezultatAcasa, JOCURI, invita, accepta, refuza, trimite, evenimente, rezultat, redeschide, iese, stare, pentruCopil };
+/** Jocuri care își trimit singure mișcările (Orașul): doar spun că telefonul e încă în joc. */
+function prezent(s, id) {
+  const j = alMeu(s, id);
+  vazut(j, s);
+  return j;
+}
+
+module.exports = { prezent, INVITATIE_SEC, MODURI, rezultatAcasa, JOCURI, invita, accepta, refuza, trimite, evenimente, rezultat, redeschide, iese, stare, pentruCopil };

@@ -993,6 +993,8 @@ router.get('/copii/:id/oras', (req, res) => {
   const s = copilul(req);
   res.json({ ...Or.pentruCopil(s, req.query.cartier), ramas: F.ramas(s.id) });
 });
+// 👫 orașul cu un prieten: de câteva ori pe secundă (de aceea nu e sub /oras: fără verificarea abțibildurilor la fiecare pas)
+router.post('/copii/:id/oras-impreuna/:jid', (req, res) => res.json(Or.impreuna(copilul(req), req.params.jid, req.body || {})));
 router.post('/copii/:id/oras/garaj', (req, res) => res.json(Or.garaj(copilul(req), req.body || {})));
 router.post('/copii/:id/oras/start', (req, res) => {
   const s = copilul(req);
