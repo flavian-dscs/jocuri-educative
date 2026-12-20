@@ -136,6 +136,34 @@ const VEDERI = [
 ];
 const VEDERE_MAX = 22;
 
+/** Un text (prenume, reacție) care stă mereu cu fața spre cameră. */
+function textSprite(text, inaltime, faraFundal = false) {
+  const cv = document.createElement('canvas');
+  const g = cv.getContext('2d');
+  const font = '600 44px system-ui, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+  g.font = font;
+  const w = Math.ceil(g.measureText(text).width) + 36;
+  cv.width = w;
+  cv.height = 64;
+  g.font = font;
+  if (!faraFundal) {
+    g.fillStyle = '#ffffffe6';
+    g.beginPath();
+    g.roundRect(0, 4, w, 56, 28);
+    g.fill();
+  }
+  g.fillStyle = '#1e293b';
+  g.textAlign = 'center';
+  g.textBaseline = 'middle';
+  g.fillText(text, w / 2, 34);
+  const t = new THREE.CanvasTexture(cv);
+  t.colorSpace = THREE.SRGBColorSpace;
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, depthTest: false }));
+  sp.scale.set((inaltime * w) / 64, inaltime, 1);
+  sp.renderOrder = 5;
+  return sp;
+}
+
 export class Lume {
   /**
    * @param el container (poziționat relativ, umple ecranul)
@@ -314,11 +342,15 @@ export class Lume {
 
   actioneaza(hit) {
     if (!hit || !this.o.editabil) return;
+    let schimbat = null; // pentru jocul în grup: { x, y, z, v }
     if (this.unealta === 'sapa') {
       if (hit.y === 0) return this.mesaj('Stratul de jos nu se sapă. 🪨');
+      const nu = this.o.poateSapa?.(this.i(hit.x, hit.y, hit.z));
+      if (nu) return this.mesaj(nu);
       const v = this.b[this.i(hit.x, hit.y, hit.z)];
       this.b[this.i(hit.x, hit.y, hit.z)] = 0;
       this.inv[v] = (this.inv[v] || 0) + 1;
+      schimbat = { x: hit.x, y: hit.y, z: hit.z, v: 0 };
     } else {
       const v = Number(this.unealta);
       const c = hit.prev;
@@ -328,10 +360,13 @@ export class Lume {
       this.b[this.i(c.x, c.y, c.z)] = v;
       this.inv[v]--;
       if (!this.inv[v]) delete this.inv[v];
+      schimbat = { x: c.x, y: c.y, z: c.z, v };
     }
     this.reconstruieste();
     this.deseneazaBara();
-    this.salveazaCurand();
+    // în grup, fiecare cub pleacă imediat la server (care îl verifică și îl arată tuturor)
+    if (this.o.trimiteCub) this.o.trimiteCub(schimbat);
+    else this.salveazaCurand();
     this.o.laInventar?.(this.cuburi());
   }
   atingeJucator(c) {
@@ -663,6 +698,7 @@ export class Lume {
   }
 
   pas(dt) {
+    this.pasJucatori(dt);
     if (this.mod === 'construieste') {
       const { teta, phi, dist } = this.orb;
       const c = new THREE.Vector3(this.X / 2, 3, this.Z / 2);
@@ -777,6 +813,98 @@ export class Lume {
     const hit = this.o.editabil ? this.raza(this.camera.position, this.raza3, 6 + d) : null;
     this.tinta.visible = !!hit;
     if (hit) this.tinta.position.set(hit.x + 0.5, hit.y + 0.5, hit.z + 0.5);
+  }
+
+  // ---------- 👫 în grup: ceilalți copii și cuburile lor ----------
+  /** Un cub schimbat de altcineva (sau corectat de server). */
+  aplicaCub(i, v) {
+    if (i < 0 || i >= this.b.length || this.b[i] === v) return;
+    this.b[i] = v;
+    this.deRefacut = true; // se redesenează o singură dată pe cadru, oricâte cuburi vin
+  }
+  /** Toată insula, din nou (după o reconectare). */
+  seteazaBlocuri(base64) {
+    this.b = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
+    this.deRefacut = true;
+  }
+  /** Unde e copilul acum (pentru prieteni). */
+  pozitia() {
+    const p = this.p;
+    if (this.mod === 'construieste') {
+      const x = Math.floor(p.x);
+      const z = Math.floor(p.z);
+      return { x: x + 0.5, y: this.varf(x, z) + 1, z: z + 0.5, yaw: p.yaw };
+    }
+    return { x: p.x, y: p.y, z: p.z, yaw: p.yaw };
+  }
+  /** Un prieten intră: avatarul lui, cu prenumele deasupra. */
+  jucator(id, { nume, avatarSVG, emoji } = {}) {
+    if (!this.altii) this.altii = new Map();
+    if (this.altii.has(id)) return;
+    const j = { grup: new THREE.Group(), poz: null, tinta: null };
+    j.grup.visible = false;
+    this.scene.add(j.grup);
+    this.altii.set(id, j);
+    const eticheta = textSprite(nume || '', 0.42);
+    eticheta.position.y = 2.15;
+    j.grup.add(eticheta);
+    if (avatarSVG) {
+      const img = new Image();
+      img.onload = () => {
+        const cv = document.createElement('canvas');
+        cv.width = 240;
+        cv.height = 280;
+        cv.getContext('2d').drawImage(img, 0, 0, 240, 280);
+        const t = new THREE.CanvasTexture(cv);
+        t.colorSpace = THREE.SRGBColorSpace;
+        const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: t }));
+        sp.scale.set(1.6, 1.87, 1);
+        sp.position.y = 0.93;
+        j.grup.add(sp);
+      };
+      img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(avatarSVG)}`;
+    } else {
+      const sp = textSprite(emoji || '🙂', 1.4, true);
+      sp.position.y = 0.8;
+      j.grup.add(sp);
+    }
+  }
+  scoateJucator(id) {
+    const j = this.altii?.get(id);
+    if (!j) return;
+    this.scene.remove(j.grup);
+    this.altii.delete(id);
+  }
+  mutaJucator(id, x, y, z, yaw) {
+    const j = this.altii?.get(id);
+    if (!j) return;
+    j.tinta = { x, y, z, yaw };
+    if (!j.poz) j.poz = { ...j.tinta };
+    j.grup.visible = true;
+  }
+  /** O reacție deasupra prietenului, câteva secunde. */
+  reactieJucator(id, text) {
+    const j = this.altii?.get(id);
+    if (!j) return;
+    if (j.reactie) j.grup.remove(j.reactie);
+    j.reactie = textSprite(text, 0.6);
+    j.reactie.position.y = 2.75;
+    j.grup.add(j.reactie);
+    clearTimeout(j.tReactie);
+    j.tReactie = setTimeout(() => j.reactie && (j.grup.remove(j.reactie), (j.reactie = null)), 3500);
+  }
+  pasJucatori(dt) {
+    if (this.deRefacut) {
+      this.deRefacut = false;
+      this.reconstruieste();
+    }
+    if (!this.altii) return;
+    const k = Math.min(1, dt * 10);
+    for (const j of this.altii.values()) {
+      if (!j.tinta) continue;
+      for (const a of ['x', 'y', 'z']) j.poz[a] += (j.tinta[a] - j.poz[a]) * k;
+      j.grup.position.set(j.poz.x, j.poz.y, j.poz.z);
+    }
   }
 
   marime() {

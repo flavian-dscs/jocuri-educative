@@ -78,11 +78,15 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      abilități (salt dublu, role, scut-umbrelă) deblocate pentru totdeauna, recorduri, 8 abțibilduri, în cufăr.
    - [ ] Etapa 2–4: încă 4 lumi cu „șefi” prietenoși, restul stropitorilor și abilităților, Lada-întrebare,
      costume; joc în doi (co-op); arena „Pictează”.
-3c. [ ] Orașul Isteț și Lumea Cuburilor online cu mai mulți prieteni (cerut de Flavian pe 20 decembrie 2026).
-   Azi: orașul merge online doar cu un prieten; în Lumea Cuburilor sunt doar vizite. Propunerea (până la 4 copii,
-   construit în direct, doar prieteni aprobați de părinți, fără chat):
-   https://claude.ai/artifact/ApYNa9NFCb21rZZSPFSmpP. Așteaptă deciziile lui Flavian (câți copii, cine intră,
-   cuburile musafirilor, ordinea, când începem).
+3c. [x] Orașul Isteț și Lumea Cuburilor online cu mai mulți prieteni (cerut de Flavian pe 20 decembrie 2026).
+   Decizii: până la 20 de copii; cuburile apar imediat la toți; gazda poate trimite pe cineva acasă; intră doar
+   prietenii invitați (aprobați de părinți); fără chat, doar reacții dintr-o listă; cuburile musafirilor rămân pe
+   insula gazdei, ca un cadou; planul Render se mărește la lansare (îl face Flavian).
+   - [x] Lumea Cuburilor împreună (butonul 👫 Împreună pe insula ta) și Orașul Isteț împreună (👫 în bara orașului),
+     publicate în v115. Legătura e în direct (WebSocket), camerele stau în memoria serverului.
+   - [ ] De făcut mai târziu: setarea părintelui „fără joc online”; copiii dintr-o cameră sunt prieteni cu gazda,
+     dar nu neapărat între ei (se văd doar cu prenumele și inițiala).
+   Propunerea: https://claude.ai/artifact/ApYNa9NFCb21rZZSPFSmpP.
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
 5. [ ] Grădina mea + sezonul lunar.
 6. [ ] Desenul meu animat (copilul își alege personajul; după creditele de voce).
