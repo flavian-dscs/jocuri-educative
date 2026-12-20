@@ -327,7 +327,7 @@ router.get('/copii/:id/drum', async (req, res) => {
         if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id), complet: LA.areComplet(a.id), nivel: niveluri.get(a.id) || 0 };
       }
   require('../test-unitate').peDrum(s, d); // 🎓 testul de la finalul fiecărei unități
-  res.json({ ...d, promisiune: Pr.stare(s.id), saptamana: F.tintaSaptamana(s.id), exerseaza: require('../harta-mea').pentruCopil(s, d) });
+  res.json({ ...d, promisiune: Pr.stare(s.id), saptamana: F.tintaSaptamana(s.id), exerseaza: require('../harta-mea').pentruCopil(s, d), stiai: require('../stiai').azi(s) });
 });
 
 router.post('/copii/:id/lectie/:lesson/start', (req, res) => {
@@ -483,6 +483,13 @@ router.get('/copii/:id/harta-mea', (req, res) => res.json(require('../harta-mea'
 router.post('/copii/:id/exerseaza', (req, res) => {
   const s = copilul(req, zonaParinte(req));
   res.json(require('../harta-mea').exerseaza(s, String(req.body?.materie || ''), String(req.body?.unitate || '')));
+});
+// ---------- 💡 „Știai că?” al zilei (Sclipi) ----------
+router.get('/copii/:id/stiai-azi', (req, res) => res.json({ fapt: require('../stiai').azi(copilul(req)) }));
+router.post('/copii/:id/stiai-azi', (req, res) => {
+  const f = require('../stiai').raspunde(copilul(req), String(req.body?.raspuns || ''));
+  if (!f) throw new HttpError(400, 'Răspunsul nu e valid.');
+  res.json({ fapt: f });
 });
 router.get('/copii/:id/trofee', (req, res) => res.json(TS.vitrina(copilul(req).id)));
 // poveștile citite acasă: steluțe, bănuți pentru steluțele noi; poveștile de noapte bună doar se țin minte

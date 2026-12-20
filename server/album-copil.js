@@ -39,7 +39,7 @@ const NUME_CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 
 const CULORI = {
   matematica: '#2563eb', romana: '#dc2626', dezvoltare: '#16a34a', 'limba-moderna': '#7c3aed', engleza: '#7c3aed',
   franceza: '#6d28d9', germana: '#5b21b6', muzica: '#db2777', arte: '#ea580c', 'educatie-fizica': '#0891b2', sport: '#0891b2',
-  stiinte: '#059669', istorie: '#b45309', geografie: '#0e7490', civica: '#4f46e5',
+  stiinte: '#059669', istorie: '#b45309', geografie: '#0e7490', civica: '#4f46e5', stiai: '#d97706',
 };
 // ordinea paginilor după cele din drum (celelalte materii, la sfârșit, în ordinea asta)
 const ORDINE_MATERII = ['stiinte', 'istorie', 'geografie', 'civica', 'engleza', 'franceza', 'germana', 'dezvoltare', 'muzica', 'arte', 'sport'];
@@ -59,7 +59,7 @@ const EMOJI_MATERIE = {
 };
 const hash = (t) => [...String(t)].reduce((a, ch) => (a * 31 + ch.codePointAt(0)) >>> 0, 7);
 function iconLectie(l, subject) {
-  const a = l.animata?.icon || LA.lectie(l.id)?.icon || LA.dupaCatalog(l.id)?.icon;
+  const a = l.animata?.icon || LA.lectie(l.id)?.icon || LA.dupaCatalog(l.id)?.icon || require('./catalog').catalog().stiai[l.id]?.icon;
   if (a) return a;
   const t = TEME.find(([re]) => re.test(l.titlu || ''));
   if (t) return t[1];
@@ -91,7 +91,7 @@ const FARA_ALBUM = new Set(['sport', 'educatie-fizica', 'joc-miscare']);
 function albumClasa(s, grade, terminate = animateTerminate(s.id)) {
   const d = F().drumCopil(s, grade);
   const pagini = d.materii.map((m) => ({
-    subject: m.subject, nume: m.nume,
+    subject: m.subject, nume: m.subject === 'stiai' ? '💡 Colecția curioșilor' : m.nume,
     abtibilduri: m.unitati.flatMap((u) => u.lectii).map((l) => {
       const a = l.animata?.id ? null : LA.dupaCatalog(l.id); // lecția animată legată de lecția din drum: același abțibild
       return { id: l.id, titlu: l.titlu, icon: iconLectie(l, m.subject), anim: a?.id, are: !!l.parcursa || (!!a && terminate.has(a.id)) };
@@ -189,6 +189,14 @@ const JOCURI = [
   ['pictura-10', 'desene', '🖼️', '10 desene', 'ai pictat 10 planșe', (id) => n('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ? AND user_id IS NULL', id), 10],
   ['duel-primul', 'duel', '🤝', 'Primul duel', 'ai jucat primul duel cu un prieten', dueluri, 1],
   ['recap-5', 'recapitulare', '🔁', '5 recapitulări', 'ai făcut 5 recapitulări', (id) => n('SELECT COUNT(*) AS n FROM recap_familie_zi WHERE student_id = ?', id), 5],
+  // 💡 „Știai că?”: abțibildurile sclipitoare (faptul zilei, la 7 zile; lecțiile curiozităților)
+  ['stiai-7', 'stiai', '💡', 'O săptămână de curiozități', 'ai aflat 7 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 7],
+  ['stiai-14', 'stiai', '🔭', 'Două săptămâni de curiozități', 'ai aflat 14 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 14],
+  ['stiai-30', 'stiai', '🌟', 'O lună de curiozități', 'ai aflat 30 de „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 30],
+  ['stiai-60', 'stiai', '🏆', 'Campionul curioșilor', 'ai aflat 60 de „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 60],
+  ['stiai-lectii-4', 'stiai', '🔦', 'Prima unitate de curiozități', 'ai terminat 4 lecții „Știai că?”', (id) => n("SELECT COUNT(*) AS n FROM drum WHERE student_id = ? AND facuta = 1 AND lesson LIKE '%-stiai-%'", id), 4],
+  ['stiai-lectii-12', 'stiai', '🚀', 'Explorator curios', 'ai terminat 12 lecții „Știai că?”', (id) => n("SELECT COUNT(*) AS n FROM drum WHERE student_id = ? AND facuta = 1 AND lesson LIKE '%-stiai-%'", id), 12],
+  ['stiai-lectii-20', 'stiai', '🧠', 'Enciclopedie vie', 'ai terminat 20 de lecții „Știai că?”', (id) => n("SELECT COUNT(*) AS n FROM drum WHERE student_id = ? AND facuta = 1 AND lesson LIKE '%-stiai-%'", id), 20],
   ['recap-20', 'recapitulare', '🧠', '20 de recapitulări', 'ai făcut 20 de recapitulări', (id) => n('SELECT COUNT(*) AS n FROM recap_familie_zi WHERE student_id = ?', id), 20],
 ].map(([cheie, grup, icon, nume, descriere, cate, prag]) => ({ cheie, grup, icon, nume, descriere, cate, prag }));
 const JOC = new Map(JOCURI.map((x) => [x.cheie, x]));
@@ -217,6 +225,7 @@ function verificaJocuri(studentId, grupuri = null) {
 const RUTE = {
   meserii: ['meserii'], traseu: ['traseu'], 'trasee-mele': ['traseu', 'trasee-mele'], lume: ['lume'], animale: ['animale'],
   magazin: ['magazin'], desene: ['desene'], duel: ['duel'], 'duel-live': ['duel'], recapitulare: ['recapitulare'],
+  'stiai-azi': ['stiai'], lectie: ['stiai'],
 };
 const grupRuta = (cale) => RUTE[String(cale || '').split('/').filter(Boolean)[0]] || null;
 

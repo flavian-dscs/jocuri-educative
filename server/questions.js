@@ -20,6 +20,7 @@ const SUBJECTS = {
   ecologie: 'Educație ecologică',
   online: 'Siguranță online',
   cultura: 'Cultură generală',
+  stiai: 'Știai că?',
   sah: 'Șah',
   traditii: 'Tradiții românești',
   sport: 'Sport și olimpism',

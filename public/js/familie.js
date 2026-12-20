@@ -7,10 +7,11 @@ import { atelierEcran } from './atelier-familie.js';
 import * as Kooli from './kooli.js';
 import { raftPovesti, noapteBunaParinte, noapteEcran, noapteBlocata } from './povesti-familie.js';
 import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
+import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
 
 const app = document.getElementById('app');
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
-const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'vizual', 'intrebari', 'raport', 'joc'];
+const SCRIPTURI = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'lectii-stiai', 'lectii-stiai-0', 'lectii-stiai-1', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'vizual', 'intrebari', 'raport', 'joc'];
 let EU = null; // răspunsul de la /eu
 const PRAG = 8; // răspunsuri corecte din 10 ca să deschidă lecția următoare (la fel ca pe server)
 let materieAleasa = {}; // pe copil: ultima materie deschisă
@@ -4269,6 +4270,7 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
     mesaj || null,
     d.promisiune && !d.offline ? promisiuneCopil(c, d.promisiune) : null,
     d.exerseaza && !d.offline ? cardExerseaza(c, d) : null,
+    d.stiai && !d.offline ? cardStiaiAzi(c, d.stiai, { api, laMaterie: d.materii.some((m) => m.subject === 'stiai') ? () => ((materieAleasa[c.id] = 'stiai'), acasa(c)) : null }) : null,
     bannerConcurs(c),
     jocuriCard(c),
     cardRecapitulare(c, d),
@@ -4647,9 +4649,13 @@ async function lectie(c, l, m, nivel = null, reia = null) {
   const opt = { scrie: true, lauda: true, greseli: st.greseli || [] };
   // C3: a doua încercare: direct la întrebări, un set nou cu mai multe întrebări de tipul celor greșite
   if (reia) return intrebari(`🔁 ${l.titlu}`, genereazaReluare(l.id, reia.gresite || [], nivel), trimite, () => acasa(c), c, opt);
+  const ic = { romana: '📖', stiai: '💡' }[m.subject] || '🔢';
+  // 💡 „Știai că?”: întâi cele 5 curiozități, arătate și citite de Sclipi, apoi întrebările
+  const stiai = m.subject === 'stiai' ? window.STIAI?.lectii?.[l.id] : null;
+  if (stiai?.fapte?.length) return fapteLectie(c, l, stiai, { pagina, inapoi: () => acasa(c), gata: start });
   paginaCentrata(card(
     h('div', { class: 'f-intro' },
-      h('div', { class: 'ic' }, m.subject === 'romana' ? '📖' : '🔢'),
+      h('div', { class: 'ic' }, ic),
       h('p', { class: 'f-sub' }, L?.unitate || ''),
       h('h1', {}, l.titlu),
       h('p', { class: 'f-sub' }, `10 întrebări · ai nevoie de ${PRAG} răspunsuri bune din 10 ca să deschizi lecția următoare`),
@@ -4657,7 +4663,7 @@ async function lectie(c, l, m, nivel = null, reia = null) {
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: start }, '▶ Începe'), h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))),
   ));
   function start() {
-    intrebari(`${m.subject === 'romana' ? '📖' : '🔢'} ${l.titlu}`, genereaza([l.id], 10, Math.random, nivel), trimite, () => acasa(c), c, opt);
+    intrebari(`${ic} ${l.titlu}`, genereaza([l.id], 10, Math.random, nivel), trimite, () => acasa(c), c, opt);
   }
   async function trimite(raspunsuri, sec, info) {
     paginaCentrata(card(h('p', { class: 'f-centru' }, 'Se salvează…')));

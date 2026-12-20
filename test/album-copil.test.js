@@ -127,7 +127,7 @@ test('albumul lecțiilor, pe clase, și abțibildurile din jocuri', async () => 
 
     // ---------- jocuri: o singură dată, la prag ----------
     d = (await p('GET', `/copii/${ana.id}/abtibilduri`)).body;
-    assert.ok(d.jocuri.total >= 15 && d.jocuri.total <= 25);
+    assert.ok(d.jocuri.total >= 15 && d.jocuri.total <= 35);
     assert.equal(d.jocuri.castigate, 0);
     assert.ok(d.colectii.pages.length, 'colecțiile tematice rămân');
     run('UPDATE students SET ou_caldura = 9, coins = 100 WHERE id = ?', ana.id);
