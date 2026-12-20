@@ -14,6 +14,7 @@ import { sunet, confetti } from './sunete.js';
 import { rostire, pronunta, textAfisat, variantaRostita, randRostit, grupeCate5 } from './lectii-animate/comun.mjs';
 import { LISTA, COMPLETE } from './lectii-animate/index.mjs';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
+import { puneEmotie, DIN_POZA, preincarca, areEmotie, srcEmotie, colegul, incarcaEmotii, kooliDupaVoce } from './emotii.js';
 import { numeMaterie } from './materii-nume.js';
 import { fundalMaterie, FUNDAL_PAJISTE } from './fundaluri-lectii.js';
 import { tastaturaNumere, raspunsNumeric, normalizeaza } from './tastatura-numere.js';
@@ -327,6 +328,25 @@ export async function porneste() {
   pers.append(avatarEl);
   scena.append(profesor, pers);
   const PERS = { B: profesor, C: pers };
+  // Emoțiile animate: profesorul (mascota materiei) și colegul (Dede / Ailra), unde le avem desenate;
+  // altfel rămân imaginea și avatarul de acum, cu mișcările lor.
+  await incarcaEmotii();
+  preincarca(LECTIE.mascota);
+  const colegImg = $('img', { class: 'coleg-emotie', alt: '', draggable: 'false' });
+  pers.append(colegImg);
+  function emotie(cine, stare) {
+    if (cine === 'B') {
+      const img = profesor.querySelector('img');
+      profesor.classList.toggle('cu-emotie', puneEmotie(img, LECTIE.mascota, stare));
+      profesor.classList.toggle('umbra-proprie', img.src.includes('/emotii/')); // animațiile au umbra lor
+      return;
+    }
+    const nume = colegul(copil.gen);
+    const anim = !!stare && areEmotie(nume, stare);
+    if (anim && !colegImg.src.endsWith(srcEmotie(nume, stare))) colegImg.src = srcEmotie(nume, stare);
+    pers.classList.toggle('cu-emotie', anim);
+    pers.classList.toggle('umbra-proprie', anim);
+  }
 
   const balon = { B: $('div', { class: 'balon b-profesor' }), C: $('div', { class: 'balon b-copil' }) };
   scena.append(balon.B, balon.C);
@@ -448,14 +468,17 @@ export async function porneste() {
   let laIntrebare = false;
   let indiciu = null; // la exerciții: () => textul indiciului
   let kooliASpusIndemnul = false;
+  // Kooli băiat sau fată, după vocea aleasă de copil în aplicație
+  const KOOLI = kooliDupaVoce(INFO?.copil?.kooli_voce || (copil.gen === 'F' ? 'F' : 'M'));
   const kooliAudio = typeof Audio === 'function' ? new Audio() : null;
   const kooliBula = $('span', { class: 'bula' });
-  const kooliEl = PREDARE ? null : $('button', { class: 'kooli-lectie ascuns', title: 'Kooli: mai ascultăm o dată', onclick: () => ajutorKooli() }, $('img', { src: '/img/mascote/kooli-512.webp', alt: 'Kooli' }), kooliBula);
+  const kooliEl = PREDARE ? null : $('button', { class: 'kooli-lectie ascuns', title: 'Kooli: mai ascultăm o dată', onclick: () => ajutorKooli() }, $('img', { src: srcMascota(KOOLI, true), alt: 'Kooli' }), kooliBula);
   if (kooliEl) scena.append(kooliEl);
   const stareKooli = (cls, text) => {
     if (!kooliEl) return;
     kooliEl.classList.remove('intreaba', 'reia', 'vorbeste');
     if (cls) kooliEl.classList.add(cls);
+    kooliEl.classList.toggle('cu-emotie', puneEmotie(kooliEl.querySelector('img'), KOOLI, { intreaba: 'curios', vorbeste: 'ganditor', reia: 'curios' }[cls] || null));
     kooliBula.textContent = text || '';
   };
   // vocea lui Kooli (aceeași ca în aplicație); fără ea, înregistrarea din lecție sau doar textul
@@ -531,6 +554,8 @@ export async function porneste() {
     for (const b of Object.values(balon)) b.classList.remove('vizibil');
     intrebare.classList.remove('vizibil');
     for (const p of Object.values(PERS)) p.classList.remove('vorbeste', 'arata', 'saluta', 'gandeste', 'bucuros');
+    emotie('B', null);
+    emotie('C', null);
   }
   async function vorbeste(cine, sablon, poza, tok) {
     const nume = cine === 'B' ? PROFESOR.nume : copil.nume || 'Eu';
@@ -540,6 +565,7 @@ export async function porneste() {
     PERS[cine].classList.remove('arata', 'saluta', 'gandeste', 'bucuros');
     void PERS[cine].offsetWidth;
     if (poza) PERS[cine].classList.add(poza);
+    emotie(cine, DIN_POZA[poza] || null);
     await spune(rostire(sablon, genRostire(cine)), cine, () => PERS[cine].classList.add('vorbeste'), copil.gen);
     PERS[cine].classList.remove('vorbeste');
     if (tok === rulare) await somn(450);
@@ -567,6 +593,8 @@ export async function porneste() {
     balon.B.classList.remove('vizibil');
     balon.C.classList.remove('vizibil');
     pers.classList.add('gandeste');
+    emotie('B', 'curios');
+    emotie('C', 'ganditor');
     laIntrebare = true;
     stareKooli('intreaba', 'Nu ești sigur? Atinge-mă și mai ascultăm o dată! 👂');
     const ales = await new Promise((alege) => {
@@ -604,7 +632,10 @@ export async function porneste() {
     if (ok) scor.lectie++;
     pers.classList.remove('gandeste');
     pers.classList.add(ok ? 'bucuros' : 'gandeste');
-    await somn(900);
+    // Tristețea apare doar aici: copilul a greșit la o întrebare din lecție (profesorul și colegul).
+    emotie('B', ok ? 'fericit' : 'trist');
+    emotie('C', ok ? 'fericit' : 'trist');
+    await somn(ok ? 900 : 1700);
     intrebare.classList.remove('vizibil');
     await vorbeste('B', ok ? bine : rau, ok ? 'bucuros' : 'arata', tok);
   }
@@ -1088,6 +1119,8 @@ export async function porneste() {
     indiciu = null;
     stareKooli('', '');
     kooliEl?.classList.add('ascuns');
+    emotie('B', 'fericit');
+    emotie('C', 'fericit');
     if (PREDARE) return finalPredare();
     uitaLocul(); // lecția s-a terminat: data viitoare începe de la capăt
     const a2 = !!fapte?.a2;

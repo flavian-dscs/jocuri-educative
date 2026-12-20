@@ -646,7 +646,7 @@ router.get('/copii/:id/lectie-animata', async (req, res) => {
   await LA.incarca();
   // lecțiile cu două variante: ce nivel a terminat copilul (1 = De bază, 2 = Completă)
   const niveluri = Object.fromEntries(F.niveluriAnimate(s.id));
-  res.json({ copil: { id: s.id, first_name: s.first_name, gender: s.gender, level: withProgress(s).level, grade: F.gradeOf(s) }, ramas: F.ramas(s.id), promisiune: Pr.stare(s.id), niveluri });
+  res.json({ copil: { id: s.id, first_name: s.first_name, gender: s.gender, level: withProgress(s).level, grade: F.gradeOf(s), kooli_voce: require('../kooli').voceCopil(s.id, s.gender) }, ramas: F.ramas(s.id), promisiune: Pr.stare(s.id), niveluri });
 });
 router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
   const s = copilul(req);

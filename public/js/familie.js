@@ -10,6 +10,7 @@ import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
 import { muzeuEcran } from './muzeu.js';
 import { imgMascota } from './mascote.js';
+import { imgEmotie, arataEmotie } from './emotii.js';
 
 const app = document.getElementById('app');
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
@@ -2267,7 +2268,7 @@ async function joacaEcran(c, materie) {
         h('button', { class: 'f-joaca-opt singur', onclick: () => alegeJoc(c) }, h('span', { class: 'ic' }, '🎯'), h('b', {}, 'Singur'), h('small', {}, 'Alegi jocul: întrebări, Mina, traseu sau magazin')),
         h('button', { class: 'f-joaca-opt prieten', onclick: () => comunitate(c, 'prieteni') }, h('span', { class: 'ic' }, '⚔️'), h('b', {}, 'Cu un prieten'), h('small', {}, 'Duel sau joc online, fiecare pe telefonul lui')),
         h('button', { class: 'f-joaca-opt familie', onclick: () => joacaCuCine(c) }, h('span', { class: 'ic' }, '👪'), h('b', {}, 'Cu familia'), h('small', {}, 'Mama, tata, fratele, sora sau bunicii – pe rând, pe același telefon')),
-        h('button', { class: 'f-joaca-opt kooli', onclick: () => joacaKooliNivel(c) }, h('img', { class: 'ic-kooli', src: KOOLI_POZA, alt: '' }), h('b', {}, 'Cu Kooli'), h('small', {}, 'Fiecare în ritmul lui sau cursă: alegi tu!'))),
+        h('button', { class: 'f-joaca-opt kooli', onclick: () => joacaKooliNivel(c) }, h('img', { class: 'ic-kooli', src: Kooli.pozaKooli(), alt: '' }), h('b', {}, 'Cu Kooli'), h('small', {}, 'Fiecare în ritmul lui sau cursă: alegi tu!'))),
     ),
     card(h('p', { class: 'f-mic' }, 'Din ce să fie întrebările?'), alegeri),
     Kooli.colt(c, 'acasa'),
@@ -2788,7 +2789,6 @@ function arataInvitatiaLaJoc(c, inv, dif = 0) {
 //  - 🐢 „Fiecare în ritmul lui” (implicit): copilul alege primul, apoi Kooli își spune răspunsul; fiecare răspuns corect e un punct;
 //  - ⚡ „Cursă”: cine răspunde corect primul ia punctul; Kooli răspunde după timpii nivelului, cu bară de timp.
 // Kooli greșește uneori, după nivelul ales. Copiilor care nu citesc încă, Kooli le citește întâi întrebarea.
-const KOOLI_POZA = '/img/mascote/kooli-512.webp';
 const KOOLI_NIVELE = [
   { id: 'usor', ic: '🐣', nume: 'Kooli începător', desc: 'Mai greșește și el', corect: 0.6, sec: [10, 15] },
   { id: 'mediu', ic: '🦊', nume: 'Kooli isteț', desc: 'Atent, greșește mai rar', corect: 0.75, sec: [7, 11] },
@@ -2831,7 +2831,7 @@ function joacaKooliNivel(c) {
       // copilul fără cronometru poate alege și cursa; doar îi spunem blând ce e mai ușor
       faraTimp(c) ? h('p', { class: 'f-mic f-centru' }, 'Fără grabă e mai ușor de gândit 🙂') : null),
     card(
-      h('div', { class: 'f-kooli-intro' }, h('img', { src: KOOLI_POZA, alt: 'Kooli' }), h('p', {}, cursa
+      h('div', { class: 'f-kooli-intro' }, h('img', { src: Kooli.pozaKooli(), alt: 'Kooli' }), h('p', {}, cursa
         ? `Hai, ${c.first_name}, să vedem cine e mai rapid! Răspundem amândoi la aceleași ${KOOLI_N} întrebări. Dacă răspunzi corect înaintea mea, punctul e al tău!`
         : `Hai, ${c.first_name}, să ne jucăm! Răspundem amândoi la aceleași ${KOOLI_N} întrebări. Tu alegi primul, fără grabă, apoi spun și eu. Fiecare răspuns corect e un punct!`)),
       h('div', { class: 'f-joaca' }, KOOLI_NIVELE.map((n) => h('button', { class: `f-joaca-opt kooli-${n.id} ${n === recomandat ? 'recomandat' : ''}`, onclick: () => joacaCuKooli(c, n) },
@@ -2872,10 +2872,13 @@ async function joacaCuKooli(c, niv) {
     const tabela = h('div', { class: 'f-joaca-tabela' },
       h('div', { class: 'jucator' }, avatar(c, 36), h('span', { class: 'cine' }, c.first_name), h('b', {}, scor[0])),
       h('div', { class: 'vs' }, `${i + 1}/${d.intrebari.length}`),
-      h('div', { class: 'jucator' }, h('img', { class: 'f-joaca-kooli', src: KOOLI_POZA, alt: '' }), h('span', { class: 'cine' }, 'Kooli'), h('b', {}, scor[1])));
-    const gand = h('div', { class: 'f-kooli-gand' }, h('img', { src: KOOLI_POZA, alt: '' }), h('span', {}, citimNoi ? '👂 Ascultă întrebarea…' : ['Mă gândesc', h('i', { class: 'puncte' }, '...')]));
+      h('div', { class: 'jucator' }, h('img', { class: 'f-joaca-kooli', src: Kooli.pozaKooli(), alt: '' }), h('span', { class: 'cine' }, 'Kooli'), h('b', {}, scor[1])));
+    const gand = h('div', { class: 'f-kooli-gand' }, h('img', { src: Kooli.pozaKooli(), alt: '' }), h('span', {}, citimNoi ? '👂 Ascultă întrebarea…' : ['Mă gândesc', h('i', { class: 'puncte' }, '...')]));
+    // Kooli își arată emoția: se gândește, se bucură de punct, te aplaudă când câștigi (în joc nu e niciodată trist)
+    const EMOTIE_JOC = { '': 'ganditor', castiga: 'fericit', gresit: 'curios', pierde: 'bravo' };
     const kooliZice = (text, fel = '') => {
       gand.className = `f-kooli-gand ${fel}`;
+      arataEmotie(gand.firstChild, Kooli.personajKooli(c), EMOTIE_JOC[fel] ?? null, { mare: false });
       gand.lastChild.replaceChildren(...[].concat(text)); // text sau listă (text + puncte animate)
     };
     const punct = (k) => {
@@ -3016,7 +3019,7 @@ function joacaKooliFinal(c, niv, scor, d, cursa = false) {
       ? ['🤖', 'Kooli a câștigat de data asta!', 'Mai încearcă: cu fiecare joc știi tot mai multe! 💪']
       : ['🤝', 'Egalitate!', 'Sunteți la fel de buni! Cine câștigă revanșa?'];
   pagina(card(
-    h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, ic), h('h1', {}, titlu), h('p', { class: 'f-sub' }, sub),
+    h('div', { class: 'f-intro' }, h('div', { class: 'ic f-kooli-final' }, imgEmotie(Kooli.personajKooli(c), castiga === 0 ? 'bravo' : 'fericit', 140), h('span', {}, ic)), h('h1', {}, titlu), h('p', { class: 'f-sub' }, sub),
       h('div', { class: 'f-scor' }, h('span', {}, c.first_name, h('b', {}, a)), h('span', {}, 'puncte'), h('span', {}, 'Kooli', h('b', {}, b)))),
     comoaraFinal(c, d, a),
     h('div', { class: 'f-rand-btn' },
@@ -3134,7 +3137,7 @@ function descoperireNoua(c) {
 }
 
 // 📚 Povești și ✍️ Scriem (module separate; aici doar le dăm uneltele aplicației)
-const ctxPovesti = (c) => ({ pagina, card, api, inapoi: () => acasa(c), voceKooli: Kooli.voceKooli, confetti: confettiSimplu, kooliPoza: KOOLI_POZA });
+const ctxPovesti = (c) => ({ pagina, card, api, inapoi: () => acasa(c), voceKooli: Kooli.voceKooli, confetti: confettiSimplu, kooliPoza: Kooli.pozaKooli(c) });
 const povestiEcran = (c) => (Kooli.cititor?.opreste?.(), raftPovesti(c, ctxPovesti(c)));
 /** Uneltele ecranului de noapte bună (pornit de părinte, ieșire cu PIN). */
 const ctxNoapte = () => ({
@@ -4389,12 +4392,14 @@ function oraRostita(t) {
   const ora = `ora ${ORE_CUVINTE[hh % 12]}`;
   return mm === 0 ? ora : mm === 30 ? `${ora} și jumătate` : mm === 15 ? `${ora} și un sfert` : `${ora} și ${mm} de minute`;
 }
+const kooliDoarme = (c) => imgEmotie(Kooli.personajKooli(c), 'doarme', 150);
+
 function ecranNoapte(c) {
   const n = c.noapte;
   const ramase = Math.max(0, (n.max_povesti ?? 0) - (n.povesti ?? 0));
   const stele = h('div', { class: 'f-noapte-stele', 'aria-hidden': 'true' }, ...Array.from({ length: 14 }, (_, i) => h('span', { style: { left: `${(i * 37) % 100}%`, top: `${(i * 23) % 22}%`, animationDelay: `${(i % 5) * 0.6}s` } }, i % 3 ? '✦' : '⭐')));
   pagina(h('div', { class: 'f-noapte' }, stele,
-    h('div', { class: 'f-noapte-kooli' }, imgMascota('kooli', 150), h('span', { class: 'zzz' }, 'Z', h('small', {}, 'z'), h('small', {}, 'z'))),
+    h('div', { class: 'f-noapte-kooli' }, kooliDoarme(c), h('span', { class: 'zzz' }, 'Z', h('small', {}, 'z'), h('small', {}, 'z'))),
     h('h1', {}, `Noapte bună, ${c.first_name}! 🌙`),
     h('p', {}, `E ora de culcare. Și eu mă duc la somn! Ne vedem mâine dimineață, de la ora ${oraScrisa(n.trezire)}.`),
     ramase > 0
@@ -4647,7 +4652,8 @@ async function kooliGandeste(c, munca, { ce = 'lecția' } = {}) {
   const text = h('div', { class: 'kg-text' }, pune(ordine[0]));
   const bec = h('div', { class: 'kg-bec' }, '💡');
   const nor = h('div', { class: 'kg-nor' }, h('span', { class: 'kg-roata mare' }, '⚙️'), h('span', { class: 'kg-roata mica' }, '⚙️'), h('span', { class: 'kg-roata mini' }, '⚙️'), bec);
-  const img = h('img', { src: '/img/mascote/kooli-512.webp', alt: 'Kooli' });
+  // Kooli se gândește (animat, unde avem desenul)
+  const img = arataEmotie(h('img', { src: Kooli.pozaKooli(c), alt: 'Kooli' }), Kooli.personajKooli(c), 'ganditor');
   const cap = h('button', { class: 'kg-cap', type: 'button', 'aria-label': 'Kooli', onclick: () => {
     cap.classList.remove('sare');
     void cap.offsetWidth;

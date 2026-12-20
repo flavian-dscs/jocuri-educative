@@ -6,7 +6,7 @@ export const MASCOTA = {
   civica: 'bali', dezvoltare: 'inimi', siguranta: 'trusi', cultura: 'bufi', traditii: 'hori', stiai: 'sclipi',
 };
 export const NUME_MASCOTA = {
-  kooli: 'Kooli', cifo: 'Cifo', bipo: 'Bipo', feni: 'Feni', labo: 'Labo', clepsi: 'Clepsi', globi: 'Globi', noti: 'Noti', penso: 'Penso', semi: 'Semi',
+  kooli: 'Kooli', koolif: 'Kooli', cifo: 'Cifo', bipo: 'Bipo', feni: 'Feni', labo: 'Labo', clepsi: 'Clepsi', globi: 'Globi', noti: 'Noti', penso: 'Penso', semi: 'Semi',
   banu: 'Banu', frunzi: 'Frunzi', iepu: 'Iepu', pioni: 'Pioni', scutu: 'Scutu', bali: 'Bali', inimi: 'Inimi', trusi: 'Trusi', bufi: 'Bufi', hori: 'Hori', sclipi: 'Sclipi',
 };
 export const mascotaMaterie = (s) => MASCOTA[s] || 'kooli';
