@@ -6,10 +6,11 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 
 Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „în așteptare” depinde de el.
 
-**În lucru acum**
-1. [ ] Traseul, Mina și Magazinul în doi (cu Kooli, cu familia, cu un prieten online). Design aprobat: Traseu = cursă
-   (Kooli umbră / familia pe rând +5 s la greșeală / online deodată); Mina = săpăm împreună până la aur;
-   Magazin = familia joc de rol (părintele e clientul), Kooli / online = două magazine, cine servește corect mai mulți în 3 min.
+**Gata (de publicat pe live)**
+1. [x] Traseul, Mina și Magazinul în doi (cu Kooli, cu familia, cu un prieten online): Traseu = cursă (Kooli pe traseu /
+   familia pe rând cu „umbra” copilului / online deodată); Mina = săpăm împreună până la comoară (pe rând cu Kooli, care
+   cere ajutor când greșește; pe rând cu familia; online deodată); Magazin = familia joc de rol (unul cumpără, celălalt
+   vinde, copilul verifică restul primit), Kooli / online = două magazine, aceiași clienți, cine servește corect mai mulți în 3 min.
 
 **Urmează (ordinea confirmată)**
 2. [ ] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
