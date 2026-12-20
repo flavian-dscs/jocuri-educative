@@ -45,7 +45,7 @@ test('jocurile clasei acasă: catalog, rezultat, joc online între prieteni', as
     assert.equal((await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'x-si-0' })).status, 400, 'încă nu sunt prieteni');
     const pm = (await p('GET', '/prieteni')).body.copii;
     await p('POST', '/prieteni/cerere', { copil: alin.id, cod: pm.find((c) => c.id === ioana.id).cod });
-    assert.equal((await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'statuile' })).status, 400, 'doar jocurile care merg online');
+    assert.equal((await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'nu-exista' })).status, 400, 'doar jocurile din catalog');
 
     const inv = await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'x-si-0' });
     assert.equal(inv.status, 201);
@@ -95,6 +95,15 @@ test('jocurile clasei acasă: catalog, rezultat, joc online între prieteni', as
     assert.equal(one('SELECT stare FROM jocuri_online WHERE id = ?', a2).stare, 'anulat');
     await p('POST', `/copii/${ioana.id}/joc-online/${a3}/refuz`);
     assert.equal((await p('GET', `/copii/${alin.id}/joc-online/${a3}`)).body.stare, 'refuzat');
+
+    // ieșirea de pe ecranul cu rezultatul: celălalt află că nu mai vine revanșa
+    const a4 = (await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'x-si-0' })).body.id;
+    await p('POST', `/copii/${ioana.id}/joc-online/${a4}/accept`);
+    await p('POST', `/copii/${alin.id}/joc-online/${a4}/rezultat`, { castigator: 'left', scor: { left: 3, right: 1 } });
+    await p('POST', `/copii/${ioana.id}/joc-online/${a4}/iesire`);
+    const st4 = (await p('GET', `/copii/${alin.id}/joc-online/${a4}`)).body;
+    assert.equal(st4.stare, 'abandonat');
+    assert.equal(one('SELECT castigator FROM jocuri_online WHERE id = ?', a4).castigator, alin.id, 'rezultatul rundei rămâne');
   } finally {
     server.close();
   }

@@ -86,10 +86,18 @@ const ACASA = {
   'nu-te-supara-frate': ['kooli', 'familie', 'online'],
   vapoare: ['kooli', 'familie', 'online'],
   'matematica-aventurilor': TOATE,
+  'tari-orase': TOATE,
+  'atelierul-logicii': TOATE,
+  'pictorii-isteti': TOATE,
+  'tara-tara': ['kooli', 'familie', 'online'], // duel: cine răspunde primul
+  statuile: TOATE,
+  'escape-classroom': TOATE, // cu Kooli, familia sau prietenul: în echipă
 };
 // doar pentru testele jocurilor în lucru: JOCURI_ONLINE_TEST=sotron,fazan le face jucabile în toate modurile
 if (process.env.JOCURI_ONLINE_TEST) for (const id of process.env.JOCURI_ONLINE_TEST.split(',')) ACASA[id.trim()] ||= TOATE;
-for (const g of GAMES) if (ACASA[g.id]) g.acasa = ACASA[g.id];
+// jocurile care acasă au altă pagină (Țară, țară e un pachet compilat la școală; acasă, pe motorul comun)
+const URL_ACASA = { 'tara-tara': '/games/tara-tara/acasa.html' };
+for (const g of GAMES) if (ACASA[g.id]) (g.acasa = ACASA[g.id]), (g.urlAcasa = URL_ACASA[g.id] || g.url.replace(/#.*$/, ''));
 
 const getGame = (id) => GAMES.find((g) => g.id === id) || null;
 

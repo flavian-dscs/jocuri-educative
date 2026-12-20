@@ -20,6 +20,28 @@
   .picturi-finale img { width: min(34vh, 38vw); border-radius: 12px; border: 8px solid #fff; box-shadow: 0 4px 18px rgba(60,40,20,.25); background: #fff; }
   .picturi-finale figure.castig img { border-color: #ffd23f; width: min(44vh, 44vw); }
   .picturi-finale figcaption small { display: block; font-weight: 700; color: #667085; }
+  .gata-mesaj { text-align: center; font-size: clamp(1.2rem, 4vmin, 2.4rem); font-weight: 900; }
+  .gata-mesaj .astept { font-size: .55em; color: var(--muted); margin-top: 6px; }
+  /* acasă: singur = o singură planșă, pe tot ecranul; cu Kooli / online = planșa celuilalt mai mică */
+  .meci.impartit.singur { grid-template-columns: minmax(0, 1fr); }
+  .meci.impartit.singur > .jumatate.left { border-right: 0; }
+  .meci.impartit.singur .parte { max-width: 900px; width: 100%; align-self: center; }
+  .meci.impartit.oglinda.eu-left { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .meci.impartit.oglinda.eu-right { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  @media (max-width: 700px) {
+    .meci.impartit.singur .sevalet .acuarela-plansa { width: min(100%, 34vh); }
+    .meci.impartit.oglinda.eu-left, .meci.impartit.oglinda.eu-right { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+    .meci.impartit.oglinda > .jumatate.departe { order: -1; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; padding: 6px 10px; gap: 4px 10px; border-right: 0; border-bottom: 3px solid #fff; }
+    .meci.impartit.oglinda > .jumatate.left:not(.departe) { border-right: 0; }
+    .meci.impartit.oglinda > .jumatate:not(.departe) .sevalet .acuarela-plansa { width: min(100%, 30vh); }
+    .jumatate.departe .sevalet { grid-row: 1 / span 2; }
+    .jumatate.departe .sevalet .acuarela-plansa { width: 84px; border-width: 3px; }
+    .jumatate.departe .urmeaza, .jumatate.departe .eticheta .desen { display: none; }
+    .jumatate.departe .eticheta { font-size: .95rem; justify-content: flex-start; }
+    .jumatate.departe .parte { flex: 0 0 auto; }
+    .jumatate.departe .intrebare > :not(.cine-raspunde), .jumatate.departe .gata-mesaj .astept { display: none; }
+    .jumatate.departe .gata-mesaj { font-size: 1rem; }
+  }
 </style>
 
 <script src="/js/emoji-rezerva.js" defer></script>
@@ -59,6 +81,71 @@
 <script>
 (() => {
   const { el } = Joc;
+
+  // ---------- acasă: singur, cu Kooli, online ----------
+  const ID = 'pictorii-isteti';
+  /** „8 încercări”, „20 de încercări”, „1 încercare”. */
+  const cate = (n, sg, pl) => (n === 1 ? `1 ${sg}` : n % 100 >= 20 || (n && n % 100 === 0) ? `${n} de ${pl}` : `${n} ${pl}`);
+  /** Acasă: singur = doar jumătatea ta, pe tot ecranul; cu Kooli / online = jumătatea celuilalt e mai mică, doar de privit. */
+  function aranjeaza(ctx) {
+    if (ctx.solo) ctx.zona.classList.add('singur');
+    else if (ctx.acasa && ctx.esteLocal('left') !== ctx.esteLocal('right')) ctx.zona.classList.add('oglinda', `eu-${ctx.esteLocal('left') ? 'left' : 'right'}`);
+  }
+  const clasaJumatate = (ctx, side) => `jumatate ${side}${ctx.esteLocal(side) ? '' : ctx.esteBot(side) ? ' la-kooli departe' : ' la-distanta departe'}`;
+  /** Recordul copilului la jocul de singur (pe acest dispozitiv). */
+  function record(ctx, cheie, val, maiBun) {
+    const k = `jocuri:record:${ID}:${ctx.stanga.nume}:${cheie}`;
+    let vechi = null;
+    try {
+      vechi = JSON.parse(localStorage.getItem(k));
+    } catch {}
+    if (typeof vechi !== 'number') vechi = null;
+    const nou = vechi == null || maiBun(val, vechi);
+    if (nou)
+      try {
+        localStorage.setItem(k, JSON.stringify(val));
+      } catch {}
+    return { nou, vechi };
+  }
+  /**
+   * Online: cine a ajuns primul la țintă? Hotărăște telefonul din stânga (cel care a invitat), în ordinea în care
+   * află: propriul final sau mesajul „gata” sosit de pe celălalt telefon. Apoi fiecare telefon își trimite scorul,
+   * ca amândouă să arate același rezultat.
+   */
+  function sosireOnline(ctx, { stare, opreste, incheie }) {
+    let castigator = null;
+    let eu = null;
+    let trimis = false;
+    function hotaraste(w) {
+      if (castigator) return;
+      castigator = w;
+      opreste();
+      eu = stare();
+      ctx.trimite('final', { w, st: eu });
+    }
+    if (ctx.eu === 'left') {
+      ctx.asculta('gata', () => hotaraste('right'));
+      ctx.asculta('scor', (st) => castigator && incheie(castigator, { left: eu, right: st }));
+    } else {
+      ctx.asculta('final', ({ w, st }) => {
+        opreste();
+        const al = stare();
+        ctx.trimite('scor', al);
+        incheie(w, { left: st, right: al });
+      });
+    }
+    return {
+      /** Jucătorul acestui telefon a ajuns la țintă. */
+      amTerminat() {
+        if (ctx.eu === 'left') return hotaraste('left');
+        if (trimis) return;
+        trimis = true;
+        opreste();
+        ctx.trimite('gata', {});
+      },
+    };
+  }
+
   Joc.porneste({
     id: 'pictorii-isteti',
     titlu: 'Pictorii isteți',
@@ -71,14 +158,45 @@
       'Răspuns greșit: planșa se clatină și aștepți puțin până la următoarea întrebare.',
       'Câștigă cine termină primul tot desenul. Dacă jucați pe timp, câștigă cine are mai multe bucăți pictate.',
     ],
+    descriereAcasa: {
+      singur: 'Fiecare răspuns corect pictează o bucată din desen, cu acuarele. Termină tabloul și pune-l în galerie!',
+    },
+    reguliAcasa: {
+      singur: [
+        'Pictezi un desen cu acuarele, bucată cu bucată.',
+        'Răspuns corect: pensula pictează următoarea bucată.',
+        'Răspuns greșit: planșa se clatină și primești altă întrebare.',
+        'Nu te grăbește nimeni! Încearcă să termini tabloul din cât mai puține încercări.',
+      ],
+      kooli: [
+        'Tu și Kooli pictați același desen, fiecare pe planșa lui.',
+        'Răspuns corect: pensula pictează următoarea bucată din desen.',
+        'Kooli răspunde singur la întrebările lui, dar mai greșește și el!',
+        'Câștigă cine termină primul tot desenul.',
+      ],
+      online: [
+        'Tu și prietenul tău pictați același desen, fiecare pe telefonul lui.',
+        'Răspuns corect: pensula pictează următoarea bucată din desen.',
+        'Vezi și planșa prietenului cum se umple de culoare!',
+        'Câștigă cine termină primul tot desenul.',
+      ],
+      familie: [
+        'Amândoi pictați același desen, fiecare pe planșa lui.',
+        'Răspuns corect: pensula pictează următoarea bucată din desen.',
+        'Răspuns greșit: planșa se clatină și aștepți puțin până la următoarea întrebare.',
+        'Câștigă cine termină primul tot desenul.',
+      ],
+    },
     meci(ctx) {
-      // în sezon (iarna, primăvara), jumătate din dueluri au un desen potrivit lunii
+      // în sezon (iarna, primăvara), jumătate din dueluri au un desen potrivit lunii (online: același desen pe ambele telefoane)
       const sezon = Acuarela.deSezon();
-      const lista = sezon.length && Math.random() < 0.5 ? sezon : Acuarela.DESENE;
-      const D = lista[Math.floor(Math.random() * lista.length)];
+      const lista = sezon.length && ctx.rand() < 0.5 ? sezon : Acuarela.DESENE;
+      const D = lista[Math.floor(ctx.rand() * lista.length)];
       const S = {};
       let gata = false;
-      const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+      aranjeaza(ctx);
+      const sides = ctx.solo ? ['left'] : ['left', 'right'];
+      const scoruri = () => ({ left: S.left.corecte, right: S.right?.corecte || 0 });
 
       function final(winner, mesaj) {
         if (gata) return;
@@ -97,31 +215,82 @@
         const extra = el('div', { class: 'picturi-finale' }, fig('left'), fig('right'));
         ctx.sfarsit({ winner, scores: scoruri(), mesaj, extra });
       }
+      function finalSingur() {
+        if (gata) return;
+        gata = true;
+        const s = S.left;
+        s.plansa.completeaza();
+        const greseli = s.incercari - s.corecte;
+        const stele = greseli <= 0 ? '⭐⭐⭐' : greseli <= 3 ? '⭐⭐' : '⭐';
+        const { nou, vechi } = record(ctx, D.nume, s.incercari, (a, b) => a < b);
+        const rec = vechi == null ? '' : nou ? ' 🏅 Record nou!' : ` Recordul tău la acest desen: ${cate(vechi, 'încercare', 'încercări')}.`;
+        const img = el('img', { src: s.plansa.imagine(520).toDataURL('image/jpeg', 0.9), alt: `Pictura „${D.nume}”` });
+        ctx.sfarsit({
+          winner: 'left',
+          scores: { left: s.corecte },
+          titlu: 'Tabloul e gata! 🎨',
+          mesaj: (greseli <= 0 ? `Ai pictat „${D.nume}” fără nicio greșeală!` : `Ai pictat „${D.nume}” din ${cate(s.incercari, 'încercare', 'încercări')}.`) + rec,
+          scorText: `${stele} ${cate(s.incercari, 'încercare', 'încercări')}`,
+          extra: el('div', { class: 'picturi-finale' }, el('figure', { class: 'castig' }, img, el('figcaption', {}, `${D.icon} ${D.nume}`))),
+        });
+      }
       ctx.laTimp = () => {
         const l = S.left.piese, r = S.right.piese;
         final(l > r ? 'left' : r > l ? 'right' : 'egal', `⏰ S-a terminat timpul! Bucăți pictate: ${l} – ${r}`);
       };
+      const termina = (side) => `${ctx.jucator(side).nume} a terminat primul pictura „${D.nume}”! 🎨`;
+      // online: cine termină primul hotărăște telefonul din stânga; scorurile vin de pe fiecare telefon
+      const sosire = ctx.online
+        ? sosireOnline(ctx, {
+            stare: () => ({ corecte: S[ctx.eu].corecte, piese: S[ctx.eu].piese }),
+            opreste: () => S[ctx.eu].opreste(),
+            incheie(w, st) {
+              for (const side of ['left', 'right']) {
+                const s = S[side];
+                Object.assign(s, { corecte: st[side].corecte, piese: st[side].piese });
+                // planșa prietenului poate rămâne puțin în urmă: pictează pe loc ce a pictat el
+                for (let i = 0; i < s.piese; i++) s.plansa.picteazaPiesa(i, { durata: 0 });
+              }
+              final(w, termina(w));
+            },
+          })
+        : null;
+      function ajunge(side) {
+        if (ctx.solo) return finalSingur();
+        if (!ctx.online) return final(side, termina(side));
+        // online: doar pictura de pe acest telefon contează aici; a prietenului o anunță telefonul lui
+        if (side === ctx.eu) sosire.amTerminat();
+      }
 
-      for (const side of ['left', 'right']) {
+      for (const side of sides) {
         const j = ctx.jucator(side);
-        const s = (S[side] = { piese: 0, corecte: 0 });
+        const s = (S[side] = { piese: 0, corecte: 0, incercari: 0, oprit: false });
         s.plansa = new Acuarela.Plansa(D, { marime: 600 });
         const progres = el('span', {}, `🖌️ 0 / ${D.piese.length}`);
         const urmeaza = el('div', { class: 'urmeaza' });
         const sevalet = el('div', { class: 'sevalet' }, s.plansa.el, urmeaza);
         const parte = el('div', { class: 'parte' });
-        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), el('span', {}, `${D.icon} ${D.nume}`), progres), sevalet, parte));
+        ctx.zona.append(el('section', { class: clasaJumatate(ctx, side) }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), el('span', { class: 'desen' }, `${D.icon} ${D.nume}`), progres), sevalet, parte));
         const arata = () => {
           const p = D.piese[s.piese];
           urmeaza.replaceChildren(p ? el('span', {}, el('b', { style: { background: p.culoare } }), `Urmează: ${p.nume}`) : '');
         };
         arata();
+        let nod = null;
+        /** Online: jucătorul acestui telefon nu mai pictează (s-a hotărât cine a câștigat sau așteaptă rezultatul). */
+        s.opreste = () => {
+          if (s.oprit) return;
+          s.oprit = true;
+          nod?.elibereaza();
+          parte.replaceChildren(el('div', { class: 'gata-mesaj' }, s.piese >= D.piese.length ? 'Tabloul e gata! 🎨' : '✋ Gata!', el('div', { class: 'astept' }, '⏳ O clipă…')));
+        };
         function urmatoarea() {
-          if (gata) return;
-          const nod = ctx.raspunsuri(ctx.intrebare(side), {
-            taste: ctx.tasteFor(side),
+          if (gata || s.oprit) return;
+          nod = ctx.raspunsuri(ctx.intrebare(side), {
+            taste: ctx.online ? ['1', '2', '3', '4'] : ctx.tasteFor(side), // online: fiecare are telefonul lui
             onRaspuns(corect) {
-              if (gata) return;
+              if (gata || s.oprit) return;
+              s.incercari++;
               if (corect) {
                 s.corecte++;
                 ctx.sunet.ok();
@@ -131,9 +300,7 @@
                 s.plansa.picteazaPiesa(i, { durata: 1000 }).then(() => {
                   if (gata) return;
                   arata();
-                  if (s.piese >= D.piese.length) {
-                    return final(side, `${j.nume} a terminat primul pictura „${D.nume}”! 🎨`);
-                  }
+                  if (s.piese >= D.piese.length) return ajunge(side);
                   ctx.dupa(250, urmatoarea);
                 });
               } else {

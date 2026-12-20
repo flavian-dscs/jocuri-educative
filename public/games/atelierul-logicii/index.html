@@ -14,6 +14,27 @@
   .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
   .ceas { font-variant-numeric: tabular-nums; color: var(--muted); }
   .intrebare .vizual { letter-spacing: .04em; }
+  .gata-mesaj { text-align: center; font-size: clamp(1.2rem, 4vmin, 2.4rem); font-weight: 900; }
+  .gata-mesaj .astept { font-size: .55em; color: var(--muted); margin-top: 6px; }
+  /* acasă: singur = o singură jumătate, pe tot ecranul; cu Kooli / online = jumătatea celuilalt mai mică */
+  .meci.impartit.singur { grid-template-columns: minmax(0, 1fr); }
+  .meci.impartit.singur > .jumatate.left { border-right: 0; }
+  .meci.impartit.singur .robot { max-width: 760px; width: 100%; align-self: center; }
+  .meci.impartit.singur .parte { max-width: 900px; width: 100%; align-self: center; }
+  .meci.impartit.oglinda.eu-left { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .meci.impartit.oglinda.eu-right { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .jumatate.departe .intrebare { opacity: .85; }
+  @media (max-width: 700px) {
+    .meci.impartit.oglinda.eu-left, .meci.impartit.oglinda.eu-right { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+    .meci.impartit.oglinda > .jumatate.departe { order: -1; padding: 6px 10px; gap: 4px; border-right: 0; border-bottom: 3px solid #fff; }
+    .meci.impartit.oglinda > .jumatate.left:not(.departe) { border-right: 0; }
+    .jumatate.departe .eticheta { font-size: .95rem; }
+    .jumatate.departe .robot { min-height: 0; padding: 3px; gap: 2px; }
+    .jumatate.departe .piesa { width: 26px; font-size: 1rem; border-radius: 7px; }
+    .jumatate.departe .parte { flex: 0 0 auto; }
+    .jumatate.departe .intrebare > :not(.cine-raspunde), .jumatate.departe .gata-mesaj .astept { display: none; }
+    .jumatate.departe .gata-mesaj { font-size: 1rem; }
+  }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -50,105 +71,181 @@
 <script src="../shared/joc.js"></script>
 <script>
 (() => {
-  const { el, shuffle } = Joc;
+  const { el } = Joc;
   const PIESE = ['🔩', '🔩', '🔧', '🔧', '🔋', '⚙️', '📡', '🤖'];
   const TIMP = 240;
-  const r = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
-  const pick = (l) => l[Math.floor(Math.random() * l.length)];
 
-  /** Un exercițiu cu variante: răspunsul corect + greșeli plauzibile, toate diferite. */
-  function ex(topic, prompt, corect, gresite, visual, explicatie) {
-    const alese = [...new Set(gresite.map(String).filter((g) => g !== String(corect)))].slice(0, 3);
-    const choices = shuffle([String(corect), ...alese]);
-    return { subject: 'matematica', topic: `Logică: ${topic}`, prompt, visual, choices, correctIndex: choices.indexOf(String(corect)), explicatie };
-  }
-  const aproape = (n, pas = 1) => shuffle([n + pas, n - pas, n + 2 * pas, n - 2 * pas, n + 1, n - 1, n + 10].filter((x) => x >= 0 && x !== n));
-
-  // 1. Șiruri de numere: ce urmează?
-  function sir(grade) {
-    const pas = grade <= 1 ? r(1, 3) : grade === 2 ? pick([2, 3, 5, 10]) : pick([3, 4, 6, 7, 9, 11, 25]);
-    const scade = grade >= 2 && Math.random() < 0.35;
-    const start = scade ? r(pas * 5, grade <= 2 ? 60 : 200) : r(0, grade <= 1 ? 8 : grade === 2 ? 40 : 150);
-    const l = Array.from({ length: 5 }, (_, i) => (scade ? start - i * pas : start + i * pas));
-    const corect = scade ? start - 5 * pas : start + 5 * pas;
-    if (grade >= 3 && Math.random() < 0.3) {
-      // șir cu dublare
-      const a = r(1, 5);
-      const d = [a, a * 2, a * 4, a * 8];
-      return ex('șiruri de numere', 'Ce număr urmează?', a * 16, [a * 10, a * 12, a * 14, a * 9], `${d.join(', ')}, ?`, 'Fiecare număr este dublul celui dinainte.');
-    }
-    return ex('șiruri de numere', 'Ce număr urmează?', corect, aproape(corect, pas), `${l.join(', ')}, ?`, `Regula: ${scade ? 'scădem' : 'adunăm'} ${pas} de fiecare dată.`);
-  }
-  // 2. Modele cu figuri: ce urmează?
-  const SETURI = [['🔴', '🔵', '⚪', '⚫'], ['🍎', '🍐', '🍌', '🍇'], ['⭐', '🌙', '☀️', '☁️'], ['🐶', '🐱', '🐭', '🐰'], ['🔺', '🔷', '⭕', '🔶']];
-  function model(grade) {
-    const s = shuffle(pick(SETURI));
-    const tipuri = grade <= 1 ? ['AB', 'ABC', 'AAB'] : ['AB', 'ABC', 'AAB', 'ABB', 'ABCD', 'AABB'];
-    const t = pick(tipuri);
-    const unit = [...t].map((c) => s['ABCD'.indexOf(c)]);
-    const n = r(Math.max(5, unit.length + 2), 8);
-    const lung = Array.from({ length: n + 1 }, (_, i) => unit[i % unit.length]);
-    const corect = lung[n];
-    return ex('modele', 'Ce urmează în model?', corect, s.filter((x) => x !== corect), `${lung.slice(0, n).join(' ')} ❓`, `Modelul se repetă: ${unit.join(' ')}.`);
-  }
-  // 3. Intrusul
-  const GRUPE = { fructe: ['🍎', '🍐', '🍌', '🍇', '🍓', '🍒'], animale: ['🐶', '🐱', '🐮', '🐷', '🐴', '🐑'], vehicule: ['🚗', '🚌', '🚲', '🚂', '✈️', '🚀'], legume: ['🥕', '🥔', '🥦', '🌽', '🥒', '🧅'], haine: ['👕', '👖', '🧦', '🧢', '👗', '🧤'] };
-  function intrus(grade) {
-    if (grade >= 2 && Math.random() < 0.55) {
-      const tipuri = [
-        ['pare', (x) => x % 2 === 0, 'sunt numere pare'],
-        ['impare', (x) => x % 2 === 1, 'sunt numere impare'],
-        ['din 5 în 5', (x) => x % 5 === 0, 'se împart exact la 5'],
-        ...(grade >= 3 ? [['din 3 în 3', (x) => x % 3 === 0, 'se împart exact la 3'], ['cu două cifre', (x) => x >= 10 && x <= 99, 'au două cifre']] : []),
-      ];
-      const [, bun, descriere] = pick(tipuri);
-      const max = grade === 2 ? 100 : 1000;
-      const bune = [];
-      while (bune.length < 3) {
-        const x = r(1, max);
-        if (bun(x) && !bune.includes(x)) bune.push(x);
+  /** Problemele de logică, după un șir de numere „la întâmplare” (online: același pe ambele telefoane). */
+  function fabrica(rnd) {
+    const shuffle = rnd === Math.random ? Joc.shuffle : (a) => {
+      const x = [...a];
+      for (let i = x.length - 1; i > 0; i--) {
+        const j = Math.floor(rnd() * (i + 1));
+        [x[i], x[j]] = [x[j], x[i]];
       }
-      let x;
-      do x = r(1, max);
-      while (bun(x) || bune.includes(x));
-      return ex('intrusul', 'Care număr nu se potrivește cu celelalte?', x, bune, null, `${bune.join(', ')} ${descriere}; ${x} nu.`);
+      return x;
+    };
+    const r = (a, b) => a + Math.floor(rnd() * (b - a + 1));
+    const pick = (l) => l[Math.floor(rnd() * l.length)];
+
+    /** Un exercițiu cu variante: răspunsul corect + greșeli plauzibile, toate diferite. */
+    function ex(topic, prompt, corect, gresite, visual, explicatie) {
+      const alese = [...new Set(gresite.map(String).filter((g) => g !== String(corect)))].slice(0, 3);
+      const choices = shuffle([String(corect), ...alese]);
+      return { subject: 'matematica', topic: `Logică: ${topic}`, prompt, visual, choices, correctIndex: choices.indexOf(String(corect)), explicatie };
     }
-    const [a, b] = shuffle(Object.keys(GRUPE));
-    const trei = shuffle(GRUPE[a]).slice(0, 3);
-    const x = pick(GRUPE[b]);
-    return ex('intrusul', 'Care nu se potrivește cu celelalte?', x, trei, null, `${trei.join(' ')} sunt ${a}; ${x} face parte din ${b}.`);
+    const aproape = (n, pas = 1) => shuffle([n + pas, n - pas, n + 2 * pas, n - 2 * pas, n + 1, n - 1, n + 10].filter((x) => x >= 0 && x !== n));
+
+    // 1. Șiruri de numere: ce urmează?
+    function sir(grade) {
+      const pas = grade <= 1 ? r(1, 3) : grade === 2 ? pick([2, 3, 5, 10]) : pick([3, 4, 6, 7, 9, 11, 25]);
+      const scade = grade >= 2 && rnd() < 0.35;
+      const start = scade ? r(pas * 5, grade <= 2 ? 60 : 200) : r(0, grade <= 1 ? 8 : grade === 2 ? 40 : 150);
+      const l = Array.from({ length: 5 }, (_, i) => (scade ? start - i * pas : start + i * pas));
+      const corect = scade ? start - 5 * pas : start + 5 * pas;
+      if (grade >= 3 && rnd() < 0.3) {
+        // șir cu dublare
+        const a = r(1, 5);
+        const d = [a, a * 2, a * 4, a * 8];
+        return ex('șiruri de numere', 'Ce număr urmează?', a * 16, [a * 10, a * 12, a * 14, a * 9], `${d.join(', ')}, ?`, 'Fiecare număr este dublul celui dinainte.');
+      }
+      return ex('șiruri de numere', 'Ce număr urmează?', corect, aproape(corect, pas), `${l.join(', ')}, ?`, `Regula: ${scade ? 'scădem' : 'adunăm'} ${pas} de fiecare dată.`);
+    }
+    // 2. Modele cu figuri: ce urmează?
+    const SETURI = [['🔴', '🔵', '⚪', '⚫'], ['🍎', '🍐', '🍌', '🍇'], ['⭐', '🌙', '☀️', '☁️'], ['🐶', '🐱', '🐭', '🐰'], ['🔺', '🔷', '⭕', '🔶']];
+    function model(grade) {
+      const s = shuffle(pick(SETURI));
+      const tipuri = grade <= 1 ? ['AB', 'ABC', 'AAB'] : ['AB', 'ABC', 'AAB', 'ABB', 'ABCD', 'AABB'];
+      const t = pick(tipuri);
+      const unit = [...t].map((c) => s['ABCD'.indexOf(c)]);
+      const n = r(Math.max(5, unit.length + 2), 8);
+      const lung = Array.from({ length: n + 1 }, (_, i) => unit[i % unit.length]);
+      const corect = lung[n];
+      return ex('modele', 'Ce urmează în model?', corect, s.filter((x) => x !== corect), `${lung.slice(0, n).join(' ')} ❓`, `Modelul se repetă: ${unit.join(' ')}.`);
+    }
+    // 3. Intrusul
+    const GRUPE = { fructe: ['🍎', '🍐', '🍌', '🍇', '🍓', '🍒'], animale: ['🐶', '🐱', '🐮', '🐷', '🐴', '🐑'], vehicule: ['🚗', '🚌', '🚲', '🚂', '✈️', '🚀'], legume: ['🥕', '🥔', '🥦', '🌽', '🥒', '🧅'], haine: ['👕', '👖', '🧦', '🧢', '👗', '🧤'] };
+    function intrus(grade) {
+      if (grade >= 2 && rnd() < 0.55) {
+        const tipuri = [
+          ['pare', (x) => x % 2 === 0, 'sunt numere pare'],
+          ['impare', (x) => x % 2 === 1, 'sunt numere impare'],
+          ['din 5 în 5', (x) => x % 5 === 0, 'se împart exact la 5'],
+          ...(grade >= 3 ? [['din 3 în 3', (x) => x % 3 === 0, 'se împart exact la 3'], ['cu două cifre', (x) => x >= 10 && x <= 99, 'au două cifre']] : []),
+        ];
+        const [, bun, descriere] = pick(tipuri);
+        const max = grade === 2 ? 100 : 1000;
+        const bune = [];
+        while (bune.length < 3) {
+          const x = r(1, max);
+          if (bun(x) && !bune.includes(x)) bune.push(x);
+        }
+        let x;
+        do x = r(1, max);
+        while (bun(x) || bune.includes(x));
+        return ex('intrusul', 'Care număr nu se potrivește cu celelalte?', x, bune, null, `${bune.join(', ')} ${descriere}; ${x} nu.`);
+      }
+      const [a, b] = shuffle(Object.keys(GRUPE));
+      const trei = shuffle(GRUPE[a]).slice(0, 3);
+      const x = pick(GRUPE[b]);
+      return ex('intrusul', 'Care nu se potrivește cu celelalte?', x, trei, null, `${trei.join(' ')} sunt ${a}; ${x} face parte din ${b}.`);
+    }
+    // 4. Balanța
+    function balanta(grade) {
+      const [A, B] = shuffle(['🍎', '🍐', '🍌', '🧀', '🥚', '🥕']);
+      if (grade <= 1) {
+        const a = r(1, 5);
+        return ex('balanța', `Balanța e în echilibru: ${A} ${A} = 📦 ${a * 2} kg. Cât cântărește un ${A}?`, a, aproape(a), '⚖️', `Două ${A} cântăresc ${a * 2} kg, deci unul cântărește ${a} kg.`);
+      }
+      const k = grade === 2 ? r(2, 3) : r(2, 5);
+      const a = r(2, grade === 2 ? 9 : 20);
+      const b = a + r(1, grade === 2 ? 5 : 12);
+      if (rnd() < 0.5) return ex('balanța', `${A.repeat(k)} = ${k * a} kg. Cât cântărește un ${A}?`, a, aproape(a), '⚖️', `${k * a} : ${k} = ${a}.`);
+      return ex('balanța', `${A} = ${a} kg, iar ${B} = ${A} + ${b - a} kg. Cât cântăresc împreună ${A} ${B}?`, a + b, aproape(a + b), '⚖️', `${B} = ${a} + ${b - a} = ${b}; ${a} + ${b} = ${a + b}.`);
+    }
+    // 5. Numărul care lipsește
+    function lipsa(grade) {
+      if (grade >= 3 && rnd() < 0.5) {
+        const a = r(2, 9), b = r(2, 9);
+        return ex('numărul ascuns', 'Ce număr ascunde ❓?', b, aproape(b), `${a} × ❓ = ${a * b}`, `${a * b} : ${a} = ${b}.`);
+      }
+      const max = grade <= 1 ? 10 : grade === 2 ? 100 : 1000;
+      const c = r(Math.ceil(max / 5), max);
+      const a = r(0, c);
+      return ex('numărul ascuns', 'Ce număr ascunde ❓?', c - a, aproape(c - a), `${a} + ❓ = ${c}`, `${c} − ${a} = ${c - a}.`);
+    }
+    const GEN = [sir, model, intrus, balanta, lipsa];
+    return (grade) => {
+      for (;;) {
+        const e = pick(GEN)(grade);
+        if (e.choices.length >= 3 && e.correctIndex >= 0) return e;
+      }
+    };
   }
-  // 4. Balanța
-  function balanta(grade) {
-    const [A, B] = shuffle(['🍎', '🍐', '🍌', '🧀', '🥚', '🥕']);
-    if (grade <= 1) {
-      const a = r(1, 5);
-      return ex('balanța', `Balanța e în echilibru: ${A} ${A} = 📦 ${a * 2} kg. Cât cântărește un ${A}?`, a, aproape(a), '⚖️', `Două ${A} cântăresc ${a * 2} kg, deci unul cântărește ${a} kg.`);
-    }
-    const k = grade === 2 ? r(2, 3) : r(2, 5);
-    const a = r(2, grade === 2 ? 9 : 20);
-    const b = a + r(1, grade === 2 ? 5 : 12);
-    if (Math.random() < 0.5) return ex('balanța', `${A.repeat(k)} = ${k * a} kg. Cât cântărește un ${A}?`, a, aproape(a), '⚖️', `${k * a} : ${k} = ${a}.`);
-    return ex('balanța', `${A} = ${a} kg, iar ${B} = ${A} + ${b - a} kg. Cât cântăresc împreună ${A} ${B}?`, a + b, aproape(a + b), '⚖️', `${B} = ${a} + ${b - a} = ${b}; ${a} + ${b} = ${a + b}.`);
+
+  // ---------- acasă: singur, cu Kooli, online ----------
+  const ID = 'atelierul-logicii';
+  /** „8 încercări”, „20 de încercări”, „1 încercare”. */
+  const cate = (n, sg, pl) => (n === 1 ? `1 ${sg}` : n % 100 >= 20 || (n && n % 100 === 0) ? `${n} de ${pl}` : `${n} ${pl}`);
+  /** Acasă: singur = doar jumătatea ta, pe tot ecranul; cu Kooli / online = jumătatea celuilalt e mai mică, doar de privit. */
+  function aranjeaza(ctx) {
+    if (ctx.solo) ctx.zona.classList.add('singur');
+    else if (ctx.acasa && ctx.esteLocal('left') !== ctx.esteLocal('right')) ctx.zona.classList.add('oglinda', `eu-${ctx.esteLocal('left') ? 'left' : 'right'}`);
   }
-  // 5. Numărul care lipsește
-  function lipsa(grade) {
-    if (grade >= 3 && Math.random() < 0.5) {
-      const a = r(2, 9), b = r(2, 9);
-      return ex('numărul ascuns', 'Ce număr ascunde ❓?', b, aproape(b), `${a} × ❓ = ${a * b}`, `${a * b} : ${a} = ${b}.`);
-    }
-    const max = grade <= 1 ? 10 : grade === 2 ? 100 : 1000;
-    const c = r(Math.ceil(max / 5), max);
-    const a = r(0, c);
-    return ex('numărul ascuns', 'Ce număr ascunde ❓?', c - a, aproape(c - a), `${a} + ❓ = ${c}`, `${c} − ${a} = ${c - a}.`);
+  const clasaJumatate = (ctx, side) => `jumatate ${side}${ctx.esteLocal(side) ? '' : ctx.esteBot(side) ? ' la-kooli departe' : ' la-distanta departe'}`;
+  /** Recordul copilului la jocul de singur (pe acest dispozitiv). */
+  function record(ctx, cheie, val, maiBun) {
+    const k = `jocuri:record:${ID}:${ctx.stanga.nume}:${cheie}`;
+    let vechi = null;
+    try {
+      vechi = JSON.parse(localStorage.getItem(k));
+    } catch {}
+    if (typeof vechi !== 'number') vechi = null;
+    const nou = vechi == null || maiBun(val, vechi);
+    if (nou)
+      try {
+        localStorage.setItem(k, JSON.stringify(val));
+      } catch {}
+    return { nou, vechi };
   }
-  const GEN = [sir, model, intrus, balanta, lipsa];
-  const logica = (grade) => {
-    for (;;) {
-      const e = pick(GEN)(grade);
-      if (e.choices.length >= 3 && e.correctIndex >= 0) return e;
+  /**
+   * Online: cine a ajuns primul la țintă? Hotărăște telefonul din stânga (cel care a invitat), în ordinea în care
+   * află: propriul final sau mesajul „gata” sosit de pe celălalt telefon. Apoi fiecare telefon își trimite scorul,
+   * ca amândouă să arate același rezultat.
+   */
+  function sosireOnline(ctx, { stare, opreste, incheie }) {
+    let castigator = null;
+    let eu = null;
+    let trimis = false;
+    function hotaraste(w) {
+      if (castigator) return;
+      castigator = w;
+      opreste();
+      eu = stare();
+      ctx.trimite('final', { w, st: eu });
     }
-  };
+    if (ctx.eu === 'left') {
+      ctx.asculta('gata', () => hotaraste('right'));
+      ctx.asculta('scor', (st) => castigator && incheie(castigator, { left: eu, right: st }));
+    } else {
+      ctx.asculta('final', ({ w, st }) => {
+        opreste();
+        const al = stare();
+        ctx.trimite('scor', al);
+        incheie(w, { left: st, right: al });
+      });
+    }
+    return {
+      /** Jucătorul acestui telefon a ajuns la țintă. */
+      amTerminat() {
+        if (ctx.eu === 'left') return hotaraste('left');
+        if (trimis) return;
+        trimis = true;
+        opreste();
+        ctx.trimite('gata', {});
+      },
+    };
+  }
 
   Joc.porneste({
     id: 'atelierul-logicii',
@@ -164,32 +261,118 @@
       `Primul care termină robotul câștigă. Dacă jucați pe timp, la final câștigă robotul cu mai multe piese.`,
       'Problemele se potrivesc cu clasa aleasă (materiile alese nu contează aici).',
     ],
+    descriereAcasa: {
+      singur: 'Șiruri, modele, intruși și balanțe: fiecare problemă rezolvată adaugă o piesă la robotul tău. Îl faci să prindă viață?',
+    },
+    reguliAcasa: {
+      singur: [
+        `Construiești un robot din ${PIESE.length} piese.`,
+        'Rezolvi probleme de logică: ce urmează în șir sau în model, care e intrusul, cât cântărește pe balanță, ce număr e ascuns.',
+        'Răspuns corect = o piesă nouă. Răspuns greșit = citești explicația și primești altă problemă.',
+        'Nu te grăbește nimeni! Încearcă să-l termini din cât mai puține încercări.',
+      ],
+      kooli: [
+        `Tu și Kooli construiți câte un robot din ${PIESE.length} piese, în același timp.`,
+        'Probleme de logică: ce urmează în șir sau în model, care e intrusul, cât cântărește pe balanță, ce număr e ascuns.',
+        'Răspuns corect = o piesă nouă. Kooli își rezolvă singur problemele, dar mai greșește și el!',
+        'Câștigă cine termină primul robotul.',
+      ],
+      familie: [
+        'Fiecare își construiește robotul pe jumătatea lui de ecran. Jucați în același timp.',
+        'Probleme de logică: ce urmează în șir sau în model, care e intrusul, cât cântărește pe balanță, ce număr e ascuns.',
+        `Răspuns corect = o piesă nouă. Răspuns greșit = o pauză scurtă și citești explicația. Robotul are ${PIESE.length} piese.`,
+        'Câștigă cine termină primul robotul.',
+      ],
+      online: [
+        `Tu și prietenul tău construiți câte un robot din ${PIESE.length} piese, fiecare pe telefonul lui.`,
+        'Probleme de logică: ce urmează în șir sau în model, care e intrusul, cât cântărește pe balanță, ce număr e ascuns.',
+        'Răspuns corect = o piesă nouă. Vezi și cum crește robotul prietenului!',
+        'Câștigă cine termină primul robotul.',
+      ],
+    },
     meci(ctx) {
       const S = {};
       let ramas = ctx.durata;
-      for (const side of ['left', 'right']) S[side] = jumatate(side);
-      const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+      let gata = false;
+      aranjeaza(ctx);
+      // problemele fiecărui jucător: online ies la fel pe ambele telefoane (aceeași sămânță)
+      const logica = { left: fabrica(ctx.randPentru('left')), right: fabrica(ctx.randPentru('right')) };
+      const scoruri = () => ({ left: S.left.corecte, right: S.right?.corecte || 0 });
+      const traieste = (side) => `Robotul ${Joc.lui(ctx.jucator(side).nume)} a prins viață! 🤖`;
+      function final(winner, mesaj) {
+        if (gata) return;
+        gata = true;
+        ctx.sfarsit({ winner, scores: scoruri(), mesaj, viu: { tip: 'robot' } });
+      }
+      function finalSingur() {
+        if (gata) return;
+        gata = true;
+        const s = S.left;
+        const greseli = s.incercari - PIESE.length;
+        const stele = greseli <= 0 ? '⭐⭐⭐' : greseli <= 3 ? '⭐⭐' : '⭐';
+        const { nou, vechi } = record(ctx, `clasa${ctx.setari.grade}`, s.incercari, (a, b) => a < b);
+        const rec = vechi == null ? '' : nou ? ' 🏅 Record nou!' : ` Recordul tău: ${cate(vechi, 'încercare', 'încercări')}.`;
+        ctx.sfarsit({
+          winner: 'left',
+          scores: { left: s.corecte },
+          titlu: 'Robotul tău a prins viață!',
+          mesaj: (greseli <= 0 ? 'Fără nicio greșeală! Bravo!' : `L-ai construit din ${cate(s.incercari, 'încercare', 'încercări')}.`) + rec,
+          scorText: `${stele} ${cate(s.incercari, 'încercare', 'încercări')}`,
+          viu: { tip: 'robot' },
+        });
+      }
+      // online: cine termină primul hotărăște telefonul din stânga; scorurile vin de pe fiecare telefon
+      const sosire = ctx.online
+        ? sosireOnline(ctx, {
+            stare: () => ({ corecte: S[ctx.eu].corecte, piese: S[ctx.eu].piese }),
+            opreste: () => S[ctx.eu].opreste(),
+            incheie(w, st) {
+              for (const side of ['left', 'right']) Object.assign(S[side], { corecte: st[side].corecte, piese: st[side].piese });
+              final(w, traieste(w));
+            },
+          })
+        : null;
+      function ajunge(side) {
+        if (ctx.solo) return (ctx.sunet.robot(), finalSingur());
+        if (!ctx.online) return (ctx.sunet.robot(), final(side, traieste(side)));
+        // online: doar robotul de pe acest telefon contează aici; al prietenului îl anunță telefonul lui
+        if (side === ctx.eu) (ctx.sunet.robot(), sosire.amTerminat());
+      }
+      for (const side of ctx.solo ? ['left'] : ['left', 'right']) S[side] = jumatate(side);
       ctx.interval(1000, () => {
         if (!ctx.durata) return;
         ramas--;
         for (const s of Object.values(S)) s.ceas.textContent = ctx.ceas(ramas);
         if (ramas <= 0) {
           const l = S.left.piese, rr = S.right.piese;
-          ctx.sfarsit({ winner: l > rr ? 'left' : rr > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul!', viu: { tip: 'robot' } });
+          final(l > rr ? 'left' : rr > l ? 'right' : 'egal', 'S-a terminat timpul!');
         }
       });
       function jumatate(side) {
         const j = ctx.jucator(side);
-        const s = { piese: 0, corecte: 0 };
+        const s = { piese: 0, corecte: 0, incercari: 0, oprit: false };
         const piese = PIESE.map((p) => el('div', { class: 'piesa' }, ''));
-        s.ceas = el('span', { class: 'ceas' }, ctx.ceas(ctx.durata));
+        // acasă se joacă mereu până la capăt: fără ceas în colț
+        s.ceas = el('span', { class: 'ceas' }, ctx.acasa && !ctx.durata ? '' : ctx.ceas(ctx.durata));
         const progres = el('span', {}, `🔧 0 / ${PIESE.length}`);
         const parte = el('div', { class: 'parte' });
-        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), progres, s.ceas), el('div', { class: 'robot' }, piese), parte));
+        ctx.zona.append(el('section', { class: clasaJumatate(ctx, side) }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), progres, s.ceas), el('div', { class: 'robot' }, piese), parte));
+        let nod = null;
+        /** Online: jucătorul acestui telefon nu mai rezolvă (s-a hotărât cine a câștigat sau așteaptă rezultatul). */
+        s.opreste = () => {
+          if (s.oprit) return;
+          s.oprit = true;
+          nod?.elibereaza();
+          parte.replaceChildren(el('div', { class: 'gata-mesaj' }, s.piese >= PIESE.length ? 'Robotul e gata! 🤖' : '✋ Gata!', el('div', { class: 'astept' }, '⏳ O clipă…')));
+        };
         function urmatoarea() {
-          const nod = ctx.raspunsuri(logica(ctx.setari.grade), {
-            taste: ctx.tasteFor(side),
+          if (gata || s.oprit) return;
+          nod = ctx.raspunsuri(logica[side](ctx.setari.grade), {
+            side,
+            taste: ctx.online ? ['1', '2', '3', '4'] : ctx.tasteFor(side), // online: fiecare are telefonul lui
             onRaspuns(corect) {
+              if (gata || s.oprit) return;
+              s.incercari++;
               if (corect) {
                 s.corecte++;
                 piese[s.piese].textContent = PIESE[s.piese];
@@ -197,8 +380,7 @@
                 s.piese++;
                 progres.textContent = `🔧 ${s.piese} / ${PIESE.length}`;
                 ctx.sunet.surub(); // se montează o piesă
-                if (s.piese >= PIESE.length) ctx.sunet.robot();
-                if (s.piese >= PIESE.length) return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Robotul ${Joc.lui(j.nume)} a prins viață! 🤖`, viu: { tip: 'robot' } });
+                if (s.piese >= PIESE.length) return ajunge(side);
                 ctx.dupa(700, urmatoarea);
               } else {
                 ctx.sunet.gresit();

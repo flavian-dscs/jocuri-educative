@@ -1494,12 +1494,13 @@
       };
     }
 
-    function rezultatAcasa(nume, { winner, scores, mesaj, extra, viu, titlu, scorText }, jurnal) {
-      const w = SIDES.includes(winner) ? winner : 'egal';
+    function rezultatAcasa(nume, { winner, scores, mesaj, extra, viu, titlu, scorText, impreuna, scorEticheta }, jurnal) {
+      // impreuna: joc în echipă (cu Kooli, familia sau prietenul) — nu are câștigător, au reușit amândoi
+      const w = impreuna ? 'egal' : SIDES.includes(winner) ? winner : 'egal';
       const EU = RETEA ? ACASA.parte : 'left';
       const solo = ACASA.mod === 'singur';
       const sc = { left: Math.max(0, Math.round(scores?.left || 0)), right: Math.max(0, Math.round(scores?.right || 0)) };
-      const castigat = solo || w === 'egal' ? null : w === EU;
+      const castigat = impreuna ? true : solo || w === 'egal' ? null : w === EU;
       const raspunsuriEu = jurnal[EU] || [];
       try {
         if (window.parent !== window)
@@ -1508,10 +1509,15 @@
       if (RETEA && EU === 'left') RETEA.rezultat(w, sc);
       castigat === false ? sunet.pas() : sunet.victorie();
       const altul = nume[EU === 'left' ? 'right' : 'left'];
+      const familie = ACASA.mod === 'familie'; // un singur telefon: fără „Ai câștigat”, ci pe nume
       const [icon, h1, sub] = solo
         ? ['⭐', titlu || `Bravo, ${nume.left}!`, null]
+        : impreuna
+          ? ['🎉', titlu || 'Ați reușit împreună!', ACASA.mod === 'kooli' ? 'Kooli a fost un coechipier grozav! 🤖' : 'Bravo amândurora!']
         : w === 'egal'
           ? ['🤝', 'Egalitate!', 'Bravo amândurora!']
+          : familie
+            ? ['🏆', titlu || `A câștigat ${nume[w]}!`, 'Bravo! Mai jucați o dată?']
           : castigat
             ? ['🏆', `Ai câștigat, ${nume[EU]}!`, ACASA.mod === 'kooli' ? 'Kooli te felicită! 🤖' : 'Bravo!']
             : ['💪', `A câștigat ${altul}!`, ACASA.mod === 'kooli' ? 'Kooli a avut noroc de data asta. Mai încerci?' : 'Cere revanșa!'];
@@ -1538,7 +1544,7 @@
           extra || null,
           solo
             ? el('div', { class: 'scoruri' }, el('div', { class: 'scor left' }, el('b', {}, nume.left), el('span', {}, scorText || (sc.left === 1 ? '1 răspuns corect' : `${sc.left} răspunsuri corecte`))))
-            : el('div', { class: 'scoruri' }, SIDES.map((x) => el('div', { class: `scor ${x}` }, el('b', {}, nume[x]), el('span', {}, sc[x] === 1 ? '1 corect' : `${sc[x]} corecte`)))),
+            : el('div', { class: 'scoruri' }, SIDES.map((x) => el('div', { class: `scor ${x}` }, el('b', {}, nume[x]), el('span', {}, scorEticheta ? `${sc[x]} ${scorEticheta}` : sc[x] === 1 ? '1 corect' : `${sc[x]} corecte`)))),
           nota,
           el('div', { style: { display: 'flex', gap: '10px', justifyContent: 'center', flexWrap: 'wrap' } }, inca, butonAcasa()),
         ),
@@ -1547,7 +1553,7 @@
       inMeci = false;
       root.append(overlay);
       if (castigat !== false) confetti(overlay);
-      if (castigat !== false && viu) scenaViu(overlay, { ...viu, nume: solo ? nume.left : w === 'egal' ? nume[EU] : nume[w], side: solo ? 'left' : w === 'egal' ? EU : w, mesaj });
+      if (castigat !== false && viu) scenaViu(overlay, { ...viu, nume: solo ? nume.left : w === 'egal' ? nume[EU] : nume[w], side: solo ? 'left' : w === 'egal' ? EU : w, mesaj, titlu: solo || impreuna ? titlu || h1 : undefined });
     }
 
     if (ACASA) ecranAcasa();
@@ -1575,7 +1581,7 @@
   }
 
   /** viu = { tip: 'robot' } sau { emoji: '🐍' }; text = ce „spune” creația. */
-  function scenaViu(overlay, { tip, emoji, text, nume, side }) {
+  function scenaViu(overlay, { tip, emoji, text, nume, side, titlu }) {
     const card = overlay.querySelector('.rezultat-card');
     card.classList.add('dupa-scena');
     const culoare = side === 'left' ? '#ff8a8f' : '#7fb2ff';
@@ -1589,7 +1595,7 @@
       'div',
       { class: `scena-viu ${side}` },
       ...stele,
-      el('div', { class: 'viu-titlu' }, el('div', { class: 'viu-castig' }, `🏆 A câștigat ${nume}!`), el('div', { class: 'viu-sub' }, tip === 'robot' ? 'Robotul a prins viață! 🤖⚡' : 'Bravo! 🎉')),
+      el('div', { class: 'viu-titlu' }, el('div', { class: 'viu-castig' }, titlu ? `🏆 ${titlu}` : `🏆 A câștigat ${nume}!`), el('div', { class: 'viu-sub' }, tip === 'robot' ? 'Robotul a prins viață! 🤖⚡' : 'Bravo! 🎉')),
       el('div', { class: 'viu-pista' }, el('div', { class: 'viu-merge' }, el('div', { class: 'viu-salt' }, bula, corp))),
       el('button', { class: 'btn-mare viu-gata' }, 'Mai departe ▶'),
     );

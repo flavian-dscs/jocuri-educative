@@ -210,7 +210,8 @@ function redeschide(s, id) {
 function iese(s, id) {
   const j = alMeu(s, id);
   if (['invitat'].includes(j.stare)) return refuza(s, id);
-  if (j.stare === 'joc') run("UPDATE jocuri_online SET stare = 'abandonat', terminat_la = datetime('now') WHERE id = ?", id);
+  // și după o rundă (pe ecranul cu rezultatul), ca celălalt să nu aștepte degeaba revanșa
+  if (['joc', 'gata'].includes(j.stare)) run("UPDATE jocuri_online SET stare = 'abandonat', terminat_la = COALESCE(terminat_la, datetime('now')) WHERE id = ?", id);
   trezeste(id);
   return { ok: true };
 }

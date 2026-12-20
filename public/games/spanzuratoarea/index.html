@@ -328,7 +328,7 @@
 
       function final(mesaj) {
         const l = puncte.left, r = puncte.right;
-        ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: { ...puncte }, mesaj });
+        ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: { ...puncte }, mesaj, scorEticheta: 'puncte' });
       }
       function finalSolo() {
         const g = ghiciteSolo;

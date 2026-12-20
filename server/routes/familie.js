@@ -778,7 +778,7 @@ router.post('/copii/:id/duel-live/:did/raspuns', (req, res) => {
 const JO = require('../joc-online');
 router.get('/jocuri-clasice', (req, res) => {
   const { GAMES } = require('../games');
-  res.json({ jocuri: GAMES.filter((g) => g.acasa?.length).map((g) => ({ id: g.id, titlu: g.title, icon: g.icon, descriere: g.description, moduri: g.acasa, materii: g.materiiAcasa || null, url: g.url.replace(/#.*$/, '') })) });
+  res.json({ jocuri: GAMES.filter((g) => g.acasa?.length).map((g) => ({ id: g.id, titlu: g.title, icon: g.icon, descriere: g.description, moduri: g.acasa, materii: g.materiiAcasa || null, url: g.urlAcasa })) });
 });
 router.post('/copii/:id/joc-clasic/rezultat', (req, res) => res.json(JO.rezultatAcasa(copilul(req), req.body || {})));
 router.get('/copii/:id/joc-online', (req, res) => res.json(JO.pentruCopil(copilul(req))));

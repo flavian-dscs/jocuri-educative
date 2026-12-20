@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<script src="/js/nativ.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Țară, țară, vrem ostași!</title>
+<link rel="stylesheet" href="../shared/joc.css">
+<style>
+  /* „Țară, țară, vrem ostași!” acasă: aceeași idee ca jocul clasei (index.html), pe motorul comun */
+  .meci.impartit.tara { grid-template-rows: auto minmax(0, 1fr); }
+  .tabela { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 12px; background: #fff; border-bottom: 3px solid #f1e6d6; font-weight: 900; }
+  .tabela .ost { display: flex; align-items: center; gap: 4px; min-width: 0; font-size: clamp(1rem, 3vmin, 1.6rem); }
+  .tabela .ost b { color: #fff; border-radius: 999px; padding: 2px 12px; font-size: clamp(.85rem, 2.2vmin, 1.15rem); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 30vw; }
+  .tabela .ost.left b { background: var(--rosu); }
+  .tabela .ost.right { flex-direction: row-reverse; }
+  .tabela .ost.right b { background: var(--albastru); }
+  .tabela .ost .soldati { letter-spacing: -2px; white-space: nowrap; }
+  .tabela .ost .soldati .gol { opacity: .25; filter: grayscale(1); }
+  .tabela-mijloc { text-align: center; color: #33415c; font-size: clamp(.85rem, 2.3vmin, 1.2rem); line-height: 1.2; }
+  .tabela-mijloc .puncte-ex { display: flex; gap: 4px; justify-content: center; margin-top: 3px; }
+  .tabela-mijloc .puncte-ex span { width: 10px; height: 10px; border-radius: 50%; background: #dde3ee; }
+  .tabela-mijloc .puncte-ex span.left { background: var(--rosu); }
+  .tabela-mijloc .puncte-ex span.right { background: var(--albastru); }
+  .tabela-mijloc .puncte-ex span.none { background: #9aa3b2; }
+  .cercuri { display: flex; gap: 5px; }
+  .cercuri i { width: clamp(16px, 3.4vmin, 28px); aspect-ratio: 1; border-radius: 50%; border: 3px solid currentColor; background: #fff; }
+  .left .cercuri { color: var(--rosu); }
+  .right .cercuri { color: var(--albastru); }
+  .cercuri i.plin { background: currentColor; animation: umple .4s; }
+  @keyframes umple { from { transform: scale(1.6); } }
+  .parte { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+  .strigat-btn { align-self: center; width: min(92%, 520px); min-height: clamp(110px, 26vmin, 240px); border: 0; border-radius: 26px; color: #fff; font-weight: 900; font-size: clamp(1.5rem, 6vmin, 3.4rem); line-height: 1.1; padding: 12px 18px; box-shadow: 0 8px 0 rgba(0,0,0,.25); animation: cheama 1.6s ease-in-out infinite; }
+  .left .strigat-btn { background: var(--rosu); }
+  .right .strigat-btn { background: var(--albastru); }
+  .strigat-btn:active { transform: translateY(5px); box-shadow: 0 3px 0 rgba(0,0,0,.25); }
+  .strigat-btn:disabled { animation: none; opacity: .55; }
+  @keyframes cheama { 50% { transform: scale(1.04); } }
+  .balon { align-self: center; max-width: 92%; background: #fffdf8; border: 3px solid currentColor; border-radius: 22px; padding: 14px 22px; font-weight: 900; font-size: clamp(1.2rem, 4.8vmin, 2.6rem); text-align: center; line-height: 1.15; animation: balon .35s ease-out; }
+  .left .balon { color: #c0393d; }
+  .right .balon { color: #2366ba; }
+  @keyframes balon { from { transform: scale(.5); opacity: 0; } }
+  .asculta { text-align: center; font-weight: 900; color: #9aa3b2; font-size: clamp(1.1rem, 4vmin, 2rem); }
+  .verdict { position: absolute; left: 50%; top: 38%; transform: translate(-50%, -50%); z-index: 5; max-width: 90%; padding: 12px 22px; border-radius: 18px; color: #fff; background: #1d2433; font-weight: 900; font-size: clamp(1.05rem, 3.8vmin, 2rem); text-align: center; line-height: 1.15; box-shadow: 0 10px 30px rgba(0,0,0,.2); animation: balon .3s ease-out; pointer-events: none; }
+  .verdict.bine { background: var(--verde); }
+  .verdict.rau { background: var(--rosu); }
+  .verdict.info { background: #6b7280; }
+  .numaratoare { position: absolute; inset: 0; z-index: 8; display: grid; place-items: center; background: rgba(255,250,240,.75); font-weight: 900; font-size: clamp(4rem, 22vmin, 12rem); color: #33415c; pointer-events: none; }
+  .numaratoare span { animation: balon .45s ease-out; }
+  .runda-gata { position: absolute; inset: 0; z-index: 9; display: grid; place-items: center; background: rgba(15,23,42,.45); }
+  .runda-gata > div { background: #fff; border-radius: 24px; padding: 20px 28px; text-align: center; max-width: 92%; animation: balon .35s ease-out; }
+  .runda-gata .mare { font-size: clamp(2.6rem, 10vmin, 5rem); }
+  .runda-gata h2 { margin: 6px 0; font-size: clamp(1.3rem, 4.6vmin, 2.4rem); }
+  .runda-gata p { margin: 0; color: var(--muted); font-weight: 700; font-size: clamp(1rem, 2.8vmin, 1.3rem); }
+
+  /* singur: lanțul „țării de dincolo” și ostașii tăi */
+  .meci.impartit.singur-acasa { grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr); }
+  .singur-acasa .jumatate.left { border-right: 0; background: linear-gradient(#eef5ff 0, #fff7ef 38%, #ffe8e8 100%); }
+  .lant { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .lant .eticheta-lant { font-weight: 900; font-size: clamp(.8rem, 2vmin, 1rem); color: var(--muted); }
+  .lant .rand-copii { display: flex; gap: clamp(4px, 1.4vmin, 12px); justify-content: center; flex-wrap: wrap; min-height: clamp(48px, 9vmin, 80px); align-items: center; }
+  .copil { width: clamp(44px, 9vmin, 78px); aspect-ratio: 1; border-radius: 50%; border: 3px solid #fff; font-size: clamp(1.5rem, 5vmin, 2.8rem); display: grid; place-items: center; padding: 0; box-shadow: 0 3px 0 rgba(0,0,0,.15); }
+  .lant.dincolo .copil { background: #cfe2ff; }
+  .lant.ai-tai .copil { background: #ffd6d6; animation: vine .6s ease-out; }
+  .lant.dincolo.alege .copil { cursor: pointer; animation: cheama 1.2s ease-in-out infinite; border-color: var(--albastru); }
+  .lant.dincolo .copil:disabled { opacity: 1; }
+  .copil.ales { outline: 4px solid var(--galben); transform: scale(1.12); }
+  .copil.loc { background: transparent !important; border: 3px dashed #f3b4b4; box-shadow: none; }
+  @keyframes vine { from { transform: translateY(-120px) scale(.6); opacity: 0; } }
+
+  /* acasă, pe telefon: jumătatea ta mare, a lui Kooli / a prietenului mică, dedesubt */
+  @media (max-width: 760px) {
+    .meci.impartit.duo-acasa { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 3fr) minmax(0, 1fr); }
+    .meci.impartit.fam-acasa { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr) minmax(0, 1fr); }
+    .duo-acasa .jumatate, .fam-acasa .jumatate { border-right: 0; }
+    .fam-acasa .jumatate.right { border-top: 3px solid #fff; }
+    .duo-acasa .jumatate.mare { order: 1; }
+    .duo-acasa .jumatate.mica { order: 2; padding: 6px 10px; gap: 4px; border-top: 3px solid #fff; }
+    .jumatate.mica .eticheta { font-size: .95rem; }
+    .jumatate.mica .intrebare { gap: 2px; }
+    .jumatate.mica .intrebare .materie, .jumatate.mica .citeste, .jumatate.mica .raporteaza, .jumatate.mica .explicatie,
+    .jumatate.mica .vizual, .jumatate.mica .revine, .jumatate.mica .enunt, .jumatate.mica .cronometru { display: none; }
+    .jumatate.mica .variante { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+    .jumatate.mica .varianta { min-height: 30px; font-size: .8rem; padding: 2px 4px; border-radius: 10px; box-shadow: 0 2px 0 #cfd6e3; }
+    .jumatate.mica .varianta .tasta { display: none; }
+    .jumatate.mica .strigat-btn { min-height: 0; font-size: 1.1rem; padding: 8px 12px; }
+    .jumatate.mica .balon { font-size: 1rem; padding: 6px 12px; }
+    .jumatate.mica .asculta { font-size: 1rem; }
+    .jumatate.mica .verdict { font-size: .95rem; padding: 6px 12px; top: 50%; }
+    .fam-acasa .strigat-btn { min-height: 90px; font-size: 1.6rem; }
+    .fam-acasa .varianta { min-height: 44px; }
+    .fam-acasa .varianta .tasta { display: none; }
+    .tabela .ost b { max-width: 26vw; }
+  }
+</style>
+<script src="/js/emoji-rezerva.js" defer></script>
+<script src="/js/sezon.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<script src="../shared/pauza.js"></script>
+<script src="../shared/lectii.js"></script>
+<script src="../shared/lectii-matematica.js"></script>
+<script src="../shared/lectii-romana.js"></script>
+<script src="../shared/lectii-stiinte.js"></script>
+<script src="../shared/lectii-istorie-geografie.js"></script>
+<script src="../shared/lectii-alte-materii.js"></script>
+<script src="../shared/lectii-extracurricular.js"></script>
+<script src="../shared/plus-matematica.js"></script>
+<script src="../shared/plus-romana.js"></script>
+<script src="../shared/plus-limbi.js"></script>
+<script src="../shared/plus-stiinte.js"></script>
+<script src="../shared/plus-arte.js"></script>
+<script src="../shared/plus-extra.js"></script>
+<script src="../shared/banca.js"></script>
+<script src="../shared/banca-romana.js"></script>
+<script src="../shared/banca-engleza.js"></script>
+<script src="../shared/banca-stiinte.js"></script>
+<script src="../shared/banca-societate.js"></script>
+<script src="../shared/banca-arte.js"></script>
+<script src="../shared/banca-potrivire.js"></script>
+<script src="../shared/banca-extracurricular.js"></script>
+<script src="../shared/banca-cp.js"></script>
+<script src="../shared/materii.js"></script>
+<script src="../shared/vizual.js"></script>
+<script src="../shared/intrebari.js"></script>
+<script src="../shared/raport.js"></script>
+<script src="../shared/joc.js"></script>
+<script>
+(() => {
+  const { el } = Joc;
+  const TIMP = 15; // secunde pentru o întrebare (acasă: înmulțit cu timpul de gândire)
+  const PUNCTE = 3; // un duel: cine răspunde primul corect la 3 întrebări
+  const EXERCITII = 5; // …din 5 (apoi prelungiri)
+  const DUELURI = 2; // jocul: cine câștigă primul 2 dueluri (runde)
+  const COPII = ['🧒', '👦', '👧', '🧑', '👱', '🧕'];
+  const STRIGARI = 8; // singur: 8 strigări ca să aduci cei 6 ostași
+  const alt = (s) => (s === 'left' ? 'right' : 'left');
+  const laturi = ['left', 'right'];
+  const ostasi = (n) => (n === 1 ? '1 ostaș' : `${n} ostași`);
+
+  Joc.porneste({
+    id: 'tara-tara',
+    titlu: 'Țară, țară, vrem ostași!',
+    icon: '⚔️',
+    ecran: 'impartit',
+    descriere: 'Duel pe ecranul împărțit: aceeași întrebare pentru amândoi. Cine răspunde primul corect ia punctul!',
+    descriereAcasa: {
+      singur: '„Țară, țară, vrem ostași!” Cheamă copiii din lanțul de dincolo: fiecare răspuns corect aduce un ostaș la tine.',
+      kooli: 'Duel cu Kooli: aceeași întrebare pentru amândoi. Cine răspunde primul corect ia punctul!',
+      familie: 'Duel pe același ecran: aceeași întrebare pentru amândoi. Cine răspunde primul corect ia punctul!',
+      online: 'Duel cu prietenul tău, fiecare pe telefonul lui: aceeași întrebare pentru amândoi. Cine răspunde primul corect ia punctul!',
+    },
+    reguli: [
+      'Unul strigă „Țară, țară, vrem ostași!”, celălalt răspunde „Pe cine?”. Apoi începe duelul.',
+      'Amândoi primesc aceeași întrebare. Cine răspunde primul corect ia punctul. Răspuns greșit = aștepți întrebarea următoare.',
+      `Primul care strânge ${PUNCTE} puncte câștigă duelul și un ostaș.`,
+      `Câștigă jocul cine strânge primul ${ostasi(DUELURI)}.`,
+    ],
+    reguliAcasa: {
+      singur: [
+        `De partea cealaltă stau ${COPII.length} copii, ținându-se de mână. Ei sunt ostașii pe care îi chemi.`,
+        'Apasă „Țară, țară, vrem ostași!”. Ei răspund „Pe cine?”, iar tu alegi un copil din lanț.',
+        'Răspunde corect și copilul vine la tine! Dacă greșești, lanțul ține și rămâne acolo.',
+        `Ai ${STRIGARI} strigări. Poți să-i aduci pe toți ${COPII.length}?`,
+      ],
+      kooli: [
+        'Unul strigă „Țară, țară, vrem ostași!”, celălalt răspunde „Pe cine?”. Apoi începe duelul.',
+        'Tu și Kooli primiți aceeași întrebare, în același timp. Cine răspunde primul corect ia punctul!',
+        'Dacă greșești, aștepți întrebarea următoare. Kooli mai greșește și el!',
+        `${PUNCTE} puncte câștigă duelul și un ostaș. Primul cu ${ostasi(DUELURI)} câștigă jocul.`,
+      ],
+      familie: [
+        'Fiecare are jumătatea lui de ecran. Unul strigă „Țară, țară, vrem ostași!”, celălalt răspunde „Pe cine?”.',
+        'Amândoi primiți aceeași întrebare. Cine răspunde primul corect ia punctul!',
+        'Dacă greșești, aștepți întrebarea următoare.',
+        `${PUNCTE} puncte câștigă duelul și un ostaș. Primul cu ${ostasi(DUELURI)} câștigă jocul.`,
+      ],
+      online: [
+        'Unul strigă „Țară, țară, vrem ostași!”, celălalt răspunde „Pe cine?”. Apoi începe duelul.',
+        'Amândoi primiți aceeași întrebare, fiecare pe telefonul lui. Cine răspunde primul corect ia punctul!',
+        'Dacă greșești, aștepți întrebarea următoare.',
+        `${PUNCTE} puncte câștigă duelul și un ostaș. Primul cu ${ostasi(DUELURI)} câștigă jocul.`,
+      ],
+    },
+    meci(ctx) {
+      return ctx.solo ? singur(ctx) : duel(ctx);
+    },
+  });
+
+  // ======================= duelul (cu Kooli, cu familia, online, și pe tabla clasei) =======================
+  function duel(ctx) {
+    const duo = ctx.acasa && (ctx.online || ctx.esteBot('right'));
+    ctx.zona.classList.add('tara');
+    if (duo) ctx.zona.classList.add('duo-acasa');
+    else if (ctx.acasa) ctx.zona.classList.add('fam-acasa');
+    const nume = (s) => ctx.jucator(s).nume;
+    const H = {};
+    const tabelaMijloc = el('div', { class: 'tabela-mijloc' });
+    const soldati = {};
+    const tabela = el('div', { class: 'tabela' });
+    for (const s of laturi) {
+      const j = ctx.jucator(s);
+      const mica = duo && (ctx.online ? s !== ctx.eu : j.bot);
+      const cercuri = Array.from({ length: PUNCTE }, () => el('i'));
+      const cron = el('i');
+      const parte = el('div', { class: 'parte' });
+      const cls = [`jumatate ${s}`, j.bot ? 'la-kooli' : j.departe ? 'la-distanta' : '', duo ? (mica ? 'mica' : 'mare') : ''].join(' ').trim();
+      const sec = el('section', { class: cls }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.bot ? `🤖 ${j.nume}` : j.nume), el('span', { class: 'cercuri' }, cercuri)), el('div', { class: 'cronometru' }, cron), parte);
+      H[s] = { sec, cercuri, cron, parte };
+      soldati[s] = el('span', { class: 'soldati' });
+    }
+    tabela.append(el('div', { class: 'ost left' }, el('b', {}, nume('left')), soldati.left), tabelaMijloc, el('div', { class: 'ost right' }, el('b', {}, nume('right')), soldati.right));
+    ctx.zona.append(tabela, H.left.sec, H.right.sec);
+
+    const victorii = { left: 0, right: 0 };
+    const corecte = { left: 0, right: 0 };
+    let puncte = { left: 0, right: 0 };
+    let rezultate = []; // cine a luat fiecare punct din duelul curent
+    let runda = 0;
+    let nrEx = 0; // numărul întrebării, în tot jocul (la fel pe ambele telefoane)
+    let exDuel = 0;
+    let provocator = ctx.rand() < 0.5 ? 'left' : 'right';
+    let cur = null; // întrebarea în curs
+    const deDeparte = {}; // online: rezultatele celuilalt telefon, sosite înainte de întrebarea lor
+    let timerCursa = null;
+    const scoruri = () => ({ ...corecte });
+
+    const deseneazaSoldati = () => {
+      for (const s of laturi) soldati[s].replaceChildren(...Array.from({ length: DUELURI }, (_, i) => el('span', { class: i < victorii[s] ? '' : 'gol' }, '💂')));
+    };
+    const deseneazaTabela = () => {
+      const prel = exDuel > EXERCITII;
+      tabelaMijloc.replaceChildren(
+        el('div', {}, `Runda ${runda}`),
+        el('div', { style: { fontSize: '.85em', color: '#6b7280' } }, exDuel ? (prel ? `Prelungiri · întrebarea ${exDuel}` : `Întrebarea ${exDuel} din ${EXERCITII}`) : '⚔️'),
+        el('div', { class: 'puncte-ex' }, Array.from({ length: Math.max(EXERCITII, rezultate.length) }, (_, i) => el('span', { class: rezultate[i] || '' }))),
+      );
+      for (const s of laturi) H[s].cercuri.forEach((c, i) => c.classList.toggle('plin', i < puncte[s]));
+    };
+    const golesteVerdicte = () => ctx.zona.querySelectorAll('.verdict').forEach((v) => v.remove());
+    const verdict = (s, text, fel = '') => {
+      H[s].sec.querySelectorAll('.verdict').forEach((v) => v.remove());
+      H[s].parte.append(el('div', { class: `verdict ${fel}` }, text));
+    };
+    const pornesteCeas = (s, sec) => {
+      const c = H[s].cron;
+      c.style.transition = 'none';
+      c.style.transform = 'scaleX(1)';
+      void c.offsetWidth;
+      if (!sec) return;
+      c.style.transition = `transform ${sec}s linear`;
+      c.style.transform = 'scaleX(0)';
+    };
+    const opresteCeasuri = () => laturi.forEach((s) => {
+      const c = H[s].cron;
+      const t = getComputedStyle(c).transform;
+      c.style.transition = 'none';
+      c.style.transform = t === 'none' ? 'scaleX(1)' : t;
+    });
+
+    ctx.laTimp = () => {
+      const w = victorii.left !== victorii.right ? (victorii.left > victorii.right ? 'left' : 'right') : puncte.left !== puncte.right ? (puncte.left > puncte.right ? 'left' : 'right') : corecte.left !== corecte.right ? (corecte.left > corecte.right ? 'left' : 'right') : 'egal';
+      ctx.sfarsit({ winner: w, scores: scoruri(), mesaj: '⏰ S-a terminat timpul!' });
+    };
+
+    // ---- „Țară, țară, vrem ostași!” – „Pe cine?” – „Pe …!” ----
+    function ritual() {
+      runda++;
+      exDuel = 0;
+      puncte = { left: 0, right: 0 };
+      rezultate = [];
+      cur = null;
+      deseneazaTabela();
+      deseneazaSoldati();
+      golesteVerdicte();
+      laturi.forEach((s) => pornesteCeas(s, 0));
+      const p = provocator;
+      const c = alt(p);
+      const jp = ctx.jucator(p);
+      const strig = el('button', { class: 'strigat-btn', disabled: true }, 'Țară, țară, vrem ostași!');
+      H[p].parte.replaceChildren(strig);
+      H[c].parte.replaceChildren(el('div', { class: 'asculta' }, 'Ascultă…'));
+      ctx.mutare(p, {
+        local(gata) {
+          strig.disabled = false;
+          strig.onclick = () => gata({});
+        },
+        asteapta() {
+          H[p].parte.append(el('div', { class: 'asculta' }, `⏳ ${jp.nume} strigă…`));
+        },
+        botMs: 1400,
+        bot: () => ({}),
+        aplica() {
+          ctx.sunet.fluier?.();
+          H[p].parte.replaceChildren(el('div', { class: 'balon' }, '„Țară, țară, vrem ostași!”'));
+          peCine(p, c);
+        },
+      });
+      if (jp.bot) H[p].parte.append(el('div', { class: 'asculta' }, '🤖 Kooli strigă…'));
+    }
+    function peCine(p, c) {
+      const jc = ctx.jucator(c);
+      const btn = el('button', { class: 'strigat-btn', disabled: true }, 'Pe cine?');
+      H[c].parte.replaceChildren(btn);
+      if (jc.bot) H[c].parte.append(el('div', { class: 'asculta' }, '🤖 Kooli răspunde…'));
+      ctx.mutare(c, {
+        local(gata) {
+          btn.disabled = false;
+          btn.onclick = () => gata({});
+        },
+        asteapta() {
+          H[c].parte.append(el('div', { class: 'asculta' }, `⏳ ${jc.nume} răspunde…`));
+        },
+        botMs: 1200,
+        bot: () => ({}),
+        aplica() {
+          ctx.sunet.pop();
+          H[c].parte.replaceChildren(el('div', { class: 'balon' }, '„Pe cine?”'));
+          ctx.dupa(700, () => {
+            H[p].parte.replaceChildren(el('div', { class: 'balon' }, `„Pe ${jc.nume || 'tine'}!”`));
+            ctx.sunet.pop();
+            ctx.dupa(1100, () => numaratoare(3));
+          });
+        },
+      });
+    }
+    function numaratoare(n) {
+      ctx.zona.querySelector('.numaratoare')?.remove();
+      const o = el('div', { class: 'numaratoare' }, el('span', {}, n ? String(n) : 'Start!'));
+      ctx.zona.append(o);
+      if (n) {
+        ctx.sunet.tic?.();
+        ctx.dupa(750, () => numaratoare(n - 1));
+      } else {
+        ctx.sunet.start?.();
+        ctx.dupa(550, () => (o.remove(), intrebare()));
+      }
+    }
+
+    // ---- o întrebare a duelului: aceeași pentru amândoi, primul răspuns corect ia punctul ----
+    // Cine a fost primul se hotărăște după timpul măsurat de telefonul fiecăruia pentru jucătorul lui (online îl trimite
+    // celuilalt), nu după ordinea în care sosesc mesajele: așa iese același rezultat pe ambele telefoane.
+    function intrebare() {
+      nrEx++;
+      exDuel++;
+      let ex = ctx.intrebare();
+      for (let i = 0; i < 6 && ex.potrivire; i++) ex = ctx.intrebare(); // la duel: întrebări cu variante (nu „unește”)
+      // dreapta vede variantele în altă ordine (pe același ecran nu se poate copia)
+      const ord = ctx.shuffle(ex.choices.map((_, i) => i));
+      const exPentru = { left: ex, right: ex.potrivire ? ex : { ...ex, choices: ord.map((i) => ex.choices[i]), correctIndex: ord.indexOf(ex.correctIndex) } };
+      const st = (cur = { k: nrEx, ex, start: performance.now(), rez: { left: null, right: null }, pierdut: {}, noduri: {}, decis: false });
+      golesteVerdicte();
+      deseneazaTabela();
+      for (const s of laturi) {
+        H[s].parte.replaceChildren();
+        const nod = ctx.raspunsuri(exPentru[s], {
+          side: s,
+          sursa: ex,
+          nuNota: true,
+          taste: ctx.tasteFor(s),
+          onRaspuns: (bine, i) => laRaspuns(st, s, bine, i),
+        });
+        st.noduri[s] = nod;
+        H[s].parte.prepend(nod);
+        pornesteCeas(s, ctx.timp(TIMP, ex));
+      }
+      // timpul: fiecare telefon îl măsoară doar pentru jucătorii lui (online, prietenul își trimite singur „timpul a expirat”)
+      ctx.dupa(TIMP * 1000, () => {
+        if (st !== cur || st.decis) return;
+        for (const s of laturi) if (!st.rez[s] && !ctx.laDistanta(s)) st.noduri[s].expira();
+      }, ex);
+      if (deDeparte[st.k]) for (const d of deDeparte[st.k].splice(0)) seteazaRez(st, d.side, d);
+    }
+
+    function laRaspuns(st, s, bine, i) {
+      if (ctx.laDistanta(s)) {
+        // răspunsul prietenului se vede pe tabla lui; rezultatul (cu timpul lui) vine separat, în mesajul „rez”
+        if (i >= 0) ctx.noteaza(st.ex, bine, s);
+        return;
+      }
+      if (i >= 0 || !st.pierdut[s]) ctx.noteaza(st.ex, bine, s); // nu se notează ca greșeală când doar a fost mai lent
+      const r = { k: st.k, side: s, c: bine, ms: Math.round(performance.now() - st.start) };
+      if (ctx.online) ctx.trimite('rez', r);
+      seteazaRez(st, s, r);
+    }
+
+    if (ctx.online)
+      ctx.asculta('rez', (d) => {
+        if (!d || !laturi.includes(d.side)) return;
+        if (cur && d.k === cur.k) return seteazaRez(cur, d.side, d);
+        if (!cur || d.k > cur.k) (deDeparte[d.k] ||= []).push(d);
+      });
+
+    function seteazaRez(st, s, r) {
+      if (st.decis || st.rez[s]) return;
+      st.rez[s] = { c: !!r.c, ms: Number(r.ms) || 0 };
+      const o = alt(s);
+      if (!ctx.laDistanta(s) && !st.pierdut[s]) {
+        if (r.c) ctx.sunet.ok();
+        else ctx.sunet.gresit();
+        if (!st.rez[o]) verdict(s, r.c ? 'Corect! ✓' : st.noduri[s] && r.ms >= ctx.timp(TIMP, st.ex) * 1000 - 50 ? 'Timpul a expirat!' : 'Greșit! Așteaptă întrebarea următoare.', r.c ? 'bine' : 'rau');
+      }
+      evalueaza(st);
+    }
+
+    function evalueaza(st) {
+      if (st.decis || st !== cur) return;
+      const R = st.rez;
+      if (R.left && R.right) {
+        const bune = laturi.filter((s) => R[s].c);
+        const w = !bune.length ? null : bune.length === 1 ? bune[0] : R.left.ms <= R.right.ms ? 'left' : 'right';
+        return decide(st, w);
+      }
+      for (const s of laturi) {
+        const o = alt(s);
+        if (!R[s]?.c || R[o] || ctx.laDistanta(o)) continue;
+        // s a răspuns corect; o (pe acest telefon) nu încă: dacă a trecut deja timpul lui s, punctul e al lui s
+        const trecut = performance.now() - st.start;
+        if (trecut >= R[s].ms) {
+          st.pierdut[o] = true;
+          return st.noduri[o].expira();
+        }
+        clearTimeout(timerCursa);
+        timerCursa = setTimeout(() => {
+          if (st !== cur || st.decis || st.rez[o]) return;
+          st.pierdut[o] = true;
+          st.noduri[o].expira();
+        }, R[s].ms - trecut);
+        return;
+      }
+    }
+
+    function decide(st, w) {
+      st.decis = true;
+      clearTimeout(timerCursa);
+      opresteCeasuri();
+      for (const s of laturi) if (st.rez[s].c) corecte[s]++;
+      rezultate.push(w || 'none');
+      golesteVerdicte();
+      if (w) {
+        puncte[w]++;
+        ctx.sunet.clopotel?.(1568);
+        verdict(w, ctx.esteLocal(w) ? 'Corect! +1 punct' : `Punctul e pentru ${nume(w)}!`, 'bine');
+        const l = alt(w);
+        verdict(l, st.rez[l].c ? `${nume(w)} a fost mai rapid!` : `Punctul e pentru ${nume(w)}!`, st.rez[l].c ? 'info' : '');
+      } else {
+        const timp = laturi.every((s) => st.rez[s].ms >= ctx.timp(TIMP, st.ex) * 1000 - 50);
+        laturi.forEach((s) => verdict(s, timp ? 'Timpul a expirat!' : 'Niciun punct de data asta.', 'info'));
+      }
+      deseneazaTabela();
+      ctx.dupa(st.ex.explicatie ? 3400 : 2000, () => {
+        if (w && puncte[w] >= PUNCTE) return duelCastigat(w);
+        intrebare();
+      });
+    }
+
+    function duelCastigat(w) {
+      victorii[w]++;
+      deseneazaSoldati();
+      cur = null;
+      const gata = victorii[w] >= DUELURI;
+      ctx.sunet.fanfaraMica?.();
+      ctx.zona.append(
+        el('div', { class: 'runda-gata' }, el('div', {},
+          el('div', { class: 'mare' }, '💂'),
+          el('h2', { style: { color: w === 'left' ? 'var(--rosu)' : 'var(--albastru)' } }, `${nume(w)} câștigă duelul!`),
+          el('p', {}, `Scor ${puncte.left} – ${puncte.right}. Un ostaș trece la ${nume(w)}.`),
+          el('p', {}, gata ? '🏁 Gata jocul!' : `Runda următoare strigă ${nume(alt(provocator))}.`),
+        )),
+      );
+      ctx.dupa(3600, () => {
+        ctx.zona.querySelector('.runda-gata')?.remove();
+        if (gata) return ctx.sfarsit({ winner: w, scores: scoruri(), mesaj: `Ostași: ${nume('left')} ${victorii.left} – ${victorii.right} ${nume('right')}` });
+        provocator = alt(provocator);
+        ritual();
+      });
+    }
+
+    deseneazaSoldati();
+    ritual();
+    return () => clearTimeout(timerCursa);
+  }
+
+  // ======================= singur: adu ostașii din lanțul de dincolo =======================
+  function singur(ctx) {
+    ctx.zona.classList.add('tara', 'singur-acasa');
+    const lant = COPII.map((e, i) => ({ e, i, acasa: false }));
+    let strigare = 0;
+    let corecte = 0;
+    const eticheta = el('span', {});
+    const cron = el('i');
+    const randDincolo = el('div', { class: 'rand-copii' });
+    const dincolo = el('div', { class: 'lant dincolo' }, el('div', { class: 'eticheta-lant' }, '🏰 Țara de dincolo'), randDincolo);
+    const randTai = el('div', { class: 'rand-copii' });
+    const aiTai = el('div', { class: 'lant ai-tai' }, randTai, el('div', { class: 'eticheta-lant' }, `🚩 Ostașii lui ${ctx.stanga.nume}`));
+    const parte = el('div', { class: 'parte' });
+    ctx.zona.append(
+      el('section', { class: 'jumatate left' }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, ctx.stanga.nume), eticheta), dincolo, el('div', { class: 'cronometru' }, cron), parte, aiTai),
+    );
+    const adusi = () => lant.filter((c) => c.acasa).length;
+    function deseneaza(alegere) {
+      eticheta.textContent = `📣 ${Math.min(strigare, STRIGARI)} / ${STRIGARI}`;
+      dincolo.classList.toggle('alege', !!alegere);
+      randDincolo.replaceChildren(...lant.filter((c) => !c.acasa).map((c) => el('button', { class: 'copil', disabled: !alegere, onclick: () => alegere?.(c) }, c.e)));
+      const ai = lant.filter((c) => c.acasa);
+      randTai.replaceChildren(...ai.map((c) => el('span', { class: 'copil' }, c.e)), ...Array.from({ length: COPII.length - ai.length }, () => el('span', { class: 'copil loc' })));
+    }
+    function final() {
+      const n = adusi();
+      const titlu = n === COPII.length ? 'Toți ostașii sunt la tine! 🏆' : n >= 4 ? 'Bravo, ai adus mulți ostași!' : n >= 2 ? 'Bine! Mai joci o dată?' : 'Data viitoare iese!';
+      ctx.sfarsit({ winner: 'left', scores: { left: corecte }, titlu, mesaj: `Ai răspuns corect la ${corecte} din ${strigare} întrebări.`, scorText: `${ostasi(n)} din ${COPII.length}` });
+    }
+    function strigat() {
+      if (adusi() === COPII.length || strigare >= STRIGARI) return ctx.dupa(600, final);
+      strigare++;
+      deseneaza(null);
+      cron.style.transition = 'none';
+      cron.style.transform = 'scaleX(1)';
+      const btn = el('button', { class: 'strigat-btn' }, 'Țară, țară, vrem ostași!');
+      parte.replaceChildren(btn);
+      btn.onclick = () => {
+        btn.onclick = null;
+        ctx.sunet.fluier?.();
+        parte.replaceChildren(el('div', { class: 'balon' }, '„Țară, țară, vrem ostași!”'));
+        ctx.dupa(900, () => {
+          ctx.sunet.pop();
+          parte.replaceChildren(el('div', { class: 'balon', style: { color: '#2366ba' } }, '„Pe cine?”'), el('div', { class: 'asculta' }, 'Alege un copil din lanț! 👆'));
+          deseneaza((c) => {
+            ctx.sunet.pop();
+            deseneaza(null);
+            [...randDincolo.children][lant.filter((x) => !x.acasa).indexOf(c)]?.classList.add('ales');
+            parte.replaceChildren(el('div', { class: 'balon' }, `„Pe ${c.e}!”`));
+            ctx.dupa(900, () => intrebare(c));
+          });
+        });
+      };
+    }
+    function intrebare(c) {
+      let gata = false;
+      const ex = ctx.intrebare('left');
+      const nod = ctx.raspunsuri(ex, {
+        taste: ['1', '2', '3', '4'],
+        onRaspuns(bine) {
+          gata = true;
+          clearTimeout(ceas);
+          cron.style.transition = 'none';
+          if (bine) {
+            corecte++;
+            c.acasa = true;
+            ctx.sunet.ok();
+            ctx.sunet.pasi?.();
+            parte.append(el('div', { class: 'verdict bine' }, `Corect! ${c.e} vine la tine!`));
+          } else {
+            ctx.sunet.gresit();
+            parte.append(el('div', { class: 'verdict rau' }, 'Lanțul a ținut! Rămâne acolo.'));
+          }
+          deseneaza(null);
+          ctx.dupa(ex.explicatie ? 3200 : 2000, strigat);
+        },
+      });
+      parte.replaceChildren(nod);
+      cron.style.transition = 'none';
+      cron.style.transform = 'scaleX(1)';
+      void cron.offsetWidth;
+      cron.style.transition = `transform ${ctx.timp(TIMP, nod.ex)}s linear`;
+      cron.style.transform = 'scaleX(0)';
+      const ceas = ctx.dupa(TIMP * 1000, () => !gata && nod.expira(), nod.ex);
+    }
+    strigat();
+  }
+})();
+</script>
+</body>
+</html>
