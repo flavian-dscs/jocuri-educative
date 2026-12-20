@@ -842,7 +842,16 @@ function duelAlege(c, prieten, info, mod = 'live') {
         alert(e.message);
       }
     } }, h('span', { class: 'ic' }, '⛏️'), h('b', {}, 'Mina împreună'), h('small', {}, 'Săpați amândoi până la comoară'));
-    const aleAplicatiei = () => [h('button', { class: 'f-joaca-opt clasic', onclick: () => traseuDoiNivel(c, 'online', prieten, () => duelAlege(c, prieten, info, 'joc')) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Cursă pe traseu'), h('small', {}, 'Traseul cu obstacole: cine ajunge primul?')), minaBtn];
+    const magazinBtn = h('button', { class: 'f-joaca-opt clasic', onclick: async () => {
+      magazinBtn.disabled = true;
+      try {
+        await magazinOnlineInvita(c, prieten);
+      } catch (e) {
+        magazinBtn.disabled = false;
+        alert(e.message);
+      }
+    } }, h('span', { class: 'ic' }, '🏪'), h('b', {}, 'Magazinul în doi'), h('small', {}, 'Aceiași clienți: cine servește mai mulți?'));
+    const aleAplicatiei = () => [h('button', { class: 'f-joaca-opt clasic', onclick: () => traseuDoiNivel(c, 'online', prieten, () => duelAlege(c, prieten, info, 'joc')) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Cursă pe traseu'), h('small', {}, 'Traseul cu obstacole: cine ajunge primul?')), minaBtn, magazinBtn];
     catalogJocuri('online').then((l) => grila.replaceChildren(...aleAplicatiei(), ...l.map((g) => {
       const b = h('button', { class: 'f-joaca-opt clasic', onclick: () => invitaLaJoc(c, prieten, g, b) }, h('span', { class: 'ic' }, g.icon), h('b', {}, g.titlu), h('small', {}, g.descriere));
       return b;
@@ -2750,7 +2759,8 @@ function familieCeJucam(c, partener) {
     card(h('div', { class: 'f-joaca jocuri' },
       h('button', { class: 'f-joaca-opt familie', onclick: () => joacaFamilie(c, partener) }, h('span', { class: 'ic' }, '❓'), h('b', {}, 'Întrebări pe rând'), h('small', {}, 'Câte 5 întrebări fiecare')),
       jocDeschis('traseu') ? h('button', { class: 'f-joaca-opt familie', onclick: () => traseuDoiNivel(c, 'familie', partener, () => familieCeJucam(c, partener)) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Cursă pe traseu'), h('small', {}, 'Pe rând: câștigă timpul mai bun')) : null,
-      jocDeschis('lume') ? h('button', { class: 'f-joaca-opt familie', onclick: () => minaPeRand(c, 'familie', partener) }, h('span', { class: 'ic' }, '⛏️'), h('b', {}, 'Mina împreună'), h('small', {}, 'Pe rând, săpați până la comoară')) : null)),
+      jocDeschis('lume') ? h('button', { class: 'f-joaca-opt familie', onclick: () => minaPeRand(c, 'familie', partener) }, h('span', { class: 'ic' }, '⛏️'), h('b', {}, 'Mina împreună'), h('small', {}, 'Pe rând, săpați până la comoară')) : null,
+      jocDeschis('magazin') ? h('button', { class: 'f-joaca-opt familie', onclick: () => magazinFamilie(c, partener) }, h('span', { class: 'ic' }, '🏪'), h('b', {}, 'De-a magazinul'), h('small', {}, 'Unul cumpără, celălalt vinde și dă restul')) : null)),
     cardJocuri('familie', (g) => deschideJocClasic(c, g, { mod: 'familie', cu: partener.nume }, () => familieCeJucam(c, partener))),
   );
 }
@@ -2775,6 +2785,7 @@ function arataInvitatiaLaJoc(c, inv, dif = 0) {
       inchide();
       if (st.joc === 'traseu') return traseuOnline(c, st);
       if (st.joc === 'mina') return minaOnline(c, st);
+      if (st.joc === 'magazin') return magazinOnline(c, st);
       const g = (await catalogJocuri(null, { toate: true })).find((x) => x.id === st.joc) || { id: st.joc, titlu: st.titlu };
       deschideJocClasic(c, g, { mod: 'online', cu: inv.cu.first_name, online: st });
     } catch (e) {
@@ -2856,7 +2867,8 @@ function joacaKooliNivel(c) {
     card(butonRoata(c, 'kooli', null, 'Roata alege ce jucăm noi doi!')),
     jocDeschis('traseu') ? card(h('div', { class: 'f-joaca jocuri' },
       h('button', { class: 'f-joaca-opt kooli', onclick: () => traseuDoiNivel(c, 'kooli', null, () => joacaKooliNivel(c)) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Cursă pe traseu'), h('small', {}, 'Cine ajunge primul la 🏆?')),
-      jocDeschis('lume') ? h('button', { class: 'f-joaca-opt kooli', onclick: () => minaPeRand(c, 'kooli', KOOLI_NIVELE[0]) }, h('span', { class: 'ic' }, '⛏️'), h('b', {}, 'Mina împreună'), h('small', {}, 'Săpăm până la comoară; mă ajuți când greșesc')) : null)) : null,
+      jocDeschis('lume') ? h('button', { class: 'f-joaca-opt kooli', onclick: () => minaPeRand(c, 'kooli', KOOLI_NIVELE[0]) }, h('span', { class: 'ic' }, '⛏️'), h('b', {}, 'Mina împreună'), h('small', {}, 'Săpăm până la comoară; mă ajuți când greșesc')) : null,
+      jocDeschis('magazin') ? h('button', { class: 'f-joaca-opt kooli', onclick: () => magazinKooliNivel(c) }, h('span', { class: 'ic' }, '🏪'), h('b', {}, 'Magazinul în doi'), h('small', {}, 'Cine servește mai mulți clienți în 3 minute?')) : null)) : null,
     cardJocuri('kooli', (g) => deschideJocClasic(c, g, { mod: 'kooli', cu: 'Kooli' }, () => joacaKooliNivel(c)), '🎲 Sau un joc al copilăriei cu Kooli'),
   );
 }
@@ -4809,6 +4821,505 @@ async function magazinEcran(c, tab = 'vanzare') {
           : t.deblocat ? h('button', { class: 'f-btn alb', onclick: async () => (await api(`/copii/${c.id}/magazin/tema`, { id: t.id }), magazinEcran(c, 'imbunatatiri')) }, 'Deschide')
             : h('button', { class: 'f-btn', disabled: d.lei < t.cost || (t.premium && !d.premium), onclick: () => cumpara('tema', t.id) }, `💵 ${t.cost} lei`))));
   }
+}
+
+// =================================================================== magazinul în doi
+// Cu Kooli sau cu un prieten online: două magazine alăturate, aceiași clienți, 3 minute; câștigă cine
+// servește corect mai mulți clienți. Cu familia: joc de rol pe același telefon (unul e clientul, celălalt vânzătorul).
+const MAGAZIN_DOI_SEC = 180;
+const MAGAZIN_KOOLI = { usor: { sec: [22, 32], gresit: 0.25 }, mediu: { sec: [15, 22], gresit: 0.15 }, greu: { sec: [10, 15], gresit: 0.08 } };
+const MAGAZIN_FAMILIE_TURE = 6; // 3 ca vânzător, 3 ca client
+const amestecaCu = (a, r) => {
+  const b = [...a];
+  for (let i = b.length - 1; i > 0; i--) {
+    const j = Math.floor(r() * (i + 1));
+    [b[i], b[j]] = [b[j], b[i]];
+  }
+  return b;
+};
+const raftDoi = (D, g) => D.produse.map((p, i) => ({ ...p, pret: D.preturi[g][i] }));
+/** Variantele pentru „Cât costă tot?” (ca pe server). */
+function varianteTotal(comanda, total, g, r) {
+  const pas = g === 4 ? 50 : 100;
+  const v = new Set([total]);
+  for (const x of [total + pas, total - pas, total + comanda[0].pret, comanda.reduce((a, p) => a + p.pret, 0), total + 10 * pas, total - 10 * pas, total + 2 * pas]) if (x > 0 && v.size < 4) v.add(x);
+  return amestecaCu([...v], r);
+}
+/** Un client al magazinului în doi: din același „zar” (seed), ambele telefoane văd aceiași clienți. */
+function clientMagazinDoi(D, g, r) {
+  const raft = raftDoi(D, g);
+  const max = D.max_total[g];
+  let comanda;
+  let total = 0;
+  for (let k = 0; k < 50; k++) {
+    const tipuri = 1 + Math.floor(r() * (g === 1 ? 1 : g === 3 ? 3 : 2));
+    comanda = amestecaCu(raft, r).slice(0, tipuri).map((p) => ({ emoji: p.emoji, nume: p.nume, pret: p.pret, cant: 1 + Math.floor(r() * (g >= 3 ? 3 : 2)) }));
+    total = comanda.reduce((a, p) => a + p.pret * p.cant, 0);
+    if (total <= max) break;
+  }
+  if (total > max) {
+    comanda = [{ ...comanda[0], cant: 1 }];
+    total = comanda[0].pret;
+  }
+  let pi = D.plati.findIndex((b) => b > total);
+  if (g >= 3 && pi < D.plati.length - 1 && r() < 0.3) pi++;
+  const plata = D.plati[g === 1 ? 0 : pi];
+  const optiuni = varianteTotal(comanda, total, g, r);
+  const [emoji, nume] = D.clienti[Math.floor(r() * D.clienti.length)];
+  return { client: { emoji, nume }, comanda, total, plata, rest: plata - total, optiuni };
+}
+const comandaText = (comanda) => comanda.map((p) => `${p.cant} × ${p.emoji} ${p.nume}`).join(', ');
+
+/**
+ * Servirea unui client (totalul, apoi restul cu bancnote). Răspunsurile se verifică pe loc.
+ * `fara_corectura`: vânzătorul e un adult din familie; nu-i arătăm dacă a greșit (copilul verifică după).
+ */
+function servesteClient(c, { zona, clientEl, x, bancnote, fara_corectura = false, rapid = false, activ = () => zona.isConnected }) {
+  return new Promise((gata) => {
+    clientEl.replaceChildren(h('div', { class: 'f-mag-om intra' }, x.client.emoji), h('div', { class: 'f-mag-bula' }, h('b', {}, `${x.client.nume}: `), `Aș vrea ${comandaText(x.comanda)}.`));
+    const detalii = h('div', { class: 'f-mag-comanda' }, x.comanda.map((p) => h('div', {}, h('span', {}, `${p.cant} × ${p.emoji} ${p.nume}`), h('span', {}, `${sumaLei(p.pret)} bucata`))));
+    const variante = x.optiuni.map((v, i) => h('button', { class: 'f-varianta', onclick: () => {
+      variante.forEach((b) => (b.disabled = true));
+      const okT = v === x.total;
+      if (fara_corectura) {
+        variante[i].classList.add('ales');
+        return setTimeout(() => rest(okT, v), 300);
+      }
+      variante[x.optiuni.indexOf(x.total)].classList.add('bine');
+      if (!okT) variante[i].classList.add('rau');
+      window.Joc?.sunet?.[okT ? 'ok' : 'gresit']?.();
+      if (!okT) zona.firstChild.append(h('div', { class: 'lume-rezultat rau' }, h('b', {}, `Totalul corect este ${sumaLei(x.total)}: ${x.comanda.map((p) => `${p.cant} × ${sumaLei(p.pret)}`).join(' + ')}.`)));
+      setTimeout(() => rest(okT, v), okT ? (rapid ? 450 : 800) : rapid ? 1900 : 2600);
+    } }, sumaLei(v)));
+    const qMag = { prompt: `${x.client.nume} vrea ${x.comanda.map((p) => `${p.cant} ${p.nume}, ${sumaLei(p.pret)} bucata`).join('; ')}. Cât costă tot?`, choices: x.optiuni.map(sumaLei) };
+    zona.replaceChildren(h('div', { class: 'lume-mina' }, h('div', { class: 'lume-mina-sus' }, h('h2', { class: 'f-intrebare' }, '🧮 Cât costă tot?'), kooliCiteste(c, qMag, () => zona.firstChild)), detalii, h('div', { class: 'f-variante doua' }, variante)));
+    function rest(okT, totalZis) {
+      if (!activ()) return;
+      const tava = [];
+      const tavaEl = h('div', { class: 'f-mag-tava' });
+      const suma = h('b', {});
+      const deseneaza = () => {
+        tavaEl.replaceChildren(...(tava.length ? tava.map((b, i) => bancnota(b, () => (tava.splice(i, 1), deseneaza()))) : [h('span', { class: 'f-mic' }, 'Atinge bancnotele de jos ca să le pui aici.')]));
+        suma.textContent = `Ai pus: ${sumaLei(tava.reduce((a, b) => a + b, 0))}`;
+      };
+      const total = fara_corectura ? totalZis : x.total;
+      zona.replaceChildren(h('div', { class: 'lume-mina' },
+        h('h2', { class: 'f-intrebare' }, '💵 Dă restul'),
+        h('p', { class: 'f-sub f-centru' }, `Totalul este ${sumaLei(total)}. ${x.client.nume} îți dă:`),
+        h('div', { class: 'f-centru' }, bancnota(x.plata, () => {})),
+        tavaEl, h('div', { class: 'f-centru' }, suma),
+        h('div', { class: 'f-mag-casa' }, bancnote.map((b) => bancnota(b, () => (tava.push(b), deseneaza())))),
+        h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: (e) => {
+          e.currentTarget.disabled = true;
+          const dat = tava.reduce((a, b) => a + b, 0);
+          const okR = dat === x.rest;
+          if (!activ()) return;
+          if (fara_corectura) return gata({ okT, okR, total: totalZis, rest: dat });
+          const fericit = okT && okR;
+          window.Joc?.sunet?.[okR ? 'ok' : 'gresit']?.();
+          clientEl.querySelector('.f-mag-om').textContent = fericit ? '😄' : okR ? '🙂' : '😕';
+          clientEl.querySelector('.f-mag-bula').replaceChildren(fericit ? 'Mulțumesc! Revin cu drag! 💛' : okR ? 'Mulțumesc!' : `Hm, restul trebuia să fie ${sumaLei(x.rest)}.`);
+          zona.replaceChildren(h('div', { class: `lume-rezultat ${okR ? 'bine' : 'rau'}` },
+            h('span', { class: 'mare' }, fericit ? '🤩' : okR ? '🙂' : '🤔'),
+            h('b', {}, okR ? `Rest corect: ${sumaLei(x.rest)}!` : `Restul corect era ${sumaLei(x.rest)}: ${sumaLei(x.plata)} − ${sumaLei(x.total)} = ${sumaLei(x.rest)}.`)));
+          setTimeout(() => gata({ okT, okR }), fericit ? (rapid ? 700 : 1200) : rapid ? 2000 : 2600);
+        } }, '✔ Dă restul'))));
+      deseneaza();
+    }
+  });
+}
+
+async function datMagazinDoi(c, inapoi) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se deschide magazinul… 🏪')));
+  try {
+    return await api(`/copii/${c.id}/magazin`);
+  } catch (e) {
+    pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: inapoi }, '← Înapoi'))));
+    return null;
+  }
+}
+
+/** Cursa la magazin (Kooli sau online): 3-2-1, apoi 3 minute de clienți. Întoarce scorul copilului. */
+function magazinCursa(c, { d, g, seed, cu, fataEl, titlu, iesi, rival }) {
+  const D = d.doi;
+  const r = mulberry(seed);
+  const clienti = [];
+  const clientNr = (i) => {
+    while (clienti.length <= i) clienti.push(clientMagazinDoi(D, g, r));
+    return clienti[i];
+  };
+  const eu = { bun: 0, rau: 0 };
+  const el = { bun: 0, rau: 0 };
+  const ceasEl = h('span', { class: 'f-pill' }, `⏱️ ${Math.floor(MAGAZIN_DOI_SEC / 60)}:${String(MAGAZIN_DOI_SEC % 60).padStart(2, '0')}`);
+  const scorEu = h('b', {}, '😄 0');
+  const scorEl = h('b', {}, '😄 0');
+  const stareEl = h('small', { class: 'f-mic' }, 'deschide ușa…');
+  const clientEl = h('div', { class: 'f-mag-client' });
+  const zona = h('div', {});
+  const ceas = cronometruJoc(c, d.ramas, () => gataPeAzi(c));
+  let terminat = false;
+  let tick = null;
+  const opreste = () => {
+    terminat = true;
+    clearInterval(tick);
+    ceas.opreste();
+    rival.opreste?.();
+  };
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => (opreste(), iesi()) }, '←'), h('div', { class: 'nume' }, titlu, h('small', {}, 'Cine servește corect mai mulți clienți?')), h('div', { class: 'dreapta' }, ceasEl)),
+    card(h('div', { class: 'f-mag-doi' },
+      h('div', { class: 'f-mag-doi-loc' }, avatar(c, 40), h('div', {}, h('div', { class: 'f-mic' }, 'Magazinul tău'), scorEu)),
+      h('div', { class: 'f-mag-doi-loc' }, fataEl, h('div', {}, h('div', { class: 'f-mic' }, `Magazinul lui ${cu}`), scorEl, stareEl)))),
+    card(h('div', { class: 'f-mag-scena mic cofetarie' }, h('div', { class: 'f-mag-copertina' }), h('div', { class: 'f-mag-firma' }, `🏪 Magazinul ${alCui(c.first_name, c.gender)}`), clientEl, h('div', { class: 'f-mag-tejghea' }))),
+    card(zona),
+  );
+  const arataScor = () => {
+    scorEu.textContent = `😄 ${eu.bun}${eu.rau ? ` · 😕 ${eu.rau}` : ''}`;
+    scorEl.textContent = `😄 ${el.bun}${el.rau ? ` · 😕 ${el.rau}` : ''}`;
+  };
+  return new Promise((gata) => {
+    const final = () => {
+      if (terminat) return;
+      opreste();
+      clientEl.replaceChildren();
+      zona.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⏰'), h('h2', {}, 'Gata! Magazinele se închid.')));
+      setTimeout(() => gata({ eu, el }), 1200);
+    };
+    const servesteTot = async () => {
+      for (let i = 0; !terminat; i++) {
+        const { okT, okR } = await servesteClient(c, { zona, clientEl, x: clientNr(i), bancnote: D.bancnote[g], rapid: true, activ: () => !terminat && zona.isConnected });
+        if (terminat) return;
+        if (okT && okR) eu.bun++;
+        else eu.rau++;
+        arataScor();
+        rival.euServit?.(okT && okR, eu);
+      }
+    };
+    (async () => {
+      for (const n of ['3', '2', '1']) {
+        zona.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, n), h('p', { class: 'f-sub' }, 'Pregătește casa de marcat! 🧾')));
+        await new Promise((x) => setTimeout(x, 900));
+        if (!zona.isConnected) return opreste();
+      }
+      const sfarsit = Date.now() + MAGAZIN_DOI_SEC * 1000;
+      tick = setInterval(() => {
+        if (!zona.isConnected) return opreste();
+        const s = Math.max(0, Math.ceil((sfarsit - Date.now()) / 1000));
+        ceasEl.textContent = `⏱️ ${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+        ceasEl.classList.toggle('putin', s <= 20);
+        if (s <= 0) final();
+      }, 250);
+      rival.porneste((ok, text) => {
+        if (terminat) return;
+        if (ok === true) el.bun++;
+        else if (ok === false) el.rau++;
+        if (text) stareEl.textContent = text;
+        arataScor();
+      }, final);
+      servesteTot();
+    })();
+  });
+}
+
+/** Ecranul de la final, cu scorurile amândurora. */
+function magazinRezultat(c, { cu, eu, el, persK, asteptam, reia, inapoi, inapoiText = 'Înapoi' }) {
+  const loc = h('div', {});
+  const arata = (el2, nota) => {
+    const castig = eu.bun > el2.bun;
+    const egal = eu.bun === el2.bun;
+    if (castig) confettiSimplu();
+    loc.replaceChildren(h('div', { class: 'f-intro' },
+      persK ? imgEmotie(persK, castig ? 'bravo' : 'fericit', 110) : h('div', { class: 'ic' }, castig ? '🏆' : egal ? '🤝' : '🏪'),
+      h('h1', {}, castig ? `Ai câștigat, ${c.first_name}!` : egal ? 'Egalitate!' : `${cu} a servit mai mulți clienți!`),
+      h('div', { class: 'f-scor' }, h('span', {}, 'Tu', h('b', {}, `😄 ${eu.bun}`)), h('span', {}, 'clienți mulțumiți'), h('span', {}, cu, h('b', {}, `😄 ${el2.bun}`))),
+      h('p', { class: 'f-sub' }, `Ai servit corect ${eu.bun} din ${eu.bun + eu.rau} ${eu.bun + eu.rau === 1 ? 'client' : 'clienți'}.${nota ? ` ${nota}` : ''}`),
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: reia }, '🔁 Încă o dată'), h('button', { class: 'f-btn alb', onclick: inapoi }, inapoiText))));
+    return castig ? 1 : egal ? 0 : -1;
+  };
+  pagina(h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: inapoi }, '←'), h('div', { class: 'nume' }, '🏪 Magazinul în doi', h('small', {}, `Tu și ${cu}`))), card(loc));
+  if (asteptam) loc.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '⏳'), h('p', { class: 'f-sub' }, `Ai servit corect ${eu.bun} clienți. Așteptăm scorul lui ${cu}…`)));
+  else arata(el);
+  return arata;
+}
+
+/** 🤖 Alegerea lui Kooli pentru magazin. */
+function magazinKooliNivel(c) {
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => joacaKooliNivel(c) }, '←'), h('div', { class: 'nume' }, '🏪 Magazinul în doi', h('small', {}, 'Tu și Kooli, fiecare cu magazinul lui'))),
+    card(h('div', { class: 'f-kooli-intro' }, imgEmotie(Kooli.personajKooli(c), 'salut', 96, { apoi: 4500 }), h('p', {}, `Hai, ${c.first_name}, la întrecere! Avem fiecare câte un magazin și vin aceiași clienți la amândoi. Calculezi cât costă și dai restul. Cine servește corect mai mulți clienți în 3 minute?`))),
+    card(h('div', { class: 'f-joaca' }, KOOLI_NIVELE.map((n) => h('button', { class: `f-joaca-opt kooli-${n.id}`, onclick: () => magazinCuKooli(c, n) }, h('span', { class: 'ic' }, n.ic), h('b', {}, n.nume), h('small', {}, n.desc))))),
+  );
+}
+
+async function magazinCuKooli(c, niv) {
+  const inapoi = () => joacaKooliNivel(c);
+  const d = await datMagazinDoi(c, inapoi);
+  if (!d) return;
+  if (d.ramas === 0) return gataPeAzi(c);
+  const persK = Kooli.personajKooli(c);
+  const k = MAGAZIN_KOOLI[niv.id] || MAGAZIN_KOOLI.usor;
+  let t = null;
+  let oprit = false;
+  const fata = h('div', { class: 'f-mag-doi-kooli' }, imgEmotie(persK, 'ganditor', 44));
+  const emotie = (stare) => fata.replaceChildren(imgEmotie(persK, stare, 44));
+  const { eu, el } = await magazinCursa(c, {
+    d, g: d.clasa, seed: Math.floor(Math.random() * 1e9), cu: 'Kooli', fataEl: fata, titlu: '🏪 Magazin cu Kooli', iesi: inapoi,
+    rival: {
+      porneste: (laServit) => {
+        const pas = () => {
+          if (oprit) return;
+          emotie('ganditor');
+          laServit(null, '🧮 calculează…');
+          t = setTimeout(() => {
+            if (oprit) return;
+            const ok = Math.random() > k.gresit;
+            emotie(ok ? 'fericit' : 'trist');
+            laServit(ok, ok ? 'client mulțumit! 😄' : 'a greșit restul 😕');
+            t = setTimeout(pas, 1500);
+          }, (k.sec[0] + Math.random() * (k.sec[1] - k.sec[0])) * 1000 - 1500);
+        };
+        pas();
+      },
+      opreste: () => {
+        oprit = true;
+        clearTimeout(t);
+      },
+    },
+  });
+  const castig = eu.bun > el.bun;
+  try {
+    if (castig) {
+      const v = victoriiKooli(c);
+      localStorage.setItem(`kooli-victorii-${c.id}`, JSON.stringify({ ...v, [`magazin-${niv.id}`]: (v[`magazin-${niv.id}`] || 0) + 1 }));
+    }
+  } catch {}
+  magazinRezultat(c, { cu: 'Kooli', eu, el, persK, reia: () => magazinCuKooli(c, niv), inapoi });
+  Kooli.spuneText(castig ? `Bravo, ${c.first_name}! Ai servit mai mulți clienți decât mine!` : eu.bun === el.bun ? 'Egalitate! Suntem amândoi negustori buni!' : 'De data asta am servit eu mai mulți clienți. Mai încercăm?').catch?.(() => {});
+}
+
+/** 🌐 Invitația la magazinul în doi: alege „zarul” clienților și îl trimite prietenului. */
+async function magazinOnlineInvita(c, prieten) {
+  const d = await api(`/copii/${c.id}/magazin`);
+  if (d.ramas === 0) return gataPeAzi(c);
+  const st = await api(`/copii/${c.id}/joc-online`, { spre: prieten.id, joc: 'magazin' });
+  await api(`/copii/${c.id}/joc-online/${st.id}/ev`, { date: { tip: 'magazin', seed: Math.floor(Math.random() * 1e9), clasa: d.clasa } });
+  magazinOnline(c, st, d);
+}
+
+/** 🌐 Magazinul în doi, online: aceiași clienți pe ambele telefoane, 3 minute. */
+async function magazinOnline(c, st, d = null) {
+  const cu = st.cu?.first_name || 'prietenul tău';
+  let dupa = 0;
+  let inchis = false;
+  let seed = null;
+  let clasaLui = null;
+  let euPregatit = false;
+  let elPregatit = false;
+  let pornit = false;
+  let elFinal = null;
+  let euFinal = null;
+  let arataFinal = null;
+  let laServitEl = null;
+  let raportat = false;
+  const pleaca = () => {
+    if (inchis) return;
+    inchis = true;
+    api(`/copii/${c.id}/joc-online/${st.id}/iesire`, {}).catch(() => {});
+  };
+  const inapoi = () => (pleaca(), comunitate(c, 'prieteni'));
+  const trimite = (date) => api(`/copii/${c.id}/joc-online/${st.id}/ev`, { date }).catch(() => {});
+  const asteptare = h('p', { class: 'f-sub f-centru' }, st.stare === 'invitat' ? `Am trimis invitația. Îl așteptăm pe ${cu}…` : 'Deschidem magazinele…');
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: inapoi }, '←'), h('div', { class: 'nume' }, `🌐 Magazin cu ${cu}`, h('small', {}, 'Aceiași clienți, 3 minute'))),
+    card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🏪'), asteptare, h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: inapoi }, 'Renunț')))),
+  );
+  if (!d) {
+    try {
+      d = await api(`/copii/${c.id}/magazin`);
+    } catch (e) {
+      return asteptare.replaceWith(eroare(e.message));
+    }
+  }
+  const fata = st.cu ? avatar(st.cu, 40) : h('span', { class: 'f-tunel-fata' }, '🙂');
+  const elFin = () => elFinal || { bun: 0, rau: 0 };
+  const raporteaza = () => {
+    if (!arataFinal || !euFinal) return;
+    const rez = arataFinal(elFin(), elFinal ? '' : `${cu} a ieșit din joc.`);
+    if (raportat) return;
+    raportat = true;
+    const altul = st.eu === 'left' ? 'right' : 'left';
+    api(`/copii/${c.id}/joc-online/${st.id}/rezultat`, { castigator: rez > 0 ? st.eu : rez < 0 ? altul : null, scor: { [st.eu]: euFinal.bun, [altul]: elFin().bun } }).catch(() => {});
+  };
+  const porneste = async () => {
+    if (!euPregatit || !elPregatit || pornit || seed == null) return;
+    pornit = true;
+    const g = Math.min(d.clasa, clasaLui || d.clasa);
+    const { eu } = await magazinCursa(c, {
+      d, g, seed, cu, fataEl: fata, titlu: `🌐 Magazin cu ${cu}`, iesi: inapoi,
+      rival: {
+        porneste: (laServit) => {
+          laServitEl = laServit;
+          laServit(null, inchis ? `${cu} a ieșit` : 'servește…');
+        },
+        euServit: (ok) => trimite({ tip: 'servit', ok }),
+      },
+    });
+    euFinal = eu;
+    await trimite({ tip: 'final', bun: eu.bun, rau: eu.rau });
+    arataFinal = magazinRezultat(c, { cu, eu, el: elFin(), asteptam: !elFinal && !inchis, reia: () => (pleaca(), duelAlege(c, st.cu, { n: 5 }, 'joc')), inapoi, inapoiText: '👫 Prietenii' });
+    if (elFinal || inchis) raporteaza();
+    else setTimeout(() => !raportat && raporteaza(), 8000);
+  };
+  while (!inchis) {
+    let r;
+    try {
+      r = await api(`/copii/${c.id}/joc-online/${st.id}/ev?dupa=${dupa}`);
+    } catch {
+      await new Promise((x) => setTimeout(x, 2000));
+      continue;
+    }
+    for (const e of r.ev) {
+      dupa = e.n;
+      const x = e.date || {};
+      if (x.tip === 'magazin') seed = x.seed;
+      if (e.cine === st.eu) continue;
+      if (x.tip === 'magazin') {
+        clasaLui = x.clasa;
+        if (!euPregatit) {
+          euPregatit = true;
+          trimite({ tip: 'pregatit', clasa: d.clasa });
+        }
+      } else if (x.tip === 'pregatit') {
+        clasaLui = x.clasa;
+        elPregatit = true;
+        if (!euPregatit) {
+          euPregatit = true;
+          trimite({ tip: 'pregatit', clasa: d.clasa });
+        }
+      } else if (x.tip === 'servit') laServitEl?.(!!x.ok, x.ok ? 'client mulțumit! 😄' : 'a greșit 😕');
+      else if (x.tip === 'final') {
+        elFinal = { bun: x.bun || 0, rau: x.rau || 0 };
+        laServitEl?.(null, 'a terminat ⏰');
+        raporteaza();
+      }
+      porneste();
+    }
+    const s = r.stare.stare;
+    if (s === 'refuzat' || s === 'expirat' || s === 'anulat') {
+      inchis = true;
+      asteptare.textContent = s === 'refuzat' ? `${cu} nu poate acum. Încearcă mai târziu! 🙂` : 'Invitația a expirat.';
+      break;
+    }
+    if (s === 'abandonat') {
+      inchis = true;
+      if (!pornit) asteptare.textContent = `${cu} a ieșit din joc.`;
+      else if (!euFinal) laServitEl?.(null, `${cu} a ieșit 🚪`);
+      else raporteaza();
+      break;
+    }
+    if (elFinal && euFinal) break;
+  }
+}
+
+/** 👪 Magazinul cu familia: joc de rol pe același telefon. Pe rând: copilul e vânzătorul, apoi clientul (și verifică restul). */
+async function magazinFamilie(c, partener) {
+  const inapoi = () => familieCeJucam(c, partener);
+  const d = await datMagazinDoi(c, inapoi);
+  if (!d) return;
+  if (d.ramas === 0) return gataPeAzi(c);
+  const D = d.doi;
+  const g = d.clasa;
+  const raft = raftDoi(D, g);
+  const ceas = cronometruJoc(c, d.ramas, () => gataPeAzi(c));
+  const pn = partener.nume;
+  const scor = { vanzator: 0, verificat: 0, parinte: 0 };
+  const clientEl = h('div', { class: 'f-mag-client' });
+  const zona = h('div', {});
+  const titluTura = h('small', {}, '');
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: () => (ceas.opreste(), inapoi()) }, '←'), h('div', { class: 'nume' }, `🏪 Magazin cu ${pn}`, titluTura), h('div', { class: 'dreapta' }, ceas.pill)),
+    card(h('div', { class: 'f-mag-scena mic cofetarie' }, h('div', { class: 'f-mag-copertina' }), h('div', { class: 'f-mag-firma' }, '🏪 Magazinul familiei'), clientEl, h('div', { class: 'f-mag-tejghea' }))),
+    card(zona),
+  );
+  const pas = (ic, text, buton) => new Promise((gata) => zona.replaceChildren(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, ic), h('p', { class: 'f-sub' }, text), h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: gata }, buton)))));
+  /** Clientul alege produsele și bancnota cu care plătește. */
+  const cumpara = (cine) => new Promise((gata) => {
+    clientEl.replaceChildren();
+    const cos = new Map();
+    const total = () => [...cos.entries()].reduce((a, [i, n]) => a + raft[i].pret * n, 0);
+    const cosEl = h('div', { class: 'f-mag-comanda' });
+    const plataEl = h('div', {});
+    const deseneaza = () => {
+      cosEl.replaceChildren(...(cos.size ? [...cos.entries()].map(([i, n]) => h('div', {}, h('span', {}, `${n} × ${raft[i].emoji} ${raft[i].nume}`), h('button', { class: 'btn-mic', title: 'Scoate', onclick: () => (n > 1 ? cos.set(i, n - 1) : cos.delete(i), deseneaza()) }, '−'))) : [h('span', { class: 'f-mic' }, 'Coșul e gol. Atinge produsele de mai sus.')]));
+      const t = total();
+      const plati = D.plati.filter((b) => b > t).slice(0, 3);
+      plataEl.replaceChildren(...(cos.size ? [h('p', { class: 'f-sub f-centru' }, 'Cu ce bancnotă plătești?'), h('div', { class: 'f-mag-casa' }, plati.map((b) => bancnota(b, () => {
+        const comanda = [...cos.entries()].map(([i, n]) => ({ emoji: raft[i].emoji, nume: raft[i].nume, pret: raft[i].pret, cant: n }));
+        gata({ comanda, total: t, plata: b, rest: b - t, optiuni: varianteTotal(comanda, t, g, Math.random) });
+      })))] : []));
+    };
+    zona.replaceChildren(h('div', { class: 'lume-mina' },
+      h('h2', { class: 'f-intrebare' }, `🛍️ ${cine} cumpără`),
+      h('div', { class: 'f-mag-raft-doi' }, raft.map((p, i) => h('button', { class: 'f-mag-produs-btn', onclick: (e) => {
+        const b = e.currentTarget;
+        if (total() + p.pret > D.max_total[g]) return (b.classList.add('scutura'), setTimeout(() => b.classList.remove('scutura'), 500));
+        cos.set(i, (cos.get(i) || 0) + 1);
+        deseneaza();
+      } }, h('span', { class: 'em' }, p.emoji), h('span', { class: 'pret' }, sumaLei(p.pret))))),
+      h('p', { class: 'f-mic f-centru' }, '🧺 Coșul:'), cosEl, plataEl));
+    deseneaza();
+  });
+  for (let tura = 0; tura < MAGAZIN_FAMILIE_TURE; tura++) {
+    if (!zona.isConnected) return;
+    const copilVinde = tura % 2 === 0;
+    titluTura.textContent = `Tura ${tura + 1} din ${MAGAZIN_FAMILIE_TURE}: ${copilVinde ? `tu vinzi, ${pn} cumpără` : `${pn} vinde, tu cumperi`}`;
+    if (tura === 0) await pas('🛍️', `Tu ești vânzătorul, ${c.first_name}, iar ${pn} e clientul. ${pn} alege ce cumpără și plătește. Tu calculezi cât costă și dai restul. Apoi schimbați rolurile!`, `🛍️ ${pn} cumpără`);
+    else if (copilVinde) await pas('🔄', `Schimbăm rolurile! Acum tu vinzi, iar ${pn} cumpără. Dă-i telefonul lui ${pn}.`, `🛍️ ${pn} cumpără`);
+    else await pas('🔄', `Schimbăm rolurile! Acum tu ești clientul, ${c.first_name}, iar ${pn} vinde. Alege ce cumperi!`, '🛍️ Cumpăr eu');
+    if (!zona.isConnected) return;
+    const cos = await cumpara(copilVinde ? pn : c.first_name);
+    if (!zona.isConnected) return;
+    const x = { ...cos, client: copilVinde ? { emoji: partener.copil ? '🧒' : partener.ic || '🙂', nume: pn } : { emoji: avatar(c, 54), nume: c.first_name } };
+    if (copilVinde) {
+      await pas('📱', `Gata cumpărăturile! Dă telefonul vânzătorului: ${c.first_name}.`, '🧾 Servesc clientul');
+      if (!zona.isConnected) return;
+      const { okT, okR } = await servesteClient(c, { zona, clientEl, x, bancnote: D.bancnote[g] });
+      if (okT && okR) scor.vanzator++;
+      continue;
+    }
+    await pas('📱', `Dă telefonul vânzătorului: ${pn}. (Pentru ${pn}: poți greși intenționat, ca să vezi dacă ${c.first_name} observă 😉)`, `🧾 ${pn} servește`);
+    if (!zona.isConnected) return;
+    const r = await servesteClient(c, { zona, clientEl, x, bancnote: D.bancnote[g], fara_corectura: true });
+    if (r.okT && r.okR) scor.parinte++;
+    // copilul verifică: totalul și restul primit sunt corecte?
+    await pas('📱', `Dă telefonul înapoi clientului: ${c.first_name}.`, '🔍 Verific');
+    if (!zona.isConnected) return;
+    const corect = r.okT && r.okR;
+    const verdict = await new Promise((gata) => {
+      const b = (t, v) => h('button', { class: 'f-varianta', onclick: () => gata(v) }, t);
+      zona.replaceChildren(h('div', { class: 'lume-mina' },
+        h('h2', { class: 'f-intrebare' }, `🔍 ${pn} a calculat corect?`),
+        h('div', { class: 'f-mag-comanda' }, x.comanda.map((p) => h('div', {}, h('span', {}, `${p.cant} × ${p.emoji} ${p.nume}`), h('span', {}, `${sumaLei(p.pret)} bucata`)))),
+        h('p', { class: 'f-sub f-centru' }, `${pn} a zis că totalul e ${sumaLei(r.total)}. Ai plătit cu ${bancnotaText(x.plata)} și ai primit rest ${sumaLei(r.rest)}.`),
+        h('div', { class: 'f-variante doua' }, b('✅ Da, e corect', true), b('❌ Nu, a greșit', false))));
+    });
+    const bine = verdict === corect;
+    if (bine) scor.verificat++;
+    window.Joc?.sunet?.[bine ? 'ok' : 'gresit']?.();
+    await pas(bine ? '🕵️' : '🤔', `${bine ? 'Bravo, ai verificat bine! ' : ''}${corect ? `${pn} a calculat corect: totalul ${sumaLei(x.total)}, restul ${sumaLei(x.rest)}.` : `Totalul corect era ${sumaLei(x.total)}, iar restul corect ${sumaLei(x.rest)}${r.okT ? '' : ` (${pn} a zis ${sumaLei(r.total)})`}${r.okR ? '' : `; ${pn} ți-a dat ${sumaLei(r.rest)}`}.`}`, 'Mai departe');
+  }
+  if (!zona.isConnected) return;
+  ceas.opreste();
+  const n = MAGAZIN_FAMILIE_TURE / 2;
+  if (scor.vanzator + scor.verificat >= n) confettiSimplu();
+  clientEl.replaceChildren();
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', onclick: inapoi }, '←'), h('div', { class: 'nume' }, '🏪 Magazinul în doi', h('small', {}, `Tu și ${pn}`))),
+    card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '🏪'), h('h1', {}, 'Magazinul s-a închis!'),
+      h('div', { class: 'f-scor' }, h('span', {}, 'Ca vânzător', h('b', {}, `😄 ${scor.vanzator}/${n}`)), h('span', {}, 'Ai verificat', h('b', {}, `🕵️ ${scor.verificat}/${n}`))),
+      h('p', { class: 'f-sub' }, `${pn} a servit corect ${scor.parinte} din ${n} clienți.`),
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => magazinFamilie(c, partener) }, '🔁 Încă o dată'), h('button', { class: 'f-btn alb', onclick: inapoi }, 'Înapoi')))),
+  );
 }
 
 // =================================================================== garderoba

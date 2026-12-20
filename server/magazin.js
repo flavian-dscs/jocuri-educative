@@ -64,6 +64,8 @@ function pentruCopil(s) {
     clienti: { azi: azi(m).clienti, max: premium ? CLIENTI_ZI.premium : CLIENTI_ZI.gratuit },
     bancnote: BANCNOTE[g],
     premium,
+    // pentru magazinul în doi (cu Kooli, familia sau un prieten): cofetăria întreagă, clienții se fac pe telefon
+    doi: { produse: TEME[0].produse.map(([id, emoji, nume]) => ({ id, emoji, nume })), preturi: PRETURI, bancnote: BANCNOTE, plati: PLATI, max_total: MAX_TOTAL, clienti: CLIENTI },
   };
 }
 

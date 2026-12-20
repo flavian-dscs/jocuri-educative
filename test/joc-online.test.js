@@ -124,6 +124,15 @@ test('jocurile clasei acasă: catalog, rezultat, joc online între prieteni', as
     const inv6 = (await p('GET', `/copii/${ioana.id}/joc-online`)).body.invitatii.find((x) => x.id === mi.body.id);
     assert.equal(inv6.icon, '⛏️');
     assert.equal((await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'nu-exista' })).status >= 400, true, 'doar jocuri cunoscute');
+
+    // magazinul în doi: invitația și datele pentru clienții făcuți pe telefon
+    const mg = await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'magazin' });
+    assert.equal(mg.status, 201);
+    assert.equal(mg.body.titlu, 'Magazinul în doi');
+    const dm = (await p('GET', `/copii/${alin.id}/magazin`)).body;
+    assert.equal(dm.doi.produse.length, 9);
+    assert.equal(dm.doi.preturi[dm.clasa].length, 9);
+    assert.ok(dm.doi.plati.length && dm.doi.clienti.length && dm.doi.max_total[dm.clasa] && dm.doi.bancnote[dm.clasa].length);
   } finally {
     server.close();
   }

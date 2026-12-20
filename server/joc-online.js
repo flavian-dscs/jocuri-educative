@@ -57,7 +57,7 @@ const CONECTAT_MS = 35000; // fără nicio cerere de atâta timp: prietenul a î
 // jocurile clasei care se pot juca online (restul doar singur, cu Kooli sau cu familia)
 const JOCURI = () => require('./games').GAMES.filter((g) => g.acasa?.includes('online')).map((g) => g.id);
 // jocurile aplicației jucate online în doi (aceeași invitație și aceleași evenimente)
-const ALE_APLICATIEI = { traseu: { title: 'Cursa pe traseu', icon: '🏃' }, mina: { title: 'Mina împreună', icon: '⛏️' } };
+const ALE_APLICATIEI = { traseu: { title: 'Cursa pe traseu', icon: '🏃' }, mina: { title: 'Mina împreună', icon: '⛏️' }, magazin: { title: 'Magazinul în doi', icon: '🏪' } };
 const joculDin = (id) => require('./games').getGame(id) || ALE_APLICATIEI[id] || null;
 
 const CO = () => require('./comunitate');
