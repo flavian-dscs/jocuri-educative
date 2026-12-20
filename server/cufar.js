@@ -21,6 +21,8 @@ const APP = {
   meserii: ['De-a meseriile', '👷'],
   'traseu-meu': ['Traseul meu', '🛠️'],
   oras: ['Orașul Isteț', '🏙️'],
+  sah: ['Școala de șah', '♟️'],
+  culori: ['Bătălia Culorilor', '💦'],
 };
 const START = ['animale', 'traseu', 'x-si-0', 'sotron'];
 // [lecții terminate, joc]
@@ -28,9 +30,11 @@ const DESCOPERIRI = [
   [2, 'magazin'],
   [4, 'spanzuratoarea'],
   [6, 'lume'],
+  [8, 'sah'],
   [9, 'nu-te-supara-frate'],
   [10, 'oras'],
   [12, 'meserii'],
+  [14, 'culori'],
   [16, 'escape-classroom'],
   [20, 'traseu-meu'],
   [25, 'quiz-arena'],

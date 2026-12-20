@@ -33,7 +33,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 1. [x] Emoțiile lui Globi și Noti.
 
 **Urmează (ordinea confirmată)**
-2. [ ] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
+2. [x] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
    Propunerea: doc-ul „Orașul Isteț — propunere”. Decis de Flavian (20 dec.): mai multe clădiri și meserii (20 în centru,
    18 în 3 cartiere, 36 de meserii); „De-a meseriile” rămâne și joc separat.
    - [x] Etapa 1, centrul (publicat în v112): 20 de clădiri (Casa mea, Gara, 18 meserii: 13 din „De-a meseriile”
@@ -57,7 +57,32 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      plus „📍 Mergi la prieten”, cu săgeata până lângă el. Mișcările nu se salvează. 2 abțibilduri noi: Orașul cu
      prietenii, Gașca din oraș (5 orașe cu prietenii).
    - De hotărât: Premium pentru cartiere? (la final, cu restul Premium).
-3. [ ] Școala de șah a lui Kooli (lecții: piesele, mutările, strategii simple).
+3. [ ] Școala de șah a lui Kooli (propunerea aprobată de Flavian: centuri, colecția de table și piese, partide cu
+   prietenii live și pe rând, doar cu reacții din listă, fără chat).
+   - [x] Etapa 1 (nepublicată încă): tabla, piesele și lecțiile treptelor 1–4 (17 lecții cu Pioni; Kooli greșește
+     ca să-l corecteze copilul). Tabla crește 4×4 → 6×6 → 8×8. Regulile complete (șah, mat, pat, rocadă,
+     transformare, luarea în trecere), verificate pe server. Centurile albă, galbenă, portocalie și verde, cu diplomă.
+     Războiul pionilor cu Kooli (3 bănuți pe victorie, cel mult 5 pe zi). Colecția: 8 table și 6 seturi de piese, pe
+     bănuți. 9 abțibilduri noi. În cufăr: se descoperă la 8 lecții.
+   - [ ] Etapa 2: problemele zilei (5 niveluri, seria zilelor).
+   - [ ] Etapa 3: partide cu Pioni (3 niveluri) și cu familia; treapta 5 (strategii), centura albastră.
+   - [ ] Etapa 4: partide cu prietenii, live și pe rând, cu reacții din listă.
+   - Lipsesc: emoțiile animate ale lui Pioni; vocile lecțiilor (după 18 ianuarie 2027).
+3b. [~] 💦 Bătălia Culorilor: joc 3D de ochit pentru 6–11 ani, fără sânge și fără moarte (cerut de Flavian pe
+   20 decembrie 2026). Propunerea: https://claude.ai/artifact/5uHAcCzJ6ec42f6sNXjqs5.
+   Deciziile lui Flavian: numele „Bătălia Culorilor” (îi plac toate, se poate schimba); se ochește în toate cele
+   4 feluri de ținte (pete de noroi, monștri din baloane, roboței, extratereștri pufoși); întrebările sunt din
+   toată materia clasei copilului; Kooli îl însoțește pe copil, Labo ține Laboratorul.
+   - [x] Etapa 1: parcul cu 10 valuri și steluțe (3/6/10), Laboratorul lui Labo (5 întrebări pe set, un cristal
+     pe răspuns bun, 20 pe zi; 60 pe perioada testării), 3 stropitori (pistol, dublă, tun cu baloane) și 3
+     abilități (salt dublu, role, scut-umbrelă) deblocate pentru totdeauna, recorduri, 8 abțibilduri, în cufăr.
+   - [ ] Etapa 2–4: încă 4 lumi cu „șefi” prietenoși, restul stropitorilor și abilităților, Lada-întrebare,
+     costume; joc în doi (co-op); arena „Pictează”.
+3c. [ ] Orașul Isteț și Lumea Cuburilor online cu mai mulți prieteni (cerut de Flavian pe 20 decembrie 2026).
+   Azi: orașul merge online doar cu un prieten; în Lumea Cuburilor sunt doar vizite. Propunerea (până la 4 copii,
+   construit în direct, doar prieteni aprobați de părinți, fără chat):
+   https://claude.ai/artifact/ApYNa9NFCb21rZZSPFSmpP. Așteaptă deciziile lui Flavian (câți copii, cine intră,
+   cuburile musafirilor, ordinea, când începem).
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
 5. [ ] Grădina mea + sezonul lunar.
 6. [ ] Desenul meu animat (copilul își alege personajul; după creditele de voce).
@@ -65,8 +90,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    nu fără regulile sporturilor.
 
 **În așteptare (depind de Flavian)**
-- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso.
-  Lipsesc GIF-urile pentru Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
+- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso,
+  Semi.
+  Lipsesc GIF-urile pentru Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
 - [ ] Lecțiile rămase din clasa a IV-a: Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
   Muzică 11, Joc și mișcare 9 — după refacerea cu emoții. Fără lecțiile noi de Ed. fizică (29): „fără lecțiile la sport”.

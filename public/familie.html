@@ -175,6 +175,8 @@
   .f-joaca-fata { font-size: 1.9rem; line-height: 1; }
   .f-joc.meserii { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
   .f-joc.oras { background: linear-gradient(135deg, #f97316, #0ea5e9); }
+  .f-joc.sah { background: linear-gradient(135deg, #334155, #16a34a); }
+  .f-joc.culori { background: linear-gradient(135deg, #0ea5e9, #a855f7 60%, #f97316); }
   .f-meserii { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
   .f-meserie { border: 3px solid #e3e7ef; background: #fff; border-radius: 20px; padding: 10px 8px 12px; display: grid; justify-items: center; gap: 3px; font: inherit; cursor: pointer; box-shadow: 0 4px 0 #e3e7ef; }
   .f-meserie:hover { border-color: #1f5fd1; transform: translateY(-2px); }
@@ -465,7 +467,7 @@
   /* Lumea Cuburilor */
   body.lume-deschisa { overflow: hidden; }
   .lume-ecran { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; background: #9fd8ff; touch-action: none; user-select: none; -webkit-user-select: none; }
-  .lume-sus { display: flex; align-items: center; gap: 8px; padding: 8px 10px; background: #ffffffe6; box-shadow: 0 2px 8px #0002; z-index: 3; }
+  .lume-sus { display: flex; align-items: center; gap: 8px; padding: calc(8px + env(safe-area-inset-top)) calc(10px + env(safe-area-inset-right)) 8px calc(10px + env(safe-area-inset-left)); background: #ffffffe6; box-shadow: 0 2px 8px #0002; z-index: 3; }
   .lume-titlu { font-weight: 900; line-height: 1.1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .lume-titlu small { display: block; font-size: .75rem; color: #64748b; font-weight: 700; }
   .lume-dreapta { margin-left: auto; display: flex; gap: 6px; }
@@ -482,12 +484,12 @@
   .lume-btn.mina.sclipeste { animation: mina-sclipeste 1s ease-in-out infinite; }
   @keyframes mina-sclipeste { 50% { box-shadow: 0 0 0 5px #ffd84d, 0 0 22px 6px #ffd84d; transform: scale(1.08); } }
   .lume-btn.inima.dat { background: #ffe4e6; }
-  .lume-moduri { position: absolute; top: 64px; left: 50%; transform: translateX(-50%); z-index: 3; display: flex; gap: 4px; background: #ffffffd9; padding: 4px; border-radius: 14px; box-shadow: 0 2px 8px #0002; }
+  .lume-moduri { position: absolute; top: calc(64px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); z-index: 3; display: flex; gap: 4px; background: #ffffffd9; padding: 4px; border-radius: 14px; box-shadow: 0 2px 8px #0002; }
   .lume-moduri button { border: 0; background: transparent; padding: 8px 12px; border-radius: 10px; font: inherit; font-weight: 900; cursor: pointer; white-space: nowrap; }
   .lume-moduri button.ales { background: #2563eb; color: #fff; }
   .lume-scena { position: relative; flex: 1; overflow: hidden; }
   .lume-canvas { display: block; width: 100%; height: 100%; touch-action: none; }
-  .lume-bara { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); display: flex; gap: 6px; max-width: calc(100% - 20px); overflow-x: auto; padding: 6px; background: #1e293bcc; border-radius: 16px; scrollbar-width: none; }
+  .lume-bara { position: absolute; left: 50%; bottom: calc(10px + env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; gap: 6px; max-width: calc(100% - 20px); overflow-x: auto; padding: 6px; background: #1e293bcc; border-radius: 16px; scrollbar-width: none; }
   .lume-slot { position: relative; flex: none; width: 66px; height: 74px; display: grid; justify-items: center; align-content: center; gap: 1px; border: 3px solid transparent; background: #ffffff22; border-radius: 12px; color: #fff; font: inherit; cursor: pointer; padding: 2px; }
   .lume-slot.ales { border-color: #fde047; background: #ffffff44; }
   .lume-slot .ic { font-size: 1.4rem; }
@@ -496,22 +498,25 @@
   .lume-slot small.n { font-size: .62rem; line-height: 1.05; text-align: center; max-width: 100%; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
   .lume-slot .nr { position: absolute; top: 2px; right: 3px; min-width: 20px; padding: 1px 4px; border-radius: 99px; background: #1e293b; color: #fde047; font-size: .7rem; font-weight: 900; line-height: 1.3; }
   .lume-gol { color: #fff; font-weight: 800; padding: 8px; white-space: nowrap; }
-  .lume-stare { position: absolute; right: 10px; top: 60px; font-size: .75rem; font-weight: 800; color: #1e293b; opacity: .7; }
+  .lume-stare { position: absolute; right: 10px; top: 100px; font-size: .75rem; font-weight: 800; color: #1e293b; opacity: .7; }
   .lume-mesaj, .lume-ajutor { position: absolute; left: 50%; transform: translateX(-50%); max-width: min(92%, 420px); background: #1e293be6; color: #fff; padding: 10px 14px; border-radius: 14px; font-weight: 700; font-size: .9rem; text-align: center; opacity: 0; transition: opacity .3s; pointer-events: none; }
   .lume-mesaj { top: 45%; }
-  .lume-ajutor { bottom: 96px; }
+  .lume-ajutor { bottom: calc(96px + env(safe-area-inset-bottom)); }
   .lume-mesaj.vizibil, .lume-ajutor.vizibil { opacity: 1; }
   /* 🏙️ Orașul Isteț */
-  .oras-tinta { position: absolute; left: 50%; top: 62px; transform: translateX(-50%); background: #f97316; color: #fff; font-weight: 900; padding: 6px 14px; border-radius: 99px; box-shadow: 0 2px 8px #0003; white-space: nowrap; opacity: 0; transition: opacity .3s; pointer-events: none; }
+  .oras-zona { position: relative; flex: 1; display: flex; min-height: 0; }
+  .oras-tinta { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); max-width: calc(100% - 20px); overflow: hidden; text-overflow: ellipsis; background: #f97316; color: #fff; font-weight: 900; padding: 6px 14px; border-radius: 99px; box-shadow: 0 2px 8px #0003; white-space: nowrap; opacity: 0; transition: opacity .3s; pointer-events: none; }
   .oras-tinta.vizibil { opacity: 1; }
-  .oras-tura { position: absolute; left: 10px; top: 62px; background: #ffffffe6; color: #1e293b; padding: 6px 12px; border-radius: 12px; font-size: .85rem; display: none; }
+  .oras-tura { position: absolute; left: 10px; top: 10px; background: #ffffffe6; color: #1e293b; padding: 6px 12px; border-radius: 12px; font-size: .85rem; display: none; box-shadow: 0 2px 8px #0002; white-space: nowrap; max-width: calc(100% - 20px); overflow: hidden; text-overflow: ellipsis; }
   .oras-tura.vizibil { display: block; }
-  @media (max-width: 560px) { .oras-tura { top: 102px; } }
-  .oras-kooli { position: absolute; right: 10px; bottom: 16px; display: flex; align-items: flex-end; gap: 6px; max-width: min(70%, 340px); opacity: 0; transition: opacity .3s; pointer-events: none; }
+  /* pe telefon: ținta sus, la mijloc, iar tura chiar sub ea (nu una peste alta) */
+  @media (max-width: 760px) { .oras-tura { left: 50%; transform: translateX(-50%); top: 52px; } }
+  .oras-kooli { position: absolute; right: calc(10px + env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); display: flex; align-items: flex-end; gap: 6px; max-width: min(70%, 340px); opacity: 0; transition: opacity .3s; pointer-events: none; }
   .oras-kooli.vizibil { opacity: 1; }
   .oras-kooli-fata img { width: 58px; height: 58px; object-fit: contain; display: block; }
   .oras-kooli-text { background: #fff; color: #1e293b; border-radius: 16px 16px 4px 16px; padding: 8px 12px; font-weight: 700; font-size: .88rem; box-shadow: 0 2px 8px #0003; order: -1; }
-  .lume-ecran.oras .lume-ajutor { bottom: auto; top: 112px; }
+  .lume-ecran.oras .lume-ajutor { bottom: auto; top: 56px; }
+  @media (max-width: 760px) { .lume-ecran.oras .lume-ajutor { top: 96px; } }
   .oras-harta-rand { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
   .oras-harta-cl { border: 2px solid #1e293b22; border-radius: 12px; padding: 6px 4px; display: grid; justify-items: center; gap: 2px; cursor: pointer; font: inherit; color: #1e293b; }
   .oras-harta-cl .ic { font-size: 1.5rem; }
@@ -538,19 +543,27 @@
   .oras-garaj-x small { font-size: .68rem; line-height: 1.15; text-align: center; }
   .oras-garaj-x.ales { border-color: #f97316; background: #fff7ed; }
   .oras-garaj-x.nou { opacity: .8; }
-  .oras-prieten { position: absolute; left: 50%; transform: translateX(-50%); top: 104px; z-index: 6; display: none; align-items: center; gap: 6px; background: #ffffffee; color: #1e293b; border-radius: 999px; padding: 4px 12px 4px 4px; font-weight: 700; font-size: .82rem; box-shadow: 0 2px 8px #0002; white-space: nowrap; }
+  .oras-prieten { position: absolute; left: 50%; transform: translateX(-50%); top: 52px; z-index: 6; display: none; align-items: center; gap: 6px; background: #ffffffee; color: #1e293b; border-radius: 999px; padding: 4px 12px 4px 4px; font-weight: 700; font-size: .82rem; box-shadow: 0 2px 8px #0002; white-space: nowrap; }
   .oras-prieten.vizibil { display: flex; }
-  @media (max-width: 560px) { .oras-prieten { top: 142px; } }
-  .oras-reactii { position: absolute; right: 10px; top: 62px; z-index: 8; display: none; grid-template-columns: repeat(2, auto); gap: 6px; background: #fff; border-radius: 16px; padding: 8px; box-shadow: 0 6px 20px #0003; }
+  @media (max-width: 760px) { .oras-prieten { top: 94px; } }
+  .oras-reactii { position: absolute; right: 10px; top: 10px; z-index: 8; display: none; grid-template-columns: repeat(2, auto); gap: 6px; background: #fff; border-radius: 16px; padding: 8px; box-shadow: 0 6px 20px #0003; }
   .oras-reactii.vizibil { display: grid; }
   .oras-reactie { border: 0; border-radius: 12px; background: #f1f5f9; padding: 8px 10px; font: inherit; font-weight: 700; font-size: .85rem; color: #1e293b; cursor: pointer; }
   .oras-reactie.mergi { grid-column: span 2; background: #ffedd5; }
   .oras-bulina { width: 30px; height: 30px; border-radius: 50%; border: 2px solid #1e293b33; display: block; }
+  .lume-vedere { position: absolute; right: calc(10px + env(safe-area-inset-right)); top: 54px; background: #ffffffe0; color: #1e293b; font-weight: 900; font-size: .9rem; padding: 9px 14px; border-radius: 99px; box-shadow: 0 2px 8px #0003; cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: manipulation; white-space: nowrap; }
   .lume-cruce { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #fff; font-size: 30px; font-weight: 300; text-shadow: 0 0 3px #000; pointer-events: none; }
-  .lume-joy { position: absolute; left: 18px; bottom: 96px; width: 110px; height: 110px; border-radius: 50%; background: #ffffff40; border: 3px solid #ffffff88; display: grid; place-items: center; touch-action: none; }
+  .lume-joy { position: absolute; left: calc(18px + env(safe-area-inset-left)); bottom: calc(96px + env(safe-area-inset-bottom)); width: 110px; height: 110px; border-radius: 50%; background: #ffffff40; border: 3px solid #ffffff88; display: grid; place-items: center; touch-action: none; }
   @media (hover: hover) and (pointer: fine) { .lume-joy, .lume-sari { display: none !important; } }
   .lume-joy-b { width: 46px; height: 46px; border-radius: 50%; background: #ffffffd9; box-shadow: 0 2px 6px #0004; pointer-events: none; }
-  .lume-sari { position: absolute; right: 22px; bottom: 110px; width: 70px; height: 70px; border-radius: 50%; background: #ffffffb3; display: grid; place-items: center; font-size: 2rem; font-weight: 900; color: #1e293b; touch-action: none; cursor: pointer; }
+  .lume-sari { position: absolute; right: calc(22px + env(safe-area-inset-right)); bottom: calc(110px + env(safe-area-inset-bottom)); width: 70px; height: 70px; border-radius: 50%; background: #ffffffb3; display: grid; place-items: center; font-size: 2rem; font-weight: 900; color: #1e293b; touch-action: none; cursor: pointer; }
+  /* telefonul culcat: ecranul e scund, joystick-ul coboară ca să nu acopere tura */
+  @media (max-height: 500px) {
+    .lume-joy { bottom: calc(14px + env(safe-area-inset-bottom)); }
+    .lume-sari { bottom: calc(20px + env(safe-area-inset-bottom)); }
+    .lume-slot { width: 56px; height: 60px; }
+    .lume-slot .cub { width: 30px; height: 30px; }
+  }
   .lume-strat { position: absolute; inset: 0; z-index: 5; display: none; align-items: center; justify-content: center; background: #0f172a66; padding: 12px; }
   .lume-strat.deschis { display: flex; }
   .lume-panou { background: #fff; border-radius: 22px; padding: 18px; width: min(100%, 460px); max-height: 100%; overflow-y: auto; display: grid; gap: 10px; touch-action: pan-y; }

@@ -193,6 +193,8 @@ export class Oras {
       const dt = Math.max(0, Math.min(0.05, (t - this.ultim) / 1000)); // timpul cadrului poate fi puțin înaintea lui performance.now()
       this.ultim = t;
       this.pas(dt);
+      // la rotirea telefonului „resize” poate veni înainte de noua așezare: verificăm la fiecare cadru
+      if (this.el.clientWidth !== this.lw || this.el.clientHeight !== this.lh) this.marime();
       this.renderer.render(this.scene, this.camera);
     };
     this.raf = requestAnimationFrame(bucla);
@@ -922,15 +924,16 @@ export class Oras {
           p.v = 0;
           if (t - (this.tRosu || -9) > 3) {
             this.tRosu = t;
-            this.mesaj('🔴 Stop! La roșu așteptăm.');
-            this.o.laMesaj?.('Semaforul e roșu. Așteptăm verdele! 🚦', 'ganditor');
+            // un singur mesaj: îl spune Kooli, în colț (nu și în mijlocul ecranului)
+            if (this.o.laMesaj) this.o.laMesaj('Semaforul e roșu. Așteptăm verdele! 🚦', 'ganditor');
+            else this.mesaj('🔴 Stop! La roșu așteptăm.');
           }
           return;
         }
         if (this.asteapta[i]) {
           this.asteapta[i] = false;
-          this.mesaj('🟢 Bravo! Ai așteptat verdele.');
-          this.o.laSemafor?.();
+          if (this.o.laSemafor) this.o.laSemafor();
+          else this.mesaj('🟢 Bravo! Ai așteptat verdele.');
         }
       }
     }
@@ -971,7 +974,10 @@ export class Oras {
   marime() {
     const w = this.el.clientWidth || 300;
     const h = this.el.clientHeight || 300;
-    this.renderer.setSize(w, h);
+    this.lw = this.el.clientWidth;
+    this.lh = this.el.clientHeight;
+    // fără mărimi fixe în stil: pânza rămâne 100% din scenă, chiar dacă telefonul se rotește
+    this.renderer.setSize(w, h, false);
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
   }

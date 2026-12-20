@@ -1,0 +1,128 @@
+/* ♟️ Școala de șah a lui Kooli */
+.sah-vorbitor[hidden], .sah-loc[hidden] { display: none !important; }
+.sah-bara .nume { font-weight: 900; }
+.f-btn.verde { background: #16a34a; color: #fff; }
+
+/* Pioni și Kooli, cu bula lor */
+.sah-vorbitor { display: flex; gap: 10px; align-items: flex-end; margin: 12px 2px 8px; }
+.sah-vorbitor-img img { width: 64px; height: 64px; object-fit: contain; display: block; }
+.sah-vorbitor-text { flex: 1; min-width: 0; }
+.sah-vorbitor-text b { font-size: .8rem; color: #64748b; display: block; margin: 0 0 2px 10px; }
+.sah-bula { background: #fff; border-radius: 18px 18px 18px 4px; padding: 10px 14px; box-shadow: 0 2px 10px rgba(15, 23, 42, .08); font-size: 1.05rem; line-height: 1.35; font-weight: 600; }
+.sah-vorbitor.kooli { flex-direction: row-reverse; }
+.sah-vorbitor.kooli .sah-bula { border-radius: 18px 18px 4px 18px; background: #fff7ed; }
+.sah-vorbitor.kooli .sah-vorbitor-text b { text-align: right; margin: 0 10px 2px 0; }
+.sah-bula.nou { animation: sah-bula .35s ease-out; }
+@keyframes sah-bula { from { transform: scale(.96); opacity: .4; } to { transform: none; opacity: 1; } }
+
+/* tabla */
+.sah-loc { display: flex; justify-content: center; margin: 6px 0; }
+.sah-tabla { position: relative; width: min(92vw, 440px, 52vh); aspect-ratio: 1; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 22px rgba(15, 23, 42, .18), 0 0 0 4px #fff; touch-action: manipulation; }
+.sah-tabla.mica { width: 76px; border-radius: 8px; box-shadow: 0 0 0 2px #fff; pointer-events: none; }
+.sah-grid { display: grid; width: 100%; height: 100%; }
+.sah-c { position: relative; border: 0; padding: 0; margin: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; font: inherit; }
+.sah-c.deschisa { background: var(--sah-a); }
+.sah-c.inchisa { background: var(--sah-b); }
+.sah-c .lit, .sah-c .cif { position: absolute; font-style: normal; font-weight: 800; font-size: clamp(9px, 2.4vw, 12px); opacity: .7; pointer-events: none; }
+.sah-c .lit { right: 3px; bottom: 1px; }
+.sah-c .cif { left: 3px; top: 1px; }
+.sah-c.deschisa .lit, .sah-c.deschisa .cif { color: var(--sah-b); }
+.sah-c.inchisa .lit, .sah-c.inchisa .cif { color: var(--sah-a); }
+.sah-tabla.mica .lit, .sah-tabla.mica .cif { display: none; }
+.sah-piesa-el { width: 86%; height: 86%; display: block; pointer-events: none; }
+.sah-piesa-el svg { width: 100%; height: 100%; display: block; }
+.sah-piesa.neagra { filter: drop-shadow(0 0 1px rgba(255, 255, 255, .55)); }
+.sah-piesa-el.vine { animation: sah-vine .28s ease-out; }
+@keyframes sah-vine { from { transform: scale(.6); opacity: .3; } to { transform: none; opacity: 1; } }
+.sah-c.lum::after { content: ''; position: absolute; inset: 0; background: rgba(250, 204, 21, .5); pointer-events: none; }
+.sah-c.ultima::after { content: ''; position: absolute; inset: 0; background: rgba(251, 146, 60, .35); pointer-events: none; }
+.sah-c.ales::after { content: ''; position: absolute; inset: 0; box-shadow: inset 0 0 0 4px #2563eb; background: rgba(37, 99, 235, .18); pointer-events: none; }
+.sah-c.punct::before { content: ''; position: absolute; width: 28%; height: 28%; border-radius: 50%; background: rgba(15, 23, 42, .32); pointer-events: none; z-index: 2; }
+.sah-c.inel::before { content: ''; position: absolute; inset: 6%; border-radius: 50%; box-shadow: inset 0 0 0 4px rgba(15, 23, 42, .38); pointer-events: none; z-index: 2; }
+.sah-c.stea::before { content: '⭐'; position: absolute; font-size: min(7vw, 34px); pointer-events: none; z-index: 2; animation: sah-stea 1.6s ease-in-out infinite; }
+@keyframes sah-stea { 50% { transform: scale(1.15) rotate(8deg); } }
+.sah-c.bun { animation: sah-bun .9s; }
+.sah-c.gresit { animation: sah-gresit .9s; }
+@keyframes sah-bun { 0%, 60% { box-shadow: inset 0 0 0 999px rgba(34, 197, 94, .55); } }
+@keyframes sah-gresit { 0%, 60% { box-shadow: inset 0 0 0 999px rgba(239, 68, 68, .5); } 10%, 30% { transform: translateX(-3px); } 20%, 40% { transform: translateX(3px); } }
+.sah-sageti { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+/* lecția */
+.sah-progres { display: flex; gap: 4px; justify-content: center; margin: 10px 0 0; flex-wrap: wrap; }
+.sah-progres i { width: 18px; height: 6px; border-radius: 4px; background: #e2e8f0; }
+.sah-progres i.gata { background: #22c55e; }
+.sah-progres i.acum { background: #2563eb; width: 28px; }
+.sah-contor { text-align: center; font-weight: 800; color: #475569; min-height: 1.2em; }
+.sah-tava { display: flex; justify-content: center; gap: 2px; min-height: 30px; }
+.sah-tava .sah-piesa-el { width: 28px; height: 28px; }
+.sah-actiuni { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 8px 0 20px; }
+.sah-actiuni .f-btn { font-size: 1.1rem; padding: 12px 22px; }
+.sah-da-nu { display: flex; gap: 12px; }
+.sah-variante { display: grid; gap: 10px; width: min(100%, 460px); }
+.sah-varianta { border: 0; border-radius: 16px; background: #fff; box-shadow: 0 2px 10px rgba(15, 23, 42, .1); padding: 16px; font: inherit; font-size: 1.1rem; font-weight: 800; cursor: pointer; }
+.sah-varianta.bun { background: #dcfce7; box-shadow: inset 0 0 0 3px #22c55e; }
+.sah-varianta.gresit { background: #fee2e2; opacity: .7; animation: sah-gresit .6s; }
+
+/* școala */
+.sah-testare { text-align: center; font-size: .85rem; color: #7c3aed; font-weight: 700; margin: 0 0 6px; }
+.sah-centuri { display: flex; justify-content: space-around; gap: 4px; background: #fff; border-radius: 18px; padding: 10px 6px; box-shadow: 0 2px 10px rgba(15, 23, 42, .06); }
+.sah-centuri-x { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: .72rem; font-weight: 800; color: #94a3b8; }
+.sah-centuri-x.are { color: #0f172a; }
+.sah-centura { display: inline-flex; }
+.sah-centura svg { display: block; }
+.sah-centura.stinsa { opacity: .3; filter: grayscale(.6); }
+.sah-jocuri { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0; }
+.sah-joc { border: 0; border-radius: 18px; background: #fff; box-shadow: 0 2px 10px rgba(15, 23, 42, .08); padding: 12px; display: grid; grid-template-columns: auto 1fr; column-gap: 10px; text-align: left; font: inherit; cursor: pointer; align-items: center; }
+.sah-joc .ic { grid-row: span 2; font-size: 2rem; }
+.sah-joc small { color: #64748b; font-size: .78rem; }
+.sah-joc.inchis { opacity: .6; cursor: default; }
+.sah-treapta { background: #fff; border-radius: 20px; padding: 12px; margin: 12px 0; box-shadow: 0 2px 10px rgba(15, 23, 42, .06); border-top: 6px solid var(--centura); }
+.sah-treapta.viitoare { opacity: .7; }
+.sah-treapta-cap { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.sah-treapta-cap > div { flex: 1; }
+.sah-treapta-cap b { display: block; }
+.sah-treapta-cap small { color: #64748b; }
+.sah-curand { margin: 0; color: #64748b; font-size: .9rem; }
+.sah-lectii { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.sah-lectie { border: 0; border-radius: 14px; background: #f8fafc; padding: 10px; display: flex; flex-direction: column; align-items: center; gap: 2px; font: inherit; cursor: pointer; text-align: center; box-shadow: inset 0 0 0 2px #e2e8f0; }
+.sah-lectie .ic { font-size: 1.8rem; }
+.sah-lectie b { font-size: .92rem; }
+.sah-lectie small { font-size: .78rem; color: #64748b; }
+.sah-lectie.facuta { background: #f0fdf4; box-shadow: inset 0 0 0 2px #86efac; }
+.sah-lectie.inchisa { opacity: .55; cursor: default; }
+
+/* rezultatul */
+.sah-rezultat { text-align: center; }
+.sah-stele { font-size: 2.6rem; display: flex; justify-content: center; gap: 6px; }
+.sah-stele .nu { filter: grayscale(1); opacity: .3; }
+.sah-stele .da { animation: sah-vine .5s ease-out backwards; }
+.sah-stele .da:nth-child(2) { animation-delay: .15s; }
+.sah-stele .da:nth-child(3) { animation-delay: .3s; }
+.sah-bani { font-size: 1.3rem; font-weight: 900; color: #b45309; margin: 6px 0; }
+.sah-centura-noua { display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 10px 0 16px; padding: 14px; border-radius: 18px; background: #fefce8; animation: sah-vine .6s ease-out; }
+.sah-centura-noua b { font-size: 1.3rem; }
+
+/* colecția */
+.sah-titlu { font-size: 1.1rem; margin: 16px 4px 8px; }
+.sah-obiecte { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; }
+.sah-obiect { border: 0; border-radius: 16px; background: #fff; box-shadow: 0 2px 10px rgba(15, 23, 42, .08); padding: 10px 6px; display: flex; flex-direction: column; align-items: center; gap: 6px; font: inherit; cursor: pointer; }
+.sah-obiect.ales { box-shadow: inset 0 0 0 3px #22c55e; background: #f0fdf4; cursor: default; }
+.sah-obiect b { font-size: .85rem; }
+.sah-obiect small { font-size: .78rem; color: #64748b; font-weight: 700; }
+.sah-obiect.nou small { color: #b45309; }
+
+/* transformarea pionului */
+.sah-promo-fundal { position: fixed; inset: 0; background: rgba(15, 23, 42, .45); display: flex; align-items: center; justify-content: center; z-index: 100; }
+.sah-promo { background: #fff; border-radius: 20px; padding: 16px; text-align: center; }
+.sah-promo-ales { display: flex; gap: 8px; margin-top: 10px; }
+.sah-promo-btn { width: 64px; height: 64px; border: 0; border-radius: 14px; background: #f1f5f9; padding: 6px; cursor: pointer; }
+.sah-promo-btn svg { width: 100%; height: 100%; }
+
+/* diploma */
+.sah-diploma-centura { display: flex; justify-content: center; margin: 10px 0; }
+
+@media (max-width: 430px) {
+  .sah-vorbitor-img img { width: 52px; height: 52px; }
+  .sah-bula { font-size: .98rem; padding: 9px 12px; }
+  .sah-jocuri { grid-template-columns: 1fr; }
+}

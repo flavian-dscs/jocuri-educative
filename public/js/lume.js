@@ -128,6 +128,14 @@ function iconita(mat, id) {
 }
 
 // ---------- lumea ----------
+// vederile din Explorează: cât de departe e camera în spatele copilului
+const VEDERI = [
+  { d: 0, n: '👁️ Ochii mei' },
+  { d: 8, n: '🧍 Aproape' },
+  { d: 15, n: '🏝️ Departe' },
+];
+const VEDERE_MAX = 22;
+
 export class Lume {
   /**
    * @param el container (poziționat relativ, umple ecranul)
@@ -183,6 +191,10 @@ export class Lume {
     this.p = { x: X / 2 - 2.5, y: this.varf(Math.floor(X / 2 - 2.5), Math.floor(Z / 2 + 2.5)) + 1, z: Z / 2 + 2.5, vy: 0, jos: false, yaw: -Math.PI / 4, pitch: -0.2 };
     this.taste = {};
     this.joy = { x: 0, y: 0 };
+    // în Explorează: cât de departe stă camera în spatele copilului (0 = prin ochii lui)
+    const salvat = Number(localStorage.getItem('je:lume-vedere'));
+    this.vedere = Number.isFinite(salvat) && localStorage.getItem('je:lume-vedere') !== null ? Math.max(0, Math.min(VEDERE_MAX, salvat)) : VEDERI[1].d;
+    this.camD = this.vedere;
 
     this.hud();
     this.evenimente();
@@ -196,6 +208,8 @@ export class Lume {
       const dt = Math.min(0.05, (t - this.ultim) / 1000);
       this.ultim = t;
       this.pas(dt);
+      // la rotirea telefonului „resize” poate veni înainte de noua așezare: verificăm la fiecare cadru
+      if (this.el.clientWidth !== this.lw || this.el.clientHeight !== this.lh) this.marime();
       this.renderer.render(this.scene, this.camera);
     };
     this.raf = requestAnimationFrame(bucla);
@@ -366,9 +380,34 @@ export class Lume {
     this.cruce = div('lume-cruce', '+');
     this.joyEl = div('lume-joy', '<div class="lume-joy-b"></div>');
     this.sari = div('lume-sari', '⤒');
+    this.vedereBtn = div('lume-vedere');
+    this.vedereBtn.setAttribute('role', 'button');
+    this.vedereBtn.title = 'Schimbă cum vezi: prin ochii tăi, de aproape sau de departe';
+    this.deseneazaVedere();
     this.ajutor = div('lume-ajutor');
     if (!this.o.editabil) this.bara.style.display = 'none';
     this.deseneazaBara();
+  }
+  /** Butonul de vedere arată vederea în care ești acum. */
+  deseneazaVedere() {
+    const v = VEDERI.reduce((a, b) => (Math.abs(b.d - this.vedere) < Math.abs(a.d - this.vedere) ? b : a));
+    this.vedereBtn.textContent = v.n;
+  }
+  /** Trece la vederea următoare: ochii mei → aproape → departe → ochii mei. */
+  urmatoareaVedere() {
+    const i = VEDERI.findIndex((v) => v.d > this.vedere + 0.5);
+    this.setVedere(i < 0 ? 0 : VEDERI[i].d);
+    this.mesaj(this.vedere === 0 ? '👁️ Vezi prin ochii tăi.' : this.vedere < 7 ? '🧍 Te vezi din spate.' : '🏝️ Vezi insula de departe.');
+  }
+  setVedere(d) {
+    this.vedere = Math.max(0, Math.min(VEDERE_MAX, d));
+    if (this.vedere < 1) this.vedere = 0;
+    try {
+      localStorage.setItem('je:lume-vedere', String(Math.round(this.vedere * 10) / 10));
+    } catch {
+      /* fără stocare: doar nu ținem minte */
+    }
+    this.deseneazaVedere();
   }
   deseneazaBara() {
     if (!this.o.editabil) return;
@@ -417,11 +456,15 @@ export class Lume {
     this.cruce.style.display = ex ? '' : 'none';
     this.joyEl.style.display = ex ? '' : 'none';
     this.sari.style.display = ex ? '' : 'none';
+    this.vedereBtn.style.display = ex ? '' : 'none';
+    // în Explorează vedem mai larg (pe telefonul ținut în picioare, ecranul e îngust)
+    this.camera.fov = ex ? 72 : 55;
+    this.camera.updateProjectionMatrix();
     this.tinta.visible = false;
-    if (this.sprite) this.sprite.visible = !ex;
-    if (this.animal) this.animal.visible = !ex;
+    if (this.sprite) this.sprite.visible = !ex || this.camD > 0.8;
+    if (this.animal) this.animal.visible = !ex || this.camD > 0.8;
     this.ajutor.textContent = ex
-      ? (matchMedia('(pointer: coarse)').matches ? 'Mergi cu joystick-ul. Trage cu degetul ca să te uiți în jur. Atinge ecranul ca să sapi sau să pui un cub acolo unde e ținta.' : 'Mergi cu W A S D sau săgețile, sari cu Space. Trage cu mouse-ul ca să te uiți în jur. Dă clic ca să sapi sau să pui un cub acolo unde e ținta.')
+      ? (matchMedia('(pointer: coarse)').matches ? 'Mergi cu joystick-ul. Trage cu degetul ca să te uiți în jur, ciupește ca să vezi mai departe. Atinge ecranul ca să sapi sau să pui un cub acolo unde e ținta.' : 'Mergi cu W A S D sau săgețile, sari cu Space. Trage cu mouse-ul ca să te uiți în jur, rotița sau tasta V schimbă cât de departe vezi. Dă clic ca să sapi sau să pui un cub acolo unde e ținta.')
       : 'Trage cu degetul ca să rotești insula, ciupește ca să o apropii. Alege jos un cub și atinge insula ca să-l pui.';
     this.ajutor.classList.add('vizibil');
     clearTimeout(this.tAj);
@@ -459,7 +502,7 @@ export class Lume {
       t.colorSpace = THREE.SRGBColorSpace;
       this.sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: t }));
       this.sprite.scale.set(1.6, 1.87, 1);
-      this.sprite.visible = this.mod !== 'exploreaza';
+      this.sprite.visible = this.mod !== 'exploreaza' || this.camD > 0.8;
       this.scene.add(this.sprite);
     };
     img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(this.o.avatarSVG)}`;
@@ -497,6 +540,7 @@ export class Lume {
         const [a, b] = [...pointeri.values()];
         const d = Math.hypot(a.x - b.x, a.y - b.y);
         if (this.mod === 'construieste' && ciupit) this.orb.dist = Math.max(8, Math.min(60, this.orb.dist * (ciupit / d)));
+        else if (ciupit) this.setVedere((this.vedere || 0.9) * (ciupit / d) + (ciupit - d) * 0.02);
         ciupit = d;
         return;
       }
@@ -521,7 +565,13 @@ export class Lume {
     cv.addEventListener('wheel', (e) => {
       e.preventDefault();
       if (this.mod === 'construieste') this.orb.dist = Math.max(8, Math.min(60, this.orb.dist * (1 + Math.sign(e.deltaY) * 0.1)));
+      else this.setVedere(this.vedere + Math.sign(e.deltaY) * 1);
     }, { passive: false });
+    this.vedereBtn.addEventListener('pointerdown', (e) => e.stopPropagation());
+    this.vedereBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      this.urmatoareaVedere();
+    });
 
     // joystick
     const baza = this.joyEl;
@@ -561,6 +611,7 @@ export class Lume {
       if (e.target.tagName === 'INPUT') return;
       const k = e.key.toLowerCase();
       this.taste[k] = e.type === 'keydown';
+      if (e.type === 'keydown' && k === 'v' && this.mod === 'exploreaza') this.urmatoareaVedere();
       if (e.type === 'keydown' && k === ' ' && this.mod === 'exploreaza') {
         e.preventDefault();
         this.saritura();
@@ -581,8 +632,8 @@ export class Lume {
     if (this.mod === 'exploreaza') {
       o = this.camera.position.clone();
       d = new THREE.Vector3();
-      this.camera.getWorldDirection(d);
-      const hit = this.raza(o, d, 6);
+      this.camera.getWorldDirection(d); // ținta (+) e mereu în mijlocul ecranului
+      const hit = this.raza(o, d, 6 + this.camD);
       this.actioneaza(hit);
     } else {
       const r = this.renderer.domElement.getBoundingClientRect();
@@ -682,10 +733,48 @@ export class Lume {
       p.y = this.varf(Math.floor(p.x), Math.floor(p.z)) + 1;
       p.vy = 0;
     }
-    this.camera.position.set(p.x, p.y + 1.55, p.z);
     const dir = new THREE.Vector3(-Math.sin(p.yaw) * Math.cos(p.pitch), Math.sin(p.pitch), -Math.cos(p.yaw) * Math.cos(p.pitch));
-    this.camera.lookAt(this.camera.position.clone().add(dir));
-    const hit = this.o.editabil ? this.raza(this.camera.position, dir, 6) : null;
+    // camera: prin ochii copilului sau în spatele lui (puțin mai sus), fără să intre în cuburi
+    const cap = new THREE.Vector3(p.x, p.y + 1.55, p.z);
+    this.camD += (this.vedere - this.camD) * Math.min(1, dt * 8);
+    let d = this.camD < 0.05 ? 0 : this.camD;
+    // dacă în spate sunt cuburi, camera urcă peste ele în loc să se lipească de copil
+    let inapoi = dir.clone().negate().add(new THREE.Vector3(0, 0.2, 0)).normalize();
+    if (d > 0) {
+      let cel = 0;
+      for (const sus of [0.2, 0.7, 1.4, 3]) {
+        const v = dir.clone().negate().add(new THREE.Vector3(0, sus, 0)).normalize();
+        let k = 0.25;
+        for (; k <= d; k += 0.2) {
+          const q = cap.clone().addScaledVector(v, k);
+          if (this.solid(Math.floor(q.x), Math.floor(q.y), Math.floor(q.z))) break;
+        }
+        const ajunge = Math.min(d, Math.max(0, k - 0.45));
+        if (ajunge > cel + 0.5) {
+          cel = ajunge;
+          inapoi = v;
+        }
+        if (ajunge >= d) break;
+      }
+      d = cel;
+    }
+    this.camera.position.copy(cap).addScaledVector(inapoi, d);
+    // de aproape sau de departe, camera se uită la copil și puțin în fața lui: el stă în mijlocul ecranului, ceva mai jos
+    // pe ecranul culcat jos e bara de cuburi: acolo copilul urcă puțin mai sus pe ecran
+    const jos = this.camera.aspect > 1.3 ? d * 0.1 : 0;
+    const priveste = d > 0 ? cap.clone().add(new THREE.Vector3(0, -0.3 - jos, 0)).addScaledVector(dir, 1) : cap.clone().add(dir);
+    this.camera.lookAt(priveste);
+    this.raza3 = priveste.clone().sub(this.camera.position).normalize();
+    const vadCopilul = d > 0.8;
+    if (this.sprite) {
+      this.sprite.visible = vadCopilul;
+      this.sprite.position.set(p.x, p.y + 0.93, p.z);
+    }
+    if (this.animal) {
+      this.animal.visible = vadCopilul;
+      this.animal.position.set(p.x + Math.cos(p.yaw) * 0.9, p.y + 0.5 + Math.abs(Math.sin(performance.now() / 300)) * 0.2, p.z - Math.sin(p.yaw) * 0.9);
+    }
+    const hit = this.o.editabil ? this.raza(this.camera.position, this.raza3, 6 + d) : null;
     this.tinta.visible = !!hit;
     if (hit) this.tinta.position.set(hit.x + 0.5, hit.y + 0.5, hit.z + 0.5);
   }
@@ -693,7 +782,10 @@ export class Lume {
   marime() {
     const w = this.el.clientWidth || 300;
     const h = this.el.clientHeight || 300;
-    this.renderer.setSize(w, h);
+    this.lw = this.el.clientWidth;
+    this.lh = this.el.clientHeight;
+    // fără mărimi fixe în stil: pânza rămâne 100% din scenă, chiar dacă telefonul se rotește
+    this.renderer.setSize(w, h, false);
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
   }

@@ -1007,6 +1007,21 @@ router.post('/copii/:id/oras/raspuns', (req, res) => {
 });
 router.post('/copii/:id/oras/semafor', (req, res) => res.json(Or.semafor(copilul(req), req.body?.opriri)));
 
+// ---------- ♟️ Școala de șah: lecțiile cu Pioni, centurile, Războiul pionilor, colecția ----------
+const Sah = require('../sah');
+router.get('/copii/:id/sah', (req, res) => res.json(Sah.pentruCopil(copilul(req))));
+router.post('/copii/:id/sah/lectie', (req, res) => res.json(Sah.lectie(copilul(req), req.body || {})));
+router.post('/copii/:id/sah/razboi', (req, res) => res.json(Sah.razboi(copilul(req), req.body || {})));
+router.post('/copii/:id/sah/colectie', (req, res) => res.json(Sah.colectie(copilul(req), req.body || {})));
+// 🎨 Bătălia Culorilor: joaca în parc, Laboratorul cu întrebări, stropitorile și abilitățile
+const Culori = require('../culori');
+router.get('/copii/:id/culori', (req, res) => res.json(Culori.pentruCopil(copilul(req))));
+router.post('/copii/:id/culori/laborator', (req, res) => res.json(Culori.laborator(copilul(req))));
+router.post('/copii/:id/culori/raspuns', (req, res) => res.json(Culori.raspuns(copilul(req), req.body || {})));
+router.post('/copii/:id/culori/deblocheaza', (req, res) => res.json(Culori.deblocheaza(copilul(req), req.body || {})));
+router.post('/copii/:id/culori/alege', (req, res) => res.json(Culori.alege(copilul(req), req.body || {})));
+router.post('/copii/:id/culori/runda', (req, res) => res.json(Culori.runda(copilul(req), req.body || {})));
+
 // ---------- Animăluțele mele ----------
 const An = require('../animale');
 router.get('/copii/:id/animale', (req, res) => {
