@@ -1,0 +1,375 @@
+{
+  "id": "satul",
+  "nume": "Satul de demult",
+  "icon": "🏡",
+  "ghid": "hori",
+  "salut": "Bine ai venit în satul de demult! Aici vei afla cum trăiau bunicii bunicilor tăi și cât de mult munceau în fiecare zi.",
+  "categorii": [
+    ["casa", "🏠 Casa și curtea"],
+    ["unelte", "🔨 Unelte și meșteșuguri"],
+    ["port-popular", "👚 Port popular"],
+    ["obiceiuri", "🎶 Obiceiuri"]
+  ],
+  "exponate": [
+    {
+      "id": "casa-taraneasca",
+      "nume": "Casa țărănească",
+      "emoji": "🏠",
+      "categorie": "casa",
+      "din_romania": true,
+      "date": [
+        ["🧱 Din ce era făcută", "lemn sau chirpici"],
+        ["🪑 În față", "prispa, un loc acoperit"],
+        ["🔥 Pentru gătit", "vatra și cuptorul"],
+        ["🛖 Acoperișul", "șindrilă, stuf sau paie"]
+      ],
+      "fapte": [
+        "La munte și la deal, casele se făceau mai ales din lemn, pentru că pădurea era aproape.",
+        "La câmpie, multe case erau din chirpici, adică din pământ amestecat cu paie și uscat la soare.",
+        "În fața casei era prispa, un loc acoperit unde oamenii stăteau la umbră sau lucrau.",
+        "Pe vatră se gătea mâncarea, iar în cuptor se cocea pâinea pentru toată familia.",
+        "Iarna, toată familia stătea și dormea adesea într-o singură cameră, lângă sobă, ca să fie cald.",
+        "Casa se construia cu ajutorul vecinilor, iar munca făcută așa, împreună, se numea clacă."
+      ],
+      "ghicitoare": "Am pereți de lemn sau de pământ amestecat cu paie. În fața mea am o prispă, unde oamenii stau la umbră. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Din ce erau făcute multe case la munte?", "corect": "Din lemn", "gresite": ["Din sticlă", "Din fier", "Din gheață"], "explicatie": "La munte pădurea era aproape, așa că oamenii foloseau lemnul." },
+        { "enunt": "Cum se numește locul acoperit din fața casei?", "corect": "Prispa", "gresite": ["Podul", "Pivnița", "Grajdul"], "explicatie": "Prispa este locul acoperit din fața casei, unde oamenii stăteau la umbră." },
+        { "enunt": "Ce se cocea în cuptorul casei?", "corect": "Pâinea", "gresite": ["Hainele", "Lemnele", "Pietrele"], "explicatie": "În cuptor se cocea pâinea pentru toată familia." },
+        { "enunt": "De ce dormea familia iarna într-o singură cameră?", "corect": "Ca să le fie cald", "gresite": ["Ca să fie liniște", "Ca să vadă stelele", "Ca să ascundă hrana"], "explicatie": "Era greu să încălzești toată casa, așa că stăteau toți lângă sobă." },
+        { "enunt": "Ce este chirpiciul?", "corect": "Pământ amestecat cu paie", "gresite": ["Piatră tăiată cu dalta", "Lemn lipit cu rășină", "Nisip topit în cuptor"], "explicatie": "Chirpiciul se face din pământ amestecat cu paie și uscat la soare.", "greu": true },
+        { "enunt": "Cum se numea munca făcută împreună cu vecinii?", "corect": "Clacă", "gresite": ["Horă", "Nuntă", "Târg"], "explicatie": "La clacă, vecinii se ajutau unii pe alții, de exemplu la ridicarea unei case.", "greu": true }
+      ]
+    },
+    {
+      "id": "fantana-cu-cumpana",
+      "nume": "Fântâna cu cumpănă",
+      "emoji": "🪣",
+      "categorie": "casa",
+      "din_romania": true,
+      "date": [
+        ["📏 Cumpăna", "o prăjină lungă de lemn"],
+        ["⚖️ La un capăt", "o greutate, de obicei o piatră"],
+        ["🪣 La celălalt capăt", "găleata pentru apă"],
+        ["📍 Unde o găsești", "mai ales la câmpie"]
+      ],
+      "fapte": [
+        "Pe vremuri, casele nu aveau robinet, iar apa se lua din fântână.",
+        "Cumpăna este o prăjină lungă, sprijinită pe un stâlp, care se mișcă în sus și în jos ca un balansoar.",
+        "La un capăt al cumpenei se pune o greutate, de obicei o piatră, care ajută la ridicarea găleții pline.",
+        "Fântânile cu cumpănă se vedeau mai ales la câmpie, de exemplu în Bărăgan.",
+        "Oamenii cărau zilnic apă în găleți, pentru casă, pentru animale și pentru grădină.",
+        "Marginea fântânii se numește ghizd; nu te apleca niciodată peste ghizdul unei fântâni!"
+      ],
+      "ghicitoare": "Am un braț lung de lemn care se leagănă în sus și în jos. La un capăt am o piatră, iar la celălalt o găleată. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "De unde luau oamenii apă pe vremuri?", "corect": "Din fântână", "gresite": ["Din robinet", "Din sticle", "Din magazin"], "explicatie": "Casele nu aveau robinet, așa că apa se lua din fântână." },
+        { "enunt": "Ce se pune la un capăt al cumpenei?", "corect": "O piatră grea", "gresite": ["O oală cu lapte", "Un clopoțel mic", "O roată de car"], "explicatie": "Piatra este greutatea care ajută la ridicarea găleții." },
+        { "enunt": "Ce atârnă la celălalt capăt al cumpenei?", "corect": "Găleata", "gresite": ["Lampa", "Coasa", "Sacul"], "explicatie": "Găleata coboară în fântână și urcă plină cu apă." },
+        { "enunt": "Unde se vedeau mai ales fântânile cu cumpănă?", "corect": "La câmpie", "gresite": ["Pe munte", "La mare", "În peșteri"], "explicatie": "Fântânile cu cumpănă se vedeau mai ales la câmpie, de exemplu în Bărăgan." },
+        { "enunt": "La ce ajută piatra de pe cumpănă?", "corect": "La ridicarea găleții pline", "gresite": ["La spălarea hainelor", "La măcinarea grâului", "La aprinderea focului"], "explicatie": "Greutatea pietrei face ca găleata plină să urce mai ușor.", "greu": true },
+        { "enunt": "Cum se numește marginea fântânii?", "corect": "Ghizd", "gresite": ["Prispă", "Brazdă", "Suveică"], "explicatie": "Marginea fântânii se numește ghizd și nu e bine să te apleci peste ea.", "greu": true }
+      ]
+    },
+    {
+      "id": "poarta-maramureseana",
+      "nume": "Poarta maramureșeană",
+      "emoji": "🚪",
+      "categorie": "casa",
+      "din_romania": true,
+      "date": [
+        ["🌳 Din ce e făcută", "lemn de stejar"],
+        ["🪚 Cum e lucrată", "sculptată de mână"],
+        ["🛖 Deasupra", "un acoperiș mic de șindrilă"],
+        ["📍 Unde o găsești", "în Maramureș"]
+      ],
+      "fapte": [
+        "În Maramureș, multe gospodării au la intrare porți mari din lemn de stejar, sculptate de mână.",
+        "Poarta are o parte mare, pe unde intră carul, și o portiță mică pentru oameni.",
+        "Sus, poarta are un acoperiș mic din șindrilă, adică din plăcuțe subțiri de lemn.",
+        "Pe stâlpi sunt sculptate modele precum funia răsucită, soarele sau pomul vieții.",
+        "O poartă frumoasă arăta tuturor că familia din acea casă este harnică și gospodărească.",
+        "Meșterii lucrau cu dalta și cu barda, iar o poartă le cerea multă muncă și multă răbdare."
+      ],
+      "ghicitoare": "Sunt din lemn de stejar și am modele sculptate pe stâlpi. Prin mine intră carul în curte, iar oamenii intră pe portița mea mică. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Din ce lemn sunt făcute multe porți maramureșene?", "corect": "Din stejar", "gresite": ["Din bambus", "Din palmier", "Din plută"], "explicatie": "Porțile maramureșene se fac din lemn de stejar, care este foarte rezistent." },
+        { "enunt": "În ce zonă a României găsim aceste porți?", "corect": "În Maramureș", "gresite": ["În Delta Dunării", "În Bărăgan", "În Dobrogea"], "explicatie": "Porțile sculptate sunt specifice Maramureșului." },
+        { "enunt": "Ce intra pe partea mare a porții?", "corect": "Carul", "gresite": ["Trenul", "Vaporul", "Avionul"], "explicatie": "Partea mare a porții era pentru car, iar portița mică pentru oameni." },
+        { "enunt": "Ce se află deasupra porții?", "corect": "Un acoperiș mic", "gresite": ["Un coș de fum", "Un cuib de barză", "Un clopot mare"], "explicatie": "Sus, poarta are un acoperiș mic din șindrilă." },
+        { "enunt": "Ce este șindrila?", "corect": "Plăcuțe subțiri de lemn", "gresite": ["Pietre mici de râu", "Bucăți de sticlă colorată", "Fire groase de lână"], "explicatie": "Șindrila este făcută din plăcuțe subțiri de lemn, puse una peste alta.", "greu": true },
+        { "enunt": "Ce arăta o poartă frumoasă?", "corect": "Că familia e harnică", "gresite": ["Că familia e supărată", "Că a venit iarna", "Că se vinde casa"], "explicatie": "O poartă frumoasă arăta că familia este harnică și gospodărească.", "greu": true }
+      ]
+    },
+    {
+      "id": "muzeul-satului",
+      "nume": "Muzeul Satului",
+      "emoji": "🏛️",
+      "categorie": "casa",
+      "din_romania": true,
+      "date": [
+        ["📅 Deschis în", "1936"],
+        ["👤 Fondator", "Dimitrie Gusti"],
+        ["📍 Unde", "București, lângă lacul Herăstrău"],
+        ["🏘️ Ce vezi", "case, mori, biserici de lemn"]
+      ],
+      "fapte": [
+        "Muzeul Satului din București a fost deschis în anul 1936.",
+        "L-a înființat Dimitrie Gusti, un profesor care a studiat cu atenție viața satelor românești.",
+        "Muzeul este în aer liber, așa că te plimbi printre case adevărate, nu printre vitrine.",
+        "Casele au fost aduse din toate zonele țării, desfăcute bucată cu bucată și construite la loc.",
+        "Aici poți vedea gospodării întregi, cu case, mori, fântâni și biserici de lemn.",
+        "În Sibiu există și Muzeul ASTRA, cel mai mare muzeu în aer liber din România."
+      ],
+      "ghicitoare": "Sunt în București, lângă un lac mare. La mine te plimbi printre case adevărate, aduse din toată țara. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "În ce oraș este Muzeul Satului?", "corect": "În București", "gresite": ["În Cluj-Napoca", "În Iași", "În Constanța"], "explicatie": "Muzeul Satului se află în București, lângă lacul Herăstrău." },
+        { "enunt": "În ce an a fost deschis muzeul?", "corect": "În 1936", "gresite": ["În 1836", "În 1996", "În 2006"], "explicatie": "Muzeul Satului a fost deschis în anul 1936." },
+        { "enunt": "Cine a înființat Muzeul Satului?", "corect": "Dimitrie Gusti", "gresite": ["Ion Creangă", "Mihai Eminescu", "George Enescu"], "explicatie": "Muzeul a fost înființat de profesorul Dimitrie Gusti." },
+        { "enunt": "Ce vezi în acest muzeu?", "corect": "Case vechi de la sat", "gresite": ["Rachete și sateliți", "Dinozauri uriași", "Mașini de curse"], "explicatie": "În muzeu sunt case, mori și fântâni adevărate de la sat." },
+        { "enunt": "Cum au ajuns casele în muzeu?", "corect": "Desfăcute și construite la loc", "gresite": ["Trase întregi de cai", "Aduse întregi cu avionul", "Desenate pe pereți"], "explicatie": "Casele au fost desfăcute bucată cu bucată și construite din nou în muzeu.", "greu": true },
+        { "enunt": "Care este cel mai mare muzeu în aer liber din România?", "corect": "Muzeul ASTRA din Sibiu", "gresite": ["Muzeul Satului din București", "Grădina Botanică din Cluj"], "explicatie": "Muzeul ASTRA din Sibiu este cel mai mare muzeu în aer liber din țară.", "greu": true }
+      ]
+    },
+    {
+      "id": "razboiul-de-tesut",
+      "nume": "Războiul de țesut",
+      "emoji": "🧵",
+      "categorie": "unelte",
+      "din_romania": true,
+      "date": [
+        ["🪵 Din ce e făcut", "lemn"],
+        ["🧺 Ce se țese", "pânză, ștergare, covoare"],
+        ["🐑 Firele", "de lână, cânepă sau in"],
+        ["❄️ Când se țesea", "mai ales iarna"]
+      ],
+      "fapte": [
+        "Războiul de țesut este o unealtă mare de lemn, cu care se face pânză din fire.",
+        "Femeile țeseau acasă pânză pentru haine, ștergare, saci și covoare.",
+        "Firele se făceau din lână de oaie sau din plante precum cânepa și inul.",
+        "Pe război se întind multe fire, iar suveica duce un alt fir printre ele, dintr-o parte în alta.",
+        "Țesutul se făcea mai ales iarna, când nu era de lucru la câmp.",
+        "Un covor mare putea cere săptămâni întregi de muncă, fir cu fir."
+      ],
+      "ghicitoare": "Sunt o unealtă mare de lemn și stau în casă iarna. Femeile trec suveica printre firele mele și fac pânză sau covoare. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce se făcea cu războiul de țesut?", "corect": "Pânză și covoare", "gresite": ["Pâine și cozonac", "Cărămizi și țigle", "Brânză și unt"], "explicatie": "Pe războiul de țesut se făceau pânză, ștergare și covoare." },
+        { "enunt": "Din ce e făcut războiul de țesut?", "corect": "Din lemn", "gresite": ["Din fier", "Din plastic", "Din sticlă"], "explicatie": "Războiul de țesut este o unealtă mare de lemn." },
+        { "enunt": "În ce anotimp se țesea mai ales?", "corect": "Iarna", "gresite": ["Vara", "Toamna", "Primăvara"], "explicatie": "Iarna nu era de lucru la câmp, așa că femeile țeseau." },
+        { "enunt": "De la ce animal se lua lâna?", "corect": "De la oaie", "gresite": ["De la găină", "De la pește", "De la porc"], "explicatie": "Lâna pentru fire se lua de la oi." },
+        { "enunt": "Ce unealtă duce firul printre celelalte fire?", "corect": "Suveica", "gresite": ["Furca", "Coasa", "Sita"], "explicatie": "Suveica trece firul dintr-o parte în alta, printre firele întinse.", "greu": true },
+        { "enunt": "De ce se țesea mai ales iarna?", "corect": "Nu era de lucru la câmp", "gresite": ["Firele erau mai ieftine", "Copiii erau la mare", "Lâna creștea iarna"], "explicatie": "Vara oamenii munceau la câmp, iar iarna aveau timp de țesut.", "greu": true }
+      ]
+    },
+    {
+      "id": "furca-si-fusul",
+      "nume": "Furca și fusul",
+      "emoji": "🧶",
+      "categorie": "unelte",
+      "din_romania": true,
+      "date": [
+        ["🐑 Ce se toarce", "lână de oaie"],
+        ["🪵 Din ce sunt făcute", "lemn"],
+        ["🔄 Ce face fusul", "răsucește firul"],
+        ["🌙 Unde se torcea", "acasă și la șezătoare"]
+      ],
+      "fapte": [
+        "Torsul înseamnă să faci un fir lung și subțire din lâna pufoasă a oii.",
+        "Lâna se punea pe furcă, iar fusul, care se învârtea, răsucea firul.",
+        "Înainte de tors, lâna era spălată și scărmănată, ca să fie curată și afânată.",
+        "Femeile torceau aproape oriunde: acasă, pe drum sau când păzeau oile.",
+        "Firele se vopseau cu plante: cojile de ceapă dau o culoare galben-arămie, iar cojile de nucă dau maro.",
+        "Iarna, seara, femeile și fetele se adunau la șezătoare, unde torceau, coseau, cântau și spuneau povești."
+      ],
+      "ghicitoare": "Suntem două unelte de lemn care lucrează împreună. Una ține lâna, iar cealaltă se învârte și face din ea un fir lung. Cine suntem noi?",
+      "intrebari": [
+        { "enunt": "Ce se torcea cu aceste unelte?", "corect": "Lâna de oaie", "gresite": ["Pene de gâscă", "Frunze de nuc", "Paie de grâu"], "explicatie": "Din lâna de oaie se torcea un fir lung și subțire." },
+        { "enunt": "Ce face fusul când se învârte?", "corect": "Răsucește firul", "gresite": ["Taie lâna", "Spală lâna", "Coase cămașa"], "explicatie": "Fusul se învârte și răsucește lâna într-un fir." },
+        { "enunt": "Pe ce se punea lâna înainte de tors?", "corect": "Pe furcă", "gresite": ["Pe plug", "Pe roată", "Pe sobă"], "explicatie": "Lâna se punea pe furcă, iar firul se făcea cu fusul." },
+        { "enunt": "Cum se numea seara în care femeile torceau împreună?", "corect": "Șezătoare", "gresite": ["Nuntă", "Târg", "Horă"], "explicatie": "La șezătoare, femeile și fetele torceau, coseau și spuneau povești." },
+        { "enunt": "Ce culoare dau cojile de nucă?", "corect": "Maro", "gresite": ["Albastru", "Verde", "Roz"], "explicatie": "Cojile de nucă vopsesc firele în maro.", "greu": true },
+        { "enunt": "Ce se făcea cu lâna înainte de tors?", "corect": "Era spălată și scărmănată", "gresite": ["Era coaptă în cuptor", "Era îngropată în pământ", "Era pusă la înghețat"], "explicatie": "Lâna era spălată și scărmănată, ca să fie curată și afânată.", "greu": true }
+      ]
+    },
+    {
+      "id": "moara-de-apa",
+      "nume": "Moara de apă",
+      "emoji": "💧",
+      "categorie": "unelte",
+      "din_romania": true,
+      "date": [
+        ["🌊 Ce o pune în mișcare", "apa unui râu"],
+        ["🪨 Ce macină", "două pietre mari și rotunde"],
+        ["🌾 Ce face", "făină și mălai"],
+        ["📍 Loc celebru", "Rudăria, în Banat"]
+      ],
+      "fapte": [
+        "Apa unui râu învârte roata morii, iar roata învârte două pietre mari și rotunde.",
+        "Între cele două pietre, boabele de grâu se macină și devin făină.",
+        "Din porumb măcinat se face mălai, iar din mălai se gătește mămăliga.",
+        "Morarul nu primea mereu bani, ci păstra o parte din grâu; această plată se numea uium.",
+        "Oamenii veneau cu sacii în car și uneori așteptau ore întregi să le vină rândul.",
+        "La Rudăria, în Banat, sunt peste 20 de mori de apă vechi, așezate de-a lungul unui pârâu."
+      ],
+      "ghicitoare": "Stau lângă un râu, iar apa îmi învârte roata. Înăuntru am două pietre mari care transformă grâul în făină. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce învârte roata morii de apă?", "corect": "Apa râului", "gresite": ["Focul din sobă", "Un motor mare", "Copiii satului"], "explicatie": "Apa care curge învârte roata morii." },
+        { "enunt": "Ce se obține din grâul măcinat?", "corect": "Făină", "gresite": ["Lapte", "Miere", "Sare"], "explicatie": "Boabele de grâu măcinate devin făină." },
+        { "enunt": "Ce se face din porumb măcinat?", "corect": "Mălai", "gresite": ["Brânză", "Unt", "Zahăr"], "explicatie": "Din porumb măcinat se face mălai, pentru mămăligă." },
+        { "enunt": "Câte pietre mari macină boabele?", "corect": "Două", "gresite": ["Zece", "Patru", "Cinci"], "explicatie": "Boabele se macină între două pietre mari și rotunde." },
+        { "enunt": "Cum se numea plata primită de morar în grâu?", "corect": "Uium", "gresite": ["Clacă", "Zestre", "Brazdă"], "explicatie": "Uiumul era partea din grâu pe care o păstra morarul.", "greu": true },
+        { "enunt": "Unde găsim peste 20 de mori de apă vechi?", "corect": "La Rudăria, în Banat", "gresite": ["La Sulina, în Deltă", "La Mangalia, la mare", "La Galați, pe Dunăre"], "explicatie": "La Rudăria, în Banat, sunt peste 20 de mori de apă de-a lungul unui pârâu.", "greu": true }
+      ]
+    },
+    {
+      "id": "plugul-tras-de-boi",
+      "nume": "Plugul tras de boi",
+      "emoji": "🐂",
+      "categorie": "unelte",
+      "din_romania": true,
+      "date": [
+        ["🐂 Cine îl trage", "boii sau caii"],
+        ["🔩 Partea care taie", "brăzdarul, din fier"],
+        ["🌱 Ce face", "brazde în pământ"],
+        ["📅 Când se ara", "primăvara și toamna"]
+      ],
+      "fapte": [
+        "Plugul răstoarnă pământul în fâșii lungi numite brazde, ca să poată fi semănat.",
+        "Pe vremuri, plugul era tras de boi, care sunt foarte puternici, dar merg încet.",
+        "Partea care taie pământul se numește brăzdar și este făcută din fier.",
+        "Aratul se făcea primăvara și toamna, de dimineața până seara.",
+        "Copiii ajutau și ei: mergeau în fața boilor și îi conduceau pe brazdă.",
+        "Astăzi, în locul boilor, câmpurile sunt arate mai ales cu tractoare."
+      ],
+      "ghicitoare": "Sunt tras de doi boi puternici pe câmp. Tai pământul cu partea mea de fier și las în urmă brazde lungi. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce animale trăgeau plugul pe vremuri?", "corect": "Boii", "gresite": ["Oile", "Găinile", "Caprele"], "explicatie": "Plugul era tras de boi, care sunt foarte puternici." },
+        { "enunt": "Cum se numesc fâșiile lăsate de plug?", "corect": "Brazde", "gresite": ["Valuri", "Poteci", "Cărări"], "explicatie": "Plugul răstoarnă pământul în fâșii lungi numite brazde." },
+        { "enunt": "Ce folosim astăzi în locul boilor?", "corect": "Tractoare", "gresite": ["Biciclete", "Trotinete", "Bărci"], "explicatie": "Astăzi câmpurile sunt arate mai ales cu tractoare." },
+        { "enunt": "Cum sunt boii?", "corect": "Puternici, dar merg încet", "gresite": ["Slabi, dar merg repede", "Mici și merg repede", "Slabi și merg încet"], "explicatie": "Boii sunt foarte puternici, dar merg încet." },
+        { "enunt": "Cum se numește partea plugului care taie pământul?", "corect": "Brăzdarul", "gresite": ["Cumpăna", "Suveica", "Fusul"], "explicatie": "Brăzdarul este partea de fier care taie pământul.", "greu": true },
+        { "enunt": "În ce anotimpuri se ara?", "corect": "Primăvara și toamna", "gresite": ["Vara și iarna", "Doar iarna", "Doar vara"], "explicatie": "Aratul se făcea primăvara și toamna.", "greu": true }
+      ]
+    },
+    {
+      "id": "ia-romaneasca",
+      "nume": "Ia românească",
+      "emoji": "👚",
+      "categorie": "port-popular",
+      "din_romania": true,
+      "date": [
+        ["🧵 Din ce e făcută", "pânză de in, cânepă sau bumbac"],
+        ["🌸 Unde e cusută", "pe umeri, piept și mâneci"],
+        ["📅 Ziua ei", "24 iunie"],
+        ["🏆 UNESCO", "din 2022"]
+      ],
+      "fapte": [
+        "Ia este o cămașă albă, purtată de femei, cusută de mână cu modele colorate.",
+        "Broderia de pe umăr se numește altiță și este partea cea mai importantă a iei.",
+        "Fiecare zonă a țării are culorile și modelele ei, așa că o ie putea arăta de unde vine cine o poartă.",
+        "Pe 24 iunie se sărbătorește Ziua Universală a Iei, în multe țări ale lumii.",
+        "Pictorul Henri Matisse a pictat în 1940 un tablou numit „Bluza românească”.",
+        "În 2022, arta cămășii cu altiță a fost înscrisă de UNESCO în patrimoniul cultural al omenirii."
+      ],
+      "ghicitoare": "Sunt o cămașă albă, cusută cu flori și modele colorate pe umeri și pe mâneci. Am și o zi a mea, la început de vară. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce culoare are de obicei pânza iei?", "corect": "Albă", "gresite": ["Neagră", "Verde", "Mov"], "explicatie": "Ia este o cămașă albă, cusută cu modele colorate." },
+        { "enunt": "În ce zi este Ziua Universală a Iei?", "corect": "24 iunie", "gresite": ["1 decembrie", "8 martie", "1 iunie"], "explicatie": "Ziua Universală a Iei se sărbătorește pe 24 iunie." },
+        { "enunt": "Cum erau cusute modelele iei?", "corect": "De mână", "gresite": ["Cu mașina", "Cu lipici", "Cu ștampila"], "explicatie": "Ia era cusută de mână, cu multă răbdare." },
+        { "enunt": "Unde sunt cusute modelele iei?", "corect": "Pe umeri, piept și mâneci", "gresite": ["Pe glezne și genunchi", "Pe tălpi și călcâie", "Pe pălărie și batic"], "explicatie": "Modelele iei sunt cusute pe umeri, pe piept și pe mâneci." },
+        { "enunt": "Cum se numește broderia de pe umărul iei?", "corect": "Altiță", "gresite": ["Prispă", "Opincă", "Brazdă"], "explicatie": "Altița este broderia de pe umăr, cea mai importantă parte a iei.", "greu": true },
+        { "enunt": "Ce pictor a pictat tabloul „Bluza românească”?", "corect": "Henri Matisse", "gresite": ["Vincent van Gogh", "Pablo Picasso", "Claude Monet"], "explicatie": "Henri Matisse a pictat „Bluza românească” în 1940.", "greu": true }
+      ]
+    },
+    {
+      "id": "opincile",
+      "nume": "Opincile",
+      "emoji": "👞",
+      "categorie": "port-popular",
+      "din_romania": true,
+      "date": [
+        ["🐄 Din ce erau făcute", "dintr-o bucată de piele"],
+        ["🪢 Cum se legau", "cu nojițe, niște curele lungi"],
+        ["🧦 Pe picior", "obiele sau ciorapi de lână"],
+        ["👣 Cine le purta", "oamenii de la sat, zilnic"]
+      ],
+      "fapte": [
+        "Opincile erau încălțămintea de zi cu zi a oamenilor de la sat.",
+        "Se făceau dintr-o singură bucată de piele, strânsă pe margini în jurul piciorului.",
+        "Se legau cu nojițe, adică niște curele sau sfori lungi, înfășurate pe picior până sub genunchi.",
+        "Pe picior se purtau obiele, adică bucăți de pânză sau de postav, ori ciorapi groși de lână.",
+        "Multe familii își făceau singure opincile, acasă.",
+        "Vara, mulți copii umblau desculți, ca să nu se strice încălțămintea."
+      ],
+      "ghicitoare": "Sunt făcute dintr-o singură bucată de piele. Mă legi pe picior cu nojițe lungi și mă porți pe drumurile satului. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Din ce erau făcute opincile?", "corect": "Din piele", "gresite": ["Din sticlă", "Din hârtie", "Din piatră"], "explicatie": "Opincile se făceau dintr-o singură bucată de piele." },
+        { "enunt": "Cu ce se legau opincile pe picior?", "corect": "Cu nojițe", "gresite": ["Cu lanțuri", "Cu sârmă", "Cu lipici"], "explicatie": "Nojițele sunt curele sau sfori lungi, înfășurate pe picior." },
+        { "enunt": "Cum umblau vara mulți copii?", "corect": "Desculți", "gresite": ["În cizme", "Pe patine", "Cu schiuri"], "explicatie": "Vara, mulți copii umblau desculți, ca să nu se strice încălțămintea." },
+        { "enunt": "Ce se purta pe picior, în opinci?", "corect": "Ciorapi groși de lână", "gresite": ["Mănuși de bumbac", "Pungi de plastic", "Frunze de varză"], "explicatie": "În opinci se purtau obiele sau ciorapi groși de lână." },
+        { "enunt": "Până unde se înfășurau nojițele?", "corect": "Până sub genunchi", "gresite": ["Până la gât", "Doar pe deget", "Până la umăr"], "explicatie": "Nojițele se înfășurau pe picior până sub genunchi.", "greu": true },
+        { "enunt": "Ce erau obielele?", "corect": "Bucăți de pânză pentru picior", "gresite": ["Bucăți de lemn pentru foc", "Pietre puse în fântână", "Coji pentru vopsit ouă"], "explicatie": "Obielele erau bucăți de pânză sau de postav înfășurate pe picior.", "greu": true }
+      ]
+    },
+    {
+      "id": "ouale-incondeiate",
+      "nume": "Ouăle încondeiate",
+      "emoji": "🥚",
+      "categorie": "obiceiuri",
+      "din_romania": true,
+      "date": [
+        ["📍 Unde sunt celebre", "în Bucovina"],
+        ["🕯️ Cu ce se desenează", "cu ceară de albine"],
+        ["✏️ Unealta", "chișița, un condei mic"],
+        ["🎨 Culori", "galben, roșu, negru și altele"]
+      ],
+      "fapte": [
+        "În Bucovina, ouăle se decorează cu modele foarte fine, desenate cu ceară de albine topită.",
+        "Ceara se pune cu un condei mic, numit chișiță.",
+        "Oul este pus apoi în vopsea, iar locul acoperit cu ceară rămâne necolorat.",
+        "Se lucrează de la culoarea cea mai deschisă spre cea mai închisă, de exemplu galben, apoi roșu, apoi negru.",
+        "La sfârșit, un adult topește ușor ceara lângă o flacără și apar modelele colorate.",
+        "Ouăle încondeiate se fac de Paște, iar în Bucovina există chiar muzee dedicate lor."
+      ],
+      "ghicitoare": "Suntem mici, ovale și ușor de spart. Pe coaja noastră se desenează modele fine cu ceară, apoi suntem vopsite în multe culori. Cine suntem noi?",
+      "intrebari": [
+        { "enunt": "În ce zonă a României sunt celebre ouăle încondeiate?", "corect": "În Bucovina", "gresite": ["În Bărăgan", "În Dobrogea", "În Delta Dunării"], "explicatie": "Ouăle încondeiate sunt celebre în Bucovina." },
+        { "enunt": "Cu ce se desenează modelele pe ouă?", "corect": "Cu ceară de albine", "gresite": ["Cu cretă colorată", "Cu lipici de hârtie", "Cu ulei de măsline"], "explicatie": "Modelele se desenează cu ceară de albine topită." },
+        { "enunt": "Când se fac ouăle încondeiate?", "corect": "De Paște", "gresite": ["De Crăciun", "De 1 Iunie", "De Anul Nou"], "explicatie": "Ouăle încondeiate sunt o tradiție de Paște." },
+        { "enunt": "Ce rămâne necolorat pe ou?", "corect": "Locul acoperit cu ceară", "gresite": ["Locul atins cu degetul", "Locul stropit cu apă", "Locul uscat la soare"], "explicatie": "Ceara nu lasă vopseaua să ajungă la coajă." },
+        { "enunt": "Cum se numește condeiul pentru ceară?", "corect": "Chișiță", "gresite": ["Suveică", "Cumpănă", "Altiță"], "explicatie": "Chișița este condeiul mic cu care se pune ceara pe ou.", "greu": true },
+        { "enunt": "În ce ordine se pun culorile?", "corect": "De la deschis la închis", "gresite": ["De la închis la deschis", "Toate deodată", "La întâmplare"], "explicatie": "Se începe cu culoarea cea mai deschisă și se termină cu cea mai închisă.", "greu": true }
+      ]
+    },
+    {
+      "id": "colindul-si-plugusorul",
+      "nume": "Colindul și Plugușorul",
+      "emoji": "🔔",
+      "categorie": "obiceiuri",
+      "din_romania": true,
+      "date": [
+        ["🎄 Colindele", "în Ajunul Crăciunului, 24 decembrie"],
+        ["🎉 Plugușorul", "de Anul Nou"],
+        ["🔔 Ce se aude", "clopoței, bici și buhai"],
+        ["🥨 Ce primesc copiii", "colaci, nuci, mere, covrigi"]
+      ],
+      "fapte": [
+        "Colindatul este o tradiție veche: grupuri de copii sau de tineri merg din casă în casă și cântă.",
+        "Copiii colindă în Ajunul Crăciunului, pe 24 decembrie, iar gazdele le dau colaci, nuci, mere sau covrigi.",
+        "Plugușorul se spune de Anul Nou și urează oamenilor un an bogat, cu recolte bune.",
+        "Versurile Plugușorului povestesc despre arat și semănat, adică despre munca de la câmp.",
+        "Urătorii pocnesc din bici, sună din clopoței și din buhai, un instrument care mugește ca un taur.",
+        "În 2013, colindatul în ceată bărbătească a fost înscris de UNESCO în patrimoniul cultural al omenirii."
+      ],
+      "ghicitoare": "Mergem din casă în casă și cântăm la ferestre de sărbători. De Anul Nou urăm un an bogat, cu bici și clopoței. Ce tradiții suntem noi?",
+      "intrebari": [
+        { "enunt": "Când merg copiii cu colindul?", "corect": "În Ajunul Crăciunului", "gresite": ["În prima zi de școală", "În ziua de 1 iunie", "În mijlocul verii"], "explicatie": "Copiii colindă în Ajunul Crăciunului, pe 24 decembrie." },
+        { "enunt": "Când se spune Plugușorul?", "corect": "De Anul Nou", "gresite": ["De 1 Iunie", "De 8 Martie", "De Paște"], "explicatie": "Plugușorul este o urare de Anul Nou." },
+        { "enunt": "Ce primesc colindătorii de la gazde?", "corect": "Colaci, nuci și mere", "gresite": ["Pantofi și haine", "Cărți și caiete", "Jucării de plastic"], "explicatie": "Gazdele le dau colindătorilor colaci, nuci, mere sau covrigi." },
+        { "enunt": "Ce urează Plugușorul?", "corect": "Un an bogat", "gresite": ["O vară ploioasă", "O iarnă lungă", "O zi de odihnă"], "explicatie": "Plugușorul urează un an bogat, cu recolte bune." },
+        { "enunt": "Ce este buhaiul?", "corect": "Un instrument care mugește", "gresite": ["Un colac împletit", "O mască de lemn", "Un cântec de leagăn"], "explicatie": "Buhaiul este un instrument care scoate un sunet ca mugetul unui taur.", "greu": true },
+        { "enunt": "Despre ce muncă vorbesc versurile Plugușorului?", "corect": "Despre arat și semănat", "gresite": ["Despre pescuit și vânat", "Despre gătit și spălat", "Despre cusut și țesut"], "explicatie": "Versurile Plugușorului povestesc despre munca de la câmp.", "greu": true }
+      ]
+    }
+  ]
+}

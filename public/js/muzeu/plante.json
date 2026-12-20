@@ -1,0 +1,386 @@
+{
+  "id": "plante",
+  "nume": "Lumea plantelor",
+  "icon": "🌻",
+  "ghid": "frunzi",
+  "salut": "Bine ai venit în lumea plantelor, prietenul meu! Eu cresc din soare și apă, iar azi îți arăt copaci uriași, flori curajoase și o surpriză care nu e deloc plantă.",
+  "categorii": [
+    ["copac", "🌳 Copaci"],
+    ["floare", "🌸 Flori"],
+    ["hrana", "🍞 Plante de mâncat"],
+    ["ciudate", "🤩 Plante ciudate"],
+    ["nu-e-planta", "🍄 Surpriză: nu e plantă!"]
+  ],
+  "exponate": [
+    {
+      "id": "stejarul",
+      "nume": "Stejarul",
+      "emoji": "🌳",
+      "categorie": "copac",
+      "din_romania": true,
+      "date": [
+        ["📏 Mărime", "Cam 30–40 de metri, cât un bloc de 10 etaje"],
+        ["📍 Unde crește", "În pădurile de câmpie și de deal, și în România"],
+        ["🌰 Fructul", "Ghinda, cu o „căciuliță” pe cap"],
+        ["⏳ Cât trăiește", "Câteva sute de ani"],
+        ["🛠️ La ce folosește", "Lemn tare pentru mobilă și butoaie"]
+      ],
+      "fapte": [
+        "Stejarul este un copac mare și puternic, care crește în multe păduri din România.",
+        "Fructul stejarului se numește ghindă și are pe cap o „căciuliță”.",
+        "Veverițele și gaițele ascund ghinde pentru iarnă, iar din cele uitate cresc stejari noi.",
+        "Toamna, frunzele stejarului se îngălbenesc și cad, iar primăvara cresc altele noi.",
+        "Un stejar poate trăi câteva sute de ani, mult mai mult decât un om.",
+        "Lemnul de stejar este foarte tare, de aceea se fac din el mobilă și butoaie."
+      ],
+      "ghicitoare": "Sunt un copac mare și pot trăi sute de ani. Fructele mele au o căciuliță, iar veverițele le ascund pentru iarnă. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Cum se numește fructul stejarului?", "corect": "Ghinda", "gresite": ["Castana", "Nuca", "Conul"], "explicatie": "Fructul stejarului este ghinda, care are o „căciuliță” pe cap." },
+        { "enunt": "Ce animal ascunde ghinde pentru iarnă?", "corect": "Veverița", "gresite": ["Broasca", "Rața", "Fluturele"], "explicatie": "Veverițele ascund ghinde ca să aibă hrană iarna." },
+        { "enunt": "Ce se întâmplă toamna cu frunzele stejarului?", "corect": "Se îngălbenesc și cad", "gresite": ["Se fac albastre și cresc", "Se transformă în ghinde", "Rămân verzi toată iarna"], "explicatie": "Toamna frunzele stejarului se îngălbenesc și cad, iar primăvara cresc altele noi." },
+        { "enunt": "Ce se face din lemnul tare de stejar?", "corect": "Mobilă și butoaie", "gresite": ["Haine și șosete", "Pâine și cozonac", "Sticlă și oglinzi"], "explicatie": "Lemnul de stejar e foarte tare, bun pentru mobilă și butoaie." },
+        { "enunt": "Cam cât de înalt poate crește un stejar?", "corect": "Cam 30–40 de metri", "gresite": ["Cam 3–4 metri", "Cam 300 de metri"], "explicatie": "Un stejar mare are cam 30–40 de metri, cât un bloc de 10 etaje." },
+        { "enunt": "Cât timp poate trăi un stejar?", "corect": "Câteva sute de ani", "gresite": ["Doar o singură vară", "Cam zece ani"], "explicatie": "Stejarul poate trăi câteva sute de ani, mult mai mult decât un om.", "greu": true },
+        { "enunt": "De ce cresc stejari noi acolo unde au trecut veverițele?", "corect": "Pentru că uită unele ghinde", "gresite": ["Pentru că sapă după apă", "Pentru că plantează frunze"], "explicatie": "Din ghindele ascunse și uitate de veverițe răsar stejari noi.", "greu": true }
+      ]
+    },
+    {
+      "id": "bradul",
+      "nume": "Bradul",
+      "emoji": "🎄",
+      "categorie": "copac",
+      "din_romania": true,
+      "date": [
+        ["📏 Mărime", "Cam 40–50 de metri"],
+        ["📍 Unde crește", "În pădurile de munte, în Carpați"],
+        ["🌿 Frunzele", "Ace verzi, chiar și iarna"],
+        ["🌲 Conurile", "Stau drepte, în sus, ca niște lumânări"],
+        ["🎄 De Crăciun", "Brazii și molizii sunt împodobiți în case"]
+      ],
+      "fapte": [
+        "Bradul are frunze subțiri ca niște ace, care rămân verzi și iarna.",
+        "Bradul crește mai ales în pădurile de munte, iar în Carpați sunt mulți brazi.",
+        "Conurile bradului stau drepte, în sus, ca niște lumânări pe crengi.",
+        "Molidul, o rudă a bradului, are conurile atârnate în jos.",
+        "Acele bradului alb au dedesubt două dungi albe și subțiri.",
+        "Un brad poate crește cam 40–50 de metri, mai înalt decât un bloc de 10 etaje."
+      ],
+      "ghicitoare": "Port ace, dar nu cos nimic, și rămân verde și iarna. Conurile mele stau drepte, ca niște lumânări. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce fel de frunze are bradul?", "corect": "Ace subțiri", "gresite": ["Frunze late", "Petale roz", "Solzi albaștri"], "explicatie": "Frunzele bradului sunt subțiri, ca niște ace." },
+        { "enunt": "Ce culoare au acele bradului iarna?", "corect": "Verde", "gresite": ["Galben", "Roșu", "Maro"], "explicatie": "Acele bradului rămân verzi și iarna." },
+        { "enunt": "Unde cresc mulți brazi în România?", "corect": "În munții Carpați", "gresite": ["Pe plaja mării", "În Delta Dunării", "Pe câmpul cu grâu"], "explicatie": "Bradul crește mai ales în pădurile de munte, în Carpați." },
+        { "enunt": "Cum stau conurile bradului pe crengi?", "corect": "Drepte, în sus", "gresite": ["Atârnate în jos", "Ascunse în pământ"], "explicatie": "Conurile bradului stau drepte, ca niște lumânări." },
+        { "enunt": "Cam cât de înalt poate crește un brad?", "corect": "Cam 40–50 de metri", "gresite": ["Cam 4–5 metri", "Cam 400 de metri"], "explicatie": "Un brad poate ajunge cam la 40–50 de metri." },
+        { "enunt": "Cum îl deosebești pe molid de brad?", "corect": "Conurile lui atârnă în jos", "gresite": ["Are frunze late și moi", "Are flori mari și roșii"], "explicatie": "La molid conurile atârnă în jos, iar la brad stau drepte.", "greu": true },
+        { "enunt": "Ce au acele bradului alb pe partea de dedesubt?", "corect": "Două dungi albe", "gresite": ["Două dungi roșii", "Trei puncte negre"], "explicatie": "Sub fiecare ac al bradului alb sunt două dungi albe și subțiri.", "greu": true }
+      ]
+    },
+    {
+      "id": "sequoia-gigant",
+      "nume": "Sequoia gigant",
+      "emoji": "🌲",
+      "categorie": "copac",
+      "date": [
+        ["📏 Mărime", "Până la cam 90 de metri înălțime"],
+        ["📍 Unde crește", "În munții Sierra Nevada, în California (SUA)"],
+        ["⏳ Cât trăiește", "Peste 3.000 de ani"],
+        ["🏆 Record", "Cel mai mare copac din lume"]
+      ],
+      "fapte": [
+        "Sequoia gigant este cel mai mare copac din lume, dacă îi măsori tot lemnul.",
+        "Crește în munții Sierra Nevada, în California, în Statele Unite ale Americii.",
+        "Cel mai mare dintre ei are un nume, „Generalul Sherman”, și e cam cât un bloc de 28 de etaje.",
+        "Unii copaci sequoia gigant trăiesc peste 3.000 de ani.",
+        "Scoarța lui e foarte groasă și îl apără de focurile din pădure.",
+        "Deși copacul e uriaș, sămânța lui e mică, cam cât un bob de orez."
+      ],
+      "ghicitoare": "Sunt cel mai mare copac din lume și pot trăi mii de ani. Am scoarța groasă, care mă apără de foc. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce record are sequoia gigant?", "corect": "Cel mai mare copac din lume", "gresite": ["Cea mai mică floare din lume", "Cel mai scund copac din lume"], "explicatie": "Sequoia gigant este cel mai mare copac din lume." },
+        { "enunt": "În ce țară crește sequoia gigant?", "corect": "În SUA", "gresite": ["În Egipt", "În China", "În Italia"], "explicatie": "Crește în California, în Statele Unite ale Americii (SUA)." },
+        { "enunt": "Cât poate trăi un sequoia gigant?", "corect": "Peste 3.000 de ani", "gresite": ["Cam 30 de ani", "Cam 300 de zile"], "explicatie": "Unii copaci sequoia gigant trăiesc peste 3.000 de ani." },
+        { "enunt": "Ce îl apără de focurile din pădure?", "corect": "Scoarța foarte groasă", "gresite": ["Frunzele foarte late", "Rădăcinile foarte scurte"], "explicatie": "Scoarța groasă îl apără de focurile din pădure." },
+        { "enunt": "Cât de mare e sămânța lui?", "corect": "Cam cât un bob de orez", "gresite": ["Cam cât un pepene", "Cam cât o minge"], "explicatie": "Deși copacul e uriaș, sămânța lui e mică, cât un bob de orez." },
+        { "enunt": "Cum se numește cel mai mare sequoia gigant?", "corect": "Generalul Sherman", "gresite": ["Regele Carpaților", "Uriașul Verde"], "explicatie": "Cel mai mare sequoia gigant se numește „Generalul Sherman”.", "greu": true },
+        { "enunt": "În ce munți crește sequoia gigant?", "corect": "Sierra Nevada", "gresite": ["Carpați", "Himalaya"], "explicatie": "Sequoia gigant crește în munții Sierra Nevada, în California.", "greu": true }
+      ]
+    },
+    {
+      "id": "ghiocelul",
+      "nume": "Ghiocelul",
+      "emoji": "❄️",
+      "categorie": "floare",
+      "din_romania": true,
+      "date": [
+        ["📏 Mărime", "Cam 10–15 centimetri, cât un pix"],
+        ["📍 Unde crește", "În păduri și pe pajiști, și în România"],
+        ["📅 Când înflorește", "La sfârșitul iernii, uneori prin zăpadă"],
+        ["⚠️ Regula", "Nu-l mânca, e otrăvitor! Admiră-l în natură."]
+      ],
+      "fapte": [
+        "Ghiocelul este una dintre primele flori care apar la sfârșitul iernii.",
+        "Uneori, ghiocelul răsare chiar prin zăpadă.",
+        "Floarea lui albă atârnă în jos, ca un clopoțel mic.",
+        "Ghiocelul crește dintr-un bulb, un fel de ceapă mică ascunsă în pământ.",
+        "În România, ghiocelul e un semn al primăverii și se dăruiește de Mărțișor.",
+        "Ghiocelul e frumos, dar otrăvitor, așa că nu se mănâncă niciodată."
+      ],
+      "ghicitoare": "Sunt o floare mică și albă, ca un clopoțel. Răsar la sfârșitul iernii, uneori chiar prin zăpadă. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce culoare are floarea ghiocelului?", "corect": "Albă", "gresite": ["Roșie", "Albastră", "Galbenă"], "explicatie": "Ghiocelul are o floare albă, ca un clopoțel." },
+        { "enunt": "Când înflorește ghiocelul?", "corect": "La sfârșitul iernii", "gresite": ["În mijlocul verii", "La mijlocul toamnei"], "explicatie": "Ghiocelul e una dintre primele flori, la sfârșitul iernii." },
+        { "enunt": "Cu ce seamănă floarea ghiocelului?", "corect": "Cu un clopoțel", "gresite": ["Cu o stea", "Cu o minge", "Cu un fluture"], "explicatie": "Floarea albă a ghiocelului atârnă în jos, ca un clopoțel." },
+        { "enunt": "Din ce crește ghiocelul?", "corect": "Dintr-un bulb", "gresite": ["Dintr-o ghindă", "Dintr-un con", "Dintr-o nucă"], "explicatie": "Ghiocelul crește dintr-un bulb ascuns în pământ." },
+        { "enunt": "Cu ce sărbătoare de primăvară e legat ghiocelul în România?", "corect": "Mărțișorul", "gresite": ["Crăciunul", "Revelionul"], "explicatie": "În România, ghioceii se dăruiesc de Mărțișor, ca semn al primăverii." },
+        { "enunt": "De ce nu avem voie să mâncăm ghiocei?", "corect": "Pentru că sunt otrăvitori", "gresite": ["Pentru că sunt foarte reci", "Pentru că sunt prea mici"], "explicatie": "Ghioceii sunt otrăvitori, așa că doar îi admirăm.", "greu": true },
+        { "enunt": "Ce este bulbul ghiocelului?", "corect": "Un fel de ceapă mică", "gresite": ["Un fel de fruct mare", "Un fel de frunză lată"], "explicatie": "Bulbul este un fel de ceapă mică ascunsă în pământ.", "greu": true }
+      ]
+    },
+    {
+      "id": "floarea-de-colt",
+      "nume": "Floarea de colț",
+      "emoji": "💮",
+      "categorie": "floare",
+      "din_romania": true,
+      "date": [
+        ["📏 Mărime", "Cam 5–20 de centimetri, cât o palmă"],
+        ["📍 Unde crește", "Sus pe munți, pe stânci (Bucegi, Piatra Craiului)"],
+        ["🧥 Blănița", "Perișori albi și pufoși, care o apără de frig și de soare"],
+        ["⚠️ Regula", "Ocrotită de lege: nu se culege, doar se privește!"]
+      ],
+      "fapte": [
+        "Floarea de colț crește sus pe munți, pe stânci, de exemplu în Bucegi și în Piatra Craiului.",
+        "Este acoperită cu perișori albi și pufoși, ca o blăniță.",
+        "Blănița o apără de frig și de soarele puternic de pe munte.",
+        "Ce pare o singură floare sunt, de fapt, mai multe floricele galbene, înconjurate de frunze albe ca o stea.",
+        "În România, floarea de colț este monument al naturii și e ocrotită de lege, așa că nu se culege.",
+        "Numele ei științific înseamnă „lăbuță de leu”, pentru că e pufoasă."
+      ],
+      "ghicitoare": "Cresc sus pe stânci, la munte, și am o blăniță albă și pufoasă. Legea mă ocrotește, așa că nu mă culege! Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Unde crește floarea de colț?", "corect": "Sus pe munți, pe stânci", "gresite": ["Pe plaja de la mare", "În bălțile din Deltă"], "explicatie": "Floarea de colț crește sus pe munți, pe stânci." },
+        { "enunt": "Ce are floarea de colț pe ea?", "corect": "Perișori albi și pufoși", "gresite": ["Spini lungi și ascuțiți", "Solzi verzi și lucioși"], "explicatie": "Floarea de colț are o blăniță de perișori albi și pufoși." },
+        { "enunt": "Avem voie să culegem floarea de colț?", "corect": "Nu, e ocrotită de lege", "gresite": ["Da, câte vrem noi", "Da, dar doar vara"], "explicatie": "Floarea de colț e ocrotită de lege și nu se culege." },
+        { "enunt": "De ce o apără blănița pufoasă?", "corect": "De frig și de soare", "gresite": ["De albine și de fluturi", "De zgomot și de întuneric"], "explicatie": "Blănița o apără de frig și de soarele puternic de pe munte." },
+        { "enunt": "Ce facem când vedem o floare de colț?", "corect": "O privim și o lăsăm acolo", "gresite": ["O rupem și o ducem acasă", "O smulgem cu rădăcină cu tot"], "explicatie": "Floarea de colț nu se culege, doar se privește." },
+        { "enunt": "Ce înseamnă numele ei științific?", "corect": "Lăbuță de leu", "gresite": ["Coadă de vulpe", "Ochi de pisică"], "explicatie": "Numele ei științific înseamnă „lăbuță de leu”, pentru că e pufoasă.", "greu": true },
+        { "enunt": "Care sunt, de fapt, florile ei adevărate?", "corect": "Floricelele galbene din mijloc", "gresite": ["Frunzele albe din jur", "Perișorii de pe tulpină"], "explicatie": "Florile adevărate sunt floricelele galbene, iar frunzele albe din jur fac steaua.", "greu": true }
+      ]
+    },
+    {
+      "id": "floarea-soarelui",
+      "nume": "Floarea-soarelui",
+      "emoji": "🌻",
+      "categorie": "hrana",
+      "din_romania": true,
+      "date": [
+        ["📏 Mărime", "Cam 2–3 metri, mai înaltă decât un om"],
+        ["📍 Unde crește", "Pe câmpuri însorite, multe în România"],
+        ["☀️ Ce îi trebuie", "Mult soare și căldură"],
+        ["🛠️ La ce folosește", "Semințe și ulei pentru gătit"]
+      ],
+      "fapte": [
+        "Floarea-soarelui poate crește mai înaltă decât un om mare, cam 2–3 metri.",
+        "Cât e tânără, își întoarce capul după soare, de dimineața până seara.",
+        "Capul ei mare e făcut din sute sau chiar mii de floricele mici, din care cresc semințele.",
+        "Semințele sunt așezate în spirale, ca într-un desen frumos.",
+        "Din semințele ei se face uleiul de floarea-soarelui, pe care îl folosim la gătit.",
+        "În România sunt câmpuri uriașe de floarea-soarelui, galbene vara."
+      ],
+      "ghicitoare": "Am un cap mare și galben, plin de semințe din care se face ulei. Când sunt tânără, mă rotesc după lumina zilei. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce se face din semințele florii-soarelui?", "corect": "Ulei pentru gătit", "gresite": ["Făină pentru pâine", "Zahăr pentru prăjituri", "Lână pentru haine"], "explicatie": "Din semințele florii-soarelui se face ulei pentru gătit." },
+        { "enunt": "Încotro își întoarce capul floarea-soarelui tânără?", "corect": "După soare", "gresite": ["După lună", "După vânt", "După ploaie"], "explicatie": "Cât e tânără, floarea-soarelui își întoarce capul după soare." },
+        { "enunt": "Cât de înaltă poate crește floarea-soarelui?", "corect": "Cam 2–3 metri", "gresite": ["Cam 2–3 centimetri", "Cam 20–30 de metri"], "explicatie": "Floarea-soarelui poate avea 2–3 metri, mai mult decât un om." },
+        { "enunt": "Ce îi trebuie florii-soarelui ca să crească?", "corect": "Mult soare și căldură", "gresite": ["Mult frig și umbră", "Multă zăpadă și gheață"], "explicatie": "Floarea-soarelui crește pe câmpuri însorite și calde." },
+        { "enunt": "Ce culoare au vara câmpurile de floarea-soarelui?", "corect": "Galbene", "gresite": ["Albastre", "Mov", "Albe"], "explicatie": "Vara, câmpurile de floarea-soarelui sunt galbene." },
+        { "enunt": "Din ce e făcut capul mare al florii-soarelui?", "corect": "Din multe floricele mici", "gresite": ["Dintr-o singură petală", "Din frunze lipite"], "explicatie": "Capul ei e făcut din sute sau mii de floricele mici.", "greu": true },
+        { "enunt": "Cum sunt așezate semințele în capul ei?", "corect": "În spirale", "gresite": ["În pătrate", "În linii drepte"], "explicatie": "Semințele florii-soarelui sunt așezate în spirale.", "greu": true }
+      ]
+    },
+    {
+      "id": "graul",
+      "nume": "Grâul",
+      "emoji": "🌾",
+      "categorie": "hrana",
+      "din_romania": true,
+      "date": [
+        ["📏 Mărime", "Cam 1 metru"],
+        ["📍 Unde crește", "Pe câmpii întinse, ca Bărăganul"],
+        ["☀️ Ce îi trebuie", "Soare, ploaie și pământ bun"],
+        ["🍞 La ce folosește", "Făină pentru pâine, covrigi și cozonac"]
+      ],
+      "fapte": [
+        "Grâul este o plantă din familia ierburilor, înaltă cam de un metru.",
+        "Boabele de grâu cresc strânse într-un spic.",
+        "Din boabele de grâu se face făina, iar din făină se fac pâinea, covrigii și cozonacul.",
+        "De obicei, grâul se seamănă toamna și stă iarna sub zăpadă.",
+        "Vara, când se coace, grâul se face auriu și e strâns cu combina.",
+        "În România se cultivă mult grâu, mai ales în câmpii mari, ca Bărăganul."
+      ],
+      "ghicitoare": "Cresc pe câmp, iar boabele mele stau strânse într-un spic. Din ele se face făina pentru pâine. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce se face din boabele de grâu?", "corect": "Făină", "gresite": ["Ulei", "Zahăr", "Lapte"], "explicatie": "Boabele de grâu se macină și se face făină." },
+        { "enunt": "Unde stau boabele de grâu?", "corect": "Într-un spic", "gresite": ["Într-un con", "Într-o păstaie", "Într-un bulb"], "explicatie": "Boabele de grâu cresc strânse într-un spic." },
+        { "enunt": "Ce mâncare se face din făina de grâu?", "corect": "Pâinea", "gresite": ["Brânza", "Mierea", "Laptele"], "explicatie": "Din făina de grâu se fac pâinea, covrigii și cozonacul." },
+        { "enunt": "Ce culoare are grâul copt?", "corect": "Auriu", "gresite": ["Albastru", "Roșu", "Mov"], "explicatie": "Când se coace, vara, grâul se face auriu." },
+        { "enunt": "Cu ce se strânge grâul vara?", "corect": "Cu combina", "gresite": ["Cu excavatorul", "Cu bicicleta"], "explicatie": "Grâul copt este strâns de pe câmp cu combina." },
+        { "enunt": "Când se seamănă de obicei grâul?", "corect": "Toamna", "gresite": ["Vara", "Iarna"], "explicatie": "De obicei grâul se seamănă toamna și stă iarna sub zăpadă.", "greu": true },
+        { "enunt": "În ce câmpie mare din România se cultivă mult grâu?", "corect": "În Bărăgan", "gresite": ["În Delta Dunării", "În Munții Bucegi"], "explicatie": "Bărăganul este o câmpie mare unde se cultivă mult grâu.", "greu": true }
+      ]
+    },
+    {
+      "id": "cartoful",
+      "nume": "Cartoful",
+      "emoji": "🥔",
+      "categorie": "hrana",
+      "date": [
+        ["📏 Mărime", "Planta are cam 50–100 de centimetri"],
+        ["📍 De unde vine", "Din munții Anzi, în America de Sud"],
+        ["🥔 Ce mâncăm", "Tuberculul, care crește sub pământ"],
+        ["🍽️ Cum îl mâncăm", "Fiert, copt sau piure"],
+        ["⚠️ Regula", "Nu mânca bobițele verzi și nici cartofii înverziți"]
+      ],
+      "fapte": [
+        "Cartoful pe care îl mâncăm crește sub pământ și se numește tubercul.",
+        "Cartoful vine din munții Anzi, din America de Sud, unde oamenii îl cresc de mii de ani.",
+        "Pe cartof sunt niște „ochi”, din care pot crește plante noi.",
+        "Planta de cartof are flori albe, roz sau mov.",
+        "Bobițele verzi ale plantei și cartofii înverziți sunt otrăvitori, deci nu se mănâncă.",
+        "Cartoful este una dintre cele mai cultivate plante de hrană din lume."
+      ],
+      "ghicitoare": "Cresc ascuns sub pământ și am niște „ochi” din care răsar plante noi. Din mine se face piure. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Unde crește cartoful pe care îl mâncăm?", "corect": "Sub pământ", "gresite": ["Pe crengi", "În apă", "Pe frunze"], "explicatie": "Cartoful pe care îl mâncăm crește sub pământ." },
+        { "enunt": "De unde vine cartoful?", "corect": "Din America de Sud", "gresite": ["Din Africa", "Din Australia", "Din Antarctica"], "explicatie": "Cartoful vine din munții Anzi, din America de Sud." },
+        { "enunt": "Ce sunt „ochii” cartofului?", "corect": "Locuri din care cresc plante", "gresite": ["Locuri prin care vede", "Semințe care se mănâncă"], "explicatie": "Din „ochii” cartofului pot crește plante noi." },
+        { "enunt": "Ce culoare pot avea florile cartofului?", "corect": "Albe, roz sau mov", "gresite": ["Negre sau gri", "Verzi sau maro"], "explicatie": "Planta de cartof are flori albe, roz sau mov." },
+        { "enunt": "Ce mâncare se face din cartofi?", "corect": "Piureul", "gresite": ["Iaurtul", "Mierea", "Ciocolata"], "explicatie": "Cartoful se mănâncă fiert, copt sau piure." },
+        { "enunt": "Ce nu avem voie să mâncăm de la planta de cartof?", "corect": "Bobițele verzi", "gresite": ["Cartofii copți", "Cartofii fierți"], "explicatie": "Bobițele verzi și cartofii înverziți sunt otrăvitori.", "greu": true },
+        { "enunt": "Cum se numește partea cartofului care crește sub pământ?", "corect": "Tubercul", "gresite": ["Spic", "Con", "Bulb"], "explicatie": "Cartoful pe care îl mâncăm este un tubercul.", "greu": true }
+      ]
+    },
+    {
+      "id": "cactusul-saguaro",
+      "nume": "Cactusul saguaro",
+      "emoji": "🌵",
+      "categorie": "ciudate",
+      "date": [
+        ["📏 Mărime", "Cam 12 metri, cât un bloc de 4 etaje"],
+        ["📍 Unde crește", "În deșertul Sonora (SUA și Mexic)"],
+        ["💧 Ce îi trebuie", "Foarte puțină apă și mult soare"],
+        ["⏳ Cât trăiește", "Peste 150 de ani"],
+        ["⚠️ Regula", "Nu atinge cactușii: spinii înțeapă!"]
+      ],
+      "fapte": [
+        "Saguaro este un cactus uriaș care crește în deșertul Sonora, în SUA și Mexic.",
+        "Poate ajunge cam la 12 metri, cât un bloc cu 4 etaje.",
+        "Crește foarte încet: la 10 ani poate fi mai mic decât degetul tău.",
+        "Își face primele brațe abia după ce are cel puțin 50 de ani.",
+        "După ploaie, tulpina lui se umflă cu apă, ca un acordeon.",
+        "Ciocănitorile își fac căsuțe în trunchiul lui."
+      ],
+      "ghicitoare": "Trăiesc în deșert și am brațe, dar nu pot da mâna cu nimeni, căci am spini. După ploaie mă umflu cu apă, ca un acordeon. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Unde crește saguaro?", "corect": "În deșert", "gresite": ["În pădure", "În mare", "Pe gheață"], "explicatie": "Saguaro crește în deșertul Sonora." },
+        { "enunt": "Ce se întâmplă cu saguaro după ploaie?", "corect": "Se umflă cu apă", "gresite": ["Se face albastru", "Își pierde spinii"], "explicatie": "După ploaie, tulpina lui se umflă cu apă, ca un acordeon." },
+        { "enunt": "De ce nu atingem cactușii?", "corect": "Pentru că spinii înțeapă", "gresite": ["Pentru că sunt foarte reci", "Pentru că sunt lipicioși"], "explicatie": "Cactușii au spini care înțeapă, așa că nu-i atingem." },
+        { "enunt": "Cât de înalt poate crește saguaro?", "corect": "Cât un bloc de 4 etaje", "gresite": ["Cât o cană de ceai", "Cât un munte uriaș"], "explicatie": "Saguaro poate ajunge cam la 12 metri, cât un bloc de 4 etaje." },
+        { "enunt": "Ce pasăre își face căsuță în trunchiul lui?", "corect": "Ciocănitoarea", "gresite": ["Pinguinul", "Struțul", "Rața"], "explicatie": "Ciocănitorile își fac căsuțe în trunchiul cactusului saguaro." },
+        { "enunt": "Când îi cresc primele brațe?", "corect": "După cel puțin 50 de ani", "gresite": ["După o săptămână", "După doi ani"], "explicatie": "Saguaro crește încet și își face brațe abia după cel puțin 50 de ani.", "greu": true },
+        { "enunt": "Cât de mare poate fi un saguaro de 10 ani?", "corect": "Mai mic decât un deget", "gresite": ["Cât o casă", "Cât un autobuz"], "explicatie": "Saguaro crește foarte încet: la 10 ani poate fi mai mic decât un deget.", "greu": true }
+      ]
+    },
+    {
+      "id": "capcana-lui-venus",
+      "nume": "Capcana lui Venus",
+      "emoji": "🪤",
+      "categorie": "ciudate",
+      "date": [
+        ["📏 Mărime", "Mică, cam cât o palmă"],
+        ["📍 Unde crește", "În mlaștini din Carolina de Nord și de Sud (SUA)"],
+        ["🪰 Ce prinde", "Muște, furnici și alte gâze mici"],
+        ["⚠️ Regula", "Nu-i închide frunzele de joacă: obosește!"]
+      ],
+      "fapte": [
+        "Capcana lui Venus este o plantă carnivoră, adică își ia o parte din hrană din insecte.",
+        "Frunzele ei au două jumătăți care se închid ca o scoică, iar pe margine au țepi moi ca niște gene.",
+        "Pe frunză are perișori sensibili; dacă o gâză îi atinge de două ori, frunza se închide.",
+        "Frunza se închide foarte repede, cam cât o clipire.",
+        "Ca orice plantă verde, își face hrană din lumina soarelui, dar pământul ei e sărac, așa că insectele o ajută.",
+        "Fiecare frunză se poate închide doar de câteva ori, de aceea nu o păcălim de joacă."
+      ],
+      "ghicitoare": "Sunt o plantă mică din mlaștină și prind muște cu frunzele mele. Când o gâză îmi atinge perișorii, mă închid cât ai clipi. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce prinde capcana lui Venus?", "corect": "Insecte mici", "gresite": ["Pești mici", "Păsări mici", "Șoareci mici"], "explicatie": "Capcana lui Venus prinde muște, furnici și alte gâze mici." },
+        { "enunt": "Cu ce prinde gâzele capcana lui Venus?", "corect": "Cu frunzele", "gresite": ["Cu rădăcinile", "Cu florile", "Cu semințele"], "explicatie": "Frunzele ei se închid ca o scoică peste gâză." },
+        { "enunt": "Cât de repede se închide frunza?", "corect": "Cam cât o clipire", "gresite": ["Cam o oră", "Cam o zi întreagă"], "explicatie": "Frunza se închide foarte repede, cam cât o clipire." },
+        { "enunt": "Unde crește capcana lui Venus în natură?", "corect": "În mlaștini din SUA", "gresite": ["În deșerturi din Africa", "Pe munții din România"], "explicatie": "Crește în mlaștini din Carolina de Nord și de Sud, în SUA." },
+        { "enunt": "De ce nu închidem frunzele ei de joacă?", "corect": "Pentru că planta obosește", "gresite": ["Pentru că planta se face mov", "Pentru că planta începe să cânte"], "explicatie": "Fiecare frunză se poate închide doar de câteva ori." },
+        { "enunt": "Ce trebuie să atingă o gâză ca frunza să se închidă?", "corect": "Perișorii, de două ori", "gresite": ["Rădăcina, o singură dată", "Floarea, de trei ori"], "explicatie": "Frunza se închide când o gâză atinge perișorii sensibili de două ori.", "greu": true },
+        { "enunt": "De ce prinde insecte capcana lui Venus?", "corect": "Pământul ei e sărac în hrană", "gresite": ["Nu are deloc frunze verzi", "Nu îi place lumina soarelui"], "explicatie": "Pământul din mlaștină e sărac, așa că insectele o ajută să crească.", "greu": true }
+      ]
+    },
+    {
+      "id": "bambusul",
+      "nume": "Bambusul",
+      "emoji": "🎋",
+      "categorie": "ciudate",
+      "date": [
+        ["📏 Mărime", "Unele specii, până la cam 30 de metri"],
+        ["📍 Unde crește", "Mai ales în Asia, în locuri calde și umede"],
+        ["🚀 Record", "Unele specii cresc aproape 1 metru pe zi"],
+        ["🛠️ La ce folosește", "Case, schele, mobilă și hrană pentru panda"]
+      ],
+      "fapte": [
+        "Bambusul nu e copac: este o iarbă uriașă, rudă cu grâul.",
+        "Unele specii de bambus cresc aproape un metru într-o singură zi.",
+        "Tulpina bambusului e goală pe dinăuntru și are „inele” numite noduri.",
+        "Ursul panda mănâncă aproape numai bambus.",
+        "Din bambus, oamenii fac case, schele, mobilă și chiar fluiere.",
+        "Unele specii de bambus înfloresc foarte rar, o dată la câteva zeci de ani."
+      ],
+      "ghicitoare": "Sunt o iarbă uriașă și pot crește aproape un metru pe zi. Tulpina mea e goală pe dinăuntru, iar ursul panda mă mănâncă. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce animal mănâncă aproape numai bambus?", "corect": "Ursul panda", "gresite": ["Ursul polar", "Leul", "Delfinul"], "explicatie": "Ursul panda mănâncă aproape numai bambus." },
+        { "enunt": "Ce fel de plantă este bambusul?", "corect": "O iarbă uriașă", "gresite": ["Un copac cu ace", "O floare de munte"], "explicatie": "Bambusul nu e copac, ci o iarbă uriașă." },
+        { "enunt": "Cum e tulpina bambusului pe dinăuntru?", "corect": "Goală", "gresite": ["Plină", "Moale", "Lipicioasă"], "explicatie": "Tulpina bambusului e goală pe dinăuntru și are noduri." },
+        { "enunt": "Cât de repede pot crește unele specii de bambus?", "corect": "Aproape 1 metru pe zi", "gresite": ["Un centimetru pe an", "Un metru în 100 de ani"], "explicatie": "Unele specii de bambus cresc aproape un metru într-o zi." },
+        { "enunt": "Unde crește mai ales bambusul?", "corect": "În Asia", "gresite": ["În Antarctica", "În Europa"], "explicatie": "Bambusul crește mai ales în Asia, în locuri calde și umede." },
+        { "enunt": "Cu ce plantă e rudă bambusul?", "corect": "Cu grâul", "gresite": ["Cu stejarul", "Cu cactusul"], "explicatie": "Bambusul e o iarbă, la fel ca grâul.", "greu": true },
+        { "enunt": "Cât de des înfloresc unele specii de bambus?", "corect": "O dată la zeci de ani", "gresite": ["În fiecare zi", "De două ori pe lună"], "explicatie": "Unele specii de bambus înfloresc foarte rar, o dată la câteva zeci de ani.", "greu": true }
+      ]
+    },
+    {
+      "id": "ciuperca",
+      "nume": "Ciuperca",
+      "emoji": "🍄",
+      "categorie": "nu-e-planta",
+      "date": [
+        ["🔍 Ce este", "Nu e plantă! E din regnul ciupercilor"],
+        ["📍 Unde crește", "În păduri umede, pe lemn și pe frunze căzute"],
+        ["💧 Ce îi trebuie", "Umezeală și frunze sau lemn putrezit"],
+        ["⚠️ Regula", "Nu gusta niciodată ciupercile din pădure!"]
+      ],
+      "fapte": [
+        "Surpriză: ciupercile nu sunt plante! Ele formează un grup separat, numit regnul ciupercilor.",
+        "Ciupercile nu sunt verzi și nu își fac hrana din lumina soarelui, ci din frunze căzute și lemn putrezit.",
+        "Ce vedem noi e doar o mică parte; restul ciupercii e o rețea de fire subțiri sub pământ.",
+        "Ciupercile nu au semințe, ci spori, mici ca praful.",
+        "Drojdia din aluatul de pâine este tot o ciupercă, foarte, foarte mică.",
+        "Multe ciuperci din pădure sunt otrăvitoare și seamănă cu cele bune, așa că nu le gustăm niciodată."
+      ],
+      "ghicitoare": "Cresc în pădurea umedă și mă înmulțesc cu spori, nu cu semințe. Mulți mă cred plantă, dar nu sunt! Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Este ciuperca o plantă?", "corect": "Nu, e din alt regn", "gresite": ["Da, e un copac mic", "Da, e o floare"], "explicatie": "Ciupercile nu sunt plante, ci un regn separat." },
+        { "enunt": "Ce regulă avem pentru ciupercile din pădure?", "corect": "Nu le gustăm niciodată", "gresite": ["Le gustăm pe cele mici", "Le mâncăm pe cele frumoase"], "explicatie": "Multe ciuperci din pădure sunt otrăvitoare, așa că nu le gustăm niciodată." },
+        { "enunt": "Din ce se hrănesc ciupercile?", "corect": "Din frunze și lemn putrezit", "gresite": ["Din lumina soarelui", "Din insecte prinse"], "explicatie": "Ciupercile nu folosesc lumina soarelui; se hrănesc din frunze și lemn putrezit." },
+        { "enunt": "Unde cresc ciupercile mai ales?", "corect": "În locuri umede din pădure", "gresite": ["În deșertul fierbinte", "Pe zăpada de pe munte"], "explicatie": "Ciupercile au nevoie de umezeală și cresc în păduri umede." },
+        { "enunt": "Cu ce se înmulțesc ciupercile?", "corect": "Cu spori", "gresite": ["Cu semințe", "Cu ghinde", "Cu bulbi"], "explicatie": "Ciupercile nu au semințe, ci spori, mici ca praful." },
+        { "enunt": "Ce ciupercă mică folosim la aluatul de pâine?", "corect": "Drojdia", "gresite": ["Sarea", "Zahărul", "Făina"], "explicatie": "Drojdia din aluatul de pâine este o ciupercă foarte mică.", "greu": true },
+        { "enunt": "Unde se află cea mai mare parte a unei ciuperci?", "corect": "Sub pământ, ca fire subțiri", "gresite": ["În pălăria ei colorată", "În aer, ca nori mici"], "explicatie": "Ce vedem e doar o mică parte; restul e o rețea de fire sub pământ.", "greu": true }
+      ]
+    }
+  ]
+}

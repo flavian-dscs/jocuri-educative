@@ -1,0 +1,366 @@
+{
+  "id": "inventii",
+  "nume": "Invențiile",
+  "icon": "⚙️",
+  "ghid": "sclipi",
+  "salut": "Bun venit în sala invențiilor, locul ideilor luminoase! Și eu sunt un bec, așa că abia aștept să-ți arăt cum au schimbat lumea mințile curioase.",
+  "categorii": [
+    ["transport", "🚗 Transport"],
+    ["comunicare", "✉️ Comunicare"],
+    ["viata-de-zi-cu-zi", "🏠 Viața de zi cu zi"],
+    ["inventatori-romani", "🇷🇴 Inventatori români"]
+  ],
+  "exponate": [
+    {
+      "id": "roata",
+      "nume": "Roata",
+      "emoji": "🛞",
+      "categorie": "transport",
+      "date": [
+        ["⏳ Când", "acum cam 5.500 de ani"],
+        ["👤 Inventator", "nu se știe"],
+        ["🪵 Primele roți", "din lemn plin"],
+        ["🔎 Cea mai veche găsită", "în Slovenia"]
+      ],
+      "fapte": [
+        "Roata a fost inventată acum cam 5.500 de ani.",
+        "Nimeni nu știe cine a inventat roata, numele lui s-a pierdut de mult.",
+        "Mulți cercetători cred că primele roți au apărut în Mesopotamia, unde se află azi Irakul.",
+        "Primele roți erau din lemn plin, fără spițe, și erau destul de grele.",
+        "Mai târziu au apărut roțile cu spițe, care erau mai ușoare și mergeau mai repede.",
+        "Cea mai veche roată de lemn găsită până acum are peste 5.000 de ani și a fost descoperită în Slovenia."
+      ],
+      "ghicitoare": "Sunt rotundă și mă învârt fără oprire. Fără mine, căruțele, mașinile și bicicletele n-ar putea merge. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Din ce material erau primele roți?", "corect": "Din lemn", "gresite": ["Din fier", "Din plastic", "Din cauciuc"], "explicatie": "Primele roți erau făcute din lemn plin, fără spițe." },
+        { "enunt": "Cine a inventat roata?", "corect": "Nu se știe", "gresite": ["Thomas Edison", "Un rege grec", "Karl Drais"], "explicatie": "Roata e atât de veche încât numele inventatorului ei s-a pierdut." },
+        { "enunt": "Ce au primit roțile mai târziu, ca să fie mai ușoare?", "corect": "Spițe", "gresite": ["Pedale", "Lanțuri", "Motoare"], "explicatie": "Roțile cu spițe au apărut mai târziu și erau mai ușoare." },
+        { "enunt": "Acum cam câți ani a fost inventată roata?", "corect": "Cam 5.500 de ani", "gresite": ["Cam 500 de ani", "Cam 50 de ani", "Cam 50.000 de ani"], "explicatie": "Roata a fost inventată acum cam 5.500 de ani." },
+        { "enunt": "În ce țară a fost găsită cea mai veche roată de lemn?", "corect": "În Slovenia", "gresite": ["În Egipt", "În Brazilia", "În Australia"], "explicatie": "Cea mai veche roată de lemn, de peste 5.000 de ani, a fost găsită în Slovenia.", "greu": true },
+        { "enunt": "De ce erau mai bune roțile cu spițe?", "corect": "Erau mai ușoare", "gresite": ["Erau mai grele", "Erau mai colorate", "Erau mai zgomotoase"], "explicatie": "Roțile cu spițe erau mai ușoare, așa că mergeau mai repede.", "greu": true }
+      ]
+    },
+    {
+      "id": "hartia",
+      "nume": "Hârtia",
+      "emoji": "📜",
+      "categorie": "comunicare",
+      "date": [
+        ["📍 Unde", "China"],
+        ["⏳ Când", "acum cam 2.000 de ani"],
+        ["🌳 Din ce se face azi", "mai ales din lemn"],
+        ["♻️ Se poate recicla", "da"]
+      ],
+      "fapte": [
+        "Hârtia a fost inventată în China, acum cam 2.000 de ani.",
+        "Înainte de hârtie, chinezii scriau pe bețișoare de bambus și pe mătase.",
+        "Povestea spune că un slujbaș chinez, Cai Lun, a făcut hârtie din coajă de copac, cârpe vechi și plase de pescuit.",
+        "Meșteșugul hârtiei a ajuns în Europa mult mai târziu, prin lumea arabă.",
+        "Azi, hârtia se face mai ales din lemn.",
+        "Hârtia veche se poate recicla, ca să facem hârtie nouă și să tăiem mai puțini copaci."
+      ],
+      "ghicitoare": "Sunt subțire și ușoară, iar pe mine scrii și desenezi. Prima dată m-au făcut chinezii. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "În ce țară a fost inventată hârtia?", "corect": "În China", "gresite": ["În Italia", "În Mexic", "În Suedia"], "explicatie": "Hârtia a fost inventată în China, acum cam 2.000 de ani." },
+        { "enunt": "Din ce se face azi hârtia, mai ales?", "corect": "Din lemn", "gresite": ["Din nisip", "Din lână", "Din sticlă"], "explicatie": "Azi, hârtia se face mai ales din lemn." },
+        { "enunt": "Ce putem face cu hârtia veche?", "corect": "O reciclăm", "gresite": ["O plantăm", "O topim", "O udăm"], "explicatie": "Din hârtia veche reciclată se face hârtie nouă și se taie mai puțini copaci." },
+        { "enunt": "Pe ce scriau chinezii înainte de hârtie?", "corect": "Pe bambus și mătase", "gresite": ["Pe sticlă și fier", "Pe plastic și cauciuc", "Pe gheață și zăpadă"], "explicatie": "Înainte de hârtie, chinezii scriau pe bețișoare de bambus și pe mătase." },
+        { "enunt": "Cum se numea slujbașul chinez din povestea hârtiei?", "corect": "Cai Lun", "gresite": ["Marco Polo", "Karl Drais", "Graham Bell"], "explicatie": "Povestea spune că slujbașul Cai Lun a făcut hârtie din coajă de copac, cârpe și plase.", "greu": true },
+        { "enunt": "Pe unde a ajuns meșteșugul hârtiei în Europa?", "corect": "Prin lumea arabă", "gresite": ["Prin America", "Prin Australia", "Prin Antarctica"], "explicatie": "Meșteșugul hârtiei a ajuns în Europa prin lumea arabă.", "greu": true }
+      ]
+    },
+    {
+      "id": "tiparul-lui-gutenberg",
+      "nume": "Tiparul lui Gutenberg",
+      "emoji": "🖨️",
+      "categorie": "comunicare",
+      "date": [
+        ["👤 Inventator", "Johannes Gutenberg"],
+        ["📍 Unde", "Mainz, Germania"],
+        ["⏳ Când", "cam în anul 1450"],
+        ["🔤 Secretul", "litere mobile de metal"]
+      ],
+      "fapte": [
+        "Înainte de tipar, în Europa, cărțile erau copiate de mână, iar o singură carte putea dura luni întregi.",
+        "Pe la 1450, Johannes Gutenberg a făcut în Germania o mașină de tipărit cu litere mobile din metal.",
+        "Literele erau bucățele mici de metal, care se puteau așeza în cuvinte și folosi din nou.",
+        "Cea mai cunoscută carte a lui Gutenberg este o Biblie, terminată cam în 1455.",
+        "În China și Coreea se tipărea cu litere mobile cu mult înainte, dar tiparul lui Gutenberg s-a răspândit repede în Europa.",
+        "Acum mai bine de 400 de ani, diaconul Coresi a tipărit la Brașov cărți în limba română."
+      ],
+      "ghicitoare": "Sunt o mașinărie cu litere mici de metal. Cu mine, cărțile s-au făcut repede, nu copiate de mână. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Din ce erau făcute literele lui Gutenberg?", "corect": "Din metal", "gresite": ["Din sticlă", "Din lână", "Din hârtie"], "explicatie": "Gutenberg a folosit litere mobile din metal." },
+        { "enunt": "În ce țară a trăit Gutenberg?", "corect": "În Germania", "gresite": ["În Grecia", "În Spania", "În Egipt"], "explicatie": "Gutenberg și-a făcut tiparul în orașul Mainz, din Germania." },
+        { "enunt": "Cum se făceau cărțile în Europa înainte de tipar?", "corect": "Copiate de mână", "gresite": ["Cu imprimanta", "La calculator", "Cu telefonul"], "explicatie": "Înainte de tipar, cărțile erau copiate de mână, luni întregi." },
+        { "enunt": "Ce carte celebră a tipărit Gutenberg?", "corect": "O Biblie", "gresite": ["Un atlas al lumii", "O carte de bucate", "Un ziar sportiv"], "explicatie": "Cea mai cunoscută carte a lui Gutenberg este o Biblie, terminată cam în 1455." },
+        { "enunt": "Unde se tipărea cu litere mobile înainte de Gutenberg?", "corect": "În China și Coreea", "gresite": ["În Brazilia și Chile", "În Canada și Mexic", "În Islanda și Norvegia"], "explicatie": "În China și Coreea se tipărea cu litere mobile cu mult înainte de Gutenberg.", "greu": true },
+        { "enunt": "În ce oraș a tipărit Coresi cărți în limba română?", "corect": "La Brașov", "gresite": ["La Iași", "La Constanța", "La Oradea"], "explicatie": "Diaconul Coresi a tipărit cărți în limba română la Brașov.", "greu": true }
+      ]
+    },
+    {
+      "id": "busola",
+      "nume": "Busola",
+      "emoji": "🧭",
+      "categorie": "viata-de-zi-cu-zi",
+      "date": [
+        ["📍 Unde", "China"],
+        ["⏳ Când", "acum aproape 1.000 de ani"],
+        ["🧲 Secretul", "un ac magnetic"],
+        ["⬆️ Arată spre", "nord"]
+      ],
+      "fapte": [
+        "Acul busolei este un mic magnet, care arată mereu spre nord.",
+        "Acul se întoarce spre nord pentru că Pământul se poartă ca un magnet uriaș.",
+        "Acum aproape 1.000 de ani, chinezii foloseau deja un ac magnetic ca să se orienteze.",
+        "Marinarii foloseau busola ca să găsească drumul pe mare, chiar și când nu vedeau soarele sau stelele.",
+        "Dacă ții un magnet lângă busolă, acul se poate încurca și arată greșit.",
+        "Și azi, drumeții folosesc busola și harta ca să nu se rătăcească."
+      ],
+      "ghicitoare": "Am un ac, dar nu cos cu el. Oricum m-ai învârti, acul meu arată spre nord. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Spre ce punct cardinal arată acul busolei?", "corect": "Spre nord", "gresite": ["Spre sud", "Spre est", "Spre vest"], "explicatie": "Acul busolei arată mereu spre nord." },
+        { "enunt": "Ce este acul busolei?", "corect": "Un mic magnet", "gresite": ["Un fir de lână", "Un bețișor de lemn", "O bucată de sticlă"], "explicatie": "Acul busolei este un mic magnet." },
+        { "enunt": "Unde a apărut busola?", "corect": "În China", "gresite": ["În Franța", "În Canada", "În Chile"], "explicatie": "Chinezii foloseau acul magnetic ca să se orienteze acum aproape 1.000 de ani." },
+        { "enunt": "Ce poate încurca acul busolei?", "corect": "Un magnet", "gresite": ["O frunză", "O pană", "O bomboană"], "explicatie": "Un magnet aflat aproape poate face acul busolei să arate greșit." },
+        { "enunt": "De ce se întoarce acul busolei spre nord?", "corect": "Pământul e ca un magnet", "gresite": ["Bate vântul dinspre nord", "Soarele îl trage spre el", "Luna îl împinge mereu"], "explicatie": "Pământul se poartă ca un magnet uriaș și trage acul spre nord.", "greu": true },
+        { "enunt": "Acum cam câți ani foloseau chinezii acul magnetic?", "corect": "Aproape 1.000 de ani", "gresite": ["Aproape 100 de ani", "Aproape 10 ani", "Aproape 100.000 de ani"], "explicatie": "Chinezii foloseau acul magnetic acum aproape 1.000 de ani.", "greu": true }
+      ]
+    },
+    {
+      "id": "becul-electric",
+      "nume": "Becul electric",
+      "emoji": "💡",
+      "categorie": "viata-de-zi-cu-zi",
+      "date": [
+        ["👥 Cine l-a inventat", "mai mulți inventatori"],
+        ["⏳ Bec de lungă durată", "1879, Thomas Edison"],
+        ["🔥 Înăuntru", "un fir numit filament"],
+        ["🌱 Azi", "mai ales becuri LED"]
+      ],
+      "fapte": [
+        "La becul electric au lucrat mulți inventatori, din mai multe țări.",
+        "În 1879, americanul Thomas Edison a făcut un bec practic, care stătea aprins multe ore.",
+        "În aceeași perioadă, Joseph Swan lucra și el la un bec, în Anglia.",
+        "În becul vechi, un fir foarte subțire, numit filament, se încinge și dă lumină.",
+        "Azi folosim mai ales becuri LED, care consumă mai puțin curent.",
+        "Nu atinge un bec aprins, pentru că poate fi foarte fierbinte!"
+      ],
+      "ghicitoare": "Sunt de sticlă și am înăuntru un fir subțire. Când apeși pe întrerupător, luminez toată camera. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Cum se numește firul subțire din becul vechi?", "corect": "Filament", "gresite": ["Fitil", "Șiret", "Elastic"], "explicatie": "Firul subțire care se încinge și luminează se numește filament." },
+        { "enunt": "Câți inventatori au lucrat la becul electric?", "corect": "Mulți inventatori", "gresite": ["Un singur om", "Niciun om"], "explicatie": "La becul electric au lucrat mulți inventatori, din mai multe țări." },
+        { "enunt": "Ce fel de becuri folosim mai ales azi?", "corect": "Becuri LED", "gresite": ["Lămpi cu gaz", "Lămpi cu ulei", "Lumânări de ceară"], "explicatie": "Azi folosim mai ales becuri LED, care consumă mai puțin curent." },
+        { "enunt": "De ce nu atingem un bec aprins?", "corect": "Poate fi fierbinte", "gresite": ["Poate fi lipicios", "Poate fi înghețat", "Poate fi ud"], "explicatie": "Un bec aprins se poate încinge tare, așa că nu-l atingem." },
+        { "enunt": "În ce an a făcut Edison un bec practic?", "corect": "În 1879", "gresite": ["În 1979", "În 1679", "În 1779"], "explicatie": "Thomas Edison a făcut un bec practic, de lungă durată, în 1879.", "greu": true },
+        { "enunt": "Cine lucra la bec în Anglia, în aceeași perioadă cu Edison?", "corect": "Joseph Swan", "gresite": ["Isaac Newton", "Charles Darwin", "William Shakespeare"], "explicatie": "Joseph Swan a lucrat și el la un bec electric, în Anglia.", "greu": true }
+      ]
+    },
+    {
+      "id": "telefonul",
+      "nume": "Telefonul",
+      "emoji": "☎️",
+      "categorie": "comunicare",
+      "date": [
+        ["👤 Brevetul", "Alexander Graham Bell"],
+        ["⏳ Anul", "1876"],
+        ["📍 Unde", "SUA"],
+        ["🆘 Urgențe în România", "112"]
+      ],
+      "fapte": [
+        "Alexander Graham Bell a primit în 1876, în SUA, brevetul pentru telefon.",
+        "Și alți inventatori lucrau atunci la idei asemănătoare, așa că povestea telefonului se discută și azi.",
+        "Primele cuvinte spuse de Bell la telefon au fost pentru ajutorul lui: „Domnule Watson, vino aici, vreau să te văd!”",
+        "Telefonul transformă vocea în semnale electrice, apoi le face din nou sunet.",
+        "Primul apel de pe un telefon mobil, care se putea purta în mână, a fost făcut în 1973.",
+        "În caz de urgență, în România suni la 112."
+      ],
+      "ghicitoare": "Cu mine poți vorbi cu cineva aflat departe, ca și cum ar fi lângă tine. Bell a primit un brevet pentru mine în 1876. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Cine a primit brevetul pentru telefon în 1876?", "corect": "Alexander Graham Bell", "gresite": ["Thomas Alva Edison", "Johannes Gutenberg", "Karl von Drais"], "explicatie": "Alexander Graham Bell a primit brevetul pentru telefon în 1876." },
+        { "enunt": "La ce număr suni în caz de urgență, în România?", "corect": "112", "gresite": ["321", "555", "700"], "explicatie": "În România, numărul de urgență este 112." },
+        { "enunt": "În ce transformă telefonul vocea?", "corect": "În semnale electrice", "gresite": ["În semnale de fum", "În bucăți de hârtie", "În raze de soare"], "explicatie": "Telefonul transformă vocea în semnale electrice, apoi din nou în sunet." },
+        { "enunt": "Cine mai lucra atunci la idei ca ale lui Bell?", "corect": "Și alți inventatori", "gresite": ["Nimeni altcineva", "Doar regele Angliei"], "explicatie": "Și alți inventatori lucrau atunci la idei asemănătoare." },
+        { "enunt": "Pe cine a chemat Bell la primul lui telefon?", "corect": "Pe ajutorul lui, Watson", "gresite": ["Pe regele Angliei", "Pe fratele lui, Max", "Pe un poștaș, Tom"], "explicatie": "Bell i-a spus ajutorului său: „Domnule Watson, vino aici, vreau să te văd!”", "greu": true },
+        { "enunt": "În ce an a fost primul apel de pe un telefon mobil?", "corect": "În 1973", "gresite": ["În 1873", "În 1573", "În 2023"], "explicatie": "Primul apel de pe un telefon mobil a fost făcut în 1973.", "greu": true }
+      ]
+    },
+    {
+      "id": "bicicleta",
+      "nume": "Bicicleta",
+      "emoji": "🚲",
+      "categorie": "transport",
+      "date": [
+        ["👤 Prima „mașină de alergat”", "Karl Drais"],
+        ["⏳ Anul", "1817"],
+        ["📍 Unde", "Germania"],
+        ["⛑️ Regula de aur", "poartă mereu cască"]
+      ],
+      "fapte": [
+        "În 1817, germanul Karl Drais a construit o „mașină de alergat”, din lemn și fără pedale.",
+        "Te împingeai cu picioarele de pământ, ca pe bicicletele fără pedale ale copiilor mici.",
+        "Pedalele au apărut mai târziu, în Franța, iar istoricii încă discută cine le-a pus primul.",
+        "Pe la 1870 erau la modă biciclete cu roata din față uriașă și roata din spate mică.",
+        "Bicicleta nu poluează aerul, iar mersul pe ea ne face mai sănătoși.",
+        "Pe bicicletă, poartă mereu cască!"
+      ],
+      "ghicitoare": "Am două roți, un ghidon și pedale. Nu scot fum, dar merg doar dacă pedalezi tu. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce îi lipsea „mașinii de alergat” a lui Drais?", "corect": "Pedalele", "gresite": ["Roțile", "Ghidonul", "Șaua"], "explicatie": "Mașina de alergat a lui Drais nu avea pedale; te împingeai cu picioarele." },
+        { "enunt": "Din ce era făcută „mașina de alergat”?", "corect": "Din lemn", "gresite": ["Din plastic", "Din sticlă", "Din cauciuc"], "explicatie": "Mașina de alergat a lui Karl Drais era făcută din lemn." },
+        { "enunt": "Ce porți mereu pe bicicletă?", "corect": "O cască", "gresite": ["O pălărie", "O umbrelă", "O eșarfă"], "explicatie": "Casca îți protejează capul când mergi cu bicicleta." },
+        { "enunt": "De ce e bicicleta bună pentru aer?", "corect": "Nu scoate fum", "gresite": ["Scoate mult fum", "Merge cu benzină", "Arde cărbune"], "explicatie": "Bicicleta nu scoate fum, deci nu poluează aerul." },
+        { "enunt": "În ce an a construit Drais „mașina de alergat”?", "corect": "În 1817", "gresite": ["În 1917", "În 1517", "În 2017"], "explicatie": "Karl Drais a construit mașina de alergat în 1817.", "greu": true },
+        { "enunt": "Ce aveau ciudat bicicletele la modă pe la 1870?", "corect": "Roata din față uriașă", "gresite": ["Trei ghidoane mari", "Aripi din pânză", "Un motor cu aburi"], "explicatie": "Pe la 1870 erau la modă bicicletele cu roata din față uriașă.", "greu": true }
+      ]
+    },
+    {
+      "id": "avionul",
+      "nume": "Avionul",
+      "emoji": "✈️",
+      "categorie": "transport",
+      "date": [
+        ["👥 Inventatori", "frații Wright"],
+        ["⏳ Primul zbor", "17 decembrie 1903"],
+        ["⏱️ Durata", "12 secunde"],
+        ["📍 Unde", "SUA"]
+      ],
+      "fapte": [
+        "Pe 17 decembrie 1903, frații Orville și Wilbur Wright au zburat în SUA cu un avion cu motor.",
+        "Primul lor zbor a durat doar 12 secunde.",
+        "În acel zbor, avionul a parcurs cam 37 de metri, cât trei autobuze puse unul după altul.",
+        "Avionul lor pornea de pe o șină de lemn, cu vânt puternic din față.",
+        "Înainte să construiască avioane, frații Wright aveau un atelier de biciclete.",
+        "Azi, avioanele mari pot duce sute de oameni peste mări și oceane."
+      ],
+      "ghicitoare": "Am aripi, dar nu sunt pasăre, și am motor. Frații Wright m-au ridicat prima dată în aer în 1903. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Cum se numeau frații care au zburat în 1903?", "corect": "Frații Wright", "gresite": ["Frații Grimm", "Frații Lumière", "Frații Marx"], "explicatie": "Orville și Wilbur Wright au zburat cu avionul lor în 1903." },
+        { "enunt": "Cât a durat primul zbor al fraților Wright?", "corect": "12 secunde", "gresite": ["12 ore", "12 zile", "12 minute"], "explicatie": "Primul lor zbor a durat doar 12 secunde." },
+        { "enunt": "Ce atelier aveau frații Wright?", "corect": "Un atelier de biciclete", "gresite": ["O brutărie mică", "O fermă de vaci", "Un magazin de jucării"], "explicatie": "Înainte de avioane, frații Wright aveau un atelier de biciclete." },
+        { "enunt": "În ce an au zburat prima dată frații Wright?", "corect": "În 1903", "gresite": ["În 1803", "În 2003", "În 1703"], "explicatie": "Frații Wright au zburat pe 17 decembrie 1903." },
+        { "enunt": "De pe ce pornea avionul fraților Wright?", "corect": "De pe o șină de lemn", "gresite": ["De pe un vapor mare", "De pe un acoperiș", "De pe un munte înalt"], "explicatie": "Avionul fraților Wright pornea de pe o șină de lemn, cu vânt puternic din față.", "greu": true },
+        { "enunt": "Cam ce distanță a parcurs primul lor zbor?", "corect": "Cam 37 de metri", "gresite": ["Cam 37 de kilometri", "Cam 370 de kilometri", "Cam 3 metri"], "explicatie": "Primul zbor a parcurs cam 37 de metri, cât trei autobuze.", "greu": true }
+      ]
+    },
+    {
+      "id": "internetul",
+      "nume": "Internetul",
+      "emoji": "🌐",
+      "categorie": "comunicare",
+      "date": [
+        ["⏳ Început", "1969"],
+        ["📍 Unde", "SUA"],
+        ["🕸️ Paginile web", "Tim Berners-Lee, 1989"],
+        ["🔒 Regulă", "parola rămâne secretă"]
+      ],
+      "fapte": [
+        "Internetul este o rețea uriașă care leagă calculatoare din toată lumea.",
+        "Totul a început în 1969, în SUA, când o rețea a legat primele calculatoare între ele.",
+        "Primul mesaj trebuia să fie cuvântul „LOGIN”, dar au ajuns doar literele „LO”, apoi sistemul s-a oprit.",
+        "În anii 1970, Vint Cerf și Bob Kahn au scris regulile prin care calculatoarele „vorbesc” între ele.",
+        "În 1989, Tim Berners-Lee a inventat paginile web, pe care le deschidem azi în browser.",
+        "Nu spune nimănui pe internet parola, adresa sau numele tău fără să întrebi un părinte."
+      ],
+      "ghicitoare": "Sunt o rețea uriașă, nevăzută, care leagă calculatoare și telefoane din toată lumea. Prin mine trimiți mesaje și deschizi pagini web. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce leagă între ele internetul?", "corect": "Calculatoare din toată lumea", "gresite": ["Râuri din toată lumea", "Drumuri din toată lumea", "Păduri din toată lumea"], "explicatie": "Internetul este o rețea uriașă care leagă calculatoare din toată lumea." },
+        { "enunt": "Ce litere au ajuns în primul mesaj?", "corect": "„LO”", "gresite": ["„OK”", "„HI”", "„DA”"], "explicatie": "Din cuvântul „LOGIN” au ajuns doar literele „LO”." },
+        { "enunt": "Ce faci înainte să-ți scrii adresa pe internet?", "corect": "Întrebi un părinte", "gresite": ["O scrii oriunde", "O spui tuturor", "O strigi tare"], "explicatie": "Nu dai pe internet adresa, numele sau parola fără să întrebi un părinte." },
+        { "enunt": "În ce țară a început internetul?", "corect": "În SUA", "gresite": ["În Japonia", "În Egipt", "În Australia"], "explicatie": "Internetul a început în 1969, în SUA." },
+        { "enunt": "Cine a inventat paginile web?", "corect": "Tim Berners-Lee", "gresite": ["Graham Bell", "Karl Drais", "Joseph Swan"], "explicatie": "Tim Berners-Lee a inventat paginile web în 1989.", "greu": true },
+        { "enunt": "Ce cuvânt trebuia trimis în primul mesaj?", "corect": "„LOGIN”", "gresite": ["„HELLO”", "„SALUT”", "„START”"], "explicatie": "Primul mesaj trebuia să fie „LOGIN”, dar au ajuns doar literele „LO”.", "greu": true }
+      ]
+    },
+    {
+      "id": "traian-vuia",
+      "nume": "Traian Vuia",
+      "emoji": "🛩️",
+      "categorie": "inventatori-romani",
+      "din_romania": true,
+      "date": [
+        ["📍 Născut", "în Banat, în 1872"],
+        ["⏳ Zborul", "18 martie 1906"],
+        ["🗼 Unde a zburat", "lângă Paris"],
+        ["🛞 Decolarea", "singur, de pe roți"]
+      ],
+      "fapte": [
+        "Traian Vuia a fost un inventator român, născut în 1872, în Banat.",
+        "Pe 18 martie 1906, lângă Paris, a zburat cu un aparat construit de el.",
+        "Aparatul lui a pornit pe roți, ca o mașină, și s-a ridicat în aer doar cu ajutorul motorului propriu.",
+        "Nu a avut nevoie de șină, de catapultă sau de vânt puternic ca să decoleze.",
+        "Zborul a fost scurt, de cam 12 metri, cam cât lungimea unui autobuz.",
+        "Comuna în care s-a născut și aeroportul din Timișoara îi poartă azi numele."
+      ],
+      "ghicitoare": "Am fost un inventator născut în Banat. În 1906, lângă Paris, aparatul meu a pornit pe roți și s-a ridicat singur în aer. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "În ce an a zburat Traian Vuia lângă Paris?", "corect": "În 1906", "gresite": ["În 1706", "În 1806", "În 2006"], "explicatie": "Traian Vuia a zburat pe 18 martie 1906." },
+        { "enunt": "Lângă ce oraș a zburat Traian Vuia?", "corect": "Lângă Paris", "gresite": ["Lângă Roma", "Lângă Londra", "Lângă Atena"], "explicatie": "Traian Vuia a zburat lângă Paris, în Franța." },
+        { "enunt": "Ce aeroport poartă numele lui Traian Vuia?", "corect": "Cel din Timișoara", "gresite": ["Cel din Iași", "Cel din Suceava", "Cel din Constanța"], "explicatie": "Aeroportul din Timișoara poartă numele lui Traian Vuia." },
+        { "enunt": "Cum a pornit aparatul lui Traian Vuia?", "corect": "Singur, pe roți", "gresite": ["Tras de cai", "Împins de oameni", "De pe o catapultă"], "explicatie": "Aparatul lui Vuia a pornit pe roți și s-a ridicat doar cu motorul propriu." },
+        { "enunt": "Din ce regiune a României era Traian Vuia?", "corect": "Din Banat", "gresite": ["Din Dobrogea", "Din Maramureș", "Din Bucovina"], "explicatie": "Traian Vuia s-a născut în 1872, în Banat.", "greu": true },
+        { "enunt": "De ce nu a avut nevoie Vuia ca să decoleze?", "corect": "De o șină", "gresite": ["De un motor", "De aripi", "De roți"], "explicatie": "Aparatul lui Vuia a decolat fără șină sau catapultă, doar cu motorul propriu.", "greu": true }
+      ]
+    },
+    {
+      "id": "aurel-vlaicu",
+      "nume": "Aurel Vlaicu",
+      "emoji": "🛫",
+      "categorie": "inventatori-romani",
+      "din_romania": true,
+      "date": [
+        ["📍 Născut", "în Binținți, Hunedoara, 1882"],
+        ["⏳ Primul zbor", "1910"],
+        ["🏙️ Unde", "la București"],
+        ["💵 Pe bancnotă", "50 de lei"]
+      ],
+      "fapte": [
+        "Aurel Vlaicu s-a născut în 1882, în satul Binținți, din județul Hunedoara.",
+        "Satul în care s-a născut se numește azi chiar Aurel Vlaicu.",
+        "A studiat ingineria, mai ales în Germania.",
+        "În 1910, a zburat la București cu un avion construit de el, numit Vlaicu I.",
+        "În 1912, la un concurs de aviație de lângă Viena, a câștigat mai multe premii.",
+        "Chipul lui apare pe bancnota românească de 50 de lei."
+      ],
+      "ghicitoare": "M-am născut într-un sat din Hunedoara, care azi îmi poartă numele. În 1910 am zburat la București cu un avion construit de mine. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Pe ce bancnotă apare chipul lui Aurel Vlaicu?", "corect": "Pe cea de 50 de lei", "gresite": ["Pe cea de 1 leu", "Pe cea de 10 lei", "Pe cea de 500 de lei"], "explicatie": "Aurel Vlaicu apare pe bancnota de 50 de lei." },
+        { "enunt": "În ce an a zburat Vlaicu cu primul lui avion?", "corect": "În 1910", "gresite": ["În 1810", "În 2010", "În 1610"], "explicatie": "Aurel Vlaicu a zburat cu avionul Vlaicu I în 1910." },
+        { "enunt": "În ce oraș a zburat Vlaicu în 1910?", "corect": "La București", "gresite": ["La Paris", "La Londra", "La Madrid"], "explicatie": "Aurel Vlaicu a zburat în 1910 la București." },
+        { "enunt": "Cum se numește azi satul natal al lui Vlaicu?", "corect": "Aurel Vlaicu", "gresite": ["Mihai Viteazu", "Ștefan cel Mare", "Traian Vuia"], "explicatie": "Satul Binținți se numește azi Aurel Vlaicu." },
+        { "enunt": "În ce țară a studiat Vlaicu ingineria, mai ales?", "corect": "În Germania", "gresite": ["În Japonia", "În Brazilia", "În Egipt"], "explicatie": "Aurel Vlaicu a studiat ingineria mai ales în Germania.", "greu": true },
+        { "enunt": "Unde a câștigat Vlaicu premii în 1912?", "corect": "Lângă Viena", "gresite": ["Lângă Tokyo", "Lângă Cairo", "Lângă Lisabona"], "explicatie": "În 1912, la un concurs de lângă Viena, Vlaicu a câștigat mai multe premii.", "greu": true }
+      ]
+    },
+    {
+      "id": "petrache-poenaru",
+      "nume": "Petrache Poenaru",
+      "emoji": "🖋️",
+      "categorie": "inventatori-romani",
+      "din_romania": true,
+      "date": [
+        ["📍 Născut", "în Oltenia, 1799"],
+        ["📜 Brevetul", "1827, la Paris"],
+        ["🖋️ Invenția", "condeiul portăreț"],
+        ["🏫 Meserie", "profesor"]
+      ],
+      "fapte": [
+        "Petrache Poenaru s-a născut în 1799, în Oltenia.",
+        "Pe vremea lui, oamenii scriau cu pene de gâscă, pe care le înmuiau des în călimară.",
+        "În 1827, la Paris, a primit un brevet pentru „condeiul portăreț fără sfârșit”.",
+        "Condeiul lui își purta singur cerneala, așa că nu trebuia înmuiat mereu în călimară.",
+        "Invenția lui este un strămoș al stiloului de azi.",
+        "A fost și profesor și s-a ocupat mult de școlile din Țara Românească."
+      ],
+      "ghicitoare": "M-am născut în Oltenia și am fost profesor. La Paris am primit un brevet pentru un condei care își purta singur cerneala. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Al cărui obiect de azi este strămoș condeiul lui Poenaru?", "corect": "Al stiloului", "gresite": ["Al telefonului", "Al becului", "Al ceasului"], "explicatie": "Condeiul portăreț al lui Poenaru este un strămoș al stiloului." },
+        { "enunt": "În ce oraș a primit Poenaru brevetul?", "corect": "La Paris", "gresite": ["La Londra", "La Roma", "La Atena"], "explicatie": "Petrache Poenaru a primit brevetul în 1827, la Paris." },
+        { "enunt": "Cu ce scriau oamenii pe vremea lui Poenaru?", "corect": "Cu pene de gâscă", "gresite": ["Cu pixuri cu gel", "Cu markere", "Cu tastatura"], "explicatie": "Pe vremea lui, oamenii scriau cu pene de gâscă înmuiate în călimară." },
+        { "enunt": "Ce meserie a mai avut Petrache Poenaru?", "corect": "Profesor", "gresite": ["Bucătar", "Pilot", "Pescar"], "explicatie": "Poenaru a fost profesor și s-a ocupat mult de școli." },
+        { "enunt": "În ce an a primit Poenaru brevetul pentru condei?", "corect": "În 1827", "gresite": ["În 1927", "În 1727", "În 2027"], "explicatie": "Brevetul pentru condeiul portăreț a fost dat în 1827.", "greu": true },
+        { "enunt": "Ce avea special condeiul lui Poenaru?", "corect": "Își purta singur cerneala", "gresite": ["Scria fără ajutor", "Ștergea singur greșelile", "Lumina în întuneric"], "explicatie": "Condeiul lui își purta singur cerneala și nu trebuia înmuiat mereu.", "greu": true }
+      ]
+    }
+  ]
+}

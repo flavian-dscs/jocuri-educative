@@ -203,6 +203,11 @@ const JOCURI = [
   ['muzeu-duel-1', 'muzeu', '🃏', 'Primul duel', 'ai câștigat primul joc „Duelul uriașilor”', (id) => n('SELECT castigate AS n FROM muzeu_duel WHERE student_id = ?', id), 1],
   ['muzeu-duel-10', 'muzeu', '🏆', 'Campion la cărți', 'ai câștigat 10 jocuri „Duelul uriașilor”', (id) => n('SELECT castigate AS n FROM muzeu_duel WHERE student_id = ?', id), 10],
   ['muzeu-dino', 'muzeu', '🦖', 'Paleontolog', 'ai vizitat toți dinozaurii din muzeu', (id) => n("SELECT COUNT(*) AS n FROM muzeu_exponate WHERE student_id = ? AND sala = 'dinozauri'", id), require('./muzeu').exponate('dinozauri').length],
+  ['muzeu-50', 'muzeu', '🏛️', '50 de exponate', 'ai 50 de exponate în muzeul tău', (id) => n('SELECT COUNT(*) AS n FROM muzeu_exponate WHERE student_id = ?', id), 50],
+  // câte un abțibild pentru fiecare sală deschisă, când toate exponatele ei sunt în vitrină
+  ...[['animale', '🐾', 'Zoolog'], ['plante', '🌻', 'Botanist'], ['arheologie', '⛏️', 'Arheolog'], ['spatiu', '🪐', 'Astronom'], ['roci', '💎', 'Geolog'], ['satul', '🏡', 'Păstrător de tradiții'], ['inventii', '⚙️', 'Inventator']]
+    .filter(([sala]) => require('./muzeu').exponate(sala))
+    .map(([sala, icon, nume]) => [`muzeu-${sala}`, 'muzeu', icon, nume, `ai pus în vitrină toate exponatele din sala „${require('./muzeu').SALI.find((x) => x.id === sala).nume}”`, (id) => n('SELECT COUNT(*) AS n FROM muzeu_exponate WHERE student_id = ? AND sala = ?', id, sala), require('./muzeu').exponate(sala).length]),
   ['recap-20', 'recapitulare', '🧠', '20 de recapitulări', 'ai făcut 20 de recapitulări', (id) => n('SELECT COUNT(*) AS n FROM recap_familie_zi WHERE student_id = ?', id), 20],
 ].map(([cheie, grup, icon, nume, descriere, cate, prag]) => ({ cheie, grup, icon, nume, descriere, cate, prag }));
 const JOC = new Map(JOCURI.map((x) => [x.cheie, x]));

@@ -1,0 +1,1266 @@
+{
+  "id": "roci",
+  "nume": "Roci și cristale",
+  "icon": "💎",
+  "ghid": "globi",
+  "salut": "Bine ai venit printre roci, cristale și comori ascunse în pământ! Am adunat pentru tine pietre din munți, peșteri și vulcani, multe chiar din România.",
+  "categorii": [
+    [
+      "roci",
+      "🪨 Roci"
+    ],
+    [
+      "cristale-minerale",
+      "🔮 Cristale"
+    ],
+    [
+      "comori",
+      "👑 Comori"
+    ],
+    [
+      "formatiuni",
+      "🏞️ Locuri uimitoare"
+    ]
+  ],
+  "exponate": [
+    {
+      "id": "granitul",
+      "nume": "Granitul",
+      "emoji": "🪨",
+      "categorie": "roci",
+      "date": [
+        [
+          "🔥 Cum s-a format",
+          "din magmă răcită încet, sub pământ"
+        ],
+        [
+          "🎨 Culori",
+          "gri, roz, alb, cu pete negre"
+        ],
+        [
+          "💪 Cât de tare e",
+          "foarte tare și rezistent"
+        ],
+        [
+          "📍 În România",
+          "Munții Măcinului (Dobrogea)"
+        ]
+      ],
+      "fapte": [
+        "Granitul se formează adânc sub pământ, din magmă fierbinte care se răcește foarte încet.",
+        "Pentru că s-a răcit încet, în el au crescut cristale mari, pe care le vezi cu ochiul liber.",
+        "Granitul e făcut mai ales din cuarț, feldspat și mică, un mineral care sclipește.",
+        "Petele granitului pot fi albe, roz, gri sau negre.",
+        "Granitul este foarte tare, de aceea din el se fac trepte, blaturi de bucătărie și statui.",
+        "În România, în Munții Măcinului din Dobrogea, se găsește mult granit."
+      ],
+      "ghicitoare": "Am fost cândva magmă fierbinte, adânc sub pământ. Sunt tare și am pete albe, roz sau negre. Din mine se fac trepte și blaturi de bucătărie. Cine sunt eu?",
+      "intrebari": [
+        {
+          "enunt": "Unde se formează granitul?",
+          "corect": "Adânc sub pământ",
+          "gresite": [
+            "Pe fundul mării",
+            "Sus, în nori",
+            "În trunchiul copacilor"
+          ],
+          "explicatie": "Granitul se naște adânc sub pământ, din magmă care se răcește încet."
+        },
+        {
+          "enunt": "Cum este granitul?",
+          "corect": "Foarte tare",
+          "gresite": [
+            "Moale ca aluatul",
+            "Lipicios ca mierea",
+            "Ușor ca o pană"
+          ],
+          "explicatie": "Granitul e foarte tare și rezistent, de aceea se folosește la trepte."
+        },
+        {
+          "enunt": "La ce se folosește granitul?",
+          "corect": "La trepte și blaturi",
+          "gresite": [
+            "La haine și pălării",
+            "La pâine și prăjituri",
+            "La perne și plăpumi"
+          ],
+          "explicatie": "Fiind foarte tare, granitul e bun pentru trepte, blaturi și statui."
+        },
+        {
+          "enunt": "Ce culori pot avea petele granitului?",
+          "corect": "Albe, roz, gri sau negre",
+          "gresite": [
+            "Albastre, verzi sau mov",
+            "Doar aurii și argintii",
+            "Transparente, ca sticla"
+          ],
+          "explicatie": "Granitul are pete albe, roz, gri sau negre."
+        },
+        {
+          "enunt": "De ce are granitul cristale mari?",
+          "corect": "S-a răcit foarte încet",
+          "gresite": [
+            "S-a răcit foarte repede",
+            "A fost lipit cu clei",
+            "A crescut ca o plantă"
+          ],
+          "explicatie": "Când magma se răcește încet, cristalele au timp să crească mari.",
+          "greu": true
+        },
+        {
+          "enunt": "Care dintre acestea se află în granit?",
+          "corect": "Cuarțul",
+          "gresite": [
+            "Sarea",
+            "Cărbunele",
+            "Chihlimbarul"
+          ],
+          "explicatie": "Granitul e făcut mai ales din cuarț, feldspat și mică.",
+          "greu": true
+        },
+        {
+          "enunt": "Unde găsim mult granit în România?",
+          "corect": "În Munții Măcinului",
+          "gresite": [
+            "În Delta Dunării",
+            "În Câmpia Română",
+            "În Marea Neagră"
+          ],
+          "explicatie": "Munții Măcinului, din Dobrogea, au mult granit.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "marmura",
+      "nume": "Marmura",
+      "emoji": "🏛️",
+      "categorie": "roci",
+      "din_romania": true,
+      "date": [
+        [
+          "🪨 Din ce se naște",
+          "din calcar transformat"
+        ],
+        [
+          "🎨 Culoare",
+          "albă, uneori cu vinișoare"
+        ],
+        [
+          "🗿 Folosită la",
+          "statui, clădiri, scări"
+        ],
+        [
+          "📍 În România",
+          "Ruschița (Caraș-Severin)"
+        ]
+      ],
+      "fapte": [
+        "Marmura se naște din calcar, încălzit și apăsat foarte tare adânc în pământ.",
+        "Marmura curată este albă, iar vinișoarele colorate vin de la alte minerale.",
+        "Marmura e mai moale decât granitul, așa că sculptorii o pot ciopli mai ușor.",
+        "Statuia lui David, făcută de sculptorul Michelangelo, este din marmură albă.",
+        "Taj Mahal, o clădire faimoasă din India, este îmbrăcată în marmură albă.",
+        "În România se scoate marmură la Ruschița, în județul Caraș-Severin."
+      ],
+      "ghicitoare": "Am fost cândva calcar, dar căldura și apăsarea din pământ m-au schimbat. Sunt albă și netedă, iar sculptorii fac din mine statui. Cine sunt eu?",
+      "intrebari": [
+        {
+          "enunt": "Din ce rocă se naște marmura?",
+          "corect": "Din calcar",
+          "gresite": [
+            "Din cărbune",
+            "Din sare",
+            "Din chihlimbar"
+          ],
+          "explicatie": "Marmura este calcar transformat de căldură și apăsare."
+        },
+        {
+          "enunt": "Ce culoare are marmura curată?",
+          "corect": "Albă",
+          "gresite": [
+            "Neagră",
+            "Verde",
+            "Albastră"
+          ],
+          "explicatie": "Marmura curată e albă; vinișoarele vin de la alte minerale."
+        },
+        {
+          "enunt": "Ce fac sculptorii din marmură?",
+          "corect": "Statui",
+          "gresite": [
+            "Haine",
+            "Prăjituri",
+            "Jucării de pluș"
+          ],
+          "explicatie": "Marmura se cioplește ușor, așa că din ea se fac statui."
+        },
+        {
+          "enunt": "Ce statuie faimoasă e făcută din marmură?",
+          "corect": "David, de Michelangelo",
+          "gresite": [
+            "Statuia Libertății",
+            "Sfinxul din Egipt",
+            "Turnul Eiffel"
+          ],
+          "explicatie": "Statuia lui David, de Michelangelo, este din marmură albă."
+        },
+        {
+          "enunt": "De ce o pot ciopli sculptorii mai ușor?",
+          "corect": "E mai moale decât granitul",
+          "gresite": [
+            "E mai tare decât diamantul",
+            "E moale ca plastilina",
+            "Se topește la soare"
+          ],
+          "explicatie": "Marmura e mai moale decât granitul, dar tot e o rocă tare.",
+          "greu": true
+        },
+        {
+          "enunt": "În ce țară se află Taj Mahal, îmbrăcat în marmură?",
+          "corect": "În India",
+          "gresite": [
+            "În Egipt",
+            "În Italia",
+            "În China"
+          ],
+          "explicatie": "Taj Mahal se află în India și e îmbrăcat în marmură albă.",
+          "greu": true
+        },
+        {
+          "enunt": "Unde se scoate marmură în România?",
+          "corect": "La Ruschița",
+          "gresite": [
+            "La Berca",
+            "La Praid",
+            "La Colți"
+          ],
+          "explicatie": "La Ruschița, în județul Caraș-Severin, se scoate marmură.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "sarea-gema",
+      "nume": "Sarea gemă",
+      "emoji": "🧂",
+      "categorie": "cristale-minerale",
+      "din_romania": true,
+      "date": [
+        [
+          "🧂 Ce este",
+          "sare scoasă din pământ"
+        ],
+        [
+          "🧊 Forma cristalelor",
+          "cubulețe"
+        ],
+        [
+          "⏳ Vârstă",
+          "milioane de ani"
+        ],
+        [
+          "📍 În România",
+          "Salina Turda, Salina Praid"
+        ]
+      ],
+      "fapte": [
+        "Sarea gemă este sare care se scoate din pământ, nu din apa mării.",
+        "S-a format acum milioane de ani, când apa unor mări foarte vechi s-a evaporat.",
+        "Cristalele de sare au formă de cubulețe.",
+        "În România sunt saline vechi și faimoase, cum sunt Salina Turda, din Cluj, și Salina Praid, din Harghita.",
+        "În Salina Turda, sub pământ, există o roată mare și un lac pe care te poți plimba cu barca.",
+        "Iarna, sarea se presară pe drumuri ca să topească gheața.",
+        "Într-o salină se intră doar cu un adult și doar pe drumurile pentru vizitatori."
+      ],
+      "ghicitoare": "Am stat sub pământ milioane de ani. Cristalele mele sunt mici cubulețe. Pe masă mă găsești în solniță, lângă piper. Cine sunt eu?",
+      "intrebari": [
+        {
+          "enunt": "De unde se scoate sarea gemă?",
+          "corect": "Din pământ",
+          "gresite": [
+            "Din apa mării",
+            "Din copaci",
+            "Din nori"
+          ],
+          "explicatie": "Sarea gemă se scoate din pământ, din saline."
+        },
+        {
+          "enunt": "Ce formă au cristalele de sare?",
+          "corect": "De cubulețe",
+          "gresite": [
+            "De steluțe",
+            "De bile rotunde",
+            "De inimioare"
+          ],
+          "explicatie": "Cristalele de sare au formă de cubulețe."
+        },
+        {
+          "enunt": "Cum se numește salina din Cluj cu o roată mare înăuntru?",
+          "corect": "Salina Turda",
+          "gresite": [
+            "Peștera Urșilor",
+            "Delta Dunării",
+            "Lacul Roșu"
+          ],
+          "explicatie": "În Salina Turda, sub pământ, există o roată mare și un lac."
+        },
+        {
+          "enunt": "Cu cine intri într-o salină?",
+          "corect": "Cu un adult",
+          "gresite": [
+            "Singur, fără nimeni",
+            "Doar cu un prieten mic",
+            "Cu o pisică"
+          ],
+          "explicatie": "În salină se intră doar cu un adult, pe drumurile pentru vizitatori."
+        },
+        {
+          "enunt": "Cum s-a format sarea gemă?",
+          "corect": "Din mări vechi uscate",
+          "gresite": [
+            "Din lavă răcită",
+            "Din plante îngropate",
+            "Din gheață topită"
+          ],
+          "explicatie": "Apa unor mări vechi s-a evaporat și a lăsat în urmă sarea.",
+          "greu": true
+        },
+        {
+          "enunt": "De ce se presară sare pe drumuri iarna?",
+          "corect": "Ca să topească gheața",
+          "gresite": [
+            "Ca să crească iarba",
+            "Ca să sclipească frumos",
+            "Ca să hrănească păsările"
+          ],
+          "explicatie": "Sarea topește gheața, iar drumul devine mai puțin alunecos.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "cuartul-si-ametistul",
+      "nume": "Cuarțul și ametistul",
+      "emoji": "🔮",
+      "categorie": "cristale-minerale",
+      "date": [
+        [
+          "🎨 Culori",
+          "transparent, alb, roz, mov"
+        ],
+        [
+          "🔷 Forma",
+          "cristale cu șase fețe"
+        ],
+        [
+          "🏖️ Unde îl găsești",
+          "chiar și în nisip"
+        ],
+        [
+          "💜 Ametistul",
+          "cuarț de culoare mov"
+        ]
+      ],
+      "fapte": [
+        "Cuarțul este unul dintre cele mai răspândite minerale de pe Pământ.",
+        "Cristalele de cuarț au de obicei șase fețe și un vârf ascuțit.",
+        "Ametistul este cuarț de culoare mov.",
+        "Multe boabe de nisip de pe plajă sunt bucățele mici de cuarț.",
+        "Ametistele cresc adesea în geode, pietre goale pe dinăuntru, pline de cristale.",
+        "Cuarțul este mai tare decât sticla și o poate zgâria.",
+        "Multe ceasuri au în ele un cristăluț mic de cuarț, care le ajută să meargă exact."
+      ],
+      "ghicitoare": "Sunt peste tot, chiar și în nisipul de pe plajă. Cristalele mele au șase fețe și un vârf ascuțit. Când sunt mov, primesc un nume special. Cine sunt eu?",
+      "intrebari": [
+        {
+          "enunt": "Ce culoare are ametistul?",
+          "corect": "Mov",
+          "gresite": [
+            "Verde",
+            "Roșu",
+            "Galben"
+          ],
+          "explicatie": "Ametistul este cuarț de culoare mov."
+        },
+        {
+          "enunt": "Câte fețe au de obicei cristalele de cuarț?",
+          "corect": "Șase",
+          "gresite": [
+            "Trei",
+            "Patru",
+            "Zece"
+          ],
+          "explicatie": "Cristalele de cuarț au de obicei șase fețe și un vârf ascuțit."
+        },
+        {
+          "enunt": "Ce găsim în nisipul de pe plajă?",
+          "corect": "Bucățele de cuarț",
+          "gresite": [
+            "Bucățele de aur",
+            "Bucățele de cărbune",
+            "Bucățele de chihlimbar"
+          ],
+          "explicatie": "Multe boabe de nisip sunt bucățele mici de cuarț."
+        },
+        {
+          "enunt": "Ce este o geodă?",
+          "corect": "O piatră goală, cu cristale",
+          "gresite": [
+            "Un animal din peșteră",
+            "Un fel de vulcan mic",
+            "O floare de munte"
+          ],
+          "explicatie": "O geodă e o piatră goală pe dinăuntru, căptușită cu cristale."
+        },
+        {
+          "enunt": "Ce aparat are adesea în el un cristăluț de cuarț?",
+          "corect": "Ceasul",
+          "gresite": [
+            "Umbrela",
+            "Bicicleta",
+            "Cana"
+          ],
+          "explicatie": "Cristalul de cuarț ajută ceasul să meargă exact.",
+          "greu": true
+        },
+        {
+          "enunt": "Ce poate zgâria cuarțul, fiindcă e mai tare?",
+          "corect": "Sticla",
+          "gresite": [
+            "Diamantul",
+            "Nimic, e moale",
+            "Doar apa"
+          ],
+          "explicatie": "Cuarțul e mai tare decât sticla și o poate zgâria.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "diamantul",
+      "nume": "Diamantul",
+      "emoji": "💎",
+      "categorie": "comori",
+      "date": [
+        [
+          "💪 Cât de tare e",
+          "cel mai tare mineral natural"
+        ],
+        [
+          "⚗️ Din ce e făcut",
+          "doar din carbon"
+        ],
+        [
+          "🌍 Unde se formează",
+          "foarte adânc în pământ"
+        ],
+        [
+          "⏳ Vârstă",
+          "adesea peste un miliard de ani"
+        ]
+      ],
+      "fapte": [
+        "Diamantul este cel mai tare mineral natural de pe Pământ.",
+        "Este făcut doar din carbon, la fel ca grafitul din mina creionului.",
+        "Diamantele s-au format foarte adânc în pământ, unde e o căldură uriașă și o apăsare imensă.",
+        "Multe diamante sunt foarte vechi, de peste un miliard de ani.",
+        "Diamantele scoase din pământ nu sclipesc prea tare; strălucesc după ce sunt tăiate și lustruite.",
+        "Pentru că sunt atât de tari, diamantele mici se folosesc la tăiat și la găurit pietre."
+      ],
+      "ghicitoare": "Sunt cel mai tare mineral din natură. Sunt făcut din același lucru ca mina creionului, dar eu sclipesc. Cine sunt eu?",
+      "intrebari": [
+        {
+          "enunt": "Care este cel mai tare mineral natural?",
+          "corect": "Diamantul",
+          "gresite": [
+            "Sarea",
+            "Cuarțul",
+            "Aurul"
+          ],
+          "explicatie": "Diamantul este cel mai tare mineral natural de pe Pământ."
+        },
+        {
+          "enunt": "Din ce este făcut diamantul?",
+          "corect": "Din carbon",
+          "gresite": [
+            "Din sticlă",
+            "Din gheață",
+            "Din aur"
+          ],
+          "explicatie": "Diamantul este făcut doar din carbon."
+        },
+        {
+          "enunt": "Când strălucește tare un diamant?",
+          "corect": "După ce e tăiat și lustruit",
+          "gresite": [
+            "Imediat ce e scos din pământ",
+            "Doar când e pus în apă",
+            "Doar noaptea, pe întuneric"
+          ],
+          "explicatie": "Diamantele strălucesc după ce sunt tăiate și lustruite."
+        },
+        {
+          "enunt": "La ce se folosesc diamantele mici?",
+          "corect": "La tăiat pietre",
+          "gresite": [
+            "La copt pâine",
+            "La spălat vase",
+            "La cusut haine"
+          ],
+          "explicatie": "Fiind foarte tari, diamantele mici taie și găuresc pietre."
+        },
+        {
+          "enunt": "Ce au în comun diamantul și mina creionului?",
+          "corect": "Sunt făcute din carbon",
+          "gresite": [
+            "Sunt la fel de tari",
+            "Sunt amândouă moi",
+            "Au aceeași culoare"
+          ],
+          "explicatie": "Și diamantul, și grafitul din creion sunt făcute din carbon.",
+          "greu": true
+        },
+        {
+          "enunt": "Cât de vechi sunt multe diamante?",
+          "corect": "Peste un miliard de ani",
+          "gresite": [
+            "Cam zece ani",
+            "Cam o sută de ani",
+            "Cam o mie de ani"
+          ],
+          "explicatie": "Multe diamante s-au format acum peste un miliard de ani.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "aurul",
+      "nume": "Aurul",
+      "emoji": "🪙",
+      "categorie": "comori",
+      "din_romania": true,
+      "date": [
+        [
+          "🎨 Culoare",
+          "galben strălucitor"
+        ],
+        [
+          "✨ Ce nu face",
+          "nu ruginește"
+        ],
+        [
+          "📍 În România",
+          "Munții Apuseni"
+        ],
+        [
+          "🏛️ Muzeu",
+          "Muzeul Aurului din Brad"
+        ]
+      ],
+      "fapte": [
+        "Aurul este un metal galben și strălucitor, care nu ruginește.",
+        "Aurul e moale: poate fi bătut în foițe mai subțiri decât o foaie de hârtie.",
+        "În România, mult aur s-a găsit în Munții Apuseni.",
+        "La Roșia Montană, în Munții Apuseni, se scotea aur încă de pe vremea romanilor, acum aproape două mii de ani.",
+        "Galeriile romane de la Roșia Montană sunt ocrotite de UNESCO, ca o comoară a întregii lumi.",
+        "La Brad, în județul Hunedoara, există un Muzeu al Aurului, cu bucăți de aur în forme ciudate.",
+        "Din aur se fac de mult timp bijuterii și monede."
+      ],
+      "ghicitoare": "Sunt un metal galben și strălucitor. Nu ruginesc niciodată, iar din mine se fac inele și monede. În Munții Apuseni, oamenii mă caută de pe vremea romanilor. Cine sunt eu?",
+      "intrebari": [
+        {
+          "enunt": "Ce culoare are aurul?",
+          "corect": "Galben strălucitor",
+          "gresite": [
+            "Verde închis",
+            "Albastru deschis",
+            "Negru mat"
+          ],
+          "explicatie": "Aurul este un metal galben și strălucitor."
+        },
+        {
+          "enunt": "Ce nu face aurul niciodată?",
+          "corect": "Nu ruginește",
+          "gresite": [
+            "Nu strălucește",
+            "Nu e galben",
+            "Nu e metal"
+          ],
+          "explicatie": "Aurul nu ruginește, de aceea rămâne strălucitor."
+        },
+        {
+          "enunt": "În ce munți din România s-a găsit mult aur?",
+          "corect": "Munții Apuseni",
+          "gresite": [
+            "Munții Bucegi",
+            "Munții Făgăraș",
+            "Munții Ciucaș"
+          ],
+          "explicatie": "Munții Apuseni sunt locul din România cu cel mai mult aur."
+        },
+        {
+          "enunt": "În ce oraș este Muzeul Aurului?",
+          "corect": "La Brad",
+          "gresite": [
+            "La Turda",
+            "La Berca",
+            "La Colți"
+          ],
+          "explicatie": "Muzeul Aurului se află la Brad, în județul Hunedoara."
+        },
+        {
+          "enunt": "De pe vremea cui se scoate aur la Roșia Montană?",
+          "corect": "De pe vremea romanilor",
+          "gresite": [
+            "De pe vremea dinozaurilor",
+            "De pe vremea mamuților",
+            "De anul trecut"
+          ],
+          "explicatie": "La Roșia Montană se scotea aur acum aproape două mii de ani, pe vremea romanilor.",
+          "greu": true
+        },
+        {
+          "enunt": "Cât de subțire poate fi bătut aurul?",
+          "corect": "Mai subțire decât hârtia",
+          "gresite": [
+            "Cât o carte groasă",
+            "Cât un deget mare",
+            "Cât o cărămidă"
+          ],
+          "explicatie": "Aurul e moale și poate fi bătut în foițe mai subțiri decât hârtia.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "carbunele",
+      "nume": "Cărbunele",
+      "emoji": "⛏️",
+      "categorie": "roci",
+      "din_romania": true,
+      "date": [
+        [
+          "🌿 Din ce s-a format",
+          "plante foarte vechi"
+        ],
+        [
+          "⚫ Culoare",
+          "negru"
+        ],
+        [
+          "🔥 La ce folosește",
+          "căldură și curent electric"
+        ],
+        [
+          "📍 În România",
+          "Valea Jiului"
+        ]
+      ],
+      "fapte": [
+        "Mult cărbune s-a format din plantele unor mlaștini uriașe, de acum sute de milioane de ani.",
+        "Plantele au fost acoperite și apăsate, iar în foarte mult timp s-au transformat în cărbune.",
+        "Uneori, în cărbune se văd urme de frunze și de ferigi foarte vechi.",
+        "Cărbunele arde și dă căldură, de aceea oamenii l-au folosit la încălzit și la făcut curent electric.",
+        "Fumul cărbunelui poluează aerul, așa că azi se folosește tot mai mult energia soarelui și a vântului.",
+        "În România s-a scos mult cărbune în Valea Jiului, lângă Petroșani.",
+        "Minerii lucrează în mine, adânc sub pământ, cu cască și lanternă."
+      ],
+      "ghicitoare": "Am fost cândva plante într-o mlaștină, acum sute de milioane de ani. Sunt negru și ard, dând căldură. Minerii mă scot din adâncul pământului. Cine sunt eu?",
+      "intrebari": [
+        {
+          "enunt": "Din ce s-a format cărbunele?",
+          "corect": "Din plante foarte vechi",
+          "gresite": [
+            "Din gheață topită",
+            "Din lavă răcită",
+            "Din nisip de mare"
+          ],
+          "explicatie": "Cărbunele s-a format din plante îngropate acum foarte mult timp."
+        },
+        {
+          "enunt": "Ce culoare are cărbunele?",
+          "corect": "Negru",
+          "gresite": [
+            "Alb",
+            "Roz",
+            "Verde"
+          ],
+          "explicatie": "Cărbunele este negru."
+        },
+        {
+          "enunt": "Ce face cărbunele când arde?",
+          "corect": "Dă căldură",
+          "gresite": [
+            "Dă zăpadă",
+            "Face gheață",
+            "Se face aur"
+          ],
+          "explicatie": "Cărbunele arde și a fost folosit mult la încălzit."
+        },
+        {
+          "enunt": "Unde s-a scos mult cărbune în România?",
+          "corect": "În Valea Jiului",
+          "gresite": [
+            "În Delta Dunării",
+            "În Câmpia Română",
+            "La Marea Neagră"
+          ],
+          "explicatie": "Valea Jiului, lângă Petroșani, este zona cărbunelui din România."
+        },
+        {
+          "enunt": "Ce urme se văd uneori în cărbune?",
+          "corect": "De frunze și ferigi",
+          "gresite": [
+            "De dinți de rechin",
+            "De pene de pasăre",
+            "De roți de mașină"
+          ],
+          "explicatie": "Cărbunele vine din plante, așa că păstrează uneori urme de frunze.",
+          "greu": true
+        },
+        {
+          "enunt": "De ce se folosește azi tot mai mult energia soarelui și a vântului?",
+          "corect": "Fumul cărbunelui poluează",
+          "gresite": [
+            "Cărbunele nu mai arde",
+            "Cărbunele a devenit alb",
+            "Soarele s-a făcut mai mare"
+          ],
+          "explicatie": "Fumul de la cărbune murdărește aerul, iar soarele și vântul nu fac fum.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "piatra-ponce",
+      "nume": "Piatra ponce",
+      "emoji": "🧽",
+      "categorie": "roci",
+      "date": [
+        [
+          "🌋 De unde vine",
+          "din vulcani"
+        ],
+        [
+          "🔍 Cum arată",
+          "plină de găurele, ca un burete"
+        ],
+        [
+          "🪶 Greutate",
+          "foarte ușoară, plutește"
+        ],
+        [
+          "🛁 La ce folosește",
+          "la frecat tălpile"
+        ]
+      ],
+      "fapte": [
+        "Piatra ponce este o rocă făcută de vulcani.",
+        "Se formează când lava plină de gaze țâșnește afară și se răcește foarte repede.",
+        "Gazele rămân prinse în ea, așa că piatra ponce e plină de găurele, ca un burete.",
+        "Este atât de ușoară încât plutește pe apă!",
+        "După unele erupții, pe mare au plutit adevărate „plute” uriașe din piatră ponce.",
+        "Oamenii o folosesc la baie, ca să frece pielea aspră de pe tălpi."
+      ],
+      "ghicitoare": "M-am născut dintr-un vulcan, din lavă plină de bule de gaz. Am o mulțime de găurele, ca un burete. Deși sunt rocă, plutesc pe apă! Cine sunt eu?",
+      "intrebari": [
+        {
+          "enunt": "Ce face piatra ponce pusă în apă?",
+          "corect": "Plutește",
+          "gresite": [
+            "Se topește",
+            "Se aprinde",
+            "Se umflă"
+          ],
+          "explicatie": "Piatra ponce e atât de ușoară încât plutește."
+        },
+        {
+          "enunt": "Cine face piatra ponce?",
+          "corect": "Vulcanii",
+          "gresite": [
+            "Râurile",
+            "Copacii",
+            "Furnicile"
+          ],
+          "explicatie": "Piatra ponce se formează din lava vulcanilor."
+        },
+        {
+          "enunt": "Cu ce seamănă piatra ponce?",
+          "corect": "Cu un burete",
+          "gresite": [
+            "Cu o oglindă",
+            "Cu o bilă de sticlă",
+            "Cu o bucată de unt"
+          ],
+          "explicatie": "E plină de găurele, ca un burete."
+        },
+        {
+          "enunt": "La ce folosim piatra ponce la baie?",
+          "corect": "La frecat tălpile",
+          "gresite": [
+            "La spălat dinții",
+            "La pieptănat părul",
+            "La uscat mâinile"
+          ],
+          "explicatie": "Cu ea se freacă pielea aspră de pe tălpi."
+        },
+        {
+          "enunt": "De ce are piatra ponce atâtea găurele?",
+          "corect": "Au rămas prinse gaze",
+          "gresite": [
+            "Au ros-o viermii",
+            "A găurit-o ploaia",
+            "Au săpat-o furnicile"
+          ],
+          "explicatie": "Gazele din lavă au rămas prinse în piatră și au lăsat găurele.",
+          "greu": true
+        },
+        {
+          "enunt": "Ce sunt „plutele” de piatră ponce?",
+          "corect": "Piatră ponce plutind pe mare",
+          "gresite": [
+            "Bărci vechi de lemn",
+            "Insule mari de gheață",
+            "Bancuri mari de pești"
+          ],
+          "explicatie": "După unele erupții, multă piatră ponce a plutit pe mare ca o plută uriașă.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "cristalele-din-naica",
+      "nume": "Cristalele uriașe din Naica",
+      "emoji": "✨",
+      "categorie": "cristale-minerale",
+      "date": [
+        [
+          "📍 Unde",
+          "mina Naica, Mexic"
+        ],
+        [
+          "📏 Mărime",
+          "până la cam 12 metri"
+        ],
+        [
+          "🧪 Din ce sunt",
+          "gips"
+        ],
+        [
+          "🔎 Descoperite",
+          "în anul 2000"
+        ],
+        [
+          "🌡️ Temperatura",
+          "foarte cald, peste 50 de grade"
+        ]
+      ],
+      "fapte": [
+        "Peștera Cristalelor se află sub pământ, în mina Naica, din Mexic.",
+        "A fost descoperită de mineri în anul 2000.",
+        "Cele mai mari cristale de acolo au cam 12 metri, cât un autobuz lung.",
+        "Cristalele sunt din gips și au crescut foarte încet, în apă caldă, timp de sute de mii de ani.",
+        "În peșteră era atât de cald încât cercetătorii stăteau doar puțin, cu costume speciale cu gheață.",
+        "Gipsul e un mineral moale, pe care îl poți zgâria cu unghia; din el se face ipsosul.",
+        "Azi, peștera s-a umplut din nou cu apă, iar cristalele stau ascunse sub ea."
+      ],
+      "ghicitoare": "Stăm ascunși într-o peșteră fierbinte din Mexic. Unii dintre noi suntem lungi cât un autobuz. Am crescut încet, în apă caldă, sute de mii de ani. Cine suntem noi?",
+      "intrebari": [
+        {
+          "enunt": "În ce țară e Peștera Cristalelor?",
+          "corect": "În Mexic",
+          "gresite": [
+            "În România",
+            "În Japonia",
+            "În Egipt"
+          ],
+          "explicatie": "Peștera Cristalelor se află în mina Naica, din Mexic."
+        },
+        {
+          "enunt": "Cât de lungi sunt cele mai mari cristale?",
+          "corect": "Cât un autobuz",
+          "gresite": [
+            "Cât un creion",
+            "Cât o pisică",
+            "Cât o lingură"
+          ],
+          "explicatie": "Cele mai mari cristale au cam 12 metri, cât un autobuz lung."
+        },
+        {
+          "enunt": "Din ce mineral sunt cristalele din Naica?",
+          "corect": "Din gips",
+          "gresite": [
+            "Din aur",
+            "Din diamant",
+            "Din sare"
+          ],
+          "explicatie": "Cristalele uriașe din Naica sunt din gips."
+        },
+        {
+          "enunt": "Cine a descoperit peștera?",
+          "corect": "Niște mineri",
+          "gresite": [
+            "Niște pescari",
+            "Niște piloți",
+            "Niște bucătari"
+          ],
+          "explicatie": "Minerii din Naica au descoperit peștera în anul 2000."
+        },
+        {
+          "enunt": "De ce stăteau cercetătorii doar puțin în peșteră?",
+          "corect": "Era foarte, foarte cald",
+          "gresite": [
+            "Era foarte, foarte frig",
+            "Era prea mult zgomot",
+            "Locuiau urși acolo"
+          ],
+          "explicatie": "În peșteră era atât de cald încât aveau nevoie de costume cu gheață.",
+          "greu": true
+        },
+        {
+          "enunt": "Cu ce poți zgâria gipsul, fiindcă e moale?",
+          "corect": "Cu unghia",
+          "gresite": [
+            "Doar cu un diamant",
+            "Doar cu un ciocan",
+            "Cu nimic, e prea tare"
+          ],
+          "explicatie": "Gipsul este un mineral moale, care se zgârie cu unghia.",
+          "greu": true
+        },
+        {
+          "enunt": "Ce se face din gips?",
+          "corect": "Ipsosul",
+          "gresite": [
+            "Sticla",
+            "Hârtia",
+            "Oțelul"
+          ],
+          "explicatie": "Din gips se face ipsosul.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "chihlimbarul",
+      "nume": "Chihlimbarul",
+      "emoji": "🍯",
+      "categorie": "comori",
+      "din_romania": true,
+      "date": [
+        [
+          "🌲 Din ce e făcut",
+          "rășină de copac întărită"
+        ],
+        [
+          "🎨 Culori",
+          "galben-auriu, portocaliu, roșiatic"
+        ],
+        [
+          "⏳ Vârstă",
+          "milioane de ani"
+        ],
+        [
+          "📍 În România",
+          "Colți, județul Buzău"
+        ]
+      ],
+      "fapte": [
+        "Chihlimbarul nu e o piatră adevărată: este rășină de copac, întărită în milioane de ani.",
+        "Rășina e lipicioasă, așa că uneori a prins în ea insecte mici, care se văd și azi.",
+        "Chihlimbarul e ușor și pare cald la atingere, nu rece ca piatra.",
+        "Dacă îl freci de o haină de lână, atrage bucățele mici de hârtie.",
+        "Grecii din vechime îi spuneau „electron”, iar de la acest cuvânt vine numele electricității.",
+        "Mult chihlimbar se găsește pe țărmul Mării Baltice.",
+        "La Colți, în județul Buzău, se găsește un chihlimbar românesc numit rumanit, și există un muzeu al chihlimbarului."
+      ],
+      "ghicitoare": "Am fost cândva rășină lipicioasă pe un copac. În milioane de ani m-am întărit și am devenit galben ca mierea. Uneori port în mine o insectă mică. Cine sunt eu?",
+      "intrebari": [
+        {
+          "enunt": "Din ce s-a format chihlimbarul?",
+          "corect": "Din rășină de copac",
+          "gresite": [
+            "Din lavă de vulcan",
+            "Din apă de mare",
+            "Din nisip topit"
+          ],
+          "explicatie": "Chihlimbarul este rășină de copac întărită în milioane de ani."
+        },
+        {
+          "enunt": "Ce se vede uneori în chihlimbar?",
+          "corect": "O insectă mică",
+          "gresite": [
+            "Un pește mic",
+            "O monedă veche",
+            "Un fir de păr"
+          ],
+          "explicatie": "Rășina lipicioasă a prins uneori insecte mici."
+        },
+        {
+          "enunt": "Unde este muzeul chihlimbarului din România?",
+          "corect": "La Colți, în Buzău",
+          "gresite": [
+            "La Turda, în Cluj",
+            "La Brad, în Hunedoara",
+            "La Praid, în Harghita"
+          ],
+          "explicatie": "La Colți, în județul Buzău, există un muzeu al chihlimbarului."
+        },
+        {
+          "enunt": "Cum pare chihlimbarul la atingere?",
+          "corect": "Cald",
+          "gresite": [
+            "Rece ca gheața",
+            "Ud ca apa",
+            "Lipicios ca mierea"
+          ],
+          "explicatie": "Chihlimbarul pare cald la atingere, nu rece ca piatra."
+        },
+        {
+          "enunt": "Ce cuvânt vine de la numele grecesc al chihlimbarului?",
+          "corect": "Electricitate",
+          "gresite": [
+            "Telefon",
+            "Televizor",
+            "Magnet"
+          ],
+          "explicatie": "Grecii îi spuneau „electron”, de unde vine cuvântul electricitate.",
+          "greu": true
+        },
+        {
+          "enunt": "Lângă ce mare se găsește mult chihlimbar?",
+          "corect": "Marea Baltică",
+          "gresite": [
+            "Marea Neagră",
+            "Marea Roșie",
+            "Marea Mediterană"
+          ],
+          "explicatie": "Pe țărmul Mării Baltice se găsește mult chihlimbar.",
+          "greu": true
+        },
+        {
+          "enunt": "Cum se numește chihlimbarul românesc de la Colți?",
+          "corect": "Rumanit",
+          "gresite": [
+            "Ametist",
+            "Granit",
+            "Obsidian"
+          ],
+          "explicatie": "Chihlimbarul de la Colți se numește rumanit.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "stalactitele-si-stalagmitele",
+      "nume": "Stalactitele și stalagmitele",
+      "emoji": "🕳️",
+      "categorie": "formatiuni",
+      "din_romania": true,
+      "date": [
+        [
+          "⬇️ Stalactitele",
+          "atârnă din tavan"
+        ],
+        [
+          "⬆️ Stalagmitele",
+          "cresc din podea"
+        ],
+        [
+          "🐢 Cât de repede cresc",
+          "cam 1 cm în 100 de ani"
+        ],
+        [
+          "📍 În România",
+          "Peștera Urșilor (Bihor)"
+        ]
+      ],
+      "fapte": [
+        "Stalactitele atârnă din tavanul peșterii, ca niște țurțuri de piatră.",
+        "Stalagmitele cresc din podea, în sus, spre tavan.",
+        "Ele se formează din picături de apă care lasă în urmă, de fiecare dată, un pic de calcar.",
+        "Cresc foarte, foarte încet, adesea cam un centimetru într-o sută de ani.",
+        "Când o stalactită și o stalagmită se unesc, formează o coloană.",
+        "Peștera Urșilor, din județul Bihor, a fost descoperită în 1975 și are multe stalactite și stalagmite.",
+        "Se numește așa pentru că în ea s-au găsit oase vechi de urs de peșteră, un animal care a trăit demult.",
+        "În peșteră intri doar cu un adult și nu rupi stalactitele: cresc foarte încet și sunt ocrotite."
+      ],
+      "ghicitoare": "Unele dintre noi atârnăm din tavan ca niște țurțuri, altele creștem din podea. Ne-au făcut picăturile de apă, foarte încet. Ne găsești în Peștera Urșilor. Cine suntem noi?",
+      "intrebari": [
+        {
+          "enunt": "De unde atârnă stalactitele?",
+          "corect": "Din tavanul peșterii",
+          "gresite": [
+            "Din crengile copacilor",
+            "Din acoperișul casei",
+            "Din norii de pe cer"
+          ],
+          "explicatie": "Stalactitele atârnă din tavanul peșterii, ca niște țurțuri."
+        },
+        {
+          "enunt": "Din ce se formează stalactitele și stalagmitele?",
+          "corect": "Din picături de apă",
+          "gresite": [
+            "Din fulgi de zăpadă",
+            "Din frunze uscate",
+            "Din boabe de nisip"
+          ],
+          "explicatie": "Picăturile de apă lasă în urmă un pic de calcar, iar acesta se adună."
+        },
+        {
+          "enunt": "Ce faci cu stalactitele când vizitezi o peșteră?",
+          "corect": "Le privești, fără să le rupi",
+          "gresite": [
+            "Rupi una ca amintire",
+            "Le lovești cu bețe",
+            "Le pui în rucsac"
+          ],
+          "explicatie": "Stalactitele cresc foarte încet și sunt ocrotite, așa că nu le rupem."
+        },
+        {
+          "enunt": "Ce se formează când o stalactită și o stalagmită se unesc?",
+          "corect": "O coloană",
+          "gresite": [
+            "Un lac",
+            "Un tunel",
+            "Un izvor"
+          ],
+          "explicatie": "Unite, stalactita și stalagmita formează o coloană."
+        },
+        {
+          "enunt": "Cât cresc ele, de obicei, într-o sută de ani?",
+          "corect": "Cam un centimetru",
+          "gresite": [
+            "Cam un metru",
+            "Cam zece metri",
+            "Cam un kilometru"
+          ],
+          "explicatie": "Cresc foarte încet, adesea cam un centimetru într-o sută de ani.",
+          "greu": true
+        },
+        {
+          "enunt": "De ce se numește Peștera Urșilor așa?",
+          "corect": "S-au găsit oase vechi de urs",
+          "gresite": [
+            "Are formă de urs uriaș",
+            "Locuiesc urși în ea azi",
+            "A descoperit-o un urs"
+          ],
+          "explicatie": "În peșteră s-au găsit oase de urs de peșteră, animal care a trăit demult.",
+          "greu": true
+        },
+        {
+          "enunt": "În ce an a fost descoperită Peștera Urșilor?",
+          "corect": "1975",
+          "gresite": [
+            "1875",
+            "1925",
+            "1995"
+          ],
+          "explicatie": "Peștera Urșilor a fost descoperită în 1975.",
+          "greu": true
+        }
+      ]
+    },
+    {
+      "id": "vulcanii-noroiosi",
+      "nume": "Vulcanii Noroioși",
+      "emoji": "🌋",
+      "categorie": "formatiuni",
+      "din_romania": true,
+      "date": [
+        [
+          "📍 Unde",
+          "lângă Berca, județul Buzău"
+        ],
+        [
+          "🫧 Ce iese din ei",
+          "noroi rece și gaze"
+        ],
+        [
+          "🌙 Cum arată",
+          "ca un peisaj de pe Lună"
+        ],
+        [
+          "🛡️ Ocrotire",
+          "rezervație naturală"
+        ]
+      ],
+      "fapte": [
+        "Vulcanii Noroioși se află lângă Berca, în județul Buzău.",
+        "Nu sunt vulcani adevărați: din ei nu iese lavă fierbinte, ci noroi rece.",
+        "Gazele din adâncul pământului împing la suprafață noroi și apă, care fac bule.",
+        "Noroiul se usucă și formează conuri mici, ca niște vulcani în miniatură.",
+        "Locul arată ca un peisaj de pe Lună, pentru că pământul e sărat și cresc foarte puține plante.",
+        "Cele mai cunoscute zone se numesc Pâclele Mari și Pâclele Mici și sunt rezervații naturale.",
+        "Îi vizitezi doar cu un adult, mergând pe poteci, fără să calci în noroiul moale."
+      ],
+      "ghicitoare": "Sunt în județul Buzău și arăt ca un loc de pe Lună. Din conurile mele mici ies bule de mâl rece, nu lavă. Cine sunt eu?",
+      "intrebari": [
+        {
+          "enunt": "În ce județ sunt Vulcanii Noroioși?",
+          "corect": "Buzău",
+          "gresite": [
+            "Cluj",
+            "Bihor",
+            "Constanța"
+          ],
+          "explicatie": "Vulcanii Noroioși sunt lângă Berca, în județul Buzău."
+        },
+        {
+          "enunt": "Ce iese din Vulcanii Noroioși?",
+          "corect": "Noroi rece",
+          "gresite": [
+            "Lavă fierbinte",
+            "Ciocolată topită",
+            "Zăpadă albă"
+          ],
+          "explicatie": "Din Vulcanii Noroioși iese noroi rece, nu lavă."
+        },
+        {
+          "enunt": "Sunt Vulcanii Noroioși vulcani adevărați?",
+          "corect": "Nu, din ei iese noroi",
+          "gresite": [
+            "Da, din ei iese lavă",
+            "Da, și erup în fiecare zi",
+            "Nu, sunt făcuți de oameni"
+          ],
+          "explicatie": "Nu sunt vulcani adevărați: din ei iese noroi rece, adus de gaze."
+        },
+        {
+          "enunt": "Cu ce seamănă locul?",
+          "corect": "Cu un peisaj de pe Lună",
+          "gresite": [
+            "Cu o pădure deasă",
+            "Cu o plajă cu palmieri",
+            "Cu un lac albastru"
+          ],
+          "explicatie": "Fiindcă acolo cresc foarte puține plante, locul pare de pe Lună."
+        },
+        {
+          "enunt": "Ce împinge noroiul afară din pământ?",
+          "corect": "Gazele din adânc",
+          "gresite": [
+            "Vântul puternic",
+            "Rădăcinile copacilor",
+            "Ploile de vară"
+          ],
+          "explicatie": "Gazele din adâncul pământului împing noroiul și apa la suprafață.",
+          "greu": true
+        },
+        {
+          "enunt": "De ce cresc acolo foarte puține plante?",
+          "corect": "Pământul e sărat",
+          "gresite": [
+            "E mereu întuneric",
+            "E mereu zăpadă",
+            "Nu plouă niciodată"
+          ],
+          "explicatie": "Pământul sărat nu le prea lasă pe plante să crească.",
+          "greu": true
+        }
+      ]
+    }
+  ]
+}

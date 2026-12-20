@@ -11,6 +11,7 @@ const imgSalut = (nume) => imgEmotie(nume, 'salut', 76, { apoi: 4500 });
 
 // Ghizii muzeului: Kooli te primește la intrare; fiecare sală are personajul ei (cel al materiei apropiate).
 const GHID_SALA = { dinozauri: 'labo' };
+// sălile care încă nu au conținut (apar „în curând”, până se deschid)
 const SALI_VIITOARE = [
   ['🐾', 'Animalele', 'Cum arată, cum se aud, ce mănâncă', 'frunzi', 'Pregătesc sala Animalelor: vei auzi cum face fiecare animal, vei afla ce mănâncă, cât trăiește și cum e blana sau pielea lui.'],
   ['🌻', 'Plantele', 'Flori, copaci, fructe și semințe', 'frunzi', 'În sala Plantelor vom vedea cum crește o sămânță și care sunt cei mai mari copaci din lume.'],
@@ -20,7 +21,8 @@ const SALI_VIITOARE = [
   ['🏡', 'Satul de demult', 'Case, unelte și obiceiuri', 'hori', 'În Satul de demult îți arăt cum trăiau bunicii bunicilor noștri: casa, uneltele și obiceiurile lor.'],
   ['⚙️', 'Invențiile', 'De la roată la avion', 'sclipi', 'În sala Invențiilor aflăm cine a inventat roata, becul și avionul. Și câți inventatori români au fost!'],
 ];
-const SALUT_KOOLI = 'Bine ai venit în muzeul tău! Aici fiecare sală are un ghid. Labo te așteaptă la dinozauri. Celelalte săli se deschid pe rând: atinge-le ca să afli ce pregătesc prietenii mei.';
+const ID_VIITOARE = ['animale', 'plante', 'arheologie', 'spatiu', 'roci', 'satul', 'inventii'];
+const SALUT_KOOLI = 'Bine ai venit în muzeul tău! Fiecare sală are un ghid care îți arată exponatele. Alege o sală, află lucruri adevărate și umple-ți vitrina!';
 const SALUT_LABO = 'Eu sunt Labo și îți arăt lumea dinozaurilor! Atinge un dinozaur ca să-l cunoști, apoi răspunde la întrebări ca să-l pui în vitrina ta. Te aștept și la jocuri!';
 
 /** Ghidul care vorbește: mascota, bula cu text și butonul 🔊. `spune(text)` schimbă ce spune. */
@@ -138,6 +140,9 @@ const CSS = `
 .mz-duel-mesaj.kooli { background:#eff6ff; border-color:#bfdbfe; }
 .mz-bula { background:#fff; border:4px solid #86efac; border-radius:24px; padding:16px; animation:mz-pop .4s cubic-bezier(.3,1.5,.5,1); font-size:1.25rem; font-weight:800; line-height:1.35; }
 @keyframes mz-pop { from { transform:scale(.6); opacity:0; } to { transform:none; opacity:1; } }
+.mz-ghici-grila { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin-top:12px; }
+.mz-ghici { border:3px solid #e5e7eb; border-radius:18px; background:#fff; padding:10px 6px; font:inherit; font-weight:800; cursor:pointer; display:grid; justify-items:center; gap:4px; }
+.mz-ghici.bun { border-color:#16a34a; background:#dcfce7; } .mz-ghici.rau { border-color:#dc2626; background:#fee2e2; }
 @media (prefers-reduced-motion: reduce) { .mz *, .mz-bravo * { animation:none !important; } }
 `;
 let stil = false;
@@ -155,7 +160,8 @@ const EMOJI = { teropod: '🦖', 'reptilă marină': '🦎', pterozaur: '🪽' }
 /** Imaginea speciei (până vin ilustrațiile: emoji-ul grupului, colorat diferit pentru fiecare specie). */
 export function poza(sp, px = 64, mare = false) {
   const el = h('span', { class: `mz-poza ${mare ? 'mare' : ''}`, style: { fontSize: `${px}px`, width: `${px * 1.2}px`, height: `${px * 1.15}px` } });
-  if (sp.img) el.append(h('img', { src: sp.img, alt: sp.nume_scurt, style: { width: `${px * 1.2}px`, height: `${px * 1.15}px`, objectFit: 'contain' } }));
+  if (sp.img) el.append(h('img', { src: sp.img, alt: sp.nume_scurt || sp.nume, style: { width: `${px * 1.2}px`, height: `${px * 1.15}px`, objectFit: 'contain' } }));
+  else if (sp.emoji) el.append(h('span', {}, sp.emoji)); // exponatele celorlalte săli
   else el.append(h('span', { style: { filter: `hue-rotate(${hash(sp.id) % 360}deg) saturate(1.2)`, transform: sp.grup === 'teropod' || hash(sp.id) % 2 ? 'scaleX(-1)' : '' } }, EMOJI[sp.grup] || '🦕'));
   return el;
 }
@@ -185,9 +191,9 @@ const alege = (a) => a[Math.floor(Math.random() * a.length)];
 function bucurie(sp) {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const strat = h('div', { class: 'mz-bravo' },
-    ...[0, 1, 2, 3, 4, 5].map((i) => h('span', { class: 'urma', style: { left: `${10 + i * 15}%`, animationDelay: `${0.15 + i * 0.2}s` } }, '🐾')),
+    ...[0, 1, 2, 3, 4, 5].map((i) => h('span', { class: 'urma', style: { left: `${10 + i * 15}%`, animationDelay: `${0.15 + i * 0.2}s` } }, sp?.emoji ? '✨' : '🐾')),
     h('div', { class: 'dino' }, sp ? poza(sp, 70) : h('span', {}, '🦖')),
-    h('div', { class: 'rag' }, alege(['RAAAR!', 'Bravo!', 'Super!', 'Corect!'])));
+    h('div', { class: 'rag' }, alege(sp && !sp.emoji ? ['RAAAR!', 'Bravo!', 'Super!', 'Corect!'] : ['Bravo!', 'Super!', 'Corect!', 'Ura!'])));
   document.body.append(strat);
   setTimeout(() => strat.remove(), 1800);
 }
@@ -268,11 +274,11 @@ export async function muzeuEcran(c, u) {
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => u.acasa(c) }, '← Acasă'), h('h1', {}, '🏛️ Muzeul meu'), h('span', {})),
     g,
     h('div', { class: 'mz-hol' },
-      ...st.sali.map((s) => h('button', { class: 'mz-sala', onclick: () => salaDinozauri(c, u) },
+      ...st.sali.map((s) => h('button', { class: 'mz-sala', onclick: () => (s.id === 'dinozauri' ? salaDinozauri(c, u) : salaMuzeu(c, u, s.id)) },
         h('span', { class: 'ic' }, s.icon), h('b', {}, s.nume), h('small', {}, `${s.vazute} din ${s.total} în vitrina ta`),
         h('div', { class: 'bara' }, h('span', { style: { width: `${(100 * s.vazute) / s.total}%` } })),
-        GHID_SALA[s.id] ? h('small', {}, imgMascota(GHID_SALA[s.id], 34, 'mic-ghid'), ` Ghid: ${NUME_MASCOTA[GHID_SALA[s.id]]}`) : null)),
-      ...SALI_VIITOARE.map(([ic, nume, sub, cine, spune]) => h('button', { class: 'mz-sala inchisa', onclick: () => {
+        (s.ghid || GHID_SALA[s.id]) ? h('small', {}, imgMascota(s.ghid || GHID_SALA[s.id], 34, 'mic-ghid'), ` Ghid: ${NUME_MASCOTA[s.ghid || GHID_SALA[s.id]]}`) : null)),
+      ...SALI_VIITOARE.filter((_, k) => !st.sali.some((s) => s.id === ID_VIITOARE[k])).map(([ic, nume, sub, cine, spune]) => h('button', { class: 'mz-sala inchisa', onclick: () => {
         g.spune(spune, cine);
         g.scrollIntoView({ behavior: 'smooth', block: 'center' });
         if (!Kooli.citesteSingur(c)) Kooli.spuneText(spune).catch?.(() => {});
@@ -387,6 +393,152 @@ function rezultat(c, u, sp, toate, bune, total, r) {
       stele < 3 ? h('button', { class: 'btn-mare', onclick: () => poveste(c, u, sp, toate) }, '🔁 Încă o dată') : null,
       h('button', { class: stele < 3 ? 'f-btn alb' : 'btn-mare', onclick: () => salaDinozauri(c, u) }, '🦖 Înapoi în sală')))));
   if (stele && !Kooli.citesteSingur(c)) Kooli.spuneText(r?.nou ? `Bravo! ${sp.nume_scurt} e acum în vitrina ta!` : 'Bravo!').catch?.(() => {});
+}
+
+// ------------------------------------------------------------ celelalte săli (animale, plante, spațiu…): același fel de exponate
+const SALI_DATE = new Map();
+const dateSala = (id) => {
+  if (!SALI_DATE.has(id)) SALI_DATE.set(id, fetch(`/js/muzeu/${id}.json`).then((r) => r.json()));
+  return SALI_DATE.get(id);
+};
+const filtruSala = {};
+/** O sală a muzeului: ghidul, jocul „Cine sunt eu?”, filtrele și vitrina. */
+async function salaMuzeu(c, u, id) {
+  puneStil();
+  let d;
+  let st;
+  try {
+    [d, st] = await Promise.all([dateSala(id), u.api(`/copii/${c.id}/muzeu`)]);
+  } catch (e) {
+    return u.pagina(h('div', { class: 'mz' }, h('p', {}, e.message), h('button', { class: 'f-btn', onclick: () => muzeuEcran(c, u) }, '← Muzeul')));
+  }
+  const vitrina = st.sali.find((s) => s.id === id)?.vitrina || {};
+  const toate = d.exponate;
+  const grila = h('div', { class: 'mz-grila' });
+  const filtre = h('div', { class: 'mz-filtre' });
+  const optiuni = [['toti', 'Toate'], ...(toate.some((x) => x.din_romania) ? [['romania', '🇷🇴 Din România']] : []), ...d.categorii];
+  filtruSala[id] ??= 'toti';
+  const potrivit = (x) => (filtruSala[id] === 'toti' ? true : filtruSala[id] === 'romania' ? x.din_romania : x.categorie === filtruSala[id]);
+  function deseneaza() {
+    filtre.replaceChildren(...optiuni.map(([k, t]) => h('button', { class: k === filtruSala[id] ? 'ales' : '', onclick: () => ((filtruSala[id] = k), deseneaza()) }, t)));
+    grila.replaceChildren(...toate.filter(potrivit).map((x) => h('button', { class: `mz-exp ${vitrina[x.id] ? 'vazut' : ''}`, onclick: () => fisaMuzeu(c, u, d, x) },
+      x.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(x, 46), h('small', {}, x.nume),
+      h('span', { class: 'st' }, vitrina[x.id] ? '⭐'.repeat(vitrina[x.id]) : '·'))));
+  }
+  deseneaza();
+  const n = Object.keys(vitrina).length;
+  u.pagina(h('div', { class: 'mz' },
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), muzeuEcran(c, u)) }, '← Muzeul'), h('h1', {}, `${d.icon} ${d.nume}`), h('span', {})),
+    ghid(c, d.ghid, n ? `Ai ${n === 1 ? 'un exponat' : cu(n, 'exponate')} din ${toate.length} în vitrina ta. Atinge unul nou ca să-l cunoști, sau hai la ghicitori!` : d.salut, { auto: id }),
+    h('div', { class: 'mz-jocuri' }, h('button', { onclick: () => cineSunt(c, u, d) }, '❓ Cine sunt eu?')),
+    filtre, grila));
+}
+
+function fisaMuzeu(c, u, d, x) {
+  const spune = () => Kooli.spuneText(x.nume).catch?.(() => {});
+  u.pagina(h('div', { class: 'mz' },
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), salaMuzeu(c, u, d.id)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
+    h('section', { class: 'f-card mz-fisa' },
+      h('div', {}, poza(x, 120, true)),
+      h('h1', {}, x.nume, x.din_romania ? ' 🇷🇴' : ''),
+      h('div', { class: 'mz-date' }, ...x.date.map(([t, v]) => h('div', {}, h('b', {}, t), h('span', {}, v)))),
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => povesteMuzeu(c, u, d, x) }, '▶ Află mai multe')))));
+  if (!Kooli.citesteSingur(c)) setTimeout(spune, 400);
+}
+
+/** Întrebările unui exponat, potrivite clasei: cei mici primesc doar întrebările ușoare și mai puține variante. */
+function intrebariMuzeu(x, grade) {
+  const mic = grade < 2;
+  const lista = x.intrebari.filter((q) => !mic || !q.greu);
+  return amesteca(lista).slice(0, mic ? 5 : 7).map((q) => ({ enunt: q.enunt, corect: q.corect, explicatie: q.explicatie, variante: amesteca([q.corect, ...amesteca(q.gresite).slice(0, mic ? 2 : 3)]) }));
+}
+
+function povesteMuzeu(c, u, d, x) {
+  const fapte = c.grade < 2 ? x.fapte.slice(0, 4) : x.fapte;
+  let i = 0;
+  const auto = !Kooli.citesteSingur(c);
+  const bula = h('div');
+  const urm = h('button', { class: 'btn-mare' });
+  const arata = () => {
+    bula.replaceChildren(h('div', { class: 'mz-bula' }, h('div', { class: 'f-mic' }, `Știai că… (${i + 1} din ${fapte.length})`), fapte[i]));
+    urm.textContent = i < fapte.length - 1 ? 'Următoarea ▶' : '▶ La întrebări!';
+    if (auto) Kooli.spuneText(fapte[i]).catch?.(() => {});
+  };
+  urm.onclick = () => {
+    Kooli.cititor.opreste();
+    if (++i < fapte.length) return arata();
+    intrebari(c, { ...u, inapoi: () => fisaMuzeu(c, u, d, x) }, x.nume, intrebariMuzeu(x, c.grade), x, async (bune, total, sec) => {
+      let r = null;
+      try {
+        r = await u.api(`/copii/${c.id}/muzeu/${d.id}/${x.id}`, { corecte: bune, total, sec });
+      } catch {}
+      rezultatMuzeu(c, u, d, x, bune, total, r);
+    });
+  };
+  u.pagina(h('div', { class: 'mz' },
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), fisaMuzeu(c, u, d, x)) }, '← Fișa'), h('b', {}, x.nume), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: () => Kooli.spuneText(fapte[i]).catch?.(() => {}) }, '🔊')),
+    h('section', { class: 'f-card mz-fisa' }, h('div', {}, poza(x, 110, true)), bula, h('div', { class: 'f-rand-btn' }, urm))));
+  arata();
+}
+
+function rezultatMuzeu(c, u, d, x, bune, total, r) {
+  const stele = r?.stele ?? (bune >= total ? 3 : bune >= Math.ceil(total * 0.7) ? 2 : bune >= Math.ceil(total / 2) ? 1 : 0);
+  if (stele) (u.confetti?.(), window.Joc?.sunet?.victorie?.());
+  u.pagina(h('div', { class: 'mz' }, h('section', { class: 'f-card mz-fisa' },
+    h('div', {}, poza(x, 110, true)),
+    h('div', { class: 'f-stele' }, stele ? '⭐'.repeat(stele) + '☆'.repeat(3 - stele) : '💪'),
+    h('h1', {}, stele ? (r?.nou ? `${x.nume}: acum e în vitrina ta!` : 'Bravo, explorator!') : 'Mai încearcă o dată!'),
+    h('p', { class: 'f-sub' }, `${bune} răspunsuri bune din ${total}`),
+    r?.banuti ? h('div', { class: 'f-recompensa' }, h('span', {}, `💰 +${r.banuti} bănuți`)) : null,
+    r ? h('p', { class: 'f-sub' }, `🏛️ Ai ${r.vazute} din ${r.din} exponate în vitrina sălii.`) : null,
+    h('div', { class: 'f-rand-btn' },
+      stele < 3 ? h('button', { class: 'btn-mare', onclick: () => povesteMuzeu(c, u, d, x) }, '🔁 Încă o dată') : null,
+      h('button', { class: stele < 3 ? 'f-btn alb' : 'btn-mare', onclick: () => salaMuzeu(c, u, d.id) }, `${d.icon} Înapoi în sală`)))));
+  if (stele && !Kooli.citesteSingur(c)) Kooli.spuneText(r?.nou ? `Bravo! ${x.nume} e acum în vitrina ta!` : 'Bravo!').catch?.(() => {});
+}
+
+/** ❓ „Cine sunt eu?”: ghicitorile sălii (fără nume), alegi exponatul potrivit. */
+function cineSunt(c, u, d) {
+  const RUNDE = 6;
+  const runde = amesteca(d.exponate).slice(0, RUNDE);
+  const nVar = c.grade < 2 ? 3 : 4;
+  let i = 0;
+  let bune = 0;
+  const citeste = !Kooli.citesteSingur(c);
+  const inapoi = () => (Kooli.cititor.opreste(), salaMuzeu(c, u, d.id));
+  function arata() {
+    const x = runde[i];
+    const optiuni = amesteca([x, ...amesteca(d.exponate.filter((y) => y.id !== x.id)).slice(0, nVar - 1)]);
+    const nota = h('div', {});
+    let gata = false;
+    const butoane = optiuni.map((y) => h('button', { class: 'mz-ghici', onclick: (e) => {
+      if (gata) return;
+      gata = true;
+      Kooli.cititor.opreste();
+      const ok = y.id === x.id;
+      e.currentTarget.classList.add(ok ? 'bun' : 'rau');
+      if (ok) (bune++, bucurie(x), window.Joc?.sunet?.ok?.());
+      else (window.Joc?.sunet?.gresit?.(), butoane[optiuni.indexOf(x)].classList.add('bun'));
+      nota.replaceChildren(h('p', { class: 'f-sub' }, ok ? `Corect! Sunt ${x.nume}.` : `Eram ${x.nume}.`),
+        h('button', { class: 'btn-mare', onclick: () => (Kooli.cititor.opreste(), ++i < runde.length ? arata() : final()) }, i < runde.length - 1 ? 'Următoarea ▶' : 'Gata!'));
+      if (citeste) Kooli.spuneText(ok ? `Corect! ${x.nume}.` : `Eram ${x.nume}.`).catch?.(() => {});
+    } }, poza(y, 40), h('small', {}, y.nume)));
+    u.pagina(h('div', { class: 'mz' },
+      h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: inapoi }, '✖'), h('b', {}, '❓ Cine sunt eu?'), h('span', {}, `${i + 1} / ${runde.length}`)),
+      h('section', { class: 'f-card mz-q' },
+        h('div', { class: 'mz-bula' }, x.ghicitoare, ' ', h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: () => Kooli.spuneText(x.ghicitoare).catch?.(() => {}) }, '🔊')),
+        h('div', { class: 'mz-ghici-grila' }, butoane), nota)));
+    if (citeste) Kooli.spuneText(x.ghicitoare).catch?.(() => {});
+  }
+  function final() {
+    if (bune >= runde.length - 1) (u.confetti?.(), window.Joc?.sunet?.victorie?.());
+    u.pagina(h('div', { class: 'mz' }, h('section', { class: 'f-card mz-fisa' },
+      h('div', { class: 'f-stele' }, bune >= runde.length ? '🏆' : bune >= runde.length / 2 ? '⭐' : '💪'),
+      h('h1', {}, `Ai ghicit ${bune} din ${runde.length}!`),
+      h('p', { class: 'f-sub' }, bune >= runde.length ? 'Știi sala pe de rost!' : 'Citește fișele exponatelor și încearcă din nou!'),
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => cineSunt(c, u, d) }, '🔁 Alte ghicitori'), h('button', { class: 'f-btn alb', onclick: inapoi }, `${d.icon} Înapoi în sală`)))));
+  }
+  arata();
 }
 
 // ------------------------------------------------------------ 📏 Cine e mai mare?

@@ -1,0 +1,379 @@
+{
+  "id": "arheologie",
+  "nume": "Arheologia",
+  "icon": "⛏️",
+  "ghid": "clepsi",
+  "salut": "Bine ai venit în sala arheologiei, unde fiecare strat de pământ ascunde o poveste! Sunt tare curios ce comori vom descoperi împreună azi.",
+  "categorii": [
+    ["preistorie", "🦴 Preistoria"],
+    ["daci-romani", "🛡️ Daci și romani"],
+    ["lumea-antica", "🏛️ Lumea antică"],
+    ["munca-arheologului", "🔍 Munca arheologului"]
+  ],
+  "exponate": [
+    {
+      "id": "toporul-de-piatra",
+      "nume": "Toporul de piatră",
+      "emoji": "🪓",
+      "categorie": "preistorie",
+      "date": [
+        ["📅 Vechime", "unelte de piatră: peste 2 milioane de ani"],
+        ["🪨 Piatra preferată", "cremenea (silexul)"],
+        ["🛠️ La ce folosea", "tăiat lemne, cioplit, curățat piei"],
+        ["⏳ Epoca", "Epoca de piatră"]
+      ],
+      "fapte": [
+        "La început, oamenii nu știau să lucreze metalele, așa că își făceau unelte din piatră.",
+        "Primele unelte de piatră au fost făcute acum mai bine de două milioane de ani.",
+        "Oamenii loveau o piatră cu alta, ca să-i facă o margine tăioasă.",
+        "Cremenea, numită și silex, se sparge în bucăți cu margini foarte ascuțite.",
+        "Mai târziu, oamenii au învățat să lustruiască toporul, frecându-l cu nisip și apă.",
+        "Unele topoare aveau o gaură în care se prindea o coadă de lemn."
+      ],
+      "ghicitoare": "Am fost cioplit din cremene de oamenii din preistorie. Cu mine se tăiau lemne, iar coada mea era de lemn. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Din ce își făceau unelte oamenii din preistorie?", "corect": "Din piatră", "gresite": ["Din plastic", "Din oțel", "Din sticlă"], "explicatie": "Oamenii din preistorie nu știau încă să lucreze metalele, așa că foloseau piatra." },
+        { "enunt": "Cum se mai numește cremenea?", "corect": "Silex", "gresite": ["Marmură", "Cretă", "Nisip"], "explicatie": "Cremenea se mai numește și silex și se sparge în bucăți foarte ascuțite." },
+        { "enunt": "Cum făceau oamenii o margine tăioasă?", "corect": "Loveau o piatră cu alta", "gresite": ["Topeau piatra pe foc", "Tăiau piatra cu foarfeca", "Lăsau piatra în ploaie"], "explicatie": "Lovind o piatră cu alta, desprindeau așchii și obțineau o margine ascuțită." },
+        { "enunt": "Din ce era făcută coada toporului?", "corect": "Din lemn", "gresite": ["Din aur", "Din sticlă", "Din plastic"], "explicatie": "Coada de lemn se prindea în gaura toporului de piatră." },
+        { "enunt": "Cu ce frecau oamenii toporul ca să-l lustruiască?", "corect": "Cu nisip și apă", "gresite": ["Cu miere și lapte", "Cu ulei și sare", "Cu frunze uscate"], "explicatie": "Nisipul ud freca piatra până o făcea netedă și lucioasă.", "greu": true },
+        { "enunt": "De când folosesc oamenii unelte de piatră?", "corect": "De peste 2 milioane de ani", "gresite": ["De vreo 200 de ani", "De vreo 2000 de ani", "De vreo 20 de ani"], "explicatie": "Primele unelte de piatră au fost făcute acum mai bine de două milioane de ani.", "greu": true }
+      ]
+    },
+    {
+      "id": "picturile-din-pesteri",
+      "nume": "Picturile din peșteri",
+      "emoji": "🦬",
+      "categorie": "preistorie",
+      "date": [
+        ["🎨 Vopsele", "cărbune și pământ colorat (ocru)"],
+        ["🐎 Ce desenau", "cai, bouri, cerbi și alte animale"],
+        ["🇫🇷 Cea mai cunoscută", "Peștera Lascaux, Franța"],
+        ["🇷🇴 În România", "Peștera Coliboaia, Munții Apuseni"]
+      ],
+      "fapte": [
+        "Oamenii din preistorie au desenat animale pe pereții unor peșteri.",
+        "Ca vopsea foloseau cărbune și pământ colorat, numit ocru.",
+        "Peștera Lascaux, din Franța, are picturi cu cai, bouri și cerbi, vechi de cam 17 000 de ani.",
+        "Peștera Lascaux a fost descoperită în anul 1940 de patru adolescenți.",
+        "Ca să nu se strice picturile, Lascaux e închisă, iar vizitatorii văd o copie a ei.",
+        "În România, în Peștera Coliboaia din Munții Apuseni, s-au găsit desene foarte vechi cu animale."
+      ],
+      "ghicitoare": "Am fost desenate pe pereți de stâncă, în întuneric, cu cărbune și ocru. Pe noi aleargă cai și bouri de mii de ani. Cine suntem noi?",
+      "intrebari": [
+        { "enunt": "Ce desenau oamenii pe pereții peșterilor?", "corect": "Animale", "gresite": ["Mașini", "Avioane", "Castele"], "explicatie": "Oamenii din preistorie desenau mai ales animale, precum cai, bouri și cerbi." },
+        { "enunt": "Ce foloseau oamenii ca vopsea?", "corect": "Cărbune și ocru", "gresite": ["Carioci și creioane", "Vopsea din tub", "Acuarele și pensule"], "explicatie": "Vopselele lor erau din cărbune și din pământ colorat, numit ocru." },
+        { "enunt": "În ce țară se află Peștera Lascaux?", "corect": "În Franța", "gresite": ["În Egipt", "În China", "În Brazilia"], "explicatie": "Peștera Lascaux se află în Franța." },
+        { "enunt": "Cine a descoperit Peștera Lascaux?", "corect": "Patru adolescenți", "gresite": ["Un rege bătrân", "Doi astronauți", "Un marinar"], "explicatie": "În 1940, patru adolescenți au descoperit peștera cu picturi." },
+        { "enunt": "De ce e închisă Peștera Lascaux pentru vizitatori?", "corect": "Ca să nu se strice picturile", "gresite": ["Pentru că e plină cu apă", "Pentru că s-a surpat", "Pentru că e prea mică"], "explicatie": "Picturile sunt foarte vechi și trebuie păzite, așa că vizitatorii văd o copie." },
+        { "enunt": "Cum se numește o peșteră din România cu desene foarte vechi?", "corect": "Peștera Coliboaia", "gresite": ["Peștera Lascaux", "Peștera Altamira", "Peștera Rosetta"], "explicatie": "Peștera Coliboaia, din Munții Apuseni, are desene foarte vechi cu animale.", "greu": true },
+        { "enunt": "Cam câți ani au picturile din Lascaux?", "corect": "Cam 17 000 de ani", "gresite": ["Cam 170 de ani", "Cam 17 ani", "Cam 1700 de ani"], "explicatie": "Picturile din Lascaux sunt vechi de cam 17 000 de ani.", "greu": true }
+      ]
+    },
+    {
+      "id": "ganditorul-de-la-hamangia",
+      "nume": "Gânditorul de la Hamangia",
+      "emoji": "🤔",
+      "categorie": "preistorie",
+      "din_romania": true,
+      "date": [
+        ["📅 Vechime", "cam 7000 de ani"],
+        ["📏 Mărime", "cam 11 centimetri"],
+        ["🧱 Material", "lut ars"],
+        ["📍 Găsit lângă", "Cernavodă, județul Constanța"],
+        ["🏛️ Unde e acum", "Muzeul Național de Istorie, București"]
+      ],
+      "fapte": [
+        "Gânditorul este o statuetă mică din lut ars, făcută de oameni din preistorie.",
+        "A fost găsit de arheologi în anul 1956, lângă orașul Cernavodă.",
+        "Are cam 7000 de ani, așa că e mult mai vechi decât piramidele din Egipt.",
+        "Stă pe un scăunel și își ține capul în mâini, de parcă s-ar gândi la ceva.",
+        "Lângă el a fost găsită o statuetă pereche: o femeie așezată.",
+        "Are cam 11 centimetri, adică e mai mic decât un creion, dar e foarte cunoscut în toată lumea."
+      ],
+      "ghicitoare": "Sunt mic, din lut ars, și am cam 7000 de ani. Stau pe un scăunel și îmi țin capul în mâini, de parcă m-aș gândi. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Din ce este făcut Gânditorul?", "corect": "Din lut ars", "gresite": ["Din aur", "Din lemn", "Din fier"], "explicatie": "Gânditorul a fost modelat din lut, apoi ars ca să se întărească." },
+        { "enunt": "Lângă ce oraș a fost găsit Gânditorul?", "corect": "Cernavodă", "gresite": ["Suceava", "Timișoara", "Oradea"], "explicatie": "Arheologii l-au găsit lângă Cernavodă, în județul Constanța." },
+        { "enunt": "Ce face Gânditorul cu mâinile?", "corect": "Își ține capul în ele", "gresite": ["Ține o sabie mare", "Ține un vas cu apă", "Bate din palme"], "explicatie": "Gânditorul își ține capul în mâini, de parcă s-ar gândi." },
+        { "enunt": "Cam câți ani are Gânditorul?", "corect": "Cam 7000 de ani", "gresite": ["Cam 100 de ani", "Cam 500 de ani", "Cam 70 de ani"], "explicatie": "Gânditorul are cam 7000 de ani, mai mult decât piramidele din Egipt." },
+        { "enunt": "În ce an a fost găsit Gânditorul?", "corect": "În 1956", "gresite": ["În 1856", "În 1990", "În 1918"], "explicatie": "Arheologii l-au descoperit în anul 1956.", "greu": true },
+        { "enunt": "Ce statuetă a fost găsită lângă Gânditor?", "corect": "O femeie așezată", "gresite": ["Un cal de lut", "Un soldat de piatră", "Un câine de aur"], "explicatie": "Perechea Gânditorului este o statuetă a unei femei așezate.", "greu": true }
+      ]
+    },
+    {
+      "id": "vasele-de-la-cucuteni",
+      "nume": "Vasele pictate de la Cucuteni",
+      "emoji": "🏺",
+      "categorie": "preistorie",
+      "din_romania": true,
+      "date": [
+        ["📅 Vechime", "cam 6000 de ani"],
+        ["🎨 Culori", "roșu, alb și negru"],
+        ["📍 Numele vine de la", "satul Cucuteni, județul Iași"],
+        ["🗺️ Unde s-au găsit", "România, Republica Moldova, Ucraina"]
+      ],
+      "fapte": [
+        "Oamenii culturii Cucuteni au trăit acum cam 6000 de ani, mai ales în Moldova.",
+        "Numele vine de la satul Cucuteni, din județul Iași, unde s-au găsit primele urme.",
+        "Vasele erau făcute din lut și pictate cu roșu, alb și negru.",
+        "Pe ele apar spirale și linii curbe, care par să se rotească în jurul vasului.",
+        "Olarii le modelau cu mâna, fără roata olarului, apoi le ardeau în cuptoare.",
+        "Asemenea vase s-au găsit în România, în Republica Moldova și în Ucraina."
+      ],
+      "ghicitoare": "Sunt făcut din lut și pictat cu roșu, alb și negru. Pe mine se rotesc spirale frumoase de cam 6000 de ani. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Din ce erau făcute vasele de la Cucuteni?", "corect": "Din lut", "gresite": ["Din sticlă", "Din metal", "Din lemn"], "explicatie": "Vasele erau modelate din lut, apoi arse în cuptoare." },
+        { "enunt": "Ce culori au vasele de la Cucuteni?", "corect": "Roșu, alb și negru", "gresite": ["Verde, mov și roz", "Albastru și galben", "Portocaliu și auriu"], "explicatie": "Vasele erau pictate cu roșu, alb și negru." },
+        { "enunt": "Ce desene apar des pe aceste vase?", "corect": "Spirale și linii curbe", "gresite": ["Mașini și case", "Litere și cifre", "Avioane și trenuri"], "explicatie": "Spiralele și liniile curbe par să se rotească în jurul vasului." },
+        { "enunt": "În ce județ este satul Cucuteni?", "corect": "În județul Iași", "gresite": ["În județul Constanța", "În județul Timiș", "În județul Brașov"], "explicatie": "Satul Cucuteni, care a dat numele acestor vase, este în județul Iași." },
+        { "enunt": "Cum își făceau olarii vasele?", "corect": "Cu mâna, fără roată", "gresite": ["Cu o mașină electrică", "Turnate în forme de fier", "Cumpărate de la târg"], "explicatie": "Olarii de la Cucuteni modelau vasele cu mâna, fără roata olarului.", "greu": true },
+        { "enunt": "În ce țări s-au găsit vase de tip Cucuteni?", "corect": "România, R. Moldova, Ucraina", "gresite": ["Franța, Italia, Spania", "Egipt, Grecia, Turcia", "China, Japonia, Coreea"], "explicatie": "Vase de acest fel s-au găsit în România, în Republica Moldova și în Ucraina.", "greu": true }
+      ]
+    },
+    {
+      "id": "masca-lui-tutankamon",
+      "nume": "Masca de aur a lui Tutankamon",
+      "emoji": "👑",
+      "categorie": "lumea-antica",
+      "date": [
+        ["⚖️ Greutate", "cam 10 kilograme de aur"],
+        ["📏 Înălțime", "cam 54 de centimetri"],
+        ["📅 Vechime", "cam 3300 de ani"],
+        ["📍 Găsită în", "Valea Regilor, Egipt"]
+      ],
+      "fapte": [
+        "Tutankamon a fost un faraon, adică un rege al Egiptului antic.",
+        "A devenit faraon când era copil, pe la 9 ani.",
+        "Locul ascuns cu comorile lui a fost găsit în 1922 de arheologul Howard Carter, în Valea Regilor.",
+        "Masca este din aur și cântărește cam 10 kilograme, cât o găleată plină cu apă.",
+        "Ochii sunt lucrați din pietre: cuarț alb și obsidian negru.",
+        "Pe frunte are o cobră și un cap de vultur, semne ale faraonilor."
+      ],
+      "ghicitoare": "Sunt făcută din aur și am chipul unui faraon tânăr. Am ochi din cuarț și obsidian și cântăresc cam 10 kilograme. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce a fost Tutankamon?", "corect": "Un faraon egiptean", "gresite": ["Un împărat roman", "Un rege dac", "Un cavaler francez"], "explicatie": "Tutankamon a fost un faraon, adică un rege al Egiptului antic." },
+        { "enunt": "Din ce este făcută masca lui Tutankamon?", "corect": "Din aur", "gresite": ["Din lut", "Din lemn", "Din hârtie"], "explicatie": "Masca este făcută din aur și cântărește cam 10 kilograme." },
+        { "enunt": "În ce an au fost găsite comorile lui Tutankamon?", "corect": "În 1922", "gresite": ["În 1722", "În 2022", "În 1822"], "explicatie": "Howard Carter le-a găsit în 1922, în Valea Regilor." },
+        { "enunt": "Cam cât cântărește masca?", "corect": "Cam 10 kilograme", "gresite": ["Cam 10 grame", "Cam 100 de kilograme", "Cam o tonă"], "explicatie": "Masca are cam 10 kilograme, cât o găleată plină cu apă." },
+        { "enunt": "Cam câți ani avea Tutankamon când a devenit faraon?", "corect": "Cam 9 ani", "gresite": ["Cam 40 de ani", "Cam 70 de ani", "Cam 25 de ani"], "explicatie": "Tutankamon a devenit faraon când era copil, pe la 9 ani." },
+        { "enunt": "Din ce sunt făcuți ochii măștii?", "corect": "Din cuarț și obsidian", "gresite": ["Din sticlă și plastic", "Din aur și argint", "Din lemn și os"], "explicatie": "Ochii măștii sunt lucrați din cuarț alb și obsidian negru.", "greu": true },
+        { "enunt": "Ce animale sunt pe fruntea măștii?", "corect": "O cobră și un vultur", "gresite": ["Un leu și un cal", "O pisică și un pește", "Un câine și o rață"], "explicatie": "Cobra și vulturul de pe frunte erau semne ale faraonilor.", "greu": true }
+      ]
+    },
+    {
+      "id": "piatra-din-rosetta",
+      "nume": "Piatra din Rosetta",
+      "emoji": "🪨",
+      "categorie": "munca-arheologului",
+      "date": [
+        ["📍 Găsită în", "Egipt, în anul 1799"],
+        ["✍️ Scrieri", "hieroglife, demotică, greacă veche"],
+        ["⚖️ Greutate", "cam 760 de kilograme"],
+        ["🏛️ Unde e acum", "British Museum, Londra"]
+      ],
+      "fapte": [
+        "Piatra din Rosetta a fost găsită în 1799, în Egipt, lângă orașul Rosetta.",
+        "Pe ea este scris același text în trei feluri de scriere.",
+        "Două scrieri sunt egiptene, hieroglifele și scrierea demotică, iar a treia este greaca veche.",
+        "Pentru că greaca veche era cunoscută, cercetătorii au putut compara textele între ele.",
+        "Așa, în 1822, francezul Jean-François Champollion a reușit să citească hieroglifele.",
+        "Cântărește cam 760 de kilograme, cât o mașină mică, și se află la British Museum, în Londra."
+      ],
+      "ghicitoare": "Sunt o lespede grea, găsită în Egipt. Pe mine scrie același text în trei feluri, iar datorită mie s-au putut citi hieroglifele. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "În ce țară a fost găsită Piatra din Rosetta?", "corect": "În Egipt", "gresite": ["În Grecia", "În China", "În Mexic"], "explicatie": "Piatra a fost găsită în 1799 în Egipt, lângă orașul Rosetta." },
+        { "enunt": "În câte feluri de scriere e scris textul de pe piatră?", "corect": "În trei feluri", "gresite": ["Într-un singur fel", "În zece feluri", "În cinci feluri"], "explicatie": "Același text apare scris în hieroglife, în scriere demotică și în greaca veche." },
+        { "enunt": "Ce scriere egipteană s-a putut citi datorită pietrei?", "corect": "Hieroglifele", "gresite": ["Runele", "Literele chirilice", "Cifrele romane"], "explicatie": "Comparând textele, cercetătorii au reușit să citească hieroglifele." },
+        { "enunt": "În ce oraș se află astăzi Piatra din Rosetta?", "corect": "La Londra", "gresite": ["La Roma", "La București", "La Atena"], "explicatie": "Piatra din Rosetta se află la British Museum, în Londra." },
+        { "enunt": "Cine a reușit primul să citească hieroglifele, în 1822?", "corect": "Champollion", "gresite": ["Howard Carter", "Împăratul Traian", "Regele Decebal"], "explicatie": "Francezul Jean-François Champollion a citit hieroglifele în 1822.", "greu": true },
+        { "enunt": "De ce a fost atât de folositoare greaca veche de pe piatră?", "corect": "Era o limbă cunoscută", "gresite": ["Era scrisă cu aur", "Era scrisă cu roșu", "Era cea mai lungă"], "explicatie": "Cercetătorii știau greaca veche, așa că au putut compara textele.", "greu": true }
+      ]
+    },
+    {
+      "id": "armata-de-teracota",
+      "nume": "Armata de teracotă",
+      "emoji": "💂",
+      "categorie": "lumea-antica",
+      "date": [
+        ["📍 Unde", "lângă orașul Xi'an, China"],
+        ["🔎 Descoperită în", "anul 1974"],
+        ["🔢 Câți soldați", "cam 8000"],
+        ["📅 Vechime", "peste 2200 de ani"],
+        ["🧱 Material", "teracotă, adică lut ars"]
+      ],
+      "fapte": [
+        "Armata de teracotă a fost găsită în 1974, în China, de niște țărani care săpau o fântână.",
+        "Are cam 8000 de soldați, cai și care trase de cai, toți făcuți din lut ars.",
+        "Soldații sunt mari cât niște oameni adevărați, iar mulți au chipuri diferite.",
+        "Au fost făcuți acum peste 2200 de ani, pentru primul împărat al Chinei.",
+        "La început, soldații erau pictați în culori vii, dar vopseaua s-a șters în timp.",
+        "Arheologii lucrează și astăzi acolo și descoperă mereu soldați noi."
+      ],
+      "ghicitoare": "Suntem mii de soldați din lut ars, mari cât niște oameni adevărați. Am fost găsiți în 1974 de niște țărani care săpau o fântână. Cine suntem noi?",
+      "intrebari": [
+        { "enunt": "În ce țară se află Armata de teracotă?", "corect": "În China", "gresite": ["În Japonia", "În Egipt", "În Italia"], "explicatie": "Armata de teracotă se află lângă orașul Xi'an, în China." },
+        { "enunt": "Din ce sunt făcuți soldații?", "corect": "Din lut ars", "gresite": ["Din aur", "Din oțel", "Din lemn"], "explicatie": "Teracota înseamnă lut ars, iar din ea sunt făcuți toți soldații." },
+        { "enunt": "Cine a găsit soldații, în 1974?", "corect": "Niște țărani din zonă", "gresite": ["Niște turiști rătăciți", "Un împărat chinez", "Niște astronauți"], "explicatie": "Niște țărani care săpau o fântână au dat peste primii soldați." },
+        { "enunt": "Cât de mari sunt soldații?", "corect": "Cât niște oameni adevărați", "gresite": ["Cât o jucărie mică", "Cât un deget", "Cât un bloc înalt"], "explicatie": "Soldații de teracotă sunt mari cât niște oameni adevărați." },
+        { "enunt": "Cum arătau soldații la început?", "corect": "Erau pictați colorat", "gresite": ["Erau acoperiți cu aur", "Erau albi ca zăpada", "Erau făcuți din sticlă"], "explicatie": "Soldații erau pictați în culori vii, dar vopseaua s-a șters în timp." },
+        { "enunt": "Pentru cine au fost făcuți soldații?", "corect": "Primul împărat al Chinei", "gresite": ["Un faraon egiptean", "Regele Decebal", "Un cavaler francez"], "explicatie": "Soldații au fost făcuți pentru primul împărat al Chinei, acum peste 2200 de ani.", "greu": true },
+        { "enunt": "Cam câți soldați are această armată?", "corect": "Cam 8000", "gresite": ["Cam 80", "Cam 8", "Cam 800 000"], "explicatie": "Cercetătorii socotesc că sunt cam 8000 de soldați.", "greu": true }
+      ]
+    },
+    {
+      "id": "bratarile-dacice",
+      "nume": "Brățările dacice de aur",
+      "emoji": "🌀",
+      "categorie": "daci-romani",
+      "din_romania": true,
+      "date": [
+        ["📅 Vechime", "cam 2000 de ani"],
+        ["⚖️ Greutate", "cam 1 kilogram fiecare"],
+        ["📍 Găsite în", "Munții Orăștiei"],
+        ["🏛️ Unde sunt acum", "Muzeul Național de Istorie, București"]
+      ],
+      "fapte": [
+        "Brățările dacice sunt făcute din aur și au cam 2000 de ani.",
+        "Fiecare brățară este o spirală, ca un șarpe încolăcit de mai multe ori.",
+        "La capete au modele de frunze și capete de animale.",
+        "O singură brățară cântărește cam un kilogram, cât un pachet de zahăr.",
+        "Au fost scoase pe ascuns din pământ de căutători de comori, apoi au fost aduse înapoi în țară.",
+        "Doar arheologii au voie să sape după obiecte vechi, ca ele să ajungă la muzeu."
+      ],
+      "ghicitoare": "Am fost făcută din aur de meșteri daci și mă răsucesc ca un șarpe. Cântăresc cam cât un pachet de zahăr. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Din ce sunt făcute brățările dacice?", "corect": "Din aur", "gresite": ["Din fier", "Din lemn", "Din sticlă"], "explicatie": "Brățările dacice sunt făcute din aur." },
+        { "enunt": "Ce formă are o brățară dacică?", "corect": "De spirală", "gresite": ["De pătrat", "De triunghi", "De stea"], "explicatie": "Fiecare brățară este o spirală, ca un șarpe încolăcit." },
+        { "enunt": "Cam cât cântărește o brățară?", "corect": "Cam un kilogram", "gresite": ["Cam un gram", "Cam o tonă", "Cam 10 grame"], "explicatie": "O brățară are cam un kilogram, cât un pachet de zahăr." },
+        { "enunt": "Ce modele au brățările la capete?", "corect": "Frunze și capete de animale", "gresite": ["Mașini și avioane", "Litere și cifre mari", "Stele și rachete"], "explicatie": "Meșterii daci au lucrat la capete frunze și capete de animale." },
+        { "enunt": "Cine are voie să sape după obiecte vechi?", "corect": "Doar arheologii", "gresite": ["Oricine are lopată", "Doar copiii", "Turiștii curioși"], "explicatie": "Doar arheologii au voie să sape, ca obiectele vechi să ajungă la muzeu." },
+        { "enunt": "În ce munți au fost găsite brățările?", "corect": "În Munții Orăștiei", "gresite": ["În Munții Bucegi", "În Munții Rodnei", "În Munții Măcin"], "explicatie": "Brățările au fost găsite în Munții Orăștiei, unde au trăit dacii.", "greu": true },
+        { "enunt": "Cine a scos brățările pe ascuns din pământ?", "corect": "Căutători de comori", "gresite": ["Arheologi de la muzeu", "Soldați romani", "Elevi în excursie"], "explicatie": "Căutătorii de comori le-au scos pe ascuns, dar brățările au fost aduse înapoi în țară.", "greu": true }
+      ]
+    },
+    {
+      "id": "sarmizegetusa-regia",
+      "nume": "Sarmizegetusa Regia",
+      "emoji": "🏰",
+      "categorie": "daci-romani",
+      "din_romania": true,
+      "date": [
+        ["📍 Unde", "Munții Orăștiei, județul Hunedoara"],
+        ["⛰️ Altitudine", "cam 1200 de metri"],
+        ["👑 Ce a fost", "capitala regatului dac"],
+        ["🌍 UNESCO", "din anul 1999"]
+      ],
+      "fapte": [
+        "Sarmizegetusa Regia a fost capitala dacilor, acum cam 2000 de ani.",
+        "Se află sus, în Munții Orăștiei, în județul Hunedoara.",
+        "Aici a domnit regele Decebal, cel mai cunoscut rege al dacilor.",
+        "Dacii au construit aici sanctuare, adică locuri sfinte, cu stâlpi de piatră și de lemn.",
+        "Pe una dintre terase se află un disc mare de piatră, numit „Soarele de andezit”.",
+        "Din 1999, cetățile dacice din Munții Orăștiei fac parte din patrimoniul UNESCO."
+      ],
+      "ghicitoare": "Am fost capitala dacilor, sus în munți. Aici a domnit regele Decebal, iar pe o terasă am un soare de piatră. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce a fost Sarmizegetusa Regia?", "corect": "Capitala dacilor", "gresite": ["Un port la mare", "Un oraș grecesc", "Un castel medieval"], "explicatie": "Sarmizegetusa Regia a fost capitala regatului dac." },
+        { "enunt": "Ce rege dac a domnit aici?", "corect": "Decebal", "gresite": ["Ștefan cel Mare", "Mircea cel Bătrân", "Tutankamon"], "explicatie": "Decebal, cel mai cunoscut rege al dacilor, a domnit la Sarmizegetusa." },
+        { "enunt": "În ce județ se află Sarmizegetusa Regia?", "corect": "Hunedoara", "gresite": ["Constanța", "Iași", "Ilfov"], "explicatie": "Sarmizegetusa Regia se află în Munții Orăștiei, în județul Hunedoara." },
+        { "enunt": "Ce este un sanctuar?", "corect": "Un loc sfânt", "gresite": ["O piață de legume", "Un loc de joacă", "O școală veche"], "explicatie": "Sanctuarele erau locuri sfinte, cu stâlpi de piatră și de lemn." },
+        { "enunt": "Cum se numește discul mare de piatră de aici?", "corect": "Soarele de andezit", "gresite": ["Luna de marmură", "Steaua de granit", "Roata de bronz"], "explicatie": "Discul de piatră de pe terasă se numește „Soarele de andezit”.", "greu": true },
+        { "enunt": "Din ce an sunt cetățile dacice în patrimoniul UNESCO?", "corect": "Din 1999", "gresite": ["Din 1899", "Din 1945", "Din 2020"], "explicatie": "Cetățile dacice din Munții Orăștiei sunt în patrimoniul UNESCO din 1999.", "greu": true }
+      ]
+    },
+    {
+      "id": "columna-lui-traian",
+      "nume": "Columna lui Traian",
+      "emoji": "🏛️",
+      "categorie": "daci-romani",
+      "din_romania": true,
+      "date": [
+        ["📍 Unde", "Roma, Italia"],
+        ["📅 Ridicată în", "anul 113"],
+        ["📏 Înălțime", "aproape 40 de metri, cu soclu"],
+        ["🪨 Material", "marmură albă"],
+        ["🖼️ Personaje sculptate", "cam 2500"]
+      ],
+      "fapte": [
+        "Columna lui Traian este un stâlp uriaș de marmură, ridicat la Roma în anul 113.",
+        "Împăratul roman Traian a pus să fie ridicată după războaiele cu dacii.",
+        "În jurul ei urcă o bandă sculptată, ca o carte cu poze făcută din piatră.",
+        "Pe bandă apar cam 2500 de personaje: daci, romani, cai, corăbii și cetăți.",
+        "Cu tot cu soclu, are aproape 40 de metri, cam cât un bloc cu 12 etaje.",
+        "La Muzeul Național de Istorie din București poți vedea copii exacte ale scenelor de pe ea."
+      ],
+      "ghicitoare": "Sunt un stâlp înalt de marmură, la Roma. Pe mine urcă, în spirală, povestea dacilor și a romanilor, sculptată în piatră. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "În ce oraș se află Columna lui Traian?", "corect": "La Roma", "gresite": ["La București", "La Paris", "La Atena"], "explicatie": "Columna lui Traian a fost ridicată la Roma, în Italia." },
+        { "enunt": "Din ce este făcută Columna?", "corect": "Din marmură", "gresite": ["Din lemn", "Din sticlă", "Din cărămizi"], "explicatie": "Columna este făcută din blocuri de marmură albă." },
+        { "enunt": "Ce poveste spun sculpturile de pe Columnă?", "corect": "Povestea dacilor și romanilor", "gresite": ["Povestea faraonilor egipteni", "Povestea vikingilor din nord", "Povestea cavalerilor medievali"], "explicatie": "Sculpturile arată războaiele dintre daci și romani, ca o carte cu poze." },
+        { "enunt": "Unde poți vedea în România copii ale scenelor de pe Columnă?", "corect": "La un muzeu din București", "gresite": ["La Castelul Bran", "Pe Vârful Omu", "În Delta Dunării"], "explicatie": "Copiile exacte se află la Muzeul Național de Istorie din București." },
+        { "enunt": "În ce an a fost ridicată Columna?", "corect": "În anul 113", "gresite": ["În anul 1859", "În anul 1918", "În anul 1600"], "explicatie": "Columna a fost ridicată la Roma în anul 113.", "greu": true },
+        { "enunt": "Cam câte personaje sunt sculptate pe Columnă?", "corect": "Cam 2500", "gresite": ["Cam 25", "Cam 250 000", "Cam 10"], "explicatie": "Pe banda sculptată apar cam 2500 de personaje.", "greu": true }
+      ]
+    },
+    {
+      "id": "tezaurul-de-la-pietroasele",
+      "nume": "Tezaurul de la Pietroasele",
+      "emoji": "🐔",
+      "categorie": "lumea-antica",
+      "din_romania": true,
+      "date": [
+        ["📅 Vechime", "cam 1600 de ani"],
+        ["🔢 Piese păstrate", "12 piese de aur"],
+        ["📍 Găsit lângă", "satul Pietroasele, județul Buzău"],
+        ["🔎 Descoperit în", "anul 1837"],
+        ["🏛️ Unde e acum", "Muzeul Național de Istorie, București"]
+      ],
+      "fapte": [
+        "Tezaurul a fost găsit în 1837 de niște țărani care scoteau piatră, lângă satul Pietroasele.",
+        "Oamenii i-au spus „Cloșca cu puii de aur”, pentru că piesele le aminteau de o cloșcă cu pui.",
+        "Astăzi s-au mai păstrat 12 piese, toate din aur, unele cu pietre colorate.",
+        "Cea mai cunoscută piesă este o fibulă mare în formă de vultur, un fel de broșă care prindea haina.",
+        "Are cam 1600 de ani, iar mulți cercetători cred că a aparținut unor căpetenii gote.",
+        "În Primul Război Mondial a fost dus la Moscova și s-a întors acasă abia în 1956."
+      ],
+      "ghicitoare": "Sunt o comoară de aur găsită de niște țărani în 1837. Oamenii m-au numit după o găină cu puișorii ei. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Cum i se mai spune Tezaurului de la Pietroasele?", "corect": "Cloșca cu puii de aur", "gresite": ["Rața cu bobocii de aur", "Vulturul cu puii de argint", "Găina cu ouăle de aur"], "explicatie": "Oamenii i-au spus „Cloșca cu puii de aur”, după cum arătau piesele." },
+        { "enunt": "Din ce sunt făcute piesele tezaurului?", "corect": "Din aur", "gresite": ["Din lut", "Din lemn", "Din plastic"], "explicatie": "Toate cele 12 piese păstrate sunt din aur." },
+        { "enunt": "Câte piese s-au păstrat din tezaur?", "corect": "12 piese", "gresite": ["3 piese", "50 de piese", "100 de piese"], "explicatie": "Astăzi s-au mai păstrat 12 piese de aur." },
+        { "enunt": "Cine a găsit tezaurul?", "corect": "Niște țărani din sat", "gresite": ["Niște copii la joacă", "Un pescar pe Dunăre", "Un rege cu oștenii"], "explicatie": "Niște țărani care scoteau piatră au dat peste tezaur în 1837." },
+        { "enunt": "În ce an a fost descoperit tezaurul?", "corect": "În 1837", "gresite": ["În 1937", "În 1737", "În 1987"], "explicatie": "Tezaurul a fost găsit în anul 1837.", "greu": true },
+        { "enunt": "Ce formă are cea mai cunoscută fibulă din tezaur?", "corect": "Formă de vultur", "gresite": ["Formă de pește", "Formă de cal", "Formă de șarpe"], "explicatie": "Fibula mare, un fel de broșă, are formă de vultur.", "greu": true },
+        { "enunt": "În ce oraș a fost dus tezaurul în Primul Război Mondial?", "corect": "La Moscova", "gresite": ["La Paris", "La Roma", "La Londra"], "explicatie": "Tezaurul a fost dus la Moscova și s-a întors acasă abia în 1956.", "greu": true }
+      ]
+    },
+    {
+      "id": "uneltele-arheologului",
+      "nume": "Uneltele arheologului",
+      "emoji": "🖌️",
+      "categorie": "munca-arheologului",
+      "date": [
+        ["🖌️ Pensula", "curăță ușor pământul de pe obiecte"],
+        ["🔺 Mistria", "dă la o parte pământul, strat cu strat"],
+        ["🧺 Sita", "prinde mărgele și semințe mici"],
+        ["📓 Carnețelul", "aici se notează și se desenează tot"],
+        ["⭐ Regula de aur", "un obiect vechi găsit se arată unui adult, nu se ia acasă"]
+      ],
+      "fapte": [
+        "Arheologii sapă încet, strat cu strat, ca și cum ar întoarce paginile unei cărți.",
+        "De obicei, straturile mai adânci sunt mai vechi decât cele de deasupra.",
+        "Mistria este o lopățică mică și ascuțită, cu care pământul se dă la o parte puțin câte puțin.",
+        "Cu pensula, arheologii curăță ușor obiectele, ca să nu le zgârie sau să le spargă.",
+        "Pământul scos trece prin sită, ca să nu se piardă nici cea mai mică mărgea.",
+        "Înainte să scoată un obiect, arheologii notează în carnețel și fotografiază locul exact unde stă."
+      ],
+      "ghicitoare": "Suntem pensula, mistria, sita și carnețelul. Cu noi se sapă încet, strat cu strat, ca să nu se strice nimic. Cine suntem noi?",
+      "intrebari": [
+        { "enunt": "Cum sapă arheologii?", "corect": "Încet, strat cu strat", "gresite": ["Repede, cu buldozerul", "Cu o lopată uriașă", "Noaptea, pe întuneric"], "explicatie": "Arheologii sapă încet, strat cu strat, ca să nu strice nimic." },
+        { "enunt": "La ce folosește pensula arheologului?", "corect": "Curăță ușor obiectele", "gresite": ["Pictează pe pereți", "Sapă gropi adânci", "Taie rădăcinile"], "explicatie": "Pensula curăță ușor pământul, ca obiectele să nu se zgârie." },
+        { "enunt": "De ce trece pământul prin sită?", "corect": "Ca să nu se piardă nimic", "gresite": ["Ca să se facă nisip", "Ca să crească flori", "Ca să fie mai greu"], "explicatie": "Sita prinde și cele mai mici lucruri, precum mărgelele și semințele." },
+        { "enunt": "Ce faci dacă găsești un obiect vechi?", "corect": "Îl arăți unui adult", "gresite": ["Îl iei acasă", "Îl ascunzi bine", "Îl arunci"], "explicatie": "Un obiect vechi se arată unui adult, ca să ajungă la arheologi, nu se ia acasă." },
+        { "enunt": "De obicei, care straturi de pământ sunt mai vechi?", "corect": "Cele mai adânci", "gresite": ["Cele de deasupra", "Cele mai ude", "Cele mai colorate"], "explicatie": "De obicei, cu cât sapi mai adânc, cu atât ajungi la straturi mai vechi.", "greu": true },
+        { "enunt": "Ce este mistria?", "corect": "O lopățică mică și ascuțită", "gresite": ["O perie moale și lungă", "O sită mare și rotundă", "Un caiet mic cu notițe"], "explicatie": "Mistria este o lopățică mică și ascuțită pentru dat pământul la o parte.", "greu": true }
+      ]
+    }
+  ]
+}

@@ -11,6 +11,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    familia pe rând cu „umbra” copilului / online deodată); Mina = săpăm împreună până la comoară (pe rând cu Kooli, care
    cere ajutor când greșește; pe rând cu familia; online deodată); Magazin = familia joc de rol (unul cumpără, celălalt
    vinde, copilul verifică restul primit), Kooli / online = două magazine, aceiași clienți, cine servește corect mai mulți în 3 min.
+1. [x] Muzeul meu: 7 săli noi (Animalele lumii, Lumea plantelor, Arheologia, Spațiul, Roci și cristale, Satul de demult,
+   Invențiile), câte 12 exponate cu fișă, „Știai că…”, întrebări pe vârstă, „Cine sunt eu?” (ghicitori), vitrină, bănuți
+   și câte un abțibild pe sală. Ghizi: Frunzi, Clepsi, Globi, Hori, Sclipi. Cel puțin 3 exponate din România pe sală.
 
 **Urmează (ordinea confirmată)**
 2. [ ] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
@@ -29,8 +32,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
   Muzică 11 — după refacerea cu emoții. Fără lecțiile de sport (Ed. fizică 29): Flavian a spus „fără lecțiile la sport”.
   De confirmat: Joc și mișcare (9) intră tot la sport? Și ce facem cu lecțiile de sport deja făcute (CP–III)?
 - [ ] Vocile lecțiilor fără voce (după reîncărcarea creditelor ElevenLabs, reînnoire 18 ian. 2027).
-- [ ] Muzeul meu: Sala Animalelor (cu sunetele animalelor; are nevoie de credite de voce), apoi Plante, Arheologie,
-  Spațiu, Roci, Satul, Invenții. Dinozaurii: pozele de la Nano Banana.
+- [ ] Muzeul meu, ce mai rămâne: sunetele animalelor (credite de voce), vocea faptelor din sălile noi (credite),
+  pozele dinozaurilor de la Nano Banana.
 - [ ] „Știai că?” cu Sclipi: mai multe lecții și curiozități pe vârste.
 - [x] Clepsi refăcut ca băiat (desen nou, cu mustață): poza fixă și emoțiile.
 
