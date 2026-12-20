@@ -42,7 +42,7 @@ const NUME_MATERII = {
   matematica: 'Matematică', romana: 'Limba română', stiinte: 'Științe', engleza: 'Limba engleză', istorie: 'Istorie',
   geografie: 'Geografie', civica: 'Educație civică', dezvoltare: 'Dezvoltare personală', muzica: 'Muzică', arte: 'Arte vizuale',
   rutiera: 'Educație rutieră', siguranta: 'Siguranță și prim ajutor', financiara: 'Educație financiară', ecologie: 'Educație ecologică',
-  online: 'Siguranță online', cultura: 'Cultură generală', sah: 'Șah', traditii: 'Tradiții românești', sport: 'Sport și olimpism',
+  online: 'Siguranță online', cultura: 'Cultură generală', stiai: 'Știai că?', sah: 'Șah', traditii: 'Tradiții românești', sport: 'Sport și olimpism',
   franceza: 'Limba franceză', germana: 'Limba germană', logica: 'Logică',
 };
 

@@ -26,6 +26,30 @@
   .scena .intrebare { width: 100%; }
   .scena .variante { grid-template-columns: repeat(2, 1fr); }
   .scena .varianta { pointer-events: none; }
+  /* acasă: fiecare atinge varianta (poza) aleasă, apoi îngheață în ea */
+  .acasa-st .scena .intrebare:not(.la-kooli):not(.la-distanta):not(.raspuns-dat) .varianta { pointer-events: auto; }
+  .pad-uri { display: grid; grid-template-columns: repeat(var(--n, 1), minmax(0, 1fr)); gap: 12px; width: 100%; }
+  .pad { display: flex; flex-direction: column; gap: 6px; min-width: 0; background: rgba(255,255,255,.35); border-radius: 18px; padding: 8px; }
+  .pad .cine { align-self: flex-start; color: #fff; border-radius: 999px; padding: 2px 14px; font-weight: 900; font-size: clamp(.9rem, 2.4vmin, 1.3rem); }
+  .pad.left .cine { background: var(--rosu); }
+  .pad.right .cine { background: var(--albastru); }
+  .pad .stare { text-align: center; font-weight: 900; font-size: clamp(1rem, 3vmin, 1.6rem); min-height: 1.3em; }
+  .ingheata { font-size: clamp(3rem, 16vmin, 9rem); font-weight: 900; text-align: center; line-height: 1; animation: tremura .25s infinite alternate; }
+  @keyframes tremura { from { transform: rotate(-1deg); } to { transform: rotate(1deg); } }
+  .tabel-st { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .tabel-st span { background: #fff; border-radius: 14px; padding: 6px 14px; font-weight: 900; font-size: clamp(1rem, 3vmin, 1.5rem); }
+  @media (max-width: 760px) {
+    .pad-uri.fam { grid-template-columns: 1fr; }
+    .pad-uri.fam .pad.right .intrebare .materie, .pad-uri.fam .pad.right .intrebare .enunt, .pad-uri.fam .pad.right .intrebare .vizual,
+    .pad-uri.fam .pad.right .citeste, .pad-uri.fam .pad.right .raporteaza { display: none; }
+    .pad-uri.duo { grid-template-columns: 1fr; }
+    .pad.mica { order: 2; padding: 4px 8px; }
+    .pad.mica .intrebare .materie, .pad.mica .intrebare .enunt, .pad.mica .intrebare .vizual, .pad.mica .citeste, .pad.mica .raporteaza, .pad.mica .explicatie { display: none; }
+    .pad.mica .variante { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 4px; }
+    .pad.mica .varianta { min-height: 30px; font-size: .75rem; padding: 2px 4px; }
+    .poze { gap: 6px; }
+    .poza { padding: 4px 10px; }
+  }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -84,7 +108,41 @@
       'După câteva secunde apare răspunsul corect. Cine a stat în poza bună a câștigat runda!',
       `Jocul are ${RUNDE} runde (sau, pe timp, câte încap). La final, toți elevii prezenți primesc bănuți și XP pentru participare.`,
     ],
+    descriereAcasa: {
+      singur: 'Dansează pe muzică, iar când se oprește: STATUI! Alege poza răspunsului corect și îngheață în ea!',
+      kooli: 'Dansezi cu Kooli pe muzică, iar când se oprește: STATUI! Alegeți poza răspunsului corect și înghețați în ea!',
+      familie: 'Dansați împreună pe muzică, iar când se oprește: STATUI! Fiecare alege poza răspunsului corect și îngheață în ea!',
+      online: 'Dansați fiecare acasă la el, pe aceeași muzică. Când se oprește: STATUI! Alegeți poza răspunsului corect și înghețați în ea!',
+    },
+    reguliAcasa: {
+      singur: [
+        'Ridică-te în picioare! 💚 Cât timp cântă muzica și ecranul e verde, dansează.',
+        '🔴 Când muzica se oprește: STATUI! Apare o întrebare.',
+        `Fiecare variantă are o poză: ${POZE.map(([e, n]) => `${e} ${n}`).join(', ')}.`,
+        'Atinge răspunsul pe care îl crezi corect și îngheață în poza lui până trece numărătoarea!',
+        `Sunt ${RUNDE} runde. Câte răspunsuri corecte strângi?`,
+      ],
+      kooli: [
+        'Ridică-te în picioare! 💚 Cât timp cântă muzica, dansezi (și Kooli dansează!).',
+        '🔴 Când muzica se oprește: STATUI! Apare o întrebare pentru amândoi.',
+        `Fiecare variantă are o poză: ${POZE.map(([e, n]) => `${e} ${n}`).join(', ')}. Atinge răspunsul tău și îngheață în poza lui!`,
+        `După ${RUNDE} runde câștigă cine are mai multe răspunsuri corecte. Kooli mai greșește și el!`,
+      ],
+      familie: [
+        'Ridicați-vă în picioare! 💚 Cât timp cântă muzica, dansați amândoi.',
+        '🔴 Când muzica se oprește: STATUI! Fiecare are variantele lui pe ecran.',
+        `Fiecare variantă are o poză: ${POZE.map(([e, n]) => `${e} ${n}`).join(', ')}. Atinge răspunsul tău și îngheață în poza lui!`,
+        `După ${RUNDE} runde câștigă cine are mai multe răspunsuri corecte.`,
+      ],
+      online: [
+        'Ridică-te în picioare! 💚 Cât timp cântă muzica, dansezi. Prietenul tău dansează și el, acasă la el.',
+        '🔴 Când muzica se oprește: STATUI! Primiți aceeași întrebare.',
+        `Fiecare variantă are o poză: ${POZE.map(([e, n]) => `${e} ${n}`).join(', ')}. Atinge răspunsul tău și îngheață în poza lui!`,
+        `După ${RUNDE} runde câștigă cine are mai multe răspunsuri corecte.`,
+      ],
+    },
     meci(ctx) {
+      if (ctx.acasa) return acasa(ctx);
       const zona = ctx.zona;
       const runda = el('div', { class: 'runda' });
       const scena = el('div', { class: 'scena' });
@@ -148,6 +206,145 @@
       return opresteMuzica;
     },
   });
+
+  // ======================= acasă: singur, cu Kooli, cu familia, online =======================
+  // Telefonul nu vede poza în care ai înghețat, așa că fiecare atinge răspunsul ales, apoi îngheață în poza lui.
+  function acasa(ctx) {
+    const zona = ctx.zona;
+    zona.classList.add('acasa-st');
+    const laturi = ctx.solo ? ['left'] : ['left', 'right'];
+    const duo = !ctx.solo && (ctx.online || ctx.esteBot('right'));
+    const runda = el('div', { class: 'runda' });
+    const scena = el('div', { class: 'scena' });
+    zona.append(runda, scena);
+    const corecte = { left: 0, right: 0 };
+    let jucate = 0;
+    let muzica = null;
+    const opresteMuzica = () => (clearInterval(muzica), (muzica = null));
+    const nume = (s) => ctx.jucator(s).nume;
+    const scoruri = () => (ctx.solo ? { left: corecte.left } : { ...corecte });
+
+    function final() {
+      opresteMuzica();
+      if (ctx.solo) {
+        const c = corecte.left;
+        const titlu = c === RUNDE ? 'Statuie de campion! 🏆' : c >= 6 ? 'Bravo, ai înghețat perfect!' : c >= 3 ? 'Bine! Mai dansăm o dată?' : 'Data viitoare iese!';
+        return ctx.sfarsit({ winner: 'left', scores: scoruri(), titlu, mesaj: `Ai dansat ${RUNDE} runde! 💃`, scorText: `${c} din ${RUNDE} corecte` });
+      }
+      const [l, r] = [corecte.left, corecte.right];
+      ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: `Ați dansat ${RUNDE} runde împreună! 💃🕺` });
+    }
+
+    function dans() {
+      if (jucate >= RUNDE) return final();
+      runda.textContent = `Runda ${jucate + 1} din ${RUNDE}`;
+      zona.className = 'meci comun acasa-st dans';
+      const dansatori = ctx.esteBot('right') ? ['💃', '🤖', '🎶'] : ['💃', '🕺', '🎶'];
+      scena.replaceChildren(
+        el('div', { class: 'dansatori' }, dansatori.map((d) => el('span', {}, d))),
+        el('div', { class: 'strigat' }, ctx.solo ? 'Dansează!' : 'Dansați!'),
+        el('div', { class: 'indicatie' }, ctx.solo ? 'Când se oprește muzica, îngheață!' : 'Când se oprește muzica, înghețați!'),
+      );
+      let k = 0;
+      muzica = ctx.interval(220, () => {
+        const f = MELODIE[k % MELODIE.length];
+        Joc.ton(f, 0, 0.18, 'triangle', 0.16);
+        if (k % 2 === 0) (Joc.sunet.toba(), Joc.ton(f / 4, 0, 0.2, 'sine', 0.22));
+        else Joc.sunet.cinel();
+        k++;
+      });
+      ctx.dupa(5000 + ctx.rand() * 5000, statui); // online: aceeași durată pe ambele telefoane
+    }
+
+    function statui() {
+      opresteMuzica();
+      Joc.sunet.zgarietura();
+      zona.className = 'meci comun acasa-st statui';
+      scena.replaceChildren(el('div', { class: 'strigat' }, '🔴 STATUI!'));
+      ctx.dupa(1400, intrebare);
+    }
+
+    function intrebare() {
+      const ex = ctx.intrebare();
+      const cuPoze = { ...ex, choices: ex.choices.map((c, i) => `${POZE[i][0]} ${c}`) };
+      const raspuns = {};
+      const noduri = {};
+      const stari = {};
+      let gata = false;
+      const cron = el('i');
+      const toti = () => laturi.every((s) => raspuns[s]);
+      const pad = (s) => {
+        const j = ctx.jucator(s);
+        const mica = duo && (ctx.online ? s !== ctx.eu : j.bot);
+        stari[s] = el('div', { class: 'stare' });
+        const p = el('div', { class: `pad ${s} ${mica ? 'mica' : ''}` }, ctx.solo ? null : el('span', { class: 'cine' }, j.bot ? `🤖 ${j.nume}` : j.nume));
+        noduri[s] = ctx.raspunsuri(cuPoze, {
+          side: s,
+          simplu: true,
+          sursa: ex,
+          taste: ctx.solo ? ['1', '2', '3', '4'] : ctx.tasteFor(s),
+          onRaspuns(bine, i) {
+            raspuns[s] = { bine, i };
+            if (bine) corecte[s]++;
+            stari[s].textContent = i < 0 ? '⏰ Timpul a trecut' : ctx.esteLocal(s) ? `🗿 Îngheață: ${POZE[i][0]}!` : '🗿 A ales!';
+            if (toti()) ctx.dupa(400, ingheata);
+          },
+        });
+        p.append(noduri[s], stari[s]);
+        return p;
+      };
+      const pad_uri = el('div', { class: `pad-uri ${ctx.solo ? '' : duo ? 'duo' : 'fam'}`, style: { '--n': laturi.length } }, laturi.map(pad));
+      scena.replaceChildren(
+        el('div', { class: 'indicatie' }, ctx.solo ? '🗿 Alege poza răspunsului corect!' : '🗿 Fiecare alege poza răspunsului corect!'),
+        el('div', { class: 'poze' }, ex.choices.map((_, i) => el('div', { class: 'poza' }, el('b', {}, POZE[i][0]), POZE[i][1]))),
+        el('div', { class: 'cronometru', style: { width: '100%' } }, cron),
+        pad_uri,
+      );
+      cron.style.transform = 'scaleX(1)';
+      void cron.offsetWidth;
+      cron.style.transition = `transform ${ctx.timp(TIMP_STATUIE)}s linear`;
+      cron.style.transform = 'scaleX(0)';
+      // fiecare telefon măsoară timpul doar pentru jucătorii lui; răspunsul prietenului vine de pe telefonul lui
+      ctx.dupa(TIMP_STATUIE * 1000, () => {
+        for (const s of laturi) if (!raspuns[s] && !ctx.laDistanta(s)) noduri[s].expira();
+      }, true);
+      // înghețați câteva secunde în poză, apoi aflați răspunsul corect
+      function ingheata() {
+        if (gata) return;
+        gata = true;
+        cron.style.transition = 'none';
+        zona.className = 'meci comun acasa-st statui';
+        const n = el('div', { class: 'ingheata' }, '🗿 3');
+        scena.replaceChildren(el('div', { class: 'strigat', style: { fontSize: 'clamp(1.6rem, 7vmin, 4rem)' } }, ctx.solo ? 'Nu mișca!' : 'Nu mișcați!'), n);
+        Joc.sunet.tic?.();
+        ctx.dupa(1000, () => ((n.textContent = '🗿 2'), Joc.sunet.tic?.()));
+        ctx.dupa(2000, () => ((n.textContent = '🗿 1'), Joc.sunet.tic?.()));
+        ctx.dupa(3000, arata);
+      }
+      function arata() {
+        zona.className = 'meci comun acasa-st raspuns';
+        const [e, nm] = POZE[ex.correctIndex];
+        const bine = laturi.some((s) => raspuns[s].bine);
+        bine ? Joc.sunet.ok() : Joc.sunet.gresit();
+        const rand = (s) => {
+          const r = raspuns[s];
+          const ce = r.i < 0 ? '⏰' : r.bine ? '✅' : '❌';
+          return el('span', {}, ctx.solo ? `${ce} ${r.bine ? 'Corect, bravo!' : r.i < 0 ? 'Timpul a trecut' : `Ai ales ${POZE[r.i][0]}`}` : `${ce} ${nume(s)}: ${corecte[s]}`);
+        };
+        scena.replaceChildren(
+          el('div', { class: 'strigat', style: { fontSize: 'clamp(1.6rem, 6vmin, 4rem)' } }, `Corect: ${e} ${nm}!`),
+          el('div', { class: 'indicatie' }, ex.choices[ex.correctIndex]),
+          ...(ex.explicatie ? [el('div', { class: 'explicatie' }, '💡 ', ex.explicatie)] : []),
+          el('div', { class: 'tabel-st' }, laturi.map(rand)),
+        );
+        jucate++;
+        ctx.dupa(ex.explicatie ? 5000 : 3800, dans);
+      }
+    }
+
+    dans();
+    return opresteMuzica;
+  }
 })();
 </script>
 </body>

@@ -127,8 +127,9 @@ test('albumul lecțiilor, pe clase, și abțibildurile din jocuri', async () => 
 
     // ---------- jocuri: o singură dată, la prag ----------
     d = (await p('GET', `/copii/${ana.id}/abtibilduri`)).body;
-    assert.ok(d.jocuri.total >= 15 && d.jocuri.total <= 25);
-    assert.equal(d.jocuri.castigate, 0);
+    assert.ok(d.jocuri.total >= 15 && d.jocuri.total <= 35);
+    // singurele câștigate până acum: pragurile de lecții „Știai că?” bifate pe drum mai sus
+    assert.ok(d.jocuri.abtibilduri.filter((x) => x.are).every((x) => x.cheie.startsWith('stiai-lectii')), JSON.stringify(d.jocuri.abtibilduri.filter((x) => x.are).map((x) => x.cheie)));
     assert.ok(d.colectii.pages.length, 'colecțiile tematice rămân');
     run('UPDATE students SET ou_caldura = 9, coins = 100 WHERE id = ?', ana.id);
     r = await p('POST', `/copii/${ana.id}/animale/clocire`, {});
@@ -150,7 +151,7 @@ test('albumul lecțiilor, pe clase, și abțibildurile din jocuri', async () => 
     assert.deepEqual(AC.verificaJocuri(ana.id, ['magazin']), []);
     assert.equal(AC.abtibildJoc(ana.id, 'magazin-10'), null);
     d = (await p('GET', `/copii/${ana.id}/abtibilduri`)).body;
-    assert.deepEqual(d.jocuri.abtibilduri.filter((x) => x.are).map((x) => x.cheie).sort(), ['animal-primul', 'lume-cub', 'magazin-10']);
+    assert.deepEqual(d.jocuri.abtibilduri.filter((x) => x.are && !x.cheie.startsWith('stiai-lectii')).map((x) => x.cheie).sort(), ['animal-primul', 'lume-cub', 'magazin-10']);
     // alt părinte nu vede albumul
     cookie = '';
     await p('POST', '/inscriere', { email: 'altul@ex.ro', password: 'parola123', acord: true });

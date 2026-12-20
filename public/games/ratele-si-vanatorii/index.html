@@ -20,6 +20,27 @@
   .bum { position: absolute; left: 50%; bottom: 20%; transform: translateX(-50%); font-size: clamp(2rem, 8vmin, 4.5rem); animation: apare 1s forwards; }
   .vieti { letter-spacing: 2px; }
   .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
+  /* acasă, singur: doar rața ta, pe tot ecranul */
+  .meci.impartit.singur-acasa { grid-template-columns: 1fr; }
+  .singur-acasa .jumatate.left { border-right: 0; }
+  .singur-acasa .scena { flex-basis: 34%; }
+  /* acasă, pe telefon: jumătatea ta mare, a lui Kooli / a prietenului mică, dedesubt */
+  @media (max-width: 760px) {
+    .meci.impartit.duo-acasa { grid-template-columns: 1fr; grid-template-rows: minmax(0, 2.3fr) minmax(0, 1fr); }
+    .duo-acasa .jumatate { border-right: 0; }
+    .duo-acasa .jumatate.mare { order: 1; }
+    .duo-acasa .jumatate.mica { order: 2; padding: 6px 10px; gap: 4px; border-top: 3px solid #fff; }
+    .jumatate.mica .eticheta { font-size: .95rem; }
+    .jumatate.mica .scena { min-height: 0; flex: 1 1 55%; }
+    .jumatate.mica .vanator, .jumatate.mica .rata, .jumatate.mica .bum { font-size: 2rem; }
+    .jumatate.mica .minge { font-size: 1.3rem; }
+    .jumatate.mica .parte { flex: 0 1 auto; }
+    .jumatate.mica .intrebare { gap: 2px; }
+    .jumatate.mica .intrebare .materie, .jumatate.mica .citeste, .jumatate.mica .raporteaza, .jumatate.mica .explicatie,
+    .jumatate.mica .variante, .jumatate.mica .vizual, .jumatate.mica .revine { display: none; }
+    .jumatate.mica .intrebare .enunt { font-size: .95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .jumatate.mica .mesaj-mare { font-size: 1.3rem; }
+  }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -74,18 +95,70 @@
       'Mingile vin tot mai repede! Fiecare rață are 3 vieți ❤️.',
       'Câștigă cine evită primul 10 mingi sau cine rămâne în joc când celălalt pierde toate viețile.',
     ],
+    descriereAcasa: {
+      singur: 'Vânătorii aruncă mingea spre rața ta. Răspunde corect și rața sare! O ajuți să evite 10 mingi?',
+    },
+    reguliAcasa: {
+      singur: [
+        'Rața ta are 3 vieți ❤️. Vânătorii aruncă mingea spre ea.',
+        'Cât zboară mingea, răspunzi la o întrebare.',
+        'Răspuns corect = rața sare peste minge. Răspuns greșit sau prea târziu = rața e lovită și pierde o viață.',
+        `Ajut-o să evite ${TINTA} mingi!`,
+      ],
+      kooli: [
+        'Tu ai rața ta, Kooli are rața lui. Jucați în același timp.',
+        'Cât zboară mingea, răspunzi la o întrebare. Corect = rața sare peste minge. Greșit sau prea târziu = pierde o viață.',
+        'Kooli răspunde și el la întrebările lui. Uneori mai greșește!',
+        `Câștigă cine evită primul ${TINTA} mingi sau cine rămâne în joc când celălalt pierde toate cele 3 vieți ❤️.`,
+      ],
+      online: [
+        'Fiecare are rața lui, pe telefonul lui. Jucați în același timp.',
+        'Cât zboară mingea, răspunzi la o întrebare. Corect = rața sare peste minge. Greșit sau prea târziu = pierde o viață.',
+        'Pe ecran vezi și rața prietenului tău.',
+        `Câștigă cine evită primul ${TINTA} mingi sau cine rămâne în joc când celălalt pierde toate cele 3 vieți ❤️.`,
+      ],
+    },
     meci(ctx) {
       const stare = {};
-      for (const side of ['left', 'right']) stare[side] = jumatate(side);
-      const scoruri = () => ({ left: stare.left.corecte, right: stare.right.corecte });
+      const laturi = ctx.solo ? ['left'] : ['left', 'right'];
+      // acasă: singur = doar rața ta; cu Kooli / online = jumătatea ta mare, a celuilalt mică (pe telefon)
+      const duo = ctx.acasa && !ctx.solo && (ctx.online || ctx.esteBot('right'));
+      if (ctx.solo) ctx.zona.classList.add('singur-acasa');
+      if (duo) ctx.zona.classList.add('duo-acasa');
+      for (const side of laturi) stare[side] = jumatate(side);
+      const scoruri = () => (ctx.solo ? { left: stare.left.corecte } : { left: stare.left.corecte, right: stare.right.corecte });
       ctx.laTimp = () => {
+        if (ctx.solo) return ctx.sfarsit({ winner: 'left', scores: scoruri(), titlu: 'Bravo!', scorText: `${stare.left.corecte} mingi evitate` });
         const cheie = (s) => s.corecte * 10 + s.vieti;
         const L = cheie(stare.left), R = cheie(stare.right);
         ctx.sfarsit({ winner: L > R ? 'left' : R > L ? 'right' : 'egal', scores: scoruri(), mesaj: `⏰ S-a terminat timpul! Mingi evitate: ${stare.left.corecte} – ${stare.right.corecte}` });
       };
 
+      /** Cum se termină: „zece” = rața lui side a evitat 10 mingi; „prinsa” = rața lui side a pierdut toate viețile. */
+      function rezultat(cum, side, sc) {
+        const j = ctx.jucator(side);
+        if (ctx.solo) {
+          if (cum === 'zece') return { winner: 'left', scores: sc, titlu: 'Rața ta a scăpat! 🦆', mesaj: `Ai evitat ${TINTA} mingi. Bravo!`, scorText: `${sc.left} mingi evitate`, viu: { emoji: '🦆', text: `Mac-mac! M-ai salvat, ${j.nume}!` } };
+          return { winner: 'right', scores: sc, titlu: 'Data viitoare iese!', mesaj: `Rața a fost prinsă, dar a evitat ${sc.left === 1 ? 'o minge' : `${sc.left} mingi`}. Mai încerci? 💪`, scorText: `${sc.left} mingi evitate` };
+        }
+        if (cum === 'zece') return { winner: side, scores: sc, mesaj: `Rața ${Joc.lui(j.nume)} a evitat ${TINTA} mingi! 🦆`, viu: { emoji: '🦆', text: `Mac-mac! M-ai salvat, ${j.nume}!` } };
+        return { winner: side === 'left' ? 'right' : 'left', scores: sc, mesaj: `Rața ${Joc.lui(j.nume)} a fost prinsă de vânători!` };
+      }
+      // online: sfârșitul îl hotărăște telefonul din stânga, după ordinea în care i-au sosit răspunsurile, și îl trimite celuilalt
+      // (pe telefonul din dreapta, jumătatea care a ajuns la capăt doar se oprește și așteaptă)
+      let incheiat = false;
+      function termina(cum, side) {
+        if (incheiat || (ctx.online && ctx.eu !== 'left')) return;
+        incheiat = true;
+        const sc = scoruri();
+        if (ctx.online) ctx.trimite('gata', { cum, side, sc });
+        ctx.sfarsit(rezultat(cum, side, sc));
+      }
+      if (ctx.online && ctx.eu !== 'left') ctx.asculta('gata', (d) => ctx.sfarsit(rezultat(d.cum, d.side, d.sc)));
+
       function jumatate(side) {
         const j = ctx.jucator(side);
+        const mica = duo && (ctx.online ? side !== ctx.eu : j.bot);
         const s = { vieti: VIETI, corecte: 0, runda: 0 };
         const vietiEl = el('span', { class: 'vieti' });
         const evitateEl = el('span');
@@ -96,7 +169,7 @@
         ctx.zona.append(
           el(
             'section',
-            { class: `jumatate ${side}` },
+            { class: [`jumatate ${side}`, j.bot ? 'la-kooli' : j.departe ? 'la-distanta' : '', duo ? (mica ? 'mica' : 'mare') : ''].join(' ').trim() },
             el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), evitateEl, vietiEl),
             scena,
             parte,
@@ -125,6 +198,8 @@
           ctx.sunet.swoosh(); // vânătorul aruncă mingea
           minge.style.left = '50%';
           let gata = false;
+          // (răspunsul prietenului de departe poate fi deja sosit: atunci onRaspuns vine chiar acum, deci pagina se golește înainte)
+          parte.replaceChildren();
           const nod = ctx.raspunsuri(ex, {
             taste: ctx.tasteFor(side),
             onRaspuns(corect) {
@@ -139,9 +214,7 @@
                 minge.style.left = dinStanga ? '105%' : '-5%';
                 minge.style.opacity = '0';
                 deseneaza();
-                if (s.corecte >= TINTA) {
-                  return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Rața ${Joc.lui(j.nume)} a evitat 10 mingi! 🦆`, viu: { emoji: '🦆', text: `Mac-mac! M-ai salvat, ${j.nume}!` } });
-                }
+                if (s.corecte >= TINTA) return termina('zece', side);
                 ctx.dupa(900, arunca);
               } else {
                 s.vieti--;
@@ -155,16 +228,13 @@
                   scena.append(el('div', { class: 'bum' }, '💥'));
                 });
                 deseneaza();
-                if (s.vieti <= 0) {
-                  const alt = side === 'left' ? 'right' : 'left';
-                  return ctx.dupa(900, () => ctx.sfarsit({ winner: alt, scores: scoruri(), mesaj: `Rața ${Joc.lui(j.nume)} a fost prinsă de vânători!` }));
-                }
-                parte.append(el('div', { class: 'mesaj-mare' }, 'Pac! Ai fost lovit! 💥'));
+                if (s.vieti <= 0) return ctx.dupa(900, () => termina('prinsa', side));
+                parte.append(el('div', { class: 'mesaj-mare' }, ctx.esteLocal(side) ? 'Pac! Ai fost lovit! 💥' : 'Pac! 💥'));
                 ctx.dupa(2300, arunca);
               }
             },
           });
-          parte.replaceChildren(nod);
+          parte.prepend(nod);
           ceas = ctx.dupa(t * 1000, () => !gata && nod.expira(), ex);
         }
         deseneaza();

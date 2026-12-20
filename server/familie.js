@@ -14,7 +14,7 @@ const LA = require('./lectii-animate');
 
 LA.incarca(); // clasa pregătitoare: drumul e făcut din lecțiile animate (se citesc o dată, la pornire)
 
-const MATERII = ['matematica', 'romana'];
+const MATERII = ['matematica', 'romana', 'stiai']; // 💡 „Știai că?”: materia curiozităților, cu Sclipi
 const LIMITA_SEC = 10 * 60;
 // PERIOADA DE TEST: conturile gratuite NU au limita de 10 minute pe zi, ca să putem testa aplicația.
 // LA LANSARE (când spunem „gata, publicăm pe live”): PERIOADA_DE_TEST = false. Pe Render se poate și fără
@@ -78,7 +78,8 @@ function limitaSec(studentId, prem) {
 /** Secunde rămase azi (null = fără limită). */
 function ramas(studentId, prem) {
   const lim = limitaSec(studentId, prem);
-  return lim == null ? null : Math.max(0, lim - timpAzi(studentId));
+  // timpul câștigat azi cu întrebări (dacă părintele l-a pornit) se adună la limită
+  return lim == null ? null : Math.max(0, lim + require('./timp-bonus').secAzi(studentId) - timpAzi(studentId));
 }
 
 // ---------- clasa pregătitoare ----------
@@ -139,6 +140,9 @@ function drumCP(s) {
     });
     return { subject: m.subject, nume: m.nume, total, stiute, unitatiGata: unitati.filter((u) => u.gata).length, aici, unitati };
   });
+  // 💡 „Știai că?”: lecții din catalog (cu întrebări), nu animate; la final, după materiile programei
+  const stiai = h.materii.find((m) => m.subject === 'stiai');
+  if (stiai) blocheaza(stiai, d), materii.push(stiai);
   const el = withProgress(s);
   return {
     ...h,
@@ -155,6 +159,35 @@ function drumCP(s) {
   };
 }
 
+/** Lecțiile unei materii, una după alta: blocate până se parcurge cea dinainte (sau le deschide părintele). */
+function blocheaza(m, d) {
+  let deschis = true;
+  let aici = null;
+  let sari = null;
+  const inainte = [];
+  m.unitati.forEach((u, ui) => {
+    for (const [li, l] of u.lectii.entries()) {
+      const r = d.get(l.id);
+      l.parcursa = !!(r?.facuta || r?.sarita || l.stele === 3);
+      l.sarita = !!r?.sarita && !r?.facuta;
+      l.blocata = !deschis && !r?.deblocata;
+      l.deParinte = !deschis && !!r?.deblocata;
+      if (!aici && !l.blocata && !l.parcursa) aici = l.id;
+      // „Sari aici”: doar pe prima unitate care începe cu o lecție blocată
+      if (li === 0 && ui > 0 && l.blocata && !sari) {
+        const lectii = inainte.filter((x) => !x.parcursa).map((x) => x.id);
+        if (lectii.length) {
+          sari = ui;
+          u.sari = { lectii };
+        }
+      }
+      inainte.push(l);
+      deschis = l.parcursa;
+    }
+  });
+  m.aici = aici;
+}
+
 /** Drumul copilului: harta (doar materiile aplicației), cu lecțiile blocate / deschise / parcurse. */
 function drumCopil(s, grade = gradeOf(s)) {
   if (grade === 0) return drumCP(s);
@@ -162,33 +195,7 @@ function drumCopil(s, grade = gradeOf(s)) {
   const h = hartaElev(s, grade); // altă clasă decât a copilului: albumul claselor trecute
   const d = new Map(all('SELECT * FROM drum WHERE student_id = ?', s.id).map((r) => [r.lesson, r]));
   h.materii = h.materii.filter((m) => MATERII.includes(m.subject));
-  for (const m of h.materii) {
-    let deschis = true;
-    let aici = null;
-    let sari = null;
-    const inainte = [];
-    m.unitati.forEach((u, ui) => {
-      for (const [li, l] of u.lectii.entries()) {
-        const r = d.get(l.id);
-        l.parcursa = !!(r?.facuta || r?.sarita || l.stele === 3);
-        l.sarita = !!r?.sarita && !r?.facuta;
-        l.blocata = !deschis && !r?.deblocata;
-        l.deParinte = !deschis && !!r?.deblocata;
-        if (!aici && !l.blocata && !l.parcursa) aici = l.id;
-        // „Sari aici”: doar pe prima unitate care începe cu o lecție blocată
-        if (li === 0 && ui > 0 && l.blocata && !sari) {
-          const lectii = inainte.filter((x) => !x.parcursa).map((x) => x.id);
-          if (lectii.length) {
-            sari = ui;
-            u.sari = { lectii };
-          }
-        }
-        inainte.push(l);
-        deschis = l.parcursa;
-      }
-    });
-    m.aici = aici;
-  }
+  for (const m of h.materii) blocheaza(m, d);
   const el = withProgress(s);
   return {
     ...h,
@@ -266,7 +273,18 @@ function unesteCopii(din, spre) {
     run('UPDATE notificari SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     require('./recap-familie'); // tabelele recapitulării (se creează la prima folosire)
     require('./album-copil'); // tabelele albumului (abțibildurile lecțiilor văzute și cele din jocuri)
-    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi', 'album_lectii', 'album_animate', 'abtibilduri_joc']) {
+    require('./timp-bonus');
+    require('./test-saptamana');
+    require('./povesti-copil');
+    require('./cufar');
+    require('./test-unitate');
+    require('./harta-mea');
+    require('./stiai');
+    require('./muzeu');
+    run('UPDATE timp_bonus SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    run('UPDATE test_saptamana SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    run('UPDATE test_unitate SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    for (const t of ['drum', 'timp_zi', 'zile_active', 'daily', 'fise_familie', 'animata_nivel', 'recap_familie', 'recap_familie_zi', 'album_lectii', 'album_animate', 'abtibilduri_joc', 'trofee_saptamana', 'povesti_copil', 'povesti_zi', 'scriem_copil', 'cufar_jocuri', 'unitati_copil', 'recomandare_parinte', 'stiai_zi', 'muzeu_exponate']) {
       run(`UPDATE OR IGNORE ${t} SET student_id = ? WHERE student_id = ?`, spre.id, din.id);
       run(`DELETE FROM ${t} WHERE student_id = ?`, din.id);
     }
@@ -277,6 +295,8 @@ function unesteCopii(din, spre) {
     run('DELETE FROM student_stickers WHERE student_id = ?', din.id);
     run('UPDATE sticker_events SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE game_results SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    require('./joc-online'); // jocurile clasei jucate acasă
+    run('UPDATE jocuri_acasa SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE stele_copil SET student_id = ? WHERE student_id = ?', spre.id, din.id); // steluțele și Promisiunea merg cu copilul
     run('UPDATE promisiuni SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', din.xp, din.coins, spre.id);

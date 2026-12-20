@@ -62,6 +62,10 @@ export function avatarSVG({ gender = 'M', level = 1, tinuta } = {}) {
 
   // Efecte în spate
   if (T.efect === 'aura-curcubeu') ['#ef4444', '#f59e0b', '#22c55e', '#3b82f6', '#a855f7'].forEach((c, i) => parts.push(`<circle cx="60" cy="72" r="${58 - i * 5}" fill="none" stroke="${c}" stroke-width="4" opacity=".45"/>`));
+  if (T.efect === 'aura-campion') {
+    for (let k = 0; k < 12; k++) parts.push(`<path d="M60 72 L${60 + 64 * Math.cos((k * Math.PI) / 6 - 0.13)} ${72 + 64 * Math.sin((k * Math.PI) / 6 - 0.13)} L${60 + 64 * Math.cos((k * Math.PI) / 6 + 0.13)} ${72 + 64 * Math.sin((k * Math.PI) / 6 + 0.13)} Z" fill="#fde68a" opacity=".55"/>`);
+    parts.push(`<circle cx="60" cy="72" r="56" fill="none" stroke="#f5b82e" stroke-width="4" opacity=".7"/><circle cx="60" cy="72" r="48" fill="none" stroke="#fde68a" stroke-width="2" opacity=".8"/>`);
+  }
   if (T.efect === 'flacari') {
     for (const [x, hgt] of [[16, 46], [30, 60], [90, 60], [104, 46], [60, 24]]) parts.push(`<path d="M${x - 10} 140 Q${x - 12} ${140 - hgt * 0.6} ${x} ${140 - hgt} Q${x + 12} ${140 - hgt * 0.6} ${x + 10} 140 Z" fill="url(#${id}fl)" opacity=".85"/>`);
   }
@@ -70,6 +74,12 @@ export function avatarSVG({ gender = 'M', level = 1, tinuta } = {}) {
   if (T.spate === 'mantie-rosie' || T.spate === 'mantie-albastra') {
     const c = T.spate === 'mantie-rosie' ? ['#d93a32', '#a3221b'] : ['#3b6fd6', '#1f4aa0'];
     parts.push(`<path d="M40 82 L80 82 L100 132 Q60 142 20 132 Z" fill="${c[0]}"/><path d="M60 84 L60 138" stroke="${c[1]}" stroke-width="2" opacity=".5"/>`);
+  }
+  if (T.spate === 'mantie-aurie') parts.push(`<path d="M38 82 L82 82 L104 134 Q60 144 16 134 Z" fill="url(#${id}gold)" stroke="#c47a00" stroke-width="1.5"/><path d="M16 134 Q60 144 104 134" fill="none" stroke="#b91c1c" stroke-width="3"/>${star(30, 122, 4, '#fff7cc')}${star(90, 122, 4, '#fff7cc')}`);
+  if (T.spate === 'aripi-aurii') {
+    const w = 'M42 90 C18 60 -2 70 4 100 C12 94 18 98 22 104 C16 110 26 118 42 106 Z';
+    parts.push(`<path d="${w}" fill="url(#${id}gold)" stroke="#c47a00" stroke-width="1.5"/>`, `<path d="${w}" transform="translate(120 0) scale(-1 1)" fill="url(#${id}gold)" stroke="#c47a00" stroke-width="1.5"/>`);
+    parts.push(`<path d="M36 88 C24 76 14 78 12 90 M34 96 C24 90 16 94 14 100" fill="none" stroke="#fff7cc" stroke-width="1.5" opacity=".8"/><path d="M84 88 C96 76 106 78 108 90 M86 96 C96 90 104 94 106 100" fill="none" stroke="#fff7cc" stroke-width="1.5" opacity=".8"/>`);
   }
   if (T.spate === 'aripi-fluture') {
     for (const sx of [1, -1]) {
@@ -188,6 +198,19 @@ export function avatarSVG({ gender = 'M', level = 1, tinuta } = {}) {
   if (cap === 'palarie-pirat') parts.push(`<path d="M20 34 Q60 46 100 34 Q92 6 60 4 Q28 6 20 34 Z" fill="#1f2937"/><path d="M20 34 Q60 46 100 34" fill="none" stroke="#f5b82e" stroke-width="3"/><circle cx="60" cy="20" r="6" fill="#fff"/><path d="M56 30 L64 34 M64 30 L56 34" stroke="#fff" stroke-width="2"/>`);
   if (cap === 'palarie-vrajitor') parts.push(`<path d="M36 32 L66 0 L84 32 Z" fill="#6d28d9"/><ellipse cx="60" cy="32" rx="36" ry="7" fill="#5b21b6"/><rect x="38" y="25" width="44" height="5" fill="#f5b82e"/>${star(62, 14, 5, '#fde68a')}${star(72, 22, 3, '#fde68a')}`);
   if (cap === 'coroana') parts.push(`<path d="M38 26 L42 6 L51 18 L60 2 L69 18 L78 6 L82 26 Z" fill="url(#${id}gold)" stroke="#c47a00" stroke-width="1.2"/><circle cx="60" cy="18" r="3" fill="#e0524a"/><circle cx="48" cy="21" r="2.2" fill="#3b74d6"/><circle cx="72" cy="21" r="2.2" fill="#2fa36b"/>`);
+  if (cap === 'cununa-lauri') {
+    const frunze = [];
+    for (let k = 0; k < 7; k++) {
+      const a = Math.PI + (k / 6) * Math.PI * 0.42; // partea stângă a frunții
+      for (const sx of [1, -1]) {
+        const x = 60 + sx * 34 * Math.cos(a);
+        const y = 34 + 22 * Math.sin(a);
+        const rot = sx * ((a * 180) / Math.PI - 180) + (sx === 1 ? -60 : 60);
+        frunze.push(`<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="7" ry="3.4" fill="${k % 2 ? '#2f9e44' : '#40c057'}" stroke="#1b5e20" stroke-width=".8" transform="rotate(${rot.toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`);
+      }
+    }
+    parts.push(`<path d="M26 36 Q60 4 94 36" fill="none" stroke="#c47a00" stroke-width="2.5"/>${frunze.join('')}<circle cx="60" cy="13" r="3.5" fill="url(#${id}gold)" stroke="#c47a00"/>`);
+  }
   if (cap === 'casca-cosmonaut') parts.push(`<circle cx="60" cy="50" r="40" fill="#bfe3ff" fill-opacity=".28" stroke="#e5e7eb" stroke-width="5"/><path d="M34 30 Q44 18 58 16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/><rect x="40" y="84" width="40" height="7" rx="3" fill="#cbd5e1"/>`);
   // uniformele din „De-a meseriile”
   if (cap === 'boneta-doctor') parts.push(`<path d="M29 43 C28 12 92 12 91 43 Z" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/><rect x="28" y="38" width="64" height="8" rx="4" fill="#e2e8f0"/><rect x="56" y="18" width="8" height="18" rx="1.5" fill="#e11d48"/><rect x="51" y="23" width="18" height="8" rx="1.5" fill="#e11d48"/>`);
@@ -241,6 +264,7 @@ export function avatarSVG({ gender = 'M', level = 1, tinuta } = {}) {
   // Efecte în față
   if (T.efect === 'sclipiri') parts.push(star(14, 30, 6, '#ffd45c'), star(106, 24, 5, '#ffd45c'), star(104, 112, 4, '#ffd45c'), star(16, 116, 4, '#ffd45c'), star(10, 74, 3, '#fff1a8'), star(110, 70, 3, '#fff1a8'));
   if (T.efect === 'inimioare') parts.push(heart(14, 30, 6, '#f43f5e'), heart(106, 26, 5, '#ec4899'), heart(106, 108, 5, '#f43f5e'), heart(14, 112, 4, '#ec4899'));
+  if (T.efect === 'stele-campion') parts.push(star(12, 28, 8, '#f5b82e'), star(108, 24, 7, '#f5b82e'), star(108, 110, 6, '#f5b82e'), star(12, 114, 6, '#f5b82e'), star(8, 70, 4, '#fde68a'), star(112, 66, 4, '#fde68a'), star(60, 4, 4, '#fde68a'));
   if (T.efect === 'note') parts.push(`<text x="6" y="36" font-size="18" fill="#6366f1">♪</text><text x="98" y="30" font-size="16" fill="#ec4899">♫</text><text x="100" y="116" font-size="14" fill="#14b8a6">♪</text><text x="8" y="118" font-size="14" fill="#f59e0b">♫</text>`);
 
   // Sclipiri (Legendă)

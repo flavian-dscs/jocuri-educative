@@ -30,6 +30,7 @@ const NUME = {
   istorie: ['🏰', 'Istorie'],
   geografie: ['🗺️', 'Geografie'],
   civica: ['🤝', 'Educație civică'],
+  stiai: ['💡', 'Știai că? (cine știe mai multe)'],
 };
 // la pregătitoare „științele” sunt explorarea mediului
 const numeLa = (materie, clasa) => (clasa === 0 && materie === 'stiinte' ? ['🌍', 'Explorarea mediului'] : NUME[materie]);
@@ -37,11 +38,11 @@ const numeLa = (materie, clasa) => (clasa === 0 && materie === 'stiinte' ? ['�
 /** Domeniile din care se pot pune întrebări la clasa dată (doar cele care au exerciții). */
 function domenii(clasa) {
   let are;
+  const C = require('./catalog').catalog();
   if (clasa === 0) are = new Set(require('./cp-exercitii').exercitiiCP().map((x) => x.materie));
-  else {
-    const C = require('./catalog').catalog();
-    are = new Set([...C.lectii.values()].filter((l) => l.grade === clasa).map((l) => l.subject));
-  }
+  else are = new Set([...C.lectii.values()].filter((l) => l.grade === clasa).map((l) => l.subject));
+  // 💡 „Știai că?” (și la pregătitoare, din catalog)
+  if ([...C.lectii.values()].some((l) => l.grade === clasa && l.subject === 'stiai')) are.add('stiai');
   const lista = Object.keys(NUME).filter((k) => k !== 'amestec' && are.has(k));
   return ['amestec', ...lista].map((id) => ({ id, icon: numeLa(id, clasa)[0], nume: numeLa(id, clasa)[1] }));
 }
@@ -53,7 +54,7 @@ function intrebari(clasa, materie, seed, N = DUEL_N) {
   const materii = materie === 'amestec' ? domenii(clasa).map((d) => d.id).filter((x) => x !== 'amestec') : [materie];
   const out = [];
   const vazute = new Set();
-  if (clasa === 0) {
+  if (clasa === 0 && !(materii.length === 1 && materii[0] === 'stiai')) {
     const pool = require('./cp-exercitii').exercitiiCP().filter((q) => materii.includes(q.materie));
     for (const q of amesteca(pool, r)) {
       if (out.length >= N) break;

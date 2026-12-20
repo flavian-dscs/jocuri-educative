@@ -18,6 +18,8 @@ const { className } = require('../domain');
 const Pr = require('../promisiune');
 const LA = require('../lectii-animate');
 const SC = require('../setari-copil');
+const TB = require('../timp-bonus');
+const TS = require('../test-saptamana');
 
 const COOKIE = 'je_familie';
 const ZILE_SESIUNE = 60;
@@ -259,6 +261,7 @@ function copilOut(s) {
     promisiune: Pr.stare(s.id),
     kooli: require('../kooli').profil(s.id),
     setari: SC.pentru(s.id, F.gradeOf(s)),
+    timp_bonus: TB.stare(s.id),
   };
 }
 router.get('/eu', (req, res) => {
@@ -323,7 +326,8 @@ router.get('/copii/:id/drum', async (req, res) => {
         // complet: lecția are și varianta Completă (copilul alege); nivel: cel mai mare terminat (1 / 2)
         if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id), complet: LA.areComplet(a.id), nivel: niveluri.get(a.id) || 0 };
       }
-  res.json({ ...d, promisiune: Pr.stare(s.id), saptamana: F.tintaSaptamana(s.id) });
+  require('../test-unitate').peDrum(s, d); // 🎓 testul de la finalul fiecărei unități
+  res.json({ ...d, promisiune: Pr.stare(s.id), saptamana: F.tintaSaptamana(s.id), exerseaza: require('../harta-mea').pentruCopil(s, d), stiai: require('../stiai').azi(s) });
 });
 
 router.post('/copii/:id/lectie/:lesson/start', (req, res) => {
@@ -441,7 +445,7 @@ router.get('/copii/:id/desene', (req, res) => res.json({ desene: require('./dese
 router.get('/copii/:id/setari', (req, res) => {
   const p = zonaParinte(req);
   const s = copilul(req, p);
-  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, premium: F.premium(p.id) });
+  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, premium: F.premium(p.id), bonus: { ...TB.setari(s.id), praguri: TB.PRAGURI, minute_opt: TB.MINUTE, seturi_opt: TB.SETURI, istoric: TB.istoric(s.id) } });
 });
 router.put('/copii/:id/setari', (req, res) => {
   const p = zonaParinte(req);
@@ -453,8 +457,53 @@ router.put('/copii/:id/setari', (req, res) => {
     if (n === 0 || n * 60 > F.LIMITA_SEC) throw new HttpError(402, 'Mai mult timp pe zi e disponibil cu Premium.');
   }
   SC.salveaza(s.id, b);
-  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id) });
+  const bonus = TB.salveaza(s.id, b);
+  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), bonus });
 });
+// ---------- timp câștigat cu întrebări (pornit de părinte) ----------
+router.get('/copii/:id/timp-bonus', (req, res) => {
+  const s = copilul(req);
+  res.json({ ...TB.stare(s.id), ramas: F.ramas(s.id) });
+});
+router.post('/copii/:id/timp-bonus', (req, res) => res.json(TB.porneste(copilul(req))));
+// ---------- Marea provocare a săptămânii (testul de recapitulare) ----------
+router.get('/copii/:id/marea-provocare', (req, res) => res.json(TS.stare(copilul(req))));
+router.post('/copii/:id/marea-provocare', (req, res) => {
+  const s = copilul(req);
+  if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  res.json(TS.porneste(s));
+});
+router.post('/copii/:id/marea-provocare/:tid', (req, res) => res.json(TS.raspunde(copilul(req), req.params.tid, req.body?.raspunsuri)));
+// ---------- 🎓 Testul unității: 10 întrebări după ultima lecție a unității, cu calificativ și diplomă ----------
+router.post('/copii/:id/test-unitate', (req, res) => res.json(require('../test-unitate').porneste(copilul(req), String(req.body?.materie || ''), String(req.body?.unitate || ''))));
+router.post('/copii/:id/test-unitate/:tid', (req, res) => res.json(require('../test-unitate').raspunde(copilul(req), req.params.tid, req.body?.raspunsuri)));
+router.get('/copii/:id/diploma-unitate/:did', (req, res) => res.json(require('../test-unitate').diploma(copilul(req), req.params.did)));
+// ---------- 🧭 Harta mea (părintele): unitățile colorate și „Exersează asta” ----------
+router.get('/copii/:id/harta-mea', (req, res) => res.json(require('../harta-mea').harta(copilul(req, zonaParinte(req)))));
+router.post('/copii/:id/exerseaza', (req, res) => {
+  const s = copilul(req, zonaParinte(req));
+  res.json(require('../harta-mea').exerseaza(s, String(req.body?.materie || ''), String(req.body?.unitate || '')));
+});
+// ---------- 🏛️ Muzeul meu: sălile, vitrina copilului, exponatele vizitate ----------
+router.get('/copii/:id/muzeu', (req, res) => res.json(require('../muzeu').stare(copilul(req))));
+router.post('/copii/:id/muzeu/:sala/:exponat', (req, res) => res.json(require('../muzeu').gata(copilul(req), req.params.sala, req.params.exponat, req.body || {})));
+// ---------- 💡 „Știai că?” al zilei (Sclipi) ----------
+router.get('/copii/:id/stiai-azi', (req, res) => res.json({ fapt: require('../stiai').azi(copilul(req)) }));
+router.post('/copii/:id/stiai-azi', (req, res) => {
+  const f = require('../stiai').raspunde(copilul(req), String(req.body?.raspuns || ''));
+  if (!f) throw new HttpError(400, 'Răspunsul nu e valid.');
+  res.json({ fapt: f });
+});
+router.get('/copii/:id/trofee', (req, res) => res.json(TS.vitrina(copilul(req).id)));
+// poveștile citite acasă: steluțe, bănuți pentru steluțele noi; poveștile de noapte bună doar se țin minte
+router.get('/copii/:id/povesti', (req, res) => res.json(require('../povesti-copil').stare(copilul(req))));
+router.post('/copii/:id/povesti', (req, res) => res.json(require('../povesti-copil').citita(copilul(req), req.body)));
+// 🗝️ Cufărul cu jocuri: ce e deschis, descoperirile, jocurile alese cu chei
+router.get('/copii/:id/cufar', (req, res) => res.json(require('../cufar').stare(copilul(req))));
+router.post('/copii/:id/cufar/deschide', (req, res) => res.json(require('../cufar').deschide(copilul(req), String(req.body?.joc || ''))));
+router.post('/copii/:id/cufar/vazut', (req, res) => res.json(require('../cufar').vazut(copilul(req))));
+router.post('/copii/:id/scriem', (req, res) => res.json(require('../povesti-copil').scris(copilul(req), req.body)));
+router.post('/copii/:id/timp-bonus/:sid', (req, res) => res.json(TB.raspunde(copilul(req), req.params.sid, req.body?.raspunsuri)));
 // ---------- Kooli: turul de la prima intrare, „știi să citești?”, salutul pe nume ----------
 router.post('/copii/:id/kooli', (req, res) => {
   const s = copilul(req);
@@ -464,7 +513,7 @@ router.post('/copii/:id/kooli', (req, res) => {
   res.json({ kooli: require('../kooli').salveaza(s.id, { intro: b.intro === true, citeste, cuvinte_min: cuvinte, voce: b.voce }) });
 });
 // vocea lui Kooli (cea aleasă de copil; ?v=M|F ca să le asculte pe amândouă la alegere)
-const voceaCeruta = (req, s) => (req.query.v === 'M' || req.query.v === 'F' ? req.query.v : require('../kooli').voceCopil(s.id, s.gender));
+const voceaCeruta = (req, s) => (['M', 'F', 'P', 'B'].includes(req.query.v) ? req.query.v : require('../kooli').voceCopil(s.id, s.gender));
 const trimiteMp3 = (res, mp3, mesaj) => {
   if (!mp3) return res.status(404).json({ error: mesaj });
   res.set('Cache-Control', 'private, max-age=2592000');
@@ -576,7 +625,14 @@ router.post('/copii/:id/promisiune/anuleaza', (req, res) => {
 });
 router.get('/copii/:id/raport', (req, res) => {
   const p = zonaParinte(req);
-  res.json(Pr.raport(copilul(req, p), String(req.query.de || '')));
+  const s = copilul(req, p);
+  const r = Pr.raport(s, String(req.query.de || ''));
+  // Marea provocare a săptămânii și minutele câștigate cu întrebări, în săptămâna raportului
+  const prov = TS.pentruParinte(s.id, 60).find((x) => x.saptamana === r.de) || null;
+  const bonus = one('SELECT COUNT(*) AS seturi, COALESCE(SUM(trecut), 0) AS castigate, COALESCE(SUM(sec), 0) / 60 AS minute FROM timp_bonus WHERE student_id = ? AND zi BETWEEN ? AND ? AND corecte IS NOT NULL', s.id, r.de, r.pana);
+  const povesti = require('../povesti-copil').pentruParinte(s.id, r.de, r.pana);
+  const unitati = require('../test-unitate').pentruParinte(s.id).filter((x) => x.la.slice(0, 10) >= r.de && x.la.slice(0, 10) <= r.pana);
+  res.json({ ...r, provocare: prov, timp_bonus: bonus.seturi ? bonus : null, povesti: povesti.citite ? povesti : null, unitati: unitati.length ? unitati : null });
 });
 
 // ---------- lecțiile animate, acasă (pagina /lectie-animata.html?copil=…) ----------
@@ -749,6 +805,26 @@ router.post('/copii/:id/duel-live/:did/raspuns', (req, res) => {
   const ales = Number(req.body?.ales);
   res.json(DL.raspunde(copilul(req), Number(req.params.did), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
 });
+// jocurile clasei acasă: catalogul (cu modurile fiecăruia), rezultatele, jocul ONLINE cu un prieten
+const JO = require('../joc-online');
+router.get('/jocuri-clasice', (req, res) => {
+  const { GAMES } = require('../games');
+  res.json({ jocuri: GAMES.filter((g) => g.acasa?.length).map((g) => ({ id: g.id, titlu: g.title, icon: g.icon, descriere: g.description, moduri: g.acasa, materii: g.materiiAcasa || null, url: g.urlAcasa })) });
+});
+router.post('/copii/:id/joc-clasic/rezultat', (req, res) => res.json(JO.rezultatAcasa(copilul(req), req.body || {})));
+router.get('/copii/:id/joc-online', (req, res) => res.json(JO.pentruCopil(copilul(req))));
+router.post('/copii/:id/joc-online', (req, res) => res.status(201).json(JO.invita(copilul(req), Number(req.body?.spre), String(req.body?.joc || ''))));
+router.get('/copii/:id/joc-online/:jid', (req, res) => res.json(JO.stare(copilul(req), Number(req.params.jid))));
+router.post('/copii/:id/joc-online/:jid/accept', (req, res) => res.json(JO.accepta(copilul(req), Number(req.params.jid))));
+router.post('/copii/:id/joc-online/:jid/refuz', (req, res) => res.json(JO.refuza(copilul(req), Number(req.params.jid))));
+router.post('/copii/:id/joc-online/:jid/ev', (req, res) => res.json(JO.trimite(copilul(req), Number(req.params.jid), req.body?.date)));
+router.get('/copii/:id/joc-online/:jid/ev', async (req, res) => {
+  const s = copilul(req);
+  res.json(await JO.evenimente(s, Number(req.params.jid), req.query.dupa, { asteapta: req.query.asteapta !== '0', req }));
+});
+router.post('/copii/:id/joc-online/:jid/rezultat', (req, res) => res.json(JO.rezultat(copilul(req), Number(req.params.jid), req.body || {})));
+router.post('/copii/:id/joc-online/:jid/revansa', (req, res) => res.json(JO.redeschide(copilul(req), Number(req.params.jid))));
+router.post('/copii/:id/joc-online/:jid/iesire', (req, res) => res.json(JO.iese(copilul(req), Number(req.params.jid))));
 router.get('/prieteni', (req, res) => {
   const p = zonaParinte(req);
   res.json({ copii: C.pentruParinte(p.id) });

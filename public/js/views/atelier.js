@@ -78,6 +78,8 @@ export async function atelierPagina({ params }) {
           } }, '✖ Închide'))),
       colturi,
     );
+    // un elev ales într-un colț nu mai poate fi ales în celelalte (listele deja deschise se actualizează)
+    const reimprospateazaNume = () => scena.querySelectorAll('.at-nume-btn[data-elev]').forEach((b) => (b.disabled = ocupati.has(Number(b.dataset.elev))));
     for (let i = 0; i < cati; i++) colturi.append(colt(i));
     atingeriSimultane(scena);
     pagina.append(scena);
@@ -98,14 +100,20 @@ export async function atelierPagina({ params }) {
         el.replaceChildren(
           h('h2', { class: 'at-titlu' }, 'Cine pictează aici?'),
           h('div', { class: 'at-nume' },
-            elevi.map((s) => h('button', { class: 'at-nume-btn', disabled: ocupati.has(s.id), onclick: () => ((elev = s), ocupati.add(s.id), alegeDesen()) }, numeElev(s))),
+            elevi.map((s) => h('button', { class: 'at-nume-btn', 'data-elev': s.id, disabled: ocupati.has(s.id), onclick: () => {
+              if (ocupati.has(s.id)) return; // l-a ales deja alt colț
+              elev = s;
+              ocupati.add(s.id);
+              reimprospateazaNume();
+              alegeDesen();
+            } }, numeElev(s))),
             h('button', { class: 'at-nume-btn fara', onclick: () => ((elev = null), alegeDesen()) }, '🙂 Fără nume (nu se salvează)')),
         );
       }
       function alegeDesen() {
         el.replaceChildren(
           h('div', { class: 'at-sus' },
-            h('button', { class: 'btn btn-sm', onclick: () => (elev && ocupati.delete(elev.id), (neplecata = null), alegeNume()) }, '←'),
+            h('button', { class: 'btn btn-sm', onclick: () => (elev && ocupati.delete(elev.id), (neplecata = null), alegeNume(), reimprospateazaNume()) }, '←'),
             h('h2', { class: 'at-titlu' }, elev ? `${numeElev(elev)}, ce pictezi?` : 'Ce pictezi?')),
           h('div', { class: 'at-desene' },
             [...A.inOrdine(), FOAIE].map((x) => h('button', { class: `at-desen-btn ${sezon.has(x) ? 'sezon' : ''}`, onclick: () => picteaza(x) }, A.miniatura(x, { marime: 140 }), h('span', {}, `${x.icon} ${x.nume}`), sezon.has(x) ? h('span', { class: 'at-acum' }, '✨ Acum') : null))),
@@ -182,6 +190,7 @@ export async function atelierPagina({ params }) {
               neplecata = null;
               if (elev) ocupati.delete(elev.id);
               alegeNume();
+              reimprospateazaNume();
             } }, '🎨 Urmează alt copil'))),
         );
         if (!elev) return;

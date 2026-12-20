@@ -4,7 +4,7 @@ const { all, run } = require('./db');
 const { SUBJECTS } = require('./questions');
 
 const MATERII = [...Object.keys(SUBJECTS), 'logica'];
-const LECTIE = /^[1-4]-[a-z]+-[a-z0-9-]{1,60}$/;
+const LECTIE = /^[0-4]-[a-z]+-[a-z0-9-]{1,60}$/;
 const text = (v, max) => (v == null ? '' : String(v)).replace(/\s+/g, ' ').trim().slice(0, max);
 
 /** Exercițiul greșit, păstrat ca să poată reveni (doar câmpurile de care are nevoie un joc). */

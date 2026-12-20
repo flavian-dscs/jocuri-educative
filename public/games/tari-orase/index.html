@@ -17,6 +17,26 @@
   .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
   .stop { position: absolute; top: 0; left: 0; right: 0; text-align: center; font-size: clamp(1.6rem, 6vmin, 3.6rem); font-weight: 900; color: var(--rosu); background: rgba(255,255,255,.85); z-index: 3; border-radius: 16px; pointer-events: none; padding: 4px; }
   .gata-mesaj { text-align: center; font-size: clamp(1.2rem, 4vmin, 2.4rem); font-weight: 900; }
+  .gata-mesaj .astept { font-size: .55em; color: var(--muted); margin-top: 6px; }
+  .gata-mesaj.scrie { color: var(--muted); font-size: clamp(1rem, 3vmin, 1.8rem); }
+  /* acasă: singur = o singură jumătate, pe tot ecranul; cu Kooli / online = jumătatea celuilalt mai mică */
+  .meci.impartit.singur { grid-template-columns: minmax(0, 1fr); }
+  .meci.impartit.singur > .jumatate.left { border-right: 0; }
+  .meci.impartit.singur .sus, .meci.impartit.singur .parte { max-width: 900px; width: 100%; align-self: center; }
+  .meci.impartit.oglinda.eu-left { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .meci.impartit.oglinda.eu-right { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  @media (max-width: 700px) {
+    .meci.impartit.oglinda.eu-left, .meci.impartit.oglinda.eu-right { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+    .meci.impartit.oglinda > .jumatate.departe { order: -1; padding: 6px 10px; gap: 4px; border-right: 0; border-bottom: 3px solid #fff; }
+    .meci.impartit.oglinda > .jumatate.left:not(.departe) { border-right: 0; }
+    .jumatate.departe .eticheta { font-size: .95rem; }
+    .jumatate.departe .litera-mare { display: none; }
+    .jumatate.departe .categorii span { font-size: .75rem; }
+    .jumatate.departe .parte { flex: 0 0 auto; }
+    .jumatate.departe .intrebare > :not(.cine-raspunde), .jumatate.departe .gata-mesaj > div { display: none; }
+    .jumatate.departe .gata-mesaj { font-size: 1rem; }
+    .jumatate.departe .stop { display: none; }
+  }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -70,6 +90,9 @@
   const TIMP_STOP = 6;
   const PUNCTE = 10;
   const BONUS_STOP = 5;
+  // singur: mai multe litere când sunt puține categorii (clasele mici)
+  const litereSingur = (grade) => (categoriiPentru(grade).length <= 3 ? 5 : LITERE_PE_DUEL);
+  const clasaUrl = Number(new URLSearchParams(location.search).get('clasa')) || 2;
 
   const prima = (w) => w[0].toUpperCase();
   function categoriiPentru(grade) {
@@ -81,16 +104,51 @@
     const set = new Set(cats.flatMap((c) => CATEGORII[c].lista.map(prima)));
     return [...set].filter((l) => cats.filter((c) => CATEGORII[c].lista.some((w) => prima(w) === l)).length >= 3);
   }
-  function intrebare(cat, l) {
+  /** rnd = șirul „la întâmplare” al jucătorului (online: același pe ambele telefoane); la clasă, Math.random. */
+  function intrebare(cat, l, rnd = Math.random) {
+    const amesteca = rnd === Math.random ? shuffle : (a) => {
+      const x = [...a];
+      for (let i = x.length - 1; i > 0; i--) {
+        const j = Math.floor(rnd() * (i + 1));
+        [x[i], x[j]] = [x[j], x[i]];
+      }
+      return x;
+    };
     const { nume, lista } = CATEGORII[cat];
     const bune = lista.filter((w) => prima(w) === l);
-    const corect = bune[Math.floor(Math.random() * bune.length)];
+    const corect = bune[Math.floor(rnd() * bune.length)];
     // capcane: aceeași categorie, altă literă + altă categorie, aceeași literă
-    const altaLitera = shuffle(lista.filter((w) => prima(w) !== l)).slice(0, 2);
-    const altaCat = shuffle(Object.entries(CATEGORII).filter(([k]) => k !== cat).flatMap(([, c]) => c.lista).filter((w) => prima(w) === l && !lista.includes(w)));
-    const rele = [...altaLitera, ...(altaCat.length ? [altaCat[0]] : shuffle(lista.filter((w) => prima(w) !== l && !altaLitera.includes(w))).slice(0, 1))];
-    const choices = shuffle([corect, ...rele]);
+    const altaLitera = amesteca(lista.filter((w) => prima(w) !== l)).slice(0, 2);
+    const altaCat = amesteca(Object.entries(CATEGORII).filter(([k]) => k !== cat).flatMap(([, c]) => c.lista).filter((w) => prima(w) === l && !lista.includes(w)));
+    const rele = [...altaLitera, ...(altaCat.length ? [altaCat[0]] : amesteca(lista.filter((w) => prima(w) !== l && !altaLitera.includes(w))).slice(0, 1))];
+    const choices = amesteca([corect, ...rele]);
     return { subject: 'geografie', topic: `${nume} cu litera ${l}`, prompt: `${nume} cu litera ${l}`, choices, correctIndex: choices.indexOf(corect) };
+  }
+
+  // ---------- acasă: singur, cu Kooli, online ----------
+  const ID = 'tari-orase';
+  /** „8 puncte”, „20 de puncte”, „1 punct”. */
+  const cate = (n, sg, pl) => (n === 1 ? `1 ${sg}` : n % 100 >= 20 || (n && n % 100 === 0) ? `${n} de ${pl}` : `${n} ${pl}`);
+  /** Acasă: singur = doar jumătatea ta, pe tot ecranul; cu Kooli / online = jumătatea celuilalt e mai mică, doar de privit. */
+  function aranjeaza(ctx) {
+    if (ctx.solo) ctx.zona.classList.add('singur');
+    else if (ctx.acasa && ctx.esteLocal('left') !== ctx.esteLocal('right')) ctx.zona.classList.add('oglinda', `eu-${ctx.esteLocal('left') ? 'left' : 'right'}`);
+  }
+  const clasaJumatate = (ctx, side) => `jumatate ${side}${ctx.esteLocal(side) ? '' : ctx.esteBot(side) ? ' la-kooli departe' : ' la-distanta departe'}`;
+  /** Recordul copilului la jocul de singur (pe acest dispozitiv). */
+  function record(ctx, cheie, val, maiBun) {
+    const k = `jocuri:record:${ID}:${ctx.stanga.nume}:${cheie}`;
+    let vechi = null;
+    try {
+      vechi = JSON.parse(localStorage.getItem(k));
+    } catch {}
+    if (typeof vechi !== 'number') vechi = null;
+    const nou = vechi == null || maiBun(val, vechi);
+    if (nou)
+      try {
+        localStorage.setItem(k, JSON.stringify(val));
+      } catch {}
+    return { nou, vechi };
   }
 
   Joc.porneste({
@@ -107,22 +165,75 @@
       `Cine termină primul strigă STOP! și primește ${BONUS_STOP} puncte în plus. Celălalt mai are ${TIMP_STOP} secunde.`,
       `Se joacă ${LITERE_PE_DUEL} litere (sau, pe timp, câte încap). La clasele I–II categoriile sunt: animal, plantă, nume.`,
     ],
+    descriereAcasa: {
+      singur: 'Se alege o literă și completezi fiecare categorie: țară, oraș, apă, munte, animal, plantă. Câte puncte aduni?',
+    },
+    reguliAcasa: {
+      singur: [
+        'Apare o literă. Pentru fiecare categorie alegi răspunsul care începe cu litera aceea.',
+        'Atenție la capcane: unele variante au altă literă, altele sunt din altă categorie!',
+        `Fiecare răspuns corect: ${PUNCTE} puncte. Toate corecte la o literă: încă ${BONUS_STOP} puncte!`,
+        `Se joacă ${litereSingur(clasaUrl)} litere. Nu te grăbește nimeni. Îți bați recordul?`,
+      ],
+      kooli: [
+        'Tu și Kooli primiți aceeași literă și completați categoriile în același timp.',
+        'Alegi răspunsul care începe cu litera aceea. Atenție la capcane: altă literă sau altă categorie!',
+        `Fiecare răspuns corect: ${PUNCTE} puncte. Cine termină primul strigă STOP! și primește ${BONUS_STOP} puncte în plus. Celălalt mai are câteva secunde.`,
+        `Se joacă ${LITERE_PE_DUEL} litere. Câștigă cine are mai multe puncte.`,
+      ],
+      familie: [
+        'Fiecare pe jumătatea lui de ecran: primiți aceeași literă și completați categoriile în același timp.',
+        'Alegi răspunsul care începe cu litera aceea. Atenție la capcane: altă literă sau altă categorie!',
+        `Fiecare răspuns corect: ${PUNCTE} puncte. Cine termină primul strigă STOP! și primește ${BONUS_STOP} puncte în plus. Celălalt mai are câteva secunde.`,
+        `Se joacă ${LITERE_PE_DUEL} litere. Câștigă cine are mai multe puncte.`,
+      ],
+      online: [
+        'Tu și prietenul tău primiți aceeași literă și completați categoriile, fiecare pe telefonul lui.',
+        'Alegi răspunsul care începe cu litera aceea. Atenție la capcane: altă literă sau altă categorie!',
+        `Fiecare răspuns corect: ${PUNCTE} puncte. Cine termină primul strigă STOP! și primește ${BONUS_STOP} puncte în plus. Celălalt mai are câteva secunde.`,
+        `Se joacă ${LITERE_PE_DUEL} litere. Câștigă cine are mai multe puncte.`,
+      ],
+    },
     meci(ctx) {
       const grade = ctx.setari.grade;
       const cats = categoriiPentru(grade);
-      const litereBune = ctx.durata ? shuffle(litere(grade)) : shuffle(litere(grade)).slice(0, LITERE_PE_DUEL);
+      aranjeaza(ctx);
+      // acasă nu e ceas pe literă; după STOP, celălalt are ceva mai mult timp (și mai mult cu „fără cronometru”)
+      const lent = ctx.acasa && new URLSearchParams(location.search).get('lent') === '1';
+      const timpStop = !ctx.acasa ? TIMP_STOP : lent ? 20 : 10;
+      const litereBune = ctx.durata ? ctx.shuffle(litere(grade)) : ctx.shuffle(litere(grade)).slice(0, ctx.solo ? litereSingur(grade) : LITERE_PE_DUEL);
       const stare = {};
       let nr = -1;
       let litera = null;
       let catsLitera = [];
-      let stopDat = false;
+      let stopDat = null; // cine a strigat STOP la litera asta
       let ceasLitera = null;
-      for (const side of ['left', 'right']) stare[side] = jumatate(side);
-      const scoruri = () => ({ left: stare.left.corecte, right: stare.right.corecte });
+      let ceasStop = null;
+      let incheiata = true;
+      let terminatJoc = false;
+      const totalCategorii = () => litereBune.reduce((n, l) => n + cats.filter((c) => CATEGORII[c].lista.some((w) => prima(w) === l)).length, 0);
+      for (const side of ctx.solo ? ['left'] : ['left', 'right']) stare[side] = jumatate(side);
+      const scoruri = () => ({ left: stare.left.corecte, right: stare.right?.corecte || 0 });
 
       function final() {
-        const l = stare.left.puncte, r = stare.right.puncte;
-        ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: `Puncte: ${stare.left.puncte} – ${stare.right.puncte}` });
+        if (terminatJoc) return;
+        terminatJoc = true;
+        if (ctx.solo) return finalSingur();
+        const l = stare.left.total(), r = stare.right.total();
+        ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: `Puncte: ${l} – ${r}` });
+      }
+      function finalSingur() {
+        const s = stare.left;
+        const p = s.total();
+        const { nou, vechi } = record(ctx, `${cats.join('-')}`, p, (a, b) => a > b);
+        const rec = vechi == null ? '' : nou ? ' 🏅 Record nou!' : ` Recordul tău: ${cate(vechi, 'punct', 'puncte')}.`;
+        ctx.sfarsit({
+          winner: 'left',
+          scores: { left: s.corecte },
+          titlu: `Ai adunat ${cate(p, 'punct', 'puncte')}!`,
+          mesaj: `${s.corecte} din ${totalCategorii()} răspunsuri corecte.${rec}`,
+          scorText: `⭐ ${cate(p, 'punct', 'puncte')}`,
+        });
       }
       ctx.laTimp = final;
       function literaNoua() {
@@ -130,74 +241,177 @@
         if (nr >= litereBune.length) return final();
         litera = litereBune[nr];
         catsLitera = cats.filter((c) => CATEGORII[c].lista.some((w) => prima(w) === litera));
-        stopDat = false;
+        stopDat = null;
         incheiata = false;
         ctx.sunet.tobe(); // rafală de tobe: litera nouă!
         for (const s of Object.values(stare)) s.porneste();
         clearTimeout(ceasLitera);
-        ceasLitera = ctx.dupa(TIMP_LITERA * 1000, () => incheieLitera('Timpul a expirat!'));
+        clearTimeout(ceasStop);
+        // la clasă: un minut pe literă; acasă: fără ceas (se termină la STOP)
+        if (!ctx.acasa) ceasLitera = ctx.dupa(TIMP_LITERA * 1000, () => incheieLitera('Timpul a expirat!'));
+        if (ctx.online) reiaSosite();
       }
-      let incheiata = false;
       function incheieLitera(motiv) {
         if (incheiata) return;
         incheiata = true;
         clearTimeout(ceasLitera);
+        clearTimeout(ceasStop);
         for (const s of Object.values(stare)) s.opreste(motiv);
         ctx.dupa(2600, literaNoua);
       }
+      function strigaStop(side) {
+        stopDat = side;
+        stare[side].bonus += BONUS_STOP;
+        stare[side].afiseazaPuncte();
+        ctx.sunet.buzzer(); // STOP!
+        ctx.sunet.fluier(0.5);
+      }
       function aTerminat(side) {
+        if (ctx.online) return inchideLocal(true);
+        if (ctx.solo) {
+          // singur: toate corecte = bonus
+          if (stare.left.toateCorecte()) {
+            stare.left.bonus += BONUS_STOP;
+            stare.left.afiseazaPuncte();
+            ctx.sunet.magie?.();
+            return incheieLitera(`Toate corecte! ⭐ +${BONUS_STOP}`);
+          }
+          return incheieLitera();
+        }
         const alt = side === 'left' ? 'right' : 'left';
         if (!stopDat) {
-          stopDat = true;
-          stare[side].puncte += BONUS_STOP;
-          stare[side].afiseazaPuncte();
-          ctx.sunet.buzzer(); // STOP!
-          ctx.sunet.fluier(0.5);
+          strigaStop(side);
           if (stare[alt].terminat) return incheieLitera();
           stare[alt].stop(side);
           clearTimeout(ceasLitera);
-          ceasLitera = ctx.dupa(TIMP_STOP * 1000, () => incheieLitera('STOP!'));
+          ceasLitera = ctx.dupa(timpStop * 1000, () => incheieLitera('STOP!'));
         } else incheieLitera();
       }
 
+      // ---- online: fiecare telefon își joacă jumătatea; a prietenului e oglinda lui (din mesajele „pas” și „gata”).
+      // Cine a strigat primul STOP hotărăște telefonul din stânga, după ordinea în care află; ceasul de după STOP îl ține
+      // doar telefonul celui care mai are de completat.
+      const EU = ctx.eu;
+      const ALT = EU === 'left' ? 'right' : 'left';
+      let sosite = []; // mesaje pentru o literă care n-a început încă pe acest telefon
+      function primeste(tip, d) {
+        if (!d || typeof d.nr !== 'number') return;
+        if (d.nr > nr || (d.nr === nr && incheiata)) return void sosite.push([tip, d]);
+        if (d.nr < nr) return;
+        if (tip === 'pas') stare[ALT].pas(d);
+        else if (tip === 'gata') {
+          stare[ALT].inchide(d);
+          if (EU === 'left' && d.complet) hotarasteStop(ALT);
+          verifica();
+        } else if (tip === 'stop') aplicaStop(d.cine);
+      }
+      function reiaSosite() {
+        const acum = sosite.filter(([, d]) => d.nr === nr);
+        sosite = sosite.filter(([, d]) => d.nr > nr);
+        acum.forEach(([tip, d]) => primeste(tip, d));
+      }
+      function hotarasteStop(cine) {
+        if (stopDat) return;
+        ctx.trimite('stop', { nr, cine });
+        aplicaStop(cine);
+      }
+      function aplicaStop(cine) {
+        if (stopDat) return;
+        strigaStop(cine);
+        const eu = stare[EU];
+        if (cine !== EU && !eu.inchis) {
+          eu.stop(cine);
+          ceasStop = ctx.dupa(timpStop * 1000, () => inchideLocal(false));
+        }
+        verifica();
+      }
+      /** Jucătorul acestui telefon a terminat litera (complet) sau i-a expirat timpul de după STOP. */
+      function inchideLocal(complet) {
+        const s = stare[EU];
+        if (s.inchis || incheiata) return;
+        s.inchis = true;
+        clearTimeout(ceasStop);
+        if (!complet) s.opreste('STOP!');
+        else if (!stare[ALT].inchis) s.asteapta();
+        // stânga: întâi hotărăște STOP-ul, ca dreapta să-l afle înainte de „gata”
+        if (complet && EU === 'left') hotarasteStop('left');
+        ctx.trimite('gata', { nr, complet, rez: s.rez(), puncte: s.puncte, corecte: s.corecte });
+        verifica();
+      }
+      function verifica() {
+        if (!incheiata && stopDat && stare.left.inchis && stare.right.inchis) incheieLitera();
+      }
+      if (ctx.online) for (const tip of ['pas', 'gata', 'stop']) ctx.asculta(tip, (d) => primeste(tip, d));
+
       function jumatate(side) {
         const j = ctx.jucator(side);
-        const s = { puncte: 0, corecte: 0, terminat: false };
+        const oglinda = ctx.laDistanta(side); // online: prietenul de pe celălalt telefon; aici doar se vede cum înaintează
+        const rnd = ctx.randPentru(side);
+        const s = { puncte: 0, bonus: 0, corecte: 0, terminat: false, inchis: false };
         const punctaj = el('span');
         const literaEl = el('div', { class: 'litera-mare' }, '?');
         const catEl = el('div', { class: 'categorii' });
         const parte = el('div', { class: 'parte' });
-        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), punctaj), el('div', { class: 'sus' }, literaEl, catEl), parte));
-        s.afiseazaPuncte = () => (punctaj.textContent = `⭐ ${s.puncte} puncte`);
+        ctx.zona.append(el('section', { class: clasaJumatate(ctx, side) }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), punctaj), el('div', { class: 'sus' }, literaEl, catEl), parte));
+        s.total = () => s.puncte + s.bonus;
+        s.afiseazaPuncte = () => (punctaj.textContent = `⭐ ${s.total()} puncte`);
         s.afiseazaPuncte();
         let pas = 0;
         let rez = [];
         let gen = 0;
         let nod = null;
         const deseneazaCat = () =>
-          catEl.replaceChildren(...catsLitera.map((c, i) => el('span', { class: rez[i] === true ? 'ok' : rez[i] === false ? 'nu' : i === pas ? 'acum' : '' }, CATEGORII[c].nume.split(' (')[0])));
+          catEl.replaceChildren(...catsLitera.map((c, i) => el('span', { class: rez[i] === true ? 'ok' : rez[i] === false ? 'nu' : i === pas && !s.terminat ? 'acum' : '' }, CATEGORII[c].nume.split(' (')[0])));
+        s.toateCorecte = () => catsLitera.every((_, i) => rez[i] === true);
+        s.rez = () => rez.slice(0, catsLitera.length).map((x) => (x === true ? true : x === false ? false : null));
         s.porneste = () => {
           pas = 0;
           rez = [];
           gen++;
           s.terminat = false;
+          s.inchis = false;
           literaEl.textContent = litera;
-          urmatoarea();
+          if (!oglinda) return urmatoarea();
+          deseneazaCat();
+          parte.replaceChildren(el('div', { class: 'gata-mesaj scrie' }, `✏️ ${j.nume} completează…`));
         };
+        // oglinda: un răspuns al prietenului / a terminat (sau i-a expirat timpul)
+        s.pas = (d) => {
+          rez[d.pas] = !!d.corect;
+          pas = d.pas + 1;
+          s.puncte = d.puncte;
+          s.corecte = d.corecte;
+          s.afiseazaPuncte();
+          deseneazaCat();
+        };
+        s.inchide = (d) => {
+          s.inchis = s.terminat = true;
+          rez = (d.rez || []).map((x) => (x === true ? true : x === false ? false : undefined));
+          pas = rez.length;
+          s.puncte = d.puncte;
+          s.corecte = d.corecte;
+          s.afiseazaPuncte();
+          deseneazaCat();
+          parte.replaceChildren(el('div', { class: 'gata-mesaj' }, d.complet ? 'Gata! ✋' : '✋ STOP!'));
+        };
+        s.asteapta = () => parte.replaceChildren(el('div', { class: 'gata-mesaj' }, 'Gata! ✋', el('div', { class: 'astept' }, `⏳ ${ctx.jucator(side === 'left' ? 'right' : 'left').nume} mai completează…`)));
         function urmatoarea() {
           if (s.terminat) return;
           deseneazaCat();
           if (pas >= catsLitera.length) {
             s.terminat = true;
+            deseneazaCat();
             parte.replaceChildren(el('div', { class: 'gata-mesaj' }, 'Gata! ✋'));
             return aTerminat(side);
           }
-          const ex = intrebare(catsLitera[pas], litera);
+          const ex = intrebare(catsLitera[pas], litera, rnd);
           const g = gen;
           parte.replaceChildren(
             (nod = ctx.raspunsuri(ex, {
-              taste: ctx.tasteFor(side),
+              side,
+              taste: ctx.online ? ['1', '2', '3', '4'] : ctx.tasteFor(side), // online: fiecare are telefonul lui
               onRaspuns(corect) {
+                if (g !== gen || s.terminat) return;
                 rez[pas] = corect;
                 if (corect) {
                   s.puncte += PUNCTE;
@@ -206,13 +420,15 @@
                   ctx.sunet.ok();
                 } else ctx.sunet.gresit();
                 s.afiseazaPuncte();
+                if (ctx.online) ctx.trimite('pas', { nr, pas, corect, puncte: s.puncte, corecte: s.corecte });
                 pas++;
+                deseneazaCat();
                 ctx.dupa(corect ? 500 : 1400, () => g === gen && urmatoarea());
               },
             })),
           );
         }
-        s.stop = (cine) => parte.append(el('div', { class: 'stop' }, el('div', {}, '✋ STOP!', el('div', { style: { fontSize: '.35em', color: 'var(--text)' } }, `${ctx.jucator(cine).nume} a terminat. Mai ai ${TIMP_STOP} secunde!`))));
+        s.stop = (cine) => parte.append(el('div', { class: 'stop' }, el('div', {}, '✋ STOP!', el('div', { style: { fontSize: '.35em', color: 'var(--text)' } }, `${ctx.jucator(cine).nume} a terminat. Mai ai ${timpStop} secunde!`))));
         s.opreste = (motiv) => {
           s.terminat = true;
           nod?.elibereaza();

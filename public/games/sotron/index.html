@@ -23,6 +23,37 @@
   .start { text-align: center; font-weight: 800; color: var(--muted); font-size: .85rem; flex: 0 0 auto; }
   .parte { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
   .ceas { font-variant-numeric: tabular-nums; color: var(--muted); }
+  /* acasă: singur (toată lățimea), cu Kooli / online (jumătatea celuilalt mai mică) */
+  .stele { letter-spacing: 2px; }
+  .stele .stins { opacity: .25; filter: grayscale(1); }
+  .mini { display: none; gap: 3px; align-items: center; }
+  .mini i { flex: 1; height: 12px; border-radius: 4px; background: rgba(255,255,255,.7); border: 2px dashed #fff; }
+  .mini i.ok { background: #1fa463; border-color: #1fa463; }
+  .mini i.cer { flex: 1.6; background: #fff6d6; border-color: #f5d76e; }
+  .mini i.cer.ok { background: #f5c400; }
+  .meci.impartit.solo { grid-template-columns: minmax(0, 1fr); }
+  .meci.impartit.solo .jumatate.left { border-right: 0; }
+  .meci.impartit.cu-mic { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+  .meci.impartit.cu-mic.mic-left { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+  @media (max-width: 760px) {
+    .meci.impartit.cu-mic, .meci.impartit.cu-mic.mic-left { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+    .jumatate.mic { order: -1; padding: 6px 10px; gap: 4px; border-right: 0; border-bottom: 3px solid #fff; }
+    .jumatate.mic .eticheta { font-size: 1rem; }
+    .jumatate.mic .mini { display: flex; }
+    .jumatate.mic .tabla-col { display: none; }
+    .jumatate.mic .teren { flex: 0 0 auto; min-height: 1.6em; }
+    .jumatate.mic .intrebare > :not(.cine-raspunde) { display: none; }
+    .jumatate.mic .mesaj-mare { font-size: 1.3rem; }
+    .jumatate.mic .gata-cer { font-size: 1rem; }
+  }
+  /* singur pe un telefon îngust: șotronul sus, întrebarea dedesubt */
+  @media (max-width: 560px) {
+    .solo .teren, .cu-mic .jumatate:not(.mic) .teren { flex-direction: column; }
+    .solo .tabla-col, .cu-mic .jumatate:not(.mic) .tabla-col { height: 38%; align-items: center; }
+    .solo .sotron, .cu-mic .jumatate:not(.mic) .sotron { max-width: none; }
+    .solo .parte, .cu-mic .jumatate:not(.mic) .parte { justify-content: flex-start; }
+  }
+  .gata-cer { text-align: center; font-weight: 900; font-size: clamp(1.1rem, 3.4vmin, 2rem); color: #b38600; }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -64,6 +95,46 @@
   const RANDURI = [[1], [2], [3], [4, 5], [6], [7, 8], [9], ['CER']];
   const TIMP = 180;
 
+  // „o dată”, „de 3 ori”, „de 20 de ori”
+  const ori = (n) => (n === 1 ? 'o dată' : `de ${n}${n % 100 >= 20 || n % 100 === 0 ? ' de' : ''} ori`);
+  // singur: stelele după câte ori ai călcat pe linie
+  const stele = (greseli) => (greseli <= 1 ? 3 : greseli <= 3 ? 2 : 1);
+
+  /**
+   * Online: fiecare telefon își joacă jumătatea lui, iar jumătatea celuilalt e „oglinda” lui (din răspunsurile care vin).
+   * Cine a ajuns primul în Cer: fiecare telefon își măsoară timpul de la start și îl trimite („sosire”); cine primește
+   * sosirea celuilalt înainte să ajungă el se oprește și răspunde „n-am ajuns” (t: null). Așa ambele telefoane au aceleași
+   * date (timpii și răspunsurile corecte ale fiecăruia) și hotărăsc la fel, oricât ar întârzia mesajele.
+   */
+  function cursaOnline(ctx, { opreste, final }) {
+    const EU = ctx.eu;
+    const EL = EU === 'left' ? 'right' : 'left';
+    const t0 = performance.now();
+    let eu = null;
+    let hotarat = false;
+    const decide = (tEu, cEu, tEl, cEl) => {
+      if (hotarat) return;
+      hotarat = true;
+      const t = { [EU]: tEu, [EL]: tEl };
+      const w = t[EU] == null ? EL : t[EL] == null ? EU : t.left <= t.right ? 'left' : 'right';
+      final(w, { [EU]: cEu, [EL]: cEl });
+    };
+    ctx.asculta('sosire', (d) => {
+      if (hotarat || !d) return;
+      if (eu) return decide(eu.t, eu.c, d.t, d.c);
+      const c = opreste();
+      ctx.trimite('sosire', { t: null, c });
+      decide(null, c, d.t, d.c);
+    });
+    return {
+      ajuns(c) {
+        if (eu || hotarat) return;
+        eu = { t: Math.round(performance.now() - t0), c };
+        ctx.trimite('sosire', eu);
+      },
+    };
+  }
+
   Joc.porneste({
     id: 'sotron',
     titlu: 'Șotron',
@@ -77,10 +148,53 @@
       'Răspuns greșit = ai călcat pe linie: stai pe loc o clipă și primești altă întrebare.',
       'Primul care ajunge în căsuța CER câștigă. Dacă jucați pe timp, la final câștigă cine a ajuns mai departe.',
     ],
+    reguliAcasa: {
+      singur: [
+        'La fiecare răspuns corect piatra cade în căsuța următoare și sari până la ea.',
+        'Răspuns greșit = ai călcat pe linie: stai pe loc o clipă și primești altă întrebare.',
+        'Ajungi în căsuța CER? Ai câștigat! Cu cât calci mai rar pe linie, cu atât primești mai multe stele: ⭐⭐⭐.',
+      ],
+      kooli: [
+        'Tu și Kooli săriți în același timp, fiecare pe șotronul lui.',
+        'La fiecare răspuns corect piatra cade în căsuța următoare și sari până la ea.',
+        'Răspuns greșit = ai călcat pe linie: stai pe loc o clipă și primești altă întrebare. Și Kooli mai calcă pe linie!',
+        'Primul care ajunge în căsuța CER câștigă.',
+      ],
+      familie: [
+        'Doi jucători, fiecare pe jumătatea lui de ecran, joacă în același timp.',
+        'La fiecare răspuns corect piatra cade în căsuța următoare și sari până la ea.',
+        'Răspuns greșit = ai călcat pe linie: stai pe loc o clipă și primești altă întrebare.',
+        'Primul care ajunge în căsuța CER câștigă.',
+      ],
+      online: [
+        'Fiecare sare pe telefonul lui, în același timp. Sus vezi cât a înaintat prietenul tău.',
+        'La fiecare răspuns corect piatra cade în căsuța următoare și sari până la ea.',
+        'Răspuns greșit = ai călcat pe linie: stai pe loc o clipă și primești altă întrebare.',
+        'Primul care ajunge în căsuța CER câștigă.',
+      ],
+    },
+    descriereAcasa: {
+      singur: 'Aruncă piatra, răspunde corect și sari din căsuță în căsuță până la Cer! Câte stele aduni?',
+    },
     meci(ctx) {
+      const PARTI = ctx.solo ? ['left'] : ['left', 'right'];
       const stare = {};
       let ramas = ctx.durata;
-      for (const side of ['left', 'right']) stare[side] = jumatate(side);
+      // acasă: singur = doar jumătatea ta, pe toată lățimea; cu Kooli / online = jumătatea celuilalt e mai mică
+      const mic = PARTI.find((x) => !ctx.esteLocal(x));
+      if (ctx.solo) ctx.zona.classList.add('solo');
+      if (mic) ctx.zona.classList.add('cu-mic', `mic-${mic}`);
+      for (const side of PARTI) stare[side] = jumatate(side);
+      const scoruri = () => Object.fromEntries(PARTI.map((x) => [x, stare[x].corecte]));
+
+      const cursa = ctx.online
+        ? cursaOnline(ctx, {
+            // celălalt a ajuns primul: jucătorul de pe acest telefon se oprește (fără alte răspunsuri)
+            opreste: () => stare[ctx.eu].opreste(),
+            final: (w, scores) =>
+              ctx.dupa(700, () => ctx.sfarsit({ winner: w, scores, mesaj: `${ctx.jucator(w).nume} a ajuns în Cer! ☁️`, viu: { emoji: '🧚' } })),
+          })
+        : null;
 
       const ceasuri = Object.values(stare).map((s) => s.ceas);
       ctx.interval(1000, () => {
@@ -99,7 +213,8 @@
 
       function jumatate(side) {
         const j = ctx.jucator(side);
-        const s = { poz: 0, corecte: 0 };
+        const local = ctx.esteLocal(side);
+        const s = { poz: 0, corecte: 0, greseli: 0, oprit: false, nod: null };
         const casute = {};
         const tabla = el(
           'div',
@@ -110,17 +225,20 @@
         );
         s.ceas = el('span', { class: 'ceas' }, ctx.ceas(ctx.durata));
         const progres = el('span', {}, '0 / 10');
+        const steleEl = ctx.solo ? el('span', { class: 'stele', 'aria-label': 'stele' }) : null;
+        const mini = el('div', { class: 'mini' }, Array.from({ length: CASUTE }, (_, i) => el('i', { class: i === CASUTE - 1 ? 'cer' : '' })));
         const parte = el('div', { class: 'parte' });
         const startEl = el('div', { class: 'start' }, '🧒 Start');
         ctx.zona.append(
           el(
             'section',
-            { class: `jumatate ${side}` },
-            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), progres, s.ceas),
+            { class: `jumatate ${side}${ctx.esteBot(side) ? ' la-kooli mic' : ctx.laDistanta(side) ? ' la-distanta mic' : ''}` },
+            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, ctx.solo ? `🧒 ${j.nume}` : j.bot ? `🤖 ${j.nume}` : j.nume), progres, ctx.solo ? steleEl : ctx.acasa ? null : s.ceas),
+            mini,
             el('div', { class: 'teren' }, el('div', { class: 'tabla-col' }, tabla, startEl), parte),
           ),
         );
-        const copil = el('span', { class: 'copil' }, '🧒');
+        const copil = el('span', { class: 'copil' }, j.bot ? '🤖' : '🧒');
 
         function deseneaza() {
           for (let n = 1; n <= CASUTE; n++) {
@@ -134,38 +252,70 @@
           if (s.poz > 0) (casute[s.poz].append(copil), (copil.style.animation = 'none'), copil.offsetWidth, (copil.style.animation = ''));
           startEl.style.visibility = s.poz ? 'hidden' : 'visible';
           progres.textContent = `${s.poz} / ${CASUTE}`;
+          [...mini.children].forEach((x, i) => x.classList.toggle('ok', i < s.poz));
+          if (steleEl) steleEl.replaceChildren(...[0, 1, 2].map((i) => el('span', { class: i < stele(s.greseli) ? '' : 'stins' }, '⭐')));
+        }
+
+        function inCer() {
+          if (ctx.solo) {
+            const n = stele(s.greseli);
+            return ctx.dupa(600, () =>
+              ctx.sfarsit({
+                winner: 'left',
+                scores: { left: s.corecte },
+                titlu: 'Ai ajuns în Cer! ☁️',
+                mesaj: s.greseli ? `Ai călcat pe linie ${ori(s.greseli)}. ${n === 3 ? 'Super!' : 'Data viitoare, și mai puțin!'}` : 'Nicio greșeală! Bravo!',
+                scorText: `${'⭐'.repeat(n)} · ${s.corecte} răspunsuri corecte`,
+              }),
+            );
+          }
+          if (ctx.online) {
+            // cine a fost primul o hotărăsc mesajele „sosire” (vezi cursaOnline), nu ceasul acestui telefon
+            parte.replaceChildren(el('div', { class: 'gata-cer' }, local ? '☁️ Ai ajuns în Cer!' : `☁️ ${j.nume} a ajuns în Cer!`));
+            if (local) cursa.ajuns(s.corecte);
+            return;
+          }
+          return ctx.sfarsit({
+            winner: side,
+            scores: scoruri(),
+            mesaj: ctx.acasa ? `${j.nume} a ajuns în Cer! ☁️` : `${j.nume} a ajuns primul în Cer! ☁️`,
+            viu: { emoji: '🧚' },
+          });
         }
 
         function urmatoarea() {
+          if (s.oprit) return;
           const ex = ctx.intrebare(side);
-          const nod = ctx.raspunsuri(ex, {
+          const nod = (s.nod = ctx.raspunsuri(ex, {
             taste: ctx.tasteFor(side),
             onRaspuns(corect) {
+              if (s.oprit) return;
               if (corect) {
                 s.corecte++;
                 s.poz++;
                 ctx.sunet.salt();
                 ctx.dupa(170, () => ctx.sunet.aterizareMica());
                 deseneaza();
-                if (s.poz >= CASUTE) {
-                  return ctx.sfarsit({
-                    winner: side,
-                    scores: { left: stare.left.corecte, right: stare.right.corecte },
-                    mesaj: `${j.nume} a ajuns primul în Cer! ☁️`,
-                    viu: { emoji: '🧚' },
-                  });
-                }
+                if (s.poz >= CASUTE) return inCer();
                 ctx.dupa(500, urmatoarea);
               } else {
+                s.greseli++;
                 ctx.sunet.gresit();
                 ctx.sunet.buf();
-                parte.append(el('div', { class: 'mesaj-mare' }, 'Ai călcat pe linie! 😬'));
+                deseneaza();
+                parte.append(el('div', { class: 'mesaj-mare' }, local || !ctx.acasa ? 'Ai călcat pe linie! 😬' : `${j.nume} a călcat pe linie! 😬`));
                 ctx.dupa(2200, urmatoarea);
               }
             },
-          });
+          }));
           parte.replaceChildren(nod);
         }
+        // online: celălalt a ajuns primul în Cer → nu mai răspunzi (întrebarea de acum rămâne fără răspuns)
+        s.opreste = () => {
+          s.oprit = true;
+          s.nod?.classList.add('blocat');
+          return s.corecte;
+        };
         deseneaza();
         urmatoarea();
         return s;

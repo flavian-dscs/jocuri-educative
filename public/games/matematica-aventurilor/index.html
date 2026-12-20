@@ -19,6 +19,25 @@
   .jurnal { text-align: center; font-weight: 800; color: var(--muted); min-height: 1.3em; font-size: clamp(.8rem, 2vmin, 1.1rem); }
   .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
   .ceas { font-variant-numeric: tabular-nums; color: var(--muted); }
+  .indemn-ma { text-align: center; font-weight: 900; font-size: clamp(1.1rem, 3.4vmin, 2rem); }
+  /* singur: harta pe toată lățimea, mai mare */
+  .acasa-singur .harta { width: min(100%, 720px); margin: 0 auto; }
+  /* acasă, pe telefon: harta celuilalt (Kooli / prietenul) mică, sus; a ta mare, jos */
+  @media (max-width: 700px) {
+    .meci.impartit.acasa-kooli, .meci.impartit.acasa-online { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+    .a-lui { order: -1; padding: 6px 8px; gap: 4px; border-right: 0; border-bottom: 3px solid #fff; }
+    .a-lui .harta { grid-template-columns: repeat(21, 1fr); gap: 1px; padding: 3px; }
+    .a-lui .loc { font-size: .55rem; border-width: 1px; border-radius: 4px; }
+    .a-lui .eticheta { font-size: .95rem; }
+    .a-lui .jurnal { font-size: .8rem; min-height: 0; }
+    .a-lui .parte { flex: 0 0 auto; }
+    .a-lui .parte .intrebare > :not(.cine-raspunde) { display: none; }
+    .a-mea { border-right: 0; }
+    .meci.impartit.acasa-familie { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+    .acasa-familie .jumatate.left { border-right: 0; border-bottom: 3px solid #fff; }
+    .acasa-familie .harta { grid-template-columns: repeat(11, 1fr); }
+    .acasa-familie .loc { font-size: .8rem; }
+  }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -77,11 +96,36 @@
       `Primul care ajunge la comoara 💎 câștigă. Dacă jucați pe timp, la final câștigă cine a ajuns mai departe.`,
       'Doar exerciții de matematică, pentru clasa aleasă.',
     ],
+    reguliAcasa: {
+      singur: [
+        'Ești exploratorul 🧒 și pornești spre comoara 💎. Fiecare calcul corect te duce un pas înainte.',
+        'Pe 🌀 portal, un răspuns corect te mută doi pași!',
+        'Pe 🕳️ capcană, un răspuns greșit te face să aluneci un pas înapoi.',
+        'Ajungi la comoară din cât mai puține încercări: 3 stele dacă greșești de cel mult 2 ori!',
+      ],
+      kooli: [
+        'Tu și Kooli porniți deodată spre comoară, fiecare pe harta lui.',
+        'Răspuns corect = un pas înainte. Pe 🌀 portal, doi pași!',
+        'Răspuns greșit = stai pe loc o clipă. Pe 🕳️ capcană aluneci un pas înapoi.',
+        'Kooli răspunde și el la calculele lui. Cine ajunge primul la comoara 💎 câștigă!',
+      ],
+      online: [
+        'Tu și prietenul tău porniți deodată spre comoară, fiecare pe telefonul lui. Harta lui o vezi mai mică.',
+        'Răspuns corect = un pas înainte. Pe 🌀 portal, doi pași!',
+        'Răspuns greșit = stai pe loc o clipă. Pe 🕳️ capcană aluneci un pas înapoi.',
+        'Cine ajunge primul la comoara 💎 câștigă!',
+      ],
+    },
     meci(ctx) {
       const S = {};
       let ramas = ctx.durata;
-      for (const side of ['left', 'right']) S[side] = jumatate(side);
-      const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+      const alt = (s) => (s === 'left' ? 'right' : 'left');
+      // singur: doar harta ta, pe tot ecranul
+      const laturi = ctx.solo ? ['left'] : ['left', 'right'];
+      if (ctx.acasa) ctx.zona.classList.add('acasa-' + ctx.mod);
+      if (ctx.solo) ctx.zona.style.gridTemplateColumns = '1fr';
+      for (const side of laturi) S[side] = jumatate(side);
+      const scoruri = () => ({ left: S.left.corecte, right: S.right?.corecte || 0 });
       ctx.interval(1000, () => {
         if (!ctx.durata) return;
         ramas--;
@@ -92,16 +136,74 @@
         }
       });
 
+      // ---- online: fiecare telefon își joacă harta lui; cine a ajuns primul se hotărăște după timpul fiecăruia, măsurat pe telefonul lui ----
+      // Primul care ajunge trimite „gata” (cu timpul lui); celălalt, dacă n-a ajuns încă, se oprește și răspunde „gata” fără timp.
+      // Când are ambele mesaje, fiecare telefon hotărăște la fel (și scorul vine de la telefonul fiecăruia).
+      const t0 = performance.now();
+      const final = {};
+      let incheiat = false;
+      function incheie() {
+        if (incheiat || !final.left || !final.right) return;
+        incheiat = true;
+        const a = final.left.t, b = final.right.t;
+        const w = a != null && (b == null || a < b) ? 'left' : b != null && (a == null || b < a) ? 'right' : 'egal';
+        const sc = { left: final.left.corecte, right: final.right.corecte };
+        const nume = w === 'egal' ? '' : ctx.jucator(w).nume;
+        ctx.dupa(900, () =>
+          ctx.sfarsit(w === 'egal' ? { winner: 'egal', scores: sc, mesaj: 'Ați ajuns deodată la comoară! 💎' } : { winner: w, scores: sc, mesaj: `${nume} a găsit primul comoara! 💎`, viu: { emoji: '🤠', text: `Comoara e a noastră, ${nume}! 💎` } }),
+        );
+      }
+      function opresteLocal(text) {
+        const s = S[ctx.eu];
+        s.oprit = true;
+        s.parte.replaceChildren(el('div', { class: 'indemn-ma' }, text));
+      }
+      if (ctx.online)
+        ctx.asculta('gata', (d, side) => {
+          if (side !== alt(ctx.eu) || final[side]) return;
+          final[side] = { t: Number.isFinite(d?.t) ? d.t : null, corecte: Number(d?.corecte) || 0 };
+          if (!final[ctx.eu]) {
+            opresteLocal(final[side].t != null ? `💎 ${ctx.jucator(side).nume} a ajuns la comoară!` : '⏳ …');
+            final[ctx.eu] = { t: null, corecte: S[ctx.eu].corecte };
+            ctx.trimite('gata', final[ctx.eu]);
+          }
+          incheie();
+        });
+
+      /** Singur: stele după greșeli și recordul (cele mai puține încercări până la comoară). */
+      function finalSingur(s) {
+        const incercari = s.corecte + s.gresite;
+        const stele = s.gresite <= 2 ? '⭐⭐⭐' : s.gresite <= 5 ? '⭐⭐' : '⭐';
+        const cheie = `jocuri:record:matematica-aventurilor:${ctx.stanga.nume}`;
+        let vechi = 0;
+        try {
+          vechi = Number(localStorage.getItem(cheie)) || 0;
+          if (!vechi || incercari < vechi) localStorage.setItem(cheie, String(incercari));
+        } catch {}
+        const record = !vechi ? '' : incercari < vechi ? ' Record nou! 🏅' : ` Recordul tău: ${vechi} încercări.`;
+        ctx.sfarsit({
+          winner: 'left',
+          scores: scoruri(),
+          titlu: 'Ai găsit comoara! 💎',
+          mesaj: `${stele}${record}`,
+          scorText: `${incercari} ${incercari === 1 ? 'încercare' : 'încercări'}, ${s.corecte} ${s.corecte === 1 ? 'răspuns corect' : 'răspunsuri corecte'}`,
+          viu: { emoji: '🤠', text: `Comoara e a ta, ${ctx.stanga.nume}! 💎` },
+        });
+      }
+
       function jumatate(side) {
         const j = ctx.jucator(side);
-        const s = { poz: 0, corecte: 0 };
+        const s = { poz: 0, corecte: 0, gresite: 0, oprit: false };
         const locuri = DRUM.map((e, i) => el('div', { class: `loc ${e === '🌀' ? 'portal' : e === '🕳️' ? 'capcana' : ''} ${i === FINAL ? 'final' : ''}` }, e));
-        const erou = el('span', { class: 'erou' }, side === 'left' ? '🧒' : '👧');
+        const erou = el('span', { class: 'erou' }, side === 'left' ? '🧒' : j.bot ? '🤖' : '👧');
         const jurnal = el('div', { class: 'jurnal' }, 'Pornim în aventură! 🎒');
         const progres = el('span', {}, `0 / ${FINAL}`);
-        s.ceas = el('span', { class: 'ceas' }, ctx.ceas(ctx.durata));
+        s.ceas = el('span', { class: 'ceas' }, ctx.acasa ? '' : ctx.ceas(ctx.durata));
         const parte = el('div', { class: 'parte' });
-        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), progres, s.ceas), el('div', { class: 'harta' }, locuri), jurnal, parte));
+        s.parte = parte;
+        // acasă, cu Kooli sau online: harta ta mare, a celuilalt mai mică (pe telefon)
+        const cui = ctx.acasa && !ctx.solo && ctx.mod !== 'familie' ? (ctx.esteLocal(side) ? 'a-mea' : 'a-lui') : '';
+        ctx.zona.append(el('section', { class: `jumatate ${side} ${cui}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), progres, s.ceas), el('div', { class: 'harta' }, locuri), jurnal, parte));
         function deseneaza() {
           locuri.forEach((l, i) => l.classList.toggle('trecut', i <= s.poz));
           erou.remove();
@@ -111,10 +213,25 @@
           locuri[s.poz].append(erou);
           progres.textContent = `${s.poz} / ${FINAL}`;
         }
+        function ajuns() {
+          if (ctx.solo) return finalSingur(s);
+          if (!ctx.online) return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `${j.nume} a găsit comoara! 💎`, viu: { emoji: '🤠', text: `Comoara e a noastră, ${j.nume}! 💎` } });
+          s.oprit = true;
+          if (side === ctx.eu) {
+            if (!final[side]) {
+              final[side] = { t: Math.round(performance.now() - t0), corecte: s.corecte };
+              ctx.trimite('gata', final[side]);
+              parte.replaceChildren(el('div', { class: 'indemn-ma' }, '💎 Ai ajuns la comoară!'));
+            }
+            incheie();
+          } else jurnal.textContent = `💎 ${j.nume} a ajuns la comoară!`;
+        }
         function urmatoarea() {
+          if (s.oprit) return;
           const nod = ctx.raspunsuri(ctx.intrebare(side), {
             taste: ctx.tasteFor(side),
             onRaspuns(corect) {
+              if (s.oprit) return;
               if (corect) {
                 s.corecte++;
                 const pasi = DRUM[s.poz] === '🌀' ? 2 : 1;
@@ -125,9 +242,10 @@
                 if (s.poz >= FINAL) ctx.sunet.comoara();
                 jurnal.textContent = pasi === 2 ? '🌀 Portalul te-a dus doi pași!' : POVESTE[DRUM[s.poz]] || 'Înainte!';
                 deseneaza();
-                if (s.poz >= FINAL) return ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `${j.nume} a găsit comoara! 💎`, viu: { emoji: '🤠', text: `Comoara e a noastră, ${j.nume}! 💎` } });
+                if (s.poz >= FINAL) return ajuns();
                 ctx.dupa(500, urmatoarea);
               } else {
+                s.gresite++;
                 ctx.sunet.gresit();
                 if (DRUM[s.poz] === '🕳️' && s.poz > 0) {
                   ctx.sunet.cadere();

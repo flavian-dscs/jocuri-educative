@@ -624,8 +624,12 @@
       return null;
     }
   };
+  // acasă (aplicația familiei): fără alegerile învățătorului de pe acest dispozitiv (nivel, lecții, întrebările lui)
+  const ACASA = typeof location !== 'undefined' && location.hash === '#acasa';
+  // online, cele două telefoane trebuie să aleagă exact aceleași întrebări: fără memoria „le-ai mai văzut”
+  const FARA_MEMORIE = ACASA && new URLSearchParams(location.search).get('mod') === 'online';
   function config() {
-    const c = citeste('jocuri:mod-intrebari') || {};
+    const c = ACASA ? { profesor: 'fara' } : citeste('jocuri:mod-intrebari') || {};
     return {
       nivel: c.nivel === 'recapitulare' || c.nivel === 'usor' ? 'recapitulare' : c.nivel === 'avansat' ? 'avansat' : 'normal',
       profesor: ['doar', 'fara'].includes(c.profesor) ? c.profesor : 'amestecat',
@@ -765,8 +769,9 @@
   const vazuteSet = new Set(vazuteLista);
   let scriere = null;
   /** A mai apărut întrebarea de curând (în acest joc sau în jocurile anterioare)? */
-  const vazut = (cheie) => vazuteSet.has(cheie);
+  const vazut = (cheie) => !FARA_MEMORIE && vazuteSet.has(cheie);
   function marcheaza(cheie) {
+    if (FARA_MEMORIE) return;
     if (vazuteSet.has(cheie)) {
       const i = vazuteLista.indexOf(cheie);
       if (i >= 0) vazuteLista.splice(i, 1);

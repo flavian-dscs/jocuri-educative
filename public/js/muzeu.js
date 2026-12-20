@@ -1,0 +1,454 @@
+// 🏛️ „Muzeul meu”: holul cu sălile (ca la muzeele adevărate), sala dinozaurilor cu fișele speciilor (date reale),
+// povestea fiecărui exponat (citită cu voce), întrebări cu un dinozaur care se bucură la fiecare răspuns bun,
+// „Cine e mai mare?” (la scară, lângă un copil) și „Cine ar avea avantajul?” (verdict explicat cu date reale, fără violență).
+import { h } from './ui.js';
+import * as Kooli from './kooli.js';
+
+const SALI_VIITOARE = [
+  ['🐾', 'Animalele', 'Cum arată, cum se aud, ce mănâncă'],
+  ['🌻', 'Plantele', 'Flori, copaci, fructe și semințe'],
+  ['⛏️', 'Arheologia', 'Săpăm și găsim comori vechi'],
+  ['🪐', 'Spațiul', 'Planete, stele și astronauți'],
+  ['💎', 'Roci și cristale', 'Pietre, cristale și vulcani'],
+  ['🏡', 'Satul de demult', 'Case, unelte și obiceiuri'],
+  ['⚙️', 'Invențiile', 'De la roată la avion'],
+];
+const CSS = `
+.mz { max-width:760px; margin:0 auto; display:flex; flex-direction:column; gap:14px; }
+.mz-sus { display:flex; align-items:center; gap:10px; justify-content:space-between; }
+.mz-sus h1 { margin:0; font-size:1.35rem; }
+.mz-hol { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:12px; }
+.mz-sala { border:0; border-radius:20px; padding:16px 12px; text-align:center; font:inherit; cursor:pointer; color:#fff; background:linear-gradient(160deg,#16a34a,#065f46); box-shadow:0 5px 0 rgba(0,0,0,.2); display:grid; gap:4px; }
+.mz-sala .ic { font-size:2.6rem; }
+.mz-sala b { font-size:1.1rem; } .mz-sala small { opacity:.9; }
+.mz-sala.inchisa { background:linear-gradient(160deg,#94a3b8,#64748b); cursor:default; }
+.mz-sala .bara { height:8px; background:rgba(255,255,255,.3); border-radius:6px; overflow:hidden; } .mz-sala .bara span { display:block; height:100%; background:#fde047; }
+.mz-jocuri { display:flex; gap:8px; flex-wrap:wrap; }
+.mz-jocuri button { border:0; border-radius:14px; padding:10px 14px; font:inherit; font-weight:800; cursor:pointer; background:#fff7ed; color:#9a3412; box-shadow:0 3px 0 #fdba74; }
+.mz-filtre { display:flex; gap:6px; flex-wrap:wrap; }
+.mz-filtre button { border:2px solid #d1d5db; background:#fff; border-radius:999px; padding:6px 12px; font:inherit; font-weight:700; cursor:pointer; }
+.mz-filtre button.ales { border-color:#16a34a; background:#dcfce7; }
+.mz-grila { display:grid; grid-template-columns:repeat(auto-fill,minmax(104px,1fr)); gap:10px; }
+.mz-exp { border:3px solid #e5e7eb; border-radius:18px; background:#fff; padding:10px 6px 8px; font:inherit; cursor:pointer; display:grid; justify-items:center; gap:2px; position:relative; }
+.mz-exp.vazut { border-color:#f5b301; background:linear-gradient(180deg,#fffbeb,#fff); }
+.mz-exp small { font-weight:800; font-size:.82rem; line-height:1.15; }
+.mz-exp .st { font-size:.75rem; letter-spacing:1px; }
+.mz-exp .ro { position:absolute; top:4px; left:6px; font-size:.85rem; }
+.mz-poza { display:inline-grid; place-items:center; line-height:1; }
+.mz-poza span { display:inline-block; }
+.mz-poza.mare span { animation:mz-respira 3s ease-in-out infinite; }
+@keyframes mz-respira { 0%,100% { transform:translateY(0) scale(1); } 50% { transform:translateY(-4px) scale(1.03); } }
+.mz-fisa { display:grid; gap:12px; text-align:center; }
+.mz-fisa h1 { margin:0; font-size:1.6rem; }
+.mz-fisa .pron { color:#64748b; font-weight:700; }
+.mz-fisa .inseamna { font-style:italic; color:#334155; }
+.mz-nu-dino { background:#fef3c7; border:2px dashed #f59e0b; border-radius:14px; padding:8px; font-weight:800; color:#92400e; }
+.mz-date { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:8px; text-align:left; }
+.mz-date div { background:#f8fafc; border-radius:14px; padding:10px; border:2px solid #e2e8f0; }
+.mz-date b { display:block; font-size:.8rem; color:#64748b; } .mz-date span { font-weight:800; }
+.mz-scara { background:linear-gradient(180deg,#e0f2fe,#f0fdf4); border-radius:16px; padding:12px; display:grid; gap:8px; text-align:left; }
+.mz-scara .rand { display:flex; align-items:center; gap:8px; }
+.mz-scara .rand i { display:block; height:22px; border-radius:11px; background:var(--c,#16a34a); min-width:6px; transition:width .8s cubic-bezier(.3,1.3,.5,1); }
+.mz-scara .rand em { font-style:normal; font-weight:800; font-size:.85rem; white-space:nowrap; }
+.mz-scara .nume { width:92px; font-weight:800; font-size:.85rem; flex:none; }
+.mz-q { display:grid; gap:12px; text-align:center; }
+.mz-q .enunt { font-size:1.3rem; font-weight:800; }
+.mz-var { display:grid; gap:10px; }
+.mz-var button { border:0; border-radius:16px; padding:14px; font:inherit; font-size:1.15rem; font-weight:800; cursor:pointer; background:#eff6ff; color:#1e3a8a; box-shadow:0 4px 0 #bfdbfe; }
+.mz-var button.bun { background:#dcfce7; color:#14532d; box-shadow:0 4px 0 #86efac; }
+.mz-var button.rau { background:#fee2e2; color:#7f1d1d; box-shadow:0 4px 0 #fca5a5; animation:mz-scutura .4s; }
+@keyframes mz-scutura { 25% { transform:translateX(-6px); } 75% { transform:translateX(6px); } }
+.mz-bravo { position:fixed; left:0; right:0; bottom:18%; height:120px; pointer-events:none; z-index:60; overflow:hidden; }
+.mz-bravo .dino { position:absolute; bottom:10px; font-size:78px; animation:mz-alearga 1.6s cubic-bezier(.4,.1,.6,.9) forwards; }
+.mz-bravo .dino span { display:inline-block; animation:mz-topaie .25s ease-in-out infinite alternate; }
+.mz-bravo .rag { position:absolute; bottom:86px; font-weight:900; font-size:1.4rem; color:#b45309; background:#fff; border-radius:14px; padding:2px 10px; box-shadow:0 3px 10px rgba(0,0,0,.15); animation:mz-alearga 1.6s cubic-bezier(.4,.1,.6,.9) forwards; }
+.mz-bravo .urma { position:absolute; bottom:4px; font-size:20px; opacity:0; animation:mz-urma 1.6s forwards; }
+@keyframes mz-alearga { from { left:-110px; } to { left:110%; } }
+@keyframes mz-topaie { from { transform:translateY(0) rotate(-4deg); } to { transform:translateY(-12px) rotate(4deg); } }
+@keyframes mz-urma { 0% { opacity:0; } 20% { opacity:.7; } 100% { opacity:0; } }
+.mz-fata { display:grid; grid-template-columns:1fr auto 1fr; gap:8px; align-items:center; }
+.mz-fata .vs { font-weight:900; font-size:1.4rem; color:#dc2626; }
+.mz-carte { border:3px solid #e5e7eb; border-radius:18px; padding:10px; background:#fff; display:grid; justify-items:center; gap:4px; font:inherit; cursor:pointer; }
+.mz-carte.ales { border-color:#16a34a; background:#f0fdf4; }
+.mz-carte b { font-size:1rem; }
+.mz-verdict { background:#f8fafc; border-radius:16px; padding:14px; text-align:left; display:grid; gap:6px; border:2px solid #e2e8f0; }
+.mz-verdict h3 { margin:0; }
+.mz-intalnire { border-radius:12px; padding:8px 10px; font-weight:700; }
+.mz-intalnire.da { background:#dcfce7; } .mz-intalnire.nu { background:#e0e7ff; }
+.mz-bula { background:#fff; border:4px solid #86efac; border-radius:24px; padding:16px; animation:mz-pop .4s cubic-bezier(.3,1.5,.5,1); font-size:1.25rem; font-weight:800; line-height:1.35; }
+@keyframes mz-pop { from { transform:scale(.6); opacity:0; } to { transform:none; opacity:1; } }
+@media (prefers-reduced-motion: reduce) { .mz *, .mz-bravo * { animation:none !important; } }
+`;
+let stil = false;
+const puneStil = () => stil || ((stil = true), document.head.append(Object.assign(document.createElement('style'), { textContent: CSS })));
+
+let DATE = null;
+async function specii() {
+  DATE ??= fetch('/js/dinozauri/specii.json').then((r) => r.json()).then((d) => d.specii);
+  return DATE;
+}
+
+// ------------------------------------------------------------ ajutoare: imagine, mărimi, texte
+const hash = (t) => [...String(t)].reduce((a, ch) => (a * 31 + ch.codePointAt(0)) >>> 0, 7);
+const EMOJI = { teropod: '🦖', 'reptilă marină': '🦎', pterozaur: '🪽' };
+/** Imaginea speciei (până vin ilustrațiile: emoji-ul grupului, colorat diferit pentru fiecare specie). */
+export function poza(sp, px = 64, mare = false) {
+  const el = h('span', { class: `mz-poza ${mare ? 'mare' : ''}`, style: { fontSize: `${px}px`, width: `${px * 1.2}px`, height: `${px * 1.15}px` } });
+  if (sp.img) el.append(h('img', { src: sp.img, alt: sp.nume_scurt, style: { width: `${px * 1.2}px`, height: `${px * 1.15}px`, objectFit: 'contain' } }));
+  else el.append(h('span', { style: { filter: `hue-rotate(${hash(sp.id) % 360}deg) saturate(1.2)`, transform: sp.grup === 'teropod' || hash(sp.id) % 2 ? 'scaleX(-1)' : '' } }, EMOJI[sp.grup] || '🦕'));
+  return el;
+}
+const nr = (x) => String(x).replace('.', ',');
+/** „5 metri”, „20 de metri”, „113 milioane” (în română, „de” după numerele care se termină în 20–99 sau 00). */
+const cu = (n, cuv) => { const k = Math.round(Math.abs(n)) % 100; return Number.isInteger(n) && n >= 20 && (k === 0 || k >= 20) ? `${nr(n)} de ${cuv}` : `${nr(n)} ${cuv}`; };
+const LUNGIMI = [[0.6, 'cât o pisică'], [1.3, 'cât un câine mare'], [2.5, 'cât un pat'], [5, 'cât o mașină'], [9, 'cât un camion'], [15, 'cât un autobuz'], [25, 'cât două autobuze'], [Infinity, 'cât trei autobuze']];
+const catLungime = (m) => LUNGIMI.find(([max]) => m <= max)[1];
+function catGreutate(kg) {
+  if (kg <= 5) return 'cât o pisică';
+  if (kg <= 40) return 'cât un copil';
+  if (kg <= 120) return 'cât un om mare';
+  if (kg <= 900) return 'cât un cal';
+  if (kg <= 2500) return 'cât o mașină';
+  if (kg <= 9000) return 'cât un elefant';
+  return `cât ${Math.round(kg / 6000)} elefanți`;
+}
+const textGreutate = (kg) => (kg >= 1000 ? cu(Math.round(kg / 100) / 10, 'tone') : cu(kg, 'kilograme'));
+const HRANA = { carnivor: 'carne', ierbivor: 'plante', piscivor: 'pești', omnivor: 'și plante, și carne' };
+const HRANA_EM = { carnivor: '🍖', ierbivor: '🌿', piscivor: '🐟', omnivor: '🍖🌿' };
+const vechime = (sp) => `acum ${sp.mil_ani[0] === sp.mil_ani[1] ? cu(sp.mil_ani[0], 'milioane') : `${sp.mil_ani[0]}–${cu(sp.mil_ani[1], 'milioane')}`} de ani`;
+const lungimeText = (sp) => `${cu(sp.lungime_m, 'metri')}${sp.lungime_tip === 'anvergura' ? ' cu aripile deschise' : ''}`;
+const amesteca = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
+const alege = (a) => a[Math.floor(Math.random() * a.length)];
+
+/** Un dinozaur alergă peste ecran, cu urme și un „RAAAR!” — la fiecare răspuns bun. */
+function bucurie(sp) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const strat = h('div', { class: 'mz-bravo' },
+    ...[0, 1, 2, 3, 4, 5].map((i) => h('span', { class: 'urma', style: { left: `${10 + i * 15}%`, animationDelay: `${0.15 + i * 0.2}s` } }, '🐾')),
+    h('div', { class: 'dino' }, sp ? poza(sp, 70) : h('span', {}, '🦖')),
+    h('div', { class: 'rag' }, alege(['RAAAR!', 'Bravo!', 'Super!', 'Corect!'])));
+  document.body.append(strat);
+  setTimeout(() => strat.remove(), 1800);
+}
+
+// ------------------------------------------------------------ întrebările unui exponat (din datele reale)
+const CONTINENTE = ['America de Nord', 'America de Sud', 'Europa', 'Asia', 'Africa', 'Australia'];
+function intrebariExponat(sp, toate, grade) {
+  const n = sp.nume_scurt;
+  const alte = toate.filter((x) => x.id !== sp.id);
+  const q = [];
+  const pune = (enunt, corect, gresite, explicatie) => {
+    const g = amesteca([...new Set(gresite.filter((x) => x && x !== corect))]).slice(0, grade < 2 ? 2 : 3);
+    if (g.length) q.push({ enunt, corect, variante: amesteca([corect, ...g]), explicatie });
+  };
+  pune(`Ce mânca ${n}?`, HRANA[sp.hrana], Object.values(HRANA), `${n} mânca ${HRANA[sp.hrana]}.`);
+  if (sp.lungime_tip === 'corp') pune(`Cât de lung era ${n}?`, catLungime(sp.lungime_m), LUNGIMI.map((x) => x[1]).filter((x) => x !== catLungime(sp.lungime_m)), `${n} era lung de ${lungimeText(sp)}: ${catLungime(sp.lungime_m)}.`);
+  pune(sp.dinozaur ? `Cu ce se apăra sau vâna ${n}?` : `Ce avea special ${n}?`, sp.arma, alte.map((x) => x.arma), `${n}: ${sp.arma}.`);
+  pune(`Era ${n} un dinozaur?`, sp.dinozaur ? 'Da' : 'Nu', [sp.dinozaur ? 'Nu' : 'Da'], sp.dinozaur ? `Da, ${n} era un dinozaur.` : `Nu! ${n} a trăit în vremea dinozaurilor, dar nu era dinozaur.`);
+  pune(`A trăit ${n} în același timp cu oamenii?`, 'Nu, cu mult înainte', ['Da, acum 100 de ani', 'Da, trăiește și azi'], `${n} a trăit ${vechime(sp)}. Oamenii au apărut mult mai târziu.`);
+  if (sp.din_romania) pune(`Unde au fost găsite fosilele lui ${n}?`, 'în România', ['pe Lună', 'în Australia', 'în America de Sud'], `${n} a trăit în Țara Hațegului, în România de azi.`);
+  if (grade >= 2) {
+    pune(`În ce perioadă a trăit ${n}?`, sp.perioada, ['Triasic', 'Jurasic', 'Cretacic'], `${n} a trăit în ${sp.perioada}, ${vechime(sp)}.`);
+    if (!sp.din_romania) pune(`Pe ce continent au fost găsite fosilele lui ${n}?`, sp.continent[0], CONTINENTE.filter((x) => !sp.continent.includes(x)), `Fosilele lui ${n} au fost găsite în ${sp.continent.join(', ')}.`);
+    pune(`Ce înseamnă numele „${sp.nume}”?`, sp.inseamna, alte.map((x) => x.inseamna), `„${sp.nume}” înseamnă „${sp.inseamna}”.`);
+    if (sp.greutate_kg) pune(`Cât de greu era ${n}?`, catGreutate(sp.greutate_kg), ['cât o pisică', 'cât un copil', 'cât un cal', 'cât o mașină', 'cât un elefant', 'cât 10 elefanți'].filter((x) => x !== catGreutate(sp.greutate_kg)), `${n} cântărea cam ${textGreutate(sp.greutate_kg)}: ${catGreutate(sp.greutate_kg)}.`);
+  }
+  return amesteca(q).slice(0, grade < 2 ? 5 : 7);
+}
+
+/** Întrebări pe rând (variante mari, citite cu voce copiilor care nu citesc), cu bucurie la răspunsul bun. */
+function intrebari(c, u, titlu, lista, sp, gata) {
+  let i = 0;
+  let bune = 0;
+  const t0 = Date.now();
+  const citeste = !Kooli.citesteSingur(c);
+  function arata() {
+    const q = lista[i];
+    const var_ = h('div', { class: 'mz-var' });
+    const nota = h('div', {});
+    let raspuns = false;
+    q.variante.forEach((v) => var_.append(h('button', { onclick: (e) => {
+      if (raspuns) return;
+      raspuns = true;
+      Kooli.cititor.opreste();
+      const ok = v === q.corect;
+      e.currentTarget.classList.add(ok ? 'bun' : 'rau');
+      if (ok) (bune++, bucurie(sp), window.Joc?.sunet?.ok?.());
+      else {
+        window.Joc?.sunet?.gresit?.();
+        [...var_.children].find((b) => b.textContent === q.corect)?.classList.add('bun');
+      }
+      nota.replaceChildren(h('p', { class: 'f-sub' }, `💡 ${q.explicatie}`), h('button', { class: 'btn-mare', onclick: () => (Kooli.cititor.opreste(), ++i < lista.length ? arata() : gata(bune, lista.length, Math.round((Date.now() - t0) / 1000))) }, i < lista.length - 1 ? 'Mai departe ▶' : 'Gata!'));
+      if (citeste) Kooli.spuneText(ok ? 'Corect!' : `Răspunsul bun: ${q.corect}.`).catch?.(() => {});
+    } }, v)));
+    u.pagina(h('div', { class: 'mz' },
+      h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), u.inapoi()) }, '✖'), h('b', {}, titlu), h('span', {}, `${i + 1} / ${lista.length}`)),
+      h('section', { class: 'f-card mz-q' }, sp ? h('div', {}, poza(sp, 72, true)) : null,
+        h('div', { class: 'enunt' }, q.enunt, ' ', h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: () => Kooli.spuneText(`${q.enunt} ${q.variante.join(', ')}`).catch?.(() => {}) }, '🔊')),
+        var_, nota)));
+    if (citeste) Kooli.spuneText(`${q.enunt} ${q.variante.join('? ')}?`).catch?.(() => {});
+  }
+  arata();
+}
+
+// ------------------------------------------------------------ ecranele
+/** u: { pagina, api, acasa, confetti } */
+export async function muzeuEcran(c, u) {
+  puneStil();
+  u.pagina(h('p', { class: 'f-centru' }, 'Se deschide muzeul…'));
+  let st;
+  try {
+    st = await u.api(`/copii/${c.id}/muzeu`);
+  } catch (e) {
+    return u.pagina(h('div', { class: 'mz' }, h('p', {}, e.message), h('button', { class: 'f-btn', onclick: () => u.acasa(c) }, '← Acasă')));
+  }
+  const sala = st.sali[0];
+  u.pagina(h('div', { class: 'mz' },
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => u.acasa(c) }, '← Acasă'), h('h1', {}, '🏛️ Muzeul meu'), h('span', {})),
+    h('p', { class: 'f-sub' }, 'Intră într-o sală, descoperă exponatele și pune-le în vitrina ta. Sălile noi se deschid pe rând.'),
+    h('div', { class: 'mz-hol' },
+      ...st.sali.map((s) => h('button', { class: 'mz-sala', onclick: () => salaDinozauri(c, u) },
+        h('span', { class: 'ic' }, s.icon), h('b', {}, s.nume), h('small', {}, `${s.vazute} din ${s.total} în vitrina ta`),
+        h('div', { class: 'bara' }, h('span', { style: { width: `${(100 * s.vazute) / s.total}%` } })))),
+      ...SALI_VIITOARE.map(([ic, nume, sub]) => h('div', { class: 'mz-sala inchisa', 'aria-disabled': 'true' }, h('span', { class: 'ic' }, ic), h('b', {}, nume), h('small', {}, sub), h('small', {}, '🔒 În curând'))))));
+  if (!Kooli.citesteSingur(c) && !sala.vazute) Kooli.spuneText('Bine ai venit în muzeul tău! Hai în sala dinozaurilor!').catch?.(() => {});
+}
+
+const FILTRE = [['toti', 'Toți'], ['romania', '🇷🇴 Din România'], ['carnivor', '🍖 Carnivori'], ['ierbivor', '🌿 Ierbivori'], ['nu', '❓ Nu erau dinozauri']];
+let filtru = 'toti';
+async function salaDinozauri(c, u) {
+  puneStil();
+  const [toate, st] = await Promise.all([specii(), u.api(`/copii/${c.id}/muzeu`)]);
+  const vitrina = st.sali.find((s) => s.id === 'dinozauri').vitrina;
+  const grila = h('div', { class: 'mz-grila' });
+  const filtre = h('div', { class: 'mz-filtre' });
+  const potrivit = (sp) => ({ toti: true, romania: sp.din_romania, carnivor: sp.dinozaur && sp.hrana === 'carnivor', ierbivor: sp.dinozaur && sp.hrana === 'ierbivor', nu: !sp.dinozaur }[filtru]);
+  function deseneaza() {
+    filtre.replaceChildren(...FILTRE.map(([k, t]) => h('button', { class: k === filtru ? 'ales' : '', onclick: () => ((filtru = k), deseneaza()) }, t)));
+    grila.replaceChildren(...toate.filter(potrivit).map((sp) => h('button', { class: `mz-exp ${vitrina[sp.id] ? 'vazut' : ''}`, onclick: () => fisa(c, u, sp, toate) },
+      sp.din_romania ? h('span', { class: 'ro' }, '🇷🇴') : null, poza(sp, 46), h('small', {}, sp.nume_scurt),
+      h('span', { class: 'st' }, vitrina[sp.id] ? '⭐'.repeat(vitrina[sp.id]) : '·'))));
+  }
+  deseneaza();
+  const n = Object.keys(vitrina).length;
+  u.pagina(h('div', { class: 'mz' },
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => muzeuEcran(c, u) }, '← Muzeul'), h('h1', {}, '🦖 Lumea dinozaurilor'), h('span', {})),
+    h('p', { class: 'f-sub' }, n ? `Ai ${n} din ${toate.length} exponate în vitrina ta. Atinge un dinozaur ca să-l cunoști!` : 'Atinge un dinozaur ca să-l cunoști! După întrebări, intră în vitrina ta.'),
+    h('div', { class: 'mz-jocuri' },
+      h('button', { onclick: () => ceMaiMare(c, u, toate) }, '📏 Cine e mai mare?'),
+      h('button', { onclick: () => avantaj(c, u, toate) }, '🤔 Cine ar avea avantajul?')),
+    filtre, grila));
+}
+
+/** Bara „la scară”: specia (sau speciile) lângă un copil. */
+function scara(lista) {
+  const max = Math.max(1.2, ...lista.map((x) => x.lungime_m));
+  const rand = (nume, m, culoare, txt) => h('div', { class: 'rand' }, h('span', { class: 'nume' }, nume), h('i', { style: { width: '0%', '--c': culoare }, 'data-w': `${(100 * m) / max}%` }), h('em', {}, txt));
+  const el = h('div', { class: 'mz-scara' }, h('b', {}, '📏 La scară'),
+    rand('🧒 Un copil', 1.2, '#60a5fa', '1,2 m'),
+    ...lista.map((x, k) => rand(x.nume_scurt, x.lungime_m, ['#16a34a', '#ea580c'][k] || '#16a34a', `${nr(x.lungime_m)} m${x.lungime_tip === 'anvergura' ? ' (aripi)' : ''}`)));
+  setTimeout(() => el.querySelectorAll('i').forEach((i) => (i.style.width = i.dataset.w)), 60);
+  return el;
+}
+
+function fisa(c, u, sp, toate) {
+  const date = [
+    ['📏 Lungime', `${lungimeText(sp)} · ${catLungime(sp.lungime_m)}`],
+    sp.greutate_kg ? ['⚖️ Greutate', `cam ${textGreutate(sp.greutate_kg)} · ${catGreutate(sp.greutate_kg)}`] : null,
+    [`${HRANA_EM[sp.hrana]} Ce mânca`, HRANA[sp.hrana]],
+    ['🕰️ Când a trăit', `${vechime(sp)} (${sp.perioada})`],
+    ['🌍 Unde', sp.din_romania ? 'în România, în Țara Hațegului' : sp.continent.join(', ')],
+    ['🛡️ Arma lui', sp.arma],
+    ['⭐ Superputerea', sp.superputere],
+  ].filter(Boolean);
+  const spune = () => Kooli.spuneText(`${sp.nume}. Numele înseamnă: ${sp.inseamna}.`).catch?.(() => {});
+  u.pagina(h('div', { class: 'mz' },
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), salaDinozauri(c, u)) }, '← Sala'), h('span', {}), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: spune }, '🔊')),
+    h('section', { class: 'f-card mz-fisa' },
+      h('div', {}, poza(sp, 120, true)),
+      h('h1', {}, sp.nume_scurt, sp.din_romania ? ' 🇷🇴' : ''),
+      h('div', { class: 'pron' }, `${sp.nume} · se citește: ${sp.pronuntie}`),
+      h('div', { class: 'inseamna' }, `Numele înseamnă „${sp.inseamna}”`),
+      sp.dinozaur ? null : h('div', { class: 'mz-nu-dino' }, '❓ Surpriză: nu era dinozaur! A trăit în vremea lor, dar e altfel de reptilă.'),
+      h('div', { class: 'mz-date' }, ...date.map(([t, v]) => h('div', {}, h('b', {}, t), h('span', {}, v)))),
+      scara([sp]),
+      sp.certitudine === 'medie' ? h('p', { class: 'f-mic' }, '🔬 Cercetătorii au găsit puține oase, așa că mărimea e o estimare.') : null,
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => poveste(c, u, sp, toate) }, '▶ Povestea lui')))));
+  if (!Kooli.citesteSingur(c)) setTimeout(spune, 400);
+}
+
+/** Lucrurile adevărate despre specie, una câte una, citite cu voce; apoi întrebările. */
+function poveste(c, u, sp, toate) {
+  const fapte = c.grade < 2 ? sp.fapte.slice(0, 4) : sp.fapte;
+  let i = 0;
+  const auto = !Kooli.citesteSingur(c);
+  const bula = h('div');
+  const urm = h('button', { class: 'btn-mare' });
+  const arata = () => {
+    bula.replaceChildren(h('div', { class: 'mz-bula' }, h('div', { class: 'f-mic' }, `Știai că… (${i + 1} din ${fapte.length})`), fapte[i]));
+    urm.textContent = i < fapte.length - 1 ? 'Următoarea ▶' : '▶ La întrebări!';
+    if (auto) Kooli.spuneText(fapte[i]).catch?.(() => {});
+  };
+  urm.onclick = () => {
+    Kooli.cititor.opreste();
+    if (++i < fapte.length) return arata();
+    const lista = intrebariExponat(sp, toate, c.grade);
+    intrebari(c, { ...u, inapoi: () => fisa(c, u, sp, toate) }, sp.nume_scurt, lista, sp, async (bune, total, sec) => {
+      let r = null;
+      try {
+        r = await u.api(`/copii/${c.id}/muzeu/dinozauri/${sp.id}`, { corecte: bune, total, sec });
+      } catch {}
+      rezultat(c, u, sp, toate, bune, total, r);
+    });
+  };
+  u.pagina(h('div', { class: 'mz' },
+    h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), fisa(c, u, sp, toate)) }, '← Fișa'), h('b', {}, sp.nume_scurt), h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: () => Kooli.spuneText(fapte[i]).catch?.(() => {}) }, '🔊')),
+    h('section', { class: 'f-card mz-fisa' }, h('div', {}, poza(sp, 110, true)), bula, h('div', { class: 'f-rand-btn' }, urm))));
+  arata();
+}
+
+function rezultat(c, u, sp, toate, bune, total, r) {
+  const stele = r?.stele ?? (bune >= total ? 3 : bune >= Math.ceil(total * 0.7) ? 2 : bune >= Math.ceil(total / 2) ? 1 : 0);
+  if (stele) (u.confetti?.(), window.Joc?.sunet?.victorie?.());
+  u.pagina(h('div', { class: 'mz' }, h('section', { class: 'f-card mz-fisa' },
+    h('div', {}, poza(sp, 110, true)),
+    h('div', { class: 'f-stele' }, stele ? '⭐'.repeat(stele) + '☆'.repeat(3 - stele) : '💪'),
+    h('h1', {}, stele ? (r?.nou ? `${sp.nume_scurt} e acum în vitrina ta!` : 'Bravo, paleontologule!') : 'Mai încearcă o dată!'),
+    h('p', { class: 'f-sub' }, `${bune} răspunsuri bune din ${total}`),
+    r?.banuti ? h('div', { class: 'f-recompensa' }, h('span', {}, `💰 +${r.banuti} bănuți`)) : null,
+    r ? h('p', { class: 'f-sub' }, `🏛️ Ai ${r.vazute} din ${r.din} exponate în vitrină.`) : null,
+    h('div', { class: 'f-rand-btn' },
+      stele < 3 ? h('button', { class: 'btn-mare', onclick: () => poveste(c, u, sp, toate) }, '🔁 Încă o dată') : null,
+      h('button', { class: stele < 3 ? 'f-btn alb' : 'btn-mare', onclick: () => salaDinozauri(c, u) }, '🦖 Înapoi în sală')))));
+  if (stele && !Kooli.citesteSingur(c)) Kooli.spuneText(r?.nou ? `Bravo! ${sp.nume_scurt} e acum în vitrina ta!` : 'Bravo!').catch?.(() => {});
+}
+
+// ------------------------------------------------------------ 📏 Cine e mai mare?
+function ceMaiMare(c, u, toate) {
+  const bune = toate.filter((x) => x.lungime_tip === 'corp');
+  const runde = [];
+  for (let k = 0; k < 6; k++) {
+    let a;
+    let b;
+    let ce;
+    for (let t = 0; t < 50; t++) {
+      [a, b] = amesteca(bune).slice(0, 2);
+      ce = c.grade >= 2 && a.greutate_kg && b.greutate_kg && k % 3 === 1 ? 'greu' : c.grade >= 2 && k % 3 === 2 ? 'vechi' : 'lung';
+      const va = ce === 'lung' ? a.lungime_m : ce === 'greu' ? a.greutate_kg : a.mil_ani[0];
+      const vb = ce === 'lung' ? b.lungime_m : ce === 'greu' ? b.greutate_kg : b.mil_ani[0];
+      if (va !== vb && Math.max(va, vb) / Math.min(va, vb) >= 1.25) break;
+    }
+    runde.push({ a, b, ce });
+  }
+  let i = 0;
+  let scor = 0;
+  const intrebare = { lung: 'Care era mai lung?', greu: 'Care era mai greu?', vechi: 'Care a trăit mai demult?' };
+  const val = (x, ce) => (ce === 'lung' ? x.lungime_m : ce === 'greu' ? x.greutate_kg : x.mil_ani[0]);
+  const txt = (x, ce) => (ce === 'lung' ? `${nr(x.lungime_m)} m` : ce === 'greu' ? textGreutate(x.greutate_kg) : vechime(x));
+  function arata() {
+    const { a, b, ce } = runde[i];
+    const castig = val(a, ce) > val(b, ce) ? a : b;
+    const jos = h('div', {});
+    let gata = false;
+    const carte = (x) => h('button', { class: 'mz-carte', onclick: (e) => {
+      if (gata) return;
+      gata = true;
+      const ok = x === castig;
+      e.currentTarget.classList.add('ales');
+      if (ok) (scor++, bucurie(castig), window.Joc?.sunet?.ok?.());
+      else window.Joc?.sunet?.gresit?.();
+      jos.replaceChildren(
+        h('p', { class: 'f-sub' }, `${ok ? '✅ Corect!' : '🙂 De data asta nu.'} ${a.nume_scurt}: ${txt(a, ce)} · ${b.nume_scurt}: ${txt(b, ce)}.`),
+        ce === 'lung' ? scara([a, b]) : null,
+        h('button', { class: 'btn-mare', onclick: () => (++i < runde.length ? arata() : final()) }, i < runde.length - 1 ? 'Mai departe ▶' : 'Gata!'));
+    } }, poza(x, 64), h('b', {}, x.nume_scurt));
+    u.pagina(h('div', { class: 'mz' },
+      h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => salaDinozauri(c, u) }, '✖'), h('b', {}, '📏 Cine e mai mare?'), h('span', {}, `${i + 1} / ${runde.length}`)),
+      h('section', { class: 'f-card mz-q' }, h('div', { class: 'enunt' }, intrebare[ce]), h('div', { class: 'mz-fata' }, carte(a), h('span', { class: 'vs' }, 'sau'), carte(b)), jos)));
+    if (!Kooli.citesteSingur(c)) Kooli.spuneText(`${intrebare[ce]} ${a.nume_scurt} sau ${b.nume_scurt}?`).catch?.(() => {});
+  }
+  function final() {
+    if (scor >= 4) u.confetti?.();
+    u.pagina(h('div', { class: 'mz' }, h('section', { class: 'f-card mz-fisa' }, h('div', { class: 'f-stele' }, scor >= 6 ? '🏆' : scor >= 4 ? '⭐⭐' : '💪'),
+      h('h1', {}, `${scor} din ${runde.length}!`),
+      h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => ceMaiMare(c, u, toate) }, '🔁 Încă o rundă'), h('button', { class: 'f-btn alb', onclick: () => salaDinozauri(c, u) }, '🦖 Sala')))));
+  }
+  arata();
+}
+
+// ------------------------------------------------------------ 🤔 Cine ar avea avantajul?
+const APARARE = new Set(['anchilozaur', 'ceratopsian', 'stegozaur', 'pachicefalozaur']);
+/** Greutatea, sau (fără ea) o estimare din lungime față de alte specii din același grup. */
+function greutateaLui(sp, toate) {
+  if (sp.greutate_kg) return sp.greutate_kg;
+  const rude = toate.filter((x) => x.grup === sp.grup && x.greutate_kg && x.lungime_tip === sp.lungime_tip);
+  const r = rude.length ? rude.reduce((a, x) => a + x.greutate_kg / x.lungime_m ** 3, 0) / rude.length : 2;
+  return Math.round(r * sp.lungime_m ** 3);
+}
+/** Verdictul, explicat cu date reale; și dacă cei doi chiar s-au putut întâlni. */
+export function verdict(a, b, toate) {
+  const motive = [];
+  const mediu = (x) => (x.grup === 'reptilă marină' ? 'mare' : x.grup === 'pterozaur' ? 'aer' : 'uscat');
+  const [ga, gb] = [greutateaLui(a, toate), greutateaLui(b, toate)];
+  const scor = (x, g, y) => Math.log2(g) + (x.hrana === 'carnivor' && x.grup === 'teropod' ? 0.8 : 0) + (APARARE.has(x.grup) ? 1.2 : 0) + (y.hrana === 'carnivor' && x.hrana !== 'carnivor' && !APARARE.has(x.grup) ? -0.3 : 0);
+  let sa = scor(a, ga, b);
+  let sb = scor(b, gb, a);
+  if (mediu(a) !== mediu(b)) {
+    motive.push(`${a.nume_scurt} trăia ${{ mare: 'în mare', aer: 'mai mult în aer', uscat: 'pe uscat' }[mediu(a)]}, iar ${b.nume_scurt} ${{ mare: 'în mare', aer: 'mai mult în aer', uscat: 'pe uscat' }[mediu(b)]}. Probabil s-ar fi ocolit.`);
+    sa = sb = 0;
+  }
+  const mare = ga >= gb ? a : b;
+  const mic = mare === a ? b : a;
+  const ori = Math.max(ga, gb) / Math.min(ga, gb);
+  if (ori >= 1.3) motive.push(`${mare.nume_scurt} era cam de ${ori >= 10 ? cu(Math.round(ori), 'ori') : cu(Math.round(ori * 10) / 10, 'ori')} mai greu decât ${mic.nume_scurt}.`);
+  else motive.push('Aveau cam aceeași greutate.');
+  for (const x of [a, b]) {
+    if (x.grup === 'teropod' && x.hrana === 'carnivor') motive.push(`${x.nume_scurt} era un vânător: ${x.arma}.`);
+    else if (APARARE.has(x.grup)) motive.push(`${x.nume_scurt} se apăra bine: ${x.arma}.`);
+    else motive.push(`${x.nume_scurt}: ${x.arma}.`);
+  }
+  const d = sa - sb;
+  const castig = Math.abs(d) < 0.5 || !d ? null : d > 0 ? a : b;
+  const titlu = castig ? (Math.abs(d) > 1.5 ? `Avantaj clar: ${castig.nume_scurt}` : `Avantaj: ${castig.nume_scurt}, dar ar fi fost strâns`) : 'Prea strâns ca să spunem!';
+  // s-au întâlnit? (timp și loc)
+  const timp = Math.max(a.mil_ani[1], b.mil_ani[1]) <= Math.min(a.mil_ani[0], b.mil_ani[0]);
+  const loc = a.continent.some((x) => b.continent.includes(x));
+  let intalnire;
+  if (timp && loc) intalnire = { da: true, text: `S-au putut întâlni cu adevărat: au trăit în aceeași perioadă, în ${a.continent.find((x) => b.continent.includes(x))}.` };
+  else if (timp) intalnire = { da: false, text: `Au trăit în aceeași perioadă, dar pe continente diferite, așa că nu s-au întâlnit.` };
+  else {
+    const dist = Math.max(a.mil_ani[1], b.mil_ani[1]) - Math.min(a.mil_ani[0], b.mil_ani[0]);
+    intalnire = { da: false, text: `Nu s-au întâlnit niciodată: între ei sunt cam ${cu(dist, 'milioane')} de ani!` };
+  }
+  return { castig, titlu, motive, intalnire };
+}
+function avantaj(c, u, toate) {
+  const pe_uscat = toate.filter((x) => x.dinozaur);
+  let ales = amesteca(pe_uscat).slice(0, 2);
+  function arata() {
+    const [a, b] = ales;
+    const v = verdict(a, b, toate);
+    const jos = h('div', {});
+    let gata = false;
+    const carte = (x) => h('button', { class: 'mz-carte', onclick: (e) => {
+      if (gata) return;
+      gata = true;
+      e.currentTarget.classList.add('ales');
+      const ok = !v.castig || v.castig === x;
+      if (ok) (bucurie(x), window.Joc?.sunet?.ok?.());
+      jos.replaceChildren(h('div', { class: 'mz-verdict' },
+        h('h3', {}, `🤔 ${v.titlu}`),
+        h('p', {}, ok ? '✅ Ai gândit ca un paleontolog!' : '🙂 Interesantă alegere! Uite ce spun datele:'),
+        ...v.motive.map((m) => h('div', {}, `• ${m}`)),
+        h('div', { class: `mz-intalnire ${v.intalnire.da ? 'da' : 'nu'}` }, `${v.intalnire.da ? '🤝' : '⏳'} ${v.intalnire.text}`),
+        h('p', { class: 'f-mic' }, 'În natură, animalele se ocoleau de cele mai multe ori: o încleștare era periculoasă pentru amândouă.')),
+        h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => ((ales = amesteca(pe_uscat).slice(0, 2)), arata()) }, '🔁 Altă pereche')));
+      if (!Kooli.citesteSingur(c)) Kooli.spuneText(`${v.titlu}. ${v.intalnire.text}`).catch?.(() => {});
+    } }, poza(x, 64), h('b', {}, x.nume_scurt), h('small', {}, `${lungimeText(x)}${x.greutate_kg ? ` · ${textGreutate(x.greutate_kg)}` : ''}`));
+    u.pagina(h('div', { class: 'mz' },
+      h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => salaDinozauri(c, u) }, '✖'), h('b', {}, '🤔 Cine ar avea avantajul?'), h('span', {})),
+      h('section', { class: 'f-card mz-q' }, h('div', { class: 'enunt' }, 'Dacă s-ar fi întâlnit, cine crezi că ar fi avut avantajul?'),
+        h('div', { class: 'mz-fata' }, carte(a), h('span', { class: 'vs' }, 'VS'), carte(b)), jos)));
+  }
+  arata();
+}

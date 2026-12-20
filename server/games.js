@@ -72,6 +72,35 @@ const GAMES = [
   copilarie('pictorii-isteti', 'Pictorii isteți', '🎨', 'Fiecare răspuns corect pictează cu acuarele o bucată din desen. Cine își termină primul pictura câștigă, iar la final desenele apar mari pe ecran.'),
 ];
 
+// Jocurile clasei jucate ACASĂ, în aplicația familiei: în ce moduri se pot juca
+// (un joc apare acolo doar după ce a fost adaptat: singur, cu Kooli, cu familia pe același telefon, online cu un prieten).
+const TOATE = ['singur', 'kooli', 'familie', 'online'];
+const ACASA = {
+  'x-si-0': ['kooli', 'familie', 'online'], // X și 0 nu are sens singur
+  sotron: TOATE,
+  elasticul: TOATE,
+  'edu-olympics': TOATE,
+  fazan: ['kooli', 'familie', 'online'], // joc cu adversar
+  spanzuratoarea: TOATE,
+  'academia-cuvintelor': TOATE,
+  'nu-te-supara-frate': ['kooli', 'familie', 'online'],
+  vapoare: ['kooli', 'familie', 'online'],
+  'matematica-aventurilor': TOATE,
+  'tari-orase': TOATE,
+  'atelierul-logicii': TOATE,
+  'pictorii-isteti': TOATE,
+  'tara-tara': ['kooli', 'familie', 'online'], // duel: cine răspunde primul
+  statuile: TOATE,
+  'escape-classroom': TOATE, // cu Kooli, familia sau prietenul: în echipă
+  'ratele-si-vanatorii': TOATE, sarpele: TOATE, // fiecare cu drumul lui: se joacă și singur
+  'quiz-arena': ['kooli', 'familie', 'online'], // duel „cine răspunde primul”: fără Singur
+};
+// doar pentru testele jocurilor în lucru: JOCURI_ONLINE_TEST=sotron,fazan le face jucabile în toate modurile
+if (process.env.JOCURI_ONLINE_TEST) for (const id of process.env.JOCURI_ONLINE_TEST.split(',')) ACASA[id.trim()] ||= TOATE;
+// jocurile care acasă au altă pagină (Țară, țară e un pachet compilat la școală; acasă, pe motorul comun)
+const URL_ACASA = { 'tara-tara': '/games/tara-tara/acasa.html' };
+for (const g of GAMES) if (ACASA[g.id]) (g.acasa = ACASA[g.id]), (g.urlAcasa = URL_ACASA[g.id] || g.url.replace(/#.*$/, ''));
+
 const getGame = (id) => GAMES.find((g) => g.id === id) || null;
 
 module.exports = { GAMES, getGame };

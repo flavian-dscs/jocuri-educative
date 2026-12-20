@@ -1,5 +1,5 @@
 {
-  "_despre": "Vocile lui Kooli (băiat = M, fată = F), aceleași peste tot: turul, ajutorul și întrebările citite. Copilul alege vocea la prima intrare. Schimbi o voce aici → replicile se regenerează cu scripts/voci-kooli.mjs, iar textele citite se refac singure (cache-ul e pe id-ul vocii). Numele se rostește „Kuli” (în text rămâne Kooli; înlocuirea se face doar pentru voce).",
+  "_despre": "Vocile lui Kooli (băiat = M, fată = F), aceleași peste tot: turul, ajutorul și întrebările citite. Copilul alege vocea la prima intrare. Schimbi o voce aici → replicile se regenerează cu scripts/voci-kooli.mjs, iar textele citite se refac singure (cache-ul e pe id-ul vocii). Numele se rostește „Kuli” (în text rămâne Kooli; înlocuirea se face doar pentru voce). Povestitorii (P = vocea caldă de femeie, B = vocea caldă de bărbat) citesc doar poveștile; au setările lor, mai calme. Vocile din biblioteca ElevenLabs trebuie adăugate în cont („Add to my voices”) ca să meargă prin API.",
   "model": "eleven_multilingual_v2",
   "setari": {
     "stability": 0.35,
@@ -15,5 +15,27 @@
   "F": {
     "id": "XtDNqqtU5YUpm1etgl1C",
     "nume": "Ailra"
+  },
+  "P": {
+    "id": "SiPrAOfj9lsJNCulPAR3",
+    "nume": "Povestitoarea",
+    "setari": {
+      "stability": 0.6,
+      "similarity_boost": 0.8,
+      "style": 0.3,
+      "use_speaker_boost": true,
+      "speed": 0.92
+    }
+  },
+  "B": {
+    "id": "2V7k6GOisfFlHlBdz8ec",
+    "nume": "Povestitorul",
+    "setari": {
+      "stability": 0.6,
+      "similarity_boost": 0.8,
+      "style": 0.3,
+      "use_speaker_boost": true,
+      "speed": 0.92
+    }
   }
 }

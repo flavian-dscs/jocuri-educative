@@ -33,6 +33,21 @@
   .tastatura button.nu { background: #e5e7eb; color: #9ca3af; box-shadow: none; }
   .tastatura.blocat button { pointer-events: none; }
   @media (max-width: 800px) { .centru { flex-direction: column; } .desen { max-height: 26vh; } }
+  /* acasă: cine alege acum (Kooli, prietenul de departe), singur (un singur panou) */
+  .cine-alege { font-weight: 900; font-size: clamp(1rem, 2.8vmin, 1.6rem); color: var(--muted); text-align: center; min-height: 1.3em; }
+  .cine-alege.tu { color: var(--rosu); }
+  .tastatura.asteapta button { pointer-events: none; opacity: .55; }
+  .panouri.solo .panou.right { display: none; }
+  .panouri.solo .panou.left { opacity: 1; }
+  @media (max-width: 520px) {
+    html.acasa .meci.comun { padding: 8px; gap: 6px; }
+    html.acasa .panouri { gap: 6px; flex-wrap: wrap; }
+    html.acasa .panou { padding: 4px 12px; }
+    html.acasa .desen { max-height: 22vh; }
+    html.acasa .centru { gap: 10px; }
+    html.acasa .tastatura { gap: 5px; }
+    html.acasa .tastatura button { width: 38px; height: 42px; }
+  }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -86,6 +101,7 @@
     ['dreptunghi', 'Are patru unghiuri drepte și laturile opuse egale'], ['cub', 'Corp geometric cu 6 fețe pătrate'], ['sferă', 'Corp geometric rotund, ca o minge'],
   ];
   const BUN = /^[a-zăâîșț]{3,12}$/i;
+  const DUPA_VARIANTE = /^(care|ce) (cuvânt|cuvinte|dintre|variant|propoziți|grup|imagin|număr|formă|scriere|expresie)|ordine alfabetic|de mai jos|următo|nu este|nu e |intrus/i;
 
   function cuvantNou(ctx, folosite) {
     for (let t = 0; t < 80; t++) {
@@ -93,10 +109,12 @@
       const r = String(ex.choices[ex.correctIndex]).trim();
       if (!BUN.test(r) || folosite.has(r.toLowerCase())) continue;
       if (ex.prompt.toLowerCase().includes(r.toLowerCase()) || /liter|silab/i.test(ex.prompt)) continue;
-      return { cuvant: r.toUpperCase(), indiciu: ex.prompt, vizual: ex.visual || null, materie: ex.topic || '' };
+      // acasă: fără indiciile care au nevoie de variante ca să poată fi ghicite („Care cuvânt este primul în ordine alfabetică?”)
+      if (ctx.acasa && DUPA_VARIANTE.test(ex.prompt.trim())) continue;
+      return { cuvant: r.toUpperCase(), indiciu: ex.prompt, vizual: ex.visual || null, materie: ex.topic || '', ex };
     }
     const lista = REZERVA.filter(([w]) => !folosite.has(w));
-    const [w, ind] = lista[Math.floor(Math.random() * lista.length)] || REZERVA[0];
+    const [w, ind] = lista[Math.floor(ctx.rand() * lista.length)] || REZERVA[0];
     return { cuvant: w.toUpperCase(), indiciu: ind, materie: 'Matematică' };
   }
 
@@ -125,12 +143,43 @@
       `Cine completează cuvântul primește încă ${BONUS} puncte.`,
       `Se joacă ${CUVINTE_PE_DUEL} cuvinte (sau, pe timp, câte încap). Câștigă cine are mai multe puncte.`,
     ],
+    reguliAcasa: {
+      singur: [
+        'Pe ecran apare un indiciu (o întrebare din lecții) și câte o liniuță pentru fiecare literă a răspunsului.',
+        'Alege câte o literă. Dacă e în cuvânt, apare la locul ei.',
+        `Literă greșită = se mai desenează o bucată. Ai voie la ${GRESELI - 1} greșeli la fiecare cuvânt.`,
+        `Câte cuvinte ghicești din ${CUVINTE_PE_DUEL}? Nu te grăbește nimeni!`,
+      ],
+      kooli: [
+        'Pe ecran apare un indiciu (o întrebare din lecții) și câte o liniuță pentru fiecare literă a răspunsului.',
+        'Tu și Kooli alegeți pe rând câte o literă. Literă bună = un punct și mai alegi o dată.',
+        'Literă greșită = se mai desenează o bucată, iar rândul trece la celălalt.',
+        `Cine completează cuvântul primește încă ${BONUS} puncte. După ${CUVINTE_PE_DUEL} cuvinte, câștigă cine are mai multe puncte.`,
+      ],
+      familie: [
+        'Pe ecran apare un indiciu (o întrebare din lecții) și câte o liniuță pentru fiecare literă a răspunsului.',
+        'Alegeți pe rând câte o literă. Literă bună = un punct și mai alegi o dată.',
+        'Literă greșită = se mai desenează o bucată, iar rândul trece la celălalt.',
+        `Cine completează cuvântul primește încă ${BONUS} puncte. După ${CUVINTE_PE_DUEL} cuvinte, câștigă cine are mai multe puncte.`,
+      ],
+      online: [
+        'Amândoi vedeți același indiciu (o întrebare din lecții) și aceleași liniuțe.',
+        'Alegeți pe rând câte o literă, fiecare pe telefonul lui. Literă bună = un punct și mai alegi o dată.',
+        'Literă greșită = se mai desenează o bucată, iar rândul trece la celălalt.',
+        `Cine completează cuvântul primește încă ${BONUS} puncte. După ${CUVINTE_PE_DUEL} cuvinte, câștigă cine are mai multe puncte.`,
+      ],
+    },
     meci(ctx) {
       const alt = (s) => (s === 'left' ? 'right' : 'left');
+      const solo = ctx.solo;
       const puncte = { left: 0, right: 0 };
       const folosite = new Set();
       let nr = 0;
-      let cine = Math.random() < 0.5 ? 'left' : 'right';
+      let ghiciteSolo = 0; // singur: câte cuvinte ai ghicit
+      // singur: mereu tu; altfel cine începe iese la întâmplare (online: la fel pe ambele telefoane)
+      let cine = solo ? 'left' : ctx.rand() < 0.5 ? 'left' : 'right';
+      // acasă: „tu” e copilul care ține telefonul (singur, cu Kooli, online pe telefonul lui); cu familia, pe nume
+      const eTu = (side) => solo || (ctx.esteLocal(side) && ctx.mod !== 'familie');
 
       const panou = {
         left: el('div', { class: 'panou left' }),
@@ -142,17 +191,27 @@
       const cuvantEl = el('div', { class: 'cuvant' });
       const cron = el('i');
       const tastatura = el('div', { class: 'tastatura' });
-      const centru = el('div', { class: 'centru' }, desen, el('div', { class: 'joc' }, indiciu, cuvantEl, tastatura));
-      ctx.zona.append(el('div', { class: 'panouri' }, panou.left, rundaInfo, panou.right), el('div', { class: 'cronometru' }, cron), centru);
+      const cineAlege = ctx.acasa ? el('div', { class: 'cine-alege' }) : null;
+      const centru = el('div', { class: 'centru' }, desen, el('div', { class: 'joc' }, indiciu, cuvantEl, cineAlege, tastatura));
+      ctx.zona.append(...[el('div', { class: `panouri ${solo ? 'solo' : ''}` }, panou.left, rundaInfo, panou.right), solo ? null : el('div', { class: 'cronometru' }, cron), centru].filter(Boolean));
 
       let w, ghicite, greseli, butoane, ceas;
+      let laAlegere = null; // jucătorul de pe acest telefon poate alege acum o literă
       const deseneazaPanouri = () => {
         for (const s of ['left', 'right']) {
-          panou[s].textContent = `${ctx.jucator(s).nume}: ${puncte[s]} p`;
+          panou[s].textContent = solo ? `${ctx.jucator(s).nume}: ${ghiciteSolo === 1 ? '1 cuvânt ghicit' : `${ghiciteSolo} cuvinte ghicite`}` : `${ctx.jucator(s).nume}: ${puncte[s]} p`;
           panou[s].classList.toggle('activ', s === cine);
         }
         rundaInfo.textContent = ctx.durata ? `Cuvântul ${nr}` : `Cuvântul ${nr} din ${CUVINTE_PE_DUEL}`;
       };
+      const libera = (l) => butoane?.[l] && !ghicite.has(l) && !butoane[l].classList.contains('nu') && !tastatura.classList.contains('blocat');
+      // un clic (sau o tastă) pe o literă: doar când e rândul jucătorului de pe acest telefon
+      function apasa(l) {
+        if (!laAlegere || !libera(l)) return;
+        const gata = laAlegere;
+        laAlegere = null;
+        gata({ l });
+      }
 
       function porneste() {
         nr++;
@@ -163,7 +222,7 @@
         desen.querySelectorAll('.p').forEach((p) => p.classList.remove('vizibil'));
         indiciu.replaceChildren(...[el('small', {}, `Indiciu · ${w.materie}`), w.vizual ? el('div', { style: { fontSize: '2em' } }, w.vizual) : null, w.indiciu].filter(Boolean));
         butoane = {};
-        tastatura.replaceChildren(...ALFABET.map((l) => (butoane[l] = el('button', { onclick: () => alege(l) }, l))));
+        tastatura.replaceChildren(...ALFABET.map((l) => (butoane[l] = el('button', { onclick: () => apasa(l) }, l))));
         tastatura.classList.remove('blocat');
         deseneazaCuvant();
         tura();
@@ -178,24 +237,62 @@
         );
       }
 
+      // Kooli: uneori „știe” o literă din cuvânt, altfel încearcă una dintre literele cele mai folosite în română
+      const FRECVENTE = 'EAIRNTULCSOĂDPMȘÎFVȚBGÂZHJXKYWQ'.split('');
+      function alegereKooli() {
+        const libere = ALFABET.filter(libera);
+        const bune = libere.filter((l) => w.cuvant.includes(l));
+        if (bune.length && Math.random() < 0.3) return { l: bune[Math.floor(Math.random() * bune.length)] };
+        const sus = FRECVENTE.filter((l) => libere.includes(l)).slice(0, 5);
+        const din = sus.length ? sus : libere;
+        return { l: din[Math.floor(Math.random() * din.length)] };
+      }
+
       function tura() {
         deseneazaPanouri();
         clearTimeout(ceas);
-        cron.style.transition = 'none';
-        cron.style.transform = 'scaleX(1)';
-        void cron.offsetWidth;
-        cron.style.transition = `transform ${ctx.timp(TIMP)}s linear`;
-        cron.style.transform = 'scaleX(0)';
-        ceas = ctx.dupa(TIMP * 1000, () => {
-          ctx.sunet.gresit();
-          centru.append(el('div', { class: 'mesaj-mare' }, 'Timpul a expirat! ⏱'));
-          cine = alt(cine);
-          tura();
-        }, true);
+        laAlegere = null;
+        const j = ctx.jucator(cine);
+        const local = ctx.esteLocal(cine);
+        tastatura.classList.toggle('asteapta', !local);
+        if (cineAlege) {
+          cineAlege.className = `cine-alege ${local && eTu(cine) ? 'tu' : ''}`;
+          cineAlege.textContent = solo ? 'Alege o literă! 👇' : j.bot ? '🤖 Kooli alege o literă…' : !local ? `⏳ ${j.nume} alege o literă…` : eTu(cine) ? 'E rândul tău: alege o literă! 👇' : `${j.nume}, alege o literă! 👇`;
+        }
+        // singur: fără cronometru (nu trece rândul la nimeni)
+        if (!solo) {
+          cron.style.transition = 'none';
+          cron.style.transform = 'scaleX(1)';
+          void cron.offsetWidth;
+          cron.style.transition = `transform ${ctx.timp(TIMP)}s linear`;
+          cron.style.transform = 'scaleX(0)';
+        }
+        ctx.mutare(cine, {
+          local(gata) {
+            laAlegere = gata;
+            // timpul expirat îl hotărăște doar telefonul celui care alege (online îl trimite celuilalt ca mutare)
+            if (!solo) ceas = ctx.dupa(TIMP * 1000, () => ((laAlegere = null), gata({ l: '' })), true);
+          },
+          bot: alegereKooli,
+          aplica(d) {
+            clearTimeout(ceas);
+            laAlegere = null;
+            const l = typeof d?.l === 'string' ? d.l : '';
+            if (!l) return expirat();
+            if (!libera(l)) return tura(); // n-ar trebui să se întâmple: mai alege o dată
+            alege(l);
+          },
+        });
+      }
+
+      function expirat() {
+        ctx.sunet.gresit();
+        centru.append(el('div', { class: 'mesaj-mare' }, 'Timpul a expirat! ⏱'));
+        cine = alt(cine);
+        tura();
       }
 
       function alege(l) {
-        if (ghicite.has(l) || butoane[l].classList.contains('nu') || tastatura.classList.contains('blocat')) return;
         const are = w.cuvant.includes(l);
         if (are) {
           ghicite.add(l);
@@ -207,8 +304,9 @@
           if ([...w.cuvant].every((x) => ghicite.has(x))) {
             puncte[cine] += BONUS;
             ctx.sunet.fanfaraMica();
-            centru.append(el('div', { class: 'mesaj-mare' }, `${ctx.jucator(cine).nume} a ghicit cuvântul! +${BONUS} 🎉`));
-            return terminaCuvant();
+            if (solo) ghiciteSolo++;
+            centru.append(el('div', { class: 'mesaj-mare' }, solo ? 'Ai ghicit cuvântul! 🎉' : `${ctx.jucator(cine).nume} a ghicit cuvântul! +${BONUS} 🎉`));
+            return terminaCuvant(true);
           }
           tura();
         } else {
@@ -221,32 +319,42 @@
             ctx.sunet.trist();
             deseneazaCuvant(null, true);
             centru.append(el('div', { class: 'mesaj-mare' }, `Cuvântul era ${w.cuvant}`));
-            return terminaCuvant();
+            return terminaCuvant(false);
           }
-          cine = alt(cine);
+          if (!solo) cine = alt(cine);
           tura();
         }
       }
 
       function final(mesaj) {
         const l = puncte.left, r = puncte.right;
-        ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: { ...puncte }, mesaj });
+        ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: { ...puncte }, mesaj, scorEticheta: 'puncte' });
+      }
+      function finalSolo() {
+        const g = ghiciteSolo;
+        const scorText = `${g} din ${CUVINTE_PE_DUEL} cuvinte ghicite`;
+        if (!g) return ctx.sfarsit({ winner: 'right', scores: { left: 0 }, titlu: 'Data viitoare iese!', mesaj: 'Cuvintele au fost grele de data asta. Mai încearcă: poți! 💪', scorText });
+        ctx.sfarsit({ winner: 'left', scores: { left: g }, titlu: g === CUVINTE_PE_DUEL ? 'Toate cuvintele! 🌟' : g === 1 ? 'Ai ghicit un cuvânt!' : `Ai ghicit ${g} cuvinte!`, mesaj: 'Bravo! Literă cu literă, ai dezlegat indiciile.', scorText });
       }
       ctx.laTimp = () => final('⏰ S-a terminat timpul!');
-      function terminaCuvant() {
+      function terminaCuvant(ghicit) {
         clearTimeout(ceas);
+        laAlegere = null;
         cron.style.transition = 'none';
         tastatura.classList.add('blocat');
+        if (cineAlege) cineAlege.textContent = '';
+        // acasă: indiciul și cuvântul intră în raportul pentru familie (la școală, ca înainte, nu)
+        if (ctx.acasa && w.ex) for (const s of solo ? ['left'] : ['left', 'right']) if (!ctx.esteBot(s)) ctx.noteaza(w.ex, ghicit, s);
         deseneazaPanouri();
-        if (!ctx.durata && nr >= CUVINTE_PE_DUEL) return ctx.dupa(2200, () => final(`S-au ghicit ${CUVINTE_PE_DUEL} cuvinte.`));
-        cine = nr % 2 ? alt(cine) : cine;
+        if (!ctx.durata && nr >= CUVINTE_PE_DUEL) return ctx.dupa(2200, () => (solo ? finalSolo() : final(ctx.acasa ? `Gata, ați jucat toate cele ${CUVINTE_PE_DUEL} cuvinte!` : `S-au ghicit ${CUVINTE_PE_DUEL} cuvinte.`)));
+        if (!solo) cine = nr % 2 ? alt(cine) : cine;
         ctx.dupa(2600, porneste);
       }
 
       // tastatura fizică
       const onKey = (e) => {
         const l = e.key.toUpperCase();
-        if (butoane?.[l]) (e.preventDefault(), alege(l));
+        if (butoane?.[l]) (e.preventDefault(), apasa(l));
       };
       window.addEventListener('keydown', onKey);
       porneste();

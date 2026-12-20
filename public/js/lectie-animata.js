@@ -1151,6 +1151,8 @@ export async function porneste() {
                 : $('a', { class: 'btn-mare', href: linkJocTabla(), style: { textDecoration: 'none' } }, '🎮 Acum un joc!'),
           COPIL && APOI ? null : COPIL ? $('a', { class: 'btn-alb', href: linkLista() }, '📚 Altă lecție') : $('button', { class: 'btn-alb', onclick: () => location.reload() }, '🔁 Lecția din nou'),
           COPIL && INFO?.copil.grade === 0 && !APOI ? $('a', { class: 'btn-alb', href: linkJoaca() }, '🎮 Hai la joacă') : null,
+          // „nu știu ce să joc”: roata alege jocul (acasă, oricare clasă)
+          COPIL && !APOI ? $('a', { class: 'btn-alb', href: `${linkJoaca()}&roata=1` }, '🎡 Roata jocurilor') : null,
           COPIL && INFO?.copil.grade !== 0 ? $('a', { class: 'btn-alb', href: linkAcasa() }, '🏠 Acasă') : null,
         ]).filter(Boolean)),
     ].filter(Boolean)));

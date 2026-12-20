@@ -278,3 +278,27 @@ html.fara-limita .cronometru { visibility: hidden; }
 .volum-cutie { display: flex; align-items: center; gap: 4px; background: #f1f3f7; border-radius: 10px; padding-right: 8px; }
 .volum-cutie .volum { width: 90px; accent-color: var(--albastru, #2563c9); cursor: pointer; }
 @media (max-width: 640px) { .volum-cutie .volum { width: 60px; } .btn-acasa { padding: 8px; } }
+
+/* ---------- acasă: singur, cu Kooli, cu familia, online ---------- */
+.mod-acasa { display: inline-block; margin-top: 8px; padding: 6px 16px; border-radius: 999px; background: #fff3c2; font-weight: 900; font-size: 1.1rem; }
+.asteptare-online { display: flex; align-items: center; gap: 12px; padding: 14px 22px; border-radius: 16px; background: #fff; font-weight: 800; font-size: 1.15rem; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+.asteptare-online .rotita { width: 22px; height: 22px; border-radius: 50%; border: 4px solid #e3efff; border-top-color: var(--albastru); animation: roteste 1s linear infinite; }
+@keyframes roteste { to { transform: rotate(360deg); } }
+.intrebare.la-kooli, .intrebare.la-distanta { position: relative; }
+.intrebare.la-kooli .varianta, .intrebare.la-kooli .pot-a, .intrebare.la-kooli .pot-b,
+.intrebare.la-distanta .varianta, .intrebare.la-distanta .pot-a, .intrebare.la-distanta .pot-b { pointer-events: none; }
+.cine-raspunde { text-align: center; font-weight: 900; color: var(--albastru); font-size: clamp(.85rem, 2vmin, 1.1rem); animation: clipeste 1.4s ease-in-out infinite; }
+.raspuns-dat .cine-raspunde { animation: none; visibility: hidden; }
+@keyframes clipeste { 50% { opacity: .45; } }
+.nota-revansa:empty { display: none; }
+.nota-revansa { font-weight: 900; color: var(--albastru); }
+.aviz-online { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 50; display: flex; gap: 10px; align-items: center; background: #fff3c2; border-radius: 14px; padding: 10px 14px; font-weight: 800; box-shadow: 0 6px 20px rgba(0,0,0,.15); }
+/* Kooli / prietenul de departe: jumătatea lui de ecran e doar de privit */
+.jumatate.la-kooli, .jumatate.la-distanta { pointer-events: none; }
+/* acasă, pe telefon: bara de sus mai simplă (literele mari și ecranul complet sunt pentru tabla din clasă) */
+html.acasa .bara .titlu { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+@media (max-width: 640px) {
+  html.acasa .bara .btn-litere, html.acasa .bara .btn-ecran { display: none; }
+  html.acasa .bara .titlu { font-size: 1rem; }
+  html.acasa .bara .volum { width: 70px; }
+}

@@ -8,10 +8,11 @@ export const DIFICULTATI = {
   3: { id: 3, nume: 'Greu', culoare: 'rosu' },
 };
 const FISIERE = {
+  0: ['c0-ascultare'], // pregătitoarea: cărți de ascultat (le citește vocea)
   1: ['c1-usor', 'c1-normal', 'c1-greu'],
   2: ['c2-usor', 'c2-normal', 'c2-greu'],
   3: ['c3-usor', 'c3-normal', 'c3-greu'],
-  4: [],
+  4: ['c4-usor', 'c4-normal', 'c4-greu'],
 };
 // poveștile de la început, cu dificultatea lor
 const VECHI = { 'ghemul-rosu': 1, 'ariciul-casa': 2, 'fulgul-curajos': 1, 'casca-lui-andrei': 2, 'vrabia-bunicii': 2, 'ceasul-grabit': 2, 'harta-din-pod': 2, 'zmeul-lui-tudor': 2 };
@@ -21,7 +22,7 @@ const cache = new Map();
 export async function cartiClasa(clasa) {
   if (cache.has(clasa)) return cache.get(clasa);
   const fisiere = FISIERE[clasa] || [];
-  const loturi = await Promise.all(fisiere.map((f) => import(`./${f}.js`).then((m) => ({ d: f.endsWith('usor') ? 1 : f.endsWith('normal') ? 2 : 3, carti: m.default })).catch(() => ({ d: 1, carti: [] }))));
+  const loturi = await Promise.all(fisiere.map((f) => import(`./${f}.js`).then((m) => ({ d: f.endsWith('usor') || f.endsWith('ascultare') ? 1 : f.endsWith('normal') ? 2 : 3, carti: m.default })).catch(() => ({ d: 1, carti: [] }))));
   const noi = loturi.flatMap(({ d, carti }) =>
     carti.map((c) => ({
       id: c.id,

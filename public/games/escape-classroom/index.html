@@ -87,7 +87,39 @@
       `Profesorul alege: fără grabă, până deschideți toate lacătele, sau pe timp. Pe timp, un răspuns greșit vă costă ${PENALIZARE} secunde!`,
       'Deschideți toate cele trei lacăte și ați evadat! La final, toți elevii prezenți primesc recompense.',
     ],
+    descriereAcasa: {
+      singur: 'Ușa clasei s-a încuiat cu trei lacăte! Răspunde la întrebări ca să afli codurile și să evadezi.',
+      kooli: 'Ușa clasei s-a încuiat cu trei lacăte! Tu și Kooli lucrați împreună, pe rând, ca să aflați codurile și să evadați.',
+      familie: 'Ușa clasei s-a încuiat cu trei lacăte! Lucrați împreună, pe rând, ca să aflați codurile și să evadați.',
+      online: 'Ușa clasei s-a încuiat cu trei lacăte! Tu și prietenul tău lucrați împreună, pe rând, ca să aflați codurile și să evadați.',
+    },
+    reguliAcasa: {
+      singur: [
+        `Fiecare lacăt are un cod de ${CIFRE} cifre. Fiecare răspuns corect dezvăluie o cifră.`,
+        'Răspuns greșit? Lacătul nu se deschide, dar primești altă întrebare. Fără grabă!',
+        'Deschide toate cele trei lacăte și ai evadat! Cu cât greșești mai puțin, cu atât mai multe stele ⭐.',
+      ],
+      kooli: [
+        'Tu și Kooli sunteți în aceeași echipă! Răspundeți pe rând: o întrebare tu, una Kooli.',
+        `Fiecare lacăt are un cod de ${CIFRE} cifre. Fiecare răspuns corect dezvăluie o cifră.`,
+        'Răspuns greșit? Lacătul nu se deschide și e rândul celuilalt. Kooli mai greșește și el!',
+        'Deschideți toate cele trei lacăte și ați evadat împreună!',
+      ],
+      familie: [
+        'Jucați în aceeași echipă! Răspundeți pe rând: o întrebare unul, una celălalt.',
+        `Fiecare lacăt are un cod de ${CIFRE} cifre. Fiecare răspuns corect dezvăluie o cifră.`,
+        'Răspuns greșit? Lacătul nu se deschide și e rândul celuilalt. Vă puteți sfătui!',
+        'Deschideți toate cele trei lacăte și ați evadat împreună!',
+      ],
+      online: [
+        'Tu și prietenul tău sunteți în aceeași echipă, fiecare pe telefonul lui. Răspundeți pe rând.',
+        `Fiecare lacăt are un cod de ${CIFRE} cifre. Fiecare răspuns corect dezvăluie o cifră.`,
+        'Răspuns greșit? Lacătul nu se deschide și e rândul celuilalt.',
+        'Deschideți toate cele trei lacăte și ați evadat împreună!',
+      ],
+    },
     meci(ctx) {
+      if (ctx.acasa) return acasa(ctx);
       const coduri = LACATE.map(() => Array.from({ length: CIFRE }, () => Math.floor(Math.random() * 10)));
       let lacat = 0;
       let cifra = 0;
@@ -164,6 +196,104 @@
       urmatoarea();
     },
   });
+
+  // ======================= acasă: singur sau împreună (cu Kooli, cu familia, online), fără grabă =======================
+  function acasa(ctx) {
+    const impreuna = !ctx.solo;
+    const coduri = LACATE.map(() => Array.from({ length: CIFRE }, () => Math.floor(ctx.rand() * 10))); // online: același cod pe ambele telefoane
+    let lacat = 0;
+    let cifra = 0;
+    let greseli = 0;
+    const corecte = { left: 0, right: 0 };
+    let rand = 'left'; // împreună: pe rând, începe copilul (online: cel care a invitat)
+    const start = Date.now();
+    const randuri = LACATE.map(([ic, nume], i) => {
+      const cifre = coduri[i].map(() => el('div', { class: 'cifra' }, '?'));
+      const r = el('div', { class: 'lacat' }, el('span', { class: 'ic' }, '🔒'), el('div', {}, el('div', { class: 'nume-l' }, `${ic} ${nume}`), el('div', { class: 'cifre' }, cifre)));
+      r.cifre = cifre;
+      return r;
+    });
+    const ceas = el('div', { class: 'ceas-mare' });
+    const poveste = el('div', { class: 'poveste' });
+    const dreapta = el('div', { class: 'intrebari-col' });
+    ctx.zona.append(el('div', { class: 'usa-col' }, ceas, el('div', { class: 'usa' }, randuri)), el('div', { class: 'intrebari-col' }, poveste, dreapta));
+    const timp = () => {
+      const s = Math.floor((Date.now() - start) / 1000);
+      return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+    };
+    // fără grabă: ceasul doar numără cât ați stat în clasă (online, fiecare telefon îl numără pe al lui)
+    const afiseazaCeas = () => (ceas.textContent = `⏱ ${timp()}`);
+    ctx.interval(1000, afiseazaCeas);
+    const deseneaza = () => randuri.forEach((r, i) => r.classList.toggle('activ', i === lacat));
+    const nume = (s) => ctx.jucator(s).nume;
+    const lui = (s) => ((ctx.online && s === ctx.eu) || (ctx.esteBot('right') && s === 'left') ? 'tău' : ctx.jucator(s).bot ? 'lui Kooli' : `lui ${nume(s)}`);
+    const stele = () => (greseli <= 1 ? 3 : greseli <= 3 ? 2 : 1);
+
+    function final() {
+      ctx.sunet.usa();
+      const g = greseli === 1 ? 'o greșeală' : `${greseli} greșeli`;
+      if (!impreuna) {
+        const t = Math.floor((Date.now() - start) / 1000);
+        const cheie = `jocuri:record:escape-classroom:${ctx.stanga.nume}`;
+        let record = 0;
+        try {
+          record = Number(localStorage.getItem(cheie)) || 0;
+          if (!record || t < record) localStorage.setItem(cheie, String(t));
+        } catch {}
+        const rec = record && t < record ? ' Record nou! 🏅' : record ? ` Recordul tău: ${Math.floor(record / 60)}:${String(record % 60).padStart(2, '0')}.` : '';
+        return ctx.sfarsit({ winner: 'left', scores: { left: corecte.left }, titlu: 'Ai evadat! 🎉', mesaj: `Ai deschis toate cele trei lacăte în ${timp()}, cu ${g}.${rec}`, scorText: `${'⭐'.repeat(stele())} · ${corecte.left} corecte` });
+      }
+      // împreună nu e un câștigător: amândoi au evadat (online, același mesaj pe ambele telefoane, deci fără timp)
+      ctx.sfarsit({ impreuna: true, titlu: 'Ați evadat împreună!', scores: { ...corecte }, mesaj: `${'⭐'.repeat(stele())} Ați deschis toate cele trei lacăte${ctx.online ? '' : ` în ${timp()}`}, cu ${g}.` });
+    }
+
+    function urmatoarea() {
+      const cine = rand;
+      const j = ctx.jucator(cine);
+      poveste.textContent = `${LACATE[lacat][0]} ${LACATE[lacat][1]}: cifra ${cifra + 1} din ${CIFRE}${impreuna ? ` · rândul ${lui(cine)}` : ''}`;
+      // (online, răspunsul prietenului poate fi deja sosit: atunci onRaspuns vine chiar acum, înainte ca nodul să fie pe pagină)
+      dreapta.replaceChildren();
+      const nod = ctx.raspunsuri(ctx.intrebare(cine), {
+        side: cine,
+        taste: ['1', '2', '3', '4'],
+        onRaspuns(corect) {
+          if (impreuna) rand = cine === 'left' ? 'right' : 'left';
+          if (corect) {
+            corecte[cine]++;
+            ctx.sunet.ok();
+            ctx.sunet.tastatura();
+            const c = randuri[lacat].cifre[cifra];
+            c.textContent = coduri[lacat][cifra];
+            c.classList.add('noua');
+            cifra++;
+            if (cifra >= CIFRE) {
+              randuri[lacat].classList.add('deschis');
+              randuri[lacat].querySelector('.ic').textContent = '🔓';
+              ctx.sunet.deschis();
+              dreapta.append(el('div', { class: 'mesaj-mare' }, `🔓 Cod: ${coduri[lacat].join('')}!`));
+              lacat++;
+              cifra = 0;
+              deseneaza();
+              if (lacat >= LACATE.length) return ctx.dupa(1500, final);
+              return ctx.dupa(1800, urmatoarea);
+            }
+            if (impreuna && !j.bot) dreapta.append(el('div', { class: 'mesaj-mare' }, `Bravo, ${j.nume}!`));
+            ctx.dupa(1100, urmatoarea);
+          } else {
+            greseli++;
+            ctx.sunet.gresit();
+            ctx.sunet.lacat();
+            dreapta.append(el('div', { class: 'mesaj-mare' }, impreuna ? `🔒 Nu s-a deschis. E rândul ${lui(rand)}!` : '🔒 Lacătul nu s-a deschis. Mai încearcă!'));
+            ctx.dupa(2200, urmatoarea);
+          }
+        },
+      });
+      dreapta.prepend(nod);
+    }
+    afiseazaCeas();
+    deseneaza();
+    urmatoarea();
+  }
 })();
 </script>
 </body>
