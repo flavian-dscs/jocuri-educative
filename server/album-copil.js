@@ -197,6 +197,10 @@ const JOCURI = [
   ['stiai-lectii-4', 'stiai', '🔦', 'Prima unitate de curiozități', 'ai terminat 4 lecții „Știai că?”', (id) => n("SELECT COUNT(*) AS n FROM drum WHERE student_id = ? AND facuta = 1 AND lesson LIKE '%-stiai-%'", id), 4],
   ['stiai-lectii-12', 'stiai', '🚀', 'Explorator curios', 'ai terminat 12 lecții „Știai că?”', (id) => n("SELECT COUNT(*) AS n FROM drum WHERE student_id = ? AND facuta = 1 AND lesson LIKE '%-stiai-%'", id), 12],
   ['stiai-lectii-20', 'stiai', '🧠', 'Enciclopedie vie', 'ai terminat 20 de lecții „Știai că?”', (id) => n("SELECT COUNT(*) AS n FROM drum WHERE student_id = ? AND facuta = 1 AND lesson LIKE '%-stiai-%'", id), 20],
+  // 🏛️ Muzeul meu
+  ['muzeu-1', 'muzeu', '🦴', 'Primul exponat', 'ai pus primul exponat în vitrina muzeului tău', (id) => n('SELECT COUNT(*) AS n FROM muzeu_exponate WHERE student_id = ?', id), 1],
+  ['muzeu-10', 'muzeu', '🦕', '10 exponate', 'ai 10 exponate în muzeul tău', (id) => n('SELECT COUNT(*) AS n FROM muzeu_exponate WHERE student_id = ?', id), 10],
+  ['muzeu-dino', 'muzeu', '🦖', 'Paleontolog', 'ai vizitat toți dinozaurii din muzeu', (id) => n("SELECT COUNT(*) AS n FROM muzeu_exponate WHERE student_id = ? AND sala = 'dinozauri'", id), require('./muzeu').exponate('dinozauri').length],
   ['recap-20', 'recapitulare', '🧠', '20 de recapitulări', 'ai făcut 20 de recapitulări', (id) => n('SELECT COUNT(*) AS n FROM recap_familie_zi WHERE student_id = ?', id), 20],
 ].map(([cheie, grup, icon, nume, descriere, cate, prag]) => ({ cheie, grup, icon, nume, descriere, cate, prag }));
 const JOC = new Map(JOCURI.map((x) => [x.cheie, x]));
@@ -225,7 +229,7 @@ function verificaJocuri(studentId, grupuri = null) {
 const RUTE = {
   meserii: ['meserii'], traseu: ['traseu'], 'trasee-mele': ['traseu', 'trasee-mele'], lume: ['lume'], animale: ['animale'],
   magazin: ['magazin'], desene: ['desene'], duel: ['duel'], 'duel-live': ['duel'], recapitulare: ['recapitulare'],
-  'stiai-azi': ['stiai'], lectie: ['stiai'],
+  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'],
 };
 const grupRuta = (cale) => RUTE[String(cale || '').split('/').filter(Boolean)[0]] || null;
 

@@ -8,6 +8,7 @@ import * as Kooli from './kooli.js';
 import { raftPovesti, noapteBunaParinte, noapteEcran, noapteBlocata } from './povesti-familie.js';
 import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
+import { muzeuEcran } from './muzeu.js';
 
 const app = document.getElementById('app');
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
@@ -3154,6 +3155,7 @@ function jocuriCard(c) {
     h('a', { class: 'f-joc lectii', href: `/lectie-animata.html?copil=${c.id}` }, h('span', { class: 'ic' }, '🎬'), h('b', {}, 'Lecții animate'), h('small', {}, 'Cu profesorii materiilor ⭐')),
     h('button', { class: 'f-joc povesti', onclick: () => povestiEcran(c) }, h('span', { class: 'ic' }, '📚'), h('b', {}, 'Povești'), h('small', {}, 'Ascultă, citește, răspunde')),
     h('button', { class: 'f-joc scriem', onclick: () => scriemFamilie(c) }, h('span', { class: 'ic' }, '✍️'), h('b', {}, 'Scriem'), h('small', {}, 'Litere și cifre cu degetul')),
+    h('button', { class: 'f-joc muzeu', onclick: () => muzeuEcran(c, { pagina, api, acasa, confetti: confettiSimplu }) }, h('span', { class: 'ic' }, '🏛️'), h('b', {}, 'Muzeul meu'), h('small', {}, 'Dinozauri și multe altele')),
     daca('lume', h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula'))),
     daca('meserii', h('button', { class: 'f-joc meserii', onclick: () => meseriiEcran(c) }, h('span', { class: 'ic' }, '👷'), h('b', {}, 'De-a meseriile'), h('small', {}, 'Doctor, pompier, pilot…'))),
     daca('traseu', h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!'))),
@@ -3230,7 +3232,7 @@ async function abtibildeEcran(c, { materie = null, tab = null } = {}) {
           h('h2', {}, m.nume, h('small', {}, ` · ${m.castigate}/${m.total}`)),
           m.completa ? h('div', { class: 'f-ok' }, '🎉 Pagină completă! Ai terminat toate lecțiile acestei materii. Bravo!') : null,
           h('div', { class: 'f-abtibilduri' }, m.abtibilduri.map((x, k) => (x.are
-            ? h('button', { class: 'f-abtibild lectie', onclick: () => spate.replaceChildren(card(h('h3', {}, `${x.icon} ${x.titlu}`), h('p', { class: 'f-mic' }, `Abțibildul lecției ${k + 1} de la ${m.nume}. L-ai câștigat când ai terminat lecția.`))) }, h('span', {}, x.icon), h('small', {}, x.titlu))
+            ? h('button', { class: `f-abtibild lectie ${m.subject === 'stiai' ? 'sclipitor' : ''}`, onclick: () => spate.replaceChildren(card(h('h3', {}, `${x.icon} ${x.titlu}`), h('p', { class: 'f-mic' }, `Abțibildul lecției ${k + 1} de la ${m.nume}. L-ai câștigat când ai terminat lecția.`))) }, h('span', {}, x.icon), h('small', {}, x.titlu))
             : h('div', { class: 'f-abtibild lectie gol', title: x.titlu }, h('span', {}, `${k + 1}`), h('small', {}, x.titlu)))))),
         h('p', { class: 'f-mic' }, 'Fiecare lecție are abțibildul ei: lecțiile de pe drum și lecțiile animate. Îl primești când termini lecția prima dată.')),
       spate,
@@ -3240,7 +3242,7 @@ async function abtibildeEcran(c, { materie = null, tab = null } = {}) {
     return [card(
       h('h2', {}, '🎮 Abțibildurile din jocuri'),
       h('p', { class: 'f-sub' }, `${d.jocuri.castigate} din ${d.jocuri.total}. Le câștigi exersând în jocuri: un nivel nou, un traseu terminat, un animăluț crescut…`),
-      h('div', { class: 'f-abtibilduri' }, d.jocuri.abtibilduri.map((x) => h('div', { class: `f-abtibild joc ${x.are ? '' : 'gol'}`, title: x.descriere },
+      h('div', { class: 'f-abtibilduri' }, d.jocuri.abtibilduri.map((x) => h('div', { class: `f-abtibild joc ${x.are ? '' : 'gol'} ${x.are && x.cheie.startsWith('stiai') ? 'sclipitor' : ''}`, title: x.descriere },
         h('span', {}, x.are ? x.icon : '🔒'), h('small', {}, x.name), x.are ? null : h('small', { class: 'f-cat' }, `${x.acum}/${x.prag}`)))),
       h('p', { class: 'f-mic' }, 'Nu contează viteza și nici dacă îi întreci pe alții: contează că exersezi.'))];
   }

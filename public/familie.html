@@ -284,6 +284,16 @@
   .f-abtibild-nou { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 8px; text-align: left; border: 0; font: inherit; cursor: pointer; width: 100%; }
   .f-abtibild-em { font-size: 2rem; }
   .f-abtibild.lectie { border-color: var(--mat); background: color-mix(in srgb, var(--mat) 8%, white); }
+  /* 💡 abțibildurile „Știai că?”: sclipitoare (o lumină trece peste ele, o steluță clipește) */
+  .f-abtibild.sclipitor { position: relative; overflow: hidden; border-color: #f5b301; background: linear-gradient(135deg, #fff8d6, #ffe58a); box-shadow: 0 0 0 2px #fff3b0, 0 4px 14px rgba(245,179,1,.35); }
+  .f-abtibild.sclipitor::before { content: ''; position: absolute; top: -30%; left: -80%; width: 50%; height: 160%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.85), transparent); transform: rotate(20deg); animation: f-sclipire 3.2s ease-in-out infinite; pointer-events: none; }
+  .f-abtibild.sclipitor::after { content: '✨'; position: absolute; top: 2px; right: 4px; font-size: 14px; animation: f-steluta 1.6s ease-in-out infinite; }
+  .f-abtibild.sclipitor > span:first-child { animation: f-pluteste 2.8s ease-in-out infinite; display: inline-block; }
+  .f-abtibild.sclipitor:nth-child(3n+1)::before { animation-delay: .7s; } .f-abtibild.sclipitor:nth-child(3n+2)::before { animation-delay: 1.4s; }
+  @keyframes f-sclipire { 0%, 55% { left: -80%; } 100% { left: 140%; } }
+  @keyframes f-steluta { 0%, 100% { opacity: .2; transform: scale(.6) rotate(0); } 50% { opacity: 1; transform: scale(1.15) rotate(20deg); } }
+  @keyframes f-pluteste { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+  @media (prefers-reduced-motion: reduce) { .f-abtibild.sclipitor::before, .f-abtibild.sclipitor::after, .f-abtibild.sclipitor > span:first-child { animation: none; } }
   .f-abtibild.lectie.gol { border-color: color-mix(in srgb, var(--mat) 35%, white); background: #f8fafc; }
   .f-abtibild.lectie small { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .f-pagina-lectii { border-radius: 18px; padding: 4px; }
@@ -692,6 +702,7 @@
   /* 📚 Povești (cititorul animat) și 🌙 noapte bună */
   .f-joc.povesti { background: linear-gradient(135deg, #7c3aed, #f472b6); }
   .f-joc.scriem { background: linear-gradient(135deg, #0ea5e9, #22c55e); }
+  .f-joc.muzeu { background: linear-gradient(135deg, #15803d, #a16207); }
   .pov-voci { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .pov-voce { border: 2px solid #e3e6f0; background: #fff; border-radius: 14px; padding: 8px 4px; display: grid; justify-items: center; gap: 2px; cursor: pointer; font: inherit; color: #2b2f45; }
   .pov-voce .ic { font-size: 1.8rem; }
