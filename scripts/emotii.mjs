@@ -24,6 +24,8 @@ const SINONIME = {
 // colegii din lecții: Dede (băieți) și Ailra (fete)
 // personajele care strălucesc: aura lor devine semi-transparentă (la ceilalți, părțile albe rămân întregi)
 const CU_LUMINA = new Set(['sclipi']);
+// personajele cu fundal gri, mai închis spre colțuri: umbra se compară cu fundalul din jur (altfel rămâne un văl gri)
+const CU_VIGNETA = new Set(['clepsi']);
 const COLEGI = { dede: 'dede', baiat: 'dede', ailra: 'ailra', fata: 'ailra' };
 const fara = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -57,7 +59,7 @@ for (const f of fs.readdirSync(sursa).sort()) {
   // „repaus” = personajul liniștit (primul cadru, de preferat din salut): stă între animații fără să-și schimbe mărimea
   const cuRepaus = stare === 'salut' || !lista[nume]?.includes('repaus');
   const argRepaus = cuRepaus ? [`--repaus=${path.join(IESIRE, `${nume}-repaus.webp`)}`] : [];
-  const lumina = CU_LUMINA.has(nume) ? ['--lumina'] : [];
+  const lumina = [...(CU_LUMINA.has(nume) ? ['--lumina'] : []), ...(CU_VIGNETA.has(nume) ? ['--vigneta'] : [])];
   execFileSync('python3', [path.join(RADACINA, 'scripts/emotii-fundal.py'), path.join(sursa, f), out, ...argRepaus, ...lumina], { stdio: 'inherit' });
   lista[nume] = [...new Set([...(lista[nume] || []), stare, ...(cuRepaus ? ['repaus'] : [])])].sort((a, b) => STARI.indexOf(a) - STARI.indexOf(b));
   const kb = Math.round(fs.statSync(out).size / 1024);

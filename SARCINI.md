@@ -22,8 +22,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    nu fără regulile sporturilor.
 
 **În așteptare (depind de Flavian)**
-- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni, Cifo, Labo. Lipsesc GIF-urile pentru Clepsi,
-  Globi, Noti, Penso, Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
+- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat).
+  Lipsesc GIF-urile pentru Globi, Noti, Penso, Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
 - [ ] Lecțiile rămase din clasa a IV-a (106): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
   Muzică 11 — după refacerea cu emoții. Fără lecțiile de sport (Ed. fizică 29): Flavian a spus „fără lecțiile la sport”.
@@ -32,7 +32,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] Muzeul meu: Sala Animalelor (cu sunetele animalelor; are nevoie de credite de voce), apoi Plante, Arheologie,
   Spațiu, Roci, Satul, Invenții. Dinozaurii: pozele de la Nano Banana.
 - [ ] „Știai că?” cu Sclipi: mai multe lecții și curiozități pe vârste.
-- [ ] Clepsi refăcut ca băiat (desen nou).
+- [x] Clepsi refăcut ca băiat (desen nou, cu mustață): poza fixă și emoțiile.
 
 **După toate lecțiile obligatorii**
 - [ ] Opționalele (372 de lecții, programele sunt în `curriculum/optionale/`).
