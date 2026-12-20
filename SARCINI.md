@@ -33,7 +33,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 1. [x] Emoțiile lui Globi și Noti.
 
 **Urmează (ordinea confirmată)**
-2. [ ] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
+2. [x] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
    Propunerea: doc-ul „Orașul Isteț — propunere”. Decis de Flavian (20 dec.): mai multe clădiri și meserii (20 în centru,
    18 în 3 cartiere, 36 de meserii); „De-a meseriile” rămâne și joc separat.
    - [x] Etapa 1, centrul (publicat în v112): 20 de clădiri (Casa mea, Gara, 18 meserii: 13 din „De-a meseriile”
