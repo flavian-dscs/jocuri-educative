@@ -6,7 +6,7 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 
 Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „în așteptare” depinde de el.
 
-**Gata (de publicat pe live)**
+**Publicat pe live (jocuri-v111, 20 decembrie 2026)**
 1. [x] Traseul, Mina și Magazinul în doi (cu Kooli, cu familia, cu un prieten online): Traseu = cursă (Kooli pe traseu /
    familia pe rând cu „umbra” copilului / online deodată); Mina = săpăm împreună până la comoară (pe rând cu Kooli, care
    cere ajutor când greșește; pe rând cu familia; online deodată); Magazin = familia joc de rol (unul cumpără, celălalt
