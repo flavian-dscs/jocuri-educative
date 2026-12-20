@@ -17,7 +17,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 1. [x] „Știai că?”: câte 2 unități noi pe clasă (40 de lecții noi, 140 în total). CP: Puii animalelor, Anotimpurile;
    I: Mașini și vehicule, Sunete și muzică; II: Animale din România, Apa; III: Hărți, busole și exploratori, Animalele
    și anotimpurile; IV: Energia și electricitatea, Clima și grija pentru planetă. Vocea lor vine după reînnoirea creditelor.
-1. [x] Emoțiile lui Globi.
+1. [x] Emoțiile lui Globi și Noti.
 
 **Urmează (ordinea confirmată)**
 2. [ ] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
@@ -29,8 +29,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    nu fără regulile sporturilor.
 
 **În așteptare (depind de Flavian)**
-- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi.
-  Lipsesc GIF-urile pentru Noti, Penso, Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
+- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti.
+  Lipsesc GIF-urile pentru Penso, Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
 - [ ] Lecțiile rămase din clasa a IV-a (106): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
   Muzică 11 — după refacerea cu emoții. Fără lecțiile de sport (Ed. fizică 29): Flavian a spus „fără lecțiile la sport”.

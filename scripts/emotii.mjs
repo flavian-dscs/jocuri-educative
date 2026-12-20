@@ -25,7 +25,7 @@ const SINONIME = {
 // personajele care strălucesc: aura lor devine semi-transparentă (la ceilalți, părțile albe rămân întregi)
 const CU_LUMINA = new Set(['sclipi']);
 // personajele cu fundal gri, mai închis spre colțuri: umbra se compară cu fundalul din jur (altfel rămâne un văl gri)
-const CU_VIGNETA = new Set(['clepsi', 'globi']);
+const CU_VIGNETA = new Set(['clepsi', 'globi', 'noti']);
 const COLEGI = { dede: 'dede', baiat: 'dede', ailra: 'ailra', fata: 'ailra' };
 const fara = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
