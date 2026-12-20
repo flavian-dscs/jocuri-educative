@@ -116,6 +116,14 @@ test('jocurile clasei acasă: catalog, rezultat, joc online între prieteni', as
     await p('POST', `/copii/${ioana.id}/joc-online/${tr.body.id}/accept`);
     const ev5 = (await p('GET', `/copii/${ioana.id}/joc-online/${tr.body.id}/ev?dupa=0&asteapta=0`)).body.ev;
     assert.deepEqual(ev5.map((e) => e.date), [{ tip: 'nivel', nivel: 'usor' }], 'prietenul află traseul');
+
+    // mina împreună (joc al aplicației)
+    const mi = await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'mina' });
+    assert.equal(mi.status, 201);
+    assert.equal(mi.body.titlu, 'Mina împreună');
+    const inv6 = (await p('GET', `/copii/${ioana.id}/joc-online`)).body.invitatii.find((x) => x.id === mi.body.id);
+    assert.equal(inv6.icon, '⛏️');
+    assert.equal((await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'nu-exista' })).status >= 400, true, 'doar jocuri cunoscute');
   } finally {
     server.close();
   }

@@ -135,6 +135,18 @@
   .f-kooli-final { position: relative; display: inline-block; }
   .f-kooli-final img { width: 140px; height: 140px; object-fit: contain; display: block; }
   .f-kooli-final span { position: absolute; right: -14px; top: 0; font-size: 2.6rem; }
+  /* mina în doi: tunelul comun */
+  .f-tunel { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 3px; padding-top: 42px; }
+  .f-tunel-cub { position: relative; aspect-ratio: 1; border-radius: 6px; background: #92400e; display: grid; place-items: center; font-size: clamp(14px, 4.6vw, 26px); box-shadow: inset 0 -3px 0 #0002; }
+  .f-tunel-cub.sapat { background: #fef3c7; box-shadow: none; border: 1px dashed #d6b35a; }
+  .f-tunel-cub.comoara { background: #fde68a; }
+  .f-tunel-mineri { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); display: flex; gap: 1px; animation: f-tunel-sap .55s ease-in-out infinite alternate; }
+  .f-tunel-mineri > * { width: 30px; height: 30px; flex: none; }
+  .f-tunel-mineri img, .f-tunel-mineri svg { width: 30px; height: 30px; object-fit: contain; }
+  .f-tunel-fata { font-size: 26px; line-height: 30px; text-align: center; }
+  @keyframes f-tunel-sap { to { transform: translateX(-50%) translateY(-4px) rotate(-4deg); } }
+  .f-mina-cap { display: flex; align-items: center; gap: 10px; margin-top: 10px; min-height: 64px; font-weight: 600; }
+  .f-mina-cap img { width: 64px; height: 64px; object-fit: contain; flex: none; }
   /* cursa pe traseu în doi: rezultatul */
   .f-cursa-rez { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: center; background: #f1f5f9; border-radius: 14px; padding: 10px 14px; margin: 10px 0; text-align: left; }
   .f-cursa-rez.castig { background: #fff4d6; border: 2px solid #fcd34d; }
