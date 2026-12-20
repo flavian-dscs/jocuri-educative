@@ -1023,6 +1023,7 @@ router.post('/copii/:id/sah/razboi', (req, res) => res.json(Sah.razboi(copilul(r
 router.post('/copii/:id/sah/colectie', (req, res) => res.json(Sah.colectie(copilul(req), req.body || {})));
 router.post('/copii/:id/sah/problema', (req, res) => res.json(Sah.rezolva(copilul(req), req.body || {})));
 router.post('/copii/:id/sah/indiciu', (req, res) => res.json(Sah.indiciu(copilul(req), req.body || {})));
+router.post('/copii/:id/sah/partida', (req, res) => res.json(Sah.partida(copilul(req), req.body || {})));
 // 🎨 Bătălia Culorilor: joaca în parc, Laboratorul cu întrebări, stropitorile și abilitățile
 const Culori = require('../culori');
 router.get('/copii/:id/culori', (req, res) => res.json(Culori.pentruCopil(copilul(req))));

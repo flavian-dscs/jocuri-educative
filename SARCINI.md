@@ -68,7 +68,13 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      Matul ascuns), deschise de centuri; câte 3 pe zi pe nivel, aceleași pentru toți copiii; 90 pe nivel, fiecare cu
      o singură rezolvare (scripts/sah-probleme.mjs). Indiciu de la Pioni, 2 bănuți pe problemă (6 pe zi), seria
      zilelor cu premii la 3/7/14/30 zile, 3 abțibilduri noi.
-   - [ ] Etapa 3: partide cu Pioni (3 niveluri) și cu familia; treapta 5 (strategii), centura albastră.
+   - [x] Etapa 3: partide adevărate (8×8) cu Pioni, pe 3 niveluri (🐣 Pioni învață, 🦊 Pioni se pricepe,
+     🦁 Pioni campionul; o victorie deschide nivelul următor), cu albele sau cu negrele (tabla se întoarce), mută
+     înapoi, renunț, partida neterminată se reia. La nivelurile 1–2, Pioni îl avertizează pe copil când îi rămâne o
+     piesă neapărată. Victoriile aduc 3/5/8 bănuți (primele 4 pe zi). Partide în familie pe același telefon (fără
+     bănuți). Remizele: pat, material prea puțin, repetarea de 3 ori, partida foarte lungă. Serverul rejoacă toată
+     partida. Treapta 5 „Primele strategii” (centrul, scoate piesele, ai grijă de piese, furculița, capcane de mat)
+     cu centura albastră. 4 abțibilduri noi.
    - [ ] Etapa 4: partide cu prietenii, live și pe rând, cu reacții din listă.
    - Lipsesc: emoțiile animate ale lui Pioni; vocile lecțiilor (după 18 ianuarie 2027).
 3b. [~] 💦 Bătălia Culorilor: joc 3D de ochit pentru 6–11 ani, fără sânge și fără moarte (cerut de Flavian pe
