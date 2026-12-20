@@ -80,15 +80,30 @@
       'Câștigă cine face primul o linie de 3: pe orizontală, verticală sau diagonală.',
       'Dacă tabla se umple fără linie, câștigă cine a răspuns corect de mai multe ori.',
     ],
+    reguliAcasa: {
+      singur: [
+        'Tu ești X (roșu). Alegi o căsuță liberă, apoi primești o întrebare.',
+        'Răspuns corect = îți pui X. Răspuns greșit = în căsuța aleasă apare un 0!',
+        'Câștigi dacă faci o linie de 3 X înainte ca 0 să facă una.',
+      ],
+      kooli: [
+        'Tu ești X (roșu), Kooli e 0 (albastru). Jucați pe rând.',
+        'Alegi o căsuță liberă și răspunzi la întrebare: corect = îți pui X.',
+        'Kooli alege și el o căsuță și răspunde la întrebarea lui. Uneori mai greșește și el!',
+        'Câștigă cine face primul o linie de 3.',
+      ],
+    },
     meci(ctx) {
       const tabla = Array(9).fill(null);
       const corecte = { left: 0, right: 0 };
-      let cine = Math.random() < 0.5 ? 'left' : 'right';
-      const celule = tabla.map((_, i) => el('button', { class: 'celula libera', onclick: () => alege(i) }));
+      // singur: mereu tu (X); greșeala îi dă căsuța lui 0
+      let cine = ctx.solo ? 'left' : ctx.rand() < 0.5 ? 'left' : 'right';
+      let laAlegere = null; // cine atinge acum tabla pe acest telefon
+      const celule = tabla.map((_, i) => el('button', { class: 'celula libera', onclick: () => !tabla[i] && laAlegere?.(i) }));
       const tablaEl = el('div', { class: 'tabla' }, celule);
       const nume = {
         left: el('span', { class: 'nume left' }, `❌ ${ctx.stanga.nume}`),
-        right: el('span', { class: 'nume right' }, `⭕ ${ctx.dreapta.nume}`),
+        right: el('span', { class: 'nume right' }, ctx.solo ? '⭕' : `⭕ ${ctx.dreapta.nume}`),
       };
       const cron = el('i');
       const dreapta = el('div', { class: 'dreapta-col' });
@@ -102,16 +117,40 @@
         ctx.sfarsit({ winner: L > R ? 'left' : R > L ? 'right' : 'egal', scores: scoruri(), mesaj: '⏰ S-a terminat timpul! Contează răspunsurile corecte.' });
       };
 
+      // Kooli: întâi linia lui, apoi îți blochează linia, apoi mijlocul, colțurile; uneori (în modul calm) alege la întâmplare
+      function alegereKooli(eu) {
+        const libere = tabla.map((x, i) => (x ? -1 : i)).filter((i) => i >= 0);
+        const tu = eu === 'left' ? 'right' : 'left';
+        const completeaza = (cine) => libere.find((i) => LINII.some((l) => l.includes(i) && l.filter((k) => k !== i).every((k) => tabla[k] === cine)));
+        if (Math.random() < 0.25) return libere[Math.floor(Math.random() * libere.length)];
+        return completeaza(eu) ?? completeaza(tu) ?? (libere.includes(4) ? 4 : null) ?? [0, 2, 6, 8].find((i) => libere.includes(i)) ?? libere[0];
+      }
+
       function rand() {
         nume.left.classList.toggle('activ', cine === 'left');
         nume.right.classList.toggle('activ', cine === 'right');
-        tablaEl.classList.remove('asteapta');
-        dreapta.replaceChildren(el('div', { class: 'indemn' }, `${ctx.jucator(cine).nume}, alege o căsuță! 👆`));
+        laAlegere = null;
+        tablaEl.classList.add('asteapta');
+        const j = ctx.jucator(cine);
+        ctx.mutare(cine, {
+          local(gata) {
+            laAlegere = gata;
+            tablaEl.classList.remove('asteapta');
+            dreapta.replaceChildren(el('div', { class: 'indemn' }, ctx.solo ? 'Alege o căsuță! 👆' : `${j.nume}, alege o căsuță! 👆`));
+          },
+          asteapta() {
+            dreapta.replaceChildren(el('div', { class: 'indemn' }, j.bot ? '🤖 Kooli alege o căsuță…' : `⏳ ${j.nume} alege o căsuță…`));
+          },
+          bot: () => alegereKooli(cine),
+          aplica: (i) => alege(i),
+        });
+        if (j.bot) dreapta.replaceChildren(el('div', { class: 'indemn' }, '🤖 Kooli alege o căsuță…'));
       }
 
       let ceas = null;
       function alege(i) {
-        if (tabla[i] || tablaEl.classList.contains('asteapta')) return;
+        if (tabla[i]) return;
+        laAlegere = null;
         tablaEl.classList.add('asteapta');
         celule[i].classList.add('aleasa');
         ctx.sunet.pop();
@@ -136,17 +175,31 @@
                 linie.forEach((k) => celule[k].classList.add('castig'));
                 ctx.sunet.magie();
                 const c = cine;
-                return ctx.dupa(1300, () => ctx.sfarsit({ winner: c, scores: scoruri(), mesaj: `${ctx.jucator(c).nume} a făcut linia de 3!` }));
+                return ctx.dupa(1300, () => ctx.sfarsit({ winner: c, scores: scoruri(), titlu: ctx.solo ? 'Linia de 3 e a ta!' : undefined, mesaj: ctx.solo ? `Ai făcut linia de 3 X! 🎉` : `${ctx.jucator(c).nume} a făcut linia de 3!` }));
               }
               if (tabla.every(Boolean)) {
                 const w = corecte.left > corecte.right ? 'left' : corecte.right > corecte.left ? 'right' : 'egal';
                 return ctx.dupa(1300, () => ctx.sfarsit({ winner: w, scores: scoruri(), mesaj: 'Tabla e plină. Contează răspunsurile corecte!' }));
               }
+            } else if (ctx.solo) {
+              // singur: greșeala îi dă căsuța lui 0
+              ctx.sunet.gresit();
+              tabla[i] = 'right';
+              celule[i].textContent = 'O';
+              celule[i].classList.remove('libera');
+              celule[i].classList.add('O', 'pus');
+              dreapta.append(el('div', { class: 'mesaj-mare' }, 'Căsuța e a lui 0!'));
+              const linie0 = LINII.find((l) => l.every((k) => tabla[k] === 'right'));
+              if (linie0) {
+                linie0.forEach((k) => celule[k].classList.add('castig'));
+                return ctx.dupa(1500, () => ctx.sfarsit({ winner: 'right', scores: scoruri(), titlu: 'Data viitoare iese!', mesaj: '0 a făcut o linie de 3. Mai încearcă: poți! 💪', scorText: `${corecte.left} răspunsuri corecte` }));
+              }
+              if (tabla.every(Boolean)) return ctx.dupa(1300, () => ctx.sfarsit({ winner: 'left', scores: scoruri(), titlu: 'Tabla e plină!', mesaj: 'Nicio linie de 3. Mai joci o dată?' }));
             } else {
               ctx.sunet.gresit();
               dreapta.append(el('div', { class: 'mesaj-mare' }, 'Căsuța rămâne liberă!'));
             }
-            cine = cine === 'left' ? 'right' : 'left';
+            if (!ctx.solo) cine = cine === 'left' ? 'right' : 'left';
             ctx.dupa(corect ? 1200 : 2200, rand);
           },
         });

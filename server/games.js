@@ -72,6 +72,16 @@ const GAMES = [
   copilarie('pictorii-isteti', 'Pictorii isteți', '🎨', 'Fiecare răspuns corect pictează cu acuarele o bucată din desen. Cine își termină primul pictura câștigă, iar la final desenele apar mari pe ecran.'),
 ];
 
+// Jocurile clasei jucate ACASĂ, în aplicația familiei: în ce moduri se pot juca
+// (un joc apare acolo doar după ce a fost adaptat: singur, cu Kooli, cu familia pe același telefon, online cu un prieten).
+const TOATE = ['singur', 'kooli', 'familie', 'online'];
+const ACASA = {
+  'x-si-0': TOATE,
+};
+// doar pentru testele jocurilor în lucru: JOCURI_ONLINE_TEST=sotron,fazan le face jucabile în toate modurile
+if (process.env.JOCURI_ONLINE_TEST) for (const id of process.env.JOCURI_ONLINE_TEST.split(',')) ACASA[id.trim()] ||= TOATE;
+for (const g of GAMES) if (ACASA[g.id]) g.acasa = ACASA[g.id];
+
 const getGame = (id) => GAMES.find((g) => g.id === id) || null;
 
 module.exports = { GAMES, getGame };

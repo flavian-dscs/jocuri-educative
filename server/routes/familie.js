@@ -749,6 +749,26 @@ router.post('/copii/:id/duel-live/:did/raspuns', (req, res) => {
   const ales = Number(req.body?.ales);
   res.json(DL.raspunde(copilul(req), Number(req.params.did), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
 });
+// jocurile clasei acasă: catalogul (cu modurile fiecăruia), rezultatele, jocul ONLINE cu un prieten
+const JO = require('../joc-online');
+router.get('/jocuri-clasice', (req, res) => {
+  const { GAMES } = require('../games');
+  res.json({ jocuri: GAMES.filter((g) => g.acasa?.length).map((g) => ({ id: g.id, titlu: g.title, icon: g.icon, descriere: g.description, moduri: g.acasa, materii: g.materiiAcasa || null, url: g.url.replace(/#.*$/, '') })) });
+});
+router.post('/copii/:id/joc-clasic/rezultat', (req, res) => res.json(JO.rezultatAcasa(copilul(req), req.body || {})));
+router.get('/copii/:id/joc-online', (req, res) => res.json(JO.pentruCopil(copilul(req))));
+router.post('/copii/:id/joc-online', (req, res) => res.status(201).json(JO.invita(copilul(req), Number(req.body?.spre), String(req.body?.joc || ''))));
+router.get('/copii/:id/joc-online/:jid', (req, res) => res.json(JO.stare(copilul(req), Number(req.params.jid))));
+router.post('/copii/:id/joc-online/:jid/accept', (req, res) => res.json(JO.accepta(copilul(req), Number(req.params.jid))));
+router.post('/copii/:id/joc-online/:jid/refuz', (req, res) => res.json(JO.refuza(copilul(req), Number(req.params.jid))));
+router.post('/copii/:id/joc-online/:jid/ev', (req, res) => res.json(JO.trimite(copilul(req), Number(req.params.jid), req.body?.date)));
+router.get('/copii/:id/joc-online/:jid/ev', async (req, res) => {
+  const s = copilul(req);
+  res.json(await JO.evenimente(s, Number(req.params.jid), req.query.dupa, { asteapta: req.query.asteapta !== '0', req }));
+});
+router.post('/copii/:id/joc-online/:jid/rezultat', (req, res) => res.json(JO.rezultat(copilul(req), Number(req.params.jid), req.body || {})));
+router.post('/copii/:id/joc-online/:jid/revansa', (req, res) => res.json(JO.redeschide(copilul(req), Number(req.params.jid))));
+router.post('/copii/:id/joc-online/:jid/iesire', (req, res) => res.json(JO.iese(copilul(req), Number(req.params.jid))));
 router.get('/prieteni', (req, res) => {
   const p = zonaParinte(req);
   res.json({ copii: C.pentruParinte(p.id) });

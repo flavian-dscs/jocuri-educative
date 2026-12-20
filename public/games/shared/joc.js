@@ -31,6 +31,160 @@
   const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
   const SIDES = ['left', 'right'];
 
+  // ---------- jucat ACASĂ, din aplicația familiei (#acasa): singur, cu Kooli, cu familia sau online ----------
+  // /games/x-si-0/index.html?mod=kooli&clasa=2&eu=Ana&cu=Kooli&lent=1&kooli=calm#acasa
+  // online: &online=<id>&copil=<id>&parte=left|right&seed=<n> (cel care invită e „left”)
+  const ACASA = location.hash === '#acasa'
+    ? (() => {
+        const p = new URLSearchParams(location.search);
+        const mod = ['singur', 'kooli', 'familie', 'online'].includes(p.get('mod')) ? p.get('mod') : 'familie';
+        return {
+          mod,
+          clasa: [0, 1, 2, 3, 4].includes(Number(p.get('clasa'))) ? Number(p.get('clasa')) : 2,
+          materie: p.get('materie') || null,
+          eu: (p.get('eu') || 'Eu').slice(0, 20),
+          cu: (p.get('cu') || (mod === 'kooli' ? 'Kooli' : '')).slice(0, 20),
+          lent: p.get('lent') === '1',
+          kooli: p.get('kooli') === 'cursa' ? 'cursa' : 'calm',
+          online: Number(p.get('online')) || null,
+          copil: Number(p.get('copil')) || null,
+          parte: p.get('parte') === 'right' ? 'right' : 'left',
+          seed: Number(p.get('seed')) || 1,
+        };
+      })()
+    : null;
+  /** Numere „la întâmplare” care ies la fel pe două telefoane cu aceeași sămânță (jocul online). */
+  function mulberry32(a) {
+    a >>>= 0;
+    return () => {
+      a = (a + 0x6d2b79f5) >>> 0;
+      let t = a;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  const shuffleCu = (rng) => (a) => {
+    const r = [...a];
+    for (let i = r.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      [r[i], r[j]] = [r[j], r[i]];
+    }
+    return r;
+  };
+
+  /**
+   * Legătura cu celălalt telefon (jocul online). Mesajele trec prin server, în ordine; fiecare are runda (r),
+   * tipul (t), jucătorul (s) și datele (d). Răspunsurile și mutările celuilalt așteaptă la coadă până le cere jocul.
+   */
+  function retea(A) {
+    const baza = `/api/familie/copii/${A.copil}/joc-online/${A.online}`;
+    const cere = (url, body) => fetch(url, { method: body ? 'POST' : 'GET', credentials: 'same-origin', headers: body ? { 'content-type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
+    const somn = (ms) => new Promise((ok) => setTimeout(ok, ms));
+    let dupa = 0;
+    let oprit = false;
+    let runda = 0;
+    const cozi = new Map(); // „r|s|t” → mesaje sosite, încă necerute
+    const astept = new Map(); // „r|s|t” → funcții care le așteaptă
+    const ascult = new Map(); // tip → funcție (pentru runda curentă)
+    const neascultate = new Map(); // „r|t” → mesaje sosite înainte să le asculte jocul
+    const R = { runda: 0, laStare: null, laMesaj: null, ultimaStare: null };
+    function livreaza(m) {
+      if (localStorage.getItem("jocuri:debug")) console.log("primit", JSON.stringify(m));
+      if (!m || typeof m !== 'object') return;
+      R.laMesaj?.(m);
+      if (m.t === 'raspuns' || m.t === 'mutare') {
+        const k = `${m.r}|${m.s}|${m.t}`;
+        const f = astept.get(k)?.shift();
+        if (f) return f(m.d);
+        if (!cozi.has(k)) cozi.set(k, []);
+        cozi.get(k).push(m.d);
+        return;
+      }
+      if (m.r !== runda) {
+        if (m.r > runda) (neascultate.get(`${m.r}|${m.t}`) || neascultate.set(`${m.r}|${m.t}`, []).get(`${m.r}|${m.t}`)).push(m);
+        return;
+      }
+      const f = ascult.get(m.t);
+      if (f) f(m.d, m.s);
+      else (neascultate.get(`${m.r}|${m.t}`) || neascultate.set(`${m.r}|${m.t}`, []).get(`${m.r}|${m.t}`)).push(m);
+    }
+    (async function bucla() {
+      while (!oprit) {
+        try {
+          const r = await cere(`${baza}/ev?dupa=${dupa}`);
+          if (r.status === 404 || r.status === 403) {
+            R.laStare?.({ stare: 'abandonat' });
+            break;
+          }
+          if (!r.ok) {
+            await somn(2500);
+            continue;
+          }
+          const d = await r.json();
+          for (const e of d.ev) {
+            dupa = Math.max(dupa, e.n);
+            if (e.cine !== A.parte) livreaza(e.date);
+          }
+          R.ultimaStare = d.stare;
+          R.laStare?.(d.stare);
+          if (['abandonat', 'refuzat', 'anulat', 'expirat'].includes(d.stare?.stare)) break;
+        } catch {
+          await somn(2500);
+        }
+      }
+    })();
+    // trimiterea: pe rând, cu reîncercare (o mutare pierdută ar strica jocul pe celălalt telefon)
+    const deTrimis = [];
+    let trimit = false;
+    async function golește() {
+      if (trimit) return;
+      trimit = true;
+      while (deTrimis.length && !oprit) {
+        try {
+          const r = await cere(`${baza}/ev`, { date: deTrimis[0] });
+          if (r.ok || r.status === 409 || r.status === 413) deTrimis.shift();
+          else await somn(1500);
+        } catch {
+          await somn(1500);
+        }
+      }
+      trimit = false;
+    }
+    Object.assign(R, {
+      trimite(t, d, s = A.parte) {
+        deTrimis.push({ r: runda, t, s, d });
+        golește();
+      },
+      asteapta(k, f) {
+        const key = `${runda}|${k}`;
+        const m = cozi.get(key);
+        if (m?.length) return f(m.shift());
+        if (!astept.has(key)) astept.set(key, []);
+        astept.get(key).push(f);
+      },
+      asculta(t, f) {
+        ascult.set(t, f);
+        const l = neascultate.get(`${runda}|${t}`);
+        if (l) (neascultate.delete(`${runda}|${t}`), l.forEach((m) => f(m.d, m.s)));
+      },
+      rundaNoua(n) {
+        runda = n;
+        R.runda = n;
+        ascult.clear();
+        astept.clear();
+      },
+      rezultat: (castigator, scor) => cere(`${baza}/rezultat`, { castigator, scor }).catch(() => {}),
+      revansa: () => cere(`${baza}/revansa`, {}).catch(() => {}),
+      iese() {
+        oprit = true;
+        return cere(`${baza}/iesire`, {}).catch(() => {});
+      },
+    });
+    return R;
+  }
+  const RETEA = ACASA?.mod === 'online' && ACASA.online && ACASA.copil ? retea(ACASA) : null;
+
   // ---------- utilitare DOM ----------
   function el(tag, attrs, ...kids) {
     const e = document.createElement(tag);
@@ -542,6 +696,13 @@
       for (let i = 0; i < n; i++) if (!legat[i]) leaga(i, ordine.indexOf(i));
       termina(false);
     };
+    // răspunsul lui Kooli sau al prietenului de pe celălalt telefon: perechile se leagă singure
+    nod.automat = (bine) => {
+      if (gata) return;
+      for (let i = 0; i < n; i++) if (!legat[i]) leaga(i, ordine.indexOf(i));
+      termina(!!bine);
+    };
+    nod.aplica = (d) => nod.automat(!!d?.corect);
     nod.elibereaza = elibereaza;
     evidentiaza();
     return nod;
@@ -592,6 +753,12 @@
     );
     nod.ex = ex;
     nod.expira = () => alege(-1); // timpul a expirat: arată răspunsul corect
+    // răspunsul lui Kooli (corect sau o variantă greșită) sau al prietenului de pe celălalt telefon
+    nod.automat = (bine) => {
+      const gresite = ex.choices.map((_, i) => i).filter((i) => i !== ex.correctIndex);
+      alege(bine || !gresite.length ? ex.correctIndex : gresite[Math.floor(Math.random() * gresite.length)]);
+    };
+    nod.aplica = (d) => alege(Number.isInteger(d?.i) && d.i < ex.choices.length ? d.i : d?.corect ? ex.correctIndex : -1);
     nod.elibereaza = elibereaza;
     return nod;
   }
@@ -610,10 +777,10 @@
     return { subject: ex.subject, topic: ex.topic, lesson: ex.lectie, prompt, answer, correct: !!corect, ...(corect ? {} : { ex: compact(ex) }) };
   }
   /** O copie a întrebării greșite, cu variantele amestecate altfel. */
-  function reia(ex) {
+  function reia(ex, amesteca = shuffle) {
     const c = { ...ex, revine: (ex.revine || 0) + 1 };
     if (Array.isArray(ex.choices)) {
-      const ord = shuffle(ex.choices.map((_, i) => i));
+      const ord = amesteca(ex.choices.map((_, i) => i));
       c.choices = ord.map((i) => ex.choices[i]);
       c.correctIndex = ord.indexOf(ex.correctIndex);
     }
@@ -667,6 +834,7 @@
       onclick: () => {
         if (inMeci && !confirm('Ieși din joc? Runda începută nu se mai termină.')) return;
         opresteVocea();
+        RETEA?.iese();
         if (window.parent !== window) {
           try {
             window.parent.postMessage({ type: 'jocuri:iesire' }, location.origin);
@@ -777,7 +945,15 @@
       const m = dinUrl.get('materie');
       setari = restrange(normalizeaza({ ...setari, grade: clasaUrl, subjects: m && disponibile(clasaUrl).includes(m) ? [m] : setari.subjects }));
     }
-    const salveaza = () => localStorage.setItem(KEY, JSON.stringify(joc.materii ? { ...setari, subjects: normalizeaza(citeste()).subjects } : setari));
+    // acasă: clasa copilului, toate materiile ei (sau doar cea aleasă), cei doi jucători din aplicația familiei
+    if (ACASA) {
+      const g = disponibile(ACASA.clasa).length ? ACASA.clasa : [2, 1, 3, 4, 0].find((x) => disponibile(x).length) ?? 2;
+      const subjects = ACASA.materie && disponibile(g).includes(ACASA.materie) ? [ACASA.materie] : disponibile(g);
+      const altul = ACASA.mod === 'singur' ? '' : ACASA.cu || 'Prietenul';
+      const [st, dr] = RETEA && ACASA.parte === 'right' ? [altul, ACASA.eu] : [ACASA.eu, altul];
+      setari = { ...setari, grade: g, subjects: subjects.length ? subjects : setari.subjects, teams: { left: { name: st, players: [st] }, right: { name: dr, players: [dr] } } };
+    }
+    const salveaza = () => !ACASA && localStorage.setItem(KEY, JSON.stringify(joc.materii ? { ...setari, subjects: normalizeaza(citeste()).subjects } : setari));
     const ordine = { left: 0, right: 0 };
     const victorii = { left: 0, right: 0 };
     const istoric = [];
@@ -841,6 +1017,7 @@
     // ---- cât durează jocul: până la capăt sau un anumit număr de minute (alege profesorul) ----
     const DURATE = [0, 5, 10, 15];
     const durataAleasa = () => {
+      if (ACASA) return 0;
       const v = Number(localStorage.getItem('jocuri:durata') || 0);
       return DURATE.includes(v) ? v : 0;
     };
@@ -850,6 +1027,7 @@
     // dacă învățătorul n-a ales încă: la pregătitoare și clasa I, implicit „Fără limită” (fără cronometru, A3);
     // alegerea lui explicită rămâne
     const gandireAleasa = () => {
+      if (ACASA) return ACASA.lent ? 0 : 2;
       const scris = localStorage.getItem('jocuri:gandire');
       if (scris == null) return setari.grade <= 1 ? 0 : 2;
       const v = Number(scris);
@@ -1017,8 +1195,18 @@
     // ---- meciul ----
     function ecranMeci() {
       const nume = { left: urmatorul('left'), right: urmatorul('right') };
-      const generatoare = { left: Q.pentru(setari.grade, setari.subjects), right: Q.pentru(setari.grade, setari.subjects) };
-      const comun = Q.pentru(setari.grade, setari.subjects);
+      // online: aceeași sămânță pe ambele telefoane → aceleași întrebări, aceleași zaruri (câte un șir pentru fiecare jucător)
+      const seed = RETEA ? (ACASA.seed + RETEA.runda * 7919) >>> 0 : 0;
+      const rng = (k) => (RETEA ? mulberry32(seed ^ k) : Math.random);
+      const rngQ = { left: rng(0x1111), right: rng(0x2222), comun: rng(0x3333) };
+      const rngLogica = { comun: rng(0x4444), left: rng(0x5555), right: rng(0x6666) };
+      const generatoare = { left: Q.pentru(setari.grade, setari.subjects, RETEA ? rngQ.left : undefined), right: Q.pentru(setari.grade, setari.subjects, RETEA ? rngQ.right : undefined) };
+      const comun = Q.pentru(setari.grade, setari.subjects, RETEA ? rngQ.comun : undefined);
+      const MOD = ACASA?.mod || null;
+      const EU = RETEA ? ACASA.parte : 'left';
+      const BOT = MOD === 'kooli' ? (ACASA.kooli === 'cursa' ? { min: 2500, max: 5000, p: 0.8 } : { min: 5000, max: 9000, p: 0.65 }) : null;
+      const esteBot = (side) => !!BOT && side === 'right';
+      const laDistanta = (side) => !!RETEA && side !== EU;
       const zona = el('main', { class: `meci ${joc.ecran === 'comun' ? 'comun' : 'impartit'}` });
       // la recapitulare, elevii au mai mult timp de gândire și de citit explicațiile
       // la avansat, puțin mai puțin timp
@@ -1031,19 +1219,19 @@
       const jurnal = { left: [], right: [], clasa: [] };
       const latura = new WeakMap();
       const numar = { left: 0, right: 0, comun: 0 };
-      const coada = joc.mod === 'clasa' ? { left: [], right: [], comun: [] } : { left: reluariPentru(nume.left, setari.subjects), right: reluariPentru(nume.right, setari.subjects), comun: [] };
+      const coada = joc.mod === 'clasa' || ACASA ? { left: [], right: [], comun: [] } : { left: reluariPentru(nume.left, setari.subjects), right: reluariPentru(nume.right, setari.subjects), comun: [] };
       function noteaza(ex, corect, side) {
         if (terminat || !ex) return;
         const lista = side ? jurnal[side] : jurnal.clasa;
         if (lista.length < 120) lista.push(inregistrare(ex, corect));
         // o întrebare greșită revine după alte 3 (de cel mult două ori)
         const k = side || 'comun';
-        if (!corect && (ex.revine || 0) < 2 && ex.choices?.length > 1) coada[k].push({ ex: reia(ex), la: numar[k] + 3 });
+        if (!corect && (ex.revine || 0) < 2 && ex.choices?.length > 1) coada[k].push({ ex: reia(ex, RETEA ? shuffleCu(rngQ[k]) : shuffle), la: numar[k] + 3 });
       }
       const durata = durataAleasa() * 60; // secunde; 0 = până la capăt
       const ceasJoc = durata && !joc.cuCeas ? el('span', { class: 'ceas-joc' }) : null;
       arata(
-        bara([ceasJoc, joc.mod === 'clasa' ? el('button', { class: 'btn-mic', onclick: () => ctx.sfarsit({ runde: ctx.rundeJucate || 0 }) }, '🏁 Încheie jocul') : el('button', { class: 'btn-mic', onclick: () => confirm('Oprești duelul? Rezultatul nu se va salva.') && ecranLobby() }, '✖ Oprește duelul')], true),
+        bara([ceasJoc, ACASA ? null : joc.mod === 'clasa' ? el('button', { class: 'btn-mic', onclick: () => ctx.sfarsit({ runde: ctx.rundeJucate || 0 }) }, '🏁 Încheie jocul') : el('button', { class: 'btn-mic', onclick: () => confirm('Oprești duelul? Rezultatul nu se va salva.') && ecranLobby() }, '✖ Oprește duelul')], !ACASA),
         zona,
       );
       const ctx = {
@@ -1051,9 +1239,59 @@
         setari,
         el,
         sunet,
-        shuffle,
-        stanga: { side: 'left', nume: nume.left, echipa: setari.teams.left.name },
-        dreapta: { side: 'right', nume: nume.right, echipa: setari.teams.right.name },
+        // online: amestecul și „zarul” ies la fel pe ambele telefoane (doar pentru ce ține de joc, nu pentru decor)
+        shuffle: RETEA ? shuffleCu(rngLogica.comun) : shuffle,
+        rand: rngLogica.comun,
+        /** Șirul „la întâmplare” al unui singur jucător (când fiecare are jocul lui, ex. pe ecranul împărțit). */
+        randPentru: (side) => rngLogica[side] || rngLogica.comun,
+        // ---- cum se joacă: mod = null (la clasă) | 'singur' | 'kooli' | 'familie' | 'online' ----
+        mod: MOD,
+        acasa: !!ACASA,
+        solo: MOD === 'singur',
+        online: !!RETEA,
+        /** Jucătorul de pe acest telefon (online); altfel 'left'. */
+        eu: EU,
+        /** Jucătorul e Kooli (calculatorul): răspunde și mută singur. */
+        esteBot,
+        /** Jucătorul e prietenul de pe celălalt telefon. */
+        laDistanta,
+        /** Jucătorul atinge ecranul ACESTUI telefon (nu e Kooli și nici prietenul de departe). */
+        esteLocal: (side) => !esteBot(side) && !laDistanta(side),
+        /** Cât „se gândește” Kooli (ms) și cât de des răspunde corect. */
+        botTimp: () => (BOT ? BOT.min + Math.random() * (BOT.max - BOT.min) : 0),
+        botPrecizie: BOT?.p ?? 0,
+        /**
+         * O mutare care nu e un răspuns (alege căsuța, aruncă zarul, alege litera…), oricine ar face-o:
+         *   ctx.mutare(side, {
+         *     local(gata) { …activează butoanele; la alegere: gata(date) },
+         *     bot() { return date },              // ce alege Kooli (după ce „se gândește”)
+         *     asteapta() { …„X se gândește…” },   // opțional: prietenul de departe nu a ales încă
+         *     aplica(date) { …face mutarea },     // pe ambele telefoane, cu aceleași date
+         *   })
+         */
+        mutare(side, o) {
+          let gata = false;
+          const fa = (d) => {
+            if (gata || terminat) return;
+            gata = true;
+            o.aplica(d);
+          };
+          if (esteBot(side)) return void ctx.dupa(o.botMs ?? ctx.botTimp() * 0.6, () => fa(o.bot()));
+          if (laDistanta(side)) {
+            o.asteapta?.();
+            return void RETEA.asteapta(`${side}|mutare`, fa);
+          }
+          o.local((d) => {
+            if (gata || terminat) return;
+            RETEA?.trimite('mutare', d, side);
+            fa(d);
+          });
+        },
+        /** Online: trimite celuilalt telefon o stare a jocului tău (ex. cât ai înaintat) / ascultă-le pe ale lui. */
+        trimite: (tip, date) => RETEA?.trimite(tip, date),
+        asculta: (tip, f) => RETEA?.asculta(tip, f),
+        stanga: { side: 'left', nume: nume.left, echipa: setari.teams.left.name, bot: esteBot('left'), departe: laDistanta('left') },
+        dreapta: { side: 'right', nume: nume.right, echipa: setari.teams.right.name, bot: esteBot('right'), departe: laDistanta('right'), absent: MOD === 'singur' },
         jucator: (side) => (side === 'left' ? ctx.stanga : ctx.dreapta),
         intrebare(side) {
           const k = side || 'comun';
@@ -1066,15 +1304,35 @@
         /** Afișează întrebarea și notează răspunsul (al cui e: după jumătatea de ecran sau tastele ei). */
         raspunsuri(ex, opts = {}) {
           const baza = opts.sursa || ex;
-          let side = latura.get(baza);
+          let side = opts.side || latura.get(baza);
           if (!side && joc.ecran !== 'comun' && opts.taste) side = opts.taste[0] === '7' ? 'right' : opts.taste[0] === '1' ? 'left' : undefined;
+          // întrebarea lui Kooli sau a prietenului de departe: se vede, dar nu se atinge
+          const bot = side && esteBot(side);
+          const departe = side && laDistanta(side);
+          if (localStorage.getItem('jocuri:debug')) console.log('intrebare', side, departe ? 'departe' : 'local', ex.prompt, ex.choices?.join('|'));
           const nod = raspunsuri(ex, {
             ...opts,
+            taste: bot || departe ? undefined : opts.taste,
             onRaspuns(corect, i) {
               if (!opts.nuNota) noteaza(baza, corect, side);
+              if (RETEA && side && !departe) RETEA.trimite('raspuns', { i, corect }, side);
               return opts.onRaspuns?.(corect, i);
             },
           });
+          if (bot || departe) {
+            nod.classList.add(bot ? 'la-kooli' : 'la-distanta');
+            nod.prepend(el('div', { class: 'cine-raspunde' }, bot ? '🤖 Kooli se gândește…' : `⏳ Răspunde ${ctx.jucator(side).nume}…`));
+          }
+          if (bot) {
+            const ms = ctx.botTimp() * (ex.potrivire ? 1.5 : 1);
+            timere.push(setTimeout(() => !terminat && nod.isConnected && !nod.classList.contains('raspuns-dat') && nod.automat(Math.random() < BOT.p), ms));
+            return nod;
+          }
+          if (departe) {
+            nod.expira = () => {}; // timpul lui îl măsoară telefonul lui
+            RETEA.asteapta(`${side}|raspuns`, (d) => nod.aplica(d));
+            return nod;
+          }
           if (citireAuto() && (joc.ecran === 'comun' || joc.mod === 'clasa')) {
             timere.push(setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && !nod.classList.contains('blocat') && citesteCuVoce(ex, nod), 350));
           }
@@ -1099,7 +1357,7 @@
         sfarsit(r) {
           if (terminat) return;
           terminat = true;
-          joc.mod === 'clasa' ? rezultatClasa(r, jurnal.clasa) : rezultat(nume, r, jurnal);
+          ACASA ? rezultatAcasa(nume, r, jurnal) : joc.mod === 'clasa' ? rezultatClasa(r, jurnal.clasa) : rezultat(nume, r, jurnal);
         },
       };
       curata = joc.meci(ctx) || null;
@@ -1174,7 +1432,124 @@
       if (w !== 'egal' && viu) scenaViu(overlay, { ...viu, nume: nume[w], side: w, mesaj });
     }
 
-    if (!dinPlatforma) ecranSetari();
+    // =================== acasă (aplicația familiei) ===================
+    const MODURI_ACASA = {
+      singur: ['🎯', 'Joci singur'],
+      kooli: ['🤖', 'Joci cu Kooli'],
+      familie: ['👪', `Joci cu ${ACASA?.cu || 'familia'}`],
+      online: ['⚔️', `Joci online cu ${ACASA?.cu || 'prietenul tău'}`],
+    };
+    const reguliAcasa = () => joc.reguliAcasa?.[ACASA.mod] || joc.reguli;
+    let runda = 0;
+    /** Online: amândoi trebuie să fie în joc; runda pornește când a intrat și celălalt. */
+    function asteaptaCelalalt(cutie, nr) {
+      runda = nr;
+      RETEA.rundaNoua(nr);
+      let pornit = false;
+      RETEA.asculta('sunt', () => {
+        if (pornit) return;
+        pornit = true;
+        cutie?.replaceChildren(`✅ A intrat și ${ACASA.cu}! Începem…`);
+        sunet.pop?.();
+        setTimeout(ecranMeci, 900);
+      });
+      RETEA.trimite('sunt', {});
+    }
+    function ecranAcasa() {
+      const [ic, ce] = MODURI_ACASA[ACASA.mod];
+      const cutie = RETEA ? el('div', { class: 'asteptare-online' }, el('span', { class: 'rotita' }), `Așteptăm să intre și ${ACASA.cu}…`) : null;
+      arata(
+        bara(),
+        el(
+          'main',
+          { class: 'setari acasa' },
+          el('div', { class: 'erou' }, el('div', { class: 'icon-mare' }, joc.icon), el('h1', {}, joc.titlu), el('div', { class: 'mod-acasa' }, `${ic} ${ce}`), el('p', {}, joc.descriereAcasa?.[ACASA.mod] || joc.descriere)),
+          el('section', { class: 'card reguli' }, el('h2', {}, 'Cum se joacă'), el('ul', {}, reguliAcasa().map((r) => el('li', {}, r)))),
+          cutie || el('button', { class: 'btn-mare', onclick: ecranMeci }, '▶ Începe jocul'),
+        ),
+      );
+      if (RETEA) asteaptaCelalalt(cutie, 1);
+    }
+    function plecat(st) {
+      if (document.querySelector('.rezultat.plecat')) return;
+      const txt = { refuzat: `${ACASA.cu} nu poate acum. Încearcă mai târziu!`, expirat: `${ACASA.cu} nu a acceptat la timp.`, anulat: 'Invitația a fost anulată.' }[st] || `${ACASA.cu} a ieșit din joc.`;
+      opresteTot();
+      inMeci = false;
+      root.append(el('div', { class: 'rezultat plecat' }, el('div', { class: 'rezultat-card' }, el('div', { class: 'icon-mare' }, '👋'), el('h1', {}, txt), el('p', {}, 'Poți juca oricând cu Kooli sau cu familia.'), el('div', { style: { display: 'flex', justifyContent: 'center' } }, butonAcasa()))));
+    }
+    if (RETEA) {
+      let deconectat = null;
+      RETEA.laStare = (st) => {
+        if (!st) return;
+        if (['abandonat', 'refuzat', 'anulat', 'expirat'].includes(st.stare)) return plecat(st.stare);
+        // nu mai întreabă nimic de la telefonul lui: poate a închis aplicația
+        if (!st.el_conectat && st.stare === 'joc') {
+          if (!deconectat) {
+            deconectat = el('div', { class: 'aviz-online' }, `📶 ${ACASA.cu} pare deconectat. Îl mai așteptăm puțin…`, butonAcasa());
+            document.body.append(deconectat);
+          }
+        } else if (deconectat) (deconectat.remove(), (deconectat = null));
+      };
+    }
+
+    function rezultatAcasa(nume, { winner, scores, mesaj, extra, viu, titlu, scorText }, jurnal) {
+      const w = SIDES.includes(winner) ? winner : 'egal';
+      const EU = RETEA ? ACASA.parte : 'left';
+      const solo = ACASA.mod === 'singur';
+      const sc = { left: Math.max(0, Math.round(scores?.left || 0)), right: Math.max(0, Math.round(scores?.right || 0)) };
+      const castigat = solo || w === 'egal' ? null : w === EU;
+      const raspunsuriEu = jurnal[EU] || [];
+      try {
+        if (window.parent !== window)
+          window.parent.postMessage({ type: 'jocuri:acasa', game: joc.id, mod: ACASA.mod, castigat, corecte: raspunsuriEu.filter((x) => x.correct).length, total: raspunsuriEu.length, answers: raspunsuriEu.slice(0, 60) }, location.origin);
+      } catch {}
+      if (RETEA && EU === 'left') RETEA.rezultat(w, sc);
+      castigat === false ? sunet.pas() : sunet.victorie();
+      const altul = nume[EU === 'left' ? 'right' : 'left'];
+      const [icon, h1, sub] = solo
+        ? ['⭐', titlu || `Bravo, ${nume.left}!`, null]
+        : w === 'egal'
+          ? ['🤝', 'Egalitate!', 'Bravo amândurora!']
+          : castigat
+            ? ['🏆', `Ai câștigat, ${nume[EU]}!`, ACASA.mod === 'kooli' ? 'Kooli te felicită! 🤖' : 'Bravo!']
+            : ['💪', `A câștigat ${altul}!`, ACASA.mod === 'kooli' ? 'Kooli a avut noroc de data asta. Mai încerci?' : 'Cere revanșa!'];
+      const nota = el('p', { class: 'nota-revansa' });
+      const inca = el('button', { class: 'btn-mare' }, RETEA ? '🔁 Revanșa!' : '🔁 Încă o dată');
+      inca.onclick = () => {
+        if (!RETEA) return ecranMeci();
+        inca.disabled = true;
+        inca.textContent = `⏳ Așteptăm ca ${ACASA.cu} să vrea revanșa…`;
+        RETEA.revansa();
+        asteaptaCelalalt(null, runda + 1);
+      };
+      if (RETEA) RETEA.laMesaj = (m) => m?.t === 'sunt' && m.r > runda && overlay.isConnected && (nota.textContent = `🔁 ${ACASA.cu} vrea revanșa!`);
+      const overlay = el(
+        'div',
+        { class: 'rezultat acasa' },
+        el(
+          'div',
+          { class: `rezultat-card ${solo ? 'left' : w}` },
+          el('div', { class: 'icon-mare' }, icon),
+          el('h1', {}, h1),
+          sub ? el('p', {}, sub) : null,
+          mesaj ? el('p', {}, mesaj) : null,
+          extra || null,
+          solo
+            ? el('div', { class: 'scoruri' }, el('div', { class: 'scor left' }, el('b', {}, nume.left), el('span', {}, scorText || (sc.left === 1 ? '1 răspuns corect' : `${sc.left} răspunsuri corecte`))))
+            : el('div', { class: 'scoruri' }, SIDES.map((x) => el('div', { class: `scor ${x}` }, el('b', {}, nume[x]), el('span', {}, sc[x] === 1 ? '1 corect' : `${sc[x]} corecte`)))),
+          nota,
+          el('div', { style: { display: 'flex', gap: '10px', justifyContent: 'center', flexWrap: 'wrap' } }, inca, butonAcasa()),
+        ),
+      );
+      opresteTot();
+      inMeci = false;
+      root.append(overlay);
+      if (castigat !== false) confetti(overlay);
+      if (castigat !== false && viu) scenaViu(overlay, { ...viu, nume: solo ? nume.left : w === 'egal' ? nume[EU] : nume[w], side: solo ? 'left' : w === 'egal' ? EU : w, mesaj });
+    }
+
+    if (ACASA) ecranAcasa();
+    else if (!dinPlatforma) ecranSetari();
     else if (joc.mod === 'clasa') ecranGata();
     else ecranLobby();
   }
