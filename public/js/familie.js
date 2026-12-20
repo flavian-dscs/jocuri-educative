@@ -158,7 +158,8 @@ async function porneste() {
     const nivel = q.get('nivel') === 'complet' ? 'complet' : q.get('nivel') === 'baza' ? 'baza' : null;
     history.replaceState(null, '', '/familie');
     // după lecția animată: „Cu cine joci?”, cu întrebările lecției
-    if (joc === 'lectie' && /^[\w-]{1,80}$/.test(din || '')) return api(`/copii/${inapoi.id}/lectie-joc`, { lectie: din, nivel: nivel || 'baza' }).catch(() => {}).then(() => joacaEcran(inapoi, 'lectie'));
+    const roata = q.get('roata') === '1';
+    if (joc === 'lectie' && /^[\w-]{1,80}$/.test(din || '')) return api(`/copii/${inapoi.id}/lectie-joc`, { lectie: din, nivel: nivel || 'baza' }).catch(() => {}).then(() => (roata ? ((domeniuAles[inapoi.id] = 'lectie'), roataJocurilor(inapoi)) : joacaEcran(inapoi, 'lectie')));
     if (joc) return joacaEcran(inapoi, /^[a-z]{2,20}$/.test(joc) ? joc : 'auto');
     return acasa(inapoi, null, lectiaDupa, nivel);
   }
@@ -2190,6 +2191,7 @@ async function joacaEcran(c, materie) {
   pagina(
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Acasă', onclick: () => acasa(c) }, '←'), h('div', { class: 'nume' }, '🎮 Hai la joacă!', h('small', {}, `${d.domeniu.icon} ${d.domeniu.nume}`))),
     dinLectie ? bannerLectie(d) : null,
+    card(butonRoata(c, 'oricare', null, dinLectie ? 'Te joci cu lecția de azi: învârte roata și joacă ce iese!' : 'Nu știi ce să joci? Învârte roata și joacă ce iese!')),
     card(
       h('h2', { class: 'f-centru' }, 'Cu cine joci acum?'),
       h('div', { class: 'f-joaca' },
@@ -2258,6 +2260,7 @@ async function alegeJoc(c) {
   pagina(
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => joacaEcran(c) }, '←'), h('div', { class: 'nume' }, '🎯 Ce joc alegi?', h('small', {}, lectie ? `Cu întrebările din: ${lectie.titlu}` : 'Alege alt joc de fiecare dată!'))),
     lectie ? bannerLectie(d) : null,
+    card(butonRoata(c, 'singur')),
     card(h('div', { class: 'f-joaca jocuri' },
       opt('singur', '⚡', 'Întrebări rapide', rec ? `Bate-ți recordul: ${rec} puncte!` : 'Contra cronometrului', () => (delete inapoiLa[c.id], joacaSingur(c))),
       opt('mina', '⛏️', 'Mina din Lumea Cuburilor', 'Răspunzi și sapi cuburi pentru insula ta', () => lumeEcran(c, null, { mina: true })),
@@ -2515,10 +2518,153 @@ async function deschideJocClasic(c, g, { mod, cu = '', online = null }, inapoi =
   document.body.append(strat);
 }
 
+// =================================================================== 🎡 Roata jocurilor
+// Copilul nu alege: învârte roata și joacă ce iese (o singură dată mai poate învârti). Pe „Hai la joacă”
+// (orice joc: singur sau, la jocurile cu adversar, cu Kooli), în fiecare mod și direct după o lecție.
+const ROATA_CULORI = ['#ff8a8f', '#ffd166', '#7fd18b', '#7fb2ff', '#c29bff', '#ffb26b', '#5fd3c8', '#f78fd0'];
+async function jocuriPentruRoata(c, mod, partener) {
+  const pool = [];
+  const app = (id, icon, titlu, porneste) => pool.push({ id, icon, titlu, porneste });
+  if (mod === 'oricare' || mod === 'singur') {
+    app('rapide', '⚡', 'Întrebări rapide', () => joacaSingur(c));
+    app('mina', '⛏️', 'Mina din Lumea Cuburilor', () => ((inapoiLa[c.id] = () => joacaEcran(c)), lumeEcran(c, null, { mina: true })));
+    app('traseu', '🏃', 'Traseul cu obstacole', () => ((inapoiLa[c.id] = () => joacaEcran(c)), traseuEcran(c)));
+    app('magazin', '🏪', 'Magazinul meu', () => ((inapoiLa[c.id] = () => joacaEcran(c)), magazinEcran(c)));
+  }
+  if (mod === 'oricare' || mod === 'kooli') {
+    const v = victoriiKooli(c);
+    const niv = KOOLI_NIVELE.find((n) => !v[n.id]) || KOOLI_NIVELE[1];
+    app('kooli-intrebari', '🤖', `Întrebări cu ${niv.nume}`, () => joacaCuKooli(c, niv));
+  }
+  if (mod === 'familie') app('familie-intrebari', '❓', 'Întrebări pe rând', () => joacaFamilie(c, partener));
+  const inapoi = mod === 'kooli' ? () => joacaKooliNivel(c) : mod === 'familie' ? () => familieCeJucam(c, partener) : mod === 'singur' ? () => alegeJoc(c) : () => joacaEcran(c);
+  for (const g of await catalogJocuri()) {
+    // „oricare”: singur dacă se poate, altfel cu Kooli (X și 0, Vapoare…)
+    const m = mod === 'oricare' ? (g.moduri.includes('singur') ? 'singur' : g.moduri.includes('kooli') ? 'kooli' : null) : g.moduri.includes(mod) ? mod : null;
+    if (!m) continue;
+    const cu = m === 'kooli' ? 'Kooli' : m === 'familie' ? partener?.nume || '' : '';
+    pool.push({ id: g.id, icon: g.icon, titlu: g.titlu, cu: m === 'kooli' && mod === 'oricare' ? 'cu Kooli' : null, porneste: () => deschideJocClasic(c, g, { mod: m, cu }, inapoi) });
+  }
+  return { pool, inapoi };
+}
+
+/** Un „tic” scurt la fiecare felie (fără fișiere de sunet). */
+let roataAudio = null;
+function ticRoata() {
+  try {
+    roataAudio ||= new (window.AudioContext || window.webkitAudioContext)();
+    const o = roataAudio.createOscillator();
+    const g = roataAudio.createGain();
+    o.frequency.value = 1400;
+    g.gain.setValueAtTime(0.06, roataAudio.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, roataAudio.currentTime + 0.04);
+    o.connect(g).connect(roataAudio.destination);
+    o.start();
+    o.stop(roataAudio.currentTime + 0.05);
+  } catch {}
+}
+
+function roataSVG(felii) {
+  const n = felii.length;
+  const R = 150;
+  const pct = (a, r = R) => [160 + r * Math.sin(a), 160 - r * Math.cos(a)];
+  const parti = felii.map((f, k) => {
+    const a0 = (k / n) * 2 * Math.PI;
+    const a1 = ((k + 1) / n) * 2 * Math.PI;
+    const [x0, y0] = pct(a0);
+    const [x1, y1] = pct(a1);
+    const [tx, ty] = pct((a0 + a1) / 2, R * 0.66);
+    const rot = (((a0 + a1) / 2) * 180) / Math.PI;
+    return `<path d="M160 160 L${x0.toFixed(1)} ${y0.toFixed(1)} A${R} ${R} 0 ${n === 1 ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)} Z" fill="${ROATA_CULORI[k % ROATA_CULORI.length]}" stroke="#fff" stroke-width="3"/>`
+      + `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" font-size="${n > 8 ? 30 : 36}" text-anchor="middle" dominant-baseline="central" transform="rotate(${rot.toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)})">${f.icon}</text>`;
+  });
+  return `<svg viewBox="0 0 320 320" width="100%" height="100%" aria-hidden="true"><circle cx="160" cy="160" r="158" fill="#fff"/>${parti.join('')}<circle cx="160" cy="160" r="${R}" fill="none" stroke="#2b2f45" stroke-width="5"/>`
+    + `${felii.map((_, k) => { const [x, y] = pct((k / n) * 2 * Math.PI, R - 2); return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="#ffe27a" stroke="#c47a00"/>`; }).join('')}<circle cx="160" cy="160" r="26" fill="#2b2f45"/><circle cx="160" cy="160" r="18" fill="#ffd166"/></svg>`;
+}
+
+/**
+ * Roata: mod = 'oricare' | 'singur' | 'kooli' | 'familie' (partener pentru familie).
+ * Câștigătorul e ales înainte de învârtire; roata doar îl arată. Se poate învârti încă o dată, o singură dată.
+ */
+async function roataJocurilor(c, mod = 'oricare', partener = null, incaOData = 1) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  const { pool, inapoi } = await jocuriPentruRoata(c, mod, partener);
+  if (!pool.length) return inapoi();
+  // nu iese același joc ca data trecută (dacă sunt destule)
+  const cheie = `je:roata:${c.id}`;
+  let ultim = null;
+  try {
+    ultim = localStorage.getItem(cheie);
+  } catch {}
+  const amestec = [...pool].sort(() => Math.random() - 0.5);
+  const felii = amestec.filter((x) => pool.length < 4 || x.id !== ultim).slice(0, 8);
+  const k = Math.floor(Math.random() * felii.length);
+  const ales = felii[k];
+  const seg = 360 / felii.length;
+  const tinta = 360 * 6 + (360 - (k + 0.5) * seg) + (Math.random() - 0.5) * seg * 0.6;
+  const roata = h('div', { class: 'f-roata-disc', html: roataSVG(felii) });
+  const buton = h('button', { class: 'btn-mare f-roata-btn' }, '🎡 Învârte!');
+  const rezultat = h('div', { class: 'f-roata-rez', 'aria-live': 'polite' });
+  const cine = mod === 'kooli' ? 'cu Kooli' : mod === 'familie' ? `cu ${partener?.nume || 'familia'}` : mod === 'singur' ? 'singur' : '';
+  let invartita = false;
+  const invarte = () => {
+    if (invartita) return;
+    invartita = true;
+    buton.disabled = true;
+    buton.textContent = '🎡 Se învârte…';
+    roata.style.transition = 'transform 4.2s cubic-bezier(.12,.72,.12,1)';
+    roata.style.transform = `rotate(${tinta}deg)`;
+    try {
+      navigator.vibrate?.(10);
+    } catch {}
+    // tic la fiecare felie care trece pe sub săgeată
+    let felie = 0;
+    const urmareste = () => {
+      if (!roata.isConnected) return;
+      const m = getComputedStyle(roata).transform;
+      if (m && m !== 'none') {
+        const [a, b] = m.slice(7, -1).split(',').map(Number);
+        const unghi = ((Math.atan2(b, a) * 180) / Math.PI + 360) % 360;
+        const f = Math.floor(unghi / seg);
+        if (f !== felie) (felie = f), ticRoata();
+      }
+      if (invartita && !rezultat.childElementCount) requestAnimationFrame(urmareste);
+    };
+    requestAnimationFrame(urmareste);
+    setTimeout(() => {
+      try {
+        localStorage.setItem(cheie, ales.id);
+      } catch {}
+      confettiSimplu();
+      buton.remove();
+      rezultat.replaceChildren(
+        h('div', { class: 'f-roata-castig' }, h('span', { class: 'ic' }, ales.icon), h('div', {}, h('small', {}, 'Ți-a ieșit:'), h('b', {}, ales.titlu), ales.cu || (cine && mod !== 'oricare') ? h('small', {}, ales.cu || cine) : null)),
+        h('div', { class: 'f-rand-btn' },
+          h('button', { class: 'btn-mare', onclick: () => ales.porneste() }, '▶ Joacă!'),
+          incaOData > 0 ? h('button', { class: 'f-btn alb', onclick: () => roataJocurilor(c, mod, partener, incaOData - 1) }, '🔁 Mai învârt o dată') : null),
+        incaOData > 0 ? h('p', { class: 'f-mic f-centru' }, 'Poți învârti încă o dată, o singură dată.') : h('p', { class: 'f-mic f-centru' }, 'Roata a hotărât! 🎉'),
+      );
+    }, 4400);
+  };
+  buton.onclick = invarte;
+  roata.onclick = invarte;
+  pagina(
+    h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: inapoi }, '←'), h('div', { class: 'nume' }, '🎡 Roata jocurilor', h('small', {}, `Nu alegi tu: roata alege${cine ? ` un joc ${cine}` : ''}!`))),
+    h('section', { class: 'f-card f-roata-card' },
+      h('div', { class: 'f-roata' }, h('div', { class: 'f-roata-sageata' }), roata),
+      h('div', { class: 'f-roata-legenda' }, ...felii.map((f) => h('span', {}, f.icon, ' ', f.titlu))),
+      buton, rezultat),
+  );
+}
+/** Butonul care duce la roată (pe ecranele de alegere). */
+const butonRoata = (c, mod, partener, text = 'Nu știi ce să joci? Învârte roata și joacă ce iese!') =>
+  h('button', { class: 'f-roata-intrare', onclick: () => roataJocurilor(c, mod, partener) }, h('span', { class: 'ic' }, '🎡'), h('div', {}, h('b', {}, 'Roata jocurilor'), h('small', {}, text)));
+
 /** Cu familia: după ce a ales cu cine joacă, alege ce joacă. */
 function familieCeJucam(c, partener) {
   pagina(
     h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: () => joacaCuCine(c) }, '←'), h('div', { class: 'nume' }, `👪 Joci cu ${partener.nume}`, h('small', {}, 'Ce jucați? Pe rând, pe același telefon'))),
+    card(butonRoata(c, 'familie', partener, `Roata alege ce jucați tu și ${partener.nume}!`)),
     card(h('div', { class: 'f-joaca jocuri' },
       h('button', { class: 'f-joaca-opt familie', onclick: () => joacaFamilie(c, partener) }, h('span', { class: 'ic' }, '❓'), h('b', {}, 'Întrebări pe rând'), h('small', {}, 'Câte 5 întrebări fiecare')))),
     cardJocuri('familie', (g) => deschideJocClasic(c, g, { mod: 'familie', cu: partener.nume }, () => familieCeJucam(c, partener))),
@@ -2622,6 +2768,7 @@ function joacaKooliNivel(c) {
         h('span', { class: 'ic' }, n.ic), h('b', {}, n.nume), h('small', {}, n.desc),
         v[n.id] ? h('small', { class: 'f-kooli-batut' }, `🏆 L-ai bătut ${v[n.id] === 1 ? 'o dată' : v[n.id] === 2 ? 'de două ori' : `de ${v[n.id]} ori`}`) : n === recomandat ? h('small', { class: 'f-kooli-batut' }, '👉 Încearcă aici!') : null))),
     ),
+    card(butonRoata(c, 'kooli', null, 'Roata alege ce jucăm noi doi!')),
     cardJocuri('kooli', (g) => deschideJocClasic(c, g, { mod: 'kooli', cu: 'Kooli' }, () => joacaKooliNivel(c)), '🎲 Sau un joc al copilăriei cu Kooli'),
   );
 }
