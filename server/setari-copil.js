@@ -30,6 +30,14 @@ db.exec(`CREATE TABLE IF NOT EXISTS setari_copil (
   if (col.length && !col.includes('culcare')) db.exec('ALTER TABLE setari_copil ADD COLUMN culcare TEXT'); // 'HH:MM' sau NULL (oprită)
   if (col.length && !col.includes('trezire')) db.exec('ALTER TABLE setari_copil ADD COLUMN trezire TEXT');
 }
+// câte povești de noapte bună a ascultat copilul în noaptea asta (după ora de culcare): cel mult POVESTI_NOAPTE
+db.exec(`CREATE TABLE IF NOT EXISTS noapte_povesti (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  noapte     TEXT NOT NULL,            -- ziua în care a început noaptea (YYYY-MM-DD)
+  n          INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (student_id, noapte)
+)`);
+const POVESTI_NOAPTE = 3;
 const CULCARE_OPT = ['19:00', '19:30', '20:00', '20:30', '21:00', '21:30', '22:00'];
 const TREZIRE_OPT = ['06:00', '06:30', '07:00', '07:30', '08:00'];
 const TREZIRE_IMPLICIT = '07:00';
@@ -43,7 +51,25 @@ function noapte(studentId, acum = oraRo()) {
   const tr = r.trezire || TREZIRE_IMPLICIT;
   // fereastra trece de miezul nopții (20:30 → 07:00); dacă cineva alege culcarea după trezire, tot așa o citim
   const inFereastra = r.culcare > tr ? acum >= r.culcare || acum < tr : acum >= r.culcare && acum < tr;
-  return inFereastra ? { culcare: r.culcare, trezire: tr } : null;
+  if (!inFereastra) return null;
+  const cheie = cheieNoapte(acum, tr);
+  const n = one('SELECT n FROM noapte_povesti WHERE student_id = ? AND noapte = ?', studentId, cheie)?.n || 0;
+  return { culcare: r.culcare, trezire: tr, povesti: n, max_povesti: POVESTI_NOAPTE };
+}
+/** Noaptea de după 20:30 și dimineața dinainte de trezire sunt aceeași noapte: o numim după ziua în care a început. */
+function cheieNoapte(acum, trezire) {
+  const zi = require('./familie').ziRo();
+  if (acum >= trezire) return zi;
+  const d = new Date(`${zi}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - 1);
+  return d.toISOString().slice(0, 10);
+}
+/** O poveste de noapte bună terminată: dacă e noaptea copilului, o numărăm. */
+function povesteNoapte(studentId) {
+  const n = noapte(studentId);
+  if (!n) return null;
+  run('INSERT INTO noapte_povesti (student_id, noapte, n) VALUES (?, ?, 1) ON CONFLICT (student_id, noapte) DO UPDATE SET n = n + 1', studentId, cheieNoapte(oraRo(), n.trezire));
+  return noapte(studentId);
 }
 
 // minutele pe care le poate alege părintele; 0 = fără limită (doar cu Premium)
@@ -122,4 +148,4 @@ function salveaza(studentId, b = {}) {
 /** Liga e pornită de părinte pentru copil? */
 const ligaPornita = (studentId) => !!one('SELECT liga FROM setari_copil WHERE student_id = ?', studentId)?.liga;
 
-module.exports = { pentru, alese, salveaza, ligaPornita, noapte, oraRo, LIMITE_MIN, CULCARE_OPT, TREZIRE_OPT, recomandare };
+module.exports = { pentru, alese, salveaza, ligaPornita, noapte, povesteNoapte, oraRo, POVESTI_NOAPTE, LIMITE_MIN, CULCARE_OPT, TREZIRE_OPT, recomandare };

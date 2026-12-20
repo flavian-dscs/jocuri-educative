@@ -39,11 +39,28 @@ test('ora de culcare: fereastra peste miezul nopții, timpul 0, drumul și setă
       assert.equal(!!SC.noapte(c.id, ora), doarme, ora);
 
     process.env.ORA_ACUM = '21:15';
+    process.env.ZI_AZI = '2026-12-20';
     assert.equal(F.ramas(c.id), 0, 'la culcare, timpul rămas e 0 (și fără limită pe zi)');
     d = await p('GET', `/copii/${c.id}/drum`);
-    assert.deepEqual(d.body.noapte, { culcare: '20:30', trezire: '07:00' });
+    assert.deepEqual(d.body.noapte, { culcare: '20:30', trezire: '07:00', povesti: 0, max_povesti: 3 });
     assert.equal(d.body.ramas, 0);
-    assert.deepEqual((await p('GET', `/copii/${c.id}/noapte`)).body.noapte, { culcare: '20:30', trezire: '07:00' });
+    // până la 3 povești de noapte bună pe seară: se numără cele terminate după ora de culcare
+    let pv = await p('POST', `/copii/${c.id}/povesti`, { poveste: 'norisor', fel: 'noapte' });
+    assert.equal(pv.status, 200, JSON.stringify(pv.body));
+    assert.equal(pv.body.noapte.povesti, 1);
+    process.env.ORA_ACUM = '06:10'; // a doua zi, dimineața devreme: e tot aceeași noapte
+    process.env.ZI_AZI = '2026-12-21';
+    pv = await p('POST', `/copii/${c.id}/povesti`, { poveste: 'luna', fel: 'noapte' });
+    assert.equal(pv.body.noapte.povesti, 2);
+    // seara următoare: o noapte nouă, din nou 3 povești
+    process.env.ORA_ACUM = '21:15';
+    assert.equal((await p('GET', `/copii/${c.id}/noapte`)).body.noapte.povesti, 0);
+    process.env.ZI_AZI = '2026-12-20';
+    assert.equal((await p('GET', `/copii/${c.id}/noapte`)).body.noapte.povesti, 2);
+    // o poveste citită ziua nu se numără
+    process.env.ORA_ACUM = '12:00';
+    assert.equal((await p('POST', `/copii/${c.id}/povesti`, { poveste: 'soare', fel: 'noapte' })).body.noapte, null);
+    process.env.ORA_ACUM = '21:15';
     assert.equal((await p('GET', `/copii/${c.id}/timp-bonus`)).body.poate, false, 'fără timp câștigat noaptea');
 
     process.env.ORA_ACUM = '07:30';
@@ -57,6 +74,7 @@ test('ora de culcare: fereastra peste miezul nopții, timpul 0, drumul și setă
     assert.equal((await p('GET', `/copii/${c.id}/noapte`)).body.noapte, null);
   } finally {
     delete process.env.ORA_ACUM;
+    delete process.env.ZI_AZI;
     server.close();
   }
 });

@@ -5,7 +5,7 @@ import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl } from './harta.js';
 import { atelierEcran } from './atelier-familie.js';
 import * as Kooli from './kooli.js';
-import { raftPovesti, noapteBunaParinte, noapteEcran, noapteBlocata } from './povesti-familie.js';
+import { raftPovesti, noapteBunaParinte, noapteBunaCopil, noapteEcran, noapteBlocata } from './povesti-familie.js';
 import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
 import { muzeuEcran } from './muzeu.js';
@@ -3147,6 +3147,8 @@ const ctxNoapte = () => ({
   zonaDeschisa: () => (EU.zona = true),
   dupaIesire: () => zonaParinte(),
 });
+// poveștile de noapte bună alese de copil la ora de culcare: la ieșire, înapoi la „Noapte bună”
+const ctxNoapteCopil = (c) => ({ ...ctxNoapte(), copii: [c], inapoi: () => acasa(c), dupaIesire: () => acasa(c) });
 async function scriemFamilie(c) {
   pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
   try {
@@ -4389,14 +4391,19 @@ function oraRostita(t) {
 }
 function ecranNoapte(c) {
   const n = c.noapte;
+  const ramase = Math.max(0, (n.max_povesti ?? 0) - (n.povesti ?? 0));
   const stele = h('div', { class: 'f-noapte-stele', 'aria-hidden': 'true' }, ...Array.from({ length: 14 }, (_, i) => h('span', { style: { left: `${(i * 37) % 100}%`, top: `${(i * 23) % 22}%`, animationDelay: `${(i % 5) * 0.6}s` } }, i % 3 ? '✦' : '⭐')));
   pagina(h('div', { class: 'f-noapte' }, stele,
     h('div', { class: 'f-noapte-kooli' }, imgMascota('kooli', 150), h('span', { class: 'zzz' }, 'Z', h('small', {}, 'z'), h('small', {}, 'z'))),
     h('h1', {}, `Noapte bună, ${c.first_name}! 🌙`),
     h('p', {}, `E ora de culcare. Și eu mă duc la somn! Ne vedem mâine dimineață, de la ora ${oraScrisa(n.trezire)}.`),
+    ramase > 0
+      ? h('div', { class: 'f-noapte-povesti' },
+        h('button', { class: 'btn-mare', onclick: () => noapteBunaCopil(ctxNoapteCopil(c), c, ramase) }, '📖 Ascultă o poveste de noapte bună'),
+        h('small', {}, ramase === n.max_povesti ? `Poți asculta până la ${n.max_povesti} povești în seara asta.` : ramase === 1 ? 'Mai poți asculta o poveste în seara asta.' : `Mai poți asculta ${ramase} povești în seara asta.`))
+      : h('p', { class: 'f-noapte-povesti' }, '📚 Ai ascultat poveștile din seara asta. Somn ușor!'),
     h('div', { class: 'f-noapte-idei' },
       h('p', {}, '🗣️ Spune-i mamei sau tatălui ce ți-a plăcut azi.'),
-      h('p', {}, '📖 Roagă-i să-ți citească o poveste de noapte bună.'),
       h('p', {}, '🧸 Pregătește-ți ghiozdanul și hainele pentru mâine.')),
     h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: cineInvata }, '👥 Profiluri'))));
   const cheie = `noapte-spus-${c.id}-${new Date().toDateString()}`;
