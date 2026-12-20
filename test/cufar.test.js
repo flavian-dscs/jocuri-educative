@@ -3,6 +3,7 @@
 // (o cheie pe lecție, un joc = 3 chei), totul socotit din progres (deci și retroactiv); părintele poate deschide tot.
 process.env.DB_FILE = ':memory:';
 process.env.ADMIN_PASSWORD = 'parola-admin';
+process.env.CUFAR_TREPTAT = '1'; // deschiderea treptată (cum va fi la lansare)
 
 const test = require('node:test');
 const assert = require('node:assert/strict');

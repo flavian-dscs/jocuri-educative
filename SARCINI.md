@@ -6,7 +6,16 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 
 Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „în așteptare” depinde de el.
 
-**Gata (de publicat pe live)**
+**Publicat pe live (jocuri-v112, 20 decembrie 2026)**
+1. [x] Orașul Isteț, etapa 1 (centrul, 18 meserii, semafoare, stele, bănuți, insigne, 6 abțibilduri).
+1. [x] Emoțiile lui Penso.
+1. [x] Toate jocurile deschise din prima, cât testăm (la lansare: `CUFAR_TREPTAT=1`).
+1. [x] Defect iPhone (raportat de Flavian): în Atelierul de pictură, două atingeri rapide măreau ecranul și nu se mai
+   putea reveni (telefonul în landscape). Acum: fără zoom la atingere dublă și cu două degete pe paginile copiilor
+   (și în jocurile clasei), fără mărirea textului în landscape, iar dacă ecranul rămâne totuși mărit, revine singur
+   (`public/js/fara-zoom.js`). Pagina părintelui păstrează zoom-ul.
+
+**Publicat pe live (jocuri-v111, 20 decembrie 2026)**
 1. [x] Traseul, Mina și Magazinul în doi (cu Kooli, cu familia, cu un prieten online): Traseu = cursă (Kooli pe traseu /
    familia pe rând cu „umbra” copilului / online deodată); Mina = săpăm împreună până la comoară (pe rând cu Kooli, care
    cere ajutor când greșește; pe rând cu familia; online deodată); Magazin = familia joc de rol (unul cumpără, celălalt
@@ -21,6 +30,17 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 
 **Urmează (ordinea confirmată)**
 2. [ ] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
+   Propunerea: doc-ul „Orașul Isteț — propunere”. Decis de Flavian (20 dec.): mai multe clădiri și meserii (20 în centru,
+   18 în 3 cartiere, 36 de meserii); „De-a meseriile” rămâne și joc separat.
+   - [x] Etapa 1, centrul (publicat în v112): 20 de clădiri (Casa mea, Gara, 18 meserii: 13 din „De-a meseriile”
+     și 5 noi: bibliotecar, casier, farmacist, brutar, ghid de muzeu), mașina cu copilul la volan și Kooli în dreapta,
+     săgeata ghid, 3 semafoare cu treceri de pietoni (la roșu mașina nu intră), ture de 3–5 sarcini, stele de oraș,
+     bănuți (3/tură, 5 ture pe zi), insigne și uniforme la prima tură perfectă, 6 abțibilduri (Permis de conducere,
+     Poștașul orașului, Cumpărătorul isteț, Erou la urgențe…). Se descoperă în cufăr după 10 lecții.
+   - [ ] Etapa 2: gara și cartierele (Parcul și Lacul, Portul și Aeroportul, Satul), cu cele 7 meserii din
+     „De-a meseriile” rămase și 11 noi; vopsitul mașinii, vehicule noi.
+   - [ ] Etapa 3: cu prietenii (reacții, fără chat).
+   - De hotărât: Premium pentru cartiere? (la final, cu restul Premium).
 3. [ ] Școala de șah a lui Kooli (lecții: piesele, mutările, strategii simple).
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).
 5. [ ] Grădina mea + sezonul lunar.
@@ -29,8 +49,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    nu fără regulile sporturilor.
 
 **În așteptare (depind de Flavian)**
-- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti.
-  Lipsesc GIF-urile pentru Penso, Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
+- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso.
+  Lipsesc GIF-urile pentru Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
 - [ ] Lecțiile rămase din clasa a IV-a: Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
   Muzică 11, Joc și mișcare 9 — după refacerea cu emoții. Fără lecțiile noi de Ed. fizică (29): „fără lecțiile la sport”.
@@ -49,6 +69,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 **La final / la lansare**
 - [ ] Prețurile și ce oferă Premium (analiză după ce avem toate modulele).
 - [ ] Limita de 10 minute pe zi pornită la lansare (vezi mai jos).
+- [ ] Cufărul cu jocuri închis iar (deschidere treptată) la lansare (vezi mai jos).
 - [ ] Testarea cu clase înainte de publicul larg.
 - [ ] Aplicațiile din magazine: butonul Înapoi pe Android, build iOS, cheile doar în GitHub Secrets.
 - [ ] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil).
@@ -58,6 +79,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] **Pornim limita de 10 minute pe zi pentru conturile gratuite.** Acum e oprită, cât testăm
   (`PERIOADA_DE_TEST = true` în `server/familie.js`). La lansare: `PERIOADA_DE_TEST = false`, apoi PR în `platforma`.
   Merge și fără cod, din Render: variabila `LIMITA_ZILNICA=da` o pornește imediat.
+- [ ] **Închidem iar jocurile în cufăr (deschidere treptată).** Acum, cât testăm, toate jocurile sunt deschise din prima
+  pentru toți copiii (decis de Flavian, 20 dec.; `PENTRU_TESTARE` în `server/cufar.js`). La lansare: variabila
+  `CUFAR_TREPTAT=1` în Render, sau schimbăm valoarea în cod. Comutatorul părintelui „Deschide toate jocurile” rămâne.
 
 - [ ] **Testarea înainte de lansarea către publicul larg** (decis: începem imediat ce terminăm dezvoltarea, înainte de lansare).
   În câteva clase care folosesc aplicația și câteva care nu o folosesc, cu acordul scris al părinților:

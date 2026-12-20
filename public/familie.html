@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <script src="/js/nativ.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<script src="/js/fara-zoom.js"></script>
 <meta name="theme-color" content="#1fa463">
 <title>sKOOLplay – pentru acasă</title>
 <link rel="manifest" href="/familie.webmanifest">
@@ -173,6 +174,7 @@
   @media (max-width: 560px) { .f-joaca:not(.parteneri) .f-joaca-opt.familie { grid-column: 1 / -1; } }
   .f-joaca-fata { font-size: 1.9rem; line-height: 1; }
   .f-joc.meserii { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
+  .f-joc.oras { background: linear-gradient(135deg, #f97316, #0ea5e9); }
   .f-meserii { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
   .f-meserie { border: 3px solid #e3e7ef; background: #fff; border-radius: 20px; padding: 10px 8px 12px; display: grid; justify-items: center; gap: 3px; font: inherit; cursor: pointer; box-shadow: 0 4px 0 #e3e7ef; }
   .f-meserie:hover { border-color: #1f5fd1; transform: translateY(-2px); }
@@ -499,6 +501,27 @@
   .lume-mesaj { top: 45%; }
   .lume-ajutor { bottom: 96px; }
   .lume-mesaj.vizibil, .lume-ajutor.vizibil { opacity: 1; }
+  /* 🏙️ Orașul Isteț */
+  .oras-tinta { position: absolute; left: 50%; top: 62px; transform: translateX(-50%); background: #f97316; color: #fff; font-weight: 900; padding: 6px 14px; border-radius: 99px; box-shadow: 0 2px 8px #0003; white-space: nowrap; opacity: 0; transition: opacity .3s; pointer-events: none; }
+  .oras-tinta.vizibil { opacity: 1; }
+  .oras-tura { position: absolute; left: 10px; top: 62px; background: #ffffffe6; color: #1e293b; padding: 6px 12px; border-radius: 12px; font-size: .85rem; display: none; }
+  .oras-tura.vizibil { display: block; }
+  @media (max-width: 560px) { .oras-tura { top: 102px; } }
+  .oras-kooli { position: absolute; right: 10px; bottom: 16px; display: flex; align-items: flex-end; gap: 6px; max-width: min(70%, 340px); opacity: 0; transition: opacity .3s; pointer-events: none; }
+  .oras-kooli.vizibil { opacity: 1; }
+  .oras-kooli-fata img { width: 58px; height: 58px; object-fit: contain; display: block; }
+  .oras-kooli-text { background: #fff; color: #1e293b; border-radius: 16px 16px 4px 16px; padding: 8px 12px; font-weight: 700; font-size: .88rem; box-shadow: 0 2px 8px #0003; order: -1; }
+  .lume-ecran.oras .lume-ajutor { bottom: auto; top: 112px; }
+  .oras-harta-rand { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .oras-harta-cl { border: 2px solid #1e293b22; border-radius: 12px; padding: 6px 4px; display: grid; justify-items: center; gap: 2px; cursor: pointer; font: inherit; color: #1e293b; }
+  .oras-harta-cl .ic { font-size: 1.5rem; }
+  .oras-harta-cl b { font-size: .72rem; line-height: 1.1; }
+  .oras-harta-cl small { font-size: .6rem; }
+  .oras-bulevard { text-align: center; background: #4b5563; color: #fde047; font-weight: 800; font-size: .8rem; border-radius: 8px; padding: 4px; }
+  .oras-cl-sus { display: flex; gap: 12px; align-items: center; border-radius: 16px; padding: 10px 14px; color: #1e293b; }
+  .oras-cl-sus .ic { font-size: 2.6rem; }
+  .oras-stele { font-size: 1.8rem; margin: 0; }
+  .oras-insigne { display: flex; flex-wrap: wrap; gap: 6px; }
   .lume-cruce { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #fff; font-size: 30px; font-weight: 300; text-shadow: 0 0 3px #000; pointer-events: none; }
   .lume-joy { position: absolute; left: 18px; bottom: 96px; width: 110px; height: 110px; border-radius: 50%; background: #ffffff40; border: 3px solid #ffffff88; display: grid; place-items: center; touch-action: none; }
   @media (hover: hover) and (pointer: fine) { .lume-joy, .lume-sari { display: none !important; } }

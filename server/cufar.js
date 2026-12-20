@@ -20,6 +20,7 @@ const APP = {
   lume: ['Lumea Cuburilor', '🏗️'],
   meserii: ['De-a meseriile', '👷'],
   'traseu-meu': ['Traseul meu', '🛠️'],
+  oras: ['Orașul Isteț', '🏙️'],
 };
 const START = ['animale', 'traseu', 'x-si-0', 'sotron'];
 // [lecții terminate, joc]
@@ -28,6 +29,7 @@ const DESCOPERIRI = [
   [4, 'spanzuratoarea'],
   [6, 'lume'],
   [9, 'nu-te-supara-frate'],
+  [10, 'oras'],
   [12, 'meserii'],
   [16, 'escape-classroom'],
   [20, 'traseu-meu'],
@@ -77,7 +79,10 @@ function cheiTeste(studentId) {
     return 0;
   }
 }
-const toateDeschise = (studentId) => !!one('SELECT toate_jocurile FROM setari_copil WHERE student_id = ?', studentId)?.toate_jocurile;
+// 🧪 Pe perioada testării (înainte de lansare), toate jocurile sunt deschise pentru toți copiii, din prima.
+// La lansare: CUFAR_TREPTAT=1 (sau schimbă valoarea de aici), ca jocurile să se deschidă iar treptat.
+const PENTRU_TESTARE = process.env.CUFAR_TREPTAT !== '1';
+const toateDeschise = (studentId) => PENTRU_TESTARE || !!one('SELECT toate_jocurile FROM setari_copil WHERE student_id = ?', studentId)?.toate_jocurile;
 
 /**
  * Starea cufărului: ce e deschis, ce se descoperă și când, ce se poate alege cu chei.
@@ -133,4 +138,4 @@ function eDeschis(studentId, joc) {
   return stare({ id: studentId }).deschise.includes(joc);
 }
 
-module.exports = { stare, deschide, vazut, eDeschis, lectii, START, DESCOPERIRI, CU_CHEI, COST, APP };
+module.exports = { stare, deschide, vazut, eDeschis, lectii, START, DESCOPERIRI, CU_CHEI, COST, APP, PENTRU_TESTARE };
