@@ -19,7 +19,7 @@ self.addEventListener('fetch', (e) => {
   // paginile portalului au toate același index.html; tema și părinții au paginile lor
   const pagina = req.mode === 'navigate';
   // paginile separate (termeni, verificarea adeverințelor…) își păstrează cheia lor, ca să nu înlocuiască portalul
-  const separata = ['/termeni', '/confidentialitate', '/diploma', '/verifica', '/lectie-animata'].find((p) => url.pathname === p || url.pathname.startsWith(p + '/') || url.pathname === p + '.html');
+  const separata = ['/termeni', '/confidentialitate', '/siguranta', '/diploma', '/verifica', '/lectie-animata'].find((p) => url.pathname === p || url.pathname.startsWith(p + '/') || url.pathname === p + '.html');
   const cheie = pagina && !url.pathname.startsWith('/games/') ? (separata ? `${separata}.html` : url.pathname.startsWith('/tema') ? '/tema.html' : url.pathname.startsWith('/familie') ? '/familie.html' : url.pathname.startsWith('/parinte/') ? '/parinte.html' : '/index.html') : req;
   // „no-cache”: întrebăm mereu serverul dacă s-a schimbat ceva, ca după o actualizare să vină imediat versiunea nouă
   e.respondWith(

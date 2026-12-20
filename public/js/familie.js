@@ -236,7 +236,7 @@ function intrare(tab = 'nou') {
   );
 }
 
-const legaturiLegale = () => h('p', { class: 'f-mic f-centru' }, h('a', { href: '/termeni', target: '_blank' }, 'Termeni și condiții'), ' · ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate'));
+const legaturiLegale = () => h('p', { class: 'f-mic f-centru' }, h('a', { href: '/siguranta', target: '_blank' }, '🛡️ Cum îl protejăm pe copil'), ' · ', h('a', { href: '/termeni', target: '_blank' }, 'Termeni și condiții'), ' · ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate'));
 
 function amUitat() {
   const mesaj = h('div', {});
@@ -573,11 +573,14 @@ async function zonaParinte(mesajSus) {
     EU.copii.length ? cardCopii : null,
     EU.copii.length ? cardPrieteni : null,
     EU.copii.length ? cardChat : null,
+    card(h('h2', {}, '🛡️ Cum îl protejăm pe copilul tău'),
+      h('p', { class: 'f-mic' }, 'Fără reclame, fără străini, cu timpul și ora de culcare alese de voi. Pe scurt și pe înțeles, tot ce face aplicația pentru siguranța copilului.'),
+      h('a', { class: 'f-btn alb', href: '/siguranta', target: '_blank' }, 'Citește')),
     cardTelefon,
     cardEmail,
     cardPin,
     card(h('h2', {}, '⚙️ Contul'), h('p', { class: 'f-mic' }, p.name ? `${p.name} · ` : '', p.email), h('button', { class: 'f-btn alb', onclick: iesi }, 'Ieși din cont'),
-      h('p', { class: 'f-mic' }, h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate'), ' · ', h('a', { href: '/termeni', target: '_blank' }, 'Termeni'), ' · ', h('button', { class: 'f-link', onclick: stergeContul }, 'Șterge contul'))),
+      h('p', { class: 'f-mic' }, h('a', { href: '/siguranta', target: '_blank' }, '🛡️ Cum îl protejăm'), ' · ', h('a', { href: '/confidentialitate', target: '_blank' }, 'Confidențialitate'), ' · ', h('a', { href: '/termeni', target: '_blank' }, 'Termeni'), ' · ', h('button', { class: 'f-link', onclick: stergeContul }, 'Șterge contul'))),
   );
 }
 
