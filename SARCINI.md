@@ -61,6 +61,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 **La final / la lansare**
 - [ ] Prețurile și ce oferă Premium (analiză după ce avem toate modulele).
 - [ ] Limita de 10 minute pe zi pornită la lansare (vezi mai jos).
+- [ ] Cufărul cu jocuri închis iar (deschidere treptată) la lansare (vezi mai jos).
 - [ ] Testarea cu clase înainte de publicul larg.
 - [ ] Aplicațiile din magazine: butonul Înapoi pe Android, build iOS, cheile doar în GitHub Secrets.
 - [ ] Părintele cu contul lui, de pe telefonul lui (duel live părinte–copil).
@@ -70,6 +71,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] **Pornim limita de 10 minute pe zi pentru conturile gratuite.** Acum e oprită, cât testăm
   (`PERIOADA_DE_TEST = true` în `server/familie.js`). La lansare: `PERIOADA_DE_TEST = false`, apoi PR în `platforma`.
   Merge și fără cod, din Render: variabila `LIMITA_ZILNICA=da` o pornește imediat.
+- [ ] **Închidem iar jocurile în cufăr (deschidere treptată).** Acum, cât testăm, toate jocurile sunt deschise din prima
+  pentru toți copiii (decis de Flavian, 20 dec.; `PENTRU_TESTARE` în `server/cufar.js`). La lansare: variabila
+  `CUFAR_TREPTAT=1` în Render, sau schimbăm valoarea în cod. Comutatorul părintelui „Deschide toate jocurile” rămâne.
 
 - [ ] **Testarea înainte de lansarea către publicul larg** (decis: începem imediat ce terminăm dezvoltarea, înainte de lansare).
   În câteva clase care folosesc aplicația și câteva care nu o folosesc, cu acordul scris al părinților:
