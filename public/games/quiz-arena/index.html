@@ -15,6 +15,25 @@
   .bonus.rau { background: #ffe0e0; color: #a02a2e; }
   .asteapta-celalalt { text-align: center; color: var(--muted); font-weight: 800; }
   @keyframes apare { from { transform: scale(.4); opacity: 0; } }
+  /* acasă, singur: doar jumătatea ta, pe tot ecranul */
+  .meci.impartit.singur-acasa { grid-template-columns: 1fr; }
+  .singur-acasa .jumatate.left { border-right: 0; }
+  /* acasă, pe telefon: jumătatea ta mare, a lui Kooli / a prietenului mică, dedesubt */
+  @media (max-width: 760px) {
+    .meci.impartit.duo-acasa { grid-template-columns: 1fr; grid-template-rows: minmax(0, 3fr) minmax(0, 1fr); }
+    .duo-acasa .jumatate { border-right: 0; }
+    .duo-acasa .jumatate.mare { order: 1; }
+    .duo-acasa .jumatate.mica { order: 2; padding: 6px 10px; gap: 4px; border-top: 3px solid #fff; }
+    .jumatate.mica .eticheta { font-size: .95rem; }
+    .jumatate.mica .parte { justify-content: flex-start; gap: 4px; }
+    .jumatate.mica .intrebare { gap: 2px; }
+    .jumatate.mica .intrebare .materie, .jumatate.mica .citeste, .jumatate.mica .raporteaza, .jumatate.mica .explicatie,
+    .jumatate.mica .vizual, .jumatate.mica .revine, .jumatate.mica .enunt, .jumatate.mica .asteapta-celalalt { display: none; }
+    .jumatate.mica .variante { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+    .jumatate.mica .varianta { min-height: 30px; font-size: .8rem; padding: 2px 4px; border-radius: 10px; box-shadow: 0 2px 0 #cfd6e3; }
+    .jumatate.mica .varianta .tasta { display: none; }
+    .jumatate.mica .bonus { font-size: 1rem; padding: 2px 12px; }
+  }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -67,23 +86,80 @@
       'Răspuns greșit = 0 puncte în runda aceea. Fiecare răspunde o singură dată, deci gândește înainte să apeși!',
       `Ai ${TIMP} secunde pe rundă. Câștigă cine are mai multe puncte la final.`,
     ],
+    descriereAcasa: {
+      singur: `${RUNDE} întrebări, una după alta. Fiecare răspuns corect îți aduce puncte, iar o serie de răspunsuri bune aduce bonus!`,
+    },
+    reguliAcasa: {
+      singur: [
+        `${RUNDE} runde, în fiecare câte o întrebare. Ai ${TIMP} secunde pentru fiecare.`,
+        'Răspuns corect = 100 de puncte. De la 3 răspunsuri corecte la rând primești și bonusul de serie: +50 🔥.',
+        'Răspuns greșit = 0 puncte și seria o ia de la capăt. Gândește înainte să apeși!',
+        'Încearcă să-ți bați recordul!',
+      ],
+      kooli: [
+        `${RUNDE} runde. În fiecare rundă, tu și Kooli primiți aceeași întrebare, în același timp.`,
+        'Primul răspuns corect: 100 de puncte + bonus de viteză (până la 50). Al doilea răspuns corect: 50 de puncte.',
+        'Răspuns greșit = 0 puncte în runda aceea. Kooli mai greșește și el!',
+        'Câștigă cine are mai multe puncte la final.',
+      ],
+      online: [
+        `${RUNDE} runde. În fiecare rundă, tu și prietenul tău primiți aceeași întrebare, fiecare pe telefonul lui.`,
+        'Primul răspuns corect: 100 de puncte + bonus de viteză (până la 50). Al doilea răspuns corect: 50 de puncte.',
+        'Răspuns greșit = 0 puncte în runda aceea. Fiecare răspunde o singură dată!',
+        'Câștigă cine are mai multe puncte la final.',
+      ],
+    },
     meci(ctx) {
-      const S = { left: { puncte: 0, corecte: 0 }, right: { puncte: 0, corecte: 0 } };
-      for (const side of ['left', 'right']) {
-        const s = S[side];
+      const laturi = ctx.solo ? ['left'] : ['left', 'right'];
+      // acasă: singur = doar jumătatea ta; cu Kooli / online = jumătatea ta mare, a celuilalt mică (pe telefon)
+      const duo = ctx.acasa && !ctx.solo && (ctx.online || ctx.esteBot('right'));
+      if (ctx.solo) ctx.zona.classList.add('singur-acasa');
+      if (duo) ctx.zona.classList.add('duo-acasa');
+      const S = {};
+      for (const side of laturi) {
+        const j = ctx.jucator(side);
+        const mica = duo && (ctx.online ? side !== ctx.eu : j.bot);
+        const s = (S[side] = { puncte: 0, corecte: 0, serie: 0 });
         s.puncteEl = el('span', { class: 'puncte' }, '0 p');
         s.runda = el('span', { class: 'runda-arena' });
         s.parte = el('div', { class: 'parte' });
         s.cron = el('i');
-        ctx.zona.append(el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, ctx.jucator(side).nume), s.runda, s.puncteEl), el('div', { class: 'cronometru' }, s.cron), s.parte));
+        const cls = [`jumatate ${side}`, j.bot ? 'la-kooli' : j.departe ? 'la-distanta' : '', duo ? (mica ? 'mica' : 'mare') : ''].join(' ').trim();
+        ctx.zona.append(el('section', { class: cls }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), s.runda, s.puncteEl), el('div', { class: 'cronometru' }, s.cron), s.parte));
       }
       let runda = 0;
-      const scoruri = () => ({ left: S.left.corecte, right: S.right.corecte });
+      const scoruri = () => (ctx.solo ? { left: S.left.corecte } : { left: S.left.corecte, right: S.right.corecte });
+      const dePuncte = (n) => (n % 100 >= 20 || (n >= 100 && n % 100 === 0) ? `${n} de puncte` : n === 1 ? '1 punct' : `${n} puncte`);
       function final() {
+        if (ctx.solo) return finalSingur();
         const l = S.left.puncte, r = S.right.puncte;
         ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: `Puncte: ${ctx.stanga.nume} ${l} – ${r} ${ctx.dreapta.nume}` });
       }
       ctx.laTimp = final;
+
+      // singur: cât mai multe răspunsuri corecte în ${RUNDE} runde și recordul de puncte (pe acest dispozitiv)
+      function finalSingur() {
+        const { puncte: p, corecte: c } = S.left;
+        const cheie = `jocuri:record:quiz-arena:${ctx.stanga.nume}`;
+        let record = 0;
+        try {
+          record = Number(localStorage.getItem(cheie)) || 0;
+          if (p > record) localStorage.setItem(cheie, String(p));
+        } catch {}
+        const titlu = c >= 9 ? 'Campion la Quiz Arena! 🏆' : c >= 6 ? 'Bravo, ai știut multe!' : c >= 3 ? 'Bine! Mai joci o dată?' : 'Data viitoare iese!';
+        const rec = p > record && record > 0 ? ' Record nou! 🏅' : p > record ? '' : ` Recordul tău: ${dePuncte(record)}.`;
+        ctx.sfarsit({ winner: 'left', scores: scoruri(), titlu, mesaj: `Ai strâns ${dePuncte(p)}.${rec}`, scorText: `${c} din ${RUNDE} corecte` });
+      }
+
+      // online: cine a răspuns primul se hotărăște după timpul măsurat de fiecare telefon pentru jucătorul lui (îl trimite celuilalt),
+      // nu după ordinea în care sosesc răspunsurile – așa ies aceleași puncte pe ambele telefoane
+      const timpi = {}; // runda → { left: ms, right: ms }
+      let verifica = () => {};
+      if (ctx.online)
+        ctx.asculta('timp', (d) => {
+          (timpi[d.r] ||= {})[d.side] = d.ms;
+          if (d.r === runda) verifica();
+        });
 
       function rundaNoua() {
         runda++;
@@ -98,33 +174,84 @@
         const r = runda;
         let primul = null;
         const raspuns = { left: false, right: false };
+        const corect = {};
+        const bonus = {};
         const noduri = {};
-        const gata = () => {
-          if (r !== runda) return;
-          if (raspuns.left && raspuns.right) ctx.zona.querySelectorAll('.asteapta-celalalt').forEach((x) => x.remove());
-          if (raspuns.left && raspuns.right) ctx.dupa(1800, () => r === runda && rundaNoua());
+        const toti = () => laturi.every((x) => raspuns[x]);
+        const urmatoarea = () => {
+          ctx.zona.querySelectorAll('.asteapta-celalalt').forEach((x) => x.remove());
+          ctx.dupa(1800, () => r === runda && rundaNoua());
         };
-        for (const side of ['left', 'right']) {
+        const gata = () => {
+          if (r !== runda || ctx.online) return;
+          if (toti()) urmatoarea();
+        };
+        // online: când se știu ambele răspunsuri și ambii timpi, punctele se dau la fel pe ambele telefoane
+        let rezolvat = false;
+        verifica = () => {
+          if (rezolvat || r !== runda || !toti() || laturi.some((x) => timpi[r]?.[x] == null)) return;
+          rezolvat = true;
+          const ord = laturi.filter((x) => corect[x]).sort((a, b) => timpi[r][a] - timpi[r][b] || (a === 'left' ? -1 : 1));
+          for (const side of laturi) {
+            const s = S[side];
+            const k = ord.indexOf(side);
+            const p = k < 0 ? 0 : k === 0 ? 100 + Math.round(50 * Math.max(0, 1 - timpi[r][side] / durata)) : 50;
+            s.puncte += p;
+            s.puncteEl.textContent = `${s.puncte} p`;
+            if (k === 0) bonus[side].classList.add('primul');
+            bonus[side].textContent = k < 0 ? 'Greșit: +0' : k === 0 ? `⚡ Primul! +${p}` : `+${p}`;
+          }
+          if (ord.length) ctx.sunet.clopotel(1568);
+          urmatoarea();
+        };
+        for (const side of laturi) {
           const s = S[side];
+          // (răspunsul prietenului de departe poate fi deja sosit: atunci onRaspuns vine chiar acum, deci pagina se golește înainte)
+          s.parte.replaceChildren();
           noduri[side] = ctx.raspunsuri(exe[side], {
+            side,
             taste: ctx.tasteFor(side),
-            onRaspuns(corect) {
+            onRaspuns(bine) {
               raspuns[side] = true;
+              corect[side] = bine;
+              if (bine) s.corecte++;
+              if (ctx.online) {
+                // fiecare telefon măsoară doar timpul jucătorului lui
+                if (ctx.esteLocal(side)) {
+                  const ms = Date.now() - start;
+                  (timpi[r] ||= {})[side] = ms;
+                  ctx.trimite('timp', { r, side, ms });
+                }
+                bine ? ctx.sunet.ok() : ctx.sunet.gresit();
+                bonus[side] = el('div', { class: `bonus ${bine ? '' : 'rau'}` }, bine ? '✓ Corect!' : 'Greșit: +0');
+                s.parte.append(bonus[side]);
+                if (!toti()) s.parte.append(el('div', { class: 'asteapta-celalalt' }, 'Așteptăm și răspunsul celuilalt…'));
+                return verifica();
+              }
               let p = 0;
-              if (corect) {
-                s.corecte++;
+              if (ctx.solo) {
+                s.serie = bine ? s.serie + 1 : 0;
+                p = bine ? 100 + (s.serie >= 3 ? 50 : 0) : 0;
+                bine ? ctx.sunet.ok() : ctx.sunet.gresit();
+                if (s.serie >= 3) ctx.sunet.clopotel(1568);
+                s.puncte += p;
+                s.puncteEl.textContent = `${s.puncte} p`;
+                s.parte.append(el('div', { class: `bonus ${!bine ? 'rau' : s.serie >= 3 ? 'primul' : ''}` }, !bine ? 'Greșit: +0' : s.serie >= 3 ? `🔥 Serie de ${s.serie}! +${p}` : `+${p}`));
+                return gata();
+              }
+              if (bine) {
                 p = primul ? 50 : 100 + Math.round(50 * Math.max(0, 1 - (Date.now() - start) / durata));
                 if (!primul) (primul = side, ctx.sunet.clopotel(1568)); // primul care răspunde: „ding!” de concurs
                 ctx.sunet.ok();
               } else ctx.sunet.gresit();
               s.puncte += p;
               s.puncteEl.textContent = `${s.puncte} p`;
-              s.parte.append(el('div', { class: `bonus ${!corect ? 'rau' : primul === side && p > 50 ? 'primul' : ''}` }, corect ? (p > 50 ? `⚡ Primul! +${p}` : `+${p}`) : 'Greșit: +0'));
+              s.parte.append(el('div', { class: `bonus ${!bine ? 'rau' : primul === side && p > 50 ? 'primul' : ''}` }, bine ? (p > 50 ? `⚡ Primul! +${p}` : `+${p}`) : 'Greșit: +0'));
               if (!raspuns[side === 'left' ? 'right' : 'left']) s.parte.append(el('div', { class: 'asteapta-celalalt' }, 'Așteptăm și răspunsul celuilalt…'));
               gata();
             },
           });
-          s.parte.replaceChildren(noduri[side]);
+          s.parte.prepend(noduri[side]);
           s.cron.style.transition = 'none';
           s.cron.style.transform = 'scaleX(1)';
           void s.cron.offsetWidth;
@@ -133,8 +260,9 @@
         }
         ctx.dupa(TIMP * 1000, () => {
           if (r !== runda) return;
-          for (const side of ['left', 'right']) if (!raspuns[side]) noduri[side].expira();
+          for (const side of laturi) if (!raspuns[side]) noduri[side].expira();
         }, ex);
+        verifica();
       }
       rundaNoua();
     },

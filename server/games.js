@@ -92,6 +92,8 @@ const ACASA = {
   'tara-tara': ['kooli', 'familie', 'online'], // duel: cine răspunde primul
   statuile: TOATE,
   'escape-classroom': TOATE, // cu Kooli, familia sau prietenul: în echipă
+  'ratele-si-vanatorii': TOATE, sarpele: TOATE, // fiecare cu drumul lui: se joacă și singur
+  'quiz-arena': ['kooli', 'familie', 'online'], // duel „cine răspunde primul”: fără Singur
 };
 // doar pentru testele jocurilor în lucru: JOCURI_ONLINE_TEST=sotron,fazan le face jucabile în toate modurile
 if (process.env.JOCURI_ONLINE_TEST) for (const id of process.env.JOCURI_ONLINE_TEST.split(',')) ACASA[id.trim()] ||= TOATE;

@@ -29,6 +29,31 @@
   .sageti button:active { transform: translateY(3px); box-shadow: 0 1px 0 #cfd6e3; }
   .sageti .sus { grid-area: 1 / 2; } .sageti .st { grid-area: 2 / 1; } .sageti .dr { grid-area: 2 / 3; } .sageti .jos { grid-area: 3 / 2; }
   .parte { position: relative; display: flex; flex-direction: column; gap: 6px; }
+  /* acasă, singur: doar șarpele tău, pe tot ecranul */
+  .meci.impartit.singur-acasa { grid-template-columns: 1fr; }
+  .singur-acasa .jumatate.left { border-right: 0; }
+  /* acasă, pe telefon: săgețile sub tablă; cu Kooli / online, jumătatea ta mare și a celuilalt mică, dedesubt */
+  @media (max-width: 760px) {
+    .acasa-sarpe .ecran-telefon, .acasa-sarpe .right .ecran-telefon { flex-direction: column; gap: 8px; }
+    .acasa-sarpe .tablita { width: min(100cqw, calc((100cqh - 190px) * 4 / 3)); }
+    .acasa-sarpe .sageti { grid-template-columns: repeat(3, 56px); grid-template-rows: repeat(3, 56px); }
+    .acasa-sarpe .sageti button { font-size: 1.6rem; }
+    .meci.impartit.duo-acasa { grid-template-columns: 1fr; grid-template-rows: minmax(0, 2.6fr) minmax(0, 1fr); }
+    .duo-acasa .jumatate { border-right: 0; }
+    .duo-acasa .jumatate.mare { order: 1; }
+    .duo-acasa .jumatate.mica { order: 2; padding: 6px 10px; gap: 4px; border-top: 3px solid #fff; }
+    .jumatate.mica .eticheta { font-size: .95rem; }
+    .jumatate.mica .legenda, .jumatate.mica .vizual-mic, .jumatate.mica .raporteaza { display: none; }
+    .jumatate.mica .enunt-mic { font-size: .9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .acasa-sarpe .jumatate.mica .tablita { width: min(100cqw, 133cqh); border-width: 3px; }
+    .jumatate.mica .mesaj-mare { font-size: 1.3rem; }
+    .acasa-sarpe .c { font-size: 1.15rem; }
+    .acasa-sarpe .jumatate.mica .c { font-size: .7rem; }
+    /* cu familia pe telefon: două jumătăți înguste, variantele una sub alta */
+    .acasa-sarpe:not(.singur-acasa):not(.duo-acasa) .legenda { grid-template-columns: 1fr; }
+  }
+  /* acasă nu e ceas: jocul merge până la capăt */
+  .acasa-sarpe .eticheta .ceas { display: none; }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -93,50 +118,125 @@
       'Șarpele trece prin margini și iese pe partea cealaltă, deci nu se poate lovi.',
       `Câștigă primul care strânge ${TINTA} puncte. Dacă jucați pe timp, la final câștigă cine are mai multe.`,
     ],
+    descriereAcasa: {
+      singur: `Condu șarpele la fructul cu răspunsul corect! Poți să-l hrănești cu ${TINTA} fructe bune?`,
+    },
+    reguliAcasa: {
+      singur: [
+        'Sus apare întrebarea, iar pe tablă sunt fructe: fiecare fruct e un răspuns (A, B, C, D).',
+        'Conduci șarpele cu săgețile de sub tablă (sau tragi cu degetul pe tablă).',
+        'Fructul corect = șarpele crește. Fructul greșit = șarpele se micșorează.',
+        'Șarpele trece prin margini și iese pe partea cealaltă.',
+        `Hrănește-l cu ${TINTA} fructe corecte!`,
+      ],
+      kooli: [
+        'Tu ai șarpele tău, Kooli are șarpele lui. Fiecare primește întrebările lui.',
+        'Pe tablă sunt fructe: fiecare fruct e un răspuns (A, B, C, D). Conduci șarpele cu săgețile (sau tragi cu degetul pe tablă).',
+        'Fructul corect = un punct și șarpele crește. Fructul greșit = șarpele se micșorează. Kooli mai greșește și el!',
+        `Câștigă primul care strânge ${TINTA} puncte.`,
+      ],
+      online: [
+        'Fiecare are șarpele lui, pe telefonul lui. Pe ecran îl vezi și pe al prietenului tău.',
+        'Pe tablă sunt fructe: fiecare fruct e un răspuns (A, B, C, D). Conduci șarpele cu săgețile (sau tragi cu degetul pe tablă).',
+        'Fructul corect = un punct și șarpele crește. Fructul greșit = șarpele se micșorează.',
+        `Câștigă primul care strânge ${TINTA} puncte.`,
+      ],
+    },
     meci(ctx) {
       const stare = {};
       let ramas = ctx.durata;
-      for (const side of ['left', 'right']) stare[side] = jumatate(side);
-      const scoruri = () => ({ left: stare.left.puncte, right: stare.right.puncte });
+      const laturi = ctx.solo ? ['left'] : ['left', 'right'];
+      // acasă: singur = doar șarpele tău; cu Kooli / online = jumătatea ta mare, a celuilalt mică (pe telefon)
+      const duo = ctx.acasa && !ctx.solo && (ctx.online || ctx.esteBot('right'));
+      if (ctx.acasa) ctx.zona.classList.add('acasa-sarpe');
+      if (ctx.solo) ctx.zona.classList.add('singur-acasa');
+      if (duo) ctx.zona.classList.add('duo-acasa');
+      for (const side of laturi) stare[side] = jumatate(side);
+      const scoruri = () => (ctx.solo ? { left: stare.left.puncte } : { left: stare.left.puncte, right: stare.right.puncte });
 
+      // la școală și cu familia: fiecare cu tastele lui; singur, cu Kooli sau online: toate tastele conduc șarpele tău
+      const tasteleMele = ctx.acasa && ctx.mod !== 'familie' ? ctx.eu : null;
       const onKey = (e) => {
         for (const side of ['left', 'right']) {
           const d = TASTE[side][e.key];
-          if (d) (e.preventDefault(), stare[side].intoarce(d));
+          if (d) (e.preventDefault(), stare[tasteleMele || side]?.intoarce(d));
         }
       };
       window.addEventListener('keydown', onKey);
 
       ctx.interval(PAS, () => {
-        stare.left.pas();
-        stare.right.pas();
+        for (const side of laturi) stare[side].pas();
       });
       ctx.interval(1000, () => {
         if (!ctx.durata) return;
         ramas--;
         for (const s of Object.values(stare)) s.ceas.textContent = ctx.ceas(ramas);
         if (ramas <= 0) {
-          const l = stare.left.puncte, r = stare.right.puncte;
+          const l = stare.left.puncte, r = stare.right?.puncte || 0;
           ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul!' });
         }
       });
 
+      function rezultat(side, sc) {
+        const j = ctx.jucator(side);
+        const viu = { emoji: '🐍', text: `Sss… mulțumesc pentru fructe, ${j.nume}! 🍎` };
+        if (ctx.solo) {
+          const g = stare.left.gresite;
+          return { winner: 'left', scores: sc, titlu: 'Șarpele s-a săturat! 🐍', mesaj: `Ai găsit ${TINTA} fructe corecte${g ? '' : ' și niciunul greșit'}. Bravo!`, scorText: `${sc.left} fructe corecte${g ? ` · ${g === 1 ? 'unul greșit' : `${g} greșite`}` : ''}`, viu };
+        }
+        return { winner: side, scores: sc, mesaj: `Șarpele ${Joc.lui(j.nume)} a mâncat ${TINTA} fructe corecte! 🐍`, viu };
+      }
+      // online: sfârșitul îl hotărăște telefonul din stânga, după ordinea în care i-au sosit mutările, și îl trimite celuilalt
+      // (pe telefonul din dreapta, șarpele care a ajuns la țintă doar se oprește și așteaptă)
+      let incheiat = false;
+      function termina(side) {
+        if (incheiat || (ctx.online && ctx.eu !== 'left')) return;
+        incheiat = true;
+        const sc = scoruri();
+        if (ctx.online) ctx.trimite('gata', { side, sc });
+        ctx.sfarsit(rezultat(side, sc));
+      }
+      if (ctx.online) {
+        if (ctx.eu !== 'left') ctx.asculta('gata', (d) => ctx.sfarsit(rezultat(d.side, d.sc)));
+        // unde e șarpele prietenului (îl trimite telefonul lui; între două vești, îl mișcăm noi în aceeași direcție)
+        ctx.asculta('stare', (d, side) => stare[side]?.oglinda?.(d));
+      }
+
       function jumatate(side) {
         const j = ctx.jucator(side);
-        const s = { puncte: 0 };
+        const local = ctx.esteLocal(side);
+        const departe = j.departe;
+        const mica = duo && (ctx.online ? side !== ctx.eu : j.bot);
+        const s = { puncte: 0, gresite: 0, oprit: false };
         s.ceas = el('span', { class: 'ceas' }, ctx.ceas(ctx.durata));
         const punctaj = el('span', {}, `⭐ 0 / ${TINTA}`);
         const celule = Array.from({ length: W * H }, () => el('div', { class: 'c' }));
         const tablita = el('div', { class: 'tablita' }, celule);
-        const sageti = el(
-          'div',
-          { class: 'sageti' },
-          Object.entries({ sus: '⬆️', st: '⬅️', dr: '➡️', jos: '⬇️' }).map(([d, t]) => el('button', { class: d, onpointerdown: (e) => (e.preventDefault(), s.intoarce(d)) }, t)),
-        );
+        const sageti = local
+          ? el(
+              'div',
+              { class: 'sageti' },
+              Object.entries({ sus: '⬆️', st: '⬅️', dr: '➡️', jos: '⬇️' }).map(([d, t]) => el('button', { class: d, onpointerdown: (e) => (e.preventDefault(), s.intoarce(d)) }, t)),
+            )
+          : null;
         const parte = el('div', { class: 'parte' });
+        const cls = [`jumatate ${side}`, j.bot ? 'la-kooli' : departe ? 'la-distanta' : '', duo ? (mica ? 'mica' : 'mare') : ''].join(' ').trim();
         ctx.zona.append(
-          el('section', { class: `jumatate ${side}` }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), punctaj, s.ceas), parte, el('div', { class: 'ecran-telefon' }, tablita, sageti)),
+          el('section', { class: cls }, el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.bot ? `🤖 ${j.nume}` : j.nume), punctaj, s.ceas), parte, el('div', { class: 'ecran-telefon' }, tablita, sageti)),
         );
+        // acasă, pe telefon: tragi cu degetul pe tablă în direcția dorită
+        if (ctx.acasa && local) {
+          let start = null;
+          tablita.addEventListener('pointerdown', (e) => (start = [e.clientX, e.clientY]));
+          tablita.addEventListener('pointerup', (e) => {
+            if (!start) return;
+            const dx = e.clientX - start[0], dy = e.clientY - start[1];
+            start = null;
+            if (Math.max(Math.abs(dx), Math.abs(dy)) < 18) return;
+            s.intoarce(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 'dr' : 'st') : dy > 0 ? 'jos' : 'sus');
+          });
+          tablita.style.touchAction = 'none';
+        }
 
         let sarpe = [[5, 4], [4, 4], [3, 4]];
         let dir = 'dr';
@@ -146,28 +246,42 @@
         let ex = null;
         let legenda = null;
         let pauza = 0;
+        let pasi = 0;
+        s.tinta = null; // Kooli: fructul spre care merge
 
-        s.intoarce = (d) => {
+        const intoarce = (d) => {
           const [dx, dy] = DIR[d];
           const [cx, cy] = DIR[dir];
           if (dx === -cx && dy === -cy) return; // nu se întoarce în el însuși
           urmDir = d;
         };
+        s.intoarce = (d) => local && intoarce(d);
 
+        // locurile fructelor: la întâmplare, dar la fel pe ambele telefoane (online)
+        const rnd = ctx.randPentru(side);
+        const amesteca = (a) => {
+          const r = [...a];
+          for (let i = r.length - 1; i > 0; i--) {
+            const k = Math.floor(rnd() * (i + 1));
+            [r[i], r[k]] = [r[k], r[i]];
+          }
+          return r;
+        };
         function liber() {
           const ocupat = new Set([...sarpe, ...fructe.map((f) => [f.x, f.y])].map(([x, y]) => `${x},${y}`));
           const [hx, hy] = sarpe[0];
           const toate = [];
           for (let x = 0; x < W; x++) for (let y = 0; y < H; y++) if (!ocupat.has(`${x},${y}`) && Math.abs(x - hx) + Math.abs(y - hy) > 2) toate.push([x, y]);
-          return shuffle(toate);
+          return amesteca(toate);
         }
 
         const notate = new WeakSet();
-        function intrebareNoua() {
+        /** poz: locurile fructelor, trimise de telefonul jucătorului (online); altfel le alegem aici. */
+        function intrebareNoua(poz) {
           ex = ctx.intrebare(side);
           tablita.ex = ex;
           fructe = [];
-          const loc = liber();
+          const loc = poz || liber();
           ex.choices.forEach((_, i) => fructe.push({ x: loc[i][0], y: loc[i][1], i }));
           legenda = el(
             'div',
@@ -177,6 +291,7 @@
           const lungime = ex.prompt.length > 50 ? 'lung' : '';
           parte.replaceChildren(...[Joc.butonRaport(ex), ex.visual ? el('div', { class: 'vizual-mic' }, ex.visual) : null, el('div', { class: `enunt-mic ${lungime}` }, ex.prompt), legenda].filter(Boolean));
           deseneaza();
+          if (j.bot) kooliAlege();
         }
 
         function deseneaza() {
@@ -185,13 +300,121 @@
           sarpe.forEach(([x, y], k) => celule[y * W + x].classList.add('s', ...(k === 0 ? ['cap'] : [])));
         }
 
+        /** Șarpele a mâncat fructul i (pe ambele telefoane, cu aceleași date). */
+        function mananca(i, poz) {
+          const f = fructe.find((q) => q.i === i);
+          if (!f || s.oprit) return;
+          // primul fruct mâncat la o întrebare e răspunsul elevului (pentru raportul învățătorului)
+          if (!notate.has(ex)) (notate.add(ex), ctx.noteaza(ex, f.i === ex.correctIndex, side));
+          if (f.i === ex.correctIndex) {
+            s.puncte++;
+            crestere++;
+            punctaj.textContent = `⭐ ${s.puncte} / ${TINTA}`;
+            ctx.sunet.nom(); // hap! a mâncat fructul bun
+            ctx.sunet.ok();
+            parte.append(el('div', { class: 'mesaj-mare' }, 'Corect! 😋'));
+            if (s.puncte >= TINTA) {
+              deseneaza();
+              s.oprit = true;
+              termina(side);
+              return;
+            }
+            pauza = 2;
+            intrebareNoua(poz);
+            return;
+          }
+          s.gresite++;
+          ctx.sunet.nom();
+          ctx.sunet.gresit();
+          fructe = fructe.filter((q) => q !== f);
+          legenda.children[f.i]?.classList.add('mancat');
+          if (sarpe.length > 2) sarpe.pop();
+          parte.append(el('div', { class: 'mesaj-mare' }, 'Fructul greșit! 🤢'));
+          if (j.bot) kooliAlege();
+          deseneaza();
+        }
+
+        // online: fiecare fruct mâncat e o „mutare” a jucătorului: pleacă de pe telefonul lui și se aplică la fel pe amândouă
+        let gataMancare = null;
+        function urmMancare() {
+          ctx.mutare(side, {
+            local(g) {
+              gataMancare = g;
+            },
+            aplica(d) {
+              gataMancare = null;
+              if (departe && Array.isArray(d.b)) oglinda(d);
+              mananca(d.f, d.poz);
+              if (!s.oprit) urmMancare();
+            },
+          });
+        }
+        function oglinda(d) {
+          if (!Array.isArray(d?.b) || !d.b.length || s.oprit) return;
+          sarpe = d.b.map(([x, y]) => [x, y]);
+          if (DIR[d.d]) dir = urmDir = d.d;
+          crestere = d.c || 0;
+          pauza = d.p || 0;
+          deseneaza();
+        }
+        if (departe) s.oglinda = oglinda;
+        const vesti = () => ({ b: sarpe.map(([x, y]) => [x, y]), d: dir, c: crestere, p: pauza });
+
+        // Kooli: după ce „se gândește”, alege un fruct (de obicei pe cel corect) și merge spre el
+        function kooliAlege() {
+          s.tinta = null;
+          const q = ex;
+          ctx.mutare(side, {
+            local() {},
+            botMs: ctx.botTimp(), // cât citește întrebarea (apoi mai are de mers până la fruct)
+            bot: () => {
+              const gresite = fructe.filter((f) => f.i !== q.correctIndex);
+              return Math.random() < ctx.botPrecizie || !gresite.length ? q.correctIndex : gresite[Math.floor(Math.random() * gresite.length)].i;
+            },
+            aplica: (i) => {
+              if (ex === q) s.tinta = i;
+            },
+          });
+        }
+        const pe = (a, b, n) => Math.min(Math.abs(a - b), n - Math.abs(a - b));
+        function directieKooli() {
+          const [hx, hy] = sarpe[0];
+          const corp = new Set(sarpe.slice(0, -1).map(([x, y]) => `${x},${y}`));
+          const tinta = s.tinta == null ? null : fructe.find((f) => f.i === s.tinta);
+          const alte = new Set(fructe.filter((f) => f !== tinta).map((f) => `${f.x},${f.y}`));
+          const [cx, cy] = DIR[dir];
+          const opt = Object.entries(DIR)
+            .filter(([, [dx, dy]]) => !(dx === -cx && dy === -cy))
+            .map(([d, [dx, dy]]) => {
+              const x = (hx + dx + W) % W, y = (hy + dy + H) % H;
+              return { d, sigur: !corp.has(`${x},${y}`) && !alte.has(`${x},${y}`), dist: tinta ? pe(x, tinta.x, W) + pe(y, tinta.y, H) : 0 };
+            });
+          const lista = opt.some((o) => o.sigur) ? opt.filter((o) => o.sigur) : opt;
+          const oarecare = () => lista[Math.floor(Math.random() * lista.length)].d;
+          // încă se gândește: merge înainte și mai cotește din când în când
+          if (!tinta) return lista.some((o) => o.d === dir) && Math.random() > 0.15 ? dir : oarecare();
+          if (Math.random() < 0.06) return oarecare(); // mai scapă și el câte o cotitură
+          lista.sort((a, b) => a.dist - b.dist || (a.d === dir ? -1 : b.d === dir ? 1 : 0));
+          return lista[0].d;
+        }
+
         let lovit = false;
         s.pas = () => {
+          if (s.oprit) return;
           if (pauza > 0) return void pauza--;
+          if (j.bot) intoarce(directieKooli());
+          const schimbat = urmDir !== dir;
           dir = urmDir;
           const [dx, dy] = DIR[dir];
           const [hx, hy] = sarpe[0];
           const cap = [(hx + dx + W) % W, (hy + dy + H) % H];
+          // oglinda șarpelui prietenului: doar îl mișcăm; ce mănâncă aflăm de pe telefonul lui
+          if (departe) {
+            sarpe.unshift(cap);
+            if (crestere > 0) crestere--;
+            else sarpe.pop();
+            return deseneaza();
+          }
           // trece prin margine și apare în partea cealaltă: un „vâjj” scurt
           if (cap[0] !== hx + dx || cap[1] !== hy + dy) ctx.sunet.swoosh();
           // s-a lovit de propria coadă: „buf! au!”, stă puțin pe loc (nu pierde nimic)
@@ -202,6 +425,7 @@
             ctx.sunet.au();
             parte.append(el('div', { class: 'mesaj-mare' }, 'Buf! Te-ai lovit de coadă! 🤕'));
             pauza = 2;
+            if (ctx.online) ctx.trimite('stare', vesti());
             return;
           }
           lovit = false;
@@ -209,36 +433,19 @@
           if (crestere > 0) crestere--;
           else sarpe.pop();
           const f = fructe.find((q) => q.x === cap[0] && q.y === cap[1]);
-          if (f) {
-            // primul fruct mâncat la o întrebare e răspunsul elevului (pentru raportul învățătorului)
-            if (!notate.has(ex)) (notate.add(ex), ctx.noteaza(ex, f.i === ex.correctIndex, side));
-            if (f.i === ex.correctIndex) {
-              s.puncte++;
-              crestere++;
-              punctaj.textContent = `⭐ ${s.puncte} / ${TINTA}`;
-              ctx.sunet.nom(); // hap! a mâncat fructul bun
-              ctx.sunet.ok();
-              parte.append(el('div', { class: 'mesaj-mare' }, 'Corect! 😋'));
-              if (s.puncte >= TINTA) {
-                deseneaza();
-                ctx.sfarsit({ winner: side, scores: scoruri(), mesaj: `Șarpele ${Joc.lui(j.nume)} a mâncat ${TINTA} fructe corecte! 🐍`, viu: { emoji: '🐍', text: `Sss… mulțumesc pentru fructe, ${j.nume}! 🍎` } });
-                return;
-              }
-              pauza = 2;
-              intrebareNoua();
-              return;
-            }
-            ctx.sunet.nom();
-            ctx.sunet.gresit();
-            fructe = fructe.filter((q) => q !== f);
-            legenda.children[f.i]?.classList.add('mancat');
-            if (sarpe.length > 2) sarpe.pop();
-            parte.append(el('div', { class: 'mesaj-mare' }, 'Fructul greșit! 🤢'));
+          if (f && ctx.online) {
+            // locurile fructelor următoare le alege telefonul jucătorului și le trimite odată cu mutarea (destule pentru oricâte variante)
+            const poz = f.i === ex.correctIndex ? liber().slice(0, 8) : undefined;
+            gataMancare?.({ f: f.i, poz, ...vesti() });
+            return;
           }
+          if (f) return mananca(f.i);
+          if (ctx.online && (schimbat || ++pasi % 6 === 0)) ctx.trimite('stare', vesti());
           deseneaza();
         };
 
         intrebareNoua();
+        if (ctx.online) urmMancare();
         return s;
       }
 
