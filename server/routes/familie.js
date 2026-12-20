@@ -987,12 +987,13 @@ router.post('/copii/:id/meserii/raspuns', (req, res) => {
   res.json(Me.raspunde(copilul(req), String(req.body?.tura || ''), Number(req.body?.i), Number.isInteger(ales) ? ales : -1));
 });
 
-// ---------- 🏙️ Orașul Isteț (centrul): ture de lucru cu mașina, la 18 meserii ----------
+// ---------- 🏙️ Orașul Isteț: centrul și cartierele (Parc, Port, Sat), 36 de meserii, garajul ----------
 const Or = require('../oras');
 router.get('/copii/:id/oras', (req, res) => {
   const s = copilul(req);
-  res.json({ ...Or.pentruCopil(s), ramas: F.ramas(s.id) });
+  res.json({ ...Or.pentruCopil(s, req.query.cartier), ramas: F.ramas(s.id) });
 });
+router.post('/copii/:id/oras/garaj', (req, res) => res.json(Or.garaj(copilul(req), req.body || {})));
 router.post('/copii/:id/oras/start', (req, res) => {
   const s = copilul(req);
   if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');

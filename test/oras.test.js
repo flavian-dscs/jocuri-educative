@@ -1,25 +1,36 @@
 'use strict';
-// 🏙️ Orașul Isteț: harta centrului, întrebările meseriilor noi, tura de lucru (stele, bănuți, insignă),
-// semafoarele (Permis de conducere) și abțibildurile.
+// 🏙️ Orașul Isteț: harta centrului și a cartierelor, întrebările meseriilor noi, tura de lucru (stele, bănuți,
+// insignă), cartierele deschise cu stele, garajul, semafoarele (Permis de conducere) și abțibildurile.
 process.env.DB_FILE = ':memory:';
+process.env.CUFAR_TREPTAT = '1'; // ca la lansare: cartierele se deschid treptat
 process.env.ADMIN_PASSWORD = 'parola-admin';
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { createApp, ensureSuperadmin } = require('../server/index');
-const { one } = require('../server/db');
+const { one, run } = require('../server/db');
 const O = require('../server/oras');
 
-test('harta: 20 de clădiri pe 4 × 5, 18 meserii (13 din „De-a meseriile” și 5 noi)', () => {
-  assert.equal(O.CLADIRI.length, 20);
-  assert.equal(new Set(O.CLADIRI.map((c) => `${c.col},${c.rand}`)).size, 20);
-  assert.ok(O.CLADIRI.every((c) => c.col >= 0 && c.col <= 3 && c.rand >= 0 && c.rand <= 4));
-  assert.equal(O.MESERII_ORAS.length, 18);
-  assert.equal(O.MESERII_ORAS.filter((m) => m.noua).length, 5);
-  assert.deepEqual(O.MESERII_ORAS.filter((m) => m.noua).map((m) => m.id).sort(), ['bibliotecar', 'brutar', 'casier', 'farmacist', 'ghid']);
-  assert.equal(new Set(O.MESERII_ORAS.map((m) => m.id)).size, 18);
-  const vechi = new Set(require('../server/meserii').MESERII.map((m) => m.id));
-  for (const m of O.MESERII_ORAS) assert.ok(m.noua || vechi.has(m.id), m.id);
+test('harta: centrul 4 × 5 (20 de clădiri) și 3 cartiere de 4 × 2; 36 de meserii (20 din „De-a meseriile” și 16 noi)', () => {
+  const centru = O.CLADIRI.filter((c) => c.cartier === 'centru');
+  assert.equal(centru.length, 20);
+  assert.equal(centru.filter((c) => c.meserie).length, 18);
+  for (const k of O.CARTIERE) {
+    const cl = O.CLADIRI.filter((c) => c.cartier === k.id);
+    assert.equal(cl.length, k.cols * k.rows, k.id);
+    assert.equal(new Set(cl.map((c) => `${c.col},${c.rand}`)).size, cl.length, `${k.id}: fără suprapuneri`);
+    assert.ok(cl.every((c) => c.col >= 0 && c.col < k.cols && c.rand >= 0 && c.rand < k.rows), k.id);
+    assert.ok(cl.some((c) => c.id.startsWith('gara')), `${k.id}: are gară`);
+    if (k.id !== 'centru') assert.equal(cl.filter((c) => c.meserie).length, 6, `${k.id}: 6 meserii`);
+  }
+  assert.equal(new Set(O.CLADIRI.map((c) => c.id)).size, O.CLADIRI.length);
+  assert.equal(O.MESERII_ORAS.length, 36);
+  assert.equal(new Set(O.MESERII_ORAS.map((m) => m.id)).size, 36);
+  assert.equal(O.MESERII_ORAS.filter((m) => m.noua).length, 16);
+  const vechi = require('../server/meserii').MESERII.map((m) => m.id);
+  for (const id of vechi) assert.ok(O.MESERII_ORAS.some((m) => m.id === id), `${id} din „De-a meseriile” e în oraș`);
+  for (const m of O.MESERII_ORAS) assert.ok(m.noua ? O.SARCINI_NOI[m.id]?.length : require('../server/meserii').SARCINI[m.id], `${m.id}: are întrebări`);
+  assert.deepEqual(O.CARTIERE.map((k) => k.prag), [0, 6, 15, 25]);
 });
 
 test('întrebările meseriilor noi: varianta bună e printre variante, fără dubluri, pe toate clasele', () => {
@@ -54,10 +65,15 @@ test('orașul: tura de lucru, stelele, bănuții, insigna, semafoarele și abți
     const c = (await p('POST', '/copii', { first_name: 'Ana', grade: 1, gender: 'F' })).body.copil;
     let st = (await p('GET', `/copii/${c.id}/oras`)).body;
     assert.equal(st.cladiri.length, 20);
-    assert.equal(st.meserii.length, 18);
+    assert.equal(st.cartier.id, 'centru');
+    assert.equal(st.meserii.length, 36);
     assert.equal(st.stele, 0);
     assert.equal(st.sarcini_pe_tura, 4, 'clasa I: 4 sarcini');
-    assert.equal((await p('POST', `/copii/${c.id}/oras/start`, { meserie: 'pilot' })).status, 404, 'pilotul vine în etapa 2');
+    assert.deepEqual(st.cartiere.map((k) => k.deschis), [true, false, false, false]);
+    assert.equal((await p('POST', `/copii/${c.id}/oras/start`, { meserie: 'pilot' })).status, 403, 'portul e încă închis');
+    assert.equal((await p('GET', `/copii/${c.id}/oras?cartier=parc`)).status, 403);
+    assert.equal((await p('GET', `/copii/${c.id}/oras?cartier=luna`)).status, 404);
+    assert.equal((await p('POST', `/copii/${c.id}/oras/start`, { meserie: 'astronaut-pe-marte' })).status, 404);
 
     // o tură perfectă de poștaș
     let t = (await p('POST', `/copii/${c.id}/oras/start`, { meserie: 'postas' })).body;
@@ -96,6 +112,45 @@ test('orașul: tura de lucru, stelele, bănuții, insigna, semafoarele și abți
     assert.equal(r.rezultat.bani, 0, 'după 5 ture bune pe zi, doar stele');
     st = (await p('GET', `/copii/${c.id}/oras`)).body;
     assert.equal(st.banuti.ramase_azi, 0);
+
+    // cu 6 stele de oraș se deschide Parcul și Lacul: tura rămâne în cartier, fără gări
+    assert.ok(st.stele >= 6);
+    assert.deepEqual(st.cartiere.map((k) => k.deschis), [true, true, false, false]);
+    const parc = (await p('GET', `/copii/${c.id}/oras?cartier=parc`)).body;
+    assert.equal(parc.cladiri.length, 8);
+    assert.equal(parc.cartier.cols, 4);
+    assert.equal(parc.cartier.rows, 2);
+    t = (await p('POST', `/copii/${c.id}/oras/start`, { meserie: 'salvamar' })).body;
+    assert.equal(t.meserie.cartier, 'parc');
+    assert.ok(t.sarcini.every((x) => parc.cladiri.some((cl) => cl.id === x.la) && !x.la.startsWith('gara')), 'toate în parc');
+    for (let i = 0; i < t.sarcini.length; i++) r = (await p('POST', `/copii/${c.id}/oras/raspuns`, { tura: t.tura, i, ales: O.__corect(t.tura, i) })).body;
+    assert.equal(r.rezultat.stele, 3);
+    assert.equal(r.rezultat.uniforma, null, 'salvamarul e meserie nouă: insignă, fără uniformă');
+    assert.ok(r.rezultat.insigna);
+
+    // garajul: mașina roșie e din prima; bicicleta costă 20 de bănuți, o singură dată
+    assert.equal(st.garaj.vehicul, 'masina');
+    assert.equal(st.garaj.culoare, 'rosu');
+    run('UPDATE students SET coins = 5 WHERE id = ?', c.id);
+    assert.equal((await p('POST', `/copii/${c.id}/oras/garaj`, { vehicul: 'bicicleta' })).status, 402, 'prea puțini bănuți');
+    assert.equal((await p('POST', `/copii/${c.id}/oras/garaj`, { vehicul: 'racheta' })).status, 404);
+    run('UPDATE students SET coins = 25 WHERE id = ?', c.id);
+    let g = (await p('POST', `/copii/${c.id}/oras/garaj`, { vehicul: 'bicicleta' })).body;
+    assert.equal(g.cumparat, true);
+    assert.equal(g.coins, 5);
+    assert.equal(g.garaj.vehicul, 'bicicleta');
+    assert.ok(g.abtibilduri_noi?.some((a) => a.cheie === 'oras-garaj'));
+    g = (await p('POST', `/copii/${c.id}/oras/garaj`, { vehicul: 'masina' })).body;
+    assert.equal(g.garaj.vehicul, 'masina');
+    g = (await p('POST', `/copii/${c.id}/oras/garaj`, { vehicul: 'bicicleta' })).body;
+    assert.equal(g.cumparat, false, 'o ai deja: nu mai plătești');
+    assert.equal(g.coins, 5);
+    assert.equal((await p('POST', `/copii/${c.id}/oras/garaj`, { culoare: 'mov' })).status, 402);
+    run('UPDATE students SET coins = 10 WHERE id = ?', c.id);
+    g = (await p('POST', `/copii/${c.id}/oras/garaj`, { culoare: 'mov' })).body;
+    assert.equal(g.garaj.culoare, 'mov');
+    assert.equal(g.garaj.hex, '#a855f7');
+    assert.equal(g.coins, 0);
 
     // semafoarele: cel mult 3 o dată; la 10, Permisul de conducere
     let s = (await p('POST', `/copii/${c.id}/oras/semafor`, { opriri: 50 })).body;

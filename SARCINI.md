@@ -37,8 +37,15 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      săgeata ghid, 3 semafoare cu treceri de pietoni (la roșu mașina nu intră), ture de 3–5 sarcini, stele de oraș,
      bănuți (3/tură, 5 ture pe zi), insigne și uniforme la prima tură perfectă, 6 abțibilduri (Permis de conducere,
      Poștașul orașului, Cumpărătorul isteț, Erou la urgențe…). Se descoperă în cufăr după 10 lecții.
-   - [ ] Etapa 2: gara și cartierele (Parcul și Lacul, Portul și Aeroportul, Satul), cu cele 7 meserii din
-     „De-a meseriile” rămase și 11 noi; vopsitul mașinii, vehicule noi.
+   - [x] Etapa 2 (gata pe ramura de lucru, nepublicată): gara și cartierele, cu trenul. Fiecare cartier are 8 locuri
+     (gara lui, 6 meserii și un loc de vizitat) și peisajul lui. 🌳 Parcul și Lacul (6 ⭐): grădinar, îngrijitor la zoo,
+     salvamar, fotbalist, muzician, pictor + Locul de joacă; lacul cu rațe și flori. ⚓ Portul și Aeroportul (15 ⭐):
+     pilot, meteorolog, marinar, astronaut, programator, lucrător la reciclare + Farul; marea cu vapoare, pista și
+     avionul. 🌾 Satul (25 ⭐): fermier, morar, cioban, olar, apicultor, fierar + Fântâna; drumuri de pământ, acoperișuri
+     țuguiate, câmpuri și animale. Cât testăm, toate cartierele sunt deschise din prima (scrie „deschis pentru testare”).
+     Garajul (la Casa mea): bicicleta (20 de bănuți), autobuzul turistic (40), mașina de pompieri (50) și 7 culori
+     (10 fiecare), cumpărate o singură dată. 4 abțibilduri noi: Prietenul parcului, Lupul de mare, Prietenul satului,
+     Garajul meu. Toate cele 20 de meserii din „De-a meseriile” sunt acum în oraș, plus 16 noi (36 în total).
    - [ ] Etapa 3: cu prietenii (reacții, fără chat).
    - De hotărât: Premium pentru cartiere? (la final, cu restul Premium).
 3. [ ] Școala de șah a lui Kooli (lecții: piesele, mutările, strategii simple).

@@ -1,8 +1,10 @@
 'use strict';
-// 🏙️ Orașul Isteț (etapa 1: centrul orașului): copilul conduce o mașinuță printr-un oraș 3D, cu Kooli în dreapta.
-// Centrul are 20 de clădiri (4 coloane × 5 rânduri): Casa mea (de aici pornește), Gara (spre cartierele care vin
-// în etapa 2) și 18 clădiri cu câte o meserie: 13 din „De-a meseriile” și 5 meserii noi (bibliotecar, casier,
-// farmacist, brutar, ghid de muzeu).
+// 🏙️ Orașul Isteț: copilul conduce o mașinuță printr-un oraș 3D, cu Kooli în dreapta.
+// Etapa 1, centrul: 20 de clădiri (4 coloane × 5 rânduri): Casa mea (de aici pornește), Gara și 18 clădiri cu câte
+// o meserie: 13 din „De-a meseriile” și 5 meserii noi (bibliotecar, casier, farmacist, brutar, ghid de muzeu).
+// Etapa 2, cartierele, cu trenul de la Gară (4 × 2 locuri fiecare: gara cartierului, 6 meserii și un loc de vizitat):
+//  🌳 Parcul și Lacul, ⚓ Portul și Aeroportul, 🌾 Satul de lângă oraș: 7 meserii din „De-a meseriile” și 11 noi.
+//  Cartierele se deschid cu stelele de oraș. În garajul de acasă: vehicule noi și culori, cu bănuți.
 //  - la o clădire, copilul începe o tură de lucru: 3–5 sarcini; la fiecare, conduce până la o clădire din oraș
 //    și acolo răspunde la o întrebare pe măsura clasei lui;
 //  - stele de oraș (1–3) pe meserie, după răspunsuri: nu se cheltuiesc, sunt progresul orașului;
@@ -35,7 +37,19 @@ CREATE TABLE IF NOT EXISTS oras_stare (
   student_id INTEGER PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
   opriri     INTEGER NOT NULL DEFAULT 0       -- opriri corecte la semaforul roșu
 );
+CREATE TABLE IF NOT EXISTS oras_garaj (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  obiect     TEXT NOT NULL,                   -- 'vehicul:bicicleta' | 'culoare:albastru'
+  la         TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (student_id, obiect)
+);
 `);
+// vehiculul și culoarea alese (coloane adăugate în etapa 2, pe tabelul din etapa 1)
+{
+  const col = all('PRAGMA table_info(oras_stare)').map((c) => c.name);
+  if (!col.includes('vehicul')) db.exec("ALTER TABLE oras_stare ADD COLUMN vehicul TEXT NOT NULL DEFAULT 'masina'");
+  if (!col.includes('culoare')) db.exec("ALTER TABLE oras_stare ADD COLUMN culoare TEXT NOT NULL DEFAULT 'rosu'");
+}
 
 const BANUTI = { pe_tura: 3, ture_pe_zi: 5 };
 const PERMIS = 10; // opriri corecte la roșu pentru „Permis de conducere”
@@ -48,6 +62,18 @@ const NOI = [
   { id: 'farmacist', icon: '💊', nume: 'Farmacist', insigna: '💊 Farmacist grijuliu' },
   { id: 'brutar', icon: '🥖', nume: 'Brutar', insigna: '🥖 Brutar harnic' },
   { id: 'ghid', icon: '🏛️', nume: 'Ghid de muzeu', insigna: '🏛️ Ghid de muzeu' },
+  // etapa 2: cartierele
+  { id: 'gradinar', icon: '🌷', nume: 'Grădinar', insigna: '🌷 Grădinar harnic' },
+  { id: 'zoo', icon: '🦒', nume: 'Îngrijitor la zoo', insigna: '🦒 Prietenul animalelor' },
+  { id: 'salvamar', icon: '🛟', nume: 'Salvamar', insigna: '🛟 Salvamar atent' },
+  { id: 'marinar', icon: '⚓', nume: 'Marinar', insigna: '⚓ Marinar curajos' },
+  { id: 'meteorolog', icon: '🌦️', nume: 'Meteorolog', insigna: '🌦️ Meteorolog isteț' },
+  { id: 'reciclare', icon: '♻️', nume: 'Lucrător la reciclare', insigna: '♻️ Prietenul planetei' },
+  { id: 'morar', icon: '🌾', nume: 'Morar', insigna: '🌾 Morar harnic' },
+  { id: 'cioban', icon: '🐑', nume: 'Cioban', insigna: '🐑 Cioban grijuliu' },
+  { id: 'olar', icon: '🏺', nume: 'Olar', insigna: '🏺 Olar priceput' },
+  { id: 'apicultor', icon: '🐝', nume: 'Apicultor', insigna: '🐝 Apicultor harnic' },
+  { id: 'fierar', icon: '🔨', nume: 'Fierar', insigna: '🔨 Fierar puternic' },
 ];
 
 // Harta centrului: [id, icon, nume, meserie | null, coloana 0–3, rândul 0–4, culoare, etaje]
@@ -74,8 +100,45 @@ const HARTA = [
   ['santierul', '👷', 'Șantierul', 'constructor', 2, 4, '#fde68a', 1],
   ['muzeul', '🏛️', 'Muzeul', 'ghid', 3, 4, '#e7e5e4', 2],
 ];
-const CLADIRI = HARTA.map(([id, icon, nume, meserie, col, rand, culoare, etaje]) => ({ id, icon, nume, meserie, col, rand, culoare, etaje }));
+// Cartierele: [id, icon, nume, coloane, rânduri, stele de oraș ca să se deschidă, locuri]
+// Un loc: [id, icon, nume, meserie | null, coloana, rândul, culoare, etaje, fel?] (fel: 'apa' = lot cu apă, 'loc' = de vizitat)
+const CARTIERE = [
+  ['centru', '🏙️', 'Centrul orașului', 4, 5, 0, HARTA],
+  ['parc', '🌳', 'Parcul și Lacul', 4, 2, 6, [
+    ['gara-parc', '🚉', 'Gara Parcului', null, 0, 0, '#94a3b8', 1],
+    ['sera', '🌷', 'Sera cu flori', 'gradinar', 1, 0, '#bbf7d0', 1],
+    ['zoo', '🦒', 'Grădina zoologică', 'zoo', 2, 0, '#fde68a', 1],
+    ['plaja', '🛟', 'Plaja lacului', 'salvamar', 3, 0, '#fef3c7', 1, 'apa'],
+    ['stadion', '⚽', 'Stadionul', 'fotbalist', 0, 1, '#86efac', 2],
+    ['scena', '🎵', 'Scena din parc', 'muzician', 1, 1, '#c4b5fd', 1],
+    ['atelier-pictor', '🎨', 'Atelierul pictorului', 'pictor', 2, 1, '#fbcfe8', 1],
+    ['loc-joaca', '🛝', 'Locul de joacă', null, 3, 1, '#fdba74', 1, 'loc'],
+  ]],
+  ['port', '⚓', 'Portul și Aeroportul', 4, 2, 15, [
+    ['gara-port', '🚉', 'Gara Portului', null, 0, 0, '#94a3b8', 1],
+    ['aeroport', '✈️', 'Aeroportul', 'pilot', 1, 0, '#e0f2fe', 2],
+    ['meteo', '🌦️', 'Stația meteo', 'meteorolog', 2, 0, '#e2e8f0', 3],
+    ['portul', '⚓', 'Portul', 'marinar', 3, 0, '#bae6fd', 1, 'apa'],
+    ['baza-spatiala', '🚀', 'Baza spațială', 'astronaut', 0, 1, '#ddd6fe', 3],
+    ['birou-it', '💻', 'Biroul de programatori', 'programator', 1, 1, '#a5f3fc', 4],
+    ['reciclare', '♻️', 'Centrul de reciclare', 'reciclare', 2, 1, '#bef264', 1],
+    ['farul', '🗼', 'Farul', null, 3, 1, '#fecaca', 4, 'loc'],
+  ]],
+  ['sat', '🌾', 'Satul de lângă oraș', 4, 2, 25, [
+    ['gara-sat', '🚉', 'Gara Satului', null, 0, 0, '#94a3b8', 1],
+    ['ferma', '🚜', 'Ferma', 'fermier', 1, 0, '#fca5a5', 1],
+    ['moara', '🌾', 'Moara', 'morar', 2, 0, '#fde68a', 2],
+    ['stana', '🐑', 'Stâna', 'cioban', 3, 0, '#e7e5e4', 1],
+    ['olarie', '🏺', 'Atelierul olarului', 'olar', 0, 1, '#fdba74', 1],
+    ['stupina', '🐝', 'Stupina', 'apicultor', 1, 1, '#fef08a', 1],
+    ['fierarie', '🔨', 'Fierăria', 'fierar', 2, 1, '#cbd5e1', 1],
+    ['fantana', '🪣', 'Fântâna satului', null, 3, 1, '#a7f3d0', 1, 'loc'],
+  ]],
+].map(([id, icon, nume, cols, rows, prag, locuri]) => ({ id, icon, nume, cols, rows, prag, locuri }));
+const CLADIRI = CARTIERE.flatMap((k) => k.locuri.map(([id, icon, nume, meserie, col, rand, culoare, etaje, fel]) => ({ id, icon, nume, meserie, col, rand, culoare, etaje, fel: fel || null, cartier: k.id })));
 const CLADIRE = new Map(CLADIRI.map((c) => [c.id, c]));
+const CARTIER = new Map(CARTIERE.map((k) => [k.id, k]));
+const GARI = new Set(['gara', 'gara-parc', 'gara-port', 'gara-sat']);
 const VECHI = new Map(Me.MESERII.map((m) => [m.id, m]));
 const NOUA = new Map(NOI.map((m) => [m.id, m]));
 /** Meseria (veche sau nouă) cu clădirea ei. */
@@ -84,186 +147,29 @@ function meserie(id) {
   if (!c) return null;
   const v = VECHI.get(id);
   const m = v ? { id, icon: v.icon, nume: v.nume, insigna: v.insigna, uniforma: v.uniforma } : { ...NOUA.get(id), uniforma: null };
-  return { ...m, cladire: c.id, noua: !v };
+  return { ...m, cladire: c.id, cartier: c.cartier, noua: !v };
 }
 const MESERII_ORAS = CLADIRI.filter((c) => c.meserie).map((c) => meserie(c.meserie));
 
-// ---------------------------------------------------------------- unelte pentru întrebări
-const nr = (r, a, b) => a + Math.floor(r() * (b - a + 1));
-const amesteca = (l, r) => {
-  const a = [...l];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(r() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-};
-const alege = (l, r) => l[Math.floor(r() * l.length)];
-function sarcina(r, { scena, text, corect, gresite }) {
-  const unice = [...new Set(amesteca([corect, ...gresite.filter((g) => String(g) !== String(corect))].slice(0, 4).map(String), r))];
-  return { scena, text, choices: unice, corect: unice.indexOf(String(corect)) };
-}
-function aproape(r, x, cate = 2) {
-  const out = new Set();
-  for (let k = 0; out.size < cate && k < 50; k++) {
-    const d = nr(r, 1, x > 20 ? 10 : 3) * (r() < 0.5 ? -1 : 1);
-    if (x + d >= 0 && x + d !== x) out.add(x + d);
-  }
-  return [...out];
-}
-const emoji = (e, n) => Array.from({ length: n }, () => e).join(' ');
-const de = (n) => (n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? ' de' : '');
-const cate = (n, unu, multe, fem = true) => (n === 1 ? `${fem ? 'o' : 'un'} ${unu}` : `${n}${de(n)} ${multe}`);
-const lei = (n) => (n === 1 ? '1 leu' : `${n}${de(n)} lei`);
-const cunoaste = (r, l) => {
-  const [text, corect, ...gresite] = alege(l, r);
-  return { text, corect, gresite };
-};
-// cât de mari pot fi numerele în întrebările meseriilor noi, pe clasă
-const MAXIM = [10, 20, 100, 1000, 1000];
+const { SARCINI_NOI, amesteca, alege } = require('./oras-intrebari');
 
-// ---------------------------------------------------------------- întrebările meseriilor noi
-const ALFABET = 'A Ă Â B C D E F G H I Î J K L M N O P Q R S Ș T Ț U V W X Y Z'.split(' ');
-const CARTI = ['Albinuța', 'Balena', 'Capra', 'Delfinul', 'Elefantul', 'Fluturele', 'Girafa', 'Iepurele', 'Leul', 'Melcul', 'Norul', 'Oaia', 'Pisica', 'Racul', 'Soarele', 'Tigrul', 'Ursul', 'Vulpea', 'Zebra'];
-const SARCINI_NOI = {
-  bibliotecar: [
-    (r) => {
-      const c = amesteca(CARTI, r).slice(0, 3);
-      const prima = [...c].sort((a, b) => a.localeCompare(b, 'ro'))[0];
-      return sarcina(r, { scena: '📚', text: `Pui cărțile pe raft în ordinea alfabetului. Care carte vine prima: ${c.join(', ')}?`, corect: prima, gresite: c.filter((x) => x !== prima) });
-    },
-    (r) => {
-      const i = nr(r, 0, ALFABET.length - 2);
-      return sarcina(r, { scena: '🔤', text: `Rafturile au litere. Ce literă vine după ${ALFABET[i]}?`, corect: ALFABET[i + 1], gresite: [ALFABET[Math.max(0, i - 1)], ALFABET[Math.min(ALFABET.length - 1, i + 2)]] });
-    },
-    (r, g) => {
-      if (g === 0) {
-        const n = nr(r, 2, 9);
-        return sarcina(r, { scena: emoji('📕', n), text: 'Câte cărți duci la școală?', corect: n, gresite: aproape(r, n) });
-      }
-      const p = nr(r, 10, Math.max(12, MAXIM[g]));
-      const k = nr(r, 1, p - 1);
-      return sarcina(r, { scena: '📖', text: `Cartea are ${p}${de(p)} pagini. Copilul a citit ${k}. Câte pagini mai are de citit?`, corect: p - k, gresite: aproape(r, p - k) });
-    },
-    (r) => sarcina(r, { scena: '🤫', ...cunoaste(r, [
-      ['Cum vorbim în bibliotecă?', '🤫 Încet, ca să nu-i deranjăm pe ceilalți', '📣 Tare, să ne audă toți', '🎤 Cântăm'],
-      ['Ce faci cu o carte împrumutată de la bibliotecă?', '📅 O aduc înapoi la timp, întreagă', '✂️ Decupez pozele', '🗑️ O arunc după ce o citesc'],
-      ['Cine a scris povestea?', '✍️ Autorul', '🖨️ Imprimanta', '📦 Poștașul'],
-    ]) }),
-  ],
-  casier: [
-    (r, g) => {
-      if (g === 0) {
-        const n = nr(r, 2, 9);
-        return sarcina(r, { scena: emoji('🪙', n), text: 'Câte monede ai în casă?', corect: n, gresite: aproape(r, n) });
-      }
-      const b = g === 1 ? [1, 5, 10] : [1, 5, 10, 50, 100];
-      const a = alege(b, r);
-      const c = alege(b, r);
-      return sarcina(r, { scena: '💵', text: `Un client aduce o bancnotă de ${lei(a)} și una de ${lei(c)}. Câți lei are?`, corect: a + c, gresite: aproape(r, a + c) });
-    },
-    (r, g) => {
-      const [mare, mic] = alege(g < 2 ? [[5, 1], [10, 5], [10, 1]] : [[10, 1], [50, 10], [100, 10], [100, 50], [500, 100]], r);
-      const n = mare / mic;
-      return sarcina(r, { scena: '🔄', text: `Schimbi o bancnotă de ${lei(mare)} în bancnote de ${lei(mic)}. Câte primești?`, corect: n, gresite: aproape(r, n) });
-    },
-    (r, g) => {
-      const m = MAXIM[g];
-      const pret = nr(r, 1, Math.max(2, Math.floor(m * 0.8)));
-      const dat = alege([5, 10, 20, 50, 100, 200, 500, 1000].filter((x) => x > pret && x <= Math.max(10, m)), r) || pret + 1;
-      return sarcina(r, { scena: '🧾', text: `Factura este de ${lei(pret)}. Clientul plătește cu ${lei(dat)}. Cât rest îi dai?`, corect: dat - pret, gresite: aproape(r, dat - pret) });
-    },
-    (r, g) => g >= 2
-      ? sarcina(r, { scena: '🪙', ...cunoaste(r, [['Câți bani are un leu?', '100 de bani', '10 bani', '1000 de bani'], ['Care bancnotă valorează mai mult?', '500 de lei', '100 de lei', '50 de lei']]) })
-      : sarcina(r, { scena: '💰', ...cunoaste(r, [['Unde ținem banii în siguranță?', '🏦 La bancă sau în pușculiță', '🌳 În copac', '🗑️ La gunoi'], ['Ce valorează mai mult?', '10 lei', '5 lei', '1 leu']]) }),
-  ],
-  farmacist: [
-    (r, g) => {
-      const h = nr(r, 1, 12);
-      if (g < 2) return sarcina(r, { scena: '🕐', text: `Ceasul de pe raft arată ora ${h} fix. Unde stă limba mică?`, corect: `La ${h}`, gresite: [`La ${h % 12 + 1}`, `La ${(h + 5) % 12 + 1}`] });
-      const p = alege([4, 6, 8, 12], r);
-      const s = nr(r, 6, 10);
-      return sarcina(r, { scena: '💊', text: `Siropul se ia la ora ${s} dimineața și din nou peste ${p} ore. La ce oră e a doua doză?`, corect: `La ora ${s + p}`, gresite: [`La ora ${s + p + 1}`, `La ora ${s + p - 2}`] });
-    },
-    (r, g) => {
-      if (g === 0) {
-        const n = nr(r, 2, 8);
-        return sarcina(r, { scena: emoji('🧴', n), text: 'Câte sticluțe pui pe raft?', corect: n, gresite: aproape(r, n) });
-      }
-      const pe = g === 1 ? 2 : nr(r, 2, 5);
-      const zile = g === 1 ? nr(r, 2, 5) : nr(r, 3, 7);
-      return sarcina(r, { scena: '📋', text: `Rețeta spune: ${cate(pe, 'pastilă', 'pastile')} pe zi, ${zile} zile. Câte pastile pui în cutie?`, corect: pe * zile, gresite: aproape(r, pe * zile) });
-    },
-    (r) => sarcina(r, { scena: '⚠️', ...cunoaste(r, [
-      ['Cine îți dă medicamentele?', '👩‍⚕️ Doctorul sau părinții', '🧒 Iau singur din dulap', '🐶 Cățelul'],
-      ['Ai găsit niște pastile colorate. Ce faci?', '🙋 Le dau unui adult', '🍬 Le mănânc, par bomboane', '🎒 Le pun în ghiozdan'],
-      ['Ce te ajută când răcești?', '🍵 Ceaiul cald și odihna', '🍦 Înghețata', '🏃 Alergatul în ploaie'],
-    ]) }),
-    (r, g) => {
-      if (g < 2) {
-        const d = nr(r, 7, 9);
-        const acum = nr(r, d - 3, d - 1);
-        return sarcina(r, { scena: '⏰', text: `Farmacia se deschide la ora ${d}. Acum e ora ${acum}. Câte ore mai așteaptă clienții?`, corect: d - acum, gresite: aproape(r, d - acum) });
-      }
-      const d = nr(r, 7, 9);
-      const i = nr(r, 18, 22);
-      return sarcina(r, { scena: '⏰', text: `Farmacia se deschide la ora ${d} și se închide la ora ${i}. Câte ore stă deschisă?`, corect: i - d, gresite: aproape(r, i - d) });
-    },
-  ],
-  brutar: [
-    (r, g) => {
-      if (g === 0) {
-        const n = nr(r, 2, 9);
-        return sarcina(r, { scena: emoji('🥖', n), text: 'Câte pâini au ieșit din cuptor?', corect: n, gresite: aproape(r, n) });
-      }
-      const m = MAXIM[g];
-      const a = nr(r, 1, Math.floor(m * 0.5));
-      const b = nr(r, 1, m - a);
-      return sarcina(r, { scena: '🥐', text: `Ai copt ${cate(a, 'chiflă', 'chifle')} dimineața și ${cate(b, 'chiflă', 'chifle')} la prânz. Câte chifle ai copt?`, corect: a + b, gresite: aproape(r, a + b) });
-    },
-    (r, g) => {
-      if (g < 2) {
-        const a = nr(r, 3, g === 0 ? 9 : 18);
-        const b = nr(r, 1, a - 1);
-        return sarcina(r, { scena: '🧺', text: `În coș sunt ${cate(a, 'pâine', 'pâini')}. Duci ${b} la magazin. Câte rămân?`, corect: a - b, gresite: aproape(r, a - b) });
-      }
-      const pe = nr(r, 2, g === 2 ? 5 : 9);
-      const tavi = nr(r, 2, g === 2 ? 5 : 9);
-      return sarcina(r, { scena: '🍞', text: `Pui câte ${pe} pâini pe o tavă. Ai ${tavi} tăvi. Câte pâini coci?`, corect: pe * tavi, gresite: aproape(r, pe * tavi) });
-    },
-    (r, g) => g >= 3
-      ? sarcina(r, { scena: '⚖️', ...cunoaste(r, [['Câte grame are un kilogram de făină?', '1000 de grame', '100 de grame', '10 grame'], ['Un litru de lapte are câți mililitri?', '1000 de mililitri', '100 de mililitri', '10 mililitri']]) })
-      : sarcina(r, { scena: '🌾', ...cunoaste(r, [['Din ce se face făina pentru pâine?', '🌾 Din grâu', '🍎 Din mere', '🪨 Din pietre'], ['Unde coace brutarul pâinea?', '🔥 În cuptor', '🧊 În frigider', '🛁 În cadă']]) }),
-    (r) => sarcina(r, { scena: '🧼', ...cunoaste(r, [
-      ['Ce face brutarul înainte să frământe aluatul?', '🧼 Se spală pe mâini', '⚽ Se joacă cu mingea', '😴 Doarme'],
-      ['De ce poartă brutarul bonetă?', '👨‍🍳 Ca să nu cadă fire de păr în aluat', '☀️ Ca să nu-l bată soarele', '🎉 E o petrecere'],
-    ]) }),
-  ],
-  ghid: [
-    (r) => sarcina(r, { scena: '🦖', ...cunoaste(r, [
-      ['Vizitatorii întreabă: au trăit oamenii pe vremea dinozaurilor?', 'Nu, dinozaurii au trăit cu mult înainte', 'Da, se jucau împreună', 'Da, oamenii îi țineau în curte'],
-      ['Ce găsesc arheologii când sapă?', '🏺 Lucruri vechi, de demult', '📱 Telefoane noi', '🍕 Pizza'],
-      ['Cum ne purtăm în muzeu?', '👀 Privim cu grijă, fără să atingem exponatele', '🏃 Alergăm printre vitrine', '✏️ Desenăm pe exponate'],
-    ]) }),
-    (r, g) => {
-      if (g === 0) {
-        const n = nr(r, 2, 9);
-        return sarcina(r, { scena: emoji('🧒', n), text: 'Câți copii sunt în grupul tău de vizitatori?', corect: n, gresite: aproape(r, n) });
-      }
-      const m = MAXIM[g];
-      const a = nr(r, 2, Math.floor(m * 0.5));
-      const b = nr(r, 1, m - a);
-      return sarcina(r, { scena: '🎟️', text: `Dimineața au venit ${a} vizitatori, iar după-amiază ${b}. Câți vizitatori au fost azi?`, corect: a + b, gresite: aproape(r, a + b) });
-    },
-    (r, g) => g >= 3
-      ? sarcina(r, { scena: '🏛️', ...cunoaste(r, [['Din ce popoare se trag românii?', 'Din daci și romani', 'Din vikingi', 'Din egipteni'], ['Ce arată o hartă veche din muzeu?', '🗺️ Cum arătau țările demult', '🎮 Un joc video', '🍳 O rețetă']]) })
-      : sarcina(r, { scena: '🪐', ...cunoaste(r, [['Care planetă e casa noastră?', '🌍 Pământul', '🔴 Marte', '🪐 Saturn'], ['Ce animal mare are trompă?', '🐘 Elefantul', '🦒 Girafa', '🐢 Broasca țestoasă']]) }),
-    (r) => sarcina(r, { scena: '🖼️', ...cunoaste(r, [
-      ['Ce face un ghid de muzeu?', '🗣️ Le povestește vizitatorilor despre exponate', '🚒 Stinge incendii', '✂️ Tunde oameni'],
-      ['De ce păstrăm lucrurile vechi în muzeu?', '📜 Ca să aflăm cum se trăia demult', '🗑️ Ca să le aruncăm mai târziu', '💰 Ca să le vindem'],
-    ]) }),
-  ],
-};
+// 🚗 Garajul: vehiculele și culorile se cumpără o singură dată, cu bănuți (nimic cu bani reali).
+const VEHICULE = [
+  { id: 'masina', icon: '🚗', nume: 'Mașina', pret: 0 },
+  { id: 'bicicleta', icon: '🚲', nume: 'Bicicleta', pret: 20 },
+  { id: 'autobuz', icon: '🚌', nume: 'Autobuzul', pret: 40 },
+  { id: 'pompieri', icon: '🚒', nume: 'Mașina de pompieri', pret: 50 },
+];
+const CULORI = [
+  { id: 'rosu', nume: 'Roșu', hex: '#ef4444', pret: 0 },
+  { id: 'albastru', nume: 'Albastru', hex: '#3b82f6', pret: 10 },
+  { id: 'verde', nume: 'Verde', hex: '#22c55e', pret: 10 },
+  { id: 'galben', nume: 'Galben', hex: '#facc15', pret: 10 },
+  { id: 'mov', nume: 'Mov', hex: '#a855f7', pret: 10 },
+  { id: 'portocaliu', nume: 'Portocaliu', hex: '#f97316', pret: 10 },
+  { id: 'roz', nume: 'Roz', hex: '#ec4899', pret: 10 },
+  { id: 'alb', nume: 'Alb', hex: '#f8fafc', pret: 10 },
+];
 
 // cum anunță Kooli drumul spre locul sarcinii, pe meserie (altfel: „Ai treabă la…”)
 const DRUM = {
@@ -272,6 +178,11 @@ const DRUM = {
   veterinar: 'Un animăluț are nevoie de tine la', constructor: 'Se repară ceva la', frizer: 'Un client te cheamă la',
   cofetar: 'Duci tortul la', mecanic: 'O mașină s-a stricat lângă', bibliotecar: 'Duci cărțile la', casier: 'Duci banii la',
   farmacist: 'Duci medicamentele la', brutar: 'Duci pâinea caldă la', ghid: 'Grupul de vizitatori te așteaptă la',
+  gradinar: 'Plantezi flori lângă', zoo: 'Duci hrana animalelor la', salvamar: 'Faci o rundă de pază pe la', marinar: 'Duci marfa la',
+  meteorolog: 'Citești vremea lângă', reciclare: 'Strângi sticlele și hârtiile de la', morar: 'Duci făina la', cioban: 'Mâni oile spre',
+  olar: 'Duci oalele la', apicultor: 'Duci borcanele cu miere la', fierar: 'Duci potcoavele la', fotbalist: 'Antrenamentul e lângă',
+  muzician: 'Cânți un cântec la', pictor: 'Pictezi un tablou lângă', pilot: 'Zbori deasupra', astronaut: 'Te antrenezi lângă',
+  programator: 'Repari un calculator la', fermier: 'Duci legumele la',
 };
 
 // ---------------------------------------------------------------- tura de lucru
@@ -288,9 +199,10 @@ const pePrag = (g) => (g === 0 ? 3 : g === 1 ? 4 : 5); // sarcini pe tură, dup�
 /** Clădirile din apropiere (1–2 străzi), ca drumurile să fie scurte pentru cei mici. */
 function urmatoarea(r, deLa, folosite) {
   const a = CLADIRE.get(deLa);
-  const aproape = CLADIRI.filter((c) => c.id !== deLa && c.id !== 'gara' && !folosite.has(c.id) && Math.abs(c.col - a.col) + Math.abs(c.rand - a.rand) <= 2);
-  const toate = CLADIRI.filter((c) => c.id !== deLa && c.id !== 'gara');
-  return alege(aproape.length ? aproape : toate, r);
+  const aici = CLADIRI.filter((c) => c.cartier === a.cartier && c.id !== deLa && !GARI.has(c.id));
+  const aproape = aici.filter((c) => !folosite.has(c.id) && Math.abs(c.col - a.col) + Math.abs(c.rand - a.rand) <= 2);
+  const libere = aici.filter((c) => !folosite.has(c.id));
+  return alege(aproape.length ? aproape : libere.length ? libere : aici, r);
 }
 
 function intrebari(m, g, bune, r) {
@@ -318,28 +230,74 @@ function progres(studentId) {
 }
 const opriri = (studentId) => one('SELECT opriri FROM oras_stare WHERE student_id = ?', studentId)?.opriri || 0;
 
-/** Ecranul orașului: harta, meseriile cu stelele lor, bănuții de azi, semafoarele. */
-function pentruCopil(s) {
+// pe perioada testării (ca la cufăr), toate cartierele sunt deschise din prima
+const testare = () => require('./cufar').PENTRU_TESTARE;
+const steleOras = (p) => [...p.values()].reduce((n, x) => n + x.stele, 0);
+const cartierDeschis = (k, stele) => k.prag <= stele || testare();
+function stareGaraj(studentId) {
+  const st = one('SELECT vehicul, culoare FROM oras_stare WHERE student_id = ?', studentId);
+  const are = new Set(all('SELECT obiect FROM oras_garaj WHERE student_id = ?', studentId).map((x) => x.obiect));
+  const culoare = CULORI.find((c) => c.id === st?.culoare) || CULORI[0];
+  return {
+    vehicul: VEHICULE.some((v) => v.id === st?.vehicul) ? st.vehicul : 'masina',
+    culoare: culoare.id,
+    hex: culoare.hex,
+    vehicule: VEHICULE.map((v) => ({ ...v, are: !v.pret || are.has(`vehicul:${v.id}`) })),
+    culori: CULORI.map((c) => ({ ...c, are: !c.pret || are.has(`culoare:${c.id}`) })),
+  };
+}
+
+/** Ecranul orașului (un cartier): harta lui, meseriile cu stelele lor, cartierele, garajul, bănuții de azi, semafoarele. */
+function pentruCopil(s, cartierId = 'centru') {
+  const k = CARTIER.get(String(cartierId || 'centru'));
+  if (!k) throw new HttpError(404, 'Cartierul nu există.');
   const p = progres(s.id);
+  const total = steleOras(p);
+  if (!cartierDeschis(k, total)) throw new HttpError(403, `${k.icon} ${k.nume} se deschide la ${k.prag} stele de oraș.`);
   const azi = one('SELECT n FROM oras_zi WHERE student_id = ? AND zi = ?', s.id, ziRo())?.n || 0;
-  const meserii = MESERII_ORAS.map((m) => ({ id: m.id, icon: m.icon, nume: m.nume, cladire: m.cladire, noua: m.noua, stele: p.get(m.id)?.stele || 0, ture: p.get(m.id)?.ture || 0 }));
+  const meserii = MESERII_ORAS.map((m) => ({ id: m.id, icon: m.icon, nume: m.nume, cladire: m.cladire, cartier: m.cartier, noua: m.noua, stele: p.get(m.id)?.stele || 0, ture: p.get(m.id)?.ture || 0 }));
   const g = Math.max(0, Math.min(4, F().gradeOf(s) ?? 1));
   return {
-    cladiri: CLADIRI.map(({ id, icon, nume, meserie: me, col, rand, culoare, etaje }) => ({ id, icon, nume, meserie: me, col, rand, culoare, etaje })),
+    cartier: { id: k.id, icon: k.icon, nume: k.nume, cols: k.cols, rows: k.rows },
+    cladiri: CLADIRI.filter((c) => c.cartier === k.id).map(({ id, icon, nume, meserie: me, col, rand, culoare, etaje, fel }) => ({ id, icon, nume, meserie: me, col, rand, culoare, etaje, fel })),
+    cartiere: CARTIERE.map((x) => {
+      const ms = meserii.filter((m) => m.cartier === x.id);
+      return { id: x.id, icon: x.icon, nume: x.nume, prag: x.prag, deschis: cartierDeschis(x, total), testare: x.prag > total && testare(), stele: ms.reduce((n, m) => n + m.stele, 0), stele_max: ms.length * 3, meserii: ms.length, incercate: ms.filter((m) => m.stele > 0).length };
+    }),
     meserii,
-    stele: meserii.reduce((n, m) => n + m.stele, 0),
+    stele: total,
     stele_max: meserii.length * 3,
     sarcini_pe_tura: pePrag(g),
     banuti: { pe_tura: BANUTI.pe_tura, ramase_azi: Math.max(0, BANUTI.ture_pe_zi - azi) },
     semafor: { opriri: Math.min(PERMIS, opriri(s.id)), permis: PERMIS },
+    garaj: stareGaraj(s.id),
+    coins: one('SELECT coins FROM students WHERE id = ?', s.id)?.coins ?? 0,
     eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: require('./garderoba').tinutaDe(s) },
   };
+}
+
+/** Garajul: cumpără (o singură dată) sau alege un vehicul ori o culoare. */
+function garaj(s, { vehicul, culoare } = {}) {
+  const [fel, id, lista] = vehicul ? ['vehicul', String(vehicul), VEHICULE] : culoare ? ['culoare', String(culoare), CULORI] : [];
+  const x = lista?.find((y) => y.id === id);
+  if (!x) throw new HttpError(404, 'Nu există în garaj.');
+  const cheie = `${fel}:${x.id}`;
+  let cumparat = false;
+  if (x.pret && !one('SELECT 1 AS x FROM oras_garaj WHERE student_id = ? AND obiect = ?', s.id, cheie)) {
+    if (!run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', x.pret, s.id, x.pret).changes) throw new HttpError(402, `Îți trebuie ${x.pret} bănuți. Mai fă câteva ture! 💰`);
+    run('INSERT INTO oras_garaj (student_id, obiect) VALUES (?, ?)', s.id, cheie);
+    cumparat = true;
+  }
+  run(`INSERT INTO oras_stare (student_id, ${fel}) VALUES (?, ?) ON CONFLICT (student_id) DO UPDATE SET ${fel} = excluded.${fel}`, s.id, x.id);
+  return { cumparat, garaj: stareGaraj(s.id), coins: one('SELECT coins FROM students WHERE id = ?', s.id).coins };
 }
 
 /** Începe o tură la clădirea meseriei: sarcinile, fiecare cu clădirea la care trebuie dus copilul. */
 function start(s, meserieId) {
   const m = meserie(String(meserieId || ''));
   if (!m) throw new HttpError(404, 'Meseria nu e în oraș.');
+  const k = CARTIER.get(m.cartier);
+  if (!cartierDeschis(k, steleOras(progres(s.id)))) throw new HttpError(403, `${k.icon} ${k.nume} se deschide la ${k.prag} stele de oraș.`);
   curata();
   const g = Math.max(0, Math.min(4, F().gradeOf(s) ?? 1));
   const r = require('./concurs').rng(crypto.randomInt(1, 2 ** 31));
@@ -356,7 +314,7 @@ function start(s, meserieId) {
   ture.set(id, { student: s.id, meserie: m.id, sarcini, raspunsuri: [], creat: Date.now() });
   return {
     tura: id,
-    meserie: { id: m.id, icon: m.icon, nume: m.nume, cladire: m.cladire, uniforma: m.uniforma },
+    meserie: { id: m.id, icon: m.icon, nume: m.nume, cladire: m.cladire, cartier: m.cartier, uniforma: m.uniforma },
     drum: DRUM[m.id] || 'Ai treabă la',
     sarcini: sarcini.map((x) => ({ la: x.la, scena: x.scena, text: x.text, choices: x.choices })),
   };
@@ -421,4 +379,4 @@ function semafor(s, n) {
   return { opriri: Math.min(PERMIS, o), permis: PERMIS, are_permis: o >= PERMIS };
 }
 
-module.exports = { CLADIRI, MESERII_ORAS, NOI, SARCINI_NOI, BANUTI, PERMIS, pentruCopil, start, raspunde, semafor, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };
+module.exports = { CLADIRI, CARTIERE, MESERII_ORAS, NOI, SARCINI_NOI, BANUTI, PERMIS, VEHICULE, CULORI, pentruCopil, start, raspunde, semafor, garaj, stele, __corect: (tura, i) => ture.get(tura)?.sarcini[i]?.corect };
