@@ -22,7 +22,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    nu fără regulile sporturilor.
 
 **În așteptare (depind de Flavian)**
-- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni, Cifo. Lipsesc GIF-urile pentru Labo, Clepsi,
+- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni, Cifo, Labo. Lipsesc GIF-urile pentru Clepsi,
   Globi, Noti, Penso, Semi, Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
 - [ ] Lecțiile rămase din clasa a IV-a (106): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
