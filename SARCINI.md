@@ -59,7 +59,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    - De hotărât: Premium pentru cartiere? (la final, cu restul Premium).
 3. [ ] Școala de șah a lui Kooli (propunerea aprobată de Flavian: centuri, colecția de table și piese, partide cu
    prietenii live și pe rând, doar cu reacții din listă, fără chat).
-   - [x] Etapa 1 (nepublicată încă): tabla, piesele și lecțiile treptelor 1–4 (17 lecții cu Pioni; Kooli greșește
+   - [x] Etapa 1 (publicată pe live): tabla, piesele și lecțiile treptelor 1–4 (17 lecții cu Pioni; Kooli greșește
      ca să-l corecteze copilul). Tabla crește 4×4 → 6×6 → 8×8. Regulile complete (șah, mat, pat, rocadă,
      transformare, luarea în trecere), verificate pe server. Centurile albă, galbenă, portocalie și verde, cu diplomă.
      Războiul pionilor cu Kooli (3 bănuți pe victorie, cel mult 5 pe zi). Colecția: 8 table și 6 seturi de piese, pe
@@ -79,8 +79,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    - [ ] Etapa 2–4: încă 4 lumi cu „șefi” prietenoși, restul stropitorilor și abilităților, Lada-întrebare,
      costume; joc în doi (co-op); arena „Pictează”.
 3c. [x] Orașul Isteț și Lumea Cuburilor online cu mai mulți prieteni (cerut de Flavian pe 20 decembrie 2026).
-   Decizii: pentru început cel mult 4 copii deodată, cu gazda cu tot (Flavian, 20 decembrie; înainte era 20,
-   se poate ridica la lansare, după ce mărim planul Render); cuburile apar imediat la toți; gazda poate trimite pe cineva acasă; intră doar
+   Decizii: pentru început cel mult 4 copii deodată, cu gazda cu tot (Flavian, 20 decembrie). Rămâne la 4 și la lansare;
+   ridicăm limita și mărim planul Render doar după ce avem tracțiune și mulți utilizatori; cuburile apar imediat la toți; gazda poate trimite pe cineva acasă; intră doar
    prietenii invitați (aprobați de părinți); fără chat, doar reacții dintr-o listă; cuburile musafirilor rămân pe
    insula gazdei, ca un cadou; planul Render se mărește la lansare (îl face Flavian).
    - [x] Lumea Cuburilor împreună (butonul 👫 Împreună pe insula ta) și Orașul Isteț împreună (👫 în bara orașului),
@@ -95,9 +95,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    nu fără regulile sporturilor.
 
 **În așteptare (depind de Flavian)**
-- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso,
+- [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso, Banu,
   Semi.
-  Lipsesc GIF-urile pentru Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
+  Lipsesc GIF-urile pentru Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
 - [ ] Lecțiile rămase din clasa a IV-a: Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
   Muzică 11, Joc și mișcare 9 — după refacerea cu emoții. Fără lecțiile noi de Ed. fizică (29): „fără lecțiile la sport”.
