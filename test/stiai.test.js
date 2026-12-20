@@ -14,8 +14,8 @@ test('catalogul: fiecare lecție „Știai că?” are 5 fapte și 10 întrebăr
   const C = catalog();
   for (const g of [0, 1, 2, 3, 4]) {
     const ls = [...C.lectii.values()].filter((l) => l.subject === 'stiai' && l.grade === g);
-    assert.equal(ls.length, 20, `clasa ${g}: 20 de lecții`);
-    assert.equal(new Set(ls.map((l) => l.unitate)).size, 5, `clasa ${g}: 5 unități`);
+    assert.equal(ls.length, 28, `clasa ${g}: 28 de lecții`);
+    assert.equal(new Set(ls.map((l) => l.unitate)).size, 7, `clasa ${g}: 7 unități`);
     for (const l of ls) {
       assert.equal(C.stiai[l.id]?.fapte.length, 5, l.id);
       assert.equal(C.L.gaseste(l.id).items.length, 10, l.id);
@@ -51,7 +51,7 @@ test('Știai că?: drum, faptul zilei, abțibild, recapitulare, duel', async () 
     assert.equal(l1.blocata, true);
     const dCP = (await p('GET', `/copii/${mic.id}/drum`)).body;
     const stCP = dCP.materii.find((m) => m.subject === 'stiai');
-    assert.ok(stCP && stCP.unitati.length === 5, 'și la pregătitoare');
+    assert.ok(stCP && stCP.unitati.length === 7, 'și la pregătitoare');
     assert.ok(!stCP.unitati[0].lectii[0].doarAnimata, 'lecție cu întrebări, nu animată');
 
     // faptul zilei: vine cu drumul, același toată ziua

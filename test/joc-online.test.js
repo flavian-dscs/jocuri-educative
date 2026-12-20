@@ -104,6 +104,35 @@ test('jocurile clasei acasă: catalog, rezultat, joc online între prieteni', as
     const st4 = (await p('GET', `/copii/${alin.id}/joc-online/${a4}`)).body;
     assert.equal(st4.stare, 'abandonat');
     assert.equal(one('SELECT castigator FROM jocuri_online WHERE id = ?', a4).castigator, alin.id, 'rezultatul rundei rămâne');
+
+    // cursa pe traseu (joc al aplicației): traseul ales pleacă înainte să accepte prietenul
+    const tr = await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'traseu' });
+    assert.equal(tr.status, 201);
+    assert.equal(tr.body.titlu, 'Cursa pe traseu');
+    assert.equal((await p('POST', `/copii/${alin.id}/joc-online/${tr.body.id}/ev`, { date: { tip: 'nivel', nivel: 'usor' } })).status, 200, 'cel care invită trimite traseul');
+    assert.equal((await p('POST', `/copii/${ioana.id}/joc-online/${tr.body.id}/ev`, { date: { tip: 'p' } })).status, 409, 'prietenul trimite abia după ce acceptă');
+    const inv5 = (await p('GET', `/copii/${ioana.id}/joc-online`)).body.invitatii.find((x) => x.id === tr.body.id);
+    assert.equal(inv5.icon, '🏃');
+    await p('POST', `/copii/${ioana.id}/joc-online/${tr.body.id}/accept`);
+    const ev5 = (await p('GET', `/copii/${ioana.id}/joc-online/${tr.body.id}/ev?dupa=0&asteapta=0`)).body.ev;
+    assert.deepEqual(ev5.map((e) => e.date), [{ tip: 'nivel', nivel: 'usor' }], 'prietenul află traseul');
+
+    // mina împreună (joc al aplicației)
+    const mi = await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'mina' });
+    assert.equal(mi.status, 201);
+    assert.equal(mi.body.titlu, 'Mina împreună');
+    const inv6 = (await p('GET', `/copii/${ioana.id}/joc-online`)).body.invitatii.find((x) => x.id === mi.body.id);
+    assert.equal(inv6.icon, '⛏️');
+    assert.equal((await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'nu-exista' })).status >= 400, true, 'doar jocuri cunoscute');
+
+    // magazinul în doi: invitația și datele pentru clienții făcuți pe telefon
+    const mg = await p('POST', `/copii/${alin.id}/joc-online`, { spre: ioana.id, joc: 'magazin' });
+    assert.equal(mg.status, 201);
+    assert.equal(mg.body.titlu, 'Magazinul în doi');
+    const dm = (await p('GET', `/copii/${alin.id}/magazin`)).body;
+    assert.equal(dm.doi.produse.length, 9);
+    assert.equal(dm.doi.preturi[dm.clasa].length, 9);
+    assert.ok(dm.doi.plati.length && dm.doi.clienti.length && dm.doi.max_total[dm.clasa] && dm.doi.bancnote[dm.clasa].length);
   } finally {
     server.close();
   }

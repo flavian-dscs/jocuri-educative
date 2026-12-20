@@ -27,8 +27,17 @@ db.exec(`CREATE TABLE IF NOT EXISTS muzeu_duel (
 )`);
 
 const F = () => require('./familie');
-// sălile muzeului (deocamdată una); celelalte apar pe rând (animale, plante, arheologie, spațiu…)
-const SALI = [{ id: 'dinozauri', nume: 'Lumea dinozaurilor', icon: '🦖', fisier: 'dinozauri/specii.json' }];
+// sălile muzeului, în ordinea din hol; o sală apare doar dacă are deja conținutul (public/js/muzeu/<sala>.json)
+const TOATE_SALILE = [
+  { id: 'dinozauri', nume: 'Lumea dinozaurilor', icon: '🦖', ghid: 'labo', fisier: 'dinozauri/specii.json' },
+  ...['animale', 'plante', 'arheologie', 'spatiu', 'roci', 'satul', 'inventii'].map((id) => ({ id, fisier: `muzeu/${id}.json` })),
+];
+const fisierSala = (s) => path.join(__dirname, '..', 'public', 'js', s.fisier);
+const SALI = TOATE_SALILE.filter((s) => fs.existsSync(fisierSala(s))).map((s) => {
+  if (s.nume) return s;
+  const d = JSON.parse(fs.readFileSync(fisierSala(s), 'utf8'));
+  return { ...s, nume: d.nume, icon: d.icon, ghid: d.ghid };
+});
 const BANUTI = 5; // prima vizită reușită a unui exponat
 const XP = 15;
 
@@ -37,8 +46,8 @@ function exponate(sala) {
   if (!cache.has(sala)) {
     const s = SALI.find((x) => x.id === sala);
     if (!s) return null;
-    const d = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'public', 'js', s.fisier), 'utf8'));
-    cache.set(sala, d.specii || []);
+    const d = JSON.parse(fs.readFileSync(fisierSala(s), 'utf8'));
+    cache.set(sala, d.specii || d.exponate || []);
   }
   return cache.get(sala);
 }
@@ -49,7 +58,7 @@ function stare(s) {
   return {
     sali: SALI.map((x) => {
       const v = ale.filter((r) => r.sala === x.id);
-      return { id: x.id, nume: x.nume, icon: x.icon, total: exponate(x.id).length, vazute: v.length, vitrina: Object.fromEntries(v.map((r) => [r.exponat, r.stele])) };
+      return { id: x.id, nume: x.nume, icon: x.icon, ghid: x.ghid, total: exponate(x.id).length, vazute: v.length, vitrina: Object.fromEntries(v.map((r) => [r.exponat, r.stele])) };
     }),
     ramas: F().ramas(s.id),
   };

@@ -19,6 +19,8 @@ from scipy import ndimage
 # lumina palidă colorată (aura) se scoate doar la personajele care strălucesc (--lumina, de ex. Sclipi):
 # la ceilalți, părțile deschise (paginile lui Bipo) trebuie să rămână întregi
 PRAG_LUMINA = 200 if '--lumina' in sys.argv else 999
+# fundal gri și neuniform (mai închis spre colțuri, ca la Clepsi): umbra se măsoară față de fundalul din jur, nu față de alb
+VIGNETA = '--vigneta' in sys.argv
 
 
 def fara_fundal(rgb):
@@ -41,6 +43,11 @@ def fara_fundal(rgb):
     alfa = np.full(lum.shape, 255.0)
     # albul curat dispare; griul umbrei rămâne ca umbră ușoară
     umbra = np.clip((244 - lum) / (244 - 150), 0, 1) * 0.55
+    if VIGNETA:
+        # fundalul de referință = cel mai deschis fundal din jur (umbra de sub picioare e mai îngustă decât fereastra)
+        ref = ndimage.gaussian_filter(ndimage.maximum_filter(np.where(fundal, lum, 0).astype(np.float32), size=121), 12)
+        ref = np.maximum(ref, 170)
+        umbra = np.clip((ref - 8 - lum) / (ref - 150), 0, 1) * 0.55
     alfa[fundal] = umbra[fundal] * 255
     rez = np.dstack([a, alfa]).astype(np.float32)
     rez[fundal, :3] = [20, 24, 40]  # umbra e închisă la culoare, nu gri-albă

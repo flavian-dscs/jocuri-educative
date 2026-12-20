@@ -1,0 +1,388 @@
+{
+  "id": "spatiu",
+  "nume": "Spațiul",
+  "icon": "🪐",
+  "ghid": "globi",
+  "salut": "Bine ai venit printre stele, planete și rachete! Pune-ți casca de astronaut și hai să pornim împreună în cea mai lungă călătorie!",
+  "categorii": [
+    ["soare-stele", "☀️ Soare și stele"],
+    ["planete", "🪐 Planete"],
+    ["luna-comete", "🌙 Luna și comete"],
+    ["explorare", "🚀 Explorare"]
+  ],
+  "exponate": [
+    {
+      "id": "soarele",
+      "nume": "Soarele",
+      "emoji": "☀️",
+      "categorie": "soare-stele",
+      "date": [
+        ["⭐ Ce este", "o stea"],
+        ["📏 Mărime", "cam 109 Pământuri puse în linie"],
+        ["🛣️ Distanța până la noi", "cam 150 de milioane de km"],
+        ["🌡️ La suprafață", "cam 5.500 °C"],
+        ["🎂 Vârsta", "cam 4,6 miliarde de ani"]
+      ],
+      "fapte": [
+        "Soarele este o stea, cea mai apropiată stea de Pământ.",
+        "Este atât de mare, încât în el ar încăpea peste un milion de planete ca Pământul.",
+        "Lumina Soarelui ajunge până la noi în cam 8 minute.",
+        "Toate planetele, inclusiv Pământul, se rotesc în jurul Soarelui.",
+        "Regulă importantă: nu te uita niciodată direct la Soare, pentru că îți poate răni ochii.",
+        "Pe 11 august 1999, în România s-a văzut o eclipsă totală de Soare: Luna a acoperit Soarele câteva minute."
+      ],
+      "ghicitoare": "Sunt o stea uriașă și fierbinte. Îți dau lumină ziua și căldură vara, iar toate planetele se învârt în jurul meu. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce este Soarele?", "corect": "O stea", "gresite": ["O planetă", "O cometă", "Un satelit"], "explicatie": "Soarele este o stea, cea mai apropiată stea de Pământ." },
+        { "enunt": "Cât îi ia luminii Soarelui să ajungă la noi?", "corect": "Cam 8 minute", "gresite": ["Cam 8 secunde", "Cam 8 ore", "Cam 8 zile"], "explicatie": "Lumina Soarelui ajunge pe Pământ în cam 8 minute." },
+        { "enunt": "Ce nu trebuie să faci niciodată?", "corect": "Să te uiți direct la Soare", "gresite": ["Să stai la umbră vara", "Să porți pălărie la soare"], "explicatie": "Privitul direct la Soare îți poate răni ochii." },
+        { "enunt": "Ce se rotește în jurul Soarelui?", "corect": "Planetele", "gresite": ["Galaxiile", "Toate stelele"], "explicatie": "Toate planetele, inclusiv Pământul, se rotesc în jurul Soarelui." },
+        { "enunt": "Câte planete ca Pământul ar încăpea în Soare?", "corect": "Peste un milion", "gresite": ["Cam zece", "Cam o sută"], "explicatie": "Soarele e atât de mare încât ar cuprinde peste un milion de Pământuri." },
+        { "enunt": "Cam cât de departe este Soarele de Pământ?", "corect": "Cam 150 de milioane de km", "gresite": ["Cam 150 de mii de km", "Cam 150 de km", "Cam 150 de miliarde de km"], "explicatie": "Soarele se află la cam 150 de milioane de kilometri de noi.", "greu": true },
+        { "enunt": "Ce s-a văzut în România pe 11 august 1999?", "corect": "O eclipsă totală de Soare", "gresite": ["O ploaie de stele căzătoare", "O cometă foarte strălucitoare"], "explicatie": "Atunci Luna a acoperit complet Soarele pentru câteva minute.", "greu": true }
+      ]
+    },
+    {
+      "id": "calea-lactee",
+      "nume": "Calea Lactee",
+      "emoji": "🌌",
+      "categorie": "soare-stele",
+      "din_romania": true,
+      "date": [
+        ["🌀 Ce este", "galaxia noastră"],
+        ["⭐ Câte stele are", "sute de miliarde"],
+        ["📏 Mărime", "cam 100.000 de ani-lumină"],
+        ["🇷🇴 Nume popular românesc", "„Calea Robilor”"]
+      ],
+      "fapte": [
+        "Calea Lactee este galaxia noastră: o familie uriașă de stele, gaz și praf.",
+        "În ea sunt sute de miliarde de stele, iar Soarele nostru este doar una dintre ele.",
+        "Privită de sus, ar semăna cu o spirală uriașă, ca un vârtej.",
+        "Într-o noapte senină, departe de luminile orașului, o vezi pe cer ca o dungă albicioasă.",
+        "Lumina ar avea nevoie de cam 100.000 de ani ca să o străbată de la un capăt la altul.",
+        "Țăranii români îi spuneau „Calea Robilor”, iar cuvântul „lactee” înseamnă „de lapte”, după o veche legendă grecească."
+      ],
+      "ghicitoare": "Sunt o familie uriașă de stele, iar Soarele e una dintre ele. În nopțile senine, departe de oraș, mă vezi ca o dungă albicioasă pe cer. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce este Calea Lactee?", "corect": "O galaxie", "gresite": ["O cometă", "O planetă", "O singură stea"], "explicatie": "Calea Lactee este galaxia noastră, o familie uriașă de stele." },
+        { "enunt": "Este Soarele o stea din Calea Lactee?", "corect": "Da, una dintre multe", "gresite": ["Nu, e în altă galaxie", "Nu, Soarele nu e stea"], "explicatie": "Soarele este doar una dintre sutele de miliarde de stele ale galaxiei noastre." },
+        { "enunt": "Cum arată Calea Lactee pe cerul nopții?", "corect": "Ca o dungă albicioasă", "gresite": ["Ca un cerc roșu", "Ca un punct verde", "Ca o coadă albastră"], "explicatie": "Departe de luminile orașului, o vezi ca o dungă albicioasă pe cer." },
+        { "enunt": "Cum îi spuneau țăranii români Căii Lactee?", "corect": "Calea Robilor", "gresite": ["Calea Ursului", "Drumul Soarelui", "Cărarea Lunii"], "explicatie": "În tradiția românească, Calea Lactee se numea „Calea Robilor”." },
+        { "enunt": "Ce formă are Calea Lactee privită de sus?", "corect": "De spirală", "gresite": ["De cub", "De con", "De pătrat"], "explicatie": "Galaxia noastră seamănă cu o spirală uriașă, ca un vârtej." },
+        { "enunt": "Câte stele sunt în Calea Lactee?", "corect": "Sute de miliarde", "gresite": ["Câteva sute", "Câteva mii", "Cam un milion"], "explicatie": "Calea Lactee are sute de miliarde de stele.", "greu": true },
+        { "enunt": "Ce înseamnă cuvântul „lactee”?", "corect": "De lapte", "gresite": ["De gheață", "De aur", "De foc"], "explicatie": "Numele vine dintr-o legendă grecească despre lapte.", "greu": true }
+      ]
+    },
+    {
+      "id": "pamantul",
+      "nume": "Pământul",
+      "emoji": "🌍",
+      "categorie": "planete",
+      "date": [
+        ["🔢 Locul față de Soare", "a treia planetă"],
+        ["📏 Diametru", "cam 12.700 km"],
+        ["🔄 O zi", "24 de ore"],
+        ["🗓️ Un an", "cam 365 de zile"],
+        ["🌙 Sateliți naturali", "unul: Luna"]
+      ],
+      "fapte": [
+        "Pământul este a treia planetă de la Soare și casa noastră.",
+        "Este singura planetă unde știm sigur că există viață.",
+        "Aproape trei sferturi din suprafața lui sunt acoperite de apă, de aceea din spațiu pare albastru.",
+        "Pământul se învârte în jurul lui însuși o dată la 24 de ore: așa apar ziua și noaptea.",
+        "Un ocol complet în jurul Soarelui durează cam 365 de zile, adică un an.",
+        "Aerul din jurul Pământului, numit atmosferă, ne dă oxigen și ne apără de razele prea puternice ale Soarelui."
+      ],
+      "ghicitoare": "Sunt a treia planetă de la Soare. Am multă apă, aer și viață, iar tu locuiești pe mine. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "A câta planetă de la Soare este Pământul?", "corect": "A treia", "gresite": ["A doua", "A cincea", "A șaptea"], "explicatie": "Pământul este a treia planetă de la Soare." },
+        { "enunt": "De ce pare Pământul albastru din spațiu?", "corect": "Pentru că are multă apă", "gresite": ["Pentru că are mult nisip", "Pentru că e foarte rece"], "explicatie": "Aproape trei sferturi din suprafața Pământului sunt acoperite de apă." },
+        { "enunt": "Cât durează o zi pe Pământ?", "corect": "24 de ore", "gresite": ["12 ore", "48 de ore", "10 ore"], "explicatie": "Pământul se învârte o dată în jurul lui însuși în 24 de ore." },
+        { "enunt": "Ce apare pentru că Pământul se învârte în jurul lui însuși?", "corect": "Ziua și noaptea", "gresite": ["Ploaia și vântul", "Valurile și mareea"], "explicatie": "Când partea noastră e spre Soare e zi, iar când e în partea cealaltă e noapte." },
+        { "enunt": "Câți sateliți naturali are Pământul?", "corect": "Unul", "gresite": ["Doi", "Trei", "Niciunul"], "explicatie": "Pământul are un singur satelit natural: Luna." },
+        { "enunt": "Cât durează un ocol al Pământului în jurul Soarelui?", "corect": "Cam 365 de zile", "gresite": ["Cam 30 de zile", "Cam 100 de zile", "Cam 24 de ore"], "explicatie": "Un ocol în jurul Soarelui durează cam 365 de zile, adică un an.", "greu": true },
+        { "enunt": "Cât din suprafața Pământului e acoperit de apă?", "corect": "Aproape trei sferturi", "gresite": ["Cam o zecime", "Cam un sfert"], "explicatie": "Apa acoperă aproape trei sferturi din suprafața Pământului.", "greu": true }
+      ]
+    },
+    {
+      "id": "marte",
+      "nume": "Marte",
+      "emoji": "🔴",
+      "categorie": "planete",
+      "date": [
+        ["🔢 Locul față de Soare", "a patra planetă"],
+        ["📏 Mărime", "cam jumătate din Pământ"],
+        ["🔄 O zi", "puțin peste 24 de ore"],
+        ["🗓️ Un an", "cam 687 de zile"],
+        ["🌙 Sateliți", "doi: Phobos și Deimos"]
+      ],
+      "fapte": [
+        "Marte este a patra planetă de la Soare și e numită „Planeta Roșie”.",
+        "E roșiatică pentru că solul ei conține mult fier ruginit.",
+        "Are doi sateliți mici, numiți Phobos și Deimos.",
+        "Pe Marte se află Olympus Mons, cel mai înalt vulcan cunoscut, de peste două ori mai înalt decât Everestul.",
+        "O zi pe Marte e doar puțin mai lungă decât la noi, dar un an durează aproape cât doi ani pământești.",
+        "Acolo e foarte frig și aerul nu se poate respira, așa că planeta e explorată de roboți pe roți."
+      ],
+      "ghicitoare": "Sunt a patra planetă de la Soare. Sunt roșiatică, pentru că solul meu e plin de fier ruginit, și am doi sateliți mici. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce poreclă are planeta Marte?", "corect": "Planeta Roșie", "gresite": ["Planeta Albastră", "Planeta Verde", "Planeta Albă"], "explicatie": "Marte este numită „Planeta Roșie” din cauza culorii ei." },
+        { "enunt": "De ce e Marte roșiatică?", "corect": "Are fier ruginit în sol", "gresite": ["Are flori roșii peste tot", "Are lavă peste tot"], "explicatie": "Solul lui Marte conține mult fier ruginit, care are culoare roșiatică." },
+        { "enunt": "Câți sateliți are Marte?", "corect": "Doi", "gresite": ["Unul", "Niciunul", "Patru"], "explicatie": "Marte are doi sateliți mici: Phobos și Deimos." },
+        { "enunt": "Cine explorează acum planeta Marte?", "corect": "Roboți pe roți", "gresite": ["Astronauți pe jos", "Câini dresați"], "explicatie": "Pe Marte e prea frig și aerul nu se poate respira, așa că acolo merg roboți." },
+        { "enunt": "A câta planetă de la Soare este Marte?", "corect": "A patra", "gresite": ["A doua", "A șasea", "A opta"], "explicatie": "Marte este a patra planetă de la Soare, imediat după Pământ." },
+        { "enunt": "Cum se numește cel mai înalt vulcan de pe Marte?", "corect": "Olympus Mons", "gresite": ["Vezuviu", "Etna", "Fuji"], "explicatie": "Olympus Mons este cel mai înalt vulcan cunoscut din Sistemul Solar.", "greu": true },
+        { "enunt": "Cam cât durează un an pe Marte?", "corect": "Cam 687 de zile", "gresite": ["Cam 30 de zile", "Cam 365 de zile", "Cam 5.000 de zile"], "explicatie": "Un an pe Marte durează cam 687 de zile, aproape cât doi ani pământești.", "greu": true }
+      ]
+    },
+    {
+      "id": "jupiter",
+      "nume": "Jupiter",
+      "emoji": "🟠",
+      "categorie": "planete",
+      "date": [
+        ["🔢 Locul față de Soare", "a cincea planetă"],
+        ["📏 Mărime", "cea mai mare planetă"],
+        ["🔄 O zi", "cam 10 ore"],
+        ["🗓️ Un an", "cam 12 ani pământești"],
+        ["🌙 Sateliți", "zeci de luni"]
+      ],
+      "fapte": [
+        "Jupiter este cea mai mare planetă din Sistemul Solar și a cincea de la Soare.",
+        "Este atât de mare, încât în el ar încăpea peste o mie de planete ca Pământul.",
+        "Jupiter e făcut mai ales din gaze, așa că nu are o suprafață tare pe care să stai.",
+        "Marea Pată Roșie este o furtună uriașă de pe Jupiter, mai mare decât tot Pământul.",
+        "Jupiter se învârte foarte repede: o zi acolo durează doar cam 10 ore.",
+        "Are zeci de luni, iar cea mai mare, Ganimede, e mai mare chiar decât planeta Mercur."
+      ],
+      "ghicitoare": "Sunt cea mai mare planetă din Sistemul Solar. Sunt făcută mai ales din gaze și am o furtună roșie mai mare decât Pământul. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Care este cea mai mare planetă din Sistemul Solar?", "corect": "Jupiter", "gresite": ["Marte", "Pământul", "Venus"], "explicatie": "Jupiter este cea mai mare planetă din Sistemul Solar." },
+        { "enunt": "Din ce e făcut mai ales Jupiter?", "corect": "Din gaze", "gresite": ["Din piatră", "Din fier", "Din nisip"], "explicatie": "Jupiter este o planetă făcută mai ales din gaze." },
+        { "enunt": "Ce este Marea Pată Roșie?", "corect": "O furtună uriașă", "gresite": ["Un lac uriaș", "Un munte uriaș", "Un deșert uriaș"], "explicatie": "Marea Pată Roșie este o furtună mai mare decât tot Pământul." },
+        { "enunt": "Cât durează o zi pe Jupiter?", "corect": "Cam 10 ore", "gresite": ["Cam 24 de ore", "Cam 100 de ore", "Cam 2 ore"], "explicatie": "Jupiter se învârte foarte repede, așa că o zi durează doar cam 10 ore." },
+        { "enunt": "Ai putea sta în picioare pe Jupiter?", "corect": "Nu, nu are suprafață tare", "gresite": ["Da, e plin de nisip", "Da, e acoperit de iarbă"], "explicatie": "Jupiter e făcut mai ales din gaze și nu are o suprafață tare." },
+        { "enunt": "Câte planete ca Pământul ar încăpea în Jupiter?", "corect": "Peste o mie", "gresite": ["Cam două", "Cam zece", "Cam o sută"], "explicatie": "Jupiter este atât de mare încât ar cuprinde peste o mie de Pământuri.", "greu": true },
+        { "enunt": "Cum se numește cea mai mare lună a lui Jupiter?", "corect": "Ganimede", "gresite": ["Titan", "Phobos", "Deimos"], "explicatie": "Ganimede este cea mai mare lună a lui Jupiter, mai mare decât Mercur.", "greu": true }
+      ]
+    },
+    {
+      "id": "saturn",
+      "nume": "Saturn",
+      "emoji": "🪐",
+      "categorie": "planete",
+      "date": [
+        ["🔢 Locul față de Soare", "a șasea planetă"],
+        ["💍 Inele", "din bucăți de gheață și piatră"],
+        ["🔄 O zi", "cam 10 ore și jumătate"],
+        ["🗓️ Un an", "cam 29 de ani pământești"],
+        ["🌙 Sateliți", "cele mai multe luni cunoscute"]
+      ],
+      "fapte": [
+        "Saturn este a șasea planetă de la Soare și a doua ca mărime, după Jupiter.",
+        "Are cele mai frumoase inele, făcute din nenumărate bucăți de gheață și piatră.",
+        "Unele bucăți din inele sunt mici cât un grăunte de nisip, altele mari cât o casă.",
+        "Saturn e făcut mai ales din gaze și e mai puțin dens decât apa: într-o cadă destul de mare, ar pluti.",
+        "Saturn are cele mai multe luni cunoscute, iar cea mai mare dintre ele se numește Titan.",
+        "Un an pe Saturn durează cam 29 de ani pământești."
+      ],
+      "ghicitoare": "Sunt a șasea planetă de la Soare. Port în jurul meu inele frumoase, din gheață și piatră. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Prin ce e faimos Saturn?", "corect": "Prin inelele lui", "gresite": ["Prin culoarea verde", "Prin munții înalți", "Prin oceanele lui"], "explicatie": "Saturn are cele mai frumoase inele din Sistemul Solar." },
+        { "enunt": "Din ce sunt făcute inelele lui Saturn?", "corect": "Din gheață și piatră", "gresite": ["Din aur și argint", "Din lemn și frunze", "Din nisip și lut"], "explicatie": "Inelele sunt făcute din nenumărate bucăți de gheață și piatră." },
+        { "enunt": "A câta planetă de la Soare este Saturn?", "corect": "A șasea", "gresite": ["A treia", "A patra", "A opta"], "explicatie": "Saturn este a șasea planetă de la Soare." },
+        { "enunt": "Ce s-ar întâmpla cu Saturn într-o cadă uriașă cu apă?", "corect": "Ar pluti", "gresite": ["S-ar scufunda", "S-ar topi", "S-ar sparge"], "explicatie": "Saturn este mai puțin dens decât apa, așa că ar pluti." },
+        { "enunt": "Care planetă este mai mare decât Saturn?", "corect": "Jupiter", "gresite": ["Pământul", "Marte", "Venus"], "explicatie": "Saturn este a doua planetă ca mărime, după Jupiter.", "greu": true },
+        { "enunt": "Cum se numește cea mai mare lună a lui Saturn?", "corect": "Titan", "gresite": ["Ganimede", "Phobos", "Deimos"], "explicatie": "Titan este cea mai mare lună a lui Saturn.", "greu": true },
+        { "enunt": "Cam cât durează un an pe Saturn?", "corect": "Cam 29 de ani", "gresite": ["Cam 3 ani", "Cam 100 de ani", "Cam 1 an"], "explicatie": "Saturn face un ocol în jurul Soarelui în cam 29 de ani pământești.", "greu": true }
+      ]
+    },
+    {
+      "id": "luna",
+      "nume": "Luna",
+      "emoji": "🌙",
+      "categorie": "luna-comete",
+      "date": [
+        ["🛰️ Ce este", "satelitul natural al Pământului"],
+        ["🛣️ Distanța până la noi", "cam 384.000 km"],
+        ["📏 Mărime", "cam un sfert din Pământ"],
+        ["🌗 Fazele", "se repetă cam la 29 de zile și jumătate"],
+        ["⚖️ Greutatea ta acolo", "de 6 ori mai mică"]
+      ],
+      "fapte": [
+        "Luna este satelitul natural al Pământului și se rotește în jurul nostru.",
+        "Luna nu are lumină proprie: ea strălucește pentru că o luminează Soarele.",
+        "Uneori o vedem plină, alteori ca o seceră subțire; acestea sunt fazele Lunii.",
+        "Pe Lună nu e aer și nici vânt, așa că urmele lăsate de astronauți au rămas acolo.",
+        "Pe Lună ai cântări de 6 ori mai puțin, așa că ai putea sări mult mai sus.",
+        "Suprafața ei e plină de cratere, făcute de pietre din spațiu care s-au ciocnit de ea."
+      ],
+      "ghicitoare": "Mă învârt în jurul Pământului și strălucesc noaptea cu lumina Soarelui. Uneori sunt rotundă, alteori subțire ca o seceră. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce este Luna?", "corect": "Satelitul Pământului", "gresite": ["O stea mică", "O cometă", "O planetă"], "explicatie": "Luna este satelitul natural al Pământului." },
+        { "enunt": "De ce strălucește Luna noaptea?", "corect": "O luminează Soarele", "gresite": ["O luminează stelele", "Arde ca un foc"], "explicatie": "Luna nu are lumină proprie, ci este luminată de Soare." },
+        { "enunt": "Cum se numesc formele Lunii: plină, ca o seceră, pe jumătate?", "corect": "Fazele Lunii", "gresite": ["Anotimpurile Lunii", "Culorile Lunii", "Zilele Lunii"], "explicatie": "Formele pe care le vedem se numesc fazele Lunii." },
+        { "enunt": "De ce au rămas urmele astronauților pe Lună?", "corect": "Nu e vânt să le șteargă", "gresite": ["Plouă mereu acolo", "Le păzesc niște roboți"], "explicatie": "Pe Lună nu există aer și nici vânt, așa că urmele rămân neatinse." },
+        { "enunt": "Cum ai sări pe Lună?", "corect": "Mult mai sus", "gresite": ["Mult mai jos", "Deloc"], "explicatie": "Pe Lună cântărești de 6 ori mai puțin, așa că sari mult mai sus." },
+        { "enunt": "Cât de departe este Luna de Pământ?", "corect": "Cam 384.000 km", "gresite": ["Cam 384 km", "Cam 3.840 km", "Cam 384 de milioane de km"], "explicatie": "Luna se află la cam 384.000 de kilometri de Pământ.", "greu": true },
+        { "enunt": "De câte ori mai puțin ai cântări pe Lună?", "corect": "De 6 ori", "gresite": ["De 2 ori", "De 20 de ori", "De 100 de ori"], "explicatie": "Pe Lună greutatea ta ar fi de 6 ori mai mică decât pe Pământ.", "greu": true }
+      ]
+    },
+    {
+      "id": "cometa-halley",
+      "nume": "Cometa Halley",
+      "emoji": "☄️",
+      "categorie": "luna-comete",
+      "date": [
+        ["🔁 Revine", "cam o dată la 76 de ani"],
+        ["📅 Ultima vizită", "1986"],
+        ["🔮 Următoarea vizită", "2061"],
+        ["🧊 Din ce e făcută", "gheață, praf și pietre"],
+        ["📏 Nucleul", "cam 15 km lungime"]
+      ],
+      "fapte": [
+        "O cometă este ca un bulgăre de gheață murdar, făcut din gheață, praf și pietre.",
+        "Cometa Halley se apropie de Soare și se vede de pe Pământ cam o dată la 76 de ani.",
+        "Poartă numele astronomului englez Edmond Halley, care a calculat că ea se va întoarce.",
+        "Când ajunge aproape de Soare, gheața se încălzește și cometa capătă o coadă lungă și strălucitoare.",
+        "Ultima dată a fost văzută în 1986, iar data viitoare va reveni în 2061.",
+        "În 1986, sonda europeană Giotto a trecut pe lângă ea și i-a fotografiat nucleul."
+      ],
+      "ghicitoare": "Sunt un bulgăre de gheață, praf și pietre care călătorește prin spațiu. Când mă apropii de Soare, îmi crește o coadă strălucitoare. Mă poți vedea cam o dată la 76 de ani. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Din ce e făcută o cometă?", "corect": "Din gheață, praf și pietre", "gresite": ["Din foc, fum și lavă", "Din apă, lut și nisip", "Din aer, nori și lumină"], "explicatie": "O cometă este ca un bulgăre de gheață murdar." },
+        { "enunt": "Ce capătă cometa când ajunge aproape de Soare?", "corect": "O coadă strălucitoare", "gresite": ["O pereche de aripi", "Un inel de aur", "O lună mică"], "explicatie": "Gheața se încălzește și cometa capătă o coadă lungă și strălucitoare." },
+        { "enunt": "Cam o dată la câți ani se vede Cometa Halley?", "corect": "Cam 76 de ani", "gresite": ["Cam 7 ani", "Cam 1 an", "Cam 760 de ani"], "explicatie": "Cometa Halley se întoarce lângă Soare cam o dată la 76 de ani." },
+        { "enunt": "După cine a primit cometa numele?", "corect": "Un astronom englez", "gresite": ["Un rege englez", "Un pirat englez", "Un pictor englez"], "explicatie": "Numele vine de la astronomul Edmond Halley, care a calculat întoarcerea ei." },
+        { "enunt": "Când a fost văzută ultima dată Cometa Halley?", "corect": "În 1986", "gresite": ["În 1969", "În 1999", "În 2010"], "explicatie": "Ultima vizită a Cometei Halley a fost în 1986." },
+        { "enunt": "În ce an se va întoarce Cometa Halley?", "corect": "În 2061", "gresite": ["În 2030", "În 2100", "În 2027"], "explicatie": "Cometa Halley va reveni în 2061.", "greu": true },
+        { "enunt": "Ce sondă europeană a fotografiat nucleul cometei în 1986?", "corect": "Giotto", "gresite": ["Apollo", "Voyager", "Sputnik"], "explicatie": "Sonda europeană Giotto a trecut pe lângă cometă și i-a fotografiat nucleul.", "greu": true }
+      ]
+    },
+    {
+      "id": "statia-spatiala-internationala",
+      "nume": "Stația Spațială Internațională",
+      "emoji": "🛰️",
+      "categorie": "explorare",
+      "date": [
+        ["🛣️ Înălțime", "cam 400 km deasupra Pământului"],
+        ["⏱️ Un ocol al Pământului", "cam o oră și jumătate"],
+        ["📏 Mărime", "cam cât un teren de fotbal"],
+        ["👩‍🚀 Echipaj", "de obicei cam 7 astronauți"],
+        ["📅 Locuită", "fără pauză din anul 2000"]
+      ],
+      "fapte": [
+        "Stația Spațială Internațională este o casă și un laborator care zboară în jurul Pământului.",
+        "A fost construită bucată cu bucată de mai multe țări, care lucrează împreună.",
+        "Zboară foarte repede și face un ocol al Pământului în cam o oră și jumătate.",
+        "De aceea, astronauții de acolo pot vedea cam 16 răsărituri de Soare într-o singură zi.",
+        "Acolo totul plutește, așa că astronauții dorm în saci de dormit prinși de perete.",
+        "În unele nopți senine, o poți vedea cu ochiul liber, ca un punct luminos care se mișcă repede pe cer."
+      ],
+      "ghicitoare": "Sunt o casă și un laborator care zboară în jurul Pământului. Astronauții care locuiesc în mine plutesc și văd multe răsărituri într-o singură zi. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce este Stația Spațială Internațională?", "corect": "Un laborator care zboară", "gresite": ["Un laborator de pe Lună", "Un laborator de sub mare"], "explicatie": "Stația este o casă și un laborator care zboară în jurul Pământului." },
+        { "enunt": "Cum dorm astronauții pe stație?", "corect": "În saci prinși de perete", "gresite": ["În paturi cu arcuri", "În hamace pe podea", "Pe canapele moi"], "explicatie": "Acolo totul plutește, așa că sacii de dormit sunt prinși de perete." },
+        { "enunt": "Cine a construit stația?", "corect": "Mai multe țări împreună", "gresite": ["O singură țară", "Un singur om", "O singură școală"], "explicatie": "Stația a fost construită bucată cu bucată de mai multe țări." },
+        { "enunt": "Cum poți vedea stația pe cerul nopții?", "corect": "Ca un punct luminos grăbit", "gresite": ["Ca un nor colorat", "Ca o lună mică", "Ca o coadă lungă"], "explicatie": "Stația se vede cu ochiul liber ca un punct luminos care se mișcă repede." },
+        { "enunt": "Cât îi ia stației să facă un ocol al Pământului?", "corect": "Cam o oră și jumătate", "gresite": ["Cam o zi întreagă", "Cam o săptămână", "Cam un an"], "explicatie": "Stația zboară foarte repede și ocolește Pământul în cam o oră și jumătate." },
+        { "enunt": "Câte răsărituri pot vedea astronauții într-o singură zi?", "corect": "Cam 16", "gresite": ["Unul singur", "Cam 2", "Cam 100"], "explicatie": "Pentru că ocolește Pământul atât de repede, stația vede cam 16 răsărituri pe zi.", "greu": true },
+        { "enunt": "La ce înălțime zboară stația?", "corect": "Cam 400 km", "gresite": ["Cam 4 km", "Cam 40.000 km", "Cam 400.000 km"], "explicatie": "Stația zboară la cam 400 de kilometri deasupra Pământului.", "greu": true }
+      ]
+    },
+    {
+      "id": "dumitru-prunariu",
+      "nume": "Dumitru Prunariu",
+      "emoji": "👨‍🚀",
+      "categorie": "explorare",
+      "din_romania": true,
+      "date": [
+        ["🎂 Născut", "1952, la Brașov"],
+        ["🚀 Zborul", "14–22 mai 1981"],
+        ["🛸 Nava", "Soiuz 40"],
+        ["🏠 Stația spațială", "Saliut 6"],
+        ["⏱️ Timp în spațiu", "aproape 8 zile"]
+      ],
+      "fapte": [
+        "Dumitru Prunariu este primul român care a zburat în spațiu.",
+        "S-a născut în 1952, la Brașov, și a studiat ingineria aeronautică la București.",
+        "În mai 1981, a zburat cu nava Soiuz 40, împreună cu cosmonautul sovietic Leonid Popov.",
+        "Au ajuns la stația spațială Saliut 6, unde au lucrat și au făcut experimente științifice.",
+        "A stat în spațiu aproape 8 zile, apoi s-a întors cu bine pe Pământ.",
+        "Mai târziu, a fost conducătorul Agenției Spațiale Române."
+      ],
+      "ghicitoare": "Sunt inginer și m-am născut la Brașov. În 1981 am devenit primul român care a zburat în spațiu. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Cine este Dumitru Prunariu?", "corect": "Primul român în spațiu", "gresite": ["Primul român pe Lună", "Primul român pe Everest", "Primul român la Polul Sud"], "explicatie": "În 1981, Dumitru Prunariu a devenit primul român care a zburat în spațiu." },
+        { "enunt": "În ce an a zburat Dumitru Prunariu în spațiu?", "corect": "În 1981", "gresite": ["În 1969", "În 2001", "În 1952"], "explicatie": "Zborul lui a avut loc în mai 1981." },
+        { "enunt": "În ce oraș s-a născut Dumitru Prunariu?", "corect": "La Brașov", "gresite": ["La Iași", "La Cluj", "La Constanța"], "explicatie": "Dumitru Prunariu s-a născut în 1952, la Brașov." },
+        { "enunt": "Cât timp a stat Dumitru Prunariu în spațiu?", "corect": "Aproape 8 zile", "gresite": ["Aproape 8 ore", "Aproape 8 luni", "Aproape 8 ani"], "explicatie": "A stat în spațiu aproape 8 zile, apoi s-a întors pe Pământ." },
+        { "enunt": "Cu ce cosmonaut a zburat împreună?", "corect": "Leonid Popov", "gresite": ["Neil Armstrong", "Iuri Gagarin", "Buzz Aldrin"], "explicatie": "Dumitru Prunariu a zburat alături de cosmonautul sovietic Leonid Popov.", "greu": true },
+        { "enunt": "La ce stație spațială a ajuns Dumitru Prunariu?", "corect": "Saliut 6", "gresite": ["Mir", "Skylab", "Tiangong"], "explicatie": "Nava Soiuz 40 l-a dus la stația spațială Saliut 6.", "greu": true },
+        { "enunt": "Cu ce navă a zburat Dumitru Prunariu?", "corect": "Soiuz 40", "gresite": ["Apollo 11", "Vostok 1", "Columbia"], "explicatie": "Prunariu a zburat în mai 1981 cu nava Soiuz 40.", "greu": true }
+      ]
+    },
+    {
+      "id": "apollo-11",
+      "nume": "Apollo 11: primii oameni pe Lună",
+      "emoji": "👣",
+      "categorie": "explorare",
+      "date": [
+        ["📅 Aselenizarea", "20 iulie 1969"],
+        ["👨‍🚀 Echipajul", "Armstrong, Aldrin și Collins"],
+        ["🦅 Modulul lunar", "„Eagle” (Vulturul)"],
+        ["📍 Locul", "Marea Liniștii"],
+        ["🪨 Roci aduse", "cam 22 kg"]
+      ],
+      "fapte": [
+        "Pe 20 iulie 1969, modulul lunar al misiunii Apollo 11 a coborât pe Lună, cu doi astronauți la bord.",
+        "Neil Armstrong a fost primul om care a pus piciorul pe Lună, iar Buzz Aldrin a fost al doilea.",
+        "Al treilea astronaut, Michael Collins, a rămas pe orbită în jurul Lunii, în nava principală.",
+        "Modulul lunar se numea „Eagle”, adică „Vulturul”, și a coborât într-o câmpie numită Marea Liniștii.",
+        "Armstrong a spus: „Este un pas mic pentru om, dar un salt uriaș pentru omenire.”",
+        "Astronauții au adus pe Pământ cam 22 de kilograme de roci de pe Lună, ca să fie studiate."
+      ],
+      "ghicitoare": "Am fost călătoria în care, în 1969, oamenii au pășit pentru prima dată pe Lună. Modulul meu lunar se numea „Vulturul”. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Cine a fost primul om care a pășit pe Lună?", "corect": "Neil Armstrong", "gresite": ["Buzz Aldrin", "Michael Collins", "Dumitru Prunariu"], "explicatie": "Neil Armstrong a pus primul piciorul pe Lună, în 1969." },
+        { "enunt": "În ce an au ajuns primii oameni pe Lună?", "corect": "În 1969", "gresite": ["În 1981", "În 1999", "În 1945"], "explicatie": "Misiunea Apollo 11 a ajuns pe Lună în iulie 1969." },
+        { "enunt": "Cum se numea modulul lunar al misiunii Apollo 11?", "corect": "Vulturul", "gresite": ["Șoimul", "Corbul", "Bufnița"], "explicatie": "Modulul lunar se numea „Eagle”, adică „Vulturul”." },
+        { "enunt": "Câți astronauți au pășit pe Lună în misiunea Apollo 11?", "corect": "Doi", "gresite": ["Unul", "Trei", "Patru"], "explicatie": "Armstrong și Aldrin au pășit pe Lună, iar Collins a rămas pe orbită." },
+        { "enunt": "Ce au adus astronauții înapoi pe Pământ?", "corect": "Roci de pe Lună", "gresite": ["Apă de pe Lună", "Plante de pe Lună", "Animale de pe Lună"], "explicatie": "Au adus cam 22 de kilograme de roci lunare, ca să fie studiate." },
+        { "enunt": "Ce a făcut Michael Collins în timpul misiunii?", "corect": "A rămas pe orbită, în navă", "gresite": ["A pășit primul pe Lună", "A rămas acasă, pe Pământ"], "explicatie": "Michael Collins a rămas pe orbită în jurul Lunii, în nava principală.", "greu": true },
+        { "enunt": "Unde a coborât modulul lunar?", "corect": "În Marea Liniștii", "gresite": ["În Marea Furtunilor", "În Marea Ploilor", "În Marea Norilor"], "explicatie": "„Vulturul” a coborât într-o câmpie de pe Lună numită Marea Liniștii.", "greu": true }
+      ]
+    },
+    {
+      "id": "hermann-oberth",
+      "nume": "Hermann Oberth",
+      "emoji": "🚀",
+      "categorie": "explorare",
+      "din_romania": true,
+      "date": [
+        ["🎂 Născut", "1894, la Sibiu"],
+        ["🏫 Meserie", "profesor de fizică și matematică"],
+        ["📖 Cartea faimoasă", "o carte despre rachete, în 1923"],
+        ["🚀 Supranume", "unul dintre „părinții” zborului spațial"]
+      ],
+      "fapte": [
+        "Hermann Oberth s-a născut în 1894, la Sibiu, în Transilvania.",
+        "În copilărie, a citit cărțile lui Jules Verne despre o călătorie spre Lună și a început să viseze la rachete.",
+        "A fost profesor de fizică și matematică la un liceu din Mediaș.",
+        "În 1923, a scris o carte în care a explicat cum ar putea o rachetă să ajungă în spațiu.",
+        "Cartea lui i-a inspirat pe mulți tineri ingineri, care au construit mai târziu rachete uriașe.",
+        "Este considerat unul dintre „părinții” zborului spațial, alături de Konstantin Țiolkovski și Robert Goddard."
+      ],
+      "ghicitoare": "M-am născut la Sibiu și am fost profesor la Mediaș. Am scris o carte despre cum poate zbura o rachetă în spațiu. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "În ce oraș s-a născut Hermann Oberth?", "corect": "La Sibiu", "gresite": ["La Brașov", "La Iași", "La Timișoara"], "explicatie": "Hermann Oberth s-a născut în 1894, la Sibiu." },
+        { "enunt": "La ce visa Hermann Oberth din copilărie?", "corect": "La rachete", "gresite": ["La corăbii", "La trenuri", "La mașini"], "explicatie": "După ce a citit cărțile lui Jules Verne, a început să viseze la rachete." },
+        { "enunt": "Ce meserie a avut Hermann Oberth la Mediaș?", "corect": "Profesor", "gresite": ["Doctor", "Brutar", "Pilot"], "explicatie": "A fost profesor de fizică și matematică la un liceu din Mediaș." },
+        { "enunt": "Ale cui cărți l-au făcut să viseze la spațiu?", "corect": "Ale lui Jules Verne", "gresite": ["Ale lui Ion Creangă", "Ale lui Mihai Eminescu", "Ale fraților Grimm"], "explicatie": "Jules Verne a scris despre o călătorie spre Lună, iar Oberth a citit-o în copilărie." },
+        { "enunt": "În ce an a scris Oberth cartea despre rachete?", "corect": "În 1923", "gresite": ["În 1969", "În 1894", "În 1981"], "explicatie": "Cartea în care explica cum ar ajunge o rachetă în spațiu a apărut în 1923.", "greu": true },
+        { "enunt": "Cum este numit Hermann Oberth?", "corect": "Un „părinte” al zborului spațial", "gresite": ["Primul om ajuns pe Lună", "Primul român în spațiu"], "explicatie": "Oberth este considerat unul dintre „părinții” zborului spațial.", "greu": true },
+        { "enunt": "Ce materii a predat Hermann Oberth?", "corect": "Fizică și matematică", "gresite": ["Istorie și geografie", "Muzică și desen", "Română și franceză"], "explicatie": "Oberth a fost profesor de fizică și matematică la Mediaș.", "greu": true }
+      ]
+    }
+  ]
+}

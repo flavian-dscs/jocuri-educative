@@ -235,7 +235,10 @@ export class Traseu {
     this.joy = { x: 0, y: 0 };
     this.taste = {};
     this.timp = 0;
-    this.pauza = false;
+    // o.asteapta: cursa nu pornește până nu se cheamă porneste() (la cursa online, după numărătoare)
+    this.pauza = !!o.asteapta;
+    this.oprit_ceas = !!o.asteapta;
+    this.tPoz = 0;
     this.hud();
     this.evenimente();
     this.marime();
@@ -252,6 +255,12 @@ export class Traseu {
   }
 
   avatar() {
+    if (this.o.emoji) {
+      // mama, tata, bunicii: un emoji în locul avatarului
+      this.sprite = textSprite(this.o.emoji, 1.3);
+      this.scene.add(this.sprite);
+      return;
+    }
     const img = new Image();
     img.onload = () => {
       const cv = document.createElement('canvas');
@@ -403,11 +412,21 @@ export class Traseu {
       b.position.y = -8 + Math.abs(Math.sin(b.userData.t)) * 0.6;
     }
     // ceasul merge și cât timp răspunzi (ca pe server); se oprește doar la sosire
-    if (!this.terminat) {
+    if (!this.terminat && !this.oprit_ceas) {
       this.timp += dt;
       this.deseneazaCeas();
     }
     if (!this.pauza) this.fizica(dt);
+    if (this.ai) this.kooliPas(dt);
+    if (this.rv && !this.ai) this.rv.g.position.lerp(this.rv.tinta, Math.min(1, dt * 10));
+    // poziția mea, pentru celălalt jucător (cursa online) sau pentru „umbra” de la rândul următor
+    if (this.o.laPozitie && !this.oprit_ceas) {
+      this.tPoz += dt;
+      if (this.tPoz >= (this.o.pasPozitie || 0.25)) {
+        this.tPoz = 0;
+        this.o.laPozitie({ x: +this.p.x.toFixed(2), y: +this.p.y.toFixed(2), z: +this.p.z.toFixed(2), k: this.trecute, t: +this.timp.toFixed(2) });
+      }
+    }
     // camera din spate
     const p = this.p;
     const tinta = new THREE.Vector3(p.x + Math.sin(this.yaw) * 5, p.y + 0.5, p.z + Math.cos(this.yaw) * 5);
@@ -521,6 +540,138 @@ export class Traseu {
         }
       });
     }
+  }
+
+  /** Pornește cursa (după numărătoare): ceasul de la zero, jucătorul se poate mișca. */
+  porneste() {
+    this.timp = 0;
+    this.oprit_ceas = false;
+    this.pauza = false;
+    if (this.ai) this.ai.pornit = true;
+  }
+
+  /**
+   * Celălalt jucător pe același traseu, ca o „umbră” (Kooli, partenerul de acasă sau prietenul online).
+   * cum: { src (imagine), svg (avatar), emoji, nume }
+   */
+  rival(cum) {
+    const g = new THREE.Group();
+    const pune = (tex, w, h) => {
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, opacity: 0.9, depthWrite: false }));
+      sp.scale.set(w, h, 1);
+      sp.position.y = h / 2;
+      g.add(sp);
+    };
+    if (cum.emoji) {
+      const sp = textSprite(cum.emoji, 1.3);
+      sp.position.y = 0.65;
+      g.add(sp);
+    } else {
+      const img = new Image();
+      img.onload = () => {
+        const cv = document.createElement('canvas');
+        const svg = !!cum.svg;
+        cv.width = 240;
+        cv.height = svg ? 280 : 240;
+        cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+        const t = new THREE.CanvasTexture(cv);
+        t.colorSpace = THREE.SRGBColorSpace;
+        pune(t, svg ? 1.15 : 1.4, svg ? 1.34 : 1.4);
+      };
+      img.src = cum.svg ? `data:image/svg+xml;charset=utf-8,${encodeURIComponent(cum.svg)}` : cum.src;
+    }
+    if (cum.nume) {
+      const cv = document.createElement('canvas');
+      cv.width = 256;
+      cv.height = 64;
+      const x = cv.getContext('2d');
+      x.font = 'bold 34px system-ui, sans-serif';
+      x.textAlign = 'center';
+      x.textBaseline = 'middle';
+      x.fillStyle = 'rgba(15,23,42,.72)';
+      const w = Math.min(250, x.measureText(cum.nume).width + 28);
+      x.beginPath();
+      x.roundRect?.(128 - w / 2, 8, w, 48, 24);
+      x.fill();
+      x.fillStyle = '#fff';
+      x.fillText(cum.nume, 128, 33);
+      const t = new THREE.CanvasTexture(cv);
+      t.colorSpace = THREE.SRGBColorSpace;
+      const et = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, depthWrite: false, depthTest: false }));
+      et.scale.set(1.6, 0.4, 1);
+      et.position.y = 1.75;
+      g.add(et);
+    }
+    g.position.set(1.4, 0, 0);
+    this.scene.add(g);
+    this.rv = { g, tinta: new THREE.Vector3(1.4, 0, 0) };
+  }
+  /** Unde e acum celălalt jucător (de la telefonul lui sau din înregistrare). */
+  pozitieRival(x, y, z) {
+    if (this.rv) this.rv.tinta.set(x, y, z);
+  }
+
+  /**
+   * Kooli aleargă singur pe traseu: din platformă în platformă, sare golurile, se oprește la 🚩 cât „răspunde”
+   * (uneori greșește și mai primește o întrebare), iar Kooli începător mai și cade în lavă.
+   * n: { viteza, raspuns: [min, max] secunde, greseala (0..1), cadere (0..1 pe salt), laPunct(k), laCadere(), laSosire(timp) }
+   */
+  kooli(n) {
+    this.ai = { ...n, i: 0, f: 0, pauza: 0.8, pornit: !this.o.asteapta, steag: 0, gata: false };
+    const A = this.P[0];
+    this.rv?.g.position.set(A.cx + 1.4, A.y, A.z);
+  }
+  kooliPas(dt) {
+    const a = this.ai;
+    if (a.gata || !a.pornit || !this.rv) return;
+    const P = this.P;
+    if (a.pauza > 0) {
+      a.pauza -= dt;
+      const A = P[a.i];
+      this.rv.g.position.set(A.cx + (a.i ? 0 : 1.4), A.y + Math.abs(Math.sin(this.timp * 3)) * (a.gandeste ? 0 : 0.08), A.z);
+      return;
+    }
+    a.gandeste = false;
+    const A = P[a.i];
+    const B = P[a.i + 1];
+    if (!B) return;
+    const dist = Math.hypot(B.cx - A.cx, B.z - A.z) || 0.5;
+    a.f += (a.viteza * dt) / dist;
+    // cade în lavă la jumătatea săriturii (doar unde e gol între platforme)
+    const gol = dist > Math.max(A.d, B.d) / 2 + 0.6;
+    if (gol && a.cazut == null) a.cazut = Math.random() < (a.cadere || 0);
+    if (a.cazut && a.f >= 0.55) {
+      a.cazut = null;
+      a.f = 0;
+      a.i = a.steag;
+      a.pauza = 1.2;
+      a.laCadere?.();
+      return;
+    }
+    if (a.f >= 1) {
+      a.f = 0;
+      a.cazut = null;
+      a.i++;
+      const Q = P[a.i];
+      if (Q.tip === 'punct' || Q.tip === 'final') {
+        a.steag = a.i;
+        const [m, M] = a.raspuns;
+        let t = m + Math.random() * (M - m);
+        if (Math.random() < a.greseala) t += 4 + Math.random() * 4; // a greșit: mai primește o întrebare
+        if (Q.tip === 'final') t = Math.min(t, M); // la ultima întrebare
+        a.pauza = t;
+        a.gandeste = true;
+        a.laPunct?.(Q.punct, t);
+        if (Q.tip === 'final') {
+          a.gata = true;
+          setTimeout(() => !this.oprit && a.laSosire?.(this.timp), t * 1000);
+        }
+      } else if (Q.tip === 'trambulina') a.pauza = 0.15;
+      return;
+    }
+    const f = a.f;
+    const inalt = gol ? Math.max(0.9, (B.y - A.y) + 0.9) : 0.25;
+    this.rv.g.position.set(A.cx + (B.cx - A.cx) * f, A.y + (B.y - A.y) * f + Math.sin(Math.PI * f) * inalt, A.z + (B.z - A.z) * f);
   }
 
   cade() {

@@ -72,3 +72,58 @@ test('muzeul: vitrina, bănuții la prima vizită, abțibildul', async () => {
     server.close();
   }
 });
+
+test('sălile noi ale muzeului: conținut complet, fără sedilă, ghid și categorii', () => {
+  const { SALI, exponate } = require('../server/muzeu');
+  const noi = SALI.filter((s) => s.id !== 'dinozauri');
+  for (const s of noi) {
+    const d = require(`../public/js/${s.fisier}`);
+    assert.ok(d.nume && d.icon && d.ghid && d.salut && d.categorii?.length, s.id);
+    const lista = exponate(s.id);
+    assert.ok(lista.length >= 10, `${s.id}: măcar 10 exponate`);
+    assert.equal(new Set(lista.map((x) => x.id)).size, lista.length, `${s.id}: id-uri unice`);
+    assert.ok(lista.filter((x) => x.din_romania).length >= 3, `${s.id}: măcar 3 din România`);
+    const cat = new Set(d.categorii.map((c) => c[0]));
+    for (const x of lista) {
+      assert.ok(x.nume && x.emoji && x.ghicitoare && cat.has(x.categorie), `${s.id}/${x.id}`);
+      assert.ok(x.fapte.length >= 4 && x.intrebari.length >= 6, `${s.id}/${x.id}`);
+      for (const q of x.intrebari) assert.ok(q.gresite.length >= 2 && !q.gresite.includes(q.corect), `${s.id}/${x.id}: ${q.enunt}`);
+    }
+    assert.ok(!/[şţŞŢ]/.test(JSON.stringify(d)), `${s.id}: fără sedilă`);
+  }
+});
+
+test('o sală nouă: exponatul intră în vitrină și abțibildul sălii', async () => {
+  const { SALI, exponate } = require('../server/muzeu');
+  const s = SALI.find((x) => x.id !== 'dinozauri');
+  if (!s) return;
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  let cookie = '';
+  const p = async (method, url, body) => {
+    const res = await fetch(root + '/api/familie' + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+    const set = res.headers.get('set-cookie');
+    if (set) cookie = set.split(';')[0];
+    return { status: res.status, body: await res.json() };
+  };
+  try {
+    await p('POST', '/inscriere', { email: 'sala@ex.ro', password: 'parola123', acord: true });
+    const c = (await p('POST', '/copii', { first_name: 'Ioana', grade: 2, gender: 'F' })).body.copil;
+    const st = (await p('GET', `/copii/${c.id}/muzeu`)).body;
+    const sala = st.sali.find((x) => x.id === s.id);
+    assert.ok(sala && sala.ghid && sala.vazute === 0, 'sala apare în muzeu');
+    const lista = exponate(s.id);
+    let r;
+    const noi = [];
+    for (const x of lista) {
+      r = (await p('POST', `/copii/${c.id}/muzeu/${s.id}/${x.id}`, { corecte: 6, total: 7, sec: 30 })).body;
+      assert.equal(r.nou, true, x.id);
+      noi.push(...(r.abtibilduri_noi || []).map((a) => a.cheie));
+    }
+    assert.equal(r.vazute, lista.length);
+    assert.ok(noi.includes(`muzeu-${s.id}`), `abțibildul sălii ${s.id}: ${noi}`);
+  } finally {
+    server.close();
+  }
+});

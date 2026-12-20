@@ -56,6 +56,9 @@ const CONECTAT_MS = 35000; // fără nicio cerere de atâta timp: prietenul a î
 
 // jocurile clasei care se pot juca online (restul doar singur, cu Kooli sau cu familia)
 const JOCURI = () => require('./games').GAMES.filter((g) => g.acasa?.includes('online')).map((g) => g.id);
+// jocurile aplicației jucate online în doi (aceeași invitație și aceleași evenimente)
+const ALE_APLICATIEI = { traseu: { title: 'Cursa pe traseu', icon: '🏃' }, mina: { title: 'Mina împreună', icon: '⛏️' }, magazin: { title: 'Magazinul în doi', icon: '🏪' } };
+const joculDin = (id) => require('./games').getGame(id) || ALE_APLICATIEI[id] || null;
 
 const CO = () => require('./comunitate');
 const F = () => require('./familie');
@@ -89,7 +92,7 @@ function stare(s, id) {
   const eu = latura(j, s);
   const alt = one('SELECT * FROM students WHERE id = ?', eu === 'left' ? j.b : j.a);
   const elVazut = eu === 'left' ? j.vazut_b : j.vazut_a;
-  const g = require('./games').getGame(j.joc);
+  const g = joculDin(j.joc);
   return {
     id: j.id,
     joc: j.joc,
@@ -111,7 +114,7 @@ function stare(s, id) {
 
 /** s îl invită pe prietenul spreId la jocul `joc`. */
 function invita(s, spreId, joc) {
-  if (!JOCURI().includes(joc)) throw new HttpError(400, 'Jocul ăsta nu se poate juca online.');
+  if (!JOCURI().includes(joc) && !ALE_APLICATIEI[joc]) throw new HttpError(400, 'Jocul ăsta nu se poate juca online.');
   const alt = one('SELECT * FROM students WHERE id = ? AND active = 1', spreId);
   if (!alt || !CO().suntPrieteni(s.id, spreId)) throw new HttpError(400, 'Poți invita doar prietenii.');
   expira();
@@ -148,7 +151,9 @@ function refuza(s, id) {
 /** O mutare (sau orice mesaj al jocului) de la s; ajunge la celălalt telefon. */
 function trimite(s, id, date) {
   const j = alMeu(s, id);
-  if (!['joc', 'gata'].includes(j.stare)) throw new HttpError(409, 'Jocul nu mai e deschis.');
+  // cel care invită poate trimite deja setările jocului (de ex. traseul ales), înainte să accepte prietenul
+  const inainte = j.stare === 'invitat' && j.a === s.id;
+  if (!inainte && !['joc', 'gata'].includes(j.stare)) throw new HttpError(409, 'Jocul nu mai e deschis.');
   const text = JSON.stringify(date ?? null);
   if (text.length > MAX_OCTETI) throw new HttpError(413, 'Mesaj prea mare.');
   const n = (one('SELECT MAX(n) AS n FROM jocuri_online_ev WHERE joc_id = ?', id).n || 0) + 1;

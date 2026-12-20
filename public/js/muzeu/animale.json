@@ -1,0 +1,393 @@
+{
+  "id": "animale",
+  "nume": "Animalele lumii",
+  "icon": "🐾",
+  "ghid": "frunzi",
+  "salut": "Bine ai venit printre animalele lumii! Hai să le cunoaștem pe rând, de la zimbrii din pădurile noastre până la balenele din ocean.",
+  "categorii": [
+    ["mamifer", "🐻 Mamifere"],
+    ["pasare", "🐦 Păsări"],
+    ["apa", "🐟 Din apă"],
+    ["reptila-amfibian", "🦎 Reptile"],
+    ["insecta", "🐞 Insecte"]
+  ],
+  "exponate": [
+    {
+      "id": "zimbrul",
+      "nume": "Zimbrul",
+      "emoji": "🦬",
+      "categorie": "mamifer",
+      "din_romania": true,
+      "sunet": "mormăie încet",
+      "date": [
+        ["📏 Mărime", "Cam 1,8 m la umăr, până la 900 kg"],
+        ["🍽️ Ce mănâncă", "Iarbă, frunze, lăstari, scoarță"],
+        ["🏞️ Unde trăiește", "Păduri din Europa, și în România"],
+        ["⏳ Cât trăiește", "Cam 20 de ani"]
+      ],
+      "fapte": [
+        "Zimbrul este cel mai mare animal sălbatic de uscat din Europa.",
+        "Un mascul poate cântări până la 900 de kilograme, aproape cât o mașină mică.",
+        "Zimbrul este rudă cu bizonul din America și cu vaca de la fermă.",
+        "Acum o sută de ani, zimbrii aproape dispăruseră din păduri.",
+        "Au fost salvați de oameni, din câțiva zimbri crescuți în grădini zoologice.",
+        "Din 2012, zimbrii trăiesc din nou liberi în pădurile de la Vânători-Neamț."
+      ],
+      "ghicitoare": "Sunt mare și greu și am coarne scurte. Mănânc iarbă și scoarță în pădurile de la Vânători-Neamț. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce mănâncă zimbrul?", "corect": "Iarbă, frunze și scoarță", "gresite": ["Pești, raci și scoici", "Insecte, viermi și melci", "Miere, nuci și ouă"], "explicatie": "Zimbrul mănâncă doar plante: iarbă, frunze, lăstari și scoarță." },
+        { "enunt": "Care este cel mai mare animal sălbatic de uscat din Europa?", "corect": "Zimbrul", "gresite": ["Ursul brun", "Cerbul", "Lupul"], "explicatie": "Zimbrul este cel mai mare animal sălbatic de uscat din Europa." },
+        { "enunt": "Cât poate cântări un zimbru mascul?", "corect": "Până la 900 de kilograme", "gresite": ["Până la 90 de kilograme", "Până la 9 kilograme", "Până la 90 de tone"], "explicatie": "Un zimbru mascul poate cântări până la 900 de kilograme, aproape cât o mașină mică." },
+        { "enunt": "Cu ce animal din America este rudă zimbrul?", "corect": "Cu bizonul", "gresite": ["Cu jaguarul", "Cu lama", "Cu ratonul"], "explicatie": "Zimbrul este rudă cu bizonul din America și cu vaca de la fermă." },
+        { "enunt": "Cât trăiește cam un zimbru?", "corect": "Cam 20 de ani", "gresite": ["Cam 2 ani", "Cam 200 de ani", "Cam 6 luni"], "explicatie": "Un zimbru trăiește cam 20 de ani." },
+        { "enunt": "Din ce an trăiesc din nou zimbri liberi la Vânători-Neamț?", "corect": "Din 2012", "gresite": ["Din 1912", "Din 1812", "Din 1712"], "explicatie": "Din 2012, zimbrii trăiesc din nou liberi în pădurile de la Vânători-Neamț.", "greu": true },
+        { "enunt": "Cum au fost salvați zimbrii, când aproape dispăruseră?", "corect": "Din zimbri din grădini zoologice", "gresite": ["Din zimbri aduși din Australia", "Din ouă găsite în peșteri", "Din zimbri aduși de pe insule"], "explicatie": "Oamenii i-au salvat din câțiva zimbri crescuți în grădini zoologice.", "greu": true }
+      ]
+    },
+    {
+      "id": "ursul-brun",
+      "nume": "Ursul brun",
+      "emoji": "🐻",
+      "categorie": "mamifer",
+      "din_romania": true,
+      "sunet": "mormăie",
+      "date": [
+        ["📏 Mărime", "Cam 300 kg, peste 2 m ridicat în două picioare"],
+        ["🍽️ Ce mănâncă", "Fructe de pădure, rădăcini, insecte, miere"],
+        ["🏞️ Unde trăiește", "Pădurile din Carpați și din alte țări"],
+        ["⏳ Cât trăiește", "Cam 20–30 de ani"]
+      ],
+      "fapte": [
+        "România are cei mai mulți urși bruni din Europa, după Rusia.",
+        "Un urs mascul din Carpați poate cântări cam 300 de kilograme, cât patru oameni mari.",
+        "Ursul mănâncă de toate: fructe de pădure, rădăcini, insecte, miere și uneori carne.",
+        "Iarna, ursul doarme mult într-un bârlog și nu mănâncă deloc.",
+        "Puii se nasc iarna, în bârlog, și stau cu mama lor cam doi ani.",
+        "Regulă bună: la munte nu lăsa mâncare afară și nu te apropia niciodată de un urs."
+      ],
+      "ghicitoare": "Am blană maro și labe mari. Iarna dorm într-un bârlog, iar vara caut fructe de pădure și miere. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Unde doarme ursul iarna?", "corect": "Într-un bârlog", "gresite": ["Într-un cuib", "Într-un stup", "Într-un lac"], "explicatie": "Iarna, ursul doarme mult într-un bârlog." },
+        { "enunt": "Ce mănâncă ursul brun?", "corect": "Fructe, insecte și miere", "gresite": ["Doar iarbă și fân", "Doar pești de mare", "Doar semințe de brad"], "explicatie": "Ursul mănâncă de toate: fructe de pădure, rădăcini, insecte, miere și uneori carne." },
+        { "enunt": "Ce țară din Europa are cei mai mulți urși bruni, după Rusia?", "corect": "România", "gresite": ["Franța", "Italia", "Anglia"], "explicatie": "România are cei mai mulți urși bruni din Europa, după Rusia." },
+        { "enunt": "Ce e bine să faci la munte, unde trăiesc urși?", "corect": "Nu las mâncare afară", "gresite": ["Las mâncare pentru urși", "Mă apropii de urși", "Strig urșii să vină"], "explicatie": "La munte nu lăsăm mâncare afară și nu ne apropiem niciodată de un urs." },
+        { "enunt": "Cât timp stau puii de urs cu mama lor?", "corect": "Cam doi ani", "gresite": ["Cam o zi", "Cam o săptămână", "Cam douăzeci de ani"], "explicatie": "Puii de urs stau cu mama lor cam doi ani." },
+        { "enunt": "Cât poate cântări un urs mascul din Carpați?", "corect": "Cam 300 de kilograme", "gresite": ["Cam 30 de kilograme", "Cam 3 kilograme", "Cam 3000 de kilograme"], "explicatie": "Un urs mascul din Carpați poate cântări cam 300 de kilograme, cât patru oameni mari.", "greu": true },
+        { "enunt": "Ce face ursul în bârlog, toată iarna?", "corect": "Doarme și nu mănâncă", "gresite": ["Vânează și înoată", "Strânge miere în faguri", "Își clădește un cuib"], "explicatie": "Iarna, ursul doarme mult în bârlog și nu mănâncă deloc.", "greu": true }
+      ]
+    },
+    {
+      "id": "lupul",
+      "nume": "Lupul",
+      "emoji": "🐺",
+      "categorie": "mamifer",
+      "din_romania": true,
+      "sunet": "urlă",
+      "date": [
+        ["📏 Mărime", "Cam cât un câine ciobănesc mare, 30–50 kg"],
+        ["🍽️ Ce mănâncă", "Cerbi, căprioare, mistreți, animale mici"],
+        ["🏞️ Unde trăiește", "Păduri și munți, și în Carpați"],
+        ["⏳ Cât trăiește", "Până la cam 13 ani în natură"]
+      ],
+      "fapte": [
+        "Lupii trăiesc în familii numite haite: părinții și puii lor.",
+        "Lupul urlă ca să-și cheme familia și să le arate altor lupi că locul e ocupat.",
+        "Câinii noștri se trag din lupi îmblânziți de oameni demult.",
+        "România are unii dintre cei mai mulți lupi din Europa.",
+        "Lupii vânează împreună animale mari, ca cerbii și mistreții.",
+        "Puii se nasc primăvara, într-o vizuină, de obicei câte 4–6 odată."
+      ],
+      "ghicitoare": "Seamăn cu un câine mare și trăiesc cu familia mea în haită. Uneori, noaptea, urlu ca să-i chem pe ceilalți. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Cum se numește familia lupilor?", "corect": "Haită", "gresite": ["Turmă", "Stol", "Roi"], "explicatie": "Lupii trăiesc în familii numite haite." },
+        { "enunt": "Ce animal de casă se trage din lup?", "corect": "Câinele", "gresite": ["Pisica", "Calul", "Iepurele"], "explicatie": "Câinii noștri se trag din lupi îmblânziți de oameni demult." },
+        { "enunt": "Ce sunet scoate lupul ca să-și cheme familia?", "corect": "Urlă", "gresite": ["Mieunează", "Necheză", "Cotcodăcește"], "explicatie": "Lupul urlă ca să-și cheme familia." },
+        { "enunt": "Unde se nasc puii de lup?", "corect": "Într-o vizuină", "gresite": ["Într-un cuib", "Într-un stup", "Într-un lac"], "explicatie": "Puii de lup se nasc primăvara, într-o vizuină." },
+        { "enunt": "Cum vânează lupii animalele mari?", "corect": "Împreună, în haită", "gresite": ["Singuri, din copaci", "Zburând pe deasupra", "Înotând pe sub apă"], "explicatie": "Lupii vânează împreună animale mari, ca cerbii și mistreții." },
+        { "enunt": "Câți pui se nasc de obicei odată?", "corect": "Cam 4–6 pui", "gresite": ["Un singur pui", "Cam 20 de pui", "Cam 100 de pui"], "explicatie": "Puii de lup se nasc de obicei câte 4–6 odată.", "greu": true },
+        { "enunt": "De ce urlă lupii?", "corect": "Să-și cheme familia", "gresite": ["Pentru că le e frig", "Ca să adoarmă mai ușor", "Ca să prindă pești"], "explicatie": "Lupul urlă ca să-și cheme familia și să arate altor lupi că locul e ocupat.", "greu": true }
+      ]
+    },
+    {
+      "id": "elefantul-african",
+      "nume": "Elefantul african",
+      "emoji": "🐘",
+      "categorie": "mamifer",
+      "sunet": "trâmbițează",
+      "date": [
+        ["📏 Mărime", "Peste 3 m înălțime, cam 6 tone"],
+        ["🍽️ Ce mănâncă", "Iarbă, frunze, scoarță, fructe: cam 150 kg pe zi"],
+        ["🏞️ Unde trăiește", "Savanele și pădurile Africii"],
+        ["⏳ Cât trăiește", "Cam 60–70 de ani"]
+      ],
+      "fapte": [
+        "Elefantul african este cel mai mare animal de uscat de pe Pământ.",
+        "Un mascul poate cântări cam 6 tone, cât cinci mașini mici.",
+        "Trompa este nasul și buza de sus unite: cu ea respiră, miroase, apucă hrana și trage apă.",
+        "Fildeșii sunt de fapt doi dinți foarte lungi.",
+        "Urechile mari îl ajută să se răcorească atunci când flutură din ele.",
+        "Puiul crește în burta mamei aproape doi ani, apoi trăiește în turmă, condusă de o femelă bătrână."
+      ],
+      "ghicitoare": "Sunt cel mai mare animal de uscat. Am urechi uriașe și un nas lung cu care apuc mâncarea. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce este trompa elefantului?", "corect": "Nasul și buza de sus", "gresite": ["Coada și un picior", "Un corn foarte lung", "Limba lui cea lungă"], "explicatie": "Trompa este nasul și buza de sus, unite." },
+        { "enunt": "Ce sunt fildeșii elefantului?", "corect": "Doi dinți foarte lungi", "gresite": ["Două coarne pe cap", "Două gheare mari", "Două oase din nas"], "explicatie": "Fildeșii sunt de fapt doi dinți foarte lungi." },
+        { "enunt": "La ce îi folosesc urechile mari, când flutură din ele?", "corect": "Să se răcorească", "gresite": ["Să zboare", "Să înoate", "Să se încălzească"], "explicatie": "Urechile mari îl ajută pe elefant să se răcorească atunci când flutură din ele." },
+        { "enunt": "Cine conduce turma de elefanți?", "corect": "O femelă bătrână", "gresite": ["Cel mai mic pui", "Un mascul tânăr", "O pasăre isteață"], "explicatie": "Turma de elefanți este condusă de o femelă bătrână." },
+        { "enunt": "Care este cel mai mare animal de uscat de pe Pământ?", "corect": "Elefantul african", "gresite": ["Girafa", "Zimbrul", "Rinocerul"], "explicatie": "Elefantul african este cel mai mare animal de uscat de pe Pământ." },
+        { "enunt": "Cât timp crește puiul de elefant în burta mamei?", "corect": "Aproape doi ani", "gresite": ["Aproape două zile", "Aproape două săptămâni", "Aproape două luni"], "explicatie": "Puiul de elefant crește în burta mamei aproape doi ani.", "greu": true },
+        { "enunt": "Câtă mâncare poate mânca un elefant într-o zi?", "corect": "Cam 150 de kilograme", "gresite": ["Cam 15 grame", "Cam 1 kilogram", "Cam 15 tone"], "explicatie": "Un elefant poate mânca cam 150 de kilograme de plante pe zi.", "greu": true }
+      ]
+    },
+    {
+      "id": "pelicanul-comun",
+      "nume": "Pelicanul comun",
+      "emoji": "🐦",
+      "categorie": "pasare",
+      "din_romania": true,
+      "sunet": "e mai mult tăcut",
+      "date": [
+        ["📏 Mărime", "Aripi de aproape 3 m, cam 10 kg"],
+        ["🍽️ Ce mănâncă", "Pește, cam un kilogram pe zi"],
+        ["🏞️ Unde trăiește", "Vara în Delta Dunării, iarna în Africa"],
+        ["🛡️ Ocrotit", "Da, de lege, în România"]
+      ],
+      "fapte": [
+        "În Delta Dunării se află cea mai mare colonie de pelicani comuni din Europa.",
+        "Aripile lui deschise măsoară aproape 3 metri, mai mult decât lungimea unui pat.",
+        "Sub cioc are o pungă mare de piele, cu care prinde peștii ca într-o plasă.",
+        "Pelicanii pescuiesc în grup: se așază în semicerc și împing peștii spre apa mică.",
+        "Primăvara vine în Deltă, iar toamna zboară spre Africa, unde e mai cald.",
+        "Pelicanul este ocrotit de lege în România."
+      ],
+      "ghicitoare": "Sunt o pasăre albă și mare. Sub cioc am o pungă în care prind pești. Vara stau în Delta Dunării. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce mănâncă pelicanul?", "corect": "Pește", "gresite": ["Iarbă", "Nuci", "Semințe"], "explicatie": "Pelicanul mănâncă pește, cam un kilogram pe zi." },
+        { "enunt": "Ce are pelicanul sub cioc?", "corect": "O pungă mare de piele", "gresite": ["O barbă de pene negre", "Un corn mic și ascuțit", "O creastă roșie de piele"], "explicatie": "Sub cioc, pelicanul are o pungă mare de piele, ca o plasă de pescuit." },
+        { "enunt": "Unde este cea mai mare colonie de pelicani comuni din Europa?", "corect": "În Delta Dunării", "gresite": ["În Munții Alpi", "În deșertul Sahara", "Pe vârful Omu"], "explicatie": "Cea mai mare colonie de pelicani comuni din Europa este în Delta Dunării." },
+        { "enunt": "Unde zboară pelicanul toamna?", "corect": "În Africa", "gresite": ["În Antarctica", "În Groenlanda", "În Siberia"], "explicatie": "Toamna, pelicanul zboară spre Africa, unde e mai cald." },
+        { "enunt": "Cum pescuiesc pelicanii?", "corect": "În grup, în semicerc", "gresite": ["Singuri, din zbor", "Noaptea, în peșteri", "Sub gheață, pe fund"], "explicatie": "Pelicanii se așază în semicerc și împing peștii spre apa mică." },
+        { "enunt": "Cât măsoară aripile deschise ale pelicanului?", "corect": "Aproape 3 metri", "gresite": ["Aproape 30 de centimetri", "Aproape 30 de metri", "Aproape 3 centimetri"], "explicatie": "Aripile deschise ale pelicanului măsoară aproape 3 metri.", "greu": true },
+        { "enunt": "Cât pește mănâncă un pelican într-o zi?", "corect": "Cam un kilogram", "gresite": ["Cam un gram", "Cam o tonă", "Cam o sută de kilograme"], "explicatie": "Un pelican mănâncă cam un kilogram de pește pe zi.", "greu": true }
+      ]
+    },
+    {
+      "id": "barza-alba",
+      "nume": "Barza albă",
+      "emoji": "🪺",
+      "categorie": "pasare",
+      "din_romania": true,
+      "sunet": "clămpăne din cioc",
+      "date": [
+        ["📏 Mărime", "Înaltă cam de 1 m, aripi de aproape 2 m"],
+        ["🍽️ Ce mănâncă", "Broaște, lăcuste, râme, șoareci"],
+        ["🏞️ Unde trăiește", "Vara în satele României, iarna în Africa"]
+      ],
+      "fapte": [
+        "Barza albă are pene albe, vârful aripilor negru, iar ciocul și picioarele roșii.",
+        "Își face cuibul mare din crengi, pe stâlpi sau pe acoperișuri, și se întoarce adesea la el an după an.",
+        "Berzele adulte aproape nu au voce, așa că vorbesc între ele clămpănind din cioc.",
+        "Toamna, berzele zboară până în Africa, la mii de kilometri, și se întorc primăvara.",
+        "Mănâncă broaște, lăcuste, râme și șoareci, pe care îi prinde pe câmp și în bălți.",
+        "La sat, mulți oameni cred că o barză cu cuib pe casă aduce noroc."
+      ],
+      "ghicitoare": "Am picioare lungi și roșii și pene albe cu negru. Îmi fac cuibul pe stâlpi, iar toamna zbor în Africa. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce culoare au ciocul și picioarele berzei albe?", "corect": "Roșie", "gresite": ["Albastră", "Verde", "Neagră"], "explicatie": "Barza albă are ciocul și picioarele roșii." },
+        { "enunt": "Unde își face barza cuibul?", "corect": "Pe stâlpi și acoperișuri", "gresite": ["În găuri, sub pământ", "Pe fundul unui lac", "În tufe de mure"], "explicatie": "Barza își face cuibul din crengi, pe stâlpi sau pe acoperișuri." },
+        { "enunt": "Cum vorbesc berzele adulte între ele?", "corect": "Clămpănesc din cioc", "gresite": ["Cântă ca privighetoarea", "Latră ca un câine", "Fluieră ca mierla"], "explicatie": "Berzele adulte aproape nu au voce, așa că clămpăne din cioc." },
+        { "enunt": "Unde zboară berzele toamna?", "corect": "În Africa", "gresite": ["La Polul Nord", "În Groenlanda", "În Antarctica"], "explicatie": "Toamna, berzele zboară până în Africa și se întorc primăvara." },
+        { "enunt": "Ce mănâncă barza?", "corect": "Broaște și lăcuste", "gresite": ["Nuci și ghinde", "Iarbă și fân", "Miere și nectar"], "explicatie": "Barza mănâncă broaște, lăcuste, râme și șoareci." },
+        { "enunt": "Ce cred mulți oameni de la sat despre barza cu cuib pe casă?", "corect": "Că aduce noroc", "gresite": ["Că aduce grindină", "Că aduce zăpadă", "Că aduce furtună"], "explicatie": "La sat, mulți oameni cred că o barză cu cuib pe casă aduce noroc.", "greu": true },
+        { "enunt": "De ce clămpăne barza din cioc?", "corect": "Pentru că aproape nu are voce", "gresite": ["Pentru că îi e foarte frig", "Pentru că vrea să spargă nuci", "Pentru că îi e foarte sete"], "explicatie": "Berzele adulte aproape nu au voce, așa că vorbesc clămpănind din cioc.", "greu": true }
+      ]
+    },
+    {
+      "id": "pinguinul-imperial",
+      "nume": "Pinguinul imperial",
+      "emoji": "🐧",
+      "categorie": "pasare",
+      "sunet": "cheamă cu strigăte",
+      "date": [
+        ["📏 Mărime", "Cam 1,1 m înălțime, 20–40 kg"],
+        ["🍽️ Ce mănâncă", "Pești, krill, calmari"],
+        ["🏞️ Unde trăiește", "Antarctica, pe gheață și în mare"],
+        ["⏳ Cât trăiește", "Cam 20 de ani"]
+      ],
+      "fapte": [
+        "Pinguinul imperial este cel mai mare pinguin: e înalt cam cât un copil de 7 ani.",
+        "Trăiește doar în Antarctica, unde iarna pot fi și minus 40 de grade.",
+        "Nu poate zbura, dar înoată foarte bine și se scufundă mai adânc de 500 de metri.",
+        "Iarna, tatăl ține oul pe labe, sub o cută caldă a burții, cam două luni.",
+        "Ca să le fie cald, pinguinii stau strânși unii în alții și își schimbă locul pe rând.",
+        "Fiecare pinguin are vocea lui, după care puiul își recunoaște părinții."
+      ],
+      "ghicitoare": "Nu pot zbura, dar înot foarte bine prin apa rece. Tatăl meu m-a ținut pe labe când eram doar un ou. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Unde trăiește pinguinul imperial?", "corect": "În Antarctica", "gresite": ["În Africa", "În Delta Dunării", "În Munții Carpați"], "explicatie": "Pinguinul imperial trăiește doar în Antarctica." },
+        { "enunt": "Poate zbura pinguinul imperial?", "corect": "Nu, dar înoată foarte bine", "gresite": ["Da, zboară foarte sus", "Da, dar doar noaptea", "Nu, și nici nu înoată"], "explicatie": "Pinguinul imperial nu poate zbura, dar înoată foarte bine." },
+        { "enunt": "Cine ține oul pe labe, iarna?", "corect": "Tatăl", "gresite": ["Mama", "Bunicul", "Sora"], "explicatie": "Iarna, tatăl ține oul pe labe, sub o cută caldă a burții." },
+        { "enunt": "Cum se încălzesc pinguinii pe frig?", "corect": "Stau strânși unii în alții", "gresite": ["Aprind un foc mic", "Se ascund în copaci", "Zboară spre soare"], "explicatie": "Pinguinii stau strânși unii în alții și își schimbă locul pe rând." },
+        { "enunt": "Cât de înalt este pinguinul imperial?", "corect": "Cam cât un copil de 7 ani", "gresite": ["Cam cât o furnică", "Cam cât o girafă", "Cam cât o casă"], "explicatie": "Pinguinul imperial e înalt cam cât un copil de 7 ani." },
+        { "enunt": "După ce își recunoaște puiul părinții?", "corect": "După voce", "gresite": ["După culoarea penelor", "După lungimea ciocului", "După mărimea labelor"], "explicatie": "Fiecare pinguin are vocea lui, după care puiul își recunoaște părinții.", "greu": true },
+        { "enunt": "Cât de adânc se poate scufunda pinguinul imperial?", "corect": "Peste 500 de metri", "gresite": ["Cam 5 metri", "Cam 50 de centimetri", "Cam 5 centimetri"], "explicatie": "Pinguinul imperial se poate scufunda mai adânc de 500 de metri.", "greu": true }
+      ]
+    },
+    {
+      "id": "balena-albastra",
+      "nume": "Balena albastră",
+      "emoji": "🐋",
+      "categorie": "apa",
+      "sunet": "cântă grav",
+      "date": [
+        ["📏 Mărime", "Până la cam 30 m și cam 150 de tone"],
+        ["🍽️ Ce mănâncă", "Krill: animăluțe mici ca niște creveți"],
+        ["🏞️ Unde trăiește", "În oceanele lumii"],
+        ["⏳ Cât trăiește", "Cam 80–90 de ani"]
+      ],
+      "fapte": [
+        "Balena albastră este cel mai mare animal care trăiește azi pe Pământ.",
+        "Poate ajunge cam la 30 de metri, cât două autobuze și jumătate puse cap la cap.",
+        "Nu este pește, ci mamifer: respiră aer și își hrănește puiul cu lapte.",
+        "Nu are dinți; în gură are fanoane, ca un pieptene uriaș care strecoară apa.",
+        "Mănâncă mai ales krill, niște animăluțe mici ca creveții, câteva tone într-o zi.",
+        "Cântecele ei sunt foarte joase și puternice și se aud departe prin apă."
+      ],
+      "ghicitoare": "Sunt cel mai mare animal de azi și trăiesc în ocean. Nu sunt pește: respir aer și îmi hrănesc puiul cu lapte. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce fel de animal este balena albastră?", "corect": "Un mamifer", "gresite": ["Un pește", "O pasăre", "O reptilă"], "explicatie": "Balena albastră este mamifer: respiră aer și își hrănește puiul cu lapte." },
+        { "enunt": "Ce mănâncă balena albastră?", "corect": "Krill, ca niște creveți mici", "gresite": ["Doar alge de pe fund", "Doar foci și pinguini", "Doar nisip și scoici"], "explicatie": "Balena albastră mănâncă mai ales krill, niște animăluțe mici ca creveții." },
+        { "enunt": "Cât de lungă poate fi balena albastră?", "corect": "Cam 30 de metri", "gresite": ["Cam 3 metri", "Cam 300 de metri", "Cam 1 metru"], "explicatie": "Balena albastră poate ajunge cam la 30 de metri lungime." },
+        { "enunt": "Cu ce strecoară balena apa, fiindcă nu are dinți?", "corect": "Cu fanoanele din gură", "gresite": ["Cu solzii de pe spate", "Cu coada ei lată", "Cu ochii ei mici"], "explicatie": "În gură, balena are fanoane, ca un pieptene uriaș care strecoară apa." },
+        { "enunt": "Cu ce își hrănește balena albastră puiul?", "corect": "Cu lapte", "gresite": ["Cu alge", "Cu nisip", "Cu pietricele"], "explicatie": "Balena albastră este mamifer și își hrănește puiul cu lapte." },
+        { "enunt": "Câte autobuze puse cap la cap sunt cam cât o balenă albastră?", "corect": "Două și jumătate", "gresite": ["Unul singur", "Cincizeci", "O sută"], "explicatie": "O balenă albastră de 30 de metri e cam cât două autobuze și jumătate.", "greu": true },
+        { "enunt": "Cât poate cântări o balenă albastră mare?", "corect": "Cam 150 de tone", "gresite": ["Cam 15 kilograme", "Cam o tonă", "Cam 15.000 de tone"], "explicatie": "O balenă albastră mare poate cântări cam 150 de tone.", "greu": true }
+      ]
+    },
+    {
+      "id": "morunul",
+      "nume": "Morunul",
+      "emoji": "🐟",
+      "categorie": "apa",
+      "din_romania": true,
+      "sunet": "e tăcut",
+      "date": [
+        ["📏 Mărime", "Mult mai lung decât un om mare"],
+        ["🍽️ Ce mănâncă", "Mai ales pești"],
+        ["🏞️ Unde trăiește", "Marea Neagră și Dunărea"],
+        ["⏳ Cât trăiește", "Poate trăi peste 100 de ani"]
+      ],
+      "fapte": [
+        "Morunul este cel mai mare pește care înoată în Dunăre.",
+        "Trăiește în Marea Neagră și urcă pe Dunăre ca să-și depună icrele.",
+        "Demult s-au găsit moruni mai grei de o tonă, cât o mașină.",
+        "Morunul face parte din sturioni, pești care trăiesc încă de pe vremea dinozaurilor.",
+        "Pe corp nu are solzi obișnuiți, ci șiruri de plăci tari, ca niște scuturi.",
+        "Este foarte rar, așa că în România pescuitul sturionilor este interzis."
+      ],
+      "ghicitoare": "Sunt un pește uriaș, dintr-o familie foarte veche. Trăiesc în Marea Neagră și urc pe Dunăre ca să-mi depun icrele. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Care este cel mai mare pește din Dunăre?", "corect": "Morunul", "gresite": ["Crapul", "Știuca", "Bibanul"], "explicatie": "Morunul este cel mai mare pește care înoată în Dunăre." },
+        { "enunt": "Unde trăiește morunul?", "corect": "În Marea Neagră și Dunăre", "gresite": ["În Oceanul Pacific", "În lacurile de munte", "În Marea Mediterană"], "explicatie": "Morunul trăiește în Marea Neagră și urcă pe Dunăre." },
+        { "enunt": "De ce urcă morunul pe Dunăre?", "corect": "Ca să-și depună icrele", "gresite": ["Ca să stea la soare", "Ca să caute zăpadă", "Ca să doarmă iarna"], "explicatie": "Morunul urcă pe Dunăre ca să-și depună icrele." },
+        { "enunt": "Ce are morunul pe corp, în loc de solzi obișnuiți?", "corect": "Plăci tari, ca niște scuturi", "gresite": ["Pene moi, ca o pasăre", "Blană deasă, ca un urs", "Țepi lungi, ca un arici"], "explicatie": "Morunul are pe corp șiruri de plăci tari, ca niște scuturi." },
+        { "enunt": "Ce mănâncă morunul?", "corect": "Mai ales pești", "gresite": ["Mai ales iarbă", "Mai ales fructe", "Mai ales semințe"], "explicatie": "Morunul mănâncă mai ales pești." },
+        { "enunt": "De când trăiesc sturionii pe Pământ?", "corect": "De pe vremea dinozaurilor", "gresite": ["De acum zece ani", "De pe vremea bunicilor", "De acum o sută de ani"], "explicatie": "Sturionii, familia morunului, trăiesc încă de pe vremea dinozaurilor.", "greu": true },
+        { "enunt": "De ce este interzis pescuitul sturionilor în România?", "corect": "Pentru că sunt foarte rari", "gresite": ["Pentru că sunt otrăvitori", "Pentru că sunt prea mici", "Pentru că sunt prea mulți"], "explicatie": "Morunul este foarte rar, așa că pescuitul sturionilor este interzis.", "greu": true }
+      ]
+    },
+    {
+      "id": "caracatita",
+      "nume": "Caracatița",
+      "emoji": "🐙",
+      "categorie": "apa",
+      "sunet": "nu scoate sunete",
+      "date": [
+        ["📏 Mărime", "Cam 1 m, cu tot cu brațele"],
+        ["🍽️ Ce mănâncă", "Crabi, scoici, pești mici"],
+        ["🏞️ Unde trăiește", "Pe fundul mărilor, printre stânci"],
+        ["⏳ Cât trăiește", "Cam 1–2 ani"]
+      ],
+      "fapte": [
+        "Caracatița are opt brațe, pline de ventuze care se lipesc de pietre.",
+        "Are trei inimi și nu are niciun os.",
+        "Fiindcă nu are oase, se poate strecura prin găuri foarte mici.",
+        "Își poate schimba culoarea în câteva clipe, ca să se ascundă.",
+        "Când se sperie, aruncă un nor de cerneală și fuge.",
+        "E foarte isteață: unele caracatițe au învățat să deschidă borcane cu capac."
+      ],
+      "ghicitoare": "Am opt brațe cu ventuze și trei inimi. Când mă sperii, arunc un nor de cerneală și fug. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Câte brațe are caracatița?", "corect": "Opt", "gresite": ["Patru", "Șase", "Zece"], "explicatie": "Caracatița are opt brațe, pline de ventuze." },
+        { "enunt": "Câte inimi are caracatița?", "corect": "Trei", "gresite": ["Una", "Două", "Cinci"], "explicatie": "Caracatița are trei inimi." },
+        { "enunt": "Ce aruncă caracatița când se sperie?", "corect": "Un nor de cerneală", "gresite": ["Un nor de nisip", "Un jet de apă caldă", "O plasă de fire"], "explicatie": "Când se sperie, caracatița aruncă un nor de cerneală și fuge." },
+        { "enunt": "De ce se poate strecura caracatița prin găuri mici?", "corect": "Pentru că nu are oase", "gresite": ["Pentru că are aripi", "Pentru că e foarte rece", "Pentru că are solzi"], "explicatie": "Caracatița nu are niciun os, așa că se strecoară prin găuri foarte mici." },
+        { "enunt": "Ce mănâncă caracatița?", "corect": "Crabi și scoici", "gresite": ["Iarbă și flori", "Miere și nuci", "Frunze de copac"], "explicatie": "Caracatița mănâncă crabi, scoici și pești mici." },
+        { "enunt": "Cât trăiește de obicei o caracatiță?", "corect": "Cam 1–2 ani", "gresite": ["Cam 50 de ani", "Cam 100 de ani", "Cam 20 de ani"], "explicatie": "Caracatița trăiește puțin, cam 1–2 ani.", "greu": true },
+        { "enunt": "Ce au învățat să facă unele caracatițe istețe?", "corect": "Să deschidă borcane", "gresite": ["Să zboare peste apă", "Să cânte la flaut", "Să sape tuneluri"], "explicatie": "Unele caracatițe au învățat să deschidă borcane cu capac.", "greu": true }
+      ]
+    },
+    {
+      "id": "cameleonul",
+      "nume": "Cameleonul",
+      "emoji": "🦎",
+      "categorie": "reptila-amfibian",
+      "sunet": "e tăcut, uneori sâsâie",
+      "date": [
+        ["📏 Mărime", "De la cât un vârf de deget până la aproape 70 cm"],
+        ["🍽️ Ce mănâncă", "Insecte: greieri, lăcuste, muște"],
+        ["🏞️ Unde trăiește", "Copaci și tufișuri din Africa și Madagascar"]
+      ],
+      "fapte": [
+        "Cameleonul își schimbă culoarea mai ales ca să arate cum se simte sau ca să se încălzească.",
+        "Fiecare ochi se poate mișca singur, așa că vede în două părți deodată.",
+        "Limba lui țâșnește foarte repede și poate fi mai lungă decât corpul.",
+        "Degetele lui sunt lipite ca un clește, iar coada se încolăcește pe crengi.",
+        "Cei mai mulți cameleoni trăiesc în Africa și pe insula Madagascar.",
+        "Cei mai mici cameleoni încap pe vârful unui deget."
+      ],
+      "ghicitoare": "Ochii mei se mișcă fiecare în altă parte. Îmi schimb culoarea, iar limba mea lungă prinde insecte. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce își poate schimba cameleonul?", "corect": "Culoarea pielii", "gresite": ["Numărul de labe", "Lungimea cozii", "Mărimea capului"], "explicatie": "Cameleonul își poate schimba culoarea." },
+        { "enunt": "Ce mănâncă cameleonul?", "corect": "Insecte", "gresite": ["Iarbă", "Pești", "Nuci"], "explicatie": "Cameleonul mănâncă insecte: greieri, lăcuste și muște." },
+        { "enunt": "Cu ce prinde cameleonul insectele?", "corect": "Cu limba lungă", "gresite": ["Cu coada lungă", "Cu ghearele", "Cu aripile"], "explicatie": "Limba cameleonului țâșnește foarte repede și prinde insectele." },
+        { "enunt": "Unde trăiesc cei mai mulți cameleoni?", "corect": "În Africa și Madagascar", "gresite": ["În Antarctica", "În Delta Dunării", "În Munții Carpați"], "explicatie": "Cei mai mulți cameleoni trăiesc în Africa și pe insula Madagascar." },
+        { "enunt": "Ce face cameleonul cu coada?", "corect": "O încolăcește pe crengi", "gresite": ["Înoată cu ea", "Sapă gropi cu ea", "Zboară cu ea"], "explicatie": "Coada cameleonului se încolăcește pe crengi, ca să nu cadă." },
+        { "enunt": "De ce își schimbă cameleonul culoarea, mai ales?", "corect": "Ca să arate cum se simte", "gresite": ["Ca să poată zbura", "Ca să crească mai mare", "Ca să vadă noaptea"], "explicatie": "Cameleonul își schimbă culoarea mai ales ca să arate cum se simte sau ca să se încălzească.", "greu": true },
+        { "enunt": "Ce au special ochii cameleonului?", "corect": "Se mișcă fiecare singur", "gresite": ["Sunt mereu închiși", "Văd doar noaptea", "Sunt pe spate"], "explicatie": "Fiecare ochi al cameleonului se mișcă singur, așa că vede în două părți deodată.", "greu": true }
+      ]
+    },
+    {
+      "id": "albina-melifera",
+      "nume": "Albina meliferă",
+      "emoji": "🐝",
+      "categorie": "insecta",
+      "sunet": "bâzâie",
+      "date": [
+        ["📏 Mărime", "Cam 1,5 cm, cât o unghie"],
+        ["🍽️ Ce mănâncă", "Nectar și polen de flori"],
+        ["🏞️ Unde trăiește", "În stupi și scorburi, aproape peste tot"],
+        ["👀 Ochi", "Cinci: doi mari și trei mici"],
+        ["⏳ Cât trăiește", "Vara, câteva săptămâni; matca, câțiva ani"]
+      ],
+      "fapte": [
+        "Albinele trăiesc în stupi, zeci de mii împreună, cu o singură regină, numită matcă.",
+        "Din nectarul florilor fac miere, iar din ceară construiesc faguri cu căsuțe cu șase laturi.",
+        "Când zboară din floare în floare, duc polenul și ajută plantele să facă fructe.",
+        "O albină care a găsit flori le arată celorlalte drumul printr-un dans.",
+        "Bate din aripi de peste 200 de ori pe secundă, de aceea auzim bâzâitul.",
+        "Regulă bună: dacă o albină zboară pe lângă tine, stai liniștit și nu da din mâini."
+      ],
+      "ghicitoare": "Zbor din floare în floare și bâzâi. Din nectar fac miere dulce, în stup, cu surorile mele. Cine sunt eu?",
+      "intrebari": [
+        { "enunt": "Ce fac albinele din nectarul florilor?", "corect": "Miere", "gresite": ["Lapte", "Suc", "Ulei"], "explicatie": "Din nectarul florilor, albinele fac miere." },
+        { "enunt": "Câte laturi are o căsuță din fagure?", "corect": "Șase", "gresite": ["Trei", "Patru", "Opt"], "explicatie": "Căsuțele din fagure au câte șase laturi." },
+        { "enunt": "Cum se numește regina stupului?", "corect": "Matcă", "gresite": ["Trântor", "Lucrătoare", "Fagure"], "explicatie": "Regina stupului se numește matcă." },
+        { "enunt": "Ce faci dacă o albină zboară pe lângă tine?", "corect": "Stau liniștit", "gresite": ["Dau tare din mâini", "O prind în palmă", "O alung cu un băț"], "explicatie": "Dacă o albină zboară pe lângă tine, stai liniștit și nu da din mâini." },
+        { "enunt": "Cum le arată o albină celorlalte drumul spre flori?", "corect": "Printr-un dans", "gresite": ["Printr-un cântec", "Printr-un desen", "Printr-o hartă"], "explicatie": "Albina care a găsit flori le arată drumul celorlalte printr-un dans." },
+        { "enunt": "Cum ajută albinele plantele?", "corect": "Duc polenul din floare în floare", "gresite": ["Udă florile cu apă rece", "Mănâncă frunzele uscate", "Sapă pământul la rădăcini"], "explicatie": "Albinele duc polenul din floare în floare și ajută plantele să facă fructe.", "greu": true },
+        { "enunt": "De câte ori pe secundă bate albina din aripi?", "corect": "De peste 200 de ori", "gresite": ["Cam de 2 ori", "Cam de 10 ori", "Cam de 20 de ori"], "explicatie": "Albina bate din aripi de peste 200 de ori pe secundă, de aceea bâzâie.", "greu": true }
+      ]
+    }
+  ]
+}
