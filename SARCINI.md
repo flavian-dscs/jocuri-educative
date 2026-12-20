@@ -14,6 +14,10 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 1. [x] Muzeul meu: 7 săli noi (Animalele lumii, Lumea plantelor, Arheologia, Spațiul, Roci și cristale, Satul de demult,
    Invențiile), câte 12 exponate cu fișă, „Știai că…”, întrebări pe vârstă, „Cine sunt eu?” (ghicitori), vitrină, bănuți
    și câte un abțibild pe sală. Ghizi: Frunzi, Clepsi, Globi, Hori, Sclipi. Cel puțin 3 exponate din România pe sală.
+1. [x] „Știai că?”: câte 2 unități noi pe clasă (40 de lecții noi, 140 în total). CP: Puii animalelor, Anotimpurile;
+   I: Mașini și vehicule, Sunete și muzică; II: Animale din România, Apa; III: Hărți, busole și exploratori, Animalele
+   și anotimpurile; IV: Energia și electricitatea, Clima și grija pentru planetă. Vocea lor vine după reînnoirea creditelor.
+1. [x] Emoțiile lui Globi.
 
 **Urmează (ordinea confirmată)**
 2. [ ] Orașul Isteț: joc mare în stil Roblox, cu mașina prin oraș; descoperi orașul răspunzând la întrebări.
@@ -34,7 +38,6 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 - [ ] Vocile lecțiilor fără voce (după reîncărcarea creditelor ElevenLabs, reînnoire 18 ian. 2027).
 - [ ] Muzeul meu, ce mai rămâne: sunetele animalelor (credite de voce), vocea faptelor din sălile noi (credite),
   pozele dinozaurilor de la Nano Banana.
-- [ ] „Știai că?” cu Sclipi: mai multe lecții și curiozități pe vârste.
 - [x] Clepsi refăcut ca băiat (desen nou, cu mustață): poza fixă și emoțiile.
 
 **După toate lecțiile obligatorii**
