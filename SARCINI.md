@@ -79,7 +79,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    - [ ] Etapa 2–4: încă 4 lumi cu „șefi” prietenoși, restul stropitorilor și abilităților, Lada-întrebare,
      costume; joc în doi (co-op); arena „Pictează”.
 3c. [x] Orașul Isteț și Lumea Cuburilor online cu mai mulți prieteni (cerut de Flavian pe 20 decembrie 2026).
-   Decizii: până la 20 de copii; cuburile apar imediat la toți; gazda poate trimite pe cineva acasă; intră doar
+   Decizii: pentru început cel mult 4 copii deodată, cu gazda cu tot (Flavian, 20 decembrie; înainte era 20,
+   se poate ridica la lansare, după ce mărim planul Render); cuburile apar imediat la toți; gazda poate trimite pe cineva acasă; intră doar
    prietenii invitați (aprobați de părinți); fără chat, doar reacții dintr-o listă; cuburile musafirilor rămân pe
    insula gazdei, ca un cadou; planul Render se mărește la lansare (îl face Flavian).
    - [x] Lumea Cuburilor împreună (butonul 👫 Împreună pe insula ta) și Orașul Isteț împreună (👫 în bara orașului),

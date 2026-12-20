@@ -1,5 +1,5 @@
 'use strict';
-// 👫 Jocurile în grup, în direct: până la 20 de copii în aceeași cameră (Lumea Cuburilor și Orașul Isteț).
+// 👫 Jocurile în grup, în direct: până la 4 copii în aceeași cameră (Lumea Cuburilor și Orașul Isteț).
 //  - gazda deschide camera și își invită prietenii (doar prietenii aprobați de părinți); intră doar cei invitați;
 //  - fără chat: doar reacții dintr-o listă fixă; copiii apar cu prenumele, inițiala și avatarul;
 //  - gazda poate trimite pe oricine acasă (nu mai poate intra în camera asta);
@@ -13,7 +13,7 @@ const crypto = require('node:crypto');
 const { one, run } = require('./db');
 const { HttpError } = require('./auth');
 
-const MAX = 20;
+const MAX = 4; // pentru început (Flavian, 20 decembrie 2026); se poate ridica la 20 când mărim planul Render
 const INVITATIE_MS = 10 * 60 * 1000; // o invitație ține 10 minute (cât e camera deschisă)
 const GOALA_MS = 2 * 60 * 1000; // camera fără nimeni se închide
 const GAZDA_PLEACA_MS = 25 * 1000; // gazda are puțin timp să revină (telefonul a pierdut semnalul)
@@ -92,8 +92,9 @@ function invita(s, id, spre) {
     if (c.alungati.has(x)) throw new HttpError(409, 'Ai trimis acasă acest prieten. Poate intra data viitoare.');
   }
   const acum = Date.now();
-  const deschise = [...c.invitati].filter(([x, t]) => acum - t < INVITATIE_MS && !c.membri.has(x)).length;
-  if (c.membri.size + deschise + lista.filter((x) => !c.invitati.has(x)).length > MAX) throw new HttpError(409, `Încap cel mult ${MAX} copii.`);
+  // gazda + cei din cameră + invitațiile încă deschise + cei invitați acum (fiecare o singură dată)
+  const locuri = new Set([c.gazda, ...c.membri.keys(), ...[...c.invitati].filter(([, t]) => acum - t < INVITATIE_MS).map(([x]) => x), ...lista]);
+  if (locuri.size > MAX) throw new HttpError(409, `Încap cel mult ${MAX} copii, cu tine cu tot.`);
   for (const x of lista) c.invitati.set(x, acum);
   c.atins = acum;
   return stareCamera(c, s);
@@ -370,7 +371,9 @@ function ataseaza(server) {
       if (!c || c.inchisa) return refuz(410, 'Gone');
       const invitat = c.invitati.has(s.id) && Date.now() - c.invitati.get(s.id) < INVITATIE_MS;
       if (s.id !== c.gazda && (c.alungati.has(s.id) || (!invitat && !c.membri.has(s.id)))) return refuz(403, 'Forbidden');
-      if (!c.membri.has(s.id) && c.membri.size >= MAX) return refuz(409, 'Conflict');
+      // locul gazdei e păstrat mereu (poate reveni după ce i-a căzut semnalul)
+      const musafiri = [...c.membri.keys()].filter((x) => x !== c.gazda).length;
+      if (s.id !== c.gazda && !c.membri.has(s.id) && musafiri >= MAX - 1) return refuz(409, 'Conflict');
       if (F().ramas(s.id) === 0) return refuz(429, 'Too Many Requests');
       wss.handleUpgrade(req, socket, head, (ws) => {
         ws.on('pong', () => (ws.mort = false));

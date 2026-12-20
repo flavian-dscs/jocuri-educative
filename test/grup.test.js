@@ -76,7 +76,20 @@ test('Lumea Cuburilor împreună: invitații, cuburi verificate, trimis acasă, 
 
     // gazda deschide camera; doar ea invită, doar prietenii
     const cam = (await A.p('POST', `/copii/${ana.id}/grup`, { joc: 'lume' })).body;
-    assert.strictEqual(cam.max, 20);
+    assert.strictEqual(cam.max, 4);
+    // cel mult 4 copii cu gazda cu tot: Ana + 3 invitați; al patrulea invitat nu mai încape
+    const altii = [];
+    for (const n of ['Eva', 'Gelu', 'Ilie', 'Oana']) {
+      const x = (await C.p('POST', '/copii', { first_name: n, grade: 2, gender: 'F' })).body.copil;
+      run("INSERT INTO prietenii (din, spre, stare) VALUES (?, ?, 'prieteni')", ana.id, x.id);
+      altii.push(x);
+    }
+    const plin = await A.p('POST', `/copii/${ana.id}/grup`, { joc: 'oras' });
+    assert.strictEqual((await A.p('POST', `/copii/${ana.id}/grup/${plin.body.id}/invita`, { spre: altii.slice(0, 3).map((x) => x.id) })).status, 200);
+    const prea = await A.p('POST', `/copii/${ana.id}/grup/${plin.body.id}/invita`, { spre: altii[3].id });
+    assert.strictEqual(prea.status, 409);
+    assert.match(prea.body.error, /cel mult 4/);
+    G._camere.delete(plin.body.id); // camera de probă se închide
     assert.strictEqual((await A.p('POST', `/copii/${ana.id}/grup`, { joc: 'lume' })).body.id, cam.id, 'aceeași cameră');
     assert.strictEqual((await A.p('POST', `/copii/${ana.id}/grup`, { joc: 'sah' })).status, 400);
     assert.strictEqual((await A.p('POST', `/copii/${ana.id}/grup/${cam.id}/invita`, { spre: ion.id })).status, 400);
