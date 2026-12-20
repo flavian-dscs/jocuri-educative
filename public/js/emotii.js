@@ -1,0 +1,74 @@
+// Emoțiile animate ale personajelor (Kooli și mascotele materiilor): 7 stări, fiecare un WebP animat
+// în /img/mascote/emotii/<personaj>-<stare>.webp. Ce fișiere există scrie în emotii.json (ca să nu cerem
+// fișiere care lipsesc); unde lipsește o stare, rămâne imaginea obișnuită a personajului.
+import { srcMascota, imgMascota } from './mascote.js';
+
+export const STARI = {
+  salut: 'Bună! (salută și țopăie)',
+  ganditor: 'Gânditor (mâna la bărbie)',
+  fericit: 'Fericit (sare cu brațele sus)',
+  curios: 'Întrebător (capul înclinat, palma deschisă)',
+  bravo: 'Bravo! (aplaudă, degetul mare)',
+  trist: 'Trist (umerii căzuți)',
+  doarme: 'Doarme (Zzz)',
+};
+
+// pozițiile din lecțiile animate → starea animată
+export const DIN_POZA = { saluta: 'salut', gandeste: 'ganditor', bucuros: 'bravo', intreaba: 'curios', fericit: 'fericit', trist: 'trist' };
+
+let lista = null;
+let gata = {};
+/** Încarcă o dată lista stărilor existente: { kooli: ['salut', …], … }. */
+export function incarcaEmotii() {
+  lista ??= fetch('/img/mascote/emotii/emotii.json')
+    .then((r) => (r.ok ? r.json() : {}))
+    .catch(() => ({}))
+    .then((l) => (gata = l && typeof l === 'object' ? l : {}));
+  return lista;
+}
+incarcaEmotii();
+
+// colegul din lecții: Dede la băieți, Ailra la fete (ei au doar stări animate, nu și o imagine fixă)
+export const colegul = (gen) => (gen === 'F' ? 'ailra' : 'dede');
+
+export const areEmotie = (nume, stare) => !!gata[nume]?.includes(stare);
+export const srcEmotie = (nume, stare) => `/img/mascote/emotii/${nume}-${stare}.webp`;
+
+/**
+ * Pune pe <img> starea cerută (sau imaginea obișnuită, dacă starea lipsește ori e null).
+ * Întoarce true dacă s-a pus o animație.
+ */
+export function puneEmotie(img, nume, stare, mare = true) {
+  if (!img) return false;
+  const anim = !!stare && areEmotie(nume, stare);
+  const src = anim ? srcEmotie(nume, stare) : srcMascota(nume, mare);
+  if (!img.src.endsWith(src)) img.src = src;
+  img.classList.toggle('emotie', anim);
+  return anim;
+}
+
+/** Încarcă din timp stările unui personaj (ca schimbarea să fie instantă în lecție). */
+export async function preincarca(nume) {
+  const l = await incarcaEmotii();
+  for (const s of l?.[nume] || []) {
+    const i = new Image();
+    i.src = srcEmotie(nume, s);
+  }
+}
+
+/**
+ * <img> cu personajul în starea cerută: întâi imaginea obișnuită, apoi animația, când știm că există.
+ * Cu `apoi` (ms), animația se oprește după atâta timp și rămâne imaginea obișnuită (de ex. un salut scurt).
+ */
+export function imgEmotie(nume, stare, px, { apoi = 0, cls = '' } = {}) {
+  return arataEmotie(imgMascota(nume, px, cls), nume, stare, { apoi, mare: px > 120 });
+}
+
+/** Pune starea pe un <img> deja făcut (când lista e gata); cu `apoi`, revine la imaginea obișnuită. */
+export function arataEmotie(img, nume, stare, { apoi = 0, mare = true } = {}) {
+  incarcaEmotii().then(() => {
+    if (!puneEmotie(img, nume, stare, mare) || !apoi) return;
+    setTimeout(() => img.src.includes(`-${stare}.webp`) && puneEmotie(img, nume, null, mare), apoi);
+  });
+  return img;
+}

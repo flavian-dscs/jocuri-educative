@@ -4,6 +4,10 @@
 import { h } from './ui.js';
 import * as Kooli from './kooli.js';
 import { imgMascota, NUME_MASCOTA } from './mascote.js';
+import { imgEmotie } from './emotii.js';
+
+// ghidul salută o dată (animat, unde avem desenul), apoi rămâne liniștit
+const imgSalut = (nume) => imgEmotie(nume, 'salut', 76, { apoi: 4500 });
 
 // Ghizii muzeului: Kooli te primește la intrare; fiecare sală are personajul ei (cel al materiei apropiate).
 const GHID_SALA = { dinozauri: 'labo' };
@@ -21,7 +25,7 @@ const SALUT_LABO = 'Eu sunt Labo și îți arăt lumea dinozaurilor! Atinge un d
 
 /** Ghidul care vorbește: mascota, bula cu text și butonul 🔊. `spune(text)` schimbă ce spune. */
 function ghid(c, nume, text, { auto = '' } = {}) {
-  const img = h('div', { class: 'mz-ghid-img' }, imgMascota(nume, 76));
+  const img = h('div', { class: 'mz-ghid-img' }, imgSalut(nume));
   const bula = h('div', { class: 'mz-ghid-bula' });
   let acum = text;
   const asculta = h('button', { class: 'mz-ghid-voce', 'aria-label': 'Ascultă', onclick: () => Kooli.spuneText(acum).catch?.(() => {}) }, '🔊');
@@ -31,7 +35,7 @@ function ghid(c, nume, text, { auto = '' } = {}) {
     bula.textContent = t;
     if (numeNou && numeNou !== nume) {
       nume = numeNou;
-      img.replaceChildren(imgMascota(nume, 76));
+      img.replaceChildren(imgSalut(nume));
       el.querySelector('b').textContent = NUME_MASCOTA[nume] || '';
     }
     bula.classList.remove('nou');

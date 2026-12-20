@@ -4,6 +4,7 @@
 // - o dată pe zi: „Bine ai revenit, Mara!”.
 import { h } from './ui.js';
 import { REPLICI, PROBA_CITIT, pentruVoce } from './kooli-replici.mjs';
+import { arataEmotie } from './emotii.js';
 
 const POZA = '/img/mascote/kooli-512.webp';
 const AUDIO = '/audio/kooli/';
@@ -156,10 +157,12 @@ const AJUTOR = { cine: 'ajutor-cine', acasa: 'ajutor-acasa', atelier: 'ajutor-at
  * Butonul cu Kooli: în colțul de jos al ecranului sau, unde jos sunt butoanele copilului (lecția, pictura),
  * mic, în bara de sus (inBara). Se pune în pagină și dispare odată cu ea.
  */
+let coltImg = null; // Kooli din colț (salută o dată pe zi)
 export function colt(c, ecran, { inBara = false } = {}) {
   stil();
   pentruCopil(c);
   const img = h('img', { src: POZA, alt: 'Kooli' });
+  coltImg = img;
   const btn = h('button', { class: `kooli-colt ${inBara ? 'bara' : ''}`, title: 'Kooli te ajută', 'aria-label': 'Kooli te ajută' }, img);
   vorbitori.add(btn);
   let bula = null;
@@ -277,7 +280,7 @@ const ignoraInchis = (e) => { if (!(e instanceof Inchis)) throw e; };
 function strat(...continut) {
   stil();
   stratInchis = false;
-  const mare = h('div', { class: 'kooli-mare' }, h('img', { src: POZA, alt: 'Kooli' }));
+  const mare = h('div', { class: 'kooli-mare' }, arataEmotie(h('img', { src: POZA, alt: 'Kooli' }), 'kooli', 'salut', { apoi: 5000 }));
   vorbitori.add(mare);
   const spuneEl = h('div', { class: 'spune' });
   const jos = h('div', { class: 'jos' });
@@ -404,6 +407,7 @@ export async function laAcasa(c, repere) {
   localStorage.setItem(cheie, azi());
   const bula = h('div', { class: 'kooli-bula' }, textSalut(c, 'revenit'));
   document.body.append(bula);
+  if (coltImg?.isConnected) arataEmotie(coltImg, 'kooli', 'salut', { apoi: 4500 });
   await spunePeNume(c, 'revenit');
   setTimeout(() => bula.remove(), 2500);
 }

@@ -10,6 +10,7 @@ import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
 import { muzeuEcran } from './muzeu.js';
 import { imgMascota } from './mascote.js';
+import { imgEmotie } from './emotii.js';
 
 const app = document.getElementById('app');
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
@@ -4389,12 +4390,14 @@ function oraRostita(t) {
   const ora = `ora ${ORE_CUVINTE[hh % 12]}`;
   return mm === 0 ? ora : mm === 30 ? `${ora} și jumătate` : mm === 15 ? `${ora} și un sfert` : `${ora} și ${mm} de minute`;
 }
+const kooliDoarme = () => imgEmotie('kooli', 'doarme', 150);
+
 function ecranNoapte(c) {
   const n = c.noapte;
   const ramase = Math.max(0, (n.max_povesti ?? 0) - (n.povesti ?? 0));
   const stele = h('div', { class: 'f-noapte-stele', 'aria-hidden': 'true' }, ...Array.from({ length: 14 }, (_, i) => h('span', { style: { left: `${(i * 37) % 100}%`, top: `${(i * 23) % 22}%`, animationDelay: `${(i % 5) * 0.6}s` } }, i % 3 ? '✦' : '⭐')));
   pagina(h('div', { class: 'f-noapte' }, stele,
-    h('div', { class: 'f-noapte-kooli' }, imgMascota('kooli', 150), h('span', { class: 'zzz' }, 'Z', h('small', {}, 'z'), h('small', {}, 'z'))),
+    h('div', { class: 'f-noapte-kooli' }, kooliDoarme(), h('span', { class: 'zzz' }, 'Z', h('small', {}, 'z'), h('small', {}, 'z'))),
     h('h1', {}, `Noapte bună, ${c.first_name}! 🌙`),
     h('p', {}, `E ora de culcare. Și eu mă duc la somn! Ne vedem mâine dimineață, de la ora ${oraScrisa(n.trezire)}.`),
     ramase > 0
