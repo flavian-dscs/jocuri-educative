@@ -28,6 +28,9 @@ export function incarcaEmotii() {
 }
 incarcaEmotii();
 
+// Kooli are două variante, după vocea aleasă de copil: băiat (kooli) și fată (koolif)
+export const kooliDupaVoce = (voce) => (voce === 'F' ? 'koolif' : 'kooli');
+
 // colegul din lecții: Dede la băieți, Ailra la fete (ei au doar stări animate, nu și o imagine fixă)
 export const colegul = (gen) => (gen === 'F' ? 'ailra' : 'dede');
 

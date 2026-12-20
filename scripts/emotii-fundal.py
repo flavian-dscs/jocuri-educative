@@ -1,0 +1,86 @@
+"""Scoate fundalul alb dintr-o animație (GIF/WebP) și o salvează ca WebP animat, transparent.
+
+    python3 scripts/emotii-fundal.py intrare.gif iesire.webp [latura=320]
+    python3 scripts/emotii-fundal.py --fix poza.jpg public/img/mascote/kooli   → kooli-512.webp și kooli-192.webp
+
+- fundalul = zona albă/gri-deschis legată de marginea imaginii (albul ochilor, închis în personaj, rămâne);
+- umbra de sub picioare devine o umbră ușoară, transparentă;
+- decupăm un pătrat din mijloc (latura = partea mai scurtă), la fel pentru toate stările, ca personajul
+  să nu sară când trece dintr-o stare în alta.
+"""
+import sys
+
+import numpy as np
+from PIL import Image, ImageFilter, ImageSequence
+from scipy import ndimage
+
+
+
+def fara_fundal(rgb):
+    a = rgb.astype(np.int16)
+    mn, mx = a.min(axis=2), a.max(axis=2)
+    lum = a.mean(axis=2)
+    # pixeli „de fundal”: deschiși și fără culoare (aura albastră a lui Kooli are culoare, deci rămâne)
+    deschis = (mn >= 150) & ((mx - mn) <= 24)
+    etichete, _ = ndimage.label(deschis)
+    margine = np.unique(np.concatenate([etichete[0], etichete[-1], etichete[:, 0], etichete[:, -1]]))
+    fundal = np.isin(etichete, margine[margine > 0])
+    # puncte rătăcite (din umbra cu „purici” a GIF-ului): păstrăm doar personajul, adică bucățile mari
+    corp, n = ndimage.label(~fundal)
+    if n > 1:
+        marimi = ndimage.sum(np.ones_like(corp), corp, range(1, n + 1))
+        mici = np.flatnonzero(marimi < marimi.max() * 0.02) + 1
+        fundal |= np.isin(corp, mici) & (lum > 120)
+    alfa = np.full(lum.shape, 255.0)
+    # albul curat dispare; griul umbrei rămâne ca umbră ușoară
+    umbra = np.clip((244 - lum) / (244 - 150), 0, 1) * 0.55
+    alfa[fundal] = umbra[fundal] * 255
+    rez = np.dstack([a, alfa]).astype(np.float32)
+    rez[fundal, :3] = [20, 24, 40]  # umbra e închisă la culoare, nu gri-albă
+    # marginea personajului: pixelii de lângă fundal sunt amestecați cu alb; îi „curățăm” puțin
+    lang = ndimage.binary_dilation(fundal, iterations=1) & ~fundal
+    alb = np.clip((lum - 200) / 55, 0, 1)
+    alfa_m = 255 * (1 - 0.6 * alb)
+    rez[lang, 3] = np.minimum(rez[lang, 3], alfa_m[lang])
+    return Image.fromarray(np.clip(rez, 0, 255).astype(np.uint8), 'RGBA')
+
+
+def imagine_fixa(intrare, baza):
+    """Poza fixă a unui personaj: fără fundal, fără umbră, încadrată strâns în pătrat (ca celelalte mascote)."""
+    img = fara_fundal(np.asarray(Image.open(intrare).convert('RGB').filter(ImageFilter.MedianFilter(3))))
+    a = np.asarray(img).copy()
+    a[a[..., 3] < 200, 3] = np.where(a[a[..., 3] < 200, :3].max(axis=1) < 60, 0, a[a[..., 3] < 200, 3])  # fără umbră
+    img = Image.fromarray(a, 'RGBA')
+    x0, y0, x1, y1 = img.getbbox()
+    l = max(x1 - x0, y1 - y0) + 16
+    patrat = Image.new('RGBA', (l, l))
+    patrat.alpha_composite(img.crop((x0, y0, x1, y1)), ((l - (x1 - x0)) // 2, l - (y1 - y0) - 8))
+    for px in (512, 192):
+        patrat.resize((px, px), Image.LANCZOS).save(f'{baza}-{px}.webp', quality=85, alpha_quality=90, method=6)
+
+
+def animatie(intrare, iesire, latura=320):
+    src = Image.open(intrare)
+    cadre, durate = [], []
+    for c in ImageSequence.Iterator(src):
+        durate.append(c.info.get('duration', 100) or 100)
+        rgba = c.convert('RGBA')
+        w, h = rgba.size
+        l = min(w, h)
+        x, y = (w - l) // 2, h - l
+        # netezim „puricii” GIF-ului (dithering): imaginea iese curată și fișierul mult mai mic
+        rgba = rgba.crop((x, y, x + l, y + l)).filter(ImageFilter.MedianFilter(3))
+        transparent = np.asarray(rgba)[..., 3].min() < 250
+        img = rgba if transparent else fara_fundal(np.asarray(rgba.convert('RGB')))
+        cadre.append(img.resize((latura, latura), Image.LANCZOS))
+
+    # alfa cu pierderi (alpha_quality) face fișierul de ~2-3 ori mai mic, fără diferență la vedere
+    cadre[0].save(iesire, save_all=True, append_images=cadre[1:], duration=durate, loop=0,
+                  quality=68, alpha_quality=50, method=4, lossless=False)
+
+
+if __name__ == '__main__':
+    if sys.argv[1] == '--fix':
+        imagine_fixa(sys.argv[2], sys.argv[3])
+    else:
+        animatie(sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 320)

@@ -14,7 +14,7 @@ import { sunet, confetti } from './sunete.js';
 import { rostire, pronunta, textAfisat, variantaRostita, randRostit, grupeCate5 } from './lectii-animate/comun.mjs';
 import { LISTA, COMPLETE } from './lectii-animate/index.mjs';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
-import { puneEmotie, DIN_POZA, preincarca, areEmotie, srcEmotie, colegul, incarcaEmotii } from './emotii.js';
+import { puneEmotie, DIN_POZA, preincarca, areEmotie, srcEmotie, colegul, incarcaEmotii, kooliDupaVoce } from './emotii.js';
 import { numeMaterie } from './materii-nume.js';
 import { fundalMaterie, FUNDAL_PAJISTE } from './fundaluri-lectii.js';
 import { tastaturaNumere, raspunsNumeric, normalizeaza } from './tastatura-numere.js';
@@ -462,15 +462,17 @@ export async function porneste() {
   let laIntrebare = false;
   let indiciu = null; // la exerciții: () => textul indiciului
   let kooliASpusIndemnul = false;
+  // Kooli băiat sau fată, după vocea aleasă de copil în aplicație
+  const KOOLI = kooliDupaVoce(INFO?.copil?.kooli_voce || (copil.gen === 'F' ? 'F' : 'M'));
   const kooliAudio = typeof Audio === 'function' ? new Audio() : null;
   const kooliBula = $('span', { class: 'bula' });
-  const kooliEl = PREDARE ? null : $('button', { class: 'kooli-lectie ascuns', title: 'Kooli: mai ascultăm o dată', onclick: () => ajutorKooli() }, $('img', { src: '/img/mascote/kooli-512.webp', alt: 'Kooli' }), kooliBula);
+  const kooliEl = PREDARE ? null : $('button', { class: 'kooli-lectie ascuns', title: 'Kooli: mai ascultăm o dată', onclick: () => ajutorKooli() }, $('img', { src: srcMascota(KOOLI, true), alt: 'Kooli' }), kooliBula);
   if (kooliEl) scena.append(kooliEl);
   const stareKooli = (cls, text) => {
     if (!kooliEl) return;
     kooliEl.classList.remove('intreaba', 'reia', 'vorbeste');
     if (cls) kooliEl.classList.add(cls);
-    kooliEl.classList.toggle('cu-emotie', puneEmotie(kooliEl.querySelector('img'), 'kooli', { intreaba: 'curios', vorbeste: 'ganditor', reia: 'curios' }[cls] || null));
+    kooliEl.classList.toggle('cu-emotie', puneEmotie(kooliEl.querySelector('img'), KOOLI, { intreaba: 'curios', vorbeste: 'ganditor', reia: 'curios' }[cls] || null));
     kooliBula.textContent = text || '';
   };
   // vocea lui Kooli (aceeași ca în aplicație); fără ea, înregistrarea din lecție sau doar textul

@@ -4,15 +4,27 @@
 // - o dată pe zi: „Bine ai revenit, Mara!”.
 import { h } from './ui.js';
 import { REPLICI, PROBA_CITIT, pentruVoce } from './kooli-replici.mjs';
-import { arataEmotie } from './emotii.js';
+import { arataEmotie, kooliDupaVoce } from './emotii.js';
+import { srcMascota } from './mascote.js';
 
-const POZA = '/img/mascote/kooli-512.webp';
 const AUDIO = '/audio/kooli/';
 let api = null; // api-ul aplicației familiei (setat de familie.js)
 export const configureaza = (o) => (api = o.api);
 let copil = null; // copilul de acum: Kooli vorbește cu vocea aleasă de el
 /** Vocea lui Kooli pentru copil: aleasă la prima intrare; până atunci, după copil (fetelor, Kooli fată). */
 export const voceKooli = (c = copil) => c?.kooli?.voce || (c?.gender === 'F' ? 'F' : 'M');
+/** Kooli băiat sau Kooli fată, după vocea aleasă: numele personajului și poza lui. */
+export const personajKooli = (c = copil) => kooliDupaVoce(voceKooli(c));
+export const pozaKooli = (c = copil) => srcMascota(personajKooli(c), true);
+const imgKooli = (extra = {}) => h('img', { class: 'kooli-poza', src: pozaKooli(), alt: 'Kooli', ...extra });
+/** După ce copilul schimbă vocea, Kooli de pe ecran devine băiat sau fată pe loc. */
+function reimprospateazaPoza() {
+  for (const i of document.querySelectorAll('img.kooli-poza')) {
+    i.src = pozaKooli();
+    i.classList.remove('emotie');
+    if (i.closest('.kooli-mare')) arataEmotie(i, personajKooli(), 'salut', { apoi: 4500 }); // „Uite-mă!”
+  }
+}
 /** Copilul care folosește acum aplicația (null: nimeni, de exemplu în zona părintelui). */
 export function pentruCopil(c) {
   copil = c;
@@ -161,7 +173,7 @@ let coltImg = null; // Kooli din colț (salută o dată pe zi)
 export function colt(c, ecran, { inBara = false } = {}) {
   stil();
   pentruCopil(c);
-  const img = h('img', { src: POZA, alt: 'Kooli' });
+  const img = imgKooli();
   coltImg = img;
   const btn = h('button', { class: `kooli-colt ${inBara ? 'bara' : ''}`, title: 'Kooli te ajută', 'aria-label': 'Kooli te ajută' }, img);
   vorbitori.add(btn);
@@ -263,7 +275,7 @@ export async function explica(c, cheie, tinta, { oData = null } = {}) {
     if (localStorage.getItem(k)) return;
     localStorage.setItem(k, '1');
   }
-  const bula = h('div', { class: 'kooli-bula sus' }, h('div', { style: { display: 'flex', gap: '10px', alignItems: 'center' } }, h('img', { src: POZA, alt: '', style: { width: '54px', height: '54px', objectFit: 'contain', flex: 'none' } }), T(cheie)));
+  const bula = h('div', { class: 'kooli-bula sus' }, h('div', { style: { display: 'flex', gap: '10px', alignItems: 'center' } }, imgKooli({ alt: '', style: { width: '54px', height: '54px', objectFit: 'contain', flex: 'none' } }), T(cheie)));
   document.body.append(bula);
   const stinge = arata(tinta);
   const inchide = () => (bula.remove(), stinge(), document.removeEventListener('pointerdown', inchide, true));
@@ -280,7 +292,7 @@ const ignoraInchis = (e) => { if (!(e instanceof Inchis)) throw e; };
 function strat(...continut) {
   stil();
   stratInchis = false;
-  const mare = h('div', { class: 'kooli-mare' }, arataEmotie(h('img', { src: POZA, alt: 'Kooli' }), 'kooli', 'salut', { apoi: 5000 }));
+  const mare = h('div', { class: 'kooli-mare' }, arataEmotie(imgKooli(), personajKooli(), 'salut', { apoi: 5000 }));
   vorbitori.add(mare);
   const spuneEl = h('div', { class: 'spune' });
   const jos = h('div', { class: 'jos' });
@@ -407,7 +419,7 @@ export async function laAcasa(c, repere) {
   localStorage.setItem(cheie, azi());
   const bula = h('div', { class: 'kooli-bula' }, textSalut(c, 'revenit'));
   document.body.append(bula);
-  if (coltImg?.isConnected) arataEmotie(coltImg, 'kooli', 'salut', { apoi: 4500 });
+  if (coltImg?.isConnected) arataEmotie(coltImg, personajKooli(c), 'salut', { apoi: 4500 });
   await spunePeNume(c, 'revenit');
   setTimeout(() => bula.remove(), 2500);
 }
@@ -462,7 +474,8 @@ async function tur(c, repere) {
 async function alegeVoce(c, S) {
   let ales = voceKooli(c);
   S.text(T('alege-voce', ales));
-  const buton = (v, emoji, nume) => h('button', { class: 'kooli-alege voce', 'aria-label': nume, 'data-voce': v }, emoji);
+  const buton = (v, emoji, nume) => h('button', { class: 'kooli-alege voce', 'aria-label': nume, 'data-voce': v },
+    h('img', { src: srcMascota(kooliDupaVoce(v)), alt: '', style: { width: '84px', height: '84px', objectFit: 'contain', display: 'block', margin: '0 auto' } }), h('small', { style: { display: 'block', fontSize: '1rem' } }, emoji));
   const b = { M: buton('M', '👦', 'Kooli băiat'), F: buton('F', '👧', 'Kooli fată') };
   const marcheaza = () => Object.entries(b).forEach(([v, el]) => el.classList.toggle('ales', v === ales));
   marcheaza();
@@ -473,6 +486,8 @@ async function alegeVoce(c, S) {
     el.addEventListener('click', () => {
       ales = v;
       marcheaza();
+      profil(c).voce = v; // Kooli se schimbă pe loc în băiat sau fată
+      reimprospateazaPoza();
       S.text(T('asa-vorbesc', v));
       spune('asa-vorbesc', v);
     });

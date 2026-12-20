@@ -263,7 +263,7 @@ export async function muzeuEcran(c, u) {
   } catch (e) {
     return u.pagina(h('div', { class: 'mz' }, h('p', {}, e.message), h('button', { class: 'f-btn', onclick: () => u.acasa(c) }, '← Acasă')));
   }
-  const g = ghid(c, 'kooli', SALUT_KOOLI, { auto: 'hol' });
+  const g = ghid(c, Kooli.personajKooli(c), SALUT_KOOLI, { auto: 'hol' });
   u.pagina(h('div', { class: 'mz' },
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => u.acasa(c) }, '← Acasă'), h('h1', {}, '🏛️ Muzeul meu'), h('span', {})),
     g,
@@ -561,7 +561,7 @@ function duelUriasi(c, u, toate) {
         onclick: alegere ? () => alegere(p) : null,
       }, `${p.ic} ${p.nume}`, h('small', {}, p.text(sp)))));
   }
-  const spate = () => h('div', { class: 'mz-cdu spate' }, h('span', { class: 'cine' }, 'Cartea lui Kooli'), imgMascota('kooli', 80), h('b', {}, '?'));
+  const spate = () => h('div', { class: 'mz-cdu spate' }, h('span', { class: 'cine' }, 'Cartea lui Kooli'), imgMascota(Kooli.personajKooli(), 80), h('b', {}, '?'));
   const scor = (t = nr) => h('div', { class: 'mz-duel-scor' }, h('span', {}, `🧒 Tu: ${eu.length}`), h('span', {}, `Tura ${Math.min(t, DUEL_TURE)} / ${DUEL_TURE}`), h('span', {}, `🤖 Kooli: ${el.length}`));
   const ecran = (...x) => u.pagina(h('div', { class: 'mz' },
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => salaDinozauri(c, u) }, '✖'), h('b', {}, '🃏 Duelul uriașilor'), h('span', {})), ...x));

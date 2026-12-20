@@ -1,10 +1,12 @@
-// Transformă GIF-urile cu emoțiile personajelor în WebP animat (mult mai mici) și actualizează lista.
+// Transformă GIF-urile cu emoțiile personajelor în WebP animat (mult mai mici, fără fundal) și actualizează lista.
 //
 //   node scripts/emotii.mjs <dosar-cu-gif-uri>
 //
-// Numele fișierelor: <personaj>-<stare>.gif, de ex. kooli-salut.gif, clepsi-trist.gif.
+// Numele fișierelor: <personaj>-<stare>.gif, de ex. kooli-salut.gif, kooli-fata-trist.gif, bipo-bravo.gif.
+// Kooli are două variante: băiat (kooli) și fată (kooli-fata → koolif), după vocea aleasă de copil.
 // Stările: salut, ganditor, fericit, curios, bravo, trist, doarme (și câteva sinonime, mai jos).
-// Ieșire: public/img/mascote/emotii/<personaj>-<stare>.webp (320 px, fundal transparent) + emotii.json.
+// Ieșire: public/img/mascote/emotii/<personaj>-<stare>.webp (320 px, transparent) + emotii.json.
+// Fundalul alb al GIF-urilor îl scoate scripts/emotii-fundal.py (Python 3 cu numpy, scipy, Pillow).
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -39,7 +41,9 @@ const lista = fs.existsSync(LISTA) ? JSON.parse(fs.readFileSync(LISTA, 'utf8')) 
 let facute = 0;
 for (const f of fs.readdirSync(sursa).sort()) {
   if (!/\.(gif|webp|png|mp4|mov|webm)$/i.test(f)) continue;
-  const [n0, ...rest] = fara(path.parse(f).name).split(/[-_ ]+/);
+  let [n0, ...rest] = fara(path.parse(f).name).split(/[-_ ]+/);
+  if (n0 === 'kooli' && ['fata', 'f'].includes(rest[0])) n0 = 'koolif', rest.shift();
+  else if (n0 === 'kooli' && ['baiat', 'b', 'm'].includes(rest[0])) rest.shift();
   const nume = COLEGI[n0] || n0;
   const cuv = rest.join('');
   const stare = STARI.includes(cuv) ? cuv : SINONIME[cuv];
@@ -48,9 +52,7 @@ for (const f of fs.readdirSync(sursa).sort()) {
     continue;
   }
   const out = path.join(IESIRE, `${nume}-${stare}.webp`);
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', path.join(sursa, f),
-    '-vf', 'fps=15,scale=320:320:force_original_aspect_ratio=decrease:flags=lanczos,pad=320:320:(ow-iw)/2:(oh-ih)/2:color=0x00000000,format=rgba',
-    '-loop', '0', '-c:v', 'libwebp_anim', '-lossless', '0', '-q:v', '72', '-an', out]);
+  execFileSync('python3', [path.join(RADACINA, 'scripts/emotii-fundal.py'), path.join(sursa, f), out], { stdio: 'inherit' });
   lista[nume] = [...new Set([...(lista[nume] || []), stare])].sort((a, b) => STARI.indexOf(a) - STARI.indexOf(b));
   const kb = Math.round(fs.statSync(out).size / 1024);
   console.log(`✓ ${f} → ${path.relative(RADACINA, out)} (${kb} KB)`);
