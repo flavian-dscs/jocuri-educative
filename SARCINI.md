@@ -6,6 +6,10 @@ Lista lecțiilor din programă e în `curriculum/STADIU.md`. Aici notăm restul 
 
 Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „în așteptare” depinde de el.
 
+**Publicat pe live (jocuri-v113, 20 decembrie 2026)**
+1. [x] Orașul Isteț, etapa 2: gara, cele 3 cartiere (36 de meserii în oraș), garajul cu vehicule și culori.
+1. [x] Orașul Isteț, etapa 3: orașul cu un prieten (reacții din listă, fără chat).
+
 **Publicat pe live (jocuri-v112, 20 decembrie 2026)**
 1. [x] Orașul Isteț, etapa 1 (centrul, 18 meserii, semafoare, stele, bănuți, insigne, 6 abțibilduri).
 1. [x] Emoțiile lui Penso.
@@ -37,9 +41,21 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      săgeata ghid, 3 semafoare cu treceri de pietoni (la roșu mașina nu intră), ture de 3–5 sarcini, stele de oraș,
      bănuți (3/tură, 5 ture pe zi), insigne și uniforme la prima tură perfectă, 6 abțibilduri (Permis de conducere,
      Poștașul orașului, Cumpărătorul isteț, Erou la urgențe…). Se descoperă în cufăr după 10 lecții.
-   - [ ] Etapa 2: gara și cartierele (Parcul și Lacul, Portul și Aeroportul, Satul), cu cele 7 meserii din
-     „De-a meseriile” rămase și 11 noi; vopsitul mașinii, vehicule noi.
-   - [ ] Etapa 3: cu prietenii (reacții, fără chat).
+   - [x] Etapa 2 (publicată în v113): gara și cartierele, cu trenul. Fiecare cartier are 8 locuri
+     (gara lui, 6 meserii și un loc de vizitat) și peisajul lui. 🌳 Parcul și Lacul (6 ⭐): grădinar, îngrijitor la zoo,
+     salvamar, fotbalist, muzician, pictor + Locul de joacă; lacul cu rațe și flori. ⚓ Portul și Aeroportul (15 ⭐):
+     pilot, meteorolog, marinar, astronaut, programator, lucrător la reciclare + Farul; marea cu vapoare, pista și
+     avionul. 🌾 Satul (25 ⭐): fermier, morar, cioban, olar, apicultor, fierar + Fântâna; drumuri de pământ, acoperișuri
+     țuguiate, câmpuri și animale. Cât testăm, toate cartierele sunt deschise din prima (scrie „deschis pentru testare”).
+     Garajul (la Casa mea): bicicleta (20 de bănuți), autobuzul turistic (40), mașina de pompieri (50) și 7 culori
+     (10 fiecare), cumpărate o singură dată. 4 abțibilduri noi: Prietenul parcului, Lupul de mare, Prietenul satului,
+     Garajul meu. Toate cele 20 de meserii din „De-a meseriile” sunt acum în oraș, plus 16 noi (36 în total).
+   - [x] Etapa 3 (publicată în v113): orașul cu un prieten. Invitația pleacă de la pagina prietenului (🎲 Un joc →
+     Orașul Isteț împreună), iar prietenul o primește oriunde e în aplicație. Fiecare conduce pe telefonul lui: vezi
+     mașina prietenului cu numele deasupra, unde e el (aici sau în alt cartier) și ce face („a terminat o tură de poștaș
+     ⭐⭐⭐”, „a plecat cu trenul în Parc”). Fără chat: doar 8 reacții dintr-o listă (👋 Salut!, 🚗 Hai după mine!…),
+     plus „📍 Mergi la prieten”, cu săgeata până lângă el. Mișcările nu se salvează. 2 abțibilduri noi: Orașul cu
+     prietenii, Gașca din oraș (5 orașe cu prietenii).
    - De hotărât: Premium pentru cartiere? (la final, cu restul Premium).
 3. [ ] Școala de șah a lui Kooli (lecții: piesele, mutările, strategii simple).
 4. [ ] Jocuri de cărți: Războiul, Macao, Șeptică (cu reguli explicate).

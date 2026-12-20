@@ -195,6 +195,12 @@ const JOCURI = [
   ['oras-postas', 'oras', '📮', 'Poștașul orașului', 'ai făcut o tură perfectă de poștaș în oraș', (id) => n("SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ? AND meserie = 'postas' AND stele = 3", id), 1],
   ['oras-cumparator', 'oras', '🛒', 'Cumpărătorul isteț', 'ai făcut ture perfecte la Magazin și la Bancă', (id) => n("SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ? AND meserie IN ('vanzator', 'casier') AND stele = 3", id), 2],
   ['oras-urgente', 'oras', '🚑', 'Erou la urgențe', 'ai făcut ture perfecte de doctor, pompier și polițist', (id) => n("SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ? AND meserie IN ('doctor', 'pompier', 'politist') AND stele = 3", id), 3],
+  ['oras-parc', 'oras', '🌳', 'Prietenul parcului', 'ai lucrat în toate cele 6 meserii din Parcul și Lacul', (id) => n("SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ? AND meserie IN ('gradinar', 'zoo', 'salvamar', 'fotbalist', 'muzician', 'pictor')", id), 6],
+  ['oras-port', 'oras', '⚓', 'Lupul de mare', 'ai lucrat în toate cele 6 meserii din Portul și Aeroportul', (id) => n("SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ? AND meserie IN ('pilot', 'meteorolog', 'marinar', 'astronaut', 'programator', 'reciclare')", id), 6],
+  ['oras-sat', 'oras', '🌾', 'Prietenul satului', 'ai lucrat în toate cele 6 meserii din Satul de lângă oraș', (id) => n("SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ? AND meserie IN ('fermier', 'morar', 'cioban', 'olar', 'apicultor', 'fierar')", id), 6],
+  ['oras-garaj', 'oras', '🚌', 'Garajul meu', 'ți-ai cumpărat un vehicul nou în garaj', (id) => n("SELECT COUNT(*) AS n FROM oras_garaj WHERE student_id = ? AND obiect LIKE 'vehicul:%'", id), 1],
+  ['oras-impreuna', 'oras', '🤝', 'Orașul cu prietenii', 'ai condus prin Orașul Isteț împreună cu un prieten', (id) => n('SELECT impreuna AS n FROM oras_stare WHERE student_id = ?', id), 1],
+  ['oras-gasca', 'oras', '🚙', 'Gașca din oraș', 'ai condus prin oraș cu prietenii de 5 ori', (id) => n('SELECT impreuna AS n FROM oras_stare WHERE student_id = ?', id), 5],
   ['oras-10', 'oras', '🏙️', '10 meserii în oraș', 'ai lucrat în 10 meserii din Orașul Isteț', (id) => n('SELECT COUNT(*) AS n FROM oras_meserii WHERE student_id = ?', id), 10],
   // 💡 „Știai că?”: abțibildurile sclipitoare (faptul zilei, la 7 zile; lecțiile curiozităților)
   ['stiai-7', 'stiai', '💡', 'O săptămână de curiozități', 'ai aflat 7 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 7],

@@ -1,25 +1,36 @@
 'use strict';
-// 🏙️ Orașul Isteț: harta centrului, întrebările meseriilor noi, tura de lucru (stele, bănuți, insignă),
-// semafoarele (Permis de conducere) și abțibildurile.
+// 🏙️ Orașul Isteț: harta centrului și a cartierelor, întrebările meseriilor noi, tura de lucru (stele, bănuți,
+// insignă), cartierele deschise cu stele, garajul, semafoarele (Permis de conducere) și abțibildurile.
 process.env.DB_FILE = ':memory:';
+process.env.CUFAR_TREPTAT = '1'; // ca la lansare: cartierele se deschid treptat
 process.env.ADMIN_PASSWORD = 'parola-admin';
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { createApp, ensureSuperadmin } = require('../server/index');
-const { one } = require('../server/db');
+const { one, run } = require('../server/db');
 const O = require('../server/oras');
 
-test('harta: 20 de clădiri pe 4 × 5, 18 meserii (13 din „De-a meseriile” și 5 noi)', () => {
-  assert.equal(O.CLADIRI.length, 20);
-  assert.equal(new Set(O.CLADIRI.map((c) => `${c.col},${c.rand}`)).size, 20);
-  assert.ok(O.CLADIRI.every((c) => c.col >= 0 && c.col <= 3 && c.rand >= 0 && c.rand <= 4));
-  assert.equal(O.MESERII_ORAS.length, 18);
-  assert.equal(O.MESERII_ORAS.filter((m) => m.noua).length, 5);
-  assert.deepEqual(O.MESERII_ORAS.filter((m) => m.noua).map((m) => m.id).sort(), ['bibliotecar', 'brutar', 'casier', 'farmacist', 'ghid']);
-  assert.equal(new Set(O.MESERII_ORAS.map((m) => m.id)).size, 18);
-  const vechi = new Set(require('../server/meserii').MESERII.map((m) => m.id));
-  for (const m of O.MESERII_ORAS) assert.ok(m.noua || vechi.has(m.id), m.id);
+test('harta: centrul 4 × 5 (20 de clădiri) și 3 cartiere de 4 × 2; 36 de meserii (20 din „De-a meseriile” și 16 noi)', () => {
+  const centru = O.CLADIRI.filter((c) => c.cartier === 'centru');
+  assert.equal(centru.length, 20);
+  assert.equal(centru.filter((c) => c.meserie).length, 18);
+  for (const k of O.CARTIERE) {
+    const cl = O.CLADIRI.filter((c) => c.cartier === k.id);
+    assert.equal(cl.length, k.cols * k.rows, k.id);
+    assert.equal(new Set(cl.map((c) => `${c.col},${c.rand}`)).size, cl.length, `${k.id}: fără suprapuneri`);
+    assert.ok(cl.every((c) => c.col >= 0 && c.col < k.cols && c.rand >= 0 && c.rand < k.rows), k.id);
+    assert.ok(cl.some((c) => c.id.startsWith('gara')), `${k.id}: are gară`);
+    if (k.id !== 'centru') assert.equal(cl.filter((c) => c.meserie).length, 6, `${k.id}: 6 meserii`);
+  }
+  assert.equal(new Set(O.CLADIRI.map((c) => c.id)).size, O.CLADIRI.length);
+  assert.equal(O.MESERII_ORAS.length, 36);
+  assert.equal(new Set(O.MESERII_ORAS.map((m) => m.id)).size, 36);
+  assert.equal(O.MESERII_ORAS.filter((m) => m.noua).length, 16);
+  const vechi = require('../server/meserii').MESERII.map((m) => m.id);
+  for (const id of vechi) assert.ok(O.MESERII_ORAS.some((m) => m.id === id), `${id} din „De-a meseriile” e în oraș`);
+  for (const m of O.MESERII_ORAS) assert.ok(m.noua ? O.SARCINI_NOI[m.id]?.length : require('../server/meserii').SARCINI[m.id], `${m.id}: are întrebări`);
+  assert.deepEqual(O.CARTIERE.map((k) => k.prag), [0, 6, 15, 25]);
 });
 
 test('întrebările meseriilor noi: varianta bună e printre variante, fără dubluri, pe toate clasele', () => {
@@ -54,10 +65,15 @@ test('orașul: tura de lucru, stelele, bănuții, insigna, semafoarele și abți
     const c = (await p('POST', '/copii', { first_name: 'Ana', grade: 1, gender: 'F' })).body.copil;
     let st = (await p('GET', `/copii/${c.id}/oras`)).body;
     assert.equal(st.cladiri.length, 20);
-    assert.equal(st.meserii.length, 18);
+    assert.equal(st.cartier.id, 'centru');
+    assert.equal(st.meserii.length, 36);
     assert.equal(st.stele, 0);
     assert.equal(st.sarcini_pe_tura, 4, 'clasa I: 4 sarcini');
-    assert.equal((await p('POST', `/copii/${c.id}/oras/start`, { meserie: 'pilot' })).status, 404, 'pilotul vine în etapa 2');
+    assert.deepEqual(st.cartiere.map((k) => k.deschis), [true, false, false, false]);
+    assert.equal((await p('POST', `/copii/${c.id}/oras/start`, { meserie: 'pilot' })).status, 403, 'portul e încă închis');
+    assert.equal((await p('GET', `/copii/${c.id}/oras?cartier=parc`)).status, 403);
+    assert.equal((await p('GET', `/copii/${c.id}/oras?cartier=luna`)).status, 404);
+    assert.equal((await p('POST', `/copii/${c.id}/oras/start`, { meserie: 'astronaut-pe-marte' })).status, 404);
 
     // o tură perfectă de poștaș
     let t = (await p('POST', `/copii/${c.id}/oras/start`, { meserie: 'postas' })).body;
@@ -97,6 +113,45 @@ test('orașul: tura de lucru, stelele, bănuții, insigna, semafoarele și abți
     st = (await p('GET', `/copii/${c.id}/oras`)).body;
     assert.equal(st.banuti.ramase_azi, 0);
 
+    // cu 6 stele de oraș se deschide Parcul și Lacul: tura rămâne în cartier, fără gări
+    assert.ok(st.stele >= 6);
+    assert.deepEqual(st.cartiere.map((k) => k.deschis), [true, true, false, false]);
+    const parc = (await p('GET', `/copii/${c.id}/oras?cartier=parc`)).body;
+    assert.equal(parc.cladiri.length, 8);
+    assert.equal(parc.cartier.cols, 4);
+    assert.equal(parc.cartier.rows, 2);
+    t = (await p('POST', `/copii/${c.id}/oras/start`, { meserie: 'salvamar' })).body;
+    assert.equal(t.meserie.cartier, 'parc');
+    assert.ok(t.sarcini.every((x) => parc.cladiri.some((cl) => cl.id === x.la) && !x.la.startsWith('gara')), 'toate în parc');
+    for (let i = 0; i < t.sarcini.length; i++) r = (await p('POST', `/copii/${c.id}/oras/raspuns`, { tura: t.tura, i, ales: O.__corect(t.tura, i) })).body;
+    assert.equal(r.rezultat.stele, 3);
+    assert.equal(r.rezultat.uniforma, null, 'salvamarul e meserie nouă: insignă, fără uniformă');
+    assert.ok(r.rezultat.insigna);
+
+    // garajul: mașina roșie e din prima; bicicleta costă 20 de bănuți, o singură dată
+    assert.equal(st.garaj.vehicul, 'masina');
+    assert.equal(st.garaj.culoare, 'rosu');
+    run('UPDATE students SET coins = 5 WHERE id = ?', c.id);
+    assert.equal((await p('POST', `/copii/${c.id}/oras/garaj`, { vehicul: 'bicicleta' })).status, 402, 'prea puțini bănuți');
+    assert.equal((await p('POST', `/copii/${c.id}/oras/garaj`, { vehicul: 'racheta' })).status, 404);
+    run('UPDATE students SET coins = 25 WHERE id = ?', c.id);
+    let g = (await p('POST', `/copii/${c.id}/oras/garaj`, { vehicul: 'bicicleta' })).body;
+    assert.equal(g.cumparat, true);
+    assert.equal(g.coins, 5);
+    assert.equal(g.garaj.vehicul, 'bicicleta');
+    assert.ok(g.abtibilduri_noi?.some((a) => a.cheie === 'oras-garaj'));
+    g = (await p('POST', `/copii/${c.id}/oras/garaj`, { vehicul: 'masina' })).body;
+    assert.equal(g.garaj.vehicul, 'masina');
+    g = (await p('POST', `/copii/${c.id}/oras/garaj`, { vehicul: 'bicicleta' })).body;
+    assert.equal(g.cumparat, false, 'o ai deja: nu mai plătești');
+    assert.equal(g.coins, 5);
+    assert.equal((await p('POST', `/copii/${c.id}/oras/garaj`, { culoare: 'mov' })).status, 402);
+    run('UPDATE students SET coins = 10 WHERE id = ?', c.id);
+    g = (await p('POST', `/copii/${c.id}/oras/garaj`, { culoare: 'mov' })).body;
+    assert.equal(g.garaj.culoare, 'mov');
+    assert.equal(g.garaj.hex, '#a855f7');
+    assert.equal(g.coins, 0);
+
     // semafoarele: cel mult 3 o dată; la 10, Permisul de conducere
     let s = (await p('POST', `/copii/${c.id}/oras/semafor`, { opriri: 50 })).body;
     assert.equal(s.opriri, 3);
@@ -105,6 +160,74 @@ test('orașul: tura de lucru, stelele, bănuții, insigna, semafoarele și abți
     s = (await p('POST', `/copii/${c.id}/oras/semafor`, { opriri: 1 })).body;
     assert.equal(s.are_permis, true);
     assert.ok(s.abtibilduri_noi?.some((a) => a.cheie === 'oras-permis'));
+  } finally {
+    server.close();
+  }
+});
+
+test('orașul cu un prieten: invitația, pozițiile, reacțiile din listă, anunțurile, abțibildul și ieșirea', async () => {
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  let cookie = '';
+  const p = async (method, url, body) => {
+    const res = await fetch(root + '/api/familie' + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+    const set = res.headers.get('set-cookie');
+    if (set) cookie = set.split(';')[0];
+    return { status: res.status, body: await res.json() };
+  };
+  try {
+    await p('POST', '/inscriere', { email: 'oras2@ex.ro', password: 'parola123', acord: true });
+    const ana = (await p('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
+    const dan = (await p('POST', '/copii', { first_name: 'Dan', grade: 3, gender: 'M' })).body.copil;
+    const ion = (await p('POST', '/copii', { first_name: 'Ion', grade: 3, gender: 'M' })).body.copil;
+    const pm = (await p('GET', '/prieteni')).body.copii;
+    await p('POST', '/prieteni/cerere', { copil: ana.id, cod: pm.find((c) => c.id === dan.id).cod });
+
+    const inv = (await p('POST', `/copii/${ana.id}/joc-online`, { spre: dan.id, joc: 'oras' })).body;
+    assert.equal(inv.stare, 'invitat');
+    assert.equal(inv.titlu, 'Orașul Isteț împreună');
+    const sync = (cine, corp) => p('POST', `/copii/${cine.id}/oras-impreuna/${inv.id}`, corp);
+    // până acceptă Dan, Ana se plimbă singură
+    let r = (await sync(ana, { poz: { cartier: 'centru', x: -36, z: -36, h: 1.57, vehicul: 'masina', culoare: 'rosu' } })).body;
+    assert.equal(r.stare, 'invitat');
+    assert.equal(r.el, null);
+    assert.equal((await sync(ion, {})).status, 404, 'doar cei doi din joc');
+
+    await p('POST', `/copii/${dan.id}/joc-online/${inv.id}/accept`);
+    r = (await sync(dan, { poz: { cartier: 'parc', x: 5, z: 999, h: 0, vehicul: 'racheta', culoare: 'auriu' } })).body;
+    assert.equal(r.stare, 'joc');
+    assert.equal(r.el.cartier, 'centru');
+    assert.equal(r.el.x, -36);
+    assert.equal(r.cu.first_name, 'Ana');
+    assert.ok(r.abtibilduri_noi?.some((a) => a.cheie === 'oras-impreuna'), 'primul oraș cu un prieten');
+    r = (await sync(ana, {})).body;
+    assert.equal(r.el.cartier, 'parc');
+    assert.equal(r.el.z, 200, 'poziția e ținută în hartă');
+    assert.equal(r.el.vehicul, 'masina', 'vehicul necunoscut → mașina');
+    assert.equal(r.el.culoare, 'rosu');
+    assert.equal(one('SELECT impreuna FROM oras_stare WHERE student_id = ?', dan.id).impreuna, 1);
+    assert.equal(one('SELECT impreuna FROM oras_stare WHERE student_id = ?', ana.id).impreuna, 1, 'se numără o singură dată pe joc');
+
+    // reacțiile: doar din listă, nu prea des; anunțurile: doar cele ale jocului
+    assert.equal((await sync(ana, { reactie: 'un text oarecare' })).status, 400);
+    assert.equal((await sync(ana, { reactie: 'salut' })).status, 200);
+    assert.equal((await sync(ana, { reactie: 'bravo' })).status, 429);
+    await sync(ana, { anunt: { tip: 'tura', meserie: 'postas', stele: 9 } });
+    await sync(ana, { anunt: { tip: 'tura', meserie: 'hacker', stele: 3 } });
+    await sync(ana, { anunt: { tip: 'cartier', cartier: 'port' } });
+    r = (await sync(dan, { dupa: 0 })).body;
+    assert.deepEqual(r.ev.map((e) => e.tip), ['reactie', 'tura', 'cartier']);
+    assert.equal(r.ev[0].text, O.REACTII.salut);
+    assert.equal(r.ev[1].stele, 3);
+    assert.equal(r.ev[1].meserie.nume, 'Poștaș');
+    assert.equal((await sync(dan, { dupa: r.n })).body.ev.length, 0);
+    assert.equal((await sync(ana, { dupa: 0 })).body.ev.length, 0, 'Ana nu își vede propriile reacții');
+
+    // Ana iese: Dan află
+    await p('POST', `/copii/${ana.id}/joc-online/${inv.id}/iesire`);
+    r = (await sync(dan, {})).body;
+    assert.equal(r.stare, 'abandonat');
   } finally {
     server.close();
   }
