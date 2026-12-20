@@ -16,7 +16,9 @@ from scipy import ndimage
 
 
 
-PRAG_LUMINA = 200
+# lumina palidă colorată (aura) se scoate doar la personajele care strălucesc (--lumina, de ex. Sclipi):
+# la ceilalți, părțile deschise (paginile lui Bipo) trebuie să rămână întregi
+PRAG_LUMINA = 200 if '--lumina' in sys.argv else 999
 
 
 def fara_fundal(rgb):
@@ -35,7 +37,7 @@ def fara_fundal(rgb):
     if n > 1:
         marimi = ndimage.sum(np.ones_like(corp), corp, range(1, n + 1))
         mici = np.flatnonzero(marimi < marimi.max() * 0.02) + 1
-        fundal |= np.isin(corp, mici) & (lum > 120)
+        fundal |= np.isin(corp, mici) & (lum > 120) & gri  # bucățile colorate (de ex. „Zzz”) rămân
     alfa = np.full(lum.shape, 255.0)
     # albul curat dispare; griul umbrei rămâne ca umbră ușoară
     umbra = np.clip((244 - lum) / (244 - 150), 0, 1) * 0.55
@@ -104,5 +106,5 @@ if __name__ == '__main__':
     if sys.argv[1] == '--fix':
         imagine_fixa(sys.argv[2], sys.argv[3])
     else:
-        animatie(sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3].isdigit() else 320,
+        animatie(sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3].isdigit() else 320,  # noqa
                  next((a[9:] for a in sys.argv[3:] if a.startswith('--repaus=')), None))
