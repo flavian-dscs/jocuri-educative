@@ -635,7 +635,7 @@ router.get('/copii/:id/raport', (req, res) => {
   const prov = TS.pentruParinte(s.id, 60).find((x) => x.saptamana === r.de) || null;
   const bonus = one('SELECT COUNT(*) AS seturi, COALESCE(SUM(trecut), 0) AS castigate, COALESCE(SUM(sec), 0) / 60 AS minute FROM timp_bonus WHERE student_id = ? AND zi BETWEEN ? AND ? AND corecte IS NOT NULL', s.id, r.de, r.pana);
   const povesti = require('../povesti-copil').pentruParinte(s.id, r.de, r.pana);
-  const unitati = require('../test-unitate').pentruParinte(s.id).filter((x) => x.la.slice(0, 10) >= r.de && x.la.slice(0, 10) <= r.pana);
+  const unitati = require('../test-unitate').pentruParinte(s.id).filter((x) => { const z = F.ziRoDin(x.la); return z >= r.de && z <= r.pana; });
   res.json({ ...r, provocare: prov, timp_bonus: bonus.seturi ? bonus : null, povesti: povesti.citite ? povesti : null, unitati: unitati.length ? unitati : null });
 });
 
@@ -1015,7 +1015,7 @@ router.post('/copii/:id/oras/raspuns', (req, res) => {
 });
 router.post('/copii/:id/oras/semafor', (req, res) => res.json(Or.semafor(copilul(req), req.body?.opriri)));
 
-// ---------- ♟️ Școala de șah: lecțiile cu Pioni, centurile, Războiul pionilor, colecția ----------
+// ---------- ♟️ Școala de șah: lecțiile cu Poni, centurile, Războiul pionilor, colecția ----------
 const Sah = require('../sah');
 router.get('/copii/:id/sah', (req, res) => res.json(Sah.pentruCopil(copilul(req))));
 router.post('/copii/:id/sah/lectie', (req, res) => res.json(Sah.lectie(copilul(req), req.body || {})));

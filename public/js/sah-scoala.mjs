@@ -1,7 +1,7 @@
 // ♟️ Școala de șah: treptele (cu centurile lor), lecțiile, colecția de table și piese și verificarea răspunsurilor.
 // Același fișier e folosit în aplicație (ca să arate lecția) și pe server (ca să verifice ce a făcut copilul).
 //
-// O lecție e o listă de pași. Pașii fără `tip` (sau cu tip 'arata') sunt explicațiile lui Pioni; ceilalți sunt
+// O lecție e o listă de pași. Pașii fără `tip` (sau cu tip 'arata') sunt explicațiile lui Poni; ceilalți sunt
 // sarcini pe care copilul le rezolvă pe tablă:
 //  casuta     atinge căsuța `tinta`
 //  atinge     atinge toate căsuțele unde poate merge piesa de pe `piesa`
@@ -34,7 +34,7 @@ export const TREPTE = [
       {
         id: 'tabla', titlu: 'Tabla de șah', icon: '🏁',
         pasi: [
-          { fen: T4, t: 'Salut, {nume}! Eu sunt Pioni, profesorul tău de șah. Kooli învață și el, alături de tine. Începem cu tabla!' },
+          { fen: T4, t: 'Salut, {nume}! Eu sunt Poni, profesorul tău de șah. Kooli învață și el, alături de tine. Începem cu tabla!' },
           { t: 'Tabla de șah e făcută din căsuțe închise și deschise la culoare, puse pe rând. Noi începem cu o tablă mică, de 4 pe 4.' },
           { lumineaza: ['a1', 'b1', 'c1', 'd1'], t: 'Fiecare coloană are o literă: a, b, c, d. Uite rândul de jos: a1, b1, c1, d1.' },
           { lumineaza: ['a1', 'a2', 'a3', 'a4'], t: 'Fiecare rând are un număr. Coloana a are căsuțele a1, a2, a3 și a4.' },
@@ -313,7 +313,7 @@ export const TREPTE = [
           { tip: 'mat', fen: '6k1/5ppp/8/8/8/8/5PPP/4R1K1', t: 'Dă mat pe ultimul rând.' },
           { tip: 'mat', fen: '1k6/7R/8/8/8/8/8/6RK', t: 'Și cu două turnuri, ca pe o scară: unul închide un rând, celălalt dă mat.' },
           { tip: 'alege', t: 'Cum îți aperi regele de matul pe ultimul rând?', variante: ['Muți un pion din fața regelui, ca să aibă loc de fugă', 'Ții regele în mijlocul tablei', 'Nu muți niciodată turnurile'], corect: 0 },
-          { t: 'Ai învățat primele strategii! Acum le poți încerca în partidele cu Pioni: ocupă centrul, scoate piesele, fă rocada și ai grijă de piese.' },
+          { t: 'Ai învățat primele strategii! Acum le poți încerca în partidele cu Poni: ocupă centrul, scoate piesele, fă rocada și ai grijă de piese.' },
         ],
       },
     ],

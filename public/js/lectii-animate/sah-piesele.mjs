@@ -1,7 +1,7 @@
-// Șah, clasa a II-a: Piesele de șah. Profesor: Pioni.
+// Șah, clasa a II-a: Piesele de șah. Profesor: Poni (replicile înregistrate încă spun „Eu sunt Pioni”: se refac odată cu vocile).
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'sah-piesele', titlu: 'Piesele de șah', icon: '♟️', clasa: 2, materie: 'sah', mascota: 'pioni', catalog: '2-sah-piesele', joc: '/games/atelierul-logicii/' };
+export const LECTIE = { id: 'sah-piesele', titlu: 'Piesele de șah', icon: '♟️', clasa: 2, materie: 'sah', mascota: 'poni', catalog: '2-sah-piesele', joc: '/games/atelierul-logicii/' };
 export const CAPITOLE = ['Pornim', 'Piesele', 'Câte sunt', 'Regula'];
 
 const P = (k, w, l) => [k, w, l];

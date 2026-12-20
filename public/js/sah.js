@@ -1,5 +1,5 @@
-// ♟️ Școala de șah a lui Kooli: Pioni predă, Kooli învață alături de copil (și mai greșește, ca să-l corecteze
-// copilul). Ecranele: Școala (treptele, centurile), lecția (pașii lui Pioni și sarcinile pe tablă), Războiul
+// ♟️ Școala de șah a lui Kooli: Poni predă, Kooli învață alături de copil (și mai greșește, ca să-l corecteze
+// copilul). Ecranele: Școala (treptele, centurile), lecția (pașii lui Poni și sarcinile pe tablă), Războiul
 // pionilor cu Kooli și colecția de table și piese. Regulile și lecțiile sunt în sah-reguli.mjs și sah-scoala.mjs
 // (aceleași pe server, care verifică răspunsurile și dă steluțele, bănuții și centurile).
 import { h } from './ui.js';
@@ -167,11 +167,11 @@ function alegePromo(alb) {
   });
 }
 
-// ---------------------------------------------------------------- Pioni și Kooli
+// ---------------------------------------------------------------- Poni și Kooli
 function vorbitor(nume, cine, text) {
   const img = imgEmotie(nume, 'salut', 64, { apoi: 3000 });
   const bula = h('div', { class: 'sah-bula' }, text);
-  const el = h('div', { class: `sah-vorbitor ${cine}` }, h('div', { class: 'sah-vorbitor-img' }, img), h('div', { class: 'sah-vorbitor-text' }, h('b', {}, cine === 'pioni' ? 'Pioni' : 'Kooli'), bula));
+  const el = h('div', { class: `sah-vorbitor ${cine}` }, h('div', { class: 'sah-vorbitor-img' }, img), h('div', { class: 'sah-vorbitor-text' }, h('b', {}, cine === 'pioni' ? 'Poni' : 'Kooli'), bula));
   el.spune = (t, stare = null) => {
     bula.textContent = t;
     bula.classList.remove('nou');
@@ -206,8 +206,8 @@ function scoala(c, st, mesaj = null) {
   const curenta = st.trepte.find((t) => !t.are) || null;
   const terminate = st.trepte.reduce((n, t) => n + t.lectii.filter((l) => l.stele).length, 0);
   const total = st.trepte.reduce((n, t) => n + t.lectii.length, 0);
-  const pioni = vorbitor('pioni', 'pioni', mesaj || (terminate === 0
-    ? `Salut, ${c.first_name}! Eu sunt Pioni. Aici înveți șah pas cu pas, cu mine și cu Kooli. Fiecare treaptă terminată îți aduce o centură!`
+  const pioni = vorbitor('poni', 'pioni', mesaj || (terminate === 0
+    ? `Salut, ${c.first_name}! Eu sunt Poni. Aici înveți șah pas cu pas, cu mine și cu Kooli. Fiecare treaptă terminată îți aduce o centură!`
     : curenta ? `Bine ai revenit, ${c.first_name}! Ai terminat ${terminate} din ${total} lecții. Urmează ${curenta.centura.toLowerCase()}!` : `Bravo, ${c.first_name}! Ai toate centurile! Acum joacă partide cu mine și ajungi campion.`));
   const centuri = h('div', { class: 'sah-centuri' }, ...toate.map((t) => h('div', { class: `sah-centuri-x${t.are ? ' are' : ''}` }, centuraSVG(t, 52, !t.are), h('small', {}, t.centura.replace('Centura ', '')))));
   const lectieBtn = (t, l) => h('button', {
@@ -265,7 +265,7 @@ function problemeEcran(c, st, nivelId, kStart = null) {
   let sel = null;
   let ocupat = false;
   const ceas = U.cronometruJoc(c, st.ramas, () => U.gataPeAzi(c), { tura: true });
-  const pioni = vorbitor('pioni', 'pioni', '');
+  const pioni = vorbitor('poni', 'pioni', '');
   const tabla = tablaEl(R.din('8/8/8/8/8/8/8/8'), { atinge: (x) => atinge(x) });
   const puncte = h('div', { class: 'sah-puncte' });
   const jos = h('div', { class: 'sah-actiuni' });
@@ -373,7 +373,7 @@ function lectieEcran(c, st, L) {
   let i = 0;
   let curata = () => {};
   const ceas = U.cronometruJoc(c, st.ramas, () => U.gataPeAzi(c), { tura: true });
-  const pioni = vorbitor('pioni', 'pioni', '');
+  const pioni = vorbitor('poni', 'pioni', '');
   const kooli = vorbitor(personajKooli(c), 'kooli', '');
   kooli.hidden = true;
   const progres = h('div', { class: 'sah-progres' }, ...pasi.map(() => h('i')));
@@ -634,7 +634,7 @@ function rezultatLectie(c, L, r) {
   const x = r.rezultat;
   U.confetti?.();
   const t = x.centura;
-  const pioni = vorbitor('pioni', 'pioni', t ? `Felicitări, ${c.first_name}! Ai terminat treapta și ai câștigat ${t.centura.toLowerCase()}!` : x.stele === 3 ? `Perfect, ${c.first_name}! Ai învățat „${L.titlu}”.` : `Bravo, ${c.first_name}! Ai terminat „${L.titlu}”. Poți reface lecția pentru mai multe steluțe.`);
+  const pioni = vorbitor('poni', 'pioni', t ? `Felicitări, ${c.first_name}! Ai terminat treapta și ai câștigat ${t.centura.toLowerCase()}!` : x.stele === 3 ? `Perfect, ${c.first_name}! Ai învățat „${L.titlu}”.` : `Bravo, ${c.first_name}! Ai terminat „${L.titlu}”. Poți reface lecția pentru mai multe steluțe.`);
   const urm = x.urmatoarea;
   U.pagina(
     bara('♟️ Școala de șah', () => scoala(c, r)),
@@ -647,7 +647,7 @@ function rezultatLectie(c, L, r) {
         x.razboi_nou ? h('button', { class: 'f-btn verde', onclick: () => razboiEcran(c, r) }, '🏁 Joacă Războiul pionilor') : null,
         urm ? h('button', { class: 'f-btn albastru', onclick: () => (r.ramas === 0 ? U.gataPeAzi(c) : lectieEcran(c, r, S.LECTIE[urm.id])) }, `${urm.icon} Lecția următoare: ${urm.titlu}`) : null,
         h('button', { class: 'f-btn alb', onclick: () => scoala(c, r) }, '♟️ Școala de șah'))));
-  if (t) arataEmotie(pioni.querySelector('img'), 'pioni', 'fericit', { apoi: 4000 });
+  if (t) arataEmotie(pioni.querySelector('img'), 'poni', 'fericit', { apoi: 4000 });
 }
 
 function diplomaCentura(c, t) {
@@ -756,7 +756,7 @@ function razboiEcran(c, st) {
   marc();
 }
 
-// ---------------------------------------------------------------- ♟️ Partidele: cu Pioni și cu familia
+// ---------------------------------------------------------------- ♟️ Partidele: cu Poni și cu familia
 const salvata = (c) => {
   try {
     return JSON.parse(localStorage.getItem(`je:sah-partida:${c.id}`) || 'null');
@@ -779,7 +779,7 @@ function partideBtn(c, st) {
   const castig = P.pioni.reduce((n, x) => n + x.castigate, 0);
   return h('button', { class: `sah-joc mare${P.deschise ? '' : ' inchis'}`, disabled: !P.deschise, onclick: () => partideEcran(c, st) },
     h('span', { class: 'ic' }, P.deschise ? '♟️' : '🔒'), h('b', {}, 'Partide de șah'),
-    h('small', {}, P.deschise ? `Cu Pioni, cu familia sau cu prietenii${castig ? ` · ${castig} ${castig === 1 ? 'victorie' : 'victorii'}` : ''}` : `Se deschide după lecția „${P.lectie}”`),
+    h('small', {}, P.deschise ? `Cu Poni, cu familia sau cu prietenii${castig ? ` · ${castig} ${castig === 1 ? 'victorie' : 'victorii'}` : ''}` : `Se deschide după lecția „${P.lectie}”`),
     P.deschise && (st.prieteni?.randul_meu || st.prieteni?.invitatii) ? h('span', { class: 'sah-insigna' }, st.prieteni.invitatii ? `${st.prieteni.invitatii} ${st.prieteni.invitatii === 1 ? 'invitație' : 'invitații'}` : 'E rândul tău!') : null);
 }
 
@@ -802,10 +802,10 @@ function partideEcran(c, st, mesaj = null) {
     h('span', { class: 'sah-pioni-scor' }, x.jucate ? `🏆 ${x.castigate} din ${x.jucate}` : x.deschis ? `+${x.bani} 💰 la victorie` : ''));
   U.pagina(
     bara('♟️ Partide de șah', () => scoala(c, st), h('span', { class: 'f-pill' }, `💰 ${st.coins}`)),
-    vorbitor('pioni', 'pioni', mesaj || `Hai să jucăm o partidă adevărată, ${c.first_name}! Alege cu ce piese joci și cât de tare să joc eu. Când mă învingi, se deschide nivelul următor.`),
-    veche ? h('div', { class: 'sah-continua' }, h('span', {}, `Ai o partidă neterminată ${veche.cu === 'familie' ? 'cu familia' : `cu Pioni (nivelul ${veche.nivel})`}.`),
+    vorbitor('poni', 'pioni', mesaj || `Hai să jucăm o partidă adevărată, ${c.first_name}! Alege cu ce piese joci și cât de tare să joc eu. Când mă învingi, se deschide nivelul următor.`),
+    veche ? h('div', { class: 'sah-continua' }, h('span', {}, `Ai o partidă neterminată ${veche.cu === 'familie' ? 'cu familia' : `cu Poni (nivelul ${veche.nivel})`}.`),
       h('button', { class: 'f-btn verde mic', onclick: () => porneste(veche) }, '▶️ Continuă')) : null,
-    h('h2', { class: 'sah-titlu' }, '🤖 Cu Pioni'),
+    h('h2', { class: 'sah-titlu' }, '🤖 Cu Poni'),
     culori,
     h('div', { class: 'sah-pioni-niveluri' }, ...P.pioni.map(nivel)),
     h('p', { class: 'sah-zilei-nota mic' }, `Bănuți pentru primele ${P.pe_zi} victorii din fiecare zi · azi: ${P.platite_azi} din ${P.pe_zi}`),
@@ -841,7 +841,7 @@ function partidaEcran(c, st, { cu, nivel = 1, culoare = 'w', mutari: reluate = [
   let gata = false;
   let gandeste = false;
   const ceas = U.cronometruJoc(c, st.ramas, () => U.gataPeAzi(c), { tura: true });
-  const pioni = vorbitor('pioni', 'pioni', cuPioni
+  const pioni = vorbitor('poni', 'pioni', cuPioni
     ? `${N.icon} ${N.titlu}. Tu ai ${eu === 'w' ? 'albele și muți primul' : 'negrele, eu mut primul'}. Mult succes, ${c.first_name}!`
     : 'Partidă în familie! Albul mută primul. Dați telefonul de la unul la altul, pe rând.');
   const tabla = tablaEl(poz, { atinge: (x) => atinge(x), intoarsa: eu === 'b' });
@@ -869,7 +869,7 @@ function partidaEcran(c, st, { cu, nivel = 1, culoare = 'w', mutari: reluate = [
     arata(tavaJos, jos_ === 'w' ? l.w : l.b); // ce am luat eu (cel de jos)
     arata(tavaSus, jos_ === 'w' ? l.b : l.w);
     const c_ = cineMuta();
-    tura.textContent = gata ? '' : cuPioni ? (c_ === eu ? '👉 Rândul tău' : '🤖 Pioni se gândește…') : c_ === 'w' ? '⚪ Mută albul' : '⚫ Mută negrul';
+    tura.textContent = gata ? '' : cuPioni ? (c_ === eu ? '👉 Rândul tău' : '🤖 Poni se gândește…') : c_ === 'w' ? '⚪ Mută albul' : '⚫ Mută negrul';
     tura.className = `sah-tura${c_ === 'b' ? ' negru' : ''}`;
     butoane();
   }
@@ -909,7 +909,7 @@ function partidaEcran(c, st, { cu, nivel = 1, culoare = 'w', mutari: reluate = [
   }
   function inapoi() {
     if (gandeste || gata) return;
-    // cu Pioni: și mutarea lui, ca să fie din nou rândul copilului
+    // cu Poni: și mutarea lui, ca să fie din nou rândul copilului
     let cate = cuPioni ? 2 : 1;
     if (cuPioni && poz.tura !== eu) cate = 1;
     rejoaca(mutari.slice(0, Math.max(0, mutari.length - cate)));
@@ -977,7 +977,7 @@ function partidaEcran(c, st, { cu, nivel = 1, culoare = 'w', mutari: reluate = [
       pioni.spune(comentariu(inainte, m));
     }, 450);
   }
-  /** Ce spune Pioni după mutarea lui; la nivelurile 1 și 2 îl mai și avertizează pe copil. */
+  /** Ce spune Poni după mutarea lui; la nivelurile 1 și 2 îl mai și avertizează pe copil. */
   function comentariu(inainte, m) {
     if (R.inSah(poz, eu)) return 'Șah! Salvează-ți regele.';
     if (nivel <= 2) {
@@ -1102,7 +1102,7 @@ function invitaPrieten(c, st, d, mesaj = null) {
   };
   U.pagina(
     bara('✉️ Invită un prieten', () => partideEcran(c, st)),
-    vorbitor('pioni', 'pioni', mesaj || 'Alege cum jucați și cu ce piese, apoi atinge prietenul. La o partidă live, el primește invitația pe loc.'),
+    vorbitor('poni', 'pioni', mesaj || 'Alege cum jucați și cu ce piese, apoi atinge prietenul. La o partidă live, el primește invitația pe loc.'),
     h('h2', { class: 'sah-titlu' }, 'Cum jucați?'),
     alege([['live', '⚡ Acum, live'], ['rand', '🐢 Pe rând']], mod, (v) => (mod = v)),
     h('p', { class: 'sah-zilei-nota mic' }, 'Live: jucați acum, amândoi deodată. Pe rând: fiecare mută când are timp, chiar și peste o zi.'),
@@ -1129,7 +1129,7 @@ async function partidaPrieten(c, st, pid) {
   let deschis = true;
   let vazuteReactii = d.reactii.at(-1)?.n || 0;
   const ceas = U.cronometruJoc(c, st.ramas, () => U.gataPeAzi(c), { tura: true });
-  const pioni = vorbitor('pioni', 'pioni', '');
+  const pioni = vorbitor('poni', 'pioni', '');
   const tabla = tablaEl(poz, { atinge: (x) => atinge(x), intoarsa: eu === 'b' });
   const tura = h('div', { class: 'sah-tura' });
   const prieten = h('div', { class: 'sah-prieten-cap' });
@@ -1309,7 +1309,7 @@ function colectieEcran(c, st, mesaj = null) {
     previz, h('b', {}, x.nume), h('small', {}, ales ? '✔ Folosit acum' : x.are ? 'Alege' : `💰 ${x.pret}`));
   U.pagina(
     bara('🎨 Colecția mea', () => scoala(c, st), h('span', { class: 'f-pill' }, `💰 ${st.coins}`)),
-    vorbitor('pioni', 'pioni', mesaj || 'Alege-ți tabla și piesele preferate. Cele noi le cumperi cu bănuții din lecții și din Războiul pionilor.'),
+    vorbitor('poni', 'pioni', mesaj || 'Alege-ți tabla și piesele preferate. Cele noi le cumperi cu bănuții din lecții și din Războiul pionilor.'),
     h('h2', { class: 'sah-titlu' }, 'Table'),
     h('div', { class: 'sah-obiecte' }, ...col.table.map((x) => obiect('tabla', x, x.id === col.tabla, mini(x.id, col.piese)))),
     h('h2', { class: 'sah-titlu' }, 'Seturi de piese'),

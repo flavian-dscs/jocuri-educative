@@ -33,6 +33,8 @@ const ANIMATA = { banuti: { baza: 3, complet: 8 }, bonus_complet: 2, min_complet
 const NIVEL_ANIMATA = { baza: 1, complet: 2 };
 
 const ziRo = (d = new Date()) => process.env.ZI_AZI || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(d);
+// Ziua din România a unui moment salvat de SQLite cu datetime('now') (UTC, „AAAA-LL-ZZ HH:MM:SS”).
+const ziRoDin = (t) => (t ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(new Date(`${String(t).replace(' ', 'T')}Z`)) : null);
 
 /** Școala „virtuală” în care stau copiii adăugați direct de părinți (fără clasă). */
 function orgFamilii() {
@@ -394,4 +396,4 @@ function deschideFisa(s, fisaId) {
 // Atelierul de pictură: cel mult atâția bănuți pe zi; o pictură făcută în mai puțin de min_sec nu primește bănuți
 const ATELIER = { max_zi: 15, min_sec: 25 };
 
-module.exports = { ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };
+module.exports = { ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, ziRoDin, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };

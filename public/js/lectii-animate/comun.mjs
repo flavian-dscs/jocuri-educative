@@ -22,7 +22,7 @@ export const VOCI_MASCOTE = {
   banu: 'h3aQ5g69oxB0wpernpfx', // Ciprian Pop
   frunzi: 'znn3xedzq0kO6JXbSRB6', // Ioana
   iepu: 'X6vOWkVPB3AcILSfttxa', // Mira (veselă)
-  pioni: 'S98OhkhaxeAKHEbhoLi7', // Andrei (matur)
+  poni: 'S98OhkhaxeAKHEbhoLi7', // Andrei (matur)
   scutu: '8nBBDfYxYXmDNaqTCxPH', // Șerban Popescu
   bali: 'uRxQlQMA1BPSSdj5gXIK', // Cristina Amza
   inimi: '3z9q8Y7plHbvhDZehEII', // Antonia

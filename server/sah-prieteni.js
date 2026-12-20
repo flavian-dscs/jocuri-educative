@@ -50,7 +50,7 @@ const testare = () => require('./cufar').PENTRU_TESTARE;
 const elev = (id) => one('SELECT * FROM students WHERE id = ? AND active = 1', Number(id));
 const latura = (p, s) => (p.alb === s.id ? 'w' : p.negru === s.id ? 'b' : null);
 
-/** Partidele cu prieteni se deschid odată cu partidele cu Pioni (după lecția despre mat). */
+/** Partidele cu prieteni se deschid odată cu partidele cu Poni (după lecția despre mat). */
 function deschise(s) {
   return testare() || !!one("SELECT 1 AS x FROM sah_lectii WHERE student_id = ? AND lectie = 'matul'", s.id);
 }

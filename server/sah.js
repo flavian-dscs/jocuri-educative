@@ -1,5 +1,5 @@
 'use strict';
-// ♟️ Școala de șah a lui Kooli (etapa 1): lecțiile treptelor 1–4 cu Pioni, centurile (albă, galbenă,
+// ♟️ Școala de șah a lui Kooli (etapa 1): lecțiile treptelor 1–4 cu Poni, centurile (albă, galbenă,
 // portocalie, verde), Războiul pionilor cu Kooli și colecția de table și seturi de piese, pe bănuți.
 //  - lecțiile se deschid pe rând (pe perioada testării, toate din prima, ca jocurile din cufăr);
 //  - copilul trimite răspunsurile tuturor sarcinilor; serverul le verifică cu aceleași reguli ca aplicația
@@ -10,8 +10,8 @@
 // Etapa 2, problemele zilei: 5 niveluri (se deschid cu centurile), câte 3 probleme pe zi, aceleași pentru toți
 // copiii. Fiecare problemă are o singură rezolvare (public/js/sah-probleme.mjs, generat și verificat de
 // scripts/sah-probleme.mjs). Steluțe după greșeli și indiciu, bănuți cu plafon pe zi, seria zilelor cu premii.
-// Etapa 3, partidele: cu Pioni (3 niveluri, se deschid pe rând: o victorie deschide nivelul următor) și cu
-// familia, pe același telefon. Serverul rejoacă partida de la început; doar victoriile cu Pioni aduc bănuți,
+// Etapa 3, partidele: cu Poni (3 niveluri, se deschid pe rând: o victorie deschide nivelul următor) și cu
+// familia, pe același telefon. Serverul rejoacă partida de la început; doar victoriile cu Poni aduc bănuți,
 // cu plafon pe zi. Treapta 5 („Primele strategii”) aduce centura albastră.
 const { one, all, run, db } = require('./db');
 const { HttpError } = require('./auth');
@@ -96,7 +96,7 @@ const PROBLEME_PE_ZI = 3; // pe fiecare nivel
 const BANI_PROBLEMA = 2;
 const PROBLEME_PLATITE = 6; // probleme plătite pe zi (toate nivelurile)
 const PRAGURI_SERIE = [[3, 5], [7, 10], [14, 20], [30, 30]]; // zile la rând → bănuți
-const BANI_PARTIDA = [3, 5, 8]; // victorie cu Pioni, pe niveluri
+const BANI_PARTIDA = [3, 5, 8]; // victorie cu Poni, pe niveluri
 const PARTIDE_PLATITE = 4; // victorii plătite pe zi
 const LECTIA_PARTIDE = 'matul'; // partidele adevărate se deschid după lecția despre mat
 
@@ -225,7 +225,7 @@ function colectie(s, { tabla, piese } = {}) {
   return { cumparat, colectie: stareColectie(s.id), coins: coins(s.id) };
 }
 
-// ---------------------------------------------------------------- ♟️ partidele cu Pioni și cu familia
+// ---------------------------------------------------------------- ♟️ partidele cu Poni și cu familia
 /** Pe ecranul școlii: câte partide cu prietenii așteaptă mutarea copilului și câte invitații are. */
 function prieteniPeScurt(s) {
   const x = require('./sah-prieteni').pentruCopil(s);
@@ -254,7 +254,7 @@ function starePartide(id, p = progres(id)) {
 }
 
 /**
- * O partidă s-a terminat. Rejucăm toate mutările de la început (și pe ale lui Pioni: trebuie să fie voie) și
+ * O partidă s-a terminat. Rejucăm toate mutările de la început (și pe ale lui Poni: trebuie să fie voie) și
  * vedem cum s-a terminat; `renunt: true` = copilul (sau, la familie, cineva) a încheiat partida înainte.
  */
 function partida(s, { cu, nivel, culoare, mutari, renunt } = {}) {
@@ -281,7 +281,7 @@ function partida(s, { cu, nivel, culoare, mutari, renunt } = {}) {
   final = AI.finalPartida(poz, vazute, mutari.length);
   if (!final && !renunt) throw new HttpError(400, 'Partida nu s-a terminat.');
   if (!final) {
-    // cu Pioni, doar copilul poate renunța; la familie, `renunt` spune cine ('w' sau 'b'; altfel, remiză)
+    // cu Poni, doar copilul poate renunța; la familie, `renunt` spune cine ('w' sau 'b'; altfel, remiză)
     const cine = cu === 'pioni' ? eu : renunt === 'w' || renunt === 'b' ? renunt : null;
     final = { cum: 'renunt', castiga: cine ? (cine === 'w' ? 'b' : 'w') : null };
   }
@@ -375,7 +375,7 @@ function problemaCeruta(s, { nivel, k } = {}) {
   return { n, k: kk, zi, x: problema(zi, n, kk), rand: one('SELECT * FROM sah_probleme WHERE student_id = ? AND zi = ? AND nivel = ? AND k = ?', s.id, zi, n, kk) };
 }
 
-/** 💡 Pioni arată piesa care trebuie mutată (problema mai dă cel mult 2 steluțe). */
+/** 💡 Poni arată piesa care trebuie mutată (problema mai dă cel mult 2 steluțe). */
 function indiciu(s, body = {}) {
   const { n, k, zi, x, rand } = problemaCeruta(s, body);
   if (!rand.stele) run('UPDATE sah_probleme SET indiciu = 1 WHERE student_id = ? AND zi = ? AND nivel = ? AND k = ?', s.id, zi, n, k);

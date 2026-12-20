@@ -317,7 +317,7 @@ test('problemele zilei: o singură rezolvare fiecare, niveluri cu centuri, stelu
   }
 });
 
-test('Pioni joacă: mutări voie, nu ratează matul, câștigă finalurile ușoare', () => {
+test('Poni joacă: mutări voie, nu ratează matul, câștigă finalurile ușoare', () => {
   const AI = require('../public/js/sah-pioni.mjs');
   let rnd = 7;
   const aleator = () => ((rnd = (rnd * 16807) % 2147483647) / 2147483647);
@@ -345,7 +345,7 @@ test('Pioni joacă: mutări voie, nu ratează matul, câștigă finalurile ușoa
   assert.deepStrictEqual(AI.finalPartida(R.din('k7/2Q5/1K6/8/8/8/8/8', { tura: 'b' })), { cum: 'pat', castiga: null });
 });
 
-test('partidele: cu Pioni (niveluri pe rând, bănuți cu plafon) și cu familia', async () => {
+test('partidele: cu Poni (niveluri pe rând, bănuți cu plafon) și cu familia', async () => {
   const { createApp } = require('../server/index');
   const { run } = require('../server/db');
   const Sah = require('../server/sah');

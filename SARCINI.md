@@ -59,18 +59,18 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    - De hotărât: Premium pentru cartiere? (la final, cu restul Premium).
 3. [ ] Școala de șah a lui Kooli (propunerea aprobată de Flavian: centuri, colecția de table și piese, partide cu
    prietenii live și pe rând, doar cu reacții din listă, fără chat).
-   - [x] Etapa 1 (publicată pe live): tabla, piesele și lecțiile treptelor 1–4 (17 lecții cu Pioni; Kooli greșește
+   - [x] Etapa 1 (publicată pe live): tabla, piesele și lecțiile treptelor 1–4 (17 lecții cu Poni; Kooli greșește
      ca să-l corecteze copilul). Tabla crește 4×4 → 6×6 → 8×8. Regulile complete (șah, mat, pat, rocadă,
      transformare, luarea în trecere), verificate pe server. Centurile albă, galbenă, portocalie și verde, cu diplomă.
      Războiul pionilor cu Kooli (3 bănuți pe victorie, cel mult 5 pe zi). Colecția: 8 table și 6 seturi de piese, pe
      bănuți. 9 abțibilduri noi. În cufăr: se descoperă la 8 lecții.
    - [x] Etapa 2: problemele zilei. 5 niveluri (Ia fără să pierzi, Vânătoarea de piese, Șah!, Mat într-o mutare,
      Matul ascuns), deschise de centuri; câte 3 pe zi pe nivel, aceleași pentru toți copiii; 90 pe nivel, fiecare cu
-     o singură rezolvare (scripts/sah-probleme.mjs). Indiciu de la Pioni, 2 bănuți pe problemă (6 pe zi), seria
+     o singură rezolvare (scripts/sah-probleme.mjs). Indiciu de la Poni, 2 bănuți pe problemă (6 pe zi), seria
      zilelor cu premii la 3/7/14/30 zile, 3 abțibilduri noi.
-   - [x] Etapa 3: partide adevărate (8×8) cu Pioni, pe 3 niveluri (🐣 Pioni învață, 🦊 Pioni se pricepe,
-     🦁 Pioni campionul; o victorie deschide nivelul următor), cu albele sau cu negrele (tabla se întoarce), mută
-     înapoi, renunț, partida neterminată se reia. La nivelurile 1–2, Pioni îl avertizează pe copil când îi rămâne o
+   - [x] Etapa 3: partide adevărate (8×8) cu Poni, pe 3 niveluri (🐣 Poni învață, 🦊 Poni se pricepe,
+     🦁 Poni campionul; o victorie deschide nivelul următor), cu albele sau cu negrele (tabla se întoarce), mută
+     înapoi, renunț, partida neterminată se reia. La nivelurile 1–2, Poni îl avertizează pe copil când îi rămâne o
      piesă neapărată. Victoriile aduc 3/5/8 bănuți (primele 4 pe zi). Partide în familie pe același telefon (fără
      bănuți). Remizele: pat, material prea puțin, repetarea de 3 ori, partida foarte lungă. Serverul rejoacă toată
      partida. Treapta 5 „Primele strategii” (centrul, scoate piesele, ai grijă de piese, furculița, capcane de mat)
@@ -80,7 +80,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      Mutările trec prin server și sunt verificate; se vede dacă prietenul e pe partidă acum. Fără chat: 8 reacții
      din listă. Victoria: 2 bănuți (primele 3 pe zi; nu la renunțarea din primele mutări). Cel mult 8 partide
      deschise deodată. Abțibildul „Șah cu un prieten”.
-   - Lipsesc: emoțiile animate ale lui Pioni; vocile lecțiilor (după 18 ianuarie 2027).
+   - [x] Profesorul de șah e acum Poni, căluțul cu coroană (poza și cele 7 emoții), în locul vechiului Pioni.
+   - Lipsesc: vocile lecțiilor (după 18 ianuarie 2027). Lecția animată „Piesele de șah” are deja voce, dar spune
+     „Eu sunt Pioni”: o refacem cu numele Poni când avem credite.
 3b. [~] 💦 Bătălia Culorilor: joc 3D de ochit pentru 6–11 ani, fără sânge și fără moarte (cerut de Flavian pe
    20 decembrie 2026). Propunerea: https://claude.ai/artifact/5uHAcCzJ6ec42f6sNXjqs5.
    Deciziile lui Flavian: numele „Bătălia Culorilor” (îi plac toate, se poate schimba); se ochește în toate cele
@@ -109,8 +111,8 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 
 **În așteptare (depind de Flavian)**
 - [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso, Banu,
-  Semi, Frunzi.
-  Lipsesc GIF-urile pentru Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
+  Semi, Frunzi, Poni.
+  Lipsesc GIF-urile pentru Bali, Inimi, Trusi, Bufi, Hori, Scutu, Iepu, Dede, Ailra.
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
 - [ ] Lecțiile rămase din clasa a IV-a: Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
   Muzică 11, Joc și mișcare 9 — după refacerea cu emoții. Fără lecțiile noi de Ed. fizică (29): „fără lecțiile la sport”.

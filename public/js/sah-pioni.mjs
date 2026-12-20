@@ -1,16 +1,16 @@
-// 🤖 Pioni joacă șah: adversarul copilului în partidele adevărate (8×8), pe 3 niveluri.
-// Același fișier merge în aplicație (unde Pioni își alege mutările) și pe server (care verifică partida).
+// 🤖 Poni joacă șah: adversarul copilului în partidele adevărate (8×8), pe 3 niveluri.
+// Același fișier merge în aplicație (unde Poni își alege mutările) și pe server (care verifică partida).
 //
-//  1 „Pioni învață” – mută mai mult la întâmplare, dar ia piesele lăsate neapărate;
-//  2 „Pioni se pricepe” – se uită 2 mutări înainte și mai greșește din când în când;
-//  3 „Pioni campionul” – se uită 3 mutări înainte și urmărește schimburile de piese până la capăt.
+//  1 „Poni învață” – mută mai mult la întâmplare, dar ia piesele lăsate neapărate;
+//  2 „Poni se pricepe” – se uită 2 mutări înainte și mai greșește din când în când;
+//  3 „Poni campionul” – se uită 3 mutări înainte și urmărește schimburile de piese până la capăt.
 
 import { din, fen, legale, muta, inSah, tip, culoare, START_8 } from './sah-reguli.mjs';
 
 export const NIVELURI_PIONI = [
-  { n: 1, titlu: 'Pioni învață', icon: '🐣', text: 'Abia a învățat mutările. Perfect pentru primele partide!' },
-  { n: 2, titlu: 'Pioni se pricepe', icon: '🦊', text: 'Se gândește două mutări înainte. Ai grijă la piesele tale!' },
-  { n: 3, titlu: 'Pioni campionul', icon: '🦁', text: 'Cel mai bun Pioni. Ai nevoie de toate strategiile învățate!' },
+  { n: 1, titlu: 'Poni învață', icon: '🐣', text: 'Abia a învățat mutările. Perfect pentru primele partide!' },
+  { n: 2, titlu: 'Poni se pricepe', icon: '🦊', text: 'Se gândește două mutări înainte. Ai grijă la piesele tale!' },
+  { n: 3, titlu: 'Poni campionul', icon: '🦁', text: 'Cel mai bun Poni. Ai nevoie de toate strategiile învățate!' },
 ];
 
 export const startPartida = () => din(START_8, { rocada: 'KQkq' });
@@ -120,7 +120,7 @@ function gandeste(poz, adanc, liniste, ms) {
 }
 
 /**
- * Mutarea lui Pioni (cel la mutare în `poz`), la nivelul 1, 2 sau 3. Întoarce mutarea din `legale` (cu promo
+ * Mutarea lui Poni (cel la mutare în `poz`), la nivelul 1, 2 sau 3. Întoarce mutarea din `legale` (cu promo
  * pus pe regină/cal) sau null dacă nu mai are mutări. `vazute` (cheie → de câte ori) îl ajută să nu repete
  * pozițiile când e în avantaj.
  */
