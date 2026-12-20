@@ -8,7 +8,7 @@
       [
         ['🔺', 'Marea Piramidă de la Giza a fost cea mai înaltă construcție din lume timp de aproape patru mii de ani.'],
         ['👷', 'Piramidele au fost construite de mii de muncitori pricepuți, care primeau hrană și plată pentru munca lor.'],
-        ['𓂀', 'Egiptenii scriau cu hieroglife, adică semne care arată ca niște desene mici.'],
+        ['✍️', 'Egiptenii scriau cu hieroglife, adică semne care arată ca niște desene mici.'],
         ['🪨', 'Piatra de la Rosetta, care are același text scris în trei feluri, i-a ajutat pe învățați să citească hieroglifele.'],
         ['📜', 'Egiptenii scriau pe foi făcute din papirus, o plantă care crește pe malurile Nilului.'],
       ],
@@ -17,7 +17,7 @@
         ['Cât timp a fost Marea Piramidă cea mai înaltă construcție din lume?', 'aproape patru mii de ani', 'zece ani|o sută de ani|o lună', '⏳', 'Nicio construcție nu a fost mai înaltă decât ea timp de aproape patru mii de ani.'],
         ['Cine a construit piramidele?', 'mii de muncitori pricepuți', 'un singur rege|câțiva copii|roboți uriași', '👷', 'Piramidele au fost construite de mii de muncitori pricepuți.'],
         ['Ce primeau muncitorii care construiau piramidele?', 'hrană și plată', 'nimic|doar jucării|mașini noi', '🍞', 'Muncitorii primeau hrană și plată pentru munca lor.'],
-        ['Cum se numește scrierea egiptenilor din vechime?', 'hieroglife', 'cifre romane|litere chirilice|note muzicale', '𓂀', 'Egiptenii scriau cu hieroglife.'],
+        ['Cum se numește scrierea egiptenilor din vechime?', 'hieroglife', 'cifre romane|litere chirilice|note muzicale', '✍️', 'Egiptenii scriau cu hieroglife.'],
         ['Cu ce seamănă hieroglifele?', 'cu niște desene mici', 'cu niște cifre|cu niște puncte|cu niște note muzicale', '✏️', 'Hieroglifele sunt semne care arată ca niște desene mici.'],
         ['Ce i-a ajutat pe învățați să citească hieroglifele?', 'Piatra de la Rosetta', 'o hartă a Romei|un telescop|o busolă', '🪨', 'Piatra de la Rosetta i-a ajutat pe învățați să citească hieroglifele.'],
         ['Adevărat sau fals? Pe Piatra de la Rosetta, același text este scris în trei feluri.', 'Adevărat', 'Fals', '🪨', 'Piatra de la Rosetta are același text scris în trei feluri.'],
@@ -34,7 +34,7 @@
       ],
       [
         ['Unde au avut loc primele Jocuri Olimpice?', 'în Grecia antică', 'în China|în Egipt|în România', '🏅', 'Primele Jocuri Olimpice au avut loc în Grecia antică.'],
-        ['Cam de când există Jocurile Olimpice?', 'de aproape trei mii de ani', 'de zece ani|de o sută de ani|de anul trecut', '⏳', 'Primele Jocuri Olimpice au avut loc acum aproape trei mii de ani.'],
+        ['Acum cam câți ani au avut loc primele Jocuri Olimpice?', 'aproape trei mii', 'cam zece|cam o sută|cam cinci', '⏳', 'Primele Jocuri Olimpice au avut loc acum aproape trei mii de ani.'],
         ['Ce primeau câștigătorii la Jocurile Olimpice de demult?', 'o coroniță de măslin', 'o mașină|un telefon|o bicicletă', '🌿', 'Câștigătorii primeau o coroniță din ramuri de măslin.'],
         ['Din ce era făcută coronița câștigătorilor olimpici de demult?', 'din ramuri de măslin', 'din plastic|din hârtie|din ciocolată', '🌿', 'Coronița era făcută din ramuri de măslin.'],
         ['De la ce vine cuvântul „alfabet”?', 'de la alfa și beta', 'de la unu și doi|de la A și Z|de la do și re', '🔤', 'Cuvântul „alfabet” vine de la literele grecești alfa și beta.'],
@@ -60,7 +60,7 @@
         ['Cum se numește marea arenă din Roma?', 'Colosseumul', 'Piramida|Marele Zid|Acropola', '🏟️', 'Marea arenă din Roma se numește Colosseumul.'],
         ['Cam câți spectatori putea primi Colosseumul?', 'cam cincizeci de mii', 'cam zece|cam o sută|cam cinci sute', '👥', 'Colosseumul putea primi cam cincizeci de mii de spectatori.'],
         ['Din ce este făcută cupola Panteonului din Roma?', 'din beton', 'din lemn|din gheață|din sticlă', '🧱', 'Cupola Panteonului este făcută din beton.'],
-        ['De cât timp stă în picioare cupola Panteonului?', 'de aproape două mii de ani', 'de o săptămână|de zece ani|de un an', '⏳', 'Cupola Panteonului a fost făcută acum aproape două mii de ani.'],
+        ['Cam de câți ani stă în picioare cupola Panteonului?', 'de aproape două mii', 'de doi|de zece|de cinci', '⏳', 'Cupola Panteonului a fost făcută acum aproape două mii de ani.'],
         ['Din ce limbă vine limba română?', 'din latină', 'din chineză|din engleză|din japoneză', '🗣️', 'Limba română vine din latină.'],
         ['Cine vorbea limba latină?', 'romanii', 'egiptenii|chinezii|vikingii', '🏛️', 'Latina era limba vorbită de romani.'],
       ]],
@@ -75,7 +75,7 @@
       [
         ['Cât timp a fost construit și refăcut Marele Zid Chinezesc?', 'peste două mii de ani', 'o săptămână|un an|zece zile', '🧱', 'Marele Zid a fost construit și refăcut de-a lungul a peste două mii de ani.'],
         ['Cum a fost construit Marele Zid Chinezesc?', 'bucată cu bucată', 'într-o singură zi|de un singur om|dintr-o singură piatră', '🧱', 'Marele Zid a fost construit bucată cu bucată.'],
-        ['Cât de lung este Marele Zid, cu toate ramurile lui?', 'peste douăzeci de mii de kilometri', 'cam un kilometru|cam zece metri|cam o sută de metri', '📏', 'Cu toate ramurile, Marele Zid are peste douăzeci de mii de kilometri.'],
+        ['Câți kilometri are Marele Zid, cu toate ramurile lui?', 'peste douăzeci de mii', 'cam unu|cam zece|cam o sută', '📏', 'Cu toate ramurile, Marele Zid are peste douăzeci de mii de kilometri.'],
         ['În ce țară se află Marele Zid?', 'în China', 'în Italia|în Egipt|în Grecia', '🏯', 'Marele Zid Chinezesc se află în China.'],
         ['Din ce sunt făcute statuile din Armata de teracotă?', 'din lut', 'din aur|din gheață|din hârtie', '🗿', 'Statuile din Armata de teracotă sunt făcute din lut.'],
         ['Cum sunt fețele statuilor din Armata de teracotă?', 'diferite', 'toate la fel|fără ochi|pictate verde', '🗿', 'Statuile din Armata de teracotă au fețe diferite.'],
@@ -98,7 +98,7 @@
       [
         ['Cum se numește primul satelit făcut de oameni?', 'Sputnik', 'Apollo|Hubble|Luna Plină', '🛰️', 'Primul satelit făcut de oameni se numește Sputnik.'],
         ['În ce an a fost lansat Sputnik?', '1957', '1890|2005|1700', '🚀', 'Sputnik a fost lansat în anul 1957.'],
-        ['Cât de mare era Sputnik?', 'cam cât o minge de plajă', 'cât un bloc|cât un oraș|cât o furnică', '⚽', 'Sputnik era cam cât o minge mare de plajă.'],
+        ['Cât de mare era Sputnik?', 'cât o minge de plajă', 'cât un bloc|cât un oraș|cât o furnică', '⚽', 'Sputnik era cam cât o minge mare de plajă.'],
         ['Ce semnale trimitea Sputnik spre Pământ?', '„bip-bip”', 'cântece|fotografii color|filme', '📻', 'Sputnik trimitea spre Pământ semnale „bip-bip”.'],
         ['Cine a fost primul om care a zburat în spațiu?', 'Iuri Gagarin', 'Neil Armstrong|Dumitru Prunariu|Thomas Edison', '👨‍🚀', 'Iuri Gagarin a fost primul om care a zburat în spațiu.'],
         ['În ce an a zburat Gagarin în spațiu?', '1961', '1800|2010|1900', '🚀', 'Gagarin a zburat în spațiu în anul 1961.'],
@@ -165,7 +165,7 @@
         ['Care telescop zboară în jurul Pământului din anul 1990?', 'Hubble', 'Sputnik|Apollo|Marele Zid', '🔭', 'Telescopul spațial Hubble zboară în jurul Pământului din anul 1990.'],
         ['Ce a făcut telescopul Hubble?', 'fotografii uimitoare cu stele', 'prăjituri|drumuri pe Lună|case pe Marte', '📷', 'Hubble a făcut fotografii uimitoare cu stele.'],
         ['Din câte bucăți este făcută oglinda telescopului James Webb?', 'din optsprezece', 'din două|din o sută|din una', '✨', 'Oglinda telescopului James Webb are optsprezece bucăți.'],
-        ['Câte laturi are fiecare bucată din oglinda telescopului James Webb?', 'șase', 'trei|patru|zece', '⬡', 'Fiecare bucată din oglindă are șase laturi.'],
+        ['Câte laturi are fiecare bucată din oglinda telescopului James Webb?', 'șase', 'trei|patru|zece', '🔷', 'Fiecare bucată din oglindă are șase laturi.'],
       ]],
   ]);
 
@@ -203,7 +203,7 @@
         ['Cât de adâncă este Groapa Marianelor?', 'aproape unsprezece kilometri', 'cam un metru|cam zece metri|cam o sută de metri', '📏', 'Groapa Marianelor are aproape unsprezece kilometri adâncime.'],
         ['Ce s-ar întâmpla cu Muntele Everest pus în Groapa Marianelor?', 'ar rămâne sub apă', 'ar ieși mult deasupra|ar pluti|s-ar topi', '🏔️', 'Vârful Muntelui Everest tot ar rămâne sub apă.'],
         ['Care este mai mare: adâncimea Groapei Marianelor sau înălțimea Muntelui Everest?', 'adâncimea Groapei Marianelor', 'înălțimea Muntelui Everest|sunt la fel|niciuna', '📏', 'Groapa Marianelor e atât de adâncă încât Everestul ar rămâne sub apă.'],
-        ['Cât de tare apasă apa pe fundul Groapei Marianelor?', 'de peste o mie de ori mai tare', 'la fel ca la suprafață|de două ori mai încet|deloc', '🏋️', 'Pe fund, apa apasă de peste o mie de ori mai tare decât la suprafață.'],
+        ['De câte ori mai tare apasă apa pe fundul Groapei Marianelor decât la suprafață?', 'de peste o mie', 'de două|de trei|de patru', '🏋️', 'Pe fund, apa apasă de peste o mie de ori mai tare decât la suprafață.'],
         ['Unde apasă apa cel mai tare: la suprafață sau pe fundul gropii?', 'pe fundul gropii', 'la suprafață|la fel peste tot|pe nori', '⬇️', 'Cu cât cobori mai adânc, cu atât apa apasă mai tare.'],
         ['În ce an au coborât primii oameni pe fundul Groapei Marianelor?', '1960', '1860|1760|2020', '🚢', 'Primii oameni au coborât acolo în anul 1960.'],
         ['Cu ce au coborât primii oameni în Groapa Marianelor?', 'cu un batiscaf', 'cu o barcă cu vâsle|cu un elicopter|cu o plută', '🚢', 'Ei au coborât cu un batiscaf, un vas special pentru adâncuri.'],
@@ -265,7 +265,7 @@
         ['Ce este un robot?', 'o mașină care face treburi', 'un animal|o plantă|un fel de mâncare', '🤖', 'Un robot este o mașină care face singură anumite treburi.'],
         ['Ce urmează un robot când lucrează?', 'un program', 'un fluture|o melodie|un nor', '📋', 'Robotul lucrează urmând un program.'],
         ['Ce sunt „simțurile” unui robot?', 'senzorii', 'roțile|bateriile|șuruburile', '👀', 'Senzorii sunt „simțurile” robotului.'],
-        ['Ce îi spun senzorii robotului?', 'ce se află în jurul lui', 'ce zi este mâine|ce culoare îi place|cum se numește', '👀', 'Senzorii îi spun robotului ce se află în jurul lui.'],
+        ['Ce îi spun senzorii robotului?', 'ce e în jurul lui', 'ce zi este mâine|ce culoare îi place|cum se numește', '👀', 'Senzorii îi spun robotului ce se află în jurul lui.'],
         ['Ce pune în mișcare brațele și roțile robotului?', 'motoarele', 'senzorii|programul|vopseaua', '⚙️', 'Motoarele pun în mișcare brațele și roțile robotului.'],
         ['Ce mișcă motoarele unui robot?', 'brațele și roțile', 'norii și ploaia|cărțile din raft|Luna', '⚙️', 'Motoarele îi mișcă robotului brațele și roțile.'],
         ['Din ce limbă vine cuvântul „robot”?', 'din limba cehă', 'din limba chineză|din limba latină|din limba greacă', '🗣️', 'Cuvântul „robot” vine din limba cehă.'],
@@ -331,7 +331,7 @@
         ['Ce calculează aparatul din timpul în care ajunge semnalul?', 'cât de departe e satelitul', 'cât de cald e afară|cât costă un bilet|câți ani are', '📏', 'Din timpul semnalului, aparatul calculează cât de departe este satelitul.'],
         ['Adevărat sau fals? Aparatul află distanța până la satelit din timpul în care ajunge semnalul.', 'Adevărat', 'Fals', '📏', 'Cu cât semnalul face mai mult timp, cu atât satelitul este mai departe.'],
         ['De la câți sateliți, cel puțin, are nevoie aparatul ca să afle exact unde este?', 'de la patru', 'de la unul|de la o sută|de la niciunul', '4️⃣', 'Aparatul are nevoie de semnale de la cel puțin patru sateliți.'],
-        ['De ce are nevoie aparatul de semnale de la patru sateliți?', 'ca să afle exact unde este', 'ca să cânte|ca să se încălzească|ca să facă poze', '📍', 'Cu semnale de la patru sateliți, aparatul află exact unde este.'],
+        ['De ce are nevoie aparatul de semnale de la patru sateliți?', 'ca să afle unde este', 'ca să cânte|ca să se încălzească|ca să facă poze', '📍', 'Cu semnale de la patru sateliți, aparatul află exact unde este.'],
       ]],
   ]);
 
@@ -341,7 +341,7 @@
         ['🌊', 'Dunărea se varsă în Marea Neagră prin trei brațe: Chilia, Sulina și Sfântu Gheorghe.'],
         ['🏅', 'Delta Dunării este pe lista patrimoniului mondial UNESCO, ca loc deosebit al întregii lumi.'],
         ['🐦', 'În Delta Dunării trăiesc peste trei sute de specii de păsări.'],
-        ['🦩', 'În Delta Dunării se află cea mai mare colonie de pelicani din Europa.'],
+        ['🪶', 'În Delta Dunării se află cea mai mare colonie de pelicani din Europa.'],
         ['🌾', 'Delta Dunării are una dintre cele mai mari întinderi de stuf din lume.'],
       ],
       [
@@ -351,10 +351,10 @@
         ['Pe ce listă se află Delta Dunării?', 'patrimoniul mondial UNESCO', 'lista de cumpărături|lista deșerturilor|lista vulcanilor', '🏅', 'Delta Dunării este pe lista patrimoniului mondial UNESCO.'],
         ['Câte specii de păsări trăiesc în Delta Dunării?', 'peste trei sute', 'una|cinci|zece', '🐦', 'În Delta Dunării trăiesc peste trei sute de specii de păsări.'],
         ['Adevărat sau fals? În Delta Dunării trăiesc peste trei sute de specii de păsări.', 'Adevărat', 'Fals', '🐦', 'Delta Dunării este un adevărat paradis al păsărilor.'],
-        ['Ce păsări au în Delta Dunării cea mai mare colonie din Europa?', 'pelicanii', 'pinguinii|struții|papagalii', '🦩', 'În Delta Dunării este cea mai mare colonie de pelicani din Europa.'],
-        ['Unde se află cea mai mare colonie de pelicani din Europa?', 'în Delta Dunării', 'pe Transfăgărășan|în Salina Turda|pe Vârful Moldoveanu', '🦩', 'Cea mai mare colonie de pelicani din Europa se află în Delta Dunării.'],
+        ['Ce păsări au în Delta Dunării cea mai mare colonie din Europa?', 'pelicanii', 'pinguinii|struții|papagalii', '🪶', 'În Delta Dunării este cea mai mare colonie de pelicani din Europa.'],
+        ['Unde se află cea mai mare colonie de pelicani din Europa?', 'în Delta Dunării', 'pe Transfăgărășan|în Salina Turda|pe Vârful Moldoveanu', '🪶', 'Cea mai mare colonie de pelicani din Europa se află în Delta Dunării.'],
         ['Ce plantă acoperă întinderi foarte mari în Delta Dunării?', 'stuful', 'cactusul|bambusul|palmierul', '🌾', 'Delta Dunării are una dintre cele mai mari întinderi de stuf din lume.'],
-        ['Cât de mare este întinderea de stuf din Delta Dunării?', 'una dintre cele mai mari din lume', 'cât o grădină mică|cât un ghiveci|cât o curte', '🌾', 'Întinderea de stuf din Deltă este una dintre cele mai mari din lume.'],
+        ['Cât de mare este întinderea de stuf din Delta Dunării, față de altele din lume?', 'una dintre cele mai mari', 'cât o grădină mică|cât un ghiveci|cât o curte', '🌾', 'Întinderea de stuf din Deltă este una dintre cele mai mari din lume.'],
       ]],
     ['comori-sub-pamant', 'Comori sub pământ', '🧊',
       [
@@ -406,7 +406,7 @@
       ],
       [
         ['Peste ce munți trece Transfăgărășanul?', 'peste Munții Făgăraș', 'peste Munții Alpi|peste Munții Himalaya|peste Munții Anzi', '🛣️', 'Transfăgărășanul trece peste Munții Făgăraș.'],
-        ['Ce are Transfăgărășanul foarte multe?', 'curbe strânse', 'semafoare|poduri peste mare|tuneluri de gheață', '🛣️', 'Transfăgărășanul are foarte multe curbe strânse.'],
+        ['Cum este drumul Transfăgărășan?', 'cu multe curbe strânse', 'drept ca o riglă|pe sub mare|făcut din gheață', '🛣️', 'Transfăgărășanul are foarte multe curbe strânse.'],
         ['Până la ce înălțime urcă Transfăgărășanul?', 'peste două mii de metri', 'zece metri|o sută de metri|cincizeci de metri', '🏞️', 'Transfăgărășanul urcă la peste două mii de metri.'],
         ['Lângă ce lac urcă Transfăgărășanul?', 'lângă lacul Bâlea', 'lângă Marea Neagră|lângă lacul din Salina Turda|lângă Nil', '🏞️', 'Sus, Transfăgărășanul trece pe lângă lacul Bâlea.'],
         ['Când este închisă partea de sus a Transfăgărășanului?', 'iarna', 'vara|doar lunea|niciodată', '❄️', 'Partea de sus a Transfăgărășanului este închisă iarna.'],

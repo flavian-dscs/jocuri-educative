@@ -12,7 +12,7 @@ const { catalog } = require('../server/catalog');
 
 test('catalogul: fiecare lecție „Știai că?” are 5 fapte și 10 întrebări', () => {
   const C = catalog();
-  for (const g of [0, 1]) {
+  for (const g of [0, 1, 2, 3, 4]) {
     const ls = [...C.lectii.values()].filter((l) => l.subject === 'stiai' && l.grade === g);
     assert.equal(ls.length, 20, `clasa ${g}: 20 de lecții`);
     assert.equal(new Set(ls.map((l) => l.unitate)).size, 5, `clasa ${g}: 5 unități`);
@@ -99,7 +99,7 @@ test('Știai că?: drum, faptul zilei, abțibild, recapitulare, duel', async () 
 
     // duelul „cine știe mai multe?”: domeniul există și dă întrebări (și la pregătitoare)
     const Du = require('../server/duel');
-    for (const g of [0, 1]) {
+    for (const g of [0, 1, 2, 3, 4]) {
       assert.ok(Du.domenii(g).some((x) => x.id === 'stiai'), `domeniu la clasa ${g}`);
       const q = Du.intrebari(g, 'stiai', 12345);
       assert.ok(q.length === Du.N && q.every((x) => x.materie === 'stiai'), `întrebări la clasa ${g}`);

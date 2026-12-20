@@ -65,9 +65,9 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     await alt('POST', '/inscriere', { email: 'tata@ex.ro', password: 'parola123', acord: true });
     assert.equal((await alt('GET', `/copii/${ana.id}/drum`)).status, 404);
 
-    // drumul: doar matematică și română, prima lecție deschisă
+    // drumul: matematică, română și „Știai că?”, prima lecție deschisă
     let d = (await p('GET', `/copii/${ana.id}/drum`)).body;
-    assert.deepEqual(d.materii.map((m) => m.subject), ['matematica', 'romana']);
+    assert.deepEqual(d.materii.map((m) => m.subject), ['matematica', 'romana', 'stiai']);
     const mate = d.materii[0].unitati.flatMap((u) => u.lectii);
     assert.equal(mate[0].blocata, false);
     assert.equal(mate[1].blocata, true);
