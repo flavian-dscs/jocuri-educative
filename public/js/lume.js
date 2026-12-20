@@ -196,6 +196,8 @@ export class Lume {
       const dt = Math.min(0.05, (t - this.ultim) / 1000);
       this.ultim = t;
       this.pas(dt);
+      // la rotirea telefonului „resize” poate veni înainte de noua așezare: verificăm la fiecare cadru
+      if (this.el.clientWidth !== this.lw || this.el.clientHeight !== this.lh) this.marime();
       this.renderer.render(this.scene, this.camera);
     };
     this.raf = requestAnimationFrame(bucla);
@@ -693,7 +695,10 @@ export class Lume {
   marime() {
     const w = this.el.clientWidth || 300;
     const h = this.el.clientHeight || 300;
-    this.renderer.setSize(w, h);
+    this.lw = this.el.clientWidth;
+    this.lh = this.el.clientHeight;
+    // fără mărimi fixe în stil: pânza rămâne 100% din scenă, chiar dacă telefonul se rotește
+    this.renderer.setSize(w, h, false);
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
   }

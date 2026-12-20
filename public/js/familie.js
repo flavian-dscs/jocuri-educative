@@ -2344,7 +2344,9 @@ async function orasEcran(c, cartierId = 'centru', { online = null } = {}) {
   // 👫 cu un prieten: unde e el și reacțiile (fără chat)
   const prietenEl = h('div', { class: 'oras-prieten' });
   const reactiiEl = h('div', { class: 'oras-reactii' });
-  const ecran = h('div', { class: 'lume-ecran oras' }, sus, scena, turaEl, online ? prietenEl : null, online ? reactiiEl : null, kooliEl, strat);
+  // sub bara de sus: scena 3D și etichetele ei (tura, prietenul, reacțiile), măsurate de la marginea scenei
+  const zona = h('div', { class: 'oras-zona' }, scena, turaEl, online ? prietenEl : null, online ? reactiiEl : null);
+  const ecran = h('div', { class: 'lume-ecran oras' }, sus, zona, kooliEl, strat);
   document.body.append(ecran);
   document.body.classList.add('lume-deschisa');
 
