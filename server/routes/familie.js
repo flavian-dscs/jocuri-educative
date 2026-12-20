@@ -18,6 +18,7 @@ const { className } = require('../domain');
 const Pr = require('../promisiune');
 const LA = require('../lectii-animate');
 const SC = require('../setari-copil');
+const TB = require('../timp-bonus');
 
 const COOKIE = 'je_familie';
 const ZILE_SESIUNE = 60;
@@ -259,6 +260,7 @@ function copilOut(s) {
     promisiune: Pr.stare(s.id),
     kooli: require('../kooli').profil(s.id),
     setari: SC.pentru(s.id, F.gradeOf(s)),
+    timp_bonus: TB.stare(s.id),
   };
 }
 router.get('/eu', (req, res) => {
@@ -441,7 +443,7 @@ router.get('/copii/:id/desene', (req, res) => res.json({ desene: require('./dese
 router.get('/copii/:id/setari', (req, res) => {
   const p = zonaParinte(req);
   const s = copilul(req, p);
-  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, premium: F.premium(p.id) });
+  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), limite: SC.LIMITE_MIN, premium: F.premium(p.id), bonus: { ...TB.setari(s.id), praguri: TB.PRAGURI, minute_opt: TB.MINUTE, seturi_opt: TB.SETURI, istoric: TB.istoric(s.id) } });
 });
 router.put('/copii/:id/setari', (req, res) => {
   const p = zonaParinte(req);
@@ -453,8 +455,16 @@ router.put('/copii/:id/setari', (req, res) => {
     if (n === 0 || n * 60 > F.LIMITA_SEC) throw new HttpError(402, 'Mai mult timp pe zi e disponibil cu Premium.');
   }
   SC.salveaza(s.id, b);
-  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id) });
+  const bonus = TB.salveaza(s.id, b);
+  res.json({ setari: SC.pentru(s.id, F.gradeOf(s)), alese: SC.alese(s.id), bonus });
 });
+// ---------- timp câștigat cu întrebări (pornit de părinte) ----------
+router.get('/copii/:id/timp-bonus', (req, res) => {
+  const s = copilul(req);
+  res.json({ ...TB.stare(s.id), ramas: F.ramas(s.id) });
+});
+router.post('/copii/:id/timp-bonus', (req, res) => res.json(TB.porneste(copilul(req))));
+router.post('/copii/:id/timp-bonus/:sid', (req, res) => res.json(TB.raspunde(copilul(req), req.params.sid, req.body?.raspunsuri)));
 // ---------- Kooli: turul de la prima intrare, „știi să citești?”, salutul pe nume ----------
 router.post('/copii/:id/kooli', (req, res) => {
   const s = copilul(req);

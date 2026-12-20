@@ -178,11 +178,13 @@
       revansa: () => cere(`${baza}/revansa`, {}).catch(() => {}),
       iese() {
         oprit = true;
-        return cere(`${baza}/iesire`, {}).catch(() => {});
+        // keepalive: cererea pleacă și dacă pagina se închide imediat după
+        return fetch(`${baza}/iesire`, { method: 'POST', keepalive: true, credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: '{}' }).catch(() => {});
       },
     });
     return R;
   }
+  if (ACASA) document.documentElement.classList.add('acasa');
   const RETEA = ACASA?.mod === 'online' && ACASA.online && ACASA.copil ? retea(ACASA) : null;
 
   // ---------- utilitare DOM ----------
@@ -569,7 +571,7 @@
   const ecranMare = () => localStorage.getItem('jocuri:ecran-mare') === '1';
   document.documentElement.classList.toggle('mare', ecranMare());
   function butonEcranMare() {
-    const b = el('button', { class: `btn-mic ${ecranMare() ? 'activ' : ''}`, title: 'Litere mari: întrebările și răspunsurile mai mari, pentru toată clasa' }, 'A+');
+    const b = el('button', { class: `btn-mic btn-litere ${ecranMare() ? 'activ' : ''}`, title: 'Litere mari: întrebările și răspunsurile mai mari, pentru toată clasa' }, 'A+');
     b.onclick = () => {
       localStorage.setItem('jocuri:ecran-mare', ecranMare() ? '0' : '1');
       document.documentElement.classList.toggle('mare', ecranMare());
@@ -979,7 +981,7 @@
         if (!sunetPornit && volum > 0) btnSunet.click(); // ridici volumul: sunetul pornește
       });
       glisor.addEventListener('change', () => (glisor.blur(), sunetPornit && sunet.ok?.())); // un sunet scurt, ca să auzi cât de tare e
-      const btnEcran = el('button', { class: 'btn-mic', title: 'Ecran complet', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()) }, '⛶');
+      const btnEcran = el('button', { class: 'btn-mic btn-ecran', title: 'Ecran complet', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()) }, '⛶');
       // citirea automată: doar când întrebarea e una singură pe ecran (nu pe ecranul împărțit)
       const btnCitire =
         VOCE && (joc.ecran === 'comun' || joc.mod === 'clasa')

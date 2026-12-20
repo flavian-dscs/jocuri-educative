@@ -30,7 +30,7 @@ test('jocurile clasei acasă: catalog, rezultat, joc online între prieteni', as
     const cat = (await p('GET', '/jocuri-clasice')).body.jocuri;
     const x0 = cat.find((g) => g.id === 'x-si-0');
     assert.ok(x0, 'X și 0 e în catalog');
-    assert.deepEqual(x0.moduri, ['singur', 'kooli', 'familie', 'online']);
+    assert.deepEqual(x0.moduri, ['kooli', 'familie', 'online'], 'X și 0 nu se joacă singur');
     assert.ok(!x0.url.includes('#'), 'adresa fără #platforma');
     assert.ok(cat.every((g) => g.moduri.length), 'doar jocuri cu moduri');
 

@@ -295,3 +295,10 @@ html.fara-limita .cronometru { visibility: hidden; }
 .aviz-online { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 50; display: flex; gap: 10px; align-items: center; background: #fff3c2; border-radius: 14px; padding: 10px 14px; font-weight: 800; box-shadow: 0 6px 20px rgba(0,0,0,.15); }
 /* Kooli / prietenul de departe: jumătatea lui de ecran e doar de privit */
 .jumatate.la-kooli, .jumatate.la-distanta { pointer-events: none; }
+/* acasă, pe telefon: bara de sus mai simplă (literele mari și ecranul complet sunt pentru tabla din clasă) */
+html.acasa .bara .titlu { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+@media (max-width: 640px) {
+  html.acasa .bara .btn-litere, html.acasa .bara .btn-ecran { display: none; }
+  html.acasa .bara .titlu { font-size: 1rem; }
+  html.acasa .bara .volum { width: 70px; }
+}

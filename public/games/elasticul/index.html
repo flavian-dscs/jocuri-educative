@@ -23,6 +23,28 @@
   .trepte i { width: 14px; height: 14px; border-radius: 4px; background: rgba(0,0,0,.12); }
   .trepte i.ok { background: #ff4fa3; }
   .parte { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; }
+  /* acasă: singur (toată lățimea), cu Kooli / online (jumătatea celuilalt mai mică) */
+  .vieti { letter-spacing: 1px; white-space: nowrap; }
+  .vieti .stins { opacity: .25; filter: grayscale(1); }
+  .gata-sus { text-align: center; font-weight: 900; font-size: clamp(1.1rem, 3.4vmin, 2rem); color: #c0267a; }
+  .meci.impartit.solo { grid-template-columns: minmax(0, 1fr); }
+  .meci.impartit.solo .jumatate.left { border-right: 0; }
+  .meci.impartit.cu-mic { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+  .meci.impartit.cu-mic.mic-left { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+  @media (max-width: 760px) {
+    .meci.impartit.cu-mic, .meci.impartit.cu-mic.mic-left { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+    .jumatate.mic { order: -1; padding: 6px 10px; gap: 4px; border-right: 0; border-bottom: 3px solid #fff; }
+    .jumatate.mic .eticheta { font-size: 1rem; }
+    .jumatate.mic .scena { flex: 0 0 auto; height: 70px; min-height: 0; }
+    .jumatate.mic .scena .tinator { font-size: 2rem; }
+    .jumatate.mic .scena .saritor { font-size: 1.8rem; }
+    .jumatate.mic .nivel { font-size: .85rem; }
+    .jumatate.mic .cronometru { display: none; }
+    .jumatate.mic .parte { flex: 0 0 auto; min-height: 1.6em; }
+    .jumatate.mic .intrebare > :not(.cine-raspunde) { display: none; }
+    .jumatate.mic .mesaj-mare { font-size: 1.2rem; }
+    .jumatate.mic .gata-sus { font-size: 1rem; }
+  }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -72,6 +94,46 @@
   const SARITURI = 2; // sărituri corecte la rând pentru fiecare înălțime
   const TIMP = 240;
 
+  const VIETI = 3; // singur: de câte ori te poți încurca în elastic
+
+  /**
+   * Online: fiecare telefon își joacă jumătatea lui, iar jumătatea celuilalt e „oglinda” lui (din răspunsurile care vin).
+   * Cine a sărit primul „la gât”: fiecare telefon își măsoară timpul de la start și îl trimite („sosire”); cine primește
+   * sosirea celuilalt înainte să termine el se oprește și răspunde „n-am ajuns” (t: null). Așa ambele telefoane au aceleași
+   * date (timpii și răspunsurile corecte ale fiecăruia) și hotărăsc la fel, oricât ar întârzia mesajele.
+   */
+  function cursaOnline(ctx, { opreste, final }) {
+    const EU = ctx.eu;
+    const EL = EU === 'left' ? 'right' : 'left';
+    const t0 = performance.now();
+    let eu = null;
+    let hotarat = false;
+    const decide = (tEu, cEu, tEl, cEl) => {
+      if (hotarat) return;
+      hotarat = true;
+      const t = { [EU]: tEu, [EL]: tEl };
+      const w = t[EU] == null ? EL : t[EL] == null ? EU : t.left <= t.right ? 'left' : 'right';
+      final(w, { [EU]: cEu, [EL]: cEl });
+    };
+    ctx.asculta('sosire', (d) => {
+      if (hotarat || !d) return;
+      if (eu) return decide(eu.t, eu.c, d.t, d.c);
+      const c = opreste();
+      ctx.trimite('sosire', { t: null, c });
+      decide(null, c, d.t, d.c);
+    });
+    return {
+      ajuns(c) {
+        if (eu || hotarat) return;
+        eu = { t: Math.round(performance.now() - t0), c };
+        ctx.trimite('sosire', eu);
+      },
+    };
+  }
+  // singur: recordul (cea mai mare înălțime sărită), pe acest dispozitiv
+  const RECORD = 'elasticul:record';
+  const citesteRecord = () => Number(localStorage.getItem(RECORD) || 0) || 0;
+
   Joc.porneste({
     id: 'elasticul',
     titlu: 'Elasticul',
@@ -86,11 +148,55 @@
       'Cu cât elasticul e mai sus, cu atât ai mai puțin timp de gândire.',
       'Câștigă primul care sare elasticul „la gât”. Dacă jucați pe timp, la final câștigă cine a ajuns mai sus.',
     ],
+    reguliAcasa: {
+      singur: [
+        'La fiecare înălțime trebuie să răspunzi corect de 2 ori la rând („în” și „afară”).',
+        `Răspuns greșit sau timp expirat = te-ai încurcat în elastic și pierzi o inimioară. Ai ${VIETI}: ❤️❤️❤️.`,
+        'Cu cât elasticul e mai sus, cu atât ai mai puțin timp de gândire.',
+        'Cât de sus ajungi? Încearcă să sari elasticul „la gât”!',
+      ],
+      kooli: [
+        'Tu și Kooli săriți în același timp, fiecare la elasticul lui.',
+        'La fiecare înălțime trebuie să răspunzi corect de 2 ori la rând („în” și „afară”).',
+        'Răspuns greșit sau timp expirat = te-ai încurcat în elastic: o iei de la capăt la aceeași înălțime. Și Kooli se mai încurcă!',
+        'Câștigă primul care sare elasticul „la gât”.',
+      ],
+      familie: [
+        'Doi jucători, fiecare pe jumătatea lui de ecran, joacă în același timp.',
+        'La fiecare înălțime trebuie să răspunzi corect de 2 ori la rând („în” și „afară”).',
+        'Răspuns greșit sau timp expirat = te-ai încurcat în elastic: o iei de la capăt la aceeași înălțime.',
+        'Cu cât elasticul e mai sus, cu atât ai mai puțin timp de gândire.',
+        'Câștigă primul care sare elasticul „la gât”.',
+      ],
+      online: [
+        'Fiecare sare pe telefonul lui, în același timp. Sus vezi cât de sus a ajuns prietenul tău.',
+        'La fiecare înălțime trebuie să răspunzi corect de 2 ori la rând („în” și „afară”).',
+        'Răspuns greșit sau timp expirat = te-ai încurcat în elastic: o iei de la capăt la aceeași înălțime.',
+        'Câștigă primul care sare elasticul „la gât”.',
+      ],
+    },
+    descriereAcasa: {
+      singur: 'Elasticul urcă de la glezne până la gât. Sari corect de două ori la rând ca să treci mai sus! Cât de sus ajungi?',
+    },
     meci(ctx) {
+      const PARTI = ctx.solo ? ['left'] : ['left', 'right'];
       const stare = {};
       let ramas = ctx.durata;
-      for (const side of ['left', 'right']) stare[side] = jumatate(side);
+      // acasă: singur = doar jumătatea ta, pe toată lățimea; cu Kooli / online = jumătatea celuilalt e mai mică
+      const mic = PARTI.find((x) => !ctx.esteLocal(x));
+      if (ctx.solo) ctx.zona.classList.add('solo');
+      if (mic) ctx.zona.classList.add('cu-mic', `mic-${mic}`);
+      for (const side of PARTI) stare[side] = jumatate(side);
       const scor = (s) => s.nivel * 10 + s.serie;
+      const scoruri = () => Object.fromEntries(PARTI.map((x) => [x, stare[x].corecte]));
+      const cursa = ctx.online
+        ? cursaOnline(ctx, {
+            // celălalt a terminat primul: jucătorul de pe acest telefon se oprește (fără alte răspunsuri)
+            opreste: () => stare[ctx.eu].opreste(),
+            final: (w, scores) =>
+              ctx.dupa(700, () => ctx.sfarsit({ winner: w, scores, mesaj: `${ctx.jucator(w).nume} a sărit elasticul la gât! 🤸`, viu: { emoji: '🤸' } })),
+          })
+        : null;
       ctx.interval(1000, () => {
         if (!ctx.durata) return;
         ramas--;
@@ -103,10 +209,14 @@
 
       function jumatate(side) {
         const j = ctx.jucator(side);
-        const s = { nivel: 0, serie: 0, corecte: 0 };
+        const local = ctx.esteLocal(side);
+        // texte: pe jumătatea lui Kooli / a prietenului de departe, la persoana a treia
+        const tu = local || !ctx.acasa;
+        const s = { nivel: 0, serie: 0, corecte: 0, vieti: VIETI, oprit: false, nod: null };
         s.ceas = el('span', { class: 'ceas' }, ctx.ceas(ctx.durata));
+        const vietiEl = ctx.solo ? el('span', { class: 'vieti', 'aria-label': 'inimioare' }) : null;
         const elastic = el('div', { class: 'elastic' });
-        const saritor = el('div', { class: 'saritor' }, '🙋');
+        const saritor = el('div', { class: 'saritor' }, j.bot ? '🤖' : '🙋');
         const nivelEl = el('div', { class: 'nivel' });
         const puncte = el('span', { class: 'puncte' });
         const trepte = el('div', { class: 'trepte' }, NIVELURI.map(() => el('i')));
@@ -115,8 +225,8 @@
         ctx.zona.append(
           el(
             'section',
-            { class: `jumatate ${side}` },
-            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.nume), trepte, s.ceas),
+            { class: `jumatate ${side}${ctx.esteBot(side) ? ' la-kooli mic' : ctx.laDistanta(side) ? ' la-distanta mic' : ''}` },
+            el('div', { class: 'eticheta' }, el('span', { class: 'nume' }, j.bot ? `🤖 ${j.nume}` : j.nume), trepte, ctx.solo ? vietiEl : ctx.acasa ? null : s.ceas),
             el('div', { class: 'scena' }, el('span', { class: 'tinator a' }, '🙆'), el('span', { class: 'tinator b' }, '🙆‍♂️'), elastic, saritor, nivelEl),
             el('div', { class: 'cronometru' }, cron),
             parte,
@@ -129,6 +239,7 @@
           nivelEl.replaceChildren(`Elasticul e ${n.nume} `, puncte);
           puncte.textContent = '●'.repeat(s.serie) + '○'.repeat(SARITURI - s.serie);
           [...trepte.children].forEach((t, i) => t.classList.toggle('ok', i < s.nivel));
+          if (vietiEl) vietiEl.replaceChildren(...Array.from({ length: VIETI }, (_, i) => el('span', { class: i < s.vieti ? '' : 'stins' }, '❤️')));
         }
         const anim = (cls) => {
           saritor.classList.remove('sare', 'cade');
@@ -136,17 +247,42 @@
           saritor.classList.add(cls);
         };
 
+        // singur: s-au terminat inimioarele (sau ai sărit tot) → cât de sus ai ajuns și recordul
+        function finalSingur(totul) {
+          const rec = citesteRecord();
+          const nou = s.nivel > rec;
+          if (nou) localStorage.setItem(RECORD, String(s.nivel));
+          const pana = s.nivel ? NIVELURI[s.nivel - 1].nume : null;
+          ctx.dupa(totul ? 300 : 1600, () =>
+            ctx.sfarsit({
+              winner: totul ? 'left' : 'right',
+              scores: { left: s.corecte },
+              titlu: totul ? 'Ai sărit elasticul la gât! 🤸' : pana ? `Ai sărit elasticul ${pana}!` : 'Data viitoare iese!',
+              mesaj: totul
+                ? 'Toate înălțimile, de la glezne până la gât. Bravo!'
+                : nou && rec
+                  ? 'Record nou! 🎉 Mai încerci? Poți ajunge și mai sus!'
+                  : rec && !nou
+                    ? `Recordul tău: ${NIVELURI[rec - 1].nume}. Mai încerci?`
+                    : 'S-au terminat inimioarele. Mai încerci? Poți ajunge și mai sus!',
+              scorText: `${s.corecte === 1 ? '1 răspuns corect' : `${s.corecte} răspunsuri corecte`}`,
+            }),
+          );
+        }
+
         let ceasIntrebare = null;
         function urmatoarea() {
+          if (s.oprit) return;
           const n = NIVELURI[s.nivel];
           const ex = ctx.intrebare(side);
           let gata = false;
-          const nod = ctx.raspunsuri(ex, {
+          const nod = (s.nod = ctx.raspunsuri(ex, {
             taste: ctx.tasteFor(side),
             onRaspuns(corect) {
               gata = true;
               clearTimeout(ceasIntrebare);
               cron.style.transition = 'none';
+              if (s.oprit) return;
               if (corect) {
                 s.corecte++;
                 s.serie++;
@@ -159,9 +295,16 @@
                   ctx.sunet.fanfaraMica();
                   if (s.nivel >= NIVELURI.length) {
                     deseneaza();
+                    if (ctx.solo) return finalSingur(true);
+                    if (ctx.online) {
+                      // cine a fost primul o hotărăsc mesajele „sosire” (vezi cursaOnline), nu ceasul acestui telefon
+                      parte.replaceChildren(el('div', { class: 'gata-sus' }, tu ? '🤸 Ai sărit elasticul la gât!' : `🤸 ${j.nume} a sărit elasticul la gât!`));
+                      if (local) cursa.ajuns(s.corecte);
+                      return;
+                    }
                     return ctx.sfarsit({
                       winner: side,
-                      scores: { left: stare.left.corecte, right: stare.right.corecte },
+                      scores: scoruri(),
                       mesaj: `${j.nume} a sărit elasticul la gât! 🤸`,
                       viu: { emoji: '🤸' },
                     });
@@ -175,14 +318,16 @@
                 anim('cade');
                 ctx.sunet.aterizare();
                 ctx.sunet.gresit();
+                if (ctx.solo) s.vieti--;
                 deseneaza();
-                parte.append(el('div', { class: 'mesaj-mare' }, 'Te-ai încurcat în elastic! 🙈'));
+                parte.append(el('div', { class: 'mesaj-mare' }, tu ? 'Te-ai încurcat în elastic! 🙈' : `${j.nume} s-a încurcat în elastic! 🙈`));
+                if (ctx.solo && s.vieti <= 0) return finalSingur(false);
                 ctx.dupa(2200, urmatoarea);
               }
             },
-          });
+          }));
           parte.replaceChildren(nod);
-          // cronometrul întrebării
+          // cronometrul întrebării (pe jumătatea prietenului de departe e doar de privit: timpul lui îl măsoară telefonul lui)
           cron.style.transition = 'none';
           cron.style.transform = 'scaleX(1)';
           void cron.offsetWidth;
@@ -190,6 +335,13 @@
           cron.style.transform = 'scaleX(0)';
           ceasIntrebare = ctx.dupa(n.timp * 1000, () => !gata && nod.expira(), nod.ex);
         }
+        // online: celălalt a sărit primul la gât → nu mai răspunzi (întrebarea de acum rămâne fără răspuns)
+        s.opreste = () => {
+          s.oprit = true;
+          clearTimeout(ceasIntrebare);
+          s.nod?.classList.add('blocat');
+          return s.corecte;
+        };
         deseneaza();
         urmatoarea();
         return s;

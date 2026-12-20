@@ -78,7 +78,8 @@ function limitaSec(studentId, prem) {
 /** Secunde rămase azi (null = fără limită). */
 function ramas(studentId, prem) {
   const lim = limitaSec(studentId, prem);
-  return lim == null ? null : Math.max(0, lim - timpAzi(studentId));
+  // timpul câștigat azi cu întrebări (dacă părintele l-a pornit) se adună la limită
+  return lim == null ? null : Math.max(0, lim + require('./timp-bonus').secAzi(studentId) - timpAzi(studentId));
 }
 
 // ---------- clasa pregătitoare ----------
@@ -277,6 +278,8 @@ function unesteCopii(din, spre) {
     run('DELETE FROM student_stickers WHERE student_id = ?', din.id);
     run('UPDATE sticker_events SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE game_results SET student_id = ? WHERE student_id = ?', spre.id, din.id);
+    require('./joc-online'); // jocurile clasei jucate acasă
+    run('UPDATE jocuri_acasa SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE stele_copil SET student_id = ? WHERE student_id = ?', spre.id, din.id); // steluțele și Promisiunea merg cu copilul
     run('UPDATE promisiuni SET student_id = ? WHERE student_id = ?', spre.id, din.id);
     run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', din.xp, din.coins, spre.id);

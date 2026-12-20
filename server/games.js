@@ -76,7 +76,10 @@ const GAMES = [
 // (un joc apare acolo doar după ce a fost adaptat: singur, cu Kooli, cu familia pe același telefon, online cu un prieten).
 const TOATE = ['singur', 'kooli', 'familie', 'online'];
 const ACASA = {
-  'x-si-0': TOATE,
+  'x-si-0': ['kooli', 'familie', 'online'], // X și 0 nu are sens singur
+  sotron: TOATE,
+  elasticul: TOATE,
+  'edu-olympics': TOATE,
 };
 // doar pentru testele jocurilor în lucru: JOCURI_ONLINE_TEST=sotron,fazan le face jucabile în toate modurile
 if (process.env.JOCURI_ONLINE_TEST) for (const id of process.env.JOCURI_ONLINE_TEST.split(',')) ACASA[id.trim()] ||= TOATE;

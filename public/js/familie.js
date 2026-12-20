@@ -366,6 +366,8 @@ async function setariCopil(c) {
       d.setari = r.setari;
       d.alese = r.alese;
       c.setari = r.setari;
+      if (r.bonus) Object.assign(d.bonus, r.bonus);
+      if (camp === 'bonus') return setariCopil(c);
       mesaj.replaceChildren(h('div', { class: 'f-ok' }, 'Salvat ✓'));
       aplicaAccesibilitate(c);
     } catch (e) {
@@ -392,6 +394,7 @@ async function setariCopil(c) {
     card(h('h2', {}, '⏱️ Timpul pe zi'),
       h('p', { class: 'f-mic' }, `Recomandat pentru vârsta lui ${c.first_name}: ${d.setari.recomandare}. Cu 2 minute înainte de final, copilul e anunțat, iar ce a început termină liniștit.`),
       h('div', { class: 'f-alege' }, radio('limita_min', null, lim, d.premium ? 'Implicit: fără limită' : `Implicit: ${minGratuit} minute pe zi`, null), ...optLimita)),
+    cardTimpBonus(c, d, salveaza, radio),
     card(h('h2', {}, '🐢 Fără cronometru'),
       h('p', { class: 'f-mic' }, 'Fără bara de timp la întrebări și fără puncte pentru viteză. Ajută copiii care gândesc mai încet, pe cei cu dislexie, ADHD sau emoții la teste. Implicit e pornit la pregătitoare și clasa I.'),
       h('div', { class: 'f-alege' },
@@ -406,6 +409,28 @@ async function setariCopil(c) {
       comutator('contrast', 'Contrast mare', 'culori mai puternice, contur la butoane'),
       comutator('voce_lenta', 'Voce mai lentă', 'vocile din lecții și jocuri vorbesc mai rar')),
   );
+}
+
+// timpul câștigat cu întrebări: doar dacă îl pornește părintele
+function cardTimpBonus(c, d, salveaza, radio) {
+  const b = d.bonus;
+  if (!b) return null;
+  const faraLimita = d.alese.limita_min === 0 || (d.alese.limita_min == null && d.premium);
+  const zile = (b.istoric || []).filter((z) => z.incercari);
+  return card(h('h2', {}, '🎯 Timp câștigat cu întrebări'),
+    h('p', { class: 'f-mic' }, `Când se termină timpul de azi, ${c.first_name} poate răspunde la un set de 5 întrebări din materia clasei. Dacă răspunde bine la câte ați ales, primește câteva minute în plus. Hotărâți voi dacă vreți asta.`),
+    faraLimita ? h('p', { class: 'f-mic' }, 'ℹ️ Acum nu e nicio limită pe zi, deci timpul câștigat nu se folosește până nu alegeți o limită.') : null,
+    h('label', { class: 'f-comutator' },
+      h('input', { type: 'checkbox', checked: !!b.activ, onchange: (ev) => salveaza('bonus', ev.target.checked ? 1 : 0) }),
+      h('span', {}, h('b', {}, 'Poate câștiga timp în plus'), h('small', {}, 'apare pe ecranul „Gata pe azi!”'))),
+    b.activ ? h('div', {},
+      h('h3', {}, 'Câte răspunsuri corecte din 5?'),
+      h('div', { class: 'f-alege' }, ...b.praguri.map((n) => radio('bonus_prag', n, b.prag, `${n} din 5`, n === 3 ? 'mai ușor' : n === 5 ? 'toate corecte' : 'recomandat'))),
+      h('h3', {}, 'Câte minute primește?'),
+      h('div', { class: 'f-alege' }, ...b.minute_opt.map((n) => radio('bonus_min', n, b.minute, `${n} minute`))),
+      h('h3', {}, 'De câte ori pe zi?'),
+      h('div', { class: 'f-alege' }, ...b.seturi_opt.map((n) => radio('bonus_seturi', n, b.seturi, n === 1 ? 'o dată' : `de ${n} ori`, `cel mult ${n * b.minute} minute în plus pe zi`))),
+      zile.length ? h('p', { class: 'f-mic' }, `Ultimele zile: ${zile.map((z) => `${z.zi.slice(8, 10)}.${z.zi.slice(5, 7)}: ${z.castigate}/${z.incercari} seturi, +${z.minute} min`).join(' · ')}`) : null) : null);
 }
 
 async function zonaParinte(mesajSus) {
@@ -3959,8 +3984,70 @@ function gataPeAzi(c, mic) {
       h('p', {}, '🖍️ Desenează pe o foaie ce ți-a plăcut cel mai mult.')),
     pusaDeParinte ? null : h('p', { class: 'f-mic f-centru' }, 'Vrei să mai înveți? Roagă-ți mama sau tatăl să încerce Premium: poți învăța cât vrei. ⭐'),
   ];
+  // timpul câștigat cu întrebări: doar dacă l-a pornit părintele
+  const bonus = h('div', {});
+  if (c?.id) api(`/copii/${c.id}/timp-bonus`).then((b) => { if (b.poate) bonus.replaceChildren(ofertaTimpBonus(c, b)); }).catch(() => {});
+  continut.splice(3, 0, bonus);
   if (mic) return card(...continut);
   pagina(card(...continut, h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: () => acasa(c) }, '🗺️ Vezi drumul'), h('button', { class: 'f-btn alb', onclick: cineInvata }, '👥 Profiluri'))));
+}
+const ofertaTimpBonus = (c, b) => h('div', { class: 'f-bonus-oferta' },
+  h('div', { class: 'ic' }, '🎯'),
+  h('div', {}, h('b', {}, `Mai vrei ${b.minute} minute?`), h('small', {}, `Răspunde bine la ${b.prag} din ${b.n} întrebări și le câștigi!${b.castigate ? ` (azi ai câștigat deja ${b.min_castigate} min)` : ''}`)),
+  h('button', { class: 'f-btn', onclick: () => timpBonus(c) }, 'Încerc! 💪'));
+
+// setul de 5 întrebări pentru timp în plus: răspunsurile se verifică pe server, la final
+async function timpBonus(c) {
+  pagina(card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
+  let set;
+  try {
+    set = await api(`/copii/${c.id}/timp-bonus`, {});
+  } catch (e) {
+    return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => gataPeAzi(c) }, '← Înapoi'))));
+  }
+  const ales = [];
+  const arata = (i) => {
+    const q = set.intrebari[i];
+    let cardQ = null;
+    let gata = false;
+    const alege = (n, btn) => {
+      if (gata) return;
+      gata = true;
+      Kooli.cititor.opreste();
+      btn.classList.add('ales');
+      ales[i] = n;
+      setTimeout(() => (i + 1 < set.intrebari.length ? arata(i + 1) : trimite()), 450);
+    };
+    const variante = q.choices.map((t, n) => h('button', { class: 'f-varianta', onclick: (e) => alege(n, e.currentTarget) }, t));
+    pagina(
+      h('div', { class: 'f-bara' }, h('div', { class: 'nume' }, `🎯 Timp în plus`, h('small', {}, `întrebarea ${i + 1} din ${set.intrebari.length} · ai nevoie de ${set.prag} corecte`)),
+        h('div', { class: 'dreapta' }, h('div', { class: 'f-puncte' }, ...set.intrebari.map((_, k) => h('span', { class: k < i ? 'facut' : k === i ? 'acum' : '' }))))),
+      (cardQ = card(kooliCiteste(c, q, () => cardQ), q.visual ? h('div', { class: 'f-vizual' }, q.visual) : null, h('h2', { class: 'f-intrebare' }, q.prompt), butonSunet(q),
+        h('div', { class: `f-variante ${q.choices.length > 2 && q.choices.every((x) => String(x).length <= 28) ? 'doua' : ''}` }, variante))),
+    );
+  };
+  const trimite = async () => {
+    pagina(card(h('p', { class: 'f-centru' }, 'Verificăm… 🤔')));
+    let r;
+    try {
+      r = await api(`/copii/${c.id}/timp-bonus/${set.id}`, { raspunsuri: ales });
+    } catch (e) {
+      return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => gataPeAzi(c) }, '← Înapoi'))));
+    }
+    c.ramas = r.ramas;
+    if (r.trecut) confettiSimplu();
+    const lista = h('div', { class: 'f-bonus-lista' }, ...set.intrebari.map((q, k) => h('div', { class: r.bine[k] ? 'bine' : 'rau' },
+      h('span', {}, r.bine[k] ? '✅' : '❌'), h('span', {}, q.prompt, r.bine[k] ? null : h('small', {}, `Corect: ${q.choices[r.corect[k]]}`)))));
+    pagina(card(
+      h('div', { class: 'f-luna' }, r.trecut ? '🎉' : '💪'),
+      h('h1', {}, r.trecut ? `Ai câștigat ${r.minute} minute!` : `${r.corecte} din ${r.total}. Aproape!`),
+      h('p', { class: 'f-sub' }, r.trecut ? 'Timpul e al tău. Spor la joacă și la învățat!' : `Îți trebuiau ${r.trebuie} corecte. ${r.stare.poate ? 'Mai încearcă un set!' : 'Ne vedem mâine!'}`),
+      lista,
+      h('div', { class: 'f-rand-btn' },
+        r.trecut ? h('button', { class: 'f-btn', onclick: () => acasa(c) }, '▶️ Continuă') : r.stare.poate ? h('button', { class: 'f-btn', onclick: () => timpBonus(c) }, '🔁 Alt set') : null,
+        h('button', { class: 'f-btn alb', onclick: () => (r.trecut ? cineInvata() : gataPeAzi(c)) }, r.trecut ? '👥 Profiluri' : '← Înapoi'))));
+  };
+  arata(0);
 }
 
 // =================================================================== întrebările
