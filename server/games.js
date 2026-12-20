@@ -80,6 +80,12 @@ const ACASA = {
   sotron: TOATE,
   elasticul: TOATE,
   'edu-olympics': TOATE,
+  fazan: ['kooli', 'familie', 'online'], // joc cu adversar
+  spanzuratoarea: TOATE,
+  'academia-cuvintelor': TOATE,
+  'nu-te-supara-frate': ['kooli', 'familie', 'online'],
+  vapoare: ['kooli', 'familie', 'online'],
+  'matematica-aventurilor': TOATE,
 };
 // doar pentru testele jocurilor în lucru: JOCURI_ONLINE_TEST=sotron,fazan le face jucabile în toate modurile
 if (process.env.JOCURI_ONLINE_TEST) for (const id of process.env.JOCURI_ONLINE_TEST.split(',')) ACASA[id.trim()] ||= TOATE;

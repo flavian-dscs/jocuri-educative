@@ -19,6 +19,7 @@ const Pr = require('../promisiune');
 const LA = require('../lectii-animate');
 const SC = require('../setari-copil');
 const TB = require('../timp-bonus');
+const TS = require('../test-saptamana');
 
 const COOKIE = 'je_familie';
 const ZILE_SESIUNE = 60;
@@ -464,6 +465,15 @@ router.get('/copii/:id/timp-bonus', (req, res) => {
   res.json({ ...TB.stare(s.id), ramas: F.ramas(s.id) });
 });
 router.post('/copii/:id/timp-bonus', (req, res) => res.json(TB.porneste(copilul(req))));
+// ---------- Marea provocare a săptămânii (testul de recapitulare) ----------
+router.get('/copii/:id/marea-provocare', (req, res) => res.json(TS.stare(copilul(req))));
+router.post('/copii/:id/marea-provocare', (req, res) => {
+  const s = copilul(req);
+  if (F.ramas(s.id) === 0) throw new HttpError(429, 'Timpul de azi s-a terminat.');
+  res.json(TS.porneste(s));
+});
+router.post('/copii/:id/marea-provocare/:tid', (req, res) => res.json(TS.raspunde(copilul(req), req.params.tid, req.body?.raspunsuri)));
+router.get('/copii/:id/trofee', (req, res) => res.json(TS.vitrina(copilul(req).id)));
 router.post('/copii/:id/timp-bonus/:sid', (req, res) => res.json(TB.raspunde(copilul(req), req.params.sid, req.body?.raspunsuri)));
 // ---------- Kooli: turul de la prima intrare, „știi să citești?”, salutul pe nume ----------
 router.post('/copii/:id/kooli', (req, res) => {
@@ -586,7 +596,12 @@ router.post('/copii/:id/promisiune/anuleaza', (req, res) => {
 });
 router.get('/copii/:id/raport', (req, res) => {
   const p = zonaParinte(req);
-  res.json(Pr.raport(copilul(req, p), String(req.query.de || '')));
+  const s = copilul(req, p);
+  const r = Pr.raport(s, String(req.query.de || ''));
+  // Marea provocare a săptămânii și minutele câștigate cu întrebări, în săptămâna raportului
+  const prov = TS.pentruParinte(s.id, 60).find((x) => x.saptamana === r.de) || null;
+  const bonus = one('SELECT COUNT(*) AS seturi, COALESCE(SUM(trecut), 0) AS castigate, COALESCE(SUM(sec), 0) / 60 AS minute FROM timp_bonus WHERE student_id = ? AND zi BETWEEN ? AND ? AND corecte IS NOT NULL', s.id, r.de, r.pana);
+  res.json({ ...r, provocare: prov, timp_bonus: bonus.seturi ? bonus : null });
 });
 
 // ---------- lecțiile animate, acasă (pagina /lectie-animata.html?copil=…) ----------

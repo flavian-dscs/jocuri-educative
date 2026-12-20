@@ -75,6 +75,23 @@
   .cu-intrebare .intrebare .vizual { font-size: clamp(2rem, 8vmin, 5rem); }
   .cu-intrebare .jos .varianta { min-height: clamp(70px, 13vmin, 150px); }
   @keyframes urca { from { transform: translateY(30px); opacity: 0; } }
+  /* acasă: flota ta se vede (mai deschis), a celuilalt e ascunsă */
+  .apa.necunoscut.mea { background: #94a3b8 radial-gradient(circle, #e2e8f0 0 13%, transparent 15%); }
+  .apa.necunoscut.mea.oriz:not(.sfarsit) { box-shadow: 3px 0 0 #94a3b8; }
+  .apa.necunoscut.mea.vert:not(.sfarsit) { box-shadow: 0 3px 0 #94a3b8; }
+  /* acasă, pe telefon: mările una sub alta; marea în care tragi e mare, a ta mai mică */
+  @media (max-width: 700px) {
+    .meci.comun[class*=acasa-] { padding: 6px 8px; gap: 4px; }
+    [class*=acasa-] .mari { flex-direction: column; align-items: center; gap: 6px; }
+    [class*=acasa-] .grila { grid-template-columns: repeat(7, clamp(26px, 9vw, 44px)); grid-template-rows: repeat(7, clamp(26px, 9vw, 44px)); padding: 4px; gap: 2px; }
+    [class*=acasa-] .mare-mea { order: 2; }
+    [class*=acasa-] .mare-mea .grila { grid-template-columns: repeat(7, 24px); grid-template-rows: repeat(7, 24px); }
+    [class*=acasa-] .mare-mea .apa { font-size: .8rem; }
+    [class*=acasa-] .marea h2 { font-size: .95rem; }
+    [class*=acasa-] .flota { font-size: .7rem; gap: 6px; }
+    .acasa-familie .grila { grid-template-columns: repeat(7, 28px); grid-template-rows: repeat(7, 28px); }
+    [class*=acasa-] .indemn { font-size: 1.1rem; }
+  }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -119,7 +136,8 @@
   const TIMP_INTREBARE = 20;
 
   // așază vapoarele la întâmplare, fără să se atingă între ele
-  function flota() {
+  // rnd: Math.random la clasă; online, șirul seminței (aceeași flotă pe ambele telefoane)
+  function flota(rnd = Math.random) {
     for (;;) {
       const ocupat = new Set();
       const vapoare = [];
@@ -127,9 +145,9 @@
       for (const len of FLOTA) {
         let pus = false;
         for (let t = 0; t < 200 && !pus; t++) {
-          const oriz = Math.random() < 0.5;
-          const x = Math.floor(Math.random() * (oriz ? N - len + 1 : N));
-          const y = Math.floor(Math.random() * (oriz ? N : N - len + 1));
+          const oriz = rnd() < 0.5;
+          const x = Math.floor(rnd() * (oriz ? N - len + 1 : N));
+          const y = Math.floor(rnd() * (oriz ? N : N - len + 1));
           const cel = Array.from({ length: len }, (_, i) => (oriz ? [x + i, y] : [x, y + i]));
           const atinge = cel.some(([cx, cy]) => {
             for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) if (ocupat.has(`${cx + dx},${cy + dy}`)) return true;
@@ -160,14 +178,40 @@
       'Răspuns greșit = tunul a ratat, iar rândul trece la celălalt.',
       'Câștigă cine scufundă primul toate vapoarele. Dacă jucați pe timp, la final câștigă cine a lovit mai multe căsuțe.',
     ],
+    reguliAcasa: {
+      singur: [
+        'Pirații au o mare de 6 × 6 cu 4 vapoare ascunse: unul de 3 căsuțe, două de 2 și o barcă. Și tu ai o flotă la fel.',
+        'Alegi o căsuță din marea piraților (de exemplu C4) și primești o întrebare.',
+        'Răspuns corect = tragi! 🔥 lovit (mai tragi o dată), 💦 apă.',
+        'Răspuns greșit = trag pirații o dată în flota ta!',
+        'Câștigi dacă scufunzi toate vapoarele piraților înainte să-ți scufunde ei flota.',
+      ],
+      kooli: [
+        'Tu și Kooli aveți câte o mare de 6 × 6 cu 4 vapoare: unul de 3 căsuțe, două de 2 și o barcă. Flota ta o vezi, pe a lui nu!',
+        'Pe rând, alegeți o căsuță din marea celuilalt și răspundeți la o întrebare.',
+        'Răspuns corect = tragi! 🔥 lovit (mai tragi o dată), 💦 apă. Greșit = tunul a ratat.',
+        'Câștigă cine scufundă primul toate vapoarele celuilalt.',
+      ],
+      online: [
+        'Fiecare are o mare de 6 × 6 cu 4 vapoare: unul de 3 căsuțe, două de 2 și o barcă. Flota ta o vezi doar tu!',
+        'Pe rând, alegeți o căsuță din marea celuilalt (de exemplu C4) și răspundeți la o întrebare.',
+        'Răspuns corect = tragi! 🔥 lovit (mai tragi o dată), 💦 apă. Greșit = tunul a ratat.',
+        'Câștigă cine scufundă primul toate vapoarele celuilalt.',
+      ],
+    },
     meci(ctx) {
       const alt = (s) => (s === 'left' ? 'right' : 'left');
-      // marea lui X = flota lui X; în ea trage celălalt
-      const mari = { left: { vapoare: flota(), trase: new Map() }, right: { vapoare: flota(), trase: new Map() } };
+      // marea lui X = flota lui X; în ea trage celălalt. Online, fiecare flotă iese la fel pe ambele telefoane (din sămânța ei)
+      const mari = { left: { vapoare: flota(ctx.randPentru('left')), trase: new Map() }, right: { vapoare: flota(ctx.randPentru('right')), trase: new Map() } };
       const corecte = { left: 0, right: 0 };
       const lovite = { left: 0, right: 0 }; // căsuțe lovite DE jucător
-      let cine = Math.random() < 0.5 ? 'left' : 'right';
+      let cine = ctx.solo ? 'left' : ctx.rand() < 0.5 ? 'left' : 'right';
       let ramas = 0; // secunde; 0 = fără limită de timp
+      // acasă (singur, cu Kooli, online): flota ta o vezi; a celuilalt e ascunsă. La clasă și cu familia (același ecran): ambele ascunse
+      const MEA = ctx.acasa && ctx.mod !== 'familie' ? ctx.eu : null;
+      const cuTu = (s) => !ctx.acasa || ctx.mod === 'familie' || ctx.esteLocal(s);
+      const numeDe = (s) => (ctx.solo && s === 'right' ? 'Pirații' : ctx.jucator(s).nume);
+      let laAlegere = null; // cine atinge acum marea pe acest telefon
 
       const ui = {};
       for (const side of ['left', 'right']) {
@@ -177,18 +221,20 @@
           grila.append(el('span', { class: 'eticheta-g' }, String(y + 1)));
           for (let x = 0; x < N; x++) {
             const k = `${x},${y}`;
-            celule[k] = el('button', { class: 'apa necunoscut', title: `${COL[x]}${y + 1}`, onclick: () => alege(side, k) });
+            celule[k] = el('button', { class: 'apa necunoscut', title: `${COL[x]}${y + 1}`, onclick: () => laAlegere?.(side, k) });
             grila.append(celule[k]);
           }
         }
         const flotaEl = el('div', { class: 'flota' });
-        const mare = el('div', { class: `marea ${side}` }, el('h2', {}, `🌊 Flota: ${ctx.jucator(side).nume}`), grila, flotaEl);
+        const titlu = side === MEA ? `🌊 Flota ta, ${ctx.jucator(side).nume}` : ctx.solo ? '🏴‍☠️ Flota piraților' : `🌊 Flota: ${ctx.jucator(side).nume}`;
+        const mare = el('div', { class: `marea ${side} ${side === MEA ? 'mare-mea' : ''}` }, el('h2', {}, titlu), grila, flotaEl);
         ui[side] = { celule, mare, flotaEl, grila };
       }
       const indemn = el('div', { class: 'indemn' });
       const ceasEl = el('div', { class: 'ceas' });
       const jos = el('div', { class: 'jos' });
       const scoruri = () => ({ ...corecte });
+      if (ctx.acasa) ctx.zona.classList.add('acasa-' + ctx.mod);
 
       /** Bucata de vapor dintr-o căsuță: orientarea și dacă e capăt (pentru desenul vaporului întreg). */
       function bucata(v, k) {
@@ -210,6 +256,7 @@
             else if (r === 'lovit') (c.className = `apa lovit ${bucata(v, k)}`), (c.textContent = '🔥');
             else if (r === 'ratat') (c.className = 'apa ratat'), (c.textContent = '💦');
             else if (r === 'liber') (c.className = 'apa liber'), (c.textContent = '');
+            else if (v && side === MEA) (c.className = `apa necunoscut mea ${bucata(v, k)}`), (c.textContent = '');
             else (c.className = 'apa necunoscut'), (c.textContent = '');
           }
           const raman = m.vapoare.filter((v) => v.lovite.size < v.len).length;
@@ -228,8 +275,8 @@
         const ecran = el(
           'div',
           { class: 'prezentare' },
-          el('h2', {}, '🚢 Cum arată flota fiecărui jucător'),
-          el('p', { class: 'pr-lead' }, 'Fiecare are o mare de 6 × 6 căsuțe, cu 4 vapoare ascunse:'),
+          el('h2', {}, ctx.solo ? '🚢 Cum arată flota ta și a piraților' : '🚢 Cum arată flota fiecărui jucător'),
+          el('p', { class: 'pr-lead' }, ctx.solo ? 'Tu și pirații aveți câte o mare de 6 × 6 căsuțe, cu 4 vapoare:' : 'Fiecare are o mare de 6 × 6 căsuțe, cu 4 vapoare ascunse:'),
           el('div', { class: 'pr-vase' }, rand3(3, 1, 'Crucișătorul', '3 căsuțe una lângă alta'), rand3(2, 2, 'Vaporașul', 'câte 2 căsuțe'), rand3(1, 1, 'Barca', 'o singură căsuță')),
           el('div', { class: 'pr-reguli' },
             el('div', {}, el('span', { class: 'pr-exemplu' }, vasMare(3), vasMare(2, false)), 'Vapoarele stau culcate ↔ sau în picioare ↕ și nu se ating între ele.'),
@@ -237,7 +284,7 @@
             el('div', {}, el('span', { class: 'pr-sim' }, el('i', { class: 'apa lovit nava singur' }, '🔥')), 'Lovit: ai nimerit o bucată de vapor — mai tragi o dată!'),
             el('div', {}, el('span', { class: 'pr-sim' }, vasMare(2)), 'Scufundat: toate bucățile vaporului au fost lovite. Jos îl vezi tăiat cu roșu.')
           ),
-          el('p', { class: 'pr-lead' }, ctx.durata ? `⏱ Jucăm ${ctx.durata / 60} minute; la final câștigă cine a lovit mai multe căsuțe.` : '🔁 Jucăm până când cineva scufundă toată flota celuilalt.'),
+          el('p', { class: 'pr-lead' }, ctx.durata ? `⏱ Jucăm ${ctx.durata / 60} minute; la final câștigă cine a lovit mai multe căsuțe.` : ctx.solo ? '🔁 Jucăm până când o flotă e scufundată de tot.' : '🔁 Jucăm până când cineva scufundă toată flota celuilalt.'),
           el('button', { class: 'btn-mare', onclick: () => porneste() }, '▶ Am înțeles, începem!')
         );
         ctx.zona.replaceChildren(ecran);
@@ -256,25 +303,123 @@
               ctx.sfarsit({ winner: l > r ? 'left' : r > l ? 'right' : 'egal', scores: scoruri(), mesaj: 'S-a terminat timpul! Câștigă cine a lovit mai multe căsuțe.' });
             }
           });
-        } else ceasEl.textContent = '🔁 Jucăm până se scufundă o flotă întreagă';
+        } else ceasEl.textContent = ctx.acasa ? '' : '🔁 Jucăm până se scufundă o flotă întreagă';
         rand();
+      }
+
+      /** Kooli (și pirații, la singur): de obicei (cauta) caută în jurul unei lovituri, altfel trage la întâmplare; nu vede vapoarele ascunse. */
+      function tintaKooli(side, cauta = 0.8) {
+        const m = mari[side];
+        const libere = Object.keys(ui[side].celule).filter((k) => !m.trase.has(k));
+        const lov = [...m.trase].filter(([k, r]) => r === 'lovit' && m.vapoare.some((v) => v.cel.includes(k) && v.lovite.size < v.len)).map(([k]) => k.split(',').map(Number));
+        if (lov.length && Math.random() < cauta) {
+          let vecini = [];
+          for (const [x, y] of lov) for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) vecini.push(`${x + dx},${y + dy}`);
+          // două lovituri în linie: continuă linia
+          if (lov.length >= 2) {
+            const oriz = lov.every(([, y]) => y === lov[0][1]);
+            const vert = lov.every(([x]) => x === lov[0][0]);
+            if (oriz || vert) vecini = vecini.filter((k) => (oriz ? k.split(',')[1] === String(lov[0][1]) : k.split(',')[0] === String(lov[0][0])));
+          }
+          vecini = vecini.filter((k) => libere.includes(k));
+          if (vecini.length) return vecini[Math.floor(Math.random() * vecini.length)];
+        }
+        return libere[Math.floor(Math.random() * libere.length)];
       }
 
       function rand(mesaj) {
         deseneaza();
-        ctx.zona.classList.remove('asteapta');
+        laAlegere = null;
         ctx.zona.classList.remove('cu-intrebare');
-        indemn.textContent = `${ctx.jucator(cine).nume}, trage în flota adversarului: ${ctx.jucator(alt(cine)).nume}! 🎯`;
-        jos.replaceChildren(...(mesaj ? [el('div', { class: 'indemn', style: { color: 'var(--muted)' } }, mesaj)] : []), indemn, ceasEl);
+        const j = ctx.jucator(cine);
+        const tinta = alt(cine);
+        ctx.zona.classList.add('asteapta');
+        const arata = (text) => {
+          indemn.textContent = text;
+          jos.replaceChildren(...(mesaj ? [el('div', { class: 'indemn', style: { color: 'var(--muted)' } }, mesaj)] : []), indemn, ceasEl);
+        };
+        ctx.mutare(cine, {
+          local(gata) {
+            laAlegere = (side, k) => {
+              if (side !== tinta || mari[side].trase.has(k) || ctx.zona.classList.contains('asteapta')) return;
+              laAlegere = null;
+              gata(k);
+            };
+            ctx.zona.classList.remove('asteapta');
+            arata(ctx.solo ? 'Alege o căsuță din marea piraților! 🎯' : ctx.acasa && ctx.mod !== 'familie' ? `${j.nume}, alege unde tragi în flota lui ${ctx.jucator(tinta).nume}! 🎯` : `${j.nume}, trage în flota adversarului: ${ctx.jucator(tinta).nume}! 🎯`);
+          },
+          asteapta() {
+            arata(`⏳ ${j.nume} alege unde trage…`);
+          },
+          bot: () => tintaKooli(tinta),
+          aplica: (k) => alege(tinta, k),
+        });
+        if (j.bot) arata('🤖 Kooli țintește…');
       }
+
+      /** O lovitură în marea „side”, de la „trage” (după răspuns corect sau, la singur, pirații după o greșeală). */
+      function loveste(side, k, trage) {
+        const m = mari[side];
+        const v = m.vapoare.find((q) => q.cel.includes(k));
+        if (!v) {
+          m.trase.set(k, 'ratat');
+          return { v: null };
+        }
+        m.trase.set(k, 'lovit');
+        v.lovite.add(k);
+        lovite[trage]++;
+        const scufundat = v.lovite.size === v.len;
+        if (scufundat)
+          v.cel.forEach((q) => {
+            const [qx, qy] = q.split(',').map(Number);
+            for (let dx = -1; dx <= 1; dx++)
+              for (let dy = -1; dy <= 1; dy++) {
+                const n = `${qx + dx},${qy + dy}`;
+                if (qx + dx >= 0 && qx + dx < N && qy + dy >= 0 && qy + dy < N && !m.trase.has(n)) m.trase.set(n, 'liber');
+              }
+          });
+        return { v, scufundat, toate: m.vapoare.every((q) => q.lovite.size === q.len) };
+      }
+      const coordDe = (k) => {
+        const [x, y] = k.split(',').map(Number);
+        return `${COL[x]}${y + 1}`;
+      };
+
+      /** La singur: o greșeală = pirații trag o dată în flota ta. */
+      function tragPiratii() {
+        const k = tintaKooli('left', 0.35); // pirații caută mai puțin decât Kooli
+        ctx.zona.classList.remove('cu-intrebare');
+        jos.replaceChildren(el('div', { class: 'indemn' }, '🏴‍☠️ Trag pirații…'));
+        deseneaza();
+        ui.left.celule[k].classList.add('aleasa');
+        ctx.sunet.tun();
+        ctx.dupa(1100, () => {
+          const r = loveste('left', k, 'right');
+          deseneaza();
+          if (!r.v) {
+            ctx.sunet.plescait();
+            jos.replaceChildren(el('div', { class: 'mesaj-mare' }, `${coordDe(k)}: pirații au nimerit apă! 💦`));
+            return ctx.dupa(1800, () => rand());
+          }
+          ctx.sunet.explozie();
+          if (r.toate) {
+            jos.replaceChildren(el('div', { class: 'mesaj-mare' }, 'Pirații ți-au scufundat flota! 🏴‍☠️'));
+            return ctx.dupa(2600, () => ctx.sfarsit({ winner: 'right', scores: scoruri(), titlu: 'Data viitoare iese!', mesaj: 'Pirații ți-au scufundat flota. Mai încerci? 💪', scorText: `${corecte.left} răspunsuri corecte · ${lovite.left} lovituri` }));
+          }
+          jos.replaceChildren(el('div', { class: 'mesaj-mare' }, r.scufundat ? `Pirații ți-au scufundat ${NUME_VAPOR[r.v.len]}!` : `${coordDe(k)}: pirații te-au lovit! 🔥`));
+          ctx.dupa(r.scufundat ? 2600 : 2000, () => rand());
+        });
+      }
+
       let ceas = null;
       function alege(side, k) {
-        if (side !== alt(cine) || mari[side].trase.has(k) || ctx.zona.classList.contains('asteapta')) return;
+        if (side !== alt(cine) || mari[side].trase.has(k)) return;
         ctx.zona.classList.add('asteapta');
         const c = ui[side].celule[k];
         c.classList.add('aleasa');
-        const [x, y] = k.split(',').map(Number);
-        const coord = `${COL[x]}${y + 1}`;
+        const coord = coordDe(k);
+        const tu = cuTu(cine);
+        const j = ctx.jucator(cine);
         ctx.sunet.tun(); // bum! tunul trage, apoi vine întrebarea
         const cron = el('i');
         let gata = false;
@@ -288,6 +433,7 @@
             if (!corect) {
               ctx.sunet.gresit();
               jos.append(el('div', { class: 'mesaj-mare' }, 'Tunul a ratat! 💦'));
+              if (ctx.solo) return ctx.dupa(1800, tragPiratii);
               cine = alt(cine);
               return ctx.dupa(2200, () => rand());
             }
@@ -295,44 +441,28 @@
             // răspuns corect: revine harta, ca toată clasa să vadă lovitura
             ctx.zona.classList.remove('cu-intrebare');
             jos.replaceChildren();
-            const m = mari[side];
-            const v = m.vapoare.find((q) => q.cel.includes(k));
-            if (!v) {
-              m.trase.set(k, 'ratat');
+            const r = loveste(side, k, cine);
+            deseneaza();
+            if (!r.v) {
               ctx.sunet.plescait();
-              deseneaza();
               jos.append(el('div', { class: 'mesaj-mare' }, `${coord}: apă! 💦`));
-              cine = alt(cine);
+              if (!ctx.solo) cine = alt(cine);
               return ctx.dupa(1800, () => rand());
             }
-            m.trase.set(k, 'lovit');
-            v.lovite.add(k);
-            lovite[cine]++;
-            deseneaza();
-            const scufundat = v.lovite.size === v.len;
             ctx.sunet.explozie();
-            if (scufundat) ctx.dupa(900, () => ctx.sunet.scufundat());
-            if (scufundat)
-              v.cel.forEach((q) => {
-                const [qx, qy] = q.split(',').map(Number);
-                for (let dx = -1; dx <= 1; dx++)
-                  for (let dy = -1; dy <= 1; dy++) {
-                    const n = `${qx + dx},${qy + dy}`;
-                    if (qx + dx >= 0 && qx + dx < N && qy + dy >= 0 && qy + dy < N && !m.trase.has(n)) m.trase.set(n, 'liber');
-                  }
-              });
-            deseneaza();
-            if (m.vapoare.every((q) => q.lovite.size === q.len)) {
+            if (r.scufundat) ctx.dupa(900, () => ctx.sunet.scufundat());
+            if (r.toate) {
               const c2 = cine;
               jos.append(el('div', { class: 'mesaj-mare' }, 'Toate vapoarele scufundate! 🎉'));
+              if (ctx.solo) return ctx.dupa(3400, () => ctx.sfarsit({ winner: 'left', scores: scoruri(), titlu: 'Flota piraților e scufundată! 🚢', mesaj: 'Ai scufundat toate vapoarele piraților. Bravo, căpitane!', scorText: `${corecte.left} răspunsuri corecte · ${lovite.left} lovituri` }));
               return ctx.dupa(3400, () => ctx.sfarsit({ winner: c2, scores: scoruri(), mesaj: `${ctx.jucator(c2).nume} a scufundat toată flota! 🚢` }));
             }
-            jos.append(el('div', { class: 'mesaj-mare' }, scufundat ? `Ai scufundat ${NUME_VAPOR[v.len]}! 🚢` : `${coord}: lovit! 🔥`));
-            ctx.dupa(scufundat ? 3400 : 2000, () => rand('Ai lovit, mai tragi o dată!'));
+            jos.append(el('div', { class: 'mesaj-mare' }, r.scufundat ? (tu ? `Ai scufundat ${NUME_VAPOR[r.v.len]}! 🚢` : `${j.nume} ți-a scufundat ${NUME_VAPOR[r.v.len]}! 🚢`) : `${coord}: lovit! 🔥`));
+            ctx.dupa(r.scufundat ? 3400 : 2000, () => rand(tu ? 'Ai lovit, mai tragi o dată!' : `${j.nume} a lovit, mai trage o dată!`));
           },
         });
         ctx.zona.classList.add('cu-intrebare');
-        jos.replaceChildren(el('div', { class: 'indemn' }, `${ctx.jucator(cine).nume} trage în ${coord}`), el('div', { class: 'cronometru' }, cron), nod);
+        jos.replaceChildren(el('div', { class: 'indemn' }, `${j.nume} trage în ${coord}`), el('div', { class: 'cronometru' }, cron), nod);
         cron.style.transform = 'scaleX(1)';
         void cron.offsetWidth;
         cron.style.transition = `transform ${ctx.timp(TIMP_INTREBARE, nod.ex)}s linear`;
@@ -340,7 +470,8 @@
         ceas = ctx.dupa(TIMP_INTREBARE * 1000, () => !gata && nod.expira(), nod.ex);
       }
 
-      prezentare();
+      // online: regulile le-ați citit amândoi pe ecranul de start; jocul pornește direct, deodată pe ambele telefoane
+      ctx.online ? porneste() : prezentare();
     },
   });
 })();

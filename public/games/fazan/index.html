@@ -22,6 +22,17 @@
   .centru { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 10px; width: min(1100px, 100%); margin: 0 auto; position: relative; }
   .centru .variante { grid-template-columns: repeat(4, 1fr); }
   @media (max-width: 800px) { .centru .variante { grid-template-columns: 1fr 1fr; } }
+  /* acasă: singur (un singur panou, pe toată lățimea) și pe telefon (literele mai mici, să încapă două panouri) */
+  .panouri.solo { grid-template-columns: 1fr; }
+  .panouri.solo .panou.right { display: none; }
+  .runda .tu { color: var(--rosu); }
+  @media (max-width: 520px) {
+    html.acasa .panouri { gap: 8px; }
+    html.acasa .panou { padding: 8px 6px; }
+    html.acasa .panouri:not(.solo) .litere { gap: 3px; }
+    html.acasa .panouri:not(.solo) .litere span { width: 25px; border-width: 2px; font-size: 1rem; border-radius: 7px; }
+    html.acasa .panou .info { font-size: .8rem; text-align: center; }
+  }
 </style>
 <script src="/js/emoji-rezerva.js" defer></script>
 <script src="/js/sezon.js" defer></script>
@@ -73,13 +84,14 @@
     .filter(Boolean);
   const coada = (w) => w.slice(-2);
   const TINTE = CUVINTE.filter((w) => CUVINTE.some((x) => x !== w && x.startsWith(coada(w))));
-  function intrebareFazan() {
-    const w = TINTE[Math.floor(Math.random() * TINTE.length)];
+  // rand / amesteca: ale jocului (online ies la fel pe ambele telefoane; la școală sunt Math.random și amestecul obișnuit)
+  function intrebareFazan(rand = Math.random, amesteca = shuffle) {
+    const w = TINTE[Math.floor(rand() * TINTE.length)];
     const c = coada(w);
     const bune = CUVINTE.filter((x) => x !== w && x.startsWith(c));
-    const corect = bune[Math.floor(Math.random() * bune.length)];
-    const rele = shuffle(CUVINTE.filter((x) => !x.startsWith(c) && x !== w)).slice(0, 3);
-    const choices = shuffle([corect, ...rele]);
+    const corect = bune[Math.floor(rand() * bune.length)];
+    const rele = amesteca(CUVINTE.filter((x) => !x.startsWith(c) && x !== w)).slice(0, 3);
+    const choices = amesteca([corect, ...rele]);
     return { subject: 'romana', topic: 'Fazan cu cuvinte', prompt: `După „${w}” urmează un cuvânt care începe cu „${c}”. Care?`, choices, correctIndex: choices.indexOf(corect) };
   }
 
@@ -97,6 +109,32 @@
       'Dacă e bifată limba română, apar și runde de fazan adevărat: alegi cuvântul care începe cu ultimele două litere.',
       `După ${MAX_TURE} întrebări fiecare (sau la final, dacă jucați pe timp), câștigă cine are mai puține litere.`,
     ],
+    reguliAcasa: {
+      singur: [
+        `Răspunzi la ${MAX_TURE} întrebări, una după alta.`,
+        'Răspuns greșit sau prea târziu = primești o literă din cuvântul FAZAN.',
+        'Uneori apare fazanul adevărat: alegi cuvântul care începe cu ultimele două litere.',
+        'Scapă de fazan: nu aduna toate cele 5 litere!',
+      ],
+      kooli: [
+        'Tu și Kooli răspundeți pe rând la întrebări.',
+        'Răspuns greșit sau prea târziu = primești o literă din cuvântul FAZAN. Kooli mai greșește și el!',
+        'Uneori apare fazanul adevărat: alegi cuvântul care începe cu ultimele două litere.',
+        `Cine adună F-A-Z-A-N a ieșit fazan. După ${MAX_TURE} întrebări fiecare, câștigă cine are mai puține litere.`,
+      ],
+      familie: [
+        'Răspundeți pe rând, pe același ecran.',
+        'Răspuns greșit sau prea târziu = primești o literă din cuvântul FAZAN.',
+        'Uneori apare fazanul adevărat: alegi cuvântul care începe cu ultimele două litere.',
+        `Cine adună F-A-Z-A-N a ieșit fazan. După ${MAX_TURE} întrebări fiecare, câștigă cine are mai puține litere.`,
+      ],
+      online: [
+        'Răspundeți pe rând, fiecare pe telefonul lui. Când e rândul prietenului, vezi și tu întrebarea lui.',
+        'Răspuns greșit sau prea târziu = primești o literă din cuvântul FAZAN.',
+        'Uneori apare fazanul adevărat: alegi cuvântul care începe cu ultimele două litere.',
+        `Cine adună F-A-Z-A-N a ieșit fazan. După ${MAX_TURE} întrebări fiecare, câștigă cine are mai puține litere.`,
+      ],
+    },
     meci(ctx) {
       const s = { left: { litere: 0, corecte: 0, ture: 0 }, right: { litere: 0, corecte: 0, ture: 0 } };
       const panouri = {};
@@ -111,18 +149,21 @@
       const runda = el('div', { class: 'runda' });
       const cron = el('i');
       const centru = el('div', { class: 'centru' });
-      ctx.zona.append(el('div', { class: 'panouri' }, panouri.left, panouri.right), runda, el('div', { class: 'cronometru' }, cron), centru);
+      ctx.zona.append(el('div', { class: `panouri ${ctx.solo ? 'solo' : ''}` }, panouri.left, panouri.right), runda, el('div', { class: 'cronometru' }, cron), centru);
+      // acasă: „tu” e copilul care ține telefonul (singur, cu Kooli, online pe telefonul lui); cu familia, pe nume
+      const eTu = (side) => !ctx.acasa || ctx.solo || (ctx.esteLocal(side) && ctx.mod !== 'familie');
       const cuFazan = ctx.setari.subjects.includes('romana');
 
       const deseneaza = () => {
         for (const side of ['left', 'right']) {
           litere[side].forEach((l, i) => l.classList.toggle('luat', i < s[side].litere));
-          info[side].textContent = ctx.durata ? `✅ ${s[side].corecte} corecte · întrebarea ${s[side].ture}` : `✅ ${s[side].corecte} corecte · întrebarea ${Math.min(s[side].ture, MAX_TURE)}/${MAX_TURE}`;
+          info[side].textContent = ctx.acasa ? `✅ ${s[side].corecte} corecte · ${Math.min(s[side].ture, MAX_TURE)}/${MAX_TURE}` : ctx.durata ? `✅ ${s[side].corecte} corecte · întrebarea ${s[side].ture}` : `✅ ${s[side].corecte} corecte · întrebarea ${Math.min(s[side].ture, MAX_TURE)}/${MAX_TURE}`;
         }
       };
       const scoruri = () => ({ left: s.left.corecte, right: s.right.corecte });
 
-      let cine = Math.random() < 0.5 ? 'left' : 'right';
+      // singur: mereu tu; altfel cine începe iese la întâmplare (online: la fel pe ambele telefoane)
+      let cine = ctx.solo ? 'left' : ctx.rand() < 0.5 ? 'left' : 'right';
       let ceas = null;
       function final(mesaj) {
         const l = s.left.litere, r = s.right.litere;
@@ -133,7 +174,20 @@
         });
       }
       ctx.laTimp = () => final('⏰ S-a terminat timpul! Câștigă cine are mai puține litere din FAZAN.');
+      function finalSolo() {
+        const p = s.left;
+        if (p.litere >= FAZAN.length)
+          return ctx.sfarsit({ winner: 'right', scores: { left: p.corecte }, titlu: 'Data viitoare iese!', mesaj: 'Ai adunat F-A-Z-A-N. Mai încearcă: poți! 💪', scorText: `${p.corecte} din ${p.ture} corecte` });
+        ctx.sfarsit({
+          winner: 'left',
+          scores: { left: p.corecte },
+          titlu: p.litere === 0 ? 'Nicio literă! 🌟' : 'Ai scăpat de fazan!',
+          mesaj: p.litere === 0 ? 'Toate răspunsurile au fost bune. Bravo!' : `Ai adunat doar ${p.litere === 1 ? 'o literă' : `${p.litere} litere`}: „${FAZAN.slice(0, p.litere).join('')}”.`,
+          scorText: `${p.corecte} din ${MAX_TURE} corecte`,
+        });
+      }
       function tura() {
+        if (ctx.solo && s.left.ture >= MAX_TURE) return finalSolo();
         // până la capăt: câte ${MAX_TURE} întrebări fiecare; pe timp: până expiră timpul
         if (!ctx.durata && s.left.ture >= MAX_TURE && s.right.ture >= MAX_TURE) return final('S-au terminat întrebările. Niciunul nu a ieșit fazan!');
         const j = ctx.jucator(cine);
@@ -141,11 +195,15 @@
         p.ture++;
         panouri.left.classList.toggle('activ', cine === 'left');
         panouri.right.classList.toggle('activ', cine === 'right');
-        runda.replaceChildren('Rândul lui ', el('span', { class: `nume ${cine}`, style: { color: '#fff', padding: '2px 12px', borderRadius: '999px' } }, j.nume));
+        if (ctx.solo) runda.textContent = 'Scapă de fazan! 🐓';
+        else if (ctx.acasa && eTu(cine)) runda.replaceChildren(el('span', { class: 'tu' }, 'E rândul tău! 👇'));
+        else runda.replaceChildren('Rândul lui ', el('span', { class: `nume ${cine}`, style: { color: '#fff', padding: '2px 12px', borderRadius: '999px' } }, j.bot ? `🤖 ${j.nume}` : j.nume));
         deseneaza();
-        const ex = cuFazan && Math.random() < 0.3 ? intrebareFazan() : ctx.intrebare(cine);
+        const ex = cuFazan && ctx.rand() < 0.3 ? intrebareFazan(ctx.rand, ctx.shuffle) : ctx.intrebare(cine);
         let gata = false;
         const nod = ctx.raspunsuri(ex, {
+          // acasă: al cui e răspunsul (și la întrebările de fazan adevărat, care nu vin din ctx.intrebare); la școală, ca înainte
+          side: ctx.acasa ? cine : undefined,
           taste: ['1', '2', '3', '4'],
           onRaspuns(corect) {
             gata = true;
@@ -159,15 +217,16 @@
               p.litere++;
               ctx.sunet.gresit();
               ctx.sunet.creion(); // se mai scrie o literă din FAZAN
-              centru.append(el('div', { class: 'mesaj-mare' }, `Ai primit „${FAZAN[p.litere - 1]}”!`));
+              centru.append(el('div', { class: 'mesaj-mare' }, eTu(cine) ? `Ai primit „${FAZAN[p.litere - 1]}”!` : `${j.nume} a primit „${FAZAN[p.litere - 1]}”!`));
             }
             deseneaza();
             if (p.litere >= FAZAN.length) {
               ctx.sunet.trist();
+              if (ctx.solo) return ctx.dupa(1200, finalSolo);
               const alt = cine === 'left' ? 'right' : 'left';
               return ctx.dupa(1200, () => ctx.sfarsit({ winner: alt, scores: scoruri(), mesaj: `${j.nume} a ieșit FAZAN! 🐓` }));
             }
-            cine = cine === 'left' ? 'right' : 'left';
+            if (!ctx.solo) cine = cine === 'left' ? 'right' : 'left';
             ctx.dupa(corect ? 1300 : 2200, tura);
           },
         });

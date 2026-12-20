@@ -78,10 +78,17 @@ const LISTA = [
   ['note', 'efect', 'Note muzicale', 35],
   ['aura-curcubeu', 'efect', 'Aură curcubeu', 60, { premium: true }],
   ['flacari', 'efect', 'Flăcări albastre', 80, { nivel: 15 }],
+
+  // obiectele de campion: se câștigă doar cu „Marea provocare a săptămânii” (după 1, 3, 6, 10, 15 săptămâni câștigate)
+  ['stele-campion', 'efect', 'Stelele campionului', 0, { campion: 1 }],
+  ['cununa-lauri', 'cap', 'Cununa de lauri', 0, { campion: 3 }],
+  ['mantie-aurie', 'spate', 'Mantia de aur', 0, { campion: 6 }],
+  ['aripi-aurii', 'spate', 'Aripile de aur', 0, { campion: 10 }],
+  ['aura-campion', 'efect', 'Aura campionului', 0, { campion: 15 }],
 ];
-const OBIECTE = LISTA.map(([id, slot, nume, pret, x = {}]) => ({ id, slot, nume, pret, nivel: x.nivel || 0, premium: !!x.premium, ...(x.meserie ? { meserie: x.meserie } : {}) }));
+const OBIECTE = LISTA.map(([id, slot, nume, pret, x = {}]) => ({ id, slot, nume, pret, nivel: x.nivel || 0, premium: !!x.premium, ...(x.meserie ? { meserie: x.meserie } : {}), ...(x.campion ? { campion: x.campion } : {}) }));
 /** Al tuturor (gratuit), sau doar al celor care l-au câștigat / cumpărat. */
-const gratuit = (o) => o.pret === 0 && !o.meserie;
+const gratuit = (o) => o.pret === 0 && !o.meserie && !o.campion;
 const DUPA_ID = new Map(OBIECTE.map((o) => [o.id, o]));
 const SLOTURI = ['piele', 'par', 'tricou', 'cap', 'fata', 'spate', 'efect'];
 
@@ -114,6 +121,7 @@ function cumpara(s, id, { nivel, premium }) {
   if (!o) throw new HttpError(404, 'Obiectul nu există.');
   if (gratuit(o) || aleLui(s.id).has(o.id)) return { ok: true, deja: true };
   if (o.meserie) throw new HttpError(403, 'Uniforma se câștigă în jocul „De-a meseriile”: fă o tură cu toate sarcinile corecte! 🏅');
+  if (o.campion) throw new HttpError(403, `Se câștigă cu „Marea provocare a săptămânii”: ${o.campion === 1 ? 'prima săptămână câștigată' : `${o.campion} săptămâni câștigate`}! 🏆`);
   if (o.premium && !premium) throw new HttpError(403, 'Obiectul acesta este doar pentru Premium. ⭐');
   if (nivel < o.nivel) throw new HttpError(403, `Se deblochează la nivelul ${o.nivel}.`);
   const r = run('UPDATE students SET coins = coins - ? WHERE id = ? AND coins >= ?', o.pret, s.id, o.pret);
