@@ -66,7 +66,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 
 **În așteptare (depind de Flavian)**
 - [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso,
-  Semi (4 din 6: salut, gânditor, bravo, trist; lipsesc fericit și curios: GIF-ul al 4-lea venise de 3 ori).
+  Semi (5 din 6: salut, gânditor, fericit, bravo, trist; lipsește curios).
   Lipsesc GIF-urile pentru Banu, Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
 - [ ] Lecțiile rămase din clasa a IV-a: Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,

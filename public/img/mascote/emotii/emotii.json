@@ -1,110 +1,111 @@
 {
-  "bipo": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "repaus"
-  ],
-  "kooli": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "doarme",
-    "repaus"
-  ],
-  "koolif": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "doarme",
-    "repaus"
-  ],
-  "sclipi": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "repaus"
-  ],
-  "feni": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "repaus"
-  ],
-  "cifo": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "repaus"
-  ],
-  "labo": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "repaus"
-  ],
-  "clepsi": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "repaus"
-  ],
-  "globi": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "repaus"
-  ],
-  "noti": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "repaus"
-  ],
-  "penso": [
-    "salut",
-    "ganditor",
-    "fericit",
-    "curios",
-    "bravo",
-    "trist",
-    "repaus"
-  ],
-  "semi": [
-    "salut",
-    "ganditor",
-    "bravo",
-    "trist",
-    "repaus"
-  ]
+ "bipo": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "repaus"
+ ],
+ "kooli": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "doarme",
+  "repaus"
+ ],
+ "koolif": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "doarme",
+  "repaus"
+ ],
+ "sclipi": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "repaus"
+ ],
+ "feni": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "repaus"
+ ],
+ "cifo": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "repaus"
+ ],
+ "labo": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "repaus"
+ ],
+ "clepsi": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "repaus"
+ ],
+ "globi": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "repaus"
+ ],
+ "noti": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "repaus"
+ ],
+ "penso": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "curios",
+  "bravo",
+  "trist",
+  "repaus"
+ ],
+ "semi": [
+  "salut",
+  "ganditor",
+  "fericit",
+  "bravo",
+  "trist",
+  "repaus"
+ ]
 }
