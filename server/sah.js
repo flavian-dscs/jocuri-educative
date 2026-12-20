@@ -141,6 +141,7 @@ function pentruCopil(s) {
     colectie: stareColectie(s.id),
     probleme: stareProbleme(s, new Set(centuri.keys())),
     partide: starePartide(s.id, p),
+    prieteni: prieteniPeScurt(s),
     coins: coins(s.id),
     testare: testare(),
     ramas: F().ramas(s.id),
@@ -225,6 +226,12 @@ function colectie(s, { tabla, piese } = {}) {
 }
 
 // ---------------------------------------------------------------- ♟️ partidele cu Pioni și cu familia
+/** Pe ecranul școlii: câte partide cu prietenii așteaptă mutarea copilului și câte invitații are. */
+function prieteniPeScurt(s) {
+  const x = require('./sah-prieteni').pentruCopil(s);
+  return { randul_meu: x.randul_meu, invitatii: x.invitatii.length, partide: x.partide.length };
+}
+
 function starePartide(id, p = progres(id)) {
   const r = all("SELECT cu, nivel, rezultat, COUNT(*) AS n FROM sah_partide WHERE student_id = ? GROUP BY cu, nivel, rezultat", id);
   const n = (cu, nivel, rez) => r.filter((x) => x.cu === cu && (nivel == null || x.nivel === nivel) && (rez == null || x.rezultat === rez)).reduce((a, x) => a + x.n, 0);

@@ -75,7 +75,11 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
      bănuți). Remizele: pat, material prea puțin, repetarea de 3 ori, partida foarte lungă. Serverul rejoacă toată
      partida. Treapta 5 „Primele strategii” (centrul, scoate piesele, ai grijă de piese, furculița, capcane de mat)
      cu centura albastră. 4 abțibilduri noi.
-   - [ ] Etapa 4: partide cu prietenii, live și pe rând, cu reacții din listă.
+   - [x] Etapa 4: partide cu prietenii, fiecare pe telefonul lui. Live (invitația apare oriunde în aplicație,
+     90 de secunde) sau pe rând (invitația și partida așteaptă în Școala de șah; fără mutări 14 zile → remiză).
+     Mutările trec prin server și sunt verificate; se vede dacă prietenul e pe partidă acum. Fără chat: 8 reacții
+     din listă. Victoria: 2 bănuți (primele 3 pe zi; nu la renunțarea din primele mutări). Cel mult 8 partide
+     deschise deodată. Abțibildul „Șah cu un prieten”.
    - Lipsesc: emoțiile animate ale lui Pioni; vocile lecțiilor (după 18 ianuarie 2027).
 3b. [~] 💦 Bătălia Culorilor: joc 3D de ochit pentru 6–11 ani, fără sânge și fără moarte (cerut de Flavian pe
    20 decembrie 2026). Propunerea: https://claude.ai/artifact/5uHAcCzJ6ec42f6sNXjqs5.

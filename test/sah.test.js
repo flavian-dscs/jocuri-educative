@@ -420,3 +420,96 @@ test('partidele: cu Pioni (niveluri pe rând, bănuți cu plafon) și cu familia
     server.close();
   }
 });
+
+test('șah cu prietenii: invitație, mutări verificate, rândul, reacții din listă, final și bănuți', async () => {
+  const { createApp } = require('../server/index');
+  const { run } = require('../server/db');
+  const SP = require('../server/sah-prieteni');
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  const client = () => {
+    let cookie = '';
+    return async (method, url, body) => {
+      const res = await fetch(root + '/api/familie' + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+      const set = res.headers.get('set-cookie');
+      if (set) cookie = set.split(';')[0];
+      return { status: res.status, body: await res.json() };
+    };
+  };
+  const pa = client();
+  const pb = client();
+  try {
+    await pa('POST', '/inscriere', { email: 'sah-prieten-a@ex.ro', password: 'parola123', acord: true });
+    await pb('POST', '/inscriere', { email: 'sah-prieten-b@ex.ro', password: 'parola123', acord: true });
+    const a = (await pa('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
+    const b = (await pb('POST', '/copii', { first_name: 'Dan', grade: 3, gender: 'M' })).body.copil;
+    const ua = `/copii/${a.id}/sah/prieteni`;
+    const ub = `/copii/${b.id}/sah/prieteni`;
+    // închis înainte de lecția despre mat; doar cu prietenii
+    assert.strictEqual((await pa('POST', ua, { spre: b.id })).status, 403);
+    for (const id of [a.id, b.id]) run("INSERT INTO sah_lectii (student_id, lectie, stele) VALUES (?, 'matul', 3)", id);
+    assert.strictEqual((await pa('POST', ua, { spre: b.id })).status, 400, 'nu sunt prieteni');
+    run("INSERT INTO prietenii (din, spre, stare) VALUES (?, ?, 'prieteni')", a.id, b.id);
+    assert.ok((await pa('GET', ua)).body.prieteni.some((x) => x.id === b.id));
+
+    // invitație pe rând, Ana are albele
+    let r = await pa('POST', ua, { spre: b.id, mod: 'rand', culoare: 'w' });
+    assert.strictEqual(r.status, 201);
+    const pid = r.body.id;
+    assert.strictEqual(r.body.eu, 'w');
+    assert.strictEqual((await pa('POST', ua, { spre: b.id, mod: 'live' })).status, 409, 'o singură invitație deschisă');
+    assert.strictEqual((await pb('GET', `/copii/${b.id}/joc-online`)).body.sah.length, 0, 'invitația pe rând nu apare ca fereastră');
+    let lb = (await pb('GET', ub)).body;
+    assert.strictEqual(lb.invitatii.length, 1);
+    assert.strictEqual((await pa('POST', `${ua}/${pid}/accept`, {})).status, 400, 'gazda nu acceptă singură');
+    r = await pb('POST', `${ub}/${pid}/accept`, {});
+    assert.strictEqual(r.body.stare, 'joc');
+    assert.strictEqual(r.body.eu, 'b');
+
+    // mutările: rândul, legalitatea, numărul așteptat
+    assert.strictEqual((await pb('POST', `${ub}/${pid}/muta`, { de: 'e7', la: 'e5' })).status, 409, 'nu e rândul negrului');
+    assert.strictEqual((await pa('POST', `${ua}/${pid}/muta`, { de: 'e2', la: 'e5' })).status, 400, 'mutare care nu e voie');
+    // cererea lungă a lui Dan se trezește când mută Ana
+    const ev = (await pb('GET', `${ub}/${pid}`)).body.ev;
+    const asteapta = pb('GET', `${ub}/${pid}?dupa=${ev}`);
+    await new Promise((x) => setTimeout(x, 100));
+    r = await pa('POST', `${ua}/${pid}/muta`, { de: 'e2', la: 'e4', n: 0 });
+    assert.strictEqual(r.body.randul_meu, false);
+    const trezit = (await asteapta).body;
+    assert.deepStrictEqual(trezit.mutari, [{ de: 'e2', la: 'e4', promo: null }]);
+    assert.strictEqual(trezit.randul_meu, true);
+    assert.strictEqual((await pb('GET', ub)).body.randul_meu, 1);
+    assert.strictEqual((await pb('POST', `${ub}/${pid}/muta`, { de: 'e7', la: 'e5', n: 0 })).status, 409, 'tabla s-a schimbat între timp');
+
+    // reacții: doar din listă, nu prea des
+    assert.strictEqual((await pb('POST', `${ub}/${pid}/reactie`, { r: 99 })).status, 400);
+    r = await pb('POST', `${ub}/${pid}/reactie`, { r: 1 });
+    assert.deepStrictEqual(r.body.reactii.at(-1), { n: 1, cine: 'b', r: 1 });
+    assert.strictEqual((await pb('POST', `${ub}/${pid}/reactie`, { r: 2 })).status, 429);
+
+    // matul ciobanului: Ana câștigă, primește bănuți
+    const restul = [['e7', 'e5'], ['f1', 'c4'], ['b8', 'c6'], ['d1', 'h5'], ['g8', 'f6'], ['h5', 'f7']];
+    for (const [i, [de, la]] of restul.entries()) r = await (i % 2 ? pa : pb)('POST', `${i % 2 ? ua : ub}/${pid}/muta`, { de, la });
+    assert.strictEqual(r.body.stare, 'gata');
+    assert.deepStrictEqual([r.body.rezultat, r.body.cum, r.body.castigat, r.body.bani], ['alb', 'mat', true, SP.BANI_VICTORIE]);
+    assert.ok(r.body.abtibilduri_noi?.some((x) => x.cheie === 'sah-prieten') ?? true);
+    lb = (await pb('GET', `${ub}/${pid}`)).body;
+    assert.strictEqual(lb.castigat, false);
+    assert.strictEqual((await pb('POST', `${ub}/${pid}/muta`, { de: 'a7', la: 'a6' })).status, 409, 'partida s-a terminat');
+
+    // invitație live: apare ca fereastră, se poate refuza; apoi o partidă la care Dan renunță repede (fără bănuți)
+    r = await pa('POST', ua, { spre: b.id, mod: 'live', culoare: 'b' });
+    assert.strictEqual((await pb('GET', `/copii/${b.id}/joc-online`)).body.sah[0].id, r.body.id);
+    await pb('POST', `${ub}/${r.body.id}/refuz`, {});
+    assert.strictEqual((await pb('GET', `/copii/${b.id}/joc-online`)).body.sah.length, 0);
+    r = await pa('POST', ua, { spre: b.id, mod: 'live', culoare: 'b' });
+    const p2 = r.body.id;
+    await pb('POST', `${ub}/${p2}/accept`, {});
+    r = await pb('POST', `${ub}/${p2}/renunt`, {});
+    assert.deepStrictEqual([r.body.rezultat, r.body.cum, r.body.castigat], ['negru', 'renunt', false]);
+    assert.strictEqual((await pa('GET', `${ua}/${p2}`)).body.bani, 0, 'renunțarea la început nu dă bănuți');
+  } finally {
+    server.close();
+  }
+});

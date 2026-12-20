@@ -1069,8 +1069,12 @@ function ascultaDueluri(c) {
     const inv = d.invitatii.find((x) => !a.vazute.has(x.id));
     const invJoc = jo?.invitatii.find((x) => !a.vazute.has(`o${x.id}`));
     const invGrup = jo?.grupuri?.find((x) => !a.vazute.has(`g${x.id}`));
+    const invSah = jo?.sah?.find((x) => !a.vazute.has(`s${x.id}`));
     // deja pe insula aceea: nu-l mai invităm
-    if (invGrup && document.querySelector('.lume-ecran.grup')) a.vazute.add(`g${invGrup.id}`);
+    if (invSah && !inv && !invJoc) {
+      a.vazute.add(`s${invSah.id}`);
+      arataInvitatiaLaSah(c, invSah, jo.acum - Date.now());
+    } else if (invGrup && document.querySelector('.lume-ecran.grup')) a.vazute.add(`g${invGrup.id}`);
     else if (invGrup && !inv && !invJoc) {
       a.vazute.add(`g${invGrup.id}`);
       arataInvitatiaLaGrup(c, invGrup, jo.acum - Date.now());
@@ -3325,6 +3329,39 @@ async function invitaLaJoc(c, prieten, g, btn) {
     alert(e.message);
   }
 }
+/** Invitația live la o partidă de șah de la un prieten: „Joc!” deschide partida în Școala de șah. */
+function arataInvitatiaLaSah(c, inv, dif = 0) {
+  const inchide = () => (clearInterval(t), el.remove());
+  const ceas = h('small', {});
+  const unelte = { pagina, api, acasa, confetti: confettiSimplu, cronometruJoc, gataPeAzi };
+  const accepta = async () => {
+    try {
+      await api(`/copii/${c.id}/sah/prieteni/${inv.id}/accept`, {});
+      inchide();
+      const { sahPrieten } = await import('./sah.js');
+      await sahPrieten(c, unelte, inv.id);
+    } catch (e) {
+      ceas.textContent = e.message;
+      setTimeout(inchide, 2500);
+    }
+  };
+  const el = h('div', { class: 'f-invitatie', role: 'dialog' }, mic(inv.cu, 52),
+    h('div', { class: 'txt' }, h('b', {}, `♟️ ${inv.cu.first_name} te invită la o partidă de șah!`), h('span', {}, `Live, acum · tu ai ${inv.eu === 'w' ? 'albele ⚪' : 'negrele ⚫'}`), ceas),
+    h('div', { class: 'btn' },
+      h('button', { class: 'f-btn', onclick: accepta }, '✅ Joc!'),
+      h('button', { class: 'f-btn alb', onclick: () => (api(`/copii/${c.id}/sah/prieteni/${inv.id}/refuz`, {}).catch(() => {}), inchide()) }, 'Nu acum')));
+  const t = setInterval(() => {
+    if (!el.isConnected) return clearInterval(t);
+    if (inv.expira_la) {
+      const s = Math.ceil((inv.expira_la - (Date.now() + dif)) / 1000);
+      if (s <= 0) return inchide();
+      ceas.textContent = `Mai ai ${s} secunde să accepți`;
+    }
+  }, 500);
+  document.body.append(el);
+  Kooli.spuneText(`${inv.cu.first_name} te invită la o partidă de șah! Joci?`).catch?.(() => {});
+}
+
 function arataInvitatiaLaJoc(c, inv, dif = 0) {
   const inchide = () => (clearInterval(t), el.remove());
   const ceas = h('small', {});

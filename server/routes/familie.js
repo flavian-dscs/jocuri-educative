@@ -818,7 +818,7 @@ router.get('/jocuri-clasice', (req, res) => {
 router.post('/copii/:id/joc-clasic/rezultat', (req, res) => res.json(JO.rezultatAcasa(copilul(req), req.body || {})));
 router.get('/copii/:id/joc-online', (req, res) => {
   const s = copilul(req);
-  res.json({ ...JO.pentruCopil(s), grupuri: require('../grup').invitatii(s) });
+  res.json({ ...JO.pentruCopil(s), grupuri: require('../grup').invitatii(s), sah: require('../sah-prieteni').invitatiiLive(s) });
 });
 // 👫 jocurile în grup (până la 20 de copii): gazda deschide camera și invită; intrarea e pe /ws/grup
 const Gr = require('../grup');
@@ -1024,6 +1024,16 @@ router.post('/copii/:id/sah/colectie', (req, res) => res.json(Sah.colectie(copil
 router.post('/copii/:id/sah/problema', (req, res) => res.json(Sah.rezolva(copilul(req), req.body || {})));
 router.post('/copii/:id/sah/indiciu', (req, res) => res.json(Sah.indiciu(copilul(req), req.body || {})));
 router.post('/copii/:id/sah/partida', (req, res) => res.json(Sah.partida(copilul(req), req.body || {})));
+// ♟️ șah cu prietenii: live sau pe rând, doar cu reacții din listă
+const SP = require('../sah-prieteni');
+router.get('/copii/:id/sah/prieteni', (req, res) => res.json(SP.pentruCopil(copilul(req))));
+router.post('/copii/:id/sah/prieteni', (req, res) => res.status(201).json(SP.invita(copilul(req), req.body || {})));
+router.get('/copii/:id/sah/prieteni/:pid', async (req, res) => res.json(await SP.urmareste(copilul(req), req.params.pid, req.query.dupa, res)));
+router.post('/copii/:id/sah/prieteni/:pid/accept', (req, res) => res.json(SP.accepta(copilul(req), req.params.pid)));
+router.post('/copii/:id/sah/prieteni/:pid/refuz', (req, res) => res.json(SP.refuza(copilul(req), req.params.pid)));
+router.post('/copii/:id/sah/prieteni/:pid/muta', (req, res) => res.json(SP.muta(copilul(req), req.params.pid, req.body || {})));
+router.post('/copii/:id/sah/prieteni/:pid/renunt', (req, res) => res.json(SP.renunta(copilul(req), req.params.pid)));
+router.post('/copii/:id/sah/prieteni/:pid/reactie', (req, res) => res.json(SP.reactie(copilul(req), req.params.pid, req.body?.r)));
 // 🎨 Bătălia Culorilor: joaca în parc, Laboratorul cu întrebări, stropitorile și abilitățile
 const Culori = require('../culori');
 router.get('/copii/:id/culori', (req, res) => res.json(Culori.pentruCopil(copilul(req))));

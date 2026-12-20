@@ -217,6 +217,7 @@ const JOCURI = [
   ['sah-pioni', 'sah', '🤖', 'L-am învins pe Pioni', 'ai câștigat prima partidă cu Pioni', (id) => n("SELECT COUNT(*) AS n FROM sah_partide WHERE student_id = ? AND cu = 'pioni' AND rezultat = 'castig'", id), 1],
   ['sah-campion', 'sah', '🦁', 'Mai tare ca un campion', 'l-ai învins pe Pioni campionul', (id) => n("SELECT COUNT(*) AS n FROM sah_partide WHERE student_id = ? AND cu = 'pioni' AND nivel = 3 AND rezultat = 'castig'", id), 1],
   ['sah-familie', 'sah', '👨‍👩‍👧', 'Șah în familie', 'ai jucat o partidă de șah cu cineva din familie', (id) => n("SELECT COUNT(*) AS n FROM sah_partide WHERE student_id = ? AND cu = 'familie'", id), 1],
+  ['sah-prieten', 'sah', '🤝', 'Șah cu un prieten', 'ai terminat o partidă de șah cu un prieten', (id) => n("SELECT COUNT(*) AS n FROM sah_prieteni WHERE (alb = ? OR negru = ?) AND stare = 'gata' AND cum != 'parasita'", id, id), 1],
   ['sah-centura-albastra', 'sah', '🔵', 'Centura albastră', 'ai învățat primele strategii la șah', (id) => n("SELECT COUNT(*) AS n FROM sah_centuri WHERE student_id = ? AND centura = 'albastra'", id), 1],
   ['sah-probleme-50', 'sah', '🧠', '50 de probleme', 'ai rezolvat 50 de probleme de șah', (id) => n('SELECT COUNT(*) AS n FROM sah_probleme WHERE student_id = ? AND stele > 0', id), 50],
   // 💦 Bătălia Culorilor

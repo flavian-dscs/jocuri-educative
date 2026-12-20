@@ -779,7 +779,8 @@ function partideBtn(c, st) {
   const castig = P.pioni.reduce((n, x) => n + x.castigate, 0);
   return h('button', { class: `sah-joc mare${P.deschise ? '' : ' inchis'}`, disabled: !P.deschise, onclick: () => partideEcran(c, st) },
     h('span', { class: 'ic' }, P.deschise ? '♟️' : '🔒'), h('b', {}, 'Partide de șah'),
-    h('small', {}, P.deschise ? `Cu Pioni sau cu familia${castig ? ` · ${castig} ${castig === 1 ? 'victorie' : 'victorii'}` : ''}` : `Se deschide după lecția „${P.lectie}”`));
+    h('small', {}, P.deschise ? `Cu Pioni, cu familia sau cu prietenii${castig ? ` · ${castig} ${castig === 1 ? 'victorie' : 'victorii'}` : ''}` : `Se deschide după lecția „${P.lectie}”`),
+    P.deschise && (st.prieteni?.randul_meu || st.prieteni?.invitatii) ? h('span', { class: 'sah-insigna' }, st.prieteni.invitatii ? `${st.prieteni.invitatii} ${st.prieteni.invitatii === 1 ? 'invitație' : 'invitații'}` : 'E rândul tău!') : null);
 }
 
 function partideEcran(c, st, mesaj = null) {
@@ -808,6 +809,8 @@ function partideEcran(c, st, mesaj = null) {
     culori,
     h('div', { class: 'sah-pioni-niveluri' }, ...P.pioni.map(nivel)),
     h('p', { class: 'sah-zilei-nota mic' }, `Bănuți pentru primele ${P.pe_zi} victorii din fiecare zi · azi: ${P.platite_azi} din ${P.pe_zi}`),
+    h('h2', { class: 'sah-titlu' }, '🧑‍🤝‍🧑 Cu prietenii'),
+    sectiunePrieteni(c, st),
     h('h2', { class: 'sah-titlu' }, '👨‍👩‍👧 Cu familia'),
     h('button', { class: 'sah-joc lat', onclick: () => porneste({ cu: 'familie' }) }, h('span', { class: 'ic' }, '👨‍👩‍👧'), h('b', {}, 'Joacă cu mama, tata, frații sau bunicii'),
       h('small', {}, `Pe același telefon, pe rând: albul, apoi negrul${P.familie ? ` · ${P.familie} ${P.familie === 1 ? 'partidă jucată' : 'partide jucate'}` : ''}`)),
@@ -1025,6 +1028,263 @@ function partidaEcran(c, st, { cu, nivel = 1, culoare = 'w', mutari: reluate = [
   }
   deseneazaTot();
   if (!verificaFinal() && cuPioni && poz.tura !== eu) randulLuiPioni();
+}
+
+// ---------------------------------------------------------------- 🧑‍🤝‍🧑 Șah cu prietenii (live sau pe rând)
+const numeCu = (p) => p.cu?.first_name || 'prietenul tău';
+const MOD = { live: '⚡ Live', rand: '🐢 Pe rând' };
+
+/** Secțiunea din „Partide de șah”: invitațiile primite, partidele începute, butonul de invitat. */
+function sectiunePrieteni(c, st) {
+  const loc = h('div', { class: 'sah-prieteni' }, h('p', { class: 'sah-zilei-nota mic' }, 'Se încarcă…'));
+  (async () => {
+    let d;
+    try {
+      d = await U.api(`/copii/${c.id}/sah/prieteni`);
+    } catch (e) {
+      return loc.replaceChildren(h('p', { class: 'sah-zilei-nota mic' }, e.message));
+    }
+    const rand = (p, ...dreapta) => h('div', { class: `sah-prieten-rand${p.randul_meu ? ' randul-meu' : ''}` },
+      h('span', { class: 'ic' }, p.eu === 'w' ? '⚪' : '⚫'),
+      h('div', {}, h('b', {}, numeCu(p)), h('small', {}, `${MOD[p.mod]} · ${p.stare === 'invitat' ? (p.eu_am_invitat ? 'așteptăm să accepte' : 'te invită la o partidă') : p.stare === 'gata' ? (p.castigat ? '🏆 ai câștigat' : p.castigat === false ? 'a câștigat el' : '🤝 remiză') : p.randul_meu ? '👉 e rândul tău' : `așteptăm mutarea lui ${numeCu(p)}`}`)),
+      h('div', { class: 'sah-prieten-btn' }, ...dreapta));
+    const deschide = (p) => partidaPrieten(c, st, p.id);
+    const raspunde = async (p, da) => {
+      try {
+        if (da) {
+          await U.api(`/copii/${c.id}/sah/prieteni/${p.id}/accept`, {});
+          return deschide(p);
+        }
+        await U.api(`/copii/${c.id}/sah/prieteni/${p.id}/refuz`, {});
+        partideEcran(c, st);
+      } catch (e) {
+        partideEcran(c, st, e.message);
+      }
+    };
+    const lista = [
+      ...d.invitatii.map((p) => rand(p, h('button', { class: 'f-btn verde mic', onclick: () => raspunde(p, true) }, '✅ Joc'), h('button', { class: 'f-btn alb mic', onclick: () => raspunde(p, false) }, 'Nu'))),
+      ...d.partide.map((p) => rand(p, h('button', { class: `f-btn ${p.randul_meu ? 'verde' : 'alb'} mic`, onclick: () => deschide(p) }, p.randul_meu ? '▶️ Mută' : '👀 Vezi'))),
+      ...d.trimise.map((p) => rand(p, h('button', { class: 'f-btn alb mic', onclick: () => deschide(p) }, '⏳'))),
+      ...d.terminate.slice(0, 3).map((p) => rand(p, h('button', { class: 'f-btn alb mic', onclick: () => deschide(p) }, '👀'))),
+    ];
+    loc.replaceChildren(
+      ...lista,
+      d.prieteni.length
+        ? h('button', { class: 'sah-joc lat', onclick: () => invitaPrieten(c, st, d) }, h('span', { class: 'ic' }, '✉️'), h('b', {}, 'Invită un prieten la o partidă'),
+          h('small', {}, 'Live, acum, sau pe rând, când aveți timp. Fără chat: doar reacții.'))
+        : h('p', { class: 'sah-zilei-nota mic' }, 'Încă nu ai prieteni în aplicație. Îi adaugi din pagina „Prietenii mei”, cu codul de prieten.'),
+    );
+  })();
+  return loc;
+}
+
+function invitaPrieten(c, st, d, mesaj = null) {
+  let mod = 'live';
+  let culoare = '?';
+  const alege = (lista, val, set) => {
+    const el = h('div', { class: 'sah-culori' }, ...lista.map(([v, t]) => {
+      const b = h('button', { class: `sah-culoare${v === val ? ' ales' : ''}`, onclick: () => {
+        set(v);
+        el.querySelectorAll('.sah-culoare').forEach((x) => x.classList.toggle('ales', x === b));
+      } }, t);
+      return b;
+    }));
+    return el;
+  };
+  const trimite = async (x) => {
+    try {
+      const p = await U.api(`/copii/${c.id}/sah/prieteni`, { spre: x.id, mod, culoare });
+      if (mod === 'live') return partidaPrieten(c, st, p.id);
+      partideEcran(c, st, `Gata! ${x.first_name} vede invitația în Școala de șah. Când acceptă, partida apare la „Cu prietenii”.`);
+    } catch (e) {
+      invitaPrieten(c, st, d, e.message);
+    }
+  };
+  U.pagina(
+    bara('✉️ Invită un prieten', () => partideEcran(c, st)),
+    vorbitor('pioni', 'pioni', mesaj || 'Alege cum jucați și cu ce piese, apoi atinge prietenul. La o partidă live, el primește invitația pe loc.'),
+    h('h2', { class: 'sah-titlu' }, 'Cum jucați?'),
+    alege([['live', '⚡ Acum, live'], ['rand', '🐢 Pe rând']], mod, (v) => (mod = v)),
+    h('p', { class: 'sah-zilei-nota mic' }, 'Live: jucați acum, amândoi deodată. Pe rând: fiecare mută când are timp, chiar și peste o zi.'),
+    h('h2', { class: 'sah-titlu' }, 'Tu joci cu'),
+    alege([['w', '⚪ Albele'], ['b', '⚫ Negrele'], ['?', '🎲 La întâmplare']], culoare, (v) => (culoare = v)),
+    h('h2', { class: 'sah-titlu' }, 'Prietenul'),
+    h('div', { class: 'sah-prieteni-alege' }, ...d.prieteni.map((x) => h('button', { class: 'sah-prieten-alege', onclick: () => trimite(x) }, h('span', { class: 'ic' }, x.gender === 'F' ? '👧' : '👦'), h('b', {}, x.nume)))),
+  );
+}
+
+/** Partida cu un prieten: fiecare pe telefonul lui; starea vine de la server (cerere „lungă”). */
+async function partidaPrieten(c, st, pid) {
+  let d;
+  let reactii = [];
+  try {
+    [d, { reactii }] = await Promise.all([U.api(`/copii/${c.id}/sah/prieteni/${pid}`), U.api(`/copii/${c.id}/sah/prieteni`)]);
+  } catch (e) {
+    return partideEcran(c, st, e.message);
+  }
+  const eu = d.eu;
+  let poz = AI.startPartida();
+  let sel = null;
+  let trimit = false;
+  let deschis = true;
+  let vazuteReactii = d.reactii.at(-1)?.n || 0;
+  const ceas = U.cronometruJoc(c, st.ramas, () => U.gataPeAzi(c), { tura: true });
+  const pioni = vorbitor('pioni', 'pioni', '');
+  const tabla = tablaEl(poz, { atinge: (x) => atinge(x), intoarsa: eu === 'b' });
+  const tura = h('div', { class: 'sah-tura' });
+  const prieten = h('div', { class: 'sah-prieten-cap' });
+  const bulaPrieten = h('div', { class: 'sah-reactie-primita' });
+  const tavaSus = h('div', { class: 'sah-luate' });
+  const tavaJos = h('div', { class: 'sah-luate' });
+  const reactiiBara = h('div', { class: 'sah-reactii' }, ...reactii.map((r, i) => h('button', { class: 'sah-reactie', onclick: () => trimiteReactie(i) }, r)));
+  const jos = h('div', { class: 'sah-actiuni' });
+  const iesi = () => {
+    deschis = false;
+    ceas.opreste();
+    partideEcran(c, st);
+  };
+  U.pagina(bara(`♟️ Cu ${numeCu(d)}`, iesi, ceas.pill), pioni, prieten, bulaPrieten, tura, tavaSus, h('div', { class: 'sah-loc' }, tabla.el), tavaJos, reactiiBara, jos);
+
+  const rejoaca = () => {
+    poz = AI.startPartida();
+    for (const x of d.mutari) poz = R.muta(poz, R.gaseste(poz, x.de, x.la, x.promo));
+  };
+  const ultima = () => (d.mutari.length ? [R.idx(poz, d.mutari.at(-1).de), R.idx(poz, d.mutari.at(-1).la)] : null);
+  function deseneaza(anim = null) {
+    tabla.deseneaza(poz, { anim });
+    const sah = d.stare === 'joc' && R.inSah(poz, poz.tura) ? [R.rege(poz, poz.tura)] : [];
+    tabla.marcaje({ ales: sel, puncte: sel === null ? [] : R.legale(poz, sel).map((m) => m.la), ultima: ultima(), lum: sah });
+    const l = luate(poz);
+    const arata = (el, lista) => el.replaceChildren(...lista.map((p) => piesaEl(p)));
+    arata(tavaJos, eu === 'w' ? l.w : l.b);
+    arata(tavaSus, eu === 'w' ? l.b : l.w);
+    prieten.replaceChildren(h('span', {}, `${eu === 'w' ? '⚫' : '⚪'} ${numeCu(d)}`), h('small', { class: d.el_conectat ? 'pe-loc' : '' }, d.el_conectat ? '🟢 e aici acum' : d.mod === 'rand' ? '🐢 pe rând' : '⚪ nu e pe partidă'));
+    tura.textContent = d.stare === 'joc' ? (d.randul_meu ? '👉 Rândul tău' : `⏳ Mută ${numeCu(d)}…`) : '';
+    tura.className = `sah-tura${d.randul_meu ? '' : ' negru'}`;
+    reactiiBara.hidden = d.stare !== 'joc';
+    const btn = [];
+    if (d.stare === 'invitat') btn.push(h('button', { class: 'f-btn alb', onclick: () => renunta() }, d.eu_am_invitat ? '✖ Anulez invitația' : 'Nu acum'));
+    if (d.stare === 'joc') btn.push(h('button', { class: 'f-btn alb', onclick: () => renunta() }, '🏳️ Renunț'));
+    if (d.stare !== 'joc' && d.stare !== 'invitat') btn.push(h('button', { class: 'f-btn verde', onclick: iesi }, '♟️ Înapoi la partide'));
+    jos.replaceChildren(...btn);
+  }
+  function spuneStarea() {
+    if (d.stare === 'invitat') return pioni.spune(d.eu_am_invitat ? `Am trimis invitația. Așteptăm să accepte ${numeCu(d)}…` : `${numeCu(d)} te invită la o partidă!`, 'curios');
+    if (d.stare === 'refuzat' || d.stare === 'expirat' || d.stare === 'anulat') return pioni.spune(d.stare === 'refuzat' ? `${numeCu(d)} nu poate juca acum. Încearcă mai târziu!` : d.stare === 'expirat' ? 'Invitația a expirat. Poate data viitoare!' : 'Invitația a fost anulată.', 'ganditor');
+    if (d.stare === 'gata') {
+      const cum = d.cum === 'mat' ? 'Șah mat! ' : d.cum === 'renunt' ? '' : d.cum === 'parasita' ? 'Partida a stat prea mult fără mutări. ' : '';
+      if (d.castigat) {
+        U.confetti?.();
+        return pioni.spune(`${cum}Ai câștigat, ${c.first_name}!${d.bani ? ` Primești ${d.bani} bănuți!` : ''}${d.cum === 'renunt' ? ` ${numeCu(d)} a renunțat.` : ''}`, 'bravo');
+      }
+      if (d.castigat === false) return pioni.spune(`${cum}A câștigat ${numeCu(d)} de data asta. Joc frumos! Mai faceți o partidă?`, 'fericit');
+      return pioni.spune(d.cum === 'parasita' ? `${cum}E remiză.` : AI.FINAL_TEXT[d.cum] || 'Remiză!', 'ganditor');
+    }
+    if (R.inSah(poz, poz.tura)) return pioni.spune(d.randul_meu ? 'Șah! Salvează-ți regele.' : `Ai dat șah! Acum mută ${numeCu(d)}.`);
+    pioni.spune(d.randul_meu ? (d.mutari.length ? 'Rândul tău! Gândește-te bine.' : `Tu începi, ${c.first_name}! Ai albele.`) : `Așteptăm mutarea lui ${numeCu(d)}.${d.mod === 'rand' ? ' Poți ieși: partida te așteaptă aici.' : ''}`);
+  }
+  function primeste(nou) {
+    const mutareNoua = nou.mutari.length !== d.mutari.length;
+    const stareNoua = nou.stare !== d.stare;
+    d = nou;
+    if (mutareNoua) {
+      rejoaca();
+      sel = null;
+    }
+    for (const r of d.reactii.filter((x) => x.n > vazuteReactii)) {
+      vazuteReactii = r.n;
+      if (r.cine !== eu) {
+        bulaPrieten.textContent = `${numeCu(d)}: ${reactii[r.r] || ''}`;
+        bulaPrieten.classList.remove('nou');
+        void bulaPrieten.offsetWidth;
+        bulaPrieten.classList.add('nou');
+      }
+    }
+    deseneaza(mutareNoua && d.mutari.length ? R.idx(poz, d.mutari.at(-1).la) : null);
+    if (mutareNoua || stareNoua) spuneStarea();
+  }
+  async function urmareste() {
+    while (deschis && document.body.contains(tabla.el) && ['invitat', 'joc'].includes(d.stare)) {
+      try {
+        const nou = await U.api(`/copii/${c.id}/sah/prieteni/${pid}?dupa=${d.ev}`);
+        if (!deschis) return;
+        primeste(nou);
+      } catch {
+        await new Promise((r) => setTimeout(r, 3000));
+      }
+    }
+  }
+  async function trimiteReactie(i) {
+    try {
+      primeste(await U.api(`/copii/${c.id}/sah/prieteni/${pid}/reactie`, { r: i }));
+      bulaPrieten.textContent = `Tu: ${reactii[i]}`;
+    } catch (e) {
+      pioni.spune(e.message);
+    }
+  }
+  function renunta() {
+    if (d.stare === 'invitat') {
+      U.api(`/copii/${c.id}/sah/prieteni/${pid}/refuz`, {}).then(primeste, () => {});
+      return;
+    }
+    const fundal = h('div', { class: 'sah-promo-fundal' });
+    const inchide = () => fundal.remove();
+    fundal.append(h('div', { class: 'sah-promo' }, h('b', {}, 'Sigur vrei să renunți la partidă?'), h('div', { class: 'sah-renunt' },
+      h('button', { class: 'f-btn rosu', onclick: () => (inchide(), U.api(`/copii/${c.id}/sah/prieteni/${pid}/renunt`, {}).then(primeste, () => {})) }, '🏳️ Da, renunț'),
+      h('button', { class: 'f-btn alb', onclick: inchide }, 'Mai joc'))));
+    document.body.append(fundal);
+  }
+  let atinge = async (x) => {
+    if (d.stare !== 'joc' || !d.randul_meu || trimit) return;
+    const p = poz.b[x];
+    if (p && R.culoare(p) === eu) {
+      sel = x;
+      return deseneaza();
+    }
+    if (sel === null) return;
+    const toate = R.legale(poz, sel).filter((m) => m.la === x);
+    if (!toate.length) {
+      tabla.marcaje({ ales: sel, puncte: R.legale(poz, sel).map((m) => m.la), gresit: x, ultima: ultima() });
+      return pioni.spune(R.inSah(poz, eu) ? 'Regele e în șah! Alege o mutare care îl salvează.' : 'Piesa nu merge acolo. Uite unde poate merge.');
+    }
+    let m = toate[0];
+    if (m.promo) {
+      const ce = await alegePromo(eu === 'w');
+      m = toate.find((y) => y.promo === ce);
+    }
+    trimit = true;
+    // o arătăm imediat; dacă serverul nu o primește, revenim
+    const inainte = poz;
+    poz = R.muta(poz, m);
+    sel = null;
+    tabla.deseneaza(poz, { anim: m.la });
+    try {
+      primeste(await U.api(`/copii/${c.id}/sah/prieteni/${pid}/muta`, { de: R.nume(inainte, m.de), la: R.nume(inainte, m.la), promo: m.promo || null, n: d.mutari.length }));
+    } catch (e) {
+      poz = inainte;
+      deseneaza();
+      pioni.spune(e.message);
+    }
+    trimit = false;
+  };
+  rejoaca();
+  deseneaza();
+  spuneStarea();
+  urmareste();
+}
+
+/** Deschis din invitația live (fereastra de oriunde din aplicație). */
+export async function sahPrieten(c, unelte, pid) {
+  U = unelte;
+  incarcaCss();
+  let st;
+  try {
+    st = await U.api(`/copii/${c.id}/sah`);
+  } catch {
+    return sahEcran(c, unelte);
+  }
+  colectie = { tabla: st.colectie.tabla, piese: st.colectie.piese };
+  partidaPrieten(c, st, pid);
 }
 
 // ---------------------------------------------------------------- 🎨 Colecția
