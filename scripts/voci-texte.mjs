@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari> <iesire.json> [--clase 0,1] [--n 40]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|aplicatie> <iesire.json> [--clase 0,1] [--n 40]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json>
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
@@ -125,6 +125,62 @@ async function colecteazaMuzeu(C) {
   }
 }
 
+/** Textele literale din apelurile de voce dintr-un fișier: șirurile întregi și, din șabloane, propozițiile fără variabile. */
+function literaleVoce(src, apel) {
+  const out = [];
+  let i = 0;
+  while ((i = src.indexOf(apel, i)) >= 0) {
+    // argumentul: până la paranteza care se închide
+    let j = i + apel.length;
+    let adanc = 1;
+    let sir = null;
+    for (; j < src.length && adanc > 0; j++) {
+      const ch = src[j];
+      if (sir) {
+        if (ch === '\\') j++;
+        else if (ch === sir) sir = null;
+        else if (sir === '`' && ch === '$' && src[j + 1] === '{') {
+          // ${...} din șablon
+          let d = 1;
+          j += 2;
+          for (; j < src.length && d > 0; j++) d += src[j] === '{' ? 1 : src[j] === '}' ? -1 : 0;
+          j--;
+        }
+      } else if (ch === "'" || ch === '"' || ch === '`') sir = ch;
+      else if (ch === '(') adanc++;
+      else if (ch === ')') adanc--;
+    }
+    const arg = src.slice(i + apel.length, j - 1);
+    for (const m of arg.matchAll(/'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"|`((?:[^`\\]|\\.)*)`/g)) {
+      const t = m[1] ?? m[2] ?? m[3];
+      if (m[3] != null && t.includes('${')) {
+        // propozițiile din șablon care nu conțin variabile
+        // o variabilă urmată de literă mare poate fi o propoziție întreagă („${intro}Cu cine joci?”): o despărțim
+        const marcat = t.replace(/\$\{(?:[^{}]|\{[^{}]*\})*\}(?=\p{Lu})/gu, '\u0000! ').replace(/\$\{(?:[^{}]|\{[^{}]*\})*\}/g, '\u0000');
+        for (const p of propozitii(marcat)) if (!p.includes('\u0000')) out.push(p);
+      } else out.push(t.replace(/\\'/g, "'"));
+    }
+    i = j;
+  }
+  return out.filter((t) => /\p{L}/u.test(t) && /\s|[.!?]$/.test(t));
+}
+
+function colecteazaAplicatie(C) {
+  const fs = require('node:fs');
+  const citeste = (f) => fs.readFileSync(path.join(RADACINA, 'public/js', f), 'utf8');
+  const fam = citeste('familie.js');
+  for (const t of literaleVoce(fam, 'Kooli.spuneText(')) C.spune(t, 'aplicatie');
+  for (const t of JSON.parse(fam.match(/const VORBE_GAND = (\[[^\]]*\]);/)[1].replace(/'/g, '"'))) C.spune(t, 'aplicatie');
+  // „Scriem”: literele și cifrele spuse de Kooli, cu exemplele lor
+  let sc = citeste('scriem-familie.js');
+  for (const t of literaleVoce(sc, 'ctx.spune?.(')) C.spune(t, 'aplicatie');
+  sc = sc.replace(/^import .*$/gm, '').replace(/^export /gm, '');
+  const ctx = { h: () => ({}), document: {}, console };
+  vm.runInNewContext(`${sc}\n;globalThis.__S = { textVorbit, SETURI, MESAJE: typeof MESAJE === 'undefined' ? [] : MESAJE };`, ctx);
+  for (const [set, litere] of Object.entries(ctx.__S.SETURI)) for (const l of litere) C.spune(ctx.__S.textVorbit(set, l), 'aplicatie');
+  for (const m of ctx.__S.MESAJE.flat(2)) if (typeof m === 'string') C.spune(m, 'aplicatie');
+}
+
 function catalog() {
   return require('../server/catalog.js').catalog();
 }
@@ -192,6 +248,7 @@ if (comanda === 'colecteaza') {
   const C = new Colectie();
   if (sectiune === 'muzeu') await colecteazaMuzeu(C);
   else if (sectiune === 'stiai') colecteazaStiai(C);
+  else if (sectiune === 'aplicatie') colecteazaAplicatie(C);
   else if (sectiune === 'intrebari')
     colecteazaIntrebari(C, {
       clase: a.clase ? String(a.clase).split(',').map(Number) : null,
