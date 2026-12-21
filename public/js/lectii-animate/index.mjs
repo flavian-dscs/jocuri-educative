@@ -1082,4 +1082,8 @@ export const INTEGRALE = [
   'cl4-engleza-programul-zilnic',
   'cl4-engleza-pasiuni-weekend',
   'cl4-engleza-vacanta',
+  'cl4-joc-comunicare-asertiva',
+  'cl4-joc-roluri-drepturi-obligatii',
+  'cl4-joc-organizam-un-joc',
+  'cl4-joc-excursii-tabere-echipe',
 ];
