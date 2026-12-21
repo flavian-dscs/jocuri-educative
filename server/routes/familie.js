@@ -1044,6 +1044,28 @@ router.post('/copii/:id/culori/raspuns', (req, res) => res.json(Culori.raspuns(c
 router.post('/copii/:id/culori/deblocheaza', (req, res) => res.json(Culori.deblocheaza(copilul(req), req.body || {})));
 router.post('/copii/:id/culori/alege', (req, res) => res.json(Culori.alege(copilul(req), req.body || {})));
 router.post('/copii/:id/culori/runda', (req, res) => res.json(Culori.runda(copilul(req), req.body || {})));
+router.post('/copii/:id/culori/lada', (req, res) => res.json(Culori.lada(copilul(req))));
+router.post('/copii/:id/culori/picteaza', (req, res) => res.json(Culori.picteaza(copilul(req), req.body || {})));
+router.post('/copii/:id/culori/lada/raspuns', (req, res) => res.json(Culori.ladaRaspuns(copilul(req), req.body || {})));
+// 🃏 Cărțile lui Kooli: Războiul cu socoteli, Macao, Șeptică (partida se rejoacă pe server)
+const Cartile = require('../cartile');
+router.get('/copii/:id/cartile', (req, res) => res.json(Cartile.pentruCopil(copilul(req))));
+router.post('/copii/:id/cartile/reguli', (req, res) => res.json(Cartile.reguli(copilul(req), req.body || {})));
+router.post('/copii/:id/cartile/start', (req, res) => res.json(Cartile.start(copilul(req), req.body || {})));
+router.post('/copii/:id/cartile/gata', (req, res) => res.json(Cartile.gata(copilul(req), req.body || {})));
+
+// 🏅 Ești arbitru! (regulile sporturilor)
+const Sporturi = require('../sporturi');
+router.get('/copii/:id/sporturi', (req, res) => res.json(Sporturi.pentruCopil(copilul(req))));
+for (const f of ['reguli', 'meci', 'fluier']) {
+  router.post(`/copii/:id/sporturi/${f}`, (req, res) => res.json(Sporturi[f](copilul(req), req.body || {})));
+}
+// 🌱 Grădina mea
+const Gradina = require('../gradina');
+router.get('/copii/:id/gradina', (req, res) => res.json(Gradina.pentruCopil(copilul(req))));
+for (const f of ['planteaza', 'scoate', 'intrebare', 'raspuns', 'culege']) {
+  router.post(`/copii/:id/gradina/${f}`, (req, res) => res.json(Gradina[f](copilul(req), req.body || {})));
+}
 
 // ---------- Animăluțele mele ----------
 const An = require('../animale');

@@ -1,5 +1,5 @@
 'use strict';
-// 👫 Jocurile în grup, în direct: până la 4 copii în aceeași cameră (Lumea Cuburilor și Orașul Isteț).
+// 👫 Jocurile în grup, în direct: până la 4 copii în aceeași cameră (Lumea Cuburilor, Orașul Isteț, Bătălia Culorilor).
 //  - gazda deschide camera și își invită prietenii (doar prietenii aprobați de părinți); intră doar cei invitați;
 //  - fără chat: doar reacții dintr-o listă fixă; copiii apar cu prenumele, inițiala și avatarul;
 //  - gazda poate trimite pe oricine acasă (nu mai poate intra în camera asta);
@@ -9,6 +9,8 @@
 //    baza de date la câteva secunde și la închidere.
 //  - în Orașul Isteț fiecare își conduce mașina în orașul lui (același plan pentru toți); se văd mașinile celor din
 //    același cartier, reacțiile și anunțurile jocului (o tură terminată, un drum cu trenul).
+//  - în Bătălia Culorilor telefonul gazdei „ține” valurile (țintele, șefii); serverul doar duce mai departe starea
+//    țintelor, stropii prietenilor care le nimeresc și cine a spălat ce. Fiecare își primește pe server runda lui.
 const crypto = require('node:crypto');
 const { one, run } = require('./db');
 const { HttpError } = require('./auth');
@@ -23,7 +25,7 @@ const REACTII = {
   salut: '👋 Salut!', hai: '🏃 Hai după mine!', uite: '👀 Uite aici!', bravo: '👏 Bravo!',
   super: '🤩 Super!', haha: '😄 Haha!', inima: '❤️', stea: '⭐', ajutor: '🧱 Mă ajuți?', casa: '🏠 Facem o casă?',
 };
-const JOCURI = { lume: { titlu: 'Lumea Cuburilor împreună', icon: '🏝️' }, oras: { titlu: 'Orașul Isteț împreună', icon: '🏙️' } };
+const JOCURI = { lume: { titlu: 'Lumea Cuburilor împreună', icon: '🏝️' }, oras: { titlu: 'Orașul Isteț împreună', icon: '🏙️' }, culori: { titlu: 'Bătălia Culorilor împreună', icon: '💦' } };
 const reactiiPentru = (joc) => (joc === 'oras' ? Or().REACTII : REACTII);
 
 const L = () => require('./lume');
@@ -55,6 +57,7 @@ function stareCamera(c, s) {
     max: MAX,
     membri: [...c.membri.values()].map((m) => m.info),
     invitati: [...c.invitati].filter(([, t]) => acum - t < INVITATIE_MS).map(([id]) => id),
+    ...(c.joc === 'culori' ? { cl: c.cl || null } : {}),
   };
 }
 
@@ -237,6 +240,8 @@ function mesaj(c, m, d) {
       const k = O.CARTIERE.find((y) => y.id === d.cartier);
       if (k) tuturor(c, { t: 'anunt', id: m.info.id, tip: 'cartier', cartier: { id: k.id, icon: k.icon, nume: k.nume } }, m.info.id);
     }
+  } else if (c.joc === 'culori' && ['cl', 'tn', 'lov', 'cur', 'ar', 'gata'].includes(d.t)) {
+    culori(c, m, d, acum);
   } else if (d.t === 'alunga') {
     if (m.info.id !== c.gazda) return;
     const al = c.membri.get(Number(d.id));
@@ -246,6 +251,45 @@ function mesaj(c, m, d) {
       trimite(al, { t: 'alungat' });
       al.ws.close(1000, 'alungat');
     }
+  }
+}
+
+/** Bătălia Culorilor în grup: gazda pornește runda și trimite țintele; prietenii trimit doar stropii care nimeresc. */
+function culori(c, m, d, acum) {
+  const gazda = m.info.id === c.gazda;
+  const num = (x, lim) => Math.max(-lim, Math.min(lim, Number(x) || 0));
+  if (d.t === 'lov') {
+    // un prieten a nimerit o țintă: doar gazda o spală (cel mult 30 de stropi pe secundă)
+    if (gazda) return;
+    m.lov = (m.lov || []).filter((t) => acum - t < 1000);
+    if (m.lov.length >= 30) return;
+    m.lov.push(acum);
+    const g = c.membri.get(c.gazda);
+    if (g) trimite(g, { t: 'lov', id: Math.floor(num(d.id, 1e6)), dmg: Math.max(0, Math.min(6, num(d.dmg, 6))), de: m.info.id });
+    return;
+  }
+  if (!gazda) return; // restul le trimite doar telefonul gazdei
+  if (d.t === 'cl') {
+    const D = require('../public/js/culori-date.mjs');
+    const lume = D.LUMI.some((x) => x.id === d.lume) ? d.lume : 'parc';
+    c.cl = { lume, start: acum };
+    return tuturor(c, { t: 'cl', lume }, m.info.id);
+  }
+  if (d.t === 'tn') {
+    if (acum - (m.tn || 0) < 100) return;
+    m.tn = acum;
+    const l = (Array.isArray(d.l) ? d.l : []).slice(0, 60).map((x) => (Array.isArray(x) ? x.slice(0, 7).map((y) => (typeof y === 'string' ? y.slice(0, 2) : num(y, 1e6))) : null)).filter(Boolean);
+    return tuturor(c, { t: 'tn', v: Math.floor(num(d.v, 20)), l }, m.info.id);
+  }
+  if (d.t === 'cur') return tuturor(c, { t: 'cur', id: Math.floor(num(d.id, 1e6)), de: Math.floor(num(d.de, 1e12)) }, m.info.id);
+  if (d.t === 'ar') {
+    const spre = c.membri.get(Number(d.spre));
+    if (spre && spre !== m) trimite(spre, { t: 'ar', id: Math.floor(num(d.id, 1e6)), atins: d.atins ? 1 : 0 });
+    return;
+  }
+  if (d.t === 'gata') {
+    c.cl = null;
+    tuturor(c, { t: 'gata', valuri: Math.max(0, Math.min(10, Math.floor(num(d.valuri, 10)))) }, m.info.id);
   }
 }
 
@@ -273,7 +317,7 @@ function intra(c, s, ws) {
   tuturor(c, { t: 'intra', m: m.info }, s.id);
   if (c.joc === 'oras') numaraOras(c);
   ws.on('message', (raw) => {
-    if (raw.length > 2000) return;
+    if (raw.length > (c.joc === 'culori' ? 3800 : 2000)) return;
     let d;
     try {
       d = JSON.parse(raw);
@@ -396,4 +440,10 @@ function ataseaza(server) {
   }, 20000).unref();
 }
 
-module.exports = { MAX, REACTII, JOCURI, deschide, invita, refuza, invitatii, insulaDeschisa, ataseaza, _camere: camere };
+/** Copilul e acum în camera asta de Bătălia Culorilor (pentru runda jucată împreună). */
+const inCameraCulori = (gid, sid) => {
+  const c = camere.get(String(gid || ''));
+  return !!(c && !c.inchisa && c.joc === 'culori' && (c.membri.has(sid) || c.gazda === sid));
+};
+
+module.exports = { inCameraCulori, MAX, REACTII, JOCURI, deschide, invita, refuza, invitatii, insulaDeschisa, ataseaza, _camere: camere };

@@ -7,6 +7,7 @@ import { studentCell } from './school.js';
 import { temaNoua } from './teme.js';
 import { biletCard } from './bilet.js';
 import { calificativeCard } from './evaluare.js';
+import { exportEleviCard } from './export-elevi.js';
 import { fisaNoua } from './fisa.js';
 
 function go(path) {
@@ -108,6 +109,7 @@ export async function raportPage({ params }) {
       card('Perioada', perioada),
     biletCard(c, true),
     calificativeCard(c),
+    exportEleviCard(c),
       card(
         'Încă nu sunt răspunsuri',
         h(
@@ -131,6 +133,7 @@ export async function raportPage({ params }) {
     card('Perioada', perioada),
     biletCard(c, true),
     calificativeCard(c),
+    exportEleviCard(c),
     h(
       'div',
       { class: 'tiles' },

@@ -2110,10 +2110,36 @@ async function sahFamilie(c) {
   }
 }
 
-async function culoriFamilie(c) {
+async function cartileFamilie(c) {
+  try {
+    const { cartileEcran } = await import('./cartile.js');
+    await cartileEcran(c, { pagina, api, acasa, card, eroare, confetti: confettiSimplu, cronometruJoc, gataPeAzi, personajKooli: Kooli.personajKooli });
+  } catch (e) {
+    pagina(card(eroare(e.message || 'Jocul nu s-a putut deschide.')));
+  }
+}
+async function gradinaFamilie(c) {
+  try {
+    const { gradinaEcran } = await import('./gradina.js');
+    await gradinaEcran(c, { pagina, api, acasa, card, eroare, confetti: confettiSimplu, cronometruJoc, gataPeAzi, kooliCiteste, etichetaLectie, butonSunet });
+  } catch (e) {
+    console.error(e);
+    pagina(card(h('p', { class: 'f-centru' }, 'Grădina nu s-a putut deschide. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+  }
+}
+async function sporturiFamilie(c) {
+  try {
+    const { sporturiEcran } = await import('./sporturi.js');
+    await sporturiEcran(c, { pagina, api, acasa, card, eroare, confetti: confettiSimplu, cronometruJoc, gataPeAzi });
+  } catch (e) {
+    console.error(e);
+    pagina(card(h('p', { class: 'f-centru' }, 'Jocul nu s-a putut deschide. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
+  }
+}
+async function culoriFamilie(c, grup = null) {
   try {
     const { culoriEcran } = await import('./culori.js');
-    await culoriEcran(c, { pagina, api, acasa, card, eroare, confetti: confettiSimplu, cronometruJoc, gataPeAzi, kooliCiteste, etichetaLectie, butonSunet, avatarSVG, personajKooli: Kooli.personajKooli, pozaKooli: Kooli.pozaKooli });
+    await culoriEcran(c, { pagina, api, acasa, card, eroare, confetti: confettiSimplu, cronometruJoc, gataPeAzi, kooliCiteste, etichetaLectie, butonSunet, avatarSVG, avatar, personajKooli: Kooli.personajKooli, pozaKooli: Kooli.pozaKooli }, { grup });
   } catch (e) {
     console.error(e);
     pagina(card(h('p', { class: 'f-centru' }, 'Bătălia Culorilor nu s-a putut deschide. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
@@ -3174,6 +3200,9 @@ async function jocuriPentruRoata(c, mod, partener) {
     if (jocDeschis('oras')) app('oras', '🏙️', 'Orașul Isteț', () => ((inapoiLa[c.id] = () => joacaEcran(c)), orasEcran(c)));
     if (jocDeschis('sah')) app('sah', '♟️', 'Școala de șah', () => ((inapoiLa[c.id] = () => joacaEcran(c)), sahFamilie(c)));
     if (jocDeschis('culori')) app('culori', '💦', 'Bătălia Culorilor', () => ((inapoiLa[c.id] = () => joacaEcran(c)), culoriFamilie(c)));
+    if (jocDeschis('cartile')) app('cartile', '🃏', 'Cărțile lui Kooli', () => ((inapoiLa[c.id] = () => joacaEcran(c)), cartileFamilie(c)));
+    if (jocDeschis('gradina')) app('gradina', '🌱', 'Grădina mea', () => ((inapoiLa[c.id] = () => joacaEcran(c)), gradinaFamilie(c)));
+    if (jocDeschis('sporturi')) app('sporturi', '🏅', 'Ești arbitru!', () => ((inapoiLa[c.id] = () => joacaEcran(c)), sporturiFamilie(c)));
   }
   if (mod === 'oricare' || mod === 'kooli') {
     const v = victoriiKooli(c);
@@ -3686,7 +3715,7 @@ const deschideJocCufar = (c, j) => {
     deschideJocClasic(c, g, { mod: m, cu: m === 'kooli' ? 'Kooli' : '' }, () => cufarEcran(c));
   });
   inapoiLa[c.id] = () => cufarEcran(c);
-  return ({ animale: animaleEcran, traseu: traseuEcran, magazin: magazinEcran, lume: lumeEcran, meserii: meseriiEcran, 'traseu-meu': traseeMeleEcran, oras: orasEcran, sah: sahFamilie, culori: culoriFamilie })[j.id]?.(c);
+  return ({ animale: animaleEcran, traseu: traseuEcran, magazin: magazinEcran, lume: lumeEcran, meserii: meseriiEcran, 'traseu-meu': traseeMeleEcran, oras: orasEcran, sah: sahFamilie, culori: culoriFamilie, cartile: cartileFamilie, gradina: gradinaFamilie, sporturi: sporturiFamilie })[j.id]?.(c);
 };
 /** Ecranul cufărului: cheile, următoarea descoperire, jocurile deschise și cele încă închise. */
 async function cufarEcran(c, deschisAcum = null) {
@@ -3794,6 +3823,9 @@ function jocuriCard(c) {
     daca('oras', h('button', { class: 'f-joc oras', onclick: () => orasEcran(c) }, h('span', { class: 'ic' }, '🏙️'), h('b', {}, 'Orașul Isteț'), h('small', {}, 'Condu prin oraș și lucrează'))),
     daca('sah', h('button', { class: 'f-joc sah', onclick: () => sahFamilie(c) }, h('span', { class: 'ic' }, '♟️'), h('b', {}, 'Școala de șah'), h('small', {}, 'Învață cu Poni, ia centurile'))),
     daca('culori', h('button', { class: 'f-joc culori', onclick: () => culoriFamilie(c) }, h('span', { class: 'ic' }, '💦'), h('b', {}, 'Bătălia Culorilor'), h('small', {}, 'Stropește și curăță parcul'))),
+    daca('cartile', h('button', { class: 'f-joc cartile', onclick: () => cartileFamilie(c) }, h('span', { class: 'ic' }, '🃏'), h('b', {}, 'Cărțile lui Kooli'), h('small', {}, 'Războiul, Macao, Șeptică'))),
+    daca('gradina', h('button', { class: 'f-joc gradina', onclick: () => gradinaFamilie(c) }, h('span', { class: 'ic' }, '🌱'), h('b', {}, 'Grădina mea'), h('small', {}, 'Udă cu răspunsuri, culege'))),
+    daca('sporturi', h('button', { class: 'f-joc sporturi', onclick: () => sporturiFamilie(c) }, h('span', { class: 'ic' }, '🏅'), h('b', {}, 'Ești arbitru!'), h('small', {}, 'Regulile sporturilor'))),
     daca('meserii', h('button', { class: 'f-joc meserii', onclick: () => meseriiEcran(c) }, h('span', { class: 'ic' }, '👷'), h('b', {}, 'De-a meseriile'), h('small', {}, 'Doctor, pompier, pilot…'))),
     daca('traseu', h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!'))),
     daca('traseu-meu', h('button', { class: 'f-joc traseu-meu', onclick: () => traseeMeleEcran(c) }, h('span', { class: 'ic' }, '🛠️'), h('b', {}, 'Traseul meu'), h('small', {}, 'Fă-l tu, joacă-l cu prietenii'))),
@@ -5086,10 +5118,11 @@ function arataInvitatiaLaGrup(c, inv, dif = 0) {
   const inchide = () => (clearInterval(t), el.remove());
   const ceas = h('small', {});
   const oras = inv.joc === 'oras';
+  const culori = inv.joc === 'culori';
   const lui = inv.cu.gender === 'F' ? 'ei' : 'lui';
-  const ce = oras ? 'Conduceți' : 'Construiți';
+  const ce = oras ? 'Conduceți' : culori ? 'Stropiți' : 'Construiți';
   const el = h('div', { class: 'f-invitatie', role: 'dialog' }, mic(inv.cu, 52),
-    h('div', { class: 'txt' }, h('b', {}, `${inv.icon} ${inv.cu.first_name} te invită ${oras ? `în orașul ${lui}` : `pe insula ${lui}`}!`), h('span', {}, inv.membri > 1 ? `${ce} împreună · sunt deja ${inv.membri} copii` : `${ce} împreună, fiecare pe telefonul lui`), ceas),
+    h('div', { class: 'txt' }, h('b', {}, `${inv.icon} ${inv.cu.first_name} te invită ${oras ? `în orașul ${lui}` : culori ? 'la Bătălia Culorilor' : `pe insula ${lui}`}!`), h('span', {}, inv.membri > 1 ? `${ce} împreună · sunt deja ${inv.membri} copii` : `${ce} împreună, fiecare pe telefonul lui`), ceas),
     h('div', { class: 'btn' },
       h('button', { class: 'f-btn', onclick: () => {
         inchide();
@@ -5101,6 +5134,7 @@ function arataInvitatiaLaGrup(c, inv, dif = 0) {
         }
         document.body.classList.remove('lume-deschisa');
         if (oras) orasEcran(c, 'centru', { grup: inv.id });
+        else if (culori) culoriFamilie(c, inv.id);
         else lumeGrup(c, inv.id);
       } }, '✅ Vin!'),
       h('button', { class: 'f-btn alb', onclick: () => (api(`/copii/${c.id}/grup/${inv.id}/refuz`, {}).catch(() => {}), inchide()) }, 'Nu acum')));
@@ -5111,7 +5145,7 @@ function arataInvitatiaLaGrup(c, inv, dif = 0) {
     ceas.textContent = s < 120 ? `Mai ai ${s} secunde să intri` : '';
   }, 500);
   document.body.append(el);
-  Kooli.spuneText(`${inv.cu.first_name} te invită să ${oras ? 'conduceți prin oraș' : 'construiți'} împreună! Vii?`).catch?.(() => {});
+  Kooli.spuneText(`${inv.cu.first_name} te invită să ${oras ? 'conduceți prin oraș' : culori ? 'stropiți valurile' : 'construiți'} împreună! Vii?`).catch?.(() => {});
 }
 
 async function lumeEcran(c, altId = null, { mina: cuMina = false } = {}) {

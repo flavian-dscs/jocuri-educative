@@ -1,0 +1,100 @@
+/* 🌱 Grădina mea: scena anotimpului, straturile, plantele, ierbarul și calendarul */
+
+.gr-bara .nume { font-weight: 900; }
+.gr-bani { background: #fef3c7; color: #92400e; }
+.gr-mic { font-size: .88rem; color: #475569; margin: 6px 0 0; }
+
+.gr-scena { position: relative; border-radius: 22px; padding: 10px; overflow: hidden; }
+.gr-scena > * { position: relative; }
+.gr-iarna { background: linear-gradient(180deg, #dbeafe, #f1f5f9 70%, #e2e8f0); }
+.gr-primavara { background: linear-gradient(180deg, #dcfce7, #fef9c3 70%, #bbf7d0); }
+.gr-vara { background: linear-gradient(180deg, #fef3c7, #fde68a 60%, #bef264); }
+.gr-toamna { background: linear-gradient(180deg, #ffedd5, #fed7aa 65%, #fdba74); }
+
+
+.gr-luna { display: flex; gap: 10px; align-items: center; background: #ffffffcc; border-radius: 16px; padding: 8px 12px; }
+.gr-luna .ic { font-size: 2rem; }
+.gr-luna b { display: block; }
+.gr-luna small { color: #475569; font-weight: 700; }
+
+.gr-vorbitor { display: flex; gap: 10px; align-items: center; background: #fff; border-radius: 18px; padding: 8px 12px; margin: 8px 0; box-shadow: 0 2px 10px #0f172a14; min-height: 64px; }
+.gr-vorbitor-img { flex: none; width: 60px; height: 60px; display: grid; place-items: center; }
+.gr-vorbitor-img img { width: 60px; height: 60px; object-fit: contain; }
+.gr-vorbitor b { display: block; color: #15803d; font-size: .85rem; }
+.gr-bula { font-weight: 700; line-height: 1.35; }
+.gr-bula.nou { animation: gr-bula .35s ease; }
+@keyframes gr-bula { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+/* straturile */
+.gr-grila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 10px 0; }
+.gr-strat { min-height: 128px; border: 0; border-radius: 18px; font-family: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 8px 6px;
+  background: linear-gradient(180deg, #a16207 0, #78350f 100%); color: #fff; box-shadow: inset 0 -6px 0 #0000002e, 0 4px 0 #0f172a26; text-align: center; transition: transform .1s; }
+.gr-strat:active { transform: translateY(2px); }
+.gr-iarna .gr-strat:not(.inchis) { background: linear-gradient(180deg, #fde68a 0 18%, #b45309 18%, #92400e); } /* ghivece la fereastră */
+.gr-strat .ic { font-size: 2.4rem; line-height: 1.1; }
+.gr-strat b { font-size: .95rem; }
+.gr-strat small { font-weight: 700; font-size: .78rem; opacity: .95; }
+.gr-strat.gol { background: repeating-linear-gradient(135deg, #92400e 0 10px, #a16207 10px 20px); opacity: .9; }
+.gr-strat.gol .ic { font-size: 1.8rem; }
+.gr-strat.inchis { background: #cbd5e1; color: #475569; cursor: default; box-shadow: none; }
+.gr-strat.inchis .ic { font-size: 1.6rem; }
+.gr-strat.uda { outline: 3px dashed #38bdf8; outline-offset: -5px; }
+.gr-strat.culege { background: linear-gradient(180deg, #16a34a, #166534); animation: gr-gata 1.4s ease-in-out infinite; }
+@keyframes gr-gata { 50% { transform: translateY(-3px); box-shadow: inset 0 -6px 0 #0000002e, 0 8px 14px #16a34a66; } }
+.gr-strat.e1 .ic, .gr-strat.e2 .ic { animation: gr-leagana 3s ease-in-out infinite; transform-origin: bottom center; }
+@keyframes gr-leagana { 50% { transform: rotate(-6deg); } }
+.gr-picaturi { display: flex; gap: 1px; font-size: .9rem; }
+.gr-picaturi i { font-style: normal; filter: grayscale(1) opacity(.45); }
+.gr-picaturi i.plin { filter: none; }
+.gr-stare { background: #0000002e; border-radius: 10px; padding: 1px 7px; }
+@media (max-width: 420px) { .gr-strat { min-height: 112px; } .gr-strat .ic { font-size: 2rem; } }
+
+.gr-lunii { display: flex; gap: 10px; align-items: center; background: #fff; border: 2px solid #facc15; border-radius: 16px; padding: 8px 12px; margin: 6px 0 10px; }
+.gr-lunii .ic { font-size: 2rem; }
+.gr-lunii b { display: block; }
+.gr-lunii small { color: #475569; font-weight: 700; }
+
+/* alegem planta */
+.gr-alege { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 10px 0; }
+.gr-planta { border: 3px solid #e2e8f0; background: #fff; border-radius: 18px; padding: 10px 8px; display: flex; flex-direction: column; align-items: center; gap: 3px; font-family: inherit; cursor: pointer; box-shadow: 0 4px 0 #e2e8f0; }
+.gr-planta:hover { border-color: #16a34a; }
+.gr-planta.lunii { border-color: #facc15; box-shadow: 0 4px 0 #facc15; }
+.gr-planta .ic { font-size: 2.4rem; }
+.gr-planta small { color: #475569; font-weight: 700; font-size: .8rem; }
+
+/* întrebarea și culesul */
+.gr-intrebare-cap { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; }
+.gr-intrebare-cap .ic { font-size: 2.2rem; }
+.gr-intrebare-cap b { display: block; }
+.gr-intrebare-cap small { color: #475569; font-weight: 700; }
+.gr-raspuns { font-weight: 800; text-align: center; margin: 10px 0 4px; }
+.gr-raspuns.bine { color: #15803d; }
+.gr-raspuns.rau { color: #b45309; }
+.gr-recolta-ic { font-size: 4rem; text-align: center; animation: gr-bula .5s ease; }
+.gr-parti { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
+.gr-parte { border: 3px solid #e2e8f0; background: #fff; border-radius: 16px; padding: 10px; font-family: inherit; font-weight: 800; font-size: 1rem; cursor: pointer; display: flex; gap: 8px; align-items: center; justify-content: center; }
+.gr-parte .ic { font-size: 1.6rem; }
+.gr-parte:disabled { opacity: .6; }
+.gr-stiai { background: #f0fdf4; border-radius: 14px; padding: 10px 12px; line-height: 1.4; }
+.gr-premii { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 6px; font-weight: 800; }
+.gr-premii li { background: #fefce8; border-radius: 12px; padding: 6px 10px; }
+
+/* ierbarul */
+.gr-ierbar { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; margin: 10px 0; }
+.gr-fila { position: relative; border: 2px solid #bbf7d0; background: #fff; border-radius: 14px; padding: 8px 4px; font-family: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.gr-fila .ic { font-size: 1.9rem; }
+.gr-fila small { font-weight: 700; font-size: .75rem; text-align: center; }
+.gr-fila i { position: absolute; top: 4px; right: 6px; font-style: normal; font-size: .72rem; font-weight: 800; color: #15803d; }
+.gr-fila.lipsa { background: #f1f5f9; border-color: #e2e8f0; color: #64748b; }
+
+/* calendarul */
+.gr-calendar { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 10px 0; }
+.gr-luna-fila { background: #fff; border-radius: 14px; padding: 8px 10px; display: flex; flex-direction: column; gap: 3px; border: 2px solid transparent; }
+.gr-luna-fila.iarna { background: #eff6ff; }
+.gr-luna-fila.primavara { background: #f0fdf4; }
+.gr-luna-fila.vara { background: #fefce8; }
+.gr-luna-fila.toamna { background: #fff7ed; }
+.gr-luna-fila.acum { border-color: #16a34a; box-shadow: 0 0 0 3px #16a34a33; }
+.gr-luna-fila.are .gr-lunii-mic { color: #15803d; }
+.gr-lunii-mic { font-weight: 800; font-size: .88rem; }
+.gr-luna-fila small { font-size: 1rem; letter-spacing: 1px; }

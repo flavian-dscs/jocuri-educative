@@ -9271,14 +9271,18 @@
       {
        "id": "4-educatie-fizica-formatii-aliniere",
        "titlu": "Formații de adunare pe unul și pe două rânduri; alinierea la intervale și distanțe",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-formatii-aliniere"
+       ]
       },
       {
        "id": "4-educatie-fizica-comenzi-raport-complet",
        "titlu": "Comenzile lecției: „Depărtat-repaus!”, raportul complet, „Stânga-împrejur!”, pornirea și oprirea în doi timpi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-comenzi-raport"
+       ]
       }
      ]
     },
@@ -9289,20 +9293,26 @@
       {
        "id": "4-educatie-fizica-pregatire-refacere-efort",
        "titlu": "Pregătirea organismului pentru efort și refacerea după efort",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-pregatire-refacere-efort"
+       ]
       },
       {
        "id": "4-educatie-fizica-igiena-personala-colectiva",
        "titlu": "Igiena personală și colectivă: semne de alarmă și măsuri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-igiena-personala-colectiva"
+       ]
       },
       {
        "id": "4-educatie-fizica-factori-mediu-arsuri-degeraturi",
        "titlu": "Soare, frig, apă: călirea organismului, arsuri și degerături, echipamentul pentru drumeții și tabere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-factori-mediu-arsuri-degeraturi"
+       ]
       }
      ]
     },
@@ -9313,20 +9323,26 @@
       {
        "id": "4-educatie-fizica-postura-factori",
        "titlu": "Ce ne strică postura? Postura corectă în bancă, la masa de lucru și în mișcare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-postura-factori"
+       ]
       },
       {
        "id": "4-educatie-fizica-exercitii-corective-complexe",
        "titlu": "Exerciții corective și complexul de dezvoltare fizică pentru acasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-exercitii-corective-complexe"
+       ]
       },
       {
        "id": "4-educatie-fizica-jurnalul-valori-referinta",
        "titlu": "Jurnalul de sănătate: mă compar cu valorile vârstei mele; pulsul după efort",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-jurnalul-valori-referinta"
+       ]
       }
      ]
     },
@@ -9337,20 +9353,26 @@
       {
        "id": "4-educatie-fizica-viteza",
        "titlu": "Viteza: reacție, execuție, deplasare și viteza combinată cu alte calități",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-viteza"
+       ]
       },
       {
        "id": "4-educatie-fizica-indemanarea",
        "titlu": "Îndemânarea în acțiuni tot mai complexe, cu partener și adversar",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-indemanarea"
+       ]
       },
       {
        "id": "4-educatie-fizica-forta-rezistenta-mobilitatea",
        "titlu": "Forța, rezistența (aerobă și musculară) și mobilitatea pe muzică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-forta-rezistenta-mobilitatea"
+       ]
       }
      ]
     },
@@ -9361,26 +9383,34 @@
       {
        "id": "4-educatie-fizica-mers-alergare-saritura",
        "titlu": "Mers cu schimbări de direcție, deplasări în echilibru, alergare și săritură în adâncime",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-mers-alergare-saritura"
+       ]
       },
       {
        "id": "4-educatie-fizica-escaladare-catarare-tarare",
        "titlu": "Escaladarea, cățărarea pe scara fixă și târârea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-escaladare-catarare-tarare"
+       ]
       },
       {
        "id": "4-educatie-fizica-aruncare-prindere-lovire",
        "titlu": "Aruncări la țintă și la partener, prinderea și lovirea cu racheta, paleta sau crosa",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-aruncare-prindere-lovire"
+       ]
       },
       {
        "id": "4-educatie-fizica-parcursuri-stafete",
        "titlu": "Parcursuri aplicative și ștafete pe echipe",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-parcursuri-stafete"
+       ]
       }
      ]
     },
@@ -9391,26 +9421,34 @@
       {
        "id": "4-educatie-fizica-alergarea-de-viteza",
        "titlu": "Alergarea de viteză: startul din picioare, pasul de accelerare, pasul lansat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-alergarea-de-viteza"
+       ]
       },
       {
        "id": "4-educatie-fizica-alergarea-de-rezistenta",
        "titlu": "Alergarea de rezistență: pasul alergător de semifond",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-alergarea-de-rezistenta"
+       ]
       },
       {
        "id": "4-educatie-fizica-sariturile",
        "titlu": "Săritura în lungime cu elan (fazele săriturii) și săritura în înălțime cu pășire",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-sariturile"
+       ]
       },
       {
        "id": "4-educatie-fizica-aruncarea-oinei",
        "titlu": "Aruncarea mingii de oină: fazele aruncării",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-aruncarea-oinei"
+       ]
       }
      ]
     },
@@ -9421,20 +9459,26 @@
       {
        "id": "4-educatie-fizica-gimnastica-acrobatica",
        "titlu": "Gimnastică acrobatică: cumpăna, sfoara, podul de jos și podul de sus, stând pe omoplați",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-gimnastica-acrobatica"
+       ]
       },
       {
        "id": "4-educatie-fizica-rostogoliri-legari",
        "titlu": "Rostogoliri înainte și înapoi și legarea elementelor acrobatice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-rostogoliri-legari"
+       ]
       },
       {
        "id": "4-educatie-fizica-gimnastica-ritmica-dans-aerobic",
        "titlu": "Gimnastică ritmică, pași de dans și aerobic în ansamblu",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-gimnastica-ritmica-dans-aerobic"
+       ]
       }
      ]
     },
@@ -9445,26 +9489,34 @@
       {
        "id": "4-educatie-fizica-jocuri-sportive-minge",
        "titlu": "Minibaschet, minifotbal, minihandbal: regulile și abaterile de la regulament",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-jocuri-sportive-minge"
+       ]
       },
       {
        "id": "4-educatie-fizica-sporturi-racheta-sezon",
        "titlu": "Badminton, tenis, tenis de masă și sporturile de sezon",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-sporturi-racheta-sezon"
+       ]
       },
       {
        "id": "4-educatie-fizica-arbitrajul",
        "titlu": "Arbitrul, scorerul, cronometrorul, tușierul: semnalele arbitrajului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-arbitrajul"
+       ]
       },
       {
        "id": "4-educatie-fizica-competitii-cluburi",
        "titlu": "Competiții sportive școlare și cluburile sportive din apropiere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-competitii-cluburi"
+       ]
       }
      ]
     },
@@ -9475,26 +9527,32 @@
       {
        "id": "4-educatie-fizica-fair-play",
        "titlu": "Fair-play: respect pentru coechipieri, adversari și arbitri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-fair-play"
+       ]
       },
       {
        "id": "4-educatie-fizica-roluri-conducere-subordonare",
        "titlu": "Pe rând conducător și coechipier: rolurile în competiție",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-roluri-conducere-subordonare"
+       ]
       },
       {
        "id": "4-educatie-fizica-comunicare-conflicte",
        "titlu": "Comunicare civilizată, emoții și medierea conflictelor în joc",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-sport-comunicare-conflicte"
+       ]
       }
      ]
     }
    ],
    "total": 29,
-   "gata": 0,
+   "gata": 29,
    "lucru": 0
   },
   {

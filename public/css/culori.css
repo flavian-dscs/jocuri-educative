@@ -114,3 +114,54 @@
   .lume-ecran.culori .oras-kooli { top: calc(58px + env(safe-area-inset-top)); max-width: 42%; }
   .lume-ecran.culori .lume-ajutor { top: 8px; left: auto; right: calc(12px + env(safe-area-inset-right)); transform: none; max-width: 38%; }
 }
+
+/* ---------------------------------------------------------------- etapa 2: lumi, șefi, lada-întrebare, radar */
+.cul-lumi { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.cul-lume { border: 3px solid transparent; border-radius: 16px; padding: 10px; background: #f8fafc; cursor: pointer; font-family: inherit; text-align: left; display: flex; flex-direction: column; gap: 2px; color: #1e293b; }
+.cul-lume .ic { font-size: 1.9rem; }
+.cul-lume b { font-size: .98rem; }
+.cul-lume small { color: #475569; font-size: .78rem; font-weight: 600; }
+.cul-lume .stele { letter-spacing: 1px; font-size: .9rem; }
+.cul-lume.aleasa { border-color: #a855f7; background: #faf5ff; }
+.cul-lume:disabled { cursor: not-allowed; opacity: .6; filter: grayscale(.7); }
+.cul-prieteni { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.cul-prieteni span { background: #fef9c3; border-radius: 99px; padding: 3px 10px; font-size: .8rem; font-weight: 800; color: #854d0e; }
+
+/* bara șefului, sus la mijloc */
+.cul-sef { position: absolute; left: 50%; top: calc(64px + env(safe-area-inset-top)); transform: translateX(-50%); width: min(320px, 60%); display: none; text-align: center; pointer-events: none; }
+.cul-sef.vizibil { display: block; }
+.cul-sef b { display: block; color: #fff; font-weight: 900; text-shadow: 0 2px 4px #000a; font-size: .95rem; }
+.cul-sef i { display: block; height: 14px; border-radius: 99px; background: #ffffff80; border: 2px solid #fff; overflow: hidden; margin-top: 3px; }
+.cul-sef span { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #a16207, #d6a85c); transition: width .15s; }
+
+/* radarul: o săgeată deasupra crucii */
+.cul-radar { position: absolute; left: 50%; top: calc(50% - 70px); width: 40px; height: 40px; margin-left: -20px; display: none; place-items: center; pointer-events: none; }
+.cul-radar.vizibil { display: grid; }
+.cul-radar span { font-size: 1.8rem; color: #facc15; text-shadow: 0 0 4px #000a; transition: transform .1s; }
+
+/* super-apa: butonul strălucește auriu */
+.cul-foc.super { border-color: #facc15; animation: cul-super .6s ease-in-out infinite; }
+.cul-foc.super i { background: linear-gradient(#fde047, #f59e0b); }
+@keyframes cul-super { 50% { box-shadow: 0 0 0 8px #facc1566; } }
+
+/* lada-întrebare: întrebarea apare peste joc */
+.cul-lada { max-width: 560px; }
+.cul-lada h2 { margin: 4px 0 10px; }
+.cul-nou { font-weight: 900; color: #7c3aed; margin: 4px 0; }
+
+/* ---------------------------------------------------------------- etapa 3: arena „Pictează cu Kooli” */
+.cul-joaca.pict { background: linear-gradient(135deg, #38bdf8, #22c55e 45%, #f97316); padding: 12px 18px; margin-top: 0; }
+.cul-joaca.pict b { font-size: 1.2rem; }
+.cul-joaca.pict .ic { font-size: 2.1rem; }
+.cul-scor { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0; text-align: center; }
+.cul-scor div { border-radius: 16px; padding: 10px; }
+.cul-scor b { display: block; font-size: 2rem; font-weight: 900; }
+.cul-scor small { font-weight: 800; }
+.cul-scor .eu { background: #e0f2fe; color: #0369a1; }
+.cul-scor .ko { background: #ffedd5; color: #c2410c; }
+
+/* ---------------------------------------------------------------- etapa 4: cu prietenii */
+.cul-joaca.grup { background: linear-gradient(135deg, #22c55e, #0ea5e9 55%, #6366f1); padding: 12px 18px; margin-top: 0; }
+.cul-joaca.grup b { font-size: 1.2rem; }
+.cul-joaca.grup .ic { font-size: 2.1rem; }
+.cul-start { margin-bottom: 8px; }

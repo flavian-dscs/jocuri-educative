@@ -127,7 +127,7 @@ test('albumul lecțiilor, pe clase, și abțibildurile din jocuri', async () => 
 
     // ---------- jocuri: o singură dată, la prag ----------
     d = (await p('GET', `/copii/${ana.id}/abtibilduri`)).body;
-    assert.ok(d.jocuri.total >= 15 && d.jocuri.total <= 100, String(d.jocuri.total));
+    assert.ok(d.jocuri.total >= 15 && d.jocuri.total <= 150, String(d.jocuri.total));
     // singurele câștigate până acum: pragurile de lecții „Știai că?” bifate pe drum mai sus
     assert.ok(d.jocuri.abtibilduri.filter((x) => x.are).every((x) => x.cheie.startsWith('stiai-lectii')), JSON.stringify(d.jocuri.abtibilduri.filter((x) => x.are).map((x) => x.cheie)));
     assert.ok(d.colectii.pages.length, 'colecțiile tematice rămân');

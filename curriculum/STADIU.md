@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**907 din 1308 lecții din programă au lecție animată publicată (69%).**
+**936 din 1308 lecții din programă au lecție animată publicată (72%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -24,7 +24,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Limba modernă |  |  |  | [14/14](#clasa-a-iii-a-limba-moderna) | [16/16](#clasa-a-iv-a-limba-moderna) | 30/30 |
 | Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [15/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [17/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 64/64 |
 | Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [16/16](#clasa-i-muzica-si-miscare) | [16/16](#clasa-a-ii-a-muzica-si-miscare) | [10/10](#clasa-a-iii-a-muzica-si-miscare) | [11/11](#clasa-a-iv-a-muzica-si-miscare) | 69/69 |
-| Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [16/16](#clasa-i-educatie-fizica) | [15/15](#clasa-a-ii-a-educatie-fizica) | [27/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 73/102 |
+| Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [16/16](#clasa-i-educatie-fizica) | [15/15](#clasa-a-ii-a-educatie-fizica) | [27/27](#clasa-a-iii-a-educatie-fizica) | [29/29](#clasa-a-iv-a-educatie-fizica) | 102/102 |
 | Joc și mișcare |  |  |  | [9/9](#clasa-a-iii-a-joc-si-miscare) | [9/9](#clasa-a-iv-a-joc-si-miscare) | 18/18 |
 
 ## Rezumat — opționale
@@ -1820,63 +1820,63 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Educație fizică
 
-0/29 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf)
+29/29 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf)
 
 **Organizarea lecției de educație fizică**
 
-- [ ] Formații de adunare pe unul și pe două rânduri; alinierea la intervale și distanțe <sub>`4-educatie-fizica-formatii-aliniere`</sub>
-- [ ] Comenzile lecției: „Depărtat-repaus!”, raportul complet, „Stânga-împrejur!”, pornirea și oprirea în doi timpi <sub>`4-educatie-fizica-comenzi-raport-complet`</sub>
+- [x] Formații de adunare pe unul și pe două rânduri; alinierea la intervale și distanțe <sub>`4-educatie-fizica-formatii-aliniere`</sub> → 🎬 `cl4-sport-formatii-aliniere` 🚀
+- [x] Comenzile lecției: „Depărtat-repaus!”, raportul complet, „Stânga-împrejur!”, pornirea și oprirea în doi timpi <sub>`4-educatie-fizica-comenzi-raport-complet`</sub> → 🎬 `cl4-sport-comenzi-raport` 🚀
 
 **Igienă, efort și protecție**
 
-- [ ] Pregătirea organismului pentru efort și refacerea după efort <sub>`4-educatie-fizica-pregatire-refacere-efort`</sub>
-- [ ] Igiena personală și colectivă: semne de alarmă și măsuri <sub>`4-educatie-fizica-igiena-personala-colectiva`</sub>
-- [ ] Soare, frig, apă: călirea organismului, arsuri și degerături, echipamentul pentru drumeții și tabere <sub>`4-educatie-fizica-factori-mediu-arsuri-degeraturi`</sub>
+- [x] Pregătirea organismului pentru efort și refacerea după efort <sub>`4-educatie-fizica-pregatire-refacere-efort`</sub> → 🎬 `cl4-sport-pregatire-refacere-efort` 🚀
+- [x] Igiena personală și colectivă: semne de alarmă și măsuri <sub>`4-educatie-fizica-igiena-personala-colectiva`</sub> → 🎬 `cl4-sport-igiena-personala-colectiva` 🚀
+- [x] Soare, frig, apă: călirea organismului, arsuri și degerături, echipamentul pentru drumeții și tabere <sub>`4-educatie-fizica-factori-mediu-arsuri-degeraturi`</sub> → 🎬 `cl4-sport-factori-mediu-arsuri-degeraturi` 🚀
 
 **Corpul meu: postură și dezvoltare armonioasă**
 
-- [ ] Ce ne strică postura? Postura corectă în bancă, la masa de lucru și în mișcare <sub>`4-educatie-fizica-postura-factori`</sub>
-- [ ] Exerciții corective și complexul de dezvoltare fizică pentru acasă <sub>`4-educatie-fizica-exercitii-corective-complexe`</sub>
-- [ ] Jurnalul de sănătate: mă compar cu valorile vârstei mele; pulsul după efort <sub>`4-educatie-fizica-jurnalul-valori-referinta`</sub>
+- [x] Ce ne strică postura? Postura corectă în bancă, la masa de lucru și în mișcare <sub>`4-educatie-fizica-postura-factori`</sub> → 🎬 `cl4-sport-postura-factori` 🚀
+- [x] Exerciții corective și complexul de dezvoltare fizică pentru acasă <sub>`4-educatie-fizica-exercitii-corective-complexe`</sub> → 🎬 `cl4-sport-exercitii-corective-complexe` 🚀
+- [x] Jurnalul de sănătate: mă compar cu valorile vârstei mele; pulsul după efort <sub>`4-educatie-fizica-jurnalul-valori-referinta`</sub> → 🎬 `cl4-sport-jurnalul-valori-referinta` 🚀
 
 **Calitățile motrice**
 
-- [ ] Viteza: reacție, execuție, deplasare și viteza combinată cu alte calități <sub>`4-educatie-fizica-viteza`</sub>
-- [ ] Îndemânarea în acțiuni tot mai complexe, cu partener și adversar <sub>`4-educatie-fizica-indemanarea`</sub>
-- [ ] Forța, rezistența (aerobă și musculară) și mobilitatea pe muzică <sub>`4-educatie-fizica-forta-rezistenta-mobilitatea`</sub>
+- [x] Viteza: reacție, execuție, deplasare și viteza combinată cu alte calități <sub>`4-educatie-fizica-viteza`</sub> → 🎬 `cl4-sport-viteza` 🚀
+- [x] Îndemânarea în acțiuni tot mai complexe, cu partener și adversar <sub>`4-educatie-fizica-indemanarea`</sub> → 🎬 `cl4-sport-indemanarea` 🚀
+- [x] Forța, rezistența (aerobă și musculară) și mobilitatea pe muzică <sub>`4-educatie-fizica-forta-rezistenta-mobilitatea`</sub> → 🎬 `cl4-sport-forta-rezistenta-mobilitatea` 🚀
 
 **Deprinderile motrice fundamentale**
 
-- [ ] Mers cu schimbări de direcție, deplasări în echilibru, alergare și săritură în adâncime <sub>`4-educatie-fizica-mers-alergare-saritura`</sub>
-- [ ] Escaladarea, cățărarea pe scara fixă și târârea <sub>`4-educatie-fizica-escaladare-catarare-tarare`</sub>
-- [ ] Aruncări la țintă și la partener, prinderea și lovirea cu racheta, paleta sau crosa <sub>`4-educatie-fizica-aruncare-prindere-lovire`</sub>
-- [ ] Parcursuri aplicative și ștafete pe echipe <sub>`4-educatie-fizica-parcursuri-stafete`</sub>
+- [x] Mers cu schimbări de direcție, deplasări în echilibru, alergare și săritură în adâncime <sub>`4-educatie-fizica-mers-alergare-saritura`</sub> → 🎬 `cl4-sport-mers-alergare-saritura` 🚀
+- [x] Escaladarea, cățărarea pe scara fixă și târârea <sub>`4-educatie-fizica-escaladare-catarare-tarare`</sub> → 🎬 `cl4-sport-escaladare-catarare-tarare` 🚀
+- [x] Aruncări la țintă și la partener, prinderea și lovirea cu racheta, paleta sau crosa <sub>`4-educatie-fizica-aruncare-prindere-lovire`</sub> → 🎬 `cl4-sport-aruncare-prindere-lovire` 🚀
+- [x] Parcursuri aplicative și ștafete pe echipe <sub>`4-educatie-fizica-parcursuri-stafete`</sub> → 🎬 `cl4-sport-parcursuri-stafete` 🚀
 
 **Atletism**
 
-- [ ] Alergarea de viteză: startul din picioare, pasul de accelerare, pasul lansat <sub>`4-educatie-fizica-alergarea-de-viteza`</sub>
-- [ ] Alergarea de rezistență: pasul alergător de semifond <sub>`4-educatie-fizica-alergarea-de-rezistenta`</sub>
-- [ ] Săritura în lungime cu elan (fazele săriturii) și săritura în înălțime cu pășire <sub>`4-educatie-fizica-sariturile`</sub>
-- [ ] Aruncarea mingii de oină: fazele aruncării <sub>`4-educatie-fizica-aruncarea-oinei`</sub>
+- [x] Alergarea de viteză: startul din picioare, pasul de accelerare, pasul lansat <sub>`4-educatie-fizica-alergarea-de-viteza`</sub> → 🎬 `cl4-sport-alergarea-de-viteza` 🚀
+- [x] Alergarea de rezistență: pasul alergător de semifond <sub>`4-educatie-fizica-alergarea-de-rezistenta`</sub> → 🎬 `cl4-sport-alergarea-de-rezistenta` 🚀
+- [x] Săritura în lungime cu elan (fazele săriturii) și săritura în înălțime cu pășire <sub>`4-educatie-fizica-sariturile`</sub> → 🎬 `cl4-sport-sariturile` 🚀
+- [x] Aruncarea mingii de oină: fazele aruncării <sub>`4-educatie-fizica-aruncarea-oinei`</sub> → 🎬 `cl4-sport-aruncarea-oinei` 🚀
 
 **Gimnastică**
 
-- [ ] Gimnastică acrobatică: cumpăna, sfoara, podul de jos și podul de sus, stând pe omoplați <sub>`4-educatie-fizica-gimnastica-acrobatica`</sub>
-- [ ] Rostogoliri înainte și înapoi și legarea elementelor acrobatice <sub>`4-educatie-fizica-rostogoliri-legari`</sub>
-- [ ] Gimnastică ritmică, pași de dans și aerobic în ansamblu <sub>`4-educatie-fizica-gimnastica-ritmica-dans-aerobic`</sub>
+- [x] Gimnastică acrobatică: cumpăna, sfoara, podul de jos și podul de sus, stând pe omoplați <sub>`4-educatie-fizica-gimnastica-acrobatica`</sub> → 🎬 `cl4-sport-gimnastica-acrobatica` 🚀
+- [x] Rostogoliri înainte și înapoi și legarea elementelor acrobatice <sub>`4-educatie-fizica-rostogoliri-legari`</sub> → 🎬 `cl4-sport-rostogoliri-legari` 🚀
+- [x] Gimnastică ritmică, pași de dans și aerobic în ansamblu <sub>`4-educatie-fizica-gimnastica-ritmica-dans-aerobic`</sub> → 🎬 `cl4-sport-gimnastica-ritmica-dans-aerobic` 🚀
 
 **Jocuri sportive, reguli și competiții**
 
-- [ ] Minibaschet, minifotbal, minihandbal: regulile și abaterile de la regulament <sub>`4-educatie-fizica-jocuri-sportive-minge`</sub>
-- [ ] Badminton, tenis, tenis de masă și sporturile de sezon <sub>`4-educatie-fizica-sporturi-racheta-sezon`</sub>
-- [ ] Arbitrul, scorerul, cronometrorul, tușierul: semnalele arbitrajului <sub>`4-educatie-fizica-arbitrajul`</sub>
-- [ ] Competiții sportive școlare și cluburile sportive din apropiere <sub>`4-educatie-fizica-competitii-cluburi`</sub>
+- [x] Minibaschet, minifotbal, minihandbal: regulile și abaterile de la regulament <sub>`4-educatie-fizica-jocuri-sportive-minge`</sub> → 🎬 `cl4-sport-jocuri-sportive-minge` 🚀
+- [x] Badminton, tenis, tenis de masă și sporturile de sezon <sub>`4-educatie-fizica-sporturi-racheta-sezon`</sub> → 🎬 `cl4-sport-sporturi-racheta-sezon` 🚀
+- [x] Arbitrul, scorerul, cronometrorul, tușierul: semnalele arbitrajului <sub>`4-educatie-fizica-arbitrajul`</sub> → 🎬 `cl4-sport-arbitrajul` 🚀
+- [x] Competiții sportive școlare și cluburile sportive din apropiere <sub>`4-educatie-fizica-competitii-cluburi`</sub> → 🎬 `cl4-sport-competitii-cluburi` 🚀
 
 **Fair-play și spirit de echipă**
 
-- [ ] Fair-play: respect pentru coechipieri, adversari și arbitri <sub>`4-educatie-fizica-fair-play`</sub>
-- [ ] Pe rând conducător și coechipier: rolurile în competiție <sub>`4-educatie-fizica-roluri-conducere-subordonare`</sub>
-- [ ] Comunicare civilizată, emoții și medierea conflictelor în joc <sub>`4-educatie-fizica-comunicare-conflicte`</sub>
+- [x] Fair-play: respect pentru coechipieri, adversari și arbitri <sub>`4-educatie-fizica-fair-play`</sub> → 🎬 `cl4-sport-fair-play` 🚀
+- [x] Pe rând conducător și coechipier: rolurile în competiție <sub>`4-educatie-fizica-roluri-conducere-subordonare`</sub> → 🎬 `cl4-sport-roluri-conducere-subordonare` 🚀
+- [x] Comunicare civilizată, emoții și medierea conflictelor în joc <sub>`4-educatie-fizica-comunicare-conflicte`</sub> → 🎬 `cl4-sport-comunicare-conflicte` 🚀
 
 ### Clasa a IV-a · Joc și mișcare
 
@@ -3519,6 +3519,35 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-sistemul-solar`
 - `cl4-soarele-zi-noapte`
 - `cl4-solicitari`
+- `cl4-sport-alergarea-de-rezistenta`
+- `cl4-sport-alergarea-de-viteza`
+- `cl4-sport-arbitrajul`
+- `cl4-sport-aruncare-prindere-lovire`
+- `cl4-sport-aruncarea-oinei`
+- `cl4-sport-comenzi-raport`
+- `cl4-sport-competitii-cluburi`
+- `cl4-sport-comunicare-conflicte`
+- `cl4-sport-escaladare-catarare-tarare`
+- `cl4-sport-exercitii-corective-complexe`
+- `cl4-sport-factori-mediu-arsuri-degeraturi`
+- `cl4-sport-fair-play`
+- `cl4-sport-formatii-aliniere`
+- `cl4-sport-forta-rezistenta-mobilitatea`
+- `cl4-sport-gimnastica-acrobatica`
+- `cl4-sport-gimnastica-ritmica-dans-aerobic`
+- `cl4-sport-igiena-personala-colectiva`
+- `cl4-sport-indemanarea`
+- `cl4-sport-jocuri-sportive-minge`
+- `cl4-sport-jurnalul-valori-referinta`
+- `cl4-sport-mers-alergare-saritura`
+- `cl4-sport-parcursuri-stafete`
+- `cl4-sport-postura-factori`
+- `cl4-sport-pregatire-refacere-efort`
+- `cl4-sport-roluri-conducere-subordonare`
+- `cl4-sport-rostogoliri-legari`
+- `cl4-sport-sariturile`
+- `cl4-sport-sporturi-racheta-sezon`
+- `cl4-sport-viteza`
 - `cl4-subiect-predicat`
 - `cl4-surse-istorice`
 - `cl4-text-si-tabel`

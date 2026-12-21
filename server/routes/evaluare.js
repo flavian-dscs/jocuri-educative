@@ -63,4 +63,20 @@ router.put('/classes/:id/calificative', (req, res) => {
   res.json({ ok: true, puse: n, ...Ev.calificativePerioada(cls, String(b.perioada || '')) });
 });
 
+// 📤 Exportul pe elev (raportări de proiect, de exemplu PRIMII): previzualizare și fișierul CSV
+const Exp = require('../export-elevi');
+router.get('/classes/:id/export-elevi', (req, res) => {
+  const cls = clasa(req);
+  const r = Exp.exportElevi({ ...cls, name: className(cls) }, String(req.query.perioada || ''));
+  res.json({ clasa: { id: cls.id, name: className(cls), grade: cls.grade }, ...r });
+});
+router.get('/classes/:id/export-elevi.csv', (req, res) => {
+  const cls = clasa(req);
+  const r = Exp.exportElevi({ ...cls, name: className(cls) }, String(req.query.perioada || ''));
+  log(req.user.id, cls.org_id, 'export pe elev', { clasa: className(cls), perioada: r.perioada.nume, elevi: r.randuri.length });
+  const nume = `elevi-${className(cls)}-${r.perioada.id}`.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9-]+/g, '-');
+  res.set({ 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': `attachment; filename="${nume}.csv"` });
+  res.send(Exp.csv([r.coloane, ...r.randuri]));
+});
+
 module.exports = router;
