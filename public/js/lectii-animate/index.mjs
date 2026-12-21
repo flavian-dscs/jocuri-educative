@@ -947,4 +947,10 @@ export const INTEGRALE = [
   'cl4-geografie-relief-ape-vegetatie-local',
   'cl4-geografie-populatie-asezari-local',
   'cl4-geografie-repere-de-timp',
+  'cl4-geografie-resurse-industrie',
+  'cl4-geografie-agricultura-cai-comunicatie',
+  'cl4-geografie-dealuri-podisuri',
+  'cl4-geografie-campii-delta',
+  'cl4-geografie-regiunea-mea',
+  'cl4-geografie-judete-judetul-meu',
 ];
