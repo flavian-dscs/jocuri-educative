@@ -2110,6 +2110,14 @@ async function sahFamilie(c) {
   }
 }
 
+async function cartileFamilie(c) {
+  try {
+    const { cartileEcran } = await import('./cartile.js');
+    await cartileEcran(c, { pagina, api, acasa, card, eroare, confetti: confettiSimplu, cronometruJoc, gataPeAzi, personajKooli: Kooli.personajKooli });
+  } catch (e) {
+    pagina(card(eroare(e.message || 'Jocul nu s-a putut deschide.')));
+  }
+}
 async function culoriFamilie(c, grup = null) {
   try {
     const { culoriEcran } = await import('./culori.js');
@@ -3174,6 +3182,7 @@ async function jocuriPentruRoata(c, mod, partener) {
     if (jocDeschis('oras')) app('oras', '🏙️', 'Orașul Isteț', () => ((inapoiLa[c.id] = () => joacaEcran(c)), orasEcran(c)));
     if (jocDeschis('sah')) app('sah', '♟️', 'Școala de șah', () => ((inapoiLa[c.id] = () => joacaEcran(c)), sahFamilie(c)));
     if (jocDeschis('culori')) app('culori', '💦', 'Bătălia Culorilor', () => ((inapoiLa[c.id] = () => joacaEcran(c)), culoriFamilie(c)));
+    if (jocDeschis('cartile')) app('cartile', '🃏', 'Cărțile lui Kooli', () => ((inapoiLa[c.id] = () => joacaEcran(c)), cartileFamilie(c)));
   }
   if (mod === 'oricare' || mod === 'kooli') {
     const v = victoriiKooli(c);
@@ -3686,7 +3695,7 @@ const deschideJocCufar = (c, j) => {
     deschideJocClasic(c, g, { mod: m, cu: m === 'kooli' ? 'Kooli' : '' }, () => cufarEcran(c));
   });
   inapoiLa[c.id] = () => cufarEcran(c);
-  return ({ animale: animaleEcran, traseu: traseuEcran, magazin: magazinEcran, lume: lumeEcran, meserii: meseriiEcran, 'traseu-meu': traseeMeleEcran, oras: orasEcran, sah: sahFamilie, culori: culoriFamilie })[j.id]?.(c);
+  return ({ animale: animaleEcran, traseu: traseuEcran, magazin: magazinEcran, lume: lumeEcran, meserii: meseriiEcran, 'traseu-meu': traseeMeleEcran, oras: orasEcran, sah: sahFamilie, culori: culoriFamilie, cartile: cartileFamilie })[j.id]?.(c);
 };
 /** Ecranul cufărului: cheile, următoarea descoperire, jocurile deschise și cele încă închise. */
 async function cufarEcran(c, deschisAcum = null) {
@@ -3794,6 +3803,7 @@ function jocuriCard(c) {
     daca('oras', h('button', { class: 'f-joc oras', onclick: () => orasEcran(c) }, h('span', { class: 'ic' }, '🏙️'), h('b', {}, 'Orașul Isteț'), h('small', {}, 'Condu prin oraș și lucrează'))),
     daca('sah', h('button', { class: 'f-joc sah', onclick: () => sahFamilie(c) }, h('span', { class: 'ic' }, '♟️'), h('b', {}, 'Școala de șah'), h('small', {}, 'Învață cu Poni, ia centurile'))),
     daca('culori', h('button', { class: 'f-joc culori', onclick: () => culoriFamilie(c) }, h('span', { class: 'ic' }, '💦'), h('b', {}, 'Bătălia Culorilor'), h('small', {}, 'Stropește și curăță parcul'))),
+    daca('cartile', h('button', { class: 'f-joc cartile', onclick: () => cartileFamilie(c) }, h('span', { class: 'ic' }, '🃏'), h('b', {}, 'Cărțile lui Kooli'), h('small', {}, 'Războiul, Macao, Șeptică'))),
     daca('meserii', h('button', { class: 'f-joc meserii', onclick: () => meseriiEcran(c) }, h('span', { class: 'ic' }, '👷'), h('b', {}, 'De-a meseriile'), h('small', {}, 'Doctor, pompier, pilot…'))),
     daca('traseu', h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!'))),
     daca('traseu-meu', h('button', { class: 'f-joc traseu-meu', onclick: () => traseeMeleEcran(c) }, h('span', { class: 'ic' }, '🛠️'), h('b', {}, 'Traseul meu'), h('small', {}, 'Fă-l tu, joacă-l cu prietenii'))),

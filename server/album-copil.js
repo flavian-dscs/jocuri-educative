@@ -236,6 +236,13 @@ const JOCURI = [
   ['culori-costum', 'culori', '🦸', 'Costum nou', 'ți-ai luat primul costum în Bătălia Culorilor', (id) => n("SELECT COUNT(*) AS n FROM culori_obiecte WHERE student_id = ? AND obiect LIKE 'costum:%'", id), 1],
   ['culori-echipa', 'culori', '👫', 'Echipa curățeniei', 'ai jucat Bătălia Culorilor împreună cu prietenii', (id) => n('SELECT impreuna AS n FROM culori_stare WHERE student_id = ?', id), 1],
   ['culori-luna', 'culori', '🌙', 'Curat și pe Lună', 'ai curățat toate valurile din Baza de pe Lună', (id) => n("SELECT val_max AS n FROM culori_lumi WHERE student_id = ? AND lume = 'luna'", id), 10],
+  // 🃏 Cărțile lui Kooli
+  ['cartile-prima', 'cartile', '🃏', 'Prima partidă de cărți', 'ai jucat prima partidă cu Kooli', (id) => n('SELECT SUM(jucate) AS n FROM cartile_stare WHERE student_id = ?', id), 1],
+  ['cartile-reguli', 'cartile', '📜', 'Știu regulile', 'ai învățat regulile tuturor celor 3 jocuri de cărți', (id) => n('SELECT COUNT(*) AS n FROM cartile_stare WHERE student_id = ? AND reguli = 1', id), 3],
+  ['cartile-socoteli', 'cartile', '🧮', 'Socotitorul cărților', 'ai spus corect de 50 de ori cine câștigă la Războiul cu socoteli', (id) => n("SELECT bune AS n FROM cartile_stare WHERE student_id = ? AND joc = 'razboi'", id), 50],
+  ['cartile-macao', 'cartile', '🎴', 'Macao!', 'ai câștigat o partidă de Macao', (id) => n("SELECT castigate AS n FROM cartile_stare WHERE student_id = ? AND joc = 'macao'", id), 1],
+  ['cartile-septica', 'cartile', '7️⃣', 'Maestrul Șepticii', 'ai câștigat o partidă de Șeptică', (id) => n("SELECT castigate AS n FROM cartile_stare WHERE student_id = ? AND joc = 'septica'", id), 1],
+  ['cartile-10', 'cartile', '🏆', '10 partide de cărți', 'ai terminat 10 partide de cărți', (id) => n('SELECT SUM(jucate) AS n FROM cartile_stare WHERE student_id = ?', id), 10],
   // 💡 „Știai că?”: abțibildurile sclipitoare (faptul zilei, la 7 zile; lecțiile curiozităților)
   ['stiai-7', 'stiai', '💡', 'O săptămână de curiozități', 'ai aflat 7 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 7],
   ['stiai-14', 'stiai', '🔭', 'Două săptămâni de curiozități', 'ai aflat 14 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 14],
@@ -283,7 +290,7 @@ function verificaJocuri(studentId, grupuri = null) {
 const RUTE = {
   meserii: ['meserii'], traseu: ['traseu'], 'trasee-mele': ['traseu', 'trasee-mele'], lume: ['lume'], animale: ['animale'],
   magazin: ['magazin'], desene: ['desene'], duel: ['duel'], 'duel-live': ['duel'], recapitulare: ['recapitulare'],
-  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'],
+  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'], cartile: ['cartile'],
 };
 const grupRuta = (cale) => RUTE[String(cale || '').split('/').filter(Boolean)[0]] || null;
 
