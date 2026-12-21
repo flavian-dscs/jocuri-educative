@@ -959,4 +959,10 @@ export const INTEGRALE = [
   'cl4-geografie-clima-ape',
   'cl4-geografie-vegetatie-animale-soluri',
   'cl4-geografie-locuitori-asezari',
+  'cl4-civica-localitatea-domiciliul',
+  'cl4-civica-traditii-locale',
+  'cl4-civica-tara-natala',
+  'cl4-civica-insemnele-tarii',
+  'cl4-civica-dragostea-de-tara',
+  'cl4-civica-romania-in-ue',
 ];
