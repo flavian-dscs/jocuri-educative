@@ -25,6 +25,7 @@ const APP = {
   culori: ['Bătălia Culorilor', '💦'],
   cartile: ['Cărțile lui Kooli', '🃏'],
   gradina: ['Grădina mea', '🌱'],
+  sporturi: ['Ești arbitru!', '🏅'],
 };
 const START = ['animale', 'traseu', 'x-si-0', 'sotron'];
 // [lecții terminate, joc]
@@ -40,6 +41,7 @@ const DESCOPERIRI = [
   [16, 'escape-classroom'],
   [18, 'cartile'],
   [22, 'gradina'],
+  [24, 'sporturi'],
   [20, 'traseu-meu'],
   [25, 'quiz-arena'],
   [30, 'tara-tara'],

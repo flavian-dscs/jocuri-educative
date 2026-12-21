@@ -255,6 +255,13 @@ const JOCURI = [
       (id) => n(`SELECT COUNT(*) AS n FROM gradina_lunar WHERE student_id = ? AND luna IN (${A.luni.join(',')})`, id), 3];
   }),
   ['gradina-an', 'gradina', '📅', 'Grădinarul anului', 'ai cules planta lunii în toate cele 12 luni', (id) => n('SELECT COUNT(*) AS n FROM gradina_lunar WHERE student_id = ?', id), 12],
+  // 🏅 Ești arbitru!
+  ['sporturi-prim', 'sporturi', '🏅', 'Primul meci arbitrat', 'ai arbitrat primul meci cu Iepu', (id) => n('SELECT SUM(meciuri) AS n FROM sporturi_stare WHERE student_id = ?', id), 1],
+  ['sporturi-aur', 'sporturi', '🥇', 'Fluierul de aur', 'ai luat toate deciziile bune într-un meci', (id) => n('SELECT SUM(aur) AS n FROM sporturi_stare WHERE student_id = ?', id), 1],
+  ['sporturi-reguli', 'sporturi', '📋', 'Știu regulile', 'ai învățat regulile tuturor sporturilor', (id) => n('SELECT SUM(reguli) AS n FROM sporturi_stare WHERE student_id = ?', id), require('./sporturi-date').SPORTURI.length],
+  ['sporturi-50', 'sporturi', '🟨', 'Arbitru priceput', 'ai luat 50 de decizii bune ca arbitru', (id) => n('SELECT SUM(bune) AS n FROM sporturi_stare WHERE student_id = ?', id), 50],
+  ['sporturi-oina', 'sporturi', '🏏', 'Știu oina', 'ai arbitrat un meci de oină, sportul tradițional românesc', (id) => n("SELECT meciuri AS n FROM sporturi_stare WHERE student_id = ? AND sport = 'oina'", id), 1],
+  ['sporturi-toate', 'sporturi', '🏆', 'Arbitrul tuturor sporturilor', 'ai luat Fluierul de aur la toate sporturile', (id) => n('SELECT SUM(aur) AS n FROM sporturi_stare WHERE student_id = ?', id), require('./sporturi-date').SPORTURI.length],
   // 💡 „Știai că?”: abțibildurile sclipitoare (faptul zilei, la 7 zile; lecțiile curiozităților)
   ['stiai-7', 'stiai', '💡', 'O săptămână de curiozități', 'ai aflat 7 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 7],
   ['stiai-14', 'stiai', '🔭', 'Două săptămâni de curiozități', 'ai aflat 14 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 14],
@@ -302,7 +309,7 @@ function verificaJocuri(studentId, grupuri = null) {
 const RUTE = {
   meserii: ['meserii'], traseu: ['traseu'], 'trasee-mele': ['traseu', 'trasee-mele'], lume: ['lume'], animale: ['animale'],
   magazin: ['magazin'], desene: ['desene'], duel: ['duel'], 'duel-live': ['duel'], recapitulare: ['recapitulare'],
-  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'], cartile: ['cartile'], gradina: ['gradina'],
+  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'], cartile: ['cartile'], gradina: ['gradina'], sporturi: ['sporturi'],
 };
 const grupRuta = (cale) => RUTE[String(cale || '').split('/').filter(Boolean)[0]] || null;
 

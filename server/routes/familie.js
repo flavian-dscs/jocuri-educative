@@ -1054,6 +1054,12 @@ router.post('/copii/:id/cartile/reguli', (req, res) => res.json(Cartile.reguli(c
 router.post('/copii/:id/cartile/start', (req, res) => res.json(Cartile.start(copilul(req), req.body || {})));
 router.post('/copii/:id/cartile/gata', (req, res) => res.json(Cartile.gata(copilul(req), req.body || {})));
 
+// 🏅 Ești arbitru! (regulile sporturilor)
+const Sporturi = require('../sporturi');
+router.get('/copii/:id/sporturi', (req, res) => res.json(Sporturi.pentruCopil(copilul(req))));
+for (const f of ['reguli', 'meci', 'fluier']) {
+  router.post(`/copii/:id/sporturi/${f}`, (req, res) => res.json(Sporturi[f](copilul(req), req.body || {})));
+}
 // 🌱 Grădina mea
 const Gradina = require('../gradina');
 router.get('/copii/:id/gradina', (req, res) => res.json(Gradina.pentruCopil(copilul(req))));
