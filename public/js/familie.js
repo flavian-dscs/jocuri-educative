@@ -2110,10 +2110,10 @@ async function sahFamilie(c) {
   }
 }
 
-async function culoriFamilie(c) {
+async function culoriFamilie(c, grup = null) {
   try {
     const { culoriEcran } = await import('./culori.js');
-    await culoriEcran(c, { pagina, api, acasa, card, eroare, confetti: confettiSimplu, cronometruJoc, gataPeAzi, kooliCiteste, etichetaLectie, butonSunet, avatarSVG, personajKooli: Kooli.personajKooli, pozaKooli: Kooli.pozaKooli });
+    await culoriEcran(c, { pagina, api, acasa, card, eroare, confetti: confettiSimplu, cronometruJoc, gataPeAzi, kooliCiteste, etichetaLectie, butonSunet, avatarSVG, avatar, personajKooli: Kooli.personajKooli, pozaKooli: Kooli.pozaKooli }, { grup });
   } catch (e) {
     console.error(e);
     pagina(card(h('p', { class: 'f-centru' }, 'Bătălia Culorilor nu s-a putut deschide. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
@@ -5086,10 +5086,11 @@ function arataInvitatiaLaGrup(c, inv, dif = 0) {
   const inchide = () => (clearInterval(t), el.remove());
   const ceas = h('small', {});
   const oras = inv.joc === 'oras';
+  const culori = inv.joc === 'culori';
   const lui = inv.cu.gender === 'F' ? 'ei' : 'lui';
-  const ce = oras ? 'Conduceți' : 'Construiți';
+  const ce = oras ? 'Conduceți' : culori ? 'Stropiți' : 'Construiți';
   const el = h('div', { class: 'f-invitatie', role: 'dialog' }, mic(inv.cu, 52),
-    h('div', { class: 'txt' }, h('b', {}, `${inv.icon} ${inv.cu.first_name} te invită ${oras ? `în orașul ${lui}` : `pe insula ${lui}`}!`), h('span', {}, inv.membri > 1 ? `${ce} împreună · sunt deja ${inv.membri} copii` : `${ce} împreună, fiecare pe telefonul lui`), ceas),
+    h('div', { class: 'txt' }, h('b', {}, `${inv.icon} ${inv.cu.first_name} te invită ${oras ? `în orașul ${lui}` : culori ? 'la Bătălia Culorilor' : `pe insula ${lui}`}!`), h('span', {}, inv.membri > 1 ? `${ce} împreună · sunt deja ${inv.membri} copii` : `${ce} împreună, fiecare pe telefonul lui`), ceas),
     h('div', { class: 'btn' },
       h('button', { class: 'f-btn', onclick: () => {
         inchide();
@@ -5101,6 +5102,7 @@ function arataInvitatiaLaGrup(c, inv, dif = 0) {
         }
         document.body.classList.remove('lume-deschisa');
         if (oras) orasEcran(c, 'centru', { grup: inv.id });
+        else if (culori) culoriFamilie(c, inv.id);
         else lumeGrup(c, inv.id);
       } }, '✅ Vin!'),
       h('button', { class: 'f-btn alb', onclick: () => (api(`/copii/${c.id}/grup/${inv.id}/refuz`, {}).catch(() => {}), inchide()) }, 'Nu acum')));
@@ -5111,7 +5113,7 @@ function arataInvitatiaLaGrup(c, inv, dif = 0) {
     ceas.textContent = s < 120 ? `Mai ai ${s} secunde să intri` : '';
   }, 500);
   document.body.append(el);
-  Kooli.spuneText(`${inv.cu.first_name} te invită să ${oras ? 'conduceți prin oraș' : 'construiți'} împreună! Vii?`).catch?.(() => {});
+  Kooli.spuneText(`${inv.cu.first_name} te invită să ${oras ? 'conduceți prin oraș' : culori ? 'stropiți valurile' : 'construiți'} împreună! Vii?`).catch?.(() => {});
 }
 
 async function lumeEcran(c, altId = null, { mina: cuMina = false } = {}) {

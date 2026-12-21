@@ -173,6 +173,7 @@ function modelSef(cfg) {
 export class Arena {
   /**
    * o: { arma, abilitate, costum, lume, mod ('valuri' | 'picteaza'), avatarSVG, emoji, kooliSrc,
+   *      grup: { gazda (true pe telefonul gazdei), eu (id-ul copilului), trimite(mesaj) } — jocul cu prietenii,
    *      laMesaj(text, stare), laVal(n), laCuratat(tip, total, sef), laMurdar(curat), laHud(stare), laGata(rezultat),
    *      laLada(gata) — copilul a atins lada-întrebare: UI-ul pune întrebarea și cheamă gata(true/false) }
    */
@@ -184,6 +185,11 @@ export class Arena {
     this.lume = LUMI.find((x) => x.id === o.lume) || LUMI[0];
     this.costum = COSTUME.find((x) => x.id === o.costum) || null;
     this.mod = o.mod === 'picteaza' ? 'picteaza' : 'valuri';
+    // cu prietenii: telefonul gazdei ține valurile; ceilalți primesc țintele de la el
+    this.grup = o.grup || null;
+    this.oaspete = !!this.grup && !this.grup.gazda;
+    this.amici = new Map();
+    this.idTinta = 0;
     this.sefCfg = this.lume.sef ? SEFI[this.lume.sef] : null;
     this.renderer = new THREE.WebGLRenderer({ antialias: true });
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
@@ -201,6 +207,7 @@ export class Arena {
     this.obstacole = []; // { x, z, r }: copacii, fântâna, băncile
     this.parc();
     this.jucator();
+    if (this.oaspete) this.p.x = (Math.random() < 0.5 ? -1 : 1) * (2 + Math.random() * 3); // nu chiar în locul gazdei
 
     this.tinte = [];
     this.stropi = [];
@@ -234,7 +241,7 @@ export class Arena {
     this.marime();
     this.ultim = performance.now();
     this.t0 = performance.now();
-    this.urmatorVal = this.mod === 'picteaza' ? null : 2; // primul val vine după 2 secunde
+    this.urmatorVal = this.mod === 'picteaza' || this.oaspete ? null : 2; // primul val vine după 2 secunde
     if (this.mod === 'picteaza') this.pregatestePictura();
     const bucla = (t) => {
       if (this.oprit) return;
@@ -787,6 +794,149 @@ export class Arena {
     if (this.pauza && document.pointerLockElement) document.exitPointerLock?.();
   }
 
+  // ---------------------------------------------------------------- 👫 cu prietenii
+  /** Un prieten: avatarul lui, cu numele deasupra. p = { x, y, z, yaw } sau null (a plecat). */
+  setAmic(id, p, info = {}) {
+    let a = this.amici.get(id);
+    if (!p) {
+      if (a) this.scene.remove(a.g);
+      this.amici.delete(id);
+      return;
+    }
+    if (!a) {
+      const g = new THREE.Group();
+      if (info.avatarSVG) imagineSprite(`data:image/svg+xml;charset=utf-8,${encodeURIComponent(info.avatarSVG)}`, 1.4, 1.63, (s) => {
+        s.position.y = 0.85;
+        g.add(s);
+      });
+      const cv = document.createElement('canvas');
+      cv.width = 256;
+      cv.height = 64;
+      const x = cv.getContext('2d');
+      x.fillStyle = '#ffffffdd';
+      x.beginPath();
+      x.roundRect(4, 8, 248, 48, 22);
+      x.fill();
+      x.fillStyle = '#1e293b';
+      x.font = 'bold 30px system-ui, sans-serif';
+      x.textAlign = 'center';
+      x.textBaseline = 'middle';
+      x.fillText(String(info.nume || 'Prieten').slice(0, 14), 128, 33);
+      const tx = new THREE.CanvasTexture(cv);
+      tx.colorSpace = THREE.SRGBColorSpace;
+      const et = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, depthWrite: false }));
+      et.scale.set(2, 0.5, 1);
+      et.position.y = 2.15;
+      const st = sfera(0.25, '#38bdf8', 10);
+      st.position.set(-0.55, 0.95, 0.2);
+      g.add(et, st);
+      this.scene.add(g);
+      a = { g, x: p.x, y: p.y, z: p.z, yaw: p.yaw };
+      this.amici.set(id, a);
+    }
+    Object.assign(a, { tx: p.x, ty: p.y, tz: p.z, tyaw: p.yaw });
+  }
+  mutaAmici(dt) {
+    const k = Math.min(1, dt * 10);
+    for (const a of this.amici.values()) {
+      if (a.tx == null) continue;
+      a.x += (a.tx - a.x) * k;
+      a.y += (a.ty - a.y) * k;
+      a.z += (a.tz - a.z) * k;
+      a.g.position.set(a.x, a.y, a.z);
+      a.g.rotation.y = a.tyaw + Math.PI;
+    }
+  }
+  /** Unde e copilul (pentru prieteni). */
+  pozitie() {
+    const r = (x) => Math.round(x * 100) / 100;
+    return { x: r(this.p.x), y: r(this.p.y), z: r(this.p.z), yaw: Math.round(this.p.yaw * 1000) / 1000 };
+  }
+  /** La gazdă: țintele de acum, pentru prieteni: [id, tip, x, z, y, cât mai e de spălat %, șef]. */
+  stareTinte() {
+    const r = (x) => Math.round(x * 10) / 10;
+    return { t: 'tn', v: this.valN, l: this.tinte.filter((x) => x.stare === 'merge').map((x) => [x.id, x.tip[0], r(x.x), r(x.z), r(x.g.position.y), Math.max(0, Math.round((x.viata / x.d.viata) * 100)), x.sef ? 1 : 0]) };
+  }
+  /** La prieten: țintele primite de la gazdă (apar, se mută, iar cele care lipsesc pleacă). */
+  aplicaTinte(v, l) {
+    const TIP = { n: 'noroi', b: 'balon', r: 'robot', e: 'extra' };
+    if (v !== this.valN) {
+      this.valN = v;
+      this.valuriGata = Math.max(this.valuriGata, v - 1);
+      if (v) this.mesaj(`🌊 Valul ${v} din ${VALURI}`, 1600);
+    }
+    const vazute = new Set();
+    for (const [id, tc, x, z, y, pct, sef] of l) {
+      vazute.add(id);
+      let t = this.tinte.find((q) => q.id === id);
+      if (!t) {
+        const tip = TIP[tc] || 'noroi';
+        const s = sef ? this.sefCfg : null;
+        const m = s ? modelSef(s) : modelTinta(tip, id);
+        t = { id, tip, d: s || TINTE[tip], sc: 1, ...m, sef: !!s, x, z, viata: 1, stare: 'merge', u: Math.random() * 10, alb: 0, lat: 1, tAr: 99, tAtins: 0 };
+        t.cy = tip === 'balon' ? 0 : 0.8 * t.sc;
+        t.g.position.set(x, y, z);
+        this.scene.add(t.g);
+        this.tinte.push(t);
+        if (s) {
+          this.sef = t;
+          this.sefEl.querySelector('b').textContent = `👑 ${s.nume}`;
+          this.sefEl.classList.add('vizibil');
+        }
+      }
+      t.nx = x;
+      t.nz = z;
+      t.ny = y;
+      t.viata = (pct / 100) * t.d.viata;
+      const k = pct / 100;
+      for (const c of t.corp) {
+        c.userData.cul ??= c.material.color.clone();
+        c.material.color.copy(c.userData.cul).lerp(new THREE.Color('#ffffff'), (1 - k) * 0.6);
+      }
+      if (t.sef) this.sefBara();
+    }
+    // cele care nu mai vin în listă au fost spălate (mesajul „cur” spune de cine) sau au plecat
+    for (const t of this.tinte) if (t.stare === 'merge' && !vazute.has(t.id) && !t.aflat) t.lipsa = (t.lipsa || 0) + 1;
+    for (const t of this.tinte) if (t.stare === 'merge' && t.lipsa > 3) this.curata(t, -1);
+    this.stareHud();
+  }
+  /** La prieten: gazda spune că ținta id a fost spălată de copilul `de`. */
+  curatata(id, de) {
+    const t = this.tinte.find((q) => q.id === id && q.stare === 'merge');
+    if (t) this.curata(t, de);
+  }
+  /** La gazdă: un prieten a nimerit ținta id. */
+  lovitura(id, dmg, de) {
+    const t = this.tinte.find((q) => q.id === id && q.stare === 'merge');
+    if (t) this.loveste(t, dmg, de);
+  }
+  /** La prieten: ținta id aruncă spre mine (sau m-a atins, dacă e o pată de noroi). */
+  aruncaSpreMine(id, atins) {
+    const t = this.tinte.find((q) => q.id === id && q.stare === 'merge');
+    if (!t || this.laFantana) return;
+    if (atins) return this.murdar('#7c4a21');
+    this.arunca(t, this.p, true);
+  }
+  arunca(t, spre, loveste) {
+    const start = new THREE.Vector3(t.x, (t.tip === 'robot' ? 1.6 : 1.1) * t.sc, t.z);
+    const tinta = new THREE.Vector3(spre.x, (spre.y || 0) + 1, spre.z);
+    const v = tinta.clone().sub(start);
+    const dist = v.length();
+    v.normalize().multiplyScalar(9);
+    v.y += (G_APA * (dist / 9)) / 2;
+    this.strop(start, v, G_APA, null, t.sef ? t.d.culoare : t.tip === 'robot' ? '#f97316' : '#84cc16');
+    if (!loveste) this.stropi[this.stropi.length - 1].doarDeVazut = true;
+  }
+  /** Gazda a terminat runda (sau a plecat): la prieten, jocul se oprește. */
+  gataDeLaGazda(valuri) {
+    if (this.terminat) return;
+    this.terminat = true;
+    this.valuriGata = valuri;
+    this.trage = false;
+    this.mesaj(valuri >= VALURI ? `🌈 ${this.lume.curat}` : '🏁 Runda s-a terminat', 2600);
+    setTimeout(() => this.o.laGata?.(this.rezultat(true)), 1800);
+  }
+
   // ---------------------------------------------------------------- 🎨 Pictează cu Kooli
   /** Terenul e o tablă de 60×60 de pătrățele; fiecare e al nimănui (0), al copilului (1) sau al lui Kooli (2). */
   pregatestePictura() {
@@ -898,7 +1048,7 @@ export class Arena {
     this.valN++;
     this.deVenit = val(this.valN);
     if (this.sefCfg && this.valN === VALURI) this.deVenit.push('sef');
-    if (LADA_VALURI.includes(this.valN) && !this.lada) this.puneLada();
+    if (LADA_VALURI.includes(this.valN) && !this.lada && !this.grup) this.puneLada();
     this.tVenire = 0;
     const noi = [...new Set(this.deVenit)];
     const nume = { noroi: 'pete de noroi', balon: 'monștri din baloane', robot: 'roboței', extra: 'extratereștri pufoși' };
@@ -968,7 +1118,7 @@ export class Arena {
     const m = sef ? modelSef(sef) : modelTinta(tip, this.tinte.length + this.valN);
     const d = sef || TINTE[tip];
     if (sef) tip = sef.baza;
-    const t = { tip, d, sc: 1, ...m, sef: !!sef, x, z, viata: d.viata, stare: 'merge', u: Math.random() * 10, tAr: 1 + Math.random() * 2, tAtins: 0, alb: 0, lat: Math.random() < 0.5 ? 1 : -1 };
+    const t = { id: ++this.idTinta, tip, d, sc: 1, ...m, sef: !!sef, x, z, viata: d.viata, stare: 'merge', u: Math.random() * 10, tAr: 1 + Math.random() * 2, tAtins: 0, alb: 0, lat: Math.random() < 0.5 ? 1 : -1 };
     t.cy = tip === 'balon' ? 0 : 0.8 * t.sc; // înălțimea mijlocului, peste poziția grupului
     if (sef) {
       this.sef = t;
@@ -988,7 +1138,7 @@ export class Arena {
     const p = this.p;
     if (this.jet) this.jet.scale.y = 1 + Math.sin(this.t * 6) * 0.15;
     // valurile: primul după 2 secunde, apoi câte unul la 3 secunde după ce parcul e curat
-    if (!this.terminat && this.mod === 'valuri') {
+    if (!this.terminat && this.mod === 'valuri' && !this.oaspete) {
       if (this.urmatorVal != null) {
         this.urmatorVal -= dt;
         if (this.urmatorVal <= 0) {
@@ -1007,6 +1157,7 @@ export class Arena {
         this.o.laVal?.(this.valN);
         if (this.valN >= VALURI) {
           this.terminat = true;
+          this.grup?.trimite({ t: 'gata', valuri: this.valN });
           this.mesaj(`🌈 ${this.lume.curat}`, 3000);
           setTimeout(() => this.o.laGata?.(this.rezultat(true)), 2200);
         } else {
@@ -1033,6 +1184,7 @@ export class Arena {
     this.mutaStropi(dt);
     this.mutaTinte(dt);
     this.mutaBucati(dt);
+    if (this.amici.size) this.mutaAmici(dt);
 
     // lada-întrebare: se învârte; copilul o ia când ajunge lângă ea
     if (this.lada) {
@@ -1264,7 +1416,9 @@ export class Arena {
       s.m.position.addScaledVector(s.v, dt);
       const q = s.m.position;
       let gata = s.viata <= 0 || q.y < 0.05;
-      if (s.alTintei) {
+      if (s.doarDeVazut) {
+        // stropul aruncat spre un prieten: se vede, dar nu murdărește aici
+      } else if (s.alTintei) {
         // stropul unei ținte: nimerește copilul?
         const d = Math.hypot(q.x - this.p.x, q.z - this.p.z);
         if (!gata && d < 0.7 && q.y > this.p.y && q.y < this.p.y + 1.9) {
@@ -1295,7 +1449,14 @@ export class Arena {
       }
     }
   }
-  loveste(t, dmg) {
+  loveste(t, dmg, de = null) {
+    if (this.oaspete) {
+      // la prieten: doar tresare; gazda spală ținta și ne spune cine a spălat-o
+      t.alb = 0.18;
+      this.grup.trimite({ t: 'lov', id: t.id, dmg });
+      return;
+    }
+    t.deLa = de ?? this.grup?.eu ?? null;
     t.viata -= dmg;
     t.alb = 0.18;
     // pe măsură ce o speli, ținta se face tot mai deschisă la culoare
@@ -1311,10 +1472,13 @@ export class Arena {
     const t = this.sef;
     this.sefEl.querySelector('span').style.width = `${Math.max(0, Math.round((t.viata / t.d.viata) * 100))}%`;
   }
-  curata(t) {
+  curata(t, de = null) {
     t.stare = 'pleaca';
     t.tPleaca = 0;
-    this.curatate++;
+    // cu prietenii: fiecare își numără doar țintele spălate de el
+    const cine = de ?? t.deLa ?? this.grup?.eu ?? null;
+    if (this.grup && !this.oaspete) this.grup.trimite({ t: 'cur', id: t.id, de: cine });
+    if (!this.grup || cine === this.grup.eu) this.curatate++;
     const poz = new THREE.Vector3(t.x, t.g.position.y + 0.6 * t.sc, t.z);
     if (t.sef) {
       this.sefSpalat = true;
@@ -1433,8 +1597,33 @@ export class Arena {
         }
         continue;
       }
-      const dx = p.x - t.x;
-      const dz = p.z - t.z;
+      if (this.oaspete) {
+        // la prieten, țintele doar alunecă spre locul trimis de gazdă
+        const k = Math.min(1, dt * 8);
+        t.x += ((t.nx ?? t.x) - t.x) * k;
+        t.z += ((t.nz ?? t.z) - t.z) * k;
+        t.g.position.set(t.x, t.g.position.y + ((t.ny ?? t.g.position.y) - t.g.position.y) * k, t.z);
+        t.g.rotation.y = Math.atan2(p.x - t.x, p.z - t.z);
+        const puls = t.alb > 0 ? 1 + Math.sin(t.u * 50) * 0.07 : 1;
+        t.g.scale.setScalar(puls * t.sc);
+        continue;
+      }
+      // cu prietenii, fiecare țintă merge spre cel mai apropiat copil
+      let cine = null;
+      let tp = p;
+      if (this.amici.size) {
+        let dm = Math.hypot(p.x - t.x, p.z - t.z);
+        for (const [id, a] of this.amici) {
+          const da = Math.hypot(a.x - t.x, a.z - t.z);
+          if (da < dm) {
+            dm = da;
+            cine = id;
+            tp = a;
+          }
+        }
+      }
+      const dx = tp.x - t.x;
+      const dz = tp.z - t.z;
       const d = Math.hypot(dx, dz) || 1;
       let vx = 0;
       let vz = 0;
@@ -1498,14 +1687,20 @@ export class Arena {
       if (this.laFantana || this.terminat) continue;
       const sus = p.y > 1.5; // în bulă sau în săritură mare: petele de jos nu ajung la el
       if (t.tip === 'noroi' && t.d.atinge && d < t.d.atinge) {
-        if (sus) continue;
+        if (sus && cine == null) continue;
         if (this.t - t.tAtins > 1.6) {
           t.tAtins = this.t;
-          this.murdar('#7c4a21');
+          if (cine != null) this.grup.trimite({ t: 'ar', id: t.id, spre: cine, atins: 1 });
+          else this.murdar('#7c4a21');
         }
       } else if (t.d.arunca && d < t.d.arunca) {
         t.tAr -= dt;
-        if (t.tAr <= 0) {
+        if (t.tAr <= 0 && cine != null) {
+          // aruncă spre un prieten: la el stropul e adevărat, aici doar se vede
+          t.tAr = t.d.pauza * (0.8 + Math.random() * 0.4);
+          this.grup.trimite({ t: 'ar', id: t.id, spre: cine });
+          this.arunca(t, tp, false);
+        } else if (t.tAr <= 0) {
           t.tAr = t.d.pauza * (0.8 + Math.random() * 0.4);
           const start = new THREE.Vector3(t.x, (t.tip === 'robot' ? 1.6 : 1.1) * t.sc, t.z);
           const tinta = new THREE.Vector3(p.x, p.y + 1, p.z);
