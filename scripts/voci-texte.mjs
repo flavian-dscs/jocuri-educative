@@ -211,7 +211,7 @@ async function colecteazaSah(C) {
   for (const t of Object.values(AI.FINAL_TEXT)) poni(t);
   const piese = ['Q', 'R', 'B', 'N'];
   const casute = 'abcdefgh'.split('').flatMap((l) => [1, 2, 3, 4, 5, 6, 7, 8].map((r) => `${l}${r}`));
-  for (const t of piese) for (const c of casute) poni(`Atenție: ${R.NUME[t]} de pe ${c} e atacat și nu-l apără nimeni!`);
+  for (const t of piese) for (const c of casute) poni(t === 'Q' ? `Atenție: regina de pe ${c} e atacată și n-o apără nimeni!` : `Atenție: ${R.NUME[t]} de pe ${c} e atacat și nu-l apără nimeni!`);
   for (const t of [...piese, 'P']) poni(`Am luat ${R.NUME[t]}!`);
   // replicile scrise în cod
   for (const apel of ['pioni.spune(', 'gresit(', 'rezolvat(']) for (const t of literaleVoce(src, apel)) poni(t);

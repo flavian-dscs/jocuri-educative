@@ -1005,7 +1005,7 @@ function partidaEcran(c, st, { cu, nivel = 1, culoare = 'w', mutari: reluate = [
         const p = poz.b[i];
         if (!p || R.culoare(p) !== eu || R.tip(p) === 'K' || R.tip(p) === 'P') continue;
         if (R.atacata(poz, i, poz.tura === 'w' ? 'b' : 'w') && !R.atacata({ ...poz, b: poz.b.map((x, j) => (j === i ? null : x)) }, i, eu)) {
-          return `Atenție: ${R.NUME[R.tip(p)]} de pe ${R.nume(poz, i)} e atacat și nu-l apără nimeni!`;
+          return R.tip(p) === 'Q' ? `Atenție: regina de pe ${R.nume(poz, i)} e atacată și n-o apără nimeni!` : `Atenție: ${R.NUME[R.tip(p)]} de pe ${R.nume(poz, i)} e atacat și nu-l apără nimeni!`;
         }
       }
     }
