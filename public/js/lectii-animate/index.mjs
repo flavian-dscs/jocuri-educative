@@ -965,4 +965,10 @@ export const INTEGRALE = [
   'cl4-civica-insemnele-tarii',
   'cl4-civica-dragostea-de-tara',
   'cl4-civica-romania-in-ue',
+  'cl4-geografie-bucuresti',
+  'cl4-geografie-romania-in-europa',
+  'cl4-geografie-europa',
+  'cl4-geografie-uniunea-europeana',
+  'cl4-geografie-terra',
+  'cl4-geografie-continente-oceane-planiglob',
 ];
