@@ -953,4 +953,10 @@ export const INTEGRALE = [
   'cl4-geografie-campii-delta',
   'cl4-geografie-regiunea-mea',
   'cl4-geografie-judete-judetul-meu',
+  'cl4-geografie-de-la-orizont-la-tara',
+  'cl4-geografie-limite-vecini',
+  'cl4-geografie-relieful',
+  'cl4-geografie-clima-ape',
+  'cl4-geografie-vegetatie-animale-soluri',
+  'cl4-geografie-locuitori-asezari',
 ];
