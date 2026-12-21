@@ -1076,4 +1076,10 @@ export const INTEGRALE = [
   'cl4-sport-fair-play',
   'cl4-sport-roluri-conducere-subordonare',
   'cl4-sport-comunicare-conflicte',
+  'cl4-engleza-mancare-obiceiuri',
+  'cl4-engleza-zile-luni-anotimpuri',
+  'cl4-engleza-vremea',
+  'cl4-engleza-programul-zilnic',
+  'cl4-engleza-pasiuni-weekend',
+  'cl4-engleza-vacanta',
 ];
