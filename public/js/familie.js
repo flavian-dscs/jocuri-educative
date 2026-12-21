@@ -163,8 +163,8 @@ async function porneste() {
     const lectiaDupa = q.get('lectie');
     const joc = q.get('joc');
     const din = q.get('din');
-    // varianta lecției animate de dinainte (De bază: întrebări simple; Completă: simple și mai grele)
-    const nivel = q.get('nivel') === 'complet' ? 'complet' : q.get('nivel') === 'baza' ? 'baza' : null;
+    // varianta lecției animate de dinainte (De bază: întrebări simple; Aprofundată „complet” și Completă „integral”: simple și mai grele)
+    const nivel = ['baza', 'complet', 'integral'].includes(q.get('nivel')) ? q.get('nivel') : null;
     history.replaceState(null, '', '/familie');
     // după lecția animată: „Cu cine joci?”, cu întrebările lecției
     const roata = q.get('roata') === '1';
@@ -6321,7 +6321,7 @@ function incarcaMotor() {
 
 /** count întrebări din lecțiile date, fără repetări (pe rând din fiecare lecție).
  * nivel (după o lecție animată cu două variante): 'baza' → doar întrebări simple (ca la recapitulare);
- * 'complet' → amestec: una obișnuită, una mai grea. Fără nivel: ca până acum. */
+ * 'complet' / 'integral' → amestec: una obișnuită, una mai grea. Fără nivel: ca până acum. */
 function genereaza(lectiiIds, count, rng = Math.random, nivel = null) {
   const L = window.JOCURI_LECTII;
   const lectii = lectiiIds.map((id) => L.gaseste(id)).filter(Boolean);
@@ -6329,7 +6329,7 @@ function genereaza(lectiiIds, count, rng = Math.random, nivel = null) {
   const vazute = new Set();
   for (let k = 0; out.length < count && k < count * 6; k++) {
     const l = lectii[k % lectii.length];
-    const ex = nivel === 'baza' ? L.exercitiu(l, rng, true) : nivel === 'complet' ? L.exercitiu(l, rng, false, k % 2 === 1) : L.exercitiu(l, rng);
+    const ex = nivel === 'baza' ? L.exercitiu(l, rng, true) : nivel === 'complet' || nivel === 'integral' ? L.exercitiu(l, rng, false, k % 2 === 1) : L.exercitiu(l, rng);
     const cheie = ex.prompt + (ex.visual || '');
     if (vazute.has(cheie) && k < count * 4) continue;
     vazute.add(cheie);
@@ -6541,7 +6541,7 @@ async function lectie(c, l, m, nivel = null, reia = null) {
       h('p', { class: 'f-sub' }, L?.unitate || ''),
       h('h1', {}, l.titlu),
       h('p', { class: 'f-sub' }, `10 întrebări · ai nevoie de ${PRAG} răspunsuri bune din 10 ca să deschizi lecția următoare`),
-      nivel ? h('p', { class: 'f-sub' }, nivel === 'complet' ? '🚀 După lecția Completă: întrebări simple și mai grele' : '🌱 După lecția De bază: întrebări simple') : null,
+      nivel ? h('p', { class: 'f-sub' }, nivel === 'integral' ? '📚 După lecția Completă: întrebări simple și mai grele' : nivel === 'complet' ? '🚀 După lecția Aprofundată: întrebări simple și mai grele' : '🌱 După lecția De bază: întrebări simple') : null,
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: start }, '▶ Începe'), h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))),
   ));
   function start() {

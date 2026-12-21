@@ -293,6 +293,28 @@
   html.contrast-mare .comenzi { background: #000; }
   html.contrast-mare a.btn-alb { text-decoration: none !important; }
   html.scris-dislexie .ecran .card { line-height: 1.4; }
+  /* „Fișa lecției” (varianta Completă, clasa a IV-a): pe ecran ca o foaie; la tipărire, doar foaia */
+  .fisa-lectiei { position: fixed; inset: 0; z-index: 9000; background: rgba(15,23,42,.6); overflow: auto; padding: 18px; }
+  .fisa-bara { display: flex; gap: 14px; justify-content: center; margin-bottom: 14px; }
+  .fisa-foaie { background: #fff; color: #111827; max-width: 800px; margin: 0 auto; padding: 28px 36px; border-radius: 12px; font-size: 19px; line-height: 1.45; text-align: left; }
+  .fisa-cap { display: flex; justify-content: space-between; font-size: 15px; color: #475569; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+  .fisa-foaie h2 { font-size: 28px; margin: 12px 0 6px; }
+  .fisa-foaie h3 { font-size: 21px; margin: 14px 0 4px; color: #1e3a8a; }
+  .fisa-foaie ul, .fisa-foaie ol { margin: 0; padding-left: 26px; }
+  .fisa-foaie li { margin: 3px 0; }
+  .fisa-foaie dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 14px; margin: 0; }
+  .fisa-foaie dt { font-weight: 800; }
+  .fisa-foaie dd { margin: 0; }
+  .fisa-nume { font-size: 16px; color: #475569; }
+  .fisa-intrebari .linie { border-bottom: 1px solid #94a3b8; height: 26px; }
+  .fisa-raspunsuri { margin-top: 18px; font-size: 13px; color: #64748b; border-top: 1px dashed #cbd5e1; padding-top: 6px; }
+  @media print {
+    body > *:not(.fisa-lectiei) { display: none !important; }
+    .fisa-lectiei { position: static; background: none; padding: 0; overflow: visible; }
+    .fisa-bara { display: none; }
+    .fisa-foaie { max-width: none; padding: 0; border-radius: 0; font-size: 13pt; }
+    .fisa-foaie h2 { font-size: 19pt; } .fisa-foaie h3 { font-size: 14pt; }
+  }
 </style>
 </head>
 <body>

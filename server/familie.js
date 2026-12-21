@@ -25,12 +25,13 @@ const INTREBARI = 10;
 const PRAG_LECTIE = 8; // din 10 (C3: dacă nu trece, vede „Ce să reții” și primește o a doua încercare)
 const SARI = { intrebari: 8, corecte: 7 };
 const XP = { prima: 10, pe_corect: 2, banuti: 5 };
-// lecțiile animate cu două variante (de la clasa a II-a): bănuți prima dată când copilul ajunge la un nivel,
-// steluțe în plus pentru varianta Completă; nivelul 2 (Completă) îl acoperă și pe 1 (De bază)
+// lecțiile animate cu variante (de la clasa a II-a): bănuți prima dată când copilul ajunge la un nivel,
+// steluțe în plus pentru variantele mai lungi. Niveluri: 1 = 🌱 De bază, 2 = 🚀 Aprofundată (intern „complet”),
+// 3 = 📚 Completă (intern „integral”, doar la clasa a IV-a); un nivel mai mare le acoperă pe cele de dedesubt
 // prag_cp: la pregătitoare, lecția animată deschide lecția următoare de la 8 răspunsuri bune din 10;
 // efort_max: bănuți pentru greșelile reparate (1 pe greșeală), cel mult atâția pe lecție, o dată pe zi
-const ANIMATA = { banuti: { baza: 3, complet: 8 }, bonus_complet: 2, min_complet: 12, prag_cp: 8, efort_max: 3 };
-const NIVEL_ANIMATA = { baza: 1, complet: 2 };
+const ANIMATA = { banuti: { baza: 3, complet: 8, integral: 14 }, bonus_complet: 2, bonus_integral: 3, min_complet: 12, min_integral: 20, prag_cp: 8, efort_max: 3 };
+const NIVEL_ANIMATA = { baza: 1, complet: 2, integral: 3 };
 
 const ziRo = (d = new Date()) => process.env.ZI_AZI || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest' }).format(d);
 // Ziua din România a unui moment salvat de SQLite cu datetime('now') (UTC, „AAAA-LL-ZZ HH:MM:SS”).
@@ -245,7 +246,7 @@ function rasplata(s, corecte, prima, lectie = null) {
   return { xp, coins, level: dupa.level, levelUp: dupa.level > inainte, abtibild };
 }
 
-/** Cel mai mare nivel terminat al unei lecții animate (0 = deloc, 1 = De bază, 2 = Completă). */
+/** Cel mai mare nivel terminat al unei lecții animate (0 = deloc, 1 = De bază, 2 = Aprofundată, 3 = Completă de la clasa a IV-a). */
 const nivelAnimata = (studentId, lectie) => one('SELECT nivel FROM animata_nivel WHERE student_id = ? AND lectie = ?', studentId, lectie)?.nivel || 0;
 /** Nivelurile terminate ale tuturor lecțiilor animate ale copilului: lecție → 1 / 2. */
 const niveluriAnimate = (studentId) => new Map(all('SELECT lectie, nivel FROM animata_nivel WHERE student_id = ?', studentId).map((r) => [r.lectie, r.nivel]));
@@ -259,7 +260,7 @@ function rasplataAnimata(s, lectie, nivel, corecte) {
   const r = rasplata(s, corecte, false);
   const n = NIVEL_ANIMATA[nivel] || 1;
   const inainte = nivelAnimata(s.id, lectie);
-  const banuti = n > inainte ? ANIMATA.banuti[n === 2 ? 'complet' : 'baza'] : 0;
+  const banuti = n > inainte ? ANIMATA.banuti[n === 3 ? 'integral' : n === 2 ? 'complet' : 'baza'] : 0;
   if (banuti) run('UPDATE students SET coins = coins + ? WHERE id = ?', banuti, s.id);
   run(
     "INSERT INTO animata_nivel (student_id, lectie, nivel) VALUES (?, ?, ?) ON CONFLICT (student_id, lectie) DO UPDATE SET nivel = MAX(nivel, excluded.nivel), at = datetime('now')",
@@ -396,4 +397,4 @@ function deschideFisa(s, fisaId) {
 // Atelierul de pictură: cel mult atâția bănuți pe zi; o pictură făcută în mai puțin de min_sec nu primește bănuți
 const ATELIER = { max_zi: 15, min_sec: 25 };
 
-module.exports = { ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, ziRoDin, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };
+module.exports = { ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, ziRoDin, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, NIVEL_ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };

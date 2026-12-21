@@ -145,10 +145,12 @@ export function hartaEl(h, date, opt = {}) {
         opt.onDeblocheaza ? (date.premium ? h('button', { type: 'button', class: 'harta-btn', onclick: () => opt.onDeblocheaza(l, true) }, `🔓 Deblochează pentru ${nume}`) : h('div', { class: 'premium' }, '⭐ Cu Premium o poți debloca acum, în ce ordine vrei.')) : null,
       ];
     const stare = l.sarita ? 'Sărită cu testul ⏩' : l.parcursa ? (l.stele === 3 ? 'Învățată! ⭐' : 'Parcursă ✓. Mai exersează ca să strângi toate stelele.') : l.stele ? 'Începută' : 'Nouă';
-    // lecția animată cu două variante (de la clasa a II-a): copilul alege De bază sau Completă
+    // lecția animată cu variante (de la clasa a II-a): copilul alege De bază sau Aprofundată (intern „complet”);
+    // la clasa a IV-a, și Completă (intern „integral”: lecția întreagă)
     const variante = (gri) => [
       h('button', { type: 'button', class: `harta-btn ${gri ? 'gri' : ''}`, onclick: () => opt.onAnimata(l, m, 'baza') }, `🌱 De bază${l.animata.nivel >= 1 ? ' ✓' : ''}`),
-      h('button', { type: 'button', class: `harta-btn ${gri ? 'gri' : ''}`, onclick: () => opt.onAnimata(l, m, 'complet') }, `🚀 Completă${l.animata.nivel === 2 ? ' ✓' : ''}`),
+      h('button', { type: 'button', class: `harta-btn ${gri ? 'gri' : ''}`, onclick: () => opt.onAnimata(l, m, 'complet') }, `🚀 Aprofundată${l.animata.nivel >= 2 ? ' ✓' : ''}`),
+      l.animata.integral ? h('button', { type: 'button', class: `harta-btn ${gri ? 'gri' : ''}`, onclick: () => opt.onAnimata(l, m, 'integral') }, `📚 Completă${l.animata.nivel === 3 ? ' ✓' : ''}`) : null,
     ];
     return [
       h('div', { class: 'muted' }, stare, l.deParinte ? ' · deblocată de părinte' : ''),
@@ -189,7 +191,7 @@ export function hartaEl(h, date, opt = {}) {
         const nod = l.blocata
           ? h('button', { type: 'button', class: 'harta-nod blocata', 'aria-label': `${l.titlu} (blocată)` }, '🔒')
           : h('button', { type: 'button', class: `harta-nod s${l.parcursa ? Math.max(s, 2) : s} ${eAici ? 'aici' : ''}`, 'aria-label': l.titlu }, eAici ? '▶' : l.sarita ? '⏩' : s === 3 || l.parcursa ? '✓' : '★');
-        const loc = h('div', { class: 'harta-loc' }, nod, clasa ? null : steleText(h, s), !clasa && l.animata && !l.blocata ? h('span', { class: 'harta-film', title: l.animata.nivel === 2 ? 'Lecția animată Completă: făcută' : 'Are lecție animată' }, l.animata.nivel === 2 ? '🚀' : '🎬') : null);
+        const loc = h('div', { class: 'harta-loc' }, nod, clasa ? null : steleText(h, s), !clasa && l.animata && !l.blocata ? h('span', { class: 'harta-film', title: l.animata.nivel === 3 ? 'Lecția animată Completă: făcută' : l.animata.nivel === 2 ? 'Lecția animată Aprofundată: făcută' : 'Are lecție animată' }, l.animata.nivel === 3 ? '📚' : l.animata.nivel === 2 ? '🚀' : '🎬') : null);
         loc.style.setProperty('--x', x);
         if (eAici)
           loc.append(h('div', { class: `harta-eu ${parte}` }, avatar(date.elev, 46), h('span', { class: 'nor' }, mod === 'elev' ? 'Ești aici!' : `${date.elev.first_name} e aici`)));

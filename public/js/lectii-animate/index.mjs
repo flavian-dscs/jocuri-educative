@@ -806,3 +806,8 @@ export const COMPLETE = [
   'cl4-joc-organizam-un-joc',
   'cl4-joc-excursii-tabere-echipe',
 ];
+
+// Lecțiile de clasa a IV-a care au și varianta 📚 Completă (afișată „Completă”; intern „integral”): `<id>-integral.mjs`,
+// lecția întreagă, cu tot ce se predă la școală la acea temă. Varianta din mijloc (`-complet.mjs`) se afișează „Aprofundată”.
+export const INTEGRALE = [
+];
