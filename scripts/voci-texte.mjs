@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|aplicatie|sah> <iesire.json> [--clase 0,1] [--n 40]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|aplicatie|sah|povesti|scriem> <iesire.json> [--clase 0,1] [--n 40]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json>
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
@@ -218,6 +218,34 @@ async function colecteazaSah(C) {
   for (const t of literaleVoce(src, 'kooli.spune(')) C.spune(t, 'sah');
 }
 
+/** Un fișier de date cu `export` (cărțile, poveștile vechi), citit fără interfață. */
+function dateJs(fisier, nume = '__D') {
+  let src = require('node:fs').readFileSync(path.join(RADACINA, fisier), 'utf8');
+  src = src.replace(/^import .*$/gm, '').replace(/^export default /m, `globalThis.${nume} = `).replace(/^export /gm, '');
+  const ctx = {};
+  vm.runInNewContext(`${src}\n;globalThis.__POVESTI = typeof POVESTI === 'undefined' ? null : POVESTI;`, ctx);
+  return ctx;
+}
+/** Poveștile de citit cu clasa, pe tablă (public/js/views/povesti.js): fiecare pagină, propoziție cu propoziție, cum le citește. */
+function colecteazaPovesti(C) {
+  const faraP = (t) => t.replace(/\p{Extended_Pictographic}|\uFE0F|\u200D/gu, ' ').replace(/[„”«»"]/g, '').replace(/\s+/g, ' ').trim();
+  const propP = (t) => t.match(/[^.!?…]+[.!?…]+[”"]?|[^.!?…]+$/g)?.map((x) => x.trim()).filter(Boolean) || [t];
+  const carti = [...dateJs('public/js/povesti-date.js').__POVESTI.map((p) => p.pagini.map((g) => g.text))];
+  for (const f of require('node:fs').readdirSync(path.join(RADACINA, 'public/js/carti')).filter((x) => /^c\d/.test(x)))
+    for (const c of dateJs(`public/js/carti/${f}`).__D) carti.push(c.p.map(([, text]) => text));
+  for (const pagini of carti) for (const text of pagini) for (const p of propP(text)) C.pune(faraP(p), 'ro', 'povesti');
+}
+/** „Scriem” (public/js/views/scriem.js): „litera a, ca în Albină”, „cifra 3”. */
+function colecteazaScriem(C) {
+  const src = require('node:fs').readFileSync(path.join(RADACINA, 'public/js/views/scriem.js'), 'utf8');
+  const MARI = src.match(/const MARI = '([^']+)'/)[1].split(' ');
+  const EXEMPLE = vm.runInNewContext(`(${src.match(/const EXEMPLE = (\{[\s\S]*?\});/)[1]})`);
+  for (const L of MARI) {
+    const l = L.toLowerCase();
+    C.pune(`litera ${l}${EXEMPLE[l] ? `, ca în ${EXEMPLE[l][1]}` : ''}`, 'ro', 'scriem');
+  }
+  for (let d = 0; d <= 9; d++) C.pune(`cifra ${d}`, 'ro', 'scriem');
+}
 function catalog() {
   return require('../server/catalog.js').catalog();
 }
@@ -294,6 +322,8 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'stiai') colecteazaStiai(C);
   else if (sectiune === 'aplicatie') colecteazaAplicatie(C);
   else if (sectiune === 'sah') await colecteazaSah(C);
+  else if (sectiune === 'povesti') colecteazaPovesti(C);
+  else if (sectiune === 'scriem') colecteazaScriem(C);
   else if (sectiune === 'intrebari')
     colecteazaIntrebari(C, {
       clase: a.clase ? String(a.clase).split(',').map(Number) : null,
