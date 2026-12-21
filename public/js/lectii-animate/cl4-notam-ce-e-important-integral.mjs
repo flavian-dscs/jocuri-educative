@@ -81,7 +81,7 @@ export const PASI = [
   { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Bipo. Azi învățăm toată lecția despre notițe: cum notăm ce este important dintr-un text pe care îl ascultăm.', s: { obiecte: [em('📝', 312, 170, 120)] } },
   { c: 'B', poza: 'arata', t: 'Ascultă un anunț de la radio. Biblioteca orașului organizează sâmbătă, la ora zece, un atelier de benzi desenate pentru copii. Intrarea este gratuită. Aduceți creioane colorate.', s: { obiecte: [sursa('📻', 'la radio', true)] } },
   { c: 'C', poza: 'gandeste', t: 'Sâmbătă… la bibliotecă… Dar la ce oră? Și ce trebuia să aduc?' },
-  { c: 'B', poza: 'arata', t: 'Vezi? Când ascultăm, cuvintele trec repede, iar memoria ne mai lasă. Dacă notai câteva cuvinte, le aveai pe toate. Uite!', s: { obiecte: foaie('📻', 'la radio', 'Atelierul', ATELIER) } },
+  { c: 'B', poza: 'arata', t: 'Vezi? Când ascultăm, cuvintele trec repede, iar memoria nu le păstrează pe toate. Dacă notai câteva cuvinte, le aveai pe toate. Uite!', s: { obiecte: foaie('📻', 'la radio', 'Atelierul', ATELIER) } },
 
   // Ce știm deja
   { cap: 1, c: 'B', poza: 'arata', t: 'Întâi, ce știi deja. Textul de informare ne dă informații adevărate despre lume. Cuvintele-cheie sunt cele mai importante cuvinte dintr-un text.', s: { obiecte: STIM } },

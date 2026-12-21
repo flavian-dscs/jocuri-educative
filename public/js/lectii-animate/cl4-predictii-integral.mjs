@@ -109,7 +109,7 @@ const BOG = [...text(A, [
 export const PASI = [
   // Pornim
   { cap: 0, c: 'B', poza: 'saluta', t: 'Bună, {nume}! Eu sunt Bipo. Azi învățăm toată lecția despre predicții: ce sunt, pe ce se sprijină, când le facem și cum le verificăm.', s: { obiecte: [em('🔮', 312, 170, 120)] } },
-  { c: 'C', poza: 'gandeste', t: 'Predicții? Sună ca la vremea de la televizor.' },
+  { c: 'C', poza: 'gandeste', t: 'Predicții? Sună ca prognoza meteo de la televizor.' },
   { c: 'B', poza: 'arata', t: 'Chiar așa! Cine anunță vremea se uită la nori, la vânt și la temperatură. La fel, noi ne uităm la indiciile din text și spunem ce va urma.', s: { obiecte: PROGNOZA } },
 
   // Ce știm deja
@@ -165,7 +165,7 @@ export const PASI = [
   { cap: 7, c: 'B', poza: 'gandeste', t: 'Prima capcană: predicția fără indiciu. Cred că în poveste va apărea un extraterestru. De ce? Nu știu. Asta e ghicit la noroc, nu predicție.', s: { obiecte: capcana('👽', 'Cred că va apărea un extraterestru. De ce? Nu știu.') } },
   { c: 'B', poza: 'gandeste', t: 'A doua capcană: repovestirea. Zmeul s-a prins în nuc spune ce s-a întâmplat deja. Predicția privește mereu ce urmează.', s: { obiecte: capcana('🌳', 'Zmeul s-a prins în nuc.', C_G) } },
   { c: 'B', q: { text: 'Care dintre acestea este o predicție?', var: ['Irina va înălța din nou zmeul.', 'Irina a urcat pe deal.', 'Vântul bătea tare.'], corect: 'Irina va înălța din nou zmeul.', bine: 'Bravo! Doar aceasta privește ce va urma. Celelalte spun ce s-a întâmplat deja.', rau: 'Irina a urcat pe deal și vântul bătea tare s-au întâmplat deja. Predicția privește viitorul.' } },
-  { c: 'B', poza: 'gandeste', t: 'A treia capcană: predicția care uită ce scrie în text. Sfoara i-a scăpat Irinei, deci nu putem spune că va trage zmeul înapoi de sfoară. Predicția se potrivește cu toate faptele.', s: { obiecte: capcana('🪁', 'Sfoara i-a scăpat din mână.', C_A) } },
+  { c: 'B', poza: 'gandeste', t: 'A treia capcană: predicția care uită ce scrie în text. Sfoara i-a scăpat Irinei, deci nu putem spune că va trage zmeul înapoi de sfoară. Predicția trebuie să se potrivească cu toate faptele.', s: { obiecte: capcana('🪁', 'Sfoara i-a scăpat din mână.', C_A) } },
   { c: 'B', poza: 'gandeste', t: 'A patra capcană: să ții morțiș la predicția ta. Când apar indicii noi, cititorul bun își schimbă predicția. Nu pierde nimic, ci gândește mai bine.' },
   { c: 'B', q: { text: 'Ai prezis că pisica va prinde vrabia. Textul spune că vrabia a zburat pe acoperiș. Ce faci?', var: ['fac o predicție nouă', 'țin la prima predicție', 'mă opresc din citit'], corect: 'fac o predicție nouă', bine: 'Corect! Cu indicii noi, cititorul bun face o predicție nouă.', rau: 'Textul a adus un indiciu nou: vrabia a scăpat. Facem o predicție nouă.' }, s: { obiecte: [em('🐈', 230, 160, 90, 'e1'), em('🐦', 400, 120, 70, 'e2')] } },
 
