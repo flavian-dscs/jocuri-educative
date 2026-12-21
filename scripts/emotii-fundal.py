@@ -24,7 +24,8 @@ VIGNETA = '--vigneta' in sys.argv
 # silueta închisă cu un disc de N px: pentru personajele cu haine albe pe fundal alb (--inchide=N)
 INCHIDE = next((int(x[10:]) for x in sys.argv if x.startswith('--inchide=')), 0)
 # goluri albe închise în partea de sus (mânerul trusei lui Trusi): sunt tot fundal, deci devin transparente
-GOLURI_SUS = '--goluri-sus' in sys.argv
+# --goluri=F: la fel, pentru golurile cu centrul în primele F din înălțime (sforile balanței lui Bali)
+GOLURI_SUS = next((float(x[9:]) for x in sys.argv if x.startswith('--goluri=')), 0.3 if '--goluri-sus' in sys.argv else 0)
 # doar personajul: bucățile desprinse (bulele lui Inimi) se scot, altfel pe fundal închis apar ca pete gri
 DOAR_CORP = '--doar-corp' in sys.argv
 
@@ -46,7 +47,16 @@ def fara_fundal(rgb):
             if sl is None or k in margine:
                 continue
             zona = etichete[sl] == k
-            if zona.sum() > lum.size * 0.0015 and (sl[0].start + sl[0].stop) / 2 < h * 0.3 and lum[sl][zona].mean() > 215:
+            if zona.sum() > lum.size * 0.0015 and (sl[0].start + sl[0].stop) / 2 < h * GOLURI_SUS and lum[sl][zona].mean() > 215:
+                if GOLURI_SUS > 0.3:
+                    # golul trebuie înconjurat de albastru (sforile lui Bali), nu de față (albul ochilor rămâne)
+                    y0, y1 = max(0, sl[0].start - 4), sl[0].stop + 4
+                    x0, x1 = max(0, sl[1].start - 4), sl[1].stop + 4
+                    z = etichete[y0:y1, x0:x1] == k
+                    inel = ndimage.binary_dilation(z, iterations=3) & ~z
+                    c = a[y0:y1, x0:x1][inel]
+                    if (c[:, 2] > c[:, 0] + 30).mean() < 0.5:
+                        continue
                 fundal[sl] |= zona
     if INCHIDE:
         # haine albe lipite de fundalul alb (cămașa lui Ursi): conturul are goluri, deci închidem silueta
