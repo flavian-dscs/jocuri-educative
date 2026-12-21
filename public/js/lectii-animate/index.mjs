@@ -1104,4 +1104,10 @@ export const INTEGRALE = [
   'cl4-muzica-cantam-expresiv',
   'cl4-muzica-dansuri',
   'cl4-muzica-muzica-si-miscarea',
+  'cl4-arte-kirigami-machete-masti',
+  'cl4-arte-fotografia-ca-limbaj',
+  'cl4-muzica-note-sol-sol2',
+  'cl4-muzica-alteratii',
+  'cl4-muzica-durate-note-pauze',
+  'cl4-muzica-masura',
 ];
