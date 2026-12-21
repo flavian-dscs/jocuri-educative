@@ -1098,4 +1098,10 @@ export const INTEGRALE = [
   'cl4-arte-punct-linie-valoare',
   'cl4-arte-dominanta-cromatica',
   'cl4-arte-tehnici-mixte-textil',
+  'cl4-muzica-citim-scriem-melodia',
+  'cl4-muzica-strofa-refren-repetitie',
+  'cl4-muzica-voci-instrumente',
+  'cl4-muzica-cantam-expresiv',
+  'cl4-muzica-dansuri',
+  'cl4-muzica-muzica-si-miscarea',
 ];
