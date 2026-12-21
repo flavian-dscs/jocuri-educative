@@ -1086,4 +1086,10 @@ export const INTEGRALE = [
   'cl4-joc-roluri-drepturi-obligatii',
   'cl4-joc-organizam-un-joc',
   'cl4-joc-excursii-tabere-echipe',
+  'cl4-engleza-orasul-satul',
+  'cl4-engleza-indicatii-de-orientare',
+  'cl4-engleza-afisul-biletul',
+  'cl4-engleza-povestea-ilustrata',
+  'cl4-engleza-formularul',
+  'cl4-engleza-mesaj-despre-mine',
 ];
