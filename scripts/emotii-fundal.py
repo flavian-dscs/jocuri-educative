@@ -23,6 +23,8 @@ PRAG_LUMINA = 200 if '--lumina' in sys.argv else 999
 VIGNETA = '--vigneta' in sys.argv
 # silueta închisă cu un disc de N px: pentru personajele cu haine albe pe fundal alb (--inchide=N)
 INCHIDE = next((int(x[10:]) for x in sys.argv if x.startswith('--inchide=')), 0)
+# goluri albe închise în partea de sus (mânerul trusei lui Trusi): sunt tot fundal, deci devin transparente
+GOLURI_SUS = '--goluri-sus' in sys.argv
 
 
 def fara_fundal(rgb):
@@ -36,6 +38,14 @@ def fara_fundal(rgb):
     etichete, _ = ndimage.label(deschis)
     margine = np.unique(np.concatenate([etichete[0], etichete[-1], etichete[:, 0], etichete[:, -1]]))
     fundal = np.isin(etichete, margine[margine > 0])
+    if GOLURI_SUS:
+        h = lum.shape[0]
+        for k, sl in enumerate(ndimage.find_objects(etichete), start=1):
+            if sl is None or k in margine:
+                continue
+            zona = etichete[sl] == k
+            if zona.sum() > lum.size * 0.0015 and (sl[0].start + sl[0].stop) / 2 < h * 0.3 and lum[sl][zona].mean() > 215:
+                fundal[sl] |= zona
     if INCHIDE:
         # haine albe lipite de fundalul alb (cămașa lui Ursi): conturul are goluri, deci închidem silueta
         disc = np.hypot(*np.mgrid[-INCHIDE:INCHIDE + 1, -INCHIDE:INCHIDE + 1]) <= INCHIDE
