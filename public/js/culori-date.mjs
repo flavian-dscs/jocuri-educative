@@ -24,6 +24,20 @@ export const ABILITATI = [
 ];
 export const ABILITATI_VIITOARE = [];
 
+/** Costumele: doar de frumusețe (nu schimbă jocul). `cap` = ce poartă pe cap, `mantie` = culoarea mantiei. */
+export const COSTUME = [
+  { id: 'sapca', icon: '🧢', nume: 'Șapca de vară', desc: 'O șapcă albastră, pentru zilele cu soare.', pret: 6, cap: '🧢' },
+  { id: 'coronita', icon: '👑', nume: 'Coronița', desc: 'Ca a șefilor, dar mai mică.', pret: 12, cap: '👑' },
+  { id: 'joben', icon: '🎩', nume: 'Jobenul de magician', desc: 'Abracadabra, totul e curat!', pret: 15, cap: '🎩' },
+  { id: 'mantie', icon: '🦸', nume: 'Mantia de supererou', desc: 'O mantie roșie care flutură când alergi.', pret: 20, mantie: '#ef4444' },
+  { id: 'casca', icon: '🧑‍🚀', nume: 'Casca de astronaut', desc: 'Perfectă pentru Baza de pe Lună.', pret: 25, casca: true },
+  { id: 'curcubeu', icon: '🌈', nume: 'Urma-curcubeu', desc: 'Lași o dâră de culori pe unde alergi.', pret: 30, urma: true },
+];
+
+/** Arena „Pictează cu Kooli”: cine colorează mai mult din teren în PICTEAZA_SEC secunde. */
+export const PICTEAZA_SEC = 90;
+export const stelePictura = (eu, kooli) => (eu > kooli ? (eu - kooli >= 15 ? 3 : 2) : eu >= 25 ? 1 : 0);
+
 /** Țintele. `viata` = câți stropi le trebuie, `arunca` = de la ce distanță te stropesc ele (0 = nu aruncă). */
 export const TINTE = {
   noroi: { nume: 'Pata de noroi', viata: 2, viteza: 1.6, arunca: 0, atinge: 1.7, puncte: 1, gata: 'se spală și devine floare 🌸' },
@@ -76,4 +90,4 @@ export const stele = (valuri) => (valuri >= VALURI ? 3 : valuri >= 6 ? 2 : valur
 export const PE_SET = 5;
 export const CRISTALE_PE_ZI = 20;
 
-export const OBIECT = new Map([...ARME.map((a) => [`arma:${a.id}`, a]), ...ABILITATI.map((a) => [`abilitate:${a.id}`, a])]);
+export const OBIECT = new Map([...ARME.map((a) => [`arma:${a.id}`, a]), ...ABILITATI.map((a) => [`abilitate:${a.id}`, a]), ...COSTUME.map((a) => [`costum:${a.id}`, a])]);

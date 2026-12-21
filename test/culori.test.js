@@ -30,8 +30,9 @@ test('datele: 10 valuri tot mai pline, steluțele la 3/6/10, fiecare obiect are 
   for (const l of D.LUMI) assert.ok(l.cer && l.sol && l.alee && l.gard && l.loc && l.curat, l.id);
   assert.ok(D.LADA_VALURI.every((v) => v >= 1 && v <= D.VALURI));
   for (const x of [...D.ARME, ...D.ABILITATI]) assert.ok(D.OBIECT.get(`${D.ARME.includes(x) ? 'arma' : 'abilitate'}:${x.id}`) === x);
+  for (const x of D.COSTUME) assert.ok(D.OBIECT.get(`costum:${x.id}`) === x && x.pret > 0);
   // nicăieri cuvinte despre moarte sau răni
-  const tot = JSON.stringify([D.ARME, D.ABILITATI, D.TINTE, D.ARME_VIITOARE, D.ABILITATI_VIITOARE, D.SEFI, D.LUMI]).toLowerCase();
+  const tot = JSON.stringify([D.ARME, D.ABILITATI, D.TINTE, D.ARME_VIITOARE, D.ABILITATI_VIITOARE, D.SEFI, D.LUMI, D.COSTUME]).toLowerCase();
   for (const cuv of ['moar', 'ucide', 'omoar', 'sânge', 'sange', 'răn']) assert.ok(!tot.includes(cuv), cuv);
 });
 
@@ -177,8 +178,31 @@ test('serverul: cristale din Laborator, deblocare, alegere, runda cu plafoane, a
     assert.strictEqual(lr.super, lr.corect ? D.SUPER_SEC : 0);
     assert.ok(Number.isInteger(raspuns));
 
+    // 👕 costumele: se deblochează și se aleg ca restul; doar cele avute
+    run('UPDATE culori_stare SET cristale = 10 WHERE student_id = ?', c.id);
+    assert.strictEqual((await p('POST', `${u}/alege`, { costum: 'sapca' })).status, 403);
+    r = (await p('POST', `${u}/deblocheaza`, { obiect: 'costum:sapca' })).body;
+    assert.strictEqual(r.costum, 'sapca');
+    assert.strictEqual(r.cristale, 4);
+    assert.ok(r.costume.find((x) => x.id === 'sapca').are);
+    r = (await p('POST', `${u}/alege`, { costum: null })).body;
+    assert.strictEqual(r.costum, null);
+
+    // 🎨 Pictează cu Kooli: procente cu plafoane; câștigul contează doar la runda întreagă
+    r = (await p('POST', `${u}/picteaza`, { eu: 90, kooli: 40, secunde: 10 })).body;
+    assert.strictEqual(r.eu, 15); // în 10 secunde nu se poate colora mai mult
+    assert.strictEqual(r.castig, false);
+    assert.strictEqual(r.stele, 0);
+    r = (await p('POST', `${u}/picteaza`, { eu: 48, kooli: 30, secunde: D.PICTEAZA_SEC })).body;
+    assert.deepStrictEqual([r.eu, r.kooli, r.castig, r.stele, r.record_nou], [48, 30, true, 3, true]);
+    r = (await p('POST', `${u}/picteaza`, { eu: 30, kooli: 90, secunde: D.PICTEAZA_SEC })).body;
+    assert.strictEqual(r.kooli, 70, 'împreună nu trec de 100%');
+    assert.strictEqual(r.stele, 1);
+    assert.deepStrictEqual(r.pictura, { runde: 3, castigate: 1, max: 48 });
+    assert.deepStrictEqual([D.stelePictura(20, 30), D.stelePictura(26, 30), D.stelePictura(31, 30), D.stelePictura(45, 30)], [0, 1, 2, 3]);
+
     // 🏷️ abțibildurile jocului
-    for (const id of ['culori-cristal', 'culori-prima', 'culori-val5', 'culori-parc', 'culori-arma', 'culori-abilitate', 'culori-lume', 'culori-prieten']) assert.ok(noi.has(id), id);
+    for (const id of ['culori-cristal', 'culori-prima', 'culori-val5', 'culori-parc', 'culori-arma', 'culori-abilitate', 'culori-lume', 'culori-prieten', 'culori-costum', 'culori-pictor']) assert.ok(noi.has(id), id);
     assert.ok(!noi.has('culori-prieteni'));
     assert.ok(!noi.has('culori-savant'));
   } finally {

@@ -3,7 +3,7 @@
 // Fără sânge și fără moarte: țintele stropite se spală și pleacă fericite.
 import { h } from './ui.js';
 import { imgEmotie, arataEmotie } from './emotii.js';
-import { ARME, ARME_VIITOARE, ABILITATI, ABILITATI_VIITOARE, TINTE, VALURI, LUMI, SEFI, STELE_DESCHIDE } from './culori-date.mjs';
+import { ARME, ARME_VIITOARE, ABILITATI, ABILITATI_VIITOARE, COSTUME, TINTE, VALURI, LUMI, SEFI, STELE_DESCHIDE, PICTEAZA_SEC } from './culori-date.mjs';
 
 let U = null; // uneltele din familie.js
 
@@ -102,13 +102,16 @@ function meniu(c, st, mesaj = null) {
         h('small', {}, x.deschisa ? (l.sef ? `👑 ${SEFI[l.sef].nume}${x.sef ? ' ✅' : ''}` : 'Fără șef') : `Se deschide cu ${'⭐'.repeat(STELE_DESCHIDE)} în ${LUMI[i - 1].nume}`));
       })),
       prieteni.length ? h('div', { class: 'cul-prieteni' }, h('small', {}, 'Prietenii mei: '), ...prieteni.map((p) => h('span', {}, `👑 ${p.nume}`))) : null),
+    h('button', { class: 'cul-joaca pict', onclick: () => (st.ramas === 0 ? U.gataPeAzi(c) : runda(c, st, 'picteaza')) },
+      h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Pictează cu Kooli'),
+      h('small', {}, st.pictura?.runde ? `Cine colorează mai mult în ${PICTEAZA_SEC} de secunde? Ai câștigat de ${st.pictura.castigate} ori · record ${st.pictura.max}%` : `Cine colorează mai mult din ${lume.loc} în ${PICTEAZA_SEC} de secunde: tu sau Kooli?`)),
     h('div', { class: 'cul-doua' },
       h('button', { class: 'cul-card lab', onclick: () => laborator(c, st) },
         h('span', { class: 'ic' }, '🧪'), h('b', {}, 'Laboratorul lui Labo'),
         h('small', {}, st.cristale_azi >= st.pe_zi ? 'Ai strâns toate cristalele de azi ✅' : `Răspunde la întrebări, câștigă cristale · azi ${st.cristale_azi}/${st.pe_zi}`)),
       h('button', { class: 'cul-card ech', onclick: () => echipament(c, st) },
         h('span', { class: 'ic' }, '🎒'), h('b', {}, 'Echipamentul meu'),
-        h('small', {}, `${st.arme.filter((x) => x.are).length} din ${ARME.length} stropitori · ${st.abilitati.filter((x) => x.are).length} din ${ABILITATI.length} abilități`))),
+        h('small', {}, `${st.arme.filter((x) => x.are).length} din ${ARME.length} stropitori · ${st.abilitati.filter((x) => x.are).length} din ${ABILITATI.length} abilități · ${(st.costume || []).filter((x) => x.are).length} din ${COSTUME.length} costume`))),
     U.card(
       h('h3', { class: 'cul-h' }, '🏆 Recordurile mele'),
       h('div', { class: 'cul-recorduri' },
@@ -234,7 +237,7 @@ function echipament(c, st, mesaj = null) {
     let buton;
     if (ales) buton = h('span', { class: 'cul-ales' }, '✅ Ales');
     else if (are) {
-      buton = h('button', { class: 'f-btn albastru mic', 'data-cale': 'alege', onclick: (e) => actiune(e.currentTarget, fel === 'arma' ? { arma: x.id } : { abilitate: x.id }, () => `Ai ales ${x.icon} ${x.nume}. Hai la joacă!`) }, 'Alege');
+      buton = h('button', { class: 'f-btn albastru mic', 'data-cale': 'alege', onclick: (e) => actiune(e.currentTarget, { [fel]: x.id }, () => `Ai ales ${x.icon} ${x.nume}. Hai la joacă!`) }, 'Alege');
     } else {
       const poate = st.cristale >= x.pret;
       buton = h('button', { class: `f-btn ${poate ? 'verde' : 'alb'} mic`, 'data-cale': 'deblocheaza', disabled: !poate, onclick: (e) => actiune(e.currentTarget, { obiect: cheie }, () => `Ai deblocat ${x.icon} ${x.nume}! E a ta pentru totdeauna. 🎉`) }, `🔓 ${x.pret} 💎`);
@@ -256,13 +259,17 @@ function echipament(c, st, mesaj = null) {
       ...ABILITATI.map((x) => obiect('abilitate', x, are(st.abilitati, x.id), st.abilitate === x.id)),
       st.abilitate ? h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb mic', 'data-cale': 'alege', onclick: (e) => actiune(e.currentTarget, { abilitate: null }, () => 'Intri în joc fără abilitate.') }, 'Fără abilitate')) : null,
       viitoare(ABILITATI_VIITOARE)),
+    U.card(h('h3', { class: 'cul-h' }, '👕 Costume'), h('p', { class: 'cul-mic' }, 'Costumele sunt doar de frumusețe: le vezi pe personajul tău în joc.'),
+      ...COSTUME.map((x) => obiect('costum', x, are(st.costume || [], x.id), st.costum === x.id)),
+      st.costum ? h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb mic', 'data-cale': 'alege', onclick: (e) => actiune(e.currentTarget, { costum: null }, () => 'Intri în joc fără costum.') }, 'Fără costum')) : null),
     h('div', { class: 'f-rand-btn' },
       h('button', { class: 'btn-mare', onclick: () => laborator(c, st) }, '🧪 Câștigă cristale'),
       h('button', { class: 'f-btn verde', onclick: () => (st.ramas === 0 ? U.gataPeAzi(c) : runda(c, st)) }, `${lumeaAleasa(c, st).icon} Hai la joacă`)));
 }
 
 // ---------------------------------------------------------------- 🌳 runda din parc (3D)
-async function runda(c, st) {
+async function runda(c, st, mod = 'valuri') {
+  const pict = mod === 'picteaza';
   let M;
   try {
     M = await import('./culori-joc.js');
@@ -289,14 +296,14 @@ async function runda(c, st) {
     clearTimeout(tKooli);
     tKooli = setTimeout(() => kooliEl.classList.remove('vizibil'), 6000);
   };
-  const valEl = h('span', {}, `🌊 Valul 1/${VALURI}`);
-  const curatEl = h('small', {}, '🧽 0 spălate');
+  const valEl = h('span', {}, pict ? `🎨 Pictează cu Kooli` : `🌊 Valul 1/${VALURI}`);
+  const curatEl = h('small', {}, pict ? `⏱ ${PICTEAZA_SEC} s` : '🧽 0 spălate');
   const picEl = h('span', { class: 'lume-btn cul-picaturi' });
   let joc = null;
   let gata = false;
   let trimis = false;
   const ceas = U.cronometruJoc(c, st.ramas, () => termina(true));
-  const ecran = h('div', { class: 'lume-ecran culori' },
+  const ecran = h('div', { class: `lume-ecran culori${pict ? ' pict' : ''}` },
     h('div', { class: 'lume-sus' },
       h('button', { class: 'lume-btn', title: 'Ieși din joc', onclick: () => termina(false) }, '←'),
       h('div', { class: 'lume-titlu' }, valEl, curatEl),
@@ -317,13 +324,13 @@ async function runda(c, st) {
   async function termina(dinTimp) {
     if (gata) return;
     gata = true;
-    const rez = joc?.rezultat() || { valuri: 0, curatate: 0, secunde: 0, lume: lume.id };
+    const rez = joc?.rezultat() || (pict ? { mod, eu: 0, kooli: 0, secunde: 0 } : { valuri: 0, curatate: 0, secunde: 0, lume: lume.id });
     joc?.setPauza(true);
     let r = null;
     if (!trimis) {
       trimis = true;
       try {
-        r = await U.api(`/copii/${c.id}/culori/runda`, rez);
+        r = await U.api(`/copii/${c.id}/culori/${pict ? 'picteaza' : 'runda'}`, rez);
       } catch {
         /* fără internet: arătăm ce s-a jucat */
       }
@@ -336,6 +343,25 @@ async function runda(c, st) {
       return U.gataPeAzi(c);
     }
     strat.classList.add('deschis');
+    if (pict) {
+      const eu = r?.eu ?? rez.eu;
+      const ko = r?.kooli ?? rez.kooli;
+      const complet = rez.secunde >= PICTEAZA_SEC - 2;
+      strat.replaceChildren(h('div', { class: 'lume-panou' },
+        h('div', { class: 'f-centru' }, imgEmotie(persK, eu > ko ? 'bravo' : 'salut', 110)),
+        h('h2', { class: 'f-centru' }, !complet ? 'Pauză de pictat' : eu > ko ? '🏆 Ai colorat mai mult decât Kooli!' : eu === ko ? '🤝 Egalitate!' : '🎨 Kooli a colorat mai mult de data asta'),
+        h('div', { class: 'cul-scor' },
+          h('div', { class: 'eu' }, h('b', {}, `${eu}%`), h('small', {}, c.first_name)),
+          h('div', { class: 'ko' }, h('b', {}, `${ko}%`), h('small', {}, 'Kooli'))),
+        h('p', { class: 'f-centru oras-stele' }, '⭐'.repeat(stele) + '☆'.repeat(3 - stele)),
+        r?.record_nou ? h('p', { class: 'f-centru cul-nou' }, '🏆 Record nou de pictat!') : null,
+        h('p', { class: 'f-centru cul-mic' }, 'Steluțele: ⭐ la un sfert din teren, ⭐⭐ când îl întreci pe Kooli, ⭐⭐⭐ când îl întreci cu mult.'),
+        h('div', { class: 'f-rand-btn' },
+          h('button', { class: 'btn-mare', onclick: () => (inchide(), st.ramas === 0 ? U.gataPeAzi(c) : runda(c, st, mod)) }, '🔁 Încă o dată'),
+          h('button', { class: 'f-btn alb', onclick: () => (inchide(), meniu(c, st)) }, '← Meniu'))));
+      if (eu > ko && complet) U.confetti?.();
+      return;
+    }
     strat.replaceChildren(h('div', { class: 'lume-panou' },
       h('div', { class: 'f-centru' }, imgEmotie(persK, stele ? 'bravo' : 'salut', 110)),
       h('h2', { class: 'f-centru' }, valuri >= VALURI ? `🌈 ${lume.curat}` : valuri ? `🌸 Ai curățat ${valuri} ${valuri === 1 ? 'val' : 'valuri'}!` : 'Pauză de joacă'),
@@ -392,6 +418,8 @@ async function runda(c, st) {
 
   joc = new M.Arena(scena, {
     lume: lume.id,
+    mod,
+    costum: st.costum,
     arma: st.arma,
     abilitate: st.abilitate,
     avatarSVG: st.eu?.emoji ? null : U.avatarSVG({ gender: st.eu?.gender, level: st.eu?.level, tinuta: st.eu?.tinuta }),
@@ -409,6 +437,11 @@ async function runda(c, st) {
     laLada: (gataLada) => lada(gataLada),
     laMurdar: (n) => picaturi(n, 5),
     laHud: (s) => {
+      if (s.mod === 'picteaza') {
+        valEl.textContent = `🎨 Tu ${s.eu}% · Kooli ${s.kooli}%`;
+        curatEl.textContent = `⏱ ${s.timp} s`;
+        return;
+      }
       valEl.textContent = s.val ? `🌊 Valul ${s.val}/${s.valuri} · încă ${s.ramase}` : `🌊 Valul 1/${s.valuri}`;
       picaturi(s.curat, s.curat_max);
     },

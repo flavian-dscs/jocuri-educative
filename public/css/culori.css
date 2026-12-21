@@ -148,3 +148,14 @@
 .cul-lada { max-width: 560px; }
 .cul-lada h2 { margin: 4px 0 10px; }
 .cul-nou { font-weight: 900; color: #7c3aed; margin: 4px 0; }
+
+/* ---------------------------------------------------------------- etapa 3: arena „Pictează cu Kooli” */
+.cul-joaca.pict { background: linear-gradient(135deg, #38bdf8, #22c55e 45%, #f97316); padding: 12px 18px; margin-top: 0; }
+.cul-joaca.pict b { font-size: 1.2rem; }
+.cul-joaca.pict .ic { font-size: 2.1rem; }
+.cul-scor { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0; text-align: center; }
+.cul-scor div { border-radius: 16px; padding: 10px; }
+.cul-scor b { display: block; font-size: 2rem; font-weight: 900; }
+.cul-scor small { font-weight: 800; }
+.cul-scor .eu { background: #e0f2fe; color: #0369a1; }
+.cul-scor .ko { background: #ffedd5; color: #c2410c; }

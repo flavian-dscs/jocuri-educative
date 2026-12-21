@@ -232,6 +232,9 @@ const JOCURI = [
   ['culori-lume', 'culori', '🏖️', 'Lume nouă', 'ai jucat în a doua lume a Bătăliei Culorilor', (id) => n("SELECT COUNT(*) AS n FROM culori_lumi WHERE student_id = ? AND lume != 'parc'", id), 1],
   ['culori-prieten', 'culori', '👑', 'Un șef prieten', 'ai spălat primul șef al unei lumi și v-ați împrietenit', (id) => n('SELECT COUNT(*) AS n FROM culori_lumi WHERE student_id = ? AND sef = 1', id), 1],
   ['culori-prieteni', 'culori', '🤝', 'Prietenul tuturor șefilor', 'te-ai împrietenit cu toți cei 4 șefi ai lumilor', (id) => n('SELECT COUNT(*) AS n FROM culori_lumi WHERE student_id = ? AND sef = 1', id), 4],
+  ['culori-pictor', 'culori', '🎨', 'Pictor mai iute ca Kooli', 'ai colorat mai mult decât Kooli în arena Pictează', (id) => n('SELECT pict_castig AS n FROM culori_stare WHERE student_id = ?', id), 1],
+  ['culori-costum', 'culori', '🦸', 'Costum nou', 'ți-ai luat primul costum în Bătălia Culorilor', (id) => n("SELECT COUNT(*) AS n FROM culori_obiecte WHERE student_id = ? AND obiect LIKE 'costum:%'", id), 1],
+  ['culori-echipa', 'culori', '👫', 'Echipa curățeniei', 'ai jucat Bătălia Culorilor împreună cu prietenii', (id) => n('SELECT impreuna AS n FROM culori_stare WHERE student_id = ?', id), 1],
   ['culori-luna', 'culori', '🌙', 'Curat și pe Lună', 'ai curățat toate valurile din Baza de pe Lună', (id) => n("SELECT val_max AS n FROM culori_lumi WHERE student_id = ? AND lume = 'luna'", id), 10],
   // 💡 „Știai că?”: abțibildurile sclipitoare (faptul zilei, la 7 zile; lecțiile curiozităților)
   ['stiai-7', 'stiai', '💡', 'O săptămână de curiozități', 'ai aflat 7 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 7],
