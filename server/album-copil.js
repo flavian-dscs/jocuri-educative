@@ -243,6 +243,18 @@ const JOCURI = [
   ['cartile-macao', 'cartile', '🎴', 'Macao!', 'ai câștigat o partidă de Macao', (id) => n("SELECT castigate AS n FROM cartile_stare WHERE student_id = ? AND joc = 'macao'", id), 1],
   ['cartile-septica', 'cartile', '7️⃣', 'Maestrul Șepticii', 'ai câștigat o partidă de Șeptică', (id) => n("SELECT castigate AS n FROM cartile_stare WHERE student_id = ? AND joc = 'septica'", id), 1],
   ['cartile-10', 'cartile', '🏆', '10 partide de cărți', 'ai terminat 10 partide de cărți', (id) => n('SELECT SUM(jucate) AS n FROM cartile_stare WHERE student_id = ?', id), 10],
+  // 🌱 Grădina mea
+  ['gradina-prima', 'gradina', '🌱', 'Prima recoltă', 'ai cules prima plantă din grădina ta', (id) => n('SELECT recolte AS n FROM gradina_stare WHERE student_id = ?', id), 1],
+  ['gradina-10', 'gradina', '🧺', 'Coșul plin', 'ai cules 10 plante din grădină', (id) => n('SELECT recolte AS n FROM gradina_stare WHERE student_id = ?', id), 10],
+  ['gradina-apa', 'gradina', '💧', 'Stropitoarea isteață', 'ai udat grădina cu 100 de răspunsuri bune', (id) => n('SELECT picaturi AS n FROM gradina_stare WHERE student_id = ?', id), 100],
+  ['gradina-parti', 'gradina', '🔎', 'Știu părțile plantei', 'ai spus corect de 10 ori ce parte a plantei folosim', (id) => n('SELECT parti AS n FROM gradina_stare WHERE student_id = ?', id), 10],
+  ['gradina-ierbar', 'gradina', '📗', 'Ierbarul meu', 'ai cules 12 plante diferite', (id) => n('SELECT COUNT(*) AS n FROM gradina_ierbar WHERE student_id = ?', id), 12],
+  ...['iarna', 'primavara', 'vara', 'toamna'].map((a) => {
+    const A = require('../public/js/gradina-date.mjs').ANOTIMPURI[a];
+    return [`gradina-${a}`, 'gradina', A.ic, `Grădinarul de ${a === 'iarna' ? 'iarnă' : a === 'primavara' ? 'primăvară' : a === 'vara' ? 'vară' : 'toamnă'}`, `ai cules planta lunii în toate cele 3 luni ale anotimpului: ${A.nume.toLowerCase()}`,
+      (id) => n(`SELECT COUNT(*) AS n FROM gradina_lunar WHERE student_id = ? AND luna IN (${A.luni.join(',')})`, id), 3];
+  }),
+  ['gradina-an', 'gradina', '📅', 'Grădinarul anului', 'ai cules planta lunii în toate cele 12 luni', (id) => n('SELECT COUNT(*) AS n FROM gradina_lunar WHERE student_id = ?', id), 12],
   // 💡 „Știai că?”: abțibildurile sclipitoare (faptul zilei, la 7 zile; lecțiile curiozităților)
   ['stiai-7', 'stiai', '💡', 'O săptămână de curiozități', 'ai aflat 7 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 7],
   ['stiai-14', 'stiai', '🔭', 'Două săptămâni de curiozități', 'ai aflat 14 „Știai că?” ale zilei', (id) => n('SELECT COUNT(*) AS n FROM stiai_zi WHERE student_id = ?', id), 14],
@@ -290,7 +302,7 @@ function verificaJocuri(studentId, grupuri = null) {
 const RUTE = {
   meserii: ['meserii'], traseu: ['traseu'], 'trasee-mele': ['traseu', 'trasee-mele'], lume: ['lume'], animale: ['animale'],
   magazin: ['magazin'], desene: ['desene'], duel: ['duel'], 'duel-live': ['duel'], recapitulare: ['recapitulare'],
-  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'], cartile: ['cartile'],
+  'stiai-azi': ['stiai'], lectie: ['stiai'], muzeu: ['muzeu'], oras: ['oras'], sah: ['sah'], culori: ['culori'], cartile: ['cartile'], gradina: ['gradina'],
 };
 const grupRuta = (cale) => RUTE[String(cale || '').split('/').filter(Boolean)[0]] || null;
 
