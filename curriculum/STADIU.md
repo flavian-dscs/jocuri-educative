@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**801 din 1308 lecții din programă au lecție animată publicată (61%).**
+**907 din 1308 lecții din programă au lecție animată publicată (69%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -16,16 +16,16 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Matematică |  |  |  | [43/43](#clasa-a-iii-a-matematica) | [46/46](#clasa-a-iv-a-matematica) | 89/89 |
 | Matematică și explorarea mediului | [44/44](#clasa-pregatitoare-matematica-si-explorarea-mediului) | [52/52](#clasa-i-matematica-si-explorarea-mediului) | [60/60](#clasa-a-ii-a-matematica-si-explorarea-mediului) |  |  | 156/156 |
 | Științe ale naturii |  |  |  | [21/21](#clasa-a-iii-a-stiinte-ale-naturii) | [24/24](#clasa-a-iv-a-stiinte-ale-naturii) | 45/45 |
-| Istorie |  |  |  |  | [10/27](#clasa-a-iv-a-istorie) | 10/27 |
-| Geografie |  |  |  |  | [1/26](#clasa-a-iv-a-geografie) | 1/26 |
-| Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [0/20](#clasa-a-iv-a-educatie-civica) | 16/36 |
+| Istorie |  |  |  |  | [27/27](#clasa-a-iv-a-istorie) | 27/27 |
+| Geografie |  |  |  |  | [26/26](#clasa-a-iv-a-geografie) | 26/26 |
+| Educație civică |  |  |  | [16/16](#clasa-a-iii-a-educatie-civica) | [20/20](#clasa-a-iv-a-educatie-civica) | 36/36 |
 | Dezvoltare personală | [16/16](#clasa-pregatitoare-dezvoltare-personala) | [8/8](#clasa-i-dezvoltare-personala) | [8/8](#clasa-a-ii-a-dezvoltare-personala) |  |  | 32/32 |
 | Comunicare în limba modernă 1 | [8/8](#clasa-pregatitoare-comunicare-in-limba-moderna-1) | [8/8](#clasa-i-comunicare-in-limba-moderna-1) | [8/8](#clasa-a-ii-a-comunicare-in-limba-moderna-1) |  |  | 24/24 |
-| Limba modernă |  |  |  | [14/14](#clasa-a-iii-a-limba-moderna) | [0/16](#clasa-a-iv-a-limba-moderna) | 14/30 |
-| Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [15/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [17/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [0/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 56/64 |
-| Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [16/16](#clasa-i-muzica-si-miscare) | [16/16](#clasa-a-ii-a-muzica-si-miscare) | [10/10](#clasa-a-iii-a-muzica-si-miscare) | [0/11](#clasa-a-iv-a-muzica-si-miscare) | 58/69 |
+| Limba modernă |  |  |  | [14/14](#clasa-a-iii-a-limba-moderna) | [16/16](#clasa-a-iv-a-limba-moderna) | 30/30 |
+| Arte vizuale și abilități practice | [16/16](#clasa-pregatitoare-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-i-arte-vizuale-si-abilitati-practice) | [15/15](#clasa-a-ii-a-arte-vizuale-si-abilitati-practice) | [17/17](#clasa-a-iii-a-arte-vizuale-si-abilitati-practice) | [8/8](#clasa-a-iv-a-arte-vizuale-si-abilitati-practice) | 64/64 |
+| Muzică și mișcare | [16/16](#clasa-pregatitoare-muzica-si-miscare) | [16/16](#clasa-i-muzica-si-miscare) | [16/16](#clasa-a-ii-a-muzica-si-miscare) | [10/10](#clasa-a-iii-a-muzica-si-miscare) | [11/11](#clasa-a-iv-a-muzica-si-miscare) | 69/69 |
 | Educație fizică | [15/15](#clasa-pregatitoare-educatie-fizica) | [16/16](#clasa-i-educatie-fizica) | [15/15](#clasa-a-ii-a-educatie-fizica) | [27/27](#clasa-a-iii-a-educatie-fizica) | [0/29](#clasa-a-iv-a-educatie-fizica) | 73/102 |
-| Joc și mișcare |  |  |  | [9/9](#clasa-a-iii-a-joc-si-miscare) | [0/9](#clasa-a-iv-a-joc-si-miscare) | 9/18 |
+| Joc și mișcare |  |  |  | [9/9](#clasa-a-iii-a-joc-si-miscare) | [9/9](#clasa-a-iv-a-joc-si-miscare) | 18/18 |
 
 ## Rezumat — opționale
 
@@ -1586,7 +1586,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Istorie
 
-10/27 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
+27/27 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ISTORIE%20IV%202014.pdf)
 
 **Noțiuni introductive**
 
@@ -1604,7 +1604,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Popoare și călători**
 
 - [x] Popoare de ieri și de astăzi: unde trăiesc, ocupații, tradiții, sărbători <sub>`4-istorie-popoare`</sub> → 🎬 `cl4-popoare` 🚀
-- [ ] Cunoașterea lumii prin călători: Marco Polo, Columb, Magellan și călători români <sub>`4-istorie-calatori`</sub>
+- [x] Cunoașterea lumii prin călători: Marco Polo, Columb, Magellan și călători români <sub>`4-istorie-calatori`</sub> → 🎬 `cl4-istorie-calatori` 🚀
 
 **Antichitatea**
 
@@ -1613,210 +1613,210 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Evul Mediu**
 
-- [ ] Figuri legendare: Gelu, Dragoș, Basarab <sub>`4-istorie-gelu-dragos-basarab`</sub>
-- [ ] Mircea cel Bătrân și Iancu de Hunedoara <sub>`4-istorie-mircea-iancu`</sub>
-- [ ] Vlad Țepeș și Ștefan cel Mare <sub>`4-istorie-vlad-stefan`</sub>
-- [ ] Mihai Viteazul <sub>`4-istorie-mihai-viteazul`</sub>
-- [ ] Transilvania – spațiu multietnic. Satul și orașul în Transilvania medievală <sub>`4-istorie-transilvania-medievala`</sub>
-- [ ] Istorici și cronicari despre personalități ale minorităților <sub>`4-istorie-cronicari-minoritati`</sub>
+- [x] Figuri legendare: Gelu, Dragoș, Basarab <sub>`4-istorie-gelu-dragos-basarab`</sub> → 🎬 `cl4-istorie-gelu-dragos-basarab` 🚀
+- [x] Mircea cel Bătrân și Iancu de Hunedoara <sub>`4-istorie-mircea-iancu`</sub> → 🎬 `cl4-istorie-mircea-iancu` 🚀
+- [x] Vlad Țepeș și Ștefan cel Mare <sub>`4-istorie-vlad-stefan`</sub> → 🎬 `cl4-istorie-vlad-stefan` 🚀
+- [x] Mihai Viteazul <sub>`4-istorie-mihai-viteazul`</sub> → 🎬 `cl4-istorie-mihai-viteazul` 🚀
+- [x] Transilvania – spațiu multietnic. Satul și orașul în Transilvania medievală <sub>`4-istorie-transilvania-medievala`</sub> → 🎬 `cl4-istorie-transilvania-medievala` 🚀
+- [x] Istorici și cronicari despre personalități ale minorităților <sub>`4-istorie-cronicari-minoritati`</sub> → 🎬 `cl4-istorie-cronicari-minoritati` 🚀
 
 **Epoca modernă**
 
-- [ ] Alexandru Ioan Cuza și Unirea <sub>`4-istorie-cuza-unirea`</sub>
-- [ ] Carol I și independența. Carol Davila <sub>`4-istorie-carol-independenta-davila`</sub>
-- [ ] Eroi ai Primului Război Mondial <sub>`4-istorie-eroi-primul-razboi`</sub>
-- [ ] Ferdinand și Marea Unire <sub>`4-istorie-ferdinand-marea-unire`</sub>
-- [ ] România la cumpăna dintre milenii <sub>`4-istorie-cumpana-mileniilor`</sub>
+- [x] Alexandru Ioan Cuza și Unirea <sub>`4-istorie-cuza-unirea`</sub> → 🎬 `cl4-istorie-cuza-unirea` 🚀
+- [x] Carol I și independența. Carol Davila <sub>`4-istorie-carol-independenta-davila`</sub> → 🎬 `cl4-istorie-carol-independenta-davila` 🚀
+- [x] Eroi ai Primului Război Mondial <sub>`4-istorie-eroi-primul-razboi`</sub> → 🎬 `cl4-istorie-eroi-primul-razboi` 🚀
+- [x] Ferdinand și Marea Unire <sub>`4-istorie-ferdinand-marea-unire`</sub> → 🎬 `cl4-istorie-ferdinand-marea-unire` 🚀
+- [x] România la cumpăna dintre milenii <sub>`4-istorie-cumpana-mileniilor`</sub> → 🎬 `cl4-istorie-cumpana-mileniilor` 🚀
 
 **Cultură și patrimoniu**
 
-- [ ] Locuri istorice din comunitate: mănăstiri, străzi și case istorice, monumente <sub>`4-istorie-locuri-istorice-comunitate`</sub>
-- [ ] Așezări și construcții dacice, grecești și romane. Orașele grecești de la Marea Neagră <sub>`4-istorie-asezari-dacice-grecesti-romane`</sub>
-- [ ] Castele și cetăți martore ale evenimentelor istorice <sub>`4-istorie-castele-cetati`</sub>
-- [ ] Construcții religioase și ctitorii lor <sub>`4-istorie-ctitorii`</sub>
-- [ ] Monumente și locuri din România în patrimoniul UNESCO <sub>`4-istorie-unesco`</sub>
+- [x] Locuri istorice din comunitate: mănăstiri, străzi și case istorice, monumente <sub>`4-istorie-locuri-istorice-comunitate`</sub> → 🎬 `cl4-istorie-locuri-istorice-comunitate` 🚀
+- [x] Așezări și construcții dacice, grecești și romane. Orașele grecești de la Marea Neagră <sub>`4-istorie-asezari-dacice-grecesti-romane`</sub> → 🎬 `cl4-istorie-asezari-dacice-grecesti-romane` 🚀
+- [x] Castele și cetăți martore ale evenimentelor istorice <sub>`4-istorie-castele-cetati`</sub> → 🎬 `cl4-istorie-castele-cetati` 🚀
+- [x] Construcții religioase și ctitorii lor <sub>`4-istorie-ctitorii`</sub> → 🎬 `cl4-istorie-ctitorii` 🚀
+- [x] Monumente și locuri din România în patrimoniul UNESCO <sub>`4-istorie-unesco`</sub> → 🎬 `cl4-istorie-unesco` 🚀
 
 ### Clasa a IV-a · Geografie
 
-1/26 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/GEOGRAFIE%20IV%202014.pdf)
+26/26 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/GEOGRAFIE%20IV%202014.pdf)
 
 **Orizontul apropiat**
 
-- [ ] Clasa, școala, cartierul, localitatea. Orientarea și distanțele în jurul nostru <sub>`4-geografie-orizontul-apropiat`</sub>
-- [ ] Planul clasei, al locuinței, al școlii, al cartierului și al localității <sub>`4-geografie-planul`</sub>
+- [x] Clasa, școala, cartierul, localitatea. Orientarea și distanțele în jurul nostru <sub>`4-geografie-orizontul-apropiat`</sub> → 🎬 `cl4-geografie-orizontul-apropiat` 🚀
+- [x] Planul clasei, al locuinței, al școlii, al cartierului și al localității <sub>`4-geografie-planul`</sub> → 🎬 `cl4-geografie-planul` 🚀
 
 **Orizontul local**
 
 - [x] Orizontul, linia orizontului și punctele cardinale <sub>`4-geografie-orizontul-punctele-cardinale`</sub> → 🎬 `geografie-orientare`
-- [ ] Hărți ale orizontului local: semne convenționale și scara <sub>`4-geografie-harta-semne-conventionale`</sub>
-- [ ] Orizontul local: relief, ape, vegetație <sub>`4-geografie-relief-ape-vegetatie-local`</sub>
-- [ ] Orizontul local: populație, așezări, activități ale oamenilor <sub>`4-geografie-populatie-asezari-local`</sub>
-- [ ] Modificări observabile și repere de timp: ora, ziua, săptămâna, anul, calendarul <sub>`4-geografie-repere-de-timp`</sub>
-- [ ] De la localitatea natală la regiune și țară <sub>`4-geografie-de-la-orizont-la-tara`</sub>
+- [x] Hărți ale orizontului local: semne convenționale și scara <sub>`4-geografie-harta-semne-conventionale`</sub> → 🎬 `cl4-geografie-harta-semne-conventionale` 🚀
+- [x] Orizontul local: relief, ape, vegetație <sub>`4-geografie-relief-ape-vegetatie-local`</sub> → 🎬 `cl4-geografie-relief-ape-vegetatie-local` 🚀
+- [x] Orizontul local: populație, așezări, activități ale oamenilor <sub>`4-geografie-populatie-asezari-local`</sub> → 🎬 `cl4-geografie-populatie-asezari-local` 🚀
+- [x] Modificări observabile și repere de timp: ora, ziua, săptămâna, anul, calendarul <sub>`4-geografie-repere-de-timp`</sub> → 🎬 `cl4-geografie-repere-de-timp` 🚀
+- [x] De la localitatea natală la regiune și țară <sub>`4-geografie-de-la-orizont-la-tara`</sub> → 🎬 `cl4-geografie-de-la-orizont-la-tara` 🚀
 
 **Geografia generală a României**
 
-- [ ] România: limite și vecini <sub>`4-geografie-limite-vecini`</sub>
-- [ ] Relieful României: caracteristici generale și trepte de relief <sub>`4-geografie-relieful`</sub>
-- [ ] Clima și apele României <sub>`4-geografie-clima-ape`</sub>
-- [ ] Vegetația, animalele și solurile României <sub>`4-geografie-vegetatie-animale-soluri`</sub>
-- [ ] Locuitorii și așezările omenești ale României <sub>`4-geografie-locuitori-asezari`</sub>
-- [ ] Resurse și activități industriale <sub>`4-geografie-resurse-industrie`</sub>
-- [ ] Principalele produse agricole. Căi de comunicație <sub>`4-geografie-agricultura-cai-comunicatie`</sub>
+- [x] România: limite și vecini <sub>`4-geografie-limite-vecini`</sub> → 🎬 `cl4-geografie-limite-vecini` 🚀
+- [x] Relieful României: caracteristici generale și trepte de relief <sub>`4-geografie-relieful`</sub> → 🎬 `cl4-geografie-relieful` 🚀
+- [x] Clima și apele României <sub>`4-geografie-clima-ape`</sub> → 🎬 `cl4-geografie-clima-ape` 🚀
+- [x] Vegetația, animalele și solurile României <sub>`4-geografie-vegetatie-animale-soluri`</sub> → 🎬 `cl4-geografie-vegetatie-animale-soluri` 🚀
+- [x] Locuitorii și așezările omenești ale României <sub>`4-geografie-locuitori-asezari`</sub> → 🎬 `cl4-geografie-locuitori-asezari` 🚀
+- [x] Resurse și activități industriale <sub>`4-geografie-resurse-industrie`</sub> → 🎬 `cl4-geografie-resurse-industrie` 🚀
+- [x] Principalele produse agricole. Căi de comunicație <sub>`4-geografie-agricultura-cai-comunicatie`</sub> → 🎬 `cl4-geografie-agricultura-cai-comunicatie` 🚀
 
 **Marile unități geografice ale României**
 
-- [ ] Carpații <sub>`4-geografie-carpatii`</sub>
-- [ ] Dealurile și podișurile <sub>`4-geografie-dealuri-podisuri`</sub>
-- [ ] Câmpiile și Delta Dunării <sub>`4-geografie-campii-delta`</sub>
-- [ ] Regiunea în care trăiesc: poziție, limite, natură, resurse, activități <sub>`4-geografie-regiunea-mea`</sub>
+- [x] Carpații <sub>`4-geografie-carpatii`</sub> → 🎬 `cl4-geografie-carpatii` 🚀
+- [x] Dealurile și podișurile <sub>`4-geografie-dealuri-podisuri`</sub> → 🎬 `cl4-geografie-dealuri-podisuri` 🚀
+- [x] Câmpiile și Delta Dunării <sub>`4-geografie-campii-delta`</sub> → 🎬 `cl4-geografie-campii-delta` 🚀
+- [x] Regiunea în care trăiesc: poziție, limite, natură, resurse, activități <sub>`4-geografie-regiunea-mea`</sub> → 🎬 `cl4-geografie-regiunea-mea` 🚀
 
 **Organizarea administrativă a României**
 
-- [ ] Organizarea administrativă: județele. Județul și localitatea mea <sub>`4-geografie-judete-judetul-meu`</sub>
-- [ ] Orașul București – capitala României <sub>`4-geografie-bucuresti`</sub>
+- [x] Organizarea administrativă: județele. Județul și localitatea mea <sub>`4-geografie-judete-judetul-meu`</sub> → 🎬 `cl4-geografie-judete-judetul-meu` 🚀
+- [x] Orașul București – capitala României <sub>`4-geografie-bucuresti`</sub> → 🎬 `cl4-geografie-bucuresti` 🚀
 
 **România în Europa**
 
-- [ ] Poziția României în Europa. Țările vecine și capitalele lor <sub>`4-geografie-romania-in-europa`</sub>
-- [ ] Europa – un continent al planetei. Ce au în comun Europa și România <sub>`4-geografie-europa`</sub>
-- [ ] Uniunea Europeană <sub>`4-geografie-uniunea-europeana`</sub>
+- [x] Poziția României în Europa. Țările vecine și capitalele lor <sub>`4-geografie-romania-in-europa`</sub> → 🎬 `cl4-geografie-romania-in-europa` 🚀
+- [x] Europa – un continent al planetei. Ce au în comun Europa și România <sub>`4-geografie-europa`</sub> → 🎬 `cl4-geografie-europa` 🚀
+- [x] Uniunea Europeană <sub>`4-geografie-uniunea-europeana`</sub> → 🎬 `cl4-geografie-uniunea-europeana` 🚀
 
 **Terra – planeta noastră**
 
-- [ ] Terra: formă, mărime, mișcări. O planetă a Sistemului Solar <sub>`4-geografie-terra`</sub>
-- [ ] Continente și oceane. Planiglobul – imaginea Terrei <sub>`4-geografie-continente-oceane-planiglob`</sub>
+- [x] Terra: formă, mărime, mișcări. O planetă a Sistemului Solar <sub>`4-geografie-terra`</sub> → 🎬 `cl4-geografie-terra` 🚀
+- [x] Continente și oceane. Planiglobul – imaginea Terrei <sub>`4-geografie-continente-oceane-planiglob`</sub> → 🎬 `cl4-geografie-continente-oceane-planiglob` 🚀
 
 ### Clasa a IV-a · Educație civică
 
-0/20 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf)
+20/20 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/EDUCATIE%20CIVICA%20III%20IV%202014.pdf)
 
 **Apartenența locală**
 
-- [ ] Localitatea și domiciliul meu <sub>`4-civica-localitatea-domiciliul`</sub>
-- [ ] Tradiții locale <sub>`4-civica-traditii-locale`</sub>
+- [x] Localitatea și domiciliul meu <sub>`4-civica-localitatea-domiciliul`</sub> → 🎬 `cl4-civica-localitatea-domiciliul` 🚀
+- [x] Tradiții locale <sub>`4-civica-traditii-locale`</sub> → 🎬 `cl4-civica-traditii-locale` 🚀
 
 **Apartenența națională**
 
-- [ ] Țara natală (și țara în care locuim) <sub>`4-civica-tara-natala`</sub>
-- [ ] Însemnele țării: drapelul, imnul, stema, ziua națională <sub>`4-civica-insemnele-tarii`</sub>
-- [ ] Dragostea față de țară <sub>`4-civica-dragostea-de-tara`</sub>
+- [x] Țara natală (și țara în care locuim) <sub>`4-civica-tara-natala`</sub> → 🎬 `cl4-civica-tara-natala` 🚀
+- [x] Însemnele țării: drapelul, imnul, stema, ziua națională <sub>`4-civica-insemnele-tarii`</sub> → 🎬 `cl4-civica-insemnele-tarii` 🚀
+- [x] Dragostea față de țară <sub>`4-civica-dragostea-de-tara`</sub> → 🎬 `cl4-civica-dragostea-de-tara` 🚀
 
 **Apartenența europeană**
 
-- [ ] România, membră a Uniunii Europene <sub>`4-civica-romania-in-ue`</sub>
-- [ ] Însemnele Uniunii Europene: drapelul, imnul european, Ziua Europei <sub>`4-civica-insemnele-ue`</sub>
+- [x] România, membră a Uniunii Europene <sub>`4-civica-romania-in-ue`</sub> → 🎬 `cl4-civica-romania-in-ue` 🚀
+- [x] Însemnele Uniunii Europene: drapelul, imnul european, Ziua Europei <sub>`4-civica-insemnele-ue`</sub> → 🎬 `cl4-civica-insemnele-ue` 🚀
 
 **Valori morale**
 
-- [ ] Binele și răul <sub>`4-civica-bine-rau`</sub>
-- [ ] Altruismul și egoismul <sub>`4-civica-altruism-egoism`</sub>
-- [ ] Cinstea și necinstea <sub>`4-civica-cinste`</sub>
-- [ ] Respectul și lipsa de respect <sub>`4-civica-respect`</sub>
-- [ ] Responsabilitatea <sub>`4-civica-responsabilitate`</sub>
-- [ ] Solidaritatea <sub>`4-civica-solidaritate`</sub>
+- [x] Binele și răul <sub>`4-civica-bine-rau`</sub> → 🎬 `cl4-civica-bine-rau` 🚀
+- [x] Altruismul și egoismul <sub>`4-civica-altruism-egoism`</sub> → 🎬 `cl4-civica-altruism-egoism` 🚀
+- [x] Cinstea și necinstea <sub>`4-civica-cinste`</sub> → 🎬 `cl4-civica-cinste` 🚀
+- [x] Respectul și lipsa de respect <sub>`4-civica-respect`</sub> → 🎬 `cl4-civica-respect` 🚀
+- [x] Responsabilitatea <sub>`4-civica-responsabilitate`</sub> → 🎬 `cl4-civica-responsabilitate` 🚀
+- [x] Solidaritatea <sub>`4-civica-solidaritate`</sub> → 🎬 `cl4-civica-solidaritate` 🚀
 
 **Norme morale**
 
-- [ ] Normele morale: exemple și rolul lor <sub>`4-civica-norme-morale`</sub>
+- [x] Normele morale: exemple și rolul lor <sub>`4-civica-norme-morale`</sub> → 🎬 `cl4-civica-norme-morale` 🚀
 
 **Comportamente moral-civice**
 
-- [ ] Cum ne comportăm în familie și la școală <sub>`4-civica-comportament-familie-scoala`</sub>
-- [ ] Cum ne comportăm cu prietenii și în locuri publice <sub>`4-civica-comportament-prieteni-locuri-publice`</sub>
-- [ ] Comportamente prosociale: ajutorare, cooperare, competiție, toleranță, sprijin, voluntariat <sub>`4-civica-comportamente-prosociale`</sub>
-- [ ] Comportamente antisociale (conflicte, agresivitate) și schimbarea comportamentelor <sub>`4-civica-comportamente-antisociale-schimbare`</sub>
+- [x] Cum ne comportăm în familie și la școală <sub>`4-civica-comportament-familie-scoala`</sub> → 🎬 `cl4-civica-comportament-familie-scoala` 🚀
+- [x] Cum ne comportăm cu prietenii și în locuri publice <sub>`4-civica-comportament-prieteni-locuri-publice`</sub> → 🎬 `cl4-civica-comportament-prieteni-locuri-publice` 🚀
+- [x] Comportamente prosociale: ajutorare, cooperare, competiție, toleranță, sprijin, voluntariat <sub>`4-civica-comportamente-prosociale`</sub> → 🎬 `cl4-civica-comportamente-prosociale` 🚀
+- [x] Comportamente antisociale (conflicte, agresivitate) și schimbarea comportamentelor <sub>`4-civica-comportamente-antisociale-schimbare`</sub> → 🎬 `cl4-civica-comportamente-antisociale-schimbare` 🚀
 
 **Drepturile universale ale copilului**
 
-- [ ] Drepturile universale ale copilului și responsabilitățile mele <sub>`4-civica-drepturile-copilului`</sub>
-- [ ] Când sunt respectate și când sunt încălcate drepturile copilului. Consiliul copiilor <sub>`4-civica-respectarea-drepturilor`</sub>
+- [x] Drepturile universale ale copilului și responsabilitățile mele <sub>`4-civica-drepturile-copilului`</sub> → 🎬 `cl4-civica-drepturile-copilului` 🚀
+- [x] Când sunt respectate și când sunt încălcate drepturile copilului. Consiliul copiilor <sub>`4-civica-respectarea-drepturilor`</sub> → 🎬 `cl4-civica-respectarea-drepturilor` 🚀
 
 ### Clasa a IV-a · Limba modernă
 
-0/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://media.hotnews.ro/assets/document/2015/01/15/19107164-0.pdf)
+16/16 gata · 2 ore/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://media.hotnews.ro/assets/document/2015/01/15/19107164-0.pdf)
 
 **Casa și familia**
 
-- [ ] Casa mea: camerele <sub>`4-limba-moderna-casa-mea`</sub>
-- [ ] Descriem camera mea: obiecte, culori, unde se află <sub>`4-limba-moderna-camera-mea`</sub>
-- [ ] Unde locuiești? Adresa <sub>`4-limba-moderna-adresa`</sub>
-- [ ] Familia și ocupațiile: ce lucrează părinții <sub>`4-limba-moderna-familia-ocupatii`</sub>
-- [ ] Feluri de mâncare și obiceiuri în familie <sub>`4-limba-moderna-mancare-obiceiuri`</sub>
+- [x] Casa mea: camerele <sub>`4-limba-moderna-casa-mea`</sub> → 🎬 `cl4-engleza-casa-mea` 🚀
+- [x] Descriem camera mea: obiecte, culori, unde se află <sub>`4-limba-moderna-camera-mea`</sub> → 🎬 `cl4-engleza-camera-mea` 🚀
+- [x] Unde locuiești? Adresa <sub>`4-limba-moderna-adresa`</sub> → 🎬 `cl4-engleza-adresa` 🚀
+- [x] Familia și ocupațiile: ce lucrează părinții <sub>`4-limba-moderna-familia-ocupatii`</sub> → 🎬 `cl4-engleza-familia-ocupatii` 🚀
+- [x] Feluri de mâncare și obiceiuri în familie <sub>`4-limba-moderna-mancare-obiceiuri`</sub> → 🎬 `cl4-engleza-mancare-obiceiuri` 🚀
 
 **Timpul: zile, anotimpuri, vremea, programul zilei**
 
-- [ ] Zilele săptămânii, lunile și anotimpurile <sub>`4-limba-moderna-zile-luni-anotimpuri`</sub>
-- [ ] Cum e vremea? <sub>`4-limba-moderna-vremea`</sub>
-- [ ] Momentele zilei și programul meu zilnic <sub>`4-limba-moderna-programul-zilnic`</sub>
-- [ ] Pasiunile mele și ce fac în weekend <sub>`4-limba-moderna-pasiuni-weekend`</sub>
-- [ ] Vacanța: unde mergem și ce facem <sub>`4-limba-moderna-vacanta`</sub>
+- [x] Zilele săptămânii, lunile și anotimpurile <sub>`4-limba-moderna-zile-luni-anotimpuri`</sub> → 🎬 `cl4-engleza-zile-luni-anotimpuri` 🚀
+- [x] Cum e vremea? <sub>`4-limba-moderna-vremea`</sub> → 🎬 `cl4-engleza-vremea` 🚀
+- [x] Momentele zilei și programul meu zilnic <sub>`4-limba-moderna-programul-zilnic`</sub> → 🎬 `cl4-engleza-programul-zilnic` 🚀
+- [x] Pasiunile mele și ce fac în weekend <sub>`4-limba-moderna-pasiuni-weekend`</sub> → 🎬 `cl4-engleza-pasiuni-weekend` 🚀
+- [x] Vacanța: unde mergem și ce facem <sub>`4-limba-moderna-vacanta`</sub> → 🎬 `cl4-engleza-vacanta` 🚀
 
 **Comunitatea: orașul și satul**
 
-- [ ] Orașul și satul meu: clădiri și locuri <sub>`4-limba-moderna-orasul-satul`</sub>
-- [ ] Cum ajung la...? Indicații de orientare și harta comorii <sub>`4-limba-moderna-indicatii-de-orientare`</sub>
-- [ ] Afișul și biletul: unde și când are loc evenimentul <sub>`4-limba-moderna-afisul-biletul`</sub>
+- [x] Orașul și satul meu: clădiri și locuri <sub>`4-limba-moderna-orasul-satul`</sub> → 🎬 `cl4-engleza-orasul-satul` 🚀
+- [x] Cum ajung la...? Indicații de orientare și harta comorii <sub>`4-limba-moderna-indicatii-de-orientare`</sub> → 🎬 `cl4-engleza-indicatii-de-orientare` 🚀
+- [x] Afișul și biletul: unde și când are loc evenimentul <sub>`4-limba-moderna-afisul-biletul`</sub> → 🎬 `cl4-engleza-afisul-biletul` 🚀
 
 **Despre mine și despre alții**
 
-- [ ] Personajele unei povești ilustrate <sub>`4-limba-moderna-povestea-ilustrata`</sub>
-- [ ] Completăm un formular: nume, prenume, data nașterii, adresă <sub>`4-limba-moderna-formularul`</sub>
-- [ ] Un mesaj despre mine: autoportret pentru un prieten nou <sub>`4-limba-moderna-mesaj-despre-mine`</sub>
+- [x] Personajele unei povești ilustrate <sub>`4-limba-moderna-povestea-ilustrata`</sub> → 🎬 `cl4-engleza-povestea-ilustrata` 🚀
+- [x] Completăm un formular: nume, prenume, data nașterii, adresă <sub>`4-limba-moderna-formularul`</sub> → 🎬 `cl4-engleza-formularul` 🚀
+- [x] Un mesaj despre mine: autoportret pentru un prieten nou <sub>`4-limba-moderna-mesaj-despre-mine`</sub> → 🎬 `cl4-engleza-mesaj-despre-mine` 🚀
 
 ### Clasa a IV-a · Arte vizuale și abilități practice
 
-0/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf)
+8/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf)
 
 **Limbajul vizual în jurul nostru**
 
-- [ ] Portretul: același subiect, tehnici diferite <sub>`4-arte-portretul`</sub>
-- [ ] Formele clădirilor: arhitectura satului și a orașului <sub>`4-arte-cladiri-forme`</sub>
-- [ ] Elemente decorative în creațiile populare <sub>`4-arte-motive-populare`</sub>
+- [x] Portretul: același subiect, tehnici diferite <sub>`4-arte-portretul`</sub> → 🎬 `cl4-arte-portretul` 🚀
+- [x] Formele clădirilor: arhitectura satului și a orașului <sub>`4-arte-cladiri-forme`</sub> → 🎬 `cl4-arte-cladiri-forme` 🚀
+- [x] Elemente decorative în creațiile populare <sub>`4-arte-motive-populare`</sub> → 🎬 `cl4-arte-motive-populare` 🚀
 
 **Desen și pictură**
 
-- [ ] Punctul, linia și valoarea în desen <sub>`4-arte-punct-linie-valoare`</sub>
-- [ ] Compoziția și dominanta cromatică: zi însorită, zi ploioasă <sub>`4-arte-dominanta-cromatica`</sub>
-- [ ] Tehnici mixte și pictura pe textil <sub>`4-arte-tehnici-mixte-textil`</sub>
+- [x] Punctul, linia și valoarea în desen <sub>`4-arte-punct-linie-valoare`</sub> → 🎬 `cl4-arte-punct-linie-valoare` 🚀
+- [x] Compoziția și dominanta cromatică: zi însorită, zi ploioasă <sub>`4-arte-dominanta-cromatica`</sub> → 🎬 `cl4-arte-dominanta-cromatica` 🚀
+- [x] Tehnici mixte și pictura pe textil <sub>`4-arte-tehnici-mixte-textil`</sub> → 🎬 `cl4-arte-tehnici-mixte-textil` 🚀
 
 **Modelaj, machete și modele**
 
-- [ ] Kirigami, machete și măști pentru scenete <sub>`4-arte-kirigami-machete-masti`</sub>
+- [x] Kirigami, machete și măști pentru scenete <sub>`4-arte-kirigami-machete-masti`</sub> → 🎬 `cl4-arte-kirigami-machete-masti` 🚀
 
 **Foto**
 
-- [ ] Fotografia ca limbaj: unghiuri diferite, aceeași poveste <sub>`4-arte-fotografia-ca-limbaj`</sub>
+- [x] Fotografia ca limbaj: unghiuri diferite, aceeași poveste <sub>`4-arte-fotografia-ca-limbaj`</sub> → 🎬 `cl4-arte-fotografia-ca-limbaj` 🚀
 
 ### Clasa a IV-a · Muzică și mișcare
 
-0/11 gata · 1 oră/săptămână · [Anexa la OMEN nr. 5003/02.12.2014 (copie a variantei publicate în octombrie 2014)](https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf)
+11/11 gata · 1 oră/săptămână · [Anexa la OMEN nr. 5003/02.12.2014 (copie a variantei publicate în octombrie 2014)](https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf)
 
 **Notația înălțimilor**
 
-- [ ] Notele de la sol (octava mică) la sol2 <sub>`4-muzica-note-sol-sol2`</sub>
-- [ ] Alterațiile: diezul, bemolul, becarul <sub>`4-muzica-alteratii`</sub>
+- [x] Notele de la sol (octava mică) la sol2 <sub>`4-muzica-note-sol-sol2`</sub> → 🎬 `cl4-muzica-note-sol-sol2` 🚀
+- [x] Alterațiile: diezul, bemolul, becarul <sub>`4-muzica-alteratii`</sub> → 🎬 `cl4-muzica-alteratii` 🚀
 
 **Notația duratelor și măsura**
 
-- [ ] Duratele notelor și ale pauzelor <sub>`4-muzica-durate-note-pauze`</sub>
-- [ ] Măsurile de 2, 3 și 4 timpi <sub>`4-muzica-masura`</sub>
-- [ ] Citim și scriem o melodie cunoscută <sub>`4-muzica-citim-scriem-melodia`</sub>
+- [x] Duratele notelor și ale pauzelor <sub>`4-muzica-durate-note-pauze`</sub> → 🎬 `cl4-muzica-durate-note-pauze` 🚀
+- [x] Măsurile de 2, 3 și 4 timpi <sub>`4-muzica-masura`</sub> → 🎬 `cl4-muzica-masura` 🚀
+- [x] Citim și scriem o melodie cunoscută <sub>`4-muzica-citim-scriem-melodia`</sub> → 🎬 `cl4-muzica-citim-scriem-melodia` 🚀
 
 **Forma cântecului**
 
-- [ ] Strofa, refrenul, repetiția și semnul de repetiție <sub>`4-muzica-strofa-refren-repetitie`</sub>
+- [x] Strofa, refrenul, repetiția și semnul de repetiție <sub>`4-muzica-strofa-refren-repetitie`</sub> → 🎬 `cl4-muzica-strofa-refren-repetitie` 🚀
 
 **Voci, instrumente și interpretare**
 
-- [ ] Vocile oamenilor și instrumentele muzicale <sub>`4-muzica-voci-instrumente`</sub>
-- [ ] Cântăm expresiv: nuanțe, tempo, gesturi <sub>`4-muzica-cantam-expresiv`</sub>
+- [x] Vocile oamenilor și instrumentele muzicale <sub>`4-muzica-voci-instrumente`</sub> → 🎬 `cl4-muzica-voci-instrumente` 🚀
+- [x] Cântăm expresiv: nuanțe, tempo, gesturi <sub>`4-muzica-cantam-expresiv`</sub> → 🎬 `cl4-muzica-cantam-expresiv` 🚀
 
 **Ascultăm și dansăm**
 
-- [ ] Dansuri populare, de societate și moderne <sub>`4-muzica-dansuri`</sub>
-- [ ] Muzica povestește: Carnavalul animalelor și baletul <sub>`4-muzica-muzica-si-miscarea`</sub>
-- [ ] Inventăm mici melodii <sub>`4-muzica-improvizam-melodii`</sub>
+- [x] Dansuri populare, de societate și moderne <sub>`4-muzica-dansuri`</sub> → 🎬 `cl4-muzica-dansuri` 🚀
+- [x] Muzica povestește: Carnavalul animalelor și baletul <sub>`4-muzica-muzica-si-miscarea`</sub> → 🎬 `cl4-muzica-muzica-si-miscarea` 🚀
+- [x] Inventăm mici melodii <sub>`4-muzica-improvizam-melodii`</sub> → 🎬 `cl4-muzica-improvizam-melodii` 🚀
 
 ### Clasa a IV-a · Educație fizică
 
@@ -1880,25 +1880,25 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Joc și mișcare
 
-0/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/JOC%20SI%20MISCARE%20III%20IV%202014.pdf)
+9/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEN nr. 5003/02.12.2014](https://www.edums.ro/invprimar/JOC%20SI%20MISCARE%20III%20IV%202014.pdf)
 
 **Jocuri cu deprinderi motrice**
 
-- [ ] Ștafete cu mers și alergare, cu schimbări de direcție (Naveta spațială, Figurile geometrice, Calculatoarele) <sub>`4-joc-miscare-mers-alergare-directie`</sub>
-- [ ] Sărituri în lungime, înălțime și adâncime (Șotronul, Elasticul, Cercurile zburătoare) <sub>`4-joc-miscare-sarituri`</sub>
-- [ ] Aruncări și prinderi între echipe (Suveica încrucișată, Mingea la căpitan, Între două focuri) <sub>`4-joc-miscare-aruncare-prindere-echipe`</sub>
-- [ ] Trasee aplicative cu escaladare (Transportul rănitului, Remorcarea, Ancorăm corabia la mal) <sub>`4-joc-miscare-trasee-escaladare`</sub>
-- [ ] Coordonarea ochi–mână și ochi–picior (Țintașii iscusiți, Vânătorii și rațele) <sub>`4-joc-miscare-coordonare-ochi-mana-picior`</sub>
+- [x] Ștafete cu mers și alergare, cu schimbări de direcție (Naveta spațială, Figurile geometrice, Calculatoarele) <sub>`4-joc-miscare-mers-alergare-directie`</sub> → 🎬 `cl4-joc-mers-alergare-directie` 🚀
+- [x] Sărituri în lungime, înălțime și adâncime (Șotronul, Elasticul, Cercurile zburătoare) <sub>`4-joc-miscare-sarituri`</sub> → 🎬 `cl4-joc-sarituri` 🚀
+- [x] Aruncări și prinderi între echipe (Suveica încrucișată, Mingea la căpitan, Între două focuri) <sub>`4-joc-miscare-aruncare-prindere-echipe`</sub> → 🎬 `cl4-joc-aruncare-prindere-echipe` 🚀
+- [x] Trasee aplicative cu escaladare (Transportul rănitului, Remorcarea, Ancorăm corabia la mal) <sub>`4-joc-miscare-trasee-escaladare`</sub> → 🎬 `cl4-joc-trasee-escaladare` 🚀
+- [x] Coordonarea ochi–mână și ochi–picior (Țintașii iscusiți, Vânătorii și rațele) <sub>`4-joc-miscare-coordonare-ochi-mana-picior`</sub> → 🎬 `cl4-joc-coordonare-ochi-mana-picior` 🚀
 
 **Comunicare și lucru în echipă**
 
-- [ ] Comunicare asertivă în joc: ascult, încurajez, semnalez <sub>`4-joc-miscare-comunicare-asertiva`</sub>
-- [ ] Roluri, drepturi și obligații în joc: conducător, executant, participant egal <sub>`4-joc-miscare-roluri-drepturi-obligatii`</sub>
-- [ ] Organizăm singuri un joc: terenul, materialele, echipele, tragerea la sorți <sub>`4-joc-miscare-organizam-un-joc`</sub>
+- [x] Comunicare asertivă în joc: ascult, încurajez, semnalez <sub>`4-joc-miscare-comunicare-asertiva`</sub> → 🎬 `cl4-joc-comunicare-asertiva` 🚀
+- [x] Roluri, drepturi și obligații în joc: conducător, executant, participant egal <sub>`4-joc-miscare-roluri-drepturi-obligatii`</sub> → 🎬 `cl4-joc-roluri-drepturi-obligatii` 🚀
+- [x] Organizăm singuri un joc: terenul, materialele, echipele, tragerea la sorți <sub>`4-joc-miscare-organizam-un-joc`</sub> → 🎬 `cl4-joc-organizam-un-joc` 🚀
 
 **Mișcare în timpul liber**
 
-- [ ] Jocuri pentru excursii și tabere; echipamente; sportul în comunitate <sub>`4-joc-miscare-excursii-tabere-echipe`</sub>
+- [x] Jocuri pentru excursii și tabere; echipamente; sportul în comunitate <sub>`4-joc-miscare-excursii-tabere-echipe`</sub> → 🎬 `cl4-joc-excursii-tabere-echipe` 🚀
 
 ## Opționale (oferta națională)
 
@@ -3324,6 +3324,14 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-anotimpuri-vremea`
 - `cl4-ardere-ruginire`
 - `cl4-aria`
+- `cl4-arte-cladiri-forme`
+- `cl4-arte-dominanta-cromatica`
+- `cl4-arte-fotografia-ca-limbaj`
+- `cl4-arte-kirigami-machete-masti`
+- `cl4-arte-motive-populare`
+- `cl4-arte-portretul`
+- `cl4-arte-punct-linie-valoare`
+- `cl4-arte-tehnici-mixte-textil`
 - `cl4-axa-simetrie`
 - `cl4-banda-desenata`
 - `cl4-banii`
@@ -3334,6 +3342,26 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-ciclul-viata-plante`
 - `cl4-cifre-romane`
 - `cl4-circuite-electrice`
+- `cl4-civica-altruism-egoism`
+- `cl4-civica-bine-rau`
+- `cl4-civica-cinste`
+- `cl4-civica-comportament-familie-scoala`
+- `cl4-civica-comportament-prieteni-locuri-publice`
+- `cl4-civica-comportamente-antisociale-schimbare`
+- `cl4-civica-comportamente-prosociale`
+- `cl4-civica-dragostea-de-tara`
+- `cl4-civica-drepturile-copilului`
+- `cl4-civica-insemnele-tarii`
+- `cl4-civica-insemnele-ue`
+- `cl4-civica-localitatea-domiciliul`
+- `cl4-civica-norme-morale`
+- `cl4-civica-respect`
+- `cl4-civica-respectarea-drepturilor`
+- `cl4-civica-responsabilitate`
+- `cl4-civica-romania-in-ue`
+- `cl4-civica-solidaritate`
+- `cl4-civica-tara-natala`
+- `cl4-civica-traditii-locale`
 - `cl4-comparare-1000000`
 - `cl4-comparare-fractii`
 - `cl4-compunere-probleme`
@@ -3349,9 +3377,50 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-dieta-echilibrata`
 - `cl4-disparitia-speciilor`
 - `cl4-dizolvarea`
+- `cl4-engleza-adresa`
+- `cl4-engleza-afisul-biletul`
+- `cl4-engleza-camera-mea`
+- `cl4-engleza-casa-mea`
+- `cl4-engleza-familia-ocupatii`
+- `cl4-engleza-formularul`
+- `cl4-engleza-indicatii-de-orientare`
+- `cl4-engleza-mancare-obiceiuri`
+- `cl4-engleza-mesaj-despre-mine`
+- `cl4-engleza-orasul-satul`
+- `cl4-engleza-pasiuni-weekend`
+- `cl4-engleza-povestea-ilustrata`
+- `cl4-engleza-programul-zilnic`
+- `cl4-engleza-vacanta`
+- `cl4-engleza-vremea`
+- `cl4-engleza-zile-luni-anotimpuri`
 - `cl4-fosilele`
 - `cl4-fractie-din-numar`
 - `cl4-fractii-unitare`
+- `cl4-geografie-agricultura-cai-comunicatie`
+- `cl4-geografie-bucuresti`
+- `cl4-geografie-campii-delta`
+- `cl4-geografie-carpatii`
+- `cl4-geografie-clima-ape`
+- `cl4-geografie-continente-oceane-planiglob`
+- `cl4-geografie-de-la-orizont-la-tara`
+- `cl4-geografie-dealuri-podisuri`
+- `cl4-geografie-europa`
+- `cl4-geografie-harta-semne-conventionale`
+- `cl4-geografie-judete-judetul-meu`
+- `cl4-geografie-limite-vecini`
+- `cl4-geografie-locuitori-asezari`
+- `cl4-geografie-orizontul-apropiat`
+- `cl4-geografie-planul`
+- `cl4-geografie-populatie-asezari-local`
+- `cl4-geografie-regiunea-mea`
+- `cl4-geografie-relief-ape-vegetatie-local`
+- `cl4-geografie-relieful`
+- `cl4-geografie-repere-de-timp`
+- `cl4-geografie-resurse-industrie`
+- `cl4-geografie-romania-in-europa`
+- `cl4-geografie-terra`
+- `cl4-geografie-uniunea-europeana`
+- `cl4-geografie-vegetatie-animale-soluri`
 - `cl4-grafice`
 - `cl4-harta-si-planul`
 - `cl4-impartire-cu-rest`
@@ -3367,6 +3436,32 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-investigatie`
 - `cl4-invitatia`
 - `cl4-istoria-familiei`
+- `cl4-istorie-asezari-dacice-grecesti-romane`
+- `cl4-istorie-calatori`
+- `cl4-istorie-carol-independenta-davila`
+- `cl4-istorie-castele-cetati`
+- `cl4-istorie-cronicari-minoritati`
+- `cl4-istorie-ctitorii`
+- `cl4-istorie-cumpana-mileniilor`
+- `cl4-istorie-cuza-unirea`
+- `cl4-istorie-eroi-primul-razboi`
+- `cl4-istorie-ferdinand-marea-unire`
+- `cl4-istorie-gelu-dragos-basarab`
+- `cl4-istorie-locuri-istorice-comunitate`
+- `cl4-istorie-mihai-viteazul`
+- `cl4-istorie-mircea-iancu`
+- `cl4-istorie-transilvania-medievala`
+- `cl4-istorie-unesco`
+- `cl4-istorie-vlad-stefan`
+- `cl4-joc-aruncare-prindere-echipe`
+- `cl4-joc-comunicare-asertiva`
+- `cl4-joc-coordonare-ochi-mana-picior`
+- `cl4-joc-excursii-tabere-echipe`
+- `cl4-joc-mers-alergare-directie`
+- `cl4-joc-organizam-un-joc`
+- `cl4-joc-roluri-drepturi-obligatii`
+- `cl4-joc-sarituri`
+- `cl4-joc-trasee-escaladare`
 - `cl4-jurnalul-de-lectura`
 - `cl4-lanturi-trofice`
 - `cl4-lumina`
@@ -3378,6 +3473,17 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `cl4-metoda-figurativa`
 - `cl4-minoritati`
 - `cl4-miscare-igiena`
+- `cl4-muzica-alteratii`
+- `cl4-muzica-cantam-expresiv`
+- `cl4-muzica-citim-scriem-melodia`
+- `cl4-muzica-dansuri`
+- `cl4-muzica-durate-note-pauze`
+- `cl4-muzica-improvizam-melodii`
+- `cl4-muzica-masura`
+- `cl4-muzica-muzica-si-miscarea`
+- `cl4-muzica-note-sol-sol2`
+- `cl4-muzica-strofa-refren-repetitie`
+- `cl4-muzica-voci-instrumente`
 - `cl4-ne-prezentam-in-scris`
 - `cl4-notam-ce-e-important`
 - `cl4-numar-necunoscut`

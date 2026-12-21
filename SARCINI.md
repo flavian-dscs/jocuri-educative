@@ -114,8 +114,9 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
   Semi, Frunzi, Poni.
   Lipsesc GIF-urile pentru Bali, Inimi, Trusi, Bufi, Hori, Scutu, Iepu (Dede și Ailra sunt vocile lui Kooli, nu personaje separate).
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
-- [ ] Lecțiile rămase din clasa a IV-a: Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
-  Muzică 11, Joc și mișcare 9 — după refacerea cu emoții. Fără lecțiile noi de Ed. fizică (29): „fără lecțiile la sport”.
+- [x] Lecțiile rămase din clasa a IV-a (21 dec.): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
+  Muzică 11, Joc și mișcare 9 = 106 lecții, fiecare De bază + Completă. Total: 907 lecții gata, clasa a IV-a 222/251.
+  Rămân doar cele 29 de lecții de Ed. fizică (la final, „fără lecțiile la sport” acum).
   Decis de Flavian (20 dec.): nu eliminăm nimic deocamdată — lecțiile de sport deja făcute (CP–III) și Joc și mișcare rămân.
 - [ ] Vocile lecțiilor fără voce (după reîncărcarea creditelor ElevenLabs, reînnoire 18 ian. 2027).
 - [ ] Muzeul meu, ce mai rămâne: sunetele animalelor (credite de voce), vocea faptelor din sălile noi (credite),

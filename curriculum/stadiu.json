@@ -4965,8 +4965,10 @@
       {
        "id": "4-istorie-calatori",
        "titlu": "Cunoașterea lumii prin călători: Marco Polo, Columb, Magellan și călători români",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-calatori"
+       ]
       }
      ]
     },
@@ -4999,38 +5001,50 @@
       {
        "id": "4-istorie-gelu-dragos-basarab",
        "titlu": "Figuri legendare: Gelu, Dragoș, Basarab",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-gelu-dragos-basarab"
+       ]
       },
       {
        "id": "4-istorie-mircea-iancu",
        "titlu": "Mircea cel Bătrân și Iancu de Hunedoara",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-mircea-iancu"
+       ]
       },
       {
        "id": "4-istorie-vlad-stefan",
        "titlu": "Vlad Țepeș și Ștefan cel Mare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-vlad-stefan"
+       ]
       },
       {
        "id": "4-istorie-mihai-viteazul",
        "titlu": "Mihai Viteazul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-mihai-viteazul"
+       ]
       },
       {
        "id": "4-istorie-transilvania-medievala",
        "titlu": "Transilvania – spațiu multietnic. Satul și orașul în Transilvania medievală",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-transilvania-medievala"
+       ]
       },
       {
        "id": "4-istorie-cronicari-minoritati",
        "titlu": "Istorici și cronicari despre personalități ale minorităților",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-cronicari-minoritati"
+       ]
       }
      ]
     },
@@ -5041,32 +5055,42 @@
       {
        "id": "4-istorie-cuza-unirea",
        "titlu": "Alexandru Ioan Cuza și Unirea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-cuza-unirea"
+       ]
       },
       {
        "id": "4-istorie-carol-independenta-davila",
        "titlu": "Carol I și independența. Carol Davila",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-carol-independenta-davila"
+       ]
       },
       {
        "id": "4-istorie-eroi-primul-razboi",
        "titlu": "Eroi ai Primului Război Mondial",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-eroi-primul-razboi"
+       ]
       },
       {
        "id": "4-istorie-ferdinand-marea-unire",
        "titlu": "Ferdinand și Marea Unire",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-ferdinand-marea-unire"
+       ]
       },
       {
        "id": "4-istorie-cumpana-mileniilor",
        "titlu": "România la cumpăna dintre milenii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-cumpana-mileniilor"
+       ]
       }
      ]
     },
@@ -5077,38 +5101,48 @@
       {
        "id": "4-istorie-locuri-istorice-comunitate",
        "titlu": "Locuri istorice din comunitate: mănăstiri, străzi și case istorice, monumente",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-locuri-istorice-comunitate"
+       ]
       },
       {
        "id": "4-istorie-asezari-dacice-grecesti-romane",
        "titlu": "Așezări și construcții dacice, grecești și romane. Orașele grecești de la Marea Neagră",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-asezari-dacice-grecesti-romane"
+       ]
       },
       {
        "id": "4-istorie-castele-cetati",
        "titlu": "Castele și cetăți martore ale evenimentelor istorice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-castele-cetati"
+       ]
       },
       {
        "id": "4-istorie-ctitorii",
        "titlu": "Construcții religioase și ctitorii lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-ctitorii"
+       ]
       },
       {
        "id": "4-istorie-unesco",
        "titlu": "Monumente și locuri din România în patrimoniul UNESCO",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-istorie-unesco"
+       ]
       }
      ]
     }
    ],
    "total": 27,
-   "gata": 10,
+   "gata": 27,
    "lucru": 0
   },
   {
@@ -5132,14 +5166,18 @@
       {
        "id": "4-geografie-orizontul-apropiat",
        "titlu": "Clasa, școala, cartierul, localitatea. Orientarea și distanțele în jurul nostru",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-orizontul-apropiat"
+       ]
       },
       {
        "id": "4-geografie-planul",
        "titlu": "Planul clasei, al locuinței, al școlii, al cartierului și al localității",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-planul"
+       ]
       }
      ]
     },
@@ -5158,32 +5196,42 @@
       {
        "id": "4-geografie-harta-semne-conventionale",
        "titlu": "Hărți ale orizontului local: semne convenționale și scara",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-harta-semne-conventionale"
+       ]
       },
       {
        "id": "4-geografie-relief-ape-vegetatie-local",
        "titlu": "Orizontul local: relief, ape, vegetație",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-relief-ape-vegetatie-local"
+       ]
       },
       {
        "id": "4-geografie-populatie-asezari-local",
        "titlu": "Orizontul local: populație, așezări, activități ale oamenilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-populatie-asezari-local"
+       ]
       },
       {
        "id": "4-geografie-repere-de-timp",
        "titlu": "Modificări observabile și repere de timp: ora, ziua, săptămâna, anul, calendarul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-repere-de-timp"
+       ]
       },
       {
        "id": "4-geografie-de-la-orizont-la-tara",
        "titlu": "De la localitatea natală la regiune și țară",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-de-la-orizont-la-tara"
+       ]
       }
      ]
     },
@@ -5194,44 +5242,58 @@
       {
        "id": "4-geografie-limite-vecini",
        "titlu": "România: limite și vecini",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-limite-vecini"
+       ]
       },
       {
        "id": "4-geografie-relieful",
        "titlu": "Relieful României: caracteristici generale și trepte de relief",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-relieful"
+       ]
       },
       {
        "id": "4-geografie-clima-ape",
        "titlu": "Clima și apele României",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-clima-ape"
+       ]
       },
       {
        "id": "4-geografie-vegetatie-animale-soluri",
        "titlu": "Vegetația, animalele și solurile României",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-vegetatie-animale-soluri"
+       ]
       },
       {
        "id": "4-geografie-locuitori-asezari",
        "titlu": "Locuitorii și așezările omenești ale României",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-locuitori-asezari"
+       ]
       },
       {
        "id": "4-geografie-resurse-industrie",
        "titlu": "Resurse și activități industriale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-resurse-industrie"
+       ]
       },
       {
        "id": "4-geografie-agricultura-cai-comunicatie",
        "titlu": "Principalele produse agricole. Căi de comunicație",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-agricultura-cai-comunicatie"
+       ]
       }
      ]
     },
@@ -5242,26 +5304,34 @@
       {
        "id": "4-geografie-carpatii",
        "titlu": "Carpații",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-carpatii"
+       ]
       },
       {
        "id": "4-geografie-dealuri-podisuri",
        "titlu": "Dealurile și podișurile",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-dealuri-podisuri"
+       ]
       },
       {
        "id": "4-geografie-campii-delta",
        "titlu": "Câmpiile și Delta Dunării",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-campii-delta"
+       ]
       },
       {
        "id": "4-geografie-regiunea-mea",
        "titlu": "Regiunea în care trăiesc: poziție, limite, natură, resurse, activități",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-regiunea-mea"
+       ]
       }
      ]
     },
@@ -5272,14 +5342,18 @@
       {
        "id": "4-geografie-judete-judetul-meu",
        "titlu": "Organizarea administrativă: județele. Județul și localitatea mea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-judete-judetul-meu"
+       ]
       },
       {
        "id": "4-geografie-bucuresti",
        "titlu": "Orașul București – capitala României",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-bucuresti"
+       ]
       }
      ]
     },
@@ -5290,20 +5364,26 @@
       {
        "id": "4-geografie-romania-in-europa",
        "titlu": "Poziția României în Europa. Țările vecine și capitalele lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-romania-in-europa"
+       ]
       },
       {
        "id": "4-geografie-europa",
        "titlu": "Europa – un continent al planetei. Ce au în comun Europa și România",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-europa"
+       ]
       },
       {
        "id": "4-geografie-uniunea-europeana",
        "titlu": "Uniunea Europeană",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-uniunea-europeana"
+       ]
       }
      ]
     },
@@ -5314,20 +5394,24 @@
       {
        "id": "4-geografie-terra",
        "titlu": "Terra: formă, mărime, mișcări. O planetă a Sistemului Solar",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-terra"
+       ]
       },
       {
        "id": "4-geografie-continente-oceane-planiglob",
        "titlu": "Continente și oceane. Planiglobul – imaginea Terrei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-geografie-continente-oceane-planiglob"
+       ]
       }
      ]
     }
    ],
    "total": 26,
-   "gata": 1,
+   "gata": 26,
    "lucru": 0
   },
   {
@@ -5528,14 +5612,18 @@
       {
        "id": "4-civica-localitatea-domiciliul",
        "titlu": "Localitatea și domiciliul meu",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-localitatea-domiciliul"
+       ]
       },
       {
        "id": "4-civica-traditii-locale",
        "titlu": "Tradiții locale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-traditii-locale"
+       ]
       }
      ]
     },
@@ -5546,20 +5634,26 @@
       {
        "id": "4-civica-tara-natala",
        "titlu": "Țara natală (și țara în care locuim)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-tara-natala"
+       ]
       },
       {
        "id": "4-civica-insemnele-tarii",
        "titlu": "Însemnele țării: drapelul, imnul, stema, ziua națională",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-insemnele-tarii"
+       ]
       },
       {
        "id": "4-civica-dragostea-de-tara",
        "titlu": "Dragostea față de țară",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-dragostea-de-tara"
+       ]
       }
      ]
     },
@@ -5570,14 +5664,18 @@
       {
        "id": "4-civica-romania-in-ue",
        "titlu": "România, membră a Uniunii Europene",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-romania-in-ue"
+       ]
       },
       {
        "id": "4-civica-insemnele-ue",
        "titlu": "Însemnele Uniunii Europene: drapelul, imnul european, Ziua Europei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-insemnele-ue"
+       ]
       }
      ]
     },
@@ -5588,38 +5686,50 @@
       {
        "id": "4-civica-bine-rau",
        "titlu": "Binele și răul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-bine-rau"
+       ]
       },
       {
        "id": "4-civica-altruism-egoism",
        "titlu": "Altruismul și egoismul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-altruism-egoism"
+       ]
       },
       {
        "id": "4-civica-cinste",
        "titlu": "Cinstea și necinstea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-cinste"
+       ]
       },
       {
        "id": "4-civica-respect",
        "titlu": "Respectul și lipsa de respect",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-respect"
+       ]
       },
       {
        "id": "4-civica-responsabilitate",
        "titlu": "Responsabilitatea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-responsabilitate"
+       ]
       },
       {
        "id": "4-civica-solidaritate",
        "titlu": "Solidaritatea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-solidaritate"
+       ]
       }
      ]
     },
@@ -5630,8 +5740,10 @@
       {
        "id": "4-civica-norme-morale",
        "titlu": "Normele morale: exemple și rolul lor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-norme-morale"
+       ]
       }
      ]
     },
@@ -5642,26 +5754,34 @@
       {
        "id": "4-civica-comportament-familie-scoala",
        "titlu": "Cum ne comportăm în familie și la școală",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-comportament-familie-scoala"
+       ]
       },
       {
        "id": "4-civica-comportament-prieteni-locuri-publice",
        "titlu": "Cum ne comportăm cu prietenii și în locuri publice",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-comportament-prieteni-locuri-publice"
+       ]
       },
       {
        "id": "4-civica-comportamente-prosociale",
        "titlu": "Comportamente prosociale: ajutorare, cooperare, competiție, toleranță, sprijin, voluntariat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-comportamente-prosociale"
+       ]
       },
       {
        "id": "4-civica-comportamente-antisociale-schimbare",
        "titlu": "Comportamente antisociale (conflicte, agresivitate) și schimbarea comportamentelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-comportamente-antisociale-schimbare"
+       ]
       }
      ]
     },
@@ -5672,20 +5792,24 @@
       {
        "id": "4-civica-drepturile-copilului",
        "titlu": "Drepturile universale ale copilului și responsabilitățile mele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-drepturile-copilului"
+       ]
       },
       {
        "id": "4-civica-respectarea-drepturilor",
        "titlu": "Când sunt respectate și când sunt încălcate drepturile copilului. Consiliul copiilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-civica-respectarea-drepturilor"
+       ]
       }
      ]
     }
    ],
    "total": 20,
-   "gata": 0,
+   "gata": 20,
    "lucru": 0
   },
   {
@@ -6576,32 +6700,42 @@
       {
        "id": "4-limba-moderna-casa-mea",
        "titlu": "Casa mea: camerele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-casa-mea"
+       ]
       },
       {
        "id": "4-limba-moderna-camera-mea",
        "titlu": "Descriem camera mea: obiecte, culori, unde se află",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-camera-mea"
+       ]
       },
       {
        "id": "4-limba-moderna-adresa",
        "titlu": "Unde locuiești? Adresa",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-adresa"
+       ]
       },
       {
        "id": "4-limba-moderna-familia-ocupatii",
        "titlu": "Familia și ocupațiile: ce lucrează părinții",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-familia-ocupatii"
+       ]
       },
       {
        "id": "4-limba-moderna-mancare-obiceiuri",
        "titlu": "Feluri de mâncare și obiceiuri în familie",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-mancare-obiceiuri"
+       ]
       }
      ]
     },
@@ -6612,32 +6746,42 @@
       {
        "id": "4-limba-moderna-zile-luni-anotimpuri",
        "titlu": "Zilele săptămânii, lunile și anotimpurile",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-zile-luni-anotimpuri"
+       ]
       },
       {
        "id": "4-limba-moderna-vremea",
        "titlu": "Cum e vremea?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-vremea"
+       ]
       },
       {
        "id": "4-limba-moderna-programul-zilnic",
        "titlu": "Momentele zilei și programul meu zilnic",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-programul-zilnic"
+       ]
       },
       {
        "id": "4-limba-moderna-pasiuni-weekend",
        "titlu": "Pasiunile mele și ce fac în weekend",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-pasiuni-weekend"
+       ]
       },
       {
        "id": "4-limba-moderna-vacanta",
        "titlu": "Vacanța: unde mergem și ce facem",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-vacanta"
+       ]
       }
      ]
     },
@@ -6648,20 +6792,26 @@
       {
        "id": "4-limba-moderna-orasul-satul",
        "titlu": "Orașul și satul meu: clădiri și locuri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-orasul-satul"
+       ]
       },
       {
        "id": "4-limba-moderna-indicatii-de-orientare",
        "titlu": "Cum ajung la...? Indicații de orientare și harta comorii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-indicatii-de-orientare"
+       ]
       },
       {
        "id": "4-limba-moderna-afisul-biletul",
        "titlu": "Afișul și biletul: unde și când are loc evenimentul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-afisul-biletul"
+       ]
       }
      ]
     },
@@ -6672,26 +6822,32 @@
       {
        "id": "4-limba-moderna-povestea-ilustrata",
        "titlu": "Personajele unei povești ilustrate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-povestea-ilustrata"
+       ]
       },
       {
        "id": "4-limba-moderna-formularul",
        "titlu": "Completăm un formular: nume, prenume, data nașterii, adresă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-formularul"
+       ]
       },
       {
        "id": "4-limba-moderna-mesaj-despre-mine",
        "titlu": "Un mesaj despre mine: autoportret pentru un prieten nou",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-engleza-mesaj-despre-mine"
+       ]
       }
      ]
     }
    ],
    "total": 16,
-   "gata": 0,
+   "gata": 16,
    "lucru": 0
   },
   {
@@ -7383,20 +7539,26 @@
       {
        "id": "4-arte-portretul",
        "titlu": "Portretul: același subiect, tehnici diferite",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-arte-portretul"
+       ]
       },
       {
        "id": "4-arte-cladiri-forme",
        "titlu": "Formele clădirilor: arhitectura satului și a orașului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-arte-cladiri-forme"
+       ]
       },
       {
        "id": "4-arte-motive-populare",
        "titlu": "Elemente decorative în creațiile populare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-arte-motive-populare"
+       ]
       }
      ]
     },
@@ -7407,20 +7569,26 @@
       {
        "id": "4-arte-punct-linie-valoare",
        "titlu": "Punctul, linia și valoarea în desen",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-arte-punct-linie-valoare"
+       ]
       },
       {
        "id": "4-arte-dominanta-cromatica",
        "titlu": "Compoziția și dominanta cromatică: zi însorită, zi ploioasă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-arte-dominanta-cromatica"
+       ]
       },
       {
        "id": "4-arte-tehnici-mixte-textil",
        "titlu": "Tehnici mixte și pictura pe textil",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-arte-tehnici-mixte-textil"
+       ]
       }
      ]
     },
@@ -7431,8 +7599,10 @@
       {
        "id": "4-arte-kirigami-machete-masti",
        "titlu": "Kirigami, machete și măști pentru scenete",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-arte-kirigami-machete-masti"
+       ]
       }
      ]
     },
@@ -7443,14 +7613,16 @@
       {
        "id": "4-arte-fotografia-ca-limbaj",
        "titlu": "Fotografia ca limbaj: unghiuri diferite, aceeași poveste",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-arte-fotografia-ca-limbaj"
+       ]
       }
      ]
     }
    ],
    "total": 8,
-   "gata": 0,
+   "gata": 8,
    "lucru": 0
   },
   {
@@ -8158,14 +8330,18 @@
       {
        "id": "4-muzica-note-sol-sol2",
        "titlu": "Notele de la sol (octava mică) la sol2",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-note-sol-sol2"
+       ]
       },
       {
        "id": "4-muzica-alteratii",
        "titlu": "Alterațiile: diezul, bemolul, becarul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-alteratii"
+       ]
       }
      ]
     },
@@ -8176,20 +8352,26 @@
       {
        "id": "4-muzica-durate-note-pauze",
        "titlu": "Duratele notelor și ale pauzelor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-durate-note-pauze"
+       ]
       },
       {
        "id": "4-muzica-masura",
        "titlu": "Măsurile de 2, 3 și 4 timpi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-masura"
+       ]
       },
       {
        "id": "4-muzica-citim-scriem-melodia",
        "titlu": "Citim și scriem o melodie cunoscută",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-citim-scriem-melodia"
+       ]
       }
      ]
     },
@@ -8200,8 +8382,10 @@
       {
        "id": "4-muzica-strofa-refren-repetitie",
        "titlu": "Strofa, refrenul, repetiția și semnul de repetiție",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-strofa-refren-repetitie"
+       ]
       }
      ]
     },
@@ -8212,14 +8396,18 @@
       {
        "id": "4-muzica-voci-instrumente",
        "titlu": "Vocile oamenilor și instrumentele muzicale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-voci-instrumente"
+       ]
       },
       {
        "id": "4-muzica-cantam-expresiv",
        "titlu": "Cântăm expresiv: nuanțe, tempo, gesturi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-cantam-expresiv"
+       ]
       }
      ]
     },
@@ -8230,26 +8418,32 @@
       {
        "id": "4-muzica-dansuri",
        "titlu": "Dansuri populare, de societate și moderne",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-dansuri"
+       ]
       },
       {
        "id": "4-muzica-muzica-si-miscarea",
        "titlu": "Muzica povestește: Carnavalul animalelor și baletul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-muzica-si-miscarea"
+       ]
       },
       {
        "id": "4-muzica-improvizam-melodii",
        "titlu": "Inventăm mici melodii",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-muzica-improvizam-melodii"
+       ]
       }
      ]
     }
    ],
    "total": 11,
-   "gata": 0,
+   "gata": 11,
    "lucru": 0
   },
   {
@@ -9433,32 +9627,42 @@
       {
        "id": "4-joc-miscare-mers-alergare-directie",
        "titlu": "Ștafete cu mers și alergare, cu schimbări de direcție (Naveta spațială, Figurile geometrice, Calculatoarele)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-joc-mers-alergare-directie"
+       ]
       },
       {
        "id": "4-joc-miscare-sarituri",
        "titlu": "Sărituri în lungime, înălțime și adâncime (Șotronul, Elasticul, Cercurile zburătoare)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-joc-sarituri"
+       ]
       },
       {
        "id": "4-joc-miscare-aruncare-prindere-echipe",
        "titlu": "Aruncări și prinderi între echipe (Suveica încrucișată, Mingea la căpitan, Între două focuri)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-joc-aruncare-prindere-echipe"
+       ]
       },
       {
        "id": "4-joc-miscare-trasee-escaladare",
        "titlu": "Trasee aplicative cu escaladare (Transportul rănitului, Remorcarea, Ancorăm corabia la mal)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-joc-trasee-escaladare"
+       ]
       },
       {
        "id": "4-joc-miscare-coordonare-ochi-mana-picior",
        "titlu": "Coordonarea ochi–mână și ochi–picior (Țintașii iscusiți, Vânătorii și rațele)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-joc-coordonare-ochi-mana-picior"
+       ]
       }
      ]
     },
@@ -9469,20 +9673,26 @@
       {
        "id": "4-joc-miscare-comunicare-asertiva",
        "titlu": "Comunicare asertivă în joc: ascult, încurajez, semnalez",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-joc-comunicare-asertiva"
+       ]
       },
       {
        "id": "4-joc-miscare-roluri-drepturi-obligatii",
        "titlu": "Roluri, drepturi și obligații în joc: conducător, executant, participant egal",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-joc-roluri-drepturi-obligatii"
+       ]
       },
       {
        "id": "4-joc-miscare-organizam-un-joc",
        "titlu": "Organizăm singuri un joc: terenul, materialele, echipele, tragerea la sorți",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-joc-organizam-un-joc"
+       ]
       }
      ]
     },
@@ -9493,14 +9703,16 @@
       {
        "id": "4-joc-miscare-excursii-tabere-echipe",
        "titlu": "Jocuri pentru excursii și tabere; echipamente; sportul în comunitate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "cl4-joc-excursii-tabere-echipe"
+       ]
       }
      ]
     }
    ],
    "total": 9,
-   "gata": 0,
+   "gata": 9,
    "lucru": 0
   },
   {
