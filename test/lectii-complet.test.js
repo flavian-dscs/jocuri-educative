@@ -172,3 +172,53 @@ test('acasă: Completă dă mai multe steluțe și bănuți; De bază după Comp
     server.close();
   }
 });
+
+// ---------- a treia variantă, doar la clasa a IV-a: 📚 Completă (intern „integral”, `<id>-integral.mjs`) ----------
+// Lecția întreagă (~13–15 minute), cu tot ce se predă la școală și „Fișa lecției” de tipărit.
+test('varianta Completă de la clasa a IV-a: fișiere, Fișa lecției, legătura cu celelalte variante', async () => {
+  const { LISTA, COMPLETE, INTEGRALE } = await import('../public/js/lectii-animate/index.mjs');
+  assert.ok(Array.isArray(INTEGRALE));
+  assert.equal(new Set(INTEGRALE).size, INTEGRALE.length, 'fără dubluri în INTEGRALE');
+  for (const id of INTEGRALE) {
+    assert.ok(LISTA.includes(id) && COMPLETE.includes(id), `${id}: are nevoie de De bază și Aprofundată`);
+    const B = await import(`../public/js/lectii-animate/${id}.mjs`);
+    const C = await import(`../public/js/lectii-animate/${id}-complet.mjs`);
+    const I = await import(`../public/js/lectii-animate/${id}-integral.mjs`);
+    assert.equal(B.LECTIE.clasa, 4, `${id}: doar la clasa a IV-a`);
+    assert.equal(I.LECTIE.id, `${id}-integral`);
+    assert.equal(I.LECTIE.baza, id);
+    assert.equal(I.LECTIE.catalog ?? null, null);
+    for (const k of ['materie', 'mascota', 'clasa']) assert.equal(I.LECTIE[k], B.LECTIE[k], `${id}: ${k} diferă`);
+    assert.ok(I.PASI.length > C.PASI.length, `${id}: Completă e mai lungă decât Aprofundată`);
+    assert.ok(I.PASI.length <= 65, `${id}: cel mult ~18 minute (${I.PASI.length} pași)`);
+    const inLectie = I.PASI.filter((p) => p.q);
+    assert.ok(inLectie.length >= 12, `${id}-integral: prea puține întrebări (${inLectie.length})`);
+    for (const p of inLectie) assert.ok(bunaVarianta(p.q.var, p.q.corect), `${id}-integral: ${p.q.text}`);
+    const ex = I.exercitii();
+    assert.ok(ex.length >= 7, `${id}-integral: prea puține exerciții (${ex.length})`);
+    for (const e of ex) assert.ok(bunaVarianta(e.var, e.corect), `${id}-integral: ${e.q}`);
+    assert.equal(I.CAPITOLE[I.CAPITOLE.length - 1], 'Fișa lecției');
+    assert.ok(I.FISA && I.FISA.idei.length >= 4 && I.FISA.intrebari.length === 3, `${id}: FISA`);
+    for (const q of I.FISA.intrebari) assert.ok(q.q && q.r);
+  }
+  for (const id of LISTA) assert.ok(!id.endsWith('-integral'), `${id}: variantele Complete nu stau în LISTA`);
+});
+
+test('nivelul cerut: Completă coboară la Aprofundată, apoi la De bază, dacă lecția nu le are', async () => {
+  await LA.incarca();
+  const { COMPLETE, INTEGRALE } = await import('../public/js/lectii-animate/index.mjs');
+  const doarAprofundata = COMPLETE.find((id) => !INTEGRALE.includes(id));
+  assert.equal(LA.areIntegral(doarAprofundata), false);
+  assert.equal(LA.nivelValid(doarAprofundata, 'integral'), 'complet');
+  assert.equal(LA.nivelValid('cl1-zeci-unitati', 'integral'), 'baza');
+  assert.deepEqual(LA.intrebari(doarAprofundata, 'integral'), LA.intrebari(doarAprofundata, 'complet'));
+  assert.ok(F.ANIMATA.banuti.integral > F.ANIMATA.banuti.complet && F.ANIMATA.bonus_integral > F.ANIMATA.bonus_complet);
+  assert.equal(F.NIVEL_ANIMATA.integral, 3);
+  for (const id of INTEGRALE) {
+    assert.equal(LA.nivelValid(id, 'integral'), 'integral');
+    const cheie = (q) => q.prompt + '|' + q.choices.join('|');
+    const toate = new Set(LA.intrebari(id, 'integral').map(cheie));
+    for (const q of LA.intrebari(id, 'complet')) assert.ok(toate.has(cheie(q)), `${id}: Completă le cuprinde pe cele din Aprofundată`);
+    assert.ok(toate.size > LA.intrebari(id, 'complet').length, `${id}: Completă adaugă întrebări`);
+  }
+});

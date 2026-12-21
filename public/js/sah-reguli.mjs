@@ -106,9 +106,37 @@ function atacuri(poz, i) {
   return r;
 }
 
-/** Căsuța i e atacată de vreo piesă de culoarea `de`? */
+/** Căsuțele atacate de piesa de pe i. */
+export const ataca = (poz, i) => atacuri(poz, i);
+
+/** Căsuța i e atacată de vreo piesă de culoarea `de`? (căutăm pornind de la căsuță, e mult mai repede) */
 export function atacata(poz, i, de) {
-  for (let j = 0; j < poz.b.length; j++) if (poz.b[j] && culoare(poz.b[j]) === de && atacuri(poz, j).includes(i)) return true;
+  const w = poz.w;
+  const x0 = i % w;
+  const y0 = Math.floor(i / w);
+  const in_ = (x, y) => x >= 0 && y >= 0 && x < w && y < poz.h;
+  const a = (lit) => (de === 'w' ? lit : lit.toLowerCase());
+  const [P, N, B, R, Q, K] = ['P', 'N', 'B', 'R', 'Q', 'K'].map(a);
+  // pionul atacă înainte pe diagonală, deci îl căutăm „în spate”
+  const py = y0 + (de === 'w' ? -1 : 1);
+  for (const dx of [-1, 1]) if (in_(x0 + dx, py) && poz.b[py * w + x0 + dx] === P) return true;
+  for (const [dx, dy] of CAL) if (in_(x0 + dx, y0 + dy) && poz.b[(y0 + dy) * w + x0 + dx] === N) return true;
+  for (const [dx, dy] of DIRECTII.K) if (in_(x0 + dx, y0 + dy) && poz.b[(y0 + dy) * w + x0 + dx] === K) return true;
+  for (const [dirs, lungi] of [[DREPT, [R, Q]], [DIAG, [B, Q]]]) {
+    for (const [dx, dy] of dirs) {
+      let x = x0 + dx;
+      let y = y0 + dy;
+      while (in_(x, y)) {
+        const p = poz.b[y * w + x];
+        if (p) {
+          if (lungi.includes(p)) return true;
+          break;
+        }
+        x += dx;
+        y += dy;
+      }
+    }
+  }
   return false;
 }
 export const rege = (poz, c) => poz.b.indexOf(c === 'w' ? 'K' : 'k');

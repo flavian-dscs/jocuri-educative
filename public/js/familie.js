@@ -163,8 +163,8 @@ async function porneste() {
     const lectiaDupa = q.get('lectie');
     const joc = q.get('joc');
     const din = q.get('din');
-    // varianta lecției animate de dinainte (De bază: întrebări simple; Completă: simple și mai grele)
-    const nivel = q.get('nivel') === 'complet' ? 'complet' : q.get('nivel') === 'baza' ? 'baza' : null;
+    // varianta lecției animate de dinainte (De bază: întrebări simple; Aprofundată „complet” și Completă „integral”: simple și mai grele)
+    const nivel = ['baza', 'complet', 'integral'].includes(q.get('nivel')) ? q.get('nivel') : null;
     history.replaceState(null, '', '/familie');
     // după lecția animată: „Cu cine joci?”, cu întrebările lecției
     const roata = q.get('roata') === '1';
@@ -1069,8 +1069,12 @@ function ascultaDueluri(c) {
     const inv = d.invitatii.find((x) => !a.vazute.has(x.id));
     const invJoc = jo?.invitatii.find((x) => !a.vazute.has(`o${x.id}`));
     const invGrup = jo?.grupuri?.find((x) => !a.vazute.has(`g${x.id}`));
+    const invSah = jo?.sah?.find((x) => !a.vazute.has(`s${x.id}`));
     // deja pe insula aceea: nu-l mai invităm
-    if (invGrup && document.querySelector('.lume-ecran.grup')) a.vazute.add(`g${invGrup.id}`);
+    if (invSah && !inv && !invJoc) {
+      a.vazute.add(`s${invSah.id}`);
+      arataInvitatiaLaSah(c, invSah, jo.acum - Date.now());
+    } else if (invGrup && document.querySelector('.lume-ecran.grup')) a.vazute.add(`g${invGrup.id}`);
     else if (invGrup && !inv && !invJoc) {
       a.vazute.add(`g${invGrup.id}`);
       arataInvitatiaLaGrup(c, invGrup, jo.acum - Date.now());
@@ -3325,6 +3329,39 @@ async function invitaLaJoc(c, prieten, g, btn) {
     alert(e.message);
   }
 }
+/** Invitația live la o partidă de șah de la un prieten: „Joc!” deschide partida în Școala de șah. */
+function arataInvitatiaLaSah(c, inv, dif = 0) {
+  const inchide = () => (clearInterval(t), el.remove());
+  const ceas = h('small', {});
+  const unelte = { pagina, api, acasa, confetti: confettiSimplu, cronometruJoc, gataPeAzi };
+  const accepta = async () => {
+    try {
+      await api(`/copii/${c.id}/sah/prieteni/${inv.id}/accept`, {});
+      inchide();
+      const { sahPrieten } = await import('./sah.js');
+      await sahPrieten(c, unelte, inv.id);
+    } catch (e) {
+      ceas.textContent = e.message;
+      setTimeout(inchide, 2500);
+    }
+  };
+  const el = h('div', { class: 'f-invitatie', role: 'dialog' }, mic(inv.cu, 52),
+    h('div', { class: 'txt' }, h('b', {}, `♟️ ${inv.cu.first_name} te invită la o partidă de șah!`), h('span', {}, `Live, acum · tu ai ${inv.eu === 'w' ? 'albele ⚪' : 'negrele ⚫'}`), ceas),
+    h('div', { class: 'btn' },
+      h('button', { class: 'f-btn', onclick: accepta }, '✅ Joc!'),
+      h('button', { class: 'f-btn alb', onclick: () => (api(`/copii/${c.id}/sah/prieteni/${inv.id}/refuz`, {}).catch(() => {}), inchide()) }, 'Nu acum')));
+  const t = setInterval(() => {
+    if (!el.isConnected) return clearInterval(t);
+    if (inv.expira_la) {
+      const s = Math.ceil((inv.expira_la - (Date.now() + dif)) / 1000);
+      if (s <= 0) return inchide();
+      ceas.textContent = `Mai ai ${s} secunde să accepți`;
+    }
+  }, 500);
+  document.body.append(el);
+  Kooli.spuneText(`${inv.cu.first_name} te invită la o partidă de șah! Joci?`).catch?.(() => {});
+}
+
 function arataInvitatiaLaJoc(c, inv, dif = 0) {
   const inchide = () => (clearInterval(t), el.remove());
   const ceas = h('small', {});
@@ -3755,7 +3792,7 @@ function jocuriCard(c) {
     h('button', { class: 'f-joc muzeu', onclick: () => muzeuEcran(c, { pagina, api, acasa, confetti: confettiSimplu }) }, h('span', { class: 'ic' }, '🏛️'), h('b', {}, 'Muzeul meu'), h('small', {}, 'Dinozauri și multe altele')),
     daca('lume', h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula'))),
     daca('oras', h('button', { class: 'f-joc oras', onclick: () => orasEcran(c) }, h('span', { class: 'ic' }, '🏙️'), h('b', {}, 'Orașul Isteț'), h('small', {}, 'Condu prin oraș și lucrează'))),
-    daca('sah', h('button', { class: 'f-joc sah', onclick: () => sahFamilie(c) }, h('span', { class: 'ic' }, '♟️'), h('b', {}, 'Școala de șah'), h('small', {}, 'Învață cu Pioni, ia centurile'))),
+    daca('sah', h('button', { class: 'f-joc sah', onclick: () => sahFamilie(c) }, h('span', { class: 'ic' }, '♟️'), h('b', {}, 'Școala de șah'), h('small', {}, 'Învață cu Poni, ia centurile'))),
     daca('culori', h('button', { class: 'f-joc culori', onclick: () => culoriFamilie(c) }, h('span', { class: 'ic' }, '💦'), h('b', {}, 'Bătălia Culorilor'), h('small', {}, 'Stropește și curăță parcul'))),
     daca('meserii', h('button', { class: 'f-joc meserii', onclick: () => meseriiEcran(c) }, h('span', { class: 'ic' }, '👷'), h('b', {}, 'De-a meseriile'), h('small', {}, 'Doctor, pompier, pilot…'))),
     daca('traseu', h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!'))),
@@ -6284,7 +6321,7 @@ function incarcaMotor() {
 
 /** count întrebări din lecțiile date, fără repetări (pe rând din fiecare lecție).
  * nivel (după o lecție animată cu două variante): 'baza' → doar întrebări simple (ca la recapitulare);
- * 'complet' → amestec: una obișnuită, una mai grea. Fără nivel: ca până acum. */
+ * 'complet' / 'integral' → amestec: una obișnuită, una mai grea. Fără nivel: ca până acum. */
 function genereaza(lectiiIds, count, rng = Math.random, nivel = null) {
   const L = window.JOCURI_LECTII;
   const lectii = lectiiIds.map((id) => L.gaseste(id)).filter(Boolean);
@@ -6292,7 +6329,7 @@ function genereaza(lectiiIds, count, rng = Math.random, nivel = null) {
   const vazute = new Set();
   for (let k = 0; out.length < count && k < count * 6; k++) {
     const l = lectii[k % lectii.length];
-    const ex = nivel === 'baza' ? L.exercitiu(l, rng, true) : nivel === 'complet' ? L.exercitiu(l, rng, false, k % 2 === 1) : L.exercitiu(l, rng);
+    const ex = nivel === 'baza' ? L.exercitiu(l, rng, true) : nivel === 'complet' || nivel === 'integral' ? L.exercitiu(l, rng, false, k % 2 === 1) : L.exercitiu(l, rng);
     const cheie = ex.prompt + (ex.visual || '');
     if (vazute.has(cheie) && k < count * 4) continue;
     vazute.add(cheie);
@@ -6504,7 +6541,7 @@ async function lectie(c, l, m, nivel = null, reia = null) {
       h('p', { class: 'f-sub' }, L?.unitate || ''),
       h('h1', {}, l.titlu),
       h('p', { class: 'f-sub' }, `10 întrebări · ai nevoie de ${PRAG} răspunsuri bune din 10 ca să deschizi lecția următoare`),
-      nivel ? h('p', { class: 'f-sub' }, nivel === 'complet' ? '🚀 După lecția Completă: întrebări simple și mai grele' : '🌱 După lecția De bază: întrebări simple') : null,
+      nivel ? h('p', { class: 'f-sub' }, nivel === 'integral' ? '📚 După lecția Completă: întrebări simple și mai grele' : nivel === 'complet' ? '🚀 După lecția Aprofundată: întrebări simple și mai grele' : '🌱 După lecția De bază: întrebări simple') : null,
       h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: start }, '▶ Începe'), h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Drumul'))),
   ));
   function start() {

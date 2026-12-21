@@ -1,7 +1,7 @@
 // ♟️ Școala de șah: treptele (cu centurile lor), lecțiile, colecția de table și piese și verificarea răspunsurilor.
 // Același fișier e folosit în aplicație (ca să arate lecția) și pe server (ca să verifice ce a făcut copilul).
 //
-// O lecție e o listă de pași. Pașii fără `tip` (sau cu tip 'arata') sunt explicațiile lui Pioni; ceilalți sunt
+// O lecție e o listă de pași. Pașii fără `tip` (sau cu tip 'arata') sunt explicațiile lui Poni; ceilalți sunt
 // sarcini pe care copilul le rezolvă pe tablă:
 //  casuta     atinge căsuța `tinta`
 //  atinge     atinge toate căsuțele unde poate merge piesa de pe `piesa`
@@ -17,12 +17,15 @@
 //  rocada     fă rocada (`parte`: 'mica' sau 'mare')
 //  transforma du pionul pe ultimul rând și transformă-l (`in`: piesa cerută; `siSah`: piesa nouă dă șah)
 //  trecere    ia pionul negru în trecere
+//  salveaza   piesa de pe `piesa` e atacată: mut-o pe o căsuță unde nu o poate lua nimeni
+//  furculita  mută o piesă ca să atace deodată două piese negre (regele sau piese, nu pioni)
 // Poziția fiecărui pas: `fen` (+ `ep`, `rocada`, `tura`); dacă lipsește, rămâne cea de la pasul de dinainte.
 import * as R from './sah-reguli.mjs';
 
 const T4 = '4/4/4/4';
 const T6 = '6/6/6/6/6/6';
 const T8 = '8/8/8/8/8/8/8/8';
+const START = R.START_8;
 
 export const TREPTE = [
   {
@@ -31,7 +34,7 @@ export const TREPTE = [
       {
         id: 'tabla', titlu: 'Tabla de șah', icon: '🏁',
         pasi: [
-          { fen: T4, t: 'Salut, {nume}! Eu sunt Pioni, profesorul tău de șah. Kooli învață și el, alături de tine. Începem cu tabla!' },
+          { fen: T4, t: 'Salut, {nume}! Eu sunt Poni, profesorul tău de șah. Kooli învață și el, alături de tine. Începem cu tabla!' },
           { t: 'Tabla de șah e făcută din căsuțe închise și deschise la culoare, puse pe rând. Noi începem cu o tablă mică, de 4 pe 4.' },
           { lumineaza: ['a1', 'b1', 'c1', 'd1'], t: 'Fiecare coloană are o literă: a, b, c, d. Uite rândul de jos: a1, b1, c1, d1.' },
           { lumineaza: ['a1', 'a2', 'a3', 'a4'], t: 'Fiecare rând are un număr. Coloana a are căsuțele a1, a2, a3 și a4.' },
@@ -248,20 +251,87 @@ export const TREPTE = [
       },
     ],
   },
+  {
+    id: 'albastra', centura: 'Centura albastră', culoare: '#3b82f6', margine: '#1d4ed8', titlu: 'Primele strategii', tabla: '8×8',
+    lectii: [
+      {
+        id: 'centrul', titlu: 'Centrul tablei', icon: '🎯',
+        pasi: [
+          { fen: START, rocada: 'KQkq', lumineaza: ['d4', 'e4', 'd5', 'e5'], t: 'Acum știi toate regulile, {nume}! De aici învățăm cum să joci bine. Primul secret: cele patru căsuțe din mijloc se numesc centrul.' },
+          { t: 'Cine are centrul are loc de joacă pentru piese. De aceea, partida începe de obicei cu un pion din mijloc: e4 sau d4.' },
+          { tip: 'alege', t: 'Care e o primă mutare bună?', variante: ['Pionul de pe e2 pe e4', 'Pionul de pe h2 pe h3', 'Calul de pe b1 pe a3'], corect: 0 },
+          { tip: 'atinge', fen: '8/8/8/8/3N4/8/8/8', piesa: 'd4', t: 'Calul din centru e foarte puternic. Atinge toate căsuțele unde poate sări calul de pe d4.' },
+          { tip: 'atinge', fen: '8/8/8/8/8/8/8/N7', piesa: 'a1', t: 'Acum calul e în colț. Atinge căsuțele unde poate sări de aici.' },
+          { tip: 'alege', t: 'Unde e calul mai puternic?', variante: ['În colț: are doar 2 mutări', 'În centru: are 8 mutări'], corect: 1 },
+          { tip: 'kooli', fen: START, rocada: 'KQkq', mutare: ['a2', 'a3'], corect: false, t: 'Kooli începe partida cu pionul de pe a2 pe a3. E o mutare bună?', dece: 'Mutarea e voie, dar nu ajută: pionul de pe margine nu se luptă pentru centru. Mai bine e4 sau d4!' },
+          { tip: 'kooli', mutare: ['d2', 'd4'], corect: true, t: 'Acum Kooli începe cu pionul de pe d2 pe d4. E bine?', dece: 'Bine! Pionul ocupă centrul și le face loc nebunului și reginei.' },
+        ],
+      },
+      {
+        id: 'dezvoltarea', titlu: 'Scoate piesele', icon: '🐎',
+        pasi: [
+          { fen: 'rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR', rocada: 'KQkq', t: 'La început, piesele stau închise în spatele pionilor. Trebuie scoase la joc: întâi caii și nebunii.' },
+          { t: 'Spunem că „dezvolți” piesele. O piesă scoasă la joc ajută; una rămasă acasă doar așteaptă.' },
+          { tip: 'du', tinta: 'f3', max: 1, t: 'Scoate calul de pe g1 spre centru, pe steluță.' },
+          { tip: 'du', fen: 'rnbqkb1r/ppp1pppp/5n2/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R', rocada: 'KQkq', tinta: 'f4', max: 1, t: 'Bravo! Acum scoate nebunul de pe c1 pe steluță.' },
+          { tip: 'kooli', fen: 'rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR', rocada: 'KQkq', mutare: ['d1', 'd3'], corect: false, t: 'Kooli scoate regina chiar de la început. E o idee bună?', dece: 'Nu prea: regina ieșită devreme e alungată de caii și nebunii adversarului și pierzi timp. Întâi caii și nebunii!' },
+          { tip: 'alege', t: 'Ce scoți întâi la începutul partidei?', variante: ['Caii și nebunii', 'Regina', 'Turnurile'], corect: 0 },
+          { tip: 'rocada', fen: 'r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R', rocada: 'KQkq', parte: 'mica', t: 'Ai scos calul și nebunul. Acum pune regele la adăpost: fă rocada mică!' },
+          { t: 'Asta e o deschidere bună: un pion în centru, caii și nebunii scoși, regele la adăpost după rocadă.' },
+        ],
+      },
+      {
+        id: 'apararea', titlu: 'Ai grijă de piese', icon: '🛡️',
+        pasi: [
+          { fen: '8/8/1b5r/3p4/4N3/8/8/8', lumineaza: ['e4'], sageti: [['d5', 'e4']], t: 'Înainte de fiecare mutare, întreabă-te: ce atacă adversarul? Aici pionul negru îți atacă calul.' },
+          { tip: 'salveaza', piesa: 'e4', t: 'Mută calul pe o căsuță unde nu-l poate lua nimeni. Atenție la nebun și la turn!' },
+          { tip: 'kooli', mutare: ['e4', 'f6'], corect: false, t: 'Kooli fuge cu calul pe f6. E bine?', dece: 'Nu e bine: pe f6, turnul negru ia calul.' },
+          { tip: 'salveaza', fen: '8/8/8/8/2n3b1/8/3Q4/8', piesa: 'd2', lumineaza: ['d2'], t: 'Calul negru îți atacă regina! Mut-o într-un loc sigur.' },
+          { tip: 'alege', t: 'Turnul tău e atacat de un pion. Ce faci?', variante: ['Îl muți într-un loc sigur', 'Îl las acolo, poate nu-l ia', 'Mut un pion de pe margine'], corect: 0 },
+          { tip: 'sigur', fen: '8/8/2p5/3n4/8/8/8/b2R4', t: 'Și tu poți căuta piesele lăsate neapărate! Ia o piesă neagră fără să-ți pierzi turnul.' },
+        ],
+      },
+      {
+        id: 'furculita', titlu: 'Furculița', icon: '🍴',
+        pasi: [
+          { fen: 'r3k3/2N5/8/8/8/8/8/4K3', tura: 'b', lumineaza: ['a8', 'e8'], sageti: [['c7', 'a8'], ['c7', 'e8']], t: 'Calul de pe c7 atacă deodată regele și turnul. Se numește furculiță! Regele trebuie să fugă, iar calul ia turnul.' },
+          { tip: 'furculita', fen: 'r3k3/8/8/1N6/8/8/8/4K3', t: 'Fă și tu o furculiță cu calul: atacă deodată regele și turnul negru.' },
+          { tip: 'furculita', fen: 'k1r3q1/8/8/5N2/8/8/8/K7', t: 'Acum atacă deodată turnul și regina neagră.' },
+          { tip: 'furculita', fen: '8/8/8/2n1r3/8/3P4/8/8', t: 'Și pionul poate face furculiță! Atacă deodată calul și turnul.' },
+          { tip: 'furculita', fen: 'n5k1/8/8/8/8/8/8/3QK3', t: 'Regina face furculițe minunate. Dă șah și atacă în același timp calul negru.' },
+          { tip: 'alege', t: 'Ce e o furculiță?', variante: ['O mutare a regelui', 'O piesă care atacă două piese deodată', 'Când pionul ajunge la capăt'], corect: 1 },
+        ],
+      },
+      {
+        id: 'capcane', titlu: 'Capcane de mat', icon: '🪤',
+        pasi: [
+          { fen: 'r1bqkb1r/pppp1Qpp/2n2n2/4p3/2B1P3/8/PPPP1PPP/RNB1K1NR', tura: 'b', lumineaza: ['f7', 'e8'], t: 'Asta e „matul ciobanului”: regina, ajutată de nebun, ia pionul de pe f7 și dă mat. Se întâmplă des la începători!' },
+          { tip: 'mat', fen: 'r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR', rocada: 'KQkq', t: 'Negrul nu a fost atent. Dă și tu matul ciobanului!' },
+          { tip: 'kooli', fen: 'r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR', tura: 'b', mutare: ['g8', 'f6'], corect: false, t: 'Acum Kooli are negrele. Ca să atace regina, scoate calul pe f6. E bine?', dece: 'Greșit! Regina ia pionul de pe f7 și e mat. Regina și nebunul țintesc amândoi f7.' },
+          { tip: 'kooli', mutare: ['g7', 'g6'], corect: true, t: 'Altă încercare: Kooli mută pionul pe g6. E bine?', dece: 'Bine! Pionul alungă regina și închide drumul spre f7.' },
+          { fen: '6k1/5ppp/8/8/8/8/5PPP/6K1', lumineaza: ['f7', 'g7', 'h7'], t: 'Altă capcană: regele închis de propriii pioni, pe ultimul rând. Un turn sau o regină pe rândul lui dă mat!' },
+          { tip: 'mat', fen: '6k1/5ppp/8/8/8/8/5PPP/4R1K1', t: 'Dă mat pe ultimul rând.' },
+          { tip: 'mat', fen: '1k6/7R/8/8/8/8/8/6RK', t: 'Și cu două turnuri, ca pe o scară: unul închide un rând, celălalt dă mat.' },
+          { tip: 'alege', t: 'Cum îți aperi regele de matul pe ultimul rând?', variante: ['Muți un pion din fața regelui, ca să aibă loc de fugă', 'Ții regele în mijlocul tablei', 'Nu muți niciodată turnurile'], corect: 0 },
+          { t: 'Ai învățat primele strategii! Acum le poți încerca în partidele cu Poni: ocupă centrul, scoate piesele, fă rocada și ai grijă de piese.' },
+        ],
+      },
+    ],
+  },
 ];
 
-// treptele care urmează (strategiile, din etapa a treia)
-export const TREPTE_VIITOARE = [{ id: 'albastra', centura: 'Centura albastră', culoare: '#3b82f6', margine: '#1d4ed8', titlu: 'Primele strategii', tabla: '8×8' }];
+// treptele care urmează
+export const TREPTE_VIITOARE = [];
 
 export const LECTII = TREPTE.flatMap((t) => t.lectii.map((l) => ({ ...l, treapta: t.id })));
 export const LECTIE = Object.fromEntries(LECTII.map((l) => [l.id, l]));
-export const SARCINI = new Set(['casuta', 'atinge', 'du', 'ia', 'kooli', 'alege', 'sah', 'scapa', 'mat', 'sigur', 'rocada', 'transforma', 'trecere']);
+export const SARCINI = new Set(['casuta', 'atinge', 'du', 'ia', 'kooli', 'alege', 'sah', 'scapa', 'mat', 'sigur', 'rocada', 'transforma', 'trecere', 'salveaza', 'furculita']);
 export const eSarcina = (p) => SARCINI.has(p.tip);
 
 /** Pașii lecției cu poziția fiecăruia (moștenită de la pasul de dinainte, dacă lipsește). */
 export function pasiCuPozitie(lectie) {
   // înainte de lecția despre transformare, pionul ajuns pe ultimul rând rămâne pion
-  const faraPromo = lectie.treapta !== 'verde';
+  const faraPromo = !['verde', 'albastra'].includes(lectie.treapta);
   let ult = { fen: T4, faraPromo };
   return lectie.pasi.map((p) => {
     if (p.fen) ult = { fen: p.fen, ep: p.ep, rocada: p.rocada, tura: p.tura, faraPromo };
@@ -328,6 +398,10 @@ export function verifica(pp, r) {
           return !!m.promo && (!pp.in || m.promo === pp.in) && (!pp.siSah || R.inSah(dupa, 'b'));
         case 'trecere':
           return !!m.ep;
+        case 'salveaza':
+          return m.de === R.idx(poz, pp.piesa) && !R.atacata(dupa, m.la, 'b');
+        case 'furculita':
+          return R.ataca(dupa, m.la).filter((j) => R.culoare(dupa.b[j]) === 'b' && R.tip(dupa.b[j]) !== 'P').length >= 2;
         default:
           return false;
       }

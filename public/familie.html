@@ -20,6 +20,11 @@
   #app { height: auto; min-height: 100%; overflow: visible; }
   input, select { user-select: text; -webkit-user-select: text; }
   .f-pagina { width: min(640px, 100%); margin: 0 auto; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
+  /* Tabletă ținută orizontal (ex. 10", 1280×800): pagina folosește lățimea ecranului, nu o coloană de telefon. */
+  @media (min-width: 960px) and (orientation: landscape) {
+    .f-pagina { width: min(1160px, 100%); padding: 18px 24px; }
+    .f-jocuri { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
   /* întrebările lecției: bara rămâne sus, întrebarea stă la mijlocul spațiului rămas (aproape de degete) */
   .f-pagina.lectie { min-height: 100vh; min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); box-sizing: border-box; }
   .f-pagina.lectie > .f-card { margin-block: auto; }

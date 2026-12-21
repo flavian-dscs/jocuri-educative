@@ -7,13 +7,14 @@ const { pathToFileURL } = require('node:url');
 const DOSAR = path.join(__dirname, '..', 'public', 'js', 'lectii-animate');
 const HARTA = new Map();
 const MODULE = new Map(); // id → modulul lecției (pentru exercițiile ei)
-const COMPLET = new Map(); // id (De bază) → modulul variantei Complete (`<id>-complet.mjs`)
+const COMPLET = new Map(); // id (De bază) → modulul variantei Aprofundate (`<id>-complet.mjs`; afișată „Aprofundată”)
+const INTEGRAL = new Map(); // id (De bază) → modulul variantei Complete de la clasa a IV-a (`<id>-integral.mjs`; afișată „Completă”)
 let gata = null;
 
 function incarca() {
   if (!gata)
     gata = import(pathToFileURL(path.join(DOSAR, 'index.mjs')).href)
-      .then(async ({ LISTA, COMPLETE = [] }) => {
+      .then(async ({ LISTA, COMPLETE = [], INTEGRALE = [] }) => {
         for (const id of LISTA) {
           const m = await import(pathToFileURL(path.join(DOSAR, `${id}.mjs`)).href);
           if (m.LECTIE) HARTA.set(id, m.LECTIE), MODULE.set(id, m);
@@ -25,7 +26,17 @@ function incarca() {
             const m = await import(pathToFileURL(path.join(DOSAR, `${id}-complet.mjs`)).href);
             if (m.LECTIE?.baza === id) COMPLET.set(id, m);
           } catch (e) {
-            console.error(`Varianta Completă a lecției ${id} nu s-a putut citi:`, e.message);
+            console.error(`Varianta Aprofundată a lecției ${id} nu s-a putut citi:`, e.message);
+          }
+        }
+        // varianta Completă (lecția întreagă), doar la clasa a IV-a, peste De bază și Aprofundată
+        for (const id of INTEGRALE) {
+          if (!HARTA.has(id) || HARTA.get(id).clasa !== 4) continue;
+          try {
+            const m = await import(pathToFileURL(path.join(DOSAR, `${id}-integral.mjs`)).href);
+            if (m.LECTIE?.baza === id) INTEGRAL.set(id, m);
+          } catch (e) {
+            console.error(`Varianta Completă (integrală) a lecției ${id} nu s-a putut citi:`, e.message);
           }
         }
         return HARTA;
@@ -57,8 +68,11 @@ const toate = () => [...HARTA.values()];
 
 /** Are lecția și varianta Completă? (după incarca()) */
 const areComplet = (id) => COMPLET.has(id);
-/** Nivelul cerut, valabil pentru lecție: 'complet' doar dacă lecția are varianta Completă, altfel 'baza'. */
-const nivelValid = (id, nivel) => (nivel === 'complet' && areComplet(id) ? 'complet' : 'baza');
+/** Are lecția și varianta Completă de la clasa a IV-a (`-integral`)? (după incarca()) */
+const areIntegral = (id) => INTEGRAL.has(id);
+/** Nivelul cerut, valabil pentru lecție: 'integral' / 'complet' doar dacă lecția are acea variantă
+ * (o Completă cerută la o lecție fără ea coboară la Aprofundată, apoi la De bază). */
+const nivelValid = (id, nivel) => (nivel === 'integral' && areIntegral(id) ? 'integral' : (nivel === 'complet' || nivel === 'integral') && areComplet(id) ? 'complet' : 'baza');
 
 /** Întrebările unei lecții, pentru jocuri: exercițiile de după lecție și întrebările din lecție,
  * ca { prompt, rostit, choices, corect, sunet }. Variantele rămân în ordinea din lecție.
@@ -69,7 +83,8 @@ function intrebari(id, nivel = 'baza') {
   if (!m) return [];
   const out = [];
   const vazute = new Set();
-  for (const mod of nivelValid(id, nivel) === 'complet' ? [m, COMPLET.get(id)] : [m]) adauga(mod, id, out, vazute);
+  const nv = nivelValid(id, nivel);
+  for (const mod of nv === 'integral' ? [m, COMPLET.get(id), INTEGRAL.get(id)].filter(Boolean) : nv === 'complet' ? [m, COMPLET.get(id)] : [m]) adauga(mod, id, out, vazute);
   return out;
 }
 function adauga(m, id, out, vazute) {
@@ -88,4 +103,4 @@ function adauga(m, id, out, vazute) {
   for (const p of m.PASI || []) if (p.q) pune(p.q.text, p.q.rostit, p.q.var, p.q.corect, p.q.sunet && `/audio/sunete/${p.q.sunet}`);
 }
 
-module.exports = { incarca, lectie, materie, dupaCatalog, toate, intrebari, areComplet, nivelValid };
+module.exports = { incarca, lectie, materie, dupaCatalog, toate, intrebari, areComplet, areIntegral, nivelValid };

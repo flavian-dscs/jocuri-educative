@@ -3,7 +3,7 @@
 .sah-bara .nume { font-weight: 900; }
 .f-btn.verde { background: #16a34a; color: #fff; }
 
-/* Pioni și Kooli, cu bula lor */
+/* Poni și Kooli, cu bula lor */
 .sah-vorbitor { display: flex; gap: 10px; align-items: flex-end; margin: 12px 2px 8px; }
 .sah-vorbitor-img img { width: 64px; height: 64px; object-fit: contain; display: block; }
 .sah-vorbitor-text { flex: 1; min-width: 0; }
@@ -126,3 +126,65 @@
   .sah-bula { font-size: .98rem; padding: 9px 12px; }
   .sah-jocuri { grid-template-columns: 1fr; }
 }
+
+/* 🧩 problemele zilei */
+.sah-zilei { background: #fff; border-radius: 18px; padding: 12px; margin: 12px 0 0; box-shadow: 0 2px 10px rgba(15, 23, 42, .06); }
+.sah-zilei-cap { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.sah-zilei-cap b { display: block; font-size: 1.05rem; }
+.sah-zilei-cap small { color: #64748b; }
+.sah-serie { display: grid; justify-items: center; background: #f1f5f9; border-radius: 14px; padding: 6px 10px; min-width: 70px; }
+.sah-serie b { font-size: 1.2rem; }
+.sah-serie small { font-size: .7rem; color: #64748b; }
+.sah-serie.azi { background: #ffedd5; }
+.sah-zilei-nota { margin: 8px 0 0; font-size: .85rem; color: #9a3412; font-weight: 700; }
+.sah-zilei-nota.mic { color: #64748b; font-weight: 600; font-size: .78rem; margin-top: 4px; }
+.sah-niveluri { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-top: 10px; }
+.sah-nivel { border: 0; border-left: 6px solid var(--nivel, #e2e8f0); border-radius: 14px; background: #f8fafc; padding: 8px 10px; display: grid; grid-template-columns: auto 1fr; column-gap: 8px; text-align: left; font: inherit; cursor: pointer; align-items: center; }
+.sah-nivel .ic { grid-row: span 2; font-size: 1.5rem; }
+.sah-nivel b { font-size: .88rem; }
+.sah-nivel small { font-size: .75rem; color: #64748b; }
+.sah-nivel.inchis { opacity: .55; cursor: default; }
+.sah-puncte { display: flex; justify-content: center; gap: 8px; margin: 6px 0; }
+.sah-punct { border: 2px solid #cbd5e1; background: #fff; border-radius: 999px; min-width: 44px; height: 36px; padding: 0 10px; font: inherit; font-weight: 800; color: #334155; cursor: pointer; }
+.sah-punct.acum { border-color: #f97316; background: #fff7ed; }
+.sah-punct.gata { border-color: #22c55e; background: #f0fdf4; font-size: .8rem; }
+
+/* ♟️ partidele cu Poni și cu familia */
+.sah-joc.mare { grid-column: 1 / -1; background: linear-gradient(135deg, #eff6ff, #fff); box-shadow: inset 0 0 0 2px #93c5fd, 0 2px 10px rgba(15, 23, 42, .08); }
+.sah-joc.lat { width: 100%; }
+.sah-continua { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #fef9c3; border-radius: 14px; padding: 10px 12px; margin: 10px 0 0; font-weight: 700; font-size: .92rem; }
+.sah-culori { display: flex; gap: 8px; margin: 0 0 10px; }
+.sah-culoare { flex: 1; border: 0; border-radius: 14px; background: #fff; box-shadow: inset 0 0 0 2px #e2e8f0; padding: 10px 6px; font: inherit; font-weight: 800; cursor: pointer; }
+.sah-culoare.ales { background: #eff6ff; box-shadow: inset 0 0 0 3px #3b82f6; }
+.sah-pioni-niveluri { display: grid; gap: 8px; }
+.sah-pioni-nivel { border: 0; border-radius: 16px; background: #fff; box-shadow: 0 2px 10px rgba(15, 23, 42, .08); padding: 10px 12px; display: grid; grid-template-columns: auto 1fr auto; column-gap: 10px; align-items: center; text-align: left; font: inherit; cursor: pointer; }
+.sah-pioni-nivel .ic { grid-row: span 2; font-size: 2rem; }
+.sah-pioni-nivel small { color: #64748b; font-size: .8rem; grid-column: 2; }
+.sah-pioni-scor { grid-row: 1 / span 2; grid-column: 3; font-size: .8rem; font-weight: 800; color: #b45309; white-space: nowrap; }
+.sah-pioni-nivel.inchis { opacity: .55; cursor: default; }
+.sah-tura { text-align: center; font-weight: 900; margin: 6px 0 2px; min-height: 1.3em; }
+.sah-tura.negru { color: #334155; }
+.sah-luate { display: flex; flex-wrap: wrap; justify-content: center; min-height: 22px; gap: 0; }
+.sah-luate .sah-piesa-el, .sah-luate > * { width: 22px; height: 22px; }
+.sah-renunt { display: grid; gap: 8px; margin-top: 12px; }
+
+/* 🧑‍🤝‍🧑 șah cu prietenii */
+.sah-insigna { grid-column: 2; justify-self: start; margin-top: 4px; background: #f97316; color: #fff; border-radius: 999px; padding: 2px 10px; font-size: .75rem; font-weight: 800; }
+.sah-prieteni { display: grid; gap: 8px; }
+.sah-prieten-rand { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 14px; padding: 8px 10px; box-shadow: 0 2px 10px rgba(15, 23, 42, .06); }
+.sah-prieten-rand.randul-meu { box-shadow: inset 0 0 0 3px #22c55e, 0 2px 10px rgba(15, 23, 42, .06); }
+.sah-prieten-rand .ic { font-size: 1.4rem; }
+.sah-prieten-rand > div:nth-child(2) { flex: 1; min-width: 0; }
+.sah-prieten-rand b { display: block; }
+.sah-prieten-rand small { color: #64748b; font-size: .8rem; }
+.sah-prieten-btn { display: flex; gap: 6px; }
+.sah-prieteni-alege { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.sah-prieten-alege { border: 0; border-radius: 16px; background: #fff; box-shadow: 0 2px 10px rgba(15, 23, 42, .08); padding: 12px; display: flex; align-items: center; gap: 8px; font: inherit; cursor: pointer; }
+.sah-prieten-alege .ic { font-size: 1.6rem; }
+.sah-prieten-cap { display: flex; justify-content: center; align-items: center; gap: 10px; font-weight: 800; margin-top: 4px; }
+.sah-prieten-cap small { color: #64748b; font-weight: 700; }
+.sah-prieten-cap small.pe-loc { color: #16a34a; }
+.sah-reactie-primita { text-align: center; font-weight: 800; color: #7c3aed; min-height: 1.4em; }
+.sah-reactie-primita.nou { animation: sah-vine .4s ease-out; }
+.sah-reactii { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 8px 0; }
+.sah-reactie { border: 0; border-radius: 999px; background: #f1f5f9; padding: 6px 10px; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; }

@@ -75,7 +75,8 @@ test('serverul: cristale din Laborator, deblocare, alegere, runda cu plafoane, a
     assert.strictEqual(st.cristale_azi, bune);
 
     // plafonul zilei: când e atins, Laboratorul nu mai dă seturi
-    run('UPDATE culori_zi SET cristale = ? WHERE student_id = ?', st.pe_zi, c.id);
+    // (cu INSERT: dacă toate răspunsurile alese la întâmplare au fost greșite, rândul zilei încă nu există)
+    run('INSERT INTO culori_zi (student_id, zi, cristale) VALUES (?, ?, ?) ON CONFLICT (student_id, zi) DO UPDATE SET cristale = excluded.cristale', c.id, require('../server/familie').ziRo(), st.pe_zi);
     assert.strictEqual((await p('POST', `${u}/laborator`, {})).status, 429);
 
     // 🎒 deblocarea: fără destule cristale → 402; cu destule → scade o singură dată și se alege singur

@@ -21,6 +21,8 @@ from scipy import ndimage
 PRAG_LUMINA = 200 if '--lumina' in sys.argv else 999
 # fundal gri și neuniform (mai închis spre colțuri, ca la Clepsi): umbra se măsoară față de fundalul din jur, nu față de alb
 VIGNETA = '--vigneta' in sys.argv
+# silueta închisă cu un disc de N px: pentru personajele cu haine albe pe fundal alb (--inchide=N)
+INCHIDE = next((int(x[10:]) for x in sys.argv if x.startswith('--inchide=')), 0)
 
 
 def fara_fundal(rgb):
@@ -34,6 +36,11 @@ def fara_fundal(rgb):
     etichete, _ = ndimage.label(deschis)
     margine = np.unique(np.concatenate([etichete[0], etichete[-1], etichete[:, 0], etichete[:, -1]]))
     fundal = np.isin(etichete, margine[margine > 0])
+    if INCHIDE:
+        # haine albe lipite de fundalul alb (cămașa lui Ursi): conturul are goluri, deci închidem silueta
+        disc = np.hypot(*np.mgrid[-INCHIDE:INCHIDE + 1, -INCHIDE:INCHIDE + 1]) <= INCHIDE
+        silueta = ndimage.binary_fill_holes(ndimage.binary_closing(np.pad(~fundal, INCHIDE), disc))[INCHIDE:-INCHIDE, INCHIDE:-INCHIDE]
+        fundal &= ~silueta
     # puncte rătăcite (din umbra cu „purici” a GIF-ului): păstrăm doar personajul, adică bucățile mari
     corp, n = ndimage.label(~fundal)
     if n > 1:

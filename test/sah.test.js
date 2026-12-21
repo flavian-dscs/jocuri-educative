@@ -125,7 +125,8 @@ test('serverul: lecțiile pe rând, steluțele, bănuții, centura, Războiul pi
     const c = (await p('POST', '/copii', { first_name: 'Dan', grade: 2, gender: 'M' })).body.copil;
     const u = `/copii/${c.id}/sah`;
     let st = (await p('GET', u)).body;
-    assert.strictEqual(st.trepte.length, 4);
+    assert.strictEqual(st.trepte.length, 5);
+    assert.deepStrictEqual(st.viitoare, []);
     assert.deepStrictEqual(st.trepte[0].lectii.map((l) => l.deschisa), [true, false, false, false, false]);
     assert.strictEqual(st.centura, null);
     assert.strictEqual(st.razboi.deschis, false);
@@ -217,6 +218,297 @@ test('serverul: lecțiile pe rând, steluțele, bănuții, centura, Războiul pi
     st = (await p('GET', u)).body;
     assert.strictEqual(st.colectie.tabla, 'lemn');
     assert.ok(st.colectie.seturi.find((x) => x.id === 'aur').are);
+  } finally {
+    server.close();
+  }
+});
+
+test('problemele zilei: o singură rezolvare fiecare, niveluri cu centuri, steluțe, indiciu, bănuți, seria zilelor', async () => {
+  const P = require('../public/js/sah-probleme.mjs');
+  const pp = ([fen, tip]) => ({ tip, poz: { fen } });
+  const bune = (x) => {
+    const poz = S.pozitie(x);
+    return R.legale(poz).map((m) => ({ de: R.nume(poz, m.de), la: R.nume(poz, m.la), promo: m.promo })).filter((m) => S.verifica(x, m));
+  };
+  // banca: 5 niveluri, fiecare problemă cu exact o rezolvare
+  assert.strictEqual(P.NIVELURI.length, 5);
+  for (const lista of P.PROBLEME) {
+    assert.ok(lista.length >= 30);
+    for (const x of lista) assert.strictEqual(new Set(bune(pp(x)).map((m) => m.de + m.la)).size, 1, x[0]);
+  }
+
+  const { createApp } = require('../server/index');
+  const { run } = require('../server/db');
+  const Sah = require('../server/sah');
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  let cookie = '';
+  const p = async (method, url, body) => {
+    const res = await fetch(root + '/api/familie' + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+    const set = res.headers.get('set-cookie');
+    if (set) cookie = set.split(';')[0];
+    return { status: res.status, body: await res.json() };
+  };
+  const zi = (d) => (process.env.ZI_AZI = d);
+  try {
+    zi('2027-03-01');
+    await p('POST', '/inscriere', { email: 'sah-probleme@ex.ro', password: 'parola123', acord: true });
+    const c = (await p('POST', '/copii', { first_name: 'Ioana', grade: 3, gender: 'F' })).body.copil;
+    const u = `/copii/${c.id}/sah`;
+    const sol = (n, k) => {
+      const x = Sah.__problema(process.env.ZI_AZI, n, k);
+      return bune({ tip: x.tip, poz: { fen: x.fen } })[0];
+    };
+    const gresita = (n, k) => {
+      const x = Sah.__problema(process.env.ZI_AZI, n, k);
+      const poz = R.din(x.fen);
+      const s = sol(n, k);
+      const m = R.legale(poz).find((y) => R.nume(poz, y.de) + R.nume(poz, y.la) !== s.de + s.la);
+      return { de: R.nume(poz, m.de), la: R.nume(poz, m.la) };
+    };
+    let st = (await p('GET', u)).body;
+    assert.strictEqual(st.probleme.niveluri.length, 5);
+    assert.strictEqual(st.probleme.niveluri[0].deschis, false);
+    assert.strictEqual(st.probleme.niveluri[0].probleme[0].fen, undefined, 'nivelul închis nu arată pozițiile');
+    assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).status, 403);
+
+    // centura albă deschide nivelul 1
+    run("INSERT INTO sah_centuri (student_id, centura) VALUES (?, 'alba')", c.id);
+    st = (await p('GET', u)).body;
+    assert.strictEqual(st.probleme.niveluri[0].deschis, true);
+    assert.strictEqual(st.probleme.niveluri[0].probleme.length, 3);
+    assert.strictEqual(st.probleme.niveluri[1].deschis, false);
+    assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: { de: 'a1', la: 'h8' } })).status, 400);
+
+    // o greșeală, apoi bine: 2 steluțe, 2 bănuți, primul abțibild
+    let r = (await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: gresita(1, 0) })).body;
+    assert.strictEqual(r.corect, false);
+    r = (await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).body;
+    assert.deepStrictEqual([r.corect, r.stele, r.bani, r.serie], [true, 2, 2, 1]);
+    assert.ok(r.abtibilduri_noi.some((a) => a.cheie === 'sah-problema'));
+    assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).body.deja, true);
+    // indiciul arată piesa bună și lasă cel mult 2 steluțe
+    assert.strictEqual((await p('POST', `${u}/indiciu`, { nivel: 1, k: 1 })).body.de, sol(1, 1).de);
+    assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 1, mutare: sol(1, 1) })).body.stele, 2);
+    assert.strictEqual((await p('POST', `${u}/problema`, { nivel: 1, k: 2, mutare: sol(1, 2) })).body.stele, 3);
+
+    // bănuți cel mult pentru 6 probleme pe zi
+    run("INSERT INTO sah_centuri (student_id, centura) VALUES (?, 'galbena'), (?, 'portocalie')", c.id, c.id);
+    const plati = [];
+    for (const [n, k] of [[2, 0], [2, 1], [2, 2], [3, 0]]) plati.push((await p('POST', `${u}/problema`, { nivel: n, k, mutare: sol(n, k) })).body.bani);
+    assert.deepStrictEqual(plati, [2, 2, 2, 0]);
+
+    // seria: 3 zile la rând → +5 bănuți; o zi sărită o resetează
+    zi('2027-03-02');
+    r = (await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).body;
+    assert.strictEqual(r.serie, 2);
+    zi('2027-03-03');
+    r = (await p('POST', `${u}/problema`, { nivel: 1, k: 0, mutare: sol(1, 0) })).body;
+    assert.deepStrictEqual([r.serie, r.premii, r.bani], [3, [{ zile: 3, bani: 5 }], 7]);
+    zi('2027-03-05');
+    st = (await p('GET', u)).body;
+    assert.deepStrictEqual([st.probleme.serie, st.probleme.serie_azi], [0, false]);
+    // problemele se schimbă de la o zi la alta
+    assert.notStrictEqual(Sah.__problema('2027-03-05', 1, 0).fen, Sah.__problema('2027-03-06', 1, 0).fen);
+  } finally {
+    delete process.env.ZI_AZI;
+    server.close();
+  }
+});
+
+test('Poni joacă: mutări voie, nu ratează matul, câștigă finalurile ușoare', () => {
+  const AI = require('../public/js/sah-pioni.mjs');
+  let rnd = 7;
+  const aleator = () => ((rnd = (rnd * 16807) % 2147483647) / 2147483647);
+  // matul într-o mutare: nivelurile 2 și 3 îl găsesc mereu
+  for (const n of [2, 3]) {
+    const poz = R.din('6k1/5ppp/8/8/8/8/8/R5K1');
+    const m = AI.mutarePioni(poz, n, { rnd: aleator });
+    assert.strictEqual(R.stare(R.muta(poz, m)), 'mat');
+  }
+  // nivelul 3 nu lasă regina neapărată
+  const poz = R.din('4k3/8/8/3p4/8/8/8/3QK3');
+  const m = AI.mutarePioni(poz, 3, { rnd: aleator });
+  assert.ok(!(R.nume(poz, m.la) === 'd5' && poz.b[m.de] === 'Q') || !R.atacata(R.muta(poz, m), m.la, 'b'));
+  // turn contra rege: nivelul 3 dă mat
+  let p = R.din('8/8/8/4k3/8/8/8/R3K3');
+  const vazute = new Map();
+  let f = null;
+  for (let i = 0; i < 120 && !(f = AI.finalPartida(p, vazute, i)); i++) {
+    p = R.muta(p, AI.mutarePioni(p, p.tura === 'w' ? 3 : 1, { rnd: aleator, vazute }));
+    vazute.set(AI.cheie(p), (vazute.get(AI.cheie(p)) || 0) + 1);
+  }
+  assert.deepStrictEqual(f, { cum: 'mat', castiga: 'w' });
+  // remizele
+  assert.ok(AI.materialInsuficient(R.din('8/8/8/3k4/8/8/4KN2/8')));
+  assert.deepStrictEqual(AI.finalPartida(R.din('k7/2Q5/1K6/8/8/8/8/8', { tura: 'b' })), { cum: 'pat', castiga: null });
+});
+
+test('partidele: cu Poni (niveluri pe rând, bănuți cu plafon) și cu familia', async () => {
+  const { createApp } = require('../server/index');
+  const { run } = require('../server/db');
+  const Sah = require('../server/sah');
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  let cookie = '';
+  const p = async (method, url, body) => {
+    const res = await fetch(root + '/api/familie' + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+    const set = res.headers.get('set-cookie');
+    if (set) cookie = set.split(';')[0];
+    return { status: res.status, body: await res.json() };
+  };
+  const mut = (s) => s.split(' ').map((x) => ({ de: x.slice(0, 2), la: x.slice(2, 4) }));
+  const CIOBAN = mut('e2e4 e7e5 f1c4 b8c6 d1h5 g8f6 h5f7'); // albul dă mat
+  const NEBUN = mut('f2f3 e7e5 g2g4 d8h4'); // negrul dă mat
+  try {
+    await p('POST', '/inscriere', { email: 'sah-partide@ex.ro', password: 'parola123', acord: true });
+    const c = (await p('POST', '/copii', { first_name: 'Mara', grade: 2, gender: 'F' })).body.copil;
+    const u = `/copii/${c.id}/sah`;
+    let st = (await p('GET', u)).body;
+    assert.strictEqual(st.partide.deschise, false);
+    assert.strictEqual((await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 1, mutari: CIOBAN })).status, 403);
+    run("INSERT INTO sah_lectii (student_id, lectie, stele) VALUES (?, 'matul', 3)", c.id);
+    st = (await p('GET', u)).body;
+    assert.strictEqual(st.partide.deschise, true);
+    assert.deepStrictEqual(st.partide.pioni.map((x) => x.deschis), [true, false, false]);
+    assert.strictEqual((await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 2, mutari: CIOBAN })).status, 403, 'nivelul 2 e închis');
+    assert.strictEqual((await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 1, mutari: mut('e2e5') })).status, 400, 'mutare care nu e voie');
+    assert.strictEqual((await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 1, mutari: CIOBAN.slice(0, 4) })).status, 400, 'neterminată');
+    assert.strictEqual((await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 1, mutari: [...CIOBAN, { de: 'e8', la: 'e7' }] })).status, 400, 'după mat nu se mai mută');
+
+    // victorie cu albele: bănuți, nivelul 2 se deschide, abțibild
+    let r = (await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 1, culoare: 'w', mutari: CIOBAN })).body;
+    assert.deepStrictEqual([r.rezultat.rezultat, r.rezultat.cum, r.rezultat.bani], ['castig', 'mat', Sah.BANI_PARTIDA[0]]);
+    assert.strictEqual(r.rezultat.nivel_nou.n, 2);
+    assert.strictEqual(r.coins, Sah.BANI_PARTIDA[0]);
+    assert.ok(r.abtibilduri_noi.some((a) => a.cheie === 'sah-pioni'));
+    // cu negrele, la nivelul 2
+    r = (await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 2, culoare: 'b', mutari: NEBUN })).body;
+    assert.deepStrictEqual([r.rezultat.rezultat, r.rezultat.bani], ['castig', Sah.BANI_PARTIDA[1]]);
+    assert.strictEqual(r.rezultat.nivel_nou.n, 3);
+    // pierdere și renunțare
+    r = (await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 3, culoare: 'b', mutari: CIOBAN })).body;
+    assert.deepStrictEqual([r.rezultat.rezultat, r.rezultat.bani], ['pierdere', 0]);
+    r = (await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 3, culoare: 'w', mutari: CIOBAN.slice(0, 3), renunt: true })).body;
+    assert.deepStrictEqual([r.rezultat.rezultat, r.rezultat.cum], ['pierdere', 'renunt']);
+    // repetarea de trei ori: remiză
+    const rep = mut('g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8');
+    r = (await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 3, mutari: rep })).body;
+    assert.deepStrictEqual([r.rezultat.rezultat, r.rezultat.cum], ['remiza', 'repetare']);
+    // plafonul pe zi
+    const noi = [];
+    for (let i = 0; i < Sah.PARTIDE_PLATITE; i++) {
+      r = (await p('POST', `${u}/partida`, { cu: 'pioni', nivel: 3, mutari: CIOBAN })).body;
+      noi.push(...(r.abtibilduri_noi || []).map((a) => a.cheie));
+    }
+    assert.strictEqual(r.rezultat.bani, 0, 'plafonul');
+    assert.strictEqual(r.partide.platite_azi, Sah.PARTIDE_PLATITE);
+    assert.ok(noi.includes('sah-campion'));
+    assert.strictEqual(r.partide.pioni[2].castigate, Sah.PARTIDE_PLATITE);
+
+    // cu familia: fără bănuți, cine renunță pierde
+    const banii = r.coins;
+    r = (await p('POST', `${u}/partida`, { cu: 'familie', mutari: NEBUN })).body;
+    assert.deepStrictEqual([r.rezultat.rezultat, r.rezultat.bani, r.coins], ['negru', 0, banii]);
+    assert.ok(r.abtibilduri_noi.some((a) => a.cheie === 'sah-familie'));
+    r = (await p('POST', `${u}/partida`, { cu: 'familie', mutari: CIOBAN.slice(0, 2), renunt: 'w' })).body;
+    assert.strictEqual(r.rezultat.rezultat, 'negru');
+    assert.strictEqual(r.partide.familie, 2);
+  } finally {
+    server.close();
+  }
+});
+
+test('șah cu prietenii: invitație, mutări verificate, rândul, reacții din listă, final și bănuți', async () => {
+  const { createApp } = require('../server/index');
+  const { run } = require('../server/db');
+  const SP = require('../server/sah-prieteni');
+  const server = createApp().listen(0);
+  await new Promise((r) => server.once('listening', r));
+  const root = `http://localhost:${server.address().port}`;
+  const client = () => {
+    let cookie = '';
+    return async (method, url, body) => {
+      const res = await fetch(root + '/api/familie' + url, { method, headers: { 'Content-Type': 'application/json', cookie }, body: body && JSON.stringify(body) });
+      const set = res.headers.get('set-cookie');
+      if (set) cookie = set.split(';')[0];
+      return { status: res.status, body: await res.json() };
+    };
+  };
+  const pa = client();
+  const pb = client();
+  try {
+    await pa('POST', '/inscriere', { email: 'sah-prieten-a@ex.ro', password: 'parola123', acord: true });
+    await pb('POST', '/inscriere', { email: 'sah-prieten-b@ex.ro', password: 'parola123', acord: true });
+    const a = (await pa('POST', '/copii', { first_name: 'Ana', grade: 2, gender: 'F' })).body.copil;
+    const b = (await pb('POST', '/copii', { first_name: 'Dan', grade: 3, gender: 'M' })).body.copil;
+    const ua = `/copii/${a.id}/sah/prieteni`;
+    const ub = `/copii/${b.id}/sah/prieteni`;
+    // închis înainte de lecția despre mat; doar cu prietenii
+    assert.strictEqual((await pa('POST', ua, { spre: b.id })).status, 403);
+    for (const id of [a.id, b.id]) run("INSERT INTO sah_lectii (student_id, lectie, stele) VALUES (?, 'matul', 3)", id);
+    assert.strictEqual((await pa('POST', ua, { spre: b.id })).status, 400, 'nu sunt prieteni');
+    run("INSERT INTO prietenii (din, spre, stare) VALUES (?, ?, 'prieteni')", a.id, b.id);
+    assert.ok((await pa('GET', ua)).body.prieteni.some((x) => x.id === b.id));
+
+    // invitație pe rând, Ana are albele
+    let r = await pa('POST', ua, { spre: b.id, mod: 'rand', culoare: 'w' });
+    assert.strictEqual(r.status, 201);
+    const pid = r.body.id;
+    assert.strictEqual(r.body.eu, 'w');
+    assert.strictEqual((await pa('POST', ua, { spre: b.id, mod: 'live' })).status, 409, 'o singură invitație deschisă');
+    assert.strictEqual((await pb('GET', `/copii/${b.id}/joc-online`)).body.sah.length, 0, 'invitația pe rând nu apare ca fereastră');
+    let lb = (await pb('GET', ub)).body;
+    assert.strictEqual(lb.invitatii.length, 1);
+    assert.strictEqual((await pa('POST', `${ua}/${pid}/accept`, {})).status, 400, 'gazda nu acceptă singură');
+    r = await pb('POST', `${ub}/${pid}/accept`, {});
+    assert.strictEqual(r.body.stare, 'joc');
+    assert.strictEqual(r.body.eu, 'b');
+
+    // mutările: rândul, legalitatea, numărul așteptat
+    assert.strictEqual((await pb('POST', `${ub}/${pid}/muta`, { de: 'e7', la: 'e5' })).status, 409, 'nu e rândul negrului');
+    assert.strictEqual((await pa('POST', `${ua}/${pid}/muta`, { de: 'e2', la: 'e5' })).status, 400, 'mutare care nu e voie');
+    // cererea lungă a lui Dan se trezește când mută Ana
+    const ev = (await pb('GET', `${ub}/${pid}`)).body.ev;
+    const asteapta = pb('GET', `${ub}/${pid}?dupa=${ev}`);
+    await new Promise((x) => setTimeout(x, 100));
+    r = await pa('POST', `${ua}/${pid}/muta`, { de: 'e2', la: 'e4', n: 0 });
+    assert.strictEqual(r.body.randul_meu, false);
+    const trezit = (await asteapta).body;
+    assert.deepStrictEqual(trezit.mutari, [{ de: 'e2', la: 'e4', promo: null }]);
+    assert.strictEqual(trezit.randul_meu, true);
+    assert.strictEqual((await pb('GET', ub)).body.randul_meu, 1);
+    assert.strictEqual((await pb('POST', `${ub}/${pid}/muta`, { de: 'e7', la: 'e5', n: 0 })).status, 409, 'tabla s-a schimbat între timp');
+
+    // reacții: doar din listă, nu prea des
+    assert.strictEqual((await pb('POST', `${ub}/${pid}/reactie`, { r: 99 })).status, 400);
+    r = await pb('POST', `${ub}/${pid}/reactie`, { r: 1 });
+    assert.deepStrictEqual(r.body.reactii.at(-1), { n: 1, cine: 'b', r: 1 });
+    assert.strictEqual((await pb('POST', `${ub}/${pid}/reactie`, { r: 2 })).status, 429);
+
+    // matul ciobanului: Ana câștigă, primește bănuți
+    const restul = [['e7', 'e5'], ['f1', 'c4'], ['b8', 'c6'], ['d1', 'h5'], ['g8', 'f6'], ['h5', 'f7']];
+    for (const [i, [de, la]] of restul.entries()) r = await (i % 2 ? pa : pb)('POST', `${i % 2 ? ua : ub}/${pid}/muta`, { de, la });
+    assert.strictEqual(r.body.stare, 'gata');
+    assert.deepStrictEqual([r.body.rezultat, r.body.cum, r.body.castigat, r.body.bani], ['alb', 'mat', true, SP.BANI_VICTORIE]);
+    assert.ok(r.body.abtibilduri_noi?.some((x) => x.cheie === 'sah-prieten') ?? true);
+    lb = (await pb('GET', `${ub}/${pid}`)).body;
+    assert.strictEqual(lb.castigat, false);
+    assert.strictEqual((await pb('POST', `${ub}/${pid}/muta`, { de: 'a7', la: 'a6' })).status, 409, 'partida s-a terminat');
+
+    // invitație live: apare ca fereastră, se poate refuza; apoi o partidă la care Dan renunță repede (fără bănuți)
+    r = await pa('POST', ua, { spre: b.id, mod: 'live', culoare: 'b' });
+    assert.strictEqual((await pb('GET', `/copii/${b.id}/joc-online`)).body.sah[0].id, r.body.id);
+    await pb('POST', `${ub}/${r.body.id}/refuz`, {});
+    assert.strictEqual((await pb('GET', `/copii/${b.id}/joc-online`)).body.sah.length, 0);
+    r = await pa('POST', ua, { spre: b.id, mod: 'live', culoare: 'b' });
+    const p2 = r.body.id;
+    await pb('POST', `${ub}/${p2}/accept`, {});
+    r = await pb('POST', `${ub}/${p2}/renunt`, {});
+    assert.deepStrictEqual([r.body.rezultat, r.body.cum, r.body.castigat], ['negru', 'renunt', false]);
+    assert.strictEqual((await pa('GET', `${ua}/${p2}`)).body.bani, 0, 'renunțarea la început nu dă bănuți');
   } finally {
     server.close();
   }

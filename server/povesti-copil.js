@@ -108,11 +108,10 @@ function scris(s, body = {}) {
 
 /** Pentru raportul părintelui: câte povești a citit între două zile (inclusiv). */
 function pentruParinte(studentId, de, pana) {
-  const r = one(
-    "SELECT COUNT(*) AS n, SUM(CASE WHEN fel = 'noapte' THEN 1 ELSE 0 END) AS noapte, SUM(CASE WHEN fel = 'carte' AND stele = 3 THEN 1 ELSE 0 END) AS trei FROM povesti_copil WHERE student_id = ? AND date(ultima_la) BETWEEN ? AND ?",
-    studentId, de, pana,
-  );
-  return { citite: r?.n || 0, noapte: r?.noapte || 0, trei_stele: r?.trei || 0 };
+  // ultima_la e în UTC: luăm o zi în plus înainte și filtrăm după ziua din România
+  const rows = all('SELECT fel, stele, ultima_la FROM povesti_copil WHERE student_id = ? AND date(ultima_la) BETWEEN ? AND ?', studentId, F.plusZile(de, -1), pana)
+    .filter((r) => { const z = F.ziRoDin(r.ultima_la); return z >= de && z <= pana; });
+  return { citite: rows.length, noapte: rows.filter((r) => r.fel === 'noapte').length, trei_stele: rows.filter((r) => r.fel === 'carte' && r.stele === 3).length };
 }
 
 module.exports = { stare, citita, scris, pentruParinte, steleDin, BANUTI_STEA, BANUTI_ZI };

@@ -2,12 +2,12 @@
 // Imaginile: /img/mascote/<nume>-192.webp și -512.webp (fundal transparent).
 export const MASCOTA = {
   matematica: 'cifo', romana: 'bipo', engleza: 'feni', franceza: 'feni', germana: 'feni', stiinte: 'labo', istorie: 'clepsi', geografie: 'globi',
-  muzica: 'noti', arte: 'penso', rutiera: 'semi', financiara: 'banu', ecologie: 'frunzi', sport: 'iepu', sah: 'pioni', online: 'scutu',
-  civica: 'bali', dezvoltare: 'inimi', siguranta: 'trusi', cultura: 'bufi', traditii: 'hori', stiai: 'sclipi',
+  muzica: 'noti', arte: 'penso', rutiera: 'semi', financiara: 'banu', ecologie: 'frunzi', sport: 'iepu', sah: 'poni', online: 'scutu',
+  civica: 'bali', dezvoltare: 'inimi', siguranta: 'trusi', cultura: 'bufi', traditii: 'ursi', stiai: 'sclipi',
 };
 export const NUME_MASCOTA = {
   kooli: 'Kooli', koolif: 'Kooli', cifo: 'Cifo', bipo: 'Bipo', feni: 'Feni', labo: 'Labo', clepsi: 'Clepsi', globi: 'Globi', noti: 'Noti', penso: 'Penso', semi: 'Semi',
-  banu: 'Banu', frunzi: 'Frunzi', iepu: 'Iepu', pioni: 'Pioni', scutu: 'Scutu', bali: 'Bali', inimi: 'Inimi', trusi: 'Trusi', bufi: 'Bufi', hori: 'Hori', sclipi: 'Sclipi',
+  banu: 'Banu', frunzi: 'Frunzi', iepu: 'Iepu', poni: 'Poni', scutu: 'Scutu', bali: 'Bali', inimi: 'Inimi', trusi: 'Trusi', bufi: 'Bufi', ursi: 'Ursi', sclipi: 'Sclipi',
 };
 export const mascotaMaterie = (s) => MASCOTA[s] || 'kooli';
 export const srcMascota = (nume, mare = false) => `/img/mascote/${nume}-${mare ? 512 : 192}.webp`;

@@ -327,7 +327,7 @@ router.get('/copii/:id/drum', async (req, res) => {
         if (l.doarAnimata) continue; // pregătitoarea: lecțiile sunt chiar cele animate
         const a = LA.dupaCatalog(l.id);
         // complet: lecția are și varianta Completă (copilul alege); nivel: cel mai mare terminat (1 / 2)
-        if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id), complet: LA.areComplet(a.id), nivel: niveluri.get(a.id) || 0 };
+        if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id), complet: LA.areComplet(a.id), integral: LA.areIntegral(a.id), nivel: niveluri.get(a.id) || 0 };
       }
   require('../test-unitate').peDrum(s, d); // 🎓 testul de la finalul fiecărei unități
   res.json({ ...d, promisiune: Pr.stare(s.id), saptamana: F.tintaSaptamana(s.id), exerseaza: require('../harta-mea').pentruCopil(s, d), stiai: require('../stiai').azi(s) });
@@ -635,7 +635,7 @@ router.get('/copii/:id/raport', (req, res) => {
   const prov = TS.pentruParinte(s.id, 60).find((x) => x.saptamana === r.de) || null;
   const bonus = one('SELECT COUNT(*) AS seturi, COALESCE(SUM(trecut), 0) AS castigate, COALESCE(SUM(sec), 0) / 60 AS minute FROM timp_bonus WHERE student_id = ? AND zi BETWEEN ? AND ? AND corecte IS NOT NULL', s.id, r.de, r.pana);
   const povesti = require('../povesti-copil').pentruParinte(s.id, r.de, r.pana);
-  const unitati = require('../test-unitate').pentruParinte(s.id).filter((x) => x.la.slice(0, 10) >= r.de && x.la.slice(0, 10) <= r.pana);
+  const unitati = require('../test-unitate').pentruParinte(s.id).filter((x) => { const z = F.ziRoDin(x.la); return z >= r.de && z <= r.pana; });
   res.json({ ...r, provocare: prov, timp_bonus: bonus.seturi ? bonus : null, povesti: povesti.citite ? povesti : null, unitati: unitati.length ? unitati : null });
 });
 
@@ -655,15 +655,17 @@ router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
   if (!l) throw new HttpError(404, 'Lecția nu există.');
   const total = int(req.body?.total, 'Totalul', { min: 1, max: 30 });
   const corecte = int(req.body?.corecte, 'Răspunsurile corecte', { min: 0, max: total });
-  // varianta Completă se socotește doar dacă lecția o are și dacă s-au dat destule întrebări; altfel, De bază
-  const nivel = LA.nivelValid(l.id, req.body?.nivel) === 'complet' && total >= F.ANIMATA.min_complet ? 'complet' : 'baza';
+  // varianta Aprofundată („complet”) / Completă de la clasa a IV-a („integral”) se socotește doar dacă lecția o are
+  // și dacă s-au dat destule întrebări; altfel, nivelul de dedesubt
+  const nv = LA.nivelValid(l.id, req.body?.nivel);
+  const nivel = nv === 'integral' && total >= F.ANIMATA.min_integral ? 'integral' : nv !== 'baza' && total >= F.ANIMATA.min_complet ? 'complet' : 'baza';
   F.adaugaTimp(s.id, req.body?.sec);
   // o lecție urmărită până la capăt: 1–3 steluțe (o dată pe zi pentru aceeași lecție);
   // varianta Completă: încă 2 steluțe (tot o dată pe zi), ca registru separat, ca 1–3 să rămână nota lecției
   const n = corecte >= total - 1 ? 3 : corecte >= total * 0.6 ? 2 : 1;
   const dejaBaza = Pr.azi(s.id, 'animata', l.id);
-  const dejaComplet = nivel === 'complet' && Pr.azi(s.id, 'complet', l.id);
-  const repetata = nivel === 'complet' ? dejaBaza && dejaComplet : dejaBaza;
+  const dejaComplet = nivel !== 'baza' && Pr.azi(s.id, nivel, l.id);
+  const repetata = nivel !== 'baza' ? dejaBaza && dejaComplet : dejaBaza;
   let st = { adaugate: 0, promisiune: Pr.stare(s.id), atinsaAcum: false };
   let r = { xp: 0, coins: 0, banuti: 0 };
   let bonus = 0;
@@ -683,8 +685,8 @@ router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
   if (!repetata) {
     r = F.rasplataAnimata(s, l.id, nivel, corecte);
     if (!dejaBaza) st = Pr.adaugaStele(s, n, 'animata', l.id);
-    if (nivel === 'complet' && !dejaComplet) {
-      const b = Pr.adaugaStele(s, F.ANIMATA.bonus_complet, 'complet', l.id);
+    if (nivel !== 'baza' && !dejaComplet) {
+      const b = Pr.adaugaStele(s, nivel === 'integral' ? F.ANIMATA.bonus_integral : F.ANIMATA.bonus_complet, nivel, l.id);
       bonus = b.adaugate;
       st = { adaugate: st.adaugate + b.adaugate, promisiune: b.promisiune, atinsaAcum: st.atinsaAcum || b.atinsaAcum };
     }
@@ -818,7 +820,7 @@ router.get('/jocuri-clasice', (req, res) => {
 router.post('/copii/:id/joc-clasic/rezultat', (req, res) => res.json(JO.rezultatAcasa(copilul(req), req.body || {})));
 router.get('/copii/:id/joc-online', (req, res) => {
   const s = copilul(req);
-  res.json({ ...JO.pentruCopil(s), grupuri: require('../grup').invitatii(s) });
+  res.json({ ...JO.pentruCopil(s), grupuri: require('../grup').invitatii(s), sah: require('../sah-prieteni').invitatiiLive(s) });
 });
 // 👫 jocurile în grup (până la 20 de copii): gazda deschide camera și invită; intrarea e pe /ws/grup
 const Gr = require('../grup');
@@ -1015,12 +1017,25 @@ router.post('/copii/:id/oras/raspuns', (req, res) => {
 });
 router.post('/copii/:id/oras/semafor', (req, res) => res.json(Or.semafor(copilul(req), req.body?.opriri)));
 
-// ---------- ♟️ Școala de șah: lecțiile cu Pioni, centurile, Războiul pionilor, colecția ----------
+// ---------- ♟️ Școala de șah: lecțiile cu Poni, centurile, Războiul pionilor, colecția ----------
 const Sah = require('../sah');
 router.get('/copii/:id/sah', (req, res) => res.json(Sah.pentruCopil(copilul(req))));
 router.post('/copii/:id/sah/lectie', (req, res) => res.json(Sah.lectie(copilul(req), req.body || {})));
 router.post('/copii/:id/sah/razboi', (req, res) => res.json(Sah.razboi(copilul(req), req.body || {})));
 router.post('/copii/:id/sah/colectie', (req, res) => res.json(Sah.colectie(copilul(req), req.body || {})));
+router.post('/copii/:id/sah/problema', (req, res) => res.json(Sah.rezolva(copilul(req), req.body || {})));
+router.post('/copii/:id/sah/indiciu', (req, res) => res.json(Sah.indiciu(copilul(req), req.body || {})));
+router.post('/copii/:id/sah/partida', (req, res) => res.json(Sah.partida(copilul(req), req.body || {})));
+// ♟️ șah cu prietenii: live sau pe rând, doar cu reacții din listă
+const SP = require('../sah-prieteni');
+router.get('/copii/:id/sah/prieteni', (req, res) => res.json(SP.pentruCopil(copilul(req))));
+router.post('/copii/:id/sah/prieteni', (req, res) => res.status(201).json(SP.invita(copilul(req), req.body || {})));
+router.get('/copii/:id/sah/prieteni/:pid', async (req, res) => res.json(await SP.urmareste(copilul(req), req.params.pid, req.query.dupa, res)));
+router.post('/copii/:id/sah/prieteni/:pid/accept', (req, res) => res.json(SP.accepta(copilul(req), req.params.pid)));
+router.post('/copii/:id/sah/prieteni/:pid/refuz', (req, res) => res.json(SP.refuza(copilul(req), req.params.pid)));
+router.post('/copii/:id/sah/prieteni/:pid/muta', (req, res) => res.json(SP.muta(copilul(req), req.params.pid, req.body || {})));
+router.post('/copii/:id/sah/prieteni/:pid/renunt', (req, res) => res.json(SP.renunta(copilul(req), req.params.pid)));
+router.post('/copii/:id/sah/prieteni/:pid/reactie', (req, res) => res.json(SP.reactie(copilul(req), req.params.pid, req.body?.r)));
 // 🎨 Bătălia Culorilor: joaca în parc, Laboratorul cu întrebări, stropitorile și abilitățile
 const Culori = require('../culori');
 router.get('/copii/:id/culori', (req, res) => res.json(Culori.pentruCopil(copilul(req))));

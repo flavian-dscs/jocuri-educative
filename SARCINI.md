@@ -26,7 +26,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    vinde, copilul verifică restul primit), Kooli / online = două magazine, aceiași clienți, cine servește corect mai mulți în 3 min.
 1. [x] Muzeul meu: 7 săli noi (Animalele lumii, Lumea plantelor, Arheologia, Spațiul, Roci și cristale, Satul de demult,
    Invențiile), câte 12 exponate cu fișă, „Știai că…”, întrebări pe vârstă, „Cine sunt eu?” (ghicitori), vitrină, bănuți
-   și câte un abțibild pe sală. Ghizi: Frunzi, Clepsi, Globi, Hori, Sclipi. Cel puțin 3 exponate din România pe sală.
+   și câte un abțibild pe sală. Ghizi: Frunzi, Clepsi, Globi, Ursi, Sclipi. Cel puțin 3 exponate din România pe sală.
 1. [x] „Știai că?”: câte 2 unități noi pe clasă (40 de lecții noi, 140 în total). CP: Puii animalelor, Anotimpurile;
    I: Mașini și vehicule, Sunete și muzică; II: Animale din România, Apa; III: Hărți, busole și exploratori, Animalele
    și anotimpurile; IV: Energia și electricitatea, Clima și grija pentru planetă. Vocea lor vine după reînnoirea creditelor.
@@ -59,15 +59,30 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    - De hotărât: Premium pentru cartiere? (la final, cu restul Premium).
 3. [ ] Școala de șah a lui Kooli (propunerea aprobată de Flavian: centuri, colecția de table și piese, partide cu
    prietenii live și pe rând, doar cu reacții din listă, fără chat).
-   - [x] Etapa 1 (publicată pe live): tabla, piesele și lecțiile treptelor 1–4 (17 lecții cu Pioni; Kooli greșește
+   - [x] Etapa 1 (publicată pe live): tabla, piesele și lecțiile treptelor 1–4 (17 lecții cu Poni; Kooli greșește
      ca să-l corecteze copilul). Tabla crește 4×4 → 6×6 → 8×8. Regulile complete (șah, mat, pat, rocadă,
      transformare, luarea în trecere), verificate pe server. Centurile albă, galbenă, portocalie și verde, cu diplomă.
      Războiul pionilor cu Kooli (3 bănuți pe victorie, cel mult 5 pe zi). Colecția: 8 table și 6 seturi de piese, pe
      bănuți. 9 abțibilduri noi. În cufăr: se descoperă la 8 lecții.
-   - [ ] Etapa 2: problemele zilei (5 niveluri, seria zilelor).
-   - [ ] Etapa 3: partide cu Pioni (3 niveluri) și cu familia; treapta 5 (strategii), centura albastră.
-   - [ ] Etapa 4: partide cu prietenii, live și pe rând, cu reacții din listă.
-   - Lipsesc: emoțiile animate ale lui Pioni; vocile lecțiilor (după 18 ianuarie 2027).
+   - [x] Etapa 2: problemele zilei. 5 niveluri (Ia fără să pierzi, Vânătoarea de piese, Șah!, Mat într-o mutare,
+     Matul ascuns), deschise de centuri; câte 3 pe zi pe nivel, aceleași pentru toți copiii; 90 pe nivel, fiecare cu
+     o singură rezolvare (scripts/sah-probleme.mjs). Indiciu de la Poni, 2 bănuți pe problemă (6 pe zi), seria
+     zilelor cu premii la 3/7/14/30 zile, 3 abțibilduri noi.
+   - [x] Etapa 3: partide adevărate (8×8) cu Poni, pe 3 niveluri (🐣 Poni învață, 🦊 Poni se pricepe,
+     🦁 Poni campionul; o victorie deschide nivelul următor), cu albele sau cu negrele (tabla se întoarce), mută
+     înapoi, renunț, partida neterminată se reia. La nivelurile 1–2, Poni îl avertizează pe copil când îi rămâne o
+     piesă neapărată. Victoriile aduc 3/5/8 bănuți (primele 4 pe zi). Partide în familie pe același telefon (fără
+     bănuți). Remizele: pat, material prea puțin, repetarea de 3 ori, partida foarte lungă. Serverul rejoacă toată
+     partida. Treapta 5 „Primele strategii” (centrul, scoate piesele, ai grijă de piese, furculița, capcane de mat)
+     cu centura albastră. 4 abțibilduri noi.
+   - [x] Etapa 4: partide cu prietenii, fiecare pe telefonul lui. Live (invitația apare oriunde în aplicație,
+     90 de secunde) sau pe rând (invitația și partida așteaptă în Școala de șah; fără mutări 14 zile → remiză).
+     Mutările trec prin server și sunt verificate; se vede dacă prietenul e pe partidă acum. Fără chat: 8 reacții
+     din listă. Victoria: 2 bănuți (primele 3 pe zi; nu la renunțarea din primele mutări). Cel mult 8 partide
+     deschise deodată. Abțibildul „Șah cu un prieten”.
+   - [x] Profesorul de șah e acum Poni, căluțul cu coroană (poza și cele 7 emoții), în locul vechiului Pioni.
+   - Lipsesc: vocile lecțiilor (după 18 ianuarie 2027). Lecția animată „Piesele de șah” are deja voce, dar spune
+     „Eu sunt Pioni”: o refacem cu numele Poni când avem credite.
 3b. [~] 💦 Bătălia Culorilor: joc 3D de ochit pentru 6–11 ani, fără sânge și fără moarte (cerut de Flavian pe
    20 decembrie 2026). Propunerea: https://claude.ai/artifact/5uHAcCzJ6ec42f6sNXjqs5.
    Deciziile lui Flavian: numele „Bătălia Culorilor” (îi plac toate, se poate schimba); se ochește în toate cele
@@ -96,11 +111,12 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 
 **În așteptare (depind de Flavian)**
 - [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso, Banu,
-  Semi.
-  Lipsesc GIF-urile pentru Frunzi, Bali, Inimi, Trusi, Bufi, Hori, Pioni, Scutu, Iepu, Dede, Ailra.
+  Semi, Frunzi, Poni.
+  Lipsesc GIF-urile pentru Bali, Inimi, Trusi, Bufi, Ursi, Scutu, Iepu (Dede și Ailra sunt vocile lui Kooli, nu personaje separate).
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
-- [ ] Lecțiile rămase din clasa a IV-a: Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
-  Muzică 11, Joc și mișcare 9 — după refacerea cu emoții. Fără lecțiile noi de Ed. fizică (29): „fără lecțiile la sport”.
+- [x] Lecțiile rămase din clasa a IV-a (21 dec.): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
+  Muzică 11, Joc și mișcare 9 = 106 lecții, fiecare De bază + Completă. Total: 907 lecții gata, clasa a IV-a 222/251.
+  Rămân doar cele 29 de lecții de Ed. fizică (la final, „fără lecțiile la sport” acum).
   Decis de Flavian (20 dec.): nu eliminăm nimic deocamdată — lecțiile de sport deja făcute (CP–III) și Joc și mișcare rămân.
 - [ ] Vocile lecțiilor fără voce (după reîncărcarea creditelor ElevenLabs, reînnoire 18 ian. 2027).
 - [ ] Muzeul meu, ce mai rămâne: sunetele animalelor (credite de voce), vocea faptelor din sălile noi (credite),
