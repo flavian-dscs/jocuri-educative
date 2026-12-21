@@ -923,4 +923,10 @@ export const INTEGRALE = [
   'cl4-comunitatea-locala',
   'cl4-traditii-eroi',
   'cl4-minoritati',
+  'cl4-istorie-transilvania-medievala',
+  'cl4-istorie-cronicari-minoritati',
+  'cl4-istorie-cuza-unirea',
+  'cl4-istorie-carol-independenta-davila',
+  'cl4-istorie-eroi-primul-razboi',
+  'cl4-istorie-ferdinand-marea-unire',
 ];
