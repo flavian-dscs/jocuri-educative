@@ -983,4 +983,10 @@ export const INTEGRALE = [
   'cl4-civica-comportament-prieteni-locuri-publice',
   'cl4-civica-comportamente-prosociale',
   'cl4-civica-comportamente-antisociale-schimbare',
+  'cl4-civica-drepturile-copilului',
+  'cl4-civica-respectarea-drepturilor',
+  'cl4-engleza-casa-mea',
+  'cl4-engleza-camera-mea',
+  'cl4-engleza-adresa',
+  'cl4-engleza-familia-ocupatii',
 ];
