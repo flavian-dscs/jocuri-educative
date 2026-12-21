@@ -517,7 +517,11 @@ router.post('/copii/:id/kooli', (req, res) => {
   res.json({ kooli: require('../kooli').salveaza(s.id, { intro: b.intro === true, citeste, cuvinte_min: cuvinte, voce: b.voce }) });
 });
 // vocea lui Kooli (cea aleasă de copil; ?v=M|F ca să le asculte pe amândouă la alegere)
-const voceaCeruta = (req, s) => (['M', 'F', 'P', 'B'].includes(req.query.v) ? req.query.v : require('../kooli').voceCopil(s.id, s.gender));
+const voceaCeruta = (req, s) => {
+  const K = require('../kooli');
+  const v = ['M', 'F', 'P', 'B'].includes(req.query.v) ? req.query.v : K.voceCopil(s.id, s.gender);
+  return v === 'F' && K.VOCE_FATA_PE_PAUZA ? 'M' : v; // vocea de fată e pe pauză
+};
 const trimiteMp3 = (res, mp3, mesaj) => {
   if (!mp3) return res.status(404).json({ error: mesaj });
   res.set('Cache-Control', 'private, max-age=2592000');

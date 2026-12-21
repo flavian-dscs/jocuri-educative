@@ -251,7 +251,7 @@ function intrebari(c, u, titlu, lista, sp, gata) {
     u.pagina(h('div', { class: 'mz' },
       h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => (Kooli.cititor.opreste(), u.inapoi()) }, '✖'), h('b', {}, titlu), h('span', {}, `${i + 1} / ${lista.length}`)),
       h('section', { class: 'f-card mz-q' }, sp ? h('div', {}, poza(sp, 72, true)) : null,
-        h('div', { class: 'enunt' }, q.enunt, ' ', h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: () => Kooli.spuneText(`${q.enunt} ${q.variante.join(', ')}`).catch?.(() => {}) }, '🔊')),
+        h('div', { class: 'enunt' }, q.enunt, ' ', h('button', { class: 'f-btn alb', 'aria-label': 'Ascultă', onclick: () => Kooli.spuneText(`${q.enunt} ${q.variante.join('? ')}?`).catch?.(() => {}) }, '🔊')),
         var_, nota)));
     if (citeste) Kooli.spuneText(`${q.enunt} ${q.variante.join('? ')}?`).catch?.(() => {});
   }
@@ -583,7 +583,7 @@ function ceMaiMare(c, u, toate) {
     u.pagina(h('div', { class: 'mz' },
       h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => salaDinozauri(c, u) }, '✖'), h('b', {}, '📏 Cine e mai mare?'), h('span', {}, `${i + 1} / ${runde.length}`)),
       h('section', { class: 'f-card mz-q' }, h('div', { class: 'enunt' }, intrebare[ce]), h('div', { class: 'mz-fata' }, carte(a), h('span', { class: 'vs' }, 'sau'), carte(b)), jos)));
-    if (!Kooli.citesteSingur(c)) Kooli.spuneText(`${intrebare[ce]} ${a.nume_scurt} sau ${b.nume_scurt}?`).catch?.(() => {});
+    if (!Kooli.citesteSingur(c)) Kooli.spuneText(`${intrebare[ce]} ${a.nume_scurt}? Sau ${b.nume_scurt}?`).catch?.(() => {});
   }
   function final() {
     if (scor >= 4) u.confetti?.();

@@ -1,0 +1,235 @@
+// Vocea înregistrată a lui Kooli pentru textele citite în aplicație: Muzeul, „Știai că?” și întrebările din jocuri.
+// Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
+// publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
+//
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari> <iesire.json> [--clase 0,1] [--n 40]
+//       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
+//   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json>
+//       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
+//         și scrie în lipsa.json ce mai trebuie generat (de grupat în loturi cu `voci-lectie.mjs loturi`)
+//
+// Vocea: Kooli băiat (Dede), cu setările din server/kooli-voci.json; cuvintele străine cu modelul lor și limba fixată.
+import { createHash } from 'node:crypto';
+import { mkdir, readFile, writeFile, copyFile, access } from 'node:fs/promises';
+import { createRequire } from 'node:module';
+import os from 'node:os';
+import path from 'node:path';
+import vm from 'node:vm';
+import { fileURLToPath } from 'node:url';
+import { propozitii, cheie as cheieText, VOCE, limbaScurta } from '../public/js/voce-inregistrata.mjs';
+
+const RADACINA = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const require = createRequire(import.meta.url);
+const VOCI = require('../server/kooli-voci.json');
+process.env.DB_FILE ||= path.join(os.tmpdir(), 'voci-texte-temporar.db'); // server/kooli.js deschide baza: nu pe cea adevărată
+const K = require('../server/kooli.js');
+const SETARI_NUMAR = { stability: 0.7, style: 0.2 }; // ca în server/kooli.js
+const MODEL_STRAIN = 'eleven_turbo_v2_5';
+
+function argumente(lista) {
+  const a = {};
+  for (let i = 0; i < lista.length; i++) if (lista[i].startsWith('--')) a[lista[i].slice(2)] = lista[i + 1] && !lista[i + 1].startsWith('--') ? lista[++i] : true;
+  return a;
+}
+const faraEmoji = (t) => String(t ?? '').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]/gu, ' ').replace(/\s+/g, ' ').trim();
+
+// „vorbit” din public/games/shared/joc.js: cum transformă aplicația textul întrebării înainte de citire
+function vorbitDinJoc() {
+  const src = require('node:fs').readFileSync(path.join(RADACINA, 'public/games/shared/joc.js'), 'utf8');
+  const a = src.indexOf('  const SEMN_SINGUR');
+  const b = src.indexOf('  const DIACRITICE = /[ăâîșțşţ]/i;');
+  if (a < 0 || b < 0) throw new Error('nu găsesc funcția vorbit în joc.js');
+  return vm.runInNewContext(`(() => {${src.slice(a, b)}; return vorbit; })()`, {});
+}
+
+// -------------------------------------------------------------------------------- colectarea
+const STRAINE = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE' };
+const DIACRITICE = /[ăâîșțşţ]/i;
+
+class Colectie {
+  constructor() {
+    this.m = new Map();
+  }
+  /** un text (deja în forma în care îl caută aplicația): fiecare propoziție a lui */
+  pune(text, limba = 'ro', sursa = '') {
+    for (const p of propozitii(text)) {
+      const k = `${limbaScurta(limba)}|${p}`;
+      if (!this.m.has(k)) this.m.set(k, { limba: limbaScurta(limba), text: p, sursa });
+    }
+  }
+  /** un text citit cu Kooli.spuneText (aplicația scoate doar emoji-urile) */
+  spune(text, sursa) {
+    if (text) this.pune(faraEmoji(text), 'ro', sursa);
+  }
+  get lista() {
+    return [...this.m.values()];
+  }
+}
+
+/** Funcțiile și constantele din public/js/muzeu.js, fără interfață (importurile devin înlocuitori goi). */
+function muzeuJs() {
+  let src = require('node:fs').readFileSync(path.join(RADACINA, 'public/js/muzeu.js'), 'utf8');
+  src = src.replace(/^import .*$/gm, '').replace(/^export /gm, '');
+  const gol = () => ({});
+  const ctx = { h: gol, Kooli: {}, imgMascota: gol, NUME_MASCOTA: {}, imgEmotie: gol, document: {}, localStorage: {}, Math, console };
+  vm.runInNewContext(`${src}\n;globalThis.__M = { intrebariExponat, verdict, cu, SALUT_KOOLI, SALUT_LABO, SALI_VIITOARE };`, ctx);
+  const intrebare = vm.runInNewContext(`(${src.match(/const intrebare = (\{[^}]*\});/)[1]})`);
+  return { ...ctx.__M, intrebare };
+}
+
+async function colecteazaMuzeu(C) {
+  const M = muzeuJs();
+  const json = async (f) => JSON.parse(await readFile(path.join(RADACINA, 'public/js', f), 'utf8'));
+  C.spune(M.SALUT_KOOLI, 'muzeu');
+  C.spune(M.SALUT_LABO, 'muzeu');
+  for (const s of M.SALI_VIITOARE) C.spune(s[4], 'muzeu');
+  const vitrina = (n, total, coada) => C.spune(`Ai ${n === 1 ? 'un exponat' : M.cu(n, 'exponate')} din ${total} în vitrina ta. ${coada}`, 'muzeu');
+  const intrebariQ = (q, corect, variante) => {
+    C.spune(q, 'muzeu');
+    for (const v of variante) C.spune(`${v}?`, 'muzeu');
+    C.spune(`Răspunsul bun: ${corect}.`, 'muzeu');
+  };
+  C.spune('Corect!', 'muzeu');
+  C.spune('Bravo!', 'muzeu');
+  // sălile cu exponate
+  for (const id of ['animale', 'plante', 'arheologie', 'spatiu', 'roci', 'satul', 'inventii']) {
+    const d = await json(`muzeu/${id}.json`);
+    C.spune(d.salut, 'muzeu');
+    for (let n = 1; n <= d.exponate.length; n++) vitrina(n, d.exponate.length, 'Atinge unul nou ca să-l cunoști, sau hai la ghicitori!');
+    for (const x of d.exponate) {
+      C.spune(x.nume, 'muzeu');
+      for (const f of x.fapte || []) C.spune(f, 'muzeu');
+      C.spune(`Bravo! ${x.nume} e acum în vitrina ta!`, 'muzeu');
+      C.spune(`Corect! ${x.nume}.`, 'muzeu');
+      C.spune(`Eram ${x.nume}.`, 'muzeu');
+      C.spune(x.ghicitoare, 'muzeu');
+      for (const q of x.intrebari || []) intrebariQ(q.enunt, q.corect, [q.corect, ...q.gresite]);
+    }
+  }
+  // sala dinozaurilor
+  const toate = (await json('dinozauri/specii.json')).specii;
+  for (let n = 1; n <= toate.length; n++) vitrina(n, toate.length, 'Atinge un dinozaur nou ca să-l cunoști, sau hai la un joc!');
+  for (const sp of toate) {
+    C.spune(`${sp.nume}. Numele înseamnă: ${sp.inseamna}.`, 'muzeu');
+    for (const f of sp.fapte || []) C.spune(f, 'muzeu');
+    C.spune(`Bravo! ${sp.nume_scurt} e acum în vitrina ta!`, 'muzeu');
+    for (const q of Object.values(M.intrebare)) C.spune(q, 'muzeu');
+    C.spune(`${sp.nume_scurt}?`, 'muzeu');
+    C.spune(`Sau ${sp.nume_scurt}?`, 'muzeu');
+    // întrebările făcute din date: variantele greșite se aleg la întâmplare, deci le luăm de multe ori
+    for (const g of [0, 1, 2, 3, 4]) for (let k = 0; k < 40; k++) for (const q of M.intrebariExponat(sp, toate, g)) intrebariQ(q.enunt, q.corect, q.variante);
+  }
+  for (const a of toate) for (const b of toate) if (a !== b && a.dinozaur && b.dinozaur) {
+    const v = M.verdict(a, b, toate);
+    C.spune(`${v.titlu}. ${v.intalnire.text}`, 'muzeu');
+  }
+}
+
+function catalog() {
+  return require('../server/catalog.js').catalog();
+}
+
+function colecteazaStiai(C) {
+  for (const x of Object.values(catalog().stiai)) for (const [, text] of x.fapte || []) C.spune(`Știai că? ${text}`, 'stiai');
+}
+
+/** Întrebările din jocuri, ca în Kooli.cititor.citeste / Joc.citeste: enunțul, apoi fiecare variantă. */
+function colecteazaIntrebari(C, { clase = null, n = 40, materii = null, faraMaterii = null } = {}) {
+  const vorbit = vorbitDinJoc();
+  const { L } = catalog();
+  for (const l of L.lectii) {
+    if (clase && !clase.includes(l.grade)) continue;
+    if (materii && !materii.includes(l.subject)) continue;
+    if (faraMaterii && faraMaterii.includes(l.subject)) continue;
+    const sursa = `intrebari:${l.grade}:${l.subject}`;
+    const pune = (t, lang) => {
+      const v = vorbit(t);
+      if (v) C.pune(v, lang, sursa);
+    };
+    const strain = STRAINE[l.subject];
+    const limba = (lista) => (strain && !lista.some((x) => DIACRITICE.test(x)) ? strain : 'ro-RO');
+    for (let k = 0; k < n; k++)
+      for (const fel of [[], [Math.random, true], [Math.random, false, true]]) {
+        let ex;
+        try {
+          ex = L.exercitiu(l, ...fel);
+        } catch {
+          continue;
+        }
+        if (!ex) continue;
+        if (ex.potrivire) {
+          pune(ex.potrivire.enunt, 'ro-RO');
+          const lang = limba(ex.potrivire.perechi.map((x) => x[0]));
+          for (const p of ex.potrivire.perechi) pune(p[0], lang);
+        } else {
+          if (ex.visual) pune(ex.visual, 'ro-RO');
+          pune(ex.prompt, 'ro-RO');
+          const lang = limba(ex.choices || []);
+          for (const c of ex.choices || []) pune(c, lang);
+        }
+      }
+  }
+}
+
+// -------------------------------------------------------------------------------- generarea
+/** Ce se trimite la ElevenLabs pentru o propoziție (aceeași pregătire ca pe server, în server/kooli.js). */
+function job(p) {
+  const voce = VOCI[VOCE].id;
+  if (p.limba !== 'ro') return { voce, model: MODEL_STRAIN, text: p.text, setari: VOCI.setari, limba: p.limba };
+  const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
+  const { text, numar } = K.deRostit(curat);
+  return { voce, model: VOCI.model, text: text.replace(/\bKooli\b/g, 'Kuli'), setari: numar ? { ...VOCI.setari, ...SETARI_NUMAR } : VOCI.setari };
+}
+const cheieMcp = (o) => createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 16); // ca în voci-lectie.mjs
+const exista = (f) => access(f).then(() => true, () => false);
+
+const [comanda, ...rest] = process.argv.slice(2);
+const a = argumente(rest);
+const pozitionale = rest.filter((x, i, l) => !x.startsWith('--') && !(l[i - 1] || '').startsWith('--'));
+
+if (comanda === 'colecteaza') {
+  const [sectiune, iesire] = pozitionale;
+  const C = new Colectie();
+  if (sectiune === 'muzeu') await colecteazaMuzeu(C);
+  else if (sectiune === 'stiai') colecteazaStiai(C);
+  else if (sectiune === 'intrebari')
+    colecteazaIntrebari(C, {
+      clase: a.clase ? String(a.clase).split(',').map(Number) : null,
+      n: Number(a.n) || 40,
+      materii: a.materii ? String(a.materii).split(',') : null,
+      faraMaterii: a['fara-materii'] ? String(a['fara-materii']).split(',') : null,
+    });
+  else throw new Error('secțiune necunoscută: ' + sectiune);
+  const l = C.lista;
+  await writeFile(iesire, JSON.stringify(l) + '\n');
+  console.log(`${l.length} propoziții, ${l.reduce((s, p) => s + p.text.length, 0)} caractere → ${iesire}`);
+} else if (comanda === 'aplica') {
+  const din = a.din;
+  const lipsa = new Map();
+  let puse = 0;
+  let gata = 0;
+  for (const f of pozitionale)
+    for (const p of JSON.parse(await readFile(f, 'utf8'))) {
+      const j = job(p);
+      if (!/[\p{L}\p{N}]/u.test(j.text)) continue;
+      const k = await cheieText(p.limba, p.text);
+      const tinta = path.join(RADACINA, 'public/audio/kooli/texte', VOCE, k.slice(0, 2), `${k}.mp3`);
+      if (await exista(tinta)) {
+        gata++;
+        continue;
+      }
+      const c = cheieMcp(j);
+      const sursa = path.join(din, `${c}.mp3`);
+      if (await exista(sursa)) {
+        await mkdir(path.dirname(tinta), { recursive: true });
+        await copyFile(sursa, tinta);
+        puse++;
+      } else lipsa.set(c, { cheie: c, ...j });
+    }
+  const l = [...lipsa.values()];
+  if (a.lista) await writeFile(a.lista, JSON.stringify(l) + '\n');
+  const car = l.reduce((s, j) => s + j.text.length, 0);
+  console.log(`gata înainte: ${gata}, puse acum: ${puse}, lipsesc: ${l.length} (${car} caractere, ~${Math.round(car * 0.46)} credite)`);
+} else {
+  console.log('Comenzi: colecteaza <muzeu|stiai|intrebari> <iesire.json> | aplica <colectie.json>... --din <dosar> --lista <lipsa.json>');
+}

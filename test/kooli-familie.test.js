@@ -54,7 +54,7 @@ test('Kooli: profilul copilului și salutul pe nume', async () => {
     r = await p('POST', `/copii/${id}/kooli`, { voce: 'M' });
     assert.equal(r.body.kooli.voce, 'M');
     assert.equal(Kooli.voceCopil(id, 'F'), 'M');
-    // întrebările citite de Kooli: fără cheie, 503 (aplicația trece pe vocea dispozitivului)
+    // întrebările citite de Kooli: fără cheie, 503 (aplicația folosește doar vocea înregistrată; fără ea, Kooli tace)
     const txt = (t, v = '') => fetch(`${root}/api/familie/copii/${id}/voce.mp3?t=${encodeURIComponent(t)}${v}`, { headers: { cookie } });
     assert.equal((await txt('Câte flori sunt?')).status, 503);
 
@@ -64,7 +64,8 @@ test('Kooli: profilul copilului și salutul pe nume', async () => {
     assert.equal((await mp3('altceva')).status, 404);
     // înregistrat o dată (pentru oricare copil cu același prenume): îl primim
     run('INSERT INTO voce_text (voce, text, mp3) VALUES (?, ?, ?)', Kooli.VOCI.M.id, `${Kooli.VERSIUNE}Bună, Mara!`, Buffer.alloc(800, 7));
-    assert.equal((await mp3('salut', '?v=F')).status, 404); // cu vocea cealaltă nu e înregistrat
+    // vocea de fată e pe pauză: ?v=F primește tot vocea de băiat
+    assert.equal((await mp3('salut', '?v=F')).status, Kooli.VOCE_FATA_PE_PAUZA ? 200 : 404);
     const s = await mp3('salut');
     assert.equal(s.status, 200);
     assert.equal(s.headers.get('content-type'), 'audio/mpeg');
