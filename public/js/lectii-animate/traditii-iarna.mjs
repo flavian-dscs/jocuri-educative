@@ -1,7 +1,7 @@
-// Tradiții românești, clasa a II-a: Obiceiuri de iarnă. Profesor: Hori.
+// Tradiții românești, clasa a II-a: Obiceiuri de iarnă. Profesor: Ursi (replicile înregistrate încă spun „Eu sunt Hori”: se refac odată cu vocile).
 import { rand, cu, FINAL } from './comun.mjs';
 
-export const LECTIE = { id: 'traditii-iarna', titlu: 'Obiceiuri de iarnă', icon: '🎄', clasa: 2, materie: 'traditii', mascota: 'hori', catalog: '2-traditii-iarna', joc: '/games/quiz-arena/' };
+export const LECTIE = { id: 'traditii-iarna', titlu: 'Obiceiuri de iarnă', icon: '🎄', clasa: 2, materie: 'traditii', mascota: 'ursi', catalog: '2-traditii-iarna', joc: '/games/quiz-arena/' };
 export const CAPITOLE = ['Pornim', 'Decembrie', 'Anul Nou', 'Regula'];
 
 const zi = (k, e, data, l, x) => ({ k, e, l: `${data} · ${l}`, x, y: 150, m: 86 });

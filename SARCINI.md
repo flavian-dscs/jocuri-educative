@@ -26,7 +26,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
    vinde, copilul verifică restul primit), Kooli / online = două magazine, aceiași clienți, cine servește corect mai mulți în 3 min.
 1. [x] Muzeul meu: 7 săli noi (Animalele lumii, Lumea plantelor, Arheologia, Spațiul, Roci și cristale, Satul de demult,
    Invențiile), câte 12 exponate cu fișă, „Știai că…”, întrebări pe vârstă, „Cine sunt eu?” (ghicitori), vitrină, bănuți
-   și câte un abțibild pe sală. Ghizi: Frunzi, Clepsi, Globi, Hori, Sclipi. Cel puțin 3 exponate din România pe sală.
+   și câte un abțibild pe sală. Ghizi: Frunzi, Clepsi, Globi, Ursi, Sclipi. Cel puțin 3 exponate din România pe sală.
 1. [x] „Știai că?”: câte 2 unități noi pe clasă (40 de lecții noi, 140 în total). CP: Puii animalelor, Anotimpurile;
    I: Mașini și vehicule, Sunete și muzică; II: Animale din România, Apa; III: Hărți, busole și exploratori, Animalele
    și anotimpurile; IV: Energia și electricitatea, Clima și grija pentru planetă. Vocea lor vine după reînnoirea creditelor.
@@ -112,7 +112,7 @@ Tot ce a cerut Flavian și nu e încă gata. Ordinea e cea confirmată; ce e „
 **În așteptare (depind de Flavian)**
 - [ ] Emoțiile personajelor: gata Kooli (băiat și fată), Bipo, Sclipi, Feni (desenul nou), Cifo, Labo, Clepsi (băiat), Globi, Noti, Penso, Banu,
   Semi, Frunzi, Poni.
-  Lipsesc GIF-urile pentru Bali, Inimi, Trusi, Bufi, Hori, Scutu, Iepu (Dede și Ailra sunt vocile lui Kooli, nu personaje separate).
+  Lipsesc GIF-urile pentru Bali, Inimi, Trusi, Bufi, Ursi, Scutu, Iepu (Dede și Ailra sunt vocile lui Kooli, nu personaje separate).
 - [ ] Refacerea lecțiilor cu emoțiile personajelor (după GIF-uri). Trist doar cu motiv (copilul a greșit în lecție).
 - [x] Lecțiile rămase din clasa a IV-a (21 dec.): Istorie 17, Geografie 25, Ed. civică 20, Limba modernă 16, Arte 8,
   Muzică 11, Joc și mișcare 9 = 106 lecții, fiecare De bază + Completă. Total: 907 lecții gata, clasa a IV-a 222/251.

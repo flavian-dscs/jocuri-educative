@@ -28,7 +28,7 @@ export const VOCI_MASCOTE = {
   inimi: '3z9q8Y7plHbvhDZehEII', // Antonia
   trusi: '3HlY0mcOyFbkSbYQHDGZ', // Maria (calmă)
   bufi: '9nKRcmsd1bEJbszIZ2HO', // Vasile Poenaru
-  hori: 'xG4i052SgPq8z1xDiWBg', // Maria (caldă și clară); Mira e vocea fetiței din lecții
+  ursi: 'xG4i052SgPq8z1xDiWBg', // Maria, vocea lui Hori; Ursi primește vocea lui când se refac vocile
 };
 export const VOCE_BAIAT = 'mi9VH6tUBXzOLS3T4Zhl'; // Dede
 export const VOCE_FATA = 'HIWBd2mSw96eGLhUFLqm'; // Mira

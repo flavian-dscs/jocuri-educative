@@ -18,7 +18,7 @@ const SALI_VIITOARE = [
   ['⛏️', 'Arheologia', 'Săpăm și găsim comori vechi', 'clepsi', 'La Arheologie vom săpa împreună și vom găsi oale, monede și unelte vechi. Fiecare are povestea lui!'],
   ['🪐', 'Spațiul', 'Planete, stele și astronauți', 'globi', 'În sala Spațiului zburăm printre planete și aflăm cum trăiesc astronauții.'],
   ['💎', 'Roci și cristale', 'Pietre, cristale și vulcani', 'globi', 'La Roci și cristale vei vedea pietre care strălucesc și vei afla cum se nasc în adâncul Pământului.'],
-  ['🏡', 'Satul de demult', 'Case, unelte și obiceiuri', 'hori', 'În Satul de demult îți arăt cum trăiau bunicii bunicilor noștri: casa, uneltele și obiceiurile lor.'],
+  ['🏡', 'Satul de demult', 'Case, unelte și obiceiuri', 'ursi', 'În Satul de demult îți arăt cum trăiau bunicii bunicilor noștri: casa, uneltele și obiceiurile lor.'],
   ['⚙️', 'Invențiile', 'De la roată la avion', 'sclipi', 'În sala Invențiilor aflăm cine a inventat roata, becul și avionul. Și câți inventatori români au fost!'],
 ];
 const ID_VIITOARE = ['animale', 'plante', 'arheologie', 'spatiu', 'roci', 'satul', 'inventii'];
