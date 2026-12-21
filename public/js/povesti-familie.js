@@ -132,12 +132,31 @@ function cititor(c, ctx) {
 async function cartiPentru(clasa) {
   return cartiClasa(clasa).catch(() => []);
 }
-async function povestiNoapte() {
+const clasaDe = (c) => Math.max(0, Math.min(4, c?.grade ?? 1));
+/** Poveștile de la început (n01…): scurte, pentru cei mici. */
+async function povestiVechi() {
   try {
     return (await import('./povesti-noapte.js')).POVESTI_NOAPTE || [];
   } catch {
     return [];
   }
+}
+/** Lista poveștilor de noapte bună pentru clasa copilului (fără pagini: se încarcă la deschidere, cu completeaza). */
+async function povestiNoapte(clasa = 1) {
+  const [index, vechi] = await Promise.all([import('./noapte/index.js').then((m) => m.NOAPTE).catch(() => []), clasa <= 1 ? povestiVechi() : []]);
+  return [...index.filter((p) => p.id.startsWith(`n${clasa}-`)), ...vechi];
+}
+/** Povestea întreagă (cu paginile), din fișierul ei. */
+async function completeaza(p) {
+  if (!p || p.pagini) return p;
+  const lista = (await import(`./noapte/${p.f}.js`)).default;
+  return lista.find((x) => x.id === p.id) || null;
+}
+/** O poveste de noapte după id (n0-017 sau una de la început, n05). */
+async function noapteDupaId(id) {
+  const m = /^n(\d)-/.exec(id);
+  const toate = m ? await povestiNoapte(Number(m[1])) : await povestiVechi();
+  return completeaza(toate.find((p) => p.id === id));
 }
 
 function alegeVoce(c, laSchimbare, mic = false) {
@@ -157,8 +176,8 @@ function alegeVoce(c, laSchimbare, mic = false) {
 export async function raftPovesti(c, ctx, { tab = 'carti', clasa = null } = {}) {
   ctx.pagina(ctx.card(h('p', { class: 'f-centru' }, 'Se încarcă…')));
   const cl = clasa ?? Math.max(0, Math.min(4, c.grade ?? 1));
-  const [carti, noapte, st] = await Promise.all([cartiPentru(cl), povestiNoapte(), ctx.api(`/copii/${c.id}/povesti`).catch(() => ({ carti: {}, noapte: {} }))]);
-  const deschide = (carte, fel) => citestePoveste(c, carte, ctx, { fel, inapoi: () => raftPovesti(c, ctx, { tab, clasa: cl }) });
+  const [carti, noapte, st] = await Promise.all([cartiPentru(cl), povestiNoapte(cl), ctx.api(`/copii/${c.id}/povesti`).catch(() => ({ carti: {}, noapte: {} }))]);
+  const deschide = async (carte, fel) => citestePoveste(c, await completeaza(carte), ctx, { fel, inapoi: () => raftPovesti(c, ctx, { tab, clasa: cl }) });
   const tabBtn = (id, text) => h('button', { class: `pov-tab ${tab === id ? 'activ' : ''}`, onclick: () => raftPovesti(c, ctx, { tab: id, clasa: cl }) }, text);
   const stele = (n) => h('span', { class: 'pov-stele' }, '⭐'.repeat(n) + '☆'.repeat(3 - n));
   let continut;
@@ -436,10 +455,10 @@ export const noapteBlocata = () => stareNoapte()?.blocat ? stareNoapte() : null;
  * ctx: { pagina, card, api, inapoi, copii, arePin, setPin(pin), inchideZona(), voceKooli, kooliPoza, dupaIesire() }
  */
 export async function noapteBunaParinte(ctx, { copilId = null } = {}) {
-  const toate = await povestiNoapte();
   const copii = ctx.copii;
   let c = copii.find((x) => x.id === copilId) || copii[0];
   if (!c) return ctx.inapoi();
+  let toate = await povestiNoapte(clasaDe(c)); // poveștile potrivite vârstei copilului
   const alese = new Set();
   let v = voceAleasa(c);
   let blocheaza = true;
@@ -457,7 +476,7 @@ export async function noapteBunaParinte(ctx, { copilId = null } = {}) {
     const minute = [...alese].reduce((s, id) => s + (toate.find((p) => p.id === id)?.minute || 0), 0);
     ctx.pagina(
       h('div', { class: 'f-bara' }, h('button', { class: 'btn-mic', title: 'Înapoi', onclick: ctx.inapoi }, '←'), h('div', { class: 'nume' }, '🌙 Poveste de noapte bună', h('small', {}, 'Se citește singură, pe întuneric'))),
-      copii.length > 1 ? ctx.card(h('p', { class: 'f-mic' }, 'Pentru cine?'), h('div', { class: 'f-rand-btn' }, copii.map((x) => h('button', { class: `f-btn ${x.id === c.id ? '' : 'alb'}`, onclick: () => ((c = x), (v = voceAleasa(x)), deseneaza()) }, x.first_name)))) : null,
+      copii.length > 1 ? ctx.card(h('p', { class: 'f-mic' }, 'Pentru cine?'), h('div', { class: 'f-rand-btn' }, copii.map((x) => h('button', { class: `f-btn ${x.id === c.id ? '' : 'alb'}`, onclick: async () => { c = x; v = voceAleasa(x); toate = await povestiNoapte(clasaDe(x)); alese.clear(); deseneaza(); } }, x.first_name)))) : null,
       ctx.card(h('p', { class: 'f-mic' }, `Alege până la 3 povești (se citesc una după alta)${alese.size ? ` · cam ${minute} minute` : ''}:`),
         h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb mic', onclick: () => { alese.clear(); amesteca(toate).slice(0, 2).forEach((p) => alese.add(p.id)); deseneaza(); } }, '🎲 Alege Kooli două')),
         lista),
@@ -496,7 +515,7 @@ export async function noapteBunaParinte(ctx, { copilId = null } = {}) {
  * ctx: ca la noapteBunaParinte; ramase: câte mai poate asculta.
  */
 export async function noapteBunaCopil(ctx, c, ramase) {
-  const toate = await povestiNoapte();
+  const toate = await povestiNoapte(clasaDe(c));
   const max = Math.max(1, Math.min(3, ramase));
   const alese = new Set();
   let v = voceAleasa(c);
@@ -526,9 +545,8 @@ export async function noapteBunaCopil(ctx, c, ramase) {
 let blocajActiv = null;
 /** Ecranul de noapte (peste tot, deasupra aplicației). porneste = avem o atingere a părintelui (sunetul poate porni). */
 export async function noapteEcran(ctx, s, porneste = false) {
-  const toate = await povestiNoapte();
   const c = ctx.copii.find((x) => x.id === s.copil);
-  const lista = s.povesti.map((id) => toate.find((p) => p.id === id)).filter(Boolean);
+  const lista = (await Promise.all(s.povesti.map((id) => noapteDupaId(id).catch(() => null)))).filter(Boolean);
   if (!c || !lista.length) return scrieNoapte(null), ctx.inapoi();
   document.querySelector('.pov-noapte-strat')?.remove();
   const strat = h('div', { class: 'pov-noapte-strat' });
