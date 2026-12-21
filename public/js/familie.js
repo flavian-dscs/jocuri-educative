@@ -9,6 +9,7 @@ import { raftPovesti, noapteBunaParinte, noapteBunaCopil, noapteEcran, noapteBlo
 import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
 import { muzeuEcran } from './muzeu.js';
+import * as TimpOffline from './timp-offline.mjs';
 import { imgMascota } from './mascote.js';
 import { imgEmotie, arataEmotie } from './emotii.js';
 
@@ -126,10 +127,12 @@ async function drumul(c) {
   try {
     const d = await api(`/copii/${c.id}/drum`);
     localStorage.setItem(`je_drum_${c.id}`, JSON.stringify(d));
+    TimpOffline.salveaza(c.id, d);
     return d;
   } catch (e) {
     const vechi = !e.status && localStorage.getItem(`je_drum_${c.id}`);
-    if (vechi) return { ...JSON.parse(vechi), offline: true };
+    // fără internet: limita de azi o socotește telefonul (și contul gratuit rămâne la 10 minute pe zi)
+    if (vechi) return { ...JSON.parse(vechi), offline: true, ramas: TimpOffline.ramasOffline(c.id) };
     throw e;
   }
 }
@@ -2084,7 +2087,15 @@ function cronometruJoc(c, ramas, laFinal, opt = {}) {
     }
     if (oprit || document.visibilityState !== 'visible') return;
     try {
-      const r = await api(`/copii/${c.id}/joc/timp`, { sec: 20 });
+      let r;
+      try {
+        r = await api(`/copii/${c.id}/joc/timp`, { sec: 20 });
+      } catch (e) {
+        if (e.status) throw e;
+        TimpOffline.adauga(c.id, 20); // fără internet: numără telefonul
+        r = { ramas: TimpOffline.ramasOffline(c.id) };
+        if (r.ramas == null) return;
+      }
       arata(r.ramas);
       if (r.ramas === 0 && !oprit) {
         oprit = true;
@@ -6589,6 +6600,7 @@ async function lectie(c, l, m, nivel = null, reia = null) {
     } catch (e) {
       if (!e.status) {
         puneInCoada({ url: `/copii/${c.id}/lectie/${encodeURIComponent(l.id)}/gata`, body: { answers: raspunsuri, sec } });
+        TimpOffline.adauga(c.id, sec);
         const bune = raspunsuri.filter((x) => x.correct).length;
         return paginaCentrata(card(h('div', { class: 'f-intro' }, h('div', { class: 'ic' }, '📴'), h('h1', {}, `${bune} din ${raspunsuri.length} corecte!`),
           h('p', { class: 'f-sub' }, 'Nu e internet acum, dar am păstrat rezultatul pe telefon. Îl trimitem singuri când revine conexiunea, iar atunci se deschide și lecția următoare.'),
