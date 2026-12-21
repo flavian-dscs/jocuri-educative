@@ -163,7 +163,9 @@ function literaleVoce(src, apel) {
     }
     i = j;
   }
-  return out.filter((t) => /\p{L}/u.test(t) && /\s|[.!?]$/.test(t));
+  // bucățile rupte din șabloanele imbricate („${x ? 'a' : 'b'}”) nu sunt propoziții
+  const intregi = (t) => propozitii(t).filter((p) => !/[`{}$']/.test(p) && /^[\p{L}„"«(\d]/u.test(p));
+  return out.flatMap(intregi).filter((t) => /\p{L}/u.test(t) && /\s|[.!?]$/.test(t));
 }
 
 function colecteazaAplicatie(C) {
@@ -182,28 +184,38 @@ function colecteazaAplicatie(C) {
   for (const m of ctx.__S.MESAJE.flat(2)) if (typeof m === 'string') C.spune(m, 'aplicatie');
 }
 
-/** Lecțiile de șah: Poni își spune pașii cu vocea lui, Kooli (la pașii lui) cu vocea lui Kooli. Ca în public/js/sah.js (lectieEcran). */
+/** Jocul de șah: Poni (profesorul de șah) cu vocea lui, Kooli cu a lui Kooli. Ca în public/js/sah.js (vorbitor). */
 async function colecteazaSah(C) {
   const S = await import('../public/js/sah-scoala.mjs');
+  const P = await import('../public/js/sah-probleme.mjs');
+  const AI = await import('../public/js/sah-pioni.mjs');
+  const R = await import('../public/js/sah-reguli.mjs');
   const fs = require('node:fs');
   const src = fs.readFileSync(path.join(RADACINA, 'public/js/sah.js'), 'utf8');
-  const a = src.indexOf('function lectieEcran(');
-  const lectie = src.slice(a, src.indexOf('\nfunction ', a + 10));
-  const bravo = JSON.parse(lectie.match(/const bravo = (\[[^\]]*\]);/)[1].replace(/'/g, '"'));
+  const poni = (t) => C.spune(t, 'sah', 'poni');
   const nume = (t) => String(t || '').replaceAll('{nume}', '\u0000');
+  // lecțiile
   for (const t of S.TREPTE)
     for (const L of t.lectii)
       for (const p of L.pasi) {
         if (p.tip === 'kooli') C.spune(nume(p.t), 'sah');
-        else C.spune(nume(p.t), 'sah', 'poni');
+        else poni(nume(p.t));
         if (p.dece) {
-          C.spune(nume(p.dece), 'sah', 'poni');
-          C.spune('Hmm, nu.', 'sah', 'poni');
+          poni(nume(p.dece));
+          poni('Hmm, nu.');
         }
       }
-  for (const b of bravo) C.spune(b, 'sah', 'poni');
-  for (const apel of ['pioni.spune(', 'gresit(', 'rezolvat(']) for (const t of literaleVoce(lectie, apel)) C.spune(t, 'sah', 'poni');
-  for (const t of literaleVoce(lectie, 'kooli.spune(')) C.spune(t, 'sah');
+  for (const b of JSON.parse(src.match(/const bravo = (\[[^\]]*\]);/)[1].replace(/'/g, '"'))) poni(b);
+  // problemele zilei și partidele
+  for (const n of P.NIVELURI) for (const t of typeof n.text === 'string' ? [n.text] : Object.values(n.text)) poni(t);
+  for (const t of Object.values(AI.FINAL_TEXT)) poni(t);
+  const piese = ['Q', 'R', 'B', 'N'];
+  const casute = 'abcdefgh'.split('').flatMap((l) => [1, 2, 3, 4, 5, 6, 7, 8].map((r) => `${l}${r}`));
+  for (const t of piese) for (const c of casute) poni(`Atenție: ${R.NUME[t]} de pe ${c} e atacat și nu-l apără nimeni!`);
+  for (const t of [...piese, 'P']) poni(`Am luat ${R.NUME[t]}!`);
+  // replicile scrise în cod
+  for (const apel of ['pioni.spune(', 'gresit(', 'rezolvat(']) for (const t of literaleVoce(src, apel)) poni(t);
+  for (const t of literaleVoce(src, 'kooli.spune(')) C.spune(t, 'sah');
 }
 
 function catalog() {

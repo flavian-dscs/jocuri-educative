@@ -168,12 +168,30 @@ function alegePromo(alb) {
 }
 
 // ---------------------------------------------------------------- Poni și Kooli
+// Vocea: Poni (profesorul de șah) cu vocea lui, Kooli cu a lui, înregistrate, propoziție cu propoziție; niciodată vocea
+// dispozitivului. Replicile spuse în același moment (Kooli, apoi Poni) se aud pe rând; una nouă, mai târziu, le oprește pe cele vechi.
+let randVoce = Promise.resolve();
+let ultimaVoce = 0;
+let rundaVoce = 0;
+function vorbeste(t, voce) {
+  const acum = Date.now();
+  if (acum - ultimaVoce > 400) {
+    rundaVoce++;
+    cititor.opreste();
+    randVoce = Promise.resolve();
+  }
+  ultimaVoce = acum;
+  const r = rundaVoce;
+  randVoce = randVoce.then(() => (r === rundaVoce ? spuneText(t, { voce }) : null)).catch(() => {});
+}
+const opresteVocea = () => (rundaVoce++, cititor.opreste());
 function vorbitor(nume, cine, text) {
   const img = imgEmotie(nume, 'salut', 64, { apoi: 3000 });
   const bula = h('div', { class: 'sah-bula' }, text);
   const el = h('div', { class: `sah-vorbitor ${cine}` }, h('div', { class: 'sah-vorbitor-img' }, img), h('div', { class: 'sah-vorbitor-text' }, h('b', {}, cine === 'pioni' ? 'Poni' : 'Kooli'), bula));
   el.spune = (t, stare = null) => {
     bula.textContent = t;
+    vorbeste(t, cine === 'pioni' ? 'poni' : undefined);
     bula.classList.remove('nou');
     void bula.offsetWidth;
     bula.classList.add('nou');
@@ -189,6 +207,7 @@ const bara = (titlu, inapoi, ...dreapta) => h('div', { class: 'f-bara sah-bara' 
 
 // ---------------------------------------------------------------- 🏫 Școala de șah
 export async function sahEcran(c, unelte) {
+  opresteVocea();
   U = unelte;
   incarcaCss();
   let st;
@@ -376,27 +395,6 @@ function lectieEcran(c, st, L) {
   const pioni = vorbitor('poni', 'pioni', '');
   const kooli = vorbitor(personajKooli(c), 'kooli', '');
   kooli.hidden = true;
-  // vocea lecției: Poni cu vocea lui, Kooli cu a lui (înregistrate, propoziție cu propoziție; niciodată vocea dispozitivului).
-  // Replicile aceluiași pas se spun pe rând; un pas nou le oprește pe cele vechi.
-  let randVoce = Promise.resolve();
-  let pasVoce = -1;
-  let rundaVoce = 0;
-  const cuVoce = (el, voce) => {
-    const scrie = el.spune;
-    el.spune = (t, stare = null) => {
-      scrie(t, stare);
-      if (pasVoce !== i) {
-        pasVoce = i;
-        rundaVoce++;
-        cititor.opreste();
-        randVoce = Promise.resolve();
-      }
-      const r = rundaVoce;
-      randVoce = randVoce.then(() => (r === rundaVoce ? spuneText(t, { voce }) : null)).catch(() => {});
-    };
-  };
-  cuVoce(pioni, 'poni');
-  cuVoce(kooli, undefined);
   const progres = h('div', { class: 'sah-progres' }, ...pasi.map(() => h('i')));
   const tava = h('div', { class: 'sah-tava' });
   const actiuni = h('div', { class: 'sah-actiuni' });
@@ -404,7 +402,7 @@ function lectieEcran(c, st, L) {
   let tabla = tablaEl(S.pozitie(pasi[0]), { atinge: (x) => atinge(x) });
   let atinge = () => {};
   const loc = h('div', { class: 'sah-loc' }, tabla.el);
-  const iesi = () => (ceas.opreste(), curata(), rundaVoce++, cititor.opreste(), sahEcran(c, U));
+  const iesi = () => (ceas.opreste(), curata(), opresteVocea(), sahEcran(c, U));
   U.pagina(bara(`${L.icon} ${L.titlu}`, iesi, ceas.pill), progres, pioni, kooli, contor, loc, tava, actiuni);
   const text = (t) => String(t || '').replaceAll('{nume}', c.first_name);
   const mergi = () => {
