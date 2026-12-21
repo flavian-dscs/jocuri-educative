@@ -541,17 +541,17 @@ async function preiaSigur(url, eIncaAici = () => true) {
   return null;
 }
 /** Fișierele înregistrate ale unui text: [{ f: blobUrl|null, t: propoziția }], în ordine. */
-async function inregistrate(text, lang) {
+async function inregistrate(text, lang, voce) {
   const parti = propozitii(text);
-  return Promise.all(parti.map(async (t) => ({ t, f: await cale(lang, t).then((u) => preiaSigur(u)).catch(() => null) })));
+  return Promise.all(parti.map(async (t) => ({ t, f: await cale(lang, t, voce).then((u) => preiaSigur(u)).catch(() => null) })));
 }
 /**
  * Pregătește (pornește descărcarea) și întoarce funcția care spune textul: vocea înregistrată, propoziție cu propoziție;
  * dacă nu e înregistrată nicio propoziție, vocea de pe server (doar în română); altfel nimic.
  * cheie = textul după care se caută fișierele înregistrate; deServer = textul trimis serverului.
  */
-function pregateste(cheie, lang, id, deServer = cheie) {
-  const gata = inregistrate(cheie, lang);
+function pregateste(cheie, lang, id, deServer = cheie, voce = undefined) {
+  const gata = inregistrate(cheie, lang, voce);
   return async () => {
     const fis = await gata;
     if (id !== citire) return;
@@ -562,7 +562,7 @@ function pregateste(cheie, lang, id, deServer = cheie) {
       }
       return;
     }
-    if (limbaScurta(lang) !== 'ro' || !copil || faraServer) return;
+    if (voce || limbaScurta(lang) !== 'ro' || !copil || faraServer) return; // serverul are doar vocea lui Kooli
     const f = await preiaSigur(`/api/familie/copii/${copil.id}/voce.mp3?r=3&v=${voceKooli()}&t=${encodeURIComponent(deServer)}`, () => id === citire);
     if (f && id === citire) await reda(f, deServer);
   };
@@ -570,13 +570,14 @@ function pregateste(cheie, lang, id, deServer = cheie) {
 const lumineaza = (el, da) => el?.classList.toggle('kooli-citeste', da);
 const faraEmoji = (t) => String(t ?? '').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]/gu, ' ').replace(/\s+/g, ' ').trim();
 const VARIANTE = '.variante .varianta, .f-variante .f-varianta';
-/** Kooli spune un text (de ex. o curiozitate, un exponat din Muzeu, numele cubului ales), cu vocea lui înregistrată. */
-export async function spuneText(t) {
+/** Kooli spune un text (de ex. o curiozitate, un exponat din Muzeu, numele cubului ales), cu vocea lui înregistrată.
+ * voce: alt personaj cu vocea înregistrată (de ex. 'poni', la lecțiile de șah); fără ea, Kooli. */
+export async function spuneText(t, { voce } = {}) {
   cititor.opreste();
   const id = citire;
   const cheie = faraEmoji(t);
   if (!cheie) return;
-  await pregateste(cheie, 'ro-RO', id, (window.Joc?.vorbit || faraEmoji)(t).trim())();
+  await pregateste(cheie, 'ro-RO', id, (window.Joc?.vorbit || faraEmoji)(t).trim(), voce)();
 }
 export const cititor = {
   opreste() {

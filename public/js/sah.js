@@ -5,7 +5,7 @@
 import { h } from './ui.js';
 import { imgMascota } from './mascote.js';
 import { imgEmotie, arataEmotie } from './emotii.js';
-import { personajKooli } from './kooli.js';
+import { personajKooli, spuneText, cititor } from './kooli.js';
 import * as R from './sah-reguli.mjs';
 import * as S from './sah-scoala.mjs';
 import * as AI from './sah-pioni.mjs';
@@ -376,6 +376,27 @@ function lectieEcran(c, st, L) {
   const pioni = vorbitor('poni', 'pioni', '');
   const kooli = vorbitor(personajKooli(c), 'kooli', '');
   kooli.hidden = true;
+  // vocea lecției: Poni cu vocea lui, Kooli cu a lui (înregistrate, propoziție cu propoziție; niciodată vocea dispozitivului).
+  // Replicile aceluiași pas se spun pe rând; un pas nou le oprește pe cele vechi.
+  let randVoce = Promise.resolve();
+  let pasVoce = -1;
+  let rundaVoce = 0;
+  const cuVoce = (el, voce) => {
+    const scrie = el.spune;
+    el.spune = (t, stare = null) => {
+      scrie(t, stare);
+      if (pasVoce !== i) {
+        pasVoce = i;
+        rundaVoce++;
+        cititor.opreste();
+        randVoce = Promise.resolve();
+      }
+      const r = rundaVoce;
+      randVoce = randVoce.then(() => (r === rundaVoce ? spuneText(t, { voce }) : null)).catch(() => {});
+    };
+  };
+  cuVoce(pioni, 'poni');
+  cuVoce(kooli, undefined);
   const progres = h('div', { class: 'sah-progres' }, ...pasi.map(() => h('i')));
   const tava = h('div', { class: 'sah-tava' });
   const actiuni = h('div', { class: 'sah-actiuni' });
@@ -383,7 +404,7 @@ function lectieEcran(c, st, L) {
   let tabla = tablaEl(S.pozitie(pasi[0]), { atinge: (x) => atinge(x) });
   let atinge = () => {};
   const loc = h('div', { class: 'sah-loc' }, tabla.el);
-  const iesi = () => (ceas.opreste(), curata(), sahEcran(c, U));
+  const iesi = () => (ceas.opreste(), curata(), rundaVoce++, cititor.opreste(), sahEcran(c, U));
   U.pagina(bara(`${L.icon} ${L.titlu}`, iesi, ceas.pill), progres, pioni, kooli, contor, loc, tava, actiuni);
   const text = (t) => String(t || '').replaceAll('{nume}', c.first_name);
   const mergi = () => {

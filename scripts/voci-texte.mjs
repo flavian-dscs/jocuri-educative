@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|aplicatie> <iesire.json> [--clase 0,1] [--n 40]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|aplicatie|sah> <iesire.json> [--clase 0,1] [--n 40]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json>
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
@@ -51,15 +51,16 @@ class Colectie {
     this.m = new Map();
   }
   /** un text (deja în forma în care îl caută aplicația): fiecare propoziție a lui */
-  pune(text, limba = 'ro', sursa = '') {
+  pune(text, limba = 'ro', sursa = '', voce = VOCE) {
     for (const p of propozitii(text)) {
-      const k = `${limbaScurta(limba)}|${p}`;
-      if (!this.m.has(k)) this.m.set(k, { limba: limbaScurta(limba), text: p, sursa });
+      if (p.includes('\u0000')) continue; // o propoziție cu o variabilă (de ex. numele copilului) nu se poate înregistra
+      const k = `${voce}|${limbaScurta(limba)}|${p}`;
+      if (!this.m.has(k)) this.m.set(k, { limba: limbaScurta(limba), text: p, sursa, ...(voce !== VOCE ? { voce } : {}) });
     }
   }
-  /** un text citit cu Kooli.spuneText (aplicația scoate doar emoji-urile) */
-  spune(text, sursa) {
-    if (text) this.pune(faraEmoji(text), 'ro', sursa);
+  /** un text citit cu Kooli.spuneText (aplicația scoate doar emoji-urile); voce: alt personaj (de ex. 'poni') */
+  spune(text, sursa, voce = VOCE) {
+    if (text) this.pune(faraEmoji(text), 'ro', sursa, voce);
   }
   get lista() {
     return [...this.m.values()];
@@ -181,6 +182,30 @@ function colecteazaAplicatie(C) {
   for (const m of ctx.__S.MESAJE.flat(2)) if (typeof m === 'string') C.spune(m, 'aplicatie');
 }
 
+/** Lecțiile de șah: Poni își spune pașii cu vocea lui, Kooli (la pașii lui) cu vocea lui Kooli. Ca în public/js/sah.js (lectieEcran). */
+async function colecteazaSah(C) {
+  const S = await import('../public/js/sah-scoala.mjs');
+  const fs = require('node:fs');
+  const src = fs.readFileSync(path.join(RADACINA, 'public/js/sah.js'), 'utf8');
+  const a = src.indexOf('function lectieEcran(');
+  const lectie = src.slice(a, src.indexOf('\nfunction ', a + 10));
+  const bravo = JSON.parse(lectie.match(/const bravo = (\[[^\]]*\]);/)[1].replace(/'/g, '"'));
+  const nume = (t) => String(t || '').replaceAll('{nume}', '\u0000');
+  for (const t of S.TREPTE)
+    for (const L of t.lectii)
+      for (const p of L.pasi) {
+        if (p.tip === 'kooli') C.spune(nume(p.t), 'sah');
+        else C.spune(nume(p.t), 'sah', 'poni');
+        if (p.dece) {
+          C.spune(nume(p.dece), 'sah', 'poni');
+          C.spune('Hmm, nu.', 'sah', 'poni');
+        }
+      }
+  for (const b of bravo) C.spune(b, 'sah', 'poni');
+  for (const apel of ['pioni.spune(', 'gresit(', 'rezolvat(']) for (const t of literaleVoce(lectie, apel)) C.spune(t, 'sah', 'poni');
+  for (const t of literaleVoce(lectie, 'kooli.spune(')) C.spune(t, 'sah');
+}
+
 function catalog() {
   return require('../server/catalog.js').catalog();
 }
@@ -229,7 +254,14 @@ function colecteazaIntrebari(C, { clase = null, n = 40, materii = null, faraMate
 
 // -------------------------------------------------------------------------------- generarea
 /** Ce se trimite la ElevenLabs pentru o propoziție (aceeași pregătire ca pe server, în server/kooli.js). */
+const { VOCI_MASCOTE } = await import('../public/js/lectii-animate/comun.mjs');
+// personajele lecțiilor (de ex. Poni la șah): vocea lor din lecții, cu setările profesorului din voci-lectie.mjs
+const SETARI_PERSONAJ = { stability: 0.5, similarity_boost: 0.8, style: 0.25, use_speaker_boost: true, speed: 0.92 };
 function job(p) {
+  if (p.voce && p.voce !== VOCE) {
+    const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
+    return { voce: VOCI_MASCOTE[p.voce], model: 'eleven_multilingual_v2', text: K.deRostit(curat).text.replace(/\bKooli\b/g, 'Kuli'), setari: SETARI_PERSONAJ };
+  }
   const voce = VOCI[VOCE].id;
   if (p.limba !== 'ro') return { voce, model: MODEL_STRAIN, text: p.text, setari: VOCI.setari, limba: p.limba };
   const curat = K.semne(p.text.normalize('NFC')).replace(/[^\p{L}\p{N}\s.,;:!?'’()%-]/gu, ' ').replace(/\s+/g, ' ').trim();
@@ -249,6 +281,7 @@ if (comanda === 'colecteaza') {
   if (sectiune === 'muzeu') await colecteazaMuzeu(C);
   else if (sectiune === 'stiai') colecteazaStiai(C);
   else if (sectiune === 'aplicatie') colecteazaAplicatie(C);
+  else if (sectiune === 'sah') await colecteazaSah(C);
   else if (sectiune === 'intrebari')
     colecteazaIntrebari(C, {
       clase: a.clase ? String(a.clase).split(',').map(Number) : null,
@@ -270,7 +303,7 @@ if (comanda === 'colecteaza') {
       const j = job(p);
       if (!/[\p{L}\p{N}]/u.test(j.text)) continue;
       const k = await cheieText(p.limba, p.text);
-      const tinta = path.join(RADACINA, 'public/audio/kooli/texte', VOCE, k.slice(0, 2), `${k}.mp3`);
+      const tinta = path.join(RADACINA, 'public/audio/kooli/texte', p.voce || VOCE, k.slice(0, 2), `${k}.mp3`);
       if (await exista(tinta)) {
         gata++;
         continue;
