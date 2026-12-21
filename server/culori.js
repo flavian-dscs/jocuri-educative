@@ -1,5 +1,5 @@
 'use strict';
-// 🎨 Bătălia Culorilor (etapa 1): un joc de ochit fără sânge, în parc. Copilul stropește cu apă petele de
+// 🎨 Bătălia Culorilor: un joc de ochit fără sânge, în cinci lumi (parc, plajă, zăpadă, oraș, Lună). Copilul stropește cu apă petele de
 // noroi, monștrii din baloane, roboțeii și extratereștrii pufoși; stropiți, ei se spală și pleacă fericiți.
 //  - Joaca liberă: valuri tot mai mari; runda aduce steluțe (după valurile curățate) și abțibilduri;
 //  - Laboratorul lui Labo: seturi de 5 întrebări din toate materiile clasei copilului; fiecare răspuns bun aduce
@@ -28,6 +28,14 @@ CREATE TABLE IF NOT EXISTS culori_obiecte (
   la         TEXT NOT NULL DEFAULT (datetime('now')),
   PRIMARY KEY (student_id, obiect)
 );
+CREATE TABLE IF NOT EXISTS culori_lumi (
+  student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  lume       TEXT NOT NULL,                  -- 'parc' | 'plaja' | 'iarna' | 'oras' | 'luna'
+  stele      INTEGER NOT NULL DEFAULT 0,
+  val_max    INTEGER NOT NULL DEFAULT 0,
+  sef        INTEGER NOT NULL DEFAULT 0,     -- a spălat șeful lumii (devine prietenul lui)
+  PRIMARY KEY (student_id, lume)
+);
 CREATE TABLE IF NOT EXISTS culori_zi (
   student_id INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
   zi         TEXT NOT NULL,
@@ -45,6 +53,21 @@ const azi = (id) => one('SELECT cristale FROM culori_zi WHERE student_id = ? AND
 const are = (id) => new Set(all('SELECT obiect FROM culori_obiecte WHERE student_id = ?', id).map((r) => r.obiect));
 const asigura = (id) => run('INSERT INTO culori_stare (student_id) VALUES (?) ON CONFLICT (student_id) DO NOTHING', id);
 
+/** Lumile copilului: steluțele din fiecare și care sunt deschise (⭐⭐ în lumea dinainte o deschid pe următoarea). */
+function lumi(id) {
+  const st = stare(id);
+  const m = new Map(all('SELECT lume, stele, val_max, sef FROM culori_lumi WHERE student_id = ?', id).map((r) => [r.lume, r]));
+  let deschisa = true;
+  return D.LUMI.map((l, i) => {
+    const r = m.get(l.id) || { stele: 0, val_max: 0, sef: 0 };
+    // parcul din etapa 1 (înainte de lumi) a ținut recordul în culori_stare
+    const stele = i === 0 ? Math.max(r.stele, st.stele_max) : r.stele;
+    const out = { id: l.id, stele, val_max: i === 0 ? Math.max(r.val_max, st.val_max) : r.val_max, sef: !!r.sef, deschisa: deschisa || testare() };
+    deschisa = stele >= D.STELE_DESCHIDE;
+    return out;
+  });
+}
+
 /** Ecranul jocului: cristalele, ce are copilul, ce a ales, recordurile. */
 function pentruCopil(s) {
   const st = stare(s.id);
@@ -59,6 +82,7 @@ function pentruCopil(s) {
     abilitate: D.ABILITATI.some((x) => x.id === st.abilitate && e('abilitate', x)) ? st.abilitate : null,
     arme: D.ARME.map((x) => ({ id: x.id, are: e('arma', x) })),
     abilitati: D.ABILITATI.map((x) => ({ id: x.id, are: e('abilitate', x) })),
+    lumi: lumi(s.id),
     record: { runde: st.runde, curatate: st.curatate, val_max: st.val_max, stele_max: st.stele_max },
     eu: { first_name: s.first_name, gender: s.gender, level: require('./domain').withProgress(s).level, tinuta: require('./garderoba').tinutaDe(s) },
     testare: testare(),
@@ -156,21 +180,54 @@ function alege(s, { arma, abilitate } = {}) {
   return pentruCopil(s);
 }
 
-// ---------------------------------------------------------------- 🌳 o rundă în parc
-/** Câte ținte pot fi curățate, cel mult, până la valul v inclusiv (plus valul început). */
-const maxTinte = (v) => Array.from({ length: Math.min(D.VALURI, v + 1) }, (_, i) => D.val(i + 1).length).reduce((a, b) => a + b, 0);
+// ---------------------------------------------------------------- 📦 Lada-întrebare (în timpul rundei)
+/** O întrebare din clasa copilului; răspunsul bun dă „super-apa” în joc (nu cristale: Laboratorul rămâne locul lor). */
+function lada(s) {
+  curata();
+  const q = require('./duel').intrebari(F().gradeOf(s), 'amestec', crypto.randomInt(1, 2 ** 31), 1);
+  if (!q.length) throw new HttpError(503, 'Lada e goală acum.');
+  const id = crypto.randomBytes(9).toString('base64url');
+  seturi.set(id, { student: s.id, q, raspunsuri: [], creat: Date.now(), lada: true });
+  const x = q[0];
+  return { set: id, intrebare: { prompt: x.prompt, rostit: x.rostit || undefined, visual: x.visual, choices: x.choices, materie: x.materie } };
+}
+function ladaRaspuns(s, { set, ales } = {}) {
+  const t = seturi.get(String(set || ''));
+  if (!t || !t.lada || t.student !== s.id) throw new HttpError(404, 'Lada s-a închis.');
+  seturi.delete(String(set));
+  const x = t.q[0];
+  const corect = Number(ales) === x.corect;
+  if (corect) {
+    asigura(s.id);
+    run('UPDATE culori_stare SET raspunsuri_bune = raspunsuri_bune + 1 WHERE student_id = ?', s.id);
+  }
+  return { corect, raspuns: x.corect, super: corect ? D.SUPER_SEC : 0 };
+}
 
-/** Copilul a ieșit din parc: valurile curățate și țintele stropite (numărate de telefon, cu plafoane). */
-function runda(s, { valuri, curatate, secunde } = {}) {
+// ---------------------------------------------------------------- 🌳 o rundă într-o lume
+/** Câte ținte pot fi curățate, cel mult, până la valul v inclusiv (plus valul început și șeful lumii). */
+const maxTinte = (v, sef = false) => Array.from({ length: Math.min(D.VALURI, v + 1) }, (_, i) => D.val(i + 1).length).reduce((a, b) => a + b, 0) + (sef && v + 1 >= D.VALURI ? 1 : 0);
+
+/** Copilul a ieșit din lume: valurile curățate și țintele stropite (numărate de telefon, cu plafoane). */
+function runda(s, { valuri, curatate, secunde, lume = 'parc', sef } = {}) {
+  const L = D.LUMI.find((x) => x.id === lume);
+  if (!L) throw new HttpError(404, 'Lumea asta nu există.');
+  if (!lumi(s.id).find((x) => x.id === L.id).deschisa) throw new HttpError(403, `Lumea se deschide cu ⭐⭐ în lumea dinainte.`);
   const sec = Math.max(0, Math.min(3600, Math.floor(Number(secunde) || 0)));
   // un val nu se poate curăța în mai puțin de câteva secunde
   const v = Math.max(0, Math.min(D.VALURI, Math.floor(Number(valuri) || 0), Math.floor(sec / 4)));
-  const c = Math.max(0, Math.min(maxTinte(v), Math.floor(Number(curatate) || 0)));
+  const c = Math.max(0, Math.min(maxTinte(v, !!L.sef), Math.floor(Number(curatate) || 0)));
+  // șeful vine abia în ultimul val: se poate spăla doar dacă lumea are șef și valurile sunt toate curate
+  const prieten = !!(L.sef && sef && v >= D.VALURI);
   const st = D.stele(v);
   asigura(s.id);
-  const inainte = stare(s.id);
+  const inainte = lumi(s.id).find((x) => x.id === L.id);
   run(`UPDATE culori_stare SET runde = runde + 1, curatate = curatate + ?, val_max = MAX(val_max, ?), stele_max = MAX(stele_max, ?) WHERE student_id = ?`, c, v, st, s.id);
-  return { ...pentruCopil(s), valuri: v, curatate: c, stele: st, record_nou: v > inainte.val_max };
+  run(`INSERT INTO culori_lumi (student_id, lume, stele, val_max, sef) VALUES (?, ?, ?, ?, ?)
+       ON CONFLICT (student_id, lume) DO UPDATE SET stele = MAX(stele, excluded.stele), val_max = MAX(val_max, excluded.val_max), sef = MAX(sef, excluded.sef)`, s.id, L.id, st, v, prieten ? 1 : 0);
+  const i = D.LUMI.indexOf(L);
+  const lumeNoua = st >= D.STELE_DESCHIDE && inainte.stele < D.STELE_DESCHIDE && D.LUMI[i + 1] ? D.LUMI[i + 1].id : null;
+  return { ...pentruCopil(s), lume: L.id, valuri: v, curatate: c, stele: st, record_nou: v > inainte.val_max, prieten_nou: prieten && !inainte.sef, lume_noua: lumeNoua };
 }
 
-module.exports = { pentruCopil, laborator, raspuns, deblocheaza, alege, runda, maxTinte };
+module.exports = { pentruCopil, laborator, raspuns, deblocheaza, alege, runda, lada, ladaRaspuns, lumi, maxTinte };

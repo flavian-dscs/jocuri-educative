@@ -1044,6 +1044,8 @@ router.post('/copii/:id/culori/raspuns', (req, res) => res.json(Culori.raspuns(c
 router.post('/copii/:id/culori/deblocheaza', (req, res) => res.json(Culori.deblocheaza(copilul(req), req.body || {})));
 router.post('/copii/:id/culori/alege', (req, res) => res.json(Culori.alege(copilul(req), req.body || {})));
 router.post('/copii/:id/culori/runda', (req, res) => res.json(Culori.runda(copilul(req), req.body || {})));
+router.post('/copii/:id/culori/lada', (req, res) => res.json(Culori.lada(copilul(req))));
+router.post('/copii/:id/culori/lada/raspuns', (req, res) => res.json(Culori.ladaRaspuns(copilul(req), req.body || {})));
 
 // ---------- Animăluțele mele ----------
 const An = require('../animale');

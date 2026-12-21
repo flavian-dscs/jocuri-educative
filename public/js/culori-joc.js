@@ -1,10 +1,10 @@
-// 💦 Bătălia Culorilor (3D): copilul aleargă prin parc cu o stropitoare de jucărie și curăță ce murdărește parcul:
+// 💦 Bătălia Culorilor (3D): copilul aleargă prin parc (sau pe plajă, pe deal, în piața orașului, pe Lună) cu o stropitoare de jucărie și curăță ce murdărește parcul:
 // pete de noroi, monștri din baloane, roboței și extratereștri pufoși. Fără sânge și fără moarte: o țintă stropită
 // se spală și pleacă fericită (floare, confetti, dans, farfurie zburătoare). Dacă pe copil îl nimeresc prea multe
 // pete, merge 3 secunde la fântână să se spele și se întoarce. Camera stă în spatele lui; ținta (+) e la mijloc,
 // cu ochire ajutată pentru cei mici.
 import * as THREE from '/vendor/three/three.module.min.js';
-import { ARME, ABILITATI, TINTE, val, VALURI } from './culori-date.mjs';
+import { ARME, ABILITATI, TINTE, SEFI, LUMI, LADA_VALURI, SUPER_SEC, val, VALURI } from './culori-date.mjs';
 
 const L = 30; // parcul: de la -L la L, pe x și pe z
 const G_APA = 5; // cât trage în jos un strop de apă
@@ -151,24 +151,46 @@ function modelTinta(tip, k) {
   return { g, corp, r: 0.8, y: 0 };
 }
 
+/** Șeful lumii: o țintă obișnuită, mare, în culoarea lui, cu o coroniță (e „șeful”, dar e prietenos). */
+const SEF_MARE = 2.2;
+function modelSef(cfg) {
+  const m = modelTinta(cfg.baza, 0);
+  for (const c of m.corp) c.material = mat(cfg.culoare);
+  const cor = new THREE.Group();
+  cor.add(cilindru(0.32, 0.36, 0.14, '#facc15', 14));
+  for (let i = 0; i < 5; i++) {
+    const v = new THREE.Mesh(new THREE.ConeGeometry(0.08, 0.22, 6), mat('#facc15'));
+    const u = (i / 5) * Math.PI * 2;
+    v.position.set(Math.cos(u) * 0.3, 0.16, Math.sin(u) * 0.3);
+    cor.add(v);
+  }
+  cor.position.y = cfg.baza === 'robot' ? 2.4 : cfg.baza === 'extra' ? 1.5 : 1.05;
+  m.g.add(cor);
+  m.g.scale.setScalar(SEF_MARE);
+  return { ...m, r: m.r * SEF_MARE, sc: SEF_MARE };
+}
+
 export class Arena {
   /**
-   * o: { arma, abilitate, avatarSVG, emoji, kooliSrc,
-   *      laMesaj(text, stare), laVal(n), laCuratat(tip, total), laMurdar(curat), laHud(stare), laGata(rezultat) }
+   * o: { arma, abilitate, lume, avatarSVG, emoji, kooliSrc,
+   *      laMesaj(text, stare), laVal(n), laCuratat(tip, total, sef), laMurdar(curat), laHud(stare), laGata(rezultat),
+   *      laLada(gata) — copilul a atins lada-întrebare: UI-ul pune întrebarea și cheamă gata(true/false) }
    */
   constructor(el, o) {
     this.el = el;
     this.o = o;
     this.arma = ARME.find((a) => a.id === o.arma) || ARME[0];
     this.abil = ABILITATI.find((a) => a.id === o.abilitate) || null;
+    this.lume = LUMI.find((x) => x.id === o.lume) || LUMI[0];
+    this.sefCfg = this.lume.sef ? SEFI[this.lume.sef] : null;
     this.renderer = new THREE.WebGLRenderer({ antialias: true });
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     this.renderer.domElement.className = 'lume-canvas';
     el.append(this.renderer.domElement);
     const sc = (this.scene = new THREE.Scene());
-    sc.background = new THREE.Color('#a5dcff');
-    sc.fog = new THREE.Fog('#a5dcff', 45, 110);
-    sc.add(new THREE.HemisphereLight('#ffffff', '#6b8f4e', 1.7));
+    sc.background = new THREE.Color(this.lume.cer);
+    sc.fog = new THREE.Fog(this.lume.cer, 45, 110);
+    sc.add(new THREE.HemisphereLight('#ffffff', this.lume.id === 'luna' ? '#78716c' : '#6b8f4e', 1.7));
     const soare = new THREE.DirectionalLight('#fff6dd', 1.3);
     soare.position.set(-20, 40, 15);
     sc.add(soare);
@@ -197,6 +219,10 @@ export class Arena {
     this.abilPana = 0; // abilitatea e pornită până la…
     this.abilGata = 0; // …și se poate porni iar de la
     this.laFantana = 0;
+    this.superPana = 0; // super-apa de la lada-întrebare
+    this.lada = null;
+    this.sef = null;
+    this.sefSpalat = false;
     this.t = 0;
     this.pauza = false;
     this.terminat = false;
@@ -222,17 +248,18 @@ export class Arena {
   // ---------------------------------------------------------------- parcul
   parc() {
     const sc = this.scene;
-    const iarba = new THREE.Mesh(new THREE.PlaneGeometry(2 * L + 40, 2 * L + 40), mat('#86c95b'));
+    const lu = this.lume;
+    const iarba = new THREE.Mesh(new THREE.PlaneGeometry(2 * L + 40, 2 * L + 40), mat(lu.sol));
     iarba.rotation.x = -Math.PI / 2;
     sc.add(iarba);
     // aleile, în cruce, și un cerc în jurul fântânii
     for (const [w, d] of [[2 * L, 3.2], [3.2, 2 * L]]) {
-      const a = new THREE.Mesh(new THREE.PlaneGeometry(w, d), mat('#e8d7a8'));
+      const a = new THREE.Mesh(new THREE.PlaneGeometry(w, d), mat(lu.alee));
       a.rotation.x = -Math.PI / 2;
       a.position.y = 0.01;
       sc.add(a);
     }
-    const cerc = new THREE.Mesh(new THREE.RingGeometry(3.6, 6, 40), mat('#e8d7a8'));
+    const cerc = new THREE.Mesh(new THREE.RingGeometry(3.6, 6, 40), mat(lu.alee));
     cerc.rotation.x = -Math.PI / 2;
     cerc.position.y = 0.015;
     sc.add(cerc);
@@ -253,13 +280,22 @@ export class Arena {
     this.obstacole.push({ x: 0, z: 0, r: 3.7 });
     // gardul viu din jur
     for (const [x, z, w, d] of [[0, -L - 0.6, 2 * L + 2.4, 1.2], [0, L + 0.6, 2 * L + 2.4, 1.2], [-L - 0.6, 0, 1.2, 2 * L], [L + 0.6, 0, 1.2, 2 * L]]) {
-      const gard = cutie(w, 1.3, d, '#3f8f3a');
+      const gard = cutie(w, 1.3, d, lu.gard);
       gard.position.set(x, 0.65, z);
       sc.add(gard);
     }
-    // copaci, tufișuri cu flori și bănci, mereu în aceleași locuri, departe de alei
+    // decorul, mereu în aceleași locuri, departe de alei
     const r = rng(7);
     const liber = (x, z, m) => Math.abs(x) > 2.4 + m && Math.abs(z) > 2.4 + m && Math.hypot(x, z) > 8 + m && this.obstacole.every((b) => Math.hypot(b.x - x, b.z - z) > b.r + m + 1.5);
+    const locuri = (n, m, pune) => {
+      for (let i = 0, k = 0; i < n && k < 500; k++) {
+        const x = (r() * 2 - 1) * (L - 3);
+        const z = (r() * 2 - 1) * (L - 3);
+        if (!liber(x, z, m)) continue;
+        pune(x, z, i++);
+      }
+    };
+    if (lu.id !== 'parc') return this.decor(lu.id, sc, r, locuri);
     for (let i = 0, k = 0; i < 26 && k < 400; k++) {
       const x = (r() * 2 - 1) * (L - 3);
       const z = (r() * 2 - 1) * (L - 3);
@@ -317,6 +353,191 @@ export class Arena {
     this.obstacole.push({ x: L - 7, z: L - 8, r: 1.6 });
   }
 
+  /** Decorul plajei, al dealului cu zăpadă, al pieței și al bazei de pe Lună (fântâna și aleile sunt aceleași). */
+  decor(id, sc, r, locuri) {
+    const ob = (x, z, rr) => this.obstacole.push({ x, z, r: rr });
+    if (id === 'plaja') {
+      // marea, dincolo de gard, și valurile ei
+      const mare = new THREE.Mesh(new THREE.PlaneGeometry(200, 60), mat('#0ea5e9'));
+      mare.rotation.x = -Math.PI / 2;
+      mare.position.set(0, 0.03, -L - 31);
+      sc.add(mare);
+      locuri(16, 1.2, (x, z, i) => { // palmieri
+        const tr = cilindru(0.22, 0.32, 4, '#a16207', 8);
+        tr.position.set(x, 2, z);
+        tr.rotation.z = (i % 2 ? 1 : -1) * 0.12;
+        sc.add(tr);
+        for (let k = 0; k < 6; k++) {
+          const fr = sfera(0.9, k % 2 ? '#16a34a' : '#22c55e', 8);
+          const u = (k / 6) * Math.PI * 2;
+          fr.scale.set(1.6, 0.18, 0.5);
+          fr.position.set(x + Math.cos(u) * 1.1, 4.0, z + Math.sin(u) * 1.1);
+          fr.rotation.y = -u;
+          sc.add(fr);
+        }
+        ob(x, z, 0.6);
+      });
+      locuri(7, 1.4, (x, z, i) => { // castele de nisip
+        const c = new THREE.Group();
+        c.add(cutie(1.6, 0.8, 1.6, '#e7c27d'));
+        for (const [dx, dz] of [[-0.8, -0.8], [0.8, -0.8], [-0.8, 0.8], [0.8, 0.8]]) {
+          const tu = cilindru(0.3, 0.35, 1.3, '#deb46a', 10);
+          tu.position.set(dx, 0.25, dz);
+          const v = new THREE.Mesh(new THREE.ConeGeometry(0.36, 0.5, 10), mat('#d6a85c'));
+          v.position.set(dx, 1.15, dz);
+          c.add(tu, v);
+        }
+        const steag = cutie(0.35, 0.22, 0.02, CULORI_BALOANE[i % 5]);
+        steag.position.set(0.15, 1.6, 0);
+        const bat = cilindru(0.02, 0.02, 0.8, '#374151', 5);
+        bat.position.y = 1.3;
+        c.add(steag, bat);
+        c.position.set(x, 0.4, z);
+        sc.add(c);
+        ob(x, z, 1.3);
+      });
+      locuri(8, 1, (x, z, i) => { // umbrele și prosoape
+        const pan = new THREE.Mesh(new THREE.ConeGeometry(1.5, 0.6, 10), mat(CULORI_BALOANE[i % 5]));
+        pan.position.set(x, 2.4, z);
+        const bat = cilindru(0.05, 0.05, 2.3, '#f8fafc', 6);
+        bat.position.set(x, 1.15, z);
+        const pros = cutie(0.9, 0.03, 1.8, CULORI_BALOANE[(i + 2) % 5]);
+        pros.position.set(x + 1.2, 0.02, z);
+        sc.add(pan, bat, pros);
+        ob(x, z, 0.4);
+      });
+      return;
+    }
+    if (id === 'iarna') {
+      locuri(28, 1.2, (x, z) => { // brazi cu zăpadă
+        const tr = cilindru(0.22, 0.3, 1.2, '#7c5a3a', 8);
+        tr.position.set(x, 0.6, z);
+        sc.add(tr);
+        for (let k = 0; k < 3; k++) {
+          const co = new THREE.Mesh(new THREE.ConeGeometry(1.5 - k * 0.4, 1.6, 10), mat('#166534'));
+          co.position.set(x, 1.7 + k * 0.9, z);
+          const za = new THREE.Mesh(new THREE.ConeGeometry(0.7 - k * 0.18, 0.6, 10), mat('#ffffff'));
+          za.position.set(x, 2.25 + k * 0.9, z);
+          sc.add(co, za);
+        }
+        ob(x, z, 0.7);
+      });
+      locuri(8, 1, (x, z, i) => { // oameni de zăpadă
+        const g = new THREE.Group();
+        const s1 = sfera(0.7, '#ffffff');
+        s1.position.y = 0.6;
+        const s2 = sfera(0.5, '#ffffff');
+        s2.position.y = 1.45;
+        const s3 = sfera(0.35, '#ffffff');
+        s3.position.y = 2.1;
+        const nas = new THREE.Mesh(new THREE.ConeGeometry(0.08, 0.4, 8), mat('#f97316'));
+        nas.rotation.x = Math.PI / 2;
+        nas.position.set(0, 2.1, 0.45);
+        const fular = cilindru(0.42, 0.42, 0.14, CULORI_BALOANE[i % 5], 14);
+        fular.position.y = 1.8;
+        g.add(s1, s2, s3, nas, fular);
+        ochi(g, -0.12, 2.2, 0.28, 0.06);
+        ochi(g, 0.12, 2.2, 0.28, 0.06);
+        g.position.set(x, 0, z);
+        g.rotation.y = r() * Math.PI * 2;
+        sc.add(g);
+        ob(x, z, 0.8);
+      });
+      locuri(14, 0.6, (x, z) => { // troiene
+        const tr = sfera(1, '#f8fafc', 10);
+        tr.scale.set(1.4, 0.35, 1);
+        tr.position.set(x, 0.1, z);
+        sc.add(tr);
+      });
+      return;
+    }
+    if (id === 'oras') {
+      // clădiri colorate pe margini, cu ferestre
+      const cul = ['#fca5a5', '#fde68a', '#a7f3d0', '#bfdbfe', '#ddd6fe', '#fed7aa'];
+      let k = 0;
+      for (const latura of [0, 1, 2, 3]) {
+        for (let p = -L + 6; p <= L - 6; p += 9) {
+          const hh = 5 + r() * 5;
+          const b = cutie(6, hh, 4, cul[k++ % cul.length]);
+          const [x, z, rot] = latura === 0 ? [p, -L + 2.5, 0] : latura === 1 ? [p, L - 2.5, Math.PI] : latura === 2 ? [-L + 2.5, p, Math.PI / 2] : [L - 2.5, p, -Math.PI / 2];
+          if (Math.abs(p) < 4) continue; // aleile ies din piață
+          b.position.set(x, hh / 2, z);
+          b.rotation.y = rot;
+          sc.add(b);
+          for (let e = 1.5; e < hh - 0.5; e += 1.8) {
+            for (const fx of [-1.6, 0, 1.6]) {
+              const fe = cutie(0.8, 0.9, 0.05, '#1e3a8a');
+              fe.position.set(fx, e - hh / 2 + 0.3, 2.03);
+              b.add(fe);
+            }
+          }
+          for (let q = -2.4; q <= 2.4; q += 2.4) ob(x + (latura < 2 ? q : 0), z + (latura < 2 ? 0 : q), 1.6);
+        }
+      }
+      locuri(12, 0.8, (x, z, i) => { // felinare și ghivece cu flori
+        if (i % 2) {
+          const st = cilindru(0.08, 0.1, 3.2, '#1f2937', 8);
+          st.position.set(x, 1.6, z);
+          const bec = sfera(0.3, '#fde047', 10);
+          bec.position.set(x, 3.3, z);
+          sc.add(st, bec);
+          ob(x, z, 0.3);
+        } else {
+          const gh = cilindru(0.5, 0.4, 0.6, '#b45309', 12);
+          gh.position.set(x, 0.3, z);
+          sc.add(gh);
+          for (let j = 0; j < 5; j++) {
+            const fl = sfera(0.15, CULORI_BALOANE[(i + j) % 5], 6);
+            fl.position.set(x + Math.cos(j * 1.3) * 0.3, 0.75, z + Math.sin(j * 1.3) * 0.3);
+            sc.add(fl);
+          }
+          ob(x, z, 0.6);
+        }
+      });
+      return;
+    }
+    // 🌙 Luna: cratere, pietre, cupola bazei, Pământul pe cer și stele
+    locuri(14, 1.2, (x, z) => {
+      const cr = new THREE.Mesh(new THREE.RingGeometry(0.9 + r(), 1.6 + r(), 20), mat('#78716c'));
+      cr.rotation.x = -Math.PI / 2;
+      cr.position.set(x, 0.02, z);
+      sc.add(cr);
+    });
+    locuri(16, 1, (x, z) => {
+      const pi = new THREE.Mesh(new THREE.DodecahedronGeometry(0.5 + r() * 0.6), mat('#a8a29e'));
+      pi.position.set(x, 0.3, z);
+      pi.rotation.set(r() * 3, r() * 3, 0);
+      sc.add(pi);
+      ob(x, z, 0.8);
+    });
+    for (const [x, z] of [[L - 9, -L + 9], [-L + 9, L - 9]]) {
+      const cup = new THREE.Mesh(new THREE.SphereGeometry(4, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), mat('#e0f2fe', { transparent: true, opacity: 0.55 }));
+      cup.position.set(x, 0, z);
+      const ant = cilindru(0.08, 0.08, 3, '#e5e7eb', 6);
+      ant.position.set(x, 5.2, z);
+      const bec = sfera(0.2, '#ef4444', 8);
+      bec.position.set(x, 6.8, z);
+      sc.add(cup, ant, bec);
+      ob(x, z, 4.2);
+    }
+    const pamant = sfera(9, '#3b82f6', 24);
+    pamant.position.set(-60, 45, -110);
+    pamant.material.fog = false;
+    const cont = sfera(5, '#22c55e', 16);
+    cont.position.set(-57, 47, -102);
+    cont.material.fog = false;
+    sc.add(pamant, cont);
+    const pt = [];
+    for (let i = 0; i < 300; i++) {
+      const u = r() * Math.PI * 2;
+      const v = 0.15 + r() * 1.3;
+      pt.push(Math.cos(u) * Math.cos(v) * 140, Math.sin(v) * 140, Math.sin(u) * Math.cos(v) * 140);
+    }
+    const gs = new THREE.BufferGeometry();
+    gs.setAttribute('position', new THREE.Float32BufferAttribute(pt, 3));
+    sc.add(new THREE.Points(gs, new THREE.PointsMaterial({ color: '#ffffff', size: 0.6, fog: false })));
+  }
+
   // ---------------------------------------------------------------- copilul, Kooli și stropitoarea
   jucator() {
     this.p = { x: 0, y: 0, z: 9, vy: 0, yaw: 0, pitch: -0.12, jos: true, sarituri: 0 };
@@ -352,6 +573,11 @@ export class Arena {
     umb.add(pan, coada);
     umb.visible = false;
     this.eu.add(umb);
+    // bula de la Bula plutitoare
+    this.bula = new THREE.Mesh(new THREE.SphereGeometry(1.3, 18, 12), mat('#bae6fd', { transparent: true, opacity: 0.35 }));
+    this.bula.position.y = 0.9;
+    this.bula.visible = false;
+    this.eu.add(this.bula);
     if (this.o.kooliSrc)
       imagineSprite(this.o.kooliSrc, 0.95, 0.95, (s) => {
         this.kooli = s;
@@ -375,6 +601,8 @@ export class Arena {
     this.sari = div('lume-sari cul-sari', '⤒');
     this.focBtn = div('cul-foc', `<span>${this.arma.icon}</span><i></i>`);
     this.abilBtn = this.abil && !this.abil.mereu ? div('cul-abil', `<span>${this.abil.icon}</span>`) : null;
+    this.radarEl = this.abil?.id === 'radar' ? div('cul-radar', '<span>➤</span>') : null;
+    this.sefEl = div('cul-sef', '<b></b><i><span></span></i>');
     this.ajutor = div('lume-ajutor vizibil', matchMedia('(pointer: coarse)').matches
       ? 'Mergi cu joystick-ul și trage cu degetul pe ecran ca să te uiți. Ține apăsat 💦 ca să stropești!'
       : 'Mergi cu W A S D, privește cu mouse-ul (dă clic pe ecran). Stropești cu clic sau cu F, sari cu Space.');
@@ -529,7 +757,7 @@ export class Arena {
     if (!this.abil || this.abil.mereu || this.t < this.abilGata || this.laFantana) return;
     this.abilPana = this.t + this.abil.durata;
     this.abilGata = this.t + this.abil.durata + this.abil.pauza;
-    this.mesaj(this.abil.id === 'role' ? '🛼 Pe role, cât mai repede!' : '☂️ Umbrela te apără!', 1400);
+    this.mesaj({ role: '🛼 Pe role, cât mai repede!', scut: '☂️ Umbrela te apără!', bula: '🫧 Plutești deasupra tuturor!' }[this.abil.id] || '', 1400);
   }
   setPauza(p) {
     this.pauza = !!p;
@@ -542,10 +770,12 @@ export class Arena {
   incepeVal() {
     this.valN++;
     this.deVenit = val(this.valN);
+    if (this.sefCfg && this.valN === VALURI) this.deVenit.push('sef');
+    if (LADA_VALURI.includes(this.valN) && !this.lada) this.puneLada();
     this.tVenire = 0;
     const noi = [...new Set(this.deVenit)];
     const nume = { noroi: 'pete de noroi', balon: 'monștri din baloane', robot: 'roboței', extra: 'extratereștri pufoși' };
-    const nou = this.valN === 1 ? 'Valul 1: niște pete de noroi au murdărit parcul! Hai să le spălăm! 💦'
+    const nou = this.valN === 1 ? `Valul 1: niște pete de noroi au murdărit ${this.lume.loc}! Hai să le spălăm! 💦`
       : this.valN === 2 ? 'Valul 2: vin și monștrii din baloane! 🎈'
         : this.valN === 3 ? 'Valul 3: atenție la roboței, aruncă cu vopsea! 🤖'
           : this.valN === 4 ? 'Valul 4: au venit extratereștrii pufoși! 👽'
@@ -553,6 +783,47 @@ export class Arena {
     this.mesaj(`🌊 Valul ${this.valN} din ${VALURI}`, 1800);
     this.o.laMesaj?.(nou, this.valN === 1 ? 'salut' : 'curios');
     this.stareHud();
+  }
+  /** Lada-întrebare: apare undeva, nu prea aproape; cine o atinge primește o întrebare (răspunsul bun: super-apă). */
+  puneLada() {
+    let x = 0;
+    let z = 0;
+    for (let k = 0; k < 40; k++) {
+      x = (Math.random() * 2 - 1) * (L - 4);
+      z = (Math.random() * 2 - 1) * (L - 4);
+      const d = Math.hypot(x - this.p.x, z - this.p.z);
+      if (d > 8 && d < 22 && this.obstacole.every((b) => Math.hypot(b.x - x, b.z - z) > b.r + 1.5)) break;
+    }
+    const g = new THREE.Group();
+    const cut = cutie(1, 1, 1, '#f59e0b');
+    cut.position.y = 0.5;
+    const ban = cutie(1.04, 0.16, 1.04, '#b45309');
+    ban.position.y = 0.5;
+    const semn = textSprite('❓', 1.1);
+    semn.position.y = 1.7;
+    g.add(cut, ban, semn);
+    g.position.set(x, 0, z);
+    this.scene.add(g);
+    this.lada = { g, x, z };
+    this.o.laMesaj?.('📦 A apărut o ladă-întrebare! Du-te la ea: dacă răspunzi bine, primești super-apă! ⚡', 'curios');
+  }
+  iaLada() {
+    const l = this.lada;
+    this.lada = null;
+    this.scene.remove(l.g);
+    this.improasca(new THREE.Vector3(l.x, 1, l.z), null, 20, 4);
+    if (!this.o.laLada) return this.superApa();
+    this.setPauza(true);
+    this.o.laLada((corect) => {
+      this.setPauza(false);
+      if (corect) this.superApa();
+      else this.mesaj('Nu-i nimic! Următoarea ladă vine curând. 📦', 1800);
+    });
+  }
+  superApa() {
+    this.superPana = this.t + SUPER_SEC;
+    this.rez = this.arma.rez;
+    this.mesaj(`⚡ Super-apă! ${SUPER_SEC} secunde stropești de două ori mai tare!`, 2200);
   }
   intraTinta(tip) {
     // vin pe la marginile parcului, cât mai departe de copil
@@ -566,9 +837,19 @@ export class Arena {
       z = Math.max(-L + 2, Math.min(L - 2, z));
       if (Math.hypot(x - this.p.x, z - this.p.z) > 18) break;
     }
-    const m = modelTinta(tip, this.tinte.length + this.valN);
-    const d = TINTE[tip];
-    const t = { tip, d, ...m, x, z, viata: d.viata, stare: 'merge', u: Math.random() * 10, tAr: 1 + Math.random() * 2, tAtins: 0, alb: 0, lat: Math.random() < 0.5 ? 1 : -1 };
+    const sef = tip === 'sef' ? this.sefCfg : null;
+    const m = sef ? modelSef(sef) : modelTinta(tip, this.tinte.length + this.valN);
+    const d = sef || TINTE[tip];
+    if (sef) tip = sef.baza;
+    const t = { tip, d, sc: 1, ...m, sef: !!sef, x, z, viata: d.viata, stare: 'merge', u: Math.random() * 10, tAr: 1 + Math.random() * 2, tAtins: 0, alb: 0, lat: Math.random() < 0.5 ? 1 : -1 };
+    t.cy = tip === 'balon' ? 0 : 0.8 * t.sc; // înălțimea mijlocului, peste poziția grupului
+    if (sef) {
+      this.sef = t;
+      this.sefEl.querySelector('b').textContent = `👑 ${sef.nume}`;
+      this.sefEl.classList.add('vizibil');
+      this.sefBara();
+      this.o.laMesaj?.(`Uite! A venit ${sef.nume}! E mare și murdar, dar e prietenos. Spală-l de tot! 💦`, 'curios');
+    }
     t.g.position.set(x, t.y, z);
     this.scene.add(t.g);
     this.tinte.push(t);
@@ -599,7 +880,7 @@ export class Arena {
         this.o.laVal?.(this.valN);
         if (this.valN >= VALURI) {
           this.terminat = true;
-          this.mesaj('🌈 Tot parcul e curat!', 3000);
+          this.mesaj(`🌈 ${this.lume.curat}`, 3000);
           setTimeout(() => this.o.laGata?.(this.rezultat(true)), 2200);
         } else {
           this.mesaj(`🌸 Valul ${this.valN} e curat!`, 2000);
@@ -625,9 +906,35 @@ export class Arena {
     this.mutaTinte(dt);
     this.mutaBucati(dt);
 
-    // abilitatea: umbrela, butonul cu timpul de așteptare
+    // lada-întrebare: se învârte; copilul o ia când ajunge lângă ea
+    if (this.lada) {
+      this.lada.g.rotation.y += dt * 1.5;
+      this.lada.g.position.y = Math.abs(Math.sin(this.t * 3)) * 0.25;
+      if (!this.laFantana && !this.terminat && Math.hypot(p.x - this.lada.x, p.z - this.lada.z) < 1.7) this.iaLada();
+    }
+    this.focBtn.classList.toggle('super', this.t < this.superPana);
+    // abilitatea: umbrela, bula, butonul cu timpul de așteptare
     const scut = this.abil?.id === 'scut' && this.t < this.abilPana;
     this.umbrela.visible = scut;
+    this.bula.visible = this.abil?.id === 'bula' && this.t < this.abilPana;
+    if (this.radarEl) {
+      // săgeata arată spre cea mai apropiată țintă (sus = înainte)
+      let cea = null;
+      let dmin = Infinity;
+      for (const x of this.tinte) {
+        if (x.stare !== 'merge') continue;
+        const d = Math.hypot(x.x - p.x, x.z - p.z);
+        if (d < dmin) {
+          dmin = d;
+          cea = x;
+        }
+      }
+      this.radarEl.classList.toggle('vizibil', !!cea && dmin > 6);
+      if (cea) {
+        const u = Math.atan2(-(cea.x - p.x), -(cea.z - p.z)) - p.yaw;
+        this.radarEl.firstChild.style.transform = `rotate(${-u - Math.PI / 2}rad)`;
+      }
+    }
     if (this.abilBtn) {
       const r = this.t < this.abilGata ? (this.abilGata - this.t) / (this.abil.durata + this.abil.pauza) : 0;
       this.abilBtn.style.setProperty('--r', `${Math.round(r * 360)}deg`);
@@ -686,7 +993,13 @@ export class Arena {
     }
     p.x = nx;
     p.z = nz;
-    p.vy -= 20 * dt;
+    if (this.abil?.id === 'bula' && this.t < this.abilPana) {
+      // plutește deasupra, încet
+      p.y += (3.2 - p.y) * Math.min(1, dt * 4);
+      p.vy = 0;
+      return;
+    }
+    p.vy -= (this.lume.gravitatie || 20) * dt;
     p.y += p.vy * dt;
     if (p.y <= 0) {
       p.y = 0;
@@ -705,7 +1018,7 @@ export class Arena {
     let best = AJUTOR_OCHIRE;
     for (const t of this.tinte) {
       if (t.stare !== 'merge') continue;
-      const c = new THREE.Vector3(t.x, t.g.position.y + (t.tip === 'balon' ? 0 : 0.8), t.z);
+      const c = new THREE.Vector3(t.x, t.g.position.y + t.cy, t.z);
       const v = c.clone().sub(o);
       const dist = v.length();
       if (dist > 40) continue;
@@ -724,16 +1037,18 @@ export class Arena {
 
   stropeste(dt) {
     const a = this.arma;
+    const mag = this.abil?.id === 'magnet' ? 2 : 1;
+    const sup = this.t < this.superPana;
     this.tFoc -= dt;
     const poate = this.trage && !this.laFantana && !this.terminat;
     if (!poate) {
       this.tFaraFoc += dt;
       // rezervorul se reumple singur: repede când nu stropești…
-      if (this.tFaraFoc > 0.4) this.rez = Math.min(a.rez, this.rez + dt * (a.arc ? 2.5 : 8));
+      if (this.tFaraFoc > 0.4) this.rez = Math.min(a.rez, this.rez + dt * (a.arc ? 2.5 : 8) * mag);
     } else {
       // …și încet chiar dacă ții butonul apăsat (copiii mici țin apăsat tot timpul)
       this.tFaraFoc = 0;
-      this.rez = Math.min(a.rez, this.rez + dt * (a.arc ? 0.7 : a.foc * 0.45));
+      this.rez = Math.min(a.rez, this.rez + dt * (a.arc ? 0.7 : a.foc * 0.45) * mag);
     }
     this.focBtn.style.setProperty('--plin', `${Math.round((this.rez / a.rez) * 100)}%`);
     this.focBtn.classList.toggle('gol', this.rez < 1);
@@ -747,13 +1062,13 @@ export class Arena {
     }
     this.spusGol = false;
     this.tFoc = 1 / a.foc;
-    this.rez -= 1;
+    if (!sup) this.rez -= 1;
     const { punct } = this.ochit();
     const p = this.p;
     const dr = new THREE.Vector3(Math.cos(this.p.yaw), 0, -Math.sin(this.p.yaw));
     const jeturi = a.jeturi || 1;
     for (let j = 0; j < jeturi; j++) {
-      const ofs = jeturi > 1 ? (j - 0.5) * 0.5 : 0;
+      const ofs = jeturi > 1 && !a.evantai ? (j - (jeturi - 1) / 2) * 0.5 : 0;
       const start = new THREE.Vector3(p.x, p.y + 1.05, p.z).addScaledVector(dr, 0.55 + ofs);
       const tinta = punct.clone().addScaledVector(dr, ofs * 0.6);
       const v = tinta.clone().sub(start);
@@ -762,21 +1077,44 @@ export class Arena {
       const g = a.arc ? G_BALON : G_APA;
       // ridicăm puțin stropul, ca arcul să cadă chiar în țintă
       v.y += (g * (dist / a.viteza)) / 2;
-      this.strop(start, v, g, a);
+      // pensula-curcubeu: jeturile se deschid în evantai
+      if (a.evantai) v.applyAxisAngle(new THREE.Vector3(0, 1, 0), (j - (jeturi - 1) / 2) * 0.13);
+      const cul = sup ? '#facc15' : a.curcubeu ? CULORI_BALOANE[(j + Math.floor(this.t * 6)) % 5] : null;
+      this.strop(start, v, a.urmareste ? 0.4 : g, a, null, cul, sup ? a.dmg * 2 : a.dmg);
     }
   }
-  strop(start, v, g, a, alTintei = null) {
-    const m = alTintei
-      ? sfera(0.22, alTintei, 8)
-      : a.arc ? sfera(0.3, CULORI_BALOANE[Math.floor(Math.random() * 5)], 10) : sfera(0.12, a.culoare, 8);
+  strop(start, v, g, a, alTintei = null, cul = null, dmg = 0) {
+    let m;
+    if (alTintei) m = sfera(0.22, alTintei, 8);
+    else if (a.arc) m = sfera(0.3, cul || CULORI_BALOANE[Math.floor(Math.random() * 5)], 10);
+    else if (a.urmareste) m = new THREE.Mesh(new THREE.SphereGeometry(0.32, 12, 8), mat(cul || a.culoare, { transparent: true, opacity: 0.6 }));
+    else if (a.scurt) m = sfera(0.2, cul || a.culoare, 7);
+    else m = sfera(0.12, cul || a.culoare, 8);
     m.position.copy(start);
     this.scene.add(m);
-    this.stropi.push({ m, v, g, a, viata: 2.2, alTintei: !!alTintei, culoare: alTintei });
+    this.stropi.push({ m, v, g, a, dmg, viata: a?.scurt || (a?.urmareste ? 3 : 2.2), alTintei: !!alTintei, culoare: alTintei });
   }
   mutaStropi(dt) {
     for (let i = this.stropi.length - 1; i >= 0; i--) {
       const s = this.stropi[i];
       s.viata -= dt;
+      if (s.a?.urmareste && !s.alTintei) {
+        // bulele de săpun se îndreaptă singure spre cea mai apropiată țintă din față
+        let cea = null;
+        let dmin = 16;
+        for (const t of this.tinte) {
+          if (t.stare !== 'merge') continue;
+          const d = Math.hypot(t.x - s.m.position.x, t.g.position.y + t.cy - s.m.position.y, t.z - s.m.position.z);
+          if (d < dmin) {
+            dmin = d;
+            cea = t;
+          }
+        }
+        if (cea) {
+          const vrea = new THREE.Vector3(cea.x, cea.g.position.y + cea.cy, cea.z).sub(s.m.position).normalize().multiplyScalar(s.a.viteza);
+          s.v.lerp(vrea, Math.min(1, dt * 3));
+        }
+      }
       s.v.y -= s.g * dt;
       s.m.position.addScaledVector(s.v, dt);
       const q = s.m.position;
@@ -791,9 +1129,9 @@ export class Arena {
       } else if (!gata) {
         for (const t of this.tinte) {
           if (t.stare !== 'merge') continue;
-          const cy = t.g.position.y + (t.tip === 'balon' ? 0 : 0.8);
+          const cy = t.g.position.y + t.cy;
           if (Math.hypot(q.x - t.x, q.y - cy, q.z - t.z) < t.r + 0.25) {
-            if (!s.a.stropire) this.loveste(t, s.a.dmg);
+            if (!s.a.stropire) this.loveste(t, s.dmg);
             gata = true;
             break;
           }
@@ -802,7 +1140,7 @@ export class Arena {
       if (gata) {
         if (!s.alTintei && s.a.stropire) {
           // balonul cu apă se sparge: udă tot în jur
-          for (const t of this.tinte) if (t.stare === 'merge' && Math.hypot(q.x - t.x, q.z - t.z) < s.a.stropire) this.loveste(t, s.a.dmg);
+          for (const t of this.tinte) if (t.stare === 'merge' && Math.hypot(q.x - t.x, q.z - t.z) < s.a.stropire + (t.sef ? t.r : 0)) this.loveste(t, s.dmg);
           this.improasca(q, '#7dd3fc', 16, 5);
         } else this.improasca(q, s.alTintei ? s.culoare : '#bae6fd', 5, 2.5);
         this.scene.remove(s.m);
@@ -820,13 +1158,24 @@ export class Arena {
       c.userData.cul ??= c.material.color.clone();
       c.material.color.copy(c.userData.cul).lerp(new THREE.Color('#ffffff'), (1 - k) * 0.6);
     }
+    if (t.sef) this.sefBara();
     if (t.viata <= 0) this.curata(t);
+  }
+  sefBara() {
+    const t = this.sef;
+    this.sefEl.querySelector('span').style.width = `${Math.max(0, Math.round((t.viata / t.d.viata) * 100))}%`;
   }
   curata(t) {
     t.stare = 'pleaca';
     t.tPleaca = 0;
     this.curatate++;
-    const poz = new THREE.Vector3(t.x, t.g.position.y + 0.6, t.z);
+    const poz = new THREE.Vector3(t.x, t.g.position.y + 0.6 * t.sc, t.z);
+    if (t.sef) {
+      this.sefSpalat = true;
+      this.sefEl.classList.remove('vizibil');
+      this.improasca(poz, null, 60, 8);
+      this.mesaj(`👑 ${t.d.nume} ${t.d.gata}`, 3200);
+    }
     if (t.tip === 'balon') this.improasca(poz, null, 26, 6); // confetti
     else if (t.tip === 'robot') this.improasca(poz, '#fde047', 18, 5); // scântei
     else this.improasca(poz, '#e0f2fe', 12, 3); // spumă
@@ -839,11 +1188,12 @@ export class Arena {
       dom.material.transparent = true;
       dom.material.opacity = 0.7;
       f.add(disc, dom);
-      f.position.set(t.x, 3.5, t.z);
+      f.position.set(t.x, 3.5 * t.sc, t.z);
+      f.scale.setScalar(t.sc);
       this.scene.add(f);
       t.farfurie = f;
     }
-    this.o.laCuratat?.(t.tip, this.curatate);
+    this.o.laCuratat?.(t.tip, this.curatate, t.sef ? t.d : null);
     this.stareHud();
   }
   floare(x, z) {
@@ -905,21 +1255,22 @@ export class Arena {
         // fiecare pleacă fericit, în felul lui
         t.tPleaca += dt;
         const k = t.tPleaca;
-        if (t.tip === 'noroi') t.g.scale.setScalar(Math.max(0.01, 1 - k * 1.6));
-        else if (t.tip === 'balon') t.g.scale.setScalar(Math.max(0.01, 1 - k * 4));
+        const kk = t.sef ? k / 2.5 : k; // șeful pleacă mai încet, să se vadă bine
+        if (t.tip === 'noroi') t.g.scale.setScalar(t.sc * Math.max(0.01, 1 - kk * 1.6));
+        else if (t.tip === 'balon') t.g.scale.setScalar(t.sc * Math.max(0.01, 1 - kk * 4));
         else if (t.tip === 'robot') {
           t.g.rotation.y += dt * 12;
           t.g.position.y = Math.abs(Math.sin(k * 10)) * 0.3;
           for (const c of t.corp) c.material.color.setHSL((k * 0.8 + c.id * 0.1) % 1, 0.8, 0.6);
-          if (k > 1.6) t.g.scale.setScalar(Math.max(0.01, 1 - (k - 1.6) * 3));
+          if (k > 1.6) t.g.scale.setScalar(t.sc * Math.max(0.01, 1 - (k - 1.6) * 3));
         } else if (t.tip === 'extra') {
           if (k > 0.5) {
             t.g.position.y = (k - 0.5) * 4;
-            t.farfurie.position.y = 3.5 + Math.max(0, k - 0.5) * 4;
+            t.farfurie.position.y = 3.5 * t.sc + Math.max(0, k - 0.5) * 4;
           }
           t.g.rotation.y += dt * 6;
         }
-        if (k > (t.tip === 'robot' ? 2 : t.tip === 'extra' ? 2.2 : 0.7)) {
+        if (k > (t.tip === 'robot' ? 2 : t.tip === 'extra' ? 2.2 : t.sef ? 1.8 : 0.7)) {
           this.scene.remove(t.g);
           if (t.farfurie) this.scene.remove(t.farfurie);
           this.tinte.splice(i, 1);
@@ -952,7 +1303,7 @@ export class Arena {
           t.g.position.y = Math.abs(Math.sin(t.u * 4)) * 0.6;
         } else if (t.tip === 'noroi') {
           const s = 1 + Math.sin(t.u * 6) * 0.08;
-          t.g.scale.set(s, 2 - s, s);
+          t.g.scale.set(s * t.sc, (2 - s) * t.sc, s * t.sc);
         } else if (t.tip === 'robot') {
           t.g.position.y = Math.abs(Math.sin(t.u * 7)) * 0.08;
           if (t.bec) t.bec.material.color.set(Math.sin(t.u * 8) > 0 ? '#ef4444' : '#fca5a5');
@@ -964,7 +1315,7 @@ export class Arena {
         const ex = t.x - u.x;
         const ez = t.z - u.z;
         const e = Math.hypot(ex, ez);
-        if (e < 1.6 && e > 0.001) {
+        if (e < 1.6 + (t.sef || u.sef ? 2 : 0) && e > 0.001) {
           vx += (ex / e) * 1.5;
           vz += (ez / e) * 1.5;
         }
@@ -986,10 +1337,12 @@ export class Arena {
       // stropită: tresare puțin (pulsează), fără să-și schimbe locul
       const puls = t.alb > 0 ? 1 + Math.sin(t.u * 50) * 0.07 : 1;
       if (t.tip === 'noroi') t.g.scale.multiplyScalar(puls);
-      else t.g.scale.setScalar(puls);
+      else t.g.scale.setScalar(puls * t.sc);
       // atacurile, mereu cu ceva care se spală: noroi, vopsea, gelatină
       if (this.laFantana || this.terminat) continue;
-      if (t.tip === 'noroi' && d < t.d.atinge) {
+      const sus = p.y > 1.5; // în bulă sau în săritură mare: petele de jos nu ajung la el
+      if (t.tip === 'noroi' && t.d.atinge && d < t.d.atinge) {
+        if (sus) continue;
         if (this.t - t.tAtins > 1.6) {
           t.tAtins = this.t;
           this.murdar('#7c4a21');
@@ -998,14 +1351,14 @@ export class Arena {
         t.tAr -= dt;
         if (t.tAr <= 0) {
           t.tAr = t.d.pauza * (0.8 + Math.random() * 0.4);
-          const start = new THREE.Vector3(t.x, t.tip === 'robot' ? 1.6 : 1.1, t.z);
+          const start = new THREE.Vector3(t.x, (t.tip === 'robot' ? 1.6 : 1.1) * t.sc, t.z);
           const tinta = new THREE.Vector3(p.x, p.y + 1, p.z);
           const v = tinta.clone().sub(start);
           const dist = v.length();
           const viteza = 9;
           v.normalize().multiplyScalar(viteza);
           v.y += (G_APA * (dist / viteza)) / 2;
-          this.strop(start, v, G_APA, null, t.tip === 'robot' ? '#f97316' : '#84cc16');
+          this.strop(start, v, G_APA, null, t.sef ? t.d.culoare : t.tip === 'robot' ? '#f97316' : '#84cc16');
         }
       }
     }
@@ -1034,7 +1387,7 @@ export class Arena {
 
   /** Ce a făcut copilul în runda asta (îl trimitem serverului). */
   rezultat(tot = false) {
-    return { valuri: this.valuriGata, curatate: this.curatate, secunde: Math.round(this.t), tot };
+    return { valuri: this.valuriGata, curatate: this.curatate, secunde: Math.round(this.t), tot, lume: this.lume.id, sef: this.sefSpalat };
   }
 
   marime() {
