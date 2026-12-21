@@ -19,7 +19,7 @@ export const TINTA = {
   4: { min: 10, max: 12, pagini: [21, 32] },
 };
 const FUNDALURI = ['noapte', 'padure', 'mare', 'nori', 'iarna', 'gradina'];
-const INTERZISE = /(?<!\p{L})(sânge\p{L}*|sângera\p{L}*|moarte|moartea|mort|moartă|morți|morții|murit|murise|muri|moare|ucis\p{L}*|ucide\p{L}*|omorî\p{L}*|omoar\p{L}*|armă|arme|armele|pistol\p{L}*|pușc\p{L}*|cuțit\p{L}*|sabie|săbii|cadavr\p{L}*|schelet\p{L}*|fantom\p{L}*|monstr\p{L}*|război\p{L}*|bomb\p{L}*|rănit\p{L}*|iad|drac\p{L}*)(?!\p{L})/iu;
+const INTERZISE = /(?<!\p{L})(sânge\p{L}*|sângera\p{L}*|moarte|moartea|mort|moartă|morți|morții|murit|murise|muri|moare|ucis\p{L}*|ucide\p{L}*|omorî\p{L}*|omoar\p{L}*|armă|arme|armele|pistol\p{L}*|pușc\p{L}*|cuțit\p{L}*|sabie|săbii|cadavr\p{L}*|schelet\p{L}*|fantom\p{L}*|monstr\p{L}*|război\p{L}*|bomb[ăe]|bombele|bombard\p{L}*|rănit\p{L}*|iad|drac\p{L}*)(?!\p{L})/iu;
 const EMOJI = /\p{Extended_Pictographic}/u;
 
 export const cuvinte = (t) => (String(t).match(/[\p{L}\p{N}-]+/gu) || []).length;
