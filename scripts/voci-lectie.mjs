@@ -123,6 +123,12 @@ async function ttsMixt(voce, parti, model, setari, limba) {
   const tmp = await mkdtemp(path.join(os.tmpdir(), 'voce-'));
   try {
     const fisiere = [];
+    if (DIN) {
+      // în modul „--din” verificăm toate bucățile, ca lista lipsurilor să le cuprindă pe toate dintr-o trecere
+      let lipsa = null;
+      for (const b of parti) await tts(voce, b.text, b.strain ? MODEL_STRAIN : model, setari, { limba }).catch((e) => { if (!e.lipsa) throw e; lipsa = e; });
+      if (lipsa) throw lipsa;
+    }
     for (const [k, b] of parti.entries()) {
       const opt = DIN ? { limba } : { limba, inainte: parti.slice(0, k).map((x) => x.text).join(' ') || undefined, dupa: parti.slice(k + 1).map((x) => x.text).join(' ') || undefined };
       const audio = b.strain ? await tts(voce, b.text, MODEL_STRAIN, setari, opt) : await tts(voce, b.text, model, setari, opt);
