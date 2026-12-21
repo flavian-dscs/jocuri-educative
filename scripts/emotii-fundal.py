@@ -25,6 +25,8 @@ VIGNETA = '--vigneta' in sys.argv
 INCHIDE = next((int(x[10:]) for x in sys.argv if x.startswith('--inchide=')), 0)
 # goluri albe închise în partea de sus (mânerul trusei lui Trusi): sunt tot fundal, deci devin transparente
 GOLURI_SUS = '--goluri-sus' in sys.argv
+# doar personajul: bucățile desprinse (bulele lui Inimi) se scot, altfel pe fundal închis apar ca pete gri
+DOAR_CORP = '--doar-corp' in sys.argv
 
 
 def fara_fundal(rgb):
@@ -57,6 +59,20 @@ def fara_fundal(rgb):
         marimi = ndimage.sum(np.ones_like(corp), corp, range(1, n + 1))
         mici = np.flatnonzero(marimi < marimi.max() * 0.02) + 1
         fundal |= np.isin(corp, mici) & (lum > 120) & gri  # bucățile colorate (de ex. „Zzz”) rămân
+        if DOAR_CORP:
+            fundal |= (corp > 0) & (corp != int(np.argmax(marimi)) + 1)
+    desprins = None
+    if DOAR_CORP:
+        # tot ce nu e personajul dispare de tot; umbra rămâne doar sub picioare
+        trup = ~fundal
+        ys, xs = np.nonzero(trup)
+        h, w = lum.shape
+        sub = np.zeros_like(trup)
+        if len(ys):
+            x0, x1 = xs.min(), xs.max()
+            y0 = ys.min() + int((ys.max() - ys.min()) * 0.8)
+            sub[y0:, max(0, x0 - w // 20):x1 + w // 20] = True
+        desprins = fundal & ~sub
     alfa = np.full(lum.shape, 255.0)
     # albul curat dispare; griul umbrei rămâne ca umbră ușoară
     umbra = np.clip((244 - lum) / (244 - 150), 0, 1) * 0.55
@@ -66,10 +82,12 @@ def fara_fundal(rgb):
         ref = np.maximum(ref, 170)
         umbra = np.clip((ref - 8 - lum) / (ref - 150), 0, 1) * 0.55
     alfa[fundal] = umbra[fundal] * 255
+    if desprins is not None:
+        alfa[desprins] = 0
     rez = np.dstack([a, alfa]).astype(np.float32)
     rez[fundal, :3] = [20, 24, 40]  # umbra e închisă la culoare, nu gri-albă
     # lumina colorată devine transparentă treptat („culoare în alfa” față de alb): strălucește pe orice fundal
-    lumina = fundal & ~gri
+    lumina = fundal & ~gri & (desprins is None or ~desprins)
     if lumina.any():
         W = 250.0
         neted = ndimage.gaussian_filter(a.astype(np.float32), sigma=(1.6, 1.6, 0))  # fără „puricii” GIF-ului
