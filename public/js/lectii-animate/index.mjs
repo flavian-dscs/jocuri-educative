@@ -1092,4 +1092,10 @@ export const INTEGRALE = [
   'cl4-engleza-povestea-ilustrata',
   'cl4-engleza-formularul',
   'cl4-engleza-mesaj-despre-mine',
+  'cl4-arte-portretul',
+  'cl4-arte-cladiri-forme',
+  'cl4-arte-motive-populare',
+  'cl4-arte-punct-linie-valoare',
+  'cl4-arte-dominanta-cromatica',
+  'cl4-arte-tehnici-mixte-textil',
 ];
