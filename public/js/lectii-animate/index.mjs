@@ -1110,4 +1110,10 @@ export const INTEGRALE = [
   'cl4-muzica-alteratii',
   'cl4-muzica-durate-note-pauze',
   'cl4-muzica-masura',
+  'cl4-muzica-improvizam-melodii',
+  'cl4-joc-mers-alergare-directie',
+  'cl4-joc-sarituri',
+  'cl4-joc-aruncare-prindere-echipe',
+  'cl4-joc-trasee-escaladare',
+  'cl4-joc-coordonare-ochi-mana-picior',
 ];
