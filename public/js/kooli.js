@@ -524,7 +524,7 @@ function preia(url) {
     preluate.set(url, fetch(url, { credentials: 'same-origin' }).then((r) => {
       if (r.status === 503 && url.startsWith('/api/')) faraServer = true;
       if (r.status === 404 && url.startsWith('/audio/')) lipsesc.add(url);
-      return r.ok ? r.blob().then((b) => URL.createObjectURL(b)) : null;
+      return r.ok && /audio|mpeg|octet/.test(r.headers.get('content-type') || 'audio') ? r.blob().then((b) => URL.createObjectURL(b)) : null; // doar sunet (nu o pagină)
     }).catch(() => null).then((f) => {
       if (!f) preluate.delete(url); // n-a mers acum (rețea, serverul ocupat): data viitoare încercăm din nou
       return f;
