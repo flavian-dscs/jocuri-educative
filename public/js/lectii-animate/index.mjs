@@ -810,4 +810,9 @@ export const COMPLETE = [
 // Lecțiile de clasa a IV-a care au și varianta 📚 Completă (afișată „Completă”; intern „integral”): `<id>-integral.mjs`,
 // lecția întreagă, cu tot ce se predă la școală la acea temă. Varianta din mijloc (`-complet.mjs`) se afișează „Aprofundată”.
 export const INTEGRALE = [
+  'cl4-subiect-predicat',
+  'cl4-fractii-unitare',
+  'cl4-circuite-electrice',
+  'cl4-istorie-mihai-viteazul',
+  'cl4-geografie-carpatii',
 ];

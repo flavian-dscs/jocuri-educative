@@ -369,7 +369,7 @@ export async function porneste() {
   glisorVolum.value = String(Math.round(VOLUM * 100));
   glisorVolum.addEventListener('input', () => puneVolum(glisorVolum.value / 100));
   glisorVolum.addEventListener('change', () => glisorVolum.blur()); // telecomanda și săgețile rămân la lecție
-  const capitole = CAPITOLE.map((n, k) => $('button', { class: 'capitol', title: `Sari la: ${n}` }, $('i'), $('span', {}, `${k + 1}. ${n}`)));
+  const capitole = CAPITOLE.map((n, k) => $('button', { class: 'capitol', title: `Sari la: ${n}` }, $('i'), $('span', {}, `${k + 1}.`, $('b', {}, ` ${n}`))));
   // Modul Predare: redare automată (lecția merge singură, se oprește la întrebări; învățătorul o oprește când vrea)
   // sau pas cu pas („Mai departe”). Alegerea se ține minte pe calculator.
   let automat = localStorage.getItem('je_predare_ritm') !== 'manual';
@@ -394,7 +394,8 @@ export async function porneste() {
     $('button', { title: PREDARE ? 'Înapoi (←)' : 'Repetă', onclick: () => inapoi() }, PREDARE ? '◀' : '⏮'),
     btnVoce,
     glisorVolum,
-    $('div', { class: 'capitole' }, capitole),
+    // lecțiile cu multe capitole (Completă: ~10): pe bară, doar numărul; capitolul de acum, cu numele întreg
+    $('div', { class: `capitole ${CAPITOLE.length > 7 ? 'multe' : ''}` }, capitole),
     PREDARE ? nrPas : $('span', { class: 'titlu-lectie' }, `${LECTIE.icon} ${LECTIE.titlu} · ${numeClasa(LECTIE.clasa)}${eticNivel}`),
     PREDARE ? btnRitm : null,
     PREDARE ? btnUrmator : null,
@@ -556,6 +557,7 @@ export async function porneste() {
       const start = cap[k][1], sf = cap[k + 1]?.[1] ?? PASI.length;
       const p = Math.max(0, Math.min(1, (i - start) / (sf - start)));
       b.querySelector('i').style.width = `${p * 100}%`;
+      b.classList.toggle('acum', i >= start && i < sf);
     });
     nrPas.textContent = `${Math.min(i + 1, PASI.length)} / ${PASI.length}`;
   }
@@ -924,6 +926,7 @@ export async function porneste() {
             $('button', { class: 'btn-mare', onclick: () => incepe(loc) }, '▶ Da, continui'),
             $('button', { class: 'btn-alb', onclick: () => (uitaLocul(), incepe(null)) }, '⏮ De la început')))
         : $('button', { class: 'btn-mare', onclick: () => incepe(null) }, '▶ Pornește lecția'),
+      M.FISA ? $('div', {}, $('button', { class: 'btn-alb', style: { marginTop: '10px' }, onclick: () => arataFisa() }, '📄 Fișa lecției')) : null,
       $('div', { class: 'nota' }, areInregistrari ? '🎙️ Cu vocile personajelor' : 'Vocile acestei lecții sunt în pregătire: deocamdată textul apare în baloane.')));
     scena.append(ecran);
   }
