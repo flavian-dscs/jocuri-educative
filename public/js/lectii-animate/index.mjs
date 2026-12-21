@@ -929,4 +929,10 @@ export const INTEGRALE = [
   'cl4-istorie-carol-independenta-davila',
   'cl4-istorie-eroi-primul-razboi',
   'cl4-istorie-ferdinand-marea-unire',
+  'cl4-copilaria-ieri-azi',
+  'cl4-popoare',
+  'cl4-istorie-calatori',
+  'cl4-istorie-gelu-dragos-basarab',
+  'cl4-istorie-mircea-iancu',
+  'cl4-istorie-vlad-stefan',
 ];
