@@ -1,0 +1,1763 @@
+{
+ "id": "3-stiinte-poluarea",
+ "titlu": "Poluarea apei, a solului și a aerului",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce înseamnă poluarea?",
+   "murdărirea mediului",
+   [
+    "curățarea străzilor din oraș",
+    "plantarea de copaci noi",
+    "udatul grădinii cu apă"
+   ],
+   "Poluarea e murdărirea aerului, apei și solului.",
+   "🏭"
+  ],
+  [
+   "Cum se numește ce murdărește mediul?",
+   "poluant",
+   [
+    "reciclant",
+    "compost",
+    "îngrășământ verde"
+   ],
+   "Ce murdărește mediul se numește poluant.",
+   "☠️"
+  ],
+  [
+   "Care dintre acestea poluează aerul?",
+   "fumul de la fabrici",
+   [
+    "vântul de primăvară",
+    "ploaia de vară",
+    "lumina soarelui"
+   ],
+   "Fumul de la fabrici poluează aerul.",
+   "🏭"
+  ],
+  [
+   "Ce poluează aerul?",
+   "gazele de la mașini",
+   [
+    "curcubeul de după ploaie",
+    "vântul",
+    "zăpada"
+   ],
+   "Gazele din țeava de eșapament poluează aerul.",
+   "🚗"
+  ],
+  [
+   "Ce poluează apa unui râu?",
+   "petrolul",
+   [
+    "peștii care înoată",
+    "pietrele de pe fund",
+    "nisipul de pe mal"
+   ],
+   "Petrolul face pete pe apă.",
+   "🛢️"
+  ],
+  [
+   "Ce poluează solul?",
+   "bateriile vechi",
+   [
+    "frunzele căzute toamna",
+    "râmele din grădină",
+    "apa de ploaie curată"
+   ],
+   "Bateriile aruncate otrăvesc solul.",
+   "🔋"
+  ],
+  [
+   "Cum se numește norul cenușiu de fum și ceață din orașe?",
+   "smog",
+   [
+    "curcubeu",
+    "rouă",
+    "briză"
+   ],
+   "Smogul e fum amestecat cu ceață.",
+   "🌫️"
+  ],
+  [
+   "Cât timp rămâne în sol o sticlă de plastic?",
+   "sute de ani",
+   [
+    "o săptămână",
+    "o lună",
+    "un singur an"
+   ],
+   "Plasticul rămâne în sol sute de ani.",
+   "🧴"
+  ],
+  [
+   "În ce container punem o sticlă goală de plastic?",
+   "galben",
+   [
+    "albastru",
+    "verde",
+    "roșu"
+   ],
+   "Plasticul și metalul merg în containerul galben.",
+   "🟡"
+  ],
+  [
+   "În ce container punem hârtia și cartonul?",
+   "albastru",
+   [
+    "galben",
+    "verde",
+    "roșu"
+   ],
+   "Hârtia merge în containerul albastru.",
+   "🔵"
+  ],
+  [
+   "În ce container punem borcanele de sticlă?",
+   "verde",
+   [
+    "galben",
+    "albastru",
+    "roșu"
+   ],
+   "Sticla merge în containerul verde.",
+   "🟢"
+  ],
+  [
+   "În ce container punem o doză de suc goală, de metal?",
+   "galben",
+   [
+    "verde",
+    "albastru",
+    "roșu"
+   ],
+   "Metalul merge în containerul galben, cu plasticul.",
+   "🥫"
+  ],
+  [
+   "Unde ducem bateriile vechi?",
+   "la centre de colectare",
+   [
+    "în pădurea de lângă sat",
+    "în râu, de pe pod",
+    "în coșul de hârtie"
+   ],
+   "Bateriile se duc la magazinele care le colectează.",
+   "🔋"
+  ],
+  [
+   "Ce facem cu frunzele uscate din curte?",
+   "le punem la compost",
+   [
+    "le ardem în curte",
+    "le aruncăm în râu",
+    "le ducem în pădure"
+   ],
+   "Arderea frunzelor poluează aerul.",
+   "🍂"
+  ],
+  [
+   "Ce ajută la un aer mai curat?",
+   "plantăm copaci",
+   [
+    "ardem frunzele uscate",
+    "mergem mereu cu mașina",
+    "ardem gunoaiele"
+   ],
+   "Copacii curăță aerul.",
+   "🌳"
+  ],
+  [
+   "Ce face aerul poluat cu ochii noștri?",
+   "îi irită",
+   [
+    "îi face mai buni",
+    "îi face albaștri",
+    "îi face să vadă noaptea"
+   ],
+   "Aerul poluat ne irită ochii.",
+   "👀"
+  ],
+  [
+   "Ce ne face aerul poluat?",
+   "ne face să tușim",
+   [
+    "ne face mai înalți",
+    "ne face să cântăm",
+    "ne face mai puternici"
+   ],
+   "Aerul poluat ne irită și ne face să tușim.",
+   "😷"
+  ],
+  [
+   "Ce face pata de petrol cu penele păsărilor?",
+   "le lipește",
+   [
+    "le spală",
+    "le colorează frumos",
+    "le face mai ușoare"
+   ],
+   "Păsările nu mai pot zbura cu penele lipite.",
+   "🦆"
+  ],
+  [
+   "Unde aruncăm gunoiul?",
+   "la coș",
+   [
+    "pe stradă",
+    "în râu",
+    "în parc, pe iarbă"
+   ],
+   "Gunoiul se aruncă la coș.",
+   "🗑️"
+  ],
+  [
+   "Ce facem cu gunoiul înainte de a-l arunca?",
+   "îl sortăm",
+   [
+    "îl ardem în curte",
+    "îl îngropăm în parc",
+    "îl ascundem în tufe"
+   ],
+   "Sortat, gunoiul poate fi reciclat.",
+   "♻️"
+  ],
+  [
+   "Ce facem cu uleiul folosit în bucătărie?",
+   "îl strângem într-o sticlă",
+   [
+    "îl turnăm în chiuvetă",
+    "îl aruncăm în râu",
+    "îl vărsăm în grădină"
+   ],
+   "Uleiul se duce la colectare.",
+   "🫙"
+  ],
+  [
+   "Pe drumuri scurte, cum mergem ca să nu poluăm?",
+   "pe jos sau cu bicicleta",
+   [
+    "cu mașina, mereu",
+    "cu camionul",
+    "cu motocicleta"
+   ],
+   "Așa nu scoatem gaze poluante.",
+   "🚲"
+  ],
+  [
+   "Ce poluează aerul iarna, în sate?",
+   "fumul de la sobe",
+   [
+    "zăpada albă de pe drum",
+    "vântul rece",
+    "gheața de pe lac"
+   ],
+   "Fumul de la sobe poluează aerul.",
+   "🏠"
+  ],
+  [
+   "Ardem gunoaiele în curte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fumul de la gunoaie arse poluează aerul.",
+   "🔥"
+  ],
+  [
+   "Aruncăm sticle în râu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sticlele aruncate poluează apa.",
+   "🚫"
+  ],
+  [
+   "Plantarea copacilor ajută aerul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Copacii curăță aerul.",
+   "🌳"
+  ],
+  [
+   "Plasticul dispare din sol într-o săptămână.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Plasticul rămâne sute de ani.",
+   "🧴"
+  ],
+  [
+   "Ce sunt aerul, apa și solul?",
+   "legate între ele",
+   [
+    "complet separate",
+    "fără nicio legătură",
+    "de vânzare la magazin"
+   ],
+   "Poluarea unuia ajunge și la celelalte.",
+   "🔗"
+  ],
+  [
+   "Ce spală ploaia din aer până în sol?",
+   "fumul",
+   [
+    "soarele",
+    "curcubeul",
+    "stelele"
+   ],
+   "Ploaia aduce poluanții din aer în sol.",
+   "🌧️"
+  ],
+  [
+   "Ce iau plantele din sol, odată cu apa?",
+   "și poluanții",
+   [
+    "doar aer curat",
+    "doar lumină",
+    "nimic altceva"
+   ],
+   "Plantele iau din sol ce e dizolvat în apă.",
+   "🌱"
+  ],
+  [
+   "Cine are de suferit din cauza poluării?",
+   "oameni, plante, animale",
+   [
+    "doar mașinile",
+    "doar fabricile",
+    "doar pietrele"
+   ],
+   "Poluarea face rău tuturor viețuitoarelor.",
+   "🌍"
+  ],
+  [
+   "Ce turnăm în chiuvetă?",
+   "doar apă",
+   [
+    "vopsea rămasă",
+    "ulei folosit",
+    "resturi de petrol"
+   ],
+   "Vopseaua și uleiul poluează apa.",
+   "🚰"
+  ],
+  [
+   "Ce faci cu ambalajul de la sandviș în excursie?",
+   "îl iei cu tine",
+   [
+    "îl lași pe iarbă",
+    "îl arunci în lac",
+    "îl ascunzi după un copac"
+   ],
+   "Gunoiul se duce acasă sau la coș.",
+   "🥪"
+  ],
+  [
+   "Ce putem face toți pentru natură?",
+   "să nu aruncăm gunoaie",
+   [
+    "să ardem frunzele",
+    "să tăiem copacii",
+    "să aruncăm baterii"
+   ],
+   "Fiecare dintre noi poate ajuta.",
+   "💚"
+  ],
+  [
+   "Ce face apa murdară cu peștii?",
+   "îi îmbolnăvește",
+   [
+    "îi face mai mari",
+    "îi face mai colorați",
+    "îi face mai veseli"
+   ],
+   "Apa poluată face rău peștilor.",
+   "🐟"
+  ],
+  [
+   "Ce mijloc de transport poluează mai puțin?",
+   "autobuzul plin",
+   [
+    "o mașină pentru fiecare om",
+    "un camion gol",
+    "o motocicletă"
+   ],
+   "Autobuzul duce mulți oameni deodată.",
+   "🚌"
+  ],
+  [
+   "Ce se face din resturile de legume puse la compost?",
+   "îngrășământ",
+   [
+    "plastic nou",
+    "benzină",
+    "sticlă"
+   ],
+   "Compostul devine îngrășământ pentru grădină.",
+   "🥕"
+  ],
+  [
+   "Cum crește o plantă în aer poluat?",
+   "mai greu",
+   [
+    "mai repede",
+    "mai frumos",
+    "mai înalt"
+   ],
+   "Aerul poluat îngreunează creșterea plantelor.",
+   "🥀"
+  ],
+  [
+   "Cine poluează cu gaze din țeava de eșapament?",
+   "mașinile",
+   [
+    "bicicletele",
+    "copiii pe jos",
+    "trotinetele fără motor"
+   ],
+   "Mașinile scot gaze pe țeava de eșapament.",
+   "🚗"
+  ],
+  [
+   "Ce lasă petrolul pe apă?",
+   "o pată",
+   [
+    "o floare",
+    "un curcubeu frumos",
+    "spumă de săpun"
+   ],
+   "Petrolul face o pată pe apă.",
+   "🛢️"
+  ],
+  [
+   "Unde ajung, uneori, apele murdare din fabrici?",
+   "în râuri",
+   [
+    "în nori",
+    "în fântâni curate",
+    "în frigider"
+   ],
+   "Apele murdare poluează râurile.",
+   "🏭"
+  ],
+  [
+   "Ce poluează solul pe câmp?",
+   "prea multe substanțe chimice",
+   [
+    "prea multe râme",
+    "prea multă iarbă",
+    "prea multe flori"
+   ],
+   "Substanțele chimice în exces poluează solul.",
+   "🧪"
+  ],
+  [
+   "Ce faci dacă vezi gunoaie pe malul râului, la o acțiune de ecologizare?",
+   "le strângi cu mănuși",
+   [
+    "le arunci în apă",
+    "le arzi",
+    "le lași acolo"
+   ],
+   "Cu mănuși, strângem gunoaiele.",
+   "🧤"
+  ],
+  [
+   "Ce culoare are smogul?",
+   "cenușie",
+   [
+    "albastră",
+    "verde",
+    "roz"
+   ],
+   "Smogul e un nor cenușiu.",
+   "🌫️"
+  ],
+  [
+   "Bateriile se aruncă la gunoiul obișnuit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bateriile se duc la colectare.",
+   "🔋"
+  ],
+  [
+   "Poluarea apei poate face rău păsărilor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Petrolul le lipește penele.",
+   "🦆"
+  ],
+  [
+   "Ce poluează apa unui lac?",
+   "gunoaiele aruncate",
+   [
+    "rațele care înoată",
+    "frunzele de nufăr",
+    "peștii mici"
+   ],
+   "Gunoaiele aruncate poluează apa.",
+   "🗑️"
+  ],
+  [
+   "Ce cuvânt potrivit e pentru „murdărirea mediului”?",
+   "poluare",
+   [
+    "reciclare",
+    "compost",
+    "sortare"
+   ],
+   "Poluarea e murdărirea mediului.",
+   "🏭"
+  ],
+  [
+   "Ce cuvânt potrivit e pentru „împărțim gunoiul pe tipuri”?",
+   "sortare",
+   [
+    "poluare",
+    "ardere",
+    "risipă"
+   ],
+   "Sortăm gunoiul pe containere.",
+   "♻️"
+  ],
+  [
+   "Ce faci cu o sticlă de plastic goală după excursie?",
+   "o pui la reciclat",
+   [
+    "o arunci în pădure",
+    "o lași pe banca din parc",
+    "o arunci în râu"
+   ],
+   "Plasticul se reciclează.",
+   "🧴"
+  ],
+  [
+   "Unde e aerul mai curat?",
+   "în pădure",
+   [
+    "lângă o fabrică",
+    "pe un drum aglomerat",
+    "lângă gunoaie arse"
+   ],
+   "Copacii curăță aerul.",
+   "🌲"
+  ],
+  [
+   "Cu ce ne ajută copacii din oraș?",
+   "curăță aerul",
+   [
+    "fac fum",
+    "poluează apa",
+    "strică solul"
+   ],
+   "Copacii fac aerul mai curat.",
+   "🌳"
+  ],
+  [
+   "Ce poluează aerul în parcul de lângă un drum aglomerat?",
+   "gazele mașinilor",
+   [
+    "iarba proaspăt tăiată",
+    "florile din straturi",
+    "copiii care se joacă"
+   ],
+   "Gazele de eșapament ajung și în parc.",
+   "🚗"
+  ],
+  [
+   "Ce faci cu vopseaua rămasă după o lucrare?",
+   "o duci la colectare",
+   [
+    "o torni în chiuvetă",
+    "o arunci în râu",
+    "o verși în grădină"
+   ],
+   "Vopseaua nu se toarnă în chiuvetă.",
+   "🎨"
+  ]
+ ],
+ "normal": [
+  [
+   "De ce nu ardem frunzele uscate?",
+   "fumul poluează aerul",
+   [
+    "frunzele se fac mai multe",
+    "cenușa face zăpadă",
+    "focul curăță aerul"
+   ],
+   "Le punem la compost.",
+   "🍂"
+  ],
+  [
+   "De ce ducem bateriile la colectare?",
+   "poluează solul și apa",
+   [
+    "sunt prea grele pentru coș",
+    "fac lumină în gunoi",
+    "nu încap în coș"
+   ],
+   "Bateriile au substanțe care otrăvesc solul.",
+   "🔋"
+  ],
+  [
+   "De ce ducem plasticul la reciclat?",
+   "rămâne în sol sute de ani",
+   [
+    "se topește repede în ploaie",
+    "e prea ușor pentru coș",
+    "hrănește plantele"
+   ],
+   "Plasticul nu dispare singur.",
+   "🧴"
+  ],
+  [
+   "De ce legumele dintr-un sol poluat pot fi periculoase?",
+   "iau poluanți din sol",
+   [
+    "sunt prea mari",
+    "au prea multă apă",
+    "sunt prea verzi"
+   ],
+   "Plantele iau din sol și o parte din poluanți.",
+   "🥕"
+  ],
+  [
+   "De ce poluarea aerului ajunge și în sol?",
+   "ploaia spală fumul",
+   [
+    "vântul suflă în pământ",
+    "râmele mănâncă fumul",
+    "soarele îl topește"
+   ],
+   "Aerul, apa și solul sunt legate.",
+   "🌧️"
+  ],
+  [
+   "De ce e periculos petrolul pentru pești?",
+   "îi sufocă",
+   [
+    "îi hrănește prea mult",
+    "le face solzi noi",
+    "le dă culoare"
+   ],
+   "Pata de petrol îi sufocă pe pești.",
+   "🐟"
+  ],
+  [
+   "De ce nu pot zbura păsările prinse în petrol?",
+   "au penele lipite",
+   [
+    "au aripile prea grele de apă",
+    "sunt prea sătule",
+    "s-au speriat"
+   ],
+   "Petrolul le lipește penele.",
+   "🦆"
+  ],
+  [
+   "Care faptă poluează aerul?",
+   "arderea gunoaielor",
+   [
+    "plantarea unui copac",
+    "mersul pe bicicletă",
+    "sortarea gunoiului"
+   ],
+   "Fumul gunoaielor arse e poluant.",
+   "🔥"
+  ],
+  [
+   "Care faptă poluează apa?",
+   "uleiul turnat în chiuvetă",
+   [
+    "apa folosită la udat",
+    "un duș scurt",
+    "robinetul închis"
+   ],
+   "Uleiul ajunge în râuri.",
+   "🚰"
+  ],
+  [
+   "Care faptă poluează solul?",
+   "bateriile aruncate în iarbă",
+   [
+    "frunzele puse la compost",
+    "plantarea florilor",
+    "sortarea hârtiei"
+   ],
+   "Bateriile otrăvesc solul.",
+   "🔋"
+  ],
+  [
+   "Care faptă ajută aerul?",
+   "mersul cu bicicleta",
+   [
+    "arderea frunzelor uscate",
+    "mașina pornită degeaba",
+    "focul de gunoaie"
+   ],
+   "Bicicleta nu scoate gaze.",
+   "🚲"
+  ],
+  [
+   "Care faptă ajută apa?",
+   "strângerea uleiului folosit",
+   [
+    "turnarea vopselei în chiuvetă",
+    "aruncarea sticlelor în lac",
+    "spălarea mașinii în râu"
+   ],
+   "Uleiul se duce la colectare.",
+   "🫙"
+  ],
+  [
+   "Care faptă ajută solul?",
+   "compostul din resturi",
+   [
+    "bateriile aruncate în grădină",
+    "sticlele îngropate",
+    "chimicalele multe"
+   ],
+   "Compostul devine îngrășământ.",
+   "🌱"
+  ],
+  [
+   "Ce ai pune în containerul galben?",
+   "o pungă de plastic",
+   [
+    "un ziar vechi",
+    "un borcan de sticlă",
+    "coji de cartofi"
+   ],
+   "Plasticul merge la galben.",
+   "🟡"
+  ],
+  [
+   "Ce ai pune în containerul albastru?",
+   "o cutie de carton",
+   [
+    "o sticlă de plastic",
+    "o doză de suc",
+    "un borcan de sticlă"
+   ],
+   "Cartonul merge la albastru.",
+   "🔵"
+  ],
+  [
+   "Ce ai pune în containerul verde?",
+   "o sticlă de sirop",
+   [
+    "o cutie de carton",
+    "o pungă de plastic",
+    "un ziar vechi"
+   ],
+   "Sticla merge la verde.",
+   "🟢"
+  ],
+  [
+   "Ce NU pui în containerul albastru?",
+   "un borcan de sticlă",
+   [
+    "un caiet vechi",
+    "o cutie de carton",
+    "un ziar"
+   ],
+   "Borcanul merge la verde.",
+   "❌"
+  ],
+  [
+   "Ce NU pui în containerul galben?",
+   "un ziar vechi",
+   [
+    "o sticlă de plastic",
+    "o doză de suc",
+    "o pungă"
+   ],
+   "Ziarul merge la albastru.",
+   "❌"
+  ],
+  [
+   "Ce NU pui în containerul verde?",
+   "o pungă de plastic",
+   [
+    "un borcan",
+    "o sticlă de suc",
+    "o sticlă de sirop"
+   ],
+   "Punga merge la galben.",
+   "❌"
+  ],
+  [
+   "Completează: Norul cenușiu de fum și ceață se numește ___.",
+   "smog",
+   [
+    "briză",
+    "rouă",
+    "curcubeu"
+   ],
+   "Smogul apare în orașele aglomerate.",
+   "🌫️"
+  ],
+  [
+   "Completează: Ce murdărește mediul se numește ___.",
+   "poluant",
+   [
+    "compost",
+    "reciclat",
+    "îngrășământ"
+   ],
+   "Poluantul face rău mediului.",
+   "☠️"
+  ],
+  [
+   "Completează: Frunzele uscate le punem la ___.",
+   "compost",
+   [
+    "foc",
+    "râu",
+    "gunoi menajer"
+   ],
+   "Compostul devine îngrășământ.",
+   "🍂"
+  ],
+  [
+   "Completează: Plasticul și metalul merg în containerul ___.",
+   "galben",
+   [
+    "albastru",
+    "verde",
+    "maro"
+   ],
+   "Galben: plastic și metal.",
+   "🟡"
+  ],
+  [
+   "Completează: Hârtia și cartonul merg în containerul ___.",
+   "albastru",
+   [
+    "galben",
+    "verde",
+    "roșu"
+   ],
+   "Albastru: hârtie și carton.",
+   "🔵"
+  ],
+  [
+   "Fumul de la sobe poate polua aerul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fumul e un poluant al aerului.",
+   "🏠"
+  ],
+  [
+   "Uleiul folosit se toarnă în chiuvetă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se strânge într-o sticlă și se duce la colectare.",
+   "🫙"
+  ],
+  [
+   "Ploaia poate duce poluanții din aer în sol.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Aerul, apa și solul sunt legate.",
+   "🌧️"
+  ],
+  [
+   "Sticla merge în containerul albastru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sticla merge în containerul verde.",
+   "🟢"
+  ],
+  [
+   "Ce ne arată că aerul dintr-un oraș e poluat?",
+   "smogul cenușiu",
+   [
+    "cerul senin și albastru",
+    "mirosul de flori",
+    "cântecul păsărilor"
+   ],
+   "Smogul e semn de poluare.",
+   "🌫️"
+  ],
+  [
+   "Ce simt oamenii într-un oraș cu smog?",
+   "ochii îi ustură, tușesc",
+   [
+    "au mai multă poftă de mâncare",
+    "văd mai departe",
+    "respiră mai ușor"
+   ],
+   "Aerul poluat irită ochii și gâtul.",
+   "😷"
+  ],
+  [
+   "Ce se întâmplă cu apele murdare din orașe dacă ajung direct în râu?",
+   "poluează râul",
+   [
+    "curăță râul",
+    "fac pești noi",
+    "fac apa potabilă"
+   ],
+   "Apele murdare trebuie curățate întâi.",
+   "🏙️"
+  ],
+  [
+   "Care poluant e cel mai lent la dispărut din sol?",
+   "plasticul",
+   [
+    "coaja de măr",
+    "frunza uscată",
+    "hârtia de ziar"
+   ],
+   "Plasticul rămâne sute de ani.",
+   "🧴"
+  ],
+  [
+   "Unde e mai bine să ne jucăm?",
+   "în parcul cu copaci",
+   [
+    "lângă un drum aglomerat",
+    "lângă coșul unei fabrici",
+    "lângă un foc de gunoaie"
+   ],
+   "Aerul din parc e mai curat.",
+   "🌳"
+  ],
+  [
+   "Ce poți face pentru aer în drumul spre școală, dacă locuiești aproape?",
+   "mergi pe jos",
+   [
+    "ceri să fii dus cu mașina",
+    "mergi cu taxiul",
+    "mergi cu motocicleta"
+   ],
+   "Mersul pe jos nu poluează.",
+   "🚶"
+  ],
+  [
+   "Cine poluează mai mult: 30 de copii într-un autobuz sau 30 de copii în 30 de mașini?",
+   "30 de mașini",
+   [
+    "autobuzul",
+    "la fel",
+    "niciunul"
+   ],
+   "Un autobuz înlocuiește multe mașini.",
+   "🚌"
+  ],
+  [
+   "Ce înseamnă să „sortăm” gunoiul?",
+   "îl împărțim pe tipuri",
+   [
+    "îl ardem în curte",
+    "îl aruncăm tot la un loc",
+    "îl îngropăm în grădină"
+   ],
+   "Sortăm pe containere colorate.",
+   "♻️"
+  ],
+  [
+   "Ce se întâmplă cu gunoiul sortat?",
+   "poate fi reciclat",
+   [
+    "se aruncă în mare",
+    "se arde în curte",
+    "rămâne pe stradă"
+   ],
+   "Sortarea ajută reciclarea.",
+   "♻️"
+  ],
+  [
+   "Ce faci cu o baterie de la telecomandă care nu mai merge?",
+   "o duci la colectare",
+   [
+    "o arunci în coș",
+    "o îngropi în grădină",
+    "o arunci în lac"
+   ],
+   "Bateriile se colectează separat.",
+   "🔋"
+  ],
+  [
+   "Cum ajută copacii orașul poluat?",
+   "curăță aerul",
+   [
+    "produc smog",
+    "fac fum",
+    "cresc gunoaie"
+   ],
+   "Copacii fac aerul mai curat.",
+   "🌳"
+  ],
+  [
+   "Care este un poluant al apei?",
+   "apa cu detergent din fabrici",
+   [
+    "apa de ploaie curată",
+    "gheața de pe lac",
+    "roua de dimineață"
+   ],
+   "Apele murdare din fabrici poluează.",
+   "🏭"
+  ],
+  [
+   "Care este un poluant al aerului?",
+   "fumul de la gunoaie arse",
+   [
+    "aburul de la ceainic",
+    "mirosul de tei",
+    "briza de la mare"
+   ],
+   "Gunoaiele arse fac fum otrăvitor.",
+   "🔥"
+  ],
+  [
+   "Care este un poluant al solului?",
+   "sticla de plastic în iarbă",
+   [
+    "frunza care putrezește",
+    "râma care sapă",
+    "rădăcina unei flori"
+   ],
+   "Plasticul rămâne sute de ani.",
+   "🧴"
+  ],
+  [
+   "De ce spunem că poluarea ne face rău și nouă?",
+   "respirăm aer, bem apă, mâncăm plante",
+   [
+    "noi nu respirăm aer",
+    "noi nu bem apă",
+    "nu ne atinge"
+   ],
+   "Poluanții ajung în corpul nostru.",
+   "🧒"
+  ],
+  [
+   "Ce poți face acasă ca să ajuți natura?",
+   "sortezi gunoiul",
+   [
+    "arunci tot într-o pungă",
+    "torni vopsea în chiuvetă",
+    "arzi hârtia"
+   ],
+   "Sortarea e primul pas.",
+   "🏠"
+  ],
+  [
+   "Care obiect merge la compost?",
+   "coaja de banană",
+   [
+    "doza de suc",
+    "sticla de plastic",
+    "bateria veche"
+   ],
+   "Resturile de fructe devin îngrășământ.",
+   "🍌"
+  ],
+  [
+   "Ce faci cu un borcan gol de dulceață?",
+   "îl duci la verde",
+   [
+    "îl arunci în râul din sat",
+    "îl spargi în parc",
+    "îl pui la albastru, cu hârtia"
+   ],
+   "Sticla merge în containerul verde.",
+   "🫙"
+  ],
+  [
+   "Ce faci cu cutia de carton de la pantofi?",
+   "o pui la albastru",
+   [
+    "o arzi în soba din bucătărie",
+    "o arunci în pârâu",
+    "o pui la verde, cu sticla"
+   ],
+   "Cartonul merge la albastru.",
+   "📦"
+  ],
+  [
+   "Unde e mai multă poluare a aerului, de obicei?",
+   "în orașele mari",
+   [
+    "în pădurile de la munte",
+    "pe vârfurile munților",
+    "în satele mici cu livezi"
+   ],
+   "În orașe sunt multe mașini și fabrici.",
+   "🏙️"
+  ],
+  [
+   "Ce poluează apa mării?",
+   "petrolul vărsat",
+   [
+    "peștii și delfinii din larg",
+    "scoicile de pe fund",
+    "valurile de la mal"
+   ],
+   "Petrolul face pete și sufocă viețuitoarele.",
+   "🌊"
+  ],
+  [
+   "Ce poluant vine din țeava de eșapament?",
+   "gaze",
+   [
+    "apă curată de izvor",
+    "lumină",
+    "flori de tei"
+   ],
+   "Mașinile scot gaze poluante.",
+   "🚗"
+  ],
+  [
+   "Ce se întâmplă cu un pom crescut lângă un drum foarte aglomerat?",
+   "crește mai greu",
+   [
+    "crește mult mai repede decât alții",
+    "face fructe mai mari",
+    "nu îl atinge nimic"
+   ],
+   "Aerul poluat îngreunează creșterea plantelor.",
+   "🌳"
+  ],
+  [
+   "Care faptă ajută și aerul, și apa, și solul?",
+   "să nu ardem și să nu aruncăm gunoaie",
+   [
+    "să ardem frunzele toamna",
+    "să turnăm uleiul în chiuvetă",
+    "să aruncăm bateriile în iarbă"
+   ],
+   "Gunoiul la coș, fără ardere.",
+   "💚"
+  ]
+ ],
+ "greu": [
+  [
+   "Un sat ardea toate gunoaiele în curți. Ce s-a întâmplat cu aerul?",
+   "s-a umplut de fum poluant",
+   [
+    "a devenit mult mai curat și proaspăt",
+    "a mirosit a flori",
+    "a fost mai rece"
+   ],
+   "Fumul gunoaielor arse poluează aerul.",
+   "🔥"
+  ],
+  [
+   "O fabrică aruncă ape murdare în râu. Ce se întâmplă mai jos pe râu?",
+   "peștii și plantele suferă",
+   [
+    "apa devine potabilă",
+    "apar mai mulți pești",
+    "râul se curăță singur imediat"
+   ],
+   "Poluarea merge cu apa în jos.",
+   "🏭"
+  ],
+  [
+   "De ce poate fi poluată o grădină aflată departe de fabrică?",
+   "ploaia aduce fumul din aer",
+   [
+    "vântul nu ajunge acolo",
+    "fabrica e departe deci nu",
+    "râmele aduc fum"
+   ],
+   "Aerul, apa și solul sunt legate.",
+   "🌧️"
+  ],
+  [
+   "Un copil spune: „Dacă arunc doar o sticlă, nu contează.” Ce îi răspunzi?",
+   "ea rămâne sute de ani",
+   [
+    "are dreptate",
+    "o sticlă dispare repede",
+    "plasticul hrănește solul"
+   ],
+   "Fiecare sticlă contează.",
+   "🧴"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "plantele pot lua poluanți din sol",
+   [
+    "plantele curăță orice sol imediat",
+    "poluarea nu ajunge în plante",
+    "solul nu se poluează"
+   ],
+   "Plantele iau din sol apa cu ce e dizolvat în ea.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "vântul este un poluant",
+   [
+    "fumul e un poluant",
+    "petrolul e un poluant",
+    "bateriile poluează solul"
+   ],
+   "Vântul e un fenomen al naturii.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "ploaia e un poluant al aerului",
+   [
+    "fumul de la sobe poluează aerul",
+    "gazele mașinilor poluează aerul",
+    "smogul e aer poluat"
+   ],
+   "Ploaia e un fenomen al naturii.",
+   "❌"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "smogul apare în orașele aglomerate",
+   [
+    "smogul e un nor de ploaie curată de vară",
+    "smogul e un fel de curcubeu",
+    "smogul curăță aerul"
+   ],
+   "Smogul e fum amestecat cu ceață.",
+   "✅"
+  ],
+  [
+   "Care pereche este corectă?",
+   "doză de metal – galben",
+   [
+    "ziar – verde",
+    "borcan – albastru",
+    "sticlă de plastic – verde"
+   ],
+   "Metalul merge la galben.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "borcan de sticlă – galben",
+   [
+    "sticlă de plastic – galben",
+    "carton – albastru",
+    "sticlă de sirop – verde"
+   ],
+   "Borcanul de sticlă merge la verde.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "baterie – coș de gunoi",
+   [
+    "baterie – centru de colectare",
+    "frunze – compost",
+    "ulei – colectare"
+   ],
+   "Bateriile nu se aruncă la gunoi.",
+   "❌"
+  ],
+  [
+   "Ana are: o sticlă de plastic, un ziar și un borcan. Câte containere diferite folosește?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Galben, albastru și verde.",
+   "♻️"
+  ],
+  [
+   "Clasa a strâns 15 sticle de plastic și 12 doze de metal. Câte obiecte merg în containerul galben?",
+   "27",
+   [
+    "15",
+    "12",
+    "3"
+   ],
+   "Plastic și metal merg la galben: 15 + 12 = 27.",
+   "🟡"
+  ],
+  [
+   "Clasa a strâns 20 de ziare și 8 borcane. Câte obiecte merg în containerul albastru?",
+   "20",
+   [
+    "28",
+    "8",
+    "12"
+   ],
+   "Doar ziarele merg la albastru.",
+   "🔵"
+  ],
+  [
+   "Un copil merge pe jos la școală în loc să fie dus cu mașina, 5 zile pe săptămână. În câte zile din 2 săptămâni nu poluează?",
+   "10",
+   [
+    "5",
+    "7",
+    "14"
+   ],
+   "5 + 5 = 10 zile.",
+   "🚶"
+  ],
+  [
+   "La ecologizare, 4 echipe au strâns câte 6 saci de gunoi. Câți saci au strâns?",
+   "24",
+   [
+    "10",
+    "20",
+    "30"
+   ],
+   "4 × 6 = 24.",
+   "🧤"
+  ],
+  [
+   "Un autobuz duce 40 de oameni. Câte mașini cu câte 4 oameni ar fi nevoie pentru ei?",
+   "10",
+   [
+    "4",
+    "40",
+    "20"
+   ],
+   "40 : 4 = 10 mașini.",
+   "🚌"
+  ],
+  [
+   "Ce soluție ajută și aerul, și solul?",
+   "compostul în loc de ardere",
+   [
+    "arderea frunzelor în curte",
+    "aruncarea frunzelor în râu",
+    "îngroparea plasticului"
+   ],
+   "Fără fum, și cu îngrășământ pentru sol.",
+   "🍂"
+  ],
+  [
+   "De ce e greșit să îngropi gunoaiele de plastic în grădină?",
+   "poluează solul sute de ani",
+   [
+    "le mănâncă repede râmele din grădină",
+    "se fac îngrășământ",
+    "dispar într-o săptămână"
+   ],
+   "Plasticul nu putrezește.",
+   "🧴"
+  ],
+  [
+   "Ce lanț arată cum poluarea aerului ajunge la noi?",
+   "fum, ploaie, sol, legume, om",
+   [
+    "soare, vânt, nori, apoi om",
+    "apă, pește, nor, om",
+    "frunză, compost, grădină, pom"
+   ],
+   "Poluanții trec din aer în sol și în plante.",
+   "🔗"
+  ],
+  [
+   "De ce trebuie oprite apele murdare înainte să ajungă în râu?",
+   "râul duce poluarea mai departe",
+   [
+    "râul le curăță pe loc",
+    "apa murdară e bună pentru pești",
+    "râul nu curge"
+   ],
+   "Apa poluată ajunge în alte locuri.",
+   "🏞️"
+  ],
+  [
+   "Unde ar fi mai potrivit să construiești un loc de joacă?",
+   "lângă o pădure",
+   [
+    "lângă coșul unei fabrici",
+    "lângă o autostradă",
+    "lângă o groapă de gunoi"
+   ],
+   "Acolo aerul e mai curat.",
+   "🛝"
+  ],
+  [
+   "De ce un oraș plantează copaci pe lângă străzi?",
+   "curăță aerul de lângă mașini",
+   [
+    "ca să facă smog peste oraș",
+    "ca să oprească ploaia",
+    "ca să adune gunoi"
+   ],
+   "Copacii ajută la un aer mai curat.",
+   "🌳"
+  ],
+  [
+   "Ce soluție reduce gazele din oraș?",
+   "mai mulți oameni cu autobuzul",
+   [
+    "fiecare om cu mașina lui, zilnic",
+    "mai multe mașini pe stradă",
+    "motorul pornit în parcare"
+   ],
+   "Un autobuz înlocuiește multe mașini.",
+   "🚌"
+  ],
+  [
+   "O pasăre e găsită cu penele lipite pe malul mării. Ce a poluat apa probabil?",
+   "petrolul",
+   [
+    "nisipul de pe plajă",
+    "scoicile",
+    "algele verzi"
+   ],
+   "Petrolul lipește penele păsărilor.",
+   "🦆"
+  ],
+  [
+   "Un lac are pe suprafață o pată lucioasă și peștii mor. Ce poluant e probabil?",
+   "petrol sau ulei",
+   [
+    "apă curată de ploaie",
+    "nuferi",
+    "frunze uscate"
+   ],
+   "Petrolul și uleiul fac pete și sufocă peștii.",
+   "🛢️"
+  ],
+  [
+   "Care dintre aceste gunoaie e cel mai periculos pentru sol, dacă e aruncat?",
+   "bateria veche",
+   [
+    "coaja de măr",
+    "frunza uscată",
+    "hârtia"
+   ],
+   "Bateriile au substanțe care otrăvesc solul.",
+   "🔋"
+  ],
+  [
+   "Ce s-ar întâmpla dacă toți oamenii ar sorta gunoiul?",
+   "s-ar recicla mult mai mult",
+   [
+    "ar fi și mai multă poluare în oraș",
+    "ar dispărea copacii",
+    "ar crește smogul"
+   ],
+   "Sortarea ajută reciclarea.",
+   "♻️"
+  ],
+  [
+   "Ce s-ar întâmpla dacă nimeni n-ar mai arunca gunoaie în râuri?",
+   "apa ar fi mai curată",
+   [
+    "ar dispărea toți peștii din ele",
+    "ar crește poluarea",
+    "râurile ar seca"
+   ],
+   "Fără gunoaie, apa rămâne curată.",
+   "💧"
+  ],
+  [
+   "Care sfat e corect pentru o excursie la munte?",
+   "iei gunoiul înapoi cu tine",
+   [
+    "îl lași ascuns sub o piatră mare",
+    "îl arunci în pârâu",
+    "îl arzi la foc"
+   ],
+   "Natura trebuie lăsată curată.",
+   "🏔️"
+  ],
+  [
+   "Care este „intrusul”: fum de fabrică, gaze de mașină, fum de gunoaie, briză?",
+   "briza",
+   [
+    "fumul de fabrică",
+    "gazele de mașină",
+    "fumul de gunoaie"
+   ],
+   "Briza nu e un poluant.",
+   "❌"
+  ],
+  [
+   "Care este „intrusul”: compost, reciclare, sortare, ardere de gunoaie?",
+   "arderea de gunoaie",
+   [
+    "compostul",
+    "reciclarea hârtiei vechi",
+    "sortarea"
+   ],
+   "Arderea poluează aerul.",
+   "❌"
+  ],
+  [
+   "De ce e greșit să speli mașina în râu?",
+   "detergentul poluează apa",
+   [
+    "apa râului e prea rece pentru mașină",
+    "mașina se strică",
+    "peștii o zgârie"
+   ],
+   "Detergentul și uleiul ajung în apă.",
+   "🚗"
+  ],
+  [
+   "Un copil vrea să arunce vopseaua în chiuvetă. Ce îi spui?",
+   "ajunge în apă și o poluează",
+   [
+    "e în regulă dacă e puțină",
+    "chiuveta o curăță",
+    "vopseaua hrănește peștii"
+   ],
+   "Vopseaua se duce la colectare.",
+   "🎨"
+  ],
+  [
+   "Ce leagă poluarea apei de sănătatea animalelor de pe mal?",
+   "animalele beau din apa poluată",
+   [
+    "animalele nu beau niciodată apă",
+    "apa poluată e hrănitoare",
+    "nu au legătură"
+   ],
+   "Animalele beau și mănâncă din apă.",
+   "🦌"
+  ],
+  [
+   "Cum ajută compostul solul?",
+   "îl face mai fertil",
+   [
+    "îl face mai poluat",
+    "îl face de plastic",
+    "îl usucă de tot"
+   ],
+   "Compostul devine îngrășământ natural.",
+   "🌱"
+  ],
+  [
+   "De ce nu e bine să ținem mașina pornită în parcare?",
+   "scoate gaze degeaba",
+   [
+    "se răcește motorul",
+    "face mai puțin zgomot",
+    "curăță aerul"
+   ],
+   "Gazele de eșapament poluează aerul.",
+   "🚗"
+  ],
+  [
+   "Care loc din oraș are aerul cel mai poluat, probabil?",
+   "o intersecție aglomerată",
+   [
+    "un parc mare cu copaci",
+    "o grădină botanică",
+    "o pădure de la margine"
+   ],
+   "Acolo sunt multe mașini.",
+   "🚦"
+  ],
+  [
+   "Ce fac oamenii la o acțiune de ecologizare?",
+   "strâng gunoaiele din natură",
+   [
+    "aruncă și mai multe gunoaie pe jos",
+    "taie copacii",
+    "ard frunzele"
+   ],
+   "Ecologizarea înseamnă curățarea naturii.",
+   "🧤"
+  ],
+  [
+   "Ce urmări are poluarea solului pentru oameni?",
+   "legume cu poluanți",
+   [
+    "legume mai gustoase",
+    "mai multe fructe",
+    "apă mai curată"
+   ],
+   "Plantele iau poluanți din sol.",
+   "🥬"
+  ],
+  [
+   "Ce faci dacă vezi pe cineva care aruncă un pahar de plastic în lac?",
+   "îl rogi politicos să-l ia",
+   [
+    "arunci și tu un pahar, ca el",
+    "râzi și pleci",
+    "arunci o piatră în lac"
+   ],
+   "Fiecare poate ajuta, și cu vorba.",
+   "🗣️"
+  ],
+  [
+   "Care este ordinea bună pentru o sticlă de plastic goală?",
+   "o golești, o turtești, o pui la galben",
+   [
+    "o arunci în iarbă, după gard",
+    "o arzi în sobă cu lemnele",
+    "o pui la albastru, cu hârtia"
+   ],
+   "Sticla turtită ocupă mai puțin loc în container.",
+   "🧴"
+  ],
+  [
+   "În 7 zile, o familie strânge 2 saci de plastic pe zi. Câți saci duce la reciclat?",
+   "14",
+   [
+    "7",
+    "9",
+    "12"
+   ],
+   "2 × 7 = 14.",
+   "♻️"
+  ],
+  [
+   "Pe o plajă, voluntarii strâng 35 de sticle dimineața și 25 după-amiaza. Câte sticle au strâns?",
+   "60",
+   [
+    "50",
+    "55",
+    "70"
+   ],
+   "35 + 25 = 60.",
+   "🏖️"
+  ],
+  [
+   "Care poluant poate fi „spălat” din aer în sol de ploaie?",
+   "fumul",
+   [
+    "plasticul din pădure",
+    "bateria din grădină",
+    "sticla din parc"
+   ],
+   "Ploaia aduce fumul în sol.",
+   "🌧️"
+  ],
+  [
+   "Care e cea mai bună alegere pentru un drum de 10 minute până la magazin?",
+   "pe jos sau cu bicicleta",
+   [
+    "cu mașina familiei, ca de obicei",
+    "cu taxiul",
+    "cu motocicleta"
+   ],
+   "Pe drumuri scurte nu folosim mașina.",
+   "🚲"
+  ],
+  [
+   "Care e o urmare a smogului pentru copii?",
+   "tușesc și îi ustură ochii",
+   [
+    "cresc mult mai repede decât alții",
+    "văd mai bine",
+    "aleargă mai repede"
+   ],
+   "Aerul poluat irită ochii și gâtul.",
+   "😷"
+  ],
+  [
+   "Ce trebuie făcut cu apele murdare din orașe înainte de râu?",
+   "să fie curățate",
+   [
+    "să fie încălzite",
+    "să fie colorate",
+    "să fie sărate"
+   ],
+   "Apa murdară se curăță înainte să ajungă în râu.",
+   "🏙️"
+  ],
+  [
+   "Un râu are pești până la o fabrică, iar după ea, nu mai are. Ce s-a întâmplat?",
+   "fabrica poluează apa",
+   [
+    "peștii au plecat la mare în vacanță",
+    "apa e mai caldă acolo",
+    "peștii s-au mutat în nori"
+   ],
+   "Apele murdare din fabrică poluează râul.",
+   "🏭"
+  ],
+  [
+   "Care dintre acestea poluează și aerul, și solul?",
+   "arderea gunoaielor",
+   [
+    "plantarea unui copac în parc",
+    "mersul pe bicicletă",
+    "compostul"
+   ],
+   "Fumul poluează aerul, iar ploaia îl duce în sol.",
+   "🔥"
+  ],
+  [
+   "De ce sortarea gunoiului salvează resurse naturale?",
+   "materialele se refolosesc",
+   [
+    "gunoiul dispare singur",
+    "se ard mai multe",
+    "fabricile se închid"
+   ],
+   "Din plasticul, hârtia și sticla vechi se fac lucruri noi.",
+   "♻️"
+  ],
+  [
+   "Care e diferența dintre containerul verde și cel galben?",
+   "verde – sticlă, galben – plastic și metal",
+   [
+    "verde – hârtie, galben – sticlă",
+    "verde – baterii, galben – hârtie",
+    "nu e nicio diferență"
+   ],
+   "Fiecare culoare are materialul ei.",
+   "🟢"
+  ],
+  [
+   "Ce e mai bine pentru aer: 2 copaci plantați sau 2 focuri de frunze?",
+   "2 copaci plantați",
+   [
+    "2 focuri de frunze uscate",
+    "sunt la fel de bune",
+    "niciuna nu contează"
+   ],
+   "Copacii curăță aerul, focul îl poluează.",
+   "🌳"
+  ],
+  [
+   "Câți ani pot trece până dispare o sticlă de plastic din pădure?",
+   "sute de ani",
+   [
+    "câteva zile, după ploaie",
+    "o singură lună",
+    "doar un an"
+   ],
+   "Plasticul rămâne în natură foarte mult timp.",
+   "🧴"
+  ],
+  [
+   "De ce ne poate durea capul lângă un foc de gunoaie?",
+   "respirăm fum poluat",
+   [
+    "ne e prea frig acolo",
+    "mirosul e de flori",
+    "focul face lumină"
+   ],
+   "Fumul gunoaielor arse e dăunător.",
+   "🔥"
+  ]
+ ]
+}

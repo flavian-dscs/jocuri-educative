@@ -1,0 +1,1767 @@
+{
+ "id": "3-stiinte-investigatie-plan-dat",
+ "titlu": "Micul cercetător: o investigație după un plan dat (de ex. „Planta are nevoie de lumină?”)",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Cu ce începe o investigație?",
+   "cu o întrebare",
+   [
+    "cu concluzia de la final",
+    "cu desenul",
+    "cu aplauzele"
+   ],
+   "Orice investigație începe cu o întrebare clară.",
+   "❓"
+  ],
+  [
+   "Ce spunem înainte de experiment, despre ce credem că se va întâmpla?",
+   "presupunerea",
+   [
+    "concluzia de la sfârșit",
+    "tabelul",
+    "rezultatul"
+   ],
+   "Presupunerea vine înainte.",
+   "💭"
+  ],
+  [
+   "Cum se numește răspunsul la întrebarea investigației, de la final?",
+   "concluzia",
+   [
+    "presupunerea de la început",
+    "planul",
+    "întrebarea"
+   ],
+   "Concluzia e răspunsul.",
+   "✅"
+  ],
+  [
+   "Într-un experiment corect, schimbăm:",
+   "un singur lucru",
+   [
+    "toate lucrurile deodată",
+    "nimic",
+    "două-trei lucruri"
+   ],
+   "Așa știm ce a produs diferența.",
+   "1️⃣"
+  ],
+  [
+   "Unde notăm observațiile?",
+   "într-un tabel",
+   [
+    "nicăieri, le ținem minte",
+    "pe palmă",
+    "doar în minte"
+   ],
+   "Tabelul ne ajută să comparăm.",
+   "📋"
+  ],
+  [
+   "Ce s-a întâmplat cu semințele fără apă?",
+   "nu au încolțit",
+   [
+    "au încolțit foarte repede",
+    "au înflorit",
+    "au crescut copaci"
+   ],
+   "Semințele au nevoie de apă.",
+   "🌱"
+  ],
+  [
+   "De ce folosim mai multe semințe, nu una?",
+   "rezultatul e mai sigur",
+   [
+    "paharul arată mai frumos",
+    "terminăm mai repede",
+    "așa cer regulile jocului"
+   ],
+   "O singură sămânță poate fi stricată.",
+   "🫘"
+  ],
+  [
+   "Ce facem dacă rezultatul ne surprinde?",
+   "îl spunem sincer",
+   [
+    "îl ascundem de colegi",
+    "îl schimbăm în caiet",
+    "îl ștergem"
+   ],
+   "Un cercetător bun spune exact ce a observat.",
+   "🙋"
+  ],
+  [
+   "Ce întrebare a cercetat Labo?",
+   "au nevoie semințele de apă ca să încolțească?",
+   [
+    "de ce e cerul albastru în zilele senine de vară?",
+    "câte stele sunt?",
+    "ce mănâncă pisicile?"
+   ],
+   "Întrebarea era despre apă și semințe.",
+   "🫘"
+  ],
+  [
+   "Ce semințe a pus Labo în pahare?",
+   "boabe de fasole",
+   [
+    "boabe de porumb fiert",
+    "sâmburi de cireașă",
+    "semințe de floarea-soarelui prăjite"
+   ],
+   "Câte 10 boabe de fasole.",
+   "🫘"
+  ],
+  [
+   "Câte boabe de fasole a pus în fiecare pahar?",
+   "10",
+   [
+    "1",
+    "5",
+    "20"
+   ],
+   "Câte zece boabe.",
+   "🔢"
+  ],
+  [
+   "Ce a pus Labo pe fundul paharelor?",
+   "vată",
+   [
+    "nisip ud",
+    "pietre",
+    "hârtie colorată"
+   ],
+   "Vata ține semințele.",
+   "☁️"
+  ],
+  [
+   "Cum a ținut vata din paharul A?",
+   "mereu umedă",
+   [
+    "mereu uscată",
+    "înghețată",
+    "fierbinte"
+   ],
+   "Paharul A a primit apă.",
+   "💧"
+  ],
+  [
+   "Cum a lăsat vata din paharul B?",
+   "uscată",
+   [
+    "udă mereu",
+    "plină cu apă",
+    "înghețată"
+   ],
+   "Paharul B nu a primit apă.",
+   "🏜️"
+  ],
+  [
+   "Ce lucru a fost diferit între cele două pahare?",
+   "apa",
+   [
+    "locul paharelor",
+    "semințele",
+    "mărimea paharelor"
+   ],
+   "Doar apa a fost diferită.",
+   "💧"
+  ],
+  [
+   "Ce lucruri au rămas la fel în ambele pahare?",
+   "semințele, paharele și locul",
+   [
+    "doar apa din pahare, nimic altceva",
+    "nimic, totul era diferit",
+    "doar culoarea vatei"
+   ],
+   "Restul a rămas la fel.",
+   "⚖️"
+  ],
+  [
+   "Cât timp au privit paharele?",
+   "o săptămână",
+   [
+    "o oră",
+    "o zi",
+    "un an"
+   ],
+   "Timp de o săptămână.",
+   "📅"
+  ],
+  [
+   "Cât de des s-au uitat la pahare?",
+   "la fiecare două zile",
+   [
+    "o dată pe lună",
+    "în fiecare minut",
+    "niciodată"
+   ],
+   "La fiecare două zile.",
+   "👀"
+  ],
+  [
+   "Ce înseamnă că o sămânță a încolțit?",
+   "a scos un colț mic și alb",
+   [
+    "s-a făcut neagră și s-a uscat de tot",
+    "a dispărut",
+    "s-a făcut mai mică"
+   ],
+   "Colțul e prima rădăcină.",
+   "🌱"
+  ],
+  [
+   "Câte semințe au încolțit în paharul B?",
+   "niciuna",
+   [
+    "toate",
+    "nouă",
+    "cinci"
+   ],
+   "Fără apă, nicio sămânță n-a încolțit.",
+   "0️⃣"
+  ],
+  [
+   "Câte semințe au încolțit în paharul A, în ziua a șasea?",
+   "9",
+   [
+    "6",
+    "0",
+    "10"
+   ],
+   "Nouă din zece.",
+   "🌱"
+  ],
+  [
+   "De ce n-a încolțit o sămânță din paharul A?",
+   "nu toate semințele sunt bune",
+   [
+    "n-a primit deloc apă, ca în paharul B",
+    "era în paharul B",
+    "a mâncat-o cineva"
+   ],
+   "Unele semințe sunt stricate.",
+   "🫘"
+  ],
+  [
+   "Ce facem la final cu rezultatele?",
+   "le comunicăm colegilor",
+   [
+    "le aruncăm la coș după ce terminăm",
+    "le păstrăm secrete",
+    "le uităm"
+   ],
+   "Prezentăm tabelul și desenele.",
+   "🗣️"
+  ],
+  [
+   "Presupunerea vine înainte de experiment.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Spunem ce credem că se va întâmpla.",
+   "💭"
+  ],
+  [
+   "Concluzia vine la începutul investigației.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Concluzia vine la final.",
+   "❌"
+  ],
+  [
+   "Într-un experiment corect schimbăm mai multe lucruri deodată.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Schimbăm un singur lucru.",
+   "❌"
+  ],
+  [
+   "Un cercetător bun spune ce a observat, chiar dacă nu se aștepta.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sinceritatea e foarte importantă.",
+   "🙋"
+  ],
+  [
+   "Ce trebuie să fie întrebarea unei investigații?",
+   "clară",
+   [
+    "foarte lungă și încurcată",
+    "fără răspuns",
+    "secretă"
+   ],
+   "La o întrebare clară putem răspunde observând.",
+   "❓"
+  ],
+  [
+   "Ce folosim ca să arătăm rezultatele colegilor?",
+   "tabelul și desenele",
+   [
+    "doar o poveste inventată",
+    "nimic",
+    "un cântec"
+   ],
+   "Le prezentăm cu tabel și desene.",
+   "🖼️"
+  ],
+  [
+   "Cine lucrează cu experimente și investigații?",
+   "cercetătorii",
+   [
+    "doar bucătarii",
+    "doar șoferii",
+    "doar pictorii"
+   ],
+   "Cercetătorii pun întrebări și fac experimente.",
+   "🔬"
+  ],
+  [
+   "Paharul A stă la cald, paharul B în frigider. Mai este corect experimentul?",
+   "nu",
+   [
+    "da",
+    "doar uneori",
+    "nu contează"
+   ],
+   "Am schimba și apa, și căldura.",
+   "🧊"
+  ],
+  [
+   "Ce mai poți cerceta cu același plan?",
+   "are nevoie planta de lumină?",
+   [
+    "cât costă o plantă la florărie?",
+    "ce culoare are cerul?",
+    "câți ani are bunica?"
+   ],
+   "Schimbi doar lumina.",
+   "💡"
+  ],
+  [
+   "Dacă cercetezi dacă planta are nevoie de lumină, ce schimbi?",
+   "doar lumina",
+   [
+    "doar apa",
+    "lumina și apa",
+    "tot"
+   ],
+   "Schimbăm un singur lucru.",
+   "💡"
+  ],
+  [
+   "Unde a ținut Labo ambele pahare?",
+   "într-un loc cald și luminos",
+   [
+    "unul în frigider, altul afară",
+    "în dulap, la întuneric",
+    "în congelator"
+   ],
+   "Ambele în același loc.",
+   "☀️"
+  ],
+  [
+   "Ce scriem în tabel?",
+   "câte semințe au încolțit în fiecare zi",
+   [
+    "ce am mâncat la prânz",
+    "numele tuturor colegilor din clasa noastră",
+    "culoarea preferată"
+   ],
+   "Tabelul păstrează observațiile.",
+   "📋"
+  ],
+  [
+   "Ce faci înainte să începi experimentul?",
+   "citești planul",
+   [
+    "arunci semințele",
+    "scrii concluzia",
+    "faci desenul final"
+   ],
+   "Urmăm planul dat, pas cu pas.",
+   "📖"
+  ],
+  [
+   "Ce urmăm pas cu pas într-o investigație?",
+   "planul dat",
+   [
+    "o poveste",
+    "un cântec",
+    "regulile unui joc de fotbal"
+   ],
+   "Planul spune ce facem.",
+   "🗺️"
+  ],
+  [
+   "Câte pahare a folosit Labo?",
+   "2",
+   [
+    "1",
+    "3",
+    "10"
+   ],
+   "Paharul A și paharul B.",
+   "🥛"
+  ],
+  [
+   "Cum trebuie să fie cele două pahare?",
+   "la fel",
+   [
+    "unul mare și unul mic",
+    "unul de sticlă și unul de hârtie",
+    "de culori și forme diferite"
+   ],
+   "Paharele trebuie să fie la fel.",
+   "🥛"
+  ],
+  [
+   "Ce cuvânt înseamnă „ce credem că se va întâmpla”?",
+   "presupunere",
+   [
+    "concluzie",
+    "observație",
+    "tabel"
+   ],
+   "Presupunerea e o părere dinainte.",
+   "💭"
+  ],
+  [
+   "Ce cuvânt înseamnă „ce am văzut cu ochii noștri”?",
+   "observație",
+   [
+    "presupunere",
+    "concluzie",
+    "întrebare"
+   ],
+   "Observăm și notăm.",
+   "👀"
+  ],
+  [
+   "Presupunerea lui Labo s-a confirmat?",
+   "da",
+   [
+    "nu",
+    "doar pe jumătate",
+    "nu se știe"
+   ],
+   "Au încolțit doar semințele cu apă.",
+   "✅"
+  ],
+  [
+   "Ce instrument te ajută să vezi colțul mic al semințelor?",
+   "lupa",
+   [
+    "cântarul",
+    "termometrul",
+    "busola"
+   ],
+   "Lupa mărește.",
+   "🔍"
+  ],
+  [
+   "De ce notăm cinstit și sămânța care n-a încolțit?",
+   "ca rezultatul să fie adevărat",
+   [
+    "ca să ne certăm cu colegii de echipă",
+    "ca să pară mai frumos",
+    "ca să ascundem greșeala"
+   ],
+   "Notăm tot ce observăm.",
+   "📝"
+  ],
+  [
+   "Ce trebuie să facă un cercetător cu observațiile?",
+   "să le noteze exact",
+   [
+    "să le inventeze",
+    "să le uite",
+    "să le schimbe"
+   ],
+   "Observațiile trebuie notate exact.",
+   "✏️"
+  ],
+  [
+   "Ce poți desena când prezinți rezultatele?",
+   "paharele cu semințe",
+   [
+    "o mașină de curse",
+    "un castel cu turnuri înalte și steaguri",
+    "un dragon"
+   ],
+   "Desenul arată ce ai observat.",
+   "🎨"
+  ],
+  [
+   "Pe ce pahar ai scrie „cu apă”?",
+   "pe paharul A",
+   [
+    "pe paharul B",
+    "pe amândouă",
+    "pe niciunul"
+   ],
+   "Paharul A avea vata umedă.",
+   "🏷️"
+  ],
+  [
+   "Pe ce pahar ai scrie „fără apă”?",
+   "pe paharul B",
+   [
+    "pe paharul A",
+    "pe amândouă",
+    "pe niciunul"
+   ],
+   "Paharul B avea vata uscată.",
+   "🏷️"
+  ],
+  [
+   "Ce faci dacă nu înțelegi un pas din plan?",
+   "întrebi învățătoarea",
+   [
+    "sari peste el",
+    "inventezi alt pas",
+    "renunți"
+   ],
+   "Cerem ajutor când nu știm.",
+   "🙋"
+  ],
+  [
+   "Cum lucrăm cu ustensilele la experiment?",
+   "cu grijă, cu ajutorul unui adult",
+   [
+    "în grabă, fără să citim deloc planul dat",
+    "aruncându-le",
+    "fără nicio regulă"
+   ],
+   "Siguranța e importantă.",
+   "🦺"
+  ],
+  [
+   "Ce faci după experiment cu masa de lucru?",
+   "o strângi și o cureți",
+   [
+    "o lași murdară",
+    "arunci totul pe jos",
+    "pleci repede"
+   ],
+   "Un cercetător își face ordine.",
+   "🧹"
+  ],
+  [
+   "Ce faci dacă semințele din paharul A nu încolțesc deloc?",
+   "notezi și cauți de ce",
+   [
+    "ascunzi paharul în dulapul clasei",
+    "spui că au încolțit",
+    "arunci caietul"
+   ],
+   "Notăm sincer și ne întrebăm de ce.",
+   "🤔"
+  ]
+ ],
+ "normal": [
+  [
+   "Care este ordinea corectă a etapelor unei investigații?",
+   "întrebare, presupunere, experiment, concluzie",
+   [
+    "concluzie, întrebare, experiment, presupunere",
+    "experiment, concluzie, întrebare",
+    "presupunere, concluzie, întrebare, experiment"
+   ],
+   "Așa lucrează cercetătorii.",
+   "🔢"
+  ],
+  [
+   "Ce vine imediat după întrebare?",
+   "presupunerea",
+   [
+    "concluzia",
+    "comunicarea rezultatelor",
+    "strângerea mesei"
+   ],
+   "Întâi spunem ce credem.",
+   "💭"
+  ],
+  [
+   "Ce vine imediat după experiment și observații?",
+   "concluzia",
+   [
+    "întrebarea",
+    "presupunerea",
+    "alegerea semințelor"
+   ],
+   "Răspundem la întrebare.",
+   "✅"
+  ],
+  [
+   "Ce vine la sfârșitul investigației?",
+   "comunicarea rezultatelor",
+   [
+    "alegerea întrebării de cercetat",
+    "presupunerea",
+    "cumpărarea semințelor de la magazin"
+   ],
+   "Le prezentăm colegilor.",
+   "🗣️"
+  ],
+  [
+   "De ce schimbăm un singur lucru în experiment?",
+   "ca să știm ce a produs diferența",
+   [
+    "ca să terminăm mai repede",
+    "ca să folosim mai puține pahare",
+    "ca să fie mai frumos"
+   ],
+   "Dacă schimbăm mai multe, nu știm care a contat.",
+   "🔍"
+  ],
+  [
+   "De ce n-ar mai fi corect experimentul cu un pahar la cald și unul în frigider?",
+   "am schimba și apa, și căldura",
+   [
+    "frigiderul e prea mic pentru două pahare",
+    "paharele s-ar sparge",
+    "semințele n-ar avea loc"
+   ],
+   "Trebuie schimbat un singur lucru.",
+   "🧊"
+  ],
+  [
+   "De ce punem paharele în același loc?",
+   "ca locul să nu schimbe rezultatul",
+   [
+    "ca să le vedem mai ușor",
+    "ca să ocupe mai puțin loc pe pervazul ferestrei",
+    "ca să nu le pierdem"
+   ],
+   "Doar apa trebuie să fie diferită.",
+   "📍"
+  ],
+  [
+   "De ce folosim aceleași semințe în ambele pahare?",
+   "ca semințele să nu schimbe rezultatul",
+   [
+    "ca să economisim bani la cumpărarea semințelor",
+    "ca să arate frumos",
+    "pentru că nu avem altele"
+   ],
+   "Totul în afară de apă rămâne la fel.",
+   "🫘"
+  ],
+  [
+   "Ce înseamnă „a repeta experimentul”?",
+   "îl facem din nou, la fel",
+   [
+    "îl facem altfel, cu alți pași noi",
+    "îl ștergem",
+    "îl uităm"
+   ],
+   "Repetăm ca rezultatul să fie mai sigur.",
+   "🔁"
+  ],
+  [
+   "De ce cercetătorii repetă experimentul?",
+   "ca rezultatul să fie mai sigur",
+   [
+    "ca să se plictisească de experiment",
+    "ca să schimbe concluzia după cum vor",
+    "ca să piardă timp"
+   ],
+   "Un rezultat repetat e mai de încredere.",
+   "🔁"
+  ],
+  [
+   "Presupunerea: „Cred că vor încolți doar semințele cu apă.” A fost confirmată?",
+   "da, doar cele cu apă au încolțit",
+   [
+    "nu, au încolțit toate semințele din ambele pahare",
+    "nu, n-a încolțit niciuna",
+    "nu se poate ști"
+   ],
+   "Rezultatul arată că presupunerea a fost bună.",
+   "✅"
+  ],
+  [
+   "Care este concluzia experimentului lui Labo?",
+   "semințele au nevoie de apă ca să încolțească",
+   [
+    "semințele nu au nevoie de apă",
+    "semințele au nevoie de frig",
+    "vata uscată face semințele să încolțească mai repede"
+   ],
+   "Doar cele cu apă au încolțit.",
+   "✅"
+  ],
+  [
+   "Care este o presupunere, nu o concluzie?",
+   "cred că planta are nevoie de lumină",
+   [
+    "planta fără lumină s-a îngălbenit",
+    "am observat 9 semințe încolțite",
+    "semințele fără apă n-au încolțit"
+   ],
+   "Presupunerea începe cu „cred că”.",
+   "💭"
+  ],
+  [
+   "Care este o observație?",
+   "în paharul A au încolțit 9 semințe",
+   [
+    "cred că vor încolți toate semințele din pahare",
+    "oare au nevoie de apă?",
+    "semințele vor să crească"
+   ],
+   "Observația e ce am văzut.",
+   "👀"
+  ],
+  [
+   "Care este o întrebare de investigație?",
+   "are nevoie planta de lumină?",
+   [
+    "planta e verde",
+    "planta a crescut",
+    "planta de pe pervazul clasei e frumoasă"
+   ],
+   "Întrebarea are semnul întrebării și se poate cerceta.",
+   "❓"
+  ],
+  [
+   "Ce schimbi dacă cercetezi: „Are nevoie planta de lumină?”",
+   "lumina",
+   [
+    "apa",
+    "pământul",
+    "ghiveciul"
+   ],
+   "Schimbi doar lumina.",
+   "💡"
+  ],
+  [
+   "Unde ai pune cele două plante, ca să cercetezi lumina?",
+   "una la lumină, alta la întuneric",
+   [
+    "amândouă la lumină",
+    "amândouă la întuneric",
+    "una în frigider, alta la soare"
+   ],
+   "Doar lumina e diferită.",
+   "🌿"
+  ],
+  [
+   "Ce trebuie să rămână la fel când cercetezi lumina?",
+   "apa, pământul și planta",
+   [
+    "doar lumina, care e diferită oricum",
+    "nimic",
+    "doar ghiveciul"
+   ],
+   "Schimbăm doar lumina.",
+   "⚖️"
+  ],
+  [
+   "Ce schimbi dacă cercetezi: „Se topește gheața mai repede la soare?”",
+   "locul: soare sau umbră",
+   [
+    "mărimea cuburilor",
+    "culoarea farfuriei",
+    "cantitatea de gheață"
+   ],
+   "Doar locul e diferit.",
+   "🧊"
+  ],
+  [
+   "Ce ar trebui să fie la fel când compari gheața la soare și la umbră?",
+   "mărimea cuburilor de gheață",
+   [
+    "locul unde stă gheața",
+    "temperatura locului unde stă gheața",
+    "cantitatea de lumină"
+   ],
+   "Cuburile trebuie să fie la fel.",
+   "🧊"
+  ],
+  [
+   "De ce notăm datele într-un tabel?",
+   "ca să le putem compara ușor",
+   [
+    "ca să fie colorate și frumoase",
+    "ca să le ascundem",
+    "ca să ocupe pagina"
+   ],
+   "Tabelul ordonează observațiile.",
+   "📋"
+  ],
+  [
+   "Ce poți desena ca să arăți câte semințe au încolțit în fiecare zi?",
+   "o diagramă cu bare",
+   [
+    "un peisaj de iarnă",
+    "un portret",
+    "o hartă a orașului"
+   ],
+   "Barele arată numerele.",
+   "📊"
+  ],
+  [
+   "Ce arată o bară mai înaltă într-o diagramă?",
+   "un număr mai mare",
+   [
+    "un număr mai mic",
+    "o culoare",
+    "o zi ploioasă"
+   ],
+   "Bara înaltă: mai multe semințe.",
+   "📊"
+  ],
+  [
+   "În ziua 2 au încolțit 3 semințe, în ziua 4 au încolțit 6. Câte în plus în ziua 4?",
+   "3",
+   [
+    "9",
+    "6",
+    "2"
+   ],
+   "6 - 3 = 3.",
+   "🌱"
+  ],
+  [
+   "În paharul A au încolțit 9 din 10 semințe. Câte n-au încolțit?",
+   "1",
+   [
+    "9",
+    "10",
+    "0"
+   ],
+   "10 - 9 = 1.",
+   "🫘"
+  ],
+  [
+   "În două pahare sunt câte 10 semințe. Câte semințe sunt în total?",
+   "20",
+   [
+    "10",
+    "12",
+    "2"
+   ],
+   "10 + 10 = 20.",
+   "🔢"
+  ],
+  [
+   "Privești paharele la fiecare 2 zile, timp de 6 zile. De câte ori te uiți?",
+   "3",
+   [
+    "6",
+    "2",
+    "12"
+   ],
+   "Ziua 2, ziua 4, ziua 6.",
+   "📅"
+  ],
+  [
+   "Experimentul corect schimbă un singur lucru.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa știm ce a contat.",
+   "1️⃣"
+  ],
+  [
+   "Concluzia este o presupunere făcută la început.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Concluzia e răspunsul de la final.",
+   "❌"
+  ],
+  [
+   "Un rezultat neașteptat trebuie ascuns.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îl spunem sincer.",
+   "🙋"
+  ],
+  [
+   "Tabelul ne ajută să comparăm rezultatele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Datele ordonate se compară ușor.",
+   "📋"
+  ],
+  [
+   "Ce înseamnă „plan dat”?",
+   "pașii pe care îi primim de urmat",
+   [
+    "o hartă a comorii",
+    "un plan de joacă pentru recreația mare",
+    "o poveste inventată"
+   ],
+   "Planul spune ce facem, pas cu pas.",
+   "📖"
+  ],
+  [
+   "Ce faci dacă un coleg schimbă singur pașii planului?",
+   "îi spui că trebuie urmat planul",
+   [
+    "îl lași să schimbe tot ce vrea el",
+    "schimbi și tu",
+    "renunți la experiment"
+   ],
+   "Planul se urmează pas cu pas.",
+   "🗣️"
+  ],
+  [
+   "De ce un cercetător scrie data la fiecare observație?",
+   "ca să știe când a observat",
+   [
+    "ca să umple pagina din caiet",
+    "ca să fie frumos",
+    "ca să ghicească"
+   ],
+   "Data arată ordinea observațiilor.",
+   "📅"
+  ],
+  [
+   "De ce desenăm ce vedem, nu doar scriem?",
+   "desenul arată clar ce am observat",
+   [
+    "desenul înlocuiește experimentul",
+    "scrisul e interzis",
+    "desenul e mai rapid mereu"
+   ],
+   "Desenele completează notițele.",
+   "🎨"
+  ],
+  [
+   "Ce instrument folosești ca să măsori cât a crescut o plantă?",
+   "rigla",
+   [
+    "cronometrul",
+    "termometrul",
+    "balanța"
+   ],
+   "Rigla măsoară lungimea.",
+   "📏"
+  ],
+  [
+   "Ce instrument folosești ca să măsori cât de cald e lângă plantă?",
+   "termometrul",
+   [
+    "rigla",
+    "balanța",
+    "cronometrul"
+   ],
+   "Termometrul măsoară temperatura.",
+   "🌡️"
+  ],
+  [
+   "Ce instrument folosești ca să măsori cât durează să se topească gheața?",
+   "ceasul",
+   [
+    "rigla",
+    "termometrul",
+    "balanța"
+   ],
+   "Ceasul măsoară timpul.",
+   "⏰"
+  ],
+  [
+   "Ce ai nevoie să știi ca să alegi un experiment bun?",
+   "ce întrebare cercetezi",
+   [
+    "ce culoare are paharul",
+    "cine e cel mai înalt",
+    "ce zi e mâine"
+   ],
+   "Întrebarea ne arată ce schimbăm.",
+   "❓"
+  ],
+  [
+   "Ce faci după ce tragi concluzia?",
+   "prezinți rezultatele",
+   [
+    "începi altă presupunere",
+    "arunci tabelul",
+    "uiți întrebarea"
+   ],
+   "Comunicăm ce am aflat.",
+   "🗣️"
+  ],
+  [
+   "Ce ar trebui să facă un cercetător dacă vrea să afle dacă semințele au nevoie de căldură?",
+   "să schimbe doar căldura",
+   [
+    "să schimbe căldura și apa",
+    "să schimbe tot",
+    "să nu schimbe nimic"
+   ],
+   "Un singur lucru se schimbă.",
+   "🌡️"
+  ],
+  [
+   "Ce greșeală face Dan: „Am pus un pahar cu apă la soare și unul fără apă la umbră”?",
+   "a schimbat două lucruri",
+   [
+    "a folosit prea multe semințe",
+    "nu e nicio greșeală",
+    "a folosit pahare"
+   ],
+   "Apa și locul sunt diferite.",
+   "❌"
+  ],
+  [
+   "Ce greșeală face Ioana: „N-am notat nimic, țin minte tot”?",
+   "trebuie să noteze observațiile",
+   [
+    "nu e nicio greșeală, memoria e destul",
+    "trebuia să deseneze un castel",
+    "trebuia să schimbe tot"
+   ],
+   "Observațiile se notează în tabel.",
+   "❌"
+  ],
+  [
+   "Care este primul pas, dintre: tragem concluzia, punem întrebarea, facem tabelul?",
+   "punem întrebarea",
+   [
+    "tragem concluzia",
+    "facem tabelul",
+    "toate odată"
+   ],
+   "Totul începe cu întrebarea.",
+   "1️⃣"
+  ],
+  [
+   "De ce o investigație are nevoie de o întrebare clară?",
+   "ca să știm ce cercetăm",
+   [
+    "ca să fie lungă și foarte grea",
+    "ca să fie grea",
+    "ca să nu aflăm nimic"
+   ],
+   "Întrebarea ne arată drumul.",
+   "❓"
+  ],
+  [
+   "Care plantă din experimentul cu lumina ar arăta mai bine după o săptămână?",
+   "cea ținută la lumină",
+   [
+    "cea ținută la întuneric",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Plantele au nevoie de lumină.",
+   "🌿"
+  ],
+  [
+   "Ce etapă este: „Cred că untul se topește mai repede la soare”?",
+   "presupunerea",
+   [
+    "concluzia de la finalul investigației",
+    "observația",
+    "comunicarea"
+   ],
+   "Începe cu „cred că”.",
+   "💭"
+  ],
+  [
+   "Ce etapă este: „La soare, untul s-a topit în 10 minute”?",
+   "observația",
+   [
+    "presupunerea făcută la începutul lucrului",
+    "întrebarea",
+    "planul"
+   ],
+   "Am văzut și am notat.",
+   "👀"
+  ],
+  [
+   "Ce etapă este: „Untul se topește mai repede la soare decât la umbră”?",
+   "concluzia",
+   [
+    "întrebarea de la începutul investigației",
+    "presupunerea",
+    "planul"
+   ],
+   "Răspunsul de la final.",
+   "✅"
+  ],
+  [
+   "Ce etapă este: „Se topește untul mai repede la soare?”",
+   "întrebarea",
+   [
+    "concluzia trasă după experiment",
+    "observația",
+    "tabelul"
+   ],
+   "Investigația începe cu ea.",
+   "❓"
+  ],
+  [
+   "În tabel: luni 1 sămânță încolțită, miercuri 4, vineri 8. În ce zi au fost cele mai multe?",
+   "vineri",
+   [
+    "luni",
+    "miercuri",
+    "în toate zilele la fel"
+   ],
+   "8 e cel mai mare număr.",
+   "📋"
+  ],
+  [
+   "Într-o diagramă cu bare, bara pentru paharul B are înălțimea zero. Ce înseamnă?",
+   "n-a încolțit nicio sămânță",
+   [
+    "au încolțit toate semințele din pahar",
+    "au încolțit cinci",
+    "diagrama e stricată"
+   ],
+   "Bara zero: niciuna.",
+   "📊"
+  ],
+  [
+   "Ce faci cu semințele după ce termini experimentul?",
+   "le poți planta în ghiveci",
+   [
+    "le arunci pe colegi",
+    "le mănânci crude",
+    "le ascunzi în bancă"
+   ],
+   "Plantele pot crește mai departe.",
+   "🪴"
+  ],
+  [
+   "De ce e bine să lucrezi în echipă la o investigație?",
+   "colegii te ajută să observi și să notezi",
+   [
+    "colegii fac tot în locul tău",
+    "nu e nevoie să mai citești planul",
+    "așa nu mai notezi nimic"
+   ],
+   "Munca în echipă ajută.",
+   "👥"
+  ]
+ ],
+ "greu": [
+  [
+   "Ion cercetează: „Are nevoie fasolea de apă?” Pune un pahar cu apă la fereastră și unul uscat în dulap. Ce greșește?",
+   "a schimbat și apa, și lumina",
+   [
+    "a folosit fasole, nu porumb",
+    "a folosit două pahare",
+    "nu greșește nimic, totul e corect"
+   ],
+   "Trebuie schimbat doar un lucru.",
+   "❌"
+  ],
+  [
+   "Maria pune o singură sămânță în fiecare pahar. Ce problemă poate apărea?",
+   "sămânța poate fi stricată",
+   [
+    "paharul se sparge",
+    "sămânța încolțește prea repede",
+    "nu e nicio problemă"
+   ],
+   "Cu mai multe semințe, rezultatul e mai sigur.",
+   "🫘"
+  ],
+  [
+   "Un tabel arată: ziua 2 – A: 3, B: 0; ziua 4 – A: 6, B: 0; ziua 6 – A: 9, B: 0. Câte au încolțit în A în ziua 4?",
+   "6",
+   [
+    "3",
+    "9",
+    "0"
+   ],
+   "Rândul ziua 4, coloana A.",
+   "📋"
+  ],
+  [
+   "Același tabel: A are 9 semințe încolțite în ziua 6, B are 0. Cu câte are A mai multe?",
+   "9",
+   [
+    "0",
+    "6",
+    "3"
+   ],
+   "9 - 0 = 9.",
+   "📋"
+  ],
+  [
+   "În tabel, A avea 3 semințe încolțite în ziua 2 și 9 în ziua 6. Câte au încolțit între ziua 2 și ziua 6?",
+   "6",
+   [
+    "3",
+    "9",
+    "12"
+   ],
+   "9 - 3 = 6.",
+   "📋"
+  ],
+  [
+   "Din 10 semințe cu apă au încolțit 9. Din 10 fără apă, 0. Câte au încolțit în total?",
+   "9",
+   [
+    "19",
+    "10",
+    "20"
+   ],
+   "9 + 0 = 9.",
+   "🔢"
+  ],
+  [
+   "Ce concluzie ai trage dacă ar încolți și semințele cu apă, și cele fără apă?",
+   "apa nu ar fi necesară pentru încolțire",
+   [
+    "apa ar fi foarte necesară pentru încolțire",
+    "semințele ar fi stricate",
+    "experimentul ar fi perfect"
+   ],
+   "Concluzia urmează rezultatele.",
+   "🤔"
+  ],
+  [
+   "Ce faci dacă concluzia nu se potrivește cu presupunerea ta?",
+   "accepți rezultatul și îl spui",
+   [
+    "schimbi rezultatul în caiet",
+    "ascunzi tabelul",
+    "spui că n-ai făcut experimentul"
+   ],
+   "Rezultatul real e cel care contează.",
+   "🙋"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "o presupunere poate fi greșită",
+   [
+    "presupunerea e mereu corectă",
+    "concluzia vine înaintea întrebării",
+    "nu notăm observațiile"
+   ],
+   "Experimentul verifică presupunerea.",
+   "✅"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "repetarea experimentului face rezultatul mai sigur",
+   [
+    "o singură sămânță e destul",
+    "schimbăm tot deodată ca să aflăm mai repede răspunsul",
+    "tabelul nu e necesar"
+   ],
+   "Repetăm pentru siguranță.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "concluzia se scrie înainte de experiment",
+   [
+    "întrebarea vine prima",
+    "presupunerea vine înainte de experiment",
+    "rezultatele se comunică la final"
+   ],
+   "Concluzia vine după experiment.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "e bine să schimbăm mai multe lucruri deodată",
+   [
+    "schimbăm un singur lucru",
+    "notăm observațiile",
+    "folosim mai multe semințe în fiecare pahar, nu doar una"
+   ],
+   "Un singur lucru se schimbă.",
+   "❌"
+  ],
+  [
+   "Vrei să afli dacă sarea topește gheața mai repede. Ce compari?",
+   "un cub cu sare și unul fără sare",
+   [
+    "un cub mare și unul mic",
+    "un cub la soare și unul la umbră",
+    "un cub cu sare la soare și unul fără sare la umbră"
+   ],
+   "Doar sarea e diferită.",
+   "🧂"
+  ],
+  [
+   "Vrei să afli dacă rufele se usucă mai repede la vânt. Ce compari?",
+   "o batistă la vânt și una fără vânt",
+   [
+    "o batistă udă și una uscată",
+    "o batistă la soare și una la umbră, cu vânt",
+    "două batiste diferite"
+   ],
+   "Doar vântul e diferit.",
+   "💨"
+  ],
+  [
+   "Vrei să afli dacă un magnet atrage prin hârtie. Ce faci?",
+   "pui hârtie între magnet și agrafă",
+   [
+    "pui doar magnetul pe masă, fără nimic lângă el",
+    "pui agrafa în apă",
+    "încălzești magnetul"
+   ],
+   "Verifici direct ce te interesează.",
+   "🧲"
+  ],
+  [
+   "Ce întrebare NU poate fi cercetată printr-un experiment la clasă?",
+   "care culoare e cea mai frumoasă?",
+   [
+    "se usucă mai repede rufele la soare?",
+    "are nevoie fasolea de apă?",
+    "atrage magnetul prin hârtie?"
+   ],
+   "Gusturile nu se pot măsura printr-un experiment.",
+   "❓"
+  ],
+  [
+   "Ce presupunere se potrivește cu întrebarea „Are nevoie planta de lumină?”",
+   "cred că planta fără lumină se va îngălbeni",
+   [
+    "cred că planta are nevoie de muzică",
+    "planta e verde",
+    "am o plantă"
+   ],
+   "Presupunerea răspunde la întrebare.",
+   "💭"
+  ],
+  [
+   "Ce concluzie se potrivește, dacă planta de la întuneric s-a îngălbenit?",
+   "planta are nevoie de lumină",
+   [
+    "planta nu are nevoie de lumină",
+    "planta are nevoie de întuneric",
+    "nu se poate spune nimic"
+   ],
+   "Rezultatul susține concluzia.",
+   "🌿"
+  ],
+  [
+   "Ce greșește Andrei: „Am udat o plantă cu apă și una cu suc, și am pus una la soare, alta la umbră”?",
+   "a schimbat două lucruri",
+   [
+    "a folosit plante în loc de semințe",
+    "a udat plantele",
+    "nu greșește"
+   ],
+   "Trebuie schimbat un singur lucru.",
+   "❌"
+  ],
+  [
+   "În 3 pahare sunt câte 10 semințe. În fiecare au încolțit câte 8. Câte au încolțit în total?",
+   "24",
+   [
+    "30",
+    "18",
+    "11"
+   ],
+   "3 × 8 = 24.",
+   "🔢"
+  ],
+  [
+   "Din 20 de semințe, 18 au încolțit. Câte nu au încolțit?",
+   "2",
+   [
+    "18",
+    "20",
+    "38"
+   ],
+   "20 - 18 = 2.",
+   "🫘"
+  ],
+  [
+   "O plantă măsura 4 cm luni și 10 cm vineri. Cu câți cm a crescut?",
+   "6",
+   [
+    "14",
+    "4",
+    "10"
+   ],
+   "10 - 4 = 6.",
+   "📏"
+  ],
+  [
+   "O plantă crește câte 2 cm pe zi. Cât crește în 5 zile?",
+   "10 cm",
+   [
+    "7 cm",
+    "2 cm",
+    "25 cm"
+   ],
+   "2 × 5 = 10.",
+   "🌿"
+  ],
+  [
+   "Te uiți la pahare la fiecare 2 zile, timp de 10 zile. De câte ori te uiți?",
+   "5",
+   [
+    "10",
+    "2",
+    "20"
+   ],
+   "10 : 2 = 5.",
+   "📅"
+  ],
+  [
+   "Care este intrusul: întrebare, presupunere, concluzie, ghiozdan?",
+   "ghiozdanul",
+   [
+    "întrebarea",
+    "presupunerea",
+    "concluzia"
+   ],
+   "Ghiozdanul nu e etapă a investigației.",
+   "❌"
+  ],
+  [
+   "Care este intrusul: tabel, diagramă, desen, ghicitoare?",
+   "ghicitoarea",
+   [
+    "tabelul",
+    "diagrama",
+    "desenul"
+   ],
+   "Ghicitoarea nu arată rezultate.",
+   "❌"
+  ],
+  [
+   "De ce e important ca toți colegii să urmeze același plan?",
+   "ca rezultatele să poată fi comparate",
+   [
+    "ca să termine toți odată",
+    "ca să aibă aceleași pahare colorate",
+    "ca să nu vorbească"
+   ],
+   "Același plan, rezultate comparabile.",
+   "👥"
+  ],
+  [
+   "Doi colegi fac același experiment și obțin aproape același rezultat. Ce arată asta?",
+   "rezultatul e de încredere",
+   [
+    "experimentul e greșit",
+    "au copiat",
+    "semințele erau stricate"
+   ],
+   "Repetarea confirmă rezultatul.",
+   "🔁"
+  ],
+  [
+   "Un coleg obține alt rezultat decât toți ceilalți. Ce e bine să faceți?",
+   "repetați experimentul și căutați cauza",
+   [
+    "îl certați",
+    "îi ștergeți rezultatul din tabelul clasei",
+    "spuneți că a mințit"
+   ],
+   "Verificăm cu grijă.",
+   "🔍"
+  ],
+  [
+   "De ce Labo a pus vată și nu pământ în pahare?",
+   "ca să se vadă ușor semințele",
+   [
+    "vata e mai grea decât pământul",
+    "pământul e interzis la școală",
+    "vata are apă mereu"
+   ],
+   "Prin pahar, pe vată, observi semințele.",
+   "☁️"
+  ],
+  [
+   "Ce ar trebui schimbat ca să cercetezi dacă semințele încolțesc mai repede la cald?",
+   "doar locul: cald sau rece",
+   [
+    "apa și locul",
+    "semințele și paharele",
+    "nimic"
+   ],
+   "Doar temperatura trebuie să difere.",
+   "🌡️"
+  ],
+  [
+   "În experimentul cu căldura, ce trebuie să primească ambele pahare?",
+   "aceeași cantitate de apă",
+   [
+    "cantități diferite de apă",
+    "nicio picătură de apă",
+    "unul apă, altul suc"
+   ],
+   "Doar căldura e diferită.",
+   "💧"
+  ],
+  [
+   "Ce rezultat te-ar face să spui că presupunerea „semințele au nevoie de apă” e greșită?",
+   "dacă ar încolți la fel și fără apă",
+   [
+    "dacă n-ar încolți fără apă",
+    "dacă ar încolți doar cele cu apă",
+    "dacă paharul ar fi mare"
+   ],
+   "Atunci apa n-ar conta.",
+   "🤔"
+  ],
+  [
+   "Cum arăți rezultatele colegilor cel mai clar?",
+   "cu un tabel, o diagramă și câteva desene",
+   [
+    "doar spunând „a mers” și atât",
+    "fără date",
+    "cu o poveste inventată despre un dragon și semințe"
+   ],
+   "Datele trebuie să se vadă.",
+   "📊"
+  ],
+  [
+   "Care e diferența dintre observație și presupunere?",
+   "observația e ce vezi, presupunerea e ce crezi dinainte",
+   [
+    "sunt același lucru",
+    "presupunerea e ce vezi",
+    "observația vine înainte de întrebare"
+   ],
+   "Observi în timpul experimentului.",
+   "👀"
+  ],
+  [
+   "Care e diferența dintre presupunere și concluzie?",
+   "presupunerea e la început, concluzia la final",
+   [
+    "concluzia e la început",
+    "sunt același lucru",
+    "presupunerea vine după experiment, iar concluzia înainte de el"
+   ],
+   "Concluzia răspunde la întrebare.",
+   "🔄"
+  ],
+  [
+   "Ana cercetează dacă plantele cresc mai bine cu muzică. Ce trebuie să schimbe?",
+   "doar muzica",
+   [
+    "muzica și apa",
+    "lumina și muzica",
+    "nimic"
+   ],
+   "Un singur lucru se schimbă.",
+   "🎵"
+  ],
+  [
+   "Ce ar trebui să facă Ana cu celelalte condiții în experimentul cu muzica?",
+   "să le păstreze la fel",
+   [
+    "să le schimbe pe toate",
+    "să nu ude plantele",
+    "să le pună în frigider"
+   ],
+   "Restul rămâne la fel.",
+   "⚖️"
+  ],
+  [
+   "De ce scriem în tabel și zilele, nu doar numerele?",
+   "ca să vedem cum se schimbă în timp",
+   [
+    "ca să fie mai lung tabelul",
+    "ca să arate frumos",
+    "ca să ghicim ce urmează fără să ne uităm"
+   ],
+   "Zilele arată evoluția.",
+   "📅"
+  ],
+  [
+   "Câte zile durează experimentul dacă începe luni și se termină duminica următoare?",
+   "7",
+   [
+    "5",
+    "6",
+    "14"
+   ],
+   "O săptămână are 7 zile.",
+   "📅"
+  ],
+  [
+   "În ziua 2 au încolțit 3 semințe, în ziua 4 de două ori mai multe. Câte în ziua 4?",
+   "6",
+   [
+    "5",
+    "3",
+    "9"
+   ],
+   "3 × 2 = 6.",
+   "🌱"
+  ],
+  [
+   "Ce ai face dacă paharul B s-ar uda din greșeală?",
+   "ai începe din nou experimentul",
+   [
+    "ai continua fără să spui nimic nimănui",
+    "ai arunca paharul A",
+    "ai schimba concluzia"
+   ],
+   "Altfel rezultatul nu mai e corect.",
+   "🔁"
+  ],
+  [
+   "Ce poți spune despre o concluzie trasă după o singură sămânță?",
+   "e puțin sigură",
+   [
+    "e foarte sigură",
+    "e perfectă",
+    "e mereu adevărată"
+   ],
+   "Mai multe semințe, rezultat mai sigur.",
+   "🫘"
+  ],
+  [
+   "Ce rol are lupa într-o investigație cu semințe?",
+   "ne ajută să observăm detaliile",
+   [
+    "face semințele să crească",
+    "udă semințele",
+    "numără singură semințele încolțite din pahare"
+   ],
+   "Lupa mărește imaginea.",
+   "🔍"
+  ],
+  [
+   "Ce faci dacă planul cere ca paharele să stea la lumină, iar tu le pui la întuneric?",
+   "nu mai urmezi planul dat",
+   [
+    "urmezi perfect planul",
+    "faci un experiment mai bun",
+    "nu contează"
+   ],
+   "Planul trebuie urmat pas cu pas.",
+   "❌"
+  ],
+  [
+   "Care e cel mai bun loc pentru ambele pahare în experimentul cu apa?",
+   "același loc cald și luminos",
+   [
+    "unul la cald, altul la frig",
+    "unul la lumină, altul la întuneric",
+    "în locuri diferite"
+   ],
+   "Doar apa trebuie să difere.",
+   "☀️"
+  ],
+  [
+   "Ce investigație ar avea o întrebare bună?",
+   "se usucă un prosop mai repede la soare?",
+   [
+    "ce prosop e mai frumos?",
+    "îmi place prosopul?",
+    "cine are cel mai mare și mai pufos prosop din clasă?"
+   ],
+   "Se poate cerceta prin observare.",
+   "🧺"
+  ],
+  [
+   "Ce faci cu tabelul după ce tragi concluzia?",
+   "îl prezinți împreună cu concluzia",
+   [
+    "îl arunci la coșul de hârtii",
+    "îl ascunzi",
+    "îl schimbi"
+   ],
+   "Tabelul susține concluzia.",
+   "📋"
+  ],
+  [
+   "Un tabel arată creșterea plantei: luni 2 cm, miercuri 4 cm, vineri 6 cm. Cât va avea, probabil, duminică?",
+   "8 cm",
+   [
+    "6 cm",
+    "10 cm",
+    "2 cm"
+   ],
+   "Crește cu 2 cm la fiecare 2 zile.",
+   "📏"
+  ],
+  [
+   "Din 10 semințe cu apă au încolțit 9, din 10 cu apă rece au încolțit 4. Câte în plus cu apă normală?",
+   "5",
+   [
+    "13",
+    "4",
+    "9"
+   ],
+   "9 - 4 = 5.",
+   "🔢"
+  ],
+  [
+   "Un grup de 4 copii pune câte 10 semințe fiecare. Câte semințe sunt în total?",
+   "40",
+   [
+    "14",
+    "10",
+    "44"
+   ],
+   "4 × 10 = 40.",
+   "🔢"
+  ],
+  [
+   "Ce întrebare cercetezi dacă pui o plantă udată cu apă și una udată cu apă sărată?",
+   "apa sărată dăunează plantei?",
+   [
+    "planta are nevoie de lumină?",
+    "planta are nevoie de căldură?",
+    "ce culoare are planta?"
+   ],
+   "Doar sarea din apă e diferită.",
+   "🧂"
+  ],
+  [
+   "Ce trebuie să aibă la fel cele două plante din experimentul cu apa sărată?",
+   "lumina, căldura și cantitatea de apă",
+   [
+    "sarea din apă, care trebuie să fie la fel",
+    "nimic",
+    "doar ghiveciul"
+   ],
+   "Doar sarea e diferită.",
+   "⚖️"
+  ],
+  [
+   "De ce nu e bine să tragi o concluzie după o singură zi de experiment?",
+   "semințele au nevoie de timp să încolțească",
+   [
+    "semințele încolțesc într-o oră",
+    "concluzia se scrie la început",
+    "nu e nevoie de experiment"
+   ],
+   "Observăm câteva zile.",
+   "📅"
+  ],
+  [
+   "De ce cercetătorii scriu și ce n-a mers bine?",
+   "ca alții să știe tot ce s-a întâmplat",
+   [
+    "ca să pară mai deștepți",
+    "ca să încurce colegii",
+    "ca să nu mai repete nimeni"
+   ],
+   "Rezultatele cinstite ajută pe toți.",
+   "📝"
+  ]
+ ]
+}

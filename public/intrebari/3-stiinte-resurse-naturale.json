@@ -1,0 +1,1719 @@
+{
+ "id": "3-stiinte-resurse-naturale",
+ "titlu": "Resursele naturale și folosirea lor responsabilă",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce sunt resursele naturale?",
+   "bogății luate din natură",
+   [
+    "jucării făcute în fabrică",
+    "lucruri cumpărate de la magazin",
+    "desene făcute de copii"
+   ],
+   "Resursele naturale sunt bogățiile pe care le luăm din natură.",
+   "🌍"
+  ],
+  [
+   "Care este o resursă naturală?",
+   "lemnul",
+   [
+    "caietul",
+    "telefonul",
+    "bicicleta"
+   ],
+   "Lemnul vine din păduri; caietul e făcut de om.",
+   "🪵"
+  ],
+  [
+   "Care este o resursă naturală?",
+   "apa",
+   [
+    "sticla de suc",
+    "jucăria",
+    "televizorul"
+   ],
+   "Apa este o resursă naturală.",
+   "💧"
+  ],
+  [
+   "Care este o resursă naturală?",
+   "sarea",
+   [
+    "ciocolata",
+    "pâinea feliată",
+    "bomboana"
+   ],
+   "Sarea se scoate din saline.",
+   "🧂"
+  ],
+  [
+   "Care este o resursă naturală?",
+   "cărbunele",
+   [
+    "scaunul",
+    "mingea de fotbal",
+    "penarul"
+   ],
+   "Cărbunele se scoate de sub pământ.",
+   "⛏️"
+  ],
+  [
+   "Din ce resursă naturală se face hârtia?",
+   "din lemn",
+   [
+    "din sare",
+    "din petrol",
+    "din cărbune"
+   ],
+   "Hârtia se face din lemn.",
+   "📄"
+  ],
+  [
+   "Din ce facem mobila?",
+   "din lemn",
+   [
+    "din sare",
+    "din gaze",
+    "din cărbune"
+   ],
+   "Lemnul din păduri e folosit la mobilă.",
+   "🪑"
+  ],
+  [
+   "Din ce se scoate sarea?",
+   "din saline",
+   [
+    "din păduri",
+    "din vânt",
+    "din copaci"
+   ],
+   "Sarea se scoate din saline.",
+   "🧂"
+  ],
+  [
+   "Unde sunt saline vechi în România?",
+   "la Praid și Slănic",
+   [
+    "la mare, pe plajă",
+    "în Delta Dunării",
+    "pe vârful munților"
+   ],
+   "Praid și Slănic au saline mari și vechi.",
+   "🧂"
+  ],
+  [
+   "Ce ard în aragazul din bucătărie?",
+   "gazele naturale",
+   [
+    "lemnele de foc",
+    "cărbunii aprinși",
+    "benzina"
+   ],
+   "Gazele naturale ard în aragaz.",
+   "🔥"
+  ],
+  [
+   "Ce se face din petrol?",
+   "benzina",
+   [
+    "hârtia",
+    "sarea",
+    "lemnul"
+   ],
+   "Din petrol se fac benzina și materialele plastice.",
+   "⛽"
+  ],
+  [
+   "Ce se mai face din petrol?",
+   "materialele plastice",
+   [
+    "hârtia de caiet",
+    "sarea de bucătărie",
+    "mobila din lemn de brad"
+   ],
+   "Plasticul se face din petrol.",
+   "🧴"
+  ],
+  [
+   "Ce fac panourile solare?",
+   "curent din lumină",
+   [
+    "apă din aer",
+    "sare din apa mării",
+    "lemn din frunze"
+   ],
+   "Panourile solare fac curent din lumina soarelui.",
+   "☀️"
+  ],
+  [
+   "Ce fac turbinele eoliene?",
+   "curent din vânt",
+   [
+    "apă din nori",
+    "lemn din copaci",
+    "sare din mare"
+   ],
+   "Turbinele eoliene fac curent din vânt.",
+   "🌬️"
+  ],
+  [
+   "Care resursă se poate termina?",
+   "petrolul",
+   [
+    "lumina soarelui",
+    "vântul",
+    "apa râurilor care curg"
+   ],
+   "Petrolul s-a format în milioane de ani și se poate termina.",
+   "🛢️"
+  ],
+  [
+   "Care resursă se reface?",
+   "vântul",
+   [
+    "cărbunele",
+    "petrolul",
+    "gazele naturale"
+   ],
+   "Vântul bate mereu.",
+   "🌬️"
+  ],
+  [
+   "Care resursă se reface?",
+   "lumina soarelui",
+   [
+    "cărbunele",
+    "petrolul",
+    "gazele naturale"
+   ],
+   "Soarele strălucește în fiecare zi.",
+   "☀️"
+  ],
+  [
+   "Ce facem ca să economisim apa?",
+   "închidem robinetul",
+   [
+    "lăsăm apa să curgă",
+    "spălăm mașina zilnic",
+    "umplem cada de trei ori"
+   ],
+   "Închidem robinetul când nu folosim apa.",
+   "🚰"
+  ],
+  [
+   "Cum economisim curentul?",
+   "stingem lumina",
+   [
+    "lăsăm becul aprins",
+    "deschidem frigiderul des",
+    "lăsăm televizorul pornit"
+   ],
+   "Stingem lumina când ieșim din cameră.",
+   "💡"
+  ],
+  [
+   "Ce înseamnă să reciclăm?",
+   "din vechi facem nou",
+   [
+    "aruncăm totul la gunoi",
+    "ardem tot",
+    "îngropăm tot"
+   ],
+   "Din lucrurile vechi se fac lucruri noi.",
+   "♻️"
+  ],
+  [
+   "Ce se face din hârtie veche?",
+   "hârtie nouă",
+   [
+    "sare",
+    "benzină pentru mașini",
+    "cărbune"
+   ],
+   "Hârtia reciclată devine hârtie nouă.",
+   "♻️"
+  ],
+  [
+   "Ce se face din sticle vechi?",
+   "sticle noi",
+   [
+    "lemne",
+    "sare de bucătărie",
+    "petrol"
+   ],
+   "Sticla reciclată devine sticlă nouă.",
+   "🍾"
+  ],
+  [
+   "Când închidem robinetul?",
+   "când ne spălăm pe dinți",
+   [
+    "când facem duș",
+    "când bem un pahar cu apă",
+    "când udăm florile"
+   ],
+   "Apa care curge degeaba se pierde.",
+   "🪥"
+  ],
+  [
+   "Când stingem lumina?",
+   "când ieșim din cameră",
+   [
+    "când citim seara în pat",
+    "când scriem tema",
+    "când mâncăm"
+   ],
+   "Lumina aprinsă în camera goală e risipă.",
+   "💡"
+  ],
+  [
+   "Ce trebuie să facem ca lemnul să se refacă?",
+   "să plantăm copaci",
+   [
+    "să tăiem mai mult",
+    "să ardem frunzele",
+    "să tăiem tot"
+   ],
+   "Pădurea se reface dacă plantăm copaci noi.",
+   "🌳"
+  ],
+  [
+   "Din ce se fac firele electrice?",
+   "din cupru",
+   [
+    "din sare",
+    "din lemn",
+    "din hârtie"
+   ],
+   "Firele electrice se fac din cupru, un metal.",
+   "🔌"
+  ],
+  [
+   "De unde scoatem metalele?",
+   "din roci",
+   [
+    "din frunze",
+    "din vânt",
+    "din lumină"
+   ],
+   "Metalele se scot din roci.",
+   "⛰️"
+  ],
+  [
+   "Care este un metal?",
+   "fierul",
+   [
+    "lemnul",
+    "sarea",
+    "cărbunele"
+   ],
+   "Fierul este un metal scos din roci.",
+   "🔩"
+  ],
+  [
+   "Aerul este o resursă naturală.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apa, aerul și solul sunt resurse.",
+   "💨"
+  ],
+  [
+   "Caietul este o resursă naturală.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Caietul e făcut de om, din lemn.",
+   "📓"
+  ],
+  [
+   "Soarele strălucește în fiecare zi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lumina soarelui e o resursă care se reface.",
+   "☀️"
+  ],
+  [
+   "Petrolul nu se termină niciodată.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Petrolul se poate termina.",
+   "🛢️"
+  ],
+  [
+   "De ce ardem cărbunele?",
+   "pentru căldură și curent",
+   [
+    "pentru a face sare",
+    "pentru a face apă",
+    "pentru a planta copaci"
+   ],
+   "Cărbunele ars dă căldură și curent electric.",
+   "🔥"
+  ],
+  [
+   "Unde s-au format cărbunele și petrolul?",
+   "sub pământ",
+   [
+    "în nori",
+    "în mare, la suprafață",
+    "în frunzele copacilor"
+   ],
+   "S-au format sub pământ în milioane de ani.",
+   "⛏️"
+  ],
+  [
+   "În cât timp s-au format cărbunele și petrolul?",
+   "milioane de ani",
+   [
+    "o singură zi",
+    "o lună",
+    "un an"
+   ],
+   "Cărbunele și petrolul se formează foarte încet.",
+   "⏳"
+  ],
+  [
+   "Cum folosim caietul ca să nu risipim?",
+   "până la ultima pagină",
+   [
+    "doar prima pagină",
+    "doar coperta",
+    "câte o pagină pe zi și-l aruncăm"
+   ],
+   "Folosim caietul până la capăt.",
+   "📓"
+  ],
+  [
+   "Ana scrie doar pe o față a foii. Ce o sfătuiești?",
+   "să scrie pe ambele fețe",
+   [
+    "să ia foi noi din topul de hârtie",
+    "să ardă foile",
+    "să rupă foaia"
+   ],
+   "Scriind pe ambele fețe, risipim mai puțină hârtie.",
+   "📄"
+  ],
+  [
+   "Unde aruncăm sticlele goale?",
+   "la containerul pentru sticlă",
+   [
+    "în râul de lângă sat",
+    "în pădure, sub frunze",
+    "pe stradă, lângă bordură"
+   ],
+   "Sticlele se reciclează.",
+   "🍾"
+  ],
+  [
+   "Unde aruncăm hârtia veche?",
+   "la containerul pentru hârtie",
+   [
+    "în râul de lângă sat",
+    "în foc, în sobă",
+    "pe iarbă, în parc"
+   ],
+   "Hârtia se reciclează.",
+   "📦"
+  ],
+  [
+   "Care este o resursă din pădure?",
+   "lemnul",
+   [
+    "sarea",
+    "petrolul",
+    "cărbunele"
+   ],
+   "Pădurile ne dau lemn.",
+   "🌲"
+  ],
+  [
+   "Care este o resursă de sub pământ?",
+   "petrolul",
+   [
+    "vântul",
+    "lumina",
+    "lemnul"
+   ],
+   "Petrolul se scoate de sub pământ.",
+   "🛢️"
+  ],
+  [
+   "Când reciclăm, luăm mai puțin din natură.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Refolosim materialele vechi.",
+   "♻️"
+  ],
+  [
+   "Ce dă energie unui panou solar?",
+   "soarele",
+   [
+    "vântul",
+    "apa",
+    "cărbunele"
+   ],
+   "Panoul solar folosește lumina soarelui.",
+   "☀️"
+  ],
+  [
+   "Ce învârte elicele unei turbine eoliene?",
+   "vântul",
+   [
+    "soarele",
+    "apa",
+    "petrolul"
+   ],
+   "Vântul învârte elicele.",
+   "🌬️"
+  ],
+  [
+   "Ce fel de resursă este vântul?",
+   "care se reface",
+   [
+    "care se termină",
+    "care e făcută de om",
+    "care se cumpără"
+   ],
+   "Vântul bate mereu.",
+   "🌬️"
+  ],
+  [
+   "Ce fel de resursă este cărbunele?",
+   "care se poate termina",
+   [
+    "care se reface singură",
+    "care crește din nou",
+    "care e făcută de om"
+   ],
+   "Cărbunele s-a format în milioane de ani.",
+   "⛏️"
+  ],
+  [
+   "Din ce se fac uneltele de fier?",
+   "din metal scos din roci",
+   [
+    "din lemn de pădure",
+    "din sare de salină",
+    "din petrol ars"
+   ],
+   "Fierul e un metal scos din roci.",
+   "🔨"
+  ],
+  [
+   "Cine trebuie să aibă grijă de resurse?",
+   "toți oamenii, și copiii",
+   [
+    "doar adulții",
+    "doar oamenii de știință",
+    "nimeni"
+   ],
+   "Și noi, copiii, avem grijă zi de zi.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Pentru cine păstrăm resursele?",
+   "și pentru cei de după noi",
+   [
+    "doar pentru noi, cei de azi",
+    "doar pentru azi",
+    "pentru nimeni"
+   ],
+   "Resursele trebuie să rămână și pentru alții.",
+   "👶"
+  ],
+  [
+   "Ce faci cu lumina în baie după ce ai ieșit?",
+   "o stingi",
+   [
+    "o lași aprinsă",
+    "o faci mai tare",
+    "aprinzi și alta"
+   ],
+   "Stingem lumina în camera goală.",
+   "💡"
+  ],
+  [
+   "Ce faci cu robinetul când te săpunești pe mâini?",
+   "îl închizi",
+   [
+    "îl lași deschis",
+    "îl dai mai tare",
+    "îl lași să picure"
+   ],
+   "Nu lăsăm apa să curgă degeaba.",
+   "🧼"
+  ],
+  [
+   "Lemnul crește la loc dacă plantăm copaci noi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pădurea se reface prin plantare.",
+   "🌱"
+  ],
+  [
+   "Ce resursă naturală folosim la gătit, ca să avem foc?",
+   "gazele naturale",
+   [
+    "sarea",
+    "nisipul de la mare",
+    "argila"
+   ],
+   "Gazele ard în aragaz.",
+   "🔥"
+  ],
+  [
+   "Ce resursă ne dă căldură iarna în multe case?",
+   "lemnul de foc",
+   [
+    "sarea grunjoasă",
+    "apa sărată",
+    "nisipul"
+   ],
+   "Lemnele se ard în sobă.",
+   "🪵"
+  ],
+  [
+   "Ce resursă folosește moara de apă?",
+   "apa care curge",
+   [
+    "sarea",
+    "cărbunele din mină",
+    "petrolul"
+   ],
+   "Râurile curg mereu, iar apa e o resursă care se reface.",
+   "💧"
+  ]
+ ],
+ "normal": [
+  [
+   "Care resursă se poate termina?",
+   "gazele naturale",
+   [
+    "vântul",
+    "lumina soarelui",
+    "apa râurilor"
+   ],
+   "Gazele s-au format sub pământ și se pot termina.",
+   "🔥"
+  ],
+  [
+   "Care resursă se poate termina?",
+   "cărbunele",
+   [
+    "vântul",
+    "soarele",
+    "lemnul plantat"
+   ],
+   "Cărbunele s-a format în milioane de ani.",
+   "⛏️"
+  ],
+  [
+   "Care grupă conține doar resurse care se refac?",
+   "soarele, vântul, apa",
+   [
+    "petrolul, vântul, apa",
+    "cărbunele, gazele, soarele",
+    "petrolul, cărbunele, gazele"
+   ],
+   "Soarele, vântul și apa nu se termină.",
+   "♻️"
+  ],
+  [
+   "Care grupă conține doar resurse care se pot termina?",
+   "cărbunele, petrolul, gazele",
+   [
+    "soarele, vântul, apa",
+    "cărbunele, vântul, lemnul",
+    "petrolul, soarele, gazele"
+   ],
+   "Ele s-au format sub pământ în milioane de ani.",
+   "⛏️"
+  ],
+  [
+   "Care obiect NU este resursă naturală?",
+   "scaunul",
+   [
+    "lemnul",
+    "apa de izvor",
+    "sarea"
+   ],
+   "Scaunul e făcut de om, din lemn.",
+   "🪑"
+  ],
+  [
+   "Care obiect NU este resursă naturală?",
+   "sticla de suc",
+   [
+    "petrolul",
+    "cărbunele din mină",
+    "aerul"
+   ],
+   "Sticla e făcută de om.",
+   "🍾"
+  ],
+  [
+   "De ce reciclarea hârtiei salvează copaci?",
+   "hârtia se face din lemn",
+   [
+    "hârtia se face din sare",
+    "copacii se fac din hârtie",
+    "hârtia arde mai bine"
+   ],
+   "Hârtia reciclată înlocuiește lemn nou.",
+   "🌳"
+  ],
+  [
+   "De ce trebuie să plantăm copaci după ce tăiem o pădure?",
+   "ca pădurea să se refacă",
+   [
+    "ca să avem mai puțin lemn",
+    "ca să facem petrol",
+    "ca să scoatem sare"
+   ],
+   "Lemnul se reface doar dacă plantăm copaci noi.",
+   "🌱"
+  ],
+  [
+   "De ce folosesc oamenii tot mai mult panouri solare?",
+   "soarele nu se termină",
+   [
+    "soarele e mai aproape",
+    "panourile fac sare",
+    "panourile ard cărbune"
+   ],
+   "Lumina soarelui e o resursă care se reface.",
+   "☀️"
+  ],
+  [
+   "De ce trebuie folosit petrolul cu grijă?",
+   "se poate termina",
+   [
+    "se reface în fiecare zi",
+    "crește ca un copac",
+    "cade din nori"
+   ],
+   "Petrolul se formează în milioane de ani.",
+   "🛢️"
+  ],
+  [
+   "Ce resursă naturală stă la baza unui caiet?",
+   "lemnul",
+   [
+    "petrolul",
+    "sarea",
+    "fierul"
+   ],
+   "Foile caietului sunt din hârtie, făcută din lemn.",
+   "📓"
+  ],
+  [
+   "Ce resursă naturală stă la baza unei sticle de plastic?",
+   "petrolul",
+   [
+    "lemnul",
+    "sarea",
+    "cuprul"
+   ],
+   "Plasticul se face din petrol.",
+   "🧴"
+  ],
+  [
+   "Ce resursă naturală stă la baza unui cui?",
+   "fierul",
+   [
+    "lemnul",
+    "sarea",
+    "petrolul"
+   ],
+   "Cuiele se fac din fier.",
+   "🔩"
+  ],
+  [
+   "Ce resursă naturală stă la baza unui fir electric?",
+   "cuprul",
+   [
+    "lemnul",
+    "sarea",
+    "cărbunele"
+   ],
+   "Firele electrice au cupru.",
+   "🔌"
+  ],
+  [
+   "Ce resursă naturală stă la baza unei mese de lemn?",
+   "lemnul",
+   [
+    "petrolul",
+    "fierul",
+    "sarea"
+   ],
+   "Masa e făcută din lemn.",
+   "🪵"
+  ],
+  [
+   "Ce face mașina cu benzina?",
+   "o arde ca să meargă",
+   [
+    "o bea ca apa",
+    "o pune pe roți",
+    "o transformă în sare"
+   ],
+   "Benzina, din petrol, arde în motor.",
+   "🚗"
+  ],
+  [
+   "Completează: Resursele naturale sunt ___ pe care le luăm din natură.",
+   "bogățiile",
+   [
+    "jucăriile",
+    "temele",
+    "pozele"
+   ],
+   "Ele sunt bogățiile naturii.",
+   "🌍"
+  ],
+  [
+   "Completează: Sarea se scoate din ___.",
+   "saline",
+   [
+    "păduri",
+    "nori",
+    "râuri"
+   ],
+   "La Praid și Slănic sunt saline.",
+   "🧂"
+  ],
+  [
+   "Completează: Panourile ___ fac curent din lumină.",
+   "solare",
+   [
+    "eoliene",
+    "de lemn",
+    "de sare"
+   ],
+   "Panoul solar folosește soarele.",
+   "☀️"
+  ],
+  [
+   "Completează: Turbinele ___ fac curent din vânt.",
+   "eoliene",
+   [
+    "solare",
+    "de apă",
+    "de cărbune"
+   ],
+   "Eolian înseamnă de la vânt.",
+   "🌬️"
+  ],
+  [
+   "Completează: Din hârtie veche, prin ___, se face hârtie nouă.",
+   "reciclare",
+   [
+    "ardere",
+    "îngropare",
+    "tăiere"
+   ],
+   "Reciclarea face lucruri noi din cele vechi.",
+   "♻️"
+  ],
+  [
+   "Care faptă risipește apa?",
+   "robinet deschis la spălatul pe dinți",
+   [
+    "un duș scurt",
+    "robinetul închis la săpunit",
+    "o cană de apă la spălatul pe dinți"
+   ],
+   "Apa curge degeaba.",
+   "🚰"
+  ],
+  [
+   "Care faptă risipește curentul?",
+   "lumina aprinsă în camera goală",
+   [
+    "becul stins ziua",
+    "televizorul oprit",
+    "încărcătorul scos din priză"
+   ],
+   "Lumina aprinsă fără rost e risipă.",
+   "💡"
+  ],
+  [
+   "Care faptă risipește hârtia?",
+   "scrisul pe o singură față",
+   [
+    "scrisul pe ambele fețe",
+    "caietul folosit până la capăt",
+    "hârtia reciclată"
+   ],
+   "Foaia are două fețe.",
+   "📄"
+  ],
+  [
+   "Care faptă ajută natura?",
+   "sortarea gunoiului",
+   [
+    "aruncarea sticlelor în râu",
+    "tăierea copacilor tineri",
+    "lumina aprinsă toată noaptea"
+   ],
+   "Gunoiul sortat se poate recicla.",
+   "♻️"
+  ],
+  [
+   "Care este o resursă din saline?",
+   "sarea",
+   [
+    "petrolul",
+    "lemnul",
+    "cuprul"
+   ],
+   "Salinele ne dau sare.",
+   "🧂"
+  ],
+  [
+   "De ce spunem că lemnul e resursă care se reface doar dacă plantăm copaci?",
+   "copacii cresc din nou",
+   [
+    "lemnul cade din cer",
+    "lemnul se face din sare",
+    "lemnul nu se termină niciodată"
+   ],
+   "Pădurile cresc la loc doar cu copaci noi.",
+   "🌳"
+  ],
+  [
+   "Ce se întâmplă dacă tăiem păduri fără să plantăm altele?",
+   "dispar pădurile",
+   [
+    "apar mai mulți copaci",
+    "crește mai mult lemn",
+    "se face petrol"
+   ],
+   "Fără copaci noi, pădurea nu se reface.",
+   "🪓"
+  ],
+  [
+   "Ce se întâmplă cu lucrurile pe care le reciclăm?",
+   "devin lucruri noi",
+   [
+    "dispar de tot din lume",
+    "devin petrol",
+    "se fac pomi"
+   ],
+   "Reciclarea face lucruri noi din cele vechi.",
+   "♻️"
+  ],
+  [
+   "Ce înseamnă să refolosim?",
+   "să folosim iar un lucru",
+   [
+    "să-l aruncăm imediat",
+    "să-l ardem",
+    "să cumpărăm altul nou"
+   ],
+   "De exemplu, un borcan gol devine suport de creioane.",
+   "🫙"
+  ],
+  [
+   "Care este un exemplu de refolosire?",
+   "borcanul gol devine suport de creioane",
+   [
+    "aruncăm borcanul în râul din sat",
+    "spargem borcanul",
+    "cumpărăm alt borcan"
+   ],
+   "Refolosim lucrurile vechi.",
+   "🫙"
+  ],
+  [
+   "Care este o resursă folosită la încălzirea caselor?",
+   "gazele naturale",
+   [
+    "sarea",
+    "cuprul",
+    "nisipul de la mare"
+   ],
+   "Gazele ard și dau căldură.",
+   "🏠"
+  ],
+  [
+   "Lumina soarelui se poate termina mâine.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Soarele strălucește în fiecare zi.",
+   "☀️"
+  ],
+  [
+   "Gazele naturale s-au format în milioane de ani.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ele se pot termina.",
+   "⏳"
+  ],
+  [
+   "Plasticul se face din lemn.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Plasticul se face din petrol.",
+   "🧴"
+  ],
+  [
+   "Fierul și cuprul sunt metale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ele se scot din roci.",
+   "🔩"
+  ],
+  [
+   "Cum facem curent fără să ardem cărbune?",
+   "cu panouri solare",
+   [
+    "cu mai multe becuri",
+    "cu lumânări",
+    "cu sare"
+   ],
+   "Soarele și vântul fac curent curat.",
+   "☀️"
+  ],
+  [
+   "Ce resursă e folosită și de moară, și de hidrocentrală?",
+   "apa care curge",
+   [
+    "sarea",
+    "petrolul",
+    "cărbunele din mină"
+   ],
+   "Apa curgătoare învârte roți și turbine.",
+   "💧"
+  ],
+  [
+   "Care resursă e potrivită pentru curent într-un loc cu mult vânt?",
+   "turbinele eoliene",
+   [
+    "panourile pentru ploaie",
+    "soba cu lemne",
+    "salina"
+   ],
+   "Vântul puternic învârte turbinele.",
+   "🌬️"
+  ],
+  [
+   "Care resursă e potrivită pentru curent într-un loc cu mult soare?",
+   "panourile solare",
+   [
+    "turbinele de sare",
+    "mina de cărbune",
+    "moara de vânt stricată"
+   ],
+   "Soarele dă lumină pentru panouri.",
+   "☀️"
+  ],
+  [
+   "Ce lucru e făcut din petrol?",
+   "punga de plastic",
+   [
+    "coala de hârtie",
+    "masa de lemn",
+    "sarea de bucătărie"
+   ],
+   "Plasticul vine din petrol.",
+   "🛍️"
+  ],
+  [
+   "Ce lucru e făcut din lemn?",
+   "creionul",
+   [
+    "punga de plastic",
+    "cuiul de fier",
+    "sticla de geam"
+   ],
+   "Creionul are lemn în jurul minei.",
+   "✏️"
+  ],
+  [
+   "Ce lucru e făcut din metal?",
+   "lingura",
+   [
+    "caietul",
+    "creionul de lemn",
+    "punga"
+   ],
+   "Lingurile se fac din metal.",
+   "🥄"
+  ],
+  [
+   "Ce s-a schimbat în casa unui copil care închide robinetul la spălatul pe dinți?",
+   "se consumă mai puțină apă",
+   [
+    "se consumă mai multă apă",
+    "nu mai e apă deloc",
+    "apa devine sărată"
+   ],
+   "Economisim apă.",
+   "🚰"
+  ],
+  [
+   "Care este cea mai bună alegere pentru un caiet cu pagini libere la final?",
+   "îl folosești ca ciornă",
+   [
+    "îl arunci la gunoi",
+    "îl arzi în sobă iarna",
+    "îl rupi bucăți"
+   ],
+   "Folosim caietul până la ultima pagină.",
+   "📓"
+  ],
+  [
+   "Care obicei e bun pentru resurse?",
+   "sting lumina la plecare",
+   [
+    "las calculatorul pornit",
+    "deschid frigiderul des",
+    "las apa să curgă"
+   ],
+   "Mici obiceiuri economisesc resurse.",
+   "💡"
+  ],
+  [
+   "Care obicei NU e bun pentru resurse?",
+   "arunc hârtia la gunoi menajer",
+   [
+    "duc hârtia la reciclare",
+    "folosesc ambele fețe",
+    "refolosesc cutiile"
+   ],
+   "Hârtia trebuie reciclată.",
+   "🗑️"
+  ],
+  [
+   "Ce resursă se scoate din mină?",
+   "cărbunele",
+   [
+    "lumina",
+    "vântul",
+    "ploaia"
+   ],
+   "Cărbunele se scoate din mine.",
+   "⛏️"
+  ],
+  [
+   "Ce resursă se scoate prin sonde?",
+   "petrolul",
+   [
+    "vântul",
+    "lumina",
+    "lemnul"
+   ],
+   "Petrolul se scoate de sub pământ.",
+   "🛢️"
+  ],
+  [
+   "De unde vine lumina din clasă, de fapt?",
+   "din curent făcut cu resurse",
+   [
+    "din caietele de pe bănci",
+    "din bancă",
+    "din ghiozdan"
+   ],
+   "Curentul e făcut din resurse naturale.",
+   "💡"
+  ]
+ ],
+ "greu": [
+  [
+   "Ion spune: „Caietul meu este o resursă naturală.” Are dreptate?",
+   "nu, e făcut din lemn",
+   [
+    "da, vine din pădure",
+    "da, e făcut de natură",
+    "nu, e făcut din petrol"
+   ],
+   "Caietul e făcut de om, din lemn.",
+   "📓"
+  ],
+  [
+   "Maria spune: „Petrolul nu se termină, că se scoate mereu.” Are dreptate?",
+   "nu, se poate termina",
+   [
+    "da, crește la loc",
+    "da, cade din nori",
+    "nu, se face din sare"
+   ],
+   "Petrolul s-a format în milioane de ani.",
+   "🛢️"
+  ],
+  [
+   "De ce se spune că cărbunele „nu se reface”?",
+   "se formează în milioane de ani",
+   [
+    "se topește repede la soare",
+    "se transformă în sare",
+    "se face din lemn într-o zi"
+   ],
+   "Durează prea mult ca să se refacă.",
+   "⏳"
+  ],
+  [
+   "Care este diferența dintre lemn și cărbune ca resurse?",
+   "lemnul se reface dacă plantăm",
+   [
+    "cărbunele crește în pădure",
+    "lemnul nu se reface niciodată",
+    "cărbunele se reface zilnic"
+   ],
+   "Lemnul crește din nou, cărbunele nu.",
+   "🌳"
+  ],
+  [
+   "De ce e mai bine curentul de la panouri solare decât cel din cărbune?",
+   "soarele nu se termină",
+   [
+    "soarele e mai fierbinte",
+    "cărbunele e mai ușor",
+    "panourile ard cărbune"
+   ],
+   "Panoul folosește o resursă care se reface.",
+   "☀️"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "sarea e o resursă naturală",
+   [
+    "sarea se face din lemn",
+    "sarea vine din petrol",
+    "sarea crește în pădure"
+   ],
+   "Sarea se scoate din saline.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "vântul se poate termina",
+   [
+    "soarele se reface",
+    "lemnul crește la loc",
+    "petrolul se termină"
+   ],
+   "Vântul bate mereu.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "hârtia se face din petrol",
+   [
+    "plasticul se face din petrol",
+    "benzina vine din petrol",
+    "hârtia vine din lemn"
+   ],
+   "Hârtia se face din lemn.",
+   "❌"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "reciclarea economisește resurse",
+   [
+    "reciclarea risipește resurse",
+    "reciclarea taie păduri",
+    "reciclarea face petrol"
+   ],
+   "Luăm mai puțin din natură.",
+   "✅"
+  ],
+  [
+   "Care pereche este corectă?",
+   "lemn – mobilă",
+   [
+    "sare – benzină",
+    "cupru – hârtie",
+    "petrol – mobilă"
+   ],
+   "Mobila se face din lemn.",
+   "✅"
+  ],
+  [
+   "Care pereche este corectă?",
+   "cupru – fire electrice",
+   [
+    "lemn – benzină pentru mașini",
+    "sare – plastic",
+    "petrol – hârtie"
+   ],
+   "Firele electrice au cupru.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "lemn – benzină",
+   [
+    "petrol – benzină",
+    "lemn – hârtie",
+    "fier – unelte"
+   ],
+   "Benzina vine din petrol.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "sare – fire electrice",
+   [
+    "cupru – fire electrice",
+    "sare – saline",
+    "gaze – aragaz"
+   ],
+   "Firele electrice se fac din cupru.",
+   "❌"
+  ],
+  [
+   "Clasa a strâns 30 de kilograme de hârtie pentru reciclare, apoi încă 20. Câte kilograme au strâns?",
+   "50",
+   [
+    "40",
+    "60",
+    "10"
+   ],
+   "30 + 20 = 50.",
+   "♻️"
+  ],
+  [
+   "O familie folosește 10 litri de apă la fiecare spălat de dinți cu robinetul deschis și 1 litru cu cana. Câți litri economisește?",
+   "9",
+   [
+    "10",
+    "11",
+    "8"
+   ],
+   "10 - 1 = 9 litri.",
+   "🚰"
+  ],
+  [
+   "Un copil stinge 3 becuri inutile în fiecare seară. Câte stinge în 7 seri?",
+   "21",
+   [
+    "10",
+    "14",
+    "24"
+   ],
+   "3 × 7 = 21.",
+   "💡"
+  ],
+  [
+   "Școala a plantat 4 rânduri a câte 6 copaci. Câți copaci au plantat?",
+   "24",
+   [
+    "10",
+    "20",
+    "30"
+   ],
+   "4 × 6 = 24.",
+   "🌳"
+  ],
+  [
+   "Un caiet are 48 de pagini. Ana a scris doar pe 24, câte una pe fiecare foaie. Câte pagini a lăsat goale?",
+   "24",
+   [
+    "12",
+    "48",
+    "0"
+   ],
+   "48 - 24 = 24 pagini goale.",
+   "📓"
+  ],
+  [
+   "Ce resursă se folosește pentru un tren electric pus în mișcare de curent din vânt?",
+   "vântul",
+   [
+    "petrolul",
+    "cărbunele",
+    "sarea"
+   ],
+   "Curentul vine de la turbinele eoliene.",
+   "🚆"
+  ],
+  [
+   "Ce schimbare ajută cel mai mult pădurile țării?",
+   "plantarea de copaci noi",
+   [
+    "tăierea mai multor copaci",
+    "arderea frunzelor",
+    "folosirea a mai multă hârtie"
+   ],
+   "Pădurea se reface prin plantare.",
+   "🌱"
+  ],
+  [
+   "De ce e greșit să arzi hârtia veche în loc s-o reciclezi?",
+   "se pierde un material bun",
+   [
+    "hârtia devine petrol",
+    "fumul face copaci",
+    "arderea salvează pădurea"
+   ],
+   "Hârtia reciclată devine hârtie nouă.",
+   "🔥"
+  ],
+  [
+   "Ce grupă de lucruri conține numai resurse naturale?",
+   "apă, sare, cărbune",
+   [
+    "apă, caiet, cărbune",
+    "sare, telefon, lemn",
+    "cărbune, minge, apă"
+   ],
+   "Caietul, telefonul și mingea sunt făcute de om.",
+   "🌍"
+  ],
+  [
+   "Ce grupă conține numai lucruri făcute din petrol?",
+   "benzină, pungă de plastic",
+   [
+    "hârtie, sare",
+    "lemn, cupru, fier",
+    "sare de mare, fier"
+   ],
+   "Benzina și plasticul vin din petrol.",
+   "🛢️"
+  ],
+  [
+   "Ce resursă ar fi cea mai potrivită pentru o casă izolată pe un deal cu mult vânt?",
+   "o turbină eoliană",
+   [
+    "o mină de cărbune",
+    "o salină",
+    "o sondă de petrol"
+   ],
+   "Vântul puternic face curent prin turbină.",
+   "🏡"
+  ],
+  [
+   "Dacă oamenii ar folosi tot petrolul acum, ce ar rămâne copiilor de peste 100 de ani?",
+   "aproape nimic",
+   [
+    "mai mult petrol",
+    "petrol nou crescut",
+    "petrol din vânt"
+   ],
+   "Petrolul nu se reface la timp.",
+   "⏳"
+  ],
+  [
+   "Ce faci ca să folosești mai puțin plastic?",
+   "iei sacoșa de pânză la magazin",
+   [
+    "iei o pungă nouă de fiecare dată",
+    "arunci sticlele în râu",
+    "arzi pungile vechi"
+   ],
+   "Sacoșa refolosită înlocuiește pungile de plastic.",
+   "🛍️"
+  ],
+  [
+   "De ce reciclarea sticlelor ajută natura?",
+   "se fac sticle noi din cele vechi",
+   [
+    "sticlele devin copaci tineri",
+    "sticlele dispar în aer",
+    "se face benzină din ele"
+   ],
+   "Luăm mai puțin din natură.",
+   "🍾"
+  ],
+  [
+   "Care obicei economisește și apa, și curentul?",
+   "un duș scurt cu apă caldă",
+   [
+    "o baie lungă în fiecare zi",
+    "robinetul lăsat să curgă",
+    "boilerul mereu pornit"
+   ],
+   "Mai puțină apă caldă înseamnă și mai puțin curent.",
+   "🚿"
+  ],
+  [
+   "Unde e risipă: un bec aprins ziua lângă fereastră sau unul stins?",
+   "becul aprins ziua",
+   [
+    "becul stins",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Ziua avem lumina soarelui.",
+   "💡"
+  ],
+  [
+   "Ce resursă naturală folosesc atât hârtia, cât și mobila?",
+   "lemnul",
+   [
+    "petrolul",
+    "sarea",
+    "cărbunele"
+   ],
+   "Amândouă se fac din lemn.",
+   "🪵"
+  ],
+  [
+   "Ce resursă naturală folosesc atât benzina, cât și plasticul?",
+   "petrolul",
+   [
+    "lemnul",
+    "sarea",
+    "cuprul pentru fire"
+   ],
+   "Amândouă se fac din petrol.",
+   "🛢️"
+  ],
+  [
+   "Care este o resursă naturală care NU se ia de sub pământ?",
+   "lumina soarelui",
+   [
+    "cărbunele",
+    "petrolul",
+    "gazele naturale"
+   ],
+   "Lumina vine de la Soare.",
+   "☀️"
+  ],
+  [
+   "Ce resursă se scoate de sub pământ și se reface foarte greu?",
+   "cărbunele",
+   [
+    "lemnul plantat",
+    "vântul",
+    "lumina"
+   ],
+   "S-a format în milioane de ani.",
+   "⛏️"
+  ],
+  [
+   "De ce un oraș care folosește doar cărbune pentru curent are o problemă pe viitor?",
+   "cărbunele se poate termina",
+   [
+    "cărbunele crește prea repede",
+    "vântul se termină",
+    "soarele se stinge"
+   ],
+   "Cărbunele nu se reface.",
+   "🏭"
+  ],
+  [
+   "Care plan de clasă ajută cel mai bine resursele?",
+   "colectăm hârtie și plantăm copaci",
+   [
+    "aruncăm caietele la final de an",
+    "lăsăm luminile aprinse",
+    "folosim foi noi pentru fiecare joc"
+   ],
+   "Reciclarea și plantarea ajută natura.",
+   "🌳"
+  ],
+  [
+   "În loc să arunci cutia de pantofi, cum o refolosești?",
+   "o faci cutie pentru jucării",
+   [
+    "o arzi în curte",
+    "o arunci în pârâu",
+    "o rupi în bucăți mici"
+   ],
+   "Refolosirea înseamnă un rol nou pentru obiect.",
+   "📦"
+  ],
+  [
+   "Care resursă din lecție se folosește și pentru gătit, și pentru încălzit?",
+   "gazele naturale",
+   [
+    "sarea",
+    "cuprul",
+    "hârtia veche"
+   ],
+   "Gazele ard în aragaz și în centrală.",
+   "🔥"
+  ],
+  [
+   "Un copil spune: „Vântul e o resursă care se termină.” Ce îi răspunzi?",
+   "vântul bate mereu",
+   [
+    "are dreptate",
+    "vântul se face din petrol",
+    "vântul e făcut de om"
+   ],
+   "Vântul e o resursă care se reface.",
+   "🌬️"
+  ],
+  [
+   "Ce ar fi trebuit să facă un sat care a tăiat toată pădurea?",
+   "să planteze copaci noi",
+   [
+    "să taie și alte păduri",
+    "să ardă frunzele",
+    "să facă o salină"
+   ],
+   "Pădurea se reface doar dacă plantăm.",
+   "🌱"
+  ],
+  [
+   "Ce lucru din casă NU se face dintr-o resursă care se termină?",
+   "masa din lemn de pin plantat",
+   [
+    "punga de plastic de la magazin",
+    "benzina mașinii",
+    "gazul din aragaz"
+   ],
+   "Lemnul se reface dacă plantăm.",
+   "🪵"
+  ],
+  [
+   "O clasă a reciclat 12 sticle luni și 18 marți. Câte sticle au reciclat?",
+   "30",
+   [
+    "20",
+    "28",
+    "32"
+   ],
+   "12 + 18 = 30.",
+   "🍾"
+  ],
+  [
+   "Din 50 de foi, Mihai a folosit ambele fețe la 20 de foi. Câte pagini a scris pe ele?",
+   "40",
+   [
+    "20",
+    "30",
+    "50"
+   ],
+   "20 × 2 = 40 pagini.",
+   "📄"
+  ],
+  [
+   "O familie a montat 6 panouri solare pe acoperiș și încă 3 în curte. Câte panouri au?",
+   "9",
+   [
+    "6",
+    "3",
+    "18"
+   ],
+   "6 + 3 = 9.",
+   "☀️"
+  ],
+  [
+   "Pentru fiecare copac tăiat, pădurarii plantează 2. Dacă taie 5, câți plantează?",
+   "10",
+   [
+    "5",
+    "7",
+    "3"
+   ],
+   "5 × 2 = 10.",
+   "🌲"
+  ],
+  [
+   "Care e motivul pentru care România are saline vechi?",
+   "sub pământ sunt straturi de sare",
+   [
+    "sarea crește în pădure",
+    "sarea cade din cer cu ploaia",
+    "sarea vine din petrol"
+   ],
+   "Sarea se scoate din adâncul pământului.",
+   "🧂"
+  ],
+  [
+   "Care resursă e un metal folosit la unelte?",
+   "fierul",
+   [
+    "sarea",
+    "lemnul",
+    "petrolul"
+   ],
+   "Uneltele se fac din fier.",
+   "🔨"
+  ],
+  [
+   "Ce înseamnă „folosire responsabilă” a resurselor?",
+   "luăm doar cât ne trebuie",
+   [
+    "luăm cât mai mult",
+    "nu ne pasă de risipă",
+    "aruncăm ce nu ne place"
+   ],
+   "Folosim cu grijă, ca să rămână și altora.",
+   "💚"
+  ],
+  [
+   "De ce e mai bine să repari o jucărie decât să cumperi alta?",
+   "se folosesc mai puține resurse",
+   [
+    "jucăria nouă e mai grea",
+    "resursele cresc la loc mereu",
+    "nu contează deloc"
+   ],
+   "Fiecare lucru nou cere resurse din natură.",
+   "🧸"
+  ],
+  [
+   "Care dintre acestea este o resursă folosită pentru a face sticla?",
+   "nisipul",
+   [
+    "sarea",
+    "cuprul",
+    "cărbunele"
+   ],
+   "Sticla se face din nisip topit.",
+   "🏖️"
+  ],
+  [
+   "Cum ajută stingerea luminii resursele naturale?",
+   "se ard mai puțin cărbune și gaze",
+   [
+    "crește mult mai mult lemn în pădure",
+    "se face mai multă sare",
+    "bate mai mult vânt"
+   ],
+   "Mai puțin curent înseamnă mai puține resurse arse.",
+   "💡"
+  ],
+  [
+   "Care este cel mai bun loc pentru un ziar citit?",
+   "containerul de hârtie",
+   [
+    "sobă în fiecare zi",
+    "râul din sat",
+    "pădurea"
+   ],
+   "Ziarul vechi se reciclează.",
+   "📰"
+  ],
+  [
+   "Care este resursa care face posibil curentul de la hidrocentrală?",
+   "apa",
+   [
+    "petrolul",
+    "sarea",
+    "cărbunele"
+   ],
+   "Apa învârte turbinele.",
+   "💧"
+  ]
+ ]
+}

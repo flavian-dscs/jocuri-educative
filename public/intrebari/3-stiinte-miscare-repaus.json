@@ -1,0 +1,1720 @@
+{
+ "id": "3-stiinte-miscare-repaus",
+ "titlu": "Mișcare și repaus: distanță, durată, rapiditate",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Cum se numește corpul față de care comparăm mișcarea?",
+   "reper",
+   [
+    "durată măsurată",
+    "distanță",
+    "viteză"
+   ],
+   "Reperul e corpul ales pentru comparație.",
+   "📍"
+  ],
+  [
+   "Când spunem că un corp este în mișcare?",
+   "își schimbă locul față de reper",
+   [
+    "își schimbă culoarea față de reper",
+    "stă mereu pe loc",
+    "e foarte mare"
+   ],
+   "Mișcare = schimbarea locului față de reper.",
+   "🚂"
+  ],
+  [
+   "Când spunem că un corp este în repaus?",
+   "nu își schimbă locul față de reper",
+   [
+    "își schimbă locul tot timpul față de reper",
+    "merge foarte repede",
+    "zboară"
+   ],
+   "Repaus = rămâne în același loc față de reper.",
+   "🪑"
+  ],
+  [
+   "Stai în autobuz. Față de șofer ești:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Mergeți împreună, locul tău față de el nu se schimbă.",
+   "🚌"
+  ],
+  [
+   "Stai în autobuz. Față de o casă de pe stradă ești:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Față de casă, locul tău se schimbă.",
+   "🏠"
+  ],
+  [
+   "Copacul de lângă drum, față de pământ, este:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Copacul nu își schimbă locul.",
+   "🌳"
+  ],
+  [
+   "Pasagerul din avionul care zboară, față de aeroport, este:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Avionul se depărtează de aeroport.",
+   "✈️"
+  ],
+  [
+   "Cum se numește lungimea drumului parcurs?",
+   "distanța",
+   [
+    "durata călătoriei",
+    "reperul",
+    "repausul"
+   ],
+   "Distanța se măsoară în metri sau kilometri.",
+   "📏"
+  ],
+  [
+   "Cum se numește timpul cât ține o mișcare?",
+   "durata",
+   [
+    "distanța parcursă",
+    "reperul",
+    "viteza"
+   ],
+   "Durata se măsoară cu ceasul.",
+   "⏱️"
+  ],
+  [
+   "În ce măsurăm distanța?",
+   "în metri sau kilometri",
+   [
+    "în ore și minute",
+    "în grade Celsius",
+    "în litri și mililitri"
+   ],
+   "Distanța e o lungime.",
+   "📏"
+  ],
+  [
+   "În ce măsurăm durata?",
+   "în ore, minute, secunde",
+   [
+    "în metri și kilometri",
+    "în kilograme",
+    "în litri"
+   ],
+   "Durata e un timp.",
+   "⏰"
+  ],
+  [
+   "Cu ce măsurăm durata unei curse?",
+   "cu cronometrul",
+   [
+    "cu rigla lungă de la tablă",
+    "cu balanța",
+    "cu termometrul"
+   ],
+   "Cronometrul măsoară timpul.",
+   "⏱️"
+  ],
+  [
+   "Cu ce măsurăm distanța de la bancă la tablă?",
+   "cu ruleta",
+   [
+    "cu cronometrul de la sport",
+    "cu termometrul",
+    "cu balanța"
+   ],
+   "Ruleta măsoară lungimi.",
+   "📏"
+  ],
+  [
+   "Câți metri are un kilometru?",
+   "1000",
+   [
+    "100",
+    "10",
+    "10 000"
+   ],
+   "1 km = 1000 m.",
+   "📏"
+  ],
+  [
+   "Câte secunde are un minut?",
+   "60",
+   [
+    "100",
+    "10",
+    "30"
+   ],
+   "1 minut = 60 de secunde.",
+   "⏱️"
+  ],
+  [
+   "Câte minute are o oră?",
+   "60",
+   [
+    "100",
+    "24",
+    "30"
+   ],
+   "1 oră = 60 de minute.",
+   "⏰"
+  ],
+  [
+   "Ana aleargă 50 m în 10 secunde, Radu în 12 secunde. Cine e mai rapid?",
+   "Ana",
+   [
+    "Radu",
+    "sunt la fel de rapizi",
+    "nu se poate ști"
+   ],
+   "Aceeași distanță, mai puțin timp: Ana.",
+   "🏃‍♀️"
+  ],
+  [
+   "Melcul face 1 m în 20 de minute, furnica 1 m într-un minut. Cine e mai rapid?",
+   "furnica",
+   [
+    "melcul",
+    "sunt la fel de rapizi",
+    "nu se poate ști"
+   ],
+   "Furnica are nevoie de mai puțin timp.",
+   "🐜"
+  ],
+  [
+   "Într-o oră, biciclistul face 15 km, pietonul 5 km. Cine e mai rapid?",
+   "biciclistul",
+   [
+    "pietonul",
+    "sunt la fel de rapizi",
+    "nu se poate ști"
+   ],
+   "Mai mult drum în același timp.",
+   "🚲"
+  ],
+  [
+   "Se mișcă acul orelor de la ceas?",
+   "da, dar foarte încet",
+   [
+    "nu, stă mereu pe loc",
+    "se mișcă foarte repede",
+    "doar noaptea"
+   ],
+   "După o oră ajunge în alt loc.",
+   "🕐"
+  ],
+  [
+   "Ce corp este mai rapid?",
+   "cel care face același drum în mai puțin timp",
+   [
+    "cel care face același drum în mult mai mult timp",
+    "cel mai mare",
+    "cel mai greu"
+   ],
+   "Mai puțin timp pentru același drum.",
+   "⚡"
+  ],
+  [
+   "Un copil stă pe bancă în parc. Față de bancă este:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Nu își schimbă locul față de bancă.",
+   "🪑"
+  ],
+  [
+   "O mașină trece pe lângă tine. Față de tine, mașina este:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Își schimbă locul față de tine.",
+   "🚗"
+  ],
+  [
+   "Același corp poate fi în repaus față de un reper și în mișcare față de altul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Depinde de reperul ales.",
+   "🔄"
+  ],
+  [
+   "Distanța se măsoară cu ceasul.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Distanța se măsoară cu rigla sau ruleta.",
+   "❌"
+  ],
+  [
+   "Durata se măsoară cu cronometrul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cronometrul măsoară timpul.",
+   "⏱️"
+  ],
+  [
+   "Un kilometru are 100 de metri.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Un kilometru are 1000 de metri.",
+   "📏"
+  ],
+  [
+   "Ce animal e mai lent: melcul sau calul?",
+   "melcul",
+   [
+    "calul",
+    "sunt la fel de rapizi",
+    "nu se poate ști"
+   ],
+   "Melcul se mișcă foarte încet.",
+   "🐌"
+  ],
+  [
+   "Ce vehicul e de obicei mai rapid: avionul sau bicicleta?",
+   "avionul",
+   [
+    "bicicleta",
+    "sunt la fel de rapide",
+    "nu se poate ști"
+   ],
+   "Avionul parcurge distanțe mari în puțin timp.",
+   "✈️"
+  ],
+  [
+   "Ce rămân în urmă când privești pe geamul trenului?",
+   "copacii",
+   [
+    "colegul de pe scaunul din față",
+    "geamul trenului",
+    "scaunul tău"
+   ],
+   "Trenul se mișcă față de copaci.",
+   "🌲"
+  ],
+  [
+   "Colegul de pe scaunul din față, în tren, față de tine este:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Mergeți împreună.",
+   "🚆"
+  ],
+  [
+   "Ce instrument folosim la ora de sport pentru a măsura timpul alergării?",
+   "cronometrul",
+   [
+    "rigla",
+    "cântarul",
+    "termometrul"
+   ],
+   "Cronometrul pornește și se oprește la comandă.",
+   "⏱️"
+  ],
+  [
+   "Ce unitate e mai potrivită pentru drumul de la București la Cluj?",
+   "kilometrul",
+   [
+    "centimetrul",
+    "milimetrul",
+    "metrul"
+   ],
+   "Distanțele mari se măsoară în kilometri.",
+   "🛣️"
+  ],
+  [
+   "Ce unitate e mai potrivită pentru lungimea clasei?",
+   "metrul",
+   [
+    "kilometrul",
+    "ora",
+    "secunda"
+   ],
+   "Clasa are câțiva metri.",
+   "🏫"
+  ],
+  [
+   "Ce unitate e mai potrivită pentru durata unei alergări de 50 m?",
+   "secunda",
+   [
+    "ora",
+    "ziua",
+    "luna"
+   ],
+   "Alergarea durează câteva secunde.",
+   "⏱️"
+  ],
+  [
+   "Ce unitate e mai potrivită pentru durata unei călătorii cu trenul?",
+   "ora",
+   [
+    "secunda",
+    "metrul",
+    "kilometrul"
+   ],
+   "Călătoria durează câteva ore.",
+   "🚆"
+  ],
+  [
+   "Ce înseamnă „repaus”?",
+   "stare de nemișcare față de reper",
+   [
+    "mișcare foarte rapidă",
+    "o pauză de masă la școală",
+    "un fel de reper"
+   ],
+   "Corpul nu își schimbă locul.",
+   "🛑"
+  ],
+  [
+   "Ce face un corp în mișcare față de reper?",
+   "își schimbă locul",
+   [
+    "rămâne în același loc",
+    "își schimbă culoarea",
+    "se topește"
+   ],
+   "Locul lui se schimbă.",
+   "🏃"
+  ],
+  [
+   "Casa ta, față de pământ, este:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Casa nu își schimbă locul.",
+   "🏠"
+  ],
+  [
+   "O pasăre care zboară, față de copac, este:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Își schimbă locul față de copac.",
+   "🐦"
+  ],
+  [
+   "Ce trebuie să alegem înainte să spunem dacă un corp se mișcă?",
+   "un reper",
+   [
+    "o culoare",
+    "o greutate",
+    "o temperatură"
+   ],
+   "Mișcarea se descrie față de un reper.",
+   "📍"
+  ],
+  [
+   "Care două mărimi descriu o mișcare?",
+   "distanța și durata",
+   [
+    "culoarea și forma",
+    "masa și temperatura",
+    "mirosul și gustul"
+   ],
+   "Cât drum și cât timp.",
+   "📋"
+  ],
+  [
+   "Cine ajunge primul la o cursă pe aceeași distanță?",
+   "cel mai rapid",
+   [
+    "cel mai lent",
+    "cel mai înalt",
+    "cel mai mic"
+   ],
+   "Cel mai rapid are nevoie de mai puțin timp.",
+   "🏁"
+  ],
+  [
+   "Un tren stă în gară. Față de peron este:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Trenul nu își schimbă locul.",
+   "🚉"
+  ],
+  [
+   "Un copil se dă în leagăn. Față de stâlpul leagănului este:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Copilul își schimbă locul.",
+   "🎠"
+  ],
+  [
+   "Ce face trenul care pleacă din gară, față de peron?",
+   "se mișcă",
+   [
+    "stă pe loc",
+    "se topește",
+    "se face mai mic"
+   ],
+   "Își schimbă locul față de peron.",
+   "🚂"
+  ],
+  [
+   "Ce mișcare e atât de lentă încât n-o vezi pe loc?",
+   "acul orelor",
+   [
+    "mingea lovită",
+    "mașina pe autostradă",
+    "avionul"
+   ],
+   "O observi doar după un timp.",
+   "🕐"
+  ],
+  [
+   "Ce mai poate fi foarte lent, ca acul orelor?",
+   "creșterea unei plante",
+   [
+    "zborul unei rândunele",
+    "o minge de tenis",
+    "un tren rapid"
+   ],
+   "Planta crește încet, zi de zi.",
+   "🌱"
+  ],
+  [
+   "Ce aparat are ace care se mișcă și arată ora?",
+   "ceasul",
+   [
+    "ruleta",
+    "cântarul",
+    "busola"
+   ],
+   "Acele ceasului se mișcă.",
+   "🕰️"
+  ],
+  [
+   "Cât e jumătate de oră?",
+   "30 de minute",
+   [
+    "50 de minute",
+    "60 de minute",
+    "15 minute"
+   ],
+   "60 : 2 = 30.",
+   "⏰"
+  ],
+  [
+   "Cât e un sfert de oră?",
+   "15 minute",
+   [
+    "25 de minute",
+    "30 de minute",
+    "45 de minute"
+   ],
+   "60 : 4 = 15.",
+   "⏰"
+  ],
+  [
+   "Câți metri au 2 kilometri?",
+   "2000",
+   [
+    "200",
+    "20",
+    "1200"
+   ],
+   "2 × 1000 = 2000.",
+   "📏"
+  ]
+ ],
+ "normal": [
+  [
+   "Un biciclist parcurge 20 km în 2 ore, mereu la fel de repede. Câți km într-o oră?",
+   "10",
+   [
+    "20",
+    "40",
+    "22"
+   ],
+   "20 : 2 = 10 km.",
+   "🚲"
+  ],
+  [
+   "Un pieton merge 4 km pe oră. Câți km parcurge în 3 ore?",
+   "12",
+   [
+    "7",
+    "4",
+    "9"
+   ],
+   "4 × 3 = 12 km.",
+   "🚶"
+  ],
+  [
+   "O mașină parcurge 60 km într-o oră. Câți km în 2 ore?",
+   "120",
+   [
+    "62",
+    "60",
+    "100"
+   ],
+   "60 × 2 = 120 km.",
+   "🚗"
+  ],
+  [
+   "Câte secunde au 2 minute?",
+   "120",
+   [
+    "60",
+    "100",
+    "200"
+   ],
+   "2 × 60 = 120.",
+   "⏱️"
+  ],
+  [
+   "Câte minute au 2 ore?",
+   "120",
+   [
+    "60",
+    "100",
+    "200"
+   ],
+   "2 × 60 = 120.",
+   "⏰"
+  ],
+  [
+   "Câți metri au 3 kilometri?",
+   "3000",
+   [
+    "300",
+    "30",
+    "1300"
+   ],
+   "3 × 1000 = 3000.",
+   "📏"
+  ],
+  [
+   "Câți metri sunt într-o jumătate de kilometru?",
+   "500",
+   [
+    "50",
+    "5000",
+    "100"
+   ],
+   "1000 : 2 = 500.",
+   "📏"
+  ],
+  [
+   "Doi copii aleargă aceeași distanță: unul în 9 s, altul în 11 s. Cine e mai rapid?",
+   "cel cu 9 secunde",
+   [
+    "cel cu 11 secunde",
+    "sunt la fel de rapizi",
+    "nu se poate ști"
+   ],
+   "Mai puțin timp pentru același drum.",
+   "🏃"
+  ],
+  [
+   "Doi copii aleargă 10 secunde: Ion face 60 m, Dan 50 m. Cine e mai rapid?",
+   "Ion",
+   [
+    "Dan",
+    "sunt la fel de rapizi",
+    "nu se poate ști"
+   ],
+   "Mai mult drum în același timp.",
+   "🏃"
+  ],
+  [
+   "Doi elevi merg pe jos 15 minute: Maria face 1000 m, Ana 800 m. Cine e mai rapidă?",
+   "Maria",
+   [
+    "Ana",
+    "sunt la fel de rapide",
+    "nu se poate ști"
+   ],
+   "Maria a făcut drum mai lung în același timp.",
+   "🚶‍♀️"
+  ],
+  [
+   "Ce trebuie să fie la fel ca să compari rapiditatea după timp?",
+   "distanța",
+   [
+    "culoarea tricourilor",
+    "înălțimea copiilor",
+    "ziua alergării"
+   ],
+   "Aceeași distanță, comparăm timpul.",
+   "⚖️"
+  ],
+  [
+   "Ce trebuie să fie la fel ca să compari rapiditatea după distanță?",
+   "durata",
+   [
+    "lungimea pașilor",
+    "greutatea copiilor",
+    "culoarea pantofilor"
+   ],
+   "Același timp, comparăm drumul.",
+   "⚖️"
+  ],
+  [
+   "Stai într-un lift care urcă. Față de lift ești:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Urci odată cu liftul.",
+   "🛗"
+  ],
+  [
+   "Stai într-un lift care urcă. Față de clădire ești:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Îți schimbi locul față de etaje.",
+   "🏢"
+  ],
+  [
+   "Un copil stă pe scara rulantă. Față de treaptă este:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Stă pe aceeași treaptă.",
+   "🛗"
+  ],
+  [
+   "Un copil stă pe scara rulantă. Față de magazin este:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Urcă față de magazin.",
+   "🏬"
+  ],
+  [
+   "Dormi în trenul care merge. Față de patul tău ești:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Patul merge cu tine.",
+   "🛏️"
+  ],
+  [
+   "Dormi în trenul care merge. Față de șine ești:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Trenul merge pe șine.",
+   "🛤️"
+  ],
+  [
+   "Un pește înoată în acvariu. Față de acvariu este:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Peștele își schimbă locul în acvariu.",
+   "🐟"
+  ],
+  [
+   "Care exemplu arată un corp în repaus față de pământ?",
+   "o casă",
+   [
+    "o mașină care merge",
+    "o pasăre care zboară",
+    "un râu care curge"
+   ],
+   "Casa stă pe loc.",
+   "🏠"
+  ],
+  [
+   "Care exemplu arată un corp în mișcare față de pământ?",
+   "o frunză purtată de vânt",
+   [
+    "o casă",
+    "un stâlp",
+    "un copac"
+   ],
+   "Frunza își schimbă locul.",
+   "🍃"
+  ],
+  [
+   "Care NU este o mărime care descrie mișcarea?",
+   "culoarea",
+   [
+    "distanța",
+    "durata",
+    "rapiditatea"
+   ],
+   "Mișcarea se descrie prin drum, timp și rapiditate.",
+   "❌"
+  ],
+  [
+   "Care NU este unitate de măsură pentru durată?",
+   "metrul",
+   [
+    "ora",
+    "minutul",
+    "secunda"
+   ],
+   "Metrul măsoară lungimea.",
+   "❌"
+  ],
+  [
+   "Care NU este unitate de măsură pentru distanță?",
+   "minutul",
+   [
+    "metrul",
+    "kilometrul",
+    "centimetrul"
+   ],
+   "Minutul măsoară timpul.",
+   "❌"
+  ],
+  [
+   "Completează: Corpul față de care comparăm mișcarea se numește ___.",
+   "reper",
+   [
+    "durată",
+    "distanță",
+    "cronometru"
+   ],
+   "Reperul.",
+   "📍"
+  ],
+  [
+   "Completează: Lungimea drumului parcurs se numește ___.",
+   "distanță",
+   [
+    "durată",
+    "reper",
+    "repaus"
+   ],
+   "Distanța.",
+   "📏"
+  ],
+  [
+   "Completează: Timpul cât ține mișcarea se numește ___.",
+   "durată",
+   [
+    "distanță",
+    "reper",
+    "viteză"
+   ],
+   "Durata.",
+   "⏱️"
+  ],
+  [
+   "Completează: 1 kilometru = ___ metri.",
+   "1000",
+   [
+    "100",
+    "10",
+    "60"
+   ],
+   "1 km = 1000 m.",
+   "📏"
+  ],
+  [
+   "Completează: 1 minut = ___ secunde.",
+   "60",
+   [
+    "100",
+    "10",
+    "1000"
+   ],
+   "1 min = 60 s.",
+   "⏱️"
+  ],
+  [
+   "De ce pare că acul orelor stă pe loc?",
+   "se mișcă foarte încet",
+   [
+    "stă cu adevărat pe loc mereu",
+    "e stricat",
+    "se mișcă doar noaptea"
+   ],
+   "O mișcare foarte lentă se observă după un timp.",
+   "🕐"
+  ],
+  [
+   "Cum observi că acul orelor se mișcă?",
+   "te uiți din nou după o oră",
+   [
+    "te uiți o secundă, fără să clipești",
+    "îl atingi",
+    "îl asculți"
+   ],
+   "Compari poziția după un timp.",
+   "👀"
+  ],
+  [
+   "Un melc a făcut 2 m în 40 de minute. Cât a făcut în 20 de minute, la fel de încet?",
+   "1 m",
+   [
+    "2 m",
+    "4 m",
+    "20 m"
+   ],
+   "Jumătate din timp, jumătate din drum.",
+   "🐌"
+  ],
+  [
+   "Care e mai lung: 1 km sau 900 m?",
+   "1 km",
+   [
+    "900 m",
+    "sunt egale",
+    "nu se poate compara"
+   ],
+   "1 km = 1000 m, mai mult decât 900 m.",
+   "📏"
+  ],
+  [
+   "Care e mai lung: 90 de secunde sau 1 minut?",
+   "90 de secunde",
+   [
+    "1 minut",
+    "sunt egale",
+    "nu se poate compara"
+   ],
+   "1 minut = 60 s, mai puțin decât 90 s.",
+   "⏱️"
+  ],
+  [
+   "Care durată e mai scurtă: 1 oră sau 50 de minute?",
+   "50 de minute",
+   [
+    "1 oră",
+    "sunt egale",
+    "nu se poate compara"
+   ],
+   "1 oră = 60 de minute.",
+   "⏰"
+  ],
+  [
+   "Pentru același drum, un tren face 3 ore, un autobuz 5 ore. Care e mai rapid?",
+   "trenul",
+   [
+    "autobuzul",
+    "sunt la fel de rapide",
+    "nu se poate ști"
+   ],
+   "Mai puțin timp pentru același drum.",
+   "🚆"
+  ],
+  [
+   "Dacă un corp e în repaus față de tine, înseamnă că:",
+   "locul lui față de tine nu se schimbă",
+   [
+    "e în repaus față de orice alt reper ales",
+    "nu se poate mișca niciodată",
+    "e foarte greu"
+   ],
+   "Repausul depinde de reper.",
+   "🔄"
+  ],
+  [
+   "Ce greșește Mihai: „Eu stau în tren, deci nu mă mișc deloc”?",
+   "se mișcă față de copaci",
+   [
+    "are dreptate în orice caz",
+    "se mișcă față de scaun",
+    "trenul nu se mișcă"
+   ],
+   "Depinde de reper.",
+   "🚆"
+  ],
+  [
+   "Un copil merge pe bicicletă, iar fratele lui stă pe portbagaj. Fratele, față de bicicletă, este:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Merge odată cu bicicleta.",
+   "🚲"
+  ],
+  [
+   "Un copil merge pe bicicletă, iar fratele lui stă pe portbagaj. Fratele, față de drum, este:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Își schimbă locul față de drum.",
+   "🛣️"
+  ],
+  [
+   "Mingea stă pe teren, apoi e lovită. Ce s-a schimbat?",
+   "a trecut din repaus în mișcare",
+   [
+    "a trecut din mișcare în repaus",
+    "nu s-a schimbat nimic",
+    "s-a topit"
+   ],
+   "Lovitura a pus-o în mișcare.",
+   "⚽"
+  ],
+  [
+   "Ce faci ca să afli cât de repede alergi 50 m?",
+   "măsori timpul cu cronometrul",
+   [
+    "cântărești cu balanța",
+    "măsori temperatura",
+    "numeri pașii colegilor"
+   ],
+   "Același drum, comparăm timpul.",
+   "⏱️"
+  ],
+  [
+   "Ce instrument folosim pentru a măsura 50 de metri pe terenul de sport?",
+   "ruleta",
+   [
+    "cronometrul de mână",
+    "balanța",
+    "busola"
+   ],
+   "Ruleta măsoară lungimi.",
+   "📏"
+  ],
+  [
+   "Un elev aleargă 100 m în 20 s, altul în 25 s. Cu câte secunde e mai rapid primul?",
+   "5",
+   [
+    "45",
+    "20",
+    "10"
+   ],
+   "25 - 20 = 5 secunde.",
+   "🏃"
+  ],
+  [
+   "Un tren pleacă la ora 8 și ajunge la ora 11. Cât a durat călătoria?",
+   "3 ore",
+   [
+    "19 ore",
+    "8 ore",
+    "11 ore"
+   ],
+   "11 - 8 = 3 ore.",
+   "🚆"
+  ],
+  [
+   "Un autobuz pleacă la 9 și ajunge la 10 și jumătate. Cât a durat?",
+   "o oră și jumătate",
+   [
+    "o jumătate de oră",
+    "două ore",
+    "zece ore"
+   ],
+   "De la 9 la 10:30 = 1 oră și 30 de minute.",
+   "🚌"
+  ],
+  [
+   "Ce aparat ne arată cât a durat o cursă cu precizie de secunde?",
+   "cronometrul",
+   [
+    "calendarul de perete",
+    "ceasul cu nisip mare",
+    "rigla"
+   ],
+   "Cronometrul măsoară secundele.",
+   "⏱️"
+  ],
+  [
+   "Ce poți folosi ca reper când spui că mașina se mișcă?",
+   "un stâlp de pe stradă",
+   [
+    "șoferul din mașină",
+    "volanul mașinii",
+    "scaunul mașinii"
+   ],
+   "Reperul trebuie să nu meargă cu mașina.",
+   "🚦"
+  ],
+  [
+   "Un vapor merge pe râu. Față de mal este:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Își schimbă locul față de mal.",
+   "🚢"
+  ],
+  [
+   "Ce reper alegi ca să spui că o barcă pe lac e în mișcare?",
+   "malul lacului",
+   [
+    "pescarul din barcă",
+    "vâslele bărcii",
+    "banca din barcă"
+   ],
+   "Malul nu merge cu barca.",
+   "🚣"
+  ],
+  [
+   "Un copil merge 2 km până la bunici și 2 km înapoi. Câți metri a mers în total?",
+   "4000",
+   [
+    "400",
+    "2000",
+    "40"
+   ],
+   "2 + 2 = 4 km = 4000 m.",
+   "🏡"
+  ],
+  [
+   "Ce mărime măsori când pornești cronometrul la start și îl oprești la final?",
+   "durata",
+   [
+    "distanța alergată",
+    "reperul ales",
+    "masa alergătorului"
+   ],
+   "Cronometrul măsoară timpul.",
+   "⏱️"
+  ],
+  [
+   "O bicicletă face 10 km într-o oră, o trotinetă 6 km. Care e mai rapidă?",
+   "bicicleta",
+   [
+    "trotineta",
+    "sunt la fel de rapide",
+    "nu se poate ști"
+   ],
+   "Mai mult drum în același timp.",
+   "🛴"
+  ]
+ ],
+ "greu": [
+  [
+   "Ana stă în tren, lângă mama. Față de mama e în repaus, față de gară în mișcare. Ce arată asta?",
+   "starea depinde de reper",
+   [
+    "Ana nu știe unde e",
+    "trenul stă pe loc",
+    "mama se mișcă singură"
+   ],
+   "Același corp: repaus față de un reper, mișcare față de altul.",
+   "🔄"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "același corp poate fi și în repaus, și în mișcare",
+   [
+    "un corp e mereu doar în mișcare, oricare ar fi reperul",
+    "reperul nu contează",
+    "casa se mișcă față de pământ"
+   ],
+   "Depinde de reper.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "durata se măsoară cu ruleta",
+   [
+    "distanța se măsoară cu ruleta",
+    "durata se măsoară cu cronometrul",
+    "1 km are 1000 m"
+   ],
+   "Durata se măsoară cu ceasul sau cronometrul.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "un minut are 100 de secunde",
+   [
+    "o oră are 60 de minute",
+    "un km are 1000 m",
+    "un minut are 60 de secunde"
+   ],
+   "Un minut are 60 de secunde.",
+   "❌"
+  ],
+  [
+   "Un biciclist face 30 km în 3 ore, mereu la fel. Câți km face într-o oră?",
+   "10",
+   [
+    "33",
+    "90",
+    "27"
+   ],
+   "30 : 3 = 10.",
+   "🚲"
+  ],
+  [
+   "Un biciclist face 12 km pe oră. Câți km face în 4 ore?",
+   "48",
+   [
+    "16",
+    "8",
+    "36"
+   ],
+   "12 × 4 = 48.",
+   "🚲"
+  ],
+  [
+   "Un pieton face 5 km pe oră. În câte ore face 20 km?",
+   "4",
+   [
+    "25",
+    "15",
+    "100"
+   ],
+   "20 : 5 = 4 ore.",
+   "🚶"
+  ],
+  [
+   "O mașină face 80 km pe oră, un camion 60 km pe oră. Cu câți km face mașina mai mult într-o oră?",
+   "20",
+   [
+    "140",
+    "80",
+    "60"
+   ],
+   "80 - 60 = 20 km.",
+   "🚗"
+  ],
+  [
+   "Un tren face 100 km în 2 ore, altul 150 km în 3 ore. Câți km pe oră face fiecare?",
+   "câte 50, sunt la fel de rapide",
+   [
+    "primul face 100, iar al doilea face 150",
+    "primul e mai rapid",
+    "al doilea e mai rapid"
+   ],
+   "100 : 2 = 50 și 150 : 3 = 50.",
+   "🚆"
+  ],
+  [
+   "Ion face 40 m în 8 s, Dan face 40 m în 10 s. Cine e mai rapid și cu câte secunde?",
+   "Ion, cu 2 secunde",
+   [
+    "Dan, cu 2 secunde",
+    "Ion, cu 18 secunde",
+    "sunt la fel de rapizi"
+   ],
+   "10 - 8 = 2.",
+   "🏃"
+  ],
+  [
+   "O furnică face 1 m într-un minut. Câți metri face în 5 minute, la fel de repede?",
+   "5",
+   [
+    "6",
+    "4",
+    "60"
+   ],
+   "1 × 5 = 5.",
+   "🐜"
+  ],
+  [
+   "Un melc face 1 m în 20 de minute. Câte minute îi trebuie pentru 3 m?",
+   "60",
+   [
+    "23",
+    "20",
+    "30"
+   ],
+   "20 × 3 = 60 de minute.",
+   "🐌"
+  ],
+  [
+   "Câte secunde au 3 minute?",
+   "180",
+   [
+    "63",
+    "300",
+    "120"
+   ],
+   "3 × 60 = 180.",
+   "⏱️"
+  ],
+  [
+   "Câți metri sunt în 4 kilometri și 200 de metri?",
+   "4200",
+   [
+    "4002",
+    "420",
+    "6000"
+   ],
+   "4000 + 200 = 4200.",
+   "📏"
+  ],
+  [
+   "Câte minute au o oră și jumătate?",
+   "90",
+   [
+    "130",
+    "60",
+    "150"
+   ],
+   "60 + 30 = 90.",
+   "⏰"
+  ],
+  [
+   "Un copil merge 500 m până la școală și 500 m înapoi. Ce distanță a parcurs în total?",
+   "1 km",
+   [
+    "500 m",
+    "2 km",
+    "100 m"
+   ],
+   "500 + 500 = 1000 m = 1 km.",
+   "🏫"
+  ],
+  [
+   "Ana pleacă la 7 și 30 și ajunge la școală la 7 și 50. Cât a durat drumul?",
+   "20 de minute",
+   [
+    "80 de minute",
+    "30 de minute",
+    "50 de minute"
+   ],
+   "50 - 30 = 20 de minute.",
+   "🎒"
+  ],
+  [
+   "Doi frați pleacă împreună la școală, pe același drum. Unul ajunge în 15 minute, altul în 20. Cine e mai rapid?",
+   "cel cu 15 minute",
+   [
+    "cel cu 20 de minute",
+    "sunt la fel de rapizi",
+    "nu se poate ști"
+   ],
+   "Mai puțin timp, același drum.",
+   "👦"
+  ],
+  [
+   "De ce nu putem compara doi alergători dacă unul aleargă 50 m, iar altul 100 m, fără alte date?",
+   "distanțele sunt diferite",
+   [
+    "au tricouri diferite",
+    "au nume diferite",
+    "aleargă în aceeași zi"
+   ],
+   "Trebuie fie aceeași distanță, fie același timp.",
+   "⚖️"
+  ],
+  [
+   "De ce colegul din tren pare că nu se mișcă, deși trenul merge?",
+   "se mișcă odată cu tine",
+   [
+    "trenul stă de fapt pe loc",
+    "colegul doarme",
+    "geamul e închis"
+   ],
+   "Față de tine, locul lui nu se schimbă.",
+   "🚆"
+  ],
+  [
+   "Ce reper ai ales dacă spui: „Soarele răsare și apune”?",
+   "pământul de sub picioare",
+   [
+    "Soarele însuși, care stă pe loc",
+    "Luna",
+    "norii"
+   ],
+   "Față de noi, Soarele pare că se mișcă pe cer.",
+   "🌅"
+  ],
+  [
+   "Ce reper e potrivit ca să spui că un avion zboară?",
+   "pistele aeroportului",
+   [
+    "pasagerul de lângă tine din avion",
+    "scaunul tău din avion",
+    "aripa avionului"
+   ],
+   "Reperul trebuie să nu meargă cu avionul.",
+   "✈️"
+  ],
+  [
+   "Ce reper ai ales dacă spui că ghiozdanul de pe spatele tău stă pe loc când mergi?",
+   "spatele tău",
+   [
+    "strada",
+    "copacii",
+    "școala"
+   ],
+   "Față de tine, ghiozdanul nu se mișcă.",
+   "🎒"
+  ],
+  [
+   "Un copil stă pe un carusel care se învârte. Față de calul de pe carusel este:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Se învârt împreună.",
+   "🎠"
+  ],
+  [
+   "Un copil stă pe un carusel care se învârte. Față de părinții de pe bancă este:",
+   "în mișcare",
+   [
+    "în repaus",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Își schimbă locul față de ei.",
+   "🎠"
+  ],
+  [
+   "Care este intrusul: metru, kilometru, centimetru, secundă?",
+   "secunda",
+   [
+    "metrul",
+    "kilometrul",
+    "centimetrul"
+   ],
+   "Secunda măsoară timpul.",
+   "❌"
+  ],
+  [
+   "Care este intrusul: oră, minut, secundă, metru?",
+   "metrul",
+   [
+    "ora",
+    "minutul",
+    "secunda"
+   ],
+   "Metrul măsoară lungimea.",
+   "❌"
+  ],
+  [
+   "Care este intrusul: ceas, cronometru, clepsidră, ruletă?",
+   "ruleta",
+   [
+    "ceasul",
+    "cronometrul",
+    "clepsidra"
+   ],
+   "Ruleta măsoară lungimi, celelalte timpul.",
+   "❌"
+  ],
+  [
+   "Care este ordinea corectă, de la cea mai scurtă durată?",
+   "secundă, minut, oră",
+   [
+    "oră, minut, secundă",
+    "minut, secundă, oră",
+    "oră, secundă, minut"
+   ],
+   "1 min = 60 s, 1 oră = 60 min.",
+   "📊"
+  ],
+  [
+   "Care este ordinea corectă, de la cel mai lent?",
+   "melc, om pe jos, mașină",
+   [
+    "mașină, om pe jos, melc",
+    "om pe jos, melc, mașină",
+    "melc, mașină, om pe jos"
+   ],
+   "Melcul e cel mai lent.",
+   "📊"
+  ],
+  [
+   "Care e mai rapid: un copil care face 100 m într-un minut sau unul care face 100 m în 2 minute?",
+   "cel cu un minut",
+   [
+    "cel cu 2 minute",
+    "sunt la fel de rapizi",
+    "nu se poate ști"
+   ],
+   "Mai puțin timp, același drum.",
+   "🏃"
+  ],
+  [
+   "Un tren merge 3 ore câte 90 km pe oră. Ce distanță parcurge?",
+   "270 km",
+   [
+    "93 km",
+    "180 km",
+    "300 km"
+   ],
+   "90 × 3 = 270.",
+   "🚆"
+  ],
+  [
+   "Un autobuz face 240 km în 4 ore, mereu la fel. Câți km face pe oră?",
+   "60",
+   [
+    "244",
+    "236",
+    "80"
+   ],
+   "240 : 4 = 60.",
+   "🚌"
+  ],
+  [
+   "Un elev aleargă 4 ture de 50 m. Ce distanță totală are?",
+   "200 m",
+   [
+    "54 m",
+    "150 m",
+    "250 m"
+   ],
+   "4 × 50 = 200.",
+   "🏃"
+  ],
+  [
+   "Ce mișcare durează mai mult: un film de 90 de minute sau o călătorie de 2 ore?",
+   "călătoria de 2 ore",
+   [
+    "filmul de 90 de minute",
+    "durează la fel",
+    "nu se poate ști"
+   ],
+   "2 ore = 120 de minute.",
+   "🎬"
+  ],
+  [
+   "Dacă ai ales ca reper trenul în care stai, cum sunt copacii de afară?",
+   "în mișcare",
+   [
+    "în repaus",
+    "nu se poate ști",
+    "nici una, nici alta"
+   ],
+   "Față de tren, copacii își schimbă locul.",
+   "🌲"
+  ],
+  [
+   "Ce ai nevoie ca să afli cine e mai rapid la o cursă de 60 m?",
+   "timpul fiecăruia",
+   [
+    "culoarea pantofilor fiecăruia",
+    "înălțimea fiecăruia",
+    "numele fiecăruia"
+   ],
+   "Același drum: comparăm timpul.",
+   "⏱️"
+  ],
+  [
+   "Ce greșeală face Dan: „Am alergat 50 m, iar Ion 60 m, deci Ion e mai lent”?",
+   "n-a comparat același drum sau timp",
+   [
+    "nu e nicio greșeală în ce spune Dan",
+    "Ion a alergat mai puțin",
+    "distanțele sunt egale"
+   ],
+   "Trebuie aceeași distanță sau același timp.",
+   "❌"
+  ],
+  [
+   "O pisică face 10 m în 2 secunde, un câine 10 m în 1 secundă. Cine e mai rapid?",
+   "câinele",
+   [
+    "pisica",
+    "sunt la fel de rapizi",
+    "nu se poate ști"
+   ],
+   "Același drum, mai puțin timp.",
+   "🐕"
+  ],
+  [
+   "O broască țestoasă face 3 m într-un minut. Câți metri face în 10 minute?",
+   "30",
+   [
+    "13",
+    "7",
+    "300"
+   ],
+   "3 × 10 = 30.",
+   "🐢"
+  ],
+  [
+   "Un iepure face 20 m în 2 secunde. Câți metri face într-o secundă?",
+   "10",
+   [
+    "22",
+    "40",
+    "18"
+   ],
+   "20 : 2 = 10.",
+   "🐇"
+  ],
+  [
+   "Câte ore are o zi?",
+   "24",
+   [
+    "60",
+    "12",
+    "100"
+   ],
+   "O zi are 24 de ore.",
+   "📅"
+  ],
+  [
+   "Un drum de 3 km se face pe jos în 45 de minute. Câte minute pentru un kilometru, mergând la fel?",
+   "15",
+   [
+    "48",
+    "42",
+    "135"
+   ],
+   "45 : 3 = 15.",
+   "🚶"
+  ],
+  [
+   "Ana stă în mașina părinților. Față de cine este în mișcare?",
+   "față de copacii de pe marginea drumului",
+   [
+    "față de scaunul ei din mașina părinților",
+    "față de tatăl de la volan",
+    "față de centura ei"
+   ],
+   "Copacii nu merg cu mașina.",
+   "🚗"
+  ],
+  [
+   "Un copil spune: „Pomul din curte se mișcă, pentru că trec pe lângă el cu bicicleta.” Ce reper a ales?",
+   "pe el însuși, pe bicicletă",
+   [
+    "pământul de sub pom, care stă",
+    "casa din curte",
+    "gardul curții"
+   ],
+   "Față de copil, pomul își schimbă locul.",
+   "🚲"
+  ],
+  [
+   "De ce măsurăm distanța la sport cu ruleta, nu cu pașii?",
+   "ruleta dă o măsură exactă",
+   [
+    "pașii sunt mai exacți",
+    "ruleta e mai colorată",
+    "pașii nu există"
+   ],
+   "Pașii diferă de la om la om.",
+   "📏"
+  ],
+  [
+   "Doi copii pleacă în același timp din același loc și merg unul lângă altul la fel de repede. Unul față de celălalt sunt:",
+   "în repaus",
+   [
+    "în mișcare",
+    "nici în mișcare, nici în repaus",
+    "nu se poate spune nimic"
+   ],
+   "Distanța dintre ei nu se schimbă.",
+   "👫"
+  ],
+  [
+   "Un elev pornește cronometrul la start și îl oprește la sosire. Ce a măsurat?",
+   "durata cursei",
+   [
+    "distanța cursei",
+    "rapiditatea pantofilor",
+    "masa alergătorului"
+   ],
+   "Cronometrul măsoară timpul.",
+   "⏱️"
+  ],
+  [
+   "Ce durată arată cronometrul dacă un copil a alergat un minut și 10 secunde?",
+   "70 de secunde",
+   [
+    "110 secunde",
+    "61 de secunde",
+    "10 secunde"
+   ],
+   "60 + 10 = 70 de secunde.",
+   "⏱️"
+  ],
+  [
+   "Un melc face 2 m într-o oră. Câți metri face în 3 ore, la fel de încet?",
+   "6",
+   [
+    "5",
+    "3",
+    "8"
+   ],
+   "2 × 3 = 6.",
+   "🐌"
+  ],
+  [
+   "Un copil aleargă 60 m în 12 s. Cât face, în medie, într-o secundă?",
+   "5 m",
+   [
+    "12 m",
+    "6 m",
+    "72 m"
+   ],
+   "60 : 12 = 5.",
+   "🏃"
+  ]
+ ]
+}

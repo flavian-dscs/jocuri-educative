@@ -1,0 +1,1717 @@
+{
+ "id": "3-stiinte-miscarea-apei",
+ "titlu": "Mișcarea apei pe suprafața Pământului",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Încotro curge întotdeauna apa?",
+   "de sus în jos",
+   [
+    "de jos în sus",
+    "în cerc, pe loc",
+    "spre vârful muntelui"
+   ],
+   "Apa curge din locurile înalte spre cele joase.",
+   "⬇️"
+  ],
+  [
+   "Unde începe un râu?",
+   "la izvor",
+   [
+    "la vărsare",
+    "pe malul stâng",
+    "în mijlocul mării"
+   ],
+   "Locul de unde pornește râul este izvorul.",
+   "⛲"
+  ],
+  [
+   "Cum se numește locul unde se termină un râu?",
+   "vărsare",
+   [
+    "izvor",
+    "albie",
+    "cascadă"
+   ],
+   "Râul se termină la vărsare.",
+   "🏞️"
+  ],
+  [
+   "Cum se numește drumul pe care curge râul?",
+   "albie",
+   [
+    "mal",
+    "izvor",
+    "val"
+   ],
+   "Albia este drumul pe care curge râul.",
+   "🏞️"
+  ],
+  [
+   "Cum se numesc marginile albiei?",
+   "maluri",
+   [
+    "izvoare",
+    "valuri",
+    "cascade"
+   ],
+   "Marginile albiei sunt malurile.",
+   "🏞️"
+  ],
+  [
+   "Cum se numește un râu care se varsă în alt râu?",
+   "afluent",
+   [
+    "izvor",
+    "mal",
+    "fluviu mic"
+   ],
+   "Râul care se varsă în altul este afluent.",
+   "🏞️"
+  ],
+  [
+   "Cum se numește un râu foarte mare care se varsă în mare?",
+   "fluviu",
+   [
+    "pârâu",
+    "izvor",
+    "afluent"
+   ],
+   "Un râu foarte mare care se varsă în mare e fluviu.",
+   "🌊"
+  ],
+  [
+   "Ce devine firul subțire de apă de la izvor?",
+   "pârâu",
+   [
+    "ocean",
+    "fluviu",
+    "mare"
+   ],
+   "Firul de apă devine pârâu.",
+   "💧"
+  ],
+  [
+   "Ce se formează când se unesc mai multe pâraie?",
+   "un râu",
+   [
+    "un izvor",
+    "un ghețar",
+    "o fântână"
+   ],
+   "Mai multe pâraie formează un râu.",
+   "🏞️"
+  ],
+  [
+   "În ce mare se varsă Dunărea?",
+   "în Marea Neagră",
+   [
+    "în Marea Roșie",
+    "în Marea Albă",
+    "în Marea Moartă"
+   ],
+   "Dunărea se varsă în Marea Neagră.",
+   "🌊"
+  ],
+  [
+   "Ce este Dunărea?",
+   "un fluviu",
+   [
+    "un pârâu",
+    "un izvor",
+    "un lac"
+   ],
+   "Dunărea este marele fluviu care trece prin țara noastră.",
+   "🏞️"
+  ],
+  [
+   "Care râu este afluent al Dunării?",
+   "Oltul",
+   [
+    "Marea Neagră",
+    "oceanul",
+    "lacul Snagov"
+   ],
+   "Oltul se varsă în Dunăre.",
+   "🏞️"
+  ],
+  [
+   "Unde curge apa mai repede?",
+   "la munte",
+   [
+    "la câmpie",
+    "în lac",
+    "în baltă"
+   ],
+   "Pe pantă mare, apa curge repede.",
+   "⛰️"
+  ],
+  [
+   "Unde curge apa mai încet?",
+   "la câmpie",
+   [
+    "la munte",
+    "la cascadă",
+    "pe stânci"
+   ],
+   "La câmpie terenul e aproape neted.",
+   "🌾"
+  ],
+  [
+   "Ce se formează când apa cade de pe o stâncă înaltă?",
+   "o cascadă",
+   [
+    "un izvor",
+    "un lac",
+    "o vărsare"
+   ],
+   "Apa care cade de pe stâncă face o cascadă.",
+   "🏞️"
+  ],
+  [
+   "Ce ridică valurile mării?",
+   "vântul",
+   [
+    "peștii",
+    "nisipul",
+    "vapoarele mici"
+   ],
+   "Vântul care suflă peste mare ridică valuri.",
+   "🌊"
+  ],
+  [
+   "Cum se numește urcarea apei la țărmul oceanului?",
+   "flux",
+   [
+    "reflux",
+    "val",
+    "cascadă"
+   ],
+   "Când apa urcă, e flux.",
+   "🌊"
+  ],
+  [
+   "Cum se numește retragerea apei de la țărm?",
+   "reflux",
+   [
+    "flux",
+    "izvor",
+    "afluent"
+   ],
+   "Când apa se retrage, e reflux.",
+   "🌊"
+  ],
+  [
+   "De câte ori pe zi urcă și coboară apa la țărmul oceanului?",
+   "de două ori",
+   [
+    "o dată",
+    "de zece ori",
+    "niciodată"
+   ],
+   "Fluxul și refluxul se repetă de două ori pe zi.",
+   "🕐"
+  ],
+  [
+   "Ce trage ușor apa oceanului și face fluxul?",
+   "Luna",
+   [
+    "Soarele",
+    "vântul",
+    "peștii"
+   ],
+   "Luna trage ușor apa spre ea.",
+   "🌙"
+  ],
+  [
+   "Cum sunt pietrele din râu?",
+   "rotunde și netede",
+   [
+    "ascuțite",
+    "pătrate",
+    "moi"
+   ],
+   "Apa le rostogolește și le tocește colțurile.",
+   "🪨"
+  ],
+  [
+   "De ce sunt rotunde pietrele din râu?",
+   "le tocește apa",
+   [
+    "așa au crescut",
+    "le taie oamenii",
+    "le mănâncă peștii"
+   ],
+   "Pietrele se freacă și își pierd colțurile.",
+   "🪨"
+  ],
+  [
+   "Ce învârtea apa pe vremuri?",
+   "roțile morilor",
+   [
+    "elicele avioanelor",
+    "roțile mașinilor",
+    "ceasurile de mână"
+   ],
+   "Apa învârtea roțile morilor.",
+   "⚙️"
+  ],
+  [
+   "Ce face apa la hidrocentrală?",
+   "învârte turbine",
+   [
+    "face nisip",
+    "face valuri",
+    "face sare"
+   ],
+   "Turbinele învârtite fac curent electric.",
+   "⚡"
+  ],
+  [
+   "Ce sunt curenții oceanici?",
+   "benzi de apă care curg în ocean",
+   [
+    "valuri mici la plajă",
+    "ploi peste ocean",
+    "bancuri de pești"
+   ],
+   "Ei sunt ca niște râuri în mijlocul mării.",
+   "🌊"
+  ],
+  [
+   "Ce trage apa în jos, ca pe orice corp?",
+   "Pământul",
+   [
+    "Luna",
+    "vântul",
+    "Soarele"
+   ],
+   "Pământul trage apa în jos.",
+   "🌍"
+  ],
+  [
+   "Apa poate urca singură pe deal.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Apa curge doar de sus în jos.",
+   "⬇️"
+  ],
+  [
+   "Apa curge de la munte spre mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apa pornește de sus și ajunge jos, la mare.",
+   "⛰️"
+  ],
+  [
+   "Cu cât vântul e mai puternic, cu atât valurile sunt mai mari.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Vântul puternic ridică valuri mari.",
+   "🌬️"
+  ],
+  [
+   "În Marea Neagră fluxul se simte foarte tare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "În Marea Neagră fluxul aproape nu se simte.",
+   "🌊"
+  ],
+  [
+   "Ce parte a râului este malul?",
+   "marginea albiei",
+   [
+    "începutul râului",
+    "sfârșitul râului",
+    "fundul albiei"
+   ],
+   "Malurile sunt marginile albiei.",
+   "🏞️"
+  ],
+  [
+   "Cum este apa râului la munte?",
+   "repede și învolburată",
+   [
+    "liniștită și leneșă",
+    "înghețată mereu",
+    "sărată ca marea"
+   ],
+   "La munte panta e mare.",
+   "⛰️"
+  ],
+  [
+   "Cum este terenul la câmpie?",
+   "aproape neted",
+   [
+    "foarte abrupt",
+    "plin de stânci",
+    "numai munți"
+   ],
+   "La câmpie terenul e aproape neted.",
+   "🌾"
+  ],
+  [
+   "Ce face râul la câmpie?",
+   "curbe largi",
+   [
+    "cascade înalte",
+    "valuri mari",
+    "sărituri pe stânci"
+   ],
+   "La câmpie apa curge încet și face curbe.",
+   "🌾"
+  ],
+  [
+   "Ce sapă încet apa care curge?",
+   "văile dintre munți",
+   [
+    "lacurile de munte",
+    "norii de ploaie",
+    "fântânile"
+   ],
+   "Apa în mișcare are putere și sapă văi.",
+   "⛰️"
+  ],
+  [
+   "Care râu se varsă în Dunăre?",
+   "Siretul",
+   [
+    "Marea Neagră",
+    "Oceanul",
+    "Ghețarul"
+   ],
+   "Siretul e afluent al Dunării.",
+   "🏞️"
+  ],
+  [
+   "Care râu se varsă în Dunăre?",
+   "Prutul",
+   [
+    "Marea Neagră",
+    "Lacul Roșu",
+    "Oceanul"
+   ],
+   "Prutul e afluent al Dunării.",
+   "🏞️"
+  ],
+  [
+   "Ce are putere și poate învârti roți?",
+   "apa în mișcare",
+   [
+    "apa din pahar",
+    "apa înghețată",
+    "apa din sticlă"
+   ],
+   "Apa care curge are putere.",
+   "💪"
+  ],
+  [
+   "Pe furtună, valurile pot fi foarte înalte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pe furtună vântul e puternic.",
+   "⛈️"
+  ],
+  [
+   "Ce mișcare a apei vedem la mare, când bate vântul?",
+   "valurile",
+   [
+    "fluxul mare",
+    "cascadele",
+    "izvoarele"
+   ],
+   "Vântul face valuri.",
+   "🌊"
+  ],
+  [
+   "Ce duc curenții oceanici în alte părți ale lumii?",
+   "apă caldă sau rece",
+   [
+    "nisip din deșert",
+    "pești din râuri",
+    "zăpadă din munți"
+   ],
+   "Curenții duc apă caldă sau rece.",
+   "🌍"
+  ],
+  [
+   "Unde se varsă un afluent?",
+   "în alt râu",
+   [
+    "într-un izvor",
+    "pe un mal",
+    "într-o fântână"
+   ],
+   "Afluentul se varsă în alt râu.",
+   "🏞️"
+  ],
+  [
+   "Ce face apa care ajunge la o stâncă înaltă?",
+   "cade în cascadă",
+   [
+    "urcă pe stâncă",
+    "se oprește",
+    "se întoarce la izvor"
+   ],
+   "Apa cade de pe stâncă și formează o cascadă.",
+   "🏞️"
+  ],
+  [
+   "Unde se află izvorul unui râu, de obicei?",
+   "sus, la munte",
+   [
+    "jos, la mare",
+    "în mijlocul câmpiei",
+    "în deltă"
+   ],
+   "Râurile pornesc de sus.",
+   "⛰️"
+  ],
+  [
+   "Unde se află vărsarea unui râu, de obicei?",
+   "mai jos decât izvorul",
+   [
+    "mai sus decât izvorul",
+    "pe vârful muntelui",
+    "lângă izvor, mai sus"
+   ],
+   "Apa curge de sus în jos.",
+   "⬇️"
+  ],
+  [
+   "Care este ordinea corectă?",
+   "izvor, pârâu, râu",
+   [
+    "râu, pârâu, izvor",
+    "pârâu, izvor, râu",
+    "râu, izvor, pârâu"
+   ],
+   "Izvorul devine pârâu, pâraiele fac un râu.",
+   "🏞️"
+  ],
+  [
+   "Dunărea trece prin țara noastră.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dunărea e marele fluviu al țării.",
+   "🇷🇴"
+  ],
+  [
+   "Fluxul și refluxul se întâmplă din cauza vântului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se întâmplă din cauza Lunii.",
+   "🌙"
+  ],
+  [
+   "Ce face apa cu pietrele când le rostogolește?",
+   "le tocește colțurile",
+   [
+    "le face mai ascuțite",
+    "le face mai mari",
+    "le topește"
+   ],
+   "Pietrele se freacă și devin netede.",
+   "🪨"
+  ],
+  [
+   "Ce înseamnă că apa e „învolburată”?",
+   "curge repede, cu vârtejuri",
+   [
+    "stă liniștită",
+    "e înghețată",
+    "e foarte caldă"
+   ],
+   "La munte apa e repede și învolburată.",
+   "🌀"
+  ],
+  [
+   "Ce produc turbinele din hidrocentrală?",
+   "curent electric",
+   [
+    "apă sărată",
+    "nisip fin",
+    "valuri"
+   ],
+   "Turbinele produc curent.",
+   "⚡"
+  ],
+  [
+   "Unde se pot vedea fluxul și refluxul cel mai bine?",
+   "la țărmul oceanelor",
+   [
+    "în Marea Neagră",
+    "într-un lac mic",
+    "într-un pârâu"
+   ],
+   "La ocean fluxul e mare.",
+   "🌊"
+  ],
+  [
+   "Care apă se mișcă?",
+   "toată apa de pe Pământ",
+   [
+    "doar apa râurilor",
+    "doar apa mării",
+    "nicio apă"
+   ],
+   "Apa de pe Pământ nu stă niciodată locului.",
+   "🌍"
+  ],
+  [
+   "Ce face pârâul de munte primăvara, când se topește zăpada?",
+   "curge mai repede și mai mult",
+   [
+    "se usucă de tot",
+    "îngheață",
+    "curge în sus"
+   ],
+   "Mai multă apă coboară la vale.",
+   "🏔️"
+  ],
+  [
+   "Ce mișcă apa dintr-o moară?",
+   "roata morii",
+   [
+    "vântul de sus",
+    "lumina",
+    "peștii"
+   ],
+   "Apa învârte roata morii.",
+   "⚙️"
+  ],
+  [
+   "Ce se întâmplă cu frunza care cade în râu?",
+   "o duce apa la vale",
+   [
+    "urcă spre izvor",
+    "rămâne pe loc",
+    "se scufundă la izvor"
+   ],
+   "Apa duce frunza în jos.",
+   "🍃"
+  ]
+ ],
+ "normal": [
+  [
+   "Cum se numește râul care se varsă în Dunăre, ca Oltul?",
+   "afluent",
+   [
+    "izvor",
+    "fluviu",
+    "mal"
+   ],
+   "Oltul e afluent al Dunării.",
+   "🏞️"
+  ],
+  [
+   "De ce curge apa râului mereu în aceeași direcție?",
+   "coboară spre locuri mai joase",
+   [
+    "o împinge vântul mereu din spate",
+    "o trag peștii",
+    "așa vrea izvorul"
+   ],
+   "Apa curge de sus în jos.",
+   "⬇️"
+  ],
+  [
+   "De ce curge apa mai repede la munte?",
+   "panta e mare",
+   [
+    "apa e mai rece",
+    "sunt mai mulți pești",
+    "e mai multă lumină"
+   ],
+   "Cu cât panta e mai mare, cu atât apa curge mai repede.",
+   "⛰️"
+  ],
+  [
+   "De ce curge apa mai încet la câmpie?",
+   "terenul e aproape neted",
+   [
+    "apa e mai caldă",
+    "sunt mai puține pietre",
+    "bate mai mult vânt"
+   ],
+   "La câmpie panta e mică.",
+   "🌾"
+  ],
+  [
+   "Ordinea părților unui râu, de la început la sfârșit:",
+   "izvor, albie, vărsare",
+   [
+    "vărsare, albie, izvor",
+    "albie, izvor, vărsare",
+    "izvor, vărsare, albie"
+   ],
+   "Râul pornește din izvor, curge prin albie, se termină la vărsare.",
+   "🏞️"
+  ],
+  [
+   "Ce deosebire este între un râu și un fluviu?",
+   "fluviul e mare și se varsă în mare",
+   [
+    "fluviul e un pârâu mic de munte",
+    "fluviul nu are albie",
+    "fluviul curge în sus"
+   ],
+   "Fluviul e un râu foarte mare care se varsă în mare.",
+   "🌊"
+  ],
+  [
+   "Ce deosebire este între flux și reflux?",
+   "la flux apa urcă, la reflux coboară",
+   [
+    "la flux apa îngheață, la reflux nu",
+    "la reflux apa fierbe",
+    "nu este nicio deosebire"
+   ],
+   "Fluxul e urcarea, refluxul e retragerea.",
+   "🌊"
+  ],
+  [
+   "Ce face Luna cu apa oceanului?",
+   "o trage ușor spre ea",
+   [
+    "o încălzește foarte tare",
+    "o face sărată",
+    "o îngheață"
+   ],
+   "Luna produce fluxul și refluxul.",
+   "🌙"
+  ],
+  [
+   "Ce s-ar întâmpla cu valurile dacă nu ar bate vântul deloc?",
+   "ar fi foarte mici",
+   [
+    "ar fi mai mari",
+    "ar crește singure",
+    "ar urca pe munte"
+   ],
+   "Vântul ridică valurile.",
+   "🌬️"
+  ],
+  [
+   "Ce putere a apei folosim azi pentru curent?",
+   "apa care curge învârte turbine",
+   [
+    "apa caldă fierbe pietrele",
+    "apa înghețată face lumină în case",
+    "apa sărată face foc"
+   ],
+   "Hidrocentralele folosesc apa în mișcare.",
+   "⚡"
+  ],
+  [
+   "Ce putere a apei foloseau oamenii pe vremuri?",
+   "învârtea roțile morilor",
+   [
+    "ilumina casele",
+    "încălzea sobele",
+    "făcea să zboare avioanele"
+   ],
+   "Morile de apă măcinau grâu.",
+   "⚙️"
+  ],
+  [
+   "Ce arată pietrele rotunde dintr-un râu?",
+   "că apa le-a rostogolit mult timp",
+   [
+    "că le-a cioplit cineva cu dalta",
+    "că au căzut din cer",
+    "că sunt de plastic"
+   ],
+   "Pietrele se freacă și se tocesc în timp.",
+   "🪨"
+  ],
+  [
+   "Ce formează apa care curge mii de ani între munți?",
+   "văi",
+   [
+    "pietre ascuțite",
+    "munți noi",
+    "nori"
+   ],
+   "Apa sapă încet văile.",
+   "⛰️"
+  ],
+  [
+   "Care afirmație despre Dunăre este adevărată?",
+   "se varsă în Marea Neagră",
+   [
+    "izvorăște din Marea Neagră",
+    "e un afluent al Oltului",
+    "e un pârâu mic"
+   ],
+   "Dunărea e fluviu și se varsă în Marea Neagră.",
+   "✅"
+  ],
+  [
+   "Care dintre acestea NU este afluent al Dunării?",
+   "Marea Neagră",
+   [
+    "Oltul",
+    "Siretul",
+    "Prutul"
+   ],
+   "Marea Neagră e locul unde se varsă Dunărea.",
+   "❌"
+  ],
+  [
+   "Care dintre acestea NU este o parte a râului?",
+   "valul",
+   [
+    "izvorul",
+    "albia",
+    "malul"
+   ],
+   "Valul e o mișcare a apei mării.",
+   "❌"
+  ],
+  [
+   "Care dintre acestea NU este o mișcare a apei mării?",
+   "cascada",
+   [
+    "valurile",
+    "fluxul",
+    "refluxul"
+   ],
+   "Cascada se formează pe râuri, la stânci.",
+   "❌"
+  ],
+  [
+   "Care mișcare a apei e produsă de vânt?",
+   "valurile",
+   [
+    "fluxul",
+    "refluxul",
+    "curgerea râului"
+   ],
+   "Vântul ridică valurile.",
+   "🌬️"
+  ],
+  [
+   "Care mișcare a apei e produsă de Lună?",
+   "fluxul și refluxul",
+   [
+    "valurile",
+    "cascadele de pe râuri",
+    "curenții de râu"
+   ],
+   "Luna trage ușor apa.",
+   "🌙"
+  ],
+  [
+   "Ce mișcare a apei produce Pământul care trage în jos?",
+   "curgerea râurilor",
+   [
+    "valurile mari de furtună",
+    "fluxul",
+    "refluxul"
+   ],
+   "Apa curge la vale pentru că Pământul o trage în jos.",
+   "🌍"
+  ],
+  [
+   "Completează: Locul de unde pornește un râu este ___.",
+   "izvorul",
+   [
+    "vărsarea",
+    "malul",
+    "albia"
+   ],
+   "Izvorul e începutul râului.",
+   "⛲"
+  ],
+  [
+   "Completează: Drumul pe care curge râul se numește ___.",
+   "albie",
+   [
+    "mal",
+    "izvor",
+    "cascadă"
+   ],
+   "Albia e drumul râului.",
+   "🏞️"
+  ],
+  [
+   "Completează: Un râu care se varsă în alt râu este un ___.",
+   "afluent",
+   [
+    "fluviu",
+    "izvor",
+    "val"
+   ],
+   "Oltul e afluent al Dunării.",
+   "🏞️"
+  ],
+  [
+   "Completează: Apa care cade de pe o stâncă formează o ___.",
+   "cascadă",
+   [
+    "vărsare",
+    "albie",
+    "deltă"
+   ],
+   "Cascada e apă care cade de sus.",
+   "🏞️"
+  ],
+  [
+   "Completează: Când apa oceanului urcă la țărm, se numește ___.",
+   "flux",
+   [
+    "reflux",
+    "val",
+    "curent"
+   ],
+   "Flux = urcarea apei.",
+   "🌊"
+  ],
+  [
+   "Care loc e mai potrivit pentru o cascadă?",
+   "la munte, pe stânci",
+   [
+    "la câmpie, pe teren neted",
+    "în mijlocul lacului",
+    "pe plaja de nisip"
+   ],
+   "Cascadele apar unde apa cade de pe stânci înalte.",
+   "🏞️"
+  ],
+  [
+   "De ce în Marea Neagră aproape nu se simte fluxul?",
+   "e o mare mică, nu un ocean",
+   [
+    "nu bate niciodată vântul deloc",
+    "apa e dulce",
+    "e prea caldă"
+   ],
+   "Fluxul e mare la oceane.",
+   "🌊"
+  ],
+  [
+   "Ce mișcare a apei nu vedem de pe plajă?",
+   "curenții oceanici",
+   [
+    "valurile",
+    "spuma valurilor",
+    "mișcarea apei la mal"
+   ],
+   "Curenții sunt în largul oceanelor.",
+   "🌍"
+  ],
+  [
+   "O barcă de hârtie e pusă la izvor. Încotro o duce apa?",
+   "spre vărsare",
+   [
+    "spre izvor",
+    "spre vârful muntelui",
+    "nicăieri"
+   ],
+   "Apa curge de la izvor spre vărsare.",
+   "⛵"
+  ],
+  [
+   "De ce trebuie să fim atenți lângă un râu de munte?",
+   "apa e repede și puternică",
+   [
+    "apa e foarte caldă",
+    "apa stă pe loc, ca în lac",
+    "apa e sărată"
+   ],
+   "La munte apa curge repede, învolburat.",
+   "⚠️"
+  ],
+  [
+   "Unde ai găsi pietre mai colțuroase: lângă izvor sau la câmpie?",
+   "lângă izvor",
+   [
+    "la câmpie",
+    "la fel peste tot",
+    "în mare"
+   ],
+   "Lângă izvor, pietrele au fost rostogolite mai puțin.",
+   "🪨"
+  ],
+  [
+   "Câți afluenți ai Dunării sunt numiți în lecție: Olt, Siret, Prut?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Oltul, Siretul și Prutul: 3.",
+   "🏞️"
+  ],
+  [
+   "Fluxul și refluxul se repetă de 2 ori pe zi. De câte ori apar în 3 zile fluxurile?",
+   "6",
+   [
+    "3",
+    "5",
+    "9"
+   ],
+   "2 × 3 = 6.",
+   "🌊"
+  ],
+  [
+   "Un val de 2 metri crește de 3 ori pe furtună. Cât de înalt devine?",
+   "6 metri",
+   [
+    "5 metri",
+    "3 metri",
+    "8 metri"
+   ],
+   "2 × 3 = 6 metri.",
+   "🌊"
+  ],
+  [
+   "Un râu primește apă de la 4 pâraie din stânga și 3 din dreapta. Câte pâraie are?",
+   "7",
+   [
+    "6",
+    "8",
+    "12"
+   ],
+   "4 + 3 = 7.",
+   "💧"
+  ],
+  [
+   "Apa curge doar la vale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Apa curge de sus în jos.",
+   "⬇️"
+  ],
+  [
+   "Râul se termină la izvor.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Râul începe la izvor și se termină la vărsare.",
+   "🏞️"
+  ],
+  [
+   "Prutul este afluent al Dunării.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Prutul se varsă în Dunăre.",
+   "🏞️"
+  ],
+  [
+   "Curenții oceanici duc apă caldă sau rece.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Curenții sunt ca niște râuri în mare.",
+   "🌍"
+  ],
+  [
+   "Care este cuvântul potrivit pentru „marginea albiei”?",
+   "mal",
+   [
+    "izvor",
+    "vărsare",
+    "cascadă"
+   ],
+   "Malurile sunt marginile albiei.",
+   "🏞️"
+  ],
+  [
+   "Care este cuvântul potrivit pentru „apa se retrage de la țărm”?",
+   "reflux",
+   [
+    "flux",
+    "val",
+    "afluent"
+   ],
+   "Refluxul e retragerea apei.",
+   "🌊"
+  ],
+  [
+   "Ce se întâmplă cu viteza apei când râul trece de la munte la câmpie?",
+   "scade",
+   [
+    "crește",
+    "rămâne la fel",
+    "se oprește de tot"
+   ],
+   "La câmpie panta e mică, apa e mai lentă.",
+   "🐢"
+  ],
+  [
+   "Ce mișcă apa din curenții oceanici?",
+   "curg ca niște râuri în ocean",
+   [
+    "stau pe loc, în mijlocul oceanului",
+    "urcă în nori",
+    "se varsă în izvoare"
+   ],
+   "Curenții sunt benzi de apă care curg în ocean.",
+   "🌍"
+  ],
+  [
+   "Care dintre acestea folosește apa în mișcare?",
+   "hidrocentrala",
+   [
+    "panoul solar",
+    "turbina eoliană",
+    "soba de lemne"
+   ],
+   "Hidrocentrala folosește apa care curge.",
+   "⚡"
+  ],
+  [
+   "Ce poate face apa în mișcare?",
+   "sapă văi și rotunjește pietre",
+   [
+    "face munți noi",
+    "face pietrele pătrate",
+    "oprește vântul"
+   ],
+   "Apa în mișcare are putere.",
+   "💪"
+  ],
+  [
+   "De ce valurile sunt mai mari în largul mării pe vreme de furtună?",
+   "vântul e foarte puternic",
+   [
+    "Luna e mai mare noaptea",
+    "apa e mai caldă",
+    "sunt mai mulți pești în larg"
+   ],
+   "Vântul puternic ridică valuri mari.",
+   "⛈️"
+  ],
+  [
+   "Unde sunt valurile mai mici: pe lacul liniștit sau pe mare, pe furtună?",
+   "pe lacul liniștit",
+   [
+    "pe mare, pe furtună",
+    "sunt la fel",
+    "niciunde"
+   ],
+   "Fără vânt puternic, valurile sunt mici.",
+   "🏞️"
+  ],
+  [
+   "Care cuvânt NU are legătură cu râul?",
+   "reflux",
+   [
+    "afluent",
+    "albie",
+    "mal"
+   ],
+   "Refluxul ține de ocean.",
+   "❌"
+  ],
+  [
+   "Ce leagă pâraiele de râuri?",
+   "pâraiele se unesc și fac râuri",
+   [
+    "râurile se despart și fac pâraie mici",
+    "nu au legătură",
+    "pâraiele sunt mai mari"
+   ],
+   "Mai multe pâraie formează un râu.",
+   "🏞️"
+  ],
+  [
+   "Ce se întâmplă cu un râu primăvara, când se topesc zăpezile?",
+   "crește și curge mai repede",
+   [
+    "se usucă de tot",
+    "îngheață",
+    "curge în sus, spre izvor"
+   ],
+   "Mai multă apă coboară din munți.",
+   "🏔️"
+  ]
+ ],
+ "greu": [
+  [
+   "Un râu izvorăște la 1000 m și se varsă la 200 m. Încotro curge?",
+   "de la 1000 m spre 200 m",
+   [
+    "de la 200 m spre 1000 m",
+    "stă pe loc",
+    "în cerc"
+   ],
+   "Apa curge din locul înalt spre cel jos.",
+   "⬇️"
+  ],
+  [
+   "Andrei aruncă o minge în râu, la munte, și alta la câmpie. Care ajunge mai departe în 1 minut?",
+   "cea de la munte",
+   [
+    "cea de la câmpie",
+    "la fel de departe",
+    "niciuna nu se mișcă"
+   ],
+   "La munte apa curge mai repede.",
+   "⚽"
+  ],
+  [
+   "De ce pietrele din apropierea vărsării sunt mai mici și mai rotunde decât la izvor?",
+   "au fost rostogolite mai mult",
+   [
+    "au fost aduse de oameni",
+    "s-au topit în apă",
+    "au crescut în râu"
+   ],
+   "Pe drum lung, pietrele se freacă și se tocesc.",
+   "🪨"
+  ],
+  [
+   "Un râu se varsă în Dunăre, iar Dunărea în Marea Neagră. Unde ajunge, până la urmă, apa râului?",
+   "în Marea Neagră",
+   [
+    "înapoi la izvor",
+    "în ocean, direct",
+    "în munți"
+   ],
+   "Apa afluentului merge cu Dunărea până în mare.",
+   "🌊"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "afluentul se varsă în mare",
+   [
+    "izvorul e începutul râului",
+    "malul e marginea albiei",
+    "fluviul se varsă în mare"
+   ],
+   "Afluentul se varsă în alt râu.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "fluxul e produs de vânt",
+   [
+    "valurile sunt făcute de vânt",
+    "fluxul e produs de Lună",
+    "apa curge de sus în jos"
+   ],
+   "Fluxul e produs de Lună.",
+   "❌"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "la câmpie râul face curbe largi",
+   [
+    "la câmpie apa e foarte învolburată",
+    "la munte apa curge încet",
+    "cascadele apar la câmpie"
+   ],
+   "La câmpie apa curge încet și face curbe.",
+   "✅"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "apa în mișcare sapă văi",
+   [
+    "apa în mișcare face munți",
+    "apa stă mereu pe loc",
+    "apa urcă singură dealul"
+   ],
+   "Apa care curge are putere.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "cascadă – câmpie",
+   [
+    "cascadă – stâncă înaltă",
+    "flux – Luna",
+    "valuri – vânt"
+   ],
+   "Cascadele se formează la munte, pe stânci.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "reflux – apa urcă",
+   [
+    "flux – apa urcă",
+    "izvor – început",
+    "vărsare – sfârșit"
+   ],
+   "La reflux apa se retrage.",
+   "❌"
+  ],
+  [
+   "Care pereche este corectă?",
+   "mal – marginea albiei",
+   [
+    "izvor – sfârșitul râului",
+    "vărsare – începutul râului",
+    "albie – vârful muntelui"
+   ],
+   "Malurile sunt marginile albiei.",
+   "✅"
+  ],
+  [
+   "Ce se întâmplă cu Dunărea după ce primește apa Oltului?",
+   "are mai multă apă",
+   [
+    "are mai puțină apă",
+    "curge în sus",
+    "devine sărată"
+   ],
+   "Afluenții aduc apă în râul mare.",
+   "🏞️"
+  ],
+  [
+   "De ce se construiesc hidrocentralele pe râuri de munte?",
+   "apa curge repede și are putere",
+   [
+    "apa e mai sărată acolo, sus",
+    "acolo nu e apă",
+    "acolo apa stă pe loc"
+   ],
+   "Apa repede învârte mai bine turbinele.",
+   "⚡"
+  ],
+  [
+   "De ce morile de apă erau puse lângă râuri, nu lângă lacuri liniștite?",
+   "aveau nevoie de apă care curge",
+   [
+    "lacurile erau prea adânci pentru roți",
+    "râurile erau sărate",
+    "lacurile curgeau în sus"
+   ],
+   "Apa în mișcare învârtea roata.",
+   "⚙️"
+  ],
+  [
+   "Ce ar face o picătură de apă pornită dintr-un izvor din Carpați, spre Dunăre?",
+   "ar coborî prin pârâu, râu, Dunăre",
+   [
+    "ar urca pe munte, spre vârf",
+    "ar rămâne la izvor pentru totdeauna",
+    "ar ajunge direct în ocean"
+   ],
+   "Apa coboară din izvor până în fluviu.",
+   "💧"
+  ],
+  [
+   "Un pescar vede apa urcând pe plajă, apoi retrăgându-se, de 2 ori pe zi. Unde este el, probabil?",
+   "la ocean",
+   [
+    "la un lac mic",
+    "la un pârâu",
+    "la o fântână"
+   ],
+   "Fluxul și refluxul se văd bine la ocean.",
+   "🌊"
+  ],
+  [
+   "Un copil spune: „Apa curge spre izvor.” Ce îi răspunzi?",
+   "curge de la izvor spre vărsare",
+   [
+    "are dreptate, apa urcă spre izvor",
+    "curge doar în cerc",
+    "nu curge deloc"
+   ],
+   "Izvorul e sus; apa coboară spre vărsare.",
+   "⬇️"
+  ],
+  [
+   "Care este legătura dintre panta terenului și viteza apei?",
+   "panta mai mare, apă mai rapidă",
+   [
+    "panta mai mare, apă mult mai lentă",
+    "nu au legătură",
+    "panta oprește apa"
+   ],
+   "Pe pantă mare, apa curge repede.",
+   "⛰️"
+  ],
+  [
+   "Ce leagă vântul de valuri?",
+   "vântul mai tare face valuri mai mari",
+   [
+    "vântul oprește valurile de pe mare",
+    "valurile fac vântul",
+    "nu au nicio legătură"
+   ],
+   "Vântul ridică valurile.",
+   "🌬️"
+  ],
+  [
+   "Pe o hartă, un râu are izvorul în munți și vărsarea într-un fluviu. Ce este râul?",
+   "un afluent",
+   [
+    "un fluviu",
+    "o mare",
+    "un ocean"
+   ],
+   "Se varsă în alt râu, deci e afluent.",
+   "🗺️"
+  ],
+  [
+   "Care drum al apei e corect?",
+   "izvor, pârâu, râu, fluviu, mare",
+   [
+    "mare, fluviu, râu, izvor",
+    "pârâu, izvor, mare, râu",
+    "fluviu, izvor, pârâu, mare"
+   ],
+   "Apa pornește de la izvor și ajunge în mare.",
+   "🏞️"
+  ],
+  [
+   "Câte ore sunt între două fluxuri, dacă apar de 2 ori într-o zi de 24 de ore?",
+   "cam 12",
+   [
+    "cam 24",
+    "cam 6",
+    "cam 2"
+   ],
+   "24 : 2 = 12.",
+   "🕐"
+  ],
+  [
+   "Un râu are 3 afluenți pe stânga și de 2 ori mai mulți pe dreapta. Câți afluenți are în total?",
+   "9",
+   [
+    "6",
+    "5",
+    "8"
+   ],
+   "3 + 6 = 9.",
+   "🏞️"
+  ],
+  [
+   "O moară face 4 ture de roată pe minut. Câte ture face în 5 minute?",
+   "20",
+   [
+    "9",
+    "15",
+    "25"
+   ],
+   "4 × 5 = 20.",
+   "⚙️"
+  ],
+  [
+   "O frunză parcurge pe râul de munte 10 metri într-un minut, iar la câmpie de 2 ori mai puțin. Cât parcurge la câmpie?",
+   "5 metri",
+   [
+    "20 metri",
+    "8 metri",
+    "12 metri"
+   ],
+   "10 : 2 = 5 metri.",
+   "🍃"
+  ],
+  [
+   "De ce poate fi periculos să te scalzi lângă o cascadă?",
+   "apa cade cu putere",
+   [
+    "apa e prea caldă",
+    "apa e sărată",
+    "apa stă pe loc"
+   ],
+   "Apa care cade are multă putere.",
+   "⚠️"
+  ],
+  [
+   "De ce curge un râu la câmpie șerpuit, cu curbe?",
+   "terenul neted îl lasă să ocolească",
+   [
+    "vântul îl împinge în cerc mereu",
+    "Luna îl trage",
+    "e prea repede"
+   ],
+   "Apa încetinește și face curbe largi.",
+   "〰️"
+  ],
+  [
+   "Ce se poate întâmpla dacă un râu de munte crește mult după ploi?",
+   "poate ieși din albie",
+   [
+    "se usucă imediat",
+    "curge spre izvor",
+    "devine sărat"
+   ],
+   "Prea multă apă poate depăși malurile.",
+   "🌧️"
+  ],
+  [
+   "Care este o dovadă că apa în mișcare are putere?",
+   "rostogolește pietre și sapă văi",
+   [
+    "e udă la atingere și rece",
+    "are culoare albastră",
+    "reflectă cerul ca o oglindă"
+   ],
+   "Apa în mișcare schimbă locurile prin care trece.",
+   "💪"
+  ],
+  [
+   "Ce două forțe din lecție mișcă apa mărilor?",
+   "vântul și Luna",
+   [
+    "Soarele și nisipul",
+    "peștii și vapoarele",
+    "munții și pietrele"
+   ],
+   "Vântul face valuri, Luna face flux și reflux.",
+   "🌊"
+  ],
+  [
+   "Care nu este o cauză a mișcării apei, din lecție?",
+   "culoarea apei",
+   [
+    "vântul",
+    "Luna",
+    "atracția Pământului"
+   ],
+   "Culoarea nu mișcă apa.",
+   "❌"
+  ],
+  [
+   "Un vapor pe ocean e dus încet într-o direcție, deși nu bate vântul. Ce îl duce?",
+   "un curent oceanic",
+   [
+    "un val de furtună",
+    "fluxul de la plajă",
+    "o cascadă"
+   ],
+   "Curenții oceanici curg ca niște râuri în ocean.",
+   "🚢"
+  ],
+  [
+   "Unde ai pune o roată de moară ca să se învârtă cel mai repede?",
+   "într-un pârâu de munte",
+   [
+    "într-un lac liniștit",
+    "într-o baltă",
+    "într-o fântână"
+   ],
+   "Apa de munte curge repede.",
+   "⚙️"
+  ],
+  [
+   "Ce îi spui unui coleg care crede că o cascadă poate apărea pe un teren complet neted?",
+   "cascada are nevoie de o stâncă înaltă",
+   [
+    "are dreptate, apare oriunde",
+    "cascada apare în lac",
+    "cascada se face din vânt"
+   ],
+   "Apa trebuie să cadă de la înălțime.",
+   "🏞️"
+  ],
+  [
+   "Care este „intrusul”: izvor, albie, mal, flux?",
+   "fluxul",
+   [
+    "izvorul",
+    "albia",
+    "malul"
+   ],
+   "Fluxul ține de ocean, celelalte de râu.",
+   "❌"
+  ],
+  [
+   "Care este „intrusul”: Olt, Siret, Prut, Marea Neagră?",
+   "Marea Neagră",
+   [
+    "Oltul",
+    "Siretul",
+    "Prutul"
+   ],
+   "Marea Neagră nu e afluent, ci locul vărsării.",
+   "❌"
+  ],
+  [
+   "Care este „intrusul”: valuri, flux, reflux, cascadă?",
+   "cascada",
+   [
+    "valurile",
+    "fluxul",
+    "refluxul"
+   ],
+   "Cascada e pe râu; celelalte sunt mișcări ale mării.",
+   "❌"
+  ],
+  [
+   "Dacă o ploaie mare cade la munte, unde va ajunge apa la final, de obicei?",
+   "în mare",
+   [
+    "pe vârful muntelui",
+    "rămâne în nori",
+    "în izvorul de sus"
+   ],
+   "Apa curge la vale, prin râuri, spre mare.",
+   "🌧️"
+  ],
+  [
+   "Ce vede un copil pe plaja oceanului la reflux?",
+   "apa s-a retras de la țărm",
+   [
+    "apa a urcat până la dune",
+    "valurile au înghețat de tot",
+    "marea a devenit un râu"
+   ],
+   "La reflux apa se retrage.",
+   "🏖️"
+  ],
+  [
+   "Ce s-ar întâmpla cu morile de apă dacă râul ar seca?",
+   "s-ar opri",
+   [
+    "s-ar învârti mai repede",
+    "ar face curent",
+    "ar urca dealul"
+   ],
+   "Fără apă în mișcare, roata nu se mai învârte.",
+   "⚙️"
+  ],
+  [
+   "Ce s-ar întâmpla cu o hidrocentrală pe un râu înghețat?",
+   "ar produce mai puțin curent",
+   [
+    "ar produce mult mai mult curent",
+    "ar face valuri",
+    "ar face flux"
+   ],
+   "Gheața nu curge, deci turbinele se opresc.",
+   "❄️"
+  ],
+  [
+   "Care râu curge mai liniștit: cel din câmpia Dunării sau un pârâu din Carpați?",
+   "cel din câmpia Dunării",
+   [
+    "pârâul din Carpați",
+    "la fel",
+    "niciunul"
+   ],
+   "La câmpie apa curge încet.",
+   "🌾"
+  ],
+  [
+   "Ce mișcare a apei e mai lentă, dar duce apă foarte departe în lume?",
+   "curenții oceanici",
+   [
+    "valurile de la mal",
+    "cascadele",
+    "pârâurile de munte"
+   ],
+   "Curenții duc apă caldă sau rece prin oceane.",
+   "🌍"
+  ],
+  [
+   "De ce spunem că Pământul „trage” apa în jos?",
+   "apa cade și curge spre locuri joase",
+   [
+    "apa urcă spre nori singură",
+    "apa stă pe munte",
+    "apa e mai ușoară decât aerul"
+   ],
+   "Pământul atrage toate corpurile, și apa.",
+   "🌍"
+  ],
+  [
+   "Ce ar vedea un copil la vărsarea unui râu în mare?",
+   "apa râului intră în mare",
+   [
+    "marea intră în izvorul râului",
+    "râul urcă pe munte",
+    "apa se oprește"
+   ],
+   "Vărsarea e locul unde râul se termină.",
+   "🌊"
+  ],
+  [
+   "Care cuvânt descrie apa de munte după o ploaie mare?",
+   "învolburată",
+   [
+    "liniștită",
+    "înghețată",
+    "sărată"
+   ],
+   "Apa curge repede, cu vârtejuri.",
+   "🌀"
+  ],
+  [
+   "Care loc din râu e cel mai înalt?",
+   "izvorul",
+   [
+    "vărsarea",
+    "malul de la câmpie",
+    "delta"
+   ],
+   "Izvorul e sus, apa coboară de acolo.",
+   "⛰️"
+  ],
+  [
+   "Care loc din râu e cel mai jos?",
+   "vărsarea",
+   [
+    "izvorul",
+    "cascada de sus",
+    "pârâul de munte"
+   ],
+   "Apa ajunge la vărsare, cel mai jos.",
+   "⬇️"
+  ],
+  [
+   "Un turist vede un râu cu apă repede, stânci și o cascadă. Unde este el?",
+   "la munte",
+   [
+    "la câmpie",
+    "pe plajă",
+    "în deltă"
+   ],
+   "Cascadele și apa repede sunt la munte.",
+   "⛰️"
+  ],
+  [
+   "Un turist vede un râu lat, liniștit, cu curbe mari. Unde este el?",
+   "la câmpie",
+   [
+    "la munte",
+    "pe stânci",
+    "lângă izvor"
+   ],
+   "La câmpie râurile sunt liniștite și fac curbe.",
+   "🌾"
+  ],
+  [
+   "Câți metri coboară apa de la un izvor aflat la 900 m până la un râu aflat la 300 m?",
+   "600 m",
+   [
+    "300 m",
+    "900 m",
+    "1200 m"
+   ],
+   "900 - 300 = 600 de metri.",
+   "⛰️"
+  ]
+ ]
+}

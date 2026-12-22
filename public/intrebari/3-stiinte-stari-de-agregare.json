@@ -1,0 +1,1719 @@
+{
+ "id": "3-stiinte-stari-de-agregare",
+ "titlu": "Solid, lichid, gaz: recunoaștem stările de agregare după formă și volum",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "În câte mari grupe sortăm corpurile după starea lor?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Solide, lichide și gaze.",
+   "📋"
+  ],
+  [
+   "Care dintre acestea este un corp solid?",
+   "un creion",
+   [
+    "laptele din cană",
+    "aerul din cameră",
+    "sucul de mere"
+   ],
+   "Creionul are formă proprie: e solid.",
+   "✏️"
+  ],
+  [
+   "Care dintre acestea este un corp solid?",
+   "o piatră",
+   [
+    "apa din pahar",
+    "uleiul",
+    "aerul din minge"
+   ],
+   "Piatra își păstrează forma.",
+   "🪨"
+  ],
+  [
+   "Care dintre acestea este un corp solid?",
+   "rigla",
+   [
+    "laptele",
+    "sucul",
+    "vaporii de apă"
+   ],
+   "Rigla are formă proprie.",
+   "📏"
+  ],
+  [
+   "În ce stare este laptele?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "nici una"
+   ],
+   "Laptele curge și ia forma vasului.",
+   "🥛"
+  ],
+  [
+   "În ce stare este uleiul?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "tare ca piatra"
+   ],
+   "Uleiul curge și ia forma sticlei.",
+   "🫒"
+  ],
+  [
+   "În ce stare este aerul?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă",
+    "tare ca gheața"
+   ],
+   "Aerul e un amestec de gaze.",
+   "💨"
+  ],
+  [
+   "Cubul de gheață este:",
+   "solid",
+   [
+    "lichid",
+    "gaz",
+    "vapori"
+   ],
+   "Cubul de gheață își păstrează forma.",
+   "🧊"
+  ],
+  [
+   "Ce are formă proprie?",
+   "o piatră",
+   [
+    "apa",
+    "aerul",
+    "laptele"
+   ],
+   "Solidele au formă proprie.",
+   "🪨"
+  ],
+  [
+   "Ce ia forma vasului în care îl torni?",
+   "lichidul",
+   [
+    "solidul",
+    "piatra",
+    "creionul"
+   ],
+   "Lichidul curge și ia forma vasului.",
+   "🫗"
+  ],
+  [
+   "Ce umple tot spațiul pe care îl găsește?",
+   "gazul",
+   [
+    "solidul",
+    "lichidul din pahar",
+    "piatra"
+   ],
+   "Gazele se întind peste tot.",
+   "💨"
+  ],
+  [
+   "Ce umple un balon umflat?",
+   "un gaz",
+   [
+    "un lichid",
+    "un solid",
+    "nisipul"
+   ],
+   "În balon e aer, adică gaz.",
+   "🎈"
+  ],
+  [
+   "Aerul din minge este:",
+   "un gaz",
+   [
+    "un lichid",
+    "un solid",
+    "o piatră"
+   ],
+   "Aerul din minge e un gaz.",
+   "⚽"
+  ],
+  [
+   "Care corp curge?",
+   "sucul",
+   [
+    "rigla",
+    "piatra",
+    "cubul de lemn"
+   ],
+   "Lichidele curg.",
+   "🧃"
+  ],
+  [
+   "Care corp NU curge?",
+   "piatra",
+   [
+    "apa",
+    "laptele",
+    "uleiul"
+   ],
+   "Piatra e solidă și nu curge.",
+   "🪨"
+  ],
+  [
+   "În ce stare este mierea din borcan?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "ca piatra"
+   ],
+   "Mierea curge încet și ia forma borcanului.",
+   "🍯"
+  ],
+  [
+   "În ce stare este fiecare grăunte de nisip?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "ca apa"
+   ],
+   "Fiecare grăunte e un mic solid.",
+   "🏖️"
+  ],
+  [
+   "În ce stare sunt vaporii de apă?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă",
+    "ca gheața"
+   ],
+   "Vaporii de apă sunt gaz.",
+   "♨️"
+  ],
+  [
+   "Ce corp își păstrează forma când îl muți?",
+   "solidul",
+   [
+    "lichidul",
+    "gazul",
+    "apa din pahar"
+   ],
+   "Solidul are formă proprie.",
+   "📦"
+  ],
+  [
+   "Turnăm apa dintr-un pahar într-o farfurie. Volumul apei:",
+   "rămâne același",
+   [
+    "crește mult",
+    "scade la jumătate",
+    "dispare"
+   ],
+   "Se schimbă doar forma.",
+   "🍽️"
+  ],
+  [
+   "Torni suc dintr-o sticlă într-o cană. Ce se schimbă?",
+   "forma",
+   [
+    "volumul",
+    "culoarea",
+    "gustul"
+   ],
+   "Sucul ia forma cănii.",
+   "🧃"
+  ],
+  [
+   "Cum stă suprafața unui lichid liniștit?",
+   "orizontală",
+   [
+    "înclinată",
+    "verticală",
+    "în valuri mari"
+   ],
+   "Suprafața lichidului liniștit e orizontală.",
+   "〰️"
+  ],
+  [
+   "Un solid are formă proprie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Solidul își păstrează forma.",
+   "🪨"
+  ],
+  [
+   "Lichidul are formă proprie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lichidul ia forma vasului.",
+   "🥛"
+  ],
+  [
+   "Gazul are volum propriu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Gazul umple tot spațiul.",
+   "💨"
+  ],
+  [
+   "Aerul este un gaz.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Aerul e un amestec de gaze.",
+   "💨"
+  ],
+  [
+   "Apa poate fi în toate cele trei stări.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Gheață, apă lichidă și vapori.",
+   "💧"
+  ],
+  [
+   "Ce stare a apei este gheața?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de vapori"
+   ],
+   "Gheața e apă solidă.",
+   "🧊"
+  ],
+  [
+   "Ce stare a apei sunt vaporii?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă",
+    "de gheață"
+   ],
+   "Vaporii sunt apă gazoasă.",
+   "♨️"
+  ],
+  [
+   "Ce stare a apei curge din robinet?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "de gheață"
+   ],
+   "Apa de la robinet e lichidă.",
+   "🚰"
+  ],
+  [
+   "Ce se întâmplă cu mirosul de parfum deschis într-un colț?",
+   "se împrăștie în toată camera",
+   [
+    "rămâne doar în sticlă",
+    "cade pe podea",
+    "se face lichid"
+   ],
+   "Gazele se împrăștie peste tot.",
+   "🌸"
+  ],
+  [
+   "Ce aer apăsăm în pompa de bicicletă?",
+   "aer strâns",
+   [
+    "apă",
+    "ulei",
+    "nisip"
+   ],
+   "Gazele se pot strânge.",
+   "🚲"
+  ],
+  [
+   "Ce putem face cu un gaz în pompă?",
+   "să-l strângem",
+   [
+    "să-l tăiem",
+    "să-l rupem",
+    "să-l pictăm"
+   ],
+   "Gazul se poate strânge.",
+   "🚲"
+  ],
+  [
+   "Ce putem face cu un solid, fără să-și piardă forma bucățile?",
+   "să-l tăiem",
+   [
+    "să-l turnăm",
+    "să-l vărsăm",
+    "să-l împrăștiem"
+   ],
+   "Fiecare bucată își păstrează forma ei.",
+   "🔪"
+  ],
+  [
+   "Care este un lichid?",
+   "apa",
+   [
+    "piatra",
+    "gheața",
+    "lemnul"
+   ],
+   "Apa curge și ia forma vasului.",
+   "💧"
+  ],
+  [
+   "Care este un gaz?",
+   "aerul",
+   [
+    "sucul",
+    "nisipul",
+    "rigla"
+   ],
+   "Aerul e gaz.",
+   "💨"
+  ],
+  [
+   "Care este un solid?",
+   "lemnul",
+   [
+    "apa",
+    "laptele",
+    "aerul"
+   ],
+   "Lemnul are formă proprie.",
+   "🪵"
+  ],
+  [
+   "Ce stare are o lingură?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de vapori"
+   ],
+   "Lingura își păstrează forma.",
+   "🥄"
+  ],
+  [
+   "Ce stare are siropul?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "ca nisipul"
+   ],
+   "Siropul curge.",
+   "🍶"
+  ],
+  [
+   "Ce stare are aburul nevăzut din aer?",
+   "gazoasă",
+   [
+    "lichidă",
+    "solidă",
+    "ca gheața"
+   ],
+   "Vaporii nu se văd și sunt gaz.",
+   "♨️"
+  ],
+  [
+   "Care stare se vede cel mai greu?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă",
+    "toate la fel"
+   ],
+   "Gazele, ca aerul, nu se văd.",
+   "👀"
+  ],
+  [
+   "Ce stare are cel mai ușor de văzut formă proprie?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "niciuna"
+   ],
+   "Solidele au formă proprie.",
+   "🪨"
+  ],
+  [
+   "Pahar răsturnat în apă: de ce nu intră apa până sus?",
+   "e plin cu aer",
+   [
+    "e plin cu nisip",
+    "e spart",
+    "e prea mic"
+   ],
+   "Aerul ocupă loc în pahar.",
+   "🥛"
+  ],
+  [
+   "Laptele turnat în sticlă ia forma sticlei.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lichidele iau forma vasului.",
+   "🍼"
+  ],
+  [
+   "Mierea este solidă, pentru că e groasă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mierea curge, deci e lichidă.",
+   "🍯"
+  ],
+  [
+   "Ce stare are o cărămidă?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "ca uleiul"
+   ],
+   "Cărămida își păstrează forma.",
+   "🧱"
+  ],
+  [
+   "Ce stare are apa din lac vara?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "de gheață"
+   ],
+   "Vara apa lacului e lichidă.",
+   "🏞️"
+  ],
+  [
+   "Ce stare are apa din lac iarna, la suprafață?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de vapori"
+   ],
+   "Iarna lacul îngheață la suprafață.",
+   "❄️"
+  ],
+  [
+   "Ce stare are o bilă de sticlă?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "ca apa"
+   ],
+   "Bila își păstrează forma.",
+   "🔵"
+  ],
+  [
+   "Ce stare are sucul de portocale?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "ca piatra"
+   ],
+   "Sucul curge.",
+   "🍊"
+  ],
+  [
+   "Ce stare are aerul din anvelopă?",
+   "gazoasă",
+   [
+    "lichidă",
+    "solidă",
+    "ca uleiul"
+   ],
+   "Aerul e gaz.",
+   "🚗"
+  ],
+  [
+   "Ce corp are și formă proprie, și volum propriu?",
+   "solidul",
+   [
+    "lichidul",
+    "gazul",
+    "aerul"
+   ],
+   "Solidul le are pe amândouă.",
+   "📦"
+  ],
+  [
+   "Ce corp are volum propriu, dar nu formă proprie?",
+   "lichidul",
+   [
+    "solidul",
+    "gazul",
+    "piatra"
+   ],
+   "Lichidul își păstrează volumul, nu forma.",
+   "🥛"
+  ],
+  [
+   "Ce corp nu are nici formă, nici volum propriu?",
+   "gazul",
+   [
+    "solidul",
+    "lichidul",
+    "gheața"
+   ],
+   "Gazul umple tot.",
+   "💨"
+  ]
+ ],
+ "normal": [
+  [
+   "Torni un litru de apă dintr-o sticlă înaltă într-un castron lat. Cât apă ai?",
+   "tot un litru",
+   [
+    "mai puțin de un litru",
+    "mai mult de un litru",
+    "jumătate de litru"
+   ],
+   "Volumul lichidului rămâne același.",
+   "🥣"
+  ],
+  [
+   "Ce se schimbă când torni apa dintr-o sticlă într-un castron?",
+   "forma apei",
+   [
+    "volumul apei",
+    "culoarea apei",
+    "masa apei"
+   ],
+   "Lichidul ia forma noului vas.",
+   "🥣"
+  ],
+  [
+   "Pui o piatră dintr-un pahar într-o cutie. Ce se întâmplă cu forma ei?",
+   "rămâne aceeași",
+   [
+    "ia forma cutiei",
+    "curge pe fund",
+    "se întinde"
+   ],
+   "Solidele au formă proprie.",
+   "🪨"
+  ],
+  [
+   "De ce spunem că mierea e lichidă, deși e groasă?",
+   "curge și ia forma vasului",
+   [
+    "e dulce și lipicioasă",
+    "e galbenă",
+    "e făcută de albine"
+   ],
+   "Curge încet, dar curge.",
+   "🍯"
+  ],
+  [
+   "De ce nisipul nu este un lichid, deși se scurge?",
+   "fiecare grăunte e un solid",
+   [
+    "nisipul e ud",
+    "nisipul e galben",
+    "nisipul e greu"
+   ],
+   "Grăunțele au formă proprie.",
+   "🏖️"
+  ],
+  [
+   "De ce simțim mirosul de parfum în toată camera?",
+   "gazele se împrăștie peste tot",
+   [
+    "parfumul e lichid greu",
+    "nasul e foarte mare",
+    "camera e mică"
+   ],
+   "Gazul umple tot spațiul.",
+   "🌸"
+  ],
+  [
+   "De ce poți strânge aerul într-o pompă?",
+   "gazele se pot strânge",
+   [
+    "aerul e solid",
+    "aerul e lichid",
+    "pompa face aer"
+   ],
+   "Gazele se pot comprima.",
+   "🚲"
+  ],
+  [
+   "Cum arăți că un pahar „gol” e plin cu aer?",
+   "îl apeși cu gura în jos în apă",
+   [
+    "îl cântărești",
+    "îl privești cu lupa",
+    "îl umpli cu nisip"
+   ],
+   "Apa nu urcă până sus.",
+   "🥛"
+  ],
+  [
+   "Ce grupă are corpuri care curg?",
+   "lichidele",
+   [
+    "solidele",
+    "pietrele",
+    "metalele"
+   ],
+   "Lichidele curg.",
+   "🫗"
+  ],
+  [
+   "Ce grupă are corpuri cu formă proprie?",
+   "solidele",
+   [
+    "lichidele",
+    "gazele",
+    "vaporii"
+   ],
+   "Solidele își păstrează forma.",
+   "🪨"
+  ],
+  [
+   "Ce grupă are corpuri care umplu tot spațiul?",
+   "gazele",
+   [
+    "solidele",
+    "lichidele",
+    "pietrele"
+   ],
+   "Gazele se întind peste tot.",
+   "💨"
+  ],
+  [
+   "Care grupă conține doar solide?",
+   "piatră, riglă, cub de gheață",
+   [
+    "apă, riglă, aer",
+    "lapte, ulei, piatră",
+    "aer, vapori, piatră"
+   ],
+   "Toate au formă proprie.",
+   "🧊"
+  ],
+  [
+   "Care grupă conține doar lichide?",
+   "apă, lapte, ulei, suc",
+   [
+    "apă, piatră, aer",
+    "gheață, lapte, vapori",
+    "nisip, miere, aer"
+   ],
+   "Toate curg și iau forma vasului.",
+   "🥛"
+  ],
+  [
+   "Care grupă conține doar gaze?",
+   "aer, vapori de apă",
+   [
+    "aer, apă, gheață",
+    "vapori, ulei, piatră",
+    "nisip, aer, lapte"
+   ],
+   "Gazele nu au formă și volum propriu.",
+   "💨"
+  ],
+  [
+   "Care dintre acestea NU este lichid?",
+   "nisipul",
+   [
+    "mierea",
+    "uleiul",
+    "laptele"
+   ],
+   "Nisipul e format din grăunțe solide.",
+   "🏖️"
+  ],
+  [
+   "Care dintre acestea NU este solid?",
+   "uleiul",
+   [
+    "gheața",
+    "rigla",
+    "piatra"
+   ],
+   "Uleiul e lichid.",
+   "🫒"
+  ],
+  [
+   "Care dintre acestea NU este gaz?",
+   "apa din pahar",
+   [
+    "aerul",
+    "vaporii de apă",
+    "aerul din balon"
+   ],
+   "Apa din pahar e lichidă.",
+   "🥛"
+  ],
+  [
+   "Completează: Un solid are formă ___.",
+   "proprie",
+   [
+    "variabilă",
+    "de vas",
+    "de gaz"
+   ],
+   "Solidul își păstrează forma.",
+   "🪨"
+  ],
+  [
+   "Completează: Lichidul ia forma ___.",
+   "vasului",
+   [
+    "proprie",
+    "de cub",
+    "de sferă"
+   ],
+   "Lichidul curge în vas.",
+   "🫗"
+  ],
+  [
+   "Completează: Gazul umple tot ___ pe care îl găsește.",
+   "spațiul",
+   [
+    "vasul de jos",
+    "solidul",
+    "lichidul"
+   ],
+   "Gazul se întinde peste tot.",
+   "💨"
+  ],
+  [
+   "Completează: Suprafața unui lichid liniștit este ___.",
+   "orizontală",
+   [
+    "verticală",
+    "înclinată",
+    "rotundă"
+   ],
+   "Lichidul liniștit are suprafața orizontală.",
+   "〰️"
+  ],
+  [
+   "Completează: Apa poate fi gheață, apă lichidă și ___.",
+   "vapori",
+   [
+    "nisip",
+    "ulei",
+    "metal"
+   ],
+   "Apa are trei stări.",
+   "♨️"
+  ],
+  [
+   "Ce se întâmplă cu volumul unui solid dacă îl muți dintr-o cutie în alta?",
+   "rămâne același",
+   [
+    "crește",
+    "scade",
+    "dispare"
+   ],
+   "Solidele au volum propriu.",
+   "📦"
+  ],
+  [
+   "Ce se întâmplă cu aerul dintr-un balon când îl deschizi?",
+   "iese și se împrăștie",
+   [
+    "rămâne în formă de balon",
+    "cade pe jos",
+    "se face apă"
+   ],
+   "Gazul umple spațiul din jur.",
+   "🎈"
+  ],
+  [
+   "Ce se întâmplă dacă înclini un pahar cu apă?",
+   "suprafața rămâne orizontală",
+   [
+    "apa urcă pe o parte",
+    "apa stă înclinată",
+    "apa se face solidă"
+   ],
+   "Suprafața lichidului liniștit e orizontală.",
+   "🥛"
+  ],
+  [
+   "Rupi o bucată de pâine. Ce se întâmplă cu bucățile?",
+   "își păstrează forma",
+   [
+    "curg pe masă",
+    "se fac gaz",
+    "iau forma farfuriei"
+   ],
+   "Pâinea e solidă.",
+   "🍞"
+  ],
+  [
+   "Ce stare are fumul?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă",
+    "ca gheața"
+   ],
+   "Fumul se împrăștie ca un gaz.",
+   "💨"
+  ],
+  [
+   "Un gaz poate fi strâns în pompă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Gazele se pot strânge.",
+   "🚲"
+  ],
+  [
+   "Volumul unui lichid se schimbă dacă îl torni în alt vas.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se schimbă doar forma.",
+   "🫗"
+  ],
+  [
+   "Nisipul este lichid, pentru că se scurge.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fiecare grăunte este solid.",
+   "🏖️"
+  ],
+  [
+   "Ce face un lichid pus pe o masă plată?",
+   "se întinde",
+   [
+    "stă ca un cub",
+    "urcă în aer",
+    "se face piatră"
+   ],
+   "Lichidul nu are formă proprie.",
+   "💧"
+  ],
+  [
+   "Ce corp ia forma oricărui vas, dar nu îl umple tot?",
+   "lichidul",
+   [
+    "gazul",
+    "solidul",
+    "aerul"
+   ],
+   "Lichidul are volum propriu.",
+   "🥛"
+  ],
+  [
+   "Ce corp umple și cel mai mare vas, oricât de puțin ar fi?",
+   "gazul",
+   [
+    "lichidul",
+    "solidul",
+    "nisipul"
+   ],
+   "Gazul se întinde în tot vasul.",
+   "💨"
+  ],
+  [
+   "Ce stare au bulele din apa minerală?",
+   "gazoasă",
+   [
+    "lichidă",
+    "solidă",
+    "ca nisipul"
+   ],
+   "Bulele sunt gaz.",
+   "🫧"
+  ],
+  [
+   "Ce stare are gheața din congelator?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de abur"
+   ],
+   "Gheața e solidă.",
+   "🧊"
+  ],
+  [
+   "Ce stare are uleiul de măsline?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "de vapori"
+   ],
+   "Uleiul curge.",
+   "🫒"
+  ],
+  [
+   "Ce stare are un cui?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de miere"
+   ],
+   "Cuiul e solid.",
+   "🔩"
+  ],
+  [
+   "Un copil toarnă apă într-o sticlă în formă de pește. Ce formă are apa?",
+   "de pește",
+   [
+    "de cub",
+    "de pahar",
+    "rotundă"
+   ],
+   "Apa ia forma vasului.",
+   "🐟"
+  ],
+  [
+   "Unde e aer într-o cameră care pare goală?",
+   "peste tot",
+   [
+    "doar lângă geam",
+    "doar sus, pe tavan",
+    "nicăieri"
+   ],
+   "Aerul umple tot spațiul.",
+   "🏠"
+  ],
+  [
+   "Ce stare a apei apare la fiertul supei, deasupra oalei?",
+   "vaporii",
+   [
+    "gheața",
+    "zăpada",
+    "grindina"
+   ],
+   "Apa se transformă în vapori.",
+   "🍲"
+  ],
+  [
+   "Ce stare are o bucată de unt rece?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "ca apa"
+   ],
+   "Untul rece își păstrează forma.",
+   "🧈"
+  ],
+  [
+   "Ce stare are apa din acvariu?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "ca nisipul"
+   ],
+   "Apa din acvariu e lichidă.",
+   "🐠"
+  ],
+  [
+   "Ce stare are pietrișul din acvariu?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "ca apa"
+   ],
+   "Pietrișul e solid.",
+   "🐠"
+  ],
+  [
+   "Ce stare au bulele care ies din pompa acvariului?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă",
+    "ca pietrele"
+   ],
+   "Bulele sunt aer.",
+   "🫧"
+  ],
+  [
+   "Ce se întâmplă cu un cub de lemn pus în apă?",
+   "își păstrează forma",
+   [
+    "ia forma apei",
+    "se face lichid",
+    "se face gaz"
+   ],
+   "Lemnul e solid.",
+   "🪵"
+  ],
+  [
+   "Câte stări diferite vezi într-un pahar cu apă, gheață și bule?",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Gheața e solidă, apa lichidă, bulele gaz.",
+   "🥤"
+  ],
+  [
+   "Ce stare au picăturile de ploaie?",
+   "lichidă",
+   [
+    "gazoasă, ca aerul",
+    "solidă, ca grindina",
+    "de vapori nevăzuți"
+   ],
+   "Ploaia e apă lichidă.",
+   "🌧️"
+  ],
+  [
+   "Ce stare are fulgul de zăpadă?",
+   "solidă",
+   [
+    "lichidă, ca ploaia",
+    "gazoasă, ca aerul",
+    "ca uleiul de măsline"
+   ],
+   "Zăpada e apă solidă.",
+   "❄️"
+  ],
+  [
+   "Ce corp din bucătărie e gaz?",
+   "aburul de la oală",
+   [
+    "uleiul din sticlă",
+    "sarea din solniță",
+    "lingura de lemn"
+   ],
+   "Aburul este apă în stare gazoasă.",
+   "♨️"
+  ],
+  [
+   "Ce corp din clasă e lichid?",
+   "apa din sticla de pe bancă",
+   [
+    "tabla de pe perete",
+    "creta",
+    "aerul din clasă"
+   ],
+   "Apa curge și ia forma sticlei.",
+   "💧"
+  ],
+  [
+   "Ce corp din clasă e solid?",
+   "banca",
+   [
+    "apa din acvariu",
+    "aerul din clasă",
+    "mirosul de flori"
+   ],
+   "Banca are formă proprie.",
+   "🪑"
+  ],
+  [
+   "Ce stare au fulgii de ovăz din cutie?",
+   "solidă",
+   [
+    "lichidă, ca laptele",
+    "gazoasă",
+    "ca aburul din ceai"
+   ],
+   "Fiecare fulg e un mic solid.",
+   "🥣"
+  ],
+  [
+   "Ce se întâmplă cu laptele vărsat pe podea?",
+   "se întinde",
+   [
+    "stă ca un cub",
+    "urcă spre tavan",
+    "se face piatră"
+   ],
+   "Lichidul nu are formă proprie.",
+   "🥛"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce două proprietăți folosim ca să recunoaștem stările?",
+   "forma și volumul",
+   [
+    "culoarea și gustul",
+    "mirosul și culoarea",
+    "masa și culoarea"
+   ],
+   "Le recunoaștem după formă și volum.",
+   "📋"
+  ],
+  [
+   "Un corp își schimbă forma după vas, dar nu și volumul. Ce este?",
+   "un lichid",
+   [
+    "un solid",
+    "un gaz",
+    "o piatră"
+   ],
+   "Lichidul are volum propriu, formă nu.",
+   "🫗"
+  ],
+  [
+   "Un corp nu are nici formă, nici volum propriu. Ce este?",
+   "un gaz",
+   [
+    "un lichid",
+    "un solid",
+    "o rigla"
+   ],
+   "Gazul umple tot spațiul.",
+   "💨"
+  ],
+  [
+   "Un corp are formă și volum proprii. Ce este?",
+   "un solid",
+   [
+    "un lichid",
+    "un gaz",
+    "un abur"
+   ],
+   "Solidul le are pe amândouă.",
+   "🧱"
+  ],
+  [
+   "Ai 1 litru de suc. Îl torni în 4 pahare egale. Câți mililitri are fiecare?",
+   "250",
+   [
+    "100",
+    "400",
+    "500"
+   ],
+   "1000 : 4 = 250 ml.",
+   "🧃"
+  ],
+  [
+   "Torni 200 ml de lapte dintr-o cană într-un castron, apoi în alt castron. Câți mililitri sunt la final?",
+   "200",
+   [
+    "100",
+    "400",
+    "0"
+   ],
+   "Volumul lichidului nu se schimbă.",
+   "🥛"
+  ],
+  [
+   "Ai un balon cu aer. Îl muți într-o cutie mare și îl spargi. Ce se întâmplă cu aerul?",
+   "umple toată cutia",
+   [
+    "rămâne în formă de balon",
+    "cade la fundul cutiei",
+    "se face lichid"
+   ],
+   "Gazul umple tot spațiul.",
+   "🎈"
+  ],
+  [
+   "De ce putem umfla o minge mai tare, pompând mai mult aer în ea?",
+   "gazele se pot strânge",
+   [
+    "aerul e solid",
+    "aerul se topește",
+    "mingea crește singură"
+   ],
+   "Aerul se strânge în minge.",
+   "⚽"
+  ],
+  [
+   "De ce nu poți strânge apa dintr-o seringă închisă, cum strângi aerul?",
+   "lichidele nu se strâng ușor",
+   [
+    "apa e prea ușoară",
+    "apa e solidă",
+    "seringa e prea mare"
+   ],
+   "Lichidele au volum propriu.",
+   "💉"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "mierea este lichidă",
+   [
+    "mierea este gaz",
+    "mierea este solidă",
+    "mierea nu are volum"
+   ],
+   "Mierea curge și ia forma borcanului.",
+   "✅"
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "nisipul e format din solide mici",
+   [
+    "nisipul e un lichid",
+    "nisipul e un gaz",
+    "nisipul nu are formă"
+   ],
+   "Fiecare grăunte e solid.",
+   "✅"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "lichidul are formă proprie",
+   [
+    "solidul are formă proprie",
+    "gazul umple tot spațiul",
+    "lichidul curge"
+   ],
+   "Lichidul ia forma vasului.",
+   "❌"
+  ],
+  [
+   "Care afirmație este greșită?",
+   "gazul are volum propriu",
+   [
+    "solidul are volum propriu",
+    "lichidul are volum propriu",
+    "gazul se poate strânge"
+   ],
+   "Gazul umple tot spațiul.",
+   "❌"
+  ],
+  [
+   "Care pereche este corectă?",
+   "aer – gaz",
+   [
+    "lapte – solid",
+    "piatră – lichid",
+    "ulei – gaz"
+   ],
+   "Aerul e gaz.",
+   "✅"
+  ],
+  [
+   "Care pereche este greșită?",
+   "miere – solid",
+   [
+    "gheață – solid",
+    "ulei – lichid",
+    "vapori – gaz"
+   ],
+   "Mierea e lichidă.",
+   "❌"
+  ],
+  [
+   "Care pereche este greșită?",
+   "nisip – lichid",
+   [
+    "piatră – solid",
+    "suc – lichid",
+    "aer – gaz"
+   ],
+   "Nisipul e format din solide.",
+   "❌"
+  ],
+  [
+   "Ce se întâmplă cu suprafața apei dintr-o sticlă când o înclini?",
+   "rămâne orizontală",
+   [
+    "se înclină cu sticla",
+    "devine verticală",
+    "dispare"
+   ],
+   "Suprafața lichidului liniștit stă orizontală.",
+   "🍶"
+  ],
+  [
+   "Cum dovedești că o pungă „goală”, închisă, are aer în ea?",
+   "o strângi și simți că se opune",
+   [
+    "o pui pe balanță",
+    "o privești la lumină",
+    "o tai cu foarfeca"
+   ],
+   "Aerul ocupă loc și se opune.",
+   "🛍️"
+  ],
+  [
+   "Un copil spune: „Aerul nu e nimic, că nu se vede.” Ce experiment îi arăți?",
+   "paharul răsturnat în apă",
+   [
+    "apa turnată în castron",
+    "piatra pusă în cutie",
+    "un cub de gheață"
+   ],
+   "Apa nu intră, pentru că e aer în pahar.",
+   "🥛"
+  ],
+  [
+   "Care este „intrusul”: lapte, ulei, miere, nisip?",
+   "nisipul",
+   [
+    "laptele",
+    "uleiul",
+    "mierea"
+   ],
+   "Nisipul e solid, celelalte lichide.",
+   "❌"
+  ],
+  [
+   "Care este „intrusul”: piatră, riglă, gheață, apă?",
+   "apa",
+   [
+    "piatra",
+    "rigla",
+    "gheața"
+   ],
+   "Apa e lichidă, celelalte solide.",
+   "❌"
+  ],
+  [
+   "Care este „intrusul”: aer, vapori, fum, suc?",
+   "sucul",
+   [
+    "aerul",
+    "vaporii",
+    "fumul"
+   ],
+   "Sucul e lichid, celelalte gaze.",
+   "❌"
+  ],
+  [
+   "De ce făina se toarnă ca un lichid, dar e solidă?",
+   "e făcută din grăunțe mici solide",
+   [
+    "e făcută din apă",
+    "e un gaz alb",
+    "ia forma oricui"
+   ],
+   "Ca nisipul, fiecare grăunte e solid.",
+   "🌾"
+  ],
+  [
+   "Ce s-ar întâmpla cu un cub de gheață scos din congelator vara?",
+   "ar deveni lichid",
+   [
+    "ar deveni gaz imediat",
+    "ar rămâne cub mereu",
+    "s-ar face nisip"
+   ],
+   "Gheața se topește la căldură.",
+   "🧊"
+  ],
+  [
+   "Apa dintr-un ibric care fierbe scade. Unde a dispărut o parte din ea?",
+   "a devenit vapori",
+   [
+    "a intrat în ibric",
+    "s-a făcut gheață",
+    "s-a făcut nisip"
+   ],
+   "Apa trece în stare gazoasă.",
+   "♨️"
+  ],
+  [
+   "Ce stări ale apei poți vedea într-o zi de iarnă cu soare, lângă un lac?",
+   "gheață și apă lichidă",
+   [
+    "doar vapori",
+    "doar nisip",
+    "doar ulei"
+   ],
+   "Lacul înghețat și apa de sub gheață.",
+   "❄️"
+  ],
+  [
+   "Un pahar are 300 ml de apă. Torni tot într-un vas gradat. Ce arată vasul?",
+   "300 ml",
+   [
+    "200 ml",
+    "400 ml",
+    "0 ml"
+   ],
+   "Volumul lichidului rămâne același.",
+   "🧪"
+  ],
+  [
+   "Ai 2 pahare cu câte 150 ml de suc. Le torni într-o sticlă. Câți mililitri ai?",
+   "300",
+   [
+    "150",
+    "200",
+    "450"
+   ],
+   "150 + 150 = 300 ml.",
+   "🍶"
+  ],
+  [
+   "De ce nu putem turna o piatră dintr-un pahar ca pe apă?",
+   "piatra are formă proprie",
+   [
+    "piatra e prea mică",
+    "paharul e solid",
+    "piatra e lichidă"
+   ],
+   "Solidele nu curg.",
+   "🪨"
+  ],
+  [
+   "De ce gazele sunt greu de văzut?",
+   "multe nu au culoare",
+   [
+    "sunt foarte grele",
+    "stau doar în sticle",
+    "sunt mereu reci"
+   ],
+   "Aerul și vaporii nu au culoare.",
+   "👀"
+  ],
+  [
+   "Ce corp își schimbă și forma, și volumul după vasul în care e pus?",
+   "un gaz",
+   [
+    "un lichid",
+    "un solid",
+    "un cub de gheață"
+   ],
+   "Gazul umple tot vasul.",
+   "💨"
+  ],
+  [
+   "Turnăm aceeași cantitate de apă într-un pahar îngust și unul lat. Unde e nivelul mai sus?",
+   "în paharul îngust",
+   [
+    "în paharul lat",
+    "la fel în amândouă",
+    "nu se poate spune"
+   ],
+   "Același volum urcă mai sus într-un vas îngust.",
+   "🥛"
+  ],
+  [
+   "Ce stare de agregare are o lumânare rece?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de vapori"
+   ],
+   "Ceara rece își păstrează forma.",
+   "🕯️"
+  ],
+  [
+   "Ce stare are ceara topită din jurul fitilului?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "de gheață"
+   ],
+   "Ceara topită curge.",
+   "🕯️"
+  ],
+  [
+   "Ce două stări vezi la o lumânare aprinsă?",
+   "solidă și lichidă",
+   [
+    "doar gazoasă",
+    "doar solidă",
+    "doar lichidă"
+   ],
+   "Ceara rece e solidă, cea de lângă flacără lichidă.",
+   "🕯️"
+  ],
+  [
+   "Un copil pune o bucată de ciocolată la soare. Ce stare va avea după un timp?",
+   "lichidă",
+   [
+    "gazoasă",
+    "tot tare",
+    "de nisip"
+   ],
+   "Ciocolata se topește la căldură.",
+   "🍫"
+  ],
+  [
+   "Ce stare a corpurilor se poate strânge cel mai ușor?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă",
+    "niciuna"
+   ],
+   "Gazele se pot strânge.",
+   "🚲"
+  ],
+  [
+   "Ce stare a corpurilor are mereu suprafața orizontală când e liniștită?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "niciuna"
+   ],
+   "Suprafața lichidelor liniștite e orizontală.",
+   "〰️"
+  ],
+  [
+   "Cum poți arăta că un lichid își păstrează volumul?",
+   "îl torni între vase gradate",
+   [
+    "îl pui pe o riglă",
+    "îl cântărești cu mâna",
+    "îl privești la soare"
+   ],
+   "Vasul gradat arată același volum.",
+   "🧪"
+  ],
+  [
+   "Câte stări diferite are apa într-un pahar cu cuburi de gheață, deasupra căruia nu se vede nimic?",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Gheață, apă lichidă și vapori nevăzuți.",
+   "🥤"
+  ],
+  [
+   "Ce stare a corpurilor se împrăștie cel mai repede într-o cameră?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă",
+    "toate la fel"
+   ],
+   "Mirosurile, adică gazele, se împrăștie.",
+   "🌸"
+  ],
+  [
+   "Ce s-ar întâmpla dacă torni apă într-un vas mai mic decât volumul ei?",
+   "ar da pe dinafară",
+   [
+    "s-ar strânge în vas",
+    "și-ar micșora volumul",
+    "s-ar face solidă"
+   ],
+   "Volumul lichidului nu se micșorează.",
+   "🫗"
+  ],
+  [
+   "Ai 500 ml de apă și un vas de 300 ml. Câți mililitri dau pe dinafară?",
+   "200",
+   [
+    "300",
+    "500",
+    "800"
+   ],
+   "500 - 300 = 200 ml.",
+   "🫗"
+  ],
+  [
+   "De ce o minge plină cu apă e mai grea decât una plină cu aer?",
+   "apa are masă mai mare",
+   [
+    "aerul e mai greu",
+    "mingea cu aer e mai mare",
+    "nu e nicio diferență"
+   ],
+   "Același volum, dar apa e mai grea.",
+   "⚽"
+  ],
+  [
+   "Ce înseamnă „volum propriu”?",
+   "ocupă mereu același loc",
+   [
+    "ia forma vasului",
+    "umple tot spațiul",
+    "se strânge oricât"
+   ],
+   "Solidele și lichidele au volum propriu.",
+   "📦"
+  ],
+  [
+   "Ce stare a corpurilor descrie fraza: „curge, dar ocupă mereu același loc”?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "niciuna"
+   ],
+   "Lichidul curge, dar își păstrează volumul.",
+   "🫗"
+  ],
+  [
+   "Ce stare a corpurilor descrie fraza: „nu curge, își ține forma”?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "niciuna"
+   ],
+   "Solidul are formă proprie.",
+   "🧱"
+  ],
+  [
+   "Ce stare a corpurilor descrie fraza: „umple orice vas, se strânge în pompă”?",
+   "gazoasă",
+   [
+    "lichidă",
+    "solidă",
+    "niciuna"
+   ],
+   "Gazul umple tot și se poate strânge.",
+   "💨"
+  ],
+  [
+   "Un pahar cu apă stă pe masă și apa scade după câteva zile. În ce stare a trecut apa?",
+   "gazoasă",
+   [
+    "solidă",
+    "tot lichidă, în pahar",
+    "în nisip"
+   ],
+   "Apa s-a evaporat, a devenit vapori.",
+   "☀️"
+  ],
+  [
+   "Care exemplu arată că un solid poate fi rupt în bucăți care își păstrează forma?",
+   "o ciocolată ruptă",
+   [
+    "un pahar cu apă vărsat",
+    "un balon spart",
+    "parfum împrăștiat"
+   ],
+   "Fiecare bucată de ciocolată își ține forma.",
+   "🍫"
+  ]
+ ]
+}
