@@ -112,7 +112,7 @@
 ["Numere: 40, 72, 135, 351, 500, 77, 209. Câte nu sunt nici pare, nici mai mari decât 100?","1",["0","2","3"],"Impar și sub 100: doar 77."],
 ["Numere: 40, 72, 135, 351, 500, 77, 209. Câte nu sunt impare?","3",["4","2","7"],"Pare: 40, 72, 500."],
 ["Numărul ascuns e între 200 și 300, se termină cu 0 sau 5, nu e impar, iar cifra zecilor nu e pară. Care e, dintre 240, 250, 260, 205?","250",["240","260","205"],"205 e impar. 240 și 260 au zecile pare. Rămâne 250.","🔎"],
-["Numărul ascuns e între 100 și 200, e par și cifra zecilor e 5. Dintre 150, 152, 135, 250, care se potrivesc toate condițiile?","150 și 152",["doar 150","doar 135","150, 152 și 250"],"250 nu e sub 200, 135 e impar.","🔎"],
+["Numărul ascuns e între 100 și 200, e par și cifra zecilor e 5. Dintre 150, 152, 135, 250, care se potrivesc cu toate condițiile?","150 și 152",["doar 150","doar 135","150, 152 și 250"],"250 nu e sub 200, 135 e impar.","🔎"],
 ["Sunt un număr de două cifre, mai mare decât 90, impar și nu mă termin cu 1, 3, 5 sau 7. Ce număr sunt?","99",["97","91","98"],"Impare peste 90: 91, 93, 95, 97, 99. Rămâne 99.","🔎"],
 ["Sunt între 400 și 500, cifra unităților e 0 și cifra zecilor e mai mare decât 8. Ce număr sunt?","490",["480","409","500"],"Zecile 9, unitățile 0: 490.","🔎"],
 ["Sunt un număr par între 20 și 30, dar nu sunt 22, 24 sau 26. Câte numere se potrivesc?","1",["2","0","3"],"Rămâne doar 28.","🔎"],
