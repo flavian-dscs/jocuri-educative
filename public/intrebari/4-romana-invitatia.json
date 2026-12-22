@@ -1,0 +1,1658 @@
+{
+ "id": "4-romana-invitatia",
+ "titlu": "Invitația: la o zi de naștere, la film, la picnic",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce este o invitație?",
+   "un text prin care chemi pe cineva la un eveniment",
+   [
+    "o poveste despre o petrecere de demult",
+    "o listă cu cadourile primite",
+    "un afiș lipit pe ușa școlii"
+   ],
+   "Invitația cheamă o persoană anume la un eveniment."
+  ],
+  [
+   "La ce trei întrebări răspunde orice invitație?",
+   "Ce? Când? Unde?",
+   [
+    "Cine a scris? Cât costă? De ce?",
+    "Cât de lungă e? Ce culoare are? Cine o citește?",
+    "Câți ani am? Ce mănânc? Unde dorm?"
+   ],
+   "Evenimentul, data și ora, locul."
+  ],
+  [
+   "Ce semn punem după formula de adresare „Dragă Ștefan”?",
+   "virgula",
+   [
+    "punctul",
+    "semnul întrebării",
+    "două puncte și linie"
+   ],
+   "După adresare punem virgulă."
+  ],
+  [
+   "Ce formulă de adresare e potrivită pentru un coleg?",
+   "Dragă Andrei,",
+   [
+    "Stimate domnule Andrei,",
+    "Bună ziua, cetățene,",
+    "Către toți locuitorii,"
+   ],
+   "Pentru un coleg folosim „Dragă…”."
+  ],
+  [
+   "Ce scriem la sfârșitul invitației?",
+   "semnătura",
+   [
+    "titlul",
+    "data nașterii mele",
+    "adresa de email a școlii"
+   ],
+   "Cel care invită se semnează."
+  ],
+  [
+   "Ce este intervalul orar?",
+   "ora de început și ora de sfârșit",
+   [
+    "doar ora la care începe",
+    "doar ziua săptămânii",
+    "numărul de invitați"
+   ],
+   "De la ora 15 la ora 18, de exemplu."
+  ],
+  [
+   "De ce scrie Irina și ora la care se termină petrecerea?",
+   "ca părinții să știe când vin",
+   [
+    "ca invitații să plece mai devreme",
+    "ca să fie invitația mai lungă",
+    "ca să se știe câți ani are"
+   ],
+   "Părinții știu când să-l ia pe Andrei."
+  ],
+  [
+   "Ce temă are petrecerea Irinei?",
+   "pirații",
+   [
+    "zânele",
+    "dinozaurii",
+    "fotbalul"
+   ],
+   "Tema petrecerii: pirații."
+  ],
+  [
+   "Ce trebuie să aducă Andrei la petrecerea cu pirați?",
+   "o eșarfă de pirat",
+   [
+    "o minge de fotbal",
+    "o pălărie de vrăjitor",
+    "o pereche de patine"
+   ],
+   "Tema ne spune cum să ne pregătim."
+  ],
+  [
+   "Ce arată tema unei petreceri?",
+   "cum va fi petrecerea",
+   [
+    "cât costă cadoul",
+    "cine plătește tortul",
+    "când se termină școala"
+   ],
+   "Invitatul se poate pregăti."
+  ],
+  [
+   "Cum scriem titlul filmului în invitație?",
+   "între ghilimele",
+   [
+    "cu litere mici",
+    "între paranteze",
+    "fără niciun semn"
+   ],
+   "Titlul filmului stă între ghilimele."
+  ],
+  [
+   "Ce informație scriem doar într-o invitație la film?",
+   "titlul filmului",
+   [
+    "data evenimentului",
+    "semnătura",
+    "formula de adresare"
+   ],
+   "Celelalte apar în orice invitație."
+  ],
+  [
+   "Ce este punctul de întâlnire?",
+   "locul și ora în care ne vedem",
+   [
+    "locul unde se vând bilete la film",
+    "ora la care se termină filmul",
+    "adresa de acasă a invitatului"
+   ],
+   "Ne vedem acolo înainte de eveniment."
+  ],
+  [
+   "De ce se întâlnesc copiii la 10:30, dacă filmul începe la 11?",
+   "ca să intre înainte de film",
+   [
+    "ca să plece înainte de film",
+    "pentru că sala se închide la 10:30",
+    "ca să mănânce la restaurant"
+   ],
+   "Mai e nevoie de timp pentru bilete și locuri."
+  ],
+  [
+   "Cine o însoțește pe Daria la film?",
+   "mama lui Victor",
+   [
+    "bunica Dariei",
+    "învățătoarea",
+    "un vecin"
+   ],
+   "Victor scrie că îi însoțește mama lui."
+  ],
+  [
+   "De ce scrie Sara „Vă invit”, nu „Te invit”?",
+   "invită mai mulți prieteni",
+   [
+    "invită o singură prietenă",
+    "vrea să fie mai scurt",
+    "așa se scrie la film"
+   ],
+   "„Vă” se folosește pentru mai mulți."
+  ],
+  [
+   "Ce formulă de adresare folosește Sara pentru mai mulți prieteni?",
+   "Dragi prieteni,",
+   [
+    "Dragă prietene,",
+    "Dragă prietenă,",
+    "Stimate domn,"
+   ],
+   "Pentru mai mulți: „Dragi…”."
+  ],
+  [
+   "Ce scrie Sara pentru fiecare invitat la picnic?",
+   "ce aduce fiecare",
+   [
+    "ce cadou vrea ea",
+    "ce film văd",
+    "ce temă are petrecerea"
+   ],
+   "La picnic fiecare contribuie cu ceva."
+  ],
+  [
+   "Ce le amintește Sara prietenilor să aducă, pentru soare?",
+   "șepci",
+   [
+    "umbrele de ploaie",
+    "mănuși",
+    "fulare"
+   ],
+   "Șepcile apără de soare."
+  ],
+  [
+   "Ce este planul pentru ploaie?",
+   "ce facem dacă plouă",
+   [
+    "o hartă a norilor",
+    "o umbrelă mare",
+    "o poezie despre ploaie"
+   ],
+   "Spunem dinainte ce se întâmplă dacă plouă."
+  ],
+  [
+   "Sâmbătă dimineață plouă. Ce fac prietenii Sarei?",
+   "vin duminică, la aceeași oră",
+   [
+    "vin sâmbătă oricum, cu umbrele",
+    "rămân acasă și nu mai vin deloc",
+    "merg la film în loc de picnic"
+   ],
+   "Așa spune planul pentru ploaie."
+  ],
+  [
+   "Cine merge cu copiii la picnic și la film?",
+   "un adult",
+   [
+    "nimeni",
+    "doar copiii",
+    "un frate mic"
+   ],
+   "Copiii merg mereu cu un adult."
+  ],
+  [
+   "Cui dăm invitația cu adresa și ora?",
+   "doar celor invitați",
+   [
+    "tuturor, pe internet",
+    "oricui de pe stradă",
+    "unui joc de pe telefon"
+   ],
+   "Adresa și ora sunt date personale."
+  ],
+  [
+   "Pot să pun invitația cu adresa mea pe internet, pentru toată lumea?",
+   "nu",
+   [
+    "da"
+   ],
+   "Adresa e o dată personală."
+  ],
+  [
+   "Ce este rugămintea de confirmare?",
+   "cererea de a răspunde dacă vii",
+   [
+    "cererea de a aduce un cadou mare",
+    "rugămintea de a nu întârzia",
+    "lista cu invitații"
+   ],
+   "Organizatorul vrea să știe câți vin."
+  ],
+  [
+   "Ce înseamnă „confirm”?",
+   "spun că vin",
+   [
+    "spun că nu vin niciodată",
+    "spun cât costă",
+    "spun ce cadou aduc"
+   ],
+   "A confirma înseamnă a spune sigur."
+  ],
+  [
+   "Care rând e o rugăminte de confirmare?",
+   "Te rog să-mi spui până vineri dacă vii.",
+   [
+    "Petrecerea începe la ora 15.",
+    "Te aștept cu drag!",
+    "Adresa e Strada Florilor 5."
+   ],
+   "Cerem un răspuns."
+  ],
+  [
+   "Ce este termenul de confirmare?",
+   "ziua până la care răspunzi",
+   [
+    "ziua petrecerii",
+    "ora de început",
+    "ziua de naștere"
+   ],
+   "Răspunzi până atunci."
+  ],
+  [
+   "Care e o formulă de încheiere potrivită?",
+   "Te aștept cu drag!",
+   [
+    "Dragă Andrei,",
+    "Strada Teilor, nr. 3",
+    "De la ora 15 la ora 18"
+   ],
+   "Încheierea vine înainte de semnătură."
+  ],
+  [
+   "Care e un eveniment pentru care scrii o invitație?",
+   "ziua ta de naștere",
+   [
+    "ora de matematică",
+    "tema pentru acasă",
+    "vacanța de iarnă a altcuiva"
+   ],
+   "Invităm prieteni la ziua noastră."
+  ],
+  [
+   "Unde se ține de obicei o zi de naștere acasă?",
+   "la adresa celui care invită",
+   [
+    "la cinematograf",
+    "în parc",
+    "la școală"
+   ],
+   "Scriem adresa completă."
+  ],
+  [
+   "De ce scrie Bianca adresa completă?",
+   "petrecerea e acasă la ea",
+   [
+    "ca să se laude cu casa",
+    "ca să vină oricine",
+    "ca să știe poștașul"
+   ],
+   "Invitații trebuie să găsească locul."
+  ],
+  [
+   "Unde are loc un picnic?",
+   "afară, în natură",
+   [
+    "la cinematograf",
+    "în clasă",
+    "într-un magazin"
+   ],
+   "Picnicul se ține în aer liber."
+  ],
+  [
+   "Ce lăsăm în urmă după un picnic?",
+   "locul curat",
+   [
+    "gunoaiele pe iarbă",
+    "focul aprins",
+    "resturile de mâncare"
+   ],
+   "Avem grijă de natură."
+  ],
+  [
+   "Ce înseamnă „a însoți”?",
+   "a merge împreună cu cineva",
+   [
+    "a pleca de lângă cineva",
+    "a cumpăra bilete",
+    "a se întâlni târziu"
+   ],
+   "Adultul îi însoțește pe copii."
+  ],
+  [
+   "Cine cumpără biletele la film, în invitația lui Victor?",
+   "e scris în invitație",
+   [
+    "nimeni nu știe",
+    "doar Daria",
+    "vânzătorul"
+   ],
+   "Victor scrie cine cumpără biletele."
+  ],
+  [
+   "De ce scrie Victor cât durează filmul?",
+   "ca părinții să știe când se întoarce Daria",
+   [
+    "ca să fie invitația mai lungă",
+    "ca să ghicim titlul",
+    "ca să știm prețul"
+   ],
+   "Durata ajută la planificare."
+  ],
+  [
+   "Un afiș se adresează...",
+   "oricui îl citește",
+   [
+    "doar unei persoane anume",
+    "doar bunicilor",
+    "doar profesorilor"
+   ],
+   "Invitația e pentru cineva anume, afișul pentru toți."
+  ],
+  [
+   "O invitație se adresează...",
+   "unor persoane anume",
+   [
+    "oricui trece pe stradă",
+    "tuturor oamenilor din oraș",
+    "nimănui"
+   ],
+   "Invităm persoane alese."
+  ],
+  [
+   "Ce trebuie să conțină data unei invitații?",
+   "ziua, luna și, uneori, ziua săptămânii",
+   [
+    "doar anul",
+    "doar ora",
+    "doar luna"
+   ],
+   "„Sâmbătă, 17 mai.”"
+  ],
+  [
+   "Care e o oră exactă?",
+   "ora 16:00",
+   [
+    "după-amiază",
+    "mai încolo",
+    "pe la prânz, cam"
+   ],
+   "Ora exactă nu lasă loc de ghicit."
+  ],
+  [
+   "Ce pui la sfârșitul unei invitații, după încheiere?",
+   "numele tău",
+   [
+    "numele filmului",
+    "adresa școlii",
+    "lista de cumpărături"
+   ],
+   "Semnătura arată cine invită."
+  ],
+  [
+   "Care e un motiv bun ca să trimiți invitația din timp?",
+   "ca invitații să se poată pregăti",
+   [
+    "ca să o uite",
+    "ca să vină mai puțini",
+    "ca să nu răspundă"
+   ],
+   "Invitații au nevoie de timp."
+  ],
+  [
+   "La ce oră începe petrecerea Irinei?",
+   "la ora 15",
+   [
+    "la ora 18",
+    "la ora 12",
+    "la ora 10"
+   ],
+   "Intervalul: de la 15 la 18."
+  ],
+  [
+   "La ce oră se termină petrecerea Irinei?",
+   "la ora 18",
+   [
+    "la ora 15",
+    "la ora 20",
+    "la ora 16"
+   ],
+   "Petrecerea ține până la 18."
+  ],
+  [
+   "Cât timp ține petrecerea Irinei, de la 15 la 18?",
+   "3 ore",
+   [
+    "2 ore",
+    "18 ore",
+    "5 ore"
+   ],
+   "18 - 15 = 3 ore."
+  ],
+  [
+   "La ce oră începe filmul din invitația lui Victor?",
+   "la ora 11",
+   [
+    "la ora 10:30",
+    "la ora 15",
+    "la ora 12"
+   ],
+   "Punctul de întâlnire e la 10:30, filmul la 11."
+  ],
+  [
+   "Ce răspunzi politicos dacă vii?",
+   "Mulțumesc, vin cu drag!",
+   [
+    "Poate vin, poate nu.",
+    "Nu știu, vedem.",
+    "Bine, gata."
+   ],
+   "Confirmăm politicos."
+  ],
+  [
+   "Ce răspunzi politicos dacă nu poți veni?",
+   "Îmi pare rău, nu pot veni. Mulțumesc!",
+   [
+    "Nu vin, nu-mi place.",
+    "Nu.",
+    "Lasă-mă în pace."
+   ],
+   "Refuzăm cu scuze și mulțumiri."
+  ],
+  [
+   "Invitația se poate trimite și ca mesaj, cu ajutorul părinților.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Poate fi pe hârtie sau ca mesaj."
+  ],
+  [
+   "Ce verb folosim când chemăm pe cineva?",
+   "invit",
+   [
+    "refuz",
+    "uit",
+    "plec"
+   ],
+   "„Te invit la…”"
+  ],
+  [
+   "Ce scriem după numele evenimentului?",
+   "data și ora",
+   [
+    "numele bunicilor și al verilor",
+    "lista cu toate cadourile dorite",
+    "un desen cu tortul"
+   ],
+   "Spunem când are loc."
+  ],
+  [
+   "Cine primește invitația?",
+   "invitatul",
+   [
+    "organizatorul care o scrie",
+    "poștașul de la colțul străzii",
+    "vânzătorul de la cinema"
+   ],
+   "Invitatul e cel chemat."
+  ],
+  [
+   "Cine scrie invitația?",
+   "organizatorul",
+   [
+    "invitatul care o primește",
+    "părinții invitatului",
+    "profesorul de muzică"
+   ],
+   "Cel care organizează invită."
+  ],
+  [
+   "Ce înseamnă „a organiza” o petrecere?",
+   "a o pregăti",
+   [
+    "a merge la ea ca invitat",
+    "a o anula în ultima clipă",
+    "a nu spune nimănui de ea"
+   ],
+   "Organizatorul pregătește totul."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce informație scrie Bianca pentru că petrecerea e acasă la ea?",
+   "adresa completă",
+   [
+    "titlul filmului",
+    "planul pentru ploaie",
+    "ce aduce fiecare"
+   ],
+   "Invitații trebuie să găsească casa."
+  ],
+  [
+   "De ce îi cere Bianca lui Ștefan un tricou vechi?",
+   "la petrecere vor picta, se pot murdări",
+   [
+    "vrea să-i dea un tricou nou",
+    "tricoul vechi e cadoul ei",
+    "așa se cere la orice petrecere"
+   ],
+   "Tema petrecerii ne spune ce să aducem."
+  ],
+  [
+   "De ce trebuie să răspundă Ema până miercuri?",
+   "ca organizatorul să știe câți vin",
+   [
+    "ca să cumpere singură biletele",
+    "ca să-și aleagă hainele",
+    "ca să vină doar miercuri"
+   ],
+   "Termenul de confirmare ajută organizarea."
+  ],
+  [
+   "De ce scrie Rareș „Vă invit”, nu „Te invit”?",
+   "invită mai multe persoane",
+   [
+    "invită o singură persoană",
+    "e mai politicos cu un coleg",
+    "așa se scrie la ziua de naștere"
+   ],
+   "„Vă” e pentru mai mulți."
+  ],
+  [
+   "Plouă sâmbătă, pe 17 mai. Ce se întâmplă cu picnicul, dacă planul spune „duminică, aceeași oră”?",
+   "se mută duminică, 18 mai",
+   [
+    "se anulează pentru totdeauna",
+    "se ține sâmbătă oricum",
+    "se mută sâmbăta viitoare"
+   ],
+   "17 + 1 = 18 mai."
+  ],
+  [
+   "Nu poți merge la ziua unei colege. Care răspuns este politicos?",
+   "Mulțumesc pentru invitație! Îmi pare rău, sunt la bunici. La mulți ani!",
+   [
+    "Nu vin, am altceva mai bun de făcut sâmbătă, la mine acasă, cu verii mei.",
+    "Nu vin și gata.",
+    "Nu-mi plac petrecerile tale."
+   ],
+   "Mulțumim, ne cerem scuze, urăm ceva frumos."
+  ],
+  [
+   "„Sâmbătă, picnic în parcul orașului! Intrarea liberă pentru toți.” Ce fel de text este?",
+   "un afiș",
+   [
+    "o invitație",
+    "o carte poștală",
+    "o scrisoare"
+   ],
+   "E pentru toți, nu pentru cineva anume."
+  ],
+  [
+   "Care formulare este exactă?",
+   "sâmbătă, 17 mai, ora 10:00",
+   [
+    "într-o zi de săptămâna asta",
+    "cândva, dimineața",
+    "în weekend, pe la prânz"
+   ],
+   "Data și ora exacte."
+  ],
+  [
+   "Ce capcană e „Ne vedem cândva, dimineața”?",
+   "timpul spus vag",
+   [
+    "singularul amestecat cu pluralul",
+    "invitația confundată cu afișul",
+    "datele personale pe internet"
+   ],
+   "Timpul trebuie spus exact."
+  ],
+  [
+   "Ce poate scrie Iulia în loc de „Ne vedem acolo”?",
+   "Ne vedem la 10:30, la intrarea în cinema.",
+   [
+    "Ne vedem acolo, la film, cum am stabilit noi.",
+    "Ne vedem, știi tu unde.",
+    "Ne vedem cumva."
+   ],
+   "Punctul de întâlnire are loc și oră."
+  ],
+  [
+   "Ce capcană e: „Dragi prieteni, te invit la picnic”?",
+   "singularul amestecat cu pluralul",
+   [
+    "timpul spus vag",
+    "lipsa semnăturii",
+    "adresa greșită"
+   ],
+   "„Dragi prieteni” cere „vă invit”."
+  ],
+  [
+   "Vrei să inviți toată clasa la ziua ta. Ce faci mai întâi?",
+   "vorbești cu părinții",
+   [
+    "trimiți invitația pe internet",
+    "lipești un afiș pe stradă",
+    "anunți tot cartierul"
+   ],
+   "Părinții trebuie să știe și să fie de acord."
+  ],
+  [
+   "Am scris evenimentul, intervalul orar, locul și planul pentru ploaie. Ce rând mai lipsește?",
+   "rugămintea de confirmare",
+   [
+    "titlul filmului",
+    "tema petrecerii",
+    "lista de cadouri"
+   ],
+   "Și semnătura, dar întâi confirmarea."
+  ],
+  [
+   "Care este ordinea obișnuită a părților invitației?",
+   "adresare, eveniment, dată și loc, confirmare, încheiere, semnătură",
+   [
+    "semnătură, încheiere, adresare, eveniment, dată și loc, confirmare",
+    "eveniment, semnătură, adresare, loc",
+    "confirmare, adresare, semnătură, dată"
+   ],
+   "Începe cu adresarea și se termină cu semnătura."
+  ],
+  [
+   "Ce rând se potrivește doar în invitația la picnic?",
+   "Fiecare aduce câte o pătură și un fruct.",
+   [
+    "Filmul durează o oră și jumătate.",
+    "Biletele le cumpără mama.",
+    "Tema este „pirații”."
+   ],
+   "La picnic, fiecare contribuie."
+  ],
+  [
+   "Ce rând se potrivește doar în invitația la film?",
+   "Ne vedem la intrarea în cinematograf.",
+   [
+    "Fiecare aduce o pătură.",
+    "Dacă plouă, ne mutăm duminică.",
+    "Adresa mea e Strada Florilor 5."
+   ],
+   "Cinematograful e locul filmului."
+  ],
+  [
+   "Ce rând se potrivește doar în invitația la ziua de naștere?",
+   "Te aștept la mine acasă, să suflăm în lumânări!",
+   [
+    "Dacă plouă sâmbătă, ne mutăm duminică, la aceeași oră.",
+    "Ne vedem la intrarea în cinema.",
+    "Fiecare aduce un fruct."
+   ],
+   "Lumânările de pe tort sunt de ziua de naștere."
+  ],
+  [
+   "De ce scrie Sara „Vin și părinții mei”?",
+   "ca părinții invitaților să știe că e un adult",
+   [
+    "ca să vină mai mulți oameni",
+    "ca să aducă ei mâncarea",
+    "ca să nu vină invitații"
+   ],
+   "Siguranța copiilor contează."
+  ],
+  [
+   "Ce informație e importantă pentru părinții unui invitat la film?",
+   "cine îi însoțește și când se întorc",
+   [
+    "culoarea scaunelor din sală",
+    "numele actorilor",
+    "prețul floricelelor"
+   ],
+   "Părinții vor să știe că totul e în siguranță."
+  ],
+  [
+   "Cum se scrie corect titlul unui film în invitație?",
+   "„Aventura din pădure”",
+   [
+    "aventura din pădure",
+    "(Aventura din pădure)",
+    "-Aventura din pădure-"
+   ],
+   "Titlul are ghilimele și începe cu majusculă."
+  ],
+  [
+   "Care e diferența dintre afiș și invitație?",
+   "invitația e pentru cineva anume",
+   [
+    "afișul e pentru o singură persoană",
+    "invitația e lipită pe stradă",
+    "nu e nicio diferență"
+   ],
+   "Afișul e pentru oricine."
+  ],
+  [
+   "Ce înseamnă „a contribui” la picnic?",
+   "a aduce și tu ceva",
+   [
+    "a mânca tot ce aduc alții",
+    "a nu veni deloc",
+    "a pleca devreme"
+   ],
+   "Fiecare pune ceva de la el."
+  ],
+  [
+   "Ce formulă de adresare e pentru o singură prietenă?",
+   "Dragă Ioana,",
+   [
+    "Dragi prietene,",
+    "Dragi prieteni,",
+    "Dragă prieteni,"
+   ],
+   "„Dragă” + un nume."
+  ],
+  [
+   "Ce verb se potrivește pentru mai mulți invitați?",
+   "Vă aștept",
+   [
+    "Te aștept",
+    "Îl aștept",
+    "O aștept"
+   ],
+   "„Vă” e pentru mai mulți."
+  ],
+  [
+   "Ce verb se potrivește pentru un singur invitat?",
+   "Te aștept",
+   [
+    "Vă aștept",
+    "Îi aștept",
+    "Le aștept"
+   ],
+   "„Te” e pentru o persoană."
+  ],
+  [
+   "Ce înseamnă „interval orar 10–13”?",
+   "de la ora 10 la ora 13",
+   [
+    "la ora 10 și 13 minute",
+    "10 ore și 13 minute",
+    "doar ora 13"
+   ],
+   "Începe la 10, se termină la 13."
+  ],
+  [
+   "Câte ore ține un picnic de la 10:00 la 13:00?",
+   "3 ore",
+   [
+    "13 ore",
+    "2 ore",
+    "4 ore"
+   ],
+   "13 - 10 = 3."
+  ],
+  [
+   "Filmul începe la 11:00 și durează 2 ore. Când se termină?",
+   "la 13:00",
+   [
+    "la 12:00",
+    "la 11:20",
+    "la 14:00"
+   ],
+   "11 + 2 = 13."
+  ],
+  [
+   "Punctul de întâlnire e cu o jumătate de oră înainte de film, care începe la 16:00. La ce oră e întâlnirea?",
+   "15:30",
+   [
+    "16:30",
+    "15:00",
+    "16:00"
+   ],
+   "16:00 - 30 de minute = 15:30."
+  ],
+  [
+   "De ce e bine să scrii ce facem la petrecere?",
+   "ca invitații să se pregătească",
+   [
+    "ca să pară mai lungă",
+    "ca să nu vină nimeni",
+    "ca să ghicească ei"
+   ],
+   "De exemplu: jocuri, pictură."
+  ],
+  [
+   "Ce rând nu are ce căuta într-o invitație?",
+   "Ieri am luat zece la matematică.",
+   [
+    "Te aștept sâmbătă la ora 15.",
+    "Te rog să confirmi până joi.",
+    "Adresa: Strada Florilor 5."
+   ],
+   "Nu are legătură cu evenimentul."
+  ],
+  [
+   "Ce înseamnă „anulat”?",
+   "nu mai are loc",
+   [
+    "are loc mai devreme",
+    "are loc cu mai mulți invitați",
+    "are loc în altă culoare"
+   ],
+   "Evenimentul anulat nu se mai ține."
+  ],
+  [
+   "Cum anunți că s-a mutat picnicul?",
+   "trimiți un mesaj tuturor invitaților",
+   [
+    "nu spui nimic nimănui",
+    "lipești un afiș în alt oraș",
+    "îi suni doar pe unii"
+   ],
+   "Toți invitații trebuie să afle."
+  ],
+  [
+   "Ce scrie Victor în invitație ca să o liniștească pe mama Dariei?",
+   "că îi însoțește mama lui",
+   [
+    "că filmul e foarte lung",
+    "că nu știe încă unde e cinematograful",
+    "că vor merge singuri"
+   ],
+   "Prezența unui adult liniștește părinții."
+  ],
+  [
+   "De ce nu dăm adresa unui străin care întreabă pe internet unde e petrecerea?",
+   "e o dată personală",
+   [
+    "e prea lungă",
+    "e greu de scris",
+    "nu are cod poștal"
+   ],
+   "Datele personale nu se dau oricui."
+  ],
+  [
+   "Ce capcană face cine lipește o invitație cu adresa lui pe un panou din parc?",
+   "o transformă în afiș și dă date personale oricui",
+   [
+    "o face mai frumoasă și o vede mai multă lume",
+    "o trimite corect",
+    "nu face nicio greșeală"
+   ],
+   "Invitația e doar pentru cei invitați."
+  ],
+  [
+   "Care rând e un plan pentru ploaie bine scris?",
+   "Dacă plouă, ne vedem duminică, la aceeași oră, în același loc.",
+   [
+    "Sper să nu plouă, dar dacă plouă, mai vedem noi atunci ce facem cu toții.",
+    "Ploaia e urâtă.",
+    "Aduceți umbrele, poate."
+   ],
+   "Spune exact ce se întâmplă."
+  ],
+  [
+   "Ce rând arată grija pentru natură, la picnic?",
+   "Luăm cu noi saci pentru gunoi.",
+   [
+    "Facem foc oriunde vrem.",
+    "Rupem flori pentru buchete.",
+    "Lăsăm resturile pe iarbă."
+   ],
+   "Lăsăm locul curat."
+  ],
+  [
+   "Ce trebuie să știe invitatul ca să ajungă la timp la cinema?",
+   "ora și locul întâlnirii",
+   [
+    "numele actorilor",
+    "prețul floricelelor",
+    "culoarea sălii"
+   ],
+   "Punctul de întâlnire."
+  ],
+  [
+   "Care e o încheiere potrivită pentru o invitație la picnic?",
+   "Vă așteptăm cu drag!",
+   [
+    "Dragi prieteni,",
+    "Sâmbătă, 17 mai",
+    "Parcul Central"
+   ],
+   "Încheierea vine înainte de semnătură."
+  ],
+  [
+   "Ce înseamnă să refuzi „cu scuze”?",
+   "spui că îți pare rău că nu poți",
+   [
+    "spui că nu vrei, fără motiv",
+    "nu răspunzi deloc",
+    "râzi de invitație"
+   ],
+   "Refuzul politicos are scuze."
+  ],
+  [
+   "Cine semnează invitația la petrecerea Irinei?",
+   "Irina",
+   [
+    "Andrei",
+    "mama lui Andrei",
+    "învățătoarea"
+   ],
+   "Cel care invită semnează."
+  ],
+  [
+   "Cine este invitatul, în invitația scrisă de Irina?",
+   "Andrei",
+   [
+    "Irina",
+    "Victor",
+    "Daria"
+   ],
+   "Irina îl invită pe Andrei."
+  ],
+  [
+   "Cine este invitata lui Victor?",
+   "Daria",
+   [
+    "Sara",
+    "Irina",
+    "Bianca"
+   ],
+   "Victor o invită pe Daria la film."
+  ],
+  [
+   "Ce rând se potrivește în orice invitație?",
+   "data",
+   [
+    "titlul filmului între ghilimele",
+    "planul pentru ploaie, la picnic",
+    "tema cu pirați a petrecerii"
+   ],
+   "Data apare în orice invitație."
+  ],
+  [
+   "Ce rând nu are ce căuta la o invitație la film?",
+   "Aduceți o pătură.",
+   [
+    "Ne vedem la intrarea în cinematograf.",
+    "Vine și mama mea, cu biletele.",
+    "Filmul durează o oră și jumătate."
+   ],
+   "Pătura e pentru picnic."
+  ],
+  [
+   "Ce cuvânt e potrivit pentru „cel care invită”?",
+   "gazda",
+   [
+    "musafirul care vine la petrecere",
+    "invitatul care aduce cadoul",
+    "vecinul care nu știe nimic"
+   ],
+   "Gazda primește invitații."
+  ],
+  [
+   "Ce cuvânt e potrivit pentru „cel care vine în vizită”?",
+   "musafirul",
+   [
+    "gazda care organizează totul",
+    "poștașul care aduce invitația",
+    "vânzătorul de bilete"
+   ],
+   "Musafirul e invitatul."
+  ],
+  [
+   "Ce semn punem după „Te aștept cu drag”?",
+   "semnul exclamării",
+   [
+    "semnul întrebării, ca la o întrebare",
+    "virgula, ca după adresare",
+    "două puncte, ca la o listă"
+   ],
+   "Exclamarea arată bucuria."
+  ],
+  [
+   "Ce înseamnă „nu aduceți bani”?",
+   "nu e nevoie de bani",
+   [
+    "aduceți cât mai mulți bani pentru bilete",
+    "fiecare plătește pentru toți",
+    "biletele sunt foarte scumpe"
+   ],
+   "Biletele sunt deja plătite."
+  ],
+  [
+   "Ce faci după ce primești o invitație?",
+   "răspunzi",
+   [
+    "o arunci fără s-o citești până la capăt",
+    "o lipești pe stradă, ca afiș",
+    "o dai mai departe unui străin"
+   ],
+   "Răspundem politicos, la timp."
+  ],
+  [
+   "Ce oră e potrivită ca interval orar pentru o petrecere de copii?",
+   "15–18",
+   [
+    "22–2, toată noaptea, până dimineața",
+    "6–7 dimineața, înainte de școală",
+    "12–12, fără să se termine"
+   ],
+   "Un interval rezonabil, după-amiaza."
+  ],
+  [
+   "Unde scriem semnătura?",
+   "la final",
+   [
+    "la început, înaintea adresării",
+    "în mijloc, între dată și loc",
+    "pe plic, în locul adresei"
+   ],
+   "Semnătura încheie invitația."
+  ],
+  [
+   "Ce cuvânt e o formulă de încheiere?",
+   "Te aștept!",
+   [
+    "Dragă Andrei, la începutul invitației",
+    "sâmbătă, 17 mai, ora 15",
+    "Strada Florilor, nr. 5"
+   ],
+   "„Te aștept!” încheie invitația."
+  ],
+  [
+   "Care e un eveniment potrivit pentru o invitație la picnic?",
+   "o ieșire în parc",
+   [
+    "o oră de matematică la școală",
+    "o lucrare de control",
+    "o vizită la medic"
+   ],
+   "Picnicul e o ieșire în natură."
+  ]
+ ],
+ "greu": [
+  [
+   "Andrei primește: „Dragă Andrei, te invit sâmbătă la mine.” Ce întrebare își va pune?",
+   "La ce oră și la ce adresă?",
+   [
+    "Ce înseamnă „Dragă”?",
+    "Cine e Andrei?",
+    "De ce sâmbătă?"
+   ],
+   "Lipsesc ora și locul."
+  ],
+  [
+   "Care invitație la film e completă?",
+   "Dragă Daria, te invit sâmbătă, 10 mai, la filmul „Zmeul de hârtie”, ora 11:00, la Cinema Luceafărul. Ne vedem la 10:30 la intrare. Vine și mama. Răspunde-mi până joi! Victor",
+   [
+    "Dragă Daria, hai la un film! Victor",
+    "Dragă Daria, hai la un film sâmbătă, că e frumos! Victor",
+    "Film, sâmbătă, cinema."
+   ],
+   "Are toate părțile."
+  ],
+  [
+   "Ce lipsește din: „Dragi prieteni, vă invit la picnic sâmbătă, ora 10, în Parcul Mare. Răspundeți-mi până joi! Sara”?",
+   "ce aduce fiecare și planul pentru ploaie",
+   [
+    "data și ora picnicului, scrise în cifre exacte",
+    "adresarea",
+    "semnătura"
+   ],
+   "La picnic mai sunt nevoie de acestea."
+  ],
+  [
+   "Ce greșeli are: „Dragi colegi, te aștept la ziua mea, cândva sâmbătă.”?",
+   "pluralul amestecat și timpul vag",
+   [
+    "lipsa adresării",
+    "lipsa evenimentului",
+    "nicio greșeală"
+   ],
+   "„Dragi colegi” cere „vă aștept”; ora lipsește."
+  ],
+  [
+   "Cum îndrepți: „Dragă colegi, vă aștept la mine”?",
+   "Dragi colegi, vă aștept la mine.",
+   [
+    "Dragă colegi, te aștept la mine.",
+    "Dragă colegă, vă aștept la mine.",
+    "Dragi coleg, vă aștept."
+   ],
+   "„Dragi” se potrivește cu pluralul."
+  ],
+  [
+   "Ce greșeală are: „Te invit la filmul aventura din pădure.”?",
+   "titlul fără ghilimele și fără majusculă",
+   [
+    "lipsește verbul care arată ce face invitatul",
+    "e prea politicos",
+    "nu are nicio greșeală"
+   ],
+   "Titlul: „Aventura din pădure”."
+  ],
+  [
+   "Ce zi este picnicul mutat, dacă era sâmbătă, 31 mai, iar planul spune „a doua zi”?",
+   "duminică, 1 iunie",
+   [
+    "duminică, 32 mai",
+    "luni, 1 iunie, după sâmbătă",
+    "sâmbătă, 1 iunie"
+   ],
+   "Mai are 31 de zile; urmează 1 iunie."
+  ],
+  [
+   "Petrecerea e de la 15:00 la 18:30. Cât durează?",
+   "3 ore și jumătate",
+   [
+    "3 ore",
+    "4 ore",
+    "18 ore"
+   ],
+   "De la 15 la 18:30: 3 ore și 30 de minute."
+  ],
+  [
+   "Filmul începe la 10:45 și durează 90 de minute. Când se termină?",
+   "la 12:15",
+   [
+    "la 11:35",
+    "la 12:45",
+    "la 11:15"
+   ],
+   "10:45 + 1 h 30 min = 12:15."
+  ],
+  [
+   "Punctul de întâlnire e la 9:40, cu 20 de minute înainte de film. La ce oră începe filmul?",
+   "la 10:00",
+   [
+    "la 9:20",
+    "la 10:20",
+    "la 9:60"
+   ],
+   "9:40 + 20 de minute = 10:00."
+  ],
+  [
+   "Ce informație lipsește din punctul de întâlnire „Ne vedem la intrare”?",
+   "ora",
+   [
+    "locul",
+    "adresarea",
+    "semnătura"
+   ],
+   "Punctul de întâlnire are loc și oră."
+  ],
+  [
+   "Ce răspuns confirmă clar și politicos?",
+   "Dragă Sara, mulțumesc! Vin sâmbătă și aduc fructele. Ioana",
+   [
+    "Poate.",
+    "Vedem.",
+    "Da, nu știu, poate vin, poate nu vin, mai vedem."
+   ],
+   "Răspunsul spune clar că vine și ce aduce."
+  ],
+  [
+   "Care refuz e cel mai politicos?",
+   "Dragă Irina, îmi pare rău, sâmbătă sunt la bunici. Mulțumesc și La mulți ani!",
+   [
+    "Nu vin.",
+    "Nu am chef.",
+    "Petrecerea ta e plictisitoare, așa că nu vin. Pa!"
+   ],
+   "Mulțumim, explicăm și urăm."
+  ],
+  [
+   "Ce greșește Dan, care confirmă după termenul cerut?",
+   "organizatorul nu mai poate număra invitații la timp",
+   [
+    "nu greșește nimic, important e că a răspuns până la urmă",
+    "e foarte politicos",
+    "a trimis prea devreme"
+   ],
+   "Termenul de confirmare ajută la pregătiri."
+  ],
+  [
+   "Ce text scrii pentru Ziua Porților Deschise, la care e chemat oricine?",
+   "un afiș",
+   [
+    "o invitație personală",
+    "o carte poștală",
+    "un email către un prieten"
+   ],
+   "Pentru oricine, folosim afișul."
+  ],
+  [
+   "Ce text scrii ca să o chemi pe mătușa Ana la serbarea clasei?",
+   "o invitație",
+   [
+    "un afiș",
+    "un bilet de tren",
+    "un orar"
+   ],
+   "O persoană anume primește invitație."
+  ],
+  [
+   "Clasa invită părinții la serbare. Care adresare e potrivită?",
+   "Dragi părinți,",
+   [
+    "Dragă părinte,",
+    "Dragi copii,",
+    "Salut,"
+   ],
+   "Pentru mai mulți părinți: „Dragi părinți”."
+  ],
+  [
+   "Clasa invită părinții la serbare. Ce verb se potrivește?",
+   "Vă invităm",
+   [
+    "Te invit",
+    "Te invităm",
+    "Îl invităm"
+   ],
+   "Clasa (noi) îi invită pe părinți (voi)."
+  ],
+  [
+   "Cine semnează invitația clasei pentru părinți?",
+   "Elevii clasei a IV-a",
+   [
+    "Dragi părinți ai elevilor",
+    "Serbarea de Crăciun",
+    "Sala de festivități"
+   ],
+   "Semnează cei care invită."
+  ],
+  [
+   "Care rând e potrivit în invitația clasei pentru părinți?",
+   "Vă așteptăm vineri, 19 decembrie, la ora 17, în sala de festivități.",
+   [
+    "Te așteptăm cândva la noi, într-o zi cu soare, la școală.",
+    "Vin și părinții mei.",
+    "Aduceți fiecare câte o pătură."
+   ],
+   "Data, ora, locul exact."
+  ],
+  [
+   "Ce informație nu e potrivită pe un mesaj de invitație trimis pe un grup mare de internet?",
+   "adresa de acasă și ora când nu e nimeni",
+   [
+    "titlul filmului pe care îl vedem împreună",
+    "ora de început",
+    "numele evenimentului"
+   ],
+   "Datele personale nu se pun pe grupuri mari."
+  ],
+  [
+   "O invitație trimisă ca mesaj trebuie să aibă...",
+   "aceleași părți ca pe hârtie",
+   [
+    "doar emoticoane și câteva desene",
+    "doar un link",
+    "doar ora"
+   ],
+   "Mesajul tot are adresare, eveniment, dată, loc, semnătură."
+  ],
+  [
+   "Care e cel mai bun termen de confirmare, pentru o petrecere sâmbătă?",
+   "până miercuri",
+   [
+    "până sâmbătă seara",
+    "până duminică",
+    "până luna viitoare"
+   ],
+   "Organizatorul are nevoie de timp înainte."
+  ],
+  [
+   "Ce adaugi la invitația la picnic ca părinții să fie liniștiți?",
+   "Vin și părinții mei.",
+   [
+    "Vom fi singuri.",
+    "Nu știu cine vine.",
+    "Nu e nevoie de adulți."
+   ],
+   "Un adult e prezent."
+  ],
+  [
+   "Ce informație e cea mai importantă de adăugat la o invitație la film, pentru un părinte?",
+   "ora la care se termină filmul",
+   [
+    "culoarea biletului",
+    "numele actorului principal",
+    "ce floricele se vând"
+   ],
+   "Părintele știe când își ia copilul."
+  ],
+  [
+   "Care formulare de interval e corectă?",
+   "între orele 15:00 și 18:00",
+   [
+    "la ora 15:00 și 18:00 minute",
+    "pe la 15, poate 18",
+    "dimineața, după-amiaza"
+   ],
+   "Intervalul are început și sfârșit."
+  ],
+  [
+   "Cum transformi „Ne vedem sâmbătă” într-o formulare exactă?",
+   "Ne vedem sâmbătă, 17 mai, la ora 10, la poarta parcului.",
+   [
+    "Ne vedem sâmbătă, sigur, cum am vorbit la școală.",
+    "Ne vedem, ne vedem.",
+    "Ne vedem pe acolo."
+   ],
+   "Adăugăm data, ora și locul."
+  ],
+  [
+   "Ce greșeală are: „Dragi prieteni, vă invit la picnic. Fiecare aduce ceva.”?",
+   "nu spune ce aduce fiecare",
+   [
+    "nu are adresare",
+    "e la singular",
+    "nu are verb"
+   ],
+   "„Ceva” e vag; spunem exact ce."
+  ],
+  [
+   "Ce face o invitație bună, în plus față de una simplă?",
+   "răspunde dinainte la întrebările invitatului",
+   [
+    "are cele mai multe desene și culori de pe toată foaia",
+    "e cea mai lungă",
+    "e scrisă cu roșu"
+   ],
+   "Invitatul află tot ce are nevoie."
+  ],
+  [
+   "Ce întrebare are invitatul la picnic, la care răspunde planul pentru ploaie?",
+   "Ce facem dacă plouă?",
+   [
+    "Ce film vedem?",
+    "Ce temă are?",
+    "Cine cumpără biletele?"
+   ],
+   "Planul pentru ploaie răspunde la ea."
+  ],
+  [
+   "Ce întrebare are invitatul la film, la care răspunde punctul de întâlnire?",
+   "Unde și când ne vedem?",
+   [
+    "Ce aduc de mâncare?",
+    "Ce fac dacă plouă?",
+    "Ce temă are?"
+   ],
+   "Locul și ora întâlnirii."
+  ],
+  [
+   "Ce întrebare are invitatul la ziua de naștere cu temă, la care răspunde tema?",
+   "Cum mă îmbrac sau ce aduc?",
+   [
+    "Ce film vedem?",
+    "Ce facem dacă plouă?",
+    "Cine cumpără biletele?"
+   ],
+   "Tema spune cum să te pregătești."
+  ],
+  [
+   "Care e cea mai potrivită ordine pentru rândurile invitației la film?",
+   "Dragă Daria, te invit… Ne vedem la 10:30… Răspunde-mi până joi! Victor",
+   [
+    "Victor. Răspunde-mi până joi! Ne vedem la 10:30… Dragă Daria, te invit…",
+    "Ne vedem la 10:30. Victor. Dragă Daria.",
+    "Răspunde-mi până joi! Dragă Daria. Victor."
+   ],
+   "Adresare, evenimentul și detaliile, confirmare, semnătură."
+  ],
+  [
+   "Bianca scrie: „Te invit la ziua mea, pe 15 martie, la ora 16, pe Strada Florilor nr. 5, bl. 2, ap. 8.” De ce scrie blocul și apartamentul?",
+   "ca invitatul să găsească ușa",
+   [
+    "ca să pară mai lungă și mai frumoasă",
+    "ca să fie la plural",
+    "ca să rimeze"
+   ],
+   "Adresa completă duce la ușa potrivită."
+  ],
+  [
+   "Ce poate răspunde Ema, care nu știe încă dacă poate veni?",
+   "Mulțumesc! Îți spun sigur până miercuri.",
+   [
+    "Nu știu, nu mă mai întreba.",
+    "Poate, poate nu, vedem.",
+    "Nu răspund."
+   ],
+   "Răspunde politicos și respectă termenul."
+  ],
+  [
+   "Ce trebuie să facă cel care a confirmat, dar nu mai poate veni?",
+   "anunță din timp organizatorul",
+   [
+    "nu spune nimic",
+    "vine mai târziu fără să anunțe",
+    "trimite pe altcineva"
+   ],
+   "E politicos să anunți schimbarea."
+  ],
+  [
+   "Ce cuvânt potrivit completează: „Dragi prieteni, ___ invit la picnic!”",
+   "vă",
+   [
+    "te",
+    "îl",
+    "o"
+   ],
+   "„Vă” pentru mai mulți prieteni."
+  ],
+  [
+   "Ce cuvânt completează: „Dragă Ștefan, ___ aștept cu drag!”",
+   "te",
+   [
+    "vă",
+    "îi",
+    "le"
+   ],
+   "„Te” pentru o singură persoană."
+  ],
+  [
+   "Ce text e mai potrivit pentru a anunța un concurs de desen deschis tuturor elevilor școlii?",
+   "afișul",
+   [
+    "invitația personală",
+    "cartea poștală",
+    "jurnalul de lectură"
+   ],
+   "E pentru toți elevii."
+  ],
+  [
+   "De ce e important să scrii numele cinematografului, nu doar „la cinema”?",
+   "pot fi mai multe cinematografe",
+   [
+    "e mai lung așa",
+    "ca să rimeze",
+    "pentru că e la plural"
+   ],
+   "Altfel invitatul nu știe unde să meargă."
+  ],
+  [
+   "Care e o temă potrivită pentru o petrecere, scrisă în invitație?",
+   "Vino îmbrăcat în personajul tău preferat din povești!",
+   [
+    "Vino cum vrei, nu contează nimic, important e să vii.",
+    "Petrecerea are o temă.",
+    "Tema e secretă."
+   ],
+   "Tema spune clar cum să vii."
+  ],
+  [
+   "Ce dovedește că o invitație e pentru mai multe persoane?",
+   "adresarea la plural și verbele la plural",
+   [
+    "o semnătură lungă, cu numele întreg al celui care invită",
+    "o oră exactă",
+    "un titlu frumos"
+   ],
+   "„Dragi…”, „vă invit”."
+  ],
+  [
+   "Ce greșeală de siguranță e în: „Ne vedem singuri la film, fără adulți”?",
+   "copiii merg fără un adult",
+   [
+    "ora e greșită",
+    "lipsește titlul",
+    "lipsește semnătura"
+   ],
+   "La film copiii merg cu un adult."
+  ],
+  [
+   "Cum ar trebui să sune rândul despre bilete?",
+   "Biletele le cumpără mama mea, nu aduceți bani.",
+   [
+    "Biletele, cine știe, le cumpără cineva de acolo.",
+    "Bilete?",
+    "Fiecare se descurcă."
+   ],
+   "Clar și liniștitor."
+  ],
+  [
+   "Victor primește răspunsul „Vin!” de la Daria fără nume. Ce lipsește?",
+   "semnătura",
+   [
+    "adresarea, dar nu contează",
+    "data",
+    "titlul filmului"
+   ],
+   "Fără nume, poate nu știe cine a răspuns."
+  ],
+  [
+   "Ce faci dacă ai trimis o invitație cu ora greșită?",
+   "trimiți repede o corectare tuturor",
+   [
+    "nu spui nimic",
+    "aștepți să vadă singuri",
+    "schimbi locul"
+   ],
+   "Corectezi imediat."
+  ],
+  [
+   "Care e o încheiere potrivită pentru invitația clasei către părinți?",
+   "Vă așteptăm cu drag!",
+   [
+    "Te aștept!",
+    "Pa!",
+    "Gata."
+   ],
+   "Politicos, la plural."
+  ],
+  [
+   "Ce cuvânt lipsește: „Dragi prieteni, ___ aștept la picnic!”",
+   "vă",
+   [
+    "te aștept, la singular",
+    "îl, pe el",
+    "o, pe ea"
+   ],
+   "„Vă” pentru mai mulți."
+  ],
+  [
+   "Câte ore ține picnicul de la 9:30 la 12:30?",
+   "3",
+   [
+    "2 și jumătate, adică două ore și 30 de minute",
+    "4, de la 9 la 13",
+    "12, până la prânz"
+   ],
+   "12:30 - 9:30 = 3 ore."
+  ],
+  [
+   "Ce lipsește: „Dragă Ioana, te invit la ziua mea, sâmbătă, la ora 16. Te aștept! Irina”?",
+   "locul",
+   [
+    "adresarea de la începutul invitației",
+    "ora de începere a petrecerii",
+    "semnătura de la sfârșit"
+   ],
+   "Nu știm unde e petrecerea."
+  ],
+  [
+   "Ce lipsește: „Dragă Matei, te invit la film, la Cinema Arta. Te aștept! Victor”?",
+   "data și ora",
+   [
+    "adresarea de la începutul invitației",
+    "locul unde se ține evenimentul",
+    "semnătura celui care invită"
+   ],
+   "Matei nu știe când."
+  ],
+  [
+   "Ce greșeală are: „Dragă Andrei, vă invit la ziua mea”?",
+   "„vă” în loc de „te”",
+   [
+    "adresarea trebuia să fie „Dragi Andrei”",
+    "lipsește semnul exclamării de la final",
+    "nu e nicio greșeală în acest rând"
+   ],
+   "Andrei e o singură persoană."
+  ],
+  [
+   "Ce informație e de prisos în invitația la ziua de naștere?",
+   "prețul tortului",
+   [
+    "adresa la care se ține petrecerea",
+    "ora de început și ora de sfârșit",
+    "ce temă are petrecerea"
+   ],
+   "Prețul tortului nu interesează invitatul."
+  ],
+  [
+   "Ce face invitatul care a primit un tricou vechi pe lista de adus?",
+   "îl aduce",
+   [
+    "aduce un tricou nou, cumpărat special",
+    "nu aduce nimic, nu e important",
+    "îl lasă acasă și vine cu altul"
+   ],
+   "Invitatul respectă ce i se cere."
+  ],
+  [
+   "Ce poți scrie, ca gazdă, ca să arăți că îți pasă de invitați?",
+   "Te aștept cu drag!",
+   [
+    "Vino dacă vrei, mie mi-e totuna.",
+    "Nu întârzia, că nu te aștept.",
+    "Adu un cadou scump, te rog."
+   ],
+   "O încheiere caldă."
+  ]
+ ]
+}

@@ -1,0 +1,1676 @@
+{
+ "id": "4-romana-punctuatia",
+ "titlu": "Găsim și corectăm greșelile de punctuație",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce semn încheie o propoziție care spune ceva?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "semnul exclamării",
+    "virgula"
+   ],
+   "Propoziția enunțiativă."
+  ],
+  [
+   "Ce semn încheie o întrebare?",
+   "semnul întrebării",
+   [
+    "punctul",
+    "virgula",
+    "două puncte"
+   ],
+   "Întrebarea așteaptă un răspuns."
+  ],
+  [
+   "Ce semn încheie o propoziție care arată bucurie sau mirare?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "punctul",
+    "virgula"
+   ],
+   "Propoziția exclamativă."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Cine a desenat acest cal_”",
+   "semnul întrebării",
+   [
+    "semnul exclamării",
+    "punctul",
+    "virgula"
+   ],
+   "Cere un răspuns."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Ce frumos ai desenat_”",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "virgula",
+    "două puncte"
+   ],
+   "Ne minunăm."
+  ],
+  [
+   "Ce semn punem? „Ura, am câștigat_”",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "virgula",
+    "două puncte"
+   ],
+   "Bucuria se încheie cu semnul exclamării."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Azi am mers la bibliotecă_”",
+   "punctul",
+   [
+    "semnul întrebării",
+    "două puncte",
+    "virgula"
+   ],
+   "Spune ceva."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Unde ai pus cartea_”",
+   "semnul întrebării",
+   [
+    "punctul",
+    "semnul exclamării",
+    "virgula"
+   ],
+   "E o întrebare."
+  ],
+  [
+   "Ce marchează virgula?",
+   "o mică pauză",
+   [
+    "sfârșitul unei întrebări",
+    "începutul unei replici",
+    "un titlu de carte"
+   ],
+   "Virgula are mai multe reguli."
+  ],
+  [
+   "Câte locuri principale învățăm pentru virgulă?",
+   "cinci",
+   [
+    "unul",
+    "două",
+    "zece"
+   ],
+   "Înșiruire, chemare, simțire, da/nu, înainte de dar, ci, iar."
+  ],
+  [
+   "Ce despărțim prin virgulă la înșiruire?",
+   "lucrurile numite la rând",
+   [
+    "cine face de ce face, în orice propoziție",
+    "titlul de carte",
+    "ultima literă"
+   ],
+   "„Mere, pere și prune.”"
+  ],
+  [
+   "Punem virgulă înainte de „și”, la înșiruire?",
+   "nu",
+   [
+    "da"
+   ],
+   "doar uneori"
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Am cules mere, pere și prune.",
+   [
+    "Am cules mere pere și prune.",
+    "Am cules mere, pere, și prune.",
+    "Am cules, mere pere și prune."
+   ],
+   "Fără virgulă înainte de „și”."
+  ],
+  [
+   "Unde punem virgula în „Ioana vino aici!”?",
+   "după „Ioana”",
+   [
+    "după „vino”",
+    "după „aici”",
+    "nicăieri"
+   ],
+   "Chemarea se desparte prin virgulă."
+  ],
+  [
+   "Cum scriem chemarea cu numele la mijloc?",
+   "Vino, Ioana, aici!",
+   [
+    "Vino Ioana, aici!",
+    "Vino, Ioana aici!",
+    "Vino Ioana aici!"
+   ],
+   "Virgulă de o parte și de alta."
+  ],
+  [
+   "Unde punem virgulele? „Mergi și tu Radu la cerc?”",
+   "înainte și după „Radu”",
+   [
+    "doar după „Radu”",
+    "doar înainte de „Radu”",
+    "nicăieri"
+   ],
+   "Numele stă la mijloc."
+  ],
+  [
+   "Ce înseamnă „Mănâncă, Ana!”?",
+   "o chemăm pe Ana să mănânce",
+   [
+    "spunem ce face Ana",
+    "o întrebăm pe Ana ce a mâncat azi",
+    "Ana ne cheamă pe noi"
+   ],
+   "Virgula arată chemarea."
+  ],
+  [
+   "Ce înseamnă „Mănâncă Ana.”?",
+   "spunem ce face Ana",
+   [
+    "o chemăm pe Ana",
+    "o certăm pe Ana",
+    "o întrebăm ceva pe Ana"
+   ],
+   "Fără virgulă, spune doar ce face."
+  ],
+  [
+   "Unde lipsește virgula? „Au mă doare genunchiul!”",
+   "după „Au”",
+   [
+    "după „doare”",
+    "după „mă”",
+    "nicăieri"
+   ],
+   "„Au” arată o simțire."
+  ],
+  [
+   "Care cuvinte arată o simțire?",
+   "vai, ura, au, of",
+   [
+    "și, sau, dar",
+    "mere, pere, prune",
+    "eu, tu, el"
+   ],
+   "După ele punem virgulă."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Vai, ce frig e afară!",
+   [
+    "Vai ce frig e afară!",
+    "Vai ce, frig e afară!",
+    "Vai ce frig, e afară!"
+   ],
+   "Virgulă după „Vai”."
+  ],
+  [
+   "Care răspuns e scris corect?",
+   "Da, am terminat tema.",
+   [
+    "Da am terminat tema.",
+    "Da am, terminat tema.",
+    "Da am terminat, tema."
+   ],
+   "Virgulă după „da” la începutul răspunsului."
+  ],
+  [
+   "Care răspuns e scris corect?",
+   "Nu, mulțumesc.",
+   [
+    "Nu mulțumesc.",
+    "Nu mulțumesc, .",
+    "Nu, mulțumesc,"
+   ],
+   "Virgulă după „nu”."
+  ],
+  [
+   "Înainte de ce cuvinte punem virgulă?",
+   "dar, ci, iar",
+   [
+    "și, sau",
+    "la, pe",
+    "eu, tu"
+   ],
+   "Ele leagă două idei."
+  ],
+  [
+   "Ce aduce cuvântul „dar”?",
+   "o piedică",
+   [
+    "o chemare",
+    "o întrebare",
+    "o înșiruire"
+   ],
+   "„Am alergat, dar am pierdut autobuzul.”"
+  ],
+  [
+   "Ce face cuvântul „ci”, după un „nu”?",
+   "îndreaptă ceva",
+   [
+    "cheamă pe cineva",
+    "arată o simțire",
+    "începe o replică"
+   ],
+   "„Nu e marți, ci miercuri.”"
+  ],
+  [
+   "Ce face cuvântul „iar”?",
+   "pune față în față două lucruri",
+   [
+    "cheamă pe cineva pe nume, ca să vină",
+    "încheie o întrebare",
+    "anunță o înșiruire"
+   ],
+   "„Eu citesc, iar tu desenezi.”"
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Nu am mers la film, ci la teatru.",
+   [
+    "Nu am mers la film ci, la teatru.",
+    "Nu am mers, la film ci la teatru.",
+    "Nu am mers la film ci la teatru."
+   ],
+   "Virgula stă înainte de „ci”."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Eu citesc, iar tu desenezi.",
+   [
+    "Eu citesc iar, tu desenezi.",
+    "Eu, citesc iar tu desenezi.",
+    "Eu citesc iar tu desenezi."
+   ],
+   "Virgulă înainte de „iar”."
+  ],
+  [
+   "Ce anunță cele două puncte?",
+   "ceva ce urmează",
+   [
+    "sfârșitul textului",
+    "o întrebare",
+    "o pauză mică"
+   ],
+   "O înșiruire sau o replică."
+  ],
+  [
+   "Ce semn lipsește? „În cutie am găsit_ nasturi, ațe și ace.”",
+   "două puncte",
+   [
+    "virgula",
+    "punctul",
+    "semnul întrebării"
+   ],
+   "Urmează o înșiruire anunțată."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "În ghiozdan am: caiete, cărți și penar.",
+   [
+    "În ghiozdan am caiete, cărți, și penar.",
+    "În ghiozdan, am caiete cărți și penar.",
+    "În ghiozdan am: caiete cărți, și penar."
+   ],
+   "Două puncte înaintea înșiruirii."
+  ],
+  [
+   "Cu ce semn începe o replică?",
+   "linia de dialog",
+   [
+    "ghilimelele",
+    "două puncte",
+    "virgula"
+   ],
+   "„— Vin și eu.”"
+  ],
+  [
+   "Ce semn lipsește? „Bunica a întrebat_” (urmează replica, pe rând nou)",
+   "două puncte",
+   [
+    "virgula",
+    "punctul",
+    "semnul întrebării"
+   ],
+   "Povestitorul anunță replica."
+  ],
+  [
+   "Ce punem după replică, înainte de vorbele povestitorului?",
+   "virgulă și literă mică",
+   [
+    "punct și literă mare",
+    "două puncte",
+    "nimic"
+   ],
+   "„— Vin și eu, a spus Ana.”"
+  ],
+  [
+   "Ce încadrează ghilimelele?",
+   "titluri și cuvinte copiate exact",
+   [
+    "numele de persoane și de animale",
+    "lunile anului",
+    "vorbele povestitorului"
+   ],
+   "„Punguța cu doi bani”."
+  ],
+  [
+   "Unde stau ghilimelele de deschidere, în limba română?",
+   "jos",
+   [
+    "sus",
+    "la mijloc",
+    "nicăieri"
+   ],
+   "„Jos, apoi sus”."
+  ],
+  [
+   "Unde stau ghilimelele de închidere?",
+   "sus",
+   [
+    "jos",
+    "la mijloc",
+    "pe rând nou"
+   ],
+   "Deschidere jos, închidere sus."
+  ],
+  [
+   "Unde punem punctul? „Am împrumutat «Punguța cu doi bani»”",
+   "după ghilimele",
+   [
+    "înainte de ghilimele",
+    "în mijlocul titlului",
+    "nicăieri"
+   ],
+   "Punctul încheie propoziția întreagă."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Am învățat poezia „Iarna”.",
+   [
+    "Am învățat poezia Iarna.",
+    "Am învățat poezia „Iarna.”",
+    "Am învățat poezia, „Iarna”."
+   ],
+   "Punctul după ghilimele."
+  ],
+  [
+   "Ce face un corector?",
+   "găsește și repară greșelile dintr-un text",
+   [
+    "scrie poezii noi și le trimite la ziar",
+    "desenează coperți",
+    "citește doar titlurile"
+   ],
+   "La edituri și la ziare."
+  ],
+  [
+   "Ce este autocorectarea?",
+   "îmi corectez singur textul",
+   [
+    "corectez textul unui coleg",
+    "citesc o carte",
+    "copiez un text"
+   ],
+   "Ne verificăm singuri."
+  ],
+  [
+   "Câte feluri de greșeli de punctuație sunt?",
+   "trei",
+   [
+    "unul",
+    "cinci",
+    "zece"
+   ],
+   "Lipsă, în plus, greșit."
+  ],
+  [
+   "Ce facem când semnul lipsește?",
+   "îl adăugăm",
+   [
+    "îl tăiem",
+    "îl lăsăm",
+    "îl mutăm la sfârșit"
+   ],
+   "Încercuim locul și îl scriem."
+  ],
+  [
+   "Ce facem când semnul e în plus?",
+   "îl tăiem",
+   [
+    "îl adăugăm",
+    "îl dublăm",
+    "îl colorăm"
+   ],
+   "Tăiem cu o linie."
+  ],
+  [
+   "Ce facem când semnul e greșit?",
+   "îl înlocuim",
+   [
+    "îl lăsăm",
+    "îl dublăm",
+    "îl ascundem"
+   ],
+   "Scriem deasupra semnul bun."
+  ],
+  [
+   "De câte ori recitim textul ca să găsim greșelile de punctuație?",
+   "de trei ori",
+   [
+    "o dată",
+    "niciodată",
+    "de zece ori"
+   ],
+   "De fiecare dată cu altă întrebare."
+  ],
+  [
+   "Ce ne întrebăm la a doua recitire?",
+   "Unde trebuie virgule?",
+   [
+    "Câte rânduri am scris?",
+    "E scrisul frumos?",
+    "Ce culoare are pixul?"
+   ],
+   "Întâi sfârșitul, apoi virgulele, apoi dialogul."
+  ],
+  [
+   "Între cine face și ce face nu punem virgulă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "„Colegii mei din clasă cântă.”"
+  ],
+  [
+   "Semnele de punctuație sunt ca semnele de circulație pentru cititor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Arată unde se oprește și unde respiră."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Te rog, dă-mi sarea_”",
+   "punctul",
+   [
+    "semnul întrebării, ca la o întrebare",
+    "două puncte, ca la o înșiruire",
+    "virgula, ca la o pauză mică"
+   ],
+   "O rugăminte liniștită se poate încheia cu punct."
+  ],
+  [
+   "Ce semn punem după „Of” în „Of ce cald e!”?",
+   "virgula",
+   [
+    "semnul întrebării, ca la o întrebare",
+    "două puncte, ca înaintea unei liste",
+    "linia de dialog, ca la o replică"
+   ],
+   "Cuvânt de simțire."
+  ],
+  [
+   "Ce semn desparte două lucruri numite la rând?",
+   "virgula",
+   [
+    "semnul întrebării de la sfârșit",
+    "linia de dialog de la început",
+    "ghilimelele de sus"
+   ],
+   "Înșiruirea."
+  ],
+  [
+   "Cu ce literă continuă povestitorul după replică?",
+   "mică",
+   [
+    "mare, ca la începutul propoziției",
+    "de tipar, îngroșată",
+    "cu majuscule peste tot"
+   ],
+   "„— Vin și eu, a spus Ana.”"
+  ],
+  [
+   "Ce semn punem înaintea vorbelor unui personaj, după „Mama a spus”?",
+   "două puncte",
+   [
+    "semnul întrebării de la sfârșit",
+    "ghilimelele de deschidere, jos",
+    "virgula, ca la chemare"
+   ],
+   "Apoi replica, pe rând nou."
+  ]
+ ],
+ "normal": [
+  [
+   "În „Pisica, doarme pe sobă.” virgula este…",
+   "în plus",
+   [
+    "lipsă",
+    "la locul ei",
+    "obligatorie"
+   ],
+   "Nicio regulă nu o cere."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Colegii mei din clasă cântă.",
+   [
+    "Colegii mei din clasă, cântă.",
+    "Colegii, mei din clasă cântă.",
+    "Colegii mei, din clasă cântă."
+   ],
+   "Între cine face și ce face – fără virgulă."
+  ],
+  [
+   "Care propoziție este scrisă corect?",
+   "Fratele meu cel mic doarme.",
+   [
+    "Fratele meu cel mic, doarme.",
+    "Fratele, meu cel mic doarme.",
+    "Fratele meu, cel mic, doarme."
+   ],
+   "Fără virgulă între cine face și ce face."
+  ],
+  [
+   "Ce greșeală are „Am cumpărat mere, pere, și prune.”?",
+   "o virgulă în plus înainte de „și”",
+   [
+    "lipsește o virgulă după „mere”",
+    "lipsește punctul de la sfârșit",
+    "nu are nicio greșeală"
+   ],
+   "La înșiruire, fără virgulă înainte de „și”."
+  ],
+  [
+   "Ce trebuia scris după replică? „— Mi-e sete. A spus Radu.”",
+   "virgulă și literă mică",
+   [
+    "punct și literă mare",
+    "două puncte",
+    "semnul exclamării și literă mare"
+   ],
+   "Corect: „Mi-e sete, a spus Radu.”"
+  ],
+  [
+   "Ce semn punem? „— Ce frumos desenezi_ a spus Irina.”",
+   "semnul exclamării",
+   [
+    "virgula",
+    "punctul",
+    "două puncte"
+   ],
+   "Replica arată mirare."
+  ],
+  [
+   "Ce semn punem? „— Vii și tu_ a întrebat Dan.”",
+   "semnul întrebării",
+   [
+    "virgula",
+    "punctul",
+    "două puncte"
+   ],
+   "Replica întreabă."
+  ],
+  [
+   "Care replică e scrisă corect?",
+   "— Vin și eu, a spus Ana.",
+   [
+    "— Vin și eu. A spus Ana.",
+    "— Vin și eu a spus Ana.",
+    "— Vin și eu: a spus Ana."
+   ],
+   "Virgulă, apoi literă mică."
+  ],
+  [
+   "Care replică e scrisă corect?",
+   "— Unde mergi? a întrebat mama.",
+   [
+    "— Unde mergi. A întrebat mama.",
+    "— Unde mergi, a întrebat mama?",
+    "— Unde mergi a întrebat mama."
+   ],
+   "Semnul întrebării, apoi literă mică."
+  ],
+  [
+   "Care rând anunță corect o replică?",
+   "Dan a strigat:",
+   [
+    "Dan a strigat.",
+    "Dan, a strigat",
+    "Dan a strigat?"
+   ],
+   "Două puncte, apoi replica pe rând nou."
+  ],
+  [
+   "Ce ne întrebăm la prima recitire?",
+   "Unde se termină propozițiile și cu ce semn?",
+   [
+    "Este dialogul scris corect, cu linie și virgulă?",
+    "Unde trebuie virgule?",
+    "E frumos scrisul?"
+   ],
+   "Întâi semnele de la sfârșit."
+  ],
+  [
+   "Ce ne întrebăm la a treia recitire?",
+   "Este dialogul scris corect?",
+   [
+    "Unde se termină propozițiile?",
+    "Unde trebuie virgule?",
+    "Câte pagini am?"
+   ],
+   "La sfârșit, dialogul."
+  ],
+  [
+   "Ce ne întrebăm pentru fiecare virgulă?",
+   "Ce regulă o cere?",
+   [
+    "E frumoasă?",
+    "E mică?",
+    "E rotundă?"
+   ],
+   "Nu punem virgulă la fiecare respirație."
+  ],
+  [
+   "Pune virgulele: „Andrei adu-mi caietul roșu creionul și rigla.”",
+   "Andrei, adu-mi caietul roșu, creionul și rigla.",
+   [
+    "Andrei adu-mi, caietul roșu, creionul, și rigla.",
+    "Andrei, adu-mi caietul, roșu creionul și rigla.",
+    "Andrei adu-mi caietul roșu creionul, și rigla."
+   ],
+   "Chemare și înșiruire."
+  ],
+  [
+   "Ce greșeală are „Prietenul meu cel bun, locuiește la Cluj.”?",
+   "o virgulă în plus între cine face și ce face",
+   [
+    "lipsește o virgulă după „meu”, la chemare",
+    "lipsește punctul de la final",
+    "nu are greșeli"
+   ],
+   "Tăiem virgula."
+  ],
+  [
+   "Care e primul rând corectat din jurnalul Sarei?",
+   "Duminică am fost cu Ioana la bibliotecă.",
+   [
+    "Duminică, am fost cu Ioana, la bibliotecă.",
+    "Duminică am fost cu, Ioana la bibliotecă.",
+    "Duminică am fost, cu Ioana la bibliotecă."
+   ],
+   "Primul rând era corect."
+  ],
+  [
+   "De ce nu punem virgulă după „Ioana” în „Am fost cu Ioana la bibliotecă”?",
+   "nu o chemăm pe Ioana",
+   [
+    "Ioana e un nume",
+    "e la mijloc",
+    "e la început"
+   ],
+   "Spunem doar cu cine am mers."
+  ],
+  [
+   "Ce lipsește în „Am împrumutat Punguța cu doi bani.”?",
+   "ghilimelele la titlu",
+   [
+    "virgula după „împrumutat”",
+    "două puncte",
+    "semnul întrebării"
+   ],
+   "Titlurile stau între ghilimele."
+  ],
+  [
+   "Ce lipsește în „Vai ce desene frumoase are!”?",
+   "virgula după „Vai”",
+   [
+    "două puncte",
+    "ghilimelele",
+    "semnul întrebării"
+   ],
+   "„Vai” arată o simțire."
+  ],
+  [
+   "Ce lipsește în „N-am citit-o acasă ci în parc.”?",
+   "virgula înainte de „ci”",
+   [
+    "virgula după „ci”",
+    "punctul",
+    "ghilimelele"
+   ],
+   "Înainte de „ci” – virgulă."
+  ],
+  [
+   "Ce greșeală are rândul „Bunicul meu, ne-a arătat cum se pune momeala.”?",
+   "o virgulă în plus",
+   [
+    "lipsește o virgulă",
+    "nicio greșeală",
+    "lipsește punctul"
+   ],
+   "Între cine face și ce face – fără virgulă."
+  ],
+  [
+   "Ce lipsește în „Am prins un pește mic dar l-am eliberat.”?",
+   "virgula înainte de „dar”",
+   [
+    "virgula după „prins”",
+    "ghilimelele",
+    "două puncte"
+   ],
+   "Înainte de „dar” – virgulă."
+  ],
+  [
+   "De ce primul rând al lui Tudor, „Eu, Dan și Mihai am mers la pescuit.”, e corect?",
+   "e o înșiruire, fără virgulă înainte de „și”",
+   [
+    "e o chemare a lui Dan și a lui Mihai",
+    "e un dialog",
+    "e un titlu"
+   ],
+   "Eu, Dan și Mihai – înșiruire."
+  ],
+  [
+   "De ce „— Tudor, uite o broască!” are virgulă?",
+   "e o chemare",
+   [
+    "e o înșiruire",
+    "e înainte de „dar”",
+    "e greșit"
+   ],
+   "Îl chemăm pe Tudor."
+  ],
+  [
+   "Ce îi spui întâi lui Tudor când îi dai textul?",
+   "ce i-a ieșit bine",
+   [
+    "câte greșeli are",
+    "că trebuie rescris tot",
+    "nimic"
+   ],
+   "Apoi greșelile și regula."
+  ],
+  [
+   "Ce semn de la sfârșit are „Închide ușa, te rog!”?",
+   "semnul exclamării",
+   [
+    "semnul întrebării",
+    "două puncte",
+    "virgula"
+   ],
+   "E o rugăminte, un îndemn."
+  ],
+  [
+   "Ce semn se pune după „Ura” în „Ura am câștigat!”?",
+   "virgula",
+   [
+    "punctul",
+    "două puncte",
+    "semnul întrebării"
+   ],
+   "„Ura” arată bucurie."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Am alergat, dar am pierdut autobuzul.",
+   [
+    "Am alergat dar, am pierdut autobuzul.",
+    "Am alergat dar am pierdut, autobuzul.",
+    "Am, alergat dar am pierdut autobuzul."
+   ],
+   "Virgulă înainte de „dar”."
+  ],
+  [
+   "Care propoziție e scrisă corect?",
+   "Nu e marți, ci miercuri.",
+   [
+    "Nu e marți ci, miercuri.",
+    "Nu, e marți ci miercuri.",
+    "Nu e, marți ci miercuri."
+   ],
+   "Virgulă înainte de „ci”."
+  ],
+  [
+   "Care propoziție are virgula de chemare?",
+   "Mihai, ajută-mă!",
+   [
+    "Mihai ajută la teme.",
+    "Mihai, Ana și Dan cântă.",
+    "Mihai cântă, iar Dan dansează."
+   ],
+   "Îl chemăm pe Mihai."
+  ],
+  [
+   "Care propoziție are virgulă de înșiruire?",
+   "Am pensule, creioane și acuarele.",
+   [
+    "Ana, vino aici să vezi ce frumos e!",
+    "Vai, ce cald e!",
+    "Da, am înțeles."
+   ],
+   "Lucruri numite la rând."
+  ],
+  [
+   "Care propoziție are virgulă după un cuvânt de simțire?",
+   "Of, ce greu e!",
+   [
+    "Da, vin și eu.",
+    "Andrei, vino!",
+    "Am mere, pere și prune."
+   ],
+   "„Of” arată o simțire."
+  ],
+  [
+   "Care răspuns are virgula după „da”?",
+   "Da, am înțeles.",
+   [
+    "Ana, vino!",
+    "Of, ce greu!",
+    "Eu citesc, iar tu scrii."
+   ],
+   "„Da” la începutul răspunsului."
+  ],
+  [
+   "Ce semn e greșit în „Cine a câștigat concursul.”?",
+   "punctul, care trebuie înlocuit cu semnul întrebării",
+   [
+    "virgula, care trebuie pusă după „câștigat”",
+    "ghilimelele",
+    "nu e nicio greșeală"
+   ],
+   "E o întrebare."
+  ],
+  [
+   "Ce greșeală e în „Ce frumos ninge?”?",
+   "semnul întrebării trebuie înlocuit cu semnul exclamării",
+   [
+    "lipsește o virgulă după „frumos”, la mijloc",
+    "nu e nicio greșeală",
+    "lipsește punctul"
+   ],
+   "Ne minunăm, nu întrebăm."
+  ],
+  [
+   "De ce scriem ghilimelele de deschidere jos, în caiet?",
+   "așa se scriu în limba română",
+   [
+    "așa se scriu în engleză",
+    "ca să economisim spațiu",
+    "pentru că e mai ușor"
+   ],
+   "Pe tastatură stau amândouă sus."
+  ],
+  [
+   "Ce încadrăm cu ghilimele: „Pe afiș scria Bibliotecă pentru copii.”",
+   "Bibliotecă pentru copii",
+   [
+    "Pe afiș scria Bibliotecă",
+    "scria",
+    "afiș scria"
+   ],
+   "Cuvintele copiate exact."
+  ],
+  [
+   "Ce semne folosim la un titlu de film într-o propoziție?",
+   "ghilimelele",
+   [
+    "două puncte",
+    "linia de dialog",
+    "parantezele"
+   ],
+   "Titlul stă între ghilimele."
+  ],
+  [
+   "Unde punem virgula: „Vino Dan să vezi!”?",
+   "după „Vino” și după „Dan”",
+   [
+    "doar după „Vino”",
+    "doar după „să”",
+    "nicăieri"
+   ],
+   "Numele chemat stă la mijloc."
+  ],
+  [
+   "Ce semn punem? „Câți ani ai_”",
+   "? (semnul întrebării)",
+   [
+    ". (punct), ca la o propoziție care spune ceva",
+    "! (exclamare), ca la o mirare",
+    ": (două puncte), ca înaintea unei liste"
+   ],
+   "E o întrebare."
+  ],
+  [
+   "Ce semn punem? „Ce bine că ai venit_”",
+   "! (semnul exclamării)",
+   [
+    "? (semnul întrebării), ca la o întrebare",
+    ": (două puncte), ca înaintea unei replici",
+    ", (virgula), ca la o pauză"
+   ],
+   "Bucurie."
+  ],
+  [
+   "Câte virgule are „Am adus mere, pere și prune.”?",
+   "una",
+   [
+    "două, una fiind înainte de „și”",
+    "trei, după fiecare cuvânt",
+    "niciuna, nu e nevoie"
+   ],
+   "Fără virgulă înainte de „și”."
+  ],
+  [
+   "Unde se pune virgula în „Radu vino la masă!”?",
+   "după „Radu”",
+   [
+    "după „vino”, înainte de „la”",
+    "după „masă”, înainte de semn",
+    "nicăieri, nu e nevoie"
+   ],
+   "Chemare la început."
+  ],
+  [
+   "Ce semn lipsește? „Doamna învățătoare a spus_ / — Deschideți caietele!”",
+   ": (două puncte)",
+   [
+    ", (virgula), ca la chemare",
+    ". (punctul), ca la sfârșit",
+    "? (semnul întrebării)"
+   ],
+   "Povestitorul anunță replica."
+  ],
+  [
+   "Ce semn e potrivit după replica „— Ce oră e” urmată de „a întrebat Ana”?",
+   "? (semnul întrebării)",
+   [
+    ". (punct) și apoi literă mare",
+    "! (exclamare), ca la mirare",
+    ": (două puncte), ca înaintea listei"
+   ],
+   "Replica întreabă."
+  ],
+  [
+   "Ce cuvinte cer virgulă înaintea lor?",
+   "dar",
+   [
+    "și, la înșiruirea de la sfârșit",
+    "sau, când alegem între două",
+    "la, când arată locul"
+   ],
+   "Dar, ci, iar."
+  ],
+  [
+   "Ce e corect?",
+   "Nu, mulțumesc!",
+   [
+    "Nu mulțumesc, te rog frumos de tot!",
+    "Nu: mulțumesc, frumos.",
+    "Nu mulțumesc?"
+   ],
+   "Virgulă după „nu”."
+  ],
+  [
+   "Ce semn închide titlul unei cărți?",
+   "ghilimelele de sus",
+   [
+    "linia de dialog, ca la o replică",
+    "două puncte, ca înaintea unei liste",
+    "virgula, ca la o pauză mică"
+   ],
+   "Deschidere jos, închidere sus."
+  ],
+  [
+   "Ce face un semn de punctuație pentru cititor?",
+   "arată unde se oprește",
+   [
+    "arată cât costă cartea pe care o citește",
+    "arată numele autorului cărții",
+    "arată câte pagini are textul"
+   ],
+   "Ca semnele de circulație."
+  ],
+  [
+   "Unde punem virgule în „Eu Ana și Dan cântăm.”?",
+   "după „Eu”",
+   [
+    "după „Ana”, înainte de „și”",
+    "după „cântăm”, la sfârșit",
+    "după „Dan”, înainte de verb"
+   ],
+   "„Eu, Ana și Dan cântăm.”"
+  ],
+  [
+   "Ce fel de propoziție e „Ce frumos ninge!”?",
+   "exclamativă",
+   [
+    "interogativă, adică o întrebare",
+    "enunțiativă, care doar spune ceva",
+    "o replică de dialog, cu linie"
+   ],
+   "Arată mirare."
+  ],
+  [
+   "Ce fel de propoziție e „Unde mergi?”?",
+   "interogativă",
+   [
+    "exclamativă, adică arată mirare",
+    "enunțiativă, care spune ceva",
+    "o înșiruire de lucruri"
+   ],
+   "E o întrebare."
+  ],
+  [
+   "Ce fel de propoziție e „Azi e luni.”?",
+   "enunțiativă",
+   [
+    "interogativă, care cere un răspuns",
+    "exclamativă, care arată bucurie",
+    "o chemare a cuiva"
+   ],
+   "Spune ceva."
+  ],
+  [
+   "Ce semn se taie din „Ana, citește o carte.” dacă nu o chemăm pe Ana?",
+   "virgula",
+   [
+    "punctul de la sfârșitul propoziției",
+    "litera mare de la început",
+    "nimic, rămâne totul așa"
+   ],
+   "Spunem doar ce face Ana."
+  ],
+  [
+   "Ce semn adaugi în „Vai mi-am uitat cheile!”?",
+   "virgula",
+   [
+    "două puncte după „uitat”",
+    "ghilimele la „cheile”",
+    "semnul întrebării la sfârșit"
+   ],
+   "După „Vai”."
+  ],
+  [
+   "Ce semn înlocuiești în „Ce mai faci.”?",
+   "punctul",
+   [
+    "prima literă, care e mare",
+    "cuvântul „mai”, care e în plus",
+    "nimic, e corect așa"
+   ],
+   "E o întrebare: „Ce mai faci?”"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte greșeli de punctuație are: „Vai ce frumos, ninge.”?",
+   "trei",
+   [
+    "una",
+    "două",
+    "niciuna"
+   ],
+   "Virgulă după „Vai”, fără virgulă după „frumos”, semnul exclamării."
+  ],
+  [
+   "Corectează: „Vai ce frumos, ninge.”",
+   "Vai, ce frumos ninge!",
+   [
+    "Vai ce frumos ninge.",
+    "Vai, ce frumos, ninge!",
+    "Vai ce, frumos ninge!"
+   ],
+   "Simțire, fără virgulă în plus, exclamare."
+  ],
+  [
+   "Corectează: „— Unde e. A întrebat Mihai.”",
+   "— Unde e? a întrebat Mihai.",
+   [
+    "— Unde e, a întrebat Mihai.",
+    "— Unde e. a întrebat Mihai?",
+    "— Unde e! A întrebat Mihai."
+   ],
+   "Semnul întrebării și literă mică."
+  ],
+  [
+   "Care e scrierea corectă a dialogului lui Tudor?",
+   "Dan a strigat: / — Tudor, uite o broască!",
+   [
+    "Dan a strigat. / — Tudor uite o broască.",
+    "Dan a strigat, / — Tudor uite, o broască!",
+    "Dan, a strigat: / Tudor uite o broască."
+   ],
+   "Două puncte, chemare, exclamare."
+  ],
+  [
+   "Câte greșeli de punctuație avea compunerea lui Tudor?",
+   "patru",
+   [
+    "una",
+    "două",
+    "zece"
+   ],
+   "Virgulă în plus, virgulă lipsă, două puncte, semnul întrebării."
+  ],
+  [
+   "Ce greșeli a corectat corectorul în jurnalul Sarei?",
+   "ghilimelele la titlu și două virgule",
+   [
+    "doar punctul de la finalul ultimului rând",
+    "toate cuvintele",
+    "un singur semn"
+   ],
+   "Primul rând a rămas neatins."
+  ],
+  [
+   "De ce e greșit să adaugi virgulă după „Ioana” în primul rând al jurnalului?",
+   "nicio regulă nu o cere",
+   [
+    "e o chemare",
+    "e o înșiruire",
+    "e înainte de „ci”"
+   ],
+   "Un corector bun nu adaugă semne fără regulă."
+  ],
+  [
+   "Care propoziție are virgulele corecte?",
+   "Ana, adu-mi, te rog, cartea, caietul și penarul.",
+   [
+    "Ana adu-mi te rog, cartea caietul, și penarul.",
+    "Ana, adu-mi te rog cartea, caietul, și penarul.",
+    "Ana adu-mi, te rog cartea caietul și penarul."
+   ],
+   "Chemare, „te rog” despărțit, înșiruire fără virgulă înainte de „și”."
+  ],
+  [
+   "Care propoziție are virgulele corecte?",
+   "Da, Mihai, am terminat tema, dar mai am de citit.",
+   [
+    "Da Mihai, am terminat tema dar, mai am de citit.",
+    "Da, Mihai am terminat, tema dar mai am de citit.",
+    "Da Mihai am terminat tema, dar, mai am de citit."
+   ],
+   "„Da”, chemare, „dar”."
+  ],
+  [
+   "Care propoziție are toate semnele corecte?",
+   "Mama a întrebat: / — Cine a mâncat plăcinta?",
+   [
+    "Mama a întrebat. / — Cine a mâncat plăcinta.",
+    "Mama a întrebat, / — Cine a mâncat, plăcinta?",
+    "Mama, a întrebat: / — Cine a mâncat plăcinta!"
+   ],
+   "Două puncte, linie, semnul întrebării."
+  ],
+  [
+   "Care propoziție are toate semnele corecte?",
+   "Am citit „Capra cu trei iezi”, iar fratele meu a desenat-o.",
+   [
+    "Am citit Capra cu trei iezi iar fratele meu a desenat-o.",
+    "Am citit „Capra cu trei iezi,” iar fratele meu a desenat-o.",
+    "Am citit, „Capra cu trei iezi” iar fratele meu, a desenat-o."
+   ],
+   "Ghilimele și virgulă înainte de „iar”."
+  ],
+  [
+   "Ce greșeli are: „— Mi-e frig! A spus Ioana.”?",
+   "„A” trebuie scris cu literă mică",
+   [
+    "lipsește semnul întrebării",
+    "nu are greșeli",
+    "lipsește virgula după „frig”"
+   ],
+   "Povestitorul continuă cu literă mică."
+  ],
+  [
+   "Ce greșeli are: „Bunicul, și bunica au venit la serbare.”?",
+   "virgula dinaintea lui „și” e în plus",
+   [
+    "lipsește o virgulă după „bunica”",
+    "lipsește punctul",
+    "nu are greșeli"
+   ],
+   "Fără virgulă înainte de „și”."
+  ],
+  [
+   "Ce lipsește în: „În grădină am plantat roșii ardei și castraveți.”?",
+   "virgula după „roșii”",
+   [
+    "virgula înainte de „și”",
+    "două puncte după „castraveți”",
+    "nimic, e scrisă corect"
+   ],
+   "Înșiruire: roșii, ardei și castraveți."
+  ],
+  [
+   "Ce greșeală are: „Eu desenez iar Ana citește.”?",
+   "lipsește virgula înainte de „iar”",
+   [
+    "lipsește virgula după „iar”",
+    "lipsesc ghilimelele",
+    "nu are greșeli"
+   ],
+   "„Iar” pune față în față două lucruri."
+  ],
+  [
+   "Ce greșeală are: „Nu, e greu ci ușor.”?",
+   "virgula trebuie mutată înainte de „ci”",
+   [
+    "lipsește semnul întrebării de la sfârșit",
+    "trebuie puse ghilimele la „greu”",
+    "nu are nicio greșeală, e corectă"
+   ],
+   "Virgula stă înainte de „ci”."
+  ],
+  [
+   "Ce schimbă virgula în „Mănâncă, Ana!” față de „Mănâncă Ana.”?",
+   "prima e o chemare, a doua spune ce face Ana",
+   [
+    "nimic, înseamnă exact la fel, fără deosebire",
+    "prima e o întrebare",
+    "a doua e o chemare"
+   ],
+   "O virgulă, două înțelesuri."
+  ],
+  [
+   "Ce înțeles are „Haideți să mâncăm, copii!”?",
+   "îi chemăm pe copii la masă",
+   [
+    "vrem să mâncăm copii",
+    "nu are niciun înțeles",
+    "e o întrebare"
+   ],
+   "Virgula de chemare schimbă totul!"
+  ],
+  [
+   "De ce e greșit „Haideți să mâncăm copii!” fără virgulă?",
+   "pare că vrem să mâncăm copiii",
+   [
+    "e prea scurt și nu are niciun verb",
+    "nu are verb",
+    "e corect"
+   ],
+   "O virgulă salvează înțelesul."
+  ],
+  [
+   "Ce semn e greșit în: „— Ce frumos desenezi, a spus Irina.”?",
+   "virgula, înlocuită cu semnul exclamării",
+   [
+    "linia de dialog de la începutul replicii",
+    "punctul de la sfârșit",
+    "niciunul"
+   ],
+   "Replica arată mirare."
+  ],
+  [
+   "Ce greșeală e în: „Am învățat poezia „Iarna.””?",
+   "punctul trebuie pus după ghilimele",
+   [
+    "lipsesc ghilimelele de la începutul titlului",
+    "lipsește virgula",
+    "nu e nicio greșeală"
+   ],
+   "Punctul încheie propoziția întreagă."
+  ],
+  [
+   "Ce greșeli are: „Ioana vino și tu la cerc?”?",
+   "lipsește virgula după „Ioana”",
+   [
+    "e în plus semnul întrebării",
+    "lipsește punctul",
+    "nu are greșeli"
+   ],
+   "Chemarea – virgulă."
+  ],
+  [
+   "Ce greșeală are: „Am în penar, creioane, gumă și riglă.”?",
+   "în loc de virgulă după „penar”, trebuie două puncte",
+   [
+    "lipsește virgula înainte de „și”, la înșiruire",
+    "e în plus virgula după „creioane”",
+    "nu are greșeli"
+   ],
+   "Înșiruire anunțată – două puncte."
+  ],
+  [
+   "Ce fel de greșeală e virgula din „Copiii, aleargă în curte.”?",
+   "semn în plus",
+   [
+    "semn lipsă",
+    "semn greșit",
+    "nu e greșeală"
+   ],
+   "Îl tăiem."
+  ],
+  [
+   "Ce fel de greșeală e punctul din „Unde e mingea.”?",
+   "semn greșit",
+   [
+    "semn în plus",
+    "semn lipsă",
+    "nu e greșeală"
+   ],
+   "Îl înlocuim cu semnul întrebării."
+  ],
+  [
+   "Ce fel de greșeală e lipsa virgulei din „Da am terminat.”?",
+   "semn lipsă",
+   [
+    "semn în plus",
+    "semn greșit",
+    "nu e greșeală"
+   ],
+   "Îl adăugăm după „Da”."
+  ],
+  [
+   "Care e ordinea întrebărilor la cele trei recitiri?",
+   "sfârșitul propozițiilor; virgulele; dialogul",
+   [
+    "dialogul; virgulele; titlul și numele autorului",
+    "virgulele; scrisul; culorile",
+    "titlul; autorul; data"
+   ],
+   "Câte o întrebare la fiecare recitire."
+  ],
+  [
+   "Ce faci când corectezi textul unui coleg?",
+   "spun ce e bine, arăt greșeala și regula, el repară",
+   [
+    "repar eu tot, repede, ca să nu piardă timp",
+    "râd de greșeli",
+    "nu spun nimic"
+   ],
+   "El își repară singur textul."
+  ],
+  [
+   "Câte virgule are corect „Vai Ana ce frumos cânți!”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "„Vai, Ana, ce frumos cânți!”"
+  ],
+  [
+   "Câte virgule are corect „Da Mihai vin și eu.”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "„Da, Mihai, vin și eu.”"
+  ],
+  [
+   "Câte virgule are corect „Am cumpărat lapte pâine ouă și brânză.”?",
+   "două",
+   [
+    "trei",
+    "una",
+    "patru"
+   ],
+   "„lapte, pâine, ouă și brânză”."
+  ],
+  [
+   "Câte virgule are corect „Mama gătește iar tata spală vasele.”?",
+   "una",
+   [
+    "două",
+    "niciuna",
+    "trei"
+   ],
+   "Virgulă înainte de „iar”."
+  ],
+  [
+   "Câte virgule are corect „Colegul meu de bancă scrie frumos.”?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "trei"
+   ],
+   "Între cine face și ce face – fără virgulă."
+  ],
+  [
+   "Ce semn pui după „Andrei a răspuns” dacă replica vine pe rândul următor?",
+   "două puncte",
+   [
+    "virgulă",
+    "punct",
+    "semnul întrebării"
+   ],
+   "Povestitorul anunță replica."
+  ],
+  [
+   "Ce semn pui după replica „— Sunt aici” dacă urmează „a răspuns Andrei”?",
+   "virgulă",
+   [
+    "două puncte",
+    "punct și literă mare",
+    "semnul întrebării"
+   ],
+   "Apoi literă mică."
+  ],
+  [
+   "Ce text e scris corect?",
+   "Ana a spus: / — Vino, Dan, să vezi! / — Vin acum! a strigat Dan.",
+   [
+    "Ana a spus. / — Vino Dan să vezi. / — Vin acum. A strigat Dan.",
+    "Ana a spus, / — Vino Dan, să vezi! / — Vin acum, A strigat Dan.",
+    "Ana, a spus: / Vino, Dan să vezi / Vin acum a strigat Dan"
+   ],
+   "Toate regulile dialogului."
+  ],
+  [
+   "Ce greșeală are: „— Vin imediat. a spus Dan.”?",
+   "punctul trebuie înlocuit cu virgulă",
+   [
+    "linia de dialog trebuie scoasă",
+    "„a” trebuie scris cu literă mare",
+    "nu are nicio greșeală"
+   ],
+   "După replică: virgulă și literă mică."
+  ],
+  [
+   "Ce greșeală are: „Am citit, «Fram, ursul polar».”?",
+   "virgula după „citit” e în plus",
+   [
+    "lipsesc ghilimelele de la titlu",
+    "punctul trebuie pus înainte de ghilimele",
+    "nu are nicio greșeală"
+   ],
+   "Nicio regulă nu cere virgulă acolo."
+  ],
+  [
+   "Ce greșeală are: „Mihai a câștigat dar nu s-a lăudat.”?",
+   "lipsește virgula înainte de „dar”",
+   [
+    "lipsește virgula după „dar”",
+    "lipsește semnul întrebării de la sfârșit",
+    "nu are nicio greșeală"
+   ],
+   "Înainte de „dar” – virgulă."
+  ],
+  [
+   "Ce greșeală are: „Elevii clasei a IV-a, au plantat copaci.”?",
+   "virgula e în plus",
+   [
+    "lipsește virgula după „Elevii”",
+    "lipsesc ghilimelele la „IV-a”",
+    "nu are nicio greșeală"
+   ],
+   "Între cine face și ce face – fără virgulă."
+  ],
+  [
+   "Ce greșeală are: „Nu am cerut apă, ci suc.”?",
+   "niciuna",
+   [
+    "virgula trebuie mutată după „ci”",
+    "lipsește semnul exclamării",
+    "lipsește virgula după „Nu”"
+   ],
+   "E scrisă corect."
+  ],
+  [
+   "Ce greșeală are: „Da, Ana, vin și eu!”?",
+   "niciuna",
+   [
+    "virgula după „Ana” e în plus",
+    "virgula după „Da” e în plus",
+    "lipsește semnul întrebării"
+   ],
+   "„Da” și chemarea – corect."
+  ],
+  [
+   "Ce greșeală are: „Pe tablă scria: «Liniște, se scrie!».”?",
+   "niciuna",
+   [
+    "lipsește virgula după „tablă”",
+    "două puncte sunt în plus",
+    "ghilimelele sunt în plus"
+   ],
+   "Cuvinte copiate exact, între ghilimele."
+  ],
+  [
+   "Ce semn ar schimba înțelesul în „Ajută-mă mama”?",
+   "o virgulă după „Ajută-mă”",
+   [
+    "două puncte după „mama”",
+    "ghilimele la „mama”",
+    "linia de dialog la început"
+   ],
+   "„Ajută-mă, mama!” – o chemăm pe mama."
+  ],
+  [
+   "Care semn lipsește din: „Am învățat trei reguli înșiruirea, chemarea și simțirea.”?",
+   "două puncte",
+   [
+    "virgula înainte de „și”",
+    "semnul întrebării",
+    "ghilimelele"
+   ],
+   "Înșiruire anunțată."
+  ],
+  [
+   "De ce e bine să recitim de trei ori?",
+   "ca să căutăm de fiecare dată alt fel de greșeală",
+   [
+    "ca să învățăm textul pe de rost",
+    "ca să ne plictisim",
+    "ca să terminăm repede"
+   ],
+   "Câte o întrebare pe rând."
+  ],
+  [
+   "Ce face un corector bun cu un semn pentru care nu găsește nicio regulă?",
+   "nu îl adaugă",
+   [
+    "îl adaugă oricum, pentru siguranță",
+    "pune două semne în loc de unul",
+    "pune ghilimele în jurul lui"
+   ],
+   "Nu adăugăm semne fără regulă."
+  ],
+  [
+   "Care e prima replică din dialogul corectat al lui Tudor?",
+   "— Tudor, uite o broască!",
+   [
+    "— Unde e? a întrebat Mihai.",
+    "Dan a strigat:",
+    "Bunicul meu ne-a arătat."
+   ],
+   "Vine după „Dan a strigat:”."
+  ],
+  [
+   "Ce semne are „— Unde e? a întrebat Mihai.”?",
+   "linie, semnul întrebării, punct",
+   [
+    "două puncte, virgulă, punct",
+    "ghilimele, virgulă, exclamare",
+    "doar un punct la sfârșit"
+   ],
+   "Toate semnele dialogului."
+  ],
+  [
+   "Câte virgule are corect: „Of Ana nu mai plânge te rog.”?",
+   "trei",
+   [
+    "una",
+    "două",
+    "niciuna"
+   ],
+   "„Of, Ana, nu mai plânge, te rog.”"
+  ],
+  [
+   "Câte virgule are corect: „Ura am luat zece la română la matematică și la engleză!”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "„Ura, am luat zece la română, la matematică și la engleză!”"
+  ],
+  [
+   "Ce greșeală are: „Am cumpărat: o carte.”?",
+   "două puncte nu anunță o înșiruire aici",
+   [
+    "lipsește virgula după „cumpărat”",
+    "lipsește semnul întrebării",
+    "nu are nicio greșeală"
+   ],
+   "Un singur lucru, nu o înșiruire."
+  ],
+  [
+   "Ce e mai bine după o greșeală găsită de tine în textul colegului?",
+   "să îi arăți regula, ca să învețe",
+   [
+    "să o repari tu, fără să-i spui",
+    "să râzi de ea cu ceilalți",
+    "să nu-i spui nimic"
+   ],
+   "El își repară singur textul."
+  ],
+  [
+   "Ce greșeală are: „Am mers la mare, la munte, și la bunici.”?",
+   "virgula dinaintea lui „și” e în plus",
+   [
+    "lipsește virgula după „mers”",
+    "lipsesc două puncte după „la”",
+    "nu are nicio greșeală"
+   ],
+   "La înșiruire, fără virgulă înainte de „și”."
+  ],
+  [
+   "Ce greșeală are: „— Vino repede! a strigat Ion.”?",
+   "niciuna",
+   [
+    "„a” trebuie scris cu literă mare",
+    "semnul exclamării trebuie înlocuit cu punct",
+    "lipsește linia de dialog"
+   ],
+   "E scrisă corect."
+  ],
+  [
+   "Ce semn lipsește: „Ce ți-a spus doamna_ a întrebat mama.” (replica e „— Ce ți-a spus doamna”)",
+   "semnul întrebării",
+   [
+    "două puncte, ca înaintea unei liste",
+    "punctul și literă mare",
+    "ghilimelele de deschidere"
+   ],
+   "Replica întreabă."
+  ]
+ ]
+}

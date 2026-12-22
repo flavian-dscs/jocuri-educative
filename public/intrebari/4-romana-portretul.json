@@ -1,0 +1,1670 @@
+{
+ "id": "4-romana-portretul",
+ "titlu": "Textul descriptiv de tip portret",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce este un portret?",
+   "descrierea unei persoane",
+   [
+    "povestea unei întâmplări",
+    "descrierea unui peisaj",
+    "o listă de cumpărături"
+   ],
+   "Portretul ne arată, cu cuvinte, o persoană sau un personaj."
+  ],
+  [
+   "Ce ne arată portretul fizic?",
+   "cum arată persoana",
+   [
+    "cum se poartă persoana",
+    "ce simte autorul",
+    "unde locuiește persoana"
+   ],
+   "Portretul fizic descrie înfățișarea: statura, chipul, părul, hainele."
+  ],
+  [
+   "Ce ne arată portretul moral?",
+   "cum este persoana",
+   [
+    "cât de înaltă e persoana",
+    "ce culoare au ochii",
+    "ce haine poartă"
+   ],
+   "Portretul moral arată caracterul: cum este omul, cum se poartă."
+  ],
+  [
+   "Care cuvânt descrie înfățișarea cuiva?",
+   "înalt",
+   [
+    "harnic",
+    "blând",
+    "sincer"
+   ],
+   "„Înalt” spune cum arată persoana, deci ține de portretul fizic."
+  ],
+  [
+   "Care cuvânt descrie caracterul cuiva?",
+   "darnic",
+   [
+    "voinic",
+    "slab",
+    "cârlionțat"
+   ],
+   "„Darnic” spune cum este omul, deci ține de portretul moral."
+  ],
+  [
+   "„Barba albă îi coboară până la piept.” Ce fel de portret este acest rând?",
+   "fizic",
+   [
+    "moral",
+    "o fișă cu date",
+    "autoportret"
+   ],
+   "Barba ține de înfățișare, deci este portret fizic."
+  ],
+  [
+   "„Iarna duce fân pentru căprioare.” Din acest rând aflăm cum este moșul. Este portret moral?",
+   "da",
+   [
+    "nu"
+   ],
+   "Din faptele lui aflăm că este grijuliu, deci e portret moral."
+  ],
+  [
+   "Cu ce este comparat Moș Grigore, pădurarul?",
+   "cu un stejar bătrân",
+   [
+    "cu un brad tânăr",
+    "cu un urs mare",
+    "cu un munte înalt"
+   ],
+   "Textul spune: „E un om înalt și voinic, ca un stejar bătrân.”"
+  ],
+  [
+   "Ce culoare are barba lui Moș Grigore?",
+   "albă",
+   [
+    "neagră",
+    "cenușie",
+    "roșcată"
+   ],
+   "„Barba albă îi coboară până la piept.”"
+  ],
+  [
+   "Cum sunt ochii lui Moș Grigore?",
+   "căprui",
+   [
+    "albaștri",
+    "verzi",
+    "negri"
+   ],
+   "Textul spune: „ochii căprui îi râd mereu”."
+  ],
+  [
+   "Ce face Moș Grigore pentru copii?",
+   "le arată urmele animalelor",
+   [
+    "le dă bomboane și mere",
+    "le citește povești seara",
+    "îi învață să înoate"
+   ],
+   "„Copiilor le arată urmele animalelor.”"
+  ],
+  [
+   "Unde lucrează Moș Grigore?",
+   "în pădure",
+   [
+    "la moară",
+    "la școală",
+    "în grădină"
+   ],
+   "Moș Grigore este pădurar: păzește pădurea de lângă sat."
+  ],
+  [
+   "Care cuvânt este o însușire (adjectiv)?",
+   "voinic",
+   [
+    "pădure",
+    "aleargă",
+    "barbă"
+   ],
+   "„Voinic” arată o însușire a omului."
+  ],
+  [
+   "Ce cuvânt leagă de obicei o comparație?",
+   "ca",
+   [
+    "și",
+    "dar",
+    "pe"
+   ],
+   "Comparația folosește des cuvântul „ca”: „înalt ca un stejar”."
+  ],
+  [
+   "Care rând face parte din portretul fizic?",
+   "Are părul cărunt și creț.",
+   [
+    "Ajută mereu vecinii.",
+    "Spune mereu adevărul.",
+    "Iubește mult animalele."
+   ],
+   "Părul cărunt și creț ține de înfățișare."
+  ],
+  [
+   "Care rând face parte din portretul moral?",
+   "Își ajută colegii la teme.",
+   [
+    "Are ochii verzi ca iarba.",
+    "Poartă o haină cenușie.",
+    "Are nasul mic și cârn."
+   ],
+   "Faptul că își ajută colegii arată cum este: săritor."
+  ],
+  [
+   "Portretul descrie un peisaj de toamnă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Portretul descrie o persoană, nu un peisaj."
+  ],
+  [
+   "Un portret poate descrie și un personaj din carte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Portretul descrie o persoană sau un personaj."
+  ],
+  [
+   "Cum se numește textul care arată cum este cineva sau ceva?",
+   "text descriptiv",
+   [
+    "text narativ",
+    "text de informare",
+    "instrucțiune"
+   ],
+   "Textul descriptiv arată cum este cineva sau ceva."
+  ],
+  [
+   "Cum se numește textul care povestește o întâmplare?",
+   "text narativ",
+   [
+    "text descriptiv",
+    "portret",
+    "afiș"
+   ],
+   "Textul narativ povestește întâmplări."
+  ],
+  [
+   "Care parte a portretului spune cine este persoana?",
+   "introducerea",
+   [
+    "cuprinsul",
+    "încheierea",
+    "titlul"
+   ],
+   "În introducere aflăm cine este persoana."
+  ],
+  [
+   "În care parte a portretului aflăm ce simte autorul?",
+   "în încheiere",
+   [
+    "în introducere",
+    "în titlu",
+    "în cuprins"
+   ],
+   "Încheierea arată ce simte cel care scrie."
+  ],
+  [
+   "În ce parte a portretului aflăm cum arată și cum este persoana?",
+   "în cuprins",
+   [
+    "în titlu",
+    "în încheiere",
+    "în introducere"
+   ],
+   "Cuprinsul are portretul fizic și portretul moral."
+  ],
+  [
+   "Ce face domnul Toma?",
+   "este bibliotecar",
+   [
+    "este pădurar",
+    "este învățător",
+    "este brutar"
+   ],
+   "Portretul se numește „Domnul Toma, bibliotecarul”."
+  ],
+  [
+   "„Ochelarii rotunzi” – care cuvânt arată o însușire?",
+   "rotunzi",
+   [
+    "ochelarii",
+    "ochelari",
+    "amândouă"
+   ],
+   "„Rotunzi” arată cum sunt ochelarii."
+  ],
+  [
+   "Care este o trăsătură fizică?",
+   "ochi albaștri",
+   [
+    "suflet bun",
+    "răbdare",
+    "curaj"
+   ],
+   "Culoarea ochilor ține de înfățișare."
+  ],
+  [
+   "Care este o trăsătură morală?",
+   "curajos",
+   [
+    "blond",
+    "pistruiat",
+    "scund"
+   ],
+   "Curajul ține de caracter."
+  ],
+  [
+   "Ce cuvânt potrivit completează: „Mâinile lui sunt aspre, ___ de muncă.”",
+   "crăpate",
+   [
+    "spălate",
+    "vopsite",
+    "ascunse"
+   ],
+   "Textul spune: „crăpate de muncă”."
+  ],
+  [
+   "Ce ne spun mâinile aspre, crăpate de muncă?",
+   "că omul e harnic",
+   [
+    "că omul e leneș",
+    "că omul e trist",
+    "că omul e supărat"
+   ],
+   "Mâinile crăpate arată că a muncit mult."
+  ],
+  [
+   "Ce ne spun ochii care râd mereu?",
+   "că omul e vesel",
+   [
+    "că omul e obosit",
+    "că omul e supărat",
+    "că omul e speriat"
+   ],
+   "Ochii care râd arată un om vesel și blând."
+  ],
+  [
+   "Ce simte autorul când îl vede pe Moș Grigore?",
+   "bucurie",
+   [
+    "frică",
+    "plictiseală",
+    "supărare"
+   ],
+   "„Mi se umple inima de bucurie.”"
+  ],
+  [
+   "Care dintre acestea NU ține de portretul fizic?",
+   "bunătatea",
+   [
+    "statura",
+    "părul",
+    "îmbrăcămintea"
+   ],
+   "Bunătatea ține de caracter, deci de portretul moral."
+  ],
+  [
+   "Care dintre acestea NU ține de portretul moral?",
+   "barba",
+   [
+    "hărnicia",
+    "curajul",
+    "blândețea"
+   ],
+   "Barba ține de înfățișare."
+  ],
+  [
+   "Cum se numește portretul în care cineva se descrie pe sine?",
+   "autoportret",
+   [
+    "fișă",
+    "biografie",
+    "scrisoare"
+   ],
+   "Autoportretul este portretul propriei persoane."
+  ],
+  [
+   "Autoportretul se scrie la persoana întâi: „Eu sunt…”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În autoportret vorbește chiar persoana descrisă."
+  ],
+  [
+   "Care rând este dintr-un autoportret?",
+   "Eu am părul blond și scurt.",
+   [
+    "El are părul blond și scurt.",
+    "Ea are părul blond și scurt.",
+    "Ei au părul blond și scurt."
+   ],
+   "În autoportret scriem despre noi: „Eu…”."
+  ],
+  [
+   "Ce ține de glasul unei persoane?",
+   "vorbește încet și cald",
+   [
+    "are ochii mari",
+    "poartă un pulover",
+    "e înalt și slab"
+   ],
+   "Glasul ne spune cum vorbește cineva."
+  ],
+  [
+   "Care cuvânt descrie statura?",
+   "scund",
+   [
+    "blând",
+    "vesel",
+    "sincer"
+   ],
+   "„Scund” spune cât de înalt e cineva."
+  ],
+  [
+   "Care cuvânt descrie părul?",
+   "cârlionțat",
+   [
+    "darnic",
+    "harnic",
+    "glumeț"
+   ],
+   "„Cârlionțat” descrie părul."
+  ],
+  [
+   "Care cuvânt descrie un om care muncește mult?",
+   "harnic",
+   [
+    "leneș",
+    "zgârcit",
+    "fricos"
+   ],
+   "Omul care muncește mult este harnic."
+  ],
+  [
+   "Care cuvânt descrie un om care dăruiește ușor?",
+   "darnic",
+   [
+    "zgârcit",
+    "lăudăros",
+    "certăreț"
+   ],
+   "Omul care dă din ce are este darnic."
+  ],
+  [
+   "Care cuvânt descrie un om care spune adevărul?",
+   "sincer",
+   [
+    "mincinos",
+    "fricos",
+    "grăbit"
+   ],
+   "Cine spune adevărul este sincer."
+  ],
+  [
+   "„Are un zâmbet cald.” Ce descrie acest rând?",
+   "chipul",
+   [
+    "hainele",
+    "statura",
+    "casa"
+   ],
+   "Zâmbetul ține de chip."
+  ],
+  [
+   "„Poartă mereu o vestă verde.” Ce descrie acest rând?",
+   "îmbrăcămintea",
+   [
+    "caracterul",
+    "glasul",
+    "statura"
+   ],
+   "Vesta ține de îmbrăcăminte."
+  ],
+  [
+   "Când citim un portret, îl vedem pe om cu ochii minții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cuvintele ne ajută să ne imaginăm persoana."
+  ],
+  [
+   "Câte părți mari are cuprinsul unui portret?",
+   "două: fizic și moral",
+   [
+    "una: doar cum arată",
+    "trei: fizic, moral și titlu",
+    "patru: câte una pe rând"
+   ],
+   "Cuprinsul are portretul fizic și portretul moral."
+  ],
+  [
+   "Ce înseamnă „voinic”?",
+   "puternic",
+   [
+    "slab",
+    "bătrân",
+    "grăbit"
+   ],
+   "Un om voinic este puternic, bine făcut."
+  ],
+  [
+   "Ce înseamnă „cărunt”?",
+   "cu părul alb-gri",
+   [
+    "cu părul negru",
+    "fără păr deloc",
+    "cu părul roșcat"
+   ],
+   "Cărunt înseamnă cu părul albit."
+  ],
+  [
+   "Ce înseamnă „blând”?",
+   "bun și liniștit",
+   [
+    "aspru și certăreț",
+    "trist și tăcut",
+    "grăbit și agitat"
+   ],
+   "Omul blând este bun și liniștit."
+  ],
+  [
+   "Care propoziție are o comparație?",
+   "Bunica e caldă ca o pâine.",
+   [
+    "Bunica face pâine.",
+    "Bunica e în bucătărie.",
+    "Bunica are o pâine."
+   ],
+   "Comparația pune alături două lucruri, cu „ca”."
+  ],
+  [
+   "Ce arată cuvântul „ca” în „înalt ca un stejar”?",
+   "o comparație",
+   [
+    "o întrebare",
+    "o greșeală",
+    "o mirare"
+   ],
+   "„Ca” leagă persoana de lucrul cu care e comparată."
+  ],
+  [
+   "Ce simte autorul pentru Moș Grigore?",
+   "drag",
+   [
+    "teamă",
+    "ciudă",
+    "supărare"
+   ],
+   "Autorul alege cuvinte calde: îl îndrăgește pe moș."
+  ],
+  [
+   "Ce dă domnul Toma, bibliotecarul, fiecărui copil?",
+   "cartea potrivită",
+   [
+    "o bomboană",
+    "o notă mare",
+    "un caiet nou"
+   ],
+   "Găsește pentru fiecare copil cartea potrivită."
+  ],
+  [
+   "Ce trăsătură arată „găsește pentru fiecare copil cartea potrivită”?",
+   "grija",
+   [
+    "lenea",
+    "frica",
+    "graba"
+   ],
+   "Se gândește la fiecare copil, deci e grijuliu."
+  ],
+  [
+   "Ce trăsătură arată „Le dă porumbeilor firimituri în fiecare dimineață”?",
+   "bunătatea",
+   [
+    "lăcomia",
+    "lenea",
+    "frica"
+   ],
+   "Cine hrănește păsările este bun."
+  ]
+ ],
+ "normal": [
+  [
+   "Care este ordinea obișnuită în portretul fizic?",
+   "de la întreg la amănunt",
+   [
+    "de la amănunt la întreg",
+    "de la mâini la statură",
+    "la întâmplare, oricum"
+   ],
+   "Întâi vedem omul întreg, apoi chipul, apoi amănuntele."
+  ],
+  [
+   "În portretul lui Moș Grigore, ce vedem primul?",
+   "omul întreg: înalt, voinic",
+   [
+    "mâinile mari și aspre",
+    "ochii căprui care râd",
+    "barba albă până la piept"
+   ],
+   "Autorul ne arată întâi omul întreg, de departe."
+  ],
+  [
+   "În portretul lui Moș Grigore, ce vedem ultimul?",
+   "mâinile",
+   [
+    "barba",
+    "ochii",
+    "statura"
+   ],
+   "Ordinea este: omul întreg, chipul, mâinile."
+  ],
+  [
+   "Cu ce seamănă ordinea în care autorul descrie persoana?",
+   "cu o cameră care se apropie",
+   [
+    "cu o listă de date",
+    "cu o rețetă de prăjitură",
+    "cu un mers înapoi, de la sfârșit"
+   ],
+   "Ne apropiem încet, de la întreg la amănunt."
+  ],
+  [
+   "Cum aflăm cel mai bine cum este o persoană, în portretul moral?",
+   "din faptele și vorbele ei",
+   [
+    "doar din culoarea ochilor",
+    "doar din numele ei",
+    "doar din vârsta ei"
+   ],
+   "Faptele și vorbele arată caracterul."
+  ],
+  [
+   "„Domnul Toma vorbește încet, ca să nu trezească cărțile care dorm.” Ce arată vorba lui?",
+   "că e blând și glumeț",
+   [
+    "că e supărat pe copii",
+    "că e foarte obosit",
+    "că nu-i plac cărțile"
+   ],
+   "Vorbele lui calde și jucăușe arată blândețe și umor."
+  ],
+  [
+   "„Pentru mine, bunica e ca o pâine caldă.” Ce simte autorul?",
+   "dragoste pentru bunica",
+   [
+    "foame la masă",
+    "frică de bunica",
+    "grijă pentru pâine"
+   ],
+   "Comparația caldă arată dragostea autorului."
+  ],
+  [
+   "Care întrebare din planul portretului ține de portretul moral?",
+   "Cum este?",
+   [
+    "Cine este?",
+    "Cum arată?",
+    "Ce simt eu?"
+   ],
+   "„Cum este?” cere caracterul persoanei."
+  ],
+  [
+   "Care întrebare din plan ține de portretul fizic?",
+   "Cum arată?",
+   [
+    "Cum este?",
+    "Ce simt eu?",
+    "Ce face la școală?"
+   ],
+   "„Cum arată?” cere înfățișarea."
+  ],
+  [
+   "Ce întrebare din plan ține de încheiere?",
+   "Ce simt eu?",
+   [
+    "Cum arată?",
+    "Cine este?",
+    "Cum este?"
+   ],
+   "În încheiere spunem ce simțim pentru persoană."
+  ],
+  [
+   "Ce întrebare din plan ține de introducere?",
+   "Cine este?",
+   [
+    "Ce simt eu?",
+    "Cum este?",
+    "Cum arată?"
+   ],
+   "Introducerea spune cine este persoana."
+  ],
+  [
+   "Care este ordinea întrebărilor din planul portretului?",
+   "Cine este? Cum arată? Cum este? Ce simt eu?",
+   [
+    "Cum arată? Cine este? Ce simt eu? Cum este?",
+    "Ce simt eu? Cum este? Cine este? Cum arată?",
+    "Cum este? Cum arată? Ce simt eu? Cine este?"
+   ],
+   "Planul merge de la introducere, prin cuprins, la încheiere."
+  ],
+  [
+   "Textul A: „Nume: Grigore. Vârsta: 68 de ani.” Textul B: „E un om înalt și voinic, ca un stejar.” Care este portret?",
+   "textul B",
+   [
+    "textul A",
+    "amândouă",
+    "niciunul"
+   ],
+   "Portretul ne face să vedem omul, nu doar date."
+  ],
+  [
+   "Care rând este dintr-un portret, nu dintr-o fișă?",
+   "Are ochii mici și vioi, ca de veveriță.",
+   [
+    "Înălțime: 1,40 m.",
+    "Vârsta: 10 ani.",
+    "Clasa: a IV-a A, la Școala nr. 5 din Iași."
+   ],
+   "Portretul folosește cuvinte care ne fac să vedem omul."
+  ],
+  [
+   "De ce nu este o fișă cu date un portret?",
+   "dă doar cifre, nu ne face să vedem omul",
+   [
+    "are prea multe cuvinte frumoase",
+    "spune prea multe despre caracter",
+    "arată ce simte autorul"
+   ],
+   "O listă seacă de date nu descrie cu adevărat."
+  ],
+  [
+   "„Domnul Pop e mereu încruntat, dar i-a reparat lui Radu bicicleta, fără să-i ceară nimic.” Cum este domnul Pop?",
+   "bun la suflet",
+   [
+    "rău și zgârcit",
+    "leneș și grăbit",
+    "fricos și tăcut"
+   ],
+   "Fapta lui arată bunătate, chiar dacă pare încruntat."
+  ],
+  [
+   "Ce capcană arată exemplul cu domnul Pop, încruntat, dar bun?",
+   "să judecăm după înfățișare",
+   [
+    "să citim prea atent",
+    "să facem o comparație",
+    "să scriem la persoana întâi"
+   ],
+   "Înfățișarea nu ne spune mereu cum este omul."
+  ],
+  [
+   "Care propoziție descrie mai bine?",
+   "Are ochii verzi ca frunza de tei.",
+   [
+    "Are ochi.",
+    "Are niște ochi.",
+    "Ochii lui sunt niște ochi ca toți ochii."
+   ],
+   "Însușirea și comparația fac descrierea vie."
+  ],
+  [
+   "Care propoziție descrie mai bine părul?",
+   "Părul ei bălai cade în bucle pe umeri.",
+   [
+    "Ea are păr.",
+    "Părul ei e un păr obișnuit, ca orice păr.",
+    "Are păr pe cap."
+   ],
+   "Cuvintele care descriu (bălai, bucle) ne ajută să vedem."
+  ],
+  [
+   "Ce este un „amănunt deosebit” într-un portret?",
+   "un detaliu care face persoana de neuitat",
+   [
+    "o informație din fișa de la școală",
+    "o greșeală de scriere",
+    "o parte din încheiere"
+   ],
+   "Amănuntul deosebit ne face să recunoaștem persoana."
+  ],
+  [
+   "Care rând are un amănunt deosebit?",
+   "Are o aluniță mică deasupra sprâncenei.",
+   [
+    "Are doi ochi și un nas.",
+    "Are două mâini, două picioare și un cap.",
+    "Are cap și umeri."
+   ],
+   "Alunița o deosebește de alți oameni."
+  ],
+  [
+   "„Mâinile lui mari sunt aspre, crăpate de muncă.” Ce aflăm despre caracter?",
+   "că este harnic",
+   [
+    "că este leneș",
+    "că este fricos",
+    "că este lăudăros"
+   ],
+   "Un amănunt fizic ne spune ceva și despre caracter."
+  ],
+  [
+   "„Ochii căprui îi râd mereu.” Ce trăsătură morală sugerează?",
+   "veselie și blândețe",
+   [
+    "supărare și furie",
+    "teamă și grijă",
+    "oboseală și plictis"
+   ],
+   "Ochii care râd arată un om vesel."
+  ],
+  [
+   "Ce trăsătură arată fânul dus iarna pentru căprioare?",
+   "e grijuliu",
+   [
+    "e zgârcit",
+    "e grăbit",
+    "e fricos"
+   ],
+   "Îi pasă de animale."
+  ],
+  [
+   "„Copiilor le arată urmele animalelor.” Ce aflăm despre moș?",
+   "îi plac copiii",
+   [
+    "nu-i plac copiii",
+    "e supărat pe copii",
+    "se teme de copii"
+   ],
+   "Își face timp să-i învețe pe copii."
+  ],
+  [
+   "Cum ne dăm seama ce simte autorul pentru persoana descrisă?",
+   "din cuvintele alese de el",
+   [
+    "din vârsta persoanei",
+    "din numele persoanei",
+    "din lungimea textului"
+   ],
+   "Cuvintele calde arată drag, cele reci arată răceală."
+  ],
+  [
+   "Cel care descrie nu este un aparat de fotografiat. Ce înseamnă?",
+   "alege cuvinte care arată ce simte",
+   [
+    "face poze persoanei",
+    "scrie doar numere și date",
+    "copiază ce a citit"
+   ],
+   "Autorul pune și sentimentele lui în portret."
+  ],
+  [
+   "Care capcană o facem când spunem că persoana descrisă e fericită doar pentru că autorul e fericit?",
+   "confundăm ce simte autorul cu ce simte persoana",
+   [
+    "judecăm persoana numai după cum arată ea pe dinafară",
+    "scriem o listă seacă",
+    "nu folosim comparații"
+   ],
+   "Sentimentele autorului sunt ale lui, nu ale persoanei."
+  ],
+  [
+   "Care cuvânt arată că autorul îndrăgește persoana?",
+   "dragul meu bunic",
+   [
+    "un om oarecare",
+    "individul acela",
+    "un domn cu barbă"
+   ],
+   "„Dragul meu” arată sentimentul autorului."
+  ],
+  [
+   "Ce trăsătură arată: „Împarte mereu gustarea cu colegul care a uitat-o pe a lui”?",
+   "darnic",
+   [
+    "zgârcit",
+    "lăudăros",
+    "leneș"
+   ],
+   "Cine împarte ce are este darnic."
+  ],
+  [
+   "Ce trăsătură arată: „Nu a copiat, deși ar fi putut”?",
+   "cinstit",
+   [
+    "fricos",
+    "leneș",
+    "neatent"
+   ],
+   "Cine nu înșală este cinstit."
+  ],
+  [
+   "Ce trăsătură arată: „A intrat primul în apa rece ca să salveze cățelul”?",
+   "curajos",
+   [
+    "fricos",
+    "zgârcit",
+    "leneș"
+   ],
+   "A făcut ceva greu ca să ajute: e curajos."
+  ],
+  [
+   "Ce trăsătură arată: „Se laudă tot timpul cu jucăriile lui noi”?",
+   "lăudăros",
+   [
+    "modest",
+    "timid",
+    "darnic"
+   ],
+   "Cine se laudă mereu este lăudăros."
+  ],
+  [
+   "Ce trăsătură arată: „Ascultă cu răbdare până termină toți de vorbit”?",
+   "răbdător",
+   [
+    "grăbit",
+    "nepoliticos",
+    "certăreț"
+   ],
+   "Cine așteaptă liniștit este răbdător."
+  ],
+  [
+   "Care dintre acestea este o trăsătură spusă direct?",
+   "„Ana este foarte harnică.”",
+   [
+    "„Ana mătură curtea zilnic.”",
+    "„Ana udă florile dimineața.”",
+    "„Ana spală vasele seara.”"
+   ],
+   "Trăsătura „harnică” este numită direct."
+  ],
+  [
+   "Care rând ne lasă să descoperim singuri trăsătura, din fapte?",
+   "„Mihai îi duce bunicii apă în fiecare zi.”",
+   [
+    "„Mihai este grijuliu.”",
+    "„Mihai este un băiat bun și foarte săritor.”",
+    "„Mihai este săritor.”"
+   ],
+   "Din faptă descoperim că e grijuliu."
+  ],
+  [
+   "Ce cuvânt potrivit completează comparația: „Avea obrajii roșii ca ___.”",
+   "merele coapte",
+   [
+    "zăpada albă",
+    "iarba verde",
+    "cerul senin"
+   ],
+   "Obrajii roșii se compară cu ceva roșu."
+  ],
+  [
+   "Ce cuvânt potrivit completează: „Era iute ca ___.”",
+   "o veveriță",
+   [
+    "un melc",
+    "o broască țestoasă",
+    "un bolovan"
+   ],
+   "Veverița este iute; melcul este încet."
+  ],
+  [
+   "Ce cuvânt potrivit completează: „Avea glasul blând ca ___.”",
+   "o mângâiere",
+   [
+    "un tunet",
+    "o sirenă",
+    "un ciocan"
+   ],
+   "Glasul blând se compară cu ceva liniștit."
+  ],
+  [
+   "Ce ține de gesturi, în portretul fizic?",
+   "își mângâie barba când se gândește",
+   [
+    "are barba albă și lungă",
+    "e un om foarte bun",
+    "lucrează de mulți ani ca bibliotecar"
+   ],
+   "Gestul este o mișcare obișnuită a persoanei."
+  ],
+  [
+   "Ce trebuie să conțină un autoportret?",
+   "o descriere sinceră a mea",
+   [
+    "doar lucruri bune inventate",
+    "descrierea unui prieten",
+    "numai data nașterii"
+   ],
+   "Autoportretul e sincer, la persoana întâi."
+  ],
+  [
+   "De unde știm că un text este autoportret?",
+   "autorul vorbește despre sine: „eu”",
+   [
+    "apare un pădurar",
+    "are multe comparații",
+    "are titlu și autor"
+   ],
+   "În autoportret, cel care scrie se descrie pe sine."
+  ],
+  [
+   "Care propoziție ar fi bună într-un autoportret sincer?",
+   "Uneori mă supăr repede, dar îmi trece.",
+   [
+    "Sunt cel mai bun din lume la orice.",
+    "El este un băiat foarte vesel.",
+    "Ea are ochii verzi și mari."
+   ],
+   "Sincer înseamnă să spunem și ce avem de îmbunătățit."
+  ],
+  [
+   "Ce adaugă comparația într-un portret?",
+   "ne ajută să vedem persoana mai bine",
+   [
+    "face textul mai scurt și mai ușor de citit",
+    "ascunde trăsăturile",
+    "înlocuiește titlul"
+   ],
+   "Comparația face imaginea mai vie."
+  ],
+  [
+   "Un portret poate fi scris și în versuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Există și portrete în poezii."
+  ],
+  [
+   "Care rând descrie glasul?",
+   "Glasul îi sună ca un clopoțel.",
+   [
+    "Are pantofi cu șireturi roșii.",
+    "Ochii lui sunt verzi ca iarba.",
+    "E cel mai înalt din clasă."
+   ],
+   "Clopoțelul ne ajută să auzim glasul."
+  ],
+  [
+   "Ce arată adjectivele într-un portret?",
+   "însușirile persoanei",
+   [
+    "acțiunile persoanei",
+    "numele persoanei",
+    "locul unde stă persoana"
+   ],
+   "Adjectivele arată cum este cineva."
+  ],
+  [
+   "Care grup are doar adjective pentru portretul fizic?",
+   "înalt, slab, blond",
+   [
+    "harnic, bun, vesel",
+    "darnic, sincer, blând",
+    "curajos, cinstit, harnic"
+   ],
+   "Înalt, slab și blond descriu înfățișarea."
+  ],
+  [
+   "Care grup are doar adjective pentru portretul moral?",
+   "harnic, darnic, sincer",
+   [
+    "înalt, slab, blond",
+    "creț, cărunt, scund",
+    "pistruiat, roșcat, voinic"
+   ],
+   "Acestea descriu caracterul."
+  ],
+  [
+   "Care cuvânt nu se potrivește cu celelalte?",
+   "pistruiat",
+   [
+    "răbdător",
+    "sincer",
+    "darnic"
+   ],
+   "„Pistruiat” e trăsătură fizică; celelalte sunt morale."
+  ],
+  [
+   "Care cuvânt nu se potrivește cu celelalte?",
+   "curajos",
+   [
+    "cârlionțat",
+    "cărunt",
+    "scund"
+   ],
+   "„Curajos” e trăsătură morală; celelalte sunt fizice."
+  ],
+  [
+   "Ce înseamnă „pistruiat”?",
+   "cu pistrui pe față",
+   [
+    "cu ochii foarte mari",
+    "cu părul lung și creț",
+    "care râde foarte des"
+   ],
+   "Pistruii sunt pete mici pe piele."
+  ],
+  [
+   "Care cuvânt descrie un om care se sperie ușor?",
+   "fricos",
+   [
+    "curajos și îndrăzneț",
+    "vesel și glumeț",
+    "harnic și săritor"
+   ],
+   "Cine se sperie ușor este fricos."
+  ],
+  [
+   "Ce aflăm din „Poartă mereu cămăși călcate și pantofi lustruiți”?",
+   "e ordonat",
+   [
+    "e grăbit și dezordonat",
+    "e leneș și nepăsător",
+    "e trist și obosit mereu"
+   ],
+   "Hainele îngrijite arată un om ordonat."
+  ],
+  [
+   "Ce parte a portretului este: „Domnul Toma lucrează la biblioteca școlii.”?",
+   "introducerea",
+   [
+    "încheierea, cu sentimente",
+    "portretul moral, din fapte",
+    "amănuntul deosebit"
+   ],
+   "Rândul spune cine este persoana."
+  ],
+  [
+   "Ce trăsătură arată: „Râde și glumește chiar și când plouă”?",
+   "vesel",
+   [
+    "supărat și posac",
+    "fricos și tăcut",
+    "zgârcit și certăreț"
+   ],
+   "Cine glumește mereu este vesel."
+  ]
+ ],
+ "greu": [
+  [
+   "„Bunica are mâini mici, pătate de cerneala nucilor pe care le curăță toată toamna.” Ce aflăm din acest amănunt?",
+   "că e harnică",
+   [
+    "că e leneșă",
+    "că e supărată",
+    "că e bolnavă"
+   ],
+   "Petele arată că muncește mult toamna."
+  ],
+  [
+   "„Avea genunchii mereu juliți și buzunarele pline de pietricele.” Cum este probabil copilul?",
+   "neastâmpărat și curios",
+   [
+    "liniștit și fricos",
+    "trist și singur",
+    "leneș și ordonat"
+   ],
+   "Genunchii juliți și pietricelele arată joacă și curiozitate."
+  ],
+  [
+   "„Doamna învățătoare are o privire care te liniștește chiar când ai greșit.” Ce trăsătură morală se vede?",
+   "blândețea",
+   [
+    "severitatea",
+    "nepăsarea",
+    "furia"
+   ],
+   "Privirea care liniștește arată o persoană blândă."
+  ],
+  [
+   "Un text spune: „Radu e înalt, slab, cu părul negru.” Ce îi lipsește ca să fie un portret complet?",
+   "portretul moral și ce simte autorul",
+   [
+    "statura și culoarea părului",
+    "introducerea cu numele",
+    "o comparație cu „ca” pentru statura lui"
+   ],
+   "Știm doar cum arată Radu, nu și cum este."
+  ],
+  [
+   "Ce capcană apare în: „Victor are o cicatrice pe obraz, deci e sigur un băiat rău”?",
+   "judecăm după înfățișare",
+   [
+    "confundăm autorul cu persoana",
+    "scriem o listă de date",
+    "folosim prea multe comparații"
+   ],
+   "Înfățișarea nu arată caracterul."
+  ],
+  [
+   "„Mă bucur mult când vine unchiul Ion la noi.” Cine simte bucuria?",
+   "autorul",
+   [
+    "unchiul Ion",
+    "vecinii",
+    "toată familia"
+   ],
+   "„Mă bucur” arată ce simte autorul."
+  ],
+  [
+   "„Unchiul Ion e mereu trist, dar eu îl iubesc mult.” Ce simte unchiul Ion?",
+   "tristețe",
+   [
+    "dragoste",
+    "bucurie",
+    "mândrie"
+   ],
+   "Tristețea e a unchiului; dragostea e a autorului."
+  ],
+  [
+   "Care rând arată că autorul NU îndrăgește persoana descrisă?",
+   "Vocea lui scârțâia ca o ușă veche.",
+   [
+    "Vocea lui era caldă ca soarele.",
+    "Ochii îi zâmbeau mereu.",
+    "Avea un râs care te înveselea imediat."
+   ],
+   "Comparația cu o ușă care scârțâie e neplăcută."
+  ],
+  [
+   "Care ordine respectă regula „de la întreg la amănunt”?",
+   "statura, chipul, ochii, alunița",
+   [
+    "alunița, ochii, chipul, statura",
+    "ochii, statura, alunița, chipul",
+    "chipul, alunița, statura, ochii"
+   ],
+   "Pornim de la omul întreg și ajungem la amănunt."
+  ],
+  [
+   "Care propoziție amestecă portretul fizic cu cel moral?",
+   "E scund, dar cu un suflet mare.",
+   [
+    "E scund și slab.",
+    "E bun și darnic.",
+    "Are ochii negri și mari."
+   ],
+   "„Scund” e fizic, „suflet mare” e moral."
+  ],
+  [
+   "„Ilinca își roade unghiile înaintea fiecărui test.” Ce trăsătură poate arăta acest gest?",
+   "emoția, grija",
+   [
+    "lenea, nepăsarea",
+    "lăcomia, graba",
+    "mândria, lauda"
+   ],
+   "Gestul arată că își face griji."
+  ],
+  [
+   "Care rând este o comparație potrivită pentru un om foarte calm?",
+   "liniștit ca apa unui lac",
+   [
+    "liniștit ca o furtună",
+    "liniștit ca un tunet",
+    "liniștit ca un tren"
+   ],
+   "Lacul liniștit se potrivește cu un om calm."
+  ],
+  [
+   "Ce trăsătură se potrivește cu „mâini crăpate de muncă” și „vorbă blândă” la un loc?",
+   "harnic și bun",
+   [
+    "leneș și rău",
+    "harnic și certăreț",
+    "leneș și blând"
+   ],
+   "Mâinile arată hărnicia, vorba arată bunătatea."
+  ],
+  [
+   "Care plan e greșit pentru un portret?",
+   "Cum arată? Cine este? Ce simt eu? Cum este?",
+   [
+    "Cine este? Cum arată? Cum este? Ce simt eu?",
+    "Cine este? Cum arată? Cum este? Ce simt?",
+    "Cine e? Cum arată? Cum e? Ce simt eu?"
+   ],
+   "Planul începe cu „Cine este?” și se încheie cu „Ce simt eu?”."
+  ],
+  [
+   "Ce încheiere se potrivește cu portretul lui Moș Grigore?",
+   "Când îl văd, mi se umple inima de bucurie.",
+   [
+    "Moș Grigore are 68 de ani și o barbă lungă.",
+    "Pădurea are mulți brazi.",
+    "Moșul are barba albă."
+   ],
+   "Încheierea spune ce simte autorul."
+  ],
+  [
+   "Ce introducere se potrivește unui portret al bunicului?",
+   "Bunicul meu e apicultor la Vaslui.",
+   [
+    "Bunicul are mâinile aspre.",
+    "Îl iubesc mult pe bunicul.",
+    "Bunicul e harnic și glumeț."
+   ],
+   "Introducerea spune cine este persoana."
+  ],
+  [
+   "De ce este autorul lui Moș Grigore comparat cu un aparat de fotografiat, în lecție?",
+   "ca să înțelegem că el pune și sentimente",
+   [
+    "ca să știm că a făcut poze",
+    "pentru că portretul are imagini",
+    "pentru că moșul e fotograf"
+   ],
+   "Autorul nu doar arată, ci și simte."
+  ],
+  [
+   "„Sara e cea mai scundă din clasă, dar la handbal aleargă mai repede decât toți.” Ce aflăm?",
+   "că e sprintenă și hotărâtă",
+   [
+    "că e leneșă și înceată",
+    "că e tristă și singură",
+    "că e fricoasă și tăcută"
+   ],
+   "Fapta la handbal arată ce poate Sara."
+  ],
+  [
+   "Ce greșește cel care scrie: „Nume: Dan. Ochi: căprui. Păr: șaten. Înălțime: 1,35 m”?",
+   "scrie o listă seacă, nu un portret",
+   [
+    "folosește prea multe comparații frumoase",
+    "scrie la persoana întâi",
+    "arată prea mult ce simte"
+   ],
+   "Datele nu ne fac să-l vedem pe Dan."
+  ],
+  [
+   "Cum transformi „Ochi: căprui” într-un rând de portret?",
+   "Ochii căprui îi strălucesc ca alunele.",
+   [
+    "Ochii lui sunt căprui, de culoare maro.",
+    "Ochi căprui, păr șaten.",
+    "Culoarea ochilor: căprui."
+   ],
+   "Comparația și verbul fac rândul viu."
+  ],
+  [
+   "Care trăsătură morală se descoperă din: „Când pierde la șah, îi strânge mâna colegului și zâmbește”?",
+   "fair-play",
+   [
+    "invidie",
+    "lăudăroșenie",
+    "supărare"
+   ],
+   "Acceptă pierderea frumos."
+  ],
+  [
+   "Care trăsătură morală se descoperă din: „A găsit un portofel și l-a dus la secretariat”?",
+   "cinstea",
+   [
+    "curajul",
+    "hărnicia",
+    "glumeția"
+   ],
+   "A dat înapoi ce nu era al lui."
+  ],
+  [
+   "Care trăsătură se descoperă din: „Termină mereu tema primul, dar o face pe fugă și cu greșeli”?",
+   "grăbit",
+   [
+    "răbdător",
+    "atent",
+    "ordonat"
+   ],
+   "Face lucrurile repede, fără grijă."
+  ],
+  [
+   "Ce întrebare te ajută să găsești trăsăturile morale ale unui personaj?",
+   "Ce face și ce spune?",
+   [
+    "Ce culoare are părul?",
+    "Ce haine poartă?",
+    "Cât de înalt e?"
+   ],
+   "Faptele și vorbele arată caracterul."
+  ],
+  [
+   "„Bunicul vorbește puțin, dar mereu îmi pune în buzunar câte un măr.” Ce trăsătură se ascunde în faptă?",
+   "grija și dragostea",
+   [
+    "zgârcenia",
+    "lenea",
+    "frica"
+   ],
+   "Gestul tăcut arată dragoste."
+  ],
+  [
+   "Care e cel mai potrivit titlu pentru portretul unui bibliotecar?",
+   "Domnul Toma, bibliotecarul",
+   [
+    "Ziua în care am mers la mare",
+    "Cum se face o prăjitură",
+    "Pădurea toamna"
+   ],
+   "Titlul unui portret numește persoana."
+  ],
+  [
+   "Ce fel de text este: „Lacul era liniștit și verde ca smaraldul”?",
+   "descriere de peisaj",
+   [
+    "portret",
+    "text narativ",
+    "autoportret"
+   ],
+   "Descrie un loc, nu o persoană."
+  ],
+  [
+   "Care propoziție este dintr-un portret, nu dintr-o descriere de obiect?",
+   "Avea un mers legănat, ca de corabie.",
+   [
+    "Masa avea picioare sculptate.",
+    "Cana era albastră, cu buline albe și mici.",
+    "Lampa lumina slab camera."
+   ],
+   "Doar prima descrie o persoană."
+  ],
+  [
+   "Care cuvânt e cel mai potrivit în portretul unui om bătrân și înțelept?",
+   "privire adâncă",
+   [
+    "păr bălai de copil",
+    "dinți de lapte",
+    "obraji de bebeluș"
+   ],
+   "„Privire adâncă” sugerează înțelepciune."
+  ],
+  [
+   "Ce rol are încheierea „De aceea, mama e pentru mine cea mai dragă ființă”?",
+   "arată sentimentul autorului",
+   [
+    "descrie chipul mamei",
+    "spune cine este mama",
+    "dă data nașterii mamei"
+   ],
+   "Încheierea arată ce simte autorul."
+  ],
+  [
+   "„Avea un râs zgomotos, care umplea toată curtea.” Ce descrie, în primul rând?",
+   "glasul, râsul",
+   [
+    "statura",
+    "îmbrăcămintea",
+    "părul"
+   ],
+   "Râsul ține de glas."
+  ],
+  [
+   "Dacă autorul scrie „bătrâna cocoșată și urâtă”, ce simte probabil?",
+   "nu o îndrăgește",
+   [
+    "o iubește mult",
+    "o admiră",
+    "se mândrește cu ea"
+   ],
+   "Cuvintele reci arată lipsa de drag."
+  ],
+  [
+   "Care cuvinte arată că autorul îl admiră pe antrenor?",
+   "glasul lui ne dădea aripi",
+   [
+    "era un om oarecare",
+    "vorbea ca toată lumea",
+    "nu-l observai în sală"
+   ],
+   "„Ne dădea aripi” arată admirație."
+  ],
+  [
+   "Ce trăsătură comună au: „își împarte sandvișul”, „îi dă creionul colegului”?",
+   "darnic",
+   [
+    "lăudăros",
+    "grăbit",
+    "zgârcit"
+   ],
+   "Amândouă faptele arată generozitate."
+  ],
+  [
+   "Ce trăsătură comună au: „nu se teme de câini mari”, „urcă primul pe stâncă”?",
+   "curajul",
+   [
+    "bunătatea",
+    "hărnicia",
+    "cinstea"
+   ],
+   "Amândouă arată că nu se sperie ușor."
+  ],
+  [
+   "Care rând se potrivește cel mai bine într-un autoportret?",
+   "Eu am ochii mari și sunt curios din fire.",
+   [
+    "El are ochii mari și e curios.",
+    "Ea are ochii mari și este curioasă din fire.",
+    "Tu ai ochii mari și ești curios."
+   ],
+   "Autoportretul se scrie la persoana întâi."
+  ],
+  [
+   "Matei scrie despre el: „Sunt perfect la toate și nu greșesc niciodată.” Ce nu respectă?",
+   "sinceritatea",
+   [
+    "persoana întâi",
+    "introducerea",
+    "ordinea fizică"
+   ],
+   "Un autoportret bun este sincer."
+  ],
+  [
+   "În poezia despre bunic, versurile spun că „împarte pâinea cu cei săraci”. Ce trăsătură arată?",
+   "bunătatea",
+   [
+    "hărnicia",
+    "glumeția",
+    "curajul"
+   ],
+   "Împărțirea cu cei săraci arată bunătate."
+  ],
+  [
+   "Care pereche (amănunt fizic → trăsătură) este potrivită?",
+   "ochi care râd → vesel",
+   [
+    "mâini crăpate → leneș",
+    "privire caldă → rău",
+    "zâmbet larg → trist"
+   ],
+   "Ochii care râd arată veselie."
+  ],
+  [
+   "Care pereche (amănunt fizic → trăsătură) NU este potrivită?",
+   "mâini crăpate de muncă → leneș",
+   [
+    "ochi care râd → vesel",
+    "privire caldă → blând",
+    "spate drept, pas sigur → hotărât"
+   ],
+   "Mâinile crăpate arată hărnicie."
+  ],
+  [
+   "Elevii scriu portretul Ioanei. Ce rând ar trebui să fie primul?",
+   "Ioana e colega mea de bancă.",
+   [
+    "Îmi place mult de Ioana.",
+    "Ioana are pistrui pe nas.",
+    "Ioana își ajută colegii."
+   ],
+   "Introducerea spune cine este persoana."
+  ],
+  [
+   "Care rând ar trebui să fie ultimul, în portretul Ioanei?",
+   "Sunt bucuroasă că e prietena mea.",
+   [
+    "Ioana e colega mea de bancă.",
+    "Ioana are părul împletit în două codițe.",
+    "Ioana e harnică la ore."
+   ],
+   "Încheierea arată ce simte autorul."
+  ],
+  [
+   "„Domnul Toma e înalt și subțire ca o trestie.” Ce fel de portret face acest rând?",
+   "fizic, cu comparație",
+   [
+    "moral, cu comparație",
+    "fizic, fără însușiri",
+    "moral, fără comparație"
+   ],
+   "Statura (fizic) e comparată cu o trestie."
+  ],
+  [
+   "Ce adaugă cuvântul „mereu” în „ochii îi râd mereu”?",
+   "arată că veselia e obișnuită la el",
+   [
+    "arată că râde rar",
+    "arată că e trist",
+    "nu adaugă nimic"
+   ],
+   "„Mereu” arată că e un fel de a fi."
+  ],
+  [
+   "De ce comparația cu stejarul se potrivește lui Moș Grigore?",
+   "e înalt, puternic și trăiește în pădure",
+   [
+    "stejarul e mic și slab",
+    "moșul plantează stejari în fiecare primăvară",
+    "stejarul este verde"
+   ],
+   "Stejarul e mare și puternic, ca moșul."
+  ],
+  [
+   "Un portret în care toate trăsăturile sunt doar bune, fără fapte, poate fi...",
+   "mai puțin credibil",
+   [
+    "mai sincer",
+    "mai complet",
+    "mai scurt"
+   ],
+   "Faptele dovedesc trăsăturile."
+  ],
+  [
+   "Care rând ne arată cum vorbește cineva?",
+   "Vorbește rar, cântărind fiecare cuvânt.",
+   [
+    "Poartă o pălărie de paie.",
+    "Are barba lungă și deasă, ca de împărat.",
+    "E înalt cât ușa."
+   ],
+   "Rândul descrie felul de a vorbi."
+  ],
+  [
+   "„Sub sprâncenele groase, ochii lui erau blânzi.” Ce ne spune?",
+   "pare aspru, dar e blând",
+   [
+    "e aspru și rău",
+    "e blând și fricos",
+    "e trist și supărat"
+   ],
+   "Sprâncenele par aspre, ochii arată blândețe."
+  ],
+  [
+   "Ce greșeală de ordine are: „Are o aluniță pe bărbie. E înalt. Are fața rotundă.”?",
+   "începe cu amănuntul, nu cu întregul",
+   [
+    "nu are niciun amănunt",
+    "nu spune nimic despre statura persoanei",
+    "nu are trăsături fizice"
+   ],
+   "Ordinea bună: statura, fața, apoi alunița."
+  ],
+  [
+   "Care dintre acestea NU este un sfat bun pentru un portret?",
+   "să scriem doar date, ca o fișă",
+   [
+    "să folosim comparații",
+    "să dăm exemple de fapte și de vorbe ale lui",
+    "să spunem ce simțim"
+   ],
+   "Fișa cu date nu este portret."
+  ],
+  [
+   "Ce trăsătură arată: „Ține minte ziua de naștere a fiecărui coleg”?",
+   "atent la ceilalți",
+   [
+    "nepăsător",
+    "uituc",
+    "lăudăros"
+   ],
+   "Îi pasă de colegi și îi ține minte."
+  ],
+  [
+   "„Avea palmele pline de bătături de la vâslă.” Ce meserie ar putea avea?",
+   "pescar",
+   [
+    "bibliotecar la oraș",
+    "croitor de haine fine",
+    "pictor de portrete"
+   ],
+   "Vâsla se folosește la barcă: pescarul vâslește mult."
+  ],
+  [
+   "Care cuvânt ar strica un portret plin de drag?",
+   "ciufut",
+   [
+    "drăgălaș și zâmbitor",
+    "cald ca o rază",
+    "blând ca un miel"
+   ],
+   "„Ciufut” arată nemulțumire, nu drag."
+  ],
+  [
+   "Ce lipsește din: „Bunica e bună. Bunica e harnică. Bunica e blândă.”?",
+   "fapte",
+   [
+    "trăsături morale numite",
+    "numele persoanei descrise",
+    "un cuvânt care arată însușiri"
+   ],
+   "Trăsăturile sunt doar spuse; faptele le-ar dovedi."
+  ],
+  [
+   "„Le dă porumbeilor firimituri în fiecare dimineață.” Ce arată „în fiecare dimineață”?",
+   "un obicei",
+   [
+    "o întâmplare de o singură dată",
+    "o greșeală a autorului",
+    "o comparație cu păsările"
+   ],
+   "Fapta repetată arată un fel de a fi."
+  ],
+  [
+   "Care rând arată că autorul îl admiră pe pompier?",
+   "E un erou",
+   [
+    "E un domn care lucrează la stație",
+    "E un om care poartă cască și cizme",
+    "E angajat de multă vreme acolo"
+   ],
+   "„Erou” arată admirația autorului."
+  ]
+ ]
+}

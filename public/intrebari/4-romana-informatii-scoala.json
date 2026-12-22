@@ -1,0 +1,1678 @@
+{
+ "id": "4-romana-informatii-scoala",
+ "titlu": "Oferim informații despre școală și activitățile noastre",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce cere întrebarea „Când?”",
+   "un moment",
+   [
+    "un loc anume din școală",
+    "o persoană care ne ajută",
+    "un motiv pentru care facem ceva"
+   ],
+   "„Când” cere o zi sau o oră."
+  ],
+  [
+   "Ce cere întrebarea „Unde?”",
+   "un loc",
+   [
+    "un moment, o zi sau o oră",
+    "o persoană anume",
+    "o cantitate"
+   ],
+   "„Unde” cere un loc."
+  ],
+  [
+   "Ce cere întrebarea „Cine?”",
+   "o persoană",
+   [
+    "un loc din clădire",
+    "o oră exactă",
+    "un obiect de adus"
+   ],
+   "„Cine” cere o persoană."
+  ],
+  [
+   "Un coleg te întreabă: „Când avem serbarea?” Ce vrea să afle?",
+   "ziua și ora serbării",
+   [
+    "locul unde se ține serbarea",
+    "cine organizează serbarea",
+    "ce costume purtăm la serbare"
+   ],
+   "„Când” cere un moment."
+  ],
+  [
+   "Care răspuns este complet la întrebarea „Unde e cantina?”",
+   "La parter, la capătul holului.",
+   [
+    "Pe acolo, pe undeva, nu știu exact.",
+    "Nu e departe.",
+    "Undeva jos."
+   ],
+   "Răspunsul spune locul exact, cu un reper."
+  ],
+  [
+   "Ce este o informație?",
+   "un lucru sigur, care se poate verifica",
+   [
+    "o părere despre ce ne place nouă mai mult",
+    "o glumă spusă în pauză",
+    "un zvon auzit pe hol"
+   ],
+   "Informația se poate verifica."
+  ],
+  [
+   "Ce este sursa unei informații?",
+   "locul de unde o știm",
+   [
+    "o fântână din curtea școlii",
+    "o părere a unui coleg",
+    "un desen de pe tablă"
+   ],
+   "Sursa: orar, avizier, un adult."
+  ],
+  [
+   "Ce înseamnă „universul școlii”?",
+   "tot ce ține de școala noastră",
+   [
+    "stelele și planetele de pe cer",
+    "doar sala de clasă",
+    "doar curtea școlii"
+   ],
+   "Locuri, program, oameni, reguli, activități."
+  ],
+  [
+   "Orele încep la ora 8. În ce categorie așezi această informație?",
+   "program",
+   [
+    "locuri",
+    "oameni",
+    "reguli"
+   ],
+   "Ora de începere ține de program."
+  ],
+  [
+   "În ce categorie așezi „Biblioteca e la etajul 1”?",
+   "locuri",
+   [
+    "program",
+    "reguli",
+    "activități"
+   ],
+   "Spune unde se află ceva."
+  ],
+  [
+   "În ce categorie așezi „Doamna bibliotecară ne ajută să alegem cărți”?",
+   "oameni",
+   [
+    "locuri",
+    "program",
+    "reguli"
+   ],
+   "Spune cine ne ajută."
+  ],
+  [
+   "În ce categorie așezi „Pe hol nu alergăm”?",
+   "reguli",
+   [
+    "locuri",
+    "program",
+    "oameni"
+   ],
+   "Spune ce avem voie să facem."
+  ],
+  [
+   "În ce categorie așezi „Joia e cercul de șah”?",
+   "activități",
+   [
+    "locuri",
+    "reguli",
+    "oameni"
+   ],
+   "Cercul e o activitate."
+  ],
+  [
+   "Ce este o activitate extrașcolară?",
+   "una în afara orelor sau a școlii",
+   [
+    "ora de matematică de luni",
+    "ora de română de marți",
+    "pauza mare dintre ore"
+   ],
+   "Se petrece după ore sau în afara școlii."
+  ],
+  [
+   "Care este o activitate extrașcolară?",
+   "atelierul de la muzeu",
+   [
+    "ora de română",
+    "ora de matematică",
+    "ora de engleză"
+   ],
+   "Orele de curs sunt în programul școlii."
+  ],
+  [
+   "Care activitate este din afara școlii?",
+   "clubul de înot din oraș",
+   [
+    "ora de educație fizică",
+    "ora de muzică",
+    "cercul de șah din sala 12"
+   ],
+   "Clubul e în oraș, nu la școală."
+  ],
+  [
+   "Ce este un cerc la școală?",
+   "o grupă de copii care fac împreună un lucru îndrăgit",
+   [
+    "un desen rotund pe tabla din clasa noastră, făcut cu cretă",
+    "o joacă în curte",
+    "o oră obligatorie"
+   ],
+   "De exemplu: cercul de șah."
+  ],
+  [
+   "Care este o sursă sigură la școală?",
+   "orarul clasei",
+   [
+    "un zvon de pe hol",
+    "ce a visat un coleg",
+    "o glumă din pauză"
+   ],
+   "Orarul spune exact orele."
+  ],
+  [
+   "Unde găsim noutățile școlii?",
+   "la avizier",
+   [
+    "în ghiozdan",
+    "sub bancă",
+    "în cantină"
+   ],
+   "Avizierul are anunțuri cu dată."
+  ],
+  [
+   "Ce are fiecare anunț de pe avizier?",
+   "o dată",
+   [
+    "un desen obligatoriu",
+    "o glumă",
+    "un premiu"
+   ],
+   "Data ne spune dacă mai e valabil."
+  ],
+  [
+   "Ce este un anunț expirat?",
+   "unul care nu mai e valabil",
+   [
+    "unul foarte nou",
+    "unul scris frumos",
+    "unul lung"
+   ],
+   "Data lui a trecut."
+  ],
+  [
+   "În ce zile are clasa a IV-a B educație fizică?",
+   "joi și vineri",
+   [
+    "luni și marți",
+    "marți și miercuri",
+    "luni și vineri"
+   ],
+   "Uită-te în orar: joi și vineri."
+  ],
+  [
+   "În ce zi are clasa muzică?",
+   "luni",
+   [
+    "marți",
+    "joi",
+    "vineri"
+   ],
+   "Luni: română, matematică, engleză, muzică."
+  ],
+  [
+   "În ce zi are clasa științe și arte?",
+   "marți",
+   [
+    "luni",
+    "joi",
+    "vineri"
+   ],
+   "Marți: matematică, română, științe, arte."
+  ],
+  [
+   "În ce zi are clasa istorie?",
+   "miercuri",
+   [
+    "luni",
+    "marți",
+    "vineri"
+   ],
+   "Miercuri: română, istorie, matematică, educație civică."
+  ],
+  [
+   "În ce zi are clasa geografie?",
+   "joi",
+   [
+    "luni",
+    "marți",
+    "miercuri"
+   ],
+   "Joi: educație fizică, română, geografie, matematică."
+  ],
+  [
+   "În ce zile are clasa engleză?",
+   "luni și vineri",
+   [
+    "marți și joi",
+    "miercuri și joi",
+    "doar marți"
+   ],
+   "Engleza e luni și vineri."
+  ],
+  [
+   "La ce oră încep orele?",
+   "la 8:00",
+   [
+    "la 7:00",
+    "la 9:30",
+    "la 10:00"
+   ],
+   "Prima oră începe la ora opt."
+  ],
+  [
+   "Cât durează o oră de curs?",
+   "50 de minute",
+   [
+    "60 de minute",
+    "30 de minute",
+    "100 de minute"
+   ],
+   "Ora durează cincizeci de minute."
+  ],
+  [
+   "Cât durează pauza dintre ore?",
+   "10 minute",
+   [
+    "50 de minute",
+    "o oră",
+    "2 minute"
+   ],
+   "Pauza are zece minute."
+  ],
+  [
+   "La ce oră începe a doua oră?",
+   "la 9:00",
+   [
+    "la 8:50",
+    "la 9:10",
+    "la 10:00"
+   ],
+   "8:00 + 50 de minute + 10 minute."
+  ],
+  [
+   "Ce este un reper?",
+   "un loc ușor de recunoscut",
+   [
+    "o oră din orar",
+    "un anunț de pe avizierul de pe holul mare",
+    "o persoană"
+   ],
+   "Intrarea, scara, biblioteca."
+  ],
+  [
+   "Care este un cuvânt de poziție?",
+   "vizavi de",
+   [
+    "frumos",
+    "mâine",
+    "repede"
+   ],
+   "Arată unde e un loc față de altul."
+  ],
+  [
+   "Unde este biblioteca?",
+   "la etajul 1, vizavi de scară",
+   [
+    "la parter, lângă cantină",
+    "la etajul 2, lângă laborator",
+    "în curte"
+   ],
+   "Reperul este scara."
+  ],
+  [
+   "Unde este sala de sport?",
+   "la parter, lângă intrare",
+   [
+    "la etajul 2",
+    "la etajul 1, lângă bibliotecă",
+    "în pod"
+   ],
+   "Sala de sport e la parter."
+  ],
+  [
+   "Unde sunt clasele III–IV?",
+   "la etajul 2",
+   [
+    "la parter",
+    "la etajul 1",
+    "în curte"
+   ],
+   "Etajul 2: clasele III–IV, laboratorul."
+  ],
+  [
+   "Unde sunt clasele I–II?",
+   "la etajul 1",
+   [
+    "la etajul 2",
+    "la parter",
+    "lângă cantină"
+   ],
+   "Etajul 1: clasele I–II, biblioteca."
+  ],
+  [
+   "Ce se află între secretariat și cantină?",
+   "cabinetul medical",
+   [
+    "biblioteca",
+    "laboratorul",
+    "sala de sport"
+   ],
+   "Pe plan, la mijloc, e cabinetul medical."
+  ],
+  [
+   "Câte niveluri are școala?",
+   "parter și două etaje",
+   [
+    "doar parter",
+    "cinci etaje",
+    "un singur etaj"
+   ],
+   "Așa începem prezentarea."
+  ],
+  [
+   "Ce se poate verifica?",
+   "un fapt",
+   [
+    "o părere",
+    "un gust",
+    "un sentiment"
+   ],
+   "Faptul se poate verifica."
+  ],
+  [
+   "Care propoziție este un fapt, nu o părere?",
+   "Cercul de teatru e vinerea.",
+   [
+    "Cercul de teatru e cel mai frumos.",
+    "Cercul de teatru e plictisitor.",
+    "Teatrul e minunat."
+   ],
+   "Ziua cercului se poate verifica."
+  ],
+  [
+   "Care propoziție este o părere?",
+   "E cel mai interesant cerc.",
+   [
+    "Cercul de șah e joia.",
+    "Orele încep la 8.",
+    "Biblioteca e la etajul 1."
+   ],
+   "Părerea arată ce gândim noi."
+  ],
+  [
+   "Când se ține cercul de șah?",
+   "joia, de la 13:00 la 14:00",
+   [
+    "luni, de la 8:00",
+    "vinerea, la ultima oră",
+    "sâmbăta dimineața"
+   ],
+   "Așa scrie pe fișa cercului."
+  ],
+  [
+   "Ce trebuie să aducă un elev la cercul de șah?",
+   "un caiet",
+   [
+    "o minge",
+    "o pensulă",
+    "un costum"
+   ],
+   "Pe fișă scrie: un caiet."
+  ],
+  [
+   "Cine poate veni la cercul de șah?",
+   "elevii claselor III–IV",
+   [
+    "doar părinții",
+    "doar copiii de grădiniță",
+    "doar profesorii"
+   ],
+   "Așa scrie pe fișă."
+  ],
+  [
+   "În ce sală e cercul de șah?",
+   "în sala 12",
+   [
+    "în cantină",
+    "în sala de sport",
+    "în curte"
+   ],
+   "Sala 12, la etajul 1."
+  ],
+  [
+   "Cum îi vorbim unui adult necunoscut?",
+   "politicos, cu „dumneavoastră”",
+   [
+    "ca unui coleg, cu „tu”",
+    "în glumă",
+    "foarte scurt, fără salut"
+   ],
+   "Folosim formula de politețe."
+  ],
+  [
+   "Cum îi vorbim unui copil mic?",
+   "cu cuvinte simple și puține",
+   [
+    "cu multe cuvinte grele",
+    "foarte repede",
+    "cu termeni din orar"
+   ],
+   "Copilul mic înțelege lucruri simple."
+  ],
+  [
+   "Ce nu dăm mai departe despre colegi?",
+   "adresa și telefonul lor",
+   [
+    "sala clasei lor",
+    "ziua în care au educație fizică",
+    "cercul la care merg"
+   ],
+   "Datele personale ale altora sunt ale lor."
+  ],
+  [
+   "Ce spunem când nu știm sigur un răspuns?",
+   "Nu știu sigur, întrebați la secretariat.",
+   [
+    "Inventez ceva repede, ca să nu par că nu știu.",
+    "Spun ce cred că e.",
+    "Nu răspund deloc."
+   ],
+   "Spunem sincer și îndrumăm."
+  ],
+  [
+   "O informație auzită de la cineva care a auzit-o de la altcineva este un zvon.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Zvonul nu e o informație sigură."
+  ],
+  [
+   "O informație bună este utilă, exactă și ordonată.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa o înțelege cel care întreabă."
+  ],
+  [
+   "Ce facem înainte să răspundem la o întrebare?",
+   "ascultăm întrebarea până la capăt",
+   [
+    "răspundem din primul cuvânt, fără să așteptăm",
+    "ne uităm pe fereastră",
+    "povestim altceva"
+   ],
+   "Ascultăm ce vrea să afle."
+  ],
+  [
+   "De ce răspunsul „acolo” nu ajută pe cineva care întreabă unde e biblioteca?",
+   "nu vede unde arăți",
+   [
+    "e prea lung",
+    "e o părere",
+    "e un zvon"
+   ],
+   "Spunem locul exact, cu repere."
+  ],
+  [
+   "Ce înseamnă o informație „exactă”?",
+   "corectă și precisă",
+   [
+    "lungă și frumoasă",
+    "spusă în glumă",
+    "ghicită"
+   ],
+   "Exactă = fără greșeli, cu amănunte."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce înseamnă o informație „utilă”?",
+   "răspunde la ce vrea să afle cel care întreabă",
+   [
+    "e foarte lungă, cu multe amănunte despre orice",
+    "e spusă cu cuvinte grele",
+    "e scrisă pe avizier, oricare ar fi"
+   ],
+   "Utilă = folositoare celui care întreabă."
+  ],
+  [
+   "Ce înseamnă o informație „ordonată”?",
+   "spusă pe rând, de la general la particular",
+   [
+    "spusă toată deodată, la întâmplare, cum ne vine",
+    "spusă de la final spre început",
+    "spusă doar cu gesturi"
+   ],
+   "Ordinea ajută la înțelegere."
+  ],
+  [
+   "Azi este 3 noiembrie. Care anunț nu mai este valabil?",
+   "înscrierile la cros, până pe 20 octombrie",
+   [
+    "cercul de teatru, din 10 noiembrie",
+    "atelierul de sâmbătă",
+    "cercul de șah, joia"
+   ],
+   "20 octombrie a trecut."
+  ],
+  [
+   "Azi este 3 noiembrie. Peste câte zile începe cercul de teatru, pe 10 noiembrie?",
+   "7",
+   [
+    "10",
+    "3",
+    "13"
+   ],
+   "10 − 3 = 7 zile."
+  ],
+  [
+   "Ce informație îi folosește Sofiei, care vrea să știe unde e sala de sport?",
+   "e la parter, lângă intrare",
+   [
+    "e o sală foarte frumoasă",
+    "acolo ne place mult",
+    "e mai mare decât clasa"
+   ],
+   "Răspundem exact la „unde”."
+  ],
+  [
+   "Ce răspuns complet îi dai Sofiei la „Când avem educație fizică?”",
+   "joia, la prima oră, și vinerea, la ultima oră",
+   [
+    "o dată pe săptămână, cred, nu mai știu exact când",
+    "când vrea doamna",
+    "e foarte distractiv"
+   ],
+   "Informația vine din orar."
+  ],
+  [
+   "Ce faci dacă un coleg nou te întreabă când are educație fizică?",
+   "mă uit în orar",
+   [
+    "ghicesc o zi",
+    "îi spun că nu e important",
+    "îi spun ce zi îmi place mie"
+   ],
+   "Nu ghicim: verificăm în orar."
+  ],
+  [
+   "La ce oră se termină prima oră?",
+   "la 8:50",
+   [
+    "la 9:00",
+    "la 8:30",
+    "la 9:50"
+   ],
+   "8:00 + 50 de minute = 8:50."
+  ],
+  [
+   "La ce oră începe a treia oră?",
+   "la 10:00",
+   [
+    "la 9:50",
+    "la 10:10",
+    "la 11:00"
+   ],
+   "Fiecare oră începe cu o oră după cea dinainte."
+  ],
+  [
+   "La ce oră se termină a patra oră?",
+   "la 11:50",
+   [
+    "la 12:00",
+    "la 11:00",
+    "la 12:50"
+   ],
+   "A patra începe la 11:00 și durează 50 de minute."
+  ],
+  [
+   "Câte ore are clasa joi, după orar?",
+   "4",
+   [
+    "3",
+    "5",
+    "6"
+   ],
+   "Joi: educație fizică, română, geografie, matematică."
+  ],
+  [
+   "Ce oră are clasa joi, la prima oră?",
+   "educație fizică",
+   [
+    "română",
+    "geografie",
+    "matematică"
+   ],
+   "Educația fizică e prima, joi."
+  ],
+  [
+   "Ce oră are clasa vineri, la ultima oră?",
+   "educație fizică",
+   [
+    "engleză",
+    "română",
+    "matematică"
+   ],
+   "Vineri se termină cu educație fizică."
+  ],
+  [
+   "Cât durează cercul de șah?",
+   "o oră",
+   [
+    "30 de minute",
+    "două ore",
+    "50 de minute"
+   ],
+   "De la 13:00 la 14:00."
+  ],
+  [
+   "Ce întrebări punem când prezentăm o activitate?",
+   "Ce? Când? Unde? Cine poate veni? Ce aduc?",
+   [
+    "Cine a construit sala? Ce culoare are?",
+    "Cât costă clădirea?",
+    "Ce mănâncă profesorul?"
+   ],
+   "Cinci întrebări utile."
+  ],
+  [
+   "Care întrebare NU e pe lista unei activități?",
+   "Ce culoare are ușa sălii?",
+   [
+    "Când are loc?",
+    "Cine poate veni?",
+    "Ce trebuie să aduc?"
+   ],
+   "Culoarea ușii nu ajută pe nimeni."
+  ],
+  [
+   "Ce înseamnă să mergem „de la general la particular”?",
+   "întâi pe scurt, apoi amănuntele",
+   [
+    "întâi amănuntele, apoi nimic",
+    "doar amănunte",
+    "doar titlul"
+   ],
+   "„Școala are parter și două etaje”, apoi nivel cu nivel."
+  ],
+  [
+   "Ce spui primul când prezinți școala unui vizitator?",
+   "Școala noastră are parter și două etaje.",
+   [
+    "Laboratorul are 20 de microscoape.",
+    "Pe hol nu alergăm.",
+    "Cercul de șah e joia."
+   ],
+   "Întâi imaginea generală."
+  ],
+  [
+   "Ce faci înainte să spui altora că excursia s-a amânat, cum a zis un coleg?",
+   "verific la doamna învățătoare",
+   [
+    "le spun tuturor imediat",
+    "scriu pe avizier",
+    "nu verific nimic"
+   ],
+   "Zvonul se verifică la sursă."
+  ],
+  [
+   "Un vizitator întreabă dacă școala are bazin de înot, iar tu nu știi. Ce spui?",
+   "Nu știu sigur, întrebați la secretariat.",
+   [
+    "Da, sigur, la etajul 3, lângă cantină, cred eu.",
+    "Nu, nu are.",
+    "Poate, cine știe."
+   ],
+   "Nu ghicim."
+  ],
+  [
+   "Un bunic care vizitează școala caută cantina. Cum îi răspunzi?",
+   "Vă arăt eu drumul, poftiți!",
+   [
+    "Hai, vino după mine!",
+    "Du-te acolo!",
+    "Nu știu, caută singur."
+   ],
+   "Adultului necunoscut îi vorbim cu „dumneavoastră”."
+  ],
+  [
+   "Ce răspuns i se potrivește unui copil de la grădiniță care întreabă ce facem la școală?",
+   "Citim povești și desenăm.",
+   [
+    "Dăm teste la matematică.",
+    "Avem orar la educație civică.",
+    "Ne evaluăm la geografie."
+   ],
+   "Cuvinte simple, lucruri care îl bucură."
+  ],
+  [
+   "Ce capcană e să-i spui vizitatorului istoria școlii când a întrebat doar unde e cantina?",
+   "prea multe informații deodată",
+   [
+    "zvonul",
+    "datele personale",
+    "lipsa reperelor"
+   ],
+   "Răspundem doar la ce a întrebat."
+  ],
+  [
+   "Ce întrebi la finalul răspunsului dat unui vizitator?",
+   "Vă mai pot ajuta cu ceva?",
+   [
+    "De ce ați venit?",
+    "Câți ani aveți?",
+    "Unde locuiți?"
+   ],
+   "Întrebarea arată că vrei să ajuți."
+  ],
+  [
+   "Ce informație îi dai mamei despre înscrierea la atelierul de benzi desenate?",
+   "se face împreună cu un părinte",
+   [
+    "se face doar online",
+    "nu e nevoie de înscriere",
+    "se face la școală"
+   ],
+   "Așa scrie pe fișă."
+  ],
+  [
+   "Cât costă atelierul de benzi desenate de la bibliotecă?",
+   "e gratuit",
+   [
+    "10 lei",
+    "50 de lei",
+    "100 de lei"
+   ],
+   "Pe fișă scrie: gratuit."
+  ],
+  [
+   "Pentru ce vârstă e atelierul de benzi desenate?",
+   "8–11 ani",
+   [
+    "3–5 ani",
+    "14–18 ani",
+    "doar adulți"
+   ],
+   "Pentru copii de 8–11 ani."
+  ],
+  [
+   "Când are loc atelierul de benzi desenate?",
+   "sâmbăta, 10:00–12:00",
+   [
+    "joia, 13:00–14:00",
+    "luni, la 8:00",
+    "duminica seara"
+   ],
+   "Așa scrie pe fișă."
+  ],
+  [
+   "Cât durează atelierul de benzi desenate?",
+   "2 ore",
+   [
+    "o oră",
+    "30 de minute",
+    "3 ore"
+   ],
+   "De la 10:00 la 12:00."
+  ],
+  [
+   "Un frate de 6 ani poate merge la atelierul pentru 8–11 ani?",
+   "nu, e prea mic",
+   [
+    "da, oricine poate",
+    "da, dacă aduce un caiet",
+    "nu, e prea mare"
+   ],
+   "6 e mai mic decât 8."
+  ],
+  [
+   "Ce date personale nu punem pe internet?",
+   "fotografii cu colegii, adresa, telefonul",
+   [
+    "ziua cercului de șah și sala în care se ține",
+    "orarul afișat al școlii",
+    "numele școlii, scris pe poartă"
+   ],
+   "Nu dăm mai departe datele altora."
+  ],
+  [
+   "Un necunoscut îți cere numărul de telefon al doamnei învățătoare. Ce faci?",
+   "nu i-l dau și îl îndrum la secretariat",
+   [
+    "i-l dau imediat, ca să nu fiu nepoliticos cu el",
+    "îl scriu pe avizier",
+    "îi dau adresa ei"
+   ],
+   "Datele altora nu le dăm."
+  ],
+  [
+   "Ce e greșit în: „Secretariatul? E acolo, du-te pe hol și-l vezi.” spus unui părinte?",
+   "e spus ca unui coleg și fără repere",
+   [
+    "e prea politicos",
+    "e prea exact",
+    "are prea multe repere"
+   ],
+   "Adultului: „Bună ziua!”, „dumneavoastră” și repere."
+  ],
+  [
+   "Ce răspuns politicos și exact îi dai unui părinte care caută secretariatul?",
+   "Bună ziua! E la parter, prima ușă pe stânga, lângă intrare.",
+   [
+    "E pe acolo, prin stânga, du-te pe hol și o să-l vezi.",
+    "Du-te și caută-l.",
+    "Nu e treaba mea."
+   ],
+   "Salut, politețe, repere."
+  ],
+  [
+   "Care propoziție amestecă faptul cu părerea?",
+   "Cercul de șah, cel mai tare cerc, e joia.",
+   [
+    "Cercul de șah e joia.",
+    "Cercul de șah e în sala 12.",
+    "Cercul de șah durează o oră."
+   ],
+   "„Cel mai tare” e o părere."
+  ],
+  [
+   "Cum spui cinstit o părere?",
+   "O anunți: „Mie îmi place mult!”",
+   [
+    "O spui ca pe un fapt sigur.",
+    "O ascunzi printre fapte.",
+    "O spui ca zvon."
+   ],
+   "Părerea e a ta, o spui ca părere."
+  ],
+  [
+   "Ce sursă sigură ai pentru data unei excursii?",
+   "doamna învățătoare",
+   [
+    "un coleg din altă clasă",
+    "un zvon de pe hol",
+    "o glumă"
+   ],
+   "Adultul care organizează știe sigur."
+  ],
+  [
+   "Unde e laboratorul școlii?",
+   "la etajul 2",
+   [
+    "la parter",
+    "la etajul 1",
+    "lângă cantină"
+   ],
+   "Etajul 2: clasele III–IV, laboratorul."
+  ],
+  [
+   "Unde e cabinetul medical?",
+   "la parter, între secretariat și cantină",
+   [
+    "la etajul 2, lângă laboratorul de științe",
+    "la etajul 1, lângă bibliotecă",
+    "lângă laborator"
+   ],
+   "Pe plan, la mijloc, la parter."
+  ],
+  [
+   "Ce cuvânt de poziție folosești: „Cabinetul medical e ___ secretariat și cantină.”",
+   "între",
+   [
+    "sub",
+    "peste",
+    "după-amiază"
+   ],
+   "„Între” arată mijlocul."
+  ],
+  [
+   "Ce reper folosim pentru bibliotecă?",
+   "scara",
+   [
+    "ceasul de pe perete",
+    "o bancă oarecare",
+    "un coleg"
+   ],
+   "Biblioteca e vizavi de scară."
+  ],
+  [
+   "Ce informație e de prisos pentru „Unde e cercul de șah?”",
+   "culoarea perdelelor din sală",
+   [
+    "sala 12",
+    "etajul 1",
+    "lângă bibliotecă"
+   ],
+   "Răspundem doar cu ce ajută."
+  ],
+  [
+   "Ce materie are clasa marți, la prima oră?",
+   "matematică",
+   [
+    "română, ca în fiecare dimineață de luni",
+    "științe, după pauza mare",
+    "arte, la sfârșitul zilei"
+   ],
+   "Marți: matematică, română, științe, arte."
+  ],
+  [
+   "Ce materie are clasa miercuri, la ultima oră?",
+   "educație civică",
+   [
+    "istorie, după prima oră de română",
+    "matematică, chiar înainte de istorie",
+    "engleză, ca lunea"
+   ],
+   "Miercuri: română, istorie, matematică, educație civică."
+  ],
+  [
+   "Câte ore are clasa luni?",
+   "4",
+   [
+    "5, cu o oră în plus de sport",
+    "3, pentru că e prima zi",
+    "6, cu două ore de română"
+   ],
+   "Luni: română, matematică, engleză, muzică."
+  ],
+  [
+   "Ce cuvânt de poziție arată „în fața”?",
+   "vizavi",
+   [
+    "lângă, adică alături de cineva",
+    "între două lucruri",
+    "la capătul holului"
+   ],
+   "Vizavi = de partea cealaltă, în față."
+  ],
+  [
+   "Cine e sursa sigură pentru o excursie?",
+   "învățătoarea",
+   [
+    "un coleg care a auzit ceva pe hol",
+    "fratele mai mic al unui coleg",
+    "un vecin care trece pe stradă"
+   ],
+   "Doamna învățătoare organizează."
+  ],
+  [
+   "Ce faci la un anunț fără dată?",
+   "întreb la secretariat",
+   [
+    "îl cred și îl spun mai departe imediat",
+    "îl rup de pe avizier",
+    "îl iau acasă ca amintire"
+   ],
+   "Nu știm dacă mai e valabil."
+  ],
+  [
+   "Ce spune un orar?",
+   "orele",
+   [
+    "ce mâncăm la cantină în fiecare zi",
+    "ce cercuri sunt în oraș",
+    "numele tuturor colegilor"
+   ],
+   "Orarul spune materiile pe zile."
+  ],
+  [
+   "Cum saluți un vizitator adult?",
+   "Bună ziua!",
+   [
+    "Salut, ce faci, frate?",
+    "Hei, tu!",
+    "Pa!"
+   ],
+   "Salutul politicos."
+  ],
+  [
+   "Ce întrebare cere o persoană?",
+   "Cine?",
+   [
+    "Unde se află, mai exact, sala?",
+    "Când începe, la ce oră?",
+    "Cât durează activitatea?"
+   ],
+   "„Cine?” cere o persoană."
+  ],
+  [
+   "Unde e secretariatul?",
+   "la parter",
+   [
+    "la etajul 2, lângă laborator",
+    "la etajul 1, lângă bibliotecă",
+    "în curtea din spatele școlii"
+   ],
+   "Parter: secretariat, cabinet medical, cantină, sala de sport."
+  ],
+  [
+   "Ce e un fapt?",
+   "ce se poate verifica",
+   [
+    "ce gândim noi despre un lucru",
+    "ce simțim când ne place ceva",
+    "ce visăm noaptea"
+   ],
+   "Faptul se poate verifica."
+  ],
+  [
+   "Ce informație are fișa cercului de șah pe ultimul rând?",
+   "ce aduci",
+   [
+    "cine a inventat jocul de șah",
+    "câte piese are fiecare jucător",
+    "cine a câștigat anul trecut"
+   ],
+   "Rândul „Ce aduci?”: un caiet."
+  ],
+  [
+   "Ce întrebare îți pui înainte să dai o informație?",
+   "E sigură?",
+   [
+    "E lungă și plină de cuvinte grele?",
+    "O știe toată lumea din cartier?",
+    "Sună frumos și interesant?"
+   ],
+   "Verificăm întâi."
+  ],
+  [
+   "Unde se ține atelierul de benzi desenate?",
+   "la biblioteca din cartier",
+   [
+    "la școală, în sala 12 de la etajul 1",
+    "la muzeu, în sala de lângă intrare",
+    "la clubul de înot din oraș"
+   ],
+   "Așa scrie pe fișă."
+  ]
+ ],
+ "greu": [
+  [
+   "Prima oră începe la 8:00, durează 50 de minute, apoi e pauză de 10 minute. La ce oră începe a cincea oră?",
+   "la 12:00",
+   [
+    "la 11:50",
+    "la 12:10",
+    "la 13:00"
+   ],
+   "Fiecare oră pornește cu o oră mai târziu: 8, 9, 10, 11, 12."
+  ],
+  [
+   "Cercul de șah e de la 13:00 la 14:00. Ultima oră de joi se termină la 11:50. Cât aștepți până la cerc?",
+   "o oră și 10 minute",
+   [
+    "10 minute",
+    "două ore",
+    "50 de minute"
+   ],
+   "11:50 → 12:50 → 13:00."
+  ],
+  [
+   "Azi e 18 octombrie. Mai poți să te înscrii la cros, cu înscrieri până pe 20 octombrie?",
+   "da, încă 2 zile",
+   [
+    "nu, a expirat",
+    "da, încă 20 de zile",
+    "nu, încă n-a început"
+   ],
+   "20 − 18 = 2 zile."
+  ],
+  [
+   "Azi e 25 octombrie. Ce faci cu anunțul „Înscrieri la cros: până pe 20 octombrie”?",
+   "nu-l dau mai departe ca informație valabilă",
+   [
+    "le spun tuturor să se înscrie repede la cros",
+    "îl citesc la toată clasa",
+    "îl copiez pe caiet"
+   ],
+   "Anunțul a expirat."
+  ],
+  [
+   "Ce răspuns e util, exact și ordonat la „Unde e cercul de șah și când?”",
+   "În sala 12, la etajul 1, joia, de la 13:00 la 14:00.",
+   [
+    "E undeva sus, cândva joia, cred că după-amiaza.",
+    "Joia, cred.",
+    "Mie îmi place șahul."
+   ],
+   "Locul și momentul, exact."
+  ],
+  [
+   "Care e ordinea bună pentru un ghid la Ziua porților deschise?",
+   "salut; cine sunt; școala pe scurt; locurile; programul; o activitate; „Mai vreți să aflați ceva?”",
+   [
+    "programul; salut; o activitate; locurile; mulțumesc; la revedere; cine sunt; școala pe scurt",
+    "locurile; mulțumesc; salut",
+    "o activitate; la revedere"
+   ],
+   "Planul ghidului."
+  ],
+  [
+   "Ce greșeală face ghidul care spune: „Avem cel mai frumos cerc de teatru din oraș, sigur!”?",
+   "prezintă o părere ca pe un fapt",
+   [
+    "dă prea multe repere pentru locul cercului de teatru",
+    "vorbește politicos",
+    "spune ora exactă"
+   ],
+   "Părerea trebuie anunțată ca părere."
+  ],
+  [
+   "Cum transformi „E cel mai bun cerc!” într-o părere spusă cinstit?",
+   "Mie îmi place cel mai mult cercul de teatru.",
+   [
+    "Toți știu că e cel mai bun cerc din oraș, sigur.",
+    "E sigur cel mai bun.",
+    "Așa scrie peste tot."
+   ],
+   "Arăți că e părerea ta."
+  ],
+  [
+   "Fișa unei activități are: Ce? Când? Unde? Cine? Ce aduci? Ce lipsește din „Cerc de pictură, marțea, pentru clasele I–IV, aduceți pensule”?",
+   "unde se ține",
+   [
+    "ce este",
+    "când este",
+    "ce aducem"
+   ],
+   "Lipsește locul."
+  ],
+  [
+   "Ce lipsește din: „Cerc de robotică, în laborator, pentru clasa a IV-a.”?",
+   "când are loc și ce aducem",
+   [
+    "ce este",
+    "unde e",
+    "cine poate veni"
+   ],
+   "Verifici toate cele cinci întrebări."
+  ],
+  [
+   "Un copil de 5 ani întreabă unde e toaleta. Ce răspuns e potrivit?",
+   "Vino, îți arăt eu, e chiar aici.",
+   [
+    "E la parter, al treilea culoar, ușa 7, după cabinet.",
+    "Caută singur.",
+    "Întreabă la secretariat."
+   ],
+   "Copil mic: simplu și cu ajutor."
+  ],
+  [
+   "Ce greșeală e la: „Bună ziua! Cantina e la parter, la capătul holului. Școala a fost construită în 1965, are 30 de săli, 2 etaje…”?",
+   "prea multe informații deodată",
+   [
+    "lipsa salutului de la începutul răspunsului",
+    "lipsa reperului",
+    "e o părere"
+   ],
+   "Răspundem doar la întrebare."
+  ],
+  [
+   "Un coleg spune: „Am auzit că mâine nu avem ore!” Ce faci?",
+   "verific la doamna învățătoare înainte să cred sau să spun",
+   [
+    "le spun părinților să nu mă mai trimită mâine la școală",
+    "scriu pe grupul clasei",
+    "stau acasă"
+   ],
+   "Zvonul se verifică la sursă."
+  ],
+  [
+   "De ce nu e sigur un zvon?",
+   "trece din om în om și se poate schimba",
+   [
+    "e scris pe avizier, cu dată, de doamna directoare",
+    "vine de la învățătoare",
+    "are o dată"
+   ],
+   "Nu știm de unde a pornit."
+  ],
+  [
+   "Care răspuns e corect pentru un părinte care întreabă dacă școala are bazin, când tu nu știi?",
+   "Nu știu sigur; doamna de la secretariat vă poate răspunde.",
+   [
+    "Sigur are, cred că la etajul 3, lângă sala de sport.",
+    "Nu are, sunt convins.",
+    "Poate."
+   ],
+   "Sincer și cu îndrumare."
+  ],
+  [
+   "Ce informație despre un coleg poți spune unui vizitator?",
+   "că e în echipa de șah a școlii",
+   [
+    "adresa lui de acasă",
+    "numărul lui de telefon",
+    "parola lui de la calculator"
+   ],
+   "Doar informații despre școală."
+  ],
+  [
+   "Ce categorie lipsește din prezentarea „Avem cantină la parter. Orele încep la 8. Doamna directoare ne ajută.”?",
+   "regulile și activitățile",
+   [
+    "locurile din școală, cu repere de poziție",
+    "programul",
+    "oamenii"
+   ],
+   "Ai locuri, program, oameni."
+  ],
+  [
+   "Ce cuvinte de poziție completează: „Biblioteca e ___ scară, iar laboratorul e ___ holului.”",
+   "vizavi de; la capătul",
+   [
+    "mâine; ieri",
+    "frumos; urât",
+    "sub; peste"
+   ],
+   "Repere și cuvinte de poziție."
+  ],
+  [
+   "Vineri, clasa are 4 ore. La ce oră se termină educația fizică, ultima oră?",
+   "la 11:50",
+   [
+    "la 12:00",
+    "la 10:50",
+    "la 12:50"
+   ],
+   "A patra oră: 11:00–11:50."
+  ],
+  [
+   "Joi, educația fizică e prima oră. La ce oră se termină?",
+   "la 8:50",
+   [
+    "la 9:00",
+    "la 9:50",
+    "la 8:30"
+   ],
+   "8:00 + 50 de minute."
+  ],
+  [
+   "Ce fel de informație e „Atelierul de benzi desenate e gratuit”?",
+   "un fapt, se poate verifica pe fișă",
+   [
+    "o părere a celui care a scris fișa atelierului",
+    "un zvon",
+    "o glumă"
+   ],
+   "Scrie pe fișă."
+  ],
+  [
+   "Mama Anei întreabă dacă Ana, de 9 ani, poate merge singură la atelier. Ce răspunzi după fișă?",
+   "Poate participa, dar înscrierea se face cu un părinte.",
+   [
+    "Da, poate merge singură, fără nicio înscriere sau părinte.",
+    "Nu, e prea mare.",
+    "Nu știu, nu contează."
+   ],
+   "Vârsta e potrivită; înscrierea, cu părinte."
+  ],
+  [
+   "De ce scriem data pe anunțuri?",
+   "ca să știm dacă mai sunt valabile",
+   [
+    "ca să fie mai frumoase și mai colorate pe avizier",
+    "ca să ocupe loc",
+    "ca să fie mai lungi"
+   ],
+   "Data arată valabilitatea."
+  ],
+  [
+   "Câte zile pe săptămână are clasa matematică, după orar?",
+   "5",
+   [
+    "4",
+    "3",
+    "2"
+   ],
+   "Luni, marți, miercuri, joi, vineri."
+  ],
+  [
+   "În câte zile are clasa română?",
+   "în toate cele 5 zile",
+   [
+    "doar luni și vineri, la prima oră din zi",
+    "în 4 zile",
+    "doar luni"
+   ],
+   "Română e în fiecare zi."
+  ],
+  [
+   "Ce zi are cele mai multe materii de științe și arte?",
+   "marți",
+   [
+    "luni",
+    "joi",
+    "vineri"
+   ],
+   "Marți: științe și arte."
+  ],
+  [
+   "Ce informație e de pe avizier și nu din orar?",
+   "cercul de teatru începe pe 10 noiembrie",
+   [
+    "joi avem geografie, după ora de română de la 9",
+    "luni avem muzică",
+    "vineri avem engleză"
+   ],
+   "Avizierul are noutățile."
+  ],
+  [
+   "Ce sursă folosești ca să afli ce oră ai miercuri, a doua?",
+   "orarul: istorie",
+   [
+    "avizierul: cros",
+    "un zvon",
+    "fișa atelierului"
+   ],
+   "Miercuri: română, istorie…"
+  ],
+  [
+   "Ce greșeală e: „Vino la cercul de șah! E super!” ca prezentare?",
+   "lipsesc când, unde, cine poate veni, ce aduci",
+   [
+    "e prea politicos și are prea multe cuvinte de salut",
+    "are prea multe informații",
+    "e la trecut"
+   ],
+   "Prezentarea răspunde la 5 întrebări."
+  ],
+  [
+   "Ce faci dacă vizitatorul e un adult, iar tu vorbești de obicei cu „tu”?",
+   "trec la „dumneavoastră”",
+   [
+    "rămân la „tu”",
+    "nu-i vorbesc",
+    "îi vorbesc în glumă"
+   ],
+   "Ne potrivim vorbirea după cine ascultă."
+  ],
+  [
+   "Care răspuns e potrivit și pentru un coleg nou?",
+   "Hai cu mine, îți arăt sala de sport, e la parter, lângă intrare!",
+   [
+    "Bună ziua, vă rog să mă urmați, domnule coleg, spre sală.",
+    "Caută singur.",
+    "Întreabă pe altcineva."
+   ],
+   "Colegului îi vorbim prietenos."
+  ],
+  [
+   "Un vizitator întreabă cum ajunge la laborator, venind de la intrare. Ce răspuns e mai clar?",
+   "Urcați scara la etajul 2; laboratorul e lângă clasele a III-a și a IV-a.",
+   [
+    "Sus, pe undeva, nu știu exact pe ce scară sau la ce etaj.",
+    "Nu e departe.",
+    "Pe acolo."
+   ],
+   "Repere, nivel, drum."
+  ],
+  [
+   "Ce informație e utilă pentru un părinte la Ziua porților deschise?",
+   "ora la care încep orele",
+   [
+    "culoarea preferată a ghidului",
+    "ce a mâncat ghidul",
+    "glumele din pauză"
+   ],
+   "Utilă înseamnă că îl ajută."
+  ],
+  [
+   "De ce întrebăm „Vă mai pot ajuta cu ceva?” la final?",
+   "ca vizitatorul să ceară și alte informații",
+   [
+    "ca să plece mai repede și să ne lase în pace",
+    "ca să lungim vorba",
+    "nu are rost"
+   ],
+   "Arată grijă și disponibilitate."
+  ],
+  [
+   "Care informație despre atelier este o părere?",
+   "Desenele de acolo sunt minunate.",
+   [
+    "E sâmbăta, 10:00–12:00.",
+    "E gratuit.",
+    "E pentru 8–11 ani."
+   ],
+   "Ce gândim noi nu se verifică."
+  ],
+  [
+   "Ce reguli de prezentare ai respectat dacă ai spus: „Bună ziua! Școala are parter și două etaje. La parter e cantina, lângă cabinetul medical. Orele încep la 8.”?",
+   "politețe, general la particular, repere, program",
+   [
+    "doar program, fără salut și fără niciun reper",
+    "doar părere",
+    "doar locuri"
+   ],
+   "Ai urmat planul."
+  ],
+  [
+   "Câte minute de pauză are un elev între prima și a treia oră?",
+   "20",
+   [
+    "10",
+    "50",
+    "30"
+   ],
+   "Două pauze a câte 10 minute."
+  ],
+  [
+   "Câte minute stă un elev la primele 3 ore, fără pauze?",
+   "150",
+   [
+    "100",
+    "180",
+    "120"
+   ],
+   "3 × 50 = 150 de minute."
+  ],
+  [
+   "Cercul de teatru e vinerea. Un elev are vineri ultima oră educație fizică, care se termină la 11:50. Ce întrebare ar trebui să pună?",
+   "La ce oră începe cercul de teatru?",
+   [
+    "Ce culoare are scena și cine e cel mai bun actor?",
+    "Cine e cel mai bun actor?",
+    "Cât costă școala?"
+   ],
+   "Informația lipsă e ora."
+  ],
+  [
+   "Ce faci cu o informație pe care o știi doar de la un coleg care „a auzit ceva”?",
+   "o verific înainte să o spun mai departe",
+   [
+    "o spun tuturor ca sigură, fără să mai întreb",
+    "o scriu pe avizier",
+    "o pun pe internet"
+   ],
+   "Întâi verificăm."
+  ],
+  [
+   "La ce oră începe a patra oră?",
+   "la 11:00",
+   [
+    "la 10:50, după ce se termină a treia oră",
+    "la 11:10, după o pauză de zece minute",
+    "la 12:00, după pauza mare"
+   ],
+   "8, 9, 10, 11."
+  ],
+  [
+   "Câte ore de educație fizică are clasa pe săptămână?",
+   "2",
+   [
+    "5, câte una în fiecare zi a săptămânii",
+    "1, doar joia la prima oră",
+    "3, joi, vineri și luni"
+   ],
+   "Joi și vineri."
+  ],
+  [
+   "Câte ore de engleză are clasa pe săptămână?",
+   "2",
+   [
+    "1, doar lunea, după matematică",
+    "4, în fiecare zi în afară de miercuri",
+    "5, câte una pe zi"
+   ],
+   "Luni și vineri."
+  ],
+  [
+   "Ce materie are clasa miercuri, a doua oră?",
+   "istorie",
+   [
+    "matematică, ca în fiecare zi",
+    "educație civică, la sfârșit",
+    "română, prima oră"
+   ],
+   "Miercuri: română, istorie…"
+  ],
+  [
+   "Ce materie e a treia oră, joi?",
+   "geografie",
+   [
+    "română, chiar după educația fizică",
+    "matematică, la ultima oră",
+    "educație fizică, la prima oră"
+   ],
+   "Joi: educație fizică, română, geografie, matematică."
+  ],
+  [
+   "Un părinte întreabă unde sunt clasele mici. Ce răspunzi?",
+   "La etajul 1, lângă bibliotecă.",
+   [
+    "La parter, între cantină și sala de sport, cred.",
+    "La etajul 2, lângă laborator, unde suntem noi.",
+    "Nu știu, căutați singur pe toate etajele."
+   ],
+   "Etajul 1: clasele I–II, biblioteca."
+  ],
+  [
+   "Ce faci dacă vizitatorul întreabă ceva ce nu e în planul tău de ghid?",
+   "răspund, dacă știu",
+   [
+    "îi spun că nu e pe listă și plec",
+    "îl ignor și continui planul meu",
+    "îi spun o informație inventată"
+   ],
+   "Ajutăm, dacă putem."
+  ],
+  [
+   "Ce greșeală e: „Cercul de șah e joia, de la 13 la 14, și sigur e cel mai bun din țară.”?",
+   "o părere spusă ca fapt",
+   [
+    "lipsește ziua în care se ține cercul",
+    "lipsește ora la care începe cercul",
+    "nu e nicio greșeală, totul e exact"
+   ],
+   "„Sigur e cel mai bun” e o părere."
+  ],
+  [
+   "Cât timp trece de la 8:00 până la sfârșitul primelor două ore?",
+   "1 h 50 min",
+   [
+    "2 ore fix, fără nicio pauză",
+    "1 oră și 40 de minute, fără pauză",
+    "100 de minute, adică două ore"
+   ],
+   "A doua oră se termină la 9:50."
+  ],
+  [
+   "Ce informație e de prisos pentru un vizitator care întreabă de cantină?",
+   "anul construirii",
+   [
+    "locul cantinei, la parter",
+    "reperul: la capătul holului",
+    "ora la care se deschide cantina"
+   ],
+   "Răspundem doar la întrebare."
+  ],
+  [
+   "Ce sursă e mai sigură?",
+   "avizierul",
+   [
+    "ce a zis un coleg că a auzit de la fratele lui",
+    "o glumă spusă în pauză",
+    "ce crede un vecin despre școală"
+   ],
+   "Avizierul are anunțuri oficiale."
+  ],
+  [
+   "Ce faci dacă nu înțelegi întrebarea vizitatorului?",
+   "îl rog să repete",
+   [
+    "răspund la întâmplare, ca să nu par că nu știu",
+    "plec repede din fața lui",
+    "îi spun istoria școlii, ca să umplu timpul"
+   ],
+   "Ascultăm întrebarea complet."
+  ],
+  [
+   "Ce informație e corectă despre atelier?",
+   "e gratuit",
+   [
+    "costă 10 lei pentru fiecare copil",
+    "e duminica, după-amiaza târziu",
+    "e doar pentru adulți și bunici"
+   ],
+   "Pe fișă scrie: gratuit."
+  ],
+  [
+   "Ce date personale ale unui profesor nu le dăm unui necunoscut?",
+   "telefonul",
+   [
+    "materia pe care o predă la clasa noastră",
+    "sala în care ține ora de joi",
+    "numele lui, așa cum apare pe orar"
+   ],
+   "Telefonul e o dată personală."
+  ],
+  [
+   "Ce răspuns e exact?",
+   "La 9:00.",
+   [
+    "Pe la nouă, cam așa, sau poate după.",
+    "Dimineața, nu știu sigur la ce oră.",
+    "Imediat după pauză, cândva."
+   ],
+   "Exact înseamnă precis."
+  ],
+  [
+   "Ce greșeală e: „Laboratorul e la etajul 1, vizavi de scară.”?",
+   "e la etajul 2",
+   [
+    "nimic, totul e corect și exact",
+    "scara nu e un reper bun pentru nimic",
+    "laboratorul e la parter, lângă cantină"
+   ],
+   "Vizavi de scară, la etajul 1, e biblioteca."
+  ]
+ ]
+}
