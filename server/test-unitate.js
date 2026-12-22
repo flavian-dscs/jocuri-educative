@@ -88,7 +88,7 @@ function alcatuieste(lectii) {
   const cat = C();
   const out = [];
   const vazute = new Set();
-  const ids = lectii.filter((id) => cat.lectii.has(id));
+  const ids = lectii.filter((id) => cat.lectie(id));
   for (let t = 0; t < 10 && out.length < N; t++) {
     let ceva = false;
     for (const id of amesteca(ids, r)) {

@@ -1,0 +1,1465 @@
+{
+ "id": "0-educatie-nutritionala-mancare-si-miscare",
+ "titlu": "Ce mâncăm când facem sport",
+ "clasa": 0,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Înainte de sport, o gustare bună este...",
+   "o banană",
+   [
+    "un tort",
+    "o pungă de bomboane"
+   ],
+   "Banana dă energie ușor.",
+   "🍌"
+  ],
+  [
+   "Pastele ne dau...",
+   "energie",
+   [
+    "somn",
+    "frig și tremur"
+   ],
+   "Pastele au carbohidrați.",
+   "🍝"
+  ],
+  [
+   "Ouăle au proteine pentru...",
+   "mușchi",
+   [
+    "zbor",
+    "păr verde"
+   ],
+   "Proteinele ajută mușchii.",
+   "🥚"
+  ],
+  [
+   "După sport bem...",
+   "apă",
+   [
+    "nimic",
+    "cafea neagră"
+   ],
+   "Apa pune la loc ce am pierdut.",
+   "💧"
+  ],
+  [
+   "Proteine găsim în...",
+   "carne și lapte",
+   [
+    "zahăr și miere",
+    "apă cu gheață rece"
+   ],
+   "Carnea și laptele au proteine."
+  ],
+  [
+   "Grăsimi sănătoase găsim în...",
+   "nuci",
+   [
+    "bomboane",
+    "suc cu bule"
+   ],
+   "Nucile au grăsimi bune.",
+   "🌰"
+  ],
+  [
+   "Când transpirăm, pierdem...",
+   "apă",
+   [
+    "păr",
+    "dinți de lapte"
+   ],
+   "Transpirația e apă.",
+   "💦"
+  ],
+  [
+   "Înainte de sport nu mâncăm...",
+   "o masă foarte mare",
+   [
+    "o banană",
+    "o felie de pâine"
+   ],
+   "Mâncăm ușor înainte de sport."
+  ],
+  [
+   "Carbohidrații ne dau...",
+   "energie",
+   [
+    "somn",
+    "sete mare"
+   ],
+   "Carbohidrații sunt energie."
+  ],
+  [
+   "Ce ne dă energie pentru alergat?",
+   "pâinea și fructele",
+   [
+    "sarea și piperul",
+    "gheața din congelator"
+   ],
+   "Ele au carbohidrați."
+  ],
+  [
+   "Ce ajută mușchii să crească?",
+   "ouăle și laptele",
+   [
+    "bomboanele colorate",
+    "sucul cu bule și zahăr"
+   ],
+   "Au proteine.",
+   "🥚"
+  ],
+  [
+   "Ce mâncăm înainte de sport?",
+   "o gustare ușoară",
+   [
+    "o masă foarte mare",
+    "o pungă de bomboane"
+   ],
+   "Ceva ușor, ca o banană."
+  ],
+  [
+   "Când bem apă, la sport?",
+   "înainte și după",
+   [
+    "niciodată, deloc",
+    "doar a doua zi, seara"
+   ],
+   "Bem înainte și după sport."
+  ],
+  [
+   "Corpul are nevoie de energie ca mașina de...",
+   "benzină",
+   [
+    "apă de ploaie",
+    "flori"
+   ],
+   "Mâncarea e benzina corpului.",
+   "🚗"
+  ],
+  [
+   "Ce aliment dă energie?",
+   "orezul",
+   [
+    "sarea",
+    "apa rece"
+   ],
+   "Orezul are carbohidrați.",
+   "🍚"
+  ],
+  [
+   "Ce aliment dă energie: pâinea sau gheața?",
+   "pâinea",
+   [
+    "gheața",
+    "sarea"
+   ],
+   "Pâinea are carbohidrați.",
+   "🍞"
+  ],
+  [
+   "Ce fruct e bun înainte de fotbal?",
+   "banana",
+   [
+    "ardeiul iute",
+    "usturoiul"
+   ],
+   "Banana dă energie repede.",
+   "🍌"
+  ],
+  [
+   "Ce aliment are proteine?",
+   "peștele",
+   [
+    "zahărul",
+    "sucul"
+   ],
+   "Peștele are proteine.",
+   "🐟"
+  ],
+  [
+   "Ce aliment are proteine: oul sau bomboana?",
+   "oul",
+   [
+    "bomboana",
+    "acadeaua"
+   ],
+   "Oul are proteine.",
+   "🥚"
+  ],
+  [
+   "Ce lactat are proteine?",
+   "iaurtul",
+   [
+    "sucul de mere",
+    "apa"
+   ],
+   "Iaurtul are proteine."
+  ],
+  [
+   "Ce legumă uscată are proteine?",
+   "fasolea",
+   [
+    "castravetele",
+    "salata verde"
+   ],
+   "Fasolea are proteine."
+  ],
+  [
+   "Ce ulei e o grăsime sănătoasă?",
+   "uleiul de măsline",
+   [
+    "uleiul de mașină, negru",
+    "untura arsă din tigaie"
+   ],
+   "Uleiul de măsline e sănătos.",
+   "🫒"
+  ],
+  [
+   "Ce pește are grăsimi bune?",
+   "somonul",
+   [
+    "peștele de plastic",
+    "peștele din desene animate"
+   ],
+   "Peștele gras are grăsimi bune.",
+   "🐟"
+  ],
+  [
+   "Ce fac mușchii după sport?",
+   "se refac",
+   [
+    "se topesc",
+    "dispar"
+   ],
+   "Mușchii se refac și cresc."
+  ],
+  [
+   "Ce ajută mușchii să se refacă?",
+   "proteinele",
+   [
+    "zahărul",
+    "sarea"
+   ],
+   "Proteinele refac mușchii."
+  ],
+  [
+   "Ce ne ajută să rezistăm mult la efort?",
+   "grăsimile sănătoase",
+   [
+    "bomboanele colorate și dulci",
+    "sucul cu bule și zahăr"
+   ],
+   "Nuci, pește, măsline."
+  ],
+  [
+   "Ce bem înainte de sport?",
+   "apă",
+   [
+    "cafea",
+    "sirop"
+   ],
+   "Bem apă înainte de sport."
+  ],
+  [
+   "Cum bem apa după sport?",
+   "câte puțin",
+   [
+    "dintr-odată, mult",
+    "deloc"
+   ],
+   "Bem câte puțin."
+  ],
+  [
+   "Ce pierdem când transpirăm?",
+   "apă",
+   [
+    "energie de la soare",
+    "greutate de piatră"
+   ],
+   "Transpirația e apă din corp."
+  ],
+  [
+   "Ce face copilul după 10 sărituri?",
+   "bea apă",
+   [
+    "mănâncă un tort",
+    "doarme pe jos"
+   ],
+   "Câteva înghițituri de apă."
+  ],
+  [
+   "Câte sărituri face copilul în lecție?",
+   "10",
+   [
+    "2",
+    "100"
+   ],
+   "Zece sărituri pe loc."
+  ],
+  [
+   "Ce are poftă copilul după sărituri?",
+   "de o banană",
+   [
+    "de o cafea neagră",
+    "de sare cu piper"
+   ],
+   "O banană după sport.",
+   "🍌"
+  ],
+  [
+   "Ce aliment dă energie: pastele sau apa?",
+   "pastele",
+   [
+    "apa",
+    "sarea"
+   ],
+   "Pastele au carbohidrați."
+  ],
+  [
+   "Ce sport face copilul din lecție?",
+   "fotbal",
+   [
+    "înot",
+    "schi"
+   ],
+   "Joc fotbal și alerg mult.",
+   "⚽"
+  ],
+  [
+   "Ce ne trebuie când alergăm mult?",
+   "energie",
+   [
+    "frig",
+    "somn"
+   ],
+   "Alergatul cere energie."
+  ],
+  [
+   "Ce gustare e potrivită înainte de sport?",
+   "o felie de pâine",
+   [
+    "un tort cu cremă",
+    "o friptură mare"
+   ],
+   "Gustarea e ușoară.",
+   "🍞"
+  ],
+  [
+   "Ce mâncăm după sport, pentru mușchi?",
+   "un ou",
+   [
+    "o acadea",
+    "o gumă"
+   ],
+   "Oul are proteine.",
+   "🥚"
+  ],
+  [
+   "Ce bem după alergat?",
+   "apă",
+   [
+    "cafea",
+    "nimic"
+   ],
+   "Apa e cea mai bună.",
+   "💧"
+  ],
+  [
+   "Fructele ne dau energie?",
+   "da",
+   [
+    "nu"
+   ],
+   "Fructele au carbohidrați."
+  ],
+  [
+   "Bomboanele sunt cea mai bună energie pentru sport?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pâinea, pastele, fructele sunt mai bune."
+  ],
+  [
+   "Bem apă înainte de sport?",
+   "da",
+   [
+    "nu"
+   ],
+   "Bem apă înainte și după."
+  ],
+  [
+   "Ce aliment are grăsimi bune: nucile sau bomboanele?",
+   "nucile",
+   [
+    "bomboanele",
+    "guma"
+   ],
+   "Nucile au grăsimi sănătoase.",
+   "🌰"
+  ],
+  [
+   "Ce lichid alb are proteine?",
+   "laptele",
+   [
+    "apa de la robinet",
+    "oțetul din sticlă"
+   ],
+   "Laptele are proteine.",
+   "🥛"
+  ],
+  [
+   "Ce carne are proteine?",
+   "carnea de pui",
+   [
+    "carnea de plastic",
+    "nicio carne"
+   ],
+   "Carnea are proteine.",
+   "🍗"
+  ],
+  [
+   "Ce aliment ajută la joacă și sport?",
+   "orezul",
+   [
+    "ciocolata",
+    "guma"
+   ],
+   "Orezul dă energie."
+  ],
+  [
+   "Ce alimente sunt energie pentru joacă?",
+   "pâine și paste",
+   [
+    "sare și piper negru",
+    "apă și gheață rece"
+   ],
+   "Au carbohidrați."
+  ],
+  [
+   "Ce alimente sunt pentru mușchi?",
+   "carne și ouă",
+   [
+    "zahăr și suc",
+    "sare și oțet"
+   ],
+   "Au proteine."
+  ],
+  [
+   "Ce alimente au grăsimi bune?",
+   "nuci și pește",
+   [
+    "bomboane și suc",
+    "chipsuri"
+   ],
+   "Grăsimile bune ne dau rezistență."
+  ],
+  [
+   "Ce mâncăm înainte de alergat: o banană sau o oală de sarmale?",
+   "o banană",
+   [
+    "o oală de sarmale",
+    "un tort"
+   ],
+   "Ceva ușor înainte de sport."
+  ],
+  [
+   "Corpul nostru e ca o mașină. Mâncarea e...",
+   "benzina",
+   [
+    "roata",
+    "volanul"
+   ],
+   "Mâncarea ne dă energie."
+  ],
+  [
+   "Cine are nevoie de energie?",
+   "copilul care aleargă",
+   [
+    "piatra din curte, nemișcată",
+    "masa din bucătărie"
+   ],
+   "Mișcarea cere energie."
+  ],
+  [
+   "Ce face apa pentru sportiv?",
+   "înlocuiește apa pierdută",
+   [
+    "îl face să transpire și mai mult",
+    "îl încălzește foarte tare"
+   ],
+   "Recuperăm apa."
+  ],
+  [
+   "Ce e mai bun după joacă: apa sau sucul cu bule?",
+   "apa",
+   [
+    "sucul cu bule",
+    "siropul"
+   ],
+   "Apa e cea mai bună."
+  ],
+  [
+   "Ce aliment are energie: cartoful sau sarea?",
+   "cartoful",
+   [
+    "sarea",
+    "piperul"
+   ],
+   "Cartoful are carbohidrați.",
+   "🥔"
+  ],
+  [
+   "Măslinele dau grăsimi bune?",
+   "da",
+   [
+    "nu"
+   ],
+   "Uleiul de măsline e sănătos.",
+   "🫒"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce sunt carbohidrații pentru corp?",
+   "energie",
+   [
+    "apă",
+    "vitamine pentru ochi"
+   ],
+   "Ei sunt energia pentru joacă."
+  ],
+  [
+   "În ce alimente găsim carbohidrați?",
+   "pâine, paste, orez",
+   [
+    "carne, ouă și lapte de vacă",
+    "nuci și ulei de măsline"
+   ],
+   "Pâinea, pastele, orezul, fructele."
+  ],
+  [
+   "În ce alimente găsim proteine?",
+   "carne, pește, ouă",
+   [
+    "pâine, orez, paste",
+    "zahăr și miere"
+   ],
+   "Și în lapte, iaurt, fasole."
+  ],
+  [
+   "În ce alimente găsim grăsimi sănătoase?",
+   "nuci, pește, măsline",
+   [
+    "bomboane și sucuri cu bule",
+    "pâine albă, orez și paste"
+   ],
+   "Grăsimi bune pentru rezistență."
+  ],
+  [
+   "La ce ne ajută proteinele?",
+   "la mușchi",
+   [
+    "la păr",
+    "la vederea pe întuneric"
+   ],
+   "Mușchii se refac și cresc."
+  ],
+  [
+   "La ce ne ajută grăsimile sănătoase?",
+   "să rezistăm mult",
+   [
+    "să adormim repede",
+    "să ne fie frig"
+   ],
+   "Ne dau rezistență la efort."
+  ],
+  [
+   "La ce ne ajută carbohidrații?",
+   "ne dau energie",
+   [
+    "ne fac mult somn la ore",
+    "ne răcesc corpul tare"
+   ],
+   "Energie pentru joacă și sport."
+  ],
+  [
+   "Care nu se potrivește: pâine, paste, orez, carne?",
+   "carnea",
+   [
+    "pastele",
+    "orezul"
+   ],
+   "Carnea are mai ales proteine."
+  ],
+  [
+   "Care nu se potrivește: carne, pește, ouă, orez?",
+   "orezul",
+   [
+    "peștele",
+    "ouăle"
+   ],
+   "Orezul are mai ales carbohidrați."
+  ],
+  [
+   "Care nu se potrivește: nuci, măsline, pește, bomboane?",
+   "bomboanele",
+   [
+    "nucile",
+    "peștele"
+   ],
+   "Bomboanele nu au grăsimi sănătoase."
+  ],
+  [
+   "De ce nu mâncăm o masă mare chiar înainte de sport?",
+   "e grea pentru burtică",
+   [
+    "ne dă prea multă energie",
+    "ne face să zburăm"
+   ],
+   "Mâncăm o gustare ușoară."
+  ],
+  [
+   "Ce gustare e bună cu o oră înainte de fotbal?",
+   "o banană",
+   [
+    "friptură cu cartofi",
+    "un tort"
+   ],
+   "Banana e ușoară și dă energie.",
+   "🍌"
+  ],
+  [
+   "Ce gustare e bună după fotbal, pentru mușchi?",
+   "un iaurt",
+   [
+    "o acadea",
+    "un suc cu bule"
+   ],
+   "Iaurtul are proteine."
+  ],
+  [
+   "De ce bem apă după sport?",
+   "am pierdut apă",
+   [
+    "ne îngrașă",
+    "ne face să adormim pe loc"
+   ],
+   "Transpirând pierdem apă."
+  ],
+  [
+   "Cum bem apa după efort?",
+   "câte puțin, des",
+   [
+    "tot dintr-odată",
+    "doar a doua zi"
+   ],
+   "Înghițituri mici."
+  ],
+  [
+   "Ce greșește Ana: mănâncă o pizza mare înainte de alergare?",
+   "masa e prea grea",
+   [
+    "nu mănâncă destul de mult",
+    "pizza e rece și uscată"
+   ],
+   "Înainte de sport mâncăm ușor."
+  ],
+  [
+   "Ce greșește Radu: nu bea apă la meci?",
+   "nu pune apa la loc",
+   [
+    "bea prea multă apă rece",
+    "bea înainte și după meci"
+   ],
+   "Bem înainte și după sport."
+  ],
+  [
+   "Ce greșește Ioana: după sport mănâncă doar bomboane?",
+   "lipsesc proteinele",
+   [
+    "mănâncă prea sănătos",
+    "nu e nimic greșit aici"
+   ],
+   "Mușchii au nevoie de proteine."
+  ],
+  [
+   "Ce alimente ar alege un copil pentru energie la cros?",
+   "pâine, banană",
+   [
+    "ciocolată, suc",
+    "sare, oțet"
+   ],
+   "Carbohidrați pentru energie."
+  ],
+  [
+   "Ce alimente ar ajuta mușchii după înot?",
+   "pește și lapte",
+   [
+    "bomboane și suc",
+    "chipsuri"
+   ],
+   "Proteine pentru mușchi."
+  ],
+  [
+   "Mihai face 10 sărituri, apoi încă 10. Câte sărituri face?",
+   "20",
+   [
+    "10",
+    "30"
+   ],
+   "10 + 10 = 20."
+  ],
+  [
+   "Elena bea 2 înghițituri, apoi încă 3. Câte înghițituri?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "2 + 3 = 5."
+  ],
+  [
+   "Ce aliment are și proteine, și e lactat?",
+   "iaurtul",
+   [
+    "orezul",
+    "banana"
+   ],
+   "Iaurtul e lactat cu proteine."
+  ],
+  [
+   "Ce leguminoasă are proteine?",
+   "fasolea",
+   [
+    "mărul",
+    "castravetele"
+   ],
+   "Fasolea are proteine."
+  ],
+  [
+   "Ce fruct uscat are grăsimi bune?",
+   "migdala",
+   [
+    "stafida",
+    "bomboana"
+   ],
+   "Migdalele și nucile au grăsimi bune."
+  ],
+  [
+   "Ce e uleiul de măsline?",
+   "o grăsime sănătoasă",
+   [
+    "o proteină din carne",
+    "un carbohidrat dulce"
+   ],
+   "Ne ajută la rezistență."
+  ],
+  [
+   "Ce înseamnă „efort”?",
+   "muncă grea a mușchilor",
+   [
+    "somn lung, de toată noaptea",
+    "mâncat mult, la prânz"
+   ],
+   "Alergatul e efort."
+  ],
+  [
+   "Ce se întâmplă cu mușchii după sport?",
+   "se refac",
+   [
+    "se strică pentru totdeauna",
+    "dispar"
+   ],
+   "Se refac și cresc, cu ajutorul proteinelor."
+  ],
+  [
+   "Ce face corpul când e cald și alergăm?",
+   "transpiră",
+   [
+    "îngheață",
+    "doarme"
+   ],
+   "Transpirând pierdem apă."
+  ],
+  [
+   "Ce gustare e bună la pauza unui meci?",
+   "felii de portocală",
+   [
+    "chipsuri foarte sărate",
+    "sirop dulce, cu zahăr"
+   ],
+   "Fructele dau energie și apă.",
+   "🍊"
+  ],
+  [
+   "Ce mănâncă un copil sportiv la micul dejun?",
+   "ouă și pâine",
+   [
+    "bomboane și suc",
+    "nimic"
+   ],
+   "Proteine și carbohidrați."
+  ],
+  [
+   "Ce aliment e și energie, și dulce, și sănătos?",
+   "banana",
+   [
+    "tortul",
+    "acadeaua"
+   ],
+   "Banana are carbohidrați buni.",
+   "🍌"
+  ],
+  [
+   "Ce aliment de energie e alb și mic, se fierbe?",
+   "orezul",
+   [
+    "zahărul",
+    "sarea"
+   ],
+   "Orezul are carbohidrați.",
+   "🍚"
+  ],
+  [
+   "Ce mâncare de energie se face din făină și se fierbe?",
+   "pastele",
+   [
+    "ouăle",
+    "peștele"
+   ],
+   "Pastele au carbohidrați.",
+   "🍝"
+  ],
+  [
+   "Ce aliment pentru mușchi are coajă și gălbenuș?",
+   "un ou",
+   [
+    "nuca",
+    "banana"
+   ],
+   "Oul are proteine.",
+   "🥚"
+  ],
+  [
+   "Care grupă e de energie?",
+   "pâine, paste, orez",
+   [
+    "carne, pește, ouă, lapte",
+    "nuci, ulei, măsline"
+   ],
+   "Carbohidrați."
+  ],
+  [
+   "Care grupă e pentru mușchi?",
+   "carne, pește, ouă",
+   [
+    "pâine, paste, orez, fructe",
+    "nuci și măsline"
+   ],
+   "Proteine."
+  ],
+  [
+   "Care grupă e de grăsimi bune?",
+   "nuci, pește, măsline",
+   [
+    "pâine, orez, paste, banane",
+    "bomboane și suc"
+   ],
+   "Grăsimi sănătoase."
+  ],
+  [
+   "De ce copilul cere o banană după sărituri?",
+   "a consumat energie",
+   [
+    "vrea să doarmă puțin",
+    "îi e frig și tremură"
+   ],
+   "Banana îi dă energie."
+  ],
+  [
+   "Ce face un sportiv înainte de meci?",
+   "mănâncă ușor",
+   [
+    "mănâncă foarte, foarte mult",
+    "nu bea nimic toată ziua"
+   ],
+   "Gustare ușoară și apă."
+  ],
+  [
+   "Ce face un sportiv după meci?",
+   "bea apă",
+   [
+    "bea suc",
+    "nu mănâncă deloc până mâine"
+   ],
+   "Apă și proteine pentru refacere."
+  ],
+  [
+   "Ce aliment din lecție are și proteine, și grăsimi bune?",
+   "peștele",
+   [
+    "pâinea",
+    "banana"
+   ],
+   "Peștele are amândouă.",
+   "🐟"
+  ],
+  [
+   "Pâinea, pastele, orezul și fructele au...",
+   "carbohidrați",
+   [
+    "proteine",
+    "grăsimi sănătoase"
+   ],
+   "Ele ne dau energie."
+  ],
+  [
+   "Carnea, peștele, ouăle și fasolea au...",
+   "proteine",
+   [
+    "carbohidrați",
+    "zahăr"
+   ],
+   "Ajută mușchii."
+  ],
+  [
+   "Nucile, peștele și măslinele au...",
+   "grăsimi sănătoase",
+   [
+    "carbohidrați",
+    "proteine"
+   ],
+   "Ne dau rezistență."
+  ],
+  [
+   "Ce bem în timpul unei ore lungi de sport?",
+   "apă, câte puțin",
+   [
+    "nimic",
+    "suc cu bule mult"
+   ],
+   "Câteva înghițituri."
+  ],
+  [
+   "Cine are nevoie de mai multă energie?",
+   "cine aleargă",
+   [
+    "copilul care doarme liniștit",
+    "copilul care stă pe canapea"
+   ],
+   "Mișcarea cere energie."
+  ],
+  [
+   "Ce gustare ia Ana la antrenament?",
+   "o banană și apă",
+   [
+    "un tort și suc",
+    "chipsuri și sirop"
+   ],
+   "Ușor și sănătos."
+  ],
+  [
+   "Ce nu e bine să bem înainte de sport?",
+   "suc cu bule",
+   [
+    "apă",
+    "apă plată"
+   ],
+   "Apa e cea mai bună."
+  ],
+  [
+   "Ce e bine după joacă, pentru mușchi: un pahar cu lapte sau o acadea?",
+   "laptele",
+   [
+    "o acadea mare",
+    "o gumă de mestecat"
+   ],
+   "Laptele are proteine.",
+   "🥛"
+  ],
+  [
+   "Ce aliment dă energie pentru mers pe bicicletă?",
+   "pastele",
+   [
+    "sarea grunjoasă",
+    "gheața din pahar"
+   ],
+   "Carbohidrați pentru energie.",
+   "🚲"
+  ]
+ ],
+ "greu": [
+  [
+   "Ana aleargă la cros. Ce mănâncă înainte și ce bea după?",
+   "banană, apă",
+   [
+    "un tort, apoi suc cu bule",
+    "nimic, suc"
+   ],
+   "Gustare ușoară și apă."
+  ],
+  [
+   "Radu joacă fotbal. Ce îi trebuie pentru energie?",
+   "carbohidrați",
+   [
+    "grăsimi din prăjeli",
+    "sare multă"
+   ],
+   "Pâinea, pastele, fructele."
+  ],
+  [
+   "Ce îi trebuie lui Radu pentru mușchi după meci?",
+   "proteine",
+   [
+    "zahăr",
+    "apă cu sirop"
+   ],
+   "Carne, ouă, lapte."
+  ],
+  [
+   "Ce aliment ajută și energia, și mușchii, într-un sendviș?",
+   "pâine cu ou",
+   [
+    "pâine cu zahăr",
+    "doar gem"
+   ],
+   "Pâinea dă energie, oul proteine.",
+   "🥪"
+  ],
+  [
+   "Ce e greșit: „Proteinele sunt în pâine și orez, mai ales”?",
+   "alimentele alese",
+   [
+    "cuvântul „proteine”",
+    "nimic, e corect"
+   ],
+   "Pâinea și orezul au mai ales carbohidrați."
+  ],
+  [
+   "Ce e greșit: „Înainte de sport mănânc o masă foarte mare”?",
+   "masa e prea mare",
+   [
+    "nimic, e foarte bine",
+    "trebuia și un tort la final"
+   ],
+   "Înainte de sport, o gustare ușoară."
+  ],
+  [
+   "Ce e greșit: „Beau apă doar a doua zi după sport”?",
+   "bem înainte și după",
+   [
+    "apa e rea",
+    "apa e doar pentru seară"
+   ],
+   "Pierdem apă când transpirăm."
+  ],
+  [
+   "Ce e greșit: „Grăsimile sănătoase sunt în bomboane”?",
+   "bomboanele",
+   [
+    "grăsimile",
+    "nimic, e adevărat"
+   ],
+   "Grăsimi bune: nuci, pește, măsline."
+  ],
+  [
+   "Ce lipsește: energie – pâine; mușchi – ...?",
+   "ouăle",
+   [
+    "paste",
+    "orez"
+   ],
+   "Ouăle au proteine."
+  ],
+  [
+   "Ce lipsește: mușchi – carne; rezistență – ...?",
+   "nuci",
+   [
+    "pâine",
+    "orez"
+   ],
+   "Nucile au grăsimi bune."
+  ],
+  [
+   "Ce lipsește: rezistență – măsline; energie – ...?",
+   "paste",
+   [
+    "carne",
+    "ouă"
+   ],
+   "Pastele au carbohidrați."
+  ],
+  [
+   "Ce pereche se potrivește?",
+   "orez – energie",
+   [
+    "orez – mușchi",
+    "nuci – energie rapidă"
+   ],
+   "Orezul are carbohidrați."
+  ],
+  [
+   "Ce pereche e corectă?",
+   "fasole – proteine",
+   [
+    "fasole – grăsimi bune",
+    "pâine – proteine multe"
+   ],
+   "Fasolea are proteine."
+  ],
+  [
+   "Ce pereche e greșită?",
+   "bomboane – grăsimi bune",
+   [
+    "ouă – proteine",
+    "paste – energie"
+   ],
+   "Bomboanele au zahăr."
+  ],
+  [
+   "Mihai face 10 sărituri de 3 ori. Câte sărituri face?",
+   "30",
+   [
+    "13",
+    "20"
+   ],
+   "10 + 10 + 10 = 30."
+  ],
+  [
+   "Elena a băut 3 înghițituri înainte și 4 după. Câte în total?",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "3 + 4 = 7."
+  ],
+  [
+   "Ioana are 5 nuci și mănâncă 2. Câte nuci îi rămân?",
+   "3",
+   [
+    "2",
+    "7"
+   ],
+   "5 − 2 = 3."
+  ],
+  [
+   "Dan avea 10 felii de portocală pentru echipă. Au mâncat 6. Câte au rămas?",
+   "4",
+   [
+    "3",
+    "6"
+   ],
+   "10 − 6 = 4."
+  ],
+  [
+   "De ce corpul e comparat cu o mașină?",
+   "are nevoie de „benzină”",
+   [
+    "are patru roți",
+    "merge pe șosea, repede"
+   ],
+   "Mâncarea e benzina corpului."
+  ],
+  [
+   "De ce o banană e bună înainte de sport?",
+   "e ușoară",
+   [
+    "e grea",
+    "are multe grăsimi din carne"
+   ],
+   "Banana dă energie și e ușoară."
+  ],
+  [
+   "De ce peștele e un aliment bun pentru sportivi?",
+   "are proteine",
+   [
+    "are zahăr",
+    "are doar apă și oase"
+   ],
+   "Are proteine și grăsimi bune."
+  ],
+  [
+   "Care masă e potrivită după o zi de sport?",
+   "pește cu orez",
+   [
+    "bomboane și suc cu bule",
+    "chipsuri, sirop și gumă"
+   ],
+   "Proteine, energie, legume."
+  ],
+  [
+   "Care masă nu ajută un sportiv?",
+   "chipsuri cu suc",
+   [
+    "ouă fierte și pâine",
+    "pește cu orez și salată"
+   ],
+   "Chipsurile nu sunt hrană bună."
+  ],
+  [
+   "Ce aliment ar fi o greșeală chiar înainte de alergat?",
+   "multe sarmale",
+   [
+    "o banană mică",
+    "câteva felii de măr"
+   ],
+   "E greu pentru burtică."
+  ],
+  [
+   "Ce se întâmplă dacă nu bem apă la sport, vara?",
+   "obosim repede",
+   [
+    "alergăm mai repede",
+    "transpirăm mai puțin"
+   ],
+   "Pierdem apă și obosim."
+  ],
+  [
+   "Ce aliment are proteine și e din plante?",
+   "fasolea",
+   [
+    "carnea",
+    "peștele"
+   ],
+   "Fasolea e leguminoasă cu proteine."
+  ],
+  [
+   "Ce două alimente au proteine?",
+   "laptele și oul",
+   [
+    "orezul și pâinea",
+    "banana și mărul"
+   ],
+   "Laptele și ouăle au proteine."
+  ],
+  [
+   "Ce două alimente dau energie?",
+   "pastele și banana",
+   [
+    "nucile și peștele",
+    "oul și laptele"
+   ],
+   "Carbohidrați."
+  ],
+  [
+   "Ce două alimente au grăsimi bune?",
+   "nucile și măslinele",
+   [
+    "pâinea și pastele albe",
+    "mărul și para coaptă"
+   ],
+   "Grăsimi sănătoase."
+  ],
+  [
+   "Ce face apa pentru corpul care transpiră?",
+   "înlocuiește apa pierdută",
+   [
+    "face mai multă transpirație",
+    "ne încălzește"
+   ],
+   "Punem apa la loc."
+  ],
+  [
+   "Ce copil se pregătește bine de meci?",
+   "Vlad: banană și apă",
+   [
+    "Tudor: tort și suc",
+    "Alex: nimic și nimic"
+   ],
+   "Gustare ușoară și apă."
+  ],
+  [
+   "Ce copil se reface bine după meci?",
+   "Sara: apă și iaurt",
+   [
+    "Ilinca: suc cu bule",
+    "Bianca: nimic"
+   ],
+   "Apă și proteine."
+  ],
+  [
+   "Cum ar fi corpul fără energie la joacă?",
+   "obosit",
+   [
+    "plin de putere",
+    "rapid"
+   ],
+   "Energia vine din mâncare."
+  ],
+  [
+   "Ce alimente sunt pentru energie, mușchi, rezistență, în această ordine?",
+   "paste, ouă, nuci",
+   [
+    "nuci, paste, ouă",
+    "ouă, nuci, paste"
+   ],
+   "Carbohidrați, proteine, grăsimi."
+  ],
+  [
+   "Ce ar trebui să bea un copil după 10 sărituri?",
+   "puțină apă",
+   [
+    "o cafea fierbinte",
+    "un pahar mare de sirop"
+   ],
+   "Câteva înghițituri de apă."
+  ],
+  [
+   "De ce nu e bine să bem multă apă dintr-odată după efort?",
+   "e mai bine încet",
+   [
+    "apa se termină din sticlă",
+    "apa e rece și ne doare"
+   ],
+   "Bem câte puțin."
+  ],
+  [
+   "Ce aliment e potrivit și înainte, și după sport?",
+   "apa plată",
+   [
+    "ciocolata",
+    "sucul cu bule"
+   ],
+   "Apa e bună mereu."
+  ],
+  [
+   "Ce lactat ajută mușchii și e bun după sport?",
+   "laptele",
+   [
+    "smântâna cu zahăr",
+    "înghețata"
+   ],
+   "Laptele are proteine."
+  ],
+  [
+   "Ce aliment uscat, din coajă tare, dă rezistență?",
+   "nuca",
+   [
+    "biscuitul",
+    "guma"
+   ],
+   "Nucile au grăsimi bune."
+  ],
+  [
+   "Ce înseamnă „rezistență la efort”?",
+   "nu obosim repede",
+   [
+    "ne oprim repede din alergat",
+    "dormim mult după-amiaza"
+   ],
+   "Putem face sport mult timp."
+  ],
+  [
+   "Care afirmație e adevărată?",
+   "proteinele refac mușchii",
+   [
+    "zahărul refac mușchii",
+    "apa e o grăsime"
+   ],
+   "Proteinele ajută mușchii."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "bomboanele sunt energie bună",
+   [
+    "pâinea ne dă energie",
+    "ouăle au proteine"
+   ],
+   "Energia bună vine din pâine, paste, fructe."
+  ],
+  [
+   "Ce nu e adevărat?",
+   "apa nu contează la sport",
+   [
+    "apa se bea înainte și după sport",
+    "transpirând, pierdem apă din corp"
+   ],
+   "Apa e foarte importantă."
+  ],
+  [
+   "Ce gustare ar alege Labo pentru pauza de la antrenament?",
+   "măr și apă",
+   [
+    "chipsuri și suc cu bule",
+    "bomboane și sirop dulce"
+   ],
+   "Fructe și apă."
+  ],
+  [
+   "Ce aliment din farfurie dă energie: orez, pui sau salată?",
+   "orezul",
+   [
+    "puiul",
+    "salata"
+   ],
+   "Orezul are carbohidrați."
+  ],
+  [
+   "Ce aliment din farfurie ajută mușchii: orez, pui sau salată?",
+   "puiul",
+   [
+    "orezul",
+    "salata"
+   ],
+   "Puiul are proteine."
+  ],
+  [
+   "Ce aliment ar putea lipsi dintr-o masă pentru mușchi?",
+   "peștele",
+   [
+    "pâinea",
+    "mărul"
+   ],
+   "Peștele are proteine."
+  ],
+  [
+   "Ce sfat e bun pentru ziua de sport?",
+   "apă și mâncare ușoară",
+   [
+    "sărim peste toate mesele",
+    "mâncăm doar dulciuri"
+   ],
+   "Pregătire și refacere."
+  ],
+  [
+   "Andrei vrea să alerge mult, fără să obosească repede. Ce îl ajută?",
+   "paste și nuci",
+   [
+    "doar apă rece, nimic altceva",
+    "doar bomboane colorate"
+   ],
+   "Energie și rezistență."
+  ],
+  [
+   "Ce combinație e cea mai bună după înot?",
+   "pește, orez, apă",
+   [
+    "suc, bomboane, chipsuri",
+    "nimic"
+   ],
+   "Proteine, energie, apă."
+  ],
+  [
+   "Ce face uleiul de măsline în mâncare?",
+   "adaugă grăsimi bune",
+   [
+    "adaugă zahăr",
+    "adaugă proteine din carne"
+   ],
+   "Grăsime sănătoasă."
+  ],
+  [
+   "De ce bem apă și înainte de sport?",
+   "vom transpira",
+   [
+    "ca să nu mai transpirăm deloc",
+    "ca să fim mai grei la alergat"
+   ],
+   "Ne pregătim corpul: vom pierde apă."
+  ]
+ ]
+}

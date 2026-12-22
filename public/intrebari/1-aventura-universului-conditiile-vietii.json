@@ -1,0 +1,1634 @@
+{
+ "id": "1-aventura-universului-conditiile-vietii",
+ "titlu": "Ce îi trebuie vieții? Apa, aerul, lumina",
+ "clasa": 1,
+ "materie": "aventura-universului",
+ "usor": [
+  [
+   "Fără ce nu poate trăi nicio viețuitoare?",
+   "fără apă",
+   [
+    "fără jucării",
+    "fără muzică",
+    "fără televizor"
+   ],
+   "Apa e necesară vieții.",
+   "💧"
+  ],
+  [
+   "Plantele au nevoie de lumină ca să...",
+   "își facă hrana",
+   [
+    "doarmă liniștite",
+    "cânte frumos",
+    "se joace"
+   ],
+   "Lumina le ajută să-și facă hrana.",
+   "🌱"
+  ],
+  [
+   "Ce animal trăiește la Polul Nord?",
+   "ursul polar",
+   [
+    "cămila cu cocoașă",
+    "papagalul colorat",
+    "girafa cu gât lung"
+   ],
+   "Blana deasă îl ține de cald.",
+   "🐻‍❄️"
+  ],
+  [
+   "Peștii respiră cu ajutorul...",
+   "branhiilor",
+   [
+    "aripilor",
+    "coarnelor",
+    "cozii lungi"
+   ],
+   "Branhiile îi ajută să respire în apă.",
+   "🐟"
+  ],
+  [
+   "Din ou iese...",
+   "un pui",
+   [
+    "o floare",
+    "o sămânță",
+    "un fruct"
+   ],
+   "Găina face ouă, din ou iese puiul.",
+   "🐣"
+  ],
+  [
+   "Ce se află în fruct?",
+   "semințe",
+   [
+    "ouă",
+    "pene",
+    "pietricele"
+   ],
+   "Fructele au semințe noi.",
+   "🍎"
+  ],
+  [
+   "Pe ce planetă știm sigur că există viață?",
+   "pe Pământ",
+   [
+    "pe Marte",
+    "pe Lună",
+    "pe Jupiter"
+   ],
+   "Pământul e singurul loc știut.",
+   "🌍"
+  ],
+  [
+   "Ce au găsit cercetătorii pe Marte și pe Lună?",
+   "gheață",
+   [
+    "păduri",
+    "pești",
+    "orașe"
+   ],
+   "Unde e apă ar putea fi viață.",
+   "🧊"
+  ],
+  [
+   "Fasolea pusă în vată uscată...",
+   "nu încolțește",
+   [
+    "crește repede",
+    "face flori",
+    "face fructe"
+   ],
+   "Fără apă nu încolțește.",
+   "🫘"
+  ],
+  [
+   "De ce are nevoie o plantă ca să crească?",
+   "de apă, aer și lumină",
+   [
+    "doar de întuneric și liniște",
+    "doar de nisip uscat",
+    "doar de zgomot și vânt"
+   ],
+   "Plantele au nevoie de apă, aer și lumină."
+  ],
+  [
+   "Unde păstrează cactusul apa?",
+   "în tulpină",
+   [
+    "în spini",
+    "în nisip",
+    "în flori"
+   ],
+   "Tulpina lui e groasă.",
+   "🌵"
+  ],
+  [
+   "Ce crește din sămânță?",
+   "o plantă",
+   [
+    "un pui",
+    "o piatră",
+    "un ou"
+   ],
+   "Din sămânță crește o plantă."
+  ],
+  [
+   "De ce caută cercetătorii apă pe alte planete?",
+   "ar putea fi viață",
+   [
+    "apa e colorată frumos",
+    "apa face lumină noaptea",
+    "apa e bună de joacă"
+   ],
+   "Unde e apă, poate fi viață."
+  ],
+  [
+   "Ce sunt viețuitoarele?",
+   "ființele vii",
+   [
+    "doar pietrele de pe drum",
+    "doar norii de pe cer",
+    "doar mașinile din oraș"
+   ],
+   "Oamenii, animalele și plantele."
+  ],
+  [
+   "De ce au nevoie viețuitoarele ca să respire?",
+   "de aer",
+   [
+    "de nisip",
+    "de întuneric",
+    "de zgomot"
+   ],
+   "Toate respiră aer."
+  ],
+  [
+   "Ce temperatură le trebuie viețuitoarelor?",
+   "potrivită",
+   [
+    "foarte foarte fierbinte",
+    "foarte foarte rece",
+    "oricare"
+   ],
+   "Nici prea cald, nici prea frig."
+  ],
+  [
+   "Ce mănâncă viețuitoarele?",
+   "hrană",
+   [
+    "pietre",
+    "nisip",
+    "fum"
+   ],
+   "Toate au nevoie de hrană."
+  ],
+  [
+   "Ce plantă trăiește în deșert?",
+   "cactusul",
+   [
+    "bradul",
+    "nufărul",
+    "ghiocelul"
+   ],
+   "Cactusul păstrează apa."
+  ],
+  [
+   "Ce are ursul polar ca să nu-i fie frig?",
+   "blană deasă",
+   [
+    "aripi",
+    "solzi",
+    "branhii"
+   ],
+   "Blana îl ține de cald pe gheață."
+  ],
+  [
+   "Unde trăiesc peștii?",
+   "în apă",
+   [
+    "în deșert",
+    "pe gheață",
+    "în copaci"
+   ],
+   "Peștii trăiesc în apă."
+  ],
+  [
+   "Ce face găina?",
+   "ouă",
+   [
+    "semințe",
+    "flori",
+    "fructe"
+   ],
+   "Din ou iese un pui.",
+   "🐔"
+  ],
+  [
+   "În ce devine puiul de găină când crește?",
+   "găină sau cocoș",
+   [
+    "rață",
+    "floare",
+    "ou"
+   ],
+   "Puiul crește."
+  ],
+  [
+   "Ce face planta după ce crește?",
+   "flori",
+   [
+    "ouă",
+    "pene",
+    "pui"
+   ],
+   "Din flori se fac fructe.",
+   "🌸"
+  ],
+  [
+   "Din ce se fac fructele?",
+   "din flori",
+   [
+    "din frunze",
+    "din rădăcini",
+    "din pietre"
+   ],
+   "Planta face flori, apoi fructe."
+  ],
+  [
+   "În ce punem fasolea, în experiment?",
+   "în pahare cu vată",
+   [
+    "în pahare cu nisip uscat",
+    "în buzunar",
+    "în frigider"
+   ],
+   "Câte o boabă în două pahare."
+  ],
+  [
+   "Ce boabă de fasole încolțește?",
+   "cea udată",
+   [
+    "cea uscată",
+    "niciuna",
+    "amândouă"
+   ],
+   "Apa ajută încolțirea."
+  ],
+  [
+   "Câte pahare folosim în experimentul cu fasolea?",
+   "2",
+   [
+    "1",
+    "3",
+    "5"
+   ],
+   "Unul udat, unul uscat."
+  ],
+  [
+   "Cât așteptăm în experimentul cu fasolea?",
+   "o săptămână",
+   [
+    "un minut",
+    "o oră",
+    "zece ani"
+   ],
+   "După o săptămână observăm."
+  ],
+  [
+   "Ce copil spune că îi trebuie mâncare și joacă?",
+   "copilul din lecție",
+   [
+    "ursul polar",
+    "cactusul",
+    "peștele"
+   ],
+   "Și toate viețuitoarele au nevoie de câteva lucruri."
+  ],
+  [
+   "Ce e un ciclu al vieții?",
+   "naștere, creștere, pui",
+   [
+    "doar nașterea, și atât",
+    "doar somnul de noapte",
+    "doar joaca din pauză"
+   ],
+   "Se naște, crește, are pui sau semințe, din nou."
+  ],
+  [
+   "Ce începe din nou, după ce o plantă face semințe?",
+   "ciclul vieții",
+   [
+    "anotimpul de iarnă",
+    "ziua de luni",
+    "anul școlar"
+   ],
+   "Din sămânță, o plantă nouă."
+  ],
+  [
+   "Plantele au nevoie de lumină?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ca să își facă hrana."
+  ],
+  [
+   "Poate trăi o viețuitoare fără apă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Fără apă, nicio viețuitoare nu trăiește."
+  ],
+  [
+   "Peștii respiră în apă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Cu ajutorul branhiilor."
+  ],
+  [
+   "Știm sigur că e viață pe Marte?",
+   "nu",
+   [
+    "da"
+   ],
+   "Încă nu știm."
+  ],
+  [
+   "Ce e pe Polul Nord?",
+   "gheață",
+   [
+    "nisip fierbinte",
+    "păduri tropicale",
+    "deșert"
+   ],
+   "Acolo trăiește ursul polar."
+  ],
+  [
+   "Ce e în deșert?",
+   "nisip",
+   [
+    "multă gheață și zăpadă",
+    "păduri dese și umede",
+    "lacuri mari și reci"
+   ],
+   "Nisip și puțină apă."
+  ],
+  [
+   "Ce are cactusul în loc de frunze mari?",
+   "spini",
+   [
+    "pene",
+    "solzi",
+    "blană"
+   ],
+   "Apa o ține în tulpină."
+  ],
+  [
+   "Ce animal are branhii?",
+   "peștele",
+   [
+    "ursul",
+    "găina",
+    "cămila"
+   ],
+   "Branhiile sunt pentru apă."
+  ],
+  [
+   "Ce animal face ouă, în lecție?",
+   "găina",
+   [
+    "ursul polar",
+    "peștele",
+    "câinele"
+   ],
+   "Găina face ouă."
+  ],
+  [
+   "Ce iese din oul de găină?",
+   "un pui",
+   [
+    "o sămânță",
+    "un pește",
+    "un urs"
+   ],
+   "Puiul crește mare."
+  ],
+  [
+   "Ce pui în pământ ca să crească o plantă?",
+   "o sămânță",
+   [
+    "un ou",
+    "o pietricică",
+    "o pană"
+   ],
+   "Din sămânță crește planta."
+  ],
+  [
+   "Unde e apa în paharul cu fasolea udată?",
+   "în vată",
+   [
+    "în fasole doar",
+    "în aer",
+    "nicăieri"
+   ],
+   "Vata ținea apa."
+  ],
+  [
+   "De ce încolțește fasolea udată?",
+   "are apă",
+   [
+    "are întuneric",
+    "e mai mare",
+    "e mai frumoasă"
+   ],
+   "Apa e necesară vieții."
+  ],
+  [
+   "Ce caută cercetătorii pe alte planete?",
+   "apă",
+   [
+    "jucării",
+    "oameni",
+    "copaci"
+   ],
+   "Unde e apă, poate fi viață."
+  ],
+  [
+   "Pe ce corp ceresc, vecin cu Pământul, s-a găsit gheață?",
+   "pe Lună",
+   [
+    "pe Soare, fierbinte",
+    "pe stelele de noapte",
+    "pe nori de ploaie"
+   ],
+   "Pe Marte și pe Lună."
+  ],
+  [
+   "Ce ne trebuie ca să trăim?",
+   "apă, aer, hrană",
+   [
+    "doar jucării colorate",
+    "doar televizor și tabletă",
+    "doar dulciuri și suc"
+   ],
+   "Și căldură potrivită."
+  ],
+  [
+   "Ce fel de căldură e bună pentru viață?",
+   "potrivită",
+   [
+    "foarte, foarte fierbinte",
+    "foarte, foarte rece",
+    "cât mai fierbinte, ca focul"
+   ],
+   "Nici prea cald, nici prea frig."
+  ],
+  [
+   "Ce animal nu ar trăi bine la Polul Nord?",
+   "cămila",
+   [
+    "ursul polar",
+    "foca",
+    "pinguinul de jucărie"
+   ],
+   "Cămila e pentru deșert."
+  ],
+  [
+   "Ce animal nu ar trăi bine în deșert?",
+   "ursul polar",
+   [
+    "cămila",
+    "șopârla",
+    "scorpionul"
+   ],
+   "Ursul polar e pentru gheață."
+  ],
+  [
+   "Cine are nevoie de apă: oamenii, animalele sau plantele?",
+   "toate",
+   [
+    "doar oamenii",
+    "doar animalele",
+    "doar plantele"
+   ],
+   "Toate viețuitoarele."
+  ],
+  [
+   "Planta are nevoie de aer?",
+   "da",
+   [
+    "nu"
+   ],
+   "Toate viețuitoarele au nevoie de aer."
+  ],
+  [
+   "Ce culoare are blana ursului polar?",
+   "albă",
+   [
+    "neagră",
+    "verde",
+    "roșie"
+   ],
+   "Albă, ca zăpada."
+  ],
+  [
+   "Ce se întâmplă cu sămânța când o uzi și are căldură?",
+   "încolțește",
+   [
+    "se topește",
+    "se sparge",
+    "zboară"
+   ],
+   "Apa și căldura o ajută."
+  ]
+ ],
+ "normal": [
+  [
+   "Care sunt condițiile vieții?",
+   "apă, aer, hrană, căldură, lumină",
+   [
+    "doar apa, nimic altceva",
+    "doar jucăriile și joaca",
+    "întunericul și frigul mare"
+   ],
+   "Plantele au nevoie și de lumină."
+  ],
+  [
+   "Ce condiție lipsește: apă, aer, hrană și ... potrivită?",
+   "căldură",
+   [
+    "zgomot",
+    "întuneric",
+    "nisip"
+   ],
+   "Căldură potrivită."
+  ],
+  [
+   "De ce au nevoie plantele de lumină, mai mult decât animalele?",
+   "își fac hrana",
+   [
+    "ca să doarmă",
+    "ca să se joace cu vântul",
+    "ca să înoate în ploaie"
+   ],
+   "Plantele își fac singure hrana, cu lumină."
+  ],
+  [
+   "Ce arată experimentul cu fasolea?",
+   "fără apă, sămânța nu încolțește",
+   [
+    "fasolea crește în întuneric total",
+    "fasolea nu are nevoie de nimic",
+    "vata face fasole"
+   ],
+   "Apa e necesară vieții."
+  ],
+  [
+   "În experiment, ce e diferit între cele două pahare?",
+   "unul are apă, celălalt nu",
+   [
+    "unul are lumină, altul nu",
+    "unul are două boabe",
+    "unul e în frigider"
+   ],
+   "Doar apa e diferită."
+  ],
+  [
+   "Ce ai observa după o săptămână în paharul uscat?",
+   "nimic n-a încolțit",
+   [
+    "o floare mare",
+    "au apărut fructe coapte",
+    "a ieșit un pui de găină"
+   ],
+   "Fără apă nu încolțește."
+  ],
+  [
+   "Ce ai observa după o săptămână în paharul udat?",
+   "boaba a încolțit",
+   [
+    "boaba a dispărut",
+    "boaba s-a uscat",
+    "boaba s-a făcut piatră"
+   ],
+   "Apa a ajutat-o."
+  ],
+  [
+   "Cum se potrivește cactusul cu deșertul?",
+   "ține apa în tulpină",
+   [
+    "are blană deasă și albă",
+    "are branhii ca peștii",
+    "înoată prin nisip"
+   ],
+   "În deșert e puțină apă."
+  ],
+  [
+   "Cum se potrivește ursul polar cu Polul Nord?",
+   "are blană deasă",
+   [
+    "are tulpină groasă cu apă",
+    "are branhii",
+    "are spini în loc de păr"
+   ],
+   "Blana îl ține de cald."
+  ],
+  [
+   "Cum se potrivesc peștii cu apa?",
+   "au branhii",
+   [
+    "au blană",
+    "au spini ca un cactus",
+    "au tulpină groasă"
+   ],
+   "Respiră cu branhiile."
+  ],
+  [
+   "Ce greșește Ana: „Plantele nu au nevoie de apă”?",
+   "și ele au nevoie",
+   [
+    "plantele au nevoie doar de nisip",
+    "plantele nu sunt viețuitoare",
+    "nu greșește"
+   ],
+   "Toate viețuitoarele au nevoie de apă."
+  ],
+  [
+   "Ce greșește Radu: „Peștii respiră cu aripi”?",
+   "au branhii",
+   [
+    "cu coada",
+    "nu respiră deloc",
+    "nu greșește deloc"
+   ],
+   "Respiră cu branhiile."
+  ],
+  [
+   "Ce greșește Ioana: „Cactusul ține apa în spini”?",
+   "apa e în tulpină",
+   [
+    "cactusul ține apa în flori",
+    "cactusul nu are deloc apă",
+    "nu greșește"
+   ],
+   "Tulpina groasă."
+  ],
+  [
+   "Ce greșește Mihai: „Am găsit viață pe Marte”?",
+   "încă nu știm",
+   [
+    "pe Marte sunt păduri mari",
+    "pe Marte sunt pești în râuri",
+    "nu greșește"
+   ],
+   "Pământul e singurul loc știut."
+  ],
+  [
+   "Ce greșește Elena: „Din ou iese o floare”?",
+   "din ou iese un pui",
+   [
+    "din ou iese o sămânță",
+    "din ou iese un fruct",
+    "nu greșește"
+   ],
+   "Găina – ou – pui."
+  ],
+  [
+   "Pune în ordine ciclul plantei: fruct, sămânță, floare, plantă. Ce e primul?",
+   "sămânța",
+   [
+    "fructul",
+    "floarea",
+    "planta"
+   ],
+   "Sămânță, plantă, floare, fruct."
+  ],
+  [
+   "Pune în ordine ciclul plantei. Ce vine după plantă?",
+   "floarea",
+   [
+    "sămânța",
+    "fructul",
+    "oul"
+   ],
+   "Planta face flori."
+  ],
+  [
+   "Pune în ordine ciclul plantei. Ce vine după floare?",
+   "fructul",
+   [
+    "sămânța",
+    "planta",
+    "puiul"
+   ],
+   "Din flori se fac fructe."
+  ],
+  [
+   "Ce lipsește: sămânță, plantă, ..., fruct?",
+   "floare",
+   [
+    "ou",
+    "pui",
+    "rădăcină"
+   ],
+   "Planta face flori."
+  ],
+  [
+   "Ce lipsește: găină, ..., pui?",
+   "ou",
+   [
+    "sămânță",
+    "floare",
+    "fruct"
+   ],
+   "Găina face ouă."
+  ],
+  [
+   "Ce lipsește: ou, pui, ...?",
+   "găină",
+   [
+    "sămânță de măr",
+    "floare de câmp",
+    "fruct"
+   ],
+   "Puiul crește și devine găină sau cocoș."
+  ],
+  [
+   "Ce vine după pui, în ciclul găinii?",
+   "găina",
+   [
+    "oul",
+    "sămânța din fruct",
+    "floarea din grădină"
+   ],
+   "Puiul crește mare: găină sau cocoș."
+  ],
+  [
+   "Care nu se potrivește: sămânță, floare, fruct, ou (ciclul plantei)?",
+   "oul",
+   [
+    "sămânța",
+    "floarea",
+    "fructul"
+   ],
+   "Oul e din ciclul găinii."
+  ],
+  [
+   "Care nu se potrivește: ou, pui, găină, floare (ciclul găinii)?",
+   "floarea",
+   [
+    "oul",
+    "puiul cel galben",
+    "găina cea mare"
+   ],
+   "Floarea e din ciclul plantei."
+  ],
+  [
+   "Care nu se potrivește: apă, aer, hrană, jucării (condițiile vieții)?",
+   "jucăriile",
+   [
+    "apa",
+    "aerul de respirat",
+    "hrana de zi cu zi"
+   ],
+   "Jucăriile nu sunt necesare vieții."
+  ],
+  [
+   "Ce animal se potrivește la gheață, ce plantă în deșert?",
+   "urs polar, cactus",
+   [
+    "cămila și bradul de munte",
+    "peștele și nufărul de lac",
+    "găina și ghiocelul de primăvară"
+   ],
+   "Fiecare unde i se potrivește."
+  ],
+  [
+   "De ce caută cercetătorii tocmai apă pe alte planete?",
+   "apa înseamnă viață",
+   [
+    "apa e mai ușor de văzut de departe",
+    "apa face lumină în spațiu",
+    "apa e colorată frumos"
+   ],
+   "Unde e apă ar putea fi viață."
+  ],
+  [
+   "De ce e Pământul special?",
+   "știm că are viață",
+   [
+    "e cea mai mare planetă din Sistem",
+    "e cel mai aproape de Soare",
+    "are cele mai frumoase inele"
+   ],
+   "Singurul loc unde știm sigur că există viață."
+  ],
+  [
+   "Ce au găsit cercetătorii pe Marte și pe Lună care ne dă speranță?",
+   "gheață",
+   [
+    "păduri",
+    "animale ciudate",
+    "oameni mici, verzi"
+   ],
+   "Gheața e apă înghețată."
+  ],
+  [
+   "Ce înseamnă „ciclul vieții”?",
+   "totul se reia",
+   [
+    "se naște și doarme mereu",
+    "crește și apoi se oprește de tot",
+    "nu se schimbă niciodată nimic"
+   ],
+   "Se naște, crește, are pui sau semințe, și se reia."
+  ],
+  [
+   "Ce face o plantă ca ciclul să se repete?",
+   "face semințe",
+   [
+    "face ouă",
+    "face blană deasă",
+    "face branhii ca peștii"
+   ],
+   "Semințele din fructe dau plante noi."
+  ],
+  [
+   "Ce face o găină ca ciclul să se repete?",
+   "face ouă",
+   [
+    "face semințe",
+    "face flori",
+    "face fructe"
+   ],
+   "Din ouă ies pui."
+  ],
+  [
+   "Ce e asemănător la sămânță și ou?",
+   "din ele începe o viață",
+   [
+    "amândouă zboară prin aer",
+    "amândouă au blană deasă",
+    "amândouă sunt pietre tari"
+   ],
+   "Ciclul vieții începe din nou."
+  ],
+  [
+   "Ce e diferit între sămânță și ou?",
+   "ce iese din ele",
+   [
+    "din ou crește o plantă verde",
+    "din sămânță iese un pui",
+    "nu e nicio diferență între ele"
+   ],
+   "Din sămânță o plantă, din ou un pui."
+  ],
+  [
+   "De ce nu ar trăi un pește pe uscat?",
+   "respiră doar în apă",
+   [
+    "nu are picioare lungi",
+    "îi e prea cald pe uscat",
+    "nu are blană deasă"
+   ],
+   "Branhiile lui lucrează în apă."
+  ],
+  [
+   "De ce nu ar trăi bine ursul polar în deșert?",
+   "e făcut pentru frig",
+   [
+    "nu are apă în tulpină",
+    "are branhii ca peștii",
+    "e prea mic pentru deșert"
+   ],
+   "Blana lui deasă e pentru gheață."
+  ],
+  [
+   "De ce nu ar trăi bine un cactus la Polul Nord?",
+   "e prea frig",
+   [
+    "are blană",
+    "are branhii, nu rădăcini",
+    "nu are destui spini"
+   ],
+   "Cactusul e făcut pentru deșert."
+  ],
+  [
+   "Ce condiție îi lipsește boabei din paharul uscat?",
+   "apa",
+   [
+    "aerul",
+    "lumina",
+    "căldura"
+   ],
+   "Doar apa lipsește."
+  ],
+  [
+   "Ce s-ar întâmpla cu o plantă ținută mult timp în întuneric?",
+   "n-ar face hrană",
+   [
+    "ar crește mult mai repede",
+    "ar face mai multe fructe",
+    "ar face ouă în ghiveci"
+   ],
+   "Plantele au nevoie de lumină."
+  ],
+  [
+   "Ce s-ar întâmpla cu o plantă neudată mult timp?",
+   "s-ar usca",
+   [
+    "ar crește mai mare",
+    "ar înflori mai frumos",
+    "ar face ouă"
+   ],
+   "Fără apă nu trăiește."
+  ],
+  [
+   "De ce nu ne putem juca toată ziua fără să mâncăm?",
+   "avem nevoie de hrană",
+   [
+    "jucăriile ne hrănesc",
+    "joaca e hrană",
+    "nu e nevoie de nimic"
+   ],
+   "Hrana e o condiție a vieții."
+  ],
+  [
+   "Ce viețuitoare au nevoie de aer?",
+   "toate",
+   [
+    "doar oamenii",
+    "doar animalele",
+    "doar plantele"
+   ],
+   "Toate viețuitoarele respiră."
+  ],
+  [
+   "De ce caută cercetătorii viață acolo unde găsesc gheață?",
+   "gheața e apă",
+   [
+    "gheața face lumină noaptea",
+    "gheața e caldă pentru animale",
+    "gheața e mâncare bună"
+   ],
+   "Apa înghețată; unde e apă, poate fi viață."
+  ],
+  [
+   "Ce e o viețuitoare?",
+   "o ființă vie",
+   [
+    "o piatră",
+    "un nor de pe cer",
+    "o jucărie din cutie"
+   ],
+   "Om, animal sau plantă."
+  ],
+  [
+   "Care e o viețuitoare: piatra, ursul, norul sau mașina?",
+   "ursul",
+   [
+    "piatra",
+    "norul",
+    "mașina"
+   ],
+   "Ursul e animal."
+  ],
+  [
+   "Care nu e viețuitoare: floarea, peștele, piatra, găina?",
+   "piatra",
+   [
+    "floarea",
+    "peștele",
+    "găina"
+   ],
+   "Piatra nu crește."
+  ],
+  [
+   "Ce condiție a vieții ajută plantele să își facă hrana?",
+   "lumina Soarelui",
+   [
+    "zgomotul",
+    "vântul puternic",
+    "întunericul"
+   ],
+   "Plantele au nevoie de lumină."
+  ],
+  [
+   "Unde ar trăi mai bine un cactus: în deșert sau la Polul Nord?",
+   "în deșert",
+   [
+    "la Polul Nord",
+    "în ocean",
+    "pe gheață"
+   ],
+   "Cactusul păstrează apa."
+  ],
+  [
+   "Unde ar trăi mai bine un urs polar: pe gheață sau în deșert?",
+   "pe gheață",
+   [
+    "în deșert",
+    "în ocean adânc",
+    "în junglă"
+   ],
+   "Blana deasă e pentru frig."
+  ],
+  [
+   "Ce au în comun omul, ursul și cactusul?",
+   "au nevoie de apă",
+   [
+    "au blană deasă",
+    "au branhii",
+    "au spini"
+   ],
+   "Toate sunt viețuitoare."
+  ],
+  [
+   "Cu ce respiră peștele: cu branhiile sau cu plămânii ca noi?",
+   "cu branhiile",
+   [
+    "cu plămânii",
+    "cu aripile",
+    "cu coada"
+   ],
+   "Branhiile iau aerul din apă."
+  ],
+  [
+   "Ce crește din semințele unui fruct?",
+   "o plantă nouă",
+   [
+    "un pui",
+    "un ou",
+    "un pește"
+   ],
+   "Ciclul plantei se reia."
+  ],
+  [
+   "Ce face puiul de găină când crește mare?",
+   "poate face și el ouă, ca găină",
+   [
+    "devine floare",
+    "devine sămânță",
+    "devine pește"
+   ],
+   "Ciclul găinii se reia."
+  ]
+ ],
+ "greu": [
+  [
+   "Ana pune două boabe de fasole: una în vată udă la lumină, una în vată uscată la lumină. Ce testează?",
+   "dacă sămânța are nevoie de apă",
+   [
+    "dacă sămânța are nevoie de lumină",
+    "dacă vata e moale",
+    "dacă paharul e mare"
+   ],
+   "Doar apa e diferită."
+  ],
+  [
+   "Radu vrea să afle dacă fasolea are nevoie de lumină. Ce schimbă între pahare?",
+   "doar lumina",
+   [
+    "apa: un pahar udat, altul nu",
+    "mărimea paharelor",
+    "nimic, le lasă la fel"
+   ],
+   "Un pahar la lumină, altul la întuneric."
+  ],
+  [
+   "Ioana uită să ude fasolea o săptămână. Ce va vedea?",
+   "nu încolțește",
+   [
+    "o floare mare și roșie",
+    "un fruct copt și dulce",
+    "un pui de găină"
+   ],
+   "Fără apă nu încolțește."
+  ],
+  [
+   "Mihai pune 3 boabe udate și 2 neudate. Câte vor încolți, probabil?",
+   "3",
+   [
+    "2",
+    "5",
+    "0"
+   ],
+   "Încolțesc doar cele udate."
+  ],
+  [
+   "Elena pune 4 boabe udate și 4 uscate. Câte nu vor încolți?",
+   "4",
+   [
+    "8",
+    "0",
+    "2"
+   ],
+   "Cele uscate nu încolțesc."
+  ],
+  [
+   "O plantă face 3 flori. Din fiecare floare iese un fruct. Câte fructe sunt?",
+   "3",
+   [
+    "1",
+    "6",
+    "9"
+   ],
+   "O floare – un fruct."
+  ],
+  [
+   "O găină face 5 ouă. Din 4 ies pui. Câți pui sunt?",
+   "4",
+   [
+    "5",
+    "9",
+    "1"
+   ],
+   "Din 4 ouă, 4 pui."
+  ],
+  [
+   "Un fruct are 6 semințe. Plantăm 2. Câte semințe mai rămân?",
+   "4",
+   [
+    "6",
+    "8",
+    "2"
+   ],
+   "6 − 2 = 4."
+  ],
+  [
+   "Ce e greșit: „Plantele au nevoie de întuneric ca să-și facă hrana”?",
+   "au nevoie de lumină",
+   [
+    "plantele nu fac niciodată hrană",
+    "plantele au nevoie de nisip",
+    "nimic"
+   ],
+   "Lumina le ajută."
+  ],
+  [
+   "Ce e greșit: „Ursul polar are blană rară, ca să-i fie răcoare”?",
+   "blana e deasă",
+   [
+    "ursul polar nu are deloc blană",
+    "ursul polar trăiește în deșert",
+    "nimic"
+   ],
+   "Blana deasă îl ține de cald."
+  ],
+  [
+   "Ce e greșit: „Pe Lună s-au găsit păduri”?",
+   "s-a găsit gheață",
+   [
+    "s-au găsit pești",
+    "s-au găsit orașe",
+    "nu e nimic greșit"
+   ],
+   "Gheață pe Marte și pe Lună."
+  ],
+  [
+   "Ce e greșit: „Ciclul vieții se oprește după fructe”?",
+   "ciclul se reia",
+   [
+    "fructele nu există în natură",
+    "ciclul se oprește la floare",
+    "nimic"
+   ],
+   "Semințele din fructe încep ciclul din nou."
+  ],
+  [
+   "Ce e adevărat?",
+   "fiecare se potrivește locului său",
+   [
+    "toate animalele trăiesc pe gheață",
+    "cactusul trăiește în ocean",
+    "peștii trăiesc în deșert"
+   ],
+   "Cactus, urs polar, pește."
+  ],
+  [
+   "Ce e fals?",
+   "se poate trăi fără apă",
+   [
+    "plantele au nevoie de lumină",
+    "peștii au branhii",
+    "cactusul ține apa în tulpină"
+   ],
+   "Fără apă nu e viață."
+  ],
+  [
+   "Ce copil gândește ca un cercetător?",
+   "Sara: caut apă",
+   [
+    "Vlad: unde e nisip, sigur e viață",
+    "Ilinca: pe Soare sunt animale",
+    "Matei: pe Lună sunt pești"
+   ],
+   "Unde e apă, ar putea fi viață."
+  ],
+  [
+   "Ce copil a făcut corect experimentul?",
+   "Dan: a schimbat doar apa",
+   [
+    "Ion: a schimbat apa, lumina și vata",
+    "Eva: a pus o singură boabă",
+    "Tudor: nu a așteptat deloc"
+   ],
+   "Schimbăm un singur lucru."
+  ],
+  [
+   "Ce cuvânt lipsește: „Peștii respiră cu ajutorul ___.”",
+   "branhiilor",
+   [
+    "aripilor",
+    "blănii",
+    "spinilor"
+   ],
+   "Branhiile."
+  ],
+  [
+   "Ce cuvânt lipsește: „Cactusul păstrează apa în ___.”",
+   "tulpină",
+   [
+    "spini",
+    "flori",
+    "rădăcini de nisip"
+   ],
+   "Tulpina groasă."
+  ],
+  [
+   "Ce cuvânt lipsește: „Din sămânță crește o ___.”",
+   "plantă",
+   [
+    "găină",
+    "piatră",
+    "stea"
+   ],
+   "Ciclul plantei."
+  ],
+  [
+   "Ce pereche e corectă?",
+   "cactus – deșert",
+   [
+    "urs polar – deșert",
+    "pește – Polul Nord",
+    "cactus – ocean"
+   ],
+   "Fiecare la locul lui."
+  ],
+  [
+   "Ce pereche e greșită?",
+   "pește – deșert",
+   [
+    "urs polar – gheață",
+    "cactus – deșert",
+    "pește – apă"
+   ],
+   "Peștele trăiește în apă."
+  ],
+  [
+   "De ce găsirea gheții pe Marte e o veste importantă?",
+   "gheața e apă",
+   [
+    "gheața e frumoasă și strălucește",
+    "gheața e caldă pentru plante",
+    "gheața se poate mânca"
+   ],
+   "Apa e necesară vieții."
+  ],
+  [
+   "De ce Pământul are atâtea viețuitoare?",
+   "are condițiile vieții",
+   [
+    "are inele de gheață și rocă",
+    "e cea mai mare planetă",
+    "e de fapt o stea"
+   ],
+   "Apă, aer, hrană și căldură potrivită."
+  ],
+  [
+   "De ce n-ar putea trăi oamenii pe Lună fără ajutor?",
+   "nu e aer",
+   [
+    "e prea multă apă pe Lună",
+    "e prea mult aer pe Lună",
+    "e prea multă iarbă verde"
+   ],
+   "Lipsesc condițiile vieții."
+  ],
+  [
+   "Ce ar trebui să ia un astronaut pe Lună?",
+   "aer, apă și hrană",
+   [
+    "doar jucăriile preferate",
+    "doar o pernă moale",
+    "doar o umbrelă mare"
+   ],
+   "Condițiile vieții."
+  ],
+  [
+   "Ce ar avea nevoie o plantă dusă într-o navă spațială?",
+   "apă, aer, lumină",
+   [
+    "doar întuneric și liniște",
+    "doar nisip uscat",
+    "nimic, crește singură"
+   ],
+   "Plantele au nevoie de lumină."
+  ],
+  [
+   "Care e ordinea corectă a ciclului plantei?",
+   "sămânță, plantă, floare, fruct",
+   [
+    "floare, sămânță, fruct, plantă",
+    "fruct, floare, plantă, ou, pui",
+    "plantă, ou, pui, floare, fruct"
+   ],
+   "Și fructul are semințe noi."
+  ],
+  [
+   "Care e ordinea corectă a ciclului găinii?",
+   "găină, ou, pui, găină",
+   [
+    "pui, găină, sămânță, ou",
+    "ou, floare, găină, pui",
+    "găină, pui, ou, sămânță"
+   ],
+   "Și ciclul se reia."
+  ],
+  [
+   "Ce e la fel la ciclul plantei și al găinii?",
+   "ciclul se reia",
+   [
+    "amândouă au flori colorate",
+    "amândouă fac ouă în cuib",
+    "amândouă au branhii"
+   ],
+   "Se termină cu ceva din care începe o viață nouă."
+  ],
+  [
+   "Un măr are semințe. Ce poate crește din ele?",
+   "un măr nou",
+   [
+    "o găină",
+    "un pește auriu",
+    "un cactus cu spini"
+   ],
+   "Sămânța de măr dă un copac nou."
+  ],
+  [
+   "Ce ar face un fermier ca plantele să crească bine?",
+   "le udă la timp",
+   [
+    "le ține în întuneric, în pivniță",
+    "nu le udă",
+    "le pune în frigider"
+   ],
+   "Și le lasă la soare."
+  ],
+  [
+   "De ce un pește pus într-un vas fără apă ar fi în pericol?",
+   "nu ar putea respira",
+   [
+    "i-ar fi prea cald în vas",
+    "i-ar fi foarte foame",
+    "s-ar plictisi singur"
+   ],
+   "Branhiile lucrează în apă."
+  ],
+  [
+   "Ce ar trebui să aibă un animal care trăiește pe gheață?",
+   "blană deasă",
+   [
+    "branhii",
+    "spini ca un cactus",
+    "tulpină groasă cu apă"
+   ],
+   "Ca ursul polar."
+  ],
+  [
+   "Ce ar trebui să aibă o plantă care trăiește în deșert?",
+   "loc pentru apă",
+   [
+    "blană deasă și albă",
+    "branhii ca peștii",
+    "aripi ca păsările"
+   ],
+   "Ca tulpina cactusului."
+  ],
+  [
+   "Câte condiții ale vieții am învățat: apă, aer, lumină, hrană, căldură potrivită?",
+   "5",
+   [
+    "3",
+    "4",
+    "6"
+   ],
+   "Cinci lucruri importante."
+  ],
+  [
+   "Ce condiție e mai ales pentru plante?",
+   "lumina Soarelui",
+   [
+    "zgomotul mare",
+    "întunericul de noapte",
+    "nisipul uscat"
+   ],
+   "Lumina, ca să își facă hrana."
+  ],
+  [
+   "Ce ar observa un copil dacă udă o plantă, dar o ține în dulap?",
+   "planta slăbește",
+   [
+    "crește mai frumoasă ca înainte",
+    "face mult mai multe flori",
+    "nu se schimbă absolut nimic"
+   ],
+   "Plantele au nevoie de lumină."
+  ],
+  [
+   "Ce ar observa un copil dacă ține planta la lumină, dar n-o udă?",
+   "planta se usucă",
+   [
+    "crește mai mare",
+    "face fructe",
+    "înflorește mai mult"
+   ],
+   "Și apa e necesară."
+  ],
+  [
+   "De ce spune lecția că „încă nu știm” dacă e viață pe alte planete?",
+   "n-au găsit-o încă",
+   [
+    "știm sigur că nu e deloc",
+    "știm sigur că e peste tot",
+    "nu ne interesează deloc"
+   ],
+   "Cercetătorii caută în continuare."
+  ],
+  [
+   "Ce ar fi semn bun pentru viață pe o altă planetă?",
+   "apă și căldură potrivită",
+   [
+    "doar nisip",
+    "doar gheață foarte groasă și întuneric",
+    "doar foc"
+   ],
+   "Condițiile vieții."
+  ],
+  [
+   "Ce viețuitoare se potrivește la toate cele trei locuri: deșert, gheață, apă?",
+   "niciuna",
+   [
+    "cactusul cu spini",
+    "ursul polar alb",
+    "peștele cu branhii"
+   ],
+   "Fiecare are locul ei."
+  ],
+  [
+   "Ce ar putea face un copil ca să ajute o plantă din clasă?",
+   "s-o ude",
+   [
+    "s-o pună în dulap, la întuneric",
+    "s-o lase fără apă",
+    "s-o acopere cu o cutie"
+   ],
+   "Și s-o pună lângă fereastră."
+  ],
+  [
+   "Ce s-ar întâmpla cu puii dacă găina nu ar face ouă?",
+   "n-ar mai apărea pui noi",
+   [
+    "ar apărea mai mulți pui",
+    "puii ar crește din semințe",
+    "nimic"
+   ],
+   "Ciclul s-ar opri."
+  ],
+  [
+   "De ce un fruct e important pentru o plantă?",
+   "are semințe",
+   [
+    "e frumos colorat",
+    "e dulce doar pentru noi",
+    "ține planta de cald iarna"
+   ],
+   "Din semințe cresc plante noi."
+  ],
+  [
+   "Ce înseamnă că viața „s-a obișnuit” cu locuri diferite?",
+   "fiecare are ce-i trebuie",
+   [
+    "toate trăiesc la fel, peste tot",
+    "toate trăiesc doar în apă",
+    "niciuna nu se schimbă deloc"
+   ],
+   "Fiecare viețuitoare are ce-i trebuie pentru locul ei."
+  ],
+  [
+   "Matei vrea să crească o fasole. Ce îi dai?",
+   "apă și lumină",
+   [
+    "doar întuneric și liniște",
+    "doar gheață și frig",
+    "doar nisip"
+   ],
+   "Și căldură potrivită."
+  ],
+  [
+   "Sara are 2 ghivece: unul la fereastră, unul în dulap. Pe amândouă le udă. Care crește mai bine?",
+   "cel de la fereastră",
+   [
+    "cel din dulap",
+    "la fel",
+    "niciunul"
+   ],
+   "Plantele au nevoie de lumină."
+  ],
+  [
+   "Ce viețuitoare are nevoie de cea mai puțină apă, dintre acestea?",
+   "cactusul",
+   [
+    "peștele",
+    "nufărul",
+    "broasca"
+   ],
+   "Cactusul trăiește în deșert."
+  ],
+  [
+   "Ce ar trebui să găsească cercetătorii pe Marte ca să creadă că acolo poate fi viață?",
+   "apă",
+   [
+    "nisip roșu",
+    "munți",
+    "pietre"
+   ],
+   "Unde e apă, poate fi viață."
+  ],
+  [
+   "Matei are 2 boabe udate și 3 uscate. Câte boabe are în total?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "2 + 3 = 5."
+  ],
+  [
+   "Din 6 ouă au ieșit 6 pui. Câți pui devin găini sau cocoși când cresc?",
+   "6",
+   [
+    "3",
+    "12",
+    "1"
+   ],
+   "Toți puii cresc."
+  ],
+  [
+   "Ce lucru nu e o condiție a vieții?",
+   "televizorul",
+   [
+    "apa",
+    "aerul",
+    "hrana"
+   ],
+   "Televizorul nu e necesar vieții."
+  ],
+  [
+   "De ce ursul polar și peștele trăiesc în locuri diferite?",
+   "fiecare are ce-i trebuie pentru locul lui",
+   [
+    "pentru că nu se plac",
+    "pentru că sunt la fel",
+    "din întâmplare"
+   ],
+   "Blană pentru gheață, branhii pentru apă."
+  ],
+  [
+   "Ce ar arăta un desen al ciclului plantei, în cerc?",
+   "sămânță, plantă, floare, fruct, apoi iar sămânță",
+   [
+    "ou, pui, găină",
+    "floare, ou, sămânță",
+    "plantă, pui, fruct"
+   ],
+   "Ciclul se reia."
+  ],
+  [
+   "Câte etape are ciclul plantei din lecție: sămânță, plantă, floare, fruct?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Patru etape, apoi se reia."
+  ]
+ ]
+}

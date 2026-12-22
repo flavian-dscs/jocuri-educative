@@ -58,7 +58,7 @@ Fiecare „text” are cel mult 220 de caractere.`;
 
 /** Șablonul de rezervă: din exercițiile lecției și idei generale pe materie. */
 function sablon(lessonId) {
-  const l = catalog().lectii.get(lessonId);
+  const l = catalog().lectie(lessonId);
   if (!l) return [];
   const t = l.titlu;
   const ex = exemple(lessonId, 4);
@@ -90,7 +90,7 @@ function genereaza(lessonId) {
     const deja = salvate(lessonId);
     if (deja && one("SELECT sursa FROM discutii WHERE lesson = ?", lessonId)?.sursa === 'ai') return deja;
     const cl = AI.client();
-    const l = catalog().lectii.get(lessonId);
+    const l = catalog().lectie(lessonId);
     if (!cl || !l) return null;
     const exe = exemple(lessonId, 6);
     const CLASE = ['', 'clasa I', 'clasa a II-a', 'clasa a III-a', 'clasa a IV-a'];

@@ -1,0 +1,1562 @@
+{
+ "id": "4-design-thinking-implementarea-in-comunitate",
+ "titlu": "Implementăm proiectul împreună cu comunitatea",
+ "clasa": 4,
+ "materie": "design-thinking",
+ "usor": [
+  [
+   "Cum se numește punerea planului în practică?",
+   "implementare",
+   [
+    "planificare, adică scrierea tabelului",
+    "brainstorming",
+    "reflecție"
+   ],
+   "Implementare = punem planul în practică."
+  ],
+  [
+   "Cu cine se face un proiect în comunitate?",
+   "împreună cu comunitatea",
+   [
+    "doar de copii, fără niciun adult care să ajute",
+    "doar de primar",
+    "de nimeni"
+   ],
+   "Schimbarea se face împreună cu comunitatea."
+  ],
+  [
+   "Ce aduc copiii într-un proiect?",
+   "ideea și energia",
+   [
+    "banii și mașinile cu care se cară coșurile",
+    "aprobarea",
+    "coșurile"
+   ],
+   "Copiii au ideea și energia, adulții ajută cu restul."
+  ],
+  [
+   "Cine poate fi partener într-un proiect al clasei?",
+   "colegii, părinții, profesorii și primăria",
+   [
+    "doar elevii din clasa noastră, nimeni altcineva",
+    "nimeni",
+    "doar un vecin"
+   ],
+   "Partenerii sunt membrii comunității."
+  ],
+  [
+   "Ce înseamnă „autorități” în lecție?",
+   "primăria",
+   [
+    "colegii din clasa a treia",
+    "părinții",
+    "bunicii"
+   ],
+   "Autoritățile sunt, de exemplu, primăria."
+  ],
+  [
+   "Cine aprobă locul pentru coșuri în școală?",
+   "directorul",
+   [
+    "primăria, prin poștă",
+    "un coleg",
+    "un vecin"
+   ],
+   "Directorul aprobă locul."
+  ],
+  [
+   "Cine poate oferi coșuri noi?",
+   "primăria",
+   [
+    "colegii din clasa întâi, din alocație",
+    "un magazin de jucării",
+    "nimeni"
+   ],
+   "Primăria poate oferi coșuri."
+  ],
+  [
+   "Ce face un părinte în proiectul clasei?",
+   "aduce vopsea și arată cum o folosim în siguranță",
+   [
+    "scrie cererea în locul copiilor, ca să fie gata",
+    "nu face nimic",
+    "aprobă locul"
+   ],
+   "Fiecare partener ajută cu ce poate."
+  ],
+  [
+   "Cine sunt cei mai importanți parteneri, după lecție?",
+   "colegii din celelalte clase",
+   [
+    "primarul și consilierii de la primărie",
+    "vecinii",
+    "turiștii"
+   ],
+   "Dacă ei înțeleg, curtea rămâne curată."
+  ],
+  [
+   "Câte părți are o cerere bună?",
+   "cinci",
+   [
+    "două, adică salutul și semnătura",
+    "zece",
+    "una"
+   ],
+   "Cererea are cinci părți."
+  ],
+  [
+   "Care este prima parte a unei cereri?",
+   "ne prezentăm",
+   [
+    "mulțumim pentru tot ajutorul primit",
+    "propunem soluția",
+    "spunem problema"
+   ],
+   "Întâi ne prezentăm."
+  ],
+  [
+   "Care este ultima parte a unei cereri?",
+   "mulțumim",
+   [
+    "ne prezentăm cu numele clasei",
+    "spunem problema",
+    "propunem soluția"
+   ],
+   "La final mulțumim."
+  ],
+  [
+   "Ce nu trebuie să lipsească dintr-o cerere politicoasă?",
+   "mulțumirea de la final",
+   [
+    "cuvintele urâte despre cei care aruncă gunoaie",
+    "desene pe toată foaia",
+    "o glumă"
+   ],
+   "Cererea se încheie cu mulțumiri."
+  ],
+  [
+   "Cum scriem când cerem ajutorul unui adult?",
+   "politicos",
+   [
+    "cu litere mari, ca și cum am striga",
+    "urât",
+    "în grabă"
+   ],
+   "Scriem politicos."
+  ],
+  [
+   "Cu ce cuvinte începe cererea din lecție?",
+   "Stimată conducere a școlii",
+   [
+    "Hei, voi de la conducere",
+    "Salut, director",
+    "Ascultați aici"
+   ],
+   "Cererea începe politicos."
+  ],
+  [
+   "Strângeți gunoaiele din colțul curții. Cum lucrați în siguranță?",
+   "cu mănuși și cu un adult lângă noi",
+   [
+    "cu mâinile goale, repede, ca să terminăm",
+    "singuri, după ore",
+    "în fugă"
+   ],
+   "Purtăm mănuși și lucrăm cu adulții."
+  ],
+  [
+   "Lucrăm la proiect doar când sunt adulți lângă noi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Ce purtăm când strângem gunoaie?",
+   "mănuși",
+   [
+    "ochelari de soare și pălărie de vară",
+    "cască de bicicletă",
+    "nimic"
+   ],
+   "Mănușile ne protejează mâinile."
+  ],
+  [
+   "Cum folosim vopseaua și uneltele?",
+   "doar cum ne arată adulții",
+   [
+    "cum vrem noi, fără să întrebăm pe nimeni",
+    "în joacă",
+    "pe colegi"
+   ],
+   "Folosim uneltele cum ne arată adulții."
+  ],
+  [
+   "Ploaia vă încurcă ziua în care trebuia să pictați. Ce faceți?",
+   "mutăm activitatea în altă zi",
+   [
+    "renunțăm la proiect pentru totdeauna",
+    "pictăm în ploaie",
+    "ne supărăm"
+   ],
+   "Mutăm activitatea."
+  ],
+  [
+   "Vopseaua nu ajunge. Ce faceți?",
+   "cerem ajutor",
+   [
+    "ne oprim și abandonăm tot proiectul",
+    "pictăm cu apă",
+    "furăm vopsea"
+   ],
+   "Când ne lipsește ceva, cerem ajutor."
+  ],
+  [
+   "Planul este un ghid, nu o regulă de fier.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Planul se poate adapta."
+  ],
+  [
+   "Dacă directorul spune „nu”, ne supărăm și renunțăm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întrebăm politicos de ce și adaptăm planul."
+  ],
+  [
+   "Dacă directorul spune „nu”, ce facem întâi?",
+   "întrebăm politicos de ce și ascultăm",
+   [
+    "plecăm supărați și trântim ușa biroului",
+    "renunțăm",
+    "ne plângem"
+   ],
+   "Poate ne propune alt loc sau altă soluție."
+  ],
+  [
+   "Câte coșuri a mai trimis primăria?",
+   "două",
+   [
+    "zece, câte unul pentru fiecare clasă",
+    "niciunul",
+    "o sută"
+   ],
+   "Primăria a trimis încă două coșuri."
+  ],
+  [
+   "Cum a arătat colțul curții după proiect?",
+   "de nerecunoscut, curat",
+   [
+    "la fel de murdar ca înainte de proiect",
+    "mai murdar",
+    "închis"
+   ],
+   "Colțul s-a schimbat de nerecunoscut."
+  ],
+  [
+   "Ce facem la final cu partenerii?",
+   "le mulțumim",
+   [
+    "îi uităm repede, până la proiectul următor",
+    "le cerem bani",
+    "plecăm"
+   ],
+   "Nu uităm să le mulțumim tuturor partenerilor."
+  ],
+  [
+   "Cum putem mulțumi partenerilor?",
+   "printr-o scrisoare, o felicitare sau o mică serbare",
+   [
+    "printr-o listă cu ce n-au făcut bine",
+    "prin tăcere",
+    "prin ceartă"
+   ],
+   "Le mulțumim în multe feluri."
+  ],
+  [
+   "Oamenii care se simt apreciați vor ajuta și data viitoare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mulțumirea îi face să ne ajute din nou."
+  ],
+  [
+   "Ce scrie copilul la activitatea practică?",
+   "o scrisoare de mulțumire",
+   [
+    "o cerere pentru o jucărie scumpă, ca premiu",
+    "o poveste",
+    "un test"
+   ],
+   "Scriem o scrisoare de mulțumire unui adult."
+  ],
+  [
+   "Cui îi scrie Cipi scrisoarea de mulțumire?",
+   "doamnei îngrijitoare",
+   [
+    "directorului de la primăria orașului",
+    "unui actor",
+    "unui pilot"
+   ],
+   "Doamna îngrijitoare i-a ajutat."
+  ],
+  [
+   "Cu ce i-a ajutat doamna îngrijitoare pe copii?",
+   "le-a găsit mănuși și le-a arătat unde duc sacii",
+   [
+    "le-a cumpărat vopsea și coșuri noi pentru curte",
+    "le-a scris cererea",
+    "nimic"
+   ],
+   "Cipi îi mulțumește pentru mănuși și saci."
+  ],
+  [
+   "Ce spunem în scrisoarea de mulțumire?",
+   "exact pentru ce mulțumim",
+   [
+    "doar „mersi”, fără nimic altceva",
+    "ce nu ne-a plăcut",
+    "o glumă"
+   ],
+   "Spunem exact pentru ce îi mulțumim."
+  ],
+  [
+   "Ce face patrula eco în implementare?",
+   "pornește supravegherea curții în pauze",
+   [
+    "pictează coșurile în culorile școlii",
+    "scrie cererea",
+    "nimic"
+   ],
+   "Copiii au pornit patrula eco."
+  ],
+  [
+   "Ce au făcut copiii cu afișele?",
+   "le-au lipit",
+   [
+    "le-au aruncat după ce le-au desenat",
+    "le-au dus acasă",
+    "le-au rupt"
+   ],
+   "Copiii au lipit afișele."
+  ],
+  [
+   "Ce au făcut copiii cu coșurile?",
+   "le-au pictat",
+   [
+    "le-au vândut la târgul școlii",
+    "le-au ascuns",
+    "le-au spart"
+   ],
+   "Copiii au pictat coșurile."
+  ],
+  [
+   "Ce înseamnă „partener”?",
+   "cineva care ne ajută în proiect",
+   [
+    "cineva care ne încurcă tot timpul",
+    "un adversar",
+    "un străin"
+   ],
+   "Partenerul lucrează împreună cu noi."
+  ],
+  [
+   "Ce cuvânt lipsește? Schimbarea se face împreună cu ___.",
+   "comunitatea",
+   [
+    "un singur copil, cel mai harnic",
+    "nimeni",
+    "robotul"
+   ],
+   "Schimbarea se face împreună cu comunitatea."
+  ],
+  [
+   "Ce trebuie să facem dacă apare un obstacol?",
+   "adaptăm planul",
+   [
+    "renunțăm și ne apucăm de altceva",
+    "ne certăm",
+    "ne ascundem"
+   ],
+   "Planul e un ghid, îl adaptăm."
+  ],
+  [
+   "Cine e profesorul din lecția despre implementare?",
+   "Bufi",
+   [
+    "Semi, semaforul cel prietenos",
+    "Cipi",
+    "primarul"
+   ],
+   "Lecția e predată de Bufi."
+  ],
+  [
+   "Ce credea Cipi la început despre copii?",
+   "că nu pot face nimic fiind doar copii",
+   [
+    "că pot face singuri tot proiectul, cu montaj",
+    "că sunt prea mari",
+    "că nu vor"
+   ],
+   "Bufi îi arată că nu trebuie să facă totul singuri."
+  ],
+  [
+   "Copiii pot cumpăra singuri coșuri și le pot monta.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Adulții ajută cu ce nu pot face copiii."
+  ],
+  [
+   "Ce pas al metodei e implementarea?",
+   "Acționează",
+   [
+    "Empatizează, pasul cu plimbarea",
+    "Imaginează",
+    "Comunică"
+   ],
+   "Implementarea face parte din Acționează."
+  ],
+  [
+   "Ce face directorul dacă e de acord cu cererea?",
+   "aprobă locul pentru coșuri",
+   [
+    "pictează el coșurile în curte",
+    "aduce vopsea",
+    "face patrula"
+   ],
+   "Directorul aprobă locul."
+  ],
+  [
+   "Care este a doua parte a cererii?",
+   "spunem problema",
+   [
+    "mulțumim",
+    "ne prezentăm",
+    "spunem cum ne poate ajuta"
+   ],
+   "Al doilea: spunem problema."
+  ],
+  [
+   "Care este a treia parte a cererii?",
+   "propunem soluția",
+   [
+    "ne prezentăm",
+    "mulțumim",
+    "spunem problema"
+   ],
+   "Al treilea: propunem soluția."
+  ],
+  [
+   "Care este a patra parte a cererii?",
+   "spunem cum ne poate ajuta",
+   [
+    "ne prezentăm cu clasa noastră",
+    "spunem problema",
+    "mulțumim"
+   ],
+   "Al patrulea: spunem cum ne poate ajuta."
+  ],
+  [
+   "Ce spune exemplul de cerere despre clasă?",
+   "suntem elevii clasei a patra",
+   [
+    "suntem părinții clasei a patra",
+    "suntem de la primărie",
+    "suntem vecinii"
+   ],
+   "Ne prezentăm: elevii clasei a patra."
+  ],
+  [
+   "Câte coșuri pictate cer copiii în exemplul de cerere?",
+   "două",
+   [
+    "douăzeci, câte unul pentru fiecare copil",
+    "unul",
+    "zece"
+   ],
+   "„Vă rugăm să ne permiteți să așezăm două coșuri pictate de noi.”"
+  ],
+  [
+   "Cine sunt profesorii pentru proiect?",
+   "parteneri",
+   [
+    "adversari care încurcă proiectul",
+    "străini",
+    "spectatori"
+   ],
+   "Profesorii pot fi parteneri."
+  ],
+  [
+   "Ce simbol are scrisoarea de mulțumire în lecție?",
+   "o inimă pe plic",
+   [
+    "un fulger",
+    "un lacăt",
+    "un ceas"
+   ],
+   "Mulțumim din suflet."
+  ],
+  [
+   "Ce poate fi o mică serbare la final?",
+   "un mod de a mulțumi partenerilor",
+   [
+    "o pedeapsă pentru cei care nu au ajutat",
+    "o ceartă",
+    "o lecție de matematică"
+   ],
+   "Serbarea e un mod de a mulțumi."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce nu trebuie copiii să facă totul singuri?",
+   "adulții îi ajută cu ce nu pot face ei",
+   [
+    "pentru că nu au voie să participe la proiecte",
+    "pentru că nu au idei",
+    "nu e adevărat"
+   ],
+   "Copiii au ideea, adulții ajută."
+  ],
+  [
+   "De ce colegii din alte clase sunt cei mai importanți parteneri?",
+   "dacă înțeleg, curtea rămâne curată după proiect",
+   [
+    "pentru că au bani să cumpere coșuri pentru toți",
+    "pentru că sunt mai mari",
+    "nu sunt importanți"
+   ],
+   "Ei folosesc curtea în fiecare zi."
+  ],
+  [
+   "Care este ordinea corectă a părților unei cereri?",
+   "ne prezentăm, problema, soluția, cum ne ajută, mulțumim",
+   [
+    "mulțumim, soluția, problema, ne prezentăm, cum ne ajută",
+    "problema, mulțumim, ne prezentăm",
+    "soluția, mulțumim"
+   ],
+   "Cele cinci părți, în ordine."
+  ],
+  [
+   "În cererea din lecție, ce parte este „În colțul curții se adună gunoaie”?",
+   "spunem problema",
+   [
+    "ne prezentăm",
+    "mulțumim",
+    "propunem soluția"
+   ],
+   "Fraza descrie problema."
+  ],
+  [
+   "În cererea din lecție, ce parte este „suntem elevii clasei a patra”?",
+   "ne prezentăm",
+   [
+    "spunem problema din curtea școlii",
+    "propunem soluția",
+    "mulțumim"
+   ],
+   "Așa ne prezentăm."
+  ],
+  [
+   "În cererea din lecție, ce parte este „Vă rugăm să ne permiteți să așezăm acolo două coșuri”?",
+   "propunem soluția și cerem ajutorul",
+   [
+    "ne prezentăm cu clasa",
+    "spunem problema",
+    "mulțumim"
+   ],
+   "Aici propunem soluția și cerem aprobarea."
+  ],
+  [
+   "Ce parte a cererii este „Vă mulțumim!”?",
+   "ultima",
+   [
+    "prima, cu care începe orice cerere",
+    "a doua",
+    "a treia"
+   ],
+   "Mulțumim la final."
+  ],
+  [
+   "Directorul spune: „Nu acolo, e loc de trecere.” Ce faceți?",
+   "ascultăm și căutăm alt loc",
+   [
+    "insistăm să fie exact acolo, oricum",
+    "ne supărăm",
+    "renunțăm la coșuri"
+   ],
+   "Adaptăm planul."
+  ],
+  [
+   "Ce înseamnă să adaptăm planul?",
+   "îl schimbăm ca să meargă mai departe",
+   [
+    "îl aruncăm și nu mai facem nimic",
+    "îl păstrăm exact la fel, orice s-ar întâmpla",
+    "îl ascundem"
+   ],
+   "Planul e un ghid."
+  ],
+  [
+   "De ce lucrăm doar cu adulți lângă noi?",
+   "ca să fim în siguranță",
+   [
+    "ca adulții să facă toată munca în locul nostru",
+    "ca să ne certe",
+    "nu e nevoie"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Care partener ar putea aduce pensule de acasă?",
+   "un părinte",
+   [
+    "primăria, cu o mașină mare de gunoi",
+    "un trecător",
+    "nimeni"
+   ],
+   "Părinții ajută cu ce au."
+  ],
+  [
+   "Ce rol are primăria în proiectul din lecție?",
+   "a trimis încă două coșuri",
+   [
+    "a pictat coșurile cu copiii",
+    "a scris cererea",
+    "a făcut patrula"
+   ],
+   "Primăria a oferit coșuri."
+  ],
+  [
+   "Ce rol are directorul în proiectul din lecție?",
+   "aprobă locul pentru coșuri",
+   [
+    "aduce vopsea și pensule de acasă",
+    "trimite coșuri de la primărie",
+    "face afișele"
+   ],
+   "Directorul aprobă locul."
+  ],
+  [
+   "Ce face un părinte pe lângă adusul vopselei?",
+   "ne arată cum o folosim în siguranță",
+   [
+    "pictează singur toate coșurile, rapid",
+    "ne ceartă",
+    "pleacă"
+   ],
+   "Părintele ne învață să folosim vopseaua în siguranță."
+  ],
+  [
+   "De ce e bine să le mulțumim partenerilor?",
+   "se simt apreciați și vor ajuta și data viitoare",
+   [
+    "ca să ne dea mai multe coșuri chiar mâine",
+    "nu e necesar",
+    "ca să plece"
+   ],
+   "Mulțumirea întărește colaborarea."
+  ],
+  [
+   "Ce face o felicitare desenată pentru doamna îngrijitoare?",
+   "îi arată că suntem recunoscători",
+   [
+    "îi spune ce a făcut greșit în proiect",
+    "o supără",
+    "nimic"
+   ],
+   "E un fel de a mulțumi."
+  ],
+  [
+   "Ce obstacol poate apărea în timpul proiectului?",
+   "ploaia în ziua de pictat",
+   [
+    "soarele care strălucește frumos în ziua cu flori",
+    "o idee bună",
+    "un partener nou"
+   ],
+   "Ploaia e un obstacol."
+  ],
+  [
+   "Ce soluție e potrivită pentru obstacolul „nu ajunge vopseaua”?",
+   "cerem ajutorul unui părinte",
+   [
+    "pictăm doar jumătate și lăsăm așa",
+    "renunțăm",
+    "luăm vopsea de la vecini fără să întrebăm"
+   ],
+   "Cerem ajutor."
+  ],
+  [
+   "Ce înseamnă „regulă de fier”?",
+   "o regulă care nu se schimbă niciodată",
+   [
+    "o regulă făcută din fier adevărat",
+    "o regulă ușoară",
+    "o regulă de joc"
+   ],
+   "Planul nu e așa: se poate schimba."
+  ],
+  [
+   "Ce înseamnă că implementarea se face „împreună cu comunitatea”?",
+   "copiii și adulții lucrează ca parteneri",
+   [
+    "adulții fac tot, copiii doar se uită",
+    "copiii fac tot singuri",
+    "nu lucrează nimeni"
+   ],
+   "Fiecare ajută cu ce poate."
+  ],
+  [
+   "Ce ar trebui să facă un copil care găsește un obiect ascuțit printre gunoaie?",
+   "să nu-l atingă și să cheme un adult",
+   [
+    "să-l ia cu mâna goală și să-l arunce repede",
+    "să-l păstreze",
+    "să-l arunce spre colegi"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Care dintre acestea este un mod de a mulțumi partenerilor?",
+   "o scrisoare",
+   [
+    "o listă de reclamații",
+    "un desen urât",
+    "o tăcere"
+   ],
+   "Scrisoarea, felicitarea și serbarea sunt moduri de a mulțumi."
+  ],
+  [
+   "De ce copiii spun în cerere „pentru că nu este niciun coș aproape”?",
+   "explică de ce apare problema",
+   [
+    "ca să-l acuze pe director că n-a pus coșuri",
+    "ca să lungească textul",
+    "fără motiv"
+   ],
+   "Cererea explică problema și cauza ei."
+  ],
+  [
+   "Ce s-a schimbat în colțul curții după proiect?",
+   "sunt coșuri pictate, afișe și e curat",
+   [
+    "sunt mai multe gunoaie decât înainte",
+    "s-a închis",
+    "nimic"
+   ],
+   "Colțul s-a schimbat de nerecunoscut."
+  ],
+  [
+   "Ce parte a cererii lipsește în: „Suntem clasa a IV-a. E murdar în curte. Vrem coșuri. Mulțumim!”?",
+   "cum ne poate ajuta adultul",
+   [
+    "ne prezentăm",
+    "spunem problema",
+    "mulțumim"
+   ],
+   "Lipsește partea în care spunem cum ne poate ajuta."
+  ],
+  [
+   "Ce poate face un coleg din clasa a treia ca partener?",
+   "să arunce gunoiul la coșurile noi",
+   [
+    "să picteze peste afișele clasei a patra",
+    "să ia coșurile acasă",
+    "nimic"
+   ],
+   "Colegii păstrează curtea curată."
+  ],
+  [
+   "Cum vorbim cu un adult care ne refuză?",
+   "politicos, întrebând de ce",
+   [
+    "țipând, ca să ne audă mai bine",
+    "supărați",
+    "nu mai vorbim"
+   ],
+   "Rămânem politicoși."
+  ],
+  [
+   "Ce face echipa când ploaia mută ziua de pictat?",
+   "stabilește altă zi în plan",
+   [
+    "pictează oricum, în ploaie, cu umbrela",
+    "renunță",
+    "se ceartă"
+   ],
+   "Mutăm activitatea."
+  ],
+  [
+   "Cine ne poate ajuta la proiect din familie?",
+   "părinții",
+   [
+    "colegii din altă școală, din alt oraș",
+    "primarul",
+    "nimeni"
+   ],
+   "Părinții sunt parteneri."
+  ],
+  [
+   "Ce înseamnă să implementăm proiectul?",
+   "să facem ce am planificat",
+   [
+    "să ne gândim la idei noi",
+    "să reflectăm",
+    "să votăm"
+   ],
+   "Implementare = punem planul în practică."
+  ],
+  [
+   "Care este rolul unui profesor ca partener?",
+   "ne îndrumă și ne supraveghează",
+   [
+    "face el tot proiectul",
+    "ne ceartă",
+    "nu are rol"
+   ],
+   "Profesorii ne ajută și ne țin în siguranță."
+  ],
+  [
+   "Ce ar putea face primăria pentru un proiect din parc?",
+   "să aprobe și să ofere materiale",
+   [
+    "să interzică parcul copiilor",
+    "să mute parcul",
+    "nimic"
+   ],
+   "Autoritățile pot sprijini proiectele."
+  ],
+  [
+   "Ce faci dacă un adult nu răspunde la cererea ta?",
+   "întrebi politicos, din nou, cu ajutorul doamnei",
+   [
+    "trimiți zece cereri supărate în aceeași zi",
+    "renunți",
+    "te superi"
+   ],
+   "Rămânem politicoși și răbdători."
+  ],
+  [
+   "Ce face o cerere să fie politicoasă?",
+   "formule politicoase și mulțumire",
+   [
+    "multe semne de exclamare și cuvinte mari",
+    "cuvinte urâte",
+    "lipsa salutului"
+   ],
+   "Folosim formule politicoase."
+  ],
+  [
+   "Ce face echipa în ziua mare a implementării?",
+   "lucrează după plan, cu adulții lângă ea",
+   [
+    "lucrează fiecare cum vrea, fără plan",
+    "stă și se uită",
+    "pleacă acasă"
+   ],
+   "Ziua mare: punem planul în practică."
+  ],
+  [
+   "Ce i-ar putea scrie Cipi doamnei îngrijitoare?",
+   "Vă mulțumim că ne-ați dat mănuși!",
+   [
+    "Ne-ați ajutat puțin, dar nu destul de repede.",
+    "Data viitoare să fiți mai rapidă.",
+    "Nimic."
+   ],
+   "Mulțumim exact pentru ajutorul primit."
+  ],
+  [
+   "De ce un proiect în comunitate are nevoie de adulți?",
+   "pentru lucruri pe care copiii nu le pot face",
+   [
+    "pentru că adulții au mereu idei mai bune",
+    "ca să fie mai lung",
+    "nu are nevoie"
+   ],
+   "Adulții ajută cu ce nu pot face copiii."
+  ],
+  [
+   "Ce înseamnă „comunitate” în acest proiect?",
+   "copiii, părinții, profesorii și autoritățile",
+   [
+    "doar copiii din clasa noastră, nimeni altul",
+    "doar primăria",
+    "doar directorul"
+   ],
+   "Comunitatea cuprinde toți acești oameni."
+  ],
+  [
+   "Ce face o cerere scrisă clar?",
+   "adultul înțelege repede ce dorim",
+   [
+    "adultul o citește de mai multe ori fără să înțeleagă",
+    "e mai lungă",
+    "nimic"
+   ],
+   "Cererea clară primește răspuns mai ușor."
+  ],
+  [
+   "Ce face patrula eco după ce proiectul s-a terminat?",
+   "ajută ca locul să rămână curat",
+   [
+    "strică afișele vechi, ca să facă altele noi",
+    "pleacă",
+    "doarme"
+   ],
+   "Patrula păstrează rezultatul."
+  ],
+  [
+   "Ce înseamnă că oamenii „se simt apreciați”?",
+   "simt că ajutorul lor a contat",
+   [
+    "simt că au fost certați pentru ajutor",
+    "se simt obosiți",
+    "se supără"
+   ],
+   "Mulțumirea arată aprecierea."
+  ],
+  [
+   "Ce pas urmează după cererea aprobată?",
+   "pictăm coșurile și le așezăm",
+   [
+    "scriem încă o cerere, la fel, pentru alt loc",
+    "renunțăm",
+    "ne certăm"
+   ],
+   "Trecem la activitățile din plan."
+  ],
+  [
+   "Ce înseamnă să ai „energie” în proiect?",
+   "să lucrezi cu poftă și implicare",
+   [
+    "să ai mulți bani pentru materiale",
+    "să fii obosit",
+    "să dormi"
+   ],
+   "Copiii aduc ideea și energia."
+  ],
+  [
+   "Cine pune mănușile la dispoziție, în lecție?",
+   "doamna îngrijitoare",
+   [
+    "primăria, prin poștă, cu o scrisoare",
+    "un trecător",
+    "un magazin"
+   ],
+   "Doamna îngrijitoare a găsit mănuși."
+  ],
+  [
+   "Cine le arată copiilor unde duc sacii cu gunoi?",
+   "doamna îngrijitoare",
+   [
+    "directorul, din biroul său",
+    "un coleg",
+    "nimeni"
+   ],
+   "Cipi îi mulțumește pentru asta."
+  ],
+  [
+   "Ce înseamnă că planul e un „ghid”?",
+   "ne arată drumul, dar îl putem schimba",
+   [
+    "trebuie urmat exact, fără nicio schimbare",
+    "e inutil",
+    "e un joc"
+   ],
+   "Planul e un ghid, nu o regulă de fier."
+  ],
+  [
+   "Ce faci dacă ai terminat sarcina ta în ziua implementării?",
+   "îi ajuți pe ceilalți",
+   [
+    "pleci acasă fără să spui nimic",
+    "te joci pe telefon",
+    "strici ce au făcut alții"
+   ],
+   "Ne ajutăm până terminăm totul."
+  ],
+  [
+   "Ce mulțumire e potrivită pentru toți partenerii deodată?",
+   "o mică serbare",
+   [
+    "câte un bilet de mulțumire doar pentru director",
+    "nimic",
+    "o ceartă"
+   ],
+   "Serbarea îi poate aduna pe toți."
+  ],
+  [
+   "Ce face echipa dacă un partener nu poate veni în ziua stabilită?",
+   "mută ziua sau caută alt ajutor",
+   [
+    "lucrează singură cu vopseaua, fără adult",
+    "renunță",
+    "se supără"
+   ],
+   "Adaptăm planul."
+  ],
+  [
+   "De ce copiii nu montează singuri coșurile pe stâlpi?",
+   "e o muncă pentru adulți",
+   [
+    "pentru că nu au voie să atingă coșurile",
+    "pentru că nu le plac",
+    "e foarte ușor"
+   ],
+   "Adulții fac ce nu pot face copiii."
+  ],
+  [
+   "Ce spun copiii în cerere despre cauza problemei?",
+   "nu este niciun coș aproape",
+   [
+    "toți copiii sunt neatenți și răi",
+    "directorul e de vină",
+    "nu spun nimic"
+   ],
+   "Cererea explică de ce apare problema."
+  ],
+  [
+   "Ce simte un partener care primește o felicitare desenată de copii?",
+   "bucurie",
+   [
+    "supărare că nu a primit un cadou mai scump",
+    "plictiseală",
+    "frică"
+   ],
+   "Felicitarea arată recunoștință."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce parte lipsește: „Stimată doamnă primar, suntem elevii clasei a IV-a. Parcul nu are coșuri. Vă rugăm să ne ajutați cu două coșuri. Vă mulțumim!”?",
+   "propunem soluția noastră",
+   [
+    "ne prezentăm",
+    "spunem problema",
+    "mulțumim"
+   ],
+   "Lipsește ce propunem noi să facem."
+  ],
+  [
+   "Ce greșeală are cererea: „Vrem coșuri! Dați-ne repede!”?",
+   "nu e politicoasă și nu are părțile cererii",
+   [
+    "e scrisă cu litere mari",
+    "nu are nicio greșeală",
+    "e prea lungă și are prea multe mulțumiri la sfârșitul ei, de trei ori"
+   ],
+   "Cererea bună e politicoasă și are cinci părți."
+  ],
+  [
+   "Directorul refuză locul de lângă poartă și propune locul de lângă bănci. Ce face clasa?",
+   "acceptă și adaptează planul",
+   [
+    "insistă pentru poartă și se supără",
+    "renunță la proiect",
+    "se plânge părinților"
+   ],
+   "Ascultăm și adaptăm."
+  ],
+  [
+   "De ce le-ar explica copiii colegilor din alte clase scopul coșurilor?",
+   "ca să le folosească și curtea să rămână curată",
+   [
+    "ca să le picteze și ei din nou, în alte culori",
+    "ca să știe cine e șeful",
+    "ca să le mute"
+   ],
+   "Colegii sunt cei mai importanți parteneri."
+  ],
+  [
+   "Ce s-ar putea întâmpla dacă copiii lucrează cu vopseaua fără un adult?",
+   "s-ar putea răni sau ar strica ceva",
+   [
+    "ar termina mai frumos și mai repede",
+    "nimic, e perfect sigur",
+    "ar primi premiu"
+   ],
+   "Folosim vopseaua doar cum arată adulții."
+  ],
+  [
+   "Care partener potrivit pentru „ne trebuie o scară ca să lipim afișele sus”?",
+   "un adult din școală",
+   [
+    "un coleg din clasa întâi",
+    "nimeni, urcăm pe scaune",
+    "un trecător"
+   ],
+   "Adulții ajută cu ce nu putem face noi."
+  ],
+  [
+   "Ce arată faptul că primăria a trimis încă două coșuri?",
+   "autoritățile pot sprijini proiectele copiilor",
+   [
+    "primăria vrea să ia proiectul de la copii",
+    "copiii au greșit",
+    "nimic"
+   ],
+   "Comunitatea a ajutat."
+  ],
+  [
+   "Ce ar face o clasă înțeleaptă când află că vopseaua nu ajunge?",
+   "cere ajutor din timp",
+   [
+    "așteaptă ziua de pictat și abia atunci spune",
+    "pictează jumătate",
+    "se ceartă"
+   ],
+   "Cerem ajutor când apare problema."
+  ],
+  [
+   "Ce face o scrisoare de mulțumire bună?",
+   "spune exact pentru ce mulțumim",
+   [
+    "spune doar „mulțumesc pentru tot”, fără detalii",
+    "cere un alt favor",
+    "e scrisă urât"
+   ],
+   "Spunem exact ce a făcut persoana."
+  ],
+  [
+   "Ce partener ar ajuta cel mai bine la mutarea coșurilor grele?",
+   "un adult",
+   [
+    "un coleg mic din clasa întâi",
+    "un copil singur",
+    "nimeni"
+   ],
+   "Obiectele grele le mută adulții."
+  ],
+  [
+   "Ce lecție învață Cipi despre ce pot face copiii?",
+   "nu trebuie să facă totul singuri, pot cere ajutor",
+   [
+    "copiii trebuie să facă totul fără adulți",
+    "copiii nu pot face nimic",
+    "copiii trebuie să facă totul singuri, chiar și montajul coșurilor"
+   ],
+   "Schimbarea se face împreună."
+  ],
+  [
+   "Ce face o clasă dacă primăria răspunde „Nu avem coșuri acum”?",
+   "caută altă soluție, de exemplu coșuri pictate de ei",
+   [
+    "renunță la tot și uită de gunoaie",
+    "se plânge",
+    "trimite o cerere supărată"
+   ],
+   "Adaptăm planul."
+  ],
+  [
+   "Care este diferența dintre planul de acțiune și implementare?",
+   "planul e ce vrem să facem, implementarea e când îl facem",
+   [
+    "implementarea e înaintea planului",
+    "sunt același lucru",
+    "planul nu e necesar"
+   ],
+   "Întâi planificăm, apoi implementăm."
+  ],
+  [
+   "De ce le arătăm partenerilor rezultatul final?",
+   "ca să vadă la ce au ajutat și să se bucure",
+   [
+    "ca să ne dea note",
+    "ca să ne laude doar pe noi",
+    "ca să le cerem încă bani și materiale pentru alt proiect"
+   ],
+   "Și ei se bucură de rezultat."
+  ],
+  [
+   "Copiii vor să picteze coșurile vineri, dar e anunțată furtună. Ce e înțelept?",
+   "mută pictatul în altă zi",
+   [
+    "pictează oricum, afară, pe furtună",
+    "renunță",
+    "pictează noaptea"
+   ],
+   "Planul se adaptează la obstacole."
+  ],
+  [
+   "Ce înseamnă că fiecare partener ajută „cu ce știe și cu ce poate”?",
+   "fiecare contribuie diferit",
+   [
+    "toți fac exact același lucru",
+    "doar unul ajută",
+    "nimeni nu ajută"
+   ],
+   "Părintele cu vopsea, directorul cu aprobarea, primăria cu coșuri."
+  ],
+  [
+   "Ce pereche partener–ajutor e corectă?",
+   "directorul – aprobă locul",
+   [
+    "primăria – arată cum folosim vopseaua",
+    "părintele – aprobă locul",
+    "colegii – trimit coșuri"
+   ],
+   "Directorul aprobă locul."
+  ],
+  [
+   "Ce pereche despre primărie e corectă?",
+   "primăria – oferă coșuri noi",
+   [
+    "directorul – aduce vopsea de acasă",
+    "colegii – aprobă locul",
+    "părintele – trimite coșuri"
+   ],
+   "Primăria poate oferi coșuri."
+  ],
+  [
+   "Ce pereche despre părinte e corectă?",
+   "părintele – aduce vopsea",
+   [
+    "primăria – aprobă locul în școală",
+    "colegii – scriu cererea",
+    "directorul – face patrula"
+   ],
+   "Părintele aduce vopsea."
+  ],
+  [
+   "Ce face o clasă după ce a terminat lucrul și a mulțumit partenerilor?",
+   "reflectează și prezintă proiectul",
+   [
+    "uită de proiect pentru totdeauna",
+    "începe să se certe",
+    "strică ce a făcut"
+   ],
+   "Urmează pașii Reflectează și Comunică."
+  ],
+  [
+   "De ce întrebăm „de ce?” când primim un refuz?",
+   "ca să înțelegem și să găsim altă cale",
+   [
+    "ca să-l facem pe adult să se simtă vinovat",
+    "ca să ne certăm",
+    "nu întrebăm"
+   ],
+   "Înțelegem motivul și adaptăm."
+  ],
+  [
+   "Ce face o echipă când apar două obstacole deodată?",
+   "le rezolvă pe rând, cu ajutorul adulților",
+   [
+    "renunță imediat, e prea greu",
+    "renunță imediat, pentru că e prea greu cu două obstacole",
+    "ignoră obstacolele"
+   ],
+   "Planul e un ghid."
+  ],
+  [
+   "Ce ar trebui să facă o clasă care vrea flori în parcul orașului?",
+   "să scrie o cerere politicoasă primăriei",
+   [
+    "să planteze singură noaptea, fără să întrebe",
+    "să rupă florile din alt parc",
+    "nimic"
+   ],
+   "Autoritățile aprobă lucrările din parc."
+  ],
+  [
+   "Ce parte a cererii ar fi „Am putea planta noi florile, dacă ne dați răsaduri”?",
+   "propunem soluția și spunem cum ne puteți ajuta",
+   [
+    "ne prezentăm",
+    "mulțumim",
+    "spunem problema"
+   ],
+   "Propunem și cerem ajutorul."
+  ],
+  [
+   "Care cerere începe corect?",
+   "Stimată doamnă directoare, suntem elevii clasei a IV-a.",
+   [
+    "Vrem coșuri imediat, altfel ne supărăm.",
+    "Bună, ce faci?",
+    "Ascultați, e urgent!"
+   ],
+   "Începem politicos și ne prezentăm."
+  ],
+  [
+   "Care cerere se termină corect?",
+   "Vă mulțumim pentru ajutor!",
+   [
+    "Și să fie gata mâine dimineață, fără scuze!",
+    "Gata!",
+    "Pa!"
+   ],
+   "La final mulțumim."
+  ],
+  [
+   "Ce greșeală face un copil care strânge gunoaie fără mănuși, „ca să termine repede”?",
+   "nu respectă regula de siguranță",
+   [
+    "lucrează prea încet și atent",
+    "nu face nicio greșeală",
+    "ascultă prea mult de adulți"
+   ],
+   "Purtăm mănuși la gunoaie."
+  ],
+  [
+   "Ce i-ai spune unui coleg care vrea să renunțe după refuzul directorului?",
+   "să întrebăm de ce și să adaptăm planul",
+   [
+    "că are dreptate și nu mai facem nimic",
+    "să ne supărăm pe director",
+    "să plecăm"
+   ],
+   "Un refuz nu e sfârșitul."
+  ],
+  [
+   "De ce afișele lipite de copii ajută și după terminarea proiectului?",
+   "le amintesc colegilor să arunce la coș",
+   [
+    "le arată colegilor cine a câștigat concursul de desen",
+    "nu ajută",
+    "sunt doar frumoase"
+   ],
+   "Afișele mențin regula."
+  ],
+  [
+   "Care partener ar ajuta la o plantare în curtea școlii?",
+   "un părinte grădinar",
+   [
+    "un șofer de autobuz care trece pe stradă",
+    "un turist",
+    "nimeni"
+   ],
+   "Fiecare ajută cu ce știe."
+  ],
+  [
+   "Ce greșeală face clasa care uită să mulțumească partenerilor?",
+   "ei s-ar putea să nu mai ajute data viitoare",
+   [
+    "nicio greșeală, proiectul s-a terminat",
+    "au mulțumit prea mult",
+    "nicio greșeală, pentru că proiectul s-a terminat deja"
+   ],
+   "Oamenii apreciați ajută din nou."
+  ],
+  [
+   "Ce ar putea spune un părinte când aduce vopseaua?",
+   "Vă arăt cum o folosim în siguranță.",
+   [
+    "Pictați cum vreți, nu contează deloc.",
+    "Nu vă ajut.",
+    "Plec."
+   ],
+   "Părintele ne învață siguranța."
+  ],
+  [
+   "Care obstacol se rezolvă prin „cerem ajutor”?",
+   "lipsesc materiale",
+   [
+    "e prea frumos afară și ne place să stăm la soare",
+    "avem prea multe idei",
+    "totul merge bine"
+   ],
+   "Materialele lipsă le cerem."
+  ],
+  [
+   "Care obstacol se rezolvă prin „mutăm activitatea”?",
+   "ploaia",
+   [
+    "prea multă vopsea, care a rămas nefolosită în cutii",
+    "un partener nou",
+    "o idee bună"
+   ],
+   "Pe ploaie mutăm ziua."
+  ],
+  [
+   "Ce partener ar ajuta clasa să ducă vestea proiectului în toată școala?",
+   "colegii din alte clase",
+   [
+    "primăria, prin anunțuri la radio",
+    "un magazin",
+    "nimeni"
+   ],
+   "Colegii duc mai departe mesajul."
+  ],
+  [
+   "Ce face o clasă care primește de la primărie mai multe coșuri decât a cerut?",
+   "le mulțumește și le așază unde trebuie",
+   [
+    "le returnează supărată, pentru că nu le-a cerut",
+    "le vinde",
+    "le ascunde"
+   ],
+   "Mulțumim pentru ajutor."
+  ],
+  [
+   "Ce arată exemplul cu „primăria a trimis încă două coșuri”?",
+   "o cerere politicoasă poate aduce ajutor",
+   [
+    "primăria trimite coșuri oricui, fără cerere",
+    "copiii au greșit cererea",
+    "nimic"
+   ],
+   "Cererea bună a adus rezultat."
+  ],
+  [
+   "Ce ar face o echipă care a uitat să ceară voie pentru un loc?",
+   "întreabă înainte să înceapă",
+   [
+    "începe oricum și cere voie după ce termină",
+    "nu mai întreabă",
+    "ascunde lucrarea"
+   ],
+   "Cerem voie înainte."
+  ],
+  [
+   "Ce înseamnă că partenerii „vor ajuta și data viitoare”?",
+   "colaborarea continuă la alte proiecte",
+   [
+    "partenerii nu vor mai ajuta niciodată",
+    "doar o dată ajută",
+    "nimic"
+   ],
+   "Mulțumirea păstrează prietenia."
+  ],
+  [
+   "Ce ar putea fi o „mică serbare” de mulțumire?",
+   "o întâlnire cu un cântec și felicitări",
+   [
+    "o petrecere scumpă la restaurant, cu tort mare",
+    "o lecție de teste",
+    "o ceartă"
+   ],
+   "O serbare simplă e suficientă."
+  ],
+  [
+   "Care e cea mai sigură împărțire a sarcinilor în ziua implementării?",
+   "copiii pictează, adulții montează",
+   [
+    "copiii montează coșurile pe stâlpi înalți",
+    "adulții stau, copiii fac tot",
+    "nimeni nu lucrează"
+   ],
+   "Adulții fac partea grea și periculoasă."
+  ],
+  [
+   "Ce greșeală e în fraza: „Proiectul e al nostru, nu avem nevoie de nimeni”?",
+   "proiectul în comunitate se face cu comunitatea",
+   [
+    "e corectă fraza",
+    "e prea scurtă",
+    "e prea politicoasă"
+   ],
+   "Schimbarea se face împreună."
+  ],
+  [
+   "Ce ar spune un copil care înțelege lecția, despre un refuz?",
+   "„Ascultăm, apoi găsim altă cale.”",
+   [
+    "„Gata, renunțăm la proiect.”",
+    "„Ne supărăm pe toți.”",
+    "„Nu mai vorbim cu nimeni.”"
+   ],
+   "Refuzul ne ajută să adaptăm planul."
+  ],
+  [
+   "Ce rol are doamna învățătoare în ziua implementării?",
+   "supraveghează și ajută copiii",
+   [
+    "pictează singură toate coșurile",
+    "stă în clasă",
+    "nu vine"
+   ],
+   "Profesorii sunt parteneri și ne țin în siguranță."
+  ],
+  [
+   "Ce trebuie să cuprindă o scrisoare de mulțumire?",
+   "formula politicoasă și ce anume a făcut persoana",
+   [
+    "doar numele copilului, fără alt text",
+    "o cerere nouă",
+    "o glumă"
+   ],
+   "Folosim formula politicoasă și spunem exact pentru ce."
+  ],
+  [
+   "Ce poate face un copil care vede că un coleg folosește greșit vopseaua?",
+   "anunță adultul",
+   [
+    "îl lasă și pleacă, nu e treaba lui",
+    "râde",
+    "ia vopseaua"
+   ],
+   "Adultul ne arată cum o folosim în siguranță."
+  ],
+  [
+   "Ce înveți din faptul că primăria a ajutat?",
+   "autoritățile ascultă cererile bine făcute",
+   [
+    "autoritățile nu ascultă niciodată copiii",
+    "e mai bine să nu cerem",
+    "nimic"
+   ],
+   "Cererea politicoasă poate primi ajutor."
+  ],
+  [
+   "Ce face o clasă dacă afișele se udă de ploaie?",
+   "le refac și le pun într-un loc ferit",
+   [
+    "le lasă așa, rupte, pe pereți",
+    "le lasă așa, rupte și ude, pe pereții școlii",
+    "se plâng"
+   ],
+   "Adaptăm și găsim soluții."
+  ],
+  [
+   "Ce ar face o clasă care vrea să continue grija pentru colț și după proiect?",
+   "păstrează patrula eco",
+   [
+    "strânge coșurile și le duce în clasă",
+    "uită de colț",
+    "renunță"
+   ],
+   "Patrula păstrează curățenia."
+  ],
+  [
+   "Ce face mai mult bine: o cerere politicoasă sau o reclamație supărată?",
+   "cererea politicoasă",
+   [
+    "reclamația supărată, pentru că se aude mai tare",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Politețea aduce ajutor."
+  ],
+  [
+   "Ce ar face o clasă înainte să scrie cererea primăriei?",
+   "se sfătuiește cu doamna învățătoare",
+   [
+    "trimite cererea fără să o citească nimeni",
+    "scrie cu greșeli",
+    "o scrie urât"
+   ],
+   "Adulții ne ajută să scriem cererea."
+  ],
+  [
+   "Ce înseamnă „implementare” pentru colțul de lectură?",
+   "aducem cărțile și aranjăm rafturile după plan",
+   [
+    "desenăm doar colțul",
+    "votăm altceva",
+    "ne gândim din nou la idei de colțuri, într-un brainstorming"
+   ],
+   "Implementare = facem ce am planificat."
+  ]
+ ]
+}

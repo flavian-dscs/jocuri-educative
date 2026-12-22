@@ -65,16 +65,17 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     await alt('POST', '/inscriere', { email: 'tata@ex.ro', password: 'parola123', acord: true });
     assert.equal((await alt('GET', `/copii/${ana.id}/drum`)).status, 404);
 
-    // drumul: matematică, română și „Știai că?”, prima lecție deschisă
+    // drumul după programa clasei a II-a: română, matematică, celelalte materii (fără educație fizică) și „Știai că?”
     let d = (await p('GET', `/copii/${ana.id}/drum`)).body;
-    assert.deepEqual(d.materii.map((m) => m.subject), ['matematica', 'romana', 'stiai']);
+    assert.deepEqual(d.materii.map((m) => m.subject), ['romana', 'matematica', 'engleza', 'dezvoltare', 'arte', 'muzica', 'stiai']);
+    assert.ok(d.materii.find((m) => m.subject === 'matematica').unitati.flatMap((u) => u.lectii).every((l) => l.programa && l.animata), 'fiecare lecție: din programă, cu lecția ei animată');
     // fără internet, telefonul păstrează limita: după Premium, contul gratuit are 10 minute pe zi
     assert.equal(d.limite.fara_premium, 600);
     assert.ok(d.limite.zi && 'premium_pana' in d.limite);
-    const mate = d.materii[0].unitati.flatMap((u) => u.lectii);
+    const mate = d.materii.find((m) => m.subject === 'matematica').unitati.flatMap((u) => u.lectii);
     assert.equal(mate[0].blocata, false);
     assert.equal(mate[1].blocata, true);
-    assert.equal(d.materii[0].aici, mate[0].id);
+    assert.equal(d.materii.find((m) => m.subject === 'matematica').aici, mate[0].id);
     assert.equal((await p('POST', `/copii/${ana.id}/lectie/${mate[1].id}/start`, {})).status, 403);
     assert.equal((await p('POST', `/copii/${ana.id}/lectie/${mate[0].id}/start`, {})).status, 200);
 
@@ -108,7 +109,7 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.equal(r.body.prima, false, 'bănuții doar prima dată');
     assert.equal(r.body.coins, 0);
     d = (await p('GET', `/copii/${ana.id}/drum`)).body;
-    let lm = d.materii[0].unitati.flatMap((u) => u.lectii);
+    let lm = d.materii.find((m) => m.subject === 'matematica').unitati.flatMap((u) => u.lectii);
     assert.equal(lm[0].parcursa, true);
     assert.equal(lm[1].blocata, false);
     assert.equal(lm[2].blocata, true);
@@ -153,7 +154,7 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.equal(F.ramas(ana.id), null, 'implicit la Premium: fără limită');
     r = await p('POST', `/copii/${ana.id}/deblocheaza`, { lesson: lm[5].id });
     assert.equal(r.status, 200);
-    lm = r.body.materii[0].unitati.flatMap((u) => u.lectii);
+    lm = r.body.materii.find((m) => m.subject === 'matematica').unitati.flatMap((u) => u.lectii);
     assert.equal(lm[5].blocata, false);
     assert.equal(lm[5].deParinte, true);
     assert.equal(lm[4].blocata, true);
@@ -162,10 +163,10 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     assert.equal((await p('POST', `/copii/${ana.id}/deblocheaza`, { lesson: lm[6].id })).status, 403, 'deblocarea cere PIN');
     await p('POST', '/pin/verifica', { pin: '1234' });
     r = await p('POST', `/copii/${ana.id}/deblocheaza`, { lesson: lm[5].id, deblocata: false });
-    assert.equal(r.body.materii[0].unitati.flatMap((u) => u.lectii)[5].blocata, true);
+    assert.equal(r.body.materii.find((m) => m.subject === 'matematica').unitati.flatMap((u) => u.lectii)[5].blocata, true);
 
     // „Sari aici”: prima unitate blocată
-    const m0 = r.body.materii[0];
+    const m0 = r.body.materii.find((m) => m.subject === 'matematica');
     const ui = m0.unitati.findIndex((u) => u.sari);
     assert.ok(ui > 0);
     const deSarit = m0.unitati[ui].sari.lectii;
@@ -178,10 +179,10 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     r = await p('POST', `/copii/${ana.id}/sari`, { materie: 'matematica', unitate: ui, answers: test8(7), sec: 60 });
     assert.equal(r.body.reusit, true);
     d = (await p('GET', `/copii/${ana.id}/drum`)).body;
-    const u = d.materii[0].unitati[ui];
+    const u = d.materii.find((m) => m.subject === 'matematica').unitati[ui];
     assert.equal(u.lectii[0].blocata, false);
-    assert.equal(d.materii[0].aici, u.lectii[0].id);
-    assert.ok(d.materii[0].unitati.flatMap((x) => x.lectii).filter((l) => deSarit.includes(l.id)).every((l) => l.sarita));
+    assert.equal(d.materii.find((m) => m.subject === 'matematica').aici, u.lectii[0].id);
+    assert.ok(d.materii.find((m) => m.subject === 'matematica').unitati.flatMap((x) => x.lectii).filter((l) => deSarit.includes(l.id)).every((l) => l.sarita));
 
     // legătura cu școala: copilul din aplicație se mută în contul de la școală
     const org = one("SELECT id FROM organizations WHERE email = 'secretariat@scoala-demo.ro'").id;
@@ -203,7 +204,7 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     eu = (await p('GET', '/eu')).body;
     assert.deepEqual(eu.copii.map((c) => c.id), [sc.id]);
     d = (await p('GET', `/copii/${sc.id}/drum`)).body;
-    assert.equal(d.materii[0].unitati.flatMap((x) => x.lectii)[0].parcursa, true);
+    assert.equal(d.materii.find((m) => m.subject === 'matematica').unitati.flatMap((x) => x.lectii)[0].parcursa, true);
     // al doilea părinte îl adaugă direct, cu linkul
     assert.equal((await alt('POST', '/copii/nou/leaga', { link: tok })).status, 201);
     assert.equal((await alt('POST', '/copii/nou/leaga', { link: tok })).status, 409);

@@ -64,11 +64,11 @@ test('promisiunea și raportul săptămânii', async () => {
     // copilul vede promisiunea pe drum
     let d = (await p('GET', `/copii/${ana.id}/drum`)).body;
     assert.equal(d.promisiune.tinta, 12);
-    const mate = d.materii[0].unitati.flatMap((u) => u.lectii);
+    const mate = d.materii.find((m) => m.subject === 'matematica').unitati.flatMap((u) => u.lectii);
     // ușa Acasă: lecțiile cu lecție animată o au pe drum, înaintea exercițiilor
     const cuFilm = () => d.materii.flatMap((m) => m.unitati.flatMap((u) => u.lectii)).filter((l) => l.animata);
     const filme = cuFilm().map((l) => [l.id, l.animata.id, l.animata.vazuta]);
-    for (const f of [['2-matematica-termen-necunoscut', 'cl2-termen-necunoscut', false], ['2-romana-antonime', 'romana-antonime', false]]) assert.deepEqual(filme.find((x) => x[0] === f[0]), f);
+    for (const f of [['2-matematica-termen-necunoscut', 'cl2-termen-necunoscut', false], ['2-romana-sens-opus', 'romana-antonime', false]]) assert.deepEqual(filme.find((x) => x[0] === f[0]), f);
     assert.ok(filme.every(([id, , vazuta]) => id.startsWith('2-') && vazuta === false), 'doar lecții de clasa a II-a, încă nevăzute');
 
     // o lecție reușită: 10 din 10 → 3 steluțe
@@ -103,7 +103,7 @@ test('promisiunea și raportul săptămânii', async () => {
     r = await p('POST', `/copii/${ana.id}/lectie-animata/engleza-food/gata`, { corecte: 5, total: 5 });
     assert.equal(r.body.promisiune_atinsa, true);
     d = (await p('GET', `/copii/${ana.id}/drum`)).body;
-    assert.equal(cuFilm().find((l) => l.id === '2-romana-antonime').animata.vazuta, true, 'lecția animată a fost văzută');
+    assert.equal(cuFilm().find((l) => l.id === '2-romana-sens-opus').animata.vazuta, true, 'lecția animată a fost văzută');
     assert.equal(r.body.promisiune.atinsa, true);
     assert.equal(r.body.promisiune.adunate, 12, 'progresul se oprește la țintă');
     const atinsa = one("SELECT * FROM notificari WHERE student_id = ? AND kind = 'promisiune'", ana.id);

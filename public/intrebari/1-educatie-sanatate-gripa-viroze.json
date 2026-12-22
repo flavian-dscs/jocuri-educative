@@ -1,0 +1,1629 @@
+{
+ "id": "1-educatie-sanatate-gripa-viroze",
+ "titlu": "Gripa și răceala: cum ne ferim de viroze",
+ "clasa": 1,
+ "materie": "educatie-sanatate",
+ "usor": [
+  [
+   "Ce produce răceala și gripa?",
+   "virusurile",
+   [
+    "bomboanele mâncate iarna",
+    "cărțile din bibliotecă",
+    "apa caldă de la duș"
+   ],
+   "Răceala și gripa sunt viroze.",
+   "🦠"
+  ],
+  [
+   "Cum se numesc răceala și gripa?",
+   "viroze",
+   [
+    "alergii de vară",
+    "fracturi de iarnă",
+    "carii"
+   ],
+   "Le produc virusurile."
+  ],
+  [
+   "Putem vedea virusurile cu ochii?",
+   "nu",
+   [
+    "da, sunt mari ca o furnică",
+    "da, dacă ne uităm atent",
+    "da, doar iarna"
+   ],
+   "Virusurile sunt foarte mici."
+  ],
+  [
+   "Când suntem răciți, ne curge...",
+   "nasul",
+   [
+    "sânge",
+    "apa din urechi",
+    "lacrimi de bucurie"
+   ],
+   "La răceală ne curge nasul și strănutăm.",
+   "🤧"
+  ],
+  [
+   "Care este, de obicei, mai puternică?",
+   "gripa",
+   [
+    "răceala",
+    "o zgârietură mică pe deget",
+    "un nas puțin înfundat"
+   ],
+   "Gripa vine cu febră mare și multă oboseală."
+  ],
+  [
+   "Gripa vine de obicei cu...",
+   "febră și oboseală",
+   [
+    "poftă mare de alergat",
+    "pistrui pe nas",
+    "dinți noi"
+   ],
+   "Gripa e mai puternică decât răceala.",
+   "🌡️"
+  ],
+  [
+   "Ce înseamnă febră?",
+   "temperatură mare a corpului",
+   [
+    "o poftă mare de mâncare",
+    "un fel de joc de iarnă",
+    "o răceală a picioarelor"
+   ],
+   "Termometrul arată febra.",
+   "🌡️"
+  ],
+  [
+   "Cu ce măsurăm febra?",
+   "cu termometrul",
+   [
+    "cu rigla",
+    "cu ceasul de mână",
+    "cu cântarul din baie"
+   ],
+   "Termometrul arată temperatura corpului.",
+   "🌡️"
+  ],
+  [
+   "Cum se răspândesc virusurile?",
+   "prin tuse și strănut",
+   [
+    "prin lumina soarelui",
+    "prin cititul cărților",
+    "prin cântatul la pian"
+   ],
+   "Picăturile cu virusuri zboară prin aer."
+  ],
+  [
+   "Când strănutăm, ne acoperim cu...",
+   "cotul sau un șervețel",
+   [
+    "palma, apoi dăm mâna",
+    "nimic, strănutăm spre toți",
+    "caietul colegului"
+   ],
+   "Așa picăturile nu ajung la alții.",
+   "🤧"
+  ],
+  [
+   "Șervețelul folosit îl...",
+   "arunc la coș",
+   [
+    "pun înapoi în buzunar",
+    "dau colegului de bancă",
+    "las pe bancă"
+   ],
+   "Apoi ne spălăm pe mâini.",
+   "🧻"
+  ],
+  [
+   "După ce aruncăm șervețelul, ne...",
+   "spălăm pe mâini",
+   [
+    "jucăm cu mingea",
+    "frecăm la ochi",
+    "punem degetele în gură"
+   ],
+   "Pe mâini pot rămâne virusuri.",
+   "🧼"
+  ],
+  [
+   "Camera o aerisim...",
+   "des",
+   [
+    "niciodată, iarna",
+    "o dată pe an",
+    "doar vara, în vacanță"
+   ],
+   "Aerul curat alungă virusurile.",
+   "🪟"
+  ],
+  [
+   "De ce aerisim clasa?",
+   "ca să intre aer curat",
+   [
+    "ca să intre praful de pe stradă",
+    "ca să plece colegii acasă",
+    "ca să zboare caietele"
+   ],
+   "Aerul curat ne ajută să ne ferim de viroze."
+  ],
+  [
+   "Virusurile intră în corp prin...",
+   "nas, gură sau ochi",
+   [
+    "păr și unghii",
+    "genunchi și coate",
+    "tălpile picioarelor"
+   ],
+   "De aceea nu ne atingem fața cu mâinile murdare."
+  ],
+  [
+   "Când ești bolnav, bei...",
+   "multe lichide",
+   [
+    "nimic",
+    "doar suc dulce cu bule",
+    "foarte puțin, o gură"
+   ],
+   "Lichidele ajută corpul să se vindece.",
+   "🍵"
+  ],
+  [
+   "Ai gripă. Ce faci?",
+   "stau acasă",
+   [
+    "merg la școală și dau mâna cu toți",
+    "mă joc afară în frig",
+    "merg la ziua unui prieten"
+   ],
+   "Așa te vindeci și nu-i îmbolnăvești pe alții.",
+   "🏠"
+  ],
+  [
+   "Medicamentele le iau...",
+   "doar de la un adult",
+   [
+    "singur, din dulap",
+    "de la colegii de clasă",
+    "oricând vreau eu"
+   ],
+   "Medicamentele le dă un adult, cum a spus medicul.",
+   "💊"
+  ],
+  [
+   "Ce ne ajută să ne apărăm de gripă?",
+   "vaccinul",
+   [
+    "o bomboană de mentă",
+    "o căciulă nouă",
+    "un suc"
+   ],
+   "Vaccinul ajută corpul să se apere.",
+   "💉"
+  ],
+  [
+   "Cine poate recomanda vaccinul împotriva gripei?",
+   "medicul",
+   [
+    "colegul",
+    "vânzătorul de la magazin",
+    "vecinul de bloc"
+   ],
+   "Medicul știe ce ne trebuie.",
+   "👩‍⚕️"
+  ],
+  [
+   "Iarna, mulți copii...",
+   "răcesc sau au gripă",
+   [
+    "se bronzează la soare",
+    "merg la mare",
+    "culeg cireșe"
+   ],
+   "Iarna virozele sunt mai dese.",
+   "❄️"
+  ],
+  [
+   "Când tușim, ne acoperim gura cu palma și apoi dăm mâna.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tușim în cot sau în șervețel."
+  ],
+  [
+   "Când suntem răciți, strănutăm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Strănutul e un semn de răceală.",
+   "🤧"
+  ],
+  [
+   "Ce ne doare puțin când suntem răciți?",
+   "gâtul",
+   [
+    "unghiile",
+    "părul",
+    "dinții de lapte"
+   ],
+   "La răceală ne doare puțin gâtul."
+  ],
+  [
+   "Ce faci când strănuți?",
+   "strănut în cot",
+   [
+    "strănut în palmă și dau mâna",
+    "strănut spre colegul de bancă",
+    "strănut în farfurie"
+   ],
+   "Strănutul în cot îi apără pe ceilalți.",
+   "💪"
+  ],
+  [
+   "Unde cad picăturile cu virusuri?",
+   "pe mâini, pe mese, pe clanțe",
+   [
+    "doar în cer, printre nori",
+    "doar în apa mării",
+    "nicăieri, dispar imediat"
+   ],
+   "Picăturile cad pe obiectele din jur."
+  ],
+  [
+   "Ce faci înainte să mănânci, iarna?",
+   "mă spăl pe mâini",
+   [
+    "mă frec la ochi",
+    "mă joc cu zăpada și mănânc",
+    "suflu în palme și gata"
+   ],
+   "Mâinile curate ne apără de virusuri.",
+   "🧼"
+  ],
+  [
+   "Ne atingem ochii cu mâinile nespălate.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Virusurile intră prin ochi, nas și gură."
+  ],
+  [
+   "Ce mâncăm ca să fim sănătoși iarna?",
+   "fructe și legume",
+   [
+    "doar bomboane și ciocolată",
+    "doar chipsuri",
+    "nimic, iarna nu mâncăm"
+   ],
+   "Fructele și legumele ne întăresc.",
+   "🍊"
+  ],
+  [
+   "Cât dormim ca să fim sănătoși?",
+   "destul",
+   [
+    "cât mai puțin, o oră",
+    "deloc, stăm treji",
+    "doar la prânz"
+   ],
+   "Somnul ne ajută să ne apărăm de viroze.",
+   "😴"
+  ],
+  [
+   "Iarna ne îmbrăcăm...",
+   "potrivit vremii",
+   [
+    "în tricou și sandale",
+    "în costum de baie",
+    "cu hainele ude"
+   ],
+   "Hainele potrivite ne feresc de frig.",
+   "🧣"
+  ],
+  [
+   "Ce faci dacă ai febră?",
+   "spun unui adult",
+   [
+    "ascund asta",
+    "merg la joacă afară",
+    "iau singur medicamente"
+   ],
+   "Un adult te îngrijește."
+  ],
+  [
+   "De ce stăm acasă când avem gripă?",
+   "ca să ne vindecăm",
+   [
+    "ca să ne jucăm pe tabletă toată ziua",
+    "ca să nu facem temele",
+    "ca să mâncăm dulciuri"
+   ],
+   "Și ca să nu-i îmbolnăvim pe colegi."
+  ],
+  [
+   "Ce ne trebuie când suntem bolnavi?",
+   "odihnă",
+   [
+    "alergat mult în frig",
+    "dulciuri multe",
+    "nesomn"
+   ],
+   "Odihna ajută corpul să se vindece.",
+   "🛌"
+  ],
+  [
+   "Ce bem când suntem răciți?",
+   "ceai cald",
+   [
+    "suc rece cu gheață",
+    "nimic, deloc",
+    "sirop dulce cu bule"
+   ],
+   "Lichidele calde ne fac bine.",
+   "🍵"
+  ],
+  [
+   "Gripa vine dintr-odată.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Gripa vine brusc, cu febră mare."
+  ],
+  [
+   "Ce avem la gripă, pe lângă febră?",
+   "dureri de cap și de corp",
+   [
+    "poftă mare de joacă",
+    "dinți noi",
+    "păr mai lung"
+   ],
+   "Gripa ne face să ne simțim foarte obosiți."
+  ],
+  [
+   "Virusurile zboară prin aer în picături mici.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Picăturile ies când tușim sau strănutăm."
+  ],
+  [
+   "Cine ne îmbolnăvește de gripă?",
+   "un virus",
+   [
+    "un mic țânțar de vară",
+    "soarele",
+    "o bomboană stricată"
+   ],
+   "Gripa e produsă de un virus."
+  ],
+  [
+   "Ce faci după ce ai tușit în palmă?",
+   "mă spăl pe mâini",
+   [
+    "dau mâna cu toată lumea",
+    "ating clanța",
+    "mănânc un măr"
+   ],
+   "Pe palmă au ajuns virusurile."
+  ],
+  [
+   "De ce ne spălăm des pe mâini iarna?",
+   "ca să îndepărtăm virusurile",
+   [
+    "ca să ne încălzim mâinile",
+    "ca să consumăm săpunul",
+    "ca să ne crească unghiile"
+   ],
+   "Mâinile spălate ne apără."
+  ],
+  [
+   "Ce faci cu fața, când ai mâinile murdare?",
+   "nu o ating",
+   [
+    "o frec la ochi",
+    "îmi bag degetele în nas",
+    "îmi ating gura"
+   ],
+   "Virusurile intră prin nas, gură și ochi."
+  ],
+  [
+   "Hapciu! Unde strănuți?",
+   "în cot",
+   [
+    "în palmă",
+    "spre colegi",
+    "în aer, în sus"
+   ],
+   "Strănutul în cot e regula.",
+   "🤧"
+  ],
+  [
+   "Ce faci dacă îți curge nasul?",
+   "folosesc un șervețel",
+   [
+    "mă șterg pe mânecă",
+    "mă șterg cu mâna și dau mâna",
+    "nu fac nimic"
+   ],
+   "Apoi arunci șervețelul la coș.",
+   "🧻"
+  ],
+  [
+   "Gripa este o boală mai ușoară decât răceala.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Gripa e mai puternică."
+  ],
+  [
+   "Ce faci la activitate cu un adult?",
+   "exersez strănutul în cot",
+   [
+    "învăț să strănut în palmă",
+    "mă joc cu mingea",
+    "mă uit la televizor"
+   ],
+   "Exersezi și spălatul pe mâini."
+  ],
+  [
+   "Ce ne ajută să nu răcim iarna?",
+   "haine calde",
+   [
+    "tricoul subțire",
+    "sandalele",
+    "părul ud afară"
+   ],
+   "Ne îmbrăcăm potrivit vremii.",
+   "🧥"
+  ],
+  [
+   "Dacă un coleg tușește mult, ce e bine?",
+   "să tușească în cot",
+   [
+    "să tușească spre noi",
+    "să ne dea mâna",
+    "să bea din sticla noastră"
+   ],
+   "Tusea în cot ne apără pe toți."
+  ],
+  [
+   "Ce face vaccinul?",
+   "ajută corpul să se apere de gripă",
+   [
+    "ne face mai înalți",
+    "ne face să vedem mai bine",
+    "ne vindecă dinții"
+   ],
+   "Vaccinul e recomandat de medic."
+  ],
+  [
+   "Ce înseamnă „mă feresc de viroze”?",
+   "am grijă să nu mă îmbolnăvesc",
+   [
+    "caut viroze să le prind",
+    "mă joc cu cei bolnavi",
+    "nu mă spăl"
+   ],
+   "Ne ferim prin igienă și obiceiuri sănătoase."
+  ],
+  [
+   "Ce fruct e bun iarna?",
+   "portocala",
+   [
+    "bomboana cu gust de portocală",
+    "chipsurile cu sare",
+    "guma cu zahăr"
+   ],
+   "Fructele ne ajută să fim sănătoși.",
+   "🍊"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce diferență e între gripă și răceală?",
+   "gripa e mai puternică, cu febră mare",
+   [
+    "răceala e mai puternică decât gripa, cu febră mare",
+    "sunt exact la fel, fără nicio diferență",
+    "gripa nu are niciun semn"
+   ],
+   "Gripa vine brusc, cu febră și oboseală."
+  ],
+  [
+   "Ai nasul înfundat, strănuți și te doare puțin gâtul. Ce ai, probabil?",
+   "răceală",
+   [
+    "gripă foarte puternică",
+    "durere de dinți",
+    "o fractură la mână"
+   ],
+   "Acestea sunt semne de răceală."
+  ],
+  [
+   "Ai febră mare dintr-odată, dureri de cap și de corp. Ce ai, probabil?",
+   "gripă",
+   [
+    "o răceală ușoară",
+    "o carie",
+    "o zgârietură"
+   ],
+   "Gripa vine dintr-odată, cu febră mare."
+  ],
+  [
+   "Cum ajung virusurile de la un om bolnav la tine?",
+   "prin picături de tuse și strănut",
+   [
+    "prin lumina lămpii din clasă",
+    "prin pozele din cartea de citire",
+    "prin muzica de la radio"
+   ],
+   "Picăturile zboară prin aer sau cad pe obiecte."
+  ],
+  [
+   "Ce faci dacă ai atins clanța și apoi vrei să-ți freci ochii?",
+   "mă spăl întâi pe mâini",
+   [
+    "îmi frec ochii imediat",
+    "îmi bag degetele în gură",
+    "mă șterg pe nas"
+   ],
+   "Virusurile intră prin ochi."
+  ],
+  [
+   "De ce strănutăm în cot și nu în palmă?",
+   "cu palma atingem apoi alte lucruri",
+   [
+    "cotul e mai cald decât palma, iarna",
+    "palma e prea mică pentru strănut",
+    "nu e nicio diferență"
+   ],
+   "Așa virusurile nu ajung pe mâini."
+  ],
+  [
+   "Ce faci după ce strănuți în șervețel?",
+   "îl arunc și mă spăl pe mâini",
+   [
+    "îl păstrez în buzunar pentru mâine",
+    "îl dau colegului să-l folosească",
+    "îl las pe masă"
+   ],
+   "Șervețelul folosit are virusuri."
+  ],
+  [
+   "De ce bem multe lichide când suntem bolnavi?",
+   "ajută corpul să se vindece",
+   [
+    "ca să nu mai mâncăm nimic toată ziua",
+    "ca să ne fie frig",
+    "ca să stăm treji noaptea"
+   ],
+   "Corpul bolnav are nevoie de apă."
+  ],
+  [
+   "De ce nu mergem la școală cu gripă?",
+   "ca să ne vindecăm și să nu-i îmbolnăvim pe alții",
+   [
+    "ca să nu mai învățăm nimic",
+    "pentru că școala e închisă iarna, mereu",
+    "ca să ne jucăm afară"
+   ],
+   "Acasă ne odihnim."
+  ],
+  [
+   "Ce greșește Andrei: merge la școală cu febră mare?",
+   "trebuia să stea acasă și să se odihnească",
+   [
+    "trebuia să alerge mai mult în pauză",
+    "trebuia să mănânce o înghețată mare",
+    "nu greșește nimic"
+   ],
+   "Cu gripă stăm acasă."
+  ],
+  [
+   "Ce greșește Ioana: tușește în palmă și apoi dă mâna?",
+   "duce virusurile pe mâna altora",
+   [
+    "tușește prea încet, nu se aude",
+    "trebuia să tușească mai tare",
+    "nu greșește nimic"
+   ],
+   "Tușim în cot."
+  ],
+  [
+   "Ce greșește Matei: ia singur pastile din dulap?",
+   "medicamentele le dă doar un adult",
+   [
+    "trebuia să ia mai multe pastile odată",
+    "trebuia să le dea și colegilor",
+    "nu greșește nimic"
+   ],
+   "Medicamentele se iau cum a spus medicul."
+  ],
+  [
+   "Ce obiceiuri ne întăresc corpul iarna?",
+   "fructe, legume, apă și somn destul",
+   [
+    "bomboane, suc și nesomn",
+    "stat în casă cu geamurile închise",
+    "haine subțiri afară"
+   ],
+   "Un corp întărit se apără de viroze."
+  ],
+  [
+   "Care e cea mai bună alegere pentru o gustare iarna?",
+   "un măr și un pahar cu apă",
+   [
+    "o pungă de chipsuri și suc",
+    "un pumn de bomboane",
+    "o înghețată cu sirop"
+   ],
+   "Fructele ne întăresc."
+  ],
+  [
+   "Cu cine vorbesc părinții despre vaccinul împotriva gripei?",
+   "medicul",
+   [
+    "colegul de bancă, că a citit",
+    "bunica vecinului",
+    "oricine vrea"
+   ],
+   "Medicul știe când e potrivit."
+  ],
+  [
+   "Ce face vaccinul împotriva gripei?",
+   "ajută corpul să se apere",
+   [
+    "ne face să creștem mai înalți",
+    "ne face să vedem mai bine",
+    "ne curăță dinții"
+   ],
+   "Vaccinul ne protejează de gripă."
+  ],
+  [
+   "Ce faci dacă mama îți spune că ai febră?",
+   "stau în pat și mă odihnesc",
+   [
+    "merg la antrenament de fotbal",
+    "ies la săniuș",
+    "mă culc foarte târziu"
+   ],
+   "Odihna ajută la vindecare."
+  ],
+  [
+   "Ce faci dacă un coleg strănută fără să se acopere?",
+   "îi amintesc frumos de cot",
+   [
+    "râd de el în fața tuturor",
+    "strănut și eu spre el, ca să vadă cum e",
+    "nu-l mai bag în seamă"
+   ],
+   "Îl ajuți să învețe regula."
+  ],
+  [
+   "Unde sunt mai multe virusuri: într-o clasă aerisită sau neaerisită?",
+   "în clasa neaerisită",
+   [
+    "în clasa aerisită",
+    "la fel în amândouă",
+    "nicăieri"
+   ],
+   "Aerul curat alungă virusurile."
+  ],
+  [
+   "Ce faci în pauză iarna, ca să ajuți clasa?",
+   "deschid geamul, cu voie, ca să aerisim",
+   [
+    "închid toate geamurile și ușa",
+    "mă ascund sub bancă",
+    "stau lângă cei care tușesc"
+   ],
+   "Aerisim clasa în pauze."
+  ],
+  [
+   "Ce înseamnă că gripa „vine dintr-odată”?",
+   "începe brusc, de la o oră la alta",
+   [
+    "vine încet, încet, în câteva luni",
+    "nu vine niciodată la copii",
+    "vine doar vara, la mare"
+   ],
+   "Gripa începe brusc."
+  ],
+  [
+   "Care e ordinea bună după ce îți sufli nasul?",
+   "arunc șervețelul, apoi mă spăl pe mâini",
+   [
+    "mă spăl pe mâini, apoi păstrez șervețelul",
+    "dau mâna, apoi arunc",
+    "nu fac nimic"
+   ],
+   "Așa nu împrăștii virusurile."
+  ],
+  [
+   "De ce nu ne atingem nasul, gura și ochii cu mâinile nespălate?",
+   "pe acolo intră virusurile",
+   [
+    "ca să nu ne murdărim fața",
+    "ca să nu ne doară",
+    "ca să nu ne crească nasul"
+   ],
+   "Virusurile intră prin nas, gură și ochi."
+  ],
+  [
+   "Ce faci când ești răcit și vrei să-ți vezi prietenul?",
+   "aștept să mă fac bine",
+   [
+    "merg și îl îmbrățișez",
+    "bem din același pahar",
+    "ne jucăm cap în cap"
+   ],
+   "Așa nu-l îmbolnăvești."
+  ],
+  [
+   "Ce lucruri împărțim mai bine NU când suntem răciți?",
+   "paharul și tacâmurile",
+   [
+    "cărțile de povești din bibliotecă",
+    "zâmbetele și glumele",
+    "desenele colorate"
+   ],
+   "Virusurile trec prin paharul folosit."
+  ],
+  [
+   "Ce simți, de obicei, la gripă?",
+   "oboseală mare",
+   [
+    "poftă de alergat",
+    "energie multă",
+    "mâncărime la tălpi"
+   ],
+   "Gripa te face foarte obosit."
+  ],
+  [
+   "Ce poți face ca să dormi destul iarna?",
+   "mă culc devreme",
+   [
+    "stau la tabletă până noaptea",
+    "beau suc seara",
+    "mă joc până târziu"
+   ],
+   "Somnul te ajută să te aperi de viroze."
+  ],
+  [
+   "Care regulă ne ferește de viroze?",
+   "ne spălăm des pe mâini",
+   [
+    "ne roadem unghiile când ne plictisim",
+    "nu aerisim niciodată clasa",
+    "strănutăm în palmă"
+   ],
+   "Mâinile curate ne apără."
+  ],
+  [
+   "Ce faci dacă ți-e frig afară iarna?",
+   "îmi pun căciula și fularul",
+   [
+    "îmi dau jos geaca, să mă călesc",
+    "mă plimb cu părul ud",
+    "stau în tricou"
+   ],
+   "Hainele potrivite vremii ne feresc de răceală."
+  ],
+  [
+   "Cum ar trebui să arate șervețelul folosit?",
+   "aruncat la coș",
+   [
+    "pus în buzunar",
+    "dat la colegi",
+    "pus pe pervaz"
+   ],
+   "Șervețelul folosit are virusuri."
+  ],
+  [
+   "Ce lucruri fac bine unui copil bolnav?",
+   "odihnă, lichide, mâncare ușoară",
+   [
+    "alergat afară, frig și dulciuri",
+    "tabletă până noaptea târziu",
+    "joacă afară în zăpadă"
+   ],
+   "Corpul se vindecă odihnindu-se."
+  ],
+  [
+   "Pe ce obiecte din clasă pot ajunge virusurile?",
+   "pe clanță și pe bănci",
+   [
+    "doar pe tavan",
+    "doar pe lumina soarelui",
+    "nicăieri"
+   ],
+   "Picăturile cad pe obiecte."
+  ],
+  [
+   "Ce faci dacă te doare gâtul și strănuți la școală?",
+   "spun învățătoarei",
+   [
+    "nu spun nimic nimănui",
+    "mă joc cap în cap cu colegii",
+    "dau tuturor din sticla mea"
+   ],
+   "Un adult te poate ajuta."
+  ],
+  [
+   "De ce e mai bine să ne jucăm afară decât într-o cameră închisă, cu mulți copii?",
+   "afară aerul e curat",
+   [
+    "afară sunt mai multe virusuri",
+    "în cameră aerul e mai curat",
+    "nu e nicio diferență"
+   ],
+   "Aerul curat ne ajută."
+  ],
+  [
+   "Tușești. Ce alegi: palma, cotul sau colegul?",
+   "cotul",
+   [
+    "palma",
+    "colegul",
+    "caietul"
+   ],
+   "Tusea în cot e cea mai bună."
+  ],
+  [
+   "Care e motivul pentru care spălăm mâinile după ce tușim în șervețel?",
+   "pe mâini pot rămâne virusuri",
+   [
+    "ca să ne încălzim mâinile iarna",
+    "ca să miroasă frumos a săpun",
+    "nu e nevoie"
+   ],
+   "Spălatul îndepărtează virusurile."
+  ],
+  [
+   "Ce faci dacă febra nu trece?",
+   "părinții merg cu mine la medic",
+   [
+    "aștept singur în cameră, fără să spun",
+    "merg la școală ca de obicei",
+    "iau medicamentele colegului"
+   ],
+   "Medicul știe cum să te ajute."
+  ],
+  [
+   "Ce pui pe listă: „Mă feresc de viroze”?",
+   "mâini spălate, cot, aer curat",
+   [
+    "palme, suc, frig",
+    "pahare împărțite, geamuri închise",
+    "unghii roase, nesomn"
+   ],
+   "Acestea ne feresc de viroze."
+  ],
+  [
+   "Ce faci la o petrecere dacă ești răcit?",
+   "nu merg și mă odihnesc acasă",
+   [
+    "merg și dau mâna cu toți",
+    "beau din paharele altora",
+    "cânt cu toții cap în cap"
+   ],
+   "Așa nu-i îmbolnăvești pe ceilalți."
+  ],
+  [
+   "Ce se întâmplă cu virusurile când aerisim camera?",
+   "ies afară cu aerul vechi",
+   [
+    "se înmulțesc și se fac mai multe",
+    "se fac mai mari și mai puternici",
+    "rămân toate înăuntru"
+   ],
+   "Aerul curat înlocuiește aerul vechi."
+  ],
+  [
+   "De ce mâncăm fructe și legume?",
+   "ne ajută să fim puternici și sănătoși",
+   [
+    "ne fac să răcim mai repede",
+    "ne fac obosiți și somnoroși",
+    "nu ne ajută deloc"
+   ],
+   "Ele ne întăresc corpul."
+  ],
+  [
+   "Cine dă medicamentele copilului bolnav?",
+   "un adult",
+   [
+    "copilul, singur",
+    "fratele mai mic",
+    "colegul de bancă"
+   ],
+   "Adultul dă medicamentele cum a spus medicul."
+  ],
+  [
+   "Virusurile se pot afla pe clanța ușii.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Picăturile cad și pe obiecte."
+  ],
+  [
+   "Vaccinul împotriva gripei ne ajută să ne apărăm de gripă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Medicul poate recomanda vaccinul."
+  ],
+  [
+   "Dacă sunt răcit, pot bea din paharul colegului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fiecare bea din paharul lui."
+  ],
+  [
+   "Ce faci dacă ai uitat șervețelele și trebuie să strănuți?",
+   "strănut în cot",
+   [
+    "strănut în palmă",
+    "strănut spre colegi",
+    "strănut pe caiet"
+   ],
+   "Cotul e soluția bună."
+  ],
+  [
+   "Ce e mai bine pentru un copil răcit: ceai cald sau suc cu gheață?",
+   "ceai cald",
+   [
+    "suc cu gheață",
+    "înghețată",
+    "nimic"
+   ],
+   "Lichidele calde îi fac bine.",
+   "🍵"
+  ],
+  [
+   "Ce ai, de obicei, la răceală?",
+   "nas care curge",
+   [
+    "febră foarte mare, dintr-odată",
+    "dureri mari în tot corpul",
+    "un dinte nou care crește"
+   ],
+   "Răceala e mai ușoară decât gripa.",
+   "🤧"
+  ],
+  [
+   "Ce iei în ghiozdan iarna, pentru nas?",
+   "șervețele",
+   [
+    "bomboane de mentă pentru colegi",
+    "o sticlă cu suc dulce",
+    "o tabletă cu jocuri"
+   ],
+   "Șervețelele te ajută când strănuți.",
+   "🧻"
+  ],
+  [
+   "Ce faci dacă îți curge nasul la ore?",
+   "îmi suflu nasul",
+   [
+    "trag nasul până la pauză, tare",
+    "mă șterg pe mânecă și pe bancă",
+    "mă șterg cu palma și ating caietul colegului"
+   ],
+   "Folosești un șervețel, apoi îl arunci."
+  ],
+  [
+   "Cine produce gripa?",
+   "un virus",
+   [
+    "o bacterie din iaurt",
+    "frigul de afară, singur",
+    "bomboanele de mentă"
+   ],
+   "Gripa e o viroză, produsă de un virus."
+  ],
+  [
+   "Pe unde intră virusul în corp?",
+   "pe nas",
+   [
+    "pe unghiile de la picioare",
+    "prin părul de pe cap",
+    "prin genunchi, când cădem"
+   ],
+   "Virusurile intră prin nas, gură și ochi."
+  ],
+  [
+   "Ce iei când ai febră?",
+   "ce îți dă un adult",
+   [
+    "pastilele găsite în dulapul din baie",
+    "siropul colegului de bancă",
+    "orice medicament, singur"
+   ],
+   "Adultul îți dă medicamentul cum a spus medicul."
+  ],
+  [
+   "Ce faci dacă ai febră dimineața?",
+   "rămân acasă",
+   [
+    "merg la școală, ca de obicei",
+    "merg la ora de sport",
+    "merg la ziua colegului"
+   ],
+   "Cu febră stăm acasă."
+  ],
+  [
+   "Ce faci cu mâinile după ce te-ai jucat cu un coleg răcit?",
+   "le spăl",
+   [
+    "îmi frec ochii și nasul cu ele",
+    "mănânc imediat un biscuit",
+    "le duc la gură, să le încălzesc"
+   ],
+   "Pe mâini pot fi virusuri."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce nu se potrivește: tuse, strănut, nas care curge, pistrui?",
+   "pistrui",
+   [
+    "tuse",
+    "strănut",
+    "nas care curge"
+   ],
+   "Pistruii nu sunt semn de răceală."
+  ],
+  [
+   "Ce nu se potrivește: șervețel, cot, palmă, săpun?",
+   "palmă",
+   [
+    "șervețel",
+    "cot",
+    "săpun"
+   ],
+   "Nu strănutăm în palmă."
+  ],
+  [
+   "Ce nu se potrivește: aer curat, somn, fructe, pahar împrumutat?",
+   "pahar împrumutat",
+   [
+    "aer curat în cameră",
+    "somn",
+    "fructe"
+   ],
+   "Paharul împrumutat poate duce virusuri."
+  ],
+  [
+   "Ce nu se potrivește: febră mare, dureri de corp, oboseală, poftă de alergat?",
+   "poftă de alergat",
+   [
+    "febră mare",
+    "dureri de corp și de cap",
+    "oboseală"
+   ],
+   "La gripă suntem obosiți."
+  ],
+  [
+   "Ce urmează după ce strănuți în șervețel?",
+   "îl arunc la coș",
+   [
+    "îl pun în buzunar",
+    "îl dau mai departe",
+    "îl folosesc mâine"
+   ],
+   "Apoi te speli pe mâini."
+  ],
+  [
+   "Care e calea virusului spre corp?",
+   "picătură, mână, ochi sau nas",
+   [
+    "soare, păr, ureche, apoi în corp",
+    "carte, pix, caiet",
+    "muzică, ureche, cap"
+   ],
+   "Virusul intră prin ochi, nas sau gură."
+  ],
+  [
+   "De ce gripa îți dă febră și oboseală mai mari decât răceala?",
+   "gripa e o viroză mai puternică",
+   [
+    "gripa e mai ușoară decât răceala",
+    "răceala nu e o viroză deloc",
+    "gripa vine doar vara"
+   ],
+   "Gripa e mai puternică."
+  ],
+  [
+   "Dan se spală pe mâini, dar apoi strănută în palmă și mănâncă. Ce greșește?",
+   "a dus virusurile din nou pe mâini",
+   [
+    "nimic, s-a spălat deja o dată",
+    "a strănutat prea încet",
+    "trebuia să nu se spele"
+   ],
+   "Strănutăm în cot."
+  ],
+  [
+   "Mara strănută în cot, dar își freacă ochii cu mâinile nespălate. Ce greșește?",
+   "virusurile pot intra prin ochi",
+   [
+    "nimic, a strănutat în cot și e destul",
+    "cotul e murdar",
+    "trebuia să strănute în palmă"
+   ],
+   "Nu ne atingem ochii cu mâini murdare."
+  ],
+  [
+   "Ce s-ar întâmpla dacă un copil bolnav vine la școală?",
+   "i-ar putea îmbolnăvi pe colegi",
+   [
+    "s-ar vindeca mai repede",
+    "colegii ar deveni mai puternici",
+    "nimic"
+   ],
+   "De aceea bolnavii stau acasă."
+  ],
+  [
+   "Dacă un copil bolnav dă mâna cu 3 colegi, la câți pot ajunge virusurile?",
+   "3",
+   [
+    "1",
+    "0",
+    "6"
+   ],
+   "Virusurile pot ajunge la toți cei 3."
+  ],
+  [
+   "În clasă sunt 20 de copii; 4 sunt acasă cu gripă. Câți au venit la școală?",
+   "16",
+   [
+    "24",
+    "20",
+    "4"
+   ],
+   "20 - 4 = 16 copii."
+  ],
+  [
+   "Ion bea 2 căni de ceai dimineața și 3 seara. Câte căni bea?",
+   "5",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "2 + 3 = 5 căni.",
+   "🍵"
+  ],
+  [
+   "Aerisim clasa în fiecare din cele 4 pauze. De câte ori aerisim?",
+   "4",
+   [
+    "1",
+    "2",
+    "8"
+   ],
+   "O dată în fiecare pauză: de 4 ori.",
+   "🪟"
+  ],
+  [
+   "Ce faci dacă febra e mare și te doare tot corpul?",
+   "spun unui adult, care mă duce la medic",
+   [
+    "aștept să treacă singură, fără să spun",
+    "iau singur pastile din dulap",
+    "merg la școală"
+   ],
+   "Medicul te ajută."
+  ],
+  [
+   "De ce e greșit să luăm medicamentele altcuiva?",
+   "medicul le-a dat pentru altă persoană",
+   [
+    "sunt prea mici pentru noi",
+    "sunt prea colorate și frumoase",
+    "nu e greșit deloc"
+   ],
+   "Medicamentele sunt pentru cine le-a primit."
+  ],
+  [
+   "De ce un copil care doarme destul se îmbolnăvește mai rar?",
+   "corpul odihnit se apără mai bine",
+   [
+    "somnul omoară toate virusurile din lume",
+    "dormind nu respiri deloc",
+    "nu e adevărat"
+   ],
+   "Somnul ne întărește."
+  ],
+  [
+   "Care zi te ajută cel mai mult să nu iei gripa?",
+   "mâini spălate, aer curat, fructe, somn",
+   [
+    "mâini nespălate, geamuri închise",
+    "dulciuri, nesomn",
+    "tuse în palmă, pahare împărțite"
+   ],
+   "Toate obiceiurile bune împreună."
+  ],
+  [
+   "Cum ne ajută vaccinul, explicat simplu?",
+   "învață corpul să lupte cu gripa",
+   [
+    "omoară toate virusurile din lume",
+    "ne face să nu mai dormim",
+    "ne face mai înalți"
+   ],
+   "Corpul învață să se apere."
+  ],
+  [
+   "Ce faci dacă bunicul tușește și tu vrei să-l îmbrățișezi?",
+   "îl întreb dacă e răcit și ne ferim",
+   [
+    "îl îmbrățișez și bem din același pahar",
+    "tușesc și eu spre el",
+    "nu-i spun nimic"
+   ],
+   "Grija ne apără pe amândoi."
+  ],
+  [
+   "Ce lipsește: mâini spălate des, tuse în cot, aer curat și ___?",
+   "somn și fructe",
+   [
+    "dulciuri și nesomn",
+    "suc și tabletă",
+    "haine subțiri iarna"
+   ],
+   "Corpul puternic se apără de viroze."
+  ],
+  [
+   "Ce lipsește: bolnav? Stau acasă și ___.",
+   "mă odihnesc",
+   [
+    "alerg afară",
+    "merg la petreceri",
+    "dau mâna cu toți"
+   ],
+   "Odihna te ajută să te vindeci."
+  ],
+  [
+   "De ce nu trebuie să ne frecăm ochii când stăm lângă cineva răcit?",
+   "virusurile de pe mâini pot intra prin ochi",
+   [
+    "ochii se fac roșii de la frecat",
+    "ochii sunt prea mici",
+    "nu e nicio problemă"
+   ],
+   "Ochii sunt o poartă pentru virusuri."
+  ],
+  [
+   "Care obicei e cel mai bun când ai nasul înfundat?",
+   "îmi suflu nasul în șervețel și îl arunc",
+   [
+    "trag nasul toată ziua, tare",
+    "mă șterg pe mânecă",
+    "mă șterg cu palma și dau mâna"
+   ],
+   "Șervețelul curat și coșul."
+  ],
+  [
+   "De ce bem lichide calde când suntem răciți?",
+   "ne încălzesc și ajută corpul",
+   [
+    "ne fac să răcim și mai tare",
+    "ne țin treji toată noaptea",
+    "nu ajută la nimic"
+   ],
+   "Ceaiul cald ne face bine."
+  ],
+  [
+   "Ce faci dacă ai venit răcit la școală, din greșeală?",
+   "tușesc în cot, folosesc șervețele și spun învățătoarei",
+   [
+    "mă joc cap în cap cu toți",
+    "dau tuturor din sticla mea",
+    "strănut în palmă"
+   ],
+   "Îi protejezi pe ceilalți."
+  ],
+  [
+   "Ce poate face un coleg sănătos ca să nu se îmbolnăvească?",
+   "se spală des pe mâini și nu își atinge fața",
+   [
+    "stă lângă cei care tușesc, aproape",
+    "bea din paharele altora",
+    "nu se spală deloc"
+   ],
+   "Igiena îl apără."
+  ],
+  [
+   "Ce greșește Vlad: iese afară iarna cu părul ud?",
+   "poate răci",
+   [
+    "nu greșește nimic",
+    "trebuia să-și ude și hainele",
+    "trebuia să iasă în tricou"
+   ],
+   "Iarna ne îmbrăcăm potrivit vremii."
+  ],
+  [
+   "Ce greșește Ana: ține geamurile închise toată ziua în clasa plină?",
+   "aerul nu se schimbă și virusurile rămân",
+   [
+    "nimic, e frig afară și e bine așa",
+    "trebuia să închidă și ușa",
+    "trebuia să stea mai aproape de colegi"
+   ],
+   "Aerisim în pauze."
+  ],
+  [
+   "Care e diferența dintre a strănuta în cot și în palmă?",
+   "din cot nu duci virusurile pe obiecte",
+   [
+    "palma e mai curată decât cotul",
+    "cotul e mai murdar decât palma",
+    "nu e nicio diferență"
+   ],
+   "Cu palma atingem obiecte."
+  ],
+  [
+   "De ce se îmbolnăvesc mai mulți copii iarna?",
+   "stăm mai mult în încăperi închise",
+   [
+    "iarna e mai cald decât vara",
+    "iarna mâncăm mai multe fructe",
+    "iarna dormim mai mult"
+   ],
+   "În încăperi închise virusurile trec ușor."
+  ],
+  [
+   "Care e semnul că trebuie să rămâi acasă?",
+   "febra",
+   [
+    "un dinte care se mișcă",
+    "o pată pe tricou",
+    "un pistrui nou"
+   ],
+   "Cu febră stăm acasă."
+  ],
+  [
+   "Un coleg spune: „Nu-mi spăl mâinile, oricum nu văd virusuri.” Ce îi spui?",
+   "Virusurile sunt prea mici ca să le vezi.",
+   [
+    "Are dreptate, nu există.",
+    "Virusurile se văd doar vara.",
+    "Virusurile sunt mari, le-ai fi văzut."
+   ],
+   "Virusurile nu se văd, dar sunt acolo."
+  ],
+  [
+   "Ce face picătura de strănut care cade pe bancă?",
+   "lasă virusuri pe bancă",
+   [
+    "curăță banca",
+    "dispare imediat",
+    "face banca mai lucioasă"
+   ],
+   "Apoi alții ating banca."
+  ],
+  [
+   "Dacă strănuți în cot, unde rămân picăturile?",
+   "pe mânecă, nu pe mâini",
+   [
+    "pe colegii din jur",
+    "pe clanțe și pe bănci",
+    "pe mâncarea din farfurie"
+   ],
+   "Așa nu le duci pe obiecte."
+  ],
+  [
+   "Ce faci după ce ai îngrijit fratele bolnav?",
+   "mă spăl pe mâini",
+   [
+    "mă frec la ochi",
+    "mănânc imediat",
+    "îi împrumut paharul"
+   ],
+   "Pe mâini pot ajunge virusurile."
+  ],
+  [
+   "Ce faci dacă medicul spune să iei un sirop de 2 ori pe zi?",
+   "îl iau de 2 ori, de la un adult",
+   [
+    "îl iau de 10 ori, ca să mă fac bine repede",
+    "îl beau tot odată",
+    "nu-l iau deloc"
+   ],
+   "Medicamentele se iau cum a spus medicul."
+  ],
+  [
+   "Cum ar trebui să fie camera unui copil bolnav?",
+   "aerisită, liniștită și caldă",
+   [
+    "închisă și plină de fum",
+    "rece și udă, cu geamul deschis tot timpul",
+    "plină de gălăgie"
+   ],
+   "Așa se odihnește bine."
+  ],
+  [
+   "Ce obicei de seară ajută iarna?",
+   "mă culc la timp",
+   [
+    "stau la televizor până noaptea",
+    "mănânc bomboane în pat",
+    "ies afară ud"
+   ],
+   "Somnul ne întărește."
+  ],
+  [
+   "Care afirmație e adevărată?",
+   "Virusurile pot sta pe clanțe și bănci.",
+   [
+    "Virusurile se văd cu ochiul liber.",
+    "Gripa e mai ușoară decât răceala.",
+    "Strănutăm în palmă."
+   ],
+   "Picăturile cad pe obiecte."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Medicamentele le iau singur, când vreau.",
+   [
+    "Tușim în cot.",
+    "Bem multe lichide când suntem bolnavi.",
+    "Aerisim des camera."
+   ],
+   "Medicamentele le dă un adult."
+  ],
+  [
+   "Câte obiceiuri bune: strănut în cot, mă spăl pe mâini, beau din paharul altuia?",
+   "2",
+   [
+    "3",
+    "1",
+    "0"
+   ],
+   "Paharul altuia nu e un obicei bun."
+  ],
+  [
+   "De ce e bine să stai acasă câteva zile, până treci de gripă?",
+   "corpul are nevoie de odihnă ca să se vindece",
+   [
+    "ca să pierzi lecțiile de la școală",
+    "ca să te joci pe tabletă",
+    "ca să nu te speli"
+   ],
+   "Odihna ajută la vindecare."
+  ],
+  [
+   "Ce faci dacă îți vine să strănuți în timp ce ții o felie de pâine?",
+   "întorc capul și strănut în cot",
+   [
+    "strănut pe pâine, că nu e nimic",
+    "strănut în palmă",
+    "strănut spre colegi"
+   ],
+   "Mâncarea trebuie ferită de picături."
+  ],
+  [
+   "Picăturile de tuse pot ajunge pe mâini, mese și clanțe.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea ne spălăm des pe mâini."
+  ],
+  [
+   "Gripa poate veni cu febră mare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Febra e un semn de gripă."
+  ],
+  [
+   "Șervețelul folosit se păstrează în buzunar pentru mai târziu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îl aruncăm imediat la coș."
+  ],
+  [
+   "Copilul bolnav merge la școală ca să nu piardă nimic.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Stă acasă, se odihnește și nu-i îmbolnăvește pe alții."
+  ],
+  [
+   "Ce nu se potrivește: ceai cald, odihnă, somn, alergat în frig?",
+   "alergat în frig",
+   [
+    "ceai cald cu lămâie",
+    "odihnă",
+    "somn"
+   ],
+   "Copilul bolnav se odihnește."
+  ],
+  [
+   "Ce boală e mai ușoară, de obicei?",
+   "răceala",
+   [
+    "gripa, cu febră mare",
+    "gripa, cu dureri de corp",
+    "gripa, cu oboseală multă"
+   ],
+   "Răceala e mai ușoară decât gripa."
+  ],
+  [
+   "Câte șervețele folosești dacă strănuți de 6 ori și folosești câte unul de fiecare dată?",
+   "6",
+   [
+    "1",
+    "3",
+    "12"
+   ],
+   "Câte un șervețel pentru fiecare strănut: 6.",
+   "🧻"
+  ],
+  [
+   "Câte zile a stat acasă Ana, de luni până joi, inclusiv?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Luni, marți, miercuri, joi: 4 zile."
+  ],
+  [
+   "Ce greșește Radu: strănută în cot, dar apoi aruncă șervețelul pe jos?",
+   "șervețelul merge la coș",
+   [
+    "a strănutat prea încet, în cot",
+    "trebuia să strănute în palmă",
+    "nu greșește absolut nimic"
+   ],
+   "Șervețelul folosit se aruncă la coș."
+  ],
+  [
+   "Ce poate face clasa ca să se apere iarna?",
+   "aerisește în pauze",
+   [
+    "ține geamurile închise toată ziua",
+    "împarte paharele între colegi",
+    "stă cât mai aproape în bănci"
+   ],
+   "Aerul curat alungă virusurile."
+  ],
+  [
+   "De ce virusurile ajung ușor de la un copil la altul?",
+   "stăm aproape",
+   [
+    "virusurile au picioare și aleargă",
+    "copiii le aruncă unul la altul",
+    "virusurile sunt mari și se lipesc"
+   ],
+   "În clasă stăm aproape unii de alții."
+  ]
+ ]
+}

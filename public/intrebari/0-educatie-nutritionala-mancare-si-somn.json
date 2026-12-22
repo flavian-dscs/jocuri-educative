@@ -1,0 +1,1459 @@
+{
+ "id": "0-educatie-nutritionala-mancare-si-somn",
+ "titlu": "Ce mâncăm seara, ca să dormim bine",
+ "clasa": 0,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Seara, laptele ne ajută să...",
+   "ne liniștim",
+   [
+    "sărim",
+    "strigăm tare"
+   ],
+   "Laptele e bun înainte de somn.",
+   "🥛"
+  ],
+  [
+   "Cafeaua ne ține...",
+   "treji",
+   [
+    "adormiți",
+    "flămânzi de tot"
+   ],
+   "Cafeaua nu e pentru copii.",
+   "☕"
+  ],
+  [
+   "Seara e bună o...",
+   "banană",
+   [
+    "cafea",
+    "băutură energizantă"
+   ],
+   "Banana ne ajută să ne liniștim.",
+   "🍌"
+  ],
+  [
+   "Cina e bine să fie...",
+   "ușoară",
+   [
+    "grasă",
+    "prăjită în ulei"
+   ],
+   "Seara mâncăm ușor."
+  ],
+  [
+   "Ce e bun pentru somn?",
+   "iaurtul",
+   [
+    "cafeaua",
+    "cartofii prăjiți"
+   ],
+   "Iaurtul e bun seara."
+  ],
+  [
+   "Ciocolata o mâncăm mai bine...",
+   "ziua",
+   [
+    "noaptea",
+    "seara, în pat"
+   ],
+   "Ciocolata ne poate ține treji.",
+   "🍫"
+  ],
+  [
+   "Care aliment e bun seara?",
+   "migdalele",
+   [
+    "cafeaua",
+    "prăjelile"
+   ],
+   "Migdalele ajută odihna."
+  ],
+  [
+   "Mâncarea prăjită, seara, e...",
+   "grea pentru burtică",
+   [
+    "bună",
+    "ușoară ca fulgul"
+   ],
+   "Prăjelile ne strică somnul.",
+   "🍟"
+  ],
+  [
+   "Ce e bun seara, înainte de culcare?",
+   "un pahar cu lapte",
+   [
+    "o cafea",
+    "o băutură energizantă"
+   ],
+   "Laptele ne liniștește.",
+   "🥛"
+  ],
+  [
+   "Ce nu bem seara?",
+   "cafea",
+   [
+    "apă",
+    "lapte"
+   ],
+   "Cafeaua ne ține treji.",
+   "☕"
+  ],
+  [
+   "Cum e bine să fie cina?",
+   "ușoară",
+   [
+    "foarte grasă",
+    "prăjită"
+   ],
+   "Cina ușoară ne lasă să dormim."
+  ],
+  [
+   "Ce gustare e bună seara?",
+   "iaurt cu banană",
+   [
+    "o ciocolată mare",
+    "cartofi prăjiți"
+   ],
+   "Iaurtul cu banană e ușor."
+  ],
+  [
+   "Băuturile energizante sunt pentru copii?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ele nu sunt pentru copii."
+  ],
+  [
+   "Cine încălzește laptele?",
+   "un adult",
+   [
+    "copilul, singur",
+    "pisica"
+   ],
+   "Laptele cald îl încălzește un adult."
+  ],
+  [
+   "Putem bea lapte cald seara?",
+   "da",
+   [
+    "nu"
+   ],
+   "Laptele cald e bun seara."
+  ],
+  [
+   "Ce legumă verde ajută corpul să se odihnească?",
+   "spanacul",
+   [
+    "ardeiul iute",
+    "usturoiul"
+   ],
+   "Spanacul e bun pentru odihnă.",
+   "🥬"
+  ],
+  [
+   "Ce mai e bun seara, pe lângă lapte?",
+   "nucile",
+   [
+    "cafeaua",
+    "sucul energizant"
+   ],
+   "Nucile ajută odihna.",
+   "🌰"
+  ],
+  [
+   "Ce mici boabe sunt bune pentru odihnă?",
+   "semințele",
+   [
+    "bomboanele",
+    "chipsurile"
+   ],
+   "Semințele ajută corpul să se odihnească."
+  ],
+  [
+   "Unele alimente ne liniștesc, altele ne țin...",
+   "treji",
+   [
+    "sătui",
+    "veseli"
+   ],
+   "Cafeaua ne ține treji."
+  ],
+  [
+   "Ce aliment ne poate ține treji?",
+   "ciocolata",
+   [
+    "banana",
+    "laptele"
+   ],
+   "Ciocolata e mai bună ziua.",
+   "🍫"
+  ],
+  [
+   "Când luăm cina?",
+   "mai devreme seara",
+   [
+    "chiar în pat",
+    "la miezul nopții"
+   ],
+   "Nu chiar înainte de culcare."
+  ],
+  [
+   "Ce desenează copilul pentru o cină ușoară?",
+   "iaurt cu banană",
+   [
+    "cartofi prăjiți",
+    "o cafea"
+   ],
+   "Iaurt cu banană și o lună."
+  ],
+  [
+   "Ce mai desenează copilul, lângă iaurt?",
+   "o lună zâmbitoare",
+   [
+    "un soare arzător",
+    "o mașină"
+   ],
+   "O lună zâmbitoare.",
+   "🌙"
+  ],
+  [
+   "Ce aliment e bun seara: banana sau cafeaua?",
+   "banana",
+   [
+    "cafeaua",
+    "ciocolata"
+   ],
+   "Banana e bună seara."
+  ],
+  [
+   "Ce aliment e bun seara: iaurtul sau cartofii prăjiți?",
+   "iaurtul",
+   [
+    "cartofii prăjiți",
+    "chipsurile"
+   ],
+   "Iaurtul e ușor."
+  ],
+  [
+   "Ce băutură nu e pentru copii?",
+   "cafeaua",
+   [
+    "laptele",
+    "apa"
+   ],
+   "Cafeaua ne ține treji."
+  ],
+  [
+   "Mâncarea grasă ne ajută să dormim liniștit?",
+   "nu",
+   [
+    "da"
+   ],
+   "E grea pentru burtică."
+  ],
+  [
+   "Ce fel de mâncare e grea seara?",
+   "prăjită",
+   [
+    "ușoară",
+    "fiartă la abur"
+   ],
+   "Prăjelile sunt grele."
+  ],
+  [
+   "Ce lactat bem seara?",
+   "laptele",
+   [
+    "cafeaua",
+    "sucul energizant"
+   ],
+   "Laptele ne liniștește."
+  ],
+  [
+   "Ce fruct galben e bun seara?",
+   "banana",
+   [
+    "lămâia acră",
+    "ananasul"
+   ],
+   "Banana e bună înainte de somn.",
+   "🍌"
+  ],
+  [
+   "Ce nucă lungă e bună pentru odihnă?",
+   "migdala",
+   [
+    "bomboana",
+    "guma"
+   ],
+   "Migdalele ajută odihna."
+  ],
+  [
+   "Ce e iaurtul pentru somn?",
+   "bun",
+   [
+    "rău",
+    "periculos"
+   ],
+   "Iaurtul e bun seara."
+  ],
+  [
+   "Ce ne ține treji: cafeaua sau laptele?",
+   "cafeaua",
+   [
+    "laptele",
+    "apa"
+   ],
+   "Cafeaua ne ține treji."
+  ],
+  [
+   "Ce ne liniștește: laptele sau cafeaua?",
+   "laptele",
+   [
+    "cafeaua",
+    "băutura energizantă"
+   ],
+   "Laptele ne liniștește."
+  ],
+  [
+   "Ce e mai bine seara: fără ciocolată sau cu ciocolată multă?",
+   "fără ciocolată",
+   [
+    "cu ciocolată multă",
+    "cu cafea"
+   ],
+   "Ciocolata ne ține treji."
+  ],
+  [
+   "Ce fel de mâncare e bună seara?",
+   "ușoară",
+   [
+    "grasă",
+    "prăjită"
+   ],
+   "Ușoară pentru burtică."
+  ],
+  [
+   "Cartofii prăjiți sunt buni seara?",
+   "nu",
+   [
+    "da"
+   ],
+   "Prăjelile sunt grele seara."
+  ],
+  [
+   "Ce face mâncarea grea seara?",
+   "ne strică somnul",
+   [
+    "ne adoarme repede",
+    "ne face ușori"
+   ],
+   "Burtica lucrează greu."
+  ],
+  [
+   "Ce pune copilul pe foaie?",
+   "o cină ușoară",
+   [
+    "o cafea mare",
+    "o pungă de chipsuri"
+   ],
+   "Desenăm o cină ușoară."
+  ],
+  [
+   "Ce e bine să avem înainte de culcare?",
+   "burtica liniștită",
+   [
+    "burtica plină de prăjeli",
+    "cafea"
+   ],
+   "Somnul vine ușor."
+  ],
+  [
+   "Cine învață azi despre mâncare și somn?",
+   "Labo",
+   [
+    "Ana",
+    "bunicul"
+   ],
+   "Labo ne învață."
+  ],
+  [
+   "Ce e o băutură energizantă?",
+   "băutură care ne ține treji",
+   [
+    "o apă plată, de izvor",
+    "un lapte cald, cu miere"
+   ],
+   "Nu e pentru copii."
+  ],
+  [
+   "Ce aliment de seară e alb și se bea?",
+   "laptele",
+   [
+    "cafeaua",
+    "sucul"
+   ],
+   "Laptele e bun seara."
+  ],
+  [
+   "Spanacul e bun pentru odihnă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Spanacul are magneziu."
+  ],
+  [
+   "Ce mâncăm seara: ceva ușor sau ceva greu?",
+   "ceva ușor",
+   [
+    "ceva greu",
+    "ceva prăjit"
+   ],
+   "Cina e ușoară."
+  ],
+  [
+   "Ce aliment ne strică somnul?",
+   "prăjelile",
+   [
+    "banana",
+    "laptele"
+   ],
+   "Prăjelile sunt grele."
+  ],
+  [
+   "Ce gustare de seară e cu fruct?",
+   "iaurt cu banană",
+   [
+    "ciocolată cu alune",
+    "chipsuri"
+   ],
+   "Iaurtul cu banană e bun."
+  ],
+  [
+   "Când mâncăm ciocolată, dacă mâncăm?",
+   "ziua",
+   [
+    "noaptea",
+    "înainte de somn"
+   ],
+   "Ziua, nu seara."
+  ],
+  [
+   "Ce ne ajută să dormim bine?",
+   "o cină ușoară",
+   [
+    "o cafea",
+    "o pizza mare"
+   ],
+   "Ușor pentru burtică."
+  ],
+  [
+   "Unde dormim după cină?",
+   "în pat",
+   [
+    "la masă",
+    "în bucătărie"
+   ],
+   "Dormim în pat, cu burtica liniștită."
+  ],
+  [
+   "Laptele, iaurtul și banana ne ajută să...",
+   "ne liniștim",
+   [
+    "alergăm",
+    "strigăm"
+   ],
+   "Sunt bune seara."
+  ],
+  [
+   "Ce băutură ne ține treji și e pentru adulți?",
+   "cafeaua",
+   [
+    "laptele",
+    "apa"
+   ],
+   "Cafeaua nu e pentru copii."
+  ],
+  [
+   "Seara e mai bine să mâncăm...",
+   "mai devreme",
+   [
+    "chiar în pat",
+    "la miezul nopții"
+   ],
+   "Nu chiar înainte de somn."
+  ],
+  [
+   "Nucile sunt bune seara?",
+   "da",
+   [
+    "nu"
+   ],
+   "Nucile ajută odihna."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce alimente ne ajută să ne liniștim seara?",
+   "lapte, iaurt, banană",
+   [
+    "cafea, ciocolată, chipsuri",
+    "băuturi energizante"
+   ],
+   "Sunt bune înainte de somn."
+  ],
+  [
+   "Ce alimente ajută corpul să se odihnească?",
+   "nuci, migdale",
+   [
+    "cafea, cola și ciocolată",
+    "cartofi prăjiți în ulei"
+   ],
+   "Și semințele, și spanacul."
+  ],
+  [
+   "Ce alimente nu sunt bune seara?",
+   "cafea, prăjeli",
+   [
+    "lapte cald și iaurt",
+    "banane și nuci crude"
+   ],
+   "Ne țin treji sau sunt grele."
+  ],
+  [
+   "Ce băuturi ne țin treji?",
+   "cafeaua",
+   [
+    "apa",
+    "ceaiul cald de mușețel"
+   ],
+   "Cafeaua și băuturile energizante."
+  ],
+  [
+   "De ce nu mâncăm ciocolată seara?",
+   "ne ține treji",
+   [
+    "ne face un somn foarte mare",
+    "e prea rece pentru seară"
+   ],
+   "Ciocolata e mai bună ziua."
+  ],
+  [
+   "De ce nu mâncăm prăjeli seara?",
+   "sunt grele",
+   [
+    "sunt prea ușoare, ca fulgul",
+    "ne ajută să dormim adânc"
+   ],
+   "Sunt grele pentru burtică."
+  ],
+  [
+   "De ce luăm cina mai devreme?",
+   "să ne odihnim",
+   [
+    "ca să ne fie foame noaptea",
+    "ca să mâncăm de două ori seara"
+   ],
+   "Burtica se liniștește înainte de somn."
+  ],
+  [
+   "Care nu se potrivește: lapte, iaurt, banană, cafea?",
+   "cafeaua",
+   [
+    "laptele",
+    "banana"
+   ],
+   "Cafeaua ne ține treji."
+  ],
+  [
+   "Care nu se potrivește: nuci, migdale, semințe, chipsuri?",
+   "chipsurile",
+   [
+    "nucile",
+    "semințele"
+   ],
+   "Chipsurile sunt prăjite."
+  ],
+  [
+   "Care nu se potrivește: cafea, băutură energizantă, ciocolată, lapte?",
+   "laptele",
+   [
+    "cafeaua",
+    "ciocolata"
+   ],
+   "Laptele e bun seara."
+  ],
+  [
+   "Ce greșește Ana: bea o băutură energizantă seara?",
+   "o ține trează",
+   [
+    "o face să doarmă",
+    "nimic"
+   ],
+   "Băuturile energizante nu sunt pentru copii."
+  ],
+  [
+   "Ce greșește Radu: mănâncă cartofi prăjiți înainte de culcare?",
+   "sunt grei",
+   [
+    "sunt prea puțini în farfurie",
+    "sunt reci"
+   ],
+   "Prăjelile strică somnul."
+  ],
+  [
+   "Ce greșește Ioana: mănâncă o ciocolată mare în pat?",
+   "o ține trează",
+   [
+    "nimic",
+    "ciocolata e prea mică pentru ea"
+   ],
+   "Ciocolata e mai bună ziua."
+  ],
+  [
+   "Ce greșește Mihai: își încălzește singur laptele pe aragaz?",
+   "trebuie un adult",
+   [
+    "laptele nu se încălzește",
+    "laptele e rece"
+   ],
+   "Laptele îl încălzește un adult."
+  ],
+  [
+   "Ce cină e potrivită?",
+   "supă ușoară și iaurt",
+   [
+    "cartofi prăjiți și cola",
+    "ciocolată și cafea"
+   ],
+   "Ușoară pentru somn."
+  ],
+  [
+   "Ce gustare de seară e bună?",
+   "o banană",
+   [
+    "o ciocolată",
+    "chipsuri"
+   ],
+   "Banana ne liniștește.",
+   "🍌"
+  ],
+  [
+   "Ce băutură caldă e bună seara?",
+   "laptele cald",
+   [
+    "cafeaua",
+    "băutura energizantă caldă"
+   ],
+   "Laptele cald ne liniștește."
+  ],
+  [
+   "Ce verdeață e bună pentru odihnă?",
+   "spanacul",
+   [
+    "ardeiul iute",
+    "hreanul"
+   ],
+   "Spanacul ajută corpul."
+  ],
+  [
+   "Ce aliment din cămară e bun seara?",
+   "migdalele",
+   [
+    "cafeaua",
+    "cacaoa cu zahăr"
+   ],
+   "Migdalele ajută odihna."
+  ],
+  [
+   "Ce se întâmplă dacă bem cafea seara?",
+   "stăm treji",
+   [
+    "dormim imediat",
+    "creștem"
+   ],
+   "Cafeaua ne ține treji."
+  ],
+  [
+   "Ce se întâmplă dacă mâncăm foarte gras seara?",
+   "dormim greu",
+   [
+    "dormim mai bine",
+    "ne trezim odihniți"
+   ],
+   "Burtica lucrează greu."
+  ],
+  [
+   "Elena vrea o gustare înainte de somn. Ce îi dăm?",
+   "un iaurt",
+   [
+    "o cafea",
+    "o ciocolată"
+   ],
+   "Iaurtul e ușor."
+  ],
+  [
+   "Vlad e agitat seara. Ce băutură îl ajută?",
+   "lapte cald",
+   [
+    "cafea",
+    "suc energizant"
+   ],
+   "Laptele ne liniștește."
+  ],
+  [
+   "Ce desenăm pe o foaie, ca temă?",
+   "o cină ușoară",
+   [
+    "o masă cu prăjeli",
+    "o cafea mare"
+   ],
+   "Cu alimente bune pentru somn."
+  ],
+  [
+   "Ce aliment e bun seara și e o legumă?",
+   "spanacul",
+   [
+    "cartoful prăjit",
+    "chipsul"
+   ],
+   "Spanacul e o legumă bună."
+  ],
+  [
+   "Ce aliment e bun seara și e un fruct?",
+   "banana",
+   [
+    "ciocolata",
+    "cafeaua"
+   ],
+   "Banana e fruct."
+  ],
+  [
+   "Ce aliment e bun seara și e un lactat?",
+   "iaurtul",
+   [
+    "cola",
+    "cafeaua"
+   ],
+   "Iaurtul e lactat."
+  ],
+  [
+   "Ce aliment e bun seara și e o nucă?",
+   "migdala",
+   [
+    "bomboana",
+    "chipsul"
+   ],
+   "Migdalele sunt bune."
+  ],
+  [
+   "Ce lipsește: lapte, iaurt, ..., nuci?",
+   "banane",
+   [
+    "cafea",
+    "chipsuri"
+   ],
+   "Toate sunt bune seara."
+  ],
+  [
+   "Ce lipsește: cafea, băuturi energizante, ...?",
+   "ciocolată",
+   [
+    "lapte",
+    "banane"
+   ],
+   "Toate ne țin treji."
+  ],
+  [
+   "Ce e mai bine seara: un pahar cu lapte sau o cola?",
+   "laptele",
+   [
+    "cola",
+    "cafeaua"
+   ],
+   "Cola poate avea cofeină."
+  ],
+  [
+   "Când e mai bine să mâncăm ciocolată?",
+   "ziua, puțină",
+   [
+    "seara în pat",
+    "noaptea"
+   ],
+   "Ziua, nu seara."
+  ],
+  [
+   "Cum ne simțim dacă dormim bine?",
+   "odihniți",
+   [
+    "obosiți",
+    "furioși"
+   ],
+   "Somnul bun ne odihnește."
+  ],
+  [
+   "Ce ajută somnul liniștit?",
+   "o cină ușoară",
+   [
+    "o cină grea, foarte târziu",
+    "cafea și ciocolată seara"
+   ],
+   "Burtică liniștită."
+  ],
+  [
+   "Ce bea un copil seara, în loc de cafea?",
+   "lapte cald",
+   [
+    "cafea mai slabă",
+    "băutură energizantă"
+   ],
+   "Laptele e bun pentru copii."
+  ],
+  [
+   "Ce cină e prea grea?",
+   "cartofi prăjiți",
+   [
+    "supă ușoară de legume",
+    "iaurt cu banană și nuci"
+   ],
+   "Prăjelile sunt grele."
+  ],
+  [
+   "Ce alimente desenezi pe farfuria de seară?",
+   "iaurt, banană, nuci",
+   [
+    "cola, cafea, chipsuri",
+    "ciocolată și prăjeli"
+   ],
+   "Alimente bune pentru somn."
+  ],
+  [
+   "Ce face banana seara?",
+   "ne liniștește",
+   [
+    "ne trezește",
+    "ne face agitați și gălăgioși"
+   ],
+   "Banana e bună seara."
+  ],
+  [
+   "Ce face cafeaua seara?",
+   "ne ține treji",
+   [
+    "ne adoarme",
+    "ne liniștește"
+   ],
+   "Nu e pentru copii."
+  ],
+  [
+   "Ce nu e pentru copii, deloc?",
+   "băuturile energizante",
+   [
+    "laptele",
+    "iaurtul"
+   ],
+   "Ne țin treji și nu sunt pentru copii."
+  ],
+  [
+   "Ce e o cină ușoară?",
+   "o masă mică",
+   [
+    "nicio masă",
+    "o masă mare și foarte grasă"
+   ],
+   "Ușoară pentru burtică."
+  ],
+  [
+   "Ce faci dacă ți-e foame puțin seara, înainte de culcare?",
+   "iau un iaurt",
+   [
+    "mănânc o pizza întreagă",
+    "beau o cafea mare"
+   ],
+   "Ceva mic și ușor."
+  ],
+  [
+   "De ce migdalele sunt bune seara?",
+   "ajută odihna",
+   [
+    "ne țin treji toată noaptea",
+    "sunt prăjite în ulei"
+   ],
+   "Au magneziu."
+  ],
+  [
+   "De ce laptele e bun seara?",
+   "ne liniștește",
+   [
+    "e gras",
+    "ne ține treji până dimineața"
+   ],
+   "Laptele e o băutură de seară."
+  ],
+  [
+   "Ce gustare e mai bună la ora 8 seara?",
+   "câteva nuci",
+   [
+    "o ciocolată mare",
+    "o cola"
+   ],
+   "Nucile sunt bune seara."
+  ],
+  [
+   "Ce mai e bun seara, pe lângă nuci?",
+   "semințele",
+   [
+    "chipsurile",
+    "bomboanele"
+   ],
+   "Semințele ajută odihna."
+  ],
+  [
+   "Ce gustare sărată nu e bună seara?",
+   "chipsurile prăjite",
+   [
+    "nucile",
+    "migdalele"
+   ],
+   "Chipsurile sunt prăjite."
+  ],
+  [
+   "Bunica pregătește cina. Ce e mai potrivit?",
+   "o supă de legume",
+   [
+    "cartofi prăjiți",
+    "o friptură grasă"
+   ],
+   "Cina e ușoară."
+  ],
+  [
+   "Ce mâncăm la cină ca să dormim bine?",
+   "ceva ușor",
+   [
+    "ceva prăjit",
+    "ceva cu cafea"
+   ],
+   "Ușor pentru burtică."
+  ],
+  [
+   "Ce băutură caldă, fără cofeină, e bună seara?",
+   "laptele cald",
+   [
+    "cafeaua cu lapte",
+    "o băutură energizantă"
+   ],
+   "Laptele cald ne liniștește."
+  ],
+  [
+   "Ce aliment din frigider e bun seara?",
+   "iaurtul",
+   [
+    "cola",
+    "ciocolata rece"
+   ],
+   "Iaurtul e ușor."
+  ],
+  [
+   "Ce aliment ar trebui să lipsească din cina copiilor?",
+   "cafeaua",
+   [
+    "supa de legume",
+    "iaurtul simplu"
+   ],
+   "Cafeaua nu e pentru copii."
+  ],
+  [
+   "Seara, ce alegi: nuci sau chipsuri?",
+   "nuci",
+   [
+    "chipsuri",
+    "cartofi prăjiți"
+   ],
+   "Nucile ajută odihna."
+  ],
+  [
+   "Ce face corpul în somn, după o cină ușoară?",
+   "se odihnește",
+   [
+    "aleargă prin casă",
+    "mănâncă iar"
+   ],
+   "Somnul ne odihnește."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce două alimente sunt bune seara?",
+   "laptele și banana",
+   [
+    "cafeaua și ciocolata",
+    "chipsurile și cola"
+   ],
+   "Ne liniștesc."
+  ],
+  [
+   "Ce două alimente nu sunt bune seara?",
+   "cafeaua, prăjelile",
+   [
+    "laptele cald și iaurtul",
+    "nucile și banana coaptă"
+   ],
+   "Ne țin treji sau sunt grele."
+  ],
+  [
+   "Care grupă e bună înainte de culcare?",
+   "iaurt, banană, migdale",
+   [
+    "cola, ciocolată, chipsuri",
+    "cafea, nuci, cartofi prăjiți"
+   ],
+   "Toate ajută somnul."
+  ],
+  [
+   "Care grupă nu e bună înainte de culcare?",
+   "cafea, prăjeli",
+   [
+    "lapte, iaurt și nuci",
+    "banană, spanac și semințe"
+   ],
+   "Ne țin treji sau sunt grele."
+  ],
+  [
+   "Ce e greșit: „Seara beau cafea ca să dorm bine”?",
+   "cafeaua",
+   [
+    "„seara”",
+    "„dorm”"
+   ],
+   "Cafeaua ne ține treji."
+  ],
+  [
+   "Ce e greșit: „Cina mea e cartofi prăjiți și cola”?",
+   "alegerea mâncării",
+   [
+    "nimic",
+    "lipsește sarea din cartofi"
+   ],
+   "E grea și ne ține treji."
+  ],
+  [
+   "Ce e greșit: „Mănânc cina chiar înainte să adorm”?",
+   "ora cinei",
+   [
+    "felul de mâncare",
+    "nimic"
+   ],
+   "Cina se ia mai devreme."
+  ],
+  [
+   "Ce e greșit: „Ciocolata e cea mai bună gustare de seară”?",
+   "ciocolata",
+   [
+    "cuvântul „gustare”",
+    "nimic"
+   ],
+   "Ciocolata ne poate ține treji."
+  ],
+  [
+   "Ce e corect?",
+   "laptele îl încălzește un adult",
+   [
+    "copilul aprinde singur aragazul",
+    "laptele se bea fierbinte, imediat"
+   ],
+   "Siguranța în bucătărie."
+  ],
+  [
+   "Ce e adevărat despre spanac?",
+   "ajută odihna",
+   [
+    "ne ține treji noaptea",
+    "e o băutură"
+   ],
+   "Spanacul ajută corpul să se odihnească."
+  ],
+  [
+   "Ana are la cină supă și iaurt cu banană. Cum e cina ei?",
+   "ușoară",
+   [
+    "grea",
+    "plină de cafea și cola"
+   ],
+   "Alimente ușoare, bune pentru somn."
+  ],
+  [
+   "Radu are la cină pizza mare și cola. Ce sfat îi dăm?",
+   "să aleagă ceva ușor",
+   [
+    "să mai ia ciocolată",
+    "să bea și o cafea"
+   ],
+   "Cina ușoară e mai bună."
+  ],
+  [
+   "Ce aliment ar înlocui ciocolata seara?",
+   "o banană",
+   [
+    "o cafea",
+    "o băutură energizantă"
+   ],
+   "Banana e bună seara."
+  ],
+  [
+   "Ce aliment ar înlocui chipsurile seara?",
+   "câteva migdale",
+   [
+    "cartofi prăjiți",
+    "bomboane"
+   ],
+   "Migdalele sunt bune seara."
+  ],
+  [
+   "Ce băutură ar înlocui cola seara?",
+   "laptele",
+   [
+    "cafeaua",
+    "băutura energizantă"
+   ],
+   "Laptele ne liniștește."
+  ],
+  [
+   "Ce ar fi o greșeală după ora 7 seara?",
+   "o băutură energizantă",
+   [
+    "un iaurt",
+    "un pahar cu lapte"
+   ],
+   "Ne ține treji."
+  ],
+  [
+   "De ce somnul e mai bun după o cină ușoară?",
+   "burtica se odihnește",
+   [
+    "burtica e mult mai plină",
+    "suntem flămânzi toată noaptea"
+   ],
+   "Corpul se odihnește."
+  ],
+  [
+   "De ce cafeaua nu e pentru copii?",
+   "ne ține treji",
+   [
+    "e prea rece pentru copii",
+    "e un fruct"
+   ],
+   "Cafeaua are cofeină."
+  ],
+  [
+   "Ce aliment ar adăuga Labo la un iaurt de seară?",
+   "banană",
+   [
+    "ciocolată",
+    "cafea"
+   ],
+   "Iaurt cu banană."
+  ],
+  [
+   "Ce combinație e bună pentru o gustare de seară?",
+   "lapte cu nuci",
+   [
+    "cola cu chipsuri sărate",
+    "cafea cu ciocolată neagră"
+   ],
+   "Lapte și nuci ajută somnul."
+  ],
+  [
+   "Ce copil pregătește bine somnul?",
+   "Sara: cină ușoară",
+   [
+    "Tudor: chipsuri în pat, seara",
+    "Alex: cafea cu lapte seara"
+   ],
+   "Cină ușoară, lapte."
+  ],
+  [
+   "Ce copil va dormi greu?",
+   "Ilinca: prăjeli târziu",
+   [
+    "Bianca: iaurt cu banană",
+    "Matei: supă ușoară, devreme"
+   ],
+   "Prăjelile târzii strică somnul."
+  ],
+  [
+   "Ce aliment are și „ziua da, seara nu”?",
+   "ciocolata",
+   [
+    "laptele",
+    "banana"
+   ],
+   "Ciocolata e mai bună ziua."
+  ],
+  [
+   "Ce aliment e bun și ziua, și seara?",
+   "banana",
+   [
+    "cafeaua",
+    "cola"
+   ],
+   "Banana e bună oricând."
+  ],
+  [
+   "Ce băutură e potrivită pentru ziua de naștere a bunicului, seara, pentru tine?",
+   "apă sau lapte",
+   [
+    "cafea",
+    "băutură energizantă"
+   ],
+   "Băuturile cu cofeină nu sunt pentru copii."
+  ],
+  [
+   "Ce se întâmplă dacă mâncăm prăjeli și bem cola seara?",
+   "dormim agitat",
+   [
+    "dormim mai adânc",
+    "ne trezim mai odihniți"
+   ],
+   "Grele și cu cofeină."
+  ],
+  [
+   "Ce ne arată desenul cu „lună zâmbitoare”?",
+   "somn liniștit",
+   [
+    "somn agitat",
+    "o zi ploioasă"
+   ],
+   "Cina bună, somn bun."
+  ],
+  [
+   "Ce face o cină grea târziu?",
+   "ne strică somnul",
+   [
+    "ne ajută să dormim",
+    "ne face mai ușori"
+   ],
+   "Burtica lucrează toată noaptea."
+  ],
+  [
+   "Ce pereche e corectă?",
+   "cafea – ne ține treji",
+   [
+    "lapte – ne ține treji",
+    "banană – ne ține treji"
+   ],
+   "Cafeaua ne ține treji."
+  ],
+  [
+   "Ce pereche e corectă?",
+   "iaurt – bun seara",
+   [
+    "cola – bună seara",
+    "prăjeli – bune seara"
+   ],
+   "Iaurtul e bun seara."
+  ],
+  [
+   "Ce pereche e greșită?",
+   "ciocolată – bună seara",
+   [
+    "lapte – bun seara",
+    "nuci – bune seara"
+   ],
+   "Ciocolata e mai bună ziua."
+  ],
+  [
+   "Ce lipsește din cina ușoară: supă, iaurt, ...?",
+   "o banană",
+   [
+    "cartofi prăjiți",
+    "o cola"
+   ],
+   "Banana e ușoară."
+  ],
+  [
+   "Ce lipsește din lista „nu seara”: cafea, ciocolată, ...?",
+   "prăjeli",
+   [
+    "lapte",
+    "nuci"
+   ],
+   "Prăjelile sunt grele."
+  ],
+  [
+   "Dacă ai 5 migdale și mănânci 2 seara, câte îți rămân?",
+   "3",
+   [
+    "2",
+    "7"
+   ],
+   "5 − 2 = 3."
+  ],
+  [
+   "Mama pune 3 nuci și 2 migdale. Câte bucăți sunt?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Ce e mai bine: cină la ora 7 sau la ora 10 seara, înainte de culcare la 9?",
+   "la ora 7",
+   [
+    "la ora 10",
+    "deloc"
+   ],
+   "Mai devreme, înainte de somn."
+  ],
+  [
+   "Ce aliment ne ajută să ne liniștim și e din vacă?",
+   "laptele",
+   [
+    "cafeaua",
+    "spanacul"
+   ],
+   "Laptele e de la vacă."
+  ],
+  [
+   "Ce aliment ne ajută odihna și e verde?",
+   "spanacul",
+   [
+    "ciocolata",
+    "cafeaua"
+   ],
+   "Spanacul e verde."
+  ],
+  [
+   "Ce gustare dulce, dar bună seara, putem face?",
+   "iaurt cu banană",
+   [
+    "tort cu ciocolată",
+    "bomboane cu cola"
+   ],
+   "Dulce și ușoară."
+  ],
+  [
+   "De ce un adult încălzește laptele?",
+   "aragazul e periculos",
+   [
+    "laptele e prea greu de cărat",
+    "copiii nu beau lapte deloc"
+   ],
+   "Siguranța."
+  ],
+  [
+   "Ce faci dacă ai poftă de ciocolată seara?",
+   "o păstrez pentru mâine",
+   [
+    "o mănânc în pat, toată",
+    "beau și o cafea"
+   ],
+   "Ciocolata e mai bună ziua."
+  ],
+  [
+   "Ce sfat e bun pentru un somn bun?",
+   "cină ușoară",
+   [
+    "cafea și prăjeli seara",
+    "ciocolată în pat, târziu"
+   ],
+   "Ușor și fără cafea."
+  ],
+  [
+   "Ce nu ajută somnul?",
+   "o cola seara",
+   [
+    "un pahar cu lapte",
+    "o banană"
+   ],
+   "Cola poate avea cofeină."
+  ],
+  [
+   "Ce aliment e și bun pentru somn, și are coajă tare?",
+   "nuca",
+   [
+    "banana",
+    "cola"
+   ],
+   "Nucile ajută odihna."
+  ],
+  [
+   "Ce aliment e bun pentru somn și se mănâncă cu lingurița?",
+   "iaurtul",
+   [
+    "cafeaua",
+    "chipsurile"
+   ],
+   "Iaurtul e bun seara."
+  ],
+  [
+   "Care e ordinea bună a serii?",
+   "cină, dinți, somn",
+   [
+    "cafea, prăjeli, apoi somn",
+    "somn, apoi cină grea"
+   ],
+   "Cina devreme, spălat pe dinți, somn."
+  ],
+  [
+   "Ce desen e potrivit pentru tema lui Labo?",
+   "iaurt cu banană",
+   [
+    "o farfurie cu chipsuri",
+    "o cană mare de cafea"
+   ],
+   "Cină ușoară."
+  ],
+  [
+   "Ce greșește copilul care spune „Prăjelile mă ajută să dorm”?",
+   "prăjelile sunt grele",
+   [
+    "prăjelile sunt ușoare",
+    "nu greșește"
+   ],
+   "Ne strică somnul."
+  ],
+  [
+   "De ce laptele și banana sunt prieteni ai somnului?",
+   "ne liniștesc",
+   [
+    "ne trezesc",
+    "ne fac agitați seara"
+   ],
+   "Sunt bune seara."
+  ],
+  [
+   "Ce băutură ne ține treji: cafeaua, laptele sau apa?",
+   "cafeaua",
+   [
+    "laptele",
+    "apa"
+   ],
+   "Cafeaua ne ține treji."
+  ],
+  [
+   "Ce e fals?",
+   "cafeaua ajută somnul",
+   [
+    "laptele e bun seara",
+    "prăjelile sunt grele seara"
+   ],
+   "Cafeaua ne ține treji."
+  ],
+  [
+   "Ce e adevărat?",
+   "banana e bună seara",
+   [
+    "cafeaua e pentru copii",
+    "ciocolata e cea mai bună seara"
+   ],
+   "Banana ne liniștește."
+  ]
+ ]
+}

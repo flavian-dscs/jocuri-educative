@@ -203,9 +203,101 @@ function blocheaza(m, d) {
   m.aici = aici;
 }
 
+// ---------- clasele I–IV: drumul după programa clasei ----------
+// Toate materiile din trunchiul comun (fără educație fizică și „Joc și mișcare”): română, matematică, apoi restul,
+// cu „Știai că?” la final. Fiecare lecție: lecția animată, apoi exercițiile din banca ei (public/intrebari/<id>.json).
+// Progresul din drumul vechi (lecțiile din catalogul jocurilor) trece pe lecțiile din programă legate de ele.
+
+/** Mută în drumul nou ce a făcut copilul în cel vechi (o singură dată; rândurile vechi rămân cum sunt). */
+function mutaDrumulVechi(studentId, d, leg) {
+  const noi = [];
+  for (const r of d.values()) {
+    if (!r.facuta && !r.sarita) continue;
+    for (const id of leg.get(r.lesson) || []) {
+      if (id === r.lesson) continue;
+      const x = d.get(id);
+      if ((r.facuta && !x?.facuta) || (r.sarita && !x?.facuta && !x?.sarita)) noi.push({ id, facuta: r.facuta ? 1 : 0, sarita: r.facuta ? 0 : 1, at: r.at });
+    }
+  }
+  if (!noi.length) return;
+  tx(() => {
+    for (const n of noi)
+      run(
+        `INSERT INTO drum (student_id, lesson, facuta, sarita, at) VALUES (?, ?, ?, ?, ?)
+         ON CONFLICT (student_id, lesson) DO UPDATE SET facuta = MAX(facuta, excluded.facuta), sarita = MAX(sarita, excluded.sarita)`,
+        studentId, n.id, n.facuta, n.sarita, n.at,
+      );
+  });
+  for (const r of all('SELECT * FROM drum WHERE student_id = ?', studentId)) d.set(r.lesson, r);
+}
+
+/** Stelele lecțiilor din programă: din răspunsurile la ele și din cele la lecțiile vechi legate de ele (cea mai bună). */
+function steleProgramei(studentId, leg) {
+  const { stele } = require('./harta');
+  const st = new Map();
+  for (const r of all('SELECT lesson, COUNT(*) AS n, SUM(correct) AS ok FROM answers WHERE student_id = ? AND lesson IS NOT NULL GROUP BY lesson', studentId)) {
+    const n = stele(r);
+    if (!n) continue;
+    for (const id of [r.lesson, ...(leg.get(r.lesson) || [])]) if ((st.get(id) || 0) < n) st.set(id, n);
+  }
+  return st;
+}
+
+function drumProgrami(s, grade) {
+  const C = require('./catalog').catalog();
+  const P = C.programa;
+  const prem = premiumCopil(s.id);
+  const h = hartaElev(s, grade); // altă clasă decât a copilului: albumul claselor trecute
+  const d = new Map(all('SELECT * FROM drum WHERE student_id = ?', s.id).map((r) => [r.lesson, r]));
+  mutaDrumulVechi(s.id, d, P.leg);
+  const st = steleProgramei(s.id, P.leg);
+  // lecțiile animate ale programei (fiecare lecție din programă are una)
+  const anim = new Map();
+  for (const a of LA.toate()) if (a.clasa === grade) for (const p of a.programa || []) if (!anim.has(p)) anim.set(p, a);
+  const vazute = new Set(all("SELECT DISTINCT ref FROM stele_copil WHERE student_id = ? AND sursa = 'animata'", s.id).map((r) => r.ref));
+  const niveluri = niveluriAnimate(s.id);
+  let recenta = null;
+  const materii = (P.materii.get(grade) || []).map((pm) => {
+    const unitati = pm.unitati.map((u) => ({
+      titlu: u.titlu,
+      lectii: u.lectii.map((id) => {
+        const x = P.lectii.get(id);
+        const a = anim.get(id);
+        const r = d.get(id);
+        if (r?.facuta && (!recenta || r.at > recenta.at)) recenta = { at: r.at, subject: pm.subject };
+        const l = { id, titlu: x.titlu, stele: st.get(id) || 0, programa: true };
+        if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id), complet: LA.areComplet(a.id), integral: LA.areIntegral(a.id), nivel: niveluri.get(a.id) || 0 };
+        return l;
+      }),
+    }));
+    const m = { subject: pm.subject, nume: pm.nume, unitati };
+    blocheaza(m, d);
+    for (const u of unitati) u.gata = u.lectii.every((l) => l.parcursa);
+    const toate = unitati.flatMap((u) => u.lectii);
+    return { subject: m.subject, nume: m.nume, total: toate.length, stiute: toate.filter((l) => l.stele === 3).length, unitatiGata: unitati.filter((u) => u.gata).length, aici: m.aici, unitati };
+  });
+  // 💡 „Știai că?”: lecții din catalog (cu întrebări), la final
+  const stiai = h.materii.find((m) => m.subject === 'stiai');
+  if (stiai) blocheaza(stiai, d), materii.push(stiai);
+  const el = withProgress(s);
+  return {
+    ...h,
+    deschide: recenta?.subject || materii[0]?.subject || null,
+    materii,
+    elev: { ...h.elev, level: el.level },
+    premium: prem,
+    ramas: ramas(s.id, prem),
+    limita: LIMITA_SEC,
+    intrebari: INTREBARI,
+    prag: PRAG_LECTIE,
+    sari: SARI,
+  };
+}
+
 /** Drumul copilului: harta (doar materiile aplicației), cu lecțiile blocate / deschise / parcurse. */
 function drumCopil(s, grade = gradeOf(s)) {
   if (grade === 0) return drumCP(s);
+  if (grade >= 1 && grade <= 4) return drumProgrami(s, grade);
   const prem = premiumCopil(s.id);
   const h = hartaElev(s, grade); // altă clasă decât a copilului: albumul claselor trecute
   const d = new Map(all('SELECT * FROM drum WHERE student_id = ?', s.id).map((r) => [r.lesson, r]));
@@ -389,7 +481,7 @@ function fise(s) {
     gratuit: prem ? null : gratuit(s.id),
     exercitii: FISA.exercitii,
     fise: rows.map((f) => {
-      const l = C.lectii.get(f.lesson);
+      const l = C.lectie(f.lesson);
       return { id: f.id, lesson: f.lesson, titlu: l?.titlu || f.lesson, subject: l?.subject, unitate: l?.unitate, deschisa: !!f.deschisa, gratuita: !!f.gratuita, facuta: !!f.done_at, correct: f.correct, total: f.total, created_at: f.created_at };
     }),
   };

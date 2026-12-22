@@ -26,7 +26,7 @@ function stele(correct, total) {
 
 /** După o lecție parcursă: un mesaj pentru fiecare părinte al copilului. */
 function dupaLectie(s, lessonId, { correct, total, greseli = [] }) {
-  const l = catalog().lectii.get(lessonId);
+  const l = catalog().lectie(lessonId);
   if (!l) return [];
   const al = one("SELECT COUNT(*) AS n FROM notificari WHERE student_id = ? AND kind = 'lectie'", s.id).n;
   const idei = D.alege(lessonId, Math.floor(al / Math.max(1, parintii(s.id).length))).map((x) => ({ ...x, text: dupaGen(x.text, s.gender) }));
@@ -41,7 +41,7 @@ function dupaLectie(s, lessonId, { correct, total, greseli = [] }) {
 }
 
 function dupaFisa(s, lessonId, { correct, total }) {
-  const l = catalog().lectii.get(lessonId);
+  const l = catalog().lectie(lessonId);
   if (!l) return [];
   const title = `${s.first_name} a făcut fișa „${l.titlu}”`;
   const data = { lesson: lessonId, titlu: l.titlu, materie: l.materie, subject: l.subject, correct, total, stele: stele(correct, total) };

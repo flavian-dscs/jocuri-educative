@@ -1,0 +1,1665 @@
+{
+ "id": "2-educatie-nutritionala-mancare-sport-invatat-somn",
+ "titlu": "Mâncarea pentru sport, pentru învățat și pentru somn",
+ "clasa": 2,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Ce ne dau carbohidrații?",
+   "energie",
+   [
+    "somn adânc și lung",
+    "o voce mai groasă",
+    "păr mai lung și mai des"
+   ],
+   "Carbohidrații dau energie pentru joacă și sport.",
+   "⚡"
+  ],
+  [
+   "Ce aliment are carbohidrați?",
+   "pâinea",
+   [
+    "apa de la robinet",
+    "sarea de bucătărie",
+    "ceaiul fără zahăr"
+   ],
+   "Pâinea, pastele, orezul, cartofii au carbohidrați.",
+   "🍞"
+  ],
+  [
+   "Ce ajută proteinele să crească?",
+   "mușchii",
+   [
+    "unghiile vopsite",
+    "hainele din dulap",
+    "jucăriile din cutie"
+   ],
+   "Proteinele ajută mușchii să crească.",
+   "💪"
+  ],
+  [
+   "Ce aliment are proteine?",
+   "ouăle",
+   [
+    "apa minerală",
+    "zahărul tos",
+    "uleiul"
+   ],
+   "Ouăle, peștele, carnea, lactatele, fasolea au proteine.",
+   "🥚"
+  ],
+  [
+   "Ce grăsimi sunt sănătoase?",
+   "nucile și semințele",
+   [
+    "chipsurile prăjite în ulei",
+    "gogoșile cu zahăr",
+    "cartofii prăjiți de la fast-food"
+   ],
+   "Nucile, semințele, peștele, uleiul de măsline.",
+   "🥜"
+  ],
+  [
+   "Câte grăsimi sănătoase mâncăm?",
+   "puține",
+   [
+    "foarte multe, la fiecare masă",
+    "o pungă întreagă de nuci pe zi",
+    "deloc, niciodată"
+   ],
+   "Grăsimile sănătoase le mâncăm în cantități mici."
+  ],
+  [
+   "Ce bem în timpul sportului?",
+   "apă",
+   [
+    "suc carbogazos cu gheață",
+    "băutură energizantă cu cofeină",
+    "cafea"
+   ],
+   "La sport bem apă.",
+   "💧"
+  ],
+  [
+   "Ce fructe ne ajută la învățat?",
+   "fructele de pădure",
+   [
+    "bomboanele cu gust de fructe",
+    "sucurile cu bule",
+    "jeleurile colorate"
+   ],
+   "Afinele, zmeura, murele au vitamine."
+  ],
+  [
+   "Care sunt fructe de pădure?",
+   "afine, zmeură, mure",
+   [
+    "mere, pere, gutui",
+    "banane și ananas",
+    "pepeni și dovleci"
+   ],
+   "Fructele de pădure: afine, zmeură, mure.",
+   "🫐"
+  ],
+  [
+   "Care sunt citrice?",
+   "portocale și mandarine",
+   [
+    "mere și pere",
+    "prune și caise",
+    "cireșe și vișine"
+   ],
+   "Portocalele, mandarinele, lămâile sunt citrice.",
+   "🍊"
+  ],
+  [
+   "Ce legume ne ajută la învățat?",
+   "legumele verzi",
+   [
+    "chipsurile de cartofi",
+    "cartofii prăjiți",
+    "ketchupul"
+   ],
+   "Legumele verzi au vitamine."
+  ],
+  [
+   "Băuturile energizante sunt bune pentru copii.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Au cofeină; ne fac agitați și strică somnul."
+  ],
+  [
+   "Ce substanță au băuturile energizante?",
+   "cofeină",
+   [
+    "vitamine din fructe proaspete",
+    "calciu din lapte",
+    "fibre din legume"
+   ],
+   "Au cofeină, care nu e bună pentru copii."
+  ],
+  [
+   "Cum ne fac băuturile cu cofeină?",
+   "agitați",
+   [
+    "mai calmi și mai odihniți",
+    "mai înalți și mai puternici",
+    "mai deștepți la matematică"
+   ],
+   "Cofeina ne face agitați."
+  ],
+  [
+   "Ce strică cofeina?",
+   "somnul",
+   [
+    "dinții de lapte, imediat",
+    "pantofii de sport",
+    "caietul"
+   ],
+   "Cofeina strică somnul.",
+   "😴"
+  ],
+  [
+   "Cum e bine să fie cina?",
+   "ușoară",
+   [
+    "foarte grea, cu multă grăsime",
+    "uriașă, cu trei feluri și desert",
+    "din dulciuri"
+   ],
+   "Cina e ușoară.",
+   "🌙"
+  ],
+  [
+   "Când luăm cina?",
+   "nu chiar înainte de culcare",
+   [
+    "chiar în pat, înainte să adormim",
+    "la miezul nopții",
+    "în timpul somnului"
+   ],
+   "Cina nu e chiar înainte de culcare."
+  ],
+  [
+   "Ce e o cină ușoară?",
+   "supa de legume",
+   [
+    "o pizza mare cu salam",
+    "cartofi prăjiți cu maioneză",
+    "o tavă de prăjituri"
+   ],
+   "Supa de legume, omleta, iaurtul cu fructe."
+  ],
+  [
+   "Ce mai poate fi o cină ușoară?",
+   "o omletă",
+   [
+    "o porție de cartofi prăjiți",
+    "o pungă de chipsuri",
+    "un tort"
+   ],
+   "Omleta e o cină ușoară."
+  ],
+  [
+   "Seara bem băuturi cu cofeină.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fără cofeină seara."
+  ],
+  [
+   "Ce mâncăm la prânz, în ziua de școală din lecție?",
+   "paste cu brânză",
+   [
+    "chipsuri și suc",
+    "doar bomboane",
+    "nimic"
+   ],
+   "La prânz, paste cu brânză."
+  ],
+  [
+   "Ce bea copilul la fotbal, în lecție?",
+   "apă",
+   [
+    "suc carbogazos",
+    "băutură energizantă",
+    "cafea"
+   ],
+   "La fotbal bea apă.",
+   "⚽"
+  ],
+  [
+   "Ce mănâncă copilul seara, în lecție?",
+   "supă",
+   [
+    "pizza mare",
+    "chipsuri",
+    "tort"
+   ],
+   "Seara mănâncă supă."
+  ],
+  [
+   "Cine e profesorul din lecție?",
+   "Labo",
+   [
+    "Semi",
+    "Inimi",
+    "Zâna"
+   ],
+   "Labo ne-a învățat ce mâncăm pentru sport, învățat și somn.",
+   "🧪"
+  ],
+  [
+   "Pastele au carbohidrați.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pastele ne dau energie."
+  ],
+  [
+   "Orezul ne dă energie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Orezul are carbohidrați.",
+   "🍚"
+  ],
+  [
+   "Ce aliment din grupa cartofilor dă energie?",
+   "cartoful",
+   [
+    "piperul",
+    "sarea",
+    "oțetul"
+   ],
+   "Cartofii au carbohidrați.",
+   "🥔"
+  ],
+  [
+   "Peștele are proteine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Peștele are proteine și grăsimi bune.",
+   "🐟"
+  ],
+  [
+   "Ce boabe au proteine?",
+   "fasolea",
+   [
+    "boabele de piper",
+    "semințele de măr",
+    "bomboanele"
+   ],
+   "Fasolea are proteine."
+  ],
+  [
+   "Ce lactate au proteine?",
+   "iaurtul și brânza",
+   [
+    "sucul de mere",
+    "ceaiul",
+    "apa"
+   ],
+   "Lactatele au proteine."
+  ],
+  [
+   "Ce ulei e o grăsime sănătoasă?",
+   "uleiul de măsline",
+   [
+    "uleiul ars din tigaie",
+    "uleiul de mașină",
+    "uleiul folosit de zece ori"
+   ],
+   "Uleiul de măsline, în cantități mici."
+  ],
+  [
+   "Ce citrice sunt galbene și acre?",
+   "lămâile",
+   [
+    "bananele",
+    "perele",
+    "merele"
+   ],
+   "Lămâia e un citric.",
+   "🍋"
+  ],
+  [
+   "Ce fruct de pădure e albastru?",
+   "afina",
+   [
+    "zmeura",
+    "căpșuna",
+    "cireașa"
+   ],
+   "Afinele sunt albastre."
+  ],
+  [
+   "Ce fruct de pădure e roșu?",
+   "zmeura",
+   [
+    "afina",
+    "mura",
+    "prunul"
+   ],
+   "Zmeura e roșie."
+  ],
+  [
+   "Ce fruct de pădure e negru?",
+   "mura",
+   [
+    "zmeura",
+    "lămâia",
+    "portocala"
+   ],
+   "Murele sunt negre-mov."
+  ],
+  [
+   "De ce bem apă la sport?",
+   "pierdem apă când transpirăm",
+   [
+    "ca să ne îngrășăm",
+    "ca să dormim pe teren",
+    "nu e nevoie"
+   ],
+   "Corpul pierde apă la efort."
+  ],
+  [
+   "Ce ne ajută să dormim bine?",
+   "o cină ușoară, fără cofeină",
+   [
+    "o cină grea, chiar înainte de somn",
+    "un suc energizant seara",
+    "o ciocolată mare în pat"
+   ],
+   "Cina ușoară ajută somnul."
+  ],
+  [
+   "Ce cină e mai bună: supa de legume sau cartofii prăjiți?",
+   "supa de legume",
+   [
+    "cartofii prăjiți",
+    "amândouă la fel",
+    "niciuna"
+   ],
+   "Supa e ușoară."
+  ],
+  [
+   "Ce fruct ai pune în iaurt seara?",
+   "căpșuni",
+   [
+    "chipsuri",
+    "bomboane",
+    "sare"
+   ],
+   "Iaurt cu fructe e o cină ușoară."
+  ],
+  [
+   "Ce ne dau vitaminele din fructe?",
+   "ne ajută să învățăm și să fim sănătoși",
+   [
+    "ne fac să adormim la ore",
+    "ne strică dinții",
+    "ne fac agitați"
+   ],
+   "Vitaminele ne ajută la învățat."
+  ],
+  [
+   "Ce băutură e cea mai bună la antrenament?",
+   "apa",
+   [
+    "sucul carbogazos",
+    "cafeaua",
+    "băutura energizantă"
+   ],
+   "Apa e cea mai bună."
+  ],
+  [
+   "Ce mănânci înainte de un meci, ca să ai energie?",
+   "o banană",
+   [
+    "o pungă de chipsuri",
+    "o băutură energizantă",
+    "o cafea"
+   ],
+   "Banana are carbohidrați."
+  ],
+  [
+   "Ce grupă ne dă energie?",
+   "carbohidrații",
+   [
+    "sarea",
+    "apa",
+    "condimentele"
+   ],
+   "Carbohidrații."
+  ],
+  [
+   "Ce grupă construiește mușchii?",
+   "proteinele",
+   [
+    "zahărul",
+    "sarea",
+    "sucurile"
+   ],
+   "Proteinele."
+  ],
+  [
+   "Ce semințe sunt sănătoase?",
+   "semințele de dovleac",
+   [
+    "bomboanele",
+    "chipsurile",
+    "jeleurile"
+   ],
+   "Semințele au grăsimi bune."
+  ],
+  [
+   "Ce înseamnă să transpiri?",
+   "corpul pierde apă la efort",
+   [
+    "corpul se îngrașă",
+    "corpul doarme",
+    "corpul crește"
+   ],
+   "La sport transpirăm și pierdem apă."
+  ],
+  [
+   "Ce faci după antrenament?",
+   "beau apă",
+   [
+    "beau un suc cu bule",
+    "beau o băutură energizantă",
+    "nu beau nimic"
+   ],
+   "După efort bem apă."
+  ],
+  [
+   "Citricele au vitamine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Citricele au multe vitamine."
+  ],
+  [
+   "Ce aliment are carbohidrați și e fruct?",
+   "banana",
+   [
+    "ouăle",
+    "peștele",
+    "brânza"
+   ],
+   "Fructele au carbohidrați."
+  ],
+  [
+   "Mandarina e un citric.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mandarinele sunt citrice.",
+   "🍊"
+  ],
+  [
+   "Ce citric mare și amărui e numit în lecție?",
+   "grepfrutul",
+   [
+    "ardeiul",
+    "ridichea",
+    "castravetele"
+   ],
+   "Portocale, mandarine, lămâi, grepfrut."
+  ],
+  [
+   "Ce citric e portocaliu și se curăță ușor?",
+   "mandarina",
+   [
+    "cartoful copt",
+    "morcovul fiert",
+    "dovleacul"
+   ],
+   "Mandarina e un citric."
+  ],
+  [
+   "Ce mâncăm ca să avem energie?",
+   "paste",
+   [
+    "sare cu piper",
+    "o cană de apă rece",
+    "un ceai fără zahăr"
+   ],
+   "Pastele au carbohidrați."
+  ],
+  [
+   "Ce faci înainte de somn, după lecție?",
+   "nu beau cofeină",
+   [
+    "beau o cafea mare cu lapte",
+    "beau o băutură energizantă",
+    "mănânc o pizza mare"
+   ],
+   "Fără cofeină seara."
+  ],
+  [
+   "Ce nuci sunt sănătoase, în cantități mici?",
+   "nucile",
+   [
+    "gogoșile cu zahăr",
+    "chipsurile",
+    "cartofii prăjiți"
+   ],
+   "Nucile au grăsimi bune."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce grupe de alimente ne ajută la sport?",
+   "carbohidrații, proteinele și grăsimile sănătoase, plus apa",
+   [
+    "doar dulciurile și sucurile carbogazoase",
+    "doar băuturile energizante cu cofeină",
+    "doar chipsurile și biscuiții"
+   ],
+   "Toate au un rol la sport."
+  ],
+  [
+   "De ce avem nevoie de carbohidrați la sport?",
+   "ne dau energie",
+   [
+    "ne fac să dormim la meci",
+    "ne strică mușchii",
+    "nu avem nevoie"
+   ],
+   "Carbohidrații dau energie."
+  ],
+  [
+   "Care alimente sunt surse de carbohidrați?",
+   "pâine, paste, orez, cartofi, fructe",
+   [
+    "ouă, pește, carne, brânză și iaurt de vacă",
+    "nuci, semințe de dovleac și ulei de măsline",
+    "apă plată, ceai de mentă și apă minerală"
+   ],
+   "Alimentele care dau energie."
+  ],
+  [
+   "Care alimente sunt surse de proteine?",
+   "ouă, pește, carne, lactate, fasole",
+   [
+    "pâine albă, paste, orez și cartofi prăjiți",
+    "apă, ceai fără zahăr, suc de mere și sirop",
+    "zahăr tos, miere de albine și gem de caise"
+   ],
+   "Proteinele construiesc mușchii."
+  ],
+  [
+   "Care alimente sunt surse de grăsimi sănătoase?",
+   "nuci, semințe, pește, ulei de măsline",
+   [
+    "chipsuri, gogoși și cartofi prăjiți",
+    "bomboane și jeleuri",
+    "suc și sirop"
+   ],
+   "Grăsimile bune."
+  ],
+  [
+   "Ce rol au proteinele?",
+   "ajută mușchii să crească",
+   [
+    "ne dau cofeină ca să stăm treji la ore",
+    "ne fac agitați și nu ne lasă să dormim",
+    "ne strică somnul și ne fac să visăm urât"
+   ],
+   "Proteinele construiesc mușchii."
+  ],
+  [
+   "Cum mâncăm grăsimile sănătoase?",
+   "în cantități mici",
+   [
+    "în cantități foarte mari, la fiecare gustare",
+    "deloc",
+    "doar la miezul nopții"
+   ],
+   "Puține, dar bune."
+  ],
+  [
+   "Ce bem în timpul sportului?",
+   "apă, înghițituri mici, des",
+   [
+    "suc carbogazos, o sticlă întreagă",
+    "băutură energizantă cu cofeină",
+    "nimic, ca să alergăm mai ușor"
+   ],
+   "Apa la sport."
+  ],
+  [
+   "Ce alimente ne ajută să învățăm, datorită vitaminelor?",
+   "fructele de pădure, citricele și legumele verzi",
+   [
+    "chipsurile sărate și sucurile carbogazoase cu bule",
+    "bomboanele colorate și jeleurile cu gust de fructe",
+    "băuturile energizante și cafeaua cu mult zahăr"
+   ],
+   "Vitaminele ajută creierul."
+  ],
+  [
+   "De ce nu bem băuturi energizante?",
+   "au cofeină, ne fac agitați și ne strică somnul",
+   [
+    "sunt prea sănătoase pentru copii",
+    "au prea multe vitamine",
+    "sunt prea ieftine"
+   ],
+   "Cofeina nu e pentru copii."
+  ],
+  [
+   "Ce face cofeina în corpul unui copil?",
+   "îl face agitat și îi strică somnul",
+   [
+    "îl face calm, liniștit și foarte bine odihnit",
+    "îi crește mușchii mai repede decât proteinele",
+    "îi dă vitamine pentru creier și pentru ochi"
+   ],
+   "Cofeina strică somnul."
+  ],
+  [
+   "Cum trebuie să fie cina?",
+   "ușoară și nu chiar înainte de culcare",
+   [
+    "grea, chiar înainte de culcare",
+    "doar din dulciuri",
+    "sărită cu totul"
+   ],
+   "Cina ușoară ajută somnul."
+  ],
+  [
+   "Ce cine ușoare propune Labo?",
+   "supă de legume, omletă sau iaurt cu fructe",
+   [
+    "pizza cu salam, cartofi prăjiți și suc carbogazos",
+    "tort de ciocolată, prăjituri cu cremă și cozonac",
+    "chipsuri cu maioneză și o băutură energizantă"
+   ],
+   "Cine ușoare."
+  ],
+  [
+   "De ce nu mâncăm chiar înainte de culcare?",
+   "burtica plină ne împiedică să dormim bine",
+   [
+    "ca să ne fie foame noaptea",
+    "pentru că visăm urât de la foame",
+    "nu contează ora"
+   ],
+   "Corpul are nevoie de timp să digere."
+  ],
+  [
+   "Ce meniu are ziua din lecție?",
+   "paste cu brânză la prânz, apă la fotbal, supă seara",
+   [
+    "pizza la prânz, suc la fotbal, tort seara",
+    "nimic la prânz, cafea seara",
+    "chipsuri toată ziua"
+   ],
+   "Meniul echilibrat al zilei."
+  ],
+  [
+   "De ce pastele cu brânză sunt bune la prânz, înainte de fotbal?",
+   "pastele dau energie, brânza dă proteine",
+   [
+    "pentru că sunt foarte grase și ne țin de foame o săptămână",
+    "pentru că au cofeină și ne fac să alergăm mai repede",
+    "pentru că sunt dulciuri și ne dau poftă de joacă"
+   ],
+   "Energie și proteine."
+  ],
+  [
+   "De ce supa e bună seara?",
+   "e ușoară și ne ajută să dormim bine",
+   [
+    "e foarte grea și ne ține treji",
+    "are cofeină",
+    "are mult zahăr"
+   ],
+   "Supa e o cină ușoară."
+  ],
+  [
+   "Care fructe sunt citrice?",
+   "portocale, mandarine, lămâi, grepfrut",
+   [
+    "afine, zmeură și mure de pădure",
+    "mere, pere și gutui din livadă",
+    "struguri, prune și piersici de vară"
+   ],
+   "Citricele."
+  ],
+  [
+   "Care fructe sunt fructe de pădure?",
+   "afine, zmeură, mure",
+   [
+    "portocale și lămâi",
+    "banane și ananas",
+    "pepeni"
+   ],
+   "Fructele de pădure."
+  ],
+  [
+   "Ce aliment ar fi o gustare bună înainte de teme?",
+   "un pumn de afine",
+   [
+    "o băutură energizantă",
+    "o pungă de chipsuri",
+    "o acadea mare"
+   ],
+   "Afinele au vitamine."
+  ],
+  [
+   "Ce aliment ar fi o gustare bună înainte de antrenament?",
+   "o banană",
+   [
+    "un tort",
+    "o băutură energizantă",
+    "un suc cu bule"
+   ],
+   "Banana dă energie."
+  ],
+  [
+   "Ce aliment ar ajuta mușchii după antrenament?",
+   "un iaurt",
+   [
+    "o acadea",
+    "un suc",
+    "o pungă de chipsuri"
+   ],
+   "Iaurtul are proteine."
+  ],
+  [
+   "De ce mâncăm legume verzi?",
+   "au vitamine care ne ajută să învățăm",
+   [
+    "au cofeină și ne țin treji la ore",
+    "au foarte mult zahăr și ne dau energie rapidă",
+    "nu au nimic bun, le mâncăm doar pentru culoare"
+   ],
+   "Legumele verzi au vitamine."
+  ],
+  [
+   "Ce legume verzi poți mânca?",
+   "spanac, broccoli, salată",
+   [
+    "cartofi prăjiți cu ketchup verde",
+    "chipsuri verzi cu gust de castraveți",
+    "jeleuri verzi cu gust de măr"
+   ],
+   "Legumele verzi."
+  ],
+  [
+   "Ce face corpul când transpiră la sport?",
+   "pierde apă și trebuie să bea",
+   [
+    "se îngrașă",
+    "adoarme",
+    "se răcește brusc și se oprește"
+   ],
+   "Bem apă după transpirație."
+  ],
+  [
+   "Cum bem apă la un meci?",
+   "înghițituri mici, în pauze",
+   [
+    "o sticlă întreagă, dintr-o dată, la final",
+    "deloc, ca să nu ne doară burta",
+    "doar după ce ajungem acasă"
+   ],
+   "Câte puțin, des."
+  ],
+  [
+   "Ce aliment are atât proteine, cât și grăsimi bune?",
+   "peștele",
+   [
+    "zahărul",
+    "apa",
+    "pâinea albă"
+   ],
+   "Peștele are proteine și grăsimi bune."
+  ],
+  [
+   "De ce un copil obosit și agitat seara nu doarme bine?",
+   "poate a băut o băutură cu cofeină",
+   [
+    "pentru că a băut apă după-amiază, la joacă",
+    "pentru că a mâncat supă de legume la cină",
+    "pentru că și-a făcut temele înainte de cină"
+   ],
+   "Cofeina strică somnul."
+  ],
+  [
+   "Ce băutură e potrivită seara?",
+   "apă sau ceai fără cofeină",
+   [
+    "cafea cu lapte și cu zahăr",
+    "o băutură energizantă rece",
+    "un suc carbogazos cu cofeină"
+   ],
+   "Fără cofeină seara."
+  ],
+  [
+   "Ce grupă de alimente lipsește din meniul: pâine, paste, orez?",
+   "proteinele",
+   [
+    "carbohidrații",
+    "nicio grupă",
+    "dulciurile"
+   ],
+   "Toate trei sunt carbohidrați."
+  ],
+  [
+   "Ce aliment din meniu adaugă proteine la paste?",
+   "brânza",
+   [
+    "sarea",
+    "uleiul",
+    "ketchupul"
+   ],
+   "Brânza are proteine."
+  ],
+  [
+   "Ce fruct ne dă și energie, și vitamine?",
+   "banana",
+   [
+    "ardeiul iute",
+    "ceapa",
+    "usturoiul"
+   ],
+   "Banana e un fruct energizant."
+  ],
+  [
+   "Ce greșeală face un copil care bea o băutură energizantă înainte de culcare?",
+   "nu va dormi bine din cauza cofeinei",
+   [
+    "nicio greșeală, așa doarme mai bine noaptea",
+    "doarme mai bine și visează frumos",
+    "se odihnește mai mult și se trezește vesel"
+   ],
+   "Cofeina strică somnul."
+  ],
+  [
+   "Ce aliment din lecție ajută și la sport, și la învățat?",
+   "fructele",
+   [
+    "băuturile energizante",
+    "chipsurile",
+    "sucurile"
+   ],
+   "Fructele au și carbohidrați, și vitamine."
+  ],
+  [
+   "Ce mâncăm ca să avem mușchi puternici?",
+   "ouă, pește, fasole",
+   [
+    "bomboane colorate și acadele",
+    "suc de portocale cu bule",
+    "chipsuri și biscuiți sărați"
+   ],
+   "Proteinele."
+  ],
+  [
+   "Ce mâncăm ca să avem energie la joacă?",
+   "pâine, paste, orez",
+   [
+    "apă plată și ceai de mentă",
+    "sare, piper și boia dulce",
+    "nimic, ca să alergăm mai ușor"
+   ],
+   "Carbohidrații."
+  ],
+  [
+   "De ce uleiul de măsline îl folosim puțin?",
+   "e o grăsime, chiar dacă e sănătoasă",
+   [
+    "pentru că e interzis copiilor de lege",
+    "pentru că nu are deloc gust și miros",
+    "pentru că e o băutură, nu un aliment"
+   ],
+   "Grăsimile, puține."
+  ],
+  [
+   "Ce cină ar ajuta un copil care are concurs a doua zi?",
+   "o omletă cu legume, la timp",
+   [
+    "o pizza mare la miezul nopții",
+    "o băutură energizantă",
+    "o pungă de chipsuri"
+   ],
+   "Cina ușoară și somnul bun."
+  ],
+  [
+   "Ce face somnul bun pentru un copil?",
+   "îl odihnește pentru școală și sport",
+   [
+    "îl face mai obosit și mai supărat dimineața",
+    "îl face agitat și nu se poate concentra",
+    "nu face nimic, somnul nu contează deloc"
+   ],
+   "Somnul ne reface."
+  ],
+  [
+   "Ce fruct ai alege pentru vitamine iarna?",
+   "o portocală",
+   [
+    "o pungă de chipsuri",
+    "o acadea",
+    "un suc carbogazos"
+   ],
+   "Citricele iarna."
+  ],
+  [
+   "Ce citric e acru și se pune în ceai?",
+   "lămâia",
+   [
+    "banana",
+    "mărul",
+    "strugurele"
+   ],
+   "Lămâia în ceai."
+  ],
+  [
+   "Ce aliment din grupa fasolei ajută mușchii?",
+   "fasolea",
+   [
+    "zahărul",
+    "uleiul",
+    "apa"
+   ],
+   "Fasolea are proteine."
+  ],
+  [
+   "De ce cartofii sunt buni la sport?",
+   "au carbohidrați care dau energie",
+   [
+    "au cofeină, ca băuturile energizante",
+    "au foarte multă sare, care dă putere",
+    "sunt mereu prăjiți și foarte grași"
+   ],
+   "Cartofii fierți sau copți dau energie."
+  ],
+  [
+   "Ce mănânci după școală, înainte de teme?",
+   "un măr și câteva nuci",
+   [
+    "o băutură energizantă",
+    "o pungă de chipsuri",
+    "nimic"
+   ],
+   "Vitamine și grăsimi bune."
+  ],
+  [
+   "Ce faci dacă ți-e sete în timpul meciului?",
+   "beau câteva înghițituri de apă în pauză",
+   [
+    "aștept să se termine meciul, apoi beau mult",
+    "beau un suc carbogazos mare, cu multe bule",
+    "beau o băutură energizantă, ca să alerg mai repede"
+   ],
+   "Apa la sport."
+  ],
+  [
+   "De ce fructele de pădure sunt bune pentru învățat?",
+   "au vitamine",
+   [
+    "au cofeină",
+    "au sare multă",
+    "au grăsimi rele"
+   ],
+   "Vitaminele ajută."
+  ],
+  [
+   "Ce nu ar trebui să bea un copil seara?",
+   "băuturi cu cofeină",
+   [
+    "apă",
+    "lapte cald",
+    "ceai de mușețel fără cofeină"
+   ],
+   "Cofeina strică somnul."
+  ],
+  [
+   "Ce aliment are proteine?",
+   "peștele",
+   [
+    "pâinea",
+    "orezul fiert cu sare",
+    "cartofii copți în coajă"
+   ],
+   "Peștele are proteine."
+  ],
+  [
+   "Ce aliment are carbohidrați?",
+   "orezul",
+   [
+    "ouăle",
+    "peștele la grătar",
+    "brânza de vaci"
+   ],
+   "Orezul dă energie."
+  ],
+  [
+   "Ce băutură NU e pentru copii?",
+   "băutura energizantă",
+   [
+    "apa plată din sticlă",
+    "laptele cald de seară",
+    "ceaiul de mușețel fără cofeină"
+   ],
+   "Are cofeină."
+  ],
+  [
+   "Ce fruct de pădure e albastru și mic?",
+   "afina",
+   [
+    "portocala mare și zemoasă",
+    "grepfrutul amărui",
+    "lămâia acră"
+   ],
+   "Afinele sunt fructe de pădure."
+  ],
+  [
+   "Ce faci înainte de un antrenament lung?",
+   "umplu sticla cu apă",
+   [
+    "cumpăr o băutură energizantă",
+    "beau o cafea mare",
+    "iau o pungă de chipsuri"
+   ],
+   "Apa la sport."
+  ],
+  [
+   "Ce cină ușoară are ouă?",
+   "omleta cu legume",
+   [
+    "supa de legume, fără ouă",
+    "iaurtul",
+    "salata de fructe cu banană"
+   ],
+   "Omleta e din ouă."
+  ],
+  [
+   "Ce substanță din băuturile energizante strică somnul?",
+   "cofeina",
+   [
+    "vitamina din portocale",
+    "calciul",
+    "fibrele din mere"
+   ],
+   "Cofeina strică somnul."
+  ],
+  [
+   "Ce grupă e uleiul de măsline?",
+   "grăsimi sănătoase",
+   [
+    "carbohidrați",
+    "proteine, ca ouăle",
+    "vitamine, ca afinele"
+   ],
+   "Uleiul de măsline e o grăsime bună."
+  ]
+ ],
+ "greu": [
+  [
+   "Andrei are meci de fotbal la ora 17. Ce prânz îl ajută?",
+   "paste cu brânză",
+   [
+    "o băutură energizantă",
+    "o pungă de chipsuri",
+    "o porție uriașă de prăjituri"
+   ],
+   "Paste pentru energie, brânză pentru proteine."
+  ],
+  [
+   "Ce greșeală face Mihai, care bea o băutură energizantă înainte de test?",
+   "cofeina îl face agitat și nu se poate concentra",
+   [
+    "nicio greșeală, așa învață mai bine și ia notă mare",
+    "trebuia să bea două băuturi, ca să fie și mai atent",
+    "trebuia să bea o cafea mare, ca să nu adoarmă la test"
+   ],
+   "Cofeina ne face agitați."
+  ],
+  [
+   "Elena mănâncă la 22:00 o pizza mare și apoi se culcă. Ce poate observa?",
+   "doarme mai prost, cu burtica plină",
+   [
+    "doarme mult mai bine, ca un bebeluș",
+    "se trezește mai odihnită ca de obicei",
+    "nimic, nu contează ce mâncăm seara"
+   ],
+   "Cina grea și târzie strică somnul."
+  ],
+  [
+   "Ce cină i-ai recomanda Elenei?",
+   "o supă de legume sau o omletă, mai devreme",
+   [
+    "o pizza și mai mare, mâncată mai târziu",
+    "o băutură energizantă rece, înainte de somn",
+    "un tort cu cremă, ca să doarmă dulce"
+   ],
+   "Cina ușoară, la timp."
+  ],
+  [
+   "Care meniu e cel mai potrivit pentru o zi cu sport și învățat?",
+   "iaurt cu afine, paste cu brânză, apă, supă seara",
+   [
+    "suc, chipsuri, băutură energizantă",
+    "cafea, prăjituri, pizza la miezul nopții",
+    "nimic dimineața, mult seara"
+   ],
+   "Meniul echilibrat."
+  ],
+  [
+   "Ce grupă de alimente lipsește dintr-un mic dejun cu pâine și gem?",
+   "proteinele",
+   [
+    "carbohidrații",
+    "dulciurile",
+    "nimic"
+   ],
+   "Adăugăm un ou sau brânză."
+  ],
+  [
+   "Ce ai adăuga la un mic dejun cu pâine, ca să ai și proteine?",
+   "un ou fiert",
+   [
+    "mai mult gem",
+    "o bomboană",
+    "un suc"
+   ],
+   "Oul are proteine."
+  ],
+  [
+   "De ce copiii nu beau băuturi energizante, chiar dacă scrie că dau energie?",
+   "au cofeină care îi face agitați și le strică somnul",
+   [
+    "au prea multe vitamine și le fac rău copiilor",
+    "sunt prea scumpe pentru buzunarul copiilor",
+    "sunt prea sănătoase și le fac prea puternici"
+   ],
+   "Energia bună vine din mâncare."
+  ],
+  [
+   "Care pereche grupă – rol e corectă?",
+   "proteine – mușchi",
+   [
+    "carbohidrați – somn",
+    "grăsimi – cofeină",
+    "apă – mușchi mai mari"
+   ],
+   "Proteinele ajută mușchii."
+  ],
+  [
+   "Care pereche grupă – rol e greșită?",
+   "carbohidrați – cofeină",
+   [
+    "carbohidrați – energie",
+    "proteine – mușchi",
+    "apă – hidratare"
+   ],
+   "Carbohidrații dau energie, nu cofeină."
+  ],
+  [
+   "Ioana învață pentru un concurs. Ce gustare o ajută mai mult?",
+   "un castron cu zmeură și mure",
+   [
+    "o băutură energizantă rece, cu cofeină",
+    "o pungă mare de jeleuri colorate",
+    "o cola rece, cu gheață și lămâie"
+   ],
+   "Fructele de pădure au vitamine."
+  ],
+  [
+   "De ce gustarea cu zmeură e mai bună decât jeleurile cu gust de zmeură?",
+   "zmeura are vitamine, jeleurile au doar zahăr",
+   [
+    "jeleurile au mai multe vitamine decât zmeura adevărată",
+    "sunt la fel, pentru că au același gust de zmeură",
+    "zmeura are cofeină, iar jeleurile nu au deloc"
+   ],
+   "Fructele adevărate."
+  ],
+  [
+   "Un copil aleargă o oră la soare. Ce are nevoie cel mai mult?",
+   "apă",
+   [
+    "băutură energizantă",
+    "cafea",
+    "suc cu bule"
+   ],
+   "Corpul pierde apă la efort."
+  ],
+  [
+   "Ce aliment are și carbohidrați, și proteine?",
+   "fasolea",
+   [
+    "zahărul",
+    "uleiul",
+    "apa"
+   ],
+   "Fasolea are amândouă."
+  ],
+  [
+   "Ce cină e mai potrivită înainte de o zi de școală?",
+   "iaurt cu fructe la ora 19",
+   [
+    "cartofi prăjiți la ora 23",
+    "o băutură energizantă la 22",
+    "ciocolată în pat"
+   ],
+   "Ușoară și la timp."
+  ],
+  [
+   "De ce Labo spune „fără cofeină seara”?",
+   "cofeina ne ține treji și nu dormim bine",
+   [
+    "cofeina ne adoarme prea repede, la masă",
+    "cofeina e o vitamină care se ia doar dimineața",
+    "cofeina ne face mușchii mari peste noapte"
+   ],
+   "Cofeina strică somnul."
+  ],
+  [
+   "Care e diferența dintre energia din paste și cea dintr-o băutură energizantă?",
+   "pastele dau energie bună, băutura are cofeină care ne agită",
+   [
+    "nu e nicio diferență, amândouă sunt la fel de bune pentru copii",
+    "băutura energizantă e mai sănătoasă decât pastele",
+    "pastele au cofeină, iar băutura are doar vitamine"
+   ],
+   "Energia bună vine din mâncare."
+  ],
+  [
+   "Dan bea 3 pahare de apă la antrenament și 2 după. Câte pahare bea în total?",
+   "5",
+   [
+    "3",
+    "6",
+    "1"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "La un antrenament de 60 de minute, copiii fac pauză de apă la fiecare 15 minute. Câte pauze fac?",
+   "4",
+   [
+    "3",
+    "6",
+    "15"
+   ],
+   "60 : 15 = 4."
+  ],
+  [
+   "Ana mănâncă 10 afine dimineața și 15 la gustare. Câte afine a mâncat?",
+   "25",
+   [
+    "15",
+    "20",
+    "5"
+   ],
+   "10 + 15 = 25."
+  ],
+  [
+   "Ce grupă de alimente are rolul principal pentru mușchii unui sportiv?",
+   "proteinele",
+   [
+    "sucurile",
+    "dulciurile",
+    "condimentele"
+   ],
+   "Proteinele construiesc mușchii."
+  ],
+  [
+   "De ce grăsimile sănătoase sunt totuși mâncate în cantități mici?",
+   "sunt foarte bogate și prea multe nu ne fac bine",
+   [
+    "sunt interzise copiilor până la 10 ani",
+    "nu au niciun rol în corpul nostru",
+    "au cofeină și ne țin treji noaptea"
+   ],
+   "Puține, dar bune."
+  ],
+  [
+   "Ce aliment din lecție are grăsimi bune și proteine?",
+   "peștele",
+   [
+    "zahărul",
+    "pâinea albă",
+    "sucul"
+   ],
+   "Peștele."
+  ],
+  [
+   "Ce citric ar putea mânca un copil iarna, pentru vitamine?",
+   "o mandarină",
+   [
+    "o afină din congelator, cu zahăr",
+    "o bomboană cu aromă de lămâie",
+    "un suc cu bule"
+   ],
+   "Mandarinele sunt de sezon iarna."
+  ],
+  [
+   "Ce grupă de alimente sunt pâinea, pastele, orezul și cartofii?",
+   "carbohidrați",
+   [
+    "proteine",
+    "grăsimi",
+    "vitamine"
+   ],
+   "Toate dau energie."
+  ],
+  [
+   "Ce grupă de alimente sunt ouăle, peștele, carnea și fasolea?",
+   "proteine",
+   [
+    "carbohidrați",
+    "grăsimi",
+    "băuturi"
+   ],
+   "Toate ajută mușchii."
+  ],
+  [
+   "Ce grupă de alimente sunt nucile, semințele și uleiul de măsline?",
+   "grăsimi sănătoase",
+   [
+    "carbohidrați",
+    "băuturi",
+    "dulciuri"
+   ],
+   "Grăsimile bune."
+  ],
+  [
+   "Ce aliment NU ajută nici la sport, nici la învățat, nici la somn?",
+   "băutura energizantă cu cofeină",
+   [
+    "apa plată din sticlă",
+    "supa de legume de seară",
+    "afinele de la gustare"
+   ],
+   "Cofeina strică somnul și ne agită."
+  ],
+  [
+   "Ce copil a ales bine?",
+   "Radu: apă la fotbal și supă seara",
+   [
+    "Ion: băutură energizantă la meci, ca să alerge",
+    "Dan: pizza mare la miezul nopții, după film",
+    "Mihai: cola rece înainte de culcare, în pat"
+   ],
+   "Radu a urmat sfaturile."
+  ],
+  [
+   "Ce copil a ales greșit?",
+   "Ion: cola cu cofeină la cină",
+   [
+    "Ana: omletă cu legume la cină, la ora 19",
+    "Elena: apă la sport, în fiecare pauză",
+    "Ioana: afine și zmeură înainte de teme"
+   ],
+   "Cofeina seara strică somnul."
+  ],
+  [
+   "Ce gustare ai lua la un concurs de alergare?",
+   "o banană și o sticlă de apă",
+   [
+    "o băutură energizantă și chipsuri",
+    "o cafea și o prăjitură",
+    "nimic"
+   ],
+   "Energie și apă."
+  ],
+  [
+   "De ce banana e bună înainte de sport?",
+   "are carbohidrați care dau energie",
+   [
+    "are cofeină, ca o cafea mică",
+    "are multă sare și ne ține apa în corp",
+    "are grăsimi rele, care dau putere"
+   ],
+   "Banana dă energie."
+  ],
+  [
+   "De ce supa de legume e potrivită seara, după o zi de sport?",
+   "e ușoară, hidratează și are vitamine",
+   [
+    "e grea și ne ține treji toată noaptea",
+    "are cofeină și ne dă energie pentru noapte",
+    "are foarte mult zahăr și ne îndulcește somnul"
+   ],
+   "Supa e ideală seara."
+  ],
+  [
+   "Ce ar trebui să lipsească din meniul de seară al unui copil?",
+   "băuturile cu cofeină",
+   [
+    "supa caldă de legume",
+    "iaurtul cu fructe de pădure",
+    "omleta cu legume și brânză"
+   ],
+   "Fără cofeină seara."
+  ],
+  [
+   "Ce alimente din lecție ajută creierul la învățat?",
+   "fructele de pădure, citricele, legumele verzi",
+   [
+    "jeleurile colorate și sucurile cu bule",
+    "băuturile energizante cu cofeină",
+    "chipsurile și biscuiții cu cremă"
+   ],
+   "Vitaminele."
+  ],
+  [
+   "Ce face un copil care „mănâncă potrivit pentru sport”?",
+   "mănâncă carbohidrați, proteine, puține grăsimi bune și bea apă",
+   [
+    "bea doar băuturi energizante înainte și după antrenament",
+    "mănâncă doar dulciuri, ca să aibă energie rapidă",
+    "nu mănâncă nimic înainte de sport, ca să fie ușor"
+   ],
+   "Echilibru."
+  ],
+  [
+   "Câte grupe de alimente pentru sport numește lecția?",
+   "3: carbohidrați, proteine, grăsimi sănătoase",
+   [
+    "1: doar dulciurile cu zahăr",
+    "5: toate sunt băuturi",
+    "2: doar apă și suc carbogazos"
+   ],
+   "Plus apa."
+  ],
+  [
+   "Câte tipuri de alimente pentru învățat numește lecția?",
+   "3: fructe de pădure, citrice, legume verzi",
+   [
+    "1: doar bomboanele cu vitamine",
+    "5: toate sunt băuturi dulci",
+    "2: suc carbogazos și chipsuri"
+   ],
+   "Trei tipuri."
+  ],
+  [
+   "Câte cine ușoare propune lecția?",
+   "3: supă de legume, omletă, iaurt cu fructe",
+   [
+    "1: doar pizza cu salam și cașcaval",
+    "5: toate sunt dulciuri cu cremă",
+    "2: cartofi prăjiți și suc carbogazos"
+   ],
+   "Trei cine ușoare."
+  ],
+  [
+   "Ce aliment din meniul lecției e o băutură?",
+   "apa de la fotbal",
+   [
+    "supa de seară",
+    "pastele cu brânză",
+    "brânza"
+   ],
+   "Apa."
+  ],
+  [
+   "Ce ar spune Labo despre un copil care nu bea nimic la un meci de 2 ore?",
+   "ar trebui să bea apă des, pentru că transpiră",
+   [
+    "e foarte bine așa, aleargă mai ușor fără apă",
+    "ar trebui să bea doar la final, o sticlă mare",
+    "ar trebui să bea cafea, ca să fie mai atent la minge"
+   ],
+   "Hidratarea la sport."
+  ],
+  [
+   "Care e cea mai bună ordine a zilei, după lecție?",
+   "mic dejun cu fructe, prânz cu paste, apă la sport, cină ușoară",
+   [
+    "cafea dimineața, chipsuri la prânz, pizza noaptea",
+    "nimic ziua, mult noaptea",
+    "băutură energizantă de trei ori"
+   ],
+   "Meniul echilibrat."
+  ],
+  [
+   "De ce mâncăm diferit pentru sport, învățat și somn?",
+   "fiecare activitate are nevoie de alte alimente",
+   [
+    "pentru că așa e moda în reclame",
+    "nu mâncăm diferit, mâncăm mereu la fel",
+    "ca să cheltuim mai mulți bani pe mâncare"
+   ],
+   "Fiecare are nevoile ei."
+  ],
+  [
+   "Ce aliment ar fi o alegere bună la un mic dejun pentru o zi cu test?",
+   "iaurt cu afine",
+   [
+    "o băutură energizantă",
+    "o pungă de chipsuri",
+    "nimic"
+   ],
+   "Vitamine pentru creier."
+  ],
+  [
+   "Ce face apa pentru un copil care învață?",
+   "îl ajută să fie atent și să nu obosească",
+   [
+    "îl face agitat și nu-l lasă să stea în bancă",
+    "îl adoarme la ore, pe caiet",
+    "nu face nimic, apa nu contează la învățat"
+   ],
+   "Hidratarea ajută și la învățat."
+  ],
+  [
+   "Ce bea Dan la meciul de fotbal, după lecție?",
+   "apă",
+   [
+    "o băutură energizantă rece",
+    "un suc carbogazos cu gheață",
+    "o cafea cu lapte"
+   ],
+   "La fotbal bem apă."
+  ],
+  [
+   "Ce gustare îl ajută pe Radu la teme?",
+   "o mandarină",
+   [
+    "o cola mare cu cofeină",
+    "o pungă de jeleuri colorate",
+    "o băutură energizantă"
+   ],
+   "Citricele au vitamine."
+  ],
+  [
+   "La ora 20 Ana are foame. Ce mănâncă?",
+   "un iaurt cu fructe",
+   [
+    "o pizza cu salam și cașcaval",
+    "o porție mare de cartofi prăjiți",
+    "o tavă de prăjituri cu cremă"
+   ],
+   "Seara, ceva ușor."
+  ],
+  [
+   "Ce grupă îi lipsește unui prânz doar cu orez și cartofi?",
+   "proteinele",
+   [
+    "carbohidrații, care dau energie",
+    "dulciurile cu cremă",
+    "băuturile energizante"
+   ],
+   "Adăugăm pește sau fasole."
+  ],
+  [
+   "Ce aliment are și vitamine, și carbohidrați?",
+   "o portocală",
+   [
+    "un ou fiert",
+    "o felie de brânză",
+    "o lingură de ulei"
+   ],
+   "Fructele au vitamine și carbohidrați."
+  ],
+  [
+   "Ce ar adăuga Andrei la paste, ca să aibă proteine?",
+   "brânză",
+   [
+    "mai mult ketchup dulce",
+    "mai multă sare",
+    "zahăr tos"
+   ],
+   "Brânza are proteine."
+  ],
+  [
+   "Un copil bea 2 pahare de apă la fiecare din cele 3 pauze ale meciului. Câte pahare bea?",
+   "6",
+   [
+    "5",
+    "3",
+    "2"
+   ],
+   "3 × 2 = 6."
+  ],
+  [
+   "Ce cină e prea grea pentru seară?",
+   "o pizza mare cu salam",
+   [
+    "o supă de legume",
+    "o omletă cu legume",
+    "un iaurt cu fructe"
+   ],
+   "Pizza mare e grea."
+  ],
+  [
+   "Ce citric e cel mai mare dintre cele numite?",
+   "grepfrutul",
+   [
+    "mandarina",
+    "lămâia",
+    "afina"
+   ],
+   "Grepfrutul e mare și amărui."
+  ],
+  [
+   "Ce băutură ar trebui evitată la 21:00?",
+   "ceaiul negru cu cofeină",
+   [
+    "apa plată",
+    "laptele cald",
+    "ceaiul de mușețel"
+   ],
+   "Fără cofeină seara."
+  ]
+ ]
+}

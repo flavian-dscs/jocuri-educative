@@ -1,0 +1,1544 @@
+{
+ "id": "0-educatie-nutritionala-maini-curate-dinti-curati",
+ "titlu": "Mâini curate și dinți curați: igiena înainte, în timpul și după masă",
+ "clasa": 0,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Cu ce spălăm mâinile?",
+   "cu apă și săpun",
+   [
+    "doar cu șervețel",
+    "cu suc dulce"
+   ],
+   "Apa și săpunul curăță mâinile.",
+   "🧼"
+  ],
+  [
+   "Mâinile le spălăm cu apă și...",
+   "săpun",
+   [
+    "nisip",
+    "suc"
+   ],
+   "Săpunul îndepărtează microbii.",
+   "🧼"
+  ],
+  [
+   "Când ne spălăm pe mâini?",
+   "înainte de masă",
+   [
+    "doar duminica seara",
+    "niciodată, nu e nevoie"
+   ],
+   "Înainte de masă, mâinile trebuie curate."
+  ],
+  [
+   "Ce stă pe mâini și nu se vede?",
+   "microbii",
+   [
+    "bomboanele",
+    "nasturii"
+   ],
+   "Microbii sunt foarte mici.",
+   "🦠"
+  ],
+  [
+   "Microbii de pe mâini se văd ușor?",
+   "nu",
+   [
+    "da"
+   ],
+   "Microbii sunt prea mici ca să-i vedem.",
+   "🦠"
+  ],
+  [
+   "Cum ținem unghiile?",
+   "scurte și curate",
+   [
+    "lungi și murdare",
+    "pline de noroi"
+   ],
+   "Sub unghiile lungi se ascunde murdăria.",
+   "🖐️"
+  ],
+  [
+   "Pe ce prosop ne ștergem mâinile?",
+   "pe unul curat",
+   [
+    "pe unul murdar",
+    "pe unul ud de noroi"
+   ],
+   "Prosopul curat nu aduce microbi."
+  ],
+  [
+   "Cum mestecăm mâncarea?",
+   "încet",
+   [
+    "foarte repede",
+    "deloc"
+   ],
+   "Mestecăm încet și bine.",
+   "😋"
+  ],
+  [
+   "Vorbim cu gura plină?",
+   "nu",
+   [
+    "da"
+   ],
+   "Întâi înghițim, apoi vorbim."
+  ],
+  [
+   "Vorbim după ce...",
+   "înghițim",
+   [
+    "mușcăm",
+    "umplem gura"
+   ],
+   "Gura goală, apoi vorbim."
+  ],
+  [
+   "Cum bem apa?",
+   "cu înghițituri mici",
+   [
+    "toată dintr-odată",
+    "cu gura plină de pâine"
+   ],
+   "Bem apa câte puțin.",
+   "💧"
+  ],
+  [
+   "Pe ce ne spălăm după masă?",
+   "pe dinți",
+   [
+    "pe picioare",
+    "pe păr"
+   ],
+   "După masă periem dinții.",
+   "🪥"
+  ],
+  [
+   "Cu ce ne spălăm pe dinți?",
+   "cu periuța",
+   [
+    "cu pieptenele",
+    "cu lingura"
+   ],
+   "Periuța curăță dinții.",
+   "🪥"
+  ],
+  [
+   "Ce facem după fiecare masă?",
+   "periem dinții",
+   [
+    "ne culcăm imediat",
+    "mâncăm bomboane multe"
+   ],
+   "Dinții curați sunt sănătoși.",
+   "🦷"
+  ],
+  [
+   "Ce facem înainte să atingem mâncarea?",
+   "ne spălăm pe mâini",
+   [
+    "mângâiem pisica",
+    "ne jucăm cu mingea"
+   ],
+   "Întâi mâinile curate.",
+   "🧼"
+  ],
+  [
+   "Mâinile par curate. Le spălăm totuși înainte de masă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Pe mâini sunt microbi pe care nu îi vedem."
+  ],
+  [
+   "Ce frecăm cu săpun?",
+   "palmele",
+   [
+    "cotul",
+    "doar genunchii"
+   ],
+   "Frecăm palmele, degetele și unghiile.",
+   "🖐️"
+  ],
+  [
+   "După ce frecăm cu săpun, ce facem?",
+   "clătim",
+   [
+    "mâncăm",
+    "ne jucăm"
+   ],
+   "Clătim spuma cu apă.",
+   "🚰"
+  ],
+  [
+   "După ce clătim mâinile, ce facem?",
+   "le ștergem",
+   [
+    "le murdărim",
+    "le lingem"
+   ],
+   "Ne ștergem pe un prosop curat."
+  ],
+  [
+   "Ce folosim ca să ne ștergem mâinile?",
+   "prosopul",
+   [
+    "perdeaua",
+    "haina"
+   ],
+   "Prosopul curat e pentru mâini."
+  ],
+  [
+   "Unde se ascunde ușor murdăria?",
+   "sub unghii",
+   [
+    "în nas",
+    "în buzunar"
+   ],
+   "Sub unghii stă murdăria.",
+   "🖐️"
+  ],
+  [
+   "De la ce robinet luăm apă pentru mâini?",
+   "de la chiuvetă",
+   [
+    "de la cadă cu jucării",
+    "din găleata cu noroi"
+   ],
+   "La chiuvetă ne spălăm pe mâini.",
+   "🚰"
+  ],
+  [
+   "Ce ne arată Labo cu 🦠?",
+   "un microb",
+   [
+    "o floare",
+    "o minge"
+   ],
+   "🦠 este un microb.",
+   "🦠"
+  ],
+  [
+   "Ce cântăm cât ne spălăm pe mâini?",
+   "„La mulți ani”",
+   [
+    "nimic, ne grăbim",
+    "un cântec de leagăn"
+   ],
+   "Cântăm „La mulți ani” de două ori.",
+   "🎵"
+  ],
+  [
+   "De câte ori cântăm „La mulți ani” când ne spălăm?",
+   "de 2 ori",
+   [
+    "o dată",
+    "de 10 ori"
+   ],
+   "Așa ne spălăm destul timp.",
+   "🎵"
+  ],
+  [
+   "Ce periem după masă?",
+   "dinții",
+   [
+    "unghiile",
+    "părul"
+   ],
+   "Dinții se periază după masă.",
+   "🦷"
+  ],
+  [
+   "Cum periem dinții?",
+   "sus și jos",
+   [
+    "doar o dată",
+    "doar în față"
+   ],
+   "Periem sus și jos, pe toate părțile.",
+   "🪥"
+  ],
+  [
+   "După periat, ce facem cu gura?",
+   "o clătim",
+   [
+    "o închidem cu mâncare",
+    "nimic"
+   ],
+   "Clătim gura cu apă.",
+   "💧"
+  ],
+  [
+   "Ce înghițim înainte să vorbim?",
+   "mâncarea",
+   [
+    "cuvintele",
+    "furculița"
+   ],
+   "Întâi înghițim mâncarea, apoi vorbim."
+  ],
+  [
+   "Care e ordinea la masă: mestec, înghit, apoi...?",
+   "vorbesc",
+   [
+    "mușc iar",
+    "cânt"
+   ],
+   "Vorbim după ce am înghițit."
+  ],
+  [
+   "Ne spălăm pe mâini după masă?",
+   "da",
+   [
+    "nu"
+   ],
+   "După masă, spălăm iar mâinile."
+  ],
+  [
+   "Cu ce mâini atingem mâncarea?",
+   "cu mâini curate",
+   [
+    "cu mâini murdare",
+    "cu mâini cu noroi"
+   ],
+   "Mâinile murdare aduc microbi."
+  ],
+  [
+   "După ce ne jucăm afară, înainte de masă...",
+   "spălăm mâinile",
+   [
+    "mâncăm direct",
+    "ne ștergem pe haine"
+   ],
+   "Afară mâinile se murdăresc.",
+   "🧼"
+  ],
+  [
+   "Unghiile lungi ascund...",
+   "murdărie",
+   [
+    "bomboane",
+    "lumină"
+   ],
+   "Unghiile lungi strâng murdărie."
+  ],
+  [
+   "Ce vrea Labo să avem la masă?",
+   "mâini curate",
+   [
+    "mâini lipicioase",
+    "mâini cu cretă"
+   ],
+   "Mâncăm cu mâinile curate."
+  ],
+  [
+   "Ce facem cu săpunul pe mâini?",
+   "facem spumă",
+   [
+    "îl mâncăm",
+    "îl aruncăm la gunoi"
+   ],
+   "Frecăm până face spumă.",
+   "🧼"
+  ],
+  [
+   "Mâncăm repede-repede, fără să mestecăm?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mestecăm încet fiecare bucățică."
+  ],
+  [
+   "Ce face burtica cu mâncarea bine mestecată?",
+   "o digeră",
+   [
+    "o aruncă afară",
+    "o pierde pe drum"
+   ],
+   "Mâncarea mestecată se digeră ușor."
+  ],
+  [
+   "Ce ținem curat ca să avem un zâmbet frumos?",
+   "dinții",
+   [
+    "pantofii",
+    "jucăriile"
+   ],
+   "Dinții periați strălucesc.",
+   "😁"
+  ],
+  [
+   "Cine ne ajută la spălatul dinților?",
+   "periuța și pasta",
+   [
+    "lingura și cana",
+    "pieptenele și pana"
+   ],
+   "Periuța și pasta curăță dinții.",
+   "🪥"
+  ],
+  [
+   "Bem apa dintr-odată, toată cana?",
+   "nu",
+   [
+    "da"
+   ],
+   "O bem cu înghițituri mici.",
+   "💧"
+  ],
+  [
+   "Ce mușcăm la masă?",
+   "bucăți mici",
+   [
+    "bucăți uriașe",
+    "furculița"
+   ],
+   "Bucățile mici se mestecă ușor."
+  ],
+  [
+   "Ce facem înainte să ajutăm la gătit?",
+   "spălăm mâinile",
+   [
+    "ne jucăm",
+    "mângâiem câinele vecinului"
+   ],
+   "Mâinile curate la pregătirea mâncării."
+  ],
+  [
+   "Cum se numește obiectul 🪥?",
+   "periuță",
+   [
+    "pieptene",
+    "lingură"
+   ],
+   "🪥 este periuța de dinți.",
+   "🪥"
+  ],
+  [
+   "Cum se numește obiectul 🧼?",
+   "săpun",
+   [
+    "burete de vase",
+    "biscuit"
+   ],
+   "🧼 este săpunul.",
+   "🧼"
+  ],
+  [
+   "Ce spălăm cu apă și săpun?",
+   "mâinile",
+   [
+    "caietul",
+    "creionul"
+   ],
+   "Mâinile se spală cu apă și săpun.",
+   "🖐️"
+  ],
+  [
+   "Ce înseamnă dinți curați?",
+   "dinți sănătoși",
+   [
+    "dinți care dor",
+    "dinți strâmbi"
+   ],
+   "Dinții curați rămân sănătoși.",
+   "🦷"
+  ],
+  [
+   "Clătim mâinile cu...",
+   "apă",
+   [
+    "lapte",
+    "suc"
+   ],
+   "Clătim spuma cu apă curată.",
+   "🚰"
+  ],
+  [
+   "După ce mângâiem pisica, mâinile sunt...",
+   "murdare",
+   [
+    "curate",
+    "parfumate"
+   ],
+   "Pe blana pisicii sunt microbi.",
+   "🐈"
+  ],
+  [
+   "După ce mergem la toaletă, ce facem?",
+   "spălăm mâinile",
+   [
+    "mâncăm un biscuit",
+    "dormim"
+   ],
+   "Mereu mâini spălate după toaletă."
+  ],
+  [
+   "Unde punem prosopul după folosire?",
+   "la locul lui",
+   [
+    "pe jos",
+    "în farfuria de supă"
+   ],
+   "Prosopul stă curat la locul lui."
+  ],
+  [
+   "Ce e bine să facem la masă?",
+   "să stăm liniștiți",
+   [
+    "să alergăm în jurul mesei",
+    "să strigăm la frați"
+   ],
+   "La masă mâncăm liniștiți."
+  ],
+  [
+   "Ce facem cu periuța după masă?",
+   "periem dinții",
+   [
+    "ne pieptănăm părul",
+    "desenăm"
+   ],
+   "Periuța e pentru dinți.",
+   "🪥"
+  ],
+  [
+   "Cine ne învață azi despre curățenie?",
+   "Labo",
+   [
+    "Mihai",
+    "bunica"
+   ],
+   "Labo e profesorul lecției."
+  ],
+  [
+   "Cu mâini murdare apucăm mâncarea?",
+   "nu",
+   [
+    "da"
+   ],
+   "Întâi ne spălăm pe mâini."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce trei lucruri facem când ne spălăm pe mâini?",
+   "frecăm, clătim, ștergem",
+   [
+    "clătim, mâncăm, dormim",
+    "ștergem, frecăm, alergăm"
+   ],
+   "Frecăm cu săpun, clătim, ștergem.",
+   "🧼"
+  ],
+  [
+   "Ce facem prima dată când ne spălăm pe mâini?",
+   "frecăm cu săpun",
+   [
+    "ne ștergem",
+    "ne uscăm la soare"
+   ],
+   "Întâi frecăm cu apă și săpun."
+  ],
+  [
+   "Ce facem ultima dată când ne spălăm pe mâini?",
+   "ne ștergem",
+   [
+    "frecăm cu săpun",
+    "deschidem robinetul"
+   ],
+   "La final ne ștergem pe prosop."
+  ],
+  [
+   "De ce ne spălăm pe mâini, chiar dacă par curate?",
+   "au microbi nevăzuți",
+   [
+    "ca să fie ude",
+    "ca să miroasă a flori"
+   ],
+   "Microbii nu se văd, dar sunt acolo.",
+   "🦠"
+  ],
+  [
+   "Ce frecăm bine, pe lângă palme?",
+   "degetele, unghiile",
+   [
+    "doar cotul",
+    "doar încheietura mâinii"
+   ],
+   "Frecăm palmele, degetele, unghiile."
+  ],
+  [
+   "De ce ținem unghiile scurte?",
+   "ca să fie curate",
+   [
+    "ca să zgâriem",
+    "ca să crească mai frumos"
+   ],
+   "Sub unghiile scurte stă mai puțină murdărie."
+  ],
+  [
+   "De ce mestecăm încet?",
+   "ca să digerăm bine",
+   [
+    "ca să terminăm primii",
+    "ca să vorbim mult"
+   ],
+   "Mâncarea alunecă ușor și se digeră bine."
+  ],
+  [
+   "De ce nu vorbim cu gura plină?",
+   "ne putem îneca",
+   [
+    "nu ne aude nimeni",
+    "mâncarea se răcește"
+   ],
+   "Întâi înghițim, apoi vorbim."
+  ],
+  [
+   "Cum bem un pahar cu apă?",
+   "câte puțin",
+   [
+    "tot dintr-odată",
+    "cu gura plină"
+   ],
+   "Înghițituri mici, încet.",
+   "💧"
+  ],
+  [
+   "Când periem dinții?",
+   "după fiecare masă",
+   [
+    "o dată pe lună",
+    "doar de sărbători"
+   ],
+   "După fiecare masă periem dinții.",
+   "🪥"
+  ],
+  [
+   "Ce facem după masă cu mâinile?",
+   "le spălăm iar",
+   [
+    "le ștergem pe haine",
+    "le lingem"
+   ],
+   "După masă spălăm din nou mâinile."
+  ],
+  [
+   "Cât frecăm mâinile cu săpun?",
+   "cât 2 cântece",
+   [
+    "o clipă",
+    "până se usucă singure"
+   ],
+   "Cântăm „La mulți ani” de 2 ori.",
+   "🎵"
+  ],
+  [
+   "Ce greșește Ana: mănâncă fără să se spele pe mâini?",
+   "nu se spală",
+   [
+    "mestecă încet",
+    "bea apă puțin"
+   ],
+   "Înainte de masă ne spălăm pe mâini."
+  ],
+  [
+   "Ce greșește Radu: vorbește cu gura plină?",
+   "nu înghite întâi",
+   [
+    "mestecă bine, încet",
+    "se spală"
+   ],
+   "Vorbim după ce înghițim."
+  ],
+  [
+   "Ce greșește Ioana: bea tot paharul dintr-odată?",
+   "bea prea repede",
+   [
+    "bea apă, nu suc",
+    "stă frumos la masă"
+   ],
+   "Apa se bea cu înghițituri mici.",
+   "💧"
+  ],
+  [
+   "Mihai mănâncă și pleacă la joacă. Ce a uitat?",
+   "periatul dinților",
+   [
+    "mingea",
+    "să alerge mai repede"
+   ],
+   "După masă periem dinții.",
+   "🪥"
+  ],
+  [
+   "Ce aduc mâinile murdare pe mâncare?",
+   "microbi",
+   [
+    "vitamine",
+    "gust bun"
+   ],
+   "Microbii trec de pe mâini pe mâncare.",
+   "🦠"
+  ],
+  [
+   "Ce facem după ce ne jucăm în parc, înainte de gustare?",
+   "ne spălăm pe mâini",
+   [
+    "mâncăm repede",
+    "ne ștergem pe bluză"
+   ],
+   "Din parc venim cu mâinile murdare."
+  ],
+  [
+   "Care e ordinea bună?",
+   "mâini, masă, dinți",
+   [
+    "masă, joacă",
+    "dinți, joacă, masă, mâini"
+   ],
+   "Înainte, în timpul și după masă."
+  ],
+  [
+   "Ce facem înainte de masă?",
+   "spălăm mâinile",
+   [
+    "periem dinții cu pastă",
+    "ne culcăm puțin"
+   ],
+   "Înainte de masă: mâini curate."
+  ],
+  [
+   "Ce facem în timpul mesei?",
+   "mestecăm încet",
+   [
+    "periem dinții",
+    "ne spălăm pe mâini"
+   ],
+   "La masă: mestecăm încet."
+  ],
+  [
+   "Ce facem după masă?",
+   "periem dinții",
+   [
+    "ne murdărim mâinile",
+    "mai mâncăm ceva"
+   ],
+   "După masă: dinți periați."
+  ],
+  [
+   "Care pereche e bună pentru dinți?",
+   "periuță și pastă",
+   [
+    "săpun și prosop mare",
+    "cană"
+   ],
+   "Periuța și pasta curăță dinții.",
+   "🪥"
+  ],
+  [
+   "Care pereche e bună pentru mâini?",
+   "apă și săpun",
+   [
+    "periuță și pastă",
+    "furculiță și cuțit"
+   ],
+   "Mâinile le spălăm cu apă și săpun.",
+   "🧼"
+  ],
+  [
+   "Unde periem dinții?",
+   "pe toate părțile",
+   [
+    "doar în față",
+    "doar sus, pe o parte"
+   ],
+   "Periem sus, jos, pe toate părțile.",
+   "🦷"
+  ],
+  [
+   "De ce clătim gura după periat?",
+   "scoatem spuma",
+   [
+    "ca să bem suc dulce",
+    "ca să cântăm"
+   ],
+   "Clătim pasta și resturile."
+  ],
+  [
+   "Prosopul murdar e bun pentru mâini curate?",
+   "nu",
+   [
+    "da"
+   ],
+   "Prosopul murdar aduce microbi înapoi."
+  ],
+  [
+   "Ce nu e bine la masă?",
+   "vorbitul cu gura plină",
+   [
+    "mestecatul încet",
+    "statul drept pe scaun"
+   ],
+   "Vorbim după ce înghițim."
+  ],
+  [
+   "Care obicei e bun?",
+   "spăl mâinile",
+   [
+    "ating mâncarea murdar",
+    "beau apa dintr-odată"
+   ],
+   "Mâinile curate țin microbii departe."
+  ],
+  [
+   "Care obicei NU e bun?",
+   "mănânc repede",
+   [
+    "mestec încet",
+    "periez dinții după masă"
+   ],
+   "Mâncatul în grabă nu e bun."
+  ],
+  [
+   "Cu ce ne ajută săpunul?",
+   "scoate microbii",
+   [
+    "face mâinile lipicioase",
+    "vopsește mâinile"
+   ],
+   "Spuma de săpun ia microbii.",
+   "🧼"
+  ],
+  [
+   "Cum ne spălăm pe mâini, pe scurt?",
+   "cu spumă, apoi clătim",
+   [
+    "doar cu apă rece",
+    "doar ne ștergem"
+   ],
+   "Spumă de săpun, apoi clătire."
+  ],
+  [
+   "Ce ascund unghiile murdare?",
+   "microbi",
+   [
+    "vitamine",
+    "zahăr"
+   ],
+   "Murdăria de sub unghii are microbi."
+  ],
+  [
+   "De ce periem dinții?",
+   "să rămână sănătoși",
+   [
+    "să fie albaștri",
+    "să crească mai repede"
+   ],
+   "Dinții curați nu se strică.",
+   "🦷"
+  ],
+  [
+   "Ce urmează după „mestec”?",
+   "înghit",
+   [
+    "vorbesc cu gura plină",
+    "scuip"
+   ],
+   "Mestec, înghit, apoi vorbesc."
+  ],
+  [
+   "Ce urmează după „înghit”?",
+   "vorbesc",
+   [
+    "mușc cu gura plină",
+    "alerg"
+   ],
+   "După ce înghit, pot vorbi."
+  ],
+  [
+   "Ce facem cu mâncarea înainte s-o înghițim?",
+   "o mestecăm bine",
+   [
+    "o înghițim întreagă",
+    "o ținem în mână"
+   ],
+   "Mestecarea ajută burtica."
+  ],
+  [
+   "Elena a venit de la toaletă. Ce face întâi?",
+   "se spală pe mâini",
+   [
+    "se așază la masă",
+    "ia un biscuit"
+   ],
+   "După toaletă mereu ne spălăm."
+  ],
+  [
+   "Bunica face prăjitură. Ce face întâi?",
+   "se spală pe mâini",
+   [
+    "gustă aluatul cu degetul",
+    "cântă"
+   ],
+   "Înainte de gătit, mâini curate."
+  ],
+  [
+   "Ce nu folosim la spălatul mâinilor?",
+   "suc",
+   [
+    "apă",
+    "săpun"
+   ],
+   "Mâinile se spală cu apă și săpun."
+  ],
+  [
+   "Ce nu folosim la spălatul dinților?",
+   "săpun",
+   [
+    "periuță",
+    "pastă"
+   ],
+   "Dinții se spală cu periuță și pastă."
+  ],
+  [
+   "Ce bem cu înghițituri mici?",
+   "apa",
+   [
+    "pâinea",
+    "merele"
+   ],
+   "Apa o bem câte puțin.",
+   "💧"
+  ],
+  [
+   "Ce mănâncă în bucăți mici și mestecă bine?",
+   "un copil cuminte",
+   [
+    "un copil grăbit",
+    "un copil care vorbește"
+   ],
+   "Mestecăm încet bucăți mici."
+  ],
+  [
+   "Cât de des ne spălăm pe dinți?",
+   "după fiecare masă",
+   [
+    "o dată pe an",
+    "doar când ne dor"
+   ],
+   "Dinții se spală după fiecare masă."
+  ],
+  [
+   "Bucătăria trebuie să fie...",
+   "curată",
+   [
+    "plină de noroi",
+    "plină de jucării"
+   ],
+   "Curățenia ține microbii departe."
+  ],
+  [
+   "Ce facem dacă tușim la masă?",
+   "ne ferim cu cotul",
+   [
+    "tușim pe mâncare",
+    "tușim în farfurie"
+   ],
+   "Protejăm mâncarea de microbi."
+  ],
+  [
+   "Andrei ține unghiile lungi și negre. Ce e bine să facă?",
+   "să le taie",
+   [
+    "să le vopsească roșu",
+    "să le lase așa, lungi"
+   ],
+   "Unghiile scurte și curate sunt sănătoase."
+  ],
+  [
+   "Ce strică dinții dacă nu periem?",
+   "resturile de mâncare",
+   [
+    "apa curată de la robinet",
+    "zâmbetul"
+   ],
+   "Resturile rămase pe dinți îi strică."
+  ],
+  [
+   "Ce ne ajută să ne spălăm destul?",
+   "să cântăm un cântec",
+   [
+    "să ne grăbim",
+    "să ne uităm la televizor"
+   ],
+   "Cântăm „La mulți ani” de două ori."
+  ],
+  [
+   "Ce folosim după ce ne-am șters mâinile?",
+   "mâncăm liniștiți",
+   [
+    "ne murdărim iar",
+    "ne băgăm în noroi"
+   ],
+   "Cu mâinile curate, mâncăm."
+  ],
+  [
+   "Ce înseamnă „mâini curate”?",
+   "mâini spălate",
+   [
+    "mâini ude",
+    "mâini cu parfum de flori"
+   ],
+   "Mâinile curate sunt spălate bine."
+  ],
+  [
+   "Ce mâini ating mâncarea colegilor?",
+   "doar mâini spălate",
+   [
+    "mâini lipicioase",
+    "mâini cu cretă"
+   ],
+   "Mâncarea se atinge doar cu mâini curate."
+  ],
+  [
+   "Cine are dinți sănătoși?",
+   "cine îi periază des",
+   [
+    "cine mănâncă mereu dulciuri",
+    "cine nu îi spală"
+   ],
+   "Periatul ține dinții sănătoși.",
+   "😁"
+  ],
+  [
+   "Pune în ordine: clătim, frecăm, ștergem. Ce e primul?",
+   "frecăm",
+   [
+    "clătim",
+    "ștergem"
+   ],
+   "Întâi frecăm cu săpun."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: ștergem, clătim, frecăm. Ce vine la mijloc?",
+   "clătim",
+   [
+    "ștergem",
+    "frecăm"
+   ],
+   "Frecăm, clătim, apoi ștergem."
+  ],
+  [
+   "Ioana se spală doar cu apă, fără săpun. Ce lipsește?",
+   "săpunul",
+   [
+    "prosopul",
+    "periuța"
+   ],
+   "Săpunul îndepărtează microbii.",
+   "🧼"
+  ],
+  [
+   "Radu se șterge pe pantaloni după spălat. Ce era mai bine?",
+   "un prosop curat",
+   [
+    "să nu se spele",
+    "un prosop murdar"
+   ],
+   "Pantalonii pot avea murdărie."
+  ],
+  [
+   "Ce lipsește: mâini spălate, masă liniștită, ...?",
+   "dinți periați",
+   [
+    "o bomboană",
+    "joacă în noroi"
+   ],
+   "După masă periem dinții."
+  ],
+  [
+   "Ce lipsește: ..., mestec încet, periez dinții?",
+   "spăl mâinile",
+   [
+    "mă culc",
+    "mănânc foarte repede"
+   ],
+   "Înainte de masă, mâinile."
+  ],
+  [
+   "Care obicei e la masă, nu înainte sau după?",
+   "mestec încet",
+   [
+    "spăl mâinile",
+    "periez dinții"
+   ],
+   "La masă mestecăm încet."
+  ],
+  [
+   "Care obicei e după masă?",
+   "periez dinții",
+   [
+    "spăl mâinile întâi",
+    "mestec încet"
+   ],
+   "După masă periem dinții."
+  ],
+  [
+   "Care obicei e înainte de masă?",
+   "spăl mâinile",
+   [
+    "periez dinții",
+    "mestec încet"
+   ],
+   "Înainte de masă: mâini spălate."
+  ],
+  [
+   "Care nu se potrivește la spălatul mâinilor?",
+   "periuța",
+   [
+    "săpunul",
+    "prosopul"
+   ],
+   "Periuța e pentru dinți."
+  ],
+  [
+   "Care nu se potrivește la spălatul dinților?",
+   "prosopul",
+   [
+    "periuța de dinți",
+    "pasta de dinți"
+   ],
+   "Pentru dinți: periuță, pastă, apă."
+  ],
+  [
+   "Mâinile Mariei par curate după joacă. Ce face?",
+   "le spală oricum",
+   [
+    "le suflă",
+    "mănâncă direct din farfurie"
+   ],
+   "Microbii nu se văd.",
+   "🦠"
+  ],
+  [
+   "De ce mâncarea mestecată ajută burtica?",
+   "alunecă ușor",
+   [
+    "e mai rece",
+    "e mai dulce și mai multă"
+   ],
+   "Mâncarea mestecată se digeră bine."
+  ],
+  [
+   "Ce se poate întâmpla dacă vorbim cu gura plină?",
+   "ne înecăm",
+   [
+    "creștem mai repede",
+    "ne doare părul"
+   ],
+   "Întâi înghițim."
+  ],
+  [
+   "De ce bem apa câte puțin?",
+   "să nu ne înecăm",
+   [
+    "să se răcească",
+    "să rămână în pahar"
+   ],
+   "Înghițiturile mici sunt sigure.",
+   "💧"
+  ],
+  [
+   "Andrei a mâncat un măr și pleacă la joacă. Ce uită?",
+   "periatul dinților",
+   [
+    "să alerge",
+    "să mai ia un măr mare"
+   ],
+   "După masă și gustare periem dinții.",
+   "🍎"
+  ],
+  [
+   "Ce înseamnă „mâini curate” la bucătărie?",
+   "mâini și unghii spălate",
+   [
+    "mâini uscate la soare",
+    "mâini cu parfum dulce"
+   ],
+   "Mâinile și unghiile trebuie curate."
+  ],
+  [
+   "De ce nu ne ștergem pe un prosop murdar?",
+   "are microbi",
+   [
+    "e prea moale și pufos",
+    "e prea mare pentru noi"
+   ],
+   "Prosopul murdar strică spălatul."
+  ],
+  [
+   "Ana atinge clanța, apoi vrea pâine. Ce face întâi?",
+   "se spală pe mâini",
+   [
+    "ia pâinea",
+    "suflă în palme și mănâncă"
+   ],
+   "Pe clanțe sunt microbi."
+  ],
+  [
+   "Ce face săpunul cu microbii?",
+   "îi ia cu spuma",
+   [
+    "îi hrănește",
+    "îi face mai mari"
+   ],
+   "Spuma ia microbii, apa îi duce."
+  ],
+  [
+   "De ce cântăm „La mulți ani” de 2 ori?",
+   "să frecăm destul",
+   [
+    "să ne grăbim",
+    "să ne audă vecinii"
+   ],
+   "Spălatul ține destul timp.",
+   "🎵"
+  ],
+  [
+   "Când trebuie să ne spălăm mâinile? Alege varianta completă.",
+   "înainte și după masă",
+   [
+    "doar după masă",
+    "doar dimineața, la trezire"
+   ],
+   "Înainte și după masă."
+  ],
+  [
+   "Care e greșeala: „Mestec, vorbesc, înghit”?",
+   "vorbesc prea devreme",
+   [
+    "mestec mâncarea bine",
+    "înghit mâncarea mestecată"
+   ],
+   "Corect: mestec, înghit, vorbesc."
+  ],
+  [
+   "Care e greșeala: „Șterg, frec, clătesc”?",
+   "șterg prea devreme",
+   [
+    "frec bine cu săpun",
+    "clătesc cu apă curată"
+   ],
+   "Corect: frecăm, clătim, ștergem."
+  ],
+  [
+   "Ce e mai bine după prânz la școală?",
+   "periez dinții",
+   [
+    "mănânc o acadea",
+    "mă culc pe bancă"
+   ],
+   "După fiecare masă, dinți periați."
+  ],
+  [
+   "Ce s-ar întâmpla dacă nu periem dinții deloc?",
+   "s-ar strica",
+   [
+    "ar crește mai mari",
+    "ar fi mai albi"
+   ],
+   "Resturile strică dinții.",
+   "🦷"
+  ],
+  [
+   "Ce poate ascunde o unghie lungă?",
+   "murdărie și microbi",
+   [
+    "vitamine",
+    "apă curată și rece"
+   ],
+   "De aceea unghiile se țin scurte."
+  ],
+  [
+   "Ce e la fel la mâini și la dinți?",
+   "le spălăm",
+   [
+    "le tăiem cu foarfeca",
+    "le pieptănăm dimineața"
+   ],
+   "După masă: mâini spălate, dinți periați."
+  ],
+  [
+   "Care copil mănâncă frumos?",
+   "Dan mestecă încet",
+   [
+    "Ion vorbește mult",
+    "Eva înghite fără să mestece"
+   ],
+   "Mestecăm încet și bine."
+  ],
+  [
+   "Care copil se pregătește bine de masă?",
+   "Sara, cu mâini spălate",
+   [
+    "Vlad, venit din parc",
+    "Ilinca, după ce mângâie pisica"
+   ],
+   "Mâini spălate înainte de masă."
+  ],
+  [
+   "Care copil termină masa bine?",
+   "Matei: dinți periați",
+   [
+    "Tudor fuge direct la joacă",
+    "Alex mai ia trei bomboane"
+   ],
+   "După masă periem dinții."
+  ],
+  [
+   "Ce urmează după „frecăm cu săpun”?",
+   "clătim",
+   [
+    "ne ștergem pe prosop",
+    "mâncăm prânzul"
+   ],
+   "Spuma se clătește cu apă."
+  ],
+  [
+   "Ce urmează după „clătim cu apă”?",
+   "ne ștergem",
+   [
+    "mâncăm",
+    "frecăm din nou cu noroi"
+   ],
+   "La final ne ștergem pe prosop."
+  ],
+  [
+   "Ce urmează după „periem dinții”?",
+   "clătim gura",
+   [
+    "mâncăm iar",
+    "ne culcăm cu pastă"
+   ],
+   "Clătim gura după periat."
+  ],
+  [
+   "Unde avem microbi, chiar dacă nu-i vedem?",
+   "pe mâini",
+   [
+    "pe mâinile spălate bine",
+    "în săpun"
+   ],
+   "Microbii stau pe mâinile nespălate.",
+   "🦠"
+  ],
+  [
+   "Ce e adevărat?",
+   "microbii nu se văd",
+   [
+    "microbii sunt mari",
+    "microbii sunt doar pe pisici"
+   ],
+   "Microbii sunt foarte mici."
+  ],
+  [
+   "Elena bea mult suc repede, fără pauză. Ce o sfătuim?",
+   "apă, câte puțin",
+   [
+    "mai repede",
+    "să bea suc din sticlă mare"
+   ],
+   "Bem cu înghițituri mici."
+  ],
+  [
+   "De ce mâncăm bucăți mici?",
+   "se mestecă ușor",
+   [
+    "se răcesc mai repede",
+    "par să fie mai multe"
+   ],
+   "Bucățile mici se mestecă bine."
+  ],
+  [
+   "Mâinile curate, dar ating mâncarea după ce mângâi câinele. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "După câine ne spălăm din nou.",
+   "🐕"
+  ],
+  [
+   "Unghiile curate se spală cu săpun?",
+   "da",
+   [
+    "nu"
+   ],
+   "Frecăm și unghiile cu săpun."
+  ],
+  [
+   "Ce obicei protejează și colegii la masă?",
+   "tușim în cot",
+   [
+    "vorbim cu gura plină",
+    "atingem farfuriile lor"
+   ],
+   "Microbii nu ajung pe mâncare."
+  ],
+  [
+   "Ce face Labo înainte să guste?",
+   "se spală pe mâini",
+   [
+    "aleargă afară",
+    "se joacă în nisip"
+   ],
+   "Înainte de masă, mâini spălate."
+  ],
+  [
+   "Ce două lucruri spălăm după masă?",
+   "mâinile și dinții",
+   [
+    "părul",
+    "hainele și pantofii"
+   ],
+   "După masă: mâini și dinți."
+  ],
+  [
+   "Ce ar spune Labo dacă mănânci cu mâinile murdare?",
+   "„Spală-te!”",
+   [
+    "„Bravo, ai mâncat repede!”",
+    "„Mai ia o bucată!”"
+   ],
+   "Mâinile se spală înainte de masă."
+  ],
+  [
+   "Care cuvânt lipsește: „Dinții curați sunt dinți ___.”",
+   "sănătoși",
+   [
+    "stricați",
+    "murdari"
+   ],
+   "Curățenia ține dinții sănătoși."
+  ],
+  [
+   "Care cuvânt lipsește: „Mâinile le spălăm cu apă și ___.”",
+   "săpun",
+   [
+    "suc",
+    "cretă"
+   ],
+   "Apa și săpunul curăță mâinile."
+  ],
+  [
+   "Ce înseamnă să mâncăm „încet”?",
+   "fără grabă, mestecând",
+   [
+    "repede",
+    "fără să mestecăm deloc"
+   ],
+   "Încet înseamnă fără grabă."
+  ],
+  [
+   "Ce nu e un obicei de curățenie?",
+   "mâncatul murdar",
+   [
+    "spălatul mâinilor cu săpun",
+    "periatul dinților după masă"
+   ],
+   "Mâncatul cu mâini murdare aduce microbi."
+  ],
+  [
+   "Bianca a periat doar dinții din față. Ce a uitat?",
+   "restul dinților",
+   [
+    "apa",
+    "să mănânce o bomboană"
+   ],
+   "Periem pe toate părțile.",
+   "🦷"
+  ],
+  [
+   "Vlad clătește mâinile fără să frece. E destul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Trebuie să frecăm cu săpun."
+  ],
+  [
+   "Unde păstrăm periuța?",
+   "curată, în pahar",
+   [
+    "pe jos",
+    "în ghiozdan cu mâncare"
+   ],
+   "Periuța stă curată.",
+   "🪥"
+  ],
+  [
+   "De ce nu atingem mâncarea cu mâini murdare?",
+   "din cauza microbilor",
+   [
+    "ca să nu se răcească repede",
+    "ca să rămână mai multă mâncare"
+   ],
+   "Microbii trec pe mâncare."
+  ],
+  [
+   "Pe ce nu e bine să ne ștergem mâinile?",
+   "pe haine",
+   [
+    "pe prosop curat",
+    "pe un șervețel curat"
+   ],
+   "Hainele pot fi murdare."
+  ],
+  [
+   "Ce ar trebui să facă un copil care nu poate ajunge la chiuvetă?",
+   "să ceară ajutor",
+   [
+    "să nu se spele",
+    "să se spele în cană cu suc"
+   ],
+   "Cerem ajutor, dar ne spălăm."
+  ],
+  [
+   "Ce înseamnă „după fiecare masă”?",
+   "de fiecare dată",
+   [
+    "doar seara, înainte de culcare",
+    "doar duminica, la bunica"
+   ],
+   "După mic dejun, prânz și cină."
+  ],
+  [
+   "Ce vrea să ne învețe lecția?",
+   "curățenia la masă",
+   [
+    "graba",
+    "să nu bem apă deloc"
+   ],
+   "Curat înainte, în timpul și după masă."
+  ],
+  [
+   "Ce faci dacă mâncarea îți cade pe jos?",
+   "n-o mai mănânc",
+   [
+    "o mănânc oricum",
+    "o șterg pe haine"
+   ],
+   "De pe jos se lipesc microbi."
+  ]
+ ]
+}

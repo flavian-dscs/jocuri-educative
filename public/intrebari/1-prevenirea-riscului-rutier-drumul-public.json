@@ -1,0 +1,1663 @@
+{
+ "id": "1-prevenirea-riscului-rutier-drumul-public",
+ "titlu": "Drumul public: stradă, șosea, carosabil, trotuar, intersecție",
+ "clasa": 1,
+ "materie": "prevenirea-riscului-rutier",
+ "usor": [
+  [
+   "Cine este Semi?",
+   "un semafor prietenos",
+   [
+    "o trusă de prim ajutor",
+    "un autobuz albastru",
+    "un polițist de la școală"
+   ],
+   "Semi ne învață despre drum.",
+   "🚦"
+  ],
+  [
+   "Pe drum merg doar mașini?",
+   "nu, și oameni",
+   [
+    "da, doar mașini mari și mici",
+    "da, doar autobuze și tramvaie",
+    "da, doar camioane"
+   ],
+   "Pe drum merg mașini, dar și oameni."
+  ],
+  [
+   "Ce este drumul public?",
+   "drumul pe care poate circula oricine",
+   [
+    "drumul din curtea unei case",
+    "drumul doar pentru polițiști",
+    "drumul pe care nu merge nimeni"
+   ],
+   "Oameni, biciclete, mașini."
+  ],
+  [
+   "Pe drumul public poate circula...",
+   "oricine",
+   [
+    "doar mașinile poliției",
+    "doar autobuzele școlii",
+    "nimeni, e închis"
+   ],
+   "Drumul public e pentru toți."
+  ],
+  [
+   "Cum se numește drumul dintre case, din oraș sau din sat?",
+   "stradă",
+   [
+    "șosea lungă printre câmpuri",
+    "curte cu flori",
+    "pădure deasă"
+   ],
+   "Strada e drumul dintre case.",
+   "🏘️"
+  ],
+  [
+   "Drumul dintre casele unui sat sau ale unui oraș este...",
+   "strada",
+   [
+    "pădurea de lângă sat",
+    "râul care curge",
+    "curtea școlii"
+   ],
+   "Strada e drumul dintre case."
+  ],
+  [
+   "Cum se numește drumul care leagă un oraș de alt oraș?",
+   "șosea",
+   [
+    "trotuar îngust",
+    "curte",
+    "bordură"
+   ],
+   "Șoseaua trece printre câmpuri și păduri.",
+   "🛣️"
+  ],
+  [
+   "Drumul care leagă două orașe se numește...",
+   "șosea",
+   [
+    "trotuar pentru pietoni",
+    "curte cu flori",
+    "stradă dintre case"
+   ],
+   "Pe șosea, mașinile merg mai repede."
+  ],
+  [
+   "Pe unde trece șoseaua?",
+   "printre câmpuri și păduri",
+   [
+    "prin mijlocul caselor",
+    "prin curtea școlii",
+    "prin parcul de joacă"
+   ],
+   "Leagă un oraș de altul."
+  ],
+  [
+   "Pe șosea, mașinile merg...",
+   "mai repede",
+   [
+    "mai încet decât pe stradă",
+    "doar cu spatele",
+    "doar noaptea"
+   ],
+   "Șoseaua e între localități."
+  ],
+  [
+   "Partea din mijloc a străzii, pe care merg mașinile, se numește...",
+   "carosabil",
+   [
+    "trotuar pentru pietoni",
+    "bordură de piatră",
+    "curte"
+   ],
+   "Carosabilul e pentru mașini.",
+   "🚗"
+  ],
+  [
+   "Ce parte a străzii este pentru mașini?",
+   "carosabilul",
+   [
+    "trotuarul de pe margine",
+    "curtea casei",
+    "bordura de piatră"
+   ],
+   "Carosabilul e partea din mijloc."
+  ],
+  [
+   "Partea străzii pentru pietoni se numește...",
+   "trotuar",
+   [
+    "carosabil",
+    "intersecție",
+    "șosea"
+   ],
+   "Trotuarul e pentru oamenii care merg pe jos.",
+   "🚶"
+  ],
+  [
+   "Pe ce parte a străzii merg pietonii?",
+   "pe trotuar",
+   [
+    "pe carosabil, printre mașini",
+    "pe mijlocul drumului",
+    "pe bordură, în echilibru"
+   ],
+   "Locul pietonului e pe trotuar."
+  ],
+  [
+   "Unde este trotuarul?",
+   "de o parte și de alta a carosabilului",
+   [
+    "în mijlocul străzii, între mașini",
+    "sub pământ",
+    "pe acoperișul caselor"
+   ],
+   "Trotuarul e pe margini."
+  ],
+  [
+   "Trotuarul este puțin mai...",
+   "sus",
+   [
+    "jos decât carosabilul",
+    "ud",
+    "îngust decât o sfoară"
+   ],
+   "Trotuarul e puțin mai sus decât carosabilul."
+  ],
+  [
+   "Pietonul este omul care...",
+   "merge pe jos",
+   [
+    "conduce mașina",
+    "zboară cu avionul",
+    "merge cu trenul"
+   ],
+   "Când mergi pe jos, ești pieton."
+  ],
+  [
+   "Când merg pe jos, eu sunt...",
+   "pieton",
+   [
+    "șofer",
+    "pilot",
+    "conductor"
+   ],
+   "Pietonul merge pe jos."
+  ],
+  [
+   "Locul pietonului este pe...",
+   "trotuar",
+   [
+    "carosabil",
+    "șosea, pe mijloc",
+    "bordură"
+   ],
+   "Trotuarul e pentru pietoni."
+  ],
+  [
+   "Marginea dintre trotuar și carosabil este...",
+   "bordura",
+   [
+    "zebra",
+    "intersecția",
+    "șoseaua"
+   ],
+   "Bordura ne arată unde se termină locul nostru."
+  ],
+  [
+   "Ce ne arată bordura?",
+   "unde se termină locul nostru",
+   [
+    "unde începe parcul de joacă",
+    "unde stau mașinile parcate",
+    "unde e școala"
+   ],
+   "Acolo ne oprim!"
+  ],
+  [
+   "Ce facem la bordură?",
+   "ne oprim",
+   [
+    "sărim peste ea în fugă",
+    "ne jucăm pe ea",
+    "alergăm pe ea"
+   ],
+   "Bordura ne arată unde se termină trotuarul."
+  ],
+  [
+   "Unde te oprești înainte de carosabil?",
+   "pe trotuar, înainte de bordură",
+   [
+    "în mijlocul străzii",
+    "pe carosabil, lângă mașini",
+    "pe zebră, la mijloc"
+   ],
+   "Bordura e marginea locului nostru."
+  ],
+  [
+   "Toate drumurile au trotuar?",
+   "nu",
+   [
+    "da, toate, peste tot",
+    "da, mai ales la sat",
+    "da, și șoselele"
+   ],
+   "Unele drumuri, mai ales la sat, nu au trotuar."
+  ],
+  [
+   "Pe un drum fără trotuar mergem...",
+   "pe margine, cu un adult",
+   [
+    "pe mijlocul drumului",
+    "printre mașini",
+    "singuri, alergând"
+   ],
+   "Cât mai departe de mașini."
+  ],
+  [
+   "Locul unde se întâlnesc două drumuri este...",
+   "intersecția",
+   [
+    "trotuarul",
+    "bordura",
+    "curtea"
+   ],
+   "Acolo se încrucișează drumurile."
+  ],
+  [
+   "Cum se numește locul unde se încrucișează două drumuri?",
+   "intersecție",
+   [
+    "trotuar pentru pietoni",
+    "bordură de piatră",
+    "curte interioară"
+   ],
+   "În intersecție vin mașini din mai multe părți."
+  ],
+  [
+   "În intersecție vin mașini din...",
+   "mai multe părți",
+   [
+    "o singură parte",
+    "nicio parte",
+    "doar din cer"
+   ],
+   "De aceea suntem foarte atenți."
+  ],
+  [
+   "În intersecție suntem...",
+   "foarte atenți",
+   [
+    "neatenți, ne jucăm",
+    "cu ochii în telefon",
+    "grăbiți, alergăm"
+   ],
+   "Vin mașini din mai multe părți."
+  ],
+  [
+   "În intersecție traversăm doar pe...",
+   "trecerea de pietoni",
+   [
+    "mijlocul intersecției",
+    "oriunde vrem",
+    "printre mașini"
+   ],
+   "Trecerea de pietoni e locul sigur.",
+   "🚸"
+  ],
+  [
+   "Strada are mai multe părți.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Carosabil, trotuar, bordură."
+  ],
+  [
+   "Pietonii merg pe carosabil.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pietonii merg pe trotuar."
+  ],
+  [
+   "Mașinile merg pe carosabil.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Carosabilul e pentru mașini."
+  ],
+  [
+   "Pe drumul public pot merge și biciclete.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Drumul public e pentru oricine."
+  ],
+  [
+   "Ce desenezi la activitate cu un părinte?",
+   "drumul tău de acasă până la școală",
+   [
+    "un castel din povești",
+    "o navă spațială",
+    "un dinozaur"
+   ],
+   "O hartă a drumului tău."
+  ],
+  [
+   "Ce pui pe desenul drumului spre școală?",
+   "casa, școala, străzile și trecerile",
+   [
+    "doar norii și soarele de pe cer",
+    "doar mașinile vecinilor de bloc",
+    "doar copacii din parcul mare"
+   ],
+   "Și trotuarele, și intersecțiile."
+  ],
+  [
+   "Ce face copilul din lecție la final?",
+   "harta drumului său",
+   [
+    "o mașinuță din carton",
+    "un zmeu",
+    "o casă din cuburi"
+   ],
+   "Cu toate trecerile de pietoni."
+  ],
+  [
+   "La ce te gândești despre strada ta?",
+   "are trotuar, câte mașini trec",
+   [
+    "câte flori au vecinii în grădină",
+    "ce culoare au toate casele",
+    "câți câini sunt pe stradă"
+   ],
+   "Și unde e trecerea de pietoni."
+  ],
+  [
+   "Pe strada ta, e bine să știi unde e cea mai apropiată...",
+   "trecere de pietoni",
+   [
+    "cofetărie cu prăjituri",
+    "bancă din parc",
+    "fântână cu apă"
+   ],
+   "Ca să traversezi în siguranță."
+  ],
+  [
+   "Ce poate avea drumul tău spre școală?",
+   "trotuare, intersecții, treceri de pietoni",
+   [
+    "doar munți și râuri",
+    "doar poduri",
+    "doar tuneluri"
+   ],
+   "Toate părțile drumului."
+  ],
+  [
+   "Câte părți ale străzii ai învățat: carosabil, trotuar, bordură?",
+   "trei",
+   [
+    "una",
+    "două",
+    "cinci"
+   ],
+   "Carosabilul, trotuarul și bordura."
+  ],
+  [
+   "Strada e drumul dintre case.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În oraș sau în sat."
+  ],
+  [
+   "Șoseaua e drumul dintre localități.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Leagă un oraș de alt oraș."
+  ],
+  [
+   "Unde mergi dacă ești pieton într-un oraș?",
+   "pe trotuar",
+   [
+    "pe carosabil",
+    "pe linia de tramvai",
+    "pe șosea"
+   ],
+   "Locul pietonului e pe trotuar."
+  ],
+  [
+   "Ce face un pieton atent la bordură?",
+   "se oprește",
+   [
+    "sare în fugă",
+    "se joacă pe ea",
+    "se așază pe ea"
+   ],
+   "Bordura e marginea locului nostru."
+  ],
+  [
+   "Cine merge pe trotuar?",
+   "pietonii",
+   [
+    "mașinile",
+    "camioanele",
+    "autobuzele"
+   ],
+   "Trotuarul e pentru pietoni."
+  ],
+  [
+   "Ce vezi la o intersecție?",
+   "drumuri care se întâlnesc",
+   [
+    "un singur drum drept, fără capăt",
+    "o pădure deasă",
+    "un râu cu pești"
+   ],
+   "Drumurile se încrucișează."
+  ],
+  [
+   "Cu cine mergi pe un drum fără trotuar?",
+   "cu un adult",
+   [
+    "singur, alergând",
+    "cu un prieten mic",
+    "cu cățelul, singur"
+   ],
+   "Adultul te ține în siguranță."
+  ],
+  [
+   "În sat, drumul dintre case se numește tot...",
+   "stradă",
+   [
+    "șosea",
+    "trotuar",
+    "bordură"
+   ],
+   "Strada e drumul dintre case."
+  ],
+  [
+   "Pe ce parte a drumului merge autobuzul?",
+   "pe carosabil",
+   [
+    "pe trotuar, printre oameni",
+    "pe bordură",
+    "prin curtea școlii"
+   ],
+   "Carosabilul e pentru vehicule.",
+   "🚌"
+  ],
+  [
+   "Unde stai când aștepți să traversezi?",
+   "pe trotuar",
+   [
+    "pe carosabil",
+    "pe mijlocul drumului",
+    "pe linia de tramvai"
+   ],
+   "Te oprești înainte de bordură."
+  ],
+  [
+   "Unde se plimbă un pieton cu cățelul?",
+   "pe trotuar",
+   [
+    "pe carosabil, printre mașini",
+    "pe mijlocul intersecției",
+    "pe linia din mijlocul străzii"
+   ],
+   "Locul pietonului e pe trotuar.",
+   "🐕"
+  ],
+  [
+   "Cum se numește un om care merge pe jos pe stradă?",
+   "pieton",
+   [
+    "șofer de autobuz",
+    "mecanic auto",
+    "pilot de avion"
+   ],
+   "Pietonul merge pe jos."
+  ],
+  [
+   "Pe ce merg mașinile într-un oraș?",
+   "pe stradă",
+   [
+    "pe trotuarul din fața blocului",
+    "prin parcul de joacă",
+    "prin curtea școlii"
+   ],
+   "Pe carosabilul străzii."
+  ],
+  [
+   "Cu ce culoare îl desenezi pe Semi?",
+   "roșu, galben, verde",
+   [
+    "mov, roz, maro",
+    "alb și negru",
+    "doar albastru"
+   ],
+   "Semi e un semafor.",
+   "🚦"
+  ]
+ ],
+ "normal": [
+  [
+   "De ce mașinile merg mai repede pe șosea?",
+   "șoseaua e între orașe",
+   [
+    "pe șosea e voie să meargă oricum, fără reguli",
+    "pe șosea sunt mulți pietoni",
+    "pe șosea nu e nimeni la volan"
+   ],
+   "Între localități."
+  ],
+  [
+   "Care e diferența dintre stradă și șosea?",
+   "strada e între case",
+   [
+    "strada e pentru avioane și elicoptere",
+    "șoseaua e pentru pietoni",
+    "nu e nicio diferență"
+   ],
+   "Părțile drumului public."
+  ],
+  [
+   "Care e diferența dintre trotuar și carosabil?",
+   "trotuarul e pentru pietoni",
+   [
+    "trotuarul e pentru mașini, carosabilul pentru oameni",
+    "carosabilul e pentru pietoni",
+    "sunt același lucru, cu alt nume"
+   ],
+   "Fiecare are locul lui."
+  ],
+  [
+   "De ce trotuarul e puțin mai sus decât carosabilul?",
+   "ca să separe pietonii de mașini",
+   [
+    "ca să ne împiedicăm de el",
+    "ca să stea apa pe el",
+    "ca să parcheze mașinile pe el"
+   ],
+   "Bordura separă cele două părți."
+  ],
+  [
+   "De ce ne oprim la bordură?",
+   "după ea e carosabilul",
+   [
+    "bordura e fierbinte vara",
+    "bordura e o jucărie",
+    "nu ne oprim niciodată"
+   ],
+   "Bordura e marginea locului nostru."
+  ],
+  [
+   "De ce suntem foarte atenți în intersecție?",
+   "vin mașini din mai multe părți",
+   [
+    "acolo nu vine nimeni, niciodată",
+    "acolo e loc de joacă",
+    "acolo mașinile stau pe loc"
+   ],
+   "Traversăm doar pe trecerea de pietoni."
+  ],
+  [
+   "Ce greșește Dan: merge pe carosabil, deși e trotuar?",
+   "locul lui e pe trotuar",
+   [
+    "nimic, carosabilul e mai lat și mai neted",
+    "trebuia să alerge",
+    "trebuia să meargă pe mijloc"
+   ],
+   "Pietonii merg pe trotuar."
+  ],
+  [
+   "Ce greșește Mara: se joacă pe bordură, în echilibru?",
+   "poate cădea pe carosabil",
+   [
+    "nimic, e un joc bun de echilibru",
+    "trebuia să sară mai sus",
+    "trebuia să alerge"
+   ],
+   "Ne oprim la bordură."
+  ],
+  [
+   "Ce greșește Ion: traversează în mijlocul intersecției?",
+   "trebuia să treacă pe zebră",
+   [
+    "nimic, e mai scurt",
+    "trebuia să alerge",
+    "trebuia să închidă ochii"
+   ],
+   "În intersecție vin mașini din mai multe părți."
+  ],
+  [
+   "Ce greșește Ana: merge singură pe un drum de sat fără trotuar, pe mijloc?",
+   "trebuia să meargă pe margine, cu un adult",
+   [
+    "nimic, la sat nu trec mașini",
+    "trebuia să alerge",
+    "trebuia să meargă pe cealaltă parte, pe mijloc"
+   ],
+   "Cât mai departe de mașini."
+  ],
+  [
+   "Ce faci pe un drum fără trotuar?",
+   "merg pe margine, cu un adult",
+   [
+    "merg pe mijloc",
+    "alerg printre mașini",
+    "mă joc pe drum"
+   ],
+   "Așa suntem în siguranță."
+  ],
+  [
+   "Care listă are doar părți ale străzii?",
+   "carosabil, trotuar, bordură",
+   [
+    "șosea, pădure, râu și deal",
+    "curte, grădină, casă",
+    "parc, școală, magazin"
+   ],
+   "Părțile străzii."
+  ],
+  [
+   "Care listă are doar tipuri de drumuri?",
+   "stradă, șosea",
+   [
+    "trotuar, bordură",
+    "curte, grădină",
+    "pădure, câmp"
+   ],
+   "Strada și șoseaua sunt drumuri."
+  ],
+  [
+   "Ce parte a străzii nu e pentru pietoni?",
+   "carosabilul",
+   [
+    "trotuarul",
+    "trecerea de pietoni",
+    "marginea drumului fără trotuar, cu un adult"
+   ],
+   "Carosabilul e pentru mașini."
+  ],
+  [
+   "Ce ești când mergi pe bicicletă pe drum, cu un adult?",
+   "biciclist",
+   [
+    "pieton",
+    "șofer de camion",
+    "pilot"
+   ],
+   "Pe drumul public circulă și biciclete."
+  ],
+  [
+   "Ce ești când mergi pe jos spre școală?",
+   "pieton",
+   [
+    "șofer",
+    "biciclist",
+    "pasager în avion"
+   ],
+   "Pietonul merge pe jos."
+  ],
+  [
+   "Cine circulă pe drumul public?",
+   "oameni, biciclete, mașini",
+   [
+    "doar mașini mari și mici",
+    "doar oameni",
+    "nimeni"
+   ],
+   "Drumul public e pentru oricine."
+  ],
+  [
+   "Ce înseamnă „public” la drumul public?",
+   "pentru toată lumea",
+   [
+    "al unei singure familii",
+    "secret",
+    "închis"
+   ],
+   "Oricine poate circula."
+  ],
+  [
+   "Unde e mai liniște, de obicei: pe o stradă mică sau pe șosea?",
+   "pe o stradă mică",
+   [
+    "pe șosea, între orașe",
+    "e la fel peste tot",
+    "nicăieri"
+   ],
+   "Pe șosea mașinile merg repede."
+  ],
+  [
+   "Unde mergem de mână cu un adult pe un drum fără trotuar?",
+   "pe marginea drumului",
+   [
+    "pe mijlocul drumului",
+    "pe linia din mijloc",
+    "printre mașini"
+   ],
+   "Departe de mașini."
+  ],
+  [
+   "De ce e bine să știi unde e cea mai apropiată trecere de pietoni?",
+   "ca să traversezi în siguranță",
+   [
+    "ca să te joci pe ea cu prietenii",
+    "ca să numeri dungile",
+    "nu e important"
+   ],
+   "Traversăm doar pe trecerea de pietoni."
+  ],
+  [
+   "Ce întrebi despre strada ta?",
+   "are trotuar? trec multe mașini?",
+   [
+    "ce culoare are cerul azi?",
+    "câte frunze sunt în copac?",
+    "cine are pisică?"
+   ],
+   "Ne gândim la siguranță."
+  ],
+  [
+   "Ce faci cu harta drumului spre școală?",
+   "o folosesc ca să fiu atent",
+   [
+    "o arunc la gunoi după ce o desenez",
+    "o colorez doar",
+    "o ascund"
+   ],
+   "Harta te ajută să fii atent."
+  ],
+  [
+   "De ce desenezi intersecțiile pe harta ta?",
+   "acolo trebuie să fii foarte atent",
+   [
+    "acolo sunt magazine cu jucării",
+    "acolo e locul de joacă",
+    "nu contează"
+   ],
+   "În intersecție vin mașini din mai multe părți."
+  ],
+  [
+   "Ce faci când ajungi la o intersecție pe drumul spre școală?",
+   "caut trecerea de pietoni",
+   [
+    "traversez pe unde vreau, mai repede",
+    "fug printre mașini",
+    "mă opresc pe carosabil"
+   ],
+   "Traversăm doar pe trecere."
+  ],
+  [
+   "Unde e mai periculos: pe trotuar sau pe carosabil?",
+   "pe carosabil",
+   [
+    "pe trotuar",
+    "la fel, nu e nicio diferență",
+    "nicăieri"
+   ],
+   "Carosabilul e pentru mașini."
+  ],
+  [
+   "Ce faci dacă trotuarul e ocupat de o mașină parcată?",
+   "ocolim cu un adult",
+   [
+    "merg pe mijlocul carosabilului",
+    "mă urc pe mașină",
+    "mă joc lângă ea"
+   ],
+   "Adultul te ajută."
+  ],
+  [
+   "Care e drumul cel mai probabil fără trotuar?",
+   "un drum de sat",
+   [
+    "o stradă mare din oraș",
+    "un bulevard",
+    "strada școlii din oraș"
+   ],
+   "La sat, unele drumuri nu au trotuar."
+  ],
+  [
+   "De unde știi unde se termină trotuarul?",
+   "după bordură",
+   [
+    "după culoarea cerului",
+    "după numărul de copaci",
+    "nu se poate ști"
+   ],
+   "Bordura e marginea."
+  ],
+  [
+   "Ce leagă șoseaua?",
+   "un oraș de alt oraș",
+   [
+    "două case vecine",
+    "două camere",
+    "două bănci din parc"
+   ],
+   "Șoseaua e între localități."
+  ],
+  [
+   "Ce faci dacă mingea cade de pe trotuar pe carosabil?",
+   "chem un adult",
+   [
+    "sar după ea peste bordură",
+    "alerg pe carosabil",
+    "o urmăresc printre mașini"
+   ],
+   "Carosabilul e pentru mașini."
+  ],
+  [
+   "Pe șosea mergem pe jos, la joacă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe șosea mașinile merg repede."
+  ],
+  [
+   "Bordura ne arată unde se termină trotuarul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acolo ne oprim."
+  ],
+  [
+   "În intersecție putem traversa oriunde.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar pe trecerea de pietoni."
+  ],
+  [
+   "La sat, unele drumuri nu au trotuar.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mergem pe margine, cu un adult."
+  ],
+  [
+   "Ce faci dacă prietenul tău vrea să meargă pe bordură ca pe o bârnă?",
+   "îi spun că e periculos",
+   [
+    "merg și eu cu el, e distractiv",
+    "îl împing",
+    "mă uit"
+   ],
+   "Poate cădea pe carosabil."
+  ],
+  [
+   "Ce înseamnă că drumurile „se încrucișează”?",
+   "se întâlnesc și se taie unul pe altul",
+   [
+    "merg unul lângă altul fără să se atingă",
+    "se termină",
+    "se ascund"
+   ],
+   "Așa se formează o intersecție."
+  ],
+  [
+   "Unde parchează de obicei mașinile pe stradă?",
+   "pe marginea carosabilului",
+   [
+    "pe trotuar, unde merg copiii",
+    "în mijlocul intersecției",
+    "pe trecerea de pietoni"
+   ],
+   "Carosabilul e al mașinilor."
+  ],
+  [
+   "Ce faci dacă te-ai rătăcit pe o stradă necunoscută?",
+   "rămân pe trotuar și cer ajutor",
+   [
+    "alerg pe carosabil, să găsesc drumul",
+    "traversez oriunde",
+    "mă ascund"
+   ],
+   "Siguranța pe trotuar."
+  ],
+  [
+   "Ce parte a străzii e la marginea trotuarului?",
+   "bordura",
+   [
+    "intersecția",
+    "șoseaua",
+    "curtea"
+   ],
+   "Bordura e între trotuar și carosabil."
+  ],
+  [
+   "Cum îți dai seama că ești într-o intersecție?",
+   "drumurile vin din mai multe părți",
+   [
+    "e un singur drum drept, fără nicio cotitură",
+    "e doar trotuar",
+    "e o curte"
+   ],
+   "Drumurile se întâlnesc."
+  ],
+  [
+   "Ce mai poate fi pe drumul public, în afară de mașini?",
+   "biciclete și oameni",
+   [
+    "doar avioane care aterizează",
+    "doar vapoare",
+    "doar trenuri"
+   ],
+   "Drumul public e pentru oricine."
+  ],
+  [
+   "Ce faci înainte să cobori de pe trotuar pe trecerea de pietoni?",
+   "mă opresc și mă uit",
+   [
+    "sar repede pe zebră",
+    "alerg",
+    "închid ochii"
+   ],
+   "Bordura e locul de oprire."
+  ],
+  [
+   "Unde e locul unui copil care așteaptă autobuzul?",
+   "pe trotuar",
+   [
+    "pe carosabil, ca să-l vadă șoferul",
+    "pe bordură",
+    "în intersecție"
+   ],
+   "Locul pietonului e pe trotuar."
+  ],
+  [
+   "De ce strada are trotuar?",
+   "ca pietonii să meargă în siguranță",
+   [
+    "ca mașinile să parcheze pe el",
+    "ca să fie frumos",
+    "nu are rost"
+   ],
+   "Trotuarul e pentru pietoni."
+  ],
+  [
+   "Unde parchează mașina lângă școală?",
+   "pe carosabil",
+   [
+    "pe trotuar, în calea copiilor",
+    "pe trecerea de pietoni",
+    "în mijlocul intersecției"
+   ],
+   "Trotuarul rămâne liber pentru pietoni."
+  ],
+  [
+   "Ce drum folosești ca să mergi la bunici, în alt oraș?",
+   "șoseaua",
+   [
+    "trotuarul de lângă bloc",
+    "curtea casei",
+    "aleea din parc"
+   ],
+   "Șoseaua leagă orașele."
+  ],
+  [
+   "Cine se oprește la bordură?",
+   "pietonul",
+   [
+    "mașina care merge pe șosea",
+    "mașina care trece în viteză",
+    "camionul care trece"
+   ],
+   "Bordura e marginea locului nostru."
+  ],
+  [
+   "Unde stă un copil care așteaptă să treacă strada?",
+   "pe trotuar",
+   [
+    "pe bordură, cu vârfurile pe carosabil",
+    "pe carosabil, lângă mașini",
+    "în mijlocul străzii"
+   ],
+   "Înainte de bordură."
+  ],
+  [
+   "Ce drum are de obicei mai multe mașini rapide?",
+   "șoseaua",
+   [
+    "strada mică dintre case",
+    "aleea din parc",
+    "curtea școlii"
+   ],
+   "Pe șosea mașinile merg repede."
+  ],
+  [
+   "Unde se pot întâlni patru drumuri?",
+   "într-o intersecție",
+   [
+    "pe un trotuar îngust",
+    "pe o bordură",
+    "într-o curte"
+   ],
+   "Intersecția e locul unde se întâlnesc drumurile."
+  ],
+  [
+   "Ce faci dacă trotuarul e plin de zăpadă?",
+   "merg atent, cu un adult",
+   [
+    "merg pe mijlocul carosabilului",
+    "alerg pe stradă, unde e curat",
+    "sar pe bordură"
+   ],
+   "Locul pietonului rămâne lângă adult, departe de mașini."
+  ],
+  [
+   "Cine poate circula pe drumul public cu bicicleta?",
+   "bicicliștii",
+   [
+    "doar mașinile de poliție",
+    "doar autobuzele",
+    "nimeni, e interzis"
+   ],
+   "Drumul public e pentru oricine."
+  ],
+  [
+   "Pe un drum de sat fără trotuar, de mână cu cine mergi?",
+   "cu un adult",
+   [
+    "cu fratele de trei ani",
+    "cu un câine, fără adult",
+    "singur, cu ghiozdanul"
+   ],
+   "Adultul te ține în siguranță."
+  ],
+  [
+   "Unde se termină trotuarul?",
+   "la bordură",
+   [
+    "la ușa casei vecinului",
+    "în mijlocul străzii",
+    "la semafor, sus"
+   ],
+   "Bordura e marginea trotuarului."
+  ],
+  [
+   "Unde e carosabilul?",
+   "în mijlocul străzii",
+   [
+    "lângă casele de pe margine",
+    "sub trotuar",
+    "pe acoperișuri"
+   ],
+   "Carosabilul e partea din mijloc."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce nu se potrivește: carosabil, trotuar, bordură, pădure?",
+   "pădure",
+   [
+    "carosabil",
+    "trotuar",
+    "bordură"
+   ],
+   "Pădurea nu e o parte a străzii."
+  ],
+  [
+   "Ce nu se potrivește: stradă, șosea, intersecție, curtea casei?",
+   "curtea casei",
+   [
+    "strada dintre case",
+    "șoseaua dintre orașe",
+    "intersecția"
+   ],
+   "Curtea nu e drum public."
+  ],
+  [
+   "Ce nu se potrivește la ce e pentru pietoni: trotuar, trecere de pietoni, marginea drumului cu un adult, carosabil?",
+   "carosabil",
+   [
+    "trotuar",
+    "trecere de pietoni",
+    "marginea drumului cu un adult"
+   ],
+   "Carosabilul e pentru mașini."
+  ],
+  [
+   "Ce nu se potrivește la cine circulă pe drumul public: pietoni, bicicliști, șoferi, pești?",
+   "pești",
+   [
+    "pietoni",
+    "bicicliști",
+    "șoferi"
+   ],
+   "Peștii nu circulă pe drum."
+  ],
+  [
+   "Potrivește: strada este ___.",
+   "drumul dintre case",
+   [
+    "drumul dintre localități",
+    "partea pentru mașini",
+    "locul unde se întâlnesc drumurile"
+   ],
+   "Cartonașul „Drumul public”."
+  ],
+  [
+   "Potrivește: șoseaua este ___.",
+   "drumul dintre localități",
+   [
+    "drumul dintre casele unui sat",
+    "partea străzii pentru pietoni",
+    "marginea dintre trotuar și carosabil"
+   ],
+   "Cartonașul „Drumul public”."
+  ],
+  [
+   "Potrivește: intersecția este ___.",
+   "locul unde se întâlnesc drumuri",
+   [
+    "partea străzii pentru mașini",
+    "partea pentru pietoni",
+    "drumul dintre case"
+   ],
+   "Cartonașul „Drumul public”."
+  ],
+  [
+   "Ce lipsește: carosabilul – pentru mașini; trotuarul – pentru ___?",
+   "pietoni",
+   [
+    "mașini",
+    "camioane",
+    "autobuze"
+   ],
+   "Cartonașul „Drumul public”."
+  ],
+  [
+   "Ce lipsește: strada – drumul dintre case; șoseaua – drumul dintre ___?",
+   "localități",
+   [
+    "camere",
+    "bănci",
+    "copaci din parc"
+   ],
+   "Șoseaua leagă orașele."
+  ],
+  [
+   "O stradă are trotuar pe ambele părți. Câte trotuare are?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "De o parte și de alta a carosabilului."
+  ],
+  [
+   "Două străzi se încrucișează. Câte drumuri se întâlnesc în intersecție?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Două drumuri."
+  ],
+  [
+   "Pe drumul spre școală treci prin 3 intersecții la dus și 3 la întors. Prin câte treci în total?",
+   "6",
+   [
+    "3",
+    "5",
+    "9"
+   ],
+   "3 + 3 = 6."
+  ],
+  [
+   "Pe harta ta sunt 2 treceri de pietoni și 3 intersecții. Câte locuri de atenție sunt?",
+   "5",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "2 + 3 = 5."
+  ],
+  [
+   "Ce s-ar întâmpla dacă pietonii ar merge pe carosabil?",
+   "ar fi în pericol, printre mașini",
+   [
+    "ar ajunge mai repede în siguranță",
+    "mașinile ar merge pe trotuar",
+    "nimic"
+   ],
+   "Locul pietonului e pe trotuar."
+  ],
+  [
+   "Ce s-ar întâmpla dacă n-ar exista bordură?",
+   "n-am ști unde ne oprim",
+   [
+    "ar fi mai sigur pentru toți",
+    "mașinile ar zbura",
+    "nimic"
+   ],
+   "Bordura ne arată unde ne oprim."
+  ],
+  [
+   "De ce pe șosea e periculos să mergi pe jos?",
+   "mașinile merg repede",
+   [
+    "pe șosea sunt prea mulți pietoni",
+    "pe șosea e prea liniște",
+    "nu e periculos"
+   ],
+   "Pe șosea mașinile merg mai repede."
+  ],
+  [
+   "Ce greșește Vlad: se joacă cu mingea pe carosabil, pe o stradă liniștită?",
+   "carosabilul e pentru mașini",
+   [
+    "nimic, nu vine nicio mașină acum",
+    "trebuia să joace pe bordură",
+    "trebuia să joace în intersecție"
+   ],
+   "Ne jucăm în parc."
+  ],
+  [
+   "Ce greșește Bianca: se oprește pe bordură, cu vârfurile pe carosabil?",
+   "trebuia să stea pe trotuar",
+   [
+    "nimic, e destul de departe",
+    "trebuia să sară pe carosabil",
+    "trebuia să se așeze"
+   ],
+   "Ne oprim înainte de bordură."
+  ],
+  [
+   "Ce greșește Radu: traversează intersecția în diagonală, ca să scurteze drumul?",
+   "trebuia să treacă pe zebră",
+   [
+    "nimic, e mai scurt",
+    "trebuia să alerge",
+    "trebuia să se uite doar în față"
+   ],
+   "Traversăm doar pe trecerea de pietoni."
+  ],
+  [
+   "Care copil se poartă corect pe drum?",
+   "Ioana, care merge pe trotuar",
+   [
+    "Dan, care merge pe carosabil",
+    "Ion, care se joacă pe bordură",
+    "Mara, care taie intersecția"
+   ],
+   "Ioana respectă părțile drumului."
+  ],
+  [
+   "Care copil se poartă corect pe un drum de sat fără trotuar?",
+   "Vlad, pe margine, cu bunicul",
+   [
+    "Ana, care merge singură pe mijloc",
+    "Radu, care aleargă pe drum",
+    "Sara, care se joacă pe drum"
+   ],
+   "Pe margine, cu un adult."
+  ],
+  [
+   "Ce afirmație e adevărată?",
+   "Pe șosea mașinile merg mai repede.",
+   [
+    "Pe șosea pietonii merg pe mijloc.",
+    "Șoseaua e drumul dintre case.",
+    "Șoseaua are mereu trotuar."
+   ],
+   "Șoseaua e între localități."
+  ],
+  [
+   "Ce afirmație e falsă?",
+   "Trotuarul e pentru mașini.",
+   [
+    "Carosabilul e pentru mașini.",
+    "Bordura e între trotuar și carosabil.",
+    "Intersecția e unde se întâlnesc drumurile."
+   ],
+   "Trotuarul e pentru pietoni."
+  ],
+  [
+   "Ce legătură e între bordură și siguranța ta?",
+   "bordura îmi arată unde mă opresc",
+   [
+    "bordura mă apără de ploaie și de vânt",
+    "bordura e locul de joacă",
+    "nu e nicio legătură"
+   ],
+   "Dincolo de ea e carosabilul."
+  ],
+  [
+   "Ce ar trebui să fie pe harta ta, ca să fie completă?",
+   "drumurile, trotuarele și trecerile",
+   [
+    "doar casa și școala",
+    "doar mașinile",
+    "doar copacii"
+   ],
+   "Activitatea din lecție."
+  ],
+  [
+   "Ce faci dacă pe harta ta lipsește o trecere de pietoni lângă o intersecție?",
+   "întreb un adult",
+   [
+    "traversez oriunde, pe unde e mai scurt",
+    "nu mai merg la școală",
+    "alerg prin intersecție"
+   ],
+   "Adultul te ajută."
+  ],
+  [
+   "Ce faci dacă drumul tău spre școală nu are trotuar într-o porțiune?",
+   "merg pe margine, cu un adult",
+   [
+    "merg pe mijloc",
+    "alerg singur",
+    "mă joc pe drum"
+   ],
+   "Siguranța fără trotuar."
+  ],
+  [
+   "Cum descrii o intersecție unui frate mic?",
+   "„Acolo se întâlnesc drumurile.”",
+   [
+    "„E un loc de joacă pentru copii.”",
+    "„E partea pentru pietoni.”",
+    "„E drumul dintre orașe.”"
+   ],
+   "Intersecția – unde se întâlnesc drumurile."
+  ],
+  [
+   "Cum descrii carosabilul unui frate mic?",
+   "„Acolo merg mașinile.”",
+   [
+    "„E partea pentru noi, pietonii.”",
+    "„E marginea trotuarului.”",
+    "„E locul de joacă.”"
+   ],
+   "Carosabilul – pentru mașini."
+  ],
+  [
+   "Cum descrii trotuarul unui frate mic?",
+   "„Acolo mergem noi, pe jos.”",
+   [
+    "„E locul mașinilor.”",
+    "„E drumul dintre orașe.”",
+    "„E locul unde se întâlnesc drumurile.”"
+   ],
+   "Trotuarul – pentru pietoni."
+  ],
+  [
+   "Ce poți spune despre o stradă cu multe mașini?",
+   "trebuie să fiu și mai atent",
+   [
+    "pot merge pe carosabil, printre ele",
+    "pot să mă joc",
+    "nu trebuie să fiu atent"
+   ],
+   "Mai multe mașini, mai multă atenție."
+  ],
+  [
+   "Ce poți spune despre o stradă liniștită, cu puține mașini?",
+   "regulile rămân aceleași",
+   [
+    "pot să mă joc pe carosabil",
+    "pot merge pe mijloc",
+    "nu mai e nevoie de atenție"
+   ],
+   "Regulile rămân aceleași."
+  ],
+  [
+   "Unde e locul pietonului într-o intersecție?",
+   "pe trotuar și pe trecerea de pietoni",
+   [
+    "în mijlocul intersecției, ca să fie văzut",
+    "pe carosabil",
+    "pe bordură"
+   ],
+   "Traversăm doar pe trecere."
+  ],
+  [
+   "De ce strada și șoseaua sunt amândouă drumuri publice?",
+   "oricine poate circula pe ele",
+   [
+    "amândouă sunt doar pentru pietoni",
+    "amândouă sunt în curte",
+    "nu sunt drumuri publice"
+   ],
+   "Drumul public e pentru oricine."
+  ],
+  [
+   "Ce lucru vezi și în oraș, și la sat?",
+   "strada dintre case",
+   [
+    "doar șoseaua cu patru benzi",
+    "doar bulevardul",
+    "doar autostrada"
+   ],
+   "Strada e și în oraș, și în sat."
+  ],
+  [
+   "Ce înseamnă „localitate”?",
+   "un oraș sau un sat",
+   [
+    "o casă",
+    "o cameră",
+    "o stradă"
+   ],
+   "Șoseaua leagă localitățile."
+  ],
+  [
+   "Unde ar trebui să meargă un copil care iese din curte direct în stradă?",
+   "pe trotuar",
+   [
+    "direct pe carosabil",
+    "în mijlocul străzii",
+    "în intersecție"
+   ],
+   "Locul pietonului."
+  ],
+  [
+   "Ce s-ar întâmpla dacă toți ar traversa prin mijlocul intersecției?",
+   "ar fi multe accidente",
+   [
+    "ar fi mai sigur și mai repede",
+    "ar fi mai liniște",
+    "nimic"
+   ],
+   "Traversăm doar pe trecerea de pietoni."
+  ],
+  [
+   "De ce e important să cunoști părțile drumului?",
+   "ca să știi unde e locul tău",
+   [
+    "ca să le numeri",
+    "ca să le desenezi frumos",
+    "nu e important"
+   ],
+   "Cunoașterea ne ține în siguranță."
+  ],
+  [
+   "Ce parte a drumului e și pentru pietoni, și pentru mașini, dar în momente diferite?",
+   "trecerea de pietoni",
+   [
+    "trotuarul",
+    "bordura",
+    "curtea"
+   ],
+   "Pietonii trec pe ea, mașinile o traversează."
+  ],
+  [
+   "Ce faci dacă un prieten zice că pe stradă liniștită poți merge pe carosabil?",
+   "îi spun că locul nostru e pe trotuar",
+   [
+    "sunt de acord",
+    "merg pe carosabil cu el",
+    "alerg pe mijloc"
+   ],
+   "Regula nu se schimbă."
+  ],
+  [
+   "Ce se află între carosabil și trotuar?",
+   "bordura",
+   [
+    "intersecția",
+    "șoseaua",
+    "trecerea"
+   ],
+   "Bordura separă cele două."
+  ],
+  [
+   "Drumul public e doar pentru mașini.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E pentru oricine: oameni, biciclete, mașini."
+  ],
+  [
+   "Și la sat, drumul dintre case se numește stradă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În oraș sau în sat."
+  ],
+  [
+   "Intersecția e locul unde se întâlnesc drumurile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acolo suntem foarte atenți."
+  ],
+  [
+   "Dacă nu e trotuar, putem merge pe mijlocul drumului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe margine, cu un adult."
+  ],
+  [
+   "Ce nu se potrivește la carosabil: mașini, autobuze, biciclete, copii la joacă?",
+   "copii la joacă",
+   [
+    "mașini",
+    "autobuze",
+    "biciclete"
+   ],
+   "Copiii nu se joacă pe carosabil."
+  ],
+  [
+   "O stradă are 2 trotuare și un carosabil. Câte părți vezi?",
+   "3",
+   [
+    "2",
+    "1",
+    "4"
+   ],
+   "2 + 1 = 3."
+  ],
+  [
+   "Ce faci dacă strada ta nu are trotuar, iar mama te duce la școală?",
+   "merg pe margine, lângă ea",
+   [
+    "alerg înaintea ei pe mijloc",
+    "merg pe partea cealaltă, singur",
+    "mă joc pe drum"
+   ],
+   "Cât mai departe de mașini."
+  ],
+  [
+   "Ce greșește Matei: așteaptă autobuzul stând pe bordură?",
+   "e prea aproape de mașini",
+   [
+    "nimic, vede autobuzul mai bine",
+    "trebuia să stea pe carosabil",
+    "trebuia să sară pe drum"
+   ],
+   "Așteptăm pe trotuar."
+  ],
+  [
+   "Ce faci dacă vezi o intersecție mare fără trecere de pietoni?",
+   "întreb adultul unde traversăm",
+   [
+    "traversez repede pe unde pot",
+    "alerg printre mașini",
+    "traversez pe diagonală"
+   ],
+   "Traversăm doar pe trecere."
+  ],
+  [
+   "Ce parte a străzii ai colora cu gri pe harta ta?",
+   "carosabilul",
+   [
+    "cerul de deasupra",
+    "iarba din parc",
+    "apa din râu"
+   ],
+   "Carosabilul e drumul mașinilor."
+  ],
+  [
+   "Ce cuvânt lipsește: „Eu, când merg pe jos, sunt ___.”",
+   "pieton",
+   [
+    "șofer",
+    "pilot",
+    "biciclist"
+   ],
+   "Pietonul merge pe jos."
+  ],
+  [
+   "Ce deosebește șoseaua de strada din sat?",
+   "mașini mai rapide",
+   [
+    "mai multe case pe margini",
+    "mai mulți pietoni pe mijloc",
+    "mai multe locuri de joacă"
+   ],
+   "Pe șosea, mașinile merg mai repede."
+  ],
+  [
+   "De ce bordura e o „linie de oprire” pentru pieton?",
+   "după ea vin mașinile",
+   [
+    "după ea e locul de joacă",
+    "după ea e iarba",
+    "după ea e parcul"
+   ],
+   "Dincolo de bordură e carosabilul."
+  ],
+  [
+   "Ce faci dacă te joci în fața casei și strada e foarte aproape?",
+   "mă joc în curte",
+   [
+    "mă joc pe trotuar, lângă bordură",
+    "mă joc pe carosabil",
+    "mă joc în intersecție"
+   ],
+   "Ne jucăm departe de stradă."
+  ]
+ ]
+}

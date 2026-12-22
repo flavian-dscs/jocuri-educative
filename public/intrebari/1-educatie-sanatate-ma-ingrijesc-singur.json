@@ -1,0 +1,1718 @@
+{
+ "id": "1-educatie-sanatate-ma-ingrijesc-singur",
+ "titlu": "Mă îngrijesc singur: deprinderi care îmi protejează sănătatea",
+ "clasa": 1,
+ "materie": "educatie-sanatate",
+ "usor": [
+  [
+   "Ce faci prima dată dimineața, după ce te trezești?",
+   "merg la toaletă",
+   [
+    "mă îmbrac cu hainele de ieri",
+    "plec direct la școală",
+    "mă joc"
+   ],
+   "Dimineața mergi la toaletă, apoi te speli.",
+   "🌅"
+  ],
+  [
+   "După toaletă, ce faci?",
+   "mă spăl pe mâini",
+   [
+    "mă culc la loc",
+    "plec imediat la joacă",
+    "mănânc ceva repede"
+   ],
+   "După toaletă ne spălăm mereu pe mâini.",
+   "🧼"
+  ],
+  [
+   "Dimineața ne spălăm pe mâini și pe...",
+   "față",
+   [
+    "genunchi",
+    "spate",
+    "tălpi"
+   ],
+   "Dimineața ne spălăm pe mâini și pe față.",
+   "🚿"
+  ],
+  [
+   "Periuța de dinți este...",
+   "doar a mea",
+   [
+    "a toată familia",
+    "a colegului de bancă",
+    "a fratelui meu"
+   ],
+   "Periuța e un obiect de igienă personal.",
+   "🪥"
+  ],
+  [
+   "Prosopul meu îl folosesc...",
+   "doar eu",
+   [
+    "cu toată clasa",
+    "cu vecinul de bancă",
+    "cu oricine vrea"
+   ],
+   "Prosopul e doar al tău.",
+   "🧻"
+  ],
+  [
+   "Pieptenele este...",
+   "doar al meu",
+   [
+    "al întregii clase",
+    "al colegului de bancă",
+    "al oricui are nevoie"
+   ],
+   "Pieptenele nu se împrumută.",
+   "💇"
+  ],
+  [
+   "Cine poate învăța să se îngrijească singur?",
+   "și fetele, și băieții",
+   [
+    "doar fetele din clasă",
+    "doar băieții din clasă",
+    "numai adulții"
+   ],
+   "Fetele și băieții învață la fel."
+  ],
+  [
+   "Unde pui hainele murdare?",
+   "la spălat",
+   [
+    "sub pat",
+    "înapoi în dulap",
+    "în ghiozdan"
+   ],
+   "Hainele murdare merg la spălat.",
+   "🧺"
+  ],
+  [
+   "Ce faci înainte de masă?",
+   "mă spăl pe mâini",
+   [
+    "mă joc cu mingea",
+    "mângâi pisica",
+    "mă joc în nisip"
+   ],
+   "Înainte de masă ne spălăm pe mâini.",
+   "🍽️"
+  ],
+  [
+   "Ți-e sete. Ce faci?",
+   "beau apă",
+   [
+    "aștept",
+    "nu beau nimic toată ziua",
+    "mănânc o bomboană"
+   ],
+   "Corpul are nevoie de apă.",
+   "💧"
+  ],
+  [
+   "Ți-e frig. Ce faci?",
+   "îmi pun haina",
+   [
+    "stau în tricou afară",
+    "mă dezbrac",
+    "mă plimb desculț"
+   ],
+   "Ascultă-ți corpul și îmbracă-te mai gros.",
+   "🧥"
+  ],
+  [
+   "Ești obosit. Ce faci?",
+   "mă odihnesc",
+   [
+    "alerg",
+    "stau treaz până târziu",
+    "mă joc pe tabletă"
+   ],
+   "Corpul obosit are nevoie de odihnă.",
+   "😴"
+  ],
+  [
+   "Ceva te sperie. Cui spui?",
+   "unui adult de încredere",
+   [
+    "nimănui, păstrez secretul",
+    "unui om necunoscut",
+    "doar jucăriei mele"
+   ],
+   "Un adult de încredere te poate ajuta."
+  ],
+  [
+   "Afară plouă și e frig. Ce porți?",
+   "haine groase și geacă de ploaie",
+   [
+    "tricou și sandale",
+    "costum de baie",
+    "pantaloni scurți"
+   ],
+   "Ne îmbrăcăm potrivit vremii.",
+   "🌧️"
+  ],
+  [
+   "Afară e cald și soare. Ce porți?",
+   "haine subțiri și o pălărie",
+   [
+    "geacă groasă de iarnă",
+    "fular și căciulă",
+    "cizme de cauciuc"
+   ],
+   "Vara purtăm haine subțiri.",
+   "☀️"
+  ],
+  [
+   "Ce verifici înainte să pleci la școală?",
+   "ghiozdanul",
+   [
+    "televizorul",
+    "jucăriile din cameră",
+    "patul"
+   ],
+   "Verifici dacă ai tot ce îți trebuie.",
+   "🎒"
+  ],
+  [
+   "Ce pui în ghiozdan?",
+   "cărțile și caietele",
+   [
+    "perna și pătura",
+    "farfuriile",
+    "jucăriile din baie"
+   ],
+   "În ghiozdan pui ce îți trebuie la școală.",
+   "📚"
+  ],
+  [
+   "Ce mai pui în ghiozdan, ca să ai de băut?",
+   "o sticlă cu apă",
+   [
+    "o sticlă cu suc colorat",
+    "o cutie goală",
+    "nimic, nu-mi trebuie"
+   ],
+   "Apa te ajută să fii atent la ore.",
+   "💧"
+  ],
+  [
+   "Seara faci baie sau...",
+   "duș",
+   [
+    "sport",
+    "temele",
+    "cumpărături"
+   ],
+   "Seara facem baie sau duș.",
+   "🚿"
+  ],
+  [
+   "Seara îți pregătești...",
+   "hainele pentru a doua zi",
+   [
+    "bomboanele pentru noapte",
+    "jucăriile pentru pat",
+    "tableta pentru dimineață"
+   ],
+   "Așa ești gata dimineață.",
+   "👕"
+  ],
+  [
+   "Pantofii îi pui seara...",
+   "la aerisit",
+   [
+    "în pat",
+    "în ghiozdan",
+    "în dulapul cu haine curate"
+   ],
+   "Pantofii au nevoie de aer.",
+   "👟"
+  ],
+  [
+   "Când te culci?",
+   "la timp",
+   [
+    "după miezul nopții",
+    "când se termină toate filmele",
+    "când vreau eu, oricât de târziu"
+   ],
+   "Somnul la timp te ajută să fii odihnit.",
+   "🛏️"
+  ],
+  [
+   "Fetele și băieții se pot îngriji singuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Și fetele, și băieții învață să se îngrijească."
+  ],
+  [
+   "Periuța de dinți o pot împrumuta colegului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Periuța e doar a ta.",
+   "🪥"
+  ],
+  [
+   "Te speli pe dinți dimineața și...",
+   "seara",
+   [
+    "doar duminica",
+    "o dată pe lună",
+    "niciodată"
+   ],
+   "Ne spălăm pe dinți dimineața și seara.",
+   "🪥"
+  ],
+  [
+   "Te piepteni cu...",
+   "pieptenele tău",
+   [
+    "pieptenele colegei",
+    "periuța de dinți",
+    "furculița"
+   ],
+   "Pieptenele e doar al tău.",
+   "💇"
+  ],
+  [
+   "Ce faci după ce te speli pe față?",
+   "mă șterg cu prosopul meu",
+   [
+    "mă șterg pe mânecă",
+    "mă șterg cu perdeaua",
+    "rămân ud"
+   ],
+   "Folosim prosopul nostru.",
+   "🧻"
+  ],
+  [
+   "Când ai nevoie de ajutor, ce faci?",
+   "cer ajutorul unui adult",
+   [
+    "nu spun nimănui nimic",
+    "mă supăr pe toți",
+    "plâng în tăcere"
+   ],
+   "Un adult te poate ajuta."
+  ],
+  [
+   "Te îmbraci cu haine...",
+   "curate",
+   [
+    "murdare de ieri",
+    "transpirate",
+    "rupte și ude"
+   ],
+   "Hainele curate te feresc de microbi.",
+   "👕"
+  ],
+  [
+   "Te speli pe mâini după ce mergi la...",
+   "toaletă",
+   [
+    "bibliotecă",
+    "ora de muzică",
+    "fereastră"
+   ],
+   "După toaletă, mereu te speli pe mâini.",
+   "🚽"
+  ],
+  [
+   "Când nu te simți bine, spui...",
+   "unui adult",
+   [
+    "nimănui",
+    "unui necunoscut din parc",
+    "doar ursulețului"
+   ],
+   "Adultul de încredere te ajută."
+  ],
+  [
+   "Corpul tău este...",
+   "al tău",
+   [
+    "al colegilor",
+    "al vecinilor",
+    "al oricui"
+   ],
+   "Nimeni nu are voie să-ți facă rău."
+  ],
+  [
+   "Ce obiect este doar al tău?",
+   "periuța de dinți",
+   [
+    "tabla din clasă",
+    "banca din parc",
+    "ușa școlii"
+   ],
+   "Obiectele de igienă sunt personale.",
+   "🪥"
+  ],
+  [
+   "Hainele murdare le punem...",
+   "la spălat",
+   [
+    "la loc pe raft",
+    "sub pernă",
+    "în ghiozdan"
+   ],
+   "Ele se spală, apoi le purtăm din nou.",
+   "🧺"
+  ],
+  [
+   "Ce faci cu pantofii seara?",
+   "îi pun la aerisit",
+   [
+    "îi port în pat",
+    "îi pun în ghiozdan",
+    "îi arunc"
+   ],
+   "Așa se aerisesc și se usucă.",
+   "👟"
+  ],
+  [
+   "Ce faci seara înainte de culcare?",
+   "mă spăl pe dinți",
+   [
+    "mănânc bomboane în pat",
+    "mă joc pe tabletă",
+    "beau suc dulce"
+   ],
+   "Seara ne spălăm pe dinți.",
+   "🪥"
+  ],
+  [
+   "Prosopul colegului îl folosesc și eu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Prosopul e doar al lui.",
+   "🧻"
+  ],
+  [
+   "Pe o listă de dimineață scrii: toaleta, spălatul, dinții, ___.",
+   "pieptănatul",
+   [
+    "culcatul",
+    "cina",
+    "baia de seară"
+   ],
+   "Dimineața ne și pieptănăm.",
+   "💇"
+  ],
+  [
+   "Cine îți face ghiozdanul, acum că ești școlar?",
+   "eu, singur",
+   [
+    "bunica",
+    "colegul de bancă",
+    "învățătoarea"
+   ],
+   "Ești școlar și îți poți face singur ghiozdanul.",
+   "🎒"
+  ],
+  [
+   "Ce faci cu bifele de pe lista ta de dimineață?",
+   "bifez ce am făcut singur",
+   [
+    "le șterg pe toate",
+    "le dau colegului",
+    "le colorez la întâmplare"
+   ],
+   "Bifezi ce ai reușit singur.",
+   "✅"
+  ],
+  [
+   "Dimineața te îmbraci...",
+   "singur, cu grijă",
+   [
+    "doar cu ajutorul mamei",
+    "cu pijamaua",
+    "cu hainele de sport murdare"
+   ],
+   "Acum te poți îmbrăca singur.",
+   "👕"
+  ],
+  [
+   "Ce faci când ai mâinile murdare?",
+   "le spăl cu apă și săpun",
+   [
+    "le șterg pe pantaloni",
+    "le ling",
+    "le las așa"
+   ],
+   "Apa și săpunul curăță mâinile.",
+   "🧼"
+  ],
+  [
+   "Când e foarte frig, porți...",
+   "căciulă și mănuși",
+   [
+    "șapcă și sandale",
+    "tricou și pantaloni scurți",
+    "costum de baie"
+   ],
+   "Iarna ne îmbrăcăm gros.",
+   "🧤"
+  ],
+  [
+   "Ce ai în pachețel?",
+   "mâncarea pentru pauză",
+   [
+    "cărțile de citire",
+    "caietele de teme",
+    "creioanele colorate"
+   ],
+   "Pachețelul are gustarea ta.",
+   "🥪"
+  ],
+  [
+   "Te speli pe mâini și la școală.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "La școală te speli înainte de masă și după toaletă."
+  ],
+  [
+   "Ce faci dimineața cu părul?",
+   "îl pieptăn",
+   [
+    "îl tai",
+    "îl ud cu suc",
+    "îl las încâlcit"
+   ],
+   "Ne pieptănăm în fiecare dimineață.",
+   "💇"
+  ],
+  [
+   "Ce faci dacă nu știi să-ți legi șireturile?",
+   "cer ajutor unui adult",
+   [
+    "merg cu ele dezlegate mereu",
+    "le tai",
+    "plâng toată ziua"
+   ],
+   "Ceri ajutor și înveți.",
+   "👟"
+  ],
+  [
+   "Cine poate să-și pregătească singur hainele?",
+   "și tu",
+   [
+    "doar mama",
+    "doar tata",
+    "doar bunicul"
+   ],
+   "Ești mare și poți face asta singur."
+  ],
+  [
+   "Ce faci când vii de afară?",
+   "mă spăl pe mâini",
+   [
+    "mă așez direct la masă",
+    "mă bag în pat cu hainele de afară",
+    "mănânc ceva imediat"
+   ],
+   "Pe mâini se adună microbi afară.",
+   "🧼"
+  ],
+  [
+   "Îngrijirea de sine înseamnă să ai grijă de...",
+   "corpul tău",
+   [
+    "jucăriile altora",
+    "mașina vecinului",
+    "grădina școlii"
+   ],
+   "Ai grijă de igiena și sănătatea ta."
+  ],
+  [
+   "Ascultă-ți corpul: dacă ți-e foame, ...",
+   "mănânc ceva sănătos",
+   [
+    "nu mănânc toată ziua",
+    "mănânc doar bomboane",
+    "aștept până mâine"
+   ],
+   "Corpul îți spune de ce are nevoie.",
+   "🍎"
+  ],
+  [
+   "Ce faci cu sticla de apă la școală?",
+   "beau din ea când mi-e sete",
+   [
+    "o dau tuturor colegilor",
+    "o golesc pe jos",
+    "nu o deschid niciodată"
+   ],
+   "Sticla de apă e a ta și o folosești când ți-e sete.",
+   "💧"
+  ],
+  [
+   "Ce faci cu prosopul ud după baie?",
+   "îl întind să se usuce",
+   [
+    "îl pun mototolit în dulap",
+    "îl pun în pat",
+    "îl dau colegului"
+   ],
+   "Prosopul se usucă la aer.",
+   "🧻"
+  ],
+  [
+   "Seara ne pregătim hainele pentru...",
+   "a doua zi",
+   [
+    "anul viitor",
+    "vara trecută",
+    "vacanța de iarnă"
+   ],
+   "Așa nu ne grăbim dimineața."
+  ]
+ ],
+ "normal": [
+  [
+   "Pune în ordine dimineața: îmbrăcatul, toaleta, spălatul. Ce faci primul?",
+   "toaleta",
+   [
+    "îmbrăcatul",
+    "spălatul pe față",
+    "pieptănatul"
+   ],
+   "Întâi mergi la toaletă, apoi te speli și te îmbraci."
+  ],
+  [
+   "Pune în ordine seara: culcatul, baia, pregătirea hainelor. Ce faci ultimul?",
+   "mă culc",
+   [
+    "fac baie",
+    "îmi pregătesc hainele",
+    "mă spăl pe dinți"
+   ],
+   "Te culci după ce ai terminat toate pregătirile.",
+   "🛏️"
+  ],
+  [
+   "Colegul îți cere pieptenele. Ce faci?",
+   "îi spun frumos că e doar al meu",
+   [
+    "i-l dau imediat, nu contează",
+    "îl iau pe al lui",
+    "îl arunc la coș"
+   ],
+   "Pieptenele nu se împrumută.",
+   "💇"
+  ],
+  [
+   "Sora ta vrea să-ți folosească periuța. Ce îi spui?",
+   "Fiecare are periuța lui.",
+   [
+    "Da, ia-o oricând vrei.",
+    "Hai să o folosim pe rând.",
+    "Ia-o, eu o iau pe a ta."
+   ],
+   "Periuța de dinți e doar a ta.",
+   "🪥"
+  ],
+  [
+   "De ce nu împrumutăm prosopul?",
+   "ca să nu trecem microbii de la unul la altul",
+   [
+    "pentru că e prea scump",
+    "pentru că e foarte frumos",
+    "pentru că se strică"
+   ],
+   "Obiectele de igienă sunt personale."
+  ],
+  [
+   "De ce verifici ghiozdanul înainte să pleci?",
+   "ca să nu uiți nimic",
+   [
+    "ca să-l faci mai greu",
+    "ca să întârzii",
+    "ca să scoți cărțile"
+   ],
+   "Așa ai tot ce îți trebuie la școală.",
+   "🎒"
+  ],
+  [
+   "Ce lipsește din ghiozdan: cărți, caiete, penar, apă și ___?",
+   "pachețelul",
+   [
+    "perna",
+    "tableta",
+    "mingea de fotbal"
+   ],
+   "Pachețelul e gustarea pentru pauză.",
+   "🥪"
+  ],
+  [
+   "Mara și Andrei învață să-și facă singuri ghiozdanul. Ce e adevărat?",
+   "amândoi pot învăța",
+   [
+    "doar Mara poate, că e fată",
+    "doar Andrei poate, că e băiat",
+    "niciunul nu poate încă"
+   ],
+   "Fetele și băieții învață la fel."
+  ],
+  [
+   "Ce înseamnă „hainele potrivite vremii”?",
+   "haine groase iarna, subțiri vara",
+   [
+    "aceleași haine groase tot anul",
+    "haine groase vara, la plajă",
+    "haine subțiri iarna, pe zăpadă"
+   ],
+   "Ne îmbrăcăm după cum e afară."
+  ],
+  [
+   "Toamna, dimineața e răcoare. Ce iei pe tine?",
+   "o geacă subțire",
+   [
+    "costumul de baie",
+    "doar un maiou",
+    "haina groasă de iarnă și cizme"
+   ],
+   "Toamna e răcoare, deci iei o geacă.",
+   "🍂"
+  ],
+  [
+   "Cum îți dai seama că trebuie să bei apă?",
+   "îmi este sete",
+   [
+    "mi-e frig la mâini",
+    "sunt obosit după joacă",
+    "mi-e somn seara"
+   ],
+   "Setea îți spune că trebuie să bei apă.",
+   "💧"
+  ],
+  [
+   "Te-ai udat la picioare. Ce faci când ajungi acasă?",
+   "îmi schimb ciorapii și pun pantofii la uscat",
+   [
+    "rămân cu ciorapii uzi",
+    "mă bag în pat ud",
+    "nu spun nimănui"
+   ],
+   "Picioarele uscate te feresc de răceală."
+  ],
+  [
+   "Ce înseamnă să „asculți de corp”?",
+   "să observi ce simți și să faci ce trebuie",
+   [
+    "să nu faci nimic toată ziua",
+    "să mănânci doar dulciuri când vrei",
+    "să nu dormi deloc noaptea"
+   ],
+   "Setea, frigul și oboseala sunt semnale."
+  ],
+  [
+   "Ce faci dacă te doare burta la școală?",
+   "spun învățătoarei",
+   [
+    "nu spun nimănui",
+    "mănânc o ciocolată",
+    "fug acasă singur"
+   ],
+   "Un adult de încredere te ajută."
+  ],
+  [
+   "Cineva te face să te simți rău sau speriat. Ce faci?",
+   "spun unui adult în care am încredere",
+   [
+    "păstrez secretul pentru totdeauna",
+    "nu spun nimănui",
+    "mă ascund în dulap"
+   ],
+   "Corpul tău e al tău; adulții te pot ajuta."
+  ],
+  [
+   "De ce îți pregătești hainele de seara?",
+   "ca să fii gata dimineața",
+   [
+    "ca să le murdărești până dimineață",
+    "ca să le porți toată noaptea",
+    "ca să le dai colegilor"
+   ],
+   "Dimineața nu te mai grăbești."
+  ],
+  [
+   "De ce pui pantofii la aerisit?",
+   "ca să se usuce și să nu miroasă",
+   [
+    "ca să fie mai grei",
+    "ca să-i pierzi prin curte",
+    "ca să se murdărească de praf"
+   ],
+   "Aerul usucă transpirația din pantofi.",
+   "👟"
+  ],
+  [
+   "Ce urmează după baia de seară?",
+   "mă spăl pe dinți și mă culc",
+   [
+    "mă joc afară, în întuneric",
+    "mănânc o ciocolată mare",
+    "mă îmbrac pentru școală, cu ghiozdanul"
+   ],
+   "Seara te pregătești de somn."
+  ],
+  [
+   "La școală, când te speli pe mâini?",
+   "înainte de masă și după toaletă",
+   [
+    "doar la sfârșitul anului școlar",
+    "doar la ora de sport",
+    "doar când pleci acasă"
+   ],
+   "Mâinile curate te feresc de microbi."
+  ],
+  [
+   "Ce obiect poți împrumuta colegului?",
+   "o radieră",
+   [
+    "periuța de dinți",
+    "prosopul",
+    "pieptenele"
+   ],
+   "Obiectele de igienă nu se împrumută, dar o radieră da.",
+   "✏️"
+  ],
+  [
+   "Care obiect NU se împrumută?",
+   "prosopul",
+   [
+    "creionul",
+    "rigla",
+    "cartea de povești"
+   ],
+   "Prosopul e obiect de igienă personală.",
+   "🧻"
+  ],
+  [
+   "Care dintre acestea NU sunt doar ale tale?",
+   "cărțile din biblioteca clasei",
+   [
+    "periuța de dinți",
+    "prosopul",
+    "pieptenele"
+   ],
+   "Cărțile clasei sunt pentru toți."
+  ],
+  [
+   "Ce faci dacă îți curge nasul?",
+   "îmi suflu nasul în șervețel",
+   [
+    "mă șterg pe mânecă",
+    "mă șterg cu mâna și dau mâna cu toți",
+    "nu fac nimic"
+   ],
+   "Șervețelul păstrează curățenia.",
+   "🧻"
+  ],
+  [
+   "Ce trebuie să conțină lista de dimineață?",
+   "toaleta, spălatul, dinții, pieptănatul, hainele, ghiozdanul",
+   [
+    "baia, cina, culcatul",
+    "televizorul și jocurile",
+    "doar ghiozdanul"
+   ],
+   "Așa pleci pregătit la școală."
+  ],
+  [
+   "Ce faci cu hainele transpirate după joacă?",
+   "le pun la spălat",
+   [
+    "le port și mâine",
+    "le ascund sub pat",
+    "le pun înapoi în dulap"
+   ],
+   "Hainele transpirate trebuie spălate."
+  ],
+  [
+   "De ce e bine să faci duș seara?",
+   "ca să îndepărtezi praful și transpirația zilei",
+   [
+    "ca să te murdărești",
+    "ca să te trezești pentru joacă",
+    "ca să-ți fie frig"
+   ],
+   "Baia de seară te curăță după o zi întreagă."
+  ],
+  [
+   "Afară ninge. Ce încalți?",
+   "cizme calde",
+   [
+    "sandale",
+    "papuci de casă",
+    "pantofi de vară"
+   ],
+   "Iarna avem nevoie de încălțăminte caldă.",
+   "❄️"
+  ],
+  [
+   "Ce faci dacă nu ajungi la chiuvetă?",
+   "cer ajutorul unui adult sau folosesc un scăunel",
+   [
+    "nu mă mai spăl",
+    "mă spăl în bălți",
+    "mă șterg pe haine"
+   ],
+   "Poți cere ajutor când ai nevoie."
+  ],
+  [
+   "Ioana a uitat să-și spele mâinile după toaletă. Ce ar trebui să facă?",
+   "să se spele imediat cu apă și săpun",
+   [
+    "să mănânce repede",
+    "să le șteargă de bancă",
+    "să nu facă nimic"
+   ],
+   "Mâinile se spală mereu după toaletă."
+  ],
+  [
+   "Ce faci cu periuța după ce te-ai spălat pe dinți?",
+   "o clătesc și o pun la locul ei",
+   [
+    "o las cu pastă pe ea în chiuvetă",
+    "o dau fratelui să o folosească",
+    "o arunc pe jos"
+   ],
+   "Periuța curată se păstrează la locul ei.",
+   "🪥"
+  ],
+  [
+   "Cine are voie să-ți atingă corpul fără să vrei?",
+   "nimeni",
+   [
+    "oricine",
+    "doar colegii",
+    "doar vecinii"
+   ],
+   "Corpul tău este al tău."
+  ],
+  [
+   "Pentru ce ai în ghiozdan o sticlă cu apă?",
+   "ca să beau când mi-e sete",
+   [
+    "ca să ud florile din clasă",
+    "ca să mă joc cu ea în pauză",
+    "ca să o arunc"
+   ],
+   "Apa te ajută să fii atent.",
+   "💧"
+  ],
+  [
+   "Ce faci dacă ai uitat pachețelul acasă?",
+   "spun învățătoarei",
+   [
+    "nu mănânc toată ziua",
+    "iau pachețelul colegului fără să întreb",
+    "plâng toată ziua"
+   ],
+   "Un adult te poate ajuta."
+  ],
+  [
+   "Ce poți face singur dimineața, ca școlar?",
+   "să mă spăl și să mă îmbrac",
+   [
+    "să-mi conduc părinții la serviciu",
+    "să gătesc la aragaz",
+    "să-mi cumpăr haine"
+   ],
+   "Acum ești destul de mare pentru asta."
+  ],
+  [
+   "Când te piepteni?",
+   "în fiecare dimineață",
+   [
+    "o dată pe lună",
+    "doar la serbarea de Crăciun",
+    "niciodată"
+   ],
+   "Ne pieptănăm zilnic.",
+   "💇"
+  ],
+  [
+   "Ce faci dacă te-ai murdărit pe haine la masă?",
+   "le schimb cu altele curate",
+   [
+    "le port așa toată săptămâna",
+    "le ascund",
+    "le șterg cu limba"
+   ],
+   "Hainele murdare se schimbă."
+  ],
+  [
+   "Ce poți bifa pe lista ta de seară?",
+   "baia, dinții, hainele de mâine",
+   [
+    "tableta, sucul, dulciurile",
+    "filmul, jocul, chipsurile",
+    "nimic"
+   ],
+   "Lista te ajută să nu uiți nimic.",
+   "✅"
+  ],
+  [
+   "Ce faci dacă e prea cald în clasă și transpiri?",
+   "îmi dau jos puloverul",
+   [
+    "îmi pun și geaca de iarnă",
+    "îmi pun căciula și fularul",
+    "nu fac nimic"
+   ],
+   "Ascultă-ți corpul."
+  ],
+  [
+   "Gheorghe a obosit după alergat. Ce face?",
+   "se odihnește puțin și bea apă",
+   [
+    "aleargă și mai mult, fără pauză",
+    "mănâncă o pungă de bomboane",
+    "nu bea nimic până seara"
+   ],
+   "Corpul obosit are nevoie de odihnă și apă."
+  ],
+  [
+   "Andreea vrea să poarte sandale când plouă. Ce îi spui?",
+   "Încalță ceva care nu lasă apa să intre.",
+   [
+    "Da, sandalele sunt perfecte pe ploaie.",
+    "Mergi desculță.",
+    "Pune-ți papucii de casă."
+   ],
+   "Încălțămintea se alege după vreme."
+  ],
+  [
+   "Dimineața ai puțin timp. Ce te ajută?",
+   "să-mi fi pregătit hainele de seara",
+   [
+    "să mă trezesc mai târziu",
+    "să nu mă spăl",
+    "să nu mănânc"
+   ],
+   "Pregătirea de seara îți câștigă timp."
+  ],
+  [
+   "Ce înseamnă „autonomie” la igienă?",
+   "să te poți îngriji singur",
+   [
+    "să aștepți mereu pe alții",
+    "să nu te speli",
+    "să nu-ți pese de corp"
+   ],
+   "Autonomie înseamnă să faci singur lucrurile."
+  ],
+  [
+   "De ce te speli pe față dimineața?",
+   "ca să fii curat și treaz",
+   [
+    "ca să te murdărești din nou",
+    "ca să adormi la loc mai repede",
+    "ca să-ți fie sete"
+   ],
+   "Spălatul pe față te înviorează."
+  ],
+  [
+   "Ce fac fetele și băieții la fel dimineața?",
+   "se spală, se îmbracă, își fac ghiozdanul",
+   [
+    "doar fetele se spală",
+    "doar băieții se îmbracă",
+    "nimeni nu se spală"
+   ],
+   "Toți copiii au aceleași obiceiuri bune."
+  ],
+  [
+   "Corpul tău îți spune că ți-e foame. Ce e bine să mănânci?",
+   "un fruct sau un sandviș",
+   [
+    "o pungă mare de chipsuri",
+    "bomboane colorate",
+    "un suc dulce cu biscuiți"
+   ],
+   "Alege o gustare sănătoasă.",
+   "🍎"
+  ],
+  [
+   "Ce faci cu ciorapii purtați azi?",
+   "îi pun la spălat",
+   [
+    "îi port și mâine",
+    "îi pun sub pernă",
+    "îi pun în ghiozdan"
+   ],
+   "Ciorapii se schimbă zilnic.",
+   "🧦"
+  ],
+  [
+   "Ești la bunica. Ai uitat periuța. Ce faci?",
+   "cer o periuță nouă",
+   [
+    "folosesc periuța bunicii",
+    "nu mă spăl deloc",
+    "folosesc periuța vărului"
+   ],
+   "Periuța e doar a ta.",
+   "🪥"
+  ],
+  [
+   "Te-ai lovit la genunchi în pauză. Ce faci?",
+   "spun învățătoarei",
+   [
+    "nu spun nimic nimănui",
+    "mă ascund",
+    "mă joc mai departe fără să spun"
+   ],
+   "Un adult îți poate îngriji rana."
+  ],
+  [
+   "Ce faci dacă ți-e frig în pauză, afară?",
+   "îmi închei geaca",
+   [
+    "îmi dau jos geaca",
+    "mă joc în apă",
+    "îmi scot căciula"
+   ],
+   "Ascultă-ți corpul."
+  ],
+  [
+   "Mihai își face singur patul dimineața. Ce arată asta?",
+   "că se poate îngriji singur",
+   [
+    "că e pedepsit de părinți",
+    "că nu știe să se joace",
+    "că e bolnav și obosit"
+   ],
+   "Ai crescut și poți face multe singur."
+  ],
+  [
+   "Ce faci cu hainele curate scoase din dulap?",
+   "le îmbrac sau le pun frumos la loc",
+   [
+    "le arunc pe jos, prin cameră",
+    "le calc în picioare",
+    "le pun la spălat, deși sunt curate"
+   ],
+   "Hainele curate le păstrăm frumos."
+  ],
+  [
+   "Ce iei cu tine la ora de sport?",
+   "echipamentul",
+   [
+    "pijamaua de acasă",
+    "haina groasă de iarnă",
+    "papucii de casă pufoși"
+   ],
+   "Pentru sport avem echipament separat.",
+   "🎽"
+  ],
+  [
+   "Ce faci cu mâinile după ce ai mângâiat câinele?",
+   "le spăl",
+   [
+    "le duc la gură",
+    "le șterg pe pâine",
+    "mănânc imediat cu ele"
+   ],
+   "Pe blana animalelor sunt microbi.",
+   "🐕"
+  ],
+  [
+   "Ce faci dacă se dezleagă șiretul pe drum?",
+   "îl leg",
+   [
+    "merg mai departe cu el dezlegat",
+    "îl tai cu foarfeca",
+    "îl las să se târască prin noroi"
+   ],
+   "Un șiret dezlegat te poate face să cazi.",
+   "👟"
+  ],
+  [
+   "Ce face Ana singură seara, înainte de somn?",
+   "se spală pe dinți",
+   [
+    "se uită la televizor până noaptea",
+    "mănâncă bomboane în pat",
+    "se joacă pe tabletă sub pătură"
+   ],
+   "Seara ne spălăm pe dinți.",
+   "🪥"
+  ]
+ ],
+ "greu": [
+  [
+   "Care este ordinea bună dimineața?",
+   "toaletă, spălat pe mâini, dinți, îmbrăcat",
+   [
+    "îmbrăcat, toaletă, culcat, dinți",
+    "dinți, culcat, toaletă, ghiozdan, pat",
+    "ghiozdan, culcat, dinți, toaletă"
+   ],
+   "Întâi toaleta și spălatul, apoi hainele."
+  ],
+  [
+   "Care este ordinea bună seara?",
+   "baie, dinți, haine pregătite, culcare",
+   [
+    "culcare, baie, dinți, haine pentru mâine",
+    "dinți, culcare, haine, baie",
+    "haine, culcare, baie, dinți"
+   ],
+   "Culcarea vine la final."
+  ],
+  [
+   "Ce greșește Radu: se spală pe mâini, apoi merge la toaletă și pleacă?",
+   "nu se spală după toaletă",
+   [
+    "nu trebuia să se spele deloc",
+    "a mers prea repede",
+    "nu a luat pachețelul"
+   ],
+   "Ne spălăm pe mâini după toaletă."
+  ],
+  [
+   "Ce nu se potrivește: periuța mea, prosopul meu, pieptenele meu, mingea clasei?",
+   "mingea clasei",
+   [
+    "periuța mea",
+    "prosopul meu",
+    "pieptenele meu"
+   ],
+   "Mingea clasei e a tuturor; celelalte sunt personale."
+  ],
+  [
+   "Ce nu se potrivește la seară: baie, dinți, hainele de mâine, alergat afară?",
+   "alergat afară",
+   [
+    "baie",
+    "dinți",
+    "hainele de mâine"
+   ],
+   "Seara ne pregătim de somn, nu alergăm afară."
+  ],
+  [
+   "Care e motivul cel mai bun pentru a nu împrumuta pieptenele?",
+   "să nu trecem microbii sau păduchii",
+   [
+    "ca să nu se rupă sau să se îndoaie",
+    "pentru că e nou",
+    "pentru că e colorat"
+   ],
+   "Obiectele de igienă trec microbii."
+  ],
+  [
+   "Elena spune: „Doar fetele trebuie să fie curate.” Ce îi răspunzi?",
+   "Și fetele, și băieții se îngrijesc la fel.",
+   [
+    "Ai dreptate, băieții pot fi murdari.",
+    "Doar băieții trebuie să fie curați.",
+    "Nimeni nu trebuie să se spele."
+   ],
+   "Igiena e pentru toți."
+  ],
+  [
+   "Afară plouă, dar e cald. Ce alegi?",
+   "haine subțiri și pelerină de ploaie",
+   [
+    "geacă groasă de iarnă și căciulă",
+    "costum de baie",
+    "tricou și papuci de casă"
+   ],
+   "Cald, dar ud: haine subțiri și pelerină."
+  ],
+  [
+   "Afară e soare, dar e iarnă și frig. Ce alegi?",
+   "haine groase, căciulă și mănuși",
+   [
+    "tricou și pantaloni scurți, că e soare",
+    "costum de baie",
+    "șapcă și sandale"
+   ],
+   "Contează temperatura, nu doar soarele."
+  ],
+  [
+   "Ce să faci, dacă ai obosit, dar ai teme de scris?",
+   "fac o pauză scurtă, apoi termin temele",
+   [
+    "nu le mai fac deloc",
+    "stau treaz toată noaptea să le scriu",
+    "mă plâng toată seara"
+   ],
+   "Odihna scurtă te ajută să lucrezi mai bine."
+  ],
+  [
+   "Cum îți dai seama că hainele sunt pentru spălat?",
+   "sunt murdare sau transpirate",
+   [
+    "sunt prea noi și frumoase",
+    "sunt îndoite frumos în dulap",
+    "sunt colorate"
+   ],
+   "Hainele murdare sau transpirate merg la spălat."
+  ],
+  [
+   "De ce pregătim hainele seara, nu dimineața?",
+   "ca să nu ne grăbim și să nu uităm nimic",
+   [
+    "ca să le purtăm toată noaptea în pat",
+    "ca să întârziem",
+    "ca să le spălăm dimineața"
+   ],
+   "Pregătirea de seara ne ajută dimineața."
+  ],
+  [
+   "Un adult necunoscut îți cere să păstrezi un secret care te sperie. Ce faci?",
+   "spun unui adult de încredere",
+   [
+    "păstrez secretul, cum a cerut el",
+    "fac tot ce îmi cere",
+    "nu mai vorbesc cu nimeni"
+   ],
+   "Secretele care sperie trebuie spuse."
+  ],
+  [
+   "Pe ce motiv bifezi lista de dimineață?",
+   "ca să văd ce am făcut singur",
+   [
+    "ca să mă grăbesc să o pierd",
+    "ca să o colorez frumos cu carioca",
+    "ca să o arăt doar colegilor"
+   ],
+   "Lista te ajută să te îngrijești singur."
+  ],
+  [
+   "Ce face un copil care se îngrijește singur și ce face unul care nu?",
+   "primul se spală singur, al doilea așteaptă mereu ajutor",
+   [
+    "amândoi așteaptă ajutor",
+    "niciunul nu se spală",
+    "primul așteaptă, al doilea se spală"
+   ],
+   "Autonomia înseamnă să faci singur."
+  ],
+  [
+   "Ce e greșit în: „Port aceiași ciorapi toată săptămâna”?",
+   "ciorapii se schimbă în fiecare zi",
+   [
+    "ciorapii se schimbă o dată pe an",
+    "ciorapii nu se spală niciodată",
+    "nimic, e perfect așa cum fac"
+   ],
+   "Ciorapii se schimbă zilnic."
+  ],
+  [
+   "Ce obiect îți lipsește dacă nu te poți șterge după baie?",
+   "prosopul",
+   [
+    "pieptenele",
+    "periuța",
+    "penarul"
+   ],
+   "Prosopul te usucă.",
+   "🧻"
+  ],
+  [
+   "Ce obiect îți trebuie ca să te piepteni?",
+   "pieptenele",
+   [
+    "prosopul",
+    "săpunul",
+    "periuța de dinți"
+   ],
+   "Pieptenele aranjează părul.",
+   "💇"
+  ],
+  [
+   "Care faptă arată că un copil își ascultă corpul?",
+   "bea apă când îi e sete",
+   [
+    "nu mănâncă deși îi e foame",
+    "stă afară în tricou iarna",
+    "nu doarme deși e obosit"
+   ],
+   "Ascultă semnalele corpului."
+  ],
+  [
+   "Ce greșește Vlad: iarna iese afară în tricou?",
+   "nu se îmbracă potrivit vremii",
+   [
+    "nu își face singur ghiozdanul",
+    "nu se piaptănă dimineața",
+    "nu se spală pe dinți seara"
+   ],
+   "Iarna ne îmbrăcăm gros."
+  ],
+  [
+   "Ce să faci, dacă te-a lovit un coleg și te doare?",
+   "spun învățătoarei",
+   [
+    "îl lovesc și eu mai tare",
+    "tac și suport durerea",
+    "fug de la școală singur"
+   ],
+   "Un adult rezolvă situația."
+  ],
+  [
+   "Ai venit de la joacă cu mâinile pline de pământ și e ora mesei. Ce faci întâi?",
+   "mă spăl pe mâini cu apă și săpun",
+   [
+    "mă așez la masă și mănânc repede",
+    "mă șterg pe tricou și gata",
+    "mănânc cu furculița, ca să nu ating"
+   ],
+   "Mâinile murdare aduc microbi în mâncare."
+  ],
+  [
+   "Cine trebuie să îți dea voie să-ți atingă corpul?",
+   "tu, și doar pentru lucruri bune, ca medicul cu părinții",
+   [
+    "oricine",
+    "colegii",
+    "oamenii necunoscuți"
+   ],
+   "Corpul tău e al tău."
+  ],
+  [
+   "Ce poți face singur și ce ceri unui adult?",
+   "mă spăl singur, iar tăiatul unghiilor îl cer adultului",
+   [
+    "mă spăl doar cu adultul",
+    "tai singur unghiile cu foarfeca mare",
+    "nu fac nimic singur"
+   ],
+   "Unele lucruri le faci singur, la altele ceri ajutor."
+  ],
+  [
+   "Ce e corect?",
+   "Îmi pregătesc singur ghiozdanul și îl verific.",
+   [
+    "Mama îmi face mereu ghiozdanul.",
+    "Nu am nevoie de ghiozdan.",
+    "Îl fac dimineața în fugă."
+   ],
+   "Ești școlar și poți face asta singur."
+  ],
+  [
+   "Ce e corect despre prosop?",
+   "Fiecare are prosopul lui.",
+   [
+    "Familia folosește un singur prosop.",
+    "Prosopul colegului e și al meu.",
+    "Prosopul nu se spală niciodată."
+   ],
+   "Prosopul e obiect personal."
+  ],
+  [
+   "Care e cel mai bun obicei de seară?",
+   "îmi pregătesc hainele și mă culc la timp",
+   [
+    "mă uit la filme și desene până noaptea târziu",
+    "mănânc dulciuri în pat",
+    "mă culc fără să mă spăl"
+   ],
+   "Așa dimineața ești odihnit."
+  ],
+  [
+   "De ce e bine să știi să te îngrijești singur?",
+   "ești mai sănătos și mai sigur pe tine",
+   [
+    "nu mai ai nevoie de nimeni niciodată",
+    "nu mai trebuie să te speli",
+    "poți să nu mai mergi la școală"
+   ],
+   "Autonomia te ajută să crești sănătos."
+  ],
+  [
+   "Ce lipsește: dimineața, mâini, față, dinți, păr și ___?",
+   "hainele",
+   [
+    "cina",
+    "baia de seară",
+    "somnul"
+   ],
+   "Dimineața te și îmbraci."
+  ],
+  [
+   "Ce lipsește: seara, baie, dinți și ___?",
+   "hainele de mâine",
+   [
+    "micul dejun",
+    "ghiozdanul de ieri",
+    "pauza"
+   ],
+   "Seara pregătești hainele pentru a doua zi."
+  ],
+  [
+   "Ce semnal îți dă corpul când are nevoie de somn?",
+   "oboseala",
+   [
+    "setea",
+    "frigul de afară",
+    "foamea"
+   ],
+   "Când ești obosit, ai nevoie de odihnă."
+  ],
+  [
+   "Ce semnal îți dă corpul când ai nevoie de apă?",
+   "setea",
+   [
+    "oboseala",
+    "frigul",
+    "căldura"
+   ],
+   "Setea înseamnă că trebuie să bei."
+  ],
+  [
+   "Ce semnal îți dă corpul când trebuie să te îmbraci mai gros?",
+   "frigul",
+   [
+    "setea",
+    "foamea",
+    "oboseala"
+   ],
+   "Frigul îți spune să-ți pui haina."
+  ],
+  [
+   "Ce greșește Ana: își împrumută prosopul de la colega ei?",
+   "prosopul trebuie să fie doar al ei",
+   [
+    "trebuia să împrumute și pieptenele",
+    "nu e nicio greșeală",
+    "trebuia să-l ia fără să întrebe"
+   ],
+   "Prosopul e personal."
+  ],
+  [
+   "Ce faci dacă observi că pantofii s-au udat seara?",
+   "îi las să se usuce până dimineață",
+   [
+    "îi pun în dulap așa, uzi",
+    "îi port uzi și a doua zi",
+    "îi pun în pat la mine"
+   ],
+   "Pantofii uzi se usucă la aer."
+  ],
+  [
+   "De ce te speli pe mâini când vii acasă?",
+   "ai atins multe lucruri afară",
+   [
+    "ca să am mâinile ude",
+    "ca să mă joc cu apa la chiuvetă",
+    "ca să consum tot săpunul"
+   ],
+   "Pe mâini se adună microbi."
+  ],
+  [
+   "Ce faci, dacă te simți rău noaptea?",
+   "îl trezesc pe un părinte",
+   [
+    "nu spun nimic până dimineață",
+    "mă ascund sub pătură",
+    "iau singur medicamente"
+   ],
+   "Un adult te poate ajuta oricând."
+  ],
+  [
+   "Ce înseamnă să ai grijă de tine în pauză?",
+   "să mănânci pachețelul cu mâinile curate",
+   [
+    "să mănânci pachețelul colegului fără să-l întrebi",
+    "să nu mănânci deloc",
+    "să stai în bancă tot timpul"
+   ],
+   "Te speli pe mâini, apoi mănânci."
+  ],
+  [
+   "Ce greșește Ionuț: pleacă la școală fără să-și verifice ghiozdanul?",
+   "poate uita lucruri importante",
+   [
+    "nimic, e foarte bine așa",
+    "ghiozdanul se face singur noaptea",
+    "nu are nevoie de cărți la școală"
+   ],
+   "Verificarea te ajută să nu uiți nimic."
+  ],
+  [
+   "Pentru igiena personală, ce înseamnă „doar a mea”?",
+   "o folosesc doar eu",
+   [
+    "o împart cu toți",
+    "o folosesc doar duminica",
+    "o dau oricui"
+   ],
+   "Obiectele de igienă nu se împart."
+  ],
+  [
+   "Care e motivul pentru care schimbi hainele de sport după oră?",
+   "sunt transpirate",
+   [
+    "sunt prea frumoase",
+    "s-au uscat",
+    "sunt prea mari"
+   ],
+   "Transpirația se adună pe haine."
+  ],
+  [
+   "Care copil se îngrijește singur cel mai bine?",
+   "Dana, care se spală, se piaptănă și își pregătește hainele",
+   [
+    "Ion, care așteaptă să-l spele mama",
+    "Ana, care uită mereu să se spele",
+    "Dan, care doarme cu hainele de afară"
+   ],
+   "Dana face singură toate lucrurile."
+  ],
+  [
+   "Ce poți face ca să nu uiți ce ai de făcut dimineața?",
+   "o listă cu desene pe care o bifez",
+   [
+    "să mă trezesc mai târziu decât de obicei",
+    "să nu fac nimic",
+    "să mă bazez pe colegi"
+   ],
+   "Lista cu bife te ajută."
+  ],
+  [
+   "Ce faci dacă ai obosit la ora de sport?",
+   "spun profesorului și mă odihnesc puțin",
+   [
+    "continui fără pauză până nu mai pot",
+    "plec singur acasă",
+    "mă ascund în vestiar"
+   ],
+   "Ascultă-ți corpul și spune unui adult."
+  ],
+  [
+   "Ce obicei arată grijă față de sănătate?",
+   "beau apă în timpul zilei",
+   [
+    "beau doar suc dulce",
+    "nu beau nimic toată ziua la școală",
+    "beau apă doar seara"
+   ],
+   "Apa e importantă pentru corp."
+  ],
+  [
+   "Ce face un copil care s-a trezit și vede că afară e furtună?",
+   "își ia haine de ploaie",
+   [
+    "iese în sandale",
+    "iese fără haină",
+    "stă acasă fără să spună"
+   ],
+   "Te îmbraci după vreme."
+  ],
+  [
+   "Pe care obiect NU îl împrumuți nici surorii?",
+   "periuța de dinți",
+   [
+    "cartea de colorat",
+    "creioanele",
+    "mingea"
+   ],
+   "Periuța e strict personală."
+  ],
+  [
+   "De ce e important să ceri ajutorul unui adult când ai nevoie?",
+   "adulții știu cum să te ajute",
+   [
+    "ca să faci tu mai puțin",
+    "ca să te cerți cu ei",
+    "nu e important deloc"
+   ],
+   "Adulții de încredere te ajută."
+  ],
+  [
+   "Ce faci dacă ai uitat sticla de apă acasă și ți-e sete?",
+   "îi spun învățătoarei",
+   [
+    "nu beau toată ziua",
+    "beau din sticla colegului fără să întreb",
+    "beau din baltă"
+   ],
+   "Un adult te ajută să găsești apă bună."
+  ],
+  [
+   "Corpul meu îmi aparține.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nimeni nu are voie să-ți facă rău."
+  ],
+  [
+   "Pot purta aceleași haine murdare mai multe zile.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Hainele murdare se pun la spălat."
+  ],
+  [
+   "Doar adulții pot învăța să se îngrijească singuri.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Și copiii învață să se îngrijească singuri."
+  ],
+  [
+   "Ascultându-ți corpul, știi când să bei, să te odihnești sau să te îmbraci gros.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Setea, oboseala și frigul sunt semnale."
+  ],
+  [
+   "Ce faci întâi, dacă ai venit transpirat de la sport?",
+   "fac duș",
+   [
+    "mă culc așa, transpirat",
+    "îmi pun peste haine un pulover",
+    "merg la masă fără să mă schimb"
+   ],
+   "Dușul îndepărtează transpirația.",
+   "🚿"
+  ],
+  [
+   "Ce lucru îl ceri unui adult, nu îl faci singur?",
+   "să-mi taie unghiile",
+   [
+    "să mă spăl pe mâini cu săpun",
+    "să-mi pregătesc hainele",
+    "să-mi verific ghiozdanul"
+   ],
+   "Tăiatul unghiilor se face cu un adult.",
+   "✂️"
+  ],
+  [
+   "Ce semnal îți dă corpul că ai stat prea mult în soare?",
+   "mi-e cald și sete",
+   [
+    "mi-e frig și tremur",
+    "mi-e somn și căsc",
+    "mi-e foame de dulce"
+   ],
+   "Atunci te muți la umbră și bei apă.",
+   "☀️"
+  ]
+ ]
+}

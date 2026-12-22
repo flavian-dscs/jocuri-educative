@@ -1,0 +1,1566 @@
+{
+ "id": "4-prevenirea-riscului-rutier-accidentul",
+ "titlu": "De ce se produc accidentele: urmările nerespectării regulilor",
+ "clasa": 4,
+ "materie": "prevenirea-riscului-rutier",
+ "usor": [
+  [
+   "Ce este un accident rutier?",
+   "o întâmplare neplăcută pe drum",
+   [
+    "un concurs de mașini",
+    "un drum nou",
+    "o petrecere organizată pe stradă, cu muzică"
+   ],
+   "Un accident rutier se întâmplă pe drum și poate răni oameni."
+  ],
+  [
+   "Care este cea mai des întâlnită cauză a accidentelor?",
+   "nerespectarea regulilor și neatenția",
+   [
+    "zilele de luni",
+    "culoarea mașinilor de pe stradă și zgomotul claxoanelor",
+    "vremea frumoasă"
+   ],
+   "Cele mai multe accidente au o cauză."
+  ],
+  [
+   "De ce e periculos să ieși pe stradă dintre mașinile parcate?",
+   "șoferul nu te vede la timp",
+   [
+    "mașinile parcate pornesc singure",
+    "acolo e întotdeauna noroi",
+    "e prea întuneric"
+   ],
+   "Șoferul te vede abia când ești în fața lui."
+  ],
+  [
+   "Mingea ta sare pe stradă. Ce faci?",
+   "rămân pe trotuar și chem un adult",
+   [
+    "fug repede după ea",
+    "sar peste bordură",
+    "o las și plec"
+   ],
+   "Mingea se poate înlocui."
+  ],
+  [
+   "Care este o urmare bună a respectării regulilor?",
+   "ajung acasă în siguranță",
+   [
+    "întârzii mereu la școală",
+    "strada se blochează",
+    "mă cert"
+   ],
+   "Faptele bune au urmări bune."
+  ],
+  [
+   "Un pieton traversează pe roșu. Ce urmare poate avea?",
+   "un șofer poate să nu oprească la timp",
+   [
+    "nu se întâmplă nimic niciodată",
+    "semaforul se strică",
+    "ajunge mai repede mereu"
+   ],
+   "Traversarea pe roșu e periculoasă."
+  ],
+  [
+   "Accidentele pot fi evitate, de cele mai multe ori, dacă respectăm regulile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De cele mai multe ori, accidentul poate fi evitat."
+  ],
+  [
+   "Ce greșeală fac uneori pietonii?",
+   "merg cu ochii în telefon",
+   [
+    "se uită în ambele părți la trecere",
+    "poartă haine deschise",
+    "merg pe trotuar"
+   ],
+   "Neatenția e periculoasă."
+  ],
+  [
+   "Ce greșeală fac pietonii cu căștile pe urechi?",
+   "nu aud mașina care vine",
+   [
+    "aud mai bine claxoanele",
+    "merg mai drept",
+    "nu fac nicio greșeală"
+   ],
+   "Căștile ne împiedică să auzim."
+  ],
+  [
+   "Ce greșeală fac uneori șoferii?",
+   "merg prea repede",
+   [
+    "opresc la trecerea de pietoni",
+    "se uită în oglinzi",
+    "poartă centura"
+   ],
+   "Viteza prea mare e periculoasă."
+  ],
+  [
+   "Ce mai fac greșit unii șoferi?",
+   "vorbesc la telefon în timp ce conduc",
+   [
+    "opresc la semaforul roșu",
+    "încetinesc la școală",
+    "semnalizează"
+   ],
+   "Telefonul îi distrage."
+  ],
+  [
+   "De ce e periculos un șofer obosit?",
+   "reacționează greu",
+   [
+    "vede mai bine",
+    "conduce mai bine, pentru că e mai liniștit",
+    "nu e periculos"
+   ],
+   "Oboseala încetinește reacțiile."
+  ],
+  [
+   "Dacă am verde la semafor, sunt mereu în siguranță?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ne uităm în ambele părți chiar și la verde."
+  ],
+  [
+   "Ce faci înainte să pășești, chiar dacă ai verde?",
+   "mă uit în ambele părți",
+   [
+    "închid ochii și trec repede",
+    "alerg",
+    "mă uit în telefon"
+   ],
+   "Poate un șofer n-a oprit la timp."
+  ],
+  [
+   "Ce înseamnă să fii prevăzător?",
+   "să te uiți și la verde dacă oprește șoferul",
+   [
+    "să traversezi oricând, fără să te uiți",
+    "să alergi",
+    "să te bazezi pe alții"
+   ],
+   "Prevăzătorul se gândește la ce s-ar putea întâmpla."
+  ],
+  [
+   "Cu ce seamănă urmările unei fapte mici?",
+   "cu un lanț",
+   [
+    "cu un balon care zboară",
+    "cu o minge",
+    "cu un nor"
+   ],
+   "Urmările vin una după alta, ca un lanț."
+  ],
+  [
+   "Cu ce se juca Mihai lângă stradă?",
+   "cu mingea",
+   [
+    "cu o bicicletă nouă și roșie",
+    "cu un zmeu",
+    "cu un câine"
+   ],
+   "Mihai se juca cu mingea."
+  ],
+  [
+   "Ce a făcut Mihai când mingea a sărit pe carosabil?",
+   "a fugit după ea fără să se uite",
+   [
+    "a chemat un adult să-l ajute",
+    "a rămas pe trotuar",
+    "a plâns"
+   ],
+   "A fugit fără să se uite."
+  ],
+  [
+   "Ce a făcut șoferul în povestea lui Mihai?",
+   "a frânat brusc și a oprit la timp",
+   [
+    "a mers mai departe fără să-l vadă",
+    "a claxonat și a plecat",
+    "nimic"
+   ],
+   "Din fericire, a oprit la timp."
+  ],
+  [
+   "Cum s-au simțit toți după întâmplarea cu Mihai?",
+   "s-au speriat foarte tare",
+   [
+    "au fost foarte veseli și au râs",
+    "s-au plictisit",
+    "nu au observat"
+   ],
+   "Toți s-au speriat."
+  ],
+  [
+   "Unde ar fi putut ajunge Mihai dacă era lovit?",
+   "la spital",
+   [
+    "la muzeu, cu clasa",
+    "în parc",
+    "acasă, liniștit"
+   ],
+   "Mihai s-ar fi putut răni."
+  ],
+  [
+   "Ce primesc adulții care nu respectă regulile de circulație?",
+   "amendă",
+   [
+    "un premiu pentru curaj",
+    "o diplomă",
+    "nimic"
+   ],
+   "Nerespectarea regulilor aduce amenzi."
+  ],
+  [
+   "Ce se întâmplă cu strada după un accident?",
+   "se blochează",
+   [
+    "se lărgește imediat",
+    "se luminează",
+    "nimic"
+   ],
+   "Strada se blochează, oamenii întârzie."
+  ],
+  [
+   "Cine trebuie să vină după un accident?",
+   "polițiștii",
+   [
+    "colegii de clasă",
+    "vânzătorii",
+    "nimeni"
+   ],
+   "Polițiștii vin la locul accidentului."
+  ],
+  [
+   "Ce simt părinții când copiii respectă regulile?",
+   "sunt liniștiți",
+   [
+    "sunt îngrijorați tot timpul",
+    "sunt supărați",
+    "nimic"
+   ],
+   "Faptele bune au urmări bune."
+  ],
+  [
+   "Ce devenim când respectăm regulile?",
+   "un exemplu bun",
+   [
+    "un exemplu rău pentru cei mici",
+    "un pericol",
+    "nimic"
+   ],
+   "Colegii mai mici se uită la noi."
+  ],
+  [
+   "Cine se uită la noi și face la fel?",
+   "colegii mai mici",
+   [
+    "doar șoferii de autobuz",
+    "nimeni",
+    "doar adulții"
+   ],
+   "Colegii mai mici ne imită."
+  ],
+  [
+   "Fiecare traversare corectă este o faptă bună.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cine te vede, învață de la tine."
+  ],
+  [
+   "Ce faci în tabelul din activitate, în stânga?",
+   "scriu fapte din trafic",
+   [
+    "scriu numele colegilor",
+    "desenez mașini",
+    "scriu glume"
+   ],
+   "În stânga: fapte bune sau greșite."
+  ],
+  [
+   "Ce scrii în dreapta tabelului?",
+   "urmarea fiecărei fapte",
+   [
+    "ora",
+    "culoarea mașinilor care trec pe lângă școală",
+    "nimic"
+   ],
+   "În dreapta: urmarea."
+  ],
+  [
+   "Ce urmare are traversarea pe zebră, la verde?",
+   "ajung cu bine la școală",
+   [
+    "întârzii la ore",
+    "mă rătăcesc",
+    "mă cert"
+   ],
+   "Exemplul din lecție."
+  ],
+  [
+   "Ce coloană a tabelului vrea Cipi să fie cea mai lungă?",
+   "cea cu fapte bune",
+   [
+    "cea cu fapte greșite",
+    "niciuna",
+    "cea cu glume"
+   ],
+   "„Coloana cu fapte bune o să fie cea mai lungă!”"
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Semi, semaforul",
+   [
+    "Bufi, bufnița",
+    "un polițist",
+    "Cipi"
+   ],
+   "Semi, semaforul cel prietenos."
+  ],
+  [
+   "Cu cine ne comparăm în lecție când căutăm cauzele accidentelor?",
+   "cu niște detectivi",
+   [
+    "cu niște pompieri",
+    "cu niște piloți",
+    "cu niște bucătari care gătesc o supă"
+   ],
+   "Ne întrebăm ca niște detectivi."
+  ],
+  [
+   "Ce poate lovi o mașină într-un accident?",
+   "un pieton, un biciclist sau altă mașină",
+   [
+    "doar copaci, niciodată oameni",
+    "doar nori",
+    "nimic"
+   ],
+   "Accidentul poate răni oameni."
+  ],
+  [
+   "Ce se poate întâmpla cu oamenii într-un accident?",
+   "se pot răni",
+   [
+    "se pot bucura",
+    "se pot juca",
+    "nimic"
+   ],
+   "Oamenii se pot răni."
+  ],
+  [
+   "Ce se poate întâmpla cu vehiculele într-un accident?",
+   "se pot strica",
+   [
+    "se pot face noi",
+    "se pot vopsi",
+    "nimic"
+   ],
+   "Vehiculele se pot strica."
+  ],
+  [
+   "Ce trebuie să facă și pietonul care respectă regulile?",
+   "să rămână atent",
+   [
+    "să nu se mai uite deloc",
+    "să alerge",
+    "să închidă ochii"
+   ],
+   "Și șoferii pot greși."
+  ],
+  [
+   "Ce cuvânt lipsește? Accidentul are adesea o ___.",
+   "cauză",
+   [
+    "culoare frumoasă",
+    "sărbătoare",
+    "melodie"
+   ],
+   "Cineva n-a respectat o regulă sau n-a fost atent."
+  ],
+  [
+   "Ce cuvânt lipsește? O faptă bună pornește și ea un ___ frumos.",
+   "lanț",
+   [
+    "nor de ploaie",
+    "ceas",
+    "balon"
+   ],
+   "Faptele bune au urmări bune."
+  ],
+  [
+   "Ce faci dacă vrei să traversezi și ești între două mașini parcate?",
+   "merg la trecerea de pietoni",
+   [
+    "ies repede dintre ele",
+    "alerg",
+    "sar"
+   ],
+   "Șoferul nu te vede dintre mașini."
+  ],
+  [
+   "Ce face un copil prevăzător cu căștile pe stradă?",
+   "le scoate",
+   [
+    "le dă mai tare",
+    "le pune pe ochi",
+    "nimic"
+   ],
+   "Ochii și urechile la drum."
+  ],
+  [
+   "Ce face un copil prevăzător cu telefonul la trecere?",
+   "îl pune în ghiozdan",
+   [
+    "se uită în el",
+    "face poze",
+    "vorbește la el"
+   ],
+   "Ochii la drum."
+  ],
+  [
+   "Ce se întâmplă cu mașinile din spate dacă una frânează brusc?",
+   "se pot lovi între ele",
+   [
+    "zboară peste ea",
+    "nimic",
+    "dispar"
+   ],
+   "Un lanț de urmări."
+  ],
+  [
+   "Ce simte șoferul care l-a văzut pe Mihai pe carosabil?",
+   "s-a speriat și va ține minte",
+   [
+    "s-a bucurat foarte tare",
+    "nimic",
+    "s-a plictisit"
+   ],
+   "Și șoferul a fost afectat."
+  ],
+  [
+   "Ce simte familia lui Mihai dacă află?",
+   "îngrijorare",
+   [
+    "bucurie mare",
+    "plictiseală",
+    "nimic"
+   ],
+   "Familia s-ar fi îngrijorat mult."
+  ],
+  [
+   "Ce știu șoferii când pietonii respectă regulile?",
+   "la ce să se aștepte",
+   [
+    "că pot merge foarte repede",
+    "nimic",
+    "că pot claxona"
+   ],
+   "Comportamentul corect e previzibil."
+  ],
+  [
+   "Ce urmare are statul pe trotuar până vine un adult după minge?",
+   "sunt în siguranță",
+   [
+    "pierd mingea pentru totdeauna sigur",
+    "mă lovește o mașină",
+    "nimic"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Ce faci dacă un coleg vrea să fugă după minge pe stradă?",
+   "îl opresc și chemăm un adult",
+   [
+    "fug și eu după el",
+    "râd",
+    "nimic"
+   ],
+   "Ne ajutăm unii pe alții."
+  ],
+  [
+   "Ce faci la trecere ca să previi un accident?",
+   "mă uit",
+   [
+    "alerg cât pot de repede, fără să mă uit",
+    "mă uit în telefon",
+    "închid ochii"
+   ],
+   "Ne uităm în ambele părți."
+  ],
+  [
+   "Unde traversezi ca să previi un accident?",
+   "pe zebră",
+   [
+    "printre mașinile parcate de pe marginea străzii",
+    "pe la colț",
+    "oriunde"
+   ],
+   "Traversăm doar pe trecere."
+  ],
+  [
+   "Ce urmare poate avea o faptă greșită pe stradă?",
+   "un accident",
+   [
+    "o diplomă pentru curaj și o medalie",
+    "o vacanță",
+    "nimic"
+   ],
+   "Faptele greșite pot aduce accidente."
+  ],
+  [
+   "Ce culoare de semafor îți dă voie să treci?",
+   "verde",
+   [
+    "galben intermitent",
+    "roșu, dacă nu vine nimic de departe pe stradă",
+    "niciuna"
+   ],
+   "Verdele îți dă voie, dar te uiți."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce rămânem atenți chiar dacă noi respectăm regulile?",
+   "și șoferii pot greși",
+   [
+    "pentru că regulile nu sunt importante deloc",
+    "ca să ne plictisim",
+    "fără motiv"
+   ],
+   "Șoferii pot merge prea repede sau pot fi obosiți."
+  ],
+  [
+   "Ce înseamnă că o faptă mică are urmări mari, ca un lanț?",
+   "o greșeală duce la alte necazuri, una după alta",
+   [
+    "o faptă mică nu are nicio urmare",
+    "lanțul ține bicicleta",
+    "nimic"
+   ],
+   "Urmările vin una după alta."
+  ],
+  [
+   "Care e ordinea întâmplărilor din povestea lui Mihai?",
+   "minge pe stradă, Mihai fuge, șoferul frânează",
+   [
+    "șoferul frânează, mingea sare, Mihai se joacă",
+    "Mihai fuge, apoi se joacă",
+    "nimic"
+   ],
+   "Lanțul de urmări."
+  ],
+  [
+   "Ce greșeală a făcut Mihai?",
+   "a fugit după minge fără să se uite",
+   [
+    "s-a jucat cu mingea în parc, departe de stradă",
+    "a chemat un adult",
+    "nimic"
+   ],
+   "Nu fugim după minge pe stradă."
+  ],
+  [
+   "Ce trebuia să facă Mihai când mingea a sărit pe stradă?",
+   "să rămână pe trotuar și să cheme un adult",
+   [
+    "să fugă mai repede, ca să o prindă înainte de mașină",
+    "să sară",
+    "să plângă"
+   ],
+   "Mingea se poate înlocui."
+  ],
+  [
+   "Unde ar fi trebuit să se joace Mihai cu mingea?",
+   "departe de stradă, în parc sau în curte",
+   [
+    "chiar lângă stradă, pe marginea trotuarului",
+    "pe carosabil",
+    "oriunde"
+   ],
+   "Nu ne jucăm lângă stradă."
+  ],
+  [
+   "Care listă conține doar greșeli ale pietonilor?",
+   "ies dintre mașini, căști pe urechi, ochii în telefon",
+   [
+    "merg pe trotuar, se uită, trec pe zebră",
+    "trec la verde, se uită, ascultă",
+    "nimic"
+   ],
+   "Acestea sunt greșeli din lecție."
+  ],
+  [
+   "Care listă conține doar greșeli ale șoferilor?",
+   "viteză mare, telefon, oboseală",
+   [
+    "opresc la roșu, încetinesc, semnalizează",
+    "poartă centura",
+    "nimic"
+   ],
+   "Acestea sunt greșeli din lecție."
+  ],
+  [
+   "Ce urmare poate avea viteza prea mare a unui șofer?",
+   "nu poate opri la timp",
+   [
+    "oprește mai ușor decât altfel",
+    "nimic",
+    "ajunge mai sigur"
+   ],
+   "Viteza mare scurtează timpul de reacție."
+  ],
+  [
+   "Ce urmare poate avea un pieton cu căștile pe urechi?",
+   "nu aude mașina care vine",
+   [
+    "aude mai bine claxonul",
+    "merge mai sigur",
+    "nimic"
+   ],
+   "Căștile ne împiedică să auzim."
+  ],
+  [
+   "De ce te uiți în ambele părți și la verde?",
+   "poate un șofer n-a oprit la timp",
+   [
+    "pentru că verdele nu înseamnă nimic",
+    "pentru că e o regulă de joc",
+    "nu e nevoie"
+   ],
+   "Prevăzătorul se asigură."
+  ],
+  [
+   "Ce urmări are un accident pentru alți oameni de pe stradă?",
+   "strada se blochează și oamenii întârzie",
+   [
+    "toți ajung mai repede la serviciu",
+    "nimic",
+    "se face sărbătoare"
+   ],
+   "Accidentul afectează pe mulți."
+  ],
+  [
+   "Ce urmare bună are un copil care traversează corect în fața celor mici?",
+   "cei mici învață de la el",
+   [
+    "cei mici se sperie",
+    "nimic",
+    "cei mici se supără"
+   ],
+   "Devenim un exemplu bun."
+  ],
+  [
+   "Ce urmare are pentru șofer un pieton care respectă regulile?",
+   "știe la ce să se aștepte",
+   [
+    "trebuie să frâneze brusc",
+    "se sperie",
+    "nimic"
+   ],
+   "Comportamentul corect e previzibil."
+  ],
+  [
+   "Care e o faptă bună în trafic?",
+   "traversez pe zebră, la verde",
+   [
+    "ies dintre mașinile parcate",
+    "merg cu căștile",
+    "fug după minge"
+   ],
+   "Faptele bune au urmări bune."
+  ],
+  [
+   "Care e o faptă greșită în trafic?",
+   "traversez pe roșu",
+   [
+    "aștept verdele pe trotuar",
+    "mă uit în ambele părți",
+    "merg pe trotuar"
+   ],
+   "Roșul înseamnă stop."
+  ],
+  [
+   "Ce urmare are pentru familie o faptă greșită pe stradă?",
+   "îngrijorare",
+   [
+    "bucurie și liniște",
+    "nimic",
+    "o vacanță"
+   ],
+   "Familia se îngrijorează."
+  ],
+  [
+   "Ce poate face o faptă bună, după lecție?",
+   "pornește un lanț frumos",
+   [
+    "nu are nicio urmare pentru nimeni",
+    "strică totul",
+    "nimic"
+   ],
+   "Faptele bune au urmări bune."
+  ],
+  [
+   "Ce înseamnă „de cele mai multe ori accidentul poate fi evitat”?",
+   "respectând regulile, scădem riscul",
+   [
+    "accidentele nu pot fi niciodată evitate",
+    "regulile nu contează",
+    "nimic"
+   ],
+   "Respectarea regulilor previne."
+  ],
+  [
+   "De ce un șofer obosit e un risc pentru pietoni?",
+   "poate să nu-i vadă sau să nu oprească la timp",
+   [
+    "pentru că merge mereu foarte încet",
+    "pentru că doarme acasă",
+    "nu e risc"
+   ],
+   "Oboseala încetinește reacțiile."
+  ],
+  [
+   "De ce un șofer care vorbește la telefon e un risc?",
+   "e neatent la drum",
+   [
+    "e mai atent la drum decât alții",
+    "conduce mai bine",
+    "nu e risc"
+   ],
+   "Telefonul distrage."
+  ],
+  [
+   "Ce face un pieton prevăzător când vede o mașină care vine repede, deși are verde?",
+   "așteaptă să treacă",
+   [
+    "pornește, că are verde",
+    "aleargă",
+    "strigă"
+   ],
+   "Siguranța e mai importantă."
+  ],
+  [
+   "Ce înseamnă amenda?",
+   "o pedeapsă cu bani",
+   [
+    "un premiu în bani",
+    "o diplomă",
+    "nimic"
+   ],
+   "Adulții care nu respectă regulile primesc amendă."
+  ],
+  [
+   "Ce ar fi trebuit să facă un pieton care iese dintre mașini?",
+   "să meargă la trecere",
+   [
+    "să iasă mai repede, alergând",
+    "să se uite în telefon",
+    "nimic"
+   ],
+   "Șoferul nu-l vede dintre mașini."
+  ],
+  [
+   "Ce faci la sfârșitul activității cu tabelul?",
+   "compar faptele bune cu urmările lor",
+   [
+    "arunc tabelul la coș",
+    "desenez mașini",
+    "nimic"
+   ],
+   "Observăm urmările."
+  ],
+  [
+   "Ce urmare are un pieton care se uită și la verde?",
+   "evită o mașină care n-a oprit",
+   [
+    "întârzie mult la școală",
+    "se sperie",
+    "nimic"
+   ],
+   "Prevăzătorul evită pericolul."
+  ],
+  [
+   "Ce faci ca să fii un exemplu bun pentru frații mai mici?",
+   "respect regulile mereu",
+   [
+    "traversez pe roșu când nu mă vede nimeni",
+    "alerg",
+    "nimic"
+   ],
+   "Cine te vede, învață de la tine."
+  ],
+  [
+   "Ce faci dacă un prieten traversează pe roșu și te cheamă?",
+   "aștept verdele",
+   [
+    "traversez după el, ca să nu rămân în urmă",
+    "strig",
+    "alerg"
+   ],
+   "Nu ne luăm după alții."
+  ],
+  [
+   "De ce Mihai a avut noroc?",
+   "șoferul a oprit la timp",
+   [
+    "pentru că a prins mingea în zbor",
+    "pentru că nu a fost nimeni pe stradă",
+    "nimic"
+   ],
+   "Din fericire, povestea are un final bun."
+  ],
+  [
+   "Ce face un pieton care vrea să evite accidentele?",
+   "respectă regulile",
+   [
+    "traversează unde vrea, când nu e nimeni pe stradă",
+    "aleargă",
+    "se grăbește"
+   ],
+   "Respectarea regulilor previne accidentele."
+  ],
+  [
+   "Ce înseamnă „neatenție” pe stradă?",
+   "nu fii atent la drum",
+   [
+    "să te uiți cu grijă în ambele părți",
+    "să asculți",
+    "nimic"
+   ],
+   "Neatenția e o cauză a accidentelor."
+  ],
+  [
+   "Ce înseamnă „a respecta regulile de circulație”?",
+   "a face ce spun regulile",
+   [
+    "a le ști pe de rost, dar a face cum vrei",
+    "a le uita",
+    "nimic"
+   ],
+   "Respectăm regulile în fapte."
+  ],
+  [
+   "Ce face un șofer atent lângă școală?",
+   "încetinește",
+   [
+    "accelerează ca să treacă repede de copii",
+    "claxonează tare",
+    "nimic"
+   ],
+   "Șoferii atenți încetinesc."
+  ],
+  [
+   "Ce poate face un copil cu mingea ca să nu ajungă pe stradă?",
+   "se joacă departe de stradă",
+   [
+    "o lovește cât poate de tare spre stradă",
+    "se joacă pe trotuar, la bordură",
+    "nimic"
+   ],
+   "Ne jucăm departe de stradă."
+  ],
+  [
+   "Ce face un șofer când un copil apare brusc în fața mașinii?",
+   "frânează brusc",
+   [
+    "accelerează ca să nu-l lovească",
+    "nu observă nimic",
+    "nimic"
+   ],
+   "Frâna bruscă poate porni alte urmări."
+  ],
+  [
+   "Ce urmare poate avea frâna bruscă pentru pasageri?",
+   "se pot lovi în mașină",
+   [
+    "se pot bucura de o oprire rapidă",
+    "nimic",
+    "dorm"
+   ],
+   "Frâna bruscă e periculoasă."
+  ],
+  [
+   "De ce sunt chemați polițiștii la un accident?",
+   "ca să ajute și să afle ce s-a întâmplat",
+   [
+    "ca să facă poze pentru ziar",
+    "ca să se plimbe",
+    "nimic"
+   ],
+   "Polițiștii ajută la accident."
+  ],
+  [
+   "Ce simte un copil care ajunge acasă în siguranță?",
+   "liniște",
+   [
+    "frică și îngrijorare pentru tot drumul",
+    "supărare",
+    "nimic"
+   ],
+   "Faptele bune aduc liniște."
+  ],
+  [
+   "Ce poate învăța un copil mic care te vede așteptând verdele?",
+   "să aștepte și el",
+   [
+    "să traverseze pe roșu, ca să fie mai rapid",
+    "să alerge",
+    "nimic"
+   ],
+   "Exemplul bun se transmite."
+  ],
+  [
+   "Ce greșeală e să te bazezi doar pe culoarea semaforului?",
+   "un șofer poate greși",
+   [
+    "semaforul e mereu stricat",
+    "nicio greșeală",
+    "e prea încet"
+   ],
+   "Ne uităm și la verde."
+  ],
+  [
+   "Ce face un pieton cu ochii la drum?",
+   "vede mașinile la timp",
+   [
+    "nu vede nimic din jur",
+    "se pierde",
+    "nimic"
+   ],
+   "Atenția ne protejează."
+  ],
+  [
+   "Ce urmare are o traversare corectă pentru tine?",
+   "ajungi cu bine",
+   [
+    "primești amendă și o notă mică",
+    "te pierzi",
+    "nimic"
+   ],
+   "Faptele bune au urmări bune."
+  ],
+  [
+   "Ce urmare are un accident pentru vehicule?",
+   "se strică",
+   [
+    "devin mai noi și mai strălucitoare",
+    "nimic",
+    "se spală"
+   ],
+   "Vehiculele se pot strica."
+  ],
+  [
+   "Ce face un copil care scrie în tabel „traversez dintre mașini”?",
+   "scrie urmarea: șoferul nu mă vede",
+   [
+    "scrie urmarea: ajung cu bine și repede",
+    "scrie nimic",
+    "desenează"
+   ],
+   "Fapta greșită are o urmare rea."
+  ],
+  [
+   "Ce face o regulă de circulație?",
+   "ne ține în siguranță",
+   [
+    "ne încurcă fără niciun motiv",
+    "ne face să întârziem",
+    "nimic"
+   ],
+   "Regulile previn accidentele."
+  ],
+  [
+   "De ce nu e bine să traversezi „doar puțin” pe roșu?",
+   "un șofer poate să nu oprească",
+   [
+    "pentru că roșul e doar pentru mașini",
+    "e bine",
+    "nimic"
+   ],
+   "Și puțin pe roșu e periculos."
+  ],
+  [
+   "Ce face un șofer care respectă regulile?",
+   "oprește la trecere",
+   [
+    "merge mai repede lângă școli",
+    "vorbește la telefon",
+    "nimic"
+   ],
+   "Șoferii au și ei reguli."
+  ],
+  [
+   "Ce face un copil care vrea să pornească un lanț bun?",
+   "traversează corect",
+   [
+    "le spune celor mici să alerge după minge",
+    "traversează pe roșu",
+    "nimic"
+   ],
+   "Fiecare traversare corectă e o faptă bună."
+  ],
+  [
+   "Ce face un pieton când un șofer îi face semn să treacă, dar vine altă mașină pe banda a doua?",
+   "așteaptă",
+   [
+    "trece repede, pentru că i s-a făcut semn",
+    "aleargă",
+    "nimic"
+   ],
+   "Ne asigurăm pe toate benzile."
+  ],
+  [
+   "Ce face Mihai după întâmplare, dacă a învățat lecția?",
+   "nu mai fuge după minge",
+   [
+    "fuge și mai repede data viitoare",
+    "se joacă pe carosabil",
+    "nimic"
+   ],
+   "Învățăm din greșeli."
+  ],
+  [
+   "Ce simte un șofer când pietonii respectă regulile?",
+   "siguranță",
+   [
+    "frică permanentă la fiecare trecere",
+    "supărare",
+    "nimic"
+   ],
+   "Comportamentul previzibil ajută."
+  ],
+  [
+   "Ce urmare are pentru tine să ieși cu căștile pe urechi la trecere?",
+   "nu auzi pericolul",
+   [
+    "auzi mai bine mașinile",
+    "ajungi mai repede",
+    "nimic"
+   ],
+   "Căștile ne împiedică să auzim."
+  ]
+ ],
+ "greu": [
+  [
+   "Care e lanțul de urmări al unei frânări bruște?",
+   "pieton pe carosabil → frână → mașinile din spate se lovesc",
+   [
+    "mașinile se lovesc → pietonul traversează → frână",
+    "frână → pieton → nimic",
+    "nimic"
+   ],
+   "Un lanț, una după alta."
+  ],
+  [
+   "Ce greșeli face Radu: „cu căștile pe urechi și ochii în telefon, traversează printre mașini”?",
+   "trei: căști, telefon, printre mașini",
+   [
+    "una: căștile, restul e bine",
+    "una singură: căștile, restul e corect și sigur pe stradă",
+    "două: telefonul și căștile"
+   ],
+   "Toate sunt greșeli din lecție."
+  ],
+  [
+   "Ce schimbare l-ar face pe Radu un pieton prevăzător?",
+   "căștile jos, telefonul în ghiozdan, trecerea",
+   [
+    "să meargă mai repede ca să treacă primul",
+    "să dea muzica mai tare",
+    "nimic"
+   ],
+   "Ochii și urechile la drum."
+  ],
+  [
+   "Ana are verde, dar o mașină vine repede și nu încetinește. Ce face?",
+   "așteaptă",
+   [
+    "pornește, că are verde",
+    "aleargă să ajungă prima",
+    "se oprește pe zebră"
+   ],
+   "Prevăzătorul se asigură."
+  ],
+  [
+   "Care urmare NU e o urmare a unui accident?",
+   "părinții sunt liniștiți",
+   [
+    "strada se blochează",
+    "oamenii întârzie",
+    "polițiștii trebuie să vină"
+   ],
+   "Liniștea părinților vine din fapte bune."
+  ],
+  [
+   "Care urmare NU e o urmare a respectării regulilor?",
+   "amenda",
+   [
+    "ajung acasă în siguranță",
+    "părinții sunt liniștiți",
+    "sunt un exemplu bun"
+   ],
+   "Amenda vine din nerespectarea regulilor."
+  ],
+  [
+   "Ce greșeală a făcut atât pietonul, cât și șoferul, în cazul: „pietonul a ieșit dintre mașini, șoferul mergea prea repede”?",
+   "ambii au încălcat reguli",
+   [
+    "doar pietonul a greșit",
+    "doar șoferul a greșit",
+    "niciunul"
+   ],
+   "Accidentele au adesea mai multe cauze."
+  ],
+  [
+   "Cine se sperie în povestea lui Mihai?",
+   "toți: Mihai, șoferul și cei din jur",
+   [
+    "doar vecinii",
+    "doar mingea, care a fost lovită de mașină",
+    "doar Mihai"
+   ],
+   "Toți s-au speriat foarte tare."
+  ],
+  [
+   "Ce urmare pe termen lung are întâmplarea pentru șofer?",
+   "va ține minte multă vreme",
+   [
+    "uită imediat ce s-a întâmplat",
+    "nimic",
+    "se bucură"
+   ],
+   "Și șoferul a fost afectat."
+  ],
+  [
+   "Ce faptă bună ar putea opri lanțul din povestea lui Mihai?",
+   "să cheme un adult pentru minge",
+   [
+    "să alerge și mai repede după ea",
+    "să arunce mingea mai sus",
+    "nimic"
+   ],
+   "Faptele bune au urmări bune."
+  ],
+  [
+   "De ce Semi spune că suntem „detectivi”?",
+   "căutăm cauzele accidentelor",
+   [
+    "pentru că purtăm pălării și lupe",
+    "pentru că prindem hoți",
+    "nimic"
+   ],
+   "Detectivii caută cauze."
+  ],
+  [
+   "Ce cauză are un accident în care un copil iese dintre mașinile parcate?",
+   "șoferul nu l-a văzut la timp",
+   [
+    "mașinile parcate au pornit singure",
+    "vremea",
+    "nimic"
+   ],
+   "Mașinile parcate ascund copilul."
+  ],
+  [
+   "Ce cauză are un accident în care șoferul vorbea la telefon?",
+   "neatenția șoferului",
+   [
+    "culoarea mașinii lui",
+    "vremea bună",
+    "nimic"
+   ],
+   "Telefonul distrage."
+  ],
+  [
+   "Ce face un pieton când vede că un șofer pare obosit sau neatent?",
+   "e și mai atent și așteaptă",
+   [
+    "traversează repede prin fața lui",
+    "îi face cu mâna și trece",
+    "nimic"
+   ],
+   "Prevăzătorul se asigură."
+  ],
+  [
+   "Care tabel e completat corect?",
+   "„trec pe roșu” – „pot fi lovit”",
+   [
+    "„trec pe zebră” – „pot fi lovit”",
+    "„trec pe roșu” – „ajung în siguranță”",
+    "nimic"
+   ],
+   "Fiecare faptă cu urmarea ei."
+  ],
+  [
+   "Care tabel e completat corect pentru o faptă bună?",
+   "„aștept verdele” – „ajung cu bine”",
+   [
+    "„aștept verdele” – „primesc amendă”",
+    "„fug după minge” – „ajung cu bine”",
+    "nimic"
+   ],
+   "Faptele bune au urmări bune."
+  ],
+  [
+   "Care e diferența dintre un pieton prevăzător și unul neprevăzător, la verde?",
+   "primul se uită, al doilea pornește orbește",
+   [
+    "al doilea se uită, primul pornește",
+    "nu e nicio diferență",
+    "nimic"
+   ],
+   "Prevăzătorul se asigură."
+  ],
+  [
+   "De ce un exemplu bun e ca un „lanț frumos”?",
+   "ceilalți învață și fac la fel",
+   [
+    "pentru că se poartă la gât",
+    "nu e",
+    "nimic"
+   ],
+   "Faptele bune se răspândesc."
+  ],
+  [
+   "Ce urmare pentru oraș are un accident la ora de vârf?",
+   "întârzieri multe",
+   [
+    "străzi mai libere",
+    "nimic",
+    "sărbătoare"
+   ],
+   "Strada se blochează."
+  ],
+  [
+   "Ce face un frate mare care își vede fratele mic alergând spre stradă după minge?",
+   "îl oprește și cheamă un adult",
+   [
+    "aleargă și el după minge, să o prindă primul",
+    "râde",
+    "nimic"
+   ],
+   "Prevenim accidentul."
+  ],
+  [
+   "De ce nerespectarea regulilor e un pericol și pentru alții?",
+   "urmările ajung la mulți oameni",
+   [
+    "pentru că doar cel care greșește suferă",
+    "nu e",
+    "nimic"
+   ],
+   "Un lanț de urmări."
+  ],
+  [
+   "Ce face un copil care vede un adult traversând pe roșu?",
+   "nu se ia după el",
+   [
+    "traversează și el, adulții știu mai bine",
+    "aplaudă",
+    "nimic"
+   ],
+   "Respectăm regulile."
+  ],
+  [
+   "Ce greșeală e: „Ioana a traversat la verde fără să se uite, iar o mașină n-a oprit”?",
+   "nu s-a uitat în ambele părți",
+   [
+    "a traversat la verde, ceea ce e greșit",
+    "niciuna",
+    "a mers prea încet"
+   ],
+   "Ne uităm și la verde."
+  ],
+  [
+   "Ce faptă din acestea poate fi începutul unui accident?",
+   "a alerga după minge pe carosabil",
+   [
+    "a aștepta verdele pe trotuar",
+    "a merge cu un adult",
+    "a purta vestă"
+   ],
+   "Fapta greșită pornește lanțul."
+  ],
+  [
+   "Ce faptă din acestea e începutul unui lanț bun?",
+   "a traversa corect în fața celor mici",
+   [
+    "a ieși dintre mașinile parcate",
+    "a merge cu căștile",
+    "a fugi după minge"
+   ],
+   "Cei mici învață."
+  ],
+  [
+   "Ce înseamnă că accidentul e un „eveniment posibil”?",
+   "se poate întâmpla, dar îl putem preveni",
+   [
+    "nu are cauze",
+    "nu se poate întâmpla",
+    "se întâmplă sigur în fiecare zi oricui, oricât de atent ar fi"
+   ],
+   "Prevenirea e posibilă."
+  ],
+  [
+   "Ce faptă ar fi oprit lanțul încă de la început, în povestea lui Mihai?",
+   "să se joace departe de stradă",
+   [
+    "să lovească mingea mai încet, dar tot lângă stradă",
+    "să alerge mai repede",
+    "nimic"
+   ],
+   "Prevenirea pornește înainte."
+  ],
+  [
+   "Ce cauze sunt în cazul: „Pietonul traversa pe roșu, iar șoferul vorbea la telefon”?",
+   "două: roșul și telefonul",
+   [
+    "una: doar roșul",
+    "niciuna",
+    "una: doar telefonul"
+   ],
+   "Accidentele au adesea mai multe cauze."
+  ],
+  [
+   "Ce urmare are pentru grupul de mașini o frână bruscă pe un drum aglomerat?",
+   "se pot lovi între ele",
+   [
+    "merg mai repede și mai sigur",
+    "nimic",
+    "parchează"
+   ],
+   "Lanț de urmări."
+  ],
+  [
+   "Ce greșeală e: „Andrei se joacă cu mingea pe trotuar, lângă bordură”?",
+   "mingea poate sări pe stradă",
+   [
+    "joaca pe trotuar e mereu sigură",
+    "nicio greșeală",
+    "trotuarul e prea lat"
+   ],
+   "Ne jucăm departe de stradă."
+  ],
+  [
+   "Ce urmare are pentru ceilalți copii un elev care trece mereu corect?",
+   "ei învață să facă la fel",
+   [
+    "ei se plictisesc și nu mai merg la școală",
+    "nimic",
+    "se supără"
+   ],
+   "Lanț frumos."
+  ],
+  [
+   "Ce urmare are pentru un copil mic un frate mare care traversează pe roșu?",
+   "poate să-l imite",
+   [
+    "va traversa mereu corect",
+    "nimic",
+    "se sperie"
+   ],
+   "Exemplul rău se transmite și el."
+  ],
+  [
+   "Ce face un copil când e grăbit și semaforul e roșu?",
+   "așteaptă",
+   [
+    "traversează, că nu vine nimic aproape",
+    "aleargă",
+    "nimic"
+   ],
+   "Graba nu e o scuză."
+  ],
+  [
+   "De ce Semi spune că, de cele mai multe ori, accidentul poate fi evitat?",
+   "multe accidente vin din greșeli care se pot evita",
+   [
+    "pentru că accidentele nu există cu adevărat",
+    "pentru că mașinile sunt sigure",
+    "nimic"
+   ],
+   "Respectarea regulilor previne."
+  ],
+  [
+   "Ce urmare are să te uiți la șofer înainte să pășești pe zebră?",
+   "știi dacă te-a văzut",
+   [
+    "șoferul se supără că îl privești",
+    "nimic",
+    "întârzii"
+   ],
+   "Ne asigurăm că ne-a văzut."
+  ],
+  [
+   "Ce greșeală face un copil care spune „Mie nu mi se întâmplă nimic”?",
+   "crede că regulile nu-l privesc",
+   [
+    "respectă regulile prea des",
+    "nicio greșeală",
+    "e prea atent"
+   ],
+   "Oricui i se poate întâmpla."
+  ],
+  [
+   "Care e o cauză de accident dintre acestea?",
+   "un pieton care iese brusc",
+   [
+    "un pieton care așteaptă verdele",
+    "un șofer care oprește",
+    "un biciclist cu cască"
+   ],
+   "Ieșirea bruscă surprinde șoferul."
+  ],
+  [
+   "Ce face un biciclist prevăzător ca să evite accidentele?",
+   "respectă regulile și e atent",
+   [
+    "merge foarte repede printre pietoni",
+    "nu poartă cască",
+    "nimic"
+   ],
+   "Toți participanții au reguli."
+  ],
+  [
+   "Ce poate face un copil care vede o minge rostogolindu-se spre stradă și un copil mic după ea?",
+   "strigă după un adult și oprește copilul",
+   [
+    "fuge el după minge pe carosabil",
+    "râde",
+    "nimic"
+   ],
+   "Prevenim accidentul."
+  ],
+  [
+   "Ce urmare are o regulă respectată de toți?",
+   "trafic mai sigur",
+   [
+    "trafic mai periculos",
+    "nimic",
+    "mai multe accidente"
+   ],
+   "Toți câștigă."
+  ],
+  [
+   "Ce greșeală face un pieton care se bazează pe faptul că „șoferul mă vede sigur”?",
+   "șoferul poate să nu-l vadă",
+   [
+    "se uită prea atent",
+    "nicio greșeală",
+    "e prea prudent"
+   ],
+   "Ne asigurăm noi."
+  ],
+  [
+   "Ce urmare are pentru un șofer o amendă?",
+   "o pedeapsă cu bani",
+   [
+    "o diplomă",
+    "un premiu pentru curaj, primit de la polițist",
+    "o vacanță"
+   ],
+   "Nerespectarea regulilor costă."
+  ],
+  [
+   "Ce înseamnă că fiecare traversare corectă e „o faptă bună”?",
+   "ajută la siguranța tuturor",
+   [
+    "e doar o glumă",
+    "e doar o regulă",
+    "nu ajută pe nimeni, e doar o regulă scrisă în carte"
+   ],
+   "Faptele bune au urmări bune."
+  ],
+  [
+   "Ce faptă greșită poate porni un lanț de urmări în parcare?",
+   "ieșirea dintre mașini",
+   [
+    "așteptarea pe trotuar a unui adult",
+    "mersul cu un adult",
+    "nimic"
+   ],
+   "Șoferul nu te vede."
+  ],
+  [
+   "Ce face o clasă care a înțeles lecția?",
+   "dă exemplu bun celorlalți",
+   [
+    "uită de reguli după ce iese din școală",
+    "se joacă pe stradă",
+    "nimic"
+   ],
+   "Exemplul bun."
+  ],
+  [
+   "Ce urmare are să alergi pe trotuar lângă bordură, cu prietenii?",
+   "poți cădea pe carosabil",
+   [
+    "ajungi mai sigur acasă",
+    "nimic",
+    "e mai distractiv și sigur"
+   ],
+   "Jocul lângă stradă e periculos."
+  ],
+  [
+   "Ce face un șofer prevăzător când vede o minge pe stradă?",
+   "încetinește, poate vine un copil",
+   [
+    "accelerează să treacă de minge",
+    "claxonează și trece",
+    "accelerează ca să treacă de minge înainte să vină cineva"
+   ],
+   "Prevăzătorul se gândește dinainte."
+  ],
+  [
+   "Ce e mai important: mingea sau siguranța ta?",
+   "siguranța",
+   [
+    "mingea, pentru că e nouă",
+    "amândouă la fel",
+    "nimic"
+   ],
+   "Mingea se poate înlocui."
+  ],
+  [
+   "Ce greșeală e: „Elena a ieșit dintre două mașini parcate fiindcă trecerea era departe”?",
+   "a traversat unde șoferul nu o vede",
+   [
+    "a mers prea mult până la trecere",
+    "nicio greșeală",
+    "a fost prea atentă"
+   ],
+   "Mergem la trecere."
+  ],
+  [
+   "Care afirmație despre accidente e adevărată?",
+   "multe pot fi evitate respectând regulile",
+   [
+    "nu pot fi evitate niciodată",
+    "se întâmplă doar șoferilor",
+    "nu au urmări"
+   ],
+   "Respectarea regulilor previne."
+  ],
+  [
+   "Ce face un copil care vrea ca tabelul lui să aibă mai multe fapte bune?",
+   "respectă regulile în fiecare zi",
+   [
+    "scrie doar fapte bune, chiar dacă nu le face",
+    "nimic",
+    "copiază"
+   ],
+   "Faptele bune se fac, nu doar se scriu."
+  ]
+ ]
+}

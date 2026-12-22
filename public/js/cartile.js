@@ -289,7 +289,7 @@ function joacaRazboi(c, st, p) {
       h('div', { class: 'ck-variante' },
         h('button', { class: 'f-btn', onclick: () => alege('eu') }, '🧒 Eu'),
         h('button', { class: 'f-btn', onclick: () => alege('egal') }, '🤝 Egal'),
-        h('button', { class: 'f-btn', onclick: () => alege('kooli') }, '🤖 Kooli')));
+        h('button', { class: 'f-btn', onclick: () => alege('kooli') }, imgEmotie(PERS.Kooli, 'fericit', 26), ' Kooli')));
   };
   U.pagina(bara(`⚔️ ${C.MODURI_RAZBOI[mod].nume}`, iesire(c, st, p, () => raspunsuri), ceas.pill), kooli, h('div', { class: 'ck-masa' }, zonaK, h('div', { class: 'ck-mijloc' }, scor), zonaEu), intrebare);
   pas();

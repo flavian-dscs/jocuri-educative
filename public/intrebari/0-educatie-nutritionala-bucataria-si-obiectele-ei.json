@@ -1,0 +1,1533 @@
+{
+ "id": "0-educatie-nutritionala-bucataria-si-obiectele-ei",
+ "titlu": "În bucătărie: obiecte, vase, veselă și tacâmuri",
+ "clasa": 0,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Unde spălăm vasele și fructele?",
+   "la chiuvetă",
+   [
+    "la aragaz",
+    "în frigider"
+   ],
+   "Chiuveta are apă.",
+   "🚰"
+  ],
+  [
+   "Unde ținem mâncarea la rece?",
+   "în frigider",
+   [
+    "în cuptor",
+    "pe aragaz"
+   ],
+   "Frigiderul e rece.",
+   "🧊"
+  ],
+  [
+   "Pe ce se gătește la foc?",
+   "pe aragaz",
+   [
+    "în frigider",
+    "în chiuvetă"
+   ],
+   "Aragazul are foc.",
+   "🔥"
+  ],
+  [
+   "Ce obiect se încinge tare?",
+   "aragazul",
+   [
+    "frigiderul",
+    "scaunul"
+   ],
+   "Aragazul și cuptorul sunt fierbinți.",
+   "🔥"
+  ],
+  [
+   "Ce spală farfuriile în locul nostru?",
+   "mașina de spălat vase",
+   [
+    "frigiderul",
+    "cuptorul"
+   ],
+   "Ea spală vasele."
+  ],
+  [
+   "Cine folosește aragazul?",
+   "doar un adult",
+   [
+    "copilul, singur",
+    "pisica"
+   ],
+   "Aragazul e periculos pentru copii."
+  ],
+  [
+   "Pot găti singur, fără un adult?",
+   "nu",
+   [
+    "da"
+   ],
+   "Gătim doar împreună cu un adult."
+  ],
+  [
+   "În ce fierbem supa?",
+   "în oală",
+   [
+    "pe tocător",
+    "în pahar"
+   ],
+   "Supa se fierbe în oală.",
+   "🍲"
+  ],
+  [
+   "Ochiurile le facem în...",
+   "tigaie",
+   [
+    "strecurătoare",
+    "pahar"
+   ],
+   "Ochiurile se prăjesc în tigaie.",
+   "🍳"
+  ],
+  [
+   "Pastele le scurgem în...",
+   "strecurătoare",
+   [
+    "tigaie",
+    "farfurie"
+   ],
+   "Apa trece prin găurile ei.",
+   "🍝"
+  ],
+  [
+   "Pe ce tăiem legumele?",
+   "pe tocător",
+   [
+    "pe scaun",
+    "în pahar"
+   ],
+   "Tocătorul e o placă de tăiat.",
+   "🪵"
+  ],
+  [
+   "Cu ce punem supa în farfurie?",
+   "cu polonicul",
+   [
+    "cu furculița",
+    "cu cuțitul"
+   ],
+   "Polonicul e o lingură mare."
+  ],
+  [
+   "În ce face bunica mămăligă?",
+   "în ceaun",
+   [
+    "în pahar",
+    "în strecurătoare"
+   ],
+   "Mămăliga se face în ceaun."
+  ],
+  [
+   "Cu ce mâncăm supa?",
+   "cu lingura",
+   [
+    "cu furculița",
+    "cu cuțitul"
+   ],
+   "Supa se mănâncă cu lingura.",
+   "🥄"
+  ],
+  [
+   "Lingura este...",
+   "un tacâm",
+   [
+    "un vas",
+    "un aragaz"
+   ],
+   "Lingura e tacâm.",
+   "🥄"
+  ],
+  [
+   "Furculița este...",
+   "un tacâm",
+   [
+    "o oală",
+    "un scaun"
+   ],
+   "Furculița e tacâm.",
+   "🍴"
+  ],
+  [
+   "Farfuriile și castroanele sunt...",
+   "vesela",
+   [
+    "tacâmurile",
+    "scaunele"
+   ],
+   "Ele formează vesela.",
+   "🍽️"
+  ],
+  [
+   "Lingura, furculița și cuțitul sunt...",
+   "tacâmurile",
+   [
+    "vesela",
+    "vasele de gătit"
+   ],
+   "Ele sunt tacâmurile.",
+   "🍴"
+  ],
+  [
+   "Cum este cuțitul?",
+   "ascuțit",
+   [
+    "moale",
+    "pufos"
+   ],
+   "Cuțitul taie: e ascuțit.",
+   "🔪"
+  ],
+  [
+   "Cuțitul îl folosim...",
+   "doar cu un adult",
+   [
+    "singuri, oricând",
+    "ca jucărie"
+   ],
+   "E ascuțit și poate tăia.",
+   "🔪"
+  ],
+  [
+   "Ce e frigiderul: rece sau cald?",
+   "rece",
+   [
+    "cald",
+    "fierbinte"
+   ],
+   "În frigider e rece.",
+   "🧊"
+  ],
+  [
+   "Ce e cuptorul când gătim: rece sau fierbinte?",
+   "fierbinte",
+   [
+    "rece",
+    "înghețat"
+   ],
+   "Cuptorul se încinge.",
+   "♨️"
+  ],
+  [
+   "Ce amestecăm cu telul?",
+   "ouăle",
+   [
+    "supa în farfurie",
+    "pâinea"
+   ],
+   "Telul amestecă repede."
+  ],
+  [
+   "Ce mai amestecă, pe lângă tel?",
+   "mixerul",
+   [
+    "frigiderul",
+    "tocătorul"
+   ],
+   "Mixerul amestecă singur."
+  ],
+  [
+   "Ce obiect are găuri ca să scurgă apa?",
+   "strecurătoarea",
+   [
+    "oala",
+    "tigaia"
+   ],
+   "Apa iese prin găuri."
+  ],
+  [
+   "Pe ce stăm la masă?",
+   "pe scaune",
+   [
+    "pe aragaz",
+    "pe tocător"
+   ],
+   "Masa și scaunele sunt mobilier.",
+   "🪑"
+  ],
+  [
+   "Cum stăm la masă?",
+   "drepți și liniștiți",
+   [
+    "în picioare pe scaun",
+    "alergând"
+   ],
+   "La masă stăm frumos."
+  ],
+  [
+   "Ce punem lângă farfurie?",
+   "lingura și furculița",
+   [
+    "oala și ceaunul",
+    "tigaia"
+   ],
+   "Tacâmurile stau lângă farfurie."
+  ],
+  [
+   "Ce obiect e un vas pentru supă la masă?",
+   "castronul",
+   [
+    "furculița",
+    "cuțitul"
+   ],
+   "Supa se servește în castron.",
+   "🥣"
+  ],
+  [
+   "Pe ce aducem multă mâncare la masă?",
+   "pe platou",
+   [
+    "în pahar",
+    "pe linguriță"
+   ],
+   "Platoul e o farfurie mare."
+  ],
+  [
+   "Ce obiect e o lingură mare pentru supă?",
+   "polonicul",
+   [
+    "telul",
+    "mixerul"
+   ],
+   "Polonicul ia supa din oală."
+  ],
+  [
+   "Unde ținem laptele și brânza?",
+   "în frigider",
+   [
+    "în cuptor",
+    "în chiuvetă"
+   ],
+   "Frigiderul le ține la rece.",
+   "🥛"
+  ],
+  [
+   "Unde coacem prăjitura?",
+   "în cuptor",
+   [
+    "în frigider",
+    "în chiuvetă"
+   ],
+   "Cuptorul coace.",
+   "♨️"
+  ],
+  [
+   "Ce obiect e pentru tăiat?",
+   "cuțitul",
+   [
+    "lingura",
+    "polonicul"
+   ],
+   "Cuțitul taie.",
+   "🔪"
+  ],
+  [
+   "Ce obiect e pentru înțepat bucățile?",
+   "furculița",
+   [
+    "lingura",
+    "polonicul"
+   ],
+   "Furculița are dinți.",
+   "🍴"
+  ],
+  [
+   "Ce e oala?",
+   "un vas de gătit",
+   [
+    "un tacâm",
+    "un scaun"
+   ],
+   "În oală gătim.",
+   "🍲"
+  ],
+  [
+   "Ce e tigaia?",
+   "un vas de gătit",
+   [
+    "o farfurie",
+    "un tacâm"
+   ],
+   "În tigaie prăjim.",
+   "🍳"
+  ],
+  [
+   "Ce e farfuria?",
+   "veselă",
+   [
+    "un tacâm",
+    "un aragaz"
+   ],
+   "Farfuria e veselă.",
+   "🍽️"
+  ],
+  [
+   "Ce e cuțitul?",
+   "un tacâm",
+   [
+    "o farfurie",
+    "un vas"
+   ],
+   "Cuțitul e tacâm.",
+   "🔪"
+  ],
+  [
+   "Cine ne ajută în bucătărie?",
+   "un adult",
+   [
+    "un pui",
+    "nimeni"
+   ],
+   "Gătim cu un adult."
+  ],
+  [
+   "Atingem aragazul aprins?",
+   "nu",
+   [
+    "da"
+   ],
+   "E fierbinte, ne arde.",
+   "🔥"
+  ],
+  [
+   "Cuptorul cald îl atingem?",
+   "nu",
+   [
+    "da"
+   ],
+   "Cuptorul încins arde."
+  ],
+  [
+   "Ce facem acasă ca să ajutăm la masă?",
+   "punem tacâmurile",
+   [
+    "ne jucăm pe aragaz",
+    "aprindem cuptorul"
+   ],
+   "Punem linguri și furculițe."
+  ],
+  [
+   "Lângă fiecare farfurie pune o lingură și o...",
+   "furculiță",
+   [
+    "tigaie",
+    "oală"
+   ],
+   "Tacâmurile stau lângă farfurie."
+  ],
+  [
+   "Ce obiect din bucătărie are apă la robinet?",
+   "chiuveta",
+   [
+    "frigiderul",
+    "aragazul"
+   ],
+   "Chiuveta are robinet.",
+   "🚰"
+  ],
+  [
+   "În ce mâncăm ciorba?",
+   "în castron",
+   [
+    "pe platou",
+    "în strecurătoare"
+   ],
+   "Ciorba se pune în castron.",
+   "🥣"
+  ],
+  [
+   "Ce găsim în bucătărie?",
+   "frigiderul",
+   [
+    "patul",
+    "cada"
+   ],
+   "Frigiderul e în bucătărie."
+  ],
+  [
+   "Ce găsim în bucătărie, la foc?",
+   "aragazul",
+   [
+    "dulapul de haine",
+    "biroul"
+   ],
+   "Aragazul e în bucătărie."
+  ],
+  [
+   "Cine e profesorul lecției?",
+   "Labo",
+   [
+    "Ana",
+    "bunicul"
+   ],
+   "Labo ne arată bucătăria."
+  ],
+  [
+   "Pe ce așezăm farfuriile la masă?",
+   "pe masă",
+   [
+    "pe scaun",
+    "pe jos"
+   ],
+   "Farfuriile stau pe masă."
+  ],
+  [
+   "Cu ce bem apa?",
+   "cu paharul",
+   [
+    "cu tigaia",
+    "cu polonicul"
+   ],
+   "Apa se bea din pahar.",
+   "🥛"
+  ],
+  [
+   "Ce tacâm are o adâncitură pentru supă?",
+   "lingura",
+   [
+    "furculița",
+    "cuțitul"
+   ],
+   "Lingura ține supa.",
+   "🥄"
+  ],
+  [
+   "Mixerul îl folosim singuri?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mixerul îl folosim cu un adult."
+  ],
+  [
+   "Ce obiect e din lemn și pe el tăiem?",
+   "tocătorul",
+   [
+    "paharul",
+    "castronul"
+   ],
+   "Tocătorul e o placă.",
+   "🪵"
+  ],
+  [
+   "Ce facem în tigaie?",
+   "ochiuri",
+   [
+    "supă de pui",
+    "mămăligă"
+   ],
+   "În tigaie prăjim ochiuri.",
+   "🍳"
+  ]
+ ],
+ "normal": [
+  [
+   "Care sunt tacâmurile?",
+   "lingura, furculița, cuțitul",
+   [
+    "oala, tigaia, ceaunul",
+    "farfuria, castronul, platoul"
+   ],
+   "Cu ele mâncăm."
+  ],
+  [
+   "Ce cuvânt cuprinde farfurii, castroane, platouri?",
+   "vesela",
+   [
+    "tacâmurile",
+    "mobilierul"
+   ],
+   "Vesela este ce punem pe masă."
+  ],
+  [
+   "Ce cuvânt cuprinde masa și scaunele?",
+   "mobilierul",
+   [
+    "vesela",
+    "tacâmurile"
+   ],
+   "Masa și scaunele sunt mobilier."
+  ],
+  [
+   "Care obiect e un vas de gătit, nu veselă?",
+   "oala",
+   [
+    "farfuria",
+    "castronul"
+   ],
+   "Oala stă pe aragaz."
+  ],
+  [
+   "Care obiect e veselă, nu tacâm?",
+   "castronul",
+   [
+    "lingura",
+    "cuțitul"
+   ],
+   "Castronul e veselă."
+  ],
+  [
+   "Care obiect e tacâm, nu veselă?",
+   "furculița",
+   [
+    "platoul",
+    "farfuria"
+   ],
+   "Furculița e tacâm."
+  ],
+  [
+   "Care nu se potrivește: lingură, furculiță, cuțit, oală?",
+   "oala",
+   [
+    "lingura",
+    "cuțitul"
+   ],
+   "Oala e vas de gătit."
+  ],
+  [
+   "Care nu se potrivește: farfurie, castron, platou, furculiță?",
+   "furculița",
+   [
+    "castronul",
+    "platoul"
+   ],
+   "Furculița e tacâm."
+  ],
+  [
+   "Care nu se potrivește: oală, tigaie, ceaun, lingură?",
+   "lingura",
+   [
+    "tigaia",
+    "ceaunul"
+   ],
+   "Lingura e tacâm."
+  ],
+  [
+   "De ce folosim aragazul doar cu un adult?",
+   "e fierbinte și arde",
+   [
+    "e prea greu",
+    "e prea rece"
+   ],
+   "Focul poate arde.",
+   "🔥"
+  ],
+  [
+   "De ce folosim cuțitul doar cu un adult?",
+   "e ascuțit și taie",
+   [
+    "e prea moale",
+    "e prea mic"
+   ],
+   "Cuțitul poate tăia degetele.",
+   "🔪"
+  ],
+  [
+   "Ce aparat ține mâncarea proaspătă?",
+   "frigiderul",
+   [
+    "cuptorul",
+    "aragazul"
+   ],
+   "La rece, mâncarea nu se strică.",
+   "🧊"
+  ],
+  [
+   "Ce aparat ne scapă de spălatul de mână al vaselor?",
+   "mașina de spălat vase",
+   [
+    "mixerul",
+    "frigiderul"
+   ],
+   "Ea spală farfuriile."
+  ],
+  [
+   "Ce obiect folosim după ce fierbem pastele?",
+   "strecurătoarea",
+   [
+    "tocătorul",
+    "tigaia"
+   ],
+   "Scurgem apa prin ea.",
+   "🍝"
+  ],
+  [
+   "Cu ce luăm supa din oală?",
+   "cu polonicul",
+   [
+    "cu telul",
+    "cu furculița"
+   ],
+   "Polonicul e lingura mare."
+  ],
+  [
+   "Ce facem cu telul?",
+   "batem ouăle",
+   [
+    "tăiem pâinea",
+    "scurgem pastele"
+   ],
+   "Telul amestecă."
+  ],
+  [
+   "Ce facem pe tocător?",
+   "tăiem legume",
+   [
+    "fierbem supa",
+    "scurgem apa"
+   ],
+   "Tocătorul e pentru tăiat.",
+   "🪵"
+  ],
+  [
+   "Ce mâncare se face în ceaun?",
+   "mămăliga",
+   [
+    "ochiurile",
+    "salata"
+   ],
+   "Bunica face mămăligă în ceaun."
+  ],
+  [
+   "Cu ce tacâm mâncăm piureul?",
+   "cu furculița sau lingura",
+   [
+    "cu cuțitul",
+    "cu polonicul"
+   ],
+   "Piureul e moale."
+  ],
+  [
+   "Cu ce tăiem friptura în farfurie?",
+   "cu cuțitul",
+   [
+    "cu lingura",
+    "cu polonicul"
+   ],
+   "Cuțitul taie bucăți."
+  ],
+  [
+   "Cu ce mâncăm salata?",
+   "cu furculița",
+   [
+    "cu polonicul",
+    "cu telul"
+   ],
+   "Furculița înțeapă legumele.",
+   "🥗"
+  ],
+  [
+   "Unde punem prăjitura ca să o servim la toți?",
+   "pe platou",
+   [
+    "în strecurătoare",
+    "în oală"
+   ],
+   "Platoul e mare."
+  ],
+  [
+   "Ce obiect lipsește: lingură, furculiță, ...?",
+   "cuțit",
+   [
+    "oală",
+    "tigaie"
+   ],
+   "Tacâmurile sunt trei."
+  ],
+  [
+   "Ce obiect lipsește: farfurii, castroane, ...?",
+   "platouri",
+   [
+    "linguri",
+    "cuțite"
+   ],
+   "Vesela: farfurii, castroane, platouri."
+  ],
+  [
+   "Ce obiect lipsește: oală, tigaie, ...?",
+   "ceaun",
+   [
+    "farfurie",
+    "furculiță"
+   ],
+   "Toate sunt vase de gătit."
+  ],
+  [
+   "Ce greșește Ana: aprinde singură aragazul?",
+   "nu cheamă un adult",
+   [
+    "aragazul e prea rece",
+    "nu are farfurie"
+   ],
+   "Aragazul doar cu un adult."
+  ],
+  [
+   "Ce greșește Radu: se joacă cu cuțitul?",
+   "cuțitul e ascuțit",
+   [
+    "cuțitul e prea mic",
+    "cuțitul e de lemn"
+   ],
+   "Cu cuțitul nu ne jucăm.",
+   "🔪"
+  ],
+  [
+   "Ce greșește Ioana: lasă ușa frigiderului deschisă?",
+   "se încălzește",
+   [
+    "se face prea rece",
+    "se strică lumina"
+   ],
+   "Frigiderul trebuie închis."
+  ],
+  [
+   "Ce facem cu mâinile lângă cuptorul încins?",
+   "le ținem departe",
+   [
+    "îl atingem",
+    "îl mângâiem"
+   ],
+   "Cuptorul arde."
+  ],
+  [
+   "Ce obiect e fierbinte când e pornit?",
+   "cuptorul",
+   [
+    "frigiderul",
+    "tocătorul"
+   ],
+   "Cuptorul se încinge.",
+   "♨️"
+  ],
+  [
+   "Ce obiect din bucătărie nu se încinge?",
+   "tocătorul",
+   [
+    "aragazul",
+    "cuptorul"
+   ],
+   "Tocătorul e o placă de tăiat."
+  ],
+  [
+   "Ce poți face singur, în siguranță?",
+   "să pui tacâmurile",
+   [
+    "să aprinzi aragazul",
+    "să tai cu cuțitul"
+   ],
+   "Pusul tacâmurilor e sigur."
+  ],
+  [
+   "Ce faci cu farfuriile murdare?",
+   "le duc la chiuvetă",
+   [
+    "le las pe jos",
+    "le pun în frigider"
+   ],
+   "La chiuvetă se spală."
+  ],
+  [
+   "Unde punem farfuriile după masă, ca să se spele singure?",
+   "în mașina de vase",
+   [
+    "în frigider",
+    "în cuptor"
+   ],
+   "Mașina de spălat vase le spală."
+  ],
+  [
+   "Ce obiect aduce supa din oală în farfurie?",
+   "polonicul",
+   [
+    "tocătorul",
+    "mixerul"
+   ],
+   "Polonicul toarnă supa."
+  ],
+  [
+   "Cum se numește lingura mare de supă?",
+   "polonic",
+   [
+    "tel",
+    "castron"
+   ],
+   "Polonicul e lingura mare."
+  ],
+  [
+   "Ce obiect pune o mamă pe aragaz ca să facă omletă?",
+   "tigaia",
+   [
+    "strecurătoarea",
+    "platoul"
+   ],
+   "Omleta se face în tigaie.",
+   "🍳"
+  ],
+  [
+   "Ce obiect folosim ca să tăiem pâinea, cu un adult?",
+   "cuțitul",
+   [
+    "lingura",
+    "polonicul"
+   ],
+   "Pâinea se taie cu cuțitul.",
+   "🍞"
+  ],
+  [
+   "Ce mobilier folosim la servirea mesei?",
+   "masa și scaunele",
+   [
+    "frigiderul și aragazul",
+    "oala și tigaia"
+   ],
+   "Masa și scaunele sunt mobilier."
+  ],
+  [
+   "Ce face mixerul?",
+   "amestecă",
+   [
+    "taie pâinea",
+    "răcește laptele"
+   ],
+   "Mixerul amestecă repede."
+  ],
+  [
+   "Unde spălăm salata din grădină?",
+   "la chiuvetă",
+   [
+    "în cuptor",
+    "pe aragaz"
+   ],
+   "Spălăm sub robinet.",
+   "🥬"
+  ],
+  [
+   "Care e un aparat electric de bucătărie?",
+   "mixerul",
+   [
+    "tocătorul",
+    "polonicul"
+   ],
+   "Mixerul merge cu curent."
+  ],
+  [
+   "Care e un vas de servire?",
+   "platoul",
+   [
+    "aragazul",
+    "ceaunul"
+   ],
+   "Pe platou aducem mâncarea la masă."
+  ],
+  [
+   "Ce obiect folosim când bunica face mămăligă?",
+   "ceaunul",
+   [
+    "strecurătoarea",
+    "telul"
+   ],
+   "Mămăliga se face în ceaun."
+  ],
+  [
+   "Cum stăm la masă, potrivit lecției?",
+   "drepți și liniștiți",
+   [
+    "cu picioarele pe masă",
+    "întorși spre ușă"
+   ],
+   "Stăm frumos la masă."
+  ],
+  [
+   "Ce stă lângă fiecare farfurie?",
+   "tacâmurile",
+   [
+    "oalele",
+    "ceaunele"
+   ],
+   "Lingura și furculița."
+  ],
+  [
+   "Unde punem oala cu supă ca să fiarbă?",
+   "pe aragaz",
+   [
+    "în frigider",
+    "în chiuvetă"
+   ],
+   "Pe aragaz e foc.",
+   "🔥"
+  ],
+  [
+   "Ce obiect din veselă e adânc, pentru supă?",
+   "castronul",
+   [
+    "platoul",
+    "tocătorul"
+   ],
+   "Castronul e adânc.",
+   "🥣"
+  ],
+  [
+   "Ce obiect e plat și mare, pentru servit?",
+   "platoul",
+   [
+    "castronul",
+    "paharul"
+   ],
+   "Platoul e plat."
+  ],
+  [
+   "Bucătăria are reguli de...",
+   "siguranță",
+   [
+    "joacă",
+    "somn"
+   ],
+   "Reguli ca să nu ne rănim."
+  ],
+  [
+   "Ce poate face un copil la bucătărie, cu un adult?",
+   "să spele fructele",
+   [
+    "să aprindă singur focul",
+    "să ia oala fierbinte"
+   ],
+   "Spălatul fructelor e sigur."
+  ],
+  [
+   "Ce e mai sigur pentru un copil: lingura sau cuțitul?",
+   "lingura",
+   [
+    "cuțitul",
+    "nici una"
+   ],
+   "Lingura nu taie."
+  ],
+  [
+   "Ce vas e potrivit pentru ciorbă de fasole?",
+   "oala",
+   [
+    "tigaia",
+    "strecurătoarea"
+   ],
+   "Ciorba se fierbe în oală."
+  ],
+  [
+   "Ce vas e potrivit pentru clătite?",
+   "tigaia",
+   [
+    "ceaunul",
+    "strecurătoarea"
+   ],
+   "Clătitele se fac în tigaie."
+  ]
+ ],
+ "greu": [
+  [
+   "Mama face paste. Ce obiecte folosește, în ordine?",
+   "oala, apoi strecurătoarea",
+   [
+    "tigaia, apoi tocătorul",
+    "ceaunul, apoi telul"
+   ],
+   "Fierbe în oală, scurge în strecurătoare."
+  ],
+  [
+   "Bunica face supă. Ce folosește ca s-o pună în farfurie?",
+   "polonicul",
+   [
+    "telul",
+    "tocătorul"
+   ],
+   "Polonicul toarnă supa."
+  ],
+  [
+   "Tata face salată. Ce folosește întâi, după spălat?",
+   "tocătorul și cuțitul",
+   [
+    "tigaia și polonicul",
+    "oala și ceaunul"
+   ],
+   "Legumele se taie pe tocător."
+  ],
+  [
+   "Ce obiect nu e un vas de gătit?",
+   "platoul",
+   [
+    "oala",
+    "ceaunul"
+   ],
+   "Platoul e veselă, pentru servit."
+  ],
+  [
+   "Ce obiect nu e veselă?",
+   "tigaia",
+   [
+    "cana",
+    "castronul"
+   ],
+   "Tigaia e vas de gătit."
+  ],
+  [
+   "Ce obiect nu e tacâm?",
+   "polonicul",
+   [
+    "furculița",
+    "lingura"
+   ],
+   "Polonicul e ustensilă de servit."
+  ],
+  [
+   "Ce obiecte sunt ustensile?",
+   "polonicul, telul, mixerul",
+   [
+    "lingura, furculița, cuțitul",
+    "farfuria, castronul, platoul"
+   ],
+   "Ustensilele ne ajută să gătim."
+  ],
+  [
+   "Ce e diferit între oală și castron?",
+   "oala e pentru gătit",
+   [
+    "castronul e pentru foc",
+    "oala e tacâm"
+   ],
+   "Castronul e veselă, oala e vas de gătit."
+  ],
+  [
+   "Ce e la fel la aragaz și cuptor?",
+   "se încing tare",
+   [
+    "țin mâncarea la rece",
+    "spală vasele"
+   ],
+   "Ambele sunt fierbinți."
+  ],
+  [
+   "Ce e la fel la cuțit și aragaz?",
+   "cer un adult",
+   [
+    "sunt reci, ca gheața",
+    "sunt amândouă veselă"
+   ],
+   "Ambele pot răni: le folosim cu un adult."
+  ],
+  [
+   "Ce obiect lipsește: chiuvetă, aragaz, frigider, ...?",
+   "cuptor",
+   [
+    "farfurie",
+    "tel"
+   ],
+   "Toate sunt obiecte mari de bucătărie."
+  ],
+  [
+   "Ce obiect lipsește: polonic, tel, ...?",
+   "mixer",
+   [
+    "farfurie",
+    "cană"
+   ],
+   "Ustensile: polonic, tel, mixer."
+  ],
+  [
+   "Ce s-ar întâmpla dacă pui oala cu supă în frigider?",
+   "supa s-ar răci",
+   [
+    "supa ar fierbe",
+    "supa ar arde"
+   ],
+   "În frigider se răcește."
+  ],
+  [
+   "Ce s-ar întâmpla cu pastele fără strecurătoare?",
+   "ar rămâne în apă",
+   [
+    "s-ar arde pe foc",
+    "s-ar tăia în bucăți"
+   ],
+   "Strecurătoarea scurge apa."
+  ],
+  [
+   "De ce strecurătoarea are găuri?",
+   "să treacă apa",
+   [
+    "să fie ușoară",
+    "să sune frumos"
+   ],
+   "Apa iese, pastele rămân."
+  ],
+  [
+   "De ce tăiem pe tocător, nu direct pe masă?",
+   "să nu stricăm masa",
+   [
+    "ca să cânte",
+    "ca să se răcească"
+   ],
+   "Tocătorul protejează masa."
+  ],
+  [
+   "Ce aparat lucrează cu frig?",
+   "frigiderul",
+   [
+    "cuptorul încins",
+    "aragazul aprins"
+   ],
+   "Frigiderul răcește.",
+   "🧊"
+  ],
+  [
+   "Ce aparate lucrează cu căldură?",
+   "aragazul și cuptorul",
+   [
+    "frigiderul și chiuveta",
+    "tocătorul și telul"
+   ],
+   "Ele încălzesc mâncarea."
+  ],
+  [
+   "Ce e greșit: „Tai legumele pe tigaie”?",
+   "tigaia",
+   [
+    "legumele crude",
+    "tăierea cu cuțitul"
+   ],
+   "Legumele se taie pe tocător."
+  ],
+  [
+   "Ce e greșit: „Fierb supa în strecurătoare”?",
+   "strecurătoarea",
+   [
+    "supa de legume",
+    "fierberea pe aragaz"
+   ],
+   "Supa se fierbe în oală; strecurătoarea are găuri."
+  ],
+  [
+   "Ce e greșit: „Mănânc supa cu furculița”?",
+   "furculița",
+   [
+    "supa",
+    "mâncatul la masă"
+   ],
+   "Supa se mănâncă cu lingura."
+  ],
+  [
+   "Ce e greșit: „Pun supa în farfurie cu telul”?",
+   "telul",
+   [
+    "farfuria adâncă",
+    "supa"
+   ],
+   "Supa se pune cu polonicul; telul e pentru amestecat."
+  ],
+  [
+   "Ioana vrea să bată ouăle pentru omletă. Ce ia?",
+   "telul",
+   [
+    "strecurătoarea",
+    "oala"
+   ],
+   "Telul bate ouăle."
+  ],
+  [
+   "Vlad vrea să ajute la masă. Ce face sigur?",
+   "pune furculițele",
+   [
+    "scoate tava din cuptor",
+    "taie cu cuțitul mare"
+   ],
+   "E sigur și util."
+  ],
+  [
+   "Ce obiect folosim și la servire, și la gătit supă?",
+   "polonicul",
+   [
+    "tocătorul",
+    "mixerul"
+   ],
+   "Polonicul ia supa din oală."
+  ],
+  [
+   "Masa de sărbătoare are mai multe...",
+   "platouri",
+   [
+    "ceaune pe masă",
+    "tigăi pe scaune"
+   ],
+   "Platourile aduc mâncarea."
+  ],
+  [
+   "De ce nu alergăm în bucătărie?",
+   "ne putem răni",
+   [
+    "e prea mică pentru joacă",
+    "e prea rece pentru noi"
+   ],
+   "Sunt lucruri fierbinți și ascuțite."
+  ],
+  [
+   "Ce obiect folosește un copil, nu doar adultul?",
+   "lingura",
+   [
+    "cuțitul",
+    "aragazul"
+   ],
+   "Lingura e sigură."
+  ],
+  [
+   "Care e ordinea la masă: farfurie, apoi...?",
+   "tacâmurile alături",
+   [
+    "oala pe masă",
+    "ceaunul pe scaun"
+   ],
+   "Lângă farfurie punem tacâmurile."
+  ],
+  [
+   "Unde ar fi o greșeală să pui laptele?",
+   "în cuptor",
+   [
+    "în frigider",
+    "pe raftul rece"
+   ],
+   "Cuptorul e fierbinte."
+  ],
+  [
+   "Ce aparat are nevoie de ușa închisă ca să rămână rece?",
+   "frigiderul",
+   [
+    "aragazul cu foc",
+    "chiuveta cu apă"
+   ],
+   "Ușa ține frigul înăuntru."
+  ],
+  [
+   "Ce grupă are doar veselă?",
+   "farfurie, castron, platou",
+   [
+    "farfurie, oală, tel",
+    "lingură, castron, tigaie"
+   ],
+   "Vesela e ce servim pe masă."
+  ],
+  [
+   "Ce grupă are doar tacâmuri?",
+   "lingură, furculiță, cuțit",
+   [
+    "lingură, oală, tel",
+    "cuțit, platou, ceaun"
+   ],
+   "Cu tacâmurile mâncăm."
+  ],
+  [
+   "Ce grupă are doar vase de gătit?",
+   "oală, tigaie, ceaun",
+   [
+    "oală, farfurie, tel",
+    "tigaie, lingură, platou"
+   ],
+   "În ele gătim."
+  ],
+  [
+   "Ce obiect e și ascuțit, și tacâm?",
+   "cuțitul",
+   [
+    "lingura",
+    "polonicul"
+   ],
+   "Cuțitul e tacâm ascuțit.",
+   "🔪"
+  ],
+  [
+   "Ce obiect din listă nu folosește curent sau foc?",
+   "tocătorul",
+   [
+    "mixerul",
+    "cuptorul"
+   ],
+   "Tocătorul e doar o placă."
+  ],
+  [
+   "Ce obiect ajută la scurs, nu la tăiat?",
+   "strecurătoarea",
+   [
+    "cuțitul",
+    "tocătorul"
+   ],
+   "Strecurătoarea scurge apa."
+  ],
+  [
+   "Ce poți folosi pentru a servi prăjitura la musafiri?",
+   "un platou",
+   [
+    "o strecurătoare",
+    "un ceaun"
+   ],
+   "Platoul e frumos pentru servit."
+  ],
+  [
+   "Ce obiect folosim la tocănița de legume?",
+   "oala",
+   [
+    "strecurătoarea",
+    "platoul"
+   ],
+   "Tocănița se gătește în oală."
+  ],
+  [
+   "Care regulă e corectă?",
+   "aragazul, cu un adult",
+   [
+    "cuțitul e o jucărie",
+    "frigiderul stă mereu deschis"
+   ],
+   "Siguranța în bucătărie."
+  ],
+  [
+   "Care regulă e greșită?",
+   "copilul aprinde cuptorul",
+   [
+    "ușa frigiderului se închide",
+    "cuțitul se folosește cu adult"
+   ],
+   "Cuptorul doar cu adult."
+  ],
+  [
+   "De ce mașina de spălat vase ne ajută?",
+   "spală vasele",
+   [
+    "gătește supa de pui",
+    "răcește laptele din cană"
+   ],
+   "Spală farfuriile în locul nostru."
+  ],
+  [
+   "Ce lucru e în bucătărie, nu în dormitor?",
+   "aragazul",
+   [
+    "patul",
+    "dulapul de haine"
+   ],
+   "Aragazul e la bucătărie."
+  ],
+  [
+   "Andrei vrea să ia oala de pe foc. Ce face?",
+   "cheamă un adult",
+   [
+    "o ia cu mâna goală",
+    "o trage repede"
+   ],
+   "Oala e fierbinte."
+  ],
+  [
+   "Maria pune lângă farfurie lingura și furculița. Ce mai poate pune?",
+   "cuțitul",
+   [
+    "oala de supă",
+    "tigaia mare"
+   ],
+   "Tacâmurile sunt trei."
+  ],
+  [
+   "De ce nu punem oala direct pe masă de pe foc?",
+   "e foarte fierbinte",
+   [
+    "e prea ușoară",
+    "e prea mică"
+   ],
+   "Oala fierbinte poate arde masa și mâinile."
+  ],
+  [
+   "Ce obiect se folosește pentru ceai cald la masă?",
+   "cana",
+   [
+    "oala",
+    "strecurătoarea"
+   ],
+   "Ceaiul se bea din cană."
+  ],
+  [
+   "Ce obiect amestecă singur, cu curent?",
+   "mixerul",
+   [
+    "telul",
+    "polonicul"
+   ],
+   "Mixerul are motor."
+  ],
+  [
+   "Ce diferență e între tel și mixer?",
+   "mixerul are curent",
+   [
+    "telul e electric, cu motor",
+    "amândouă sunt tacâmuri"
+   ],
+   "Telul îl învârtim noi."
+  ],
+  [
+   "Ce obiect nu folosim la micul dejun cu iaurt?",
+   "strecurătoarea",
+   [
+    "lingurița mică",
+    "castronul adânc"
+   ],
+   "Iaurtul se mănâncă cu lingura, în castron."
+  ],
+  [
+   "Ce obiecte trebuie la o ciorbă, de la gătit la masă?",
+   "oală, polonic, castron",
+   [
+    "tigaie, tel, platou, cuțit",
+    "ceaun, tocător, furculiță"
+   ],
+   "Gătim, servim, mâncăm."
+  ],
+  [
+   "Ce obiect nu e mobilier?",
+   "tigaia",
+   [
+    "masa",
+    "scaunul"
+   ],
+   "Tigaia e vas."
+  ],
+  [
+   "Ce obiect lipsește la masa unei persoane: farfurie, pahar, ...?",
+   "tacâmuri",
+   [
+    "oala mare",
+    "ceaunul greu"
+   ],
+   "Fiecare are tacâmuri."
+  ],
+  [
+   "Ce face un copil cuminte după masă?",
+   "duce vesela la chiuvetă",
+   [
+    "lasă farfuria pe jos",
+    "pune vasele murdare în cuptor"
+   ],
+   "Ajută la strâns."
+  ],
+  [
+   "Ce obiect lipsește ca să faci ochiuri: ouă, aragaz, ...?",
+   "tigaie",
+   [
+    "strecurătoare",
+    "tel"
+   ],
+   "Ochiurile se fac în tigaie."
+  ]
+ ]
+}

@@ -1,0 +1,1463 @@
+{
+ "id": "0-educatie-nutritionala-la-masa",
+ "titlu": "La masă: așezăm masa, servim și vorbim frumos",
+ "clasa": 0,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Furculița stă...",
+   "în stânga farfuriei",
+   [
+    "în dreapta farfuriei",
+    "în pahar"
+   ],
+   "Furculița e la stânga.",
+   "🍴"
+  ],
+  [
+   "Lingura stă...",
+   "în dreapta farfuriei",
+   [
+    "în stânga farfuriei",
+    "sub scaun"
+   ],
+   "Lingura e la dreapta.",
+   "🥄"
+  ],
+  [
+   "Înainte de masă spunem...",
+   "Poftă bună!",
+   [
+    "Noapte bună!",
+    "La revedere!"
+   ],
+   "Le urăm tuturor poftă bună."
+  ],
+  [
+   "După masă spunem...",
+   "Mulțumesc pentru masă!",
+   [
+    "Bună dimineața!",
+    "Noapte bună!"
+   ],
+   "Mulțumim pentru masă."
+  ],
+  [
+   "La prânz, întâi mâncăm...",
+   "supa",
+   [
+    "desertul",
+    "înghețata"
+   ],
+   "Supa e primul fel.",
+   "🍲"
+  ],
+  [
+   "Desertul vine...",
+   "la sfârșit",
+   [
+    "primul",
+    "înaintea supei"
+   ],
+   "Desertul e ultimul.",
+   "🍰"
+  ],
+  [
+   "Pâinea din coșul comun o luăm cu...",
+   "un clește",
+   [
+    "mâna nespălată",
+    "cotul"
+   ],
+   "Nu atingem pâinea celorlalți.",
+   "🍞"
+  ],
+  [
+   "Când cerem ceva la masă, spunem...",
+   "te rog",
+   [
+    "dă-mi repede",
+    "gata"
+   ],
+   "Cerem politicos."
+  ],
+  [
+   "Masa pentru o sărbătoare este masa...",
+   "festivă",
+   [
+    "goală",
+    "de joacă"
+   ],
+   "Masa festivă e specială.",
+   "🎉"
+  ],
+  [
+   "Ce punem întâi pe masă?",
+   "fața de masă",
+   [
+    "desertul",
+    "paharele pline"
+   ],
+   "Întâi fața de masă."
+  ],
+  [
+   "Unde punem farfuria?",
+   "în fața scaunului",
+   [
+    "sub masă, pe covor",
+    "pe scaun, sub noi"
+   ],
+   "Câte o farfurie în fața fiecărui scaun.",
+   "🍽️"
+  ],
+  [
+   "În ce parte stă cuțitul?",
+   "în dreapta",
+   [
+    "în stânga",
+    "în pahar"
+   ],
+   "Cuțitul și lingura stau în dreapta.",
+   "🔪"
+  ],
+  [
+   "Ce punem lângă farfurie, pentru gură și mâini?",
+   "un șervețel",
+   [
+    "un creion",
+    "o jucărie mică"
+   ],
+   "Șervețelul e lângă farfurie."
+  ],
+  [
+   "Unde stă paharul?",
+   "sus, în dreapta",
+   [
+    "jos, în stânga",
+    "sub farfuria mare"
+   ],
+   "Paharul stă sus, în dreapta.",
+   "🥛"
+  ],
+  [
+   "Ce servim întâi la prânz?",
+   "supa",
+   [
+    "desertul",
+    "felul doi"
+   ],
+   "Supa e prima.",
+   "🍲"
+  ],
+  [
+   "Cum luăm pâinea din coșul comun?",
+   "cu un clește",
+   [
+    "cu mâna nespălată",
+    "o luăm pe toată"
+   ],
+   "Folosim clește."
+  ],
+  [
+   "Ce spunem înainte să începem să mâncăm?",
+   "Poftă bună!",
+   [
+    "La revedere!",
+    "Noapte bună!"
+   ],
+   "Urăm poftă bună."
+  ],
+  [
+   "Ce spunem când cineva ne dă pâinea?",
+   "mulțumesc",
+   [
+    "nimic",
+    "pleacă de aici"
+   ],
+   "Mulțumim politicos."
+  ],
+  [
+   "Ce cuvânt folosim când cerem sarea?",
+   "te rog",
+   [
+    "repede",
+    "acum"
+   ],
+   "„Îmi dai sarea, te rog?”"
+  ],
+  [
+   "Ce facem după masă cu farfuriile?",
+   "le ducem la chiuvetă",
+   [
+    "le lăsăm pe jos, sub masă",
+    "le ascundem în dulap"
+   ],
+   "Strângem masa."
+  ],
+  [
+   "Cum ducem farfuriile?",
+   "cu grijă",
+   [
+    "în fugă",
+    "aruncându-le"
+   ],
+   "Să nu le spargem."
+  ],
+  [
+   "Ce punem la masa festivă?",
+   "flori",
+   [
+    "jucării",
+    "pantofi"
+   ],
+   "Florile fac masa frumoasă.",
+   "💐"
+  ],
+  [
+   "Ce masă are veselă frumoasă și flori?",
+   "masa festivă",
+   [
+    "masa de joacă",
+    "masa goală"
+   ],
+   "Masa de sărbătoare.",
+   "🎉"
+  ],
+  [
+   "Ce vine după supă?",
+   "felul doi",
+   [
+    "micul dejun",
+    "fața de masă"
+   ],
+   "Supa, felul doi, desert."
+  ],
+  [
+   "Cu ce luăm supa pentru toți?",
+   "cu polonicul",
+   [
+    "cu mâna",
+    "cu paharul de apă"
+   ],
+   "Polonicul servește supa."
+  ],
+  [
+   "Ce mai folosim ca să nu atingem mâncarea cu mâna?",
+   "mănuși",
+   [
+    "bandaje",
+    "șosete"
+   ],
+   "Mănușile țin mâncarea curată.",
+   "🧤"
+  ],
+  [
+   "Ce spunem ca să ne ridicăm de la masă?",
+   "cerem voie",
+   [
+    "fugim",
+    "strigăm „gata”"
+   ],
+   "Cerem voie să ne ridicăm."
+  ],
+  [
+   "Ce facem la final, după „Mulțumesc pentru masă”?",
+   "cerem voie",
+   [
+    "fugim",
+    "lăsăm totul murdar"
+   ],
+   "Cerem voie să ne ridicăm."
+  ],
+  [
+   "Ce strângem după masă?",
+   "masa și vasele",
+   [
+    "patul",
+    "jucăriile din parc"
+   ],
+   "După masă strângem masa."
+  ],
+  [
+   "Unde stă lingura: stânga sau dreapta?",
+   "dreapta",
+   [
+    "stânga",
+    "sub farfurie"
+   ],
+   "Lingura e în dreapta."
+  ],
+  [
+   "Unde stă furculița: stânga sau dreapta?",
+   "stânga",
+   [
+    "dreapta",
+    "în pahar"
+   ],
+   "Furculița e în stânga."
+  ],
+  [
+   "Ce e masa festivă?",
+   "masa de sărbătoare",
+   [
+    "masa de zi cu zi, simplă",
+    "masa goală, fără nimic"
+   ],
+   "Pentru sărbători și evenimente."
+  ],
+  [
+   "La ce masă punem o față de masă specială?",
+   "la masa festivă",
+   [
+    "la masa de joacă",
+    "pe jos"
+   ],
+   "Sărbătoarea are față de masă specială."
+  ],
+  [
+   "Ce urăm tuturor înainte de masă?",
+   "poftă bună",
+   [
+    "somn ușor, dragilor",
+    "drum bun și spor"
+   ],
+   "Poftă bună!"
+  ],
+  [
+   "Ce mai spunem în timpul mesei, politicos?",
+   "te rog, mulțumesc",
+   [
+    "lasă-mă în pace",
+    "gata, pleacă de aici"
+   ],
+   "Cuvintele politicoase."
+  ],
+  [
+   "Câte farfurii punem pentru 3 oameni?",
+   "3",
+   [
+    "1",
+    "6"
+   ],
+   "O farfurie pentru fiecare."
+  ],
+  [
+   "Câte pahare punem pentru 4 oameni?",
+   "4",
+   [
+    "2",
+    "8"
+   ],
+   "Un pahar pentru fiecare."
+  ],
+  [
+   "Ce ne ajută să ne ștergem gura?",
+   "șervețelul",
+   [
+    "fața de masă",
+    "mâneca"
+   ],
+   "Folosim șervețelul."
+  ],
+  [
+   "Ce spunem când vrem pâine?",
+   "„Îmi dai pâinea, te rog?”",
+   [
+    "„Dă-mi pâinea aia, acum!”",
+    "„Pâine! Repede! Aici!”"
+   ],
+   "Cerem politicos."
+  ],
+  [
+   "Ce așezăm la masă: farfurii sau pernuțe?",
+   "farfurii",
+   [
+    "pernuțe",
+    "pantofi"
+   ],
+   "Farfuriile stau pe masă."
+  ],
+  [
+   "Desertul îl mâncăm primul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Desertul e la final."
+  ],
+  [
+   "Luăm pâinea comună cu mâna?",
+   "nu",
+   [
+    "da"
+   ],
+   "O luăm cu un clește."
+  ],
+  [
+   "Spunem „Poftă bună!” înainte de masă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Urăm tuturor poftă bună."
+  ],
+  [
+   "Cine ajută acasă la așezarea mesei?",
+   "copilul",
+   [
+    "nimeni",
+    "doar pisica, singură"
+   ],
+   "Copiii pot ajuta."
+  ],
+  [
+   "Ce pune copilul în dreapta farfuriei?",
+   "lingura",
+   [
+    "furculița",
+    "fața de masă"
+   ],
+   "Lingura în dreapta."
+  ],
+  [
+   "Ce pune copilul în stânga farfuriei?",
+   "furculița",
+   [
+    "lingura",
+    "paharul"
+   ],
+   "Furculița în stânga."
+  ],
+  [
+   "Ce e la sfârșitul mesei?",
+   "desertul",
+   [
+    "supa",
+    "fața de masă"
+   ],
+   "Desertul e ultimul."
+  ],
+  [
+   "Cine primește „Mulțumesc pentru masă”?",
+   "cine a gătit",
+   [
+    "câinele din curte",
+    "nimeni, e doar o vorbă"
+   ],
+   "Mulțumim celor care au pregătit masa."
+  ],
+  [
+   "Ce facem înainte să ne așezăm, ca să ajutăm?",
+   "punem masa",
+   [
+    "ne jucăm cu mingea",
+    "dormim puțin"
+   ],
+   "Ajutăm la așezat masa."
+  ],
+  [
+   "La masa festivă avem...",
+   "flori",
+   [
+    "jucării pe jos",
+    "farfurii sparte"
+   ],
+   "Masa de sărbătoare e frumoasă, cu flori și veselă frumoasă.",
+   "💐"
+  ],
+  [
+   "Cum stă copilul la masă?",
+   "liniștit",
+   [
+    "pe masă",
+    "cu spatele la masă"
+   ],
+   "Stăm frumos la masă."
+  ],
+  [
+   "Ce strângem după ce mâncăm?",
+   "farfuriile",
+   [
+    "florile din grădină",
+    "cărțile"
+   ],
+   "Ducem farfuriile la chiuvetă."
+  ],
+  [
+   "Ce e clește?",
+   "un obiect de servit",
+   [
+    "o lingură de supă mare",
+    "un pahar cu toartă"
+   ],
+   "Cu clește luăm pâinea."
+  ],
+  [
+   "Ce obiect servește supa: polonicul sau furculița?",
+   "polonicul",
+   [
+    "furculița",
+    "cuțitul"
+   ],
+   "Polonicul servește supa."
+  ],
+  [
+   "Unde punem șervețelul?",
+   "lângă farfurie",
+   [
+    "pe scaun, sub noi",
+    "în paharul cu apă"
+   ],
+   "Șervețelul e lângă farfurie."
+  ]
+ ],
+ "normal": [
+  [
+   "Care e ordinea la așezarea mesei?",
+   "fața de masă, farfuriile",
+   [
+    "farfuriile, fața de masă",
+    "paharele, apoi fața de masă"
+   ],
+   "Întâi fața de masă."
+  ],
+  [
+   "Ce stă în dreapta farfuriei?",
+   "cuțitul și lingura",
+   [
+    "furculița și șervețelul",
+    "furculița și paharul"
+   ],
+   "Cuțitul și lingura în dreapta."
+  ],
+  [
+   "Ce stă în stânga farfuriei?",
+   "furculița",
+   [
+    "cuțitul mare",
+    "lingura de supă"
+   ],
+   "Furculița în stânga."
+  ],
+  [
+   "Ce lipsește: fața de masă, farfuria, tacâmurile, ...?",
+   "paharul",
+   [
+    "oala",
+    "ceaunul cu mămăligă"
+   ],
+   "Punem și pahar, și șervețel."
+  ],
+  [
+   "Care e ordinea servirii la prânz?",
+   "supa, felul doi, desertul",
+   [
+    "desertul, supa, felul doi",
+    "felul doi, desertul, supa"
+   ],
+   "Supa întâi, desertul la sfârșit."
+  ],
+  [
+   "Ce lipsește: supa, ..., desertul?",
+   "felul doi",
+   [
+    "micul dejun",
+    "fața de masă"
+   ],
+   "Felul doi vine după supă."
+  ],
+  [
+   "Ce lipsește: ..., felul doi, desertul?",
+   "supa",
+   [
+    "cina",
+    "șervețelul"
+   ],
+   "Supa e prima."
+  ],
+  [
+   "Ce spunem în timpul mesei când vrem ceva?",
+   "te rog",
+   [
+    "dă-mi",
+    "vreau acum"
+   ],
+   "Cerem politicos."
+  ],
+  [
+   "Ce spunem după ce primim ceva?",
+   "mulțumesc",
+   [
+    "gata",
+    "bine că mi-ai dat"
+   ],
+   "Mulțumim."
+  ],
+  [
+   "Ce facem înainte să plecăm de la masă?",
+   "mulțumim",
+   [
+    "fugim",
+    "lăsăm scaunul căzut"
+   ],
+   "Mulțumim și cerem voie."
+  ],
+  [
+   "De ce luăm pâinea cu un clește?",
+   "ca s-o ținem curată",
+   [
+    "de joacă",
+    "ca să o rupem în bucăți mici"
+   ],
+   "Nu atingem pâinea altora cu mâna."
+  ],
+  [
+   "Cu ce luăm mâncarea pentru toți?",
+   "cu clește",
+   [
+    "cu mâna",
+    "cu furculița noastră"
+   ],
+   "Cu clește sau polonic."
+  ],
+  [
+   "Ce e diferit la masa festivă?",
+   "e mai frumoasă",
+   [
+    "e goală",
+    "nu are mâncare pe ea"
+   ],
+   "Flori, veselă frumoasă."
+  ],
+  [
+   "Când avem masa festivă?",
+   "la sărbători",
+   [
+    "în fiecare minut",
+    "niciodată"
+   ],
+   "De Crăciun, la zile de naștere."
+  ],
+  [
+   "Ce greșește Ana: pune furculița în dreapta?",
+   "partea",
+   [
+    "furculița nu se pune",
+    "furculița e prea mică"
+   ],
+   "Furculița stă în stânga."
+  ],
+  [
+   "Ce greșește Radu: ia pâinea cu mâna din coș?",
+   "trebuia cu clește",
+   [
+    "nimic",
+    "trebuia cu paharul de apă"
+   ],
+   "Pâinea comună se ia cu clește."
+  ],
+  [
+   "Ce greșește Ioana: mănâncă desertul înainte de supă?",
+   "ordinea",
+   [
+    "supa e prea caldă",
+    "desertul e prea dulce"
+   ],
+   "Desertul vine la sfârșit."
+  ],
+  [
+   "Ce greșește Mihai: spune „Dă-mi apa!”?",
+   "lipsește „te rog”",
+   [
+    "vorbește prea încet",
+    "cere apă, nu suc"
+   ],
+   "Cerem cu „te rog”."
+  ],
+  [
+   "Ce greșește Elena: pleacă fără să mulțumească?",
+   "nu mulțumește",
+   [
+    "nimic",
+    "a mâncat toată supa"
+   ],
+   "Spunem „Mulțumesc pentru masă!”"
+  ],
+  [
+   "Ce formulă e potrivită înainte de masă?",
+   "Poftă bună!",
+   [
+    "Mulțumesc pentru masă!",
+    "Noapte bună!"
+   ],
+   "La început urăm poftă bună."
+  ],
+  [
+   "Ce formulă e potrivită după masă?",
+   "Mulțumesc pentru masă!",
+   [
+    "Poftă bună!",
+    "Bună dimineața!"
+   ],
+   "La final mulțumim."
+  ],
+  [
+   "Ce formulă e potrivită în timpul mesei?",
+   "„Sarea, te rog.”",
+   [
+    "„Poftă bună tuturor!”",
+    "„La revedere, dragilor!”"
+   ],
+   "În timpul mesei cerem politicos."
+  ],
+  [
+   "Cine servește supa cu polonicul?",
+   "un adult",
+   [
+    "bebelușul",
+    "pisica din curte"
+   ],
+   "Un adult sau copilul, cu grijă."
+  ],
+  [
+   "Unde punem paharul?",
+   "sus, în dreapta",
+   [
+    "jos, în stânga",
+    "pe scaun, lângă noi"
+   ],
+   "Paharul stă sus, în dreapta farfuriei."
+  ],
+  [
+   "Câte tacâmuri punem pentru un prânz cu supă și friptură?",
+   "3",
+   [
+    "1",
+    "6"
+   ],
+   "Lingură, furculiță, cuțit."
+  ],
+  [
+   "Mama, tata și copilul stau la masă. Câte linguri punem?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "O lingură pentru fiecare."
+  ],
+  [
+   "Pentru 4 persoane, câte furculițe punem?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Una pentru fiecare."
+  ],
+  [
+   "Ce facem cu farfuriile după masă?",
+   "le ducem la chiuvetă",
+   [
+    "le ducem în dormitor",
+    "le lăsăm pe masă"
+   ],
+   "Strângem masa."
+  ],
+  [
+   "Ce facem cu șervețelul folosit?",
+   "îl aruncăm la coș",
+   [
+    "îl punem în pahar",
+    "îl lăsăm pe jos"
+   ],
+   "Păstrăm curat."
+  ],
+  [
+   "Ce aranjament e corect?",
+   "furculiță, farfurie, cuțit",
+   [
+    "cuțit, farfurie, furculiță",
+    "furculiță, cuțit, farfurie"
+   ],
+   "Furculița stânga, cuțitul dreapta."
+  ],
+  [
+   "De ce strângem masa cu grijă?",
+   "să nu spargem",
+   [
+    "ca să terminăm primii",
+    "ca să facem mult zgomot"
+   ],
+   "Farfuriile se pot sparge."
+  ],
+  [
+   "Ce înseamnă „a servi masa”?",
+   "a pune mâncarea",
+   [
+    "a dormi",
+    "a spăla vasele la chiuvetă"
+   ],
+   "Punem mâncarea în farfurii, pe rând."
+  ],
+  [
+   "Ce înseamnă „a strânge masa”?",
+   "a lua vasele",
+   [
+    "a găti",
+    "a pune vasele pe masă"
+   ],
+   "Luăm vasele de pe masă după ce mâncăm."
+  ],
+  [
+   "Ce punem la masa festivă, în plus?",
+   "flori",
+   [
+    "bomboane pe jos",
+    "jucării"
+   ],
+   "Florile o fac frumoasă."
+  ],
+  [
+   "Ce sărbătoare are masă festivă?",
+   "Crăciunul",
+   [
+    "o marți",
+    "o oră de sport la școală"
+   ],
+   "Sărbătorile au masă festivă."
+  ],
+  [
+   "Ce fel de veselă punem la masa festivă?",
+   "frumoasă",
+   [
+    "spartă",
+    "murdară"
+   ],
+   "Vesela frumoasă e pentru sărbători."
+  ],
+  [
+   "Ce folosim ca să servim salata pentru toți?",
+   "un clește",
+   [
+    "degetele",
+    "furculița cu care mâncăm"
+   ],
+   "Un clește sau o lingură mare de servit."
+  ],
+  [
+   "Ce cuvinte politicoase folosim la masă?",
+   "te rog, mulțumesc",
+   [
+    "gata, pleacă",
+    "repede, acum, imediat"
+   ],
+   "Cuvintele magice."
+  ],
+  [
+   "Unde stă cuțitul față de farfurie?",
+   "în dreapta",
+   [
+    "în stânga",
+    "deasupra"
+   ],
+   "Cuțitul în dreapta."
+  ],
+  [
+   "Ce stă lângă cuțit, tot în dreapta?",
+   "lingura",
+   [
+    "furculița",
+    "șervețelul"
+   ],
+   "Lingura și cuțitul în dreapta."
+  ],
+  [
+   "Ce aduce un adult întâi la masă, la prânz?",
+   "supa",
+   [
+    "prăjitura",
+    "fructele"
+   ],
+   "Supa e primul fel."
+  ],
+  [
+   "Când mâncăm prăjitura de la desert?",
+   "după felul doi",
+   [
+    "înainte de supă",
+    "înainte de felul doi"
+   ],
+   "Desertul e la final."
+  ],
+  [
+   "Ce nu facem cu mâncarea comună?",
+   "nu o atingem",
+   [
+    "o luăm cu clește",
+    "o servim cu polonicul"
+   ],
+   "Mâna nu atinge mâncarea altora."
+  ],
+  [
+   "Ce faci dacă vrei să pleci de la masă mai devreme?",
+   "ceri voie",
+   [
+    "pleci în liniște",
+    "fugi"
+   ],
+   "Cerem voie."
+  ],
+  [
+   "Ce facem înainte să servim mâncarea cu mâinile, dacă e nevoie?",
+   "punem mănuși",
+   [
+    "ne ștergem pe haine",
+    "ne lingem degetele"
+   ],
+   "Mănușile țin mâncarea curată."
+  ],
+  [
+   "Care e primul lucru pe masă?",
+   "fața de masă",
+   [
+    "paharul",
+    "desertul"
+   ],
+   "Fața de masă e prima."
+  ],
+  [
+   "Ce pune Labo ultimul pe masă, după farfurii și tacâmuri?",
+   "paharul",
+   [
+    "fața de masă",
+    "farfuria"
+   ],
+   "Fața de masă e prima, paharul vine la final."
+  ],
+  [
+   "Ce urmează după „Poftă bună!”?",
+   "mâncăm",
+   [
+    "plecăm",
+    "strângem masa"
+   ],
+   "Apoi începem să mâncăm."
+  ],
+  [
+   "Ce urmează după „Mulțumesc pentru masă!”?",
+   "cerem voie",
+   [
+    "mâncăm",
+    "spunem „Poftă bună!”"
+   ],
+   "La final cerem voie să ne ridicăm."
+  ],
+  [
+   "Ce faci acasă ca să ajuți?",
+   "așez tacâmurile",
+   [
+    "ascund farfuriile",
+    "mă joc sub masă"
+   ],
+   "Ajutăm la așezarea mesei."
+  ],
+  [
+   "Ce e un clește?",
+   "o unealtă de servit",
+   [
+    "un tacâm de supă",
+    "o farfurie"
+   ],
+   "Cu el luăm pâinea."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: farfuriile, fața de masă, tacâmurile. Ce e primul?",
+   "fața de masă",
+   [
+    "farfuriile",
+    "tacâmurile"
+   ],
+   "Întâi fața de masă."
+  ],
+  [
+   "Pune în ordine: tacâmurile, fața de masă, farfuriile. Ce e la mijloc?",
+   "farfuriile",
+   [
+    "fața de masă",
+    "tacâmurile"
+   ],
+   "Fața de masă, farfuriile, tacâmurile."
+  ],
+  [
+   "Ce e greșit: „Pun lingura în stânga”?",
+   "„în stânga”",
+   [
+    "„pun”",
+    "„lingura”"
+   ],
+   "Lingura stă în dreapta."
+  ],
+  [
+   "Ce e greșit: „Cuțitul în stânga, furculița în dreapta”?",
+   "sunt inversate",
+   [
+    "nimic",
+    "lipsește farfuria din mijloc"
+   ],
+   "Furculița stânga, cuțitul dreapta."
+  ],
+  [
+   "Ce e greșit: „Desert, supă, felul doi”?",
+   "desertul e primul",
+   [
+    "nimic",
+    "supa e a doua, după desert"
+   ],
+   "Supa, felul doi, desert."
+  ],
+  [
+   "Ce e greșit: „Pun paharul jos, în stânga”?",
+   "locul paharului",
+   [
+    "paharul",
+    "mărimea paharului"
+   ],
+   "Paharul stă sus, în dreapta."
+  ],
+  [
+   "Ce e greșit: „Iau pâinea din coș cu mâna”?",
+   "„cu mâna”",
+   [
+    "„pâinea”",
+    "„din coș”"
+   ],
+   "Mâncarea comună se ia cu clește."
+  ],
+  [
+   "Ce spunem între „Poftă bună!” și „Mulțumesc pentru masă!”?",
+   "„te rog”",
+   [
+    "„la revedere, dragilor”",
+    "„noapte bună tuturor”"
+   ],
+   "În timpul mesei: te rog, mulțumesc."
+  ],
+  [
+   "Ce spunem întâi: „Poftă bună!” sau „Mulțumesc pentru masă!”?",
+   "„Poftă bună!”",
+   [
+    "„Mulțumesc pentru masă!”",
+    "„Noapte bună!”"
+   ],
+   "„Poftă bună” la început, „mulțumesc” la final."
+  ],
+  [
+   "Care cerere e politicoasă?",
+   "„Apa, te rog.”",
+   [
+    "„Apa!”",
+    "„Dă-mi apa aia odată!”"
+   ],
+   "Cerem cu „te rog”."
+  ],
+  [
+   "Care copil se poartă frumos la masă?",
+   "Dan cere voie",
+   [
+    "Ion fuge",
+    "Eva ia pâinea cu mâna din coș"
+   ],
+   "Cerem voie să ne ridicăm."
+  ],
+  [
+   "Care copil a așezat bine furculița?",
+   "Sara, în stânga",
+   [
+    "Vlad, în pahar",
+    "Ilinca, în dreapta, sus"
+   ],
+   "Furculița stă în stânga."
+  ],
+  [
+   "Pentru 5 persoane, câte farfurii punem?",
+   "5",
+   [
+    "4",
+    "10"
+   ],
+   "O farfurie pentru fiecare."
+  ],
+  [
+   "Pentru 3 persoane punem furculiță, lingură, cuțit. Câte tacâmuri în total?",
+   "9",
+   [
+    "6",
+    "3"
+   ],
+   "3 + 3 + 3 = 9."
+  ],
+  [
+   "Pentru 2 persoane punem câte un pahar și un șervețel. Câte obiecte?",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "2 pahare și 2 șervețele."
+  ],
+  [
+   "Ce are în plus masa festivă?",
+   "flori",
+   [
+    "nimic",
+    "mai puține farfurii și pahare"
+   ],
+   "Masa festivă e mai frumoasă: flori, față de masă specială."
+  ],
+  [
+   "De ce folosim mănuși la servirea mâncării?",
+   "pentru curățenie",
+   [
+    "de frig",
+    "ca să arate frumos pe mâini"
+   ],
+   "Mănușile țin microbii departe."
+  ],
+  [
+   "Ce obiect e potrivit pentru servirea supei din oală?",
+   "polonicul",
+   [
+    "cleștele de pâine",
+    "lingurița de ceai"
+   ],
+   "Polonicul toarnă supa."
+  ],
+  [
+   "Ce obiect e potrivit pentru servirea pâinii?",
+   "clește",
+   [
+    "polonicul",
+    "tigaia"
+   ],
+   "Clește pentru pâine."
+  ],
+  [
+   "Ce e la fel la clește și polonic?",
+   "servim cu ele",
+   [
+    "sunt tacâmuri pentru gură",
+    "sunt farfurii adânci"
+   ],
+   "Servim mâncarea cu ele."
+  ],
+  [
+   "Ai terminat, dar alții încă mănâncă. Ce faci?",
+   "cer voie",
+   [
+    "plec",
+    "strâng farfuriile lor, repede"
+   ],
+   "Cerem voie să ne ridicăm."
+  ],
+  [
+   "Ce masă e potrivită pentru ziua bunicii?",
+   "masa festivă",
+   [
+    "masa goală",
+    "masa de joacă din curte"
+   ],
+   "Sărbătorim cu masă festivă."
+  ],
+  [
+   "Ce spune Labo la final?",
+   "„Mulțumesc pentru masă!”",
+   [
+    "„Poftă bună!”",
+    "„Ce greu a fost!”"
+   ],
+   "La final mulțumim."
+  ],
+  [
+   "De ce spunem „Poftă bună!”?",
+   "e o urare",
+   [
+    "de grabă",
+    "ca să putem pleca de la masă"
+   ],
+   "Le urăm celorlalți să le placă masa."
+  ],
+  [
+   "De ce spunem „Mulțumesc pentru masă!”?",
+   "din recunoștință",
+   [
+    "pentru desert",
+    "ca să plecăm mai repede"
+   ],
+   "Mulțumim celui care a gătit."
+  ],
+  [
+   "Ce nu e o formulă de masă?",
+   "„Noapte bună!”",
+   [
+    "„Poftă bună!”",
+    "„Mulțumesc!”"
+   ],
+   "„Noapte bună” se spune la culcare."
+  ],
+  [
+   "Ce nu punem pe masa de prânz?",
+   "ceaunul încins",
+   [
+    "farfuriile curate",
+    "tacâmurile"
+   ],
+   "Ceaunul fierbinte stă pe aragaz."
+  ],
+  [
+   "Ce lipsește: furculiță în stânga, ... în dreapta?",
+   "cuțit și lingură",
+   [
+    "încă o furculiță",
+    "paharul, jos"
+   ],
+   "Cuțitul și lingura stau în dreapta."
+  ],
+  [
+   "Andrei pune paharul în stânga, jos. Unde trebuia?",
+   "sus, în dreapta",
+   [
+    "pe jos",
+    "pe scaun, lângă el"
+   ],
+   "Paharul sus, în dreapta."
+  ],
+  [
+   "Maria vrea salată din bolul comun. Ce folosește?",
+   "cleștele",
+   [
+    "furculița ei, din gură",
+    "mâna, ca să fie repede"
+   ],
+   "Ustensile de servire."
+  ],
+  [
+   "Ce faci dacă îți cade un tacâm pe jos?",
+   "cer altul",
+   [
+    "îl ascund",
+    "îl folosesc așa, murdar"
+   ],
+   "Tacâmul de pe jos e murdar."
+  ],
+  [
+   "Ce faci cu scaunul când pleci de la masă?",
+   "îl pun la loc",
+   [
+    "îl las căzut pe jos",
+    "îl iau cu mine afară"
+   ],
+   "Lăsăm totul în ordine."
+  ],
+  [
+   "Cum se servește mâncarea la prânz?",
+   "pe rând",
+   [
+    "toate felurile deodată",
+    "doar desertul, apoi nimic"
+   ],
+   "Supa, felul doi, desertul."
+  ],
+  [
+   "Ce faci dacă supa e prea fierbinte?",
+   "aștept puțin",
+   [
+    "o arunc",
+    "suflu tare peste toți"
+   ],
+   "Așteptăm să se răcească."
+  ],
+  [
+   "Cum ceri sarea de la bunica?",
+   "„Vă rog, sarea.”",
+   [
+    "„Sarea! Acum, repede!”",
+    "„Dă-mi sarea aia odată!”"
+   ],
+   "Cerem politicos, cu „vă rog”."
+  ],
+  [
+   "Ce răspundem când cineva ne spune „Poftă bună!”?",
+   "„La fel!”",
+   [
+    "„Plec!”",
+    "„Gata, am terminat de mâncat!”"
+   ],
+   "Răspundem politicos: „Mulțumesc, la fel!”"
+  ],
+  [
+   "Care obicei e corect la strânsul mesei?",
+   "duc farfuria",
+   [
+    "o las",
+    "arunc farfuria la gunoi"
+   ],
+   "Ajutăm la strâns: ducem farfuria la chiuvetă."
+  ],
+  [
+   "Cine pregătește masa la sărbători?",
+   "toată familia",
+   [
+    "doar pisica, singură",
+    "nimeni, se face singură"
+   ],
+   "Ne ajutăm toți."
+  ],
+  [
+   "Ce e o greșeală la masa de familie?",
+   "să încep primul, singur",
+   [
+    "să aștept să se așeze toți",
+    "să spun „Poftă bună!”"
+   ],
+   "Începem împreună."
+  ],
+  [
+   "Ce e diferit între masa obișnuită și cea festivă?",
+   "florile",
+   [
+    "numărul de scaune",
+    "culoarea pereților"
+   ],
+   "Masa festivă are flori și veselă frumoasă."
+  ],
+  [
+   "Ce obicei arată respect la masă?",
+   "așteptăm pe toți",
+   [
+    "mâncăm înainte de toți",
+    "vorbim cu gura plină"
+   ],
+   "Începem împreună."
+  ],
+  [
+   "Din ce farfurie mănânci?",
+   "din a mea",
+   [
+    "din oală",
+    "din farfuria fratelui meu"
+   ],
+   "Fiecare din farfuria lui."
+  ],
+  [
+   "Ce aduce un copil la masă, ca ajutor?",
+   "șervețelele",
+   [
+    "oala fierbinte cu supă",
+    "cuțitul cel mare"
+   ],
+   "Șervețelele sunt ușor de adus."
+  ],
+  [
+   "Ce spune un copil politicos când pleacă de la masă?",
+   "„Pot să mă ridic?”",
+   [
+    "„Gata, eu plec acum!”",
+    "„Nu-mi place mâncarea!”"
+   ],
+   "Mulțumim și cerem voie."
+  ],
+  [
+   "Ce face cleștele pentru noi?",
+   "ne ferește mâncarea",
+   [
+    "o sărează",
+    "o face mai rece și mai tare"
+   ],
+   "Nu atingem mâncarea cu mâna."
+  ],
+  [
+   "Ce pui lângă fiecare farfurie la masa de 3 persoane?",
+   "tacâmuri",
+   [
+    "o oală mare cu supă",
+    "un ceaun de mămăligă"
+   ],
+   "Fiecare are tacâmurile lui și un șervețel."
+  ],
+  [
+   "Ce obiect servește supa și ce obiect servește pâinea?",
+   "polonic, clește",
+   [
+    "clește, polonic",
+    "furculiță, lingură"
+   ],
+   "Supa cu polonicul, pâinea cu clește."
+  ],
+  [
+   "Care e o greșeală la masa festivă?",
+   "vesela murdară",
+   [
+    "florile din vază",
+    "fața de masă specială"
+   ],
+   "Vesela trebuie curată și frumoasă."
+  ],
+  [
+   "Ce e adevărat?",
+   "furculița e în stânga",
+   [
+    "lingura e în stânga farfuriei",
+    "paharul stă jos, în stânga"
+   ],
+   "Furculița în stânga."
+  ],
+  [
+   "Ce e fals?",
+   "desertul vine primul",
+   [
+    "supa vine prima, la prânz",
+    "desertul vine la final"
+   ],
+   "Desertul e la final."
+  ],
+  [
+   "Ce nu e adevărat?",
+   "pâinea se ia cu mâna",
+   [
+    "ea se ia cu clește",
+    "la masă spunem „te rog”"
+   ],
+   "Pâinea comună se ia cu clește."
+  ],
+  [
+   "Ce obicei e bun și acasă, și la cantină?",
+   "„Poftă bună!”",
+   [
+    "fuga de la masă",
+    "luatul mâncării cu mâna"
+   ],
+   "Politețea e peste tot."
+  ],
+  [
+   "Ce faci dacă vrei încă o porție?",
+   "o cer frumos",
+   [
+    "o iau",
+    "strig la bucătar din bucătărie"
+   ],
+   "„Mai pot primi, vă rog?”"
+  ],
+  [
+   "Ce parte a farfuriei e pentru furculiță și ce parte pentru lingură?",
+   "stânga, dreapta",
+   [
+    "dreapta, stânga",
+    "sus, jos"
+   ],
+   "Furculița stânga, lingura dreapta."
+  ]
+ ]
+}

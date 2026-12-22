@@ -1,0 +1,1645 @@
+{
+ "id": "1-educatie-sanatate-termen-valabilitate",
+ "titlu": "Termenul de valabilitate și păstrarea alimentelor",
+ "clasa": 1,
+ "materie": "educatie-sanatate",
+ "usor": [
+  [
+   "Se poate strica mâncarea?",
+   "da",
+   [
+    "nu, niciodată, rămâne bună mereu",
+    "doar bomboanele se strică",
+    "doar apa se strică"
+   ],
+   "Cu timpul, în mâncare se înmulțesc microbi."
+  ],
+  [
+   "Ce se înmulțește în mâncarea care se strică?",
+   "microbii",
+   [
+    "vitaminele bune pentru corp",
+    "bomboanele din pachet",
+    "florile"
+   ],
+   "Microbii nu se văd."
+  ],
+  [
+   "Îi vedem cu ochii pe microbii din mâncare?",
+   "nu",
+   [
+    "da, sunt foarte mari",
+    "da, sunt colorați",
+    "da, au aripi"
+   ],
+   "Microbii sunt prea mici ca să-i vedem."
+  ],
+  [
+   "Ce ne poate face mâncarea stricată?",
+   "ne poate îmbolnăvi",
+   [
+    "ne face mai puternici și mai sănătoși",
+    "ne face să creștem mai repede",
+    "nimic, e la fel de bună"
+   ],
+   "De exemplu, ne poate durea burta."
+  ],
+  [
+   "Ce ne poate durea dacă mâncăm ceva stricat?",
+   "burta",
+   [
+    "urechea stângă",
+    "unghia de la picior",
+    "părul"
+   ],
+   "Mâncarea stricată ne îmbolnăvește."
+  ],
+  [
+   "Pe ambalaj este scrisă...",
+   "o dată",
+   [
+    "o poezie despre mâncare",
+    "o glumă pentru copii",
+    "o rețetă de prăjitură"
+   ],
+   "Data arată până când alimentul e bun."
+  ],
+  [
+   "Data de pe ambalaj are ziua, luna și...",
+   "anul",
+   [
+    "ora",
+    "minutul",
+    "numele vânzătorului"
+   ],
+   "Ziua, luna și anul."
+  ],
+  [
+   "Cum se numește data de pe ambalaj?",
+   "termenul de valabilitate",
+   [
+    "prețul alimentului din magazin",
+    "numele magazinului",
+    "ziua de naștere a alimentului"
+   ],
+   "Ne arată până când alimentul e bun."
+  ],
+  [
+   "Termenul de valabilitate este...",
+   "data până la care alimentul e bun",
+   [
+    "prețul alimentului din magazin",
+    "numele magazinului",
+    "greutatea pachetului"
+   ],
+   "Îl găsim pe ambalaj."
+  ],
+  [
+   "După ce trece data, alimentul a...",
+   "expirat",
+   [
+    "crescut",
+    "înflorit",
+    "înghețat"
+   ],
+   "Alimentul expirat nu îl mai mâncăm."
+  ],
+  [
+   "Un aliment expirat...",
+   "nu îl mai mâncăm",
+   [
+    "îl mâncăm repede, să nu se strice",
+    "îl dăm unui coleg de bancă",
+    "îl păstrăm pentru mâine"
+   ],
+   "Poate să ne îmbolnăvească."
+  ],
+  [
+   "Cum este scrisă data pe ambalaj?",
+   "cu cifre mici",
+   [
+    "cu litere uriașe, colorate",
+    "cu desene de animale",
+    "cu note"
+   ],
+   "Data e scrisă cu cifre mici."
+  ],
+  [
+   "Cine te poate ajuta să citești data?",
+   "un adult",
+   [
+    "un pisoi din vecini",
+    "colegul mai mic",
+    "nimeni"
+   ],
+   "Roagă un adult să te ajute."
+  ],
+  [
+   "Data de pe cutia de lapte a trecut. Ce faci?",
+   "nu îl beau și îi spun unui adult",
+   [
+    "îl beau repede, cât mai e rece",
+    "îl dau unui coleg",
+    "îl gust puțin"
+   ],
+   "Laptele expirat nu se bea."
+  ],
+  [
+   "Pâinea are pete pufoase, verzi. Ce sunt?",
+   "mucegai",
+   [
+    "vitamine pentru creștere",
+    "zahăr",
+    "bucăți de salată"
+   ],
+   "Mucegaiul arată că pâinea s-a stricat.",
+   "🍞"
+  ],
+  [
+   "Pâinea are pete pufoase, verzi. Ce faci?",
+   "n-o mănânc și îi spun unui adult",
+   [
+    "rup petele și o mănânc",
+    "o gust puțin, să văd",
+    "o dau păsărilor fără să spun"
+   ],
+   "Pâinea mucegăită nu se mănâncă."
+  ],
+  [
+   "Ce culori poate avea mucegaiul?",
+   "verde, alb sau negru",
+   [
+    "doar roz cu buline",
+    "doar auriu strălucitor",
+    "doar albastru ca cerul"
+   ],
+   "Petele sunt pufoase."
+  ],
+  [
+   "Un aliment care miroase urât...",
+   "s-a stricat",
+   [
+    "e mai gustos și mai bun",
+    "e proaspăt",
+    "are mai multe vitamine"
+   ],
+   "Mirosul urât e un semn de stricare."
+  ],
+  [
+   "O conservă cu capacul umflat...",
+   "nu se mănâncă",
+   [
+    "e mai bună",
+    "se mănâncă repede",
+    "se dă la copii"
+   ],
+   "Capacul umflat e un semn de pericol.",
+   "🥫"
+  ],
+  [
+   "Un aliment și-a schimbat culoarea. Poate fi...",
+   "stricat",
+   [
+    "mai proaspăt",
+    "mai sănătos",
+    "mai bun"
+   ],
+   "Culoarea schimbată e un semn de stricare."
+  ],
+  [
+   "Gustăm un aliment ca să vedem dacă e stricat?",
+   "nu",
+   [
+    "da, puțin",
+    "da, mult",
+    "da, de două ori"
+   ],
+   "Nu gusta! Arată-i alimentul unui adult."
+  ],
+  [
+   "Cum verifici dacă un aliment e stricat?",
+   "îl arăt unui adult",
+   [
+    "îl gust cu limba",
+    "îl mănânc tot",
+    "îl miros de foarte aproape"
+   ],
+   "Adultul te ajută."
+  ],
+  [
+   "Unde păstrăm iaurtul?",
+   "în frigider",
+   [
+    "pe calorifer, la cald",
+    "în ghiozdan, toată săptămâna",
+    "pe pervaz"
+   ],
+   "Lactatele stau în frigider.",
+   "🥛"
+  ],
+  [
+   "Unde păstrăm laptele?",
+   "în frigider",
+   [
+    "în dulapul cu haine",
+    "pe masă, la soare",
+    "în baie, lângă săpun"
+   ],
+   "Laptele stă la rece.",
+   "🥛"
+  ],
+  [
+   "Unde păstrăm brânza?",
+   "în frigider",
+   [
+    "pe calorifer",
+    "la soare",
+    "în ghiozdan"
+   ],
+   "Brânza stă la rece.",
+   "🧀"
+  ],
+  [
+   "Unde păstrăm ouăle?",
+   "în frigider",
+   [
+    "pe pervaz, la soare",
+    "în dulapul cu jucării",
+    "în cada de baie"
+   ],
+   "Ouăle stau la frigider.",
+   "🥚"
+  ],
+  [
+   "Unde păstrăm carnea?",
+   "în frigider",
+   [
+    "în dulap, lângă făină",
+    "pe masă, toată ziua",
+    "în ghiozdan"
+   ],
+   "Carnea se strică repede la cald.",
+   "🍗"
+  ],
+  [
+   "Unde păstrăm punga de orez?",
+   "în dulap, la loc uscat",
+   [
+    "în chiuvetă, în apă",
+    "pe pervaz, la soare",
+    "în frigider, cu apă"
+   ],
+   "Orezul stă la loc uscat.",
+   "🍚"
+  ],
+  [
+   "Unde păstrăm făina?",
+   "în dulap sau în cămară",
+   [
+    "în frigider, cu apă",
+    "în baie",
+    "pe balcon, în ploaie"
+   ],
+   "Făina stă la loc uscat."
+  ],
+  [
+   "Unde păstrăm pastele?",
+   "în dulap, la loc uscat",
+   [
+    "în apă, într-o oală",
+    "în ghiozdan",
+    "la soare"
+   ],
+   "Pastele uscate stau în dulap.",
+   "🍝"
+  ],
+  [
+   "Unde păstrăm conservele închise?",
+   "în dulap sau în cămară",
+   [
+    "pe calorifer",
+    "în cada cu apă",
+    "pe acoperiș"
+   ],
+   "Conservele închise stau la loc răcoros.",
+   "🥫"
+  ],
+  [
+   "Cum trebuie să fie locul din dulap pentru făină și orez?",
+   "uscat și răcoros",
+   [
+    "ud și cald",
+    "umed și întunecat, cu apă",
+    "fierbinte, lângă sobă"
+   ],
+   "La loc uscat și răcoros."
+  ],
+  [
+   "Ce face frigul din frigider cu microbii?",
+   "îi face să se înmulțească mai încet",
+   [
+    "îi face mai mari și mai puternici",
+    "îi hrănește",
+    "îi face să se înmulțească repede"
+   ],
+   "De aceea ținem unele alimente la rece."
+  ],
+  [
+   "Unde punem mâncarea gătită rămasă?",
+   "la frigider, într-un vas cu capac",
+   [
+    "pe masă, toată ziua",
+    "la soare, pe balcon",
+    "în ghiozdan"
+   ],
+   "Nu o lăsăm la căldură.",
+   "🥡"
+  ],
+  [
+   "Pungile deschise le...",
+   "închidem bine",
+   [
+    "lăsăm deschise",
+    "aruncăm pe jos",
+    "umplem cu apă"
+   ],
+   "Așa nu se strică repede."
+  ],
+  [
+   "Lăsăm mâncarea gătită mult timp la căldură?",
+   "nu",
+   [
+    "da, toată ziua",
+    "da, toată noaptea",
+    "da, câteva zile"
+   ],
+   "O punem la frigider."
+  ],
+  [
+   "Laptele expirat se poate bea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Laptele expirat nu se bea."
+  ],
+  [
+   "Microbii din mâncare nu se văd.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt prea mici ca să-i vedem."
+  ],
+  [
+   "Iaurtul se păstrează în frigider.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lactatele stau la rece."
+  ],
+  [
+   "Putem gusta puțin ca să vedem dacă mâncarea e stricată.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu gusta! Arată-i unui adult."
+  ],
+  [
+   "Fiecare aliment are locul lui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Unele în frigider, altele în dulap."
+  ],
+  [
+   "Ce cauți pe ambalaj împreună cu un adult?",
+   "data",
+   [
+    "o jucărie ascunsă",
+    "un bilet de loterie",
+    "numele tău"
+   ],
+   "La activitate, cauți data pe trei ambalaje."
+  ],
+  [
+   "Pe câte ambalaje cauți data la activitate?",
+   "pe trei",
+   [
+    "pe unul",
+    "pe zece",
+    "pe niciunul"
+   ],
+   "Trei ambalaje din bucătărie."
+  ],
+  [
+   "Ce a găsit copilul pe cutia de lapte?",
+   "data",
+   [
+    "o poză cu o vacă",
+    "o jucărie",
+    "un premiu"
+   ],
+   "Laptele mai era bun până la sfârșitul lunii."
+  ],
+  [
+   "Ce înseamnă „expirat”?",
+   "a trecut data de pe ambalaj",
+   [
+    "e foarte proaspăt",
+    "e mai gustos",
+    "e nou"
+   ],
+   "Alimentul expirat nu se mănâncă."
+  ],
+  [
+   "Ce semn arată că pâinea s-a stricat?",
+   "petele pufoase",
+   [
+    "coaja aurie și crocantă",
+    "mirosul de pâine caldă",
+    "feliile egale"
+   ],
+   "Petele pufoase sunt mucegai."
+  ],
+  [
+   "Ce faci dacă ți se pare ciudat un aliment?",
+   "îl arăt unui adult",
+   [
+    "îl mănânc repede",
+    "îl gust",
+    "îl ascund"
+   ],
+   "Adultul hotărăște."
+  ],
+  [
+   "Mâncarea stricată ne poate îmbolnăvi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ne poate durea burta."
+  ],
+  [
+   "Ce aliment stă în dulap: făina sau laptele?",
+   "făina",
+   [
+    "laptele",
+    "amândouă",
+    "niciunul"
+   ],
+   "Laptele stă în frigider."
+  ],
+  [
+   "Ce aliment stă în frigider: iaurtul sau orezul?",
+   "iaurtul",
+   [
+    "orezul",
+    "amândouă",
+    "niciunul"
+   ],
+   "Orezul stă în dulap."
+  ],
+  [
+   "Ce verifici înainte să mănânci un iaurt?",
+   "data",
+   [
+    "culoarea lingurii",
+    "forma paharului",
+    "numele colegului"
+   ],
+   "Mă uit la data de pe ambalaj.",
+   "🥛"
+  ],
+  [
+   "Unde punem brânza după ce am mâncat din ea?",
+   "înapoi în frigider",
+   [
+    "pe masă, toată ziua",
+    "pe calorifer",
+    "la soare"
+   ],
+   "Brânza stă la rece."
+  ],
+  [
+   "Ce aliment are capacul umflat și nu se mănâncă?",
+   "conserva",
+   [
+    "mărul",
+    "pâinea proaspătă",
+    "laptele închis"
+   ],
+   "Capacul umflat e un semn de pericol."
+  ]
+ ],
+ "normal": [
+  [
+   "Care sunt semnele că un aliment s-a stricat?",
+   "miros urât, mucegai, altă culoare",
+   [
+    "ambalaj frumos, colorat și strălucitor",
+    "preț mic, la reducere, în magazin",
+    "e rece, fiindcă a stat în frigider"
+   ],
+   "Acestea sunt semnele de stricare."
+  ],
+  [
+   "Ce înseamnă că un iaurt a expirat?",
+   "a trecut data de pe ambalaj",
+   [
+    "e foarte proaspăt și bun de mâncat",
+    "e mai gustos decât altul",
+    "a fost cumpărat chiar azi"
+   ],
+   "Nu îl mai mâncăm."
+  ],
+  [
+   "Se poate strica un aliment chiar înainte de dată?",
+   "da, dacă nu a fost păstrat bine",
+   [
+    "nu, niciodată, data e o promisiune sigură",
+    "doar dacă e foarte scump",
+    "doar dacă e foarte dulce"
+   ],
+   "Păstrarea contează."
+  ],
+  [
+   "Până la dată, alimentul e bun dacă...",
+   "a fost păstrat corect",
+   [
+    "a stat la soare, pe pervaz, toată ziua",
+    "a stat deschis pe masă",
+    "a fost scăpat pe jos"
+   ],
+   "Dacă e păstrat corect, e bun până la dată."
+  ],
+  [
+   "De ce ținem laptele în frigider?",
+   "frigul încetinește microbii",
+   [
+    "ca să devină dulce ca bomboanele",
+    "ca să crească mai mult",
+    "ca să-și schimbe culoarea"
+   ],
+   "Microbii se înmulțesc mai încet la rece."
+  ],
+  [
+   "De ce nu lăsăm mâncarea gătită la căldură mult timp?",
+   "microbii se înmulțesc repede",
+   [
+    "se face mai gustoasă dacă stă mult",
+    "se răcește prea tare",
+    "crește la loc în oală"
+   ],
+   "O punem la frigider."
+  ],
+  [
+   "De ce închidem bine pungile deschise?",
+   "ca să nu se strice repede",
+   [
+    "ca să nu le mai găsim în dulap",
+    "ca să fie mai grele și mai pline",
+    "ca să sune frumos"
+   ],
+   "Așa alimentele rămân bune."
+  ],
+  [
+   "De ce nu gustăm un aliment ca să vedem dacă e stricat?",
+   "ne putem îmbolnăvi",
+   [
+    "nu are gust deloc",
+    "e prea rece",
+    "e interzis să guști orice"
+   ],
+   "Arătăm alimentul unui adult."
+  ],
+  [
+   "Ce greșește Dan: rupe mucegaiul de pe pâine și o mănâncă?",
+   "pâinea mucegăită nu se mănâncă",
+   [
+    "trebuia să rupă mai puțin din pâine",
+    "nu greșește nimic, așa e bine",
+    "trebuia s-o încălzească întâi"
+   ],
+   "Pâinea cu mucegai e stricată."
+  ],
+  [
+   "Ce greșește Mara: lasă iaurtul în ghiozdan toată săptămâna?",
+   "iaurtul trebuie ținut în frigider",
+   [
+    "trebuia să-l pună la soare, pe pervaz",
+    "nu greșește nimic, iaurtul rezistă",
+    "trebuia să-l pună în dulap"
+   ],
+   "Lactatele stau la rece."
+  ],
+  [
+   "Ce greșește Ion: gustă laptele ca să vadă dacă e bun?",
+   "trebuia să citească data și să întrebe",
+   [
+    "trebuia să bea mai mult",
+    "nu greșește nimic",
+    "trebuia să-l miroasă de aproape"
+   ],
+   "Nu gustăm ca să verificăm."
+  ],
+  [
+   "Ce faci dacă găsești o conservă cu capacul umflat?",
+   "o arăt unui adult, nu o deschid",
+   [
+    "o deschid și o gust, să văd dacă e bună",
+    "o mănânc repede",
+    "o ascund în dulap"
+   ],
+   "Capacul umflat e un semn de pericol."
+  ],
+  [
+   "Ce faci după ce mănânci din punga de biscuiți?",
+   "o închid bine",
+   [
+    "o las deschisă",
+    "o arunc plină",
+    "o pun în apă"
+   ],
+   "Pungile deschise le închidem bine."
+  ],
+  [
+   "Unde păstrăm supa rămasă de la prânz?",
+   "în frigider, într-o oală cu capac",
+   [
+    "pe masă, până mâine la prânz",
+    "pe balcon, la soare",
+    "în dulapul cu haine"
+   ],
+   "Mâncarea gătită stă la rece."
+  ],
+  [
+   "Care alimente stau în frigider?",
+   "lapte, iaurt, brânză, carne, ouă",
+   [
+    "făină, orez, paste, conserve închise",
+    "biscuiți și zahăr",
+    "sare și ulei"
+   ],
+   "Lactatele, carnea și ouăle stau la rece."
+  ],
+  [
+   "Care alimente stau în dulap?",
+   "făină, orez, paste, conserve închise",
+   [
+    "lapte, iaurt, brânză și smântână",
+    "carne, pește și ouă crude",
+    "mâncare gătită, caldă"
+   ],
+   "Stau la loc uscat și răcoros."
+  ],
+  [
+   "Ce nu e un semn de stricare?",
+   "ambalajul colorat",
+   [
+    "mirosul urât",
+    "petele de mucegai",
+    "capacul umflat"
+   ],
+   "Ambalajul colorat nu arată stricarea."
+  ],
+  [
+   "Ce semn de stricare vezi la un măr cu pete maro, moi?",
+   "și-a schimbat culoarea",
+   [
+    "e mai proaspăt",
+    "are mai multe vitamine",
+    "nu e niciun semn"
+   ],
+   "Culoarea schimbată arată stricarea."
+  ],
+  [
+   "Ce semn de stricare simți la laptele acru, cu miros urât?",
+   "miroase urât",
+   [
+    "e prea rece",
+    "e prea alb",
+    "are capac"
+   ],
+   "Mirosul urât e un semn."
+  ],
+  [
+   "Ce face un copil la activitate cu un adult?",
+   "caută data pe trei ambalaje",
+   [
+    "gustă trei alimente ca să vadă dacă sunt bune",
+    "aruncă trei pungi la gunoi",
+    "ascunde trei cutii"
+   ],
+   "Apoi spune unde stă fiecare aliment."
+  ],
+  [
+   "Ce spune copilul după ce caută data?",
+   "care aliment stă în frigider și care în dulap",
+   [
+    "care aliment e cel mai scump din bucătărie",
+    "care aliment e cel mai mare",
+    "care aliment îi place"
+   ],
+   "Activitatea din lecție."
+  ],
+  [
+   "Laptele copilului era bun până când?",
+   "până la sfârșitul lunii",
+   [
+    "până ieri dimineață, la micul dejun",
+    "până anul trecut",
+    "pentru totdeauna, fără sfârșit"
+   ],
+   "Copilul a găsit data pe cutie."
+  ],
+  [
+   "Ce faci dacă data de pe iaurt e mâine?",
+   "îl pot mânca azi, dacă e păstrat bine",
+   [
+    "îl arunc imediat, e prea vechi",
+    "îl las până poimâine, pe calorifer",
+    "îl dau pisicii"
+   ],
+   "Până la dată e bun."
+  ],
+  [
+   "Ce faci dacă data de pe iaurt a fost acum o săptămână?",
+   "nu îl mănânc și spun unui adult",
+   [
+    "îl mănânc repede, cât mai e rece",
+    "îl dau unui coleg de bancă",
+    "îl gust puțin, să văd"
+   ],
+   "A expirat."
+  ],
+  [
+   "Ce aliment e mai probabil să se strice repede la căldură?",
+   "carnea",
+   [
+    "orezul crud",
+    "sarea",
+    "zahărul"
+   ],
+   "Carnea stă în frigider."
+  ],
+  [
+   "Ce faci cu o pungă de făină deschisă?",
+   "o închid bine și o pun în dulap",
+   [
+    "o las deschisă pe masă, lângă chiuvetă",
+    "o pun în frigider, lângă apă",
+    "o pun la soare"
+   ],
+   "Făina stă la loc uscat."
+  ],
+  [
+   "Ce faci cu mâncarea rămasă pe masă după cină?",
+   "o pun la frigider, într-un vas cu capac",
+   [
+    "o las pe masă toată noaptea, descoperită",
+    "o pun pe calorifer",
+    "o pun la soare"
+   ],
+   "Nu o lăsăm la căldură."
+  ],
+  [
+   "Ce faci dacă nu poți citi data de pe ambalaj?",
+   "rog un adult să mă ajute",
+   [
+    "ghicesc data și mănânc alimentul",
+    "arunc ambalajul la gunoi",
+    "gust alimentul"
+   ],
+   "Data e scrisă cu cifre mici."
+  ],
+  [
+   "Mucegaiul arată ca niște pete...",
+   "pufoase",
+   [
+    "lucioase ca sticla",
+    "tari ca piatra",
+    "mici ca sarea"
+   ],
+   "Pete pufoase, verzi, albe sau negre."
+  ],
+  [
+   "Ce nu păstrăm în frigider?",
+   "punga de paste nedeschisă",
+   [
+    "laptele",
+    "iaurtul de fructe",
+    "carnea"
+   ],
+   "Pastele uscate stau în dulap."
+  ],
+  [
+   "Ce nu păstrăm în dulap?",
+   "carnea",
+   [
+    "făina",
+    "orezul",
+    "pastele"
+   ],
+   "Carnea stă în frigider."
+  ],
+  [
+   "Un aliment păstrat greșit se poate strica înainte de dată.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea îl păstrăm corect."
+  ],
+  [
+   "Conservele închise stau în dulap sau în cămară.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "La loc uscat și răcoros."
+  ],
+  [
+   "Mâncarea gătită o lăsăm pe masă toată ziua.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "O punem la frigider."
+  ],
+  [
+   "Ce faci dacă un aliment arată bine, dar a trecut data?",
+   "nu îl mănânc",
+   [
+    "îl mănânc dacă arată bine",
+    "îl gust întâi",
+    "îl dau altcuiva"
+   ],
+   "A expirat."
+  ],
+  [
+   "Ce faci dacă un aliment e în termen, dar miroase urât?",
+   "nu îl mănânc și spun unui adult",
+   [
+    "îl mănânc, pentru că data e încă bună",
+    "îl gust puțin, să văd",
+    "îl ascund în dulap"
+   ],
+   "S-a stricat înainte de dată."
+  ],
+  [
+   "Ce poți ajuta acasă după cumpărături?",
+   "să pun iaurtul și laptele în frigider",
+   [
+    "să las sacoșele la soare, pe balcon",
+    "să pun laptele în dulapul cu haine",
+    "să las ouăle pe calorifer"
+   ],
+   "Fiecare aliment la locul lui."
+  ],
+  [
+   "De ce ouăle stau în frigider?",
+   "ca să nu se strice repede",
+   [
+    "ca să clocească pui de găină",
+    "ca să devină dulci",
+    "ca să fie tari ca piatra"
+   ],
+   "Frigul încetinește microbii."
+  ],
+  [
+   "Ce înseamnă „loc uscat și răcoros”?",
+   "un loc fără apă și fără căldură",
+   [
+    "un loc ud și cald, lângă cadă",
+    "un loc la soare, pe pervaz",
+    "un loc cu apă"
+   ],
+   "Așa e dulapul sau cămara."
+  ],
+  [
+   "Ce faci dacă un coleg vrea să mănânce un sandviș cu mucegai?",
+   "îi spun să nu-l mănânce",
+   [
+    "îl las, e treaba lui",
+    "îl încurajez să-l mănânce repede",
+    "mănânc și eu jumătate"
+   ],
+   "Mucegaiul ne poate îmbolnăvi."
+  ],
+  [
+   "Ce faci dacă te doare burta după ce ai mâncat ceva?",
+   "spun imediat unui adult",
+   [
+    "tac și mai mănânc puțin, să treacă",
+    "mă joc în continuare",
+    "mănânc dulciuri"
+   ],
+   "Adultul te ajută."
+  ],
+  [
+   "Câte semne de stricare ai învățat: miros, mucegai, culoare, capac umflat?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "cinci"
+   ],
+   "Patru semne."
+  ],
+  [
+   "Ce înseamnă regula „Expirat sau mucegăit – nu mănânc”?",
+   "nu mâncăm ce e expirat sau mucegăit",
+   [
+    "mâncăm orice, oricând",
+    "mâncăm doar ce e expirat",
+    "mâncăm repede ce e mucegăit"
+   ],
+   "Regula alimentelor sigure."
+  ],
+  [
+   "Brânza se păstrează pe calorifer.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Brânza stă în frigider."
+  ],
+  [
+   "Petele pufoase de pe pâine sunt vitamine.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sunt mucegai."
+  ],
+  [
+   "Ce face un adult când citește data?",
+   "ne spune dacă alimentul mai e bun",
+   [
+    "ne spune cât a costat alimentul la magazin",
+    "ne spune o glumă",
+    "nu ne spune nimic"
+   ],
+   "Data ne arată până când alimentul e bun."
+  ],
+  [
+   "Unde păstrăm smântâna?",
+   "în frigider",
+   [
+    "în dulapul cu orez și făină",
+    "pe pervaz, la soare",
+    "pe raftul cu cărți"
+   ],
+   "Lactatele stau la rece."
+  ],
+  [
+   "Ce aliment trebuie pus repede în frigider după cumpărături?",
+   "carnea",
+   [
+    "punga de paste uscate",
+    "punga de orez",
+    "conserva închisă"
+   ],
+   "Carnea se strică repede la cald.",
+   "🍗"
+  ],
+  [
+   "Ce culoare are mucegaiul de pe o brânză stricată?",
+   "verde sau negru",
+   [
+    "auriu strălucitor, ca o medalie",
+    "roz cu dungi albastre",
+    "transparent ca apa"
+   ],
+   "Petele pufoase sunt mucegai."
+  ],
+  [
+   "Ce faci dacă ouăle din frigider au data trecută?",
+   "le arăt unui adult",
+   [
+    "le fierb și le mănânc repede",
+    "le pun în ghiozdan",
+    "le dau colegilor"
+   ],
+   "Ouăle expirate nu se mănâncă.",
+   "🥚"
+  ],
+  [
+   "Ce faci cu un borcan de dulceață deschis?",
+   "îl închid",
+   [
+    "îl las deschis pe masă",
+    "îl pun la soare, fără capac",
+    "îl dau pisicii să-l lingă"
+   ],
+   "Borcanele deschise le închidem bine."
+  ],
+  [
+   "Ce citești pe cutia de biscuiți înainte să-i mănânci?",
+   "data",
+   [
+    "lista de jucării din reclamă",
+    "numele desenului animat",
+    "numărul de telefon al fabricii"
+   ],
+   "Mă uit la data de pe ambalaj."
+  ],
+  [
+   "Cine hotărăște dacă un aliment ciudat se mai mănâncă?",
+   "un adult",
+   [
+    "eu, după ce îl gust puțin",
+    "fratele mai mic",
+    "colegul de bancă"
+   ],
+   "Arată-i alimentul unui adult."
+  ],
+  [
+   "Ce faci cu iaurtul după ce ai mâncat jumătate?",
+   "îl închid și îl pun în frigider",
+   [
+    "îl las pe masă până mâine seară",
+    "îl pun pe calorifer, să nu se răcească",
+    "îl pun în ghiozdan"
+   ],
+   "Lactatele deschise stau la rece."
+  ],
+  [
+   "Ce faci cu o banană înnegrită și cu miros urât?",
+   "o arăt unui adult",
+   [
+    "o mănânc repede, cât mai e bună",
+    "o gust puțin",
+    "o dau unui coleg"
+   ],
+   "Culoarea și mirosul arată stricarea.",
+   "🍌"
+  ],
+  [
+   "Mâncarea stricată poate arăta uneori normal.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea ne uităm și la dată."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce nu se potrivește: lapte, iaurt, brânză, orez?",
+   "orez",
+   [
+    "lapte",
+    "iaurt",
+    "brânză"
+   ],
+   "Orezul stă în dulap; celelalte în frigider."
+  ],
+  [
+   "Ce nu se potrivește: făină, paste, orez, carne?",
+   "carne",
+   [
+    "făină",
+    "paste",
+    "orez"
+   ],
+   "Carnea stă în frigider; celelalte în dulap."
+  ],
+  [
+   "Ce nu se potrivește la semne de stricare: miros urât, mucegai, capac umflat, ambalaj nou?",
+   "ambalaj nou",
+   [
+    "miros urât",
+    "mucegai",
+    "capac umflat"
+   ],
+   "Ambalajul nou nu e un semn de stricare."
+  ],
+  [
+   "Ce nu se potrivește la regula alimentelor sigure: mă uit la dată, nu gust, întreb un adult, mănânc mucegaiul?",
+   "mănânc mucegaiul",
+   [
+    "mă uit la dată",
+    "nu gust ca să verific",
+    "întreb un adult"
+   ],
+   "Mucegaiul nu se mănâncă."
+  ],
+  [
+   "Data de pe iaurt e 10 mai. Azi e 12 mai. Ce faci?",
+   "nu îl mănânc, a expirat",
+   [
+    "îl mănânc, mai e bun două zile",
+    "îl gust puțin, să văd",
+    "îl dau colegului"
+   ],
+   "Data a trecut cu 2 zile."
+  ],
+  [
+   "Data de pe lapte e 20 iunie. Azi e 15 iunie. Laptele...",
+   "mai e bun, dacă a fost păstrat corect",
+   [
+    "a expirat de mult, de o lună",
+    "e stricat sigur, se aruncă",
+    "nu se mai bea niciodată"
+   ],
+   "Mai sunt 5 zile până la dată."
+  ],
+  [
+   "Data de pe brânză e 8 martie. Azi e 3 martie. Câte zile mai e bună?",
+   "5",
+   [
+    "3",
+    "8",
+    "11"
+   ],
+   "8 - 3 = 5."
+  ],
+  [
+   "Iaurtul expiră pe 14, azi e 11. Câte zile mai are?",
+   "3",
+   [
+    "11",
+    "14",
+    "4"
+   ],
+   "14 - 11 = 3."
+  ],
+  [
+   "Ai trei alimente: lapte, orez, ouă. Câte merg în frigider?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Laptele și ouăle merg în frigider."
+  ],
+  [
+   "De ce un iaurt în termen se poate strica dacă stă la soare?",
+   "căldura ajută microbii să se înmulțească",
+   [
+    "soarele îi dă vitamine și îl face mai bun",
+    "soarele îl face mai proaspăt",
+    "nu se strică"
+   ],
+   "Păstrarea corectă contează."
+  ],
+  [
+   "Ce greșește Vlad: lasă supa pe aragaz toată noaptea, fără capac?",
+   "trebuia pusă la frigider, cu capac",
+   [
+    "a pus prea multă sare în supă",
+    "nu greșește nimic",
+    "trebuia s-o pună la soare"
+   ],
+   "Mâncarea gătită nu stă la căldură."
+  ],
+  [
+   "Ce greșește Bianca: pune făina în frigider, lângă apă?",
+   "făina stă în dulap, la loc uscat",
+   [
+    "trebuia s-o pună la soare, pe balcon",
+    "nu greșește nimic, e bine",
+    "trebuia s-o ude cu apă"
+   ],
+   "Făina stă la uscat."
+  ],
+  [
+   "Ce greșește Andrei: vede că laptele a expirat, dar îl bea pentru că „arată bine”?",
+   "laptele expirat nu se bea",
+   [
+    "trebuia să-l bea mai repede, cât e rece",
+    "nu greșește nimic, arăta bine",
+    "trebuia să-l încălzească întâi"
+   ],
+   "Data contează."
+  ],
+  [
+   "De ce data și semnele de stricare trebuie verificate amândouă?",
+   "un aliment se poate strica și înainte de dată",
+   [
+    "data nu contează deloc, doar mirosul",
+    "semnele nu contează, doar data",
+    "doar prețul contează"
+   ],
+   "Verificăm și data, și semnele."
+  ],
+  [
+   "Care e ordinea bună când vrei să mănânci un iaurt?",
+   "verific data și semnele, apoi mănânc",
+   [
+    "mănânc, apoi mă uit la dată",
+    "gust, apoi citesc data",
+    "îl pun la soare, apoi mănânc"
+   ],
+   "Întâi verific."
+  ],
+  [
+   "Care listă e păstrată corect?",
+   "lapte în frigider, orez în dulap",
+   [
+    "lapte în dulap, orez în frigider",
+    "carne pe masă, ouă la soare",
+    "brânză pe calorifer"
+   ],
+   "Fiecare aliment la locul lui."
+  ],
+  [
+   "Care listă e păstrată greșit?",
+   "carne în dulap, făină în frigider",
+   [
+    "lapte și ouă în frigider",
+    "paste și orez în dulap, la uscat",
+    "conserve închise în cămară"
+   ],
+   "Carnea la rece, făina la uscat."
+  ],
+  [
+   "Ce s-ar întâmpla dacă am ține carnea pe masă câteva zile?",
+   "s-ar strica și ne-ar îmbolnăvi",
+   [
+    "ar fi mai gustoasă și mai fragedă",
+    "ar crește",
+    "nimic"
+   ],
+   "Carnea stă în frigider."
+  ],
+  [
+   "Ce afirmație e adevărată?",
+   "Frigul încetinește microbii din mâncare.",
+   [
+    "Frigul face microbii mai mulți și mai mari.",
+    "Căldura păstrează mâncarea.",
+    "Microbii se văd cu ochiul liber."
+   ],
+   "De aceea avem frigider."
+  ],
+  [
+   "Ce afirmație e falsă?",
+   "Dacă rupi mucegaiul, pâinea e bună.",
+   [
+    "Mucegaiul arată că pâinea s-a stricat.",
+    "Laptele stă în frigider.",
+    "Conserva umflată nu se mănâncă."
+   ],
+   "Pâinea mucegăită nu se mănâncă."
+  ],
+  [
+   "Ce lipsește din regula alimentelor sigure: mă uit la dată, expirat sau mucegăit – nu mănânc, nu gust ca să verific, ___?",
+   "lactate, carne, ouă – în frigider",
+   [
+    "toate alimentele la soare",
+    "mănânc repede tot ce găsesc în frigider",
+    "gust tot ce găsesc"
+   ],
+   "Ultima regulă de pe cartonaș."
+  ],
+  [
+   "De ce conserva cu capacul umflat e periculoasă?",
+   "e un semn că s-a stricat",
+   [
+    "e mai plină cu mâncare decât celelalte",
+    "e mai nouă",
+    "e mai bună"
+   ],
+   "Capacul umflat e un semn de stricare."
+  ],
+  [
+   "De ce trebuie un adult să citească data alături de tine?",
+   "data e scrisă cu cifre mici",
+   [
+    "adultul știe prețul",
+    "adultul vrea să mănânce",
+    "nu trebuie"
+   ],
+   "Te ajută să o găsești și să o citești."
+  ],
+  [
+   "Ce faci dacă găsești în frigider o oală cu mâncare veche de multe zile?",
+   "o arăt unui adult, nu o mănânc",
+   [
+    "o încălzesc bine și o mănânc toată",
+    "o gust",
+    "o las acolo și nu spun"
+   ],
+   "Mâncarea veche se poate strica."
+  ],
+  [
+   "Ce faci dacă un coleg îți dă un iaurt cu data trecută?",
+   "nu îl mănânc și îi explic că a expirat",
+   [
+    "îl mănânc repede, ca să nu-l supăr pe coleg",
+    "îl gust",
+    "îl ascund în bancă"
+   ],
+   "Iaurtul expirat nu se mănâncă."
+  ],
+  [
+   "Ce face un copil care ajută bine la bucătărie după cumpărături?",
+   "pune fiecare aliment la locul lui",
+   [
+    "pune tot în dulap",
+    "lasă totul pe masă",
+    "pune tot la soare"
+   ],
+   "Fiecare aliment la locul lui."
+  ],
+  [
+   "Ce legătură e între microbi și mâncarea stricată?",
+   "microbii se înmulțesc și o strică",
+   [
+    "microbii o fac mai bună și mai gustoasă",
+    "nu e nicio legătură",
+    "microbii o fac dulce"
+   ],
+   "De aceea mâncarea se strică."
+  ],
+  [
+   "De ce mâncarea gătită stă într-un vas cu capac?",
+   "ca să se păstreze bine",
+   [
+    "ca să fie mai grea",
+    "ca să nu se vadă",
+    "ca să se încălzească"
+   ],
+   "Capacul o protejează."
+  ],
+  [
+   "Pâinea are o pată mică de mucegai. Ce faci cu toată pâinea?",
+   "nu o mănânc și o arăt unui adult",
+   [
+    "tai pata și mănânc restul pâinii, liniștit",
+    "o gust",
+    "o pun la soare să se usuce"
+   ],
+   "Pâinea mucegăită nu se mănâncă."
+  ],
+  [
+   "Ce s-ar întâmpla dacă am lăsa iaurtul în ghiozdan toată ziua, vara?",
+   "s-ar putea strica",
+   [
+    "ar fi mai proaspăt",
+    "ar avea mai multe vitamine",
+    "nimic"
+   ],
+   "Căldura strică lactatele."
+  ],
+  [
+   "Ce verifici la o conservă înainte s-o deschidă un adult?",
+   "data și dacă are capacul umflat",
+   [
+    "culoarea etichetei și desenul de pe ea",
+    "cât costă",
+    "cât de grea e"
+   ],
+   "Data și semnele."
+  ],
+  [
+   "Ce greșește Sara: ține ouăle pe pervaz, la soare?",
+   "ouăle stau în frigider",
+   [
+    "trebuia să le pună în apă",
+    "nu greșește nimic",
+    "trebuia să le pună în ghiozdan"
+   ],
+   "Ouăle stau la rece."
+  ],
+  [
+   "De ce nu mirosim alimentul de foarte aproape ca să verificăm?",
+   "e mai sigur să-l arătăm unui adult",
+   [
+    "mirosul nu spune nimic despre mâncare",
+    "mirosul face alimentul stricat",
+    "nu contează deloc"
+   ],
+   "Adultul verifică."
+  ],
+  [
+   "Ce înseamnă „alimente sigure”?",
+   "alimente în termen, păstrate corect",
+   [
+    "cele mai scumpe din tot magazinul",
+    "cele mai dulci",
+    "cele din reclame"
+   ],
+   "Regula alimentelor sigure."
+  ],
+  [
+   "Ce faci dacă găsești biscuiți fără dată pe ambalaj?",
+   "îi arăt unui adult",
+   [
+    "îi mănânc repede",
+    "îi gust",
+    "îi împart cu colegii"
+   ],
+   "Adultul hotărăște."
+  ],
+  [
+   "Ce faci dacă la magazin vezi un iaurt cu data trecută?",
+   "îl arăt adultului și nu îl cumpărăm",
+   [
+    "îl cumpărăm repede, că e mai ieftin",
+    "îl mâncăm acolo",
+    "îl ascundem"
+   ],
+   "Iaurtul expirat nu se cumpără."
+  ],
+  [
+   "Câte alimente stau în dulap din: făină, lapte, paste, ouă, orez?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Făina, pastele și orezul."
+  ],
+  [
+   "Câte alimente stau în frigider din: brânză, carne, orez, iaurt?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Brânza, carnea și iaurtul."
+  ],
+  [
+   "Ce face diferența dintre un aliment bun și unul expirat?",
+   "data de pe ambalaj",
+   [
+    "culoarea ambalajului",
+    "prețul",
+    "magazinul"
+   ],
+   "Data arată până când e bun."
+  ],
+  [
+   "Ce ai putea spune unui frate mic care vrea să guste din toate cutiile?",
+   "„Nu gusta! Întreabă un adult.”",
+   [
+    "„Gustă tot!”",
+    "„Mănâncă repede!”",
+    "„Ascunde-te!”"
+   ],
+   "Nu gustăm ca să verificăm."
+  ],
+  [
+   "Ce aliment din frigider poate fi pus înapoi după masă?",
+   "brânza, într-un vas închis",
+   [
+    "brânza, pe masă toată ziua",
+    "laptele, pe calorifer",
+    "carnea, la soare"
+   ],
+   "Lactatele stau la rece, închise."
+  ],
+  [
+   "De ce pastele uscate nu stau în frigider?",
+   "se păstrează bine la loc uscat",
+   [
+    "pastele se topesc la rece ca înghețata",
+    "pastele cresc la rece",
+    "nu e voie"
+   ],
+   "Stau în dulap."
+  ],
+  [
+   "O cutie de lapte e deschisă de multe zile și miroase urât. Ce faci?",
+   "nu o beau și o arăt unui adult",
+   [
+    "o beau repede, până nu se strică de tot",
+    "o gust",
+    "o pun în dulap"
+   ],
+   "Mirosul urât arată stricarea."
+  ],
+  [
+   "Dacă azi e 1 și iaurtul expiră pe 1, ce faci?",
+   "îl pot mânca azi",
+   [
+    "îl mănânc abia peste o săptămână",
+    "îl arunc, deși e încă în termen",
+    "îl pun la soare"
+   ],
+   "Până la dată e bun."
+  ],
+  [
+   "Ce face un adult dacă cineva a mâncat ceva stricat și îl doare burta?",
+   "cere ajutor la medic",
+   [
+    "nu face nimic",
+    "îi dă dulciuri",
+    "îi dă mai multă mâncare stricată"
+   ],
+   "Medicul ajută."
+  ],
+  [
+   "Alimentele se pot strica și înainte de dată, dacă stau la cald.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Păstrarea corectă contează."
+  ],
+  [
+   "Data de pe ambalaj nu e importantă dacă alimentul arată bine.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Expiratul nu se mănâncă."
+  ],
+  [
+   "Mâncarea gătită se pune la frigider, într-un vas cu capac.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa se păstrează bine."
+  ],
+  [
+   "Gustul ne spune sigur dacă alimentul e bun.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu gustăm; întrebăm un adult."
+  ],
+  [
+   "Ce nu se potrivește: frigider, dulap, cămară, calorifer?",
+   "calorifer",
+   [
+    "frigider",
+    "dulap",
+    "cămară"
+   ],
+   "Pe calorifer nu păstrăm alimente."
+  ],
+  [
+   "Ce nu se potrivește la alimentele din frigider: ouă, carne, iaurt, făină?",
+   "făină",
+   [
+    "ouă",
+    "carne",
+    "iaurt"
+   ],
+   "Făina stă în dulap."
+  ],
+  [
+   "Ce greșește Ana: pune conserva umflată înapoi în dulap?",
+   "trebuia s-o arate unui adult",
+   [
+    "a pus-o prea sus în dulap",
+    "nu greșește nimic, conserva e bună",
+    "trebuia s-o deschidă și s-o guste"
+   ],
+   "Capacul umflat e un semn de stricare."
+  ],
+  [
+   "Ai cumpărat lapte, orez, brânză și paste. Câte merg în dulap?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Orezul și pastele merg în dulap."
+  ],
+  [
+   "Ce poate face o familie ca mâncarea să nu se strice?",
+   "o păstrează corect",
+   [
+    "o lasă la soare, pe pervaz",
+    "o ține deschisă, să respire",
+    "o mută des dintr-un loc în altul"
+   ],
+   "Fiecare aliment la locul lui."
+  ],
+  [
+   "De ce brânza stricată nu se mai poate „repara”?",
+   "microbii s-au înmulțit în ea",
+   [
+    "brânza se repară dacă o speli",
+    "o pui la soare și se face bună",
+    "o pui în frigider și se face nouă"
+   ],
+   "Alimentul stricat nu se mai mănâncă."
+  ],
+  [
+   "Care dintre aceste propoziții nu este adevărată?",
+   "Data nu contează dacă alimentul miroase bine.",
+   [
+    "Termenul de valabilitate e scris pe ambalaj.",
+    "Mucegaiul se vede ca niște pete pufoase.",
+    "Ouăle stau în frigider."
+   ],
+   "Data contează mereu."
+  ]
+ ]
+}

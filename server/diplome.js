@@ -26,12 +26,12 @@ function verificaUnitati(studentId, lessons) {
   const noi = [];
   const vazute = new Set();
   for (const id of new Set(lessons)) {
-    const l = C.lectii.get(id);
+    const l = C.lectie(id);
     if (!l || vazute.has(l.cheieUnitate)) continue;
     vazute.add(l.cheieUnitate);
     const key = `unitate:${l.cheieUnitate}`;
     if (one('SELECT 1 FROM diplomas WHERE student_id = ? AND key = ?', studentId, key)) continue;
-    const ids = C.unitati.get(l.cheieUnitate);
+    const ids = C.unitate(l.cheieUnitate);
     const r = all(`SELECT lesson, COUNT(*) AS n, SUM(correct) AS ok FROM answers WHERE student_id = ? AND lesson IN (${ids.map(() => '?').join(',')}) GROUP BY lesson`, studentId, ...ids);
     const stiute = r.filter((x) => x.n >= PRAG.minim && x.ok / x.n >= PRAG.procent).length;
     if (stiute < ids.length) continue;

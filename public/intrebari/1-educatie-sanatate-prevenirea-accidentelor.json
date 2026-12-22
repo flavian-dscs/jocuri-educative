@@ -1,0 +1,1653 @@
+{
+ "id": "1-educatie-sanatate-prevenirea-accidentelor",
+ "titlu": "Cum previn accidentele acasă, la școală și pe stradă",
+ "clasa": 1,
+ "materie": "educatie-sanatate",
+ "usor": [
+  [
+   "Unde se pot întâmpla accidente?",
+   "acasă, la școală și pe stradă",
+   [
+    "doar în pădure, foarte departe",
+    "doar pe lună, niciodată aici",
+    "doar în filme, la televizor"
+   ],
+   "Le putem preveni dacă suntem atenți."
+  ],
+  [
+   "Putem preveni accidentele?",
+   "da",
+   [
+    "nu, niciodată, se întâmplă oricum",
+    "doar adulții pot, copiii nu",
+    "doar dacă stăm toată ziua în pat"
+   ],
+   "Suntem atenți și respectăm regulile."
+  ],
+  [
+   "Cine este Trusi în această lecție?",
+   "trusa de prim ajutor",
+   [
+    "un semafor care vorbește",
+    "o minge de fotbal",
+    "un câine de pază"
+   ],
+   "Trusi ajută când ne lovim.",
+   "🩹"
+  ],
+  [
+   "Când îi place cel mai mult lui Trusi?",
+   "când nu e nevoie de el",
+   [
+    "când toți copiii se lovesc",
+    "când e folosită toată ziua",
+    "când se rup bandajele"
+   ],
+   "Asta înseamnă că nu s-a lovit nimeni."
+  ],
+  [
+   "Prizele sunt...",
+   "periculoase, nu jucării",
+   [
+    "jucării bune pentru copii mici",
+    "locuri bune pentru creioane",
+    "cutii cu bomboane"
+   ],
+   "Nu băgăm nimic în priză.",
+   "🔌"
+  ],
+  [
+   "Ce faci cu o priză?",
+   "nu bag nimic în ea",
+   [
+    "bag o agrafă în ea, să văd ce face",
+    "o ating cu mâinile ude",
+    "bag un creion în ea"
+   ],
+   "Prizele nu sunt jucării.",
+   "🔌"
+  ],
+  [
+   "Atingem aparatele electrice cu mâinile ude?",
+   "nu",
+   [
+    "da, e mai ușor",
+    "da, dacă ne grăbim",
+    "da, după baie"
+   ],
+   "Apa și curentul sunt periculoase împreună."
+  ],
+  [
+   "Cine folosește aragazul și cuptorul?",
+   "adulții",
+   [
+    "copiii mici, singuri",
+    "oricine trece prin bucătărie",
+    "pisica din casă"
+   ],
+   "Le lăsăm pe seama adulților.",
+   "🔥"
+  ],
+  [
+   "Bunica gătește la aragaz. Unde te joci?",
+   "în altă cameră",
+   [
+    "lângă aragaz, să văd ce face",
+    "pe blatul din bucătărie",
+    "între oalele fierbinți"
+   ],
+   "Nu ne jucăm în bucătărie când se gătește."
+  ],
+  [
+   "Oalele fierbinți le lăsăm pe seama...",
+   "adulților",
+   [
+    "copiilor mici",
+    "fratelui de trei ani",
+    "pisicii"
+   ],
+   "Ne putem frige."
+  ],
+  [
+   "Ne cățărăm pe fereastră?",
+   "nu",
+   [
+    "da, ca să vedem mai bine",
+    "da, dacă e deschisă",
+    "da, cu un scaun"
+   ],
+   "Putem cădea.",
+   "🪟"
+  ],
+  [
+   "Ne cățărăm pe balcon sau pe mobilă?",
+   "nu",
+   [
+    "da, e o aventură",
+    "da, dacă nu ne vede nimeni",
+    "da, ca să luăm ceva de sus"
+   ],
+   "Putem cădea și ne putem lovi."
+  ],
+  [
+   "Cine folosește cuțitele?",
+   "doar adulții",
+   [
+    "copiii mici, la joacă",
+    "oricine, oricând",
+    "frații mai mici"
+   ],
+   "Cuțitele pot tăia.",
+   "🔪"
+  ],
+  [
+   "Cine folosește chibriturile?",
+   "doar adulții",
+   [
+    "copiii, ca să se joace",
+    "oricine găsește cutia",
+    "frații mici"
+   ],
+   "Focul e periculos."
+  ],
+  [
+   "Pe holul școlii...",
+   "mergem",
+   [
+    "alergăm cât putem de repede",
+    "ne împingem în joacă",
+    "ne punem piedică"
+   ],
+   "Pe hol e aglomerat."
+  ],
+  [
+   "Cum coborâm scările la școală?",
+   "încet, ținându-ne de balustradă",
+   [
+    "alergând, ca să ajungem primii",
+    "sărind câte două trepte",
+    "împingându-i pe cei din față"
+   ],
+   "Treaptă cu treaptă."
+  ],
+  [
+   "Ne punem piedică în joacă?",
+   "nu",
+   [
+    "da, e amuzant",
+    "da, doar la prieteni",
+    "da, în pauză"
+   ],
+   "Ne putem răni."
+  ],
+  [
+   "Ne legănăm pe scaun?",
+   "nu",
+   [
+    "da, e distractiv",
+    "da, dacă suntem plictisiți",
+    "da, la ore"
+   ],
+   "Putem cădea pe spate.",
+   "🪑"
+  ],
+  [
+   "Când duci foarfeca, ții vârful...",
+   "în jos",
+   [
+    "spre colegi",
+    "în sus, spre tavan",
+    "spre fața ta"
+   ],
+   "Așa nu rănim pe nimeni.",
+   "✂️"
+  ],
+  [
+   "Unde putem alerga?",
+   "în curte, la sport sau în parc",
+   [
+    "pe holul școlii aglomerat",
+    "pe scări",
+    "în clasă, printre bănci"
+   ],
+   "Unde e loc."
+  ],
+  [
+   "De ce nu alergăm pe hol?",
+   "e aglomerat",
+   [
+    "holul e prea frumos",
+    "holul e al profesorilor",
+    "nu avem voie să ne mișcăm deloc"
+   ],
+   "Ne putem ciocni de alții."
+  ],
+  [
+   "Pe stradă mergem pe...",
+   "trotuar",
+   [
+    "carosabil, printre mașini",
+    "marginea bordurii, în echilibru",
+    "mijlocul drumului"
+   ],
+   "Trotuarul e pentru pietoni.",
+   "🚶"
+  ],
+  [
+   "Pe stradă îl ținem de mână pe...",
+   "adultul care ne însoțește",
+   [
+    "un necunoscut de lângă noi",
+    "un câine care trece",
+    "nimeni"
+   ],
+   "Ne ține în siguranță."
+  ],
+  [
+   "Unde traversăm strada?",
+   "pe trecerea de pietoni",
+   [
+    "printre mașinile parcate",
+    "unde vrem noi, oriunde",
+    "în curbă"
+   ],
+   "Trecerea de pietoni e locul sigur.",
+   "🚸"
+  ],
+  [
+   "La semafor, trecem doar la omulețul...",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "albastru"
+   ],
+   "Omulețul verde ne arată că putem trece.",
+   "🚦"
+  ],
+  [
+   "Înainte să traversăm, ne uităm la stânga, la dreapta și...",
+   "iar la stânga",
+   [
+    "la cer",
+    "în jos, la pantofi",
+    "în spate"
+   ],
+   "Stânga, dreapta, stânga."
+  ],
+  [
+   "Unde ne jucăm cu mingea?",
+   "în parc sau pe terenul de joacă",
+   [
+    "pe stradă, printre mașini",
+    "printre mașinile parcate",
+    "pe trotuar, lângă drum"
+   ],
+   "Nu ne jucăm pe stradă.",
+   "⚽"
+  ],
+  [
+   "Ce purtăm când mergem cu bicicleta?",
+   "cască",
+   [
+    "papuci de casă",
+    "nimic pe cap",
+    "o pălărie de soare"
+   ],
+   "Casca ne apără capul.",
+   "🚲"
+  ],
+  [
+   "Pe role purtăm...",
+   "cască",
+   [
+    "ochelari de soare doar",
+    "fular lung",
+    "nimic"
+   ],
+   "Casca ne protejează.",
+   "🛼"
+  ],
+  [
+   "Seara purtăm ceva...",
+   "reflectorizant",
+   [
+    "negru, ca să nu ne vadă nimeni",
+    "foarte lung",
+    "moale"
+   ],
+   "Strălucește în lumina farurilor."
+  ],
+  [
+   "Lucrul reflectorizant strălucește în lumina...",
+   "farurilor",
+   [
+    "lunii pline",
+    "lumânărilor",
+    "stelelor"
+   ],
+   "Așa ne văd șoferii."
+  ],
+  [
+   "Te-ai lovit la joacă. Ce faci?",
+   "spun unui adult",
+   [
+    "mă ascund ca să nu afle nimeni",
+    "nu spun nimănui",
+    "continui să mă joc"
+   ],
+   "Adultul te ajută."
+  ],
+  [
+   "Ce faci la activitate cu un părinte?",
+   "o vânătoare de pericole prin casă",
+   [
+    "o vânătoare de bomboane",
+    "un concurs de alergat prin casă",
+    "o petrecere"
+   ],
+   "Găsiți trei locuri periculoase."
+  ],
+  [
+   "Câte locuri periculoase găsiți la activitate?",
+   "trei",
+   [
+    "unul",
+    "zece",
+    "niciunul"
+   ],
+   "Și câte o regulă pentru fiecare."
+  ],
+  [
+   "Ce locuri periculoase a găsit copilul?",
+   "priza, aragazul și fereastra",
+   [
+    "patul, perna și pătura",
+    "cartea, caietul și creionul",
+    "jucăria, mingea și păpușa"
+   ],
+   "Și a făcut câte o regulă."
+  ],
+  [
+   "Prizele și firele electrice nu sunt jucării.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Nu băgăm nimic în priză."
+  ],
+  [
+   "Putem alerga pe scări la școală.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Coborâm încet, ținându-ne de balustradă."
+  ],
+  [
+   "Pe bicicletă purtăm mereu cască.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Casca ne apără capul."
+  ],
+  [
+   "Putem să ne jucăm cu mingea pe stradă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ne jucăm în parc."
+  ],
+  [
+   "Ce poate face un copil în bucătărie când se gătește?",
+   "să stea departe de aragaz",
+   [
+    "să se cațere pe blat",
+    "să atingă oalele",
+    "să se joace lângă cuptor"
+   ],
+   "Lăsăm aragazul adulților."
+  ],
+  [
+   "Ce faci dacă mingea ți-a fugit în stradă?",
+   "chem un adult",
+   [
+    "fug repede după ea",
+    "mă arunc după ea printre mașini",
+    "o las și traversez fără să mă uit"
+   ],
+   "Adultul o recuperează în siguranță."
+  ],
+  [
+   "Ce faci dacă vezi un fir electric rupt?",
+   "nu îl ating și spun unui adult",
+   [
+    "îl ating să văd ce e",
+    "mă joc cu el",
+    "îl trag tare"
+   ],
+   "E foarte periculos."
+  ],
+  [
+   "Ce faci dacă vezi chibrituri pe masă?",
+   "nu mă joc cu ele",
+   [
+    "aprind unul să văd",
+    "le iau în cameră",
+    "le dau fratelui mic"
+   ],
+   "Chibriturile sunt doar pentru adulți."
+  ],
+  [
+   "De ce ne ținem de balustradă?",
+   "ca să nu cădem",
+   [
+    "ca să alergăm mai repede",
+    "ca s-o lustruim",
+    "ca să ne legănăm"
+   ],
+   "Balustrada ne ajută să coborâm sigur."
+  ],
+  [
+   "Ce faci cu foarfeca pe care o duci în clasă?",
+   "o țin cu vârful în jos",
+   [
+    "o ridic spre colegi",
+    "o arunc unui coleg",
+    "fug cu ea"
+   ],
+   "Așa nu rănești pe nimeni."
+  ],
+  [
+   "De ce purtăm ceva reflectorizant seara?",
+   "ca să ne vadă șoferii",
+   [
+    "ca să fim mai frumoși",
+    "ca să nu ne fie frig",
+    "ca să nu ne vadă nimeni"
+   ],
+   "Strălucește în lumina farurilor."
+  ],
+  [
+   "Unde e bine să te joci după școală?",
+   "pe terenul de joacă",
+   [
+    "în parcarea blocului",
+    "pe marginea drumului",
+    "pe carosabil"
+   ],
+   "Pe terenul de joacă suntem în siguranță."
+  ],
+  [
+   "Ce nu facem cu mâinile ude?",
+   "nu atingem aparatele electrice",
+   [
+    "nu ne spălăm pe față",
+    "nu ne ștergem cu prosopul",
+    "nu bem apă"
+   ],
+   "Apa și curentul sunt periculoase."
+  ],
+  [
+   "Ce faci dacă un coleg aleargă pe hol?",
+   "îi spun că pe hol mergem",
+   [
+    "alerg și eu după el",
+    "îi pun piedică",
+    "îl împing"
+   ],
+   "Pe hol mergem, nu alergăm."
+  ],
+  [
+   "Ce faci înainte să traversezi?",
+   "mă opresc și mă uit",
+   [
+    "fug cât pot de repede",
+    "închid ochii",
+    "mă uit doar la telefon"
+   ],
+   "Stânga, dreapta, stânga."
+  ],
+  [
+   "Ce faci după ce te-ai spălat pe mâini, înainte să aprinzi lumina?",
+   "mă șterg",
+   [
+    "ating întrerupătorul cu mâinile ude",
+    "stropesc priza cu apă",
+    "nu mă șterg deloc"
+   ],
+   "Mâinile ude și curentul nu se împacă."
+  ],
+  [
+   "Unde stai când tata scoate tava din cuptor?",
+   "departe",
+   [
+    "chiar lângă cuptor, să miros",
+    "între el și cuptor",
+    "pe blatul din bucătărie"
+   ],
+   "Tava e fierbinte."
+  ],
+  [
+   "Cum stăm pe scaun la ore?",
+   "drept",
+   [
+    "legănându-ne pe spate",
+    "în picioare, pe scaun",
+    "cu un picior pe bancă"
+   ],
+   "Nu ne legănăm pe scaun."
+  ],
+  [
+   "Ce faci cu jucăriile de pe scări?",
+   "le strâng",
+   [
+    "le las acolo, să se joace alții",
+    "le arunc pe trepte",
+    "sar peste ele"
+   ],
+   "Ne putem împiedica de ele."
+  ],
+  [
+   "Ce faci cu creionul ascuțit când mergi?",
+   "îl țin cu vârful în jos",
+   [
+    "îl țin spre ochii colegilor",
+    "fug cu el în mână",
+    "îl arunc în sus"
+   ],
+   "Ca la foarfecă."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce nu băgăm nimic în priză?",
+   "ne putem electrocuta",
+   [
+    "priza se poate strica și costă mult",
+    "priza devine murdară",
+    "priza se supără"
+   ],
+   "Curentul electric e periculos."
+  ],
+  [
+   "De ce nu atingem aparatele electrice cu mâinile ude?",
+   "apa conduce curentul",
+   [
+    "apa le face să strălucească",
+    "mâinile ude alunecă",
+    "aparatele se ud"
+   ],
+   "Apa și curentul sunt un pericol."
+  ],
+  [
+   "De ce nu ne jucăm în bucătărie când se gătește?",
+   "ne putem frige",
+   [
+    "bucătăria e prea mică pentru joacă",
+    "mâncarea se supără",
+    "nu e frumos"
+   ],
+   "Aragazul și oalele sunt fierbinți."
+  ],
+  [
+   "De ce nu ne cățărăm pe ferestre?",
+   "putem cădea",
+   [
+    "geamul se murdărește",
+    "ne văd vecinii",
+    "nu se vede afară"
+   ],
+   "Căderea de la fereastră e foarte periculoasă."
+  ],
+  [
+   "Ce greșește Dan: bagă un creion în priză?",
+   "se poate electrocuta",
+   [
+    "creionul se strică",
+    "nu greșește nimic",
+    "trebuia să bage o agrafă"
+   ],
+   "Nu băgăm nimic în priză."
+  ],
+  [
+   "Ce greșește Mara: se joacă pe blatul bucătăriei când mama gătește?",
+   "se poate frige sau poate cădea",
+   [
+    "blatul se murdărește și trebuie șters",
+    "nu greșește nimic, e cuminte",
+    "trebuia să ajute la aragaz, singură"
+   ],
+   "Ne jucăm în altă cameră."
+  ],
+  [
+   "Ce greșește Ion: coboară scările câte două trepte, alergând?",
+   "poate cădea",
+   [
+    "nu greșește nimic",
+    "trebuia trei trepte",
+    "trebuia să sară"
+   ],
+   "Treaptă cu treaptă, cu balustrada."
+  ],
+  [
+   "Ce greșește Ana: se leagănă pe scaun în clasă?",
+   "poate cădea pe spate",
+   [
+    "scaunul scârțâie",
+    "nu greșește nimic",
+    "trebuia să se legene mai tare"
+   ],
+   "Stăm drept pe scaun."
+  ],
+  [
+   "Ce greșește Vlad: duce foarfeca cu vârful spre colegi?",
+   "poate răni pe cineva",
+   [
+    "foarfeca se strică și se tocește",
+    "nu greșește nimic, așa e normal",
+    "trebuia să fugă cu ea mai repede"
+   ],
+   "Vârful în jos."
+  ],
+  [
+   "De ce nu ne împingem pe hol?",
+   "cineva poate cădea și se poate lovi",
+   [
+    "holul se murdărește de la pantofi",
+    "e doar un joc, nu se întâmplă nimic",
+    "nu e nicio problemă, ne place"
+   ],
+   "Nu ne împingem și nu ne punem piedică."
+  ],
+  [
+   "De ce ne jucăm în parc, nu pe stradă?",
+   "pe stradă trec mașini",
+   [
+    "în parc e mai cald",
+    "pe stradă e prea liniște",
+    "în parc sunt bomboane"
+   ],
+   "Strada e periculoasă."
+  ],
+  [
+   "De ce traversăm doar pe trecerea de pietoni?",
+   "acolo e locul sigur",
+   [
+    "e mai scurt drumul",
+    "e mai frumos",
+    "e mai umbră"
+   ],
+   "Trecerea de pietoni e locul sigur."
+  ],
+  [
+   "Ce faci dacă semaforul arată omulețul roșu?",
+   "aștept pe trotuar",
+   [
+    "trec repede, dacă nu vine nimeni",
+    "alerg",
+    "trec printre mașini"
+   ],
+   "Trecem doar la verde."
+  ],
+  [
+   "Care e ordinea în care ne uităm înainte de traversare?",
+   "stânga, dreapta, stânga",
+   [
+    "dreapta, apoi sus, apoi jos, la pantofi",
+    "doar înainte, drept",
+    "nicăieri, doar mergem"
+   ],
+   "Ne oprim și ne uităm."
+  ],
+  [
+   "De ce purtăm cască pe bicicletă?",
+   "ne apără capul dacă cădem",
+   [
+    "ca să nu ne bată soarele în cap, vara",
+    "ca să fim mai frumoși",
+    "ca să auzim mai bine"
+   ],
+   "Casca ne protejează."
+  ],
+  [
+   "De ce ținem adultul de mână pe stradă?",
+   "ca să fim în siguranță",
+   [
+    "ca să nu ne fie frig",
+    "ca să mergem mai repede",
+    "ca să nu se piardă adultul"
+   ],
+   "Adultul ne păzește."
+  ],
+  [
+   "Ce faci dacă te-ai lovit la genunchi în pauză?",
+   "spun învățătoarei",
+   [
+    "mă ascund în baie",
+    "nu spun nimic",
+    "mă joc mai departe"
+   ],
+   "Adultul te ajută cu trusa."
+  ],
+  [
+   "Care sunt cele trei locuri în care putem preveni accidentele?",
+   "acasă, la școală, pe stradă",
+   [
+    "doar acasă, în camera noastră",
+    "doar la școală, în clasă",
+    "nicăieri, accidentele vin oricum"
+   ],
+   "Atenție peste tot."
+  ],
+  [
+   "Care e regula de acasă?",
+   "departe de priză, foc și ferestre",
+   [
+    "lângă priză, foc și ferestre, ca să le păzim",
+    "ne jucăm cu chibrituri",
+    "ne cățărăm pe mobilă"
+   ],
+   "Regula siguranței acasă."
+  ],
+  [
+   "Care e regula de la școală?",
+   "pe hol mergem, nu alergăm",
+   [
+    "pe hol alergăm cât vrem, dacă e pauză",
+    "pe scări sărim treptele",
+    "ne împingem în joacă"
+   ],
+   "Regula siguranței la școală."
+  ],
+  [
+   "Care e regula de pe stradă?",
+   "trotuar, zebră, mâna adultului",
+   [
+    "carosabil, oriunde, singur, fără să mă uit",
+    "printre mașini",
+    "pe marginea drumului, fugind"
+   ],
+   "Regula siguranței pe stradă."
+  ],
+  [
+   "Ce faci dacă vrei să iei ceva de pe un raft înalt?",
+   "cer ajutorul unui adult",
+   [
+    "mă cațăr pe mobilă",
+    "mă urc pe un scaun care se leagănă",
+    "trag de raft"
+   ],
+   "Nu ne cățărăm pe mobilă."
+  ],
+  [
+   "Ce faci dacă vrei un măr tăiat felii?",
+   "rog un adult să-l taie",
+   [
+    "îl tai singur cu cuțitul mare",
+    "îl tai cu foarfeca",
+    "îl rup cu dinții, alergând"
+   ],
+   "Cuțitele le folosesc doar adulții."
+  ],
+  [
+   "Ce faci dacă vezi că fratele mic se apropie de priză?",
+   "îl opresc și chem un adult",
+   [
+    "îl las să se joace, e doar o priză",
+    "îi dau o agrafă",
+    "râd și mă uit"
+   ],
+   "Priza e periculoasă."
+  ],
+  [
+   "Ce faci dacă vezi că fratele mic se urcă pe pervaz?",
+   "chem imediat un adult",
+   [
+    "îl împing mai sus, să vadă afară",
+    "mă urc și eu lângă el",
+    "mă uit și tac"
+   ],
+   "Fereastra e periculoasă."
+  ],
+  [
+   "Ce faci dacă un coleg vrea să-ți pună piedică în joacă?",
+   "îl opresc, ne putem lovi",
+   [
+    "îi pun și eu piedică",
+    "râd",
+    "mă las să cad"
+   ],
+   "Nu ne punem piedică."
+  ],
+  [
+   "Ce faci dacă ți se dezleagă șiretul pe scări?",
+   "mă opresc, ținându-mă de balustradă",
+   [
+    "alerg mai departe",
+    "sar treptele",
+    "mă aplec în mulțime"
+   ],
+   "Siguranța pe scări."
+  ],
+  [
+   "Ce faci dacă e aglomerat pe hol?",
+   "merg încet, pe partea mea",
+   [
+    "alerg printre copii, ca să trec repede",
+    "împing ca să trec",
+    "sar peste ghiozdane"
+   ],
+   "Pe hol mergem."
+  ],
+  [
+   "De ce coborâm scările treaptă cu treaptă?",
+   "ca să nu ne împiedicăm",
+   [
+    "ca să ne plictisim",
+    "ca să ajungem ultimii",
+    "ca să numărăm treptele"
+   ],
+   "Siguranța pe scări."
+  ],
+  [
+   "Unde mergi la sport, ca să alergi?",
+   "în sala de sport sau în curte",
+   [
+    "pe holul de la etaj, unde e lung",
+    "pe scări, sus și jos",
+    "în clasă, printre bănci"
+   ],
+   "Acolo e loc."
+  ],
+  [
+   "Ce faci dacă te urci pe bicicletă și nu ai cască?",
+   "cer casca înainte să pornesc",
+   [
+    "merg fără, e doar puțin, până la colț",
+    "pun o șapcă subțire",
+    "merg mai repede"
+   ],
+   "Pe bicicletă mereu cu cască."
+  ],
+  [
+   "Ce faci seara, la plimbare, ca să te vadă șoferii?",
+   "port ceva reflectorizant",
+   [
+    "mă îmbrac numai în negru",
+    "mă ascund după mașini",
+    "merg pe mijlocul drumului"
+   ],
+   "Reflectorizantul strălucește."
+  ],
+  [
+   "Ce faci dacă mingea se rostogolește pe carosabil?",
+   "rog un adult să o ia",
+   [
+    "fug după ea fără să mă uit",
+    "sar peste bordură",
+    "o las și alerg după ea"
+   ],
+   "Siguranța e mai importantă."
+  ],
+  [
+   "Ce faci dacă vezi că apa din cadă e foarte fierbinte?",
+   "chem un adult",
+   [
+    "intru repede",
+    "pun mâna să văd cât e de fierbinte",
+    "mai dau drumul la apă caldă"
+   ],
+   "Ne putem frige."
+  ],
+  [
+   "Ce faci dacă bunicul folosește un aparat electric lângă cadă?",
+   "mă depărtez și îi spun să fie atent",
+   [
+    "mă apropii și bag mâna în apă",
+    "bag mâna în apă",
+    "îl trag de fir"
+   ],
+   "Apa și curentul sunt periculoase."
+  ],
+  [
+   "Ce faci dacă găsești o brichetă pe jos?",
+   "o dau unui adult",
+   [
+    "o aprind să văd dacă merge",
+    "o ascund în buzunar",
+    "mă joc cu ea"
+   ],
+   "Focul e periculos."
+  ],
+  [
+   "Ce faci înainte de a traversa, la marginea trotuarului?",
+   "mă opresc",
+   [
+    "fug",
+    "închid ochii",
+    "mă uit la telefon"
+   ],
+   "Ne oprim și ne uităm."
+  ],
+  [
+   "Accidentele pot fi prevenite dacă suntem atenți.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Respectăm regulile."
+  ],
+  [
+   "Pe hol alergăm, iar în curte mergem încet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe hol mergem, alergăm în curte."
+  ],
+  [
+   "Cuțitele și chibriturile le folosesc doar adulții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Copiii nu se joacă cu ele."
+  ],
+  [
+   "Dacă nu vine nicio mașină, putem trece pe roșu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Trecem doar la omulețul verde."
+  ],
+  [
+   "Ce faci dacă după o cădere te doare tare mâna?",
+   "spun imediat unui adult",
+   [
+    "tac și mă joc mai departe",
+    "ascund mâna în buzunar",
+    "spun abia mâine"
+   ],
+   "Adultul te ajută."
+  ],
+  [
+   "Ce face un copil care respectă regulile siguranței?",
+   "se ferește de accidente",
+   [
+    "se lovește mai des decât alții",
+    "cade mereu",
+    "nu se mai joacă deloc"
+   ],
+   "Regulile ne apără."
+  ],
+  [
+   "Ce faci dacă te joci cu mingea și ea cade la vecini, pe balcon?",
+   "rog un adult să o ia",
+   [
+    "mă cațăr pe balcon, e aproape",
+    "sar gardul vecinilor",
+    "mă urc pe țeavă"
+   ],
+   "Nu ne cățărăm."
+  ],
+  [
+   "Ce înseamnă „a preveni un accident”?",
+   "a avea grijă să nu se întâmple",
+   [
+    "a repara ceva după ce s-a întâmplat",
+    "a râde de accident",
+    "a uita de el"
+   ],
+   "Prevenim prin atenție."
+  ],
+  [
+   "Ce faci dacă vezi un ciob pe terenul de joacă?",
+   "chem un adult",
+   [
+    "îl iau și mă joc cu el",
+    "îl arunc la un coleg",
+    "calc pe el, să-l sparg"
+   ],
+   "Cioburile taie."
+  ],
+  [
+   "Ce faci dacă e lumânare aprinsă pe masă?",
+   "nu o ating",
+   [
+    "o mut în camera mea",
+    "suflu în ea foarte aproape",
+    "mă joc cu flacăra"
+   ],
+   "Focul e periculos.",
+   "🕯️"
+  ],
+  [
+   "Cu ce îți aperi capul pe trotinetă?",
+   "cu o cască",
+   [
+    "cu o șapcă de soare",
+    "cu o glugă subțire",
+    "cu nimic, e doar o trotinetă"
+   ],
+   "Pe roți – mereu cu cască."
+  ],
+  [
+   "Ce faci înainte să cobori din autobuz?",
+   "aștept să oprească",
+   [
+    "sar din mers, repede",
+    "împing pe cei din față",
+    "stau pe treaptă, legănându-mă"
+   ],
+   "Coborâm doar după ce oprește."
+  ],
+  [
+   "Ce faci dacă vezi un câine necunoscut pe stradă?",
+   "nu îl ating",
+   [
+    "îl trag de coadă, să mă joc",
+    "fug după el",
+    "îi iau mâncarea"
+   ],
+   "Și animalele necunoscute pot fi un pericol."
+  ],
+  [
+   "Unde se fac jocurile cu mingea la școală?",
+   "în curte",
+   [
+    "pe holul de la etaj",
+    "pe scările de la intrare",
+    "în clasă, printre bănci"
+   ],
+   "Acolo e loc."
+  ],
+  [
+   "Ce faci dacă ușa balconului e deschisă și ești singur în cameră?",
+   "chem un adult",
+   [
+    "ies singur pe balcon să văd",
+    "mă cațăr pe balustradă",
+    "mă urc pe un scaun lângă balustradă"
+   ],
+   "Nu ne cățărăm pe balcon."
+  ],
+  [
+   "Ce faci cu firul de la încărcător?",
+   "îl las adultului",
+   [
+    "îl bag în gură să-l mușc",
+    "trag de el cu putere",
+    "mă joc cu el lângă chiuvetă"
+   ],
+   "Firele electrice nu sunt jucării."
+  ],
+  [
+   "Ce faci dacă ți-e greu să vezi treptele?",
+   "merg mai încet",
+   [
+    "alerg pe trepte, să ajung repede",
+    "sar câte trei trepte",
+    "închid ochii și cobor"
+   ],
+   "Treaptă cu treaptă."
+  ],
+  [
+   "Ce faci dacă te arzi puțin la deget?",
+   "spun unui adult",
+   [
+    "pun gheață direct, singur, mult timp",
+    "nu spun nimic",
+    "mai ating oala"
+   ],
+   "Adultul te ajută."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce nu se potrivește la pericolele de acasă: priza, aragazul, fereastra, perna?",
+   "perna",
+   [
+    "priza",
+    "aragazul",
+    "fereastra"
+   ],
+   "Perna nu e periculoasă."
+  ],
+  [
+   "Ce nu se potrivește la regulile școlii: mergem pe hol, ne ținem de balustradă, vârful foarfecii în jos, ne împingem?",
+   "ne împingem",
+   [
+    "mergem pe hol",
+    "ne ținem de balustradă",
+    "vârful foarfecii în jos"
+   ],
+   "Nu ne împingem."
+  ],
+  [
+   "Ce nu se potrivește la stradă: trotuar, zebră, mâna adultului, mingea pe carosabil?",
+   "mingea pe carosabil",
+   [
+    "trotuarul",
+    "trecerea de pietoni",
+    "mâna adultului"
+   ],
+   "Ne jucăm în parc."
+  ],
+  [
+   "Ce nu se potrivește la bicicletă: cască, reflectorizant, frâne bune, papuci de casă?",
+   "papuci de casă",
+   [
+    "cască",
+    "reflectorizant",
+    "frâne bune"
+   ],
+   "Papucii nu ne protejează."
+  ],
+  [
+   "Ce lipsește din regulile siguranței: acasă – departe de priză, foc și ferestre; la școală – pe hol mergem; pe stradă – trotuar, zebră, mâna adultului; ___?",
+   "pe bicicletă – mereu cu cască",
+   [
+    "pe bicicletă – fără mâini",
+    "pe bicicletă – cât mai repede",
+    "pe bicicletă – pe trotuar printre oameni"
+   ],
+   "Ultima regulă de pe cartonaș."
+  ],
+  [
+   "Care e ordinea bună la traversare?",
+   "mă opresc, mă uit, apoi trec",
+   [
+    "trec, apoi mă uit, apoi mă opresc",
+    "fug și mă uit înapoi",
+    "mă uit doar la dreapta"
+   ],
+   "Pașii traversării."
+  ],
+  [
+   "Ce s-ar întâmpla dacă am alerga pe holul aglomerat?",
+   "ne-am putea ciocni și lovi",
+   [
+    "am ajunge mai odihniți în clasă",
+    "nimic, holul e mare",
+    "holul s-ar lărgi"
+   ],
+   "Pe hol mergem."
+  ],
+  [
+   "Ce s-ar întâmpla dacă am băga o agrafă în priză?",
+   "ne-am putea electrocuta",
+   [
+    "agrafa s-ar face aurie și strălucitoare",
+    "s-ar aprinde lumina",
+    "nimic"
+   ],
+   "Nu băgăm nimic în priză."
+  ],
+  [
+   "Ce s-ar putea întâmpla dacă ne legănăm pe scaun?",
+   "am putea cădea",
+   [
+    "scaunul s-ar face mai înalt și mai comod",
+    "am învăța mai bine",
+    "nimic"
+   ],
+   "Stăm drept."
+  ],
+  [
+   "Copilul găsește 3 pericole acasă și face câte 1 regulă pentru fiecare. Câte reguli face?",
+   "3",
+   [
+    "1",
+    "6",
+    "4"
+   ],
+   "O regulă pentru fiecare pericol."
+  ],
+  [
+   "Într-o clasă, 5 copii au cască de bicicletă, iar 2 nu au. Câți copii sunt?",
+   "7",
+   [
+    "5",
+    "2",
+    "3"
+   ],
+   "5 + 2 = 7."
+  ],
+  [
+   "La traversare te uiți stânga, dreapta, stânga. De câte ori te uiți la stânga?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Stânga, dreapta, stânga: de 2 ori."
+  ],
+  [
+   "Ce greșește Andrei: traversează pe zebră, dar fără să se uite?",
+   "nu s-a uitat",
+   [
+    "nimic, zebra e destul de sigură",
+    "trebuia să alerge",
+    "trebuia să închidă ochii"
+   ],
+   "Ne uităm chiar și pe zebră."
+  ],
+  [
+   "Ce greșește Bianca: merge pe bicicletă seara, fără cască și fără reflectorizant?",
+   "nu e protejată și nu se vede",
+   [
+    "nimic, e seară",
+    "trebuia să meargă mai repede",
+    "trebuia ochelari de soare"
+   ],
+   "Cască și reflectorizant."
+  ],
+  [
+   "Ce greșește Radu: aleargă după minge printre mașinile parcate?",
+   "șoferii nu-l văd",
+   [
+    "nimic, mașinile parcate stau pe loc",
+    "trebuia mai repede",
+    "trebuia cu ochii închiși"
+   ],
+   "Ne jucăm în parc."
+  ],
+  [
+   "Ce greșește Sara: ascunde că s-a lovit, ca să nu fie certată?",
+   "trebuia să spună unui adult",
+   [
+    "nimic, e curajoasă că nu spune",
+    "trebuia să mai alerge",
+    "trebuia să plângă singură"
+   ],
+   "Spunem imediat unui adult."
+  ],
+  [
+   "De ce e periculos dacă un copil se joacă lângă oalele fierbinți?",
+   "se poate frige",
+   [
+    "oalele se răcesc și mâncarea nu mai e bună",
+    "mâncarea se strică",
+    "nu e periculos"
+   ],
+   "Ne jucăm în altă cameră."
+  ],
+  [
+   "De ce Trusi spune că îi place cel mai mult când nu e nevoie de el?",
+   "nimeni nu s-a lovit",
+   [
+    "vrea să se odihnească toată ziua",
+    "nu-i plac copiii",
+    "e leneș"
+   ],
+   "Prevenim accidentele."
+  ],
+  [
+   "Ce legătură e între atenție și accidente?",
+   "atenția le previne",
+   [
+    "atenția provoacă mai multe accidente",
+    "nu e nicio legătură",
+    "doar norocul contează"
+   ],
+   "Suntem atenți și respectăm regulile."
+  ],
+  [
+   "Care copil respectă regulile la școală?",
+   "Ioana, care merge pe hol",
+   [
+    "Dan, care aleargă pe scări",
+    "Ion, care se leagănă pe scaun",
+    "Mara, care pune piedică"
+   ],
+   "Ioana e atentă."
+  ],
+  [
+   "Care copil respectă regulile pe stradă?",
+   "Vlad, care trece pe zebră",
+   [
+    "Ana, care traversează printre mașini",
+    "Radu, care se joacă pe carosabil",
+    "Sara, care trece pe roșu"
+   ],
+   "Vlad e atent."
+  ],
+  [
+   "Care copil respectă regulile acasă?",
+   "Mihai, departe de aragaz",
+   [
+    "Dan, care bagă agrafe în priză",
+    "Ion, care se cațără pe pervaz",
+    "Mara, care aprinde chibrituri"
+   ],
+   "Mihai e atent."
+  ],
+  [
+   "Ce afirmație e adevărată?",
+   "Și pe zebră ne uităm.",
+   [
+    "Pe zebră nu trebuie să ne uităm deloc.",
+    "Trecem pe roșu dacă ne grăbim.",
+    "Ne jucăm pe carosabil."
+   ],
+   "Atenția e mereu necesară."
+  ],
+  [
+   "Ce afirmație e falsă?",
+   "Casca e necesară doar la drumuri lungi.",
+   [
+    "Pe bicicletă purtăm cască.",
+    "Seara purtăm ceva reflectorizant.",
+    "Ne jucăm în parc, nu pe stradă."
+   ],
+   "Pe bicicletă – mereu cu cască."
+  ],
+  [
+   "Ce poți propune ca regulă pentru priza de lângă pat?",
+   "nu bag nimic în priză",
+   [
+    "bag doar creioane",
+    "o ating cu mâinile ude",
+    "mă joc cu firele"
+   ],
+   "O regulă pentru fiecare pericol."
+  ],
+  [
+   "Ce poți propune ca regulă pentru fereastră?",
+   "nu mă cațăr pe pervaz",
+   [
+    "mă cațăr doar ziua",
+    "deschid singur geamul",
+    "mă aplec mult afară"
+   ],
+   "O regulă pentru fiecare pericol."
+  ],
+  [
+   "Ce poți propune ca regulă pentru aragaz?",
+   "mă joc în altă cameră",
+   [
+    "ating oalele să văd dacă sunt calde",
+    "aprind singur focul",
+    "mă urc pe blat"
+   ],
+   "O regulă pentru fiecare pericol."
+  ],
+  [
+   "Ce faci dacă un prieten te provoacă să sari de pe un perete înalt?",
+   "refuz",
+   [
+    "sar, ca să nu râdă de mine toată clasa",
+    "sar mai sus decât el",
+    "împing pe altcineva"
+   ],
+   "Siguranța e mai importantă."
+  ],
+  [
+   "De ce seara hainele închise la culoare sunt periculoase pe stradă?",
+   "șoferii nu ne văd",
+   [
+    "ne e frig în ele, seara",
+    "sunt urâte",
+    "se murdăresc"
+   ],
+   "Purtăm ceva reflectorizant."
+  ],
+  [
+   "Ce faci dacă vezi pe hol un coleg căzut?",
+   "îl ajut și chem un adult",
+   [
+    "râd de el cu ceilalți",
+    "trec peste el",
+    "îl împing"
+   ],
+   "Adultul ajută cu trusa."
+  ],
+  [
+   "Ce faci dacă vezi un pahar spart pe jos?",
+   "chem un adult",
+   [
+    "strâng cioburile cu mâna goală",
+    "calc pe ele",
+    "mă joc cu ele"
+   ],
+   "Cioburile pot tăia."
+  ],
+  [
+   "Cum ar trebui să fie o curte de școală sigură?",
+   "fără obiecte periculoase",
+   [
+    "cu cioburi și fire pe jos",
+    "cu mașini printre copii",
+    "fără loc de joacă"
+   ],
+   "Alergăm unde e loc."
+  ],
+  [
+   "De ce nu ne jucăm printre mașinile parcate?",
+   "șoferul nu ne vede",
+   [
+    "mașinile sunt murdare",
+    "e prea cald",
+    "e interzis să ne uităm la mașini"
+   ],
+   "Ne jucăm în parc."
+  ],
+  [
+   "Ce faci dacă ai pornit pe bicicletă și realizezi că ai uitat casca?",
+   "mă întorc după cască",
+   [
+    "merg mai departe, repede, să nu pierd timp",
+    "pun gluga pe cap",
+    "merg fără mâini"
+   ],
+   "Mereu cu cască."
+  ],
+  [
+   "Ce ai putea scrie pe un afiș despre siguranța pe hol?",
+   "„Pe hol mergem, nu alergăm!”",
+   [
+    "„Pe hol alergăm cât vrem!”",
+    "„Împinge-l pe cel din față!”",
+    "„Sari treptele!”"
+   ],
+   "Regula de la școală."
+  ],
+  [
+   "Ce faci dacă bunica a lăsat oala pe foc și a ieșit din bucătărie?",
+   "o chem pe bunica",
+   [
+    "o mut eu de pe foc",
+    "ating oala",
+    "stau lângă ea"
+   ],
+   "Aragazul îl lăsăm adulților."
+  ],
+  [
+   "De ce copiii nu folosesc chibriturile?",
+   "focul se poate întinde repede",
+   [
+    "chibriturile sunt scumpe și se termină repede",
+    "sunt prea mici",
+    "nu fac nimic"
+   ],
+   "Focul e periculos."
+  ],
+  [
+   "Ce faci dacă vezi fum care iese dintr-o priză?",
+   "mă depărtez și chem un adult",
+   [
+    "torn apă pe priză",
+    "suflu în ea",
+    "bag ceva să văd"
+   ],
+   "Adultul știe ce să facă."
+  ],
+  [
+   "Ce înseamnă că aragazul e „pe seama adulților”?",
+   "doar adulții îl folosesc",
+   [
+    "copiii îl folosesc singuri",
+    "nimeni nu-l folosește",
+    "e jucăria copiilor"
+   ],
+   "Copiii stau departe."
+  ],
+  [
+   "Accidentele se pot întâmpla doar pe stradă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Și acasă, și la școală."
+  ],
+  [
+   "Dacă te-ai lovit puțin, e bine să spui unui adult.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Adultul te ajută."
+  ],
+  [
+   "Seara, hainele reflectorizante ne ajută să fim văzuți.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Strălucesc în lumina farurilor."
+  ],
+  [
+   "Pe zebră nu mai trebuie să ne uităm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ne oprim și ne uităm."
+  ],
+  [
+   "Ce nu se potrivește la ce folosesc doar adulții: cuțite, chibrituri, aragaz, creioane colorate?",
+   "creioane colorate",
+   [
+    "cuțite",
+    "chibrituri",
+    "aragaz"
+   ],
+   "Creioanele sunt pentru copii."
+  ],
+  [
+   "Câte lucruri periculoase sunt: priză, minge, cuțit, carte?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Priza și cuțitul."
+  ],
+  [
+   "Ce greșește Matei: traversează la omulețul verde, dar fără să se uite?",
+   "trebuia să se uite",
+   [
+    "nimic, e verde, deci e sigur",
+    "trebuia să alerge mai repede",
+    "trebuia să aștepte roșul"
+   ],
+   "Ne uităm și la verde."
+  ],
+  [
+   "Ce faci dacă un coleg îți cere foarfeca?",
+   "i-o dau cu mânerul",
+   [
+    "i-o arunc peste bancă",
+    "i-o dau cu vârful spre el",
+    "i-o dau fugind pe lângă el"
+   ],
+   "Vârful nu se îndreaptă spre nimeni."
+  ],
+  [
+   "Ce faci dacă e gheață pe trotuar?",
+   "merg încet",
+   [
+    "alerg și alunec în joacă",
+    "mă dau pe gheață cu ghiozdanul",
+    "împing colegii pe gheață"
+   ],
+   "Ne putem lovi."
+  ],
+  [
+   "Copilul face 3 reguli acasă, 2 la școală și 1 pe stradă. Câte reguli are?",
+   "6",
+   [
+    "5",
+    "3",
+    "4"
+   ],
+   "3 + 2 + 1 = 6."
+  ],
+  [
+   "Ce faci dacă prietenul vrea să se dea cu bicicleta pe stradă?",
+   "îi spun să meargă în parc",
+   [
+    "mergem amândoi pe carosabil",
+    "mergem printre mașini, mai repede",
+    "îl încurajez să meargă fără cască"
+   ],
+   "Bicicleta – în locuri sigure, cu cască."
+  ],
+  [
+   "Ce faci dacă vezi că un coleg se cațără pe fereastra clasei?",
+   "îl opresc și chem învățătoarea",
+   [
+    "mă cațăr și eu lângă el",
+    "îl împing mai sus",
+    "râd și mă uit"
+   ],
+   "Fereastra e periculoasă."
+  ],
+  [
+   "De ce ne uităm a doua oară la stânga?",
+   "mașinile vin din stânga, aproape",
+   [
+    "ca să ne amețim puțin",
+    "pentru că e o regulă fără motiv",
+    "ca să vedem cerul"
+   ],
+   "Mașinile de pe banda apropiată vin din stânga."
+  ],
+  [
+   "Ce faci dacă apa a curs pe podea lângă o priză?",
+   "chem un adult",
+   [
+    "șterg singur, cu mâna, lângă priză",
+    "sar în apă",
+    "bag mâna în priză să verific"
+   ],
+   "Apa și curentul sunt periculoase."
+  ],
+  [
+   "Ce faci dacă ai uitat reflectorizantul și e întuneric?",
+   "merg lângă adult",
+   [
+    "merg singur pe marginea drumului",
+    "alerg peste stradă",
+    "merg pe carosabil"
+   ],
+   "Adultul te protejează."
+  ],
+  [
+   "Ce ar face Trusi dacă te-ai lovit?",
+   "ar ajuta adultul",
+   [
+    "te-ar certa că te-ai lovit",
+    "ar fugi de tine",
+    "ar râde de tine"
+   ],
+   "Trusa de prim ajutor e folosită de adult."
+  ]
+ ]
+}

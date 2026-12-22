@@ -1,0 +1,1665 @@
+{
+ "id": "2-educatie-nutritionala-eticheta-si-prospetimea",
+ "titlu": "Citim eticheta și verificăm prospețimea",
+ "clasa": 2,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Ce este eticheta?",
+   "textul de pe ambalaj",
+   [
+    "un desen făcut de copii pe caiet",
+    "o jucărie din cutia de cereale",
+    "un bilet de autobuz pentru oraș"
+   ],
+   "Eticheta este textul de pe ambalaj.",
+   "🏷️"
+  ],
+  [
+   "Ce ne spune eticheta?",
+   "ce ingrediente are alimentul",
+   [
+    "ce vreme va fi mâine în oraș",
+    "cum se numește vânzătorul din magazin",
+    "câți copii sunt în clasă"
+   ],
+   "Eticheta spune ce aliment este, ce ingrediente are, până când îl mâncăm și cum îl păstrăm."
+  ],
+  [
+   "„A se consuma înainte de” arată...",
+   "termenul de valabilitate",
+   [
+    "prețul produsului din magazin",
+    "numele magazinului",
+    "culoarea ambalajului"
+   ],
+   "După aceste cuvinte urmează data până la care putem mânca alimentul.",
+   "📅"
+  ],
+  [
+   "Un aliment expirat...",
+   "nu se mai mănâncă",
+   [
+    "se mănâncă repede, înainte să se strice de tot",
+    "se gustă puțin, ca să vedem",
+    "se dă colegilor"
+   ],
+   "Dacă data a trecut, alimentul nu se mai mănâncă."
+  ],
+  [
+   "Cui îi arătăm un aliment expirat?",
+   "unui adult",
+   [
+    "unui coleg mai mic",
+    "pisicii din curte",
+    "nimănui"
+   ],
+   "Îl arătăm unui adult."
+  ],
+  [
+   "Cu ce verificăm mirosul?",
+   "cu nasul",
+   [
+    "cu urechile",
+    "cu genunchii",
+    "cu cotul"
+   ],
+   "Cu nasul verificăm mirosul.",
+   "👃"
+  ],
+  [
+   "Cu ce verificăm culoarea?",
+   "cu ochii",
+   [
+    "cu nasul",
+    "cu urechile",
+    "cu limba"
+   ],
+   "Cu ochii verificăm culoarea.",
+   "👀"
+  ],
+  [
+   "Ce înseamnă textura?",
+   "dacă alimentul e tare sau moale",
+   [
+    "ce culoare are alimentul pe ambalaj",
+    "cât costă alimentul la piață",
+    "cum se numește alimentul"
+   ],
+   "Textura arată dacă e tare sau moale.",
+   "✋"
+  ],
+  [
+   "Cum este un măr proaspăt?",
+   "tare, cu culoare vie",
+   [
+    "zbârcit și moale",
+    "moale și cu pete maronii",
+    "cu puf verde pe coajă"
+   ],
+   "Un măr proaspăt are culoare vie, miroase frumos și e tare.",
+   "🍎"
+  ],
+  [
+   "Cum este un măr vechi?",
+   "zbârcit și moale",
+   [
+    "tare și lucios",
+    "roșu aprins și parfumat",
+    "proaspăt cules din pom"
+   ],
+   "Un măr vechi e zbârcit, moale sau are pete."
+  ],
+  [
+   "Ce este mucegaiul?",
+   "un puf verde sau alb",
+   [
+    "o bucată de zahăr",
+    "o pată de vopsea",
+    "un fel de sare"
+   ],
+   "Mucegaiul este un puf verde sau alb."
+  ],
+  [
+   "Ce facem cu pâinea cu mucegai?",
+   "n-o gustăm și o arătăm unui adult",
+   [
+    "o mâncăm doar pe jumătate",
+    "tăiem puțin și mâncăm restul",
+    "o mirosim de foarte aproape"
+   ],
+   "Nu o gustăm și nu o mirosim de aproape."
+  ],
+  [
+   "Unde păstrăm laptele?",
+   "în frigider",
+   [
+    "pe calorifer",
+    "la soare",
+    "în ghiozdan"
+   ],
+   "Laptele se păstrează în frigider.",
+   "🥛"
+  ],
+  [
+   "Unde păstrăm orezul și pastele?",
+   "în cămară, în ambalaje bine închise",
+   [
+    "în frigider, în apă",
+    "la soare, pe balcon",
+    "pe jos, în cutii deschise"
+   ],
+   "Orezul, pastele și făina stau în cămară.",
+   "🍚"
+  ],
+  [
+   "Care aliment este natural?",
+   "morcovul",
+   [
+    "chipsurile",
+    "bomboanele",
+    "sucul cu zahăr"
+   ],
+   "Morcovul e așa cum l-a dat natura.",
+   "🥕"
+  ],
+  [
+   "Care aliment este procesat?",
+   "chipsurile",
+   [
+    "mărul",
+    "oul",
+    "morcovul"
+   ],
+   "Chipsurile sunt făcute în fabrică."
+  ],
+  [
+   "Ce mâncăm mai des?",
+   "alimente naturale",
+   [
+    "alimente procesate, cu mult zahăr",
+    "chipsuri și bomboane",
+    "sucuri colorate"
+   ],
+   "Mâncăm mai des alimente naturale."
+  ],
+  [
+   "Primul ingredient de pe etichetă este cel care e...",
+   "în cantitatea cea mai mare",
+   [
+    "în cantitatea cea mai mică",
+    "doar pe capac",
+    "scris cu roșu"
+   ],
+   "Ingredientele sunt în ordine; primul e cel mai mult."
+  ],
+  [
+   "Cum sunt notați aditivii pe etichetă?",
+   "cu litera E și niște cifre",
+   [
+    "cu un desen de soare",
+    "cu numele bunicii",
+    "cu o stea aurie"
+   ],
+   "Aditivii sunt notați cu E urmat de cifre."
+  ],
+  [
+   "Ce fac conservanții?",
+   "nu lasă alimentul să se strice repede",
+   [
+    "fac alimentul să crească mai mare",
+    "colorează ambalajul",
+    "răcesc alimentul"
+   ],
+   "Conservanții țin alimentul mai mult timp."
+  ],
+  [
+   "Ce alegem mai des?",
+   "alimente cu puține ingrediente",
+   [
+    "alimente cu foarte mulți aditivi",
+    "alimente cu E-uri multe",
+    "alimente cu colorant"
+   ],
+   "Alegem alimente cu puține ingrediente cunoscute."
+  ],
+  [
+   "Fructele din piață au etichetă cu ingrediente.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fructele și legumele din piață nu au etichetă."
+  ],
+  [
+   "Cum verificăm fructele din piață?",
+   "cu ochii, nasul și degetele",
+   [
+    "citind eticheta lor",
+    "întrebând un coleg",
+    "după preț"
+   ],
+   "Verificăm culoarea, mirosul și textura."
+  ],
+  [
+   "Cum arată o roșie proaspătă?",
+   "roșie aprinsă, tare, fără pete",
+   [
+    "moale și cu puf alb",
+    "zbârcită și maronie",
+    "cu pete negre"
+   ],
+   "Culoarea vie și textura tare arată prospețimea.",
+   "🍅"
+  ],
+  [
+   "Ce facem întâi cu un aliment cu mucegai?",
+   "îl arătăm unui adult",
+   [
+    "îl mirosim de aproape",
+    "îl gustăm",
+    "îl dăm la colegi"
+   ],
+   "Mucegaiul nu se gustă și nu se miroase de aproape."
+  ],
+  [
+   "Ce se păstrează în frigider?",
+   "carnea",
+   [
+    "făina",
+    "orezul",
+    "pastele"
+   ],
+   "Laptele, brânza, carnea și ouăle stau în frigider."
+  ],
+  [
+   "Ouăle se păstrează în frigider.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ouăle stau în frigider."
+  ],
+  [
+   "Făina se păstrează în cămară.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Făina stă în cămară, în ambalaj bine închis."
+  ],
+  [
+   "Puful verde de pe pâine se numește...",
+   "mucegai",
+   [
+    "zahăr",
+    "făină",
+    "brânză"
+   ],
+   "Puful verde sau alb este mucegai."
+  ],
+  [
+   "Ce e mai bun pentru noi: mărul sau chipsurile?",
+   "mărul",
+   [
+    "chipsurile",
+    "sunt la fel",
+    "niciunul"
+   ],
+   "Mărul e un aliment natural."
+  ],
+  [
+   "Cine e profesorul din lecție?",
+   "Labo",
+   [
+    "Semi",
+    "Inimi",
+    "Zâna"
+   ],
+   "Labo ne-a învățat să citim eticheta.",
+   "🧪"
+  ],
+  [
+   "Ce devenim în lecție?",
+   "detectivi ai etichetelor",
+   [
+    "bucătari celebri",
+    "piloți de avion",
+    "doctori"
+   ],
+   "Devenim detectivi care citesc etichete."
+  ],
+  [
+   "Ce are pe etichetă iaurtul natural?",
+   "lapte și culturi lactice",
+   [
+    "zahăr, colorant și E-uri multe",
+    "suc de mere și apă",
+    "ciocolată"
+   ],
+   "Ingrediente: lapte, culturi lactice."
+  ],
+  [
+   "Iaurtul natural se păstrează...",
+   "la frigider",
+   [
+    "la soare",
+    "în cămară, deschis",
+    "pe pervaz"
+   ],
+   "Pe etichetă scrie: a se păstra la frigider."
+  ],
+  [
+   "Ce faci acasă la activitate?",
+   "caut pe ambalaje data și primul ingredient",
+   [
+    "arunc toate ambalajele",
+    "desenez o etichetă falsă",
+    "număr bomboanele"
+   ],
+   "Cu un adult, găsim termenul de valabilitate și primul ingredient."
+  ],
+  [
+   "Care simț ne spune dacă laptele s-a acrit?",
+   "mirosul",
+   [
+    "auzul",
+    "văzul doar",
+    "atingerea cu cotul"
+   ],
+   "Laptele acrit miroase urât."
+  ],
+  [
+   "Cum e o banană proaspătă?",
+   "galbenă și tare",
+   [
+    "neagră și foarte moale",
+    "verde-albastră",
+    "cu puf alb"
+   ],
+   "O banană bună e galbenă și fermă."
+  ],
+  [
+   "Ce faci dacă un aliment miroase urât?",
+   "nu îl mănânc și îl arăt unui adult",
+   [
+    "îl mănânc repede",
+    "îl dau pisicii",
+    "îl ascund"
+   ],
+   "Mirosul urât e semn că s-a stricat."
+  ],
+  [
+   "Ce aliment e natural: oul sau bomboana?",
+   "oul",
+   [
+    "bomboana",
+    "amândouă",
+    "niciunul"
+   ],
+   "Oul e așa cum l-a dat natura."
+  ],
+  [
+   "Ce scrie pe ambalaj ca să știm cum păstrăm alimentul?",
+   "„A se păstra la frigider”",
+   [
+    "„Bună ziua!”",
+    "„Te iubesc”",
+    "„La mulți ani”"
+   ],
+   "Eticheta spune și cum păstrăm alimentul."
+  ],
+  [
+   "Ce aliment e procesat: sucul cu zahăr sau morcovul?",
+   "sucul cu zahăr",
+   [
+    "morcovul",
+    "amândouă",
+    "niciunul"
+   ],
+   "Sucul cu zahăr e făcut în fabrică."
+  ],
+  [
+   "Un aliment proaspăt miroase...",
+   "frumos",
+   [
+    "urât",
+    "a mucegai",
+    "a acru stricat"
+   ],
+   "Alimentul proaspăt miroase plăcut."
+  ],
+  [
+   "Ce aliment se strică repede dacă nu e la rece?",
+   "laptele",
+   [
+    "orezul uscat",
+    "pastele uscate",
+    "făina"
+   ],
+   "Laptele trebuie ținut în frigider."
+  ],
+  [
+   "Ce facem cu ambalajul de paste după ce îl deschidem?",
+   "îl închidem bine",
+   [
+    "îl lăsăm larg deschis",
+    "îl punem în apă",
+    "îl aruncăm cu tot cu paste"
+   ],
+   "Pastele stau în ambalaje bine închise."
+  ],
+  [
+   "Care fruct are mucegai?",
+   "o căpșună cu puf alb",
+   [
+    "o căpșună roșie și tare",
+    "un măr lucios",
+    "o pară galbenă"
+   ],
+   "Puful alb e mucegai."
+  ],
+  [
+   "Ce culoare are un măr stricat, de obicei?",
+   "are pete maronii",
+   [
+    "e roșu aprins",
+    "e verde lucios",
+    "e galben strălucitor"
+   ],
+   "Petele maronii arată că e vechi."
+  ],
+  [
+   "Ce aliment se păstrează în cămară?",
+   "orezul",
+   [
+    "brânza",
+    "carnea",
+    "laptele"
+   ],
+   "Orezul stă în cămară."
+  ],
+  [
+   "Unde se află data de expirare?",
+   "pe ambalaj",
+   [
+    "în frigider",
+    "pe raftul magazinului",
+    "pe bon"
+   ],
+   "Data e scrisă pe ambalaj."
+  ],
+  [
+   "Morcovul e un aliment...",
+   "natural",
+   [
+    "procesat",
+    "expirat",
+    "cu E-uri"
+   ],
+   "Morcovul e natural."
+  ],
+  [
+   "Conservanții sunt un fel de aditivi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Conservanții sunt aditivi care nu lasă alimentul să se strice."
+  ],
+  [
+   "Ce simț folosim ca să aflăm dacă o pară e tare sau moale?",
+   "atingerea, cu degetele",
+   [
+    "auzul, cu urechile",
+    "gustul, cu limba",
+    "mirosul, cu nasul"
+   ],
+   "Textura o simțim cu degetele."
+  ],
+  [
+   "Ce faci dacă nu știi să citești data?",
+   "rog un adult să mă ajute",
+   [
+    "ghicesc",
+    "nu mă uit deloc",
+    "mănânc oricum"
+   ],
+   "Un adult te ajută să citești eticheta."
+  ],
+  [
+   "Ce faci înainte să bei laptele din frigider?",
+   "mă uit la dată",
+   [
+    "îl agit până se face unt",
+    "îl las o zi pe masă",
+    "îl pun la soare"
+   ],
+   "Verificăm data de pe ambalaj."
+  ],
+  [
+   "Unde păstrăm carnea crudă?",
+   "în frigider",
+   [
+    "în dulapul cu haine, în pungă",
+    "pe balcon, la soare",
+    "în cămară, lângă făină"
+   ],
+   "Carnea stă în frigider."
+  ],
+  [
+   "Ce faci dacă nu ești sigur că un aliment e bun?",
+   "întreb un adult",
+   [
+    "îl mănânc repede ca să aflu",
+    "îl dau unui coleg să-l guste",
+    "îl miros de foarte aproape"
+   ],
+   "Un adult ne ajută să decidem."
+  ]
+ ],
+ "normal": [
+  [
+   "Pe o băutură scrie: apă, zahăr, suc de mere. Ce are cel mai mult?",
+   "apă",
+   [
+    "suc de mere",
+    "zahăr",
+    "toate la fel"
+   ],
+   "Primul ingredient e cel mai mult: apa."
+  ],
+  [
+   "Pe aceeași băutură: apă, zahăr, suc de mere. Ce are mai mult: zahăr sau suc de mere?",
+   "zahăr",
+   [
+    "suc de mere",
+    "la fel de mult din amândouă",
+    "nici zahăr, nici suc"
+   ],
+   "Zahărul e scris înaintea sucului de mere, deci e mai mult."
+  ],
+  [
+   "Ce afli citind eticheta?",
+   "ce e, ce ingrediente are, până când se mănâncă și cum se păstrează",
+   [
+    "doar cât costă alimentul și în ce magazin se vinde el",
+    "doar cine l-a cumpărat, când și cu ce mașină l-a adus",
+    "doar ce culoare are cutia și ce desene sunt pe ea"
+   ],
+   "Eticheta ne spune toate acestea."
+  ],
+  [
+   "În ce ordine sunt scrise ingredientele?",
+   "de la cel mai mult la cel mai puțin",
+   [
+    "de la cel mai puțin la cel mai mult",
+    "în ordine alfabetică, mereu",
+    "la întâmplare, oricum"
+   ],
+   "Primul ingredient e cel mai mult."
+  ],
+  [
+   "Ce sunt aditivii?",
+   "substanțe puse pentru culoare, gust sau ca alimentul să țină mai mult",
+   [
+    "vitamine din fructe proaspete, culese chiar azi din livadă",
+    "bucăți de fructe adevărate, puse ca alimentul să fie mai sănătos",
+    "apă curată de izvor, adăugată ca să nu ne fie sete deloc"
+   ],
+   "Aditivii schimbă culoarea, gustul sau țin alimentul mai mult."
+  ],
+  [
+   "Ce sunt conservanții?",
+   "aditivi care nu lasă alimentul să se strice repede",
+   [
+    "fructe proaspete, culese azi și puse în cutie",
+    "coloranți care fac alimentul roșu ca focul",
+    "ingrediente din lapte, care întăresc oasele copiilor"
+   ],
+   "Conservanții sunt aditivi."
+  ],
+  [
+   "De ce alegem alimente cu puține ingrediente?",
+   "sunt mai aproape de natură, fără mulți aditivi",
+   [
+    "pentru că sunt mai colorate, mai dulci și mai frumoase",
+    "pentru că au mai mulți conservanți și țin un an",
+    "pentru că sunt mai mari și mai grele decât celelalte"
+   ],
+   "Alimentele cu puține ingrediente cunoscute sunt mai naturale."
+  ],
+  [
+   "Termenul de valabilitate a trecut. Ce facem?",
+   "nu îl mâncăm și îi spunem unui adult",
+   [
+    "îl mâncăm repede, cât mai e bun",
+    "îl gustăm puțin, ca să vedem",
+    "îl dăm altcuiva"
+   ],
+   "Un aliment expirat nu se mai mănâncă."
+  ],
+  [
+   "Ce trei lucruri verificăm la o legumă din piață?",
+   "culoarea, mirosul și textura",
+   [
+    "prețul, numele și ambalajul",
+    "eticheta, data și ingredientele",
+    "greutatea, mărimea și forma"
+   ],
+   "Folosim ochii, nasul și degetele."
+  ],
+  [
+   "Cum recunoști o roșie veche?",
+   "e moale, zbârcită sau are pete",
+   [
+    "e tare și roșie aprinsă",
+    "e lucioasă și parfumată",
+    "e fermă și fără pete"
+   ],
+   "Moale, zbârcită sau cu pete înseamnă veche."
+  ],
+  [
+   "De ce nu mirosim de aproape mucegaiul?",
+   "ne poate face rău",
+   [
+    "miroase prea frumos",
+    "ne face să strănutăm de bucurie",
+    "nu are niciun miros"
+   ],
+   "Mucegaiul nu se gustă și nu se miroase de aproape."
+  ],
+  [
+   "Care alimente stau în frigider?",
+   "laptele, brânza, carnea și ouăle",
+   [
+    "orezul, pastele și făina",
+    "zahărul și sarea",
+    "cerealele uscate"
+   ],
+   "Acestea se strică repede la căldură."
+  ],
+  [
+   "Care alimente stau în cămară, în ambalaje închise?",
+   "orezul, pastele și făina",
+   [
+    "laptele și iaurtul",
+    "carnea și peștele",
+    "ouăle și brânza"
+   ],
+   "Alimentele uscate stau în cămară."
+  ],
+  [
+   "Ce înseamnă „aliment natural”?",
+   "așa cum l-a dat natura",
+   [
+    "făcut în fabrică, cu multe ingrediente",
+    "cu mult zahăr și colorant",
+    "cu E-uri pe etichetă"
+   ],
+   "Natural înseamnă neschimbat în fabrică."
+  ],
+  [
+   "Ce înseamnă „aliment procesat”?",
+   "a fost schimbat în fabrică",
+   [
+    "a fost cules azi din grădină",
+    "e exact cum l-a dat natura",
+    "a crescut în pom"
+   ],
+   "Procesat înseamnă schimbat în fabrică."
+  ],
+  [
+   "Care listă are doar alimente naturale?",
+   "măr, morcov, ou",
+   [
+    "chipsuri, măr, bomboane",
+    "suc cu zahăr, ou, napolitane",
+    "bomboane, chipsuri, suc"
+   ],
+   "Mărul, morcovul și oul sunt naturale."
+  ],
+  [
+   "Care listă are doar alimente procesate?",
+   "chipsuri, bomboane, suc cu zahăr",
+   [
+    "măr, morcov, ou",
+    "pară, ceapă, lapte proaspăt",
+    "roșie, castravete, cireșe"
+   ],
+   "Acestea sunt făcute în fabrică."
+  ],
+  [
+   "Pe un iaurt scrie: „A se consuma înainte de: 20.05”. Azi e 15.05. Îl putem mânca?",
+   "da, data n-a trecut",
+   [
+    "nu, a expirat demult",
+    "nu, iaurtul nu se mănâncă niciodată",
+    "da, dar doar după 20.05"
+   ],
+   "15 mai este înainte de 20 mai."
+  ],
+  [
+   "Pe un iaurt scrie: „A se consuma înainte de: 20.05”. Azi e 25.05. Ce facem?",
+   "nu îl mâncăm, a expirat",
+   [
+    "îl mâncăm repede",
+    "îl gustăm puțin",
+    "îl mâncăm mâine"
+   ],
+   "25 mai e după 20 mai: a expirat."
+  ],
+  [
+   "Ce literă apare înaintea cifrelor care notează aditivii?",
+   "E",
+   [
+    "A",
+    "O",
+    "Z"
+   ],
+   "Aditivii sunt notați cu E și cifre."
+  ],
+  [
+   "Ce faci dacă vezi pete de mucegai pe o felie de pâine?",
+   "o arăt unui adult și nu o gust",
+   [
+    "rup partea cu mucegai și mănânc restul",
+    "o miros de aproape să văd",
+    "o mănânc prăjită"
+   ],
+   "Pâinea cu mucegai nu se mănâncă."
+  ],
+  [
+   "Ce sfat ne dă Labo pentru citirea etichetelor?",
+   "le citim împreună cu un adult",
+   [
+    "le citim doar dacă ne plac culorile",
+    "nu le citim niciodată",
+    "le citim după ce am mâncat totul"
+   ],
+   "Citim eticheta cu un adult."
+  ],
+  [
+   "Care fruct e cel mai proaspăt?",
+   "un măr tare, cu culoare vie",
+   [
+    "un măr moale, cu pete",
+    "un măr zbârcit",
+    "un măr cu puf alb"
+   ],
+   "Tare și cu culoare vie = proaspăt."
+  ],
+  [
+   "Care dintre acestea e un semn de prospețime?",
+   "mirosul plăcut",
+   [
+    "mirosul acru",
+    "puful verde",
+    "petele maronii"
+   ],
+   "Alimentul proaspăt miroase plăcut."
+  ],
+  [
+   "Care dintre acestea e un semn că alimentul s-a stricat?",
+   "mirosul urât",
+   [
+    "culoarea vie",
+    "textura tare",
+    "lipsa petelor"
+   ],
+   "Mirosul urât arată că s-a stricat."
+  ],
+  [
+   "Ce face Labo, cu un adult, la activitate?",
+   "găsește pe trei ambalaje data și primul ingredient",
+   [
+    "aruncă trei ambalaje la gunoi, fără să le citească",
+    "gustă din trei alimente expirate, ca să vadă cum sunt",
+    "desenează trei bomboane pe ambalajele goale din cămară"
+   ],
+   "Activitatea: termenul de valabilitate și primul ingredient."
+  ],
+  [
+   "Ce a găsit copilul pe ambalajul de iaurt, ca prim ingredient?",
+   "laptele",
+   [
+    "zahărul",
+    "apa",
+    "colorantul"
+   ],
+   "La iaurt, primul ingredient este laptele."
+  ],
+  [
+   "Ce aliment are nevoie de frigider: iaurtul sau făina?",
+   "iaurtul",
+   [
+    "făina",
+    "amândouă stau la soare",
+    "niciunul"
+   ],
+   "Iaurtul stă la frigider, făina în cămară."
+  ],
+  [
+   "De ce citim data de pe ambalaj înainte să mâncăm?",
+   "ca să știm dacă alimentul mai e bun",
+   [
+    "ca să aflăm ce zi a săptămânii este azi",
+    "ca să vedem cine a făcut alimentul în fabrică",
+    "ca să știm cât a costat alimentul la magazin"
+   ],
+   "Data ne spune până când îl putem mânca."
+  ],
+  [
+   "Ce faci dacă un pachet de biscuiți are mulți aditivi E?",
+   "îl aleg mai rar",
+   [
+    "îl mănânc în fiecare zi",
+    "îl aleg mereu primul",
+    "mănânc doar pachetul"
+   ],
+   "Alegem mai rar alimentele cu mulți aditivi."
+  ],
+  [
+   "Ce aliment e mai sănătos ca gustare: o pară sau un pachet de napolitane?",
+   "o pară",
+   [
+    "napolitanele",
+    "sunt la fel",
+    "niciuna"
+   ],
+   "Para e un aliment natural."
+  ],
+  [
+   "Cum arată laptele proaspăt?",
+   "alb, fără cocoloașe și miroase plăcut",
+   [
+    "cu cocoloașe mari și cu un miros acru, înțepător",
+    "verde și pufos, ca iarba din parc",
+    "maro, lipicios și cu pete negre"
+   ],
+   "Laptele proaspăt e alb, fluid și fără miros urât."
+  ],
+  [
+   "Ce faci cu un borcan bombat la capac?",
+   "îl arăt unui adult, nu îl deschid să gust",
+   [
+    "îl deschid repede și mănânc tot ce e înăuntru",
+    "îl scutur tare, ca să se dezumfle capacul",
+    "îl las la soare, ca să se încălzească bine"
+   ],
+   "Un capac bombat poate arăta că alimentul s-a stricat."
+  ],
+  [
+   "Ce înseamnă „ambalaj sigilat”?",
+   "închis bine, nedeschis",
+   [
+    "deschis și rupt",
+    "gol",
+    "murdar"
+   ],
+   "Sigilat înseamnă închis bine."
+  ],
+  [
+   "Ce aliment ai lua dintr-un ambalaj rupt sau umflat?",
+   "niciunul, îl arăt unui adult",
+   [
+    "pe cel mai mare și mai frumos din ambalaj",
+    "pe cel mai colorat, că sigur e bun",
+    "pe cel mai dulce, ca să-l mănânc repede"
+   ],
+   "Ambalajul rupt sau umflat e un semn de alarmă."
+  ],
+  [
+   "Cum păstrăm brânza după ce am deschis-o?",
+   "în frigider, acoperită",
+   [
+    "pe masă, la soare",
+    "în ghiozdan, deschisă",
+    "lângă calorifer"
+   ],
+   "Brânza stă în frigider."
+  ],
+  [
+   "Ce aliment din lista: morcov, chipsuri, ou, măr, e procesat?",
+   "chipsurile",
+   [
+    "morcovul",
+    "oul",
+    "mărul"
+   ],
+   "Chipsurile sunt făcute în fabrică."
+  ],
+  [
+   "Ce aliment din lista: suc cu zahăr, bomboane, mere, napolitane, e natural?",
+   "merele",
+   [
+    "sucul cu zahăr",
+    "bomboanele",
+    "napolitanele"
+   ],
+   "Merele sunt naturale."
+  ],
+  [
+   "Care este o regulă bună la cumpărături?",
+   "citesc data de pe ambalaj",
+   [
+    "iau mereu cutia cea mai colorată",
+    "nu mă uit la nimic",
+    "iau ce e mai dulce"
+   ],
+   "Verificăm data și ingredientele."
+  ],
+  [
+   "Cu ce simț afli că un castravete e moale și vechi?",
+   "cu degetele, prin atingere",
+   [
+    "cu urechile",
+    "cu ochii închiși, ascultând",
+    "cu nasul, de departe"
+   ],
+   "Textura se simte cu degetele."
+  ],
+  [
+   "De ce unele alimente au conservanți?",
+   "ca să țină mai mult fără să se strice",
+   [
+    "ca să fie mai sănătoase decât cele naturale",
+    "ca să crească în pom",
+    "ca să aibă mai multe vitamine"
+   ],
+   "Conservanții le țin mai mult."
+  ],
+  [
+   "Ce alegi: suc natural stors sau suc cu zahăr, coloranți și E-uri?",
+   "sucul natural stors",
+   [
+    "sucul cu coloranți",
+    "sunt la fel",
+    "niciunul nu e băutură"
+   ],
+   "Alegem alimentele mai naturale."
+  ],
+  [
+   "Un ou are coaja crăpată și miroase urât. Ce faci?",
+   "nu îl folosesc și îl arăt unui adult",
+   [
+    "îl gătesc repede, ca să nu se strice mai tare",
+    "îl mănânc crud, ca să nu-l arunc degeaba",
+    "îl pun înapoi în cutie, lângă celelalte ouă"
+   ],
+   "Mirosul urât arată că oul s-a stricat."
+  ],
+  [
+   "Ce aliment ar trebui să stea în frigider, nu în cămară?",
+   "carnea",
+   [
+    "pastele",
+    "orezul",
+    "făina"
+   ],
+   "Carnea se strică repede fără frigider."
+  ],
+  [
+   "Ce scrie de obicei după „Ingrediente:” pe etichetă?",
+   "lista cu ce conține alimentul",
+   [
+    "numele vânzătorului",
+    "prețul",
+    "un desen"
+   ],
+   "După „Ingrediente:” urmează ce conține."
+  ],
+  [
+   "Care detectiv a citit bine eticheta?",
+   "Ana: „Primul ingredient e laptele, deci e cel mai mult lapte.”",
+   [
+    "Ion: „Primul ingredient e cel mai puțin, ultimul e cel mai mult.”",
+    "Dan: „Ingredientele sunt scrise la întâmplare, fără nicio ordine.”",
+    "Mihai: „Eticheta nu spune nimic important despre aliment.”"
+   ],
+   "Primul ingredient e cel mai mult."
+  ],
+  [
+   "De ce fructele de la piață nu au etichetă cu ingrediente?",
+   "sunt naturale, au un singur ingredient: ele însele",
+   [
+    "pentru că vânzătorul a uitat să le lipească pe fiecare",
+    "pentru că toate fructele de la piață sunt expirate",
+    "pentru că sunt procesate în fabrică, cu multe E-uri"
+   ],
+   "Un măr e doar măr."
+  ],
+  [
+   "Ce faci cu o banană foarte neagră și moale, cu miros ciudat?",
+   "o arăt unui adult",
+   [
+    "o mănânc repede",
+    "o dau colegilor",
+    "o pun în ghiozdan"
+   ],
+   "Semnele arată că s-a stricat."
+  ],
+  [
+   "Ce aliment alegi mai des, după Labo?",
+   "cel natural, cu puține ingrediente",
+   [
+    "cel procesat, cu multe E-uri",
+    "cel mai colorat",
+    "cel cu cea mai mare cutie"
+   ],
+   "Mâncăm mai des alimente naturale."
+  ],
+  [
+   "Ce aliment din lecție are doar două ingrediente pe etichetă?",
+   "iaurtul natural",
+   [
+    "sucul cu zahăr și coloranți",
+    "biscuiții cu cremă și arome",
+    "bomboanele cu E-uri"
+   ],
+   "Iaurtul natural: lapte, culturi lactice."
+  ],
+  [
+   "Ce aliment verifici cu degetele la piață, ca să vezi dacă e tare?",
+   "o piersică",
+   [
+    "o sticlă de apă închisă",
+    "o cutie de biscuiți sigilată",
+    "un borcan de gem"
+   ],
+   "Textura se verifică prin atingere."
+  ],
+  [
+   "Ce faci cu un aliment după ce i-a trecut data?",
+   "îl arăt unui adult",
+   [
+    "îl mănânc repede, până nu observă nimeni",
+    "îl pun la loc în frigider",
+    "îl dau la pisică"
+   ],
+   "Alimentul expirat nu se mănâncă."
+  ],
+  [
+   "Care cuvinte de pe ambalaj ne spun data?",
+   "„A se consuma înainte de”",
+   [
+    "„Ingrediente: lapte, culturi lactice”",
+    "„Iaurt natural, gustos”",
+    "„Produs cu dragoste”"
+   ],
+   "După aceste cuvinte urmează data."
+  ],
+  [
+   "Ce aliment are nevoie de frigider după ce îl deschizi?",
+   "sucul stors",
+   [
+    "orezul crud, uscat",
+    "pastele din pungă",
+    "sarea de bucătărie"
+   ],
+   "Sucul stors se strică la căldură."
+  ],
+  [
+   "Cum alegi o pâine bună la brutărie?",
+   "pufoasă și cu miros plăcut",
+   [
+    "tare ca piatra și cu pete verzi",
+    "cu puf alb pe coajă",
+    "cu miros de mucegai"
+   ],
+   "Pâinea proaspătă e pufoasă."
+  ]
+ ],
+ "greu": [
+  [
+   "Pe o băutură scrie: apă, zahăr, suc de mere. Ce afli despre ea?",
+   "are mai mult zahăr decât suc de mere",
+   [
+    "are mai mult suc de mere decât apă",
+    "are doar suc de mere",
+    "nu are deloc zahăr"
+   ],
+   "Ordinea arată cantitățile: apă > zahăr > suc de mere."
+  ],
+  [
+   "Pe biscuiți scrie: zahăr, făină, ulei. Ce are cel mai mult?",
+   "zahăr",
+   [
+    "făină",
+    "ulei",
+    "la fel din toate"
+   ],
+   "Primul ingredient, zahărul, e cel mai mult."
+  ],
+  [
+   "Pe un iaurt scrie: lapte, culturi lactice. Ce poți spune despre el?",
+   "are puține ingrediente, pe care le cunoaștem",
+   [
+    "are mulți aditivi E și coloranți puternici",
+    "are mult zahăr adăugat și arome de fructe",
+    "e făcut din suc de mere și apă cu zahăr"
+   ],
+   "Lapte și culturi lactice: puține ingrediente."
+  ],
+  [
+   "Care produs alegi, dacă amândouă sunt iaurturi?",
+   "iaurtul cu „lapte, culturi lactice”",
+   [
+    "iaurtul cu „zahăr, lapte, colorant, E-uri”",
+    "cel cu cutia cea mai colorată",
+    "cel care a expirat ieri"
+   ],
+   "Alegem produsul cu puține ingrediente cunoscute."
+  ],
+  [
+   "Pe o cutie scrie: „A se consuma înainte de: 10.03”. Azi e 12.03. Ce faci?",
+   "nu îl mănânc, a trecut data",
+   [
+    "îl mănânc, mai are două zile",
+    "îl gust puțin",
+    "îl dau unui coleg"
+   ],
+   "12 martie e după 10 martie: a expirat."
+  ],
+  [
+   "Pe o cutie scrie: „A se consuma înainte de: 30.06”. Azi e 1.06. Mai e bun?",
+   "da, mai sunt multe zile",
+   [
+    "nu, a expirat",
+    "nu se poate ști",
+    "doar dacă îl ținem la soare"
+   ],
+   "1 iunie e înainte de 30 iunie."
+  ],
+  [
+   "Ce greșeală face cine rupe partea cu mucegai de pe pâine și mănâncă restul?",
+   "mucegaiul poate fi și unde nu se vede",
+   [
+    "nu face nicio greșeală",
+    "ar fi trebuit să prăjească pâinea",
+    "ar fi trebuit s-o ude"
+   ],
+   "Nu mâncăm deloc pâinea cu mucegai."
+  ],
+  [
+   "De ce laptele stă în frigider, iar făina în cămară?",
+   "laptele se strică repede la căldură, făina uscată nu",
+   [
+    "făina se strică la rece, iar laptele nu se strică niciodată",
+    "amândouă ar trebui să stea la soare, pe pervaz, ca să se usuce",
+    "nu e nicio diferență, se pot pune oriunde, oricum"
+   ],
+   "Alimentele proaspete se țin la rece."
+  ],
+  [
+   "Ce simțuri folosește un detectiv al prospețimii la piață?",
+   "văzul, mirosul și atingerea",
+   [
+    "doar auzul",
+    "doar gustul, mușcând din toate",
+    "niciunul"
+   ],
+   "Culoarea, mirosul și textura."
+  ],
+  [
+   "Ce înseamnă E urmat de cifre pe o etichetă?",
+   "un aditiv",
+   [
+    "o vitamină din fructe",
+    "o dată de expirare",
+    "un preț"
+   ],
+   "Aditivii sunt notați cu E și cifre."
+  ],
+  [
+   "Care afirmație despre alimentele procesate este adevărată?",
+   "au fost schimbate în fabrică, ca chipsurile",
+   [
+    "cresc în pomi, ca merele",
+    "sunt mereu mai proaspete decât cele naturale",
+    "nu au niciodată ingrediente"
+   ],
+   "Procesate = schimbate în fabrică."
+  ],
+  [
+   "Care e ordinea corectă când verifici un iaurt din frigider?",
+   "mă uit la dată, apoi la cum arată și miroase",
+   [
+    "îl mănânc tot, apoi mă uit la dată pe capac",
+    "îl agit tare, apoi îl arunc fără să mă uit",
+    "nu verific nimic, iaurtul nu se strică niciodată"
+   ],
+   "Întâi data, apoi aspectul."
+  ],
+  [
+   "Ce faci dacă data e bună, dar iaurtul miroase acru și are cocoloașe?",
+   "nu îl mănânc și îl arăt unui adult",
+   [
+    "îl mănânc, că data e bună",
+    "îl amestec și îl mănânc",
+    "îl las la soare"
+   ],
+   "Și cu data bună, alimentul se poate strica dacă n-a fost păstrat bine."
+  ],
+  [
+   "Elena a lăsat laptele pe masă toată ziua, vara. Ce s-ar putea întâmpla?",
+   "s-ar putea strica",
+   [
+    "ar deveni mai proaspăt",
+    "s-ar face înghețată",
+    "nu se întâmplă nimic"
+   ],
+   "Laptele se strică la căldură."
+  ],
+  [
+   "De ce alimentele cu mulți conservanți țin mult pe raft?",
+   "conservanții nu le lasă să se strice",
+   [
+    "pentru că sunt culese de curând",
+    "pentru că sunt naturale",
+    "pentru că sunt ținute la soare"
+   ],
+   "Asta fac conservanții."
+  ],
+  [
+   "Pe un suc scrie: apă, zahăr, colorant, E-uri, suc de portocale 5%. Ce alegi în loc?",
+   "suc stors din portocale",
+   [
+    "încă două sticle din același suc",
+    "un suc cu și mai multe E-uri",
+    "o băutură energizantă"
+   ],
+   "Sucul stors e natural."
+  ],
+  [
+   "Care pereche aliment – loc de păstrare e greșită?",
+   "brânză – cămară, la căldură",
+   [
+    "lapte – frigider",
+    "orez – cămară, închis",
+    "ouă – frigider"
+   ],
+   "Brânza se păstrează în frigider."
+  ],
+  [
+   "Ce greșește cine spune: „Primul ingredient e cel mai puțin”?",
+   "primul ingredient e cel mai mult",
+   [
+    "nu greșește nimic",
+    "ingredientele nu au ordine",
+    "ultimul ingredient e cel mai mult"
+   ],
+   "Ingredientele sunt de la cel mai mult la cel mai puțin."
+  ],
+  [
+   "Ce faci dacă găsești în cămară o pungă de orez deschisă și cu gâze?",
+   "o arăt unui adult, nu o folosim",
+   [
+    "gătesc orezul oricum",
+    "scot gâzele și mănânc",
+    "o închid și o las acolo"
+   ],
+   "Orezul se ține în ambalaje bine închise."
+  ],
+  [
+   "Care e un aliment natural care are nevoie de frigider?",
+   "oul",
+   [
+    "chipsurile",
+    "biscuiții",
+    "pastele uscate"
+   ],
+   "Oul e natural și stă în frigider."
+  ],
+  [
+   "Care e un aliment procesat care poate sta în cămară?",
+   "biscuiții",
+   [
+    "carnea crudă",
+    "laptele proaspăt",
+    "brânza"
+   ],
+   "Biscuiții sunt procesați și stau în cămară."
+  ],
+  [
+   "Ana compară două pâini: una are 4 ingrediente, alta 15, cu multe E-uri. Ce alege?",
+   "pe cea cu 4 ingrediente",
+   [
+    "pe cea cu 15 ingrediente",
+    "pe cea mai colorată",
+    "pe cea mai mare"
+   ],
+   "Alegem puține ingrediente cunoscute."
+  ],
+  [
+   "De ce Labo spune că suntem „detectivi” când citim etichete?",
+   "căutăm indicii: data, ingredientele, păstrarea",
+   [
+    "căutăm hoți care fură prin magazin bomboane și biscuiți",
+    "căutăm jucării ascunse în cutiile de cereale",
+    "căutăm bomboane ascunse prin dulapurile din bucătărie"
+   ],
+   "Citim cu atenție indiciile de pe ambalaj."
+  ],
+  [
+   "Câte zile mai are un iaurt cu data 20.05, dacă azi e 17.05?",
+   "3",
+   [
+    "2",
+    "20",
+    "37"
+   ],
+   "20 − 17 = 3."
+  ],
+  [
+   "Ai 5 ambalaje. La 2 a trecut data. Câte sunt bune de mâncat, după dată?",
+   "3",
+   [
+    "2",
+    "5",
+    "7"
+   ],
+   "5 − 2 = 3."
+  ],
+  [
+   "De ce copiii citesc eticheta împreună cu un adult?",
+   "adultul îi ajută să înțeleagă data și ingredientele",
+   [
+    "ca adultul să mănânce alimentul în locul copilului",
+    "pentru că etichetele sunt secrete și doar adulții au voie",
+    "pentru că e interzis copiilor să se uite la ambalaje"
+   ],
+   "Adultul ajută la înțelegere."
+  ],
+  [
+   "Ce înseamnă că o roșie e „zbârcită”?",
+   "e veche, a pierdut apă",
+   [
+    "e foarte proaspătă",
+    "e necoaptă și tare",
+    "e lucioasă și fermă"
+   ],
+   "Zbârcit înseamnă vechi."
+  ],
+  [
+   "Care detectiv a verificat corect o pară la piață?",
+   "Ioana: s-a uitat la culoare, a mirosit-o și a pipăit-o ușor",
+   [
+    "Ion: a căutat eticheta cu ingrediente pe fiecare pară",
+    "Dan: a mușcat din toate perele, ca să le guste pe rând",
+    "Radu: a ales-o pe cea mai moale și mai pătată dintre toate"
+   ],
+   "Văzul, mirosul și atingerea."
+  ],
+  [
+   "Ce faci dacă găsești mucegai pe o căpșună dintr-o cutie?",
+   "arăt cutia unui adult, căpșunile de lângă pot fi atinse și ele",
+   [
+    "mănânc căpșunile din jurul ei, care par curate și bune",
+    "mănânc și căpșuna cu mucegai, dacă o spăl bine",
+    "o spăl cu apă rece și o mănânc imediat, întreagă"
+   ],
+   "Mucegaiul se poate întinde."
+  ],
+  [
+   "Ce produs e cel mai aproape de natură?",
+   "un măr spălat",
+   [
+    "un suc de mere cu zahăr și E-uri",
+    "napolitanele cu aromă de mere",
+    "bomboanele cu gust de mere"
+   ],
+   "Mărul e natural."
+  ],
+  [
+   "De ce data de pe ambalaj e importantă și pentru brânză, nu doar pentru lapte?",
+   "și brânza se poate strica după o vreme",
+   [
+    "brânza nu se strică niciodată",
+    "brânza are dată doar de frumusețe",
+    "brânza se ține la soare"
+   ],
+   "Toate alimentele proaspete au termen."
+  ],
+  [
+   "Ce faci înainte să pui alimentele în frigider după cumpărături?",
+   "le așez la locul lor: unele în frigider, altele în cămară",
+   [
+    "le pun pe toate la soare, pe balcon, să se încălzească",
+    "le pun pe toate în cămară, chiar și laptele și carnea",
+    "le las în sacoșă o zi întreagă, până am timp de ele"
+   ],
+   "Fiecare aliment are locul lui de păstrare."
+  ],
+  [
+   "Ce înseamnă că un aliment are „puține ingrediente, pe care le cunoaștem”?",
+   "e mai aproape de natură",
+   [
+    "are mulți aditivi",
+    "are multe E-uri",
+    "e foarte procesat"
+   ],
+   "Puține ingrediente cunoscute = mai natural."
+  ],
+  [
+   "Care este un semn că pâinea e proaspătă?",
+   "miroase plăcut și e pufoasă",
+   [
+    "are puf verde",
+    "e tare ca piatra și are pete",
+    "miroase a mucegai"
+   ],
+   "Pâinea proaspătă miroase frumos."
+  ],
+  [
+   "Un copil spune: „Dacă un aliment arată bine, nu mai citesc data.” Ce îi răspunzi?",
+   "e bine să citești și data",
+   [
+    "ai dreptate, data nu contează",
+    "data se citește doar la bomboane",
+    "data e doar pentru adulți"
+   ],
+   "Verificăm și data, și aspectul."
+  ],
+  [
+   "Care afirmație este falsă?",
+   "chipsurile sunt un aliment natural",
+   [
+    "morcovul e un aliment natural",
+    "laptele se ține în frigider",
+    "mucegaiul nu se miroase de aproape"
+   ],
+   "Chipsurile sunt procesate."
+  ],
+  [
+   "Ce se întâmplă cu un ambalaj de paste lăsat deschis?",
+   "pot intra gâze și umezeală",
+   [
+    "pastele devin mai bune",
+    "pastele se gătesc singure",
+    "nimic"
+   ],
+   "De aceea le ținem bine închise."
+  ],
+  [
+   "Care e cea mai bună alegere de gustare, după etichetă?",
+   "nuci simple, cu un singur ingredient",
+   [
+    "biscuiți cu 12 ingrediente și E-uri",
+    "bomboane cu coloranți",
+    "chipsuri cu arome"
+   ],
+   "Un singur ingredient natural."
+  ],
+  [
+   "Pe un borcan de gem scrie: zahăr, căpșuni. Ce are mai mult?",
+   "zahăr",
+   [
+    "căpșuni",
+    "la fel",
+    "nici zahăr, nici căpșuni"
+   ],
+   "Zahărul e primul, deci e cel mai mult."
+  ],
+  [
+   "Pe un borcan de gem scrie: căpșuni, zahăr. Ce are mai mult?",
+   "căpșuni",
+   [
+    "zahăr",
+    "la fel",
+    "niciunul"
+   ],
+   "Căpșunile sunt primele."
+  ],
+  [
+   "Care borcan de gem e mai bun: „căpșuni, zahăr” sau „zahăr, căpșuni”?",
+   "„căpșuni, zahăr”",
+   [
+    "„zahăr, căpșuni”",
+    "sunt la fel",
+    "niciunul"
+   ],
+   "Primul are mai multe căpșuni decât zahăr."
+  ],
+  [
+   "Ce faci dacă un pachet de carne din frigider are o dată trecută de 3 zile?",
+   "nu o mâncăm și o arăt unui adult",
+   [
+    "o gătim bine și o mâncăm",
+    "o mâncăm crudă repede",
+    "o dăm vecinilor"
+   ],
+   "Alimentul expirat nu se mai mănâncă."
+  ],
+  [
+   "Ce gând are un bun detectiv al prospețimii?",
+   "„Mă uit, miros și pipăi înainte să aleg.”",
+   [
+    "„Iau primul fruct, fără să mă uit.”",
+    "„Gust din toate fructele din piață.”",
+    "„Aleg fructele cele mai moi.”"
+   ],
+   "Văz, miros, atingere."
+  ],
+  [
+   "Ce greșeală face cine pune ouăle pe pervaz, la soare?",
+   "ouăle se țin în frigider",
+   [
+    "nicio greșeală",
+    "ouăle se țin în cămară deschisă",
+    "ouăle se țin în apă"
+   ],
+   "Ouăle stau în frigider."
+  ],
+  [
+   "Ce scrie pe eticheta iaurtului natural, la păstrare?",
+   "„A se păstra la frigider”",
+   [
+    "„A se păstra la soare”",
+    "„A se păstra în ghiozdan”",
+    "„A se păstra pe calorifer”"
+   ],
+   "Iaurtul se ține la rece."
+  ],
+  [
+   "De ce nu ne bazăm doar pe culoarea ambalajului când alegem?",
+   "ambalajul colorat nu spune dacă alimentul e sănătos",
+   [
+    "culoarea ambalajului arată mereu ce aliment e cel mai bun",
+    "ambalajul roșu înseamnă mereu că alimentul e proaspăt",
+    "culoarea ambalajului e scrisă pe etichetă, la ingrediente"
+   ],
+   "Citim eticheta, nu ne luăm după culori."
+  ],
+  [
+   "Ce aliment are nevoie de cele mai puține verificări pe etichetă?",
+   "un măr de la piață",
+   [
+    "un pachet de biscuiți",
+    "o cutie de cereale",
+    "o sticlă de suc"
+   ],
+   "Mărul nu are etichetă; îl verificăm cu simțurile."
+  ],
+  [
+   "Ce înseamnă termenul de valabilitate?",
+   "data până la care putem mânca alimentul",
+   [
+    "data la care a fost făcut magazinul",
+    "ziua în care l-am cumpărat",
+    "ziua de naștere a vânzătorului"
+   ],
+   "Termenul arată până când e bun."
+  ],
+  [
+   "De ce ținem alimentele în ambalaje sigilate în cămară?",
+   "ca să nu intre umezeală și gâze",
+   [
+    "ca să se coloreze frumos în timp ce stau acolo",
+    "ca să fie mai grele și să nu le ia vântul",
+    "ca să crească mai mari până le gătim"
+   ],
+   "Ambalajul închis le protejează."
+  ],
+  [
+   "Pe o etichetă scrie: roșii, sare. Ce aliment poate fi?",
+   "suc de roșii",
+   [
+    "lapte cu cacao și zahăr",
+    "biscuiți cu cremă de vanilie",
+    "gem de căpșuni cu zahăr"
+   ],
+   "Ingredientele: roșii și sare."
+  ],
+  [
+   "O cutie de cereale are pe etichetă: zahăr, porumb, colorant E. Ce sfat dai?",
+   "alege mai rar, are mult zahăr",
+   [
+    "mănânc-o în fiecare dimineață, toată cutia",
+    "e cel mai sănătos mic dejun din magazin",
+    "e un aliment natural, ca mărul"
+   ],
+   "Zahărul e primul ingredient."
+  ],
+  [
+   "Ce aliment a fost cel mai puțin schimbat în fabrică?",
+   "o pară",
+   [
+    "un suc de pere cu zahăr și arome",
+    "o prăjitură cu cremă de pere",
+    "bomboane cu gust de pere"
+   ],
+   "Para e naturală."
+  ],
+  [
+   "Ai 8 iaurturi. 3 au data trecută. Câte rămân bune?",
+   "5",
+   [
+    "3",
+    "11",
+    "8"
+   ],
+   "8 − 3 = 5."
+  ],
+  [
+   "Ce poate face un aliment să se strice mai repede, chiar dacă data e bună?",
+   "căldura",
+   [
+    "frigiderul bine închis",
+    "ambalajul sigilat, nedeschis",
+    "cămara uscată și răcoroasă"
+   ],
+   "Căldura strică alimentele proaspete."
+  ],
+  [
+   "Care alimente au nevoie de verificarea datei, nu doar de privit?",
+   "cele ambalate, cu etichetă",
+   [
+    "merele de la piață, fără etichetă",
+    "roșiile culese din grădină",
+    "castraveții de la bunica"
+   ],
+   "Alimentele ambalate au dată pe etichetă."
+  ]
+ ]
+}

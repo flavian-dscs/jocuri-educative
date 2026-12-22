@@ -188,3 +188,6 @@
 .sah-reactie-primita.nou { animation: sah-vine .4s ease-out; }
 .sah-reactii { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 8px 0; }
 .sah-reactie { border: 0; border-radius: 999px; background: #f1f5f9; padding: 6px 10px; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; }
+/* Poni (în locul robotului): în titlu, în bară și la „Poni se gândește” */
+.sah-cu-poni { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; }
+.sah-poni-mic { object-fit: contain; flex: none; vertical-align: middle; }

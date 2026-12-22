@@ -1,0 +1,1662 @@
+{
+ "id": "2-educatie-nutritionala-lactate-maturate-cereale",
+ "titlu": "Brânzeturile maturate și cerealele",
+ "clasa": 2,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Din ce se face brânza?",
+   "din lapte",
+   [
+    "din grâu și făină",
+    "din ouă de găină",
+    "din suc de fructe"
+   ],
+   "Brânza se face din lapte.",
+   "🧀"
+  ],
+  [
+   "Care este o brânză maturată?",
+   "telemeaua",
+   [
+    "iaurtul proaspăt de la magazin",
+    "laptele bătut",
+    "smântâna"
+   ],
+   "Telemeaua, cașcavalul și parmezanul sunt brânzeturi maturate."
+  ],
+  [
+   "Unde stă telemeaua?",
+   "în saramură",
+   [
+    "în suc de mere dulce",
+    "în zahăr tos",
+    "în ceai de mentă"
+   ],
+   "Telemeaua stă în saramură, adică în apă cu sare."
+  ],
+  [
+   "Ce este saramura?",
+   "apă cu sare",
+   [
+    "apă cu zahăr și lămâie",
+    "lapte cu cacao",
+    "ulei cu oțet"
+   ],
+   "Saramura este apă cu sare."
+  ],
+  [
+   "Care brânză se topește frumos?",
+   "cașcavalul",
+   [
+    "brânza din saramură, tare",
+    "parmezanul ras, uscat",
+    "nicio brânză nu se topește"
+   ],
+   "Cașcavalul se topește frumos.",
+   "🧀"
+  ],
+  [
+   "Care brânză e foarte tare și se rade peste paste?",
+   "parmezanul",
+   [
+    "telemeaua moale",
+    "brânza de vaci proaspătă",
+    "iaurtul"
+   ],
+   "Parmezanul e foarte tare și se rade."
+  ],
+  [
+   "Ce ne dă brânza pentru oase și dinți?",
+   "calciu",
+   [
+    "cofeină",
+    "zahăr",
+    "bule"
+   ],
+   "Brânzeturile au calciu.",
+   "🦷"
+  ],
+  [
+   "Cum mâncăm brânzeturile, pentru că sunt sărate?",
+   "în porții mici",
+   [
+    "în cantități foarte mari, la fiecare masă",
+    "doar cu zahăr deasupra",
+    "în loc de apă"
+   ],
+   "Brânzeturile sunt sărate, așa că mâncăm porții mici."
+  ],
+  [
+   "Din ce se face pâinea?",
+   "din grâu",
+   [
+    "din lapte",
+    "din carne",
+    "din ouă de rață"
+   ],
+   "Pâinea se face din făină de grâu.",
+   "🍞"
+  ],
+  [
+   "Din ce se fac pastele?",
+   "din grâu dur",
+   [
+    "din lapte și brânză",
+    "din fructe uscate",
+    "din orez și zahăr"
+   ],
+   "Pastele se fac din grâu dur.",
+   "🍝"
+  ],
+  [
+   "Din ce se fac fulgii de ovăz?",
+   "din ovăz",
+   [
+    "din orez",
+    "din porumb copt",
+    "din grâu dur"
+   ],
+   "Fulgii de ovăz se fac din ovăz.",
+   "🥣"
+  ],
+  [
+   "Ce ne dau cerealele?",
+   "energie",
+   [
+    "somn mult",
+    "sete mare",
+    "cofeină"
+   ],
+   "Cerealele ne dau energie pentru joacă și învățat."
+  ],
+  [
+   "Quinoa se gătește la fel ca...",
+   "orezul",
+   [
+    "cașcavalul",
+    "oul",
+    "laptele"
+   ],
+   "Quinoa se gătește la fel ca orezul.",
+   "🌾"
+  ],
+  [
+   "Care dintre acestea este o cereală?",
+   "grâul",
+   [
+    "brânza",
+    "laptele",
+    "mărul"
+   ],
+   "Grâul este o cereală."
+  ],
+  [
+   "Ce mâncăm cu lapte la micul dejun?",
+   "cereale sau fulgi de ovăz",
+   [
+    "fructe de mare crude",
+    "sarmale",
+    "ciorbă de pește"
+   ],
+   "Mulți copii mănâncă cereale cu lapte dimineața."
+  ],
+  [
+   "Ce alegem mai des la micul dejun?",
+   "cereale cu puțin zahăr",
+   [
+    "cereale cu mult zahăr și cremă",
+    "biscuiți cu glazură",
+    "bomboane colorate"
+   ],
+   "Alegem fulgi de ovăz sau cereale cu puțin zahăr."
+  ],
+  [
+   "Care dintre acestea NU este brânză?",
+   "pâinea",
+   [
+    "telemeaua",
+    "cașcavalul",
+    "parmezanul"
+   ],
+   "Pâinea se face din grâu."
+  ],
+  [
+   "Orezul îl mâncăm...",
+   "fiert",
+   [
+    "crud, direct din pungă",
+    "uscat la soare",
+    "înghețat"
+   ],
+   "Orezul îl fierbem."
+  ],
+  [
+   "Pastele integrale ne dau și...",
+   "fibre",
+   [
+    "cofeină",
+    "bule",
+    "sare multă"
+   ],
+   "Pâinea și pastele integrale ne dau fibre, care ajută burtica."
+  ],
+  [
+   "Care plantă este o cereală?",
+   "porumbul",
+   [
+    "morcovul",
+    "ceapa",
+    "varza"
+   ],
+   "Grâul, orezul, ovăzul și porumbul sunt cereale.",
+   "🌽"
+  ],
+  [
+   "Brânza maturată a stat mult timp la păstrat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Maturată înseamnă că a stat săptămâni sau luni la păstrat."
+  ],
+  [
+   "Brânzeturile sunt dulci și le mâncăm mult.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Brânzeturile sunt sărate, deci mâncăm porții mici."
+  ],
+  [
+   "Pâinea se face din lapte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pâinea se face din făină de grâu."
+  ],
+  [
+   "Cerealele ne dau energie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cerealele ne dau energie pentru joacă și învățat."
+  ],
+  [
+   "Ce pune copilul din lecție pe pâine, la micul dejun?",
+   "telemea și castraveți",
+   [
+    "ciocolată și bomboane",
+    "maioneză și chipsuri",
+    "gem și frișcă"
+   ],
+   "Copilul desenează pâine cu telemea și castraveți."
+  ],
+  [
+   "Ce desenăm la activitatea din lecție?",
+   "un mic dejun bun",
+   [
+    "un vapor pe mare",
+    "o mașină de curse",
+    "un castel"
+   ],
+   "Desenăm pâine, brânză și o legumă."
+  ],
+  [
+   "Ce culoare are de obicei telemeaua?",
+   "albă",
+   [
+    "albastră",
+    "neagră",
+    "roșie"
+   ],
+   "Telemeaua este o brânză albă."
+  ],
+  [
+   "Ce face brânza maturată mai tare?",
+   "timpul lung la păstrat",
+   [
+    "zahărul pus în ea",
+    "soarele puternic",
+    "apa rece de la robinet"
+   ],
+   "Stând mult la păstrat, brânza devine mai tare."
+  ],
+  [
+   "Ce gust are brânza maturată?",
+   "mai puternic",
+   [
+    "fără niciun gust",
+    "dulce ca mierea",
+    "acru ca lămâia"
+   ],
+   "Maturarea îi dă un gust mai puternic."
+  ],
+  [
+   "De unde vine quinoa?",
+   "din America de Sud",
+   [
+    "de pe Lună",
+    "din Polul Nord",
+    "din fundul mării"
+   ],
+   "Quinoa vine de departe, din America de Sud."
+  ],
+  [
+   "Ce are quinoa?",
+   "semințe mici",
+   [
+    "frunze mari ca varza",
+    "o coajă tare ca nuca",
+    "ace ca ariciul"
+   ],
+   "Quinoa este o plantă cu semințe mici."
+  ],
+  [
+   "Ce mâncare din cereale e albă și mică și se fierbe?",
+   "orezul",
+   [
+    "brânza",
+    "ouăle",
+    "cașcavalul"
+   ],
+   "Orezul se fierbe."
+  ],
+  [
+   "Unde se coace pâinea?",
+   "în cuptor",
+   [
+    "în frigider",
+    "în saramură",
+    "în tigaie cu apă rece"
+   ],
+   "Pâinea se coace în cuptor."
+  ],
+  [
+   "Ce cereală crește în știuleți?",
+   "porumbul",
+   [
+    "orezul",
+    "ovăzul",
+    "quinoa"
+   ],
+   "Porumbul crește în știuleți.",
+   "🌽"
+  ],
+  [
+   "Ce adaugi la fulgii de ovăz ca să fie un mic dejun bun?",
+   "lapte și fructe",
+   [
+    "sare și piper",
+    "ulei și oțet",
+    "suc carbogazos"
+   ],
+   "Fulgii de ovăz cu lapte și fructe ne dau energie toată dimineața."
+  ],
+  [
+   "Câte bucăți de brânză e bine să mănânci odată?",
+   "o bucățică mică",
+   [
+    "o roată întreagă de cașcaval",
+    "un kilogram",
+    "cât mai multe"
+   ],
+   "Brânzeturile sunt sărate, mâncăm puțin."
+  ],
+  [
+   "Ce face calciul?",
+   "ne face oasele și dinții puternici",
+   [
+    "ne face să adormim imediat",
+    "ne face părul verde",
+    "ne face să ne fie sete"
+   ],
+   "Calciul ne întărește oasele și dinții."
+  ],
+  [
+   "Ce brânză pui pe pizza pentru că se topește?",
+   "cașcavalul",
+   [
+    "telemeaua din saramură",
+    "brânza de vaci",
+    "iaurtul"
+   ],
+   "Cașcavalul se topește frumos."
+  ],
+  [
+   "Biscuiții cu cremă au...",
+   "mult zahăr",
+   [
+    "multe proteine",
+    "mult calciu",
+    "multă apă"
+   ],
+   "Unii biscuiți și unele cereale au foarte mult zahăr."
+  ],
+  [
+   "Cine te ajută să citești ce scrie pe cutia de cereale?",
+   "un adult",
+   [
+    "un câine",
+    "o jucărie",
+    "nimeni"
+   ],
+   "Un adult te ajută să citești cutia."
+  ],
+  [
+   "Ce face parmezanul pe paste?",
+   "se rade deasupra",
+   [
+    "se toarnă ca apa",
+    "se pune întreg, ca o piatră",
+    "se bea separat"
+   ],
+   "Parmezanul e tare și se rade peste paste."
+  ],
+  [
+   "Fulgii de ovăz sunt făcuți din orez.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fulgii de ovăz sunt făcuți din ovăz."
+  ],
+  [
+   "Care este un aliment din cereale?",
+   "biscuitul",
+   [
+    "brânza",
+    "oul",
+    "peștele"
+   ],
+   "Biscuiții se fac din făină de cereale."
+  ],
+  [
+   "Ce aliment din lecție se mănâncă la micul dejun, cu lapte?",
+   "fulgii de ovăz",
+   [
+    "parmezanul",
+    "telemeaua",
+    "cașcavalul"
+   ],
+   "Fulgii de ovăz cu lapte sunt un mic dejun bun."
+  ],
+  [
+   "Ce mănânci dacă vrei calciu?",
+   "brânză",
+   [
+    "bomboane",
+    "suc",
+    "chipsuri"
+   ],
+   "Brânza are calciu."
+  ],
+  [
+   "Ce face un copil ca să crească oase puternice?",
+   "mănâncă și lactate",
+   [
+    "bea doar suc dulce",
+    "nu mănâncă nimic dimineața",
+    "mănâncă doar dulciuri"
+   ],
+   "Lactatele au calciu pentru oase."
+  ],
+  [
+   "Ce aliment din grâu mâncăm aproape zilnic?",
+   "pâinea",
+   [
+    "cașcavalul",
+    "parmezanul",
+    "iaurtul"
+   ],
+   "Pâinea se face din grâu."
+  ],
+  [
+   "Ce faci cu pastele înainte să le mănânci?",
+   "le fierbi",
+   [
+    "le îngheți",
+    "le usuci la soare",
+    "le pui în saramură"
+   ],
+   "Pastele se fierb."
+  ],
+  [
+   "Pastele se fac din...",
+   "grâu dur",
+   [
+    "lapte",
+    "ouă de prepeliță",
+    "creveți"
+   ],
+   "Pastele se fac din făină de grâu dur."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Labo",
+   [
+    "Inimi",
+    "Semi",
+    "Zâna"
+   ],
+   "Labo ne-a vorbit despre brânzeturi și cereale.",
+   "🧪"
+  ],
+  [
+   "Ce brânză românească stă în saramură?",
+   "telemeaua",
+   [
+    "parmezanul",
+    "cașcavalul afumat",
+    "brânza topită"
+   ],
+   "Telemeaua stă în saramură."
+  ],
+  [
+   "Ce dă energie mai mult timp: ovăzul sau biscuiții cu cremă?",
+   "ovăzul",
+   [
+    "biscuiții cu cremă",
+    "sunt la fel",
+    "niciunul"
+   ],
+   "Ovăzul ne ține în putere până la prânz."
+  ],
+  [
+   "Ce animal ne dă laptele din care se face cașcavalul?",
+   "vaca",
+   [
+    "găina",
+    "peștele",
+    "albina"
+   ],
+   "Brânzeturile se fac din lapte, de exemplu de vacă.",
+   "🐄"
+  ],
+  [
+   "Unde păstrăm cașcavalul acasă?",
+   "în frigider",
+   [
+    "pe calorifer",
+    "în cutia cu creioane",
+    "la soare, pe balcon"
+   ],
+   "Brânzeturile se țin la rece."
+  ],
+  [
+   "Ce cereală mică și albă mâncăm cu legume?",
+   "orezul",
+   [
+    "telemeaua",
+    "cașcavalul",
+    "laptele"
+   ],
+   "Orezul este o cereală.",
+   "🍚"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce înseamnă „brânză maturată”?",
+   "brânză lăsată mult timp să se maturizeze",
+   [
+    "brânză făcută chiar azi dimineață, proaspătă",
+    "brânză făcută din fructe și zahăr",
+    "brânză care nu a stat deloc la păstrat"
+   ],
+   "Brânza maturată a stat săptămâni sau luni la păstrat."
+  ],
+  [
+   "Cât timp stă la păstrat o brânză maturată?",
+   "săptămâni sau luni",
+   [
+    "doar câteva minute",
+    "o singură oră",
+    "o zi și o noapte"
+   ],
+   "Maturarea durează săptămâni sau chiar luni."
+  ],
+  [
+   "Care listă cuprinde doar brânzeturi maturate?",
+   "telemea, cașcaval, parmezan",
+   [
+    "telemea, pâine, orez",
+    "cașcaval, paste, ovăz",
+    "parmezan, iaurt, lapte dulce"
+   ],
+   "Telemeaua, cașcavalul și parmezanul sunt maturate."
+  ],
+  [
+   "Care listă cuprinde doar alimente din cereale?",
+   "pâine, paste, orez, fulgi de ovăz",
+   [
+    "pâine, telemea, cașcaval, lapte",
+    "orez, parmezan, ouă, pește",
+    "paste, brânză, iaurt, smântână"
+   ],
+   "Toate sunt derivate cerealiere."
+  ],
+  [
+   "De ce mâncăm brânzeturi doar în porții mici?",
+   "pentru că sunt sărate",
+   [
+    "pentru că sunt foarte dulci",
+    "pentru că au cofeină",
+    "pentru că sunt prea tari pentru dinți"
+   ],
+   "Brânzeturile sunt sărate."
+  ],
+  [
+   "Ce brânză potrivești cu fiecare descriere: „se rade peste paste”?",
+   "parmezanul",
+   [
+    "telemeaua",
+    "cașcavalul",
+    "brânza dulce de vaci"
+   ],
+   "Parmezanul e foarte tare și se rade."
+  ],
+  [
+   "Ce brânză potrivești cu „stă în apă cu sare”?",
+   "telemeaua",
+   [
+    "parmezanul",
+    "cașcavalul",
+    "brânza topită"
+   ],
+   "Telemeaua stă în saramură."
+  ],
+  [
+   "Ce brânză potrivești cu „se topește frumos”?",
+   "cașcavalul",
+   [
+    "telemeaua",
+    "parmezanul",
+    "brânza de oaie"
+   ],
+   "Cașcavalul se topește frumos."
+  ],
+  [
+   "Ce substanță din brânză ne întărește dinții?",
+   "calciul",
+   [
+    "zahărul",
+    "sarea",
+    "cofeina"
+   ],
+   "Calciul ne face oasele și dinții puternici."
+  ],
+  [
+   "Care mic dejun ne dă energie toată dimineața?",
+   "fulgi de ovăz cu lapte și fructe",
+   [
+    "doar biscuiți cu cremă de ciocolată",
+    "nimic, doar un pahar de suc",
+    "o pungă de chipsuri cu sare"
+   ],
+   "Ovăzul, laptele și fructele ne țin în putere."
+  ],
+  [
+   "Ce au în plus pâinea și pastele integrale?",
+   "fibre, care ajută burtica",
+   [
+    "mult zahăr adăugat",
+    "cofeină care ne trezește",
+    "bule de aer"
+   ],
+   "Integralele ne dau fibre."
+  ],
+  [
+   "Din ce cereală se fac pastele?",
+   "grâu dur",
+   [
+    "orez",
+    "ovăz",
+    "porumb"
+   ],
+   "Pastele se fac din grâu dur."
+  ],
+  [
+   "Ce cereale sunt numite în lecție?",
+   "grâul, orezul, ovăzul și porumbul",
+   [
+    "brânza, laptele și iaurtul",
+    "merele, perele și prunele",
+    "ouăle, peștele și carnea"
+   ],
+   "Cerealele sunt grâul, orezul, ovăzul, porumbul."
+  ],
+  [
+   "Ce este quinoa?",
+   "o plantă cu semințe mici",
+   [
+    "o brânză din America",
+    "un fel de lapte",
+    "un pește mic"
+   ],
+   "Quinoa este o plantă cu semințe mici."
+  ],
+  [
+   "Cum se gătește quinoa?",
+   "se fierbe, ca orezul",
+   [
+    "se rade, ca parmezanul",
+    "se coace, ca pâinea",
+    "se bea, ca laptele"
+   ],
+   "Quinoa se gătește la fel ca orezul."
+  ],
+  [
+   "De ce trebuie să fim atenți la cerealele pentru micul dejun?",
+   "unele au foarte mult zahăr",
+   [
+    "toate sunt făcute din brânză",
+    "toate au cofeină",
+    "sunt foarte sărate"
+   ],
+   "Unele cereale au foarte mult zahăr."
+  ],
+  [
+   "Cu ce desenezi un mic dejun bun, după lecție?",
+   "o felie de pâine, brânză și o legumă",
+   [
+    "doar bomboane și o prăjitură",
+    "un suc cu bule și chipsuri",
+    "o ciocolată mare"
+   ],
+   "Activitatea: pâine, brânză și o legumă."
+  ],
+  [
+   "Ce ne dau cerealele pentru joacă și învățat?",
+   "energie",
+   [
+    "somn",
+    "sare",
+    "bule"
+   ],
+   "Cerealele ne dau energie."
+  ],
+  [
+   "Care este diferența dintre telemea și parmezan?",
+   "telemeaua stă în saramură, parmezanul e foarte tare",
+   [
+    "parmezanul stă în saramură, telemeaua e foarte tare",
+    "amândouă sunt făcute din grâu",
+    "nu e nicio diferență"
+   ],
+   "Telemeaua e în saramură; parmezanul e tare și se rade."
+  ],
+  [
+   "Ce cereală se folosește pentru fulgi la micul dejun?",
+   "ovăzul",
+   [
+    "grâul dur pentru paste",
+    "porumbul pentru mămăligă",
+    "orezul pentru sarmale"
+   ],
+   "Fulgii de ovăz se fac din ovăz."
+  ],
+  [
+   "Ce mâncare românească se face din porumb?",
+   "mămăliga",
+   [
+    "pâinea albă",
+    "pastele",
+    "cașcavalul"
+   ],
+   "Mămăliga se face din mălai, adică porumb."
+  ],
+  [
+   "De ce ajută fibrele?",
+   "ajută burtica să lucreze bine",
+   [
+    "ne fac să ne crească părul",
+    "ne fac să fim mai somnoroși",
+    "ne colorează dinții"
+   ],
+   "Fibrele ajută digestia."
+  ],
+  [
+   "Ce brânză ai pune într-o salată de legume?",
+   "telemea",
+   [
+    "parmezan întreg, nerazuit",
+    "cașcaval topit fierbinte",
+    "nicio brânză nu merge"
+   ],
+   "Salata de legume cu telemea e foarte gustoasă."
+  ],
+  [
+   "Ce aliment din cereale e o gustare mai bună decât biscuiții cu cremă?",
+   "o felie de pâine integrală cu brânză",
+   [
+    "o ciocolată mare cu alune",
+    "un pachet de biscuiți umpluți",
+    "o pungă de chipsuri"
+   ],
+   "Pâinea integrală cu brânză ne dă energie și calciu."
+  ],
+  [
+   "Care este un mic dejun mai puțin sănătos?",
+   "doar biscuiți cu cremă",
+   [
+    "fulgi de ovăz cu lapte",
+    "pâine cu brânză și roșie",
+    "iaurt cu fructe"
+   ],
+   "Biscuiții cu cremă au mult zahăr."
+  ],
+  [
+   "Ce aliment are atât cereale, cât și lactate?",
+   "pâine cu brânză",
+   [
+    "măr cu pere",
+    "apă cu lămâie",
+    "morcov cu varză"
+   ],
+   "Pâinea e din cereale, brânza e lactat."
+  ],
+  [
+   "Ce face brânza maturată când stă mult timp?",
+   "devine mai tare și cu gust mai puternic",
+   [
+    "devine moale și curge ca apa din pahar",
+    "devine dulce ca mierea de albine",
+    "dispare complet din frigider"
+   ],
+   "Așa devine mai tare și mai gustoasă."
+  ],
+  [
+   "Care brânză din lecție se topește în sandvișul cald?",
+   "cașcavalul",
+   [
+    "telemeaua",
+    "parmezanul",
+    "brânza de vaci"
+   ],
+   "Cașcavalul se topește frumos."
+  ],
+  [
+   "Un copil pune parmezan ras pe paste. Ce aliment din cereale mănâncă?",
+   "pastele",
+   [
+    "parmezanul",
+    "sarea",
+    "apa"
+   ],
+   "Pastele sunt din grâu dur."
+  ],
+  [
+   "Ce cereală se fierbe pentru pilaf?",
+   "orezul",
+   [
+    "ovăzul",
+    "grâul dur",
+    "quinoa"
+   ],
+   "Pilaful se face din orez."
+  ],
+  [
+   "Cine alege mai bine: Ana, cu cereale cu puțin zahăr, sau Ion, cu cereale cu mult zahăr?",
+   "Ana",
+   [
+    "Ion",
+    "amândoi la fel",
+    "niciunul"
+   ],
+   "Alegem cereale cu puțin zahăr."
+  ],
+  [
+   "Ce faci împreună cu un adult la magazin, la raftul cu cereale?",
+   "citim ce scrie pe cutie",
+   [
+    "alegem cutia cea mai colorată",
+    "luăm cea mai mare cutie",
+    "luăm cea cu cele mai multe desene"
+   ],
+   "Un adult te ajută să citești cutia."
+  ],
+  [
+   "Ce aliment din lecție vine de foarte departe?",
+   "quinoa",
+   [
+    "grâul",
+    "telemeaua",
+    "porumbul"
+   ],
+   "Quinoa vine din America de Sud."
+  ],
+  [
+   "Brânza și laptele sunt în aceeași grupă: lactatele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Brânza se face din lapte, deci e lactat."
+  ],
+  [
+   "Ce grupă stă la baza piramidei alimentelor?",
+   "cerealele",
+   [
+    "brânzeturile",
+    "dulciurile",
+    "grăsimile"
+   ],
+   "Cerealele, ca pâinea și pastele, stau la baza piramidei."
+  ],
+  [
+   "Ce mâncare caldă are brânză topită?",
+   "sandvișul cald cu cașcaval",
+   [
+    "salata de fructe",
+    "supa rece",
+    "ceaiul de tei"
+   ],
+   "Cașcavalul se topește în sandvișul cald."
+  ],
+  [
+   "Ce fac grâul, orezul și ovăzul?",
+   "sunt cereale din care se fac alimente",
+   [
+    "sunt brânzeturi maturate în saramură",
+    "sunt fructe de mare din Marea Neagră",
+    "sunt băuturi pentru micul dejun"
+   ],
+   "Din boabele cerealelor se fac multe alimente."
+  ],
+  [
+   "Ce aliment din cereale e potrivit înainte de o oră de sport?",
+   "o felie de pâine",
+   [
+    "o cutie de bomboane",
+    "o băutură energizantă",
+    "un suc cu bule"
+   ],
+   "Cerealele ne dau energie."
+  ],
+  [
+   "Ce ar fi greșit: să mănânci o roată întreagă de telemea?",
+   "da, brânza e sărată și mâncăm puțin",
+   [
+    "nu, poți mânca oricât",
+    "nu, telemeaua nu are sare",
+    "da, pentru că e dulce"
+   ],
+   "Mâncăm porții mici de brânză."
+  ],
+  [
+   "Ce produs NU este făcut din cereale?",
+   "cașcavalul",
+   [
+    "pâinea",
+    "biscuiții",
+    "pastele"
+   ],
+   "Cașcavalul e făcut din lapte."
+  ],
+  [
+   "Ce produs NU este făcut din lapte?",
+   "orezul",
+   [
+    "telemeaua",
+    "cașcavalul",
+    "parmezanul"
+   ],
+   "Orezul este o cereală."
+  ],
+  [
+   "Cum se numește apa cu sare în care stă telemeaua?",
+   "saramură",
+   [
+    "sirop",
+    "compot",
+    "limonadă"
+   ],
+   "Saramura este apă cu sare."
+  ],
+  [
+   "Ce alegi pentru un sandviș sănătos?",
+   "pâine integrală, brânză și roșie",
+   [
+    "pâine albă cu ciocolată și frișcă",
+    "biscuiți cu cremă și gem",
+    "chipsuri între două felii"
+   ],
+   "Pâinea integrală, brânza și legumele fac un sandviș bun."
+  ],
+  [
+   "Care brânză se potrivește cel mai bine peste o farfurie de spaghete?",
+   "parmezanul ras",
+   [
+    "telemeaua din saramură",
+    "brânza de vaci dulce",
+    "iaurtul grecesc"
+   ],
+   "Parmezanul se rade peste paste."
+  ],
+  [
+   "Ce aliment ne ajută dinții să fie puternici?",
+   "brânza",
+   [
+    "bomboanele",
+    "sucul carbogazos",
+    "acadeaua"
+   ],
+   "Brânza are calciu pentru dinți."
+  ],
+  [
+   "Ce ne dau biscuiții cu mult zahăr, comparativ cu ovăzul?",
+   "energie pentru puțin timp",
+   [
+    "energie toată ziua",
+    "multe fibre și vitamine",
+    "mai mult calciu"
+   ],
+   "Zahărul dă energie scurtă; ovăzul ne ține mai mult."
+  ],
+  [
+   "Ce cereală dă mălaiul?",
+   "porumbul",
+   [
+    "ovăzul",
+    "orezul",
+    "grâul dur"
+   ],
+   "Mălaiul se face din porumb."
+  ],
+  [
+   "Ce poți adăuga la fulgii de ovăz pentru vitamine?",
+   "fructe",
+   [
+    "sare",
+    "ulei",
+    "piper"
+   ],
+   "Fructele aduc vitamine."
+  ],
+  [
+   "Ce fel de pâine are mai multe fibre?",
+   "pâinea integrală",
+   [
+    "pâinea albă moale",
+    "cornul cu ciocolată",
+    "biscuitul cu cremă"
+   ],
+   "Pâinea integrală are fibre."
+  ],
+  [
+   "Ce faci cu brânza când vrei s-o păstrezi?",
+   "o ții în frigider",
+   [
+    "o lași la soare",
+    "o pui în ghiozdan o săptămână",
+    "o ții lângă calorifer"
+   ],
+   "Brânzeturile se păstrează în frigider."
+  ],
+  [
+   "Ce aliment alegi pentru oase puternice?",
+   "o felie de cașcaval",
+   [
+    "o acadea colorată, cu multe arome",
+    "un pahar mare de suc carbogazos",
+    "o pungă de bomboane"
+   ],
+   "Brânza are calciu."
+  ],
+  [
+   "Ce aliment se face din făină de grâu și se coace la brutărie?",
+   "pâinea",
+   [
+    "telemeaua",
+    "quinoa",
+    "orezul"
+   ],
+   "Pâinea se face din grâu și se coace."
+  ],
+  [
+   "Ce alegi la micul dejun, ca să ai energie la ore?",
+   "pâine cu brânză",
+   [
+    "doar un pahar de suc carbogazos",
+    "nimic, merg la școală flămând",
+    "o ciocolată și o băutură energizantă"
+   ],
+   "Pâinea dă energie, brânza calciu."
+  ],
+  [
+   "Ce cereală se folosește la fulgii pe care îi punem în iaurt?",
+   "ovăzul",
+   [
+    "grâul dur",
+    "quinoa",
+    "orezul"
+   ],
+   "Fulgii de ovăz se pun și în iaurt."
+  ],
+  [
+   "Ce înseamnă „a se maturiza”, pentru brânză?",
+   "a sta mult la păstrat, ca să capete gust",
+   [
+    "a fi topită repede în tigaie la foc mare",
+    "a fi amestecată cu zahăr și fructe",
+    "a fi aruncată pentru că s-a stricat"
+   ],
+   "Brânza se maturizează stând mult la păstrat."
+  ]
+ ],
+ "greu": [
+  [
+   "Andrei vrea un mic dejun care să-i dea energie până la prânz. Ce alege?",
+   "fulgi de ovăz cu lapte și o banană",
+   [
+    "trei biscuiți cu cremă de ciocolată și un suc",
+    "o acadea mare și un pahar de suc carbogazos",
+    "doar un pahar de apă, fără nimic de mâncat"
+   ],
+   "Ovăzul, laptele și fructele ne dau energie mai mult timp."
+  ],
+  [
+   "Care afirmație despre telemea este adevărată?",
+   "e o brânză maturată, păstrată în saramură",
+   [
+    "e o cereală care se fierbe ca orezul",
+    "e o brânză care se rade peste paste",
+    "e făcută din grâu dur, ca pastele"
+   ],
+   "Telemeaua e o brânză maturată, în saramură."
+  ],
+  [
+   "Ce au în comun telemeaua, cașcavalul și parmezanul?",
+   "toate sunt brânzeturi maturate",
+   [
+    "toate sunt cereale pentru micul dejun",
+    "toate se fac din grâu dur",
+    "toate vin din America de Sud"
+   ],
+   "Toate trei sunt brânzeturi maturate."
+  ],
+  [
+   "Ce au în comun pâinea, pastele și fulgii de ovăz?",
+   "toate se fac din cereale",
+   [
+    "toate se fac din lapte",
+    "toate stau în saramură",
+    "toate se rad peste mâncare"
+   ],
+   "Toate sunt derivate cerealiere."
+  ],
+  [
+   "Care pereche e greșită?",
+   "quinoa – brânză maturată",
+   [
+    "parmezan – se rade",
+    "telemea – saramură",
+    "paste – grâu dur"
+   ],
+   "Quinoa este o plantă cu semințe, nu brânză."
+  ],
+  [
+   "Maria a mâncat o farfurie mare de telemea. Ce i-ai spune?",
+   "brânza e sărată, e mai bine o porție mică",
+   [
+    "ai făcut foarte bine, mănâncă și mai multă",
+    "telemeaua e dulce, nu are sare deloc",
+    "telemeaua se mănâncă doar cu zahăr"
+   ],
+   "Brânzeturile sunt sărate; mâncăm porții mici."
+  ],
+  [
+   "De ce parmezanul se rade, iar telemeaua se taie felii?",
+   "parmezanul e foarte tare",
+   [
+    "parmezanul e foarte moale, ca apa",
+    "telemeaua e mai tare decât parmezanul",
+    "amândouă se beau din pahar"
+   ],
+   "Parmezanul e foarte tare și se rade."
+  ],
+  [
+   "Un copil spune: „Brânza maturată e făcută ieri.” Ce greșeală face?",
+   "brânza maturată a stat săptămâni sau luni",
+   [
+    "nu e nicio greșeală, exact așa este brânza maturată",
+    "brânza maturată se face din grâu, nu din lapte",
+    "brânza maturată nu se poate mânca niciodată"
+   ],
+   "Maturată înseamnă că a stat mult timp la păstrat."
+  ],
+  [
+   "Ce aliment are și calciu, și energie din cereale?",
+   "un sandviș cu pâine și brânză",
+   [
+    "un pahar mare de suc carbogazos",
+    "o acadea colorată",
+    "o ceașcă de ceai de mentă"
+   ],
+   "Pâinea dă energie, brânza dă calciu."
+  ],
+  [
+   "De ce fulgii de ovăz sunt mai buni dimineața decât cerealele cu mult zahăr?",
+   "ne țin în putere mai mult timp",
+   [
+    "au mult mai mult zahăr adăugat",
+    "ne fac să adormim la ore",
+    "au cofeină care ne trezește"
+   ],
+   "Ovăzul ne dă energie până la prânz."
+  ],
+  [
+   "Pe cutia de cereale scrie că zahărul e primul ingredient. Ce înseamnă?",
+   "are foarte mult zahăr",
+   [
+    "nu are deloc zahăr",
+    "are mult calciu",
+    "e făcută din brânză"
+   ],
+   "Primul ingredient e cel mai mult; deci au mult zahăr."
+  ],
+  [
+   "Ce aliment din lecție se gătește ca orezul, dar vine din America de Sud?",
+   "quinoa",
+   [
+    "porumbul",
+    "ovăzul",
+    "grâul dur"
+   ],
+   "Quinoa vine din America de Sud și se fierbe ca orezul."
+  ],
+  [
+   "Ioana nu bea lapte. Ce aliment din lecție îi poate da calciu?",
+   "brânza",
+   [
+    "pâinea albă",
+    "orezul fiert",
+    "pastele"
+   ],
+   "Brânzeturile au calciu."
+  ],
+  [
+   "Care mic dejun are o cereală, un lactat și o legumă?",
+   "pâine, telemea și castraveți",
+   [
+    "lapte, iaurt și brânză",
+    "pâine, paste și orez",
+    "mere, pere și prune"
+   ],
+   "Pâinea e cereală, telemeaua lactat, castravetele legumă."
+  ],
+  [
+   "Ce greșește cine spune: „Pastele se fac din orez”?",
+   "pastele se fac din grâu dur",
+   [
+    "pastele se fac din lapte",
+    "pastele sunt brânzeturi",
+    "nu greșește nimic"
+   ],
+   "Pastele se fac din grâu dur."
+  ],
+  [
+   "Ce aliment din lecție e cel mai potrivit să-l razi peste paste?",
+   "parmezanul",
+   [
+    "telemeaua",
+    "quinoa",
+    "fulgii de ovăz"
+   ],
+   "Parmezanul e tare și se rade."
+  ],
+  [
+   "De ce e mai bună pâinea integrală decât biscuiții cu cremă, ca gustare?",
+   "are fibre și puțin zahăr",
+   [
+    "are mai multă cremă și zahăr",
+    "are cofeină care te trezește",
+    "e mai colorată și mai dulce"
+   ],
+   "Pâinea integrală are fibre și puțin zahăr."
+  ],
+  [
+   "Care dintre alimente NU ar trebui să stea la baza mesei de dimineață?",
+   "biscuiții cu cremă",
+   [
+    "fulgii de ovăz",
+    "pâinea integrală",
+    "laptele"
+   ],
+   "Biscuiții cu cremă au mult zahăr."
+  ],
+  [
+   "Ce se întâmplă cu cașcavalul pe pizza, în cuptor?",
+   "se topește",
+   [
+    "îngheață",
+    "se face praf",
+    "devine lichid ca apa"
+   ],
+   "Cașcavalul se topește frumos."
+  ],
+  [
+   "Ana are 10 felii de pâine. Folosește 4 pentru sandvișuri. Câte rămân?",
+   "6",
+   [
+    "4",
+    "14",
+    "5"
+   ],
+   "10 − 4 = 6."
+  ],
+  [
+   "O porție mică de brânză are 2 felii. Câte felii sunt în 3 porții?",
+   "6",
+   [
+    "5",
+    "3",
+    "9"
+   ],
+   "3 × 2 = 6."
+  ],
+  [
+   "Care masă e cea mai echilibrată pentru prânz?",
+   "paste integrale cu legume și puțin parmezan",
+   [
+    "o farfurie mare de parmezan ras, fără nimic altceva",
+    "doar pâine albă cu zahăr presărat deasupra",
+    "biscuiți cu cremă și un pahar mare de suc"
+   ],
+   "Cereale, legume și puțin lactat."
+  ],
+  [
+   "Ce aliment din cereale îl fierbem, iar apoi îl punem în sarmale?",
+   "orezul",
+   [
+    "ovăzul",
+    "grâul dur",
+    "quinoa"
+   ],
+   "Orezul se pune în sarmale."
+  ],
+  [
+   "Care afirmație despre cereale este adevărată?",
+   "din boabele lor se fac multe alimente",
+   [
+    "sunt toate făcute din lapte de vacă",
+    "sunt niște animale care trăiesc în mare",
+    "nu ne dau deloc energie pentru joacă"
+   ],
+   "Din boabele cerealelor se fac pâine, paste, fulgi."
+  ],
+  [
+   "De ce brânza maturată are un gust mai puternic decât cea proaspătă?",
+   "a stat mult timp la păstrat",
+   [
+    "i s-a pus mult zahăr",
+    "a fost ținută la soare",
+    "a fost făcută din grâu"
+   ],
+   "Timpul de maturare îi dă gust puternic."
+  ],
+  [
+   "Bogdan vrea cereale la micul dejun. Ce cutie alege, cu un adult?",
+   "cea cu puțin zahăr",
+   [
+    "cea mai colorată, cu desene",
+    "cea cu cel mai mult zahăr",
+    "cea cu cremă de ciocolată"
+   ],
+   "Alegem cereale cu puțin zahăr."
+  ],
+  [
+   "Care dintre acestea arată un mic dejun desenat corect, ca în activitate?",
+   "pâine, brânză și o legumă",
+   [
+    "bomboane, suc și o prăjitură",
+    "chipsuri, suc și ciocolată",
+    "doar o felie de tort"
+   ],
+   "Activitatea cerea pâine, brânză și o legumă."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai mânca doar biscuiți cu cremă dimineața?",
+   "ai obosi repede înainte de prânz",
+   [
+    "ai avea energie toată ziua",
+    "ai crește mai repede",
+    "ai avea dinți mai puternici"
+   ],
+   "Zahărul dă energie doar pentru puțin timp."
+  ],
+  [
+   "Ce greșeală face cine pune telemeaua la soare?",
+   "brânza se strică, trebuie ținută la rece",
+   [
+    "nu e nicio greșeală, așa se maturează",
+    "telemeaua devine mai sănătoasă",
+    "telemeaua se transformă în cașcaval"
+   ],
+   "Brânzeturile se țin în frigider."
+  ],
+  [
+   "Care este o regulă bună despre brânzeturi?",
+   "sunt sănătoase, dar sărate, deci porții mici",
+   [
+    "sunt dulci, deci le mâncăm doar la desert",
+    "n-au calciu, deci nu le mâncăm",
+    "se mănâncă doar crude, la soare"
+   ],
+   "Brânzeturile au calciu, dar și sare."
+  ],
+  [
+   "Ce aliment ar alege un copil sportiv înainte de antrenament?",
+   "paste cu puțină brânză",
+   [
+    "o băutură energizantă",
+    "o pungă de chipsuri",
+    "o ciocolată mare"
+   ],
+   "Pastele dau energie, brânza proteine."
+  ],
+  [
+   "Ce aliment din cereale e cel mai puțin procesat?",
+   "fulgii de ovăz simpli",
+   [
+    "biscuiții cu cremă",
+    "cerealele glazurate cu zahăr",
+    "napolitanele"
+   ],
+   "Fulgii de ovăz simpli sunt aproape de natură."
+  ],
+  [
+   "Care dintre acestea e o cereală, nu o brânză?",
+   "ovăzul",
+   [
+    "parmezanul",
+    "cașcavalul",
+    "telemeaua"
+   ],
+   "Ovăzul este o cereală."
+  ],
+  [
+   "Ce alimente au mai mult zahăr ascuns?",
+   "unele cereale pentru micul dejun",
+   [
+    "fulgii de ovăz simpli, fără nimic adăugat",
+    "orezul fiert în apă, fără sare",
+    "pâinea integrală de la brutărie"
+   ],
+   "Unele cereale au foarte mult zahăr."
+  ],
+  [
+   "Ce urmează după „Am făcut brânza din lapte”, pentru brânza maturată?",
+   "o las mult timp la păstrat",
+   [
+    "o mănânc imediat, chiar în aceeași zi",
+    "o pun într-un pahar cu suc dulce",
+    "o transform în pâine la cuptor"
+   ],
+   "Maturarea înseamnă păstrare lungă."
+  ],
+  [
+   "Ce are mai multe fibre: pâinea albă sau pâinea integrală?",
+   "pâinea integrală",
+   [
+    "pâinea albă",
+    "amândouă la fel de multe",
+    "niciuna"
+   ],
+   "Pâinea integrală are mai multe fibre."
+  ],
+  [
+   "Care aliment NU face parte din lecție, adică nu e brânză maturată și nici cereală?",
+   "mărul",
+   [
+    "parmezanul",
+    "orezul",
+    "pâinea"
+   ],
+   "Mărul este un fruct."
+  ],
+  [
+   "De ce ne ajută calciul să ne jucăm mai mult?",
+   "oasele puternice ne țin în mișcare",
+   [
+    "ne dă bule de energie care ne fac să sărim",
+    "ne face invizibili când ne jucăm de-a v-ați ascunselea",
+    "ne crește părul mai repede"
+   ],
+   "Oasele puternice ne ajută la joacă."
+  ],
+  [
+   "Ce aliment ai pune într-o cutie de prânz pentru școală?",
+   "un sandviș cu pâine integrală și brânză",
+   [
+    "o ciocolată mare și o băutură energizantă",
+    "trei biscuiți cu cremă și un suc",
+    "o pungă de chipsuri și bomboane"
+   ],
+   "Sandvișul cu pâine și brânză e hrănitor."
+  ],
+  [
+   "De ce spune Labo să mâncăm „mai des” fulgi de ovăz?",
+   "au puțin zahăr și ne țin sătui",
+   [
+    "au foarte mult zahăr și ne plac mult",
+    "au cofeină și ne țin treji la ore",
+    "sunt sărați ca telemeaua"
+   ],
+   "Fulgii de ovăz au puțin zahăr."
+  ],
+  [
+   "Ce cereală se folosește pentru pâine și pentru paste?",
+   "grâul",
+   [
+    "orezul",
+    "ovăzul",
+    "quinoa"
+   ],
+   "Din grâu se face pâinea; din grâul dur, pastele."
+  ],
+  [
+   "Ce produs se face din grâu dur, nu din grâu obișnuit?",
+   "pastele",
+   [
+    "pâinea",
+    "biscuiții",
+    "cozonacul"
+   ],
+   "Pastele se fac din grâu dur."
+  ],
+  [
+   "Ce masă e potrivită seara, ușoară, cu cereale și lactate?",
+   "o felie de pâine cu brânză și o roșie",
+   [
+    "o pizza mare cu mult cașcaval",
+    "o cutie de biscuiți cu cremă",
+    "o farfurie de cereale glazurate"
+   ],
+   "O cină ușoară cu pâine, brânză și o legumă."
+  ],
+  [
+   "Ce înseamnă „derivate cerealiere”?",
+   "alimente făcute din cereale",
+   [
+    "alimente făcute din lapte",
+    "alimente făcute din pește",
+    "băuturi cu bule"
+   ],
+   "Derivatele cerealiere sunt făcute din cereale."
+  ],
+  [
+   "Un copil mănâncă doar brânză și nu mănâncă pâine. Ce îi lipsește?",
+   "energia din cereale",
+   [
+    "calciul din brânză",
+    "sarea din brânză",
+    "proteinele din brânză"
+   ],
+   "Cerealele ne dau energie."
+  ],
+  [
+   "Ce alegere e mai bună pentru gustare: un pumn de biscuiți cu cremă sau o felie de pâine integrală cu telemea?",
+   "pâinea integrală cu telemea",
+   [
+    "biscuiții cu cremă de ciocolată",
+    "sunt la fel de buni amândoi",
+    "niciuna dintre ele"
+   ],
+   "Pâinea integrală cu telemea ne dă fibre și calciu."
+  ],
+  [
+   "Mama cumpără 2 pachete de paste, fiecare cu 5 porții. Câte porții sunt?",
+   "10",
+   [
+    "7",
+    "5",
+    "12"
+   ],
+   "2 × 5 = 10."
+  ],
+  [
+   "Ce face un copil care citește cutia de cereale cu un adult?",
+   "verifică cât zahăr au",
+   [
+    "numără desenele de pe ea",
+    "caută jucăria din cutie",
+    "alege culoarea preferată"
+   ],
+   "Citim ca să vedem cât zahăr au."
+  ],
+  [
+   "Ce sfat i-ai da unui prieten care mănâncă doar biscuiți la micul dejun?",
+   "încearcă fulgi de ovăz cu lapte și fructe",
+   [
+    "mănâncă și mai mulți biscuiți, cu și mai multă cremă",
+    "adaugă și o băutură energizantă, ca să te trezești",
+    "sari cu totul peste micul dejun, nu contează"
+   ],
+   "Fulgii de ovăz cu lapte și fructe ne țin în putere."
+  ],
+  [
+   "Ce înseamnă că o brânză este „proaspătă”, nu maturată?",
+   "se mănâncă repede, fără să stea mult la păstrat",
+   [
+    "a stat un an întreg în pivniță, la răcoare",
+    "e foarte tare și se rade peste paste, ca parmezanul",
+    "e făcută din grâu dur, ca pastele"
+   ],
+   "Brânzeturile proaspete nu stau mult la maturat."
+  ],
+  [
+   "Ce brânză e potrivită pentru o salată de roșii, alături de castraveți?",
+   "telemeaua",
+   [
+    "parmezanul întreg, foarte tare și greu de tăiat",
+    "brânza topită pentru sandvișuri calde",
+    "iaurtul cu fructe și cu zahăr"
+   ],
+   "Salata de legume cu telemea e gustoasă."
+  ],
+  [
+   "Ce aliment are și cereală, și fructe?",
+   "fulgi de ovăz cu mere",
+   [
+    "telemea cu castraveți",
+    "cașcaval topit pe pâine",
+    "parmezan ras pe paste"
+   ],
+   "Ovăzul e cereală, merele sunt fructe."
+  ],
+  [
+   "O pungă de orez are 8 porții. Mama gătește 3. Câte porții rămân?",
+   "5",
+   [
+    "3",
+    "11",
+    "6"
+   ],
+   "8 − 3 = 5."
+  ],
+  [
+   "Ce aliment din lecție e cel mai potrivit pentru un copil care vrea o gustare cu calciu și puțin zahăr?",
+   "o bucățică de brânză",
+   [
+    "o ciocolată cu lapte și alune",
+    "un pachet de biscuiți cu cremă",
+    "un suc dulce cu bule"
+   ],
+   "Brânza are calciu și puțin zahăr."
+  ],
+  [
+   "De ce e bine ca micul dejun să aibă și cereale?",
+   "ne dau energie pentru ore",
+   [
+    "ne fac să dormim mai mult la școală, în bancă",
+    "ne strică dinții din cauza calciului",
+    "nu au niciun rol, sunt doar pentru gust"
+   ],
+   "Cerealele dau energie."
+  ]
+ ]
+}

@@ -1,0 +1,1671 @@
+{
+ "id": "1-educatie-sanatate-familia",
+ "titlu": "Eu și familia mea: roluri în familie; fete și băieți",
+ "clasa": 1,
+ "materie": "educatie-sanatate",
+ "usor": [
+  [
+   "Ce este familia?",
+   "oamenii apropiați care ne iubesc",
+   [
+    "toți copiii din școală, de la toate clasele",
+    "vecinii de pe stradă pe care nu-i cunoaștem",
+    "colegii de la clubul de fotbal"
+   ],
+   "Familia are grijă de noi.",
+   "👨‍👩‍👧"
+  ],
+  [
+   "Ce face ca o familie să fie familie?",
+   "grija și dragostea",
+   [
+    "casa cea mai mare de pe stradă",
+    "numărul mare de jucării",
+    "mașina cea mai scumpă"
+   ],
+   "Contează grija și dragostea.",
+   "❤️"
+  ],
+  [
+   "Sunt toate familiile la fel?",
+   "nu",
+   [
+    "da, toate au cinci oameni",
+    "da, toate au doi frați",
+    "da, toate au aceeași casă"
+   ],
+   "Fiecare familie este altfel."
+  ],
+  [
+   "Ce familie are frați, bunici și verișori?",
+   "o familie mare",
+   [
+    "o familie care nu e adevărată",
+    "o echipă de fotbal din oraș",
+    "o clasă de la școală"
+   ],
+   "Unele familii sunt mari."
+  ],
+  [
+   "Un părinte și un copil formează...",
+   "o familie adevărată",
+   [
+    "o echipă de fotbal",
+    "nu sunt o familie",
+    "o clasă de elevi"
+   ],
+   "Și familiile mici sunt adevărate.",
+   "👩‍👦"
+  ],
+  [
+   "Bunica și nepotul care trăiesc împreună sunt...",
+   "o familie",
+   [
+    "doi străini care stau în aceeași casă",
+    "doar vecini",
+    "doar colegi"
+   ],
+   "Unii copii cresc alături de bunici.",
+   "👵"
+  ],
+  [
+   "Toate familiile sunt adevărate.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Contează grija și dragostea."
+  ],
+  [
+   "Cine are grijă de copii în familie?",
+   "părinții sau bunicii",
+   [
+    "copiii mai mici din vecini",
+    "nimeni, copiii se descurcă singuri",
+    "doar pisica din casă"
+   ],
+   "Ei îi hrănesc și îi îngrijesc."
+  ],
+  [
+   "Ce fac părinții pentru copii?",
+   "îi hrănesc și îi îngrijesc",
+   [
+    "îi lasă singuri toată ziua",
+    "nu le dau de mâncare",
+    "îi ceartă mereu fără motiv"
+   ],
+   "Părinții au grijă de copii."
+  ],
+  [
+   "Cine îl îngrijește pe copil când e bolnav?",
+   "părinții",
+   [
+    "colegii de bancă de la școală",
+    "vecinul pe care nu-l cunoaște",
+    "nimeni, stă singur"
+   ],
+   "Părinții îi îngrijesc pe copiii bolnavi."
+  ],
+  [
+   "Cine îl ajută pe copil să învețe acasă?",
+   "părinții sau bunicii",
+   [
+    "nimeni din familie, niciodată",
+    "doar televizorul din sufragerie",
+    "doar pisica"
+   ],
+   "Familia ne ajută să învățăm."
+  ],
+  [
+   "Cine face treburile casei?",
+   "toți, împreună",
+   [
+    "doar mama, de dimineața până seara",
+    "nimeni, se fac singure",
+    "doar bunica, toată ziua"
+   ],
+   "Așa nu obosește doar unul."
+  ],
+  [
+   "Care e o treabă a casei?",
+   "curățenia",
+   [
+    "jocul pe tabletă toată ziua",
+    "privitul la desene animate",
+    "somnul de după-amiază"
+   ],
+   "Gătitul, curățenia, cumpărăturile.",
+   "🧹"
+  ],
+  [
+   "De ce facem treburile casei împreună?",
+   "ca să nu obosească doar unul",
+   [
+    "ca să ne certăm mai des",
+    "ca să stricăm lucrurile",
+    "ca să nu mai facem nimic"
+   ],
+   "Ne ajutăm unii pe alții."
+  ],
+  [
+   "Ce poate face un copil de clasa întâi acasă?",
+   "își strânge jucăriile",
+   [
+    "nimic, e prea mic pentru treburi",
+    "doar se uită la televizor",
+    "aruncă jucăriile pe jos"
+   ],
+   "Copiii pot ajuta mult.",
+   "🧸"
+  ],
+  [
+   "Un copil își poate face singur...",
+   "patul",
+   [
+    "mâncarea la aragaz, singur",
+    "cumpărăturile la magazin, singur",
+    "reparația la mașină"
+   ],
+   "Copiii pot să-și facă patul.",
+   "🛏️"
+  ],
+  [
+   "Un copil poate pune...",
+   "masa",
+   [
+    "mașina în garaj",
+    "tabloul în cui, singur",
+    "mâncarea pe aragaz"
+   ],
+   "Pune masa pentru familie.",
+   "🍽️"
+  ],
+  [
+   "Un copil poate uda...",
+   "florile",
+   [
+    "mașina tatălui cu furtunul",
+    "pisica din casă",
+    "cărțile de pe raft"
+   ],
+   "Udatul florilor e o treabă potrivită.",
+   "🪴"
+  ],
+  [
+   "Ce mai face un copil bun în familie?",
+   "ascultă sfaturile celor mari",
+   [
+    "nu ascultă pe nimeni, niciodată",
+    "se ceartă cu toți",
+    "face doar ce vrea el"
+   ],
+   "Ascultăm sfaturile celor mari."
+  ],
+  [
+   "În familie ne spunem...",
+   "„te rog” și „mulțumesc”",
+   [
+    "vorbe urâte și porecle",
+    "nimic, niciodată",
+    "doar „vreau” și „dă-mi”"
+   ],
+   "Vorbim frumos."
+  ],
+  [
+   "Ce facem când cineva din familie e obosit?",
+   "îl ajutăm",
+   [
+    "îi cerem să ne mai facă ceva",
+    "îl lăsăm să facă tot singur",
+    "facem gălăgie"
+   ],
+   "Ne ajutăm când cineva e obosit."
+  ],
+  [
+   "Ce facem când cineva din familie e supărat?",
+   "îl ajutăm",
+   [
+    "râdem de el",
+    "îl lăsăm singur fără o vorbă",
+    "îl supărăm și mai tare"
+   ],
+   "Ne ajutăm unii pe alții."
+  ],
+  [
+   "Cine poate juca fotbal?",
+   "și fetele, și băieții",
+   [
+    "doar băieții mai mari",
+    "doar fetele din clasa a patra",
+    "doar adulții, la televizor"
+   ],
+   "Nu există jocuri doar pentru fete sau băieți.",
+   "⚽"
+  ],
+  [
+   "Cine poate dansa?",
+   "și fetele, și băieții",
+   [
+    "doar fetele mici",
+    "doar băieții mari",
+    "doar profesorii"
+   ],
+   "Toți pot dansa.",
+   "💃"
+  ],
+  [
+   "Cine poate face construcții din cuburi?",
+   "și fetele, și băieții",
+   [
+    "doar băieții, fetele n-au voie",
+    "doar fetele, băieții n-au voie",
+    "doar adulții"
+   ],
+   "Toți copiii pot construi.",
+   "🧱"
+  ],
+  [
+   "Cine poate învăța să gătească?",
+   "și fetele, și băieții",
+   [
+    "doar fetele, băieții nu",
+    "doar băieții, fetele nu",
+    "doar bunicile"
+   ],
+   "Toți pot găti, cu un adult.",
+   "🍳"
+  ],
+  [
+   "Cine poate spăla vasele?",
+   "și fetele, și băieții",
+   [
+    "doar fetele din familie",
+    "doar mama, nimeni altcineva",
+    "doar băieții mari"
+   ],
+   "Treburile le pot face toți."
+  ],
+  [
+   "Cine poate repara ceva, cu un adult?",
+   "și fetele, și băieții",
+   [
+    "doar băieții, fetele n-au voie",
+    "doar tata, nimeni altul",
+    "doar fetele"
+   ],
+   "Toți pot învăța să repare.",
+   "🔧"
+  ],
+  [
+   "Băieții au voie să se joace cu păpuși?",
+   "da",
+   [
+    "nu, niciodată, doar fetele",
+    "doar dacă nu-i vede nimeni",
+    "doar la grădiniță"
+   ],
+   "Fiecare copil se joacă cu ce îi place."
+  ],
+  [
+   "Fetele și băieții sunt la fel de importanți.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Avem nume diferite, dar suntem la fel de importanți."
+  ],
+  [
+   "Există jocuri doar pentru fete sau doar pentru băieți.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toți se pot juca orice."
+  ],
+  [
+   "O colegă vrea să se joace cu băieții. Ce faceți?",
+   "o primim în joc",
+   [
+    "îi spunem că nu are voie la noi",
+    "râdem de ea cu toții",
+    "o trimitem la fete"
+   ],
+   "Fetele și băieții se joacă împreună."
+  ],
+  [
+   "Fetele și băieții pot fi...",
+   "prieteni buni",
+   [
+    "doar colegi care nu vorbesc",
+    "niciodată prieteni",
+    "doar adversari la jocuri"
+   ],
+   "Se respectă unii pe alții."
+  ],
+  [
+   "Ce desenezi la activitate?",
+   "familia ta",
+   [
+    "o mașină de curse",
+    "un dinozaur",
+    "un castel"
+   ],
+   "Desenezi familia și cum ajută fiecare."
+  ],
+  [
+   "Lângă fiecare om din desen, desenezi...",
+   "un lucru cu care ajută acasă",
+   [
+    "o jucărie pe care o vrea",
+    "o mâncare preferată",
+    "un animal de companie"
+   ],
+   "Arăți cum ajută fiecare."
+  ],
+  [
+   "Ce alege copilul din lecție să facă toată săptămâna?",
+   "să pună masa",
+   [
+    "să se uite la desene",
+    "să nu facă nimic",
+    "să se joace pe tabletă"
+   ],
+   "Fiecare alege o treabă."
+  ],
+  [
+   "Câți oameni sunt în familia copilului din lecție: mama, tata, sora și bunica?",
+   "patru",
+   [
+    "doi",
+    "trei",
+    "șase"
+   ],
+   "Plus copilul – o familie mare."
+  ],
+  [
+   "Ce cuvânt magic spui când ceri ceva?",
+   "„te rog”",
+   [
+    "„dă-mi”",
+    "„acum”",
+    "„repede”"
+   ],
+   "Vorbim frumos în familie."
+  ],
+  [
+   "Ce spui când cineva te ajută?",
+   "„mulțumesc”",
+   [
+    "„mai vreau”",
+    "„pleacă”",
+    "nimic"
+   ],
+   "Mulțumim pentru ajutor."
+  ],
+  [
+   "Ce face un copil care strânge jucăriile?",
+   "ajută familia",
+   [
+    "încurcă familia",
+    "strică jucăriile",
+    "supără pe toți"
+   ],
+   "Ajută la ordinea din casă."
+  ],
+  [
+   "Unii copii cresc alături de bunici.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Și aceasta e o familie adevărată."
+  ],
+  [
+   "Copiii mici nu pot ajuta deloc acasă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pot face multe lucruri."
+  ],
+  [
+   "Ce faci după ce te-ai jucat?",
+   "strâng jucăriile",
+   [
+    "las jucăriile pe jos",
+    "arunc jucăriile",
+    "ascund jucăriile sub pat"
+   ],
+   "Strângem după noi."
+  ],
+  [
+   "Ce poate duce un copil de la masă la chiuvetă, după cină?",
+   "farfuria lui",
+   [
+    "televizorul",
+    "masa întreagă",
+    "frigiderul"
+   ],
+   "Ajută la strânsul mesei."
+  ],
+  [
+   "Ce faci dimineața când te trezești?",
+   "îmi fac patul",
+   [
+    "îl las răvășit toată ziua",
+    "sar pe pat",
+    "pun jucării în pat"
+   ],
+   "Copiii își pot face patul."
+  ],
+  [
+   "Ce este „grija” în familie?",
+   "ne pasă unii de alții",
+   [
+    "nu ne pasă de nimeni",
+    "ne certăm mereu",
+    "stăm fiecare singur"
+   ],
+   "Grija ține familia unită."
+  ],
+  [
+   "Unde învățăm să ne vorbim frumos?",
+   "în familie",
+   [
+    "doar la televizor",
+    "doar pe stradă",
+    "nicăieri"
+   ],
+   "În familie spunem „te rog” și „mulțumesc”."
+  ],
+  [
+   "Ce meserii pot avea și femeile, și bărbații?",
+   "oricare",
+   [
+    "doar femeile pot fi medici",
+    "doar bărbații pot fi profesori",
+    "doar bărbații pot găti"
+   ],
+   "Toți pot învăța orice."
+  ],
+  [
+   "Ce faci când bunica duce o sacoșă grea?",
+   "o ajut",
+   [
+    "o las să o ducă singură",
+    "mă ascund",
+    "râd de ea"
+   ],
+   "Ne ajutăm în familie."
+  ],
+  [
+   "Ce le spui părinților după o masă gustoasă?",
+   "„mulțumesc”",
+   [
+    "„mai repede”",
+    "„nu-mi place nimic”",
+    "„eu nu strâng”"
+   ],
+   "Mulțumim pentru grija lor."
+  ],
+  [
+   "Cine face parte din familie?",
+   "mama, tata, frații, bunicii",
+   [
+    "colegii de la școală, toți",
+    "vânzătorii de la magazin",
+    "oamenii din autobuz"
+   ],
+   "Oamenii apropiați care ne iubesc."
+  ],
+  [
+   "Cine poate merge cu mama la cumpărături și să ducă o sacoșă mică?",
+   "copilul",
+   [
+    "nimeni, copiii nu au voie",
+    "doar bunicul",
+    "doar vecinul"
+   ],
+   "Copiii pot ajuta la cumpărături."
+  ],
+  [
+   "Fiecare familie este altfel.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Unele sunt mari, altele mici."
+  ],
+  [
+   "Ce face un copil când tata repară ceva?",
+   "îi dă o unealtă",
+   [
+    "se joacă cu ciocanul pe podea",
+    "fuge cu șurubelnița",
+    "ascunde cuiele"
+   ],
+   "Poate ajuta împreună cu un adult.",
+   "🔧"
+  ],
+  [
+   "Ce îi spui mamei înainte de culcare?",
+   "„Noapte bună!”",
+   [
+    "„Nu mă interesează!”",
+    "„Pleacă!”",
+    "nimic, niciodată"
+   ],
+   "Vorbim frumos în familie."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce sunt adevărate toate familiile, mari sau mici?",
+   "contează grija și dragostea",
+   [
+    "contează doar câți oameni sunt",
+    "contează doar cât de mare e casa",
+    "contează doar câte mașini au"
+   ],
+   "Grija și dragostea fac familia."
+  ],
+  [
+   "Care familie e o familie adevărată?",
+   "toate cele cu grijă și dragoste",
+   [
+    "doar cea cu mulți frați",
+    "doar cea cu bunici",
+    "doar cea cu casă mare"
+   ],
+   "Fiecare familie e altfel."
+  ],
+  [
+   "Ce fac părinții când copilul e bolnav?",
+   "îl îngrijesc",
+   [
+    "îl trimit singur la școală",
+    "îl lasă singur",
+    "îl ceartă"
+   ],
+   "Familia are grijă de noi."
+  ],
+  [
+   "Ce roluri au părinții sau bunicii?",
+   "hrănesc, îngrijesc, ajută la învățat",
+   [
+    "doar se joacă pe telefon, toată ziua",
+    "nu fac nimic pentru copii",
+    "doar ceartă copiii, fără motiv"
+   ],
+   "Au grijă de copii."
+  ],
+  [
+   "Care e o treabă a casei potrivită pentru un copil de clasa întâi?",
+   "udatul florilor",
+   [
+    "gătitul la aragaz, singur",
+    "repararea instalației electrice",
+    "condusul mașinii"
+   ],
+   "Copiii au treburi potrivite."
+  ],
+  [
+   "Care treabă a casei nu e potrivită pentru un copil singur?",
+   "gătitul la aragaz",
+   [
+    "strânsul jucăriilor",
+    "făcutul patului",
+    "pusul mesei"
+   ],
+   "Gătitul se face cu un adult."
+  ],
+  [
+   "Ce poate face un copil ca să ajute la cumpărături?",
+   "duce o sacoșă ușoară",
+   [
+    "merge singur la magazin noaptea",
+    "cumpără singur tot ce vrea",
+    "stă în mașină și se plânge"
+   ],
+   "Ajută cu ce poate."
+  ],
+  [
+   "Ce poate face un copil ca să ajute la curățenie?",
+   "își strânge jucăriile și cărțile",
+   [
+    "aruncă hârtii pe jos, prin toată casa",
+    "murdărește pereții cu carioca",
+    "lasă hainele pe jos"
+   ],
+   "Ajută la curățenie."
+  ],
+  [
+   "Ce poate face un copil ca să ajute la masă?",
+   "pune tacâmurile și șervețelele",
+   [
+    "aruncă farfuriile pe jos, să se spargă",
+    "stă și așteaptă să fie servit",
+    "se joacă cu mâncarea"
+   ],
+   "Pune masa."
+  ],
+  [
+   "De ce e bine ca toți să ajute acasă?",
+   "nu obosește doar unul",
+   [
+    "ca să obosească toată lumea",
+    "ca să se strice lucrurile",
+    "nu e bine"
+   ],
+   "Treburile se fac împreună."
+  ],
+  [
+   "Ce greșește Dan: spune că spălatul vaselor e doar pentru fete?",
+   "toți pot spăla vasele",
+   [
+    "nimic, așa e corect, e treaba fetelor",
+    "băieții nu pot spăla vase",
+    "fetele nu pot spăla vase"
+   ],
+   "Treburile le pot face toți."
+  ],
+  [
+   "Ce greșește Ion: spune că fetele nu pot juca fotbal?",
+   "și fetele pot juca fotbal",
+   [
+    "nimic, are dreptate",
+    "fetele nu au voie la sport",
+    "doar băieții aleargă"
+   ],
+   "Nu există jocuri doar pentru băieți."
+  ],
+  [
+   "Ce greșește Mara: râde de un băiat care dansează?",
+   "și băieții pot dansa",
+   [
+    "nimic, are dreptate",
+    "băieții nu au voie să danseze",
+    "dansul e doar pentru fete"
+   ],
+   "Fiecare copil se joacă cu ce îi place."
+  ],
+  [
+   "Un coleg zice că băieții nu au voie să se joace cu păpuși. Ce îi spui?",
+   "că nu e adevărat",
+   [
+    "că are dreptate",
+    "că doar fetele au voie",
+    "că e rușinos"
+   ],
+   "Fiecare copil se joacă cu ce îi place."
+  ],
+  [
+   "Ce faci dacă un băiat vrea să se joace „de-a gătitul” cu voi?",
+   "îl primim",
+   [
+    "îi spunem că e joc de fete",
+    "râdem de el",
+    "îl trimitem la fotbal"
+   ],
+   "Toți se pot juca orice."
+  ],
+  [
+   "Ce faci dacă o fată vrea să construiască un turn de cuburi cu băieții?",
+   "o primim",
+   [
+    "îi spunem că e joc de băieți",
+    "o trimitem la păpuși",
+    "râdem de ea"
+   ],
+   "Construcțiile sunt pentru toți."
+  ],
+  [
+   "Ce înseamnă că fetele și băieții sunt la fel de importanți?",
+   "merită același respect",
+   [
+    "băieții sunt mai importanți",
+    "fetele sunt mai importante",
+    "nimeni nu e important"
+   ],
+   "Ne respectăm unii pe alții."
+  ],
+  [
+   "Ce e diferit uneori între fete și băieți?",
+   "numele și ce le place",
+   [
+    "cât de importanți sunt",
+    "dacă merită respect",
+    "dacă pot fi prieteni"
+   ],
+   "Dar suntem la fel de importanți."
+  ],
+  [
+   "Ce faci dacă mama e obosită după serviciu?",
+   "o ajut la masă",
+   [
+    "îi cer să-mi facă jucării",
+    "fac gălăgie",
+    "mă supăr"
+   ],
+   "Ne ajutăm când cineva e obosit."
+  ],
+  [
+   "Ce faci dacă fratele mic e supărat?",
+   "îl întreb ce s-a întâmplat",
+   [
+    "râd de el și îl imit",
+    "îl supăr și mai tare",
+    "îi iau jucăria preferată"
+   ],
+   "Ne ajutăm când cineva e supărat."
+  ],
+  [
+   "Ce cuvinte arată respect în familie?",
+   "„te rog” și „mulțumesc”",
+   [
+    "„Dă-mi imediat ce vreau!”",
+    "„Nu mă interesează!”",
+    "„Pleacă de aici!”"
+   ],
+   "Vorbim frumos."
+  ],
+  [
+   "Cum ceri sarea la masă?",
+   "„Îmi dai sarea, te rog?”",
+   [
+    "„Dă-mi sarea, repede, acum!”",
+    "„Sarea, acum!”",
+    "întind mâna peste toți"
+   ],
+   "Folosim „te rog”."
+  ],
+  [
+   "Ce treabă ți-ai putea alege pentru toată săptămâna?",
+   "să ud florile",
+   [
+    "să nu fac nimic",
+    "să mă uit la desene",
+    "să mănânc dulciuri"
+   ],
+   "Alegem o treabă și o facem zilnic."
+  ],
+  [
+   "Ce arată desenul cu familia de la activitate?",
+   "cum ajută fiecare acasă",
+   [
+    "ce jucării vrea fiecare",
+    "cine e cel mai înalt",
+    "cine e cel mai bogat"
+   ],
+   "Lângă fiecare, un lucru cu care ajută."
+  ],
+  [
+   "Ce face tata dacă gătește cina?",
+   "ajută familia, ca oricine",
+   [
+    "face o treabă doar de femei",
+    "greșește",
+    "nu e treaba lui"
+   ],
+   "Toți pot găti."
+  ],
+  [
+   "Ce face mama dacă repară un raft?",
+   "ajută familia, ca oricine",
+   [
+    "face o treabă doar de bărbați",
+    "greșește",
+    "nu e treaba ei"
+   ],
+   "Toți pot repara."
+  ],
+  [
+   "De ce ascultăm sfaturile celor mari?",
+   "ne ajută să fim în siguranță",
+   [
+    "ca să nu mai gândim deloc",
+    "pentru că suntem mici și nu contăm",
+    "nu le ascultăm"
+   ],
+   "Cei mari au grijă de noi."
+  ],
+  [
+   "Ce poate face un frate mai mare pentru unul mai mic?",
+   "îl ajută la teme",
+   [
+    "îi ia jucăriile preferate",
+    "râde de el",
+    "îl lasă singur toată ziua"
+   ],
+   "Frații se ajută."
+  ],
+  [
+   "Ce poate face un copil pentru bunici?",
+   "petrece timp cu ei și îi ajută",
+   [
+    "îi ignoră când vorbesc",
+    "nu-i vizitează niciodată",
+    "se ceartă cu ei"
+   ],
+   "Bunicii fac parte din familie."
+  ],
+  [
+   "Care e o vorbă frumoasă în familie?",
+   "„Te iubesc!”",
+   [
+    "„Nu-mi pasă!”",
+    "„Lasă-mă!”",
+    "„Ești plictisitor!”"
+   ],
+   "Ne arătăm dragostea."
+  ],
+  [
+   "Ce faci dacă ai stricat ceva acasă din greșeală?",
+   "spun și îmi cer iertare",
+   [
+    "ascund lucrul stricat și tac",
+    "dau vina pe frate",
+    "fug din cameră"
+   ],
+   "În familie spunem adevărul."
+  ],
+  [
+   "Ce înseamnă „ne respectăm” între fete și băieți?",
+   "ne vorbim frumos și ne jucăm împreună",
+   [
+    "nu vorbim deloc unii cu alții",
+    "ne certăm mereu",
+    "ne batem joc unii de alții"
+   ],
+   "Respect pentru toți."
+  ],
+  [
+   "Ce poate face familia împreună în weekend?",
+   "o plimbare în parc",
+   [
+    "fiecare stă singur în camera lui",
+    "se ceartă toată ziua",
+    "nu vorbesc"
+   ],
+   "Timpul împreună ne apropie."
+  ],
+  [
+   "O familie cu un părinte și un copil e mai puțin familie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toate familiile sunt adevărate."
+  ],
+  [
+   "Și băieții pot învăța să gătească.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cu un adult, toți pot găti."
+  ],
+  [
+   "Și fetele pot repara lucruri, cu un adult.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Treburile le pot face toți."
+  ],
+  [
+   "Doar mama face treburile casei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toți, împreună."
+  ],
+  [
+   "Ce face un copil care pune masa în fiecare seară?",
+   "ajută familia zilnic",
+   [
+    "face o treabă inutilă",
+    "greșește",
+    "încurcă"
+   ],
+   "Așa își ajută familia."
+  ],
+  [
+   "Ce faci dacă un coleg spune că familia ta e ciudată pentru că e mică?",
+   "îi spun că toate familiile sunt adevărate",
+   [
+    "mă rușinez și tac",
+    "mă bat cu el",
+    "spun că are dreptate"
+   ],
+   "Contează grija și dragostea."
+  ],
+  [
+   "Ce faci dacă un coleg trăiește cu bunicii?",
+   "îl respect, e o familie adevărată",
+   [
+    "râd de el",
+    "îl întreb de ce n-are părinți, în fața clasei",
+    "îl ocolesc"
+   ],
+   "Toate familiile sunt adevărate."
+  ],
+  [
+   "Cum ajută copilul când se pregătește cina?",
+   "spală legumele cu un adult",
+   [
+    "se joacă cu cuțitul cel mare",
+    "aprinde singur aragazul",
+    "mănâncă tot înainte de cină"
+   ],
+   "Ajută cu ce e potrivit."
+  ],
+  [
+   "De ce copiii își fac patul?",
+   "ca să ajute la ordinea din casă",
+   [
+    "ca să se plictisească dimineața",
+    "pentru că e o pedeapsă",
+    "nu e nevoie, nu ajută"
+   ],
+   "Fiecare ajută cu ce poate."
+  ],
+  [
+   "Ce face familia când un membru e bolnav?",
+   "are grijă de el",
+   [
+    "îl lasă singur în cameră",
+    "face gălăgie",
+    "îl ceartă că e bolnav"
+   ],
+   "Grija e semnul familiei."
+  ],
+  [
+   "Ce greșește Andrei: nu spune niciodată „mulțumesc” acasă?",
+   "nu e politicos",
+   [
+    "nimic, acasă nu trebuie",
+    "a spus prea des",
+    "doar la școală se spune"
+   ],
+   "În familie ne spunem „mulțumesc”."
+  ],
+  [
+   "Ce greșește Sara: nu vrea să se joace cu băieții, pentru că „sunt băieți”?",
+   "fetele și băieții se pot juca împreună",
+   [
+    "nimic, așa trebuie, fiecare cu ai lui",
+    "băieții sunt mai răi",
+    "fetele sunt mai bune"
+   ],
+   "Ne jucăm împreună."
+  ],
+  [
+   "Ce face un copil când părinții îi dau un sfat?",
+   "ascultă",
+   [
+    "se supără",
+    "fuge",
+    "face invers"
+   ],
+   "Ascultăm sfaturile celor mari."
+  ],
+  [
+   "Cine poate scoate gunoiul, cu un adult?",
+   "oricine",
+   [
+    "doar tata, pentru că e bărbat",
+    "doar mama, pentru că e femeie",
+    "doar bunicul, pentru că e cel mai mare"
+   ],
+   "Treburile le pot face toți."
+  ],
+  [
+   "Ce faci după ce ai mâncat?",
+   "duc farfuria",
+   [
+    "o las pe masă pentru alții",
+    "o arunc la gunoi cu tot cu mâncare",
+    "o ascund sub masă"
+   ],
+   "Ajutăm la strânsul mesei."
+  ],
+  [
+   "Cine poate juca șah?",
+   "toți copiii",
+   [
+    "doar băieții mai mari de zece ani",
+    "doar fetele din clasa a doua",
+    "doar bunicii din parc"
+   ],
+   "Jocurile sunt pentru toți.",
+   "♟️"
+  ],
+  [
+   "Ce face un copil când mama spală vasele?",
+   "o ajută",
+   [
+    "se uită la desene și nu ajută",
+    "se plânge că e foame",
+    "face mizerie pe jos"
+   ],
+   "Ajutăm când putem."
+  ],
+  [
+   "Ce spui dimineața familiei?",
+   "„Bună dimineața!”",
+   [
+    "„Lăsați-mă în pace!”",
+    "„Nu vreau la școală, niciodată!”",
+    "nimic, nu vorbesc cu nimeni"
+   ],
+   "Vorbim frumos."
+  ],
+  [
+   "Ce simți când familia are grijă de tine?",
+   "iubire",
+   [
+    "frică mare de familie",
+    "furie pe toți",
+    "plictiseală"
+   ],
+   "Grija și dragostea ne fac fericiți."
+  ],
+  [
+   "Cine poate fi șofer de autobuz?",
+   "oricine învață",
+   [
+    "doar bărbații cu mustață",
+    "doar femeile cu ochelari",
+    "nimeni din familie"
+   ],
+   "Toți pot alege orice meserie."
+  ],
+  [
+   "Ce faci cu hainele murdare?",
+   "le pun la spălat",
+   [
+    "le arunc sub pat, să nu le vadă nimeni",
+    "le las pe jos, în baie",
+    "le ascund în dulap"
+   ],
+   "Ajutăm la ordinea din casă."
+  ],
+  [
+   "Ce poți face pentru pisica familiei?",
+   "îi pun apă",
+   [
+    "o trag de coadă când trece",
+    "o închid în dulap",
+    "o las fără mâncare"
+   ],
+   "Ajutăm și la grija animalelor.",
+   "🐱"
+  ],
+  [
+   "Ce faci când tata vine obosit acasă?",
+   "îl întreb ce face",
+   [
+    "fac gălăgie lângă el, cu tobele",
+    "îi cer să ne jucăm imediat",
+    "îl las să facă toate treburile"
+   ],
+   "Ne ajutăm când cineva e obosit."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce nu se potrivește: grijă, dragoste, ajutor, ceartă?",
+   "ceartă",
+   [
+    "grijă",
+    "dragoste",
+    "ajutor"
+   ],
+   "Cearta nu face familia mai unită."
+  ],
+  [
+   "Ce nu se potrivește la treburile unui copil: strâng jucăriile, îmi fac patul, pun masa, conduc mașina?",
+   "conduc mașina",
+   [
+    "strâng jucăriile",
+    "îmi fac patul",
+    "pun masa"
+   ],
+   "Copiii nu conduc mașina."
+  ],
+  [
+   "Ce nu se potrivește: fotbal, dans, construcții, „doar pentru băieți”?",
+   "„doar pentru băieți”",
+   [
+    "fotbalul în curte",
+    "dansul la serbare",
+    "construcțiile din cuburi"
+   ],
+   "Jocurile sunt pentru toți."
+  ],
+  [
+   "Ce nu se potrivește la regula familiei: grijă și dragoste, ajutor, respect, „treburile doar pentru mama”?",
+   "„treburile doar pentru mama”",
+   [
+    "grijă și dragoste între toți",
+    "ajutor la treburi",
+    "respect"
+   ],
+   "Acasă ne ajutăm toți."
+  ],
+  [
+   "Care e regula familiei din lecție?",
+   "grijă, ajutor, respect",
+   [
+    "doar părinții muncesc, copiii se joacă",
+    "doar băieții joacă fotbal",
+    "fiecare pentru el"
+   ],
+   "Cartonașul „Eu și familia mea”."
+  ],
+  [
+   "Ce lipsește din regula familiei: familia înseamnă grijă și dragoste, acasă ne ajutăm toți, fetele și băieții sunt la fel de importanți, ___?",
+   "ne respectăm și ne jucăm împreună",
+   [
+    "fiecare se joacă singur, în camera lui",
+    "doar băieții se joacă afară",
+    "nu vorbim între noi"
+   ],
+   "Ultima regulă de pe cartonaș."
+  ],
+  [
+   "O familie are 4 membri. Fiecare face o treabă. Câte treburi se fac?",
+   "4",
+   [
+    "1",
+    "2",
+    "8"
+   ],
+   "Fiecare membru face câte una."
+  ],
+  [
+   "Copilul pune masa în fiecare seară, 7 zile. De câte ori pune masa?",
+   "7",
+   [
+    "1",
+    "5",
+    "14"
+   ],
+   "O dată pe seară, 7 seri."
+  ],
+  [
+   "Un copil udă florile luni, miercuri și vineri. De câte ori pe săptămână?",
+   "3",
+   [
+    "2",
+    "5",
+    "7"
+   ],
+   "Luni, miercuri, vineri: 3."
+  ],
+  [
+   "În familie sunt mama, tata, doi frați și bunica. Câți oameni sunt?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "1 + 1 + 2 + 1 = 5."
+  ],
+  [
+   "Ce s-ar întâmpla dacă doar mama ar face toate treburile casei?",
+   "ar obosi foarte tare",
+   [
+    "ar fi mai odihnită",
+    "casa ar fi mai curată",
+    "nimic"
+   ],
+   "Treburile se împart."
+  ],
+  [
+   "De ce fiecare familie e altfel?",
+   "oamenii din ea sunt diferiți",
+   [
+    "toate trebuie să fie la fel, dar nu reușesc",
+    "unele sunt greșite",
+    "doar cele mari sunt bune"
+   ],
+   "Fiecare familie e unică."
+  ],
+  [
+   "Care familie descrie corect lecția?",
+   "toate, mari sau mici",
+   [
+    "doar cea cu mulți frați",
+    "doar cea cu ambii părinți",
+    "doar cea cu casă mare"
+   ],
+   "Toate sunt familii adevărate."
+  ],
+  [
+   "Ce greșește Vlad: spune că un băiat nu poate dansa la serbare?",
+   "toți copiii pot dansa",
+   [
+    "nimic, are dreptate",
+    "dansul e doar pentru fete",
+    "băieții doar cântă"
+   ],
+   "Nu există activități doar pentru fete."
+  ],
+  [
+   "Ce greșește Bianca: spune că doar fetele strâng masa?",
+   "toți pot strânge masa",
+   [
+    "nimic, are dreptate, e treaba fetelor",
+    "doar băieții strâng masa",
+    "doar adulții strâng masa"
+   ],
+   "Treburile le pot face toți."
+  ],
+  [
+   "Ce greșește Radu: nu ajută acasă pentru că „e mic”?",
+   "și copiii mici pot ajuta",
+   [
+    "nimic, e prea mic",
+    "trebuia să ajute doar la 18 ani",
+    "doar adulții ajută"
+   ],
+   "Copiii pot face multe lucruri."
+  ],
+  [
+   "Ce faci dacă fratele tău spune că sora ta nu poate juca fotbal?",
+   "îi spun că și fetele pot juca",
+   [
+    "sunt de acord cu el",
+    "râd de sora mea",
+    "îi spun să se joace cu păpuși"
+   ],
+   "Fotbalul e pentru toți."
+  ],
+  [
+   "Care propoziție arată respect între fete și băieți?",
+   "„Hai să ne jucăm toți împreună!”",
+   [
+    "„Fetele nu pot juca, sunt prea slabe!”",
+    "„Băieții nu au voie!”",
+    "„Nu vă jucați cu noi!”"
+   ],
+   "Respect și joacă împreună."
+  ],
+  [
+   "De ce e greșit să spui că o treabă e „doar de fete” sau „doar de băieți”?",
+   "toți pot învăța orice treabă",
+   [
+    "unele treburi sunt interzise unora",
+    "e adevărat",
+    "nu e greșit"
+   ],
+   "Treburile le pot face toți."
+  ],
+  [
+   "Ce poate învăța un băiat de la bunica lui?",
+   "să gătească o prăjitură",
+   [
+    "nimic, gătitul nu e pentru el",
+    "doar să se uite",
+    "doar să mănânce"
+   ],
+   "Toți pot învăța să gătească."
+  ],
+  [
+   "Ce poate învăța o fată de la bunicul ei?",
+   "să repare o bicicletă",
+   [
+    "nimic, reparațiile nu sunt pentru ea",
+    "doar să privească",
+    "doar să aducă unelte"
+   ],
+   "Toți pot învăța să repare."
+  ],
+  [
+   "Care copil ajută bine în familie?",
+   "Ana, care își strânge jucăriile și pune masa",
+   [
+    "Dan, care lasă totul pe jos după joacă",
+    "Ion, care nu face nimic toată ziua",
+    "Mara, care se plânge mereu de treburi"
+   ],
+   "Ana ajută acasă."
+  ],
+  [
+   "Ce poate face un copil pentru un părinte obosit, fără să i se ceară?",
+   "să strângă singur masa",
+   [
+    "să facă gălăgie în casă toată seara",
+    "să ceară ceva nou",
+    "să se certe cu frații"
+   ],
+   "Ajutorul din proprie inițiativă e frumos."
+  ],
+  [
+   "Ce înseamnă „acasă ne ajutăm toți”?",
+   "fiecare face o parte din treburi",
+   [
+    "doar un om face tot ce e de făcut",
+    "nimeni nu face nimic",
+    "doar copiii muncesc"
+   ],
+   "Treburile se împart."
+  ],
+  [
+   "De ce în familie spunem „te rog” și „mulțumesc”?",
+   "ne arătăm respectul și dragostea",
+   [
+    "pentru că e obligatoriu doar la școală",
+    "ca să cerem mai mult",
+    "nu e nevoie"
+   ],
+   "Vorbim frumos și acasă."
+  ],
+  [
+   "Cum poți arăta dragoste familiei, fără cuvinte?",
+   "ajutând și îmbrățișând",
+   [
+    "stând mereu singur în camera ta",
+    "certându-te",
+    "ignorându-i"
+   ],
+   "Faptele arată dragostea."
+  ],
+  [
+   "Ce faci dacă un coleg are doar un părinte și alții râd de el?",
+   "îl apăr, e o familie adevărată",
+   [
+    "râd și eu cu ceilalți",
+    "tac",
+    "mă mut de lângă el"
+   ],
+   "Toate familiile sunt adevărate."
+  ],
+  [
+   "Ce poate face o familie ca să nu obosească nimeni?",
+   "împart treburile între toți",
+   [
+    "lasă tot pe un singur om, care se pricepe",
+    "nu mai fac curat",
+    "se ceartă"
+   ],
+   "Așa nu obosește doar unul."
+  ],
+  [
+   "Ce face un părinte când îl ajută pe copil să învețe?",
+   "îl ajută la teme și îi explică",
+   [
+    "îi face temele în locul lui, ca să fie gata",
+    "nu se uită",
+    "îl ceartă"
+   ],
+   "Familia ne ajută să învățăm."
+  ],
+  [
+   "Ce înseamnă „rol” în familie?",
+   "treaba fiecăruia",
+   [
+    "o jucărie",
+    "un nume",
+    "o haină"
+   ],
+   "Fiecare are un rol."
+  ],
+  [
+   "Care e rolul unui copil de clasa întâi în familie?",
+   "ajută cu ce poate",
+   [
+    "nu are niciun rol",
+    "face toate treburile",
+    "conduce casa"
+   ],
+   "Copiii au și ei roluri."
+  ],
+  [
+   "Ce urmează după ce desenezi familia, la activitate?",
+   "alegi o treabă pentru o săptămână",
+   [
+    "arunci desenul",
+    "desenezi o mașină",
+    "te culci"
+   ],
+   "Activitatea are doi pași."
+  ],
+  [
+   "De ce e bine să alegem o treabă pe care s-o facem zilnic?",
+   "ne obișnuim să ajutăm",
+   [
+    "ca să ne plictisim",
+    "ca să nu mai facem altceva",
+    "nu e bine"
+   ],
+   "Ajutorul devine obicei."
+  ],
+  [
+   "Ce poate face un copil când vin musafiri?",
+   "ajută și îi salută frumos",
+   [
+    "se ascunde sub masă și nu vorbește cu nimeni",
+    "face gălăgie",
+    "cere cadouri"
+   ],
+   "Ajutăm și vorbim frumos."
+  ],
+  [
+   "Ce afirmație e adevărată?",
+   "Toți pot face treburile casei.",
+   [
+    "Doar mama spală vasele.",
+    "Doar tata repară.",
+    "Copiii nu ajută acasă."
+   ],
+   "Treburile le pot face toți."
+  ],
+  [
+   "Ce afirmație e falsă?",
+   "O familie mică nu este o familie adevărată.",
+   [
+    "Familia înseamnă grijă și dragoste.",
+    "Acasă ne ajutăm toți.",
+    "Fetele și băieții sunt la fel de importanți."
+   ],
+   "Toate familiile sunt adevărate."
+  ],
+  [
+   "Ce faci dacă în familie e o ceartă?",
+   "vorbim calm și ne ascultăm",
+   [
+    "țipăm mai tare decât ceilalți",
+    "trântim ușile",
+    "nu mai vorbim niciodată"
+   ],
+   "Familia se împacă vorbind."
+  ],
+  [
+   "Ce poate face un copil dacă bunicul nu vede bine să citească?",
+   "îi citește el o poveste",
+   [
+    "râde de el și de ochelari",
+    "îl lasă singur",
+    "îi ascunde ochelarii"
+   ],
+   "Ne ajutăm în familie."
+  ],
+  [
+   "Ce îi poți spune surorii care a făcut un desen frumos?",
+   "„Bravo, e foarte frumos!”",
+   [
+    "„E urât și strâmb!”",
+    "„Al meu e mult mai bun!”",
+    "nimic"
+   ],
+   "Ne încurajăm în familie."
+  ],
+  [
+   "Ce faci dacă fratele mai mic nu poate ajunge la un pahar?",
+   "îl ajut",
+   [
+    "râd de el",
+    "îl las",
+    "îi iau paharul"
+   ],
+   "Frații se ajută."
+  ],
+  [
+   "Fetele pot fi pompieri, iar băieții pot fi educatori.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Toți pot alege orice meserie."
+  ],
+  [
+   "Doar familiile mari sunt familii adevărate.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toate sunt familii adevărate."
+  ],
+  [
+   "Copiii pot alege o treabă și s-o facă toată săptămâna.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa ajută familia."
+  ],
+  [
+   "Un băiat care se joacă cu păpuși face ceva greșit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fiecare copil se joacă cu ce îi place."
+  ],
+  [
+   "Ce nu se potrivește: mama, tata, bunica, vânzătorul de la magazin?",
+   "vânzătorul",
+   [
+    "mama",
+    "tata",
+    "bunica"
+   ],
+   "Vânzătorul nu face parte din familie."
+  ],
+  [
+   "Ce faci dacă nu poți face singur treaba aleasă pentru săptămână?",
+   "cer ajutor",
+   [
+    "renunț și nu mai spun nimic",
+    "mă supăr pe toată familia",
+    "o las pe altcineva, fără să întreb"
+   ],
+   "Familia te ajută."
+  ],
+  [
+   "Câte treburi fac Ana și fratele ei, dacă fiecare face 2?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "2 + 2 = 4."
+  ],
+  [
+   "Ce face familia lui Ion: tata gătește, mama repară, Ion pune masa?",
+   "se ajută toți",
+   [
+    "face greșit, treburile sunt inversate",
+    "doar Ion muncește",
+    "doar părinții muncesc"
+   ],
+   "Toți pot face orice treabă."
+  ],
+  [
+   "Ce poate face un copil dacă vede că bunica are mult de muncă?",
+   "o ajută",
+   [
+    "se uită la ea de pe canapea",
+    "îi spune că e treaba ei",
+    "pleacă la joacă fără să întrebe"
+   ],
+   "Ajutăm fără să ni se ceară."
+  ],
+  [
+   "Cine e la fel de important în familie: fata sau băiatul?",
+   "amândoi",
+   [
+    "doar băiatul, pentru că e băiat",
+    "doar fata, pentru că e fată",
+    "niciunul, doar adulții"
+   ],
+   "Suntem la fel de importanți."
+  ],
+  [
+   "Ce faci dacă fratele mai mic a stricat din greșeală jucăria ta?",
+   "îl iert",
+   [
+    "îi stric și eu o jucărie, ca să fie corect",
+    "țip la el toată ziua",
+    "nu mai vorbesc cu el niciodată"
+   ],
+   "În familie ne iertăm."
+  ],
+  [
+   "De ce e bine ca băieții să învețe să gătească?",
+   "toți avem nevoie să știm",
+   [
+    "ca să nu mai gătească nimeni altcineva",
+    "nu e bine, e treaba fetelor",
+    "doar dacă nu e nimeni acasă"
+   ],
+   "Toți pot învăța orice."
+  ],
+  [
+   "Ce poate face o fată care vrea să fie fotbalistă?",
+   "să se antreneze",
+   [
+    "să renunțe, fotbalul e doar pentru băieți",
+    "să se ascundă când joacă",
+    "să joace doar când nu o vede nimeni"
+   ],
+   "Fotbalul e pentru toți."
+  ],
+  [
+   "Ce face un copil la masă, ca toată familia să se simtă bine?",
+   "vorbește frumos",
+   [
+    "stă pe telefon și nu vorbește cu nimeni",
+    "se ceartă cu frații",
+    "se plânge de mâncare"
+   ],
+   "Vorbim frumos în familie."
+  ],
+  [
+   "Ce faci dacă mama îți cere să-ți strângi jucăriile?",
+   "le strâng",
+   [
+    "mă supăr și le arunc mai departe",
+    "mă fac că n-am auzit",
+    "spun că e treaba ei"
+   ],
+   "Ascultăm sfaturile celor mari."
+  ],
+  [
+   "Ce înseamnă o familie unită?",
+   "oameni care se ajută",
+   [
+    "oameni care stau fiecare singur",
+    "oameni care se ceartă mereu",
+    "oameni care nu vorbesc"
+   ],
+   "Familia înseamnă grijă și ajutor."
+  ]
+ ]
+}

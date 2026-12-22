@@ -122,6 +122,7 @@ const CSS = `
 .mz-ghid-voce { flex:none; border:0; background:#e0f2fe; border-radius:50%; width:44px; height:44px; font-size:1.3rem; cursor:pointer; }
 .mz-sala .mic-ghid { width:34px; height:34px; object-fit:contain; justify-self:center; }
 .mz-duel-scor { display:flex; justify-content:space-between; align-items:center; font-weight:900; background:#f8fafc; border-radius:14px; padding:8px 12px; }
+.mz-duel-k { display:inline-flex; align-items:center; justify-content:center; gap:6px; } .mz-kooli-mic { width:34px; height:34px; object-fit:contain; }
 .mz-duel-masa { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
 .mz-cdu { border-radius:20px; padding:12px 10px; display:grid; justify-items:center; gap:6px; background:linear-gradient(180deg,#fefce8,#fff); border:4px solid #facc15; text-align:center; }
 .mz-cdu.kooli { border-color:#7dd3fc; background:linear-gradient(180deg,#f0f9ff,#fff); }
@@ -714,7 +715,8 @@ function duelUriasi(c, u, toate) {
       }, `${p.ic} ${p.nume}`, h('small', {}, p.text(sp)))));
   }
   const spate = () => h('div', { class: 'mz-cdu spate' }, h('span', { class: 'cine' }, 'Cartea lui Kooli'), imgMascota(Kooli.personajKooli(), 80), h('b', {}, '?'));
-  const scor = (t = nr) => h('div', { class: 'mz-duel-scor' }, h('span', {}, `🧒 Tu: ${eu.length}`), h('span', {}, `Tura ${Math.min(t, DUEL_TURE)} / ${DUEL_TURE}`), h('span', {}, `🤖 Kooli: ${el.length}`));
+  const kooliMic = () => imgMascota(Kooli.personajKooli(), 34, 'mz-kooli-mic');
+  const scor = (t = nr) => h('div', { class: 'mz-duel-scor' }, h('span', {}, `🧒 Tu: ${eu.length}`), h('span', {}, `Tura ${Math.min(t, DUEL_TURE)} / ${DUEL_TURE}`), h('span', { class: 'mz-duel-k' }, kooliMic(), `Kooli: ${el.length}`));
   const ecran = (...x) => u.pagina(h('div', { class: 'mz' },
     h('div', { class: 'mz-sus' }, h('button', { class: 'f-btn alb', onclick: () => salaDinozauri(c, u) }, '✖'), h('b', {}, '🃏 Duelul uriașilor'), h('span', {})), ...x));
 
@@ -736,7 +738,7 @@ function duelUriasi(c, u, toate) {
         h('div', { class: 'mz-duel-masa' }, carte(a, 'tu', { alegere: (p) => intoarce(p) }), spate()));
     } else {
       const p = alegeKooli(b, pachet);
-      ecran(scor(), h('div', { class: 'mz-duel-mesaj kooli' }, `🤖 Kooli alege: ${p.ic} ${p.nume}`,
+      ecran(scor(), h('div', { class: 'mz-duel-mesaj kooli' }, h('div', { class: 'mz-duel-k' }, kooliMic(), `Kooli alege: ${p.ic} ${p.nume}`),
         h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: () => intoarce(p) }, '🃏 Întoarce cărțile'))),
         h('div', { class: 'mz-duel-masa' }, carte(a, 'tu', { aleasa: p }), spate()));
       vorbeste(`Kooli alege: ${p.nume}.`);
@@ -764,12 +766,14 @@ function duelUriasi(c, u, toate) {
     }
     if (r !== 'egal') randulMeu = r === 'tu';
     nr += 1;
+    // rezultatul și butonul stau deasupra cărților: pe tablă și pe telefon nu mai trebuie derulat
     ecran(scor(nr - 1),
-      h('div', { class: 'mz-duel-masa' }, carte(a, 'tu', { aleasa: p, castiga: r === 'tu' }), carte(b, 'Kooli', { aleasa: p, castiga: r === 'kooli', intoarsa: true })),
       h('div', { class: `mz-duel-mesaj ${r === 'kooli' ? 'kooli' : ''}` },
         h('div', {}, `${p.ic} ${a.nume_scurt}: ${p.text(a)} · ${b.nume_scurt}: ${p.text(b)}`),
         h('div', { style: { fontSize: '1.15rem' } }, mesaj),
-        h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: arata }, nr > DUEL_TURE || !eu.length || !el.length ? '🏁 Vezi cine a câștigat' : '➜ Tura următoare'))));
+        h('div', { class: 'f-rand-btn' }, h('button', { class: 'btn-mare', onclick: arata }, nr > DUEL_TURE || !eu.length || !el.length ? '🏁 Vezi cine a câștigat' : '➜ Tura următoare'))),
+      h('div', { class: 'mz-duel-masa' }, carte(a, 'tu', { aleasa: p, castiga: r === 'tu' }), carte(b, 'Kooli', { aleasa: p, castiga: r === 'kooli', intoarsa: true })));
+    window.scrollTo?.({ top: 0 });
     vorbeste(mesaj.replace('🎉', ''));
   }
 

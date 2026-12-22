@@ -315,16 +315,15 @@ router.post('/copii/:id/leaga', (req, res) => {
 router.get('/copii/:id/noapte', (req, res) => res.json({ noapte: SC.noapte(copilul(req).id) }));
 router.get('/copii/:id/drum', async (req, res) => {
   const s = copilul(req);
+  await LA.incarca(); // „ușa Acasă”: lecțiile care au lecție animată o arată înaintea exercițiilor
   const d = F.drumCopil(s);
   d.noapte = SC.noapte(s.id);
-  // „ușa Acasă”: lecțiile care au lecție animată o arată înaintea exercițiilor
-  await LA.incarca();
   const vazute = new Set(all("SELECT DISTINCT ref FROM stele_copil WHERE student_id = ? AND sursa = 'animata'", s.id).map((r) => r.ref));
   const niveluri = F.niveluriAnimate(s.id);
   for (const m of d.materii)
     for (const u of m.unitati)
       for (const l of u.lectii) {
-        if (l.doarAnimata) continue; // pregătitoarea: lecțiile sunt chiar cele animate
+        if (l.doarAnimata || l.programa) continue; // pregătitoarea: lecțiile sunt chiar cele animate; I–IV: puse deja în drum
         const a = LA.dupaCatalog(l.id);
         // complet: lecția are și varianta Completă (copilul alege); nivel: cel mai mare terminat (1 / 2)
         if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id), complet: LA.areComplet(a.id), integral: LA.areIntegral(a.id), nivel: niveluri.get(a.id) || 0 };

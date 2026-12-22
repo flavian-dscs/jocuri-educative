@@ -1,0 +1,1532 @@
+{
+ "id": "0-educatie-nutritionala-preparate-simple",
+ "titlu": "Preparăm hrana: de la fructe curățate la gustări sănătoase",
+ "clasa": 0,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Ce facem cu banana înainte s-o mâncăm?",
+   "o decojim",
+   [
+    "o fierbem în oală",
+    "o prăjim"
+   ],
+   "Banana are coajă.",
+   "🍌"
+  ],
+  [
+   "Banana o...",
+   "decojim",
+   [
+    "fierbem",
+    "prăjim"
+   ],
+   "Scoatem coaja bananei.",
+   "🍌"
+  ],
+  [
+   "Din portocale stoarse facem...",
+   "suc",
+   [
+    "supă",
+    "pâine"
+   ],
+   "Portocala stoarsă dă suc.",
+   "🍊"
+  ],
+  [
+   "Sendvișul este un preparat...",
+   "rece",
+   [
+    "fiert",
+    "copt la cuptor"
+   ],
+   "Sendvișul nu se gătește la foc.",
+   "🥪"
+  ],
+  [
+   "Omleta se face din...",
+   "ouă",
+   [
+    "mere",
+    "pâine"
+   ],
+   "Omleta e din ouă bătute.",
+   "🍳"
+  ],
+  [
+   "Compotul se face din...",
+   "fructe",
+   [
+    "carne",
+    "pâine"
+   ],
+   "Compotul e din fructe fierte."
+  ],
+  [
+   "Ciorba de fasole este un preparat...",
+   "cald",
+   [
+    "rece",
+    "crud"
+   ],
+   "Se gătește la foc."
+  ],
+  [
+   "Când tăiem, lângă noi este...",
+   "un adult",
+   [
+    "nimeni",
+    "o pisică"
+   ],
+   "Tăiem doar cu un adult."
+  ],
+  [
+   "Iaurtul cu fructe este...",
+   "o gustare sănătoasă",
+   [
+    "un sendviș cu brânză",
+    "o ciorbă de fasole"
+   ],
+   "E dulce și sănătos.",
+   "🥣"
+  ],
+  [
+   "Înainte să pregătim mâncarea, spălăm...",
+   "mâinile",
+   [
+    "podeaua",
+    "pantofii"
+   ],
+   "Întâi mâini curate.",
+   "🧼"
+  ],
+  [
+   "Care este un preparat rece?",
+   "salata",
+   [
+    "supa",
+    "omleta"
+   ],
+   "Salata nu se gătește.",
+   "🥗"
+  ],
+  [
+   "Cine gătește la foc?",
+   "un adult",
+   [
+    "copilul, singur",
+    "nimeni"
+   ],
+   "Focul e pentru adulți.",
+   "🔥"
+  ],
+  [
+   "Ce gustare sănătoasă putem face?",
+   "iaurt cu fructe",
+   [
+    "multe bomboane",
+    "suc cu bule"
+   ],
+   "Iaurtul cu fructe e sănătos.",
+   "🥣"
+  ],
+  [
+   "Ce fruct se decojește?",
+   "portocala",
+   [
+    "strugurele",
+    "cireașa"
+   ],
+   "Portocala are coajă groasă.",
+   "🍊"
+  ],
+  [
+   "Ce legumă curățăm de coajă?",
+   "morcovul",
+   [
+    "salata verde",
+    "roșia cherry"
+   ],
+   "Morcovul se curăță.",
+   "🥕"
+  ],
+  [
+   "Din ce facem supa de linte?",
+   "din linte",
+   [
+    "din banane",
+    "din biscuiți"
+   ],
+   "Supa de linte e din linte."
+  ],
+  [
+   "Din ce facem ciorba de fasole?",
+   "din fasole",
+   [
+    "din mere coapte",
+    "din iaurt cu fructe"
+   ],
+   "Ciorba de fasole e din fasole."
+  ],
+  [
+   "Ce băutură facem din plante și apă fierbinte?",
+   "ceaiul",
+   [
+    "sucul",
+    "laptele"
+   ],
+   "Ceaiul e din plante.",
+   "🍵"
+  ],
+  [
+   "Cine toarnă apa fierbinte pentru ceai?",
+   "un adult",
+   [
+    "copilul",
+    "pisica"
+   ],
+   "Apa fierbinte arde."
+  ],
+  [
+   "Ce facem până bem ceaiul?",
+   "așteptăm să se răcească",
+   [
+    "îl bem fierbinte",
+    "îl punem pe foc iar"
+   ],
+   "Ceaiul fierbinte ne arde.",
+   "🍵"
+  ],
+  [
+   "Ce punem într-un sendviș?",
+   "pâine și brânză",
+   [
+    "nisip și pietre",
+    "bomboane"
+   ],
+   "Sendvișul are pâine.",
+   "🥪"
+  ],
+  [
+   "Ce preparat e cald?",
+   "supa",
+   [
+    "salata",
+    "sendvișul"
+   ],
+   "Supa se gătește la foc.",
+   "🍲"
+  ],
+  [
+   "Ce preparat e rece?",
+   "sendvișul",
+   [
+    "ciorba",
+    "omleta"
+   ],
+   "Sendvișul nu se gătește.",
+   "🥪"
+  ],
+  [
+   "Ouăle pot fi fierte tari sau...",
+   "moi",
+   [
+    "dulci",
+    "înghețate"
+   ],
+   "Ouăle fierte pot fi tari sau moi.",
+   "🥚"
+  ],
+  [
+   "Ce facem cu ouăle bătute în tigaie?",
+   "omletă",
+   [
+    "compot",
+    "salată"
+   ],
+   "Omleta se face în tigaie.",
+   "🍳"
+  ],
+  [
+   "Ce gătim la cuptor?",
+   "păstrăv",
+   [
+    "salată",
+    "suc"
+   ],
+   "Păstrăvul se coace la cuptor.",
+   "🐟"
+  ],
+  [
+   "Ce gustare e cu ovăz?",
+   "biscuiți din ovăz",
+   [
+    "bomboane",
+    "suc cu bule"
+   ],
+   "Biscuiți din ovăz cu banane."
+  ],
+  [
+   "Cu ce mai facem biscuiții din ovăz?",
+   "cu banane",
+   [
+    "cu sare multă",
+    "cu ciocolată multă"
+   ],
+   "Ovăz cu banane.",
+   "🍌"
+  ],
+  [
+   "Ce bem cald, cu cacao?",
+   "lapte cu cacao",
+   [
+    "suc rece",
+    "apă minerală"
+   ],
+   "Laptele cu cacao e gustos.",
+   "🥛"
+  ],
+  [
+   "Cu ce mâncăm brânza proaspătă?",
+   "cu legume",
+   [
+    "cu bomboane",
+    "cu suc"
+   ],
+   "Brânză proaspătă cu legume.",
+   "🧀"
+  ],
+  [
+   "Ce spălăm înainte să facem salata?",
+   "legumele",
+   [
+    "farfuria murdară de ieri",
+    "pantofii"
+   ],
+   "Legumele se spală întâi.",
+   "🥬"
+  ],
+  [
+   "Ce facem cu fructele pentru salată?",
+   "le tăiem",
+   [
+    "le ardem",
+    "le aruncăm"
+   ],
+   "Tăiem fructele în bucăți."
+  ],
+  [
+   "Salata de fructe se gătește la foc?",
+   "nu",
+   [
+    "da"
+   ],
+   "E un preparat rece.",
+   "🍓"
+  ],
+  [
+   "Supa se gătește la foc?",
+   "da",
+   [
+    "nu"
+   ],
+   "Supa e un preparat cald.",
+   "🍲"
+  ],
+  [
+   "Copilul taie singur cu cuțitul mare?",
+   "nu",
+   [
+    "da"
+   ],
+   "Tăiem doar cu un adult.",
+   "🔪"
+  ],
+  [
+   "Ce mai punem într-un sendviș, pe lângă pâine?",
+   "roșie",
+   [
+    "săpun",
+    "hârtie"
+   ],
+   "Sendviș: pâine, brânză, roșie, salată.",
+   "🍅"
+  ],
+  [
+   "Ce frunză punem în sendviș?",
+   "de salată",
+   [
+    "de stejar",
+    "de hârtie"
+   ],
+   "O frunză de salată verde.",
+   "🥬"
+  ],
+  [
+   "Compotul e din fructe...",
+   "fierte",
+   [
+    "crude, nespălate",
+    "uscate pe jos"
+   ],
+   "Fructele se fierb pentru compot."
+  ],
+  [
+   "Ce pregătește Labo cu copiii?",
+   "salată de fructe",
+   [
+    "tort ars",
+    "bomboane"
+   ],
+   "Spălăm, decojim, tăiem, amestecăm.",
+   "🥗"
+  ],
+  [
+   "Ce pune copilul în iaurt?",
+   "afine și banană",
+   [
+    "sare",
+    "piper"
+   ],
+   "Iaurt cu afine și banană.",
+   "🫐"
+  ],
+  [
+   "Ce stoarcem ca să facem suc?",
+   "portocale",
+   [
+    "pâine",
+    "ouă"
+   ],
+   "Portocala stoarsă dă suc.",
+   "🍊"
+  ],
+  [
+   "Ce carne se face la grătar?",
+   "puiul",
+   [
+    "peștele din acvariu",
+    "salata"
+   ],
+   "Friptura de pui la grătar.",
+   "🍗"
+  ],
+  [
+   "Ce supă e din carne?",
+   "supa de vită",
+   [
+    "supa de linte",
+    "compotul"
+   ],
+   "Supa de vită e din carne.",
+   "🍲"
+  ],
+  [
+   "Din ce e omleta: ouă sau mere?",
+   "ouă",
+   [
+    "mere",
+    "pere"
+   ],
+   "Omleta e din ouă."
+  ],
+  [
+   "Ce fac cu mâinile înainte de salată?",
+   "le spăl",
+   [
+    "le murdăresc",
+    "le șterg pe haine"
+   ],
+   "Întâi spălăm mâinile."
+  ],
+  [
+   "Ce e sendvișul?",
+   "o gustare rece",
+   [
+    "o supă",
+    "un ceai"
+   ],
+   "Sendvișul e rece."
+  ],
+  [
+   "Ce preparat e din fructe și apă, fiert?",
+   "compotul",
+   [
+    "omleta",
+    "sendvișul"
+   ],
+   "Compotul e din fructe fierte."
+  ],
+  [
+   "Ce gustare e dulce și sănătoasă?",
+   "iaurt cu fructe",
+   [
+    "acadele",
+    "suc cu bule"
+   ],
+   "Iaurtul cu fructe e sănătos."
+  ],
+  [
+   "Cine ne ajută când gătim?",
+   "un adult",
+   [
+    "un pui",
+    "nimeni"
+   ],
+   "Gătim cu un adult."
+  ],
+  [
+   "Ce mâncare e caldă: ceaiul sau salata?",
+   "ceaiul",
+   [
+    "salata",
+    "sendvișul"
+   ],
+   "Ceaiul se face cu apă fierbinte."
+  ],
+  [
+   "Ce mâncare e rece: salata sau supa?",
+   "salata",
+   [
+    "supa",
+    "ciorba"
+   ],
+   "Salata nu se gătește."
+  ],
+  [
+   "Cartoful îl decojim?",
+   "da",
+   [
+    "nu"
+   ],
+   "Cartoful se curăță de coajă.",
+   "🥔"
+  ],
+  [
+   "Ce fruct se decojește ușor cu mâna?",
+   "banana",
+   [
+    "mărul",
+    "pruna"
+   ],
+   "Coaja bananei se ia cu mâna.",
+   "🍌"
+  ],
+  [
+   "Ce aliment fierbem tare sau moale?",
+   "oul",
+   [
+    "banana",
+    "salata"
+   ],
+   "Ouă fierte tari sau moi.",
+   "🥚"
+  ],
+  [
+   "Ce băutură caldă e din plante?",
+   "ceaiul",
+   [
+    "laptele rece",
+    "sucul"
+   ],
+   "Ceaiul e din plante.",
+   "🍵"
+  ]
+ ],
+ "normal": [
+  [
+   "Care e ordinea la o salată?",
+   "spălăm, tăiem, amestecăm",
+   [
+    "tăiem, spălăm, mâncăm",
+    "amestecăm, tăiem, spălăm"
+   ],
+   "Întâi spălăm, apoi tăiem."
+  ],
+  [
+   "Ce înseamnă preparat rece?",
+   "nu se gătește",
+   [
+    "se gătește la foc mare",
+    "se coace mult în cuptor"
+   ],
+   "Salatele și sendvișurile sunt reci."
+  ],
+  [
+   "Ce înseamnă preparat cald?",
+   "se gătește la foc",
+   [
+    "se face din gheață",
+    "se mănâncă nespălat"
+   ],
+   "Supele, ouăle, compotul sunt calde."
+  ],
+  [
+   "Care sunt preparate reci?",
+   "salata, sendvișul",
+   [
+    "supa și ciorba caldă",
+    "omleta și compotul fiert"
+   ],
+   "Ele nu se gătesc la foc."
+  ],
+  [
+   "Care sunt preparate calde?",
+   "supa și omleta",
+   [
+    "salata și sendvișul",
+    "iaurtul cu fructe"
+   ],
+   "Ele se gătesc la foc."
+  ],
+  [
+   "Care nu se potrivește: supă, ciorbă, omletă, salată?",
+   "salata",
+   [
+    "ciorba",
+    "supa"
+   ],
+   "Salata e rece."
+  ],
+  [
+   "Care nu se potrivește: salată, sendviș, supă?",
+   "supa",
+   [
+    "salata",
+    "sendvișul"
+   ],
+   "Supa e caldă."
+  ],
+  [
+   "Care nu se potrivește: banană, portocală, morcov, ou?",
+   "oul",
+   [
+    "banana",
+    "morcovul"
+   ],
+   "Oul nu se decojește ca fructele."
+  ],
+  [
+   "Ce facem cu portocala ca să bem suc?",
+   "o stoarcem",
+   [
+    "o fierbem",
+    "o prăjim"
+   ],
+   "Stoarcem portocala.",
+   "🍊"
+  ],
+  [
+   "Ce facem cu morcovul înainte de salată?",
+   "îl curățăm de coajă",
+   [
+    "îl fierbem în ceai",
+    "îl prăjim în tigaie"
+   ],
+   "Morcovul se curăță.",
+   "🥕"
+  ],
+  [
+   "Ce facem cu lintea?",
+   "supă",
+   [
+    "ceai",
+    "salată de fructe"
+   ],
+   "Din linte facem supă."
+  ],
+  [
+   "Ce facem cu fasolea?",
+   "ciorbă",
+   [
+    "compot",
+    "suc"
+   ],
+   "Din fasole facem ciorbă."
+  ],
+  [
+   "Din fructe fierte facem...",
+   "compot",
+   [
+    "omletă",
+    "ciorbă"
+   ],
+   "Compotul e din fructe fierte."
+  ],
+  [
+   "Ce preparat e din ouă?",
+   "omleta",
+   [
+    "compotul",
+    "ceaiul"
+   ],
+   "Omleta e din ouă bătute.",
+   "🍳"
+  ],
+  [
+   "Ce trei feluri de ouă am învățat?",
+   "fierte tari, moi, omletă",
+   [
+    "prăjite în ulei de cocos",
+    "doar ouă crude"
+   ],
+   "Ouăle pot fi fierte sau omletă.",
+   "🥚"
+  ],
+  [
+   "Care gustare e sănătoasă?",
+   "ovăz cu banane",
+   [
+    "biscuiți cu multă cremă",
+    "bomboane colorate"
+   ],
+   "Biscuiți din ovăz cu banane."
+  ],
+  [
+   "Ce preparat din lapte e bun la gustare?",
+   "iaurt cu fructe",
+   [
+    "suc cu bule și zahăr",
+    "acadea mare"
+   ],
+   "Iaurtul cu fructe e sănătos."
+  ],
+  [
+   "Ce preparat e cu brânză proaspătă?",
+   "brânză cu legume",
+   [
+    "compot de mere",
+    "ceai de tei"
+   ],
+   "Brânza proaspătă cu legume."
+  ],
+  [
+   "De ce așteptăm ca ceaiul să se răcească?",
+   "să nu ne ardem",
+   [
+    "să devină suc de mere",
+    "să crească în cană"
+   ],
+   "Ceaiul fierbinte arde."
+  ],
+  [
+   "De ce gătește un adult la foc?",
+   "focul e periculos",
+   [
+    "focul e rece",
+    "copiii nu mănâncă"
+   ],
+   "Focul poate arde.",
+   "🔥"
+  ],
+  [
+   "Ce greșește Ana: bea ceaiul imediat, fierbinte?",
+   "se poate arde",
+   [
+    "ceaiul se strică",
+    "ceaiul se răcește"
+   ],
+   "Așteptăm să se răcească."
+  ],
+  [
+   "Ce greșește Radu: face salată fără să spele legumele?",
+   "nu le-a spălat",
+   [
+    "le-a tăiat",
+    "le-a amestecat"
+   ],
+   "Legumele se spală întâi."
+  ],
+  [
+   "Ce greșește Ioana: taie singură cu un cuțit mare?",
+   "e fără un adult",
+   [
+    "cuțitul e prea mic",
+    "taie pâine, nu legume"
+   ],
+   "Tăiem doar cu un adult."
+  ],
+  [
+   "Ce lipsește: spălăm, decojim, ..., amestecăm?",
+   "tăiem",
+   [
+    "fierbem",
+    "uscăm"
+   ],
+   "Salata de fructe: spălăm, decojim, tăiem, amestecăm."
+  ],
+  [
+   "Ce lipsește într-un sendviș: pâine, brânză, roșie, ...?",
+   "salată",
+   [
+    "supă",
+    "compot"
+   ],
+   "Și o frunză de salată."
+  ],
+  [
+   "Ce fruct pentru salată se decojește?",
+   "banana",
+   [
+    "strugurele",
+    "vișina"
+   ],
+   "Banana are coajă."
+  ],
+  [
+   "Ce fruct pentru salată nu se decojește?",
+   "strugurele",
+   [
+    "banana",
+    "portocala"
+   ],
+   "Strugurii se spală, nu se decojesc.",
+   "🍇"
+  ],
+  [
+   "Ce aliment se coace la cuptor?",
+   "păstrăvul",
+   [
+    "salata",
+    "sucul de portocale"
+   ],
+   "Păstrăv la cuptor.",
+   "🐟"
+  ],
+  [
+   "Ce carne se face la grătar, la lecție?",
+   "puiul",
+   [
+    "vită în supă",
+    "linte"
+   ],
+   "Friptură de pui la grătar."
+  ],
+  [
+   "Ce supă e din carne de vită?",
+   "supa de vită",
+   [
+    "supa de linte",
+    "ciorba de fasole"
+   ],
+   "Supa de vită e din carne."
+  ],
+  [
+   "Ce preparat din lapte bem cald?",
+   "lapte cu cacao",
+   [
+    "iaurt rece cu fructe",
+    "brânză proaspătă"
+   ],
+   "Laptele cu cacao.",
+   "🥛"
+  ],
+  [
+   "Ce gustare făcută acasă e cea mai sănătoasă?",
+   "iaurt cu afine",
+   [
+    "chipsuri sărate",
+    "acadele colorate"
+   ],
+   "Iaurtul cu fructe e sănătos.",
+   "🫐"
+  ],
+  [
+   "Ce stoarcem: portocala sau pâinea?",
+   "portocala",
+   [
+    "pâinea",
+    "oul"
+   ],
+   "Din portocală iese suc."
+  ],
+  [
+   "Ce se face din fructe și nu se fierbe?",
+   "salata de fructe",
+   [
+    "compotul",
+    "ceaiul"
+   ],
+   "Salata de fructe e rece."
+  ],
+  [
+   "Ce se face din fructe și se fierbe?",
+   "compotul",
+   [
+    "salata de fructe",
+    "sucul"
+   ],
+   "Compotul e cald, fiert."
+  ],
+  [
+   "Ce facem întâi când pregătim mâncare?",
+   "spălăm mâinile",
+   [
+    "tăiem repede",
+    "gustăm"
+   ],
+   "Mâinile curate întâi."
+  ],
+  [
+   "Ce facem după ce decojim banana?",
+   "o tăiem",
+   [
+    "o fierbem",
+    "o aruncăm"
+   ],
+   "Tăiem bucăți pentru salată."
+  ],
+  [
+   "Ce legume putem pune în salată?",
+   "roșii, castraveți",
+   [
+    "bomboane cu mentă",
+    "biscuiți cu cremă"
+   ],
+   "Salata are legume.",
+   "🥗"
+  ],
+  [
+   "Ce preparat e o supă de legume?",
+   "cald",
+   [
+    "rece",
+    "crud"
+   ],
+   "Supa se gătește."
+  ],
+  [
+   "Ce e mai sănătos la gustare?",
+   "un măr spălat",
+   [
+    "o acadea mare",
+    "un suc cu bule"
+   ],
+   "Fructele sunt sănătoase.",
+   "🍎"
+  ],
+  [
+   "Cum se cheamă când scoatem coaja bananei?",
+   "decojire",
+   [
+    "fierbere",
+    "coacere"
+   ],
+   "Decojim banana."
+  ],
+  [
+   "Ce putem pune pe pâine pentru un sendviș sănătos?",
+   "brânză și roșie",
+   [
+    "ciocolată multă",
+    "bomboane"
+   ],
+   "Sendviș cu brânză și legume."
+  ],
+  [
+   "Ce gătim în oală, cu adultul?",
+   "supa de linte",
+   [
+    "salata de fructe",
+    "sendvișul"
+   ],
+   "Supa se fierbe."
+  ],
+  [
+   "Ce ou are gălbenușul curgător?",
+   "oul fiert moale",
+   [
+    "oul fiert tare",
+    "omleta"
+   ],
+   "Oul moale are gălbenuș moale.",
+   "🥚"
+  ],
+  [
+   "Ce ou are gălbenușul tare?",
+   "oul fiert tare",
+   [
+    "oul fiert moale",
+    "oul crud"
+   ],
+   "Fiert tare, gălbenușul e tare.",
+   "🥚"
+  ],
+  [
+   "Ce gustare dulce nu are zahăr adăugat?",
+   "ovăz cu banane",
+   [
+    "bomboane de pom",
+    "prăjitură cu cremă"
+   ],
+   "Banana dă gust dulce biscuiților din ovăz."
+  ],
+  [
+   "Ce preparat se face pe grătar?",
+   "friptura de pui",
+   [
+    "compotul",
+    "salata de fructe"
+   ],
+   "Puiul se face la grătar.",
+   "🍗"
+  ],
+  [
+   "Mihai vrea suc proaspăt. Ce face cu un adult?",
+   "stoarce portocale",
+   [
+    "fierbe pâine în oală",
+    "taie biscuiți mărunt"
+   ],
+   "Sucul din portocale stoarse.",
+   "🍊"
+  ],
+  [
+   "Elena vrea o gustare rece. Ce alege?",
+   "un sendviș",
+   [
+    "o ciorbă",
+    "o supă fierbinte"
+   ],
+   "Sendvișul e rece.",
+   "🥪"
+  ],
+  [
+   "Vlad vrea ceva cald la cină. Ce alege?",
+   "supă de legume",
+   [
+    "salată de fructe",
+    "iaurt rece"
+   ],
+   "Supa e caldă.",
+   "🍲"
+  ],
+  [
+   "Ce facem cu fructele pentru compot?",
+   "le fierbem",
+   [
+    "le înghețăm",
+    "le prăjim"
+   ],
+   "Compotul e fiert."
+  ],
+  [
+   "Ce e un preparat cu leguminoase?",
+   "ciorba de fasole",
+   [
+    "salata de fructe",
+    "iaurtul"
+   ],
+   "Fasolea e leguminoasă."
+  ],
+  [
+   "Ce e un preparat cu pește?",
+   "păstrăv la cuptor",
+   [
+    "supă de vită",
+    "omletă"
+   ],
+   "Păstrăvul e pește.",
+   "🐟"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce două preparate sunt reci?",
+   "salata, sendvișul",
+   [
+    "supa și compotul cald",
+    "omleta și ciorba"
+   ],
+   "Nu se gătesc la foc."
+  ],
+  [
+   "Ce două preparate se gătesc la foc?",
+   "omleta și supa",
+   [
+    "salata și sendvișul",
+    "iaurtul și salata"
+   ],
+   "Ele sunt calde."
+  ],
+  [
+   "Care grupă are doar preparate calde?",
+   "supă, ciorbă, compot",
+   [
+    "salată, supă, sendviș",
+    "iaurt, ciorbă, salată"
+   ],
+   "Toate se gătesc la foc."
+  ],
+  [
+   "Care grupă are doar preparate reci?",
+   "salată, sendviș",
+   [
+    "supă, salată, omletă",
+    "compot, ciorbă, sendviș"
+   ],
+   "Nu se gătesc."
+  ],
+  [
+   "Pune în ordine salata de fructe: tăiem, spălăm, amestecăm, decojim. Ce e primul?",
+   "spălăm",
+   [
+    "tăiem",
+    "amestecăm"
+   ],
+   "Întâi spălăm fructele."
+  ],
+  [
+   "Ce urmează după „decojim”?",
+   "tăiem",
+   [
+    "uscăm",
+    "mâncăm coaja"
+   ],
+   "Apoi tăiem bucăți."
+  ],
+  [
+   "Ce urmează după „tăiem fructele”?",
+   "amestecăm",
+   [
+    "decojim",
+    "spălăm"
+   ],
+   "La final amestecăm."
+  ],
+  [
+   "Ce e la fel la supă și compot?",
+   "se fierb",
+   [
+    "se coc",
+    "sunt din ouă"
+   ],
+   "Amândouă se gătesc."
+  ],
+  [
+   "Ce e diferit între compot și salata de fructe?",
+   "compotul e fiert",
+   [
+    "salata de fructe e fiartă",
+    "compotul e crud, rece"
+   ],
+   "Compotul se fierbe, salata nu."
+  ],
+  [
+   "Ce e diferit între oul fiert moale și cel tare?",
+   "gălbenușul",
+   [
+    "coaja",
+    "mărimea oului"
+   ],
+   "Moale: gălbenuș curgător.",
+   "🥚"
+  ],
+  [
+   "Ce preparat folosește lintea?",
+   "supa",
+   [
+    "ceai",
+    "sendvișul"
+   ],
+   "Supă de linte."
+  ],
+  [
+   "Ce preparat folosește carnea de vită?",
+   "supa de vită",
+   [
+    "ciorba de fasole",
+    "salata de fructe"
+   ],
+   "Supa de vită."
+  ],
+  [
+   "Ce nu e o gustare sănătoasă?",
+   "bomboane multe",
+   [
+    "iaurtul",
+    "biscuiți din ovăz"
+   ],
+   "Bomboanele au mult zahăr."
+  ],
+  [
+   "Ce nu e un preparat rece?",
+   "omleta",
+   [
+    "salata",
+    "sendvișul"
+   ],
+   "Omleta se face la foc."
+  ],
+  [
+   "Ce nu e un preparat cald?",
+   "sendvișul",
+   [
+    "supa",
+    "compotul"
+   ],
+   "Sendvișul nu se gătește."
+  ],
+  [
+   "Ce nu se decojește?",
+   "strugurele",
+   [
+    "banana galbenă",
+    "portocala"
+   ],
+   "Strugurii se spală."
+  ],
+  [
+   "Ce e greșit: „Fierbem salata de fructe”?",
+   "fierberea",
+   [
+    "spălatul fructelor",
+    "tăiatul fructelor"
+   ],
+   "Salata de fructe e rece, nu se fierbe."
+  ],
+  [
+   "Ce e greșit: „Copilul toarnă singur apă fierbinte”?",
+   "e fără adult",
+   [
+    "apa e prea rece",
+    "ceaiul e de plante"
+   ],
+   "Apa fierbinte o toarnă un adult."
+  ],
+  [
+   "Ce e greșit: „Sendvișul se coace în cuptor”?",
+   "sendvișul e rece",
+   [
+    "sendvișul are pâine",
+    "are brânză"
+   ],
+   "Sendvișul e preparat rece."
+  ],
+  [
+   "Ce produs din lapte e în gustarea copilului din lecție?",
+   "iaurtul",
+   [
+    "brânza topită",
+    "untul"
+   ],
+   "Iaurt cu afine și banană.",
+   "🥣"
+  ],
+  [
+   "Ce fructe pune copilul în iaurt, în lecție?",
+   "afine și banană",
+   [
+    "mere și pere",
+    "cireșe și caise"
+   ],
+   "Iaurt cu afine și banană.",
+   "🫐"
+  ],
+  [
+   "De ce bem ceaiul după ce se răcește puțin?",
+   "să nu ne frigem",
+   [
+    "ca să fie dulce",
+    "ca să fie mai mult"
+   ],
+   "Fierbinte, arde gura."
+  ],
+  [
+   "Ce preparat e potrivit la micul dejun?",
+   "ouă fierte",
+   [
+    "ciorbă de fasole",
+    "păstrăv la cuptor"
+   ],
+   "Ouăle sunt bune dimineața.",
+   "🥚"
+  ],
+  [
+   "Ana face o gustare rece. Ce alege?",
+   "brânză cu legume",
+   [
+    "supă de linte caldă",
+    "compot fierbinte"
+   ],
+   "Brânza cu legume e rece."
+  ],
+  [
+   "Radu face o băutură din fructe stoarse. Ce face?",
+   "suc",
+   [
+    "compot",
+    "apă"
+   ],
+   "Sucul e din fructe stoarse."
+  ],
+  [
+   "Ce băutură se face cu fructe fierte?",
+   "compotul",
+   [
+    "sucul stors",
+    "laptele"
+   ],
+   "Compotul are fructe fierte."
+  ],
+  [
+   "Ce preparat e cu ouă, făcut în tigaie?",
+   "omleta",
+   [
+    "ouăle fierte tari",
+    "supa"
+   ],
+   "Omleta se face în tigaie.",
+   "🍳"
+  ],
+  [
+   "Ce operație nu e pentru copil singur?",
+   "tăiatul cu cuțit",
+   [
+    "spălatul fructelor",
+    "amestecatul salatei"
+   ],
+   "Cuțitul doar cu un adult."
+  ],
+  [
+   "Ce poate face un copil singur, în siguranță?",
+   "spală fructele",
+   [
+    "toarnă apă fierbinte",
+    "pune oala pe foc"
+   ],
+   "Spălatul e sigur."
+  ],
+  [
+   "Ce lipsește: supă de linte, ciorbă de ...?",
+   "fasole",
+   [
+    "banane",
+    "iaurt"
+   ],
+   "Ambele sunt din leguminoase."
+  ],
+  [
+   "Ce mai putem face din portocale, pe lângă suc?",
+   "salată de fructe",
+   [
+    "ciorbă de pui cu tăiței",
+    "omletă cu brânză"
+   ],
+   "Portocala merge în salată."
+  ],
+  [
+   "Ce e asemănător la banană și portocală?",
+   "le decojim",
+   [
+    "le fierbem",
+    "le stoarcem amândouă"
+   ],
+   "Amândouă au coajă."
+  ],
+  [
+   "Ce e asemănător la sendviș și salată?",
+   "sunt reci",
+   [
+    "se fierb",
+    "se coc în cuptor"
+   ],
+   "Nu se gătesc."
+  ],
+  [
+   "Ce trebuie să facă un adult la supa de vită?",
+   "s-o gătească",
+   [
+    "s-o stoarcă ca pe portocală",
+    "s-o decojească"
+   ],
+   "Supa se gătește la foc."
+  ],
+  [
+   "De ce spălăm fructele chiar dacă le decojim?",
+   "coaja are murdărie",
+   [
+    "ca să fie mai dulci",
+    "ca să se răcească repede"
+   ],
+   "Murdăria de pe coajă ajunge pe miez."
+  ],
+  [
+   "Ce faci cu un morcov pentru gustare?",
+   "îl speli, îl cureți",
+   [
+    "îl fierbi în ceai",
+    "îl prăjești singur în tigaie"
+   ],
+   "Morcovul se spală și se curăță.",
+   "🥕"
+  ],
+  [
+   "Ce gustare dulce are ovăz?",
+   "biscuiții cu banane",
+   [
+    "iaurtul simplu",
+    "compotul"
+   ],
+   "Biscuiți din ovăz cu banane."
+  ],
+  [
+   "Ce înlocuiește zahărul în biscuiții din ovăz?",
+   "banana",
+   [
+    "sarea grunjoasă",
+    "oțetul"
+   ],
+   "Banana îi face dulci.",
+   "🍌"
+  ],
+  [
+   "Ce preparat ar fi potrivit iarna, cald?",
+   "ciorbă de fasole",
+   [
+    "salată de castraveți",
+    "suc rece"
+   ],
+   "Ciorba caldă ne încălzește."
+  ],
+  [
+   "Ce preparat ar fi potrivit vara, la picnic?",
+   "sendvișuri",
+   [
+    "ciorbă",
+    "ceai fierbinte"
+   ],
+   "Sendvișurile sunt reci și ușor de luat.",
+   "🥪"
+  ],
+  [
+   "Cum se face ceaiul, pe scurt?",
+   "apă fierbinte peste plante",
+   [
+    "plante în frigider",
+    "apă rece peste zahăr"
+   ],
+   "Un adult toarnă apă fierbinte.",
+   "🍵"
+  ],
+  [
+   "Ce aliment e și în sendviș, și în salată?",
+   "roșia",
+   [
+    "ceaiul",
+    "supa"
+   ],
+   "Roșia merge în ambele.",
+   "🍅"
+  ],
+  [
+   "Ce preparat folosește peștele?",
+   "păstrăvul la cuptor",
+   [
+    "supa de vită",
+    "friptura de pui"
+   ],
+   "Păstrăvul e pește."
+  ],
+  [
+   "Ce preparat folosește puiul?",
+   "friptura la grătar",
+   [
+    "ciorba de fasole",
+    "supa de linte"
+   ],
+   "Friptură de pui la grătar."
+  ],
+  [
+   "Ce preparat e cu cacao?",
+   "laptele cu cacao",
+   [
+    "iaurtul cu fructe",
+    "ceaiul"
+   ],
+   "Lapte cu cacao natural."
+  ],
+  [
+   "Care e cea mai sănătoasă alegere pentru gustarea de la ora 10?",
+   "iaurt cu fructe",
+   [
+    "bomboane cu cremă",
+    "chipsuri foarte sărate"
+   ],
+   "Iaurtul cu fructe e sănătos."
+  ],
+  [
+   "Ce face un copil cuminte la sfârșitul pregătirii?",
+   "strânge cu adultul",
+   [
+    "lasă totul murdar pe masă",
+    "fuge la joacă afară"
+   ],
+   "Ajută la strâns și spălat."
+  ],
+  [
+   "Pune în ordine: amestecăm, spălăm mâinile, tăiem. Ce e ultimul?",
+   "amestecăm",
+   [
+    "spălăm mâinile",
+    "tăiem"
+   ],
+   "Spălăm, tăiem, amestecăm."
+  ],
+  [
+   "Ce preparat nu are nevoie de foc deloc?",
+   "sucul stors",
+   [
+    "compotul",
+    "ceaiul"
+   ],
+   "Sucul se stoarce, nu se fierbe."
+  ],
+  [
+   "Ce preparat are nevoie de apă fierbinte?",
+   "ceaiul",
+   [
+    "sucul stors",
+    "salata"
+   ],
+   "Ceaiul se face cu apă fierbinte."
+  ],
+  [
+   "Ce e adevărat?",
+   "omleta e din ouă",
+   [
+    "compotul e din pâine",
+    "salata de fructe se fierbe"
+   ],
+   "Omleta e din ouă bătute."
+  ],
+  [
+   "Ce e fals?",
+   "sendvișul se fierbe",
+   [
+    "supa e caldă",
+    "banana se decojește"
+   ],
+   "Sendvișul e rece."
+  ],
+  [
+   "Care lucru e o leguminoasă?",
+   "fasolea",
+   [
+    "portocala",
+    "oul"
+   ],
+   "Fasolea și lintea sunt leguminoase."
+  ],
+  [
+   "Lintea și fasolea sunt...",
+   "leguminoase",
+   [
+    "fructe de pădure",
+    "lactate"
+   ],
+   "Din ele facem supe și ciorbe."
+  ]
+ ]
+}

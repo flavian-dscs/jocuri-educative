@@ -146,7 +146,7 @@ function raport(s, de) {
     const stele = st.filter((x) => x.zi === zi).reduce((a, x) => a + x.n, 0);
     return { zi, nume, min: Math.round(sec / 60), stele, activ: sec >= 60 || st.some((x) => x.zi === zi) };
   });
-  const cat = catalog().lectii;
+  const cat = catalog();
   const grupeaza = (sursa, info) => {
     const m = new Map();
     for (const x of st.filter((y) => y.sursa === sursa)) {
@@ -157,7 +157,7 @@ function raport(s, de) {
     }
     return [...m.values()];
   };
-  const lectii = grupeaza('lectie', (id) => ({ titlu: cat.get(id)?.titlu || id, materie: cat.get(id)?.materie || '' }));
+  const lectii = grupeaza('lectie', (id) => ({ titlu: (cat.lectie(id) || {}).titlu || id, materie: (cat.lectie(id) || {}).materie || '' }));
   const animate = grupeaza('animata', (id) => {
     const l = LA.lectie(id);
     return { titlu: l?.titlu || id, icon: l?.icon || '🎬', materie: l ? LA.materie(l.materie) : '' };

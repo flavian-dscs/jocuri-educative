@@ -1,0 +1,1624 @@
+{
+ "id": "1-aventura-universului-sistemul-solar",
+ "titlu": "Sistemul Solar: Soarele și planetele",
+ "clasa": 1,
+ "materie": "aventura-universului",
+ "usor": [
+  [
+   "Ce se află în mijlocul Sistemului Solar?",
+   "Soarele",
+   [
+    "Luna",
+    "Pământul",
+    "planeta Marte"
+   ],
+   "Soarele e în centru.",
+   "☀️"
+  ],
+  [
+   "A câta planetă de la Soare este Pământul?",
+   "a treia",
+   [
+    "prima",
+    "a opta",
+    "a cincea"
+   ],
+   "Mercur, Venus, apoi Pământul.",
+   "🌍"
+  ],
+  [
+   "Care planetă are inele frumoase?",
+   "Saturn",
+   [
+    "Mercur",
+    "Marte",
+    "Venus"
+   ],
+   "Saturn are inele de gheață și rocă.",
+   "🪐"
+  ],
+  [
+   "Drumul unei planete în jurul Soarelui se numește...",
+   "orbită",
+   [
+    "constelație",
+    "stea",
+    "cometă"
+   ],
+   "Fiecare planetă are orbita ei."
+  ],
+  [
+   "Stelele ni se par mici pentru că sunt...",
+   "foarte departe",
+   [
+    "foarte reci",
+    "jucării",
+    "făcute din hârtie"
+   ],
+   "Stelele sunt sori îndepărtați.",
+   "⭐"
+  ],
+  [
+   "Pe ce planetă știm că există viață?",
+   "pe Pământ",
+   [
+    "pe Jupiter",
+    "pe Neptun",
+    "pe Saturn"
+   ],
+   "Pământul e singura planetă cu viață cunoscută.",
+   "🌍"
+  ],
+  [
+   "Carul Mare este...",
+   "o constelație",
+   [
+    "o planetă",
+    "o rachetă",
+    "o cometă"
+   ],
+   "Carul Mare e un desen din stele."
+  ],
+  [
+   "Care planetă este mai aproape de Soare?",
+   "Mercur",
+   [
+    "Neptun",
+    "Saturn",
+    "Uranus"
+   ],
+   "Mercur e prima planetă."
+  ],
+  [
+   "Universul este...",
+   "tot ce există",
+   [
+    "doar Pământul",
+    "doar Luna",
+    "doar orașul nostru"
+   ],
+   "Stele, planete, spațiu, tot."
+  ],
+  [
+   "Ce este Soarele?",
+   "o stea",
+   [
+    "o planetă",
+    "un nor",
+    "o lună"
+   ],
+   "Soarele e o stea.",
+   "☀️"
+  ],
+  [
+   "Câte planete se învârt în jurul Soarelui?",
+   "opt",
+   [
+    "trei",
+    "zece",
+    "douăzeci"
+   ],
+   "Sunt opt planete."
+  ],
+  [
+   "Care este cea mai mare planetă?",
+   "Jupiter",
+   [
+    "Pământul",
+    "Marte",
+    "Mercur"
+   ],
+   "Jupiter e uriaș."
+  ],
+  [
+   "Cum se numesc desenele făcute din stele?",
+   "constelații",
+   [
+    "planete",
+    "orbite",
+    "comete"
+   ],
+   "Oamenii au unit stelele cu linii."
+  ],
+  [
+   "Din ce e făcut Soarele?",
+   "gaze fierbinți",
+   [
+    "gheață",
+    "apă rece",
+    "pietre reci"
+   ],
+   "Soarele e o minge de gaze fierbinți."
+  ],
+  [
+   "Ce ne dă Soarele?",
+   "lumină și căldură",
+   [
+    "zăpadă și frig",
+    "întuneric",
+    "ploaie"
+   ],
+   "Soarele strălucește și ne încălzește."
+  ],
+  [
+   "Stelele de pe cer sunt și ele...",
+   "sori",
+   [
+    "planete mici",
+    "lămpi",
+    "nori"
+   ],
+   "Fiecare stea e un soare."
+  ],
+  [
+   "Ce se învârte în jurul Soarelui?",
+   "planetele",
+   [
+    "stelele toate",
+    "constelațiile",
+    "Universul întreg"
+   ],
+   "Opt planete se învârt în jurul lui."
+  ],
+  [
+   "Care e prima planetă de la Soare?",
+   "Mercur",
+   [
+    "Venus",
+    "Pământul",
+    "Neptun"
+   ],
+   "Mercur e cea mai apropiată."
+  ],
+  [
+   "Care e a doua planetă de la Soare?",
+   "Venus",
+   [
+    "Mercur",
+    "Marte",
+    "Jupiter"
+   ],
+   "Mercur, Venus..."
+  ],
+  [
+   "Care e a patra planetă de la Soare?",
+   "Marte",
+   [
+    "Pământul",
+    "Jupiter",
+    "Venus"
+   ],
+   "După Pământ vine Marte."
+  ],
+  [
+   "Care e ultima planetă, cea mai depărtată?",
+   "Neptun",
+   [
+    "Mercur",
+    "Pământul",
+    "Marte"
+   ],
+   "Neptun e a opta."
+  ],
+  [
+   "Ce planetă vine după Jupiter?",
+   "Saturn",
+   [
+    "Marte",
+    "Mercur",
+    "Venus"
+   ],
+   "Jupiter, apoi Saturn."
+  ],
+  [
+   "Ce planetă vine după Marte?",
+   "Jupiter",
+   [
+    "Pământul",
+    "Venus",
+    "Mercur"
+   ],
+   "Marte, apoi Jupiter."
+  ],
+  [
+   "Din ce sunt planetele apropiate de Soare?",
+   "din rocă",
+   [
+    "din gaze",
+    "din gheață doar",
+    "din vată"
+   ],
+   "Mercur, Venus, Pământ, Marte sunt din rocă."
+  ],
+  [
+   "Din ce sunt mai ales planetele uriașe?",
+   "din gaze",
+   [
+    "din rocă",
+    "din lemn",
+    "din nisip"
+   ],
+   "Jupiter, Saturn, Uranus, Neptun."
+  ],
+  [
+   "Din ce sunt inelele lui Saturn?",
+   "gheață și rocă",
+   [
+    "lapte și apă",
+    "aur",
+    "nori de ploaie"
+   ],
+   "Bucăți de gheață și rocă."
+  ],
+  [
+   "Pe ce planete ai putea păși?",
+   "pe cele din rocă",
+   [
+    "pe cele din gaze",
+    "pe Soare",
+    "pe nicio planetă"
+   ],
+   "Planetele din rocă au suprafață tare."
+  ],
+  [
+   "Cum strălucesc stelele noaptea?",
+   "ca niște diamante",
+   [
+    "ca niște lanterne stinse",
+    "ca o lumânare uscată",
+    "deloc"
+   ],
+   "Pe cerul senin strălucesc frumos.",
+   "✨"
+  ],
+  [
+   "Câte stele are Carul Mare?",
+   "7",
+   [
+    "3",
+    "10",
+    "100"
+   ],
+   "Șapte stele, ca un car cu oiște."
+  ],
+  [
+   "Ce formă are Carul Mare?",
+   "un car cu oiște",
+   [
+    "o pisică",
+    "o casă",
+    "un cerc"
+   ],
+   "Arată ca un car."
+  ],
+  [
+   "Cine a văzut demult desene în stele?",
+   "oamenii de demult",
+   [
+    "dinozaurii",
+    "planetele",
+    "Soarele"
+   ],
+   "Ei au unit stelele cu linii închipuite."
+  ],
+  [
+   "Pe ce cer vedem bine stelele?",
+   "pe cerul senin, noaptea",
+   [
+    "pe cerul de la prânz",
+    "pe cerul plin de nori",
+    "pe cerul de dimineață"
+   ],
+   "Noaptea, cerul senin arată stelele."
+  ],
+  [
+   "Cu cine ieși seara să cauți Carul Mare?",
+   "cu un adult",
+   [
+    "singur, noaptea târziu",
+    "cu pisica",
+    "cu nimeni"
+   ],
+   "Ieșim cu un adult."
+  ],
+  [
+   "Pe ce foaie desenezi Carul Mare?",
+   "pe o foaie neagră",
+   [
+    "pe o foaie albă cu puncte negre",
+    "pe un șervețel",
+    "pe perete"
+   ],
+   "Puncte galbene pe foaie neagră."
+  ],
+  [
+   "Cu ce culoare desenezi stelele pe foaia neagră?",
+   "galben",
+   [
+    "negru",
+    "maro",
+    "gri închis"
+   ],
+   "Punctele galbene sunt stelele."
+  ],
+  [
+   "Soarele e o stea sau o planetă?",
+   "o stea",
+   [
+    "o planetă",
+    "o lună",
+    "un satelit"
+   ],
+   "Soarele e o stea."
+  ],
+  [
+   "Pământul e o stea sau o planetă?",
+   "o planetă",
+   [
+    "o stea",
+    "un soare",
+    "o constelație"
+   ],
+   "Pământul e planetă."
+  ],
+  [
+   "Ce e Sistemul Solar?",
+   "Soarele și planetele lui",
+   [
+    "doar Luna",
+    "doar stelele",
+    "doar Pământul"
+   ],
+   "Soarele în mijloc, planetele în jur."
+  ],
+  [
+   "Știe cineva unde se termină Universul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Universul e foarte, foarte mare."
+  ],
+  [
+   "Ce e mai mare: Universul sau Pământul?",
+   "Universul",
+   [
+    "Pământul",
+    "sunt la fel",
+    "Luna"
+   ],
+   "Universul cuprinde tot."
+  ],
+  [
+   "Ce planetă e uriașă și are pete și dungi?",
+   "Jupiter",
+   [
+    "Mercur",
+    "Marte",
+    "Venus"
+   ],
+   "Jupiter e cea mai mare."
+  ],
+  [
+   "Ce planetă locuim noi?",
+   "Pământul",
+   [
+    "Marte",
+    "Saturn",
+    "Venus"
+   ],
+   "Trăim pe Pământ.",
+   "🌍"
+  ],
+  [
+   "Pe ce numărăm planetele, ca să ținem minte ordinea?",
+   "pe degete",
+   [
+    "pe stele",
+    "pe nori",
+    "pe frunze"
+   ],
+   "Opt degete, opt planete."
+  ],
+  [
+   "Ce planetă e între Venus și Marte?",
+   "Pământul",
+   [
+    "Jupiter",
+    "Mercur",
+    "Neptun"
+   ],
+   "Venus, Pământ, Marte."
+  ],
+  [
+   "Câte planete sunt din rocă?",
+   "4",
+   [
+    "2",
+    "8",
+    "6"
+   ],
+   "Mercur, Venus, Pământ, Marte."
+  ],
+  [
+   "Câte planete uriașe din gaze sunt?",
+   "4",
+   [
+    "2",
+    "8",
+    "3"
+   ],
+   "Jupiter, Saturn, Uranus, Neptun."
+  ],
+  [
+   "Ce e o orbită?",
+   "drumul unei planete",
+   [
+    "un desen închipuit din stele",
+    "o stea mică, foarte departe",
+    "o planetă rece, din gheață"
+   ],
+   "Drumul în jurul Soarelui."
+  ],
+  [
+   "Soarele se învârte în jurul Pământului?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pământul se învârte în jurul Soarelui."
+  ],
+  [
+   "Saturn are inele?",
+   "da",
+   [
+    "nu"
+   ],
+   "Inele din gheață și rocă."
+  ],
+  [
+   "Ce vrea să deseneze copilul acasă?",
+   "Sistemul Solar",
+   [
+    "o mașină",
+    "un dinozaur",
+    "o pisică"
+   ],
+   "Cu Soarele în mijloc."
+  ],
+  [
+   "Ce pune copilul în mijlocul desenului?",
+   "Soarele",
+   [
+    "Pământul",
+    "Luna",
+    "Saturn"
+   ],
+   "Soarele e în centru."
+  ],
+  [
+   "Ce e o constelație?",
+   "un desen din stele",
+   [
+    "o planetă cu inele frumoase",
+    "o stea foarte mare și fierbinte",
+    "drumul unei planete în jurul Soarelui"
+   ],
+   "Oamenii au unit stelele cu linii închipuite."
+  ],
+  [
+   "Care e a treia planetă?",
+   "Pământul",
+   [
+    "Marte",
+    "Venus",
+    "Jupiter"
+   ],
+   "Mercur, Venus, Pământul."
+  ],
+  [
+   "Ce planetă e lângă Saturn, mai departe de Soare?",
+   "Uranus",
+   [
+    "Mercur",
+    "Venus",
+    "Pământul"
+   ],
+   "Saturn, apoi Uranus."
+  ],
+  [
+   "Ce e Soarele: o minge de gaze fierbinți sau de gheață?",
+   "de gaze fierbinți",
+   [
+    "de gheață",
+    "de piatră rece",
+    "de apă"
+   ],
+   "Soarele e fierbinte."
+  ]
+ ],
+ "normal": [
+  [
+   "Care e ordinea primelor patru planete?",
+   "Mercur, Venus, Pământ, Marte",
+   [
+    "Venus, Mercur, Marte, Pământ",
+    "Pământ, Marte, Venus, Mercur",
+    "Marte, Pământ, Mercur, Venus"
+   ],
+   "Le numărăm de la Soare."
+  ],
+  [
+   "Care e ordinea ultimelor patru planete?",
+   "Jupiter, Saturn, Uranus, Neptun",
+   [
+    "Neptun, Uranus, Saturn, Jupiter",
+    "Saturn, Jupiter, Neptun, Uranus",
+    "Uranus, Neptun, Jupiter, Saturn"
+   ],
+   "Mai departe de Soare."
+  ],
+  [
+   "Ce lipsește: Mercur, Venus, ..., Marte?",
+   "Pământul",
+   [
+    "Jupiter",
+    "Saturn",
+    "Luna Plină"
+   ],
+   "Pământul e al treilea."
+  ],
+  [
+   "Ce lipsește: Jupiter, ..., Uranus, Neptun?",
+   "Saturn",
+   [
+    "Marte",
+    "Venus",
+    "Mercur"
+   ],
+   "Saturn e după Jupiter."
+  ],
+  [
+   "Ce lipsește: Marte, ..., Saturn?",
+   "Jupiter",
+   [
+    "Pământul",
+    "Uranus",
+    "Venus"
+   ],
+   "Marte, Jupiter, Saturn."
+  ],
+  [
+   "Ce lipsește: Saturn, Uranus, ...?",
+   "Neptun",
+   [
+    "Mercur",
+    "Venus",
+    "Jupiter"
+   ],
+   "Neptun e ultima."
+  ],
+  [
+   "A câta planetă de la Soare este Marte?",
+   "a patra",
+   [
+    "a treia",
+    "a cincea",
+    "a opta"
+   ],
+   "Mercur, Venus, Pământ, Marte."
+  ],
+  [
+   "A câta planetă de la Soare este Jupiter?",
+   "a cincea",
+   [
+    "a patra",
+    "a șasea",
+    "prima"
+   ],
+   "După Marte vine Jupiter."
+  ],
+  [
+   "A câta planetă de la Soare este Saturn?",
+   "a șasea",
+   [
+    "a cincea",
+    "a șaptea",
+    "a doua"
+   ],
+   "După Jupiter vine Saturn."
+  ],
+  [
+   "A câta planetă de la Soare este Neptun?",
+   "a opta",
+   [
+    "a șaptea",
+    "a patra",
+    "prima"
+   ],
+   "Neptun e ultima."
+  ],
+  [
+   "Care planete sunt din rocă?",
+   "Mercur, Venus, Pământ, Marte",
+   [
+    "Jupiter, Saturn, Uranus, Neptun",
+    "Pământ, Jupiter, Saturn, Neptun",
+    "Venus, Saturn, Uranus, Marte"
+   ],
+   "Pe ele ai putea păși."
+  ],
+  [
+   "Care planete sunt uriașe, din gaze?",
+   "Jupiter, Saturn, Uranus, Neptun",
+   [
+    "Mercur, Venus, Pământul, Marte",
+    "Pământul, Marte, Jupiter, Venus",
+    "Mercur, Saturn, Pământul, Uranus"
+   ],
+   "Sunt mai departe de Soare."
+  ],
+  [
+   "Care nu se potrivește: Mercur, Venus, Marte, Jupiter (planete din rocă)?",
+   "Jupiter",
+   [
+    "Mercur",
+    "Venus",
+    "Marte"
+   ],
+   "Jupiter e din gaze."
+  ],
+  [
+   "Care nu se potrivește: Jupiter, Saturn, Neptun, Pământ (planete uriașe)?",
+   "Pământul",
+   [
+    "Jupiter",
+    "Saturn",
+    "Neptun"
+   ],
+   "Pământul e din rocă."
+  ],
+  [
+   "Care nu se potrivește: Soarele, Mercur, Venus, Marte (planete)?",
+   "Soarele",
+   [
+    "Mercur",
+    "Venus",
+    "Marte"
+   ],
+   "Soarele e o stea."
+  ],
+  [
+   "Care nu se potrivește: Carul Mare, Jupiter, Saturn, Marte?",
+   "Carul Mare",
+   [
+    "Jupiter",
+    "Saturn",
+    "Marte"
+   ],
+   "Carul Mare e o constelație."
+  ],
+  [
+   "De ce stelele par mici, deși sunt sori?",
+   "sunt foarte departe",
+   [
+    "sunt de fapt foarte mici",
+    "sunt jucării pe cer",
+    "sunt reci și stinse"
+   ],
+   "Distanța mare le face să pară puncte."
+  ],
+  [
+   "De ce Soarele pare mare și stelele mici?",
+   "Soarele e mult mai aproape",
+   [
+    "Soarele e altfel de stea, singura caldă",
+    "stelele sunt pietricele",
+    "stelele sunt mai reci"
+   ],
+   "Soarele e cea mai apropiată stea."
+  ],
+  [
+   "Ce este special la Pământ?",
+   "știm că are viață",
+   [
+    "e cea mai mare planetă",
+    "are cele mai mari inele",
+    "e cea mai depărtată de Soare"
+   ],
+   "E singura planetă cu viață cunoscută."
+  ],
+  [
+   "Ce este special la Jupiter?",
+   "e cea mai mare planetă",
+   [
+    "e cea mai mică planetă",
+    "e prima de la Soare",
+    "are viață"
+   ],
+   "Jupiter e uriaș."
+  ],
+  [
+   "Ce este special la Saturn?",
+   "are inele",
+   [
+    "e cea mai mică planetă",
+    "e prima planetă de la Soare",
+    "e o stea foarte fierbinte"
+   ],
+   "Inele din gheață și rocă."
+  ],
+  [
+   "Ce este special la Mercur?",
+   "e cea mai aproape de Soare",
+   [
+    "e cea mai departe de Soare",
+    "are cele mai frumoase inele",
+    "e cea mai mare planetă"
+   ],
+   "Mercur e prima."
+  ],
+  [
+   "Ce este special la Neptun?",
+   "e cea mai departe",
+   [
+    "e cea mai aproape de Soare",
+    "e o planetă mică din rocă",
+    "are oameni și animale"
+   ],
+   "Neptun e a opta, cea mai departe de Soare."
+  ],
+  [
+   "Ce greșește Ana: „Soarele e o planetă”?",
+   "Soarele e o stea",
+   [
+    "Soarele e o lună",
+    "Soarele e un nor",
+    "nu greșește"
+   ],
+   "Soarele e o stea."
+  ],
+  [
+   "Ce greșește Radu: „Sunt zece planete”?",
+   "sunt opt planete",
+   [
+    "sunt trei planete",
+    "sunt o sută",
+    "nu greșește"
+   ],
+   "Opt planete se învârt în jurul Soarelui."
+  ],
+  [
+   "Ce greșește Ioana: „Pământul e a cincea planetă”?",
+   "e a treia",
+   [
+    "Pământul e a doua planetă",
+    "Pământul e a opta planetă",
+    "nu greșește deloc"
+   ],
+   "Mercur, Venus, Pământ."
+  ],
+  [
+   "Ce greșește Mihai: „Carul Mare e o planetă”?",
+   "e o constelație",
+   [
+    "e o stea singură",
+    "e o rachetă",
+    "nu greșește"
+   ],
+   "Șapte stele formează Carul Mare."
+  ],
+  [
+   "Ce greșește Elena: „Jupiter e din rocă, ca Pământul”?",
+   "Jupiter e din gaze",
+   [
+    "Jupiter e făcut din apă",
+    "Jupiter e făcut din aur",
+    "nu greșește deloc"
+   ],
+   "Planetele uriașe sunt mai ales din gaze."
+  ],
+  [
+   "Cum se numește un desen în care unim stele cu linii închipuite?",
+   "constelație",
+   [
+    "orbită",
+    "planetă cu inele",
+    "atmosferă"
+   ],
+   "Așa au făcut oamenii de demult."
+  ],
+  [
+   "Pe ce drum se mișcă Pământul în jurul Soarelui?",
+   "pe orbita lui",
+   [
+    "pe inelele lui Saturn",
+    "pe Carul Mare",
+    "pe o rază de lumină"
+   ],
+   "Fiecare planetă are orbita ei."
+  ],
+  [
+   "Ce cuprinde Universul?",
+   "tot ce există",
+   [
+    "doar Pământul și Luna noastră",
+    "doar Soarele și cele opt planete",
+    "doar orașele și țările"
+   ],
+   "Stele, planete și spațiul dintre ele."
+  ],
+  [
+   "Ce cuprinde Sistemul Solar?",
+   "Soarele și planetele",
+   [
+    "toate stelele din Univers",
+    "doar Pământul cu Luna lui",
+    "doar constelațiile de pe cer"
+   ],
+   "Soarele și cele opt planete."
+  ],
+  [
+   "Ce face Soarele pentru Pământ?",
+   "îi dă lumină și căldură",
+   [
+    "îi trimite zăpadă și gheață",
+    "îl acoperă cu nori de ploaie",
+    "îl face să înghețe noaptea"
+   ],
+   "Soarele ne luminează."
+  ],
+  [
+   "Câte planete sunt între Soare și Pământ?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Mercur și Venus."
+  ],
+  [
+   "Câte planete sunt după Pământ, mai departe de Soare?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "Marte, Jupiter, Saturn, Uranus, Neptun."
+  ],
+  [
+   "Câte planete sunt între Marte și Saturn?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Doar Jupiter."
+  ],
+  [
+   "Câte planete sunt în total, din rocă și din gaze?",
+   "8",
+   [
+    "4",
+    "6",
+    "10"
+   ],
+   "4 + 4 = 8."
+  ],
+  [
+   "Ce planetă e vecina Pământului, mai aproape de Soare?",
+   "Venus",
+   [
+    "Marte",
+    "Mercur",
+    "Jupiter"
+   ],
+   "Venus e înaintea Pământului."
+  ],
+  [
+   "Ce planetă e vecina Pământului, mai departe de Soare?",
+   "Marte",
+   [
+    "Venus",
+    "Jupiter",
+    "Saturn"
+   ],
+   "Marte e după Pământ."
+  ],
+  [
+   "De ce ne ajută să numărăm planetele pe degete?",
+   "ținem minte ordinea",
+   [
+    "aflăm cât de mari sunt",
+    "le facem să strălucească",
+    "aflăm unde e Luna"
+   ],
+   "Opt planete, pe degete."
+  ],
+  [
+   "Ce desenezi pentru Carul Mare?",
+   "7 puncte unite",
+   [
+    "o planetă mare cu inele",
+    "un soare galben, mare",
+    "un cerc roșu pe foaie albă"
+   ],
+   "Șapte stele ca un car cu oiște."
+  ],
+  [
+   "Ce ai nevoie ca să vezi Carul Mare?",
+   "o seară senină",
+   [
+    "o zi cu soare",
+    "o seară cu nori",
+    "o lanternă puternică îndreptată spre cer"
+   ],
+   "Stelele se văd pe cer senin."
+  ],
+  [
+   "Ce înseamnă „linii închipuite” între stele?",
+   "linii imaginate",
+   [
+    "linii desenate cu creta pe cer",
+    "sfori lungi legate între stele",
+    "raze laser trimise de oameni"
+   ],
+   "Oamenii au imaginat desenele."
+  ],
+  [
+   "Ce e la fel la Soare și la stele?",
+   "toate sunt sori",
+   [
+    "toate sunt planete din rocă",
+    "toate sunt reci ca gheața",
+    "toate sunt aici, pe Pământ"
+   ],
+   "Stelele sunt sori îndepărtați."
+  ],
+  [
+   "Ce e diferit între Soare și stelele de noapte?",
+   "Soarele e mult mai aproape",
+   [
+    "stelele sunt calde, Soarele rece",
+    "Soarele e o planetă",
+    "stelele sunt mai aproape"
+   ],
+   "De aceea Soarele pare mare."
+  ],
+  [
+   "Ce planetă ai vrea s-o vizitezi pe jos, dacă ar fi sigur?",
+   "Marte",
+   [
+    "Jupiter, planeta din gaze",
+    "Saturn, cea cu inele",
+    "Neptun, uriașul din gaze"
+   ],
+   "Marte e din rocă, ai putea păși."
+  ],
+  [
+   "Pe care planetă nu ai putea păși?",
+   "Jupiter",
+   [
+    "Marte",
+    "Mercur",
+    "Venus"
+   ],
+   "Jupiter e din gaze."
+  ],
+  [
+   "Ce ne arată că Universul e foarte mare?",
+   "nu i se știe capătul",
+   [
+    "se termină chiar după Lună",
+    "e cam cât un oraș mare",
+    "se termină la Soare"
+   ],
+   "Nimeni nu știe unde se termină."
+  ],
+  [
+   "Ce e mai aproape de noi: Soarele sau celelalte stele?",
+   "Soarele",
+   [
+    "celelalte stele",
+    "sunt la fel",
+    "Carul Mare"
+   ],
+   "Soarele e steaua noastră."
+  ],
+  [
+   "Care e ordinea de mărime: Pământ, Jupiter. Care e mai mare?",
+   "Jupiter",
+   [
+    "Pământul",
+    "sunt la fel",
+    "nu putem ști"
+   ],
+   "Jupiter e cea mai mare planetă."
+  ],
+  [
+   "Ce planetă e între Saturn și Neptun?",
+   "Uranus",
+   [
+    "Jupiter",
+    "Marte",
+    "Venus"
+   ],
+   "Saturn, Uranus, Neptun."
+  ],
+  [
+   "Ce planetă e între Mercur și Pământ?",
+   "Venus",
+   [
+    "Marte",
+    "Jupiter",
+    "Neptun"
+   ],
+   "Mercur, Venus, Pământ."
+  ],
+  [
+   "Câte planete sunt între Soare și Marte?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Mercur, Venus, Pământ."
+  ],
+  [
+   "Ce vezi pe cer, noaptea, ca niște puncte strălucitoare?",
+   "stele",
+   [
+    "planete cu inele",
+    "nori de ploaie",
+    "curcubee"
+   ],
+   "Stelele strălucesc ca diamantele."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune planetele în ordine de la Soare: Marte, Mercur, Pământ, Venus. Care e a treia?",
+   "Pământul",
+   [
+    "Marte",
+    "Venus",
+    "Mercur"
+   ],
+   "Mercur, Venus, Pământ, Marte."
+  ],
+  [
+   "Pune în ordine: Saturn, Jupiter, Neptun, Uranus. Care e prima dintre ele, de la Soare?",
+   "Jupiter",
+   [
+    "Saturn",
+    "Neptun",
+    "Uranus"
+   ],
+   "Jupiter, Saturn, Uranus, Neptun."
+  ],
+  [
+   "Pune în ordine: Uranus, Saturn, Neptun. Care e la mijloc?",
+   "Uranus",
+   [
+    "Saturn",
+    "Neptun",
+    "Jupiter"
+   ],
+   "Saturn, Uranus, Neptun."
+  ],
+  [
+   "Dacă numeri pe degete de la Soare, al câtelea deget e Saturn?",
+   "al șaselea",
+   [
+    "al cincilea",
+    "al optulea",
+    "al patrulea"
+   ],
+   "Mercur 1, Venus 2, Pământ 3, Marte 4, Jupiter 5, Saturn 6."
+  ],
+  [
+   "Câte planete sunt între Pământ și Neptun?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Marte, Jupiter, Saturn, Uranus."
+  ],
+  [
+   "Câte planete sunt între Mercur și Jupiter?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Venus, Pământ, Marte."
+  ],
+  [
+   "Ce planetă e exact la mijloc între Venus și Jupiter, în ordine?",
+   "Pământul și Marte",
+   [
+    "doar planeta Saturn",
+    "doar planeta Mercur",
+    "nicio planetă, sunt vecine"
+   ],
+   "Venus, Pământ, Marte, Jupiter."
+  ],
+  [
+   "Ce planetă e prima din grupul planetelor uriașe?",
+   "Jupiter",
+   [
+    "Saturn",
+    "Neptun",
+    "Marte"
+   ],
+   "După Marte încep planetele uriașe."
+  ],
+  [
+   "Ce planetă e ultima din grupul planetelor din rocă?",
+   "Marte",
+   [
+    "Pământul",
+    "Jupiter",
+    "Venus"
+   ],
+   "Mercur, Venus, Pământ, Marte."
+  ],
+  [
+   "Ce e greșit: „Soarele se învârte în jurul Pământului”?",
+   "e invers",
+   [
+    "Soarele se învârte în jurul Lunii",
+    "nu se învârte nimic în Univers",
+    "nu e nimic greșit aici"
+   ],
+   "Pământul se învârte în jurul Soarelui."
+  ],
+  [
+   "Ce e greșit: „Stelele sunt mici ca niște boabe”?",
+   "doar par mici",
+   [
+    "stelele sunt cât o minge de fotbal",
+    "stelele sunt de fapt planete",
+    "nu e nimic greșit aici"
+   ],
+   "Stelele sunt sori uriași, foarte departe."
+  ],
+  [
+   "Ce e greșit: „Saturn are inele din aur”?",
+   "materialul inelelor",
+   [
+    "numele planetei Saturn",
+    "faptul că are inele",
+    "nimic, așa e"
+   ],
+   "Inelele sunt din gheață și rocă."
+  ],
+  [
+   "Ce e greșit: „Pământul e cea mai mare planetă”?",
+   "cea mai mare e Jupiter",
+   [
+    "cea mai mare e de fapt Mercur",
+    "cea mai mare e de fapt Marte",
+    "nu e nimic greșit aici"
+   ],
+   "Jupiter e uriaș."
+  ],
+  [
+   "Ce e adevărat?",
+   "Soarele e o stea",
+   [
+    "Soarele e o planetă de rocă",
+    "Soarele se învârte în jurul Pământului",
+    "Soarele e o constelație de 7 stele"
+   ],
+   "Soarele e steaua din mijlocul Sistemului Solar."
+  ],
+  [
+   "Ce e adevărat despre Pământ?",
+   "pe el știm că există viață",
+   [
+    "pe toate planetele există viață",
+    "pe Jupiter trăiesc oameni",
+    "pe Soare cresc plante"
+   ],
+   "Pământul e special."
+  ],
+  [
+   "Ce e fals?",
+   "cele din rocă sunt mai departe",
+   [
+    "Mercur e cea mai aproape de Soare",
+    "Neptun e cea mai departe de Soare",
+    "Jupiter e cea mai mare planetă"
+   ],
+   "Planetele din rocă sunt mai aproape de Soare."
+  ],
+  [
+   "Ce nu e adevărat?",
+   "Universul se termină după Neptun",
+   [
+    "Universul cuprinde stelele",
+    "Universul e foarte, foarte mare",
+    "nimeni nu știe unde se termină Universul"
+   ],
+   "Universul e mult mai mare."
+  ],
+  [
+   "Care grupă are doar stele?",
+   "Soarele, stelele Carului Mare",
+   [
+    "Soarele, Pământul și Luna",
+    "Marte, Jupiter și Saturn",
+    "Carul Mare, Saturn și Luna"
+   ],
+   "Soarele e o stea, ca stelele din constelații."
+  ],
+  [
+   "Care grupă are doar planete?",
+   "Venus, Marte, Uranus",
+   [
+    "Soarele, Venus, Marte",
+    "Carul Mare, Marte, Saturn",
+    "Luna, Soarele, Jupiter"
+   ],
+   "Toate se învârt în jurul Soarelui."
+  ],
+  [
+   "Andrei vrea să facă o machetă a Sistemului Solar. Ce pune în centru?",
+   "o minge galbenă pentru Soare",
+   [
+    "o minge albastră pentru Pământ",
+    "o minge cu inele",
+    "o minge mică pentru Lună"
+   ],
+   "Soarele e în centru."
+  ],
+  [
+   "Andrei are 8 mingi pentru planete. Pe care o pune cea mai mare?",
+   "Jupiter",
+   [
+    "Pământul",
+    "Mercur",
+    "Venus"
+   ],
+   "Jupiter e cea mai mare."
+  ],
+  [
+   "Pe ce minge ar pune Andrei inele de carton?",
+   "Saturn",
+   [
+    "Pământul",
+    "Marte",
+    "Mercur"
+   ],
+   "Saturn are cele mai frumoase inele."
+  ],
+  [
+   "Care minge stă a treia de la Soare în macheta lui Andrei?",
+   "Pământul",
+   [
+    "Marte",
+    "Jupiter",
+    "Venus"
+   ],
+   "Pământul e a treia planetă."
+  ],
+  [
+   "Câte mingi pune Andrei mai aproape de Soare decât Pământul?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Mercur și Venus."
+  ],
+  [
+   "Ce ar observa un copil care desenează Carul Mare?",
+   "7 stele ca un car",
+   [
+    "8 planete așezate în cerc",
+    "un soare mare cu inele",
+    "o lună plină și rotundă"
+   ],
+   "Carul Mare are 7 stele."
+  ],
+  [
+   "De ce oamenii de demult au desenat constelații?",
+   "ca să recunoască stelele",
+   [
+    "ca să le mute dintr-un loc în altul",
+    "ca să le aprindă noaptea",
+    "ca să le schimbe culoarea"
+   ],
+   "Desenele îi ajutau să le găsească."
+  ],
+  [
+   "Ce s-ar întâmpla dacă Soarele ar dispărea?",
+   "n-am avea lumină",
+   [
+    "ar fi mult mai cald pe Pământ",
+    "nu s-ar schimba absolut nimic",
+    "ar crește plantele mai repede"
+   ],
+   "Soarele ne dă lumină și căldură."
+  ],
+  [
+   "De ce Pământul are viață, dar Soarele nu?",
+   "Soarele e prea fierbinte",
+   [
+    "Soarele e mult prea mic",
+    "Soarele e prea rece pentru viață",
+    "Soarele e prea departe de Lună"
+   ],
+   "Soarele e o minge de gaze fierbinți."
+  ],
+  [
+   "Ce e diferit între Pământ și Jupiter?",
+   "din ce sunt făcute",
+   [
+    "amândouă sunt din gaze",
+    "Pământul are inele mari",
+    "Jupiter e o stea, nu planetă"
+   ],
+   "Pământul e din rocă, Jupiter mai ales din gaze."
+  ],
+  [
+   "Ce e la fel la Pământ și Marte?",
+   "sunt din rocă",
+   [
+    "sunt stele foarte fierbinți",
+    "au amândouă inele mari",
+    "sunt uriașe, făcute din gaze"
+   ],
+   "Ambele sunt planete din rocă."
+  ],
+  [
+   "Ce e la fel la Jupiter și Saturn?",
+   "sunt uriașe",
+   [
+    "sunt mici, din rocă",
+    "sunt stele fierbinți",
+    "au oameni și animale"
+   ],
+   "Ambele sunt planete uriașe, din gaze."
+  ],
+  [
+   "Ce e la fel la Soare și Carul Mare?",
+   "e vorba de stele",
+   [
+    "sunt amândouă planete",
+    "sunt amândouă orbite",
+    "sunt făcute din rocă tare"
+   ],
+   "Soarele e o stea; Carul Mare are 7 stele."
+  ],
+  [
+   "Câte planete din gaze sunt mai departe de Soare decât Jupiter?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Saturn, Uranus, Neptun."
+  ],
+  [
+   "Ana numără 2 planete înainte de Pământ și 5 după. Câte planete sunt în total, cu Pământul?",
+   "8",
+   [
+    "7",
+    "6",
+    "9"
+   ],
+   "2 + 1 + 5 = 8."
+  ],
+  [
+   "Câte stele are Carul Mare și câte planete are Sistemul Solar, împreună?",
+   "15",
+   [
+    "14",
+    "16",
+    "10"
+   ],
+   "7 + 8 = 15."
+  ],
+  [
+   "Ce s-ar vedea pe cer dacă ar fi nori deși?",
+   "n-am vedea stelele",
+   [
+    "am vedea mai multe stele",
+    "am vedea planetele mai mari",
+    "am vedea Soarele noaptea"
+   ],
+   "Norii ascund stelele."
+  ],
+  [
+   "De ce căutăm Carul Mare seara, nu la prânz?",
+   "ziua Soarele ascunde stelele",
+   [
+    "ziua stelele se sting de tot",
+    "ziua Carul Mare doarme",
+    "ziua cerul e negru ca noaptea"
+   ],
+   "Lumina Soarelui e prea puternică."
+  ],
+  [
+   "Ce planetă din rocă e cea mai departe de Soare?",
+   "Marte",
+   [
+    "Mercur",
+    "Venus",
+    "Pământul"
+   ],
+   "Marte e a patra."
+  ],
+  [
+   "Ce planetă din gaze e cea mai aproape de Soare?",
+   "Jupiter",
+   [
+    "Saturn",
+    "Neptun",
+    "Uranus"
+   ],
+   "Jupiter e a cincea."
+  ],
+  [
+   "Ce ar fi o comparație bună pentru Soare și planete?",
+   "o lampă cu mingi în jur",
+   [
+    "o minge în mijloc, cu lămpi în jur",
+    "o carte cu multe pagini",
+    "un nor cu picături de ploaie"
+   ],
+   "Soarele e în centru, planetele se învârt în jur."
+  ],
+  [
+   "Ce copil spune corect?",
+   "Sara: Soarele e o stea",
+   [
+    "Vlad: Soarele e o planetă din rocă",
+    "Ilinca: Pământul e o stea fierbinte",
+    "Matei: Luna e o stea care luminează"
+   ],
+   "Soarele e o stea, Pământul e o planetă."
+  ],
+  [
+   "Ce copil spune corect despre orbite?",
+   "Dan: fiecare are drumul ei",
+   [
+    "Ion: planetele stau toate pe loc",
+    "Eva: toate planetele au același drum",
+    "Tudor: orbita e o stea mică"
+   ],
+   "Fiecare planetă are orbita ei."
+  ],
+  [
+   "Ce cuvânt lipsește: „Saturn are cele mai frumoase ___.”",
+   "inele",
+   [
+    "stele",
+    "orbite",
+    "constelații"
+   ],
+   "Inele din gheață și rocă."
+  ],
+  [
+   "Ce cuvânt lipsește: „Soarele este o ___.”",
+   "stea",
+   [
+    "planetă",
+    "constelație",
+    "orbită"
+   ],
+   "Soarele e o stea."
+  ],
+  [
+   "Ce cuvânt lipsește: „Carul Mare este o ___.”",
+   "constelație",
+   [
+    "planetă",
+    "orbită",
+    "lună"
+   ],
+   "Un desen din stele."
+  ],
+  [
+   "Ce cuvânt lipsește: „Drumul planetei se numește ___.”",
+   "orbită",
+   [
+    "constelație",
+    "stea",
+    "inel"
+   ],
+   "Orbita e drumul."
+  ],
+  [
+   "De ce numim Sistemul „Solar”?",
+   "de la Soare",
+   [
+    "vine de la sol, adică pământ",
+    "vine de la sare, din bucătărie",
+    "vine de la solo, adică singur"
+   ],
+   "Solar = al Soarelui, care e în mijloc."
+  ],
+  [
+   "Ce planete am putea vedea și noi pe cer noaptea, ca niște stele strălucitoare?",
+   "unele, ca Venus",
+   [
+    "doar Soarele, noaptea",
+    "doar Carul Mare, nu planete",
+    "niciuna, niciodată, deloc"
+   ],
+   "Unele planete strălucesc ca stelele."
+  ],
+  [
+   "Ce ar fi mai cald: o planetă aproape de Soare sau una foarte departe?",
+   "cea apropiată",
+   [
+    "cea foarte depărtată",
+    "ar fi la fel de calde",
+    "niciuna nu ar fi caldă"
+   ],
+   "Aproape de Soare e mai cald."
+  ],
+  [
+   "Ce ar fi mai frig: Neptun sau Mercur?",
+   "Neptun",
+   [
+    "Mercur",
+    "la fel",
+    "Soarele"
+   ],
+   "Neptun e foarte departe de Soare."
+  ],
+  [
+   "Ce e cel mai mare: Universul, Sistemul Solar sau Pământul?",
+   "Universul",
+   [
+    "Sistemul Solar",
+    "Pământul",
+    "sunt la fel"
+   ],
+   "Universul cuprinde tot."
+  ],
+  [
+   "Ce e cel mai mic: Universul, Sistemul Solar sau Pământul?",
+   "Pământul",
+   [
+    "Universul",
+    "Sistemul Solar",
+    "sunt la fel"
+   ],
+   "Pământul e o singură planetă."
+  ]
+ ]
+}

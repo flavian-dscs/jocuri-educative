@@ -103,7 +103,7 @@ function intrebareDin(C, id, r, vazute) {
     const cheie = `${ex.visual || ''}|${ex.prompt}`;
     if (vazute.has(cheie)) continue;
     vazute.add(cheie);
-    const l = C.lectii.get(id);
+    const l = C.lectie(id);
     return { prompt: String(ex.prompt), rostit: ex.rostit ? String(ex.rostit) : null, visual: ex.visual ? String(ex.visual) : null, choices: ex.choices.map(String), corect: ex.correctIndex, materie: l.subject, lectie: id, titlu: l.titlu };
   }
   return null;

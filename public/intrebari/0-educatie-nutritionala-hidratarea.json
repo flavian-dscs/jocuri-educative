@@ -1,0 +1,1484 @@
+{
+ "id": "0-educatie-nutritionala-hidratarea",
+ "titlu": "Apa și hidratarea",
+ "clasa": 0,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Care e cea mai bună băutură când ți-e sete?",
+   "apa",
+   [
+    "sucul cu bule",
+    "suc"
+   ],
+   "Apa potolește setea.",
+   "💧"
+  ],
+  [
+   "Când ți-e sete, cel mai bine bei...",
+   "apă curată",
+   [
+    "suc cu bule",
+    "sirop"
+   ],
+   "Apa e cea mai bună.",
+   "💧"
+  ],
+  [
+   "După joacă bem...",
+   "apă",
+   [
+    "nimic",
+    "cafea"
+   ],
+   "După joacă bem apă.",
+   "⚽"
+  ],
+  [
+   "Când e cald afară, bem apă...",
+   "mai des",
+   [
+    "deloc",
+    "doar iarna"
+   ],
+   "Căldura ne face să pierdem apă.",
+   "☀️"
+  ],
+  [
+   "Apa ne ajută să fim...",
+   "sănătoși",
+   [
+    "bolnavi",
+    "triști"
+   ],
+   "Corpul are nevoie de apă.",
+   "💧"
+  ],
+  [
+   "Gura uscată îmi spune că...",
+   "mi-e sete",
+   [
+    "mi-e somn",
+    "mi-e frig"
+   ],
+   "Gura uscată e semn de sete."
+  ],
+  [
+   "La școală iau...",
+   "sticla mea cu apă",
+   [
+    "suc cu bule și zahăr",
+    "nimic"
+   ],
+   "Sticla ta, numai a ta.",
+   "🍶"
+  ],
+  [
+   "Apa o bem...",
+   "în fiecare zi",
+   [
+    "o dată pe an",
+    "doar duminica"
+   ],
+   "Corpul vrea apă zilnic."
+  ],
+  [
+   "Când alergăm mult, corpul...",
+   "transpiră",
+   [
+    "îngheață",
+    "adoarme"
+   ],
+   "Transpirând, pierdem apă.",
+   "🏃"
+  ],
+  [
+   "Ai alergat mult în curte. Ce faci?",
+   "beau apă",
+   [
+    "nu beau nimic",
+    "mănânc bomboane"
+   ],
+   "Bem apă după alergat.",
+   "💧"
+  ],
+  [
+   "Afară e foarte cald. Cum bem apă?",
+   "câte puțin, des",
+   [
+    "deloc, până seara",
+    "doar seara, mult"
+   ],
+   "Bem des, câte puțin.",
+   "☀️"
+  ],
+  [
+   "De ce bem apă?",
+   "ca să fim sănătoși",
+   [
+    "ca să ne fie frig",
+    "ca să nu mai mâncăm"
+   ],
+   "Apa ține corpul sănătos."
+  ],
+  [
+   "Corpul are nevoie de apă în fiecare...",
+   "zi",
+   [
+    "an",
+    "lună"
+   ],
+   "Bem apă zilnic."
+  ],
+  [
+   "Ce simți când ai nevoie de apă?",
+   "sete",
+   [
+    "somn",
+    "frig"
+   ],
+   "Setea ne spune să bem."
+  ],
+  [
+   "Ce bem înainte de joacă?",
+   "puțină apă",
+   [
+    "sirop gros",
+    "suc cu bule"
+   ],
+   "Bem apă înainte și după joacă."
+  ],
+  [
+   "Ce bem după joacă?",
+   "multă apă",
+   [
+    "ciocolată",
+    "nimic"
+   ],
+   "După joacă, apă."
+  ],
+  [
+   "Când bem apă la școală?",
+   "în pauze",
+   [
+    "în timpul testului, fără voie",
+    "niciodată"
+   ],
+   "În pauze bem din sticlă."
+  ],
+  [
+   "Bem apă și dimineața?",
+   "da",
+   [
+    "nu"
+   ],
+   "Bem apă dimineața, la școală, la masă."
+  ],
+  [
+   "Bem apă doar când e iarnă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Bem apă în fiecare zi."
+  ],
+  [
+   "Ce băutură nu e cea mai bună pentru sete?",
+   "sucul cu bule",
+   [
+    "apa",
+    "apa de izvor"
+   ],
+   "Apa e cea mai bună."
+  ],
+  [
+   "Ce iese din corp când transpirăm?",
+   "apă",
+   [
+    "lapte",
+    "suc"
+   ],
+   "Transpirația e apă.",
+   "💦"
+  ],
+  [
+   "Ce desenăm pentru fiecare pahar de apă băut?",
+   "un pahar",
+   [
+    "o minge",
+    "o casă"
+   ],
+   "Numărăm paharele de apă.",
+   "🥛"
+  ],
+  [
+   "Ce culoare are sticla lui Labo?",
+   "albastră",
+   [
+    "roșie",
+    "verde"
+   ],
+   "Sticla mea albastră!",
+   "🍶"
+  ],
+  [
+   "Al cui e sticla de apă de la școală?",
+   "doar a mea",
+   [
+    "a colegului",
+    "a tuturor"
+   ],
+   "Fiecare are sticla lui.",
+   "🍶"
+  ],
+  [
+   "Ce face apa pentru gând?",
+   "ne ajută să gândim",
+   [
+    "ne adoarme la ore",
+    "ne încurcă gândurile"
+   ],
+   "Cu apă gândim limpede."
+  ],
+  [
+   "Ce face apa pentru joacă?",
+   "ne dă putere",
+   [
+    "ne face leneși",
+    "ne doare"
+   ],
+   "Apa ne dă putere la joacă."
+  ],
+  [
+   "Ce ne ajută apa să facem?",
+   "să creștem",
+   [
+    "să ne micșorăm",
+    "să ne îmbolnăvim"
+   ],
+   "Apa ne ajută să creștem."
+  ],
+  [
+   "Oboseala poate fi semn de...",
+   "sete",
+   [
+    "bucurie",
+    "foame de bomboane"
+   ],
+   "Uneori obosim când ne lipsește apa."
+  ],
+  [
+   "Când e cald, transpirăm mai mult?",
+   "da",
+   [
+    "nu"
+   ],
+   "Căldura ne face să transpirăm."
+  ],
+  [
+   "Bem apă la masă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Bem apă și la masă."
+  ],
+  [
+   "Câte pahare de apă bem: unul pe an sau mai multe pe zi?",
+   "mai multe pe zi",
+   [
+    "unul pe an",
+    "niciunul, deloc"
+   ],
+   "Bem apă de mai multe ori pe zi."
+  ],
+  [
+   "Unde ținem apa la școală?",
+   "în sticla mea",
+   [
+    "în penar",
+    "în ghiozdan, vărsată"
+   ],
+   "Sticla mea cu apă."
+  ],
+  [
+   "Ce e mai bun pentru sete: apa sau siropul?",
+   "apa",
+   [
+    "siropul",
+    "sucul"
+   ],
+   "Apa potolește setea.",
+   "💧"
+  ],
+  [
+   "Ce face corpul când e cald?",
+   "transpiră",
+   [
+    "îngheață",
+    "doarme"
+   ],
+   "Transpirăm când e cald."
+  ],
+  [
+   "Ce simte gura când ți-e sete?",
+   "e uscată",
+   [
+    "e dulce",
+    "e rece"
+   ],
+   "Gura uscată cere apă."
+  ],
+  [
+   "Cine vorbește azi despre apă?",
+   "Labo",
+   [
+    "Ana",
+    "Mihai"
+   ],
+   "Labo ne învață despre apă."
+  ],
+  [
+   "Ce e apa pentru Labo?",
+   "cea mai bună băutură",
+   [
+    "o băutură foarte rea",
+    "o mâncare pentru prânz"
+   ],
+   "Apa e cea mai bună băutură."
+  ],
+  [
+   "Ce e mai sănătos?",
+   "apa plată",
+   [
+    "sucul cu bule",
+    "siropul"
+   ],
+   "Apa nu are zahăr."
+  ],
+  [
+   "Bem apă când ne e sete?",
+   "da",
+   [
+    "nu"
+   ],
+   "Setea ne spune să bem."
+  ],
+  [
+   "Pierdem apă când alergăm?",
+   "da",
+   [
+    "nu"
+   ],
+   "Transpirând pierdem apă."
+  ],
+  [
+   "Ce iei cu tine în excursie?",
+   "o sticlă cu apă",
+   [
+    "o cutie goală de carton",
+    "un sirop foarte dulce"
+   ],
+   "Apa e bună pe drum.",
+   "🍶"
+  ],
+  [
+   "Unde găsim apă curată acasă?",
+   "la robinet",
+   [
+    "în baltă, după ploaie",
+    "în acvariul cu pești"
+   ],
+   "Apa curată de la robinet sau din sticlă.",
+   "🚰"
+  ],
+  [
+   "Cum bem apa?",
+   "câte puțin",
+   [
+    "toată dintr-odată",
+    "cu gura plină"
+   ],
+   "Bem câte o înghițitură."
+  ],
+  [
+   "Ce lichid curat potolește setea?",
+   "apa",
+   [
+    "uleiul",
+    "oțetul"
+   ],
+   "Apa e băutura pentru sete."
+  ],
+  [
+   "Ce bem în pauza de la școală?",
+   "apă",
+   [
+    "cafea fierbinte",
+    "suc"
+   ],
+   "Apa e cea mai bună."
+  ],
+  [
+   "Vara, la mare, ce bem des?",
+   "apă curată",
+   [
+    "nimic",
+    "sirop dulce"
+   ],
+   "Vara bem des apă.",
+   "🏖️"
+  ],
+  [
+   "Ce bem când ne trezim?",
+   "un pahar cu apă",
+   [
+    "nimic până la prânz",
+    "suc cu bule și zahăr"
+   ],
+   "Dimineața bem apă."
+  ],
+  [
+   "Ce fruct are multă apă în el?",
+   "pepenele",
+   [
+    "nuca",
+    "alunele"
+   ],
+   "Pepenele e plin de apă.",
+   "🍉"
+  ],
+  [
+   "Ce legumă are multă apă?",
+   "castravetele",
+   [
+    "cartoful copt",
+    "fasolea uscată"
+   ],
+   "Castravetele are multă apă.",
+   "🥒"
+  ],
+  [
+   "Copilul care bea apă are...",
+   "putere la joacă",
+   [
+    "dureri de cap mereu",
+    "somn toată ziua"
+   ],
+   "Apa ne dă energie."
+  ],
+  [
+   "Ce băutură are mult zahăr?",
+   "siropul",
+   [
+    "apa",
+    "apa de izvor"
+   ],
+   "Siropul e foarte dulce."
+  ],
+  [
+   "Ce face apa pentru creștere?",
+   "ne ajută să creștem",
+   [
+    "ne oprește creșterea",
+    "ne micșorează"
+   ],
+   "Corpul crește cu apă."
+  ],
+  [
+   "Ce poți face ca să nu uiți să bei apă?",
+   "îmi iau sticla",
+   [
+    "uit sticla acasă",
+    "beau doar seara"
+   ],
+   "Sticla ta e mereu cu tine.",
+   "🍶"
+  ],
+  [
+   "Bem apă înainte de joacă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Bem înainte și după joacă."
+  ],
+  [
+   "Când te doare capul de căldură, ce bei?",
+   "apă",
+   [
+    "cafea",
+    "nimic"
+   ],
+   "Căldura ne deshidratează."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce trei semne arată că ți-e sete?",
+   "sete, gură uscată, oboseală",
+   [
+    "foame, frig și somn mult",
+    "bucurie, râs și joacă"
+   ],
+   "Corpul îți spune că vrea apă."
+  ],
+  [
+   "De ce transpirăm când alergăm?",
+   "corpul se răcorește",
+   [
+    "corpul se îngheață de tot",
+    "corpul adoarme"
+   ],
+   "Transpirând pierdem apă."
+  ],
+  [
+   "Ce pierdem când transpirăm?",
+   "apă",
+   [
+    "sânge",
+    "păr"
+   ],
+   "Transpirația e apă din corp.",
+   "💦"
+  ],
+  [
+   "Ce facem după ce transpirăm mult?",
+   "bem apă",
+   [
+    "ne culcăm imediat",
+    "bem suc cu bule"
+   ],
+   "Recuperăm apa pierdută."
+  ],
+  [
+   "Când trebuie să bem mai des?",
+   "când e cald",
+   [
+    "când e noapte",
+    "când dormim"
+   ],
+   "Căldura ne face să transpirăm."
+  ],
+  [
+   "Cum bem când e foarte cald?",
+   "des, câte puțin",
+   [
+    "o dată, foarte mult",
+    "deloc"
+   ],
+   "Înghițituri dese, mici."
+  ],
+  [
+   "Ce face apa pentru corp?",
+   "ne ajută să creștem",
+   [
+    "ne face somnoroși",
+    "ne face să ne micșorăm"
+   ],
+   "Apa ne ajută să creștem și să gândim."
+  ],
+  [
+   "Ce băutură aleg când mi-e sete?",
+   "apa",
+   [
+    "sucul cu bule",
+    "siropul"
+   ],
+   "Apa potolește setea cel mai bine."
+  ],
+  [
+   "Ce greșește Ana: nu bea apă toată ziua?",
+   "corpul vrea apă",
+   [
+    "bea prea multă apă rece",
+    "bea doar apă, fără suc"
+   ],
+   "Bem apă în fiecare zi."
+  ],
+  [
+   "Ce greșește Radu: după fotbal bea suc cu bule?",
+   "era mai bine apa",
+   [
+    "nu trebuia să bea",
+    "trebuia sirop"
+   ],
+   "După joacă, apa e cea mai bună.",
+   "⚽"
+  ],
+  [
+   "Ce greșește Ioana: bea un pahar mare dintr-odată, repede?",
+   "trebuie câte puțin",
+   [
+    "nu trebuie apă",
+    "trebuie mai repede"
+   ],
+   "Bem câte puțin."
+  ],
+  [
+   "Mihai are gura uscată la școală. Ce face?",
+   "bea din sticla lui",
+   [
+    "așteaptă până seara",
+    "mănâncă bomboane"
+   ],
+   "Gura uscată cere apă.",
+   "🍶"
+  ],
+  [
+   "Elena e obosită după joacă la soare. Ce o ajută?",
+   "un pahar cu apă",
+   [
+    "o ciocolată",
+    "un suc cu bule"
+   ],
+   "Apa ne redă puterea."
+  ],
+  [
+   "La școală, când e bine să bem apă?",
+   "în pauze",
+   [
+    "doar la ore",
+    "niciodată"
+   ],
+   "Pauzele sunt bune pentru apă."
+  ],
+  [
+   "Când bem apă în timpul zilei?",
+   "de mai multe ori",
+   [
+    "doar seara târziu",
+    "doar de ziua mea"
+   ],
+   "Dimineața, la școală, la masă."
+  ],
+  [
+   "Ce lipsește: beau apă înainte de joacă și ... joacă.",
+   "după",
+   [
+    "fără",
+    "în loc de"
+   ],
+   "Înainte și după joacă."
+  ],
+  [
+   "Ce iei la școală, ca să bei apă?",
+   "sticla ta",
+   [
+    "paharul colegului",
+    "sticla clasei"
+   ],
+   "Sticla ta, numai a ta."
+  ],
+  [
+   "De ce e bine să ai sticla ta?",
+   "bei când ai nevoie",
+   [
+    "ca s-o arăți colegilor",
+    "ca s-o umpli cu suc"
+   ],
+   "Apa e la îndemână."
+  ],
+  [
+   "Ce joc ne învață Labo acasă?",
+   "desenăm pahare",
+   [
+    "desenăm bomboane colorate",
+    "numărăm sucurile băute"
+   ],
+   "Un pahar desenat pentru fiecare pahar băut."
+  ],
+  [
+   "Ce numărăm cu paharele desenate?",
+   "câtă apă am băut",
+   [
+    "câte bomboane am",
+    "câți prieteni am"
+   ],
+   "Vedem câtă apă am băut azi."
+  ],
+  [
+   "Care nu e un semn de sete?",
+   "râsul",
+   [
+    "gura uscată",
+    "oboseala"
+   ],
+   "Râsul nu arată sete."
+  ],
+  [
+   "Care nu e o băutură pentru sete?",
+   "siropul",
+   [
+    "apa de la robinet",
+    "apa din sticlă"
+   ],
+   "Siropul are mult zahăr."
+  ],
+  [
+   "Care nu se potrivește: apă, apă de izvor, suc cu bule?",
+   "sucul cu bule",
+   [
+    "apa",
+    "apa de izvor"
+   ],
+   "Sucul cu bule nu e apă."
+  ],
+  [
+   "Ce anotimp ne face să bem mai des?",
+   "vara",
+   [
+    "iarna",
+    "nici unul"
+   ],
+   "Vara e cald și transpirăm.",
+   "☀️"
+  ],
+  [
+   "Ce activitate ne face să bem mai mult?",
+   "alergatul",
+   [
+    "cititul",
+    "dormitul"
+   ],
+   "Alergând transpirăm.",
+   "🏃"
+  ],
+  [
+   "De ce apa e mai bună decât sucul?",
+   "nu are zahăr",
+   [
+    "are culoare",
+    "face bule"
+   ],
+   "Apa e sănătoasă, fără zahăr."
+  ],
+  [
+   "Ce ne ajută să gândim limpede la ore?",
+   "apa băută",
+   [
+    "sucul cu bule",
+    "bomboanele"
+   ],
+   "Apa ajută mintea."
+  ],
+  [
+   "Ce face corpul fără destulă apă?",
+   "obosește",
+   [
+    "crește repede",
+    "aleargă mai bine"
+   ],
+   "Lipsa apei ne obosește."
+  ],
+  [
+   "Ce faci înainte de ora de sport?",
+   "beau puțină apă",
+   [
+    "mănânc mult",
+    "beau sirop"
+   ],
+   "Bem apă înainte de joacă."
+  ],
+  [
+   "Ce faci după ora de sport?",
+   "beau apă",
+   [
+    "beau suc cu bule",
+    "nu beau"
+   ],
+   "După efort bem apă."
+  ],
+  [
+   "Ce face căldura cu corpul?",
+   "îl face să transpire",
+   [
+    "îl face să înghețe tare",
+    "îl face să crească mare"
+   ],
+   "Căldura ne face să transpirăm."
+  ],
+  [
+   "Câte pahare desenezi dacă ai băut 3 pahare?",
+   "3",
+   [
+    "1",
+    "5"
+   ],
+   "Un pahar desenat pentru fiecare pahar băut.",
+   "🥛"
+  ],
+  [
+   "Câte pahare desenezi dacă ai băut 5 pahare?",
+   "5",
+   [
+    "2",
+    "4"
+   ],
+   "Câte unul pentru fiecare.",
+   "🥛"
+  ],
+  [
+   "Ana a băut 2 pahare dimineața și 2 la prânz. Câte a băut?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "2 și cu 2 fac 4.",
+   "🥛"
+  ],
+  [
+   "Ce aliment ne ajută și el cu apă?",
+   "pepenele",
+   [
+    "pâinea prăjită",
+    "biscuitul uscat"
+   ],
+   "Pepenele are multă apă.",
+   "🍉"
+  ],
+  [
+   "Ce aleg vara la gustare, pentru apă?",
+   "felii de pepene",
+   [
+    "chipsuri sărate",
+    "biscuiți uscați"
+   ],
+   "Pepenele hidratează."
+  ],
+  [
+   "Ce se întâmplă cu gura când nu bem?",
+   "se usucă",
+   [
+    "se face dulce",
+    "se umple"
+   ],
+   "Gura uscată e semn de sete."
+  ],
+  [
+   "Cine are nevoie de apă?",
+   "toți oamenii",
+   [
+    "doar sportivii",
+    "doar bunicii"
+   ],
+   "Toți avem nevoie de apă."
+  ],
+  [
+   "Ce faci dacă îți uiți sticla acasă?",
+   "beau dintr-un pahar",
+   [
+    "nu beau toată ziua",
+    "beau doar suc cu bule"
+   ],
+   "Găsim apă curată."
+  ],
+  [
+   "Ce e corect?",
+   "apa, cea mai bună",
+   [
+    "siropul e mai bun ca apa",
+    "vara nu bem apă deloc"
+   ],
+   "Apa e cea mai bună băutură."
+  ],
+  [
+   "Ce bem la masa de prânz?",
+   "apă",
+   [
+    "suc cu bule",
+    "sirop"
+   ],
+   "La masă bem apă."
+  ],
+  [
+   "Ce bem iarna?",
+   "apă",
+   [
+    "nimic, nu e cald",
+    "doar sirop"
+   ],
+   "Bem apă în fiecare anotimp."
+  ],
+  [
+   "Când nu ți-e sete, mai bei apă la masă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Bem apă în fiecare zi."
+  ],
+  [
+   "Ce băutură are bule și zahăr?",
+   "sucul acidulat",
+   [
+    "apa plată",
+    "apa de izvor"
+   ],
+   "Sucul cu bule are zahăr."
+  ],
+  [
+   "Ce face apa în corp când ne jucăm?",
+   "ne dă putere",
+   [
+    "ne încetinește",
+    "ne doare"
+   ],
+   "Avem putere cu apă."
+  ],
+  [
+   "Pe cine anunță corpul când vrea apă?",
+   "pe noi, prin sete",
+   [
+    "pe vecini",
+    "pe profesor"
+   ],
+   "Setea e semnalul corpului."
+  ],
+  [
+   "Ce simte un copil care n-a băut apă la soare?",
+   "oboseală și sete",
+   [
+    "frig și bucurie",
+    "foame de dulciuri"
+   ],
+   "Corpul cere apă."
+  ],
+  [
+   "Ce e bine să faci în excursie vara?",
+   "să bei apă des",
+   [
+    "să bei doar seara",
+    "să nu bei deloc"
+   ],
+   "Vara bem des."
+  ],
+  [
+   "De ce nu bem doar seara?",
+   "corpul vrea apă mereu",
+   [
+    "apa e rea dimineața",
+    "apa e doar pentru noapte"
+   ],
+   "Bem apă pe tot parcursul zilei."
+  ],
+  [
+   "Ce sfat dă Labo pentru căldură?",
+   "bea mai des",
+   [
+    "bea mai rar",
+    "nu bea"
+   ],
+   "Când e cald, bem mai des."
+  ],
+  [
+   "Ce lichid nu bem când ne e sete?",
+   "cafea",
+   [
+    "apă",
+    "apă de izvor"
+   ],
+   "Cafeaua nu e pentru copii."
+  ],
+  [
+   "Ce fac apa și mișcarea împreună?",
+   "ne țin sănătoși",
+   [
+    "ne îmbolnăvesc",
+    "ne obosesc de tot"
+   ],
+   "Apa și mișcarea sunt prieteni buni."
+  ]
+ ],
+ "greu": [
+  [
+   "Ana a alergat mult și e cald. Ce face mai întâi?",
+   "bea apă",
+   [
+    "bea suc",
+    "se întinde la soare"
+   ],
+   "Recuperează apa pierdută, câte puțin."
+  ],
+  [
+   "Radu a băut 1 pahar dimineața, 2 la școală și 1 seara. Câte pahare a băut?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "1 + 2 + 1 = 4.",
+   "🥛"
+  ],
+  [
+   "Elena a desenat 6 pahare. Câte pahare de apă a băut?",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Un pahar desenat pentru fiecare băut."
+  ],
+  [
+   "Mihai a băut 3 pahare, Ioana cu 1 mai mult. Câte a băut Ioana?",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "3 + 1 = 4."
+  ],
+  [
+   "Ce s-ar întâmpla vara, fără apă toată ziua?",
+   "ai obosi",
+   [
+    "ai crește",
+    "ai alerga mult mai bine"
+   ],
+   "Fără apă, corpul obosește și ne e sete."
+  ],
+  [
+   "De ce bem mai des vara decât iarna?",
+   "transpirăm mai mult",
+   [
+    "nu avem apă",
+    "vara apa e mai gustoasă"
+   ],
+   "Căldura ne face să pierdem apă."
+  ],
+  [
+   "Care e un semn de sete?",
+   "gura uscată",
+   [
+    "părul lung",
+    "ochii albaștri"
+   ],
+   "Gura uscată cere apă."
+  ],
+  [
+   "Care sunt momente bune pentru apă?",
+   "dimineața și în pauze",
+   [
+    "doar noaptea, în somn",
+    "doar când plouă afară"
+   ],
+   "Bem de-a lungul zilei."
+  ],
+  [
+   "Ce e greșit: „Când e cald, beau mai rar”?",
+   "„mai rar”",
+   [
+    "„când e cald”",
+    "„beau”"
+   ],
+   "Când e cald, bem mai des."
+  ],
+  [
+   "Ce e greșit: „După joacă beau sirop”?",
+   "siropul",
+   [
+    "după joacă",
+    "beau"
+   ],
+   "După joacă alegem apa."
+  ],
+  [
+   "Ce e greșit: „Beau apă doar vara”?",
+   "„doar vara”",
+   [
+    "„beau”",
+    "„apă”"
+   ],
+   "Bem apă în fiecare zi, în orice anotimp."
+  ],
+  [
+   "Ce e la fel la alergat și la căldură?",
+   "transpirăm",
+   [
+    "ne răcim de tot",
+    "dormim"
+   ],
+   "Pierdem apă în ambele."
+  ],
+  [
+   "Ce e diferit între apă și sucul cu bule?",
+   "zahărul",
+   [
+    "paharul",
+    "forma sticlei"
+   ],
+   "Sucul are zahăr, apa nu."
+  ],
+  [
+   "Care e ordinea bună într-o zi de sport?",
+   "apă, joc, apă",
+   [
+    "joc, suc",
+    "suc, joc, sirop dulce"
+   ],
+   "Bem înainte și după joacă."
+  ],
+  [
+   "Care copil face cel mai bine?",
+   "Dan bea în pauze",
+   [
+    "Ion bea doar suc cu bule",
+    "Eva nu bea nimic toată ziua"
+   ],
+   "Pauzele sunt pentru apă."
+  ],
+  [
+   "Ce faci dacă simți oboseală după alergat?",
+   "beau apă",
+   [
+    "alerg",
+    "mănânc o pungă de bomboane"
+   ],
+   "Apa și odihna ne redau energia."
+  ],
+  [
+   "De ce e bine ca fiecare copil să aibă sticla lui?",
+   "e curată",
+   [
+    "e scumpă",
+    "ca să facă schimb cu colegii"
+   ],
+   "Sticla ta e curată și la îndemână."
+  ],
+  [
+   "Ce aliment ajută un copil însetat vara?",
+   "pepenele",
+   [
+    "biscuiții sărați uscați",
+    "chipsuri"
+   ],
+   "Pepenele are multă apă.",
+   "🍉"
+  ],
+  [
+   "Cum bei apa după alergat?",
+   "în înghițituri mici",
+   [
+    "tot paharul dintr-odată",
+    "cu gura plină de pâine"
+   ],
+   "Câte puțin, încet."
+  ],
+  [
+   "Ce înseamnă să fii hidratat?",
+   "ai destulă apă",
+   [
+    "ai mâncat",
+    "ești foarte obosit și trist"
+   ],
+   "Hidratat înseamnă că ai destulă apă în corp."
+  ],
+  [
+   "Ce face un copil hidratat?",
+   "are putere",
+   [
+    "doarme toată ziua la ore",
+    "e obosit"
+   ],
+   "Apa ne dă putere și gândim limpede."
+  ],
+  [
+   "De ce transpirația e un semn să bem?",
+   "pierdem apă",
+   [
+    "câștigăm apă în corp",
+    "ne e prea frig afară"
+   ],
+   "Transpirând pierdem apă."
+  ],
+  [
+   "Andrei a desenat 2 pahare dimineața și 3 după-amiaza. Câte pahare are pe foaie?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "2 + 3 = 5."
+  ],
+  [
+   "Ce zi are nevoie de mai multă apă?",
+   "o zi caldă",
+   [
+    "o zi rece",
+    "o noapte de somn liniștit"
+   ],
+   "Căldura și joaca ne fac să transpirăm."
+  ],
+  [
+   "În ce anotimp bem apă?",
+   "în toate",
+   [
+    "doar vara, la mare",
+    "doar primăvara"
+   ],
+   "Bem apă în fiecare zi a anului."
+  ],
+  [
+   "Ce băutură aleg la masă, ca obicei bun?",
+   "apa plată",
+   [
+    "sucul cu bule",
+    "siropul"
+   ],
+   "Apa e cel mai bun obicei."
+  ],
+  [
+   "Ce ar spune Labo despre o zi fără apă?",
+   "nu e bine",
+   [
+    "e o zi foarte reușită",
+    "e bine, mai ales vara"
+   ],
+   "Corpul vrea apă zilnic."
+  ],
+  [
+   "Care băutură are cel mai puțin zahăr?",
+   "apa plată",
+   [
+    "siropul",
+    "sucul cu bule"
+   ],
+   "Apa nu are zahăr."
+  ],
+  [
+   "De unde poate veni oboseala la soare?",
+   "din lipsa apei",
+   [
+    "din apă",
+    "din apa rece de la robinet"
+   ],
+   "Fără apă destulă, corpul obosește."
+  ],
+  [
+   "Ce faci ca să ții minte să bei?",
+   "țin sticla aproape",
+   [
+    "o ascund",
+    "las sticla acasă, pe masă"
+   ],
+   "O vezi și îți amintești."
+  ],
+  [
+   "Ce culoare are sticla din lecție?",
+   "albastră",
+   [
+    "galbenă",
+    "mov"
+   ],
+   "Sticla albastră a copilului."
+  ],
+  [
+   "De ce nu bem tot paharul dintr-odată?",
+   "ne putem îneca",
+   [
+    "apa se termină prea repede",
+    "paharul se strică"
+   ],
+   "Înghițiturile mici sunt mai bune."
+  ],
+  [
+   "Sara a băut 4 pahare, Vlad 2. Cu cât a băut Sara mai mult?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "4 − 2 = 2."
+  ],
+  [
+   "Ce înlocuiește bine un suc la gustare?",
+   "apa și un fruct",
+   [
+    "bomboanele cu mentă",
+    "siropul de zmeură"
+   ],
+   "Apa și fructul sunt sănătoase."
+  ],
+  [
+   "Ce nu e bine când ai alergat mult?",
+   "să nu bei",
+   [
+    "să bei apă câte puțin",
+    "odihna"
+   ],
+   "Corpul trebuie să primească apă."
+  ],
+  [
+   "Ce e adevărat?",
+   "transpirând pierdem apă",
+   [
+    "apa ne obosește",
+    "bomboanele ne dau apă multă"
+   ],
+   "Transpirația e apă care iese din corp."
+  ],
+  [
+   "Ce e fals?",
+   "apa ne face bolnavi",
+   [
+    "apa ne ajută să creștem",
+    "apa ne dă putere"
+   ],
+   "Apa ne face sănătoși."
+  ],
+  [
+   "Ce două băuturi nu sunt pentru sete?",
+   "sirop și suc",
+   [
+    "apa și apa de izvor",
+    "apa plată și apa rece"
+   ],
+   "Ele au mult zahăr."
+  ],
+  [
+   "E cald în clasă și ți-e sete în pauză. Ce faci?",
+   "beau apă",
+   [
+    "aștept până acasă",
+    "cer suc de la colegi"
+   ],
+   "Bem în pauze, din sticla noastră."
+  ],
+  [
+   "Ce iei în ghiozdan pentru o zi de școală?",
+   "sticla cu apă",
+   [
+    "sucul cu bule",
+    "o sticlă goală"
+   ],
+   "Apa e mereu la îndemână."
+  ],
+  [
+   "De ce desenăm paharele de apă?",
+   "ca să numărăm",
+   [
+    "de joacă",
+    "ca să desenăm frumos pe foaie"
+   ],
+   "Vedem câtă apă am băut."
+  ],
+  [
+   "Ce simte corpul după joacă, fără apă?",
+   "oboseală",
+   [
+    "putere",
+    "frig și tremur"
+   ],
+   "Apa ajută corpul să se refacă."
+  ],
+  [
+   "Ce poate arăta lipsa apei?",
+   "gura uscată",
+   [
+    "râsul cu prietenii",
+    "alergatul repede"
+   ],
+   "Gura uscată e semn de sete."
+  ],
+  [
+   "Ce este setea?",
+   "semnul că vrem apă",
+   [
+    "semnul că vrem să dormim",
+    "semnul că ne e frig"
+   ],
+   "Setea ne spune să bem."
+  ],
+  [
+   "Ce bem cel mai des în ziua de sport?",
+   "apă",
+   [
+    "suc",
+    "cafea"
+   ],
+   "Apa e cea mai bună."
+  ],
+  [
+   "Cine transpiră mai mult?",
+   "cine aleargă la soare",
+   [
+    "cine doarme",
+    "cine citește la umbră, liniștit"
+   ],
+   "Efortul și căldura cresc transpirația."
+  ],
+  [
+   "Ce e bine iarna, chiar dacă nu transpirăm mult?",
+   "bem apă",
+   [
+    "nu bem deloc",
+    "bem suc"
+   ],
+   "Bem apă în fiecare zi."
+  ],
+  [
+   "Ce băutură foarte dulce nu potolește bine setea?",
+   "siropul",
+   [
+    "apa",
+    "apa plată"
+   ],
+   "Zahărul nu ne ajută la sete."
+  ],
+  [
+   "De ce apa e cea mai bună băutură?",
+   "nu are zahăr",
+   [
+    "are bule colorate",
+    "are gust de bomboane"
+   ],
+   "Apa e sănătoasă."
+  ],
+  [
+   "Sticla ta e goală. Ce faci?",
+   "o umplu cu apă",
+   [
+    "o umplu cu suc dulce",
+    "o arunc la gunoi"
+   ],
+   "Umplem din nou cu apă curată."
+  ],
+  [
+   "Ce e mai sănătos după fotbal?",
+   "apă și odihnă",
+   [
+    "suc și încă o oră de alergat",
+    "nimic și joacă"
+   ],
+   "Apa și odihna refac corpul."
+  ],
+  [
+   "Câte pahare desenezi dacă ai băut câte 2 pahare de 3 ori?",
+   "6",
+   [
+    "5",
+    "8"
+   ],
+   "2 + 2 + 2 = 6."
+  ],
+  [
+   "Ce înseamnă „câte puțin, des”?",
+   "înghițituri mici",
+   [
+    "un pahar mare o singură dată",
+    "deloc toată ziua"
+   ],
+   "Bem des, cantități mici."
+  ],
+  [
+   "Mama vine de la alergat. Ce îi dai?",
+   "un pahar cu apă",
+   [
+    "o cană cu cafea",
+    "un pahar cu sirop"
+   ],
+   "După efort, apa e cea mai bună."
+  ]
+ ]
+}
