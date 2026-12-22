@@ -665,7 +665,7 @@
    "Ce mișcare faci la o muzică repede?",
    "pași mărunți și grăbiți",
    [
-    "pași mari și rari",
+    "pași mari și rari, de urs",
     "stai pe loc",
     "te culci"
    ],
@@ -725,8 +725,8 @@
    "De ce cântăm rar un cântec nou, la început?",
    "se înțeleg mai bine cuvintele",
    [
-    "e mai zgomotos",
-    "e mai amuzant",
+    "e mai zgomotos și mai vesel",
+    "e mai amuzant pentru toată clasa",
     "e mai scurt"
    ],
    "Rar, cuvintele se aud clar."
@@ -839,11 +839,11 @@
   ],
   [
    "Ce faci ca să știi tempoul unei muzici?",
-   "asculți cu atenție cât de repede merge",
+   "asculți cât de repede merge",
    [
-    "te uiți la culoarea ei",
-    "o miroși",
-    "numeri copiii"
+    "te uiți la culoarea ei, pe foaie",
+    "o miroși de aproape, cu nasul",
+    "numeri copiii care dansează pe ea"
    ],
    "Ascultăm viteza."
   ],
@@ -899,7 +899,7 @@
    "Ce două lucruri diferite am învățat să nu le încurcăm?",
    "viteza și puterea sunetului",
    [
-    "culoarea și forma",
+    "culoarea și forma instrumentelor",
     "ziua și noaptea",
     "vara și iarna"
    ],
@@ -919,7 +919,7 @@
    "Care propoziție e greșită?",
    "Cântecul de leagăn e foarte repede.",
    [
-    "Cântecul de leagăn e lent.",
+    "Cântecul de leagăn e lent și liniștit.",
     "Muzica săltăreață e repede.",
     "Tempoul e viteza muzicii."
    ],
@@ -1045,11 +1045,11 @@
   ],
   [
    "De unde vine cuvântul „tempo”?",
-   "e un cuvânt folosit de muzicienii din toată lumea",
+   "e folosit de muzicieni peste tot",
    [
-    "e numele unui melc",
-    "e numele unei tobe",
-    "e un cuvânt inventat de mine"
+    "e numele unui melc dintr-o poveste",
+    "e numele unei tobe mari de la circ",
+    "e un cuvânt inventat de mine, azi"
    ],
    "Muzicienii îl folosesc peste tot."
   ],
@@ -1097,7 +1097,7 @@
  "greu": [
   [
    "Care afirmație despre tempo e corectă?",
-   "Repede nu înseamnă tare, iar lent nu înseamnă încet.",
+   "Repede nu înseamnă tare.",
    [
     "Repede înseamnă mereu tare.",
     "Lent înseamnă mereu încet.",
@@ -1237,7 +1237,7 @@
   ],
   [
    "De ce același cântec „pare altul” când îl cântăm repede?",
-   "se schimbă viteza, deși cuvintele sunt aceleași",
+   "se schimbă viteza",
    [
     "se schimbă cuvintele",
     "se schimbă melcul",
@@ -1249,9 +1249,9 @@
    "Care cântec e cel mai potrivit să fie lent?",
    "un cântec de leagăn pentru bebeluș",
    [
-    "un cântec de alergare",
-    "un joc de-a prinselea",
-    "un dans cu sărituri"
+    "un cântec de alergare prin curte",
+    "un joc de-a prinselea, cu fugă",
+    "un dans cu sărituri mari și repezi"
    ],
    "Muzica lentă liniștește."
   ],
@@ -1259,9 +1259,9 @@
    "Care cântec e cel mai potrivit să fie repede?",
    "un cântec pentru un joc cu sărituri",
    [
-    "un cântec de leagăn",
-    "o muzică de adormit",
-    "o melodie pentru vise"
+    "un cântec de leagăn pentru bebeluș",
+    "o muzică de adormit, foarte lină",
+    "o melodie pentru vise, seara târziu"
    ],
    "Muzica repede ne cheamă la joacă."
   ],
@@ -1349,7 +1349,7 @@
    "Pentru ce e bun să cântăm un cântec întâi lent, apoi repede?",
    "îl învățăm bine, apoi ne jucăm cu el",
    [
-    "ca să-l uităm",
+    "ca să-l uităm cât mai repede, după oră",
     "ca să-l stricăm",
     "ca să nu-l mai cântăm"
    ],
@@ -1505,7 +1505,7 @@
    "Ce face muzica lentă cu noi, de obicei?",
    "ne liniștește și ne face să visăm",
    [
-    "ne face să alergăm",
+    "ne face să alergăm prin toată clasa",
     "ne grăbește",
     "ne sperie"
    ],
@@ -1543,7 +1543,7 @@
   ],
   [
    "Care e regula lecției?",
-   "tempoul e viteza muzicii și ne mișcăm după el",
+   "tempoul e viteza muzicii",
    [
     "tempoul e puterea sunetului",
     "tempoul e cine cântă",
@@ -1625,10 +1625,10 @@
   ],
   [
    "Ce două lucruri fac când mă mișc după tempo?",
-   "ascult viteza muzicii și potrivesc pașii",
+   "ascult viteza și potrivesc pașii",
    [
     "ascult culoarea și mă îmbrac",
-    "ascult cuvintele și le scriu",
+    "ascult cuvintele și le scriu în caiet",
     "nu ascult nimic"
    ],
    "Ascultăm și ne mișcăm la fel."

@@ -1,0 +1,1812 @@
+{
+ "id": "1-romana-propozitia",
+ "titlu": "Propoziția: câte cuvinte are și în ce ordine sunt",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Care propoziție despre pisică are sens?",
+   "Pisica bea lapte.",
+   [
+    "Pisica lapte în bea.",
+    "Lapte un pisica bea.",
+    "Bea în pisica lapte."
+   ],
+   "Întâi cine, apoi ce face.",
+   "🐈"
+  ],
+  [
+   "Care propoziție despre câine are sens?",
+   "Câinele aleargă după minge.",
+   [
+    "Câinele mingea aleargă după.",
+    "După minge câinele după aleargă.",
+    "Aleargă minge după câinele."
+   ],
+   "Câinele aleargă după minge.",
+   "🐕"
+  ],
+  [
+   "Care propoziție despre bunic are sens?",
+   "Bunicul citește ziarul.",
+   [
+    "Ziarul de bunicul citește.",
+    "Bunicul ziarul.",
+    "Citește la ziarul bunicul."
+   ],
+   "Cine? Bunicul. Ce face? Citește.",
+   "👴"
+  ],
+  [
+   "Care propoziție despre copii are sens?",
+   "Copiii se joacă afară.",
+   [
+    "Afară copiii joacă se.",
+    "Se copiii afară joacă.",
+    "Joacă se afară copiii."
+   ],
+   "Copiii se joacă afară.",
+   "🧒"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Ploaia udă florile.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Ploaia – udă – florile.",
+   "🌧️"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Ion are un cățel.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Ion – are – un – cățel.",
+   "🐶"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Soarele răsare dimineața.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Soarele – răsare – dimineața.",
+   "🌅"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Ana citește.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Ana – citește.",
+   "📖"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Mama face o prăjitură.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Mama – face – o – prăjitură.",
+   "🍰"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Rața înoată.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Rața – înoată.",
+   "🦆"
+  ],
+  [
+   "Ce cuvânt lipsește? „Ana … o carte.”",
+   "citește",
+   [
+    "albastră",
+    "lapte",
+    "zboară"
+   ],
+   "Ana citește o carte.",
+   "📕"
+  ],
+  [
+   "Ce cuvânt lipsește? „Pasărea … în cuib.”",
+   "doarme",
+   [
+    "albastru",
+    "lapte",
+    "înoată"
+   ],
+   "Pasărea doarme în cuib.",
+   "🐦"
+  ],
+  [
+   "Ce cuvânt lipsește? „Peștele … în apă.”",
+   "înoată",
+   [
+    "zboară",
+    "doarme",
+    "latră"
+   ],
+   "Peștele înoată în apă.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt lipsește? „Vaca … iarbă.”",
+   "mănâncă",
+   [
+    "zboară",
+    "citește",
+    "cântă"
+   ],
+   "Vaca mănâncă iarbă.",
+   "🐄"
+  ],
+  [
+   "Ce cuvânt lipsește? „Cocoșul … dimineața.”",
+   "cântă",
+   [
+    "înoată",
+    "citește",
+    "scrie"
+   ],
+   "Cocoșul cântă dimineața.",
+   "🐓"
+  ],
+  [
+   "Ce cuvânt lipsește? „Câinele … la poștaș.”",
+   "latră",
+   [
+    "miaună",
+    "zboară",
+    "înoată"
+   ],
+   "Câinele latră.",
+   "🐕"
+  ],
+  [
+   "Ce cuvânt lipsește? „… zboară pe cer.”",
+   "Avionul",
+   [
+    "Peștele",
+    "Scaunul",
+    "Melcul"
+   ],
+   "Avionul zboară pe cer.",
+   "✈️"
+  ],
+  [
+   "Ce cuvânt lipsește? „… înoată în lac.”",
+   "Lebăda",
+   [
+    "Vulpea",
+    "Masa",
+    "Creionul"
+   ],
+   "Lebăda înoată.",
+   "🦢"
+  ],
+  [
+   "Care cuvânt e primul în propoziția „Mihai bea apă.”?",
+   "Mihai",
+   [
+    "bea",
+    "apă",
+    "un"
+   ],
+   "Primul cuvânt e Mihai.",
+   "1️⃣"
+  ],
+  [
+   "Care cuvânt e ultimul în propoziția „Mihai bea apă.”?",
+   "apă",
+   [
+    "Mihai",
+    "bea",
+    "ceai"
+   ],
+   "Ultimul cuvânt e apă.",
+   "💧"
+  ],
+  [
+   "Care cuvânt e al doilea în propoziția „Lia desenează un soare.”?",
+   "desenează",
+   [
+    "Lia",
+    "un",
+    "soare"
+   ],
+   "Lia – desenează: al doilea.",
+   "🎨"
+  ],
+  [
+   "Ce lăsăm între cuvinte când scriem?",
+   "un spațiu",
+   [
+    "o linie",
+    "un punct",
+    "nimic"
+   ],
+   "Între cuvinte lăsăm spațiu.",
+   "␣"
+  ],
+  [
+   "Ce formează cuvintele puse în ordinea bună?",
+   "o propoziție",
+   [
+    "o silabă",
+    "un sunet",
+    "o literă"
+   ],
+   "Cuvintele formează propoziția.",
+   "💬"
+  ],
+  [
+   "Care e trucul lui Bipo pentru ordine?",
+   "întâi spun cine, apoi ce face",
+   [
+    "întâi spun ce face, apoi cine",
+    "spun cuvintele pe sărite",
+    "încep mereu cu ultimul cuvânt"
+   ],
+   "Cine, apoi ce face.",
+   "🤖"
+  ],
+  [
+   "În propoziția „Pisica doarme.”, cine face ceva?",
+   "pisica",
+   [
+    "doarme",
+    "patul",
+    "câinele"
+   ],
+   "Pisica doarme.",
+   "🐈"
+  ],
+  [
+   "În propoziția „Pisica doarme.”, ce face pisica?",
+   "doarme",
+   [
+    "aleargă",
+    "mănâncă",
+    "miaună"
+   ],
+   "Pisica doarme.",
+   "😴"
+  ],
+  [
+   "În propoziția „Fluturele zboară.”, ce face fluturele?",
+   "zboară",
+   [
+    "înoată",
+    "latră",
+    "doarme"
+   ],
+   "Fluturele zboară.",
+   "🦋"
+  ],
+  [
+   "Cuvintele amestecate „Câinele mingea aleargă după.” au sens.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Trebuie puse în ordine.",
+   "❌"
+  ],
+  [
+   "O propoziție are cuvinte puse în ordinea bună.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa o înțelegem.",
+   "✅"
+  ],
+  [
+   "Între cuvinte lăsăm un spațiu.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca să nu se lipească.",
+   "✅"
+  ],
+  [
+   "Propoziția „Ana citește.” are 3 cuvinte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are 2 cuvinte.",
+   "❌"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Ursul doarme.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Ursul – doarme.",
+   "🐻"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Tata spală mașina.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Tata – spală – mașina.",
+   "🚗"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Eu am o minge roșie.”?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "Eu – am – o – minge – roșie.",
+   "🔴"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Bunica tricotează un fular.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Bunica – tricotează – un – fular.",
+   "🧶"
+  ],
+  [
+   "Care propoziție despre albină are sens?",
+   "Albina face miere.",
+   [
+    "Miere albina la face.",
+    "Face albina miere pe.",
+    "Albina miere."
+   ],
+   "Albina face miere.",
+   "🐝"
+  ],
+  [
+   "Care propoziție despre vânt are sens?",
+   "Vântul bate tare.",
+   [
+    "Tare vântul.",
+    "Bate în vântul tare.",
+    "Vântul tare la bate."
+   ],
+   "Vântul bate tare.",
+   "🌬️"
+  ],
+  [
+   "Care propoziție despre Ana are sens?",
+   "Ana mănâncă un măr.",
+   [
+    "Un Ana măr mănâncă.",
+    "Mănâncă măr Ana un.",
+    "Ana un mănâncă măr."
+   ],
+   "Ana mănâncă un măr.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt lipsește? „Mama … o rochie.”",
+   "coase",
+   [
+    "latră",
+    "zboară",
+    "înoată"
+   ],
+   "Mama coase o rochie.",
+   "🧵"
+  ],
+  [
+   "Ce cuvânt lipsește? „Elevii … la școală.”",
+   "învață",
+   [
+    "zboară",
+    "latră",
+    "înoată"
+   ],
+   "Elevii învață la școală.",
+   "🏫"
+  ],
+  [
+   "Ce cuvânt lipsește? „Iepurele … morcovi.”",
+   "mănâncă",
+   [
+    "citește",
+    "zboară",
+    "latră"
+   ],
+   "Iepurele mănâncă morcovi.",
+   "🥕"
+  ],
+  [
+   "Ce cuvânt lipsește? „Soarele … pe cer.”",
+   "strălucește",
+   [
+    "înoată",
+    "latră",
+    "doarme în cuib"
+   ],
+   "Soarele strălucește.",
+   "☀️"
+  ],
+  [
+   "Ce cuvânt lipsește? „Pisica … șoarecele.”",
+   "prinde",
+   [
+    "citește",
+    "zboară",
+    "scrie"
+   ],
+   "Pisica prinde șoarecele.",
+   "🐭"
+  ],
+  [
+   "Ce arată punctul de la sfârșitul propoziției?",
+   "că propoziția s-a terminat",
+   [
+    "că urmează o întrebare",
+    "că începe un cuvânt nou",
+    "că lipsește un cuvânt"
+   ],
+   "Punctul încheie propoziția.",
+   "⏺️"
+  ],
+  [
+   "Cu ce fel de literă începe o propoziție scrisă?",
+   "cu literă mare",
+   [
+    "cu literă mică",
+    "cu un punct",
+    "cu o cifră"
+   ],
+   "Prima literă e mare.",
+   "🔠"
+  ],
+  [
+   "Care e ultimul cuvânt din propoziția „Ploaia udă florile.”?",
+   "florile",
+   [
+    "Ploaia",
+    "udă",
+    "apa"
+   ],
+   "Ultimul: florile.",
+   "🌷"
+  ],
+  [
+   "Care e primul cuvânt din propoziția „Soarele răsare dimineața.”?",
+   "Soarele",
+   [
+    "răsare",
+    "dimineața",
+    "Luna"
+   ],
+   "Primul: Soarele.",
+   "🌞"
+  ],
+  [
+   "Care e cuvântul din mijloc în „Câinele latră tare.”?",
+   "latră",
+   [
+    "Câinele",
+    "tare",
+    "doarme"
+   ],
+   "Câinele – latră – tare.",
+   "🐕"
+  ],
+  [
+   "Ce cuvânt lipsește? „Copiii … mingea.”",
+   "aruncă",
+   [
+    "citesc cartea",
+    "dorm",
+    "înoată"
+   ],
+   "Copiii aruncă mingea.",
+   "⚽"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Luna luminează noaptea.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Luna – luminează – noaptea.",
+   "🌙"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Dan are o bicicletă nouă.”?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "Dan – are – o – bicicletă – nouă.",
+   "🚲"
+  ],
+  [
+   "Care propoziție despre floare are sens?",
+   "Floarea miroase frumos.",
+   [
+    "Frumos floarea.",
+    "Miroase la floarea frumos.",
+    "Floarea frumos pe miroase."
+   ],
+   "Floarea miroase frumos.",
+   "🌸"
+  ],
+  [
+   "În propoziția „Bebelușul plânge.”, cine plânge?",
+   "bebelușul",
+   [
+    "mama",
+    "plânge",
+    "pătuțul"
+   ],
+   "Bebelușul plânge.",
+   "👶"
+  ],
+  [
+   "Cuvintele unei propoziții spun ceva împreună.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Împreună au un înțeles.",
+   "✅"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Ema cântă.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Ema – cântă.",
+   "🎤"
+  ]
+ ],
+ "normal": [
+  [
+   "Pune în ordine: „lapte / bea / pisica / din / castron”",
+   "Pisica bea lapte din castron.",
+   [
+    "Castron bea pisica din lapte.",
+    "Din pisica bea castron lapte.",
+    "Pisica din lapte castron bea."
+   ],
+   "Cine? Pisica. Ce face? Bea lapte.",
+   "🥛"
+  ],
+  [
+   "Pune în ordine: „mingea / cu / se / Dan / joacă”",
+   "Dan se joacă cu mingea.",
+   [
+    "Mingea se joacă cu Dan.",
+    "Cu Dan mingea joacă se.",
+    "Dan cu se mingea joacă."
+   ],
+   "Dan se joacă cu mingea.",
+   "⚽"
+  ],
+  [
+   "Pune în ordine: „cântă / păsările / în / copac”",
+   "Păsările cântă în copac.",
+   [
+    "În păsările cântă copac.",
+    "Copac cântă în păsările.",
+    "Păsările în cântă copac."
+   ],
+   "Păsările cântă în copac.",
+   "🐦"
+  ],
+  [
+   "Pune în ordine: „scrie / Ioana / o / scrisoare”",
+   "Ioana scrie o scrisoare.",
+   [
+    "O Ioana scrie scrisoare.",
+    "Scrie Ioana scrisoare o.",
+    "Ioana o scrisoare scrie."
+   ],
+   "Ioana scrie o scrisoare.",
+   "✉️"
+  ],
+  [
+   "Pune în ordine: „pe / masă / stă / vaza”",
+   "Vaza stă pe masă.",
+   [
+    "Masa stă pe vaza.",
+    "Stă vaza masă pe.",
+    "Vaza pe stă masă."
+   ],
+   "Vaza stă pe masă.",
+   "🏺"
+  ],
+  [
+   "Pune în ordine: „la / ne / sanie / dăm / cu”",
+   "Ne dăm cu sania.",
+   [
+    "La sanie ne dăm cu.",
+    "Cu ne dăm sanie la.",
+    "Dăm ne cu la sanie."
+   ],
+   "Ne dăm cu sania.",
+   "🛷"
+  ],
+  [
+   "Ce cuvânt trebuie mutat? „Pisica doarme covor pe.”",
+   "pe, înainte de covor",
+   [
+    "Pisica, la sfârșit",
+    "doarme, la început",
+    "covor, la început"
+   ],
+   "Pisica doarme pe covor.",
+   "🐈"
+  ],
+  [
+   "Ce cuvânt e în plus? „Mama gătește gătește supă.”",
+   "al doilea „gătește”",
+   [
+    "cuvântul „Mama”",
+    "cuvântul „supă”",
+    "niciun cuvânt nu e în plus"
+   ],
+   "Un cuvânt se repetă.",
+   "🍲"
+  ],
+  [
+   "Ce cuvânt e în plus? „Tata citește cartea zboară.”",
+   "zboară",
+   [
+    "Tata",
+    "citește",
+    "cartea"
+   ],
+   "„Zboară” nu are sens aici.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt nu se potrivește? „Peștele latră în apă.”",
+   "latră",
+   [
+    "Peștele",
+    "în",
+    "apă"
+   ],
+   "Peștele înoată, nu latră.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt nu se potrivește? „Vaca zboară pe pajiște.”",
+   "zboară",
+   [
+    "Vaca",
+    "pe",
+    "pajiște"
+   ],
+   "Vaca paște, nu zboară.",
+   "🐄"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Ana și Dan se joacă.”?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "Ana – și – Dan – se – joacă.",
+   "👫"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Eu merg la școală.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Eu – merg – la – școală.",
+   "🏫"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Ursul mănâncă miere dulce.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Ursul – mănâncă – miere – dulce.",
+   "🍯"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Ploaia cade pe acoperiș.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "6"
+   ],
+   "Ploaia – cade – pe – acoperiș.",
+   "🏠"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Ariciul are mulți țepi.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Ariciul – are – mulți – țepi.",
+   "🦔"
+  ],
+  [
+   "Care propoziție are exact 3 cuvinte?",
+   "Lupul urlă noaptea.",
+   [
+    "Lupul urlă.",
+    "Lupul urlă la lună.",
+    "Lupul cel gri urlă tare."
+   ],
+   "Lupul – urlă – noaptea.",
+   "🐺"
+  ],
+  [
+   "Care propoziție are exact 4 cuvinte?",
+   "Copiii merg în parc.",
+   [
+    "Copiii merg.",
+    "Copiii merg în parcul mare.",
+    "Copiii aleargă."
+   ],
+   "Copiii – merg – în – parc.",
+   "🌳"
+  ],
+  [
+   "Care propoziție are exact 2 cuvinte?",
+   "Ploaia cade.",
+   [
+    "Ploaia cade încet.",
+    "Ploaia cade pe flori.",
+    "Cade ploaia rece azi."
+   ],
+   "Ploaia – cade.",
+   "🌧️"
+  ],
+  [
+   "Care propoziție are exact 5 cuvinte?",
+   "Mara are un cățel mic.",
+   [
+    "Mara are un cățel.",
+    "Mara are cățel.",
+    "Mara are."
+   ],
+   "Mara – are – un – cățel – mic.",
+   "🐶"
+  ],
+  [
+   "Ce cuvânt e pe locul 3 în „Bunica face plăcinte bune.”?",
+   "plăcinte",
+   [
+    "Bunica",
+    "face",
+    "bune"
+   ],
+   "1 Bunica, 2 face, 3 plăcinte.",
+   "🥧"
+  ],
+  [
+   "Ce cuvânt e pe locul 2 în „Tata repară bicicleta mea.”?",
+   "repară",
+   [
+    "Tata",
+    "bicicleta",
+    "mea"
+   ],
+   "1 Tata, 2 repară.",
+   "🔧"
+  ],
+  [
+   "Ce cuvânt e pe locul 4 în „Sora mea cântă frumos.”?",
+   "frumos",
+   [
+    "Sora",
+    "mea",
+    "cântă"
+   ],
+   "Al patrulea: frumos.",
+   "🎶"
+  ],
+  [
+   "Pe ce loc e cuvântul „mănâncă” în „Calul mănâncă ovăz.”?",
+   "pe locul 2",
+   [
+    "pe locul 1",
+    "pe locul 3",
+    "pe locul 4"
+   ],
+   "Calul – mănâncă: locul 2.",
+   "🐴"
+  ],
+  [
+   "Pe ce loc e cuvântul „școală” în „Ana merge la școală.”?",
+   "pe locul 4",
+   [
+    "pe locul 1",
+    "pe locul 2",
+    "pe locul 3"
+   ],
+   "Ultimul din 4: locul 4.",
+   "🏫"
+  ],
+  [
+   "Ce cuvânt lipsește ca propoziția să aibă 4 cuvinte? „Mama … o rochie.”",
+   "coase",
+   [
+    "coase repede",
+    "zboară",
+    "îi coase"
+   ],
+   "„Mama coase o rochie.”",
+   "👗"
+  ],
+  [
+   "Completează cu un cuvânt potrivit: „Câinele … osul.”",
+   "roade",
+   [
+    "zboară",
+    "citește",
+    "cântă"
+   ],
+   "Câinele roade osul.",
+   "🦴"
+  ],
+  [
+   "Completează: „Albinele … nectar din flori.”",
+   "adună",
+   [
+    "citesc",
+    "înoată",
+    "latră"
+   ],
+   "Albinele adună nectar.",
+   "🐝"
+  ],
+  [
+   "Completează: „Copiii … zăpada din curte.”",
+   "strâng",
+   [
+    "înoată",
+    "citesc",
+    "zboară"
+   ],
+   "Copiii strâng zăpada.",
+   "⛄"
+  ],
+  [
+   "Completează: „Ariciul … sub frunze.”",
+   "doarme",
+   [
+    "zboară",
+    "înoată",
+    "latră"
+   ],
+   "Ariciul doarme sub frunze.",
+   "🦔"
+  ],
+  [
+   "Care propoziție începe corect, cu cine face acțiunea?",
+   "Bebelușul doarme liniștit.",
+   [
+    "Liniștit doarme bebelușul.",
+    "Doarme bebelușul liniștit.",
+    "Doarme liniștit bebelușul."
+   ],
+   "Întâi cine: bebelușul.",
+   "👶"
+  ],
+  [
+   "Care propoziție începe cu ce face cineva, nu cu cine?",
+   "Aleargă copilul în curte.",
+   [
+    "Copilul aleargă în curte.",
+    "Ana aleargă în curte.",
+    "Mira aleargă în parc."
+   ],
+   "Începe cu „aleargă”.",
+   "🏃"
+  ],
+  [
+   "Ce trebuie schimbat? „fluturele zboară peste flori.”",
+   "prima literă să fie mare",
+   [
+    "să scoatem cuvântul „zboară”",
+    "să punem punctul la început",
+    "să lipim toate cuvintele"
+   ],
+   "Propoziția începe cu literă mare.",
+   "🦋"
+  ],
+  [
+   "Ce greșeală are scrierea „Ploaiaudăflorile.”?",
+   "cuvintele sunt lipite, fără spațiu",
+   [
+    "lipsește litera mare de la început",
+    "are prea multe cuvinte",
+    "lipsește un cuvânt"
+   ],
+   "Lăsăm spațiu între cuvinte.",
+   "␣"
+  ],
+  [
+   "Câte spații lăsăm între cuvintele propoziției „Ana are mere.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "3 cuvinte, 2 spații.",
+   "␣"
+  ],
+  [
+   "Câte spații sunt între cuvintele „Ion are un cățel.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "4 cuvinte, 3 spații.",
+   "␣"
+  ],
+  [
+   "Ce greșeală are propoziția „mihai bea ceai.”?",
+   "începe cu literă mică",
+   [
+    "lipsește punctul de la sfârșit",
+    "două cuvinte sunt lipite",
+    "ordinea cuvintelor e greșită"
+   ],
+   "Propoziția începe cu literă mare.",
+   "☕"
+  ],
+  [
+   "„Florile udă ploaia.” are aceleași cuvinte ca „Ploaia udă florile.”, dar sensul e același.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ordinea schimbă sensul.",
+   "❌"
+  ],
+  [
+   "Propoziția „Eu am o minge roșie.” are 5 cuvinte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Eu-am-o-minge-roșie.",
+   "✅"
+  ],
+  [
+   "Cuvântul „un” se numără și el ca un cuvânt.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Și cuvintele mici se numără.",
+   "✅"
+  ],
+  [
+   "Propoziția „Dan se joacă.” are 2 cuvinte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Dan-se-joacă: 3 cuvinte.",
+   "❌"
+  ],
+  [
+   "Ce cuvânt adaugi la „Pisica doarme.” ca să știm unde?",
+   "pe pernă",
+   [
+    "repede",
+    "albă",
+    "miaună"
+   ],
+   "Pisica doarme pe pernă.",
+   "🛏️"
+  ],
+  [
+   "Ce cuvânt adaugi la „Copiii cântă.” ca să știm cum?",
+   "frumos",
+   [
+    "ieri",
+    "școala",
+    "cine"
+   ],
+   "Copiii cântă frumos.",
+   "🎵"
+  ],
+  [
+   "Pune în ordine: „la / mare / vara / mergem”",
+   "Vara mergem la mare.",
+   [
+    "La vara mergem mare.",
+    "Mare mergem la vara.",
+    "Vara la mergem mare."
+   ],
+   "Vara mergem la mare.",
+   "🏖️"
+  ],
+  [
+   "Pune în ordine: „frunzele / din / toamna / cad / copaci”",
+   "Toamna cad frunzele din copaci.",
+   [
+    "Din toamna cad copaci frunzele.",
+    "Copaci cad din frunzele toamna.",
+    "Frunzele din cad toamna copaci."
+   ],
+   "Toamna cad frunzele din copaci.",
+   "🍂"
+  ],
+  [
+   "Pune în ordine: „are / Lia / un / pisoi”",
+   "Lia are un pisoi.",
+   [
+    "Un Lia are pisoi.",
+    "Are un Lia pisoi.",
+    "Lia un pisoi are."
+   ],
+   "Lia are un pisoi.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt lipsește? „Melcul merge …”",
+   "încet",
+   [
+    "repede ca vântul",
+    "zboară",
+    "latră"
+   ],
+   "Melcul merge încet.",
+   "🐌"
+  ],
+  [
+   "Ce cuvânt lipsește? „Iarna e … afară.”",
+   "frig",
+   [
+    "cald ca vara",
+    "verde",
+    "dulce"
+   ],
+   "Iarna e frig.",
+   "🥶"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Ion și Ana citesc povești.”?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Ion-și-Ana-citesc-povești.",
+   "📚"
+  ],
+  [
+   "Câte cuvinte are propoziția: „Vine primăvara.”?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Vine – primăvara.",
+   "🌷"
+  ],
+  [
+   "Care propoziție are cele mai multe cuvinte?",
+   "Ana are o pisică albă.",
+   [
+    "Ana are o pisică.",
+    "Ana are pisică.",
+    "Ana cântă."
+   ],
+   "5 cuvinte.",
+   "🐈"
+  ],
+  [
+   "Care propoziție are cele mai puține cuvinte?",
+   "Ana râde.",
+   [
+    "Ana râde tare.",
+    "Ana râde cu Dan.",
+    "Ana râde mult azi."
+   ],
+   "2 cuvinte.",
+   "😄"
+  ],
+  [
+   "Ordonează cu trucul „cine, apoi ce face”. Ce cuvânt e primul din „merge / Dan / la piață”?",
+   "Dan",
+   [
+    "merge",
+    "la",
+    "piață"
+   ],
+   "Dan merge la piață.",
+   "🛒"
+  ],
+  [
+   "Ordonează cu trucul „cine, apoi ce face”. Ce cuvânt e ultimul din „zboară / sus / pasărea”?",
+   "sus",
+   [
+    "pasărea",
+    "zboară",
+    "cuib"
+   ],
+   "Pasărea zboară sus.",
+   "🕊️"
+  ],
+  [
+   "Ordonează cu trucul „cine, apoi ce face”. Ce cuvânt e al doilea din „mere / culege / bunicul”?",
+   "culege",
+   [
+    "bunicul",
+    "mere",
+    "copacul"
+   ],
+   "Bunicul culege mere.",
+   "🍎"
+  ],
+  [
+   "Ce face propoziția ordonată „Câinele aleargă după minge.” față de cea amestecată?",
+   "o putem înțelege",
+   [
+    "are mai multe cuvinte",
+    "are alte cuvinte",
+    "e mai scurtă"
+   ],
+   "Ordinea bună dă sens.",
+   "💡"
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine: „după / câinele / minge / aleargă”",
+   "Câinele aleargă după minge.",
+   [
+    "Minge câinele după aleargă.",
+    "După câinele aleargă minge.",
+    "Aleargă câinele minge după."
+   ],
+   "Cine? Ce face? După ce?",
+   "🐕"
+  ],
+  [
+   "Pune în ordine: „în / lac / înoată / rățuștele”",
+   "Rățuștele înoată în lac.",
+   [
+    "În rățuștele înoată lac.",
+    "Lac în înoată rățuștele.",
+    "Înoată lac în rățuștele."
+   ],
+   "Rățuștele înoată în lac.",
+   "🦆"
+  ],
+  [
+   "Pune în ordine: „un / Mara / desen / face / frumos”",
+   "Mara face un desen frumos.",
+   [
+    "Un Mara face frumos desen.",
+    "Face Mara frumos un desen.",
+    "Mara un frumos desen face."
+   ],
+   "Mara face un desen frumos.",
+   "🎨"
+  ],
+  [
+   "Pune în ordine: „la / bunici / merg / duminică / eu”",
+   "Duminică eu merg la bunici.",
+   [
+    "La duminică eu merg bunici.",
+    "Merg la eu duminică bunici.",
+    "Bunici la merg eu duminică."
+   ],
+   "Duminică eu merg la bunici.",
+   "👵"
+  ],
+  [
+   "Ordonează cu trucul „cine, apoi ce face”. Ce cuvânt e pe locul 3: „copacul / în / veverița / urcă”?",
+   "în",
+   [
+    "veverița",
+    "urcă",
+    "copacul"
+   ],
+   "Veverița urcă în copac: locul 3 e „în”.",
+   "🐿️"
+  ],
+  [
+   "Câte cuvinte are propoziția obținută din „sare / broasca / în / apă”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Broasca sare în apă: 4.",
+   "🐸"
+  ],
+  [
+   "Ordonează cu trucul „cine, apoi ce face”. Ce cuvânt e ultimul: „merele / bunica / culege / roșii”?",
+   "roșii",
+   [
+    "merele",
+    "bunica",
+    "culege"
+   ],
+   "Bunica culege merele roșii.",
+   "🍎"
+  ],
+  [
+   "Ordonează cu trucul „cine, apoi ce face”. Ce cuvânt e primul: „cântă / cocoșul / dimineața”?",
+   "Cocoșul",
+   [
+    "Cântă",
+    "Dimineața",
+    "Curtea"
+   ],
+   "Cocoșul cântă dimineața.",
+   "🐓"
+  ],
+  [
+   "Dacă adaugi „mic” la „Ion are un cățel.”, câte cuvinte va avea propoziția?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "Ion are un cățel mic.",
+   "🐶"
+  ],
+  [
+   "Dacă scoți cuvântul „roșie” din „Eu am o minge roșie.”, câte cuvinte rămân?",
+   "4",
+   [
+    "5",
+    "3",
+    "2"
+   ],
+   "Eu am o minge: 4.",
+   "⚽"
+  ],
+  [
+   "Dacă adaugi „o carte” la „Ana citește.”, câte cuvinte are propoziția?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Ana citește o carte: 4 cuvinte.",
+   "📖"
+  ],
+  [
+   "Ce propoziție are 3 cuvinte și începe cu „Bunicul”?",
+   "Bunicul taie lemne.",
+   [
+    "Bunicul taie.",
+    "Bunicul taie multe lemne.",
+    "Bunicul taie lemne uscate azi."
+   ],
+   "Bunicul-taie-lemne.",
+   "🪵"
+  ],
+  [
+   "Ce propoziție are 4 cuvinte și se termină cu „școală”?",
+   "Copiii merg la școală.",
+   [
+    "Copiii merg la noua școală.",
+    "Merg la școală.",
+    "La școală."
+   ],
+   "Copiii-merg-la-școală.",
+   "🏫"
+  ],
+  [
+   "Care propoziție are 5 cuvinte și începe cu „Pisica”?",
+   "Pisica bea lapte din castron.",
+   [
+    "Pisica bea lapte.",
+    "Pisica bea lapte cald.",
+    "Pisica doarme."
+   ],
+   "5 cuvinte.",
+   "🐈"
+  ],
+  [
+   "Care propoziție are cuvintele în ordinea potrivită?",
+   "Toamna, rândunelele pleacă în țările calde.",
+   [
+    "Rândunelele toamna țările pleacă calde în.",
+    "În toamna rândunelele pleacă țările calde.",
+    "Pleacă calde rândunelele țările în toamna."
+   ],
+   "Ordinea dă sens.",
+   "🐦"
+  ],
+  [
+   "Care propoziție amestecată se poate repara mutând un singur cuvânt? „Pisica pe doarme pernă.”",
+   "mut „doarme” după „Pisica”",
+   [
+    "mut „pernă” la început",
+    "mut „Pisica” la sfârșit",
+    "scot cuvântul „pe”"
+   ],
+   "Pisica doarme pe pernă.",
+   "🐈"
+  ],
+  [
+   "Ce cuvânt trebuie mutat? „Tata mașina spală.”",
+   "spală, după Tata",
+   [
+    "mașina, la început",
+    "Tata, la sfârșit",
+    "niciunul"
+   ],
+   "Tata spală mașina.",
+   "🚗"
+  ],
+  [
+   "Ce cuvânt trebuie mutat? „Copiii fac un om zăpadă din.”",
+   "din, înainte de zăpadă",
+   [
+    "Copiii, la sfârșit",
+    "om, la început",
+    "fac, la început"
+   ],
+   "Copiii fac un om din zăpadă.",
+   "⛄"
+  ],
+  [
+   "Ce schimbare face sensul diferit? „Pisica prinde șoarecele.” → „Șoarecele prinde pisica.”",
+   "s-au schimbat locurile celor doi",
+   [
+    "s-a adăugat un cuvânt",
+    "s-a scos un cuvânt",
+    "nu s-a schimbat nimic"
+   ],
+   "Ordinea schimbă cine face.",
+   "🔄"
+  ],
+  [
+   "De ce „Dan aruncă mingea.” și „Mingea aruncă Dan.” nu spun același lucru?",
+   "ordinea schimbă cine face acțiunea",
+   [
+    "au alte cuvinte",
+    "au alt număr de cuvinte",
+    "una e mai lungă"
+   ],
+   "Ordinea contează.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt potrivit completează și face o propoziție de 4 cuvinte? „Vulpea … în pădure.”",
+   "trăiește",
+   [
+    "trăiește liniștită",
+    "zboară",
+    "înoată"
+   ],
+   "Vulpea-trăiește-în-pădure.",
+   "🦊"
+  ],
+  [
+   "Ce cuvânt lipsește ca să aibă sens? „Elevii … tema la matematică.”",
+   "fac",
+   [
+    "zboară",
+    "latră",
+    "înoată"
+   ],
+   "Elevii fac tema.",
+   "✏️"
+  ],
+  [
+   "Ce cuvânt lipsește? „Mama … florile din grădină.”",
+   "udă",
+   [
+    "latră",
+    "zboară",
+    "înoată"
+   ],
+   "Mama udă florile.",
+   "🌷"
+  ],
+  [
+   "Ce cuvânt lipsește? „Rândunelele … toamna.”",
+   "pleacă",
+   [
+    "înoată",
+    "latră",
+    "citesc"
+   ],
+   "Rândunelele pleacă toamna.",
+   "🐦"
+  ],
+  [
+   "Ce cuvânt nu se potrivește în propoziție? „Albina adună miere din castron.”",
+   "castron",
+   [
+    "Albina",
+    "adună",
+    "miere"
+   ],
+   "Albina adună din flori.",
+   "🐝"
+  ],
+  [
+   "Ce cuvânt nu se potrivește? „Bunica tricotează o mașină.”",
+   "mașină",
+   [
+    "Bunica",
+    "tricotează",
+    "o"
+   ],
+   "Bunica tricotează un fular.",
+   "🧶"
+  ],
+  [
+   "Ce cuvânt nu se potrivește? „Melcul aleargă repede.”",
+   "repede",
+   [
+    "Melcul",
+    "aleargă",
+    "încet"
+   ],
+   "Melcul merge încet.",
+   "🐌"
+  ],
+  [
+   "Câte cuvinte are propoziția „Mâine eu și Ana mergem la teatru.”?",
+   "7",
+   [
+    "6",
+    "5",
+    "8"
+   ],
+   "Mâine-eu-și-Ana-mergem-la-teatru.",
+   "🎭"
+  ],
+  [
+   "Câte cuvinte au împreună „Ana citește.” și „Dan scrie.”?",
+   "4",
+   [
+    "2",
+    "3",
+    "5"
+   ],
+   "2 + 2 = 4.",
+   "➕"
+  ],
+  [
+   "Cu câte cuvinte e mai lungă „Ion are un cățel.” decât „Ion râde.”?",
+   "cu 2",
+   [
+    "cu 1",
+    "cu 3",
+    "cu 4"
+   ],
+   "4 - 2 = 2.",
+   "➖"
+  ],
+  [
+   "Care propoziție are cu un cuvânt mai mult decât „Ploaia udă florile.”?",
+   "Ploaia udă florile albe.",
+   [
+    "Ploaia udă.",
+    "Ploaia udă florile.",
+    "Ploaia rece udă florile albe."
+   ],
+   "3 + 1 = 4 cuvinte.",
+   "🌧️"
+  ],
+  [
+   "Care propoziție are cu un cuvânt mai puțin decât „Tata spală mașina roșie.”?",
+   "Tata spală mașina.",
+   [
+    "Tata spală.",
+    "Tata spală mașina roșie.",
+    "Tata spală azi mașina roșie."
+   ],
+   "4 - 1 = 3 cuvinte.",
+   "🚗"
+  ],
+  [
+   "Câte cuvinte sunt pe locurile dinaintea cuvântului „mere” în „Bunicul culege mere.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Bunicul, culege: 2.",
+   "🍎"
+  ],
+  [
+   "Câte cuvinte sunt după cuvântul „are” în „Lia are o păpușă nouă.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "o, păpușă, nouă: 3.",
+   "🪆"
+  ],
+  [
+   "Ce cuvânt urmează după „Dan” în propoziția ordonată „aleargă / Dan / repede”?",
+   "aleargă",
+   [
+    "repede",
+    "Dan",
+    "parc"
+   ],
+   "Dan aleargă repede.",
+   "🏃"
+  ],
+  [
+   "Ce propoziție formezi cu cuvintele „cerul / e / albastru / și / senin”?",
+   "Cerul e albastru și senin.",
+   [
+    "Albastru și cerul e senin.",
+    "E cerul și albastru senin.",
+    "Cerul și e albastru senin."
+   ],
+   "Cerul e albastru și senin.",
+   "🌤️"
+  ],
+  [
+   "Ce propoziție formezi cu „primăvara / în / înfloresc / pomii / livadă”?",
+   "Primăvara înfloresc pomii în livadă.",
+   [
+    "Pomii în primăvara înfloresc livadă.",
+    "În înfloresc primăvara pomii livadă.",
+    "Livadă înfloresc în pomii primăvara."
+   ],
+   "Primăvara înfloresc pomii în livadă.",
+   "🌸"
+  ],
+  [
+   "Propoziția are întotdeauna 5 cuvinte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Poate avea 2, 3, 4 sau mai multe.",
+   "❌"
+  ],
+  [
+   "Dacă schimbăm ordinea cuvintelor, se poate schimba sensul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ordinea contează.",
+   "✅"
+  ],
+  [
+   "„Ana are mere.” și „Ana are mere roșii.” au același număr de cuvinte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "3 și 4 cuvinte.",
+   "❌"
+  ],
+  [
+   "„Pe”, „la”, „în” sunt și ele cuvinte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Le numărăm și pe ele.",
+   "✅"
+  ],
+  [
+   "Care propoziție spune cine, ce face și unde?",
+   "Ursul doarme în bârlog.",
+   [
+    "Ursul doarme.",
+    "Ursul e maro.",
+    "Doarme bine."
+   ],
+   "Cine: ursul, ce face: doarme, unde: în bârlog.",
+   "🐻"
+  ],
+  [
+   "Care propoziție spune cine, ce face și când?",
+   "Copiii se joacă după-amiaza.",
+   [
+    "Copiii se joacă în curte.",
+    "Copiii se joacă cu mingea.",
+    "Copiii veseli se joacă."
+   ],
+   "Când: după-amiaza.",
+   "🕒"
+  ],
+  [
+   "Ce cuvânt adaugi ca propoziția să spună și unde? „Peștii înoată …”",
+   "în râu",
+   [
+    "repede",
+    "liniștiți",
+    "azi"
+   ],
+   "Peștii înoată în râu.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt adaugi ca propoziția să spună și când? „Cocoșul cântă …”",
+   "dimineața",
+   [
+    "tare",
+    "în curte",
+    "frumos"
+   ],
+   "Cocoșul cântă dimineața.",
+   "🐓"
+  ],
+  [
+   "Câte propoziții sunt în „Ana citește. Dan desenează.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Două puncte, două propoziții.",
+   "2️⃣"
+  ],
+  [
+   "Câte cuvinte are a doua propoziție din „Ana citește. Dan desenează un cal.”?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "Dan-desenează-un-cal.",
+   "🐴"
+  ],
+  [
+   "Care e greșeala din „pisica doarme pe pernă”?",
+   "lipsesc litera mare și punctul",
+   [
+    "lipsește un cuvânt",
+    "ordinea e greșită",
+    "are prea multe cuvinte"
+   ],
+   "Pisica doarme pe pernă.",
+   "✏️"
+  ],
+  [
+   "Ce greșeală are propoziția „Mamagătește supă.”?",
+   "două cuvinte sunt lipite",
+   [
+    "lipsește litera mare de la început",
+    "lipsește punctul de la sfârșit",
+    "ordinea cuvintelor e greșită"
+   ],
+   "Lăsăm spațiu între cuvinte.",
+   "🍲"
+  ],
+  [
+   "Pune în ordine și numără: „joacă / se / copiii / afară”. Câte cuvinte are?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Copiii se joacă afară.",
+   "🧒"
+  ],
+  [
+   "Ce cuvânt e al treilea din propoziția ordonată: „se / copiii / joacă”?",
+   "joacă",
+   [
+    "copiii",
+    "se",
+    "afară"
+   ],
+   "Copiii se joacă.",
+   "🎲"
+  ],
+  [
+   "Ce cuvânt lipsește din ambele? „Pisica … lapte.” și „Câinele … apă.”",
+   "bea",
+   [
+    "latră",
+    "doarme",
+    "zboară"
+   ],
+   "Amândoi beau.",
+   "🥤"
+  ],
+  [
+   "Ce cuvânt lipsește din ambele? „Pasărea … sus.” și „Avionul … sus.”",
+   "zboară",
+   [
+    "înoată",
+    "latră",
+    "doarme"
+   ],
+   "Zboară sus.",
+   "✈️"
+  ],
+  [
+   "Care pereche de propoziții are același număr de cuvinte?",
+   "„Ana râde.” și „Dan cântă.”",
+   [
+    "„Ana râde.” și „Dan cântă tare.”",
+    "„Ana râde mult.” și „Dan cântă.”",
+    "„Ana râde.” și „Dan cântă la pian.”"
+   ],
+   "Ambele au 2.",
+   "⚖️"
+  ],
+  [
+   "Care e propoziția corectă din cuvintele „mănâncă / iepurele / un / morcov”?",
+   "Iepurele mănâncă un morcov.",
+   [
+    "Un iepurele mănâncă morcov.",
+    "Mănâncă un iepurele morcov.",
+    "Iepurele un morcov mănâncă."
+   ],
+   "Cine, ce face, ce.",
+   "🥕"
+  ]
+ ]
+}

@@ -254,9 +254,9 @@
    "Ce facem ca să ascultăm mai bine?",
    "închidem ochii și stăm liniștiți",
    [
-    "vorbim tare",
-    "batem din palme",
-    "fugim"
+    "vorbim tare cu toți colegii",
+    "batem din palme cât mai tare, toți odată",
+    "fugim prin curte și strigăm"
    ],
    "Liniștea ne ajută să auzim."
   ],
@@ -390,8 +390,8 @@
    "Ce ne odihnește urechile?",
    "sunetele liniștite ale naturii",
    [
-    "claxoanele multe",
-    "sirenele",
+    "claxoanele multe de pe stradă",
+    "sirenele ambulanțelor care trec",
     "frânele"
    ],
    "Sunetele naturii sunt adesea liniștite."
@@ -486,7 +486,7 @@
    "Ce înseamnă să fii detectiv de sunete?",
    "să afli lucruri ascultând",
    [
-    "să vorbești tare",
+    "să vorbești tare cu toată lumea",
     "să alergi",
     "să desenezi"
    ],
@@ -686,10 +686,10 @@
   ],
   [
    "De ce nu mergem pe stradă cu căștile foarte tare în urechi?",
-   "nu am mai auzi claxonul și sirenele",
+   "nu am mai auzi claxonul",
    [
-    "ne-ar fi frig",
-    "am vedea mai prost",
+    "ne-ar fi frig la urechi",
+    "am vedea mai prost strada",
     "e prea liniștit"
    ],
    "Sunetele străzii ne țin în siguranță."
@@ -698,7 +698,7 @@
    "Auzi un claxon chiar lângă tine. Ce faci?",
    "te oprești și te uiți atent",
    [
-    "alergi pe stradă",
+    "alergi pe stradă, fără să te uiți",
     "închizi ochii",
     "cânți"
    ],
@@ -846,10 +846,10 @@
   ],
   [
    "Ce face un bun detectiv de sunete?",
-   "ascultă cu atenție și ghicește unde e",
+   "ascultă cu atenție",
    [
     "vorbește tare",
-    "acoperă urechile",
+    "își acoperă urechile",
     "nu ascultă"
    ],
    "Ascultarea atentă ne spune multe."
@@ -888,8 +888,8 @@
    "Vlad aude „cip-cirip” și frunze foșnind. Unde se plimbă?",
    "prin parc sau prin pădure",
    [
-    "pe autostradă",
-    "în clasă, la test",
+    "pe autostradă, cu mașina",
+    "în clasă, la un test greu",
     "în metrou"
    ],
    "Sunete ale naturii."
@@ -1157,7 +1157,7 @@
    "a plecat de acasă, de la țară, la școală",
    [
     "a stat toată ziua în pădure, la cules",
-    "a dormit toată ziua în clasă, în bancă",
+    "a dormit toată ziua în clasă, în bancă, singur",
     "a stat acasă, lângă pârâu, toată ziua"
    ],
    "Sunetele arată locurile prin care trece."
@@ -1194,11 +1194,11 @@
   ],
   [
    "Sirena se aude întâi slab, apoi tare, apoi iar slab. Ce a făcut ambulanța?",
-   "s-a apropiat, a trecut pe lângă noi și s-a îndepărtat",
+   "s-a apropiat, a trecut și s-a îndepărtat",
    [
-    "a stat pe loc",
-    "doar s-a îndepărtat",
-    "doar s-a apropiat"
+    "a stat pe loc tot timpul",
+    "doar s-a îndepărtat de noi",
+    "doar s-a apropiat, apoi s-a oprit lângă noi"
    ],
    "Tare = aproape, slab = departe."
   ],
@@ -1236,7 +1236,7 @@
    "De ce e periculos să traversăm cu căștile în urechi, cu muzică tare?",
    "nu auzim claxonul și mașinile",
    [
-    "auzim mult prea bine strada",
+    "auzim mult prea bine toată strada",
     "vedem mai puțin semaforul",
     "nu e deloc periculos așa"
    ],
@@ -1264,11 +1264,11 @@
   ],
   [
    "Ce sunet e potrivit și pentru clasă, și pentru natură?",
-   "ciripitul păsărilor prin fereastra deschisă",
+   "ciripitul păsărilor",
    [
-    "claxonul",
-    "frânele",
-    "sirena"
+    "claxonul mașinilor grăbite",
+    "frânele autobuzului",
+    "sirena ambulanței"
    ],
    "Prin geam auzim și natura."
   ],
@@ -1609,11 +1609,11 @@
   ],
   [
    "Ce sunete spun că e iarnă la sat?",
-   "scârțâitul zăpezii sub pași și clopoțeii săniei",
+   "scârțâitul zăpezii și clopoțeii săniei",
    [
-    "greierii și cocoșul la miezul nopții",
-    "susurul pârâului vara",
-    "ciripitul primăverii"
+    "greierii care țârâie și cocoșul la miezul nopții",
+    "susurul pârâului cald, vara",
+    "ciripitul rândunelelor, primăvara"
    ],
    "Iarna are sunetele ei."
   ],
@@ -1629,7 +1629,7 @@
   ],
   [
    "Care e regula lecției?",
-   "fiecare loc are sunetele lui și le ascultăm cu atenție",
+   "fiecare loc are sunetele lui",
    [
     "toate locurile au aceleași sunete",
     "nu ascultăm nimic",

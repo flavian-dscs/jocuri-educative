@@ -711,20 +711,20 @@
   ],
   [
    "De ce numărăm în gând și nu cu voce tare?",
-   "ca să auzim muzica și să nu-i încurcăm pe alții",
+   "ca să auzim muzica și să nu-i încurcăm",
    [
-    "ca să nu știm câți pași am făcut",
+    "ca să nu mai știm câți pași am făcut până acum",
     "ca să ne grăbim mai tare decât muzica",
-    "ca să adormim ascultând muzica"
+    "ca să adormim ascultând muzica lină"
    ],
    "Numărăm liniștit."
   ],
   [
    "De ce trebuie ca toți să facă pași la fel de mari în cerc?",
-   "ca să ne mișcăm împreună și cercul să rămână rotund",
+   "ca să ne mișcăm împreună, în cerc rotund",
    [
-    "ca să câștige cine e mai repede",
-    "ca să obosim",
+    "ca să câștige cine ajunge primul la locul lui",
+    "ca să obosim mai repede",
     "ca să se rupă cercul"
    ],
    "Pașii egali ne țin împreună."
@@ -761,11 +761,11 @@
   ],
   [
    "De ce facem pași mici când ne învârtim în perechi?",
-   "ca să nu ne împiedicăm și să rămânem împreună",
+   "ca să nu ne împiedicăm",
    [
-    "ca să terminăm repede",
+    "ca să terminăm mai repede",
     "ca să ne despărțim",
-    "ca să cădem"
+    "ca să cădem pe jos"
    ],
    "Pași mici și egali."
   ],
@@ -813,9 +813,9 @@
    "Când dansăm în cerc, mergem cu toții...",
    "în aceeași direcție, în același timp",
    [
-    "fiecare în altă parte",
-    "unul înainte, altul înapoi",
-    "cine cum vrea"
+    "fiecare în altă parte, cum vrea el",
+    "unul înainte, altul înapoi, pe rând",
+    "cine cum vrea, fără să asculte muzica"
    ],
    "Altfel se rupe cercul."
   ],
@@ -977,8 +977,8 @@
    "Ce greșește un copil care, în perechi, se învârte cu pași uriași?",
    "poate să-l tragă și să-l împiedice pe partener",
    [
-    "dansează perfect, exact cum trebuie",
-    "trebuia să stea pe loc, nemișcat",
+    "dansează perfect, exact cum trebuie la dans",
+    "trebuia să stea pe loc, nemișcat, ca o statuie",
     "trebuia să strige numerele tare"
    ],
    "Pași mici și egali."
@@ -1137,10 +1137,10 @@
   ],
   [
    "Am făcut 4 pași la dreapta și doar 2 la stânga. Unde suntem?",
-   "puțin mai la dreapta decât la început",
+   "puțin mai la dreapta",
    [
     "exact la locul de pornire",
-    "puțin mai la stânga decât la început",
+    "puțin mai la stânga",
     "mult mai în față"
    ],
    "4 − 2 = 2 pași la dreapta."
@@ -1227,17 +1227,17 @@
   ],
   [
    "Ce s-ar întâmpla dacă fiecare copil din cerc ar număra altfel?",
-   "pașii n-ar mai fi împreună și cercul s-ar rupe",
+   "pașii n-ar mai fi împreună",
    [
     "cercul ar fi mai frumos și mai rotund",
-    "toți ar pași perfect deodată",
+    "toți ar păși perfect deodată",
     "nu s-ar întâmpla nimic"
    ],
    "Toți la fel."
   ],
   [
    "Un coleg spune: „Pot face pași cât de mari vreau.” Ce îi răspunzi?",
-   "pașii trebuie să fie egali cu ai celorlalți",
+   "pașii trebuie să fie egali",
    [
     "ai dreptate, oricât de mari",
     "fă-i și mai mari, uriași",
@@ -1279,7 +1279,7 @@
    "Care e ordinea întregului dans din lecție?",
    "dreapta–stânga, înainte–înapoi, cerc, perechi și plecăciune",
    [
-    "plecăciune, perechi, cerc, dreapta–stânga",
+    "plecăciune, perechi, cerc, apoi dreapta–stânga și înainte–înapoi",
     "perechi, plecăciune, apoi înainte–înapoi",
     "cerc, apoi dreapta, apoi plecăciune la început"
    ],
@@ -1457,11 +1457,11 @@
   ],
   [
    "Ce faci dacă partenerul tău de pereche se împiedică?",
-   "te oprești, îl ajuți și reluați pe bătaie",
+   "te oprești, îl ajuți și reluați",
    [
-    "râzi de el și pleci",
-    "îl tragi mai tare",
-    "continui singur"
+    "râzi de el și pleci din dans",
+    "îl tragi mai tare, să nu se oprească",
+    "continui singur, fără el"
    ],
    "Ne ajutăm."
   ],
@@ -1469,19 +1469,19 @@
    "Ce faci dacă colegul din cerc rămâne în urmă?",
    "îl aștepți și pășiți iar împreună",
    [
-    "îl lași în urmă și fugi",
-    "îi dai drumul la mână",
-    "strigi la el"
+    "îl lași în urmă și fugi mai departe cu cercul",
+    "îi dai drumul la mână și pleci",
+    "strigi la el să se grăbească"
    ],
    "Cercul rămâne întreg."
   ],
   [
    "Cum ai arăta unui frate mic ce sunt pașii egali?",
-   "bat din palme și fac câte un pas, la fel de mare, pe fiecare bătaie",
+   "bat din palme și fac câte un pas egal pe bătaie",
    [
-    "fac un pas uriaș și apoi unul mititel",
-    "fug repede prin cameră, fără ritm",
-    "stau nemișcat și cânt la tobă"
+    "fac un pas uriaș și apoi unul mititel, tot pe rând",
+    "fug repede prin cameră, fără niciun ritm",
+    "stau nemișcat și cânt la tobă, fără pași"
    ],
    "Un pas pe bătaie."
   ],
@@ -1497,9 +1497,9 @@
   ],
   [
    "Ce mișcare se potrivește cu „pășim și alăturăm”?",
-   "pas la dreapta, apoi piciorul stâng vine lângă",
+   "pas la dreapta, apoi stângul vine lângă",
    [
-    "pas la dreapta, apoi săritură înapoi",
+    "pas la dreapta, apoi o săritură mare înapoi",
     "pas uriaș, fără să alăturăm",
     "stăm pe un picior"
    ],
@@ -1543,7 +1543,7 @@
   ],
   [
    "Care e regula lecției?",
-   "pași la fel de mari, câte unul pe bătaie, numărați în gând",
+   "pași egali, câte unul pe bătaie",
    [
     "pași cât de mari vrem, când vrem",
     "doi pași pe bătaie, strigați tare",
@@ -1553,11 +1553,11 @@
   ],
   [
    "La o serbare, clasa dansează în cerc. Ce e cel mai important?",
-   "toți pășim egal, odată, ținându-ne de mână",
+   "toți pășim egal, ținându-ne de mână",
    [
-    "fiecare dansează altfel, cum vrea",
-    "cei mari fug înainte",
-    "nu ne ținem de mână"
+    "fiecare dansează altfel, cum vrea el",
+    "cei mari fug înainte, ceilalți rămân",
+    "nu ne ținem de mână, ca să fim liberi"
    ],
    "Cercul rămâne întreg."
   ],

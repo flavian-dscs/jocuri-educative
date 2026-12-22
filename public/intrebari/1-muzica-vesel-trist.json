@@ -664,7 +664,7 @@
   ],
   [
    "Cum seamănă muzica veselă și marșul?",
-   "amândouă au mișcări hotărâte, cu energie",
+   "amândouă au mișcări cu energie",
    [
     "amândouă sunt line, ca un leagăn",
     "amândouă sunt triste și încete",
@@ -686,7 +686,7 @@
    "Prin ce se deosebește muzica tristă de cea liniștită?",
    "la tristă pășim moale, la liniștită ne legănăm",
    [
-    "la tristă sărim, la liniștită pășim apăsat",
+    "la tristă sărim sus, la liniștită pășim apăsat",
     "la tristă mărșăluim, la liniștită alergăm",
     "nu se deosebesc deloc la mișcare"
    ],
@@ -696,7 +696,7 @@
    "Ce mișcare faci pe muzica liniștită?",
    "te legeni, ca bărcuța pe apă",
    [
-    "sari și te învârți repede",
+    "sari și te învârți repede, de bucurie",
     "pășești apăsat, ca soldații",
     "alergi prin toată clasa"
    ],
@@ -796,7 +796,7 @@
    "Ce se întâmplă dacă muzica se schimbă din liniștită în marș?",
    "trecem de la legănat la pași apăsați",
    [
-    "trecem de la pași la sărituri mari",
+    "trecem de la pași mici la sărituri mari",
     "trecem de la legănat la culcat",
     "rămânem la legănat"
    ],
@@ -868,11 +868,11 @@
   ],
   [
    "Ce animal se potrivește cu marșul?",
-   "rățuștele care merg în șir, apăsat",
+   "rățuștele care merg în șir",
    [
     "lebăda care plutește lin",
     "melcul care doarme",
-    "fluturele care zboară lin"
+    "fluturele care zboară lin, din floare în floare"
    ],
    "Pași în șir, ca la paradă."
   ],
@@ -880,7 +880,7 @@
    "Care e mișcarea pentru marș, spusă corect?",
    "genunchii sus, brațele balansate",
    [
-    "brațele moi, capul plecat",
+    "brațele moi, capul plecat, pași rari",
     "legănat lin",
     "învârtiri și sărituri"
    ],
@@ -910,7 +910,7 @@
    "Ce facem în pereche pe muzica veselă?",
    "ne prindem de mâini și ne învârtim",
    [
-    "stăm triști, cu brațele moi",
+    "stăm triști, cu brațele moi, pe loc",
     "pășim apăsat, ca soldații",
     "ne legănăm ca bărcuța"
    ],
@@ -1040,9 +1040,9 @@
    "Pe ce muzică s-ar mișca o frunză toamna?",
    "pe o muzică tristă sau liniștită",
    [
-    "pe un marș apăsat",
-    "pe o muzică de paradă",
-    "pe o muzică de alergare"
+    "pe un marș apăsat, de soldați",
+    "pe o muzică de paradă, cu tobe",
+    "pe o muzică de alergare și sărituri"
    ],
    "Frunza cade lin."
   ],
@@ -1078,7 +1078,7 @@
    "Ce greșește un copil care sare și se învârte pe un cântec de leagăn?",
    "mișcarea nu se potrivește cu muzica",
    [
-    "mișcarea e perfectă pentru leagăn",
+    "mișcarea e perfectă pentru un cântec de leagăn",
     "trebuia să sară mai sus",
     "trebuia să alerge"
    ],
@@ -1138,7 +1138,7 @@
   ],
   [
    "Muzica începe veselă, apoi devine tristă. Ce faci?",
-   "sari, apoi pășești încet, cu brațele moi",
+   "sari, apoi pășești încet",
    [
     "pășești încet, apoi sari",
     "sari tot timpul",
@@ -1158,9 +1158,9 @@
   ],
   [
    "Muzica e veselă, apoi se oprește brusc. Ce faci?",
-   "sari, apoi te oprești ca statuia",
+   "sari, apoi te oprești",
    [
-    "sari mai departe",
+    "sari mai departe, fără oprire",
     "pășești apăsat",
     "te legeni încet"
    ],
@@ -1188,7 +1188,7 @@
   ],
   [
    "Un copil pășește apăsat, dar cu capul plecat și brațele moi. De ce e greu de ghicit?",
-   "amestecă mișcări de marș cu mișcări triste",
+   "amestecă marșul cu mișcări triste",
    [
     "se mișcă perfect ca la marș",
     "se mișcă perfect ca la muzica veselă",
@@ -1250,7 +1250,7 @@
    "Marșul și muzica veselă pot avea amândouă tempo repede. Ce le deosebește la mișcare?",
    "la marș pășim apăsat, la vesel sărim ușor",
    [
-    "la marș ne legănăm, la vesel pășim moale",
+    "la marș ne legănăm lin, la vesel pășim moale",
     "la marș sărim, la vesel pășim apăsat",
     "nu se deosebesc deloc la mișcare"
    ],
@@ -1280,7 +1280,7 @@
    "Ce greșeală e aici: „Pe muzica tristă sărim și batem din palme.”",
    "pe muzica tristă pășim încet, cu brațele moi",
    [
-    "pe muzica tristă pășim apăsat, ca soldații",
+    "pe muzica tristă pășim apăsat, ca niște soldați",
     "pe muzica tristă ne învârtim repede",
     "pe muzica tristă alergăm"
    ],
@@ -1388,7 +1388,7 @@
   ],
   [
    "Care mișcare arată că ai înțeles un marș?",
-   "genunchii sus, pași apăsați, brațe balansate",
+   "genunchii sus, pași apăsați",
    [
     "brațe moi și pași rari, cu capul plecat",
     "legănat lin, cu ochii închiși",
@@ -1428,7 +1428,7 @@
   ],
   [
    "Muzica de dans liber poate fi de facturi diferite. Ce înseamnă?",
-   "de feluri diferite: veselă, tristă, liniștită, marș",
+   "de feluri diferite",
    [
     "doar veselă, mereu la fel",
     "doar tristă, mereu la fel",
@@ -1624,7 +1624,7 @@
   ],
   [
    "Ce face un copil care dansează potrivit muzicii?",
-   "își schimbă mișcarea când se schimbă muzica",
+   "își schimbă mișcarea după muzică",
    [
     "face aceeași mișcare pe orice muzică",
     "nu se mișcă deloc, niciodată",

@@ -19,9 +19,9 @@
    "Ce este corul?",
    "un grup care cântă împreună",
    [
-    "un singur copil",
-    "un instrument",
-    "o sală"
+    "un singur copil care cântă",
+    "un instrument cu multe clape",
+    "o sală mare de concert"
    ],
    "Corul cântă împreună același cântec."
   ],
@@ -59,8 +59,8 @@
    "Cum cântă solistul?",
    "clar și destul de tare",
    [
-    "în șoaptă, neclar",
-    "cu gura închisă",
+    "în șoaptă, abia auzit",
+    "cu gura închisă, fredonând",
     "țipând"
    ],
    "Așa îl aude toată sala."
@@ -327,7 +327,7 @@
    "Cine poate fi solist la ora de muzică?",
    "oricare copil, pe rând",
    [
-    "doar învățătoarea",
+    "doar învățătoarea clasei",
     "doar cel mai înalt",
     "nimeni"
    ],
@@ -424,9 +424,9 @@
    "Ce înseamnă să cântăm pe rând?",
    "întâi o grupă, apoi cealaltă",
    [
-    "toți deodată",
+    "toți deodată, cât mai tare",
     "nimeni",
-    "fiecare când vrea"
+    "fiecare când vrea el, oricând"
    ],
    "Pe rând, ca la o discuție."
   ],
@@ -484,9 +484,9 @@
    "Ce faci dacă îți tremură vocea în fața clasei?",
    "respiri adânc și începi",
    [
-    "pleci",
-    "plângi",
-    "strigi"
+    "pleci repede din clasă",
+    "plângi și te ascunzi",
+    "strigi ca să nu se audă"
    ],
    "Emoția trece când începi."
   ],

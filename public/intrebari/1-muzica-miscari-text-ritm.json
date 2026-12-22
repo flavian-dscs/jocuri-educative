@@ -124,9 +124,9 @@
    "Ce ne spune ritmul?",
    "cum ne mișcăm: rar sau repede",
    [
-    "ce mișcare facem",
-    "ce cuvânt spunem",
-    "ce culoare are"
+    "ce mișcare facem cu brațele",
+    "ce cuvânt spunem la final",
+    "ce culoare au hainele noastre"
    ],
    "Ritmul spune cum."
   ],
@@ -416,7 +416,7 @@
    "Ce facem în jocul „Barza și broaștele”?",
    "ne mișcăm ca barza sau ca broaștele",
    [
-    "stăm la bancă și scriem",
+    "stăm la bancă și scriem în caiet, cuminți",
     "citim o carte",
     "desenăm un soare"
    ],
@@ -1313,7 +1313,7 @@
    "la soare facem cerc cu brațele, sus",
    [
     "la soare ne legănăm, ca vântul",
-    "la soare coborâm degetele",
+    "la soare coborâm degetele, ca ploaia",
     "nu e nicio greșeală aici"
    ],
    "Soarele e sus."
@@ -1340,11 +1340,11 @@
   ],
   [
    "Un coleg spune: „Pot face orice mișcare, oricum.” Ce îi răspunzi?",
-   "mișcarea trebuie să se potrivească textului și ritmului",
+   "mișcarea se potrivește cu textul și ritmul",
    [
-    "ai dreptate, orice mișcare e bună",
-    "trebuie să stai mereu nemișcat",
-    "trebuie să faci ce face vecinul"
+    "ai dreptate, orice mișcare e bună, oricum ai vrea",
+    "trebuie să stai mereu nemișcat, la bancă",
+    "trebuie să faci exact ce face vecinul tău"
    ],
    "Liber, dar potrivit."
   ],
@@ -1370,11 +1370,11 @@
   ],
   [
    "Ce mișcare ai face pe un vers nou: „Luna doarme sus”?",
-   "brațele sus, apoi capul lăsat, ca în somn",
+   "brațele sus, apoi capul lăsat",
    [
-    "sărituri mari și repezi",
+    "sărituri mari și repezi, ca broasca",
     "pași apăsați de soldat",
-    "alergare prin clasă"
+    "alergare prin toată clasa"
    ],
    "Sus și somn."
   ],
@@ -1430,9 +1430,9 @@
   ],
   [
    "Ce faci dacă toba bate repede, dar textul spune „floarea crește-un pic”?",
-   "cresc din ghemuit, cu mișcări mici și dese",
+   "cresc din ghemuit, cu mișcări mici",
    [
-    "fac pași mari, ca elefantul",
+    "fac pași mari și grei, ca elefantul",
     "mă culc pe podea",
     "fac cerc cu brațele"
    ],
@@ -1509,7 +1509,7 @@
    "am merge mai departe, deși toba tace",
    [
     "ne-am opri exact la timp",
-    "am face cerc cu brațele",
+    "am face cerc cu brațele, ca la soare mare",
     "am cânta mai frumos"
    ],
    "Pauza ne oprește."
@@ -1566,11 +1566,11 @@
   ],
   [
    "Care e regula lecției?",
-   "textul ne spune ce mișcare facem, iar ritmul ne spune cum",
+   "textul spune ce facem, ritmul spune cum",
    [
     "ritmul ne spune ce cuvânt spunem",
-    "textul ne spune cât de repede",
-    "nu ascultăm nici textul, nici ritmul"
+    "textul ne spune cât de repede mergem",
+    "nu ascultăm nici textul, nici ritmul tobei"
    ],
    "Rar sau repede."
   ],

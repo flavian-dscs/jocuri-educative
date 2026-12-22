@@ -129,11 +129,11 @@
   ],
   [
    "Cu ce batem în toba din cutie?",
-   "cu palma sau cu o lingură de lemn",
+   "cu palma sau cu o lingură",
    [
     "cu un cuțit ascuțit",
     "cu un borcan de sticlă",
-    "cu o conservă"
+    "cu o conservă tăiată, de metal"
    ],
    "Palma și lingura de lemn sunt sigure.",
    "🥄"
@@ -192,7 +192,7 @@
    "Ce putem pune în maracas, în loc de orez?",
    "pietricele sau nasturi",
    [
-    "apă sau suc",
+    "apă sau suc de portocale",
     "nisip ud și noroi",
     "nimic, îl lăsăm gol"
    ],
@@ -274,19 +274,19 @@
    "Ce lucruri putem refolosi pentru instrumente?",
    "cutii de carton și sticle de plastic",
    [
-    "borcane sparte și cioburi",
-    "conserve tăioase",
-    "capace cu margini ascuțite"
+    "borcane sparte și cioburi de sticlă",
+    "conserve tăioase, de metal",
+    "capace cu margini ascuțite, de metal"
    ],
    "Materiale sigure."
   ],
   [
    "Ce facem din tuburi de carton?",
-   "instrumente, ca un maracas sau un fluier de jucărie",
+   "instrumente, ca un maracas",
    [
-    "supă pentru prânz",
-    "haine de iarnă",
-    "cioburi"
+    "supă caldă pentru prânz",
+    "haine groase pentru iarnă",
+    "pâine din carton, de mâncat"
    ],
    "Tubul se poate refolosi.",
    "🧻"
@@ -305,7 +305,7 @@
    "Cum cântăm cu instrumentele noastre lângă voci?",
    "încet, ca să se audă vocile",
    [
-    "foarte tare, peste voci",
+    "foarte tare, peste vocile tuturor",
     "strigând peste toți",
     "fără să ascultăm"
    ],
@@ -325,7 +325,7 @@
    "Ce face un adult când facem jucăriile?",
    "ne ajută cu foarfeca și banda",
    [
-    "ne ia jucăriile",
+    "ne ia jucăriile și le duce acasă",
     "pleacă din cameră",
     "ne lasă singuri cu foarfeca"
    ],
@@ -473,7 +473,7 @@
    "Ce înseamnă „materiale refolosibile”?",
    "lucruri care pot fi folosite din nou",
    [
-    "lucruri care se aruncă imediat",
+    "lucruri care se aruncă imediat la gunoi",
     "lucruri noi din magazin",
     "lucruri care nu există"
    ],
@@ -493,9 +493,9 @@
    "Ce face orezul în sticla închisă când o scuturăm?",
    "se lovește și foșnește",
    [
-    "se topește",
+    "se topește ca gheața",
     "se transformă în apă",
-    "tace mereu"
+    "tace mereu, fără sunet"
    ],
    "Așa sună maracasul."
   ],
@@ -511,7 +511,7 @@
   ],
   [
    "Ce fel de capace nu folosim?",
-   "capace de metal cu margini tăioase",
+   "capace de metal, tăioase",
    [
     "capace de plastic, întregi",
     "dopuri de plastic, curate",
@@ -1130,7 +1130,7 @@
   ],
   [
    "Care e ordinea bună la maracas?",
-   "spălăm sticla, punem orez, închidem, adultul lipește",
+   "spălăm, punem orez, închidem, adultul lipește",
    [
     "lipim capacul, punem orez, apoi spălăm sticla",
     "punem orez, spargem sticla, apoi lipim capacul",
@@ -1140,7 +1140,7 @@
   ],
   [
    "Care e ordinea bună la chitară?",
-   "luăm o cutie, adultul o taie, întindem elastice, ciupim",
+   "luăm cutia, adultul o taie, punem elastice, ciupim",
    [
     "ciupim cutia, apoi întindem elasticele, apoi o tăiem",
     "tăiem singuri cutia cu cuțitul, apoi ciupim",
@@ -1192,8 +1192,8 @@
    "Cum faci ca maracasul să sune mai încet?",
    "pui mai puține boabe sau nisip fin",
    [
-    "pui pietre mari și multe",
-    "îl lovești tare de masă",
+    "pui pietre mari și multe înăuntru",
+    "îl lovești tare de masă, de câteva ori",
     "scoți capacul și îl scuturi"
    ],
    "Mai puțin, mai fin = mai încet."
@@ -1202,8 +1202,8 @@
    "Ce greșeală e aici: „Facem maracasul dintr-un borcan de sticlă.”",
    "folosim o sticlă de plastic, nu de sticlă",
    [
-    "folosim o conservă tăiată, nu borcan",
-    "folosim un pahar de cristal, nu borcan",
+    "folosim o conservă tăiată, nu un borcan",
+    "folosim un pahar de cristal, nu un borcan",
     "nu e nicio greșeală în propoziție"
    ],
    "Sticla se poate sparge."
@@ -1230,7 +1230,7 @@
   ],
   [
    "Ce greșeală e aici: „Elasticul moale sună cel mai înalt.”",
-   "elasticul cel mai întins sună cel mai înalt",
+   "cel mai întins sună cel mai înalt",
    [
     "elasticul moale nu sună deloc, niciodată",
     "toate elasticele sună exact la fel",
@@ -1390,7 +1390,7 @@
   ],
   [
    "Un coleg vrea să folosească un capac de conservă. Ce îi spui?",
-   "marginile tăioase te pot răni, alegem plastic",
+   "marginile tăioase te pot răni",
    [
     "e foarte bun, folosește-l chiar acum, repede",
     "pune două capace, ca să sune și mai tare",
@@ -1400,11 +1400,11 @@
   ],
   [
    "Un coleg vrea să pună nisip ud în maracas. Ce problemă apare?",
-   "nisipul ud se lipește și nu mai foșnește",
+   "nisipul ud se lipește și nu foșnește",
    [
     "sună ca o tobă mare, foarte tare",
     "sună mult mai tare decât pietrele",
-    "nu e nicio problemă cu nisipul ud"
+    "nu e nicio problemă cu nisipul ud, e bun"
    ],
    "Folosim lucruri uscate."
   ],
@@ -1488,7 +1488,7 @@
    "De ce e bine să lucrăm cu un adult alături?",
    "ne ajută cu uneltele și ne ține în siguranță",
    [
-    "ne face toată treaba în locul nostru",
+    "ne face toată treaba în locul nostru, singur",
     "ne ia instrumentele și le duce acasă",
     "ne interzice să cântăm cu instrumentele"
    ],
@@ -1566,9 +1566,9 @@
   ],
   [
    "Care e regula lecției?",
-   "din lucruri refolosite facem instrumente, în siguranță, cu un adult",
+   "facem instrumente din lucruri refolosite, cu un adult",
    [
-    "din cioburi facem instrumente, singuri, fără adult",
+    "din cioburi facem instrumente, singuri, fără niciun adult",
     "aruncăm tot ce e vechi, fără să refolosim nimic",
     "cumpărăm mereu instrumente noi, din magazin"
    ],

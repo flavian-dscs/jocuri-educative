@@ -39,7 +39,7 @@
    "Cum sună ti-ti?",
    "două sunete repezi",
    [
-    "un sunet lung",
+    "un sunet lung, întins",
     "o pauză",
     "trei sunete lente"
    ],
@@ -50,8 +50,8 @@
    "un sunet pe o bătaie",
    [
     "două sunete repezi",
-    "o pauză",
-    "trei sunete"
+    "o pauză, fără sunet",
+    "trei sunete pe o bătaie"
    ],
    "Ta = un sunet pe o bătaie."
   ],
@@ -167,7 +167,7 @@
    "Ce înseamnă „pe loc”?",
    "chiar acum, fără pregătire",
    [
-    "mâine",
+    "mâine, după ce ne pregătim",
     "după ce citim o carte",
     "anul viitor"
    ],
@@ -207,7 +207,7 @@
    "Ce putem inventa când improvizăm?",
    "ritmuri și mici melodii",
    [
-    "case și mașini",
+    "case și mașini de jucărie",
     "povești scrise",
     "desene"
    ],
@@ -257,7 +257,7 @@
    "Ce înseamnă „sus, sus, jos”?",
    "două sunete sus, apoi unul jos",
    [
-    "trei sunete jos",
+    "trei sunete jos, unul după altul",
     "un sunet sus",
     "nimic"
    ],
@@ -404,7 +404,7 @@
    "sunete care urcă și coboară",
    [
     "o pauză lungă",
-    "o bătaie din picior",
+    "o bătaie puternică din picior, pe podea",
     "un desen"
    ],
    "Sunetele sus și jos fac melodia."
@@ -731,9 +731,9 @@
    "Ce face o melodie ca la cuc?",
    "sare de la un sunet sus la unul jos",
    [
-    "ține un singur sunet",
-    "are zece sunete",
-    "nu are sunete"
+    "ține un singur sunet, lung și drept",
+    "are zece sunete diferite, toate sus",
+    "nu are deloc sunete"
    ],
    "Două sunete: sus și jos."
   ],
@@ -761,7 +761,7 @@
    "Ce faci dacă ritmul tău inventat a ieșit altfel decât ai vrut?",
    "e în regulă, încerci din nou",
    [
-    "renunți pentru totdeauna",
+    "renunți pentru totdeauna la muzică",
     "plângi și pleci din cerc",
     "strigi la colegii tăi"
    ],
@@ -772,7 +772,7 @@
    "ca ritmul nostru să meargă cu ea",
    [
     "ca s-o oprim de tot, repede",
-    "ca s-o acoperim cu palmele tare",
+    "ca s-o acoperim cu palmele, foarte tare",
     "ca s-o uităm până la final"
    ],
    "Inventăm pe bătaia egală."
@@ -875,7 +875,7 @@
    "În grup, un copil inventează. Ceilalți...",
    "țin bătaia egală, fără să se oprească",
    [
-    "inventează și ei, toți deodată",
+    "inventează și ei, toți deodată, altceva",
     "tac și se uită pe geam",
     "pleacă"
    ],
@@ -885,7 +885,7 @@
    "Ce te ajută să nu te pierzi când improvizezi?",
    "bătaia egală pe care o țin colegii",
    [
-    "strigătele colegilor",
+    "strigătele colegilor din jurul tău",
     "liniștea totală",
     "o pauză lungă"
    ],
@@ -915,9 +915,9 @@
    "Care NU e un exemplu de improvizație?",
    "repeți exact un cântec învățat",
    [
-    "inventezi un ritm",
+    "inventezi un ritm nou, pe loc",
     "cânți numele pe două sunete",
-    "răspunzi cu un ritm nou"
+    "răspunzi cu un ritm nou, inventat"
    ],
    "Repetarea nu e inventare."
   ],
@@ -1045,7 +1045,7 @@
    "Ce poți face dacă nu știi ce ritm să inventezi?",
    "încerci ceva simplu, cu ta și ti-ti",
    [
-    "renunți și nu mai bați deloc",
+    "renunți și nu mai bați deloc din palme",
     "strigi că nu știi și pleci",
     "copiezi un coleg, mereu"
    ],

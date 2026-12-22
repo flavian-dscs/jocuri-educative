@@ -36,7 +36,7 @@
    "pantomima",
    [
     "fotbalul",
-    "cititul"
+    "cititul cu voce"
    ],
    "La pantomimă arătăm prin gesturi."
   ],
@@ -52,7 +52,7 @@
    "Gimnastica pe muzică o facem...",
    "în ritmul cântecului",
    [
-    "fără muzică",
+    "fără muzică, în liniște",
     "fiecare cum vrea"
    ],
    "Ne mișcăm după muzică."
@@ -98,8 +98,8 @@
    "Ne prefacem că ne spălăm pe dinți. Ce arătăm?",
    "spălatul pe dinți",
    [
-    "mâncatul",
-    "cântatul"
+    "mâncatul unei supe",
+    "cântatul la pian"
    ],
    "Gesturile arată periuța.",
    "🪥"
@@ -173,8 +173,8 @@
    "Ce face barza ca să stea?",
    "stă într-un picior",
    [
-    "stă pe cap",
-    "stă culcată"
+    "stă pe cap, invers",
+    "stă culcată pe spate"
    ],
    "Barza doarme chiar într-un picior.",
    "🦩"
@@ -192,7 +192,7 @@
    "Cine ghicește ce facem la pantomimă?",
    "colegii",
    [
-    "nimeni",
+    "nimeni din sală",
     "mingea"
    ],
    "Ceilalți ghicesc."
@@ -270,8 +270,8 @@
    "Ce e ritmul?",
    "bătăile muzicii",
    [
-    "culoarea",
-    "mirosul"
+    "culoarea cântecului",
+    "mirosul sălii"
    ],
    "Ritmul e ca bătăile inimii cântecului."
   ],
@@ -383,8 +383,8 @@
    "Ce folosim la pantomimă?",
    "mâinile și corpul",
    [
-    "vocea",
-    "creioanele"
+    "vocea și cuvintele",
+    "creioanele colorate"
    ],
    "Corpul arată acțiunea."
   ],
@@ -410,8 +410,8 @@
    "Jocul „Statuile”: când tace muzica, noi...",
    "stăm nemișcați",
    [
-    "dansăm",
-    "fugim"
+    "dansăm mai tare",
+    "fugim prin sală"
    ],
    "Stăm ca statuile."
   ],
@@ -510,8 +510,8 @@
    "Ce face un mim?",
    "gesturi fără cuvinte",
    [
-    "cântă tare",
-    "citește"
+    "cântă tare la microfon",
+    "citește povești"
    ],
    "Mimul vorbește prin gesturi."
   ]
@@ -521,8 +521,8 @@
    "Cum facem gimnastica pe muzică?",
    "în ritmul cântecului",
    [
-    "fiecare cum vrea",
-    "fără să ascultăm"
+    "fiecare cum vrea el",
+    "fără să ascultăm muzica"
    ],
    "Ascultăm muzica și ne mișcăm în ritm."
   ],
@@ -531,7 +531,7 @@
    "ne potrivim cu ea",
    [
     "e prea târziu",
-    "nu ne place"
+    "nu ne place deloc muzica"
    ],
    "Mișcarea urmează muzica."
   ],
@@ -539,8 +539,8 @@
    "Muzica devine rapidă. Ce schimbăm?",
    "ne mișcăm repede",
    [
-    "ne oprim",
-    "ne culcăm"
+    "ne oprim pe loc",
+    "ne culcăm pe jos"
    ],
    "Muzica rapidă cere mișcare rapidă."
   ],
@@ -548,8 +548,8 @@
    "Muzica devine lentă. Ce schimbăm?",
    "ne mișcăm încet",
    [
-    "sărim tare",
-    "alergăm"
+    "sărim tare în sus",
+    "alergăm prin sală"
    ],
    "Muzica lentă cere mișcare lentă."
   ],
@@ -566,8 +566,8 @@
    "Ce ne ajută să stăm mai mult într-un picior?",
    "brațele lateral",
    [
-    "ochii închiși",
-    "să vorbim"
+    "ochii închiși strâns",
+    "să vorbim tare"
    ],
    "Brațele lateral ne echilibrează."
   ],
@@ -576,7 +576,7 @@
    "înainte, într-un punct",
    [
     "în sus, la tavan",
-    "ne învârtim"
+    "ne învârtim mereu în cerc"
    ],
    "Un punct fix în față ne ajută."
   ],
@@ -634,7 +634,7 @@
    "somnoros",
    [
     "supărat",
-    "flămând"
+    "înfometat"
    ],
    "Căscatul arată că e somnoros."
   ],
@@ -679,7 +679,7 @@
    "Colegul pedalează în aer. Ce arată?",
    "bicicleta",
    [
-    "barca",
+    "barca cu vele",
     "avionul"
    ],
    "Picioarele pedalează.",
@@ -718,8 +718,8 @@
    "Cu eșarfa facem...",
    "valuri în aer",
    [
-    "gălăgie",
-    "mâncare"
+    "gălăgie mare",
+    "mâncare pentru pisică"
    ],
    "Eșarfa face valuri frumoase."
   ],
@@ -727,7 +727,7 @@
    "Ce nu e obiect de gimnastică?",
    "farfuria",
    [
-    "cercul",
+    "cercul de gimnastică",
     "mingea"
    ],
    "Farfuria nu e pentru sport."
@@ -736,7 +736,7 @@
    "Ce înseamnă „toți deodată”?",
    "în același timp",
    [
-    "pe rând",
+    "pe rând, unul câte unul",
     "niciodată"
    ],
    "Ne mișcăm împreună, în același timp."
@@ -754,8 +754,8 @@
    "Dansăm ca frunzele toamna. Cum ne mișcăm?",
    "ușor, rotindu-ne",
    [
-    "țeapăn",
-    "tropăind"
+    "țeapăn, ca un băț",
+    "tropăind tare"
    ],
    "Frunzele cad ușor și se rotesc.",
    "🍂"
@@ -774,7 +774,7 @@
    "Dansăm ca ursul. Cum?",
    "greu, legănat",
    [
-    "foarte ușor",
+    "foarte ușor, în vârfuri",
     "zburând"
    ],
    "Ursul pășește greu.",
@@ -821,8 +821,8 @@
    "Ce înseamnă pantomimă?",
    "povestim prin gesturi",
    [
-    "cântăm",
-    "citim cu voce"
+    "cântăm un cântec tare",
+    "citim cu voce tare"
    ],
    "Pantomima e poveste fără cuvinte."
   ],
@@ -848,8 +848,8 @@
    "De ce stăm la distanță la gimnastică?",
    "să nu ne lovim",
    [
-    "să nu vedem",
-    "să nu auzim"
+    "să nu vedem nimic",
+    "să nu auzim muzica"
    ],
    "Cu brațele întinse avem nevoie de loc."
   ],
@@ -956,8 +956,8 @@
    "Ce faci dacă greșești pasul?",
    "continui zâmbind",
    [
-    "plec",
-    "plâng"
+    "plec supărat acasă",
+    "plâng în colț"
    ],
    "Continuăm, nu e nimic."
   ],
@@ -1015,7 +1015,7 @@
    "Ce lipsește? Echilibru, gimnastică pe muzică, ...",
    "pantomimă",
    [
-    "fotbal",
+    "fotbal pe teren",
     "citit"
    ],
    "Lecția are trei părți: echilibru, muzică, pantomimă."
@@ -1069,8 +1069,8 @@
    "Mihai dansează cum vrea, nu în ritm. Ce schimbă?",
    "ascultă ritmul",
    [
-    "se oprește",
-    "strigă"
+    "se oprește de tot",
+    "strigă tare"
    ],
    "Ne mișcăm în ritmul muzicii."
   ],
@@ -1078,8 +1078,8 @@
    "Ioana vorbește la pantomimă. Ce greșește?",
    "trebuie gesturi",
    [
-    "nimic",
-    "e prea încet"
+    "nimic, e foarte bine",
+    "vorbește prea încet"
    ],
    "La pantomimă doar gesturi."
   ],
@@ -1087,8 +1087,8 @@
    "Dan stă ca barza și privește în tavan. Ce schimbă?",
    "privește înainte",
    [
-    "închide ochii",
-    "se învârte"
+    "închide ochii strâns",
+    "se învârte pe loc"
    ],
    "Privirea fixă în față ajută echilibrul."
   ],
@@ -1105,7 +1105,7 @@
    "Colegul mimează: sapă, pune sămânța, udă. Ce face?",
    "plantează",
    [
-    "gătește",
+    "gătește supă",
     "înoată"
    ],
    "Plantăm o floare.",
@@ -1115,7 +1115,7 @@
    "Colegul mimează: bate ouă, pune în tavă. Ce face?",
    "o prăjitură",
    [
-    "o casă",
+    "o casă de lemn",
     "o barcă"
    ],
    "Gătim o prăjitură.",
@@ -1185,7 +1185,7 @@
    "Colegul mimează că urcă și ține ceva pe umăr. Ce poate fi?",
    "un rucsac",
    [
-    "un pește",
+    "un pește mare",
     "o pisică"
    ],
    "Ducem rucsacul la munte.",
@@ -1204,7 +1204,7 @@
    "Ce te ajută să stai mai mult ca barza?",
    "un punct fix în față",
    [
-    "să vorbești",
+    "să vorbești cu colegii",
     "să te uiți în jos"
    ],
    "Privirea fixă ne ajută."
@@ -1222,8 +1222,8 @@
    "De ce e gimnastica pe muzică ca o echipă?",
    "ne mișcăm la fel",
    [
-    "fiecare singur",
-    "ne certăm"
+    "fiecare e singur",
+    "ne certăm între noi"
    ],
    "Toți facem aceleași mișcări."
   ],
@@ -1321,8 +1321,8 @@
    "Care e cu ritm?",
    "gimnastica pe muzică",
    [
-    "pantomima",
-    "echilibrul"
+    "pantomima fără sunet",
+    "echilibrul ca barza"
    ],
    "Gimnastica pe muzică urmează ritmul."
   ],
@@ -1339,8 +1339,8 @@
    "Muzica e prea tare și ne doare urechile. Ce facem?",
    "spunem profesorului",
    [
-    "strigăm",
-    "plecăm"
+    "strigăm mai tare decât ea",
+    "plecăm din sală"
    ],
    "Profesorul dă muzica mai încet."
   ],
@@ -1358,7 +1358,7 @@
    "legănare lentă",
    [
     "sărituri mari",
-    "alergare"
+    "alergare rapidă"
    ],
    "Cântecul de leagăn e lent."
   ],
@@ -1394,8 +1394,8 @@
    "Ce pas lipsește? Ascult muzica, ..., mă mișc.",
    "prind ritmul",
    [
-    "mă culc",
-    "plec"
+    "mă culc pe jos",
+    "plec din sală"
    ],
    "Întâi ascultăm, apoi prindem ritmul."
   ],
@@ -1413,7 +1413,7 @@
    "fac semn cu mâna",
    [
     "dau din umeri",
-    "închid ochii"
+    "închid ochii strâns"
    ],
    "Mâna cheamă spre noi."
   ],
@@ -1422,7 +1422,7 @@
    "ridic din umeri",
    [
     "bat din palme",
-    "sar"
+    "sar într-un picior"
    ],
    "Ridicăm din umeri."
   ],

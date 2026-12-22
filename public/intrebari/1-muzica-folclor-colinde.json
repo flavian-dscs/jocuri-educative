@@ -92,7 +92,7 @@
    "Ce face podul la sfârșitul cântecului?",
    "coboară brațele și prinde un copil",
    [
-    "se dărâmă de tot",
+    "se dărâmă de tot și cade peste toți copiii",
     "pleacă acasă",
     "sare în sus"
    ],
@@ -174,7 +174,7 @@
    "Cum se cântă colindul?",
    "rar, frumos și cu voce caldă",
    [
-    "repede și strigat",
+    "repede și strigat, cât mai tare",
     "în șoaptă, neclar",
     "cu gura închisă"
    ],
@@ -224,9 +224,9 @@
    "Ce facem cu comoara cântecelor?",
    "o învățăm și o dăm mai departe",
    [
-    "o uităm repede",
-    "o ascundem",
-    "o aruncăm"
+    "o uităm repede, după o zi",
+    "o ascundem bine într-o cutie",
+    "o aruncăm, că e veche și urâtă"
    ],
    "Așa ajunge la alți copii."
   ],
@@ -274,11 +274,11 @@
   ],
   [
    "Ce e „lada cu comori” a copiilor?",
-   "cântecele de joacă, numărătorile și colindele",
+   "cântecele, numărătorile și colindele",
    [
-    "un cufăr cu bani de aur",
-    "o cutie cu jucării noi",
-    "un sertar cu caiete"
+    "un cufăr cu bani de aur și bijuterii",
+    "o cutie cu jucării noi din magazin",
+    "un sertar cu caiete și creioane"
    ],
    "Comoara noastră muzicală."
   ],
@@ -297,9 +297,9 @@
    "Ce copil iese sau începe jocul la numărătoare?",
    "cel la care se oprește numărătoarea",
    [
-    "cel mai înalt copil",
-    "cel care strigă primul",
-    "cel care fuge"
+    "cel mai înalt copil din grupă",
+    "cel care strigă primul, cel mai tare",
+    "cel care fuge cel mai repede"
    ],
    "Așa e drept."
   ],
@@ -435,9 +435,9 @@
    "Ce face mâna la numărătoare?",
    "arată spre alt copil la fiecare bătaie",
    [
-    "bate din palme la final",
-    "stă în buzunar",
-    "ascunde ochii"
+    "bate din palme doar la final",
+    "stă ascunsă în buzunar tot timpul",
+    "acoperă ochii, ca la de-a v-ați ascunselea"
    ],
    "O bătaie, un copil."
   ],
@@ -513,9 +513,9 @@
    "Ce faci dacă numărătoarea se oprește la tine?",
    "începi jocul sau ieși, după reguli",
    [
-    "plângi și pleci",
-    "te superi pe toți",
-    "strigi că nu e drept"
+    "plângi și pleci acasă, supărat",
+    "te superi pe toți și nu mai joci",
+    "strigi că nu e drept și te certi cu ei"
    ],
    "Așa e regula numărătorii."
   ],
@@ -635,11 +635,11 @@
   ],
   [
    "De ce se numesc „folclorul copiilor”?",
-   "copiii le-au învățat unii de la alții, de sute de ani",
+   "copiii le-au învățat unii de la alții",
    [
     "le-a scris un singur om, anul trecut",
-    "le-au inventat roboții",
-    "sunt doar în cărți noi"
+    "le-au inventat roboții de la fabrică",
+    "sunt doar în cărțile noi de la librărie"
    ],
    "Folclor = trecut din om în om."
   ],
@@ -657,9 +657,9 @@
    "Ce rol are bătaia egală la numărătoare?",
    "ne arată când mutăm mâna la alt copil",
    [
-    "ne arată când ne culcăm",
-    "ne arată cât e ceasul",
-    "nu are niciun rol"
+    "ne arată când ne culcăm seara",
+    "ne arată cât e ceasul pe perete",
+    "nu are niciun rol, putem număra cum vrem"
    ],
    "O bătaie, un copil."
   ],
@@ -737,7 +737,7 @@
    "Ce greșește un copil care strigă colindul?",
    "colindul se cântă frumos, cu voce caldă",
    [
-    "colindul se cântă în șoaptă",
+    "colindul se cântă în șoaptă, abia auzit",
     "colindul se cântă vara",
     "colindul se spune fără melodie"
    ],
@@ -747,7 +747,7 @@
    "Ce greșește un copil care fuge din șir la Podul de piatră?",
    "trebuia să treacă în șir pe sub pod",
    [
-    "trebuia să facă el podul",
+    "trebuia să facă el podul cu brațele",
     "trebuia să cânte un colind",
     "trebuia să stea la bancă"
    ],
@@ -871,7 +871,7 @@
    "Cine poate învăța cântecele folclorului?",
    "toți copiii, de la bunici și prieteni",
    [
-    "doar cei mari, din cărți groase",
+    "doar cei mari, din cărți groase de muzică",
     "doar muzicienii de la radio",
     "nimeni, sunt secrete"
    ],
@@ -960,11 +960,11 @@
   ],
   [
    "Ce se întâmplă cu copilul prins de pod?",
-   "iese din șir sau intră în pod, după reguli",
+   "iese din șir sau intră în pod",
    [
     "pleacă acasă supărat",
-    "e certat de toți",
-    "nu se mai joacă niciodată"
+    "e certat de toți copiii",
+    "nu se mai joacă niciodată cu ei"
    ],
    "Jocul continuă."
   ],
@@ -982,7 +982,7 @@
    "Ce face un copil care spune numărătoarea corect?",
    "arată spre câte un copil la fiecare bătaie",
    [
-    "arată la întâmplare, fără ritm",
+    "arată la întâmplare, fără ritm și fără reguli",
     "arată mereu spre același copil",
     "nu arată deloc"
    ],
@@ -1212,17 +1212,17 @@
   ],
   [
    "De ce un cântec al folclorului are mai multe variante în sate diferite?",
-   "a trecut din gură în gură și s-a schimbat puțin",
+   "a trecut din gură în gură și s-a schimbat",
    [
     "l-a scris fiecare sat pe o hârtie nouă",
     "e un cântec inventat chiar anul acesta",
-    "toate satele îl cântă exact la fel"
+    "toate satele îl cântă exact la fel, fără schimbări"
    ],
    "Folclorul se învață din auz."
   ],
   [
    "Care afirmație despre folclorul copiilor e adevărată?",
-   "e învățat de copii unii de la alții, de sute de ani",
+   "e învățat de copii unii de la alții",
    [
     "l-a scris un singur om, chiar anul trecut",
     "se învață doar din telefon, nu de la oameni",
@@ -1272,10 +1272,10 @@
   ],
   [
    "De ce colindul se cântă rar și cu voce caldă?",
-   "e un cântec de sărbătoare, frumos și liniștit",
+   "e un cântec de sărbătoare, liniștit",
    [
     "ca să se termine cât mai repede",
-    "ca să nu-l audă nimeni din casă",
+    "ca să nu-l audă nimeni din casa vecinilor",
     "ca să sune ca o ceartă de copii"
    ],
    "Rar, frumos, toți deodată."
@@ -1294,8 +1294,8 @@
    "Ce au în comun „Melc, melc” și „Podul de piatră”?",
    "sunt cântece vechi de joacă ale copiilor",
    [
-    "sunt colinde cântate de Crăciun",
-    "sunt numărători pentru ales copii",
+    "sunt colinde cântate doar de Crăciun",
+    "sunt numărători pentru ales copii la joacă",
     "sunt cântece noi, scrise anul trecut"
    ],
    "Fac parte din folclorul copiilor."
@@ -1422,17 +1422,17 @@
   ],
   [
    "De ce cântecele copiilor au puține sunete și se repetă?",
-   "ca să le poată cânta și ține minte toți copiii",
+   "ca să le poată ține minte toți copiii",
    [
-    "ca să fie foarte grele",
-    "ca să nu le cânte nimeni",
-    "ca să fie foarte lungi"
+    "ca să fie foarte grele de învățat",
+    "ca să nu le cânte nimeni niciodată",
+    "ca să fie foarte lungi, cu sute de sunete"
    ],
    "Simple și repetate."
   ],
   [
    "Un copil spune: „Folclorul e o carte nouă de muzică.” Ce îi răspunzi?",
-   "folclorul sunt cântece vechi, învățate din om în om",
+   "folclorul sunt cântece vechi, din om în om",
    [
     "ai dreptate, e o carte nouă de muzică",
     "folclorul e un instrument cu corzi și clape",
@@ -1454,7 +1454,7 @@
    "De ce cântăm colindele împreună, nu fiecare altfel?",
    "ca să sune frumos, ca o singură voce",
    [
-    "ca să terminăm primii",
+    "ca să terminăm primii, înaintea altora",
     "ca să fie gălăgie",
     "ca să nu ne audă nimeni"
    ],
@@ -1568,9 +1568,9 @@
   ],
   [
    "Care e regula lecției?",
-   "cântecele de joacă, numărătorile și colindele sunt comoara noastră",
+   "cântecele, numărătorile și colindele sunt o comoară",
    [
-    "doar colindele sunt muzică adevărată, restul nu",
+    "doar colindele sunt muzică adevărată, restul nu contează",
     "folclorul e vechi și trebuie uitat cât mai repede",
     "numărătorile nu sunt drepte și nu le mai spunem"
    ],
