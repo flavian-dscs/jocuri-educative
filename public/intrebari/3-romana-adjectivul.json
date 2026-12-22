@@ -1,0 +1,1669 @@
+{
+ "id": "3-romana-adjectivul",
+ "titlu": "Adjectivul calificativ: cum este?",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Care cuvânt este adjectiv?",
+   "zemos",
+   [
+    "măr",
+    "mușcă",
+    "livadă"
+   ],
+   "„Zemos” arată cum este mărul.",
+   "🍎"
+  ],
+  [
+   "Care cuvânt este adjectiv?",
+   "curajos",
+   [
+    "cavaler",
+    "luptă",
+    "sabie"
+   ],
+   "„Curajos” arată o însușire.",
+   "🛡️"
+  ],
+  [
+   "Care cuvânt este adjectiv?",
+   "acru",
+   [
+    "lămâie",
+    "stoarce",
+    "suc"
+   ],
+   "„Acru” arată gustul.",
+   "🍋"
+  ],
+  [
+   "Care cuvânt este adjectiv?",
+   "pufos",
+   [
+    "pisică",
+    "toarce",
+    "blană"
+   ],
+   "„Pufos” arată cum este.",
+   "🐈"
+  ],
+  [
+   "Care cuvânt este adjectiv?",
+   "rotund",
+   [
+    "minge",
+    "sare",
+    "joacă"
+   ],
+   "„Rotund” arată forma.",
+   "⚽"
+  ],
+  [
+   "Care cuvânt este adjectiv?",
+   "harnic",
+   [
+    "furnică",
+    "muncește",
+    "mușuroi"
+   ],
+   "„Harnic” arată felul de a fi.",
+   "🐜"
+  ],
+  [
+   "Care cuvânt este adjectiv?",
+   "dulce",
+   [
+    "miere",
+    "albină",
+    "gustă"
+   ],
+   "„Dulce” arată gustul.",
+   "🍯"
+  ],
+  [
+   "Care cuvânt este adjectiv?",
+   "înalt",
+   [
+    "brad",
+    "crește",
+    "pădure"
+   ],
+   "„Înalt” arată mărimea.",
+   "🌲"
+  ],
+  [
+   "Care cuvânt este adjectiv?",
+   "verde",
+   [
+    "iarbă",
+    "crește",
+    "pajiște"
+   ],
+   "„Verde” arată culoarea.",
+   "🌿"
+  ],
+  [
+   "Care cuvânt este adjectiv?",
+   "blând",
+   [
+    "cățel",
+    "latră",
+    "coadă"
+   ],
+   "„Blând” arată felul de a fi.",
+   "🐕"
+  ],
+  [
+   "Care este adjectivul din „Ursul brun doarme în bârlog.”?",
+   "brun",
+   [
+    "ursul",
+    "doarme",
+    "bârlog"
+   ],
+   "„Brun” arată cum este ursul.",
+   "🐻"
+  ],
+  [
+   "Care este adjectivul din „Lacul albastru strălucește.”?",
+   "albastru",
+   [
+    "lacul",
+    "strălucește",
+    "niciunul"
+   ],
+   "„Albastru” arată culoarea.",
+   "🏞️"
+  ],
+  [
+   "Care este adjectivul din „Pisica este pufoasă.”?",
+   "pufoasă",
+   [
+    "pisica",
+    "este",
+    "niciunul"
+   ],
+   "După „este” vine adjectivul.",
+   "🐈"
+  ],
+  [
+   "Care este adjectivul din „Am o minge nouă.”?",
+   "nouă",
+   [
+    "minge",
+    "am",
+    "o"
+   ],
+   "„Nouă” arată cum este mingea.",
+   "⚽"
+  ],
+  [
+   "Care este adjectivul din „Soarele cald ne încălzește.”?",
+   "cald",
+   [
+    "soarele",
+    "încălzește",
+    "ne"
+   ],
+   "„Cald” arată însușirea.",
+   "☀️"
+  ],
+  [
+   "Ce arată adjectivul?",
+   "însușirea unei ființe sau a unui lucru",
+   [
+    "o acțiune a cuiva",
+    "numele unui lucru",
+    "numărul de lucruri"
+   ],
+   "Cum este? Roșu, dulce, harnic.",
+   "🏷️"
+  ],
+  [
+   "La ce întrebări răspunde adjectivul?",
+   "cum este? ce fel de?",
+   [
+    "cine? ce?",
+    "ce face?",
+    "unde? când?"
+   ],
+   "Cum este mărul? Roșu.",
+   "❓"
+  ],
+  [
+   "Ce fel de însușire arată „roșu”?",
+   "culoarea",
+   [
+    "gustul",
+    "forma",
+    "mărimea"
+   ],
+   "Roșu e o culoare.",
+   "🔴"
+  ],
+  [
+   "Ce fel de însușire arată „rotund”?",
+   "forma",
+   [
+    "culoarea",
+    "gustul",
+    "felul de a fi"
+   ],
+   "Rotund e o formă.",
+   "⚪"
+  ],
+  [
+   "Ce fel de însușire arată „dulce”?",
+   "gustul",
+   [
+    "culoarea",
+    "forma",
+    "mărimea"
+   ],
+   "Dulce e un gust.",
+   "🍬"
+  ],
+  [
+   "Ce fel de însușire arată „mare”?",
+   "mărimea",
+   [
+    "gustul",
+    "culoarea",
+    "forma"
+   ],
+   "Mare arată mărimea.",
+   "🐘"
+  ],
+  [
+   "Ce fel de însușire arată „curajos”?",
+   "felul de a fi",
+   [
+    "culoarea",
+    "gustul",
+    "forma"
+   ],
+   "Curajos arată cum e cineva.",
+   "🦁"
+  ],
+  [
+   "Care este opusul lui „harnic”?",
+   "leneș",
+   [
+    "vesel",
+    "înalt",
+    "mic"
+   ],
+   "Harnic – leneș.",
+   "😴"
+  ],
+  [
+   "Care este opusul lui „cald”?",
+   "rece",
+   [
+    "fierbinte",
+    "mare",
+    "dulce"
+   ],
+   "Cald – rece.",
+   "🧊"
+  ],
+  [
+   "Care este opusul lui „mare”?",
+   "mic",
+   [
+    "înalt",
+    "gras",
+    "lung"
+   ],
+   "Mare – mic.",
+   "🐭"
+  ],
+  [
+   "Care este opusul lui „vesel”?",
+   "trist",
+   [
+    "bucuros",
+    "fericit",
+    "zâmbitor"
+   ],
+   "Vesel – trist.",
+   "😢"
+  ],
+  [
+   "Care este opusul lui „înalt”?",
+   "scund",
+   [
+    "lung",
+    "mare",
+    "subțire"
+   ],
+   "Înalt – scund.",
+   "📏"
+  ],
+  [
+   "Care este opusul lui „nou”?",
+   "vechi",
+   [
+    "frumos",
+    "mare",
+    "curat"
+   ],
+   "Nou – vechi.",
+   "📦"
+  ],
+  [
+   "Care este opusul lui „ușor”?",
+   "greu",
+   [
+    "moale",
+    "mic",
+    "ușurel"
+   ],
+   "Ușor – greu.",
+   "🏋️"
+  ],
+  [
+   "Care este opusul lui „curat”?",
+   "murdar",
+   [
+    "spălat",
+    "nou",
+    "frumos"
+   ],
+   "Curat – murdar.",
+   "🧼"
+  ],
+  [
+   "Care este opusul lui „dulce”?",
+   "amar",
+   [
+    "zaharat",
+    "gustos",
+    "bun"
+   ],
+   "Dulce – amar.",
+   "🍫"
+  ],
+  [
+   "Care este opusul lui „lung”?",
+   "scurt",
+   [
+    "înalt",
+    "mare",
+    "subțire"
+   ],
+   "Lung – scurt.",
+   "📏"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Casa este ___.”",
+   "înaltă",
+   [
+    "înalt",
+    "înalte",
+    "înalți"
+   ],
+   "Casa e una, de genul feminin.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Copiii sunt ___.”",
+   "veseli",
+   [
+    "vesel",
+    "veselă",
+    "vesele"
+   ],
+   "Copiii sunt mai mulți.",
+   "😄"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Florile sunt ___.”",
+   "parfumate",
+   [
+    "parfumat",
+    "parfumată",
+    "parfumați"
+   ],
+   "Florile sunt mai multe.",
+   "🌸"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Pomul este ___.”",
+   "înalt",
+   [
+    "înaltă",
+    "înalte",
+    "înalți"
+   ],
+   "Pomul e masculin, singular.",
+   "🌳"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Fetele sunt ___.”",
+   "harnice",
+   [
+    "harnic",
+    "harnică",
+    "harnici"
+   ],
+   "Fete harnice.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Băiatul este ___.”",
+   "harnic",
+   [
+    "harnică",
+    "harnici",
+    "harnice"
+   ],
+   "Băiat harnic.",
+   "👦"
+  ],
+  [
+   "Care grup de cuvinte e corect?",
+   "fată harnică",
+   [
+    "fată harnic",
+    "fată harnici",
+    "fată harnice"
+   ],
+   "Adjectivul se potrivește cu substantivul.",
+   "👧"
+  ],
+  [
+   "Care grup de cuvinte e corect?",
+   "băieți harnici",
+   [
+    "băieți harnic",
+    "băieți harnică",
+    "băieți harnice"
+   ],
+   "Adjectivul se potrivește cu substantivul.",
+   "👦"
+  ],
+  [
+   "Unde stă de obicei adjectivul?",
+   "după substantiv",
+   [
+    "înaintea oricărui verb",
+    "la sfârșitul textului",
+    "în titlu"
+   ],
+   "O pisică pufoasă.",
+   "➡️"
+  ],
+  [
+   "Este „roșu” adjectiv?",
+   "da",
+   [
+    "nu"
+   ],
+   "Arată culoarea.",
+   "🔴"
+  ],
+  [
+   "Este „aleargă” adjectiv?",
+   "nu",
+   [
+    "da"
+   ],
+   "„Aleargă” arată o acțiune.",
+   "🏃"
+  ],
+  [
+   "Care cuvinte sunt adjective în „dimineață rece”?",
+   "rece",
+   [
+    "dimineață",
+    "amândouă",
+    "niciunul"
+   ],
+   "„Rece” arată cum este dimineața.",
+   "🌫️"
+  ],
+  [
+   "Care cuvânt arată cum este mărul în „măr roșu”?",
+   "roșu",
+   [
+    "măr",
+    "amândouă",
+    "niciunul"
+   ],
+   "„Roșu” e adjectivul.",
+   "🍎"
+  ],
+  [
+   "Care grup are numai adjective?",
+   "mare, roșu, dulce",
+   [
+    "mare, măr, dulce",
+    "roșu, mănâncă, dulce",
+    "casă, pom, nor"
+   ],
+   "Toate arată însușiri.",
+   "🎨"
+  ],
+  [
+   "Care cuvânt NU este adjectiv?",
+   "pădure",
+   [
+    "frumos",
+    "înalt",
+    "verde"
+   ],
+   "„Pădure” denumește ceva.",
+   "🌲"
+  ],
+  [
+   "Care cuvânt NU este adjectiv?",
+   "cântă",
+   [
+    "vesel",
+    "harnic",
+    "blând"
+   ],
+   "„Cântă” arată o acțiune.",
+   "🎵"
+  ],
+  [
+   "Ce face adjectivul într-un text?",
+   "îl face mai viu",
+   [
+    "îl face mai scurt",
+    "îl face greu de citit",
+    "îl face fără sens"
+   ],
+   "Ne imaginăm mai bine.",
+   "✨"
+  ],
+  [
+   "Care adjectiv arată o culoare?",
+   "galben",
+   [
+    "rotund",
+    "acru",
+    "mare"
+   ],
+   "Galben e o culoare.",
+   "🟡"
+  ]
+ ],
+ "normal": [
+  [
+   "Care sunt adjectivele din „Ramurile goale tremurau, iar vrăbiile zgribulite stăteau pe gard.”?",
+   "goale, zgribulite",
+   [
+    "ramurile, vrăbiile",
+    "tremurau, stăteau",
+    "pe, gard"
+   ],
+   "Ele arată cum erau ramurile și vrăbiile.",
+   "🐦"
+  ],
+  [
+   "Câte adjective sunt în „Am văzut un câine mic, cu blana creață și cu ochi jucăuși.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Mic, creață, jucăuși.",
+   "🐕"
+  ],
+  [
+   "Câte adjective sunt în „Mărul roșu și dulce e pe masa rotundă.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Roșu, dulce, rotundă.",
+   "🍎"
+  ],
+  [
+   "Câte adjective sunt în „Bunica are o grădină mare.”?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Doar „mare”.",
+   "🌻"
+  ],
+  [
+   "Câte adjective sunt în „Copiii aleargă în parc.”?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "Nu arată nicio însușire.",
+   "🏃"
+  ],
+  [
+   "Ce substantiv descrie adjectivul „creață” în „blana creață”?",
+   "blana",
+   [
+    "creață",
+    "câine",
+    "ochi"
+   ],
+   "Cum este blana? Creață.",
+   "🐑"
+  ],
+  [
+   "Ce substantiv descrie adjectivul „harnici” în „Elevii harnici au terminat tema.”?",
+   "elevii",
+   [
+    "tema",
+    "au terminat",
+    "harnici"
+   ],
+   "Cum sunt elevii? Harnici.",
+   "🧑‍🎓"
+  ],
+  [
+   "Ce adjectiv se potrivește cu „zăpadă”?",
+   "albă",
+   [
+    "alb",
+    "albi",
+    "albe"
+   ],
+   "Zăpadă e feminin, singular.",
+   "❄️"
+  ],
+  [
+   "Ce adjectiv se potrivește cu „nori”?",
+   "negri",
+   [
+    "negru",
+    "neagră",
+    "negre"
+   ],
+   "Nori e masculin, plural.",
+   "☁️"
+  ],
+  [
+   "Ce adjectiv se potrivește cu „frunze”?",
+   "galbene",
+   [
+    "galben",
+    "galbenă",
+    "galbeni"
+   ],
+   "Frunze e feminin, plural.",
+   "🍂"
+  ],
+  [
+   "Ce adjectiv se potrivește cu „caiet”?",
+   "nou",
+   [
+    "nouă",
+    "noi",
+    "noua"
+   ],
+   "Un caiet nou.",
+   "📒"
+  ],
+  [
+   "Ce adjectiv se potrivește cu „caiete”?",
+   "noi",
+   [
+    "nou",
+    "nouă",
+    "noua"
+   ],
+   "Două caiete noi.",
+   "📒"
+  ],
+  [
+   "Ce adjectiv se potrivește cu „lămâie”?",
+   "acră",
+   [
+    "acru",
+    "acri",
+    "acre"
+   ],
+   "O lămâie acră.",
+   "🍋"
+  ],
+  [
+   "Ce adjectiv se potrivește cu „lămâi”?",
+   "acre",
+   [
+    "acru",
+    "acră",
+    "acri"
+   ],
+   "Două lămâi acre.",
+   "🍋"
+  ],
+  [
+   "Ce adjectiv se potrivește cu „urs”?",
+   "puternic",
+   [
+    "puternică",
+    "puternici",
+    "puternice"
+   ],
+   "Un urs puternic.",
+   "🐻"
+  ],
+  [
+   "Ce adjectiv se potrivește cu „urși”?",
+   "puternici",
+   [
+    "puternic",
+    "puternică",
+    "puternice"
+   ],
+   "Doi urși puternici.",
+   "🐻"
+  ],
+  [
+   "Care propoziție are adjectivul înaintea substantivului?",
+   "E o frumoasă dimineață.",
+   [
+    "E o dimineață frumoasă.",
+    "Dimineața e frumoasă.",
+    "Dimineața a fost frumoasă."
+   ],
+   "Uneori adjectivul stă înainte.",
+   "🌅"
+  ],
+  [
+   "Care propoziție are adjectivul după cuvântul „este”?",
+   "Pisica este pufoasă.",
+   [
+    "Pisica pufoasă doarme.",
+    "O pufoasă pisică doarme.",
+    "Pisica doarme pe pernă."
+   ],
+   "Pisica este cum? Pufoasă.",
+   "🐈"
+  ],
+  [
+   "Care propoziție descrie mai bine?",
+   "Am văzut un câine mic, cu blana creață.",
+   [
+    "Am văzut un câine.",
+    "Am văzut ceva.",
+    "Un câine a fost văzut."
+   ],
+   "Adjectivele ne ajută să ne imaginăm.",
+   "🐕"
+  ],
+  [
+   "Ce adjectiv arată gustul?",
+   "sărat",
+   [
+    "pătrat",
+    "albastru",
+    "înalt"
+   ],
+   "Sărat e un gust.",
+   "🧂"
+  ],
+  [
+   "Ce adjectiv arată forma?",
+   "pătrat",
+   [
+    "sărat",
+    "roz",
+    "vesel"
+   ],
+   "Pătrat e o formă.",
+   "⬛"
+  ],
+  [
+   "Ce adjectiv arată mărimea?",
+   "uriaș",
+   [
+    "amar",
+    "verde",
+    "blând"
+   ],
+   "Uriaș arată mărimea.",
+   "🐘"
+  ],
+  [
+   "Ce adjectiv arată felul de a fi?",
+   "politicos",
+   [
+    "rotund",
+    "acru",
+    "violet"
+   ],
+   "Politicos arată cum e cineva.",
+   "🎩"
+  ],
+  [
+   "Ce adjectiv arată culoarea?",
+   "violet",
+   [
+    "politicos",
+    "pătrat",
+    "dulce"
+   ],
+   "Violet e o culoare.",
+   "🟣"
+  ],
+  [
+   "Care adjectiv NU se potrivește pentru „lămâie”?",
+   "dulce ca mierea",
+   [
+    "acră",
+    "galbenă",
+    "zemoasă"
+   ],
+   "Lămâia nu e dulce ca mierea.",
+   "🍋"
+  ],
+  [
+   "Care adjectiv NU se potrivește pentru „zăpadă”?",
+   "fierbinte",
+   [
+    "albă",
+    "rece",
+    "pufoasă"
+   ],
+   "Zăpada e rece.",
+   "❄️"
+  ],
+  [
+   "Care adjectiv NU se potrivește pentru „melc”?",
+   "rapid",
+   [
+    "încet",
+    "mic",
+    "umed"
+   ],
+   "Melcul e încet.",
+   "🐌"
+  ],
+  [
+   "Care adjectiv NU se potrivește pentru „leu”?",
+   "fricos",
+   [
+    "puternic",
+    "curajos",
+    "mare"
+   ],
+   "Leul e curajos.",
+   "🦁"
+  ],
+  [
+   "Care e opusul lui „curajos”?",
+   "fricos",
+   [
+    "puternic",
+    "voinic",
+    "viteaz"
+   ],
+   "Curajos – fricos.",
+   "🦁"
+  ],
+  [
+   "Care e opusul lui „bogat”?",
+   "sărac",
+   [
+    "avut",
+    "scump",
+    "mare"
+   ],
+   "Bogat – sărac.",
+   "💰"
+  ],
+  [
+   "Care e opusul lui „rapid”?",
+   "lent",
+   [
+    "iute",
+    "repede",
+    "grăbit"
+   ],
+   "Rapid – lent.",
+   "🐢"
+  ],
+  [
+   "Care e opusul lui „luminos”?",
+   "întunecat",
+   [
+    "strălucitor",
+    "clar",
+    "însorit"
+   ],
+   "Luminos – întunecat.",
+   "🌙"
+  ],
+  [
+   "Care e opusul lui „gol”?",
+   "plin",
+   [
+    "deșert",
+    "liber",
+    "mic"
+   ],
+   "Gol – plin.",
+   "🥛"
+  ],
+  [
+   "Care e opusul lui „tânăr”?",
+   "bătrân",
+   [
+    "mic",
+    "nou",
+    "voinic"
+   ],
+   "Tânăr – bătrân.",
+   "👴"
+  ],
+  [
+   "Care e opusul lui „uscat”?",
+   "ud",
+   [
+    "arid",
+    "sec",
+    "cald"
+   ],
+   "Uscat – ud.",
+   "💧"
+  ],
+  [
+   "Care pereche are adjective cu sens opus?",
+   "cald – rece",
+   [
+    "cald – fierbinte",
+    "mare – uriaș",
+    "vesel – bucuros"
+   ],
+   "Sens opus = contrar.",
+   "⚖️"
+  ],
+  [
+   "Care pereche are adjective cu sens asemănător?",
+   "vesel – bucuros",
+   [
+    "vesel – trist",
+    "mare – mic",
+    "cald – rece"
+   ],
+   "Au aproape același sens.",
+   "😄"
+  ],
+  [
+   "Ce adjective descriu un măr, după lecție?",
+   "roșu, rotund, dulce, zemos",
+   [
+    "harnic, curajos, blând, politicos",
+    "înalt, scund, gras, slab",
+    "trist, vesel, fricos, viteaz"
+   ],
+   "Cum este mărul?",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt e adjectiv în „Soarele strălucește puternic pe cerul senin.”?",
+   "senin",
+   [
+    "soarele",
+    "strălucește",
+    "cerul"
+   ],
+   "Cum este cerul? Senin.",
+   "🌤️"
+  ],
+  [
+   "Ce cuvânt e adjectiv în „Fetița cuminte ascultă povestea.”?",
+   "cuminte",
+   [
+    "fetița",
+    "ascultă",
+    "povestea"
+   ],
+   "Cum este fetița? Cuminte.",
+   "👧"
+  ],
+  [
+   "Ce cuvânt e adjectiv în „Am mâncat o supă caldă.”?",
+   "caldă",
+   [
+    "supă",
+    "am mâncat",
+    "o"
+   ],
+   "Cum este supa? Caldă.",
+   "🍲"
+  ],
+  [
+   "Ce cuvânt e adjectiv în „Vulpea șireată a păcălit lupul.”?",
+   "șireată",
+   [
+    "vulpea",
+    "a păcălit",
+    "lupul"
+   ],
+   "Cum este vulpea? Șireată.",
+   "🦊"
+  ],
+  [
+   "Cum se schimbă adjectivul „frumos” lângă „flori”?",
+   "frumoase",
+   [
+    "frumos",
+    "frumoasă",
+    "frumoși"
+   ],
+   "Flori frumoase.",
+   "🌷"
+  ],
+  [
+   "Cum se schimbă adjectivul „frumos” lângă „fată”?",
+   "frumoasă",
+   [
+    "frumos",
+    "frumoși",
+    "frumoase"
+   ],
+   "Fată frumoasă.",
+   "👧"
+  ],
+  [
+   "Cum se schimbă adjectivul „frumos” lângă „cai”?",
+   "frumoși",
+   [
+    "frumos",
+    "frumoasă",
+    "frumoase"
+   ],
+   "Cai frumoși.",
+   "🐴"
+  ],
+  [
+   "Ce adjectiv completează? „Iarna este o perioadă ___.”",
+   "friguroasă",
+   [
+    "friguros",
+    "friguroși",
+    "friguroase"
+   ],
+   "Perioadă – feminin, singular.",
+   "❄️"
+  ],
+  [
+   "Ce adjectiv completează? „Bunicii mei sunt ___.”",
+   "blânzi",
+   [
+    "blând",
+    "blândă",
+    "blânde"
+   ],
+   "Bunicii – masculin, plural.",
+   "👴"
+  ],
+  [
+   "Ce cuvânt e adjectiv în „Bunicul are o barbă albă.”?",
+   "albă",
+   [
+    "bunicul",
+    "barbă",
+    "are"
+   ],
+   "Cum este barba? Albă.",
+   "👴"
+  ],
+  [
+   "Ce adjectiv se potrivește cu „mere”?",
+   "coapte",
+   [
+    "copt",
+    "coaptă",
+    "copți"
+   ],
+   "Mere coapte.",
+   "🍎"
+  ],
+  [
+   "Care e opusul lui „moale”?",
+   "tare",
+   [
+    "pufos",
+    "catifelat",
+    "fin"
+   ],
+   "Moale – tare.",
+   "🪨"
+  ],
+  [
+   "Care e opusul lui „subțire”?",
+   "gros",
+   [
+    "slab",
+    "fin",
+    "îngust"
+   ],
+   "Subțire – gros.",
+   "📚"
+  ]
+ ],
+ "greu": [
+  [
+   "Care propoziție are adjectivul potrivit cu substantivul?",
+   "Merele coapte sunt dulci.",
+   [
+    "Merele copt sunt dulce.",
+    "Merele coaptă sunt dulci.",
+    "Mărul coapte este dulci."
+   ],
+   "Mere – plural: coapte, dulci.",
+   "🍎"
+  ],
+  [
+   "Care propoziție are adjectivul potrivit cu substantivul?",
+   "Pisicuța albă doarme liniștită.",
+   [
+    "Pisicuța alb doarme liniștit.",
+    "Pisicuța albe doarme liniștiți.",
+    "Pisicuța albi doarme liniștită."
+   ],
+   "Pisicuță – feminin, singular.",
+   "🐈"
+  ],
+  [
+   "Ce greșeală e în „Am două pisici negru.”?",
+   "„negru” trebuie „negre”",
+   [
+    "„pisici” trebuie „pisică”",
+    "„două” trebuie „doi”",
+    "nu e nicio greșeală"
+   ],
+   "Pisici negre.",
+   "🐈‍⬛"
+  ],
+  [
+   "Ce greșeală e în „Băiatul este veselă.”?",
+   "„veselă” trebuie „vesel”",
+   [
+    "„băiatul” trebuie „băieții”",
+    "„este” trebuie „sunt”",
+    "nu e nicio greșeală"
+   ],
+   "Băiat vesel.",
+   "👦"
+  ],
+  [
+   "Ce greșeală e în „Florile sunt colorat.”?",
+   "„colorat” trebuie „colorate”",
+   [
+    "„florile” trebuie „floarea”",
+    "„sunt” trebuie „este”",
+    "nu e nicio greșeală"
+   ],
+   "Flori colorate.",
+   "🌼"
+  ],
+  [
+   "Câte adjective sunt în „Într-o dimineață rece de toamnă, vântul puternic scutura frunzele galbene.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Rece, puternic, galbene.",
+   "🍂"
+  ],
+  [
+   "Câte adjective sunt în „Fetița veselă și harnică a udat florile parfumate din grădina mare.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Veselă, harnică, parfumate, mare.",
+   "🌸"
+  ],
+  [
+   "Care e cea mai bogată descriere a unui cățel?",
+   "Cățelul mic, cu blană creață și ochi jucăuși, dă din coadă.",
+   [
+    "Cățelul dă din coadă.",
+    "Un cățel dă din coadă în curte.",
+    "Cățelul meu e un cățel."
+   ],
+   "Mai multe adjective ne ajută să-l vedem.",
+   "🐶"
+  ],
+  [
+   "Care adjective descriu cel mai bine iarna?",
+   "geroasă, albă, liniștită",
+   [
+    "caldă, verde, înflorită",
+    "zemoasă, coaptă, dulce",
+    "fierbinte, însorită, uscată"
+   ],
+   "Iarna e geroasă și albă.",
+   "❄️"
+  ],
+  [
+   "Care adjective descriu cel mai bine vara?",
+   "caldă, însorită, luminoasă",
+   [
+    "geroasă, înzăpezită, rece",
+    "ploioasă, cețoasă, mohorâtă",
+    "albă, înghețată, friguroasă"
+   ],
+   "Vara e caldă.",
+   "☀️"
+  ],
+  [
+   "Ce adjective descriu o lămâie?",
+   "galbenă, acră, zemoasă",
+   [
+    "roșie, dulce, uscată",
+    "albastră, sărată, tare",
+    "verde, amară, pufoasă"
+   ],
+   "Lămâia e galbenă și acră.",
+   "🍋"
+  ],
+  [
+   "Înlocuiește „mare” cu un adjectiv mai puternic: „Am văzut un elefant mare.”",
+   "uriaș",
+   [
+    "mic",
+    "mărunt",
+    "mijlociu"
+   ],
+   "Uriaș = foarte mare.",
+   "🐘"
+  ],
+  [
+   "Înlocuiește „bun” cu un adjectiv mai potrivit: „Supa e bună.”",
+   "gustoasă",
+   [
+    "albastră",
+    "rotundă",
+    "înaltă"
+   ],
+   "Gustoasă descrie supa.",
+   "🍲"
+  ],
+  [
+   "Ce adjective opuse lipsesc? „Ziua e ___, noaptea e ___.”",
+   "luminoasă … întunecată",
+   [
+    "luminoasă … luminoasă",
+    "întunecată … neagră",
+    "caldă … fierbinte"
+   ],
+   "Sens opus.",
+   "🌗"
+  ],
+  [
+   "Ce adjective opuse lipsesc? „Elefantul e ___, șoricelul e ___.”",
+   "mare … mic",
+   [
+    "mic … mic",
+    "mare … uriaș",
+    "înalt … lung"
+   ],
+   "Mare – mic.",
+   "🐘"
+  ],
+  [
+   "Care propoziție folosește greșit un adjectiv opus?",
+   "Gheața e fierbinte.",
+   [
+    "Gheața e rece.",
+    "Focul e fierbinte.",
+    "Supa e caldă."
+   ],
+   "Gheața e rece, nu fierbinte.",
+   "🧊"
+  ],
+  [
+   "Ce cuvânt e adjectiv: „frumusețe”, „frumos”, „înfrumusețează”?",
+   "frumos",
+   [
+    "frumusețe",
+    "înfrumusețează",
+    "toate trei"
+   ],
+   "„Frumos” arată cum e ceva.",
+   "✨"
+  ],
+  [
+   "Ce cuvânt e adjectiv: „curaj”, „curajos”, „încurajează”?",
+   "curajos",
+   [
+    "curaj",
+    "încurajează",
+    "toate trei"
+   ],
+   "„Curajos” arată o însușire.",
+   "🦁"
+  ],
+  [
+   "Ce cuvânt e adjectiv: „bucurie”, „bucuros”, „se bucură”?",
+   "bucuros",
+   [
+    "bucurie",
+    "se bucură",
+    "toate trei"
+   ],
+   "„Bucuros” arată cum e cineva.",
+   "😊"
+  ],
+  [
+   "Ce adjectiv se formează din „ploaie”?",
+   "ploios",
+   [
+    "plouă",
+    "ploiță",
+    "ploaia"
+   ],
+   "O zi ploioasă.",
+   "🌧️"
+  ],
+  [
+   "Ce adjectiv se formează din „soare”?",
+   "însorit",
+   [
+    "soarele",
+    "sorește",
+    "soricel"
+   ],
+   "O zi însorită.",
+   "☀️"
+  ],
+  [
+   "Ce adjectiv se formează din „noroi”?",
+   "noroios",
+   [
+    "noroiul",
+    "noroiește",
+    "noroiaș"
+   ],
+   "Un drum noroios.",
+   "🟫"
+  ],
+  [
+   "Ce adjectiv se formează din „putere”?",
+   "puternic",
+   [
+    "putere mare",
+    "poate",
+    "puterea"
+   ],
+   "Un om puternic.",
+   "💪"
+  ],
+  [
+   "Ce adjectiv se formează din „frig”?",
+   "friguros",
+   [
+    "frigul",
+    "frigider",
+    "înfrigură"
+   ],
+   "O zi friguroasă.",
+   "🥶"
+  ],
+  [
+   "Ce schimbi în „Pisica neagră e jucăușă.” când treci la plural?",
+   "Pisicile negre sunt jucăușe.",
+   [
+    "Pisicile neagră sunt jucăușă.",
+    "Pisicile negru e jucăuș.",
+    "Pisica negre sunt jucăușe."
+   ],
+   "Și adjectivele trec la plural.",
+   "🐈‍⬛"
+  ],
+  [
+   "Ce schimbi în „Băiatul harnic e politicos.” când treci la feminin?",
+   "Fata harnică e politicoasă.",
+   [
+    "Fata harnic e politicos.",
+    "Fata harnici e politicoși.",
+    "Fata harnice e politicoase."
+   ],
+   "Adjectivul își schimbă forma după gen.",
+   "👧"
+  ],
+  [
+   "Ce schimbi în „Caietul nou e curat.” când treci la plural?",
+   "Caietele noi sunt curate.",
+   [
+    "Caietele nou sunt curat.",
+    "Caietele noi e curat.",
+    "Caietul noi sunt curate."
+   ],
+   "Caiete noi, curate.",
+   "📒"
+  ],
+  [
+   "În „Ce frumoasă e dimineața!”, care e adjectivul?",
+   "frumoasă",
+   [
+    "dimineața",
+    "e",
+    "ce"
+   ],
+   "Cum e dimineața? Frumoasă.",
+   "🌅"
+  ],
+  [
+   "În „Ochii ei verzi străluceau.”, care e adjectivul?",
+   "verzi",
+   [
+    "ochii",
+    "ei",
+    "străluceau"
+   ],
+   "Cum sunt ochii? Verzi.",
+   "👀"
+  ],
+  [
+   "Ce cuvânt descrie adjectivul „senin” în „Cerul era senin.”?",
+   "cerul",
+   [
+    "era",
+    "senin",
+    "nimic"
+   ],
+   "Cum era cerul? Senin.",
+   "🌤️"
+  ],
+  [
+   "Care adjectiv nu se potrivește în șirul „roșu, galben, rotund, verde”?",
+   "rotund",
+   [
+    "roșu",
+    "galben",
+    "verde"
+   ],
+   "Rotund arată forma, celelalte culoarea.",
+   "🎨"
+  ],
+  [
+   "Care adjectiv nu se potrivește în șirul „dulce, acru, amar, înalt”?",
+   "înalt",
+   [
+    "dulce",
+    "acru",
+    "amar"
+   ],
+   "Înalt arată mărimea, celelalte gustul.",
+   "👅"
+  ],
+  [
+   "Care adjectiv nu se potrivește în șirul „harnic, blând, curajos, pătrat”?",
+   "pătrat",
+   [
+    "harnic",
+    "blând",
+    "curajos"
+   ],
+   "Pătrat arată forma.",
+   "⬛"
+  ],
+  [
+   "Ce adjective lipsesc? „Am un pulover ___ și o căciulă ___.”",
+   "călduros … călduroasă",
+   [
+    "călduroasă … călduros",
+    "călduroși … călduroase",
+    "călduros … călduros"
+   ],
+   "Un pulover călduros, o căciulă călduroasă.",
+   "🧣"
+  ],
+  [
+   "Ce întrebare pui ca să găsești adjectivul în „Am primit o carte interesantă.”?",
+   "Ce fel de carte?",
+   [
+    "Cine a primit?",
+    "Ce am primit?",
+    "Când am primit?"
+   ],
+   "Ce fel de carte? Interesantă.",
+   "📖"
+  ],
+  [
+   "Ce adjectiv potrivit poți adăuga ca să descrii mai bine: „Am văzut un fluture.”?",
+   "colorat",
+   [
+    "zboară",
+    "flori",
+    "repede"
+   ],
+   "Un fluture colorat.",
+   "🦋"
+  ],
+  [
+   "Ce greșeală e în „Am văzut un câine mică.”?",
+   "„mică” trebuie „mic”",
+   [
+    "„câine” trebuie „câini”",
+    "„un” trebuie „o”",
+    "nu e nicio greșeală"
+   ],
+   "Un câine mic.",
+   "🐕"
+  ],
+  [
+   "Ce greșeală e în „Cireșele sunt coapți.”?",
+   "„coapți” trebuie „coapte”",
+   [
+    "„cireșele” trebuie „cireașa”",
+    "„sunt” trebuie „este”",
+    "nu e nicio greșeală"
+   ],
+   "Cireșe coapte.",
+   "🍒"
+  ],
+  [
+   "Ce adjectiv completează? „Pe masă stau două pahare ___.”",
+   "pline",
+   [
+    "plin",
+    "plină",
+    "plini"
+   ],
+   "Pahare – neutru, plural: pline.",
+   "🥛"
+  ],
+  [
+   "Ce adjectiv completează? „Am un unchi ___.”",
+   "glumeț",
+   [
+    "glumeață",
+    "glumeți",
+    "glumețe"
+   ],
+   "Unchi – masculin, singular.",
+   "😄"
+  ],
+  [
+   "Ce adjectiv completează? „Mătușile mele sunt ___.”",
+   "glumețe",
+   [
+    "glumeț",
+    "glumeață",
+    "glumeți"
+   ],
+   "Mătuși – feminin, plural.",
+   "😄"
+  ],
+  [
+   "Ce adjective sunt în „Un cățel mic și o pisică mare se joacă.”?",
+   "mic, mare",
+   [
+    "cățel, pisică",
+    "se joacă",
+    "mic, pisică"
+   ],
+   "Mic și mare arată însușiri.",
+   "🐾"
+  ],
+  [
+   "Care adjectiv nu arată felul de a fi al unui om?",
+   "albastru",
+   [
+    "harnic",
+    "cinstit",
+    "răbdător"
+   ],
+   "Albastru e o culoare.",
+   "🔵"
+  ],
+  [
+   "Care cuvânt e adjectiv în „Copilul s-a jucat în nisipul fierbinte de pe plajă.”?",
+   "fierbinte",
+   [
+    "copilul",
+    "nisipul",
+    "plajă"
+   ],
+   "Cum era nisipul? Fierbinte.",
+   "🏖️"
+  ],
+  [
+   "Care descriere folosește cel mai bine adjectivele pentru un măr?",
+   "Mărul roșu, rotund și zemos e pe masă.",
+   [
+    "Mărul e pe masă.",
+    "Mărul e un măr.",
+    "Pe masă e ceva rotund."
+   ],
+   "Adjectivele arată cum e mărul.",
+   "🍎"
+  ],
+  [
+   "Ce adjective opuse lipsesc? „Ciocolata e ___, iar lămâia e ___.”",
+   "dulce … acră",
+   [
+    "acră … dulce",
+    "dulce … dulce",
+    "amară … dulce"
+   ],
+   "Ciocolata e dulce, lămâia acră.",
+   "🍫"
+  ],
+  [
+   "Ce adjectiv completează? „Vrăbiile ___ stăteau pe gard.”",
+   "zgribulite",
+   [
+    "zgribulit",
+    "zgribulită",
+    "zgribuliți"
+   ],
+   "Vrăbii – feminin, plural.",
+   "🐦"
+  ],
+  [
+   "Ce adjectiv completează? „Pădurea ___ era plină de zgomote.”",
+   "deasă",
+   [
+    "des",
+    "deși",
+    "dese"
+   ],
+   "Pădure – feminin, singular.",
+   "🌲"
+  ],
+  [
+   "Ce adjectiv completează? „Munții ___ se vedeau de departe.”",
+   "înalți",
+   [
+    "înalt",
+    "înaltă",
+    "înalte"
+   ],
+   "Munți – masculin, plural.",
+   "⛰️"
+  ],
+  [
+   "Care propoziție are două adjective cu sens opus?",
+   "Elefantul mare și șoricelul mic sunt prieteni.",
+   [
+    "Elefantul mare și uriaș doarme.",
+    "Șoricelul mic și mărunt fuge.",
+    "Elefantul și șoricelul sunt prieteni."
+   ],
+   "Mare – mic.",
+   "🐘"
+  ]
+ ]
+}

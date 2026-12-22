@@ -1,0 +1,1680 @@
+{
+ "id": "3-romana-verbul",
+ "titlu": "Verbul: ce face? Cuvinte care arată acțiuni",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "Care cuvânt este verb?",
+   "citește",
+   [
+    "carte",
+    "interesantă",
+    "bibliotecă"
+   ],
+   "„Citește” arată o acțiune.",
+   "📖"
+  ],
+  [
+   "Care cuvânt este verb?",
+   "scrie",
+   [
+    "caiet",
+    "albastru",
+    "stilou"
+   ],
+   "„Scrie” arată ce face cineva.",
+   "✍️"
+  ],
+  [
+   "Care cuvânt este verb?",
+   "sare",
+   [
+    "broască",
+    "verde",
+    "baltă"
+   ],
+   "„Sare” arată o acțiune.",
+   "🐸"
+  ],
+  [
+   "Care cuvânt este verb?",
+   "doarme",
+   [
+    "pat",
+    "moale",
+    "pernă"
+   ],
+   "„Doarme” arată o stare.",
+   "😴"
+  ],
+  [
+   "Care cuvânt este verb?",
+   "aleargă",
+   [
+    "copil",
+    "repede",
+    "teren"
+   ],
+   "„Aleargă” arată o acțiune.",
+   "🏃"
+  ],
+  [
+   "Care cuvânt este verb?",
+   "zboară",
+   [
+    "pasăre",
+    "sus",
+    "aripă"
+   ],
+   "„Zboară” arată o acțiune.",
+   "🐦"
+  ],
+  [
+   "Care cuvânt este verb?",
+   "înoată",
+   [
+    "pește",
+    "lac",
+    "ud"
+   ],
+   "„Înoată” arată o acțiune.",
+   "🐟"
+  ],
+  [
+   "Care cuvânt este verb?",
+   "gătește",
+   [
+    "mamă",
+    "bucătărie",
+    "gustos"
+   ],
+   "„Gătește” arată o acțiune.",
+   "🍳"
+  ],
+  [
+   "Care cuvânt este verb?",
+   "cântă",
+   [
+    "cântec",
+    "vesel",
+    "cor"
+   ],
+   "„Cântă” arată o acțiune.",
+   "🎵"
+  ],
+  [
+   "Care cuvânt este verb?",
+   "desenează",
+   [
+    "desen",
+    "creion",
+    "colorat"
+   ],
+   "„Desenează” arată o acțiune.",
+   "🎨"
+  ],
+  [
+   "Care este verbul din „Elevii scriu o compunere.”?",
+   "scriu",
+   [
+    "elevii",
+    "compunere",
+    "o"
+   ],
+   "Ce fac elevii? Scriu.",
+   "✍️"
+  ],
+  [
+   "Care este verbul din „Florile miros frumos.”?",
+   "miros",
+   [
+    "florile",
+    "frumos",
+    "niciunul"
+   ],
+   "Ce fac florile? Miros.",
+   "🌸"
+  ],
+  [
+   "Care este verbul din „Ploaia cade.”?",
+   "cade",
+   [
+    "ploaia",
+    "niciunul",
+    "amândouă"
+   ],
+   "Ce face ploaia? Cade.",
+   "🌧️"
+  ],
+  [
+   "Care este verbul din „Câinele latră.”?",
+   "latră",
+   [
+    "câinele",
+    "niciunul",
+    "amândouă"
+   ],
+   "Ce face câinele? Latră.",
+   "🐕"
+  ],
+  [
+   "Care este verbul din „Mama gătește.”?",
+   "gătește",
+   [
+    "mama",
+    "niciunul",
+    "amândouă"
+   ],
+   "Ce face mama? Gătește.",
+   "🍲"
+  ],
+  [
+   "Care este verbul din „Pisica bea lapte.”?",
+   "bea",
+   [
+    "pisica",
+    "lapte",
+    "niciunul"
+   ],
+   "Ce face pisica? Bea.",
+   "🐈"
+  ],
+  [
+   "Care este verbul din „Bebelușul doarme.”?",
+   "doarme",
+   [
+    "bebelușul",
+    "niciunul",
+    "amândouă"
+   ],
+   "Doarme arată o stare.",
+   "👶"
+  ],
+  [
+   "Câte verbe sunt în „Mihai cântă și dansează.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Cântă, dansează.",
+   "💃"
+  ],
+  [
+   "Câte verbe sunt în „Ana citește.”?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Doar „citește”.",
+   "📖"
+  ],
+  [
+   "Ce arată verbul?",
+   "acțiunea sau starea",
+   [
+    "însușirea unui lucru",
+    "numele unei ființe",
+    "numărul de lucruri"
+   ],
+   "Aleargă, doarme.",
+   "⚡"
+  ],
+  [
+   "La ce întrebare răspunde verbul, pentru o singură ființă?",
+   "ce face?",
+   [
+    "cine?",
+    "cum este?",
+    "ce fel de?"
+   ],
+   "Ce face mama? Gătește.",
+   "❓"
+  ],
+  [
+   "La ce întrebare răspunde verbul, pentru mai multe ființe?",
+   "ce fac?",
+   [
+    "ce face?",
+    "cum sunt?",
+    "cine?"
+   ],
+   "Ce fac copiii? Aleargă.",
+   "❓"
+  ],
+  [
+   "Ce face peștele?",
+   "înoată",
+   [
+    "zboară",
+    "latră",
+    "cântă"
+   ],
+   "Peștele înoată.",
+   "🐟"
+  ],
+  [
+   "Ce face pasărea?",
+   "zboară",
+   [
+    "înoată",
+    "latră",
+    "mugește"
+   ],
+   "Pasărea zboară.",
+   "🐦"
+  ],
+  [
+   "Ce face câinele?",
+   "latră",
+   [
+    "miaună",
+    "mugește",
+    "behăie"
+   ],
+   "Câinele latră.",
+   "🐕"
+  ],
+  [
+   "Ce face pisica?",
+   "miaună",
+   [
+    "latră",
+    "mugește",
+    "necheză"
+   ],
+   "Pisica miaună.",
+   "🐈"
+  ],
+  [
+   "Ce face vaca?",
+   "mugește",
+   [
+    "latră",
+    "miaună",
+    "cotcodăcește"
+   ],
+   "Vaca mugește.",
+   "🐄"
+  ],
+  [
+   "Ce face calul?",
+   "necheză",
+   [
+    "mugește",
+    "behăie",
+    "latră"
+   ],
+   "Calul necheză.",
+   "🐴"
+  ],
+  [
+   "Ce face oaia?",
+   "behăie",
+   [
+    "necheză",
+    "latră",
+    "miaună"
+   ],
+   "Oaia behăie.",
+   "🐑"
+  ],
+  [
+   "Ce face albina?",
+   "bâzâie",
+   [
+    "latră",
+    "miaună",
+    "mugește"
+   ],
+   "Albina bâzâie.",
+   "🐝"
+  ],
+  [
+   "Ce face elevul la ora de citire?",
+   "citește",
+   [
+    "doarme",
+    "înoată",
+    "zboară"
+   ],
+   "Elevul citește.",
+   "📚"
+  ],
+  [
+   "Ce face bucătarul?",
+   "gătește",
+   [
+    "pictează",
+    "cântă",
+    "înoată"
+   ],
+   "Bucătarul gătește.",
+   "👨‍🍳"
+  ],
+  [
+   "Ce face pictorul?",
+   "pictează",
+   [
+    "gătește",
+    "repară",
+    "zboară"
+   ],
+   "Pictorul pictează.",
+   "🎨"
+  ],
+  [
+   "Ce face croitorul?",
+   "coase",
+   [
+    "pictează",
+    "gătește",
+    "zboară"
+   ],
+   "Croitorul coase.",
+   "🧵"
+  ],
+  [
+   "Care cuvânt NU este verb?",
+   "minge",
+   [
+    "aruncă",
+    "prinde",
+    "lovește"
+   ],
+   "„Minge” e un lucru.",
+   "⚽"
+  ],
+  [
+   "Care cuvânt NU este verb?",
+   "rapid",
+   [
+    "fuge",
+    "sare",
+    "aleargă"
+   ],
+   "„Rapid” arată cum.",
+   "💨"
+  ],
+  [
+   "Care cuvânt NU este verb?",
+   "fluture",
+   [
+    "zboară",
+    "se oprește",
+    "se așază"
+   ],
+   "„Fluture” e o ființă.",
+   "🦋"
+  ],
+  [
+   "Care grup are doar verbe?",
+   "merge, cântă, scrie",
+   [
+    "merge, cântec, scrie",
+    "masă, cântă, scrie",
+    "vesel, cântă, scrie"
+   ],
+   "Toate arată acțiuni.",
+   "⚡"
+  ],
+  [
+   "„Doarme” este verb?",
+   "da",
+   [
+    "nu"
+   ],
+   "Arată o stare.",
+   "😴"
+  ],
+  [
+   "„Frumos” este verb?",
+   "nu",
+   [
+    "da"
+   ],
+   "„Frumos” arată cum este ceva.",
+   "🚫"
+  ],
+  [
+   "Ce cuvânt lipsește? „Copilul ___ mingea.”",
+   "aruncă",
+   [
+    "rotundă",
+    "minge",
+    "sus"
+   ],
+   "Ce face copilul? Aruncă.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt lipsește? „Soarele ___ pe cer.”",
+   "strălucește",
+   [
+    "luminos",
+    "cald",
+    "galben"
+   ],
+   "Ce face soarele? Strălucește.",
+   "☀️"
+  ],
+  [
+   "Ce cuvânt lipsește? „Bunica ___ un fular.”",
+   "tricotează",
+   [
+    "lânos",
+    "moale",
+    "cald"
+   ],
+   "Ce face bunica? Tricotează.",
+   "🧶"
+  ],
+  [
+   "Ce cuvânt lipsește? „Iepurele ___ în pădure.”",
+   "fuge",
+   [
+    "alb",
+    "mic",
+    "pufos"
+   ],
+   "Ce face iepurele? Fuge.",
+   "🐇"
+  ],
+  [
+   "Ce cuvânt lipsește? „Elevul ___ tema.”",
+   "rezolvă",
+   [
+    "silitor",
+    "caiet",
+    "temă"
+   ],
+   "Ce face elevul? Rezolvă.",
+   "📝"
+  ],
+  [
+   "Care cuvânt e verb: „cântec”, „cântă”, „cântăreț”?",
+   "cântă",
+   [
+    "cântec",
+    "cântăreț",
+    "niciunul"
+   ],
+   "„Cântă” arată acțiunea.",
+   "🎤"
+  ],
+  [
+   "Care cuvânt e verb: „dans”, „dansator”, „dansează”?",
+   "dansează",
+   [
+    "dans",
+    "dansator",
+    "niciunul"
+   ],
+   "„Dansează” arată acțiunea.",
+   "💃"
+  ],
+  [
+   "Care cuvânt e verb: „pictor”, „pictează”, „pictură”?",
+   "pictează",
+   [
+    "pictor",
+    "pictură",
+    "niciunul"
+   ],
+   "„Pictează” arată acțiunea.",
+   "🎨"
+  ],
+  [
+   "Ce cuvinte numim acțiuni?",
+   "aleargă, zboară, înoată",
+   [
+    "copil, pasăre, pește",
+    "rapid, sus, ud",
+    "mare, mic, mijlociu"
+   ],
+   "Ele arată ce face cineva.",
+   "🏃"
+  ],
+  [
+   "Ce verb arată o stare?",
+   "doarme",
+   [
+    "aleargă",
+    "sare",
+    "aruncă"
+   ],
+   "„Doarme” arată o stare.",
+   "💤"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce verb arată o stare, nu o mișcare?",
+   "stă",
+   [
+    "fuge",
+    "sare",
+    "aruncă"
+   ],
+   "Florile stau în vază.",
+   "💐"
+  ],
+  [
+   "Ce verb arată o stare?",
+   "există",
+   [
+    "aleargă",
+    "înoată",
+    "dansează"
+   ],
+   "Copacul există de o sută de ani.",
+   "🌳"
+  ],
+  [
+   "Care e verbul din „Florile stau în vază.”?",
+   "stau",
+   [
+    "florile",
+    "vază",
+    "în"
+   ],
+   "Ce fac florile? Stau.",
+   "💐"
+  ],
+  [
+   "Care e verbul din „Copacul există de o sută de ani.”?",
+   "există",
+   [
+    "copacul",
+    "ani",
+    "sută"
+   ],
+   "Arată o stare.",
+   "🌳"
+  ],
+  [
+   "Care e verbul din „Copiii aleargă în parc.”?",
+   "aleargă",
+   [
+    "copiii",
+    "parc",
+    "în"
+   ],
+   "Ce fac copiii? Aleargă.",
+   "🏃"
+  ],
+  [
+   "Ce întrebare pui ca să găsești verbul din „Păsările ciripesc.”?",
+   "Ce fac păsările?",
+   [
+    "Ce face pasărea?",
+    "Cum sunt păsările?",
+    "Cine ciripește?"
+   ],
+   "Pentru mai multe: ce fac?",
+   "🐦"
+  ],
+  [
+   "Ce întrebare pui ca să găsești verbul din „Tata repară mașina.”?",
+   "Ce face tata?",
+   [
+    "Ce fac tata?",
+    "Cine repară?",
+    "Ce repară tata?"
+   ],
+   "Pentru unul: ce face?",
+   "🔧"
+  ],
+  [
+   "Câte verbe sunt în „Copiii râd, cântă și dansează.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Râd, cântă, dansează.",
+   "🎉"
+  ],
+  [
+   "Câte verbe sunt în „Pisica se spală și apoi doarme.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Se spală, doarme.",
+   "🐈"
+  ],
+  [
+   "Câte verbe sunt în „Mama a cumpărat mere roșii.”?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "„A cumpărat”.",
+   "🍎"
+  ],
+  [
+   "Câte verbe sunt în „Fluturele colorat zboară peste flori și se oprește pe o frunză.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Zboară, se oprește.",
+   "🦋"
+  ],
+  [
+   "Care propoziție nu are niciun verb?",
+   "O zi frumoasă de vară.",
+   [
+    "Ziua e frumoasă.",
+    "Vara vine.",
+    "Ne jucăm vara."
+   ],
+   "Nu arată nicio acțiune sau stare.",
+   "☀️"
+  ],
+  [
+   "Care propoziție are cele mai multe verbe?",
+   "Ana scrie, citește și desenează.",
+   [
+    "Ana scrie.",
+    "Ana citește o carte.",
+    "Ana desenează flori."
+   ],
+   "Trei verbe.",
+   "📚"
+  ],
+  [
+   "Ce verb se potrivește? „Copiii ___ fotbal.”",
+   "joacă",
+   [
+    "joc",
+    "joci",
+    "jucăm"
+   ],
+   "Ce fac copiii? Joacă.",
+   "⚽"
+  ],
+  [
+   "Ce verb se potrivește? „Copilul ___ în parc.”",
+   "se joacă",
+   [
+    "ne jucăm",
+    "vă jucați",
+    "mă joc"
+   ],
+   "Ce face copilul? Se joacă.",
+   "🛝"
+  ],
+  [
+   "Ce verb se potrivește? „Păsările ___ spre sud.”",
+   "zboară",
+   [
+    "zbor",
+    "zbori",
+    "zburăm"
+   ],
+   "Ce fac păsările? Zboară.",
+   "🕊️"
+  ],
+  [
+   "Ce verb se potrivește? „Elevii ___ poezia.”",
+   "învață",
+   [
+    "învăț",
+    "înveți",
+    "învățăm"
+   ],
+   "Ce fac elevii? Învață.",
+   "📖"
+  ],
+  [
+   "Ce verb se potrivește? „Fetele ___ frumos.”",
+   "cântă",
+   [
+    "cânt",
+    "cânți",
+    "cântăm"
+   ],
+   "Ce fac fetele? Cântă.",
+   "🎶"
+  ],
+  [
+   "Ce verb se potrivește? „Ploaia ___ pământul.”",
+   "udă",
+   [
+    "uzi",
+    "udăm",
+    "udați"
+   ],
+   "Ce face ploaia? Udă.",
+   "🌧️"
+  ],
+  [
+   "Care verb se potrivește cu „vântul”?",
+   "suflă",
+   [
+    "latră",
+    "înoată",
+    "ciripește"
+   ],
+   "Vântul suflă.",
+   "🌬️"
+  ],
+  [
+   "Care verb se potrivește cu „clopoțelul”?",
+   "sună",
+   [
+    "mugește",
+    "înoată",
+    "zboară"
+   ],
+   "Clopoțelul sună.",
+   "🔔"
+  ],
+  [
+   "Care verb se potrivește cu „râul”?",
+   "curge",
+   [
+    "latră",
+    "zboară",
+    "cântă"
+   ],
+   "Râul curge.",
+   "🏞️"
+  ],
+  [
+   "Care verb se potrivește cu „focul”?",
+   "arde",
+   [
+    "înoată",
+    "mugește",
+    "ciripește"
+   ],
+   "Focul arde.",
+   "🔥"
+  ],
+  [
+   "Care verb se potrivește cu „floarea”?",
+   "înflorește",
+   [
+    "latră",
+    "înoată",
+    "zboară"
+   ],
+   "Floarea înflorește.",
+   "🌸"
+  ],
+  [
+   "Ce verb arată ce face un medic?",
+   "vindecă",
+   [
+    "construiește",
+    "pictează",
+    "coase"
+   ],
+   "Medicul vindecă.",
+   "🩺"
+  ],
+  [
+   "Ce verb arată ce face un poștaș?",
+   "aduce scrisori",
+   [
+    "coase haine",
+    "coace pâine",
+    "pictează case"
+   ],
+   "Poștașul aduce scrisori.",
+   "📬"
+  ],
+  [
+   "Ce verb arată ce face un brutar?",
+   "coace pâine",
+   [
+    "vindecă oameni",
+    "împarte scrisori",
+    "stinge incendii"
+   ],
+   "Brutarul coace pâine.",
+   "🍞"
+  ],
+  [
+   "Ce verb arată ce face un pompier?",
+   "stinge focul",
+   [
+    "coace pâine",
+    "vindecă animale",
+    "coase haine"
+   ],
+   "Pompierul stinge focul.",
+   "🚒"
+  ],
+  [
+   "Care cuvânt e intrusul în „aleargă, sare, verde, fuge”?",
+   "verde",
+   [
+    "aleargă",
+    "sare",
+    "fuge"
+   ],
+   "„Verde” nu e verb.",
+   "🟢"
+  ],
+  [
+   "Care cuvânt e intrusul în „masă, citește, scrie, desenează”?",
+   "masă",
+   [
+    "citește",
+    "scrie",
+    "desenează"
+   ],
+   "„Masă” nu e verb.",
+   "🪑"
+  ],
+  [
+   "Care cuvânt e intrusul în „doarme, visează, pernă, se odihnește”?",
+   "pernă",
+   [
+    "doarme",
+    "visează",
+    "se odihnește"
+   ],
+   "„Pernă” nu e verb.",
+   "🛏️"
+  ],
+  [
+   "Care verbe arată mișcarea?",
+   "aleargă, sare, înoată",
+   [
+    "doarme, stă, există",
+    "frumos, rapid, ușor",
+    "minge, coardă, bicicletă"
+   ],
+   "Arată o mișcare.",
+   "🏃"
+  ],
+  [
+   "Care verbe arată o stare?",
+   "doarme, stă, există",
+   [
+    "aleargă, sare, înoată",
+    "scrie, citește, desenează",
+    "roșu, mare, cald"
+   ],
+   "Arată o stare.",
+   "💤"
+  ],
+  [
+   "Ce verb are sens opus lui „intră”?",
+   "iese",
+   [
+    "merge",
+    "vine",
+    "aleargă"
+   ],
+   "Intră – iese.",
+   "🚪"
+  ],
+  [
+   "Ce verb are sens opus lui „urcă”?",
+   "coboară",
+   [
+    "sare",
+    "merge",
+    "fuge"
+   ],
+   "Urcă – coboară.",
+   "⛰️"
+  ],
+  [
+   "Ce verb are sens opus lui „deschide”?",
+   "închide",
+   [
+    "apasă",
+    "împinge",
+    "trage"
+   ],
+   "Deschide – închide.",
+   "🚪"
+  ],
+  [
+   "Ce verb are sens opus lui „râde”?",
+   "plânge",
+   [
+    "zâmbește",
+    "cântă",
+    "vorbește"
+   ],
+   "Râde – plânge.",
+   "😢"
+  ],
+  [
+   "Ce verb are sens opus lui „pleacă”?",
+   "vine",
+   [
+    "merge",
+    "fuge",
+    "aleargă"
+   ],
+   "Pleacă – vine.",
+   "👋"
+  ],
+  [
+   "Ce verb are sens opus lui „întreabă”?",
+   "răspunde",
+   [
+    "spune",
+    "vorbește",
+    "cere"
+   ],
+   "Întreabă – răspunde.",
+   "❓"
+  ],
+  [
+   "Care este verbul din „Vântul de toamnă scutură frunzele.”?",
+   "scutură",
+   [
+    "vântul",
+    "toamnă",
+    "frunzele"
+   ],
+   "Ce face vântul? Scutură.",
+   "🍂"
+  ],
+  [
+   "Care este verbul din „Bunicul meu povestește frumos.”?",
+   "povestește",
+   [
+    "bunicul",
+    "meu",
+    "frumos"
+   ],
+   "Ce face bunicul? Povestește.",
+   "👴"
+  ],
+  [
+   "Care este verbul din „Seara, luna luminează drumul.”?",
+   "luminează",
+   [
+    "seara",
+    "luna",
+    "drumul"
+   ],
+   "Ce face luna? Luminează.",
+   "🌙"
+  ],
+  [
+   "Ce verb potrivit poți folosi în loc de „merge repede”?",
+   "aleargă",
+   [
+    "doarme",
+    "stă",
+    "se odihnește"
+   ],
+   "Aleargă = merge repede.",
+   "🏃"
+  ],
+  [
+   "Ce verb potrivit poți folosi în loc de „vorbește încet”?",
+   "șoptește",
+   [
+    "strigă",
+    "cântă",
+    "râde"
+   ],
+   "Șoptește = vorbește încet.",
+   "🤫"
+  ],
+  [
+   "Ce verb potrivit poți folosi în loc de „vorbește tare”?",
+   "strigă",
+   [
+    "șoptește",
+    "tace",
+    "ascultă"
+   ],
+   "Strigă = vorbește tare.",
+   "📢"
+  ],
+  [
+   "Care este verbul din „Rața înoată pe lac.”?",
+   "înoată",
+   [
+    "rața",
+    "lac",
+    "pe"
+   ],
+   "Ce face rața? Înoată.",
+   "🦆"
+  ],
+  [
+   "Care este verbul din „Fratele meu construiește un castel.”?",
+   "construiește",
+   [
+    "fratele",
+    "castel",
+    "meu"
+   ],
+   "Ce face fratele? Construiește.",
+   "🏰"
+  ],
+  [
+   "Câte verbe sunt în „Ariciul doarme toată iarna.”?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Doar „doarme”.",
+   "🦔"
+  ],
+  [
+   "Ce verb se potrivește? „Bunicii ___ în grădină.”",
+   "lucrează",
+   [
+    "lucrez",
+    "lucrezi",
+    "lucrăm"
+   ],
+   "Ce fac bunicii? Lucrează.",
+   "🌱"
+  ],
+  [
+   "Ce verb are sens opus lui „aprinde”?",
+   "stinge",
+   [
+    "arde",
+    "luminează",
+    "încălzește"
+   ],
+   "Aprinde – stinge.",
+   "💡"
+  ],
+  [
+   "Ce verb are sens opus lui „adoarme”?",
+   "se trezește",
+   [
+    "visează",
+    "sforăie",
+    "se culcă"
+   ],
+   "Adoarme – se trezește.",
+   "⏰"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce verb se potrivește cu cine face acțiunea? „Copilul ___ / Copiii ___”",
+   "aleargă / aleargă",
+   [
+    "aleargă / alergăm",
+    "alergăm / aleargă",
+    "alerg / alergi"
+   ],
+   "Uneori forma e aceeași!",
+   "🏃"
+  ],
+  [
+   "Ce verb se potrivește cu cine face acțiunea? „Elevul ___ / Elevii ___”",
+   "scrie / scriu",
+   [
+    "scriu / scrie",
+    "scrie / scrie",
+    "scriem / scriu"
+   ],
+   "Elevul scrie, elevii scriu.",
+   "✍️"
+  ],
+  [
+   "Ce verb se potrivește cu cine face acțiunea? „Pisica ___ / Pisicile ___”",
+   "doarme / dorm",
+   [
+    "dorm / doarme",
+    "doarme / doarme",
+    "dormi / dorm"
+   ],
+   "Pisica doarme, pisicile dorm.",
+   "🐈"
+  ],
+  [
+   "Ce corectezi în „Copiii citește o poveste.”?",
+   "„citește” devine „citesc”",
+   [
+    "„copiii” devine „copil”",
+    "„poveste” devine „povești”",
+    "nimic"
+   ],
+   "Ce fac copiii? Citesc.",
+   "📖"
+  ],
+  [
+   "Ce corectezi în „Pasărea zbor sus.”?",
+   "„zbor” devine „zboară”",
+   [
+    "„pasărea” devine „păsări”",
+    "„sus” devine „jos”",
+    "nimic"
+   ],
+   "Ce face pasărea? Zboară.",
+   "🐦"
+  ],
+  [
+   "Ce corectezi în „Elevii scrie tema.”?",
+   "„scrie” devine „scriu”",
+   [
+    "„elevii” devine „elevi”",
+    "„tema” devine „teme”",
+    "nimic"
+   ],
+   "Ce fac elevii? Scriu.",
+   "📝"
+  ],
+  [
+   "Ce corectezi în „Câinele dorm în cușcă.”?",
+   "„dorm” devine „doarme”",
+   [
+    "„câinele” devine „câini”",
+    "„cușcă” devine „cuști”",
+    "nimic"
+   ],
+   "Ce face câinele? Doarme.",
+   "🐕"
+  ],
+  [
+   "Care propoziție are verbul potrivit?",
+   "Florile înfloresc primăvara.",
+   [
+    "Florile înflorește primăvara.",
+    "Floarea înfloresc primăvara.",
+    "Florile înflorești primăvara."
+   ],
+   "Ce fac florile? Înfloresc.",
+   "🌷"
+  ],
+  [
+   "Câte verbe sunt în „Dimineața, mă trezesc, mă spăl, mă îmbrac și plec la școală.”?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Mă trezesc, mă spăl, mă îmbrac, plec.",
+   "⏰"
+  ],
+  [
+   "Câte verbe sunt în „Ana, Dan și Mihai sunt colegi de bancă.”?",
+   "1",
+   [
+    "0",
+    "2",
+    "3"
+   ],
+   "Doar „sunt”.",
+   "👫"
+  ],
+  [
+   "Care e verbul care arată o stare în „Copiii aleargă, iar bunicul stă pe bancă.”?",
+   "stă",
+   [
+    "aleargă",
+    "bunicul",
+    "bancă"
+   ],
+   "„Stă” arată o stare.",
+   "🪑"
+  ],
+  [
+   "Care e verbul care arată o acțiune în „Bebelușul doarme, iar mama gătește.”?",
+   "gătește",
+   [
+    "doarme",
+    "mama",
+    "bebelușul"
+   ],
+   "„Gătește” arată o acțiune.",
+   "🍳"
+  ],
+  [
+   "Care propoziție are un verb care arată o stare?",
+   "Pisica stă la soare.",
+   [
+    "Pisica prinde un șoarece.",
+    "Pisica sare pe gard.",
+    "Pisica aleargă după minge."
+   ],
+   "„Stă” arată o stare.",
+   "🐈"
+  ],
+  [
+   "Care propoziție are un verb care arată o acțiune?",
+   "Câinele sapă o groapă.",
+   [
+    "Câinele doarme.",
+    "Câinele stă în cușcă.",
+    "Câinele există."
+   ],
+   "„Sapă” arată o acțiune.",
+   "🐕"
+  ],
+  [
+   "Ce cuvânt e verb în „Dansul a fost frumos, toți au dansat.”?",
+   "au dansat",
+   [
+    "dansul",
+    "frumos",
+    "toți"
+   ],
+   "„Dansul” e substantiv, „au dansat” e verb.",
+   "💃"
+  ],
+  [
+   "Ce cuvânt e verb în „Cântărețul cântă un cântec.”?",
+   "cântă",
+   [
+    "cântărețul",
+    "cântec",
+    "un"
+   ],
+   "Ce face cântărețul? Cântă.",
+   "🎤"
+  ],
+  [
+   "Ce cuvânt e verb în „Pictorul a terminat pictura.”?",
+   "a terminat",
+   [
+    "pictorul",
+    "pictura",
+    "niciunul"
+   ],
+   "Ce a făcut pictorul? A terminat.",
+   "🖼️"
+  ],
+  [
+   "Ce verb se formează din „cântec”?",
+   "cântă",
+   [
+    "cântăreț",
+    "cântecel",
+    "cântat de toți"
+   ],
+   "Cântec – a cânta.",
+   "🎶"
+  ],
+  [
+   "Ce verb se formează din „desen”?",
+   "desenează",
+   [
+    "desenator",
+    "desene",
+    "desenat frumos"
+   ],
+   "Desen – a desena.",
+   "🎨"
+  ],
+  [
+   "Ce verb se formează din „joc”?",
+   "se joacă",
+   [
+    "jucărie",
+    "jucăuș",
+    "jocuri"
+   ],
+   "Joc – a se juca.",
+   "🎲"
+  ],
+  [
+   "Ce verb se formează din „zbor”?",
+   "zboară",
+   [
+    "zburător",
+    "zboruri",
+    "zburat sus"
+   ],
+   "Zbor – a zbura.",
+   "✈️"
+  ],
+  [
+   "Care e verbul potrivit pentru o picătură de ploaie?",
+   "picură",
+   [
+    "latră",
+    "mugește",
+    "zboară"
+   ],
+   "Ploaia picură.",
+   "💧"
+  ],
+  [
+   "Care e verbul potrivit pentru stele?",
+   "strălucesc",
+   [
+    "latră",
+    "înoată",
+    "mugesc"
+   ],
+   "Stelele strălucesc.",
+   "⭐"
+  ],
+  [
+   "Care e verbul potrivit pentru frunzele uscate călcate în picioare?",
+   "foșnesc",
+   [
+    "latră",
+    "strălucesc",
+    "înoată"
+   ],
+   "Frunzele foșnesc.",
+   "🍂"
+  ],
+  [
+   "Care e verbul potrivit pentru zăpada la soare?",
+   "se topește",
+   [
+    "îngheață",
+    "se usucă",
+    "crește"
+   ],
+   "Zăpada se topește.",
+   "☀️"
+  ],
+  [
+   "Care e verbul potrivit pentru apa la frig?",
+   "îngheață",
+   [
+    "se topește",
+    "fierbe",
+    "arde"
+   ],
+   "Apa îngheață.",
+   "🧊"
+  ],
+  [
+   "Ce verbe descriu cel mai bine o zi de joacă în parc?",
+   "alergăm, sărim, ne dăm în leagăn",
+   [
+    "dormim, stăm, ne odihnim",
+    "citim, scriem, socotim",
+    "gătim, spălăm, călcăm"
+   ],
+   "Arată mișcarea și joaca.",
+   "🛝"
+  ],
+  [
+   "Ce verbe arată ce facem la ora de română?",
+   "citim, scriem, povestim",
+   [
+    "alergăm, înotăm, sărim",
+    "gătim, coasem, pictăm",
+    "dormim, visăm, sforăim"
+   ],
+   "Activități de la română.",
+   "📚"
+  ],
+  [
+   "Ce verbe arată ce face o albină?",
+   "zboară, culege, bâzâie",
+   [
+    "latră, roade, mugește",
+    "înoată, ciripește, sapă",
+    "necheză, behăie, miaună"
+   ],
+   "Albina zboară și culege nectar.",
+   "🐝"
+  ],
+  [
+   "Ce verb din „Ana pune masa, apoi Dan aduce farfuriile.” arată acțiunea lui Dan?",
+   "aduce",
+   [
+    "pune",
+    "Ana",
+    "farfuriile"
+   ],
+   "Ce face Dan? Aduce.",
+   "🍽️"
+  ],
+  [
+   "Ce verb din „Ana pune masa, apoi Dan aduce farfuriile.” arată acțiunea Anei?",
+   "pune",
+   [
+    "aduce",
+    "Dan",
+    "masa"
+   ],
+   "Ce face Ana? Pune.",
+   "🍽️"
+  ],
+  [
+   "Care propoziție folosește un verb mai potrivit decât „face”? „Mama face o prăjitură.”",
+   "Mama coace o prăjitură.",
+   [
+    "Mama doarme o prăjitură.",
+    "Mama zboară o prăjitură.",
+    "Mama aleargă o prăjitură."
+   ],
+   "„Coace” e mai exact.",
+   "🍰"
+  ],
+  [
+   "Care propoziție folosește un verb mai potrivit decât „face”? „Bunica face un pulover.”",
+   "Bunica tricotează un pulover.",
+   [
+    "Bunica gătește un pulover.",
+    "Bunica înoată un pulover.",
+    "Bunica latră un pulover."
+   ],
+   "„Tricotează” e mai exact.",
+   "🧶"
+  ],
+  [
+   "Ce verb lipsește ca propoziția să aibă sens? „Ieri, eu ___ la bunici.”",
+   "am fost",
+   [
+    "frumos",
+    "bunicul",
+    "vesel"
+   ],
+   "Ce am făcut? Am fost.",
+   "🏡"
+  ],
+  [
+   "Ce verb lipsește ca propoziția să aibă sens? „Mâine noi ___ la munte.”",
+   "vom merge",
+   [
+    "munte mare",
+    "frumoși",
+    "excursie"
+   ],
+   "Ce vom face? Vom merge.",
+   "⛰️"
+  ],
+  [
+   "Ce corectezi în „Eu și Dan merge la film.”?",
+   "„merge” devine „mergem”",
+   [
+    "„Dan” devine „Dana”",
+    "„film” devine „filme”",
+    "nimic"
+   ],
+   "Eu și Dan = noi mergem.",
+   "🎬"
+  ],
+  [
+   "Ce corectezi în „Tu citesc o carte.”?",
+   "„citesc” devine „citești”",
+   [
+    "„tu” devine „noi”",
+    "„carte” devine „cărți”",
+    "nimic"
+   ],
+   "Tu citești.",
+   "📖"
+  ],
+  [
+   "Ce verb se potrivește? „Vrăbiile ___ pe gard.”",
+   "ciripesc",
+   [
+    "ciripește",
+    "ciripim",
+    "ciripiți"
+   ],
+   "Ce fac vrăbiile? Ciripesc.",
+   "🐦"
+  ],
+  [
+   "Ce verb se potrivește? „Melcul ___ încet.”",
+   "se târăște",
+   [
+    "se târăsc",
+    "ne târâm",
+    "vă târâți"
+   ],
+   "Ce face melcul? Se târăște.",
+   "🐌"
+  ],
+  [
+   "Ce verb se potrivește? „Furnicile ___ grăunțe.”",
+   "cară",
+   [
+    "car",
+    "cari",
+    "cărăm"
+   ],
+   "Ce fac furnicile? Cară.",
+   "🐜"
+  ],
+  [
+   "Câte verbe sunt în „Sunetul clopoțelului anunță pauza, iar copiii ies în curte.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Anunță, ies.",
+   "🔔"
+  ],
+  [
+   "Ce cuvânt NU e verb în „Fluturele zboară, albina bâzâie, iar furnica muncește.”?",
+   "furnica",
+   [
+    "zboară",
+    "bâzâie",
+    "muncește"
+   ],
+   "„Furnica” e substantiv.",
+   "🐜"
+  ],
+  [
+   "Care propoziție are două verbe cu sens opus?",
+   "Ușa se deschide și se închide.",
+   [
+    "Ușa se deschide larg.",
+    "Ușa se închide încet.",
+    "Ușa e deschisă și albă."
+   ],
+   "Deschide – închide.",
+   "🚪"
+  ],
+  [
+   "Ce verb potrivit poți folosi în loc de „mănâncă repede și mult”?",
+   "înfulecă",
+   [
+    "gustă",
+    "ronțăie încet",
+    "ciugulește"
+   ],
+   "Înfulecă = mănâncă repede.",
+   "🍽️"
+  ],
+  [
+   "Ce verb potrivit poți folosi în loc de „se uită cu atenție”?",
+   "privește",
+   [
+    "doarme",
+    "aleargă",
+    "strigă"
+   ],
+   "Privește = se uită atent.",
+   "👀"
+  ],
+  [
+   "Ce verb lipsește? „Grădinarul ___ florile, iar ele ___.”",
+   "udă … cresc",
+   [
+    "crește … udă",
+    "udă … udă",
+    "cresc … cresc"
+   ],
+   "Grădinarul udă, florile cresc.",
+   "🌻"
+  ],
+  [
+   "Care e verbul din „În pădure trăiesc multe animale.”?",
+   "trăiesc",
+   [
+    "pădure",
+    "multe",
+    "animale"
+   ],
+   "Ce fac animalele? Trăiesc.",
+   "🌲"
+  ],
+  [
+   "Ce corectezi în „Mingea sar peste gard.”?",
+   "„sar” devine „sare”",
+   [
+    "„mingea” devine „mingi”",
+    "„gard” devine „garduri”",
+    "nimic"
+   ],
+   "Ce face mingea? Sare.",
+   "⚽"
+  ],
+  [
+   "Ce verb se potrivește? „Noi ___ temele împreună.”",
+   "facem",
+   [
+    "fac",
+    "face",
+    "faceți"
+   ],
+   "Noi facem.",
+   "📚"
+  ],
+  [
+   "Care propoziție are verbul potrivit?",
+   "Albinele adună nectar.",
+   [
+    "Albinele adună nectarul și zbori.",
+    "Albina adunăm nectar.",
+    "Albinele adunați nectar."
+   ],
+   "Ce fac albinele? Adună.",
+   "🐝"
+  ],
+  [
+   "Ce verb potrivit poți folosi în loc de „cade ușor din cer” (despre zăpadă)?",
+   "ninge",
+   [
+    "plouă",
+    "tună",
+    "fulgeră"
+   ],
+   "Ninge = cade zăpadă.",
+   "🌨️"
+  ]
+ ]
+}

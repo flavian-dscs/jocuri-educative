@@ -1,0 +1,1680 @@
+{
+ "id": "3-romana-numarul",
+ "titlu": "Unul sau mai mulți: numărul (singular, plural)",
+ "clasa": 3,
+ "materie": "romana",
+ "usor": [
+  [
+   "La ce număr este cuvântul „caiete”?",
+   "plural",
+   [
+    "singular",
+    "nu are număr",
+    "nu ne putem da seama"
+   ],
+   "Sunt mai multe caiete.",
+   "📒"
+  ],
+  [
+   "La ce număr este cuvântul „flori”?",
+   "plural",
+   [
+    "singular",
+    "nu are număr",
+    "nu ne putem da seama"
+   ],
+   "Sunt mai multe flori.",
+   "🌸"
+  ],
+  [
+   "La ce număr este cuvântul „pom”?",
+   "singular",
+   [
+    "plural",
+    "nu are număr",
+    "nu ne putem da seama"
+   ],
+   "Un singur pom.",
+   "🌳"
+  ],
+  [
+   "La ce număr este cuvântul „masă”?",
+   "singular",
+   [
+    "plural",
+    "nu are număr",
+    "nu ne putem da seama"
+   ],
+   "O singură masă.",
+   "🪑"
+  ],
+  [
+   "Care este pluralul cuvântului „tren”?",
+   "trenuri",
+   [
+    "treni",
+    "trene",
+    "trenă"
+   ],
+   "Un tren, două trenuri.",
+   "🚆"
+  ],
+  [
+   "Care este pluralul cuvântului „masă”?",
+   "mese",
+   [
+    "masi",
+    "masuri",
+    "mase"
+   ],
+   "O masă, două mese.",
+   "🪑"
+  ],
+  [
+   "Care este pluralul cuvântului „carte”?",
+   "cărți",
+   [
+    "carte",
+    "cărțe",
+    "carți"
+   ],
+   "O carte, două cărți.",
+   "📚"
+  ],
+  [
+   "Care este pluralul cuvântului „joc”?",
+   "jocuri",
+   [
+    "joci",
+    "joce",
+    "jocură"
+   ],
+   "Un joc, multe jocuri.",
+   "🎲"
+  ],
+  [
+   "Care este pluralul cuvântului „fată”?",
+   "fete",
+   [
+    "fați",
+    "fată",
+    "fatele"
+   ],
+   "O fată, două fete.",
+   "👧"
+  ],
+  [
+   "Care este pluralul cuvântului „lup”?",
+   "lupi",
+   [
+    "lupuri",
+    "lupe",
+    "lupă"
+   ],
+   "Un lup, doi lupi.",
+   "🐺"
+  ],
+  [
+   "Care este pluralul cuvântului „floare”?",
+   "flori",
+   [
+    "floare",
+    "floari",
+    "florii"
+   ],
+   "O floare, două flori.",
+   "🌼"
+  ],
+  [
+   "Care este pluralul cuvântului „băiat”?",
+   "băieți",
+   [
+    "băiați",
+    "băiate",
+    "băiaturi"
+   ],
+   "Un băiat, doi băieți.",
+   "👦"
+  ],
+  [
+   "Care este pluralul cuvântului „seară”?",
+   "seri",
+   [
+    "seare",
+    "sere",
+    "serii"
+   ],
+   "O seară, două seri.",
+   "🌆"
+  ],
+  [
+   "Care este pluralul cuvântului „copil”?",
+   "copii",
+   [
+    "copile",
+    "copiluri",
+    "copili"
+   ],
+   "Un copil, doi copii.",
+   "👫"
+  ],
+  [
+   "Care este pluralul cuvântului „pom”?",
+   "pomi",
+   [
+    "pomuri",
+    "pome",
+    "pomă"
+   ],
+   "Un pom, doi pomi.",
+   "🌳"
+  ],
+  [
+   "Care este pluralul cuvântului „casă”?",
+   "case",
+   [
+    "casi",
+    "casuri",
+    "căsi"
+   ],
+   "O casă, două case.",
+   "🏠"
+  ],
+  [
+   "Care este singularul cuvântului „flori”?",
+   "floare",
+   [
+    "flor",
+    "flore",
+    "florie"
+   ],
+   "Două flori, o floare.",
+   "🌸"
+  ],
+  [
+   "Care este singularul cuvântului „copii”?",
+   "copil",
+   [
+    "copi",
+    "copie",
+    "copiu"
+   ],
+   "Doi copii, un copil.",
+   "🧒"
+  ],
+  [
+   "Care este singularul cuvântului „mese”?",
+   "masă",
+   [
+    "mesă",
+    "mes",
+    "masa mare"
+   ],
+   "Două mese, o masă.",
+   "🪑"
+  ],
+  [
+   "Care este singularul cuvântului „trenuri”?",
+   "tren",
+   [
+    "trenu",
+    "trenură",
+    "treni"
+   ],
+   "Două trenuri, un tren.",
+   "🚆"
+  ],
+  [
+   "Ce înseamnă „singular”?",
+   "unul singur",
+   [
+    "mai mulți",
+    "niciunul",
+    "doi sau trei"
+   ],
+   "Un copil, o floare.",
+   "1️⃣"
+  ],
+  [
+   "Ce înseamnă „plural”?",
+   "mai mulți",
+   [
+    "unul singur",
+    "niciunul",
+    "doar jumătate"
+   ],
+   "Copii, flori.",
+   "🔢"
+  ],
+  [
+   "Ce cuvânt pui în fața unui substantiv la singular?",
+   "un sau o",
+   [
+    "doi sau două",
+    "mulți sau multe",
+    "trei"
+   ],
+   "Un pom, o floare.",
+   "1️⃣"
+  ],
+  [
+   "Ce cuvânt pui în fața unui substantiv la plural?",
+   "doi, două sau mulți",
+   [
+    "un",
+    "o",
+    "unu"
+   ],
+   "Doi pomi, două flori.",
+   "🔢"
+  ],
+  [
+   "În „doi ardei”, la ce număr este cuvântul „ardei”?",
+   "plural",
+   [
+    "singular",
+    "nu are număr",
+    "nu ne putem da seama"
+   ],
+   "Ne dăm seama după „doi”.",
+   "🫑"
+  ],
+  [
+   "În „un ardei”, la ce număr este cuvântul „ardei”?",
+   "singular",
+   [
+    "plural",
+    "nu are număr",
+    "nu ne putem da seama"
+   ],
+   "Ne dăm seama după „un”.",
+   "🫑"
+  ],
+  [
+   "Care cuvânt are doar plural?",
+   "ochelari",
+   [
+    "ochi",
+    "pantof",
+    "creion"
+   ],
+   "Nu spunem „un ochelar”.",
+   "👓"
+  ],
+  [
+   "Care cuvânt are doar plural?",
+   "tăiței",
+   [
+    "tăietor",
+    "cuțit",
+    "linguriță"
+   ],
+   "Nu spunem „un tăiței”.",
+   "🍜"
+  ],
+  [
+   "Care cuvânt are aceeași formă la singular și la plural?",
+   "ardei",
+   [
+    "pom",
+    "carte",
+    "fată"
+   ],
+   "Un ardei, doi ardei.",
+   "🫑"
+  ],
+  [
+   "Care cuvânt are aceeași formă la singular și la plural?",
+   "pui",
+   [
+    "pisică",
+    "câine",
+    "cal"
+   ],
+   "Un pui, trei pui.",
+   "🐥"
+  ],
+  [
+   "Care cuvânt are aceeași formă la singular și la plural?",
+   "ochi",
+   [
+    "nas",
+    "gură",
+    "frunte"
+   ],
+   "Un ochi, doi ochi.",
+   "👁️"
+  ],
+  [
+   "Care cuvânt este la plural?",
+   "mere",
+   [
+    "măr",
+    "pară",
+    "prună"
+   ],
+   "Mai multe mere.",
+   "🍎"
+  ],
+  [
+   "Care cuvânt este la plural?",
+   "elevi",
+   [
+    "elev",
+    "elevă",
+    "școală"
+   ],
+   "Mai mulți elevi.",
+   "🧑‍🎓"
+  ],
+  [
+   "Care cuvânt este la singular?",
+   "pisică",
+   [
+    "pisici",
+    "câini",
+    "cai"
+   ],
+   "O singură pisică.",
+   "🐈"
+  ],
+  [
+   "Care cuvânt este la singular?",
+   "stea",
+   [
+    "stele",
+    "nori",
+    "flori"
+   ],
+   "O singură stea.",
+   "⭐"
+  ],
+  [
+   "Care cuvânt este la plural?",
+   "păsări",
+   [
+    "pasăre",
+    "cuib",
+    "pană"
+   ],
+   "Mai multe păsări.",
+   "🐦"
+  ],
+  [
+   "Cum se numește forma „un copil”?",
+   "singular",
+   [
+    "plural",
+    "feminin",
+    "neutru"
+   ],
+   "Unul singur.",
+   "🧒"
+  ],
+  [
+   "Cum se numește forma „mulți copii”?",
+   "plural",
+   [
+    "singular",
+    "masculin",
+    "neutru"
+   ],
+   "Mai mulți.",
+   "👫"
+  ],
+  [
+   "Care este pluralul cuvântului „pix”?",
+   "pixuri",
+   [
+    "pixi",
+    "pixe",
+    "pixă"
+   ],
+   "Un pix, două pixuri.",
+   "🖊️"
+  ],
+  [
+   "Care este pluralul cuvântului „scaun”?",
+   "scaune",
+   [
+    "scauni",
+    "scaunuri",
+    "scaună"
+   ],
+   "Un scaun, două scaune.",
+   "🪑"
+  ],
+  [
+   "Care este pluralul cuvântului „pisică”?",
+   "pisici",
+   [
+    "pisice",
+    "pisicuri",
+    "pisică"
+   ],
+   "O pisică, două pisici.",
+   "🐈"
+  ],
+  [
+   "Care este pluralul cuvântului „câine”?",
+   "câini",
+   [
+    "câine",
+    "câinuri",
+    "câinele"
+   ],
+   "Un câine, doi câini.",
+   "🐕"
+  ],
+  [
+   "Care este pluralul cuvântului „stea”?",
+   "stele",
+   [
+    "stei",
+    "steaua",
+    "steuri"
+   ],
+   "O stea, două stele.",
+   "⭐"
+  ],
+  [
+   "Care este pluralul cuvântului „frate”?",
+   "frați",
+   [
+    "frate",
+    "fraturi",
+    "frații mari"
+   ],
+   "Un frate, doi frați.",
+   "👦"
+  ],
+  [
+   "Care este pluralul cuvântului „bancă”?",
+   "bănci",
+   [
+    "bance",
+    "băncuri",
+    "banci"
+   ],
+   "O bancă, două bănci.",
+   "🪑"
+  ],
+  [
+   "În ce se termină de obicei pluralul?",
+   "în i, e sau uri",
+   [
+    "în a sau ă",
+    "doar în o",
+    "doar în u"
+   ],
+   "Pomi, case, trenuri.",
+   "🔤"
+  ],
+  [
+   "Cuvântul „ochelari” are singular?",
+   "nu",
+   [
+    "da"
+   ],
+   "Spunem „o pereche de ochelari”.",
+   "👓"
+  ],
+  [
+   "Este corect „doi trenuri”?",
+   "nu",
+   [
+    "da"
+   ],
+   "Corect: două trenuri.",
+   "🚆"
+  ],
+  [
+   "Care e corect?",
+   "două cărți",
+   [
+    "doi cărți",
+    "două carte",
+    "doi carte"
+   ],
+   "O carte, două cărți.",
+   "📚"
+  ],
+  [
+   "Care e corect?",
+   "doi pomi",
+   [
+    "două pomi",
+    "doi pom",
+    "două pom"
+   ],
+   "Un pom, doi pomi.",
+   "🌳"
+  ]
+ ],
+ "normal": [
+  [
+   "Trecem la plural: „Copilul vesel cântă.”",
+   "Copiii veseli cântă.",
+   [
+    "Copiii vesel cântă.",
+    "Copilul veseli cântă.",
+    "Copilul vesel cântă tare."
+   ],
+   "Se schimbă și cuvintele din jur.",
+   "🎤"
+  ],
+  [
+   "Trecem la plural: „Floarea albă înflorește.”",
+   "Florile albe înfloresc.",
+   [
+    "Florile albă înflorește.",
+    "Floarea albe înfloresc.",
+    "Florile albe înflorește."
+   ],
+   "Toată propoziția trece la plural.",
+   "🌼"
+  ],
+  [
+   "Trecem la plural: „Pisica doarme.”",
+   "Pisicile dorm.",
+   [
+    "Pisicile doarme.",
+    "Pisica dorm.",
+    "Pisicii dorm."
+   ],
+   "Pisicile (mai multe) dorm.",
+   "🐈"
+  ],
+  [
+   "Trecem la plural: „Câinele latră.”",
+   "Câinii latră.",
+   [
+    "Câinele latră tare.",
+    "Câinii lătrați.",
+    "Câinii latri."
+   ],
+   "„Latră” rămâne la fel.",
+   "🐕"
+  ],
+  [
+   "Trecem la plural: „Elevul scrie.”",
+   "Elevii scriu.",
+   [
+    "Elevii scrie.",
+    "Elevul scriu.",
+    "Elevi scrie."
+   ],
+   "Elevii (mai mulți) scriu.",
+   "✍️"
+  ],
+  [
+   "Trecem la singular: „Băieții aleargă.”",
+   "Băiatul aleargă.",
+   [
+    "Băieții aleargă repede.",
+    "Băiatul aleargă repede.",
+    "Băieții aleargă azi."
+   ],
+   "Un singur băiat.",
+   "🏃"
+  ],
+  [
+   "Trecem la singular: „Merele sunt roșii.”",
+   "Mărul este roșu.",
+   [
+    "Merele este roșu.",
+    "Mărul sunt roșii.",
+    "Mărul este roșii."
+   ],
+   "Un măr roșu.",
+   "🍎"
+  ],
+  [
+   "Trecem la singular: „Stelele strălucesc.”",
+   "Steaua strălucește.",
+   [
+    "Stelele strălucește.",
+    "Steaua strălucesc.",
+    "Stea strălucesc."
+   ],
+   "O stea.",
+   "⭐"
+  ],
+  [
+   "Ce sunet se schimbă în mijlocul cuvântului când „carte” devine „cărți”?",
+   "a devine ă",
+   [
+    "t devine d",
+    "c devine g",
+    "nu se schimbă nimic"
+   ],
+   "Carte – cărți.",
+   "🔄"
+  ],
+  [
+   "Ce se schimbă când „băiat” devine „băieți”?",
+   "a devine e, t devine ț",
+   [
+    "nu se schimbă nimic",
+    "se adaugă „uri”",
+    "dispare litera „b”"
+   ],
+   "Băiat – băieți.",
+   "🔄"
+  ],
+  [
+   "Ce se schimbă când „floare” devine „flori”?",
+   "oa devine o",
+   [
+    "nu se schimbă nimic",
+    "se adaugă „uri”",
+    "f devine v"
+   ],
+   "Floare – flori.",
+   "🔄"
+  ],
+  [
+   "Ce se schimbă când „seară” devine „seri”?",
+   "ea devine e",
+   [
+    "nu se schimbă nimic",
+    "se adaugă „uri”",
+    "s devine ș"
+   ],
+   "Seară – seri.",
+   "🔄"
+  ],
+  [
+   "Care e pluralul lui „măr”?",
+   "mere",
+   [
+    "măruri",
+    "mări",
+    "măre"
+   ],
+   "Un măr, două mere.",
+   "🍎"
+  ],
+  [
+   "Care e pluralul lui „munte”?",
+   "munți",
+   [
+    "munte",
+    "munturi",
+    "muntele"
+   ],
+   "Un munte, doi munți.",
+   "⛰️"
+  ],
+  [
+   "Care e pluralul lui „cuțit”?",
+   "cuțite",
+   [
+    "cuțiți",
+    "cuțituri",
+    "cuțită"
+   ],
+   "Un cuțit, două cuțite.",
+   "🔪"
+  ],
+  [
+   "Care e pluralul lui „ou”?",
+   "ouă",
+   [
+    "oi",
+    "ouri",
+    "oue"
+   ],
+   "Un ou, două ouă.",
+   "🥚"
+  ],
+  [
+   "Care e pluralul lui „perete”?",
+   "pereți",
+   [
+    "perete",
+    "peretături",
+    "peretele"
+   ],
+   "Un perete, doi pereți.",
+   "🧱"
+  ],
+  [
+   "Care e pluralul lui „lingură”?",
+   "linguri",
+   [
+    "lingure",
+    "lingururi",
+    "lingurăi"
+   ],
+   "O lingură, două linguri.",
+   "🥄"
+  ],
+  [
+   "Care e pluralul lui „poartă”?",
+   "porți",
+   [
+    "poarte",
+    "portări",
+    "poarți"
+   ],
+   "O poartă, două porți.",
+   "🚪"
+  ],
+  [
+   "Care e pluralul lui „pădure”?",
+   "păduri",
+   [
+    "pădure",
+    "pădurei",
+    "pădurele"
+   ],
+   "O pădure, două păduri.",
+   "🌲"
+  ],
+  [
+   "Care e pluralul lui „nor”?",
+   "nori",
+   [
+    "noruri",
+    "nore",
+    "noră"
+   ],
+   "Un nor, doi nori.",
+   "☁️"
+  ],
+  [
+   "Care e pluralul lui „lac”?",
+   "lacuri",
+   [
+    "laci",
+    "lace",
+    "lacă"
+   ],
+   "Un lac, două lacuri.",
+   "🏞️"
+  ],
+  [
+   "Care e pluralul lui „drum”?",
+   "drumuri",
+   [
+    "drumi",
+    "drume",
+    "drumă"
+   ],
+   "Un drum, două drumuri.",
+   "🛣️"
+  ],
+  [
+   "Care e pluralul lui „fluture”?",
+   "fluturi",
+   [
+    "fluturii mici",
+    "flutururi",
+    "flutură"
+   ],
+   "Un fluture, doi fluturi.",
+   "🦋"
+  ],
+  [
+   "Care e pluralul lui „rață”?",
+   "rațe",
+   [
+    "rați",
+    "rățuri",
+    "raze"
+   ],
+   "O rață, două rațe.",
+   "🦆"
+  ],
+  [
+   "Care e pluralul lui „iarbă”?",
+   "ierburi",
+   [
+    "iarbe",
+    "ierbi",
+    "iarbi"
+   ],
+   "O iarbă, multe ierburi.",
+   "🌿"
+  ],
+  [
+   "Câte substantive sunt la plural în „Copiii au două mingi și un zmeu.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Copiii, mingi.",
+   "⚽"
+  ],
+  [
+   "Câte substantive sunt la singular în „Fata are o pisică și doi câini.”?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Fata, pisică.",
+   "🐈"
+  ],
+  [
+   "Care substantiv e la plural în „Bunica a cules flori din grădină.”?",
+   "flori",
+   [
+    "bunica",
+    "grădină",
+    "a cules"
+   ],
+   "Mai multe flori.",
+   "🌸"
+  ],
+  [
+   "Care substantiv e la singular în „Copiii hrănesc rața.”?",
+   "rața",
+   [
+    "copiii",
+    "hrănesc",
+    "niciunul"
+   ],
+   "O singură rață.",
+   "🦆"
+  ],
+  [
+   "Cum îți dai seama dacă „pui” e la singular sau plural?",
+   "după cuvântul din fața lui",
+   [
+    "după prima literă",
+    "după ultima literă",
+    "nu ne putem da seama niciodată"
+   ],
+   "Un pui / trei pui.",
+   "🐥"
+  ],
+  [
+   "În „trei pui”, cuvântul „pui” e la numărul…",
+   "plural",
+   [
+    "singular",
+    "nu are număr",
+    "nu ne putem da seama"
+   ],
+   "„Trei” arată mai mulți.",
+   "🐥"
+  ],
+  [
+   "În „un ochi”, cuvântul „ochi” e la numărul…",
+   "singular",
+   [
+    "plural",
+    "nu are număr",
+    "nu ne putem da seama"
+   ],
+   "„Un” arată unul singur.",
+   "👁️"
+  ],
+  [
+   "Ce spunem în loc de „un ochelar”?",
+   "o pereche de ochelari",
+   [
+    "un ochelare",
+    "o ochelară",
+    "doi ochelar"
+   ],
+   "„Ochelari” are doar plural.",
+   "👓"
+  ],
+  [
+   "Care propoziție e corectă?",
+   "Am cumpărat doi ardei.",
+   [
+    "Am cumpărat doi ardeie.",
+    "Am cumpărat două ardei.",
+    "Am cumpărat doi ardeii."
+   ],
+   "Un ardei, doi ardei.",
+   "🫑"
+  ],
+  [
+   "Care propoziție e corectă?",
+   "Găina are trei pui.",
+   [
+    "Găina are trei puie.",
+    "Găina are trei puiuri.",
+    "Găina are trei puii."
+   ],
+   "Un pui, trei pui.",
+   "🐔"
+  ],
+  [
+   "Care grup are toate cuvintele la plural?",
+   "cărți, mere, nori",
+   [
+    "carte, mere, nori",
+    "cărți, măr, nori",
+    "cărți, mere, nor"
+   ],
+   "Toate sunt mai multe.",
+   "📚"
+  ],
+  [
+   "Care grup are toate cuvintele la singular?",
+   "pom, casă, stea",
+   [
+    "pomi, casă, stea",
+    "pom, case, stea",
+    "pom, casă, stele"
+   ],
+   "Toate sunt câte unul.",
+   "🌳"
+  ],
+  [
+   "Care e intrusul în „pomi, flori, casă, nori”?",
+   "casă",
+   [
+    "pomi",
+    "flori",
+    "nori"
+   ],
+   "„Casă” e la singular.",
+   "🏠"
+  ],
+  [
+   "Care e intrusul în „mere, nor, pere, prune”?",
+   "nor",
+   [
+    "mere",
+    "pere",
+    "prune"
+   ],
+   "„Nor” e la singular.",
+   "☁️"
+  ],
+  [
+   "Ce cuvânt lipsește? „O vacă, două ___.”",
+   "vaci",
+   [
+    "vace",
+    "vacuri",
+    "vacă"
+   ],
+   "O vacă, două vaci.",
+   "🐄"
+  ],
+  [
+   "Ce cuvânt lipsește? „Un caiet, două ___.”",
+   "caiete",
+   [
+    "caieți",
+    "caieturi",
+    "caietă"
+   ],
+   "Un caiet, două caiete.",
+   "📒"
+  ],
+  [
+   "Ce cuvânt lipsește? „O școală, două ___.”",
+   "școli",
+   [
+    "școale",
+    "școle",
+    "școluri"
+   ],
+   "O școală, două școli.",
+   "🏫"
+  ],
+  [
+   "Ce cuvânt lipsește? „Un leu, doi ___.”",
+   "lei",
+   [
+    "leuri",
+    "leie",
+    "leuți"
+   ],
+   "Un leu, doi lei.",
+   "🦁"
+  ],
+  [
+   "Ce cuvânt lipsește? „O nucă, două ___.”",
+   "nuci",
+   [
+    "nuce",
+    "nucuri",
+    "nucă"
+   ],
+   "O nucă, două nuci.",
+   "🌰"
+  ],
+  [
+   "Ce cuvânt lipsește? „Un dulap, două ___.”",
+   "dulapuri",
+   [
+    "dulapi",
+    "dulape",
+    "dulapă"
+   ],
+   "Un dulap, două dulapuri.",
+   "🗄️"
+  ],
+  [
+   "Ce cuvânt lipsește? „Un cal, doi ___.”",
+   "cai",
+   [
+    "caluri",
+    "cale",
+    "cali"
+   ],
+   "Un cal, doi cai.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt lipsește? „O oaie, două ___.”",
+   "oi",
+   [
+    "oaie",
+    "oaii",
+    "oiuri"
+   ],
+   "O oaie, două oi.",
+   "🐑"
+  ],
+  [
+   "Ce cuvânt lipsește? „O frunză, două ___.”",
+   "frunze",
+   [
+    "frunzi",
+    "frunzuri",
+    "frunză"
+   ],
+   "O frunză, două frunze.",
+   "🍃"
+  ],
+  [
+   "Ce cuvânt lipsește? „Un urs, doi ___.”",
+   "urși",
+   [
+    "ursuri",
+    "urse",
+    "ursi"
+   ],
+   "Un urs, doi urși.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt lipsește? „O minge, două ___.”",
+   "mingi",
+   [
+    "minge",
+    "mingiuri",
+    "mingele"
+   ],
+   "O minge, două mingi.",
+   "⚽"
+  ]
+ ],
+ "greu": [
+  [
+   "Trecem la plural: „Băiatul harnic citește o carte.”",
+   "Băieții harnici citesc cărți.",
+   [
+    "Băiatul harnici citesc cărți.",
+    "Băieții harnic citește o carte.",
+    "Băieții harnici citește cărți."
+   ],
+   "Toate cuvintele se potrivesc la plural.",
+   "📚"
+  ],
+  [
+   "Trecem la plural: „Fata veselă dansează.”",
+   "Fetele vesele dansează.",
+   [
+    "Fetele veselă dansează.",
+    "Fata vesele dansează.",
+    "Fetele veseli dansează."
+   ],
+   "„Dansează” rămâne la fel.",
+   "💃"
+  ],
+  [
+   "Trecem la plural: „Pomul înalt are un cuib.”",
+   "Pomii înalți au cuiburi.",
+   [
+    "Pomii înalt are cuiburi.",
+    "Pomul înalți au cuiburi.",
+    "Pomii înalți are cuib."
+   ],
+   "Totul trece la plural.",
+   "🌳"
+  ],
+  [
+   "Trecem la plural: „Steaua mică strălucește.”",
+   "Stelele mici strălucesc.",
+   [
+    "Stelele mică strălucește.",
+    "Steaua mici strălucesc.",
+    "Stelele mici strălucește."
+   ],
+   "Toate cuvintele se schimbă.",
+   "⭐"
+  ],
+  [
+   "Trecem la singular: „Florile roșii miros frumos.”",
+   "Floarea roșie miroase frumos.",
+   [
+    "Floarea roșii miros frumos.",
+    "Florile roșie miroase frumos.",
+    "Floarea roșie miros frumos."
+   ],
+   "O floare roșie miroase.",
+   "🌹"
+  ],
+  [
+   "Trecem la singular: „Elevii silitori scriu teme.”",
+   "Elevul silitor scrie o temă.",
+   [
+    "Elevul silitori scriu teme.",
+    "Elevii silitor scrie o temă.",
+    "Elevul silitor scriu o temă."
+   ],
+   "Unul singur.",
+   "✍️"
+  ],
+  [
+   "Trecem la singular: „Copiii mici se joacă cu mingi.”",
+   "Copilul mic se joacă cu o minge.",
+   [
+    "Copiii mic se joacă cu o minge.",
+    "Copilul mici se joacă cu mingi.",
+    "Copilul mic se joacă cu mingi mari."
+   ],
+   "Totul trece la singular.",
+   "⚽"
+  ],
+  [
+   "Câte greșeli sunt în „Două pisică negri doarme.”?",
+   "3",
+   [
+    "1",
+    "2",
+    "0"
+   ],
+   "Corect: Două pisici negre dorm.",
+   "🐈‍⬛"
+  ],
+  [
+   "Care e forma corectă a propoziției „Trei câine mari latră.”?",
+   "Trei câini mari latră.",
+   [
+    "Trei câine mare latră.",
+    "Trei câini mare latră.",
+    "Trei câinele mari latră."
+   ],
+   "Trei câini.",
+   "🐕"
+  ],
+  [
+   "Care propoziție are o greșeală de număr?",
+   "Doi băiat aleargă.",
+   [
+    "Doi băieți aleargă.",
+    "Un băiat aleargă.",
+    "Băieții aleargă."
+   ],
+   "Corect: doi băieți.",
+   "⚠️"
+  ],
+  [
+   "Care propoziție are o greșeală de număr?",
+   "Am mâncat trei măr.",
+   [
+    "Am mâncat trei mere.",
+    "Am mâncat un măr.",
+    "Am mâncat mere."
+   ],
+   "Corect: trei mere.",
+   "⚠️"
+  ],
+  [
+   "Care propoziție e corectă?",
+   "Pe masă sunt două pâini.",
+   [
+    "Pe masă sunt două pâine.",
+    "Pe masă sunt doi pâini.",
+    "Pe masă e două pâini."
+   ],
+   "O pâine, două pâini.",
+   "🍞"
+  ],
+  [
+   "În ce perechi se schimbă un sunet din mijlocul cuvântului?",
+   "carte – cărți",
+   [
+    "pom – pomi",
+    "lup – lupi",
+    "tren – trenuri"
+   ],
+   "a devine ă.",
+   "🔄"
+  ],
+  [
+   "În care pereche NU se schimbă niciun sunet din mijloc?",
+   "pom – pomi",
+   [
+    "carte – cărți",
+    "seară – seri",
+    "băiat – băieți"
+   ],
+   "Se adaugă doar „i” la sfârșit.",
+   "🔄"
+  ],
+  [
+   "Care cuvânt are pluralul în „uri”?",
+   "lac",
+   [
+    "lup",
+    "pisică",
+    "floare"
+   ],
+   "Un lac, două lacuri.",
+   "🏞️"
+  ],
+  [
+   "Care cuvânt are pluralul în „e”?",
+   "casă",
+   [
+    "pom",
+    "tren",
+    "lup"
+   ],
+   "O casă, două case.",
+   "🏠"
+  ],
+  [
+   "Care cuvânt are pluralul în „i”?",
+   "lup",
+   [
+    "tren",
+    "lac",
+    "joc"
+   ],
+   "Un lup, doi lupi.",
+   "🐺"
+  ],
+  [
+   "Care grup are pluralul în „uri” la toate cuvintele?",
+   "tren, joc, drum",
+   [
+    "tren, lup, drum",
+    "joc, pom, lac",
+    "drum, casă, tren"
+   ],
+   "Trenuri, jocuri, drumuri.",
+   "🔤"
+  ],
+  [
+   "Care grup are pluralul la fel ca singularul la toate cuvintele?",
+   "ardei, pui, ochi",
+   [
+    "ardei, pom, ochi",
+    "pui, cal, ochi",
+    "ochi, nas, ardei"
+   ],
+   "Un ardei – doi ardei, un pui – trei pui.",
+   "🫑"
+  ],
+  [
+   "Ce cuvânt are doar plural, dintre „ochi”, „ochelari”, „ochiuri”?",
+   "ochelari",
+   [
+    "ochi",
+    "ochiuri",
+    "niciunul"
+   ],
+   "„Ochi” și „ochiuri” au și singular.",
+   "👓"
+  ],
+  [
+   "În „Pisica are trei pui și un ghem.”, câte substantive sunt la plural?",
+   "1",
+   [
+    "0",
+    "2",
+    "3"
+   ],
+   "Doar „pui”, după cuvântul „trei”.",
+   "🐱"
+  ],
+  [
+   "În „Am un ochi albastru.”, cuvântul „ochi” e la numărul…",
+   "singular",
+   [
+    "plural",
+    "nu are număr",
+    "nu ne putem da seama"
+   ],
+   "„Un” arată singularul.",
+   "👁️"
+  ],
+  [
+   "Ce corectezi în „Am doi ochi albastru.”?",
+   "„albastru” devine „albaștri”",
+   [
+    "„ochi” devine „ochii”",
+    "„doi” devine „două”",
+    "nu e nimic de corectat"
+   ],
+   "Doi ochi albaștri: și însușirea trece la plural.",
+   "🔧"
+  ],
+  [
+   "Care e pluralul corect pentru „un ardei roșu”?",
+   "doi ardei roșii",
+   [
+    "doi ardeii roșii",
+    "doi ardei roșu",
+    "două ardei roșie"
+   ],
+   "Ardei rămâne la fel, adjectivul se schimbă.",
+   "🫑"
+  ],
+  [
+   "Care e pluralul corect pentru „o pereche de ochelari”?",
+   "două perechi de ochelari",
+   [
+    "două pereche de ochelari",
+    "doi ochelari de perechi",
+    "două perechii de ochelari"
+   ],
+   "Se schimbă „pereche”, nu „ochelari”.",
+   "👓"
+  ],
+  [
+   "Care cuvinte se schimbă în „Copilul cântă” trecut la plural?",
+   "copilul și cântă",
+   [
+    "doar copilul",
+    "doar cântă",
+    "niciunul"
+   ],
+   "Copiii cântă: „cântă” rămâne la fel!",
+   "🤔"
+  ],
+  [
+   "Care cuvinte se schimbă în „Elevul scrie” trecut la plural?",
+   "elevul și scrie",
+   [
+    "doar elevul",
+    "doar scrie",
+    "niciunul"
+   ],
+   "Elevii scriu.",
+   "✍️"
+  ],
+  [
+   "Ce cuvânt e la plural în „Ana și Ioana sunt surori.”?",
+   "surori",
+   [
+    "Ana",
+    "Ioana",
+    "sunt"
+   ],
+   "O soră, două surori.",
+   "👭"
+  ],
+  [
+   "Care e singularul lui „surori”?",
+   "soră",
+   [
+    "sore",
+    "sură",
+    "surorie"
+   ],
+   "Două surori, o soră.",
+   "👧"
+  ],
+  [
+   "Care e singularul lui „frați”?",
+   "frate",
+   [
+    "frat",
+    "fraț",
+    "frații"
+   ],
+   "Doi frați, un frate.",
+   "👦"
+  ],
+  [
+   "Care e singularul lui „oameni”?",
+   "om",
+   [
+    "oamen",
+    "oame",
+    "oman"
+   ],
+   "Doi oameni, un om.",
+   "🧍"
+  ],
+  [
+   "Care e pluralul lui „om”?",
+   "oameni",
+   [
+    "omi",
+    "omuri",
+    "oame"
+   ],
+   "Un om, doi oameni.",
+   "🧑‍🤝‍🧑"
+  ],
+  [
+   "Care e pluralul lui „zi”?",
+   "zile",
+   [
+    "zii",
+    "ziuri",
+    "zie"
+   ],
+   "O zi, două zile.",
+   "📅"
+  ],
+  [
+   "Care e singularul lui „nopți”?",
+   "noapte",
+   [
+    "noptă",
+    "nopte",
+    "noaptă"
+   ],
+   "Două nopți, o noapte.",
+   "🌙"
+  ],
+  [
+   "Care e singularul lui „ouă”?",
+   "ou",
+   [
+    "oă",
+    "oue",
+    "ouă mare"
+   ],
+   "Două ouă, un ou.",
+   "🥚"
+  ],
+  [
+   "Care e singularul lui „mere”?",
+   "măr",
+   [
+    "mer",
+    "mere mic",
+    "meră"
+   ],
+   "Două mere, un măr.",
+   "🍎"
+  ],
+  [
+   "Câte substantive la plural sunt în „Bunicii au o vacă, două oi și mulți pui.”?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Bunicii, oi, pui (vacă e singular).",
+   "🐑"
+  ],
+  [
+   "Ce cuvânt de numărat se potrivește? „___ trenuri”",
+   "două",
+   [
+    "doi",
+    "un",
+    "o"
+   ],
+   "Un tren, două trenuri.",
+   "🚆"
+  ],
+  [
+   "Ce cuvânt de numărat se potrivește? „___ cai”",
+   "doi",
+   [
+    "două",
+    "un",
+    "o"
+   ],
+   "Un cal, doi cai.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt de numărat se potrivește? „___ ouă”",
+   "două",
+   [
+    "doi",
+    "un",
+    "o"
+   ],
+   "Un ou, două ouă.",
+   "🥚"
+  ],
+  [
+   "Ce corectezi în „Am văzut două cai în câmp.”?",
+   "„două” devine „doi”",
+   [
+    "„cai” devine „cal”",
+    "„câmp” devine „câmpuri”",
+    "nimic"
+   ],
+   "Un cal, doi cai.",
+   "🐴"
+  ],
+  [
+   "Ce corectezi în „Pe cer sunt mulți stele.”?",
+   "„mulți” devine „multe”",
+   [
+    "„stele” devine „stea”",
+    "„cer” devine „ceruri”",
+    "nimic"
+   ],
+   "O stea, multe stele.",
+   "⭐"
+  ],
+  [
+   "Ce corectezi în „Am trei caiet noi.”?",
+   "„caiet” devine „caiete”",
+   [
+    "„trei” devine „un”",
+    "„noi” devine „nou”",
+    "nimic"
+   ],
+   "Trei caiete noi.",
+   "📒"
+  ],
+  [
+   "Ce corectezi în „În livadă cresc un pomi.”?",
+   "„un” devine „mulți”",
+   [
+    "„pomi” devine „pomuri” și „cresc” rămâne",
+    "„livadă” devine „livezi”",
+    "nimic"
+   ],
+   "Corect: În livadă cresc mulți pomi.",
+   "🌳"
+  ],
+  [
+   "La ce număr este „copii” în „Doi copii se joacă.”?",
+   "plural",
+   [
+    "singular",
+    "nu are număr",
+    "nu ne putem da seama"
+   ],
+   "Mai mulți copii.",
+   "👫"
+  ],
+  [
+   "Care este forma corectă pentru mai mulți copii, cu articol: „___ se joacă în parc.”",
+   "Copiii",
+   [
+    "Copii",
+    "Copiiii",
+    "Copilii"
+   ],
+   "Cu doi „i”: copii, cu trei „i”: copiii.",
+   "👫"
+  ],
+  [
+   "Câte substantive își păstrează forma, din „ardei, pui, ochi, pom, carte”?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Ardei, pui, ochi.",
+   "🔢"
+  ],
+  [
+   "Ce cuvânt se potrivește? „Un iepure, doi ___.”",
+   "iepuri",
+   [
+    "iepure",
+    "iepururi",
+    "iepuroi"
+   ],
+   "Un iepure, doi iepuri.",
+   "🐇"
+  ],
+  [
+   "Trecem la plural: „Mărul copt a căzut.”",
+   "Merele coapte au căzut.",
+   [
+    "Mărurile coapte au căzut.",
+    "Merele copt a căzut.",
+    "Merele coapte a căzut."
+   ],
+   "Un măr copt, două mere coapte.",
+   "🍎"
+  ],
+  [
+   "Ce corectezi în „Am văzut doi urs în pădure.”?",
+   "„urs” devine „urși”",
+   [
+    "„doi” devine „două”",
+    "„pădure” devine „păduri”",
+    "nimic"
+   ],
+   "Doi urși.",
+   "🐻"
+  ],
+  [
+   "Care e pluralul corect pentru „o floare frumoasă”?",
+   "două flori frumoase",
+   [
+    "două floare frumoase",
+    "două flori frumoasă",
+    "doi flori frumoși"
+   ],
+   "Toate cuvintele trec la plural.",
+   "🌺"
+  ]
+ ]
+}

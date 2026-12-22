@@ -1,0 +1,1680 @@
+{
+ "id": "3-stiinte-reactii-animale",
+ "titlu": "Cum reacționează animalele la frig, căldură, pericol și mișcare",
+ "clasa": 3,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Cum se numește călătoria berzelor spre țările calde?",
+   "migrație",
+   [
+    "hibernare",
+    "camuflaj",
+    "năpârlire"
+   ],
+   "Berzele migrează toamna.",
+   "🕊️"
+  ],
+  [
+   "Ce face ariciul iarna?",
+   "hibernează",
+   [
+    "migrează",
+    "își face cuib",
+    "vânează"
+   ],
+   "Doarme aproape toată iarna.",
+   "🦔"
+  ],
+  [
+   "Ce face câinele ca să se răcorească?",
+   "gâfâie",
+   [
+    "hibernează",
+    "își albește blana",
+    "migrează"
+   ],
+   "Stă cu limba afară.",
+   "🐕"
+  ],
+  [
+   "Cum se apără țestoasa?",
+   "intră în carapace",
+   [
+    "fuge foarte repede",
+    "zboară",
+    "își schimbă culoarea"
+   ],
+   "Carapacea o apără.",
+   "🐢"
+  ],
+  [
+   "Când prinde broasca o muscă?",
+   "când musca se mișcă",
+   [
+    "când musca doarme",
+    "niciodată",
+    "doar noaptea, în cuib"
+   ],
+   "Broasca vede ușor ce se mișcă.",
+   "🐸"
+  ],
+  [
+   "Care pasăre pleacă toamna în țări calde?",
+   "barza",
+   [
+    "vrabia",
+    "cioara",
+    "porumbelul"
+   ],
+   "Barza migrează.",
+   "🐦"
+  ],
+  [
+   "Care animal hibernează?",
+   "liliacul",
+   [
+    "vulpea",
+    "lupul",
+    "veverița"
+   ],
+   "Liliacul doarme iarna.",
+   "🦇"
+  ],
+  [
+   "Cum se apără ariciul?",
+   "se face ghem",
+   [
+    "zboară",
+    "sapă o vizuină",
+    "intră în carapace"
+   ],
+   "Cu țepii în afară.",
+   "🦔"
+  ],
+  [
+   "De ce își schimbă hermina blana în alb iarna?",
+   "să nu se vadă",
+   [
+    "să se încălzească mai bine",
+    "să fie mai frumoasă",
+    "să poată zbura"
+   ],
+   "Se camuflează pe zăpadă.",
+   "❄️"
+  ],
+  [
+   "Ce fac vacile vara, la prânz?",
+   "stau la umbră",
+   [
+    "se fac ghem",
+    "migrează",
+    "hibernează"
+   ],
+   "Caută umbra și apa.",
+   "🐄"
+  ],
+  [
+   "Cum se numește ascunderea lăcustei verzi în iarbă?",
+   "camuflaj",
+   [
+    "migrație",
+    "hibernare",
+    "gâfâit"
+   ],
+   "Se confundă cu locul.",
+   "🦗"
+  ],
+  [
+   "Ce le crește animalelor toamna, pentru iarnă?",
+   "o blană mai deasă",
+   [
+    "aripi noi, mai mari",
+    "țepi lungi",
+    "o carapace"
+   ],
+   "Blana de iarnă le ține de cald.",
+   "🦊"
+  ],
+  [
+   "Care animal are iarna blana mai groasă?",
+   "vulpea",
+   [
+    "broasca",
+    "șopârla",
+    "melcul"
+   ],
+   "Și lupul, și veverița.",
+   "🦊"
+  ],
+  [
+   "Ce animal își schimbă blana în alb iarna?",
+   "hermina",
+   [
+    "vulpea roșcată",
+    "ursul brun",
+    "veverița"
+   ],
+   "Și iepurele polar.",
+   "🤍"
+  ],
+  [
+   "Care pasăre migrează?",
+   "rândunica",
+   [
+    "vrabia",
+    "cioara",
+    "coțofana"
+   ],
+   "Rândunelele pleacă toamna.",
+   "🐦"
+  ],
+  [
+   "Care pasăre migrează?",
+   "cocorul",
+   [
+    "vrabia",
+    "pițigoiul",
+    "porumbelul"
+   ],
+   "Cocorii pleacă în stoluri.",
+   "🪶"
+  ],
+  [
+   "Când se întorc păsările călătoare?",
+   "primăvara",
+   [
+    "toamna",
+    "iarna",
+    "niciodată"
+   ],
+   "Se întorc primăvara.",
+   "🌸"
+  ],
+  [
+   "Care animal hibernează?",
+   "marmota",
+   [
+    "lupul",
+    "vulpea",
+    "căprioara"
+   ],
+   "Marmota doarme iarna.",
+   "🐹"
+  ],
+  [
+   "Unde doarme ursul iarna?",
+   "în bârlog",
+   [
+    "în cuib",
+    "în stup",
+    "în copac"
+   ],
+   "Somnul ursului e mai ușor.",
+   "🐻"
+  ],
+  [
+   "Din ce trăiesc animalele care hibernează?",
+   "din grăsimea strânsă vara",
+   [
+    "din mâncarea adusă de alții",
+    "din zăpadă",
+    "din aer"
+   ],
+   "Mănâncă mult înainte de iarnă.",
+   "🍂"
+  ],
+  [
+   "Ce fac porcii vara, ca să se răcorească?",
+   "se tăvălesc în noroi",
+   [
+    "se fac ghem",
+    "migrează",
+    "hibernează"
+   ],
+   "Noroiul îi răcorește.",
+   "🐷"
+  ],
+  [
+   "Ce își flutură elefantul ca să se răcorească?",
+   "urechile",
+   [
+    "coada lungă și subțire",
+    "trompa",
+    "picioarele"
+   ],
+   "Urechile sunt ca niște evantaie.",
+   "🐘"
+  ],
+  [
+   "Când ies din vizuini multe animale din deșert?",
+   "noaptea",
+   [
+    "la prânz",
+    "dimineața, la soare",
+    "niciodată"
+   ],
+   "Noaptea e răcoare.",
+   "🌙"
+  ],
+  [
+   "Cum se apără iepurele?",
+   "fuge repede",
+   [
+    "se face ghem cu țepi",
+    "intră în carapace",
+    "zboară"
+   ],
+   "Iepurele e foarte rapid.",
+   "🐇"
+  ],
+  [
+   "Ce poate lăsa în urmă șopârla când e prinsă?",
+   "coada",
+   [
+    "picioarele",
+    "capul",
+    "solzii toți"
+   ],
+   "Îi crește o coadă nouă.",
+   "🦎"
+  ],
+  [
+   "Ce animal își schimbă culoarea?",
+   "cameleonul",
+   [
+    "iepurele",
+    "țestoasa",
+    "broasca"
+   ],
+   "Cameleonul se camuflează.",
+   "🦎"
+  ],
+  [
+   "Ce face iepurele când vede o umbră mișcându-se?",
+   "încremenește, apoi fuge",
+   [
+    "se face ghem cu țepi",
+    "intră în carapace",
+    "începe să cânte"
+   ],
+   "Reacționează la mișcare.",
+   "🐇"
+  ],
+  [
+   "Ce caută animalele când e foarte cald?",
+   "umbra și apa",
+   [
+    "soarele puternic și nisipul",
+    "zăpada",
+    "focul"
+   ],
+   "Ca să se răcorească.",
+   "🌳"
+  ],
+  [
+   "Ce înseamnă „a hiberna”?",
+   "a dormi toată iarna",
+   [
+    "a pleca în țări calde",
+    "a-și schimba culoarea",
+    "a fugi repede"
+   ],
+   "Ariciul hibernează.",
+   "💤"
+  ],
+  [
+   "Ce înseamnă „a migra”?",
+   "a călători spre locuri calde",
+   [
+    "a dormi toată iarna",
+    "a se face ghem",
+    "a se ascunde în iarbă"
+   ],
+   "Berzele migrează.",
+   "✈️"
+  ],
+  [
+   "Ce înseamnă „a se camufla”?",
+   "a se confunda cu locul",
+   [
+    "a dormi iarna",
+    "a pleca departe",
+    "a fugi repede"
+   ],
+   "Lăcusta verde în iarba verde.",
+   "🍃"
+  ],
+  [
+   "De ce pleacă berzele toamna?",
+   "ca să găsească hrană",
+   [
+    "ca să se joace cu alte păsări",
+    "ca să doarmă",
+    "ca să-și schimbe penele"
+   ],
+   "În țările calde găsesc hrană.",
+   "🐛"
+  ],
+  [
+   "Simt animalele frigul și căldura?",
+   "da",
+   [
+    "nu"
+   ],
+   "La fel ca noi.",
+   "🌡️"
+  ],
+  [
+   "Ursul hibernează la fel de adânc ca ariciul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Somnul ursului e mai ușor.",
+   "🐻"
+  ],
+  [
+   "Care animal se ascunde în iarba verde, fiind verde?",
+   "lăcusta",
+   [
+    "țestoasa",
+    "ursul",
+    "barza"
+   ],
+   "Se camuflează.",
+   "🦗"
+  ],
+  [
+   "Ce animal intră în carapace?",
+   "țestoasa",
+   [
+    "ariciul",
+    "iepurele",
+    "șopârla"
+   ],
+   "Carapacea e ca o căsuță.",
+   "🐢"
+  ],
+  [
+   "Ce animal se face ghem?",
+   "ariciul",
+   [
+    "țestoasa",
+    "barza",
+    "cameleonul"
+   ],
+   "Cu țepii în afară.",
+   "🦔"
+  ],
+  [
+   "Ce face câinele în loc să transpire?",
+   "gâfâie cu limba afară",
+   [
+    "se scaldă toată ziua",
+    "doarme în zăpadă",
+    "migrează"
+   ],
+   "Așa se răcorește.",
+   "👅"
+  ],
+  [
+   "Ce animal își face blana deasă iarna?",
+   "lupul",
+   [
+    "broasca",
+    "șopârla",
+    "țestoasa"
+   ],
+   "Blana deasă ține de cald.",
+   "🐺"
+  ],
+  [
+   "Care e o reacție la frig?",
+   "blana mai deasă",
+   [
+    "gâfâitul cu limba afară",
+    "tăvălitul în noroi",
+    "statul la umbră"
+   ],
+   "Pentru iarnă.",
+   "❄️"
+  ],
+  [
+   "Care e o reacție la căldură?",
+   "statul la umbră",
+   [
+    "blana mai deasă",
+    "hibernarea",
+    "blana albă"
+   ],
+   "Animalele caută umbra.",
+   "☀️"
+  ],
+  [
+   "Care e o reacție la pericol?",
+   "fuga",
+   [
+    "hibernarea",
+    "migrația",
+    "blana deasă"
+   ],
+   "Iepurele fuge.",
+   "🏃"
+  ],
+  [
+   "Ce animal doarme iarna atârnat cu capul în jos?",
+   "liliacul",
+   [
+    "ariciul",
+    "ursul",
+    "marmota"
+   ],
+   "Liliacul hibernează.",
+   "🦇"
+  ],
+  [
+   "De ce iepurele polar e alb iarna?",
+   "să nu se vadă pe zăpadă",
+   [
+    "să fie mai frumos decât alții",
+    "să fie mai cald",
+    "să poată înota"
+   ],
+   "Se camuflează.",
+   "🐰"
+  ],
+  [
+   "Ce animal migrează: barza sau ariciul?",
+   "barza",
+   [
+    "ariciul",
+    "amândouă",
+    "niciunul"
+   ],
+   "Ariciul hibernează.",
+   "🕊️"
+  ],
+  [
+   "Ce animal hibernează: ariciul sau barza?",
+   "ariciul",
+   [
+    "barza",
+    "amândouă",
+    "niciunul"
+   ],
+   "Barza migrează.",
+   "🦔"
+  ],
+  [
+   "Cum reacționează broasca la o muscă nemișcată?",
+   "nu o observă ușor",
+   [
+    "o prinde imediat, fără greș",
+    "fuge de ea",
+    "se face ghem"
+   ],
+   "Vede ușor doar ce se mișcă.",
+   "🪰"
+  ],
+  [
+   "Ce fac bivolii vara?",
+   "se tăvălesc în noroi",
+   [
+    "zboară spre nord",
+    "hibernează",
+    "se fac albi"
+   ],
+   "Noroiul îi răcorește.",
+   "🐃"
+  ],
+  [
+   "Cum își țin de cald veverițele iarna?",
+   "blana groasă",
+   [
+    "pleacă în țări calde, cu berzele",
+    "gâfâie",
+    "stau în noroi"
+   ],
+   "Le crește blana de iarnă.",
+   "🐿️"
+  ],
+  [
+   "Ce simt animalele, la fel ca noi?",
+   "frigul, căldura, pericolul",
+   [
+    "doar foamea de dimineață",
+    "nimic din jur",
+    "doar muzica"
+   ],
+   "Și reacționează.",
+   "💭"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce se întâmplă cu corpul ariciului când hibernează?",
+   "inima bate rar, corpul se răcește",
+   [
+    "inima bate foarte repede, ca la alergare",
+    "corpul se încălzește tare",
+    "crește foarte mult"
+   ],
+   "Economisește energia.",
+   "💓"
+  ],
+  [
+   "De ce mănâncă mult marmota vara?",
+   "ca să aibă grăsime iarna",
+   [
+    "ca să zboare mai repede toamna",
+    "ca să-și schimbe culoarea",
+    "ca să migreze"
+   ],
+   "Trăiește din grăsime în hibernare.",
+   "🍽️"
+  ],
+  [
+   "Care grup are doar păsări care migrează?",
+   "barza, rândunica, cocorul",
+   [
+    "vrabia, cioara, porumbelul",
+    "barza, vrabia, pițigoiul",
+    "cocorul, cioara, coțofana"
+   ],
+   "Pleacă toamna.",
+   "🕊️"
+  ],
+  [
+   "Care grup are doar animale care hibernează?",
+   "ariciul, liliacul, marmota",
+   [
+    "vulpea, lupul, veverița",
+    "ariciul, barza, vulpea",
+    "liliacul, lupul, cocorul"
+   ],
+   "Dorm aproape toată iarna.",
+   "💤"
+  ],
+  [
+   "Care grup are doar animale cu blană mai groasă iarna?",
+   "vulpea, lupul, veverița",
+   [
+    "barza, rândunica, cocorul",
+    "ariciul, liliacul, marmota",
+    "broasca, șopârla, țestoasa"
+   ],
+   "Blana de iarnă.",
+   "🦊"
+  ],
+  [
+   "Care animal e intrusul după reacția la frig: barză, rândunică, cocor, arici?",
+   "ariciul",
+   [
+    "barza",
+    "rândunica",
+    "cocorul"
+   ],
+   "Ariciul hibernează, celelalte migrează.",
+   "🦔"
+  ],
+  [
+   "Care animal e intrusul după reacția la frig: arici, liliac, marmotă, vulpe?",
+   "vulpea",
+   [
+    "ariciul",
+    "liliacul",
+    "marmota"
+   ],
+   "Vulpea nu hibernează.",
+   "🦊"
+  ],
+  [
+   "Care animal e intrusul după felul de apărare: iepure, căprioară, țestoasă, cal?",
+   "țestoasa",
+   [
+    "iepurele",
+    "căprioara",
+    "calul"
+   ],
+   "Țestoasa intră în carapace, ceilalți fug.",
+   "🐢"
+  ],
+  [
+   "Ce asemănare e între hermină și iepurele polar?",
+   "iarna devin albi",
+   [
+    "amândoi migrează în țări calde",
+    "amândoi hibernează",
+    "amândoi au carapace"
+   ],
+   "Se camuflează pe zăpadă.",
+   "🤍"
+  ],
+  [
+   "Ce asemănare e între lăcusta verde și cameleon?",
+   "se camuflează",
+   [
+    "amândoi hibernează iarna în bârlog",
+    "amândoi migrează",
+    "amândoi se fac ghem"
+   ],
+   "Se confundă cu locul.",
+   "🦎"
+  ],
+  [
+   "Ce asemănare e între porci și bivoli vara?",
+   "se răcoresc în noroi",
+   [
+    "amândoi gâfâie cu limba afară",
+    "amândoi migrează",
+    "amândoi hibernează"
+   ],
+   "Noroiul îi răcorește.",
+   "🐷"
+  ],
+  [
+   "Ce deosebire e între somnul ursului și al ariciului?",
+   "ursul doarme mai ușor",
+   [
+    "ursul nu doarme deloc iarna",
+    "ariciul doarme mai ușor",
+    "nu e nicio deosebire"
+   ],
+   "Ariciul hibernează adânc.",
+   "🐻"
+  ],
+  [
+   "De ce câinele gâfâie vara?",
+   "nu transpiră ca noi",
+   [
+    "îi e foame și vrea mâncare",
+    "e supărat pe stăpân",
+    "vrea să hiberneze"
+   ],
+   "Gâfâitul îl răcorește.",
+   "🐶"
+  ],
+  [
+   "De ce elefantul își flutură urechile?",
+   "ca să se răcorească",
+   [
+    "ca să alunge păsările care cântă",
+    "ca să zboare",
+    "ca să audă mai bine noaptea"
+   ],
+   "Ca un evantai.",
+   "🐘"
+  ],
+  [
+   "De ce dorm ziua animalele din deșert?",
+   "ziua e prea cald",
+   [
+    "noaptea e prea întuneric",
+    "ziua e prea frig",
+    "nu au ce mânca noaptea"
+   ],
+   "Ies noaptea, la răcoare.",
+   "🏜️"
+  ],
+  [
+   "De ce iepurele încremenește întâi, apoi fuge?",
+   "ca să nu fie văzut, apoi scapă",
+   [
+    "ca să se odihnească puțin",
+    "ca să se joace cu umbra",
+    "ca să hiberneze"
+   ],
+   "Reacționează la mișcare.",
+   "🐇"
+  ],
+  [
+   "Ce face șopârla ca să scape de un dușman?",
+   "își lasă coada",
+   [
+    "se face ghem cu țepii afară",
+    "intră în carapace",
+    "migrează"
+   ],
+   "Coada crește la loc.",
+   "🦎"
+  ],
+  [
+   "Ce face cameleonul ca să nu fie văzut?",
+   "își schimbă culoarea",
+   [
+    "își lasă coada în urmă, ca șopârla",
+    "sapă o vizuină",
+    "migrează"
+   ],
+   "Se camuflează.",
+   "🦎"
+  ],
+  [
+   "Cum își apără ariciul burtica moale?",
+   "se face ghem",
+   [
+    "fuge repede pe câmp, ca un iepure",
+    "zboară",
+    "migrează"
+   ],
+   "Țepii rămân în afară.",
+   "🦔"
+  ],
+  [
+   "Ce reacție are vulpea toamna?",
+   "blana se îndesește",
+   [
+    "pleacă în țări calde, cu berzele",
+    "hibernează adânc",
+    "își schimbă coada"
+   ],
+   "Blana de iarnă.",
+   "🦊"
+  ],
+  [
+   "De ce ar fi greu de văzut o hermină albă pe zăpadă?",
+   "se confundă cu zăpada",
+   [
+    "e foarte mică, cât o furnică",
+    "stă mereu în apă",
+    "e transparentă"
+   ],
+   "Camuflaj.",
+   "❄️"
+  ],
+  [
+   "Ce reacție la căldură ai observa la o pisică vara?",
+   "caută umbra",
+   [
+    "își îndesește blana pentru iarnă",
+    "migrează",
+    "hibernează"
+   ],
+   "Caută locuri răcoroase.",
+   "🐈"
+  ],
+  [
+   "Ce reacție la pericol ai observa la o vrabie?",
+   "zboară",
+   [
+    "se face ghem cu țepii afară",
+    "intră în carapace",
+    "își lasă coada"
+   ],
+   "Păsările zboară departe.",
+   "🐦"
+  ],
+  [
+   "Ce reacție la frig ai observa la un cățel care stă afară?",
+   "se ghemuiește",
+   [
+    "gâfâie cu limba afară",
+    "se tăvălește în noroi",
+    "caută umbra"
+   ],
+   "Se strânge ca să-i fie cald.",
+   "🐕"
+  ],
+  [
+   "Ce face rândunica toamna?",
+   "migrează",
+   [
+    "hibernează în cuib, toată iarna",
+    "își schimbă culoarea",
+    "se face ghem"
+   ],
+   "Pleacă spre țări calde.",
+   "🐦"
+  ],
+  [
+   "De ce nu pot berzele rămâne iarna la noi?",
+   "nu găsesc hrană",
+   [
+    "le e frică de zăpadă și de copii",
+    "nu le plac brazii",
+    "vor să hiberneze"
+   ],
+   "Broaștele și insectele se ascund iarna.",
+   "🐸"
+  ],
+  [
+   "Ce sunt animalele care migrează?",
+   "animale călătoare",
+   [
+    "animale care dorm toată iarna",
+    "animale cu carapace",
+    "animale care se camuflează"
+   ],
+   "Pleacă și se întorc.",
+   "🧭"
+  ],
+  [
+   "Ce animal reacționează la mișcarea unei muște?",
+   "broasca",
+   [
+    "ariciul care doarme iarna",
+    "țestoasa",
+    "liliacul"
+   ],
+   "Prinde musca în zbor.",
+   "🐸"
+  ],
+  [
+   "De ce broasca prinde mai ușor o muscă care zboară?",
+   "vede ușor ce se mișcă",
+   [
+    "musca zburătoare e mai mare decât cea care stă",
+    "musca e mai lentă în zbor",
+    "nu prinde muște"
+   ],
+   "Reacționează la mișcare.",
+   "👀"
+  ],
+  [
+   "Care e o reacție la frig, nu la pericol?",
+   "hibernarea",
+   [
+    "fuga",
+    "ghemuirea ariciului cu țepii afară",
+    "intrarea în carapace"
+   ],
+   "Hibernarea e pentru iarnă.",
+   "❄️"
+  ],
+  [
+   "Care e o reacție la pericol, nu la frig?",
+   "intrarea în carapace",
+   [
+    "migrația spre țări calde",
+    "hibernarea",
+    "blana deasă"
+   ],
+   "Țestoasa se apără.",
+   "🐢"
+  ],
+  [
+   "Care e o reacție la căldură, nu la frig?",
+   "tăvălitul în noroi",
+   [
+    "blana deasă de iarnă",
+    "migrația",
+    "hibernarea"
+   ],
+   "Porcii se răcoresc.",
+   "🐷"
+  ],
+  [
+   "Ce ar face un arici dacă un câine se apropie de el?",
+   "se face ghem",
+   [
+    "fuge mai repede decât câinele, pe copac",
+    "zboară",
+    "își schimbă culoarea"
+   ],
+   "Se apără cu țepii.",
+   "🦔"
+  ],
+  [
+   "Ce ar face o țestoasă dacă o atingi?",
+   "își trage capul în carapace",
+   [
+    "fuge repede, ca un iepure, departe",
+    "zboară",
+    "latră"
+   ],
+   "Se ascunde în carapace.",
+   "🐢"
+  ],
+  [
+   "Ce ar face un iepure dacă aude un zgomot?",
+   "fuge",
+   [
+    "se face ghem cu țepii afară",
+    "intră în carapace",
+    "hibernează"
+   ],
+   "Iepurele fuge repede.",
+   "🐇"
+  ],
+  [
+   "Ce s-ar întâmpla cu un arici trezit iarna?",
+   "n-ar găsi hrană",
+   [
+    "ar găsi mâncare multă și caldă peste tot",
+    "ar migra",
+    "ar zbura"
+   ],
+   "Iarna nu are ce mânca.",
+   "❄️"
+  ],
+  [
+   "Ce animal reacționează la frig strângând grăsime?",
+   "marmota",
+   [
+    "barza, care pleacă departe",
+    "cameleonul",
+    "lăcusta"
+   ],
+   "Trăiește din grăsime iarna.",
+   "🐹"
+  ],
+  [
+   "Ce înseamnă că un animal „încremenește”?",
+   "stă nemișcat",
+   [
+    "fuge cât poate de repede, prin pădure",
+    "doarme toată iarna",
+    "își schimbă culoarea"
+   ],
+   "Ca să nu fie observat.",
+   "🧊"
+  ],
+  [
+   "Ce culoare are blana herminei vara?",
+   "maro",
+   [
+    "albă ca zăpada, tot anul",
+    "verde",
+    "albastră"
+   ],
+   "Iarna devine albă.",
+   "🤎"
+  ],
+  [
+   "Ce face un liliac iarna?",
+   "hibernează",
+   [
+    "migrează spre țări calde, ca barza",
+    "își schimbă culoarea",
+    "vânează insecte zilnic"
+   ],
+   "Doarme atârnat.",
+   "🦇"
+  ],
+  [
+   "Ce face un cocor toamna?",
+   "migrează",
+   [
+    "hibernează în bârlog, ca ursul",
+    "se face ghem",
+    "își lasă coada"
+   ],
+   "Cocorii pleacă în stoluri.",
+   "🪶"
+  ],
+  [
+   "Ce face o vacă la prânz, vara?",
+   "se odihnește la umbră",
+   [
+    "se tăvălește prin zăpadă, ca să se răcorească",
+    "migrează",
+    "hibernează"
+   ],
+   "Caută răcoare.",
+   "🐄"
+  ],
+  [
+   "De ce animalele caută apa vara?",
+   "să bea și să se răcorească",
+   [
+    "să se încălzească mai tare la soare",
+    "să hiberneze",
+    "să migreze"
+   ],
+   "Apa răcorește.",
+   "💧"
+  ],
+  [
+   "Ce reacție e potrivită pentru un animal care trăiește în zăpadă?",
+   "blană albă și deasă",
+   [
+    "blană subțire și colorată, ca vara",
+    "solzi verzi",
+    "pene subțiri"
+   ],
+   "Îl apără și îl ascunde.",
+   "❄️"
+  ],
+  [
+   "Ce reacție e potrivită pentru un animal mic, care nu fuge repede?",
+   "să se ascundă",
+   [
+    "să fugă mai repede decât un ogar",
+    "să atace un urs",
+    "să stea la vedere"
+   ],
+   "Se ascunde sau se camuflează.",
+   "🐌"
+  ],
+  [
+   "Ce animal doarme în bârlog iarna, dar cu un somn ușor?",
+   "ursul",
+   [
+    "ariciul",
+    "liliacul",
+    "marmota"
+   ],
+   "Ursul se poate trezi.",
+   "🐻"
+  ],
+  [
+   "Ce face lupul ca să reziste iarna?",
+   "are blană deasă",
+   [
+    "pleacă spre țările calde",
+    "hibernează adânc",
+    "se tăvălește în noroi"
+   ],
+   "Blana de iarnă.",
+   "🐺"
+  ],
+  [
+   "Ce fac păsările călătoare primăvara?",
+   "se întorc acasă",
+   [
+    "pleacă spre țări calde",
+    "hibernează în cuib",
+    "își schimbă penele în alb"
+   ],
+   "Primăvara revin.",
+   "🌷"
+  ],
+  [
+   "Ce animal se apără cu țepi?",
+   "ariciul",
+   [
+    "iepurele",
+    "barza",
+    "vaca"
+   ],
+   "Se face ghem.",
+   "🦔"
+  ],
+  [
+   "Ce animal se ascunde în iarbă fiind de aceeași culoare?",
+   "lăcusta verde",
+   [
+    "ursul brun",
+    "barza albă",
+    "cioara neagră"
+   ],
+   "Camuflaj.",
+   "🦗"
+  ],
+  [
+   "Ce reacție are bivolul la căldură?",
+   "intră în noroi",
+   [
+    "își îndesește blana",
+    "migrează spre nord",
+    "hibernează"
+   ],
+   "Noroiul îl răcorește.",
+   "🐃"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce reacții la frig au animalele?",
+   "blană deasă, migrație, hibernare",
+   [
+    "gâfâit, umbră, noroi",
+    "fugă, ghem, carapace",
+    "camuflaj, coadă lăsată, încremenire"
+   ],
+   "Pentru iarnă.",
+   "❄️"
+  ],
+  [
+   "Ce reacții la căldură au animalele?",
+   "umbră, apă, noroi, gâfâit",
+   [
+    "migrație, hibernare, blană deasă",
+    "ghem, carapace, coadă lăsată",
+    "blană albă, camuflaj, fugă"
+   ],
+   "Ca să se răcorească.",
+   "☀️"
+  ],
+  [
+   "Ce reacții la pericol au animalele?",
+   "fugă, ghem, carapace, camuflaj",
+   [
+    "migrație, hibernare, blană deasă",
+    "umbră, apă, noroi",
+    "gâfâit, urechi fluturate, somn ziua"
+   ],
+   "Ca să scape.",
+   "⚠️"
+  ],
+  [
+   "De ce ar fi greșit să spunem că ursul hibernează exact ca ariciul?",
+   "somnul ursului e mai ușor",
+   [
+    "ursul nu doarme deloc iarna, ci vânează",
+    "ariciul doarme mai ușor",
+    "ursul migrează"
+   ],
+   "Ariciul hibernează adânc.",
+   "🐻"
+  ],
+  [
+   "Ce greșeală e în „Berzele hibernează iarna în cuib.”?",
+   "berzele migrează",
+   [
+    "berzele se fac ghem cu țepii afară",
+    "berzele își schimbă culoarea",
+    "nu e nicio greșeală"
+   ],
+   "Pleacă în țări calde.",
+   "❌"
+  ],
+  [
+   "Ce greșeală e în „Ariciul pleacă toamna în țări calde.”?",
+   "ariciul hibernează",
+   [
+    "ariciul se camuflează în iarbă, ca lăcusta",
+    "ariciul intră în carapace",
+    "nu e nicio greșeală"
+   ],
+   "Doarme iarna.",
+   "❌"
+  ],
+  [
+   "Ce greșeală e în „Câinele transpiră ca oamenii când îi e cald.”?",
+   "câinele gâfâie",
+   [
+    "câinele hibernează vara, ca ariciul",
+    "câinele migrează",
+    "nu e nicio greșeală"
+   ],
+   "Se răcorește gâfâind.",
+   "❌"
+  ],
+  [
+   "Ce greșeală e în „Hermina e albă vara și maro iarna.”?",
+   "e invers",
+   [
+    "hermina e verde tot anul, ca lăcusta",
+    "hermina nu are blană",
+    "nu e nicio greșeală"
+   ],
+   "Iarna devine albă.",
+   "❌"
+  ],
+  [
+   "De ce animalele care hibernează mănâncă foarte mult toamna?",
+   "strâng grăsime pentru iarnă",
+   [
+    "vor să fie mai grele și să nu le ia vântul",
+    "se pregătesc de migrație",
+    "vor să-și schimbe culoarea"
+   ],
+   "Trăiesc din grăsime.",
+   "🍂"
+  ],
+  [
+   "De ce animalele care hibernează au inima care bate rar?",
+   "economisesc energia",
+   [
+    "sunt foarte speriate și obosite de vară",
+    "aleargă în somn",
+    "sunt bolnave"
+   ],
+   "Corpul se odihnește.",
+   "💓"
+  ],
+  [
+   "De ce ar fi în pericol o hermină care rămâne maro iarna?",
+   "s-ar vedea pe zăpadă",
+   [
+    "i-ar fi prea cald sub zăpadă",
+    "n-ar putea înota",
+    "ar adormi"
+   ],
+   "Camuflajul o ascunde.",
+   "👀"
+  ],
+  [
+   "De ce păsările migratoare se întorc primăvara?",
+   "găsesc iar hrană și căldură",
+   [
+    "le e dor de zăpadă și de frig",
+    "vor să hiberneze",
+    "le-a crescut blană"
+   ],
+   "Primăvara se încălzește.",
+   "🌸"
+  ],
+  [
+   "Ce animal reacționează la frig în alt fel decât celelalte: vulpe, lup, veveriță, barză?",
+   "barza",
+   [
+    "vulpea",
+    "lupul",
+    "veverița"
+   ],
+   "Barza migrează, celelalte își îngroașă blana.",
+   "🕊️"
+  ],
+  [
+   "Ce animal reacționează la pericol în alt fel decât celelalte: iepure, căprioară, cal, arici?",
+   "ariciul",
+   [
+    "iepurele",
+    "căprioara",
+    "calul"
+   ],
+   "Ariciul se face ghem, celelalte fug.",
+   "🦔"
+  ],
+  [
+   "Ce animal reacționează la căldură în alt fel decât celelalte: porc, bivol, câine?",
+   "câinele",
+   [
+    "porcul",
+    "bivolul",
+    "toate la fel"
+   ],
+   "Câinele gâfâie, ceilalți se tăvălesc în noroi.",
+   "🐕"
+  ],
+  [
+   "Ce reacție ajută mai mult un animal încet, ca țestoasa?",
+   "să se ascundă în carapace",
+   [
+    "să fugă cât mai repede, departe de dușman",
+    "să zboare",
+    "să migreze"
+   ],
+   "Nu poate fugi repede.",
+   "🐢"
+  ],
+  [
+   "Ce reacție ajută mai mult un animal rapid, ca iepurele?",
+   "să fugă",
+   [
+    "să intre într-o carapace tare, ca țestoasa",
+    "să se facă ghem",
+    "să hiberneze"
+   ],
+   "Viteza îl salvează.",
+   "🐇"
+  ],
+  [
+   "De ce cameleonul își schimbă culoarea?",
+   "ca să se camufleze",
+   [
+    "ca să fie admirat de toate animalele din jur",
+    "ca să se încălzească",
+    "ca să migreze"
+   ],
+   "Se confundă cu locul.",
+   "🦎"
+  ],
+  [
+   "Ce s-ar întâmpla cu o lăcustă verde pe un drum gri?",
+   "s-ar vedea ușor",
+   [
+    "s-ar camufla și mai bine decât în iarbă",
+    "s-ar face ghem",
+    "ar hiberna"
+   ],
+   "Pe gri nu se mai confundă.",
+   "🦗"
+  ],
+  [
+   "De ce o șopârlă care și-a lăsat coada nu e în pericol de moarte?",
+   "îi crește alta",
+   [
+    "coada nu îi folosește la nimic, deloc",
+    "nu simte nimic",
+    "trăiește în carapace"
+   ],
+   "Coada crește la loc.",
+   "🦎"
+  ],
+  [
+   "Ce animal ar avea cele mai mari probleme fără blană deasă iarna, în pădure?",
+   "vulpea",
+   [
+    "barza, care e plecată departe în țări calde",
+    "ariciul care doarme",
+    "liliacul"
+   ],
+   "Vulpea stă activă iarna.",
+   "🦊"
+  ],
+  [
+   "Ce reacție la căldură are omul, dar câinele nu?",
+   "transpiră",
+   [
+    "gâfâie cu limba afară, ca să se răcorească",
+    "caută umbra",
+    "bea apă"
+   ],
+   "Câinele nu transpiră ca noi.",
+   "💧"
+  ],
+  [
+   "Cum ai explica de ce cățelul tău stă cu limba afară vara?",
+   "așa se răcorește",
+   [
+    "îi e foame și cere mâncare de la masă",
+    "vrea să se joace",
+    "e bolnav sigur"
+   ],
+   "Gâfâitul îl răcorește.",
+   "🐶"
+  ],
+  [
+   "Cum ai explica de ce găsești un arici nemișcat iarna, sub frunze?",
+   "hibernează",
+   [
+    "s-a pierdut de familia lui și plânge",
+    "e supărat",
+    "s-a camuflat în zăpadă"
+   ],
+   "Doarme până primăvara.",
+   "🦔"
+  ],
+  [
+   "Ce ar trebui să faci dacă găsești un arici care hibernează?",
+   "să-l lași în pace",
+   [
+    "să-l trezești și să-l duci în casă, la căldură",
+    "să-l ridici în mână",
+    "să-l pui în apă"
+   ],
+   "Hibernarea e normală pentru el.",
+   "🤫"
+  ],
+  [
+   "Ce reacție are un animal care trăiește în deșert, ziua?",
+   "doarme în vizuină",
+   [
+    "stă la soare toată ziua, ca să se încălzească",
+    "migrează",
+    "își îndesește blana"
+   ],
+   "Iese noaptea.",
+   "🏜️"
+  ],
+  [
+   "De ce animalele din deșert ies noaptea?",
+   "e răcoare",
+   [
+    "noaptea e lumină multă de la soare",
+    "noaptea e mai cald",
+    "ziua dorm toți dușmanii"
+   ],
+   "Ziua e prea cald.",
+   "🌙"
+  ],
+  [
+   "Ce animal folosește urechile mari ca un evantai?",
+   "elefantul",
+   [
+    "iepurele, care le ciulește când aude un zgomot",
+    "ariciul",
+    "barza"
+   ],
+   "Își flutură urechile.",
+   "🐘"
+  ],
+  [
+   "Care reacție se întâmplă repede, într-o clipă?",
+   "broasca prinde musca",
+   [
+    "ariciul se pregătește de hibernare",
+    "vulpea își îndesește blana",
+    "hermina se albește"
+   ],
+   "Reacțiile la mișcare sunt rapide.",
+   "⚡"
+  ],
+  [
+   "Care reacție se întâmplă încet, în săptămâni?",
+   "blana se îndesește",
+   [
+    "iepurele fuge de vulpe, cât poate de repede",
+    "țestoasa intră în carapace",
+    "broasca prinde musca"
+   ],
+   "Pregătirea pentru iarnă.",
+   "🗓️"
+  ],
+  [
+   "Ce animal reacționează și la frig, și la pericol schimbându-și culoarea?",
+   "hermina",
+   [
+    "ariciul, care se face ghem iarna",
+    "barza",
+    "porcul"
+   ],
+   "Iarna e albă pe zăpadă.",
+   "🤍"
+  ],
+  [
+   "Ce asemănare e între migrație și hibernare?",
+   "ajută animalele să treacă iarna",
+   [
+    "amândouă înseamnă a dormi într-o vizuină adâncă",
+    "amândouă se fac vara",
+    "amândouă înseamnă a zbura"
+   ],
+   "Ambele sunt reacții la frig.",
+   "❄️"
+  ],
+  [
+   "Ce deosebire e între migrație și hibernare?",
+   "la migrație pleacă, la hibernare dorm",
+   [
+    "la migrație dorm, la hibernare pleacă",
+    "nu e nicio deosebire",
+    "ambele se fac vara"
+   ],
+   "Două feluri de a trece iarna.",
+   "⚖️"
+  ],
+  [
+   "Ce deosebire e între camuflaj și fugă?",
+   "la camuflaj se ascunde, la fugă scapă",
+   [
+    "la camuflaj fuge, la fugă se ascunde",
+    "amândouă sunt reacții la frig",
+    "nu e nicio deosebire"
+   ],
+   "Două feluri de apărare.",
+   "⚖️"
+  ],
+  [
+   "Ce s-ar întâmpla cu o broască în fața unei muște care stă nemișcată?",
+   "ar putea să n-o vadă",
+   [
+    "ar prinde-o imediat, fără nicio greutate",
+    "ar fugi de ea",
+    "ar hiberna"
+   ],
+   "Vede ușor ce se mișcă.",
+   "🐸"
+  ],
+  [
+   "De ce e bine ca iepurele să încremenească întâi?",
+   "ca dușmanul să nu-l observe",
+   [
+    "ca să-și tragă sufletul înainte de alergare, ca un sportiv",
+    "ca să hiberneze",
+    "ca să se schimbe la culoare"
+   ],
+   "Mișcarea l-ar da de gol.",
+   "🐇"
+  ],
+  [
+   "Ce reacție a animalelor seamănă cu a noastră când ne punem geaca iarna?",
+   "blana deasă de iarnă",
+   [
+    "gâfâitul cu limba afară, ca la câine",
+    "tăvălitul în noroi",
+    "intrarea în carapace"
+   ],
+   "Ne ține de cald.",
+   "🧥"
+  ],
+  [
+   "Ce reacție a animalelor seamănă cu a noastră când stăm la umbră vara?",
+   "vacile stau la umbră",
+   [
+    "ariciul hibernează sub frunze, toată iarna",
+    "barza migrează",
+    "hermina se albește"
+   ],
+   "Toți căutăm răcoare.",
+   "🌳"
+  ],
+  [
+   "Ce reacție seamănă cu a noastră când fugim de o albină?",
+   "iepurele fuge",
+   [
+    "ariciul hibernează toată iarna sub frunze",
+    "cocorul migrează",
+    "vulpea își îndesește blana"
+   ],
+   "Fuga e o reacție la pericol.",
+   "🐝"
+  ],
+  [
+   "Ce animal ar fi cel mai greu de găsit iarna într-o pădure înzăpezită?",
+   "iepurele polar alb",
+   [
+    "vulpea roșcată, cu blana deasă de iarnă",
+    "cioara neagră",
+    "ursul brun"
+   ],
+   "Se camuflează pe zăpadă.",
+   "🐰"
+  ],
+  [
+   "De ce porcii se tăvălesc în noroi și nu în nisip uscat?",
+   "noroiul e ud și răcoros",
+   [
+    "nisipul e mai murdar decât noroiul",
+    "noroiul e mai cald",
+    "nu au nisip niciodată"
+   ],
+   "Noroiul răcorește.",
+   "🐖"
+  ],
+  [
+   "Ce reacție la frig ar fi greșită pentru o rândunică?",
+   "să hiberneze",
+   [
+    "să plece spre sud",
+    "să plece împreună cu altele",
+    "să se întoarcă primăvara"
+   ],
+   "Rândunica migrează.",
+   "❌"
+  ],
+  [
+   "Ce reacție la căldură ar fi greșită pentru un cățel?",
+   "să-și îndesească blana",
+   [
+    "să gâfâie",
+    "să caute umbra",
+    "să bea apă"
+   ],
+   "Blana deasă e pentru iarnă.",
+   "❌"
+  ],
+  [
+   "Ce reacție la pericol ar fi greșită pentru o țestoasă?",
+   "să zboare",
+   [
+    "să intre în carapace",
+    "să-și tragă capul",
+    "să stea nemișcată"
+   ],
+   "Țestoasa nu zboară.",
+   "❌"
+  ],
+  [
+   "Ce animal trece iarna fără să plece și fără să doarmă?",
+   "vulpea",
+   [
+    "ariciul",
+    "barza",
+    "liliacul"
+   ],
+   "Vulpea are blană deasă și vânează.",
+   "🦊"
+  ],
+  [
+   "Ce reacție are marmota la venirea iernii?",
+   "hibernează",
+   [
+    "migrează spre sud",
+    "își face blana albă",
+    "gâfâie"
+   ],
+   "Doarme toată iarna.",
+   "🐹"
+  ],
+  [
+   "Ce reacție are veverița la venirea iernii?",
+   "blana se îndesește",
+   [
+    "hibernează adânc",
+    "migrează cu berzele",
+    "se tăvălește în noroi"
+   ],
+   "Veverița rămâne activă.",
+   "🐿️"
+  ],
+  [
+   "Care animal NU migrează?",
+   "vrabia",
+   [
+    "barza",
+    "rândunica",
+    "cocorul"
+   ],
+   "Vrabia rămâne iarna la noi.",
+   "🐦"
+  ],
+  [
+   "Care animal NU hibernează?",
+   "lupul",
+   [
+    "ariciul",
+    "liliacul",
+    "marmota"
+   ],
+   "Lupul are blană deasă.",
+   "🐺"
+  ],
+  [
+   "Ce animal se camuflează pe zăpadă?",
+   "hermina",
+   [
+    "barza",
+    "porcul",
+    "elefantul"
+   ],
+   "Iarna devine albă.",
+   "❄️"
+  ],
+  [
+   "Ce reacție are un animal când se apropie un pericol?",
+   "se apără",
+   [
+    "doarme mai adânc",
+    "pleacă spre sud",
+    "își îngroașă blana"
+   ],
+   "Fuge, se ascunde, se face ghem.",
+   "⚠️"
+  ]
+ ]
+}
