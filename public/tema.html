@@ -152,6 +152,9 @@
     for (const c of kids.flat(Infinity)) if (c != null && c !== false) n.append(c instanceof Node ? c : document.createTextNode(String(c)));
     return n;
   }
+  // „1 răspuns corect din 3”, „5 răspunsuri corecte din 10”, „20 de răspunsuri corecte din 20”
+  const corecteDin = (n, total, unu = 'răspuns corect', multe = 'răspunsuri corecte') =>
+    `${n === 1 ? `1 ${unu}` : `${n}${n % 100 === 0 && n ? ' de' : n % 100 >= 20 ? ' de' : ''} ${multe}`} din ${total}`;
   const arata = (...noduri) => app.replaceChildren(e('main', { class: 'tema' }, ...noduri));
   const card = (...k) => e('div', { class: 'card' }, ...k);
 
@@ -330,7 +333,7 @@
       card(
         e('div', { class: 'stele' }, '⭐'.repeat(stele) + '☆'.repeat(3 - stele)),
         e('h1', {}, stele === 3 ? 'Excelent!' : stele === 2 ? 'Foarte bine!' : stele === 1 ? 'Bravo, ai terminat fișa!' : 'Ai terminat fișa!'),
-        e('p', { class: 'sub' }, `${r.correct} exerciții corecte din ${r.total}`),
+        e('p', { class: 'sub' }, corecteDin(r.correct, r.total, 'exercițiu corect', 'exerciții corecte')),
         e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `💰 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null),
         e('p', { class: 'sub' }, '✅ Fișa a fost trimisă învățătorului.'),
       ),
@@ -605,7 +608,7 @@
       card(
         e('div', { class: 'stele' }, '⭐'.repeat(stele) + '☆'.repeat(3 - stele)),
         e('h1', {}, stele === 3 ? 'Excelent!' : stele === 2 ? 'Foarte bine!' : stele === 1 ? 'Bravo, ai terminat!' : 'Ai terminat! Mai exersăm?'),
-        e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
+        e('p', { class: 'sub' }, corecteDin(r.correct, r.total)),
         r.exersare ? e('p', { class: 'sub' }, 'A fost doar exersare: nu s-a trimis.') : r.first ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `💰 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null) : e('p', { class: 'sub' }, 'Tema era deja trimisă: învățătorul vede cel mai bun rezultat. Recompensa se primește o singură dată.'),
         !r.exersare ? e('p', { class: 'sub' }, '✅ Tema a fost trimisă învățătorului.') : null,
         e(
@@ -687,7 +690,7 @@
         e('h1', {}, r.first ? 'Gata pe azi!' : 'Ai exersat din nou!'),
         r.sapt?.din ? zileSapt(r.sapt) : null,
         r.sapt?.din ? e('p', { class: 'sub centru' }, `🔥 ${r.sapt.facute} din ${r.sapt.din} zile săptămâna asta${r.zile ? ` · ⭐ ${zileText(r.zile)} în total` : ''}`) : null,
-        e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`),
+        e('p', { class: 'sub' }, corecteDin(r.correct, r.total)),
         r.first ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `💰 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null) : e('p', { class: 'sub' }, 'Recompensa se primește o dată pe zi.'),
         (r.diplome || []).map((x) => e('div', { class: 'plic-zi' }, e('div', { style: { fontSize: '3rem' } }, '🏆'), e('b', {}, `Ai primit o diplomă: ${x.emoji} ${x.title}`), e('div', { class: 'muted' }, x.text, '. Învățătorul și părinții tăi o pot tipări.'))),
         r.plic
@@ -814,7 +817,7 @@
         e('div', { class: 'icon-mare centru' }, iconTema(t).trim()),
         e('h1', {}, t.kind === 'test' ? 'Bravo, ai terminat testul!' : 'Mulțumesc!'),
         e('p', { class: 'sub' }, t.options?.recap ? 'Răspunsurile au ajuns la învățător.' : t.kind === 'test' ? 'Testul a ajuns la învățător.' : 'Biletul a ajuns la învățător.'),
-        t.show_answers ? e('p', { class: 'sub' }, `${r.correct} răspunsuri corecte din ${r.total}`) : null,
+        t.show_answers ? e('p', { class: 'sub' }, corecteDin(r.correct, r.total)) : null,
         r.xp ? e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `💰 +${r.coins}`)) : null,
         greseli.length
           ? e('div', {}, e('h2', { class: 'centru', style: { marginTop: '14px' } }, 'Ce ai greșit'), greseli.map(({ q, ales }) => e('div', { class: 'greseala' }, e('div', {}, e('b', {}, q.visual ? `${q.visual} ` : '', q.prompt)), e('div', {}, 'Ai ales: ', q.choices[ales]), e('div', { class: 'corect-txt' }, '✔ Corect: ', q.choices[q.correctIndex]), q.explicatie ? e('div', { class: 'muted' }, '💡 ', q.explicatie) : null)))

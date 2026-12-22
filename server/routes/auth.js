@@ -28,6 +28,12 @@ function failed(key) {
   if (!a || now - a.first > 15 * 60e3) attempts.set(key, { first: now, count: 1 });
   else a.count++;
 }
+// fiecare intrare se șterge singură după ce i-au trecut cele 15 minute (oricum nu mai contează);
+// cele încă valabile rămân, ca limita să nu poată fi „resetată” umplând memoria cu alte emailuri
+function curataIncercari(now = Date.now()) {
+  for (const [k, a] of attempts) if (now - a.first > 15 * 60e3) attempts.delete(k);
+}
+setInterval(curataIncercari, 60e3).unref();
 
 function publicUser(u) {
   return {
@@ -47,7 +53,7 @@ function publicUser(u) {
 router.post('/login', (req, res) => {
   const email = String(req.body?.email || '').trim().toLowerCase();
   const password = String(req.body?.password || '');
-  const key = `${email}|${req.ip}`;
+  const key = `${email.slice(0, 254)}|${req.ip}`;
   if (tooMany(key)) throw new HttpError(429, 'Prea multe încercări greșite. Încearcă din nou peste 15 minute.');
   const user = one('SELECT * FROM users WHERE email = ?', email);
   if (!user || !verifyPassword(password, user.password_hash)) {

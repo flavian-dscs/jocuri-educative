@@ -315,7 +315,8 @@ function materieCard(c, r, mat, reincarca) {
 
 /** Tabelul calificativelor într-un fișier CSV (se deschide în Excel). */
 function exportCsv(c, r) {
-  const q = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  // o celulă care începe cu = + - @ ar fi citită de Excel ca formulă: punem un apostrof în față
+  const q = (v) => `"${String(v ?? '').replace(/^[=+\-@\t\r]/, "'$&").replace(/"/g, '""')}"`;
   const randuri = [['Materia', 'Elevul', 'Teste', 'Exerciții (%)', 'Propus', 'Calificativ']];
   for (const m of r.materii) for (const e of m.elevi) randuri.push([m.materie, e.nume, e.teste.map((x) => x.calificativ || '-').join(' '), e.exercitii ? e.exercitii.procent : '', e.propus || '', e.calificativ || '']);
   const csv = '﻿' + randuri.map((x) => x.map(q).join(';')).join('\r\n');

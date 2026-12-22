@@ -112,6 +112,13 @@ document.addEventListener('click', (e) => {
   navigate(a.getAttribute('href'));
 });
 window.addEventListener('popstate', render);
+// un buton care cere ceva serverului și primește un refuz (de ex. „doar învățătorul clasei…”) nu tace: arătăm mesajul
+window.addEventListener('unhandledrejection', (e) => {
+  const err = e.reason;
+  if (!err || typeof err.status !== 'number' || err.status === 401 || !err.message) return;
+  e.preventDefault();
+  toast(err.status === 0 ? 'Nu e conexiune la internet. Încearcă din nou.' : err.message, 'error');
+});
 window.addEventListener('auth:expired', () => {
   if (state.user) {
     state.user = null;
@@ -266,7 +273,7 @@ async function render() {
   }
   main.append(h('p', { class: 'muted' }, 'Se încarcă…'));
   try {
-    const ctx = { ...state, params: r.params, navigate, refresh: render, setOrg };
+    const ctx = { ...state, params: r.params, navigate, refresh: reincarca, setOrg };
     const content = await r.view(ctx);
     if (seq !== renderSeq) return;
     main.replaceChildren(content);
@@ -278,6 +285,11 @@ async function render() {
 }
 
 export const rerender = render;
+// după o schimbare (clasă nouă, redenumită, alt învățător) și „Clasa mea” din meniu se citește din nou
+function reincarca() {
+  claseCache = { orgId: null, clase: null };
+  return render();
+}
 
 // notificarea din meniu: câte întrebări raportate sunt de verificat (se actualizează la fiecare pagină și la fiecare minut)
 let raportariNoi = 0;

@@ -44,8 +44,10 @@ export async function invitaPagina() {
       form.reset();
       rezultat.replaceChildren(h('div', { class: 'invitatie-gata' },
         h('b', {}, r.trimis ? '✅ Invitația a plecat pe email.' : '✅ Invitația e gata.'),
-        h('div', { class: 'small' }, r.trimis ? 'Poți trimite linkul și pe WhatsApp, ca să nu se piardă printre emailuri:' : 'Trimite-i colegului acest link (WhatsApp, SMS sau email):'),
-        h('div', { class: 'actions' }, h('code', { class: 'invitatie-link' }, r.link), h('button', { class: 'btn btn-sm', type: 'button', onclick: () => copiaza(r.link) }, '📋 Copiază'))));
+        r.link
+          ? [h('div', { class: 'small' }, 'Trimite-i colegului acest link (WhatsApp, SMS sau email):'),
+              h('div', { class: 'actions' }, h('code', { class: 'invitatie-link' }, r.link), h('button', { class: 'btn btn-sm', type: 'button', onclick: () => copiaza(r.link) }, '📋 Copiază'))]
+          : h('div', { class: 'small' }, 'Spune-i colegului să se uite în căsuța de email (și în Spam sau Promoții). Linkul e valabil 30 de zile.')));
       incarca();
     } catch (ex) {
       err.textContent = ex.message;
@@ -57,7 +59,7 @@ export async function invitaPagina() {
     h('div', { class: 'grid grid-2' },
       card('Trimite o invitație', h('div', { class: 'stack' }, form, info)),
       card('Cum funcționează', h('ol', { class: 'small', style: { margin: 0, paddingLeft: '18px', lineHeight: 1.7 } },
-        h('li', {}, 'Colegul primește un link (pe email sau de la tine, pe WhatsApp).'),
+        h('li', {}, 'Colegul primește un link pe email (dacă emailurile nu sunt pornite, i-l trimiți tu, pe WhatsApp).'),
         h('li', {}, 'Își scrie numele, școala și o parolă: contul e gata într-un minut.'),
         h('li', {}, 'Școala lui are o lună gratuită: își adaugă clasa și elevii și joacă la tablă.'),
         h('li', {}, 'Linkul e valabil 30 de zile și merge o singură dată.')))),

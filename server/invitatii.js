@@ -40,7 +40,8 @@ const prof = express.Router();
 prof.get('/invitatii', requireUser, (req, res) => {
   const lista = all('SELECT token, email, nume, creata_la, expira_la, folosita_la FROM invitatii WHERE de_la = ? ORDER BY creata_la DESC LIMIT 50', req.user.id);
   res.json({
-    invitatii: lista.map((i) => ({ ...i, stare: i.folosita_la ? 'acceptata' : i.expira_la < azi() ? 'expirata' : 'trimisa', link: i.folosita_la ? null : `${adresa(req)}/invitatie/${i.token}` })),
+    // cu emailul pornit, linkul îl primește doar colegul (pe email): așa știm că adresa e a lui
+    invitatii: lista.map(({ token, ...i }) => ({ ...i, stare: i.folosita_la ? 'acceptata' : i.expira_la < azi() ? 'expirata' : 'trimisa', link: i.folosita_la || E.configurat() ? null : `${adresa(req)}/invitatie/${token}` })),
     ramase: Math.max(0, MAX_PE_LUNA - one("SELECT COUNT(*) AS n FROM invitatii WHERE de_la = ? AND creata_la >= datetime('now', '-30 days')", req.user.id).n),
     email: E.configurat(),
   });
@@ -53,7 +54,7 @@ prof.post('/invitatii', requireUser, async (req, res) => {
   const recente = one("SELECT COUNT(*) AS n FROM invitatii WHERE de_la = ? AND creata_la >= datetime('now', '-30 days')", req.user.id).n;
   if (recente >= MAX_PE_LUNA) throw new HttpError(429, `Poți trimite cel mult ${MAX_PE_LUNA} invitații în 30 de zile.`);
   if (one("SELECT token FROM invitatii WHERE de_la = ? AND email = ? AND folosita_la IS NULL AND expira_la >= ?", req.user.id, email, azi())) {
-    throw new HttpError(409, 'I-ai trimis deja o invitație acestui coleg. O găsești mai jos, cu linkul ei.');
+    throw new HttpError(409, 'I-ai trimis deja o invitație acestui coleg. O găsești mai jos, în lista invitațiilor.');
   }
   const org = one('SELECT o.id, o.name FROM org_members m JOIN organizations o ON o.id = m.org_id WHERE m.user_id = ? AND m.active = 1 ORDER BY m.org_id LIMIT 1', req.user.id);
   const token = crypto.randomBytes(18).toString('base64url');
@@ -72,9 +73,14 @@ prof.post('/invitatii', requireUser, async (req, res) => {
       });
       trimis = true;
     } catch {
-      trimis = false; // linkul se poate trimite și pe WhatsApp / SMS
+      // fără email trimis, invitația nu folosește la nimic: o ștergem, ca profesorul să poată încerca din nou
+      run('DELETE FROM invitatii WHERE token = ?', token);
+      throw new HttpError(502, 'Nu am putut trimite emailul cu invitația. Verifică adresa și încearcă din nou peste câteva minute.');
     }
+    // linkul nu se întoarce profesorului: altfel și-ar putea face singur cont cu emailul altcuiva
+    return res.status(201).json({ link: null, trimis });
   }
+  // emailurile nu sunt pornite (de ex. local): linkul se trimite de mână, pe WhatsApp / SMS
   res.status(201).json({ link, trimis });
 });
 

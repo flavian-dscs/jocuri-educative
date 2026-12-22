@@ -290,6 +290,15 @@ function detaliiElev(s, incercari) {
   });
 }
 
+/** Un buton care cere ceva serverului: eroarea (de ex. tema altui profesor) apare ca mesaj, nu se pierde. */
+async function incearca(fn) {
+  try {
+    await fn();
+  } catch (ex) {
+    toast(ex.message, 'error');
+  }
+}
+
 /** Cine a făcut tema și ce au greșit. */
 export async function rezultateTema(id, onChange) {
   const d = await api.get(`/homework/${id}`);
@@ -348,8 +357,8 @@ export async function rezultateTema(id, onChange) {
         : null,
     ),
     actions: [
-      h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergi tema?', message: 'Linkul nu va mai merge. Răspunsurile elevilor rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); onChange?.(); } } }, 'Șterge'),
-      h('button', { class: 'btn', onclick: async () => { await api.put(`/homework/${t.id}`, { active: !t.active }); m.close(); onChange?.(); } }, t.active ? '🔒 Închide tema' : '🔓 Redeschide'),
+      h('button', { class: 'btn btn-danger', onclick: () => incearca(async () => { if (await confirmModal({ title: 'Ștergi tema?', message: 'Linkul nu va mai merge. Răspunsurile elevilor rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); onChange?.(); } }) }, 'Șterge'),
+      h('button', { class: 'btn', onclick: () => incearca(async () => { await api.put(`/homework/${t.id}`, { active: !t.active }); m.close(); onChange?.(); }) }, t.active ? '🔒 Închide tema' : '🔓 Redeschide'),
       t.kind === 'tema'
         ? h('button', { class: 'btn', onclick: async () => {
             let q = intrebariTema;

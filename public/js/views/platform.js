@@ -289,6 +289,24 @@ function concursCard() {
 }
 
 // ---------- Școli ----------
+/**
+ * Un email care are deja cont nu se adaugă în școală fără o confirmare explicită (contul poate fi al altei școli).
+ * trimite(foloseste) face cererea; întoarce răspunsul sau null dacă administratorul a renunțat.
+ */
+async function cuContExistent(trimite, email) {
+  try {
+    return await trimite(false);
+  } catch (ex) {
+    if (ex.status !== 409 || !/Există deja un cont/.test(ex.message)) throw ex;
+    const da = await confirmModal({
+      title: 'Contul există deja',
+      message: `Adresa ${email} are deja un cont sKOOLplay (poate fi la altă școală). Adaugi acest cont existent? Fă asta doar dacă persoana ți-a cerut-o: directorul școlii nu îi va putea reseta parola.`,
+      confirmLabel: 'Da, folosește contul existent',
+    });
+    return da ? trimite(true) : null;
+  }
+}
+
 function createOrgModal() {
   formModal({
     title: 'Școală nouă',
@@ -332,7 +350,8 @@ function createOrgModal() {
       if (v.with_license) {
         body.license = { plan: v.plan, price: v.price, max_students: v.max_students, max_teachers: v.max_teachers, starts_on: v.starts_on, ends_on: v.ends_on, notes: v.notes };
       }
-      const res = await api.post('/platform/orgs', body);
+      const res = await cuContExistent((foloseste) => api.post('/platform/orgs', foloseste ? { ...body, director: { ...body.director, foloseste_contul: true } } : body), v.director_email);
+      if (!res) return;
       m.close();
       toast(`Școala „${res.org.name}” a fost creată.`);
       if (res.director?.tempPassword) {
@@ -527,7 +546,8 @@ export async function orgDetail({ params, refresh }) {
         { name: 'role', label: 'Rol', type: 'select', options: [['director', 'Director'], ['profesor', 'Profesor']] },
       ],
       onSubmit: async (v, m) => {
-        const res = await api.post(`/orgs/${o.id}/members`, v);
+        const res = await cuContExistent((foloseste) => api.post(`/orgs/${o.id}/members`, foloseste ? { ...v, foloseste_contul: true } : v), v.email);
+        if (!res) return;
         m.close();
         if (res.tempPassword) showSecret({ title: 'Cont creat', who: res.member.name, email: res.member.email, password: res.tempPassword, emailTrimis: res.invitatie });
         else toast(`${res.member.name} avea deja cont și a fost adăugat(ă).`);

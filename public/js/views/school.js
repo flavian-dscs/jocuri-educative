@@ -80,9 +80,16 @@ function licenseNotice(info) {
 }
 
 // ---------- Panoul școlii ----------
-export async function dashboard({ params }) {
+export async function dashboard(ctx) {
+  const { params } = ctx;
   const orgId = params.orgId;
-  const [info, u] = await Promise.all([loadOrg(orgId), api.get(`/orgs/${orgId}/usage`)]);
+  const info = await loadOrg(orgId);
+  // panoul școlii e al directorului; profesorii ajung aici din „Școala” (de ex. de la Raportul ÎR): le arătăm clasele lor
+  if (!['director', 'superadmin'].includes(info.role)) {
+    ctx.navigate(`/scoala/${orgId}/clasele-mele`, { replace: true });
+    return h('div');
+  }
+  const u = await api.get(`/orgs/${orgId}/usage`);
   const st = info.license;
   const lic = st.license;
   return h(

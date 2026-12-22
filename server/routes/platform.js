@@ -215,6 +215,8 @@ router.post('/orgs', async (req, res) => {
         role: 'director',
         actorId: req.user.id,
         enforceLimit: false,
+        // un cont existent devine director doar dacă administratorul a confirmat explicit
+        allowExisting: body.director.foloseste_contul === true,
       });
       director = { name: d.user.name, email: d.user.email, tempPassword: d.tempPassword };
     }

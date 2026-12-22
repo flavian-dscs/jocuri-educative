@@ -45,7 +45,7 @@ prof.post('/classes/:id/diplome', (req, res) => {
   const title = str(b.title, 'Titlul diplomei', { max: 60 });
   const text = String(b.text || '').trim().slice(0, 200);
   const emoji = String(b.emoji || '🏆').slice(0, 8);
-  const ids = b.student_ids === 'toti' ? all('SELECT id FROM students WHERE class_id = ? AND active = 1', cls.id).map((s) => s.id) : idsDin((b.student_ids || []).join(','));
+  const ids = b.student_ids === 'toti' ? all('SELECT id FROM students WHERE class_id = ? AND active = 1', cls.id).map((s) => s.id) : idsDin(Array.isArray(b.student_ids) ? b.student_ids.join(',') : '');
   if (!ids.length) throw new HttpError(400, 'Alege cel puțin un elev.');
   const elevi = all(`SELECT id FROM students WHERE class_id = ? AND active = 1 AND id IN (${ids.map(() => '?').join(',')})`, cls.id, ...ids).map((s) => s.id);
   if (elevi.length !== ids.length) throw new HttpError(400, 'Unii elevi aleși nu sunt în această clasă.');

@@ -264,7 +264,7 @@ function listaLicente(q = {}) {
 admin.get('/licente', (req, res) => res.json({ licenses: listaLicente(req.query) }));
 
 const STARE_TEXT = { activa: 'Activă', expira_curand: 'Expiră curând', expirata: 'Expirată', viitoare: 'Programată', suspendata: 'Suspendată', anulata: 'Anulată' };
-const csv = (rows) => '﻿' + rows.map((r) => r.map((x) => `"${String(x ?? '').replace(/"/g, '""')}"`).join(';')).join('\r\n');
+const { csv } = require('./csv'); // celulele care încep cu = + - @ nu devin formule în Excel
 
 admin.get('/licente.csv', (req, res) => {
   const rows = listaLicente(req.query).map((l) => [l.org_name, l.org_city, l.org_county, l.plan, fmt(l.starts_on), fmt(l.ends_on), l.max_students, l.students_used, l.max_teachers, l.teachers_used, l.price ?? '', STARE_TEXT[l.state] || l.state, l.cod || '', l.notes || '']);
