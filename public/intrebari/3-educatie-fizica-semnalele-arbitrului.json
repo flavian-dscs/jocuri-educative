@@ -1,0 +1,1510 @@
+{
+ "id": "3-educatie-fizica-semnalele-arbitrului",
+ "titlu": "Arbitrul și semnalele lui; regulile jocului",
+ "clasa": 3,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Cine conduce jocul și are grijă să fie respectate regulile?",
+   "arbitrul",
+   [
+    "căpitanul echipei care câștigă",
+    "spectatorul din primul rând",
+    "portarul"
+   ],
+   "Arbitrul conduce jocul.",
+   "🧑‍⚖️"
+  ],
+  [
+   "Ce înseamnă că arbitrul este imparțial?",
+   "nu ține cu nimeni",
+   [
+    "ține cu echipa gazdă, de acasă",
+    "fluieră des",
+    "ține cu prietenii"
+   ],
+   "Imparțial = nu ține cu nicio echipă."
+  ],
+  [
+   "Prin ce „vorbește” arbitrul?",
+   "prin fluier și semne",
+   [
+    "prin bilețele scrise pe teren",
+    "prin cântece",
+    "prin telefon"
+   ],
+   "Fluier și semne cu brațele."
+  ],
+  [
+   "Ce face un fluier scurt?",
+   "oprește jocul",
+   [
+    "încheie meciul, cu totul",
+    "anunță pauza mare",
+    "începe repriza a doua"
+   ],
+   "S-a făcut o greșeală sau mingea a ieșit."
+  ],
+  [
+   "Ce anunță un fluier lung?",
+   "finalul reprizei sau al meciului",
+   [
+    "o greșeală mică, de pași, la baschet, sub coș",
+    "un gol",
+    "nimic"
+   ],
+   "Fluier lung = final."
+  ],
+  [
+   "Ce anunță trei fluiere la rând?",
+   "sfârșitul meciului",
+   [
+    "începutul unui joc nou",
+    "un fault",
+    "un gol"
+   ],
+   "Trei fluiere = final."
+  ],
+  [
+   "Ce facem când arbitrul fluieră scurt?",
+   "ne oprim",
+   [
+    "alergăm mai repede spre poartă",
+    "strigăm",
+    "plecăm acasă"
+   ],
+   "Fluierul scurt oprește jocul."
+  ],
+  [
+   "Pot greși și arbitrii?",
+   "da, uneori",
+   [
+    "nu, niciodată",
+    "doar duminica",
+    "doar la baschet"
+   ],
+   "Și arbitrii pot greși."
+  ],
+  [
+   "Ce facem dacă arbitrul greșește?",
+   "nu ne certăm cu el",
+   [
+    "ne certăm toți, cât mai tare",
+    "plecăm de pe teren",
+    "aruncăm mingea"
+   ],
+   "Respectăm arbitrul."
+  ],
+  [
+   "Cine poate întreba politicos arbitrul ce s-a întâmplat?",
+   "căpitanul",
+   [
+    "toată echipa, deodată",
+    "spectatorii",
+    "portarul advers"
+   ],
+   "Căpitanul vorbește cu arbitrul."
+  ],
+  [
+   "La fotbal, ce arată brațul întins spre o poartă?",
+   "lovitură liberă directă",
+   [
+    "lovitură liberă indirectă",
+    "avantaj",
+    "pauză"
+   ],
+   "Se poate marca direct."
+  ],
+  [
+   "La fotbal, ce arată brațul ridicat drept în sus?",
+   "lovitură liberă indirectă",
+   [
+    "lovitură liberă directă",
+    "penalti",
+    "eliminare"
+   ],
+   "Mingea trebuie atinsă și de alt jucător."
+  ],
+  [
+   "Ce arată ambele brațe întinse înainte?",
+   "avantaj",
+   [
+    "penalti",
+    "pauză",
+    "eliminare"
+   ],
+   "Jocul continuă, echipa faultată are o ocazie."
+  ],
+  [
+   "Ce înseamnă avantaj?",
+   "jocul continuă după o greșeală",
+   [
+    "jocul se oprește imediat, pentru o lovitură liberă",
+    "meciul se termină",
+    "se dă gol"
+   ],
+   "Echipa faultată are o ocazie bună."
+  ],
+  [
+   "Ce arată arbitrul când dă penalti?",
+   "punctul din careu",
+   [
+    "ridică un cartonaș roșu, deasupra capului",
+    "face litera T",
+    "rotește pumnii"
+   ],
+   "Punctul de penalti."
+  ],
+  [
+   "Ce înseamnă cartonașul galben?",
+   "avertisment",
+   [
+    "eliminare",
+    "gol valabil",
+    "pauză"
+   ],
+   "Pentru joc periculos sau nesportiv.",
+   "🟨"
+  ],
+  [
+   "Ce înseamnă cartonașul roșu?",
+   "eliminare",
+   [
+    "avertisment",
+    "gol valabil",
+    "penalti"
+   ],
+   "Jucătorul iese din joc.",
+   "🟥"
+  ],
+  [
+   "Cine ridică un steguleț când mingea iese din teren?",
+   "arbitrul asistent",
+   [
+    "portarul",
+    "căpitanul",
+    "antrenorul"
+   ],
+   "Asistentul e pe margine.",
+   "🚩"
+  ],
+  [
+   "Unde stă arbitrul asistent?",
+   "pe margine",
+   [
+    "în poartă",
+    "în tribună",
+    "în vestiar"
+   ],
+   "Pe marginea terenului."
+  ],
+  [
+   "La baschet, ce arată pumnul strâns ridicat?",
+   "fault",
+   [
+    "coș",
+    "pauză",
+    "pași"
+   ],
+   "Pumnul sus = fault."
+  ],
+  [
+   "La baschet, ce arată pumnii rotiți unul în jurul celuilalt?",
+   "pași",
+   [
+    "fault",
+    "coș",
+    "avantaj"
+   ],
+   "Pumnii se rotesc ca pașii."
+  ],
+  [
+   "Ce arată mâinile în formă de T?",
+   "minut de întrerupere",
+   [
+    "eliminare",
+    "penalti",
+    "avantaj"
+   ],
+   "Cerut de antrenor."
+  ],
+  [
+   "Cine cere minutul de întrerupere?",
+   "antrenorul",
+   [
+    "spectatorii",
+    "arbitrul asistent",
+    "mingea"
+   ],
+   "Antrenorul cere time-out."
+  ],
+  [
+   "Ce face echipa în minutul de întrerupere?",
+   "se adună lângă antrenor",
+   [
+    "pleacă acasă, pentru că s-a terminat meciul",
+    "aleargă pe teren",
+    "se ceartă"
+   ],
+   "Își face planul."
+  ],
+  [
+   "Cine poate fi arbitru la ora de sport?",
+   "fiecare, pe rând",
+   [
+    "doar profesorul, mereu",
+    "doar cel mai mare",
+    "nimeni"
+   ],
+   "Pe rând, fiecare."
+  ],
+  [
+   "Cum fluieră un arbitru bun?",
+   "clar",
+   [
+    "încet, ca să nu-l audă nimeni",
+    "tot timpul",
+    "deloc"
+   ],
+   "Fluier clar și semn clar."
+  ],
+  [
+   "Unde stă un arbitru bun?",
+   "aproape de joc",
+   [
+    "în vestiar",
+    "departe, în tribună",
+    "afară"
+   ],
+   "Aproape, ca să vadă."
+  ],
+  [
+   "Ce face arbitrul după ce fluieră?",
+   "arată semnul",
+   [
+    "pleacă de pe teren, fără să spună nimic",
+    "se ceartă",
+    "fluieră iar"
+   ],
+   "Semn, apoi explicație scurtă."
+  ],
+  [
+   "Ține arbitrul bun cu prietenii lui?",
+   "nu",
+   [
+    "da"
+   ],
+   "Arbitrul e imparțial."
+  ],
+  [
+   "Adevărat sau fals: un fluier scurt oprește jocul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Oprire."
+  ],
+  [
+   "Adevărat sau fals: cartonașul galben înseamnă eliminare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Galben = avertisment."
+  ],
+  [
+   "Adevărat sau fals: fără un arbitru respectat nu există joc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Respectăm arbitrul."
+  ],
+  [
+   "Ce culoare are cartonașul de avertisment?",
+   "galben",
+   [
+    "roșu",
+    "verde",
+    "albastru"
+   ],
+   "Galben."
+  ],
+  [
+   "Ce culoare are cartonașul de eliminare?",
+   "roșu",
+   [
+    "galben",
+    "verde",
+    "alb"
+   ],
+   "Roșu."
+  ],
+  [
+   "Cu ce semnalizează arbitrul asistent?",
+   "cu un steguleț",
+   [
+    "cu un cartonaș mare",
+    "cu o tobă",
+    "cu o lanternă"
+   ],
+   "Stegulețul."
+  ],
+  [
+   "Ce semnal e auditiv?",
+   "fluierul",
+   [
+    "stegulețul ridicat",
+    "cartonașul galben",
+    "brațul întins"
+   ],
+   "Îl auzim."
+  ],
+  [
+   "Ce semnal e vizual?",
+   "cartonașul",
+   [
+    "fluierul scurt",
+    "fluierul lung",
+    "strigătul"
+   ],
+   "Îl vedem."
+  ],
+  [
+   "Ce facem când auzim fluierul?",
+   "ne oprim și ascultăm",
+   [
+    "ne acoperim urechile și jucăm",
+    "strigăm",
+    "fugim"
+   ],
+   "Fluierul cere atenție."
+  ],
+  [
+   "Ce simți când arbitrul fluieră împotriva echipei tale?",
+   "poți fi supărat, dar respecți decizia",
+   [
+    "e voie să-l certăm",
+    "e voie să plecăm",
+    "trebuie să plângem"
+   ],
+   "Emoțiile sunt firești, respectul rămâne."
+  ],
+  [
+   "Ce înseamnă „repriză”?",
+   "o parte a meciului",
+   [
+    "o greșeală la baschet",
+    "un cartonaș",
+    "un fluier scurt"
+   ],
+   "Meciul are reprize."
+  ],
+  [
+   "Ce face arbitrul înainte de joc?",
+   "verifică terenul",
+   [
+    "se ceartă cu antrenorii celor două echipe",
+    "pleacă acasă",
+    "doarme"
+   ],
+   "Pregătește jocul."
+  ],
+  [
+   "Ce primește un jucător pentru joc periculos?",
+   "cartonaș galben",
+   [
+    "un premiu",
+    "un gol",
+    "o pauză"
+   ],
+   "Avertisment."
+  ],
+  [
+   "Ce primește un jucător după un joc foarte periculos sau al doilea galben?",
+   "cartonaș roșu",
+   [
+    "cartonaș galben",
+    "un premiu",
+    "nimic"
+   ],
+   "Eliminare."
+  ],
+  [
+   "Pe cine ascultă toți jucătorii în teren?",
+   "pe arbitru",
+   [
+    "pe spectatori",
+    "pe părinți",
+    "pe nimeni"
+   ],
+   "Arbitrul conduce jocul."
+  ],
+  [
+   "În jocul „Oglinda”, ce facem?",
+   "copiem mișcările colegului",
+   [
+    "facem mișcări opuse lui",
+    "ne uităm în oglindă",
+    "stăm pe loc"
+   ],
+   "Ca în oglindă."
+  ],
+  [
+   "În jocul „Comanda inversă”, ce facem?",
+   "facem invers",
+   [
+    "facem exact ce spune comanda, cât mai repede",
+    "nu facem nimic",
+    "strigăm"
+   ],
+   "La „sus” mergem jos."
+  ],
+  [
+   "La „Comanda inversă”, profesorul spune „jos”. Ce facem?",
+   "ne ridicăm sus",
+   [
+    "ne lăsăm jos",
+    "stăm",
+    "fugim"
+   ],
+   "Invers."
+  ],
+  [
+   "Ce ne antrenează jocurile cu semnale?",
+   "atenția",
+   [
+    "doar mâinile",
+    "doar vocea",
+    "nimic"
+   ],
+   "Reacționăm repede."
+  ],
+  [
+   "Ce semnal dă starterul la alergări?",
+   "„Pe locuri! Atenție! Start!”",
+   [
+    "„Gata, am terminat!”",
+    "„Pauză!”",
+    "„Gol!”"
+   ],
+   "Comenzile de start."
+  ],
+  [
+   "Ce semnal auditiv anunță începutul jocului?",
+   "un fluier",
+   [
+    "un cartonaș",
+    "un steguleț",
+    "un braț ridicat"
+   ],
+   "Fluierul de start."
+  ],
+  [
+   "Ce facem când arbitrul arată spre punctul din careu?",
+   "ne pregătim de penalti",
+   [
+    "continuăm jocul",
+    "plecăm",
+    "ne certăm"
+   ],
+   "Penalti."
+  ]
+ ],
+ "normal": [
+  [
+   "Arbitrul fluieră scurt și arată cu brațul spre o poartă. Ce s-a dat?",
+   "lovitură liberă directă",
+   [
+    "lovitură liberă indirectă",
+    "avantaj",
+    "sfârșitul meciului"
+   ],
+   "Brațul spre poartă."
+  ],
+  [
+   "Arbitrul fluieră și ridică brațul drept în sus. Ce s-a dat?",
+   "lovitură liberă indirectă",
+   [
+    "lovitură liberă directă",
+    "penalti",
+    "cartonaș"
+   ],
+   "Brațul sus = indirectă."
+  ],
+  [
+   "Arbitrul vede un fault, dar întinde ambele brațe înainte și nu fluieră. De ce?",
+   "dă avantaj",
+   [
+    "n-a văzut faultul",
+    "s-a terminat meciul",
+    "vrea pauză"
+   ],
+   "Echipa faultată are o ocazie."
+  ],
+  [
+   "Arbitrul fluieră lung de trei ori. Ce urmează?",
+   "meciul s-a terminat",
+   [
+    "începe un meci nou, cu alte echipe",
+    "se dă penalti",
+    "continuăm"
+   ],
+   "Trei fluiere = final."
+  ],
+  [
+   "Arbitrul de baschet ridică pumnul strâns. Ce s-a întâmplat?",
+   "un fault",
+   [
+    "un coș valabil",
+    "o pauză",
+    "pași"
+   ],
+   "Pumnul sus = fault."
+  ],
+  [
+   "Arbitrul de baschet rotește pumnii. Ce s-a întâmplat?",
+   "pași",
+   [
+    "fault",
+    "coș de 3 puncte",
+    "time-out"
+   ],
+   "Pumnii rotiți = pași."
+  ],
+  [
+   "Arbitrul face cu mâinile litera T. Ce urmează?",
+   "un minut de întrerupere",
+   [
+    "o eliminare",
+    "un penalti",
+    "finalul"
+   ],
+   "Time-out."
+  ],
+  [
+   "Arbitrul asistent ridică stegulețul. Ce s-a întâmplat?",
+   "mingea a ieșit din teren",
+   [
+    "s-a marcat un gol valabil, din lovitură liberă",
+    "arbitrul a obosit",
+    "a început pauza"
+   ],
+   "Steguleț = minge ieșită."
+  ],
+  [
+   "Andrei se ceartă cu arbitrul pentru un fault. Ce ar trebui să facă?",
+   "să accepte decizia",
+   [
+    "să strige și mai tare, ca să fie auzit",
+    "să plece din joc",
+    "să arunce mingea"
+   ],
+   "Respect."
+  ],
+  [
+   "Ioana, căpitanul, nu înțelege decizia. Ce face?",
+   "întreabă politicos",
+   [
+    "îl ceartă de față cu toți colegii",
+    "iese de pe teren",
+    "strigă la colegi"
+   ],
+   "Căpitanul întreabă calm."
+  ],
+  [
+   "Mihai e arbitru și vrea să-și ajute prietenul. Ce ar trebui să facă?",
+   "să fie imparțial",
+   [
+    "să fluiere doar pentru prieten",
+    "să plece",
+    "să nu fluiere"
+   ],
+   "Arbitrul nu ține cu nimeni."
+  ],
+  [
+   "Elena e arbitru și stă departe de joc. Ce o ajută?",
+   "să se apropie de joc",
+   [
+    "să stea și mai departe, în tribună",
+    "să închidă ochii",
+    "să plece"
+   ],
+   "Aproape, ca să vadă."
+  ],
+  [
+   "Ordonează ce face un arbitru bun.",
+   "fluieră, arată semnul, explică scurt",
+   [
+    "explică lung, apoi fluieră, apoi tace",
+    "arată semnul fără fluier",
+    "tace"
+   ],
+   "Fluier, semn, explicație."
+  ],
+  [
+   "Ordonează comenzile starterului.",
+   "Pe locuri! Atenție! Start!",
+   [
+    "Start! Atenție! Pe locuri!",
+    "Atenție! Start! Pe locuri!",
+    "Start! Start! Start!"
+   ],
+   "Ordinea comenzilor."
+  ],
+  [
+   "De ce trebuie arbitrul să fie imparțial?",
+   "ca jocul să fie corect pentru toți",
+   [
+    "ca să câștige echipa lui preferată",
+    "ca să fie ascultat de prieteni",
+    "nu contează"
+   ],
+   "Corectitudine."
+  ],
+  [
+   "De ce dă arbitrul avantaj?",
+   "ca echipa faultată să nu piardă ocazia",
+   [
+    "ca să pedepsească echipa faultată, care a greșit",
+    "ca să se odihnească",
+    "nu contează"
+   ],
+   "Avantajul ajută echipa faultată."
+  ],
+  [
+   "De ce folosim și semne, nu doar fluierul?",
+   "ca toți să înțeleagă",
+   [
+    "ca să facem puțină gimnastică între faze",
+    "ca să fie amuzant",
+    "nu folosim"
+   ],
+   "Semnul explică fluierul."
+  ],
+  [
+   "De ce respectăm arbitrul chiar dacă greșește?",
+   "fără el nu există joc",
+   [
+    "ca să ne dea puncte data viitoare",
+    "ca să ne lase să faultăm",
+    "nu-l respectăm"
+   ],
+   "Jocul are nevoie de arbitru."
+  ],
+  [
+   "De ce stegulețul e bun pentru asistent?",
+   "se vede de departe",
+   [
+    "face un zgomot mare, ca fluierul",
+    "e frumos colorat",
+    "nu e bun"
+   ],
+   "Semnal vizual."
+  ],
+  [
+   "Care pereche e corectă?",
+   "galben – avertisment",
+   [
+    "galben – eliminare",
+    "roșu – avertisment",
+    "steguleț – gol"
+   ],
+   "Galben = avertisment."
+  ],
+  [
+   "Care pereche se potrivește?",
+   "pumnii rotiți – pași",
+   [
+    "pumnul sus – pași",
+    "litera T – fault",
+    "brațul sus – penalti"
+   ],
+   "La baschet."
+  ],
+  [
+   "Care pereche nu se potrivește?",
+   "fluier lung – fault",
+   [
+    "fluier scurt – oprirea jocului",
+    "fluier lung – final",
+    "T – minut de întrerupere"
+   ],
+   "Fluierul lung e final."
+  ],
+  [
+   "Din ce lovitură liberă se poate marca direct?",
+   "din cea directă",
+   [
+    "din cea indirectă",
+    "din niciuna",
+    "din amândouă, oricum"
+   ],
+   "Directă = gol direct."
+  ],
+  [
+   "La lovitura liberă indirectă, ce trebuie să se întâmple înainte de gol?",
+   "s-o atingă alt jucător",
+   [
+    "arbitrul să fluiere de trei ori, lung",
+    "portarul să iasă",
+    "nimic"
+   ],
+   "Indirectă = încă o atingere."
+  ],
+  [
+   "Ce semnal ai folosi ca arbitru pentru un fault la baschet?",
+   "pumnul strâns ridicat",
+   [
+    "pumnii rotiți",
+    "litera T",
+    "brațul spre poartă"
+   ],
+   "Pumnul sus."
+  ],
+  [
+   "Ce semnal ai folosi pentru pași la baschet?",
+   "pumnii rotiți",
+   [
+    "pumnul strâns ridicat",
+    "cartonaș roșu",
+    "steguleț"
+   ],
+   "Rotim pumnii."
+  ],
+  [
+   "Ce semnal ai folosi ca să oprești jocul?",
+   "un fluier scurt",
+   [
+    "un fluier lung",
+    "trei fluiere",
+    "litera T"
+   ],
+   "Oprire."
+  ],
+  [
+   "Ce semnal ai folosi ca să închei meciul?",
+   "un fluier lung",
+   [
+    "un fluier scurt",
+    "un steguleț",
+    "pumnul sus"
+   ],
+   "Final."
+  ],
+  [
+   "Ce faci ca jucător când vezi cartonașul roșu ridicat pentru tine?",
+   "ies din joc, calm",
+   [
+    "continui să joc",
+    "mă cert",
+    "arunc mingea"
+   ],
+   "Eliminare."
+  ],
+  [
+   "Ce faci ca jucător după un cartonaș galben?",
+   "joc mai atent",
+   [
+    "joc și mai dur, ca să nu mai fiu faultat",
+    "plec",
+    "mă cert"
+   ],
+   "Avertismentul e o șansă."
+  ],
+  [
+   "Ce face o echipă la minutul de întrerupere?",
+   "își face planul",
+   [
+    "se ceartă pe teren, cu adversarii",
+    "pleacă",
+    "continuă jocul"
+   ],
+   "Plan nou."
+  ],
+  [
+   "Adevărat sau fals: la avantaj, arbitrul oprește jocul imediat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Jocul continuă."
+  ],
+  [
+   "Adevărat sau fals: din lovitura liberă directă se poate marca direct.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Directă."
+  ],
+  [
+   "Ce semnal vizual ne cere să ne oprim la ora de sport?",
+   "brațul ridicat",
+   [
+    "un zâmbet al profesorului, de departe",
+    "o minge pe jos",
+    "ușa deschisă"
+   ],
+   "Semnal convenit."
+  ],
+  [
+   "Ce semnal auditiv ne adună la ora de sport?",
+   "fluierul profesorului",
+   [
+    "muzica tare",
+    "strigătele colegilor",
+    "nimic"
+   ],
+   "Fluierul."
+  ],
+  [
+   "În „Comanda inversă”, se spune „înainte”. Ce faci?",
+   "merg înapoi",
+   [
+    "merg înainte",
+    "stau",
+    "sar"
+   ],
+   "Invers."
+  ],
+  [
+   "În „Comanda inversă”, se spune „stânga”. Încotro mergi?",
+   "la dreapta",
+   [
+    "la stânga",
+    "înainte",
+    "nicăieri"
+   ],
+   "Invers."
+  ],
+  [
+   "În „Oglinda”, colegul ridică mâna dreaptă. Ce ridici tu, ca în oglindă?",
+   "mâna stângă",
+   [
+    "mâna dreaptă",
+    "piciorul",
+    "nimic"
+   ],
+   "Oglinda inversează părțile."
+  ],
+  [
+   "Ce te ajută să reacționezi repede la semnale?",
+   "atenția la arbitru",
+   [
+    "să vorbești cu colegii",
+    "să te uiți la public",
+    "nimic"
+   ],
+   "Atenție."
+  ],
+  [
+   "Ce face un arbitru dacă nu e sigur că a fost fault?",
+   "decide calm",
+   [
+    "oprește jocul o oră, până se lămurește",
+    "pleacă",
+    "se ceartă"
+   ],
+   "Decide și continuă."
+  ],
+  [
+   "Ce face un jucător corect dacă a atins ultimul mingea, iar arbitrul n-a văzut?",
+   "spune adevărul",
+   [
+    "tace și se bucură",
+    "minte",
+    "se ascunde"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce rol are fluierul la începutul jocului?",
+   "anunță startul",
+   [
+    "anunță finalul",
+    "anunță faultul",
+    "nu are rol"
+   ],
+   "Fluierul de start."
+  ],
+  [
+   "Ce face arbitrul când mingea iese din teren?",
+   "fluieră scurt și arată cine repune",
+   [
+    "fluieră lung, de trei ori, pentru final",
+    "dă cartonaș",
+    "nimic"
+   ],
+   "Oprire și repunere."
+  ],
+  [
+   "Ce semnal arată că jocul continuă, deși a fost o greșeală?",
+   "ambele brațe întinse înainte",
+   [
+    "brațul ridicat sus",
+    "pumnul strâns",
+    "litera T"
+   ],
+   "Avantaj."
+  ],
+  [
+   "Ce cartonaș primește un jucător care împinge periculos?",
+   "galben",
+   [
+    "verde",
+    "albastru",
+    "niciunul, e voie"
+   ],
+   "Avertisment."
+  ],
+  [
+   "Cine conduce jocul la ora de sport, când profesorul alege un elev?",
+   "elevul arbitru",
+   [
+    "căpitanul echipei care pierde",
+    "spectatorul",
+    "nimeni"
+   ],
+   "Pe rând."
+  ],
+  [
+   "Ce face un arbitru-elev bun când colegii îl contestă?",
+   "explică scurt",
+   [
+    "plânge și pleacă de pe teren",
+    "ține cu cei care strigă",
+    "schimbă decizia mereu"
+   ],
+   "Calm."
+  ],
+  [
+   "Ce trebuie să știe un arbitru?",
+   "regulile jocului",
+   [
+    "numele tuturor spectatorilor",
+    "scorul de ieri",
+    "nimic"
+   ],
+   "Regulile."
+  ],
+  [
+   "Ce greșește un arbitru care fluieră încet, fără semn?",
+   "jucătorii nu înțeleg decizia",
+   [
+    "nu greșește, așa jocul curge mai liniștit",
+    "e mai bine așa",
+    "nimic"
+   ],
+   "Fluier clar și semn."
+  ],
+  [
+   "Ce înseamnă „decizie” la arbitru?",
+   "hotărârea lui despre o fază",
+   [
+    "părerea publicului",
+    "un cartonaș verde",
+    "un gol"
+   ],
+   "Arbitrul decide."
+  ]
+ ],
+ "greu": [
+  [
+   "Care semnal nu e de la baschet?",
+   "brațul ridicat drept în sus",
+   [
+    "pumnul strâns ridicat, pentru fault",
+    "pumnii rotiți pentru pași",
+    "T pentru minut de întrerupere"
+   ],
+   "Brațul sus e la fotbal."
+  ],
+  [
+   "Care semnal nu e de la fotbal?",
+   "pumnii rotiți",
+   [
+    "cartonașul galben",
+    "brațele întinse pentru avantaj",
+    "stegulețul asistentului"
+   ],
+   "Pumnii rotiți = pași la baschet."
+  ],
+  [
+   "Care nu e un semnal auditiv?",
+   "cartonașul roșu",
+   [
+    "fluierul scurt",
+    "fluierul lung",
+    "trei fluiere"
+   ],
+   "Cartonașul se vede."
+  ],
+  [
+   "Care nu e un semnal vizual?",
+   "fluierul lung",
+   [
+    "brațul întins",
+    "cartonașul galben",
+    "stegulețul"
+   ],
+   "Fluierul se aude."
+  ],
+  [
+   "Ordonează o fază de fotbal cu avantaj.",
+   "fault, brațe înainte, jocul continuă, gol",
+   [
+    "fluier lung, apoi fault, apoi gol și cartonaș",
+    "gol, fault, cartonaș, avantaj",
+    "brațe înainte, fault, oprire"
+   ],
+   "Avantajul lasă jocul să curgă."
+  ],
+  [
+   "Ordonează ce se întâmplă la un fault la baschet.",
+   "fluier scurt, pumnul sus, explicație",
+   [
+    "pumnul sus, apoi fluier lung, apoi final",
+    "pumnii rotiți, apoi fluier",
+    "T, apoi pumnul"
+   ],
+   "Fluier, semn, explicație."
+  ],
+  [
+   "Un meci are 2 reprize a câte 20 de minute. Câte minute are meciul?",
+   "40",
+   [
+    "22",
+    "20",
+    "30"
+   ],
+   "20 + 20 = 40."
+  ],
+  [
+   "Arbitrul a dat 3 cartonașe galbene și 1 roșu. Câte cartonașe a dat?",
+   "4",
+   [
+    "3",
+    "2",
+    "31"
+   ],
+   "3 + 1 = 4."
+  ],
+  [
+   "Fiecare echipă poate cere 2 minute de întrerupere. Câte minute cer două echipe, în total?",
+   "4",
+   [
+    "2",
+    "3",
+    "22"
+   ],
+   "2 + 2 = 4."
+  ],
+  [
+   "Arbitrul fluieră scurt de 5 ori în prima repriză și de 3 ori în a doua. Câte fluiere scurte?",
+   "8",
+   [
+    "2",
+    "15",
+    "53"
+   ],
+   "5 + 3 = 8."
+  ],
+  [
+   "Într-un turneu, fiecare din cei 24 de elevi e arbitru o dată, câte 3 pe oră. Câte ore trec până arbitrează toți?",
+   "8",
+   [
+    "6",
+    "21",
+    "27"
+   ],
+   "24 : 3 = 8."
+  ],
+  [
+   "Un jucător cu cartonaș galben face iar un joc periculos. Ce poate urma?",
+   "al doilea galben, apoi roșu",
+   [
+    "un premiu pentru curaj și pentru efort",
+    "nimic",
+    "un penalti pentru el"
+   ],
+   "Două avertismente = eliminare."
+  ],
+  [
+   "Arbitrul dă avantaj, dar echipa faultată pierde imediat mingea. Ce poate face?",
+   "fluieră faultul",
+   [
+    "să dea gol echipei faultate, ca recompensă",
+    "să încheie meciul",
+    "nimic"
+   ],
+   "Avantajul nu a ajutat."
+  ],
+  [
+   "Dintr-o lovitură liberă indirectă, mingea intră direct în poartă. E gol?",
+   "nu, n-a atins-o altcineva",
+   [
+    "da, e gol valabil, ca la orice șut",
+    "da, dublu",
+    "da, dacă e frumos"
+   ],
+   "Indirectă = încă o atingere."
+  ],
+  [
+   "Ce s-ar întâmpla într-un joc fără arbitru respectat?",
+   "ar apărea certuri",
+   [
+    "jocul ar fi mai corect și mai liniștit",
+    "toți ar câștiga",
+    "nimic"
+   ],
+   "Fără arbitru nu există joc."
+  ],
+  [
+   "Ce s-ar întâmpla dacă arbitrul ar ține cu o echipă?",
+   "jocul n-ar mai fi corect",
+   [
+    "jocul ar fi mai frumos pentru toată lumea",
+    "toți ar fi mulțumiți",
+    "nimic"
+   ],
+   "Imparțialitate."
+  ],
+  [
+   "Ce s-ar întâmpla dacă arbitrul ar fluiera fără să arate semnul?",
+   "jucătorii n-ar înțelege",
+   [
+    "toți ar înțelege mai bine, fără semne",
+    "jocul ar fi mai rapid",
+    "nimic"
+   ],
+   "Semnul explică."
+  ],
+  [
+   "Ce asemănare e între cartonașul galben și cel roșu?",
+   "amândouă sunt pentru greșeli",
+   [
+    "amândouă dau goluri echipei care le primește",
+    "amândouă sunt premii",
+    "nu au nimic comun"
+   ],
+   "Sancțiuni."
+  ],
+  [
+   "Ce diferență e între cartonașul galben și cel roșu?",
+   "galbenul avertizează, roșul elimină",
+   [
+    "galbenul elimină, roșul avertizează",
+    "sunt la fel",
+    "roșul e premiu"
+   ],
+   "Avertisment vs. eliminare."
+  ],
+  [
+   "Ce asemănare e între fluierul scurt și stegulețul asistentului?",
+   "amândouă semnalează o oprire",
+   [
+    "amândouă încheie meciul, definitiv",
+    "amândouă sunt cartonașe",
+    "nu au nimic comun"
+   ],
+   "Oprim jocul."
+  ],
+  [
+   "Ce diferență e între lovitura liberă directă și cea indirectă?",
+   "la directă se poate marca direct",
+   [
+    "la indirectă se poate marca direct",
+    "sunt la fel",
+    "directa e la baschet"
+   ],
+   "Indirecta cere încă o atingere."
+  ],
+  [
+   "Care afirmație e corectă?",
+   "avantajul lasă jocul să continue",
+   [
+    "avantajul oprește jocul",
+    "cartonașul galben elimină",
+    "fluierul lung oprește pentru fault"
+   ],
+   "Avantaj = continuă."
+  ],
+  [
+   "Care afirmație e greșită?",
+   "arbitrul bun ține cu prietenii lui",
+   [
+    "arbitrul bun fluieră clar",
+    "stă aproape de joc",
+    "explică scurt"
+   ],
+   "Arbitrul e imparțial."
+  ],
+  [
+   "Care pereche e greșită?",
+   "T – penalti",
+   [
+    "T – minut de întrerupere",
+    "pumnul sus – fault",
+    "brațe înainte – avantaj"
+   ],
+   "T = time-out."
+  ],
+  [
+   "Completează: Un arbitru care nu ține cu nicio echipă este ___.",
+   "imparțial",
+   [
+    "supărat",
+    "grăbit",
+    "partizan"
+   ],
+   "Imparțial."
+  ],
+  [
+   "Completează: Cartonașul ___ înseamnă eliminare.",
+   "roșu",
+   [
+    "galben",
+    "verde",
+    "alb"
+   ],
+   "Roșu."
+  ],
+  [
+   "Completează: Ambele brațe întinse înainte înseamnă ___.",
+   "avantaj",
+   [
+    "penalti",
+    "pauză",
+    "gol"
+   ],
+   "Avantaj."
+  ],
+  [
+   "Adevărat sau fals: la baschet, pumnul strâns ridicat arată pași.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pumnul sus = fault."
+  ],
+  [
+   "Adevărat sau fals: căpitanul poate întreba politicos arbitrul ce s-a întâmplat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Căpitanul vorbește calm."
+  ],
+  [
+   "Ești arbitru și prietenul tău face fault. Ce faci?",
+   "fluier faultul",
+   [
+    "nu fluier, pentru că e prietenul meu",
+    "îi dau gol",
+    "plec"
+   ],
+   "Imparțialitate."
+  ],
+  [
+   "Ești arbitru și nu ai văzut bine o fază. Ce faci?",
+   "decid calm și continui",
+   [
+    "opresc jocul pentru totdeauna, ca să mă gândesc",
+    "întreb spectatorii",
+    "plec"
+   ],
+   "Calm și decis."
+  ],
+  [
+   "Ești jucător și arbitrul îți dă galben pe nedrept, crezi tu. Ce faci?",
+   "accept și joc atent",
+   [
+    "mă cert și arunc mingea spre arbitru",
+    "plec plângând",
+    "îl împing"
+   ],
+   "Respect."
+  ],
+  [
+   "Ești căpitan și echipa e supărată pe arbitru. Ce faci?",
+   "îi liniștesc și întreb politicos",
+   [
+    "îi încurajez să strige toți odată la arbitru",
+    "plec",
+    "mă cert și eu"
+   ],
+   "Căpitanul dă exemplu."
+  ],
+  [
+   "Ce semn faci ca arbitru dacă un jucător de baschet face 3 pași fără dribling?",
+   "rotesc pumnii",
+   [
+    "ridic pumnul strâns",
+    "fac litera T",
+    "arăt spre poartă"
+   ],
+   "Pași."
+  ],
+  [
+   "Ce semn faci ca arbitru dacă un jucător e împins periculos la fotbal, în careu?",
+   "arăt spre punctul de penalti",
+   [
+    "fac litera T",
+    "rotesc pumnii",
+    "ridic stegulețul"
+   ],
+   "Penalti."
+  ],
+  [
+   "De ce fluierul are sunete diferite: scurt și lung?",
+   "ca să știm dacă e oprire sau final",
+   [
+    "ca să cânte o melodie frumoasă în timpul jocului",
+    "ca să obosească arbitrul",
+    "nu au rost"
+   ],
+   "Semnale diferite."
+  ],
+  [
+   "De ce arbitrul explică scurt, nu lung?",
+   "ca jocul să continue repede",
+   [
+    "ca să nu-l înțeleagă nimeni",
+    "ca să plece",
+    "nu explică"
+   ],
+   "Explicație scurtă."
+  ],
+  [
+   "De ce jocul „Comanda inversă” e greu?",
+   "gândim înainte să ne mișcăm",
+   [
+    "e prea ușor și de aceea pare greu",
+    "nu are reguli",
+    "nu e greu"
+   ],
+   "Atenție și gândire."
+  ],
+  [
+   "Ce antrenează jocul „Oglinda”?",
+   "atenția",
+   [
+    "doar viteza la alergare pe distanțe lungi",
+    "aruncarea",
+    "nimic"
+   ],
+   "Copiem exact."
+  ],
+  [
+   "În „Comanda inversă” se spune „sus”, apoi „înapoi”. Ce faci?",
+   "mă las jos, apoi merg înainte",
+   [
+    "merg sus, apoi înapoi",
+    "stau",
+    "sar"
+   ],
+   "Invers la fiecare comandă."
+  ],
+  [
+   "Ce semnal ar alege profesorul pentru o sală foarte zgomotoasă?",
+   "un semnal vizual",
+   [
+    "o șoaptă, ca să fie toți atenți",
+    "nimic",
+    "un bilet"
+   ],
+   "Vizual când e zgomot."
+  ],
+  [
+   "Ce semnal ar alege profesorul afară, când nu toți se uită la el?",
+   "un fluier",
+   [
+    "un semn mic cu degetul",
+    "o privire",
+    "nimic"
+   ],
+   "Auditiv când nu se uită."
+  ],
+  [
+   "Ce face antrenorul în minutul de întrerupere?",
+   "dă un plan nou echipei",
+   [
+    "arbitrează meciul în locul arbitrului",
+    "iese din sală",
+    "nimic"
+   ],
+   "Plan."
+  ],
+  [
+   "Cine are dreptate dacă arbitrul și un spectator nu sunt de acord?",
+   "decizia arbitrului rămâne",
+   [
+    "spectatorul decide",
+    "cine strigă mai tare",
+    "nimeni"
+   ],
+   "Arbitrul decide."
+  ],
+  [
+   "Ce ai învățat dacă poți „citi” semnele arbitrului?",
+   "înțeleg jocul",
+   [
+    "pot certa mai bine arbitrul, cu argumente",
+    "pot fi spectator",
+    "nimic"
+   ],
+   "Înțelegem jocul."
+  ],
+  [
+   "Care e cel mai bun comportament după fluierul final?",
+   "dau mâna cu adversarii și cu arbitrul",
+   [
+    "plec supărat",
+    "ceartă cu arbitrul",
+    "nimic"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Un arbitru-elev fluieră o greșeală, apoi își dă seama că a greșit. Ce face?",
+   "își recunoaște greșeala și repară",
+   [
+    "se preface că nu s-a întâmplat",
+    "pleacă",
+    "se ceartă"
+   ],
+   "Corectitudine."
+  ],
+  [
+   "Câte semnale de baschet ai învățat în lecție?",
+   "3",
+   [
+    "1",
+    "5",
+    "10"
+   ],
+   "Fault, pași, minut de întrerupere."
+  ],
+  [
+   "Ce semnal de fotbal e legat de careu?",
+   "penaltiul",
+   [
+    "stegulețul de aut",
+    "litera T",
+    "pumnii rotiți"
+   ],
+   "Arătăm punctul din careu."
+  ],
+  [
+   "Un jucător e eliminat. Cu câți jucători rămâne echipa, dacă avea 7?",
+   "6",
+   [
+    "7",
+    "8",
+    "5"
+   ],
+   "7 − 1 = 6."
+  ]
+ ]
+}

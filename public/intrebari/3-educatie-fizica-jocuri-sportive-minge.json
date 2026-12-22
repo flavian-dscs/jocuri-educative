@@ -1,0 +1,1511 @@
+{
+ "id": "3-educatie-fizica-jocuri-sportive-minge",
+ "titlu": "Jocurile cu mingea: minibaschet, minifotbal, minihandbal – reguli de bază",
+ "clasa": 3,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Care echipă atacă?",
+   "echipa care are mingea",
+   [
+    "echipa care a pierdut mingea",
+    "doar portarul",
+    "arbitrul"
+   ],
+   "Cine are mingea atacă."
+  ],
+  [
+   "Care echipă apără?",
+   "echipa care a pierdut mingea",
+   [
+    "echipa care are mingea, în atac",
+    "spectatorii",
+    "arbitrul"
+   ],
+   "Cine a pierdut mingea apără."
+  ],
+  [
+   "Cine atacă: doar cel cu mingea sau toată echipa?",
+   "toată echipa",
+   [
+    "doar cel cu mingea în mână",
+    "doar portarul",
+    "nimeni"
+   ],
+   "Toată echipa atacă."
+  ],
+  [
+   "Cum se numește alergarea într-un loc liber, ca să primești pasa?",
+   "demarcaj",
+   [
+    "marcaj",
+    "dribling",
+    "fault"
+   ],
+   "Ne demarcăm."
+  ],
+  [
+   "Unde aleargă un coleg care se demarcă?",
+   "într-un loc liber",
+   [
+    "lângă adversar, lipit de el ca o umbră",
+    "în afara terenului",
+    "la bancă"
+   ],
+   "Loc liber, ca să primească pasa."
+  ],
+  [
+   "Cum se numește urmărirea unui adversar în apărare?",
+   "marcaj",
+   [
+    "demarcaj",
+    "dribling",
+    "pasă"
+   ],
+   "Îl marcăm."
+  ],
+  [
+   "Unde stai când marchezi un adversar?",
+   "între el și poarta ta",
+   [
+    "în spatele lui, departe",
+    "lângă poarta lui",
+    "pe bancă"
+   ],
+   "Între adversar și poarta proprie."
+  ],
+  [
+   "Ce nu ai voie să faci când marchezi?",
+   "să-l împingi sau să-l ții",
+   [
+    "să stai între el și poartă",
+    "să ții brațele pregătite",
+    "să-l urmărești"
+   ],
+   "Fără împingeri."
+  ],
+  [
+   "Cum se numește combinația: pasez și alerg imediat într-un loc liber?",
+   "dau și plec",
+   [
+    "dau și stau",
+    "fault",
+    "dribling"
+   ],
+   "Dau și plec."
+  ],
+  [
+   "Ce faci după ce pasezi, la „dau și plec”?",
+   "alerg într-un loc liber",
+   [
+    "rămân pe loc să mă uit",
+    "mă așez",
+    "plec acasă"
+   ],
+   "Nu rămânem pe loc."
+  ],
+  [
+   "La minibaschet, câți pași poți face cu mingea în mâini?",
+   "cel mult doi",
+   [
+    "cât vreau, dacă alerg repede",
+    "cel mult cinci",
+    "zece"
+   ],
+   "Cel mult doi pași fără dribling.",
+   "🏀"
+  ],
+  [
+   "Cum se numește greșeala când faci prea mulți pași cu mingea în mâini?",
+   "pași",
+   [
+    "fault",
+    "aut",
+    "corner"
+   ],
+   "Greșeala se numește „pași”."
+  ],
+  [
+   "Ce se întâmplă după greșeala de pași?",
+   "mingea trece la adversari",
+   [
+    "primim un punct",
+    "se oprește meciul",
+    "nimic"
+   ],
+   "Mingea trece la adversari."
+  ],
+  [
+   "Cum se numește driblingul cu ambele mâini deodată?",
+   "dublu dribling",
+   [
+    "pasă",
+    "coș",
+    "demarcaj"
+   ],
+   "E o greșeală."
+  ],
+  [
+   "Ce înseamnă tot dublu dribling?",
+   "să reiei driblingul oprit",
+   [
+    "să pasezi colegului care s-a demarcat",
+    "să arunci la coș",
+    "să te demarci"
+   ],
+   "Și asta e greșeală."
+  ],
+  [
+   "Cum se numește lovirea, împingerea sau ținerea unui adversar?",
+   "fault",
+   [
+    "pași",
+    "aut",
+    "coș"
+   ],
+   "Faultul e o greșeală."
+  ],
+  [
+   "La minifotbal, un apărător trimite mingea peste linia porții lui, pe lângă poartă. Ce urmează?",
+   "lovitură de colț",
+   [
+    "lovitură de la poartă",
+    "aut",
+    "penalti"
+   ],
+   "Atacanții primesc corner.",
+   "⚽"
+  ],
+  [
+   "La minifotbal, un atacant trimite mingea pe lângă poarta adversă. Ce urmează?",
+   "lovitură de la poartă",
+   [
+    "lovitură de colț pentru atacanți",
+    "penalti",
+    "aut de la mijlocul terenului"
+   ],
+   "Repune echipa care apără."
+  ],
+  [
+   "La fotbal, când mingea iese pe lângă poartă, ce contează?",
+   "cine a atins-o ultimul",
+   [
+    "cine a atins-o primul",
+    "culoarea tricoului",
+    "ora"
+   ],
+   "Ultimul care a atins-o."
+  ],
+  [
+   "Cum se mai numește lovitura de colț?",
+   "corner",
+   [
+    "penalti",
+    "aut",
+    "out"
+   ],
+   "Corner."
+  ],
+  [
+   "La minihandbal, cine intră în semicercul din fața porții?",
+   "doar portarul",
+   [
+    "toți atacanții, când vor",
+    "arbitrul",
+    "antrenorul"
+   ],
+   "Zona e a portarului.",
+   "🤾"
+  ],
+  [
+   "Ce se dă la handbal când un jucător e oprit greșit la o ocazie clară?",
+   "aruncarea de la 7 metri",
+   [
+    "lovitura de colț",
+    "aut",
+    "nimic"
+   ],
+   "Ca penaltiul de la fotbal."
+  ],
+  [
+   "Cu ce seamănă aruncarea de la 7 metri?",
+   "cu penaltiul de la fotbal",
+   [
+    "cu cornerul",
+    "cu autul",
+    "cu driblingul în doi"
+   ],
+   "Un singur jucător aruncă."
+  ],
+  [
+   "Câți jucători aruncă la 7 metri?",
+   "unul",
+   [
+    "doi",
+    "toată echipa",
+    "trei"
+   ],
+   "Un singur jucător."
+  ],
+  [
+   "Cine încearcă să apere aruncarea de la 7 metri?",
+   "portarul",
+   [
+    "toți apărătorii, în zonă",
+    "arbitrul",
+    "nimeni"
+   ],
+   "Portarul apără."
+  ],
+  [
+   "Unde jucăm jocurile cu mingea?",
+   "pe teren, cu arbitru",
+   [
+    "pe stradă, printre mașinile parcate",
+    "în bucătărie",
+    "pe scări"
+   ],
+   "Cu arbitru, în siguranță."
+  ],
+  [
+   "Ce exersăm acasă?",
+   "driblingul pe loc",
+   [
+    "șuturi în geam",
+    "aruncări spre lustră",
+    "meciuri pe hol"
+   ],
+   "Pe o podea fără obiecte."
+  ],
+  [
+   "Cu ce mâini exersăm driblingul acasă?",
+   "cu dreapta și cu stânga",
+   [
+    "doar cu dreapta, mereu",
+    "doar cu stânga",
+    "cu niciuna"
+   ],
+   "Ambele mâini."
+  ],
+  [
+   "Ce mai învățăm acasă despre jocurile cu mingea?",
+   "regulile",
+   [
+    "cum să facem fault",
+    "cum să certăm arbitrul",
+    "nimic"
+   ],
+   "Regulile se învață și acasă."
+  ],
+  [
+   "Ce înseamnă „dribling”?",
+   "bat mingea de podea",
+   [
+    "o ținem în brațe și alergăm până la coș",
+    "o aruncăm sus",
+    "o lovim cu capul"
+   ],
+   "Mingea sare sub palmă."
+  ],
+  [
+   "La baschet, cu ce conducem mingea?",
+   "cu mâna",
+   [
+    "cu piciorul",
+    "cu capul",
+    "cu genunchiul"
+   ],
+   "Driblingul la baschet e cu mâna."
+  ],
+  [
+   "La fotbal, cu ce conducem mingea?",
+   "cu piciorul",
+   [
+    "cu mâna",
+    "cu capul, mereu",
+    "cu cotul"
+   ],
+   "Doar portarul o prinde cu mâna."
+  ],
+  [
+   "Unde aruncăm la minibaschet?",
+   "la coș",
+   [
+    "în poartă, la portar",
+    "în aut",
+    "în semicerc"
+   ],
+   "Marcăm la coș."
+  ],
+  [
+   "Unde aruncăm la minihandbal?",
+   "la poartă",
+   [
+    "la coș, sus",
+    "în tribună",
+    "la arbitru"
+   ],
+   "Marcăm gol la poartă."
+  ],
+  [
+   "Cine conduce meciul?",
+   "arbitrul",
+   [
+    "căpitanul echipei care atacă",
+    "spectatorii",
+    "portarul"
+   ],
+   "Arbitrul aplică regulile."
+  ],
+  [
+   "Ce poziție au brațele în apărare?",
+   "pregătite, deschise",
+   [
+    "la spate, prinse",
+    "în buzunare",
+    "pe cap"
+   ],
+   "Brațele gata să oprească mingea."
+  ],
+  [
+   "Adevărat sau fals: la baschet poți alerga cât vrei cu mingea în mâini.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cel mult doi pași."
+  ],
+  [
+   "Adevărat sau fals: la handbal, în semicerc intră doar portarul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Zona e a portarului."
+  ],
+  [
+   "Adevărat sau fals: după pasă rămânem pe loc să ne uităm.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Dau și plec."
+  ],
+  [
+   "Ce primește echipa care a fost faultată?",
+   "mingea sau o aruncare",
+   [
+    "un punct, automat",
+    "nimic",
+    "o pauză"
+   ],
+   "Greșeala adversarului ne dă mingea."
+  ],
+  [
+   "Ce facem când arbitrul fluieră?",
+   "ne oprim și ascultăm",
+   [
+    "continuăm jocul, mai repede",
+    "strigăm",
+    "plecăm"
+   ],
+   "Fluierul oprește jocul."
+  ],
+  [
+   "Ce faci cu colegul care se demarcă?",
+   "îi pasez",
+   [
+    "îl ignor, driblez singur",
+    "îl împing",
+    "îl marchez"
+   ],
+   "Colegul liber primește pasa."
+  ],
+  [
+   "Ce e un coleg „liber”?",
+   "un coleg fără adversar lângă el",
+   [
+    "un coleg care stă pe bancă, de rezervă",
+    "un coleg obosit",
+    "un adversar"
+   ],
+   "Poate primi pasa."
+  ],
+  [
+   "Ce face portarul?",
+   "apără poarta",
+   [
+    "aruncă la coș",
+    "conduce meciul",
+    "driblează mereu"
+   ],
+   "Portarul apără poarta."
+  ],
+  [
+   "În ce sport e „coșul”?",
+   "baschet",
+   [
+    "fotbal",
+    "handbal",
+    "înot"
+   ],
+   "Coșul e la baschet."
+  ],
+  [
+   "În ce sport e „lovitura de colț”?",
+   "fotbal",
+   [
+    "baschet",
+    "handbal",
+    "tenis"
+   ],
+   "Cornerul e la fotbal."
+  ],
+  [
+   "În ce sport e „aruncarea de la 7 metri”?",
+   "handbal",
+   [
+    "fotbal",
+    "baschet",
+    "volei"
+   ],
+   "Handbal."
+  ],
+  [
+   "În ce sport e greșeala de „pași”?",
+   "baschet și handbal",
+   [
+    "doar la fotbal",
+    "doar la înot",
+    "la șah"
+   ],
+   "Pașii cu mingea în mână."
+  ],
+  [
+   "Ce înseamnă „fair-play”?",
+   "joc corect, cu respect",
+   [
+    "joc cu faulturi, ca să câștigi",
+    "certuri",
+    "trișat"
+   ],
+   "Respectăm regulile și adversarii."
+  ],
+  [
+   "Cum e un apărător bun?",
+   "atent și fără faulturi",
+   [
+    "împinge și ține adversarul",
+    "doarme",
+    "strigă"
+   ],
+   "Apără corect."
+  ],
+  [
+   "Pentru ce se demarcă un coleg?",
+   "ca să primească pasa",
+   [
+    "ca să se ascundă de profesor",
+    "ca să se odihnească",
+    "ca să iasă din joc"
+   ],
+   "Demarcaj = loc liber."
+  ]
+ ],
+ "normal": [
+  [
+   "Andrei a pasat și a rămas pe loc să se uite. Ce trebuia să facă?",
+   "să plece într-un loc liber",
+   [
+    "să stea și mai liniștit",
+    "să ceară mingea înapoi strigând",
+    "să se așeze"
+   ],
+   "Dau și plec."
+  ],
+  [
+   "Ioana face 4 pași cu mingea în mâini, fără să dribleze. Ce greșeală e?",
+   "pași",
+   [
+    "dublu dribling",
+    "fault",
+    "aut"
+   ],
+   "Mai mult de doi pași."
+  ],
+  [
+   "Mihai driblează, se oprește, apoi driblează din nou. Ce greșeală e?",
+   "dublu dribling",
+   [
+    "pași",
+    "fault",
+    "corner"
+   ],
+   "Driblingul nu se reia."
+  ],
+  [
+   "Elena îl ține de tricou pe adversar. Ce greșeală e?",
+   "fault",
+   [
+    "pași",
+    "dublu dribling",
+    "corner"
+   ],
+   "Ținerea e fault."
+  ],
+  [
+   "Dan intră în semicercul de la handbal, deși nu e portar. Ce face arbitrul?",
+   "fluieră greșeala",
+   [
+    "îi dă un punct echipei lui",
+    "îl lasă să continue",
+    "nimic"
+   ],
+   "Zona e a portarului."
+  ],
+  [
+   "Un apărător de fotbal trimite mingea în afara terenului, peste linia porții lui. Ce primește echipa adversă?",
+   "corner",
+   [
+    "lovitură de la poartă pentru apărători",
+    "nimic",
+    "aut de la mijloc"
+   ],
+   "A atins-o ultimul un apărător."
+  ],
+  [
+   "Un atacant șutează pe lângă poartă. Cine repune mingea?",
+   "apărătorii",
+   [
+    "atacanții, din colțul terenului",
+    "arbitrul",
+    "nimeni"
+   ],
+   "Lovitură de la poartă."
+  ],
+  [
+   "Un jucător de handbal e oprit prin fault când avea ocazie clară de gol. Ce urmează?",
+   "aruncarea de la 7 metri",
+   [
+    "un corner",
+    "un aut",
+    "continuă jocul fără fluier"
+   ],
+   "Ca un penalti."
+  ],
+  [
+   "Ordonează „dau și plec”.",
+   "pasez, alerg în loc liber, primesc înapoi",
+   [
+    "primesc mingea, stau pe loc, apoi pasez",
+    "alerg, apoi stau",
+    "pasez, apoi mă așez"
+   ],
+   "Pasă, alergare, primire."
+  ],
+  [
+   "Ordonează apărarea.",
+   "pierdem mingea, mă pun între adversar și poartă",
+   [
+    "mă pun lângă poarta lui, apoi plec",
+    "îl împing",
+    "aștept la bancă"
+   ],
+   "Marcaj corect."
+  ],
+  [
+   "De ce ne demarcăm?",
+   "ca să primim pasa ușor",
+   [
+    "ca să nu primim niciodată mingea",
+    "ca să ne odihnim",
+    "ca să greșim"
+   ],
+   "Loc liber = pasă sigură."
+  ],
+  [
+   "De ce stăm între adversar și poarta noastră?",
+   "ca să-l oprim spre poartă",
+   [
+    "ca să-l vedem mai bine din spate, de departe",
+    "ca să-l împingem",
+    "nu contează"
+   ],
+   "Îi închidem drumul."
+  ],
+  [
+   "De ce faultul e interzis?",
+   "poate răni și nu e corect",
+   [
+    "e prea ușor de făcut, deci nu e frumos",
+    "arbitrul nu-l vede",
+    "nu e interzis"
+   ],
+   "Fair-play și siguranță."
+  ],
+  [
+   "De ce driblăm cu ambele mâini, pe rând, la antrenament?",
+   "ca să ne descurcăm oricum",
+   [
+    "ca să greșim mai des și să învățăm din greșeli",
+    "e mai ușor cu una",
+    "nu contează"
+   ],
+   "Adversarul poate veni din orice parte."
+  ],
+  [
+   "Care pereche e corectă?",
+   "baschet – cel mult 2 pași fără dribling",
+   [
+    "baschet – lovitură de colț, din colțul terenului",
+    "fotbal – aruncarea de la 7 metri",
+    "handbal – coș"
+   ],
+   "Regula pașilor."
+  ],
+  [
+   "Care pereche se potrivește?",
+   "handbal – zona e doar a portarului",
+   [
+    "fotbal – coș",
+    "baschet – corner",
+    "handbal – corner"
+   ],
+   "Semicercul la handbal."
+  ],
+  [
+   "Care pereche nu se potrivește?",
+   "fotbal – dublu dribling",
+   [
+    "baschet – dublu dribling",
+    "fotbal – corner",
+    "handbal – 7 metri"
+   ],
+   "Dublul dribling e la baschet."
+  ],
+  [
+   "Ce e „demarcajul” în cuvinte simple?",
+   "fug unde nu e nimeni",
+   [
+    "stau lipit de adversar",
+    "mă ascund după portar",
+    "ies din teren"
+   ],
+   "Mă fac liber pentru pasă."
+  ],
+  [
+   "Ce e „marcajul” în cuvinte simple?",
+   "îmi păzesc adversarul",
+   [
+    "fug departe de el, într-un loc liber",
+    "îl împing",
+    "dorm"
+   ],
+   "Îl păzesc."
+  ],
+  [
+   "Care e diferența dintre demarcaj și marcaj?",
+   "demarcaj în atac, marcaj în apărare",
+   [
+    "sunt la fel, doar se scriu diferit",
+    "marcaj în atac",
+    "demarcaj la arbitru"
+   ],
+   "Atac vs. apărare."
+  ],
+  [
+   "Ce faci când echipa ta pierde mingea?",
+   "trec repede în apărare",
+   [
+    "mă supăr și mă opresc",
+    "cer pauză",
+    "ies de pe teren"
+   ],
+   "Toată echipa apără."
+  ],
+  [
+   "Ce faci când echipa ta câștigă mingea?",
+   "trec în atac și mă demarc",
+   [
+    "rămân în apărare, la poartă",
+    "mă așez",
+    "strig"
+   ],
+   "Toată echipa atacă."
+  ],
+  [
+   "Ce face un coleg bun când ai greșit?",
+   "te încurajează",
+   [
+    "râde de tine",
+    "te ceartă",
+    "te scoate din joc"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Ce faci dacă arbitrul a fluierat pași?",
+   "dau mingea adversarului",
+   [
+    "mă cert cu arbitrul",
+    "continui să alerg",
+    "arunc mingea departe"
+   ],
+   "Respectăm decizia."
+  ],
+  [
+   "Ce faci dacă ai lovit fără să vrei un adversar?",
+   "îmi cer scuze și îl ajut",
+   [
+    "continui, nu e treaba mea",
+    "râd",
+    "fug"
+   ],
+   "Respect."
+  ],
+  [
+   "Unde exersăm driblingul acasă?",
+   "pe o podea fără obiecte",
+   [
+    "lângă vitrina cu vase",
+    "pe scări",
+    "pe pat"
+   ],
+   "Fără obiecte în jur."
+  ],
+  [
+   "Ce nu facem acasă cu mingea?",
+   "șuturi spre geamuri",
+   [
+    "driblingul pe loc, cu ambele mâini",
+    "învățăm regulile",
+    "pase ușoare cu un părinte"
+   ],
+   "Siguranța casei."
+  ],
+  [
+   "Cine are voie să prindă mingea cu mâna la fotbal?",
+   "portarul, în careul lui",
+   [
+    "toți jucătorii, oricând",
+    "arbitrul",
+    "căpitanul"
+   ],
+   "Doar portarul."
+  ],
+  [
+   "Ce faci dacă ești liber și colegul are mingea?",
+   "îi arăt că sunt liber",
+   [
+    "stau ascuns după adversar, ca să nu mă vadă",
+    "mă așez",
+    "plec"
+   ],
+   "Mă arăt liber."
+  ],
+  [
+   "Ce faci dacă adversarul tău se demarcă?",
+   "îl urmăresc",
+   [
+    "îl las liber, nu e treaba mea unde fuge",
+    "îl țin de tricou",
+    "strig"
+   ],
+   "Marcajul continuă."
+  ],
+  [
+   "Ce lovitură primesc atacanții dacă apărătorul a atins ultimul mingea pe lângă poartă?",
+   "corner",
+   [
+    "lovitură de la poartă, pentru apărători",
+    "aut",
+    "7 metri"
+   ],
+   "Corner."
+  ],
+  [
+   "Ce fac ceilalți jucători în timpul aruncării de la 7 metri?",
+   "așteaptă până pleacă mingea",
+   [
+    "aleargă spre poartă înainte",
+    "aruncă și ei",
+    "pleacă"
+   ],
+   "Un singur jucător aruncă."
+  ],
+  [
+   "Câte puncte valorează un coș obișnuit, din joc, la minibaschet?",
+   "2",
+   [
+    "7",
+    "10",
+    "0"
+   ],
+   "Un coș din joc = 2 puncte."
+  ],
+  [
+   "Ce faci înainte de joc?",
+   "mă încălzesc",
+   [
+    "intru direct în joc",
+    "mănânc mult",
+    "dorm"
+   ],
+   "Încălzirea previne accidentările."
+  ],
+  [
+   "Ce faci după un gol al adversarilor?",
+   "ne regrupăm și continuăm",
+   [
+    "ne certăm între noi",
+    "plecăm",
+    "ne supărăm"
+   ],
+   "Mergem mai departe."
+  ],
+  [
+   "Adevărat sau fals: un apărător bun stă între adversar și poarta proprie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa marcăm."
+  ],
+  [
+   "Adevărat sau fals: la fotbal, dacă un atacant trimite mingea pe lângă poartă, se dă corner.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se dă lovitură de la poartă."
+  ],
+  [
+   "Ce face căpitanul echipei?",
+   "ne încurajează",
+   [
+    "dă ordine urlând la toți colegii",
+    "face toate golurile",
+    "ceartă colegii"
+   ],
+   "Un căpitan bun ajută."
+  ],
+  [
+   "Ce faci dacă un coleg nu primește niciodată mingea?",
+   "îi pasez și lui",
+   [
+    "îl ignor, nu e bun",
+    "râd de el",
+    "îl scot"
+   ],
+   "Toți jucăm."
+  ],
+  [
+   "Ce înseamnă „repunere din aut”?",
+   "repunem mingea ieșită pe lateral",
+   [
+    "o lovitură de la 7 metri",
+    "un coș",
+    "un fault"
+   ],
+   "Mingea a ieșit pe margine."
+  ],
+  [
+   "De ce contează cine a atins ultimul mingea, la fotbal?",
+   "ca să știm cine o repune",
+   [
+    "ca să-l certăm",
+    "ca să-i dăm punct",
+    "nu contează"
+   ],
+   "Decide repunerea."
+  ],
+  [
+   "Care e cea mai bună alegere: pasez colegului liber sau driblez printre trei adversari?",
+   "pasez colegului liber",
+   [
+    "driblez printre trei adversari, singur",
+    "arunc mingea în aut",
+    "mă opresc"
+   ],
+   "Pasa e mai sigură."
+  ],
+  [
+   "Ce face portarul de handbal în semicerc?",
+   "apără poarta",
+   [
+    "aruncă la coș",
+    "conduce meciul",
+    "stă jos"
+   ],
+   "Zona lui."
+  ],
+  [
+   "Ce sport se joacă la coș cu mâna?",
+   "minibaschet",
+   [
+    "minifotbal",
+    "minihandbal",
+    "înot"
+   ],
+   "Coș = baschet."
+  ],
+  [
+   "Ce sport se joacă la poartă, cu piciorul?",
+   "minifotbal",
+   [
+    "minibaschet",
+    "minihandbal",
+    "tenis"
+   ],
+   "Fotbal = picior."
+  ],
+  [
+   "Ce sport se joacă la poartă, cu mâna?",
+   "minihandbal",
+   [
+    "minifotbal",
+    "minibaschet",
+    "volei"
+   ],
+   "Handbal = mână, poartă."
+  ],
+  [
+   "Ce poziție are corpul în apărare?",
+   "genunchii îndoiți, brațele pregătite",
+   [
+    "drept, cu mâinile la spate, liniștit și relaxat",
+    "culcat",
+    "pe un picior"
+   ],
+   "Gata de mișcare."
+  ],
+  [
+   "Ce faci dacă mingea iese în afara terenului?",
+   "aștept decizia arbitrului",
+   [
+    "fug după ea în stradă",
+    "o iau acasă",
+    "strig"
+   ],
+   "Arbitrul decide repunerea."
+  ],
+  [
+   "Cine câștigă un joc cu fair-play?",
+   "toți",
+   [
+    "doar cine a făcut cele mai multe faulturi",
+    "nimeni",
+    "arbitrul"
+   ],
+   "Bucuria jocului corect."
+  ],
+  [
+   "Ce faci când adversarul cade?",
+   "mă opresc și îl ajut",
+   [
+    "trec peste el, să marchez",
+    "râd",
+    "îl las"
+   ],
+   "Respect pentru adversar."
+  ]
+ ],
+ "greu": [
+  [
+   "Care nu e o greșeală de joc?",
+   "demarcajul",
+   [
+    "pașii",
+    "dublul dribling",
+    "faultul"
+   ],
+   "Demarcajul e o mișcare bună."
+  ],
+  [
+   "Care regulă nu e de la minibaschet?",
+   "aruncarea de la 7 metri",
+   [
+    "cel mult 2 pași fără dribling",
+    "dublul dribling",
+    "coșul de 2 puncte"
+   ],
+   "7 metri e la handbal."
+  ],
+  [
+   "Care regulă nu e de la minifotbal?",
+   "semicercul doar pentru portar",
+   [
+    "lovitura de colț",
+    "lovitura de la poartă",
+    "contează cine a atins ultimul"
+   ],
+   "Semicercul e la handbal."
+  ],
+  [
+   "Care regulă nu e de la minihandbal?",
+   "lovitura de colț pentru apărători",
+   [
+    "semicercul e al portarului",
+    "aruncarea de la 7 metri",
+    "fără fault"
+   ],
+   "Cornerul e la fotbal."
+  ],
+  [
+   "Ordonează o fază de atac.",
+   "câștigăm mingea, ne demarcăm, pasăm, aruncăm la poartă",
+   [
+    "aruncăm, câștigăm mingea, apoi pasăm, apoi ne demarcăm",
+    "ne demarcăm, apoi pierdem mingea",
+    "pasăm la adversar"
+   ],
+   "Atacul în echipă."
+  ],
+  [
+   "Ordonează o fază de apărare.",
+   "pierdem mingea, ne întoarcem, marcăm, recuperăm",
+   [
+    "recuperăm, apoi pierdem mingea, apoi ne întoarcem",
+    "marcăm înainte să pierdem",
+    "ne oprim"
+   ],
+   "Apărarea în echipă."
+  ],
+  [
+   "Echipa A are 3 coșuri de 2 puncte. Câte puncte are?",
+   "6",
+   [
+    "5",
+    "3",
+    "32"
+   ],
+   "3 × 2 = 6."
+  ],
+  [
+   "Echipa B are 8 puncte din coșuri de 2. Câte coșuri a marcat?",
+   "4",
+   [
+    "6",
+    "8",
+    "16"
+   ],
+   "8 : 2 = 4."
+  ],
+  [
+   "Echipa A are 10 puncte, B are 6. Cu câte puncte conduce A?",
+   "4",
+   [
+    "16",
+    "6",
+    "2"
+   ],
+   "10 − 6 = 4."
+  ],
+  [
+   "Echipa ta are 12 puncte. Mai marchezi 2 coșuri de 2. Câte puncte are?",
+   "16",
+   [
+    "14",
+    "13",
+    "24"
+   ],
+   "12 + 4 = 16."
+  ],
+  [
+   "Într-un joc, fiecare echipă are 6 jucători pe teren. Câți jucători sunt pe teren în total?",
+   "12",
+   [
+    "10",
+    "6",
+    "11"
+   ],
+   "6 + 6 = 12."
+  ],
+  [
+   "Un jucător face 3 pași cu mingea în mâini, apoi pasează. Ce a greșit?",
+   "pași",
+   [
+    "nu a greșit, a pasat la timp colegului",
+    "a făcut dublu dribling",
+    "a făcut fault"
+   ],
+   "Cel mult doi pași."
+  ],
+  [
+   "Un jucător driblează cu ambele mâini deodată, apoi aruncă la coș. Se dă coșul?",
+   "nu, a fost dublu dribling",
+   [
+    "da, coșul contează oricum",
+    "da, dublu",
+    "da, 7 metri"
+   ],
+   "Greșeala anulează faza."
+  ],
+  [
+   "Un apărător îl împinge pe atacant, care avea ocazie clară la handbal. Ce urmează?",
+   "aruncarea de la 7 metri",
+   [
+    "lovitura de colț pentru atac",
+    "un aut",
+    "jocul continuă"
+   ],
+   "Ocazie clară oprită prin fault."
+  ],
+  [
+   "Ce s-ar întâmpla dacă nimeni nu s-ar demarca?",
+   "n-ar avea cui pasa",
+   [
+    "am marca mai ușor, fără să alergăm",
+    "jocul ar fi mai frumos",
+    "nimic"
+   ],
+   "Demarcajul creează pase."
+  ],
+  [
+   "Ce s-ar întâmpla dacă apărătorii ar sta toți lângă poarta adversarilor?",
+   "poarta noastră ar fi liberă",
+   [
+    "am apăra mai bine, din fața porții lor",
+    "am câștiga sigur",
+    "nimic"
+   ],
+   "Stăm între adversar și poarta noastră."
+  ],
+  [
+   "Ce s-ar întâmpla dacă toți ar intra în semicercul de handbal?",
+   "portarul n-ar mai putea apăra în siguranță",
+   [
+    "ar fi gol sigur",
+    "jocul ar fi corect",
+    "nimic"
+   ],
+   "Zona e a portarului."
+  ],
+  [
+   "Ce asemănare e între pași și dublu dribling?",
+   "amândouă sunt greșeli",
+   [
+    "amândouă dau puncte echipei care le face",
+    "amândouă sunt la fotbal",
+    "nu au nimic comun"
+   ],
+   "Greșeli de baschet."
+  ],
+  [
+   "Ce asemănare e între penalti și aruncarea de la 7 metri?",
+   "unu la unu cu portarul",
+   [
+    "amândouă se fac din colț, cu toată echipa",
+    "amândouă se fac cu toată echipa",
+    "nu au nimic comun"
+   ],
+   "Unu la unu cu portarul."
+  ],
+  [
+   "Ce diferență e între corner și lovitura de la poartă?",
+   "cine a atins ultimul mingea",
+   [
+    "culoarea mingii",
+    "ora meciului",
+    "nu au nicio diferență"
+   ],
+   "Apărător → corner; atacant → lovitură de la poartă."
+  ],
+  [
+   "Care afirmație e corectă?",
+   "după pasă alerg într-un loc liber",
+   [
+    "după pasă rămân pe loc, să văd ce face colegul",
+    "driblez cu ambele mâini",
+    "țin adversarul"
+   ],
+   "Dau și plec."
+  ],
+  [
+   "Care afirmație e greșită?",
+   "la handbal, toți jucătorii intră în semicerc",
+   [
+    "la baschet, cel mult 2 pași fără dribling",
+    "la fotbal contează ultima atingere",
+    "faultul e interzis"
+   ],
+   "Doar portarul."
+  ],
+  [
+   "Care pereche e greșită?",
+   "demarcaj – în apărare",
+   [
+    "demarcaj – în atac",
+    "marcaj – în apărare",
+    "dau și plec – în atac"
+   ],
+   "Demarcajul e în atac."
+  ],
+  [
+   "Completează: În atac ne ___, în apărare ___ adversarul.",
+   "demarcăm, marcăm",
+   [
+    "marcăm, demarcăm",
+    "driblăm, împingem",
+    "oprim, lăsăm"
+   ],
+   "Demarcaj în atac, marcaj în apărare."
+  ],
+  [
+   "Completează: La baschet, fără dribling, cel mult ___ pași.",
+   "2",
+   [
+    "3",
+    "5",
+    "7"
+   ],
+   "Doi pași."
+  ],
+  [
+   "Completează: La handbal, aruncarea pentru ocazie clară oprită e de la ___ metri.",
+   "7",
+   [
+    "2",
+    "5",
+    "11"
+   ],
+   "Șapte metri."
+  ],
+  [
+   "Adevărat sau fals: dacă un apărător trimite mingea pe lângă propria poartă, atacanții primesc corner.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "A atins-o ultimul un apărător."
+  ],
+  [
+   "Adevărat sau fals: poți reporni driblingul după ce l-ai oprit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "E dublu dribling."
+  ],
+  [
+   "Ai mingea, iar un coleg e liber lângă coș. Ce faci?",
+   "îi pasez",
+   [
+    "arunc eu de departe, oricum",
+    "driblez în aut",
+    "țin mingea"
+   ],
+   "Pasa la colegul liber."
+  ],
+  [
+   "Ai pasat și adversarul te marchează strâns. Ce faci?",
+   "mă demarc",
+   [
+    "stau lipit de adversar, ca să-l obosesc",
+    "îl împing",
+    "ies din joc"
+   ],
+   "Mă demarc."
+  ],
+  [
+   "Adversarul tău aleargă spre poarta ta. Unde te pui?",
+   "între el și poartă",
+   [
+    "în spatele lui, departe",
+    "la poarta lui",
+    "pe bancă"
+   ],
+   "Marcaj corect."
+  ],
+  [
+   "Ce face o echipă bună în apărare?",
+   "fiecare își marchează omul",
+   [
+    "toți fug după minge, grămadă",
+    "stau la poarta adversă",
+    "nimic"
+   ],
+   "Fiecare cu adversarul lui."
+  ],
+  [
+   "Ce greșește echipa în care toți fug după minge, grămadă?",
+   "lasă adversari liberi",
+   [
+    "nu greșește, așa e corect",
+    "marchează mai bine",
+    "nimic"
+   ],
+   "Fiecare marchează pe cineva."
+  ],
+  [
+   "Ce face arbitrul când un jucător e faultat?",
+   "fluieră faultul",
+   [
+    "nu face nimic, e un joc dur și așa e normal",
+    "îi dă un punct celui care faultează",
+    "pleacă"
+   ],
+   "Faultul se sancționează."
+  ],
+  [
+   "Ce combinație e potrivită când un adversar stă lângă tine?",
+   "dau și plec",
+   [
+    "stau și aștept mingea",
+    "driblez cu ambele mâini",
+    "țin de tricou"
+   ],
+   "Scăpăm de marcaj."
+  ],
+  [
+   "Ce sport ai alege dacă vrei să marchezi la coș?",
+   "minibaschet",
+   [
+    "minifotbal",
+    "minihandbal",
+    "înot"
+   ],
+   "Coș = baschet."
+  ],
+  [
+   "Ce faci dacă un coleg greșește o pasă și pierdem mingea?",
+   "îl încurajez și apăr",
+   [
+    "îl cert și mă opresc din joc",
+    "plec",
+    "râd"
+   ],
+   "Fair-play."
+  ],
+  [
+   "De ce un singur jucător aruncă la 7 metri?",
+   "e o pedeapsă pentru fault, unu la unu",
+   [
+    "ca să ne odihnim ceilalți, cât aruncă el",
+    "e o regulă fără sens",
+    "nu e așa"
+   ],
+   "Ca penaltiul."
+  ],
+  [
+   "Ce înseamnă că o echipă „joacă împreună”?",
+   "toți atacă și toți apără",
+   [
+    "doar cel mai bun aleargă",
+    "doar portarul joacă",
+    "fiecare singur"
+   ],
+   "Toată echipa."
+  ],
+  [
+   "Care regulă e din cardul lecției?",
+   "atac: mă demarc, dau și plec",
+   [
+    "atac: țin mingea mult",
+    "apărare: împing",
+    "baschet: 5 pași"
+   ],
+   "Din cardul lecției."
+  ],
+  [
+   "Ce faci dacă arbitrul greșește, în opinia ta?",
+   "accept decizia, calm",
+   [
+    "mă cert cu el, ca să schimbe decizia",
+    "plec de pe teren",
+    "îl împing"
+   ],
+   "Respectăm arbitrul."
+  ],
+  [
+   "Ce faci după meci, indiferent de scor?",
+   "dau mâna cu adversarii",
+   [
+    "plec fără să salut",
+    "mă supăr",
+    "râd de ei"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Echipa ta a marcat 5 coșuri de 2 puncte, adversarii 4. Cu câte puncte câștigați?",
+   "2",
+   [
+    "1",
+    "9",
+    "10"
+   ],
+   "10 − 8 = 2."
+  ],
+  [
+   "Ce greșește cine stă în spatele adversarului, nu între el și poartă?",
+   "adversarul primește mingea liber",
+   [
+    "nu greșește, din spate îl vede mai bine",
+    "apără mai bine",
+    "nimic"
+   ],
+   "Între el și poartă."
+  ],
+  [
+   "Ce greșește cine pasează la un coleg marcat de doi adversari?",
+   "pasa poate fi interceptată",
+   [
+    "nu greșește",
+    "pasa e perfectă",
+    "nimic"
+   ],
+   "Pasăm colegului liber."
+  ],
+  [
+   "Ce faci înainte să primești pasa?",
+   "mă uit în jur",
+   [
+    "închid ochii și aștept să vină mingea",
+    "mă uit doar la minge",
+    "nimic"
+   ],
+   "Privim terenul."
+  ],
+  [
+   "Ce înseamnă „a recupera mingea”?",
+   "a o câștiga înapoi",
+   [
+    "a pierde mingea în fața adversarului",
+    "a arunca în aut",
+    "a lovi adversarul"
+   ],
+   "În apărare, fără fault."
+  ],
+  [
+   "Ce ai învăța acasă ca să joci mai bine la școală?",
+   "driblingul și regulile",
+   [
+    "șuturi în geam și pe hol, cu putere",
+    "faulturi",
+    "certuri"
+   ],
+   "Exersăm sigur."
+  ],
+  [
+   "Un jucător a primit mingea, a făcut 2 pași și a aruncat la coș. A greșit?",
+   "nu, e corect",
+   [
+    "da, a făcut pași",
+    "da, dublu dribling",
+    "da, fault"
+   ],
+   "Cel mult doi pași."
+  ],
+  [
+   "La fotbal, mingea iese pe lângă poartă după o atingere a portarului. Ce urmează?",
+   "corner",
+   [
+    "lovitură de la poartă",
+    "aut",
+    "7 metri"
+   ],
+   "Portarul e apărător."
+  ]
+ ]
+}

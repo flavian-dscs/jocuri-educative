@@ -19,7 +19,7 @@
    "Cu ce antrenăm forța la vârsta ta?",
    "cu greutatea corpului",
    [
-    "cu gantere grele, din casă",
+    "cu gantere grele",
     "cu saci de ciment",
     "cu nimic, deloc"
    ],
@@ -377,7 +377,7 @@
    "Ce verbe arată forța?",
    "împing, trag, ridic",
    [
-    "dorm, visez, privesc",
+    "dorm",
     "citesc, scriu",
     "ascult, cânt"
    ],
@@ -417,7 +417,7 @@
    "Ce simți la o întindere bună?",
    "o întindere plăcută",
    [
-    "o durere ascuțită, puternică",
+    "o durere ascuțită",
     "nimic, absolut",
     "o amețeală"
    ],
@@ -447,7 +447,7 @@
    "Care exercițiu e de mobilitate?",
    "aplecarea lentă spre vârfuri",
    [
-    "genuflexiunile rapide, una după alta",
+    "genuflexiunile rapide",
     "flotările",
     "sprintul"
    ],
@@ -467,7 +467,7 @@
    "Care exercițiu e de rezistență?",
    "alergarea ușoară",
    [
-    "o flotare, făcută foarte corect",
+    "o flotare",
     "o întindere",
     "o săritură"
    ],

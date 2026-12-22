@@ -78,7 +78,7 @@
    "La alergarea cu genunchii sus, până unde urcă genunchii?",
    "la nivelul șoldului",
    [
-    "până la bărbie, foarte sus",
+    "până la bărbie",
     "deloc, rămân jos",
     "până la umăr"
    ],
@@ -319,7 +319,7 @@
    "Cu ce seamănă exercițiile din școala alergării?",
    "cu exercițiile de încălzire",
    [
-    "cu jocurile pe tabletă, în pauză",
+    "cu jocurile pe tabletă",
     "cu somnul",
     "cu cititul"
    ],
@@ -339,7 +339,7 @@
    "Cum arată genunchii la aterizare?",
    "îndoiți, ca un arc",
    [
-    "întinși, ca două bețe de lemn",
+    "întinși",
     "lipiți de piept",
     "pe sol"
    ],
@@ -359,7 +359,7 @@
    "Pe ce covor facem săriturile mici în casă?",
    "pe unul care nu alunecă",
    [
-    "pe unul ud, care alunecă",
+    "pe unul ud",
     "pe o pătură pe gresie",
     "pe pat"
    ],
@@ -369,7 +369,7 @@
    "Sărim coarda. Ce fel de săritură facem cel mai des?",
    "de pe ambele picioare",
    [
-    "de pe scaun, cu coarda",
+    "de pe scaun",
     "de pe pat",
     "numai pe mâini"
    ],
@@ -1067,7 +1067,7 @@
    [
     "mersul pe vârfuri, încet",
     "mersul pe călcâie",
-    "mersul fandat, cu pași mari"
+    "mersul fandat"
    ],
    "Celelalte sunt variante de mers."
   ],
@@ -1085,7 +1085,7 @@
    "Un copil sare departe, dar aterizează pe un picior și cade. Ce trebuie să schimbe?",
    "să aterizeze pe ambele picioare",
    [
-    "să sară și mai departe, mai tare",
+    "să sară și mai departe",
     "să sară de pe un scaun",
     "să aterizeze pe mâini"
    ],
@@ -1135,7 +1135,7 @@
    "Pe bancă faci o întoarcere de 180°, apoi încă una de 180°. Încotro privești?",
    "în aceeași direcție ca la început",
    [
-    "înapoi, de unde ai venit la început",
+    "înapoi",
     "lateral, spre perete",
     "în sus"
    ],
@@ -1195,7 +1195,7 @@
    "Ce exercițiu e potrivit pentru o suprafață înaltă și îngustă?",
    "mersul pe bancă, cu profesorul",
    [
-    "mersul pe balustrada scării, singur",
+    "mersul pe balustrada scării",
     "mersul pe marginea fântânii",
     "alergarea pe un gard"
    ],
@@ -1215,7 +1215,7 @@
    "Care e greșeala: „Fac pasul săltat doar pe piciorul drept.”",
    "trebuie să alternez picioarele",
    [
-    "trebuie doar pe stângul, mereu",
+    "trebuie doar pe stângul",
     "trebuie fără salt",
     "nu e o greșeală"
    ],
