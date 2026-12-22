@@ -1,0 +1,1649 @@
+{
+ "id": "0-romana-simboluri",
+ "titlu": "Simboluri din jurul nostru: metrou, intrare, ieșire, spital, trecere de pietoni",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce înseamnă semnul H?",
+   "spital",
+   [
+    "metrou",
+    "farmacie"
+   ],
+   "H ne arată spitalul.",
+   "🏥"
+  ],
+  [
+   "Ce înseamnă semnul M?",
+   "metrou",
+   [
+    "magazin",
+    "spital"
+   ],
+   "M ne arată metroul.",
+   "🚇"
+  ],
+  [
+   "Ce înseamnă semnul i?",
+   "informații",
+   [
+    "ieșire",
+    "intrare"
+   ],
+   "i ne arată unde primim informații.",
+   "ℹ️"
+  ],
+  [
+   "Ce înseamnă crucea verde?",
+   "farmacie",
+   [
+    "spital",
+    "parc"
+   ],
+   "Crucea verde arată farmacia.",
+   "💊"
+  ],
+  [
+   "Ce ne arată dungile albe de pe stradă?",
+   "trecerea de pietoni",
+   [
+    "locul de joacă",
+    "parcarea"
+   ],
+   "Pe zebră traversăm strada.",
+   "🚸"
+  ],
+  [
+   "Omulețul de la semafor e roșu. Ce faci?",
+   "stau pe loc",
+   [
+    "traversez",
+    "alerg"
+   ],
+   "Roșu înseamnă stai.",
+   "🔴"
+  ],
+  [
+   "Omulețul de la semafor e verde. Ce faci?",
+   "traversez atent",
+   [
+    "stau pe loc",
+    "mă joc"
+   ],
+   "Verde înseamnă că poți trece.",
+   "🟢"
+  ],
+  [
+   "Ce culoare la semafor înseamnă „stai”?",
+   "roșu",
+   [
+    "verde",
+    "albastru"
+   ],
+   "La roșu stăm pe loc.",
+   "🔴"
+  ],
+  [
+   "Ce culoare la semafor înseamnă „treci”?",
+   "verde",
+   [
+    "roșu",
+    "negru"
+   ],
+   "La verde trecem, cu atenție.",
+   "🟢"
+  ],
+  [
+   "Cauți spitalul. Ce semn urmezi?",
+   "H",
+   [
+    "M",
+    "i"
+   ],
+   "H ne arată spitalul.",
+   "🏥"
+  ],
+  [
+   "Vrei să mergi cu metroul. Ce semn cauți?",
+   "M",
+   [
+    "H",
+    "i"
+   ],
+   "M ne arată metroul.",
+   "🚇"
+  ],
+  [
+   "Ai nevoie de un medicament. Ce semn cauți?",
+   "crucea verde",
+   [
+    "litera M",
+    "litera i"
+   ],
+   "Medicamentele sunt la farmacie.",
+   "💊"
+  ],
+  [
+   "Te-ai rătăcit și vrei să întrebi drumul. Ce semn cauți?",
+   "i",
+   [
+    "H",
+    "M"
+   ],
+   "La i primim informații.",
+   "ℹ️"
+  ],
+  [
+   "Vrei să ieși din magazin. Ce semn urmezi?",
+   "ieșire",
+   [
+    "intrare",
+    "farmacie"
+   ],
+   "Ieșirea ne arată pe unde ieșim.",
+   "🚪"
+  ],
+  [
+   "Vrei să intri în magazin. Ce semn urmezi?",
+   "intrare",
+   [
+    "ieșire",
+    "spital"
+   ],
+   "Intrarea ne arată pe unde intrăm.",
+   "🚪"
+  ],
+  [
+   "Unde traversăm strada?",
+   "pe trecerea de pietoni",
+   [
+    "oriunde",
+    "printre mașini"
+   ],
+   "Traversăm doar pe trecere.",
+   "🚸"
+  ],
+  [
+   "Cu cine traversăm strada?",
+   "cu un adult",
+   [
+    "singuri, în fugă",
+    "cu mingea"
+   ],
+   "Cei mici traversează cu un adult.",
+   "🧑‍🧒"
+  ],
+  [
+   "Ce este metroul?",
+   "un tren sub pământ",
+   [
+    "un avion",
+    "o barcă"
+   ],
+   "Metroul merge pe sub pământ.",
+   "🚇"
+  ],
+  [
+   "Ce găsim la farmacie?",
+   "medicamente",
+   [
+    "jucării",
+    "pâine"
+   ],
+   "La farmacie sunt medicamente.",
+   "💊"
+  ],
+  [
+   "Ce găsim la spital?",
+   "doctori",
+   [
+    "clovni",
+    "vânzători de înghețată"
+   ],
+   "Doctorii îi îngrijesc pe bolnavi.",
+   "👩‍⚕️"
+  ],
+  [
+   "Ce primim la semnul i?",
+   "informații",
+   [
+    "bomboane",
+    "bilete de film"
+   ],
+   "La i aflăm unde e o stradă.",
+   "ℹ️"
+  ],
+  [
+   "Un semn ne spune ceva fără multe…",
+   "cuvinte",
+   [
+    "culori",
+    "forme"
+   ],
+   "Semnele vorbesc fără multe cuvinte.",
+   "🪧"
+  ],
+  [
+   "Semaforul ne vorbește cu…",
+   "lumini",
+   [
+    "sunete de pian",
+    "bilețele"
+   ],
+   "Semaforul are lumini colorate.",
+   "🚦"
+  ],
+  [
+   "De ce culoare e panoul cu H pentru spital?",
+   "albastru",
+   [
+    "roz",
+    "portocaliu"
+   ],
+   "H e pe un panou albastru.",
+   "🏥"
+  ],
+  [
+   "🔴 Ce înseamnă lumina roșie?",
+   "stai",
+   [
+    "treci",
+    "fugi"
+   ],
+   "Roșu înseamnă stai.",
+   "🔴"
+  ],
+  [
+   "🟢 Ce înseamnă lumina verde?",
+   "treci",
+   [
+    "stai",
+    "dormi"
+   ],
+   "Verde înseamnă că poți trece.",
+   "🟢"
+  ],
+  [
+   "Ce semn are o săgeată spre ușă?",
+   "intrarea",
+   [
+    "farmacia",
+    "metroul"
+   ],
+   "Săgeata spre ușă arată intrarea.",
+   "➡️🚪"
+  ],
+  [
+   "Ce semn are un omuleț care fuge spre ușă?",
+   "ieșirea",
+   [
+    "spitalul",
+    "intrarea"
+   ],
+   "Omulețul care fuge arată ieșirea.",
+   "🏃🚪"
+  ],
+  [
+   "Pe unde ieșim din școală?",
+   "pe la ieșire",
+   [
+    "pe fereastră",
+    "pe acoperiș"
+   ],
+   "Urmăm semnul de ieșire.",
+   "🏫"
+  ],
+  [
+   "Semnul M e o literă?",
+   "da",
+   [
+    "nu"
+   ],
+   "M e o literă mare.",
+   "🚇"
+  ],
+  [
+   "Semnul H arată metroul?",
+   "nu",
+   [
+    "da"
+   ],
+   "H arată spitalul.",
+   "🏥"
+  ],
+  [
+   "Crucea verde arată farmacia?",
+   "da",
+   [
+    "nu"
+   ],
+   "Crucea verde e semnul farmaciei.",
+   "💊"
+  ],
+  [
+   "La roșu traversăm?",
+   "nu",
+   [
+    "da"
+   ],
+   "La roșu stăm pe loc.",
+   "🔴"
+  ],
+  [
+   "Dungile albe sunt trecerea de pietoni?",
+   "da",
+   [
+    "nu"
+   ],
+   "Pe dungile albe traversăm.",
+   "🚸"
+  ],
+  [
+   "Ce literă arată spitalul?",
+   "H",
+   [
+    "M",
+    "S"
+   ],
+   "H e semnul spitalului.",
+   "🏥"
+  ],
+  [
+   "Ce literă arată metroul?",
+   "M",
+   [
+    "H",
+    "T"
+   ],
+   "M e semnul metroului.",
+   "🚇"
+  ],
+  [
+   "Ce literă arată informațiile?",
+   "i",
+   [
+    "M",
+    "H"
+   ],
+   "i e semnul informațiilor.",
+   "ℹ️"
+  ],
+  [
+   "Unde mergem când suntem foarte bolnavi?",
+   "la spital",
+   [
+    "la metrou",
+    "la cofetărie"
+   ],
+   "La spital ne ajută doctorii.",
+   "🏥"
+  ],
+  [
+   "Unde cumpără mama un sirop de tuse?",
+   "la farmacie",
+   [
+    "la metrou",
+    "la intrare"
+   ],
+   "Siropul e la farmacie.",
+   "💊"
+  ],
+  [
+   "Unde luăm trenul care merge sub pământ?",
+   "la metrou",
+   [
+    "la spital",
+    "la farmacie"
+   ],
+   "Metroul e trenul de sub pământ.",
+   "🚇"
+  ],
+  [
+   "Pe unde trec pietonii strada?",
+   "pe zebră",
+   [
+    "pe trotuar, lângă casă",
+    "pe mijlocul străzii"
+   ],
+   "Trecerea are dungi albe, ca zebra.",
+   "🦓"
+  ],
+  [
+   "Cine merge pe trecerea de pietoni?",
+   "oamenii pe jos",
+   [
+    "mașinile parcate",
+    "avioanele"
+   ],
+   "Pietonii sunt oamenii care merg pe jos.",
+   "🚶"
+  ],
+  [
+   "Ce semn vezi la ușa pe unde intri?",
+   "intrare",
+   [
+    "ieșire",
+    "metrou"
+   ],
+   "La intrare e semnul intrare.",
+   "🚪"
+  ],
+  [
+   "🚦 Ce este acesta?",
+   "semafor",
+   [
+    "farmacie",
+    "spital"
+   ],
+   "Semaforul are lumini.",
+   "🚦"
+  ],
+  [
+   "🚸 Ce semn e acesta?",
+   "trecere de pietoni",
+   [
+    "spital",
+    "metrou"
+   ],
+   "Copiii traversează pe trecere.",
+   "🚸"
+  ],
+  [
+   "🏥 Ce clădire e aceasta?",
+   "spital",
+   [
+    "școală",
+    "magazin"
+   ],
+   "Spitalul are semnul H.",
+   "🏥"
+  ],
+  [
+   "💊 Unde găsim acestea?",
+   "la farmacie",
+   [
+    "la spălătorie",
+    "la piață de flori"
+   ],
+   "Medicamentele sunt la farmacie.",
+   "💊"
+  ],
+  [
+   "🚇 Cu ce semn găsim acest tren?",
+   "M",
+   [
+    "H",
+    "i"
+   ],
+   "Metroul are semnul M.",
+   "🚇"
+  ],
+  [
+   "Semnul de ieșire stă lângă…",
+   "ușă",
+   [
+    "tablă",
+    "bancă"
+   ],
+   "Semnul ieșire stă lângă ușă.",
+   "🚪"
+  ],
+  [
+   "Ce faci înainte să traversezi?",
+   "mă asigur",
+   [
+    "închid ochii",
+    "alerg"
+   ],
+   "Ne uităm în stânga și în dreapta.",
+   "👀"
+  ],
+  [
+   "Unde stai cât e roșu la semafor?",
+   "pe trotuar",
+   [
+    "pe stradă",
+    "pe trecere, la mijloc"
+   ],
+   "Așteptăm pe trotuar.",
+   "🔴"
+  ],
+  [
+   "Câte culori are semaforul pentru pietoni?",
+   "2",
+   [
+    "5",
+    "1"
+   ],
+   "Roșu și verde.",
+   "🚦"
+  ],
+  [
+   "Ce culori are semaforul pentru pietoni?",
+   "roșu și verde",
+   [
+    "alb și negru",
+    "roz și mov"
+   ],
+   "Omulețul e roșu sau verde.",
+   "🚦"
+  ],
+  [
+   "Semnele ne ajută în…",
+   "oraș",
+   [
+    "vis",
+    "povești doar"
+   ],
+   "În oraș citim semnele.",
+   "🏙️"
+  ],
+  [
+   "Ce desen are semnul farmaciei?",
+   "o cruce verde",
+   [
+    "un cerc roșu",
+    "o stea"
+   ],
+   "Farmacia are o cruce verde.",
+   "✚"
+  ]
+ ],
+ "normal": [
+  [
+   "Bunica are febră și trebuie la doctor. Ce semn căutați?",
+   "H",
+   [
+    "M",
+    "i"
+   ],
+   "Spitalul are semnul H.",
+   "🤒"
+  ],
+  [
+   "Tata vrea să ajungă repede în alt cartier, cu trenul subteran. Ce semn caută?",
+   "M",
+   [
+    "H",
+    "cruce verde"
+   ],
+   "Metroul are semnul M.",
+   "🚇"
+  ],
+  [
+   "Ana a răcit. Mama îi cumpără un sirop. Unde merge?",
+   "la farmacie",
+   [
+    "la spital, pe H",
+    "la metrou"
+   ],
+   "Siropul se cumpără de la farmacie.",
+   "💊"
+  ],
+  [
+   "Turiștii nu știu unde e muzeul. Ce semn caută?",
+   "i",
+   [
+    "H",
+    "M"
+   ],
+   "La i se dau informații.",
+   "ℹ️"
+  ],
+  [
+   "Ai terminat cumpărăturile. Ce semn cauți?",
+   "ieșire",
+   [
+    "intrare",
+    "informații"
+   ],
+   "Ieșim pe la ieșire.",
+   "🛒"
+  ],
+  [
+   "Ajungi la cinema și vrei să intri. Ce semn urmezi?",
+   "intrare",
+   [
+    "ieșire",
+    "farmacie"
+   ],
+   "Intrăm pe la intrare.",
+   "🎬"
+  ],
+  [
+   "Omulețul e roșu, dar nu vine nicio mașină. Ce faci?",
+   "aștept verdele",
+   [
+    "traversez repede",
+    "fug"
+   ],
+   "La roșu așteptăm, mereu.",
+   "🔴"
+  ],
+  [
+   "Omulețul s-a făcut verde. Ce faci întâi?",
+   "mă asigur",
+   [
+    "închid ochii",
+    "alerg tare"
+   ],
+   "Chiar și la verde ne uităm atent.",
+   "🟢"
+  ],
+  [
+   "Mingea a fugit pe stradă. Ce faci?",
+   "chem un adult",
+   [
+    "fug după ea",
+    "sar în stradă"
+   ],
+   "Nu alergăm pe stradă; cerem ajutor.",
+   "⚽"
+  ],
+  [
+   "Pe unde traversezi dacă nu e semafor?",
+   "pe trecere",
+   [
+    "pe la colț",
+    "printre mașini"
+   ],
+   "Trecerea cu dungi albe e locul sigur.",
+   "🚸"
+  ],
+  [
+   "Ce înseamnă panoul albastru cu H alb?",
+   "spital",
+   [
+    "hotel",
+    "hartă"
+   ],
+   "H pe albastru înseamnă spital.",
+   "🏥"
+  ],
+  [
+   "Ce înseamnă panoul cu M mare, la scările de sub pământ?",
+   "metrou",
+   [
+    "magazin",
+    "muzeu"
+   ],
+   "Scările duc la metrou.",
+   "🚇"
+  ],
+  [
+   "La ce semn primești o hartă a orașului?",
+   "i",
+   [
+    "H",
+    "M"
+   ],
+   "La informații primim ajutor și hărți.",
+   "🗺️"
+  ],
+  [
+   "Ce semn NU e pe stradă, ci la ușă?",
+   "ieșire",
+   [
+    "trecere de pietoni",
+    "semafor"
+   ],
+   "Semnul de ieșire stă la ușă.",
+   "🚪"
+  ],
+  [
+   "Ce semn ne ajută să traversăm?",
+   "semaforul",
+   [
+    "semnul H",
+    "crucea verde"
+   ],
+   "Semaforul ne spune când trecem.",
+   "🚦"
+  ],
+  [
+   "Ce semn NU are legătură cu bolnavii?",
+   "M",
+   [
+    "H",
+    "cruce verde"
+   ],
+   "M e pentru metrou.",
+   "🚇"
+  ],
+  [
+   "Ce semn NU are legătură cu strada?",
+   "crucea verde",
+   [
+    "semaforul",
+    "trecerea"
+   ],
+   "Crucea verde e farmacia.",
+   "✚"
+  ],
+  [
+   "Ce semn NU e o literă?",
+   "crucea verde",
+   [
+    "M",
+    "H"
+   ],
+   "Crucea verde e un desen.",
+   "✚"
+  ],
+  [
+   "Ce semn e o literă?",
+   "H",
+   [
+    "crucea verde",
+    "dungile albe"
+   ],
+   "H e o literă mare.",
+   "🏥"
+  ],
+  [
+   "Ce semn e o literă mică?",
+   "i",
+   [
+    "M",
+    "H"
+   ],
+   "i e o literă mică.",
+   "ℹ️"
+  ],
+  [
+   "Cu ce seamănă trecerea de pietoni?",
+   "cu o zebră",
+   [
+    "cu un leu",
+    "cu o pisică"
+   ],
+   "Are dungi albe, ca zebra.",
+   "🦓"
+  ],
+  [
+   "De ce avem semne în oraș?",
+   "ca să ne orientăm",
+   [
+    "ca să ne jucăm",
+    "ca să ne încurcăm"
+   ],
+   "Semnele ne arată drumul.",
+   "🏙️"
+  ],
+  [
+   "Unde e intrarea la metrou?",
+   "la semnul M",
+   [
+    "la semnul H",
+    "la crucea verde"
+   ],
+   "M arată intrarea la metrou.",
+   "🚇"
+  ],
+  [
+   "La semnul M mergi pe sub pământ sau pe deasupra?",
+   "pe sub pământ",
+   [
+    "pe deasupra",
+    "pe apă"
+   ],
+   "Metroul merge pe sub pământ.",
+   "🚇"
+  ],
+  [
+   "Unde lucrează doctorii?",
+   "la spital",
+   [
+    "la metrou",
+    "la informații"
+   ],
+   "Spitalul are semnul H.",
+   "👨‍⚕️"
+  ],
+  [
+   "Unde lucrează farmacista?",
+   "la farmacie",
+   [
+    "la spital, pe H",
+    "la metrou"
+   ],
+   "Farmacia are crucea verde.",
+   "👩‍⚕️"
+  ],
+  [
+   "Omulețul pietonilor e roșu. Mașinile pot trece?",
+   "da",
+   [
+    "nu"
+   ],
+   "Când pietonii au roșu, trec mașinile.",
+   "🚗"
+  ],
+  [
+   "Semaforul pietonilor arată verde. Mașinile trec?",
+   "nu",
+   [
+    "da"
+   ],
+   "Când pietonii au verde, mașinile stau.",
+   "🚗"
+  ],
+  [
+   "Traversăm pe roșu dacă ne grăbim?",
+   "nu",
+   [
+    "da"
+   ],
+   "Niciodată pe roșu.",
+   "🔴"
+  ],
+  [
+   "Semnul i arată ieșirea?",
+   "nu",
+   [
+    "da"
+   ],
+   "i arată informațiile.",
+   "ℹ️"
+  ],
+  [
+   "Pe semnul de ieșire, ce culoare are omulețul?",
+   "verde",
+   [
+    "roșu",
+    "negru"
+   ],
+   "Omulețul verde fuge spre ușă.",
+   "🏃"
+  ],
+  [
+   "Ce arată săgeata spre ușă?",
+   "pe unde intrăm",
+   [
+    "unde e spitalul",
+    "unde e metroul"
+   ],
+   "Săgeata arată intrarea.",
+   "➡️"
+  ],
+  [
+   "Spectacolul s-a terminat. Vrei să pleci din sală. Ce semn cauți?",
+   "ieșire",
+   [
+    "intrare",
+    "farmacie"
+   ],
+   "Plecăm pe la ieșire.",
+   "🎭"
+  ],
+  [
+   "Ce semn întâlnești la ușa unui magazin, când intri?",
+   "intrare",
+   [
+    "spital",
+    "metrou"
+   ],
+   "La intrare e semnul intrare.",
+   "🏬"
+  ],
+  [
+   "Pe ce culoare traversăm, ținând mâna unui adult?",
+   "verde",
+   [
+    "roșu",
+    "orice culoare"
+   ],
+   "La verde, cu un adult.",
+   "🧑‍🧒"
+  ],
+  [
+   "Ce semn caută un turist care vrea o hartă?",
+   "i",
+   [
+    "cruce verde",
+    "H"
+   ],
+   "La informații găsește hărți.",
+   "🧳"
+  ],
+  [
+   "Ce semn caută cine s-a lovit rău la picior?",
+   "H",
+   [
+    "M",
+    "i"
+   ],
+   "La spital îl îngrijesc doctorii.",
+   "🩹"
+  ],
+  [
+   "Ce semn caută cine vrea vitamine?",
+   "crucea verde",
+   [
+    "M",
+    "i"
+   ],
+   "Vitaminele sunt la farmacie.",
+   "💊"
+  ],
+  [
+   "Ce semn caută cine merge la gară cu trenul subteran?",
+   "M",
+   [
+    "H",
+    "i"
+   ],
+   "Metroul are semnul M.",
+   "🚇"
+  ],
+  [
+   "Ce desen e pe semnul trecerii pentru copii?",
+   "copii care merg",
+   [
+    "un tren",
+    "o cruce"
+   ],
+   "Semnul arată copii care traversează.",
+   "🚸"
+  ],
+  [
+   "Ce urmează: roșu, așteptăm, apoi…?",
+   "verde, trecem",
+   [
+    "roșu, trecem",
+    "fugim"
+   ],
+   "După roșu vine verde.",
+   "🚦"
+  ],
+  [
+   "Ce faci întâi: te asiguri sau traversezi?",
+   "mă asigur",
+   [
+    "traversez",
+    "alerg"
+   ],
+   "Întâi ne asigurăm, apoi traversăm.",
+   "👀"
+  ],
+  [
+   "Semnul ieșire ne arată drumul spre…",
+   "afară",
+   [
+    "etajul de sus",
+    "baie"
+   ],
+   "Ieșirea duce afară.",
+   "🚪"
+  ],
+  [
+   "Semnul intrare ne arată drumul spre…",
+   "înăuntru",
+   [
+    "afară",
+    "stradă"
+   ],
+   "Intrarea duce înăuntru.",
+   "🚪"
+  ],
+  [
+   "Unde se pune semnul H?",
+   "la spital",
+   [
+    "la piață",
+    "la școală"
+   ],
+   "H stă la spital.",
+   "🏥"
+  ],
+  [
+   "Ce semn arată un loc unde pleacă trenuri pe sub pământ?",
+   "M",
+   [
+    "i",
+    "cruce verde"
+   ],
+   "M e semnul metroului.",
+   "🚇"
+  ],
+  [
+   "Pe stradă sunt dungi albe. Ce faci acolo?",
+   "traversez atent",
+   [
+    "mă joc",
+    "alerg"
+   ],
+   "Pe trecere traversăm atent.",
+   "🚸"
+  ],
+  [
+   "Cine traversează pe trecere?",
+   "pietonii",
+   [
+    "mașinile",
+    "trenurile"
+   ],
+   "Pietonii merg pe jos.",
+   "🚶"
+  ],
+  [
+   "Ce semn are un panou verde cu un omuleț care fuge?",
+   "ieșire",
+   [
+    "intrare",
+    "spital"
+   ],
+   "Omulețul verde care fuge arată ieșirea.",
+   "🏃🚪"
+  ],
+  [
+   "Ce semn ar pune un doctor pe clădire?",
+   "H",
+   [
+    "M",
+    "i"
+   ],
+   "Spitalul are semnul H.",
+   "🏥"
+  ],
+  [
+   "Ce semn pune farmacia la ușă?",
+   "crucea verde",
+   [
+    "litera M",
+    "săgeată"
+   ],
+   "Farmacia are crucea verde.",
+   "✚"
+  ],
+  [
+   "Ce lumină se aprinde când trebuie să aștepți?",
+   "roșie",
+   [
+    "verde",
+    "albă"
+   ],
+   "Roșu înseamnă stai.",
+   "🔴"
+  ],
+  [
+   "Ce lumină se aprinde când poți traversa?",
+   "verde",
+   [
+    "roșie",
+    "mov"
+   ],
+   "Verde înseamnă treci.",
+   "🟢"
+  ],
+  [
+   "Ce semn citești ca un cuvânt întreg: IEȘIRE?",
+   "ieșire",
+   [
+    "intrare",
+    "informații"
+   ],
+   "Pe semn scrie IEȘIRE.",
+   "🚪"
+  ],
+  [
+   "Ce semn citești: INTRARE?",
+   "intrare",
+   [
+    "ieșire",
+    "spital"
+   ],
+   "Pe semn scrie INTRARE.",
+   "🚪"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce semn NU se potrivește: H, M, i, 🍦?",
+   "🍦",
+   [
+    "H",
+    "M"
+   ],
+   "Înghețata nu e un semn din oraș.",
+   "🪧"
+  ],
+  [
+   "Ce semn NU se potrivește cu o boală?",
+   "M",
+   [
+    "H",
+    "crucea verde"
+   ],
+   "M e pentru metrou.",
+   "🤧"
+  ],
+  [
+   "Ce pereche e corectă?",
+   "H – spital",
+   [
+    "H – metrou",
+    "M – spital"
+   ],
+   "H arată spitalul.",
+   "🏥"
+  ],
+  [
+   "Ce pereche e corectă?",
+   "M – metrou",
+   [
+    "M – farmacie",
+    "i – metrou"
+   ],
+   "M arată metroul.",
+   "🚇"
+  ],
+  [
+   "Ce pereche e corectă?",
+   "i – informații",
+   [
+    "i – ieșire",
+    "i – intrare"
+   ],
+   "i arată informațiile.",
+   "ℹ️"
+  ],
+  [
+   "Ce pereche e corectă?",
+   "cruce verde – farmacie",
+   [
+    "cruce verde – metrou",
+    "H – farmacie"
+   ],
+   "Crucea verde arată farmacia.",
+   "✚"
+  ],
+  [
+   "Ce pereche e greșită?",
+   "roșu – treci",
+   [
+    "roșu – stai",
+    "verde – treci"
+   ],
+   "Roșu înseamnă stai.",
+   "🚦"
+  ],
+  [
+   "Ce pereche e greșită?",
+   "H – metrou",
+   [
+    "M – metrou",
+    "H – spital"
+   ],
+   "H e spitalul, nu metroul.",
+   "🏥"
+  ],
+  [
+   "Ce pereche e greșită?",
+   "i – ieșire",
+   [
+    "i – informații",
+    "M – metrou"
+   ],
+   "i înseamnă informații.",
+   "ℹ️"
+  ],
+  [
+   "Mihai vede M și H pe aceeași stradă. Unde merge dacă îl doare burta?",
+   "la H",
+   [
+    "la M",
+    "acasă cu metroul"
+   ],
+   "La H sunt doctorii.",
+   "🤕"
+  ],
+  [
+   "Elena vede i și crucea verde. Unde cere drumul spre parc?",
+   "la i",
+   [
+    "la cruce",
+    "nicăieri"
+   ],
+   "La i primim informații.",
+   "🌳"
+  ],
+  [
+   "Andrei vede H și crucea verde. Unde cumpără un plasture?",
+   "la farmacie",
+   [
+    "la spital",
+    "la metrou"
+   ],
+   "Plasturii se cumpără de la farmacie.",
+   "🩹"
+  ],
+  [
+   "Omulețul e verde, dar o mașină nu oprește. Ce faci?",
+   "aștept",
+   [
+    "trec repede",
+    "fug"
+   ],
+   "Trecem doar când suntem siguri.",
+   "🚗"
+  ],
+  [
+   "Mama și Ioana pleacă din farmacie. Ce semn urmează?",
+   "ieșire",
+   [
+    "intrare",
+    "H"
+   ],
+   "Plecăm pe la ieșire.",
+   "💊"
+  ],
+  [
+   "Ce ordine e corectă la traversare?",
+   "aștept, mă asigur, trec",
+   [
+    "trec, mă asigur",
+    "alerg, aștept"
+   ],
+   "Întâi așteptăm și ne asigurăm.",
+   "🚸"
+  ],
+  [
+   "Ce faci primul când ajungi la trecere?",
+   "mă opresc",
+   [
+    "traversez",
+    "alerg"
+   ],
+   "Ne oprim la marginea trotuarului.",
+   "🛑"
+  ],
+  [
+   "Ce faci după ce te-ai asigurat și e verde?",
+   "traversez",
+   [
+    "mă întorc",
+    "mă joc"
+   ],
+   "Apoi traversăm atent.",
+   "🟢"
+  ],
+  [
+   "Andra a intrat pe la INTRARE. Pe unde iese?",
+   "pe la IEȘIRE",
+   [
+    "pe la INTRARE",
+    "pe geam"
+   ],
+   "Ieșim pe la ieșire.",
+   "🚪"
+  ],
+  [
+   "Semnul are o săgeată spre ușă. Ce înseamnă?",
+   "intrare",
+   [
+    "ieșire",
+    "spital"
+   ],
+   "Săgeata spre ușă arată intrarea.",
+   "➡️"
+  ],
+  [
+   "Semnul are un omuleț care fuge spre ușă. Ce înseamnă?",
+   "ieșire",
+   [
+    "intrare",
+    "metrou"
+   ],
+   "Omulețul fuge afară.",
+   "🏃"
+  ],
+  [
+   "Cum arată semnul metroului?",
+   "litera M mare",
+   [
+    "cruce verde",
+    "dungi albe"
+   ],
+   "M e o literă mare.",
+   "🚇"
+  ],
+  [
+   "Ce au la fel semnele H și M?",
+   "sunt litere mari",
+   [
+    "sunt cruci",
+    "sunt lumini"
+   ],
+   "H și M sunt litere mari.",
+   "🔠"
+  ],
+  [
+   "Ce au la fel semaforul și trecerea?",
+   "ne ajută să traversăm",
+   [
+    "arată spitalul",
+    "arată metroul"
+   ],
+   "Amândouă ne ajută pe stradă.",
+   "🚦"
+  ],
+  [
+   "Ce au la fel H și crucea verde?",
+   "ajută bolnavii",
+   [
+    "sunt pe stradă",
+    "sunt lumini"
+   ],
+   "Spitalul și farmacia ne ajută să ne vindecăm.",
+   "🤒"
+  ],
+  [
+   "Ce semn are lumini?",
+   "semaforul",
+   [
+    "H",
+    "crucea verde"
+   ],
+   "Semaforul are lumini colorate.",
+   "🚦"
+  ],
+  [
+   "Ce semn e pictat pe jos?",
+   "trecerea de pietoni",
+   [
+    "H",
+    "M"
+   ],
+   "Dungile albe sunt pe stradă.",
+   "🚸"
+  ],
+  [
+   "La școală sună alarma de exercițiu. Ce semn urmăm?",
+   "ieșire",
+   [
+    "intrare",
+    "informații"
+   ],
+   "Ieșim calm, după semnul de ieșire.",
+   "🔔"
+  ],
+  [
+   "Semaforul e stricat, nu are lumini. Cum traversezi?",
+   "cu un adult, atent",
+   [
+    "în fugă",
+    "singur"
+   ],
+   "Cu un adult și după ce ne asigurăm.",
+   "🚦"
+  ],
+  [
+   "Pe stradă nu e trecere. Ce faci?",
+   "caut o trecere",
+   [
+    "trec oriunde",
+    "trec în fugă"
+   ],
+   "Mergem până la trecere.",
+   "🚸"
+  ],
+  [
+   "Pe ce semn NU găsim litere?",
+   "crucea verde",
+   [
+    "H",
+    "M"
+   ],
+   "Crucea verde e doar un desen.",
+   "✚"
+  ],
+  [
+   "Pe ce semn găsim o literă mică?",
+   "informații",
+   [
+    "spital",
+    "metrou"
+   ],
+   "Semnul informațiilor e i mic.",
+   "ℹ️"
+  ],
+  [
+   "Câte semne cu litere ai învățat: M, H, i?",
+   "3",
+   [
+    "2",
+    "5"
+   ],
+   "M, H și i: trei semne.",
+   "🔠"
+  ],
+  [
+   "Vezi 2 semne H și 1 semn M. Câte semne sunt?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "2 + 1 = 3.",
+   "🪧"
+  ],
+  [
+   "Vezi 3 semafoare și 2 treceri. Câte semne de stradă?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "3 + 2 = 5.",
+   "🚦"
+  ],
+  [
+   "Pe drumul spre școală treci de 2 ori strada. De câte ori te asiguri?",
+   "2",
+   [
+    "1",
+    "0"
+   ],
+   "Ne asigurăm de fiecare dată.",
+   "👀"
+  ],
+  [
+   "Ce semn te duce acasă, cu trenul de sub pământ?",
+   "M",
+   [
+    "H",
+    "IEȘIRE"
+   ],
+   "Metroul are semnul M.",
+   "🏠"
+  ],
+  [
+   "Ce semn arată unde stau doctorii, nu medicamentele?",
+   "H",
+   [
+    "crucea verde",
+    "i"
+   ],
+   "Doctorii sunt la spital.",
+   "🩺"
+  ],
+  [
+   "Ce semn arată medicamentele, nu doctorii?",
+   "crucea verde",
+   [
+    "H",
+    "M"
+   ],
+   "Medicamentele sunt la farmacie.",
+   "💊"
+  ],
+  [
+   "Unde întrebi „Unde e gara?”",
+   "la informații",
+   [
+    "la farmacie",
+    "la ieșire"
+   ],
+   "Semnul i ne răspunde la întrebări.",
+   "❓"
+  ],
+  [
+   "Semnul i e de la cuvântul…",
+   "informații",
+   [
+    "ieșire",
+    "intrare"
+   ],
+   "i vine de la informații.",
+   "ℹ️"
+  ],
+  [
+   "Semnul M e de la cuvântul…",
+   "metrou",
+   [
+    "mașină",
+    "mare"
+   ],
+   "M vine de la metrou.",
+   "🚇"
+  ],
+  [
+   "Semnul H ne arată un loc unde…",
+   "se vindecă bolnavii",
+   [
+    "se cumpără pâine",
+    "pleacă trenuri"
+   ],
+   "La spital se vindecă bolnavii.",
+   "🏥"
+  ],
+  [
+   "Un semn vorbește fără multe cuvinte. Adevărat?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Semnul ne spune ceva doar cu o literă sau un desen.",
+   "🪧"
+  ],
+  [
+   "La verde traversăm fără să ne uităm. Adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ne uităm mereu înainte să trecem.",
+   "👀"
+  ],
+  [
+   "Copiii mici traversează singuri. Adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Copiii mici traversează cu un adult.",
+   "🧑‍🧒"
+  ],
+  [
+   "Trecerea de pietoni are dungi albe. Adevărat?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dungile albe arată trecerea.",
+   "🚸"
+  ],
+  [
+   "Pe ce semn intră omulețul, nu iese?",
+   "intrare",
+   [
+    "ieșire",
+    "metrou"
+   ],
+   "Pe la intrare intrăm.",
+   "🚪"
+  ],
+  [
+   "Ce semn te ajută dacă te-ai pierdut în gară?",
+   "i",
+   [
+    "H",
+    "crucea verde"
+   ],
+   "La informații primim ajutor.",
+   "🚉"
+  ],
+  [
+   "Mama spune: „Ne vedem la H.” Unde e?",
+   "la spital",
+   [
+    "la metrou",
+    "la farmacie"
+   ],
+   "H înseamnă spital.",
+   "🏥"
+  ],
+  [
+   "Tata spune: „Te aștept la M.” Unde e?",
+   "la metrou",
+   [
+    "la magazin",
+    "la spital"
+   ],
+   "M înseamnă metrou.",
+   "🚇"
+  ],
+  [
+   "Bunicul zice: „Mă duc la crucea verde.” Unde merge?",
+   "la farmacie",
+   [
+    "la biserică",
+    "la spital"
+   ],
+   "Crucea verde e farmacia.",
+   "💊"
+  ],
+  [
+   "Ce semn ar fi bun pe ușa unde ieși din parc?",
+   "ieșire",
+   [
+    "intrare",
+    "H"
+   ],
+   "Pe acolo ieșim.",
+   "🌳"
+  ],
+  [
+   "De ce oprim la roșu?",
+   "trec mașinile",
+   [
+    "e frumos",
+    "ne odihnim"
+   ],
+   "La roșu trec mașinile.",
+   "🔴"
+  ],
+  [
+   "De ce mergem pe trecere?",
+   "mașinile ne lasă",
+   [
+    "e mai lung",
+    "e mai colorat"
+   ],
+   "Mașinile opresc la trecere.",
+   "🚸"
+  ],
+  [
+   "Ce semn ar desena un copil pentru „spital”?",
+   "H",
+   [
+    "M",
+    "i"
+   ],
+   "Spitalul are semnul H.",
+   "✏️"
+  ]
+ ]
+}

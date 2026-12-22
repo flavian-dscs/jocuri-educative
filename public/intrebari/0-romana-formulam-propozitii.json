@@ -1,0 +1,1645 @@
+{
+ "id": "0-romana-formulam-propozitii",
+ "titlu": "Formulăm propoziții după imagini",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Pasărea zboară.",
+   [
+    "Pasărea înoată.",
+    "Peștele zboară."
+   ],
+   "În imagine, pasărea zboară.",
+   "🕊️"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Peștele înoată.",
+   [
+    "Peștele zboară.",
+    "Peștele latră."
+   ],
+   "Peștele înoată în apă.",
+   "🐟"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Câinele aleargă.",
+   [
+    "Câinele zboară.",
+    "Câinele citește."
+   ],
+   "Câinele aleargă.",
+   "🐕"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Pisica doarme.",
+   [
+    "Pisica înoată.",
+    "Pisica zboară."
+   ],
+   "Pisica doarme.",
+   "😴🐱"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Vaca paște iarbă.",
+   [
+    "Vaca citește.",
+    "Vaca zboară."
+   ],
+   "Vaca mănâncă iarbă.",
+   "🐄"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Fetița citește.",
+   [
+    "Fetița înoată.",
+    "Fetița doarme."
+   ],
+   "Fetița are o carte.",
+   "👧📖"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Băiatul se joacă cu mingea.",
+   [
+    "Băiatul doarme.",
+    "Băiatul gătește."
+   ],
+   "Băiatul are o minge.",
+   "👦⚽"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Soarele strălucește.",
+   [
+    "Ninge tare.",
+    "Plouă mult."
+   ],
+   "Soarele strălucește.",
+   "☀️"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Plouă.",
+   [
+    "E soare.",
+    "Ninge."
+   ],
+   "Picăturile arată ploaia.",
+   "🌧️"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Ninge.",
+   [
+    "Plouă.",
+    "E cald."
+   ],
+   "Fulgii arată că ninge.",
+   "🌨️"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Iepurele mănâncă un morcov.",
+   [
+    "Iepurele mănâncă un os.",
+    "Iepurele zboară."
+   ],
+   "Iepurele are un morcov.",
+   "🐰🥕"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Ursul mănâncă miere.",
+   [
+    "Ursul înoată.",
+    "Ursul citește."
+   ],
+   "Ursul are miere.",
+   "🐻🍯"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Rața înoată.",
+   [
+    "Rața latră.",
+    "Rața zboară în cușcă."
+   ],
+   "Rața e pe apă.",
+   "🦆"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Albina zboară la floare.",
+   [
+    "Albina înoată.",
+    "Albina doarme în lac."
+   ],
+   "Albina e la floare.",
+   "🐝🌸"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Bebelușul doarme.",
+   [
+    "Bebelușul aleargă.",
+    "Bebelușul gătește."
+   ],
+   "Bebelușul doarme.",
+   "👶💤"
+  ],
+  [
+   "Completează: Băiatul ___ cu mingea.",
+   "se joacă",
+   [
+    "doarme",
+    "citește"
+   ],
+   "Cu mingea ne jucăm.",
+   "⚽"
+  ],
+  [
+   "Completează: ___ citește o carte.",
+   "Fetița",
+   [
+    "Masa",
+    "Mingea"
+   ],
+   "Doar un om poate citi.",
+   "📖"
+  ],
+  [
+   "Completează: Câinele ___.",
+   "latră",
+   [
+    "miaună",
+    "zboară"
+   ],
+   "Câinele latră.",
+   "🐶"
+  ],
+  [
+   "Completează: Pisica ___ lapte.",
+   "bea",
+   [
+    "mănâncă iarbă",
+    "latră"
+   ],
+   "Pisica bea lapte.",
+   "🥛"
+  ],
+  [
+   "Completează: ___ cântă în copac.",
+   "Pasărea",
+   [
+    "Peștele",
+    "Scaunul"
+   ],
+   "Pasărea cântă.",
+   "🐦"
+  ],
+  [
+   "Completează: Peștele ___ în apă.",
+   "înoată",
+   [
+    "aleargă",
+    "zboară"
+   ],
+   "Peștele înoată.",
+   "🐟"
+  ],
+  [
+   "Completează: Bunica ___ o plăcintă.",
+   "face",
+   [
+    "zboară",
+    "latră"
+   ],
+   "Bunica face plăcinta.",
+   "🥧"
+  ],
+  [
+   "Completează: ___ paște iarbă.",
+   "Vaca",
+   [
+    "Pisica",
+    "Masa"
+   ],
+   "Vaca paște.",
+   "🐄"
+  ],
+  [
+   "Completează: Copilul ___ un desen.",
+   "face",
+   [
+    "mănâncă",
+    "bea"
+   ],
+   "Copilul face un desen.",
+   "🖍️"
+  ],
+  [
+   "Completează: Mama ___ supă.",
+   "gătește",
+   [
+    "zboară",
+    "latră"
+   ],
+   "Mama gătește supa.",
+   "🍲"
+  ],
+  [
+   "Care este o propoziție?",
+   "Copilul desenează.",
+   [
+    "copilul",
+    "desen"
+   ],
+   "Propoziția spune cine și ce face.",
+   "🖍️"
+  ],
+  [
+   "Care este o propoziție?",
+   "Mama râde.",
+   [
+    "mama",
+    "râs"
+   ],
+   "Spune cine și ce face.",
+   "👩"
+  ],
+  [
+   "Care este o propoziție?",
+   "Trenul pleacă.",
+   [
+    "trenul",
+    "tren"
+   ],
+   "Spune cine și ce face.",
+   "🚂"
+  ],
+  [
+   "Ce ne întrebăm întâi la o imagine?",
+   "Cine este?",
+   [
+    "Cât costă?",
+    "Ce oră e?"
+   ],
+   "Întâi aflăm cine este.",
+   "🔍"
+  ],
+  [
+   "Ce ne întrebăm apoi la o imagine?",
+   "Ce face?",
+   [
+    "Cât costă?",
+    "Ce zi e?"
+   ],
+   "Apoi aflăm ce face.",
+   "🔍"
+  ],
+  [
+   "O propoziție ne spune cine este și...",
+   "ce face",
+   [
+    "cât costă",
+    "ce oră e"
+   ],
+   "Cine și ce face.",
+   "💬"
+  ],
+  [
+   "Privește imaginea. Cine este în imagine?",
+   "un melc",
+   [
+    "un iepure",
+    "o broască"
+   ],
+   "Este un melc.",
+   "🐌"
+  ],
+  [
+   "Privește imaginea. Ce face melcul?",
+   "merge încet",
+   [
+    "aleargă repede",
+    "zboară"
+   ],
+   "Melcul merge încet.",
+   "🐌"
+  ],
+  [
+   "Privește imaginea. Cine este în imagine?",
+   "o vulpe",
+   [
+    "un lup",
+    "un câine"
+   ],
+   "Este o vulpe.",
+   "🦊"
+  ],
+  [
+   "Privește imaginea. Ce face copilul?",
+   "merge cu bicicleta",
+   [
+    "doarme",
+    "înoată"
+   ],
+   "Copilul e pe bicicletă.",
+   "🚴"
+  ],
+  [
+   "Privește imaginea. Ce face fetița?",
+   "cântă",
+   [
+    "doarme",
+    "aleargă"
+   ],
+   "Fetița cântă la microfon.",
+   "👧🎤"
+  ],
+  [
+   "Pentru imaginea cu peștele în apă spunem: Peștele zboară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Peștele înoată.",
+   "🐟"
+  ],
+  [
+   "Pentru imaginea cu pisica ce doarme spunem: Pisica doarme.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa se potrivește.",
+   "😴🐱"
+  ],
+  [
+   "„Copilul” singur este o propoziție întreagă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Trebuie să spunem și ce face.",
+   "🧒"
+  ],
+  [
+   "O propoziție spune cine este și ce face.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cine și ce face.",
+   "💬"
+  ],
+  [
+   "„Mama râde.” este o propoziție.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Spune cine și ce face.",
+   "👩"
+  ],
+  [
+   "Pentru imaginea cu soarele spunem: Ninge tare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Soarele strălucește.",
+   "☀️"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Tata citește ziarul.",
+   [
+    "Tata înoată.",
+    "Tata zboară."
+   ],
+   "Tata are ziarul.",
+   "👨📰"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Broasca sare.",
+   [
+    "Broasca zboară.",
+    "Broasca latră."
+   ],
+   "Broasca sare.",
+   "🐸"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Cocoșul cântă.",
+   [
+    "Cocoșul înoată.",
+    "Cocoșul citește."
+   ],
+   "Cocoșul cântă.",
+   "🐓"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Fluturele zboară.",
+   [
+    "Fluturele înoată.",
+    "Fluturele doarme în lac."
+   ],
+   "Fluturele zboară.",
+   "🦋"
+  ],
+  [
+   "Privește imaginea. Ce propoziție se potrivește?",
+   "Bunica tricotează.",
+   [
+    "Bunica înoată.",
+    "Bunica zboară."
+   ],
+   "Bunica are andrele.",
+   "👵🧶"
+  ],
+  [
+   "Completează: Iepurele ___ repede.",
+   "sare",
+   [
+    "înoată",
+    "zboară"
+   ],
+   "Iepurele sare.",
+   "🐇"
+  ],
+  [
+   "Completează: Cocoșul ___ dimineața.",
+   "cântă",
+   [
+    "înoată",
+    "latră"
+   ],
+   "Cocoșul cântă.",
+   "🐓"
+  ],
+  [
+   "Completează: ___ zboară pe cer.",
+   "Avionul",
+   [
+    "Trenul",
+    "Vaporul"
+   ],
+   "Avionul zboară.",
+   "✈️"
+  ],
+  [
+   "Completează: Elevul ___ la tablă.",
+   "scrie",
+   [
+    "înoată",
+    "doarme"
+   ],
+   "La tablă scriem.",
+   "🧑‍🏫"
+  ],
+  [
+   "Completează: ___ latră la poartă.",
+   "Câinele",
+   [
+    "Pisica",
+    "Vaca"
+   ],
+   "Câinele latră.",
+   "🐕"
+  ],
+  [
+   "Completează: Florile ___ în grădină.",
+   "cresc",
+   [
+    "zboară",
+    "latră"
+   ],
+   "Florile cresc.",
+   "🌷"
+  ],
+  [
+   "Completează: Copiii ___ în parc.",
+   "se joacă",
+   [
+    "dorm",
+    "gătesc"
+   ],
+   "În parc ne jucăm.",
+   "🛝"
+  ],
+  [
+   "Completează: Ana ___ pe tobogan.",
+   "se dă",
+   [
+    "înoată",
+    "gătește"
+   ],
+   "Pe tobogan ne dăm.",
+   "🛝"
+  ]
+ ],
+ "normal": [
+  [
+   "Care propoziție spune mai multe?",
+   "Rața înoată pe lac.",
+   [
+    "Rața.",
+    "Lac."
+   ],
+   "Aflăm cine, ce face și unde.",
+   "🦆"
+  ],
+  [
+   "Care propoziție spune mai multe?",
+   "Câinele aleargă repede în parc.",
+   [
+    "Câinele aleargă.",
+    "Câinele."
+   ],
+   "Aflăm cum și unde aleargă.",
+   "🐕"
+  ],
+  [
+   "Care propoziție spune mai multe?",
+   "Pisica doarme pe pernă.",
+   [
+    "Pisica doarme.",
+    "Pernă."
+   ],
+   "Aflăm și unde doarme.",
+   "🐱"
+  ],
+  [
+   "Care propoziție spune mai multe?",
+   "Ana citește o carte în pat.",
+   [
+    "Ana citește.",
+    "Ana."
+   ],
+   "Aflăm ce și unde citește.",
+   "📖"
+  ],
+  [
+   "Care propoziție spune mai multe?",
+   "Soarele strălucește pe cer.",
+   [
+    "Soarele.",
+    "Cer."
+   ],
+   "Aflăm și unde strălucește.",
+   "☀️"
+  ],
+  [
+   "Care propoziție spune și unde?",
+   "Copiii se joacă în curte.",
+   [
+    "Copiii se joacă frumos.",
+    "Copiii se joacă."
+   ],
+   "În curte spune unde.",
+   "🏡"
+  ],
+  [
+   "Care propoziție spune și unde?",
+   "Pasărea cântă în copac.",
+   [
+    "Pasărea cântă frumos.",
+    "Pasărea cântă."
+   ],
+   "În copac spune unde.",
+   "🐦"
+  ],
+  [
+   "Care propoziție spune și cum?",
+   "Melcul merge încet.",
+   [
+    "Melcul merge pe zid.",
+    "Melcul merge."
+   ],
+   "Încet spune cum.",
+   "🐌"
+  ],
+  [
+   "Care propoziție spune și cum?",
+   "Iepurele aleargă repede.",
+   [
+    "Iepurele aleargă prin iarbă.",
+    "Iepurele aleargă."
+   ],
+   "Repede spune cum.",
+   "🐇"
+  ],
+  [
+   "Care propoziție spune și cu ce?",
+   "Tata repară gardul cu ciocanul.",
+   [
+    "Tata repară gardul.",
+    "Tata repară."
+   ],
+   "Cu ciocanul spune cu ce.",
+   "🔨"
+  ],
+  [
+   "Care propoziție spune și când?",
+   "Cocoșul cântă dimineața.",
+   [
+    "Cocoșul cântă pe gard.",
+    "Cocoșul cântă."
+   ],
+   "Dimineața spune când.",
+   "🐓"
+  ],
+  [
+   "Ce cuvânt adaugi ca să spui unde? Peștele înoată ___.",
+   "în lac",
+   [
+    "repede",
+    "frumos"
+   ],
+   "În lac spune unde.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt adaugi ca să spui cum? Copiii cântă ___.",
+   "frumos",
+   [
+    "în clasă",
+    "azi"
+   ],
+   "Frumos spune cum.",
+   "🎤"
+  ],
+  [
+   "Ce cuvânt adaugi ca să spui când? Mergem la bunici ___.",
+   "mâine",
+   [
+    "cu trenul",
+    "repede"
+   ],
+   "Mâine spune când.",
+   "📅"
+  ],
+  [
+   "Ce cuvânt adaugi ca să spui unde? Ursul doarme ___.",
+   "în bârlog",
+   [
+    "mult",
+    "iarna"
+   ],
+   "În bârlog spune unde.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt adaugi ca să spui cum? Melcul urcă ___.",
+   "încet",
+   [
+    "pe zid",
+    "azi"
+   ],
+   "Încet spune cum.",
+   "🐌"
+  ],
+  [
+   "Privește imaginea. Ce propoziție spune cine, ce face și unde?",
+   "Rața înoată pe lac.",
+   [
+    "Rața înoată.",
+    "Lacul e mare."
+   ],
+   "Rața, înoată, pe lac.",
+   "🦆🏞️"
+  ],
+  [
+   "Privește imaginea. Ce propoziție spune cine, ce face și unde?",
+   "Copiii se dau cu sania pe deal.",
+   [
+    "Copiii se dau.",
+    "Dealul e alb."
+   ],
+   "Copiii, se dau, pe deal.",
+   "🛷"
+  ],
+  [
+   "Privește imaginea. Ce propoziție spune cine, ce face și unde?",
+   "Pisica doarme lângă sobă.",
+   [
+    "Pisica doarme.",
+    "Soba e caldă."
+   ],
+   "Pisica, doarme, lângă sobă.",
+   "🐱🔥"
+  ],
+  [
+   "Privește imaginea. Ce propoziție spune cine, ce face și unde?",
+   "Veverița strânge alune în copac.",
+   [
+    "Veverița strânge.",
+    "Alunele sunt mici."
+   ],
+   "Veverița, strânge alune, în copac.",
+   "🐿️🌳"
+  ],
+  [
+   "Ana cântă. Ana dansează. Ce cuvânt leagă? Ana cântă ___ dansează.",
+   "și",
+   [
+    "dar",
+    "pentru că"
+   ],
+   "Și leagă două lucruri făcute.",
+   "💃"
+  ],
+  [
+   "Ce cuvânt leagă? Mara desenează ___ colorează.",
+   "și",
+   [
+    "dar",
+    "unde"
+   ],
+   "Le face pe amândouă: și.",
+   "🖍️"
+  ],
+  [
+   "Ce cuvânt leagă? Dan mănâncă ___ bea apă.",
+   "și",
+   [
+    "dar",
+    "pentru că"
+   ],
+   "Și leagă două fapte.",
+   "💧"
+  ],
+  [
+   "Ce cuvânt leagă? Avem mere ___ pere.",
+   "și",
+   [
+    "dar",
+    "pentru că"
+   ],
+   "Și pune lucrurile împreună.",
+   "🍎🍐"
+  ],
+  [
+   "Ce cuvânt leagă? Întâi mâncăm, ___ ne spălăm pe dinți.",
+   "apoi",
+   [
+    "dar",
+    "pentru că"
+   ],
+   "Apoi spune ce urmează.",
+   "🪥"
+  ],
+  [
+   "Ce cuvânt leagă? Ne spălăm pe mâini ___ sunt murdare.",
+   "pentru că",
+   [
+    "apoi",
+    "și"
+   ],
+   "Pentru că spune motivul.",
+   "🧼"
+  ],
+  [
+   "Ce cuvânt leagă? Luăm umbrela ___ plouă.",
+   "pentru că",
+   [
+    "dar",
+    "apoi"
+   ],
+   "Pentru că spune motivul.",
+   "☂️"
+  ],
+  [
+   "Ce cuvânt leagă? Vreau la joacă, ___ plouă.",
+   "dar",
+   [
+    "și",
+    "apoi"
+   ],
+   "Dar arată ceva care încurcă.",
+   "🌧️"
+  ],
+  [
+   "Ce cuvânt leagă? Mărul e mic, ___ e dulce.",
+   "dar",
+   [
+    "pentru că",
+    "apoi"
+   ],
+   "Dar arată două lucruri diferite.",
+   "🍎"
+  ],
+  [
+   "Cum unim? Bunica gătește. Bunica cântă.",
+   "Bunica gătește și cântă.",
+   [
+    "Bunica gătește dar.",
+    "Bunica și."
+   ],
+   "Spunem o singură dată bunica și legăm cu și.",
+   "👵"
+  ],
+  [
+   "Cum unim? Pisica mănâncă. Pisica doarme.",
+   "Pisica mănâncă și doarme.",
+   [
+    "Pisica și doarme mănâncă.",
+    "Mănâncă pisica și."
+   ],
+   "Legăm cu și.",
+   "🐱"
+  ],
+  [
+   "Cum unim? Ana are o minge. Dan are o minge.",
+   "Ana și Dan au câte o minge.",
+   [
+    "Ana are și Dan.",
+    "Și Ana minge."
+   ],
+   "Legăm cele două nume cu și.",
+   "⚽"
+  ],
+  [
+   "Completează: Copiii se dau cu sania ___ deal.",
+   "pe",
+   [
+    "în",
+    "sub"
+   ],
+   "Pe deal.",
+   "🛷"
+  ],
+  [
+   "Completează: Cartea este ___ masă.",
+   "pe",
+   [
+    "la",
+    "din"
+   ],
+   "Cartea este pe masă.",
+   "📕"
+  ],
+  [
+   "Completează: Mingea a căzut ___ pat.",
+   "sub",
+   [
+    "pe",
+    "din"
+   ],
+   "Mingea e sub pat.",
+   "⚽"
+  ],
+  [
+   "Completează: Peștele înoată ___ acvariu.",
+   "în",
+   [
+    "pe",
+    "sub"
+   ],
+   "În acvariu.",
+   "🐠"
+  ],
+  [
+   "Completează: Ana merge ___ școală.",
+   "la",
+   [
+    "pe",
+    "sub"
+   ],
+   "Ana merge la școală.",
+   "🏫"
+  ],
+  [
+   "Ce propoziție se potrivește?",
+   "Pompierul stinge focul.",
+   [
+    "Pompierul gătește.",
+    "Pompierul doarme."
+   ],
+   "Pompierul stinge focul.",
+   "🧑‍🚒🔥"
+  ],
+  [
+   "Ce propoziție se potrivește?",
+   "Doctorița îngrijește bolnavul.",
+   [
+    "Doctorița înoată.",
+    "Doctorița cântă la tobă."
+   ],
+   "Doctorița îngrijește bolnavii.",
+   "👩‍⚕️🤒"
+  ],
+  [
+   "Ce propoziție se potrivește?",
+   "Bucătarul gătește supă.",
+   [
+    "Bucătarul zboară.",
+    "Bucătarul doarme."
+   ],
+   "Bucătarul gătește.",
+   "👨‍🍳🍲"
+  ],
+  [
+   "Ce propoziție se potrivește?",
+   "Fermiera culege porumb.",
+   [
+    "Fermiera zboară.",
+    "Fermiera înoată."
+   ],
+   "Fermiera culege.",
+   "👩‍🌾🌽"
+  ],
+  [
+   "„Rața înoată pe lac” spune mai multe decât „Rața înoată”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Spune și unde.",
+   "🦆"
+  ],
+  [
+   "În „Melcul merge încet”, încet spune unde.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Încet spune cum.",
+   "🐌"
+  ],
+  [
+   "Cuvântul „și” poate lega două propoziții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ana cântă și dansează.",
+   "🔗"
+  ],
+  [
+   "„Bunica gătește dar.” este o propoziție bună.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Corect: Bunica gătește și cântă.",
+   "👵"
+  ],
+  [
+   "„Pentru că” spune motivul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Luăm umbrela pentru că plouă.",
+   "☂️"
+  ],
+  [
+   "Ce adaugi ca propoziția să spună mai multe? Câinele latră...",
+   "la poștaș",
+   [
+    "câinele",
+    "latră"
+   ],
+   "Adăugăm la cine latră.",
+   "🐕"
+  ],
+  [
+   "Ce adaugi ca propoziția să spună mai multe? Fetița pictează...",
+   "un curcubeu",
+   [
+    "fetița",
+    "pictează"
+   ],
+   "Adăugăm ce pictează.",
+   "🌈"
+  ],
+  [
+   "Ce adaugi ca propoziția să spună mai multe? Băiatul mănâncă...",
+   "o banană",
+   [
+    "băiatul",
+    "mănâncă"
+   ],
+   "Adăugăm ce mănâncă.",
+   "🍌"
+  ],
+  [
+   "Ce adaugi ca propoziția să spună mai multe? Bunicul citește...",
+   "ziarul",
+   [
+    "bunicul",
+    "citește"
+   ],
+   "Adăugăm ce citește.",
+   "📰"
+  ],
+  [
+   "Completează: Mama pune florile ___ vază.",
+   "în",
+   [
+    "sub",
+    "pe"
+   ],
+   "Florile stau în vază.",
+   "💐"
+  ],
+  [
+   "Completează: Pisica se ascunde ___ pat.",
+   "sub",
+   [
+    "din",
+    "la"
+   ],
+   "Pisica e sub pat.",
+   "🐱"
+  ],
+  [
+   "Care propoziție spune și cu cine?",
+   "Dan se joacă cu sora lui.",
+   [
+    "Dan se joacă afară.",
+    "Dan se joacă."
+   ],
+   "Cu sora lui spune cu cine.",
+   "👦👧"
+  ],
+  [
+   "Ce cuvânt leagă? Ioana citește, ___ Radu desenează.",
+   "iar",
+   [
+    "pentru că",
+    "apoi"
+   ],
+   "Iar arată ce face celălalt.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt adaugi ca să spui unde? Fluturele stă ___.",
+   "pe floare",
+   [
+    "liniștit",
+    "acum"
+   ],
+   "Pe floare spune unde.",
+   "🦋"
+  ]
+ ],
+ "greu": [
+  [
+   "Care propoziție se potrivește cel mai bine?",
+   "Fetița se joacă cu cățelul în parc.",
+   [
+    "Fetița se joacă.",
+    "Cățelul doarme acasă."
+   ],
+   "Spune cine, ce face, cu cine și unde.",
+   "👧🐶⚽🌳"
+  ],
+  [
+   "Care propoziție se potrivește cel mai bine?",
+   "Băiatul merge cu bicicleta prin parc.",
+   [
+    "Băiatul merge.",
+    "Băiatul doarme în parc."
+   ],
+   "Spune cine, ce face, cu ce și unde.",
+   "👦🚲🌳"
+  ],
+  [
+   "Care propoziție se potrivește cel mai bine?",
+   "Bunica coace o plăcintă în cuptor.",
+   [
+    "Bunica mănâncă înghețată.",
+    "Bunica doarme."
+   ],
+   "Spune cine, ce face și unde.",
+   "👵🥧🔥"
+  ],
+  [
+   "Care propoziție se potrivește cel mai bine?",
+   "Ursul prinde un pește în râu.",
+   [
+    "Ursul mănâncă miere.",
+    "Peștele prinde ursul."
+   ],
+   "Spune cine, ce face și unde.",
+   "🐻🐟🏞️"
+  ],
+  [
+   "Care propoziție se potrivește cel mai bine?",
+   "Copilul face un om de zăpadă.",
+   [
+    "Copilul înoată în mare.",
+    "Omul de zăpadă face un copil."
+   ],
+   "Copilul face omul de zăpadă.",
+   "🧒⛄❄️"
+  ],
+  [
+   "Care propoziție NU se potrivește cu imaginea?",
+   "Pisica citește o carte.",
+   [
+    "Pisica se joacă cu ghemul.",
+    "Pisica are un ghem."
+   ],
+   "În imagine, pisica are un ghem.",
+   "🐱🧶"
+  ],
+  [
+   "Care propoziție NU se potrivește cu imaginea?",
+   "Pasărea înoată în lac.",
+   [
+    "Pasărea stă în cuib.",
+    "Pasărea are un cuib."
+   ],
+   "Pasărea e în cuib.",
+   "🐦🪺"
+  ],
+  [
+   "Care propoziție NU se potrivește cu imaginea?",
+   "Tata zboară cu avionul.",
+   [
+    "Tata are o mașină.",
+    "Tata merge cu mașina."
+   ],
+   "În imagine e o mașină.",
+   "👨🚗"
+  ],
+  [
+   "Ce cuvânt leagă cel mai bine? Ana e bolnavă, ___ nu merge la școală.",
+   "deci",
+   [
+    "și",
+    "dar"
+   ],
+   "Deci spune ce urmează din asta.",
+   "🤒"
+  ],
+  [
+   "Ce cuvânt leagă cel mai bine? Îmi place înghețata, ___ e prea rece azi.",
+   "dar",
+   [
+    "pentru că",
+    "și"
+   ],
+   "Dar arată ceva diferit.",
+   "🍦"
+  ],
+  [
+   "Ce cuvânt leagă cel mai bine? Mă îmbrac gros ___ e frig.",
+   "pentru că",
+   [
+    "dar",
+    "apoi"
+   ],
+   "Pentru că spune motivul.",
+   "🧥"
+  ],
+  [
+   "Ce cuvânt leagă cel mai bine? Ne trezim, ___ ne spălăm.",
+   "apoi",
+   [
+    "dar",
+    "pentru că"
+   ],
+   "Apoi spune ce urmează.",
+   "⏰"
+  ],
+  [
+   "Ce cuvânt leagă cel mai bine? Dan aleargă ___ sare.",
+   "și",
+   [
+    "dar",
+    "pentru că"
+   ],
+   "Face amândouă: și.",
+   "🏃"
+  ],
+  [
+   "Ce cuvânt leagă cel mai bine? Am căzut, ___ nu m-am lovit.",
+   "dar",
+   [
+    "și",
+    "pentru că"
+   ],
+   "Dar arată ceva neașteptat.",
+   "🤸"
+  ],
+  [
+   "Cum unim cel mai bine? Ploua. Am luat umbrela.",
+   "Am luat umbrela pentru că ploua.",
+   [
+    "Am luat umbrela dar ploua.",
+    "Ploua și umbrela."
+   ],
+   "Ploaia e motivul.",
+   "☂️"
+  ],
+  [
+   "Cum unim cel mai bine? Am mâncat. Am spălat vasele.",
+   "Am mâncat, apoi am spălat vasele.",
+   [
+    "Am mâncat pentru că am spălat vasele.",
+    "Am mâncat dar vasele."
+   ],
+   "Întâi mâncăm, apoi spălăm.",
+   "🍽️"
+  ],
+  [
+   "Cum unim cel mai bine? Mara cântă. Ioana cântă.",
+   "Mara și Ioana cântă.",
+   [
+    "Mara cântă dar Ioana.",
+    "Cântă Mara Ioana."
+   ],
+   "Legăm numele cu și.",
+   "🎤"
+  ],
+  [
+   "Cum unim cel mai bine? Vreau afară. Plouă.",
+   "Vreau afară, dar plouă.",
+   [
+    "Vreau afară pentru că plouă.",
+    "Plouă și vreau."
+   ],
+   "Ploaia ne încurcă: dar.",
+   "🌧️"
+  ],
+  [
+   "Ce greșește propoziția „Peștele zboară în copac”?",
+   "peștele nu zboară",
+   [
+    "e prea scurtă",
+    "n-are cuvinte"
+   ],
+   "Peștele înoată, nu zboară.",
+   "🐟"
+  ],
+  [
+   "Ce greșește propoziția „Vaca latră la lună”?",
+   "vaca nu latră",
+   [
+    "e prea lungă",
+    "e o întrebare"
+   ],
+   "Câinele latră, vaca mugește.",
+   "🐄"
+  ],
+  [
+   "Ce greșește propoziția „Masa citește o carte”?",
+   "masa nu citește",
+   [
+    "e prea lungă",
+    "nu are ultimul cuvânt"
+   ],
+   "Masa e un obiect, nu citește.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt lipsește ca să aibă înțeles? ___ ciugulește semințe.",
+   "Vrabia",
+   [
+    "Vaca",
+    "Peștele"
+   ],
+   "Vrabia ciugulește.",
+   "🐦"
+  ],
+  [
+   "Ce cuvânt lipsește ca să aibă înțeles? Pompierul ___ focul.",
+   "stinge",
+   [
+    "aprinde",
+    "mănâncă"
+   ],
+   "Pompierul stinge focul.",
+   "🧑‍🚒"
+  ],
+  [
+   "Ce cuvânt lipsește ca să aibă înțeles? Ana ___ florile cu stropitoarea.",
+   "udă",
+   [
+    "taie",
+    "mănâncă"
+   ],
+   "Cu stropitoarea udăm.",
+   "🚿"
+  ],
+  [
+   "Ce cuvânt lipsește ca să aibă înțeles? Copiii se dau pe gheață cu ___.",
+   "patinele",
+   [
+    "bicicleta",
+    "barca"
+   ],
+   "Pe gheață patinăm.",
+   "⛸️"
+  ],
+  [
+   "Ce cuvânt lipsește ca să aibă înțeles? Bunicul taie lemne cu ___.",
+   "toporul",
+   [
+    "lingura",
+    "pieptenele"
+   ],
+   "Lemnele se taie cu toporul.",
+   "🪓"
+  ],
+  [
+   "Ce propoziție spune cine, ce face, unde și când?",
+   "Ana merge la școală dimineața.",
+   [
+    "Ana merge.",
+    "Ana merge la școală."
+   ],
+   "Dimineața spune când.",
+   "🎒"
+  ],
+  [
+   "Ce propoziție spune cine, ce face, unde și când?",
+   "Copiii se joacă în parc după ore.",
+   [
+    "Copiii se joacă.",
+    "Copiii se joacă în parc."
+   ],
+   "După ore spune când.",
+   "🛝"
+  ],
+  [
+   "Ce întrebare ne ajută să adăugăm locul?",
+   "Unde?",
+   [
+    "Cine?",
+    "Ce face?"
+   ],
+   "Unde? ne dă locul.",
+   "📍"
+  ],
+  [
+   "Ce întrebare ne ajută să adăugăm felul?",
+   "Cum?",
+   [
+    "Cine?",
+    "Unde?"
+   ],
+   "Cum? ne dă felul.",
+   "❓"
+  ],
+  [
+   "Ce întrebare ne ajută să adăugăm momentul?",
+   "Când?",
+   [
+    "Cine?",
+    "Cum?"
+   ],
+   "Când? ne dă momentul.",
+   "⏰"
+  ],
+  [
+   "Pentru ce întrebare e răspunsul „cu bicicleta”?",
+   "Cu ce merge?",
+   [
+    "Unde merge?",
+    "Când merge?"
+   ],
+   "Cu bicicleta spune cu ce.",
+   "🚲"
+  ],
+  [
+   "Pentru ce întrebare e răspunsul „în pădure”?",
+   "Unde se plimbă?",
+   [
+    "Cum se plimbă?",
+    "Când se plimbă?"
+   ],
+   "În pădure e locul.",
+   "🌲"
+  ],
+  [
+   "Pentru ce întrebare e răspunsul „seara”?",
+   "Când citește?",
+   [
+    "Unde citește?",
+    "Cum citește?"
+   ],
+   "Seara e momentul.",
+   "🌙"
+  ],
+  [
+   "Care propoziție are și „cine”, și „ce face”, și „cum”?",
+   "Bunicul merge încet.",
+   [
+    "Bunicul merge la piață.",
+    "Bunicul."
+   ],
+   "Încet spune cum.",
+   "👴"
+  ],
+  [
+   "Care propoziție are și „cine”, și „ce face”, și „unde”?",
+   "Lia înoată în piscină.",
+   [
+    "Lia înoată repede.",
+    "Lia înoată."
+   ],
+   "În piscină spune unde.",
+   "🏊"
+  ],
+  [
+   "Imagine: un copil udă o floare, apoi floarea crește. Ce propoziție unește?",
+   "Copilul udă floarea, apoi ea crește.",
+   [
+    "Floarea udă copilul.",
+    "Copilul crește floarea și."
+   ],
+   "Folosim apoi.",
+   "🌱🌷"
+  ],
+  [
+   "Imagine: un copil plânge, mama îl îmbrățișează. Ce propoziție unește?",
+   "Copilul plânge și mama îl îmbrățișează.",
+   [
+    "Mama plânge copilul.",
+    "Copilul îmbrățișează plânge."
+   ],
+   "Folosim și.",
+   "😢🤗"
+  ],
+  [
+   "„Ana e bolnavă, deci nu merge la școală” e corect legată.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Deci arată ce urmează.",
+   "🤒"
+  ],
+  [
+   "„Am luat umbrela dar ploua” e cel mai bine spus.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mai bine: pentru că ploua.",
+   "☂️"
+  ],
+  [
+   "„Mara și Ioana cântă” unește două propoziții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mara cântă. Ioana cântă.",
+   "🎤"
+  ],
+  [
+   "„Vaca latră la lună” are înțeles potrivit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vaca nu latră.",
+   "🐄"
+  ],
+  [
+   "Putem spune mai multe despre o imagine cu unde, cum, când.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa propoziția spune mai mult.",
+   "🖼️"
+  ],
+  [
+   "„Pompierul aprinde focul” se potrivește cu imaginea unui pompier la lucru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pompierul stinge focul.",
+   "🧑‍🚒"
+  ],
+  [
+   "Ce propoziție e cea mai bogată?",
+   "Pisica albă doarme liniștită pe pernă.",
+   [
+    "Pisica doarme pe pernă.",
+    "Pisica doarme."
+   ],
+   "Spune cum e, ce face, cum și unde.",
+   "🐱"
+  ],
+  [
+   "Ce propoziție e cea mai bogată?",
+   "Bunicul meu citește ziarul în grădină.",
+   [
+    "Bunicul citește ziarul.",
+    "Bunicul citește."
+   ],
+   "Spune al cui, ce citește și unde.",
+   "👴"
+  ],
+  [
+   "Ce propoziție e cea mai bogată?",
+   "Copiii veseli cântă frumos la serbare.",
+   [
+    "Copiii cântă la serbare.",
+    "Copiii cântă."
+   ],
+   "Spune cum sunt, cum cântă și unde.",
+   "🎤"
+  ],
+  [
+   "Alege începutul potrivit: ___ zboară din floare în floare.",
+   "Fluturele",
+   [
+    "Melcul",
+    "Peștele"
+   ],
+   "Fluturele zboară din floare în floare.",
+   "🦋"
+  ],
+  [
+   "Alege sfârșitul potrivit: Ploaia udă...",
+   "grădina",
+   [
+    "soarele",
+    "masa din casă"
+   ],
+   "Ploaia udă grădina.",
+   "🌧️"
+  ],
+  [
+   "Alege sfârșitul potrivit: Veverița adună...",
+   "alune",
+   [
+    "pietre",
+    "zăpadă"
+   ],
+   "Veverița adună alune.",
+   "🐿️"
+  ],
+  [
+   "Alege sfârșitul potrivit: Doctorul îngrijește...",
+   "bolnavii",
+   [
+    "mașinile",
+    "florile din pădure"
+   ],
+   "Doctorul îngrijește bolnavii.",
+   "🩺"
+  ],
+  [
+   "Alege începutul potrivit: ___ aduce scrisori.",
+   "Poștașul",
+   [
+    "Brutarul",
+    "Pompierul"
+   ],
+   "Poștașul aduce scrisori.",
+   "📮"
+  ],
+  [
+   "Alege sfârșitul potrivit: Brutarul coace...",
+   "pâine",
+   [
+    "pantofi",
+    "scrisori"
+   ],
+   "Brutarul coace pâine.",
+   "🍞"
+  ],
+  [
+   "Ce cuvânt leagă cel mai bine? Bogdan e obosit, ___ se culcă devreme.",
+   "deci",
+   [
+    "dar",
+    "și nici"
+   ],
+   "Deci arată ce urmează.",
+   "😴"
+  ],
+  [
+   "Care propoziție spune și cu cine?",
+   "Mara merge la piață cu bunica.",
+   [
+    "Mara merge la piață.",
+    "Mara merge."
+   ],
+   "Cu bunica spune cu cine.",
+   "👧👵"
+  ]
+ ]
+}

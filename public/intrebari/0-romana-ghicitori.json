@@ -1,0 +1,1655 @@
+{
+ "id": "0-romana-ghicitori",
+ "titlu": "Ghicitori: descoperim mesajul ascuns",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Are mustăți, prinde șoareci și toarce. Ce este?",
+   "pisica",
+   [
+    "câinele",
+    "vaca"
+   ],
+   "Pisica toarce și prinde șoareci.",
+   "🎁"
+  ],
+  [
+   "Latră și păzește casa. Ce este?",
+   "câinele",
+   [
+    "pisica",
+    "oaia"
+   ],
+   "Câinele latră și păzește.",
+   "🎁"
+  ],
+  [
+   "Face muu și ne dă lapte. Ce este?",
+   "vaca",
+   [
+    "oaia",
+    "găina"
+   ],
+   "Vaca face muu.",
+   "🎁"
+  ],
+  [
+   "Face ouă și cotcodăcește. Ce este?",
+   "găina",
+   [
+    "rața",
+    "vaca"
+   ],
+   "Găina face ouă.",
+   "🎁"
+  ],
+  [
+   "Are urechi lungi și mănâncă morcovi. Cine este?",
+   "iepurele",
+   [
+    "ursul",
+    "vulpea"
+   ],
+   "Iepurele are urechi lungi.",
+   "🎁"
+  ],
+  [
+   "Are trompă lungă și urechi mari. Ce este?",
+   "elefantul",
+   [
+    "girafa",
+    "ursul"
+   ],
+   "Elefantul are trompă.",
+   "🎁"
+  ],
+  [
+   "Are gâtul foarte lung și mănâncă frunze din copaci înalți. Cine este?",
+   "girafa",
+   [
+    "elefantul",
+    "leul"
+   ],
+   "Girafa are gâtul lung.",
+   "🎁"
+  ],
+  [
+   "Are coadă roșcată și e șireată. Cine este?",
+   "vulpea",
+   [
+    "lupul",
+    "ursul"
+   ],
+   "Vulpea e roșcată și șireată.",
+   "🎁"
+  ],
+  [
+   "Iubește mierea și doarme iarna. Cine este?",
+   "ursul",
+   [
+    "lupul",
+    "iepurele"
+   ],
+   "Ursul iubește mierea.",
+   "🎁"
+  ],
+  [
+   "Face oac-oac și sare în lac. Cine este?",
+   "broasca",
+   [
+    "rața",
+    "peștele"
+   ],
+   "Broasca face oac-oac.",
+   "🎁"
+  ],
+  [
+   "Face mac-mac și înoată pe lac. Cine este?",
+   "rața",
+   [
+    "găina",
+    "broasca"
+   ],
+   "Rața face mac-mac.",
+   "🎁"
+  ],
+  [
+   "Înoată în apă și are solzi. Ce este?",
+   "peștele",
+   [
+    "pisica",
+    "pasărea"
+   ],
+   "Peștele are solzi și înoată.",
+   "🎁"
+  ],
+  [
+   "Face miere și bâzâie. Ce este?",
+   "albina",
+   [
+    "musca",
+    "fluturele"
+   ],
+   "Albina face miere.",
+   "🎁"
+  ],
+  [
+   "Are aripi colorate și zboară din floare în floare. Ce este?",
+   "fluturele",
+   [
+    "albina",
+    "vrabia"
+   ],
+   "Fluturele are aripi colorate.",
+   "🎁"
+  ],
+  [
+   "Căsuța în spinare o port, încet merg. Cine sunt?",
+   "melcul",
+   [
+    "iepurele",
+    "vrabia"
+   ],
+   "Melcul își poartă căsuța.",
+   "🎁"
+  ],
+  [
+   "E rotundă, sare și ne jucăm cu ea. Ce este?",
+   "mingea",
+   [
+    "cartea",
+    "perna"
+   ],
+   "Mingea e rotundă și sare.",
+   "🎁"
+  ],
+  [
+   "Are pagini cu povești. Ce este?",
+   "cartea",
+   [
+    "creionul",
+    "mingea"
+   ],
+   "Cartea are pagini.",
+   "🎁"
+  ],
+  [
+   "Scriem cu el și are mină. Ce este?",
+   "creionul",
+   [
+    "radiera",
+    "rigla"
+   ],
+   "Creionul scrie.",
+   "🎁"
+  ],
+  [
+   "Șterge ce am greșit cu creionul. Ce este?",
+   "radiera",
+   [
+    "ascuțitoarea",
+    "caietul"
+   ],
+   "Radiera șterge.",
+   "🎁"
+  ],
+  [
+   "Ne apără de ploaie, o deschidem deasupra capului. Ce este?",
+   "umbrela",
+   [
+    "pălăria",
+    "geaca"
+   ],
+   "Umbrela ne apără de ploaie.",
+   "🎁"
+  ],
+  [
+   "Strălucește ziua pe cer și ne încălzește. Ce este?",
+   "soarele",
+   [
+    "luna",
+    "becul"
+   ],
+   "Soarele ne încălzește.",
+   "🎁"
+  ],
+  [
+   "Strălucește noaptea pe cer. Ce este?",
+   "luna",
+   [
+    "soarele",
+    "curcubeul"
+   ],
+   "Luna e pe cer noaptea.",
+   "🎁"
+  ],
+  [
+   "Picură din nori și udă florile. Ce este?",
+   "ploaia",
+   [
+    "vântul",
+    "zăpada"
+   ],
+   "Ploaia cade din nori.",
+   "🎁"
+  ],
+  [
+   "Albă și rece, cade iarna din cer. Ce este?",
+   "zăpada",
+   [
+    "ploaia",
+    "frunza"
+   ],
+   "Zăpada e albă și rece.",
+   "🎁"
+  ],
+  [
+   "Are patru roți și claxon. Ce este?",
+   "mașina",
+   [
+    "bicicleta",
+    "avionul"
+   ],
+   "Mașina are patru roți.",
+   "🎁"
+  ],
+  [
+   "Are două roți și pedale. Ce este?",
+   "bicicleta",
+   [
+    "mașina",
+    "trenul"
+   ],
+   "Bicicleta are pedale.",
+   "🎁"
+  ],
+  [
+   "Zboară sus pe cer și are aripi mari, dar nu e pasăre. Ce este?",
+   "avionul",
+   [
+    "trenul",
+    "vaporul"
+   ],
+   "Avionul zboară.",
+   "🎁"
+  ],
+  [
+   "E galbenă, lungă și o curățăm de coajă. Ce este?",
+   "banana",
+   [
+    "mărul",
+    "strugurele"
+   ],
+   "Banana e galbenă și lungă.",
+   "🎁"
+  ],
+  [
+   "E roșu, rotund și crește în pom. Ce este?",
+   "mărul",
+   [
+    "morcovul",
+    "castravetele"
+   ],
+   "Mărul e roșu și rotund.",
+   "🎁"
+  ],
+  [
+   "E portocaliu, lung și crește în pământ. Ce este?",
+   "morcovul",
+   [
+    "mărul",
+    "banana"
+   ],
+   "Morcovul crește în pământ.",
+   "🎁"
+  ],
+  [
+   "Are patru picioare, dar nu merge; pe ea mâncăm. Ce este?",
+   "masa",
+   [
+    "câinele",
+    "patul"
+   ],
+   "Masa are patru picioare.",
+   "🎁"
+  ],
+  [
+   "Pe el dormim noaptea. Ce este?",
+   "patul",
+   [
+    "dulapul",
+    "scaunul"
+   ],
+   "Dormim în pat.",
+   "🎁"
+  ],
+  [
+   "Ne arată ora și face tic-tac. Ce este?",
+   "ceasul",
+   [
+    "telefonul",
+    "radioul"
+   ],
+   "Ceasul face tic-tac.",
+   "🎁"
+  ],
+  [
+   "Dinți are, dar nu mușcă; prin păr trece. Ce este?",
+   "pieptenele",
+   [
+    "foarfeca",
+    "periuța"
+   ],
+   "Pieptenele are dinți.",
+   "🎁"
+  ],
+  [
+   "Ne curăță dinții dimineața și seara. Ce este?",
+   "periuța de dinți",
+   [
+    "pieptenele",
+    "lingura"
+   ],
+   "Periuța curăță dinții.",
+   "🎁"
+  ],
+  [
+   "Cu ea tăiem hârtia. Ce este?",
+   "foarfeca",
+   [
+    "radiera",
+    "lipiciul"
+   ],
+   "Foarfeca taie.",
+   "🎁"
+  ],
+  [
+   "Cu ea mâncăm supa. Ce este?",
+   "lingura",
+   [
+    "furculița",
+    "cuțitul"
+   ],
+   "Supa se mănâncă cu lingura.",
+   "🎁"
+  ],
+  [
+   "În el ducem cărțile la școală. Ce este?",
+   "ghiozdanul",
+   [
+    "coșul",
+    "dulapul"
+   ],
+   "Ghiozdanul e pentru școală.",
+   "🎁"
+  ],
+  [
+   "Cântă cucurigu dimineața. Cine este?",
+   "cocoșul",
+   [
+    "găina",
+    "rața"
+   ],
+   "Cocoșul cântă cucurigu.",
+   "🎁"
+  ],
+  [
+   "Face bee și ne dă lână. Cine este?",
+   "oaia",
+   [
+    "vaca",
+    "capra"
+   ],
+   "Oaia ne dă lână.",
+   "🎁"
+  ],
+  [
+   "Rotundă, sare, ne jucăm cu ea în curte. Ce e în cutiuță?",
+   "mingea",
+   [
+    "cartea",
+    "perna"
+   ],
+   "Mingea e rotundă și sare.",
+   "🎁"
+  ],
+  [
+   "Moale, o punem sub cap când dormim. Ce e în cutiuță?",
+   "perna",
+   [
+    "mingea",
+    "ghiozdanul"
+   ],
+   "Perna e moale.",
+   "🎁"
+  ],
+  [
+   "Are vârf ascuțit și colorează. Ce e în cutiuță?",
+   "creionul colorat",
+   [
+    "mingea",
+    "lingura"
+   ],
+   "Creionul colorat are vârf.",
+   "🎁"
+  ],
+  [
+   "Ce întrebare ne ajută să ghicim un lucru ascuns?",
+   "Ce formă are?",
+   [
+    "Cum te cheamă?",
+    "Cât e ceasul?"
+   ],
+   "Forma ne dă un indiciu.",
+   "❓"
+  ],
+  [
+   "Ce ascultăm la o ghicitoare?",
+   "toate indiciile",
+   [
+    "doar primul cuvânt",
+    "nimic"
+   ],
+   "Ascultăm toate indiciile.",
+   "👂"
+  ],
+  [
+   "Cum răspundem la o ghicitoare?",
+   "Este...",
+   [
+    "Pleacă!",
+    "Nu știu și gata."
+   ],
+   "Răspundem: Este...",
+   "💬"
+  ],
+  [
+   "Ghicitoarea descrie un lucru fără să-i spună numele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Numele trebuie să-l ghicim.",
+   "🎁"
+  ],
+  [
+   "„Are mustăți și toarce” descrie un câine.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Descrie o pisică.",
+   "🐱"
+  ],
+  [
+   "„Picură din nori” descrie ploaia.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ploaia picură din nori.",
+   "🌧️"
+  ],
+  [
+   "„Face muu” descrie o oaie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Muu face vaca.",
+   "🐮"
+  ],
+  [
+   "La ghicitoare ascultăm toate indiciile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Indiciile ne ajută să ghicim.",
+   "👂"
+  ],
+  [
+   "Are coadă lungă, e mic, fuge de pisică. Cine este?",
+   "șoricelul",
+   [
+    "câinele",
+    "iepurele"
+   ],
+   "Șoricelul fuge de pisică.",
+   "🎁"
+  ],
+  [
+   "Are țepi pe spate și e mic. Cine este?",
+   "ariciul",
+   [
+    "iepurele",
+    "melcul"
+   ],
+   "Ariciul are țepi.",
+   "🎁"
+  ],
+  [
+   "Sare din creangă în creangă și strânge alune. Cine este?",
+   "veverița",
+   [
+    "ariciul",
+    "ursul"
+   ],
+   "Veverița strânge alune.",
+   "🎁"
+  ],
+  [
+   "Are coamă și e regele animalelor. Cine este?",
+   "leul",
+   [
+    "lupul",
+    "tigrul"
+   ],
+   "Leul are coamă.",
+   "🎁"
+  ],
+  [
+   "Cântă cri-cri în iarbă, vara. Cine este?",
+   "greierele",
+   [
+    "albina",
+    "broasca"
+   ],
+   "Greierele face cri-cri.",
+   "🎁"
+  ]
+ ],
+ "normal": [
+  [
+   "Ziua strălucește sus pe cer, ne încălzește și ne luminează. Ce este?",
+   "soarele",
+   [
+    "luna",
+    "becul"
+   ],
+   "Soarele ne încălzește ziua.",
+   "🎁"
+  ],
+  [
+   "Are pagini și coperți, dar nu e caiet; ne spune povești. Ce este?",
+   "cartea",
+   [
+    "ghiozdanul",
+    "tabla"
+   ],
+   "Cartea ne spune povești.",
+   "🎁"
+  ],
+  [
+   "Are dinți, dar nu mănâncă; taie lemnul. Ce este?",
+   "fierăstrăul",
+   [
+    "pieptenele",
+    "furculița"
+   ],
+   "Fierăstrăul are dinți și taie.",
+   "🎁"
+  ],
+  [
+   "Are ac, dar nu coase; ne arată ora. Ce este?",
+   "ceasul",
+   [
+    "foarfeca",
+    "ariciul"
+   ],
+   "Ceasul are ace care arată ora.",
+   "🎁"
+  ],
+  [
+   "Are țepi, dar nu e arici; are o floare frumoasă și parfumată. Ce este?",
+   "trandafirul",
+   [
+    "ghiocelul",
+    "laleaua"
+   ],
+   "Trandafirul are spini.",
+   "🎁"
+  ],
+  [
+   "Cade toamna din copac, galbenă sau roșie. Ce este?",
+   "frunza",
+   [
+    "zăpada",
+    "ploaia"
+   ],
+   "Frunzele cad toamna.",
+   "🎁"
+  ],
+  [
+   "Iarna e alb, cu nas de morcov, și se topește la soare. Ce este?",
+   "omul de zăpadă",
+   [
+    "sania",
+    "bradul"
+   ],
+   "Omul de zăpadă are nas de morcov.",
+   "🎁"
+  ],
+  [
+   "Iarna e împodobit cu globuri și luminițe. Ce este?",
+   "bradul",
+   [
+    "omul de zăpadă",
+    "sania"
+   ],
+   "Bradul de Crăciun e împodobit.",
+   "🎁"
+  ],
+  [
+   "Iarna alunecă la vale cu copiii pe ea. Ce este?",
+   "sania",
+   [
+    "bicicleta",
+    "barca"
+   ],
+   "Sania alunecă pe zăpadă.",
+   "🎁"
+  ],
+  [
+   "Are șapte culori și apare după ploaie. Ce este?",
+   "curcubeul",
+   [
+    "soarele",
+    "norul"
+   ],
+   "Curcubeul are șapte culori.",
+   "🎁"
+  ],
+  [
+   "E alb și pufos, plutește pe cer și aduce ploaie. Ce este?",
+   "norul",
+   [
+    "fumul",
+    "zăpada"
+   ],
+   "Norii aduc ploaia.",
+   "🎁"
+  ],
+  [
+   "Nu-l vedem, dar îl simțim; mișcă frunzele. Ce este?",
+   "vântul",
+   [
+    "soarele",
+    "ploaia"
+   ],
+   "Vântul mișcă frunzele.",
+   "🎁"
+  ],
+  [
+   "Merge pe șine și face ciu-ciu. Ce este?",
+   "trenul",
+   [
+    "mașina",
+    "avionul"
+   ],
+   "Trenul merge pe șine.",
+   "🎁"
+  ],
+  [
+   "Plutește pe apă și duce oameni. Ce este?",
+   "vaporul",
+   [
+    "trenul",
+    "avionul"
+   ],
+   "Vaporul plutește pe apă.",
+   "🎁"
+  ],
+  [
+   "Are lumini roșu, galben și verde la intersecție. Ce este?",
+   "semaforul",
+   [
+    "farul",
+    "becul"
+   ],
+   "Semaforul are trei culori.",
+   "🎁"
+  ],
+  [
+   "Poartă o bonetă albă și gătește la restaurant. Cine este?",
+   "bucătarul",
+   [
+    "doctorul",
+    "poștașul"
+   ],
+   "Bucătarul gătește.",
+   "🎁"
+  ],
+  [
+   "Ne îngrijește când suntem bolnavi. Cine este?",
+   "doctorul",
+   [
+    "brutarul",
+    "pompierul"
+   ],
+   "Doctorul ne vindecă.",
+   "🎁"
+  ],
+  [
+   "Stinge focul cu furtunul. Cine este?",
+   "pompierul",
+   [
+    "polițistul",
+    "bucătarul"
+   ],
+   "Pompierul stinge focul.",
+   "🎁"
+  ],
+  [
+   "Face pâine în fiecare dimineață. Cine este?",
+   "brutarul",
+   [
+    "doctorul",
+    "croitorul"
+   ],
+   "Brutarul face pâine.",
+   "🎁"
+  ],
+  [
+   "Ne aduce scrisori și colete. Cine este?",
+   "poștașul",
+   [
+    "brutarul",
+    "pilotul"
+   ],
+   "Poștașul aduce scrisori.",
+   "🎁"
+  ],
+  [
+   "Are cioc lung și bate în scoarța copacului. Cine este?",
+   "ciocănitoarea",
+   [
+    "vrabia",
+    "rața"
+   ],
+   "Ciocănitoarea bate în copac.",
+   "🎁"
+  ],
+  [
+   "Cântă noaptea, are ochi mari și rotunzi. Cine este?",
+   "bufnița",
+   [
+    "cocoșul",
+    "vrabia"
+   ],
+   "Bufnița vede noaptea.",
+   "🎁"
+  ],
+  [
+   "Pleacă toamna în țările calde și se întoarce primăvara. Cine este?",
+   "rândunica",
+   [
+    "vrabia",
+    "cioara"
+   ],
+   "Rândunica e pasăre călătoare.",
+   "🎁"
+  ],
+  [
+   "E verde, sare și orăcăie. Cine este?",
+   "broasca",
+   [
+    "șopârla",
+    "lăcusta"
+   ],
+   "Broasca orăcăie.",
+   "🎁"
+  ],
+  [
+   "E dungat alb cu negru, ca un cal. Ce este?",
+   "zebra",
+   [
+    "tigrul",
+    "girafa"
+   ],
+   "Zebra are dungi.",
+   "🎁"
+  ],
+  [
+   "E mare și cenușiu, are colți și trompă. Cine este?",
+   "elefantul",
+   [
+    "hipopotamul",
+    "rinocerul"
+   ],
+   "Elefantul are trompă.",
+   "🎁"
+  ],
+  [
+   "Are cocoașă și merge prin deșert. Cine este?",
+   "cămila",
+   [
+    "calul",
+    "girafa"
+   ],
+   "Cămila trăiește în deșert.",
+   "🎁"
+  ],
+  [
+   "E portocaliu cu dungi negre și e o pisică mare. Cine este?",
+   "tigrul",
+   [
+    "leul",
+    "vulpea"
+   ],
+   "Tigrul are dungi.",
+   "🎁"
+  ],
+  [
+   "Are clești, merge înapoi și trăiește în apă. Ce este?",
+   "racul",
+   [
+    "peștele",
+    "melcul"
+   ],
+   "Racul are clești.",
+   "🎁"
+  ],
+  [
+   "E verde pe dinafară, roșu înăuntru, cu semințe negre. Ce este?",
+   "pepenele roșu",
+   [
+    "castravetele",
+    "ardeiul"
+   ],
+   "Pepenele e roșu înăuntru.",
+   "🎁"
+  ],
+  [
+   "E mic, roșu, cu semințe pe el, și crește la pământ. Ce este?",
+   "căpșuna",
+   [
+    "cireașa",
+    "roșia"
+   ],
+   "Căpșuna are semințele pe dinafară.",
+   "🎁"
+  ],
+  [
+   "Crește în ciorchine, verde sau negru. Ce este?",
+   "strugurele",
+   [
+    "prunele",
+    "cireșele"
+   ],
+   "Strugurii cresc în ciorchine.",
+   "🎁"
+  ],
+  [
+   "Ne face să plângem când o tăiem. Ce este?",
+   "ceapa",
+   [
+    "morcovul",
+    "cartoful"
+   ],
+   "Ceapa ne face să plângem.",
+   "🎁"
+  ],
+  [
+   "E acră și galbenă. Ce este?",
+   "lămâia",
+   [
+    "banana",
+    "para"
+   ],
+   "Lămâia e acră.",
+   "🎁"
+  ],
+  [
+   "Are o haină verde și e rece și crocant în salată. Ce este?",
+   "castravetele",
+   [
+    "ardeiul roșu",
+    "ceapa"
+   ],
+   "Castravetele e verde și crocant.",
+   "🎁"
+  ],
+  [
+   "E alb, îl bem și vine de la vacă. Ce este?",
+   "laptele",
+   [
+    "apa",
+    "sucul"
+   ],
+   "Laptele vine de la vacă.",
+   "🎁"
+  ],
+  [
+   "Le punem pe mâini când e frig. Ce sunt?",
+   "mănușile",
+   [
+    "ciorapii",
+    "pantofii"
+   ],
+   "Mănușile țin mâinile calde.",
+   "🎁"
+  ],
+  [
+   "Îl punem la gât iarna. Ce este?",
+   "fularul",
+   [
+    "cureaua",
+    "ceasul"
+   ],
+   "Fularul ține gâtul cald.",
+   "🎁"
+  ],
+  [
+   "Ne arată fața când ne uităm în ea. Ce este?",
+   "oglinda",
+   [
+    "fereastra",
+    "tabla"
+   ],
+   "Oglinda ne arată chipul.",
+   "🎁"
+  ],
+  [
+   "Pe ea scrie doamna învățătoare cu creta. Ce este?",
+   "tabla",
+   [
+    "caietul",
+    "ușa"
+   ],
+   "Pe tablă scriem cu cretă.",
+   "🎁"
+  ],
+  [
+   "Ține mâncarea rece în bucătărie. Ce este?",
+   "frigiderul",
+   [
+    "cuptorul",
+    "dulapul"
+   ],
+   "Frigiderul răcește.",
+   "🎁"
+  ],
+  [
+   "În el coacem prăjiturile. Ce este?",
+   "cuptorul",
+   [
+    "frigiderul",
+    "chiuveta"
+   ],
+   "Cuptorul coace.",
+   "🎁"
+  ],
+  [
+   "Ce întrebare ne ajută la cutiuța fermecată?",
+   "E moale sau tare?",
+   [
+    "Câți ani ai?",
+    "Unde stai?"
+   ],
+   "Aflăm cum e lucrul.",
+   "❓"
+  ],
+  [
+   "Ce întrebare ne ajută la cutiuța fermecată?",
+   "La ce folosește?",
+   [
+    "Cum te cheamă?",
+    "Ce zi e azi?"
+   ],
+   "Aflăm la ce folosește.",
+   "❓"
+  ],
+  [
+   "Ce întrebare ne ajută la cutiuța fermecată?",
+   "Ce culoare are?",
+   [
+    "Unde e școala?",
+    "Cine e mama?"
+   ],
+   "Culoarea e un indiciu.",
+   "❓"
+  ],
+  [
+   "„Are ac, dar nu coase; arată ora” descrie ceasul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ceasul are ace.",
+   "⏰"
+  ],
+  [
+   "„Apare după ploaie, are șapte culori” descrie luna.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Descrie curcubeul.",
+   "🌈"
+  ],
+  [
+   "„Stinge focul” descrie pompierul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pompierul stinge focul.",
+   "🧑‍🚒"
+  ],
+  [
+   "„E acră și galbenă” descrie banana.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Descrie lămâia.",
+   "🍋"
+  ],
+  [
+   "Întrebarea „E moale sau tare?” ne ajută să ghicim.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Aflăm cum e lucrul.",
+   "❓"
+  ],
+  [
+   "Întrebarea „Cât e ceasul?” ne ajută să ghicim ce e în cutie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu spune nimic despre lucru.",
+   "❓"
+  ],
+  [
+   "Are dungi galbene cu negru și înțeapă. Ce este?",
+   "viespea",
+   [
+    "fluturele",
+    "buburuza"
+   ],
+   "Viespea are dungi și înțeapă.",
+   "🎁"
+  ],
+  [
+   "E roșie cu buline negre și stă pe frunze. Ce este?",
+   "buburuza",
+   [
+    "albina",
+    "furnica"
+   ],
+   "Buburuza are buline.",
+   "🎁"
+  ],
+  [
+   "Mică, harnică, cară firimituri în mușuroi. Ce este?",
+   "furnica",
+   [
+    "albina",
+    "musca"
+   ],
+   "Furnica e harnică.",
+   "🎁"
+  ],
+  [
+   "Are coadă lungă și stufoasă și sare prin brazi; e roșcată. Cine este?",
+   "veverița",
+   [
+    "vulpea",
+    "ursul"
+   ],
+   "Veverița sare prin copaci.",
+   "🎁"
+  ]
+ ],
+ "greu": [
+  [
+   "Cutiuța fermecată: e rotund, e dulce, e roșu și crește în pom. Ce este?",
+   "mărul",
+   [
+    "mingea",
+    "roșia"
+   ],
+   "Rotund, roșu, crește în pom: mărul.",
+   "🎁"
+  ],
+  [
+   "Cutiuța fermecată: e rotundă, roșie, dar crește în grădină, nu în pom. Ce este?",
+   "roșia",
+   [
+    "mărul",
+    "cireașa"
+   ],
+   "Roșia crește în grădină.",
+   "🎁"
+  ],
+  [
+   "Cutiuța fermecată: e moale, are blană și urechi lungi, dar e jucărie. Ce este?",
+   "iepurașul de pluș",
+   [
+    "pernuța",
+    "mingea"
+   ],
+   "Jucăria moale cu urechi lungi.",
+   "🎁"
+  ],
+  [
+   "Cutiuța fermecată: e tare, are colțuri, scriem în el. Ce este?",
+   "caietul",
+   [
+    "mingea",
+    "perna"
+   ],
+   "În caiet scriem.",
+   "🎁"
+  ],
+  [
+   "Cutiuța fermecată: e mic, are o gaură, prin ea trece ața. Ce este?",
+   "acul",
+   [
+    "nasturele",
+    "inelul"
+   ],
+   "Prin acul trecem ața.",
+   "🎁"
+  ],
+  [
+   "Cutiuța fermecată: e lung, subțire, de lemn, și ascuțit la vârf. Ce este?",
+   "creionul",
+   [
+    "rigla",
+    "lingura"
+   ],
+   "Creionul e de lemn și ascuțit.",
+   "🎁"
+  ],
+  [
+   "Cutiuța fermecată: e de hârtie, are timbru și o trimitem. Ce este?",
+   "scrisoarea",
+   [
+    "cartea",
+    "ziarul"
+   ],
+   "Scrisoarea are timbru.",
+   "🎁"
+  ],
+  [
+   "Cutiuța fermecată: e rece, dulce, se topește în mână. Ce este?",
+   "înghețata",
+   [
+    "ciocolata caldă",
+    "ceaiul"
+   ],
+   "Înghețata se topește.",
+   "🎁"
+  ],
+  [
+   "Ce întrebare NU ne ajută la cutiuța fermecată?",
+   "Cum te cheamă?",
+   [
+    "Ce formă are?",
+    "E moale sau tare?"
+   ],
+   "Numele nostru nu spune nimic despre lucru.",
+   "❓"
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm dacă e un fruct?",
+   "Se mănâncă?",
+   [
+    "E de metal?",
+    "Are roți?"
+   ],
+   "Fructele se mănâncă.",
+   "❓"
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm dacă e o jucărie?",
+   "Ne jucăm cu el?",
+   [
+    "Se mănâncă?",
+    "Crește în pom?"
+   ],
+   "Cu jucăriile ne jucăm.",
+   "❓"
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm dacă e un animal?",
+   "Este viu?",
+   [
+    "Are pagini?",
+    "Are roți?"
+   ],
+   "Animalele sunt vii.",
+   "❓"
+  ],
+  [
+   "Am ureche, dar nu aud; prin mine trece ața. Ce sunt?",
+   "acul",
+   [
+    "nasturele",
+    "foarfeca"
+   ],
+   "Urechea acului e gaura prin care trece ața.",
+   "🎁"
+  ],
+  [
+   "Albă ca laptele, se face din lapte și o mâncăm cu mămăligă. Ce este?",
+   "brânza",
+   [
+    "zahărul",
+    "făina"
+   ],
+   "Brânza se face din lapte.",
+   "🎁"
+  ],
+  [
+   "Am gât, dar n-am cap; ținem apă în mine. Ce sunt?",
+   "sticla",
+   [
+    "lingura",
+    "cana"
+   ],
+   "Sticla are gât.",
+   "🎁"
+  ],
+  [
+   "Am picioare, dar nu merg; ai stat pe mine azi. Ce sunt?",
+   "scaunul",
+   [
+    "pantoful",
+    "câinele"
+   ],
+   "Scaunul are picioare.",
+   "🎁"
+  ],
+  [
+   "Are corzi și cântă când le atingi. Ce este?",
+   "chitara",
+   [
+    "toba",
+    "trompeta"
+   ],
+   "Chitara are corzi.",
+   "🎁"
+  ],
+  [
+   "Am apă, dar nu sunt mare; pe mine înoată rațe. Ce sunt?",
+   "lacul",
+   [
+    "cada",
+    "paharul"
+   ],
+   "Rațele înoată pe lac.",
+   "🎁"
+  ],
+  [
+   "Cu cât îl speli, cu atât e mai mic. Ce este?",
+   "săpunul",
+   [
+    "prosopul",
+    "buretele"
+   ],
+   "Săpunul se micșorează.",
+   "🎁"
+  ],
+  [
+   "Cu cât îl ascuți, cu atât e mai scurt. Ce este?",
+   "creionul",
+   [
+    "cuțitul",
+    "foarfeca"
+   ],
+   "Creionul se scurtează la ascuțit.",
+   "🎁"
+  ],
+  [
+   "Toată ziua stă în colțul camerei, iar seara ne dă lumină. Ce este?",
+   "lampa",
+   [
+    "dulapul",
+    "patul"
+   ],
+   "Lampa ne dă lumină.",
+   "🎁"
+  ],
+  [
+   "Se umple cu aer și zboară legat de o sfoară. Ce este?",
+   "balonul",
+   [
+    "zmeul",
+    "avionul"
+   ],
+   "Balonul se umflă cu aer.",
+   "🎁"
+  ],
+  [
+   "Se face mare la soare și mic la umbră; ne urmează peste tot. Ce este?",
+   "umbra noastră",
+   [
+    "câinele",
+    "pălăria"
+   ],
+   "Umbra ne urmează.",
+   "🎁"
+  ],
+  [
+   "Ziua doarme, noaptea zboară, are aripi, dar nu e pasăre. Cine este?",
+   "liliacul",
+   [
+    "bufnița",
+    "fluturele"
+   ],
+   "Liliacul zboară noaptea.",
+   "🎁"
+  ],
+  [
+   "Are opt picioare și țese o pânză. Cine este?",
+   "păianjenul",
+   [
+    "furnica",
+    "gândacul"
+   ],
+   "Păianjenul țese pânză.",
+   "🎁"
+  ],
+  [
+   "E mică și albă, crește primăvara prin zăpadă. Ce este?",
+   "ghiocelul",
+   [
+    "trandafirul",
+    "floarea-soarelui"
+   ],
+   "Ghiocelul vestește primăvara.",
+   "🎁"
+  ],
+  [
+   "Are fața galbenă și se întoarce după soare. Ce este?",
+   "floarea-soarelui",
+   [
+    "ghiocelul",
+    "laleaua"
+   ],
+   "Floarea-soarelui urmează soarele.",
+   "🎁"
+  ],
+  [
+   "Are coajă tare și miez gustos; veverița o ascunde. Ce este?",
+   "aluna",
+   [
+    "mărul",
+    "ciupercă"
+   ],
+   "Veverița ascunde alune.",
+   "🎁"
+  ],
+  [
+   "Crește în pădure după ploaie și are pălărie. Ce este?",
+   "ciuperca",
+   [
+    "ghinda",
+    "floarea"
+   ],
+   "Ciuperca are pălărie.",
+   "🎁"
+  ],
+  [
+   "Are coada ca un evantai și strigă. Cine este?",
+   "păunul",
+   [
+    "curcanul",
+    "papagalul"
+   ],
+   "Păunul își desface coada.",
+   "🎁"
+  ],
+  [
+   "Vorbește ca omul, dar e pasăre colorată. Cine este?",
+   "papagalul",
+   [
+    "cioara",
+    "vrabia"
+   ],
+   "Papagalul imită vorbele.",
+   "🎁"
+  ],
+  [
+   "Are trei laturi și trei colțuri. Ce formă este?",
+   "triunghiul",
+   [
+    "pătratul",
+    "cercul"
+   ],
+   "Triunghiul are trei colțuri.",
+   "🎁"
+  ],
+  [
+   "E rotund, fără colțuri, ca o roată. Ce formă este?",
+   "cercul",
+   [
+    "pătratul",
+    "triunghiul"
+   ],
+   "Cercul e rotund.",
+   "🎁"
+  ],
+  [
+   "Are patru laturi la fel și patru colțuri. Ce formă este?",
+   "pătratul",
+   [
+    "cercul",
+    "triunghiul"
+   ],
+   "Pătratul are patru laturi egale.",
+   "🎁"
+  ],
+  [
+   "Ce ghicitoare descrie zăpada?",
+   "Albă, rece, cade iarna.",
+   [
+    "Galbenă, caldă, de vară.",
+    "Verde, crește în grădină."
+   ],
+   "Zăpada e albă și rece.",
+   "❄️"
+  ],
+  [
+   "Ce ghicitoare descrie soarele?",
+   "Strălucește ziua și ne încălzește.",
+   [
+    "E rece și cade iarna.",
+    "Picură din nori."
+   ],
+   "Soarele ne încălzește.",
+   "☀️"
+  ],
+  [
+   "Ce ghicitoare descrie peștele?",
+   "Înoată și are solzi.",
+   [
+    "Zboară și are pene.",
+    "Latră și păzește."
+   ],
+   "Peștele are solzi.",
+   "🐟"
+  ],
+  [
+   "Ce indiciu NU se potrivește cu pisica?",
+   "face ouă",
+   [
+    "are mustăți",
+    "toarce"
+   ],
+   "Pisica nu face ouă.",
+   "🐱"
+  ],
+  [
+   "Ce indiciu NU se potrivește cu mingea?",
+   "are pagini",
+   [
+    "e rotundă",
+    "sare"
+   ],
+   "Mingea nu are pagini.",
+   "⚽"
+  ],
+  [
+   "Ce indiciu NU se potrivește cu soarele?",
+   "cade din nori",
+   [
+    "ne încălzește",
+    "strălucește"
+   ],
+   "Ploaia cade din nori.",
+   "☀️"
+  ],
+  [
+   "Ce indiciu NU se potrivește cu iepurele?",
+   "latră",
+   [
+    "are urechi lungi",
+    "sare"
+   ],
+   "Iepurele nu latră.",
+   "🐰"
+  ],
+  [
+   "Ce indiciu NU se potrivește cu bradul?",
+   "își pierde frunzele toamna",
+   [
+    "e verde iarna",
+    "are ace"
+   ],
+   "Bradul rămâne verde.",
+   "🎄"
+  ],
+  [
+   "Ce mai trebuie să întrebi? Știi că e un animal care zboară.",
+   "Are pene?",
+   [
+    "Are roți?",
+    "Se mănâncă?"
+   ],
+   "Pene au doar păsările.",
+   "❓"
+  ],
+  [
+   "Ce mai trebuie să întrebi? Știi că e un fruct galben.",
+   "E lung sau rotund?",
+   [
+    "Zboară?",
+    "Are roți?"
+   ],
+   "Banana e lungă, lămâia e rotundă.",
+   "❓"
+  ],
+  [
+   "Are multe frunze strânse ca o minge; din ea facem sarmale. Ce este?",
+   "varza",
+   [
+    "salata",
+    "ceapa"
+   ],
+   "Sarmalele se fac cu foi de varză.",
+   "🎁"
+  ],
+  [
+   "Are aripi și zboară, dar nu e pasăre și face miere. Ce este?",
+   "albina",
+   [
+    "fluturele",
+    "liliacul"
+   ],
+   "Albina face miere.",
+   "🎁"
+  ],
+  [
+   "Are patru picioare, coadă, latră, dar e mic și jucăuș. Cine este?",
+   "cățelul",
+   [
+    "pisoiul",
+    "mielul"
+   ],
+   "Cățelul latră.",
+   "🎁"
+  ],
+  [
+   "Are patru picioare, coadă, miaună, dar e mic. Cine este?",
+   "pisoiul",
+   [
+    "cățelul",
+    "iedul"
+   ],
+   "Puiul pisicii e pisoiul.",
+   "🎁"
+  ],
+  [
+   "„Cu cât îl ascuți, cu atât e mai scurt” descrie creionul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Creionul se scurtează.",
+   "✏️"
+  ],
+  [
+   "„Are opt picioare și țese pânză” descrie furnica.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Descrie păianjenul.",
+   "🕷️"
+  ],
+  [
+   "„Ne urmează peste tot, la soare” descrie umbra.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Umbra ne urmează.",
+   "👤"
+  ],
+  [
+   "Întrebarea „Cum te cheamă?” ne ajută să ghicim ce e în cutie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu spune nimic despre lucru.",
+   "❓"
+  ],
+  [
+   "„Are gât, dar n-are cap” descrie sticla.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sticla are gât.",
+   "🍾"
+  ],
+  [
+   "Floarea-soarelui crește prin zăpadă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ghiocelul crește prin zăpadă.",
+   "🌼"
+  ],
+  [
+   "Are blană albă iarna și urechi lungi; se ascunde în zăpadă. Cine este?",
+   "iepurele",
+   [
+    "ursul brun",
+    "vulpea roșcată"
+   ],
+   "Iepurele are urechi lungi.",
+   "🎁"
+  ]
+ ]
+}

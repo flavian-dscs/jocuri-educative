@@ -1,0 +1,1654 @@
+{
+ "id": "0-romana-scriem-cu-simboluri",
+ "titlu": "Scriem cu desene și simboluri",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce spune mesajul? 🧒 ➡️ 🏫",
+   "Merg la școală.",
+   [
+    "Mănânc un măr.",
+    "Dorm."
+   ],
+   "Copilul, săgeata și școala: merg la școală.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? ❤️ 🐶",
+   "Iubesc cățelul.",
+   [
+    "Cățelul doarme.",
+    "Nu am cățel."
+   ],
+   "Inima înseamnă iubesc.",
+   "❤️"
+  ],
+  [
+   "Ce spune mesajul? ❌ 🍬",
+   "Nu vreau bomboane.",
+   [
+    "Vreau bomboane.",
+    "Bomboana e dulce."
+   ],
+   "Semnul ❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Ce spune mesajul? 👧 ➡️ 🏠",
+   "Merg acasă.",
+   [
+    "Casa e mare.",
+    "Mă joc."
+   ],
+   "Săgeata arată încotro merge fetița.",
+   "👧"
+  ],
+  [
+   "Ce spune mesajul? ❤️ ➡️ 👩",
+   "Te iubesc, mama!",
+   [
+    "Mama doarme.",
+    "Nu e mama."
+   ],
+   "Inima și săgeata spre mama.",
+   "❤️"
+  ],
+  [
+   "Ce spune mesajul? 🧒 ➡️ 🌳 🛝",
+   "Merg în parc.",
+   [
+    "Merg la școală.",
+    "Dorm acasă."
+   ],
+   "Parcul cu leagăn și tobogan.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? ❤️ 🐱",
+   "Iubesc pisica.",
+   [
+    "Pisica fuge.",
+    "Nu am pisică."
+   ],
+   "Inima înseamnă iubesc.",
+   "❤️"
+  ],
+  [
+   "Ce spune mesajul? ❌ 🥦",
+   "Nu vreau broccoli.",
+   [
+    "Vreau broccoli.",
+    "Broccoli e verde."
+   ],
+   "❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Ce spune mesajul? ❓ 🐱",
+   "Unde e pisica?",
+   [
+    "Iubesc pisica.",
+    "Pisica doarme."
+   ],
+   "❓ arată că întrebăm.",
+   "❓"
+  ],
+  [
+   "Ce spune mesajul? ❤️ 🍎",
+   "Îmi plac merele.",
+   [
+    "Nu vreau mere.",
+    "Mărul e roșu."
+   ],
+   "Inima: îmi place.",
+   "❤️"
+  ],
+  [
+   "Ce spune mesajul? 🧒 🍎 😋",
+   "Mănânc un măr gustos.",
+   [
+    "Plantez un măr.",
+    "Nu vreau măr."
+   ],
+   "Fața mulțumită arată că e gustos.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? 👦 ➡️ 🏊",
+   "Merg la înot.",
+   [
+    "Merg la școală.",
+    "Dorm."
+   ],
+   "Săgeata arată spre piscină.",
+   "👦"
+  ],
+  [
+   "Ce înseamnă semnul ❤️ într-un mesaj?",
+   "iubesc",
+   [
+    "nu",
+    "întreb"
+   ],
+   "Inima înseamnă iubesc sau îmi place.",
+   "❤️"
+  ],
+  [
+   "Ce înseamnă semnul ❌ într-un mesaj?",
+   "nu",
+   [
+    "da",
+    "iubesc"
+   ],
+   "Semnul ❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Ce înseamnă semnul ❓ într-un mesaj?",
+   "întreb",
+   [
+    "iubesc",
+    "nu"
+   ],
+   "Semnul întrebării arată că întrebăm.",
+   "❓"
+  ],
+  [
+   "Ce arată săgeata ➡️ într-un mesaj?",
+   "încotro mergem",
+   [
+    "cât e ceasul",
+    "ce mâncăm"
+   ],
+   "Săgeata arată direcția.",
+   "➡️"
+  ],
+  [
+   "Ce semn alegi pentru „iubesc”?",
+   "❤️",
+   [
+    "❌",
+    "❓"
+   ],
+   "Inima înseamnă iubesc.",
+   "❤️"
+  ],
+  [
+   "Ce semn alegi pentru „nu”?",
+   "❌",
+   [
+    "❤️",
+    "➡️"
+   ],
+   "❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Ce semn alegi când întrebi ceva?",
+   "❓",
+   [
+    "❤️",
+    "❌"
+   ],
+   "❓ e semnul întrebării.",
+   "❓"
+  ],
+  [
+   "Ce semn alegi pentru „merg spre”?",
+   "➡️",
+   [
+    "❓",
+    "❌"
+   ],
+   "Săgeata arată încotro mergem.",
+   "➡️"
+  ],
+  [
+   "Ce desen alegi pentru „plouă”?",
+   "🌧️",
+   [
+    "☀️",
+    "⛄"
+   ],
+   "Norul cu picături înseamnă ploaie.",
+   "🌧️"
+  ],
+  [
+   "Ce desen alegi pentru „e soare”?",
+   "☀️",
+   [
+    "🌧️",
+    "❄️"
+   ],
+   "Soarele arată vreme frumoasă.",
+   "☀️"
+  ],
+  [
+   "Ce desen alegi pentru „ninge”?",
+   "❄️",
+   [
+    "☀️",
+    "🌧️"
+   ],
+   "Fulgul arată că ninge.",
+   "❄️"
+  ],
+  [
+   "Ce desen alegi pentru „școală”?",
+   "🏫",
+   [
+    "🏠",
+    "🏥"
+   ],
+   "Clădirea școlii.",
+   "🏫"
+  ],
+  [
+   "Ce desen alegi pentru „casă”?",
+   "🏠",
+   [
+    "🏫",
+    "🚗"
+   ],
+   "Casa.",
+   "🏠"
+  ],
+  [
+   "Ce desen alegi pentru „mama”?",
+   "👩",
+   [
+    "👴",
+    "👶"
+   ],
+   "Mama.",
+   "👩"
+  ],
+  [
+   "Ce desen alegi pentru „mâncare”?",
+   "🍲",
+   [
+    "🛏️",
+    "⚽"
+   ],
+   "O farfurie cu mâncare.",
+   "🍲"
+  ],
+  [
+   "Ce desen alegi pentru „somn”?",
+   "🛏️",
+   [
+    "⚽",
+    "🍲"
+   ],
+   "Patul înseamnă somn.",
+   "🛏️"
+  ],
+  [
+   "Ce desen alegi pentru „joacă”?",
+   "⚽",
+   [
+    "🛏️",
+    "📚"
+   ],
+   "Mingea înseamnă joacă.",
+   "⚽"
+  ],
+  [
+   "Desenele pot ține locul cuvintelor?",
+   "da",
+   [
+    "nu"
+   ],
+   "Desenele țin locul cuvintelor.",
+   "🖍️"
+  ],
+  [
+   "Poți scrie un mesaj cu desene, fără litere?",
+   "da",
+   [
+    "nu"
+   ],
+   "Scriem un mesaj cu desene și semne.",
+   "✏️"
+  ],
+  [
+   "❌ înseamnă „da”?",
+   "nu",
+   [
+    "da"
+   ],
+   "❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "❤️ înseamnă „iubesc”?",
+   "da",
+   [
+    "nu"
+   ],
+   "Inima înseamnă iubesc.",
+   "❤️"
+  ],
+  [
+   "Cu ce scriem un mesaj dacă nu știm litere?",
+   "cu desene",
+   [
+    "cu nimic",
+    "cu apă"
+   ],
+   "Desenele țin locul cuvintelor.",
+   "🖍️"
+  ],
+  [
+   "Cine poate citi un mesaj desenat?",
+   "oricine îl privește",
+   [
+    "nimeni",
+    "doar pisica"
+   ],
+   "Cine îl privește înțelege desenele.",
+   "👀"
+  ],
+  [
+   "Ce desenezi ca să spui „mi-a plăcut povestea”?",
+   "o carte",
+   [
+    "o minge",
+    "un pat"
+   ],
+   "Cartea arată povestea.",
+   "📖"
+  ],
+  [
+   "Ce desenezi ca să spui „mi-a plăcut joaca”?",
+   "o minge",
+   [
+    "o carte",
+    "o farfurie"
+   ],
+   "Mingea arată joaca.",
+   "⚽"
+  ],
+  [
+   "Ce desenezi ca să spui „mi-a plăcut desenul”?",
+   "creioane colorate",
+   [
+    "o minge",
+    "un pat"
+   ],
+   "Creioanele arată desenul.",
+   "🖍️"
+  ],
+  [
+   "Ce desenezi ca să spui „mi-a plăcut cântecul”?",
+   "o notă muzicală",
+   [
+    "un pat",
+    "o mașină"
+   ],
+   "Nota muzicală arată cântecul.",
+   "🎵"
+  ],
+  [
+   "Pentru cine faci un mesaj desenat?",
+   "pentru cineva drag",
+   [
+    "pentru nimeni",
+    "pentru perete"
+   ],
+   "Mesajul e pentru cineva drag.",
+   "💌"
+  ],
+  [
+   "Ce spune mesajul? 👩 ❤️ 🧒",
+   "Mama mă iubește.",
+   [
+    "Mama pleacă.",
+    "Nu am mamă."
+   ],
+   "Inima între mama și copil.",
+   "👩"
+  ],
+  [
+   "Ce spune mesajul? 🧒 ➡️ 🛏️",
+   "Merg la culcare.",
+   [
+    "Merg la școală.",
+    "Mănânc."
+   ],
+   "Patul înseamnă somn.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? 🧒 ⚽",
+   "Mă joc cu mingea.",
+   [
+    "Dorm.",
+    "Citesc."
+   ],
+   "Copilul și mingea: joacă.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? 🧒 📖",
+   "Citesc o carte.",
+   [
+    "Mă joc cu mingea.",
+    "Dorm."
+   ],
+   "Copilul și cartea: citește.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? 🧒 🎨",
+   "Desenez.",
+   [
+    "Dorm.",
+    "Mănânc."
+   ],
+   "Paleta arată desenul.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? ❤️ 🌸",
+   "Iubesc florile.",
+   [
+    "Nu vreau flori.",
+    "Florile sunt ude."
+   ],
+   "Inima: iubesc.",
+   "❤️"
+  ],
+  [
+   "Ce spune mesajul? ❌ 🌧️",
+   "Nu plouă.",
+   [
+    "Plouă tare.",
+    "E zăpadă."
+   ],
+   "❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Ce spune mesajul? ☀️ 😀",
+   "E soare, sunt vesel.",
+   [
+    "Plouă și sunt trist.",
+    "E noapte."
+   ],
+   "Soarele și fața veselă.",
+   "☀️"
+  ],
+  [
+   "Ce spune mesajul? 🌧️ ☂️",
+   "Plouă, iau umbrela.",
+   [
+    "E soare.",
+    "Ninge."
+   ],
+   "Ploaia și umbrela.",
+   "🌧️"
+  ],
+  [
+   "Ce spune mesajul? ❄️ ⛄",
+   "Fac om de zăpadă.",
+   [
+    "E vară.",
+    "Plouă."
+   ],
+   "Fulgul și omul de zăpadă.",
+   "❄️"
+  ],
+  [
+   "Mesajul ❤️ ➡️ 👴 e pentru…",
+   "bunicul",
+   [
+    "mama",
+    "cățel"
+   ],
+   "Săgeata arată spre bunic.",
+   "👴"
+  ],
+  [
+   "Mesajul ❤️ ➡️ 👵 e pentru…",
+   "bunica",
+   [
+    "tata",
+    "sora"
+   ],
+   "Săgeata arată spre bunica.",
+   "👵"
+  ],
+  [
+   "Mesajul ❤️ ➡️ 👨 e pentru…",
+   "tata",
+   [
+    "bunica",
+    "pisica"
+   ],
+   "Săgeata arată spre tata.",
+   "👨"
+  ],
+  [
+   "Ce semn pui la sfârșitul unei întrebări desenate?",
+   "❓",
+   [
+    "❤️",
+    "❌"
+   ],
+   "Semnul întrebării.",
+   "❓"
+  ],
+  [
+   "Desenul unui soare spune „e soare”?",
+   "da",
+   [
+    "nu"
+   ],
+   "Desenul ține locul cuvintelor.",
+   "☀️"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce spune mesajul? ❓ 🍎",
+   "Unde e mărul?",
+   [
+    "Iubesc merele.",
+    "Nu vreau măr."
+   ],
+   "❓ arată o întrebare.",
+   "❓"
+  ],
+  [
+   "Ce spune mesajul? ❓ 🧒 ➡️ 🌳",
+   "Mergem în parc?",
+   [
+    "Nu merg în parc.",
+    "Iubesc parcul."
+   ],
+   "❓ face din mesaj o întrebare.",
+   "❓"
+  ],
+  [
+   "Ce spune mesajul? ❌ 🧒 ➡️ 🏫",
+   "Nu merg la școală.",
+   [
+    "Merg la școală.",
+    "Iubesc școala."
+   ],
+   "❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Ce spune mesajul? 🧒 ❤️ 👵",
+   "O iubesc pe bunica.",
+   [
+    "Bunica doarme.",
+    "Nu o văd pe bunica."
+   ],
+   "Inima spre bunica.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? 🧒 ➡️ 👵 🏡",
+   "Merg la bunica.",
+   [
+    "Bunica vine la noi.",
+    "Dorm la mine."
+   ],
+   "Săgeata spre casa bunicii.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? 👨 ➡️ 🏪",
+   "Tata merge la magazin.",
+   [
+    "Tata doarme.",
+    "Tata e la școală."
+   ],
+   "Săgeata spre magazin.",
+   "👨"
+  ],
+  [
+   "Ce spune mesajul? 👩 ➡️ 🚗",
+   "Mama pleacă cu mașina.",
+   [
+    "Mama gătește.",
+    "Mama citește."
+   ],
+   "Săgeata spre mașină.",
+   "👩"
+  ],
+  [
+   "Ce spune mesajul? 🐶 ❌ 🍫",
+   "Cățelul nu mănâncă ciocolată.",
+   [
+    "Cățelul iubește ciocolata.",
+    "Ciocolata e a mea."
+   ],
+   "❌ înseamnă nu.",
+   "🐶"
+  ],
+  [
+   "Ce spune mesajul? ❓ 🎂",
+   "Când e tortul?",
+   [
+    "Nu vreau tort.",
+    "Iubesc mama."
+   ],
+   "❓ arată o întrebare.",
+   "❓"
+  ],
+  [
+   "Ce spune mesajul? ❤️ ❄️ ⛷️",
+   "Iubesc schiul.",
+   [
+    "Nu vreau zăpadă.",
+    "E vară."
+   ],
+   "Inima, zăpada și schiorul.",
+   "❤️"
+  ],
+  [
+   "Ce spune mesajul? 🧒 🤒 🛏️",
+   "Bolnav, stau în pat.",
+   [
+    "Merg la școală.",
+    "Mă joc afară."
+   ],
+   "Fața bolnavă și patul.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? 👫 ⚽ 🌳",
+   "Ne jucăm în parc.",
+   [
+    "Dormim acasă.",
+    "Citim la școală."
+   ],
+   "Doi copii, minge și parc.",
+   "👫"
+  ],
+  [
+   "Ce spune mesajul? ❌ 📺 ✅ 📖",
+   "Nu televizor, ci carte.",
+   [
+    "Vreau televizor.",
+    "Nu vreau carte."
+   ],
+   "❌ la televizor, ✅ la carte.",
+   "❌"
+  ],
+  [
+   "Ce spune mesajul? 🧒 ➡️ 🦷 👩‍⚕️",
+   "Merg la dentist.",
+   [
+    "Merg la piscină.",
+    "Mă spăl pe dinți."
+   ],
+   "Dintele și doctorița.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? ❤️ 👨 ❤️ 👩",
+   "Îmi iubesc părinții.",
+   [
+    "Nu am părinți.",
+    "Merg la școală."
+   ],
+   "Câte o inimă pentru fiecare.",
+   "❤️"
+  ],
+  [
+   "✅ înseamnă…",
+   "da",
+   [
+    "nu",
+    "întreb"
+   ],
+   "✅ arată da sau bine.",
+   "✅"
+  ],
+  [
+   "Ce semn e opusul lui ❌?",
+   "✅",
+   [
+    "❓",
+    "➡️"
+   ],
+   "❌ e nu, ✅ e da.",
+   "✅"
+  ],
+  [
+   "Vrei să spui „Merg la bunica”. Ce pui între 🧒 și 👵?",
+   "➡️",
+   [
+    "❌",
+    "❓"
+   ],
+   "Săgeata arată încotro merg.",
+   "➡️"
+  ],
+  [
+   "Vrei să spui „Iubesc cățelul”. Ce pui lângă 🐶?",
+   "❤️",
+   [
+    "❌",
+    "❓"
+   ],
+   "Inima înseamnă iubesc.",
+   "❤️"
+  ],
+  [
+   "Vrei să spui „Nu vreau supă”. Ce pui lângă 🍲?",
+   "❌",
+   [
+    "❤️",
+    "➡️"
+   ],
+   "❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Vrei să întrebi „Unde e mingea?”. Ce pui lângă ⚽?",
+   "❓",
+   [
+    "❤️",
+    "❌"
+   ],
+   "❓ arată întrebarea.",
+   "❓"
+  ],
+  [
+   "Ce mesaj spune „Merg la școală”?",
+   "🧒 ➡️ 🏫",
+   [
+    "🧒 ➡️ 🏠",
+    "🧒 ❌ 🏫"
+   ],
+   "Săgeata spre școală.",
+   "🏫"
+  ],
+  [
+   "Ce mesaj spune „Iubesc florile”?",
+   "❤️ 🌸",
+   [
+    "❌ 🌸",
+    "❓ 🌸"
+   ],
+   "Inima și floarea.",
+   "🌸"
+  ],
+  [
+   "Ce mesaj spune „Nu vreau lapte”?",
+   "❌ 🥛",
+   [
+    "❤️ 🥛",
+    "❓ 🥛"
+   ],
+   "❌ și laptele.",
+   "🥛"
+  ],
+  [
+   "Ce mesaj spune „Unde e cartea?”",
+   "❓ 📖",
+   [
+    "❤️ 📖",
+    "❌ 📖"
+   ],
+   "❓ și cartea.",
+   "📖"
+  ],
+  [
+   "Ce mesaj spune „Merg acasă”?",
+   "🧒 ➡️ 🏠",
+   [
+    "🧒 ➡️ 🏫",
+    "🧒 ❌ 🏠"
+   ],
+   "Săgeata spre casă.",
+   "🏠"
+  ],
+  [
+   "Mama întreabă: „Ce ai mâncat?” Răspunzi cu desen. Ce desenezi?",
+   "mâncarea",
+   [
+    "un nor",
+    "o mașină"
+   ],
+   "Desenăm ce am mâncat.",
+   "🍝"
+  ],
+  [
+   "Doamna întreabă: „Ce vreme e?” Afară e soare. Ce desenezi?",
+   "☀️",
+   [
+    "🌧️",
+    "❄️"
+   ],
+   "Desenăm soarele.",
+   "☀️"
+  ],
+  [
+   "Doamna întreabă: „Ce vreme e?” Afară plouă. Ce desenezi?",
+   "🌧️",
+   [
+    "☀️",
+    "⛄"
+   ],
+   "Desenăm ploaia.",
+   "🌧️"
+  ],
+  [
+   "Te întreabă: „Ce animal îți place?” Îți plac caii. Ce desenezi?",
+   "🐴",
+   [
+    "🐟",
+    "🐔"
+   ],
+   "Desenăm calul.",
+   "🐴"
+  ],
+  [
+   "Te întreabă: „Cum te simți?” Ești vesel. Ce desenezi?",
+   "😀",
+   [
+    "😢",
+    "😠"
+   ],
+   "Fața veselă.",
+   "😀"
+  ],
+  [
+   "Te întreabă: „Cum te simți?” Ești trist. Ce desenezi?",
+   "😢",
+   [
+    "😀",
+    "😴"
+   ],
+   "Fața tristă.",
+   "😢"
+  ],
+  [
+   "Te întreabă: „Ce fruct vrei?” Vrei o banană. Ce desenezi?",
+   "🍌",
+   [
+    "🍎",
+    "🍐"
+   ],
+   "Desenăm banana.",
+   "🍌"
+  ],
+  [
+   "Te întreabă: „Unde ai fost?” Ai fost la mare. Ce desenezi?",
+   "🏖️",
+   [
+    "⛰️",
+    "🏫"
+   ],
+   "Desenăm marea.",
+   "🏖️"
+  ],
+  [
+   "Te întreabă: „Unde ai fost?” Ai fost la munte. Ce desenezi?",
+   "⛰️",
+   [
+    "🏖️",
+    "🏥"
+   ],
+   "Desenăm muntele.",
+   "⛰️"
+  ],
+  [
+   "Ce semn NU e un cuvânt desenat de „nu”?",
+   "❤️",
+   [
+    "❌",
+    "🚫"
+   ],
+   "❤️ înseamnă iubesc.",
+   "❤️"
+  ],
+  [
+   "Mesajul are ❓. Ce fel de mesaj e?",
+   "o întrebare",
+   [
+    "o poruncă",
+    "un cântec"
+   ],
+   "❓ arată întrebarea.",
+   "❓"
+  ],
+  [
+   "Mesajul are ❌. Ce spune?",
+   "nu",
+   [
+    "da",
+    "iubesc"
+   ],
+   "❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Mesajul are ❤️. Ce spune?",
+   "iubesc",
+   [
+    "nu",
+    "întreb"
+   ],
+   "❤️ înseamnă iubesc.",
+   "❤️"
+  ],
+  [
+   "Mesajul are ➡️. Ce arată?",
+   "încotro",
+   [
+    "cât",
+    "cine e trist"
+   ],
+   "Săgeata arată direcția.",
+   "➡️"
+  ],
+  [
+   "Ce desen ține locul cuvântului „pisică”?",
+   "🐱",
+   [
+    "🐶",
+    "🐭"
+   ],
+   "Desenul pisicii.",
+   "🐱"
+  ],
+  [
+   "Ce desen ține locul cuvântului „școală”?",
+   "🏫",
+   [
+    "🏥",
+    "🏠"
+   ],
+   "Desenul școlii.",
+   "🏫"
+  ],
+  [
+   "Ce desen ține locul cuvântului „bunic”?",
+   "👴",
+   [
+    "👶",
+    "👩"
+   ],
+   "Desenul bunicului.",
+   "👴"
+  ],
+  [
+   "Ce desen ține locul cuvântului „mașină”?",
+   "🚗",
+   [
+    "🚲",
+    "✈️"
+   ],
+   "Desenul mașinii.",
+   "🚗"
+  ],
+  [
+   "Ce desen ține locul cuvântului „copac”?",
+   "🌳",
+   [
+    "🌸",
+    "🌵"
+   ],
+   "Desenul copacului.",
+   "🌳"
+  ],
+  [
+   "După ce desenezi mesajul, ce faci?",
+   "îl dau cuiva",
+   [
+    "îl rup",
+    "îl ascund"
+   ],
+   "Îl dăm cuiva drag să-l citească.",
+   "💌"
+  ],
+  [
+   "Cine „citește” mesajul desenat?",
+   "cel care îl primește",
+   [
+    "nimeni",
+    "creionul"
+   ],
+   "Cel care îl primește îl citește.",
+   "👀"
+  ],
+  [
+   "Ce trebuie să fie desenele dintr-un mesaj?",
+   "clare",
+   [
+    "mâzgălite",
+    "șterse"
+   ],
+   "Desene clare, ca să le înțeleagă.",
+   "✏️"
+  ],
+  [
+   "Unde începem să desenăm mesajul pe foaie?",
+   "în stânga",
+   [
+    "în dreapta",
+    "pe spate"
+   ],
+   "Ca la scris: din stânga.",
+   "⬅️"
+  ],
+  [
+   "Mesajul 🧒 ➡️ 🏫 îl citim de la…",
+   "stânga la dreapta",
+   [
+    "dreapta la stânga",
+    "jos în sus"
+   ],
+   "Citim din stânga spre dreapta.",
+   "➡️"
+  ],
+  [
+   "Ce spune mesajul? 🧒 🎁 ➡️ 👧",
+   "Îi dau un cadou fetiței.",
+   [
+    "Primesc o minge.",
+    "Fetița doarme."
+   ],
+   "Cadoul merge spre fetiță.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? 🧒 🖍️ ➡️ 👩",
+   "Desenez pentru mama.",
+   [
+    "Mama desenează.",
+    "Nu desenez."
+   ],
+   "Desenul merge spre mama.",
+   "🧒"
+  ],
+  [
+   "Ce spune mesajul? ❓ 🧒 ⚽",
+   "Te joci cu mingea?",
+   [
+    "Nu mă joc.",
+    "Mingea e mare."
+   ],
+   "❓ face o întrebare.",
+   "❓"
+  ],
+  [
+   "Ce spune mesajul? ❌ 🍦 ❄️",
+   "Nu mănânc înghețată iarna.",
+   [
+    "Vreau înghețată.",
+    "E vară."
+   ],
+   "❌, înghețata și fulgul.",
+   "❌"
+  ],
+  [
+   "Ce spune mesajul? 🌙 🛏️ 😴",
+   "Noaptea dorm.",
+   [
+    "Ziua mă joc.",
+    "Merg la școală."
+   ],
+   "Luna, patul și somnul.",
+   "🌙"
+  ]
+ ],
+ "greu": [
+  [
+   "Care mesaj spune „Nu merg la școală”?",
+   "❌ 🧒 ➡️ 🏫",
+   [
+    "🧒 ➡️ 🏫",
+    "❓ 🧒 ➡️ 🏫"
+   ],
+   "❌ arată că nu.",
+   "🏫"
+  ],
+  [
+   "Care mesaj spune „Mergi la școală?”",
+   "❓ 🧒 ➡️ 🏫",
+   [
+    "🧒 ➡️ 🏫",
+    "❌ 🧒 ➡️ 🏫"
+   ],
+   "❓ face întrebarea.",
+   "🏫"
+  ],
+  [
+   "Care mesaj spune „Iubesc școala”?",
+   "❤️ 🏫",
+   [
+    "❌ 🏫",
+    "❓ 🏫"
+   ],
+   "Inima și școala.",
+   "🏫"
+  ],
+  [
+   "Care mesaj spune „Nu-mi place ploaia”?",
+   "❌ ❤️ 🌧️",
+   [
+    "❤️ 🌧️",
+    "❓ 🌧️"
+   ],
+   "❌ și ❤️: nu-mi place.",
+   "🌧️"
+  ],
+  [
+   "Care mesaj spune „Vine bunica la noi”?",
+   "👵 ➡️ 🏠",
+   [
+    "🏠 ➡️ 👵",
+    "❌ 👵"
+   ],
+   "Bunica merge spre casa noastră.",
+   "👵"
+  ],
+  [
+   "În 🧒 ➡️ 🏠, cine merge?",
+   "copilul",
+   [
+    "casa",
+    "săgeata"
+   ],
+   "Copilul merge spre casă.",
+   "🧒"
+  ],
+  [
+   "În 🧒 ➡️ 🏠, unde merge?",
+   "acasă",
+   [
+    "la școală",
+    "nicăieri"
+   ],
+   "Săgeata arată spre casă.",
+   "🏠"
+  ],
+  [
+   "În ❤️ ➡️ 👩, cui îi e mesajul?",
+   "mamei",
+   [
+    "copilului",
+    "inimii"
+   ],
+   "Săgeata arată spre mama.",
+   "👩"
+  ],
+  [
+   "Ce semn schimbi ca „Iubesc merele” să devină „Nu vreau mere”?",
+   "❤️ cu ❌",
+   [
+    "🍎 cu 🍐",
+    "❤️ cu ❓"
+   ],
+   "Înlocuim inima cu ❌.",
+   "🔄"
+  ],
+  [
+   "Ce semn adaugi ca „Merg în parc” să devină o întrebare?",
+   "❓",
+   [
+    "❤️",
+    "❌"
+   ],
+   "Semnul întrebării face întrebarea.",
+   "❓"
+  ],
+  [
+   "Ce semn adaugi ca „Merg în parc” să devină „Nu merg în parc”?",
+   "❌",
+   [
+    "❓",
+    "❤️"
+   ],
+   "❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Ce lipsește din mesajul „Merg la școală”: 🧒 ___ 🏫?",
+   "➡️",
+   [
+    "❤️",
+    "❌"
+   ],
+   "Săgeata arată că merg.",
+   "➡️"
+  ],
+  [
+   "Ce lipsește din „Iubesc pisica”: ___ 🐱?",
+   "❤️",
+   [
+    "❌",
+    "➡️"
+   ],
+   "Inima înseamnă iubesc.",
+   "❤️"
+  ],
+  [
+   "Ce lipsește din „Unde e pisica?”: ___ 🐱?",
+   "❓",
+   [
+    "❤️",
+    "➡️"
+   ],
+   "Semnul întrebării.",
+   "❓"
+  ],
+  [
+   "Ce lipsește din „Nu vreau lapte”: ___ 🥛?",
+   "❌",
+   [
+    "❤️",
+    "❓"
+   ],
+   "❌ înseamnă nu.",
+   "❌"
+  ],
+  [
+   "Ce lipsește din „Merg la bunica”: 🧒 ➡️ ___?",
+   "👵",
+   [
+    "👶",
+    "🐶"
+   ],
+   "Bunica e capătul săgeții.",
+   "👵"
+  ],
+  [
+   "Mesajul 🧒 ➡️ 🏫 are câte desene?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Copil, săgeată, școală.",
+   "🔢"
+  ],
+  [
+   "Mesajul ❤️ ➡️ 👩 are câte desene?",
+   "3",
+   [
+    "2",
+    "1"
+   ],
+   "Inimă, săgeată, mama.",
+   "🔢"
+  ],
+  [
+   "Mesajul ❤️ 🐶 are câte desene?",
+   "2",
+   [
+    "3",
+    "1"
+   ],
+   "Inimă și cățel.",
+   "🔢"
+  ],
+  [
+   "Ce mesaj e mai lung: ❤️ 🐶 sau 🧒 ➡️ 🌳 🛝?",
+   "🧒 ➡️ 🌳 🛝",
+   [
+    "❤️ 🐶",
+    "la fel"
+   ],
+   "4 desene față de 2.",
+   "📏"
+  ],
+  [
+   "Ana desenează ☀️ 🧒 ➡️ 🏖️. Ce vrea să spună?",
+   "E soare, merg la mare.",
+   [
+    "Plouă acasă.",
+    "Merg la școală."
+   ],
+   "Soare, copil, săgeată, mare.",
+   "🏖️"
+  ],
+  [
+   "Radu desenează 🌧️ 🧒 🏠 📺. Ce vrea să spună?",
+   "Plouă, stau acasă.",
+   [
+    "E soare, merg afară.",
+    "Merg la școală."
+   ],
+   "Ploaie, copil, casă, televizor.",
+   "🌧️"
+  ],
+  [
+   "Mara desenează ❓ 👩 ➡️ 🏠. Ce întreabă?",
+   "Vine mama acasă?",
+   [
+    "Mama e bolnavă.",
+    "Unde e școala?"
+   ],
+   "❓ și săgeata spre casă.",
+   "❓"
+  ],
+  [
+   "Dan desenează ❌ 😴 ✅ ⚽. Ce vrea?",
+   "Nu dorm, mă joc.",
+   [
+    "Dorm mult.",
+    "Nu mă joc."
+   ],
+   "❌ la somn, ✅ la minge.",
+   "⚽"
+  ],
+  [
+   "Ioana desenează 🙏 🐶. Ce vrea?",
+   "Vreau un cățel, te rog.",
+   [
+    "Nu vreau cățel.",
+    "Cățelul doarme."
+   ],
+   "🙏 înseamnă te rog.",
+   "🙏"
+  ],
+  [
+   "Ce semn înseamnă „te rog”?",
+   "🙏",
+   [
+    "❌",
+    "❓"
+   ],
+   "Mâinile unite: te rog.",
+   "🙏"
+  ],
+  [
+   "Mesajul 🙏 🧸 spune…",
+   "Ursulețul, te rog.",
+   [
+    "Nu vreau ursuleț.",
+    "Ursulețul doarme."
+   ],
+   "🙏 înseamnă te rog.",
+   "🧸"
+  ],
+  [
+   "Desenezi 🧒 ➡️ 🏫 dar vrei să spui „Merg acasă”. Ce schimbi?",
+   "🏫 cu 🏠",
+   [
+    "🧒 cu 👩",
+    "➡️ cu ❤️"
+   ],
+   "Schimbăm școala cu casa.",
+   "🔄"
+  ],
+  [
+   "Desenezi ❤️ 🐶 dar vrei să spui „Iubesc pisica”. Ce schimbi?",
+   "🐶 cu 🐱",
+   [
+    "❤️ cu ❌",
+    "🐶 cu 🐭"
+   ],
+   "Schimbăm cățelul cu pisica.",
+   "🔄"
+  ],
+  [
+   "Ce semn NU se potrivește într-un mesaj de dragoste?",
+   "❌",
+   [
+    "❤️",
+    "😘"
+   ],
+   "❌ înseamnă nu.",
+   "💌"
+  ],
+  [
+   "Ce semn NU arată o întrebare?",
+   "❤️",
+   [
+    "❓",
+    "🤔"
+   ],
+   "Inima nu întreabă.",
+   "❓"
+  ],
+  [
+   "Ce semn NU arată direcția?",
+   "❤️",
+   [
+    "➡️",
+    "⬅️"
+   ],
+   "Săgețile arată direcția.",
+   "➡️"
+  ],
+  [
+   "⬅️ arată spre…",
+   "stânga",
+   [
+    "dreapta",
+    "sus"
+   ],
+   "Săgeata în stânga.",
+   "⬅️"
+  ],
+  [
+   "⬆️ arată spre…",
+   "sus",
+   [
+    "jos",
+    "stânga"
+   ],
+   "Săgeata în sus.",
+   "⬆️"
+  ],
+  [
+   "Mesajul 🏠 ⬅️ 🧒: încotro merge copilul?",
+   "spre casă",
+   [
+    "spre școală",
+    "nicăieri"
+   ],
+   "Săgeata arată spre casă.",
+   "🏠"
+  ],
+  [
+   "De ce scriem cu desene în clasa pregătitoare?",
+   "nu știm încă litere",
+   [
+    "e interzis cu litere",
+    "desenele sunt mai mari"
+   ],
+   "Desenele ne ajută până învățăm literele.",
+   "🖍️"
+  ],
+  [
+   "Ce trebuie să facă desenul ca mesajul să fie înțeles?",
+   "să fie clar",
+   [
+    "mic de tot",
+    "să fie șters"
+   ],
+   "Desenul clar se înțelege ușor.",
+   "✏️"
+  ],
+  [
+   "Mesajul ☀️ ❌ 🌧️ spune…",
+   "E soare, nu plouă.",
+   [
+    "Plouă tare.",
+    "Ninge."
+   ],
+   "Soare și ❌ la ploaie.",
+   "☀️"
+  ],
+  [
+   "Mesajul 🧒 ❤️ 📖 ❌ 📺 spune…",
+   "Iubesc cărțile, nu televizorul.",
+   [
+    "Iubesc televizorul.",
+    "Nu citesc."
+   ],
+   "❤️ la carte, ❌ la televizor.",
+   "📖"
+  ],
+  [
+   "Mesajul 🧒 🦷 🪥 🌙 spune…",
+   "Seara mă spăl pe dinți.",
+   [
+    "Mănânc bomboane.",
+    "Dimineața dorm."
+   ],
+   "Dinte, periuță, lună.",
+   "🪥"
+  ],
+  [
+   "Mesajul 🧒 🧼 🙌 🍽️ spune…",
+   "Mâini curate la masă.",
+   [
+    "Nu mă spăl.",
+    "Mănânc pe jos."
+   ],
+   "Săpun, mâini, masă.",
+   "🧼"
+  ],
+  [
+   "Ce răspuns desenat dai la „Câte mere vrei?”, dacă vrei 3?",
+   "🍎🍎🍎",
+   [
+    "🍎",
+    "🍎🍎"
+   ],
+   "Desenăm 3 mere.",
+   "🍎"
+  ],
+  [
+   "Ce răspuns desenat dai la „Câte mingi ai?”, dacă ai 2?",
+   "⚽⚽",
+   [
+    "⚽",
+    "⚽⚽⚽"
+   ],
+   "Desenăm 2 mingi.",
+   "⚽"
+  ],
+  [
+   "Ce răspuns desenat dai la „Câți ani ai?”, dacă ai 6?",
+   "6 lumânări",
+   [
+    "2 lumânări",
+    "10 lumânări"
+   ],
+   "Câte o lumânare pentru fiecare an.",
+   "🎂"
+  ],
+  [
+   "Mesajul 🍎🍎 + 🍎 arată câte mere?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "2 + 1 = 3.",
+   "🍎"
+  ],
+  [
+   "Mesajul 🍬🍬🍬 ❌ 🍬 spune că mai rămân câte bomboane?",
+   "2",
+   [
+    "3",
+    "4"
+   ],
+   "3 − 1 = 2.",
+   "🍬"
+  ],
+  [
+   "Ce mesaj e o întrebare: ❓ 🍕 sau ❤️ 🍕?",
+   "❓ 🍕",
+   [
+    "❤️ 🍕",
+    "❌ 🍕"
+   ],
+   "❓ arată întrebarea.",
+   "🍕"
+  ],
+  [
+   "Ce mesaj e un „nu”: ❌ 🍕 sau ❤️ 🍕?",
+   "❌ 🍕",
+   [
+    "❤️ 🍕",
+    "❓ 🍕"
+   ],
+   "❌ înseamnă nu.",
+   "🍕"
+  ],
+  [
+   "Desenele țin locul cuvintelor. Adevărat?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa scriem cu simboluri.",
+   "✅"
+  ],
+  [
+   "Mesajul desenat poate fi citit doar de cel care l-a făcut. Adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Oricine îl privește îl poate citi.",
+   "❌"
+  ],
+  [
+   "Semnul ❓ arată că spunem „nu”. Adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "❓ arată întrebarea.",
+   "❌"
+  ],
+  [
+   "Mesajul 👧 🎂 🎉 spune…",
+   "E ziua fetiței.",
+   [
+    "Fetița e tristă.",
+    "E noapte."
+   ],
+   "Tortul și petrecerea: zi de naștere.",
+   "🎂"
+  ],
+  [
+   "Mesajul 🎄 🎁 🧒 😀 spune…",
+   "Cadouri de Crăciun.",
+   [
+    "Vară la mare.",
+    "Copil bolnav."
+   ],
+   "Bradul și cadoul: Crăciun.",
+   "🎄"
+  ],
+  [
+   "Mesajul 🌷 ➡️ 👩 spune…",
+   "O floare pentru mama.",
+   [
+    "Mama pleacă.",
+    "Nu vreau flori."
+   ],
+   "Floarea merge spre mama.",
+   "🌷"
+  ],
+  [
+   "Ce desen folosești pentru „mulțumit” într-un răspuns?",
+   "😀",
+   [
+    "😢",
+    "😡"
+   ],
+   "Fața veselă arată că ești mulțumit.",
+   "😀"
+  ]
+ ]
+}

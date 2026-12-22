@@ -1,0 +1,1648 @@
+{
+ "id": "0-romana-pozitia-la-scris",
+ "titlu": "Cum stăm la scris: sus, jos, stânga, dreapta pe foaie",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cum stăm pe scaun când scriem?",
+   "drept",
+   [
+    "aplecați tare",
+    "întorși"
+   ],
+   "Stăm drept, cu spatele lângă spătar.",
+   "🪑"
+  ],
+  [
+   "Unde stau tălpile când scriem?",
+   "pe podea",
+   [
+    "pe scaun",
+    "pe masă"
+   ],
+   "Tălpile stau pe podea.",
+   "🦶"
+  ],
+  [
+   "Ce face mâna care nu scrie?",
+   "ține foaia",
+   [
+    "se joacă",
+    "stă sub masă"
+   ],
+   "Cu cealaltă mână ținem foaia.",
+   "✋"
+  ],
+  [
+   "Cu câte degete ținem creionul?",
+   "3",
+   [
+    "1",
+    "5"
+   ],
+   "Degetul mare, arătătorul și mijlociul.",
+   "✏️"
+  ],
+  [
+   "Unde stau antebrațele când scriem?",
+   "pe masă",
+   [
+    "sub masă",
+    "pe cap"
+   ],
+   "Antebrațele se sprijină pe masă.",
+   "💪"
+  ],
+  [
+   "De unde începem să scriem pe foaie?",
+   "din stânga, sus",
+   [
+    "din dreapta, jos",
+    "de la mijloc"
+   ],
+   "Pornim din stânga, sus.",
+   "📄"
+  ],
+  [
+   "Spre ce parte scriem pe rând?",
+   "spre dreapta",
+   [
+    "spre stânga",
+    "în sus"
+   ],
+   "Mergem din stânga spre dreapta.",
+   "➡️"
+  ],
+  [
+   "Unde e spatele când scriem?",
+   "lângă spătar",
+   [
+    "pe masă",
+    "aplecat jos"
+   ],
+   "Spatele stă drept, lângă spătar.",
+   "🪑"
+  ],
+  [
+   "Strângem tare creionul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Îl ținem ușor, ca mâna să nu obosească.",
+   "✏️"
+  ],
+  [
+   "Ne aplecăm mult peste foaie?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu ne aplecăm prea tare peste foaie.",
+   "📄"
+  ],
+  [
+   "Stăm drept când scriem?",
+   "da",
+   [
+    "nu"
+   ],
+   "Stăm drept pe scaun.",
+   "🧒"
+  ],
+  [
+   "Pe foaie, ⭐ e sus și 🌷 e jos. Unde e steluța?",
+   "sus",
+   [
+    "jos",
+    "în stânga"
+   ],
+   "Steluța e în partea de sus.",
+   "⭐"
+  ],
+  [
+   "Pe foaie, ⭐ e sus și 🌷 e jos. Unde e floarea?",
+   "jos",
+   [
+    "sus",
+    "în dreapta"
+   ],
+   "Floarea e în partea de jos.",
+   "🌷"
+  ],
+  [
+   "Pe foaie, ⚽ e în stânga și 🦋 în dreapta. Unde e mingea?",
+   "în stânga",
+   [
+    "în dreapta",
+    "sus"
+   ],
+   "Mingea e în stânga foii.",
+   "⚽"
+  ],
+  [
+   "Pe foaie, ⚽ e în stânga și 🦋 în dreapta. Unde e fluturele?",
+   "în dreapta",
+   [
+    "în stânga",
+    "jos"
+   ],
+   "Fluturele e în dreapta foii.",
+   "🦋"
+  ],
+  [
+   "Soarele e desenat sus pe foaie. Unde e soarele?",
+   "sus",
+   [
+    "jos",
+    "în stânga"
+   ],
+   "Soarele e în partea de sus.",
+   "☀️"
+  ],
+  [
+   "Căsuța e desenată în dreapta foii. Unde e căsuța?",
+   "în dreapta",
+   [
+    "în stânga",
+    "sus"
+   ],
+   "Căsuța e în partea dreaptă.",
+   "🏠"
+  ],
+  [
+   "Iarba e desenată jos pe foaie. Unde e iarba?",
+   "jos",
+   [
+    "sus",
+    "în dreapta"
+   ],
+   "Iarba e în partea de jos.",
+   "🌱"
+  ],
+  [
+   "Copacul e desenat în stânga foii. Unde e copacul?",
+   "în stânga",
+   [
+    "în dreapta",
+    "jos"
+   ],
+   "Copacul e în partea stângă.",
+   "🌳"
+  ],
+  [
+   "Norul e desenat sus pe foaie. Unde e norul?",
+   "sus",
+   [
+    "jos",
+    "în dreapta"
+   ],
+   "Norul e în partea de sus.",
+   "☁️"
+  ],
+  [
+   "Unde punem foaia când scriem?",
+   "în fața noastră",
+   [
+    "pe genunchi",
+    "sub masă"
+   ],
+   "Foaia stă în fața noastră.",
+   "📄"
+  ],
+  [
+   "Ce ținem cu trei degete?",
+   "creionul",
+   [
+    "foaia",
+    "scaunul"
+   ],
+   "Creionul îl ținem cu trei degete.",
+   "✏️"
+  ],
+  [
+   "Cu ce scriem pe foaie?",
+   "cu creionul",
+   [
+    "cu lingura",
+    "cu pieptenele"
+   ],
+   "Scriem cu creionul.",
+   "✏️"
+  ],
+  [
+   "Ce mână îți arată partea dreaptă?",
+   "mâna dreaptă",
+   [
+    "mâna stângă",
+    "piciorul"
+   ],
+   "Mâna dreaptă arată dreapta.",
+   "🫱"
+  ],
+  [
+   "Ce mână îți arată partea stângă?",
+   "mâna stângă",
+   [
+    "mâna dreaptă",
+    "nasul"
+   ],
+   "Mâna stângă arată stânga.",
+   "🫲"
+  ],
+  [
+   "Unde stă vârful creionului?",
+   "pe foaie",
+   [
+    "în gură",
+    "în aer"
+   ],
+   "Vârful creionului atinge foaia.",
+   "✏️"
+  ],
+  [
+   "Ce degete țin creionul: mare, arătător și…?",
+   "mijlociu",
+   [
+    "inelar",
+    "cel mic"
+   ],
+   "Degetul mare, arătătorul și mijlociul.",
+   "✍️"
+  ],
+  [
+   "Pe ce stăm când scriem?",
+   "pe scaun",
+   [
+    "pe masă",
+    "pe ghiozdan"
+   ],
+   "Stăm pe scaun, drept.",
+   "🪑"
+  ],
+  [
+   "Unde scriem?",
+   "la masă",
+   [
+    "în pat",
+    "pe jos, culcați"
+   ],
+   "Scriem la masă.",
+   "🪑"
+  ],
+  [
+   "Partea de sus a foii e unde punem…",
+   "titlul",
+   [
+    "ultimul rând",
+    "nimic"
+   ],
+   "Titlul îl scriem sus.",
+   "📝"
+  ],
+  [
+   "Când scriem un rând, mergem din stânga spre…",
+   "dreapta",
+   [
+    "stânga",
+    "jos"
+   ],
+   "Scriem din stânga spre dreapta.",
+   "➡️"
+  ],
+  [
+   "Ce se întâmplă cu mâna dacă stăm frumos?",
+   "nu obosește",
+   [
+    "doare",
+    "tremură"
+   ],
+   "Poziția bună ne ajută să nu obosim.",
+   "😊"
+  ],
+  [
+   "Ce e jos, sub masă, când scriem?",
+   "tălpile pe podea",
+   [
+    "creionul",
+    "caietul"
+   ],
+   "Tălpile stau pe podea.",
+   "🦶"
+  ],
+  [
+   "Mușcăm creionul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Creionul nu se pune în gură.",
+   "✏️"
+  ],
+  [
+   "Ascuțim creionul când s-a tocit?",
+   "da",
+   [
+    "nu"
+   ],
+   "Un creion ascuțit scrie frumos.",
+   "✏️"
+  ],
+  [
+   "Cu ce ascuțim creionul?",
+   "cu ascuțitoarea",
+   [
+    "cu radiera",
+    "cu rigla"
+   ],
+   "Ascuțitoarea face vârf creionului.",
+   "✏️"
+  ],
+  [
+   "Cu ce ștergem o greșeală de creion?",
+   "cu radiera",
+   [
+    "cu ascuțitoarea",
+    "cu degetul ud"
+   ],
+   "Radiera șterge creionul.",
+   "🧽"
+  ],
+  [
+   "Unde ținem creioanele?",
+   "în penar",
+   [
+    "în buzunarul cu mâncare",
+    "pe jos"
+   ],
+   "Penarul păstrează creioanele.",
+   "🖍️"
+  ],
+  [
+   "Picioarele stau…",
+   "pe podea",
+   [
+    "pe masă",
+    "încrucișate pe scaun"
+   ],
+   "Tălpile stau pe podea.",
+   "🦶"
+  ],
+  [
+   "Unde e stânga pe foaie: lângă mâna stângă sau dreaptă?",
+   "lângă mâna stângă",
+   [
+    "lângă mâna dreaptă",
+    "sus"
+   ],
+   "Stânga e de partea mâinii stângi.",
+   "🫲"
+  ],
+  [
+   "Ce parte a foii e mai aproape de noi?",
+   "jos",
+   [
+    "sus",
+    "mijlocul"
+   ],
+   "Partea de jos e lângă noi.",
+   "📄"
+  ],
+  [
+   "Ce parte a foii e mai departe de noi?",
+   "sus",
+   [
+    "jos",
+    "stânga"
+   ],
+   "Partea de sus e mai departe.",
+   "📄"
+  ],
+  [
+   "Foaia stă dreaptă sau puțin înclinată?",
+   "puțin înclinată",
+   [
+    "întoarsă invers",
+    "în picioare"
+   ],
+   "Foaia stă puțin înclinată.",
+   "📄"
+  ],
+  [
+   "Unde e mâna care scrie?",
+   "pe foaie, cu creionul",
+   [
+    "în buzunar",
+    "sub bancă"
+   ],
+   "Mâna care scrie ține creionul.",
+   "✍️"
+  ],
+  [
+   "Cum ținem creionul: ușor sau foarte tare?",
+   "ușor",
+   [
+    "foarte tare",
+    "cu pumnul"
+   ],
+   "Nu strângem creionul prea tare.",
+   "✏️"
+  ],
+  [
+   "Scriem de jos în sus pe foaie?",
+   "nu",
+   [
+    "da"
+   ],
+   "Începem sus și coborâm rând cu rând.",
+   "📄"
+  ],
+  [
+   "Pornim scrisul din stânga?",
+   "da",
+   [
+    "nu"
+   ],
+   "Pornim din stânga, sus.",
+   "⬅️"
+  ],
+  [
+   "Ce desenezi sus pe foaie: cerul sau iarba?",
+   "cerul",
+   [
+    "iarba",
+    "pământul"
+   ],
+   "Cerul e sus.",
+   "☁️"
+  ],
+  [
+   "Ce desenezi jos pe foaie: pământul sau soarele?",
+   "pământul",
+   [
+    "soarele",
+    "norii"
+   ],
+   "Pământul e jos.",
+   "🌱"
+  ],
+  [
+   "Cine te învață cum să stai la scris?",
+   "doamna învățătoare",
+   [
+    "vânzătoarea",
+    "șoferul"
+   ],
+   "La școală învățăm cum să stăm.",
+   "👩‍🏫"
+  ],
+  [
+   "Unde scriem: la lumină sau la întuneric?",
+   "la lumină",
+   [
+    "la întuneric",
+    "sub pătură"
+   ],
+   "Scriem unde se vede bine.",
+   "💡"
+  ],
+  [
+   "Cum e corpul tău când scrii?",
+   "drept",
+   [
+    "strâmb",
+    "culcat"
+   ],
+   "Stăm drept la masă.",
+   "🧒"
+  ],
+  [
+   "Ochii stau aproape de tot de foaie?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ochii stau cam la un cot de foaie.",
+   "👀"
+  ],
+  [
+   "Scriem cu vârful creionului sau cu capătul?",
+   "cu vârful",
+   [
+    "cu capătul",
+    "cu mijlocul"
+   ],
+   "Vârful ascuțit scrie.",
+   "✏️"
+  ],
+  [
+   "Ce ținem drept la masă?",
+   "spatele",
+   [
+    "creionul în gură",
+    "scaunul în mână"
+   ],
+   "Spatele stă drept.",
+   "🧍"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce degete țin creionul?",
+   "mare, arătător, mijlociu",
+   [
+    "toate cinci",
+    "doar cel mic"
+   ],
+   "Trei degete țin creionul.",
+   "✍️"
+  ],
+  [
+   "Unde stau degetele pe creion?",
+   "deasupra vârfului",
+   [
+    "chiar pe vârf",
+    "la capăt, sus"
+   ],
+   "Degetele stau puțin mai sus de vârf.",
+   "✏️"
+  ],
+  [
+   "Cât de departe stau ochii de foaie?",
+   "cam un cot",
+   [
+    "un deget",
+    "un metru"
+   ],
+   "Ochii stau cam la un cot de foaie.",
+   "👀"
+  ],
+  [
+   "Cum stă foaia pe masă?",
+   "puțin înclinată",
+   [
+    "îndoită",
+    "pe marginea mesei"
+   ],
+   "Foaia stă în față, puțin înclinată.",
+   "📄"
+  ],
+  [
+   "Ai terminat un rând. Unde scrii mai departe?",
+   "pe rândul de dedesubt",
+   [
+    "pe rândul de sus",
+    "pe spatele foii"
+   ],
+   "Trecem pe rândul de dedesubt.",
+   "⬇️"
+  ],
+  [
+   "Pe rândul nou, de unde pornești?",
+   "din stânga",
+   [
+    "din dreapta",
+    "de la mijloc"
+   ],
+   "Fiecare rând începe în stânga.",
+   "⬅️"
+  ],
+  [
+   "Andrei stă aplecat cu nasul pe foaie. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ochii stau cam la un cot de foaie.",
+   "🧒"
+  ],
+  [
+   "Maria ține foaia cu mâna stângă și scrie cu dreapta. E bine?",
+   "da",
+   [
+    "nu"
+   ],
+   "O mână scrie, cealaltă ține foaia.",
+   "👧"
+  ],
+  [
+   "Radu are picioarele pe scaun. Ce trebuie să facă?",
+   "tălpile pe podea",
+   [
+    "să se culce",
+    "să stea pe masă"
+   ],
+   "Tălpile stau pe podea.",
+   "👦"
+  ],
+  [
+   "Ioana strânge tare creionul și o doare mâna. Ce face?",
+   "îl ține ușor",
+   [
+    "strânge mai tare",
+    "aruncă creionul"
+   ],
+   "Ținut ușor, creionul nu obosește mâna.",
+   "✏️"
+  ],
+  [
+   "Pe foaie, 🐱 e sus, în stânga. Unde e pisica?",
+   "sus, în stânga",
+   [
+    "jos, în dreapta",
+    "sus, în dreapta"
+   ],
+   "Sus și spre mâna stângă.",
+   "🐱"
+  ],
+  [
+   "Pe foaie, 🐶 e jos, în dreapta. Unde e cățelul?",
+   "jos, în dreapta",
+   [
+    "sus, în stânga",
+    "jos, în stânga"
+   ],
+   "Jos și spre mâna dreaptă.",
+   "🐶"
+  ],
+  [
+   "Pe foaie, 🍎 e sus, în dreapta. Unde e mărul?",
+   "sus, în dreapta",
+   [
+    "jos, în dreapta",
+    "sus, în stânga"
+   ],
+   "Sus și spre mâna dreaptă.",
+   "🍎"
+  ],
+  [
+   "Pe foaie, 🚗 e jos, în stânga. Unde e mașina?",
+   "jos, în stânga",
+   [
+    "sus, în stânga",
+    "jos, în dreapta"
+   ],
+   "Jos și spre mâna stângă.",
+   "🚗"
+  ],
+  [
+   "Pe foaie, 🌙 e la mijloc. Unde e luna?",
+   "la mijloc",
+   [
+    "sus",
+    "în colț"
+   ],
+   "Luna e în mijlocul foii.",
+   "🌙"
+  ],
+  [
+   "Desenează ☀️ sus, în dreapta. Unde pui soarele?",
+   "sus, în dreapta",
+   [
+    "jos, în stânga",
+    "la mijloc"
+   ],
+   "Sus și spre mâna dreaptă.",
+   "☀️"
+  ],
+  [
+   "Desenează 🏠 jos, în stânga. Unde pui casa?",
+   "jos, în stânga",
+   [
+    "sus, în dreapta",
+    "sus, în stânga"
+   ],
+   "Jos și spre mâna stângă.",
+   "🏠"
+  ],
+  [
+   "Unde scrii numele pe o foaie de lucru?",
+   "sus",
+   [
+    "jos, în colț",
+    "pe spate"
+   ],
+   "Numele îl scriem sus.",
+   "📝"
+  ],
+  [
+   "În ce colț începe primul rând?",
+   "stânga sus",
+   [
+    "dreapta jos",
+    "stânga jos"
+   ],
+   "Primul rând începe în stânga, sus.",
+   "📄"
+  ],
+  [
+   "În ce colț se termină ultimul rând?",
+   "dreapta jos",
+   [
+    "stânga sus",
+    "dreapta sus"
+   ],
+   "Ultimul rând se termină jos, în dreapta.",
+   "📄"
+  ],
+  [
+   "De ce ținem foaia cu cealaltă mână?",
+   "ca să nu fugă",
+   [
+    "ca să o rupem",
+    "ca să o îndoim"
+   ],
+   "Foaia ținută nu alunecă.",
+   "✋"
+  ],
+  [
+   "De ce stăm drept la scris?",
+   "ca să nu obosim",
+   [
+    "ca să dormim",
+    "ca să cădem"
+   ],
+   "Spatele drept ne ajută.",
+   "🧍"
+  ],
+  [
+   "De ce nu strângem creionul tare?",
+   "obosește mâna",
+   [
+    "se colorează",
+    "crește creionul"
+   ],
+   "Mâna obosește dacă strângem tare.",
+   "✋"
+  ],
+  [
+   "Ce NU facem la scris?",
+   "ne legănăm pe scaun",
+   [
+    "stăm drept",
+    "ținem foaia"
+   ],
+   "Pe scaun stăm liniștiți.",
+   "🪑"
+  ],
+  [
+   "Ce NU facem la scris?",
+   "ținem creionul în pumn",
+   [
+    "creion cu 3 degete",
+    "stăm drept"
+   ],
+   "Creionul se ține cu trei degete.",
+   "✊"
+  ],
+  [
+   "Ce NU facem la scris?",
+   "ne culcăm pe bancă",
+   [
+    "tălpile pe podea",
+    "antebrațele pe masă"
+   ],
+   "Stăm drept, nu culcați.",
+   "😴"
+  ],
+  [
+   "Ce facem corect la scris?",
+   "tălpile pe podea",
+   [
+    "picioarele pe bancă",
+    "ne aplecăm tare"
+   ],
+   "Tălpile stau pe podea.",
+   "🦶"
+  ],
+  [
+   "Ce facem corect la scris?",
+   "ținem foaia",
+   [
+    "ținem foaia cu dinții",
+    "lăsăm foaia"
+   ],
+   "O mână ține foaia.",
+   "✋"
+  ],
+  [
+   "Elena scrie cu mâna stângă. Cu ce mână ține foaia?",
+   "cu dreapta",
+   [
+    "cu stânga",
+    "cu nicio mână"
+   ],
+   "Cealaltă mână ține foaia.",
+   "👧"
+  ],
+  [
+   "Vlad scrie cu mâna dreaptă. Cu ce mână ține foaia?",
+   "cu stânga",
+   [
+    "cu dreapta",
+    "cu cotul"
+   ],
+   "Cealaltă mână ține foaia.",
+   "👦"
+  ],
+  [
+   "Pe foaie: 🍎 🍐 🍌, de la stânga. Ce fruct e primul în stânga?",
+   "🍎",
+   [
+    "🍐",
+    "🍌"
+   ],
+   "Mărul e primul din stânga.",
+   "🍎"
+  ],
+  [
+   "Pe foaie: 🍎 🍐 🍌, de la stânga. Ce fruct e ultimul, în dreapta?",
+   "🍌",
+   [
+    "🍎",
+    "🍐"
+   ],
+   "Banana e ultima, în dreapta.",
+   "🍌"
+  ],
+  [
+   "Pe foaie: 🐱 🐶 🐰, de la stânga. Ce e la mijloc?",
+   "🐶",
+   [
+    "🐱",
+    "🐰"
+   ],
+   "Cățelul e la mijloc.",
+   "🐶"
+  ],
+  [
+   "Pe foaie: ⭐ sus, 🌳 la mijloc, 🌷 jos. Ce e la mijloc?",
+   "🌳",
+   [
+    "⭐",
+    "🌷"
+   ],
+   "Copacul e la mijloc.",
+   "🌳"
+  ],
+  [
+   "Pe foaie: ☁️ sus, 🏠 jos. Ce e deasupra casei?",
+   "☁️",
+   [
+    "🏠",
+    "🌷"
+   ],
+   "Norul e sus, deasupra casei.",
+   "☁️"
+  ],
+  [
+   "Pe foaie: ☁️ sus, 🏠 jos. Ce e sub nor?",
+   "🏠",
+   [
+    "☁️",
+    "⭐"
+   ],
+   "Casa e jos, sub nor.",
+   "🏠"
+  ],
+  [
+   "Mergi pe foaie de la ⚽ (stânga) la 🦋 (dreapta). Încotro mergi?",
+   "spre dreapta",
+   [
+    "spre stânga",
+    "în jos"
+   ],
+   "De la stânga spre dreapta.",
+   "➡️"
+  ],
+  [
+   "Mergi pe foaie de la ⭐ (sus) la 🌷 (jos). Încotro mergi?",
+   "în jos",
+   [
+    "în sus",
+    "spre stânga"
+   ],
+   "De sus în jos.",
+   "⬇️"
+  ],
+  [
+   "Mergi de la 🌷 (jos) la ⭐ (sus). Încotro mergi?",
+   "în sus",
+   [
+    "în jos",
+    "spre dreapta"
+   ],
+   "De jos în sus.",
+   "⬆️"
+  ],
+  [
+   "Mergi de la 🦋 (dreapta) la ⚽ (stânga). Încotro mergi?",
+   "spre stânga",
+   [
+    "spre dreapta",
+    "în sus"
+   ],
+   "De la dreapta spre stânga.",
+   "⬅️"
+  ],
+  [
+   "Cum stă spatele: lipit de masă sau lângă spătar?",
+   "lângă spătar",
+   [
+    "lipit de masă",
+    "în aer"
+   ],
+   "Spatele stă lângă spătar.",
+   "🪑"
+  ],
+  [
+   "Unde stau coatele, ca să nu cadă de pe masă?",
+   "pe masă",
+   [
+    "în aer",
+    "pe genunchi"
+   ],
+   "Antebrațele stau pe masă.",
+   "💪"
+  ],
+  [
+   "Când scriem mult, ce facem dacă obosește mâna?",
+   "facem o pauză",
+   [
+    "strângem tare",
+    "ne culcăm"
+   ],
+   "O pauză scurtă odihnește mâna.",
+   "🖐️"
+  ],
+  [
+   "Ce gimnastică facem pentru degete?",
+   "mișcăm degetele",
+   [
+    "sărim pe bancă",
+    "strigăm"
+   ],
+   "Mișcăm degetele ca la pian.",
+   "🎹"
+  ],
+  [
+   "Unde e marginea din stânga a caietului?",
+   "lângă mâna stângă",
+   [
+    "lângă mâna dreaptă",
+    "sus"
+   ],
+   "Stânga e de partea mâinii stângi.",
+   "📒"
+  ],
+  [
+   "Ce fel de vârf are un creion bun de scris?",
+   "ascuțit",
+   [
+    "rupt",
+    "tocit de tot"
+   ],
+   "Vârful ascuțit scrie frumos.",
+   "✏️"
+  ],
+  [
+   "Pe foaie, primul desen e în stânga. Al doilea unde vine?",
+   "în dreapta lui",
+   [
+    "în stânga lui",
+    "sub masă"
+   ],
+   "Mergem spre dreapta.",
+   "➡️"
+  ],
+  [
+   "Pe foaie, primul rând e sus. Al doilea rând unde vine?",
+   "dedesubt",
+   [
+    "deasupra",
+    "în colț"
+   ],
+   "Rândurile coboară, unul sub altul.",
+   "⬇️"
+  ],
+  [
+   "Când desenezi un om, capul e sus sau jos?",
+   "sus",
+   [
+    "jos",
+    "în dreapta"
+   ],
+   "Capul e sus, picioarele jos.",
+   "🧍"
+  ],
+  [
+   "Când desenezi un om, picioarele sunt…",
+   "jos",
+   [
+    "sus",
+    "în stânga"
+   ],
+   "Picioarele sunt jos.",
+   "🦵"
+  ],
+  [
+   "Când desenezi un copac, rădăcina e…",
+   "jos",
+   [
+    "sus",
+    "în dreapta"
+   ],
+   "Rădăcina e jos, coroana sus.",
+   "🌳"
+  ],
+  [
+   "Când desenezi un copac, coroana cu frunze e…",
+   "sus",
+   [
+    "jos",
+    "în stânga"
+   ],
+   "Coroana e sus.",
+   "🌳"
+  ],
+  [
+   "Unde stă creionul când nu scriem?",
+   "în penar",
+   [
+    "în gură",
+    "pe jos"
+   ],
+   "Creionul se pune la loc.",
+   "🖍️"
+  ],
+  [
+   "Ce instrument de scris e bun pentru clasa pregătitoare?",
+   "creionul",
+   [
+    "stiloul cu cerneală",
+    "markerul gros"
+   ],
+   "Începem cu creionul.",
+   "✏️"
+  ],
+  [
+   "Dacă scrii mult cu capul aplecat, ce te doare?",
+   "gâtul și spatele",
+   [
+    "urechile",
+    "genunchii"
+   ],
+   "Stăm drept ca să nu ne doară.",
+   "🧍"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce ordine e bună: mă așez drept, iau creionul, apoi…?",
+   "încep sus, în stânga",
+   [
+    "încep jos, în dreapta",
+    "mă culc"
+   ],
+   "Pornim din stânga, sus.",
+   "✍️"
+  ],
+  [
+   "Ce faci întâi, înainte să scrii?",
+   "mă așez drept",
+   [
+    "scriu repede",
+    "mă aplec"
+   ],
+   "Întâi ne așezăm corect.",
+   "🪑"
+  ],
+  [
+   "Ultimul lucru, după ce termini de scris?",
+   "pun creionul în penar",
+   [
+    "las creionul pe jos",
+    "rup foaia"
+   ],
+   "Strângem instrumentele.",
+   "🖍️"
+  ],
+  [
+   "Pe foaie: 🐱 sus, în stânga; 🐶 sus, în dreapta. Ce e în dreapta pisicii?",
+   "🐶",
+   [
+    "🐱",
+    "nimic"
+   ],
+   "Cățelul e în dreapta pisicii.",
+   "🐶"
+  ],
+  [
+   "Pe foaie: 🐱 sus, în stânga; 🐶 jos, în stânga. Ce e sub pisică?",
+   "🐶",
+   [
+    "🐱",
+    "nimic"
+   ],
+   "Cățelul e jos, sub pisică.",
+   "🐶"
+  ],
+  [
+   "Pe foaie: 🍎 jos, în dreapta; 🍐 sus, în dreapta. Ce e deasupra mărului?",
+   "🍐",
+   [
+    "🍎",
+    "nimic"
+   ],
+   "Para e sus, deasupra mărului.",
+   "🍐"
+  ],
+  [
+   "Pe foaie: 🚗 jos, în stânga; 🚌 jos, în dreapta. Ce e în stânga autobuzului?",
+   "🚗",
+   [
+    "🚌",
+    "nimic"
+   ],
+   "Mașina e în stânga.",
+   "🚗"
+  ],
+  [
+   "Mută ⭐ din stânga sus în dreapta sus. Încotro o muți?",
+   "spre dreapta",
+   [
+    "în jos",
+    "spre stânga"
+   ],
+   "Rămâne sus și merge spre dreapta.",
+   "⭐"
+  ],
+  [
+   "Mută 🌷 din stânga jos în stânga sus. Încotro o muți?",
+   "în sus",
+   [
+    "în jos",
+    "spre dreapta"
+   ],
+   "Rămâne în stânga și urcă.",
+   "🌷"
+  ],
+  [
+   "Mută ⚽ din dreapta sus în dreapta jos. Încotro îl muți?",
+   "în jos",
+   [
+    "în sus",
+    "spre stânga"
+   ],
+   "Rămâne în dreapta și coboară.",
+   "⚽"
+  ],
+  [
+   "Pe un rând: 🍎 🍐 🍌 🍇. Ce e imediat în dreapta perei?",
+   "🍌",
+   [
+    "🍎",
+    "🍇"
+   ],
+   "După pară, spre dreapta, e banana.",
+   "🍐"
+  ],
+  [
+   "Pe un rând: 🍎 🍐 🍌 🍇. Ce e imediat în stânga bananei?",
+   "🍐",
+   [
+    "🍇",
+    "🍎"
+   ],
+   "În stânga bananei e para.",
+   "🍌"
+  ],
+  [
+   "Pe un rând: 🐱 🐶 🐰 🐻. Ce e al doilea din stânga?",
+   "🐶",
+   [
+    "🐰",
+    "🐻"
+   ],
+   "Primul e pisica, al doilea cățelul.",
+   "🐶"
+  ],
+  [
+   "Pe un rând: 🐱 🐶 🐰 🐻. Ce e ultimul, în dreapta?",
+   "🐻",
+   [
+    "🐱",
+    "🐰"
+   ],
+   "Ultimul din dreapta e ursul.",
+   "🐻"
+  ],
+  [
+   "Pe un rând: ⭐ ⭐ 🌙 ⭐. Pe al câtelea loc e luna, din stânga?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Numărăm din stânga: 1, 2, 3.",
+   "🌙"
+  ],
+  [
+   "Pe un rând: 🔴 🔵 🔵 🔵. Pe al câtelea loc e roșul, din stânga?",
+   "1",
+   [
+    "4",
+    "2"
+   ],
+   "Roșul e primul din stânga.",
+   "🔴"
+  ],
+  [
+   "Pe foaie sunt 2 rânduri. Unde se termină primul rând?",
+   "sus, în dreapta",
+   [
+    "jos, în stânga",
+    "la mijloc"
+   ],
+   "Primul rând e sus și merge spre dreapta.",
+   "📄"
+  ],
+  [
+   "Unde începe al doilea rând?",
+   "în stânga, dedesubt",
+   [
+    "în dreapta, sus",
+    "la mijloc"
+   ],
+   "Revenim în stânga, pe rândul de jos.",
+   "↩️"
+  ],
+  [
+   "Ce NU e bine: spate drept, tălpi pe podea sau nasul pe foaie?",
+   "nasul pe foaie",
+   [
+    "spate drept",
+    "tălpi pe podea"
+   ],
+   "Ochii stau cam la un cot de foaie.",
+   "👃"
+  ],
+  [
+   "Ce NU e bine: creionul cu 3 degete, foaia ținută sau creionul în pumn?",
+   "creionul în pumn",
+   [
+    "creionul cu 3 degete",
+    "foaia ținută"
+   ],
+   "Creionul se ține cu trei degete.",
+   "✊"
+  ],
+  [
+   "Ce NU e bine: antebrațe pe masă, picioare pe scaun sau spate drept?",
+   "picioare pe scaun",
+   [
+    "antebrațe pe masă",
+    "spate drept"
+   ],
+   "Tălpile stau pe podea.",
+   "🦵"
+  ],
+  [
+   "Mihai scrie începând din dreapta. Ce îi spui?",
+   "începe din stânga",
+   [
+    "e foarte bine",
+    "începe de jos"
+   ],
+   "Scrierea pornește din stânga.",
+   "👦"
+  ],
+  [
+   "Ana scrie rândurile de jos în sus. Ce îi spui?",
+   "începe de sus",
+   [
+    "e foarte bine",
+    "începe de la mijloc"
+   ],
+   "Rândurile se scriu de sus în jos.",
+   "👧"
+  ],
+  [
+   "Dan ține creionul chiar de vârf. Ce îi spui?",
+   "puțin mai sus",
+   [
+    "și mai jos",
+    "cu pumnul"
+   ],
+   "Degetele stau puțin mai sus de vârf.",
+   "👦"
+  ],
+  [
+   "Sara își lasă foaia să alunece. Ce uită?",
+   "să o țină",
+   [
+    "să cânte",
+    "să se aplece"
+   ],
+   "Cealaltă mână ține foaia.",
+   "👧"
+  ],
+  [
+   "Luca stă cu spatele departe de spătar, aplecat. Ce face greșit?",
+   "nu stă drept",
+   [
+    "ține foaia",
+    "are tălpile jos"
+   ],
+   "Spatele stă drept, lângă spătar.",
+   "👦"
+  ],
+  [
+   "Desenezi un tren de la stânga la dreapta. Unde e locomotiva, la început?",
+   "în stânga",
+   [
+    "în dreapta",
+    "jos"
+   ],
+   "Începem din stânga.",
+   "🚂"
+  ],
+  [
+   "Scrii 1, 2, 3 pe rând. Unde e 3?",
+   "în dreapta",
+   [
+    "în stânga",
+    "sus"
+   ],
+   "Scriem spre dreapta: 3 e ultimul.",
+   "🔢"
+  ],
+  [
+   "Scrii 1, 2, 3 pe rând. Unde e 1?",
+   "în stânga",
+   [
+    "în dreapta",
+    "jos"
+   ],
+   "Primul e în stânga.",
+   "🔢"
+  ],
+  [
+   "Scrii 1, 2, 3 pe rând. Ce e la mijloc?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "1 în stânga, 2 la mijloc, 3 în dreapta.",
+   "🔢"
+  ],
+  [
+   "Foaia are 4 colțuri. Câte sunt sus?",
+   "2",
+   [
+    "1",
+    "4"
+   ],
+   "Stânga sus și dreapta sus.",
+   "📄"
+  ],
+  [
+   "Foaia are 4 colțuri. Câte sunt în stânga?",
+   "2",
+   [
+    "3",
+    "1"
+   ],
+   "Stânga sus și stânga jos.",
+   "📄"
+  ],
+  [
+   "Ce colț e opus colțului stânga sus?",
+   "dreapta jos",
+   [
+    "dreapta sus",
+    "stânga jos"
+   ],
+   "Pe diagonală: dreapta jos.",
+   "📄"
+  ],
+  [
+   "Ce colț e opus colțului dreapta sus?",
+   "stânga jos",
+   [
+    "stânga sus",
+    "dreapta jos"
+   ],
+   "Pe diagonală: stânga jos.",
+   "📄"
+  ],
+  [
+   "Stânga sus e lângă care alt colț, tot sus?",
+   "dreapta sus",
+   [
+    "stânga jos",
+    "dreapta jos"
+   ],
+   "Sus sunt două colțuri: stânga și dreapta.",
+   "📄"
+  ],
+  [
+   "Un copil scrie cu stânga. Unde își pune foaia?",
+   "tot în fața lui",
+   [
+    "în spate",
+    "sub bancă"
+   ],
+   "Foaia stă în fața noastră.",
+   "📄"
+  ],
+  [
+   "Ochii la un cot de foaie. Cât e un cot?",
+   "cât antebrațul",
+   [
+    "un deget",
+    "un pas mare"
+   ],
+   "Măsurăm cu antebrațul.",
+   "💪"
+  ],
+  [
+   "De ce începem din stânga, sus?",
+   "așa se scrie",
+   [
+    "e mai colorat",
+    "așa vrea creionul"
+   ],
+   "În limba română scriem din stânga, sus.",
+   "📖"
+  ],
+  [
+   "Pe tablă, doamna scrie data. Unde, de obicei?",
+   "sus",
+   [
+    "jos, pe podea",
+    "pe ușă"
+   ],
+   "Data o scriem sus.",
+   "📅"
+  ],
+  [
+   "Ai 3 rânduri. După rândul 2 urmează…",
+   "rândul 3, dedesubt",
+   [
+    "rândul 1, sus",
+    "rândul 2 iar"
+   ],
+   "Rândurile merg în jos.",
+   "📄"
+  ],
+  [
+   "Pe foaie: 🍎 sus, 🍐 jos. Le schimbi locul. Unde e mărul acum?",
+   "jos",
+   [
+    "sus",
+    "în stânga"
+   ],
+   "Mărul a coborât jos.",
+   "🍎"
+  ],
+  [
+   "Pe foaie: ⚽ stânga, 🦋 dreapta. Le schimbi locul. Unde e fluturele?",
+   "în stânga",
+   [
+    "în dreapta",
+    "sus"
+   ],
+   "Fluturele a trecut în stânga.",
+   "🦋"
+  ],
+  [
+   "Ce lipsește: spate drept, tălpi pe podea, creion cu ___ degete?",
+   "3",
+   [
+    "5",
+    "1"
+   ],
+   "Creionul se ține cu trei degete.",
+   "✏️"
+  ],
+  [
+   "Ce lipsește: mâna dreaptă scrie, mâna stângă ___",
+   "ține foaia",
+   [
+    "se odihnește în buzunar",
+    "bate tobă"
+   ],
+   "Cealaltă mână ține foaia.",
+   "✋"
+  ],
+  [
+   "Stai drept și ții creionul bine. Ce câștigi?",
+   "scris frumos",
+   [
+    "mâna obosită",
+    "foaie ruptă"
+   ],
+   "Poziția bună ajută scrisul.",
+   "⭐"
+  ],
+  [
+   "Pe foaie, 🌞 e sus. Tu întorci foaia cu susul în jos. Unde e soarele?",
+   "jos",
+   [
+    "sus",
+    "în stânga"
+   ],
+   "Întoarsă, partea de sus ajunge jos.",
+   "🔄"
+  ],
+  [
+   "Pe foaie, 🐟 e în stânga. Întorci foaia pe dos, ca o carte. Mai vezi peștele?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe spatele foii nu e desenul.",
+   "🔄"
+  ],
+  [
+   "Antebrațele pe masă, tălpile pe podea. Adevărat că e corect?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa stăm corect la scris.",
+   "✅"
+  ],
+  [
+   "Ținem creionul de capătul de sus. Adevărat că e corect?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Degetele stau puțin mai sus de vârf.",
+   "❌"
+  ],
+  [
+   "Începem să scriem din dreapta jos. Adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Începem din stânga, sus.",
+   "❌"
+  ],
+  [
+   "Pe foaie, ⭐ e sus. Ce desenezi jos: 🌷 sau ☁️?",
+   "🌷",
+   [
+    "☁️",
+    "⭐"
+   ],
+   "Floarea crește jos, norul e sus.",
+   "🌷"
+  ],
+  [
+   "Unde pune caietul un copil care scrie cu dreapta?",
+   "în față",
+   [
+    "în spate",
+    "sub masă"
+   ],
+   "Caietul stă în fața noastră.",
+   "📒"
+  ],
+  [
+   "Câte mâini folosim la scris?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Una scrie, una ține foaia.",
+   "🙌"
+  ],
+  [
+   "Câte degete NU țin creionul, la o mână?",
+   "2",
+   [
+    "3",
+    "5"
+   ],
+   "5 degete, 3 țin creionul, 2 nu.",
+   "🖐️"
+  ],
+  [
+   "Ce urmează: stau drept, țin creionul cu 3 degete, …?",
+   "încep din stânga sus",
+   [
+    "mă aplec tare",
+    "mă ridic"
+   ],
+   "Apoi scriem din stânga, sus.",
+   "✍️"
+  ]
+ ]
+}

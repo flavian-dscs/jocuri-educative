@@ -1,0 +1,1667 @@
+{
+ "id": "0-romana-litere-tipar-consoane-1",
+ "titlu": "Litere de tipar (I): M, N, R, C, L, S, T, P, Ș, Ț",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce literă mică se potrivește cu M mare?",
+   "m",
+   [
+    "n",
+    "r"
+   ],
+   "M mare are sora mică m.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu m mic?",
+   "M",
+   [
+    "N",
+    "R"
+   ],
+   "m mic are sora mare M.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu N mare?",
+   "n",
+   [
+    "m",
+    "r"
+   ],
+   "N mare are sora mică n.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu n mic?",
+   "N",
+   [
+    "M",
+    "R"
+   ],
+   "n mic are sora mare N.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu R mare?",
+   "r",
+   [
+    "n",
+    "p"
+   ],
+   "R mare are sora mică r.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu r mic?",
+   "R",
+   [
+    "N",
+    "P"
+   ],
+   "r mic are sora mare R.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu C mare?",
+   "c",
+   [
+    "s",
+    "l"
+   ],
+   "C mare are sora mică c.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu c mic?",
+   "C",
+   [
+    "S",
+    "L"
+   ],
+   "c mic are sora mare C.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu L mare?",
+   "l",
+   [
+    "t",
+    "n"
+   ],
+   "L mare are sora mică l.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu l mic?",
+   "L",
+   [
+    "T",
+    "N"
+   ],
+   "l mic are sora mare L.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu S mare?",
+   "s",
+   [
+    "ș",
+    "c"
+   ],
+   "S mare are sora mică s.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu s mic?",
+   "S",
+   [
+    "Ș",
+    "C"
+   ],
+   "s mic are sora mare S.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu T mare?",
+   "t",
+   [
+    "ț",
+    "p"
+   ],
+   "T mare are sora mică t.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu t mic?",
+   "T",
+   [
+    "Ț",
+    "P"
+   ],
+   "t mic are sora mare T.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu P mare?",
+   "p",
+   [
+    "t",
+    "r"
+   ],
+   "P mare are sora mică p.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu p mic?",
+   "P",
+   [
+    "T",
+    "R"
+   ],
+   "p mic are sora mare P.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu Ș mare?",
+   "ș",
+   [
+    "s",
+    "ț"
+   ],
+   "Ș mare are sora mică ș.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu ș mic?",
+   "Ș",
+   [
+    "S",
+    "Ț"
+   ],
+   "ș mic are sora mare Ș.",
+   "🔠"
+  ],
+  [
+   "Ce literă mică se potrivește cu Ț mare?",
+   "ț",
+   [
+    "t",
+    "ș"
+   ],
+   "Ț mare are sora mică ț.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare se potrivește cu ț mic?",
+   "Ț",
+   [
+    "T",
+    "Ș"
+   ],
+   "ț mic are sora mare Ț.",
+   "🔠"
+  ],
+  [
+   "🚗 Cu ce literă începe cuvântul „mașină”?",
+   "M",
+   [
+    "N",
+    "R"
+   ],
+   "Spune rar: mașină începe cu M.",
+   "🚗"
+  ],
+  [
+   "🍎 Cu ce literă începe cuvântul „măr”?",
+   "M",
+   [
+    "N",
+    "R"
+   ],
+   "Spune rar: măr începe cu M.",
+   "🍎"
+  ],
+  [
+   "🐌 Cu ce literă începe cuvântul „melc”?",
+   "M",
+   [
+    "N",
+    "R"
+   ],
+   "Spune rar: melc începe cu M.",
+   "🐌"
+  ],
+  [
+   "☁️ Cu ce literă începe cuvântul „nor”?",
+   "N",
+   [
+    "M",
+    "R"
+   ],
+   "Spune rar: nor începe cu N.",
+   "☁️"
+  ],
+  [
+   "👃 Cu ce literă începe cuvântul „nas”?",
+   "N",
+   [
+    "M",
+    "R"
+   ],
+   "Spune rar: nas începe cu N.",
+   "👃"
+  ],
+  [
+   "🌰 Cu ce literă începe cuvântul „nucă”?",
+   "N",
+   [
+    "M",
+    "R"
+   ],
+   "Spune rar: nucă începe cu N.",
+   "🌰"
+  ],
+  [
+   "🦆 Cu ce literă începe cuvântul „rață”?",
+   "R",
+   [
+    "N",
+    "P"
+   ],
+   "Spune rar: rață începe cu R.",
+   "🦆"
+  ],
+  [
+   "🦀 Cu ce literă începe cuvântul „rac”?",
+   "R",
+   [
+    "N",
+    "P"
+   ],
+   "Spune rar: rac începe cu R.",
+   "🦀"
+  ],
+  [
+   "👗 Cu ce literă începe cuvântul „rochie”?",
+   "R",
+   [
+    "N",
+    "P"
+   ],
+   "Spune rar: rochie începe cu R.",
+   "👗"
+  ],
+  [
+   "🏠 Cu ce literă începe cuvântul „casă”?",
+   "C",
+   [
+    "S",
+    "L"
+   ],
+   "Spune rar: casă începe cu C.",
+   "🏠"
+  ],
+  [
+   "🐴 Cu ce literă începe cuvântul „cal”?",
+   "C",
+   [
+    "S",
+    "L"
+   ],
+   "Spune rar: cal începe cu C.",
+   "🐴"
+  ],
+  [
+   "🥔 Cu ce literă începe cuvântul „cartof”?",
+   "C",
+   [
+    "S",
+    "L"
+   ],
+   "Spune rar: cartof începe cu C.",
+   "🥔"
+  ],
+  [
+   "🦁 Cu ce literă începe cuvântul „leu”?",
+   "L",
+   [
+    "T",
+    "N"
+   ],
+   "Spune rar: leu începe cu L.",
+   "🦁"
+  ],
+  [
+   "🌙 Cu ce literă începe cuvântul „lună”?",
+   "L",
+   [
+    "T",
+    "N"
+   ],
+   "Spune rar: lună începe cu L.",
+   "🌙"
+  ],
+  [
+   "🥛 Cu ce literă începe cuvântul „lapte”?",
+   "L",
+   [
+    "T",
+    "N"
+   ],
+   "Spune rar: lapte începe cu L.",
+   "🥛"
+  ],
+  [
+   "☀️ Cu ce literă începe cuvântul „soare”?",
+   "S",
+   [
+    "Ș",
+    "C"
+   ],
+   "Spune rar: soare începe cu S.",
+   "☀️"
+  ],
+  [
+   "🛷 Cu ce literă începe cuvântul „sanie”?",
+   "S",
+   [
+    "Ș",
+    "C"
+   ],
+   "Spune rar: sanie începe cu S.",
+   "🛷"
+  ],
+  [
+   "⭐ Cu ce literă începe cuvântul „stea”?",
+   "S",
+   [
+    "Ș",
+    "C"
+   ],
+   "Spune rar: stea începe cu S.",
+   "⭐"
+  ],
+  [
+   "🚂 Cu ce literă începe cuvântul „tren”?",
+   "T",
+   [
+    "Ț",
+    "P"
+   ],
+   "Spune rar: tren începe cu T.",
+   "🚂"
+  ],
+  [
+   "🎂 Cu ce literă începe cuvântul „tort”?",
+   "T",
+   [
+    "Ț",
+    "P"
+   ],
+   "Spune rar: tort începe cu T.",
+   "🎂"
+  ],
+  [
+   "📱 Cu ce literă începe cuvântul „telefon”?",
+   "T",
+   [
+    "Ț",
+    "P"
+   ],
+   "Spune rar: telefon începe cu T.",
+   "📱"
+  ],
+  [
+   "🐟 Cu ce literă începe cuvântul „pește”?",
+   "P",
+   [
+    "T",
+    "R"
+   ],
+   "Spune rar: pește începe cu P.",
+   "🐟"
+  ],
+  [
+   "🐱 Cu ce literă începe cuvântul „pisică”?",
+   "P",
+   [
+    "T",
+    "R"
+   ],
+   "Spune rar: pisică începe cu P.",
+   "🐱"
+  ],
+  [
+   "🌳 Cu ce literă începe cuvântul „pom”?",
+   "P",
+   [
+    "T",
+    "R"
+   ],
+   "Spune rar: pom începe cu P.",
+   "🌳"
+  ],
+  [
+   "🐭 Cu ce literă începe cuvântul „șoarece”?",
+   "Ș",
+   [
+    "S",
+    "Ț"
+   ],
+   "Spune rar: șoarece începe cu Ș.",
+   "🐭"
+  ],
+  [
+   "🐍 Cu ce literă începe cuvântul „șarpe”?",
+   "Ș",
+   [
+    "S",
+    "Ț"
+   ],
+   "Spune rar: șarpe începe cu Ș.",
+   "🐍"
+  ],
+  [
+   "🧢 Cu ce literă începe cuvântul „șapcă”?",
+   "Ș",
+   [
+    "S",
+    "Ț"
+   ],
+   "Spune rar: șapcă începe cu Ș.",
+   "🧢"
+  ],
+  [
+   "🐢 Cu ce literă începe cuvântul „țestoasă”?",
+   "Ț",
+   [
+    "T",
+    "Ș"
+   ],
+   "Spune rar: țestoasă începe cu Ț.",
+   "🐢"
+  ],
+  [
+   "🦟 Cu ce literă începe cuvântul „țânțar”?",
+   "Ț",
+   [
+    "T",
+    "Ș"
+   ],
+   "Spune rar: țânțar începe cu Ț.",
+   "🦟"
+  ],
+  [
+   "🐐 Cu ce literă începe cuvântul „țap”?",
+   "Ț",
+   [
+    "T",
+    "Ș"
+   ],
+   "Spune rar: țap începe cu Ț.",
+   "🐐"
+  ],
+  [
+   "Ce literă are o codiță dedesubt: S sau Ș?",
+   "Ș",
+   [
+    "S",
+    "C"
+   ],
+   "Ș are o codiță mică dedesubt.",
+   "🐭"
+  ],
+  [
+   "Ce literă are o codiță dedesubt: T sau Ț?",
+   "Ț",
+   [
+    "T",
+    "P"
+   ],
+   "Ț are o codiță mică dedesubt.",
+   "🐢"
+  ],
+  [
+   "Litera Ș are codiță?",
+   "da",
+   [
+    "nu"
+   ],
+   "Ș are o codiță dedesubt.",
+   "🐭"
+  ],
+  [
+   "Litera S are codiță?",
+   "nu",
+   [
+    "da"
+   ],
+   "S nu are codiță; Ș are.",
+   "☀️"
+  ],
+  [
+   "Câte litere noi am învățat: M, N, R, C, L, S, T, P, Ș, Ț?",
+   "10",
+   [
+    "5",
+    "3"
+   ],
+   "Sunt zece litere.",
+   "🔟"
+  ]
+ ],
+ "normal": [
+  [
+   "🐒 Cu ce sunet începe „maimuță”?",
+   "m",
+   [
+    "n",
+    "r"
+   ],
+   "maimuță începe cu sunetul m.",
+   "🐒"
+  ],
+  [
+   "🥕 Cu ce sunet începe „morcov”?",
+   "m",
+   [
+    "n",
+    "r"
+   ],
+   "morcov începe cu sunetul m.",
+   "🥕"
+  ],
+  [
+   "🌙 Cu ce sunet începe „noapte”?",
+   "n",
+   [
+    "m",
+    "r"
+   ],
+   "noapte începe cu sunetul n.",
+   "🌙"
+  ],
+  [
+   "9️⃣ Cu ce sunet începe „nouă”?",
+   "n",
+   [
+    "m",
+    "r"
+   ],
+   "nouă începe cu sunetul n.",
+   "9️⃣"
+  ],
+  [
+   "🦏 Cu ce sunet începe „rinocer”?",
+   "r",
+   [
+    "n",
+    "p"
+   ],
+   "rinocer începe cu sunetul r.",
+   "🦏"
+  ],
+  [
+   "🛞 Cu ce sunet începe „roată”?",
+   "r",
+   [
+    "n",
+    "p"
+   ],
+   "roată începe cu sunetul r.",
+   "🛞"
+  ],
+  [
+   "🌳 Cu ce sunet începe „copac”?",
+   "c",
+   [
+    "s",
+    "l"
+   ],
+   "copac începe cu sunetul c.",
+   "🌳"
+  ],
+  [
+   "🐫 Cu ce sunet începe „cămilă”?",
+   "c",
+   [
+    "s",
+    "l"
+   ],
+   "cămilă începe cu sunetul c.",
+   "🐫"
+  ],
+  [
+   "🍋 Cu ce sunet începe „lămâie”?",
+   "l",
+   [
+    "t",
+    "n"
+   ],
+   "lămâie începe cu sunetul l.",
+   "🍋"
+  ],
+  [
+   "🐺 Cu ce sunet începe „lup”?",
+   "l",
+   [
+    "t",
+    "n"
+   ],
+   "lup începe cu sunetul l.",
+   "🐺"
+  ],
+  [
+   "🧂 Cu ce sunet începe „sare”?",
+   "s",
+   [
+    "ș",
+    "c"
+   ],
+   "sare începe cu sunetul s.",
+   "🧂"
+  ],
+  [
+   "🥗 Cu ce sunet începe „salată”?",
+   "s",
+   [
+    "ș",
+    "c"
+   ],
+   "salată începe cu sunetul s.",
+   "🥗"
+  ],
+  [
+   "🐯 Cu ce sunet începe „tigru”?",
+   "t",
+   [
+    "ț",
+    "p"
+   ],
+   "tigru începe cu sunetul t.",
+   "🐯"
+  ],
+  [
+   "🥁 Cu ce sunet începe „tobă”?",
+   "t",
+   [
+    "ț",
+    "p"
+   ],
+   "tobă începe cu sunetul t.",
+   "🥁"
+  ],
+  [
+   "🍐 Cu ce sunet începe „pară”?",
+   "p",
+   [
+    "t",
+    "r"
+   ],
+   "pară începe cu sunetul p.",
+   "🍐"
+  ],
+  [
+   "🐧 Cu ce sunet începe „pinguin”?",
+   "p",
+   [
+    "t",
+    "r"
+   ],
+   "pinguin începe cu sunetul p.",
+   "🐧"
+  ],
+  [
+   "🧦 Cu ce sunet începe „șosete”?",
+   "ș",
+   [
+    "s",
+    "ț"
+   ],
+   "șosete începe cu sunetul ș.",
+   "🧦"
+  ],
+  [
+   "🏫 Cu ce sunet începe „școală”?",
+   "ș",
+   [
+    "s",
+    "ț"
+   ],
+   "școală începe cu sunetul ș.",
+   "🏫"
+  ],
+  [
+   "🧊 Cu ce sunet începe „țurțuri”?",
+   "ț",
+   [
+    "t",
+    "ș"
+   ],
+   "țurțuri începe cu sunetul ț.",
+   "🧊"
+  ],
+  [
+   "🐑 Cu ce sunet începe „țarc”?",
+   "ț",
+   [
+    "t",
+    "ș"
+   ],
+   "țarc începe cu sunetul ț.",
+   "🐑"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul m?",
+   "mașină",
+   [
+    "nor",
+    "rață"
+   ],
+   "mașină începe cu m.",
+   "🚗"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul n?",
+   "nas",
+   [
+    "mână",
+    "rac"
+   ],
+   "nas începe cu n.",
+   "👃"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul r?",
+   "rac",
+   [
+    "nor",
+    "pom"
+   ],
+   "rac începe cu r.",
+   "🦀"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul c?",
+   "cal",
+   [
+    "sanie",
+    "leu"
+   ],
+   "cal începe cu c.",
+   "🐴"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul l?",
+   "lup",
+   [
+    "tren",
+    "nas"
+   ],
+   "lup începe cu l.",
+   "🐺"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul s?",
+   "sanie",
+   [
+    "șarpe",
+    "casă"
+   ],
+   "sanie începe cu s.",
+   "🛷"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul t?",
+   "tren",
+   [
+    "țap",
+    "pom"
+   ],
+   "tren începe cu t.",
+   "🚂"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul p?",
+   "pom",
+   [
+    "tort",
+    "rac"
+   ],
+   "pom începe cu p.",
+   "🌳"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul ș?",
+   "șarpe",
+   [
+    "soare",
+    "țap"
+   ],
+   "șarpe începe cu ș.",
+   "🐍"
+  ],
+  [
+   "Ce cuvânt începe cu sunetul ț?",
+   "țap",
+   [
+    "tort",
+    "șosete"
+   ],
+   "țap începe cu ț.",
+   "🐐"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Maria?",
+   "M mare",
+   [
+    "m mic",
+    "N mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Nicu?",
+   "N mare",
+   [
+    "n mic",
+    "M mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Radu?",
+   "R mare",
+   [
+    "r mic",
+    "N mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Carmen?",
+   "C mare",
+   [
+    "c mic",
+    "S mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Luca?",
+   "L mare",
+   [
+    "l mic",
+    "T mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Sara?",
+   "S mare",
+   [
+    "s mic",
+    "Ș mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Tudor?",
+   "T mare",
+   [
+    "t mic",
+    "Ț mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Paul?",
+   "P mare",
+   [
+    "p mic",
+    "T mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Ștefan?",
+   "Ș mare",
+   [
+    "ș mic",
+    "S mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Țuțu?",
+   "Ț mare",
+   [
+    "ț mic",
+    "T mare"
+   ],
+   "Numele încep cu literă mare.",
+   "🧒"
+  ],
+  [
+   "🥄 Cu ce sunet începe „lingură”?",
+   "l",
+   [
+    "n",
+    "t"
+   ],
+   "Lingură începe cu l.",
+   "🥄"
+  ],
+  [
+   "🦢 Cu ce sunet începe „lebădă”?",
+   "l",
+   [
+    "r",
+    "n"
+   ],
+   "Lebădă începe cu l.",
+   "🦢"
+  ],
+  [
+   "🐷 Cu ce sunet începe „porc”?",
+   "p",
+   [
+    "t",
+    "c"
+   ],
+   "Porc începe cu p.",
+   "🐷"
+  ],
+  [
+   "👒 Cu ce sunet începe „pălărie”?",
+   "p",
+   [
+    "t",
+    "l"
+   ],
+   "Pălărie începe cu p.",
+   "👒"
+  ],
+  [
+   "🚜 Cu ce sunet începe „tractor”?",
+   "t",
+   [
+    "ț",
+    "r"
+   ],
+   "Tractor începe cu t.",
+   "🚜"
+  ],
+  [
+   "🌹 Cu ce sunet începe „trandafir”?",
+   "t",
+   [
+    "ț",
+    "p"
+   ],
+   "Trandafir începe cu t.",
+   "🌹"
+  ],
+  [
+   "🚀 Cu ce sunet începe „rachetă”?",
+   "r",
+   [
+    "l",
+    "c"
+   ],
+   "Rachetă începe cu r.",
+   "🚀"
+  ],
+  [
+   "🍾 Cu ce sunet începe „sticlă”?",
+   "s",
+   [
+    "ș",
+    "t"
+   ],
+   "Sticlă începe cu s.",
+   "🍾"
+  ],
+  [
+   "🏖️ Cu ce sunet începe „nisip”?",
+   "n",
+   [
+    "m",
+    "s"
+   ],
+   "Nisip începe cu n.",
+   "🏖️"
+  ],
+  [
+   "✋ Cu ce sunet începe „mână”?",
+   "m",
+   [
+    "n",
+    "p"
+   ],
+   "Mână începe cu m.",
+   "✋"
+  ],
+  [
+   "Ce sunet se aude la început în „soare”: s sau ș?",
+   "s",
+   [
+    "ș",
+    "ț"
+   ],
+   "Soare începe cu s, fără codiță.",
+   "☀️"
+  ],
+  [
+   "Ce sunet se aude la început în „șoarece”: s sau ș?",
+   "ș",
+   [
+    "s",
+    "ț"
+   ],
+   "Șoarece începe cu ș.",
+   "🐭"
+  ],
+  [
+   "Ce sunet se aude la început în „tren”: t sau ț?",
+   "t",
+   [
+    "ț",
+    "p"
+   ],
+   "Tren începe cu t.",
+   "🚂"
+  ],
+  [
+   "Ce sunet se aude la început în „țestoasă”: t sau ț?",
+   "ț",
+   [
+    "t",
+    "ș"
+   ],
+   "Țestoasă începe cu ț.",
+   "🐢"
+  ],
+  [
+   "Ce litere au codiță dedesubt?",
+   "Ș și Ț",
+   [
+    "S și T",
+    "M și N"
+   ],
+   "Ș și Ț au codiță.",
+   "🐭🐢"
+  ]
+ ],
+ "greu": [
+  [
+   "👃 Ce sunet auzi la sfârșit în „nas”?",
+   "s",
+   [
+    "ș",
+    "n"
+   ],
+   "Spune rar nas: ultimul sunet e s.",
+   "👃"
+  ],
+  [
+   "🌳 Ce sunet auzi la sfârșit în „pom”?",
+   "m",
+   [
+    "n",
+    "p"
+   ],
+   "Spune rar pom: ultimul sunet e m.",
+   "🌳"
+  ],
+  [
+   "🐺 Ce sunet auzi la sfârșit în „lup”?",
+   "p",
+   [
+    "t",
+    "l"
+   ],
+   "Spune rar lup: ultimul sunet e p.",
+   "🐺"
+  ],
+  [
+   "🐴 Ce sunet auzi la sfârșit în „cal”?",
+   "l",
+   [
+    "r",
+    "c"
+   ],
+   "Spune rar cal: ultimul sunet e l.",
+   "🐴"
+  ],
+  [
+   "🦀 Ce sunet auzi la sfârșit în „rac”?",
+   "c",
+   [
+    "t",
+    "r"
+   ],
+   "Spune rar rac: ultimul sunet e c.",
+   "🦀"
+  ],
+  [
+   "☁️ Ce sunet auzi la sfârșit în „nor”?",
+   "r",
+   [
+    "l",
+    "n"
+   ],
+   "Spune rar nor: ultimul sunet e r.",
+   "☁️"
+  ],
+  [
+   "🚂 Ce sunet auzi la sfârșit în „tren”?",
+   "n",
+   [
+    "m",
+    "r"
+   ],
+   "Spune rar tren: ultimul sunet e n.",
+   "🚂"
+  ],
+  [
+   "🦴 Ce sunet auzi la sfârșit în „os”?",
+   "s",
+   [
+    "ș",
+    "ț"
+   ],
+   "Spune rar os: ultimul sunet e s.",
+   "🦴"
+  ],
+  [
+   "🧺 Ce sunet auzi la sfârșit în „coș”?",
+   "ș",
+   [
+    "s",
+    "ț"
+   ],
+   "Spune rar coș: ultimul sunet e ș.",
+   "🧺"
+  ],
+  [
+   "🐌 Ce sunet auzi la sfârșit în „melc”?",
+   "c",
+   [
+    "l",
+    "m"
+   ],
+   "Spune rar melc: ultimul sunet e c.",
+   "🐌"
+  ],
+  [
+   "🐻 Ce sunet auzi la sfârșit în „urs”?",
+   "s",
+   [
+    "r",
+    "ș"
+   ],
+   "Spune rar urs: ultimul sunet e s.",
+   "🐻"
+  ],
+  [
+   "🛏️ Ce sunet auzi la sfârșit în „pat”?",
+   "t",
+   [
+    "ț",
+    "p"
+   ],
+   "Spune rar pat: ultimul sunet e t.",
+   "🛏️"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul s?",
+   "șarpe",
+   [
+    "soare",
+    "sanie"
+   ],
+   "Șarpe începe cu ș, nu cu s.",
+   "🐍"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul t?",
+   "țap",
+   [
+    "tren",
+    "tort"
+   ],
+   "Țap începe cu ț.",
+   "🐐"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul m?",
+   "nas",
+   [
+    "măr",
+    "melc"
+   ],
+   "Nas începe cu n.",
+   "👃"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul p?",
+   "tobă",
+   [
+    "pom",
+    "pară"
+   ],
+   "Tobă începe cu t.",
+   "🥁"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul l?",
+   "rac",
+   [
+    "lup",
+    "lună"
+   ],
+   "Rac începe cu r.",
+   "🦀"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul c?",
+   "sare",
+   [
+    "cal",
+    "cartof"
+   ],
+   "Sare începe cu s.",
+   "🧂"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul ș?",
+   "sanie",
+   [
+    "șapcă",
+    "școală"
+   ],
+   "Sanie începe cu s.",
+   "🛷"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul n?",
+   "mașină",
+   [
+    "nor",
+    "nucă"
+   ],
+   "Mașină începe cu m.",
+   "🚗"
+  ],
+  [
+   "Ce cuvânt începe ca „leu”?",
+   "lapte",
+   [
+    "nas",
+    "tren"
+   ],
+   "Leu și lapte încep cu l.",
+   "🥛"
+  ],
+  [
+   "Ce cuvânt începe ca „pește”?",
+   "pisică",
+   [
+    "tort",
+    "rață"
+   ],
+   "Pește și pisică încep cu p.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt începe ca „șosete”?",
+   "școală",
+   [
+    "soare",
+    "țap"
+   ],
+   "Șosete și școală încep cu ș.",
+   "🏫"
+  ],
+  [
+   "Ce cuvânt începe ca „țânțar”?",
+   "țestoasă",
+   [
+    "tigru",
+    "șarpe"
+   ],
+   "Țânțar și țestoasă încep cu ț.",
+   "🐢"
+  ],
+  [
+   "Ce cuvânt începe ca „rac”?",
+   "roată",
+   [
+    "lup",
+    "nor"
+   ],
+   "Rac și roată încep cu r.",
+   "🛞"
+  ],
+  [
+   "Ce cuvânt începe ca „morcov”?",
+   "melc",
+   [
+    "nucă",
+    "pom"
+   ],
+   "Morcov și melc încep cu m.",
+   "🐌"
+  ],
+  [
+   "Ce cuvânt începe ca „casă”?",
+   "cartof",
+   [
+    "sare",
+    "tobă"
+   ],
+   "Casă și cartof încep cu c.",
+   "🥔"
+  ],
+  [
+   "Ce cuvânt începe ca „tigru”?",
+   "telefon",
+   [
+    "țap",
+    "pinguin"
+   ],
+   "Tigru și telefon încep cu t.",
+   "📱"
+  ],
+  [
+   "Cu ce sunet începe și se termină „cuc”?",
+   "c",
+   [
+    "u",
+    "l"
+   ],
+   "C-u-c: c la început și la sfârșit.",
+   "🐦"
+  ],
+  [
+   "Cu ce sunet începe și se termină „tort”?",
+   "t",
+   [
+    "r",
+    "o"
+   ],
+   "T-o-r-t: t la început și la sfârșit.",
+   "🎂"
+  ],
+  [
+   "Pui codiță sub S. Ce literă obții?",
+   "Ș",
+   [
+    "Ț",
+    "C"
+   ],
+   "S cu codiță devine Ș.",
+   "🐭"
+  ],
+  [
+   "Pui codiță sub T. Ce literă obții?",
+   "Ț",
+   [
+    "Ș",
+    "P"
+   ],
+   "T cu codiță devine Ț.",
+   "🐢"
+  ],
+  [
+   "Scoți codița de la Ș. Ce literă rămâne?",
+   "S",
+   [
+    "T",
+    "C"
+   ],
+   "Ș fără codiță este S.",
+   "☀️"
+  ],
+  [
+   "Scoți codița de la Ț. Ce literă rămâne?",
+   "T",
+   [
+    "S",
+    "P"
+   ],
+   "Ț fără codiță este T.",
+   "🚂"
+  ],
+  [
+   "„Sare” și „șase” încep cu același sunet?",
+   "nu",
+   [
+    "da"
+   ],
+   "Sare începe cu s, șase cu ș.",
+   "🧂"
+  ],
+  [
+   "„Tren” și „tort” încep cu același sunet?",
+   "da",
+   [
+    "nu"
+   ],
+   "Amândouă încep cu t.",
+   "🚂🎂"
+  ],
+  [
+   "„Nas” și „mână” încep cu același sunet?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nas începe cu n, mână cu m.",
+   "👃"
+  ],
+  [
+   "Ce literă mică are codița în jos, sub rând?",
+   "p",
+   [
+    "t",
+    "n"
+   ],
+   "Litera p mică are codița în jos.",
+   "🐟"
+  ],
+  [
+   "Ce literă mică arată ca un bastonaș înalt?",
+   "l",
+   [
+    "n",
+    "c"
+   ],
+   "Litera l mică e un bastonaș înalt.",
+   "🦁"
+  ],
+  [
+   "Ce literă mică e ca o jumătate de cerc?",
+   "c",
+   [
+    "s",
+    "n"
+   ],
+   "Litera c e rotunjită, deschisă în dreapta.",
+   "🏠"
+  ],
+  [
+   "Ce literă mică arată ca un mic pod?",
+   "n",
+   [
+    "m",
+    "r"
+   ],
+   "Litera n are o singură boltă.",
+   "☁️"
+  ],
+  [
+   "Ce literă mică are două bolți, ca două poduri?",
+   "m",
+   [
+    "n",
+    "r"
+   ],
+   "Litera m are două bolți.",
+   "🚗"
+  ],
+  [
+   "În „pisică”, ce sunet vine după p?",
+   "i",
+   [
+    "s",
+    "c"
+   ],
+   "P-i-si-că: după p vine i.",
+   "🐱"
+  ],
+  [
+   "În „sanie”, ce sunet vine după s?",
+   "a",
+   [
+    "n",
+    "e"
+   ],
+   "S-a-nie: după s vine a.",
+   "🛷"
+  ],
+  [
+   "Ce cuvânt începe ca „nor”?",
+   "nucă",
+   [
+    "mașină",
+    "rac"
+   ],
+   "Nor și nucă încep cu n.",
+   "🌰"
+  ],
+  [
+   "Ce cuvânt începe ca „sare”?",
+   "salată",
+   [
+    "șapcă",
+    "cal"
+   ],
+   "Sare și salată încep cu s.",
+   "🥗"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul r?",
+   "lup",
+   [
+    "rac",
+    "rochie"
+   ],
+   "Lup începe cu l.",
+   "🐺"
+  ],
+  [
+   "Ce cuvânt NU începe cu sunetul ț?",
+   "tort",
+   [
+    "țap",
+    "țânțar"
+   ],
+   "Tort începe cu t.",
+   "🎂"
+  ],
+  [
+   "Cu ce sunet începe și se termină „sos”?",
+   "s",
+   [
+    "o",
+    "ș"
+   ],
+   "S-o-s: s la început și la sfârșit.",
+   "🥫"
+  ],
+  [
+   "Ce două cuvinte încep cu același sunet?",
+   "pom și pară",
+   [
+    "pom și tort",
+    "nas și mac"
+   ],
+   "Pom și pară încep cu p.",
+   "🌳🍐"
+  ],
+  [
+   "Ce două cuvinte încep cu același sunet?",
+   "cal și casă",
+   [
+    "cal și sare",
+    "lup și tort"
+   ],
+   "Cal și casă încep cu c.",
+   "🐴🏠"
+  ],
+  [
+   "Ce două cuvinte încep cu același sunet?",
+   "șapcă și șosete",
+   [
+    "șapcă și soare",
+    "țap și tren"
+   ],
+   "Amândouă încep cu ș.",
+   "🧢🧦"
+  ],
+  [
+   "🌺 Ce sunet auzi la sfârșit în „mac”?",
+   "c",
+   [
+    "m",
+    "a"
+   ],
+   "M-a-c: ultimul sunet e c.",
+   "🌺"
+  ],
+  [
+   "În „lună”, ce sunet vine după l?",
+   "u",
+   [
+    "n",
+    "ă"
+   ],
+   "L-u-nă: după l vine u.",
+   "🌙"
+  ],
+  [
+   "În „nas”, ce sunet vine după n?",
+   "a",
+   [
+    "s",
+    "m"
+   ],
+   "N-a-s: după n vine a.",
+   "👃"
+  ],
+  [
+   "În „tort”, ce sunet vine după t?",
+   "o",
+   [
+    "r",
+    "ț"
+   ],
+   "T-o-rt: după t vine o.",
+   "🎂"
+  ]
+ ]
+}

@@ -1,0 +1,1655 @@
+{
+ "id": "0-romana-sunetul-initial",
+ "titlu": "Cu ce sunet începe cuvântul?",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cu ce sunet începe cuvântul „avion”?",
+   "A",
+   [
+    "O",
+    "U"
+   ],
+   "Avion începe cu sunetul a.",
+   "✈️"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „albină”?",
+   "A",
+   [
+    "E",
+    "O"
+   ],
+   "Albină începe cu sunetul a.",
+   "🐝"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „ou”?",
+   "O",
+   [
+    "U",
+    "A"
+   ],
+   "Ou începe cu sunetul o.",
+   "🥚"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „oaie”?",
+   "O",
+   [
+    "A",
+    "E"
+   ],
+   "Oaie începe cu sunetul o.",
+   "🐑"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „urs”?",
+   "U",
+   [
+    "A",
+    "O"
+   ],
+   "Urs începe cu sunetul u.",
+   "🐻"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „umbrelă”?",
+   "U",
+   [
+    "E",
+    "A"
+   ],
+   "Umbrelă începe cu sunetul u.",
+   "☂️"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „elefant”?",
+   "E",
+   [
+    "A",
+    "I"
+   ],
+   "Elefant începe cu sunetul e.",
+   "🐘"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „arici”?",
+   "A",
+   [
+    "O",
+    "U"
+   ],
+   "Arici începe cu sunetul a.",
+   "🦔"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „ureche”?",
+   "U",
+   [
+    "E",
+    "A"
+   ],
+   "Ureche începe cu sunetul u.",
+   "👂"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „elicopter”?",
+   "E",
+   [
+    "A",
+    "O"
+   ],
+   "Elicopter începe cu sunetul e.",
+   "🚁"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „oglindă”?",
+   "O",
+   [
+    "U",
+    "E"
+   ],
+   "Oglindă începe cu sunetul o.",
+   "🪞"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „ananas”?",
+   "A",
+   [
+    "E",
+    "U"
+   ],
+   "Ananas începe cu sunetul a.",
+   "🍍"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „inel”?",
+   "I",
+   [
+    "E",
+    "A"
+   ],
+   "Inel începe cu sunetul i.",
+   "💍"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „iglu”?",
+   "I",
+   [
+    "U",
+    "O"
+   ],
+   "Iglu începe cu sunetul i.",
+   "🧊"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „insulă”?",
+   "I",
+   [
+    "U",
+    "A"
+   ],
+   "Insulă începe cu sunetul i.",
+   "🏝️"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „ochelari”?",
+   "O",
+   [
+    "A",
+    "E"
+   ],
+   "Ochelari începe cu sunetul o.",
+   "👓"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „unghie”?",
+   "U",
+   [
+    "O",
+    "I"
+   ],
+   "Unghie începe cu sunetul u.",
+   "💅"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „acvariu”?",
+   "A",
+   [
+    "O",
+    "U"
+   ],
+   "Acvariu începe cu sunetul a.",
+   "🐠"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „os”?",
+   "O",
+   [
+    "U",
+    "A"
+   ],
+   "Os începe cu sunetul o.",
+   "🦴"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „ac”?",
+   "A",
+   [
+    "O",
+    "E"
+   ],
+   "Ac începe cu sunetul a.",
+   "🪡"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „eschimos”?",
+   "E",
+   [
+    "I",
+    "A"
+   ],
+   "Eschimos începe cu sunetul e.",
+   "🧊"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „autobuz”?",
+   "A",
+   [
+    "O",
+    "U"
+   ],
+   "Autobuz începe cu sunetul a.",
+   "🚌"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „orez”?",
+   "O",
+   [
+    "A",
+    "U"
+   ],
+   "Orez începe cu sunetul o.",
+   "🍚"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „unicorn”?",
+   "U",
+   [
+    "O",
+    "I"
+   ],
+   "Unicorn începe cu sunetul u.",
+   "🦄"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „o”?",
+   "ou",
+   [
+    "măr",
+    "casă"
+   ],
+   "Ou începe cu o.",
+   "🥚"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „a”?",
+   "avion",
+   [
+    "pom",
+    "lup"
+   ],
+   "Avion începe cu a.",
+   "✈️"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „u”?",
+   "urs",
+   [
+    "lup",
+    "pisică"
+   ],
+   "Urs începe cu u.",
+   "🐻"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „e”?",
+   "elefant",
+   [
+    "arici",
+    "ou"
+   ],
+   "Elefant începe cu e.",
+   "🐘"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „i”?",
+   "inel",
+   [
+    "ou",
+    "urs"
+   ],
+   "Inel începe cu i.",
+   "💍"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „a”?",
+   "albină",
+   [
+    "oaie",
+    "urs"
+   ],
+   "Albină începe cu a.",
+   "🐝"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „o”?",
+   "oglindă",
+   [
+    "umbrelă",
+    "elefant"
+   ],
+   "Oglindă începe cu o.",
+   "🪞"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „u”?",
+   "umbrelă",
+   [
+    "avion",
+    "ou"
+   ],
+   "Umbrelă începe cu u.",
+   "☂️"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „e”?",
+   "elicopter",
+   [
+    "avion",
+    "ureche"
+   ],
+   "Elicopter începe cu e.",
+   "🚁"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „i”?",
+   "iglu",
+   [
+    "ac",
+    "os"
+   ],
+   "Iglu începe cu i.",
+   "🧊"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „a”?",
+   "arici",
+   [
+    "elefant",
+    "oaie"
+   ],
+   "Arici începe cu a.",
+   "🦔"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „o”?",
+   "os",
+   [
+    "ac",
+    "urs"
+   ],
+   "Os începe cu o.",
+   "🦴"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „mama”?",
+   "M",
+   [
+    "A",
+    "P"
+   ],
+   "Mama începe cu sunetul m.",
+   "👩"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „pom”?",
+   "P",
+   [
+    "M",
+    "O"
+   ],
+   "Pom începe cu sunetul p.",
+   "🌳"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „lup”?",
+   "L",
+   [
+    "P",
+    "U"
+   ],
+   "Lup începe cu sunetul l.",
+   "🐺"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „nas”?",
+   "N",
+   [
+    "M",
+    "S"
+   ],
+   "Nas începe cu sunetul n.",
+   "👃"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „sac”?",
+   "S",
+   [
+    "C",
+    "A"
+   ],
+   "Sac începe cu sunetul s.",
+   "💰"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „tata”?",
+   "T",
+   [
+    "A",
+    "D"
+   ],
+   "Tata începe cu sunetul t.",
+   "👨"
+  ],
+  [
+   "Cum aflăm primul sunet?",
+   "spunem cuvântul rar",
+   [
+    "spunem repede",
+    "tăcem"
+   ],
+   "Rar, ascultăm începutul.",
+   "👂"
+  ],
+  [
+   "Primul sunet se aude la ___ cuvântului.",
+   "început",
+   [
+    "sfârșit",
+    "mijloc"
+   ],
+   "Primul sunet e la început.",
+   "▶️"
+  ],
+  [
+   "Avion începe cu sunetul a.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "A-vion.",
+   "✈️"
+  ],
+  [
+   "Urs începe cu sunetul o.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Urs începe cu u.",
+   "🐻"
+  ],
+  [
+   "Ou și oaie încep cu același sunet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Amândouă încep cu o.",
+   "🥚"
+  ],
+  [
+   "Elefant începe cu sunetul a.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Elefant începe cu e.",
+   "🐘"
+  ],
+  [
+   "Inel începe cu sunetul i.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "I-nel.",
+   "💍"
+  ],
+  [
+   "Umbrelă începe cu sunetul u.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Um-bre-lă.",
+   "☂️"
+  ],
+  [
+   "Avion și albină încep cu același sunet. Care?",
+   "A",
+   [
+    "O",
+    "U"
+   ],
+   "Amândouă încep cu a.",
+   "✈️🐝"
+  ],
+  [
+   "Ou și oaie încep cu același sunet. Care?",
+   "O",
+   [
+    "A",
+    "U"
+   ],
+   "Amândouă încep cu o.",
+   "🥚🐑"
+  ],
+  [
+   "Urs și umbrelă încep cu același sunet. Care?",
+   "U",
+   [
+    "O",
+    "E"
+   ],
+   "Amândouă încep cu u.",
+   "🐻☂️"
+  ],
+  [
+   "Inel și iglu încep cu același sunet. Care?",
+   "I",
+   [
+    "E",
+    "U"
+   ],
+   "Amândouă încep cu i.",
+   "💍🧊"
+  ],
+  [
+   "Elefant și elicopter încep cu același sunet. Care?",
+   "E",
+   [
+    "A",
+    "I"
+   ],
+   "Amândouă încep cu e.",
+   "🐘🚁"
+  ]
+ ],
+ "normal": [
+  [
+   "Cu ce sunet începe cuvântul „minge”?",
+   "M",
+   [
+    "N",
+    "P"
+   ],
+   "Minge începe cu m.",
+   "⚽"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „pisică”?",
+   "P",
+   [
+    "B",
+    "S"
+   ],
+   "Pisică începe cu p.",
+   "🐱"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „banană”?",
+   "B",
+   [
+    "P",
+    "D"
+   ],
+   "Banană începe cu b.",
+   "🍌"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „casă”?",
+   "C",
+   [
+    "G",
+    "S"
+   ],
+   "Casă începe cu c.",
+   "🏠"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „tobă”?",
+   "T",
+   [
+    "D",
+    "B"
+   ],
+   "Tobă începe cu t.",
+   "🥁"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „dinte”?",
+   "D",
+   [
+    "T",
+    "B"
+   ],
+   "Dinte începe cu d.",
+   "🦷"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „soare”?",
+   "S",
+   [
+    "Ș",
+    "Z"
+   ],
+   "Soare începe cu s.",
+   "☀️"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „șarpe”?",
+   "Ș",
+   [
+    "S",
+    "J"
+   ],
+   "Șarpe începe cu ș.",
+   "🐍"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „lună”?",
+   "L",
+   [
+    "N",
+    "R"
+   ],
+   "Lună începe cu l.",
+   "🌙"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „rață”?",
+   "R",
+   [
+    "L",
+    "Ț"
+   ],
+   "Rață începe cu r.",
+   "🦆"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „vacă”?",
+   "V",
+   [
+    "F",
+    "B"
+   ],
+   "Vacă începe cu v.",
+   "🐄"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „fluture”?",
+   "F",
+   [
+    "V",
+    "L"
+   ],
+   "Fluture începe cu f.",
+   "🦋"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „zebră”?",
+   "Z",
+   [
+    "S",
+    "J"
+   ],
+   "Zebră începe cu z.",
+   "🦓"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „gâscă”?",
+   "G",
+   [
+    "C",
+    "D"
+   ],
+   "Gâscă începe cu g.",
+   "🪿"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „hamster”?",
+   "H",
+   [
+    "A",
+    "M"
+   ],
+   "Hamster începe cu h.",
+   "🐹"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „jucărie”?",
+   "J",
+   [
+    "Z",
+    "Ș"
+   ],
+   "Jucărie începe cu j.",
+   "🧸"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „țestoasă”?",
+   "Ț",
+   [
+    "T",
+    "S"
+   ],
+   "Țestoasă începe cu ț.",
+   "🐢"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „înghețată”?",
+   "Î",
+   [
+    "U",
+    "A"
+   ],
+   "Înghețată începe cu î.",
+   "🍦"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „morcov”?",
+   "M",
+   [
+    "N",
+    "O"
+   ],
+   "Morcov începe cu m.",
+   "🥕"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „nor”?",
+   "N",
+   [
+    "M",
+    "O"
+   ],
+   "Nor începe cu n.",
+   "☁️"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „bunica”?",
+   "B",
+   [
+    "P",
+    "U"
+   ],
+   "Bunica începe cu b.",
+   "👵"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „pantof”?",
+   "P",
+   [
+    "B",
+    "T"
+   ],
+   "Pantof începe cu p.",
+   "👞"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „robot”?",
+   "R",
+   [
+    "L",
+    "O"
+   ],
+   "Robot începe cu r.",
+   "🤖"
+  ],
+  [
+   "Cu ce sunet începe cuvântul „foc”?",
+   "F",
+   [
+    "V",
+    "O"
+   ],
+   "Foc începe cu f.",
+   "🔥"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „m”?",
+   "măr",
+   [
+    "pară",
+    "nucă"
+   ],
+   "Măr începe cu m.",
+   "🍎"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „p”?",
+   "pește",
+   [
+    "broască",
+    "rață"
+   ],
+   "Pește începe cu p.",
+   "🐟"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „s”?",
+   "soare",
+   [
+    "lună",
+    "zăpadă"
+   ],
+   "Soare începe cu s.",
+   "☀️"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „t”?",
+   "tren",
+   [
+    "dulap",
+    "casă"
+   ],
+   "Tren începe cu t.",
+   "🚂"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „l”?",
+   "lapte",
+   [
+    "rață",
+    "nas"
+   ],
+   "Lapte începe cu l.",
+   "🥛"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „c”?",
+   "cal",
+   [
+    "gâscă",
+    "pom"
+   ],
+   "Cal începe cu c.",
+   "🐴"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „b”?",
+   "balon",
+   [
+    "pom",
+    "dop"
+   ],
+   "Balon începe cu b.",
+   "🎈"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „v”?",
+   "vulpe",
+   [
+    "foc",
+    "bunic"
+   ],
+   "Vulpe începe cu v.",
+   "🦊"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „f”?",
+   "floare",
+   [
+    "vază",
+    "pom"
+   ],
+   "Floare începe cu f.",
+   "🌸"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „r”?",
+   "roată",
+   [
+    "lup",
+    "nas"
+   ],
+   "Roată începe cu r.",
+   "🛞"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „d”?",
+   "delfin",
+   [
+    "tobă",
+    "broască"
+   ],
+   "Delfin începe cu d.",
+   "🐬"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „n”?",
+   "nas",
+   [
+    "mamă",
+    "lup"
+   ],
+   "Nas începe cu n.",
+   "👃"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „ș”?",
+   "șoarece",
+   [
+    "soare",
+    "zar"
+   ],
+   "Șoarece începe cu ș.",
+   "🐭"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „z”?",
+   "zar",
+   [
+    "sac",
+    "jucărie"
+   ],
+   "Zar începe cu z.",
+   "🎲"
+  ],
+  [
+   "Care cuvânt începe cu sunetul „î”?",
+   "înger",
+   [
+    "urs",
+    "inel"
+   ],
+   "Înger începe cu î.",
+   "👼"
+  ],
+  [
+   "Care cuvânt începe cu același sunet ca „mamă”?",
+   "melc",
+   [
+    "nas",
+    "pom"
+   ],
+   "Mamă și melc încep cu m.",
+   "🐌"
+  ],
+  [
+   "Care cuvânt începe cu același sunet ca „pisică”?",
+   "pară",
+   [
+    "broască",
+    "cal"
+   ],
+   "Pisică și pară încep cu p.",
+   "🍐"
+  ],
+  [
+   "Care cuvânt începe cu același sunet ca „casă”?",
+   "cub",
+   [
+    "gură",
+    "sac"
+   ],
+   "Casă și cub încep cu c.",
+   "🧊"
+  ],
+  [
+   "Care cuvânt începe cu același sunet ca „lup”?",
+   "lună",
+   [
+    "rață",
+    "nor"
+   ],
+   "Lup și lună încep cu l.",
+   "🌙"
+  ],
+  [
+   "Care cuvânt începe cu același sunet ca „vacă”?",
+   "vază",
+   [
+    "fată",
+    "balon"
+   ],
+   "Vacă și vază încep cu v.",
+   "🏺"
+  ],
+  [
+   "Care cuvânt începe cu același sunet ca „tren”?",
+   "tort",
+   [
+    "dop",
+    "pod"
+   ],
+   "Tren și tort încep cu t.",
+   "🎂"
+  ],
+  [
+   "Pom și pisică încep cu același sunet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Amândouă încep cu p.",
+   "🌳"
+  ],
+  [
+   "Soare începe cu sunetul ș.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Soare începe cu s.",
+   "☀️"
+  ],
+  [
+   "Banană începe cu sunetul p.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Banană începe cu b.",
+   "🍌"
+  ],
+  [
+   "Lună și lapte încep cu sunetul l.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Amândouă încep cu l.",
+   "🌙"
+  ],
+  [
+   "Vulpe începe cu sunetul f.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vulpe începe cu v.",
+   "🦊"
+  ],
+  [
+   "Ce sunet auzi la începutul: mamă, măr, melc?",
+   "M",
+   [
+    "N",
+    "A"
+   ],
+   "Toate încep cu m.",
+   "👩🍎🐌"
+  ],
+  [
+   "Ce sunet auzi la începutul: pom, pară, pește?",
+   "P",
+   [
+    "B",
+    "O"
+   ],
+   "Toate încep cu p.",
+   "🌳🍐🐟"
+  ],
+  [
+   "Ce sunet auzi la începutul: soare, sare, sac?",
+   "S",
+   [
+    "Ș",
+    "Z"
+   ],
+   "Toate încep cu s.",
+   "☀️🧂"
+  ],
+  [
+   "Ce sunet auzi la începutul: lup, lună, lapte?",
+   "L",
+   [
+    "R",
+    "N"
+   ],
+   "Toate încep cu l.",
+   "🐺🌙🥛"
+  ],
+  [
+   "Care cuvânt începe cu același sunet ca „rață”?",
+   "robot",
+   [
+    "lup",
+    "nor"
+   ],
+   "Rață și robot încep cu r.",
+   "🤖"
+  ]
+ ],
+ "greu": [
+  [
+   "Care cuvânt NU începe cu sunetul „a”?",
+   "oaie",
+   [
+    "avion",
+    "albină"
+   ],
+   "Oaie începe cu o.",
+   "🐑"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul „o”?",
+   "urs",
+   [
+    "ou",
+    "oglindă"
+   ],
+   "Urs începe cu u.",
+   "🐻"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul „m”?",
+   "nas",
+   [
+    "mamă",
+    "morcov"
+   ],
+   "Nas începe cu n.",
+   "👃"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul „p”?",
+   "balon",
+   [
+    "pom",
+    "pară"
+   ],
+   "Balon începe cu b.",
+   "🎈"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul „s”?",
+   "șarpe",
+   [
+    "soare",
+    "sac"
+   ],
+   "Șarpe începe cu ș.",
+   "🐍"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul „t”?",
+   "dop",
+   [
+    "tren",
+    "tort"
+   ],
+   "Dop începe cu d.",
+   "🍾"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul „v”?",
+   "fată",
+   [
+    "vacă",
+    "vulpe"
+   ],
+   "Fată începe cu f.",
+   "👧"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul „l”?",
+   "rață",
+   [
+    "lup",
+    "lună"
+   ],
+   "Rață începe cu r.",
+   "🦆"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul „c”?",
+   "gâscă",
+   [
+    "cal",
+    "casă"
+   ],
+   "Gâscă începe cu g.",
+   "🪿"
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul „z”?",
+   "sare",
+   [
+    "zar",
+    "zebră"
+   ],
+   "Sare începe cu s.",
+   "🧂"
+  ],
+  [
+   "Câte cuvinte încep cu „a”: avion, ou, arici?",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Avion și arici: două.",
+   "✈️🦔"
+  ],
+  [
+   "Câte cuvinte încep cu „m”: mamă, măr, nas?",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Mamă și măr: două.",
+   "👩🍎"
+  ],
+  [
+   "Câte cuvinte încep cu „p”: pom, pară, pește?",
+   "trei",
+   [
+    "două",
+    "unul"
+   ],
+   "Pom, pară, pește: trei.",
+   "🌳🍐🐟"
+  ],
+  [
+   "Câte cuvinte încep cu „u”: urs, umbrelă, ou?",
+   "două",
+   [
+    "trei",
+    "unul"
+   ],
+   "Urs și umbrelă: două.",
+   "🐻☂️"
+  ],
+  [
+   "Câte cuvinte încep cu „s”: soare, șarpe, zar?",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Doar soare: unul.",
+   "☀️"
+  ],
+  [
+   "Câte cuvinte încep cu „l”: lup, rață, nor?",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Doar lup: unul.",
+   "🐺"
+  ],
+  [
+   "Ce sunet schimbăm ca din „lac” să facem „rac”?",
+   "primul",
+   [
+    "ultimul",
+    "niciunul"
+   ],
+   "Am schimbat primul sunet: l cu r.",
+   "🔄"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm primul sunet din „masă” cu „c”?",
+   "casă",
+   [
+    "vază",
+    "mare"
+   ],
+   "C-asă: casă.",
+   "🏠"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm primul sunet din „nas” cu „v”?",
+   "vas",
+   [
+    "sas",
+    "nas"
+   ],
+   "V-as: vas.",
+   "🏺"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm primul sunet din „cal” cu „m”?",
+   "mal",
+   [
+    "car",
+    "val"
+   ],
+   "M-al: mal.",
+   "🏞️"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm primul sunet din „lac” cu „s”?",
+   "sac",
+   [
+    "lup",
+    "rac"
+   ],
+   "S-ac: sac.",
+   "💰"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm primul sunet din „rață” cu „f”?",
+   "față",
+   [
+    "pață",
+    "rață"
+   ],
+   "F-ață: față.",
+   "🙂"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm primul sunet din „măr” cu „p”?",
+   "păr",
+   [
+    "mare",
+    "măr"
+   ],
+   "P-ăr: păr.",
+   "💇"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm primul sunet din „pară” cu „v”?",
+   "vară",
+   [
+    "mare",
+    "pară"
+   ],
+   "V-ară: vară.",
+   "☀️"
+  ],
+  [
+   "Ce cuvânt obținem dacă schimbăm primul sunet din „casă” cu „m”?",
+   "masă",
+   [
+    "vază",
+    "lună"
+   ],
+   "M-asă: masă.",
+   "🪑"
+  ],
+  [
+   "Ce cuvânt obținem dacă scoatem primul sunet din „sac”?",
+   "ac",
+   [
+    "sa",
+    "as"
+   ],
+   "Fără s rămâne ac.",
+   "🪡"
+  ],
+  [
+   "Ce cuvânt obținem dacă scoatem primul sunet din „mac”?",
+   "ac",
+   [
+    "ma",
+    "mc"
+   ],
+   "Fără m rămâne ac.",
+   "🪡"
+  ],
+  [
+   "Ce sunet e primul în „înger” și în „înghețată”?",
+   "Î",
+   [
+    "I",
+    "U"
+   ],
+   "Amândouă încep cu î.",
+   "👼🍦"
+  ],
+  [
+   "Ce sunet e primul în „șoarece” și în „șarpe”?",
+   "Ș",
+   [
+    "S",
+    "Ț"
+   ],
+   "Amândouă încep cu ș.",
+   "🐭🐍"
+  ],
+  [
+   "Ce sunet e primul în „țestoasă” și în „țară”?",
+   "Ț",
+   [
+    "T",
+    "Ș"
+   ],
+   "Amândouă încep cu ț.",
+   "🐢"
+  ],
+  [
+   "Ce sunet e primul în „zebră” și în „zăpadă”?",
+   "Z",
+   [
+    "S",
+    "J"
+   ],
+   "Amândouă încep cu z.",
+   "🦓❄️"
+  ],
+  [
+   "Care e un sunet din natură, nu din cuvinte?",
+   "foșnetul frunzelor",
+   [
+    "sunetul a",
+    "sunetul m"
+   ],
+   "Frunzele foșnesc în natură.",
+   "🍃"
+  ],
+  [
+   "Care e un sunet din natură?",
+   "susurul pârâului",
+   [
+    "sunetul o",
+    "sunetul p"
+   ],
+   "Pârâul susură în natură.",
+   "💧"
+  ],
+  [
+   "Care e un sunet din cuvinte?",
+   "sunetul m din „mamă”",
+   [
+    "tunetul",
+    "vântul"
+   ],
+   "Sunetul m e în cuvântul mamă.",
+   "👩"
+  ],
+  [
+   "Care e un sunet din cuvinte?",
+   "sunetul u din „urs”",
+   [
+    "ploaia",
+    "ciripitul"
+   ],
+   "U se aude în cuvântul urs.",
+   "🐻"
+  ],
+  [
+   "Ce auzi la începutul cuvântului „sss... soare”?",
+   "S",
+   [
+    "Ș",
+    "Z"
+   ],
+   "Ca șarpele: sss, soare.",
+   "☀️"
+  ],
+  [
+   "Ce auzi la începutul cuvântului „zzz... zebră”?",
+   "Z",
+   [
+    "S",
+    "J"
+   ],
+   "Ca albina: zzz, zebră.",
+   "🦓"
+  ],
+  [
+   "Care pereche de cuvinte începe cu același sunet?",
+   "melc, mână",
+   [
+    "melc, nas",
+    "lup, rac"
+   ],
+   "Melc și mână încep cu m.",
+   "🐌✋"
+  ],
+  [
+   "Care pereche de cuvinte începe cu același sunet?",
+   "balon, banană",
+   [
+    "balon, pom",
+    "dop, tobă"
+   ],
+   "Balon și banană încep cu b.",
+   "🎈🍌"
+  ],
+  [
+   "Care pereche de cuvinte începe cu același sunet?",
+   "fată, foc",
+   [
+    "fată, vază",
+    "soare, șarpe"
+   ],
+   "Fată și foc încep cu f.",
+   "👧🔥"
+  ],
+  [
+   "Care pereche de cuvinte începe cu același sunet?",
+   "arici, ananas",
+   [
+    "arici, oaie",
+    "urs, ou"
+   ],
+   "Arici și ananas încep cu a.",
+   "🦔🍍"
+  ],
+  [
+   "Numele cui începe cu „a”?",
+   "Ana",
+   [
+    "Ioana",
+    "Elena"
+   ],
+   "Ana începe cu a.",
+   "👧"
+  ],
+  [
+   "Numele cui începe cu „m”?",
+   "Mihai",
+   [
+    "Nicu",
+    "Bogdan"
+   ],
+   "Mihai începe cu m.",
+   "👦"
+  ],
+  [
+   "Numele cui începe cu „d”?",
+   "Dan",
+   [
+    "Tudor",
+    "Bogdan"
+   ],
+   "Dan începe cu d.",
+   "👦"
+  ],
+  [
+   "Numele cui începe cu „r”?",
+   "Radu",
+   [
+    "Lia",
+    "Nicu"
+   ],
+   "Radu începe cu r.",
+   "👦"
+  ],
+  [
+   "Numele cui începe cu „e”?",
+   "Elena",
+   [
+    "Ana",
+    "Ilinca"
+   ],
+   "Elena începe cu e.",
+   "👧"
+  ],
+  [
+   "Ce animal începe cu sunetul „v”?",
+   "vulpea",
+   [
+    "ursul",
+    "lupul"
+   ],
+   "Vulpea începe cu v.",
+   "🦊"
+  ],
+  [
+   "Ce animal începe cu sunetul „c”?",
+   "calul",
+   [
+    "ursul",
+    "lupul"
+   ],
+   "Calul începe cu c.",
+   "🐴"
+  ],
+  [
+   "Ce fruct începe cu sunetul „p”?",
+   "para",
+   [
+    "mărul",
+    "banana"
+   ],
+   "Para începe cu p.",
+   "🍐"
+  ],
+  [
+   "Ce fruct începe cu sunetul „b”?",
+   "banana",
+   [
+    "para",
+    "mărul"
+   ],
+   "Banana începe cu b.",
+   "🍌"
+  ],
+  [
+   "Din „masă” facem „casă” schimbând primul sunet.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "M cu c: casă.",
+   "🏠"
+  ],
+  [
+   "Șarpe și soare încep cu același sunet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Șarpe începe cu ș, soare cu s.",
+   "🐍"
+  ],
+  [
+   "Tunetul este un sunet din natură.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tunetul se aude în natură.",
+   "⛈️"
+  ],
+  [
+   "Dacă scoatem s din „sac”, rămâne „ac”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "S-ac: ac.",
+   "🪡"
+  ],
+  [
+   "Fată și vază încep cu același sunet.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fată începe cu f, vază cu v.",
+   "👧"
+  ],
+  [
+   "Numele Ana începe cu sunetul a.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "A-na.",
+   "👧"
+  ]
+ ]
+}

@@ -399,7 +399,7 @@
    "💬"
   ],
   [
-   "Câte mere sunt? 🍎🍎🍎",
+   "Câte mere sunt?",
    "trei",
    [
     "două",
@@ -409,7 +409,7 @@
    "🍎🍎🍎"
   ],
   [
-   "Câți morcovi sunt? 🥕🥕",
+   "Câți morcovi sunt?",
    "doi",
    [
     "trei",
@@ -519,7 +519,7 @@
    "🥕"
   ],
   [
-   "Câte periuțe sunt? 🪥🪥🪥🪥",
+   "Câte periuțe sunt?",
    "patru",
    [
     "trei",
@@ -529,7 +529,7 @@
    "🪥🪥🪥🪥"
   ],
   [
-   "Câte săpunuri sunt? 🧼",
+   "Câte săpunuri sunt?",
    "unul",
    [
     "două",
@@ -1417,14 +1417,14 @@
    "🍊"
   ],
   [
-   "Care e cea mai bună ordine dimineața?",
-   "mă spăl, mănânc, mă spăl pe dinți",
+   "Ce faci înainte de prânz?",
+   "mă spăl pe mâini",
    [
-    "mănânc, mă culc, mă spăl",
-    "mă spăl pe dinți, mă culc"
+    "mă culc",
+    "mă murdăresc"
    ],
-   "Mai întâi ne spălăm, apoi mâncăm, apoi spălăm dinții.",
-   "🌅"
+   "Înainte de masă ne spălăm pe mâini.",
+   "🍽️"
   ],
   [
    "Care e cea mai bună ordine seara?",

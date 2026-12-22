@@ -1,0 +1,1644 @@
+{
+ "id": "0-romana-povestirea-dupa-imagini",
+ "titlu": "Povestim după imagini",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Privește imaginea. Cine este în imagine?",
+   "o pisică",
+   [
+    "un câine",
+    "o vacă"
+   ],
+   "În imagine e o pisică.",
+   "🐱"
+  ],
+  [
+   "Privește imaginea. Cine este în imagine?",
+   "un iepure",
+   [
+    "un urs",
+    "o vulpe"
+   ],
+   "În imagine e un iepure.",
+   "🐰"
+  ],
+  [
+   "Privește imaginea. Ce face copilul?",
+   "citește",
+   [
+    "doarme",
+    "înoată"
+   ],
+   "Copilul citește o carte.",
+   "🧒📖"
+  ],
+  [
+   "Privește imaginea. Ce face fetița?",
+   "se dă pe tobogan",
+   [
+    "înoată",
+    "doarme"
+   ],
+   "Fetița e pe tobogan.",
+   "👧🛝"
+  ],
+  [
+   "Privește imaginea. Unde e rața?",
+   "pe lac",
+   [
+    "în copac",
+    "pe masă"
+   ],
+   "Rața e pe apă.",
+   "🦆💧"
+  ],
+  [
+   "Privește imaginea. Ce vreme este?",
+   "ninge",
+   [
+    "e soare",
+    "plouă"
+   ],
+   "Fulgii arată că ninge.",
+   "🌨️"
+  ],
+  [
+   "Privește imaginea. Ce vreme este?",
+   "plouă",
+   [
+    "ninge",
+    "e senin"
+   ],
+   "Picăturile arată că plouă.",
+   "🌧️"
+  ],
+  [
+   "Privește imaginea. Ce vreme este?",
+   "e soare",
+   [
+    "ninge",
+    "e ceață"
+   ],
+   "Soarele strălucește.",
+   "☀️"
+  ],
+  [
+   "Privește imaginea. Ce mănâncă iepurele?",
+   "un morcov",
+   [
+    "un pește",
+    "un os"
+   ],
+   "Iepurele are un morcov.",
+   "🐰🥕"
+  ],
+  [
+   "Privește imaginea. Ce are câinele?",
+   "un os",
+   [
+    "un morcov",
+    "o floare"
+   ],
+   "Câinele are un os.",
+   "🐶🦴"
+  ],
+  [
+   "Privește imaginea. Cu ce se joacă băiatul?",
+   "cu mingea",
+   [
+    "cu păpușa",
+    "cu sania"
+   ],
+   "Băiatul are o minge.",
+   "👦⚽"
+  ],
+  [
+   "Privește imaginea. Ce face pasărea?",
+   "zboară",
+   [
+    "înoată",
+    "doarme"
+   ],
+   "Pasărea zboară.",
+   "🕊️"
+  ],
+  [
+   "Ninge, copiii fac un om de zăpadă, iese soarele. Ce e mai întâi?",
+   "ninge",
+   [
+    "iese soarele",
+    "omul se topește"
+   ],
+   "Mai întâi ninge.",
+   "🌨️⛄☀️"
+  ],
+  [
+   "Ninge, copiii fac un om de zăpadă, iese soarele. Ce face soarele?",
+   "topește omul",
+   [
+    "face zăpadă",
+    "aduce ploaie"
+   ],
+   "Soarele topește omul de zăpadă.",
+   "⛄☀️"
+  ],
+  [
+   "Ce vine mai întâi în imagini? Sămânța, firul verde, floarea.",
+   "sămânța",
+   [
+    "floarea",
+    "firul verde"
+   ],
+   "Mai întâi sămânța.",
+   "🌰🌱🌻"
+  ],
+  [
+   "Ce vine la sfârșit în imagini? Sămânța, firul verde, floarea.",
+   "floarea",
+   [
+    "sămânța",
+    "firul verde"
+   ],
+   "La sfârșit, floarea.",
+   "🌰🌱🌻"
+  ],
+  [
+   "Ce vine mai întâi? Oul, puiul care iese, găina.",
+   "oul",
+   [
+    "găina",
+    "puiul"
+   ],
+   "Mai întâi oul.",
+   "🥚🐣🐔"
+  ],
+  [
+   "Ce vine la sfârșit? Oul, puiul care iese, găina.",
+   "găina",
+   [
+    "oul",
+    "puiul"
+   ],
+   "Puiul crește găină.",
+   "🥚🐣🐔"
+  ],
+  [
+   "Ce cuvinte folosim la începutul poveștii?",
+   "mai întâi",
+   [
+    "la sfârșit",
+    "apoi"
+   ],
+   "Începem cu: mai întâi.",
+   "1️⃣"
+  ],
+  [
+   "Ce cuvânt folosim la mijlocul poveștii?",
+   "apoi",
+   [
+    "mai întâi",
+    "la sfârșit"
+   ],
+   "La mijloc: apoi.",
+   "➡️"
+  ],
+  [
+   "Ce cuvinte folosim la sfârșitul poveștii?",
+   "la sfârșit",
+   [
+    "mai întâi",
+    "apoi"
+   ],
+   "Încheiem cu: la sfârșit.",
+   "🏁"
+  ],
+  [
+   "Ce ne întrebăm când privim o imagine?",
+   "cine este și ce face",
+   [
+    "cât costă",
+    "ce oră e"
+   ],
+   "Ne întrebăm: cine, ce face, unde.",
+   "🔍"
+  ],
+  [
+   "Privește imaginea. Unde e pisica?",
+   "în coș",
+   [
+    "în apă",
+    "pe nor"
+   ],
+   "Pisica stă într-un coș.",
+   "🐱🧺"
+  ],
+  [
+   "Privește imaginea. Ce culoare are mărul?",
+   "roșu",
+   [
+    "albastru",
+    "negru"
+   ],
+   "Mărul e roșu.",
+   "🍎"
+  ],
+  [
+   "Privește imaginea. Câți pui sunt?",
+   "trei",
+   [
+    "doi",
+    "patru"
+   ],
+   "Unu, doi, trei pui.",
+   "🐥🐥🐥"
+  ],
+  [
+   "Privește imaginea. Câte flori sunt?",
+   "două",
+   [
+    "trei",
+    "una"
+   ],
+   "Sunt două flori.",
+   "🌷🌷"
+  ],
+  [
+   "Privește imaginea. Ce face bebelușul?",
+   "doarme",
+   [
+    "aleargă",
+    "citește"
+   ],
+   "Bebelușul doarme.",
+   "👶💤"
+  ],
+  [
+   "Privește imaginea. Ce anotimp e?",
+   "iarna",
+   [
+    "vara",
+    "primăvara"
+   ],
+   "Zăpada arată iarna.",
+   "⛄"
+  ],
+  [
+   "Privește imaginea. Ce anotimp e?",
+   "toamna",
+   [
+    "iarna",
+    "primăvara"
+   ],
+   "Frunzele cad toamna.",
+   "🍂"
+  ],
+  [
+   "Privește imaginea. Unde sunt copiii?",
+   "la mare",
+   [
+    "la munte",
+    "la școală"
+   ],
+   "Nisipul și valurile: marea.",
+   "🏖️"
+  ],
+  [
+   "Privește imaginea. Ce face bunica?",
+   "gătește",
+   [
+    "înoată",
+    "zboară"
+   ],
+   "Bunica gătește.",
+   "👵🍳"
+  ],
+  [
+   "Privește imaginea. Ce face tata?",
+   "citește ziarul",
+   [
+    "doarme",
+    "cântă"
+   ],
+   "Tata citește ziarul.",
+   "👨📰"
+  ],
+  [
+   "Privește imaginea. Cine doarme?",
+   "ursul",
+   [
+    "iepurele",
+    "vulpea"
+   ],
+   "Ursul doarme.",
+   "🐻💤"
+  ],
+  [
+   "Privește imaginea. Ce e pe cer, noaptea?",
+   "luna",
+   [
+    "soarele",
+    "curcubeul"
+   ],
+   "Noaptea vedem luna.",
+   "🌙"
+  ],
+  [
+   "Privește imaginea. Ce e pe cer, după ploaie?",
+   "curcubeul",
+   [
+    "luna",
+    "zăpada"
+   ],
+   "După ploaie apare curcubeul.",
+   "🌈"
+  ],
+  [
+   "Ploaie, umbrelă deschisă. Ce face copilul?",
+   "se apără de ploaie",
+   [
+    "se bronzează",
+    "se dă cu sania"
+   ],
+   "Umbrela ne apără de ploaie.",
+   "🌧️☂️"
+  ],
+  [
+   "Lumânări pe tort. Ce sărbătorim?",
+   "ziua cuiva",
+   [
+    "Crăciunul",
+    "prima zi de școală"
+   ],
+   "Lumânările pe tort: zi de naștere.",
+   "🎂"
+  ],
+  [
+   "Ghiozdan și carte. Unde merge copilul?",
+   "la școală",
+   [
+    "la mare",
+    "la culcare"
+   ],
+   "Cu ghiozdanul mergem la școală.",
+   "🎒📚"
+  ],
+  [
+   "În imagine e o pisică.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Este o pisică.",
+   "🐱"
+  ],
+  [
+   "În imagine ninge.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Este soare.",
+   "☀️"
+  ],
+  [
+   "În imagine sunt trei pui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Unu, doi, trei.",
+   "🐥🐥🐥"
+  ],
+  [
+   "În imagine iepurele mănâncă un os.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Iepurele mănâncă un morcov.",
+   "🐰🥕"
+  ],
+  [
+   "Povestea începe cu „mai întâi”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mai întâi arată începutul.",
+   "1️⃣"
+  ],
+  [
+   "Povestea se termină cu „mai întâi”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se termină cu la sfârșit.",
+   "🏁"
+  ],
+  [
+   "Privește imaginea. Ce face peștele?",
+   "înoată",
+   [
+    "zboară",
+    "aleargă"
+   ],
+   "Peștele înoată.",
+   "🐟"
+  ],
+  [
+   "Privește imaginea. Ce animal este?",
+   "vaca",
+   [
+    "oaia",
+    "capra"
+   ],
+   "Este o vacă.",
+   "🐄"
+  ],
+  [
+   "Privește imaginea. Ce face albina?",
+   "zboară la floare",
+   [
+    "doarme",
+    "înoată"
+   ],
+   "Albina zboară la floare.",
+   "🐝🌸"
+  ],
+  [
+   "Privește imaginea. Pe ce merge copilul?",
+   "pe bicicletă",
+   [
+    "pe sanie",
+    "pe cal"
+   ],
+   "Copilul merge pe bicicletă.",
+   "🚴"
+  ],
+  [
+   "Privește imaginea. Unde e veverița?",
+   "în copac",
+   [
+    "în lac",
+    "în casă"
+   ],
+   "Veverița stă în copac.",
+   "🐿️🌳"
+  ],
+  [
+   "Privește imaginea. Ce culoare are frunza?",
+   "verde",
+   [
+    "mov",
+    "albastră"
+   ],
+   "Frunza e verde.",
+   "🍃"
+  ],
+  [
+   "Privește imaginea. Ce ține fetița?",
+   "un balon",
+   [
+    "o minge",
+    "o carte"
+   ],
+   "Fetița ține un balon.",
+   "👧🎈"
+  ],
+  [
+   "Privește imaginea. Ce face cățelul?",
+   "aleargă",
+   [
+    "doarme",
+    "citește"
+   ],
+   "Cățelul aleargă.",
+   "🐕💨"
+  ],
+  [
+   "Privește imaginea. Câte mere sunt în coș?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Unu, doi, trei, patru.",
+   "🍎🍎🍎🍎"
+  ],
+  [
+   "Privește imaginea. Ce face broasca?",
+   "sare",
+   [
+    "zboară",
+    "citește"
+   ],
+   "Broasca sare.",
+   "🐸"
+  ],
+  [
+   "Privește imaginea. Ce e în cuib?",
+   "ouă",
+   [
+    "mere",
+    "pietre"
+   ],
+   "În cuib sunt ouă.",
+   "🪺"
+  ]
+ ],
+ "normal": [
+  [
+   "Imagini: ninge, copiii fac un om de zăpadă, soarele îl topește. Ce e apoi?",
+   "copiii fac omul",
+   [
+    "ninge",
+    "soarele topește"
+   ],
+   "Apoi fac omul de zăpadă.",
+   "🌨️⛄☀️"
+  ],
+  [
+   "Imagini: ninge, copiii fac un om de zăpadă, soarele îl topește. Titlul?",
+   "Omul de zăpadă",
+   [
+    "Ziua la mare",
+    "Pisica mea"
+   ],
+   "Povestea e despre omul de zăpadă.",
+   "⛄"
+  ],
+  [
+   "Imagini: copilul se trezește, se spală, merge la școală. Ce e la sfârșit?",
+   "merge la școală",
+   [
+    "se trezește",
+    "se spală"
+   ],
+   "La sfârșit merge la școală.",
+   "⏰🪥🎒"
+  ],
+  [
+   "Imagini: copilul se trezește, se spală, merge la școală. Ce e apoi?",
+   "se spală",
+   [
+    "se trezește",
+    "merge la școală"
+   ],
+   "Apoi se spală.",
+   "⏰🪥🎒"
+  ],
+  [
+   "Imagini: mere în pom, mere în coș, plăcintă. Ce s-a făcut la sfârșit?",
+   "o plăcintă",
+   [
+    "un suc",
+    "o salată"
+   ],
+   "Din mere s-a făcut plăcintă.",
+   "🍎🧺🥧"
+  ],
+  [
+   "Imagini: mere în pom, mere în coș, plăcintă. Ce s-a întâmplat apoi?",
+   "merele au fost culese",
+   [
+    "s-a copt plăcinta",
+    "au înflorit merii"
+   ],
+   "Apoi au fost culese.",
+   "🍎🧺🥧"
+  ],
+  [
+   "Imagini: nori, ploaie, curcubeu. Ce apare la sfârșit?",
+   "curcubeul",
+   [
+    "ploaia",
+    "norii"
+   ],
+   "La sfârșit, curcubeul.",
+   "☁️🌧️🌈"
+  ],
+  [
+   "Imagini: nori, ploaie, curcubeu. Ce e mai întâi?",
+   "norii",
+   [
+    "curcubeul",
+    "ploaia"
+   ],
+   "Mai întâi vin norii.",
+   "☁️🌧️🌈"
+  ],
+  [
+   "Imagini: omida, gogoașa, fluturele. Ce iese la sfârșit?",
+   "fluturele",
+   [
+    "omida",
+    "o frunză"
+   ],
+   "La sfârșit iese fluturele.",
+   "🐛🦋"
+  ],
+  [
+   "Imagini: puiul de pasăre în cuib, apoi pe margine, apoi în zbor. Ce face la sfârșit?",
+   "zboară",
+   [
+    "doarme",
+    "mănâncă"
+   ],
+   "La sfârșit zboară.",
+   "🐣🪺🐦"
+  ],
+  [
+   "Imagini: băiatul cade de pe bicicletă, plânge, tata îl ajută. Ce e la sfârșit?",
+   "tata îl ajută",
+   [
+    "băiatul cade",
+    "băiatul plânge"
+   ],
+   "La sfârșit, tata îl ajută.",
+   "🚲🩹"
+  ],
+  [
+   "Imagini: Ana plantează o floare, o udă, floarea crește. Ce face Ana apoi?",
+   "o udă",
+   [
+    "o culege",
+    "o aruncă"
+   ],
+   "După plantat, o udă.",
+   "🌱🚿🌷"
+  ],
+  [
+   "Imagini: Ana plantează o floare, o udă, floarea crește. Titlul?",
+   "Floarea Anei",
+   [
+    "Ploaia",
+    "Ana la mare"
+   ],
+   "E vorba despre floarea Anei.",
+   "🌷"
+  ],
+  [
+   "Imagini: cățelul vede mingea, aleargă, aduce mingea. Ce face la sfârșit?",
+   "aduce mingea",
+   [
+    "vede mingea",
+    "aleargă"
+   ],
+   "La sfârșit aduce mingea.",
+   "🐶⚽"
+  ],
+  [
+   "Imagini: bunica frământă, coace, scoate pâinea. Ce face apoi?",
+   "coace",
+   [
+    "frământă",
+    "scoate pâinea"
+   ],
+   "Apoi coace.",
+   "👵🍞"
+  ],
+  [
+   "Ce urmează? Copilul își pune casca și urcă pe bicicletă.",
+   "pleacă la plimbare",
+   [
+    "se culcă",
+    "face baie"
+   ],
+   "Cu bicicleta pleacă la plimbare.",
+   "🚴"
+  ],
+  [
+   "Ce urmează? Mama deschide umbrela.",
+   "iese în ploaie",
+   [
+    "se bronzează",
+    "intră în piscină"
+   ],
+   "Cu umbrela ieșim în ploaie.",
+   "☂️"
+  ],
+  [
+   "Ce urmează? Copiii își pun costumele de baie la mare.",
+   "intră în apă",
+   [
+    "se dau cu sania",
+    "merg la școală"
+   ],
+   "La mare, cu costum de baie, înotăm.",
+   "🏊"
+  ],
+  [
+   "Ce urmează? Ursul se pregătește de iarnă.",
+   "doarme în bârlog",
+   [
+    "merge la mare",
+    "culege flori"
+   ],
+   "Ursul doarme iarna.",
+   "🐻"
+  ],
+  [
+   "Ce urmează? Ana suflă în lumânările tortului.",
+   "toți aplaudă",
+   [
+    "tortul zboară",
+    "plouă"
+   ],
+   "La zi de naștere, toți aplaudă.",
+   "🎂"
+  ],
+  [
+   "Ce urmează? Dan aruncă mingea spre fereastră.",
+   "geamul se poate sparge",
+   [
+    "mingea înflorește",
+    "geamul cântă"
+   ],
+   "Mingea poate sparge geamul.",
+   "⚽🪟"
+  ],
+  [
+   "Ce urmează? Pisica vede un șoricel.",
+   "aleargă după el",
+   [
+    "se culcă",
+    "cântă"
+   ],
+   "Pisica fuge după șoricel.",
+   "🐱🐭"
+  ],
+  [
+   "Ce urmează? Florin își uită umbrela și începe ploaia.",
+   "se udă",
+   [
+    "rămâne uscat",
+    "se bronzează"
+   ],
+   "Fără umbrelă, ne udăm.",
+   "🌧️"
+  ],
+  [
+   "Privește imaginea. Cine sunt personajele?",
+   "bunica și nepoata",
+   [
+    "doi frați",
+    "doi pisoi"
+   ],
+   "În imagine sunt bunica și nepoata.",
+   "👵👧"
+  ],
+  [
+   "Privește imaginea. Ce fac copiii?",
+   "construiesc un castel",
+   [
+    "dorm",
+    "citesc"
+   ],
+   "Copiii fac un castel de nisip.",
+   "🏰🏖️"
+  ],
+  [
+   "Privește imaginea. Unde e familia?",
+   "la picnic, în parc",
+   [
+    "la școală",
+    "la doctor"
+   ],
+   "Pătura și coșul în iarbă: picnic.",
+   "🧺🌳"
+  ],
+  [
+   "Privește imaginea. Ce face pompierul?",
+   "stinge focul",
+   [
+    "gătește",
+    "citește"
+   ],
+   "Pompierul stinge focul.",
+   "🧑‍🚒🔥"
+  ],
+  [
+   "Privește imaginea. Ce face medicul?",
+   "îl consultă pe copil",
+   [
+    "coace pâine",
+    "conduce trenul"
+   ],
+   "Medicul îngrijește bolnavii.",
+   "🩺"
+  ],
+  [
+   "Privește imaginea. Ce face poștașul?",
+   "aduce scrisori",
+   [
+    "gătește supă",
+    "plantează pomi"
+   ],
+   "Poștașul aduce scrisori.",
+   "📮"
+  ],
+  [
+   "Care propoziție se potrivește cu imaginea?",
+   "Peștele înoată.",
+   [
+    "Peștele zboară.",
+    "Peștele latră."
+   ],
+   "Peștele înoată în apă.",
+   "🐟💧"
+  ],
+  [
+   "Care propoziție se potrivește cu imaginea?",
+   "Pasărea cântă în copac.",
+   [
+    "Pasărea înoată.",
+    "Pasărea doarme în lac."
+   ],
+   "Pasărea e în copac.",
+   "🐦🌳"
+  ],
+  [
+   "Care propoziție se potrivește cu imaginea?",
+   "Fetița pictează.",
+   [
+    "Fetița doarme.",
+    "Fetița înoată."
+   ],
+   "Fetița are pensule și culori.",
+   "👧🎨"
+  ],
+  [
+   "Care propoziție se potrivește cu imaginea?",
+   "Ursul mănâncă miere.",
+   [
+    "Ursul zboară.",
+    "Ursul citește."
+   ],
+   "Ursul are miere.",
+   "🐻🍯"
+  ],
+  [
+   "Cum începem povestea după imagini?",
+   "Mai întâi...",
+   [
+    "La sfârșit...",
+    "Gata!"
+   ],
+   "Începem cu: mai întâi.",
+   "1️⃣"
+  ],
+  [
+   "Cum continuăm povestea?",
+   "Apoi...",
+   [
+    "Mai întâi...",
+    "La început..."
+   ],
+   "La mijloc spunem: apoi.",
+   "➡️"
+  ],
+  [
+   "Cum încheiem povestea?",
+   "La sfârșit...",
+   [
+    "Mai întâi...",
+    "Apoi..."
+   ],
+   "Încheiem cu: la sfârșit.",
+   "🏁"
+  ],
+  [
+   "Ce facem cu imaginile amestecate?",
+   "le punem în ordine",
+   [
+    "le aruncăm",
+    "le colorăm"
+   ],
+   "Le ordonăm, apoi povestim.",
+   "🔀"
+  ],
+  [
+   "Cum povestim, ca să ne înțeleagă toți?",
+   "cu propoziții întregi",
+   [
+    "cu un cuvânt",
+    "fără cuvinte"
+   ],
+   "Propozițiile întregi spun totul.",
+   "🗣️"
+  ],
+  [
+   "Mai întâi ninge, apoi facem omul de zăpadă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fără zăpadă nu facem om.",
+   "⛄"
+  ],
+  [
+   "Mai întâi apare curcubeul, apoi vin norii.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mai întâi vin norii.",
+   "🌈"
+  ],
+  [
+   "Imaginile amestecate le punem în ordine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa povestea are sens.",
+   "🔀"
+  ],
+  [
+   "Când povestim, spunem un singur cuvânt.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Spunem propoziții întregi.",
+   "🗣️"
+  ],
+  [
+   "Din mere se poate face plăcintă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Plăcinta cu mere.",
+   "🥧"
+  ],
+  [
+   "Ursul se pregătește de iarnă mergând la mare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ursul doarme în bârlog.",
+   "🐻"
+  ],
+  [
+   "Ce lipsește? Imaginea 1: sămânța. Imaginea 3: floarea. Imaginea 2?",
+   "firul verde",
+   [
+    "fructul",
+    "sămânța"
+   ],
+   "La mijloc, planta mică.",
+   "🌱"
+  ],
+  [
+   "Ce lipsește? Imaginea 1: oul. Imaginea 3: găina. Imaginea 2?",
+   "puiul",
+   [
+    "oul",
+    "cuibul gol"
+   ],
+   "La mijloc, puiul.",
+   "🐣"
+  ],
+  [
+   "Ce lipsește? Imaginea 1: ninge. Imaginea 3: omul se topește. Imaginea 2?",
+   "facem omul",
+   [
+    "plouă",
+    "vine vara"
+   ],
+   "La mijloc, facem omul.",
+   "⛄"
+  ],
+  [
+   "Ce lipsește? Imaginea 1: plantăm. Imaginea 3: culegem. Imaginea 2?",
+   "udăm",
+   [
+    "săpăm iar",
+    "mâncăm"
+   ],
+   "La mijloc, udăm.",
+   "🚿"
+  ],
+  [
+   "Privește imaginea. Ce anotimp e? Copiii culeg flori pe pajiște.",
+   "primăvara",
+   [
+    "iarna",
+    "toamna târziu"
+   ],
+   "Florile pe pajiște: primăvara.",
+   "🌼"
+  ],
+  [
+   "Privește imaginea. Ce anotimp e? Copiii se dau pe gheață.",
+   "iarna",
+   [
+    "vara",
+    "primăvara"
+   ],
+   "Gheața e iarna.",
+   "⛸️"
+  ],
+  [
+   "Privește imaginea. Ce moment al zilei e? Luna și stelele.",
+   "noaptea",
+   [
+    "dimineața",
+    "la prânz"
+   ],
+   "Luna și stelele: noapte.",
+   "🌙⭐"
+  ],
+  [
+   "Privește imaginea. Ce moment al zilei e? Soarele răsare.",
+   "dimineața",
+   [
+    "noaptea",
+    "seara târziu"
+   ],
+   "Răsăritul e dimineața.",
+   "🌅"
+  ],
+  [
+   "Imagini: frunze verzi, frunze galbene, crengi goale. Ce anotimp vine la sfârșit?",
+   "iarna",
+   [
+    "vara",
+    "primăvara"
+   ],
+   "Crengile goale arată iarna.",
+   "🍃🍂🌳"
+  ],
+  [
+   "Imagini: copilul ia o carte, o citește, o pune la loc. Ce face la sfârșit?",
+   "o pune la loc",
+   [
+    "o citește",
+    "o ia"
+   ],
+   "La sfârșit o pune la loc.",
+   "📚"
+  ],
+  [
+   "Imagini: semaforul roșu, apoi verde. Ce face copilul la verde?",
+   "traversează",
+   [
+    "se oprește",
+    "se întoarce"
+   ],
+   "La verde traversăm.",
+   "🚦"
+  ]
+ ],
+ "greu": [
+  [
+   "Imagini: copilul se dă în leagăn, cade, plânge. Cum continuă povestea?",
+   "mama îl consolează",
+   [
+    "merge la mare",
+    "se culcă"
+   ],
+   "Când plângem, cei dragi ne ajută.",
+   "🛝🤕"
+  ],
+  [
+   "Imagini: Mara își pierde ursulețul, îl caută, ___. Cum continuă?",
+   "îl găsește",
+   [
+    "pleacă la mare",
+    "se culcă"
+   ],
+   "Povestea are un sfârșit fericit.",
+   "🧸"
+  ],
+  [
+   "Imagini: puiul de rață se rătăcește, plânge, ___. Cum se termină?",
+   "mama rață îl găsește",
+   [
+    "vine iarna",
+    "se face lup"
+   ],
+   "Mama își găsește puiul.",
+   "🦆"
+  ],
+  [
+   "Imagini: o pisică pe acoperiș nu poate coborî. Ce poate urma?",
+   "o ajută pompierul",
+   [
+    "zboară",
+    "se face pasăre"
+   ],
+   "Cineva o ajută să coboare.",
+   "🐱🏠"
+  ],
+  [
+   "Imagini: un vas spart și o minge lângă el. Ce s-a întâmplat?",
+   "mingea a spart vasul",
+   [
+    "vasul a cântat",
+    "mingea a crescut"
+   ],
+   "Mingea a lovit vasul.",
+   "⚽🏺"
+  ],
+  [
+   "Imagini: urme pe zăpadă și un iepure. Ce s-a întâmplat?",
+   "iepurele a trecut pe acolo",
+   [
+    "a plouat",
+    "a trecut un tren"
+   ],
+   "Urmele sunt ale iepurelui.",
+   "🐾❄️🐇"
+  ],
+  [
+   "Imagini: o farfurie goală și un cățel care se linge. Ce s-a întâmplat?",
+   "cățelul a mâncat",
+   [
+    "cățelul a dormit",
+    "farfuria a zburat"
+   ],
+   "Cățelul a mâncat tot.",
+   "🍽️🐶"
+  ],
+  [
+   "Imagini: un copil ud leoarcă și o umbrelă închisă. Ce s-a întâmplat?",
+   "n-a deschis umbrela",
+   [
+    "a fost soare",
+    "a făcut baie cu spumă"
+   ],
+   "A plouat și nu a deschis-o.",
+   "🌧️☂️"
+  ],
+  [
+   "Imagini: tort, baloane, cadouri. Ce titlu se potrivește?",
+   "Ziua mea",
+   [
+    "Prima ninsoare",
+    "La doctor"
+   ],
+   "Tort și baloane: zi de naștere.",
+   "🎂🎈🎁"
+  ],
+  [
+   "Imagini: brad, cadouri, zăpadă. Ce titlu se potrivește?",
+   "Crăciunul",
+   [
+    "Vara la mare",
+    "Ziua mamei"
+   ],
+   "Brad și cadouri: Crăciunul.",
+   "🎄🎁"
+  ],
+  [
+   "Imagini: ghiozdan, flori, clasa. Ce titlu se potrivește?",
+   "Prima zi de școală",
+   [
+    "Iarna",
+    "La piață"
+   ],
+   "Ghiozdanul și florile: prima zi de școală.",
+   "🎒💐"
+  ],
+  [
+   "Imagini: valuri, nisip, scoici. Ce titlu se potrivește?",
+   "O zi la mare",
+   [
+    "La munte",
+    "În pădure"
+   ],
+   "Valurile și nisipul: marea.",
+   "🌊🐚"
+  ],
+  [
+   "Imagini: copilul ajută o bunicuță să treacă strada. Ce titlu?",
+   "Fapta bună",
+   [
+    "Cearta",
+    "Vacanța"
+   ],
+   "A ajutat: o faptă bună.",
+   "👦👵"
+  ],
+  [
+   "Ce s-a întâmplat mai întâi? Acum omul de zăpadă are nasul pe jos și e soare.",
+   "s-a făcut omul",
+   [
+    "a fost vară",
+    "a plouat"
+   ],
+   "Întâi a fost făcut omul.",
+   "⛄"
+  ],
+  [
+   "Ce s-a întâmplat mai întâi? Acum floarea e înflorită în ghiveci.",
+   "s-a pus o sămânță",
+   [
+    "s-a cules floarea",
+    "a nins"
+   ],
+   "Întâi am pus sămânța.",
+   "🌸"
+  ],
+  [
+   "Ce s-a întâmplat mai întâi? Acum Dan are o pernă de zăpadă pe căciulă.",
+   "a nins",
+   [
+    "a fost soare",
+    "a plouat cald"
+   ],
+   "Întâi a nins.",
+   "🧢❄️"
+  ],
+  [
+   "Ce imagine NU se potrivește? Ninge, sania, plaja.",
+   "plaja",
+   [
+    "ninge",
+    "sania"
+   ],
+   "Plaja e vara, nu iarna.",
+   "🏖️"
+  ],
+  [
+   "Ce imagine NU se potrivește? Sămânța, firul verde, zăpada.",
+   "zăpada",
+   [
+    "sămânța",
+    "firul verde"
+   ],
+   "Zăpada nu face parte din creșterea plantei.",
+   "❄️"
+  ],
+  [
+   "Ce imagine NU se potrivește? Oul, puiul, peștele.",
+   "peștele",
+   [
+    "oul",
+    "puiul"
+   ],
+   "Peștele nu iese din oul găinii.",
+   "🐟"
+  ],
+  [
+   "Ce imagine NU se potrivește? Tort, lumânări, lopată.",
+   "lopata",
+   [
+    "tortul",
+    "lumânările"
+   ],
+   "Lopata nu e la petrecere.",
+   "🪏"
+  ],
+  [
+   "Ce imagine NU se potrivește? Plantăm, udăm, mâncăm înghețată, culegem.",
+   "mâncăm înghețată",
+   [
+    "plantăm",
+    "culegem"
+   ],
+   "Nu face parte din grădinărit.",
+   "🍦"
+  ],
+  [
+   "Ce simte personajul? Copilul plânge lângă bicicleta stricată.",
+   "tristețe",
+   [
+    "bucurie",
+    "mândrie"
+   ],
+   "Bicicleta stricată îl întristează.",
+   "😢"
+  ],
+  [
+   "Ce simte personajul? Fetița sare cu brațele sus și zâmbește.",
+   "bucurie",
+   [
+    "frică",
+    "supărare"
+   ],
+   "Zâmbetul arată bucurie.",
+   "😄"
+  ],
+  [
+   "Ce simte personajul? Copilul se ascunde sub pătură când tună.",
+   "frică",
+   [
+    "bucurie",
+    "foame"
+   ],
+   "Tunetul îl sperie.",
+   "⛈️"
+  ],
+  [
+   "Ce simte personajul? Băiatul ține cupa și zâmbește.",
+   "mândrie",
+   [
+    "tristețe",
+    "frică"
+   ],
+   "A câștigat: e mândru.",
+   "🏆"
+  ],
+  [
+   "Care propoziție povestește imaginea întreagă?",
+   "Fetița se joacă cu cățelul în parc.",
+   [
+    "Fetița.",
+    "Un cățel."
+   ],
+   "Spunem cine, ce face și unde.",
+   "👧🐶⚽🌳"
+  ],
+  [
+   "Care propoziție povestește imaginea întreagă?",
+   "Tata prinde pește la lac.",
+   [
+    "Tata.",
+    "Un lac."
+   ],
+   "Spunem cine, ce face și unde.",
+   "👨🎣🏞️"
+  ],
+  [
+   "Care propoziție povestește imaginea întreagă?",
+   "Bunica tricotează în fotoliu.",
+   [
+    "Bunica.",
+    "Un fotoliu."
+   ],
+   "Spunem cine, ce face și unde.",
+   "👵🧶🪑"
+  ],
+  [
+   "Care propoziție povestește imaginea întreagă?",
+   "Veverița adună alune în copac.",
+   [
+    "O alună.",
+    "Copacul."
+   ],
+   "Spunem cine, ce face și unde.",
+   "🐿️🌰🌳"
+  ],
+  [
+   "Ce întrebare NU ne ajută să povestim o imagine?",
+   "Cât costă?",
+   [
+    "Cine este?",
+    "Ce face?"
+   ],
+   "Cine, ce face, unde ne ajută.",
+   "🔍"
+  ],
+  [
+   "Ce întrebare ne ajută să aflăm locul din imagine?",
+   "Unde?",
+   [
+    "Cine?",
+    "Ce face?"
+   ],
+   "Unde? arată locul.",
+   "📍"
+  ],
+  [
+   "Imagini amestecate: floarea, sămânța, firul verde. Ce punem primul?",
+   "sămânța",
+   [
+    "floarea",
+    "firul verde"
+   ],
+   "Sămânța e începutul.",
+   "🌻🌰🌱"
+  ],
+  [
+   "Imagini amestecate: floarea, sămânța, firul verde. Ce punem al doilea?",
+   "firul verde",
+   [
+    "floarea",
+    "sămânța"
+   ],
+   "După sămânță, firul verde.",
+   "🌻🌰🌱"
+  ],
+  [
+   "Imagini amestecate: găina, oul, puiul. Ce punem al doilea?",
+   "puiul",
+   [
+    "oul",
+    "găina"
+   ],
+   "Oul, puiul, găina.",
+   "🐔🥚🐣"
+  ],
+  [
+   "Imagini amestecate: fluturele, omida, gogoașa. Ce punem primul?",
+   "omida",
+   [
+    "fluturele",
+    "gogoașa"
+   ],
+   "Omida e începutul.",
+   "🦋🐛"
+  ],
+  [
+   "Imagini amestecate: copilul doarme, se trezește, se spală. Ce punem ultimul?",
+   "se spală",
+   [
+    "doarme",
+    "se trezește"
+   ],
+   "Doarme, se trezește, se spală.",
+   "😴⏰🪥"
+  ],
+  [
+   "Imagini amestecate: mâncăm, gătim, cumpărăm legume. Ce punem primul?",
+   "cumpărăm legume",
+   [
+    "mâncăm",
+    "gătim"
+   ],
+   "Întâi cumpărăm, apoi gătim, apoi mâncăm.",
+   "🥕🍲"
+  ],
+  [
+   "Imagini amestecate: mâncăm, gătim, cumpărăm legume. Ce punem ultimul?",
+   "mâncăm",
+   [
+    "gătim",
+    "cumpărăm legume"
+   ],
+   "La sfârșit mâncăm.",
+   "🍽️"
+  ],
+  [
+   "Cum continuă povestea? Iedul cel mic s-a ascuns în horn și lupul a plecat.",
+   "vine capra acasă",
+   [
+    "vine vara",
+    "iedul zboară"
+   ],
+   "Capra se întoarce acasă.",
+   "🐐"
+  ],
+  [
+   "Cum continuă povestea? Scufița ajunge la casa bunicii.",
+   "bate la ușă",
+   [
+    "se întoarce acasă",
+    "se urcă în copac"
+   ],
+   "Scufița bate la ușă.",
+   "🚪"
+  ],
+  [
+   "Cum continuă povestea? Bunicul nu poate scoate singur ridichea.",
+   "cheamă ajutor",
+   [
+    "renunță și doarme",
+    "taie pomul"
+   ],
+   "Bunicul o cheamă pe bunica.",
+   "🥕"
+  ],
+  [
+   "Cum continuă povestea? Cenușăreasa pierde pantoful.",
+   "prințul o caută",
+   [
+    "ea uită de bal",
+    "pleacă la mare"
+   ],
+   "Prințul o caută cu pantoful.",
+   "👠"
+  ],
+  [
+   "Urmele pe zăpadă ne arată că a trecut cineva.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Urmele rămân după pași.",
+   "🐾"
+  ],
+  [
+   "Imaginea cu plaja se potrivește într-o poveste de iarnă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Plaja e vara.",
+   "🏖️"
+  ],
+  [
+   "Un copil ud și o umbrelă închisă: probabil a plouat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "A plouat și nu s-a apărat.",
+   "☂️"
+  ],
+  [
+   "Brad, cadouri și zăpadă se potrivesc cu Crăciunul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sunt semnele Crăciunului.",
+   "🎄"
+  ],
+  [
+   "Când povestim după imagini, nu contează ordinea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ordinea dă sens poveștii.",
+   "🔀"
+  ],
+  [
+   "„Fapta bună” e un titlu potrivit când un copil ajută pe cineva.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ajutorul e o faptă bună.",
+   "👦👵"
+  ],
+  [
+   "Imagini: Lia scapă înghețata, plânge, mama îi cumpără alta. Cum se simte Lia la sfârșit?",
+   "bucuroasă",
+   [
+    "tristă",
+    "supărată"
+   ],
+   "Are iar înghețată.",
+   "🍦"
+  ],
+  [
+   "Imagini: Andrei vede un pui căzut din cuib. Ce e bine să facă?",
+   "să cheme un adult",
+   [
+    "să-l lovească",
+    "să fugă"
+   ],
+   "Un adult poate ajuta puiul.",
+   "🐦"
+  ],
+  [
+   "Imagini: doi copii trag de aceeași jucărie, apoi se joacă împreună. Ce au învățat?",
+   "să împartă",
+   [
+    "să se certe",
+    "să plângă"
+   ],
+   "Împreună e mai frumos.",
+   "🧸"
+  ],
+  [
+   "Imagini: Radu udă florile vecinei plecate. Ce fel de băiat e?",
+   "săritor",
+   [
+    "leneș",
+    "răutăcios"
+   ],
+   "Ajută fără să fie rugat.",
+   "🌷"
+  ],
+  [
+   "Imagini: zăpadă, apoi ghiocei, apoi flori multe. Ce anotimp vine?",
+   "primăvara",
+   [
+    "iarna",
+    "toamna"
+   ],
+   "Ghioceii vestesc primăvara.",
+   "❄️🌱🌼"
+  ],
+  [
+   "Imagini: Matei construiește un turn de cuburi, turnul cade. Ce face apoi Matei?",
+   "îl construiește din nou",
+   [
+    "aruncă tot",
+    "plânge mereu"
+   ],
+   "Încercăm din nou.",
+   "🧱"
+  ],
+  [
+   "Ce s-a întâmplat mai întâi? Acum pe masă sunt doar coji de portocală.",
+   "cineva a mâncat portocala",
+   [
+    "a nins",
+    "a crescut portocala"
+   ],
+   "Cojile rămân după ce mâncăm.",
+   "🍊"
+  ]
+ ]
+}

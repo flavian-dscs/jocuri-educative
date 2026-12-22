@@ -1,0 +1,1647 @@
+{
+ "id": "0-romana-zale-bucle",
+ "titlu": "Elemente grafice: zale și bucle",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Zalele seamănă cu…",
+   "un lanț",
+   [
+    "o scară",
+    "un punct"
+   ],
+   "Zalele sunt legate ca la lanț.",
+   "⛓️"
+  ],
+  [
+   "Zalele sunt bucle mici sau mari?",
+   "mici",
+   [
+    "mari",
+    "uriașe"
+   ],
+   "Zalele sunt bucle mici.",
+   "🔗"
+  ],
+  [
+   "Care e mai mare, zala sau bucla?",
+   "bucla",
+   [
+    "zala",
+    "sunt la fel"
+   ],
+   "Bucla e mai înaltă.",
+   "➰"
+  ],
+  [
+   "Zalele sunt legate între ele?",
+   "da",
+   [
+    "nu"
+   ],
+   "Zalele se țin de mână, ca la lanț.",
+   "🔗"
+  ],
+  [
+   "Ridicăm creionul după fiecare zală?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ridicăm creionul doar la capătul rândului.",
+   "✏️"
+  ],
+  [
+   "Când ridicăm creionul la zale?",
+   "la capătul rândului",
+   [
+    "după fiecare zală",
+    "de două ori"
+   ],
+   "Scriem tot rândul dintr-o mișcare.",
+   "✏️"
+  ],
+  [
+   "Zala o găsim în litera de mână…",
+   "e",
+   [
+    "t",
+    "i"
+   ],
+   "Litera e de mână are o zală.",
+   "✍️"
+  ],
+  [
+   "Bucla de sus o găsim în litera de mână…",
+   "l",
+   [
+    "o",
+    "i"
+   ],
+   "Litera l de mână are buclă sus.",
+   "✍️"
+  ],
+  [
+   "Bucla de jos o găsim în litera de mână…",
+   "j",
+   [
+    "l",
+    "e"
+   ],
+   "Litera j de mână are buclă jos.",
+   "✍️"
+  ],
+  [
+   "Bucla de jos coboară…",
+   "sub rând",
+   [
+    "peste rândul de sus",
+    "nicăieri"
+   ],
+   "Bucla de jos coboară sub rând.",
+   "⬇️"
+  ],
+  [
+   "Bucla de sus urcă…",
+   "spre linia de sus",
+   [
+    "sub rând",
+    "nicăieri"
+   ],
+   "Bucla de sus urcă sus de tot.",
+   "⬆️"
+  ],
+  [
+   "De unde pornim zala?",
+   "de jos",
+   [
+    "de sus de tot",
+    "din mijlocul cerului"
+   ],
+   "Pornim de jos, apoi urcăm.",
+   "⬆️"
+  ],
+  [
+   "Ce facem în vârful zalei?",
+   "un ochi mic",
+   [
+    "un punct",
+    "o linie dreaptă"
+   ],
+   "Facem un ochi mic și coborâm.",
+   "👁️"
+  ],
+  [
+   "Cu ce seamănă zalele, după copilul din lecție?",
+   "codițe de purceluș",
+   [
+    "urechi de iepure",
+    "aripi"
+   ],
+   "Codițele de purceluș sunt răsucite.",
+   "🐷"
+  ],
+  [
+   "Zalele sunt rotunjite sau ascuțite?",
+   "rotunjite",
+   [
+    "ascuțite",
+    "drepte"
+   ],
+   "Zalele sunt semne rotunjite.",
+   "🔗"
+  ],
+  [
+   "Buclele sunt rotunjite?",
+   "da",
+   [
+    "nu"
+   ],
+   "Buclele sunt rotunjite.",
+   "➰"
+  ],
+  [
+   "Zala stă pe rând?",
+   "da",
+   [
+    "nu"
+   ],
+   "Zala e mică și stă pe rând.",
+   "📒"
+  ],
+  [
+   "Bucla de jos stă sus?",
+   "nu",
+   [
+    "da"
+   ],
+   "Bucla de jos coboară sub rând.",
+   "⬇️"
+  ],
+  [
+   "Ce desenăm azi: zale sau case?",
+   "zale",
+   [
+    "case",
+    "mașini"
+   ],
+   "Azi desenăm zale și bucle.",
+   "🔗"
+  ],
+  [
+   "Ce semne se țin de mână?",
+   "zalele",
+   [
+    "punctele",
+    "bastonașele"
+   ],
+   "Zalele sunt legate între ele.",
+   "🤝"
+  ],
+  [
+   "Cum sunt buclele: înalte sau mici?",
+   "înalte",
+   [
+    "mici",
+    "plate"
+   ],
+   "Buclele sunt mai înalte.",
+   "➰"
+  ],
+  [
+   "🔗 Ce seamănă cu un lanț?",
+   "zalele",
+   [
+    "punctele",
+    "liniile drepte"
+   ],
+   "Zalele legate fac un lanț.",
+   "🔗"
+  ],
+  [
+   "Câte zale vezi? 🔗🔗🔗",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Numărăm: 1, 2, 3.",
+   "🔗"
+  ],
+  [
+   "Câte zale vezi? 🔗🔗",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "Numărăm: 1, 2.",
+   "🔗"
+  ],
+  [
+   "Câte zale vezi? 🔗🔗🔗🔗🔗",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "Numărăm până la 5.",
+   "🔗"
+  ],
+  [
+   "Câte bucle vezi? ➰➰➰➰",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "Numărăm până la 4.",
+   "➰"
+  ],
+  [
+   "Cum scriem zalele: legate sau separate?",
+   "legate",
+   [
+    "separate",
+    "una peste alta"
+   ],
+   "Zalele se scriu legate.",
+   "🔗"
+  ],
+  [
+   "Ce buclă urcă sus: de sus sau de jos?",
+   "de sus",
+   [
+    "de jos",
+    "niciuna"
+   ],
+   "Bucla de sus urcă.",
+   "⬆️"
+  ],
+  [
+   "Ce buclă coboară jos: de sus sau de jos?",
+   "de jos",
+   [
+    "de sus",
+    "niciuna"
+   ],
+   "Bucla de jos coboară.",
+   "⬇️"
+  ],
+  [
+   "Cum desenăm zalele: rar și rotund sau repede și ascuțit?",
+   "rar și rotund",
+   [
+    "repede și ascuțit",
+    "drept"
+   ],
+   "Rar și rotund!",
+   "🐢"
+  ],
+  [
+   "Unde stă bucla de sus, față de zală?",
+   "mai sus",
+   [
+    "mai jos",
+    "la fel"
+   ],
+   "Bucla de sus e mai înaltă.",
+   "⬆️"
+  ],
+  [
+   "Unde stă bucla de jos, față de rând?",
+   "sub rând",
+   [
+    "deasupra",
+    "pe margine"
+   ],
+   "Bucla de jos coboară sub rând.",
+   "⬇️"
+  ],
+  [
+   "Zalele au colțuri?",
+   "nu",
+   [
+    "da"
+   ],
+   "Zalele sunt rotunjite, fără colțuri.",
+   "🔗"
+  ],
+  [
+   "Ce literă de mână are o zală: e sau t?",
+   "e",
+   [
+    "t",
+    "i"
+   ],
+   "Litera e are o zală.",
+   "✍️"
+  ],
+  [
+   "Ce literă de mână are buclă sus: l sau i?",
+   "l",
+   [
+    "i",
+    "o"
+   ],
+   "Litera l are buclă sus.",
+   "✍️"
+  ],
+  [
+   "Ce literă de mână are buclă jos: j sau e?",
+   "j",
+   [
+    "e",
+    "l"
+   ],
+   "Litera j are buclă jos.",
+   "✍️"
+  ],
+  [
+   "Zala e un ochi mic sau o linie dreaptă?",
+   "un ochi mic",
+   [
+    "o linie dreaptă",
+    "un punct"
+   ],
+   "Zala e ca un ochi mic.",
+   "👁️"
+  ],
+  [
+   "Ce semne desenăm cu mișcări rotunde?",
+   "zale și bucle",
+   [
+    "puncte",
+    "linii drepte"
+   ],
+   "Zalele și buclele sunt rotunjite.",
+   "🔄"
+  ],
+  [
+   "Unde desenăm zalele?",
+   "pe foaie",
+   [
+    "pe perete",
+    "pe mână"
+   ],
+   "Desenăm pe foaie sau în caiet.",
+   "📄"
+  ],
+  [
+   "Ce ții în mână când desenezi zale?",
+   "creionul",
+   [
+    "lingura",
+    "mingea"
+   ],
+   "Desenăm cu creionul.",
+   "✏️"
+  ],
+  [
+   "Ce urmează după ce urcăm la zală?",
+   "facem un ochi",
+   [
+    "ne oprim",
+    "ridicăm creionul"
+   ],
+   "Urcăm, facem ochiul, coborâm.",
+   "🔗"
+  ],
+  [
+   "Ce facem după ochiul zalei?",
+   "coborâm",
+   [
+    "urcăm iar",
+    "ne oprim"
+   ],
+   "După ochi coborâm.",
+   "⬇️"
+  ],
+  [
+   "Ce semn e mai înalt: zala sau bucla de sus?",
+   "bucla de sus",
+   [
+    "zala",
+    "sunt la fel"
+   ],
+   "Bucla urcă până la linia de sus.",
+   "⬆️"
+  ],
+  [
+   "Pe ce stă zala?",
+   "pe rând",
+   [
+    "sub rând",
+    "peste caiet"
+   ],
+   "Zala mică stă pe rând.",
+   "📒"
+  ],
+  [
+   "Un lanț e făcut din…",
+   "zale",
+   [
+    "puncte",
+    "frunze"
+   ],
+   "Lanțul are zale legate.",
+   "⛓️"
+  ],
+  [
+   "Zalele și buclele le scriem fără să ridicăm…",
+   "creionul",
+   [
+    "caietul",
+    "scaunul"
+   ],
+   "Scriem dintr-o mișcare.",
+   "✏️"
+  ],
+  [
+   "Cum e mâna când desenăm zale: încordată sau relaxată?",
+   "relaxată",
+   [
+    "încordată",
+    "strânsă tare"
+   ],
+   "Mâna ușoară desenează rotund.",
+   "🖐️"
+  ],
+  [
+   "Bucla de sus se întoarce și…",
+   "coboară",
+   [
+    "dispare",
+    "se rupe"
+   ],
+   "Bucla urcă, se întoarce și coboară.",
+   "➰"
+  ],
+  [
+   "Bucla de jos se întoarce și…",
+   "urcă",
+   [
+    "coboară mai jos",
+    "se oprește"
+   ],
+   "Bucla de jos coboară, se întoarce și urcă.",
+   "➰"
+  ],
+  [
+   "Ce desen seamănă cu o zală: 🔗 sau ⭐?",
+   "🔗",
+   [
+    "⭐",
+    "⬛"
+   ],
+   "Inelul de lanț e o zală.",
+   "🔗"
+  ],
+  [
+   "Ce desen seamănă cu o buclă: ➰ sau ➖?",
+   "➰",
+   [
+    "➖",
+    "⚫"
+   ],
+   "Bucla e un semn rotund, înalt.",
+   "➰"
+  ],
+  [
+   "Litera e de mână e făcută dintr-o…",
+   "zală",
+   [
+    "linie frântă",
+    "buclă jos"
+   ],
+   "Litera e are o zală.",
+   "✍️"
+  ],
+  [
+   "Literele l și j de mână au…",
+   "bucle",
+   [
+    "puncte",
+    "linii frânte"
+   ],
+   "l are buclă sus, j are buclă jos.",
+   "✍️"
+  ],
+  [
+   "Zalele sunt bucle mici, legate. Adevărat?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa sunt zalele.",
+   "🔗"
+  ],
+  [
+   "Cârlionții din părul fetiței seamănă cu…",
+   "buclele",
+   [
+    "liniile drepte",
+    "punctele"
+   ],
+   "Cârlionții sunt răsuciți, ca buclele.",
+   "👧"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce mișcare facem prima la zală?",
+   "urcăm de jos",
+   [
+    "coborâm",
+    "facem un punct"
+   ],
+   "Pornim de jos și urcăm.",
+   "⬆️"
+  ],
+  [
+   "Ordinea la zală: urcăm, facem ochiul, apoi…",
+   "coborâm",
+   [
+    "ridicăm creionul",
+    "facem un punct"
+   ],
+   "După ochi coborâm.",
+   "🔗"
+  ],
+  [
+   "Ordinea la bucla de sus: urcăm sus, ne întoarcem, apoi…",
+   "coborâm",
+   [
+    "ne oprim sus",
+    "facem un punct"
+   ],
+   "Bucla de sus urcă și coboară.",
+   "➰"
+  ],
+  [
+   "Ordinea la bucla de jos: coborâm sub rând, ne întoarcem, apoi…",
+   "urcăm",
+   [
+    "ne oprim jos",
+    "facem un punct"
+   ],
+   "Bucla de jos coboară și urcă.",
+   "➰"
+  ],
+  [
+   "Până unde urcă bucla de sus în caiet?",
+   "la linia de sus",
+   [
+    "la marginea foii",
+    "sub rând"
+   ],
+   "Bucla de sus atinge linia de sus.",
+   "📒"
+  ],
+  [
+   "Ce buclă trece sub rândul de scris?",
+   "bucla de jos",
+   [
+    "bucla de sus",
+    "zala"
+   ],
+   "Doar bucla de jos coboară sub rând.",
+   "⬇️"
+  ],
+  [
+   "Ce semn NU iese din rând, nici sus, nici jos?",
+   "zala",
+   [
+    "bucla de sus",
+    "bucla de jos"
+   ],
+   "Zala e mică și stă pe rând.",
+   "🔗"
+  ],
+  [
+   "Ce semn iese în sus din rând?",
+   "bucla de sus",
+   [
+    "zala",
+    "bucla de jos"
+   ],
+   "Bucla de sus urcă.",
+   "⬆️"
+  ],
+  [
+   "Ce semn iese în jos din rând?",
+   "bucla de jos",
+   [
+    "bucla de sus",
+    "zala"
+   ],
+   "Bucla de jos coboară.",
+   "⬇️"
+  ],
+  [
+   "Ce literă de mână are un semn care iese în sus?",
+   "l",
+   [
+    "e",
+    "j"
+   ],
+   "l are buclă sus.",
+   "✍️"
+  ],
+  [
+   "Ce literă de mână are un semn care iese în jos?",
+   "j",
+   [
+    "l",
+    "e"
+   ],
+   "j are buclă jos.",
+   "✍️"
+  ],
+  [
+   "Ce literă de mână stă toată pe rând, cu o zală?",
+   "e",
+   [
+    "l",
+    "j"
+   ],
+   "e e mică, cu o zală.",
+   "✍️"
+  ],
+  [
+   "Ce NU are buclă: l, j sau e?",
+   "e",
+   [
+    "l",
+    "j"
+   ],
+   "e are zală, nu buclă mare.",
+   "✍️"
+  ],
+  [
+   "Ce NU e un semn rotunjit?",
+   "linia frântă",
+   [
+    "zala",
+    "bucla"
+   ],
+   "Linia frântă are colțuri.",
+   "⚡"
+  ],
+  [
+   "Ce NU e un lanț de zale?",
+   "un rând de puncte",
+   [
+    "ochiuri legate",
+    "zale legate"
+   ],
+   "Punctele nu sunt legate.",
+   "⚫"
+  ],
+  [
+   "Ce obiect are zale?",
+   "lanțul bicicletei",
+   [
+    "mingea",
+    "cana"
+   ],
+   "Lanțul bicicletei are zale.",
+   "🚲"
+  ],
+  [
+   "Ce obiect are ceva ca buclele?",
+   "panglica răsucită",
+   [
+    "rigla",
+    "cutia"
+   ],
+   "Panglica răsucită face bucle.",
+   "🎀"
+  ],
+  [
+   "Ce animal are coada ca o zală răsucită?",
+   "purcelușul",
+   [
+    "peștele",
+    "calul"
+   ],
+   "Purcelușul are codiță răsucită.",
+   "🐷"
+  ],
+  [
+   "Un fir de fum care urcă și se răsucește seamănă cu o buclă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Fumul care urcă și se întoarce face o buclă.",
+   "💨"
+  ],
+  [
+   "Desenezi zale și te oprești după fiecare. Ce greșești?",
+   "ridic creionul",
+   [
+    "le fac rotunde",
+    "pornesc de jos"
+   ],
+   "Nu ridicăm creionul până la capăt.",
+   "✏️"
+  ],
+  [
+   "Desenezi zale cu colțuri. Ce îi lipsește?",
+   "rotunjimea",
+   [
+    "culoarea",
+    "mărimea mare"
+   ],
+   "Zalele sunt rotunjite.",
+   "🔗"
+  ],
+  [
+   "Desenezi zala foarte mare, peste rând. Ce ai făcut, de fapt?",
+   "o buclă",
+   [
+    "un punct",
+    "o linie"
+   ],
+   "Semnul mare și înalt e buclă.",
+   "➰"
+  ],
+  [
+   "Desenezi bucla de jos în sus, peste rând. Ce buclă ai făcut?",
+   "bucla de sus",
+   [
+    "bucla de jos",
+    "o zală"
+   ],
+   "Dacă urcă, e bucla de sus.",
+   "⬆️"
+  ],
+  [
+   "Câte zale vezi? 🔗🔗🔗🔗🔗🔗",
+   "6",
+   [
+    "5",
+    "7"
+   ],
+   "Numărăm până la 6.",
+   "🔗"
+  ],
+  [
+   "Câte zale vezi? 🔗🔗🔗🔗🔗🔗🔗🔗",
+   "8",
+   [
+    "7",
+    "9"
+   ],
+   "Numărăm până la 8.",
+   "🔗"
+  ],
+  [
+   "Câte bucle vezi? ➰➰➰➰➰➰➰",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "Numărăm până la 7.",
+   "➰"
+  ],
+  [
+   "Câte bucle vezi? ➰➰➰",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Numărăm până la 3.",
+   "➰"
+  ],
+  [
+   "Ana face 3 zale, apoi încă 2. Câte zale are?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "3 + 2 = 5.",
+   "🔗"
+  ],
+  [
+   "Radu face 4 bucle și încă 1. Câte bucle are?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "4 + 1 = 5.",
+   "➰"
+  ],
+  [
+   "Mara are un lanț cu 6 zale. Scoate 1. Câte rămân?",
+   "5",
+   [
+    "6",
+    "7"
+   ],
+   "6 − 1 = 5.",
+   "⛓️"
+  ],
+  [
+   "Ce urmează: zală, zală, buclă, zală, zală, …?",
+   "buclă",
+   [
+    "zală",
+    "punct"
+   ],
+   "Se repetă: zală, zală, buclă.",
+   "🔁"
+  ],
+  [
+   "Ce urmează: buclă sus, buclă jos, buclă sus, …?",
+   "buclă jos",
+   [
+    "buclă sus",
+    "zală"
+   ],
+   "Se repetă: sus, jos.",
+   "🔁"
+  ],
+  [
+   "Ce urmează: zală, buclă, zală, buclă, …?",
+   "zală",
+   [
+    "buclă",
+    "punct"
+   ],
+   "Se repetă: zală, buclă.",
+   "🔁"
+  ],
+  [
+   "Pe un rând de zale, ridicăm creionul de câte ori?",
+   "o dată, la final",
+   [
+    "după fiecare",
+    "niciodată"
+   ],
+   "Doar la capătul rândului.",
+   "✏️"
+  ],
+  [
+   "Cine are bucle jos: rădăcinile sau frunzele?",
+   "rădăcinile",
+   [
+    "frunzele",
+    "florile"
+   ],
+   "Rădăcinile coboară sub pământ, ca bucla de jos.",
+   "🌱"
+  ],
+  [
+   "Ce e mai bun pentru zale: un creion ascuțit sau rupt?",
+   "ascuțit",
+   [
+    "rupt",
+    "fără vârf"
+   ],
+   "Cu vârf ascuțit desenăm frumos.",
+   "✏️"
+  ],
+  [
+   "Desenăm zalele repede și apăsat?",
+   "nu",
+   [
+    "da"
+   ],
+   "Le desenăm rar și rotund.",
+   "🐢"
+  ],
+  [
+   "Bucla de jos o găsim în litera l?",
+   "nu",
+   [
+    "da"
+   ],
+   "În l e bucla de sus; în j e bucla de jos.",
+   "✍️"
+  ],
+  [
+   "Bucla de sus o găsim în litera l?",
+   "da",
+   [
+    "nu"
+   ],
+   "Litera l are buclă sus.",
+   "✍️"
+  ],
+  [
+   "Zala o găsim în litera j?",
+   "nu",
+   [
+    "da"
+   ],
+   "Zala o găsim în litera e.",
+   "✍️"
+  ],
+  [
+   "Ce semn seamănă cu un „8” culcat, desenat pe rând?",
+   "două zale",
+   [
+    "un punct",
+    "o linie"
+   ],
+   "Două ochiuri legate.",
+   "♾️"
+  ],
+  [
+   "Unde punem degetele pe creion la zale?",
+   "puțin deasupra vârfului",
+   [
+    "pe vârf",
+    "la capăt"
+   ],
+   "Ca la orice scris.",
+   "✏️"
+  ],
+  [
+   "Cum stăm când desenăm zale?",
+   "drept",
+   [
+    "aplecați",
+    "culcați"
+   ],
+   "Stăm drept la masă.",
+   "🪑"
+  ],
+  [
+   "Ce semn e ca un ochi mic legat de altul?",
+   "zala",
+   [
+    "punctul",
+    "bastonașul"
+   ],
+   "Zalele sunt ochiuri legate.",
+   "🔗"
+  ],
+  [
+   "Ce semn e ca un ochi mare, înalt?",
+   "bucla",
+   [
+    "zala",
+    "punctul"
+   ],
+   "Bucla e mare și înaltă.",
+   "➰"
+  ],
+  [
+   "Andrei a desenat 🔗🔗🔗 și apoi ➰. Ce a desenat la sfârșit?",
+   "o buclă",
+   [
+    "o zală",
+    "un punct"
+   ],
+   "La sfârșit e bucla.",
+   "➰"
+  ],
+  [
+   "Elena a desenat ➰➰ și apoi 🔗. Ce a desenat la sfârșit?",
+   "o zală",
+   [
+    "o buclă",
+    "o linie"
+   ],
+   "La sfârșit e zala.",
+   "🔗"
+  ],
+  [
+   "Bucla de jos e într-o literă care sună ca în „joc”. Care?",
+   "j",
+   [
+    "l",
+    "e"
+   ],
+   "Joc începe cu j.",
+   "🎲"
+  ],
+  [
+   "Bucla de sus e într-o literă care sună ca în „lup”. Care?",
+   "l",
+   [
+    "j",
+    "e"
+   ],
+   "Lup începe cu l.",
+   "🐺"
+  ],
+  [
+   "Zala e într-o literă care sună ca în „elefant”. Care?",
+   "e",
+   [
+    "l",
+    "j"
+   ],
+   "Elefant începe cu e.",
+   "🐘"
+  ],
+  [
+   "Pe ce linie a caietului stă zala?",
+   "pe rândul de scris",
+   [
+    "pe linia de sus",
+    "sub rând"
+   ],
+   "Zala stă pe rând.",
+   "📒"
+  ],
+  [
+   "Ce semn ocupă mai mult loc în caiet?",
+   "bucla",
+   [
+    "zala",
+    "punctul"
+   ],
+   "Bucla e mare.",
+   "📏"
+  ],
+  [
+   "Ce semn ocupă cel mai puțin loc?",
+   "zala",
+   [
+    "bucla de sus",
+    "bucla de jos"
+   ],
+   "Zala e mică.",
+   "🔗"
+  ],
+  [
+   "Zalele, buclele, liniile și punctele sunt bucăți din…",
+   "literele de mână",
+   [
+    "numere",
+    "desene cu animale"
+   ],
+   "Din ele facem literele.",
+   "✍️"
+  ],
+  [
+   "Cum este lanțul: din zale legate sau separate?",
+   "legate",
+   [
+    "separate",
+    "lipite cu scotch"
+   ],
+   "Zalele lanțului sunt legate.",
+   "⛓️"
+  ]
+ ],
+ "greu": [
+  [
+   "Ce NU se potrivește: lanț, codiță de purceluș, panglică răsucită, riglă?",
+   "riglă",
+   [
+    "lanț",
+    "panglică răsucită"
+   ],
+   "Rigla e dreaptă, celelalte rotunjite.",
+   "📏"
+  ],
+  [
+   "Ce NU se potrivește: zală, buclă sus, buclă jos, linie frântă?",
+   "linie frântă",
+   [
+    "zală",
+    "buclă jos"
+   ],
+   "Linia frântă are colțuri.",
+   "⚡"
+  ],
+  [
+   "Ce NU se potrivește: l, j, e, t?",
+   "t",
+   [
+    "l",
+    "e"
+   ],
+   "l, j, e au bucle sau zale.",
+   "✍️"
+  ],
+  [
+   "Ce semn e la fel ca zala, dar mai înalt?",
+   "bucla de sus",
+   [
+    "punctul",
+    "linia orizontală"
+   ],
+   "Bucla de sus e o zală mare, în sus.",
+   "⬆️"
+  ],
+  [
+   "Ce semn e la fel ca bucla de sus, dar în jos?",
+   "bucla de jos",
+   [
+    "zala",
+    "punctul"
+   ],
+   "Bucla de jos e întoarsă în jos.",
+   "⬇️"
+  ],
+  [
+   "Întorci bucla de sus cu susul în jos. Ce obții?",
+   "bucla de jos",
+   [
+    "o zală",
+    "un punct"
+   ],
+   "Răsturnată, bucla urcă devine coboară.",
+   "🔄"
+  ],
+  [
+   "Micșorezi bucla de sus până încape pe rând. Ce obții?",
+   "o zală",
+   [
+    "bucla de jos",
+    "o linie"
+   ],
+   "Bucla mică e zala.",
+   "🔍"
+  ],
+  [
+   "Mărești zala până trece de rând, în sus. Ce obții?",
+   "bucla de sus",
+   [
+    "bucla de jos",
+    "un punct"
+   ],
+   "Zala mare, în sus, e bucla de sus.",
+   "🔍"
+  ],
+  [
+   "Mărești zala până trece de rând, în jos. Ce obții?",
+   "bucla de jos",
+   [
+    "bucla de sus",
+    "o linie"
+   ],
+   "Zala mare, în jos, e bucla de jos.",
+   "🔍"
+  ],
+  [
+   "Un lanț are 3 zale. Mai legi 4. Câte zale are?",
+   "7",
+   [
+    "6",
+    "8"
+   ],
+   "3 + 4 = 7.",
+   "⛓️"
+  ],
+  [
+   "Un lanț are 10 zale. Se desfac 3. Câte rămân?",
+   "7",
+   [
+    "6",
+    "13"
+   ],
+   "10 − 3 = 7.",
+   "⛓️"
+  ],
+  [
+   "Un rând are 5 zale. Alt rând are tot 5. Câte zale în total?",
+   "10",
+   [
+    "5",
+    "9"
+   ],
+   "5 + 5 = 10.",
+   "🔗"
+  ],
+  [
+   "Desenezi 2 bucle sus și 2 bucle jos. Câte bucle ai?",
+   "4",
+   [
+    "2",
+    "3"
+   ],
+   "2 + 2 = 4.",
+   "➰"
+  ],
+  [
+   "Pe un rând: 🔗🔗➰🔗🔗➰. Câte zale sunt?",
+   "4",
+   [
+    "2",
+    "6"
+   ],
+   "Numărăm doar zalele: 4.",
+   "🔗"
+  ],
+  [
+   "Pe un rând: 🔗🔗➰🔗🔗➰. Câte bucle sunt?",
+   "2",
+   [
+    "4",
+    "6"
+   ],
+   "Numărăm doar buclele: 2.",
+   "➰"
+  ],
+  [
+   "Ce urmează: zală, buclă sus, zală, buclă sus, zală, …?",
+   "buclă sus",
+   [
+    "zală",
+    "buclă jos"
+   ],
+   "Se repetă: zală, buclă sus.",
+   "🔁"
+  ],
+  [
+   "Ce urmează: buclă sus, zală, buclă jos, buclă sus, zală, …?",
+   "buclă jos",
+   [
+    "buclă sus",
+    "zală"
+   ],
+   "Se repetă: sus, zală, jos.",
+   "🔁"
+  ],
+  [
+   "Ce urmează: zală, zală, zală, buclă, zală, zală, zală, …?",
+   "buclă",
+   [
+    "zală",
+    "punct"
+   ],
+   "Trei zale, apoi o buclă.",
+   "🔁"
+  ],
+  [
+   "Ce lipsește: zală, ___, zală, buclă, zală, buclă?",
+   "buclă",
+   [
+    "zală",
+    "punct"
+   ],
+   "Se repetă: zală, buclă.",
+   "🧩"
+  ],
+  [
+   "Ce lipsește: buclă sus, buclă jos, ___, buclă jos?",
+   "buclă sus",
+   [
+    "buclă jos",
+    "zală"
+   ],
+   "Se repetă: sus, jos.",
+   "🧩"
+  ],
+  [
+   "Ce semn faci dacă urci, faci un ochi mic și cobori, pe rând?",
+   "o zală",
+   [
+    "bucla de jos",
+    "un punct"
+   ],
+   "Ochiul mic pe rând e zala.",
+   "🔗"
+  ],
+  [
+   "Ce semn faci dacă urci sus de tot, te întorci și cobori?",
+   "bucla de sus",
+   [
+    "bucla de jos",
+    "zala"
+   ],
+   "Asta e bucla de sus.",
+   "⬆️"
+  ],
+  [
+   "Ce semn faci dacă cobori sub rând, te întorci și urci?",
+   "bucla de jos",
+   [
+    "bucla de sus",
+    "zala"
+   ],
+   "Asta e bucla de jos.",
+   "⬇️"
+  ],
+  [
+   "Mihai ridică creionul după fiecare zală. Cum arată lanțul?",
+   "rupt, cu goluri",
+   [
+    "legat frumos",
+    "perfect"
+   ],
+   "Zalele nu mai sunt legate.",
+   "⛓️"
+  ],
+  [
+   "Ioana nu ridică creionul până la capăt. Cum arată zalele?",
+   "legate",
+   [
+    "rupte",
+    "împrăștiate"
+   ],
+   "Dintr-o mișcare, zalele rămân legate.",
+   "🔗"
+  ],
+  [
+   "Dan face bucla de jos în sus, peste rând. Ce trebuia?",
+   "să coboare sub rând",
+   [
+    "să urce",
+    "să facă un punct"
+   ],
+   "Bucla de jos coboară sub rând.",
+   "⬇️"
+  ],
+  [
+   "Sara face zala foarte mare, până sus. Ce trebuia?",
+   "mică, pe rând",
+   [
+    "și mai mare",
+    "cu colțuri"
+   ],
+   "Zala e mică și stă pe rând.",
+   "🔗"
+  ],
+  [
+   "Ce literă de mână are și un semn care iese sub rând?",
+   "j",
+   [
+    "e",
+    "l"
+   ],
+   "j are buclă jos, sub rând.",
+   "✍️"
+  ],
+  [
+   "Ce literă de mână e cea mai înaltă: e sau l?",
+   "l",
+   [
+    "e",
+    "sunt la fel"
+   ],
+   "l are bucla de sus.",
+   "✍️"
+  ],
+  [
+   "Ce literă de mână e cea mai mică: e, l sau j?",
+   "e",
+   [
+    "l",
+    "j"
+   ],
+   "e stă doar pe rând.",
+   "✍️"
+  ],
+  [
+   "În cuvântul „leu”, ce literă de mână are buclă sus?",
+   "l",
+   [
+    "e",
+    "u"
+   ],
+   "l are buclă sus.",
+   "🦁"
+  ],
+  [
+   "În cuvântul „leu”, ce literă de mână are zală?",
+   "e",
+   [
+    "l",
+    "u"
+   ],
+   "e are zală.",
+   "🦁"
+  ],
+  [
+   "În cuvântul „joc”, ce literă de mână are buclă jos?",
+   "j",
+   [
+    "o",
+    "c"
+   ],
+   "j are buclă jos.",
+   "🎲"
+  ],
+  [
+   "Câte bucle de sus sunt în „lalele”, scris de mână?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei de l: la-le-le.",
+   "🌷"
+  ],
+  [
+   "Câte litere e sunt în cuvântul „lalele”?",
+   "2",
+   [
+    "1",
+    "3"
+   ],
+   "La-le-le: doi de e.",
+   "🌷"
+  ],
+  [
+   "Zala seamănă cu o literă mică de mână. Care?",
+   "e",
+   [
+    "t",
+    "i"
+   ],
+   "e de mână e ca o zală.",
+   "✍️"
+  ],
+  [
+   "Ce mișcare au la fel zala și bucla de sus?",
+   "urcă și coboară",
+   [
+    "coboară și urcă",
+    "stau pe loc"
+   ],
+   "Amândouă urcă, se întorc, coboară.",
+   "🔄"
+  ],
+  [
+   "Ce mișcare face bucla de jos, invers ca cea de sus?",
+   "coboară, apoi urcă",
+   [
+    "urcă, apoi coboară",
+    "stă pe loc"
+   ],
+   "Bucla de jos e invers.",
+   "🔄"
+  ],
+  [
+   "De ce scriem zalele fără să ridicăm creionul?",
+   "să fie legate",
+   [
+    "să fie colorate",
+    "să fie ascuțite"
+   ],
+   "Zalele legate fac un lanț.",
+   "🔗"
+  ],
+  [
+   "De ce buclele trec de rând?",
+   "sunt mai înalte",
+   [
+    "sunt greșite",
+    "sunt puncte"
+   ],
+   "Buclele sunt mai mari decât zalele.",
+   "➰"
+  ],
+  [
+   "O sfoară încurcată are multe…",
+   "bucle",
+   [
+    "linii drepte",
+    "colțuri"
+   ],
+   "Sfoara răsucită face bucle.",
+   "🧶"
+  ],
+  [
+   "Arcul de la pix, întins, seamănă cu un șir de…",
+   "zale",
+   [
+    "puncte",
+    "linii frânte"
+   ],
+   "Spiralele arată ca zalele legate.",
+   "🖊️"
+  ],
+  [
+   "Desenezi un șir de zale lung cât rândul. Unde te oprești?",
+   "la capătul rândului",
+   [
+    "la mijloc",
+    "după prima zală"
+   ],
+   "Mergem până la capăt.",
+   "➡️"
+  ],
+  [
+   "Pornești zalele din stânga. Încotro mergi?",
+   "spre dreapta",
+   [
+    "spre stânga",
+    "în jos"
+   ],
+   "Scriem din stânga spre dreapta.",
+   "➡️"
+  ],
+  [
+   "Zala o desenăm de sus în jos, pornind din vârf. Adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Zala pornește de jos și urcă.",
+   "🔗"
+  ],
+  [
+   "Bucla de jos coboară sub rând. Adevărat?",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bucla de jos trece sub rând.",
+   "⬇️"
+  ],
+  [
+   "Zala e mai mare decât bucla. Adevărat?",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bucla e mai mare.",
+   "➰"
+  ],
+  [
+   "Pe un rând sunt 8 zale. Ai desenat 5. Câte mai ai?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "8 − 5 = 3.",
+   "🔗"
+  ],
+  [
+   "Ai 4 bucle sus. Faci tot atâtea jos. Câte bucle ai?",
+   "8",
+   [
+    "4",
+    "6"
+   ],
+   "4 + 4 = 8.",
+   "➰"
+  ],
+  [
+   "Ce desen are zale: ⛓️ sau 📏?",
+   "⛓️",
+   [
+    "📏",
+    "📐"
+   ],
+   "Lanțul are zale.",
+   "⛓️"
+  ],
+  [
+   "Ce desen are bucle: 🎀 sau 📏?",
+   "🎀",
+   [
+    "📏",
+    "🧱"
+   ],
+   "Fundița are bucle.",
+   "🎀"
+  ],
+  [
+   "Ce desen NU are nimic rotund: 🎀, ⛓️ sau 📏?",
+   "📏",
+   [
+    "🎀",
+    "⛓️"
+   ],
+   "Rigla e dreaptă.",
+   "📏"
+  ],
+  [
+   "Codița purcelușului e ca o zală sau ca o linie frântă?",
+   "ca o zală",
+   [
+    "ca o linie frântă",
+    "ca un punct"
+   ],
+   "E răsucită, rotundă.",
+   "🐷"
+  ],
+  [
+   "Ce mișcare a mâinii exersăm cu zalele?",
+   "mișcarea rotundă",
+   [
+    "mișcarea în zigzag",
+    "apăsarea"
+   ],
+   "Zalele exersează rotunjirea.",
+   "🔄"
+  ],
+  [
+   "După zale și bucle, ce vom scrie mai ușor?",
+   "literele de mână",
+   [
+    "numere mari",
+    "desene cu munți"
+   ],
+   "Ele intră în literele de mână.",
+   "✍️"
+  ]
+ ]
+}

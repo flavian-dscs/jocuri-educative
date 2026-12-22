@@ -10100,20 +10100,26 @@
       {
        "id": "3-comunicare-relationala-cum-ascult",
        "titlu": "Cum să ascult cu adevărat? Receptorul activ",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-receptorul-activ"
+       ]
       },
       {
        "id": "3-comunicare-relationala-fapte-trairi-rezonante-idei",
        "titlu": "Ascult și mă poziționez: fapte, trăiri, rezonanțe, idei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-fapte-trairi-idei"
+       ]
       },
       {
        "id": "3-comunicare-relationala-emitatorul",
        "titlu": "Când vorbesc: cine, cui, ce, cum și de ce?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-emitatorul"
+       ]
       }
      ]
     },
@@ -10124,14 +10130,18 @@
       {
        "id": "3-comunicare-relationala-rolul-meu-la-scoala",
        "titlu": "Rolul meu în comunitatea școlară. Relațiile colegiale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-rolul-meu-la-scoala"
+       ]
       },
       {
        "id": "3-comunicare-relationala-coleg-sau-prieten",
        "titlu": "Coleg sau prieten? Autoritate și putere",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-coleg-sau-prieten"
+       ]
       }
      ]
     },
@@ -10142,14 +10152,18 @@
       {
        "id": "3-comunicare-relationala-emotiile-primare",
        "titlu": "Cele 5 emoții primare. Emoția nu e comportament",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-emotiile-primare"
+       ]
       },
       {
        "id": "3-comunicare-relationala-emotiile-secundare",
        "titlu": "Emoțiile secundare: le spun și le scriu",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-emotiile-secundare"
+       ]
       }
      ]
     },
@@ -10160,14 +10174,18 @@
       {
        "id": "3-comunicare-relationala-a-cere-si-a-da",
        "titlu": "A cere și a da",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-a-cere-si-a-da"
+       ]
       },
       {
        "id": "3-comunicare-relationala-a-primi-si-a-refuza",
        "titlu": "A primi și a refuza: carnețelul valorizărilor și pubela relațională",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-a-primi-si-a-refuza"
+       ]
       }
      ]
     },
@@ -10178,20 +10196,24 @@
       {
        "id": "3-comunicare-relationala-echilibrul-in-echipa",
        "titlu": "Lucrul în echipă: dominant, dominat sau echilibrat?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-echilibrul-in-echipa"
+       ]
       },
       {
        "id": "3-comunicare-relationala-negocierea-si-decizia",
        "titlu": "Negociem și luăm decizii împreună",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-comunicare-negocierea"
+       ]
       }
      ]
     }
    ],
    "total": 11,
-   "gata": 0,
+   "gata": 11,
    "lucru": 0
   },
   {
@@ -10345,26 +10367,34 @@
       {
        "id": "3-de-a-arhitectura-arhitectura-si-arhitectul",
        "titlu": "Ce este arhitectura? Mediul construit, arhitectul și urbanistul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-arhitectul"
+       ]
       },
       {
        "id": "3-de-a-arhitectura-reducerea-la-scara",
        "titlu": "Lumea micșorată: reducerea la scară",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-scara"
+       ]
       },
       {
        "id": "3-de-a-arhitectura-proportii-ergonomie",
        "titlu": "Pe măsura mea: proporțiile omului și ergonomia",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-proportii"
+       ]
       },
       {
        "id": "3-de-a-arhitectura-uneltele-arhitectului",
        "titlu": "Uneltele arhitectului: planul, fațada, macheta",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-unelte"
+       ]
       }
      ]
     },
@@ -10375,20 +10405,26 @@
       {
        "id": "3-de-a-arhitectura-spatiul-in-arhitectura",
        "titlu": "Spațiul în arhitectură: plin și gol, interior și exterior",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-spatiul"
+       ]
       },
       {
        "id": "3-de-a-arhitectura-lumina-umbra-culoarea",
        "titlu": "Lumina, umbra și culoarea clădirilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-lumina-culoare"
+       ]
       },
       {
        "id": "3-de-a-arhitectura-materiale-texturi-detalii",
        "titlu": "Din ce sunt făcute clădirile? Materiale, texturi și detalii arhitecturale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-materiale"
+       ]
       }
      ]
     },
@@ -10399,8 +10435,10 @@
       {
        "id": "3-de-a-arhitectura-locul",
        "titlu": "Fiecare loc e altfel: cadrul natural, specificul și memoria locului",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-locul"
+       ]
       }
      ]
     },
@@ -10411,20 +10449,26 @@
       {
        "id": "3-de-a-arhitectura-repere-alcatuirea-localitatii",
        "titlu": "Localitatea mea: repere, orientare și alcătuire",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-localitatea"
+       ]
       },
       {
        "id": "3-de-a-arhitectura-oras-si-sat",
        "titlu": "Cum funcționează un oraș și cum funcționează un sat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-oras-sat"
+       ]
       },
       {
        "id": "3-de-a-arhitectura-regulile-localitatilor",
        "titlu": "Regulile localităților și spațiul public",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-reguli"
+       ]
       }
      ]
     },
@@ -10435,14 +10479,16 @@
       {
        "id": "3-de-a-arhitectura-localitati-verzi",
        "titlu": "Localități verzi: dezvoltare echilibrată și energie regenerabilă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-arhitectura-localitati-verzi"
+       ]
       }
      ]
     }
    ],
    "total": 12,
-   "gata": 0,
+   "gata": 12,
    "lucru": 0
   },
   {
@@ -10466,14 +10512,18 @@
       {
        "id": "3-design-thinking-competentele-cheie",
        "titlu": "Ce sunt competențele-cheie?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-design-competentele-cheie"
+       ]
       },
       {
        "id": "3-design-thinking-cei-5-pasi",
        "titlu": "Cei 5 pași: Empatizează, Imaginează, Acționează, Reflectează, Comunică",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-design-cei-5-pasi"
+       ]
       }
      ]
     },
@@ -10484,20 +10534,26 @@
       {
        "id": "3-design-thinking-nevoile-comunitatii-apropiate",
        "titlu": "Ce nevoi au școala și familia mea?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-design-nevoile-comunitatii"
+       ]
       },
       {
        "id": "3-design-thinking-obiectivele-dezvoltarii-durabile",
        "titlu": "Obiectivele de Dezvoltare Durabilă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-design-dezvoltare-durabila"
+       ]
       },
       {
        "id": "3-design-thinking-reutilizare-creativa",
        "titlu": "Folosim resursele cu grijă: reutilizare creativă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-design-reutilizare-creativa"
+       ]
       }
      ]
     },
@@ -10508,14 +10564,18 @@
       {
        "id": "3-design-thinking-de-la-problema-la-oportunitate",
        "titlu": "Empatizează: de la problemă la oportunitate de schimbare",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-design-problema-oportunitate"
+       ]
       },
       {
        "id": "3-design-thinking-imagineaza-idei",
        "titlu": "Imaginează: găsim cauza și generăm idei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-design-imagineaza-idei"
+       ]
       }
      ]
     },
@@ -10526,20 +10586,26 @@
       {
        "id": "3-design-thinking-planificam-o-petrecere",
        "titlu": "Planificăm o petrecere: „Da, și...”",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-design-planificam-petrecerea"
+       ]
       },
       {
        "id": "3-design-thinking-planul-de-actiune",
        "titlu": "Acționează: planul de acțiune și rolurile în proiect",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-design-planul-de-actiune"
+       ]
       },
       {
        "id": "3-design-thinking-prezentarea-si-reflectia",
        "titlu": "Reflectează și Comunică: prezentăm proiectul. Ce am putea face mai bine?",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-design-prezentare-reflectie"
+       ]
       }
      ]
     },
@@ -10557,7 +10623,7 @@
     }
    ],
    "total": 11,
-   "gata": 0,
+   "gata": 10,
    "lucru": 0
   },
   {
@@ -10705,26 +10771,34 @@
       {
        "id": "3-educatie-audiovizuala-imaginea",
        "titlu": "Ce este o imagine? Pictură, ilustrație, desen",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-audiovizual-imaginea"
+       ]
       },
       {
        "id": "3-educatie-audiovizuala-fotografia",
        "titlu": "Fotografia: amintirile familiei și ale comunității",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-audiovizual-fotografia"
+       ]
       },
       {
        "id": "3-educatie-audiovizuala-imaginea-in-miscare",
        "titlu": "Imaginea care se mișcă: de la jucării optice la camera de filmat",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-audiovizual-imaginea-in-miscare"
+       ]
       },
       {
        "id": "3-educatie-audiovizuala-imagini-si-emotii",
        "titlu": "Imagini care ne fac să simțim",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-audiovizual-imagini-emotii"
+       ]
       }
      ]
     },
@@ -10735,14 +10809,18 @@
       {
        "id": "3-educatie-audiovizuala-sunetul",
        "titlu": "Sunetul: naturale sau construite, cum se produce și cum îl înregistrăm",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-audiovizual-sunetul"
+       ]
       },
       {
        "id": "3-educatie-audiovizuala-sunete-si-emotii",
        "titlu": "Sunete care ne fac să simțim",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-audiovizual-sunete-emotii"
+       ]
       }
      ]
     },
@@ -10826,7 +10904,7 @@
     }
    ],
    "total": 15,
-   "gata": 0,
+   "gata": 6,
    "lucru": 0
   },
   {
@@ -11196,26 +11274,34 @@
       {
        "id": "2-educatie-nutritionala-fructe-de-mare-si-oua",
        "titlu": "Fructele de mare, ouăle și produsele cu ouă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-fructe-de-mare-oua"
+       ]
       },
       {
        "id": "2-educatie-nutritionala-lactate-maturate-cereale",
        "titlu": "Brânzeturile maturate și cerealele",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-branzeturi-cereale"
+       ]
       },
       {
        "id": "2-educatie-nutritionala-leguminoase-soia-verdeturi",
        "titlu": "Leguminoasele, soia și verdețurile; apa și băuturile",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-leguminoase-bauturi"
+       ]
       },
       {
        "id": "2-educatie-nutritionala-piramida-mesele",
        "titlu": "Piramida alimentelor și mesele zilei",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-piramida-mesele"
+       ]
       }
      ]
     },
@@ -11226,8 +11312,10 @@
       {
        "id": "2-educatie-nutritionala-eticheta-si-prospetimea",
        "titlu": "Citim eticheta și verificăm prospețimea",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-eticheta-prospetime"
+       ]
       }
      ]
     },
@@ -11238,8 +11326,10 @@
       {
        "id": "2-educatie-nutritionala-micul-bucatar",
        "titlu": "Micul bucătar: echipament, curățenie și sortarea deșeurilor",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-micul-bucatar"
+       ]
       }
      ]
     },
@@ -11250,14 +11340,18 @@
       {
        "id": "2-educatie-nutritionala-salate-si-platouri",
        "titlu": "Salate de fructe și de legume: ornare și așezare pe platou",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-salate-platouri"
+       ]
       },
       {
        "id": "2-educatie-nutritionala-clatite-si-deserturi",
        "titlu": "Clătite, brioșe și deserturi ușoare cu brânză sau iaurt",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-clatite-deserturi"
+       ]
       }
      ]
     },
@@ -11268,14 +11362,18 @@
       {
        "id": "2-educatie-nutritionala-jurnalul-alimentar",
        "titlu": "Jurnalul alimentar și regulile mele de masă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-jurnalul-alimentar"
+       ]
       },
       {
        "id": "2-educatie-nutritionala-alergii-si-intolerante",
        "titlu": "Alergii și intoleranțe: semnale de alarmă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-alergii-intolerante"
+       ]
       }
      ]
     },
@@ -11286,14 +11384,18 @@
       {
        "id": "2-educatie-nutritionala-mesele-in-familie-si-sarbatori",
        "titlu": "Mesele în familie, la sărbători și masa festivă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-mesele-in-familie"
+       ]
       },
       {
        "id": "2-educatie-nutritionala-bucataria-regiunilor",
        "titlu": "Mâncăruri tradiționale din regiunile României",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-bucataria-regiunilor"
+       ]
       }
      ]
     },
@@ -11304,20 +11406,24 @@
       {
        "id": "2-educatie-nutritionala-mancare-sport-invatat-somn",
        "titlu": "Mâncarea pentru sport, pentru învățat și pentru somn",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-sport-invatat-somn"
+       ]
       },
       {
        "id": "2-educatie-nutritionala-magazine-si-piete",
        "titlu": "La magazin și la piață: alegem alimente naturale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-nutritie-magazin-piata"
+       ]
       }
      ]
     }
    ],
    "total": 14,
-   "gata": 0,
+   "gata": 14,
    "lucru": 0
   },
   {
@@ -11458,14 +11564,18 @@
       {
        "id": "2-prevenirea-riscului-rutier-politistul-rutier",
        "titlu": "Polițistul rutier: cum îl recunoaștem și cum ne ajută",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-rutier-politistul-rutier"
+       ]
       },
       {
        "id": "2-prevenirea-riscului-rutier-semnalele-politistului",
        "titlu": "Semnalele polițistului rutier",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-rutier-semnalele-politistului"
+       ]
       }
      ]
     },
@@ -11476,14 +11586,18 @@
       {
        "id": "2-prevenirea-riscului-rutier-locuri-de-joaca",
        "titlu": "Unde ne jucăm în siguranță",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-rutier-locuri-de-joaca"
+       ]
       },
       {
        "id": "2-prevenirea-riscului-rutier-nu-ne-jucam-pe-strada",
        "titlu": "De ce nu ne jucăm pe stradă",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-rutier-nu-ne-jucam-pe-strada"
+       ]
       }
      ]
     },
@@ -11494,20 +11608,26 @@
       {
        "id": "2-prevenirea-riscului-rutier-indicatoare-biciclisti",
        "titlu": "Indicatoare rutiere pentru bicicliști",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-rutier-indicatoare-biciclisti"
+       ]
       },
       {
        "id": "2-prevenirea-riscului-rutier-reguli-bicicleta",
        "titlu": "Pe bicicletă: reguli și pericole",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-rutier-reguli-bicicleta"
+       ]
       },
       {
        "id": "2-prevenirea-riscului-rutier-biciclistul-prevazator",
        "titlu": "Biciclistul prevăzător",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-rutier-biciclistul-prevazator"
+       ]
       }
      ]
     },
@@ -11518,26 +11638,32 @@
       {
        "id": "2-prevenirea-riscului-rutier-cooperarea-cu-politistul",
        "titlu": "Cooperăm cu polițistul rutier",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-rutier-cooperarea-cu-politistul"
+       ]
       },
       {
        "id": "2-prevenirea-riscului-rutier-numarul-112",
        "titlu": "Când sunăm la 112",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-rutier-numarul-112"
+       ]
       },
       {
        "id": "2-prevenirea-riscului-rutier-toleranta-intrajutorare",
        "titlu": "Toleranță și întrajutorare, nu agresivitate",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt2-rutier-toleranta"
+       ]
       }
      ]
     }
    ],
    "total": 10,
-   "gata": 0,
+   "gata": 10,
    "lucru": 0
   },
   {
@@ -11990,8 +12116,10 @@
       {
        "id": "3-educatie-sanatate-organele-in-corp",
        "titlu": "Organele lucrează împreună: organismul, un tot unitar",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-sanatate-organele-in-corp"
+       ]
       }
      ]
     },
@@ -12002,26 +12130,34 @@
       {
        "id": "3-educatie-sanatate-vaccinarile",
        "titlu": "Vaccinările și de ce sunt importante",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-sanatate-vaccinarile"
+       ]
       },
       {
        "id": "3-educatie-sanatate-igiena-boli-transmisibile",
        "titlu": "Igiena personală ne apără de bolile care se iau",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-sanatate-igiena-boli-transmisibile"
+       ]
       },
       {
        "id": "3-educatie-sanatate-paraziti-boli-animale",
        "titlu": "Paraziții și bolile transmise de animale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-sanatate-paraziti-boli-animale"
+       ]
       },
       {
        "id": "3-educatie-sanatate-la-stomatolog",
        "titlu": "La stomatolog: controlul periodic al dinților",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-sanatate-la-stomatolog"
+       ]
       }
      ]
     },
@@ -12032,8 +12168,10 @@
       {
        "id": "3-educatie-sanatate-sport-si-refacere",
        "titlu": "Sportul ne ajută să creștem armonios; refacerea după efort",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-sanatate-sport-si-refacere"
+       ]
       },
       {
        "id": "3-educatie-sanatate-oboseala",
@@ -12098,8 +12236,10 @@
       {
        "id": "3-educatie-sanatate-alimentatie-unilaterala-dulciuri",
        "titlu": "Nu doar un fel de mâncare: alimentația unilaterală și excesul de dulciuri",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-sanatate-alimentatie-dulciuri"
+       ]
       }
      ]
     },
@@ -12110,14 +12250,18 @@
       {
        "id": "3-educatie-sanatate-fete-si-baieti",
        "titlu": "Fete și băieți: cum ne vedem unii pe alții",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-sanatate-fete-si-baieti"
+       ]
       },
       {
        "id": "3-educatie-sanatate-pubertatea",
        "titlu": "Corpul se schimbă: pubertatea. Cum am apărut eu pe lume? (clasa a IV-a)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-sanatate-pubertatea"
+       ]
       }
      ]
     },
@@ -12159,7 +12303,7 @@
     }
    ],
    "total": 20,
-   "gata": 0,
+   "gata": 9,
    "lucru": 0
   },
   {
@@ -13478,14 +13622,18 @@
       {
        "id": "3-aventura-universului-miscarile-pamantului",
        "titlu": "Mișcările Pământului: rotația (zi și noapte) și revoluția (anotimpuri)",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-miscarile-pamantului"
+       ]
       },
       {
        "id": "3-aventura-universului-fenomene-meteorologice",
        "titlu": "Vremea: fenomene meteorologice, cauze și efecte",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-fenomene-meteo"
+       ]
       }
      ]
     },
@@ -13496,20 +13644,26 @@
       {
        "id": "3-aventura-universului-planetele",
        "titlu": "Planetele Sistemului Solar: le comparăm",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-planetele"
+       ]
       },
       {
        "id": "3-aventura-universului-exoplanete-galaxii-constelatii",
        "titlu": "Dincolo de Sistemul Solar: stele, constelații, galaxii, exoplanete",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-stele-galaxii"
+       ]
       },
       {
        "id": "3-aventura-universului-eclipsele",
        "titlu": "Eclipsele de Soare și de Lună",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-eclipsele"
+       ]
       }
      ]
     },
@@ -13520,20 +13674,26 @@
       {
        "id": "3-aventura-universului-sunetul-ecoul",
        "titlu": "Cum călătorește sunetul? Ecoul",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-sunetul-ecoul"
+       ]
       },
       {
        "id": "3-aventura-universului-lumina-curcubeul",
        "titlu": "Drumul luminii: curcubeul, reflexia și refracția",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-lumina-curcubeul"
+       ]
       },
       {
        "id": "3-aventura-universului-poluarea-luminoasa",
        "titlu": "Poluarea luminoasă și cum o combatem",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-poluarea-luminoasa"
+       ]
       }
      ]
     },
@@ -13544,8 +13704,10 @@
       {
        "id": "3-aventura-universului-viata-in-spatiu",
        "titlu": "Viața în spațiu: microgravitația, echipamentele și modulul lunar",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-viata-in-spatiu"
+       ]
       }
      ]
     },
@@ -13556,20 +13718,26 @@
       {
        "id": "3-aventura-universului-sateliti-gps",
        "titlu": "Sateliții artificiali: misiune, rol, comunicații și GPS",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-sateliti-gps"
+       ]
       },
       {
        "id": "3-aventura-universului-lander-rover",
        "titlu": "Lander și rover: cum explorăm alte lumi",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-lander-rover"
+       ]
       },
       {
        "id": "3-aventura-universului-misiuni-spatiale",
        "titlu": "Misiuni spațiale: ISS, Voyager, Hubble, Rosetta, James Webb",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-misiuni-spatiale"
+       ]
       }
      ]
     },
@@ -13580,14 +13748,16 @@
       {
        "id": "3-aventura-universului-vreau-sa-fiu-astronaut",
        "titlu": "Vreau să fiu astronaut! Racheta, distanțele în spațiu, costumul și carierele spațiale",
-       "stare": "de-facut",
-       "animate": []
+       "stare": "gata",
+       "animate": [
+        "opt3-univers-astronaut"
+       ]
       }
      ]
     }
    ],
    "total": 13,
-   "gata": 0,
+   "gata": 13,
    "lucru": 0
   },
   {

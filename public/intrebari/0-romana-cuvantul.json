@@ -1,0 +1,1645 @@
+{
+ "id": "0-romana-cuvantul",
+ "titlu": "Cuvântul: fiecare cuvânt înseamnă ceva",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "măr",
+   [
+    "pară",
+    "minge"
+   ],
+   "În imagine e un măr.",
+   "🍎"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "casă",
+   [
+    "mașină",
+    "copac"
+   ],
+   "În imagine e o casă.",
+   "🏠"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "pește",
+   [
+    "pasăre",
+    "broască"
+   ],
+   "În imagine e un pește.",
+   "🐟"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "soare",
+   [
+    "lună",
+    "stea"
+   ],
+   "În imagine e soarele.",
+   "☀️"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "umbrelă",
+   [
+    "pălărie",
+    "ciorap"
+   ],
+   "În imagine e o umbrelă.",
+   "☂️"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "pisică",
+   [
+    "câine",
+    "iepure"
+   ],
+   "În imagine e o pisică.",
+   "🐱"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "minge",
+   [
+    "balon",
+    "ou"
+   ],
+   "În imagine e o minge.",
+   "⚽"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "carte",
+   [
+    "caiet",
+    "ghiozdan"
+   ],
+   "În imagine e o carte.",
+   "📖"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "floare",
+   [
+    "frunză",
+    "iarbă"
+   ],
+   "În imagine e o floare.",
+   "🌷"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "lună",
+   [
+    "soare",
+    "nor"
+   ],
+   "În imagine e luna.",
+   "🌙"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "ghiozdan",
+   [
+    "coș",
+    "sac"
+   ],
+   "În imagine e un ghiozdan.",
+   "🎒"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "tren",
+   [
+    "avion",
+    "vapor"
+   ],
+   "În imagine e un tren.",
+   "🚂"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "ceas",
+   [
+    "telefon",
+    "cană"
+   ],
+   "În imagine e un ceas.",
+   "⏰"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "morcov",
+   [
+    "ardei",
+    "castravete"
+   ],
+   "În imagine e un morcov.",
+   "🥕"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "urs",
+   [
+    "lup",
+    "vulpe"
+   ],
+   "În imagine e un urs.",
+   "🐻"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "brad",
+   [
+    "stejar",
+    "floare"
+   ],
+   "În imagine e un brad.",
+   "🎄"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "creion",
+   [
+    "pensulă",
+    "lingură"
+   ],
+   "În imagine e un creion.",
+   "✏️"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "biscuit",
+   [
+    "pâine",
+    "brânză"
+   ],
+   "În imagine e un biscuit.",
+   "🍪"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "melc",
+   [
+    "broască",
+    "arici"
+   ],
+   "În imagine e un melc.",
+   "🐌"
+  ],
+  [
+   "Privește imaginea. Ce cuvânt se potrivește?",
+   "bicicletă",
+   [
+    "mașină",
+    "sanie"
+   ],
+   "În imagine e o bicicletă.",
+   "🚲"
+  ],
+  [
+   "La ce te gândești când auzi cuvântul „măr”?",
+   "la un fruct",
+   [
+    "la o mașină",
+    "la un câine"
+   ],
+   "Mărul e un fruct.",
+   "🍎"
+  ],
+  [
+   "La ce te gândești când auzi cuvântul „pisică”?",
+   "la un animal",
+   [
+    "la o floare",
+    "la o jucărie"
+   ],
+   "Pisica e un animal.",
+   "🐱"
+  ],
+  [
+   "La ce te gândești când auzi cuvântul „minge”?",
+   "la o jucărie",
+   [
+    "la un fruct",
+    "la o pasăre"
+   ],
+   "Mingea e o jucărie.",
+   "⚽"
+  ],
+  [
+   "La ce te gândești când auzi cuvântul „ploaie”?",
+   "la vreme",
+   [
+    "la mâncare",
+    "la haine"
+   ],
+   "Ploaia e vremea de afară.",
+   "🌧️"
+  ],
+  [
+   "Care este un cuvânt adevărat, care înseamnă ceva?",
+   "lună",
+   [
+    "tuplac",
+    "rimoc"
+   ],
+   "Lună înseamnă ceva: luna de pe cer.",
+   "🌙"
+  ],
+  [
+   "Care este un cuvânt adevărat?",
+   "floare",
+   [
+    "bamuz",
+    "tirofă"
+   ],
+   "Floarea înseamnă ceva.",
+   "🌸"
+  ],
+  [
+   "Care este un cuvânt adevărat?",
+   "masă",
+   [
+    "pirulu",
+    "gofiră"
+   ],
+   "Masa înseamnă ceva.",
+   "🪑"
+  ],
+  [
+   "Care este un cuvânt adevărat?",
+   "pom",
+   [
+    "zuplan",
+    "mișup"
+   ],
+   "Pomul înseamnă ceva.",
+   "🌳"
+  ],
+  [
+   "Care este un cuvânt adevărat?",
+   "lapte",
+   [
+    "frizop",
+    "dolaf"
+   ],
+   "Laptele înseamnă ceva.",
+   "🥛"
+  ],
+  [
+   "Care cuvânt nu înseamnă nimic?",
+   "pirulu",
+   [
+    "pisică",
+    "pâine"
+   ],
+   "Pirulu e doar un șir de sunete.",
+   "❓"
+  ],
+  [
+   "Care cuvânt nu înseamnă nimic?",
+   "bamuz",
+   [
+    "banană",
+    "balon"
+   ],
+   "Bamuz nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Care cuvânt nu înseamnă nimic?",
+   "rimoc",
+   [
+    "rață",
+    "roată"
+   ],
+   "Rimoc nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Ce înseamnă cuvântul „ghiozdan”?",
+   "geanta pentru școală",
+   [
+    "o mâncare",
+    "o floare"
+   ],
+   "În ghiozdan ducem cărțile.",
+   "🎒"
+  ],
+  [
+   "Ce înseamnă cuvântul „pantofi”?",
+   "îi purtăm în picioare",
+   [
+    "îi mâncăm",
+    "îi plantăm"
+   ],
+   "Pantofii se poartă în picioare.",
+   "👞"
+  ],
+  [
+   "Ce înseamnă cuvântul „brutar”?",
+   "omul care face pâine",
+   [
+    "o pasăre",
+    "o jucărie"
+   ],
+   "Brutarul face pâine.",
+   "🍞"
+  ],
+  [
+   "Ce înseamnă cuvântul „pat”?",
+   "locul unde dormim",
+   [
+    "ceva de mâncat",
+    "o haină"
+   ],
+   "În pat dormim.",
+   "🛏️"
+  ],
+  [
+   "Ce înseamnă cuvântul „lingură”?",
+   "cu ea mâncăm supa",
+   [
+    "cu ea scriem",
+    "o purtăm pe cap"
+   ],
+   "Cu lingura mâncăm supa.",
+   "🥄"
+  ],
+  [
+   "Ce înseamnă cuvântul „căciulă”?",
+   "o purtăm pe cap",
+   [
+    "o mâncăm",
+    "o citim"
+   ],
+   "Căciula ține capul cald.",
+   "🧢"
+  ],
+  [
+   "Ce înseamnă cuvântul „iglu”?",
+   "casă din gheață",
+   [
+    "un animal",
+    "o mâncare"
+   ],
+   "Iglu este o căsuță din gheață.",
+   "🧊"
+  ],
+  [
+   "Unde doarme eschimosul?",
+   "în iglu",
+   [
+    "în cuib",
+    "în bârlog"
+   ],
+   "Eschimosul doarme în iglu.",
+   "🧊"
+  ],
+  [
+   "Fiecare cuvânt înseamnă ceva.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cuvântul ne aduce ceva în minte.",
+   "💬"
+  ],
+  [
+   "„Pirulu” este un cuvânt care înseamnă ceva.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pirulu nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Cuvântul „măr” ne duce cu gândul la un fruct.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mărul e un fruct.",
+   "🍎"
+  ],
+  [
+   "Iglu este o căsuță din gheață.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa am învățat.",
+   "🧊"
+  ],
+  [
+   "„Bamuz” este un cuvânt adevărat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bamuz nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Când auzim un cuvânt nou, întrebăm ce înseamnă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa învățăm cuvinte noi.",
+   "❔"
+  ],
+  [
+   "Ce facem când auzim un cuvânt nou?",
+   "întrebăm ce înseamnă",
+   [
+    "îl uităm",
+    "râdem"
+   ],
+   "Întrebăm ce înseamnă.",
+   "❔"
+  ],
+  [
+   "Ce cuvânt numește un animal?",
+   "vulpe",
+   [
+    "lingură",
+    "nor"
+   ],
+   "Vulpea e un animal.",
+   "🦊"
+  ],
+  [
+   "Ce cuvânt numește un fruct?",
+   "pară",
+   [
+    "morcov",
+    "pâine"
+   ],
+   "Para e un fruct.",
+   "🍐"
+  ],
+  [
+   "Ce cuvânt numește o jucărie?",
+   "păpușă",
+   [
+    "lingură",
+    "pernă"
+   ],
+   "Cu păpușa ne jucăm.",
+   "🪆"
+  ],
+  [
+   "Ce cuvânt numește o haină?",
+   "geacă",
+   [
+    "farfurie",
+    "ceas"
+   ],
+   "Geaca e o haină.",
+   "🧥"
+  ],
+  [
+   "Ce cuvânt numește o culoare?",
+   "roșu",
+   [
+    "mare",
+    "rece"
+   ],
+   "Roșu e o culoare.",
+   "🔴"
+  ],
+  [
+   "Ce cuvânt numește o legumă?",
+   "morcov",
+   [
+    "măr",
+    "căpșună"
+   ],
+   "Morcovul e o legumă.",
+   "🥕"
+  ],
+  [
+   "Ce cuvânt numește o pasăre?",
+   "vrabie",
+   [
+    "pisică",
+    "melc"
+   ],
+   "Vrabia e o pasăre.",
+   "🐦"
+  ],
+  [
+   "Ce cuvânt numește un vehicul?",
+   "autobuz",
+   [
+    "bancă",
+    "cană"
+   ],
+   "Autobuzul ne duce dintr-un loc în altul.",
+   "🚌"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce înseamnă cuvântul „doctor”?",
+   "omul care ne vindecă",
+   [
+    "omul care face pâine",
+    "omul care conduce trenul"
+   ],
+   "Doctorul ne vindecă.",
+   "🩺"
+  ],
+  [
+   "Ce înseamnă cuvântul „pompier”?",
+   "omul care stinge focul",
+   [
+    "omul care coase",
+    "omul care gătește"
+   ],
+   "Pompierul stinge focul.",
+   "🧑‍🚒"
+  ],
+  [
+   "Ce înseamnă cuvântul „bucătar”?",
+   "omul care gătește",
+   [
+    "omul care zboară",
+    "omul care repară mașini"
+   ],
+   "Bucătarul gătește.",
+   "👨‍🍳"
+  ],
+  [
+   "Ce înseamnă cuvântul „poștaș”?",
+   "aduce scrisori",
+   [
+    "coace pâine",
+    "stinge focul"
+   ],
+   "Poștașul aduce scrisori.",
+   "📮"
+  ],
+  [
+   "Ce înseamnă cuvântul „croitor”?",
+   "coase haine",
+   [
+    "face pâine",
+    "repară mașini"
+   ],
+   "Croitorul coase haine.",
+   "🧵"
+  ],
+  [
+   "Ce înseamnă cuvântul „frizer”?",
+   "ne tunde părul",
+   [
+    "ne vindecă",
+    "ne aduce scrisori"
+   ],
+   "Frizerul tunde părul.",
+   "💇"
+  ],
+  [
+   "Ce înseamnă cuvântul „cuib”?",
+   "casa păsării",
+   [
+    "casa ursului",
+    "casa peștelui"
+   ],
+   "Păsările stau în cuib.",
+   "🪺"
+  ],
+  [
+   "Ce înseamnă cuvântul „bârlog”?",
+   "casa ursului",
+   [
+    "casa păsării",
+    "o mâncare"
+   ],
+   "Ursul doarme în bârlog.",
+   "🐻"
+  ],
+  [
+   "Ce înseamnă cuvântul „vizuină”?",
+   "casa vulpii",
+   [
+    "o haină",
+    "un fruct"
+   ],
+   "Vulpea stă în vizuină.",
+   "🦊"
+  ],
+  [
+   "Ce înseamnă cuvântul „stup”?",
+   "casa albinelor",
+   [
+    "casa peștilor",
+    "o jucărie"
+   ],
+   "Albinele stau în stup.",
+   "🐝"
+  ],
+  [
+   "Ce înseamnă cuvântul „acvariu”?",
+   "vas cu apă și pești",
+   [
+    "o cutie cu jucării",
+    "un dulap"
+   ],
+   "În acvariu trăiesc pești.",
+   "🐠"
+  ],
+  [
+   "Ce înseamnă cuvântul „bibliotecă”?",
+   "locul cu multe cărți",
+   [
+    "locul cu multe mașini",
+    "un magazin de pâine"
+   ],
+   "În bibliotecă sunt cărți.",
+   "📚"
+  ],
+  [
+   "Ce înseamnă cuvântul „brutărie”?",
+   "locul unde se face pâine",
+   [
+    "locul unde dormim",
+    "o grădină"
+   ],
+   "La brutărie se face pâine.",
+   "🥖"
+  ],
+  [
+   "Ce înseamnă cuvântul „farmacie”?",
+   "locul cu medicamente",
+   [
+    "locul cu jucării",
+    "un parc"
+   ],
+   "La farmacie luăm medicamente.",
+   "💊"
+  ],
+  [
+   "Ce înseamnă cuvântul „mănuși”?",
+   "le purtăm pe mâini",
+   [
+    "le purtăm pe cap",
+    "le mâncăm"
+   ],
+   "Mănușile țin mâinile calde.",
+   "🧤"
+  ],
+  [
+   "Ce înseamnă cuvântul „fular”?",
+   "îl purtăm la gât",
+   [
+    "îl purtăm în picioare",
+    "îl citim"
+   ],
+   "Fularul ține gâtul cald.",
+   "🧣"
+  ],
+  [
+   "Ce înseamnă cuvântul „stropitoare”?",
+   "cu ea udăm florile",
+   [
+    "cu ea mâncăm",
+    "cu ea scriem"
+   ],
+   "Stropitoarea udă florile.",
+   "🚿"
+  ],
+  [
+   "Ce înseamnă cuvântul „lopată”?",
+   "cu ea săpăm",
+   [
+    "cu ea pieptănăm",
+    "cu ea mâncăm"
+   ],
+   "Lopata sapă.",
+   "🪏"
+  ],
+  [
+   "Ce înseamnă cuvântul „mătură”?",
+   "cu ea măturăm",
+   [
+    "cu ea înotăm",
+    "cu ea cântăm"
+   ],
+   "Mătura strânge praful.",
+   "🧹"
+  ],
+  [
+   "Ce înseamnă cuvântul „cireașă”?",
+   "un fruct mic și roșu",
+   [
+    "o pasăre",
+    "o haină"
+   ],
+   "Cireașa e un fruct.",
+   "🍒"
+  ],
+  [
+   "Ce înseamnă cuvântul „ghiocel”?",
+   "o floare albă de primăvară",
+   [
+    "o pasăre",
+    "un pește"
+   ],
+   "Ghiocelul vestește primăvara.",
+   "🌱"
+  ],
+  [
+   "Ce înseamnă cuvântul „curcubeu”?",
+   "arc colorat pe cer",
+   [
+    "o mâncare",
+    "un animal"
+   ],
+   "Curcubeul apare după ploaie.",
+   "🌈"
+  ],
+  [
+   "Care cuvânt se potrivește? Eschimosul doarme în ___.",
+   "iglu",
+   [
+    "cuib",
+    "stup"
+   ],
+   "Iglu e casa din gheață.",
+   "🧊"
+  ],
+  [
+   "Care cuvânt se potrivește? Albinele trăiesc în ___.",
+   "stup",
+   [
+    "cuib",
+    "bârlog"
+   ],
+   "Albinele stau în stup.",
+   "🐝"
+  ],
+  [
+   "Care cuvânt se potrivește? Pasărea își face un ___.",
+   "cuib",
+   [
+    "stup",
+    "iglu"
+   ],
+   "Păsările fac cuiburi.",
+   "🪺"
+  ],
+  [
+   "Care cuvânt se potrivește? Ursul doarme în ___.",
+   "bârlog",
+   [
+    "stup",
+    "acvariu"
+   ],
+   "Ursul doarme în bârlog.",
+   "🐻"
+  ],
+  [
+   "Care cuvânt se potrivește? Udăm florile cu ___.",
+   "stropitoarea",
+   [
+    "lopata",
+    "mătura"
+   ],
+   "Stropitoarea e pentru udat.",
+   "🚿"
+  ],
+  [
+   "Care cuvânt se potrivește? Ducem cărțile în ___.",
+   "ghiozdan",
+   [
+    "acvariu",
+    "stup"
+   ],
+   "Ghiozdanul ține cărțile.",
+   "🎒"
+  ],
+  [
+   "Care cuvânt se potrivește? Peștii înoată în ___.",
+   "acvariu",
+   [
+    "cuib",
+    "iglu"
+   ],
+   "Peștii trăiesc în apă.",
+   "🐠"
+  ],
+  [
+   "Care cuvânt se potrivește? Ne apărăm de ploaie cu ___.",
+   "umbrela",
+   [
+    "lopata",
+    "lingura"
+   ],
+   "Umbrela ne apără de ploaie.",
+   "☂️"
+  ],
+  [
+   "Care cuvânt se potrivește? Ne spălăm pe dinți cu ___.",
+   "periuța",
+   [
+    "pieptenele",
+    "furculița"
+   ],
+   "Periuța curăță dinții.",
+   "🪥"
+  ],
+  [
+   "Care cuvânt e adevărat?",
+   "ciocănitoare",
+   [
+    "ciocofrumă",
+    "tiripucă"
+   ],
+   "Ciocănitoarea e o pasăre.",
+   "🌳"
+  ],
+  [
+   "Care cuvânt e adevărat?",
+   "buburuză",
+   [
+    "bumbarlă",
+    "tufariță"
+   ],
+   "Buburuza e o gâză.",
+   "🐞"
+  ],
+  [
+   "Care cuvânt e adevărat?",
+   "stropitoare",
+   [
+    "stropicaie",
+    "frăgulin"
+   ],
+   "Stropitoarea udă florile.",
+   "🚿"
+  ],
+  [
+   "Care cuvânt e adevărat?",
+   "veveriță",
+   [
+    "vevelută",
+    "vezunică"
+   ],
+   "Veverița e un animal.",
+   "🐿️"
+  ],
+  [
+   "Care cuvânt nu înseamnă nimic?",
+   "gofiră",
+   [
+    "girafă",
+    "gâscă"
+   ],
+   "Gofiră nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Care cuvânt nu înseamnă nimic?",
+   "frizop",
+   [
+    "frizer",
+    "fular"
+   ],
+   "Frizop nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Care cuvânt nu înseamnă nimic?",
+   "mișup",
+   [
+    "mașină",
+    "morcov"
+   ],
+   "Mișup nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Care cuvânt nu înseamnă nimic?",
+   "dolaf",
+   [
+    "dulap",
+    "deal"
+   ],
+   "Dolaf nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Care cuvânt nu se potrivește? măr, pară, prună, scaun",
+   "scaun",
+   [
+    "pară",
+    "prună"
+   ],
+   "Scaunul nu e fruct.",
+   "🪑"
+  ],
+  [
+   "Care cuvânt nu se potrivește? câine, pisică, vacă, creion",
+   "creion",
+   [
+    "pisică",
+    "vacă"
+   ],
+   "Creionul nu e animal.",
+   "✏️"
+  ],
+  [
+   "Care cuvânt nu se potrivește? geacă, fular, căciulă, lingură",
+   "lingură",
+   [
+    "fular",
+    "căciulă"
+   ],
+   "Lingura nu e haină.",
+   "🥄"
+  ],
+  [
+   "Care cuvânt nu se potrivește? roșu, verde, galben, mare",
+   "mare",
+   [
+    "verde",
+    "galben"
+   ],
+   "Mare nu e culoare.",
+   "🎨"
+  ],
+  [
+   "Care cuvânt nu se potrivește? tren, avion, mașină, masă",
+   "masă",
+   [
+    "avion",
+    "tren"
+   ],
+   "Masa nu e vehicul.",
+   "🪑"
+  ],
+  [
+   "Cuvântul „stup” înseamnă casa albinelor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Albinele stau în stup.",
+   "🐝"
+  ],
+  [
+   "„Gofiră” este un cuvânt adevărat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Gofiră nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Croitorul coase haine.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Croitorul face haine.",
+   "🧵"
+  ],
+  [
+   "Bârlogul este casa păsării.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bârlogul e casa ursului.",
+   "🐻"
+  ],
+  [
+   "Cuvântul „pilot” numește omul care conduce avionul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pilotul conduce avionul.",
+   "✈️"
+  ],
+  [
+   "Ce cuvânt nou am învățat: casa din gheață a eschimosului?",
+   "iglu",
+   [
+    "cort",
+    "castel"
+   ],
+   "Iglu e casa din gheață.",
+   "🧊"
+  ],
+  [
+   "Ce cuvânt numește locul unde trăiesc multe animale sălbatice, cu copaci mulți?",
+   "pădure",
+   [
+    "farmacie",
+    "bucătărie"
+   ],
+   "Pădurea are mulți copaci.",
+   "🌲"
+  ],
+  [
+   "Ce cuvânt numește omul care conduce avionul?",
+   "pilot",
+   [
+    "brutar",
+    "croitor"
+   ],
+   "Pilotul conduce avionul.",
+   "✈️"
+  ],
+  [
+   "Ce cuvânt numește omul care ne învață la școală?",
+   "învățătoare",
+   [
+    "vânzătoare",
+    "bucătăreasă"
+   ],
+   "Doamna învățătoare ne învață.",
+   "👩‍🏫"
+  ],
+  [
+   "Ce cuvânt numește ce bem când ne e sete?",
+   "apă",
+   [
+    "pâine",
+    "supă de linte"
+   ],
+   "Apa potolește setea.",
+   "💧"
+  ],
+  [
+   "Ce înseamnă cuvântul „buburuză”?",
+   "o gâză roșie cu buline",
+   [
+    "o floare",
+    "o mâncare"
+   ],
+   "Buburuza e o gâză.",
+   "🐞"
+  ]
+ ],
+ "greu": [
+  [
+   "„Veverița ascunde alune în scorbură.” Ce este scorbura?",
+   "o gaură în copac",
+   [
+    "un cuib de pasăre",
+    "un lac mic"
+   ],
+   "Scorbura e o gaură în trunchiul copacului.",
+   "🐿️"
+  ],
+  [
+   "Cuvântul „broască” poate însemna un animal sau...",
+   "încuietoarea ușii",
+   [
+    "o floare",
+    "un fruct"
+   ],
+   "Broasca ușii o încuie.",
+   "🔐"
+  ],
+  [
+   "Cuvântul „lună” poate însemna luna de pe cer sau...",
+   "o parte din an",
+   [
+    "o haină",
+    "un animal"
+   ],
+   "Anul are 12 luni.",
+   "📅"
+  ],
+  [
+   "Cuvântul „ochi” poate fi ochiul nostru sau...",
+   "ochiul de apă",
+   [
+    "o mâncare",
+    "o haină"
+   ],
+   "Ochiul de apă e un lac mic.",
+   "👁️"
+  ],
+  [
+   "Cuvântul „bancă” poate fi locul unde stăm în clasă sau...",
+   "banca din parc",
+   [
+    "o pasăre",
+    "un fruct"
+   ],
+   "Și în parc stăm pe bancă.",
+   "🪑"
+  ],
+  [
+   "Cuvântul „coadă” poate fi coada pisicii sau...",
+   "rândul de la magazin",
+   [
+    "o floare",
+    "o haină"
+   ],
+   "Stăm la coadă la magazin.",
+   "🐈"
+  ],
+  [
+   "Ce cuvânt se potrivește? Bunica a cules ___ din pom.",
+   "cireșe",
+   [
+    "morcovi",
+    "cartofi"
+   ],
+   "Cireșele cresc în pom.",
+   "🍒"
+  ],
+  [
+   "Ce cuvânt se potrivește? Pompierul a stins ___.",
+   "focul",
+   [
+    "lumina soarelui",
+    "luna"
+   ],
+   "Pompierul stinge focul.",
+   "🔥"
+  ],
+  [
+   "Ce cuvânt se potrivește? Frizerul i-a tuns ___.",
+   "părul",
+   [
+    "iarba",
+    "gardul"
+   ],
+   "Frizerul tunde părul.",
+   "💇"
+  ],
+  [
+   "Ce cuvânt se potrivește? Croitorul a cusut o ___.",
+   "rochie",
+   [
+    "pâine",
+    "supă"
+   ],
+   "Croitorul coase haine.",
+   "👗"
+  ],
+  [
+   "Ce cuvânt se potrivește? În farmacie cumpărăm ___.",
+   "medicamente",
+   [
+    "jucării",
+    "pâine"
+   ],
+   "La farmacie sunt medicamente.",
+   "💊"
+  ],
+  [
+   "Ce cuvânt se potrivește? La brutărie cumpărăm ___.",
+   "pâine",
+   [
+    "pantofi",
+    "cărți"
+   ],
+   "La brutărie e pâine.",
+   "🍞"
+  ],
+  [
+   "Ce cuvânt se potrivește? La bibliotecă împrumutăm ___.",
+   "cărți",
+   [
+    "pâini",
+    "mașini"
+   ],
+   "La bibliotecă sunt cărți.",
+   "📚"
+  ],
+  [
+   "Care propoziție folosește bine cuvântul „iglu”?",
+   "Eschimosul doarme în iglu.",
+   [
+    "Iglu zboară pe cer.",
+    "Am mâncat un iglu."
+   ],
+   "Iglu e o casă din gheață.",
+   "🧊"
+  ],
+  [
+   "Care propoziție folosește bine cuvântul „stup”?",
+   "Albinele zboară spre stup.",
+   [
+    "Peștele înoată în stup.",
+    "Port un stup pe cap."
+   ],
+   "Stupul e casa albinelor.",
+   "🐝"
+  ],
+  [
+   "Care propoziție folosește bine cuvântul „ghiozdan”?",
+   "Îmi pun caietele în ghiozdan.",
+   [
+    "Beau apă din ghiozdan.",
+    "Ghiozdanul cântă."
+   ],
+   "În ghiozdan punem caiete.",
+   "🎒"
+  ],
+  [
+   "Care propoziție folosește bine cuvântul „stropitoare”?",
+   "Ud florile cu stropitoarea.",
+   [
+    "Mănânc supa cu stropitoarea.",
+    "Mă pieptăn cu stropitoarea."
+   ],
+   "Stropitoarea udă.",
+   "🚿"
+  ],
+  [
+   "Care propoziție folosește bine cuvântul „fular”?",
+   "Îmi pun fularul la gât.",
+   [
+    "Mănânc un fular.",
+    "Fularul zboară în cuib."
+   ],
+   "Fularul se poartă la gât.",
+   "🧣"
+  ],
+  [
+   "Care propoziție NU are înțeles?",
+   "Mărul citește o carte.",
+   [
+    "Ana citește o carte.",
+    "Bunicul citește ziarul."
+   ],
+   "Mărul nu poate citi.",
+   "🍎"
+  ],
+  [
+   "Care propoziție NU are înțeles?",
+   "Pernele zboară în stup.",
+   [
+    "Albinele zboară în stup.",
+    "Păsările zboară pe cer."
+   ],
+   "Pernele nu zboară.",
+   "🛏️"
+  ],
+  [
+   "Care propoziție NU are înțeles?",
+   "Peștele merge la școală.",
+   [
+    "Copilul merge la școală.",
+    "Ana merge la piață."
+   ],
+   "Peștele nu merge la școală.",
+   "🐟"
+  ],
+  [
+   "Ce cuvânt numește toate acestea: măr, pară, prună?",
+   "fructe",
+   [
+    "legume",
+    "haine"
+   ],
+   "Mărul, para, pruna sunt fructe.",
+   "🍎"
+  ],
+  [
+   "Ce cuvânt numește toate acestea: morcov, ceapă, cartof?",
+   "legume",
+   [
+    "fructe",
+    "jucării"
+   ],
+   "Sunt legume.",
+   "🥕"
+  ],
+  [
+   "Ce cuvânt numește toate acestea: geacă, fular, căciulă?",
+   "haine",
+   [
+    "jucării",
+    "fructe"
+   ],
+   "Sunt haine.",
+   "🧥"
+  ],
+  [
+   "Ce cuvânt numește toate acestea: vrabie, cioară, rândunică?",
+   "păsări",
+   [
+    "pești",
+    "insecte"
+   ],
+   "Sunt păsări.",
+   "🐦"
+  ],
+  [
+   "Ce cuvânt numește toate acestea: tren, avion, autobuz?",
+   "vehicule",
+   [
+    "animale",
+    "haine"
+   ],
+   "Ne duc dintr-un loc în altul.",
+   "🚌"
+  ],
+  [
+   "Ce cuvânt numește toate acestea: păpușă, minge, cuburi?",
+   "jucării",
+   [
+    "haine",
+    "fructe"
+   ],
+   "Cu ele ne jucăm.",
+   "🧸"
+  ],
+  [
+   "Ce cuvânt numește toate acestea: lingură, furculiță, cuțit?",
+   "tacâmuri",
+   [
+    "jucării",
+    "haine"
+   ],
+   "Cu tacâmurile mâncăm.",
+   "🍴"
+  ],
+  [
+   "Ce cuvânt este mai potrivit? Ana se spală pe mâini cu ___.",
+   "săpun",
+   [
+    "sare",
+    "zahăr"
+   ],
+   "Săpunul curăță.",
+   "🧼"
+  ],
+  [
+   "Ce cuvânt este mai potrivit? Copiii se dau pe deal cu ___.",
+   "sania",
+   [
+    "barca",
+    "umbrela"
+   ],
+   "Pe zăpadă ne dăm cu sania.",
+   "🛷"
+  ],
+  [
+   "Ce cuvânt este mai potrivit? Mama coase un nasture cu ___.",
+   "acul",
+   [
+    "lingura",
+    "creionul"
+   ],
+   "Cosem cu acul.",
+   "🪡"
+  ],
+  [
+   "Ce cuvânt este mai potrivit? Tata bate un cui cu ___.",
+   "ciocanul",
+   [
+    "foarfeca",
+    "periuța"
+   ],
+   "Cuiul se bate cu ciocanul.",
+   "🔨"
+  ],
+  [
+   "Ce cuvânt este mai potrivit? Vedem stelele noaptea cu ___.",
+   "ochii",
+   [
+    "urechile",
+    "mâinile"
+   ],
+   "Vedem cu ochii.",
+   "👀"
+  ],
+  [
+   "Ce cuvânt este mai potrivit? Auzim muzica cu ___.",
+   "urechile",
+   [
+    "ochii",
+    "nasul"
+   ],
+   "Auzim cu urechile.",
+   "👂"
+  ],
+  [
+   "Ce cuvânt este mai potrivit? Mirosim florile cu ___.",
+   "nasul",
+   [
+    "urechile",
+    "genunchii"
+   ],
+   "Mirosim cu nasul.",
+   "👃"
+  ],
+  [
+   "Ce înseamnă „a culege”?",
+   "a lua fructele din pom",
+   [
+    "a planta",
+    "a uda"
+   ],
+   "Culegem fructele coapte.",
+   "🧺"
+  ],
+  [
+   "Ce înseamnă „a planta”?",
+   "a pune în pământ",
+   [
+    "a tăia",
+    "a mânca"
+   ],
+   "Plantăm semințe și flori.",
+   "🌱"
+  ],
+  [
+   "Ce înseamnă „a împărți”?",
+   "a da și altora",
+   [
+    "a lua tot",
+    "a ascunde"
+   ],
+   "Împărțim cu prietenii.",
+   "🤝"
+  ],
+  [
+   "Ce înseamnă „a șopti”?",
+   "a vorbi foarte încet",
+   [
+    "a striga",
+    "a cânta tare"
+   ],
+   "Șoptim foarte încet.",
+   "🤫"
+  ],
+  [
+   "Ce înseamnă „a se grăbi”?",
+   "a face ceva repede",
+   [
+    "a dormi mult",
+    "a merge încet"
+   ],
+   "Ne grăbim când e târziu.",
+   "⏰"
+  ],
+  [
+   "Ce înseamnă „a se odihni”?",
+   "a sta liniștit, fără efort",
+   [
+    "a alerga",
+    "a munci mult"
+   ],
+   "Ne odihnim când suntem obosiți.",
+   "🛋️"
+  ],
+  [
+   "Cuvântul „lună” poate însemna și o parte din an.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Anul are douăsprezece luni.",
+   "📅"
+  ],
+  [
+   "„Mărul citește o carte” are înțeles.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mărul nu poate citi.",
+   "🍎"
+  ],
+  [
+   "Cuvântul „fructe” le numește pe toate: măr, pară, prună.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Toate sunt fructe.",
+   "🍐"
+  ],
+  [
+   "„A șopti” înseamnă a striga.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "A șopti înseamnă a vorbi foarte încet.",
+   "🤫"
+  ],
+  [
+   "Același cuvânt poate avea mai multe înțelesuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Broasca: animalul și încuietoarea.",
+   "🐸"
+  ],
+  [
+   "„Tiripucă” înseamnă un fruct.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Tiripucă nu înseamnă nimic.",
+   "❓"
+  ],
+  [
+   "Ce cuvânt e nou pentru tine și trebuie întrebat ce înseamnă? Bunica are o „tingire”.",
+   "întrebi ce e tingirea",
+   [
+    "râzi",
+    "te superi"
+   ],
+   "Când nu știm, întrebăm.",
+   "❔"
+  ],
+  [
+   "Bunicul spune că tingirea e o oală. Ce faci cu cuvântul nou?",
+   "îl folosesc în propoziție",
+   [
+    "îl uit imediat",
+    "îl schimb"
+   ],
+   "Așa ținem minte cuvântul.",
+   "🍲"
+  ],
+  [
+   "Care propoziție folosește bine cuvântul nou „tingire” (oală)?",
+   "Bunica gătește în tingire.",
+   [
+    "Tingirea zboară pe cer.",
+    "Port tingirea în picioare."
+   ],
+   "Tingirea e o oală.",
+   "🍲"
+  ],
+  [
+   "Ce cuvânt e mai potrivit pentru imagine?",
+   "stup",
+   [
+    "cuib",
+    "bârlog"
+   ],
+   "Albinele stau în stup.",
+   "🐝🏠"
+  ],
+  [
+   "Ce cuvânt e mai potrivit pentru imagine?",
+   "cuib",
+   [
+    "stup",
+    "iglu"
+   ],
+   "Păsările stau în cuib.",
+   "🪺"
+  ],
+  [
+   "Ce cuvânt e mai potrivit pentru imagine?",
+   "iglu",
+   [
+    "cort",
+    "castel"
+   ],
+   "Casa din gheață e iglu.",
+   "🧊🏠"
+  ],
+  [
+   "Ce cuvânt numește toate acestea: trandafir, lalea, ghiocel?",
+   "flori",
+   [
+    "fructe",
+    "păsări"
+   ],
+   "Sunt flori.",
+   "🌷"
+  ],
+  [
+   "Ce înseamnă „a mulțumi”?",
+   "a spune mulțumesc",
+   [
+    "a cere ceva",
+    "a pleca"
+   ],
+   "Mulțumim când primim ceva.",
+   "🙏"
+  ]
+ ]
+}

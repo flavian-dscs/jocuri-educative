@@ -1,0 +1,1683 @@
+{
+ "id": "0-romana-propozitia-cuvinte",
+ "titlu": "Propoziția și cuvintele: câte cuvinte am auzit?",
+ "clasa": 0,
+ "materie": "romana",
+ "usor": [
+  [
+   "Câte cuvinte are propoziția: Plouă.",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Plouă. Un singur cuvânt.",
+   "🌧️"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ninge.",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Ninge. Un singur cuvânt.",
+   "❄️"
+  ],
+  [
+   "Câte cuvinte are propoziția: Tună.",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Tună. Un singur cuvânt.",
+   "⛈️"
+  ],
+  [
+   "Câte cuvinte are propoziția: Mulțumesc!",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Mulțumesc! Un singur cuvânt.",
+   "🙏"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ura!",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Ura! Un singur cuvânt.",
+   "🎉"
+  ],
+  [
+   "Câte cuvinte are propoziția: Câinele latră.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Câinele, latră. Sunt două.",
+   "🐶"
+  ],
+  [
+   "Câte cuvinte are propoziția: Pisica toarce.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Pisica, toarce. Sunt două.",
+   "🐱"
+  ],
+  [
+   "Câte cuvinte are propoziția: Pasărea zboară.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Pasărea, zboară. Sunt două.",
+   "🐦"
+  ],
+  [
+   "Câte cuvinte are propoziția: Peștele înoată.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Peștele, înoată. Sunt două.",
+   "🐟"
+  ],
+  [
+   "Câte cuvinte are propoziția: Soarele strălucește.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Soarele, strălucește. Sunt două.",
+   "☀️"
+  ],
+  [
+   "Câte cuvinte are propoziția: Copilul râde.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Copilul, râde. Sunt două.",
+   "😄"
+  ],
+  [
+   "Câte cuvinte are propoziția: Bebelușul doarme.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Bebelușul, doarme. Sunt două.",
+   "👶"
+  ],
+  [
+   "Câte cuvinte are propoziția: Mama gătește.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Mama, gătește. Sunt două.",
+   "👩"
+  ],
+  [
+   "Câte cuvinte are propoziția: Tata citește.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Tata, citește. Sunt două.",
+   "👨"
+  ],
+  [
+   "Câte cuvinte are propoziția: Iepurele sare.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Iepurele, sare. Sunt două.",
+   "🐇"
+  ],
+  [
+   "Câte cuvinte are propoziția: Vântul bate.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Vântul, bate. Sunt două.",
+   "🌬️"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ana cântă.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Ana, cântă. Sunt două.",
+   "👧"
+  ],
+  [
+   "Câte cuvinte are propoziția: Dan aleargă.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Dan, aleargă. Sunt două.",
+   "🏃"
+  ],
+  [
+   "Câte cuvinte are propoziția: Florile cresc.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Florile, cresc. Sunt două.",
+   "🌷"
+  ],
+  [
+   "Câte cuvinte are propoziția: Vaca mugește.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Vaca, mugește. Sunt două.",
+   "🐄"
+  ],
+  [
+   "Câte cuvinte are propoziția: Albina zboară.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Albina, zboară. Sunt două.",
+   "🐝"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ursul doarme.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Ursul, doarme. Sunt două.",
+   "🐻"
+  ],
+  [
+   "Câte cuvinte are propoziția: Frunzele cad.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Frunzele, cad. Sunt două.",
+   "🍂"
+  ],
+  [
+   "Câte cuvinte are propoziția: Mărul este roșu.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Mărul, este, roșu. Sunt trei.",
+   "🍎"
+  ],
+  [
+   "Câte cuvinte are propoziția: Pisica bea lapte.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Pisica, bea, lapte. Sunt trei.",
+   "🥛"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ana citește povești.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Ana, citește, povești. Sunt trei.",
+   "📖"
+  ],
+  [
+   "Câte cuvinte are propoziția: Dan mănâncă mere.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Dan, mănâncă, mere. Sunt trei.",
+   "🍏"
+  ],
+  [
+   "Câte cuvinte are propoziția: Bunica face plăcinte.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Bunica, face, plăcinte. Sunt trei.",
+   "🥧"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ursul iubește mierea.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Ursul, iubește, mierea. Sunt trei.",
+   "🍯"
+  ],
+  [
+   "Câte cuvinte are propoziția: Copiii desenează flori.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Copiii, desenează, flori. Sunt trei.",
+   "🖍️"
+  ],
+  [
+   "Câte cuvinte are propoziția: Vaca paște iarbă.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Vaca, paște, iarbă. Sunt trei.",
+   "🌾"
+  ],
+  [
+   "Câte cuvinte are propoziția: Tata repară bicicleta.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Tata, repară, bicicleta. Sunt trei.",
+   "🚲"
+  ],
+  [
+   "Câte cuvinte are propoziția: Mara udă florile.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Mara, udă, florile. Sunt trei.",
+   "🌸"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Clopoțelul sună. Câte cuvinte?",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Clopoțelul, sună. Sunt două.",
+   "🔔"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Fulgeră. Câte cuvinte?",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Fulgeră. Un singur cuvânt.",
+   "⚡"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Lupul urlă. Câte cuvinte?",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Lupul, urlă. Sunt două.",
+   "🐺"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Radu joacă fotbal. Câte cuvinte?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Radu, joacă, fotbal. Sunt trei.",
+   "⚽"
+  ],
+  [
+   "Câte jetoane pui pe masă pentru: Cocoșul cântă.",
+   "două",
+   [
+    "unul",
+    "trei"
+   ],
+   "Numărăm: Cocoșul, cântă. Sunt două.",
+   "🐓"
+  ],
+  [
+   "Câte jetoane pui pe masă pentru: Bradul este verde.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Bradul, este, verde. Sunt trei.",
+   "🎄"
+  ],
+  [
+   "Câte jetoane pui pe masă pentru: Gata!",
+   "unul",
+   [
+    "două",
+    "trei"
+   ],
+   "Gata! Un singur cuvânt.",
+   "✅"
+  ],
+  [
+   "Care este o propoziție?",
+   "Copilul desenează.",
+   [
+    "copilul",
+    "desen"
+   ],
+   "Propoziția spune ceva care are înțeles.",
+   "🖍️"
+  ],
+  [
+   "Care este o propoziție?",
+   "Pisica doarme.",
+   [
+    "pisica",
+    "somn"
+   ],
+   "Pisica doarme. spune ceva întreg.",
+   "🐱"
+  ],
+  [
+   "Care este o propoziție?",
+   "Soarele strălucește.",
+   [
+    "soare",
+    "cer"
+   ],
+   "Spune ce face soarele.",
+   "☀️"
+  ],
+  [
+   "Din ce este făcută propoziția?",
+   "din cuvinte",
+   [
+    "din culori",
+    "din cifre"
+   ],
+   "Propoziția e făcută din cuvinte.",
+   "💬"
+  ],
+  [
+   "Ce facem ca să numărăm cuvintele?",
+   "batem din palme",
+   [
+    "închidem ochii",
+    "tăcem"
+   ],
+   "O bătaie pentru fiecare cuvânt.",
+   "👏"
+  ],
+  [
+   "Ce cuvânt lipsește? Iepurașul mănâncă un ___.",
+   "morcov",
+   [
+    "scaun",
+    "nor"
+   ],
+   "Iepurașul mănâncă un morcov.",
+   "🐰"
+  ],
+  [
+   "Ce cuvânt lipsește? Câinele ___.",
+   "latră",
+   [
+    "miaună",
+    "zboară"
+   ],
+   "Câinele latră.",
+   "🐶"
+  ],
+  [
+   "Ce cuvânt lipsește? Pasărea ___.",
+   "zboară",
+   [
+    "înoată",
+    "latră"
+   ],
+   "Pasărea zboară.",
+   "🐦"
+  ],
+  [
+   "Ce cuvânt lipsește? ___ toarce.",
+   "Pisica",
+   [
+    "Masa",
+    "Vaca"
+   ],
+   "Pisica toarce.",
+   "🐱"
+  ],
+  [
+   "Ce cuvânt lipsește? ___ înoată.",
+   "Peștele",
+   [
+    "Pisica",
+    "Copacul"
+   ],
+   "Peștele înoată.",
+   "🐟"
+  ],
+  [
+   "Propoziția spune ceva care are înțeles.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Propoziția are înțeles.",
+   "💬"
+  ],
+  [
+   "„Masă copac” este o propoziție.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu spune nimic cu înțeles.",
+   "🪑"
+  ],
+  [
+   "Care este primul cuvânt din: Bunica face plăcinte.",
+   "Bunica",
+   [
+    "face",
+    "plăcinte"
+   ],
+   "Primul cuvânt este Bunica.",
+   "👵"
+  ],
+  [
+   "Care este primul cuvânt din: Câinele latră la poștaș.",
+   "Câinele",
+   [
+    "latră",
+    "la"
+   ],
+   "Primul cuvânt este Câinele.",
+   "🐶"
+  ],
+  [
+   "Care este primul cuvânt din: Ana cântă frumos.",
+   "Ana",
+   [
+    "cântă",
+    "frumos"
+   ],
+   "Primul cuvânt este Ana.",
+   "👧"
+  ],
+  [
+   "Care propoziție are două cuvinte?",
+   "Pisica doarme.",
+   [
+    "Pisica bea lapte.",
+    "Plouă."
+   ],
+   "„Pisica doarme” are două cuvinte.",
+   "🐱"
+  ],
+  [
+   "Care propoziție are un singur cuvânt?",
+   "Ninge.",
+   [
+    "Afară ninge.",
+    "Afară ninge mult."
+   ],
+   "„Ninge” are un cuvânt.",
+   "❄️"
+  ]
+ ],
+ "normal": [
+  [
+   "Câte cuvinte are propoziția: Ana are o pisică.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Ana, are, o, pisică. Sunt patru.",
+   "🐱"
+  ],
+  [
+   "Câte cuvinte are propoziția: Mama citește o carte.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Mama, citește, o, carte. Sunt patru.",
+   "📖"
+  ],
+  [
+   "Câte cuvinte are propoziția: Tudor are o minge.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Tudor, are, o, minge. Sunt patru.",
+   "⚽"
+  ],
+  [
+   "Câte cuvinte are propoziția: Iepurașul mănâncă un morcov.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Iepurașul, mănâncă, un, morcov. Sunt patru.",
+   "🥕"
+  ],
+  [
+   "Câte cuvinte are propoziția: Pisica doarme pe pernă.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Pisica, doarme, pe, pernă. Sunt patru.",
+   "🛏️"
+  ],
+  [
+   "Câte cuvinte are propoziția: Peștele înoată în lac.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Peștele, înoată, în, lac. Sunt patru.",
+   "🐟"
+  ],
+  [
+   "Câte cuvinte are propoziția: Copiii merg la școală.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Copiii, merg, la, școală. Sunt patru.",
+   "🏫"
+  ],
+  [
+   "Câte cuvinte are propoziția: Rața înoată pe lac.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Rața, înoată, pe, lac. Sunt patru.",
+   "🦆"
+  ],
+  [
+   "Câte cuvinte are propoziția: Eu am un frate.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Eu, am, un, frate. Sunt patru.",
+   "👦"
+  ],
+  [
+   "Câte cuvinte are propoziția: Bunicul are o vacă.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Bunicul, are, o, vacă. Sunt patru.",
+   "🐄"
+  ],
+  [
+   "Câte cuvinte are propoziția: Câinele aleargă după minge.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Câinele, aleargă, după, minge. Sunt patru.",
+   "🐕"
+  ],
+  [
+   "Câte cuvinte are propoziția: Pasărea cântă în copac.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Pasărea, cântă, în, copac. Sunt patru.",
+   "🐦"
+  ],
+  [
+   "Câte cuvinte are propoziția: Fluturele stă pe floare.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Fluturele, stă, pe, floare. Sunt patru.",
+   "🦋"
+  ],
+  [
+   "Câte cuvinte are propoziția: Lia bea un ceai.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Lia, bea, un, ceai. Sunt patru.",
+   "🍵"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ursul doarme în bârlog.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Ursul, doarme, în, bârlog. Sunt patru.",
+   "🐻"
+  ],
+  [
+   "Câte cuvinte are propoziția: Elena scrie frumos.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Elena, scrie, frumos. Sunt trei.",
+   "✏️"
+  ],
+  [
+   "Câte cuvinte are propoziția: Luna strălucește noaptea.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Luna, strălucește, noaptea. Sunt trei.",
+   "🌙"
+  ],
+  [
+   "Câte cuvinte are propoziția: Câinele roade osul.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Câinele, roade, osul. Sunt trei.",
+   "🦴"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ioana are păpuși.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Ioana, are, păpuși. Sunt trei.",
+   "🪆"
+  ],
+  [
+   "Câte cuvinte are propoziția: Tata conduce mașina.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Tata, conduce, mașina. Sunt trei.",
+   "🚗"
+  ],
+  [
+   "Câte cuvinte are propoziția: Cocoșul cântă dimineața.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Cocoșul, cântă, dimineața. Sunt trei.",
+   "🐓"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ana are o rochie roșie.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Ana, are, o, rochie, roșie. Sunt cinci.",
+   "👗"
+  ],
+  [
+   "Câte cuvinte are propoziția: Bunica face o plăcintă mare.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Bunica, face, o, plăcintă, mare. Sunt cinci.",
+   "🥧"
+  ],
+  [
+   "Câte cuvinte are propoziția: Pisica bea lapte din castron.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Pisica, bea, lapte, din, castron. Sunt cinci.",
+   "🥣"
+  ],
+  [
+   "Câte cuvinte are propoziția: Mama și tata merg acasă.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Mama, și, tata, merg, acasă. Sunt cinci.",
+   "🏠"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Vrabia ciugulește semințe. Câte cuvinte?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Vrabia, ciugulește, semințe. Sunt trei.",
+   "🐦"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Mihai are un cățel. Câte cuvinte?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Mihai, are, un, cățel. Sunt patru.",
+   "🐶"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Broasca sare în lac. Câte cuvinte?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Broasca, sare, în, lac. Sunt patru.",
+   "🐸"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Bunica tricotează un fular. Câte cuvinte?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Bunica, tricotează, un, fular. Sunt patru.",
+   "🧣"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Copiii se joacă afară. Câte cuvinte?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Copiii, se, joacă, afară. Sunt patru.",
+   "🧒"
+  ],
+  [
+   "Câte jetoane pui pe masă pentru: Veverița strânge alune.",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Numărăm: Veverița, strânge, alune. Sunt trei.",
+   "🐿️"
+  ],
+  [
+   "Câte jetoane pui pe masă pentru: Dan are o bicicletă.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Dan, are, o, bicicletă. Sunt patru.",
+   "🚲"
+  ],
+  [
+   "Câte jetoane pui pe masă pentru: Sora mea desenează flori.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Sora, mea, desenează, flori. Sunt patru.",
+   "🌼"
+  ],
+  [
+   "Câte jetoane pui pe masă pentru: Mă spăl pe mâini.",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Mă, spăl, pe, mâini. Sunt patru.",
+   "🧼"
+  ],
+  [
+   "Care propoziție are trei cuvinte?",
+   "Mărul e dulce.",
+   [
+    "Mărul e dulce și roșu.",
+    "Mărul."
+   ],
+   "„Mărul e dulce” are trei cuvinte.",
+   "🍎"
+  ],
+  [
+   "Care propoziție are patru cuvinte?",
+   "Ana are o păpușă.",
+   [
+    "Ana are păpuși.",
+    "Ana."
+   ],
+   "„Ana are o păpușă” are patru cuvinte.",
+   "🪆"
+  ],
+  [
+   "Care propoziție are două cuvinte?",
+   "Copiii cântă.",
+   [
+    "Copiii cântă frumos la serbare.",
+    "Copiii cântă la serbare."
+   ],
+   "„Copiii cântă” are două cuvinte.",
+   "🎤"
+  ],
+  [
+   "Care propoziție are trei cuvinte?",
+   "Ursul mănâncă miere.",
+   [
+    "Ursul mănâncă.",
+    "Ursul mănâncă multă miere dulce."
+   ],
+   "„Ursul mănâncă miere” are trei cuvinte.",
+   "🍯"
+  ],
+  [
+   "Care propoziție are patru cuvinte?",
+   "Pisica doarme pe canapea.",
+   [
+    "Pisica doarme.",
+    "Pisica doarme mult."
+   ],
+   "„Pisica doarme pe canapea” are patru cuvinte.",
+   "🛋️"
+  ],
+  [
+   "Care este primul cuvânt din: Mama citește o carte.",
+   "Mama",
+   [
+    "citește",
+    "o"
+   ],
+   "Primul cuvânt este Mama.",
+   "📖"
+  ],
+  [
+   "Care este primul cuvânt din: Peștele înoată în lac.",
+   "Peștele",
+   [
+    "înoată",
+    "în"
+   ],
+   "Primul cuvânt este Peștele.",
+   "🐟"
+  ],
+  [
+   "Care este primul cuvânt din: Copiii merg la școală.",
+   "Copiii",
+   [
+    "merg",
+    "la"
+   ],
+   "Primul cuvânt este Copiii.",
+   "🏫"
+  ],
+  [
+   "Care este o propoziție?",
+   "Bunica face o plăcintă.",
+   [
+    "bunica plăcintă",
+    "o plăcintă"
+   ],
+   "Propoziția spune cine și ce face.",
+   "🥧"
+  ],
+  [
+   "Care este o propoziție?",
+   "Câinele păzește casa.",
+   [
+    "câinele casa",
+    "păzește"
+   ],
+   "Spune ceva întreg, cu înțeles.",
+   "🐕"
+  ],
+  [
+   "Care NU este o propoziție?",
+   "masă copac minge",
+   [
+    "Mingea sare.",
+    "Copacul crește."
+   ],
+   "Cuvintele puse așa nu au înțeles.",
+   "🤔"
+  ],
+  [
+   "Ce cuvânt lipsește? Mama citește o ___.",
+   "carte",
+   [
+    "lingură",
+    "pernă"
+   ],
+   "Mama citește o carte.",
+   "📖"
+  ],
+  [
+   "Ce cuvânt lipsește? Vaca paște ___.",
+   "iarbă",
+   [
+    "pâine",
+    "pește"
+   ],
+   "Vaca paște iarbă.",
+   "🐄"
+  ],
+  [
+   "Ce cuvânt lipsește? Ursul doarme în ___.",
+   "bârlog",
+   [
+    "cuib",
+    "acvariu"
+   ],
+   "Ursul doarme în bârlog.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt lipsește? Copiii merg la ___.",
+   "școală",
+   [
+    "nor",
+    "lingură"
+   ],
+   "Copiii merg la școală.",
+   "🏫"
+  ],
+  [
+   "Cuvântul „o” din „Ana are o pisică” se numără?",
+   "da",
+   [
+    "nu"
+   ],
+   "Și cuvintele mici se numără.",
+   "👏"
+  ],
+  [
+   "Fiecare cuvânt din propoziție are locul lui.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cuvintele stau în ordine.",
+   "💬"
+  ],
+  [
+   "O propoziție poate avea un singur cuvânt, ca „Plouă.”",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Plouă. spune ceva întreg.",
+   "🌧️"
+  ],
+  [
+   "„Un o pe” este o propoziție.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu are înțeles.",
+   "🤔"
+  ],
+  [
+   "Câinele latră. Mai adaug cuvântul „tare”. Câte cuvinte sunt acum?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Erau două, plus încă unul: trei.",
+   "🐕"
+  ],
+  [
+   "Mama cântă. Mai adaug cuvântul „frumos”. Câte cuvinte sunt acum?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Erau două, plus încă unul: trei.",
+   "🎵"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte cuvinte are propoziția: Eu și Ana ne jucăm.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Eu, și, Ana, ne, jucăm. Sunt cinci.",
+   "👭"
+  ],
+  [
+   "Câte cuvinte are propoziția: Copiii fac un om de zăpadă.",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Numărăm: Copiii, fac, un, om, de, zăpadă. Sunt șase.",
+   "⛄"
+  ],
+  [
+   "Câte cuvinte are propoziția: Bunica îmi citește o poveste.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Bunica, îmi, citește, o, poveste. Sunt cinci.",
+   "📖"
+  ],
+  [
+   "Câte cuvinte are propoziția: Pe masă sunt trei mere.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Pe, masă, sunt, trei, mere. Sunt cinci.",
+   "🍎"
+  ],
+  [
+   "Câte cuvinte are propoziția: Cățelul meu are o minge roșie.",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Numărăm: Cățelul, meu, are, o, minge, roșie. Sunt șase.",
+   "🐶"
+  ],
+  [
+   "Câte cuvinte are propoziția: Tata și Dan merg la pescuit.",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Numărăm: Tata, și, Dan, merg, la, pescuit. Sunt șase.",
+   "🎣"
+  ],
+  [
+   "Câte cuvinte are propoziția: Mara își pune geaca și căciula.",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Numărăm: Mara, își, pune, geaca, și, căciula. Sunt șase.",
+   "🧥"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ursul doarme toată iarna în bârlog.",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Numărăm: Ursul, doarme, toată, iarna, în, bârlog. Sunt șase.",
+   "🐻"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ana și Ioana desenează un soare.",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Numărăm: Ana, și, Ioana, desenează, un, soare. Sunt șase.",
+   "☀️"
+  ],
+  [
+   "Câte cuvinte are propoziția: În parc sunt multe flori.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: În, parc, sunt, multe, flori. Sunt cinci.",
+   "🌷"
+  ],
+  [
+   "Câte cuvinte are propoziția: Eu am un cățel alb.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Eu, am, un, cățel, alb. Sunt cinci.",
+   "🐕"
+  ],
+  [
+   "Câte cuvinte are propoziția: Mihai citește o carte nouă.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Mihai, citește, o, carte, nouă. Sunt cinci.",
+   "📕"
+  ],
+  [
+   "Câte cuvinte are propoziția: Fluturele zboară din floare în floare.",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Numărăm: Fluturele, zboară, din, floare, în, floare. Sunt șase.",
+   "🦋"
+  ],
+  [
+   "Câte cuvinte are propoziția: Mama pune masa la prânz.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Mama, pune, masa, la, prânz. Sunt cinci.",
+   "🍽️"
+  ],
+  [
+   "Câte cuvinte are propoziția: Pasărea își face un cuib.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Pasărea, își, face, un, cuib. Sunt cinci.",
+   "🪺"
+  ],
+  [
+   "Câte cuvinte are propoziția: Bunicul plantează un pom în grădină.",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Numărăm: Bunicul, plantează, un, pom, în, grădină. Sunt șase.",
+   "🌳"
+  ],
+  [
+   "Câte cuvinte are propoziția: Azi merg la bunica mea.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Azi, merg, la, bunica, mea. Sunt cinci.",
+   "👵"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ploaia udă florile din grădină.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Ploaia, udă, florile, din, grădină. Sunt cinci.",
+   "🌧️"
+  ],
+  [
+   "Câte cuvinte are propoziția: Ionuț are doi frați mai mari.",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Numărăm: Ionuț, are, doi, frați, mai, mari. Sunt șase.",
+   "👦"
+  ],
+  [
+   "Câte cuvinte are propoziția: Toamna cad frunzele din copaci.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Toamna, cad, frunzele, din, copaci. Sunt cinci.",
+   "🍂"
+  ],
+  [
+   "Câte cuvinte are propoziția: Noi mergem la școală dimineața.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Noi, mergem, la, școală, dimineața. Sunt cinci.",
+   "🎒"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Pisica stă sub masă. Câte cuvinte?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Pisica, stă, sub, masă. Sunt patru.",
+   "🐱"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Am o bicicletă roșie. Câte cuvinte?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Numărăm: Am, o, bicicletă, roșie. Sunt patru.",
+   "🚲"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Tata îmi face o sanie. Câte cuvinte?",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Tata, îmi, face, o, sanie. Sunt cinci.",
+   "🛷"
+  ],
+  [
+   "Bate din palme la fiecare cuvânt: Vulpea are o coadă lungă. Câte cuvinte?",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Vulpea, are, o, coadă, lungă. Sunt cinci.",
+   "🦊"
+  ],
+  [
+   "Câte jetoane pui pe masă pentru: Rândunelele pleacă în țările calde.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Rândunelele, pleacă, în, țările, calde. Sunt cinci.",
+   "🐦"
+  ],
+  [
+   "Câte jetoane pui pe masă pentru: Soarele răsare în fiecare dimineață.",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Numărăm: Soarele, răsare, în, fiecare, dimineață. Sunt cinci.",
+   "🌅"
+  ],
+  [
+   "Câte jetoane pui pe masă pentru: Lia și mama fac o prăjitură.",
+   "șase",
+   [
+    "cinci",
+    "șapte"
+   ],
+   "Numărăm: Lia, și, mama, fac, o, prăjitură. Sunt șase.",
+   "🎂"
+  ],
+  [
+   "Care propoziție are cele mai multe cuvinte?",
+   "Copiii se joacă în parc.",
+   [
+    "Copiii se joacă.",
+    "Copiii râd."
+   ],
+   "„Copiii se joacă în parc” are cinci cuvinte.",
+   "🧒"
+  ],
+  [
+   "Care propoziție are cele mai multe cuvinte?",
+   "Ana are o pisică albă.",
+   [
+    "Ana are o pisică.",
+    "Ana are pisici."
+   ],
+   "„Ana are o pisică albă” are cinci cuvinte.",
+   "🐱"
+  ],
+  [
+   "Care propoziție are cele mai multe cuvinte?",
+   "Bunica face o plăcintă cu mere.",
+   [
+    "Bunica face plăcinte.",
+    "Bunica gătește."
+   ],
+   "„Bunica face o plăcintă cu mere” are șase cuvinte.",
+   "🥧"
+  ],
+  [
+   "Care propoziție are cele mai multe cuvinte?",
+   "Peștișorul înoată în acvariu.",
+   [
+    "Peștișorul înoată.",
+    "Plouă."
+   ],
+   "„Peștișorul înoată în acvariu” are patru cuvinte.",
+   "🐟"
+  ],
+  [
+   "Care propoziție are cinci cuvinte?",
+   "Mama mea face o supă.",
+   [
+    "Mama face supă.",
+    "Mama face o supă."
+   ],
+   "„Mama mea face o supă” are cinci cuvinte.",
+   "🍲"
+  ],
+  [
+   "Care propoziție are șase cuvinte?",
+   "Dan și Radu joacă în curte.",
+   [
+    "Dan joacă fotbal.",
+    "Dan și Radu joacă fotbal."
+   ],
+   "„Dan și Radu joacă în curte” are șase cuvinte.",
+   "⚽"
+  ],
+  [
+   "Care propoziție are patru cuvinte?",
+   "Afară ninge foarte frumos.",
+   [
+    "Afară ninge.",
+    "Afară ninge foarte frumos azi."
+   ],
+   "„Afară ninge foarte frumos” are patru cuvinte.",
+   "❄️"
+  ],
+  [
+   "Care propoziție are cinci cuvinte?",
+   "Vrabia ciugulește semințe din palmă.",
+   [
+    "Vrabia ciugulește.",
+    "Vrabia ciugulește semințe."
+   ],
+   "„Vrabia ciugulește semințe din palmă” are cinci cuvinte.",
+   "🐦"
+  ],
+  [
+   "Pisica bea lapte. Mai adaug cuvântul „cald”. Câte cuvinte sunt acum?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Erau trei, plus încă unul: patru.",
+   "🥛"
+  ],
+  [
+   "Ana are o minge. Mai adaug cuvântul „mare”. Câte cuvinte sunt acum?",
+   "cinci",
+   [
+    "patru",
+    "șase"
+   ],
+   "Erau patru, plus încă unul: cinci.",
+   "⚽"
+  ],
+  [
+   "Copiii cântă. Mai adaug cuvântul „frumos”. Câte cuvinte sunt acum?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Erau două, plus încă unul: trei.",
+   "🎤"
+  ],
+  [
+   "Bunicul citește ziarul. Mai adaug cuvântul „dimineața”. Câte cuvinte sunt acum?",
+   "patru",
+   [
+    "trei",
+    "cinci"
+   ],
+   "Erau trei, plus încă unul: patru.",
+   "📰"
+  ],
+  [
+   "Iepurele sare. Mai adaug cuvântul „sus”. Câte cuvinte sunt acum?",
+   "trei",
+   [
+    "două",
+    "patru"
+   ],
+   "Erau două, plus încă unul: trei.",
+   "🐇"
+  ],
+  [
+   "Ana are o pisică. Scoți cuvântul „o”. Câte cuvinte rămân?",
+   "trei",
+   [
+    "patru",
+    "două"
+   ],
+   "Ana are pisică: trei cuvinte.",
+   "🐱"
+  ],
+  [
+   "Pisica doarme pe pernă. Scoți „pe pernă”. Câte cuvinte rămân?",
+   "două",
+   [
+    "trei",
+    "patru"
+   ],
+   "Pisica doarme: două cuvinte.",
+   "🐱"
+  ],
+  [
+   "Ai pus 4 jetoane. Care propoziție ai auzit?",
+   "Ana are o minge.",
+   [
+    "Ana are mingi.",
+    "Ana are o minge mare."
+   ],
+   "Ana, are, o, minge: patru.",
+   "🧩"
+  ],
+  [
+   "Ai pus 3 jetoane. Care propoziție ai auzit?",
+   "Dan citește povești.",
+   [
+    "Dan citește.",
+    "Dan citește o poveste."
+   ],
+   "Dan, citește, povești: trei.",
+   "🧩"
+  ],
+  [
+   "Ai pus 2 jetoane. Care propoziție ai auzit?",
+   "Soarele strălucește.",
+   [
+    "Soarele strălucește tare.",
+    "Plouă."
+   ],
+   "Soarele, strălucește: două.",
+   "🧩"
+  ],
+  [
+   "Ce cuvânt lipsește ca să aibă înțeles? Pisica ___ lapte.",
+   "bea",
+   [
+    "latră",
+    "zboară"
+   ],
+   "Pisica bea lapte.",
+   "🥛"
+  ],
+  [
+   "Ce cuvânt lipsește ca să aibă înțeles? ___ cântă în copac.",
+   "Pasărea",
+   [
+    "Peștele",
+    "Scaunul"
+   ],
+   "Pasărea cântă în copac.",
+   "🐦"
+  ],
+  [
+   "Ce cuvânt lipsește ca să aibă înțeles? Copiii se dau cu ___.",
+   "sania",
+   [
+    "lingura",
+    "perna"
+   ],
+   "Copiii se dau cu sania.",
+   "🛷"
+  ],
+  [
+   "Care NU este o propoziție?",
+   "pe în la",
+   [
+    "Plouă.",
+    "Mama zâmbește."
+   ],
+   "Cuvintele pe, în, la singure nu au înțeles.",
+   "🤔"
+  ],
+  [
+   "Care NU este o propoziție?",
+   "mere pere prune",
+   [
+    "Merele sunt coapte.",
+    "Ana mănâncă pere."
+   ],
+   "O listă de cuvinte nu e propoziție.",
+   "🍎"
+  ],
+  [
+   "Care propoziție are tot atâtea cuvinte cât „Pisica bea lapte”?",
+   "Ana citește povești.",
+   [
+    "Ana citește.",
+    "Ana citește o poveste."
+   ],
+   "Amândouă au trei cuvinte.",
+   "🐱"
+  ],
+  [
+   "Care propoziție are tot atâtea cuvinte cât „Câinele latră”?",
+   "Mama gătește.",
+   [
+    "Mama gătește supă.",
+    "Plouă."
+   ],
+   "Amândouă au două cuvinte.",
+   "🐶"
+  ],
+  [
+   "„Plouă.” are un singur cuvânt și este o propoziție.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Spune ceva cu înțeles.",
+   "🌧️"
+  ],
+  [
+   "„Ana are o pisică” are trei cuvinte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ana, are, o, pisică: patru.",
+   "🐱"
+  ],
+  [
+   "„Copiii merg la școală” are patru cuvinte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Copiii, merg, la, școală: patru.",
+   "🏫"
+  ]
+ ]
+}
