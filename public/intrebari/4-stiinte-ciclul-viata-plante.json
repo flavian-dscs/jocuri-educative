@@ -1,0 +1,1577 @@
+{
+ "id": "4-stiinte-ciclul-viata-plante",
+ "titlu": "Ciclul de viață al plantelor: sămânță, încolțire, plantulă, plantă, sămânță",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce înseamnă cuvântul „ciclu”?",
+   "cerc, roată",
+   [
+    "linie dreaptă",
+    "scară care urcă",
+    "drum fără întoarcere"
+   ],
+   "Ciclul de viață se desenează ca un cerc.",
+   "🔄"
+  ],
+  [
+   "Cu ce începe ciclul de viață al unei plante?",
+   "cu sămânța",
+   [
+    "cu fructul copt",
+    "cu floarea deschisă",
+    "cu frunza căzută"
+   ],
+   "Totul începe cu sămânța.",
+   "🌱"
+  ],
+  [
+   "Ce fixează planta în sol și ia apa?",
+   "rădăcina",
+   [
+    "tulpina",
+    "frunza",
+    "floarea"
+   ],
+   "Rădăcina fixează planta și ia apa."
+  ],
+  [
+   "Ce susține planta și duce apa spre frunze?",
+   "tulpina",
+   [
+    "rădăcina",
+    "floarea",
+    "sămânța"
+   ],
+   "Tulpina susține planta."
+  ],
+  [
+   "Unde își face planta hrana?",
+   "în frunze, la lumină",
+   [
+    "în rădăcină, la întuneric",
+    "în flori, noaptea",
+    "în fruct, iarna"
+   ],
+   "Frunzele fac hrana plantei.",
+   "🍃"
+  ],
+  [
+   "Din ce se formează fructul?",
+   "din floare",
+   [
+    "din rădăcină",
+    "din frunză",
+    "din tulpină"
+   ],
+   "După polenizare, floarea devine fruct."
+  ],
+  [
+   "Ce apără fructul?",
+   "semințele",
+   [
+    "rădăcinile",
+    "frunzele",
+    "tulpina"
+   ],
+   "Semințele stau în fruct."
+  ],
+  [
+   "De ce are nevoie o plantă ca să trăiască?",
+   "lumină, apă, aer, căldură, sol bun",
+   [
+    "doar întuneric și frig",
+    "doar zăpadă și vânt",
+    "doar un ghiveci frumos"
+   ],
+   "Toate acestea o ajută să crească."
+  ],
+  [
+   "Cum se numește plantuța din interiorul seminței?",
+   "germene",
+   [
+    "polen",
+    "bulb",
+    "tubercul"
+   ],
+   "Germenele are rădăciniță, tulpiniță și frunzulițe."
+  ],
+  [
+   "Ce are germenele?",
+   "rădăciniță, tulpiniță și frunzulițe",
+   [
+    "flori, fructe și semințe",
+    "petale și polen",
+    "doar o coajă tare"
+   ],
+   "Plantuța e gata să crească."
+  ],
+  [
+   "Ce găsim în cele două jumătăți ale boabei de fasole?",
+   "hrană de rezervă",
+   [
+    "polen galben",
+    "apă de ploaie",
+    "aer cald"
+   ],
+   "Germenele se hrănește din ea la început.",
+   "🫘"
+  ],
+  [
+   "Ce rol are coaja seminței?",
+   "apără sămânța de lovituri și uscăciune",
+   [
+    "face hrana plantei",
+    "atrage albinele",
+    "ia apa din sol"
+   ],
+   "Coaja apără germenele."
+  ],
+  [
+   "Cum se mai numește încolțirea?",
+   "germinație",
+   [
+    "polenizare",
+    "metamorfoză",
+    "ecloziune"
+   ],
+   "Încolțirea = germinație."
+  ],
+  [
+   "De ce are nevoie sămânța ca să încolțească?",
+   "apă, căldură potrivită și aer",
+   [
+    "lumină puternică și frig",
+    "doar zăpadă",
+    "doar întuneric și secetă"
+   ],
+   "Dacă lipsește unul, sămânța așteaptă."
+  ],
+  [
+   "Ce iese prima din sămânța care încolțește?",
+   "rădăcinița",
+   [
+    "frunza",
+    "floarea",
+    "fructul"
+   ],
+   "Întâi iese rădăcinița."
+  ],
+  [
+   "În ce direcție crește mereu rădăcinița?",
+   "în jos",
+   [
+    "în sus",
+    "spre dreapta",
+    "în cerc"
+   ],
+   "Rădăcinița crește în jos."
+  ],
+  [
+   "Ce apar pe rădăciniță, ca să ia apa?",
+   "perișori fini",
+   [
+    "petale mici",
+    "spini tari",
+    "frunzulițe verzi"
+   ],
+   "Perișorii absorb apa."
+  ],
+  [
+   "Cum iese tulpinița din pământ?",
+   "îndoită, ca un cârlig",
+   [
+    "dreaptă, ca o săgeată",
+    "cu floarea înainte",
+    "cu rădăcina în sus"
+   ],
+   "Așa nu se rănește."
+  ],
+  [
+   "Cum se numește planta tânără, cu primele frunze?",
+   "plantulă",
+   [
+    "sămânță",
+    "floare",
+    "fruct"
+   ],
+   "Plantula are rădăcină, tulpiniță și primele frunze.",
+   "🌱"
+  ],
+  [
+   "Ce face o plantă matură?",
+   "flori",
+   [
+    "doar semințe în pământ",
+    "doar rădăcini",
+    "nimic"
+   ],
+   "Planta matură înflorește.",
+   "🌼"
+  ],
+  [
+   "Cum se numește praful fin, de obicei galben, din flori?",
+   "polen",
+   [
+    "nectar",
+    "germene",
+    "nisip"
+   ],
+   "Polenul este în flori."
+  ],
+  [
+   "Cum se numește purtarea polenului de la o floare la alta?",
+   "polenizare",
+   [
+    "germinație",
+    "încolțire",
+    "metamorfoză"
+   ],
+   "Polenizarea duce polenul.",
+   "🐝"
+  ],
+  [
+   "Cine duce polenul la flori de măr?",
+   "albinele și alte insecte",
+   [
+    "vântul de iarnă",
+    "peștii",
+    "ploaia"
+   ],
+   "Insectele polenizează mărul.",
+   "🐝"
+  ],
+  [
+   "Cine duce polenul la porumb și grâu?",
+   "vântul",
+   [
+    "albinele",
+    "fluturii",
+    "păsările"
+   ],
+   "Florile lor sunt mici, fără petale colorate.",
+   "🌾"
+  ],
+  [
+   "Ce se întâmplă cu petalele după polenizare?",
+   "se ofilesc și cad",
+   [
+    "cresc și mai mari",
+    "se fac fructe",
+    "devin semințe"
+   ],
+   "Apoi partea din mijloc devine fruct."
+  ],
+  [
+   "Care este fructul fasolei?",
+   "păstaia",
+   [
+    "boaba",
+    "floarea",
+    "frunza"
+   ],
+   "Boabele din păstaie sunt semințele.",
+   "🫘"
+  ],
+  [
+   "Care sunt semințele mărului?",
+   "sâmburii",
+   [
+    "coaja",
+    "codița",
+    "miezul dulce"
+   ],
+   "Sâmburii din măr sunt semințe.",
+   "🍎"
+  ],
+  [
+   "Ce fel de fruct este mărul?",
+   "cărnos",
+   [
+    "uscat",
+    "tare ca piatra",
+    "fără semințe"
+   ],
+   "Mărul e zemos și cărnos.",
+   "🍎"
+  ],
+  [
+   "Ce fel de fruct este ghinda?",
+   "uscat",
+   [
+    "cărnos",
+    "zemos",
+    "moale"
+   ],
+   "Ghinda e un fruct uscat.",
+   "🌰"
+  ],
+  [
+   "Care fruct este cărnos?",
+   "cireașa",
+   [
+    "ghinda",
+    "păstaia uscată",
+    "alunele"
+   ],
+   "Cireașa e zemoasă.",
+   "🍒"
+  ],
+  [
+   "Ce semințe poartă vântul cu parașute de perișori?",
+   "semințele de păpădie",
+   [
+    "semințele de fasole",
+    "sâmburii de cireșe",
+    "ghindele"
+   ],
+   "Păpădia are parașute.",
+   "🌬️"
+  ],
+  [
+   "Ce fructe se rotesc ca un elicopter?",
+   "fructele arțarului",
+   [
+    "fructele mărului",
+    "păstăile de fasole",
+    "boabele de grâu"
+   ],
+   "Au aripioare."
+  ],
+  [
+   "Care plantă se agață cu cârlige de blana animalelor?",
+   "scaiul",
+   [
+    "păpădia",
+    "arțarul",
+    "mărul"
+   ],
+   "Scaiul are cârlige."
+  ],
+  [
+   "Ce animal ascunde ghinde, iar cele uitate încolțesc?",
+   "veverița",
+   [
+    "vaca",
+    "albina",
+    "fluturele"
+   ],
+   "Ghindele uitate devin stejari.",
+   "🐿️"
+  ],
+  [
+   "În ce anotimp semănăm, de obicei?",
+   "primăvara",
+   [
+    "iarna",
+    "doar noaptea",
+    "niciodată"
+   ],
+   "Pământul se încălzește și e umed."
+  ],
+  [
+   "De ce nu încolțesc semințele iarna?",
+   "pământul e înghețat",
+   [
+    "e prea multă lumină",
+    "nu sunt albine",
+    "e prea cald"
+   ],
+   "Sămânța are nevoie de căldură."
+  ],
+  [
+   "Ce se întâmplă cu sămânța ținută sub apă?",
+   "putrezește",
+   [
+    "crește mai repede",
+    "înflorește",
+    "devine fruct"
+   ],
+   "Nu primește aer."
+  ],
+  [
+   "Roșia este, pentru botanist,...",
+   "fruct",
+   [
+    "frunză",
+    "rădăcină",
+    "tulpină"
+   ],
+   "S-a format din floare și are semințe.",
+   "🍅"
+  ],
+  [
+   "Cine este botanistul?",
+   "cercetătorul plantelor",
+   [
+    "grădinarul de la parc",
+    "vânzătorul de flori",
+    "bucătarul"
+   ],
+   "Botanistul studiază plantele."
+  ],
+  [
+   "Câte ani trăiește fasolea?",
+   "un singur an",
+   [
+    "zeci de ani",
+    "sute de ani",
+    "o singură zi"
+   ],
+   "Fasolea trece prin ciclu într-un an."
+  ],
+  [
+   "Câți ani trăiește un măr?",
+   "zeci de ani",
+   [
+    "o singură săptămână",
+    "doar o lună",
+    "un singur an"
+   ],
+   "Mărul face flori în fiecare an.",
+   "🌳"
+  ],
+  [
+   "Ce punem fasolea să încolțească în experiment?",
+   "pe vată umedă, într-un pahar",
+   [
+    "în apă până sus, în frigider",
+    "în nisip uscat, la întuneric",
+    "pe un raft, fără apă"
+   ],
+   "Vata trebuie umedă, nu înecată."
+  ],
+  [
+   "Gustăm semințe sau plante necunoscute?",
+   "nu",
+   [
+    "da"
+   ],
+   "Siguranța înainte de toate."
+  ],
+  [
+   "După ce lucrăm cu pământul, ne spălăm pe mâini?",
+   "da",
+   [
+    "nu"
+   ],
+   "Este o regulă de igienă."
+  ],
+  [
+   "Semințele au toate aceeași mărime?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ghinda e mare, bobul de grâu e mic."
+  ],
+  [
+   "Ce au în comun toate semințele?",
+   "coajă, hrană de rezervă și germene",
+   [
+    "aceeași mărime",
+    "aceeași culoare",
+    "aceeași formă"
+   ],
+   "Toate au aceste trei părți."
+  ],
+  [
+   "Ce măsurăm cu rigla în jurnalul fasolei?",
+   "lungimea rădăciniței",
+   [
+    "greutatea paharului",
+    "culoarea vatei",
+    "numărul de zile"
+   ],
+   "Notăm ce vedem.",
+   "📏"
+  ],
+  [
+   "Unde mutăm plantula când apar frunzele?",
+   "în ghiveci cu pământ, la lumină",
+   [
+    "în frigider, la rece",
+    "într-un sertar întunecat",
+    "înapoi în apă"
+   ],
+   "Plantula are nevoie de lumină."
+  ],
+  [
+   "Ce poartă apa?",
+   "semințele care plutesc",
+   [
+    "semințele care se agață",
+    "semințele grele, sub pământ",
+    "semințele veverițelor"
+   ],
+   "Apa duce semințele plutitoare."
+  ],
+  [
+   "Cine răspândește semințe când seamănă grădina?",
+   "oamenii",
+   [
+    "veverițele",
+    "albinele",
+    "vântul de iarnă"
+   ],
+   "Oamenii seamănă câmpuri și grădini."
+  ],
+  [
+   "Ce se formează în fruct?",
+   "semințele",
+   [
+    "rădăcinile",
+    "frunzele",
+    "petalele"
+   ],
+   "Fructul apără semințele."
+  ],
+  [
+   "Planta matură face flori. Ce urmează după flori?",
+   "fructul cu semințe",
+   [
+    "sămânța fără fruct",
+    "rădăcina nouă",
+    "încolțirea"
+   ],
+   "Florile devin fructe cu semințe."
+  ]
+ ],
+ "normal": [
+  [
+   "Ordonează etapele ciclului: plantulă, sămânță, plantă cu flori, încolțire. Ce vine după sămânță?",
+   "încolțirea",
+   [
+    "plantula",
+    "planta cu flori",
+    "fructul"
+   ],
+   "Sămânța încolțește, apoi apare plantula."
+  ],
+  [
+   "Ce vine după plantulă în ciclul de viață?",
+   "planta matură cu flori",
+   [
+    "sămânța din care a crescut",
+    "încolțirea",
+    "germenele"
+   ],
+   "Plantula crește și devine plantă matură."
+  ],
+  [
+   "Ce vine după planta cu flori?",
+   "fructul cu semințe",
+   [
+    "plantula",
+    "încolțirea",
+    "germenele"
+   ],
+   "Florile se transformă în fructe."
+  ],
+  [
+   "Ce vine după fructul cu semințe?",
+   "semințele pot da plante noi",
+   [
+    "planta moare și nu mai are urmași",
+    "ciclul se oprește",
+    "apare iar floarea"
+   ],
+   "Ciclul se închide și începe din nou."
+  ],
+  [
+   "De ce desenăm ciclul de viață ca un cerc?",
+   "pornește de la sămânță și ajunge tot la semințe",
+   [
+    "pentru că plantele sunt rotunde",
+    "pentru că e mai ușor de colorat un cerc pe foaie",
+    "pentru că florile sunt rotunde"
+   ],
+   "Apoi ciclul se reia."
+  ],
+  [
+   "Ce lipsește: sămânță → încolțire → ___ → plantă cu flori → fruct cu semințe",
+   "plantulă",
+   [
+    "polen",
+    "germene",
+    "bulb"
+   ],
+   "Plantula vine după încolțire."
+  ],
+  [
+   "Ce lipsește: sămânță → ___ → plantulă → plantă cu flori",
+   "încolțire",
+   [
+    "polenizare",
+    "fruct",
+    "ofilire"
+   ],
+   "Sămânța încolțește."
+  ],
+  [
+   "Lumina e necesară sămânței ca să încolțească?",
+   "nu la început, abia când apar frunzele",
+   [
+    "da, sămânța nu încolțește deloc la întuneric",
+    "da, mai mult decât apa",
+    "doar noaptea"
+   ],
+   "Multe semințe încolțesc sub pământ."
+  ],
+  [
+   "Din ce se hrănește sămânța când încolțește în întuneric?",
+   "din hrana ei de rezervă",
+   [
+    "din lumina puternică a soarelui",
+    "din frunzele ei",
+    "din polen"
+   ],
+   "Hrana e în jumătățile boabei."
+  ],
+  [
+   "Ce se întâmplă cu jumătățile boabei de fasole când plantula crește?",
+   "se zbârcesc și cad",
+   [
+    "devin flori",
+    "devin rădăcini",
+    "cresc și se fac fructe"
+   ],
+   "Hrana lor s-a terminat."
+  ],
+  [
+   "De ce iese tulpinița îndoită ca un cârlig?",
+   "ca să nu se rănească",
+   [
+    "ca să prindă insecte",
+    "ca să ia apa",
+    "ca să se ascundă"
+   ],
+   "Așa iese ușor din pământ."
+  ],
+  [
+   "Ce face sămânța mai întâi la încolțire?",
+   "bea apă și se umflă",
+   [
+    "face flori",
+    "cade de pe plantă",
+    "se usucă de tot, la soare"
+   ],
+   "Apoi coaja crapă."
+  ],
+  [
+   "Ce urmează după ce coaja seminței crapă?",
+   "iese rădăcinița",
+   [
+    "iese floarea cea mare",
+    "iese fructul",
+    "cade frunza"
+   ],
+   "Rădăcinița iese prima."
+  ],
+  [
+   "Ce face plantula după ce hrana din boabă se termină?",
+   "își face hrana în frunze, la lumină",
+   [
+    "ia hrana din polenul altor flori",
+    "nu mai crește",
+    "mănâncă alte semințe"
+   ],
+   "Frunzele fac hrana."
+  ],
+  [
+   "Ce atrage insectele la flori?",
+   "petalele colorate și mirosul plăcut",
+   [
+    "rădăcinile lungi",
+    "tulpina groasă și înaltă a plantei",
+    "frunzele uscate"
+   ],
+   "Insectele vin la flori și duc polenul."
+  ],
+  [
+   "De ce florile de porumb nu au petale colorate?",
+   "polenul lor e purtat de vânt",
+   [
+    "sunt deja ofilite de soare și vânt",
+    "sunt fructe",
+    "nu au polen"
+   ],
+   "Vântul nu are nevoie de culori."
+  ],
+  [
+   "Ce parte a florii devine fruct?",
+   "partea din mijloc",
+   [
+    "petalele",
+    "frunzele de sub floare",
+    "codița"
+   ],
+   "Partea din mijloc se mărește."
+  ],
+  [
+   "Care e un fruct uscat?",
+   "arahidele",
+   [
+    "strugurele",
+    "cireașa",
+    "mărul"
+   ],
+   "Arahidele sunt fructe uscate.",
+   "🥜"
+  ],
+  [
+   "Care e un fruct cărnos?",
+   "strugurele",
+   [
+    "ghinda",
+    "păstaia uscată",
+    "arahidele"
+   ],
+   "Strugurele e zemos.",
+   "🍇"
+  ],
+  [
+   "De ce trebuie semințele să ajungă departe de planta-mamă?",
+   "altfel plantele noi cresc înghesuite, la umbră",
+   [
+    "ca să nu le găsească nimeni",
+    "ca să crească mai repede, chiar și iarna",
+    "ca planta-mamă să nu le vadă"
+   ],
+   "Ar avea prea puțină apă și lumină."
+  ],
+  [
+   "Cum ajung semințele de păpădie departe?",
+   "le poartă vântul",
+   [
+    "le poartă albinele",
+    "le îngroapă veverițele",
+    "le aruncă fructul"
+   ],
+   "Au parașute de perișori.",
+   "🌬️"
+  ],
+  [
+   "Cum ajung semințele de cireș departe?",
+   "păsările mănâncă fructele și lasă semințele departe",
+   [
+    "le poartă vântul ca pe niște parașute",
+    "se agață de blană",
+    "plutesc pe râu"
+   ],
+   "Animalele ajută la răspândire.",
+   "🍒"
+  ],
+  [
+   "Cum ajung semințele de scai departe?",
+   "se agață de blana animalelor",
+   [
+    "le duce vântul cu aripioare",
+    "le mănâncă peștii din râu",
+    "le îngroapă oamenii"
+   ],
+   "Scaiul are cârlige."
+  ],
+  [
+   "Cum ajung ghindele departe?",
+   "veverițele le ascund, iar unele sunt uitate",
+   [
+    "vântul le poartă cu parașute",
+    "se agață cu cârlige de blana oilor",
+    "plesnesc singure"
+   ],
+   "Ghindele uitate încolțesc.",
+   "🐿️"
+  ],
+  [
+   "Care fructe își aruncă singure semințele?",
+   "cele care plesnesc când se coc",
+   [
+    "cele care plutesc pe apa râului, departe",
+    "cele mâncate de păsări",
+    "cele agățate de blană"
+   ],
+   "Unele fructe plesnesc."
+  ],
+  [
+   "De ce semănăm primăvara?",
+   "pământul e cald și umed după ploi",
+   [
+    "e cel mai frig",
+    "nu plouă deloc",
+    "semințele nu au nevoie de apă și căldură"
+   ],
+   "Încolțirea cere apă și căldură."
+  ],
+  [
+   "În experimentul cu fasolea, de ce vata trebuie să fie umedă, nu înecată?",
+   "sămânța are nevoie și de aer",
+   [
+    "vata uscată e mai bună",
+    "apa multă face boaba mai mare și mai bună",
+    "nu contează"
+   ],
+   "Sub apă sămânța putrezește."
+  ],
+  [
+   "Unde ținem paharul cu fasole în experiment?",
+   "la cald, cu vata mereu umedă",
+   [
+    "în frigider, cu vata uscată",
+    "în soare fierbinte, fără apă",
+    "în congelator"
+   ],
+   "Căldura și apa ajută încolțirea."
+  ],
+  [
+   "Ce notăm în jurnalul de observație?",
+   "ce vedem, măsurătorile și desene",
+   [
+    "ce am mâncat la prânz",
+    "numele colegilor din clasă",
+    "notele de la școală"
+   ],
+   "Jurnalul urmărește schimbările.",
+   "📔"
+  ],
+  [
+   "Castravetele e fruct sau legumă pentru botanist?",
+   "fruct",
+   [
+    "legumă",
+    "rădăcină",
+    "frunză"
+   ],
+   "S-a format din floare și are semințe.",
+   "🥒"
+  ],
+  [
+   "Ardeiul e fruct pentru botanist pentru că...",
+   "s-a format din floare și are semințe",
+   [
+    "e verde și crește la soare, în grădină",
+    "se mănâncă gătit",
+    "se vinde la piață"
+   ],
+   "Așa definește botanistul fructul.",
+   "🫑"
+  ],
+  [
+   "Care plantă trece prin ciclu într-un singur an?",
+   "floarea-soarelui",
+   [
+    "mărul",
+    "stejarul",
+    "cireșul din livada bunicului"
+   ],
+   "Apoi se usucă.",
+   "🌻"
+  ],
+  [
+   "Care plantă trăiește zeci de ani?",
+   "stejarul",
+   [
+    "fasolea",
+    "floarea-soarelui",
+    "grâul"
+   ],
+   "Stejarul face semințe în fiecare an.",
+   "🌳"
+  ],
+  [
+   "Ce face mărul în fiecare an?",
+   "flori și fructe cu semințe",
+   [
+    "doar rădăcini noi",
+    "nimic, doar doarme mereu",
+    "o singură floare"
+   ],
+   "Mărul trăiește mulți ani."
+  ],
+  [
+   "Ce se întâmplă dacă lipsește căldura?",
+   "sămânța așteaptă și nu încolțește",
+   [
+    "sămânța încolțește mai repede, la rece",
+    "sămânța devine fruct",
+    "sămânța face flori"
+   ],
+   "Toate trei condițiile sunt necesare."
+  ],
+  [
+   "Ce rol au frunzulițele din germene?",
+   "devin primele frunze ale plantei",
+   [
+    "devin petalele colorate ale florii",
+    "devin rădăcini",
+    "devin coaja"
+   ],
+   "Frunzulițele se desfac după încolțire."
+  ],
+  [
+   "Ce face rădăcina plantei mature?",
+   "se ramifică și ia apa din sol",
+   [
+    "face flori",
+    "face polen",
+    "cade toamna, odată cu frunzele"
+   ],
+   "Rădăcinile se ramifică."
+  ],
+  [
+   "Care e ordinea corectă a pașilor încolțirii?",
+   "se umflă, crapă coaja, iese rădăcinița, iese tulpinița",
+   [
+    "iese tulpinița, se umflă, iese rădăcinița",
+    "crapă coaja, apar florile, iese rădăcinița",
+    "iese frunza, apoi rădăcinița"
+   ],
+   "Rădăcinița iese înaintea tulpiniței."
+  ],
+  [
+   "Ce înseamnă „hrană de rezervă”?",
+   "hrana păstrată în sămânță pentru început",
+   [
+    "hrana pe care o aduce omul la plantă",
+    "hrana din frunzele mature",
+    "polenul florii"
+   ],
+   "Germenele o folosește la încolțire."
+  ],
+  [
+   "De ce e importantă polenizarea?",
+   "fără ea nu se formează fructe cu semințe",
+   [
+    "ca florile să miroasă frumos",
+    "ca frunzele să crească",
+    "ca rădăcinile să bea apă"
+   ],
+   "Polenizarea duce la fruct."
+  ],
+  [
+   "Care plantă are polenul dus de insecte?",
+   "cireșul",
+   [
+    "porumbul",
+    "grâul",
+    "bradul"
+   ],
+   "Cireșul are flori colorate."
+  ],
+  [
+   "Ce mai face fructul, pe lângă că apără semințele?",
+   "ajută la răspândirea lor",
+   [
+    "face hrana plantei, la lumină",
+    "ține planta în pământ",
+    "duce apa la frunze"
+   ],
+   "Păsările mănâncă fructele și duc semințele."
+  ],
+  [
+   "Ce plantă crește din sâmburele de măr?",
+   "un măr",
+   [
+    "un păr",
+    "o cireașă",
+    "un stejar"
+   ],
+   "Semințele dau plante de același fel."
+  ],
+  [
+   "Care parte a fasolei mâncăm ca boabe?",
+   "semințele",
+   [
+    "rădăcinile",
+    "florile",
+    "tulpina"
+   ],
+   "Boabele sunt semințele."
+  ],
+  [
+   "Ce se vede la lupă între jumătățile boabei?",
+   "germenele",
+   [
+    "polenul",
+    "un fruct mic",
+    "o floare"
+   ],
+   "Plantuța din sămânță.",
+   "🔍"
+  ],
+  [
+   "Ce face apa pentru sămânță la încolțire?",
+   "o umflă și o ajută să crape coaja",
+   [
+    "o face să putrezească imediat, mereu",
+    "o îngheață",
+    "o face să zboare"
+   ],
+   "Dar nu prea multă, ca să aibă și aer."
+  ],
+  [
+   "Unde încolțesc cele mai multe semințe?",
+   "sub pământ, în întuneric",
+   [
+    "pe frunze, la soare, sus în copac",
+    "în aer",
+    "pe acoperișuri"
+   ],
+   "Folosesc hrana de rezervă."
+  ],
+  [
+   "Ce plantă are fructe cu aripioare?",
+   "arțarul",
+   [
+    "mărul",
+    "fasolea",
+    "păpădia"
+   ],
+   "Fructele arțarului se rotesc."
+  ],
+  [
+   "Ce se întâmplă cu fasolea după ce face păstăi și se coace?",
+   "se usucă, după un an",
+   [
+    "trăiește încă zeci de ani",
+    "devine stejar",
+    "se transformă în măr"
+   ],
+   "E o plantă de un an."
+  ],
+  [
+   "Ce înseamnă că ciclul se reia?",
+   "semințele noi dau plante noi",
+   [
+    "planta se întoarce în sămânță",
+    "florile devin rădăcini",
+    "nu mai crește nimic"
+   ],
+   "Roata se învârte din nou."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce s-ar întâmpla dacă toate semințele ar cădea sub planta-mamă?",
+   "plantele noi ar crește înghesuite, fără destulă lumină și apă",
+   [
+    "plantele noi ar crește mai repede și mai mari decât planta-mamă",
+    "planta-mamă ar deveni mai mare",
+    "semințele nu ar mai încolți niciodată"
+   ],
+   "De aceea semințele se răspândesc."
+  ],
+  [
+   "Ana a pus fasolea în apă până sus și a uitat-o. Boabele au putrezit. De ce?",
+   "sub apă sămânța nu primește aer",
+   [
+    "apa din pahar era mult prea caldă pentru ele",
+    "fasolea nu avea lumină",
+    "boabele erau prea mari"
+   ],
+   "Vata trebuie să fie umedă, nu înecată."
+  ],
+  [
+   "Dan a pus fasolea pe vată uscată. Ce se întâmplă?",
+   "sămânța așteaptă și nu încolțește",
+   [
+    "încolțește mai repede decât pe vata udă",
+    "face flori imediat",
+    "putrezește într-o zi"
+   ],
+   "Îi lipsește apa."
+  ],
+  [
+   "Mara a pus fasolea pe vată umedă, în frigider. Ce se întâmplă?",
+   "nu încolțește, îi lipsește căldura",
+   [
+    "încolțește mai repede, fiindcă e la rece",
+    "face păstăi",
+    "crește ca un brad"
+   ],
+   "Sămânța are nevoie de căldură potrivită."
+  ],
+  [
+   "De ce o sămânță poate încolți în întuneric, dar plantula nu poate trăi mult fără lumină?",
+   "sămânța are hrană de rezervă, plantula își face hrana la lumină",
+   [
+    "sămânța are frunze mari",
+    "plantula nu are rădăcină",
+    "lumina strică sămânța și o face să se usuce mai repede decât plantula"
+   ],
+   "Când hrana de rezervă se termină, frunzele fac hrana."
+  ],
+  [
+   "Care pereche plantă–mod de răspândire e corectă?",
+   "păpădia – vântul",
+   [
+    "scaiul – apa",
+    "arțarul – veverițele",
+    "cireșul – cârligele"
+   ],
+   "Păpădia are parașute."
+  ],
+  [
+   "Care pereche plantă–mod de răspândire e corectă?",
+   "scaiul – blana animalelor",
+   [
+    "păpădia – păsările",
+    "cireșul – vântul",
+    "arțarul – blana animalelor"
+   ],
+   "Scaiul se agață."
+  ],
+  [
+   "Care pereche plantă–polenizare e corectă?",
+   "mărul – insectele",
+   [
+    "porumbul – albinele",
+    "grâul – fluturii",
+    "mărul – vântul"
+   ],
+   "Mărul are flori colorate."
+  ],
+  [
+   "Care pereche plantă–polenizare e corectă?",
+   "porumbul – vântul",
+   [
+    "porumbul – albinele",
+    "cireșul – vântul",
+    "mărul – vântul"
+   ],
+   "Porumbul are flori fără petale colorate."
+  ],
+  [
+   "O plantă are flori mici, verzi, fără miros. Cine îi duce probabil polenul?",
+   "vântul",
+   [
+    "albinele",
+    "fluturii",
+    "bondarii"
+   ],
+   "Florile fără culori nu atrag insecte."
+  ],
+  [
+   "O plantă are flori mari, colorate și parfumate. Cine îi duce probabil polenul?",
+   "insectele",
+   [
+    "vântul",
+    "ploaia",
+    "zăpada care se topește"
+   ],
+   "Culoarea și mirosul atrag insectele."
+  ],
+  [
+   "De ce roșia este fruct, deși o numim legumă la bucătărie?",
+   "s-a format din floare și are semințe",
+   [
+    "crește pe pământ, nu în copac, ca legumele",
+    "e roșie și zemoasă",
+    "se mănâncă în salată"
+   ],
+   "Așa spune botanistul."
+  ],
+  [
+   "Care dintre acestea NU este fruct pentru botanist?",
+   "morcovul",
+   [
+    "roșia",
+    "castravetele",
+    "ardeiul"
+   ],
+   "Morcovul e o rădăcină.",
+   "🥕"
+  ],
+  [
+   "Care dintre acestea NU face parte din germene?",
+   "coaja",
+   [
+    "rădăcinița",
+    "tulpinița",
+    "frunzulițele"
+   ],
+   "Coaja e învelișul seminței."
+  ],
+  [
+   "Care dintre acestea NU e necesară pentru încolțire?",
+   "lumina puternică",
+   [
+    "apa",
+    "căldura potrivită",
+    "aerul"
+   ],
+   "Lumina devine necesară abia pentru frunze."
+  ],
+  [
+   "Care plantă face flori și semințe de multe ori în viață?",
+   "stejarul",
+   [
+    "fasolea",
+    "floarea-soarelui",
+    "grâul"
+   ],
+   "Stejarul trăiește zeci de ani."
+  ],
+  [
+   "De ce fasolea trebuie semănată din nou în fiecare an?",
+   "trăiește un singur an, apoi se usucă",
+   [
+    "nu face niciodată semințe",
+    "semințele ei sunt otrăvitoare pentru plantă",
+    "crește doar iarna"
+   ],
+   "E o plantă de un an."
+  ],
+  [
+   "Ce se întâmplă cu floarea după polenizare?",
+   "petalele cad, iar mijlocul devine fruct",
+   [
+    "devine o rădăcină nouă",
+    "se transformă într-o frunză mare și verde",
+    "rămâne neschimbată mereu"
+   ],
+   "Fructul apără semințele."
+  ],
+  [
+   "Ordonează: fruct cu semințe, polenizare, floare, petalele cad.",
+   "floare, polenizare, petalele cad, fruct cu semințe",
+   [
+    "polenizare, floare, fruct, petalele cad",
+    "fruct, floare, polenizare, petalele cad",
+    "petalele cad, floare, polenizare, fruct"
+   ],
+   "Din floare, după polenizare, se formează fructul."
+  ],
+  [
+   "În ce ordine apar părțile la încolțire?",
+   "rădăcinița, tulpinița, frunzele",
+   [
+    "frunzele, tulpinița, rădăcinița",
+    "tulpinița, frunzele, rădăcinița",
+    "floarea, rădăcinița, frunzele"
+   ],
+   "Întâi rădăcinița."
+  ],
+  [
+   "De ce semințele de păpădie sunt ușoare și au perișori?",
+   "ca să fie purtate de vânt departe",
+   [
+    "ca să se agațe de blana animalelor din pădure",
+    "ca să fie mâncate de pești",
+    "ca să se scufunde în apă"
+   ],
+   "Parașutele zboară cu vântul."
+  ],
+  [
+   "De ce cireșele sunt dulci și colorate?",
+   "atrag păsările, care duc semințele departe",
+   [
+    "atrag vântul, care le poartă departe, peste dealuri",
+    "sperie animalele",
+    "le apără de soare"
+   ],
+   "Fructul ajută la răspândire."
+  ],
+  [
+   "De ce veverița ajută stejarul?",
+   "uită unele ghinde ascunse, care încolțesc",
+   [
+    "mănâncă toate ghindele",
+    "udă stejarul",
+    "polenizează florile stejarului în fiecare primăvară"
+   ],
+   "Ghindele uitate devin stejari."
+  ],
+  [
+   "Bunicul seamănă porumb toamna târziu, în pământ înghețat. Ce se întâmplă?",
+   "semințele nu încolțesc până se încălzește",
+   [
+    "semințele încolțesc imediat, sub zăpadă",
+    "semințele fac flori iarna",
+    "porumbul crește mai mare"
+   ],
+   "Sămânța are nevoie de căldură."
+  ],
+  [
+   "Ce arată jurnalul fasolei după zece zile?",
+   "cum a crescut rădăcinița și au apărut frunzele",
+   [
+    "că boaba a rămas la fel",
+    "că a apărut un fruct",
+    "că vata s-a făcut floare"
+   ],
+   "Notăm și măsurăm schimbările."
+  ],
+  [
+   "De ce mutăm plantula într-un ghiveci la lumină?",
+   "hrana din boabă s-a terminat, iar frunzele au nevoie de lumină",
+   [
+    "ca să nu mai crească",
+    "ca să facă imediat fructe",
+    "ca să putrezească mai repede decât pe vată"
+   ],
+   "Frunzele fac hrana la lumină."
+  ],
+  [
+   "Cum se închide ciclul de viață la fasole?",
+   "boabele din păstăi pot fi semănate din nou",
+   [
+    "păstaia devine iar floare, apoi iar plantulă",
+    "planta devine iar sămânță",
+    "rădăcina devine fruct"
+   ],
+   "Ciclul începe din nou."
+  ],
+  [
+   "Care e diferența dintre ghindă și bobul de grâu?",
+   "mărimea, dar amândouă au coajă, hrană și germene",
+   [
+    "una are germene, cealaltă nu are deloc",
+    "una e fruct cărnos, cealaltă floare",
+    "nu e nicio diferență"
+   ],
+   "Semințele diferă ca mărime."
+  ],
+  [
+   "Ce urmează în ciclu după ce planta matură face flori și e polenizată?",
+   "se formează fructul cu semințe",
+   [
+    "apare o nouă plantulă din floare",
+    "sămânța încolțește",
+    "rădăcinița iese"
+   ],
+   "Fructul se formează din floare."
+  ],
+  [
+   "Ce ar fi greșit în ciclul: sămânță → plantă cu flori → plantulă → fruct?",
+   "plantula trebuie să vină înaintea plantei cu flori",
+   [
+    "fructul trebuie să fie primul",
+    "sămânța trebuie să fie ultima, după fruct",
+    "nimic nu e greșit"
+   ],
+   "Ordinea: sămânță, încolțire, plantulă, plantă cu flori, fruct."
+  ],
+  [
+   "Ce se întâmplă dacă albinele nu vizitează florile de măr?",
+   "se formează mai puține mere",
+   [
+    "merele cresc mai mari",
+    "mărul face mai multe frunze",
+    "merele apar iarna"
+   ],
+   "Fără polenizare nu se formează fruct."
+  ],
+  [
+   "De ce florile de cireș au petale colorate, iar cele de grâu nu?",
+   "cireșul are nevoie de insecte, grâul de vânt",
+   [
+    "cireșul e mai bătrân decât grâul",
+    "grâul crește la umbră",
+    "florile de grâu sunt fructe"
+   ],
+   "Culorile atrag insectele."
+  ],
+  [
+   "Care e o regulă de siguranță în experimentul cu fasole?",
+   "nu gustăm semințele și ne spălăm pe mâini",
+   [
+    "gustăm boabele crude, ca să vedem cum sunt",
+    "nu ne spălăm pe mâini după pământ",
+    "punem paharul pe aragaz"
+   ],
+   "Siguranța înainte de toate."
+  ],
+  [
+   "Care fruct are semințele răspândite de apă?",
+   "unul care plutește",
+   [
+    "unul care se agață de blană",
+    "unul cu parașute",
+    "unul ascuns de veverițe"
+   ],
+   "Apa poartă fructele plutitoare."
+  ],
+  [
+   "Unde stă hrana de rezervă la boaba de fasole?",
+   "în cele două jumătăți ale boabei",
+   [
+    "în coaja subțire care o învelește",
+    "în rădăciniță",
+    "în frunzulițele germenului"
+   ],
+   "Jumătățile sunt pline cu hrană."
+  ],
+  [
+   "Ce rol au perișorii de pe rădăciniță?",
+   "iau apa din sol",
+   [
+    "fac hrana plantei",
+    "atrag insectele",
+    "apără sămânța"
+   ],
+   "Perișorii absorb apa."
+  ],
+  [
+   "De ce un măr bătrân face flori și fructe în fiecare primăvară, iar fasolea nu?",
+   "mărul trăiește mulți ani, fasolea doar unul",
+   [
+    "fasolea nu are flori deloc",
+    "mărul nu are semințe",
+    "e o regulă fără motiv"
+   ],
+   "Ciclul nu durează la fel."
+  ],
+  [
+   "Cine are dreptate? Ion: „Sămânța are nevoie de lumină ca să încolțească.” Ana: „Nu la început.”",
+   "Ana",
+   [
+    "Ion",
+    "amândoi",
+    "niciunul"
+   ],
+   "Multe semințe încolțesc în întuneric."
+  ],
+  [
+   "Ce greșeală e în: „Rădăcinița iese după frunze.”?",
+   "rădăcinița iese prima",
+   [
+    "frunzele nu există încă",
+    "rădăcinița nu există deloc",
+    "nu e nicio greșeală"
+   ],
+   "Întâi iese rădăcinița."
+  ],
+  [
+   "Ce greșeală e în: „Sămânța încolțește mai bine dacă o ținem sub apă.”?",
+   "sub apă sămânța nu are aer și putrezește",
+   [
+    "apa nu contează deloc",
+    "sămânța are nevoie doar de apă",
+    "nu e nicio greșeală, așa e corect"
+   ],
+   "Mai multă apă nu înseamnă mai bine."
+  ],
+  [
+   "Ce greșeală e în: „Grâul e polenizat de albine.”?",
+   "polenul grâului e purtat de vânt",
+   [
+    "grâul nu are flori deloc, deci nici polen",
+    "grâul e polenizat de pești",
+    "nu e nicio greșeală"
+   ],
+   "Florile de grâu sunt mici, fără petale colorate."
+  ],
+  [
+   "Ce face un fruct care plesnește?",
+   "aruncă singur semințele",
+   [
+    "atrage albinele cu miros",
+    "se agață de blană",
+    "plutește pe apă"
+   ],
+   "E un alt mod de răspândire."
+  ],
+  [
+   "O plantă nouă a crescut departe de pădure, pe un câmp. Cum a ajuns sămânța probabil acolo?",
+   "purtată de vânt sau de animale",
+   [
+    "a mers singură pe jos",
+    "a căzut chiar sub planta-mamă, la umbră",
+    "a fost făcută de pământ"
+   ],
+   "Semințele sunt răspândite."
+  ],
+  [
+   "Care dintre acestea arată etapa „plantulă”?",
+   "o fasole cu rădăcină, tulpiniță și primele două frunze",
+   [
+    "o boabă uscată într-un borcan",
+    "o păstaie plină de boabe",
+    "o floare albă de fasole"
+   ],
+   "Plantula e planta tânără."
+  ],
+  [
+   "Care dintre acestea arată etapa „plantă matură”?",
+   "o floarea-soarelui înaltă, cu floare mare",
+   [
+    "o sămânță de floarea-soarelui",
+    "o plantulă mică",
+    "o boabă care se umflă în apă, în pahar"
+   ],
+   "Planta matură face flori."
+  ],
+  [
+   "De ce vrem să ajungă semințele departe și de alte plante, nu doar de planta-mamă?",
+   "ca fiecare plantă nouă să aibă loc, apă și lumină",
+   [
+    "ca să fie singure și triste",
+    "ca să nu le vadă albinele",
+    "ca să crească mai repede iarna"
+   ],
+   "Înghesuiala le slăbește."
+  ],
+  [
+   "Ce are în comun mărul cu păstaia de fasole?",
+   "amândouă sunt fructe care apără semințele",
+   [
+    "amândouă sunt fructe cărnoase și zemoase",
+    "amândouă cresc pe copaci",
+    "amândouă sunt semințe"
+   ],
+   "Unul e cărnos, altul uscat."
+  ],
+  [
+   "Când spunem că ciclul de viață al unei plante s-a încheiat?",
+   "când planta a făcut semințe noi",
+   [
+    "când planta a încolțit",
+    "când a apărut prima frunză",
+    "când a plouat prima dată, primăvara"
+   ],
+   "Apoi ciclul se reia."
+  ],
+  [
+   "Ce cuvânt lipsește: „Purtarea polenului de la o floare la alta se numește ___.”",
+   "polenizare",
+   [
+    "germinație",
+    "încolțire",
+    "răspândire"
+   ],
+   "Polenizarea duce polenul."
+  ],
+  [
+   "Ce cuvânt lipsește: „Momentul în care sămânța începe să crească se numește ___.”",
+   "încolțire",
+   [
+    "polenizare",
+    "înflorire",
+    "coacere"
+   ],
+   "Încolțirea sau germinația."
+  ],
+  [
+   "Ce plantă e polenizată de vânt?",
+   "porumbul",
+   [
+    "mărul",
+    "cireșul",
+    "floarea-soarelui"
+   ],
+   "Florile porumbului nu au petale colorate."
+  ],
+  [
+   "Care fruct e uscat și apără semințele?",
+   "păstaia de fasole",
+   [
+    "cireașa coaptă",
+    "strugurele dulce din vie",
+    "mărul"
+   ],
+   "Păstaia e un fruct uscat."
+  ]
+ ]
+}

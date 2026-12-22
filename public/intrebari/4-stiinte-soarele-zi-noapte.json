@@ -1,0 +1,1622 @@
+{
+ "id": "4-stiinte-soarele-zi-noapte",
+ "titlu": "Soarele – sursă de căldură și lumină. Mișcările Pământului și ciclul zi–noapte",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce este Soarele?",
+   "o stea",
+   [
+    "o planetă",
+    "un satelit",
+    "o cometă"
+   ],
+   "Produce singur lumină și căldură.",
+   "☀️"
+  ],
+  [
+   "Ce produce singur Soarele?",
+   "lumină și căldură",
+   [
+    "ploaie și zăpadă",
+    "nori și ceață",
+    "apă și aer"
+   ],
+   "E un corp luminos."
+  ],
+  [
+   "Care e un corp luminos?",
+   "becul aprins",
+   [
+    "cartea",
+    "copacul",
+    "Luna"
+   ],
+   "Produce singur lumină.",
+   "💡"
+  ],
+  [
+   "Care e un corp luminat?",
+   "un copac",
+   [
+    "focul",
+    "Soarele",
+    "becul aprins"
+   ],
+   "Îl vedem doar când cade lumină pe el.",
+   "🌳"
+  ],
+  [
+   "Luna e corp luminos sau luminat?",
+   "luminat",
+   [
+    "luminos",
+    "o stea",
+    "un foc"
+   ],
+   "O luminează Soarele.",
+   "🌙"
+  ],
+  [
+   "Care e un corp luminos, în afară de Soare?",
+   "focul",
+   [
+    "cartea",
+    "masa",
+    "Luna"
+   ],
+   "Focul produce lumină.",
+   "🔥"
+  ],
+  [
+   "Ce fac plantele cu lumina Soarelui?",
+   "își fac hrana în frunze",
+   [
+    "o păstrează în rădăcini, ca într-o cutie",
+    "o aruncă",
+    "se ascund de ea"
+   ],
+   "Apoi hrănesc animalele.",
+   "🌿"
+  ],
+  [
+   "Din ce se fac norii și ploaia?",
+   "din apa evaporată de căldura Soarelui",
+   [
+    "din fumul de la sobe și coșuri",
+    "din praf",
+    "din nisip"
+   ],
+   "Circuitul apei.",
+   "🌧️"
+  ],
+  [
+   "Cum se naște vântul?",
+   "aerul încălzit urcă",
+   [
+    "norii suflă din obraji",
+    "copacii se mișcă",
+    "ploaia împinge aerul"
+   ],
+   "Soarele încălzește aerul.",
+   "💨"
+  ],
+  [
+   "Cum ar fi Pământul fără Soare?",
+   "întunecat, înghețat și fără viață",
+   [
+    "luminos și cald, ca acum",
+    "plin de flori",
+    "la fel ca acum"
+   ],
+   "Soarele ține viața."
+  ],
+  [
+   "Cât de departe e Soarele, cam?",
+   "150 de milioane de km",
+   [
+    "150 de km",
+    "1 500 de km",
+    "15 km"
+   ],
+   "De aceea pare mic."
+  ],
+  [
+   "În cât timp ajunge lumina Soarelui la noi?",
+   "cam opt minute",
+   [
+    "cam opt ore",
+    "cam opt zile",
+    "o secundă"
+   ],
+   "Lumina e cel mai rapid lucru."
+  ],
+  [
+   "Ne uităm direct la Soare?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ne poate răni ochii pentru totdeauna."
+  ],
+  [
+   "Ce purtăm vara la soare, la amiază?",
+   "pălărie",
+   [
+    "fular gros",
+    "căciulă de lână",
+    "mănuși"
+   ],
+   "Și cremă de protecție solară.",
+   "👒"
+  ],
+  [
+   "Cu ce ne apărăm pielea de soare?",
+   "cu cremă de protecție solară",
+   [
+    "cu ulei de gătit",
+    "cu apă rece",
+    "cu nimic"
+   ],
+   "Și stăm la umbră.",
+   "🧴"
+  ],
+  [
+   "Cum se numește mișcarea Pământului în jurul axei?",
+   "rotație",
+   [
+    "revoluție",
+    "orbită",
+    "eclipsă"
+   ],
+   "Rotația ne dă ziua și noaptea."
+  ],
+  [
+   "Prin ce poli trece axa Pământului?",
+   "prin Polul Nord și Polul Sud",
+   [
+    "prin est și vest",
+    "prin România și Japonia",
+    "prin Soare și Lună"
+   ],
+   "E o linie închipuită."
+  ],
+  [
+   "În ce sens se rotește Pământul?",
+   "de la vest spre est",
+   [
+    "de la est spre vest",
+    "de la nord spre sud",
+    "de la sud spre nord"
+   ],
+   "De aceea Soarele răsare la est."
+  ],
+  [
+   "Cât durează o rotație completă?",
+   "cam 24 de ore",
+   [
+    "cam 365 de zile",
+    "cam o oră",
+    "cam o săptămână"
+   ],
+   "O zi întreagă."
+  ],
+  [
+   "În modelul cu lanterna, ce reprezintă lanterna?",
+   "Soarele",
+   [
+    "Pământul",
+    "Luna",
+    "o stea căzătoare"
+   ],
+   "Globul e Pământul.",
+   "🔦"
+  ],
+  [
+   "În modelul cu lanterna, ce reprezintă globul?",
+   "Pământul",
+   [
+    "Soarele",
+    "Luna",
+    "o cometă"
+   ],
+   "Lanterna e Soarele.",
+   "🌍"
+  ],
+  [
+   "Ce e pe jumătatea globului luminată de lanternă?",
+   "zi",
+   [
+    "noapte",
+    "iarnă",
+    "miezul nopții"
+   ],
+   "Pe cealaltă jumătate e noapte."
+  ],
+  [
+   "Ce e pe jumătatea globului din umbră?",
+   "noapte",
+   [
+    "zi",
+    "amiază",
+    "vară"
+   ],
+   "Lumina nu ajunge acolo."
+  ],
+  [
+   "Unde răsare Soarele?",
+   "la est",
+   [
+    "la vest",
+    "la nord",
+    "la sud"
+   ],
+   "Estul se mai numește răsărit.",
+   "🌅"
+  ],
+  [
+   "Unde apune Soarele?",
+   "la vest",
+   [
+    "la est",
+    "la nord",
+    "la sud"
+   ],
+   "Vestul se mai numește apus.",
+   "🌇"
+  ],
+  [
+   "Cum se mai numește estul?",
+   "răsărit",
+   [
+    "apus",
+    "miazănoapte",
+    "amiază"
+   ],
+   "Acolo răsare Soarele."
+  ],
+  [
+   "Cum se mai numește vestul?",
+   "apus",
+   [
+    "răsărit",
+    "amiază",
+    "miazăzi"
+   ],
+   "Acolo apune Soarele."
+  ],
+  [
+   "Când e Soarele cel mai sus pe cer?",
+   "la amiază",
+   [
+    "dimineața devreme",
+    "seara",
+    "la miezul nopții"
+   ],
+   "Steluța e în fața lanternei."
+  ],
+  [
+   "Soarele se plimbă cu adevărat pe cer?",
+   "nu",
+   [
+    "da"
+   ],
+   "Ne rotim noi."
+  ],
+  [
+   "E zi peste tot pe Pământ în același timp?",
+   "nu",
+   [
+    "da"
+   ],
+   "Când la noi e dimineață, în America e noapte."
+  ],
+  [
+   "Cum se numește mișcarea Pământului în jurul Soarelui?",
+   "revoluție",
+   [
+    "rotație",
+    "axă",
+    "răsărit"
+   ],
+   "Un ocol durează un an."
+  ],
+  [
+   "Cum se numește drumul Pământului în jurul Soarelui?",
+   "orbită",
+   [
+    "axă",
+    "pol",
+    "umbră"
+   ],
+   "Seamănă mult cu un cerc."
+  ],
+  [
+   "Cât durează o revoluție?",
+   "365 de zile și un sfert",
+   [
+    "24 de ore",
+    "30 de zile",
+    "o săptămână"
+   ],
+   "Acesta este un an."
+  ],
+  [
+   "Cum se numește anul cu 29 februarie?",
+   "an bisect",
+   [
+    "an nou",
+    "an școlar",
+    "an lung de vară"
+   ],
+   "Vine o dată la patru ani.",
+   "📅"
+  ],
+  [
+   "La câți ani vine un an bisect?",
+   "la patru ani",
+   [
+    "la doi ani",
+    "la zece ani",
+    "în fiecare an"
+   ],
+   "Patru sferturi fac o zi."
+  ],
+  [
+   "Ce zi adăugăm în anul bisect?",
+   "29 februarie",
+   [
+    "31 februarie",
+    "32 decembrie",
+    "30 februarie"
+   ],
+   "O zi în plus."
+  ],
+  [
+   "Unde e Soarele dimineața?",
+   "spre est",
+   [
+    "spre vest",
+    "spre nord",
+    "sub pământ"
+   ],
+   "Răsare la est."
+  ],
+  [
+   "Unde e Soarele la amiază, la noi?",
+   "spre sud",
+   [
+    "spre nord",
+    "spre est",
+    "spre vest"
+   ],
+   "Umbra arată spre nord."
+  ],
+  [
+   "Unde e Soarele seara?",
+   "spre vest",
+   [
+    "spre est",
+    "spre sud",
+    "spre nord"
+   ],
+   "Apune la vest."
+  ],
+  [
+   "Când e umbra noastră cea mai scurtă?",
+   "la amiază",
+   [
+    "dimineața",
+    "seara",
+    "noaptea"
+   ],
+   "Soarele e cel mai sus."
+  ],
+  [
+   "Spre ce arată umbra de la amiază?",
+   "spre nord",
+   [
+    "spre sud",
+    "spre est",
+    "spre vest"
+   ],
+   "Soarele e spre sud."
+  ],
+  [
+   "Ce folosim pentru un ceas cu umbră?",
+   "un băț drept",
+   [
+    "o lanternă",
+    "un termometru",
+    "o busolă stricată"
+   ],
+   "La fiecare oră punem o pietricică.",
+   "🕰️"
+  ],
+  [
+   "Cum privim o eclipsă de Soare?",
+   "cu ochelari speciali de eclipsă, cu un adult",
+   [
+    "cu ochelari de soare obișnuiți",
+    "cu binoclul",
+    "cu lupa"
+   ],
+   "Sau proiectăm imaginea pe o foaie."
+  ],
+  [
+   "De ce nu simțim mișcarea Pământului?",
+   "ne mișcăm odată cu el, lin",
+   [
+    "Pământul stă pe loc",
+    "suntem prea mici",
+    "dormim"
+   ],
+   "Ca într-un tren liniștit.",
+   "🚆"
+  ],
+  [
+   "Care sunt punctele cardinale?",
+   "nord, sud, est și vest",
+   [
+    "sus, jos, stânga, dreapta",
+    "zi, noapte, vară, iarnă",
+    "Soare, Lună, stele, nori"
+   ],
+   "Le găsim cu ajutorul Soarelui.",
+   "🧭"
+  ],
+  [
+   "Ce formă are Pământul?",
+   "de sferă",
+   [
+    "de cub",
+    "de farfurie plată",
+    "de piramidă"
+   ],
+   "Globul e modelul lui."
+  ],
+  [
+   "Când e cel mai frig, de obicei, într-o zi?",
+   "chiar înainte de răsărit",
+   [
+    "la amiază",
+    "după-amiaza",
+    "la apus"
+   ],
+   "După o noapte fără Soare."
+  ],
+  [
+   "Ce aduce dimineața Soarele pe cer?",
+   "lumina zilei",
+   [
+    "noaptea",
+    "ploaia",
+    "zăpada"
+   ],
+   "Soarele răsare la est."
+  ],
+  [
+   "Ce corp ceresc ne dă ziua?",
+   "Soarele",
+   [
+    "Luna",
+    "stelele",
+    "norii"
+   ],
+   "Soarele luminează Pământul."
+  ],
+  [
+   "Ce face Pământul în același timp cu rotația?",
+   "revoluția",
+   [
+    "eclipsa",
+    "răsăritul Lunii",
+    "nimic altceva"
+   ],
+   "Două mișcări deodată."
+  ],
+  [
+   "Ce instrument ne ajută să vedem modelul zilei și al nopții?",
+   "globul și lanterna",
+   [
+    "termometrul și rigla",
+    "cântarul",
+    "busola stricată"
+   ],
+   "Într-o cameră întunecată."
+  ],
+  [
+   "Ce e la noi când e zi în Japonia, după-amiază?",
+   "dimineață",
+   [
+    "miezul nopții",
+    "seara târziu",
+    "apusul"
+   ],
+   "Japonia e spre est."
+  ],
+  [
+   "Ce corp e luminat: Luna sau focul?",
+   "Luna",
+   [
+    "focul",
+    "becul aprins",
+    "Soarele"
+   ],
+   "Focul e luminos."
+  ]
+ ],
+ "normal": [
+  [
+   "Prin ce se deosebește un corp luminos de unul luminat?",
+   "corpul luminos produce lumină, cel luminat o primește",
+   [
+    "corpul luminat produce lumină, iar cel luminos o primește de la altul",
+    "sunt la fel",
+    "corpul luminos e mereu mic"
+   ],
+   "Soarele e luminos, Luna luminată."
+  ],
+  [
+   "De ce Soarele pare mic pe cer?",
+   "e foarte departe de noi",
+   [
+    "e mai mic decât Luna",
+    "e o stea foarte mică",
+    "e acoperit de nori"
+   ],
+   "E la cam 150 de milioane de km."
+  ],
+  [
+   "Ce face căldura Soarelui cu apa?",
+   "o evaporă",
+   [
+    "o îngheață",
+    "o colorează",
+    "o face sărată"
+   ],
+   "Din apa evaporată se fac norii."
+  ],
+  [
+   "Cum ajută Soarele animalele, prin plante?",
+   "plantele își fac hrana la lumină și hrănesc animalele",
+   [
+    "Soarele hrănește direct animalele cu raze calde",
+    "animalele mănâncă lumină",
+    "nu le ajută"
+   ],
+   "Lumina e la începutul hranei."
+  ],
+  [
+   "Ce facem vara la amiază, la soare?",
+   "purtăm pălărie, cremă, bem apă și stăm la umbră",
+   [
+    "stăm în plin soare fără pălărie și fără apă",
+    "ne uităm la Soare",
+    "alergăm mult"
+   ],
+   "Ne ferim pielea."
+  ],
+  [
+   "Ce este axa Pământului?",
+   "o linie închipuită prin cei doi poli",
+   [
+    "o bară de fier adevărată care ține Pământul",
+    "drumul în jurul Soarelui",
+    "o umbră"
+   ],
+   "Pământul se rotește în jurul ei."
+  ],
+  [
+   "Ce se întâmplă când steluța de pe România intră în lumina lanternei?",
+   "la noi răsare Soarele",
+   [
+    "la noi apune Soarele",
+    "e miezul nopții",
+    "e iarnă"
+   ],
+   "Trecem din umbră în lumină."
+  ],
+  [
+   "Ce se întâmplă când steluța intră în umbră?",
+   "la noi apune Soarele",
+   [
+    "la noi răsare Soarele",
+    "e amiază",
+    "e vară"
+   ],
+   "Trecem din lumină în umbră."
+  ],
+  [
+   "Când e miezul nopții, în modelul cu globul?",
+   "când steluța e în mijlocul umbrei",
+   [
+    "când steluța e chiar în fața lanternei, în lumină",
+    "când intră în lumină",
+    "când iese din umbră"
+   ],
+   "Cel mai departe de lanternă."
+  ],
+  [
+   "Când e amiază, în modelul cu globul?",
+   "când steluța e chiar în fața lanternei",
+   [
+    "când steluța e în mijlocul umbrei, departe de lanternă",
+    "când intră în umbră",
+    "niciodată"
+   ],
+   "Soarele e cel mai sus."
+  ],
+  [
+   "De ce Soarele răsare la est?",
+   "Pământul se rotește de la vest spre est",
+   [
+    "Soarele se plimbă singur de la est la vest",
+    "estul e mai cald",
+    "Luna îl împinge"
+   ],
+   "Ne rotim spre el."
+  ],
+  [
+   "Ce drum pare că face Soarele pe cer într-o zi?",
+   "răsare la est, urcă până la amiază, apune la vest",
+   [
+    "răsare la vest, coboară la amiază și apune la est",
+    "stă pe loc",
+    "se mișcă de la nord la sud"
+   ],
+   "Mișcarea aparentă."
+  ],
+  [
+   "De ce spunem că mișcarea Soarelui pe cer e doar „aparentă”?",
+   "de fapt ne rotim noi, cu Pământul",
+   [
+    "Soarele aleargă cu adevărat în jurul Pământului zilnic",
+    "Soarele dispare noaptea",
+    "e un truc"
+   ],
+   "Soarele doar pare că se mișcă."
+  ],
+  [
+   "Când noi plecăm dimineața la școală, ce e în America?",
+   "încă noapte",
+   [
+    "deja după-amiază",
+    "amiază",
+    "seara târziu"
+   ],
+   "Ora diferă de la loc la loc."
+  ],
+  [
+   "Când noi plecăm dimineața la școală, ce e în Japonia?",
+   "deja după-amiază",
+   [
+    "încă noapte adâncă",
+    "răsăritul",
+    "dimineața devreme"
+   ],
+   "Japonia e mult spre est."
+  ],
+  [
+   "Cât parcurge Pământul pe orbită într-o secundă, cam?",
+   "30 de kilometri",
+   [
+    "30 de metri",
+    "3 kilometri",
+    "300 de kilometri"
+   ],
+   "Foarte repede!"
+  ],
+  [
+   "Câte rotații face Pământul într-un an, cam?",
+   "365",
+   [
+    "24",
+    "12",
+    "1"
+   ],
+   "O rotație pe zi."
+  ],
+  [
+   "De ce avem an bisect?",
+   "sfertul de zi rămas în fiecare an face o zi întreagă după patru ani",
+   [
+    "anul se scurtează mereu cu o zi întreagă la fiecare patru ani",
+    "așa vrea calendarul",
+    "Pământul se oprește"
+   ],
+   "365 de zile și un sfert."
+  ],
+  [
+   "Câte zile are anul bisect?",
+   "366",
+   [
+    "365",
+    "364",
+    "360"
+   ],
+   "Are și 29 februarie."
+  ],
+  [
+   "Câte zile are un an obișnuit în calendar?",
+   "365",
+   [
+    "366",
+    "360",
+    "300"
+   ],
+   "Sfertul de zi rămâne deoparte."
+  ],
+  [
+   "De ce umbra se mută pe rând la ceasul cu umbră?",
+   "Pământul se rotește",
+   [
+    "bățul se mișcă singur în pământ",
+    "vântul o împinge",
+    "pietricelele o trag"
+   ],
+   "Soarele pare că se mută pe cer."
+  ],
+  [
+   "Ce înseamnă că rotația începe la fel ca roata?",
+   "ne ajută să ținem minte că rotația e învârtirea pe loc",
+   [
+    "ne ajută să ținem minte că rotația e ocolul Soarelui",
+    "nu înseamnă nimic",
+    "roata e un pol"
+   ],
+   "Prima capcană."
+  ],
+  [
+   "Ce mișcare ne dă o zi întreagă?",
+   "rotația",
+   [
+    "revoluția",
+    "eclipsa",
+    "orbita Lunii"
+   ],
+   "O zi = o rotație."
+  ],
+  [
+   "Ce mișcare ne dă un an?",
+   "revoluția",
+   [
+    "rotația",
+    "răsăritul",
+    "apusul"
+   ],
+   "Un an = o revoluție."
+  ],
+  [
+   "De ce e cel mai cald după-amiaza, nu la amiază?",
+   "solul și aerul se încălzesc treptat",
+   [
+    "Soarele e cel mai sus după-amiaza",
+    "dimineața Soarele e mai aproape",
+    "nu e adevărat"
+   ],
+   "Ca o oală pusă pe foc."
+  ],
+  [
+   "De ce e cel mai frig chiar înainte de răsărit?",
+   "după o noapte întreagă fără Soare, aerul s-a răcit",
+   [
+    "atunci Soarele e cel mai sus pe cer și nu încălzește",
+    "atunci bate vântul cald",
+    "nu e adevărat"
+   ],
+   "A doua capcană."
+  ],
+  [
+   "De ce nu privim Soarele prin binoclu sau lupă?",
+   "lumina lui ne poate răni ochii pentru totdeauna",
+   [
+    "binoclul face Soarele mai mic și nu se mai vede",
+    "e prea întuneric",
+    "nu e voie la școală"
+   ],
+   "A treia capcană."
+  ],
+  [
+   "Apără ochelarii de soare obișnuiți ochii, dacă privim direct la Soare?",
+   "nu",
+   [
+    "da"
+   ],
+   "Doar ochelarii speciali de eclipsă."
+  ],
+  [
+   "În jurul a ce se face rotația?",
+   "în jurul axei Pământului",
+   [
+    "în jurul Soarelui",
+    "în jurul Lunii",
+    "în jurul Polului Sud doar"
+   ],
+   "Linia prin cei doi poli."
+  ],
+  [
+   "În jurul a ce se face revoluția?",
+   "în jurul Soarelui",
+   [
+    "în jurul axei",
+    "în jurul Lunii",
+    "în jurul Polului Nord"
+   ],
+   "Pe orbită."
+  ],
+  [
+   "De ce la Constanța Soarele răsare mai devreme decât la Timișoara?",
+   "Constanța e mai la est și intră prima în lumină",
+   [
+    "Constanța e mai aproape de Soare decât Timișoara",
+    "la Constanța e mai cald",
+    "e o întâmplare"
+   ],
+   "Pământul se rotește de la vest spre est."
+  ],
+  [
+   "Cu cât mai devreme răsare Soarele la Constanța decât la Timișoara, cam?",
+   "cu o jumătate de oră",
+   [
+    "cu o zi",
+    "cu o săptămână",
+    "cu cinci ore"
+   ],
+   "Constanța e la est."
+  ],
+  [
+   "Ce face Pământul de la o zi de naștere la următoarea?",
+   "un ocol întreg în jurul Soarelui",
+   [
+    "o singură rotație în jurul axei",
+    "nimic",
+    "jumătate de ocol"
+   ],
+   "Un an."
+  ],
+  [
+   "Ce corp ceresc e luminos: Soarele sau Luna?",
+   "Soarele",
+   [
+    "Luna",
+    "amândouă",
+    "niciunul"
+   ],
+   "Luna doar reflectă lumina Soarelui."
+  ],
+  [
+   "Ce corp luminat vedem noaptea pe cer?",
+   "Luna",
+   [
+    "Soarele",
+    "becul",
+    "focul"
+   ],
+   "O luminează Soarele."
+  ],
+  [
+   "Care e cel mai rapid lucru din lume?",
+   "lumina",
+   [
+    "vântul",
+    "sunetul",
+    "avionul"
+   ],
+   "Ajunge de la Soare în opt minute."
+  ],
+  [
+   "Ce ne dă rotația Pământului?",
+   "ziua și noaptea",
+   [
+    "anul și anotimpurile",
+    "fazele Lunii",
+    "eclipsele"
+   ],
+   "Cam 24 de ore."
+  ],
+  [
+   "Ce ne dă revoluția Pământului?",
+   "anul",
+   [
+    "ziua și noaptea",
+    "ora",
+    "minutul"
+   ],
+   "365 de zile și un sfert."
+  ],
+  [
+   "Cum arată orbita Pământului?",
+   "seamănă mult cu un cerc",
+   [
+    "e o linie dreaptă",
+    "e un pătrat",
+    "e un zigzag"
+   ],
+   "Un drum în jurul Soarelui."
+  ],
+  [
+   "De ce Soarele e important pentru circuitul apei?",
+   "căldura lui evaporă apa, care face nori și ploaie",
+   [
+    "lumina lui colorează apa în albastru",
+    "ține apa înghețată",
+    "nu are legătură"
+   ],
+   "Norii vin din apa evaporată."
+  ],
+  [
+   "Unde se află România pe globul din model?",
+   "marcată cu o steluță",
+   [
+    "în centrul lanternei",
+    "pe Lună",
+    "nicăieri"
+   ],
+   "Steluța arată unde suntem."
+  ],
+  [
+   "Ce face lumina lanternei în model?",
+   "luminează doar jumătatea dinspre ea",
+   [
+    "luminează tot globul deodată, peste tot",
+    "nu luminează deloc",
+    "luminează doar polii"
+   ],
+   "Cealaltă jumătate e în umbră."
+  ],
+  [
+   "În ce direcție rotim globul, în model?",
+   "de la vest spre est",
+   [
+    "de la est spre vest",
+    "de sus în jos",
+    "cum vrem"
+   ],
+   "Ca Pământul adevărat."
+  ],
+  [
+   "Ce trebuie să ne amintim despre ochii noștri și Soarele?",
+   "nu privim niciodată direct la Soare",
+   [
+    "putem privi la Soare dacă e cald afară",
+    "putem privi cu lupa",
+    "putem privi la amiază"
+   ],
+   "Lumina lui ne poate răni ochii."
+  ],
+  [
+   "Ce putem face cu ajutorul Soarelui pe teren?",
+   "ne putem orienta",
+   [
+    "putem afla ce vreme va fi peste o lună",
+    "putem prinde pești",
+    "putem număra stelele"
+   ],
+   "Dimineața la est, la amiază la sud, seara la vest."
+  ],
+  [
+   "Unde e sudul, dacă la amiază umbra arată spre nord?",
+   "în direcția opusă umbrei",
+   [
+    "în direcția umbrei",
+    "la stânga umbrei",
+    "sub picioare"
+   ],
+   "Soarele e spre sud."
+  ],
+  [
+   "Cum se mai numește linia închipuită prin poli?",
+   "axa Pământului",
+   [
+    "orbita Pământului",
+    "ecuatorul",
+    "umbra"
+   ],
+   "Pământul se rotește în jurul ei."
+  ],
+  [
+   "Ce durează mai mult: rotația sau revoluția?",
+   "revoluția",
+   [
+    "rotația",
+    "durează la fel",
+    "niciuna"
+   ],
+   "Un an față de o zi."
+  ],
+  [
+   "Ce lună are 29 de zile într-un an bisect?",
+   "februarie",
+   [
+    "ianuarie",
+    "martie",
+    "decembrie"
+   ],
+   "Se adaugă 29 februarie."
+  ],
+  [
+   "Ce oraș românesc e mai la est: Constanța sau Timișoara?",
+   "Constanța",
+   [
+    "Timișoara",
+    "sunt la fel",
+    "niciunul"
+   ],
+   "Constanța e la Marea Neagră."
+  ],
+  [
+   "Ce se vede în cameră dacă stingem lanterna?",
+   "întuneric, nicio parte nu e luminată",
+   [
+    "tot globul luminat",
+    "doar jumătatea de zi",
+    "stelele adevărate"
+   ],
+   "Lanterna e Soarele."
+  ],
+  [
+   "Ce putem afla cu ajutorul umbrei de la amiază?",
+   "unde e nordul",
+   [
+    "cât e ceasul exact la secundă",
+    "ce vreme va fi mâine",
+    "cât cântărește bățul"
+   ],
+   "Umbra arată nordul."
+  ],
+  [
+   "Ce mișcare a Pământului durează cam 24 de ore?",
+   "rotația",
+   [
+    "revoluția",
+    "eclipsa",
+    "ocolul Lunii"
+   ],
+   "O zi întreagă."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce completezi în tabel: rotația se face în jurul..., durează..., ne dă...?",
+   "axei, cam 24 de ore, ziua și noaptea",
+   [
+    "Soarelui, 365 de zile și un sfert, anul",
+    "Lunii, o lună întreagă, fazele Lunii",
+    "axei, o săptămână întreagă, anul"
+   ],
+   "Tabelul celor două mișcări."
+  ],
+  [
+   "Ce completezi în tabel: revoluția se face în jurul..., durează..., ne dă...?",
+   "Soarelui, 365 de zile și un sfert, anul",
+   [
+    "axei Pământului, cam 24 de ore, ziua și noaptea",
+    "Lunii, o lună, fazele",
+    "Soarelui, 24 de ore, anul"
+   ],
+   "Tabelul celor două mișcări."
+  ],
+  [
+   "Un coleg spune: „O zi înseamnă o revoluție.” Ce îi răspunzi?",
+   "o zi e o rotație, iar un an e o revoluție",
+   [
+    "are dreptate, o zi e o revoluție în jurul Soarelui",
+    "o zi e o eclipsă",
+    "o zi e un an"
+   ],
+   "Prima capcană."
+  ],
+  [
+   "Un coleg spune: „Soarele se învârte în jurul Pământului în fiecare zi.” Ce îi răspunzi?",
+   "Pământul se rotește, iar Soarele doar pare că se mișcă",
+   [
+    "are dreptate, Soarele aleargă pe cer de la est la vest",
+    "Soarele stă sub pământ noaptea",
+    "Luna mișcă Soarele"
+   ],
+   "Mișcarea aparentă."
+  ],
+  [
+   "Un coleg spune: „Cel mai cald e la amiază, când Soarele e sus.” Ce îi răspunzi?",
+   "de obicei e mai cald după-amiaza, aerul se încălzește treptat",
+   [
+    "are dreptate, mereu e cel mai cald exact la amiază",
+    "cel mai cald e dimineața",
+    "cel mai cald e noaptea"
+   ],
+   "A doua capcană."
+  ],
+  [
+   "Un coleg vrea să privească eclipsa cu ochelari de soare. Ce îi spui?",
+   "doar cu ochelari speciali de eclipsă sau proiectată pe o foaie",
+   [
+    "e bine, ochelarii de soare obișnuiți apără ochii",
+    "să folosească binoclul",
+    "să folosească lupa"
+   ],
+   "A treia capcană."
+  ],
+  [
+   "Dimineața, Soarele e în fața ta. Spre ce punct cardinal privești?",
+   "spre est",
+   [
+    "spre vest",
+    "spre nord",
+    "spre sud"
+   ],
+   "Dimineața Soarele e la est."
+  ],
+  [
+   "Seara, Soarele e în fața ta. Spre ce punct cardinal privești?",
+   "spre vest",
+   [
+    "spre est",
+    "spre nord",
+    "spre sud"
+   ],
+   "Seara Soarele apune la vest."
+  ],
+  [
+   "La amiază, umbra ta e în fața ta. Spre ce privești?",
+   "spre nord",
+   [
+    "spre sud",
+    "spre est",
+    "spre vest"
+   ],
+   "Umbra de la amiază arată nordul."
+  ],
+  [
+   "La amiază, Soarele e în fața ta. Ce ai în spate?",
+   "nordul",
+   [
+    "sudul",
+    "estul",
+    "vestul"
+   ],
+   "Soarele e spre sud, iar în spate e nordul."
+  ],
+  [
+   "Dimineața privești spre est. Unde e nordul?",
+   "în stânga ta",
+   [
+    "în dreapta ta",
+    "în fața ta",
+    "în spatele tău"
+   ],
+   "Cu fața la est, nordul e la stânga."
+  ],
+  [
+   "Dimineața privești spre est. Unde e vestul?",
+   "în spatele tău",
+   [
+    "în fața ta",
+    "în stânga ta",
+    "în dreapta ta"
+   ],
+   "Vestul e opus estului."
+  ],
+  [
+   "De ce, la ceasul cu umbră, umbra cea mai scurtă e la amiază?",
+   "atunci Soarele e cel mai sus pe cer",
+   [
+    "atunci Soarele e cel mai jos pe cer",
+    "atunci e noapte",
+    "bățul se scurtează"
+   ],
+   "Soarele sus, umbra scurtă."
+  ],
+  [
+   "Dimineața, umbra bățului e lungă și spre vest. De ce?",
+   "Soarele e jos, spre est",
+   [
+    "Soarele e sus, spre sud",
+    "Soarele e spre vest",
+    "bățul e strâmb"
+   ],
+   "Umbra cade opus Soarelui."
+  ],
+  [
+   "Seara, încotro cade umbra bățului?",
+   "spre est",
+   [
+    "spre vest",
+    "spre sud",
+    "nu are umbră"
+   ],
+   "Soarele e la vest, umbra cade opus."
+  ],
+  [
+   "Câte rotații face Pământul în timpul unei revoluții, cam?",
+   "365",
+   [
+    "24",
+    "1",
+    "12"
+   ],
+   "O rotație pe zi, 365 de zile."
+  ],
+  [
+   "Câte revoluții face Pământul în 10 ani?",
+   "10",
+   [
+    "365",
+    "3 650",
+    "24"
+   ],
+   "Un an = o revoluție."
+  ],
+  [
+   "Câte rotații face Pământul într-o săptămână?",
+   "7",
+   [
+    "1",
+    "24",
+    "52"
+   ],
+   "O rotație pe zi."
+  ],
+  [
+   "Câți ani bisecți sunt într-un șir de 8 ani la rând?",
+   "2",
+   [
+    "1",
+    "4",
+    "8"
+   ],
+   "Unul la fiecare patru ani."
+  ],
+  [
+   "Anul 2024 a fost bisect. Care e următorul an bisect?",
+   "2028",
+   [
+    "2025",
+    "2026",
+    "2030"
+   ],
+   "La patru ani."
+  ],
+  [
+   "Câte sferturi de zi se adună în 4 ani?",
+   "patru, adică o zi întreagă",
+   [
+    "două, adică jumătate de zi",
+    "opt, adică două zile",
+    "niciunul"
+   ],
+   "De aceea apare 29 februarie."
+  ],
+  [
+   "Ce s-ar întâmpla dacă Pământul nu s-ar roti deloc?",
+   "n-am mai avea zi și noapte la fiecare 24 de ore",
+   [
+    "am avea zi și noapte exact ca acum, la fiecare 24 de ore",
+    "ar fi mereu iarnă",
+    "Soarele s-ar stinge"
+   ],
+   "Rotația ne dă alternanța zi–noapte."
+  ],
+  [
+   "Ce s-ar întâmpla dacă Pământul s-ar roti de la est spre vest?",
+   "Soarele ar răsări la vest",
+   [
+    "Soarele ar răsări tot la est, ca acum",
+    "n-ar mai fi zile",
+    "Soarele ar sta pe loc"
+   ],
+   "Sensul rotației hotărăște răsăritul."
+  ],
+  [
+   "De ce în Japonia e după-amiază când la noi e dimineață?",
+   "Japonia e mult spre est și intră mai devreme în lumină",
+   [
+    "Japonia e mai aproape de Soare decât România",
+    "Japonia are alt Soare",
+    "e o greșeală"
+   ],
+   "Pământul se rotește spre est."
+  ],
+  [
+   "Ce oraș intră primul în lumină, dimineața: Constanța sau Timișoara?",
+   "Constanța",
+   [
+    "Timișoara",
+    "amândouă deodată",
+    "niciunul"
+   ],
+   "Constanța e mai la est."
+  ],
+  [
+   "Ce oraș vede ultimul apusul: Constanța sau Timișoara?",
+   "Timișoara",
+   [
+    "Constanța",
+    "amândouă deodată",
+    "niciunul"
+   ],
+   "Timișoara e mai la vest."
+  ],
+  [
+   "De ce Soarele apare mic, deși e uriaș?",
+   "e foarte departe, la cam 150 de milioane de km",
+   [
+    "e de fapt mai mic decât Luna, care pare mare",
+    "e acoperit de aer",
+    "e o stea mică"
+   ],
+   "Distanța micșorează ce vedem."
+  ],
+  [
+   "Dacă Soarele s-ar stinge acum, după cât timp am observa?",
+   "după cam opt minute",
+   [
+    "imediat, în aceeași clipă",
+    "după opt ore",
+    "după un an"
+   ],
+   "Lumina călătorește opt minute."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Rotația durează un an.",
+   [
+    "Rotația durează cam 24 de ore.",
+    "Revoluția durează un an.",
+    "Pământul se rotește de la vest spre est."
+   ],
+   "Nu încurca mișcările."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Luna e un corp luminos.",
+   [
+    "Soarele e un corp luminos.",
+    "Becul aprins e un corp luminos.",
+    "Copacul e un corp luminat."
+   ],
+   "Luna e luminată."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Soarele răsare la vest.",
+   [
+    "Soarele apune la vest.",
+    "Soarele e la amiază spre sud.",
+    "Umbra de la amiază arată nordul."
+   ],
+   "Răsare la est."
+  ],
+  [
+   "Care afirmație e adevărată?",
+   "Pe Pământ nu e zi peste tot în același timp.",
+   [
+    "Pe tot Pământul e zi în același timp.",
+    "Pământul nu se mișcă.",
+    "Soarele se rotește în jurul Pământului."
+   ],
+   "Jumătate e luminată."
+  ],
+  [
+   "Ce greșeală e în: „Anul bisect are 365 de zile.”?",
+   "anul bisect are 366 de zile",
+   [
+    "anul bisect are 360 de zile, ca un cerc",
+    "anul bisect are 30 de zile",
+    "nu e nicio greșeală"
+   ],
+   "Are în plus 29 februarie."
+  ],
+  [
+   "Ce greșeală e în: „Axa Pământului trece prin est și vest.”?",
+   "axa trece prin Polul Nord și Polul Sud",
+   [
+    "axa trece prin Soare și Lună",
+    "axa e o bară de fier",
+    "nu e nicio greșeală"
+   ],
+   "E o linie închipuită."
+  ],
+  [
+   "Ce greșeală e în: „La amiază umbra e cea mai lungă.”?",
+   "la amiază umbra e cea mai scurtă",
+   [
+    "la amiază nu există deloc umbră pe pământ",
+    "umbra e mereu la fel",
+    "nu e nicio greșeală"
+   ],
+   "Soarele e cel mai sus."
+  ],
+  [
+   "Ce greșeală e în: „Lumina Soarelui ajunge la noi într-o secundă.”?",
+   "ajunge în cam opt minute",
+   [
+    "ajunge în cam opt zile, fiindcă drumul e lung",
+    "nu ajunge deloc",
+    "nu e nicio greșeală"
+   ],
+   "Soarele e foarte departe."
+  ],
+  [
+   "În modelul cu lanterna, ce ar trebui să faci ca să arăți și revoluția?",
+   "să porți globul pe un cerc mare în jurul lanternei, rotindu-l",
+   [
+    "să rotești doar lanterna pe loc, cu globul nemișcat",
+    "să stingi lanterna",
+    "să ții globul pe loc"
+   ],
+   "Ambele mișcări deodată."
+  ],
+  [
+   "De ce nu simțim viteza de 30 de km pe secundă a Pământului?",
+   "ne mișcăm odată cu el, lin, cu aerul și casele",
+   [
+    "Pământul stă de fapt pe loc și doar Soarele se mișcă",
+    "viteza e prea mică",
+    "dormim"
+   ],
+   "Ca într-un tren foarte liniștit."
+  ],
+  [
+   "Ce corp e luminat în camera cu lanterna?",
+   "globul",
+   [
+    "lanterna aprinsă",
+    "becul aprins",
+    "focul"
+   ],
+   "Lanterna e corpul luminos."
+  ],
+  [
+   "Ce ai observa dacă ai pune pietricele la vârful umbrei, din oră în oră?",
+   "umbra se mută și e cea mai scurtă la amiază",
+   [
+    "umbra stă pe loc toată ziua, la fel de lungă",
+    "umbra dispare dimineața",
+    "umbra se lungește la amiază"
+   ],
+   "Ceasul cu umbră."
+  ],
+  [
+   "Care e ordinea corectă într-o zi?",
+   "răsărit, amiază, apus, miezul nopții",
+   [
+    "apus, răsărit, miezul nopții, amiază",
+    "amiază, apus, răsărit, miezul nopții",
+    "miezul nopții, apus, amiază, răsărit"
+   ],
+   "Așa trece steluța prin lumină și umbră."
+  ],
+  [
+   "Ce ar arăta o fotografie a Pământului din spațiu?",
+   "o jumătate luminată și una în umbră",
+   [
+    "tot Pământul luminat în același timp",
+    "tot Pământul întunecat",
+    "doar polii luminați"
+   ],
+   "Soarele luminează o jumătate."
+  ],
+  [
+   "Ce legătură e între Soare și vânt?",
+   "aerul încălzit de Soare urcă și se naște vântul",
+   [
+    "Soarele suflă direct vânt spre Pământ",
+    "vântul vine de pe Lună",
+    "nu e nicio legătură"
+   ],
+   "Aerul cald urcă."
+  ],
+  [
+   "Fără Soare, ce s-ar întâmpla cu plantele?",
+   "n-ar mai putea să-și facă hrana",
+   [
+    "ar crește mai repede, la întuneric",
+    "ar înflori mai frumos",
+    "nu s-ar schimba nimic"
+   ],
+   "Lumina e necesară."
+  ],
+  [
+   "Ce corp e luminos: o lumânare aprinsă sau o oglindă?",
+   "lumânarea aprinsă",
+   [
+    "oglinda",
+    "amândouă",
+    "niciuna"
+   ],
+   "Oglinda doar reflectă lumina."
+  ],
+  [
+   "De ce purtăm cremă de protecție solară vara la amiază?",
+   "lumina puternică a Soarelui ne poate arde pielea",
+   [
+    "crema ne face să ne fie mai cald",
+    "crema atrage soarele",
+    "nu e nevoie"
+   ],
+   "Ne ferim pielea."
+  ],
+  [
+   "Ce mișcare a Pământului ar trebui să numeri ca să afli câte zile au trecut?",
+   "rotațiile",
+   [
+    "revoluțiile",
+    "fazele Lunii",
+    "eclipsele"
+   ],
+   "O rotație = o zi."
+  ],
+  [
+   "Ce mișcare a Pământului ar trebui să numeri ca să afli câți ani ai?",
+   "revoluțiile",
+   [
+    "rotațiile",
+    "minutele",
+    "eclipsele"
+   ],
+   "Un an = o revoluție."
+  ],
+  [
+   "De ce Soarele e mai jos pe cer dimineața și seara decât la amiază?",
+   "Pământul se rotește și ne duce spre și dinspre Soare",
+   [
+    "Soarele obosește dimineața și seara",
+    "norii îl coboară",
+    "Luna îl trage"
+   ],
+   "Mișcarea aparentă."
+  ],
+  [
+   "Câte zile are februarie într-un an obișnuit?",
+   "28",
+   [
+    "29",
+    "30",
+    "31"
+   ],
+   "În anul bisect are 29."
+  ],
+  [
+   "Ce punct cardinal e opus nordului?",
+   "sudul",
+   [
+    "estul",
+    "vestul",
+    "nordul-est"
+   ],
+   "La amiază Soarele e spre sud."
+  ],
+  [
+   "Ce punct cardinal e opus estului?",
+   "vestul",
+   [
+    "nordul",
+    "sudul",
+    "răsăritul"
+   ],
+   "Răsărit și apus sunt opuse."
+  ],
+  [
+   "Ce oră e la noi când steluța e în mijlocul umbrei?",
+   "miezul nopții",
+   [
+    "amiaza",
+    "răsăritul",
+    "apusul"
+   ],
+   "Cel mai departe de lanternă."
+  ],
+  [
+   "Ce ar păți ochii dacă am privi direct la Soare?",
+   "ar putea fi răniți pentru totdeauna",
+   [
+    "ar vedea mai bine noaptea",
+    "nu s-ar întâmpla nimic",
+    "s-ar face mai mari"
+   ],
+   "Nu privim niciodată direct."
+  ]
+ ]
+}

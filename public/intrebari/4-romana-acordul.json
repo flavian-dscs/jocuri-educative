@@ -1,0 +1,1639 @@
+{
+ "id": "4-romana-acordul",
+ "titlu": "Se potrivesc? Observăm și corectăm dezacordul dintre subiect și predicat",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Cum se numește potrivirea dintre subiect și predicat?",
+   "acord",
+   [
+    "dezacord",
+    "dialog",
+    "rezumat"
+   ],
+   "Predicatul se potrivește cu subiectul: acord.",
+   "🧩"
+  ],
+  [
+   "Cum se numește nepotrivirea dintre subiect și predicat?",
+   "dezacord",
+   [
+    "acord",
+    "rezumat",
+    "titlu"
+   ],
+   "Dezacordul este o greșeală pe care o corectăm."
+  ],
+  [
+   "În câte feluri se acordă predicatul cu subiectul?",
+   "două: în număr și în persoană",
+   [
+    "unul: doar în culoare",
+    "trei: în număr, gen și loc",
+    "niciunul"
+   ],
+   "Predicatul se acordă în număr și în persoană."
+  ],
+  [
+   "Dacă subiectul este unul singur, predicatul este la...",
+   "singular",
+   [
+    "plural",
+    "viitor",
+    "trecut"
+   ],
+   "Un elev a vizitat."
+  ],
+  [
+   "Dacă subiectul arată mai mulți, predicatul este la...",
+   "plural",
+   [
+    "singular",
+    "prezent",
+    "viitor"
+   ],
+   "Elevii au vizitat."
+  ],
+  [
+   "Ce formă e corectă?",
+   "elevii au vizitat",
+   [
+    "elevii a vizitat",
+    "elevii am vizitat",
+    "elevii ai vizitat"
+   ],
+   "Elevii = ei: au vizitat."
+  ],
+  [
+   "Ce formă e corectă?",
+   "elevul a vizitat",
+   [
+    "elevul au vizitat",
+    "elevul ați vizitat",
+    "elevul am vizitat"
+   ],
+   "Elevul = el: a vizitat."
+  ],
+  [
+   "Completează: „Elevul ___ atent.” (a fi)",
+   "este",
+   [
+    "sunt",
+    "suntem",
+    "sunteți"
+   ],
+   "Elevul = el: este."
+  ],
+  [
+   "Completează: „Elevii ___ atenți.” (a fi)",
+   "sunt",
+   [
+    "este",
+    "ești",
+    "e"
+   ],
+   "Elevii = ei: sunt."
+  ],
+  [
+   "Completează: „Ieri elevul ___ la muzeu.” (a fi)",
+   "a fost",
+   [
+    "au fost",
+    "am fost",
+    "ați fost"
+   ],
+   "Un singur elev: a fost."
+  ],
+  [
+   "Completează: „Ieri elevii ___ la muzeu.” (a fi)",
+   "au fost",
+   [
+    "a fost",
+    "ai fost",
+    "am fost"
+   ],
+   "Mai mulți elevi: au fost."
+  ],
+  [
+   "Completează: „Mâine elevul ___ la teatru.” (a fi)",
+   "va fi",
+   [
+    "vor fi",
+    "vom fi",
+    "veți fi"
+   ],
+   "Un elev: va fi."
+  ],
+  [
+   "Completează: „Mâine elevii ___ la teatru.” (a fi)",
+   "vor fi",
+   [
+    "va fi",
+    "vei fi",
+    "voi fi"
+   ],
+   "Mai mulți elevi: vor fi."
+  ],
+  [
+   "Completează: „Eu ___ o carte.” (a citi)",
+   "citesc",
+   [
+    "citește",
+    "citim",
+    "citiți"
+   ],
+   "Eu citesc."
+  ],
+  [
+   "Completează: „Tu ___ o carte.” (a citi)",
+   "citești",
+   [
+    "citesc",
+    "citește",
+    "citiți"
+   ],
+   "Tu citești."
+  ],
+  [
+   "Completează: „Noi ___ o carte.” (a citi)",
+   "citim",
+   [
+    "citesc",
+    "citiți",
+    "citește"
+   ],
+   "Noi citim."
+  ],
+  [
+   "Completează: „Voi ___ o carte.” (a citi)",
+   "citiți",
+   [
+    "citim",
+    "citesc",
+    "citești"
+   ],
+   "Voi citiți."
+  ],
+  [
+   "Completează: „Ea ___ o carte.” (a citi)",
+   "citește",
+   [
+    "citesc",
+    "citim",
+    "citești"
+   ],
+   "Ea citește."
+  ],
+  [
+   "Cu ce înlocuim „elevii clasei noastre” la proba înlocuirii?",
+   "ei",
+   [
+    "el",
+    "noi",
+    "tu"
+   ],
+   "Elevii clasei noastre = ei."
+  ],
+  [
+   "Cu ce înlocuim „bunica” la proba înlocuirii?",
+   "ea",
+   [
+    "ei",
+    "voi",
+    "eu"
+   ],
+   "Bunica = ea."
+  ],
+  [
+   "Cu ce înlocuim „fetele” la proba înlocuirii?",
+   "ele",
+   [
+    "ea",
+    "ei",
+    "noi"
+   ],
+   "Fetele = ele."
+  ],
+  [
+   "Cu ce înlocuim „copilul” la proba înlocuirii?",
+   "el",
+   [
+    "ei",
+    "ele",
+    "voi"
+   ],
+   "Copilul = el."
+  ],
+  [
+   "„Eu și Mara” înseamnă...",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "ele"
+   ],
+   "Eu și oricine = noi."
+  ],
+  [
+   "„Tu și Victor” înseamnă...",
+   "voi",
+   [
+    "noi",
+    "ei",
+    "tu"
+   ],
+   "Tu și altcineva = voi."
+  ],
+  [
+   "„Ioana, Mara și Victor” înseamnă...",
+   "ei",
+   [
+    "noi",
+    "voi",
+    "ele"
+   ],
+   "Mai mulți, cu un băiat: ei."
+  ],
+  [
+   "Când subiectul are mai multe nume legate prin „și”, predicatul stă la...",
+   "plural",
+   [
+    "singular",
+    "trecut",
+    "viitor"
+   ],
+   "Acțiunea o fac mai mulți."
+  ],
+  [
+   "„Mergem la teatru.” Care e subiectul subînțeles?",
+   "noi",
+   [
+    "voi",
+    "ei",
+    "eu"
+   ],
+   "Cine merge? Noi."
+  ],
+  [
+   "„Ați adus costumele?” Care e subiectul subînțeles?",
+   "voi",
+   [
+    "noi",
+    "tu",
+    "ei"
+   ],
+   "Ați adus = voi."
+  ],
+  [
+   "Este dezacordul o greșeală?",
+   "da",
+   [
+    "nu"
+   ],
+   "Dezacordul este o greșeală de exprimare."
+  ],
+  [
+   "„Copiii aleargă.” Este corect acordul?",
+   "da",
+   [
+    "nu"
+   ],
+   "Copiii = ei: aleargă."
+  ],
+  [
+   "„Fiecare dintre copii a primit o diplomă.” Predicatul este...",
+   "la singular, câte unul",
+   [
+    "la plural, toți odată",
+    "la persoana întâi",
+    "la persoana a doua"
+   ],
+   "Fiecare îi ia pe rând, câte unul."
+  ],
+  [
+   "Ce întrebăm ca să găsim subiectul?",
+   "cine? sau ce? face acțiunea",
+   [
+    "unde? se petrece acțiunea",
+    "când? se petrece acțiunea",
+    "cum? arată lucrul"
+   ],
+   "Cine a vizitat? Elevii."
+  ],
+  [
+   "Ce arată predicatul?",
+   "ce face subiectul",
+   [
+    "cine face acțiunea",
+    "cât de mare e lucrul",
+    "unde stă subiectul"
+   ],
+   "Predicatul răspunde la ce face?"
+  ],
+  [
+   "Ce formă e greșită?",
+   "copiii merge",
+   [
+    "copiii merg",
+    "copilul merge",
+    "ei merg"
+   ],
+   "Copiii = ei: merg."
+  ],
+  [
+   "Ce formă e greșită?",
+   "noi citesc",
+   [
+    "noi citim",
+    "eu citesc",
+    "ei citesc"
+   ],
+   "Noi citim."
+  ],
+  [
+   "Ce formă e greșită?",
+   "voi cântăm",
+   [
+    "voi cântați",
+    "noi cântăm",
+    "ei cântă"
+   ],
+   "Voi cântați."
+  ],
+  [
+   "Ce formă e greșită?",
+   "eu sunteți",
+   [
+    "eu sunt",
+    "voi sunteți",
+    "ei sunt"
+   ],
+   "Eu sunt."
+  ],
+  [
+   "Completează: „Păsările ___ pe gard.” (a sta)",
+   "stau",
+   [
+    "stă",
+    "stăm",
+    "stați"
+   ],
+   "Păsările = ele: stau."
+  ],
+  [
+   "Completează: „Pisica ___ pe gard.” (a sta)",
+   "stă",
+   [
+    "stau",
+    "stăm",
+    "stați"
+   ],
+   "Pisica = ea: stă."
+  ],
+  [
+   "Completează: „Noi ___ fericiți.” (a fi)",
+   "suntem",
+   [
+    "sunteți",
+    "sunt",
+    "este"
+   ],
+   "Noi suntem."
+  ],
+  [
+   "Completează: „Voi ___ gata?” (a fi)",
+   "sunteți",
+   [
+    "suntem",
+    "sunt",
+    "este"
+   ],
+   "Voi sunteți."
+  ],
+  [
+   "Completează: „Tu ___ prietenul meu.” (a fi)",
+   "ești",
+   [
+    "este",
+    "sunt",
+    "sunteți"
+   ],
+   "Tu ești."
+  ],
+  [
+   "Ce face un corector bun?",
+   "schimbă doar ce este greșit",
+   [
+    "schimbă toate cuvintele",
+    "nu schimbă nimic",
+    "rescrie tot textul"
+   ],
+   "Rândurile corecte rămân la fel."
+  ],
+  [
+   "Ce facem când un prieten greșește acordul?",
+   "repetăm firesc forma corectă",
+   [
+    "râdem de el",
+    "îl întrerupem mereu",
+    "nu mai vorbim cu el"
+   ],
+   "Așa învățăm unii de la alții."
+  ],
+  [
+   "Completează: „Eu și Mara ___ decorul.” (a picta, la trecut)",
+   "am pictat",
+   [
+    "au pictat",
+    "ați pictat",
+    "a pictat"
+   ],
+   "Eu și Mara = noi: am pictat."
+  ],
+  [
+   "Completează: „Tu și Victor ___ costumele.” (a aduce, la trecut)",
+   "ați adus",
+   [
+    "am adus",
+    "au adus",
+    "a adus"
+   ],
+   "Tu și Victor = voi: ați adus."
+  ],
+  [
+   "„Copilul aleargă” și „copiii aleargă”. Verbul „aleargă” sună la fel?",
+   "da",
+   [
+    "nu"
+   ],
+   "Unele predicate sună la fel la singular și la plural."
+  ],
+  [
+   "Care predicat se potrivește cu „lalelele”?",
+   "au înflorit",
+   [
+    "a înflorit",
+    "am înflorit",
+    "ai înflorit"
+   ],
+   "Lalelele = ele: au înflorit.",
+   "🌷"
+  ],
+  [
+   "Care predicat se potrivește cu „laleaua”?",
+   "a înflorit",
+   [
+    "au înflorit",
+    "ați înflorit",
+    "am înflorit"
+   ],
+   "Laleaua = ea: a înflorit.",
+   "🌷"
+  ],
+  [
+   "Care predicat se potrivește cu „noi”?",
+   "am plecat",
+   [
+    "au plecat",
+    "a plecat",
+    "ați plecat"
+   ],
+   "Noi am plecat."
+  ],
+  [
+   "Care predicat se potrivește cu „ei”?",
+   "au plecat",
+   [
+    "am plecat",
+    "a plecat",
+    "ați plecat"
+   ],
+   "Ei au plecat."
+  ],
+  [
+   "Ce greșeală e în „Elevii clasei noastre a vizitat muzeul”?",
+   "predicatul trebuie la plural: au vizitat",
+   [
+    "subiectul trebuie la singular: elevul noastre",
+    "lipsește punctul",
+    "nu e nicio greșeală"
+   ],
+   "Elevii sunt mulți."
+  ]
+ ],
+ "normal": [
+  [
+   "Corectează: „Elevii clasei noastre a vizitat muzeul satului.”",
+   "Elevii clasei noastre au vizitat muzeul satului.",
+   [
+    "Elevii clasei noastre am vizitat muzeul.",
+    "Elevul clasei noastre au vizitat muzeul.",
+    "Elevii clasei noastre ați vizitat."
+   ],
+   "Elevii = ei: au vizitat."
+  ],
+  [
+   "Corectează: „Copiii se joacă” e corect, dar „Copiii se joci” e greșit. Care e forma corectă?",
+   "se joacă",
+   [
+    "se joci",
+    "ne jucăm",
+    "vă jucați"
+   ],
+   "Copiii = ei: se joacă."
+  ],
+  [
+   "Corectează: „Bunicii mei locuiește la țară.”",
+   "Bunicii mei locuiesc la țară.",
+   [
+    "Bunicii mei locuim la țară.",
+    "Bunicul mei locuiesc la țară.",
+    "Bunicii mei locuiți la țară."
+   ],
+   "Bunicii = ei: locuiesc."
+  ],
+  [
+   "Corectează: „Noi merge la bibliotecă.”",
+   "Noi mergem la bibliotecă.",
+   [
+    "Noi merg la bibliotecă.",
+    "Noi mergeți la bibliotecă.",
+    "Noi mergea la bibliotecă."
+   ],
+   "Noi mergem."
+  ],
+  [
+   "Corectează: „Tu cântă frumos.”",
+   "Tu cânți frumos.",
+   [
+    "Tu cântăm frumos.",
+    "Tu cântați frumos.",
+    "Tu cânt frumos."
+   ],
+   "Tu cânți."
+  ],
+  [
+   "Corectează: „Ei a venit acasă.”",
+   "Ei au venit acasă.",
+   [
+    "Ei am venit acasă.",
+    "Ei ați venit acasă.",
+    "El au venit acasă."
+   ],
+   "Ei au venit."
+  ],
+  [
+   "Corectează: „Mâine copiii va pleca în excursie.”",
+   "Mâine copiii vor pleca în excursie.",
+   [
+    "Mâine copiii vom pleca în excursie.",
+    "Mâine copilul vor pleca.",
+    "Mâine copiii veți pleca."
+   ],
+   "Copiii = ei: vor pleca."
+  ],
+  [
+   "Corectează: „Ieri fetele a cântat la serbare.”",
+   "Ieri fetele au cântat la serbare.",
+   [
+    "Ieri fetele am cântat la serbare.",
+    "Ieri fata au cântat la serbare.",
+    "Ieri fetele ați cântat."
+   ],
+   "Fetele = ele: au cântat."
+  ],
+  [
+   "Proba înlocuirii: „Elevii a vizitat” devine „Ei a vizitat”. Sună bine?",
+   "nu, corect e „ei au vizitat”",
+   [
+    "da, e perfect",
+    "da, dar doar la prezent",
+    "nu, corect e „ei am vizitat”"
+   ],
+   "Proba ne arată dezacordul."
+  ],
+  [
+   "Proba înlocuirii pentru „Mama și tata”: ce pronume folosim?",
+   "ei",
+   [
+    "ea",
+    "el",
+    "voi"
+   ],
+   "Mama și tata = ei."
+  ],
+  [
+   "Proba înlocuirii pentru „Ana și Ioana”: ce pronume folosim?",
+   "ele",
+   [
+    "ea",
+    "ei",
+    "noi"
+   ],
+   "Două fete = ele."
+  ],
+  [
+   "„Ioana, Mara și Victor ___ o scenetă.” (a repeta, la trecut)",
+   "au repetat",
+   [
+    "a repetat",
+    "am repetat",
+    "ați repetat"
+   ],
+   "Ei au repetat."
+  ],
+  [
+   "„Eu și Bianca ___ afișul.” (a desena, la trecut)",
+   "am desenat",
+   [
+    "au desenat",
+    "a desenat",
+    "ați desenat"
+   ],
+   "Eu și Bianca = noi."
+  ],
+  [
+   "„Tu și sora ta ___ invitați.” (a fi, la prezent)",
+   "sunteți",
+   [
+    "suntem",
+    "sunt",
+    "ești"
+   ],
+   "Tu și sora ta = voi."
+  ],
+  [
+   "„Au înflorit lalelele din fața școlii.” Care e subiectul?",
+   "lalelele",
+   [
+    "școlii",
+    "fața",
+    "au înflorit"
+   ],
+   "Ce a înflorit? Lalelele."
+  ],
+  [
+   "„Pe bancă stau doi bunici.” Care e subiectul?",
+   "doi bunici",
+   [
+    "bancă",
+    "stau",
+    "pe bancă"
+   ],
+   "Cine stă? Doi bunici."
+  ],
+  [
+   "„Pe bancă stau doi bunici.” De ce e „stau” la plural?",
+   "subiectul arată doi bunici",
+   [
+    "banca e la plural",
+    "e o greșeală",
+    "predicatul e la trecut"
+   ],
+   "Subiectul stă după predicat, dar acordul rămâne."
+  ],
+  [
+   "Care propoziție are acordul corect?",
+   "Pe ramuri cântă păsările.",
+   [
+    "Pe ramuri cântăm păsările.",
+    "Pe ramuri cântați păsările.",
+    "Pe ramuri cânt păsările."
+   ],
+   "Păsările = ele: cântă."
+  ],
+  [
+   "„Ghiozdanul cu cărțile lui Matei ___ greu.” (a fi)",
+   "este",
+   [
+    "sunt",
+    "suntem",
+    "sunteți"
+   ],
+   "Ce este greu? Ghiozdanul, nu cărțile."
+  ],
+  [
+   "De ce spunem „Ghiozdanul cu cărțile este greu”, nu „sunt grele”?",
+   "subiectul este ghiozdanul, nu cărțile",
+   [
+    "cărțile sunt subiectul",
+    "e o regulă fără motiv",
+    "sună mai frumos"
+   ],
+   "Proba: el este greu."
+  ],
+  [
+   "„Fiecare dintre elevi ___ o diplomă.” (a primi, la trecut)",
+   "a primit",
+   [
+    "au primit",
+    "am primit",
+    "ați primit"
+   ],
+   "Fiecare = câte unul: singular."
+  ],
+  [
+   "„O sută de elevi ___ copaci.” (a planta, la trecut)",
+   "au plantat",
+   [
+    "a plantat",
+    "am plantat",
+    "ați plantat"
+   ],
+   "O sută de elevi sunt mulți: plural."
+  ],
+  [
+   "„Zece copii ___ în cor.” (a cânta, la prezent)",
+   "cântă",
+   [
+    "cânt",
+    "cântăm",
+    "cântați"
+   ],
+   "Zece copii = ei: cântă."
+  ],
+  [
+   "„Copilul aleargă.” Cum verificăm dacă e singular sau plural?",
+   "trecem propoziția la trecut",
+   [
+    "ne uităm doar la verb",
+    "ghicim",
+    "numărăm literele"
+   ],
+   "Copilul a alergat, copiii au alergat."
+  ],
+  [
+   "Trecut la trecut: „Copiii aleargă.” devine...",
+   "Copiii au alergat.",
+   [
+    "Copiii a alergat.",
+    "Copiii am alergat.",
+    "Copiii alerga."
+   ],
+   "Plural: au alergat."
+  ],
+  [
+   "Trecut la trecut: „Copilul aleargă.” devine...",
+   "Copilul a alergat.",
+   [
+    "Copilul au alergat.",
+    "Copilul am alergat.",
+    "Copilul ați alergat."
+   ],
+   "Singular: a alergat."
+  ],
+  [
+   "Care rând are un dezacord?",
+   "Toți copiii a mulțumit ghidului.",
+   [
+    "Toți copiii au mulțumit ghidului.",
+    "Fiecare copil a mulțumit ghidului.",
+    "Eu și Bianca am mulțumit ghidului."
+   ],
+   "Toți copiii = ei: au mulțumit."
+  ],
+  [
+   "Care rând este corect?",
+   "Fiecare dintre noi a adus o floare.",
+   [
+    "Fiecare dintre noi am adus o floare.",
+    "Fiecare dintre noi au adus o floare.",
+    "Fiecare dintre noi ați adus."
+   ],
+   "Fiecare = câte unul."
+  ],
+  [
+   "Care rând este corect?",
+   "Eu și Bianca am pregătit afișul.",
+   [
+    "Eu și Bianca au pregătit afișul.",
+    "Eu și Bianca a pregătit afișul.",
+    "Eu și Bianca ați pregătit afișul."
+   ],
+   "Eu și Bianca = noi."
+  ],
+  [
+   "De ce contează acordul, dacă tot se înțelege ce vrem să spunem?",
+   "dezacordul sună greșit și îl încurcă pe ascultător",
+   [
+    "nu contează deloc",
+    "doar la scris contează",
+    "doar la poezii contează"
+   ],
+   "Dezacordul e o greșeală de exprimare."
+  ],
+  [
+   "Ce formă e corectă cu subiectul subînțeles „noi”?",
+   "Am mers la bunici.",
+   [
+    "Au mers la bunici.",
+    "A mers la bunici.",
+    "Ați mers la bunici."
+   ],
+   "Noi am mers."
+  ],
+  [
+   "„___ la film diseară?” Ce predicat se potrivește cu „voi” subînțeles?",
+   "Mergeți",
+   [
+    "Mergem",
+    "Merg",
+    "Merge"
+   ],
+   "Voi mergeți."
+  ],
+  [
+   "„Ieri ___ un cățel în parc.” (eu, a găsi)",
+   "am găsit",
+   [
+    "a găsit",
+    "au găsit",
+    "ați găsit"
+   ],
+   "Eu am găsit."
+  ],
+  [
+   "Care predicat nu se potrivește cu „florile”?",
+   "a înflorit",
+   [
+    "au înflorit",
+    "înfloresc",
+    "vor înflori"
+   ],
+   "Florile = ele, plural."
+  ],
+  [
+   "Care predicat nu se potrivește cu „cartea”?",
+   "sunt pe masă",
+   [
+    "este pe masă",
+    "a fost pe masă",
+    "va fi pe masă"
+   ],
+   "Cartea = ea, singular."
+  ],
+  [
+   "„Mama și bunica ___ cozonac.” (a face, la prezent)",
+   "fac",
+   [
+    "face",
+    "facem",
+    "faceți"
+   ],
+   "Mama și bunica = ele: fac."
+  ],
+  [
+   "„Câinele și pisica ___ în curte.” (a dormi, la prezent)",
+   "dorm",
+   [
+    "doarme",
+    "dormim",
+    "dormiți"
+   ],
+   "Câinele și pisica = ei: dorm."
+  ],
+  [
+   "„Eu și fratele meu ___ la fotbal.” (a merge, la prezent)",
+   "mergem",
+   [
+    "merg",
+    "merge",
+    "mergeți"
+   ],
+   "Eu și fratele meu = noi."
+  ],
+  [
+   "„Tu și Ana ___ prietene bune.” (a fi, la prezent)",
+   "sunteți",
+   [
+    "suntem",
+    "sunt",
+    "este"
+   ],
+   "Tu și Ana = voi."
+  ],
+  [
+   "Care predicat se acordă cu „dumneavoastră”?",
+   "aveți",
+   [
+    "ai",
+    "are",
+    "avem"
+   ],
+   "Dumneavoastră cere pluralul."
+  ],
+  [
+   "Ce cuvânt ne poate păcăli în „Mingea copiilor este nouă”?",
+   "copiilor, care e la plural",
+   [
+    "mingea, care e la singular",
+    "nouă, care e un număr",
+    "este, care e verb"
+   ],
+   "Subiectul e mingea: este."
+  ],
+  [
+   "Corectează: „Mingea copiilor sunt nouă.”",
+   "Mingea copiilor este nouă.",
+   [
+    "Mingile copiilor este nouă.",
+    "Mingea copiilor suntem nouă.",
+    "Mingea copiilor sunteți nouă."
+   ],
+   "Ce e nou? Mingea."
+  ],
+  [
+   "Care propoziție are dezacord în persoană?",
+   "Eu citim o carte.",
+   [
+    "Eu citesc o carte.",
+    "Noi citim o carte.",
+    "Ei citesc o carte."
+   ],
+   "Eu citesc."
+  ],
+  [
+   "Care propoziție are dezacord în număr?",
+   "Copilul au plecat.",
+   [
+    "Copilul a plecat.",
+    "Copiii au plecat.",
+    "El a plecat."
+   ],
+   "Copilul = el: a plecat."
+  ],
+  [
+   "Ce faci după ce găsești predicatul și subiectul?",
+   "faci proba înlocuirii",
+   [
+    "ștergi subiectul",
+    "schimbi titlul",
+    "pui punct"
+   ],
+   "Înlocuiești cu el, ea, ei, ele, noi, voi."
+  ],
+  [
+   "Ana spune: „Toți a venit!” Cum o ajuți frumos?",
+   "repeți firesc: „Da, au venit toți!”",
+   [
+    "râzi de ea în fața clasei",
+    "o întrerupi cu „Greșit!”",
+    "nu-i mai vorbești"
+   ],
+   "Nu râdem și nu întrerupem."
+  ],
+  [
+   "„Vrăbiile ___ în nisip.” (a se scălda, la prezent)",
+   "se scaldă",
+   [
+    "ne scăldăm",
+    "vă scăldați",
+    "mă scald"
+   ],
+   "Vrăbiile = ele: se scaldă."
+  ],
+  [
+   "„Noi ___ temele împreună.” (a face, la trecut)",
+   "am făcut",
+   [
+    "au făcut",
+    "a făcut",
+    "ați făcut"
+   ],
+   "Noi am făcut."
+  ],
+  [
+   "„Voi ___ la concurs mâine.” (a participa, la viitor)",
+   "veți participa",
+   [
+    "vom participa",
+    "vor participa",
+    "va participa"
+   ],
+   "Voi veți participa."
+  ],
+  [
+   "„Ei ___ la concurs mâine.” (a participa, la viitor)",
+   "vor participa",
+   [
+    "veți participa",
+    "va participa",
+    "vom participa"
+   ],
+   "Ei vor participa."
+  ],
+  [
+   "„Ea ___ la concurs mâine.” (a participa, la viitor)",
+   "va participa",
+   [
+    "vor participa",
+    "vom participa",
+    "veți participa"
+   ],
+   "Ea va participa."
+  ],
+  [
+   "Care formă are un dezacord și trebuie corectată?",
+   "băieții joci",
+   [
+    "băieții joacă",
+    "ei joacă",
+    "băiatul joacă"
+   ],
+   "Băieții = ei: joacă."
+  ],
+  [
+   "Care propoziție are acordul corect?",
+   "Merele au căzut din pom.",
+   [
+    "Merele a căzut din pom.",
+    "Mărul au căzut din pom.",
+    "Merele am căzut din pom."
+   ],
+   "Merele = ele: au căzut."
+  ],
+  [
+   "Care propoziție are acordul corect?",
+   "Vecinul nostru a plecat la munte.",
+   [
+    "Vecinul nostru au plecat la munte.",
+    "Vecinii noștri a plecat la munte.",
+    "Vecinul nostru am plecat la munte."
+   ],
+   "Vecinul = el: a plecat."
+  ],
+  [
+   "Ce cuvânt trebuie schimbat în „Ursuleții se joacă și cade în zăpadă”?",
+   "cade → cad",
+   [
+    "se joacă → se joci",
+    "ursuleții → ursulețul se",
+    "zăpadă → zăpezi"
+   ],
+   "Ursuleții = ei: cad."
+  ],
+  [
+   "Care predicat se potrivește cu „fluturii și albinele”?",
+   "zboară",
+   [
+    "zbor",
+    "zburăm",
+    "zburați"
+   ],
+   "Fluturii și albinele = ei: zboară."
+  ]
+ ],
+ "greu": [
+  [
+   "Corectează: „Ghiozdanul cu cărțile lui Matei sunt greu.”",
+   "Ghiozdanul cu cărțile lui Matei este greu.",
+   [
+    "Ghiozdanele cu cărțile lui Matei este greu.",
+    "Ghiozdanul cu cărțile lui Matei suntem grei.",
+    "Ghiozdanul cu cărțile lui Matei sunteți greu."
+   ],
+   "Subiectul e ghiozdanul: este."
+  ],
+  [
+   "Corectează: „Fiecare dintre copii au primit o diplomă.”",
+   "Fiecare dintre copii a primit o diplomă.",
+   [
+    "Fiecare dintre copii am primit o diplomă.",
+    "Toți dintre copii a primit diplome.",
+    "Fiecare dintre copii ați primit o diplomă."
+   ],
+   "Fiecare = câte unul."
+  ],
+  [
+   "Corectează: „O sută de elevi a plantat copaci.”",
+   "O sută de elevi au plantat copaci.",
+   [
+    "O sută de elevi am plantat copaci.",
+    "O sută de elevi ați plantat copaci.",
+    "Un elev de o sută a plantat copaci."
+   ],
+   "Sunt mulți elevi: plural."
+  ],
+  [
+   "Corectează: „Au înflorit laleaua din fața școlii.”",
+   "A înflorit laleaua din fața școlii.",
+   [
+    "Au înflorit laleaua din fața școlilor.",
+    "Am înflorit laleaua din fața școlii.",
+    "Ați înflorit laleaua din fața școlii."
+   ],
+   "Laleaua = ea: a înflorit."
+  ],
+  [
+   "Corectează: „Pe bancă stă doi bunici.”",
+   "Pe bancă stau doi bunici.",
+   [
+    "Pe bancă stăm doi bunici.",
+    "Pe bănci stă doi bunici.",
+    "Pe bancă stați doi bunici."
+   ],
+   "Doi bunici = ei: stau."
+  ],
+  [
+   "Corectează: „Eu și Mara au pictat decorul.”",
+   "Eu și Mara am pictat decorul.",
+   [
+    "Eu și Mara a pictat decorul.",
+    "Eu și Mara ați pictat decorul.",
+    "Eu și Mara pictează decorul ieri."
+   ],
+   "Eu și Mara = noi."
+  ],
+  [
+   "Corectează: „Tu și Victor au adus costumele.”",
+   "Tu și Victor ați adus costumele.",
+   [
+    "Tu și Victor am adus costumele.",
+    "Tu și Victor a adus costumele.",
+    "Tu și Victor aduce costumele."
+   ],
+   "Tu și Victor = voi."
+  ],
+  [
+   "Care propoziție este corectă?",
+   "Vântul cu frunzele uscate se joacă prin curte.",
+   [
+    "Vântul cu frunzele uscate se joacă și se joci.",
+    "Vântul cu frunzele uscate ne jucăm prin curte.",
+    "Vântul cu frunzele uscate vă jucați prin curte."
+   ],
+   "Subiectul e vântul: se joacă."
+  ],
+  [
+   "Care propoziție este corectă?",
+   "Cutia cu bomboane a dispărut.",
+   [
+    "Cutia cu bomboane au dispărut.",
+    "Cutia cu bomboane am dispărut.",
+    "Cutia cu bomboane ați dispărut."
+   ],
+   "Ce a dispărut? Cutia."
+  ],
+  [
+   "Care propoziție are un dezacord ascuns?",
+   "Coșul cu mere sunt plin.",
+   [
+    "Coșul cu mere este plin.",
+    "Merele din coș sunt roșii.",
+    "Coșurile cu mere sunt pline."
+   ],
+   "Ce e plin? Coșul: este plin."
+  ],
+  [
+   "Câte dezacorduri sunt în: „Elevii a cântat. Fata au dansat. Noi am aplaudat.”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Elevii au cântat; fata a dansat."
+  ],
+  [
+   "Câte dezacorduri sunt în: „Copiii au plecat. Mama a gătit. Tu ați venit.”?",
+   "unul",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "Tu ai venit."
+  ],
+  [
+   "Care rând trebuie lăsat neschimbat de corector?",
+   "Fiecare dintre noi a adus o floare.",
+   [
+    "Elevii a vizitat muzeul.",
+    "Copilul au plecat.",
+    "Noi citesc."
+   ],
+   "Un corector bun schimbă doar ce e greșit."
+  ],
+  [
+   "„Copiii aleargă” și „Copilul aleargă”. Ce capcană arată?",
+   "predicate care sună la fel",
+   [
+    "cuvântul „fiecare”",
+    "numerele",
+    "cuvântul la plural de lângă predicat"
+   ],
+   "Verificăm trecând la trecut."
+  ],
+  [
+   "„Fiecare elev ___ ghiozdanul.” (a pregăti, la trecut)",
+   "și-a pregătit",
+   [
+    "și-au pregătit",
+    "ne-am pregătit",
+    "v-ați pregătit"
+   ],
+   "Fiecare = câte unul."
+  ],
+  [
+   "„Toți elevii ___ ghiozdanul.” (a pregăti, la trecut)",
+   "și-au pregătit",
+   [
+    "și-a pregătit",
+    "ne-am pregătit",
+    "v-ați pregătit"
+   ],
+   "Toți = ei."
+  ],
+  [
+   "„Douăzeci de păsări ___ pe sârmă.” (a sta, la prezent)",
+   "stau",
+   [
+    "stă",
+    "stăm",
+    "stați"
+   ],
+   "Douăzeci de păsări sunt multe."
+  ],
+  [
+   "„Un stol de păsări ___ deasupra lacului.” (a zbura, la trecut)",
+   "a zburat",
+   [
+    "au zburat",
+    "am zburat",
+    "ați zburat"
+   ],
+   "Ce a zburat? Stolul: unul singur."
+  ],
+  [
+   "„Mergeți și voi?” – „Da, ___ și noi.” Ce predicat se potrivește?",
+   "mergem",
+   [
+    "mergeți",
+    "merg",
+    "merge"
+   ],
+   "Noi mergem."
+  ],
+  [
+   "Ce pronume folosim la proba înlocuirii pentru „Eu, Ana și Dan”?",
+   "noi",
+   [
+    "ei",
+    "voi",
+    "ele"
+   ],
+   "Eu și oricine = noi."
+  ],
+  [
+   "Ce pronume folosim la proba înlocuirii pentru „Tu, Ana și Dan”?",
+   "voi",
+   [
+    "noi",
+    "ei",
+    "ele"
+   ],
+   "Tu și altcineva = voi."
+  ],
+  [
+   "„Eu, Ana și Dan ___ un castel.” (a construi, la trecut)",
+   "am construit",
+   [
+    "au construit",
+    "ați construit",
+    "a construit"
+   ],
+   "Eu și ceilalți = noi."
+  ],
+  [
+   "„Tu, Ana și Dan ___ un castel.” (a construi, la trecut)",
+   "ați construit",
+   [
+    "am construit",
+    "au construit",
+    "a construit"
+   ],
+   "Tu și ceilalți = voi."
+  ],
+  [
+   "Care propoziție are subiectul după predicat și acordul corect?",
+   "Au sosit musafirii.",
+   [
+    "A sosit musafirii.",
+    "Am sosit musafirii.",
+    "Ați sosit musafirii."
+   ],
+   "Cine a sosit? Musafirii = ei."
+  ],
+  [
+   "Care propoziție are subiectul după predicat și un dezacord?",
+   "În curte se joacă copiii și latră câinele, iar ciripește vrăbiile.",
+   [
+    "În curte se joacă copiii.",
+    "În curte latră câinele.",
+    "În curte ciripesc vrăbiile."
+   ],
+   "Vrăbiile = ele: ciripesc."
+  ],
+  [
+   "„Mergem la teatru.” Ce greșeală ar fi „Mergem la teatru, unde a văzut o piesă”?",
+   "subiectul noi cere „am văzut”",
+   [
+    "„mergem” trebuie la singular",
+    "lipsește subiectul scris",
+    "nu e nicio greșeală"
+   ],
+   "Subiectul subînțeles noi cere persoana I plural."
+  ],
+  [
+   "De ce spunem „Fiecare copil a primit”, nu „au primit”?",
+   "fiecare îi ia pe rând, câte unul",
+   [
+    "copiii sunt puțini",
+    "e la timpul trecut",
+    "fiecare e un pronume la plural"
+   ],
+   "Predicatul stă la singular."
+  ],
+  [
+   "De ce spunem „O sută de elevi au plantat”, deși „o sută” pare singular?",
+   "sunt foarte mulți elevi",
+   [
+    "„o” arată un singur elev",
+    "e o excepție fără motiv",
+    "sută e un verb"
+   ],
+   "Predicatul stă la plural."
+  ],
+  [
+   "Care propoziție corectează dezacordul din „Florile din vază s-a ofilit”?",
+   "Florile din vază s-au ofilit.",
+   [
+    "Floarea din vază s-au ofilit.",
+    "Florile din vază ne-am ofilit.",
+    "Florile din vază v-ați ofilit."
+   ],
+   "Florile = ele: s-au ofilit."
+  ],
+  [
+   "„Ana a spus: «Noi a terminat!»” Cum o corectezi blând?",
+   "„Da, am terminat cu toții!”",
+   [
+    "„Ha, ha, ai greșit!”",
+    "„Taci, nu știi să vorbești!”",
+    "„Nu mai vorbi cu noi.”"
+   ],
+   "Repetăm firesc forma corectă."
+  ],
+  [
+   "Care propoziție are acordul corect și la trecut, și la viitor?",
+   "Ieri elevii au fost la muzeu, iar mâine vor fi la teatru.",
+   [
+    "Ieri elevii a fost la muzeu, iar mâine va fi la teatru.",
+    "Ieri elevii au fost la muzeu, iar mâine va fi la teatru.",
+    "Ieri elevul au fost la muzeu."
+   ],
+   "Elevii = ei: au fost, vor fi."
+  ],
+  [
+   "Ce verificăm la acordul în persoană?",
+   "că predicatul are forma persoanei subiectului",
+   [
+    "că subiectul e la început",
+    "că predicatul are două cuvinte",
+    "că propoziția are punct"
+   ],
+   "Eu citesc, noi citim, voi citiți."
+  ],
+  [
+   "„Copiii din clasa noastră ___ cel mai frumos desen.” (a face, la trecut)",
+   "au făcut",
+   [
+    "a făcut",
+    "am făcut",
+    "ați făcut"
+   ],
+   "Copiii = ei."
+  ],
+  [
+   "„Clasa noastră ___ cel mai frumos desen.” (a face, la trecut)",
+   "a făcut",
+   [
+    "au făcut",
+    "am făcut",
+    "ați făcut"
+   ],
+   "Clasa = ea, singular."
+  ],
+  [
+   "„Echipa de copii ___ meciul.” (a câștiga, la trecut)",
+   "a câștigat",
+   [
+    "au câștigat",
+    "am câștigat",
+    "ați câștigat"
+   ],
+   "Ce a câștigat? Echipa: singular."
+  ],
+  [
+   "Care e subiectul în „Prin pădure se plimbă un urs cu doi pui”?",
+   "un urs",
+   [
+    "doi pui",
+    "pădure",
+    "se plimbă"
+   ],
+   "Cine se plimbă? Ursul. De aceea: se plimbă."
+  ],
+  [
+   "Care cuvânt înșală în „Cartea cu poze ale animalelor este nouă”?",
+   "animalelor",
+   [
+    "cartea",
+    "este",
+    "nouă"
+   ],
+   "E la plural, dar subiectul e cartea."
+  ],
+  [
+   "Câte rânduri corecte avea articolul pentru revistă, după Bipo?",
+   "două",
+   [
+    "niciunul",
+    "patru",
+    "șase"
+   ],
+   "Patru dezacorduri, iar două rânduri sunt corecte."
+  ],
+  [
+   "Câte dezacorduri avea articolul pentru revistă?",
+   "patru",
+   [
+    "două",
+    "unul",
+    "șase"
+   ],
+   "Bipo a găsit patru dezacorduri."
+  ],
+  [
+   "Ce face proba înlocuirii la „Musafirii bunicii a plecat”?",
+   "arată că „ei a plecat” sună greșit",
+   [
+    "arată că „ea a plecat” e corect",
+    "arată că subiectul e „bunicii”",
+    "nu arată nimic"
+   ],
+   "Musafirii = ei: au plecat."
+  ],
+  [
+   "Care e predicatul corect pentru „Ploaia și vântul”?",
+   "au stricat gardul",
+   [
+    "a stricat gardul",
+    "am stricat gardul",
+    "ați stricat gardul"
+   ],
+   "Ploaia și vântul = ele: au stricat."
+  ],
+  [
+   "Care propoziție nu are dezacord?",
+   "Bunica și bunicul ne așteaptă la poartă.",
+   [
+    "Bunica și bunicul ne așteptăm la poartă.",
+    "Bunica și bunicul vă așteptați la poartă.",
+    "Bunica ne așteaptă și ne așteaptăm."
+   ],
+   "Bunica și bunicul = ei: ne așteaptă."
+  ],
+  [
+   "„Astăzi a sosit la școală trei autocare.” Ce corectezi?",
+   "a sosit → au sosit",
+   [
+    "astăzi → ieri",
+    "trei → un",
+    "școală → școli"
+   ],
+   "Trei autocare = ele: au sosit."
+  ],
+  [
+   "„Un grup de turiști ___ cetatea.” (a vizita, la trecut)",
+   "a vizitat",
+   [
+    "au vizitat",
+    "am vizitat",
+    "ați vizitat"
+   ],
+   "Ce a vizitat? Grupul: singular."
+  ],
+  [
+   "Ce faci dacă predicatul sună la fel la singular și la plural?",
+   "treci propoziția la alt timp",
+   [
+    "schimbi subiectul cu un verb",
+    "ștergi propoziția",
+    "nu verifici"
+   ],
+   "Ex.: a alergat / au alergat."
+  ],
+  [
+   "Ce greșeală e în: „Noi, copiii, sunteți fericiți.”?",
+   "noi cere „suntem”",
+   [
+    "copiii cere „sunt”",
+    "lipsește virgula",
+    "nu e nicio greșeală"
+   ],
+   "Subiectul e noi: suntem."
+  ],
+  [
+   "„Voi, elevii, ___ invitați la serbare.” (a fi)",
+   "sunteți",
+   [
+    "sunt",
+    "suntem",
+    "este"
+   ],
+   "Subiectul e voi: sunteți."
+  ],
+  [
+   "Ce înseamnă că predicatul se acordă „în număr”?",
+   "singular cu singular, plural cu plural",
+   [
+    "predicatul arată ora",
+    "predicatul se scrie cu cifre",
+    "predicatul are mereu două cuvinte"
+   ],
+   "Elevul a vizitat, elevii au vizitat."
+  ],
+  [
+   "Care propoziție are două predicate acordate corect cu același subiect?",
+   "Copiii râd și cântă.",
+   [
+    "Copiii râde și cântă.",
+    "Copiii râd și cântăm.",
+    "Copiii râdem și cântă."
+   ],
+   "Copiii = ei: râd, cântă."
+  ],
+  [
+   "Care e varianta corectă a rândului: „Fiecare dintre noi am adus o floare.”?",
+   "Fiecare dintre noi a adus o floare.",
+   [
+    "Fiecare dintre noi au adus o floare.",
+    "Fiecare dintre noi ați adus o floare.",
+    "Fiecare dintre noi aduce flori ieri."
+   ],
+   "Fiecare = câte unul."
+  ],
+  [
+   "Corectează: „Copiii clasei a patra merge în excursie.”",
+   "Copiii clasei a patra merg în excursie.",
+   [
+    "Copilul clasei a patra merg în excursie.",
+    "Copiii clasei a patra mergem în excursie.",
+    "Copiii clasei a patra mergeți."
+   ],
+   "Copiii = ei: merg."
+  ],
+  [
+   "„Bunicul și cu mine ___ la pescuit.” (a merge, la trecut)",
+   "am mers",
+   [
+    "au mers",
+    "a mers",
+    "ați mers"
+   ],
+   "Bunicul și eu = noi."
+  ],
+  [
+   "Ce pereche subiect–predicat are acordul corect?",
+   "dumneavoastră aveți",
+   [
+    "dumneavoastră ai",
+    "dumneavoastră are",
+    "dumneavoastră avem"
+   ],
+   "Dumneavoastră cere pluralul."
+  ],
+  [
+   "Care propoziție are acord în persoană greșit, dar număr corect?",
+   "Noi citiți.",
+   [
+    "Noi citim.",
+    "Eu citim.",
+    "Voi citiți."
+   ],
+   "Noi și voi sunt la plural, dar persoane diferite."
+  ],
+  [
+   "Care propoziție are acord în număr greșit, dar persoana corectă?",
+   "Ei citește.",
+   [
+    "Ei citesc.",
+    "Noi citiți.",
+    "El citește."
+   ],
+   "Ei și el sunt persoana a III-a, dar numere diferite."
+  ]
+ ]
+}

@@ -1,0 +1,1660 @@
+{
+ "id": "4-stiinte-anotimpuri-vremea",
+ "titlu": "Anotimpurile și modificările vremii",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Câte anotimpuri are anul?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "șase"
+   ],
+   "Primăvara, vara, toamna, iarna.",
+   "🍂"
+  ],
+  [
+   "Câte luni are fiecare anotimp?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "șase"
+   ],
+   "Patru anotimpuri × trei luni."
+  ],
+  [
+   "Cum stă axa Pământului?",
+   "înclinată",
+   [
+    "perfect dreaptă",
+    "culcată de tot",
+    "îndoită ca un arc"
+   ],
+   "Rămâne aplecată spre aceeași parte."
+  ],
+  [
+   "Ce anotimp e la noi în iunie?",
+   "vara",
+   [
+    "iarna",
+    "toamna",
+    "primăvara"
+   ],
+   "Jumătatea noastră e aplecată spre Soare.",
+   "☀️"
+  ],
+  [
+   "Ce anotimp e la noi în decembrie?",
+   "iarna",
+   [
+    "vara",
+    "primăvara",
+    "toamna"
+   ],
+   "Jumătatea noastră e aplecată în partea opusă.",
+   "❄️"
+  ],
+  [
+   "Cum cad razele Soarelui vara, la prânz?",
+   "aproape drept",
+   [
+    "foarte oblic, aproape culcat",
+    "nu cad deloc",
+    "doar noaptea"
+   ],
+   "Soarele urcă sus pe cer."
+  ],
+  [
+   "Cum cad razele Soarelui iarna?",
+   "oblic, adică pieziș",
+   [
+    "perfect drept, de sus",
+    "nu cad deloc",
+    "mai drept decât vara"
+   ],
+   "Soarele rămâne jos."
+  ],
+  [
+   "Cum e umbra ta vara, la prânz?",
+   "scurtă",
+   [
+    "foarte lungă",
+    "nu ai umbră deloc",
+    "cât un copac"
+   ],
+   "Soarele e sus."
+  ],
+  [
+   "Cum e umbra ta iarna, la prânz?",
+   "lungă",
+   [
+    "foarte scurtă",
+    "nu ai umbră",
+    "cât o furnică"
+   ],
+   "Soarele e jos."
+  ],
+  [
+   "Când e ziua cea mai lungă?",
+   "pe 21 iunie",
+   [
+    "pe 21 decembrie",
+    "pe 1 ianuarie",
+    "pe 1 martie"
+   ],
+   "Solstițiul de vară."
+  ],
+  [
+   "Când e ziua cea mai scurtă?",
+   "pe 21 decembrie",
+   [
+    "pe 21 iunie",
+    "pe 1 august",
+    "pe 1 mai"
+   ],
+   "Solstițiul de iarnă."
+  ],
+  [
+   "Cum se numesc ziua cea mai lungă și cea mai scurtă?",
+   "solstiții",
+   [
+    "echinocții",
+    "eclipse",
+    "anotimpuri"
+   ],
+   "Solstițiul de vară și de iarnă."
+  ],
+  [
+   "Cum se numesc zilele în care ziua e egală cu noaptea?",
+   "echinocții",
+   [
+    "solstiții",
+    "eclipse",
+    "furtuni"
+   ],
+   "Pe la 20 martie și 23 septembrie."
+  ],
+  [
+   "Când începe primăvara în calendarul nostru?",
+   "la 1 martie",
+   [
+    "la 1 ianuarie",
+    "la 1 iunie",
+    "la 1 decembrie"
+   ],
+   "Anotimpurile încep pe 1.",
+   "🌷"
+  ],
+  [
+   "Când începe iarna în calendarul nostru?",
+   "la 1 decembrie",
+   [
+    "la 1 ianuarie",
+    "la 1 noiembrie",
+    "la 1 martie"
+   ],
+   "Decembrie, ianuarie, februarie."
+  ],
+  [
+   "Ce vânt rece bate iarna în estul țării?",
+   "crivățul",
+   [
+    "alizeul",
+    "musonul",
+    "briza de mare"
+   ],
+   "Poate stârni viscol.",
+   "🌬️"
+  ],
+  [
+   "Ce fac berzele și rândunelele toamna?",
+   "pleacă spre țările calde",
+   [
+    "hibernează în bârlog",
+    "își schimbă penele în alb",
+    "rămân la noi"
+   ],
+   "Se întorc primăvara."
+  ],
+  [
+   "Ce animal hibernează iarna?",
+   "ariciul",
+   [
+    "barza",
+    "vrabia",
+    "vulpea"
+   ],
+   "Și liliacul.",
+   "🦔"
+  ],
+  [
+   "Ce fac copacii toamna?",
+   "își pierd frunzele",
+   [
+    "înfloresc",
+    "fac fructe noi",
+    "cresc frunze noi"
+   ],
+   "Frunzele cad.",
+   "🍁"
+  ],
+  [
+   "Ce fac plantele primăvara?",
+   "înfloresc",
+   [
+    "își pierd frunzele",
+    "dorm sub zăpadă",
+    "se usucă"
+   ],
+   "Revin păsările călătoare.",
+   "🌸"
+  ],
+  [
+   "Ce înseamnă vremea?",
+   "starea aerului într-un loc și într-un moment",
+   [
+    "anotimpul anului care vine după cel de acum",
+    "numele unei luni de iarnă, cu zăpadă",
+    "ora din zi"
+   ],
+   "Temperatură, nori, precipitații, vânt."
+  ],
+  [
+   "Cum se numește apa care cade din nori?",
+   "precipitații",
+   [
+    "evaporare",
+    "rouă",
+    "ceață"
+   ],
+   "Ploaie, ninsoare, lapoviță, grindină.",
+   "🌧️"
+  ],
+  [
+   "Ce este lapovița?",
+   "ploaie amestecată cu zăpadă",
+   [
+    "gheață pe drum",
+    "nor lângă pământ",
+    "vânt puternic cu zăpadă și ger mare"
+   ],
+   "O precipitație."
+  ],
+  [
+   "Ce este grindina?",
+   "bucăți de gheață care cad din norii de furtună",
+   [
+    "picături de rouă pe iarbă, dimineața devreme",
+    "un vânt cald de vară, din sud",
+    "un nor jos"
+   ],
+   "Cade mai ales vara.",
+   "🧊"
+  ],
+  [
+   "Ce este roua?",
+   "picături de apă pe iarba rece, dimineața",
+   [
+    "gheață pe drum, iarna, pe care aluneci ușor",
+    "un vânt puternic",
+    "bucăți de gheață din nori"
+   ],
+   "Se formează lângă pământ.",
+   "💧"
+  ],
+  [
+   "Ce este ceața?",
+   "un nor chiar lângă pământ",
+   [
+    "gheață pe crengi",
+    "ploaie cu zăpadă",
+    "un vânt rece"
+   ],
+   "Toamna vine ceața.",
+   "🌫️"
+  ],
+  [
+   "Ce este bruma?",
+   "gheață fină pe iarbă, sub zero grade",
+   [
+    "picături calde pe frunze",
+    "nor înalt",
+    "ploaie mare"
+   ],
+   "Prima brumă vine toamna."
+  ],
+  [
+   "Ce este poleiul?",
+   "gheață pe drum",
+   [
+    "apă caldă pe drum",
+    "nisip pe drum",
+    "frunze pe drum"
+   ],
+   "Iarna aluneci ușor."
+  ],
+  [
+   "Ce este viscolul?",
+   "vânt puternic cu zăpadă",
+   [
+    "ploaie caldă de vară",
+    "ceață ușoară",
+    "rouă"
+   ],
+   "Crivățul poate stârni viscol."
+  ],
+  [
+   "Ce vedem întâi la furtună?",
+   "fulgerul",
+   [
+    "tunetul",
+    "curcubeul",
+    "ceața"
+   ],
+   "Lumina e mai rapidă decât sunetul.",
+   "⚡"
+  ],
+  [
+   "Unde ne adăpostim la furtună?",
+   "într-o clădire",
+   [
+    "sub un copac singuratic",
+    "pe vârful dealului",
+    "în mijlocul câmpului"
+   ],
+   "Fulgerul lovește locurile înalte."
+  ],
+  [
+   "Când apare curcubeul?",
+   "după ploaie, când Soarele e în spatele nostru",
+   [
+    "noaptea, fără Soare, când e lună plină pe cer",
+    "iarna, pe gheață",
+    "la miezul nopții"
+   ],
+   "Lumina se desface în culori.",
+   "🌈"
+  ],
+  [
+   "Cu ce măsurăm temperatura aerului?",
+   "cu termometrul",
+   [
+    "cu girueta",
+    "cu pluviometrul",
+    "cu anemometrul"
+   ],
+   "În grade Celsius.",
+   "🌡️"
+  ],
+  [
+   "La câte grade îngheață apa?",
+   "zero grade",
+   [
+    "zece grade",
+    "o sută de grade",
+    "minus zece grade"
+   ],
+   "Sub zero scriem cu minus."
+  ],
+  [
+   "Ce înseamnă minus trei grade?",
+   "trei grade sub zero",
+   [
+    "trei grade peste zero",
+    "treizeci de grade",
+    "zero grade"
+   ],
+   "Se scrie −3 °C."
+  ],
+  [
+   "Cum se numesc oamenii care studiază vremea?",
+   "meteorologi",
+   [
+    "astronauți",
+    "medici",
+    "geografi de hărți"
+   ],
+   "Ei fac prognoza."
+  ],
+  [
+   "Ce arată pluviometrul?",
+   "cât a plouat",
+   [
+    "din ce parte bate vântul",
+    "temperatura",
+    "ora exactă"
+   ],
+   "Adună apa de ploaie."
+  ],
+  [
+   "Ce arată girueta?",
+   "din ce parte bate vântul",
+   [
+    "cât a plouat",
+    "cât e de cald",
+    "cât e ceasul"
+   ],
+   "Se întoarce după vânt."
+  ],
+  [
+   "Ce arată anemometrul?",
+   "cât de tare bate vântul",
+   [
+    "din ce parte bate vântul",
+    "cât a plouat",
+    "temperatura"
+   ],
+   "Are căușe care se învârt."
+  ],
+  [
+   "Ce este prognoza vremii?",
+   "ce vreme va fi în zilele următoare",
+   [
+    "vremea de anul trecut, scrisă într-un caiet vechi",
+    "un instrument cu căușe",
+    "o furtună"
+   ],
+   "Meteorologii o fac."
+  ],
+  [
+   "Ce simbol înseamnă ninsoare?",
+   "fulgul",
+   [
+    "soarele",
+    "norul simplu",
+    "picătura"
+   ],
+   "Simbolurile de pe hartă.",
+   "❄️"
+  ],
+  [
+   "Ce simbol înseamnă senin?",
+   "soarele",
+   [
+    "norul",
+    "fulgul",
+    "fulgerul"
+   ],
+   "Cer fără nori.",
+   "☀️"
+  ],
+  [
+   "Anotimpurile vin din apropierea și depărtarea Pământului de Soare?",
+   "nu",
+   [
+    "da"
+   ],
+   "Vin din înclinarea axei."
+  ],
+  [
+   "Unde citim temperatura aerului?",
+   "la umbră",
+   [
+    "în plin soare",
+    "în frigider",
+    "în apă fierbinte"
+   ],
+   "Termometrul la soare arată prea mult."
+  ],
+  [
+   "Ce anotimp e în Australia când la noi e iarnă?",
+   "vara",
+   [
+    "tot iarna",
+    "toamna",
+    "primăvara"
+   ],
+   "Anotimpurile sunt inverse.",
+   "🏖️"
+  ],
+  [
+   "În ce luni vin de obicei cele mai calde zile la noi?",
+   "iulie și august",
+   [
+    "ianuarie și februarie",
+    "martie și aprilie",
+    "noiembrie și decembrie"
+   ],
+   "Pământul se încălzește încet."
+  ],
+  [
+   "În ce lună e de obicei cel mai frig la noi?",
+   "ianuarie",
+   [
+    "iulie",
+    "mai",
+    "septembrie"
+   ],
+   "Cele mai reci zile."
+  ],
+  [
+   "Ce animal doarme mult iarna în bârlog?",
+   "ursul",
+   [
+    "barza",
+    "rândunica",
+    "cucul"
+   ],
+   "Ursul doarme mult.",
+   "🐻"
+  ],
+  [
+   "Ce anotimp vine după iarnă?",
+   "primăvara",
+   [
+    "toamna",
+    "vara",
+    "tot iarna"
+   ],
+   "Anul se repetă."
+  ],
+  [
+   "Ce anotimp vine după vară?",
+   "toamna",
+   [
+    "primăvara",
+    "iarna",
+    "tot vara"
+   ],
+   "Septembrie începe toamna."
+  ],
+  [
+   "Ce cade iarna din nori?",
+   "ninsoarea",
+   [
+    "grindina de vară",
+    "roua",
+    "ceața"
+   ],
+   "Fulgii de zăpadă.",
+   "🌨️"
+  ],
+  [
+   "Ce simbol înseamnă furtună cu fulgere?",
+   "norul cu fulger",
+   [
+    "soarele",
+    "fulgul",
+    "norul simplu"
+   ],
+   "Simbolurile hărții meteo."
+  ],
+  [
+   "Când începe vara în calendarul nostru?",
+   "la 1 iunie",
+   [
+    "la 1 martie",
+    "la 1 august",
+    "la 1 decembrie"
+   ],
+   "Iunie, iulie, august."
+  ],
+  [
+   "Ce fel de vreme e canicula?",
+   "foarte cald",
+   [
+    "foarte frig",
+    "foarte ceață",
+    "foarte vânt cu zăpadă"
+   ],
+   "Canicula vine vara."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce avem anotimpuri?",
+   "axa Pământului e înclinată, mereu spre aceeași parte",
+   [
+    "Pământul se apropie vara de Soare și se depărtează iarna",
+    "Soarele se aprinde mai tare vara",
+    "Luna acoperă Soarele iarna"
+   ],
+   "Secretul e axa."
+  ],
+  [
+   "Ce anotimp e la noi în martie?",
+   "primăvara",
+   [
+    "vara",
+    "toamna",
+    "iarna"
+   ],
+   "Axa nu e aplecată nici spre Soare, nici invers."
+  ],
+  [
+   "Ce anotimp e la noi în septembrie?",
+   "toamna",
+   [
+    "primăvara",
+    "vara",
+    "iarna"
+   ],
+   "Ca în martie, axa nu e aplecată spre Soare."
+  ],
+  [
+   "Ce se întâmplă cu pata de lumină când înclinăm lanterna?",
+   "se lățește și devine palidă",
+   [
+    "se micșorează și devine foarte puternică",
+    "dispare",
+    "se colorează"
+   ],
+   "Aceeași lumină pe o suprafață mai mare."
+  ],
+  [
+   "De ce razele oblice încălzesc mai puțin?",
+   "aceeași lumină se întinde pe o suprafață mai mare",
+   [
+    "razele oblice sunt mai reci când pleacă de la Soare, iarna",
+    "ajung noaptea",
+    "sunt mai scurte"
+   ],
+   "Fiecare bucată primește mai puțină căldură."
+  ],
+  [
+   "Cât ține ziua pe 21 iunie, la noi, cam?",
+   "cincisprezece ore și jumătate",
+   [
+    "nouă ore",
+    "douăzeci și patru de ore",
+    "cinci ore"
+   ],
+   "Solstițiul de vară."
+  ],
+  [
+   "Cât ține ziua pe 21 decembrie, la noi, cam?",
+   "nouă ore",
+   [
+    "cincisprezece ore și jumătate",
+    "douăzeci de ore",
+    "două ore"
+   ],
+   "Solstițiul de iarnă."
+  ],
+  [
+   "De ce vara zilele sunt lungi?",
+   "jumătatea noastră e aplecată spre Soare, care stă mai mult pe cer",
+   [
+    "vara Pământul se rotește mult mai încet decât iarna, deci o zi ține mai mult",
+    "vara Soarele e mai mare",
+    "vara nu e noapte"
+   ],
+   "Înclinarea schimbă lungimea zilei."
+  ],
+  [
+   "Ce două lucruri se adună vara ca să fie cald?",
+   "razele aproape drepte și zilele lungi",
+   [
+    "razele oblice și zilele scurte de vară",
+    "norii și ceața",
+    "vântul și ploaia"
+   ],
+   "Iarna e invers."
+  ],
+  [
+   "Ce aduc iarna razele oblice și zilele scurte?",
+   "frigul",
+   [
+    "căldura mare",
+    "caniculă",
+    "furtuni de vară"
+   ],
+   "Mai puțină căldură, mai puține ore."
+  ],
+  [
+   "Cum e vremea primăvara la noi?",
+   "se încălzește treptat, dar e schimbătoare",
+   [
+    "e mereu foarte cald, ca în mijlocul verii",
+    "e ger mare",
+    "e mereu ceață"
+   ],
+   "Uneori ninge chiar în aprilie."
+  ],
+  [
+   "Cum e vremea vara la noi?",
+   "caldă, cu caniculă, averse și grindină",
+   [
+    "cu ger, viscol și polei pe drumuri",
+    "cu brumă",
+    "cu crivăț"
+   ],
+   "Zile de caniculă."
+  ],
+  [
+   "Ce aduce toamna la noi?",
+   "ceață, ploi mărunte și prima brumă",
+   [
+    "caniculă și grindină multă, ca vara",
+    "înflorirea pomilor",
+    "întoarcerea berzelor"
+   ],
+   "Se răcește."
+  ],
+  [
+   "Ce aduce iarna la noi?",
+   "ger, ninsoare și polei",
+   [
+    "caniculă și averse de vară",
+    "rouă caldă",
+    "înflorire"
+   ],
+   "Și viscol, în est."
+  ],
+  [
+   "Ce se întâmplă cu păsările călătoare primăvara?",
+   "se întorc",
+   [
+    "pleacă spre țările calde",
+    "hibernează",
+    "își pierd penele"
+   ],
+   "Berzele și rândunelele revin."
+  ],
+  [
+   "Ce animal zburător hibernează iarna?",
+   "liliacul",
+   [
+    "barza",
+    "rândunica",
+    "vrabia"
+   ],
+   "Și ariciul."
+  ],
+  [
+   "Ce se coace vara?",
+   "fructele",
+   [
+    "mugurii",
+    "florile de ghiocel",
+    "zăpada"
+   ],
+   "Vara e cald."
+  ],
+  [
+   "Ce elemente are vremea?",
+   "temperatura, norii, precipitațiile și vântul",
+   [
+    "anotimpul, luna, ziua și ora",
+    "doar ploaia",
+    "doar Soarele"
+   ],
+   "Starea aerului."
+  ],
+  [
+   "Cât de repede se poate schimba vremea?",
+   "chiar de la o oră la alta",
+   [
+    "doar o dată pe an, de la un anotimp la altul",
+    "niciodată",
+    "doar noaptea"
+   ],
+   "Vremea e schimbătoare."
+  ],
+  [
+   "Care sunt precipitații?",
+   "ploaia, ninsoarea, lapovița, grindina",
+   [
+    "roua, ceața, bruma și chiciura de pe crengi",
+    "vântul și norii",
+    "curcubeul"
+   ],
+   "Apa care cade din nori."
+  ],
+  [
+   "Ce fenomen se formează lângă pământ, nu cade din nori?",
+   "roua",
+   [
+    "ploaia",
+    "ninsoarea",
+    "grindina"
+   ],
+   "Picături pe iarba rece."
+  ],
+  [
+   "Ce este chiciura?",
+   "gheață pe crengi și pe fire, din ceața de pe ger",
+   [
+    "picături de ploaie caldă, care cad din norii de vară",
+    "un vânt de vară",
+    "un nor înalt"
+   ],
+   "Ceața îngheață pe crengi."
+  ],
+  [
+   "De ce vedem fulgerul înaintea tunetului?",
+   "lumina călătorește mult mai repede decât sunetul",
+   [
+    "tunetul pornește mult mai târziu de la nor, după fulger",
+    "fulgerul e mai aproape",
+    "urechile sunt lente"
+   ],
+   "Lumina e cea mai rapidă."
+  ],
+  [
+   "De ce nu ne adăpostim sub un copac singuratic la furtună?",
+   "fulgerul lovește des în locurile înalte",
+   [
+    "copacii se rup mereu la ploaie",
+    "copacii atrag grindina",
+    "e prea întuneric"
+   ],
+   "Intrăm într-o clădire."
+  ],
+  [
+   "Cum se formează curcubeul?",
+   "lumina trece prin picăturile de ploaie și se desface în culori",
+   [
+    "norii se colorează singuri după ploaie, ca niște creioane colorate",
+    "pământul strălucește",
+    "Luna îl pictează"
+   ],
+   "Soarele în spate, picături în față."
+  ],
+  [
+   "Unde ține meteorologul termometrul?",
+   "într-un adăpost alb, la umbră, la cam doi metri de sol",
+   [
+    "în plin soare, pe asfalt, ca să fie cald",
+    "în frigider",
+    "în buzunar"
+   ],
+   "Citit la ore fixe."
+  ],
+  [
+   "De ce termometrul pus în soare arată greșit?",
+   "se încălzește singur și arată mai mult decât aerul",
+   [
+    "arată mai puțin, fiindcă soarele îl răcește pe dinăuntru",
+    "se strică imediat",
+    "arată ora"
+   ],
+   "A treia capcană."
+  ],
+  [
+   "Ce instrument are căușe care se învârt?",
+   "anemometrul",
+   [
+    "termometrul",
+    "pluviometrul",
+    "girueta"
+   ],
+   "Arată cât de tare bate vântul."
+  ],
+  [
+   "Ce instrument adună apa de ploaie?",
+   "pluviometrul",
+   [
+    "termometrul",
+    "anemometrul",
+    "girueta"
+   ],
+   "Arată cât a plouat."
+  ],
+  [
+   "Cum fac meteorologii prognoza?",
+   "adună observațiile din toată țara",
+   [
+    "ghicesc după culoarea norilor dintr-un singur loc",
+    "întreabă animalele",
+    "aruncă o monedă"
+   ],
+   "Apoi spun cum va fi vremea."
+  ],
+  [
+   "Ce simbol înseamnă ploaie?",
+   "norul cu picături",
+   [
+    "soarele",
+    "fulgul",
+    "norul simplu"
+   ],
+   "Simbolurile hărții meteo."
+  ],
+  [
+   "Ce simbol înseamnă noros?",
+   "norul",
+   [
+    "soarele",
+    "fulgul",
+    "picătura"
+   ],
+   "Cer acoperit."
+  ],
+  [
+   "Când e Pământul cel mai aproape de Soare?",
+   "la începutul lui ianuarie",
+   [
+    "la sfârșitul lui iulie",
+    "în august",
+    "niciodată"
+   ],
+   "Și la noi e tocmai iarnă!"
+  ],
+  [
+   "De ce faptul că Pământul e cel mai aproape de Soare în ianuarie arată prima capcană?",
+   "la noi e iarnă tocmai atunci, deci distanța nu face anotimpurile",
+   [
+    "în ianuarie e cea mai caldă vară la noi",
+    "ianuarie e vara",
+    "nu arată nimic"
+   ],
+   "Anotimpurile vin din înclinare."
+  ],
+  [
+   "De ce copiii din Australia petrec Crăciunul la plajă?",
+   "în jumătatea de sud anotimpurile sunt invers, e vară",
+   [
+    "în Australia e mereu iarnă, dar copiilor de acolo le place frigul",
+    "Crăciunul e vara peste tot",
+    "nu e adevărat"
+   ],
+   "Când la noi e iarnă, acolo e vară."
+  ],
+  [
+   "De ce ziua cea mai lungă nu e și cea mai caldă?",
+   "Pământul și apele se încălzesc încet",
+   [
+    "în iunie Soarele e mai departe și mai rece",
+    "în iunie plouă mereu",
+    "e o greșeală"
+   ],
+   "Ca o oală mare pe foc."
+  ],
+  [
+   "Ce arată că drumul Pământului nu face anotimpurile?",
+   "drumul e aproape un cerc",
+   [
+    "drumul e foarte lung și strâmb, ca un zigzag",
+    "Pământul nu are drum",
+    "Soarele se mișcă"
+   ],
+   "Distanța se schimbă foarte puțin."
+  ],
+  [
+   "Ce face Soarele în circuitul apei?",
+   "încălzește apa, care se evaporă",
+   [
+    "îngheață apa din nori, ca să cadă zăpada",
+    "face apa sărată",
+    "oprește ploaia"
+   ],
+   "Vaporii urcă și formează nori."
+  ],
+  [
+   "Ce formează vaporii care urcă și se răcesc?",
+   "norii",
+   [
+    "zăpada de pe munte",
+    "roua",
+    "solul"
+   ],
+   "Din nori cad ploaia și ninsoarea."
+  ],
+  [
+   "Ce e un an, legat de Pământ?",
+   "timpul unui ocol întreg în jurul Soarelui",
+   [
+    "timpul unei rotații în jurul axei, cam 24 de ore",
+    "o lună",
+    "o săptămână"
+   ],
+   "Revoluția."
+  ],
+  [
+   "Cum e soarele vara la prânz, față de iarnă?",
+   "mai sus pe cer",
+   [
+    "mai jos pe cer",
+    "la fel de sus",
+    "sub orizont"
+   ],
+   "De aceea umbra e scurtă."
+  ],
+  [
+   "Când e umbra ta mai lungă decât tine?",
+   "iarna, la prânz",
+   [
+    "vara, la prânz",
+    "niciodată",
+    "în iunie, mereu"
+   ],
+   "Soarele e jos."
+  ],
+  [
+   "Ce înseamnă „solstițiul de vară”?",
+   "ziua cea mai lungă din an",
+   [
+    "ziua cea mai scurtă din an",
+    "ziua egală cu noaptea",
+    "prima zi de școală"
+   ],
+   "21 iunie."
+  ],
+  [
+   "Ce înseamnă „echinocțiu”?",
+   "ziua egală cu noaptea",
+   [
+    "ziua cea mai lungă",
+    "ziua cea mai scurtă",
+    "noaptea fără Lună"
+   ],
+   "Martie și septembrie."
+  ],
+  [
+   "Ce faci când prognoza spune minus zece grade și ninsoare?",
+   "mă îmbrac cu haine groase, căciulă și mănuși",
+   [
+    "ies în tricou și sandale, la o plimbare lungă prin parc",
+    "nu mă îmbrac deloc",
+    "merg la plajă"
+   ],
+   "Aplicăm prognoza."
+  ],
+  [
+   "De ce iarna aluneci ușor pe drum?",
+   "e polei, adică gheață pe drum",
+   [
+    "e rouă caldă pe drum",
+    "e prea mult soare",
+    "e nisip"
+   ],
+   "Poleiul e periculos."
+  ],
+  [
+   "Ce anotimp aduce prima brumă?",
+   "toamna",
+   [
+    "vara",
+    "primăvara târzie",
+    "niciunul"
+   ],
+   "Toamna se răcește."
+  ],
+  [
+   "Ce fac oamenii când vine viscolul?",
+   "stau la adăpost",
+   [
+    "ies la plajă",
+    "merg cu bicicleta pe câmp",
+    "deschid geamurile"
+   ],
+   "Vânt puternic cu zăpadă."
+  ],
+  [
+   "Ce măsoară termometrul?",
+   "temperatura aerului",
+   [
+    "cât a plouat",
+    "direcția vântului",
+    "puterea vântului"
+   ],
+   "În grade Celsius."
+  ],
+  [
+   "În ce unitate măsurăm temperatura?",
+   "grade Celsius",
+   [
+    "metri",
+    "litri",
+    "kilograme"
+   ],
+   "Se scrie °C."
+  ],
+  [
+   "Ce culoare are adăpostul termometrului?",
+   "alb",
+   [
+    "negru",
+    "roșu",
+    "verde închis"
+   ],
+   "Albul nu se încălzește la soare."
+  ],
+  [
+   "Ce fenomen apare vara, la furtună?",
+   "grindina",
+   [
+    "bruma",
+    "chiciura",
+    "poleiul"
+   ],
+   "Bucăți de gheață din nori."
+  ],
+  [
+   "Ce fenomen e periculos pe drum iarna?",
+   "poleiul",
+   [
+    "roua",
+    "curcubeul",
+    "ceața de vară"
+   ],
+   "Gheață pe drum."
+  ],
+  [
+   "Ce anotimp e la noi în ianuarie?",
+   "iarna",
+   [
+    "vara",
+    "toamna",
+    "primăvara"
+   ],
+   "Cele mai reci zile."
+  ]
+ ],
+ "greu": [
+  [
+   "Luni, temperatura a urcat de la −3 °C la 0 °C. Cu câte grade s-a încălzit?",
+   "cu 3 grade",
+   [
+    "cu 0 grade",
+    "cu 6 grade",
+    "cu 30 de grade"
+   ],
+   "De la −3 la 0 sunt 3 grade."
+  ],
+  [
+   "Miercuri, temperatura a urcat de la −7 °C la 1 °C. Cu câte grade s-a încălzit?",
+   "cu 8 grade",
+   [
+    "cu 6 grade",
+    "cu 7 grade",
+    "cu 1 grad"
+   ],
+   "7 până la zero și încă 1."
+  ],
+  [
+   "Temperatura a scăzut de la 2 °C la −2 °C. Cu câte grade s-a răcit?",
+   "cu 4 grade",
+   [
+    "cu 0 grade",
+    "cu 2 grade",
+    "cu 22 de grade"
+   ],
+   "2 până la zero și încă 2."
+  ],
+  [
+   "Temperatura a urcat de la −5 °C la 3 °C. Cu câte grade?",
+   "cu 8 grade",
+   [
+    "cu 2 grade",
+    "cu 5 grade",
+    "cu 3 grade"
+   ],
+   "5 până la zero și încă 3."
+  ],
+  [
+   "Ce e mai frig: −8 °C sau −3 °C?",
+   "−8 °C",
+   [
+    "−3 °C",
+    "sunt la fel",
+    "0 °C"
+   ],
+   "Cu cât mai departe sub zero, cu atât mai frig."
+  ],
+  [
+   "Ce temperatură e mai caldă: −1 °C sau −6 °C?",
+   "−1 °C",
+   [
+    "−6 °C",
+    "sunt la fel",
+    "−10 °C"
+   ],
+   "Mai aproape de zero, mai cald."
+  ],
+  [
+   "Un coleg spune: „Vara e cald pentru că Pământul se apropie de Soare.” Ce îi răspunzi?",
+   "vara vine din înclinarea axei: raze drepte și zile lungi",
+   [
+    "are dreptate, vara Pământul e mult mai aproape de Soare decât iarna",
+    "vara Soarele arde mai tare",
+    "vara Luna dispare"
+   ],
+   "Prima capcană."
+  ],
+  [
+   "Un coleg spune: „Pe 21 iunie e cea mai caldă zi a anului.” Ce îi răspunzi?",
+   "e cea mai lungă, dar cele mai calde vin în iulie și august",
+   [
+    "are dreptate, ziua cea mai lungă e mereu și cea mai caldă din tot anul",
+    "cea mai caldă e în decembrie",
+    "nu există zile calde"
+   ],
+   "A doua capcană."
+  ],
+  [
+   "Un coleg pune termometrul în soare și citește 35 °C. Ce greșeală a făcut?",
+   "termometrul trebuie citit la umbră",
+   [
+    "termometrul trebuie pus în frigider, ca să arate corect",
+    "nu a greșit",
+    "trebuia pus în apă"
+   ],
+   "A treia capcană."
+  ],
+  [
+   "Când la noi e iulie, ce anotimp e în Australia?",
+   "iarna",
+   [
+    "tot vara",
+    "primăvara",
+    "toamna"
+   ],
+   "Jumătatea de sud are anotimpurile inverse."
+  ],
+  [
+   "Când la noi e 21 decembrie, ce zi e în Australia, ca lungime?",
+   "cea mai lungă zi a anului",
+   [
+    "tot cea mai scurtă zi a anului",
+    "o zi egală cu noaptea",
+    "nu e zi deloc"
+   ],
+   "Anotimpurile sunt inverse."
+  ],
+  [
+   "Ce ar fi dacă axa Pământului ar fi perfect dreaptă?",
+   "n-am mai avea anotimpuri ca acum",
+   [
+    "am avea vară tot anul, cu zile foarte lungi de 15 ore",
+    "am avea două veri",
+    "n-ar mai fi zi și noapte"
+   ],
+   "Înclinarea face anotimpurile."
+  ],
+  [
+   "În experimentul cu lanterna, ce reprezintă pata mică și puternică?",
+   "razele aproape drepte de vară",
+   [
+    "razele oblice de iarnă",
+    "noaptea",
+    "norii de ploaie"
+   ],
+   "Lanterna ținută drept."
+  ],
+  [
+   "În experimentul cu lanterna, ce reprezintă pata mare și palidă?",
+   "razele oblice de iarnă",
+   [
+    "razele drepte de vară",
+    "ziua cea mai lungă",
+    "soarele de la prânz vara"
+   ],
+   "Lanterna înclinată."
+  ],
+  [
+   "Ce instrument ai folosi ca să afli cât de tare bate vântul?",
+   "anemometrul",
+   [
+    "girueta, care arată direcția vântului",
+    "pluviometrul",
+    "termometrul"
+   ],
+   "Căușele se învârt mai repede la vânt tare."
+  ],
+  [
+   "Ce instrument ai folosi ca să afli din ce parte bate vântul?",
+   "girueta",
+   [
+    "anemometrul, cu căușe",
+    "pluviometrul",
+    "termometrul"
+   ],
+   "Girueta se întoarce după vânt."
+  ],
+  [
+   "Ce instrument ai folosi ca să afli cât a plouat azi-noapte?",
+   "pluviometrul",
+   [
+    "girueta",
+    "anemometrul",
+    "termometrul"
+   ],
+   "Adună apa de ploaie."
+  ],
+  [
+   "Care pereche instrument–ce măsoară e corectă?",
+   "termometrul – temperatura",
+   [
+    "girueta – cât a plouat",
+    "anemometrul – temperatura",
+    "pluviometrul – direcția vântului"
+   ],
+   "Termometrul măsoară în grade Celsius."
+  ],
+  [
+   "Care pereche fenomen–descriere e corectă?",
+   "bruma – gheață fină pe iarbă",
+   [
+    "roua – gheață pe drum",
+    "ceața – vânt cu zăpadă",
+    "poleiul – nor lângă pământ"
+   ],
+   "Bruma apare sub zero grade."
+  ],
+  [
+   "Care pereche fenomen–descriere e corectă?",
+   "chiciura – gheață pe crengi și fire",
+   [
+    "grindina – picături pe iarbă",
+    "viscolul – nor jos",
+    "lapovița – gheață pe crengi"
+   ],
+   "Din ceața de pe ger."
+  ],
+  [
+   "Care pereche fenomen–descriere e corectă?",
+   "grindina – bucăți de gheață din norii de furtună",
+   [
+    "bruma – bucăți de gheață care cad din norii de furtună",
+    "roua – vânt rece",
+    "ceața – ploaie cu zăpadă"
+   ],
+   "Cade vara."
+  ],
+  [
+   "Care fenomen poate apărea vara, deși e din gheață?",
+   "grindina",
+   [
+    "bruma",
+    "poleiul",
+    "chiciura"
+   ],
+   "Bucăți de gheață din norii de furtună."
+  ],
+  [
+   "Ce fenomen se vede după ploaie, cu Soarele în spatele tău?",
+   "curcubeul",
+   [
+    "ceața",
+    "bruma",
+    "poleiul"
+   ],
+   "Lumina se desface în culori."
+  ],
+  [
+   "Ce fenomen e un nor lângă pământ?",
+   "ceața",
+   [
+    "roua",
+    "bruma",
+    "chiciura"
+   ],
+   "Toamna e des ceață."
+  ],
+  [
+   "Ce fenomene apar doar când e sub zero grade?",
+   "bruma, chiciura și poleiul",
+   [
+    "roua și ploaia caldă de vară",
+    "curcubeul de după ploaie",
+    "grindina, doar ea"
+   ],
+   "Apa îngheață la zero grade."
+  ],
+  [
+   "Ai văzut fulgerul și după 3 secunde ai auzit tunetul. Ce înțelegi?",
+   "furtuna e la o oarecare depărtare, lumina a ajuns prima",
+   [
+    "tunetul a pornit primul, iar fulgerul a întârziat pe drum",
+    "furtuna e chiar deasupra",
+    "nu înseamnă nimic"
+   ],
+   "Lumina e mai rapidă decât sunetul."
+  ],
+  [
+   "Ești pe câmp și începe o furtună cu fulgere. Ce faci?",
+   "caut repede o clădire, nu stau sub un copac singuratic",
+   [
+    "mă adăpostesc sub cel mai înalt copac din câmp, ca să nu mă ud deloc",
+    "urc pe deal ca să văd mai bine",
+    "stau în mijlocul câmpului"
+   ],
+   "Siguranța la furtună."
+  ],
+  [
+   "Ce greșeală e în: „Echinocțiul e ziua cea mai lungă.”?",
+   "echinocțiul e ziua egală cu noaptea",
+   [
+    "echinocțiul e ziua cea mai scurtă",
+    "echinocțiul e o furtună",
+    "nu e nicio greșeală"
+   ],
+   "Ziua cea mai lungă e solstițiul de vară."
+  ],
+  [
+   "Ce greșeală e în: „Iarna, la prânz, umbra e scurtă.”?",
+   "iarna, la prânz, umbra e lungă",
+   [
+    "iarna nu avem umbră deloc",
+    "umbra e mereu la fel",
+    "nu e nicio greșeală"
+   ],
+   "Soarele e jos iarna."
+  ],
+  [
+   "Ce greșeală e în: „Roua e gheață pe drum.”?",
+   "roua sunt picături de apă pe iarbă, gheața pe drum e poleiul",
+   [
+    "roua e un vânt rece care bate dimineața, după noapte",
+    "roua e un nor înalt",
+    "nu e nicio greșeală"
+   ],
+   "Nu încurca fenomenele."
+  ],
+  [
+   "Ce greșeală e în: „Girueta măsoară temperatura.”?",
+   "girueta arată din ce parte bate vântul",
+   [
+    "girueta arată cât a plouat",
+    "girueta e un nor",
+    "nu e nicio greșeală"
+   ],
+   "Temperatura o arată termometrul."
+  ],
+  [
+   "De ce la ora 12 e de obicei mai cald decât la ora 8, într-o zi de ianuarie?",
+   "Soarele e mai sus și a încălzit aerul câteva ore",
+   [
+    "la ora 8 Soarele e cel mai sus pe cer",
+    "la 12 bate crivățul",
+    "nu e adevărat"
+   ],
+   "Jurnalul vremii."
+  ],
+  [
+   "De ce jurnalul vremii se face la aceleași ore?",
+   "ca valorile să poată fi comparate de la o zi la alta",
+   [
+    "ca să fie mai frumos scris în caiet, cu litere egale",
+    "ca să nu plouă",
+    "nu contează ora"
+   ],
+   "Ca meteorologii, la ore fixe."
+  ],
+  [
+   "Ce ai nota în jurnalul vremii, pe lângă temperatură?",
+   "simbolul cerului: senin, noros, ploaie sau ninsoare",
+   [
+    "numele tuturor colegilor din clasă, în ordine alfabetică",
+    "prețul hainelor",
+    "ora la care ai mâncat"
+   ],
+   "Așa fac meteorologii."
+  ],
+  [
+   "De ce vara razele încălzesc mai mult?",
+   "cad aproape drept, adunate pe o pată mică",
+   [
+    "Soarele e mai mare vara",
+    "razele sunt mai lungi",
+    "cad oblic, întinse pe o pată mare"
+   ],
+   "Plus zilele lungi."
+  ],
+  [
+   "De ce iarna e frig, deși Soarele luminează?",
+   "razele oblice și zilele scurte dau mai puțină căldură",
+   [
+    "iarna Soarele se stinge pe jumătate și dă doar jumătate din căldură",
+    "iarna Pământul e cel mai departe de Soare",
+    "nu e frig iarna"
+   ],
+   "Prima capcană."
+  ],
+  [
+   "Ce anotimp începe la 1 iunie?",
+   "vara",
+   [
+    "primăvara",
+    "toamna",
+    "iarna"
+   ],
+   "Iunie, iulie, august."
+  ],
+  [
+   "Ce anotimp începe la 1 septembrie?",
+   "toamna",
+   [
+    "vara",
+    "iarna",
+    "primăvara"
+   ],
+   "Septembrie, octombrie, noiembrie."
+  ],
+  [
+   "Ce lună vine imediat după echinocțiul de primăvară, pe la 20 martie?",
+   "aprilie",
+   [
+    "februarie",
+    "ianuarie",
+    "decembrie"
+   ],
+   "Echinocțiul e spre sfârșitul lui martie."
+  ],
+  [
+   "Câte ore e noapte pe 21 decembrie, dacă ziua are cam 9 ore?",
+   "cam 15 ore",
+   [
+    "cam 9 ore",
+    "cam 24 de ore",
+    "cam 3 ore"
+   ],
+   "24 − 9 = 15."
+  ],
+  [
+   "Câte ore e noapte pe 21 iunie, dacă ziua are cam 15 ore și jumătate?",
+   "cam 8 ore și jumătate",
+   [
+    "cam 15 ore și jumătate",
+    "cam 12 ore",
+    "cam 2 ore"
+   ],
+   "24 − 15 și jumătate."
+  ],
+  [
+   "Cam câte ore are ziua la echinocțiu?",
+   "cam 12 ore",
+   [
+    "cam 9 ore",
+    "cam 15 ore",
+    "cam 24 de ore"
+   ],
+   "Ziua e egală cu noaptea."
+  ],
+  [
+   "Ce observi la viețuitoare toamna?",
+   "copacii își pierd frunzele, iar berzele pleacă",
+   [
+    "pomii înfloresc și berzele se întorc din Africa",
+    "ursul se trezește",
+    "apar ghioceii"
+   ],
+   "Natura se pregătește de iarnă."
+  ],
+  [
+   "Ce observi la viețuitoare primăvara?",
+   "plantele înfloresc și se întorc păsările călătoare",
+   [
+    "copacii își pierd frunzele și păsările călătoare pleacă spre sud",
+    "ariciul începe să hiberneze",
+    "cade bruma"
+   ],
+   "Natura se trezește."
+  ],
+  [
+   "Ce ar trebui să iei cu tine dacă prognoza spune averse de vară?",
+   "o umbrelă sau o haină de ploaie",
+   [
+    "o sanie și patine",
+    "un fular gros de lână",
+    "nimic"
+   ],
+   "Aversele sunt ploi scurte și puternice."
+  ],
+  [
+   "De ce bruma apare dimineața, nu la prânz?",
+   "dimineața, după noapte, e cel mai frig",
+   [
+    "la prânz e cel mai frig din zi",
+    "bruma cade din nori la prânz",
+    "nu e adevărat"
+   ],
+   "Sub zero grade."
+  ],
+  [
+   "Care e ordinea anotimpurilor după iarnă?",
+   "primăvara, vara, toamna",
+   [
+    "toamna, vara, primăvara",
+    "vara, primăvara, toamna",
+    "vara, toamna, primăvara"
+   ],
+   "Anul se repetă."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Anotimpurile vin din depărtarea Pământului de Soare.",
+   [
+    "Axa Pământului e înclinată.",
+    "În iunie la noi e vară.",
+    "Razele de vară cad aproape drept."
+   ],
+   "Prima capcană."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Termometrul se citește în plin soare.",
+   [
+    "Zero grade e temperatura de îngheț a apei.",
+    "Meteorologii fac prognoza.",
+    "Pluviometrul adună apa de ploaie."
+   ],
+   "Se citește la umbră."
+  ],
+  [
+   "Care e mai cald: 3 °C sau −3 °C?",
+   "3 °C",
+   [
+    "−3 °C",
+    "sunt la fel",
+    "0 °C"
+   ],
+   "Peste zero e mai cald."
+  ],
+  [
+   "Ce temperatură e mai aproape de îngheț: 1 °C sau 10 °C?",
+   "1 °C",
+   [
+    "10 °C",
+    "sunt la fel",
+    "20 °C"
+   ],
+   "Apa îngheață la 0 °C."
+  ],
+  [
+   "Ce anotimp e în Australia în ianuarie?",
+   "vara",
+   [
+    "iarna",
+    "toamna",
+    "primăvara"
+   ],
+   "Anotimpuri inverse."
+  ],
+  [
+   "Câte luni are vara?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "șase"
+   ],
+   "Iunie, iulie, august."
+  ],
+  [
+   "Ce instrument ai citi ca să știi cum să te îmbraci dimineața?",
+   "termometrul",
+   [
+    "girueta",
+    "pluviometrul",
+    "anemometrul"
+   ],
+   "Temperatura contează pentru haine."
+  ],
+  [
+   "Ce ar arăta girueta dacă vântul bate dinspre nord?",
+   "nordul",
+   [
+    "sudul",
+    "estul",
+    "vestul"
+   ],
+   "Arată din ce parte bate vântul."
+  ]
+ ]
+}

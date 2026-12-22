@@ -1,0 +1,1612 @@
+{
+ "id": "4-romana-subiect-predicat",
+ "titlu": "Cine face? Ce face? Subiectul și predicatul",
+ "clasa": 4,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce arată subiectul?",
+   "cine face acțiunea",
+   [
+    "ce face cineva",
+    "unde se petrece acțiunea",
+    "când se petrece acțiunea"
+   ],
+   "Subiectul răspunde la cine? sau ce?",
+   "👤"
+  ],
+  [
+   "Ce arată predicatul?",
+   "ce face subiectul",
+   [
+    "cine face acțiunea",
+    "unde se petrece",
+    "al cui este lucrul"
+   ],
+   "Predicatul răspunde la ce face?",
+   "🏃"
+  ],
+  [
+   "Cu ce întrebare găsim predicatul?",
+   "ce face?",
+   [
+    "cine?",
+    "unde?",
+    "când?"
+   ],
+   "Ce face? sau ce fac?"
+  ],
+  [
+   "Cu ce întrebare găsim subiectul care e o ființă?",
+   "cine?",
+   [
+    "ce face?",
+    "unde?",
+    "cum?"
+   ],
+   "Pentru ființe întrebăm cine?"
+  ],
+  [
+   "Cu ce întrebare găsim subiectul care e un lucru?",
+   "ce?",
+   [
+    "cine?",
+    "unde?",
+    "când?"
+   ],
+   "Pentru lucruri întrebăm ce? în fața predicatului."
+  ],
+  [
+   "Cu câte linii subliniem predicatul?",
+   "două",
+   [
+    "una",
+    "trei",
+    "niciuna"
+   ],
+   "Predicatul se subliniază cu două linii."
+  ],
+  [
+   "Cu câte linii subliniem subiectul?",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Subiectul se subliniază cu o linie."
+  ],
+  [
+   "Cum se numesc subiectul și predicatul?",
+   "părțile principale ale propoziției",
+   [
+    "părțile secundare ale propoziției",
+    "semnele de punctuație",
+    "cuvintele de legătură"
+   ],
+   "Ele sunt stâlpii propoziției."
+  ],
+  [
+   "Cum se numesc celelalte cuvinte din propoziție?",
+   "părți secundare",
+   [
+    "părți principale",
+    "subiecte",
+    "predicate"
+   ],
+   "Ele îmbogățesc propoziția."
+  ],
+  [
+   "„Copiii râd.” Care este predicatul?",
+   "râd",
+   [
+    "copiii",
+    "niciun cuvânt",
+    "punctul"
+   ],
+   "Ce fac copiii? Râd."
+  ],
+  [
+   "„Copiii râd.” Care este subiectul?",
+   "copiii",
+   [
+    "râd",
+    "niciun cuvânt",
+    "punctul"
+   ],
+   "Cine râde? Copiii."
+  ],
+  [
+   "„Pisica toarce.” Care este predicatul?",
+   "toarce",
+   [
+    "pisica",
+    "pisica toarce",
+    "niciunul"
+   ],
+   "Ce face pisica? Toarce.",
+   "🐱"
+  ],
+  [
+   "„Pisica toarce.” Care este subiectul?",
+   "pisica",
+   [
+    "toarce",
+    "niciunul",
+    "amândouă cuvintele"
+   ],
+   "Cine toarce? Pisica.",
+   "🐱"
+  ],
+  [
+   "„Bebelușul doarme.” Care este predicatul?",
+   "doarme",
+   [
+    "bebelușul",
+    "nu are predicat",
+    "punctul"
+   ],
+   "Ce face bebelușul? Doarme.",
+   "👶"
+  ],
+  [
+   "„Ploaia cade.” Care este subiectul?",
+   "ploaia",
+   [
+    "cade",
+    "nu are subiect",
+    "amândouă"
+   ],
+   "Ce cade? Ploaia.",
+   "🌧️"
+  ],
+  [
+   "„Cățelul latră.” Ce cuvânt e predicatul?",
+   "latră",
+   [
+    "cățelul",
+    "tare",
+    "poștaș"
+   ],
+   "Ce face cățelul? Latră.",
+   "🐶"
+  ],
+  [
+   "„Albina zboară.” Ce cuvânt e subiectul?",
+   "albina",
+   [
+    "zboară",
+    "floare",
+    "harnică"
+   ],
+   "Cine zboară? Albina.",
+   "🐝"
+  ],
+  [
+   "Predicatul este de obicei...",
+   "un verb",
+   [
+    "un substantiv",
+    "un pronume",
+    "un semn de punctuație"
+   ],
+   "Verbul arată ce face cineva."
+  ],
+  [
+   "Subiectul este de obicei...",
+   "un substantiv sau un pronume",
+   [
+    "un verb sau un adverb",
+    "un semn de punctuație",
+    "un număr"
+   ],
+   "Substantivul numește, pronumele ține locul."
+  ],
+  [
+   "„El citește.” Subiectul este...",
+   "el",
+   [
+    "citește",
+    "nu are subiect",
+    "punctul"
+   ],
+   "Pronumele poate fi subiect."
+  ],
+  [
+   "„Noi cântăm.” Subiectul este...",
+   "noi",
+   [
+    "cântăm",
+    "voi",
+    "ei"
+   ],
+   "Cine cântă? Noi."
+  ],
+  [
+   "„Dunărea curge.” Subiectul este un substantiv...",
+   "propriu",
+   [
+    "comun",
+    "verb",
+    "pronume"
+   ],
+   "Dunărea are literă mare: substantiv propriu.",
+   "🌊"
+  ],
+  [
+   "Ce face o propoziție fără predicat?",
+   "nu mai știm ce face cineva",
+   [
+    "devine mai frumoasă",
+    "rămâne la fel de clară",
+    "nu se schimbă nimic"
+   ],
+   "Predicatul este stâlpul propoziției."
+  ],
+  [
+   "Cum se numește propoziția doar cu subiect și predicat?",
+   "propoziție simplă",
+   [
+    "propoziție dezvoltată",
+    "propoziție lungă",
+    "propoziție interogativă"
+   ],
+   "Copiii râd: propoziție simplă."
+  ],
+  [
+   "Cum se numește propoziția cu părți principale și părți secundare?",
+   "propoziție dezvoltată",
+   [
+    "propoziție simplă",
+    "propoziție scurtă",
+    "propoziție fără predicat"
+   ],
+   "Copiii veseli râd în curte: dezvoltată."
+  ],
+  [
+   "„Copiii râd.” Ce fel de propoziție este?",
+   "simplă",
+   [
+    "dezvoltată",
+    "fără subiect",
+    "fără predicat"
+   ],
+   "Are doar subiect și predicat."
+  ],
+  [
+   "„Copiii veseli râd în curte.” Ce fel de propoziție este?",
+   "dezvoltată",
+   [
+    "simplă",
+    "fără subiect",
+    "fără predicat"
+   ],
+   "Are și părți secundare."
+  ],
+  [
+   "Ce întrebare folosim pentru predicat dacă acțiunea s-a întâmplat?",
+   "ce a făcut?",
+   [
+    "ce va face?",
+    "cine?",
+    "unde?"
+   ],
+   "Întrebarea se potrivește cu timpul."
+  ],
+  [
+   "Ce întrebare folosim pentru predicat dacă acțiunea se va întâmpla?",
+   "ce va face?",
+   [
+    "ce a făcut?",
+    "cine?",
+    "când?"
+   ],
+   "Întrebarea se potrivește cu timpul."
+  ],
+  [
+   "Ce întrebare folosim pentru predicat dacă subiectul arată mai mulți?",
+   "ce fac?",
+   [
+    "ce face?",
+    "cine?",
+    "unde?"
+   ],
+   "Ce fac? pentru mai mulți."
+  ],
+  [
+   "Ce căutăm mai întâi?",
+   "predicatul",
+   [
+    "subiectul",
+    "părțile secundare",
+    "punctul"
+   ],
+   "Întâi predicatul, apoi subiectul."
+  ],
+  [
+   "Predicatul poate avea mai multe cuvinte?",
+   "da",
+   [
+    "nu"
+   ],
+   "Au plantat, s-au întors: le luăm împreună."
+  ],
+  [
+   "Subiectul este mereu primul cuvânt din propoziție?",
+   "nu",
+   [
+    "da"
+   ],
+   "Subiectul poate sta oriunde."
+  ],
+  [
+   "Cu ce începe o propoziție?",
+   "cu literă mare",
+   [
+    "cu literă mică",
+    "cu virgulă",
+    "cu cifră"
+   ],
+   "Propoziția începe cu literă mare."
+  ],
+  [
+   "Cu ce se poate termina o propoziție?",
+   "cu punct, cu semnul întrebării sau al exclamării",
+   [
+    "doar cu virgulă",
+    "cu două puncte",
+    "cu linie de dialog"
+   ],
+   "Propoziția are la final un semn."
+  ],
+  [
+   "Ce arată un substantiv?",
+   "ființe, lucruri sau fenomene",
+   [
+    "acțiuni",
+    "însușiri",
+    "numere"
+   ],
+   "Substantivul numește."
+  ],
+  [
+   "Ce ține locul unui nume?",
+   "pronumele",
+   [
+    "verbul",
+    "substantivul",
+    "predicatul"
+   ],
+   "Eu, tu, el, ea... țin locul unui nume."
+  ],
+  [
+   "„Ana și Mihai pictează.” Câte nume are subiectul?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Ana și Mihai: amândoi pictează.",
+   "🎨"
+  ],
+  [
+   "„Ana și Mihai pictează.” Care este predicatul?",
+   "pictează",
+   [
+    "Ana",
+    "Mihai",
+    "și"
+   ],
+   "Ce fac Ana și Mihai? Pictează.",
+   "🎨"
+  ],
+  [
+   "„Fulgii cad încet.” Care este predicatul?",
+   "cad",
+   [
+    "fulgii",
+    "încet",
+    "cad încet"
+   ],
+   "Ce fac fulgii? Cad.",
+   "❄️"
+  ],
+  [
+   "„Fulgii cad încet.” Care este subiectul?",
+   "fulgii",
+   [
+    "cad",
+    "încet",
+    "fulgii cad"
+   ],
+   "Ce cade? Fulgii.",
+   "❄️"
+  ],
+  [
+   "„Bunica zâmbește.” Care este subiectul?",
+   "bunica",
+   [
+    "zâmbește",
+    "nu are subiect",
+    "punctul"
+   ],
+   "Cine zâmbește? Bunica."
+  ],
+  [
+   "„Citesc o carte.” Cine citește?",
+   "eu",
+   [
+    "tu",
+    "el",
+    "cartea"
+   ],
+   "Îl înțelegem din predicat."
+  ],
+  [
+   "Cum se numește subiectul care nu e scris?",
+   "subiect subînțeles",
+   [
+    "subiect dublu",
+    "predicat ascuns",
+    "parte secundară"
+   ],
+   "Îl înțelegem din predicat."
+  ],
+  [
+   "„Copilul citește.” Ce formă are predicatul pentru „copiii”?",
+   "citesc",
+   [
+    "citește",
+    "citim",
+    "citiți"
+   ],
+   "Copiii citesc."
+  ],
+  [
+   "„Trenul pleacă.” Care este subiectul?",
+   "trenul",
+   [
+    "pleacă",
+    "nu are subiect",
+    "stația"
+   ],
+   "Ce pleacă? Trenul.",
+   "🚂"
+  ],
+  [
+   "„Vântul suflă.” Care este predicatul?",
+   "suflă",
+   [
+    "vântul",
+    "tare",
+    "frunzele"
+   ],
+   "Ce face vântul? Suflă.",
+   "🌬️"
+  ],
+  [
+   "„Soarele strălucește.” Care este subiectul?",
+   "soarele",
+   [
+    "strălucește",
+    "cerul",
+    "lumina"
+   ],
+   "Ce strălucește? Soarele.",
+   "☀️"
+  ],
+  [
+   "„Mama gătește.” Care e perechea subiect–predicat?",
+   "mama – gătește",
+   [
+    "gătește – mama",
+    "mama – mama",
+    "gătește – gătește"
+   ],
+   "Subiect: mama; predicat: gătește."
+  ],
+  [
+   "„Elevii scriu.” Care e predicatul?",
+   "scriu",
+   [
+    "elevii",
+    "caietul",
+    "frumos"
+   ],
+   "Ce fac elevii? Scriu.",
+   "✏️"
+  ],
+  [
+   "„Cocoșul cântă.” Care e subiectul?",
+   "cocoșul",
+   [
+    "cântă",
+    "dimineața",
+    "curtea"
+   ],
+   "Cine cântă? Cocoșul.",
+   "🐓"
+  ],
+  [
+   "„Frunzele cad.” Care e predicatul?",
+   "cad",
+   [
+    "frunzele",
+    "toamna",
+    "copacii"
+   ],
+   "Ce fac frunzele? Cad.",
+   "🍂"
+  ]
+ ],
+ "normal": [
+  [
+   "„Cățelul vecinului latră tare la poștaș.” Care este subiectul?",
+   "cățelul",
+   [
+    "vecinului",
+    "poștaș",
+    "latră"
+   ],
+   "Cine latră? Cățelul."
+  ],
+  [
+   "„Cățelul vecinului latră tare la poștaș.” Care este predicatul?",
+   "latră",
+   [
+    "cățelul",
+    "tare",
+    "poștaș"
+   ],
+   "Ce face cățelul? Latră."
+  ],
+  [
+   "„Cățelul vecinului latră tare la poștaș.” Ce rămâne dacă păstrăm doar părțile principale?",
+   "Cățelul latră.",
+   [
+    "Vecinului poștaș.",
+    "Latră tare.",
+    "Cățelul vecinului."
+   ],
+   "Subiectul și predicatul păstrează înțelesul."
+  ],
+  [
+   "„Pe ramură cântă o mierlă.” Care este subiectul?",
+   "mierlă",
+   [
+    "ramură",
+    "cântă",
+    "pe"
+   ],
+   "Cine cântă? O mierlă.",
+   "🐦"
+  ],
+  [
+   "„Pe ramură cântă o mierlă.” Unde stă subiectul?",
+   "după predicat",
+   [
+    "înaintea predicatului",
+    "la început",
+    "nu există"
+   ],
+   "Subiectul poate sta și după predicat."
+  ],
+  [
+   "„Dimineața, cocoșul cântă.” Care este subiectul?",
+   "cocoșul",
+   [
+    "dimineața",
+    "cântă",
+    "cocoșul cântă"
+   ],
+   "Dimineața spune doar când."
+  ],
+  [
+   "„Bunica a copt o plăcintă.” Care este subiectul?",
+   "bunica",
+   [
+    "plăcintă",
+    "a copt",
+    "o"
+   ],
+   "Cine a copt? Bunica.",
+   "🥧"
+  ],
+  [
+   "„Bunica a copt o plăcintă.” Care este predicatul?",
+   "a copt",
+   [
+    "bunica",
+    "plăcintă",
+    "copt"
+   ],
+   "Predicatul are două cuvinte: a copt.",
+   "🥧"
+  ],
+  [
+   "„Copiii au plantat flori.” Care este predicatul?",
+   "au plantat",
+   [
+    "copiii",
+    "plantat",
+    "flori"
+   ],
+   "Luăm toate cuvintele: au plantat.",
+   "🌷"
+  ],
+  [
+   "„Bunicii s-au întors din excursie.” Care este predicatul?",
+   "s-au întors",
+   [
+    "bunicii",
+    "întors",
+    "excursie"
+   ],
+   "Predicatul are mai multe cuvinte."
+  ],
+  [
+   "„Noi vom face un om de zăpadă.” Care este predicatul?",
+   "vom face",
+   [
+    "noi",
+    "om",
+    "face"
+   ],
+   "Ce vom face? Vom face.",
+   "⛄"
+  ],
+  [
+   "„Plimbarea a durat mult.” Care este subiectul?",
+   "plimbarea",
+   [
+    "a durat",
+    "mult",
+    "nu are subiect"
+   ],
+   "Ce a durat? Plimbarea."
+  ],
+  [
+   "„Plimbarea a durat mult.” Care este predicatul?",
+   "a durat",
+   [
+    "plimbarea",
+    "mult",
+    "durat"
+   ],
+   "Ce a făcut plimbarea? A durat."
+  ],
+  [
+   "„Unde a plecat Andrei?” Care este predicatul?",
+   "a plecat",
+   [
+    "unde",
+    "Andrei",
+    "plecat"
+   ],
+   "Ce a făcut Andrei? A plecat."
+  ],
+  [
+   "„Unde a plecat Andrei?” Care este subiectul?",
+   "Andrei",
+   [
+    "unde",
+    "a plecat",
+    "plecat"
+   ],
+   "Cine a plecat? Andrei."
+  ],
+  [
+   "„Mergem la teatru.” Care este subiectul?",
+   "noi, subînțeles",
+   [
+    "teatru",
+    "mergem",
+    "voi, subînțeles"
+   ],
+   "Cine merge? Noi."
+  ],
+  [
+   "„Ai terminat tema?” Care este subiectul?",
+   "tu, subînțeles",
+   [
+    "tema",
+    "ai terminat",
+    "eu, subînțeles"
+   ],
+   "Cine a terminat? Tu."
+  ],
+  [
+   "Care propoziție este simplă?",
+   "Copiii aleargă.",
+   [
+    "Copiii aleargă în parc.",
+    "Copiii veseli aleargă.",
+    "Copiii aleargă repede."
+   ],
+   "Are doar subiect și predicat."
+  ],
+  [
+   "Care propoziție este dezvoltată?",
+   "Pisica mea toarce lângă sobă.",
+   [
+    "Pisica toarce.",
+    "Ea toarce.",
+    "Toarce."
+   ],
+   "Are și părți secundare."
+  ],
+  [
+   "Dezvoltă propoziția „Albina zboară.”",
+   "Albina harnică zboară din floare în floare.",
+   [
+    "Albina zboară.",
+    "Zboară albina.",
+    "Albina."
+   ],
+   "Adăugăm cuvinte care răspund la care? unde? cum?"
+  ],
+  [
+   "Ce întrebare răspunde cuvântul „harnică” din „Albina harnică zboară”?",
+   "care?",
+   [
+    "ce face?",
+    "cine?",
+    "unde?"
+   ],
+   "Harnică ne spune care albină."
+  ],
+  [
+   "Ce întrebare răspunde „în curte” din „Copiii râd în curte”?",
+   "unde?",
+   [
+    "cine?",
+    "ce fac?",
+    "care?"
+   ],
+   "În curte spune locul."
+  ],
+  [
+   "„Ana și Mihai pictează.” Care este subiectul?",
+   "Ana și Mihai",
+   [
+    "Ana",
+    "Mihai",
+    "pictează"
+   ],
+   "Amândoi fac acțiunea."
+  ],
+  [
+   "„Mara și Dan au citit o poveste.” Care este subiectul?",
+   "Mara și Dan",
+   [
+    "Mara",
+    "poveste",
+    "au citit"
+   ],
+   "Cine a citit? Mara și Dan."
+  ],
+  [
+   "„Mara și Dan au citit o poveste.” Care este predicatul?",
+   "au citit",
+   [
+    "citit",
+    "Mara",
+    "o poveste"
+   ],
+   "Ce au făcut? Au citit."
+  ],
+  [
+   "De ce lucrăm întâi cu predicatul?",
+   "subiectul poate sta oriunde",
+   [
+    "predicatul e mereu primul cuvânt",
+    "subiectul nu are întrebare",
+    "așa e mai scurt"
+   ],
+   "Apoi întrebăm cine? sau ce? în fața predicatului."
+  ],
+  [
+   "„Copilul citește.” Ce se schimbă dacă spunem „copiii”?",
+   "predicatul devine „citesc”",
+   [
+    "subiectul rămâne „copilul”",
+    "predicatul rămâne „citește”",
+    "nu se schimbă nimic"
+   ],
+   "Subiectul și predicatul se potrivesc."
+  ],
+  [
+   "Completează: „Păsările ___ spre sud.” (a zbura)",
+   "zboară",
+   [
+    "zbor",
+    "zburăm",
+    "zbori"
+   ],
+   "Păsările = ele: zboară."
+  ],
+  [
+   "Completează: „Copilul ___ la școală.” (a merge)",
+   "merge",
+   [
+    "merg",
+    "mergem",
+    "mergeți"
+   ],
+   "Copilul = el: merge."
+  ],
+  [
+   "„Râul curge la vale.” Care e perechea subiect–predicat?",
+   "râul curge",
+   [
+    "curge vale",
+    "râul vale",
+    "la vale"
+   ],
+   "Ce curge? Râul."
+  ],
+  [
+   "Care propoziție are subiectul nescris?",
+   "Citesc o carte.",
+   [
+    "Eu citesc o carte.",
+    "Ana citește o carte.",
+    "Copiii citesc o carte."
+   ],
+   "Subiectul eu nu e scris."
+  ],
+  [
+   "Care propoziție are subiectul exprimat printr-un pronume?",
+   "Ea desenează un fluture.",
+   [
+    "Ana desenează un fluture.",
+    "Desenează un fluture.",
+    "Fluturele zboară."
+   ],
+   "Ea este pronume."
+  ],
+  [
+   "Care propoziție are subiectul exprimat printr-un substantiv propriu?",
+   "Mihai joacă fotbal.",
+   [
+    "El joacă fotbal.",
+    "Băiatul joacă fotbal.",
+    "Joacă fotbal."
+   ],
+   "Mihai e nume propriu."
+  ],
+  [
+   "Care cuvânt este predicatul în „Mâine va ninge mult.”?",
+   "va ninge",
+   [
+    "mâine",
+    "mult",
+    "ninge"
+   ],
+   "Ce va face? Va ninge."
+  ],
+  [
+   "„Lalelele au înflorit.” Ce subliniem cu o linie?",
+   "lalelele",
+   [
+    "au înflorit",
+    "au",
+    "înflorit"
+   ],
+   "Subiectul se subliniază cu o linie."
+  ],
+  [
+   "„Lalelele au înflorit.” Ce subliniem cu două linii?",
+   "au înflorit",
+   [
+    "lalelele",
+    "au",
+    "înflorit"
+   ],
+   "Predicatul se subliniază cu două linii."
+  ],
+  [
+   "„Afară ninge.” Care este predicatul?",
+   "ninge",
+   [
+    "afară",
+    "nu are predicat",
+    "afară ninge"
+   ],
+   "Ce face? Ninge."
+  ],
+  [
+   "„Copiii au urcat pe deal.” Care este predicatul?",
+   "au urcat",
+   [
+    "copiii",
+    "deal",
+    "pe deal"
+   ],
+   "Ce au făcut copiii? Au urcat."
+  ],
+  [
+   "Care cuvânt nu este parte principală în „Copiii veseli râd în curte”?",
+   "veseli",
+   [
+    "copiii",
+    "râd",
+    "niciunul"
+   ],
+   "Veseli este parte secundară."
+  ],
+  [
+   "Care cuvinte sunt părți secundare în „Ursul brun doarme în bârlog”?",
+   "brun, în bârlog",
+   [
+    "ursul, doarme",
+    "ursul, brun",
+    "doarme, în bârlog"
+   ],
+   "Ele spun care și unde."
+  ],
+  [
+   "Care e predicatul în „Vrăbiile ciripesc vesel pe gard”?",
+   "ciripesc",
+   [
+    "vrăbiile",
+    "vesel",
+    "gard"
+   ],
+   "Ce fac vrăbiile? Ciripesc."
+  ],
+  [
+   "Care e subiectul în „Pe gard ciripesc vrăbiile”?",
+   "vrăbiile",
+   [
+    "gard",
+    "ciripesc",
+    "pe"
+   ],
+   "Cine ciripește? Vrăbiile."
+  ],
+  [
+   "„Ieri au sosit musafirii.” Care e subiectul?",
+   "musafirii",
+   [
+    "ieri",
+    "au sosit",
+    "sosit"
+   ],
+   "Cine a sosit? Musafirii."
+  ],
+  [
+   "„Ieri au sosit musafirii.” Care e predicatul?",
+   "au sosit",
+   [
+    "ieri",
+    "musafirii",
+    "sosit"
+   ],
+   "Ce au făcut musafirii? Au sosit."
+  ],
+  [
+   "Ce face predicatul „doarme”: arată o acțiune sau o stare?",
+   "o stare",
+   [
+    "o acțiune grea",
+    "un lucru",
+    "o însușire"
+   ],
+   "Doarme arată o stare."
+  ],
+  [
+   "Ce rămâne din povestea „Prima zăpadă” dacă păstrăm doar perechile?",
+   "povestea pe scurt",
+   [
+    "nimic, se pierde tot",
+    "doar titlul",
+    "doar părțile secundare"
+   ],
+   "Fulgii cad. Copiii au urcat. Bunica zâmbește."
+  ],
+  [
+   "Care e perechea subiect–predicat din „Bunica zâmbește la fereastră”?",
+   "bunica zâmbește",
+   [
+    "zâmbește fereastră",
+    "bunica fereastră",
+    "la fereastră"
+   ],
+   "Fereastră e parte secundară."
+  ],
+  [
+   "Care propoziție nu are subiectul la început?",
+   "Sună clopoțelul.",
+   [
+    "Clopoțelul sună.",
+    "Clopoțelul sună tare.",
+    "Clopoțelul școlii sună."
+   ],
+   "Ce sună? Clopoțelul, după predicat."
+  ],
+  [
+   "„Ei se joacă.” Subiectul este...",
+   "un pronume",
+   [
+    "un substantiv propriu",
+    "un verb",
+    "nu există"
+   ],
+   "Ei este pronume."
+  ],
+  [
+   "„Toamna, frunzele cad din copaci.” Care este subiectul?",
+   "frunzele",
+   [
+    "toamna",
+    "copaci",
+    "cad"
+   ],
+   "Ce cade? Frunzele. Toamna spune doar când."
+  ],
+  [
+   "„Toamna, frunzele cad din copaci.” Care este predicatul?",
+   "cad",
+   [
+    "frunzele",
+    "toamna",
+    "din copaci"
+   ],
+   "Ce fac frunzele? Cad."
+  ],
+  [
+   "„Seara, bunicul spune povești.” Care e perechea subiect–predicat?",
+   "bunicul spune",
+   [
+    "seara spune",
+    "bunicul povești",
+    "spune povești"
+   ],
+   "Cine spune? Bunicul."
+  ],
+  [
+   "„Am desenat un fluture.” Care este subiectul?",
+   "eu, subînțeles",
+   [
+    "fluture",
+    "am desenat",
+    "tu, subînțeles"
+   ],
+   "Cine a desenat? Eu."
+  ],
+  [
+   "„Pe cer strălucesc stelele.” Care este subiectul?",
+   "stelele",
+   [
+    "cer",
+    "strălucesc",
+    "pe cer"
+   ],
+   "Ce strălucește? Stelele."
+  ],
+  [
+   "Care cuvânt e predicat în „Copiii au construit o cetate din nisip”?",
+   "au construit",
+   [
+    "copiii",
+    "cetate",
+    "nisip"
+   ],
+   "Ce au făcut copiii? Au construit."
+  ]
+ ],
+ "greu": [
+  [
+   "„Bunica a copt o plăcintă.” De ce „plăcintă” nu e subiect?",
+   "plăcinta nu face acțiunea, ea a fost coaptă",
+   [
+    "plăcinta stă la sfârșitul propoziției, după verb",
+    "plăcinta e un substantiv comun",
+    "plăcinta e un pronume"
+   ],
+   "Subiectul face acțiunea, nu o suferă."
+  ],
+  [
+   "„Dimineața, cocoșul cântă.” De ce „dimineața” nu e subiect?",
+   "spune doar când, nu cine cântă",
+   [
+    "e un verb care arată acțiunea cocoșului",
+    "e un pronume",
+    "stă la început"
+   ],
+   "Primul cuvânt nu e mereu subiectul."
+  ],
+  [
+   "„Plimbarea a durat mult.” Ce capcană ascunde?",
+   "„plimbarea” e nume de acțiune, dar e subiect",
+   [
+    "„a durat” e substantiv, nu predicat",
+    "„mult” e subiectul propoziției",
+    "nu are predicat"
+   ],
+   "Numele unor acțiuni sunt substantive."
+  ],
+  [
+   "„Alergarea m-a obosit.” Care este subiectul?",
+   "alergarea",
+   [
+    "m-a obosit",
+    "m-a",
+    "eu"
+   ],
+   "Ce m-a obosit? Alergarea."
+  ],
+  [
+   "„Alergarea m-a obosit.” Care este predicatul?",
+   "a obosit",
+   [
+    "alergarea",
+    "m-",
+    "obosit"
+   ],
+   "Ce a făcut alergarea? M-a obosit."
+  ],
+  [
+   "„Pe masă stă o vază cu flori.” Care este subiectul?",
+   "vază",
+   [
+    "masă",
+    "flori",
+    "stă"
+   ],
+   "Ce stă pe masă? O vază."
+  ],
+  [
+   "„În pădure s-a auzit un cuc.” Care este subiectul?",
+   "cuc",
+   [
+    "pădure",
+    "s-a auzit",
+    "auzit"
+   ],
+   "Cine s-a auzit? Un cuc."
+  ],
+  [
+   "„În pădure s-a auzit un cuc.” Care este predicatul?",
+   "s-a auzit",
+   [
+    "auzit",
+    "pădure",
+    "cuc"
+   ],
+   "Predicatul are mai multe cuvinte."
+  ],
+  [
+   "„Ce a adus poștașul?” Care este subiectul?",
+   "poștașul",
+   [
+    "ce",
+    "a adus",
+    "adus"
+   ],
+   "Cine a adus? Poștașul."
+  ],
+  [
+   "„Când vine trenul?” Care este predicatul?",
+   "vine",
+   [
+    "când",
+    "trenul",
+    "vine trenul"
+   ],
+   "Ce face trenul? Vine."
+  ],
+  [
+   "„Când vine trenul?” Care este subiectul?",
+   "trenul",
+   [
+    "când",
+    "vine",
+    "nu are subiect"
+   ],
+   "Ce vine? Trenul."
+  ],
+  [
+   "„Vom merge la munte.” Care este subiectul?",
+   "noi, subînțeles",
+   [
+    "munte",
+    "vom merge",
+    "voi, subînțeles"
+   ],
+   "Cine va merge? Noi."
+  ],
+  [
+   "„Ați adus costumele?” Care este subiectul?",
+   "voi, subînțeles",
+   [
+    "costumele",
+    "ați adus",
+    "noi, subînțeles"
+   ],
+   "Cine a adus? Voi."
+  ],
+  [
+   "„Mâine vom face un om de zăpadă.” Care e perechea subiect–predicat?",
+   "noi (subînțeles) – vom face",
+   [
+    "mâine – vom face",
+    "om de zăpadă – vom face",
+    "zăpadă – face"
+   ],
+   "Subiectul noi nu e scris."
+  ],
+  [
+   "„Pisica și cățelul dorm la sobă.” Care este subiectul?",
+   "pisica și cățelul",
+   [
+    "pisica",
+    "cățelul",
+    "sobă"
+   ],
+   "Amândoi dorm."
+  ],
+  [
+   "„La serbare au cântat Ioana și Victor.” Care este subiectul?",
+   "Ioana și Victor",
+   [
+    "Ioana",
+    "serbare",
+    "au cântat Ioana și Victor"
+   ],
+   "Cine a cântat? Ioana și Victor."
+  ],
+  [
+   "„La serbare au cântat Ioana și Victor.” Unde stă subiectul?",
+   "după predicat",
+   [
+    "la începutul propoziției",
+    "înaintea predicatului",
+    "nu există"
+   ],
+   "Subiectul poate sta după predicat."
+  ],
+  [
+   "Care propoziție are subiectul după predicat?",
+   "Au înflorit lalelele.",
+   [
+    "Lalelele au înflorit.",
+    "Lalelele albe au înflorit.",
+    "Lalelele din grădină au înflorit."
+   ],
+   "Ce a înflorit? Lalelele."
+  ],
+  [
+   "Care propoziție are predicatul format din mai multe cuvinte?",
+   "Copiii s-au întors acasă.",
+   [
+    "Copiii aleargă acasă.",
+    "Copiii râd acasă.",
+    "Copiii cântă acasă."
+   ],
+   "S-au întors = un singur predicat."
+  ],
+  [
+   "Care propoziție este dezvoltată?",
+   "Vântul rece bate peste câmp.",
+   [
+    "Vântul bate.",
+    "Bate vântul.",
+    "El bate."
+   ],
+   "Rece și peste câmp sunt părți secundare."
+  ],
+  [
+   "Care propoziție este simplă, deși subiectul are două nume?",
+   "Ana și Mihai pictează.",
+   [
+    "Ana și Mihai pictează frumos.",
+    "Ana și Mihai pictează flori.",
+    "Ana pictează în clasă."
+   ],
+   "Are doar subiect și predicat."
+  ],
+  [
+   "Transformă propoziția simplă „Bradul crește.” în dezvoltată.",
+   "Bradul verde crește pe munte.",
+   [
+    "Bradul crește.",
+    "Crește bradul.",
+    "El crește."
+   ],
+   "Adăugăm părți secundare."
+  ],
+  [
+   "Ce trebuie scos ca să rămână propoziția simplă: „Fulgii albi cad încet.”?",
+   "albi, încet",
+   [
+    "fulgii, cad",
+    "cad, încet",
+    "fulgii, albi"
+   ],
+   "Rămân doar subiectul și predicatul."
+  ],
+  [
+   "„Copilul citește.” → „Copiii ___.” De ce se schimbă predicatul?",
+   "subiectul arată mai mulți, iar predicatul se potrivește",
+   [
+    "predicatul se schimbă la întâmplare, fără regulă",
+    "subiectul e un pronume",
+    "e o greșeală de scriere"
+   ],
+   "Subiectul și predicatul se potrivesc ca două piese de puzzle."
+  ],
+  [
+   "Care propoziție are o greșeală de potrivire?",
+   "Copiii citește.",
+   [
+    "Copilul citește.",
+    "Copiii citesc.",
+    "Ei citesc."
+   ],
+   "Corect: copiii citesc."
+  ],
+  [
+   "Ce greșeală face un copil care spune că subiectul din „Dimineața cocoșul cântă” este „dimineața”?",
+   "crede că primul cuvânt e mereu subiectul",
+   [
+    "crede că verbul este subiectul propoziției",
+    "uită predicatul",
+    "nu face nicio greșeală"
+   ],
+   "Întâi predicatul, apoi cine cântă?"
+  ],
+  [
+   "Care cuvânt e subiect în „Sună telefonul în bucătărie”?",
+   "telefonul",
+   [
+    "bucătărie",
+    "sună",
+    "în"
+   ],
+   "Ce sună? Telefonul."
+  ],
+  [
+   "Câte perechi subiect–predicat sunt în: „Fulgii cad. Copiii au urcat. Bunica zâmbește.”?",
+   "trei",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Fiecare propoziție are o pereche."
+  ],
+  [
+   "„Citim și scriem.” Ce subiect au predicatele?",
+   "noi, subînțeles",
+   [
+    "eu, subînțeles",
+    "voi, subînțeles",
+    "nu au subiect"
+   ],
+   "Citim, scriem = noi."
+  ],
+  [
+   "Care propoziție nu are subiectul scris?",
+   "Am găsit un arici în grădină.",
+   [
+    "Andrei a găsit un arici în grădină.",
+    "Ei au găsit un arici.",
+    "Un arici a fost găsit."
+   ],
+   "Cine a găsit? Eu (subînțeles)."
+  ],
+  [
+   "Care e predicatul în „Copiii din clasa a patra vor pleca în excursie”?",
+   "vor pleca",
+   [
+    "copiii",
+    "clasa",
+    "excursie"
+   ],
+   "Ce vor face? Vor pleca."
+  ],
+  [
+   "Care e subiectul în „Copiii din clasa a patra vor pleca în excursie”?",
+   "copiii",
+   [
+    "clasa",
+    "a patra",
+    "excursie"
+   ],
+   "Cine va pleca? Copiii."
+  ],
+  [
+   "Care cuvinte din „Ghiozdanul nou al lui Matei este greu” formează perechea?",
+   "ghiozdanul – este",
+   [
+    "Matei – este",
+    "nou – greu",
+    "ghiozdanul – Matei"
+   ],
+   "Ce este greu? Ghiozdanul."
+  ],
+  [
+   "În „Ghiozdanul nou al lui Matei este greu”, al cui e ghiozdanul?",
+   "al lui Matei, parte secundară",
+   [
+    "al lui Matei, deci e subiectul",
+    "al lui Matei, predicat",
+    "nu se spune"
+   ],
+   "Al cui? răspunde o parte secundară."
+  ],
+  [
+   "Ce face pasul „Cine? / Ce? în fața predicatului”?",
+   "găsește subiectul",
+   [
+    "găsește predicatul",
+    "găsește părțile secundare",
+    "găsește semnele de punctuație"
+   ],
+   "Întâi predicatul, apoi subiectul."
+  ],
+  [
+   "„Prima zăpadă a căzut azi-noapte.” Care este subiectul?",
+   "zăpada",
+   [
+    "prima",
+    "azi-noapte",
+    "a căzut"
+   ],
+   "Ce a căzut? Zăpada."
+  ],
+  [
+   "„Prima zăpadă a căzut azi-noapte.” Ce rol are „prima”?",
+   "parte secundară",
+   [
+    "subiect",
+    "predicat",
+    "nu are rol"
+   ],
+   "Prima spune care zăpadă."
+  ],
+  [
+   "„Râd copiii, latră câinii.” Câte subiecte sunt?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Copiii și câinii."
+  ],
+  [
+   "„Râd copiii, latră câinii.” Unde stau subiectele?",
+   "după predicate",
+   [
+    "înaintea predicatelor",
+    "la început",
+    "nu există"
+   ],
+   "Subiectul poate sta după predicat."
+  ],
+  [
+   "Care e subiectul în „Ce frumos cântă privighetoarea!”?",
+   "privighetoarea",
+   [
+    "frumos",
+    "cântă",
+    "ce"
+   ],
+   "Cine cântă? Privighetoarea."
+  ],
+  [
+   "Care e predicatul în „Ce frumos cântă privighetoarea!”?",
+   "cântă",
+   [
+    "frumos",
+    "privighetoarea",
+    "ce frumos"
+   ],
+   "Ce face privighetoarea? Cântă."
+  ],
+  [
+   "„Mergeți la bibliotecă?” Care e subiectul subînțeles?",
+   "voi",
+   [
+    "noi",
+    "ei",
+    "tu"
+   ],
+   "Mergeți = voi."
+  ],
+  [
+   "Ce subliniem cu două linii în „Elevii au desenat o hartă”?",
+   "au desenat",
+   [
+    "elevii",
+    "o hartă",
+    "desenat"
+   ],
+   "Predicatul, cu două linii."
+  ],
+  [
+   "Ce subliniem cu o linie în „Elevii au desenat o hartă”?",
+   "elevii",
+   [
+    "au desenat",
+    "o hartă",
+    "hartă"
+   ],
+   "Subiectul, cu o linie."
+  ],
+  [
+   "Care propoziție are subiectul un lucru, nu o ființă?",
+   "Ceasul ticăie pe perete.",
+   [
+    "Bunicul repară ceasul.",
+    "Copiii ascultă ceasul.",
+    "Mama privește ceasul."
+   ],
+   "Ce ticăie? Ceasul."
+  ],
+  [
+   "Care propoziție are un fenomen al naturii ca subiect?",
+   "Furtuna a rupt crengi.",
+   [
+    "Copiii au rupt crengi.",
+    "Pădurarul a tăiat crengi.",
+    "Noi am adunat crengi."
+   ],
+   "Ce a rupt? Furtuna."
+  ],
+  [
+   "De ce „Cățelul latră” se înțelege, dar „Vecinului tare la poștaș” nu?",
+   "lipsesc părțile principale",
+   [
+    "lipsesc părțile secundare ale propoziției",
+    "are prea multe cuvinte",
+    "nu are punct"
+   ],
+   "Fără subiect și predicat, propoziția se strică."
+  ],
+  [
+   "Care propoziție are subiectul format din trei nume?",
+   "Ana, Ioana și Victor cântă.",
+   [
+    "Ana cântă cu Ioana.",
+    "Ana și Ioana cântă.",
+    "Victor cântă."
+   ],
+   "Toți trei fac acțiunea."
+  ],
+  [
+   "În „Mama i-a dat Anei o carte”, cine face acțiunea?",
+   "mama",
+   [
+    "Anei",
+    "o carte",
+    "a dat"
+   ],
+   "Cine a dat? Mama."
+  ],
+  [
+   "Care propoziție are predicatul la viitor?",
+   "Ana va desena o casă.",
+   [
+    "Ana a desenat o casă.",
+    "Ana desenează o casă.",
+    "Ana desena o casă."
+   ],
+   "Va desena = viitor."
+  ],
+  [
+   "Ce pereche se potrivește: subiectul „noi” și predicatul...?",
+   "am plecat",
+   [
+    "au plecat",
+    "ați plecat",
+    "a plecat"
+   ],
+   "Noi am plecat."
+  ]
+ ]
+}

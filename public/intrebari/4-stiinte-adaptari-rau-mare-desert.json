@@ -1,0 +1,1569 @@
+{
+ "id": "4-stiinte-adaptari-rau-mare-desert",
+ "titlu": "Adaptări ale viețuitoarelor: râul, marea și deșertul",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce fel de apă are râul?",
+   "dulce, care curge",
+   [
+    "sărată, cu valuri mari",
+    "foarte puțină, ca deșertul",
+    "înghețată tot anul"
+   ],
+   "Râul are apă dulce.",
+   "🏞️"
+  ],
+  [
+   "Ce fel de apă are marea?",
+   "sărată",
+   [
+    "dulce",
+    "fierbinte",
+    "fără apă"
+   ],
+   "Marea are apă sărată, valuri și adâncuri.",
+   "🌊"
+  ],
+  [
+   "Ce greutate are deșertul?",
+   "foarte puțină apă",
+   [
+    "prea multă ploaie",
+    "curent puternic",
+    "valuri mari"
+   ],
+   "Deșertul are zile fierbinți și nopți reci.",
+   "🏜️"
+  ],
+  [
+   "Cum sunt nopțile în deșert?",
+   "reci",
+   [
+    "fierbinți",
+    "umede",
+    "ploioase"
+   ],
+   "Zilele sunt fierbinți, nopțile reci."
+  ],
+  [
+   "Ce formă are corpul peștelui?",
+   "ca un fus",
+   [
+    "ca o minge",
+    "ca un cub",
+    "ca o stea"
+   ],
+   "Gros la mijloc, subțiat la capete.",
+   "🐟"
+  ],
+  [
+   "Cu ce seamănă solzii peștelui?",
+   "cu țiglele de pe acoperiș",
+   [
+    "cu frunzele lungi de brad",
+    "cu penele moi ale păsării",
+    "cu firele de blană ale vidrei"
+   ],
+   "Solzii se suprapun."
+  ],
+  [
+   "Ce strat lunecos acoperă solzii?",
+   "mucusul",
+   [
+    "ceara",
+    "grăsimea de rață",
+    "nisipul"
+   ],
+   "Mucusul îl face alunecos."
+  ],
+  [
+   "Cu ce simte peștele mișcarea apei?",
+   "cu linia laterală",
+   [
+    "cu solzii de pe coadă",
+    "cu înotătoarele",
+    "cu ochii închiși"
+   ],
+   "Linia laterală simte curenții."
+  ],
+  [
+   "Prin ce respiră peștele?",
+   "prin branhii",
+   [
+    "prin plămâni",
+    "prin piele uscată",
+    "prin nară"
+   ],
+   "Branhiile iau aerul din apă."
+  ],
+  [
+   "Unde sunt branhiile peștelui?",
+   "sub capacele de pe părțile capului",
+   [
+    "pe spate, lângă înotătoarea cea mare",
+    "în coadă",
+    "pe burtă"
+   ],
+   "Apa intră pe gură și iese pe sub capace."
+  ],
+  [
+   "Unde crește nufărul?",
+   "în ape liniștite",
+   [
+    "pe dune de nisip",
+    "în vârful muntelui",
+    "în pădurea de brazi"
+   ],
+   "Bălți, lacuri, porțiuni lente de râu.",
+   "🪷"
+  ],
+  [
+   "Unde stau rădăcinile nufărului?",
+   "în mâl",
+   [
+    "în aer",
+    "pe frunze",
+    "în nisipul deșertului"
+   ],
+   "Rădăcinile stau în mâlul de pe fund."
+  ],
+  [
+   "Ce au înăuntru codițele frunzelor de nufăr?",
+   "canale cu aer",
+   [
+    "nisip uscat",
+    "sevă dulce",
+    "semințe mici"
+   ],
+   "Aerul ține frunzele să plutească."
+  ],
+  [
+   "Pe ce față a frunzei de nufăr sunt porii?",
+   "pe fața de sus",
+   [
+    "pe fața de jos",
+    "pe codiță",
+    "pe rădăcină"
+   ],
+   "Fața de jos stă pe apă."
+  ],
+  [
+   "Ce are rața între degete?",
+   "membrane, ca niște vâsle",
+   [
+    "gheare lungi pentru cățărat",
+    "pene colorate",
+    "solzi tari ca țiglele"
+   ],
+   "Membranele o ajută să înoate.",
+   "🦆"
+  ],
+  [
+   "De ce nu se udă penele raței?",
+   "le unge cu o grăsime din corpul ei",
+   [
+    "le usucă la soare, toată ziua, pe mal",
+    "le acoperă cu nisip",
+    "le scutură mereu"
+   ],
+   "Grăsimea respinge apa."
+  ],
+  [
+   "Ce are vidra?",
+   "blană foarte deasă",
+   [
+    "pene unse",
+    "solzi ca țiglele",
+    "țepi"
+   ],
+   "Nările și urechile i se închid sub apă.",
+   "🦦"
+  ],
+  [
+   "Delfinul este...",
+   "mamifer",
+   [
+    "pește",
+    "reptilă",
+    "amfibian"
+   ],
+   "Respiră cu plămâni și își alăptează puii.",
+   "🐬"
+  ],
+  [
+   "Prin ce ia aer delfinul?",
+   "printr-o nară de pe creștetul capului",
+   [
+    "prin branhii, ca toți peștii din mare",
+    "prin coadă",
+    "prin solzi"
+   ],
+   "Delfinul urcă la suprafață."
+  ],
+  [
+   "Cum e așezată coada delfinului?",
+   "culcat",
+   [
+    "vertical, ca la pește",
+    "în cerc",
+    "nu are coadă"
+   ],
+   "Bate în sus și în jos."
+  ],
+  [
+   "Ce îl ține la cald pe delfin în apa rece?",
+   "un strat gros de grăsime",
+   [
+    "solzii tari și groși",
+    "o blană deasă, ca a vidrei",
+    "penele unse"
+   ],
+   "Grăsimea e sub piele."
+  ],
+  [
+   "Cum se numesc cele două cochilii ale midiei?",
+   "valve",
+   [
+    "solzi",
+    "branhii",
+    "membrane"
+   ],
+   "Corpul moale e închis între valve.",
+   "🐚"
+  ],
+  [
+   "Cu ce se prinde midia de piatră?",
+   "cu fire subțiri și tari",
+   [
+    "cu rădăcini lungi",
+    "cu gheare ascuțite",
+    "cu ventuze mari"
+   ],
+   "Așa nu o iau valurile."
+  ],
+  [
+   "Cum își ia midia hrana?",
+   "filtrând apa, ca o sită",
+   [
+    "vânând pești mari",
+    "mâncând iarbă de pe mal",
+    "cu rădăcinile"
+   ],
+   "Midia filtrează apa."
+  ],
+  [
+   "Ce este hamsia?",
+   "un pește mic din Marea Neagră",
+   [
+    "o pasăre de pe malul mării",
+    "o plantă de deșert",
+    "un mamifer marin, rudă cu delfinul"
+   ],
+   "Hamsiile înoată în bancuri.",
+   "🐟"
+  ],
+  [
+   "Cum se numesc grupurile mari de pești?",
+   "bancuri",
+   [
+    "cârduri",
+    "turme",
+    "stupi"
+   ],
+   "Hamsiile înoată în bancuri."
+  ],
+  [
+   "Ce au rădăcinile cactusului?",
+   "sunt întinse aproape de suprafață",
+   [
+    "sunt foarte adânci, până la apa de sub nisip",
+    "cresc în apă",
+    "nu are rădăcini"
+   ],
+   "Adună repede apa unei ploi scurte.",
+   "🌵"
+  ],
+  [
+   "Ce păstrează tulpina groasă a cactusului?",
+   "apa",
+   [
+    "nisipul",
+    "aerul rece",
+    "umbra"
+   ],
+   "Tulpina e un rezervor de apă."
+  ],
+  [
+   "Ce strat are pielea cactusului?",
+   "un strat ca de ceară",
+   [
+    "un strat gros de blană",
+    "solzi ca țiglele",
+    "pene moi"
+   ],
+   "Nu lasă apa să se evapore."
+  ],
+  [
+   "În ce s-au transformat frunzele cactusului?",
+   "în țepi",
+   [
+    "în flori mari",
+    "în rădăcini",
+    "în fructe"
+   ],
+   "Țepii pierd puțină apă."
+  ],
+  [
+   "Ce parte a cactusului face hrana?",
+   "tulpina verde",
+   [
+    "țepii",
+    "rădăcinile",
+    "florile"
+   ],
+   "Tulpina lucrează la lumină."
+  ],
+  [
+   "De ce tălpile cămilei nu se afundă în nisip?",
+   "sunt late",
+   [
+    "sunt foarte mici",
+    "au gheare",
+    "sunt ude"
+   ],
+   "Tălpile late o țin pe nisip.",
+   "🐪"
+  ],
+  [
+   "Câte rânduri de gene are cămila?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "niciunul"
+   ],
+   "Genele o apără de nisip."
+  ],
+  [
+   "Ce face cămila în furtunile de nisip?",
+   "își închide nările",
+   [
+    "își deschide gura larg",
+    "fuge în apă",
+    "își scoate genele"
+   ],
+   "Nările se pot închide."
+  ],
+  [
+   "Ce are cocoașa cămilei?",
+   "grăsime",
+   [
+    "apă",
+    "nisip",
+    "aer"
+   ],
+   "Nu apă, ci grăsime!"
+  ],
+  [
+   "Ce este fenecul?",
+   "o vulpe mică cu urechi uriașe",
+   [
+    "un pește mic din Marea Neagră, cu solzi argintii",
+    "o plantă de baltă",
+    "o pasăre de mare"
+   ],
+   "Fenecul trăiește în deșert.",
+   "🦊"
+  ],
+  [
+   "Cum sare jerboa?",
+   "ca un cangur",
+   [
+    "ca o broască în apă",
+    "ca o pasăre",
+    "nu sare deloc"
+   ],
+   "Jerboa e un șoricel de deșert."
+  ],
+  [
+   "Când ies multe animale din deșert după hrană?",
+   "noaptea",
+   [
+    "la prânz, în plin soare",
+    "doar iarna",
+    "niciodată"
+   ],
+   "Ziua stau în vizuini răcoroase."
+  ],
+  [
+   "Delfinul e pește?",
+   "nu",
+   [
+    "da"
+   ],
+   "E mamifer."
+  ],
+  [
+   "Cocoașa cămilei e plină cu apă?",
+   "nu",
+   [
+    "da"
+   ],
+   "E plină cu grăsime."
+  ],
+  [
+   "Delfinul își hrănește puii cu lapte?",
+   "da",
+   [
+    "nu"
+   ],
+   "Delfinul e mamifer."
+  ],
+  [
+   "Unde își depune morunul icrele?",
+   "în apa dulce a Dunării",
+   [
+    "în apa sărată a mării, la mare adâncime",
+    "pe nisipul plajei",
+    "în deșert"
+   ],
+   "Apoi puii coboară spre mare."
+  ],
+  [
+   "Unde trăiește morunul cea mai mare parte a vieții?",
+   "în Marea Neagră",
+   [
+    "în deșert",
+    "în pădure",
+    "într-o baltă de munte"
+   ],
+   "Urcă pe Dunăre doar pentru icre."
+  ],
+  [
+   "Ce este un model?",
+   "o copie simplă a unui lucru din natură",
+   [
+    "un animal adevărat, prins în deșert",
+    "un fel de pește",
+    "o plantă de baltă"
+   ],
+   "Modelul ne ajută să înțelegem."
+  ],
+  [
+   "Ce a rămas ud după o zi la soare: buretele învelit în folie sau cel neînvelit?",
+   "cel învelit în folie",
+   [
+    "cel neînvelit",
+    "amândoi",
+    "niciunul"
+   ],
+   "Folia nu lasă apa să se evapore."
+  ],
+  [
+   "Ce face folia în modelul cu bureți?",
+   "ține apa înăuntru, ca stratul ceros",
+   [
+    "usucă buretele mai repede decât soarele",
+    "face buretele mai greu",
+    "colorează buretele"
+   ],
+   "Ca stratul de ceară al cactusului."
+  ],
+  [
+   "Ce poate înghiți un delfin dintr-o mare murdară?",
+   "o pungă de plastic",
+   [
+    "o midie prinsă de piatră",
+    "un nufăr",
+    "un cactus"
+   ],
+   "De aceea păstrăm apele curate."
+  ],
+  [
+   "Ce păstrăm curate pentru viețuitoarele apei?",
+   "râurile, plajele și malurile",
+   [
+    "doar casa noastră și camera",
+    "doar curtea școlii",
+    "nimic"
+   ],
+   "Adaptările nu le apără de gunoaie."
+  ],
+  [
+   "Ce fel de adaptare este ieșirea noaptea după hrană?",
+   "de comportament",
+   [
+    "a corpului",
+    "o adaptare a plantei",
+    "nu e o adaptare deloc"
+   ],
+   "E un obicei."
+  ],
+  [
+   "Ce fel de adaptare sunt tălpile late ale cămilei?",
+   "a corpului",
+   [
+    "de comportament",
+    "a mediului",
+    "nu e adaptare"
+   ],
+   "Forma corpului."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce peștele cheltuie puțină putere când înoată?",
+   "corpul ca un fus lasă apa să alunece",
+   [
+    "are solzi colorați și foarte strălucitori",
+    "înoată doar la vale",
+    "are plămâni mari"
+   ],
+   "Forma de fus e o adaptare."
+  ],
+  [
+   "Ce greutate are peștele în râu?",
+   "curentul",
+   [
+    "lipsa apei",
+    "nisipul fierbinte",
+    "zăpada"
+   ],
+   "Corpul de fus îl ajută."
+  ],
+  [
+   "Ce rol are mucusul de pe solzi?",
+   "face corpul alunecos în apă",
+   [
+    "îl face mai greu, ca să stea la fund",
+    "îl colorează",
+    "îl încălzește"
+   ],
+   "Apa alunecă pe el."
+  ],
+  [
+   "Cum respiră peștele?",
+   "apa intră pe gură și iese pe sub capace, iar branhiile iau aerul",
+   [
+    "ia aer la suprafață printr-o nară",
+    "respiră prin piele uscată",
+    "nu respiră deloc"
+   ],
+   "Branhiile iau aerul dizolvat."
+  ],
+  [
+   "De ce simte peștele curenții chiar și pe întuneric?",
+   "are linia laterală",
+   [
+    "are ochi foarte mari",
+    "are solzi tari",
+    "are coadă culcată"
+   ],
+   "Linia laterală simte mișcarea apei."
+  ],
+  [
+   "De ce plutesc frunzele nufărului?",
+   "codițele au canale cu aer",
+   [
+    "sunt făcute din ceară, ca lumânarea",
+    "sunt pline cu nisip",
+    "sunt foarte grele"
+   ],
+   "Aerul le ține la suprafață."
+  ],
+  [
+   "De ce nufărul are porii pe fața de sus a frunzei?",
+   "fața de jos stă pe apă",
+   [
+    "așa vede mai bine soarele",
+    "fața de sus e udă mereu",
+    "nu are pori deloc"
+   ],
+   "Porii ajung la aer."
+  ],
+  [
+   "De ce crește nufărul în ape liniștite, nu în curent puternic?",
+   "curentul i-ar smulge frunzele și codițele",
+   [
+    "îi place nisipul uscat",
+    "în curent e prea multă lumină și prea mult soare",
+    "curentul e prea rece"
+   ],
+   "Nufărul are rădăcinile în mâl."
+  ],
+  [
+   "Ce adaptări are rața pentru înot?",
+   "membrane între degete și pene unse",
+   [
+    "gheare de cățărat și blană deasă",
+    "cocoașă și gene duble",
+    "țepi și strat de ceară"
+   ],
+   "Rața înoată fără să se ude."
+  ],
+  [
+   "Ce adaptări are vidra pentru scufundare?",
+   "blană deasă, nări și urechi care se închid",
+   [
+    "pene unse și cioc lat",
+    "solzi și branhii",
+    "cocoașă cu grăsime"
+   ],
+   "Vidra e un bun înotător."
+  ],
+  [
+   "De ce urcă delfinul la suprafață?",
+   "respiră cu plămâni și ia aer",
+   [
+    "ca să se încălzească la soare",
+    "ca să mănânce nufăr",
+    "ca să depună ouă"
+   ],
+   "Delfinul nu are branhii."
+  ],
+  [
+   "Ce arată că delfinul nu e pește?",
+   "plămânii, puii hrăniți cu lapte și coada culcată",
+   [
+    "corpul de fus și înotătoarele",
+    "faptul că trăiește în apa sărată a mării, cu valuri",
+    "culoarea cenușie"
+   ],
+   "Deosebirile arată cine este."
+  ],
+  [
+   "De ce seamănă delfinul cu peștii?",
+   "forma de fus vine din același mediu, apa",
+   [
+    "e rudă apropiată cu crapul și cu știuca din râu",
+    "are branhii ca ei",
+    "depune icre"
+   ],
+   "Mediul a dat aceeași formă."
+  ],
+  [
+   "Ce rol are grăsimea delfinului?",
+   "îl ține la cald în apa rece",
+   [
+    "îl face să se scufunde mai adânc",
+    "îl face mai rapid",
+    "îi dă culoarea"
+   ],
+   "Grăsimea e sub piele."
+  ],
+  [
+   "De ce se prinde midia de piatră?",
+   "ca valurile să n-o ia",
+   [
+    "ca să vâneze pești",
+    "ca să se încălzească la soare",
+    "ca să zboare"
+   ],
+   "Firele ei sunt subțiri și tari."
+  ],
+  [
+   "De ce înoată hamsiile în bancuri?",
+   "fiecare pește e mai greu de prins",
+   [
+    "ca să se încălzească una pe alta",
+    "ca să-și facă cuib",
+    "ca să filtreze apa"
+   ],
+   "Un comportament care le apără."
+  ],
+  [
+   "Ce fel de adaptare e înotul în bancuri?",
+   "de comportament",
+   [
+    "a corpului",
+    "o adaptare a plantei",
+    "nu e o adaptare deloc"
+   ],
+   "E un obicei care le apără."
+  ],
+  [
+   "De ce are cactusul rădăcini întinse aproape de suprafață?",
+   "adună repede apa unei ploi scurte",
+   [
+    "caută apa adânc, sub nisip",
+    "se prinde de pietre ca să nu-l ia vântul",
+    "caută nisipul fierbinte"
+   ],
+   "Ploile în deșert sunt scurte."
+  ],
+  [
+   "De ce are cactusul țepi în loc de frunze?",
+   "pierd puțină apă și îl apără de animale",
+   [
+    "ca să fie frumos",
+    "ca să atragă albinele",
+    "ca să facă umbră multă"
+   ],
+   "Frunzele late ar pierde multă apă."
+  ],
+  [
+   "De ce stratul ca de ceară ajută cactusul?",
+   "nu lasă apa să se evapore",
+   [
+    "îl face să crească repede",
+    "atrage ploaia",
+    "îl face să plutească"
+   ],
+   "Ca folia din model."
+  ],
+  [
+   "Cine face hrana la cactus, dacă nu are frunze?",
+   "tulpina verde, la lumină",
+   [
+    "țepii, noaptea",
+    "rădăcinile, în nisip",
+    "florile, iarna, când nu e soare"
+   ],
+   "Tulpina lucrează ca frunzele."
+  ],
+  [
+   "De ce are cămila blană deasă pe spate?",
+   "o apără de soare ziua și de frig noaptea",
+   [
+    "ca să fie frumoasă",
+    "ca să înoate",
+    "ca să se ascundă în pădure"
+   ],
+   "Deșertul are zile fierbinți și nopți reci."
+  ],
+  [
+   "De ce are cămila două rânduri de gene?",
+   "ca să-și apere ochii de nisip",
+   [
+    "ca să vadă noaptea mai bine decât ziua",
+    "ca să fie frumoasă",
+    "ca să înoate"
+   ],
+   "Furtunile de nisip sunt dese."
+  ],
+  [
+   "Ce face cămila când găsește apă?",
+   "poate bea foarte mult deodată",
+   [
+    "nu bea niciodată",
+    "bea câte o picătură",
+    "o păstrează în cocoașă pentru mai târziu"
+   ],
+   "Bea multă apă dintr-odată."
+  ],
+  [
+   "Ce face cămila cu grăsimea din cocoașă?",
+   "o folosește când nu găsește hrană",
+   [
+    "o transformă în apă de băut",
+    "o dă puilor",
+    "o pierde vara"
+   ],
+   "Cocoașa se micșorează."
+  ],
+  [
+   "De ce stau fenecul și jerboa ziua în vizuini?",
+   "vizuinile sunt adânci și răcoroase",
+   [
+    "acolo găsesc apă multă, ca într-un lac",
+    "acolo e lumină",
+    "acolo vânează"
+   ],
+   "Noaptea ies după hrană."
+  ],
+  [
+   "Ce fel de adaptare au urechile uriașe ale fenecului?",
+   "a corpului",
+   [
+    "de comportament",
+    "a plantei",
+    "nu e adaptare"
+   ],
+   "Forma corpului."
+  ],
+  [
+   "Care animal e adaptat râului?",
+   "vidra",
+   [
+    "cămila",
+    "fenecul",
+    "jerboa"
+   ],
+   "Vidra înoată."
+  ],
+  [
+   "Care animal e adaptat deșertului?",
+   "cămila",
+   [
+    "vidra",
+    "rața",
+    "midia"
+   ],
+   "Cămila îndură lipsa apei."
+  ],
+  [
+   "Care animal e adaptat mării?",
+   "delfinul",
+   [
+    "cămila",
+    "fenecul",
+    "rața de baltă"
+   ],
+   "Delfinul din Marea Neagră."
+  ],
+  [
+   "Care plantă e adaptată apei?",
+   "nufărul",
+   [
+    "cactusul",
+    "bradul",
+    "păpădia"
+   ],
+   "Frunzele lui plutesc."
+  ],
+  [
+   "Care plantă e adaptată deșertului?",
+   "cactusul",
+   [
+    "nufărul",
+    "feriga",
+    "mușchiul"
+   ],
+   "Păstrează apa."
+  ],
+  [
+   "Care pereche mediu–greutate e corectă?",
+   "râul – curentul",
+   [
+    "deșertul – curentul",
+    "marea – lipsa apei",
+    "râul – nisipul"
+   ],
+   "Fiecare mediu are greutatea lui."
+  ],
+  [
+   "Care pereche mediu–greutate e corectă?",
+   "deșertul – lipsa apei",
+   [
+    "râul – lipsa apei",
+    "marea – zile cu nisip",
+    "deșertul – valurile"
+   ],
+   "Deșertul are foarte puțină apă."
+  ],
+  [
+   "De ce morunul urcă pe Dunăre?",
+   "ca să-și depună icrele în apă dulce",
+   [
+    "ca să găsească nisip fierbinte",
+    "ca să hiberneze",
+    "ca să scape de apă"
+   ],
+   "Folosește două medii."
+  ],
+  [
+   "Ce s-ar întâmpla cu un cactus plantat în mâlul unei bălți?",
+   "rădăcinile i-ar putrezi",
+   [
+    "ar crește mai mare și mai verde",
+    "ar face nuferi",
+    "ar înota"
+   ],
+   "Nu se poate adapta peste noapte."
+  ],
+  [
+   "Cum s-au format adaptările?",
+   "foarte încet, de-a lungul multor generații",
+   [
+    "peste noapte",
+    "într-o singură zi",
+    "când a vrut animalul"
+   ],
+   "Nu apar dintr-odată."
+  ],
+  [
+   "De ce peștii dintr-un râu murdar pot muri?",
+   "nu mai găsesc destul aer în apă",
+   [
+    "apa devine prea dulce",
+    "apa devine prea rece pentru ei",
+    "solzii devin mai grei"
+   ],
+   "Apele curate sunt importante."
+  ],
+  [
+   "Ce face cămila cu nările într-o furtună de nisip?",
+   "le închide",
+   [
+    "le lărgește",
+    "le umple cu apă",
+    "le acoperă cu labele"
+   ],
+   "Nisipul nu intră."
+  ],
+  [
+   "Ce adaptare a delfinului e de corp, nu de comportament?",
+   "stratul gros de grăsime",
+   [
+    "urcarea la suprafață ca să respire",
+    "înotul în grup",
+    "vânătoarea de pești"
+   ],
+   "Grăsimea ține de corp."
+  ],
+  [
+   "Ce animal din deșert e un șoricel care sare?",
+   "jerboa",
+   [
+    "fenecul",
+    "scorpionul",
+    "cămila"
+   ],
+   "Jerboa sare ca un cangur."
+  ],
+  [
+   "Ce animal din deșert are cleștii și coada cu ac?",
+   "scorpionul",
+   [
+    "fenecul",
+    "jerboa",
+    "cămila"
+   ],
+   "Și el iese noaptea."
+  ],
+  [
+   "Ce înseamnă că râul are apă care curge?",
+   "apa se mișcă mereu, la vale",
+   [
+    "apa stă mereu pe loc, ca în baltă",
+    "apa e sărată",
+    "apa e înghețată"
+   ],
+   "Curentul e greutatea râului."
+  ],
+  [
+   "Ce animale de pe malul râului au blană sau pene care nu se udă?",
+   "vidra și rața",
+   [
+    "cămila și fenecul",
+    "midia și hamsia",
+    "scorpionul și jerboa"
+   ],
+   "Adaptări pentru apă."
+  ],
+  [
+   "Care e adevărat despre midie?",
+   "are corpul moale între două valve",
+   [
+    "are solzi ca peștele",
+    "respiră prin nară",
+    "zboară peste valuri"
+   ],
+   "Midia stă pe stânci."
+  ],
+  [
+   "Ce îi lipsește unui pește ca să trăiască pe uscat?",
+   "plămânii",
+   [
+    "branhiile",
+    "solzii",
+    "înotătoarele"
+   ],
+   "Peștii respiră prin branhii, în apă."
+  ],
+  [
+   "De ce marea e un mediu greu pentru animalele mici de pe țărm?",
+   "valurile le pot lua de pe stânci",
+   [
+    "apa e prea dulce",
+    "nu e lumină deloc",
+    "nisipul e fierbinte noaptea, ca în deșert"
+   ],
+   "Midia se ancorează cu fire."
+  ],
+  [
+   "Care e o regulă a modelului cu bureți?",
+   "îl facem împreună cu un adult",
+   [
+    "îl facem singuri, cu cuțitul",
+    "bureții se mănâncă",
+    "folia se pune pe foc"
+   ],
+   "Experimentele se fac cu un adult."
+  ],
+  [
+   "Ce s-a întâmplat cu buretele neînvelit, după o zi la soare?",
+   "s-a uscat",
+   [
+    "a rămas ud",
+    "s-a umflat",
+    "a crescut"
+   ],
+   "Apa s-a evaporat."
+  ],
+  [
+   "Ce reprezintă folia în model?",
+   "stratul ca de ceară al cactusului",
+   [
+    "țepii cactusului",
+    "rădăcinile cactusului",
+    "floarea cactusului"
+   ],
+   "Modelul imită natura."
+  ]
+ ],
+ "greu": [
+  [
+   "Un animal are corp de fus, branhii și solzi. În ce mediu trăiește?",
+   "în apă",
+   [
+    "în deșert",
+    "în copaci",
+    "sub pământ"
+   ],
+   "Este un pește."
+  ],
+  [
+   "Un animal are tălpi late, gene duble și nări care se închid. În ce mediu trăiește?",
+   "în deșert",
+   [
+    "în râu",
+    "în mare",
+    "în pădure"
+   ],
+   "Este cămila."
+  ],
+  [
+   "O plantă are frunze care plutesc și codițe cu aer. În ce mediu trăiește?",
+   "în ape liniștite",
+   [
+    "în deșert",
+    "pe munte",
+    "pe pajiștea uscată"
+   ],
+   "Este nufărul."
+  ],
+  [
+   "O plantă are tulpină groasă, țepi și strat de ceară. În ce mediu trăiește?",
+   "în deșert",
+   [
+    "în baltă",
+    "pe fundul mării",
+    "în pădurea umedă"
+   ],
+   "Este cactusul."
+  ],
+  [
+   "Un animal are corp de fus, dar respiră prin plămâni și alăptează puii. Ce e?",
+   "un mamifer, ca delfinul",
+   [
+    "un pește, ca hamsia",
+    "un amfibian, ca broasca",
+    "o midie"
+   ],
+   "Forma vine din mediu."
+  ],
+  [
+   "Un copil spune că delfinul e pește pentru că înoată și are formă de fus. Ce îi răspunzi?",
+   "forma vine din mediu, dar plămânii și laptele arată că e mamifer",
+   [
+    "are dreptate, orice animal care înoată în mare e pește, fără excepție",
+    "delfinul e o pasăre",
+    "delfinul e o reptilă"
+   ],
+   "Deosebirile arată cine este."
+  ],
+  [
+   "Un copil spune că cocoașa cămilei e plină cu apă. Ce îi răspunzi?",
+   "e plină cu grăsime, folosită când nu găsește hrană",
+   [
+    "are dreptate, e un butoi de apă pentru zile lungi",
+    "e plină cu nisip",
+    "e plină cu aer"
+   ],
+   "Capcana cocoașei."
+  ],
+  [
+   "De ce nu poate trăi un cactus într-o baltă?",
+   "rădăcinile lui ar putrezi, nu se poate adapta peste noapte",
+   [
+    "ar crește prea repede și ar umple toată balta cu țepi",
+    "l-ar mânca peștii",
+    "ar deveni nufăr"
+   ],
+   "Adaptările s-au format încet."
+  ],
+  [
+   "De ce un nufăr nu poate trăi în deșert?",
+   "frunzele și codițele lui sunt făcute pentru apă",
+   [
+    "ar crește prea mare",
+    "ar fi mâncat de cămile",
+    "ar îngheța noaptea, sub nisipul rece"
+   ],
+   "O adaptare ajută doar în mediul ei."
+  ],
+  [
+   "Ce au în comun peștele și delfinul?",
+   "forma de fus, care îi ajută să înoate",
+   [
+    "amândoi respiră prin branhii ascunse sub capace",
+    "amândoi depun icre",
+    "amândoi alăptează puii"
+   ],
+   "Același mediu, aceeași formă."
+  ],
+  [
+   "Prin ce se deosebesc peștele și delfinul?",
+   "peștele are branhii, delfinul plămâni",
+   [
+    "amândoi au branhii, dar delfinul e mai mare",
+    "peștele are plămâni",
+    "nu se deosebesc deloc"
+   ],
+   "Și coada e așezată altfel."
+  ],
+  [
+   "Cum e așezată coada peștelui față de a delfinului?",
+   "peștele are coada verticală, delfinul culcată",
+   [
+    "amândoi au coada culcată, care bate în sus și în jos",
+    "peștele are coada culcată",
+    "delfinul nu are coadă"
+   ],
+   "Coada delfinului bate în sus și în jos."
+  ],
+  [
+   "Care pereche animal–adaptare e corectă?",
+   "rața – membrane între degete",
+   [
+    "cămila – membrane între degete",
+    "delfinul – solzi ca țiglele",
+    "midia – gene duble"
+   ],
+   "Rața înoată cu vâslele ei."
+  ],
+  [
+   "Care pereche animal–adaptare e corectă?",
+   "vidra – nări care se închid sub apă",
+   [
+    "fenecul – nară pe creștetul capului",
+    "cactusul – fire de ancorare",
+    "hamsia – cocoașă"
+   ],
+   "Vidra se scufundă."
+  ],
+  [
+   "Care pereche animal–adaptare e corectă?",
+   "midia – fire de ancorare pe stâncă",
+   [
+    "delfinul – fire de ancorare",
+    "rața – valve",
+    "cămila – branhii sub capace"
+   ],
+   "Midia se prinde de piatră."
+  ],
+  [
+   "Care pereche plantă–adaptare e corectă?",
+   "cactusul – țepi în loc de frunze",
+   [
+    "nufărul – țepi în loc de frunze",
+    "cactusul – codițe cu aer",
+    "nufărul – strat de ceară"
+   ],
+   "Țepii pierd puțină apă."
+  ],
+  [
+   "Care pereche plantă–adaptare e corectă?",
+   "nufărul – pori pe fața de sus a frunzei",
+   [
+    "cactusul – pori pe fața de sus",
+    "nufărul – rădăcini în nisip",
+    "cactusul – frunze plutitoare"
+   ],
+   "Fața de jos stă pe apă."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Delfinul respiră prin branhii.",
+   [
+    "Delfinul e mamifer.",
+    "Delfinul are grăsime sub piele.",
+    "Delfinul are coada culcată."
+   ],
+   "Delfinul respiră cu plămâni."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Cocoașa cămilei e plină cu apă.",
+   [
+    "Cămila are tălpi late.",
+    "Cămila are gene duble.",
+    "Cămila poate bea mult deodată, când găsește apă."
+   ],
+   "Cocoașa are grăsime."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Un cactus se poate adapta peste noapte la o baltă.",
+   [
+    "Cactusul are țepi.",
+    "Cactusul păstrează apa în tulpina lui groasă și verde.",
+    "Tulpina cactusului face hrana."
+   ],
+   "Adaptările se formează încet."
+  ],
+  [
+   "Care afirmație e adevărată?",
+   "Morunul folosește două medii: marea și Dunărea.",
+   [
+    "Morunul trăiește doar în deșert.",
+    "Morunul își depune icrele în apă sărată.",
+    "Morunul e un mamifer."
+   ],
+   "Urcă pe Dunăre pentru icre."
+  ],
+  [
+   "Ce fel de adaptări au fenecul și jerboa?",
+   "de comportament: ies noaptea; de corp: urechi mari, salturi",
+   [
+    "doar de corp, fără comportament",
+    "doar plămâni și branhii",
+    "doar pene unse"
+   ],
+   "Au ambele feluri."
+  ],
+  [
+   "Ce adaptare de comportament au hamsiile?",
+   "înoată în bancuri mari",
+   [
+    "își fac cuiburi în nisip",
+    "hibernează în mâl",
+    "ies doar noaptea pe uscat"
+   ],
+   "Fiecare pește e mai greu de prins."
+  ],
+  [
+   "Ce adaptare de comportament are delfinul?",
+   "urcă la suprafață ca să respire",
+   [
+    "își închide nările în nisip",
+    "stă prins de stâncă cu fire tari",
+    "își face vizuină"
+   ],
+   "Respiră cu plămâni."
+  ],
+  [
+   "Ce adaptare a cactusului e de corp?",
+   "tulpina groasă care păstrează apa",
+   [
+    "ieșirea noaptea după hrană, când e răcoare",
+    "înotul în bancuri",
+    "urcarea pe Dunăre"
+   ],
+   "Tulpina ține de corp."
+  ],
+  [
+   "De ce animalele de deșert ies noaptea?",
+   "noaptea e răcoare, iar ziua e foarte cald",
+   [
+    "noaptea e mai multă apă în râurile din deșert",
+    "ziua dorm toate plantele",
+    "noaptea e mai cald"
+   ],
+   "Evită căldura zilei."
+  ],
+  [
+   "De ce o vidră nu ar trăi bine în deșert?",
+   "adaptările ei sunt pentru apă: înot și scufundare",
+   [
+    "blana ei e prea subțire pentru nopțile reci",
+    "nu are labe",
+    "nu poate merge"
+   ],
+   "Fiecare are adaptările mediului său."
+  ],
+  [
+   "De ce cămila nu ar trăi bine în râu?",
+   "adaptările ei sunt pentru nisip și secetă",
+   [
+    "are branhii, dar și plămâni, și se încurcă",
+    "are membrane între degete",
+    "are solzi"
+   ],
+   "Tălpile late sunt pentru nisip."
+  ],
+  [
+   "Ce arată modelul cu bureții despre cactus?",
+   "stratul ceros oprește evaporarea apei",
+   [
+    "cactusul bea apă prin țepi, ca printr-un pai",
+    "cactusul se usucă repede",
+    "folia face cactusul verde"
+   ],
+   "Buretele învelit a rămas ud."
+  ],
+  [
+   "Ce ar arăta un model cu doi bureți, unul învelit, unul nu, lăsați la umbră o zi?",
+   "tot cel neînvelit s-ar usca mai repede",
+   [
+    "amândoi ar rămâne la fel de uzi",
+    "cel învelit s-ar usca mai repede, fiindcă folia încălzește",
+    "bureții s-ar umfla"
+   ],
+   "Folia oprește evaporarea."
+  ],
+  [
+   "Ce animal folosește și marea, și râul în viața lui?",
+   "morunul",
+   [
+    "cămila",
+    "fenecul",
+    "midia"
+   ],
+   "Urcă pe Dunăre pentru icre."
+  ],
+  [
+   "Ce adaptare ar ajuta un animal să înoate repede împotriva curentului?",
+   "corpul ca un fus",
+   [
+    "tălpile late",
+    "cocoașa cu grăsime",
+    "urechile uriașe"
+   ],
+   "Apa alunecă pe lângă el."
+  ],
+  [
+   "Ce adaptare ar ajuta o plantă să trăiască acolo unde plouă rar și scurt?",
+   "rădăcini întinse și tulpină care păstrează apa",
+   [
+    "frunze mari, late și subțiri",
+    "codițe cu canale de aer",
+    "rădăcini în mâl"
+   ],
+   "Ca la cactus."
+  ],
+  [
+   "Ce s-ar întâmpla cu peștii dacă cineva ar arunca gunoaie în râu?",
+   "ar avea mai puțin aer și ar putea muri",
+   [
+    "ar crește mai repede și ar fi mai mari",
+    "ar deveni delfini",
+    "nu le-ar păsa deloc"
+   ],
+   "Adaptările nu îi apără de murdărie."
+  ],
+  [
+   "Ce putem face pentru delfinii din Marea Neagră?",
+   "să nu aruncăm plastic pe plajă și în mare",
+   [
+    "să le dăm pungi colorate de jucat",
+    "să-i prindem în găleți",
+    "să le aruncăm pâine"
+   ],
+   "Păstrăm curate apele și plajele."
+  ],
+  [
+   "Ce ar observa un cercetător la un pește, ca să afle cum simte curenții?",
+   "linia laterală",
+   [
+    "cocoașa",
+    "nara de pe creștet",
+    "membranele"
+   ],
+   "Linia laterală e pe fiecare parte a corpului."
+  ],
+  [
+   "Ce asemănare e între țepii cactusului și acele bradului?",
+   "amândouă pierd puțină apă",
+   [
+    "amândouă plutesc pe apă",
+    "amândouă cad toamna, ca frunzele de fag",
+    "amândouă sunt flori"
+   ],
+   "Frunze mici, care păstrează apa."
+  ],
+  [
+   "Ce diferență e între rădăcinile nufărului și ale cactusului?",
+   "nufărul le are în mâl, cactusul întinse sub nisip",
+   [
+    "amândouă cresc în aer",
+    "cactusul le are în mâl",
+    "nufărul nu are rădăcini"
+   ],
+   "Fiecare mediu cere altceva."
+  ],
+  [
+   "Ce adaptare ajută rața să nu-i fie frig în apă?",
+   "penele unse, care nu se udă",
+   [
+    "tălpile late, ca la cămilă",
+    "țepii de pe spate",
+    "cocoașa cu apă, care o încălzește"
+   ],
+   "Penele uscate țin de cald."
+  ],
+  [
+   "De ce delfinul are nara pe creștetul capului?",
+   "ca să ia aer ușor când iese puțin la suprafață",
+   [
+    "ca să miroasă florile de pe malul mării, de departe",
+    "ca să bea apă",
+    "ca să audă"
+   ],
+   "Respiră cu plămâni."
+  ],
+  [
+   "Care mediu are adâncuri întunecate?",
+   "marea",
+   [
+    "deșertul",
+    "pajiștea",
+    "râul mic de munte"
+   ],
+   "Marea are valuri și adâncuri."
+  ],
+  [
+   "Ce animal ar fi luat cel mai ușor de valuri, dacă nu s-ar ancora?",
+   "midia",
+   [
+    "delfinul",
+    "hamsia",
+    "morunul"
+   ],
+   "Midia stă pe stânci, la țărm."
+  ],
+  [
+   "Ce fel de apă e potrivită pentru icrele morunului?",
+   "apa dulce a Dunării",
+   [
+    "apa sărată a mării adânci",
+    "apa din nisip",
+    "apa înghețată"
+   ],
+   "Apoi puii coboară spre mare."
+  ],
+  [
+   "Ce greșeală e în: „Peștele respiră prin plămâni, ca delfinul.”?",
+   "peștele respiră prin branhii",
+   [
+    "delfinul respiră prin branhii",
+    "peștele nu respiră",
+    "nu e nicio greșeală"
+   ],
+   "Branhiile iau aerul din apă."
+  ],
+  [
+   "Ce greșeală e în: „Cactusul face hrana în țepi.”?",
+   "hrana o face tulpina verde",
+   [
+    "cactusul nu face hrană deloc",
+    "hrana o fac rădăcinile",
+    "nu e nicio greșeală"
+   ],
+   "Țepii sunt frunze transformate care nu fac hrană."
+  ],
+  [
+   "Ce greșeală e în: „Nufărul are porii pe fața de jos a frunzei.”?",
+   "porii sunt pe fața de sus",
+   [
+    "nufărul nu are frunze",
+    "porii sunt pe rădăcină",
+    "nu e nicio greșeală"
+   ],
+   "Fața de jos stă pe apă."
+  ],
+  [
+   "Ce fel de animal e scorpionul în deșert?",
+   "activ noaptea, stă ziua ascuns",
+   [
+    "activ doar la prânz, în plin soare",
+    "trăiește în mare",
+    "zboară peste dune"
+   ],
+   "Ca fenecul și jerboa."
+  ],
+  [
+   "Ce medii are de înfruntat o pasăre care pescuiește în mare?",
+   "apa sărată și valurile",
+   [
+    "nisipul fierbinte și lipsa apei",
+    "zăpada și gheața",
+    "întunericul peșterii"
+   ],
+   "Marea are apă sărată și valuri."
+  ],
+  [
+   "Ce animal din lecție are valve?",
+   "midia",
+   [
+    "hamsia",
+    "delfinul",
+    "vidra"
+   ],
+   "Midia are corpul între două valve."
+  ],
+  [
+   "Ce adaptare îl ajută pe pește să nu fie zgâriat și să alunece?",
+   "solzii acoperiți cu mucus",
+   [
+    "cocoașa cu grăsime",
+    "genele duble",
+    "tălpile late"
+   ],
+   "Solzii se suprapun ca țiglele."
+  ],
+  [
+   "Ce animal folosește grăsimea din corp și pentru căldură, și pentru înot în apă rece?",
+   "delfinul",
+   [
+    "cămila",
+    "fenecul",
+    "scorpionul"
+   ],
+   "Grăsimea e sub piele."
+  ],
+  [
+   "Ce s-ar întâmpla cu o midie desprinsă de pe stâncă?",
+   "ar fi purtată de valuri",
+   [
+    "ar zbura deasupra valurilor",
+    "ar face rădăcini în nisip, ca un cactus",
+    "ar înghiți delfini"
+   ],
+   "Firele o țin pe loc."
+  ],
+  [
+   "Ce adaptare comună au fenecul, jerboa și scorpionul?",
+   "ies noaptea după hrană",
+   [
+    "au branhii",
+    "înoată în bancuri mari, ca hamsiile",
+    "au cocoașă"
+   ],
+   "Ziua stau în vizuini."
+  ],
+  [
+   "Care mediu are apă dulce care curge?",
+   "râul",
+   [
+    "marea",
+    "deșertul",
+    "lacul sărat"
+   ],
+   "Râul are curent."
+  ],
+  [
+   "Ce face cămila ca să nu-i intre nisip în nas?",
+   "își închide nările",
+   [
+    "își acoperă nasul cu coada",
+    "strănută mereu",
+    "stă în apă"
+   ],
+   "O adaptare a corpului."
+  ]
+ ]
+}
