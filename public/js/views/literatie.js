@@ -3,10 +3,12 @@
 // și drumul spre celelalte resurse de citit și scris ale platformei.
 import { api } from '../api.js';
 import { h, card, pageHead, modal, toast, confirmModal, fmtDate } from '../ui.js';
-import { cartiClasa } from '../carti/index.js';
+import { cartiClasa, nivelIntrebare, intrebariInPlus } from '../carti/index.js';
+import { bulina } from './remediere.js';
 
 const TABURI = [
   ['fluenta', '⏱️ Citire fluentă'],
+  ['intelegere', '🔎 Înțelegerea textului'],
   ['texte', '📰 Texte din viața de zi cu zi'],
   ['resurse', '📚 Resurse de citit și scris'],
 ];
@@ -26,7 +28,7 @@ export async function literatiePagina({ params }) {
     crumbs: [{ label: cls.name, href: `/clasa/${cls.id}` }, { label: 'Literație' }],
     sub: 'Citit, înțeles și scris, la clasă și la orele remediale: proba de citire fluentă, texte din viața de zi cu zi cu întrebări pe trei niveluri și toate cărțile și exercițiile de scris ale platformei.',
   }), h('div', { class: 'eval-taburi' }, TABURI.map(([k, t]) => h('a', { class: `btn ${k === tab ? 'btn-primary' : ''}`, href: `/clasa/${cls.id}/literatie?t=${k}`, 'data-link': '' }, t))));
-  const deseneaza = async () => corp.replaceChildren(await ({ fluenta, texte, resurse }[tab])(cls, q, deseneaza));
+  const deseneaza = async () => corp.replaceChildren(await ({ fluenta, intelegere, texte, resurse }[tab])(cls, q, deseneaza));
   await deseneaza();
   return h('div', { class: 'literatie' }, sus, corp);
 }
@@ -210,6 +212,98 @@ function textCopil(carte, cuv) {
   w.document.close();
 }
 
+
+// =====================================================================  🔎 ÎNȚELEGEREA TEXTULUI
+async function intelegere(cls, q, reincarca) {
+  const d = await api.get(`/classes/${cls.id}/intelegere`);
+  const g0 = /^[0-4]$/.test(q.get('c') || '') ? Number(q.get('c')) : cls.grade >= 0 && cls.grade <= 4 ? cls.grade : 1;
+  let nivel = g0;
+  let carti = [];
+  const alegeClasa = h('select', { onchange: async (e) => { nivel = Number(e.target.value); await incarca(); } }, [0, 1, 2, 3, 4].map((g) => h('option', { value: g, selected: g === nivel }, `Cărți de clasa ${CLASE[g]}`)));
+  const alegeCarte = h('select', { onchange: (e) => arata(carti.find((x) => x.id === e.target.value)) });
+  const zona = h('div', { class: 'stack' });
+  async function incarca() {
+    carti = await cartiClasa(nivel);
+    const dif = ['', '🟢', '🔵', '🔴'];
+    alegeCarte.replaceChildren(...carti.map((x) => h('option', { value: x.id }, `${dif[x.dificultate] || ''} ${x.titlu}`)));
+    await arata(carti[0]);
+  }
+  async function arata(carte) {
+    if (!carte) return zona.replaceChildren(h('p', { class: 'muted' }, 'Nu sunt cărți la acest nivel.'));
+    const toate = [
+      ...(carte.intrebari || []).map(([prompt, corect, gresite, pagina]) => ({ prompt, corect, gresite: String(gresite).split('|'), nivel: nivelIntrebare(prompt), pagina })),
+      ...(await intrebariInPlus(carte.id)).map(([prompt, corect, gresite, nivel, pagina]) => ({ prompt, corect, gresite, nivel, pagina, noua: true })),
+    ];
+    // implicit: 2 literale, 2 inferențiale, 2 critice (cât sunt)
+    const cate = { L: 0, I: 0, C: 0 };
+    const ales = new Set(toate.map((x, i) => (cate[x.nivel]++ < 2 ? i : -1)).filter((i) => i >= 0));
+    const numar = h('span', { class: 'muted small' });
+    const actualizeaza = () => (numar.textContent = `${ales.size} întrebări alese`);
+    actualizeaza();
+    const ordine = { L: 0, I: 1, C: 2 };
+    const lista = toate.map((x, i) => ({ x, i })).sort((a, b) => ordine[a.x.nivel] - ordine[b.x.nivel]);
+    zona.replaceChildren(
+      h('ol', { class: 'ir-tabla lit-intrebari' }, lista.map(({ x, i }) => {
+        const rasp = h('span', { class: 'ir-corect', hidden: true }, `✔ ${x.corect}`);
+        return h('li', {},
+          h('label', { class: 'lit-alege' }, h('input', { type: 'checkbox', checked: ales.has(i), onchange: (e) => (e.target.checked ? ales.add(i) : ales.delete(i), actualizeaza()) }),
+            h('span', { class: `ir-niv niv-${x.nivel}`, title: NIVEL[x.nivel][2] }, `${NIVEL[x.nivel][0]} ${NIVEL[x.nivel][1]}`)),
+          ' ', h('b', {}, x.prompt), x.pagina ? h('span', { class: 'muted small' }, ` (pagina ${x.pagina})`) : null, ' ',
+          h('button', { class: 'btn btn-ghost btn-sm', onclick: (e) => ((rasp.hidden = !rasp.hidden), (e.target.textContent = rasp.hidden ? '👁️ Răspunsul' : '🙈 Ascunde')) }, '👁️ Răspunsul'), rasp);
+      })),
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'center' } }, numar,
+        h('button', { class: 'btn btn-primary', onclick: async () => {
+          const alese = [...ales].sort((a, b) => ordine[toate[a].nivel] - ordine[toate[b].nivel] || a - b).map((i) => toate[i]);
+          if (alese.length < 3) return toast('Alege cel puțin 3 întrebări.', 'error');
+          if (alese.length > 8) return toast('Cel mult 8 întrebări pe bilet.', 'error');
+          try {
+            const r = await api.post(`/classes/${cls.id}/lectura/bilet`, { titlu: carte.titlu, sursa: carte.id, intrebari: alese.map(({ prompt, corect, gresite, nivel: n }) => ({ prompt, corect, gresite, nivel: n })) });
+            const { biletLive } = await import('./bilet.js');
+            biletLive(cls, r.homework.id, reincarca);
+          } catch (ex) {
+            toast(ex.message, 'error');
+          }
+        } }, '🎟️ Bilet de ieșire cu întrebările alese'),
+        h('button', { class: 'btn', onclick: () => fisaCarte(carte, [...ales].sort((a, b) => a - b).map((i) => toate[i]), cls) }, '🖨️ Fișa (textul + întrebările)'),
+        h('a', { class: 'btn', href: `/clasa/${cls.id}/povesti`, 'data-link': '' }, '📚 Citim cartea pe tablă')),
+    );
+  }
+  const n = (k) => d.clasa[k];
+  const sus = card('Cum înțeleg copiii ce citesc', h('div', { class: 'stack' },
+    h('p', { class: 'muted small' }, d.bilete ? `Din ${d.bilete} ${d.bilete === 1 ? 'bilet de lectură' : 'bilete de lectură'} (ultimele 4 luni). ` : 'Încă nu ați dat un bilet de lectură. ', 'Întrebările sunt pe trei niveluri: ', Object.values(NIVEL).map(([ic, nn, t]) => h('span', { title: t }, `${ic} ${nn} (${t.toLowerCase().replace(/\.$/, '')})  `))),
+    h('div', { class: 'lit-rezultat' }, ['L', 'I', 'C'].map((k) => h('div', {}, h('b', {}, n(k).procent == null ? '—' : `${n(k).procent}%`), h('span', {}, `${NIVEL[k][0]} ${NIVEL[k][1]} · ${n(k).n} răspunsuri`)))),
+    d.bilete ? h('div', { class: 'table-wrap' }, h('table', { class: 'table ir-tabel' },
+      h('thead', {}, h('tr', {}, h('th', {}, 'Copilul'), ['L', 'I', 'C'].map((k) => h('th', {}, `${NIVEL[k][0]} ${NIVEL[k][1]}`)))),
+      h('tbody', {}, d.elevi.filter((e) => e.niveluri).map((e) => h('tr', {}, h('td', {}, e.nume), ['L', 'I', 'C'].map((k) => h('td', {}, bulina(e.niveluri[k])))))))) : null));
+  await incarca();
+  return h('div', { class: 'stack' }, sus,
+    card('Întrebări pe niveluri pentru o carte', h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, 'Citiți cartea împreună (pe tablă sau tipărită), apoi alegeți întrebările. Biletul de ieșire arată pe fiecare copil cum stă la fiecare nivel. Întrebările inferențiale și critice sunt cele care lipsesc cel mai des la evaluări.'),
+      h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Nivelul', alegeClasa), h('label', { style: { flex: 1 } }, 'Cartea', alegeCarte)),
+      zona)));
+}
+
+function fisaCarte(carte, intrebari, cls) {
+  const w = window.open('', '_blank');
+  if (!w) return toast('Browserul a blocat fereastra nouă.', 'error');
+  const q = intrebari.map((x) => {
+    const v = [x.corect, ...x.gresite].sort((a, b) => a.localeCompare(b, 'ro'));
+    return { ...x, v, k: v.indexOf(x.corect) };
+  });
+  w.document.write(`<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>${esc(carte.titlu)}</title><style>
+  body{font-family:system-ui,sans-serif;color:#1d2330;max-width:780px;margin:20px auto;padding:0 14px;font-size:15px;line-height:1.5}
+  .cap{display:flex;justify-content:space-between;color:#555;font-size:12px;border-bottom:1px solid #bbb;margin-bottom:10px}
+  .text p{margin:0 0 8px}ol.q li{margin:0 0 12px}.var{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:4px}small{color:#777}
+  .rasp{margin-top:18px;border-top:1px dashed #999;padding-top:6px;font-size:11px;color:#555}button{font-size:16px}@media print{button{display:none}}</style></head><body>
+  <button onclick="print()">🖨️ Tipărește</button>
+  <div class="cap"><span>${esc(cls.name)} · Numele: ____________________</span><span>Data: __________</span></div>
+  <h2>${esc(carte.icon || '')} ${esc(carte.titlu)}</h2><div class="text">${carte.pagini.map((p) => `<p>${esc(p.text)}</p>`).join('')}</div>
+  <h3>Răspunde la întrebări. Încercuiește răspunsul corect.</h3>
+  <ol class="q">${q.map((x) => `<li><small>${NIVEL[x.nivel]?.[0] || ''}</small> <b>${esc(x.prompt)}</b><div class="var">${x.v.map((v, k) => `<span>${'ABCD'[k]}) ${esc(v)}</span>`).join('')}</div></li>`).join('')}</ol>
+  <div class="rasp">Răspunsuri: ${q.map((x, i) => `${i + 1}${'ABCD'[x.k]}`).join(' · ')} · 📍 literal · 🔎 inferențial · 💭 critic</div></body></html>`);
+  w.document.close();
+}
+
 // =====================================================================  📰 TEXTE DIN VIAȚA DE ZI CU ZI
 async function texte(cls, q) {
   const g = /^[0-4]$/.test(q.get('c') || '') ? Number(q.get('c')) : cls.grade >= 0 && cls.grade <= 4 ? cls.grade : 1;
@@ -305,6 +399,7 @@ async function resurse(cls) {
     r(`${b}/povesti`, '📚', 'Cărți de citit', 'Peste 380 de cărți pe niveluri (ușor, normal, greu), cu voce și întrebări de înțelegere.'),
     r(`${b}/scriem`, '✍️', 'Scriem literele', 'Literele de mână, pas cu pas, pe tablă.'),
     r(`${b}/literatie?t=texte`, '📰', 'Texte din viața de zi cu zi', 'Afișe, bilete, rețete, orare, cu întrebări pe trei niveluri.'),
+    r(`${b}/literatie?t=intelegere`, '🔎', 'Înțelegerea textului', 'Întrebări literale, inferențiale și critice pentru fiecare carte, cu bilet de ieșire.'),
     r(`${b}/literatie?t=fluenta`, '⏱️', 'Citire fluentă', 'Proba de un minut: cuvinte corecte pe minut și acuratețe.'),
     r(`/lectie-animata.html?mod=predare&clasa=${cls.id}`, '🎬', 'Lecțiile animate de limba română', 'Toate competențele de citire și scriere din programă.', true),
     r(`${b}/remediere`, '🧩', 'Ore remediale (ÎR)', 'Evaluare pe competențe, grupe și ora de 45 de minute gata pregătită.'),

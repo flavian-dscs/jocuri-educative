@@ -57,6 +57,33 @@ test('citire fluentă: calcul, validare, acces și fișa ÎR', async () => {
     assert.ok(r.body.repere[2]);
     assert.deepEqual(JSON.parse(one('SELECT greseli FROM lectura_fluenta WHERE cpm = 45').greseli), [2, 10, 40], 'indicii în afara textului sunt ignorați');
 
+
+    // biletul de lectură pe niveluri (literal / inferențial / critic) și înțelegerea pe copil
+    const intrebari = [
+      { prompt: 'Unde locuiește Rița?', corect: 'într-o scorbură', gresite: ['într-un cuib', 'într-o vizuină', 'într-o casă'], nivel: 'L' },
+      { prompt: 'Ce strânge mama?', corect: 'alune', gresite: ['mere', 'frunze', 'pietre'], nivel: 'L' },
+      { prompt: 'De ce se miră Rița?', corect: 'a crescut un alun', gresite: ['a venit iarna', 'a pierdut casa', 'a găsit mere'], nivel: 'I' },
+      { prompt: 'Ce învățăm?', corect: 'natura ne surprinde', gresite: ['să nu ascundem', 'să dormim mult', 'să fugim'], nivel: 'C' },
+    ];
+    assert.equal((await inv('POST', `/classes/${cls}/lectura/bilet`, { titlu: 'Puiul', sursa: 'c1g02', intrebari: intrebari.slice(0, 2) })).status, 400, 'minim 3 întrebări');
+    assert.equal((await inv('POST', `/classes/${cls}/lectura/bilet`, { titlu: 'Puiul', sursa: 'c1g02', intrebari: [...intrebari.slice(0, 3), { prompt: 'X?', corect: 'a', gresite: ['a', 'b'] }] })).status, 400, 'variante repetate');
+    r = await inv('POST', `/classes/${cls}/lectura/bilet`, { titlu: 'Puiul de veveriță', sursa: 'c1g02', intrebari });
+    assert.equal(r.status, 201, JSON.stringify(r.body));
+    const code = r.body.homework.code;
+    const t = await anonim('GET', `/tema/${code}`);
+    assert.equal(t.status, 200);
+    const s0 = t.body.students[0].id;
+    // corect la literal, greșit la inferențial și la critic
+    const choices = t.body.fixed.map((q, k) => (k < 2 ? q.correctIndex : (q.correctIndex + 1) % q.choices.length));
+    assert.equal((await anonim('POST', `/tema/${code}/trimite`, { student_id: s0, choices })).status, 201);
+    r = await inv('GET', `/classes/${cls}/intelegere`);
+    assert.equal(r.body.bilete, 1);
+    const n = r.body.elevi.find((x) => x.id === s0).niveluri;
+    assert.equal(n.L.procent, 100);
+    assert.equal(n.I.procent, 0);
+    assert.equal(n.C.ok, 0);
+    assert.equal(r.body.clasa.L.n, 2);
+
     // fișa de progres ÎR arată și citirea
     r = await inv('GET', `/ir/elevi/${elev}/fisa`);
     assert.equal(r.status, 200);

@@ -1051,3 +1051,6 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .lit-doc-zona .doc-bilet { border-style: dashed; max-width: 420px; } .lit-doc-zona .doc-card { border-color: #c7a4e8; background: #fcf8ff; max-width: 520px; }
 .lit-doc-zona .doc-eticheta { max-width: 380px; border-radius: 4px; } .lit-doc-zona .doc-ecran { border-radius: 18px; border-color: #555; background: #f7f9fc; max-width: 520px; }
 .lit-doc-zona .doc-tabel table { width: 100%; }
+.lit-intrebari li { margin-bottom: 8px; }
+.lit-alege { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.ir-niv.niv-L { color: #1d3f9a; } .ir-niv.niv-I { color: #6b4e00; } .ir-niv.niv-C { color: #6a2a9b; }

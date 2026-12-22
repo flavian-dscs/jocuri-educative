@@ -23,7 +23,7 @@ const clasaNume = (g) => (g === 0 ? 'pregătitoare' : `a ${['', 'I', 'II-a', 'II
 const linkTema = (code) => `${location.origin}/tema/${code}`;
 
 /** Bulina unei competențe: starea, procentul și câte răspunsuri. */
-function bulina(r, { mic = false } = {}) {
+export function bulina(r, { mic = false } = {}) {
   if (!r || !r.stare) return h('span', { class: `ir-bulina ir-gol ${mic ? 'mic' : ''}`, title: r ? `Prea puține răspunsuri (${r.n})` : 'Nelucrat' }, '·');
   const [ic, t, cls] = STARE[r.stare];
   return h('span', { class: `ir-bulina ${cls} ${mic ? 'mic' : ''}`, title: `${t}: ${r.procent}% corecte din ${r.n}` }, mic ? ic : `${ic} ${r.procent}%`);

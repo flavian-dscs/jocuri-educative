@@ -4,8 +4,9 @@
 const express = require('express');
 const { one, all, run, log } = require('../db');
 const { HttpError, requireUser, getClassOr404, requireClassAccess } = require('../auth');
-const { className } = require('../domain');
+const { className, licenseState } = require('../domain');
 const { str, int } = require('../validate');
+const { stare } = require('../remediere');
 
 const router = express.Router();
 router.use(requireUser);
@@ -84,4 +85,77 @@ router.delete('/fluenta/:mid', (req, res) => {
   res.json({ ok: true });
 });
 
-module.exports = { router, aleElevului, REPERE, ACURATETE_BUNA, json };
+
+// =====================================================================  înțelegerea textului (literal / inferențial / critic)
+const NIVELURI = ['L', 'I', 'C'];
+const licentaOk = (orgId) => ['activa', 'expira_curand'].includes(licenseState(orgId).status);
+const amesteca = (a) => {
+  const x = [...a];
+  for (let i = x.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [x[i], x[j]] = [x[j], x[i]];
+  }
+  return x;
+};
+
+/** Biletul de ieșire cu întrebările unei cărți (sau ale unui text din viața de zi cu zi), pe niveluri de înțelegere. */
+router.post('/classes/:id/lectura/bilet', (req, res) => {
+  const { codNou, temaOut } = require('./homework');
+  const cls = clasa(req);
+  if (!licentaOk(cls.org_id)) throw new HttpError(402, 'Licența școlii nu este activă.');
+  const b = req.body || {};
+  const titlu = str(b.titlu, 'Titlul textului', { max: 70 });
+  const sursa = str(b.sursa, 'Textul', { max: 40 });
+  const lista = Array.isArray(b.intrebari) ? b.intrebari.slice(0, 8) : [];
+  const fixed = lista.map((q, i) => {
+    const prompt = str(q?.prompt, `Întrebarea ${i + 1}`, { max: 200 });
+    const corect = str(q?.corect, `Răspunsul corect ${i + 1}`, { max: 90 });
+    const gresite = (Array.isArray(q?.gresite) ? q.gresite : []).slice(0, 3).map((g) => str(g, `Variantele întrebării ${i + 1}`, { max: 90 }));
+    if (gresite.length < 1 || new Set([corect, ...gresite]).size !== gresite.length + 1) throw new HttpError(400, `Întrebarea ${i + 1} are variante greșite lipsă sau repetate.`);
+    const nivel = NIVELURI.includes(q?.nivel) ? q.nivel : 'L';
+    const choices = amesteca([corect, ...gresite]);
+    return { subject: 'romana', topic: `Lectură: ${titlu}`.slice(0, 80), prompt, choices, correctIndex: choices.indexOf(corect), nivel };
+  });
+  if (fixed.length < 3) throw new HttpError(400, 'Alege cel puțin 3 întrebări.');
+  const elevi = all('SELECT id FROM students WHERE class_id = ? AND active = 1', cls.id).map((x) => x.id);
+  const doar = (Array.isArray(b.prezenti) ? b.prezenti.map(Number) : []).filter((id) => elevi.includes(id));
+  run("UPDATE homework SET active = 0 WHERE class_id = ? AND kind = 'bilet' AND active = 1 AND COALESCE(json_extract(options, '$.recap'), 0) = 0", cls.id);
+  const r = run(
+    'INSERT INTO homework (org_id, class_id, created_by, code, title, grade, lessons, subjects, level, count, kind, show_answers, feedback, only_students, closes_at, options, fixed) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, 1, ?, ?, ?, ?)',
+    cls.org_id, cls.id, req.user.id, codNou(), `📖 ${titlu}`.slice(0, 80), Math.max(1, Math.min(4, cls.grade || 1)), '[]', JSON.stringify(['romana']), 'normal', fixed.length, 'bilet',
+    JSON.stringify(doar), new Date(Date.now() + 30 * 60_000).toISOString(), JSON.stringify({ lectura: sursa }), JSON.stringify(fixed),
+  );
+  log(req.user.id, cls.org_id, 'bilet de lectură', { text: titlu, clasa: className(cls) });
+  res.status(201).json({ homework: temaOut(one('SELECT * FROM homework WHERE id = ?', Number(r.lastInsertRowid))) });
+});
+
+/** Înțelegerea textului pe niveluri, pe copil, din biletele de lectură ale ultimelor zile. */
+function intelegere(classId, zile = 120) {
+  const bilete = all("SELECT id, title, fixed, created_at FROM homework WHERE class_id = ? AND kind = 'bilet' AND json_extract(options, '$.lectura') IS NOT NULL AND created_at >= datetime('now', ?) ORDER BY id", classId, `-${zile} days`);
+  const pe = new Map(); // elev -> { L: [ok, n], I: [...], C: [...] }
+  const clasa = { L: [0, 0], I: [0, 0], C: [0, 0] };
+  for (const h of bilete) {
+    const nivelPe = new Map(json(h.fixed, []).map((q) => [q.prompt, q.nivel || 'L']));
+    for (const a of all('SELECT student_id, prompt, correct FROM answers WHERE homework_id = ? AND student_id IS NOT NULL', h.id)) {
+      const n = nivelPe.get(a.prompt);
+      if (!n) continue;
+      if (!pe.has(a.student_id)) pe.set(a.student_id, { L: [0, 0], I: [0, 0], C: [0, 0] });
+      const x = pe.get(a.student_id)[n];
+      x[0] += a.correct ? 1 : 0;
+      x[1]++;
+      clasa[n][0] += a.correct ? 1 : 0;
+      clasa[n][1]++;
+    }
+  }
+  const rez = (o) => Object.fromEntries(NIVELURI.map((k) => [k, { ok: o[k][0], n: o[k][1], procent: o[k][1] ? Math.round((100 * o[k][0]) / o[k][1]) : null, stare: stare(o[k][0], o[k][1]) }]));
+  return { bilete: bilete.length, clasa: rez(clasa), elevi: new Map([...pe].map(([id, o]) => [id, rez(o)])) };
+}
+
+router.get('/classes/:id/intelegere', (req, res) => {
+  const cls = clasa(req);
+  const d = intelegere(cls.id);
+  const elevi = all('SELECT id, first_name, last_name FROM students WHERE class_id = ? AND active = 1 ORDER BY last_name, first_name', cls.id);
+  res.json({ bilete: d.bilete, clasa: d.clasa, elevi: elevi.map((s) => ({ id: s.id, nume: `${s.first_name} ${s.last_name}`.trim(), niveluri: d.elevi.get(s.id) || null })) });
+});
+
+module.exports = { router, aleElevului, intelegere, REPERE, ACURATETE_BUNA, json };
