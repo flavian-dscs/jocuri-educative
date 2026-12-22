@@ -3,12 +3,9 @@
 import { h, cuOchi, alCui } from './ui.js';
 import { avatar, avatarSVG } from './avatar.js';
 import { hartaEl, iconMaterie } from './harta.js';
-import { atelierEcran } from './atelier-familie.js';
 import * as Kooli from './kooli.js';
-import { raftPovesti, noapteBunaParinte, noapteBunaCopil, noapteEcran, noapteBlocata } from './povesti-familie.js';
 import { tastaturaNumere, raspunsNumeric } from './tastatura-numere.js';
 import { cardStiaiAzi, fapteLectie } from './stiai-familie.js';
-import { muzeuEcran } from './muzeu.js';
 import * as TimpOffline from './timp-offline.mjs';
 import { imgMascota, srcMascota } from './mascote.js';
 /** Kooli mic, în locul unui emoji (în titluri, mesaje și pe roata jocurilor). */
@@ -16,6 +13,31 @@ const kooliMic = (px = 28) => imgMascota(Kooli.personajKooli(), px, 'f-kooli-mic
 const cuKooli = (text) => h('span', { class: 'f-cu-kooli' }, kooliMic(24), text);
 document.head.append(Object.assign(document.createElement('style'), { textContent: '.f-cu-kooli{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}.f-kooli-mic{object-fit:contain;flex:none}' }));
 import { imgEmotie, arataEmotie } from './emotii.js';
+
+// Modulele mari, deschise rar (poveștile, muzeul, atelierul de pictură), nu se descarcă la pornire, ca drumul copilului
+// să apară mai repede pe internet lent. Se încarcă la prima deschidere sau, în liniște, după ce s-a arătat drumul
+// (ca să meargă apoi și fără internet).
+const MODULE_TARZII = { povesti: () => import('./povesti-familie.js'), muzeu: () => import('./muzeu.js'), atelier: () => import('./atelier-familie.js') };
+const modul = (nume) =>
+  MODULE_TARZII[nume]().catch((e) => {
+    alert('Nu am putut deschide. Verifică internetul și încearcă din nou.');
+    throw e;
+  });
+let tarziiCerute = false;
+function aduModuleleTarzii() {
+  if (tarziiCerute) return;
+  tarziiCerute = true;
+  const aduna = () => Object.values(MODULE_TARZII).forEach((f) => f().catch(() => {}));
+  setTimeout(() => (window.requestIdleCallback ? requestIdleCallback(aduna, { timeout: 8000 }) : aduna()), 3000);
+}
+// starea „noapte bună” blocată se citește direct (aceeași cheie ca în povesti-familie.js), fără să încărcăm modulul
+const noapteBlocataAici = () => {
+  try {
+    return !!JSON.parse(localStorage.getItem('je:noapte') || 'null')?.blocat;
+  } catch {
+    return false;
+  }
+};
 
 const app = document.getElementById('app');
 const CLASE = { 0: 'Clasa pregătitoare', 1: 'Clasa I', 2: 'Clasa a II-a', 3: 'Clasa a III-a', 4: 'Clasa a IV-a' };
@@ -145,7 +167,10 @@ async function porneste() {
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
   trimiteCoada().catch(() => {});
   try {
-    EU = await api('/eu');
+    // cererea pornită devreme din pagină (o singură dată); dacă n-a mers, o facem din nou aici
+    const devreme = window.EU_DEVREME ? await window.EU_DEVREME : null;
+    window.EU_DEVREME = null;
+    EU = devreme || (await api('/eu'));
   } catch (e) {
     return paginaCentrata(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn', onclick: porneste }, 'Încearcă din nou'))));
   }
@@ -160,8 +185,11 @@ async function porneste() {
   }
   if (!EU.copii.length) return zonaParinte();
   // 🌙 povestea de noapte bună blocată rămâne blocată și după o reîncărcare a paginii
-  const noapte = noapteBlocata();
-  if (noapte) return noapteEcran(ctxNoapte(), noapte);
+  if (noapteBlocataAici()) {
+    const P = await modul('povesti').catch(() => null);
+    const noapte = P?.noapteBlocata();
+    if (noapte) return P.noapteEcran(ctxNoapte(), noapte);
+  }
   // întoarcerea din lecția animată: direct la copil
   const inapoi = EU.copii.find((c) => String(c.id) === new URLSearchParams(location.search).get('copil'));
   if (inapoi) {
@@ -532,7 +560,7 @@ async function zonaParinte(mesajSus) {
         h('div', { class: 'act' },
           h('button', { class: 'btn-mic', onclick: () => promisiuneParinte(c) }, c.promisiune ? `${c.promisiune.emoji} ${c.promisiune.adunate}/${c.promisiune.tinta} ⭐` : '🎁 Promisiunea'),
           h('button', { class: 'btn-mic', onclick: () => raportParinte(c) }, '📊 Săptămâna'),
-          h('button', { class: 'btn-mic', onclick: () => noapteBunaParinte(ctxNoapte(), { copilId: c.id }) }, '🌙 Noapte bună'),
+          h('button', { class: 'btn-mic', onclick: () => modul('povesti').then((P) => P.noapteBunaParinte(ctxNoapte(), { copilId: c.id })) }, '🌙 Noapte bună'),
           h('button', { class: 'btn-mic', onclick: () => hartaMeaParinte(c) }, '🧭 Harta mea'),
           h('button', { class: 'btn-mic', onclick: () => drumParinte(c) }, '🗺️ Drumul'),
           butonCitit(c),
@@ -2163,7 +2191,7 @@ async function culoriFamilie(c, grup = null) {
 
 // uneltele de care are nevoie Atelierul de pictură (modulul atelier-familie.js)
 const unelteAtelier = () => ({ h, pagina, paginaCentrata, card, api, acasa, eroare, drumul, gataPeAzi, cronometruJoc, galerieDesene, incarcaMotor, genereaza, kooli: Kooli.colt, citesteSingur: Kooli.citesteSingur, spune: Kooli.spuneText });
-const atelier = (c) => atelierEcran(unelteAtelier(), c);
+const atelier = (c) => modul('atelier').then((A) => A.atelierEcran(unelteAtelier(), c));
 
 // =================================================================== De-a meseriile
 // Copilul alege o meserie și face o tură de lucru (5 sarcini), îmbrăcat în uniforma ei.
@@ -3702,10 +3730,15 @@ function joacaKooliFinal(c, niv, scor, d, cursa = false) {
 // copilul le alege cu 🔑 chei (o cheie pe lecție). Starea vine de la server (/cufar) la fiecare intrare acasă.
 const cufar = {}; // copil → starea cufărului
 let cufarCurent = null; // al copilului care se joacă acum
+const cufarLaOra = {}; // când a venit ultima dată de la server
 async function incarcaCufar(c) {
-  try {
-    cufar[c.id] = await api(`/copii/${c.id}/cufar`);
-  } catch {}
+  // tocmai l-am cerut (de ex. la întoarcerea din lecție, chiar înainte de ecranul de acasă): nu-l mai cerem o dată
+  if (!(cufar[c.id] && Date.now() - (cufarLaOra[c.id] || 0) < 5000)) {
+    try {
+      cufar[c.id] = await api(`/copii/${c.id}/cufar`);
+      cufarLaOra[c.id] = Date.now();
+    } catch {}
+  }
   cufarCurent = cufar[c.id] || null;
   return cufarCurent;
 }
@@ -3803,7 +3836,7 @@ function descoperireNoua(c) {
 
 // 📚 Povești și ✍️ Scriem (module separate; aici doar le dăm uneltele aplicației)
 const ctxPovesti = (c) => ({ pagina, card, api, inapoi: () => acasa(c), voceKooli: Kooli.voceKooli, confetti: confettiSimplu, kooliPoza: Kooli.pozaKooli(c) });
-const povestiEcran = (c) => (Kooli.cititor?.opreste?.(), raftPovesti(c, ctxPovesti(c)));
+const povestiEcran = (c) => (Kooli.cititor?.opreste?.(), modul('povesti').then((P) => P.raftPovesti(c, ctxPovesti(c))));
 /** Uneltele ecranului de noapte bună (pornit de părinte, ieșire cu PIN). */
 const ctxNoapte = () => ({
   ...ctxPovesti(null),
@@ -3849,7 +3882,7 @@ function jocuriCard(c) {
     h('button', { class: 'f-joc povesti', onclick: () => povestiEcran(c) }, h('span', { class: 'ic' }, '📚'), h('b', {}, 'Povești'), h('small', {}, 'Ascultă, citește, răspunde')),
     h('button', { class: 'f-joc benzi', onclick: () => benziFamilie(c) }, h('span', { class: 'ic' }, '⚡'), h('b', {}, 'Kooli Fulger'), h('small', {}, 'Benzi desenate · episod nou lunea')),
     h('button', { class: 'f-joc scriem', onclick: () => scriemFamilie(c) }, h('span', { class: 'ic' }, '✍️'), h('b', {}, 'Scriem'), h('small', {}, 'Litere și cifre cu degetul')),
-    h('button', { class: 'f-joc muzeu', onclick: () => muzeuEcran(c, { pagina, api, acasa, confetti: confettiSimplu }) }, h('span', { class: 'ic' }, '🏛️'), h('b', {}, 'Muzeul meu'), h('small', {}, 'Dinozauri și multe altele')),
+    h('button', { class: 'f-joc muzeu', onclick: () => modul('muzeu').then((M) => M.muzeuEcran(c, { pagina, api, acasa, confetti: confettiSimplu })) }, h('span', { class: 'ic' }, '🏛️'), h('b', {}, 'Muzeul meu'), h('small', {}, 'Dinozauri și multe altele')),
     daca('lume', h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula'))),
     daca('oras', h('button', { class: 'f-joc oras', onclick: () => orasEcran(c) }, h('span', { class: 'ic' }, '🏙️'), h('b', {}, 'Orașul Isteț'), h('small', {}, 'Condu prin oraș și lucrează'))),
     daca('sah', h('button', { class: 'f-joc sah', onclick: () => sahFamilie(c) }, h('span', { class: 'ic' }, '♟️'), h('b', {}, 'Școala de șah'), h('small', {}, 'Învață cu Poni, ia centurile'))),
@@ -6159,6 +6192,7 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
   if (d.offline) mesaj = h('div', {}, h('div', { class: 'f-ok galben' }, '📴 Fără internet acum. Poți face lecțiile deja deschise; rezultatele se trimit singure când revine conexiunea.'), mesaj || null);
   c.level = d.elev.level;
   c.tinuta = d.elev.tinuta;
+  aduModuleleTarzii(); // poveștile, muzeul, atelierul: în liniște, după ce apare drumul
   api(`/copii/${c.id}/fise`).then((f) => {
     const n = f.fise.filter((x) => !x.facuta && x.deschisa).length;
     c.fise_noi = n;
@@ -6292,7 +6326,7 @@ function ecranNoapte(c) {
     h('p', {}, `E ora de culcare. Și eu mă duc la somn! Ne vedem mâine dimineață, de la ora ${oraScrisa(n.trezire)}.`),
     ramase > 0
       ? h('div', { class: 'f-noapte-povesti' },
-        h('button', { class: 'btn-mare', onclick: () => noapteBunaCopil(ctxNoapteCopil(c), c, ramase) }, '📖 Ascultă o poveste de noapte bună'),
+        h('button', { class: 'btn-mare', onclick: () => modul('povesti').then((P) => P.noapteBunaCopil(ctxNoapteCopil(c), c, ramase)) }, '📖 Ascultă o poveste de noapte bună'),
         h('small', {}, ramase === n.max_povesti ? `Poți asculta până la ${n.max_povesti} povești în seara asta.` : ramase === 1 ? 'Mai poți asculta o poveste în seara asta.' : `Mai poți asculta ${ramase} povești în seara asta.`))
       : h('p', { class: 'f-noapte-povesti' }, '📚 Ai ascultat poveștile din seara asta. Somn ușor!'),
     h('div', { class: 'f-noapte-idei' },

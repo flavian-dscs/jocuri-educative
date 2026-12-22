@@ -5,6 +5,24 @@
 <script src="/js/nativ.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <script src="/js/fara-zoom.js"></script>
+<!-- contul se cere imediat, în paralel cu codul paginii (familie.js îl folosește la pornire) -->
+<script>window.EU_DEVREME = fetch('/api/familie/eu').then((r) => (r.ok ? r.json() : null)).catch(() => null);</script>
+<!-- modulepreload: generat de scripts/modulepreload.mjs -->
+<link rel="modulepreload" href="/js/familie.js">
+<link rel="modulepreload" href="/js/avatar.js">
+<link rel="modulepreload" href="/js/emotii.js">
+<link rel="modulepreload" href="/js/harta.js">
+<link rel="modulepreload" href="/js/kooli-replici.mjs">
+<link rel="modulepreload" href="/js/kooli.js">
+<link rel="modulepreload" href="/js/mascote.js">
+<link rel="modulepreload" href="/js/materii-nume.js">
+<link rel="modulepreload" href="/js/sclipi.js">
+<link rel="modulepreload" href="/js/stiai-familie.js">
+<link rel="modulepreload" href="/js/tastatura-numere.js">
+<link rel="modulepreload" href="/js/timp-offline.mjs">
+<link rel="modulepreload" href="/js/ui.js">
+<link rel="modulepreload" href="/js/voce-inregistrata.mjs">
+<!-- /modulepreload -->
 <meta name="theme-color" content="#1fa463">
 <title>sKOOLplay – pentru acasă</title>
 <link rel="manifest" href="/familie.webmanifest">

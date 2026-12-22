@@ -34,11 +34,12 @@ export const kooliDupaVoce = (voce) => (voce === 'F' ? 'koolif' : 'kooli');
 // colegul din lecții: Dede la băieți, Ailra la fete (ei au doar stări animate, nu și o imagine fixă)
 export const colegul = (gen) => (gen === 'F' ? 'ailra' : 'dede');
 
-// pe „economisire date” sau pe o conexiune foarte lentă: doar poza în repaus (câțiva KB), fără animații (sute de KB)
+// pe „economisire date” sau pe o conexiune lentă (2G, 3G): doar poza în repaus (câțiva KB), fără animații (sute de KB,
+// care pe 3G ar sosi abia după ce salutul scurt s-a terminat)
 const LENT = (() => {
   try {
     const c = navigator.connection;
-    return !!c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || ''));
+    return !!c && (c.saveData || /(^|-)[23]g$/.test(c.effectiveType || ''));
   } catch {
     return false;
   }
