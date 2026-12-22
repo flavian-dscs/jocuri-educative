@@ -1078,9 +1078,22 @@ function tx(fn) {
   }
 }
 
-const one = (sql, ...params) => db.prepare(sql).get(...params) ?? null;
-const all = (sql, ...params) => db.prepare(sql).all(...params);
-const run = (sql, ...params) => db.prepare(sql).run(...params);
+// Interogările pregătite o dată și refolosite (pregătirea costă de câteva ori mai mult decât rularea).
+// Textele care se schimbă de la o cerere la alta (liste IN (?, ?, …) de lungimi diferite) ar umple memoria:
+// păstrăm cel mult 1000, cele vechi ies primele.
+const PREGATITE = new Map();
+function pregatita(sql) {
+  let st = PREGATITE.get(sql);
+  if (!st) {
+    st = db.prepare(sql);
+    PREGATITE.set(sql, st);
+    if (PREGATITE.size > 1000) PREGATITE.delete(PREGATITE.keys().next().value);
+  }
+  return st;
+}
+const one = (sql, ...params) => pregatita(sql).get(...params) ?? null;
+const all = (sql, ...params) => pregatita(sql).all(...params);
+const run = (sql, ...params) => pregatita(sql).run(...params);
 
 function log(userId, orgId, action, details) {
   run(
