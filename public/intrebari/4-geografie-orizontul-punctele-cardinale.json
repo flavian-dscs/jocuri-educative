@@ -1,0 +1,1598 @@
+{
+ "id": "4-geografie-orizontul-punctele-cardinale",
+ "titlu": "Orizontul, linia orizontului și punctele cardinale",
+ "clasa": 4,
+ "materie": "geografie",
+ "usor": [
+  [
+   "Tot ce cuprindem cu privirea, de jur împrejur, se numește...",
+   "orizont",
+   [
+    "hartă",
+    "plan",
+    "busolă"
+   ],
+   "Orizontul."
+  ],
+  [
+   "Linia unde pare că cerul atinge pământul se numește...",
+   "linia orizontului",
+   [
+    "linia de sosire",
+    "ecuatorul",
+    "marginea hărții"
+   ],
+   "Linia orizontului."
+  ],
+  [
+   "Câte puncte cardinale sunt?",
+   "4",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "Nord, Sud, Est, Vest."
+  ],
+  [
+   "Care e un punct cardinal?",
+   "Nord",
+   [
+    "Sus",
+    "Stânga",
+    "Mijloc"
+   ],
+   "N, S, E, V."
+  ],
+  [
+   "Soarele răsare la...",
+   "Est",
+   [
+    "Vest",
+    "Nord",
+    "Sud"
+   ],
+   "Dimineața, la Est."
+  ],
+  [
+   "Soarele apune la...",
+   "Vest",
+   [
+    "Est",
+    "Nord",
+    "Sud"
+   ],
+   "Seara, la Vest."
+  ],
+  [
+   "Ce instrument ne arată Nordul?",
+   "busola",
+   [
+    "termometrul",
+    "rigla",
+    "ceasul"
+   ],
+   "Acul busolei arată Nordul."
+  ],
+  [
+   "Acul busolei arată spre...",
+   "Nord",
+   [
+    "Sud",
+    "Est",
+    "Vest"
+   ],
+   "Se întoarce singur spre Nord."
+  ],
+  [
+   "Pe hartă, sus este...",
+   "Nordul",
+   [
+    "Sudul",
+    "Estul",
+    "Vestul"
+   ],
+   "N sus."
+  ],
+  [
+   "Pe hartă, jos este...",
+   "Sudul",
+   [
+    "Nordul",
+    "Estul",
+    "Vestul"
+   ],
+   "S jos."
+  ],
+  [
+   "Pe hartă, în dreapta este...",
+   "Estul",
+   [
+    "Vestul",
+    "Nordul",
+    "Sudul"
+   ],
+   "E dreapta."
+  ],
+  [
+   "Pe hartă, în stânga este...",
+   "Vestul",
+   [
+    "Estul",
+    "Nordul",
+    "Sudul"
+   ],
+   "V stânga."
+  ],
+  [
+   "Ce literă înseamnă Nord pe hartă?",
+   "N",
+   [
+    "S",
+    "E",
+    "V"
+   ],
+   "N = Nord."
+  ],
+  [
+   "Ce literă înseamnă Sud?",
+   "S",
+   [
+    "N",
+    "E",
+    "V"
+   ],
+   "S = Sud."
+  ],
+  [
+   "Ce literă înseamnă Est?",
+   "E",
+   [
+    "V",
+    "N",
+    "S"
+   ],
+   "E = Est."
+  ],
+  [
+   "Ce literă înseamnă Vest?",
+   "V",
+   [
+    "E",
+    "N",
+    "S"
+   ],
+   "V = Vest."
+  ],
+  [
+   "La amiază, umbra noastră arată spre...",
+   "Nord",
+   [
+    "Sud",
+    "Est",
+    "Vest"
+   ],
+   "Soarele e la Sud."
+  ],
+  [
+   "La amiază, Soarele e la...",
+   "Sud",
+   [
+    "Nord",
+    "Est",
+    "Vest"
+   ],
+   "Cel mai sus pe cer."
+  ],
+  [
+   "Dimineața, Soarele e la...",
+   "Est",
+   [
+    "Vest",
+    "Nord",
+    "Sud"
+   ],
+   "Răsare la Est."
+  ],
+  [
+   "Seara, Soarele e la...",
+   "Vest",
+   [
+    "Est",
+    "Nord",
+    "Sud"
+   ],
+   "Apune la Vest."
+  ],
+  [
+   "Linia orizontului se mută odată cu noi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Oricât am merge, se mută."
+  ],
+  [
+   "Putem ajunge la linia orizontului?",
+   "nu",
+   [
+    "da"
+   ],
+   "Se depărtează odată cu noi."
+  ],
+  [
+   "Ce punct cardinal e opus Nordului?",
+   "Sud",
+   [
+    "Est",
+    "Vest",
+    "Nord-Est"
+   ],
+   "Nord și Sud sunt opuse."
+  ],
+  [
+   "Ce punct cardinal e opus Estului?",
+   "Vest",
+   [
+    "Nord",
+    "Sud",
+    "Sud-Est"
+   ],
+   "Est și Vest sunt opuse."
+  ],
+  [
+   "Ce punct cardinal e opus Vestului?",
+   "Est",
+   [
+    "Nord",
+    "Sud",
+    "Nord-Vest"
+   ],
+   "Vest și Est sunt opuse."
+  ],
+  [
+   "Ce punct cardinal e opus Sudului?",
+   "Nord",
+   [
+    "Est",
+    "Vest",
+    "Sud-Vest"
+   ],
+   "Sud și Nord sunt opuse."
+  ],
+  [
+   "Ce ne ajută să ne orientăm ziua, afară?",
+   "Soarele",
+   [
+    "Luna",
+    "norii",
+    "vântul"
+   ],
+   "Soarele ne ajută."
+  ],
+  [
+   "Ce ne ajută să ne orientăm oricând?",
+   "busola",
+   [
+    "un nor",
+    "o frunză",
+    "o minge"
+   ],
+   "Busola arată mereu Nordul."
+  ],
+  [
+   "Cum se numesc punctele dintre cele cardinale?",
+   "puncte intermediare",
+   [
+    "puncte de start",
+    "puncte de sosire",
+    "puncte cardinale noi"
+   ],
+   "Nord-Est, Sud-Est, Sud-Vest, Nord-Vest."
+  ],
+  [
+   "Care e un punct intermediar?",
+   "Nord-Est",
+   [
+    "Nord",
+    "Sud",
+    "Est"
+   ],
+   "Între Nord și Est."
+  ],
+  [
+   "Câte puncte intermediare sunt?",
+   "4",
+   [
+    "2",
+    "8",
+    "3"
+   ],
+   "NE, SE, SV, NV."
+  ],
+  [
+   "Pe hartă, Nordul este mereu sus.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "N sus."
+  ],
+  [
+   "Cine folosește punctele cardinale ca să nu se rătăcească?",
+   "călătorii și exploratorii",
+   [
+    "doar bucătarii, în bucătărie",
+    "doar pictorii, la desen",
+    "nimeni"
+   ],
+   "Ca adevărații călători."
+  ],
+  [
+   "Ce cuprinde orizontul?",
+   "tot ce vedem în jur",
+   [
+    "doar cerul",
+    "doar casa noastră",
+    "doar marea"
+   ],
+   "De jur împrejurul nostru."
+  ],
+  [
+   "Pe deal, vedem mai departe decât în vale?",
+   "da",
+   [
+    "nu"
+   ],
+   "De sus, orizontul e mai larg."
+  ],
+  [
+   "Ce se vede adesea la linia orizontului pe mare?",
+   "cerul atingând apa",
+   [
+    "un perete",
+    "un drum",
+    "o pădure deasă"
+   ],
+   "Pare că cerul atinge apa."
+  ],
+  [
+   "Ce notăm cu „NE”?",
+   "Nord-Est",
+   [
+    "Nord-Vest",
+    "Sud-Est",
+    "Nord-Nord"
+   ],
+   "Nord-Est."
+  ],
+  [
+   "Ce notăm cu „SV”?",
+   "Sud-Vest",
+   [
+    "Sud-Est",
+    "Nord-Vest",
+    "Sud-Sud"
+   ],
+   "Sud-Vest."
+  ],
+  [
+   "Cu ajutorul a ce ne orientăm noaptea, pe cer senin?",
+   "Steaua Polară",
+   [
+    "Soarele",
+    "curcubeul",
+    "norii"
+   ],
+   "Steaua Polară arată Nordul."
+  ],
+  [
+   "Steaua Polară arată...",
+   "Nordul",
+   [
+    "Sudul",
+    "Estul",
+    "Vestul"
+   ],
+   "Noaptea, spre Nord."
+  ],
+  [
+   "Ce se întâmplă cu umbra la amiază?",
+   "e cea mai scurtă",
+   [
+    "e cea mai lungă",
+    "dispare de tot",
+    "e la Sud"
+   ],
+   "Soarele e cel mai sus."
+  ],
+  [
+   "Cum se numește prietenul explorator din lecție?",
+   "Globi",
+   [
+    "Rex",
+    "Bubu",
+    "Tom"
+   ],
+   "Globi ne învață orientarea."
+  ],
+  [
+   "Ce face un explorator ca să nu se rătăcească?",
+   "se orientează",
+   [
+    "doarme",
+    "se ascunde",
+    "fuge"
+   ],
+   "Folosește punctele cardinale."
+  ],
+  [
+   "Ce arată literele N, S, E, V pe hartă?",
+   "punctele cardinale",
+   [
+    "numele orașelor",
+    "culorile",
+    "munții"
+   ],
+   "N, S, E, V."
+  ],
+  [
+   "Ce punct cardinal îl găsim cu umbra de la amiază?",
+   "Nordul",
+   [
+    "Estul",
+    "Vestul",
+    "Sudul"
+   ],
+   "Umbra arată Nordul."
+  ],
+  [
+   "Unde e Soarele când e cel mai sus pe cer?",
+   "la Sud",
+   [
+    "la Nord",
+    "la Est",
+    "la Vest"
+   ],
+   "La amiază, la Sud."
+  ],
+  [
+   "Ce parte a busolei arată Nordul?",
+   "acul",
+   [
+    "capacul",
+    "sticla",
+    "cutia"
+   ],
+   "Acul busolei."
+  ],
+  [
+   "Ce punct intermediar e între Nord și Est?",
+   "Nord-Est",
+   [
+    "Nord-Vest",
+    "Sud-Est",
+    "Sud-Vest"
+   ],
+   "NE."
+  ],
+  [
+   "Ce punct intermediar e între Sud și Est?",
+   "Sud-Est",
+   [
+    "Sud-Vest",
+    "Nord-Est",
+    "Nord-Vest"
+   ],
+   "SE."
+  ],
+  [
+   "Ce desen arată Nordul sus și Sudul jos?",
+   "harta",
+   [
+    "fotografia unei flori",
+    "portretul",
+    "un tablou"
+   ],
+   "Pe hartă, N sus."
+  ],
+  [
+   "Pe hartă, ce punct cardinal e opus celui din dreapta?",
+   "Vestul",
+   [
+    "Nordul",
+    "Sudul",
+    "Estul"
+   ],
+   "Dreapta = Est, opus = Vest."
+  ],
+  [
+   "Răsăritul Soarelui are loc...",
+   "dimineața",
+   [
+    "seara",
+    "noaptea",
+    "la amiază"
+   ],
+   "Soarele răsare dimineața, la Est."
+  ],
+  [
+   "Apusul Soarelui are loc...",
+   "seara",
+   [
+    "dimineața",
+    "la amiază",
+    "noaptea târziu"
+   ],
+   "Seara, la Vest."
+  ],
+  [
+   "Ce vedem dacă privim departe, pe un câmp întins?",
+   "linia orizontului",
+   [
+    "marginea lumii",
+    "un zid",
+    "nimic"
+   ],
+   "Pare că cerul atinge pământul."
+  ],
+  [
+   "Când ne mutăm din loc, orizontul nostru...",
+   "se schimbă",
+   [
+    "rămâne la fel",
+    "dispare",
+    "se oprește"
+   ],
+   "Linia se mută odată cu noi."
+  ]
+ ],
+ "normal": [
+  [
+   "Stai cu fața spre Nord. Ce ai în spate?",
+   "Sudul",
+   [
+    "Estul",
+    "Vestul",
+    "Nordul"
+   ],
+   "Opusul Nordului."
+  ],
+  [
+   "Stai cu fața spre Nord. Ce ai la dreapta?",
+   "Estul",
+   [
+    "Vestul",
+    "Sudul",
+    "Nordul"
+   ],
+   "Ca pe hartă."
+  ],
+  [
+   "Stai cu fața spre Nord. Ce ai la stânga?",
+   "Vestul",
+   [
+    "Estul",
+    "Sudul",
+    "Nordul"
+   ],
+   "Ca pe hartă."
+  ],
+  [
+   "Stai cu fața spre Sud. Ce ai în spate?",
+   "Nordul",
+   [
+    "Sudul",
+    "Estul",
+    "Vestul"
+   ],
+   "Opusul Sudului."
+  ],
+  [
+   "Stai cu fața spre Est. Ce ai în spate?",
+   "Vestul",
+   [
+    "Estul",
+    "Nordul",
+    "Sudul"
+   ],
+   "Opusul Estului."
+  ],
+  [
+   "Dimineața privești Soarele care răsare. Încotro privești?",
+   "spre Est",
+   [
+    "spre Vest",
+    "spre Nord",
+    "spre Sud"
+   ],
+   "Soarele răsare la Est."
+  ],
+  [
+   "Seara privești Soarele care apune. Încotro privești?",
+   "spre Vest",
+   [
+    "spre Est",
+    "spre Nord",
+    "spre Sud"
+   ],
+   "Apune la Vest."
+  ],
+  [
+   "La amiază urmărești umbra ta. Încotro privești?",
+   "spre Nord",
+   [
+    "spre Sud",
+    "spre Est",
+    "spre Vest"
+   ],
+   "Umbra arată Nordul."
+  ],
+  [
+   "La amiază stai cu fața spre Soare. Încotro privești?",
+   "spre Sud",
+   [
+    "spre Nord",
+    "spre Est",
+    "spre Vest"
+   ],
+   "Soarele e la Sud."
+  ],
+  [
+   "Ce punct intermediar e între Nord și Vest?",
+   "Nord-Vest",
+   [
+    "Nord-Est",
+    "Sud-Vest",
+    "Sud-Est"
+   ],
+   "NV."
+  ],
+  [
+   "Ce punct intermediar e între Sud și Vest?",
+   "Sud-Vest",
+   [
+    "Sud-Est",
+    "Nord-Vest",
+    "Nord-Est"
+   ],
+   "SV."
+  ],
+  [
+   "Pe hartă, un oraș e sus, în dreapta. În ce direcție e?",
+   "Nord-Est",
+   [
+    "Nord-Vest",
+    "Sud-Est",
+    "Sud-Vest"
+   ],
+   "Sus = N, dreapta = E."
+  ],
+  [
+   "Pe hartă, un lac e jos, în stânga. În ce direcție e?",
+   "Sud-Vest",
+   [
+    "Sud-Est",
+    "Nord-Vest",
+    "Nord-Est"
+   ],
+   "Jos = S, stânga = V."
+  ],
+  [
+   "Pe hartă, un munte e sus, în stânga. În ce direcție e?",
+   "Nord-Vest",
+   [
+    "Nord-Est",
+    "Sud-Vest",
+    "Sud-Est"
+   ],
+   "Sus = N, stânga = V."
+  ],
+  [
+   "Pe hartă, o pădure e jos, în dreapta. În ce direcție e?",
+   "Sud-Est",
+   [
+    "Sud-Vest",
+    "Nord-Est",
+    "Nord-Vest"
+   ],
+   "Jos = S, dreapta = E."
+  ],
+  [
+   "De ce linia orizontului nu poate fi atinsă?",
+   "se mută odată cu noi",
+   [
+    "e foarte aproape",
+    "e desenată",
+    "e un zid"
+   ],
+   "Oricât am merge."
+  ],
+  [
+   "Ce instrument folosesc exploratorii când e înnorat?",
+   "busola",
+   [
+    "umbra",
+    "Soarele",
+    "ceasul de perete"
+   ],
+   "Busola merge oricând."
+  ],
+  [
+   "Ce punct cardinal arată acul busolei, chiar dacă rotești busola?",
+   "tot Nordul",
+   [
+    "Sudul",
+    "Estul",
+    "punctul spre care o rotești"
+   ],
+   "Acul se întoarce singur spre Nord."
+  ],
+  [
+   "Ce urmează după răsăritul Soarelui la Est, la amiază?",
+   "Soarele ajunge la Sud",
+   [
+    "Soarele ajunge la Nord",
+    "Soarele apune",
+    "Soarele dispare"
+   ],
+   "Est, apoi Sud, apoi Vest."
+  ],
+  [
+   "Ce drum face Soarele pe cer într-o zi?",
+   "Est, Sud, Vest",
+   [
+    "Vest, Sud, Est",
+    "Nord, Sud",
+    "Sud, Nord, Est"
+   ],
+   "Răsare la Est, apune la Vest."
+  ],
+  [
+   "De ce pe hărți folosim punctele cardinale, nu stânga-dreapta?",
+   "nu se schimbă când ne întoarcem",
+   [
+    "sunt mai scurte",
+    "sunt mai colorate și mai vesele pe hartă",
+    "le știu doar adulții"
+   ],
+   "Stânga și dreapta se schimbă."
+  ],
+  [
+   "Mergi spre Nord, apoi te întorci. Încotro mergi acum?",
+   "spre Sud",
+   [
+    "spre Nord",
+    "spre Est",
+    "spre Vest"
+   ],
+   "Te-ai întors: direcția opusă."
+  ],
+  [
+   "Ce sunt Nord, Sud, Est și Vest?",
+   "puncte cardinale",
+   [
+    "puncte intermediare",
+    "litere",
+    "culori"
+   ],
+   "Cele 4 puncte cardinale."
+  ],
+  [
+   "Ce sunt Nord-Est și Sud-Vest?",
+   "puncte intermediare",
+   [
+    "puncte cardinale",
+    "orizonturi",
+    "busole"
+   ],
+   "Între cele cardinale."
+  ],
+  [
+   "Ce punct intermediar e opus Nord-Estului?",
+   "Sud-Vest",
+   [
+    "Sud-Est",
+    "Nord-Vest",
+    "Nord"
+   ],
+   "Opus pe roza vânturilor."
+  ],
+  [
+   "Ce punct intermediar e opus Nord-Vestului?",
+   "Sud-Est",
+   [
+    "Sud-Vest",
+    "Nord-Est",
+    "Est"
+   ],
+   "Opus."
+  ],
+  [
+   "Unde pare că se unește cerul cu pământul?",
+   "la linia orizontului",
+   [
+    "pe vârful casei",
+    "în curte",
+    "nicăieri"
+   ],
+   "Linia orizontului."
+  ],
+  [
+   "Pe câmpie, orizontul pare...",
+   "foarte larg",
+   [
+    "foarte îngust",
+    "ascuns",
+    "un zid"
+   ],
+   "Pe câmp deschis vedem departe."
+  ],
+  [
+   "Într-o pădure deasă, vedem departe?",
+   "nu",
+   [
+    "da"
+   ],
+   "Copacii ne ascund orizontul."
+  ],
+  [
+   "La amiază, umbra copacului cade spre...",
+   "Nord",
+   [
+    "Sud",
+    "Est",
+    "Vest"
+   ],
+   "Ca umbra noastră."
+  ],
+  [
+   "Ce punct cardinal e la stânga, dacă privești spre Est?",
+   "Nord",
+   [
+    "Sud",
+    "Vest",
+    "Est"
+   ],
+   "Cu fața la Est, stânga e Nordul."
+  ],
+  [
+   "Ce punct cardinal e la dreapta, dacă privești spre Est?",
+   "Sud",
+   [
+    "Nord",
+    "Vest",
+    "Est"
+   ],
+   "Cu fața la Est, dreapta e Sudul."
+  ],
+  [
+   "Ce face acul busolei dacă te învârți?",
+   "arată tot Nordul",
+   [
+    "se învârte cu tine",
+    "arată Sudul",
+    "se oprește"
+   ],
+   "Acul se întoarce singur spre Nord."
+  ],
+  [
+   "Pe hartă, Estul e în dreapta și Vestul în stânga.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E dreapta, V stânga."
+  ],
+  [
+   "Soarele răsare la Vest.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Răsare la Est."
+  ],
+  [
+   "Stai cu fața spre Est. Ce ai la stânga?",
+   "Nordul",
+   [
+    "Sudul",
+    "Vestul",
+    "Estul"
+   ],
+   "Cu fața la Est, stânga e Nordul."
+  ],
+  [
+   "Stai cu fața spre Vest. Ce ai în spate?",
+   "Estul",
+   [
+    "Vestul",
+    "Nordul",
+    "Sudul"
+   ],
+   "Opusul Vestului."
+  ],
+  [
+   "Ce punct cardinal e în fața ta, dacă ai Sudul în spate?",
+   "Nordul",
+   [
+    "Sudul",
+    "Estul",
+    "Vestul"
+   ],
+   "Opusul Sudului."
+  ],
+  [
+   "Ce punct cardinal e în fața ta, dacă ai Estul în spate?",
+   "Vestul",
+   [
+    "Estul",
+    "Nordul",
+    "Sudul"
+   ],
+   "Opusul Estului."
+  ],
+  [
+   "Pe hartă, un râu curge de sus în jos. Încotro curge?",
+   "spre Sud",
+   [
+    "spre Nord",
+    "spre Est",
+    "spre Vest"
+   ],
+   "De la N la S."
+  ],
+  [
+   "Pe hartă, un tren merge de la stânga la dreapta. Încotro merge?",
+   "spre Est",
+   [
+    "spre Vest",
+    "spre Nord",
+    "spre Sud"
+   ],
+   "De la V la E."
+  ],
+  [
+   "Pe hartă, un drum merge de jos în sus. Încotro merge?",
+   "spre Nord",
+   [
+    "spre Sud",
+    "spre Est",
+    "spre Vest"
+   ],
+   "De la S la N."
+  ],
+  [
+   "Pe hartă, o pasăre zboară de la dreapta la stânga. Încotro zboară?",
+   "spre Vest",
+   [
+    "spre Est",
+    "spre Nord",
+    "spre Sud"
+   ],
+   "De la E la V."
+  ],
+  [
+   "Ce punct intermediar e opus Sud-Estului?",
+   "Nord-Vest",
+   [
+    "Nord-Est",
+    "Sud-Vest",
+    "Sud"
+   ],
+   "Opus."
+  ],
+  [
+   "Ce punct intermediar e opus Sud-Vestului?",
+   "Nord-Est",
+   [
+    "Nord-Vest",
+    "Sud-Est",
+    "Vest"
+   ],
+   "Opus."
+  ],
+  [
+   "Pe hartă, ce e în colțul de jos, din dreapta?",
+   "Sud-Est",
+   [
+    "Sud-Vest",
+    "Nord-Est",
+    "Nord-Vest"
+   ],
+   "Jos = S, dreapta = E."
+  ],
+  [
+   "Pe hartă, ce e în colțul de sus, din stânga?",
+   "Nord-Vest",
+   [
+    "Nord-Est",
+    "Sud-Vest",
+    "Sud-Est"
+   ],
+   "Sus = N, stânga = V."
+  ],
+  [
+   "Unde vezi Soarele la ora prânzului?",
+   "spre Sud",
+   [
+    "spre Nord",
+    "spre Est",
+    "spre Vest"
+   ],
+   "La amiază, la Sud."
+  ],
+  [
+   "Ce face umbra ta în timpul zilei?",
+   "se mută odată cu Soarele",
+   [
+    "stă mereu la fel",
+    "dispare dimineața",
+    "arată mereu Sudul"
+   ],
+   "Soarele se mișcă pe cer."
+  ],
+  [
+   "Ce poate ascunde orizontul într-un oraș?",
+   "clădirile înalte",
+   [
+    "lacul",
+    "câmpul",
+    "cerul"
+   ],
+   "Blocurile ne opresc privirea."
+  ],
+  [
+   "Ce semn de pe hartă ne arată Nordul?",
+   "o săgeată cu N",
+   [
+    "o stea roșie",
+    "un cerc verde",
+    "un pătrat"
+   ],
+   "Săgeata nordului."
+  ],
+  [
+   "Ce trebuie să știi ca să citești o hartă?",
+   "punctele cardinale",
+   [
+    "numele tuturor oamenilor",
+    "culoarea mașinilor",
+    "orarul"
+   ],
+   "N sus, S jos, E dreapta, V stânga."
+  ]
+ ],
+ "greu": [
+  [
+   "Stai cu fața spre Vest. Ce ai la dreapta?",
+   "Nordul",
+   [
+    "Sudul",
+    "Estul",
+    "Vestul"
+   ],
+   "Cu fața la Vest, dreapta e Nordul."
+  ],
+  [
+   "Stai cu fața spre Vest. Ce ai la stânga?",
+   "Sudul",
+   [
+    "Nordul",
+    "Estul",
+    "Vestul"
+   ],
+   "Cu fața la Vest, stânga e Sudul."
+  ],
+  [
+   "Stai cu fața spre Sud. Ce ai la dreapta?",
+   "Vestul",
+   [
+    "Estul",
+    "Nordul",
+    "Sudul"
+   ],
+   "Cu fața la Sud, dreapta e Vestul."
+  ],
+  [
+   "Stai cu fața spre Sud. Ce ai la stânga?",
+   "Estul",
+   [
+    "Vestul",
+    "Nordul",
+    "Sudul"
+   ],
+   "Cu fața la Sud, stânga e Estul."
+  ],
+  [
+   "Dimineața, cu fața spre Soare. Ce ai la stânga?",
+   "Nordul",
+   [
+    "Sudul",
+    "Vestul",
+    "Estul"
+   ],
+   "Cu fața la Est, stânga e Nordul."
+  ],
+  [
+   "Seara, cu fața spre Soare. Ce ai la dreapta?",
+   "Nordul",
+   [
+    "Sudul",
+    "Estul",
+    "Vestul"
+   ],
+   "Cu fața la Vest, dreapta e Nordul."
+  ],
+  [
+   "Dimineața, umbra ta cade spre...",
+   "Vest",
+   [
+    "Est",
+    "Nord",
+    "Sud"
+   ],
+   "Soarele e la Est, umbra opus."
+  ],
+  [
+   "Seara, umbra ta cade spre...",
+   "Est",
+   [
+    "Vest",
+    "Nord",
+    "Sud"
+   ],
+   "Soarele e la Vest, umbra opus."
+  ],
+  [
+   "La amiază, cu spatele la Soare. Ce ai în față?",
+   "Nordul",
+   [
+    "Sudul",
+    "Estul",
+    "Vestul"
+   ],
+   "Soarele la Sud, tu privești Nordul."
+  ],
+  [
+   "Mergi spre Nord, apoi faci la dreapta. Încotro mergi?",
+   "spre Est",
+   [
+    "spre Vest",
+    "spre Sud",
+    "spre Nord"
+   ],
+   "Cu fața la Nord, dreapta e Estul."
+  ],
+  [
+   "Mergi spre Nord, apoi faci la stânga. Încotro mergi?",
+   "spre Vest",
+   [
+    "spre Est",
+    "spre Sud",
+    "spre Nord"
+   ],
+   "Cu fața la Nord, stânga e Vestul."
+  ],
+  [
+   "Mergi spre Est, apoi faci la dreapta. Încotro mergi?",
+   "spre Sud",
+   [
+    "spre Nord",
+    "spre Vest",
+    "spre Est"
+   ],
+   "Cu fața la Est, dreapta e Sudul."
+  ],
+  [
+   "Mergi spre Sud, apoi faci la stânga. Încotro mergi?",
+   "spre Est",
+   [
+    "spre Vest",
+    "spre Nord",
+    "spre Sud"
+   ],
+   "Cu fața la Sud, stânga e Estul."
+  ],
+  [
+   "Mergi spre Vest, apoi faci la stânga. Încotro mergi?",
+   "spre Sud",
+   [
+    "spre Nord",
+    "spre Est",
+    "spre Vest"
+   ],
+   "Cu fața la Vest, stânga e Sudul."
+  ],
+  [
+   "Mergi spre Nord, apoi spre Est. În ce direcție ai ajuns față de start?",
+   "Nord-Est",
+   [
+    "Nord-Vest",
+    "Sud-Est",
+    "Sud-Vest"
+   ],
+   "Nord, apoi Est."
+  ],
+  [
+   "Mergi spre Sud, apoi spre Vest. În ce direcție ai ajuns față de start?",
+   "Sud-Vest",
+   [
+    "Sud-Est",
+    "Nord-Vest",
+    "Nord-Est"
+   ],
+   "Sud, apoi Vest."
+  ],
+  [
+   "Casa e la Nord de școală. Unde e școala față de casă?",
+   "la Sud",
+   [
+    "la Nord",
+    "la Est",
+    "la Vest"
+   ],
+   "Direcția opusă."
+  ],
+  [
+   "Parcul e la Est de bibliotecă. Unde e biblioteca față de parc?",
+   "la Vest",
+   [
+    "la Est",
+    "la Nord",
+    "la Sud"
+   ],
+   "Direcția opusă."
+  ],
+  [
+   "Lacul e la Nord-Est de sat. Unde e satul față de lac?",
+   "la Sud-Vest",
+   [
+    "la Nord-Est",
+    "la Sud-Est",
+    "la Nord-Vest"
+   ],
+   "Opusul Nord-Estului."
+  ],
+  [
+   "Pe hartă, A e sus și B jos. Unde e B față de A?",
+   "la Sud",
+   [
+    "la Nord",
+    "la Est",
+    "la Vest"
+   ],
+   "Jos = Sud."
+  ],
+  [
+   "Pe hartă, C e în stânga lui D. Unde e D față de C?",
+   "la Est",
+   [
+    "la Vest",
+    "la Nord",
+    "la Sud"
+   ],
+   "D e în dreapta lui C."
+  ],
+  [
+   "Ioana spune: „Pe hartă, Estul e în stânga.” Ce greșește?",
+   "Estul e în dreapta",
+   [
+    "Estul e sus",
+    "nu greșește",
+    "Estul e jos"
+   ],
+   "E dreapta, V stânga."
+  ],
+  [
+   "Dan spune: „Umbra de la amiază arată spre Sud.” Ce greșește?",
+   "umbra arată spre Nord",
+   [
+    "umbra arată spre Est",
+    "nu greșește",
+    "nu există umbră"
+   ],
+   "Soarele e la Sud, umbra la Nord."
+  ],
+  [
+   "Ana spune: „Am ajuns la linia orizontului!” Ce greșește?",
+   "linia se mută odată cu noi",
+   [
+    "nu greșește",
+    "linia e un zid pe care îl poți atinge",
+    "linia e pe hartă"
+   ],
+   "Nu poate fi atinsă."
+  ],
+  [
+   "De ce acul busolei e mai sigur decât Soarele pentru orientare?",
+   "merge și pe nori și noaptea",
+   [
+    "e mai frumos și strălucește în lumină",
+    "e mai mare",
+    "e galben"
+   ],
+   "Soarele nu se vede mereu."
+  ],
+  [
+   "Câte puncte cardinale și intermediare sunt în total?",
+   "8",
+   [
+    "4",
+    "6",
+    "12"
+   ],
+   "4 + 4 = 8."
+  ],
+  [
+   "Dacă Soarele răsare în fața ta, ce ai în spate?",
+   "Vestul",
+   [
+    "Estul",
+    "Nordul",
+    "Sudul"
+   ],
+   "Cu fața la Est, Vestul e în spate."
+  ],
+  [
+   "Pe hartă, între Nord și Est, sus-dreapta, e punctul...",
+   "Nord-Est",
+   [
+    "Nord-Vest",
+    "Sud-Est",
+    "Sud-Vest"
+   ],
+   "Sus-dreapta = NE."
+  ],
+  [
+   "Ce ordine are Soarele, de dimineață până seara?",
+   "Est, Sud, Vest",
+   [
+    "Vest, Sud, Est",
+    "Nord, Est, Sud",
+    "Sud, Est, Vest"
+   ],
+   "Răsare, urcă la Sud, apune."
+  ],
+  [
+   "Vrei să mergi spre Est, dar ai busola. Acul arată în fața ta. Încotro te întorci?",
+   "la dreapta",
+   [
+    "la stânga",
+    "în spate",
+    "nu te întorci"
+   ],
+   "Cu fața la Nord, Estul e la dreapta."
+  ],
+  [
+   "Vrei să mergi spre Vest. Acul busolei arată în fața ta. Încotro te întorci?",
+   "la stânga",
+   [
+    "la dreapta",
+    "în spate",
+    "nu te întorci"
+   ],
+   "Cu fața la Nord, Vestul e la stânga."
+  ],
+  [
+   "Vrei să mergi spre Sud. Acul busolei arată în fața ta. Ce faci?",
+   "mă întorc cu spatele",
+   [
+    "merg înainte",
+    "fac la dreapta",
+    "fac la stânga"
+   ],
+   "Sudul e opus Nordului."
+  ],
+  [
+   "Seara, Soarele apune în spatele unui deal. Unde e dealul față de tine?",
+   "la Vest",
+   [
+    "la Est",
+    "la Nord",
+    "la Sud"
+   ],
+   "Soarele apune la Vest."
+  ],
+  [
+   "Dimineața, Soarele răsare deasupra pădurii. Unde e pădurea față de tine?",
+   "la Est",
+   [
+    "la Vest",
+    "la Nord",
+    "la Sud"
+   ],
+   "Soarele răsare la Est."
+  ],
+  [
+   "Fereastra camerei primește soarele dimineața. Spre ce punct cardinal e?",
+   "Est",
+   [
+    "Vest",
+    "Nord",
+    "Sud"
+   ],
+   "Soarele de dimineață e la Est."
+  ],
+  [
+   "Fereastra camerei primește soarele seara. Spre ce punct cardinal e?",
+   "Vest",
+   [
+    "Est",
+    "Nord",
+    "Sud"
+   ],
+   "Soarele de seară e la Vest."
+  ],
+  [
+   "Pe vârful unui deal, orizontul e mai larg decât în vale. De ce?",
+   "vedem mai departe de sus",
+   [
+    "dealul e mai aproape de cer",
+    "e mai cald",
+    "nu e adevărat"
+   ],
+   "De sus cuprindem mai mult."
+  ],
+  [
+   "Mergi spre Est, apoi faci la stânga. Încotro mergi?",
+   "spre Nord",
+   [
+    "spre Sud",
+    "spre Vest",
+    "spre Est"
+   ],
+   "Cu fața la Est, stânga e Nordul."
+  ],
+  [
+   "Mergi spre Sud, apoi faci la dreapta. Încotro mergi?",
+   "spre Vest",
+   [
+    "spre Est",
+    "spre Nord",
+    "spre Sud"
+   ],
+   "Cu fața la Sud, dreapta e Vestul."
+  ],
+  [
+   "Mergi spre Vest, apoi faci la dreapta. Încotro mergi?",
+   "spre Nord",
+   [
+    "spre Sud",
+    "spre Est",
+    "spre Vest"
+   ],
+   "Cu fața la Vest, dreapta e Nordul."
+  ],
+  [
+   "Mergi spre Nord, faci la dreapta, apoi iar la dreapta. Încotro mergi?",
+   "spre Sud",
+   [
+    "spre Nord",
+    "spre Est",
+    "spre Vest"
+   ],
+   "N → E → S."
+  ],
+  [
+   "Mergi spre Est, faci la stânga, apoi iar la stânga. Încotro mergi?",
+   "spre Vest",
+   [
+    "spre Est",
+    "spre Nord",
+    "spre Sud"
+   ],
+   "E → N → V."
+  ],
+  [
+   "Mergi spre Nord, apoi spre Vest. În ce direcție ai ajuns față de start?",
+   "Nord-Vest",
+   [
+    "Nord-Est",
+    "Sud-Vest",
+    "Sud-Est"
+   ],
+   "Nord, apoi Vest."
+  ],
+  [
+   "Mergi spre Sud, apoi spre Est. În ce direcție ai ajuns față de start?",
+   "Sud-Est",
+   [
+    "Sud-Vest",
+    "Nord-Est",
+    "Nord-Vest"
+   ],
+   "Sud, apoi Est."
+  ],
+  [
+   "Școala e la Sud-Est de casă. Unde e casa față de școală?",
+   "la Nord-Vest",
+   [
+    "la Sud-Est",
+    "la Nord-Est",
+    "la Sud-Vest"
+   ],
+   "Opusul Sud-Estului."
+  ],
+  [
+   "Pe hartă, orașul A e sus-stânga, B e jos-dreapta. Unde e B față de A?",
+   "la Sud-Est",
+   [
+    "la Nord-Vest",
+    "la Nord-Est",
+    "la Sud-Vest"
+   ],
+   "Jos-dreapta."
+  ],
+  [
+   "Pe hartă, X e jos-stânga, Y e sus-dreapta. Unde e Y față de X?",
+   "la Nord-Est",
+   [
+    "la Sud-Vest",
+    "la Nord-Vest",
+    "la Sud-Est"
+   ],
+   "Sus-dreapta."
+  ],
+  [
+   "Seara, Soarele e în spatele tău. Încotro privești?",
+   "spre Est",
+   [
+    "spre Vest",
+    "spre Nord",
+    "spre Sud"
+   ],
+   "Soarele la Vest, tu privești Estul."
+  ],
+  [
+   "Dimineața, Soarele e în spatele tău. Încotro privești?",
+   "spre Vest",
+   [
+    "spre Est",
+    "spre Nord",
+    "spre Sud"
+   ],
+   "Soarele la Est, tu privești Vestul."
+  ],
+  [
+   "La amiază, umbra ta e în fața ta. Ce ai la dreapta?",
+   "Estul",
+   [
+    "Vestul",
+    "Sudul",
+    "Nordul"
+   ],
+   "Privești Nordul; dreapta e Estul."
+  ],
+  [
+   "Mihai spune: „Busola arată Sudul.” Ce greșește?",
+   "acul arată Nordul",
+   [
+    "acul arată Estul",
+    "nu greșește",
+    "busola nu arată nimic"
+   ],
+   "Acul arată mereu Nordul."
+  ],
+  [
+   "Radu spune: „Soarele apune la Est.” Ce greșește?",
+   "apune la Vest",
+   [
+    "apune la Nord",
+    "nu greșește",
+    "apune la Sud"
+   ],
+   "Răsare la Est, apune la Vest."
+  ],
+  [
+   "Ana privește spre Nord. Ion stă în fața ei, privind spre ea. Încotro privește Ion?",
+   "spre Sud",
+   [
+    "spre Nord",
+    "spre Est",
+    "spre Vest"
+   ],
+   "Privesc unul spre altul: direcții opuse."
+  ]
+ ]
+}

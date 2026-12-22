@@ -1,0 +1,1646 @@
+{
+ "id": "4-educatie-fizica-parcursuri-stafete",
+ "titlu": "Parcursuri aplicative și ștafete pe echipe",
+ "clasa": 4,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Alergarea și săritura sunt deprinderi de...",
+   "locomoție",
+   [
+    "manipulare",
+    "stabilitate",
+    "absorbție"
+   ],
+   "Ne deplasăm, deci e locomoție."
+  ],
+  [
+   "Aruncarea și prinderea sunt deprinderi de...",
+   "manipulare",
+   [
+    "locomoție",
+    "stabilitate",
+    "echilibru pe bârnă"
+   ],
+   "Lucrăm cu un obiect: manipulare."
+  ],
+  [
+   "Îndoirea și răsucirea sunt deprinderi de...",
+   "stabilitate",
+   [
+    "locomoție",
+    "manipulare",
+    "alergare de viteză"
+   ],
+   "Ne controlăm corpul: stabilitate."
+  ],
+  [
+   "Câte familii de deprinderi am învățat?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Locomoție, manipulare, stabilitate."
+  ],
+  [
+   "Ridici mingea sus, deasupra capului. Ce mișcare faci?",
+   "întindere",
+   [
+    "îndoire",
+    "răsucire",
+    "balansare"
+   ],
+   "Ne lungim corpul în sus: întindere."
+  ],
+  [
+   "Duci mingea până la vârfurile picioarelor. Ce mișcare faci?",
+   "îndoire",
+   [
+    "întindere",
+    "întoarcere",
+    "săritură"
+   ],
+   "Ne aplecăm: îndoire."
+  ],
+  [
+   "Mingea se mișcă înainte și înapoi, ca un pendul. Aceasta este...",
+   "balansarea",
+   [
+    "răsucirea",
+    "întinderea",
+    "întoarcerea"
+   ],
+   "Ca un pendul: balansare."
+  ],
+  [
+   "Tot corpul își schimbă direcția, cu mingea în mâini. Aceasta este...",
+   "întoarcerea",
+   [
+    "răsucirea",
+    "îndoirea",
+    "balansarea"
+   ],
+   "La întoarcere se rotește tot corpul."
+  ],
+  [
+   "Picioarele stau pe loc și se rotește doar trunchiul. Aceasta este...",
+   "răsucirea",
+   [
+    "întoarcerea",
+    "întinderea",
+    "îndoirea"
+   ],
+   "Doar trunchiul se rotește: răsucire."
+  ],
+  [
+   "Postura ortostatică înseamnă...",
+   "în picioare",
+   [
+    "culcat",
+    "șezând",
+    "pe genunchi"
+   ],
+   "Ortostatic: în picioare, cu corpul drept."
+  ],
+  [
+   "Care este o postură ortostatică?",
+   "stând pe vârfuri",
+   [
+    "șezând pe bancă",
+    "culcat pe spate",
+    "ghemuit pe saltea"
+   ],
+   "Stând pe vârfuri e o poziție în picioare."
+  ],
+  [
+   "În ce postură echilibrul e cel mai ușor?",
+   "stând depărtat",
+   [
+    "pe un picior",
+    "pe vârfuri",
+    "pe un vârf"
+   ],
+   "Baza de sprijin mare face echilibrul ușor."
+  ],
+  [
+   "În ce postură echilibrul e cel mai greu?",
+   "pe vârful unui picior",
+   [
+    "stând depărtat",
+    "stând obișnuit",
+    "șezând pe saltea"
+   ],
+   "Baza de sprijin mică face echilibrul greu."
+  ],
+  [
+   "Partea pe care ne sprijinim se numește...",
+   "bază de sprijin",
+   [
+    "linie de start",
+    "stație",
+    "culoar"
+   ],
+   "Bază de sprijin: partea pe care ne sprijinim."
+  ],
+  [
+   "Rostogolirile din parcurs se fac...",
+   "pe saltea",
+   [
+    "pe asfalt",
+    "pe bancă",
+    "pe patul de acasă"
+   ],
+   "Doar la ora de sport, pe saltea, cu profesorul."
+  ],
+  [
+   "La rostogolire, bărbia stă...",
+   "în piept",
+   [
+    "sus",
+    "pe spate",
+    "lateral"
+   ],
+   "Bărbia în piept, corpul ghemuit."
+  ],
+  [
+   "Un parcurs aplicativ este un traseu cu...",
+   "stații",
+   [
+    "un singur jalon",
+    "o singură minge",
+    "o singură săritură"
+   ],
+   "Parcurs aplicativ: traseu cu stații."
+  ],
+  [
+   "Ștafeta este o întrecere în care alergăm...",
+   "pe rând",
+   [
+    "toți deodată",
+    "singuri, fără echipă",
+    "înapoi"
+   ],
+   "Ștafeta: alergăm pe rând, pe echipe."
+  ],
+  [
+   "La ștafetă, pornești după...",
+   "predare",
+   [
+    "fluierul de final",
+    "ce vrei tu",
+    "ce pleacă alte echipe"
+   ],
+   "Pornim doar după predare."
+  ],
+  [
+   "La ștafeta simplă, predarea se face prin...",
+   "atingerea palmei",
+   [
+    "aruncarea mingii",
+    "strigăt",
+    "fluier"
+   ],
+   "Ștafeta simplă: atingerea palmei."
+  ],
+  [
+   "La ștafetă, obiectul se dă...",
+   "din mână în mână",
+   [
+    "aruncat de departe",
+    "rostogolit pe jos",
+    "lovit cu piciorul"
+   ],
+   "Obiectul aruncat poate cădea sau lovi pe cineva."
+  ],
+  [
+   "Cine decide penalizările într-o întrecere?",
+   "arbitrul",
+   [
+    "căpitanul",
+    "publicul",
+    "cel mai rapid copil"
+   ],
+   "Arbitrul urmărește regulile."
+  ],
+  [
+   "Ce face căpitanul echipei?",
+   "organizează echipa",
+   [
+    "dă penalizări",
+    "aleargă singur",
+    "oprește jocul"
+   ],
+   "Căpitanul organizează și încurajează."
+  ],
+  [
+   "Fair-play înseamnă...",
+   "joc corect",
+   [
+    "joc rapid",
+    "joc fără reguli",
+    "joc fără arbitru"
+   ],
+   "Fair-play: joc corect, cu respect."
+  ],
+  [
+   "O penalizare înseamnă...",
+   "un punct scăzut",
+   [
+    "un punct în plus",
+    "o tură în plus",
+    "o pauză"
+   ],
+   "Penalizarea scade un punct pentru o greșeală."
+  ],
+  [
+   "Echipele la ștafetă trebuie să fie...",
+   "egale",
+   [
+    "cât mai diferite",
+    "dintr-un singur copil",
+    "cu băieți doar"
+   ],
+   "Echipe egale, ture egale."
+  ],
+  [
+   "O stație sărită se...",
+   "reface",
+   [
+    "uită",
+    "numără dublu",
+    "sare iar"
+   ],
+   "Stația sărită o refacem."
+  ],
+  [
+   "Decizia arbitrului se...",
+   "respectă",
+   [
+    "contestă",
+    "ignoră",
+    "strigă"
+   ],
+   "Respectăm decizia arbitrului."
+  ],
+  [
+   "La final, echipele își...",
+   "dau mâna",
+   [
+    "întorc spatele",
+    "strigă supărate",
+    "ascund rezultatul"
+   ],
+   "Ne felicităm la final, oricine câștigă."
+  ],
+  [
+   "Ce faci dacă amețești în parcurs?",
+   "mă opresc și spun",
+   [
+    "continui repede",
+    "mă rostogolesc iar",
+    "mă ascund"
+   ],
+   "Sănătatea vine întâi."
+  ],
+  [
+   "Mersul pe o bârnă joasă exersează mai ales...",
+   "echilibrul",
+   [
+    "aruncarea",
+    "prinderea",
+    "lovirea"
+   ],
+   "Greul e echilibrul: stabilitate."
+  ],
+  [
+   "Jalonul de întoarcere îl ocolim toți pe...",
+   "aceeași parte",
+   [
+    "ce parte vrem",
+    "sub el",
+    "peste el"
+   ],
+   "Toți pe aceeași parte, ca să nu ne ciocnim."
+  ],
+  [
+   "Fiecare echipă are...",
+   "culoarul ei",
+   [
+    "jalonul altuia",
+    "aceeași saltea cu toți",
+    "doar un copil"
+   ],
+   "Fiecare echipă pe culoarul ei."
+  ],
+  [
+   "Între stații lăsăm...",
+   "loc liber",
+   [
+    "mingi pe jos",
+    "bănci întoarse",
+    "jaloane căzute"
+   ],
+   "Loc liber între stații, ca să nu ne ciocnim."
+  ],
+  [
+   "Slalomul printre jaloane este...",
+   "alergare",
+   [
+    "aruncare",
+    "prindere",
+    "rostogolire"
+   ],
+   "Alergăm printre jaloane: locomoție."
+  ],
+  [
+   "Rostogolirea pe pat, acasă, este...",
+   "interzisă",
+   [
+    "recomandată",
+    "o temă",
+    "un joc bun"
+   ],
+   "Patul nu e saltea de sport."
+  ],
+  [
+   "Starturile pot fi din...",
+   "ghemuit sau șezând",
+   [
+    "apă sau aer",
+    "copac",
+    "bancă înaltă"
+   ],
+   "Start din picioare, ghemuit, șezând sau culcat."
+  ],
+  [
+   "La semnal, din șezând, ce faci?",
+   "mă ridic iute",
+   [
+    "rămân jos",
+    "mă culc",
+    "aștept"
+   ],
+   "La semnal ne ridicăm cât mai iute."
+  ],
+  [
+   "Ce antrenează starturile din șezând?",
+   "reacția",
+   [
+    "aruncarea",
+    "prinderea",
+    "lovirea"
+   ],
+   "Antrenăm reacția și ridicarea rapidă."
+  ],
+  [
+   "Cu ce obiecte facem stabilitatea?",
+   "minge, baston, cerc",
+   [
+    "rachetă și crosă",
+    "ladă și scară",
+    "pantofi"
+   ],
+   "Folosim mingea, bastonul sau cercul."
+  ],
+  [
+   "Cu partenerul, lucrăm în același...",
+   "ritm",
+   [
+    "colț",
+    "joc separat",
+    "timp ca adversarii"
+   ],
+   "Ne potrivim ritmul."
+  ],
+  [
+   "A coopera înseamnă a lucra...",
+   "împreună",
+   [
+    "singur",
+    "împotriva",
+    "fără reguli"
+   ],
+   "Cooperăm: lucrăm împreună spre același scop."
+  ],
+  [
+   "Pozițiile fundamentale sunt: stând, pe genunchi, șezând, culcat și...",
+   "atârnat",
+   [
+    "alergând",
+    "sărind",
+    "aruncând"
+   ],
+   "Stând, pe genunchi, șezând, culcat, atârnat."
+  ],
+  [
+   "Ghemuit este o poziție...",
+   "derivată",
+   [
+    "fundamentală",
+    "ortostatică",
+    "atârnată"
+   ],
+   "Ghemuit se formează din pozițiile fundamentale."
+  ],
+  [
+   "La ștafeta în suveică, echipele stau...",
+   "față în față",
+   [
+    "spate în spate",
+    "în cerc",
+    "în pătrat"
+   ],
+   "Suveica: față în față."
+  ],
+  [
+   "Ștafeta-parcurs are...",
+   "stații",
+   [
+    "doar alergare",
+    "doar înot",
+    "o singură tură"
+   ],
+   "Ștafeta-parcurs are stații."
+  ],
+  [
+   "Rolurile într-o întrecere se schimbă de la o oră la alta.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ca fiecare să le încerce pe toate."
+  ],
+  [
+   "Dacă pierdem, căutăm un vinovat în echipă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Ne gândim ce putem face mai bine."
+  ],
+  [
+   "Cine notează rezultatele într-o întrecere?",
+   "un coleg",
+   [
+    "arbitrul",
+    "căpitanul",
+    "publicul"
+   ],
+   "Un coleg notează rezultatele."
+  ],
+  [
+   "Balansarea seamănă cu mișcarea unui...",
+   "pendul",
+   [
+    "zid",
+    "scaun",
+    "pod"
+   ],
+   "Ca un pendul: înainte și înapoi."
+  ],
+  [
+   "Ce punem la stația de rostogolire?",
+   "saltele",
+   [
+    "jaloane",
+    "mingi",
+    "cercuri"
+   ],
+   "La rostogoliri sunt saltele."
+  ],
+  [
+   "Cine stă lângă stația de rostogolire?",
+   "profesorul",
+   [
+    "un spectator",
+    "nimeni",
+    "părinții"
+   ],
+   "Rostogolirile se fac cu profesorul lângă stație."
+  ],
+  [
+   "Corpul la rostogolire este...",
+   "ghemuit",
+   [
+    "întins",
+    "rigid",
+    "pe vârfuri"
+   ],
+   "Bărbia în piept, corpul ghemuit."
+  ],
+  [
+   "Stând pe un picior, cu brațele lateral, exersăm...",
+   "echilibrul",
+   [
+    "aruncarea",
+    "prinderea",
+    "săritura"
+   ],
+   "Postura pe un picior antrenează echilibrul."
+  ]
+ ],
+ "normal": [
+  [
+   "Coloana stă unul în spatele altuia. Dai mingea printre picioare celui din spate. Ce mișcare faci?",
+   "îndoire",
+   [
+    "întindere",
+    "răsucire",
+    "balansare"
+   ],
+   "Printre picioare ne aplecăm: îndoire."
+  ],
+  [
+   "Coloana își dă mingea pe deasupra capului. Ce mișcare faci?",
+   "întindere",
+   [
+    "îndoire",
+    "întoarcere",
+    "balansare"
+   ],
+   "Brațele sus: întindere."
+  ],
+  [
+   "Stai spate în spate cu colegul și îi dai mingea pe lângă șold. Ce mișcare faci?",
+   "răsucire",
+   [
+    "întoarcere",
+    "îndoire",
+    "întindere"
+   ],
+   "Trunchiul se rotește, picioarele stau pe loc."
+  ],
+  [
+   "Bastonul se mișcă înainte și înapoi. Ce mișcare este?",
+   "balansare",
+   [
+    "răsucire",
+    "îndoire",
+    "întoarcere"
+   ],
+   "Ca un pendul: balansare."
+  ],
+  [
+   "Cum deosebești răsucirea de întoarcere?",
+   "după picioare",
+   [
+    "după minge",
+    "după culoarea mingii",
+    "după viteză"
+   ],
+   "La răsucire picioarele stau pe loc."
+  ],
+  [
+   "Față în față, ținându-vă de mâini, vă aplecați împreună. Ce faceți?",
+   "îndoire",
+   [
+    "răsucire",
+    "balansare",
+    "întoarcere"
+   ],
+   "Ne îndoim împreună, încet."
+  ],
+  [
+   "Umăr lângă umăr, mișcați brațele înainte și înapoi. Ce faceți?",
+   "balansare",
+   [
+    "întindere",
+    "îndoire",
+    "răsucire"
+   ],
+   "Balansăm brațele în același ritm."
+  ],
+  [
+   "Partenerul tău e mai rapid. Ce faceți?",
+   "ne potrivim ritmul",
+   [
+    "fiecare merge cum vrea",
+    "îl trag de mână",
+    "mă opresc supărat"
+   ],
+   "Ne privim, numărăm și ne potrivim ritmul."
+  ],
+  [
+   "Ce înseamnă să cooperezi cu partenerul?",
+   "lucrăm spre același scop",
+   [
+    "ne întrecem unul cu altul",
+    "lucrăm separat",
+    "îl lăsăm să facă tot"
+   ],
+   "A coopera: a lucra împreună."
+  ],
+  [
+   "De ce stând depărtat echilibrul e ușor?",
+   "baza de sprijin e mare",
+   [
+    "stăm pe vârfuri",
+    "avem brațele ridicate sus",
+    "închidem ochii"
+   ],
+   "Bază mare: echilibru ușor."
+  ],
+  [
+   "De ce pe un picior echilibrul e greu?",
+   "baza de sprijin e mică",
+   [
+    "baza de sprijin e mare",
+    "avem ochii deschiși",
+    "stăm drept"
+   ],
+   "Bază mică: echilibru greu."
+  ],
+  [
+   "Care NU este o postură ortostatică?",
+   "șezând",
+   [
+    "stând depărtat",
+    "stând pe vârfuri",
+    "stând pe un picior"
+   ],
+   "Ortostatic: în picioare. Șezând nu e."
+  ],
+  [
+   "Pot să exersez rostogolirea acasă, pe pat?",
+   "nu, doar la sală",
+   [
+    "da, oricând",
+    "da, dacă e moale",
+    "da, singur"
+   ],
+   "Fără saltea și profesor ne putem lovi."
+  ],
+  [
+   "Ce exersezi acasă, în siguranță?",
+   "echilibrul pe loc",
+   [
+    "rostogoliri pe pat",
+    "ștafete în casă",
+    "sărituri de pe masă"
+   ],
+   "Acasă doar echilibrul pe loc, lângă un perete."
+  ],
+  [
+   "La stația a doua faci slalom printre jaloane. Ce familie exersezi?",
+   "locomoția",
+   [
+    "manipularea",
+    "stabilitatea",
+    "aruncarea"
+   ],
+   "Slalomul e deplasare."
+  ],
+  [
+   "La stația a treia mergi pe linie, pe vârfuri, cu mingea sus. Ce exersezi?",
+   "stabilitatea",
+   [
+    "aruncarea și prinderea",
+    "doar viteza",
+    "lovirea mingii"
+   ],
+   "Pe vârfuri, cu mingea sus: echilibru și întindere."
+  ],
+  [
+   "La ultima stație arunci la țintă. Ce familie exersezi?",
+   "manipularea",
+   [
+    "locomoția",
+    "stabilitatea",
+    "ortostatica"
+   ],
+   "Aruncarea e manipulare."
+  ],
+  [
+   "Un parcurs aplicativ bun are stații din...",
+   "toate cele trei familii",
+   [
+    "o singură familie",
+    "doar alergare",
+    "doar rostogoliri pe saltea"
+   ],
+   "Locomoție, manipulare, stabilitate."
+  ],
+  [
+   "De ce se numește parcursul „aplicativ”?",
+   "aplicăm ce știm",
+   [
+    "e foarte lung și obositor",
+    "are aplauze",
+    "e pe telefon"
+   ],
+   "Aplicativ: folosim ce am învățat."
+  ],
+  [
+   "Colegul îți aruncă mingea de la câțiva pași. E o predare corectă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Obiectul se dă din mână în mână."
+  ],
+  [
+   "Arbitrul spune că ai pornit înainte de predare. Ce faci?",
+   "mă întorc și repornesc",
+   [
+    "mă cert cu el",
+    "continui, ca să câștigăm",
+    "plec acasă"
+   ],
+   "Respectăm decizia arbitrului."
+  ],
+  [
+   "Echipa ta are 5 copii, celelalte câte 6. Cum facem întrecerea dreaptă?",
+   "un coleg mai aleargă o tură",
+   [
+    "echipa mică pleacă prima",
+    "echipa mică are o tură mai puțin",
+    "nu facem nimic"
+   ],
+   "Toate echipele fac același număr de ture."
+  ],
+  [
+   "Ce face arbitrul?",
+   "urmărește regulile",
+   [
+    "încurajează o echipă",
+    "aleargă în ștafetă",
+    "notează doar gol"
+   ],
+   "Arbitrul urmărește regulile și dă penalizări."
+  ],
+  [
+   "Care este o capcană la ștafetă?",
+   "pornesc înainte de predare",
+   [
+    "aștept predarea",
+    "ocolesc jalonul pe partea bună",
+    "refac stația"
+   ],
+   "Pornim doar după predare."
+  ],
+  [
+   "Ce greșeală e să tai drumul pe lângă jalon?",
+   "nu parcurgi tot traseul",
+   [
+    "alergi prea încet",
+    "e prea obositor",
+    "nu e nicio greșeală, e voie"
+   ],
+   "Ocolim jalonul ca toată lumea."
+  ],
+  [
+   "De ce nu aruncăm obiectul spre coleg la predare?",
+   "poate cădea sau lovi",
+   [
+    "e prea încet",
+    "e prea ușor",
+    "nu e voie să-l atingem"
+   ],
+   "Obiectul se dă din mână în mână."
+  ],
+  [
+   "Echipa câștigă mai repede sărind o stație. E corect?",
+   "nu, stația se reface",
+   [
+    "da, e o idee bună",
+    "da, dacă nu vede arbitrul",
+    "da, la final"
+   ],
+   "Stația sărită se reface."
+  ],
+  [
+   "Colegul a sărit o stație și echipa ta a sosit prima. Ce e corect?",
+   "spunem și refacem",
+   [
+    "tăcem, am câștigat",
+    "acuzăm altă echipă",
+    "ne certăm"
+   ],
+   "Fair-play înseamnă să câștigi corect."
+  ],
+  [
+   "Ce faci la final, dacă echipa ta a pierdut?",
+   "felicit câștigătorii",
+   [
+    "plec supărat",
+    "caut un vinovat",
+    "mă cert cu arbitrul la final"
+   ],
+   "Ne felicităm la final, oricine câștigă."
+  ],
+  [
+   "Punctaj: locul 1 primește 4 puncte. Câte primește locul 4?",
+   "1",
+   [
+    "0",
+    "2",
+    "3"
+   ],
+   "Locul 4 primește un punct."
+  ],
+  [
+   "O echipă a sosit pe locul 2 (3 puncte) și are 1 penalizare. Câte puncte are?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "3 − 1 = 2."
+  ],
+  [
+   "24 de copii fac 4 echipe egale. Câți copii are fiecare echipă?",
+   "6",
+   [
+    "4",
+    "8",
+    "5"
+   ],
+   "24 : 4 = 6."
+  ],
+  [
+   "Roșii au sosit primii (4 puncte), cu 2 penalizări. Câte puncte au?",
+   "2",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "4 − 2 = 2."
+  ],
+  [
+   "Albaștrii, locul 2, fără penalizări. Câte puncte au?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Locul 2: trei puncte, nimic scăzut."
+  ],
+  [
+   "Roșii: 2 puncte, Albaștrii: 3, Verzii: 2, Galbenii: 0. Cine câștigă?",
+   "Albaștrii",
+   [
+    "Roșii",
+    "Verzii",
+    "Galbenii"
+   ],
+   "Albaștrii au cele mai multe puncte."
+  ],
+  [
+   "Ce start pornește din șezând?",
+   "mă ridic din șezut",
+   [
+    "alerg din picioare",
+    "sar din ghemuit",
+    "mă rostogolesc"
+   ],
+   "Din șezând ne ridicăm iute."
+  ],
+  [
+   "La ce ne ajută starturile din culcat?",
+   "reacție și ridicare rapidă",
+   [
+    "la aruncări lungi",
+    "la prindere",
+    "la echilibrul pe un singur picior"
+   ],
+   "Antrenăm reacția și ridicarea."
+  ],
+  [
+   "Ce înseamnă „ture egale”?",
+   "toți aleargă la fel de mult",
+   [
+    "o echipă aleargă mai mult",
+    "fiecare cât vrea",
+    "căpitanul aleargă de două ori"
+   ],
+   "Fiecare echipă face același număr de ture."
+  ],
+  [
+   "Ce lipsește dintr-un parcurs sigur cu rostogoliri?",
+   "saltelele",
+   [
+    "jaloanele",
+    "mingile",
+    "fluierul"
+   ],
+   "La rostogoliri trebuie saltele."
+  ],
+  [
+   "Răsucirea se face cu picioarele pe loc.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Se rotește doar trunchiul."
+  ],
+  [
+   "La întoarcere se mută și picioarele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tot corpul își schimbă direcția."
+  ],
+  [
+   "Ce este fair-play-ul?",
+   "respect și joc corect",
+   [
+    "câștig cu orice preț",
+    "joc fără arbitru",
+    "glume pe seama adversarilor"
+   ],
+   "Respectăm regulile și pe ceilalți."
+  ],
+  [
+   "Ce roluri se pot schimba de la o oră la alta?",
+   "arbitru, căpitan, notator",
+   [
+    "profesor și director",
+    "părinte și bunic",
+    "doar alergător, mereu același"
+   ],
+   "Fiecare încearcă toate rolurile."
+  ],
+  [
+   "Cum formăm echipe egale?",
+   "prin numărătoare",
+   [
+    "după prietenie",
+    "doar băieți și fete",
+    "după cine e mai rapid"
+   ],
+   "Echipe formate prin numărătoare."
+  ],
+  [
+   "Stând pe vârfuri e o postură...",
+   "ortostatică",
+   [
+    "culcată pe spate",
+    "șezândă",
+    "atârnată"
+   ],
+   "Pe vârfuri, în picioare."
+  ],
+  [
+   "Ce poziție e derivată?",
+   "stând depărtat",
+   [
+    "stând",
+    "șezând",
+    "culcat pe spate"
+   ],
+   "Stând depărtat se formează din stând."
+  ],
+  [
+   "Care mișcare NU e de stabilitate?",
+   "alergarea",
+   [
+    "îndoirea",
+    "întinderea",
+    "balansarea"
+   ],
+   "Alergarea e locomoție."
+  ],
+  [
+   "Care mișcare NU e de locomoție?",
+   "răsucirea",
+   [
+    "mersul",
+    "săritura",
+    "târârea pe burtă"
+   ],
+   "Răsucirea e stabilitate."
+  ],
+  [
+   "Care mișcare NU e de manipulare?",
+   "întoarcerea",
+   [
+    "aruncarea",
+    "prinderea",
+    "lovirea cu paleta"
+   ],
+   "Întoarcerea e stabilitate."
+  ],
+  [
+   "Ce faci în timp ce colegul tău aleargă tura lui la ștafetă?",
+   "îl încurajez din șir",
+   [
+    "alerg lângă el",
+    "ies din șir",
+    "plec la altă echipă"
+   ],
+   "Așteptăm în șir și ne încurajăm colegii."
+  ],
+  [
+   "La ștafeta cu obiect, colegul scapă obiectul. Ce face?",
+   "îl ridică și continuă",
+   [
+    "pleacă fără el",
+    "aruncă altul",
+    "se oprește de tot"
+   ],
+   "Obiectul trebuie dus mai departe."
+  ],
+  [
+   "Ce faci înainte de parcurs ca să nu te lovești?",
+   "verific locul liber",
+   [
+    "alerg fără să privesc",
+    "mă rostogolesc pe podea",
+    "închid ochii"
+   ],
+   "Lăsăm loc liber între stații."
+  ],
+  [
+   "Cine dă semnalul de pornire la ștafetă?",
+   "profesorul sau arbitrul",
+   [
+    "căpitanul adversar",
+    "un spectator",
+    "fiecare singur"
+   ],
+   "Pornim la semnalul arbitrului sau profesorului."
+  ],
+  [
+   "Ce stație e de stabilitate în parcursul lecției?",
+   "mersul pe linie, pe vârfuri",
+   [
+    "slalomul",
+    "aruncarea la țintă",
+    "startul"
+   ],
+   "Pe linie, pe vârfuri: echilibru."
+  ],
+  [
+   "Câte puncte primește locul 2?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Locul 1: 4, locul 2: 3, locul 3: 2, locul 4: 1."
+  ]
+ ],
+ "greu": [
+  [
+   "Dai mingea colegului din spate printre picioare, apoi el o dă înapoi pe deasupra capului. Ce două mișcări sunt?",
+   "îndoire, apoi întindere",
+   [
+    "întindere, apoi îndoire",
+    "răsucire, apoi balansare",
+    "întoarcere, apoi îndoire"
+   ],
+   "Printre picioare: îndoire; peste cap: întindere."
+  ],
+  [
+   "Stai cu fața spre colegi și te răsucești să dai mingea celui din dreapta. Picioarele rămân pe loc. Ce mișcare e?",
+   "răsucire",
+   [
+    "întoarcere",
+    "îndoire",
+    "balansare"
+   ],
+   "Picioarele pe loc: răsucire."
+  ],
+  [
+   "Alergi la jalon, apoi te întorci cu fața spre start. Ce mișcare faci la jalon?",
+   "întoarcere",
+   [
+    "răsucire de trunchi",
+    "îndoire",
+    "balansare"
+   ],
+   "Tot corpul își schimbă direcția."
+  ],
+  [
+   "Ce postură are baza de sprijin cea mai mică?",
+   "pe un picior, pe vârf",
+   [
+    "pe un picior, pe toată talpa",
+    "stând depărtat",
+    "stând pe ambele vârfuri"
+   ],
+   "Pe vârful unui picior baza e cea mai mică."
+  ],
+  [
+   "Ordonează posturile de la cel mai ușor la cel mai greu echilibru:",
+   "depărtat, stând, pe un picior",
+   [
+    "pe un picior, stând, depărtat",
+    "stând, pe un picior, depărtat",
+    "depărtat, pe un picior, stând"
+   ],
+   "Baza scade: depărtat, stând, un picior."
+  ],
+  [
+   "O stație: pe vârfuri, cu bastonul ținut sus. Ce două lucruri exersezi?",
+   "echilibrul și întinderea",
+   [
+    "aruncarea și prinderea",
+    "alergarea și săritura",
+    "lovirea și prinderea mingii"
+   ],
+   "Pe vârfuri: echilibru; bastonul sus: întindere."
+  ],
+  [
+   "Care parcurs are stații din toate cele trei familii?",
+   "slalom, mers pe linie, aruncare",
+   [
+    "slalom, alergare, săritură",
+    "aruncare, prindere, lovire",
+    "îndoire, întindere, răsucire, balansare"
+   ],
+   "Slalom = locomoție, linie = stabilitate, aruncare = manipulare."
+  ],
+  [
+   "Care parcurs are stații doar din locomoție?",
+   "alergare, săritură, târâre",
+   [
+    "slalom, aruncare, prindere",
+    "mers pe linie, săritură",
+    "rostogolire, aruncare"
+   ],
+   "Alergarea, săritura și târârea ne deplasează."
+  ],
+  [
+   "Un parcurs bun NU are...",
+   "echipe pe același culoar",
+   [
+    "loc liber între stații",
+    "saltele la rostogoliri",
+    "stații din toate familiile"
+   ],
+   "Fiecare echipă are culoarul ei."
+  ],
+  [
+   "Echipa ta are 5 copii, iar fiecare echipă face 6 ture. Câți copii din echipa ta aleargă de două ori?",
+   "1",
+   [
+    "2",
+    "0",
+    "6"
+   ],
+   "6 − 5 = 1 copil aleargă de două ori."
+  ],
+  [
+   "30 de copii fac 5 echipe egale. Câți copii are fiecare echipă?",
+   "6",
+   [
+    "5",
+    "7",
+    "8"
+   ],
+   "30 : 5 = 6."
+  ],
+  [
+   "Locul 3 primește 2 puncte. Verzii, pe locul 3, fără penalizări, au...",
+   "2 puncte",
+   [
+    "3 puncte",
+    "1 punct",
+    "0 puncte"
+   ],
+   "Fără penalizări rămân 2 puncte."
+  ],
+  [
+   "Galbenii, locul 4 (1 punct), au 1 penalizare. Câte puncte au?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "1 − 1 = 0."
+  ],
+  [
+   "Roșii au sosit primii, dar au 2 penalizări. De ce n-au câștigat?",
+   "au rămas cu 2 puncte",
+   [
+    "au sosit ultimii",
+    "n-au avut căpitan",
+    "au fost mai lenți decât toți"
+   ],
+   "4 − 2 = 2, mai puțin decât Albaștrii (3)."
+  ],
+  [
+   "Ce echipă câștigă: A, locul 1 cu 3 penalizări, sau B, locul 2 fără penalizări?",
+   "B, cu 3 puncte",
+   [
+    "A, cu 4 puncte",
+    "A, cu 1 punct",
+    "egalitate"
+   ],
+   "A: 4 − 3 = 1; B: 3."
+  ],
+  [
+   "Ce învățăm din rezultatul întrecerii cu Roșii și Albaștrii?",
+   "câștigă echipa rapidă și corectă",
+   [
+    "câștigă doar cel mai rapid",
+    "penalizările nu contează deloc",
+    "arbitrul nu contează"
+   ],
+   "Viteza fără reguli nu ajunge."
+  ],
+  [
+   "Ce greșeală face Dan: „Am pornit când colegul era la 2 pași, ca să câștigăm timp.”",
+   "a pornit înainte de predare",
+   [
+    "a alergat încet",
+    "a ocolit jalonul",
+    "n-a greșit, a fost isteț"
+   ],
+   "Pornim doar după predare."
+  ],
+  [
+   "Andreea ocolește jalonul pe partea opusă colegilor. Ce poate păți?",
+   "se ciocnește cu un coleg",
+   [
+    "câștigă sigur",
+    "primește puncte în plus de la arbitru",
+    "nimic"
+   ],
+   "Toți ocolim jalonul pe aceeași parte."
+  ],
+  [
+   "Ce rol are cel care își încurajează echipa și o organizează?",
+   "căpitanul",
+   [
+    "arbitrul",
+    "notatorul",
+    "spectatorul"
+   ],
+   "Căpitanul organizează și încurajează."
+  ],
+  [
+   "Arbitrul a greșit, crezi tu. Ce faci în spiritul fair-play?",
+   "accept decizia",
+   [
+    "strig la el",
+    "părăsesc jocul",
+    "îmi împing adversarul"
+   ],
+   "Decizia arbitrului se respectă."
+  ],
+  [
+   "Care e diferența dintre ștafeta simplă și ștafeta cu obiect?",
+   "palma vs. obiect dat în mână",
+   [
+    "alergare vs. înot",
+    "unu vs. doi copii",
+    "ștafeta fără reguli vs. cu reguli"
+   ],
+   "Simpla: atingerea palmei; cu obiect: din mână în mână."
+  ],
+  [
+   "La ce ștafetă echipa stă în două șiruri față în față?",
+   "în suveică",
+   [
+    "simplă",
+    "cu obiect",
+    "ștafeta-parcurs"
+   ],
+   "Suveica: față în față."
+  ],
+  [
+   "Mihai e amețit după rostogolire, dar mai are o stație. Ce face?",
+   "se oprește și spune",
+   [
+    "termină repede",
+    "se mai rostogolește",
+    "se ascunde"
+   ],
+   "Sănătatea vine întâi."
+  ],
+  [
+   "Ce faci dacă saltelele lipsesc de la stația de rostogolire?",
+   "spunem profesorului",
+   [
+    "facem pe podea",
+    "facem pe banca de gimnastică",
+    "sărim stația"
+   ],
+   "Rostogolim doar pe saltea."
+  ],
+  [
+   "Cu partener, spate în spate, ce îți dai la răsucire?",
+   "mingea, o dată stânga, o dată dreapta",
+   [
+    "bastonul printre picioare",
+    "mâinile, sus",
+    "cercul peste cap"
+   ],
+   "Ne dăm mingea prin răsucire, pe ambele părți."
+  ],
+  [
+   "Care cuvânt nu se potrivește?",
+   "alergare",
+   [
+    "îndoire",
+    "răsucire",
+    "balansare"
+   ],
+   "Alergarea e locomoție; celelalte sunt stabilitate."
+  ],
+  [
+   "Care cuvânt nu se potrivește?",
+   "săritură",
+   [
+    "aruncare",
+    "prindere",
+    "lovire"
+   ],
+   "Săritura e locomoție; celelalte sunt manipulare."
+  ],
+  [
+   "Care cuvânt nu se potrivește?",
+   "aruncare",
+   [
+    "mers",
+    "alergare",
+    "târâre"
+   ],
+   "Aruncarea e manipulare; celelalte ne deplasează."
+  ],
+  [
+   "Care cuvânt nu se potrivește?",
+   "șezând",
+   [
+    "stând",
+    "stând depărtat",
+    "stând pe vârfuri"
+   ],
+   "Șezând nu e postură ortostatică."
+  ],
+  [
+   "Ioana spune: „Răsucire și întoarcere sunt același lucru.” Ce îi răspunzi?",
+   "nu, depinde de picioare",
+   [
+    "da, mereu",
+    "doar cu mingea",
+    "doar când lucrăm cu partenerul"
+   ],
+   "Răsucire: trunchiul; întoarcere: tot corpul."
+  ],
+  [
+   "O minge se balansează ca un pendul. Ce înseamnă asta?",
+   "înainte și înapoi",
+   [
+    "sus și jos, sărind",
+    "rotire completă",
+    "rostogolire"
+   ],
+   "Pendulul se mișcă înainte și înapoi."
+  ],
+  [
+   "De ce exersăm cu partener?",
+   "învățăm să cooperăm",
+   [
+    "ca să ne certăm",
+    "ca să câștigăm singuri",
+    "e mai ușor"
+   ],
+   "Ne potrivim ritmul și lucrăm împreună."
+  ],
+  [
+   "Ce e un parcurs aplicativ?",
+   "traseu cu stații",
+   [
+    "o cursă de viteză simplă",
+    "un joc de masă",
+    "o ștafetă fără reguli"
+   ],
+   "Traseu în care aplicăm deprinderile."
+  ],
+  [
+   "Ce exersează startul din culcat?",
+   "ridicarea rapidă",
+   [
+    "aruncarea departe",
+    "prinderea cu o mână",
+    "lovirea cu racheta"
+   ],
+   "La semnal ne ridicăm iute și pornim."
+  ],
+  [
+   "Ordinea stațiilor din parcursul lecției:",
+   "start, slalom, linie, rostogolire, aruncare",
+   [
+    "slalom, start, aruncare, linie",
+    "aruncare, rostogolire, slalom, start",
+    "linie, start, aruncare, slalom"
+   ],
+   "Start din șezând, slalom, linie, rostogolire, aruncare."
+  ],
+  [
+   "Ce stație e de manipulare în parcursul lecției?",
+   "aruncarea la țintă",
+   [
+    "slalomul",
+    "rostogolirea",
+    "mersul pe linie"
+   ],
+   "Aruncarea lucrează cu un obiect."
+  ],
+  [
+   "Penalizare înseamnă...",
+   "un punct scăzut",
+   [
+    "o tură în plus",
+    "un copil în plus",
+    "o pauză"
+   ],
+   "Fiecare penalizare scade un punct."
+  ],
+  [
+   "Ce înseamnă „predare” la ștafetă?",
+   "colegul îmi dă rândul",
+   [
+    "arbitrul fluieră finalul",
+    "căpitanul strigă",
+    "publicul aplaudă"
+   ],
+   "Predare: atingerea palmei sau obiectul în mână."
+  ],
+  [
+   "O echipă a pierdut. Ce face corect?",
+   "se gândește ce poate îmbunătăți",
+   [
+    "caută un vinovat",
+    "refuză să dea mâna",
+    "cere altă întrecere imediat, ca revanșă"
+   ],
+   "Nu căutăm vinovați; învățăm."
+  ],
+  [
+   "Stând pe un picior cu ochii închiși, echilibrul devine...",
+   "mai greu",
+   [
+    "mai ușor",
+    "la fel",
+    "imposibil mereu"
+   ],
+   "Fără privire, echilibrul e și mai greu."
+  ],
+  [
+   "Ce postură alegi ca să ții mingea sus mult timp, sigur?",
+   "stând depărtat",
+   [
+    "pe un vârf",
+    "pe un picior",
+    "pe călcâie, cu brațele sus"
+   ],
+   "Baza mare ajută echilibrul."
+  ],
+  [
+   "Ghemuit, stând depărtat și culcat facial sunt poziții...",
+   "derivate",
+   [
+    "fundamentale",
+    "ortostatice toate",
+    "atârnate"
+   ],
+   "Se formează din pozițiile fundamentale."
+  ],
+  [
+   "Cine notează rezultatele, dacă tu ești arbitru azi?",
+   "un coleg",
+   [
+    "tot tu",
+    "căpitanul adversar",
+    "nimeni"
+   ],
+   "Un coleg notează rezultatele."
+  ],
+  [
+   "Care e scopul întrecerilor pe echipe?",
+   "să ne ajutăm și să respectăm regulile",
+   [
+    "doar să câștigăm, cu orice preț",
+    "să ne certăm",
+    "să nu alergăm"
+   ],
+   "Învățăm să cooperăm și să respectăm regulile."
+  ],
+  [
+   "Ce greșeală e în: „Arunc ștafeta colegului ca să câștigăm timp.”?",
+   "se dă din mână în mână",
+   [
+    "trebuia mai tare",
+    "trebuia la cap",
+    "nicio greșeală, e mai repede"
+   ],
+   "Obiectul se dă din mână în mână."
+  ],
+  [
+   "Echipa A: 4 penalizări pe locul 1. Câte puncte are?",
+   "0",
+   [
+    "4",
+    "1",
+    "8"
+   ],
+   "4 − 4 = 0."
+  ],
+  [
+   "Postura ortostatică poate fi pe un picior.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E tot în picioare, cu corpul drept."
+  ],
+  [
+   "Starturile pot fi din culcat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Din picioare, ghemuit, șezând sau culcat."
+  ],
+  [
+   "La ștafetă, câștigă cine pleacă primul, chiar înainte de predare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pornim doar după predare."
+  ],
+  [
+   "Echipele sunt egale, dar o echipă face o tură în plus. E corect?",
+   "nu, turele sunt egale",
+   [
+    "da, e bine",
+    "da, dacă vrea",
+    "da, dacă pierde la prima tură"
+   ],
+   "Ture egale pentru toți."
+  ],
+  [
+   "Ce faceți dacă terenul e mic pentru 6 echipe?",
+   "facem mai puține culoare",
+   [
+    "alergăm pe același culoar",
+    "ne ciocnim",
+    "nu ne pasă"
+   ],
+   "Fiecare echipă pe culoarul ei, cu loc liber."
+  ],
+  [
+   "36 de copii fac 4 echipe egale. Câți copii are fiecare echipă?",
+   "9",
+   [
+    "8",
+    "6",
+    "12"
+   ],
+   "36 : 4 = 9."
+  ],
+  [
+   "Echipa ta are 7 copii; ceilalți au 8. Câte ture face echipa ta?",
+   "8",
+   [
+    "7",
+    "6",
+    "9"
+   ],
+   "Ture egale: 8, deci un coleg aleargă de două ori."
+  ],
+  [
+   "Locul 2 cu 2 penalizări față de locul 3 fără penalizări. Cine are mai multe puncte?",
+   "locul 3",
+   [
+    "locul 2",
+    "sunt egali",
+    "niciunul"
+   ],
+   "Locul 2: 3 − 2 = 1; locul 3: 2."
+  ],
+  [
+   "Ce combinație e corectă: răsucire – ?",
+   "trunchiul se rotește",
+   [
+    "tot corpul se rotește",
+    "ne lungim în sus",
+    "ne aplecăm"
+   ],
+   "La răsucire se rotește doar trunchiul."
+  ],
+  [
+   "Care ștafetă cere o predare cu obiectul în mână?",
+   "ștafeta cu obiect",
+   [
+    "ștafeta simplă",
+    "nicio ștafetă",
+    "ștafeta fără predare"
+   ],
+   "La ștafeta cu obiect, obiectul trece din mână în mână."
+  ]
+ ]
+}

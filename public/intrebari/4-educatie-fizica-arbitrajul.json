@@ -1,0 +1,1590 @@
+{
+ "id": "4-educatie-fizica-arbitrajul",
+ "titlu": "Arbitrul, scorerul, cronometrorul, tușierul: semnalele arbitrajului",
+ "clasa": 4,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "Cine conduce jocul și ia decizia finală?",
+   "arbitrul",
+   [
+    "scorerul",
+    "tușierul",
+    "căpitanul echipei gazdă"
+   ],
+   "Arbitrul ia decizia finală."
+  ],
+  [
+   "Cine ține scorul?",
+   "scorerul",
+   [
+    "starterul",
+    "tușierul",
+    "cronometrorul de la sosire"
+   ],
+   "Scorerul completează foaia de joc."
+  ],
+  [
+   "Cine măsoară timpul?",
+   "cronometrorul",
+   [
+    "scorerul",
+    "tușierul",
+    "căpitanul echipei"
+   ],
+   "Cronometrorul măsoară timpul."
+  ],
+  [
+   "Cine urmărește linia de margine?",
+   "tușierul",
+   [
+    "starterul",
+    "scorerul",
+    "spectatorul din tribună"
+   ],
+   "Tușierul stă lângă tușă."
+  ],
+  [
+   "Cine dă startul la alergări?",
+   "starterul",
+   [
+    "tușierul",
+    "scorerul",
+    "portarul echipei"
+   ],
+   "Starterul dă startul."
+  ],
+  [
+   "Linia de margine a terenului se numește...",
+   "tușă",
+   [
+    "fileu",
+    "prag",
+    "linia de bătaie"
+   ],
+   "De la tușă vine numele tușierului."
+  ],
+  [
+   "Imparțial înseamnă că arbitrul...",
+   "nu ține cu nicio echipă",
+   [
+    "ține cu echipa lui",
+    "ține cu gazdele",
+    "ține cu prietenii"
+   ],
+   "Le judecă la fel."
+  ],
+  [
+   "Fluierul scurt...",
+   "oprește jocul",
+   [
+    "pornește muzica",
+    "aduce un punct",
+    "anunță pauza de masă"
+   ],
+   "Fluierul scurt oprește jocul."
+  ],
+  [
+   "Cartonașul galben înseamnă...",
+   "avertisment",
+   [
+    "eliminare",
+    "gol",
+    "penalti"
+   ],
+   "Galben: avertisment."
+  ],
+  [
+   "Cartonașul roșu înseamnă...",
+   "eliminare",
+   [
+    "avertisment",
+    "corner",
+    "aut"
+   ],
+   "Roșu: eliminare."
+  ],
+  [
+   "La baschet, pumnul ridicat arată...",
+   "un fault",
+   [
+    "un coș",
+    "o pauză",
+    "sfârșitul meciului"
+   ],
+   "Pumnul ridicat: fault."
+  ],
+  [
+   "Ambele brațe întinse înainte, la fotbal, arată...",
+   "avantajul",
+   [
+    "un gol",
+    "eliminarea",
+    "pauza"
+   ],
+   "Jocul continuă."
+  ],
+  [
+   "Fluierul este un semnal...",
+   "auditiv",
+   [
+    "vizual",
+    "scris",
+    "de lumină"
+   ],
+   "Semnalele auditive le auzim."
+  ],
+  [
+   "Stegulețul este un semnal...",
+   "vizual",
+   [
+    "auditiv",
+    "de sunet",
+    "scris"
+   ],
+   "Semnalele vizuale le vedem."
+  ],
+  [
+   "Cartonașele sunt semnale...",
+   "vizuale",
+   [
+    "auditive",
+    "sonore",
+    "scrise"
+   ],
+   "Le vedem."
+  ],
+  [
+   "Semnalul sonor de la baschet este...",
+   "auditiv",
+   [
+    "vizual",
+    "scris",
+    "un steguleț"
+   ],
+   "Îl auzim la sfârșitul unei perioade."
+  ],
+  [
+   "Unde stă scorerul?",
+   "la masa oficială",
+   [
+    "pe teren",
+    "la sosire",
+    "lângă tușă"
+   ],
+   "Scorerul stă la masa oficială."
+  ],
+  [
+   "Ce completează scorerul?",
+   "foaia de joc",
+   [
+    "jurnalul de clasă",
+    "un desen",
+    "un bilet"
+   ],
+   "Foaia de joc."
+  ],
+  [
+   "Un deget arătat după un coș înseamnă...",
+   "1 punct",
+   [
+    "2 puncte",
+    "3 puncte",
+    "un fault"
+   ],
+   "Aruncarea liberă: un punct."
+  ],
+  [
+   "Două degete arătate după un coș înseamnă...",
+   "2 puncte",
+   [
+    "1 punct",
+    "3 puncte",
+    "un avertisment"
+   ],
+   "Coșul obișnuit."
+  ],
+  [
+   "Trei degete arătate după un coș înseamnă...",
+   "3 puncte",
+   [
+    "2 puncte",
+    "1 punct",
+    "3 faulturi"
+   ],
+   "Aruncarea de trei puncte."
+  ],
+  [
+   "La câte faulturi iese jucătorul de baschet?",
+   "5",
+   [
+    "3",
+    "2",
+    "10"
+   ],
+   "La al cincilea fault."
+  ],
+  [
+   "Unde stă cronometrorul la alergare?",
+   "la sosire",
+   [
+    "la start",
+    "lângă tușă",
+    "în tribună"
+   ],
+   "Cronometrorul stă la sosire."
+  ],
+  [
+   "Cronometrorul oprește ceasul când trece linia...",
+   "trunchiul",
+   [
+    "capul",
+    "brațul",
+    "piciorul"
+   ],
+   "Contează trunchiul."
+  ],
+  [
+   "Stegulețul alb la sărituri arată o încercare...",
+   "bună",
+   [
+    "greșită",
+    "anulată",
+    "repetată"
+   ],
+   "Alb: bună, se măsoară."
+  ],
+  [
+   "Stegulețul roșu la sărituri arată o încercare...",
+   "greșită",
+   [
+    "bună",
+    "dublă",
+    "măsurată"
+   ],
+   "Roșu: greșită."
+  ],
+  [
+   "La comanda „Gata”, alergătorii stau...",
+   "nemișcați",
+   [
+    "alergând",
+    "culcați",
+    "întorși"
+   ],
+   "La „Gata”, nemișcați."
+  ],
+  [
+   "Plecarea înainte de semnal este...",
+   "start greșit",
+   [
+    "start bun",
+    "sosire",
+    "avantaj"
+   ],
+   "Starterul oprește și reia cursa."
+  ],
+  [
+   "La ora de sport, rolurile de arbitraj se dau...",
+   "prin rotație",
+   [
+    "la cel mai mare",
+    "mereu la căpitan",
+    "prin ceartă"
+   ],
+   "Fiecare învață toate rolurile."
+  ],
+  [
+   "Arbitrul țipă la jucători?",
+   "nu",
+   [
+    "da"
+   ],
+   "Rămâne calm."
+  ],
+  [
+   "Cine poate întreba politicos arbitrul despre o decizie?",
+   "căpitanul",
+   [
+    "oricine, strigând",
+    "publicul",
+    "antrenorul advers"
+   ],
+   "Doar căpitanul, politicos."
+  ],
+  [
+   "Dacă cearta continuă, arbitrul elev cheamă...",
+   "profesorul",
+   [
+    "părinții",
+    "poliția",
+    "publicul"
+   ],
+   "Chemi profesorul."
+  ],
+  [
+   "Ce poartă tușierul în mână?",
+   "un steguleț",
+   [
+    "un fluier mare",
+    "o minge",
+    "o rachetă"
+   ],
+   "Ridică, înclină sau flutură stegulețul."
+  ],
+  [
+   "La fotbal, tușierul se mai numește...",
+   "arbitru asistent",
+   [
+    "scorer",
+    "starter",
+    "căpitan"
+   ],
+   "Arbitru asistent."
+  ],
+  [
+   "Arbitrul fluieră scurt și...",
+   "clar",
+   [
+    "încet",
+    "fără semn",
+    "de mai multe ori lung"
+   ],
+   "Scurt și clar, apoi arată semnul."
+  ],
+  [
+   "Arbitrul judecă la fel...",
+   "ambele echipe",
+   [
+    "doar echipa lui",
+    "doar prietenii",
+    "doar gazdele"
+   ],
+   "Imparțialitate."
+  ],
+  [
+   "Câte persoane din echipa de arbitraj am învățat?",
+   "5",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "Arbitrul, scorerul, cronometrorul, tușierul, starterul."
+  ],
+  [
+   "Semnalele oficiale sunt aceleași în multe țări.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Le înțeleg toți."
+  ],
+  [
+   "Scorerul notează și faulturile fiecărui jucător.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Punctele, faulturile, întreruperile."
+  ],
+  [
+   "La final, echipele își...",
+   "strâng mâna",
+   [
+    "întorc spatele",
+    "strigă",
+    "ascund rezultatul"
+   ],
+   "Fair-play."
+  ],
+  [
+   "Cine anunță rezultatul la final?",
+   "arbitrul",
+   [
+    "scorerul, strigând",
+    "un spectator",
+    "căpitanul care pierde"
+   ],
+   "Arbitrul anunță rezultatul."
+  ],
+  [
+   "Echipa de arbitraj vorbește prin...",
+   "semnale",
+   [
+    "bilete",
+    "telefon",
+    "scrisori"
+   ],
+   "Semnale auditive și vizuale."
+  ],
+  [
+   "Ce semnal coboară starterul odată cu fluierul?",
+   "brațul",
+   [
+    "stegulețul roșu",
+    "cartonașul",
+    "piciorul"
+   ],
+   "Fluieră și coboară brațul."
+  ],
+  [
+   "Cine stă lângă tușă?",
+   "tușierul",
+   [
+    "scorerul",
+    "starterul",
+    "cronometrorul"
+   ],
+   "Tușierul urmărește linia de margine."
+  ],
+  [
+   "Ce măsoară cronometrorul?",
+   "timpul",
+   [
+    "punctele",
+    "distanța",
+    "greutatea"
+   ],
+   "Timpul."
+  ],
+  [
+   "Cine notează punctele?",
+   "scorerul",
+   [
+    "starterul",
+    "tușierul",
+    "spectatorul"
+   ],
+   "Scorerul."
+  ],
+  [
+   "Cine spune „Pe locuri!”?",
+   "starterul",
+   [
+    "scorerul",
+    "tușierul",
+    "portarul"
+   ],
+   "Starterul."
+  ],
+  [
+   "Cu ce semnalizează tușierul?",
+   "stegulețul",
+   [
+    "fluierul",
+    "cartonașul",
+    "foaia de joc"
+   ],
+   "Stegulețul."
+  ],
+  [
+   "Ce notează scorerul, pe lângă puncte?",
+   "faulturile",
+   [
+    "vremea",
+    "numele publicului",
+    "culorile"
+   ],
+   "Faulturile fiecărui jucător."
+  ],
+  [
+   "Cine e imparțial?",
+   "toată echipa de arbitraj",
+   [
+    "doar spectatorii",
+    "doar căpitanul",
+    "nimeni"
+   ],
+   "Nimeni nu ține cu prietenii."
+  ],
+  [
+   "Ce semnal auzim?",
+   "fluierul",
+   [
+    "stegulețul",
+    "cartonașul roșu",
+    "brațul întins"
+   ],
+   "Semnal auditiv."
+  ],
+  [
+   "Ce semnal vedem?",
+   "cartonașul",
+   [
+    "fluierul",
+    "semnalul sonor",
+    "strigătul"
+   ],
+   "Semnal vizual."
+  ],
+  [
+   "Arbitrul elev jignește jucătorii?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu jignește pe nimeni."
+  ],
+  [
+   "Ce face arbitrul după fluier?",
+   "arată semnul",
+   [
+    "pleacă",
+    "se ascunde",
+    "fluieră iar lung"
+   ],
+   "Arată semnul și explică."
+  ],
+  [
+   "Ce urmează după „Pe locuri!”?",
+   "„Gata!”",
+   [
+    "semnalul",
+    "sosirea",
+    "pauza"
+   ],
+   "Pe locuri, Gata, semnalul."
+  ],
+  [
+   "Cine judecă săritura în lungime?",
+   "arbitrii cu stegulețe",
+   [
+    "publicul",
+    "săritorul",
+    "căpitanul"
+   ],
+   "Steguleț alb sau roșu."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce lucrează o echipă de arbitraj, nu doar un arbitru?",
+   "terenul e mare, se întâmplă multe",
+   [
+    "ca să fie mai mulți prieteni pe teren",
+    "ca să joace și ei",
+    "e o modă"
+   ],
+   "Fiecare are sarcina lui."
+  ],
+  [
+   "Ajutoarele arbitrului iau decizia finală?",
+   "nu",
+   [
+    "da"
+   ],
+   "Decizia finală o ia arbitrul."
+  ],
+  [
+   "De ce se folosește fluierul pe teren?",
+   "se aude peste tot",
+   [
+    "e frumos și colorat",
+    "e ieftin",
+    "e mic și ușor de ascuns"
+   ],
+   "Pe teren e zgomot."
+  ],
+  [
+   "Ce scrie scorerul înainte de joc?",
+   "echipele și numerele",
+   [
+    "scorul final",
+    "faulturile",
+    "numele arbitrului doar"
+   ],
+   "Echipele și numerele jucătorilor."
+  ],
+  [
+   "Ce notează scorerul în timpul jocului?",
+   "puncte, faulturi, întreruperi",
+   [
+    "doar golurile",
+    "numele tuturor spectatorilor din sală",
+    "vremea"
+   ],
+   "Punctele, faulturile, minutele de întrerupere."
+  ],
+  [
+   "După un fault la baschet, ce arată arbitrul spre masă?",
+   "numărul de pe tricou",
+   [
+    "numărul de puncte",
+    "un cartonaș",
+    "stegulețul"
+   ],
+   "Arată cu degetele numărul jucătorului."
+  ],
+  [
+   "Arbitrul ridică un deget după un coș. Ce notează scorerul?",
+   "un punct",
+   [
+    "două puncte",
+    "trei puncte",
+    "un fault"
+   ],
+   "Un deget: un punct."
+  ],
+  [
+   "Un jucător ajunge la 5 faulturi. Ce face scorerul?",
+   "anunță arbitrul",
+   [
+    "nu face nimic",
+    "îi dă un punct",
+    "oprește meciul"
+   ],
+   "Jucătorul iese, intră un coechipier."
+  ],
+  [
+   "Ce face cronometrorul la baschet la fiecare fluier?",
+   "oprește ceasul",
+   [
+    "pornește ceasul",
+    "adaugă un minut",
+    "fluieră și el"
+   ],
+   "Oprește, apoi pornește la reluare."
+  ],
+  [
+   "Când pornește din nou cronometrorul ceasul la baschet?",
+   "când jocul reîncepe",
+   [
+    "după pauză lungă",
+    "la final",
+    "niciodată"
+   ],
+   "Așa se joacă exact timpul stabilit."
+  ],
+  [
+   "La handbal, arbitrul ridică două degete spre un jucător. Ce înseamnă?",
+   "eliminare 2 minute",
+   [
+    "2 puncte",
+    "2 faulturi",
+    "2 aruncări libere"
+   ],
+   "Cronometrorul măsoară cele două minute."
+  ],
+  [
+   "La alergare, când pornește cronometrorul ceasul?",
+   "când vede brațul coborând",
+   [
+    "când aude fluierul starterului",
+    "la „Gata”",
+    "când pleacă primul"
+   ],
+   "Lumina ajunge imediat."
+  ],
+  [
+   "De ce cronometrorul privește brațul, nu ascultă fluierul?",
+   "sunetul vine mai încet",
+   [
+    "brațul e mai frumos",
+    "fluierul e prea tare",
+    "nu aude bine"
+   ],
+   "Sunetul vine mai încet decât lumina."
+  ],
+  [
+   "Ce se întâmplă dacă pornește ceasul la sunet?",
+   "timpul iese mai mic",
+   [
+    "timpul iese mai mare",
+    "e perfect",
+    "nu contează"
+   ],
+   "Ceasul pornește prea târziu."
+  ],
+  [
+   "Alergătorul trece linia cu brațul întins, dar trunchiul e în urmă. Se oprește ceasul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Contează trunchiul."
+  ],
+  [
+   "Tușierul ridică stegulețul și îl ține nemișcat. Ce s-a întâmplat?",
+   "mingea a ieșit",
+   [
+    "un fault",
+    "un gol",
+    "pauză"
+   ],
+   "Stegulețul ridicat: mingea a ieșit."
+  ],
+  [
+   "Tușierul flutură stegulețul. Ce arată?",
+   "un fault",
+   [
+    "mingea a ieșit",
+    "un gol",
+    "sfârșitul"
+   ],
+   "Fluturat: un fault."
+  ],
+  [
+   "Încotro înclină tușierul stegulețul?",
+   "spre echipa care repune",
+   [
+    "spre public",
+    "în sus, spre cer",
+    "spre arbitru, ca să-l salute"
+   ],
+   "Spre direcția în care atacă echipa care repune."
+  ],
+  [
+   "Cine decide după semnalul tușierului?",
+   "arbitrul",
+   [
+    "tușierul",
+    "scorerul",
+    "căpitanul"
+   ],
+   "Arbitrul îl vede și decide."
+  ],
+  [
+   "La aruncarea mingii de oină, arbitrul ridică stegulețul alb. Ce înseamnă?",
+   "încercare bună",
+   [
+    "încercare greșită",
+    "linie călcată",
+    "pauză"
+   ],
+   "Alb: se măsoară."
+  ],
+  [
+   "Săritorul a călcat linia de bătaie. Ce steguleț se ridică?",
+   "roșu",
+   [
+    "alb",
+    "galben",
+    "verde"
+   ],
+   "Roșu: încercare greșită."
+  ],
+  [
+   "Cum procedează starterul?",
+   "Pe locuri, Gata, semnal",
+   [
+    "semnal, Gata, Pe locuri",
+    "doar fluier",
+    "Gata, Start, Stop"
+   ],
+   "Comenzile, apoi semnalul."
+  ],
+  [
+   "Ce face starterul la un start greșit?",
+   "oprește și reia cursa",
+   [
+    "lasă cursa",
+    "dă un premiu celui grăbit",
+    "descalifică toți"
+   ],
+   "Oprește cursa și o reia."
+  ],
+  [
+   "Când NU dă starterul semnalul?",
+   "cât cineva se așază",
+   [
+    "când toți sunt nemișcați",
+    "după „Gata”",
+    "la timp"
+   ],
+   "Nu dă semnalul cât timp cineva se așază."
+  ],
+  [
+   "Un prieten de-al tău face fault. Tu ești arbitru. Ce faci?",
+   "fluier și arăt faultul",
+   [
+    "mă prefac că n-am văzut",
+    "îi dau un punct",
+    "fluier la ceilalți"
+   ],
+   "Arbitrul e imparțial."
+  ],
+  [
+   "Un jucător protestează. Ce faci ca arbitru elev?",
+   "rămân calm și explic scurt",
+   [
+    "țip la el",
+    "plec",
+    "îl dau afară imediat din sală, fără vorbă"
+   ],
+   "Calm, explicație scurtă."
+  ],
+  [
+   "Ce greșește arbitrul care fluieră fără semn?",
+   "toți trebuie să ghicească",
+   [
+    "nimic",
+    "fluieră prea scurt",
+    "stă prea aproape de minge, lângă jucători"
+   ],
+   "Fluieră și arată semnul."
+  ],
+  [
+   "Ești scorer și ai notat un coș la echipa greșită. Ce faci?",
+   "anunț arbitrul",
+   [
+    "tac",
+    "șterg tot",
+    "plec"
+   ],
+   "Scorul se corectează la prima oprire."
+  ],
+  [
+   "Unde stă arbitrul în timpul jocului?",
+   "aproape de minge",
+   [
+    "în tribună",
+    "la masa oficială",
+    "lângă poartă mereu"
+   ],
+   "Stă aproape de minge."
+  ],
+  [
+   "Cu cine stabilește arbitrul regulile înainte de joc?",
+   "profesorul și căpitanii",
+   [
+    "publicul",
+    "doar o echipă",
+    "nimeni, le inventează pe loc"
+   ],
+   "Profesorul și căpitanii."
+  ],
+  [
+   "Roșii 8, Albaștrii 6. Albaștrii fac un coș de 3 puncte. Câte au Albaștrii?",
+   "9",
+   [
+    "8",
+    "11",
+    "3"
+   ],
+   "6 + 3 = 9."
+  ],
+  [
+   "Roșii 8 puncte fac un coș obișnuit. Câte au?",
+   "10",
+   [
+    "9",
+    "11",
+    "8"
+   ],
+   "8 + 2 = 10."
+  ],
+  [
+   "Scor 12–9. Echipa a doua înscrie o aruncare liberă. Scorul devine...",
+   "12–10",
+   [
+    "13–9",
+    "12–11",
+    "12–12"
+   ],
+   "9 + 1 = 10."
+  ],
+  [
+   "Cine spune profesorului timpul la final?",
+   "cronometrorul",
+   [
+    "tușierul",
+    "starterul",
+    "publicul"
+   ],
+   "Scorerul spune scorul, cronometrorul timpul."
+  ],
+  [
+   "Cine spune profesorului scorul la final?",
+   "scorerul",
+   [
+    "starterul",
+    "tușierul",
+    "căpitanul care câștigă"
+   ],
+   "Scorerul ține scorul."
+  ],
+  [
+   "Ce face un arbitru corect la final?",
+   "anunță rezultatul",
+   [
+    "ține cu câștigătorii",
+    "pleacă",
+    "ascunde foaia"
+   ],
+   "Arbitrul anunță rezultatul."
+  ],
+  [
+   "Ce semnal e auditiv?",
+   "fluierul",
+   [
+    "stegulețul",
+    "cartonașul",
+    "brațul ridicat"
+   ],
+   "Fluierul îl auzim."
+  ],
+  [
+   "Ce semnal NU e vizual?",
+   "semnalul sonor",
+   [
+    "stegulețul",
+    "cartonașul",
+    "brațele"
+   ],
+   "Semnalul sonor îl auzim."
+  ],
+  [
+   "Starterul fluieră și coboară brațul în același timp.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fluieră și coboară brațul deodată."
+  ],
+  [
+   "Cronometrorul oprește ceasul când capul trece linia.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Contează trunchiul."
+  ],
+  [
+   "Ce face starterul după „Gata!”?",
+   "fluieră și coboară brațul",
+   [
+    "strigă „Stop!”",
+    "ridică un steguleț roșu",
+    "pleacă"
+   ],
+   "Semnalul de start."
+  ],
+  [
+   "Ce primește jucătorul care iese după 5 faulturi la baschet?",
+   "un înlocuitor",
+   [
+    "2 puncte",
+    "o pauză",
+    "un premiu"
+   ],
+   "Intră un coechipier."
+  ],
+  [
+   "Unde stă arbitrul la sosire la alergare?",
+   "la linia de sosire",
+   [
+    "la start",
+    "lângă tușă",
+    "în tribună, printre spectatori"
+   ],
+   "Un arbitru la sosire."
+  ],
+  [
+   "Scorerul a notat 7 puncte pentru Roșii. Arbitrul arată 2 degete pentru Roșii. Ce notează?",
+   "9",
+   [
+    "8",
+    "10",
+    "7"
+   ],
+   "7 + 2 = 9."
+  ],
+  [
+   "Albaștrii au 4 puncte. Arbitrul arată un deget pentru ei. Câte au?",
+   "5",
+   [
+    "6",
+    "4",
+    "7"
+   ],
+   "4 + 1 = 5."
+  ],
+  [
+   "Ce instrument folosește cronometrorul?",
+   "cronometrul",
+   [
+    "ruleta",
+    "cântarul",
+    "stegulețul"
+   ],
+   "Cronometrul."
+  ],
+  [
+   "Ce ține minte scorerul despre întreruperi?",
+   "minutele de întrerupere",
+   [
+    "numele spectatorilor",
+    "culoarea mingii",
+    "vremea de afară"
+   ],
+   "Minutele de întrerupere."
+  ],
+  [
+   "Cronometrorul pornește ceasul la sunetul fluierului. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Trebuie să privească brațul."
+  ],
+  [
+   "Ce face arbitrul elev dacă nu e sigur?",
+   "ia decizia calm, după ce a văzut",
+   [
+    "nu fluieră niciodată nimic",
+    "întreabă publicul din tribună ce să facă",
+    "ghicește"
+   ],
+   "Arbitrul decide calm."
+  ],
+  [
+   "Stegulețul roșu la aruncarea mingii de oină arată o încercare...",
+   "greșită",
+   [
+    "bună",
+    "măsurată",
+    "câștigătoare"
+   ],
+   "Roșu: greșită."
+  ],
+  [
+   "Ce rol încearcă un elev după ce a fost arbitru?",
+   "scorer sau cronometror",
+   [
+    "doar arbitru, mereu, tot anul",
+    "niciunul",
+    "doar spectator"
+   ],
+   "Rotație."
+  ],
+  [
+   "Cine dă cartonașul galben?",
+   "arbitrul",
+   [
+    "tușierul",
+    "scorerul",
+    "căpitanul"
+   ],
+   "Arbitrul."
+  ]
+ ],
+ "greu": [
+  [
+   "Scor 15–12. Echipa a doua face un coș de 3 puncte. Ce scor e?",
+   "15–15",
+   [
+    "18–12",
+    "15–14",
+    "15–13"
+   ],
+   "12 + 3 = 15."
+  ],
+  [
+   "Scor 20–18. Prima echipă face 2 aruncări libere reușite. Ce scor e?",
+   "22–18",
+   [
+    "20–20",
+    "24–18",
+    "21–18"
+   ],
+   "20 + 1 + 1 = 22."
+  ],
+  [
+   "Arbitrul arată 3 degete, apoi 1 deget, pentru aceeași echipă. Câte puncte a primit?",
+   "4",
+   [
+    "3",
+    "2",
+    "31"
+   ],
+   "3 + 1 = 4."
+  ],
+  [
+   "Un jucător are 3 faulturi notate. Arbitrul arată numărul lui încă de 2 ori. Ce face scorerul?",
+   "anunță arbitrul: 5 faulturi",
+   [
+    "nimic",
+    "adaugă puncte",
+    "șterge faulturile vechi și începe din nou"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Eliminarea de 2 minute la handbal a început la minutul 10. Când se poate întoarce jucătorul?",
+   "la minutul 12",
+   [
+    "la minutul 8",
+    "la minutul 20",
+    "la final"
+   ],
+   "10 + 2 = 12."
+  ],
+  [
+   "Cronometrorul pornește ceasul la sunet. Alergătorul a alergat de fapt 9 secunde. Ce arată ceasul?",
+   "puțin sub 9",
+   [
+    "puțin peste 9",
+    "exact 9",
+    "18"
+   ],
+   "Ceasul pornește prea târziu, timpul iese mai mic."
+  ],
+  [
+   "Ce semnal arată că mingea a ieșit și cine o repune?",
+   "steguleț ridicat, apoi înclinat",
+   [
+    "steguleț fluturat",
+    "cartonaș galben",
+    "pumnul ridicat, apoi brațul întins"
+   ],
+   "Ridicat, apoi înclinat spre echipa care repune."
+  ],
+  [
+   "Care pereche e corectă?",
+   "scorer – foaia de joc",
+   [
+    "starter – stegulețul de tușă",
+    "tușier – cronometrul",
+    "cronometror – startul"
+   ],
+   "Scorerul completează foaia."
+  ],
+  [
+   "Care pereche e greșită?",
+   "tușier – dă startul",
+   [
+    "starter – Pe locuri, Gata",
+    "scorer – puncte",
+    "cronometror – timp"
+   ],
+   "Startul îl dă starterul."
+  ],
+  [
+   "Care cuvânt nu se potrivește?",
+   "căpitanul",
+   [
+    "scorerul",
+    "tușierul",
+    "cronometrorul"
+   ],
+   "Căpitanul nu face parte din echipa de arbitraj."
+  ],
+  [
+   "Care cuvânt nu e un semnal vizual?",
+   "fluierul",
+   [
+    "stegulețul",
+    "cartonașul",
+    "brațele întinse"
+   ],
+   "Fluierul e auditiv."
+  ],
+  [
+   "De ce semnele oficiale sunt aceleași în multe țări?",
+   "le înțeleg toți",
+   [
+    "sunt frumoase",
+    "sunt secrete",
+    "nu sunt la fel"
+   ],
+   "Le înțeleg toți."
+  ],
+  [
+   "De ce nu țipă arbitrul?",
+   "rămâne calm și respectat",
+   [
+    "nu are voce",
+    "e interzis să vorbească",
+    "nu-i pasă"
+   ],
+   "Calmul ajută jocul."
+  ],
+  [
+   "Ce greșeală face starterul grăbit?",
+   "dă semnalul când nu toți sunt gata",
+   [
+    "așteaptă prea mult până dă semnalul",
+    "fluieră prea tare",
+    "nu greșește"
+   ],
+   "Semnalul doar când toți sunt nemișcați."
+  ],
+  [
+   "Ce greșeală face scorerul neatent?",
+   "notează coșul la echipa greșită",
+   [
+    "notează corect",
+    "anunță arbitrul de fiecare dată când e un fault",
+    "stă la masă"
+   ],
+   "Atenția e importantă."
+  ],
+  [
+   "Ce face tușierul dacă vede un fault pe care arbitrul nu l-a văzut?",
+   "flutură stegulețul",
+   [
+    "fluieră el",
+    "dă cartonaș",
+    "nu face nimic"
+   ],
+   "Arbitrul îl vede și decide."
+  ],
+  [
+   "La o alergare, unde stă starterul și unde cronometrorul?",
+   "start / sosire",
+   [
+    "sosire / start",
+    "ambii la start",
+    "ambii la sosire"
+   ],
+   "Starterul la start, cronometrorul la sosire."
+  ],
+  [
+   "De la sosire, ce trebuie să vadă cronometrorul?",
+   "brațul starterului",
+   [
+    "doar publicul",
+    "fluierul",
+    "scorul"
+   ],
+   "Vede brațul care coboară."
+  ],
+  [
+   "Doi alergători trec linia: unul cu capul înainte, altul cu trunchiul mai devreme. Cine a câștigat?",
+   "cel cu trunchiul primul",
+   [
+    "cel cu capul primul",
+    "egalitate între ei",
+    "niciunul"
+   ],
+   "Contează trunchiul."
+  ],
+  [
+   "Ce rol ai, dacă notezi timpii la o alergare arbitrată de elevi?",
+   "scorer",
+   [
+    "starter",
+    "tușier",
+    "arbitru la start"
+   ],
+   "Un scorer notează timpii."
+  ],
+  [
+   "Echipa de arbitraj la alergare: ce rol NU e necesar?",
+   "tușierul",
+   [
+    "starterul",
+    "cronometrorul",
+    "arbitrul la sosire"
+   ],
+   "La alergare nu urmărim tușa."
+  ],
+  [
+   "La baschet, ce arată arbitrul spre masă după fault?",
+   "numărul jucătorului",
+   [
+    "numărul de puncte",
+    "culoarea echipei",
+    "timpul"
+   ],
+   "Scorerul notează faultul."
+  ],
+  [
+   "Ce face arbitrul elev dacă un coleg contestă tot timpul?",
+   "cheamă profesorul",
+   [
+    "țipă",
+    "îl lovește",
+    "pleacă acasă și lasă jocul neterminat"
+   ],
+   "Dacă cearta continuă, chemi profesorul."
+  ],
+  [
+   "Ce urmează după ce scorerul observă o greșeală de scor?",
+   "corectare la prima oprire",
+   [
+    "joc oprit imediat",
+    "nimic",
+    "meci reluat de la început, cu scor 0–0"
+   ],
+   "Arbitrul corectează la prima oprire."
+  ],
+  [
+   "Ce înseamnă „rotație” la roluri?",
+   "fiecare încearcă toate rolurile",
+   [
+    "același copil mereu",
+    "rolul se trage la sorți o singură dată",
+    "doar băieții"
+   ],
+   "Azi arbitru, data viitoare scorer."
+  ],
+  [
+   "Ce lucru e comun tuturor din echipa de arbitraj?",
+   "sunt imparțiali",
+   [
+    "țin cu gazdele",
+    "joacă și ei",
+    "dau goluri"
+   ],
+   "Nimeni nu ține cu prietenii."
+  ],
+  [
+   "Ce semnal folosesc arbitrii la sărituri?",
+   "stegulețe alb și roșu",
+   [
+    "cartonașe galbene",
+    "fluier lung",
+    "brațe încrucișate"
+   ],
+   "Alb bun, roșu greșit."
+  ],
+  [
+   "Ce greșeală se vede: „Starterul fluieră, dar nu coboară brațul.”",
+   "cronometrorul nu vede startul",
+   [
+    "e corect",
+    "trebuia să fluiere mai tare",
+    "nimic"
+   ],
+   "Cronometrorul pornește la braț."
+  ],
+  [
+   "Arbitrul arată 2 degete pentru Roșii, de 3 ori. Câte puncte au primit?",
+   "6",
+   [
+    "5",
+    "3",
+    "2"
+   ],
+   "3 × 2 = 6."
+  ],
+  [
+   "Un meci: Albaștrii 9, Roșii 10. Albaștrii fac un coș de 2. Cine conduce?",
+   "Albaștrii, 11–10",
+   [
+    "Roșii, 10–9",
+    "egal, 10–10",
+    "Roșii, 12–9"
+   ],
+   "9 + 2 = 11."
+  ],
+  [
+   "Ce face cronometrorul când jucătorul eliminat 2 minute stă pe bancă?",
+   "măsoară cele 2 minute",
+   [
+    "oprește tot meciul",
+    "adaugă puncte",
+    "nimic, uită de el"
+   ],
+   "Apoi jucătorul se poate întoarce."
+  ],
+  [
+   "Ce semnal combină starterul?",
+   "fluier și braț",
+   [
+    "steguleț și cartonaș",
+    "doar strigăt",
+    "doar lumină"
+   ],
+   "Fluieră și coboară brațul."
+  ],
+  [
+   "Ce face un arbitru imparțial când propria lui echipă de clasă joacă?",
+   "judecă la fel ambele echipe",
+   [
+    "ajută puțin echipa lui la final",
+    "nu fluieră",
+    "pleacă"
+   ],
+   "Imparțialitate."
+  ],
+  [
+   "Arbitrul ia decizia finală, chiar dacă tușierul a semnalat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tușierul semnalează; arbitrul decide."
+  ],
+  [
+   "Scorerul pornește cursa la alergare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Starterul pornește cursa."
+  ],
+  [
+   "Cine măsoară timpul unui meci de baschet?",
+   "cronometrorul",
+   [
+    "scorerul",
+    "tușierul",
+    "starterul"
+   ],
+   "Oprește și pornește ceasul."
+  ],
+  [
+   "Ce rol ai, dacă ții stegulețul lângă linia de margine?",
+   "tușier",
+   [
+    "scorer",
+    "starter",
+    "cronometror"
+   ],
+   "Tușierul stă lângă tușă."
+  ],
+  [
+   "Ce înseamnă două degete ridicate spre masă după un coș?",
+   "2 puncte",
+   [
+    "2 faulturi",
+    "2 minute",
+    "jucătorul nr. 2"
+   ],
+   "După un coș, degetele arată valoarea."
+  ],
+  [
+   "Scor 6–6 la minibaschet. Roșii: coș de 2, Albaștrii: aruncare liberă. Ce scor e?",
+   "8–7",
+   [
+    "7–8",
+    "8–8",
+    "7–7"
+   ],
+   "6 + 2 = 8, 6 + 1 = 7."
+  ],
+  [
+   "Arbitrul arată un deget, apoi încă un deget, pentru Roșii. Câte puncte au primit?",
+   "2",
+   [
+    "1",
+    "11",
+    "3"
+   ],
+   "1 + 1 = 2."
+  ],
+  [
+   "Un jucător de handbal e eliminat la minutul 15. La ce minut revine?",
+   "17",
+   [
+    "13",
+    "25",
+    "16"
+   ],
+   "15 + 2 = 17."
+  ],
+  [
+   "Doi colegi aleargă. Cronometrorul pornește ceasul la sunet. Timpii vor fi...",
+   "mai mici decât cei reali",
+   [
+    "mai mari decât cei reali",
+    "exacți",
+    "dublați"
+   ],
+   "Ceasul pornește prea târziu."
+  ],
+  [
+   "Care rol nu e la un meci de baschet?",
+   "starterul",
+   [
+    "scorerul",
+    "cronometrorul",
+    "arbitrul"
+   ],
+   "Starterul e la alergări."
+  ],
+  [
+   "Care rol e și la alergare, și la baschet?",
+   "cronometrorul",
+   [
+    "tușierul",
+    "starterul",
+    "portarul"
+   ],
+   "Timpul se măsoară la ambele."
+  ],
+  [
+   "Un spectator strigă la arbitru. Ce face arbitrul?",
+   "rămâne calm și continuă",
+   [
+    "țipă înapoi",
+    "oprește tot meciul și pleacă",
+    "pleacă"
+   ],
+   "Rămâne calm."
+  ],
+  [
+   "Scorerul uită să noteze un fault. Ce poate urma?",
+   "un jucător rămâne în joc cu 5 faulturi",
+   [
+    "nimic, nu contează",
+    "scorul crește",
+    "meciul se oprește și se reia de la început"
+   ],
+   "Atenția scorerului e importantă."
+  ],
+  [
+   "Ce semnal combină arbitrul de baschet după un fault?",
+   "fluier, pumn ridicat, număr",
+   [
+    "doar strigăt",
+    "steguleț și cartonaș",
+    "doar fluier lung, fără niciun semn"
+   ],
+   "Fluier, semn, apoi numărul jucătorului."
+  ],
+  [
+   "De ce stă cronometrorul la sosire, nu la start?",
+   "vede și startul, și trecerea liniei",
+   [
+    "e mai cald acolo",
+    "e mai aproape de publicul din tribună",
+    "nu contează"
+   ],
+   "De acolo vede brațul și linia."
+  ],
+  [
+   "Ce face starterul dacă un alergător se mișcă la „Gata”?",
+   "așteaptă și reia comenzile",
+   [
+    "dă semnalul oricum, fără să aștepte",
+    "descalifică pe toți",
+    "pleacă"
+   ],
+   "Nu dă semnalul cât cineva nu e gata."
+  ],
+  [
+   "Ce semn face un arbitru de fotbal pentru avantaj?",
+   "brațele înainte",
+   [
+    "pumnul ridicat",
+    "două degete",
+    "steguleț alb"
+   ],
+   "Brațele întinse înainte."
+  ],
+  [
+   "Ce face arbitrul dacă scorerul îi spune că un jucător are 5 faulturi?",
+   "îl scoate din joc",
+   [
+    "îi dă un punct",
+    "nimic",
+    "îi dă cartonaș verde"
+   ],
+   "Intră un coechipier."
+  ],
+  [
+   "Un alergător pleacă înaintea semnalului de 2 ori. Ce i se spune de fiecare dată?",
+   "start greșit",
+   [
+    "sosire",
+    "avantaj",
+    "fault tehnic"
+   ],
+   "Starterul oprește și reia cursa."
+  ]
+ ]
+}

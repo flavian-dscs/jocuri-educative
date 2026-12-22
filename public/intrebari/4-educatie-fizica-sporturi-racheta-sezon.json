@@ -1,0 +1,1668 @@
+{
+ "id": "4-educatie-fizica-sporturi-racheta-sezon",
+ "titlu": "Badminton, tenis, tenis de masă și sporturile de sezon",
+ "clasa": 4,
+ "materie": "educatie-fizica",
+ "usor": [
+  [
+   "La câte puncte se câștigă un set la badminton?",
+   "21",
+   [
+    "11",
+    "15",
+    "30"
+   ],
+   "Setul la badminton: 21 de puncte."
+  ],
+  [
+   "La câte puncte se câștigă un set la tenisul de masă?",
+   "11",
+   [
+    "21",
+    "6",
+    "15"
+   ],
+   "Setul la tenisul de masă: 11 puncte."
+  ],
+  [
+   "Ce lovim la badminton?",
+   "fluturașul",
+   [
+    "mingea de oină",
+    "pucul",
+    "mingea de baschet"
+   ],
+   "La badminton lovim fluturașul."
+  ],
+  [
+   "Racheta o ținem ca la o...",
+   "strângere de mână",
+   [
+    "aruncare de minge",
+    "ținere de creion",
+    "apucare de băț"
+   ],
+   "Ferm, dar fără să strângem tare."
+  ],
+  [
+   "Mingea vine în partea opusă mâinii cu racheta. Ce lovitură faci?",
+   "de stânga",
+   [
+    "de dreapta",
+    "serviciu",
+    "voleu"
+   ],
+   "Partea opusă: lovitura de stânga."
+  ],
+  [
+   "Mingea vine în partea mâinii cu racheta. Ce lovitură faci?",
+   "de dreapta",
+   [
+    "de stânga",
+    "serviciu",
+    "plug"
+   ],
+   "Partea mâinii cu racheta: de dreapta."
+  ],
+  [
+   "În poziția de așteptare, genunchii sunt...",
+   "ușor îndoiți",
+   [
+    "întinși",
+    "pe sol",
+    "lipiți de piept"
+   ],
+   "Genunchii ușor îndoiți, racheta în față."
+  ],
+  [
+   "La schi, sanie și patinaj purtăm...",
+   "cască",
+   [
+    "pălărie",
+    "căciulă de baie",
+    "nimic pe cap"
+   ],
+   "Iarna purtăm cască."
+  ],
+  [
+   "Intrăm pe gheața lacurilor?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe gheața lacurilor nu intrăm niciodată."
+  ],
+  [
+   "În apă intrăm doar unde e...",
+   "salvamar",
+   [
+    "multă lume",
+    "adânc",
+    "noapte"
+   ],
+   "Doar unde e salvamar, cu un adult."
+  ],
+  [
+   "Scorul la tenis începe cu 0, apoi...",
+   "15",
+   [
+    "1",
+    "10",
+    "5"
+   ],
+   "0, 15, 30, 40, ghem."
+  ],
+  [
+   "După 30, la tenis, urmează...",
+   "40",
+   [
+    "45",
+    "35",
+    "50"
+   ],
+   "0, 15, 30, 40."
+  ],
+  [
+   "40–40 la tenis se numește...",
+   "egalitate",
+   [
+    "avantaj",
+    "ghem",
+    "set"
+   ],
+   "Patruzeci la patruzeci: egalitate."
+  ],
+  [
+   "La tenis, setul îl câștigă cine ajunge primul la...",
+   "6 ghemuri",
+   [
+    "11 ghemuri",
+    "21 ghemuri",
+    "3 ghemuri"
+   ],
+   "Șase ghemuri, cu două diferență."
+  ],
+  [
+   "La tenis, la serviciu ai câte încercări?",
+   "2",
+   [
+    "1",
+    "3",
+    "5"
+   ],
+   "Două încercări."
+  ],
+  [
+   "Două servicii greșite la tenis se numesc...",
+   "dublă greșeală",
+   [
+    "voleu",
+    "egalitate",
+    "ghem"
+   ],
+   "Dubla greșeală pierde punctul."
+  ],
+  [
+   "Lovitura din zbor la tenis se numește...",
+   "voleu",
+   [
+    "serviciu",
+    "plug",
+    "eseu"
+   ],
+   "Voleul, mai ales lângă fileu."
+  ],
+  [
+   "Copiii încep tenisul cu...",
+   "minitenisul",
+   [
+    "tenisul de masă",
+    "badmintonul",
+    "șahul"
+   ],
+   "Teren mai mic, mingi mai moi."
+  ],
+  [
+   "Fluturașul căzut pe linie este...",
+   "bun",
+   [
+    "afară",
+    "greșeală",
+    "anulat"
+   ],
+   "Pe linie e bun."
+  ],
+  [
+   "Serviciul la badminton se face...",
+   "de jos",
+   [
+    "de sus, cu săritură",
+    "cu piciorul",
+    "din zbor"
+   ],
+   "De jos, în diagonală."
+  ],
+  [
+   "La tenisul de masă, mâna liberă atinge masa?",
+   "nu",
+   [
+    "da"
+   ],
+   "E greșeală."
+  ],
+  [
+   "La schi, cine are prioritate?",
+   "cel din față",
+   [
+    "cel din spate",
+    "cel mai rapid",
+    "cel mai mare"
+   ],
+   "Cel din față are prioritate."
+  ],
+  [
+   "Unde ne oprim pe pârtie?",
+   "pe margine",
+   [
+    "în mijloc",
+    "după o curbă",
+    "sub teleschi"
+   ],
+   "Pe marginea pârtiei, unde ne văd ceilalți."
+  ],
+  [
+   "Cum frânăm la schi, pentru început?",
+   "cu plugul",
+   [
+    "cu mâinile",
+    "cu capul",
+    "cu bețele în zăpadă"
+   ],
+   "Plugul: vârfuri apropiate, cozi depărtate."
+  ],
+  [
+   "La plug, vârfurile schiurilor sunt...",
+   "apropiate",
+   [
+    "depărtate",
+    "încrucișate",
+    "ridicate"
+   ],
+   "Vârfuri apropiate, cozi depărtate."
+  ],
+  [
+   "Pe sanie stăm...",
+   "așezați, picioarele înainte",
+   [
+    "culcați, capul înainte",
+    "în picioare",
+    "pe burtă, capul în față"
+   ],
+   "Niciodată cu capul înainte."
+  ],
+  [
+   "Cu ce frânăm pe sanie?",
+   "cu tălpile",
+   [
+    "cu mâinile",
+    "cu capul",
+    "cu coatele"
+   ],
+   "Frânăm cu tălpile."
+  ],
+  [
+   "Pe patinoar, toți patinează în...",
+   "aceeași direcție",
+   [
+    "direcții diferite",
+    "cerc invers",
+    "zigzag"
+   ],
+   "Toți în aceeași direcție."
+  ],
+  [
+   "Când cazi pe patine, cazi pe...",
+   "o parte",
+   [
+    "spate",
+    "cap",
+    "mâini țepene"
+   ],
+   "Îndoi genunchii, cazi pe o parte."
+  ],
+  [
+   "La piscină, înainte de apă facem...",
+   "duș",
+   [
+    "sprint",
+    "masă",
+    "somn"
+   ],
+   "Duș înainte, cască de baie."
+  ],
+  [
+   "La piscină purtăm...",
+   "cască de baie",
+   [
+    "cască de schi",
+    "pălărie",
+    "cizme"
+   ],
+   "Cască de baie."
+  ],
+  [
+   "Pe marginea piscinei, alergăm?",
+   "nu",
+   [
+    "da"
+   ],
+   "Marginea e udă și alunecoasă."
+  ],
+  [
+   "Câte procedee de înot am învățat?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "Craul, spate, bras, fluture."
+  ],
+  [
+   "Care e un procedeu de înot?",
+   "brasul",
+   [
+    "plugul",
+    "voleul",
+    "eseul"
+   ],
+   "Craul, spate, bras, fluture."
+  ],
+  [
+   "La șah, cine mută primul?",
+   "albul",
+   [
+    "negrul",
+    "cel mai mic",
+    "cel mai mare"
+   ],
+   "Albul mută primul."
+  ],
+  [
+   "Ce piesă de șah sare peste alte piese?",
+   "calul",
+   [
+    "regele",
+    "tura",
+    "nebunul"
+   ],
+   "Calul e singurul care sare."
+  ],
+  [
+   "La șah, piesa atinsă trebuie...",
+   "mutată",
+   [
+    "lăsată",
+    "schimbată",
+    "ascunsă"
+   ],
+   "Piesa atinsă se mută."
+  ],
+  [
+   "Regele atacat și fără scăpare înseamnă...",
+   "șah-mat",
+   [
+    "pat",
+    "remiză",
+    "egalitate"
+   ],
+   "Șah-matul câștigă partida."
+  ],
+  [
+   "Mingea de rugby e...",
+   "ovală",
+   [
+    "rotundă",
+    "pătrată",
+    "mică, de tenis"
+   ],
+   "Mingea de rugby e ovală."
+  ],
+  [
+   "La rugby, pasa cu mâna merge...",
+   "înapoi sau lateral",
+   [
+    "doar înainte",
+    "în sus",
+    "oricum"
+   ],
+   "Pasa înainte e greșeală."
+  ],
+  [
+   "Mingea pusă jos în terenul de țintă se numește...",
+   "eseu",
+   [
+    "gol",
+    "coș",
+    "ghem"
+   ],
+   "Eseul la rugby."
+  ],
+  [
+   "La rugby la clasă, în loc de placaj, luăm...",
+   "o panglică de la talie",
+   [
+    "mingea cu forța",
+    "tricoul",
+    "piciorul"
+   ],
+   "Jucăm fără placaje."
+  ],
+  [
+   "Pe zăpadă, soarele e puternic. Ce purtăm?",
+   "ochelari și cremă",
+   [
+    "doar tricou",
+    "nimic",
+    "căciulă de baie"
+   ],
+   "Ochelari și cremă de protecție solară."
+  ],
+  [
+   "Pe role purtăm...",
+   "protecții",
+   [
+    "papuci",
+    "sandale",
+    "cizme"
+   ],
+   "Pe role purtăm protecții."
+  ],
+  [
+   "Multe role au o frână la...",
+   "călcâi",
+   [
+    "vârf",
+    "mijlocul tălpii",
+    "cască"
+   ],
+   "Frâna e la călcâi."
+  ],
+  [
+   "La șah, tabla se așază cu pătratul alb în colțul din...",
+   "dreapta jos",
+   [
+    "stânga jos",
+    "dreapta sus",
+    "mijloc"
+   ],
+   "Pătratul alb în dreapta jos."
+  ],
+  [
+   "La final, la șah, ne...",
+   "strângem mâna",
+   [
+    "certăm",
+    "ascundem piesele",
+    "ridicăm și plecăm"
+   ],
+   "Ne strângem mâna."
+  ],
+  [
+   "Cei care așteaptă să joace stau...",
+   "în spatele liniei",
+   [
+    "lângă cel care lovește",
+    "pe teren",
+    "sub fileu"
+   ],
+   "Departe de cine lovește."
+  ],
+  [
+   "Cu ce jucăm tenis de masă?",
+   "paleta",
+   [
+    "crosa",
+    "bâta",
+    "mâna"
+   ],
+   "Paleta e pentru tenisul de masă."
+  ],
+  [
+   "Ce sport de iarnă folosește patine?",
+   "patinajul",
+   [
+    "sania",
+    "schiul",
+    "înotul"
+   ],
+   "Patinajul."
+  ],
+  [
+   "Ce sport se joacă pe o tablă cu piese?",
+   "șahul",
+   [
+    "rugbyul",
+    "tenisul",
+    "badmintonul"
+   ],
+   "Șahul."
+  ],
+  [
+   "Pe pârtie mergem cu...",
+   "un adult",
+   [
+    "prietenii mici, singuri",
+    "nimeni",
+    "animalele"
+   ],
+   "Începătorii schiază cu un instructor sau adult."
+  ],
+  [
+   "Pe ce lovim mingea la tenisul de masă?",
+   "pe masă",
+   [
+    "pe podea",
+    "pe perete",
+    "pe fileu"
+   ],
+   "Tenisul de masă se joacă pe masă."
+  ],
+  [
+   "Ce sport se joacă cu minge ovală?",
+   "rugbyul",
+   [
+    "baschetul",
+    "tenisul",
+    "handbalul"
+   ],
+   "Mingea de rugby e ovală."
+  ],
+  [
+   "Ce despart fileul?",
+   "cele două terenuri",
+   [
+    "jucătorii de public",
+    "mingea de rachetă",
+    "nimic"
+   ],
+   "Fileul desparte cele două părți."
+  ],
+  [
+   "Câte procedee de înot sunt: craul, spate, bras și...",
+   "fluture",
+   [
+    "plug",
+    "voleu",
+    "eseu"
+   ],
+   "Patru procedee."
+  ]
+ ],
+ "normal": [
+  [
+   "La badminton, fiecare schimb aduce un punct, indiferent cine a servit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare schimb aduce un punct."
+  ],
+  [
+   "Ai 7 puncte și servești la simplu la badminton. Din ce parte servești?",
+   "din stânga",
+   [
+    "din dreapta",
+    "din mijloc",
+    "din spate"
+   ],
+   "Scor impar: din stânga."
+  ],
+  [
+   "Ai 8 puncte și servești la badminton. Din ce parte?",
+   "din dreapta",
+   [
+    "din stânga",
+    "din colț",
+    "de lângă fileu"
+   ],
+   "Scor par: din dreapta."
+  ],
+  [
+   "Serviciul la badminton se face în...",
+   "diagonală",
+   [
+    "linie dreaptă",
+    "sus",
+    "spate"
+   ],
+   "De jos, în diagonală."
+  ],
+  [
+   "Când pierzi punctul la badminton?",
+   "fluturașul nu trece fileul",
+   [
+    "fluturașul cade pe linia terenului",
+    "adversarul greșește",
+    "lovești o singură dată"
+   ],
+   "Fluturașul trebuie să treacă fileul."
+  ],
+  [
+   "Atingi fileul cu racheta la badminton. Ce se întâmplă?",
+   "pierzi punctul",
+   [
+    "câștigi punctul",
+    "se repetă",
+    "nimic"
+   ],
+   "Atingerea fileului e greșeală."
+  ],
+  [
+   "Adversarul e lângă fileu. Ce lovitură alegi?",
+   "lovitura înaltă",
+   [
+    "lovitura scurtă",
+    "lovitura spre el",
+    "nicio lovitură"
+   ],
+   "Fundul terenului e liber."
+  ],
+  [
+   "Lovitura care lasă fluturașul lângă fileu se numește...",
+   "lovitura scurtă",
+   [
+    "lovitura înaltă",
+    "lovitura de atac",
+    "serviciu lung"
+   ],
+   "Lovitura scurtă cade lângă fileu."
+  ],
+  [
+   "Lovitura de sus în jos, repede, spre podea se numește...",
+   "lovitura de atac",
+   [
+    "lovitura scurtă",
+    "serviciul",
+    "lovitura înaltă"
+   ],
+   "Lovitura de atac."
+  ],
+  [
+   "Cum servești la tenisul de masă?",
+   "arunc mingea în sus și o lovesc",
+   [
+    "o lovesc direct din palma închisă",
+    "o bat întâi de masă, apoi o lovesc",
+    "o arunc la adversar"
+   ],
+   "Palma deschisă, mingea în sus, o lovești la coborâre."
+  ],
+  [
+   "La serviciul de tenis de masă, mingea sare întâi pe...",
+   "partea ta",
+   [
+    "partea adversarului",
+    "podea",
+    "fileu"
+   ],
+   "Întâi pe partea ta, apoi a adversarului."
+  ],
+  [
+   "La serviciu, mingea atinge fileul și cade corect. Ce urmează?",
+   "serviciul se repetă",
+   [
+    "primești un punct",
+    "pierzi punctul și serviciul",
+    "se termină setul"
+   ],
+   "Nu se dă punct, se repetă."
+  ],
+  [
+   "În timpul schimbului, mingea atinge fileul și cade pe masă. Este...",
+   "bună",
+   [
+    "greșeală",
+    "se repetă",
+    "afară"
+   ],
+   "În schimb, mingea e bună."
+  ],
+  [
+   "Lovești mingea înainte să sară pe masa ta. Ce se întâmplă?",
+   "pierzi punctul",
+   [
+    "câștigi punctul",
+    "se repetă",
+    "e voleu bun"
+   ],
+   "Nu lovești din zbor la tenisul de masă."
+  ],
+  [
+   "Sprijini mâna liberă pe masă. Ce se întâmplă?",
+   "pierzi punctul",
+   [
+    "câștigi punctul",
+    "e voie",
+    "se repetă"
+   ],
+   "Atingerea mesei e greșeală."
+  ],
+  [
+   "La tenisul de masă, serviciul trece după câte puncte?",
+   "2",
+   [
+    "1",
+    "5",
+    "11"
+   ],
+   "După fiecare două puncte."
+  ],
+  [
+   "La 10–10, la tenisul de masă, serviciul se schimbă după...",
+   "fiecare punct",
+   [
+    "2 puncte",
+    "5 puncte",
+    "set"
+   ],
+   "La zece egal, după fiecare punct."
+  ],
+  [
+   "Scorul e 10–10. A câștigă punctul. A câștigat setul?",
+   "nu, mai trebuie un punct",
+   [
+    "da",
+    "da, cu 11 puncte",
+    "nu, se reia setul de la zero, 0–0"
+   ],
+   "Setul se câștigă cu două puncte diferență."
+  ],
+  [
+   "La tenis ești în avantaj și câștigi punctul. Ce urmează?",
+   "iei ghemul",
+   [
+    "egalitate",
+    "pierzi ghemul",
+    "începe setul"
+   ],
+   "Avantaj + punct = ghem."
+  ],
+  [
+   "La tenis ești în avantaj și pierzi punctul. Ce urmează?",
+   "egalitate",
+   [
+    "ghem pentru tine",
+    "avantaj tu",
+    "set"
+   ],
+   "Revine egalitatea."
+  ],
+  [
+   "La tenis, 40–40. Colegul strigă că a câștigat ghemul. Are dreptate?",
+   "nu",
+   [
+    "da"
+   ],
+   "40–40 e egalitate."
+  ],
+  [
+   "De unde se face serviciul la tenis?",
+   "din spatele liniei de fund",
+   [
+    "de lângă fileu",
+    "din mijloc",
+    "din afara terenului lateral"
+   ],
+   "În careul din diagonală."
+  ],
+  [
+   "Unde se face mai ales voleul?",
+   "lângă fileu",
+   [
+    "la linia de fund",
+    "în afara terenului",
+    "în tribună"
+   ],
+   "Voleul mai ales lângă fileu."
+  ],
+  [
+   "Mingea poate sări pe partea ta la tenis de câte ori?",
+   "cel mult o dată",
+   [
+    "de două ori",
+    "de trei ori",
+    "niciodată"
+   ],
+   "Cel mult o dată."
+  ],
+  [
+   "Un schior mai lent coboară în fața ta. Ce faci?",
+   "îl ocolesc de la distanță",
+   [
+    "îl împing",
+    "strig să se dea la o parte",
+    "trec lipit de el"
+   ],
+   "Cel din față are prioritate."
+  ],
+  [
+   "Cum stai pe schiuri?",
+   "genunchi îndoiți, greutatea în față",
+   [
+    "drept, cu greutatea pe spate",
+    "pe vârfuri",
+    "ghemuit pe cozile schiurilor, cu mâinile jos"
+   ],
+   "Greutatea în față."
+  ],
+  [
+   "Pe unde urcăm pe pârtie?",
+   "pe margine",
+   [
+    "prin mijloc",
+    "pe sub teleschi",
+    "pe unde coboară alții"
+   ],
+   "Urcăm tot pe margine."
+  ],
+  [
+   "Pe ce pârtii schiază începătorii?",
+   "ușoare",
+   [
+    "foarte grele",
+    "închise",
+    "fără zăpadă"
+   ],
+   "Pe pârtii ușoare, cu instructor."
+  ],
+  [
+   "După oprirea saniei, ce faci?",
+   "mă ridic și urc pe margine",
+   [
+    "rămân în mijloc",
+    "mă întind pe zăpadă",
+    "urc prin mijloc"
+   ],
+   "Ne ridicăm repede."
+  ],
+  [
+   "Cum te ridici după o cădere pe patine?",
+   "genunchi, un picior, apoi altul",
+   [
+    "dintr-o săritură, pe ambele patine",
+    "pe mâini țepene",
+    "pe spate"
+   ],
+   "Întâi în genunchi, apoi pe rând picioarele."
+  ],
+  [
+   "Ce greșeală faci căzând pe patine?",
+   "cad pe spate cu brațe țepene",
+   [
+    "îndoi genunchii",
+    "cad pe o parte",
+    "mă ridic încet, întâi în genunchi"
+   ],
+   "Brațele țepene sau căderea pe spate pot răni."
+  ],
+  [
+   "Cum respiri la înot?",
+   "expir în apă, inspir pe gură",
+   [
+    "țin aerul în piept tot timpul",
+    "inspir în apă",
+    "respir doar pe nas, cu fața în apă"
+   ],
+   "Expirăm în apă."
+  ],
+  [
+   "Ce NU e procedeu de înot?",
+   "plugul",
+   [
+    "craul",
+    "brasul",
+    "fluturele"
+   ],
+   "Plugul e frânarea la schi."
+  ],
+  [
+   "La piscină, împingem pe cineva în apă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu împingem pe nimeni."
+  ],
+  [
+   "Regele tău e atacat și nu are scăpare. Cum se numește?",
+   "șah-mat",
+   [
+    "pat",
+    "remiză",
+    "rocadă"
+   ],
+   "Nu mai poate scăpa: șah-mat."
+  ],
+  [
+   "Nu ai nicio mutare, dar regele nu e atacat. Cum se numește?",
+   "pat",
+   [
+    "șah-mat",
+    "șah",
+    "victorie"
+   ],
+   "Pat: partidă egală."
+  ],
+  [
+   "Ce înseamnă remiză la șah?",
+   "partidă egală",
+   [
+    "victorie a albului",
+    "victorie a negrului",
+    "mutare greșită"
+   ],
+   "Remiza: egalitate."
+  ],
+  [
+   "Când regele e atacat, se spune...",
+   "șah",
+   [
+    "mat",
+    "pat",
+    "remiză"
+   ],
+   "Se spune șah, iar regele trebuie scos din atac."
+  ],
+  [
+   "La rugby, cum înaintezi, dacă pasa nu merge înainte?",
+   "alerg cu mingea",
+   [
+    "arunc înainte",
+    "lovesc cu mâna",
+    "mă opresc"
+   ],
+   "Înaintăm alergând."
+  ],
+  [
+   "Scapi mingea înainte la rugby. Ce urmează?",
+   "mingea trece la adversari",
+   [
+    "primești un eseu pentru echipa ta",
+    "se reia",
+    "nimic"
+   ],
+   "Scăparea înainte e greșeală."
+  ],
+  [
+   "De ce sunt importante regulile la schi, unde nu e arbitru?",
+   "fiecare le respectă singur",
+   [
+    "nu sunt importante",
+    "le controlează poliția",
+    "doar pentru concurs"
+   ],
+   "Ne feresc de ciocniri."
+  ],
+  [
+   "Ce încălzim înainte de sporturile cu racheta?",
+   "încheieturile, umerii",
+   [
+    "urechile",
+    "nasul",
+    "doar ochii și sprâncenele"
+   ],
+   "Încheieturile, umerii, gleznele."
+  ],
+  [
+   "Badmintonul se câștigă din câte seturi?",
+   "2 seturi câștigate",
+   [
+    "un singur set de 21",
+    "5 seturi",
+    "10 seturi"
+   ],
+   "Meciul îl câștigă cine ia două seturi."
+  ],
+  [
+   "La badminton, setul poate merge cel mult până la...",
+   "30",
+   [
+    "21",
+    "25",
+    "40"
+   ],
+   "Cel mult până la 30."
+  ],
+  [
+   "La badminton, lovești fluturașul de două ori. Ce se întâmplă?",
+   "pierzi punctul",
+   [
+    "câștigi",
+    "se repetă",
+    "e voie"
+   ],
+   "Lovitura dublă e greșeală."
+  ],
+  [
+   "Pe gheața unui lac înghețat ne dăm cu patinele.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe gheața lacurilor nu intrăm niciodată."
+  ],
+  [
+   "Unde ne oprim la sanie?",
+   "pe marginea pantei",
+   [
+    "în mijlocul pantei",
+    "sub altă sanie",
+    "pe drum"
+   ],
+   "Apoi urcăm pe margine."
+  ],
+  [
+   "Ce lovitură trimite fluturașul în fundul terenului?",
+   "lovitura înaltă",
+   [
+    "lovitura scurtă",
+    "lovitura de atac",
+    "serviciul scurt"
+   ],
+   "Lovitura înaltă."
+  ],
+  [
+   "La tenis, după egalitate, cine câștigă punctul are...",
+   "avantaj",
+   [
+    "ghemul",
+    "setul",
+    "un 50"
+   ],
+   "Avantaj, apoi ghem."
+  ],
+  [
+   "Ce faci cu mâna liberă la tenisul de masă?",
+   "o țin departe de masă",
+   [
+    "o sprijin pe masă",
+    "țin masa",
+    "lovesc mingea"
+   ],
+   "Mâna liberă nu atinge masa."
+  ],
+  [
+   "Masa se mișcă în timpul jocului?",
+   "nu",
+   [
+    "da"
+   ],
+   "Masa nu se mișcă."
+  ],
+  [
+   "La tenis, mingea sare de două ori pe partea ta. Ce se întâmplă?",
+   "pierzi punctul",
+   [
+    "câștigi",
+    "se repetă",
+    "e voleu"
+   ],
+   "Poate sări cel mult o dată."
+  ],
+  [
+   "Cine are prioritate pe patinoar?",
+   "toți, în aceeași direcție",
+   [
+    "cel mai rapid",
+    "cel care vine din față",
+    "nimeni"
+   ],
+   "Toți patinează în aceeași direcție."
+  ],
+  [
+   "Ce faci la piscină pe margine?",
+   "merg încet",
+   [
+    "alerg",
+    "împing colegii",
+    "sar pe margine"
+   ],
+   "Marginea e udă și alunecoasă."
+  ],
+  [
+   "Cum se numește pasa care merge înapoi la rugby?",
+   "pasă corectă",
+   [
+    "greșeală",
+    "eseu",
+    "placaj"
+   ],
+   "Pasa înapoi sau lateral e corectă."
+  ],
+  [
+   "Ce sport cere ochelari de soare și cremă iarna?",
+   "schiul",
+   [
+    "înotul în bazin",
+    "șahul",
+    "tenisul de masă"
+   ],
+   "Soarele reflectat de zăpadă."
+  ]
+ ],
+ "greu": [
+  [
+   "Badminton: ai 12 puncte, servești la simplu. Din ce parte?",
+   "din dreapta",
+   [
+    "din stânga",
+    "din mijloc",
+    "de la fileu"
+   ],
+   "12 e par: din dreapta."
+  ],
+  [
+   "Badminton: ai 0 puncte, servești. Din ce parte?",
+   "din dreapta",
+   [
+    "din stânga",
+    "din spate",
+    "din colț, oriunde"
+   ],
+   "0 e par: din dreapta."
+  ],
+  [
+   "Badminton: scor 20–20. Cum se câștigă setul?",
+   "cu 2 puncte diferență",
+   [
+    "la 21, oricum",
+    "la primul punct",
+    "la 25 fix"
+   ],
+   "Cu două puncte diferență, cel mult până la 30."
+  ],
+  [
+   "Badminton: scor 29–29. Ce scor câștigă setul?",
+   "30–29",
+   [
+    "31–29",
+    "29–28",
+    "21–20"
+   ],
+   "Cel mult până la 30."
+  ],
+  [
+   "Tenis de masă: scor 11–9. S-a terminat setul?",
+   "da",
+   [
+    "nu, mai trebuie",
+    "nu, e egal",
+    "nu, la 21"
+   ],
+   "11, cu două diferență."
+  ],
+  [
+   "Tenis de masă: scor 11–10. S-a terminat setul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mai trebuie un punct: diferență de 2."
+  ],
+  [
+   "Tenis de masă: scor 12–10. Cine a câștigat?",
+   "cel cu 12",
+   [
+    "cel cu 10",
+    "nimeni încă",
+    "e remiză"
+   ],
+   "12–10: două puncte diferență."
+  ],
+  [
+   "Tenis: scor 30–15 și câștigi punctul. Care e scorul nou?",
+   "40–15",
+   [
+    "45–15",
+    "30–30",
+    "ghem"
+   ],
+   "30 → 40."
+  ],
+  [
+   "Tenis: scor 40–30 și câștigi punctul. Ce urmează?",
+   "iei ghemul",
+   [
+    "egalitate",
+    "avantaj",
+    "50–30"
+   ],
+   "De la 40, următorul punct e ghemul."
+  ],
+  [
+   "Tenis: scor 40–30 și pierzi punctul. Ce urmează?",
+   "egalitate",
+   [
+    "ghem pentru tine",
+    "avantaj tu",
+    "40–40 nu există"
+   ],
+   "40–40 e egalitate."
+  ],
+  [
+   "Tenis: ghemuri 5–4 și câștigi ghemul. Ce se întâmplă?",
+   "câștigi setul, 6–4",
+   [
+    "mai trebuie 2 ghemuri",
+    "e egalitate",
+    "pierzi setul"
+   ],
+   "6 ghemuri, cu două diferență."
+  ],
+  [
+   "Tenis: ghemuri 6–5. S-a terminat setul?",
+   "nu, trebuie 2 diferență",
+   [
+    "da",
+    "da, la 6 ghemuri e gata",
+    "nu, se reia setul de la 0"
+   ],
+   "Șase ghemuri cu două diferență."
+  ],
+  [
+   "Tenis: greșești primul serviciu. Ce faci?",
+   "mai am o încercare",
+   [
+    "pierd punctul",
+    "pierd ghemul",
+    "schimb racheta"
+   ],
+   "Ai două încercări."
+  ],
+  [
+   "Ce e comun badmintonului și tenisului de masă?",
+   "setul se câștigă cu 2 diferență",
+   [
+    "setul la 11",
+    "setul la 21",
+    "6 ghemuri câștigate cu două diferență"
+   ],
+   "Ambele cer două puncte diferență."
+  ],
+  [
+   "Care e diferența dintre tenisul de masă și tenis la lovitură?",
+   "la tenis e voie din zbor",
+   [
+    "la masă e voie din zbor",
+    "nicio diferență",
+    "la tenis e interzis voleul"
+   ],
+   "La tenis există voleu."
+  ],
+  [
+   "Care e capcana: mingea atinge fileul la serviciu vs. în schimb (tenis de masă)?",
+   "serviciu: se repetă; schimb: bună",
+   [
+    "ambele se repetă",
+    "ambele greșeală",
+    "serviciu: bună"
+   ],
+   "Regulă diferită."
+  ],
+  [
+   "Ce lovitură alegi la badminton dacă adversarul e în fundul terenului?",
+   "lovitura scurtă",
+   [
+    "lovitura înaltă",
+    "serviciul",
+    "voleul"
+   ],
+   "Lângă fileu e liber."
+  ],
+  [
+   "Ce greșeală face Ana: „Mă opresc în mijlocul pârtiei să mă odihnesc.”",
+   "ne oprim pe margine",
+   [
+    "nicio greșeală",
+    "trebuia să se întindă",
+    "trebuia să urce"
+   ],
+   "Pe margine ne văd ceilalți."
+  ],
+  [
+   "Ce greșeală e pe sanie: „Cobor culcat, cu capul înainte.”",
+   "stăm așezați, picioarele înainte",
+   [
+    "nicio greșeală, așa e mai rapid",
+    "trebuia mai repede",
+    "trebuia în picioare"
+   ],
+   "Niciodată cu capul înainte."
+  ],
+  [
+   "Ce faci dacă cineva coboară sania lângă tine?",
+   "mă feresc și urc pe margine",
+   [
+    "stau în calea lui",
+    "urc prin mijloc",
+    "mă întind"
+   ],
+   "Urcăm pe marginea pantei."
+  ],
+  [
+   "Care e ordinea ridicării pe patine?",
+   "genunchi, un picior, celălalt",
+   [
+    "ambele deodată, sărind",
+    "pe spate, apoi sus",
+    "pe mâini țepene"
+   ],
+   "Întâi în genunchi."
+  ],
+  [
+   "Ce piesă de șah e singura care sare?",
+   "calul",
+   [
+    "tura",
+    "regina",
+    "pionul"
+   ],
+   "Calul sare peste piese."
+  ],
+  [
+   "Ce greșeală e la șah: „Ating o piesă, apoi mut alta.”",
+   "piesa atinsă se mută",
+   [
+    "nicio greșeală",
+    "trebuia doi pași",
+    "trebuia să strig"
+   ],
+   "Piesa atinsă trebuie mutată."
+  ],
+  [
+   "Care e diferența dintre șah-mat și pat?",
+   "mat: rege atacat fără scăpare",
+   [
+    "pat: rege atacat",
+    "sunt la fel",
+    "mat: remiză, nimeni nu câștigă"
+   ],
+   "Pat: nu poți muta, dar nu ești atacat."
+  ],
+  [
+   "Cine câștigă la pat?",
+   "nimeni, e remiză",
+   [
+    "albul",
+    "negrul",
+    "cel cu mai multe piese"
+   ],
+   "Pat = remiză."
+  ],
+  [
+   "Ce greșeală e la rugby: „Pasez mingea înainte, spre coleg.”",
+   "pasa merge înapoi sau lateral",
+   [
+    "nicio greșeală",
+    "trebuia mai tare",
+    "trebuia cu piciorul, ca la fotbal"
+   ],
+   "Pasa înainte e greșeală."
+  ],
+  [
+   "De ce jucăm rugby cu panglici la clasă?",
+   "ca să nu ne lovim",
+   [
+    "ca să fie colorat",
+    "ca să alergăm mai puțin",
+    "e regulă profesionistă"
+   ],
+   "Fără placaje."
+  ],
+  [
+   "Ce sport cere cască de baie?",
+   "înotul",
+   [
+    "schiul",
+    "sania",
+    "patinajul"
+   ],
+   "La piscină: cască de baie."
+  ],
+  [
+   "Ce sport cere cască de protecție?",
+   "sania",
+   [
+    "înotul",
+    "șahul",
+    "tenisul de masă"
+   ],
+   "Iarna: cască la schi, sanie, patinaj."
+  ],
+  [
+   "Care cuvânt nu se potrivește la sporturile cu racheta?",
+   "plugul",
+   [
+    "fileul",
+    "serviciul",
+    "setul"
+   ],
+   "Plugul e la schi."
+  ],
+  [
+   "Care cuvânt nu se potrivește la sporturile de iarnă?",
+   "brasul",
+   [
+    "schiul",
+    "sania",
+    "patinajul"
+   ],
+   "Brasul e la înot."
+  ],
+  [
+   "Care cuvânt nu se potrivește la tenis?",
+   "eseu",
+   [
+    "ghem",
+    "avantaj",
+    "voleu"
+   ],
+   "Eseul e la rugby."
+  ],
+  [
+   "Câte puncte are un jucător de badminton care a câștigat 5 schimburi la serviciul lui și 4 la serviciul adversarului?",
+   "9",
+   [
+    "5",
+    "4",
+    "1"
+   ],
+   "Fiecare schimb aduce un punct: 5 + 4 = 9."
+  ],
+  [
+   "Badminton: ai 9 puncte. Din ce parte servești?",
+   "stânga",
+   [
+    "dreapta",
+    "mijloc",
+    "spate"
+   ],
+   "9 e impar: din stânga."
+  ],
+  [
+   "Tenis de masă: A a servit 2 puncte. Cine servește acum?",
+   "B",
+   [
+    "A",
+    "arbitrul",
+    "amândoi"
+   ],
+   "Serviciul trece după fiecare două puncte."
+  ],
+  [
+   "La câte ghemuri câștigate (cu 2 diferență) se ia setul la tenis?",
+   "6",
+   [
+    "11",
+    "21",
+    "4"
+   ],
+   "Șase ghemuri."
+  ],
+  [
+   "Ce schimbă minitenisul pentru copii?",
+   "teren mic, mingi moi",
+   [
+    "reguli fără scor",
+    "rachete mai lungi",
+    "mingi grele"
+   ],
+   "Teren mai mic, rachete scurte, mingi moi."
+  ],
+  [
+   "Ce faci dacă nu e salvamar la lac?",
+   "nu intru în apă",
+   [
+    "intru oricum",
+    "intru la mal, singur",
+    "înot repede"
+   ],
+   "Doar unde e salvamar."
+  ],
+  [
+   "Ce faci la final de partidă la tenisul de masă?",
+   "strâng mâna adversarului",
+   [
+    "plec repede",
+    "arunc racheta",
+    "mă cert cu arbitrul pentru scor"
+   ],
+   "Fair-play."
+  ],
+  [
+   "La turneul clasei, cine ține scorul?",
+   "un coleg",
+   [
+    "jucătorii, strigând",
+    "nimeni",
+    "publicul"
+   ],
+   "Un coleg ține scorul."
+  ],
+  [
+   "Iarna, care plan e corect?",
+   "sanie cu cască și familia",
+   [
+    "sanie pe stradă, singur",
+    "gheața lacului",
+    "schi fără cască"
+   ],
+   "Sporturile de iarnă cu un adult."
+  ],
+  [
+   "Craul și spate sunt procedee de înot.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Patru procedee: craul, spate, bras, fluture."
+  ],
+  [
+   "La tenisul de masă se poate juca voleu.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mingea trebuie să sară o dată pe partea ta."
+  ],
+  [
+   "Ce faci cu bețele de schi când stai pe margine?",
+   "le țin lângă mine",
+   [
+    "le arunc",
+    "le las pe pârtie",
+    "le înfig în mijloc"
+   ],
+   "Nu încurcăm pe ceilalți."
+  ],
+  [
+   "Tenis: 15–30 și câștigi punctul. Ce scor e?",
+   "30–30",
+   [
+    "40–30",
+    "15–40",
+    "20–30"
+   ],
+   "15 → 30."
+  ],
+  [
+   "Tenis: egalitate, apoi tu câștigi 2 puncte la rând. Ce iei?",
+   "ghemul",
+   [
+    "setul",
+    "avantajul",
+    "nimic"
+   ],
+   "Avantaj, apoi ghem."
+  ],
+  [
+   "Badminton: scor 21–20. S-a terminat setul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Trebuie două puncte diferență."
+  ],
+  [
+   "Tenis de masă: 3 puncte jucate. Cine a servit al treilea punct, dacă A a început?",
+   "B",
+   [
+    "A",
+    "arbitrul",
+    "nimeni"
+   ],
+   "A servește 2 puncte, apoi B."
+  ],
+  [
+   "Badminton: 15–14 pentru tine, servești. Din ce parte?",
+   "stânga",
+   [
+    "dreapta",
+    "mijloc",
+    "spate"
+   ],
+   "15 e impar: din stânga."
+  ],
+  [
+   "Badminton: adversarul are 6, tu 5, servește el. Din ce parte servește?",
+   "dreapta",
+   [
+    "stânga",
+    "mijloc",
+    "spate"
+   ],
+   "Scorul lui e 6, par: din dreapta."
+  ],
+  [
+   "Șah: regele e atacat, dar poate fugi. Ce se spune?",
+   "șah",
+   [
+    "mat",
+    "pat",
+    "remiză"
+   ],
+   "Se spune șah."
+  ],
+  [
+   "Rugby: mingea e pusă jos în terenul de țintă advers. Ce s-a marcat?",
+   "eseu",
+   [
+    "gol",
+    "coș",
+    "ghem"
+   ],
+   "Eseul."
+  ],
+  [
+   "Câte procedee de înot nu au „spate” în nume?",
+   "3",
+   [
+    "4",
+    "2",
+    "1"
+   ],
+   "Craul, bras, fluture."
+  ],
+  [
+   "Ce sport are serviciul cu mingea aruncată din palmă în sus?",
+   "tenisul de masă",
+   [
+    "badmintonul",
+    "rugbyul",
+    "șahul"
+   ],
+   "Palma deschisă, mingea în sus."
+  ],
+  [
+   "Care e regula comună sporturilor de iarnă din lecție?",
+   "cască și un adult",
+   [
+    "fără echipament",
+    "singur, oriunde",
+    "pe gheața lacurilor"
+   ],
+   "Iarna purtăm cască, cu un adult."
+  ],
+  [
+   "Ce piesă trebuie scoasă din atac la șah?",
+   "regele",
+   [
+    "calul",
+    "pionul",
+    "tura"
+   ],
+   "Când regele e atacat, se spune șah."
+  ]
+ ]
+}

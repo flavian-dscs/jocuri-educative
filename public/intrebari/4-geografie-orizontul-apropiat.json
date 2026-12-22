@@ -1,0 +1,1604 @@
+{
+ "id": "4-geografie-orizontul-apropiat",
+ "titlu": "Clasa, școala, cartierul, localitatea. Orientarea și distanțele în jurul nostru",
+ "clasa": 4,
+ "materie": "geografie",
+ "usor": [
+  [
+   "Locurile pe care le vedem și le străbatem zilnic formează...",
+   "orizontul apropiat",
+   [
+    "harta lumii",
+    "continentul",
+    "oceanul"
+   ],
+   "Clasa, școala, cartierul, localitatea."
+  ],
+  [
+   "Linia unde cerul pare că atinge pământul se numește...",
+   "linia orizontului",
+   [
+    "linia de start",
+    "ecuatorul",
+    "malul"
+   ],
+   "Linia orizontului."
+  ],
+  [
+   "Care e cel mai mic „cerc” al orizontului apropiat?",
+   "clasa",
+   [
+    "școala",
+    "cartierul",
+    "localitatea"
+   ],
+   "Clasa e în școală."
+  ],
+  [
+   "Clasa se află în...",
+   "școală",
+   [
+    "bibliotecă",
+    "parc",
+    "cancelarie"
+   ],
+   "Clasa e o încăpere a școlii."
+  ],
+  [
+   "Încăperea din școală unde se adună profesorii este...",
+   "cancelaria",
+   [
+    "biblioteca",
+    "sala de sport",
+    "cabinetul medical"
+   ],
+   "Profesorii se adună în cancelarie."
+  ],
+  [
+   "Unde împrumutăm cărți la școală?",
+   "la bibliotecă",
+   [
+    "la cancelarie",
+    "în sala de sport",
+    "în curte"
+   ],
+   "Biblioteca."
+  ],
+  [
+   "Unde facem mișcare la școală?",
+   "în sala de sport",
+   [
+    "în bibliotecă",
+    "în cancelarie",
+    "la cabinetul medical"
+   ],
+   "Sala de sport."
+  ],
+  [
+   "Unde mergem la școală când ne doare ceva?",
+   "la cabinetul medical",
+   [
+    "la bibliotecă",
+    "la sala de sport",
+    "în curte"
+   ],
+   "Cabinetul medical."
+  ],
+  [
+   "O parte a unui oraș, cu străzi, blocuri și parcuri, se numește...",
+   "cartier",
+   [
+    "sat",
+    "județ",
+    "țară"
+   ],
+   "Cartierul."
+  ],
+  [
+   "Satul are...",
+   "ulițe, case cu curți, grădini",
+   [
+    "blocuri foarte înalte și metrou",
+    "aeroport mare",
+    "doar fabrici"
+   ],
+   "Și câmpuri în jur."
+  ],
+  [
+   "Satul sau orașul în care locuim este...",
+   "localitatea",
+   [
+    "județul",
+    "țara",
+    "cartierul"
+   ],
+   "Fiecare localitate are un nume."
+  ],
+  [
+   "Localitatea se află într-un...",
+   "județ",
+   [
+    "cartier",
+    "bloc",
+    "apartament"
+   ],
+   "Localitatea e într-un județ."
+  ],
+  [
+   "Un oraș are mai multe...",
+   "cartiere",
+   [
+    "județe",
+    "țări",
+    "continente"
+   ],
+   "Orașul are cartiere."
+  ],
+  [
+   "Ce face parte din adresă?",
+   "strada și numărul",
+   [
+    "culoarea casei",
+    "numele câinelui",
+    "înălțimea blocului"
+   ],
+   "Localitatea, strada, numărul."
+  ],
+  [
+   "Ce NU face parte din adresă?",
+   "culoarea casei",
+   [
+    "strada",
+    "numărul",
+    "localitatea"
+   ],
+   "Casa se poate vopsi oricând."
+  ],
+  [
+   "La bloc, adresa mai are...",
+   "blocul, scara, apartamentul",
+   [
+    "culoarea ușii de la intrare",
+    "numele tuturor vecinilor de pe scară",
+    "numărul de ferestre"
+   ],
+   "Blocul, scara, apartamentul."
+  ],
+  [
+   "Un obiect ușor de recunoscut, care nu se mută, este un...",
+   "reper",
+   [
+    "traseu",
+    "plan",
+    "punct cardinal"
+   ],
+   "Reperul."
+  ],
+  [
+   "Care e un reper bun?",
+   "fântâna",
+   [
+    "o mașină parcată",
+    "un câine",
+    "un nor"
+   ],
+   "Reperul nu se mută."
+  ],
+  [
+   "Care NU e un reper bun?",
+   "o mașină parcată",
+   [
+    "podul",
+    "un copac mare",
+    "primăria"
+   ],
+   "Mașina pleacă."
+  ],
+  [
+   "Drumul de la un loc la altul se numește...",
+   "traseu",
+   [
+    "reper",
+    "adresă",
+    "orizont"
+   ],
+   "Traseul."
+  ],
+  [
+   "Câte puncte cardinale sunt?",
+   "4",
+   [
+    "2",
+    "8",
+    "6"
+   ],
+   "Nord, sud, est, vest."
+  ],
+  [
+   "Care e un punct cardinal?",
+   "nordul",
+   [
+    "stânga",
+    "dreapta",
+    "sus"
+   ],
+   "Nord, sud, est, vest."
+  ],
+  [
+   "Care e un punct intermediar?",
+   "nord-est",
+   [
+    "nord",
+    "sud",
+    "vest"
+   ],
+   "Între punctele cardinale."
+  ],
+  [
+   "Pe plan, nordul este...",
+   "sus",
+   [
+    "jos",
+    "în stânga",
+    "în dreapta"
+   ],
+   "Nordul e sus."
+  ],
+  [
+   "Pe plan, sudul este...",
+   "jos",
+   [
+    "sus",
+    "în dreapta",
+    "în stânga"
+   ],
+   "Sudul e jos."
+  ],
+  [
+   "Pe plan, estul este...",
+   "în dreapta",
+   [
+    "în stânga",
+    "sus",
+    "jos"
+   ],
+   "Estul în dreapta."
+  ],
+  [
+   "Pe plan, vestul este...",
+   "în stânga",
+   [
+    "în dreapta",
+    "sus",
+    "jos"
+   ],
+   "Vestul în stânga."
+  ],
+  [
+   "Dimineața, Soarele e la...",
+   "est",
+   [
+    "vest",
+    "nord",
+    "sud"
+   ],
+   "Răsare la est."
+  ],
+  [
+   "La amiază, Soarele e la...",
+   "sud",
+   [
+    "nord",
+    "est",
+    "vest"
+   ],
+   "La amiază, la sud."
+  ],
+  [
+   "Seara, Soarele e la...",
+   "vest",
+   [
+    "est",
+    "nord",
+    "sud"
+   ],
+   "Apune la vest."
+  ],
+  [
+   "Acul busolei arată mereu...",
+   "nordul",
+   [
+    "sudul",
+    "estul",
+    "vestul"
+   ],
+   "Busola arată nordul."
+  ],
+  [
+   "Un metru are...",
+   "100 de centimetri",
+   [
+    "10 centimetri",
+    "1 000 de centimetri",
+    "50 de centimetri"
+   ],
+   "1 m = 100 cm."
+  ],
+  [
+   "Un kilometru are...",
+   "1 000 de metri",
+   [
+    "100 de metri",
+    "10 metri",
+    "10 000 de metri"
+   ],
+   "1 km = 1 000 m."
+  ],
+  [
+   "Pasul unui copil are cam...",
+   "jumătate de metru",
+   [
+    "2 metri",
+    "un kilometru",
+    "un centimetru"
+   ],
+   "Cam ½ m."
+  ],
+  [
+   "Distanța până în localitatea vecină o măsurăm în...",
+   "kilometri",
+   [
+    "centimetri",
+    "pași",
+    "milimetri"
+   ],
+   "Distanțele mari: în kilometri."
+  ],
+  [
+   "Lungimea clasei o măsurăm în...",
+   "metri sau pași",
+   [
+    "kilometri",
+    "ore",
+    "litri"
+   ],
+   "Distanțe mici."
+  ],
+  [
+   "Pe jos, un kilometru se parcurge în cam...",
+   "15 minute",
+   [
+    "2 minute",
+    "3 ore",
+    "o zi"
+   ],
+   "Un sfert de oră."
+  ],
+  [
+   "Unde traversăm strada?",
+   "pe trecerea de pietoni",
+   [
+    "oriunde, dacă alergăm repede",
+    "printre mașinile parcate",
+    "în curbă"
+   ],
+   "După ce ne asigurăm."
+  ],
+  [
+   "Plecăm cu persoane necunoscute?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu plecăm cu necunoscuți."
+  ],
+  [
+   "Ce trebuie să știm pe de rost?",
+   "adresa și telefonul părinților",
+   [
+    "numele tuturor străzilor din oraș, în ordine",
+    "toate numerele de mașini",
+    "culorile caselor"
+   ],
+   "Adresa și telefonul."
+  ],
+  [
+   "Stânga și dreapta se schimbă când ne întoarcem.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Punctele cardinale nu se schimbă."
+  ],
+  [
+   "Ce se află de obicei în clasă?",
+   "tabla și băncile",
+   [
+    "aragazul",
+    "patul cu pernă",
+    "mașina"
+   ],
+   "Tablă, catedră, bănci, dulapuri."
+  ],
+  [
+   "Ce încăpere are școala?",
+   "coridoare",
+   [
+    "garaj de autobuze",
+    "bucătărie de restaurant",
+    "dormitoare"
+   ],
+   "Clase, coridoare, bibliotecă."
+  ],
+  [
+   "Încăperea în care învățăm se numește...",
+   "clasa",
+   [
+    "cancelaria",
+    "biblioteca",
+    "curtea"
+   ],
+   "Clasa are tablă, bănci, catedră."
+  ],
+  [
+   "Ce găsim de obicei în cartier?",
+   "magazine și parcuri",
+   [
+    "câmpuri întinse fără case",
+    "doar păduri",
+    "doar munți"
+   ],
+   "Străzi, blocuri, magazine, parcuri."
+  ],
+  [
+   "Ce are școala, de obicei, afară?",
+   "o curte",
+   [
+    "un lac",
+    "un munte",
+    "un aeroport"
+   ],
+   "Curtea școlii."
+  ],
+  [
+   "Ce punct cardinal e opus nordului?",
+   "sudul",
+   [
+    "estul",
+    "vestul",
+    "nord-estul"
+   ],
+   "Nordul și sudul sunt opuse."
+  ],
+  [
+   "Ce punct cardinal e opus estului?",
+   "vestul",
+   [
+    "nordul",
+    "sudul",
+    "sud-estul"
+   ],
+   "Estul și vestul sunt opuse."
+  ],
+  [
+   "Cum se numește instrumentul cu ac care arată nordul?",
+   "busola",
+   [
+    "termometrul",
+    "rigla",
+    "cântarul"
+   ],
+   "Busola."
+  ],
+  [
+   "În ce măsurăm distanțele mici?",
+   "în pași sau metri",
+   [
+    "în kilometri",
+    "în ore",
+    "în litri"
+   ],
+   "Distanțele mici."
+  ],
+  [
+   "Cine ne poate ajuta dacă ne-am rătăcit?",
+   "un polițist sau un adult de încredere",
+   [
+    "orice necunoscut cu mașină",
+    "un câine",
+    "nimeni"
+   ],
+   "Știm adresa și telefonul părinților."
+  ],
+  [
+   "Copacul mare din fața școlii poate fi un...",
+   "reper",
+   [
+    "traseu",
+    "punct cardinal",
+    "orizont"
+   ],
+   "Nu se mută din loc."
+  ],
+  [
+   "Unde stă de obicei profesorul la clasă?",
+   "la catedră",
+   [
+    "în dulap",
+    "pe coridor",
+    "în curte"
+   ],
+   "Catedra."
+  ],
+  [
+   "Ce e un sat?",
+   "o localitate mică, cu case și grădini",
+   [
+    "un cartier de blocuri",
+    "un județ",
+    "o țară"
+   ],
+   "Satul are ulițe, case cu curți."
+  ],
+  [
+   "Ce se află mai aproape de tine: clasa sau localitatea vecină?",
+   "clasa",
+   [
+    "localitatea vecină",
+    "la fel",
+    "nu se poate ști"
+   ],
+   "Clasa e în orizontul apropiat."
+  ],
+  [
+   "Ce punct cardinal arată spre Soare la amiază?",
+   "sudul",
+   [
+    "nordul",
+    "estul",
+    "vestul"
+   ],
+   "La amiază Soarele e la sud."
+  ]
+ ],
+ "normal": [
+  [
+   "Colegul stă în banca din fața ta. Unde ești tu față de el?",
+   "în spatele lui",
+   [
+    "în fața lui",
+    "la stânga lui",
+    "deasupra lui"
+   ],
+   "Poziția se schimbă după cine privește."
+  ],
+  [
+   "Cu fața la tablă: fereastra e la stânga, dulapul în spate. Unde e ușa, la dreapta?",
+   "la dreapta",
+   [
+    "la stânga",
+    "în față",
+    "deasupra"
+   ],
+   "Ușa e la dreapta ta."
+  ],
+  [
+   "Te întorci cu spatele la tablă. Ușa, care era la dreapta, unde e acum?",
+   "la stânga",
+   [
+    "la dreapta",
+    "în față",
+    "dispare"
+   ],
+   "Stânga și dreapta își schimbă locul."
+  ],
+  [
+   "Te întorci cu spatele la ușă. Ce se întâmplă cu nordul?",
+   "rămâne la fel",
+   [
+    "se mută la sud",
+    "dispare",
+    "devine stânga"
+   ],
+   "Punctele cardinale nu se schimbă."
+  ],
+  [
+   "Care e ordinea corectă, de la mic la mare?",
+   "clasa, școala, cartierul, localitatea",
+   [
+    "localitatea, cartierul, școala, clasa",
+    "școala, clasa, localitatea",
+    "cartierul, clasa, școala, localitatea"
+   ],
+   "Cercuri unul în altul."
+  ],
+  [
+   "Ce cuprinde cel mai mult loc?",
+   "localitatea",
+   [
+    "cartierul",
+    "școala",
+    "clasa"
+   ],
+   "Localitatea cuprinde toate cartierele."
+  ],
+  [
+   "De ce mașina parcată nu e un reper bun?",
+   "se mută din loc",
+   [
+    "e prea mică",
+    "e colorată",
+    "e prea mare"
+   ],
+   "Reperul nu se mută."
+  ],
+  [
+   "Traseul: casa, fântâna, podul, școala. Ce vine după fântână?",
+   "podul",
+   [
+    "școala",
+    "casa",
+    "parcul"
+   ],
+   "Urmărește ordinea."
+  ],
+  [
+   "Traseul: casa, fântâna, podul, școala. Care e primul reper după casă?",
+   "fântâna",
+   [
+    "podul",
+    "școala",
+    "primăria"
+   ],
+   "Ordinea reperelor."
+  ],
+  [
+   "De ce folosim punctele cardinale pe hărți?",
+   "nu se schimbă când ne întoarcem",
+   [
+    "sunt mai frumoase decât stânga și dreapta",
+    "sunt mai scurte",
+    "le știu doar geografii"
+   ],
+   "Oricine le înțelege."
+  ],
+  [
+   "Valea Florilor: parcul e la nord de școală. Pe plan, parcul e...",
+   "deasupra școlii",
+   [
+    "sub școală",
+    "la stânga școlii",
+    "la dreapta școlii"
+   ],
+   "Nordul e sus."
+  ],
+  [
+   "Valea Florilor: magazinul e la vest de școală. Pe plan, magazinul e...",
+   "în stânga școlii",
+   [
+    "în dreapta",
+    "deasupra",
+    "dedesubt"
+   ],
+   "Vestul e în stânga."
+  ],
+  [
+   "Valea Florilor: podul e la est de școală. Pe plan, podul e...",
+   "în dreapta școlii",
+   [
+    "în stânga",
+    "deasupra",
+    "dedesubt"
+   ],
+   "Estul e în dreapta."
+  ],
+  [
+   "Valea Florilor: primăria e sub școală pe plan. La ce punct cardinal e?",
+   "sud",
+   [
+    "nord",
+    "est",
+    "vest"
+   ],
+   "Sudul e jos."
+  ],
+  [
+   "La amiază, umbra noastră arată spre...",
+   "nord",
+   [
+    "sud",
+    "est",
+    "vest"
+   ],
+   "Soarele e la sud, umbra cade spre nord."
+  ],
+  [
+   "Dimineața, Soarele răsare. În ce direcție privești ca să-l vezi?",
+   "spre est",
+   [
+    "spre vest",
+    "spre nord",
+    "spre sud"
+   ],
+   "Soarele răsare la est."
+  ],
+  [
+   "Coridorul are 40 de pași de copil. Cam câți metri are?",
+   "20",
+   [
+    "40",
+    "80",
+    "10"
+   ],
+   "2 pași ≈ 1 m."
+  ],
+  [
+   "Clasa are 20 de pași de copil. Cam câți metri are?",
+   "10",
+   [
+    "20",
+    "40",
+    "5"
+   ],
+   "20 : 2 = 10."
+  ],
+  [
+   "Un copil a numărat 16 pași de la ușă la fereastră. Cam câți metri?",
+   "8",
+   [
+    "16",
+    "32",
+    "4"
+   ],
+   "16 : 2 = 8."
+  ],
+  [
+   "Matei merge 900 m până la școală, Ioana 400 m. Cine e mai aproape?",
+   "Ioana",
+   [
+    "Matei",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "400 < 900."
+  ],
+  [
+   "Un kilometru pe jos durează cam 15 minute. Cam cât durează 2 km?",
+   "30 de minute",
+   [
+    "15 minute",
+    "1 oră",
+    "2 minute"
+   ],
+   "15 + 15 = 30."
+  ],
+  [
+   "Doi copii locuiesc la fel de departe. Unul merge pe jos, altul cu bicicleta. Cine ajunge primul?",
+   "cel cu bicicleta",
+   [
+    "cel pe jos",
+    "ajung deodată",
+    "nu se poate ști"
+   ],
+   "Bicicleta e mai rapidă."
+  ],
+  [
+   "De ce drumul pe străzi e mai lung decât linia dreaptă?",
+   "sunt blocuri și curți în cale",
+   [
+    "străzile sunt mai înguste",
+    "linia dreaptă e mereu cea mai lungă cale",
+    "nu e mai lung"
+   ],
+   "Ocolim clădirile."
+  ],
+  [
+   "Tata și un copil numără pașii pe același coridor. Cine numără mai mulți?",
+   "copilul",
+   [
+    "tata",
+    "la fel",
+    "niciunul"
+   ],
+   "Pasul copilului e mai scurt."
+  ],
+  [
+   "Pentru măsurători exacte folosim...",
+   "metrul",
+   [
+    "pasul",
+    "palma",
+    "cotul"
+   ],
+   "Metrul e la fel pentru toți."
+  ],
+  [
+   "Câți centimetri are jumătate de metru?",
+   "50",
+   [
+    "100",
+    "5",
+    "500"
+   ],
+   "100 : 2 = 50."
+  ],
+  [
+   "Câți metri are jumătate de kilometru?",
+   "500",
+   [
+    "50",
+    "1 000",
+    "5 000"
+   ],
+   "1 000 : 2 = 500."
+  ],
+  [
+   "Câți metri fac 2 km?",
+   "2 000",
+   [
+    "200",
+    "20",
+    "20 000"
+   ],
+   "2 × 1 000 = 2 000."
+  ],
+  [
+   "Ce depinde de felul în care mergem: pe jos, cu bicicleta, cu autobuzul?",
+   "timpul de mers",
+   [
+    "distanța",
+    "adresa",
+    "reperele"
+   ],
+   "Distanța e aceeași."
+  ],
+  [
+   "Ana merge spre nord până la pod, apoi spre vest. Pe plan, încotro merge după pod?",
+   "spre stânga",
+   [
+    "spre dreapta",
+    "în sus",
+    "în jos"
+   ],
+   "Vestul e în stânga."
+  ],
+  [
+   "Ce punct intermediar e între nord și est?",
+   "nord-est",
+   [
+    "sud-est",
+    "nord-vest",
+    "sud-vest"
+   ],
+   "Nord-est."
+  ],
+  [
+   "Ce punct intermediar e între sud și vest?",
+   "sud-vest",
+   [
+    "sud-est",
+    "nord-vest",
+    "nord-est"
+   ],
+   "Sud-vest."
+  ],
+  [
+   "Ce aflăm cu busola?",
+   "unde e nordul",
+   [
+    "cât e ora",
+    "cât de cald e",
+    "cât de departe e școala"
+   ],
+   "Acul arată nordul."
+  ],
+  [
+   "Ce instrument ne ajută oricând să găsim nordul?",
+   "busola",
+   [
+    "rigla",
+    "ceasul de perete",
+    "cântarul"
+   ],
+   "Busola."
+  ],
+  [
+   "Când ești cu fața la nord, estul e...",
+   "la dreapta",
+   [
+    "la stânga",
+    "în spate",
+    "în față"
+   ],
+   "Ca pe plan."
+  ],
+  [
+   "Când ești cu fața la nord, sudul e...",
+   "în spate",
+   [
+    "în față",
+    "la stânga",
+    "la dreapta"
+   ],
+   "Sudul e opus nordului."
+  ],
+  [
+   "Pe plan, primăria e jos, școala sus. Încotro mergi de la primărie la școală?",
+   "spre nord",
+   [
+    "spre sud",
+    "spre est",
+    "spre vest"
+   ],
+   "Sus e nordul."
+  ],
+  [
+   "Satul sau orașul tău are un nume.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare localitate are un nume."
+  ],
+  [
+   "O mașină parcată e un reper bun.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Se poate muta."
+  ],
+  [
+   "Ce poți folosi ca reper în sat?",
+   "biserica sau fântâna",
+   [
+    "o vacă de la pășune",
+    "o căruță trasă de cal",
+    "un nor"
+   ],
+   "Reperele nu se mută."
+  ],
+  [
+   "Mergi spre est. Ce ai în spate?",
+   "vestul",
+   [
+    "estul",
+    "nordul",
+    "sudul"
+   ],
+   "Opusul estului."
+  ],
+  [
+   "Mergi spre sud. Ce ai în față?",
+   "sudul",
+   [
+    "nordul",
+    "estul",
+    "vestul"
+   ],
+   "Mergi spre sud."
+  ],
+  [
+   "Câte puncte intermediare sunt?",
+   "4",
+   [
+    "2",
+    "8",
+    "6"
+   ],
+   "Nord-est, sud-est, sud-vest, nord-vest."
+  ],
+  [
+   "Ce punct intermediar e între sud și est?",
+   "sud-est",
+   [
+    "sud-vest",
+    "nord-est",
+    "nord-vest"
+   ],
+   "Sud-est."
+  ],
+  [
+   "Un copil face 10 pași. Cam câți metri a mers?",
+   "5",
+   [
+    "10",
+    "20",
+    "1"
+   ],
+   "10 : 2 = 5."
+  ],
+  [
+   "Ai de mers 30 de metri. Cam câți pași de copil faci?",
+   "60",
+   [
+    "30",
+    "15",
+    "90"
+   ],
+   "30 × 2 = 60."
+  ],
+  [
+   "Câți centimetri are 1 m și 20 cm?",
+   "120",
+   [
+    "102",
+    "12",
+    "1 020"
+   ],
+   "100 + 20 = 120."
+  ],
+  [
+   "Câți metri are 1 km și 200 m?",
+   "1 200",
+   [
+    "1 002",
+    "120",
+    "3 000"
+   ],
+   "1 000 + 200 = 1 200."
+  ],
+  [
+   "Care e un reper bun în oraș?",
+   "o statuie din parc",
+   [
+    "un autobuz",
+    "un porumbel",
+    "un nor"
+   ],
+   "Reperul nu se mută."
+  ],
+  [
+   "Ce distanță e mai mare: 1 km sau 900 m?",
+   "1 km",
+   [
+    "900 m",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "1 km = 1 000 m."
+  ],
+  [
+   "Ce faci înainte să traversezi pe trecerea de pietoni?",
+   "mă asigur în ambele părți",
+   [
+    "alerg repede",
+    "închid ochii",
+    "mă uit la telefon"
+   ],
+   "Ne asigurăm."
+  ],
+  [
+   "Ce aflăm din umbra de la amiază?",
+   "unde e nordul",
+   [
+    "cât e ceasul exact",
+    "cât de cald e",
+    "cât de departe e școala"
+   ],
+   "Umbra arată spre nord."
+  ]
+ ],
+ "greu": [
+  [
+   "Distanța până la bunici: 3 km pe jos. Cam cât durează drumul?",
+   "45 de minute",
+   [
+    "15 minute",
+    "30 de minute",
+    "3 ore"
+   ],
+   "3 × 15 = 45."
+  ],
+  [
+   "Distanța până la parc: 4 km pe jos. Cam cât durează?",
+   "o oră",
+   [
+    "30 de minute",
+    "45 de minute",
+    "4 ore"
+   ],
+   "4 × 15 = 60 de minute."
+  ],
+  [
+   "Ai mers pe jos cam 30 de minute. Cam câți kilometri ai făcut?",
+   "2",
+   [
+    "1",
+    "3",
+    "30"
+   ],
+   "30 : 15 = 2."
+  ],
+  [
+   "Curtea școlii are 60 de pași de copil. Cam câți metri are?",
+   "30",
+   [
+    "60",
+    "120",
+    "15"
+   ],
+   "60 : 2 = 30."
+  ],
+  [
+   "Un teren are 25 m. Cam câți pași de copil are?",
+   "50",
+   [
+    "25",
+    "12",
+    "100"
+   ],
+   "25 × 2 = 50."
+  ],
+  [
+   "Matei: 900 m. Ioana: 400 m. Cu câți metri e mai aproape Ioana?",
+   "500",
+   [
+    "400",
+    "1 300",
+    "900"
+   ],
+   "900 − 400 = 500."
+  ],
+  [
+   "Dan merge 1 km, Ana 800 m. Cine merge mai mult și cu cât?",
+   "Dan, cu 200 m",
+   [
+    "Ana, cu 200 m",
+    "Dan, cu 800 m",
+    "sunt egali"
+   ],
+   "1 000 − 800 = 200."
+  ],
+  [
+   "Câți metri fac 3 km și 500 m?",
+   "3 500",
+   [
+    "3 005",
+    "350",
+    "8 000"
+   ],
+   "3 000 + 500 = 3 500."
+  ],
+  [
+   "Ești cu fața la tablă, tabla e la nord. Ce e în spatele tău?",
+   "sudul",
+   [
+    "nordul",
+    "estul",
+    "vestul"
+   ],
+   "Opusul nordului."
+  ],
+  [
+   "Ești cu fața la tablă, tabla e la nord. Fereastra e la stânga. La ce punct cardinal e?",
+   "vest",
+   [
+    "est",
+    "sud",
+    "nord"
+   ],
+   "Cu fața la nord, stânga e vestul."
+  ],
+  [
+   "Ești cu fața la est. Unde e nordul?",
+   "la stânga",
+   [
+    "la dreapta",
+    "în spate",
+    "în față"
+   ],
+   "Cu fața la est, nordul e la stânga."
+  ],
+  [
+   "Ești cu fața la sud. Unde e estul?",
+   "la stânga",
+   [
+    "la dreapta",
+    "în față",
+    "în spate"
+   ],
+   "Cu fața la sud, estul e la stânga."
+  ],
+  [
+   "Seara, umbra ta cade spre...",
+   "est",
+   [
+    "vest",
+    "nord",
+    "sud"
+   ],
+   "Soarele e la vest, umbra cade opus."
+  ],
+  [
+   "Dimineața, umbra ta cade spre...",
+   "vest",
+   [
+    "est",
+    "sud",
+    "nord"
+   ],
+   "Soarele e la est, umbra cade opus."
+  ],
+  [
+   "La amiază stai cu spatele la Soare. Încotro privești?",
+   "spre nord",
+   [
+    "spre sud",
+    "spre est",
+    "spre vest"
+   ],
+   "Soarele e la sud."
+  ],
+  [
+   "Seara privești spre Soarele care apune. Ce ai la dreapta?",
+   "nordul",
+   [
+    "sudul",
+    "estul",
+    "vestul"
+   ],
+   "Cu fața la vest, dreapta e nordul."
+  ],
+  [
+   "Valea Florilor: parcul la nord, primăria la sud. Mergi din parc la primărie. Ce direcție?",
+   "spre sud",
+   [
+    "spre nord",
+    "spre est",
+    "spre vest"
+   ],
+   "Din nord în sud."
+  ],
+  [
+   "Valea Florilor: magazinul la vest, podul la est de școală. Mergi de la magazin la pod. Ce direcție?",
+   "spre est",
+   [
+    "spre vest",
+    "spre nord",
+    "spre sud"
+   ],
+   "De la vest la est."
+  ],
+  [
+   "Care e mai potrivit pentru o hartă: „la stânga de școală” sau „la vest de școală”?",
+   "la vest de școală",
+   [
+    "la stânga de școală",
+    "ambele la fel",
+    "niciunul"
+   ],
+   "Punctele cardinale nu se schimbă."
+  ],
+  [
+   "De ce un străin înțelege „la nord de pod”, dar nu „lângă casa bunicii”?",
+   "punctele cardinale le înțelege oricine",
+   [
+    "bunica e necunoscută pentru toată lumea",
+    "podul e mai mare decât orice casă",
+    "nu înțelege nimic"
+   ],
+   "Reperele le știe doar cine a fost acolo."
+  ],
+  [
+   "Care e cel mai bun reper pentru a explica drumul unui străin?",
+   "primăria",
+   [
+    "casa prietenului meu",
+    "mașina vecinului",
+    "un câine"
+   ],
+   "Primăria o recunoaște oricine."
+  ],
+  [
+   "Ce lipsește din adresa: „Strada Teilor, nr. 5”?",
+   "localitatea",
+   [
+    "culoarea casei",
+    "numele câinelui",
+    "numărul de geamuri"
+   ],
+   "Adresa are localitatea."
+  ],
+  [
+   "Ce lipsește din adresa: „Brașov, Strada Lungă, bl. 3, ap. 12”?",
+   "numărul și scara",
+   [
+    "culoarea blocului",
+    "numele vecinului",
+    "etajul preferat"
+   ],
+   "Localitate, stradă, număr, bloc, scară, apartament."
+  ],
+  [
+   "Ce e corect?",
+   "clasa e în școală, școala e în localitate",
+   [
+    "localitatea e în clasă",
+    "școala e în clasă, clasa e în cartier",
+    "cartierul e în școală, școala în bancă"
+   ],
+   "Cercuri unul în altul."
+  ],
+  [
+   "De ce copilul face mai mulți pași decât tata pe același coridor?",
+   "are pasul mai scurt",
+   [
+    "merge mai încet",
+    "coridorul crește",
+    "numără greșit"
+   ],
+   "Pasul adultului e mai lung."
+  ],
+  [
+   "Tata a numărat 20 de pași pe coridor, iar copilul 40. Ce putem spune?",
+   "pasul tatei e dublu",
+   [
+    "coridorul e mai lung pentru copil",
+    "tata a greșit",
+    "copilul a greșit"
+   ],
+   "Același coridor, pași diferiți."
+  ],
+  [
+   "Două drumuri spre școală: unul de 600 m, altul de 1 km. Care e mai scurt?",
+   "cel de 600 m",
+   [
+    "cel de 1 km",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "600 m < 1 000 m."
+  ],
+  [
+   "Distanța e aceeași, dar Ana ajunge în 10 minute cu bicicleta, iar Dan în 30 pe jos. Ce diferă?",
+   "timpul de mers",
+   [
+    "distanța",
+    "adresa",
+    "reperele"
+   ],
+   "Distanța e aceeași."
+  ],
+  [
+   "Pe un plan, școala e sus, casa jos. Ce direcție ai de la casă la școală?",
+   "nord",
+   [
+    "sud",
+    "est",
+    "vest"
+   ],
+   "Sus e nordul."
+  ],
+  [
+   "Ce punct intermediar e între nord și vest?",
+   "nord-vest",
+   [
+    "nord-est",
+    "sud-vest",
+    "sud-est"
+   ],
+   "Nord-vest."
+  ],
+  [
+   "Ce punct e opus nord-estului?",
+   "sud-vest",
+   [
+    "sud-est",
+    "nord-vest",
+    "nord"
+   ],
+   "Opusul nord-estului."
+  ],
+  [
+   "Ce punct e opus estului?",
+   "vest",
+   [
+    "nord",
+    "sud",
+    "sud-est"
+   ],
+   "Estul și vestul sunt opuse."
+  ],
+  [
+   "Câte puncte cardinale și intermediare sunt în total?",
+   "8",
+   [
+    "4",
+    "6",
+    "12"
+   ],
+   "4 + 4 = 8."
+  ],
+  [
+   "Linia dreaptă de la casă la școală e de 300 m. Drumul pe străzi poate fi...",
+   "mai lung, de 500 m",
+   [
+    "mai scurt, de 100 m",
+    "exact 0 m",
+    "mai scurt, de 200 m"
+   ],
+   "Ocolim clădirile."
+  ],
+  [
+   "Andrei pleacă la 7:30 și merge 1 km pe jos. Cam la ce oră ajunge?",
+   "7:45",
+   [
+    "7:35",
+    "8:30",
+    "7:30"
+   ],
+   "7:30 + 15 minute."
+  ],
+  [
+   "Maria pleacă la 8:00 și merge 2 km pe jos. Cam la ce oră ajunge?",
+   "8:30",
+   [
+    "8:15",
+    "8:02",
+    "9:00"
+   ],
+   "2 × 15 = 30 de minute."
+  ],
+  [
+   "Ana merge 2 km până la școală și 2 km înapoi. Câți km face în total?",
+   "4",
+   [
+    "2",
+    "3",
+    "1"
+   ],
+   "2 + 2 = 4."
+  ],
+  [
+   "Câte minute merge Ana pe jos pentru 4 km?",
+   "60",
+   [
+    "30",
+    "45",
+    "4"
+   ],
+   "4 × 15 = 60."
+  ],
+  [
+   "Mihai merge 500 m dus și 500 m întors. Câți km face?",
+   "1",
+   [
+    "2",
+    "500",
+    "10"
+   ],
+   "500 + 500 = 1 000 m = 1 km."
+  ],
+  [
+   "Clasa are 8 m lungime. Cam câți pași de copil are?",
+   "16",
+   [
+    "8",
+    "4",
+    "32"
+   ],
+   "8 × 2 = 16."
+  ],
+  [
+   "Ești cu fața la vest. Unde e sudul?",
+   "la stânga",
+   [
+    "la dreapta",
+    "în față",
+    "în spate"
+   ],
+   "Cu fața la vest, sudul e la stânga."
+  ],
+  [
+   "Ești cu fața la sud. Unde e vestul?",
+   "la dreapta",
+   [
+    "la stânga",
+    "în față",
+    "în spate"
+   ],
+   "Cu fața la sud, vestul e la dreapta."
+  ],
+  [
+   "Te uiți la Soarele care răsare. Ce ai în spate?",
+   "vestul",
+   [
+    "estul",
+    "nordul",
+    "sudul"
+   ],
+   "Cu fața la est, vestul e în spate."
+  ],
+  [
+   "Dimineața Soarele e în fața ta. Încotro privești?",
+   "spre est",
+   [
+    "spre vest",
+    "spre nord",
+    "spre sud"
+   ],
+   "Soarele răsare la est."
+  ],
+  [
+   "Pe plan, magazinul e în stânga sus față de școală. Unde e?",
+   "la nord-vest",
+   [
+    "la nord-est",
+    "la sud-vest",
+    "la sud-est"
+   ],
+   "Sus = nord, stânga = vest."
+  ],
+  [
+   "Pe plan, parcul e în dreapta jos față de școală. Unde e?",
+   "la sud-est",
+   [
+    "la nord-est",
+    "la sud-vest",
+    "la nord-vest"
+   ],
+   "Jos = sud, dreapta = est."
+  ],
+  [
+   "Ana: de acasă spre nord până la pod, apoi spre vest la școală. Unde e școala față de casă?",
+   "la nord-vest",
+   [
+    "la sud-est",
+    "la nord-est",
+    "la sud-vest"
+   ],
+   "Nord, apoi vest."
+  ],
+  [
+   "Ce greșește Dan: „Ca reper, ține minte câinele de la colț.”?",
+   "câinele se mută",
+   [
+    "nimic",
+    "e prea mic",
+    "e prea mare"
+   ],
+   "Reperul nu se mută."
+  ],
+  [
+   "Ce greșește Ioana: „Școala e la stânga parcului”, pentru o hartă?",
+   "stânga se schimbă, punctele cardinale nu",
+   [
+    "nimic",
+    "trebuia „la dreapta”",
+    "trebuia „deasupra”"
+   ],
+   "Pe hartă folosim punctele cardinale."
+  ],
+  [
+   "Distanța e de 2 km. Cu bicicleta durează 10 minute, pe jos 30. Cu câte minute e mai rapidă bicicleta?",
+   "20",
+   [
+    "10",
+    "30",
+    "40"
+   ],
+   "30 − 10 = 20."
+  ],
+  [
+   "Care distanță e cea mai mică?",
+   "450 m",
+   [
+    "1 km",
+    "900 m",
+    "2 km"
+   ],
+   "450 m < 900 m < 1 000 m."
+  ],
+  [
+   "Ordonează de la mic la mare: 1 km, 300 m, 800 m.",
+   "300 m, 800 m, 1 km",
+   [
+    "1 km, 300 m, 800 m",
+    "800 m, 300 m, 1 km",
+    "300 m, 1 km, 800 m"
+   ],
+   "1 km = 1 000 m."
+  ]
+ ]
+}

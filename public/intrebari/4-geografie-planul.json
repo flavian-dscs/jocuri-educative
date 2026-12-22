@@ -1,0 +1,1580 @@
+{
+ "id": "4-geografie-planul",
+ "titlu": "Planul clasei, al locuinței, al școlii, al cartierului și al localității",
+ "clasa": 4,
+ "materie": "geografie",
+ "usor": [
+  [
+   "Desenul unui loc văzut de sus și micșorat se numește...",
+   "plan",
+   [
+    "portret",
+    "peisaj",
+    "fotografie"
+   ],
+   "Planul arată locul văzut de sus."
+  ],
+  [
+   "Un desen făcut după ochi, fără măsurători, se numește...",
+   "schiță",
+   [
+    "plan",
+    "hartă",
+    "legendă"
+   ],
+   "Schița se face după ochi."
+  ],
+  [
+   "Pe plan desenăm lucrurile văzute...",
+   "de sus",
+   [
+    "din față",
+    "din lateral",
+    "de jos"
+   ],
+   "Ca o pasăre."
+  ],
+  [
+   "Cum apare o bancă pe plan?",
+   "ca un dreptunghi",
+   [
+    "cu picioare",
+    "ca un cerc",
+    "ca un triunghi"
+   ],
+   "Văzută de sus."
+  ],
+  [
+   "Pe plan, nordul este...",
+   "sus",
+   [
+    "jos",
+    "în stânga",
+    "în dreapta"
+   ],
+   "Săgeata arată nordul."
+  ],
+  [
+   "Pe plan, sudul este...",
+   "jos",
+   [
+    "sus",
+    "în stânga",
+    "în dreapta"
+   ],
+   "Jos e sudul."
+  ],
+  [
+   "Pe plan, estul este...",
+   "în dreapta",
+   [
+    "în stânga",
+    "sus",
+    "jos"
+   ],
+   "Dreapta e estul."
+  ],
+  [
+   "Pe plan, vestul este...",
+   "în stânga",
+   [
+    "în dreapta",
+    "sus",
+    "jos"
+   ],
+   "Stânga e vestul."
+  ],
+  [
+   "Ce element al planului spune ce loc arată?",
+   "titlul",
+   [
+    "legenda",
+    "scara",
+    "săgeata"
+   ],
+   "Titlul."
+  ],
+  [
+   "Ce element al planului explică semnele?",
+   "legenda",
+   [
+    "titlul",
+    "scara",
+    "săgeata"
+   ],
+   "Legenda explică semnele."
+  ],
+  [
+   "Ce element al planului arată nordul?",
+   "săgeata",
+   [
+    "legenda",
+    "titlul",
+    "scara"
+   ],
+   "Săgeata nordului."
+  ],
+  [
+   "Ce element al planului spune cât de micșorat e locul?",
+   "scara",
+   [
+    "legenda",
+    "titlul",
+    "săgeata"
+   ],
+   "Scara."
+  ],
+  [
+   "Figurile și culorile care țin locul lucrurilor se numesc...",
+   "semne",
+   [
+    "titluri",
+    "scări",
+    "săgeți"
+   ],
+   "Semnele."
+  ],
+  [
+   "Pasul unui copil are cam...",
+   "jumătate de metru",
+   [
+    "un metru",
+    "2 metri",
+    "10 centimetri"
+   ],
+   "Doi pași fac cam un metru."
+  ],
+  [
+   "Doi pași de copil fac cam...",
+   "un metru",
+   [
+    "un kilometru",
+    "10 metri",
+    "un centimetru"
+   ],
+   "2 pași ≈ 1 m."
+  ],
+  [
+   "Cum desenăm ușa pe plan?",
+   "cu o linie oblică",
+   [
+    "cu un cerc",
+    "cu un triunghi mare și colorat",
+    "nu o desenăm"
+   ],
+   "Pe unde se deschide."
+  ],
+  [
+   "Ce desenăm primul la planul clasei?",
+   "pereții",
+   [
+    "legenda",
+    "băncile",
+    "săgeata"
+   ],
+   "Pereții, apoi ușa și ferestrele."
+  ],
+  [
+   "Ce adăugăm la sfârșit pe plan?",
+   "titlul, legenda, săgeata",
+   [
+    "pereții, cu ușa și ferestrele",
+    "ușa",
+    "ferestrele"
+   ],
+   "La sfârșit: titlu, legendă, nord."
+  ],
+  [
+   "Planul de evacuare arată drumul spre...",
+   "ieșire",
+   [
+    "cancelarie",
+    "bibliotecă",
+    "sala de sport"
+   ],
+   "În caz de pericol."
+  ],
+  [
+   "Ce culoare au de obicei săgețile de evacuare?",
+   "verde",
+   [
+    "roșu",
+    "negru",
+    "mov"
+   ],
+   "Săgețile verzi."
+  ],
+  [
+   "Câte planuri facem pentru o clădire cu mai multe niveluri?",
+   "câte unul pe nivel",
+   [
+    "unul singur",
+    "niciunul",
+    "câte unul pe cameră"
+   ],
+   "Câte un plan pe nivel."
+  ],
+  [
+   "Primul nivel al unei clădiri, de la sol, se numește...",
+   "parter",
+   [
+    "etaj",
+    "pod",
+    "acoperiș"
+   ],
+   "Parterul."
+  ],
+  [
+   "Ce arată planul locuinței?",
+   "camerele și ușile",
+   [
+    "străzile orașului",
+    "râurile țării",
+    "munții"
+   ],
+   "Sufragerie, dormitor, bucătărie, hol, baie."
+  ],
+  [
+   "Ce arată planul cartierului?",
+   "străzile și clădirile",
+   [
+    "băncile din clasă, una câte una",
+    "mesele din casă",
+    "jucăriile"
+   ],
+   "Străzi cu nume, blocuri, parcuri."
+  ],
+  [
+   "Pe planul cartierului desenăm băncile din clasă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu încap."
+  ],
+  [
+   "Ce arată planul localității?",
+   "cartierele, râul, gara",
+   [
+    "doar o cameră cu mobila ei",
+    "doar o bancă",
+    "doar o masă"
+   ],
+   "Și primăria, spitalul."
+  ],
+  [
+   "Cu cât locul e mai mare, cu atât îl micșorăm...",
+   "mai mult",
+   [
+    "mai puțin",
+    "deloc",
+    "la fel"
+   ],
+   "Păstrăm doar lucrurile importante."
+  ],
+  [
+   "Planul orașului e împărțit în...",
+   "pătrate",
+   [
+    "cercuri",
+    "triunghiuri",
+    "stele"
+   ],
+   "Pătrate cu litere și numere."
+  ],
+  [
+   "Coloanele planului orașului au...",
+   "litere",
+   [
+    "numere",
+    "culori",
+    "nume de străzi"
+   ],
+   "Coloanele: litere."
+  ],
+  [
+   "Rândurile planului orașului au...",
+   "numere",
+   [
+    "litere",
+    "culori",
+    "nume"
+   ],
+   "Rândurile: numere."
+  ],
+  [
+   "Unde vezi „Aici ești tu” la intrarea într-o clădire mare?",
+   "pe planul clădirii",
+   [
+    "pe tablă",
+    "în carte",
+    "pe ușă"
+   ],
+   "Planul te ajută să găsești drumul."
+  ],
+  [
+   "Ce face un plan bun?",
+   "te ajută să găsești drumul",
+   [
+    "te încurcă și te trimite pe drum greșit",
+    "arată doar culori",
+    "arată doar oameni"
+   ],
+   "Într-un loc necunoscut."
+  ],
+  [
+   "Pe plan, catedra e mai mare decât clasa. E corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mărimile trebuie potrivite."
+  ],
+  [
+   "Culorile de pe plan le putem alege noi, dacă le explicăm în...",
+   "legendă",
+   [
+    "titlu",
+    "scară",
+    "săgeată"
+   ],
+   "Legenda explică."
+  ],
+  [
+   "Ce cameră se poate afla pe planul locuinței?",
+   "bucătăria",
+   [
+    "cancelaria",
+    "sala de sport",
+    "gara"
+   ],
+   "Camerele locuinței."
+  ],
+  [
+   "Pe ce desenăm planul clasei, la școală?",
+   "pe caiet cu pătrățele",
+   [
+    "pe nisip",
+    "pe perete",
+    "pe tablă, fără măsurători"
+   ],
+   "Pe caroiaj."
+  ],
+  [
+   "Ce măsurăm înainte să desenăm planul clasei?",
+   "lungimea și lățimea",
+   [
+    "culoarea pereților",
+    "numărul copiilor",
+    "înălțimea profesorului"
+   ],
+   "În pași."
+  ],
+  [
+   "Ce e mai exact: schița sau planul?",
+   "planul",
+   [
+    "schița",
+    "la fel",
+    "niciunul"
+   ],
+   "Planul are măsurători."
+  ],
+  [
+   "Planul se face cu măsurători.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Schița e după ochi."
+  ],
+  [
+   "Pe plan, toate lucrurile sunt micșorate la fel.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Formele rămân potrivite."
+  ],
+  [
+   "Pe planul localității, ce e important?",
+   "străzile principale și râul",
+   [
+    "fiecare floare din grădini",
+    "fiecare scaun din case și școli",
+    "fiecare fereastră"
+   ],
+   "Doar lucrurile importante."
+  ],
+  [
+   "Ce vedem de sus la o masă?",
+   "un dreptunghi",
+   [
+    "picioarele",
+    "sertarele",
+    "o scară"
+   ],
+   "De sus vedem doar tăblia."
+  ],
+  [
+   "Ce arată un plan al școlii?",
+   "sălile, holurile, curtea",
+   [
+    "doar o bancă",
+    "munții",
+    "marea"
+   ],
+   "Clase, holuri, curte."
+  ],
+  [
+   "Cine folosește planul la intrarea în spital?",
+   "oricine caută un cabinet",
+   [
+    "doar medicii",
+    "nimeni",
+    "doar copiii"
+   ],
+   "Planul te ajută să găsești drumul."
+  ],
+  [
+   "Ce înseamnă „micșorat”?",
+   "făcut mai mic",
+   [
+    "făcut mai mare",
+    "colorat",
+    "rupt"
+   ],
+   "Pe plan, totul e micșorat."
+  ],
+  [
+   "Pe plan, catedra e...",
+   "puțin mai mare decât o bancă",
+   [
+    "mai mare decât clasa",
+    "cât un perete",
+    "invizibilă"
+   ],
+   "Mărimile potrivite."
+  ],
+  [
+   "Ce camere are o locuință?",
+   "sufragerie, dormitor, bucătărie",
+   [
+    "cancelarie și bibliotecă",
+    "gară și spital",
+    "stadion"
+   ],
+   "Camerele locuinței."
+  ],
+  [
+   "Pe ce plan găsim gara?",
+   "pe planul localității",
+   [
+    "pe planul clasei",
+    "pe planul camerei",
+    "pe planul băncii"
+   ],
+   "Locurile importante ale localității."
+  ],
+  [
+   "Ce găsim pe holurile școlii pentru siguranță?",
+   "planul de evacuare",
+   [
+    "harta lumii",
+    "orarul",
+    "jocuri"
+   ],
+   "Arată ieșirea."
+  ],
+  [
+   "Pe ce plan vedem dulapul și patul?",
+   "pe planul camerei",
+   [
+    "pe planul localității",
+    "pe planul cartierului",
+    "pe planul orașului"
+   ],
+   "Planul camerei."
+  ],
+  [
+   "Pe ce caiet desenăm ușor un plan?",
+   "cu pătrățele",
+   [
+    "cu linii",
+    "cu portative",
+    "fără foi"
+   ],
+   "Pe caroiaj."
+  ],
+  [
+   "Ce înseamnă „caroiaj”?",
+   "rețea de pătrățele",
+   [
+    "un fel de creion",
+    "o culoare",
+    "un plan colorat"
+   ],
+   "Caietul cu pătrățele."
+  ],
+  [
+   "Cu ce măsurăm clasa, fără riglă?",
+   "cu pașii",
+   [
+    "cu ochii",
+    "cu mâna stângă, fără număr",
+    "cu creionul"
+   ],
+   "Pașii."
+  ],
+  [
+   "Legenda unui plan se pune de obicei...",
+   "într-un colț",
+   [
+    "în mijlocul clasei",
+    "pe ușă",
+    "nicăieri"
+   ],
+   "Într-o căsuță, lângă plan."
+  ],
+  [
+   "Pe planul localității, râul se desenează de obicei cu...",
+   "albastru",
+   [
+    "roșu",
+    "negru",
+    "galben"
+   ],
+   "Apa: albastru, explicat în legendă."
+  ]
+ ],
+ "normal": [
+  [
+   "Holul are 10 pași de copil. Cam câți metri are?",
+   "5",
+   [
+    "10",
+    "20",
+    "2"
+   ],
+   "10 : 2 = 5."
+  ],
+  [
+   "Clasa are 16 pași. Cam câți metri are?",
+   "8",
+   [
+    "16",
+    "32",
+    "4"
+   ],
+   "16 : 2 = 8."
+  ],
+  [
+   "Un pătrățel = 2 pași. Lățimea clasei are 12 pași. Câte pătrățele desenăm?",
+   "6",
+   [
+    "12",
+    "24",
+    "2"
+   ],
+   "12 : 2 = 6."
+  ],
+  [
+   "Un pătrățel = 2 pași. Câte pătrățele desenăm pentru 14 pași?",
+   "7",
+   [
+    "14",
+    "28",
+    "12"
+   ],
+   "14 : 2 = 7."
+  ],
+  [
+   "Un pătrățel = 1 pas. Camera are 10 pași. Câte pătrățele desenăm?",
+   "10",
+   [
+    "5",
+    "20",
+    "1"
+   ],
+   "Un pas = un pătrățel."
+  ],
+  [
+   "Un pătrățel = 2 pași. Holul are 20 de pași. Câte pătrățele desenăm?",
+   "10",
+   [
+    "20",
+    "40",
+    "22"
+   ],
+   "20 : 2 = 10."
+  ],
+  [
+   "Clasa are 16 pași lungime. Un pătrățel = 2 pași. Câte pătrățele are lungimea?",
+   "8",
+   [
+    "16",
+    "32",
+    "4"
+   ],
+   "16 : 2 = 8."
+  ],
+  [
+   "De ce micșorăm „la fel” toate lucrurile pe plan?",
+   "ca mărimile să rămână potrivite",
+   [
+    "ca să fie colorat și vesel",
+    "ca să încapă toate culorile",
+    "nu contează"
+   ],
+   "Banca rămâne mai mică decât catedra."
+  ],
+  [
+   "Ce diferă între schiță și plan?",
+   "planul are măsurători",
+   [
+    "schița e colorată",
+    "planul e mai urât",
+    "nimic"
+   ],
+   "Schița e după ochi."
+  ],
+  [
+   "Pe planul clasei: 3 rânduri a câte 3 bănci. Câte bănci sunt?",
+   "9",
+   [
+    "6",
+    "3",
+    "12"
+   ],
+   "3 × 3 = 9."
+  ],
+  [
+   "Pe planul clasei, ferestrele sunt pe peretele din stânga. La ce punct cardinal?",
+   "vest",
+   [
+    "est",
+    "nord",
+    "sud"
+   ],
+   "Stânga = vest."
+  ],
+  [
+   "Pe planul clasei, tabla e sus. La ce punct cardinal e tabla?",
+   "nord",
+   [
+    "sud",
+    "est",
+    "vest"
+   ],
+   "Sus = nord."
+  ],
+  [
+   "Pe planul locuinței, dormitorul e deasupra băii. Ce e la nord de baie?",
+   "dormitorul",
+   [
+    "bucătăria",
+    "holul",
+    "sufrageria"
+   ],
+   "Nordul e sus."
+  ],
+  [
+   "Pe planul locuinței, holul e în stânga băii. Unde e holul față de baie?",
+   "la vest",
+   [
+    "la est",
+    "la nord",
+    "la sud"
+   ],
+   "Stânga = vest."
+  ],
+  [
+   "O școală are parter și 2 etaje. De câte planuri are nevoie?",
+   "3",
+   [
+    "2",
+    "1",
+    "4"
+   ],
+   "Parter + 2 etaje = 3."
+  ],
+  [
+   "O clădire are parter și 4 etaje. Câte planuri facem?",
+   "5",
+   [
+    "4",
+    "1",
+    "6"
+   ],
+   "1 + 4 = 5."
+  ],
+  [
+   "Pe planul cartierului, sub Strada Florilor, în dreapta, e parcul. Unde e parcul față de stradă?",
+   "la sud",
+   [
+    "la nord",
+    "la vest",
+    "deasupra"
+   ],
+   "Jos = sud."
+  ],
+  [
+   "Gara este în coloana B, rândul 2. În ce pătrat e?",
+   "B2",
+   [
+    "2B",
+    "A2",
+    "B1"
+   ],
+   "Litera coloanei, apoi numărul rândului."
+  ],
+  [
+   "Parcul e în coloana C, rândul 1. În ce pătrat e?",
+   "C1",
+   [
+    "1C",
+    "A3",
+    "C3"
+   ],
+   "Coloana C, rândul 1."
+  ],
+  [
+   "Un loc din coloana D și rândul 2 este în pătratul...",
+   "D2",
+   [
+    "2D",
+    "B4",
+    "D4"
+   ],
+   "Întâi litera, apoi numărul."
+  ],
+  [
+   "Ce spunem întâi la pătratele planului orașului?",
+   "litera coloanei",
+   [
+    "numărul rândului",
+    "numele străzii",
+    "culoarea"
+   ],
+   "Apoi numărul rândului."
+  ],
+  [
+   "Scara: 1 cm pe plan = 1 m. Clasa are pe plan 8 cm. Cât are în realitate?",
+   "8 m",
+   [
+    "8 cm",
+    "80 m",
+    "1 m"
+   ],
+   "Fiecare cm = 1 m."
+  ],
+  [
+   "Scara: 1 cm pe plan = 1 m. Holul are pe plan 12 cm. Cât are în realitate?",
+   "12 m",
+   [
+    "12 cm",
+    "1 m",
+    "120 m"
+   ],
+   "12 × 1 m."
+  ],
+  [
+   "Ce desenăm pe planul localității, dar nu pe planul clasei?",
+   "gara și râul",
+   [
+    "băncile",
+    "catedra",
+    "dulapul"
+   ],
+   "Planul localității arată locuri mari."
+  ],
+  [
+   "Ce desenăm pe planul clasei, dar nu pe planul cartierului?",
+   "băncile",
+   [
+    "străzile",
+    "parcul",
+    "blocurile"
+   ],
+   "Pe planul cartierului nu încap băncile."
+  ],
+  [
+   "Planul de evacuare arată drumul cel mai...",
+   "scurt spre ieșire",
+   [
+    "lung prin școală",
+    "frumos",
+    "ascuns"
+   ],
+   "Ieșirea rapidă și sigură."
+  ],
+  [
+   "Camera Mariei are 4 m pe 3 m. Un pătrățel = 1 m. Câte pătrățele pe lungime?",
+   "4",
+   [
+    "3",
+    "7",
+    "12"
+   ],
+   "4 m = 4 pătrățele."
+  ],
+  [
+   "Camera Mariei: patul e lângă peretele de vest. Pe plan, unde e patul?",
+   "în stânga",
+   [
+    "în dreapta",
+    "sus",
+    "jos"
+   ],
+   "Vest = stânga."
+  ],
+  [
+   "Camera Mariei: biroul e sub fereastra de nord. Pe plan, unde e biroul?",
+   "sus",
+   [
+    "jos",
+    "în stânga",
+    "în dreapta"
+   ],
+   "Nord = sus."
+  ],
+  [
+   "Camera Mariei: dulapul e în colțul de sud-est. Pe plan, unde e dulapul?",
+   "jos, în dreapta",
+   [
+    "sus, în stânga",
+    "jos, în stânga",
+    "sus, în dreapta"
+   ],
+   "Sud = jos, est = dreapta."
+  ],
+  [
+   "Ușa e jos, în stânga planului. În ce colț e?",
+   "sud-vest",
+   [
+    "nord-est",
+    "sud-est",
+    "nord-vest"
+   ],
+   "Jos = sud, stânga = vest."
+  ],
+  [
+   "Ce greșeală e să desenezi banca cu picioare pe plan?",
+   "e văzută din față, nu de sus",
+   [
+    "nicio greșeală",
+    "e prea mică",
+    "e colorată"
+   ],
+   "Pe plan, banca e un dreptunghi."
+  ],
+  [
+   "Ce greșeală e să desenezi catedra mai mare decât toate băncile la un loc?",
+   "mărimile nu se potrivesc",
+   [
+    "nicio greșeală",
+    "e colorată",
+    "e prea mică"
+   ],
+   "Catedra e doar puțin mai mare decât o bancă."
+  ],
+  [
+   "Ce lipsește dintr-un plan fără legendă?",
+   "explicația semnelor",
+   [
+    "titlul",
+    "pereții",
+    "băncile"
+   ],
+   "Nu știm ce înseamnă culorile."
+  ],
+  [
+   "Un plan nu are săgeata nordului. Ce nu știm?",
+   "încotro e nordul",
+   [
+    "ce loc e",
+    "cât de mare e",
+    "ce culori are"
+   ],
+   "Săgeata arată nordul."
+  ],
+  [
+   "Cum afli unde e nordul în camera ta?",
+   "după soarele de dimineață, care e la est",
+   [
+    "după culoarea pereților din cameră",
+    "după ușă, care e mereu la nord",
+    "nu se poate"
+   ],
+   "Dimineața soarele e la est."
+  ],
+  [
+   "Pe planul locuinței, ce leagă camerele între ele?",
+   "ușile",
+   [
+    "ferestrele",
+    "pereții",
+    "tablourile"
+   ],
+   "Ușile dintre camere."
+  ],
+  [
+   "Planul cartierului arată străzile cu numele lor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Străzi cu nume, clădiri."
+  ],
+  [
+   "Pe planul localității desenăm fiecare bancă din parc.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar lucrurile importante."
+  ],
+  [
+   "Pe planul localității, ce culoare are parcul, de obicei?",
+   "verde",
+   [
+    "albastru",
+    "negru",
+    "gri"
+   ],
+   "Explicat în legendă."
+  ],
+  [
+   "Un pătrățel = 2 pași. Câte pătrățele pentru 8 pași?",
+   "4",
+   [
+    "8",
+    "16",
+    "2"
+   ],
+   "8 : 2 = 4."
+  ],
+  [
+   "Un pătrățel = 2 pași. Câte pătrățele pentru 18 pași?",
+   "9",
+   [
+    "18",
+    "36",
+    "6"
+   ],
+   "18 : 2 = 9."
+  ],
+  [
+   "Un pătrățel = 1 m. Camera are 5 m. Câte pătrățele desenăm?",
+   "5",
+   [
+    "10",
+    "1",
+    "50"
+   ],
+   "1 pătrățel pentru fiecare metru."
+  ],
+  [
+   "Scara: 1 cm = 1 m. Ușa are 1 m lățime. Cât desenăm pe plan?",
+   "1 cm",
+   [
+    "1 m",
+    "10 cm",
+    "100 cm"
+   ],
+   "1 m în realitate = 1 cm pe plan."
+  ],
+  [
+   "Pe planul orașului, unde e pătratul A1?",
+   "sus, în stânga",
+   [
+    "jos, în dreapta",
+    "în mijloc",
+    "sus, în dreapta"
+   ],
+   "Prima coloană, primul rând."
+  ],
+  [
+   "De ce planul de evacuare e important?",
+   "arată ieșirea în caz de pericol",
+   [
+    "arată orarul",
+    "e decorativ",
+    "arată notele"
+   ],
+   "Ne conduce afară repede."
+  ],
+  [
+   "Pe planul școlii, cancelaria e la est de clasa ta. Pe plan, unde e?",
+   "în dreapta",
+   [
+    "în stânga",
+    "sus",
+    "jos"
+   ],
+   "Est = dreapta."
+  ],
+  [
+   "Pe planul școlii, sala de sport e la sud. Pe plan, unde e?",
+   "jos",
+   [
+    "sus",
+    "în stânga",
+    "în dreapta"
+   ],
+   "Sud = jos."
+  ],
+  [
+   "Ce arată „Aici ești tu” pe un plan?",
+   "locul unde stai acum",
+   [
+    "ieșirea",
+    "toaleta",
+    "gara"
+   ],
+   "Te ajută să pornești corect."
+  ],
+  [
+   "Pe planul locuinței, sufrageria e la sud de dormitor. Pe plan, unde e?",
+   "sub dormitor",
+   [
+    "deasupra dormitorului",
+    "în stânga",
+    "în dreapta"
+   ],
+   "Sud = jos."
+  ],
+  [
+   "Ce lucru NU e un element al planului?",
+   "rama tabloului",
+   [
+    "titlul",
+    "legenda",
+    "scara"
+   ],
+   "Titlu, semne, legendă, săgeată, scară."
+  ],
+  [
+   "Câte elemente are un plan, după lecție?",
+   "5",
+   [
+    "3",
+    "2",
+    "10"
+   ],
+   "Titlul, semnele, legenda, săgeata, scara."
+  ]
+ ],
+ "greu": [
+  [
+   "Clasa are 16 pași lungime și 12 pași lățime. Un pătrățel = 2 pași. Ce dreptunghi desenăm?",
+   "8 pe 6 pătrățele",
+   [
+    "16 pe 12 pătrățele",
+    "4 pe 3 pătrățele",
+    "32 pe 24 pătrățele"
+   ],
+   "16 : 2 = 8, 12 : 2 = 6."
+  ],
+  [
+   "Clasa are 16 pași, ceea ce înseamnă cam câți metri?",
+   "8 m",
+   [
+    "16 m",
+    "32 m",
+    "4 m"
+   ],
+   "2 pași ≈ 1 m."
+  ],
+  [
+   "Un pătrățel = 4 pași. Holul are 20 de pași. Câte pătrățele desenăm?",
+   "5",
+   [
+    "4",
+    "20",
+    "80"
+   ],
+   "20 : 4 = 5."
+  ],
+  [
+   "Pe plan, banca are 2 pătrățele. Un pătrățel = 1 pas. Câți pași are banca?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "2 × 1 = 2."
+  ],
+  [
+   "Pe plan, sala are 9 pătrățele. Un pătrățel = 2 pași. Câți pași are sala?",
+   "18",
+   [
+    "9",
+    "11",
+    "4"
+   ],
+   "9 × 2 = 18."
+  ],
+  [
+   "Scara: 1 cm = 1 m. Camera are 5 m. Cât desenăm pe plan?",
+   "5 cm",
+   [
+    "5 m",
+    "50 cm",
+    "1 cm"
+   ],
+   "5 m în realitate = 5 cm pe plan."
+  ],
+  [
+   "Scara: 1 cm = 2 m. Curtea are pe plan 10 cm. Cât are în realitate?",
+   "20 m",
+   [
+    "10 m",
+    "5 m",
+    "12 m"
+   ],
+   "10 × 2 = 20."
+  ],
+  [
+   "Scara: 1 cm = 10 m. Strada are pe plan 6 cm. Cât are în realitate?",
+   "60 m",
+   [
+    "6 m",
+    "16 m",
+    "600 m"
+   ],
+   "6 × 10 = 60."
+  ],
+  [
+   "Ce plan e micșorat cel mai mult?",
+   "planul localității",
+   [
+    "planul clasei",
+    "planul camerei",
+    "planul locuinței"
+   ],
+   "Locul cel mai mare."
+  ],
+  [
+   "Ce plan are cele mai multe amănunte?",
+   "planul clasei",
+   [
+    "planul cartierului",
+    "planul localității",
+    "planul județului"
+   ],
+   "Locul mic se micșorează mai puțin."
+  ],
+  [
+   "Ordonează planurile de la cel mai puțin micșorat la cel mai micșorat.",
+   "clasă, școală, cartier, localitate",
+   [
+    "localitate, cartier, școală, clasă",
+    "cartier, clasă, localitate, școală",
+    "școală, localitate, clasă"
+   ],
+   "Locul mai mare, micșorat mai mult."
+  ],
+  [
+   "Pe planul orașului, gara e în B2, iar parcul în C2. Unde e parcul față de gară?",
+   "la est",
+   [
+    "la vest",
+    "la nord",
+    "la sud"
+   ],
+   "Coloana C e în dreapta lui B."
+  ],
+  [
+   "Pe planul orașului, primăria e în B1, iar gara în B2. Unde e gara față de primărie?",
+   "la sud",
+   [
+    "la nord",
+    "la est",
+    "la vest"
+   ],
+   "Rândul 2 e sub rândul 1."
+  ],
+  [
+   "Pe planul orașului, școala e în A1. Ce pătrat e chiar în dreapta ei?",
+   "B1",
+   [
+    "A2",
+    "B2",
+    "C1"
+   ],
+   "Aceeași linie, coloana următoare."
+  ],
+  [
+   "Pe planul orașului, spitalul e în C3. Ce pătrat e chiar deasupra lui?",
+   "C2",
+   [
+    "C4",
+    "B3",
+    "D3"
+   ],
+   "Rândul de deasupra."
+  ],
+  [
+   "Un plan arată: tabla sus, ușa jos în dreapta. Unde e ușa?",
+   "în colțul de sud-est",
+   [
+    "la nord-vest",
+    "la nord-est",
+    "la sud-vest"
+   ],
+   "Jos = sud, dreapta = est."
+  ],
+  [
+   "Dormitorul e la nord de baie, holul la vest de baie. Pe plan, unde e holul?",
+   "în stânga băii",
+   [
+    "deasupra băii",
+    "sub baie",
+    "în dreapta băii"
+   ],
+   "Vest = stânga."
+  ],
+  [
+   "Bucătăria e la est de sufragerie. Pe plan, unde e bucătăria?",
+   "în dreapta sufrageriei",
+   [
+    "în stânga",
+    "deasupra",
+    "dedesubt"
+   ],
+   "Est = dreapta."
+  ],
+  [
+   "O clădire are subsol, parter și 3 etaje. Câte planuri facem?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "1 + 1 + 3 = 5."
+  ],
+  [
+   "De ce facem câte un plan pentru fiecare nivel?",
+   "nivelurile sunt unele peste altele",
+   [
+    "arată mai frumos pe holurile școlii",
+    "e mai ieftin",
+    "nu facem"
+   ],
+   "Un plan nu poate arăta etajele suprapuse."
+  ],
+  [
+   "Pe un plan, banca e mai mare decât clasa. Ce e greșit?",
+   "mărimile nu sunt potrivite",
+   [
+    "culorile",
+    "titlul",
+    "nimic"
+   ],
+   "Mărimile trebuie potrivite."
+  ],
+  [
+   "Un plan are bănci roșii și catedra albastră, dar n-are legendă. Ce problemă e?",
+   "nu știm ce înseamnă culorile",
+   [
+    "culorile sunt interzise pe un plan adevărat",
+    "băncile trebuie verzi",
+    "nu e nicio problemă"
+   ],
+   "Legenda explică semnele."
+  ],
+  [
+   "Ana a desenat clasa după ochi, fără să măsoare. Ce a făcut?",
+   "o schiță",
+   [
+    "un plan",
+    "o hartă",
+    "o legendă"
+   ],
+   "Schița e după ochi."
+  ],
+  [
+   "Dan a măsurat clasa și a desenat-o micșorată la fel. Ce a făcut?",
+   "un plan",
+   [
+    "o schiță",
+    "un portret",
+    "o legendă"
+   ],
+   "Planul e cu măsurători."
+  ],
+  [
+   "Ce element al planului lipsește: are titlu, semne, legendă, săgeată, dar nu știm cât e de micșorat.",
+   "scara",
+   [
+    "titlul",
+    "legenda",
+    "săgeata"
+   ],
+   "Scara arată micșorarea."
+  ],
+  [
+   "Pe planul camerei, patul e lângă peretele din stânga. Spre ce punct cardinal e peretele?",
+   "vest",
+   [
+    "est",
+    "nord",
+    "sud"
+   ],
+   "Stânga = vest."
+  ],
+  [
+   "Fereastra camerei e la est. Pe plan, pe ce perete o desenăm?",
+   "pe cel din dreapta",
+   [
+    "pe cel din stânga",
+    "pe cel de sus",
+    "pe cel de jos"
+   ],
+   "Est = dreapta."
+  ],
+  [
+   "Dimineața soarele intră pe fereastra din fața ta. Unde e nordul?",
+   "la stânga ta",
+   [
+    "la dreapta ta",
+    "în spatele tău",
+    "în fața ta"
+   ],
+   "Fereastra e la est; cu fața la est, nordul e la stânga."
+  ],
+  [
+   "De ce nu desenăm mesele pe planul cartierului?",
+   "sunt prea mici, nu încap",
+   [
+    "sunt urâte",
+    "sunt interzise de lege pe planuri",
+    "sunt pe stradă"
+   ],
+   "Păstrăm lucrurile importante."
+  ],
+  [
+   "Care element e cel mai important pe planul de evacuare?",
+   "săgețile spre ieșire",
+   [
+    "culoarea băncilor",
+    "numele profesorilor",
+    "orarul"
+   ],
+   "Drumul spre ieșire."
+  ],
+  [
+   "Clasa are pe plan 8 pe 6 pătrățele, un pătrățel = 1 m. Ce suprafață are, în pătrățele?",
+   "48",
+   [
+    "14",
+    "28",
+    "86"
+   ],
+   "8 × 6 = 48."
+  ],
+  [
+   "Camera are 4 m pe 3 m. Câte pătrățele de 1 m acoperă podeaua?",
+   "12",
+   [
+    "7",
+    "14",
+    "43"
+   ],
+   "4 × 3 = 12."
+  ],
+  [
+   "Pe plan, 3 rânduri a câte 4 bănci. Câte bănci are clasa?",
+   "12",
+   [
+    "7",
+    "34",
+    "16"
+   ],
+   "3 × 4 = 12."
+  ],
+  [
+   "Ce pas de lucru vine după măsurarea clasei?",
+   "alegem câți pași ține un pătrățel",
+   [
+    "scriem titlul",
+    "desenăm băncile direct, fără pereți",
+    "colorăm toată pagina"
+   ],
+   "Apoi pereții, ușa, ferestrele."
+  ],
+  [
+   "Ce faci dacă clasa nu încape pe caiet cu 1 pătrățel = 1 pas?",
+   "micșorez mai mult: 1 pătrățel = 2 pași",
+   [
+    "desenez doar jumătate din clasă",
+    "lipesc foi una de alta, fără să micșorez",
+    "renunț"
+   ],
+   "Aceeași micșorare pentru tot planul."
+  ],
+  [
+   "Scara: 1 cm = 2 m. Camera are 6 m. Cât desenăm pe plan?",
+   "3 cm",
+   [
+    "6 cm",
+    "12 cm",
+    "2 cm"
+   ],
+   "6 : 2 = 3."
+  ],
+  [
+   "Scara: 1 cm = 5 m. Curtea are 30 m. Cât desenăm pe plan?",
+   "6 cm",
+   [
+    "30 cm",
+    "5 cm",
+    "25 cm"
+   ],
+   "30 : 5 = 6."
+  ],
+  [
+   "Pe plan, banca are 1 cm, catedra 2 cm. Scara: 1 cm = 1 m. Cât de lungă e catedra?",
+   "2 m",
+   [
+    "1 m",
+    "3 m",
+    "20 m"
+   ],
+   "2 × 1 m."
+  ],
+  [
+   "Pe planul orașului, gara e în B2. Ce pătrat e chiar sub ea?",
+   "B3",
+   [
+    "B1",
+    "A2",
+    "C2"
+   ],
+   "Rândul următor, jos."
+  ],
+  [
+   "Pe planul orașului, parcul e în C1, iar școala în A1. Unde e școala față de parc?",
+   "la vest",
+   [
+    "la est",
+    "la nord",
+    "la sud"
+   ],
+   "Coloana A e în stânga lui C."
+  ],
+  [
+   "Pe planul orașului, spitalul e în D4, iar primăria în D1. Unde e primăria față de spital?",
+   "la nord",
+   [
+    "la sud",
+    "la est",
+    "la vest"
+   ],
+   "Rândul 1 e sus."
+  ],
+  [
+   "Pe plan, ușa e sus, în dreapta. În ce colț e?",
+   "nord-est",
+   [
+    "sud-est",
+    "nord-vest",
+    "sud-vest"
+   ],
+   "Sus = nord, dreapta = est."
+  ],
+  [
+   "Pe plan, dulapul e jos, în stânga. În ce colț e?",
+   "sud-vest",
+   [
+    "nord-vest",
+    "sud-est",
+    "nord-est"
+   ],
+   "Jos = sud, stânga = vest."
+  ],
+  [
+   "Clasa are 20 de pași lungime și 16 lățime. Un pătrățel = 4 pași. Ce dreptunghi desenăm?",
+   "5 pe 4 pătrățele",
+   [
+    "20 pe 16",
+    "10 pe 8",
+    "4 pe 5 pe 2"
+   ],
+   "20 : 4 = 5, 16 : 4 = 4."
+  ],
+  [
+   "Ce plan alegi ca să găsești gara într-un oraș necunoscut?",
+   "planul orașului",
+   [
+    "planul clasei",
+    "planul camerei",
+    "planul școlii"
+   ],
+   "Gara e pe planul localității."
+  ],
+  [
+   "Ce plan alegi ca să ieși repede din școală la alarmă?",
+   "planul de evacuare",
+   [
+    "planul orașului",
+    "planul camerei",
+    "planul locuinței"
+   ],
+   "Săgețile verzi."
+  ],
+  [
+   "Ce plan alegi ca să așezi mobila în camera nouă?",
+   "planul camerei",
+   [
+    "planul orașului",
+    "planul localității",
+    "planul cartierului"
+   ],
+   "Planul locuinței sau al camerei."
+  ],
+  [
+   "De ce planul localității are mai puține amănunte decât planul clasei?",
+   "e micșorat mai mult",
+   [
+    "e mai urât",
+    "e mai vechi",
+    "nu e adevărat"
+   ],
+   "Păstrăm doar lucrurile importante."
+  ],
+  [
+   "Ce greșeală e: „Pe planul orașului am desenat fiecare bancă din parc.”?",
+   "sunt prea multe amănunte",
+   [
+    "nicio greșeală",
+    "băncile trebuie roșii",
+    "parcul nu se desenează"
+   ],
+   "Doar lucrurile importante."
+  ],
+  [
+   "Pe planul orașului, gara e în B2. Ce pătrat e chiar în stânga ei?",
+   "A2",
+   [
+    "C2",
+    "B1",
+    "B3"
+   ],
+   "Coloana dinainte, același rând."
+  ],
+  [
+   "Scara: 1 cm = 1 m. Pe plan, clasa are 8 cm pe 6 cm. Cât are în realitate?",
+   "8 m pe 6 m",
+   [
+    "8 cm pe 6 cm",
+    "80 m pe 60 m",
+    "4 m pe 3 m"
+   ],
+   "Fiecare cm = 1 m."
+  ]
+ ]
+}
