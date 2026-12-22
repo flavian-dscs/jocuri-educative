@@ -60,7 +60,7 @@ db.exec(`CREATE TABLE IF NOT EXISTS cufar_jocuri (
 
 /** Titlul și iconița unui joc (al aplicației sau al clasei). */
 function info(id) {
-  if (APP[id]) return { titlu: APP[id][0], icon: APP[id][1], fel: 'app' };
+  if (Object.hasOwn(APP, String(id))) return { titlu: APP[id][0], icon: APP[id][1], fel: 'app' };
   const g = require('./games').GAMES.find((x) => x.id === id);
   return g ? { titlu: g.title, icon: g.icon, fel: 'clasa' } : null;
 }

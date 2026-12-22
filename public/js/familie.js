@@ -46,7 +46,13 @@ let EU = null; // răspunsul de la /eu
 const PRAG = 8; // răspunsuri corecte din 10 ca să deschidă lecția următoare (la fel ca pe server)
 let materieAleasa = {}; // pe copil: ultima materie deschisă
 
-const pagina = (...k) => app.replaceChildren(h('main', { class: 'f-pagina' }, ...k));
+// titlul ecranului (fără rândul mic de sub el): dacă se schimbă, e alt ecran și începe de sus
+const titluEcran = () => app.querySelector('.f-bara .nume')?.firstChild?.textContent ?? null;
+const pagina = (...k) => {
+  const inainte = titluEcran();
+  app.replaceChildren(h('main', { class: 'f-pagina' }, ...k));
+  if (titluEcran() !== inainte) scrollTo(0, 0);
+};
 // ecranele scurte (cine învață, PIN-ul): la mijlocul ecranului, aproape de degetele copiilor
 const paginaCentrata = (...k) => app.replaceChildren(h('main', { class: 'f-pagina centru' }, ...k));
 const card = (...k) => h('section', { class: 'f-card' }, ...k);
@@ -527,10 +533,15 @@ async function zonaParinte(mesajSus) {
     h('button', { class: 'f-btn', type: 'submit' }, '+ Adaugă copilul'));
   copilForm.onsubmit = async (ev) => {
     ev.preventDefault();
+    // un dublu-clic pe „Adaugă copilul” nu adaugă copilul de două ori
+    const btn = copilForm.querySelector('button[type=submit]');
+    if (btn.disabled) return;
+    btn.disabled = true;
     try {
       const r = await api('/copii', Object.fromEntries(new FormData(copilForm)));
       zonaParinte(`${r.copil.first_name} a fost adăugat${r.copil.gender === 'F' ? 'ă' : ''}. Apasă „Gata” și alege-i profilul.`);
     } catch (e) {
+      btn.disabled = false;
       copilMesaj.replaceChildren(eroare(e.message));
     }
   };
@@ -692,7 +703,7 @@ async function prieteniParinte(el) {
   };
   el.replaceChildren(
     h('h2', {}, '👫 Prietenii copiilor'),
-    h('p', { class: 'f-mic' }, 'Copiii pot fi prieteni doar dacă aprobă ambii părinți. Dați codul copilului dumneavoastră părintelui unui prieten, sau scrieți aici codul primit de la el. Prietenii își văd doar prenumele, avatarul și progresul și își pot trimite doar reacții gata scrise (👏 🔥 💪 ⭐). Nu există mesaje libere.'),
+    h('p', { class: 'f-mic' }, 'Copiii pot fi prieteni doar dacă aprobă ambii părinți. Dați codul copilului dumneavoastră părintelui unui prieten, sau scrieți aici codul primit de la el. Prietenii își văd doar prenumele, avatarul și progresul și își pot trimite reacții gata scrise (👏 🔥 💪 ⭐). Chatul dintre ei îl porniți sau îl opriți mai jos.'),
     h('div', { class: 'f-prieteni-mesaj' }),
     mesaj,
     ...d.copii.map(copil),
@@ -2124,7 +2135,7 @@ function cronometruJoc(c, ramas, laFinal, opt = {}) {
   const pill = h('span', { class: 'lume-btn timp' });
   const arata = (r) => {
     pill.style.display = r == null ? 'none' : '';
-    pill.textContent = `⏱️ ${Math.max(1, Math.ceil((r || 0) / 60))} min`;
+    pill.textContent = `⏱️ ${r > 0 ? Math.max(1, Math.ceil(r / 60)) : 0} min`; // „1 min” doar cât mai e timp
     pill.classList.toggle('putin', r != null && r < 120);
     avertismentTimp(c, r);
   };
@@ -3896,14 +3907,16 @@ function jocuriCard(c) {
   const cf = cufar[c.id];
   // jocurile aplicației: doar cele deschise; restul așteaptă în Cufăr
   const daca = (id, el) => (jocDeschis(id) ? el : null);
+  // ce nu-și verifică singur timpul de azi: după ce s-a terminat, „Gata pe azi!” (cu oferta de timp câștigat)
+  const cuTimp = (f) => () => (c.ramas === 0 ? gataPeAzi(c) : f());
   return h('div', { class: 'f-jocuri' },
     h('button', { class: 'f-joc joaca', onclick: () => joacaEcran(c) }, h('span', { class: 'ic' }, '🎮'), h('b', {}, 'Hai la joacă'), h('small', {}, 'Singur, cu Kooli, cu un prieten sau cu familia')),
     h('button', { class: 'f-joc atelier', onclick: () => atelier(c) }, h('span', { class: 'ic' }, '🎨'), h('b', {}, 'Atelierul de pictură'), h('small', {}, 'Sute de planșe de pictat')),
     h('a', { class: 'f-joc lectii', href: `/lectie-animata.html?copil=${c.id}` }, h('span', { class: 'ic' }, '🎬'), h('b', {}, 'Lecții animate'), h('small', {}, 'Cu profesorii materiilor ⭐')),
-    h('button', { class: 'f-joc povesti', onclick: () => povestiEcran(c) }, h('span', { class: 'ic' }, '📚'), h('b', {}, 'Povești'), h('small', {}, 'Ascultă, citește, răspunde')),
-    h('button', { class: 'f-joc benzi', onclick: () => benziFamilie(c) }, h('span', { class: 'ic' }, '⚡'), h('b', {}, 'Kooli Fulger'), h('small', {}, 'Benzi desenate · episod nou lunea')),
-    h('button', { class: 'f-joc scriem', onclick: () => scriemFamilie(c) }, h('span', { class: 'ic' }, '✍️'), h('b', {}, 'Scriem'), h('small', {}, 'Litere și cifre cu degetul')),
-    h('button', { class: 'f-joc muzeu', onclick: () => modul('muzeu').then((M) => M.muzeuEcran(c, { pagina, api, acasa, confetti: confettiSimplu })) }, h('span', { class: 'ic' }, '🏛️'), h('b', {}, 'Muzeul meu'), h('small', {}, 'Dinozauri și multe altele')),
+    h('button', { class: 'f-joc povesti', onclick: cuTimp(() => povestiEcran(c)) }, h('span', { class: 'ic' }, '📚'), h('b', {}, 'Povești'), h('small', {}, 'Ascultă, citește, răspunde')),
+    h('button', { class: 'f-joc benzi', onclick: cuTimp(() => benziFamilie(c)) }, h('span', { class: 'ic' }, '⚡'), h('b', {}, 'Kooli Fulger'), h('small', {}, 'Benzi desenate · episod nou lunea')),
+    h('button', { class: 'f-joc scriem', onclick: cuTimp(() => scriemFamilie(c)) }, h('span', { class: 'ic' }, '✍️'), h('b', {}, 'Scriem'), h('small', {}, 'Litere și cifre cu degetul')),
+    h('button', { class: 'f-joc muzeu', onclick: cuTimp(() => modul('muzeu').then((M) => M.muzeuEcran(c, { pagina, api, acasa, confetti: confettiSimplu }))) }, h('span', { class: 'ic' }, '🏛️'), h('b', {}, 'Muzeul meu'), h('small', {}, 'Dinozauri și multe altele')),
     daca('lume', h('button', { class: 'f-joc lume', onclick: () => lumeEcran(c) }, h('span', { class: 'ic' }, '🏗️'), h('b', {}, 'Lumea Cuburilor'), h('small', {}, 'Construiește-ți insula'))),
     daca('oras', h('button', { class: 'f-joc oras', onclick: () => orasEcran(c) }, h('span', { class: 'ic' }, '🏙️'), h('b', {}, 'Orașul Isteț'), h('small', {}, 'Condu prin oraș și lucrează'))),
     daca('sah', h('button', { class: 'f-joc sah', onclick: () => sahFamilie(c) }, h('span', { class: 'ic' }, '♟️'), h('b', {}, 'Școala de șah'), h('small', {}, 'Învață cu Poni, ia centurile'))),
@@ -3914,7 +3927,7 @@ function jocuriCard(c) {
     daca('meserii', h('button', { class: 'f-joc meserii', onclick: () => meseriiEcran(c) }, h('span', { class: 'ic' }, '👷'), h('b', {}, 'De-a meseriile'), h('small', {}, 'Doctor, pompier, pilot…'))),
     daca('traseu', h('button', { class: 'f-joc traseu', onclick: () => traseuEcran(c) }, h('span', { class: 'ic' }, '🏃'), h('b', {}, 'Traseul cu obstacole'), h('small', {}, 'Sari peste lavă!'))),
     daca('traseu-meu', h('button', { class: 'f-joc traseu-meu', onclick: () => traseeMeleEcran(c) }, h('span', { class: 'ic' }, '🛠️'), h('b', {}, 'Traseul meu'), h('small', {}, 'Fă-l tu, joacă-l cu prietenii'))),
-    daca('animale', h('button', { class: 'f-joc animale', onclick: () => animaleEcran(c) }, h('span', { class: 'ic' }, '🥚'), h('b', {}, 'Animăluțele mele'), h('small', {}, 'Clocește și crește-le'))),
+    daca('animale', h('button', { class: 'f-joc animale', onclick: cuTimp(() => animaleEcran(c)) }, h('span', { class: 'ic' }, '🥚'), h('b', {}, 'Animăluțele mele'), h('small', {}, 'Clocește și crește-le'))),
     h('button', { class: 'f-joc abtibilduri', onclick: () => abtibildeEcran(c) }, h('span', { class: 'ic' }, '📒'), h('b', {}, 'Albumul meu'), h('small', {}, 'Un abțibild pentru fiecare lecție')),
     daca('magazin', h('button', { class: 'f-joc magazin', onclick: () => magazinEcran(c) }, h('span', { class: 'ic' }, '🏪'), h('b', {}, 'Magazinul meu'), h('small', {}, 'Vinde și dă restul'))),
     h('button', { class: 'f-joc garderoba', onclick: () => garderoba(c) }, h('span', { class: 'ic' }, '👕'), h('b', {}, 'Garderoba'), h('small', {}, 'Îmbracă-ți personajul')),
@@ -6201,6 +6214,7 @@ async function acasa(c, mesaj, deschideLectia = null, nivel = null) {
     return pagina(card(eroare(e.message), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: cineInvata }, '← Înapoi'))));
   }
   c.noapte = d.noapte || null;
+  c.ramas = d.ramas; // 0 = s-a terminat timpul de azi: și poveștile, muzeul sau animăluțele așteaptă până mâine
   if (c.noapte) return ecranNoapte(c);
   // venim din lecția animată: direct la exercițiile lecției
   if (deschideLectia && d.ramas !== 0) {
@@ -6580,9 +6594,16 @@ function intrebari(titlu, lista, gata, iesire, c = null, opt = {}) {
       ? intrebareScrisa(ex, (bine, scris) => dupaRaspuns(ex, bine, scris))
       : J.raspunsuri(ex, { taste: ['1', '2', '3', '4'], onRaspuns: (corect) => dupaRaspuns(ex, corect) });
     zona.replaceChildren(nod);
+    faraAtingereDubla(nod);
     if (citimNoi) setTimeout(() => nod.isConnected && !nod.classList.contains('raspuns-dat') && J.citeste(scrisa ? { ...ex, choices: [] } : ex, nod), 350);
   }
   urmatoarea();
+}
+/** Atingerea a doua dintr-un dublu-clic pe „Următoarea ▶” nu răspunde din greșeală la întrebarea nouă (care apare chiar sub deget). */
+function faraAtingereDubla(nod, ms = 400) {
+  const pana = Date.now() + ms;
+  const opreste = (e) => Date.now() < pana && (e.stopPropagation(), e.preventDefault());
+  for (const ev of ['pointerdown', 'click']) nod.addEventListener(ev, opreste, true);
 }
 
 // ------------------------------------------------------------------- Kooli se gândește (în loc de „Se încarcă…”)
@@ -6780,6 +6801,7 @@ function rezultatLectie(c, l, m, r, x = {}) {
     r.reusita ? null : ceSaRetii(gresite),
     // o singură monedă vizibilă: bănuții (XP se vede doar ca „Nivelul N”)
     r.stelute || r.coins || r.levelUp ? h('div', { class: 'f-recompensa' }, r.stelute ? h('span', {}, `+${r.stelute} ⭐`) : null, r.coins ? h('span', {}, `💰 +${r.coins} bănuți`) : null, r.levelUp ? h('span', {}, `🎉 Nivelul ${r.level}!`) : null) : null,
+    r.stele_deja ? h('p', { class: 'f-mic f-centru' }, 'Steluțele lecției ăsteia le-ai primit azi. Ce exersezi acum te ajută să știi și mai bine! 💪') : null,
     abtibildPrimit(c, r.abtibild),
     r.promisiune ? baraPromisiune(r.promisiune, r.promisiune.adunate - (r.stelute || 0), r.promisiune_atinsa) : null,
     urm?.noua ? h('div', { class: 'f-deblocat' }, '🔓 S-a deschis lecția următoare: ', h('b', {}, urm.titlu)) : null,

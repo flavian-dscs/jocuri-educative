@@ -40,8 +40,8 @@ test('prieteni, reacții, ligă și provocări', async () => {
     // codurile de prieten
     let pm = (await mama('GET', '/prieteni')).body.copii;
     const codAna = pm.find((c) => c.id === ana.id).cod;
-    assert.match(codAna, /^ANAMARIA-\d{4}$/);
-    assert.match((await tata('GET', '/prieteni')).body.copii[0].cod, /^DAN-\d{4}$/);
+    assert.match(codAna, /^ANAMARIA-\d{6}$/);
+    assert.match((await tata('GET', '/prieteni')).body.copii[0].cod, /^DAN-\d{6}$/);
     const codDan = (await tata('GET', '/prieteni')).body.copii[0].cod;
 
     // frații devin prieteni direct

@@ -120,7 +120,7 @@ const locBun = (s, loc) => {
 /** Pune o plantă a lunii într-un strat gol. */
 function planteaza(s, { loc, planta } = {}) {
   const n = locBun(s, loc);
-  const p = G.PLANTA[planta];
+  const p = Object.hasOwn(G.PLANTA, String(planta)) ? G.PLANTA[planta] : null;
   if (!p) throw new HttpError(400, 'Planta nu există.');
   if (!p.luni.includes(luna())) throw new HttpError(400, `${p.nume} nu se pune în luna asta.`);
   if (one('SELECT 1 AS da FROM gradina_strat WHERE student_id = ? AND loc = ?', s.id, n)) throw new HttpError(409, 'Stratul e ocupat.');

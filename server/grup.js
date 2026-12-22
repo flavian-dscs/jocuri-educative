@@ -63,7 +63,7 @@ function stareCamera(c, s) {
 
 /** Gazda deschide camera (sau o regăsește pe cea deschisă) pentru un joc. */
 function deschide(s, joc) {
-  if (!JOCURI[joc]) throw new HttpError(400, 'Jocul ăsta nu se poate juca în grup.');
+  if (!Object.hasOwn(JOCURI, String(joc))) throw new HttpError(400, 'Jocul ăsta nu se poate juca în grup.');
   let c = cameraGazdei(s.id, joc);
   if (!c) {
     c = { id: crypto.randomBytes(8).toString('base64url'), joc, gazda: s.id, invitati: new Map(), alungati: new Set(), membri: new Map(), creat: Date.now(), atins: Date.now() };

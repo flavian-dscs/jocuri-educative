@@ -27,12 +27,31 @@ const FRAZE = [
 const EMOJI = ['😀', '😂', '😍', '👍', '👏', '🔥', '⭐', '🎉', '💪', '🦉', '❤️', '😮'];
 
 // ---------- filtrul ----------
+// litere care arată ca cele latine (chirilice, grecești): „рula” cu „р” chirilic e tot „pula”
+const SOSII = { а: 'a', в: 'b', е: 'e', ё: 'e', к: 'k', м: 'm', н: 'h', о: 'o', р: 'p', с: 'c', т: 't', у: 'y', х: 'x', і: 'i', ї: 'i', ј: 'j', ѕ: 's', ԁ: 'd', ӏ: 'l', ь: 'b', α: 'a', β: 'b', ε: 'e', η: 'n', ι: 'i', κ: 'k', μ: 'u', ν: 'v', ο: 'o', ρ: 'p', τ: 't', υ: 'u', χ: 'x', ω: 'w' };
+/** Cifrele din orice alfabet (arabe, devanagari…) → 0–9 (cifrele lățite le face NFKC). */
+function cifreAscii(t) {
+  // cifrele fiecărui alfabet stau la rând (0…9) în Unicode: poziția în șirul de cifre dă valoarea
+  return t.replace(/[^\x00-\x7f]/gu, (d) => {
+    if (!/\p{Nd}/u.test(d)) return d;
+    const cp = d.codePointAt(0);
+    let k = 0;
+    while (k < 60 && /\p{Nd}/u.test(String.fromCodePoint(cp - k - 1))) k++;
+    return String(k % 10);
+  });
+}
+/** Textul „curățat” de trucuri: forme lățite, caractere invizibile, litere-sosii, cifre străine, puncte ciudate. */
+function curat(text) {
+  return cifreAscii(String(text).normalize('NFKC').replace(/\p{Cf}/gu, ''))
+    .toLowerCase()
+    .replace(/[\u0400-\u04ff\u0370-\u03ff]/g, (c) => SOSII[c] || c)
+    .replace(/[。｡․∙·•]/g, '.');
+}
+/** Fără diacritice (ș → s, ă → a). */
+const faraDiacritice = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '');
 /** Litere mici, fără diacritice, cu „l33t” întors în litere și literele repetate strânse („proooost” → „prost”). */
 function normal(text) {
-  return String(text)
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
+  return faraDiacritice(curat(text))
     .replace(/[0@4$31!|7]/g, (c) => ({ 0: 'o', '@': 'a', 4: 'a', $: 's', 3: 'e', 1: 'i', '!': 'i', '|': 'i', 7: 't' })[c])
     .replace(/(.)\1{2,}/g, '$1');
 }
@@ -40,16 +59,48 @@ const CUVINTE = new Set(['pula', 'puli', 'pulii', 'muie', 'fut', 'fute', 'futi',
 const RADACINI = ['pizd', 'futu', 'futut', 'muist', 'curv', 'tarf', 'idiot', 'dobitoc', 'tampit', 'retard', 'jeg', 'labagi', 'bulangi', 'poponar', 'nesimtit', 'handicap', 'cacat', 'kkt', 'pisat', 'imbecil', 'cretin', 'debil', 'nenorocit', 'javr', 'zdreant', 'sugaci'];
 const FRAZE_RELE = ['te omor', 'te bat', 'te ucid', 'te tai', 'sinucid', 'sa mori', 'nu mai vorbi cu', 'nu esti prieten', 'te urasc', 'urasc'];
 const APLICATII = ['whatsapp', 'whats', 'insta', 'instagram', 'tiktok', 'tik tok', 'snap', 'snapchat', 'discord', 'telegram', 'facebook', 'messenger', 'viber', 'signal', 'roblox', 'youtube', 'twitch', 'skype', 'zoom'];
-const PERSONALE = ['unde stai', 'unde locuiesti', 'adresa', 'strada', 'str ', 'bloc', 'parola', 'telefon', 'nr tau', 'numarul tau', 'numar de', 'poza', 'poze', 'fotografie', 'selfie', 'camera', 'vino la mine', 'ne vedem', 'nu le spune', 'nu spune', 'secret'];
+const PERSONALE = ['unde stai', 'unde locuiesti', 'adresa', 'strada', 'str ', 'bloc', 'parola', 'pass', 'password', 'pin', 'telefon', 'nr tau', 'numarul tau', 'numar de', 'poza', 'poze', 'fotografie', 'selfie', 'camera', 'vino la mine', 'ne vedem', 'nu le spune', 'nu spune', 'secret',
+  // întâlniri
+  'ne intalnim', 'sa ne intalnim', 'intalnire', 'ne gasim', 'te astept la', 'te astept in', 'vin la tine', 'vii la mine', 'vino la', 'hai la mine', 'hai la tine', 'la mine acasa', 'la tine acasa'];
+// adrese: tipul străzii (cu un nume după el) sau „nr / ap / bl / sc / et” urmat de un număr
+const ADRESA = /\b(bulevardul|bulevard|bdul|bd|calea(?!\s+lactee)|soseaua|aleea|splaiul|strada|str)\b\.?\s+[a-z]{3,}|\b(nr|numarul|ap|apartament|apartamentul|bl|sc|scara|et|etaj|etajul|sector|sectorul)\b\.?\s*\d/;
+// cifrele scrise cu litere („zero șapte doi doi…”)
+const NUMERE = new Set(['zero', 'unu', 'una', 'doi', 'doua', 'trei', 'patru', 'cinci', 'sase', 'sapte', 'opt', 'noua', 'zece']);
+/** Câte cifre (scrise cu cifre sau cu litere) are mesajul și dacă e doar din numere (o bucată de număr de telefon). */
+function numere(text) {
+  const t = faraDiacritice(curat(text));
+  const cifre = (t.match(/\d/g) || []).length;
+  const cuvinte = t.split(/[^a-z0-9]+/).filter(Boolean);
+  const scrise = cuvinte.filter((w) => NUMERE.has(w)).length;
+  const litere = t.replace(/\d/g, ' ').split(/[^a-z]+/).filter((w) => w && !NUMERE.has(w)).join('').length;
+  return { cifre, scrise, doarNumere: cifre + scrise > 0 && litere <= 2 };
+}
 
-/** Întoarce motivul pentru care mesajul e oprit, sau null dacă e în regulă. */
-function verifica(text) {
-  const t = String(text);
+/**
+ * Întoarce motivul pentru care mesajul e oprit, sau null dacă e în regulă.
+ * inainte: mesajele de dinainte ale copilului către același prieten (cel mai nou primul), ca un număr de telefon
+ * trimis „pe bucăți” („0722”, „123”, „456”) să fie oprit și el.
+ */
+function verifica(text, inainte = []) {
+  const t = curat(text);
+  const simplu = faraDiacritice(t);
   if (/(https?:\/\/|www\.|\b[a-z0-9-]{2,}\s*\.\s*(ro|com|net|org|io|me|ly|gg|tv|app|co|eu|info|xyz)\b)/i.test(t)) return 'link';
-  if (/\S+@\S+\.\S+/.test(t) || /\b(gmail|yahoo|hotmail|outlook)\b/i.test(t)) return 'email';
+  if (/\S+@\S+\.\S+/.test(t) || /\b(gmail|yahoo|hotmail|outlook|proton|protonmail|icloud|ymail)\b/i.test(t) || /\w\s*[([{]\s*(at|a|arond)\s*[)\]}]\s*\w/i.test(t)) return 'email';
   if ((t.match(/\d/g) || []).length >= 5 || /(\d[\s.\-/]*){5,}/.test(t)) return 'telefon';
+  const nr = numere(text);
+  if (nr.scrise + nr.cifre >= 5 || (nr.doarNumere && nr.scrise >= 4)) return 'telefon';
+  if (nr.doarNumere) {
+    // bucățile de număr trimise una după alta (doar mesajele care sunt numai numere, la rând)
+    let total = nr.cifre + nr.scrise;
+    for (const m of inainte) {
+      const x = numere(m);
+      if (!x.doarNumere) break;
+      total += x.cifre + x.scrise;
+    }
+    if (total >= 7) return 'telefon';
+  }
   if (/(^|\s)@\w{2,}/.test(t)) return 'cont';
-  const n = normal(t);
+  const n = normal(text);
   // „p u l a” / „p.u.l.a” → „pula”
   const lipit = n.replace(/\b(\w)[\s.\-_*]+(?=\w\b)/g, '$1');
   const cuvinte = [...new Set([...n.split(/[^a-z]+/), ...lipit.split(/[^a-z]+/)])].filter(Boolean);
@@ -58,6 +109,7 @@ function verifica(text) {
   if (FRAZE_RELE.some((f) => fraza.includes(` ${f} `))) return 'cuvinte';
   if (APLICATII.some((a) => fraza.includes(` ${a} `) || cuvinte.includes(a.replace(' ', '')))) return 'aplicatie';
   if (PERSONALE.some((p) => fraza.includes(` ${p.trim()} `) || (p.endsWith(' ') && fraza.includes(` ${p}`)))) return 'personal';
+  if (ADRESA.test(simplu)) return 'personal';
   return null;
 }
 const MOTIVE = {
@@ -148,7 +200,8 @@ function trimite(s, altId, body) {
   const ultim = one('SELECT created_at FROM mesaje WHERE din = ? ORDER BY id DESC LIMIT 1', s.id);
   if (ultim && Date.now() - Date.parse(ultim.created_at.replace(' ', 'T') + 'Z') < 1500) return { cod: 429, eroare: 'Mai încet, te rog! 🙂' };
   if (one("SELECT COUNT(*) AS n FROM mesaje WHERE din = ? AND created_at >= datetime('now', '-1 day')", s.id).n >= MAX_ZI) return { cod: 429, eroare: 'Ai trimis multe mesaje azi. Continuăm mâine!' };
-  const motiv = body?.text != null ? verifica(text) : null;
+  const inainte = body?.text != null ? all("SELECT text FROM mesaje WHERE din = ? AND spre = ? AND created_at >= datetime('now', '-1 hour') ORDER BY id DESC LIMIT 10", s.id, alt.id).map((m) => m.text) : [];
+  const motiv = body?.text != null ? verifica(text, inainte) : null;
   const id = Number(run('INSERT INTO mesaje (din, spre, text, stare, motiv) VALUES (?, ?, ?, ?, ?)', s.id, alt.id, text, motiv ? 'blocat' : 'trimis', motiv).lastInsertRowid);
   if (motiv) {
     anunta(s.id, { title: `💬 Un mesaj al ${require('./limba').alCui(s.first_name, s.gender)} a fost oprit`, body: `Mesajul către ${alt.first_name} conținea ${MOTIVE[motiv]} și nu a fost trimis. Îl puteți vedea în zona părintelui.`, tag: `chat-blocat-${s.id}` });

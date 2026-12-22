@@ -150,7 +150,7 @@ function pentruCopil(s) {
 
 /** Copilul a terminat o lecție: verificăm fiecare sarcină, apoi steluțele, bănuții și centura. */
 function lectie(s, { lectie: id, raspunsuri, greseli } = {}) {
-  const l = S.LECTIE[String(id || '')];
+  const l = Object.hasOwn(S.LECTIE, String(id || '')) ? S.LECTIE[String(id || '')] : null;
   if (!l) throw new HttpError(404, 'Lecția nu există.');
   const p = progres(s.id);
   if (!deschisa(p, l.id)) throw new HttpError(403, 'Termină întâi lecția de dinainte.');

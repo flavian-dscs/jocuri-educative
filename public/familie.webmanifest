@@ -6,7 +6,7 @@
   "start_url": "/familie",
   "scope": "/",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "lang": "ro",
   "background_color": "#f3faf6",
   "theme_color": "#1fa463",

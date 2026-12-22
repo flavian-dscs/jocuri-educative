@@ -39,17 +39,39 @@ function trimiteParintilor(s, d) {
   return parinti.length;
 }
 
+/** Ce fel de imagine e, după primii octeți (nu după ce scrie în dataURL): PNG, JPEG sau WEBP; altceva nu primim. */
+function felImagine(buf) {
+  if (buf.length > 8 && buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) return 'image/png';
+  if (buf.length > 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) return 'image/jpeg';
+  if (buf.length > 12 && buf.toString('latin1', 0, 4) === 'RIFF' && buf.toString('latin1', 8, 12) === 'WEBP') return 'image/webp';
+  return null;
+}
 function imagineDin(dataUrl) {
   const m = /^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/.exec(String(dataUrl || ''));
   if (!m) throw new HttpError(400, 'Pictura nu a putut fi citită.');
   const buf = Buffer.from(m[2], 'base64');
   if (!buf.length || buf.length > MAX) throw new HttpError(413, 'Pictura este prea mare.');
-  return { mime: m[1], buf };
+  const mime = felImagine(buf);
+  if (!mime) throw new HttpError(400, 'Pictura nu a putut fi citită.');
+  return { mime, buf };
+}
+
+// cât loc ocupă picturile: pe copil (pe zi și în total) și pe învățător (pe zi), ca discul să nu se umple
+const LOC = { copil_zi: 40, copil_zi_mb: 20, copil_total: 500, profesor_zi: 400, profesor_zi_mb: 200 };
+function verificaLoc(studentId, bytes, userId = null) {
+  const zi = one("SELECT COUNT(*) AS n, COALESCE(SUM(LENGTH(imagine)), 0) AS b FROM student_desene WHERE student_id = ? AND created_at >= datetime('now', '-1 day')", studentId);
+  if (zi.n >= LOC.copil_zi || zi.b + bytes > LOC.copil_zi_mb * 1024 * 1024) throw new HttpError(429, 'Ai pictat foarte mult azi! 🎨 Pictura asta nu mai încape în galerie. Mâine mai salvăm altele.');
+  if (one('SELECT COUNT(*) AS n FROM student_desene WHERE student_id = ?', studentId).n >= LOC.copil_total) throw new HttpError(429, 'Galeria ta e plină! 🖼️ Roagă-ți părintele să șteargă câteva picturi mai vechi, ca să faci loc.');
+  if (userId != null) {
+    const p = one("SELECT COUNT(*) AS n, COALESCE(SUM(LENGTH(imagine)), 0) AS b FROM student_desene WHERE user_id = ? AND created_at >= datetime('now', '-1 day')", userId);
+    if (p.n >= LOC.profesor_zi || p.b + bytes > LOC.profesor_zi_mb * 1024 * 1024) throw new HttpError(429, 'S-au salvat foarte multe picturi azi din contul dumneavoastră. Încercați din nou mâine.');
+  }
 }
 
 prof.post('/desene', (req, res) => {
   const s = elevul(req, req.body?.student_id);
   const { mime, buf } = imagineDin(req.body?.imagine);
+  verificaLoc(s.id, buf.length, req.user.id);
   const desen = str(req.body?.desen, 'desen', { required: false, max: 40 }) || 'liber';
   const titlu = str(req.body?.titlu, 'titlu', { required: false, max: 80 }) || 'Pictura mea';
   const id = Number(run('INSERT INTO student_desene (student_id, class_id, user_id, desen, titlu, mime, imagine) VALUES (?, ?, ?, ?, ?, ?, ?)', s.id, s.class_id, req.user.id, desen, titlu, mime, buf).lastInsertRowid);
@@ -103,4 +125,4 @@ function imaginePentruCopil(res, studentId, id) {
   res.type(r.mime).send(Buffer.from(r.imagine));
 }
 
-module.exports = { prof, pentruCopil, imaginePentruCopil, trimiteParintilor, imagineDin };
+module.exports = { prof, pentruCopil, imaginePentruCopil, trimiteParintilor, imagineDin, verificaLoc, felImagine, LOC };

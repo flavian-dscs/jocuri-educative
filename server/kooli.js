@@ -292,7 +292,7 @@ async function voceText(text, voce, cine = 'oricine') {
 /** Salutul pe nume („Bună, Mara!” / „Bine ai revenit, Mara!”), cu vocea aleasă. */
 function vocePentru(fel, prenume, voce = 'M', cine) {
   const nume = curat(prenume);
-  if (!FELURI[fel] || !nume) return null;
+  if (!Object.hasOwn(FELURI, fel) || !nume) return null; // „__proto__” & co. nu sunt feluri de salut
   return voceText(FELURI[fel](nume), voce, cine);
 }
 

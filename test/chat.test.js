@@ -145,3 +145,16 @@ test('filtrul de mesaje', () => {
   for (const t of opriti) assert.ok(Chat.verifica(t), `ar trebui oprit: ${t}`);
   for (const t of bune) assert.equal(Chat.verifica(t), null, `ar trebui să treacă: ${t}`);
 });
+
+test('filtrul de mesaje: trucurile de ocolire', () => {
+  const opriti = ['０７２２１２３４５６', '٠٧٢٢١٢٣٤٥٦', 'zero sapte doi doi', 'Bulevardul Unirii nr 5 ap 3', 'stau pe Calea Victoriei', 'hai sa ne intalnim in parc maine la 5', 'te astept la poarta', 'рula', 'pu\u200bla', 'site。ro', 'ana(at)protonmail', 'pass-ul meu e 123', 'care e pin-ul?'];
+  const bune = ['Am doi frați și trei pisici', 'Cât ai la test? Eu 9 din 10', 'Am 100 de bănuți', 'Pinguinul e animalul meu preferat', 'Ai văzut Calea Lactee?', 'Ne jucăm Orașul Isteț mâine?', 'Unu, doi, trei, start!', 'Hai la Bătălia Culorilor!', 'Nivelul 12 e greu'];
+  for (const t of opriti) assert.ok(Chat.verifica(t), `ar trebui oprit: ${t}`);
+  for (const t of bune) assert.equal(Chat.verifica(t), null, `ar trebui să treacă: ${t}`);
+  // numărul de telefon trimis pe bucăți (cel mai nou mesaj primul în „inainte”)
+  assert.equal(Chat.verifica('0722'), null);
+  assert.equal(Chat.verifica('123', ['0722']), 'telefon');
+  assert.equal(Chat.verifica('456', ['123', '0722']), 'telefon');
+  assert.equal(Chat.verifica('20', ['10']), null, 'două scoruri nu sunt un telefon');
+  assert.equal(Chat.verifica('123', ['Am luat 10', '0722']), null, 'doar bucățile trimise una după alta');
+});

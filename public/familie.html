@@ -38,6 +38,8 @@
   body { overflow: auto; }
   #app { height: auto; min-height: 100%; overflow: visible; }
   input, select { user-select: text; -webkit-user-select: text; }
+  /* „hidden” ascunde mereu (altfel un display: grid/flex de mai jos îl suprascrie: mesajele părintelui stăteau toate deschise) */
+  [hidden] { display: none !important; }
   .f-pagina { width: min(640px, 100%); margin: 0 auto; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
   /* Tabletă ținută orizontal (ex. 10", 1280×800): pagina folosește lățimea ecranului, nu o coloană de telefon. */
   @media (min-width: 960px) and (orientation: landscape) {
@@ -47,6 +49,9 @@
   /* întrebările lecției: bara rămâne sus, întrebarea stă la mijlocul spațiului rămas (aproape de degete) */
   .f-pagina.lectie { min-height: 100vh; min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); box-sizing: border-box; }
   .f-pagina.lectie > .f-card { margin-block: auto; }
+  /* în lecție, butoanele din bară (Kooli, A+, ✖) stau pe un rând; titlul lung se strânge pe cel mult 2 rânduri */
+  .f-pagina.lectie > .f-bara .dreapta { flex-wrap: nowrap; flex: none; }
+  .f-pagina.lectie > .f-bara .nume { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 1rem; }
   .f-pagina.centru { min-height: 100vh; min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); justify-content: center; box-sizing: border-box; }
   .f-card { background: #fff; border-radius: 20px; box-shadow: var(--umbra); padding: 18px; }
   .f-card h1 { font-size: clamp(1.5rem, 6vw, 2rem); text-align: center; }

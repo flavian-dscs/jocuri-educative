@@ -55,12 +55,12 @@ const elev = (id) => one('SELECT * FROM students WHERE id = ? AND active = 1', i
 const parintii = (studentId) => all('SELECT p.* FROM family_children f JOIN parents p ON p.id = f.parent_id WHERE f.student_id = ?', studentId);
 const inFamilie = (studentId) => !!one('SELECT 1 AS x FROM family_children WHERE student_id = ?', studentId);
 
-/** Codul de prieten: PRENUME-1234, fără diacritice. Se creează prima dată când e cerut. */
+/** Codul de prieten: PRENUME-123456, fără diacritice (codurile vechi, PRENUME-1234, merg în continuare). Se creează prima dată când e cerut. */
 function codPrieten(s) {
   if (s.cod_prieten) return s.cod_prieten;
   const baza = s.first_name.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z]/g, '').toUpperCase().slice(0, 8) || 'COPIL';
   for (let i = 0; i < 50; i++) {
-    const cod = `${baza}-${crypto.randomInt(1000, 10000)}`;
+    const cod = `${baza}-${crypto.randomInt(100000, 1000000)}`; // 6 cifre: greu de ghicit
     if (!one('SELECT 1 AS x FROM students WHERE cod_prieten = ?', cod)) {
       run('UPDATE students SET cod_prieten = ? WHERE id = ?', cod, s.id);
       return cod;
@@ -68,7 +68,7 @@ function codPrieten(s) {
   }
   throw new Error('Nu am putut crea codul de prieten.');
 }
-const normalCod = (c) => String(c || '').trim().toUpperCase().replace(/\s+/g, '').replace(/^([A-Z]+)(\d{4})$/, '$1-$2');
+const normalCod = (c) => String(c || '').trim().toUpperCase().replace(/\s+/g, '').replace(/^([A-Z]+)(\d{4}|\d{6})$/, '$1-$2');
 
 // ---------- prieteni ----------
 const prieteni = (id) =>
@@ -85,7 +85,7 @@ const MAX_PRIETENI = 30;
 /** Cererea trimisă de părintele copilului `din` către copilul cu codul dat. */
 function cerere(din, cod) {
   const spre = one('SELECT * FROM students WHERE cod_prieten = ? AND active = 1', normalCod(cod));
-  if (!spre || !inFamilie(spre.id)) return { eroare: 'Nu am găsit niciun copil cu acest cod. Verificați codul cu părintele celuilalt copil.' };
+  if (!spre || !inFamilie(spre.id)) return { eroare: 'Nu am găsit niciun copil cu acest cod. Verificați codul cu părintele celuilalt copil.', negasit: true };
   if (spre.id === din.id) return { eroare: 'Acesta este codul copilului dumneavoastră.' };
   if (suntPrieteni(din.id, spre.id)) return { eroare: `${din.first_name} și ${spre.first_name} sunt deja prieteni.` };
   if (prieteni(din.id).length >= MAX_PRIETENI) return { eroare: `Cel mult ${MAX_PRIETENI} de prieteni.` };
@@ -101,7 +101,8 @@ function cerere(din, cod) {
   if (!comuni)
     for (const p of parintii(spre.id))
       require('./push').laParinte(p.id, { title: `👫 Cerere de prietenie pentru ${spre.first_name}`, body: `${din.first_name} vrea să fie prieten${din.gender === 'F' ? 'ă' : ''} cu ${spre.first_name} în aplicație. Intrați în zona părintelui ca să aprobați.`, tag: `prieten-${spre.id}` }).catch(() => {});
-  return { prieteni: comuni, trimisa: !comuni, copil: public_(spre) };
+  // până aprobă celălalt părinte, aflăm doar prenumele (nu nivelul, ținuta sau alte date)
+  return { prieteni: comuni, trimisa: !comuni, copil: comuni ? public_(spre) : { first_name: spre.first_name } };
 }
 
 /** Ce vede părintele: pentru fiecare copil al lui, codul, prietenii, cererile și colegii de clasă care au aplicația. */
@@ -145,7 +146,7 @@ function sterge(copilId, altId) {
 
 // ---------- reacții ----------
 function reactie(din, spreId, tip) {
-  if (!REACTII[tip]) return { eroare: 'Reacție necunoscută.' };
+  if (!Object.hasOwn(REACTII, String(tip))) return { eroare: 'Reacție necunoscută.' };
   if (!suntPrieteni(din.id, spreId)) return { eroare: 'Puteți trimite reacții doar prietenilor.' };
   const r = run('INSERT INTO reactii (din, spre, tip, zi) VALUES (?, ?, ?, ?) ON CONFLICT (din, spre, zi) DO NOTHING', din.id, spreId, tip, azi());
   if (!r.changes) return { eroare: 'Ai trimis deja o reacție azi acestui prieten. Mâine poți trimite alta!' };
