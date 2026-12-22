@@ -819,6 +819,28 @@ CREATE TABLE IF NOT EXISTS primii_documente (
   sters_la    TEXT
 );
 CREATE INDEX IF NOT EXISTS idx_primii_doc_org ON primii_documente(org_id, sters_la, id);
+-- PRIMII: activitățile cu elevii (tag-urile proiectului) și structura arondată a fiecărei clase
+CREATE TABLE IF NOT EXISTS primii_activitati (
+  id           INTEGER PRIMARY KEY,
+  org_id       INTEGER NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
+  class_id     INTEGER REFERENCES classes(id) ON DELETE SET NULL,
+  tag          TEXT NOT NULL,
+  titlu        TEXT NOT NULL,
+  zi           TEXT NOT NULL,
+  minute       INTEGER NOT NULL DEFAULT 0,
+  participanti TEXT NOT NULL DEFAULT '[]',
+  parinti      INTEGER NOT NULL DEFAULT 0,
+  responsabil  TEXT NOT NULL DEFAULT '',
+  note         TEXT NOT NULL DEFAULT '',
+  created_by   INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at   TEXT NOT NULL DEFAULT (datetime('now')),
+  sters_la     TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_primii_act ON primii_activitati(org_id, sters_la, zi);
+CREATE TABLE IF NOT EXISTS primii_structuri (
+  class_id   INTEGER PRIMARY KEY REFERENCES classes(id) ON DELETE CASCADE,
+  structura  TEXT NOT NULL DEFAULT ''
+);
 CREATE INDEX IF NOT EXISTS idx_results_session ON game_results(session_id);
 CREATE INDEX IF NOT EXISTS idx_sticker_events ON sticker_events(student_id, kind);
 CREATE INDEX IF NOT EXISTS idx_questions_org ON questions(org_id, grade, subject);

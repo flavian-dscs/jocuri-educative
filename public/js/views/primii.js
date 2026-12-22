@@ -1,12 +1,12 @@
 // Secțiunea PRIMII: pentru echipa de proiect și învățători. Deocamdată: rezumatul finanțării și ce face deja platforma.
 // Urmează (după detaliile de la echipă): progresul elevilor și al activităților, documentele proiectului, raportarea.
-import { h, card, pageHead, toast, confirmModal, fmtDate } from '../ui.js';
+import { h, card, pageHead, toast, confirmModal, fmtDate, modal } from '../ui.js';
 import { api } from '../api.js';
 
 const li = (...x) => h('li', {}, ...x);
 const fapt = (val, et) => h('div', {}, h('b', {}, val), h('span', {}, et));
 
-const TABURI = [['despre', '📘 Despre finanțare'], ['echipa', '👥 Echipa de proiect'], ['documente', '📁 Documentele proiectului']];
+const TABURI = [['despre', '📘 Despre finanțare'], ['activitati', '📋 Activități și evidență'], ['echipa', '👥 Echipa de proiect'], ['documente', '📁 Documentele proiectului']];
 
 export async function primiiPagina({ params }) {
   const b = `/scoala/${params.orgId}`;
@@ -15,7 +15,7 @@ export async function primiiPagina({ params }) {
   const corp = h('div', { class: 'stack' });
   const deseneaza = async () => {
     try {
-      corp.replaceChildren(await ({ despre, echipa, documente }[tab])(params.orgId, deseneaza));
+      corp.replaceChildren(await ({ despre, activitati, echipa, documente }[tab])(params.orgId, deseneaza));
     } catch (ex) {
       corp.replaceChildren(h('div', { class: 'form-error' }, ex.message));
     }
@@ -143,4 +143,133 @@ async function documente(orgId, reincarca) {
               reincarca();
             } }, '🗑️') : null)))))))) 
       : h('div', { class: 'empty' }, 'Încă nu ați încărcat documente. Începeți cu cererea și acordul de finanțare, graficul activităților și bugetul.'));
+}
+
+// =====================================================================  📋 ACTIVITĂȚI ȘI EVIDENȚA PE ELEV
+const SCURT = { remediale: '📚', sds: '🏫', individual: '🗣️', consiliere: '💬', excursii: '🚌', extracurricular: '🎨', hrana: '🍎', bunuri: '🎒', parinti: '👪', altele: '➕' };
+const azi = () => new Date().toISOString().slice(0, 10);
+
+async function activitati(orgId, reincarca) {
+  const q = new URLSearchParams(location.search);
+  const an = q.get('an') || '';
+  const d = await api.get(`/orgs/${orgId}/primii/evidenta${an ? `?an=${an}` : ''}`);
+  if (!d.clase.length) return h('div', { class: 'empty' }, 'Nu ai clase de primar în această școală. Evidența o țin învățătorii claselor și echipa de proiect.');
+  const tagIds = Object.keys(d.taguri);
+  const clsSel = q.get('clasa') && d.clase.some((c) => String(c.id) === q.get('clasa')) ? Number(q.get('clasa')) : d.clase.length === 1 ? d.clase[0].id : 0;
+  const numeClasa = new Map(d.clase.map((c) => [c.id, c.structura ? `${c.nume} · ${c.structura}` : c.nume]));
+  const mergi = (o) => {
+    const u = new URLSearchParams({ t: 'activitati', ...(an ? { an } : {}), ...(clsSel ? { clasa: clsSel } : {}), ...o });
+    for (const [k, v] of [...u]) if (!v) u.delete(k);
+    history.replaceState(null, '', `${location.pathname}?${u}`);
+    reincarca();
+  };
+
+  // formularul unei activități (nouă sau de schimbat)
+  function formular(a) {
+    const cls = h('select', {}, d.clase.map((c) => h('option', { value: c.id, selected: c.id === (a?.class_id || clsSel) }, numeClasa.get(c.id))));
+    const tag = h('select', {}, tagIds.map((k) => h('option', { value: k, selected: k === (a?.tag || 'remediale') }, `${SCURT[k]} ${d.taguri[k]}`)));
+    const titlu = h('input', { value: a?.titlu || '', maxlength: 150, placeholder: 'ex.: Lectură și scris, grupa de recuperare' });
+    const zi = h('input', { type: 'date', value: a?.zi || azi(), max: azi() });
+    const minute = h('input', { type: 'number', min: 0, value: a?.minute ?? 60, style: { width: '90px' } });
+    const parinti = h('input', { type: 'number', min: 0, value: a?.parinti || 0, style: { width: '90px' } });
+    const resp = h('input', { value: a?.responsabil || '', maxlength: 120, placeholder: 'numele celui care a ținut activitatea' });
+    const note = h('textarea', { rows: 2, maxlength: 500 }, a?.note || '');
+    const lista = h('div', { class: 'primii-copii' });
+    const err = h('div', { class: 'form-error' });
+    const alesi = new Set(a?.participanti || []);
+    const copii = () => {
+      const el = d.elevi.filter((e) => e.class_id === Number(cls.value));
+      lista.replaceChildren(
+        h('div', { class: 'actions' }, h('button', { type: 'button', class: 'btn btn-sm', onclick: () => { el.forEach((e) => alesi.add(e.id)); copii(); } }, 'Toți'), h('button', { type: 'button', class: 'btn btn-sm', onclick: () => { el.forEach((e) => alesi.delete(e.id)); copii(); } }, 'Niciunul'), h('span', { class: 'muted small' }, `${el.filter((e) => alesi.has(e.id)).length} din ${el.length} bifați`)),
+        h('div', { class: 'primii-copii-grid' }, el.map((e) => h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: alesi.has(e.id), onchange: (ev) => { ev.target.checked ? alesi.add(e.id) : alesi.delete(e.id); copii(); } }), e.nume))));
+    };
+    cls.onchange = copii;
+    copii();
+    const m = modal({
+      title: a ? 'Schimbă activitatea' : 'Activitate nouă cu elevii',
+      wide: true,
+      body: h('div', { class: 'stack' },
+        h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', {}, 'Clasa', cls), h('label', {}, 'Tipul (tag-ul)', tag), h('label', {}, 'Data', zi), h('label', {}, 'Durata (minute)', minute)),
+        h('label', {}, 'Ce ați făcut', titlu),
+        h('div', {}, h('b', {}, 'Copiii care au participat'), lista),
+        h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } }, h('label', { style: { flex: 1 } }, 'Cine a ținut activitatea', resp), h('label', {}, 'Părinți participanți', parinti)),
+        h('label', {}, 'Observații', note),
+        err),
+      actions: [
+        h('button', { class: 'btn', onclick: () => m.close() }, 'Renunță'),
+        h('button', { class: 'btn btn-primary', onclick: async () => {
+          const body = { class_id: Number(cls.value), tag: tag.value, titlu: titlu.value, zi: zi.value, minute: minute.value, participanti: [...alesi].filter((id) => d.elevi.some((e) => e.id === id && e.class_id === Number(cls.value))), parinti: parinti.value, responsabil: resp.value, note: note.value };
+          try {
+            if (a) await api.put(`/primii/activitati/${a.id}`, body);
+            else await api.post(`/orgs/${orgId}/primii/activitati`, body);
+            m.close();
+            toast('Activitatea e salvată.');
+            reincarca();
+          } catch (ex) {
+            err.textContent = ex.message;
+          }
+        } }, 'Salvează'),
+      ],
+    });
+  }
+
+  const ordine = new Map(d.clase.map((c, i) => [c.id, i]));
+  const elevi = d.elevi.filter((e) => !clsSel || e.class_id === clsSel).sort((a, b) => ordine.get(a.class_id) - ordine.get(b.class_id));
+  const acts = d.activitati.filter((a) => !clsSel || a.class_id === clsSel);
+  const ir = d.sedinte_ir.filter((s) => !clsSel || s.class_id === clsSel);
+  const total = (e) => tagIds.reduce((s, k) => s + (e.tag[k]?.n || 0), 0);
+  const faraNimic = elevi.filter((e) => !total(e));
+  const structuri = [...new Set(d.clase.map((c) => c.structura).filter(Boolean))];
+
+  const tabel = h('div', { class: 'table-wrap' }, h('table', { class: 'table primii-evidenta' },
+    h('thead', {}, h('tr', {}, h('th', {}, 'Elevul'), !clsSel ? h('th', {}, 'Clasa') : null, tagIds.map((k) => h('th', { class: 'num', title: d.taguri[k] }, SCURT[k])))),
+    h('tbody', {}, elevi.map((e) => h('tr', { class: total(e) ? '' : 'primii-gol' }, h('td', {}, e.nume), !clsSel ? h('td', { class: 'muted small' }, numeClasa.get(e.class_id)) : null,
+      tagIds.map((k) => h('td', { class: 'num', title: e.tag[k] ? `${d.taguri[k]}: ${e.tag[k].n} activități${e.tag[k].minute ? `, ${Math.round(e.tag[k].minute / 60)} ore` : ''}` : '' }, e.tag[k] ? String(e.tag[k].n) : '·')))))));
+
+  return h('div', { class: 'stack' },
+    h('div', { class: 'actions', style: { flexWrap: 'wrap', alignItems: 'end' } },
+      d.clase.length > 1 ? h('label', {}, 'Clasa', h('select', { onchange: (e) => mergi({ clasa: e.target.value }) }, h('option', { value: '' }, 'Toate clasele de primar'),
+        (structuri.length ? [['', d.clase.filter((c) => !c.structura)], ...structuri.map((st) => [st, d.clase.filter((c) => c.structura === st)])] : [['', d.clase]])
+          .filter(([, l]) => l.length).map(([st, l]) => (structuri.length ? h('optgroup', { label: st || 'Școala de bază' }, l.map((c) => h('option', { value: c.id, selected: c.id === clsSel }, c.nume))) : l.map((c) => h('option', { value: c.id, selected: c.id === clsSel }, c.nume)))))) : null,
+      h('label', {}, 'Anul școlar', h('select', { onchange: (e) => mergi({ an: e.target.value }) }, d.ani.map((x) => h('option', { value: x, selected: x === d.an }, x)))),
+      h('button', { class: 'btn btn-primary', onclick: () => formular(null) }, '➕ Activitate nouă'),
+      h('button', { class: 'btn', onclick: () => window.print() }, '🖨️ Tipărește')),
+    card(`Evidența pe elev (${elevi.length} copii)`, h('div', { class: 'stack' },
+      h('p', { class: 'muted small' }, 'Câte activități a primit fiecare copil în anul școlar, pe tipuri (tag-uri). Orele remediale ținute în „Ore remediale” intră aici singure. Fișa MATE și planul de servicii se completează în SIIIR. ',
+        h('span', {}, tagIds.map((k) => `${SCURT[k]} ${d.taguri[k]}`).join(' · '))),
+      faraNimic.length && elevi.length ? h('div', { class: 'note' }, `${faraNimic.length} ${faraNimic.length === 1 ? 'copil nu a primit' : 'copii nu au primit'} încă nicio activitate în acest an școlar.`) : null,
+      elevi.length ? tabel : h('p', { class: 'muted' }, 'Clasa nu are elevi.'))),
+    card(`Activitățile trecute (${acts.length})`, acts.length ? h('div', { class: 'table-wrap' }, h('table', { class: 'table' },
+      h('thead', {}, h('tr', {}, h('th', {}, 'Data'), h('th', {}, 'Activitatea'), !clsSel ? h('th', {}, 'Clasa') : null, h('th', { class: 'num' }, 'Copii'), h('th', { class: 'num' }, 'Durata'), h('th', {}))),
+      h('tbody', {}, acts.map((a) => h('tr', {},
+        h('td', { class: 'muted small' }, fmtDate(a.zi)),
+        h('td', {}, h('b', {}, `${SCURT[a.tag]} ${a.titlu}`), h('div', { class: 'muted small' }, d.taguri[a.tag], a.responsabil ? ` · ${a.responsabil}` : '', a.parinti ? ` · ${a.parinti} părinți` : '', a.note ? ` · ${a.note}` : '')),
+        !clsSel ? h('td', { class: 'muted small' }, numeClasa.get(a.class_id) || '—') : null,
+        h('td', { class: 'num' }, String(a.participanti.length)),
+        h('td', { class: 'num muted small' }, a.minute ? `${a.minute} min` : '—'),
+        h('td', { class: 'nowrap' }, a.poate_edita ? [
+          h('button', { class: 'btn btn-ghost btn-sm', title: 'Schimbă', onclick: () => formular(a) }, '✏️'),
+          h('button', { class: 'btn btn-ghost btn-sm', title: 'Șterge', onclick: async () => {
+            if (!(await confirmModal({ title: 'Ștergi activitatea?', message: a.titlu, confirmLabel: 'Șterge', danger: true }))) return;
+            await api.del(`/primii/activitati/${a.id}`);
+            reincarca();
+          } }, '🗑️')] : null)))))) : h('p', { class: 'muted' }, 'Nu ați trecut încă activități în acest an școlar. Apăsați „Activitate nouă”.')),
+    ir.length ? card(`Ore remediale ținute în platformă (${ir.length})`, h('div', { class: 'table-wrap' }, h('table', { class: 'table' },
+      h('tbody', {}, ir.slice(0, 30).map((s) => h('tr', {}, h('td', { class: 'muted small' }, fmtDate(s.zi)), h('td', {}, `📚 ${s.grupa}${s.tema ? `: ${s.tema}` : ''}`), !clsSel ? h('td', { class: 'muted small' }, numeClasa.get(s.class_id)) : null, h('td', { class: 'num' }, `${s.prezenti} copii`))))))) : null,
+    d.pot_conduce ? structuriCard(orgId, d, reincarca) : null);
+}
+
+function structuriCard(orgId, d, reincarca) {
+  return h('details', { class: 'card' }, h('summary', {}, h('b', {}, '🏫 Structurile arondate')),
+    h('div', { class: 'stack', style: { marginTop: '10px' } },
+      h('p', { class: 'muted small' }, 'Dacă școala are structuri arondate, scrieți în dreptul fiecărei clase structura de care ține. Lăsați gol pentru clasele de la școala de bază. Proiectul rămâne unul singur, pe unitatea cu personalitate juridică.'),
+      h('div', { class: 'table-wrap' }, h('table', { class: 'table' }, h('tbody', {}, d.clase.map((c) => h('tr', {}, h('td', {}, c.nume), h('td', {}, h('input', { value: c.structura, maxlength: 120, placeholder: 'Școala de bază', onchange: async (e) => {
+        try {
+          await api.put(`/orgs/${orgId}/primii/structuri/${c.id}`, { structura: e.target.value });
+          toast('Salvat.');
+        } catch (ex) {
+          toast(ex.message, 'error');
+        }
+      } }))))))),
+      h('button', { class: 'btn btn-sm', onclick: reincarca }, 'Reîmprospătează evidența')));
 }

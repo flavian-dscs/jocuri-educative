@@ -3,7 +3,9 @@
 // Directorul (sau coordonatorul de grant) alcătuiește echipa; membrii echipei văd datele PRIMII ale tuturor claselor.
 const express = require('express');
 const { one, all, run, tx, log } = require('../db');
-const { HttpError, requireUser, isOrgAdmin, requireOrgMember } = require('../auth');
+const { HttpError, requireUser, isOrgAdmin, requireOrgMember, classRights } = require('../auth');
+const { className } = require('../domain');
+const { str, int, date } = require('../validate');
 
 const router = express.Router();
 router.use(requireUser);
@@ -153,4 +155,146 @@ router.delete('/orgs/:orgId/primii/documente/:id', (req, res) => {
   res.json({ ok: true });
 });
 
-module.exports = { router, ROLURI, CATEGORII, inEchipa, poateConduce };
+// ---------- activitățile cu elevii și evidența pe elev ----------
+// tag-urile corespund categoriilor de intervenții din proiect (răspunsul 57 din „Întrebări și răspunsuri”);
+// nomenclatorul final vine de la minister, așa că le ținem într-un singur loc
+const TAGURI = {
+  remediale: 'Activități remediale',
+  sds: '„Școala după Școală”',
+  individual: 'Intervenții individualizate (terapii, logopedie)',
+  consiliere: 'Consiliere și dezvoltare socio-emoțională',
+  excursii: 'Excursii, tabere, vizite',
+  extracurricular: 'Activități extracurriculare',
+  hrana: 'Hrană',
+  bunuri: 'Rechizite și alte bunuri și servicii',
+  parinti: 'Consiliere și educație parentală',
+  altele: 'Alte măsuri de sprijin',
+};
+const json = (v, d) => {
+  try {
+    return v ? JSON.parse(v) : d;
+  } catch {
+    return d;
+  }
+};
+/** Anul școlar al unei zile: „2026-2027” (de la 1 septembrie). */
+const anScolar = (zi) => {
+  const [y, m] = zi.split('-').map(Number);
+  return m >= 9 ? `${y}-${y + 1}` : `${y - 1}-${y}`;
+};
+const intervalAn = (an) => {
+  const y = Number(String(an).slice(0, 4));
+  return [`${y}-09-01`, `${y + 1}-08-31`];
+};
+
+/** Clasele de primar pe care le vede omul în PRIMII: echipa – toate; ceilalți – ale lor. */
+function claseVazute(user, orgId) {
+  const echipa = inEchipa(user, orgId);
+  return all('SELECT c.*, COALESCE(s.structura, \'\') AS structura FROM classes c LEFT JOIN primii_structuri s ON s.class_id = c.id WHERE c.org_id = ? AND c.active = 1 AND c.grade BETWEEN 0 AND 4 ORDER BY c.grade, c.letter', orgId)
+    .filter((c) => echipa || classRights(user, c).access);
+}
+const activitateOut = (a, user, conduce) => ({
+  id: a.id, class_id: a.class_id, tag: a.tag, titlu: a.titlu, zi: a.zi, minute: a.minute, participanti: json(a.participanti, []), parinti: a.parinti,
+  responsabil: a.responsabil, note: a.note, poate_edita: conduce || a.created_by === user.id,
+});
+
+router.get('/orgs/:orgId/primii/evidenta', (req, res) => {
+  const orgId = Number(req.params.orgId);
+  requireOrgMember(req.user, orgId);
+  const an = /^\d{4}-\d{4}$/.test(String(req.query.an || '')) ? String(req.query.an) : anScolar(new Date().toISOString().slice(0, 10));
+  const [de, pana] = intervalAn(an);
+  const clase = claseVazute(req.user, orgId);
+  const ids = clase.map((c) => c.id);
+  const conduce = poateConduce(req.user, orgId);
+  const semne = ids.map(() => '?').join(',') || 'NULL';
+  const elevi = ids.length ? all(`SELECT id, first_name, last_name, class_id FROM students WHERE active = 1 AND class_id IN (${semne}) ORDER BY last_name, first_name`, ...ids) : [];
+  const activitati = ids.length ? all(`SELECT * FROM primii_activitati WHERE org_id = ? AND sters_la IS NULL AND zi BETWEEN ? AND ? AND class_id IN (${semne}) ORDER BY zi DESC, id DESC`, orgId, de, pana, ...ids) : [];
+  // ședințele de la orele remediale (ÎR) intră singure în evidență, ca „activități remediale”
+  const sedinte = ids.length ? all(`SELECT s.zi, s.tema, s.prezenti, g.class_id, g.nume FROM ir_sedinte s JOIN ir_grupe g ON g.id = s.grupa_id WHERE g.class_id IN (${semne}) AND s.zi BETWEEN ? AND ? ORDER BY s.zi DESC`, ...ids, de, pana) : [];
+  const pe = new Map(elevi.map((e) => [e.id, {}]));
+  const adauga = (sid, tag, minute) => {
+    const o = pe.get(sid);
+    if (!o) return;
+    o[tag] = o[tag] || { n: 0, minute: 0 };
+    o[tag].n++;
+    o[tag].minute += minute;
+  };
+  for (const a of activitati) for (const sid of json(a.participanti, [])) adauga(sid, a.tag, a.minute);
+  for (const s of sedinte) for (const sid of json(s.prezenti, [])) adauga(sid, 'remediale', 45);
+  res.json({
+    an,
+    ani: [...new Set([an, anScolar(new Date().toISOString().slice(0, 10)), ...all('SELECT DISTINCT zi FROM primii_activitati WHERE org_id = ? AND sters_la IS NULL', orgId).map((r) => anScolar(r.zi))])].sort().reverse(),
+    taguri: TAGURI,
+    in_echipa: inEchipa(req.user, orgId),
+    pot_conduce: conduce,
+    clase: clase.map((c) => ({ id: c.id, nume: className(c), grade: c.grade, structura: c.structura })),
+    elevi: elevi.map((e) => ({ id: e.id, nume: `${e.first_name} ${e.last_name}`.trim(), class_id: e.class_id, tag: pe.get(e.id) })),
+    activitati: activitati.map((a) => activitateOut(a, req.user, conduce)),
+    sedinte_ir: sedinte.map((s) => ({ zi: s.zi, class_id: s.class_id, grupa: s.nume, tema: s.tema, prezenti: json(s.prezenti, []).length })),
+  });
+});
+
+function citesteActivitate(req, orgId) {
+  const b = req.body || {};
+  const cls = one('SELECT * FROM classes WHERE id = ? AND org_id = ? AND active = 1', Number(b.class_id), orgId);
+  if (!cls) throw new HttpError(400, 'Alege clasa.');
+  if (!inEchipa(req.user, orgId) && !classRights(req.user, cls).access) throw new HttpError(403, 'Nu ai acces la această clasă.');
+  const tag = String(b.tag || '');
+  if (!TAGURI[tag]) throw new HttpError(400, 'Alege tipul activității.');
+  const zi = date(b.zi, 'Data');
+  if (zi > new Date().toISOString().slice(0, 10)) throw new HttpError(400, 'Data nu poate fi în viitor.');
+  const elevi = all('SELECT id FROM students WHERE class_id = ? AND active = 1', cls.id).map((x) => x.id);
+  const participanti = [...new Set((Array.isArray(b.participanti) ? b.participanti : []).map(Number))].filter((id) => elevi.includes(id));
+  const parinti = b.parinti == null || b.parinti === '' ? 0 : int(b.parinti, 'Numărul de părinți', { min: 0, max: 500 });
+  if (!participanti.length && !parinti) throw new HttpError(400, 'Bifează copiii care au participat.');
+  return {
+    class_id: cls.id, tag, zi, participanti, parinti,
+    titlu: str(b.titlu, 'Ce ați făcut', { max: 150 }),
+    minute: b.minute == null || b.minute === '' ? 0 : int(b.minute, 'Durata', { min: 0, max: 7 * 24 * 60 }),
+    responsabil: str(b.responsabil, 'Cine a ținut activitatea', { required: false, max: 120 }) || '',
+    note: str(b.note, 'Observații', { required: false, max: 500 }) || '',
+  };
+}
+
+router.post('/orgs/:orgId/primii/activitati', (req, res) => {
+  const orgId = Number(req.params.orgId);
+  requireOrgMember(req.user, orgId);
+  const a = citesteActivitate(req, orgId);
+  const r = run('INSERT INTO primii_activitati (org_id, class_id, tag, titlu, zi, minute, participanti, parinti, responsabil, note, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+    orgId, a.class_id, a.tag, a.titlu, a.zi, a.minute, JSON.stringify(a.participanti), a.parinti, a.responsabil, a.note, req.user.id);
+  log(req.user.id, orgId, 'activitate PRIMII', { activitate: a.titlu, tip: TAGURI[a.tag] });
+  res.status(201).json({ activitate: activitateOut(one('SELECT * FROM primii_activitati WHERE id = ?', Number(r.lastInsertRowid)), req.user, poateConduce(req.user, orgId)) });
+});
+
+function activitateaMea(req) {
+  const a = one('SELECT * FROM primii_activitati WHERE id = ? AND sters_la IS NULL', Number(req.params.id));
+  if (!a) throw new HttpError(404, 'Activitatea nu există.');
+  requireOrgMember(req.user, a.org_id);
+  if (!poateConduce(req.user, a.org_id) && a.created_by !== req.user.id) throw new HttpError(403, 'Poți schimba doar activitățile trecute de tine.');
+  return a;
+}
+router.put('/primii/activitati/:id', (req, res) => {
+  const vechi = activitateaMea(req);
+  const a = citesteActivitate(req, vechi.org_id);
+  run("UPDATE primii_activitati SET class_id = ?, tag = ?, titlu = ?, zi = ?, minute = ?, participanti = ?, parinti = ?, responsabil = ?, note = ? WHERE id = ?",
+    a.class_id, a.tag, a.titlu, a.zi, a.minute, JSON.stringify(a.participanti), a.parinti, a.responsabil, a.note, vechi.id);
+  res.json({ activitate: activitateOut(one('SELECT * FROM primii_activitati WHERE id = ?', vechi.id), req.user, poateConduce(req.user, vechi.org_id)) });
+});
+router.delete('/primii/activitati/:id', (req, res) => {
+  const a = activitateaMea(req);
+  run("UPDATE primii_activitati SET sters_la = datetime('now') WHERE id = ?", a.id);
+  log(req.user.id, a.org_id, 'activitate PRIMII ștearsă', { activitate: a.titlu });
+  res.json({ ok: true });
+});
+
+router.put('/orgs/:orgId/primii/structuri/:classId', (req, res) => {
+  const orgId = Number(req.params.orgId);
+  if (!poateConduce(req.user, orgId)) throw new HttpError(403, 'Structurile le stabilesc directorul sau coordonatorul de grant.');
+  const cls = one('SELECT id FROM classes WHERE id = ? AND org_id = ?', Number(req.params.classId), orgId);
+  if (!cls) throw new HttpError(404, 'Clasa nu există.');
+  const structura = str(req.body?.structura, 'Structura', { required: false, max: 120 }) || '';
+  run('INSERT INTO primii_structuri (class_id, structura) VALUES (?, ?) ON CONFLICT (class_id) DO UPDATE SET structura = excluded.structura', cls.id, structura);
+  res.json({ structura });
+});
+
+module.exports = { router, ROLURI, CATEGORII, TAGURI, inEchipa, poateConduce };

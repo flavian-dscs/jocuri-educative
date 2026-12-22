@@ -85,6 +85,38 @@ test('PRIMII: echipa de proiect și documentele (acces doar pentru echipă)', as
     // scos din echipă → nu mai vede documentele
     assert.equal((await dir('PUT', `/orgs/${org}/primii/echipa/${idProf}`, { roluri: [] })).status, 200);
     assert.equal((await prof('GET', `/orgs/${org}/primii/documente`)).status, 403);
+
+    // activitățile cu elevii: învățătoarea (în afara echipei) le trece doar la clasa ei
+    const clsInv = one("SELECT id FROM classes WHERE homeroom_user_id = ? AND grade BETWEEN 0 AND 4", idInv).id;
+    const alta = one("SELECT id FROM classes WHERE org_id = ? AND grade BETWEEN 0 AND 4 AND id != ? AND COALESCE(homeroom_user_id, 0) != ?", org, clsInv, idInv).id;
+    assert.equal((await dir('PUT', `/orgs/${org}/primii/echipa/${idInv}`, { roluri: [] })).status, 200);
+    const copii = require('../server/db').all('SELECT id FROM students WHERE class_id = ? AND active = 1 ORDER BY id', clsInv).map((x) => x.id);
+    const azi = new Date().toISOString().slice(0, 10);
+    r = await inv('POST', `/orgs/${org}/primii/activitati`, { class_id: clsInv, tag: 'sds', titlu: 'Teme și lectură', zi: azi, minute: 120, participanti: [...copii.slice(0, 3), 999999] });
+    assert.equal(r.status, 201, JSON.stringify(r.body));
+    assert.deepEqual(r.body.activitate.participanti, copii.slice(0, 3), 'copiii din afara clasei sunt ignorați');
+    const actId = r.body.activitate.id;
+    assert.equal((await inv('POST', `/orgs/${org}/primii/activitati`, { class_id: alta, tag: 'sds', titlu: 'X', zi: azi, participanti: [1] })).status, 403);
+    assert.equal((await inv('POST', `/orgs/${org}/primii/activitati`, { class_id: clsInv, tag: 'necunoscut', titlu: 'X', zi: azi, participanti: copii })).status, 400);
+    assert.equal((await inv('POST', `/orgs/${org}/primii/activitati`, { class_id: clsInv, tag: 'hrana', titlu: 'X', zi: '2099-01-01', participanti: copii })).status, 400);
+    assert.equal((await inv('POST', `/orgs/${org}/primii/activitati`, { class_id: clsInv, tag: 'hrana', titlu: 'Masa caldă', zi: azi, participanti: copii })).status, 201);
+    // evidența: învățătoarea vede doar clasa ei; directorul vede toate clasele de primar
+    r = await inv('GET', `/orgs/${org}/primii/evidenta`);
+    assert.equal(r.status, 200);
+    assert.deepEqual(r.body.clase.map((c) => c.id), [clsInv]);
+    const e0 = r.body.elevi.find((e) => e.id === copii[0]);
+    assert.deepEqual(e0.tag.sds, { n: 1, minute: 120 });
+    assert.equal(e0.tag.hrana.n, 1);
+    assert.equal(r.body.elevi.find((e) => e.id === copii[5]).tag.sds, undefined);
+    r = await dir('GET', `/orgs/${org}/primii/evidenta`);
+    assert.ok(r.body.clase.length > 1 && r.body.clase.every((c) => c.grade <= 4));
+    // structura arondată, doar de director/coordonator
+    assert.equal((await inv('PUT', `/orgs/${org}/primii/structuri/${clsInv}`, { structura: 'Școala Primară Sat' })).status, 403);
+    assert.equal((await dir('PUT', `/orgs/${org}/primii/structuri/${clsInv}`, { structura: 'Școala Primară Sat' })).status, 200);
+    assert.equal((await dir('GET', `/orgs/${org}/primii/evidenta`)).body.clase.find((c) => c.id === clsInv).structura, 'Școala Primară Sat');
+    // ștergerea: profesorul (în afara echipei) nu poate șterge activitatea învățătoarei
+    assert.equal((await prof('DELETE', `/primii/activitati/${actId}`)).status, 403);
+    assert.equal((await inv('DELETE', `/primii/activitati/${actId}`)).status, 200);
   } finally {
     server.close();
   }

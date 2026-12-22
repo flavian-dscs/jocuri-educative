@@ -1067,3 +1067,6 @@ img.emoji-rezerva { display: inline-block; width: 1.1em; height: 1.1em; margin: 
 .primii-echipa { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
 .primii-membru { display: flex; flex-direction: column; padding: 10px 12px; border: 1px solid var(--border, #ddd); border-radius: 12px; background: #fff; }
 .primii-roluri th.primii-rol { font-size: .7rem; text-transform: none; max-width: 110px; white-space: normal; text-align: center; }
+.primii-copii-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 4px 12px; margin-top: 6px; max-height: 260px; overflow: auto; }
+.primii-evidenta td.num, .primii-evidenta th.num { text-align: center; width: 44px; }
+.primii-evidenta tr.primii-gol td:first-child { color: #b45309; font-weight: 600; }
