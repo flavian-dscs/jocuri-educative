@@ -1,0 +1,1734 @@
+{
+ "id": "1-educatie-sanatate-crestem",
+ "titlu": "Creștem și ne schimbăm: copilăria",
+ "clasa": 1,
+ "materie": "educatie-sanatate",
+ "usor": [
+  [
+   "Cum se numește perioada în care ești copil?",
+   "copilăria",
+   [
+    "bătrânețea",
+    "vacanța",
+    "iarna"
+   ],
+   "Acum ești în copilărie.",
+   "🧒"
+  ],
+  [
+   "Cine doarme mult și bea lapte?",
+   "bebelușul",
+   [
+    "școlarul",
+    "bunicul",
+    "învățătoarea"
+   ],
+   "Bebelușul doarme mult și bea lapte.",
+   "👶"
+  ],
+  [
+   "Ce face un bebeluș când crește puțin?",
+   "învață să meargă",
+   [
+    "merge la școală",
+    "își face temele",
+    "citește o carte"
+   ],
+   "Bebelușul învață pe rând să se ridice, să meargă și să vorbească.",
+   "👶"
+  ],
+  [
+   "Ce poți face acum, dar nu puteai când erai bebeluș?",
+   "să citesc",
+   [
+    "să plâng",
+    "să dorm",
+    "să beau lapte"
+   ],
+   "Ai crescut și ai învățat să citești și să scrii.",
+   "📖"
+  ],
+  [
+   "Tu crești în fiecare zi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Creștem încet, puțin câte puțin, în fiecare zi.",
+   "🌱"
+  ],
+  [
+   "Cum crești?",
+   "încet, puțin câte puțin",
+   [
+    "dintr-odată, într-o zi",
+    "doar de ziua mea",
+    "doar vara"
+   ],
+   "Creșterea se face încet, zi de zi."
+  ],
+  [
+   "Ce se întâmplă cu dinții de lapte?",
+   "cad",
+   [
+    "se fac mai mari",
+    "rămân pentru totdeauna",
+    "se înmulțesc"
+   ],
+   "Dinții de lapte cad, iar în locul lor cresc alții.",
+   "🦷"
+  ],
+  [
+   "Ce crește în locul unui dinte de lapte căzut?",
+   "un dinte nou",
+   [
+    "alt dinte de lapte",
+    "nimic",
+    "o gaură"
+   ],
+   "În locul lui crește un dinte nou, definitiv.",
+   "🦷"
+  ],
+  [
+   "Cât timp rămân dinții definitivi?",
+   "toată viața",
+   [
+    "o săptămână",
+    "până la vară",
+    "un an"
+   ],
+   "Dinții definitivi rămân toată viața.",
+   "🦷"
+  ],
+  [
+   "Când creștem, hainele de anul trecut ne rămân...",
+   "mici",
+   [
+    "mari",
+    "noi",
+    "largi"
+   ],
+   "Corpul crește, iar hainele rămân la fel.",
+   "👕"
+  ],
+  [
+   "Când creștem, pantofii vechi ne rămân...",
+   "mici",
+   [
+    "mari",
+    "moi",
+    "prea lungi"
+   ],
+   "Și picioarele cresc, așa că pantofii devin strâmți.",
+   "👟"
+  ],
+  [
+   "Ce te ajută să crești?",
+   "somnul",
+   [
+    "statul treaz noaptea",
+    "săritul peste mese",
+    "statul pe tabletă"
+   ],
+   "În timpul somnului corpul crește și se odihnește.",
+   "😴"
+  ],
+  [
+   "Ce face corpul în timp ce dormi?",
+   "crește și se reface",
+   [
+    "obosește tot mai tare",
+    "se micșorează",
+    "nu face nimic"
+   ],
+   "Somnul ajută corpul să crească și să-și refacă puterile.",
+   "😴"
+  ],
+  [
+   "Ce mai ajută corpul să crească sănătos?",
+   "mișcarea",
+   [
+    "statul în casă",
+    "dulciurile multe",
+    "uitatul la televizor"
+   ],
+   "Mișcarea și joaca afară ne ajută să creștem sănătoși.",
+   "🚴"
+  ],
+  [
+   "Ce bem ca să creștem sănătoși?",
+   "apă",
+   [
+    "suc dulce mult",
+    "sirop",
+    "limonadă cu mult zahăr"
+   ],
+   "Apa este cea mai bună băutură pentru corp.",
+   "💧"
+  ],
+  [
+   "Ce fel de mâncare ne ajută să creștem?",
+   "mâncarea variată",
+   [
+    "doar dulciurile",
+    "doar chipsurile",
+    "doar pâinea"
+   ],
+   "Corpul are nevoie de alimente diferite.",
+   "🥗"
+  ],
+  [
+   "Toți copiii cresc la fel de repede.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fiecare copil crește în ritmul lui."
+  ],
+  [
+   "Colegul tău e mai scund. Ce e adevărat?",
+   "fiecare crește în ritmul lui",
+   [
+    "el nu crește deloc",
+    "e ceva rău cu el",
+    "el nu mănâncă"
+   ],
+   "Unii sunt mai înalți, alții mai scunzi, și e bine așa."
+  ],
+  [
+   "Creșterea este o întrecere.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Creșterea nu e o întrecere: fiecare crește în ritmul lui."
+  ],
+  [
+   "Ca să vezi cât ai crescut, te...",
+   "măsori",
+   [
+    "speli",
+    "piepteni",
+    "îmbraci"
+   ],
+   "Măsurăm înălțimea cu metrul sau cu o bandă.",
+   "📏"
+  ],
+  [
+   "Cu ce te poate măsura un adult?",
+   "cu metrul",
+   [
+    "cu cântarul de bucătărie",
+    "cu ceasul",
+    "cu termometrul"
+   ],
+   "Metrul arată cât de înalt ești.",
+   "📏"
+  ],
+  [
+   "Cine te poate ajuta să te măsori?",
+   "un adult",
+   [
+    "un bebeluș",
+    "colegul de 3 ani",
+    "pisica"
+   ],
+   "Un adult te măsoară și face un semn în dreptul capului.",
+   "📏"
+  ],
+  [
+   "Ce poți compara ca să vezi că ai crescut?",
+   "pozele de bebeluș cu cele de acum",
+   [
+    "două poze de azi",
+    "pozele colegului",
+    "pozele cu pisica"
+   ],
+   "Comparăm cum eram atunci și cum suntem acum.",
+   "📷"
+  ],
+  [
+   "Ce crește în copilărie, pe lângă corp?",
+   "mintea",
+   [
+    "părul de pe tablă",
+    "ghiozdanul",
+    "banca"
+   ],
+   "Crește și mintea: învățăm lucruri noi.",
+   "🧠"
+  ],
+  [
+   "Ce înveți în copilărie?",
+   "să citești și să socotești",
+   [
+    "să conduci mașina",
+    "să mergi la serviciu",
+    "să plătești facturi"
+   ],
+   "Copilăria e timpul în care învățăm multe lucruri noi.",
+   "🔢"
+  ],
+  [
+   "Copilăria este timpul în care...",
+   "creștem și învățăm",
+   [
+    "mergem la serviciu",
+    "nu ne schimbăm deloc",
+    "dormim toată ziua"
+   ],
+   "În copilărie creștem cel mai mult și învățăm lucruri noi."
+  ],
+  [
+   "Cine merge la școală?",
+   "copilul de 7 ani",
+   [
+    "bebelușul de 3 luni",
+    "bebelușul de un an",
+    "copilul de 2 ani"
+   ],
+   "Școlarul are cam 6–7 ani.",
+   "🎒"
+  ],
+  [
+   "Ce înseamnă să fii adult?",
+   "să fii om mare",
+   [
+    "să fii bebeluș",
+    "să fii școlar",
+    "să fii copil mic"
+   ],
+   "După copilărie, omul devine adult.",
+   "🧑"
+  ],
+  [
+   "Ce vine după perioada de bebeluș?",
+   "copilăria",
+   [
+    "bătrânețea",
+    "vârsta de adult",
+    "școala de șoferi"
+   ],
+   "Bebelușul crește și devine copil."
+  ],
+  [
+   "Ce vine după copilărie?",
+   "omul devine adult",
+   [
+    "omul devine bebeluș",
+    "omul nu mai crește niciodată",
+    "omul se micșorează"
+   ],
+   "După copilărie urmează perioada de adult."
+  ],
+  [
+   "Ce faci singur acum, ca școlar?",
+   "îmi fac ghiozdanul",
+   [
+    "beau din biberon",
+    "dorm în pătuț",
+    "merg de-a bușilea"
+   ],
+   "Ai crescut și poți face singur multe lucruri.",
+   "🎒"
+  ],
+  [
+   "Copilăria este timpul în care crești cel mai mult.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În copilărie creștem mult și învățăm multe."
+  ],
+  [
+   "Bebelușul merge la școală.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bebelușul e prea mic; la școală merg copiii mai mari.",
+   "👶"
+  ],
+  [
+   "Ce face un copil în timpul liber, ca să crească sănătos?",
+   "se joacă afară",
+   [
+    "stă toată ziua în pat",
+    "stă pe tabletă",
+    "doarme ziua întreagă"
+   ],
+   "Joaca în aer liber ne face bine.",
+   "🌳"
+  ],
+  [
+   "Ce îți cade, de obicei, la vârsta ta?",
+   "un dinte de lapte",
+   [
+    "un deget",
+    "o ureche",
+    "părul tot"
+   ],
+   "La 6–7 ani încep să cadă dinții de lapte.",
+   "🦷"
+  ],
+  [
+   "Dinții definitivi trebuie îngrijiți, pentru că...",
+   "rămân toată viața",
+   [
+    "cad repede",
+    "cresc la loc mereu",
+    "sunt de lapte"
+   ],
+   "Dinții definitivi nu mai sunt înlocuiți.",
+   "🪥"
+  ],
+  [
+   "Ce e bine să mănânci ca să crești?",
+   "fructe și legume",
+   [
+    "bomboane",
+    "chipsuri",
+    "napolitane"
+   ],
+   "Fructele și legumele ne ajută să creștem.",
+   "🍎"
+  ],
+  [
+   "Cine crește mai mult într-un an?",
+   "copilul",
+   [
+    "bunicul",
+    "adultul",
+    "mama"
+   ],
+   "Copiii cresc; adulții nu mai cresc în înălțime."
+  ],
+  [
+   "Copiii pot fi unii mai înalți, alții mai scunzi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E foarte bine așa: fiecare crește în ritmul lui."
+  ],
+  [
+   "Ce faci cu un dinte de lapte care se mișcă?",
+   "spun unui adult",
+   [
+    "îl smulg cu forța",
+    "îl las să mă doară",
+    "nu spun nimănui"
+   ],
+   "Un adult te ajută să ai grijă de dintele care se mișcă.",
+   "🦷"
+  ],
+  [
+   "Mai crește și piciorul tău?",
+   "da, crește și el",
+   [
+    "nu, rămâne la fel",
+    "doar vara",
+    "doar la adulți"
+   ],
+   "Tot corpul crește: și picioarele, și mâinile.",
+   "🦶"
+  ],
+  [
+   "Plantuța mică devine mare. La fel și...",
+   "copilul",
+   [
+    "pietricica",
+    "ghiozdanul",
+    "creionul"
+   ],
+   "Și copilul crește, ca o plantă.",
+   "🌱"
+  ],
+  [
+   "Cine are dinți de lapte?",
+   "copiii mici",
+   [
+    "bunicii",
+    "adulții",
+    "mamele"
+   ],
+   "Copiii au dinți de lapte, care apoi cad.",
+   "🦷"
+  ],
+  [
+   "Cine doarme într-un pătuț și bea lapte din biberon?",
+   "bebelușul",
+   [
+    "școlarul",
+    "fratele de 10 ani",
+    "tata"
+   ],
+   "Bebelușii au nevoie de lapte și de somn mult.",
+   "🍼"
+  ],
+  [
+   "Ce poți face acum singur?",
+   "să mă îmbrac",
+   [
+    "să conduc",
+    "să gătesc la aragaz",
+    "să merg singur la oraș"
+   ],
+   "Acum te poți îmbrăca singur.",
+   "👕"
+  ],
+  [
+   "Ce faci ca să crești și să fii puternic?",
+   "mă mișc zilnic",
+   [
+    "stau toată ziua jos",
+    "mănânc doar dulciuri",
+    "mă culc foarte târziu"
+   ],
+   "Mișcarea întărește corpul.",
+   "⚽"
+  ],
+  [
+   "Ce poți face acum, dar nu puteai ca bebeluș?",
+   "să alerg",
+   [
+    "să plâng",
+    "să dorm",
+    "să zâmbesc"
+   ],
+   "Bebelușul învață întâi să meargă; acum tu alergi.",
+   "🏃"
+  ],
+  [
+   "Cine se schimbă în copilărie?",
+   "toți copiii",
+   [
+    "doar băieții",
+    "doar fetele",
+    "niciun copil"
+   ],
+   "Toți copiii cresc și se schimbă."
+  ],
+  [
+   "Cu ce ne ajută apa?",
+   "ne ajută să creștem sănătoși",
+   [
+    "ne face să nu mai creștem",
+    "ne face obosiți",
+    "ne strică dinții"
+   ],
+   "Apa ne ajută să creștem sănătoși.",
+   "💧"
+  ],
+  [
+   "Somnul ne face rău.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Somnul ajută corpul să crească și să se odihnească.",
+   "😴"
+  ],
+  [
+   "Ce face un copil care crește sănătos?",
+   "doarme suficient",
+   [
+    "stă treaz toată noaptea",
+    "sare peste micul dejun",
+    "nu bea apă"
+   ],
+   "Un copil sănătos doarme cât are nevoie."
+  ],
+  [
+   "Ce face mintea ta când înveți ceva nou?",
+   "crește și ea",
+   [
+    "se micșorează",
+    "obosește pentru totdeauna",
+    "nu se schimbă"
+   ],
+   "Mintea crește când învățăm lucruri noi.",
+   "🧠"
+  ],
+  [
+   "Cum ne dăm seama că am crescut?",
+   "comparăm cum eram și cum suntem",
+   [
+    "ne uităm la colegi",
+    "ne uităm la ceas",
+    "numărăm stelele"
+   ],
+   "Comparăm pozele sau semnele de pe perete."
+  ],
+  [
+   "Unde poți face semnul pentru înălțime?",
+   "pe o bandă de hârtie lipită pe perete",
+   [
+    "pe tavan",
+    "pe podea",
+    "pe geamul mașinii"
+   ],
+   "Un adult face un semn pe bandă, în dreptul capului.",
+   "📏"
+  ],
+  [
+   "Ce face bebelușul după ce învață să se ridice?",
+   "învață să meargă",
+   [
+    "merge la școală",
+    "scrie",
+    "citește"
+   ],
+   "Bebelușul învață pas cu pas.",
+   "👶"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce se întâmplă cu un copil, de la bebeluș până la școlar?",
+   "crește și învață lucruri noi",
+   [
+    "rămâne la fel ca înainte",
+    "se micșorează puțin",
+    "devine adult într-o zi"
+   ],
+   "Copilăria e timpul creșterii și al învățării."
+  ],
+  [
+   "Pune în ordine: bebeluș, adult, copil. Ce vine la mijloc?",
+   "copil",
+   [
+    "bebeluș",
+    "adult",
+    "bunic"
+   ],
+   "Ordinea este: bebeluș, copil, adult.",
+   "👶🧒🧑"
+  ],
+  [
+   "Ce a învățat primul bebelușul?",
+   "să se ridice",
+   [
+    "să citească",
+    "să scrie",
+    "să socotească"
+   ],
+   "Bebelușul învață întâi să se ridice, apoi să meargă și să vorbească."
+  ],
+  [
+   "Ce înveți mai târziu, la școală?",
+   "să scrii",
+   [
+    "să mergi",
+    "să zâmbești",
+    "să bei apă"
+   ],
+   "La școală înveți să scrii, să citești și să socotești.",
+   "✏️"
+  ],
+  [
+   "De ce îți rămân mici hainele de anul trecut?",
+   "pentru că ai crescut",
+   [
+    "pentru că s-au stricat",
+    "pentru că sunt urâte",
+    "pentru că s-au spălat"
+   ],
+   "Corpul a crescut în înălțime.",
+   "👕"
+  ],
+  [
+   "Ana are pantofii de anul trecut și o strâng. De ce?",
+   "piciorul ei a crescut",
+   [
+    "pantofii s-au mărit singuri",
+    "pantofii sunt noi",
+    "e prea frig afară"
+   ],
+   "Pe măsură ce creștem, ne cresc și picioarele.",
+   "👟"
+  ],
+  [
+   "Lui Mihai i s-a mișcat un dinte și a căzut. Ce urmează?",
+   "îi va crește un dinte nou",
+   [
+    "nu-i mai crește nimic",
+    "îi crește alt dinte de lapte",
+    "dintele se lipește la loc"
+   ],
+   "În locul dintelui de lapte crește unul definitiv.",
+   "🦷"
+  ],
+  [
+   "De ce trebuie să avem grijă de dinții noi?",
+   "nu mai sunt înlocuiți",
+   [
+    "cad și ei curând",
+    "cresc la loc oricând",
+    "sunt de jucărie"
+   ],
+   "Dinții definitivi rămân toată viața.",
+   "🪥"
+  ],
+  [
+   "Cum se numesc dinții care cresc în locul celor de lapte?",
+   "dinți definitivi",
+   [
+    "dinți de lapte",
+    "dinți de jucărie",
+    "dinți de bebeluș"
+   ],
+   "Dinții definitivi rămân toată viața."
+  ],
+  [
+   "Ce crește în copilărie?",
+   "și corpul, și mintea",
+   [
+    "doar părul și unghiile",
+    "doar ghiozdanul",
+    "nimic, rămânem la fel"
+   ],
+   "Creștem în înălțime și învățăm lucruri noi."
+  ],
+  [
+   "Ioana e mai înaltă decât Maria, deși au aceeași vârstă. Ce e adevărat?",
+   "fiecare crește în ritmul ei",
+   [
+    "Maria nu crește deloc",
+    "Ioana mănâncă prea mult",
+    "Maria e bolnavă"
+   ],
+   "Copiii de aceeași vârstă pot avea înălțimi diferite."
+  ],
+  [
+   "Un coleg râde că ești mai scund. Ce îi spui?",
+   "fiecare crește în ritmul lui",
+   [
+    "ai dreptate, nu cresc deloc",
+    "mă întrec cu tine la crescut",
+    "nu mai vorbesc cu tine"
+   ],
+   "Creșterea nu e o întrecere."
+  ],
+  [
+   "Ce te ajută cel mai mult să crești în timpul nopții?",
+   "somnul",
+   [
+    "televizorul",
+    "tableta",
+    "dulciurile"
+   ],
+   "În somn, corpul crește și își reface puterile.",
+   "🌙"
+  ],
+  [
+   "Care listă ajută corpul să crească sănătos?",
+   "somn, apă, mișcare",
+   [
+    "tabletă, suc, chipsuri",
+    "bomboane, televizor, pat",
+    "suc, dulciuri, stat în casă"
+   ],
+   "Somnul, apa, mâncarea variată și mișcarea ne ajută."
+  ],
+  [
+   "Ce NU ajută corpul să crească sănătos?",
+   "statul toată ziua pe tabletă",
+   [
+    "joaca în parc",
+    "somnul la timp",
+    "mâncarea variată"
+   ],
+   "Corpul are nevoie de mișcare și aer liber."
+  ],
+  [
+   "Ce NU ajută la creștere?",
+   "săritul peste mese",
+   [
+    "mesele la timp",
+    "apa băută peste zi",
+    "mișcarea în aer liber"
+   ],
+   "Corpul are nevoie de hrană la timp."
+  ],
+  [
+   "Care e cel mai bun loc de joacă pentru creștere sănătoasă?",
+   "parcul, în aer liber",
+   [
+    "camera cu draperiile trase",
+    "fotoliul din fața televizorului",
+    "patul"
+   ],
+   "Joaca în aer liber ne ajută să creștem sănătoși.",
+   "🌳"
+  ],
+  [
+   "Cum afli dacă ai crescut în câteva luni?",
+   "te măsori din nou și compari semnul",
+   [
+    "te uiți o dată în oglindă",
+    "întrebi un coleg",
+    "te cântărești pe un cântar de fructe"
+   ],
+   "Compari semnul nou cu cel vechi.",
+   "📏"
+  ],
+  [
+   "La activitate, ce faci după ce un adult face semnul pe bandă?",
+   "ne măsurăm din nou peste câteva luni",
+   [
+    "ștergem semnul a doua zi",
+    "rupem banda",
+    "ne măsurăm în fiecare oră"
+   ],
+   "Peste câteva luni vedem cât am crescut.",
+   "📏"
+  ],
+  [
+   "Ce poze compari ca să vezi cât ai crescut?",
+   "cele de când erai bebeluș cu cele de acum",
+   [
+    "două poze de azi",
+    "pozele cu vacanța",
+    "pozele cu bunicii tineri"
+   ],
+   "Așa vezi cum te-ai schimbat.",
+   "📷"
+  ],
+  [
+   "Ce lucru NU îl făcea Matei când era bebeluș?",
+   "își făcea singur ghiozdanul",
+   [
+    "dormea foarte mult",
+    "bea lapte din biberon",
+    "plângea când îi era foame"
+   ],
+   "Bebelușii nu merg la școală."
+  ],
+  [
+   "Ce lucru făcea Matei când era bebeluș?",
+   "bea lapte din biberon",
+   [
+    "scria în caiet",
+    "citea povești",
+    "își lega singur șireturile"
+   ],
+   "Bebelușul bea lapte și doarme mult.",
+   "🍼"
+  ],
+  [
+   "Ce vârstă are un copil care începe școala?",
+   "cam 6–7 ani",
+   [
+    "cam 1 an",
+    "cam 2 ani",
+    "cam 20 de ani"
+   ],
+   "Școlarii mici au în jur de 6–7 ani.",
+   "🎒"
+  ],
+  [
+   "Copilăria este timpul în care crești cel mai mult. Ce mai faci atunci?",
+   "te joci și înveți lucruri noi",
+   [
+    "mergi la serviciu",
+    "plătești cumpărăturile",
+    "conduci mașina"
+   ],
+   "Copilăria înseamnă joacă și învățătură."
+  ],
+  [
+   "Care propoziție e adevărată?",
+   "Și mintea crește când învățăm.",
+   [
+    "Doar corpul crește.",
+    "Mintea nu se schimbă niciodată.",
+    "Doar adulții învață."
+   ],
+   "Creștem și învățând lucruri noi."
+  ],
+  [
+   "Care propoziție e falsă?",
+   "Toți copiii cresc la fel de repede.",
+   [
+    "Fiecare copil crește în ritmul lui.",
+    "Dinții de lapte cad.",
+    "Somnul ne ajută să creștem."
+   ],
+   "Copiii cresc fiecare în ritmul lui."
+  ],
+  [
+   "Ce face corpul în timpul somnului?",
+   "își reface puterile",
+   [
+    "se joacă de unul singur",
+    "mănâncă pe ascuns",
+    "învață să scrie frumos"
+   ],
+   "Somnul odihnește corpul și îl ajută să crească.",
+   "😴"
+  ],
+  [
+   "Ce gustare ajută un copil să crească sănătos?",
+   "un măr și un pahar cu apă",
+   [
+    "un suc dulce și o napolitană",
+    "chipsuri și suc",
+    "bomboane"
+   ],
+   "Fructele și apa ne fac bine.",
+   "🍎"
+  ],
+  [
+   "Ce faci dacă dintele de lapte se mișcă tare?",
+   "îi spun mamei sau tatălui",
+   [
+    "îl ascund de toți",
+    "îl trag cu ușa",
+    "mănânc numai bomboane"
+   ],
+   "Un adult te ajută."
+  ],
+  [
+   "Ce fel de copil a crescut mult într-un an?",
+   "unui copil îi rămân mici hainele",
+   [
+    "copilul are aceleași haine largi",
+    "copilul a slăbit",
+    "copilul nu mai doarme"
+   ],
+   "Hainele mici arată că ai crescut."
+  ],
+  [
+   "Ce înseamnă „fiecare copil crește în ritmul lui”?",
+   "unii cresc mai repede, alții mai încet",
+   [
+    "toți cresc la fel",
+    "doar unii copii cresc",
+    "copiii nu cresc deloc"
+   ],
+   "Fiecare are ritmul lui de creștere."
+  ],
+  [
+   "De ce nu ne cresc toți dinții noi deodată?",
+   "dinții de lapte cad unul câte unul",
+   [
+    "cad toți într-o zi",
+    "nu cad niciodată",
+    "cresc doar la adulți"
+   ],
+   "Dinții de lapte cad pe rând.",
+   "🦷"
+  ],
+  [
+   "Ce poți face acum, ca școlar, singur?",
+   "îmi pregătesc ghiozdanul",
+   [
+    "îmi conduc părinții la serviciu",
+    "gătesc la aragaz",
+    "merg singur la doctor"
+   ],
+   "Ai crescut și poți face singur mai multe.",
+   "🎒"
+  ],
+  [
+   "Cine nu mai crește în înălțime?",
+   "adultul",
+   [
+    "bebelușul",
+    "școlarul",
+    "copilul de grădiniță"
+   ],
+   "Adulții au terminat de crescut în înălțime.",
+   "🧑"
+  ],
+  [
+   "Cum arată un copil care se mișcă zilnic?",
+   "mai puternic și mai sănătos",
+   [
+    "mai obosit și mai slab",
+    "mai mic decât ceilalți",
+    "mai bolnav și mai trist"
+   ],
+   "Mișcarea ne întărește corpul.",
+   "💪"
+  ],
+  [
+   "Ce își pune Dan în fiecare seară ca să crească bine?",
+   "se culcă la timp",
+   [
+    "se uită la filme până târziu",
+    "mănâncă bomboane în pat",
+    "se joacă pe tabletă"
+   ],
+   "Somnul la timp ajută corpul să crească.",
+   "🛏️"
+  ],
+  [
+   "Ce faci în copilărie ca să crești și mintea?",
+   "citesc și învăț",
+   [
+    "stau și nu fac nimic",
+    "mă uit pe geam toată ziua",
+    "dorm toată ziua"
+   ],
+   "Mintea crește când învățăm.",
+   "📚"
+  ],
+  [
+   "Corpul crește chiar și când nu simți asta.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Creștem încet, puțin câte puțin."
+  ],
+  [
+   "Pentru a vedea cât ai crescut, te poți uita la...",
+   "semnul de pe bandă",
+   [
+    "culoarea părului",
+    "ceasul de pe perete",
+    "caietul colegului"
+   ],
+   "Semnul de pe bandă arată înălțimea de atunci.",
+   "📏"
+  ],
+  [
+   "Ce rămâne neschimbat când crești?",
+   "numele tău",
+   [
+    "înălțimea",
+    "mărimea pantofilor",
+    "dinții de lapte"
+   ],
+   "Numele rămâne același, dar corpul se schimbă."
+  ],
+  [
+   "Ce schimbare e normală la 7 ani?",
+   "îți cade un dinte de lapte",
+   [
+    "îți cresc dinți de lapte noi",
+    "nu mai crești deloc",
+    "îți cade un deget"
+   ],
+   "Dinții de lapte cad la vârsta ta.",
+   "🦷"
+  ],
+  [
+   "Ce face un bebeluș înainte să vorbească?",
+   "plânge și gângurește",
+   [
+    "citește povești",
+    "scrie primele litere",
+    "cântă la pian"
+   ],
+   "Bebelușul învață încet să vorbească.",
+   "👶"
+  ],
+  [
+   "Ce înseamnă să crești sănătos?",
+   "să ai grijă de corp: somn, hrană, mișcare",
+   [
+    "să mănânci doar ce îți place",
+    "să nu te miști",
+    "să te culci foarte târziu"
+   ],
+   "Somnul, hrana și mișcarea ne ajută să creștem sănătoși."
+  ],
+  [
+   "Ce înseamnă mâncare variată?",
+   "mai multe feluri de alimente",
+   [
+    "un singur fel de mâncare",
+    "doar dulciuri, dar de mai multe feluri",
+    "doar pâine"
+   ],
+   "Corpul are nevoie de alimente diferite.",
+   "🥕"
+  ],
+  [
+   "Copilul care doarme puțin...",
+   "e obosit și nu crește bine",
+   [
+    "crește mult mai repede",
+    "e mai odihnit decât ceilalți",
+    "învață mai ușor"
+   ],
+   "Somnul ajută corpul să crească.",
+   "😴"
+  ],
+  [
+   "Care e ordinea creșterii?",
+   "bebeluș → copil → adult",
+   [
+    "adult → copil → bebeluș",
+    "copil → bebeluș → adult",
+    "bebeluș → adult → copil"
+   ],
+   "Omul crește de la bebeluș la adult."
+  ],
+  [
+   "Pe Andrei îl strâng pantalonii. Ce înseamnă?",
+   "a crescut",
+   [
+    "pantalonii au crescut",
+    "e bolnav",
+    "nu se mai mișcă"
+   ],
+   "Hainele strâmte arată că am crescut.",
+   "👖"
+  ],
+  [
+   "Când cad dinții de lapte?",
+   "în copilărie",
+   [
+    "la bunici",
+    "în prima zi de viață",
+    "la adulți"
+   ],
+   "Dinții de lapte cad în copilărie."
+  ],
+  [
+   "Bebelușul se hrănește mai ales cu...",
+   "lapte",
+   [
+    "sarmale",
+    "pizza",
+    "cartofi prăjiți"
+   ],
+   "Bebelușul bea lapte.",
+   "🍼"
+  ],
+  [
+   "Ce poți face ca să crești mai sănătos în vacanță?",
+   "să mă joc mult afară",
+   [
+    "să stau numai în casă",
+    "să dorm toată ziua",
+    "să mănânc numai dulciuri"
+   ],
+   "Joaca în aer liber ne face bine.",
+   "☀️"
+  ],
+  [
+   "Mama spune că ai crescut 5 centimetri. Cum a aflat?",
+   "te-a măsurat",
+   [
+    "a ghicit",
+    "s-a uitat la ceas",
+    "a întrebat vecina"
+   ],
+   "Măsurăm cu metrul.",
+   "📏"
+  ],
+  [
+   "Ce lucru poți face singur acum, dar te ajutau părinții când erai mic?",
+   "să mănânc singur",
+   [
+    "să mă joc cu jucăriile",
+    "să râd la glume",
+    "să dorm noaptea"
+   ],
+   "Ai crescut și faci multe singur.",
+   "🥄"
+  ],
+  [
+   "Toți colegii din clasă au aceeași înălțime.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fiecare copil crește în ritmul lui."
+  ],
+  [
+   "Corpul crește doar când mâncăm dulciuri.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Corpul crește cu somn, hrană variată, apă și mișcare."
+  ],
+  [
+   "Ce te ajută și pe tine, și pe planta din ghiveci să creșteți?",
+   "apa",
+   [
+    "întunericul",
+    "praful",
+    "zgomotul"
+   ],
+   "Și copiii, și plantele au nevoie de apă ca să crească.",
+   "🌱"
+  ],
+  [
+   "Ce înveți mai întâi: să mergi sau să scrii?",
+   "să merg",
+   [
+    "să scriu",
+    "să citesc",
+    "să socotesc"
+   ],
+   "Mersul îl înveți ca bebeluș, scrisul la școală."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce perioadă din viață este cea în care crești cel mai mult și înveți să citești?",
+   "copilăria",
+   [
+    "vârsta de adult",
+    "bătrânețea",
+    "vacanța de vară"
+   ],
+   "În copilărie creștem mult și învățăm lucruri noi."
+  ],
+  [
+   "Lui Radu i-au căzut doi dinți de lapte. Câți dinți noi vor crește în locul lor?",
+   "2",
+   [
+    "1",
+    "0",
+    "4"
+   ],
+   "În locul fiecărui dinte căzut crește unul nou.",
+   "🦷🦷"
+  ],
+  [
+   "Ce e diferit între dinții de lapte și dinții definitivi?",
+   "cei definitivi rămân toată viața",
+   [
+    "cei de lapte rămân toată viața",
+    "cei definitivi cad repede, în câteva zile",
+    "nu e nicio diferență"
+   ],
+   "Dinții de lapte cad; cei definitivi rămân."
+  ],
+  [
+   "Care dintre acestea arată că mintea ta a crescut?",
+   "acum socotesc singur",
+   [
+    "mi-au rămas mici pantofii",
+    "sunt mai înalt",
+    "mi-a căzut un dinte"
+   ],
+   "Socotitul arată că mintea a învățat ceva nou.",
+   "🔢"
+  ],
+  [
+   "Care dintre acestea arată că a crescut corpul?",
+   "mi-au rămas mici pantofii",
+   [
+    "știu să citesc singur",
+    "știu multe poezii",
+    "știu să socotesc până la 100"
+   ],
+   "Pantofii strâmți arată că a crescut piciorul.",
+   "👟"
+  ],
+  [
+   "Care nu ține de creșterea corpului?",
+   "învăț o poezie nouă",
+   [
+    "cresc în înălțime",
+    "îmi cad dinții de lapte",
+    "îmi rămân mici hainele"
+   ],
+   "Poezia ține de minte, nu de corp."
+  ],
+  [
+   "Care nu ține de creșterea minții?",
+   "mi-a crescut un dinte nou",
+   [
+    "învăț să citesc",
+    "învăț să socotesc",
+    "îmi fac singur ghiozdanul"
+   ],
+   "Dintele nou ține de corp."
+  ],
+  [
+   "Elena doarme puțin și stă mult pe tabletă. Ce îi recomanzi?",
+   "să se culce la timp și să iasă la joacă",
+   [
+    "să stea și mai mult pe tabletă",
+    "să nu mai mănânce",
+    "să se culce mai târziu"
+   ],
+   "Somnul și mișcarea ajută la creștere."
+  ],
+  [
+   "Matei mănâncă doar paste. Ce i-ar fi mai bine?",
+   "mâncare variată, cu fructe și legume",
+   [
+    "doar paste, dar mai multe",
+    "doar dulciuri",
+    "să sară peste cină"
+   ],
+   "Corpul are nevoie de alimente diferite."
+  ],
+  [
+   "Ce lipsește din lista: somn, hrană variată, apă, ___?",
+   "mișcare",
+   [
+    "tabletă",
+    "suc",
+    "bomboane"
+   ],
+   "Mișcarea completează lista pentru creștere."
+  ],
+  [
+   "Bunicul spune: „Eu nu mai cresc în înălțime”. De ce?",
+   "e adult, a terminat de crescut",
+   [
+    "e bolnav și obosit",
+    "nu doarme destul noaptea",
+    "nu mănâncă deloc legume"
+   ],
+   "Adulții nu mai cresc în înălțime."
+  ],
+  [
+   "Doi frați gemeni au înălțimi diferite. Ce explică asta?",
+   "fiecare crește în ritmul lui",
+   [
+    "unul nu crește deloc",
+    "unul mănâncă doar dulciuri",
+    "s-au certat și nu mai cresc"
+   ],
+   "Chiar și frații cresc diferit."
+  ],
+  [
+   "De ce compari poza de bebeluș cu una de acum?",
+   "ca să vezi cât te-ai schimbat",
+   [
+    "ca să vezi ce haine purtai atunci",
+    "ca să vezi cât e ceasul",
+    "ca să râzi de bebeluș"
+   ],
+   "Comparând, vezi cât ai crescut."
+  ],
+  [
+   "Ce faci dacă vrei să știi cât ai crescut într-un an?",
+   "te măsori acum și peste un an",
+   [
+    "te măsori de două ori în aceeași zi",
+    "te uiți la colegi",
+    "întrebi un prieten"
+   ],
+   "Compari două măsurători făcute la timp diferit."
+  ],
+  [
+   "Banda de pe perete are un semn de anul trecut. Capul tău e acum mai sus. Ce înseamnă?",
+   "ai crescut",
+   [
+    "ai scăzut",
+    "banda s-a mutat",
+    "nu s-a schimbat nimic"
+   ],
+   "Semnul vechi arată cât erai atunci.",
+   "📏"
+  ],
+  [
+   "Banda de pe perete are semnul la fel de sus ca acum o săptămână. Ce e adevărat?",
+   "creștem încet, nu se vede într-o săptămână",
+   [
+    "nu mai creștem niciodată",
+    "banda e stricată",
+    "am scăzut"
+   ],
+   "Creșterea se vede după câteva luni."
+  ],
+  [
+   "De ce te măsori din nou abia peste câteva luni?",
+   "creștem încet, puțin câte puțin",
+   [
+    "creștem foarte repede, într-o zi",
+    "creștem doar o dată",
+    "banda trebuie să se usuce"
+   ],
+   "Creșterea e lentă, se vede după mai mult timp."
+  ],
+  [
+   "Care e cel mai bun program pentru un copil care crește?",
+   "joacă afară, mese la timp, somn devreme",
+   [
+    "tabletă până noaptea târziu, apoi somn",
+    "dulciuri la fiecare masă",
+    "stat toată ziua în pat"
+   ],
+   "Mișcarea, hrana și somnul ajută creșterea."
+  ],
+  [
+   "Care copil are cel mai sănătos obicei pentru creștere?",
+   "Ioana, care doarme la timp",
+   [
+    "Mara, care se culcă la miezul nopții",
+    "Dan, care bea doar suc",
+    "Ion, care nu iese afară"
+   ],
+   "Somnul la timp e important."
+  ],
+  [
+   "Ce greșește copilul care spune: „Eu nu cresc, că nu simt”?",
+   "creștem fără să simțim",
+   [
+    "are dreptate",
+    "creștem doar vara",
+    "creștem doar când dormim la prânz"
+   ],
+   "Creștem încet, fără să simțim."
+  ],
+  [
+   "Ce poate face singur un școlar, dar nu un bebeluș?",
+   "să își facă ghiozdanul",
+   [
+    "să doarmă noaptea",
+    "să plângă când e trist",
+    "să bea lapte"
+   ],
+   "Școlarul și-a dezvoltat multe abilități."
+  ],
+  [
+   "Care dintre acestea se schimbă în copilărie?",
+   "înălțimea și dinții",
+   [
+    "numele și ziua de naștere",
+    "culoarea ochilor",
+    "ziua de naștere"
+   ],
+   "Creștem în înălțime și ne schimbăm dinții."
+  ],
+  [
+   "Ce se întâmplă cu un copil care nu se mișcă deloc?",
+   "corpul lui nu se întărește",
+   [
+    "crește mai repede decât ceilalți",
+    "devine mai puternic",
+    "învață mai repede"
+   ],
+   "Mișcarea întărește corpul."
+  ],
+  [
+   "Ce are nevoie să crească, și un copil, și o plantă?",
+   "apă și hrană",
+   [
+    "întuneric și praf",
+    "zgomot și fum",
+    "frig și sete"
+   ],
+   "Ca planta, și copilul are nevoie de apă și hrană.",
+   "🌱"
+  ],
+  [
+   "Ce nu se potrivește: somn, mișcare, apă, dulciuri multe?",
+   "dulciuri multe",
+   [
+    "somn",
+    "mișcare în parc",
+    "apă"
+   ],
+   "Dulciurile multe nu ajută creșterea."
+  ],
+  [
+   "Ce nu se potrivește: bebeluș, copil, adult, minge?",
+   "minge",
+   [
+    "bebeluș",
+    "copil",
+    "adult"
+   ],
+   "Mingea nu e o etapă a vieții."
+  ],
+  [
+   "Ce nu se potrivește: haine mici, pantofi strâmți, dinte căzut, minge spartă?",
+   "minge spartă",
+   [
+    "haine mici",
+    "pantofi strâmți",
+    "dinte căzut"
+   ],
+   "Mingea spartă nu arată că am crescut."
+  ],
+  [
+   "Andrei are 7 ani și i-a căzut primul dinte. E ceva rău?",
+   "nu, e normal la vârsta lui",
+   [
+    "da, trebuie să plângă",
+    "da, nu mai crește alt dinte",
+    "da, e bolnav"
+   ],
+   "La 6–7 ani dinții de lapte încep să cadă."
+  ],
+  [
+   "Un dinte definitiv s-a spart. Ce e adevărat?",
+   "nu mai crește altul în locul lui",
+   [
+    "crește altul în locul lui imediat",
+    "e un dinte de lapte",
+    "cade și crește la loc"
+   ],
+   "Dinții definitivi nu sunt înlocuiți; trebuie îngrijiți."
+  ],
+  [
+   "Copilul care se joacă afară, doarme bine și mănâncă variat va...",
+   "crește sănătos",
+   [
+    "crește mai încet",
+    "se îmbolnăvi",
+    "rămâne mic"
+   ],
+   "Așa crește corpul sănătos."
+  ],
+  [
+   "De ce copilăria e numită timpul creșterii?",
+   "atunci crește cel mai mult corpul",
+   [
+    "atunci nu se schimbă nimic la noi",
+    "atunci mergem la serviciu",
+    "atunci nu învățăm nimic"
+   ],
+   "În copilărie creștem cel mai mult."
+  ],
+  [
+   "Care afirmație despre bebeluși e adevărată?",
+   "învață pe rând să meargă și să vorbească",
+   [
+    "merg la școală",
+    "citesc povești singuri",
+    "își fac singuri mâncarea"
+   ],
+   "Bebelușii învață pas cu pas."
+  ],
+  [
+   "Ce înseamnă „crești în înălțime”?",
+   "devii mai înalt",
+   [
+    "devii mai greu doar",
+    "devii mai mic",
+    "îți crește părul"
+   ],
+   "Creșterea în înălțime înseamnă că ești mai înalt.",
+   "📏"
+  ],
+  [
+   "Ce s-ar întâmpla dacă n-am dormi deloc?",
+   "corpul nu s-ar putea reface",
+   [
+    "am crește mult mai repede",
+    "am fi mai puternici ca înainte",
+    "am învăța mai mult"
+   ],
+   "Somnul reface puterile corpului."
+  ],
+  [
+   "Ce ai putea scrie pe lista „Ce mă ajută să cresc”?",
+   "hrană variată, apă, mișcare, somn",
+   [
+    "suc, chipsuri, tabletă, pat",
+    "bomboane, televizor, jocuri video",
+    "tort, suc, stat în casă"
+   ],
+   "Acestea ne ajută să creștem sănătoși."
+  ],
+  [
+   "Ce faci dacă te întristează că ești cel mai scund din clasă?",
+   "îmi amintesc că fiecare crește în ritmul lui",
+   [
+    "nu mai mănânc deloc",
+    "mă cert cu colegii",
+    "nu mai merg la școală"
+   ],
+   "Fiecare copil crește în ritmul lui."
+  ],
+  [
+   "Ce ar observa bunica, dacă te vede după un an?",
+   "că ai crescut",
+   [
+    "că ai scăzut",
+    "că ești la fel",
+    "că ai devenit adult"
+   ],
+   "Într-un an copiii cresc vizibil."
+  ],
+  [
+   "Ce s-a schimbat la tine de când erai bebeluș?",
+   "am crescut și am învățat multe",
+   [
+    "nu s-a schimbat nimic la mine",
+    "am rămas la fel de mic",
+    "am uitat să merg"
+   ],
+   "De la bebeluș la școlar, te-ai schimbat mult."
+  ],
+  [
+   "Ce poate măsura banda de hârtie de pe perete?",
+   "înălțimea",
+   [
+    "greutatea",
+    "vârsta",
+    "viteza"
+   ],
+   "Banda arată cât de înalt ești."
+  ],
+  [
+   "Andreea a fost măsurată în septembrie și în mai. Când e semnul mai sus?",
+   "în mai",
+   [
+    "în septembrie",
+    "la fel de sus",
+    "nu se poate ști"
+   ],
+   "După câteva luni, ea a crescut."
+  ],
+  [
+   "Copilul care sare peste micul dejun...",
+   "nu are energie pentru școală",
+   [
+    "crește mai repede decât ceilalți",
+    "învață mai bine la ore",
+    "e mai vesel toată ziua"
+   ],
+   "Corpul are nevoie de mese la timp."
+  ],
+  [
+   "De ce bebelușul doarme mult?",
+   "corpul lui crește foarte repede",
+   [
+    "nu are nimic de făcut",
+    "e leneș",
+    "nu-i place deloc să stea treaz"
+   ],
+   "Somnul ajută la creștere."
+  ],
+  [
+   "Ce adevăr se ascunde în: „Creșterea nu e o întrecere”?",
+   "nu contează cine e mai înalt",
+   [
+    "cine crește primul câștigă",
+    "trebuie să crești mai repede",
+    "cel înalt e mai bun"
+   ],
+   "Fiecare crește în ritmul lui."
+  ],
+  [
+   "Ce e corect despre fete și băieți în copilărie?",
+   "și fetele, și băieții cresc și se schimbă",
+   [
+    "doar băieții cresc, fetele rămân la fel",
+    "doar fetele cresc, băieții rămân la fel",
+    "nimeni nu crește"
+   ],
+   "Toți copiii cresc."
+  ],
+  [
+   "Pe ce lucruri le poți face acum, la 7 ani, singur?",
+   "să mă îmbrac și să mă spăl",
+   [
+    "să conduc mașina familiei",
+    "să lucrez la un birou",
+    "să-mi cumpăr o casă"
+   ],
+   "Ai crescut și ești mai independent."
+  ],
+  [
+   "Care dintre acestea nu e o etapă a vieții omului?",
+   "vacanța",
+   [
+    "copilăria",
+    "bebelușia",
+    "vârsta de adult"
+   ],
+   "Vacanța e o parte a anului, nu o etapă a vieții."
+  ],
+  [
+   "Ce s-ar întâmpla cu dinții definitivi neîngrijiți?",
+   "s-ar strica pentru totdeauna",
+   [
+    "ar cădea și ar crește alții noi",
+    "ar deveni dinți de lapte",
+    "ar crește mai mari"
+   ],
+   "Dinții definitivi nu mai sunt înlocuiți."
+  ],
+  [
+   "Ce poți păstra ca amintire ca să vezi cum ai crescut?",
+   "pozele și semnele de pe bandă",
+   [
+    "bomboanele de la ziua mea",
+    "hainele colegilor de clasă",
+    "temele de ieri"
+   ],
+   "Ele arată cum te-ai schimbat în timp."
+  ],
+  [
+   "Ce urmează în șir: se ridică, merge, ___?",
+   "vorbește",
+   [
+    "se naște",
+    "doarme în pătuț",
+    "bea lapte"
+   ],
+   "Bebelușul învață să se ridice, să meargă și să vorbească."
+  ],
+  [
+   "Ce urmează în șir: bebeluș, copil, ___?",
+   "adult",
+   [
+    "bebeluș",
+    "copil mic",
+    "nou-născut"
+   ],
+   "După copilărie, devenim adulți."
+  ],
+  [
+   "Ce face un copil care se îngrijește pentru a crește sănătos?",
+   "se joacă afară și doarme la timp",
+   [
+    "stă toată ziua la televizor",
+    "bea suc dulce în loc de apă",
+    "sare peste mese"
+   ],
+   "Mișcarea și somnul îl ajută."
+  ],
+  [
+   "Lui Vlad îi place doar să stea în casă. Ce i-ai spune?",
+   "Hai la joacă afară, mișcarea te ajută să crești!",
+   [
+    "Stai în casă, e mai bine.",
+    "Nu te mișca, obosești.",
+    "Mănâncă bomboane în loc de joacă."
+   ],
+   "Mișcarea în aer liber ajută creșterea."
+  ],
+  [
+   "Copilul crește doar ziua.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Corpul crește mult și în timpul somnului."
+  ],
+  [
+   "Copilăria e timpul jocului și al învățării.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În copilărie ne jucăm, creștem și învățăm."
+  ],
+  [
+   "Dinții definitivi se schimbă cu alții dacă se strică.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Dinții definitivi rămân toată viața."
+  ],
+  [
+   "Copiii de aceeași vârstă pot avea înălțimi diferite.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fiecare copil crește în ritmul lui."
+  ]
+ ]
+}

@@ -1,0 +1,1626 @@
+{
+ "id": "1-educatie-sanatate-emotiile",
+ "titlu": "Emoțiile mele: le recunosc și le controlez",
+ "clasa": 1,
+ "materie": "educatie-sanatate",
+ "usor": [
+  [
+   "Ce sunt emoțiile?",
+   "ce simțim în interior",
+   [
+    "niște jucării colorate din magazin",
+    "un fel de mâncare dulce",
+    "niște cuvinte scrise pe tablă"
+   ],
+   "Emoțiile sunt ce simțim când ni se întâmplă ceva."
+  ],
+  [
+   "Cine simte emoții?",
+   "toți oamenii",
+   [
+    "doar copiii mici de grădiniță",
+    "doar învățătorii de la școală",
+    "nimeni, în afară de actori"
+   ],
+   "Le simt copiii, părinții, chiar și învățătorii."
+  ],
+  [
+   "😄 Fața aceasta arată...",
+   "bucurie",
+   [
+    "tristețe adâncă",
+    "frică de tunet",
+    "furie pe un coleg"
+   ],
+   "Zâmbetul arată bucurie.",
+   "😄"
+  ],
+  [
+   "😢 Fața aceasta arată...",
+   "tristețe",
+   [
+    "bucurie mare",
+    "furie pe cineva",
+    "mândrie"
+   ],
+   "Lacrimile arată tristețe.",
+   "😢"
+  ],
+  [
+   "😨 Fața aceasta arată...",
+   "frică",
+   [
+    "bucurie",
+    "liniște și somn",
+    "mulțumire"
+   ],
+   "Ochii mari și gura deschisă arată frica.",
+   "😨"
+  ],
+  [
+   "😠 Fața aceasta arată...",
+   "furie",
+   [
+    "bucurie",
+    "tristețe",
+    "liniște"
+   ],
+   "Sprâncenele încruntate arată furia.",
+   "😠"
+  ],
+  [
+   "Prietenul îți face o surpriză frumoasă de ziua ta. Ce simți?",
+   "bucurie",
+   [
+    "furie pe el",
+    "frică de surpriză",
+    "tristețe că a venit"
+   ],
+   "O surpriză frumoasă aduce bucurie.",
+   "🎁"
+  ],
+  [
+   "Când primești un cadou, simți...",
+   "bucurie",
+   [
+    "furie",
+    "frică",
+    "tristețe"
+   ],
+   "Cadoul aduce bucurie.",
+   "🎁"
+  ],
+  [
+   "Când pierzi jucăria preferată, poți simți...",
+   "tristețe",
+   [
+    "bucurie mare",
+    "mândrie",
+    "poftă de joacă"
+   ],
+   "Pierderea aduce tristețe."
+  ],
+  [
+   "Când auzi un tunet puternic, poți simți...",
+   "frică",
+   [
+    "bucurie",
+    "foame",
+    "somn"
+   ],
+   "Tunetul ne poate speria.",
+   "⛈️"
+  ],
+  [
+   "Când cineva îți strică desenul, poți simți...",
+   "furie",
+   [
+    "bucurie",
+    "liniște",
+    "mândrie"
+   ],
+   "E firesc să simți furie."
+  ],
+  [
+   "Sunt emoțiile rele?",
+   "nu, toate sunt în regulă",
+   [
+    "da, toate sunt rele",
+    "doar bucuria e bună, restul nu",
+    "da, mai ales tristețea"
+   ],
+   "Nicio emoție nu este rea."
+  ],
+  [
+   "Toate emoțiile sunt în regulă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Important e ce facem când le simțim."
+  ],
+  [
+   "E în regulă să plângi când ești trist.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Uneori îți vine să plângi, și asta e în regulă."
+  ],
+  [
+   "Unde se văd emoțiile?",
+   "pe fața noastră",
+   [
+    "pe tălpile pantofilor",
+    "pe coperta caietului",
+    "pe tabla din clasă"
+   ],
+   "Ne uităm la ochi, sprâncene și gură."
+  ],
+  [
+   "Pe față, la ce ne uităm ca să vedem emoția?",
+   "la ochi, sprâncene și gură",
+   [
+    "la urechi și la păr",
+    "la nas și la bărbie",
+    "la gât și la umeri"
+   ],
+   "Acestea arată ce simțim."
+  ],
+  [
+   "Când ne e frică, inima...",
+   "bate repede",
+   [
+    "se oprește de tot",
+    "bate foarte încet",
+    "nu face nimic"
+   ],
+   "Frica se simte și în corp.",
+   "❤️"
+  ],
+  [
+   "Când simțim furie, strângem...",
+   "pumnii",
+   [
+    "caietele",
+    "șireturile",
+    "jucăriile"
+   ],
+   "Furia se vede și în corp.",
+   "✊"
+  ],
+  [
+   "Când simțim furie, fața ni se face...",
+   "roșie",
+   [
+    "albastră",
+    "verde",
+    "galbenă"
+   ],
+   "Ne înroșim la față de furie."
+  ],
+  [
+   "Un coleg are pumnii strânși și fața roșie. Ce simte, probabil?",
+   "furie",
+   [
+    "bucurie mare",
+    "liniște și pace",
+    "somn"
+   ],
+   "Pumnii strânși arată furia."
+  ],
+  [
+   "Când simți furie, primul pas este...",
+   "să te oprești",
+   [
+    "să lovești ce e aproape",
+    "să strici ceva",
+    "să țipi la toți"
+   ],
+   "Ca la semafor, când e roșu.",
+   "🛑"
+  ],
+  [
+   "Primul pas e ca la semafor, când e...",
+   "roșu",
+   [
+    "verde",
+    "galben",
+    "stins"
+   ],
+   "La roșu ne oprim.",
+   "🚦"
+  ],
+  [
+   "Al doilea pas: respiri...",
+   "adânc și încet",
+   [
+    "repede și scurt",
+    "deloc, îți ții aerul",
+    "cu gura deschisă, tare"
+   ],
+   "Respirația adâncă te liniștește."
+  ],
+  [
+   "Respirația cu floarea: tragi aer...",
+   "pe nas, încet",
+   [
+    "pe gură, foarte repede",
+    "deloc, ții aerul",
+    "pe ureche"
+   ],
+   "Ca și cum ai mirosi o floare.",
+   "🌷"
+  ],
+  [
+   "Respirația cu lumânarea: sufli...",
+   "încet, pe gură",
+   [
+    "tare, pe nas",
+    "deloc",
+    "foarte repede, de multe ori"
+   ],
+   "Ca și cum ai sufla într-o lumânare.",
+   "🕯️"
+  ],
+  [
+   "Al treilea pas: spui...",
+   "în cuvinte ce simți",
+   [
+    "cuvinte urâte colegului",
+    "nimic, taci mereu",
+    "că e vina altuia"
+   ],
+   "Spunem calm ce simțim."
+  ],
+  [
+   "Simți furie pe un coleg. Ce faci întâi?",
+   "mă opresc și respir adânc",
+   [
+    "îl lovesc ca să înțeleagă",
+    "țip la el cât pot de tare",
+    "îi rup caietul"
+   ],
+   "Întâi te liniștești."
+  ],
+  [
+   "Chiar dacă simțim furie, nu...",
+   "lovim",
+   [
+    "respirăm adânc",
+    "vorbim calm",
+    "numărăm până la zece"
+   ],
+   "Nu lovim, nu țipăm, nu stricăm lucruri."
+  ],
+  [
+   "Ce mai poți face ca să te liniștești?",
+   "să număr încet până la zece",
+   [
+    "să trântesc ușa de perete",
+    "să arunc cu jucăriile",
+    "să țip la toți din casă"
+   ],
+   "Numărarea încetă te calmează."
+  ],
+  [
+   "Ce mai poți face ca să te liniștești, în afară de respirat?",
+   "să desenez ce simt",
+   [
+    "să rup desenele altora",
+    "să lovesc perna colegului",
+    "să țip"
+   ],
+   "Desenul te ajută să-ți arăți emoția.",
+   "🖍️"
+  ],
+  [
+   "Cu cine poți vorbi când ceva te supără?",
+   "cu un adult de încredere",
+   [
+    "cu nimeni, niciodată",
+    "cu un străin de pe stradă",
+    "cu cineva care râde de mine"
+   ],
+   "Un adult te poate ajuta."
+  ],
+  [
+   "Un prieten este trist. Cum îl poți ajuta?",
+   "îl întreb ce s-a întâmplat",
+   [
+    "râd de el cu ceilalți",
+    "îl las singur în colț",
+    "îi spun să nu mai plângă, că e urât"
+   ],
+   "Îl asculți."
+  ],
+  [
+   "Cum îi spui colegului că te-a supărat?",
+   "„Mă supără ce ai făcut.”",
+   [
+    "îl împing cu putere",
+    "țip la el în fața tuturor",
+    "îi stric caietul"
+   ],
+   "Spunem în cuvinte ce simțim."
+  ],
+  [
+   "Ce emoție simți când te joci cu prietenii?",
+   "bucurie",
+   [
+    "frică",
+    "furie",
+    "tristețe"
+   ],
+   "Joaca cu prietenii aduce bucurie.",
+   "😄"
+  ],
+  [
+   "Ce faci când simți furie?",
+   "mă liniștesc",
+   [
+    "lovesc ce găsesc",
+    "stric lucruri",
+    "țip la toată lumea"
+   ],
+   "Putem să ne liniștim."
+  ],
+  [
+   "Ce poate simți un copil în prima zi de școală?",
+   "emoție și puțină frică",
+   [
+    "doar plictiseală",
+    "nimic, niciodată",
+    "doar somn"
+   ],
+   "E firesc să ai emoții.",
+   "🏫"
+  ],
+  [
+   "Frica e o emoție rea.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toate emoțiile sunt în regulă."
+  ],
+  [
+   "Copiii, părinții și învățătorii au toți emoții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Le simt toți oamenii."
+  ],
+  [
+   "Ce faci când bucuria e mare?",
+   "zâmbesc și spun ce simt",
+   [
+    "râd de cei triști",
+    "mă laud toată ziua",
+    "îi tachinez pe alții"
+   ],
+   "Bucuria o împărțim frumos."
+  ],
+  [
+   "Când îți vine să sari de bucurie, ce simți?",
+   "bucurie",
+   [
+    "frică de înălțime",
+    "tristețe",
+    "furie"
+   ],
+   "Bucuria ne face să sărim."
+  ],
+  [
+   "Când ești trist, uneori îți vine să...",
+   "plângi",
+   [
+    "râzi tare",
+    "sari de bucurie",
+    "dansezi"
+   ],
+   "Și asta e în regulă."
+  ],
+  [
+   "Ce zice copilul despre floare și lumânare?",
+   "că le folosește când simte furie",
+   [
+    "că le mănâncă",
+    "că le aruncă",
+    "că le colorează"
+   ],
+   "Respirația îl liniștește."
+  ],
+  [
+   "Cum arată fața unui copil fericit?",
+   "zâmbitoare",
+   [
+    "încruntată",
+    "plânsă",
+    "speriată"
+   ],
+   "Zâmbetul arată bucurie."
+  ],
+  [
+   "Cum arată fața unui copil speriat?",
+   "cu ochi mari",
+   [
+    "cu zâmbet larg",
+    "cu ochii închiși de somn",
+    "cu limba scoasă"
+   ],
+   "Ochii mari arată frica."
+  ],
+  [
+   "Ce emoție simte un copil care a câștigat un premiu?",
+   "bucurie",
+   [
+    "frică",
+    "furie",
+    "tristețe"
+   ],
+   "Premiul aduce bucurie.",
+   "🏆"
+  ],
+  [
+   "Ce emoție simte un copil care s-a certat cu prietenul?",
+   "tristețe",
+   [
+    "bucurie mare",
+    "mândrie",
+    "poftă de joacă"
+   ],
+   "Cearta ne întristează."
+  ],
+  [
+   "Ce emoție simți când un câine mare latră la tine?",
+   "frică",
+   [
+    "bucurie",
+    "foame",
+    "mândrie"
+   ],
+   "E firesc să-ți fie frică.",
+   "🐕"
+  ],
+  [
+   "Ce emoție simți când cineva îți ia locul la coadă?",
+   "supărare",
+   [
+    "bucurie",
+    "frică",
+    "liniște"
+   ],
+   "Supărarea e firească, dar vorbim calm."
+  ],
+  [
+   "Unde mai simțim emoțiile, nu doar pe față?",
+   "în corp",
+   [
+    "în ghiozdan",
+    "în caiet",
+    "în pantofi"
+   ],
+   "Inima, pumnii, obrajii ne arată emoțiile."
+  ],
+  [
+   "Când ești liniștit, inima bate...",
+   "liniștit",
+   [
+    "foarte repede",
+    "deloc",
+    "cât mai tare"
+   ],
+   "Liniștea se simte și în corp."
+  ],
+  [
+   "Important e ce facem când simțim o emoție.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Toate emoțiile sunt în regulă."
+  ],
+  [
+   "Cum faci respirația cu floarea și lumânarea?",
+   "miros floarea, suflu în lumânare",
+   [
+    "suflu în floare, miros lumânarea",
+    "țin aerul mult timp",
+    "respir foarte repede"
+   ],
+   "Tragi aer pe nas, sufli pe gură."
+  ],
+  [
+   "Ce faci după ce te-ai liniștit?",
+   "spun calm ce m-a supărat",
+   [
+    "lovesc",
+    "țip",
+    "stric ceva"
+   ],
+   "Întâi liniștea, apoi cuvintele."
+  ]
+ ],
+ "normal": [
+  [
+   "Care sunt cei trei pași când simți furie?",
+   "mă opresc, respir, spun ce simt",
+   [
+    "lovesc, apoi țip, apoi plec trântind ușa",
+    "țip, număr, lovesc",
+    "plâng, stric, fug"
+   ],
+   "Acestea sunt pașii din lecție."
+  ],
+  [
+   "Ce urmează după ce te oprești?",
+   "respiri adânc",
+   [
+    "lovești imediat",
+    "strici ceva",
+    "fugi de acolo"
+   ],
+   "Al doilea pas e respirația."
+  ],
+  [
+   "Ce urmează după ce ai respirat adânc?",
+   "spui în cuvinte ce simți",
+   [
+    "lovești colegul care te-a supărat",
+    "țipi la toți din clasă",
+    "trântești ușa"
+   ],
+   "Al treilea pas: cuvintele."
+  ],
+  [
+   "De ce ne oprim întâi când simțim furie?",
+   "ca să nu facem ceva rău",
+   [
+    "ca să lovim mai tare după aceea",
+    "ca să țipăm mai bine",
+    "ca să fugim"
+   ],
+   "Oprirea ne dă timp să ne gândim."
+  ],
+  [
+   "De ce respirăm adânc când suntem furioși?",
+   "ca să ne liniștim",
+   [
+    "ca să țipăm mai tare",
+    "ca să ne înroșim",
+    "ca să obosim"
+   ],
+   "Respirația adâncă calmează corpul."
+  ],
+  [
+   "Ce propoziție arată că spui ce simți?",
+   "„Mă supără că mi-ai luat creionul.”",
+   [
+    "„Ești rău și urât!”",
+    "„Te urăsc!”",
+    "„Pleacă de aici!”"
+   ],
+   "Spunem calm ce ne supără."
+  ],
+  [
+   "Ce mai adaugi după „Mă supără că mi-ai luat creionul”?",
+   "„Te rog să mi-l dai înapoi.”",
+   [
+    "„Acum te lovesc.”",
+    "„Nu mai vorbesc cu tine niciodată.”",
+    "„O să-ți stric și eu ceva.”"
+   ],
+   "Cerem frumos ce dorim."
+  ],
+  [
+   "Andrei strânge pumnii și se înroșește. Ce e bine să facă?",
+   "să se oprească și să respire",
+   [
+    "să lovească în bancă până se liniștește",
+    "să țipe la colegi",
+    "să strice ceva"
+   ],
+   "Pașii liniștirii."
+  ],
+  [
+   "Ioana tremură când tună afară. Ce simte?",
+   "frică",
+   [
+    "bucurie",
+    "furie",
+    "mândrie"
+   ],
+   "Tunetul ne poate speria."
+  ],
+  [
+   "Ce o poate ajuta pe Ioana când îi e frică de tunet?",
+   "să stea lângă un adult și să respire adânc",
+   [
+    "să fugă afară în ploaie",
+    "să țipe cât poate",
+    "să se ascundă singură și să nu spună"
+   ],
+   "Un adult o liniștește."
+  ],
+  [
+   "Ce greșește Dan: când e supărat, trântește ușa?",
+   "nu-și liniștește furia frumos",
+   [
+    "trântește prea încet",
+    "trebuia să trântească mai tare",
+    "nu greșește nimic"
+   ],
+   "Putem să ne liniștim fără să stricăm."
+  ],
+  [
+   "Ce greșește Mara: nu spune nimănui că e tristă?",
+   "ar fi bine să vorbească cu cineva",
+   [
+    "trebuia să strice ceva ca să se vadă",
+    "trebuia să țipe",
+    "nu greșește nimic"
+   ],
+   "Vorbind, te simți mai bine."
+  ],
+  [
+   "Ce emoție simte un copil care a pierdut cățelul?",
+   "tristețe",
+   [
+    "bucurie",
+    "furie pe toți",
+    "mândrie"
+   ],
+   "Pierderea ne întristează."
+  ],
+  [
+   "Ce faci dacă un prieten e trist că i s-a stricat jucăria?",
+   "îl ascult și îl ajut s-o repare",
+   [
+    "râd de jucăria lui stricată",
+    "îi spun că e bebeluș",
+    "îl las singur"
+   ],
+   "Îl asculți și îl ajuți."
+  ],
+  [
+   "Ce faci dacă un coleg plânge în pauză?",
+   "îl întreb ce s-a întâmplat",
+   [
+    "râd de el cu ceilalți din curte",
+    "îl imit",
+    "mă prefac că nu-l văd"
+   ],
+   "Îl asculți."
+  ],
+  [
+   "Cum îți dai seama că un coleg e furios?",
+   "are fața roșie și pumnii strânși",
+   [
+    "zâmbește larg și îi strălucesc ochii",
+    "sare de bucurie",
+    "cântă vesel"
+   ],
+   "Corpul arată furia."
+  ],
+  [
+   "Cum îți dai seama că un coleg e trist?",
+   "are ochii plânși și stă singur",
+   [
+    "sare și râde cu toți colegii",
+    "aleargă vesel",
+    "cântă tare"
+   ],
+   "Fața arată tristețea."
+  ],
+  [
+   "Cum îți dai seama că un coleg e bucuros?",
+   "zâmbește și sare",
+   [
+    "plânge",
+    "își strânge pumnii",
+    "tremură"
+   ],
+   "Zâmbetul arată bucuria."
+  ],
+  [
+   "Ce simți în corp când ți-e frică?",
+   "inima bate repede",
+   [
+    "picioarele cresc",
+    "părul se face lung",
+    "dinții cad"
+   ],
+   "Frica se simte în corp."
+  ],
+  [
+   "Ce înseamnă că emoțiile „se văd” pe față?",
+   "ochii, sprâncenele și gura arată ce simțim",
+   [
+    "fața își schimbă culoarea în albastru",
+    "fața dispare",
+    "nu se văd deloc"
+   ],
+   "Ne uităm la ochi, sprâncene și gură."
+  ],
+  [
+   "Ce faci cu frica, ca să treacă?",
+   "vorbesc cu un adult",
+   [
+    "o ascund mereu, de toată lumea",
+    "mă cert cu toți",
+    "stric lucruri"
+   ],
+   "Un adult de încredere te ajută."
+  ],
+  [
+   "Care e un mod bun de a arăta furia?",
+   "spun calm ce m-a supărat",
+   [
+    "lovesc colegul ca să se oprească",
+    "țip la toată clasa",
+    "rup caietul"
+   ],
+   "Cuvintele, nu loviturile."
+  ],
+  [
+   "Care e un mod greșit de a arăta furia?",
+   "lovesc",
+   [
+    "respir adânc",
+    "număr până la zece",
+    "vorbesc calm"
+   ],
+   "Nu lovim."
+  ],
+  [
+   "Cum arată respirația cu floarea?",
+   "trag aer pe nas, încet",
+   [
+    "suflu tare pe gură, ca un vânt",
+    "țin aerul mult",
+    "respir repede pe gură"
+   ],
+   "Ca și cum miroși o floare."
+  ],
+  [
+   "Cum arată respirația cu lumânarea?",
+   "suflu încet pe gură",
+   [
+    "trag aer pe nas repede",
+    "suflu tare pe nas",
+    "nu respir deloc"
+   ],
+   "Ca și cum sufli într-o lumânare."
+  ],
+  [
+   "De câte ori facem respirația, la activitate?",
+   "de mai multe ori",
+   [
+    "o singură dată, repede",
+    "niciodată",
+    "de o sută de ori, fără pauză"
+   ],
+   "Repetăm până ne simțim liniștiți."
+  ],
+  [
+   "Ce emoție simți când te gândești la o excursie frumoasă?",
+   "bucurie",
+   [
+    "frică",
+    "furie",
+    "tristețe"
+   ],
+   "Gândul la ceva frumos aduce bucurie."
+  ],
+  [
+   "Ce poți desena ca să arăți ce simți?",
+   "o față tristă sau veselă",
+   [
+    "o mașină care nu are legătură",
+    "o cifră",
+    "un pătrat gol"
+   ],
+   "Desenul te ajută să-ți spui emoția."
+  ],
+  [
+   "Ce faci dacă ești supărat și nu vrei să vorbești imediat?",
+   "număr încet până la zece",
+   [
+    "lovesc perna colegului din bancă",
+    "arunc cu lucruri",
+    "țip"
+   ],
+   "Numărarea te calmează."
+  ],
+  [
+   "Ce emoție poate simți un copil când un coleg râde de el?",
+   "tristețe sau supărare",
+   [
+    "bucurie mare și mândrie",
+    "mândrie",
+    "liniște"
+   ],
+   "Râsul de alții doare."
+  ],
+  [
+   "De ce e bine să știm ce simțim?",
+   "ca să putem spune și să ne liniștim",
+   [
+    "ca să ne certăm mai mult cu colegii",
+    "ca să lovim mai bine",
+    "nu e bine"
+   ],
+   "Recunoașterea e primul pas."
+  ],
+  [
+   "Ce adult e de încredere?",
+   "părintele sau învățătoarea",
+   [
+    "un străin din parc",
+    "un om pe care nu-l cunosc",
+    "oricine trece pe stradă"
+   ],
+   "Vorbim cu cine ne cunoaște și ne ajută."
+  ],
+  [
+   "Ce faci dacă simți frică noaptea?",
+   "chem un părinte",
+   [
+    "mă ascund și nu spun",
+    "țip tare și lovesc perna",
+    "fug afară din casă"
+   ],
+   "Un părinte te liniștește."
+  ],
+  [
+   "Ce faci dacă te bucuri că ai luat o notă mare, iar colegul e trist?",
+   "mă bucur, dar îl încurajez și pe el",
+   [
+    "râd de el",
+    "mă laud în fața lui",
+    "îi spun că e slab"
+   ],
+   "Bucuria nu rănește pe alții."
+  ],
+  [
+   "Pumnii strânși și fața roșie arată...",
+   "furie",
+   [
+    "bucurie",
+    "liniște",
+    "somn"
+   ],
+   "Așa arată corpul furia."
+  ],
+  [
+   "Inima care bate repede la un zgomot mare arată...",
+   "frică",
+   [
+    "bucurie",
+    "plictiseală",
+    "foame"
+   ],
+   "Frica se simte în corp."
+  ],
+  [
+   "Ochii plini de lacrimi arată, de obicei,...",
+   "tristețe",
+   [
+    "furie",
+    "mândrie",
+    "poftă de joacă"
+   ],
+   "Plânsul arată tristețea."
+  ],
+  [
+   "Ce faci dacă furia nu trece după ce ai respirat?",
+   "mai respir și vorbesc cu un adult",
+   [
+    "lovesc ceva tare, până trece",
+    "țip mai tare",
+    "fug de acasă"
+   ],
+   "Adultul te poate ajuta."
+  ],
+  [
+   "Ce faci dacă un coleg ți-a stricat jucăria din greșeală?",
+   "respir și îi spun calm ce simt",
+   [
+    "îi stric și eu jucăria",
+    "îl lovesc",
+    "nu mai vorbesc cu el niciodată"
+   ],
+   "Din greșeală se mai întâmplă."
+  ],
+  [
+   "Ce greșește Ion: când e trist, se supără pe toți?",
+   "ar fi mai bine să spună ce simte",
+   [
+    "nu greșește nimic, așa fac toți",
+    "trebuia să lovească",
+    "trebuia să strice ceva"
+   ],
+   "Spunem în cuvinte ce simțim."
+  ],
+  [
+   "Ce emoție simți când ești lăudat pentru o faptă bună?",
+   "bucurie",
+   [
+    "frică",
+    "furie",
+    "tristețe"
+   ],
+   "Lauda aduce bucurie."
+  ],
+  [
+   "Toate emoțiile se pot simți și în corp.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Inima, pumnii, obrajii arată emoțiile."
+  ],
+  [
+   "Când simțim furie, putem lovi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Nu lovim; ne liniștim."
+  ],
+  [
+   "Vorbitul cu un adult de încredere ne ajută.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Adultul ne ascultă și ne sprijină."
+  ],
+  [
+   "Doar copiii mici au emoții.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Toți oamenii au emoții."
+  ],
+  [
+   "Ce faci când ți-e frică de câinele vecinului?",
+   "stau lângă un adult și respir",
+   [
+    "alerg spre el și țip cât pot de tare",
+    "arunc cu pietre în el",
+    "îl trag de coadă"
+   ],
+   "Un adult te poate ajuta."
+  ],
+  [
+   "Ce faci după ce ai spus „Mă supără ce ai făcut”?",
+   "ascult ce răspunde colegul",
+   [
+    "plec trântind ușa după mine",
+    "îl lovesc",
+    "nu-l mai ascult"
+   ],
+   "Vorbim și ne ascultăm."
+  ],
+  [
+   "Ce emoție simți când îți vine bunica în vizită?",
+   "bucurie",
+   [
+    "frică de ea și de bagaje",
+    "furie că a venit",
+    "tristețe că e acolo"
+   ],
+   "Vizita cuiva drag aduce bucurie.",
+   "👵"
+  ],
+  [
+   "Ce faci cu pumnii strânși, ca să te liniștești?",
+   "îi desfac",
+   [
+    "lovesc cu ei în bancă",
+    "îi strâng și mai tare",
+    "îi ridic spre colegi"
+   ],
+   "Desfacem pumnii și respirăm."
+  ],
+  [
+   "Ce simți când așteptai o excursie și s-a anulat?",
+   "tristețe",
+   [
+    "bucurie mare că stai acasă",
+    "frică de autobuz",
+    "mândrie"
+   ],
+   "E firesc să fii trist."
+  ],
+  [
+   "Ce faci dacă ți-e frică de o injecție la medic?",
+   "respir adânc",
+   [
+    "fug din cabinet și mă ascund",
+    "lovesc asistenta",
+    "țip cât pot de tare"
+   ],
+   "Respirația te ajută."
+  ],
+  [
+   "Cine te poate ajuta când ești supărat la școală?",
+   "învățătoarea",
+   [
+    "un om necunoscut de pe stradă",
+    "nimeni din școală",
+    "doar colegul care m-a supărat"
+   ],
+   "Învățătoarea e un adult de încredere."
+  ],
+  [
+   "Ce simți când un prieten te îmbrățișează?",
+   "bucurie",
+   [
+    "furie pe el",
+    "frică mare",
+    "tristețe adâncă"
+   ],
+   "Îmbrățișarea ne bucură."
+  ],
+  [
+   "Cum arată sprâncenele când ești furios?",
+   "încruntate",
+   [
+    "ridicate de bucurie",
+    "ascunse sub păr",
+    "vopsite în verde"
+   ],
+   "Sprâncenele încruntate arată furia."
+  ],
+  [
+   "Ce faci după ce te-ai liniștit, dacă te-a supărat cineva?",
+   "vorbesc cu el",
+   [
+    "îl lovesc, totuși, puțin",
+    "îl vorbesc de rău la alții",
+    "nu mai vorbesc niciodată cu el"
+   ],
+   "Vorbim calm."
+  ],
+  [
+   "Ce poți spune când ești trist?",
+   "„Sunt trist.”",
+   [
+    "„Ești vinovat de tot!”",
+    "„Lasă-mă, te lovesc!”",
+    "„Nu-mi pasă de nimeni!”"
+   ],
+   "Spunem în cuvinte ce simțim."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce nu se potrivește: bucurie, tristețe, frică, creion?",
+   "creion",
+   [
+    "bucurie",
+    "tristețe",
+    "frică"
+   ],
+   "Creionul nu e o emoție."
+  ],
+  [
+   "Ce nu se potrivește: mă opresc, respir adânc, spun ce simt, lovesc?",
+   "lovesc",
+   [
+    "mă opresc",
+    "respir adânc",
+    "spun ce simt"
+   ],
+   "Lovitul nu face parte din pașii liniștirii."
+  ],
+  [
+   "Ce nu se potrivește: număr până la zece, desenez ce simt, vorbesc cu un adult, trântesc ușa?",
+   "trântesc ușa",
+   [
+    "număr până la zece",
+    "desenez ce simt",
+    "vorbesc cu un adult"
+   ],
+   "Trântitul ușii nu ne liniștește."
+  ],
+  [
+   "Ce nu se potrivește: pumni strânși, fața roșie, sprâncene încruntate, zâmbet larg?",
+   "zâmbet larg",
+   [
+    "pumni strânși",
+    "fața roșie",
+    "sprâncene încruntate"
+   ],
+   "Zâmbetul arată bucurie, nu furie."
+  ],
+  [
+   "Care e ordinea bună a pașilor?",
+   "mă opresc, respir, spun în cuvinte",
+   [
+    "spun, apoi mă opresc, apoi respir",
+    "respir, lovesc, spun",
+    "lovesc, respir, mă opresc"
+   ],
+   "Întâi oprire, apoi respirație, apoi cuvinte."
+  ],
+  [
+   "Ce pas lipsește: mă opresc, ___, spun ce simt?",
+   "respir adânc",
+   [
+    "lovesc",
+    "țip",
+    "fug din clasă"
+   ],
+   "Al doilea pas e respirația."
+  ],
+  [
+   "Ce pas lipsește: ___, respir adânc, spun ce simt?",
+   "mă opresc",
+   [
+    "lovesc",
+    "țip tare",
+    "plâng"
+   ],
+   "Primul pas e oprirea."
+  ],
+  [
+   "Dacă faci de 3 ori respirația cu floarea și lumânarea, de câte ori miroși floarea?",
+   "3",
+   [
+    "1",
+    "6",
+    "2"
+   ],
+   "O dată la fiecare respirație: de 3 ori.",
+   "🌷"
+  ],
+  [
+   "Numeri încet până la 10. Ai ajuns la 6. Câte numere mai ai?",
+   "4",
+   [
+    "6",
+    "10",
+    "3"
+   ],
+   "10 - 6 = 4."
+  ],
+  [
+   "Ce s-ar întâmpla dacă am lovi de fiecare dată când suntem furioși?",
+   "i-am răni pe alții și ne-am certa",
+   [
+    "ne-am face mai mulți prieteni în clasă",
+    "am fi mai liniștiți",
+    "nimic"
+   ],
+   "De aceea ne liniștim întâi."
+  ],
+  [
+   "De ce spunem „Te rog să mi-l dai înapoi”, nu „Dă-mi-l acum!”?",
+   "cerem frumos, cu respect",
+   [
+    "e mai scurt și mai simplu de spus",
+    "e mai amuzant",
+    "nu contează"
+   ],
+   "Respectul ajută la împăcare."
+  ],
+  [
+   "De ce nicio emoție nu e rea?",
+   "toate ne spun ceva despre ce simțim",
+   [
+    "toate sunt bune doar la adulți, nu la copii",
+    "doar bucuria contează",
+    "nu e adevărat"
+   ],
+   "Important e ce facem cu ele."
+  ],
+  [
+   "Ce legătură e între respirație și furie?",
+   "respirația încetă liniștește furia",
+   [
+    "respirația face furia mult mai mare",
+    "nu e nicio legătură între ele",
+    "furia ne face să nu mai respirăm"
+   ],
+   "Respirăm ca să ne liniștim."
+  ],
+  [
+   "Ce face Andrei corect: e furios, se oprește, respiră, apoi spune ce simte?",
+   "urmează toți pașii",
+   [
+    "nimic, trebuia să lovească",
+    "trebuia să țipe",
+    "trebuia să fugă"
+   ],
+   "Andrei se liniștește corect."
+  ],
+  [
+   "Ce greșește Vlad: respiră adânc, dar apoi îl împinge pe coleg?",
+   "nu a spus în cuvinte, a împins",
+   [
+    "a respirat prea încet și prea puțin",
+    "nu greșește nimic",
+    "trebuia să nu respire"
+   ],
+   "Nu lovim, nu împingem."
+  ],
+  [
+   "Ce greșește Ana: spune „Mă supără!” țipând?",
+   "trebuia să spună calm",
+   [
+    "nu greșește nimic",
+    "trebuia să țipe și mai tare",
+    "trebuia să lovească"
+   ],
+   "Spunem calm ce simțim."
+  ],
+  [
+   "Cum ar suna o propoziție bună când un coleg îți ia mingea?",
+   "„Mă supără că mi-ai luat mingea. Te rog s-o dai înapoi.”",
+   [
+    "„Dă-mi mingea sau te lovesc!”",
+    "„Ești cel mai rău!”",
+    "„Nu mai vorbesc cu tine!”"
+   ],
+   "Spui ce simți și ce dorești."
+  ],
+  [
+   "Un coleg tremură înainte de serbare. Ce simte și cum îl ajuți?",
+   "frică, îl încurajez să respire",
+   [
+    "bucurie, așa că râd de el",
+    "furie, așa că îl las singur",
+    "tristețe, îi spun să nu urce pe scenă"
+   ],
+   "Îl ajuți să se liniștească."
+  ],
+  [
+   "Ce emoție poate simți un copil când un prieten nou se mută lângă el?",
+   "bucurie sau curiozitate",
+   [
+    "furie pe noul venit",
+    "tristețe adâncă",
+    "frică de prieteni"
+   ],
+   "Un prieten nou e o bucurie."
+  ],
+  [
+   "Cum poți ajuta un prieten furios?",
+   "îi spun să respire cu mine, încet",
+   [
+    "îl provoc și mai tare, să vedem ce face",
+    "râd de el",
+    "îl împing"
+   ],
+   "Îl ajuți să se liniștească."
+  ],
+  [
+   "Ce faci dacă simți că plângi la școală și ți-e rușine?",
+   "spun învățătoarei ce simt",
+   [
+    "ascund totul și mă supăr pe toți colegii",
+    "lovesc colegii",
+    "fug din clasă"
+   ],
+   "E în regulă să plângi; un adult te ajută."
+  ],
+  [
+   "Care e diferența dintre a simți furie și a lovi?",
+   "furia e o emoție, lovitul e o faptă greșită",
+   [
+    "sunt același lucru",
+    "furia e o faptă rea",
+    "lovitul e o emoție"
+   ],
+   "Emoția e în regulă, fapta rea nu."
+  ],
+  [
+   "Ce ar trebui să facă un copil furios înainte să vorbească?",
+   "să se liniștească",
+   [
+    "să țipe întâi",
+    "să lovească întâi",
+    "să strice ceva întâi"
+   ],
+   "Liniștea vine înaintea cuvintelor."
+  ],
+  [
+   "Ce poate face un copil care nu găsește cuvinte pentru ce simte?",
+   "să deseneze ce simte",
+   [
+    "să lovească pe cineva din apropiere",
+    "să țipe",
+    "să strice ceva"
+   ],
+   "Desenul arată emoția."
+  ],
+  [
+   "De ce ne ajută să numărăm încet până la zece?",
+   "câștigăm timp să ne liniștim",
+   [
+    "ca să ne enervăm mai tare",
+    "ca să uităm să respirăm",
+    "nu ajută"
+   ],
+   "Numărarea ne calmează."
+  ],
+  [
+   "Ce emoție e potrivită când un prieten îți arată un desen frumos?",
+   "bucurie și admirație",
+   [
+    "furie că nu e al tău",
+    "frică",
+    "dispreț"
+   ],
+   "Ne bucurăm pentru alții."
+  ],
+  [
+   "Ce faci dacă un coleg îți spune calm că l-ai supărat?",
+   "îl ascult și îmi cer iertare",
+   [
+    "râd de el și mă duc la joacă, ca și cum nimic",
+    "îl împing",
+    "spun că nu e adevărat"
+   ],
+   "Ascultăm și reparăm."
+  ],
+  [
+   "Care copil își controlează bine emoțiile?",
+   "Ioana: e furioasă, respiră și spune calm ce simte",
+   [
+    "Dan: țipă la toată lumea când e supărat pe cineva",
+    "Ion: lovește când pierde",
+    "Mara: strică jucăriile când e tristă"
+   ],
+   "Ioana urmează pașii."
+  ],
+  [
+   "Ce faci dacă îți e frică să rămâi singur în cameră?",
+   "spun părinților ce simt",
+   [
+    "stau și tremur fără să spun",
+    "țip la toți",
+    "stric lucrurile din cameră"
+   ],
+   "Adulții te ajută."
+  ],
+  [
+   "Ce înseamnă „a controla emoțiile”?",
+   "aleg ce fac când simt ceva",
+   [
+    "nu mai simți nimic, niciodată, în nicio zi",
+    "ascunzi mereu ce simți",
+    "lovești când vrei"
+   ],
+   "Controlăm cum reacționăm."
+  ],
+  [
+   "Ce poate simți un copil care a greșit în fața clasei?",
+   "rușine sau tristețe",
+   [
+    "bucurie mare și mândrie",
+    "furie pe toți",
+    "liniște totală"
+   ],
+   "E firesc; greșelile ne ajută să învățăm."
+  ],
+  [
+   "Cum îl ajuți pe un coleg care a greșit și e trist?",
+   "îi spun „Nu-i nimic, încearcă din nou!”",
+   [
+    "râd de greșeala lui",
+    "îi spun că e slab",
+    "îl las să plângă singur"
+   ],
+   "Încurajarea ajută."
+  ],
+  [
+   "Ce emoții poate simți un copil în aceeași zi?",
+   "mai multe emoții diferite",
+   [
+    "o singură emoție, toată ziua",
+    "nicio emoție",
+    "doar furie"
+   ],
+   "Emoțiile se schimbă."
+  ],
+  [
+   "Ce faci dacă bucuria ta îl supără pe un coleg care a pierdut?",
+   "mă bucur cu grijă și îl încurajez",
+   [
+    "râd de el că a pierdut",
+    "mă laud mai tare",
+    "îi spun că a meritat"
+   ],
+   "Ne pasă și de ce simt alții."
+  ],
+  [
+   "De ce e bine să vorbim cu un adult de încredere, nu cu un străin?",
+   "adultul de încredere ne cunoaște și ne ajută",
+   [
+    "străinul știe mai bine",
+    "nu contează cu cine",
+    "adultul de încredere râde de noi"
+   ],
+   "Vorbim cu cine ne ajută."
+  ],
+  [
+   "Ce înseamnă „adult în care ai încredere”?",
+   "un adult care te ajută și te ascultă",
+   [
+    "orice om de pe stradă, chiar necunoscut",
+    "un om care te sperie",
+    "un copil mai mic"
+   ],
+   "Părintele, bunicul, învățătoarea."
+  ],
+  [
+   "De ce emoțiile se văd și în corp?",
+   "corpul reacționează la ce simțim",
+   [
+    "corpul nu are legătură cu emoțiile",
+    "doar fața simte",
+    "emoțiile nu se văd"
+   ],
+   "Inima, pumnii, obrajii arată emoțiile."
+  ],
+  [
+   "Ce emoție arată un copil care sare, râde și bate din palme?",
+   "bucurie",
+   [
+    "furie",
+    "frică",
+    "tristețe"
+   ],
+   "Corpul arată bucuria."
+  ],
+  [
+   "Ce emoție arată un copil care se ascunde după mama și tremură?",
+   "frică",
+   [
+    "bucurie",
+    "furie",
+    "mândrie"
+   ],
+   "Corpul arată frica."
+  ],
+  [
+   "Ce emoție arată un copil care stă singur, cu capul plecat?",
+   "tristețe",
+   [
+    "bucurie",
+    "furie",
+    "mândrie și curaj"
+   ],
+   "Corpul arată tristețea."
+  ],
+  [
+   "Ce ai putea scrie pe un afiș despre emoții?",
+   "Mă opresc, respir, spun ce simt.",
+   [
+    "Lovesc când sunt supărat.",
+    "Țip mai tare decât alții.",
+    "Ascund mereu ce simt."
+   ],
+   "Pașii liniștirii."
+  ],
+  [
+   "Ce faci dacă te-ai înfuriat și ai spus ceva urât?",
+   "îmi cer iertare după ce mă liniștesc",
+   [
+    "mai spun ceva urât, ca să fim chit",
+    "fug",
+    "spun că nu am zis nimic"
+   ],
+   "Cererea de iertare repară."
+  ],
+  [
+   "Ce greșește Sara: râde de un coleg care plânge?",
+   "îl întristează și mai mult",
+   [
+    "nu greșește nimic, e doar o glumă",
+    "trebuia să râdă mai tare",
+    "trebuia să plângă și ea"
+   ],
+   "Respectăm emoțiile altora."
+  ],
+  [
+   "Cum poți ajuta un copil căruia îi e frică de întuneric?",
+   "îi las o lumină mică și îl liniștesc",
+   [
+    "îl închid în întuneric",
+    "râd de el",
+    "îl sperii mai tare"
+   ],
+   "Frica se liniștește cu grijă."
+  ],
+  [
+   "Ce poți face dacă ești trist și vrei să te simți mai bine?",
+   "vorbesc cu cineva drag sau desenez",
+   [
+    "stric jucăriile, ca să se vadă ce simt",
+    "mă cert cu toți",
+    "nu mănânc"
+   ],
+   "Vorbitul și desenul ajută."
+  ],
+  [
+   "Care afirmație e adevărată?",
+   "E bine să spunem în cuvinte ce simțim.",
+   [
+    "Furia trebuie arătată prin lovituri.",
+    "Emoțiile se ascund mereu.",
+    "Doar adulții simt frică."
+   ],
+   "Cuvintele ajută."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "Unele emoții sunt rele și nu trebuie simțite.",
+   [
+    "Toate emoțiile sunt în regulă.",
+    "Emoțiile se văd pe față.",
+    "Respirația ne liniștește."
+   ],
+   "Nicio emoție nu este rea."
+  ],
+  [
+   "Simți furie, dar nu lovești, ci respiri. Ce ai făcut?",
+   "ți-ai controlat furia",
+   [
+    "ai ascuns ce simți de toată lumea",
+    "ai greșit",
+    "ai renunțat"
+   ],
+   "Aceasta e regula emoțiilor."
+  ],
+  [
+   "Ce emoție poate simți un copil când se mută la o școală nouă?",
+   "emoție și puțină frică",
+   [
+    "doar furie pe părinți",
+    "doar plictiseală",
+    "nicio emoție"
+   ],
+   "E firesc."
+  ],
+  [
+   "Furia poate fi liniștită prin respirație adâncă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Miroși floarea, sufli în lumânare."
+  ],
+  [
+   "Când ești trist, e mai bine să nu spui nimănui.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Vorbind cu cineva te simți mai bine."
+  ],
+  [
+   "Emoțiile se pot vedea și în corp, nu doar pe față.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Inima bate repede, pumnii se strâng."
+  ],
+  [
+   "Dacă un coleg e supărat, e bine să râdem de el ca să se înveselească.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Îl întrebăm și îl ascultăm."
+  ]
+ ]
+}
