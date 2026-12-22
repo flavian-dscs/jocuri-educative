@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|aplicatie|sah|povesti|scriem> <iesire.json> [--clase 0,1] [--n 40]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|rezerva|aplicatie|sah|povesti|scriem> <iesire.json> [--clase 0,1] [--n 40]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json>
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
@@ -292,6 +292,50 @@ function colecteazaIntrebari(C, { clase = null, n = 40, materii = null, faraMate
   }
 }
 
+/**
+ * „Rezerva” întrebărilor (public/games/shared/intrebari.js, JOCURI_VOCE.alege): pentru fiecare generator al jocurilor
+ * (pe clasă) și fiecare lecție (cele trei niveluri), variantele cu semințele 0…SEMINTE-1. Ies mereu la fel, așa că odată
+ * înregistrate, jocurile le pot alege oricând pe acestea când o variantă la întâmplare nu are voce.
+ */
+function colecteazaRezerva(C, { clase = null } = {}) {
+  const fs = require('node:fs');
+  const SH = path.join(RADACINA, 'public/games/shared');
+  const scripturi = ['lectii', 'lectii-matematica', 'lectii-romana', 'lectii-stiinte', 'lectii-istorie-geografie', 'lectii-alte-materii', 'lectii-extracurricular', 'lectii-stiai', 'lectii-stiai-0', 'lectii-stiai-1', 'lectii-stiai-2', 'lectii-stiai-3', 'lectii-stiai-4', 'plus-matematica', 'plus-romana', 'plus-limbi', 'plus-stiinte', 'plus-arte', 'plus-extra', 'banca', 'banca-romana', 'banca-engleza', 'banca-stiinte', 'banca-societate', 'banca-arte', 'banca-potrivire', 'banca-extracurricular', 'banca-cp', 'materii', 'vizual', 'intrebari'];
+  const magazie = {};
+  const ctx = { TextEncoder, URLSearchParams, URL, console, setTimeout, clearTimeout, location: { hash: '#acasa', search: '' }, localStorage: { getItem: (k) => magazie[k] ?? null, setItem: (k, v) => (magazie[k] = String(v)), removeItem: (k) => delete magazie[k] }, navigator: { language: 'ro' }, document: { documentElement: { classList: { toggle() {} } }, createElement: () => ({ style: {} }), addEventListener() {} }, addEventListener() {} };
+  ctx.window = ctx;
+  vm.createContext(ctx);
+  for (const f of scripturi) vm.runInContext(fs.readFileSync(path.join(SH, `${f}.js`), 'utf8'), ctx, { filename: f });
+  ctx.Joc = { vorbit: vorbitDinJoc() };
+  const V = ctx.JOCURI_VOCE;
+  const Q = ctx.JOCURI_INTREBARI;
+  const L = ctx.JOCURI_LECTII;
+  const pune = (ex, sursa) => {
+    if (ex) for (const [limba, p] of V.rostiri(ex)) C.pune(p, limba, sursa);
+  };
+  for (const g of clase || [0, 1, 2, 3, 4]) {
+    for (const gen of ctx.JOCURI_MATERII.filtreaza(Q.generatoare, g, Q.disponibile(g)))
+      for (let s = 0; s < V.SEMINTE; s++) {
+        try {
+          const ex = gen.generate(g, V.samanta(s));
+          ctx.JOCURI_VIZUAL?.(ex);
+          pune(ex, `rezerva:${g}:${gen.id}`);
+        } catch {
+          /* un generator care are nevoie de altceva decât de rng */
+        }
+      }
+    for (const l of L.lectii.filter((x) => x.grade === g))
+      for (let s = 0; s < V.SEMINTE; s++)
+        for (const fel of [[], [true], [false, true]]) {
+          try {
+            pune(L.exercitiu(l, V.samanta(s), ...fel), `rezerva:${g}:${l.id}`);
+          } catch {
+            /* idem */
+          }
+        }
+  }
+}
+
 // -------------------------------------------------------------------------------- generarea
 /** Ce se trimite la ElevenLabs pentru o propoziție (aceeași pregătire ca pe server, în server/kooli.js). */
 const { VOCI_MASCOTE } = await import('../public/js/lectii-animate/comun.mjs');
@@ -324,6 +368,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'sah') await colecteazaSah(C);
   else if (sectiune === 'povesti') colecteazaPovesti(C);
   else if (sectiune === 'scriem') colecteazaScriem(C);
+  else if (sectiune === 'rezerva') colecteazaRezerva(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });
   else if (sectiune === 'intrebari')
     colecteazaIntrebari(C, {
       clase: a.clase ? String(a.clase).split(',').map(Number) : null,
@@ -362,6 +407,11 @@ if (comanda === 'colecteaza') {
   if (a.lista) await writeFile(a.lista, JSON.stringify(l) + '\n');
   const car = l.reduce((s, j) => s + j.text.length, 0);
   console.log(`gata înainte: ${gata}, puse acum: ${puse}, lipsesc: ${l.length} (${car} caractere, ~${Math.round(car * 0.46)} credite)`);
+  if (puse) {
+    // indexul vocilor (chei.bin), ca jocurile să știe de fișierele noi
+    const { execFileSync } = await import('node:child_process');
+    execFileSync(process.execPath, [path.join(RADACINA, 'scripts/voci-index.mjs')], { stdio: 'inherit' });
+  }
 } else {
   console.log('Comenzi: colecteaza <muzeu|stiai|intrebari> <iesire.json> | aplica <colectie.json>... --din <dosar> --lista <lipsa.json>');
 }
