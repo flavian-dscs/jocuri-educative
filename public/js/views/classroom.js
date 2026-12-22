@@ -675,12 +675,12 @@ export async function playPage({ params }) {
       try {
         saved = JSON.parse(localStorage.getItem(key) || '{}');
       } catch {}
-      const grade = c.grade >= 1 && c.grade <= 4 ? c.grade : saved.grade;
+      const grade = c.grade >= 0 && c.grade <= 4 ? c.grade : saved.grade; // și CP (0)
       localStorage.setItem(
         key,
         JSON.stringify({
           ...saved,
-          ...(grade ? { grade } : {}),
+          ...(grade != null ? { grade } : {}),
           // materiile bifate în „Ce exersăm azi?” (cheile sunt cele din banca jocurilor)
           ...(key === 'jocuri:setari' && grade === c.grade && alegere.valori().materii.length ? { subjects: alegere.valori().materii } : {}),
           teams: {

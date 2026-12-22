@@ -106,9 +106,10 @@ const email = (v) => {
 };
 
 router.post('/inscriere', (req, res) => {
-  // cel mult 20 de conturi noi pe oră de pe aceeași adresă (altfel, conturi gratuite fără număr)
+  // cel mult 60 de conturi noi pe oră de pe aceeași adresă (altfel, conturi gratuite fără număr).
+  // Nu mai puțin: la o ședință cu părinții, o clasă întreagă se înscrie de pe wifi-ul școlii.
   const ki = `inscriere|${req.ip}`;
-  verificaIncercari(ki, 20, 60 * 60e3, 'Prea multe conturi noi de pe această rețea. Mai încearcă peste o oră.');
+  verificaIncercari(ki, 60, 60 * 60e3, 'Prea multe conturi noi de pe această rețea. Mai încearcă peste o oră.');
   const e = email(req.body?.email);
   const name = str(req.body?.name, 'Numele', { required: false, max: 80 }) || '';
   validatePassword(req.body?.password);

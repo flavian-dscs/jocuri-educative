@@ -426,7 +426,7 @@ export async function porneste() {
     glisorVolum,
     // lecțiile cu multe capitole (Completă: ~10): pe bară, doar numărul; capitolul de acum, cu numele întreg
     $('div', { class: `capitole ${CAPITOLE.length > 7 ? 'multe' : ''}` }, capitole),
-    PREDARE ? nrPas : $('span', { class: 'titlu-lectie' }, `${LECTIE.icon} ${LECTIE.titlu} · ${numeClasa(LECTIE.clasa)}${eticNivel}`),
+    PREDARE ? nrPas : $('span', { class: 'titlu-lectie', title: LECTIE.titlu }, `${LECTIE.icon} ${LECTIE.titlu} · ${numeClasa(LECTIE.clasa)}${eticNivel}`),
     PREDARE ? btnRitm : null,
     PREDARE ? btnUrmator : null,
     $('button', { title: 'Ecran întreg', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()).catch?.(() => {}) }, '⛶')));
@@ -1288,11 +1288,12 @@ function alegeNivelul(scena, l) {
     $('b', {}, NIVELURI[v].nume),
     $('span', { class: 'txt' }, NIVELURI[v].text),
     extra ? $('span', { class: 'gata' }, extra) : null);
-  scena.append($('div', { class: `fundal fundal-${l.materie}`, html: fundalMaterie(l.materie) }), $('div', { class: 'ecran' }, $('div', { class: 'card card-nivel' },
+  // cu trei variante (clasa a IV-a), stau pe un singur rând: pe două rânduri, cardul ieșea din ecran (sus și jos)
+  scena.append($('div', { class: `fundal fundal-${l.materie}`, html: fundalMaterie(l.materie) }), $('div', { class: 'ecran' }, $('div', { class: `card card-nivel ${CU_INTEGRALA ? 'trei' : ''}` },
     $('img', { class: 'mascota-nivel', src: srcMascota(l.mascota, true), alt: NUME_MASCOTA[l.mascota] || '' }),
     $('h1', {}, `${l.icon} ${l.titlu}`),
     $('div', { class: 'sub' }, `${numeClasa(l.clasa)} · ${numeMaterie(l.materie)} · Cum vrei să faci lecția?`),
-    $('div', { class: 'nivel-alegeri' },
+    $('div', { class: `nivel-alegeri ${CU_INTEGRALA ? 'trei' : ''}` },
       optiune('baza', facuta >= 1 ? '✓ Făcută' : null),
       optiune('complet', facuta >= 2 ? '✓ Făcută' : null),
       CU_INTEGRALA ? optiune('integral', facuta === 3 ? '✓ Făcută' : null) : null),

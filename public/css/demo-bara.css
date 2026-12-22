@@ -18,4 +18,8 @@
 .demo-jos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid #e3e6ee; }
 .demo-actiune { flex: 1; padding: 9px 10px; border: 1px solid #c9d0de; border-radius: 10px; background: #fff; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
 .demo-actiune.demo-iesi { background: #1e2a4a; border-color: #1e2a4a; color: #fff; }
+/* în timpul unui joc la tablă, bara stă în colțul din stânga, ca să nu acopere „▶ Începe jocul” și butoanele de jos */
+body:has(.play-stage) .demo-bara { left: 12px; transform: none; }
+body:has(.play-stage) .demo-buton span { display: none; }
+body:has(.play-stage) .demo-panou { left: 0; transform: none; }
 @media print { .demo-bara { display: none; } }

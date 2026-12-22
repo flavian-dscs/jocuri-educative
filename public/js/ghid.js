@@ -96,5 +96,6 @@ export function pornesteGhid(userId) {
 /** La prima intrare: pornește singur după ce s-a încărcat meniul clasei. */
 export function ghidLaPrimaIntrare(userId) {
   if (ghidVazut(userId) || activ) return;
-  setTimeout(() => !ghidVazut(userId) && !activ && document.querySelector('.sidebar') && pornesteGhid(userId), 1500);
+  // nu peste un joc pornit la tablă: ghidul apare la următoarea intrare, când nu se joacă
+  setTimeout(() => !ghidVazut(userId) && !activ && document.querySelector('.sidebar') && !document.querySelector('.play-stage') && pornesteGhid(userId), 1500);
 }

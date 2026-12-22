@@ -67,7 +67,7 @@ test('cardul „Ce exersăm azi?” arată aceleași materii ca jocurile, la fie
   const sursa = fs.readFileSync(path.join(__dirname, '../public/js/views/lectii-alegere.js'), 'utf8');
   const bloc = sursa.match(/export const MATERII_CLASA = (\{[\s\S]*?\n\});/)[1];
   const MATERII_CLASA = vm.runInNewContext(`(${bloc})`);
-  for (const g of [1, 2, 3, 4]) assert.deepEqual([...MATERII_CLASA[g]].sort(), [...ctx.JOCURI_INTREBARI.disponibile(g)].sort(), `clasa ${g}`);
+  for (const g of [0, 1, 2, 3, 4]) assert.deepEqual([...MATERII_CLASA[g]].sort(), [...ctx.JOCURI_INTREBARI.disponibile(g)].sort(), `clasa ${g}`);
 });
 
 test('clasa pregătitoare: jocurile de la tablă au întrebări din lecțiile CP, iar banca e la zi', async () => {

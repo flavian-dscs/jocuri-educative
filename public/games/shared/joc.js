@@ -1054,7 +1054,8 @@
       // la schimbarea clasei, implicitul se poate schimba (pregătitoare și clasa I: fără limită)
       reimprospateazaGandire = () => gand.forEach((b, i) => b.classList.toggle('activ', GANDIRE[i][0] === gandireAleasa()));
       return el('section', { class: 'card durata' }, el('h2', {}, '⏱ Cât durează jocul?'), el('div', { class: 'pastile' }, butoane),
-        el('p', { class: 'muted' }, 'Până la capăt: jocul se termină când cineva atinge ținta. Pe timp: la final câștigă cine are mai multe puncte.'),
+        // la jocurile cu toată clasa nu e nicio țintă și niciun câștigător pe puncte
+        el('p', { class: 'muted' }, joc.mod === 'clasa' ? 'Până la capăt: se joacă tot jocul. Pe timp: jocul se oprește când se termină timpul.' : 'Până la capăt: jocul se termină când cineva atinge ținta. Pe timp: la final câștigă cine are mai multe puncte.'),
         el('h2', { class: 'h-gandire' }, '🐢 Cât timp au copiii la fiecare întrebare?'), el('div', { class: 'pastile' }, gand),
         el('p', { class: 'muted' }, 'Recomandat fără limită la pregătitoare și clasa I.'));
     }
