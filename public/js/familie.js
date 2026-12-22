@@ -6374,7 +6374,10 @@ function genereaza(lectiiIds, count, rng = Math.random, nivel = null) {
   const vazute = new Set();
   for (let k = 0; out.length < count && k < count * 6; k++) {
     const l = lectii[k % lectii.length];
-    const ex = nivel === 'baza' ? L.exercitiu(l, rng, true) : nivel === 'complet' || nivel === 'integral' ? L.exercitiu(l, rng, false, k % 2 === 1) : L.exercitiu(l, rng);
+    const fa = (r = rng) => (nivel === 'baza' ? L.exercitiu(l, r, true) : nivel === 'complet' || nivel === 'integral' ? L.exercitiu(l, r, false, k % 2 === 1) : L.exercitiu(l, r));
+    // dintre câteva variante, cea pe care Kooli o poate citi toată cu vocea înregistrată (doar la întâmplare:
+    // o fișă cu rng fix trebuie să iasă la fel de fiecare dată)
+    const ex = rng === Math.random && window.JOCURI_VOCE ? window.JOCURI_VOCE.alege(fa, 15, (x) => !vazute.has(x.prompt + (x.visual || ''))) : fa();
     const cheie = ex.prompt + (ex.visual || '');
     if (vazute.has(cheie) && k < count * 4) continue;
     vazute.add(cheie);
@@ -6628,7 +6631,8 @@ function genereazaReluare(lessonId, gresite, nivel = null) {
   const vazute = new Set(gresite.map((e) => e.prompt));
   const deTipul = [];
   for (let k = 0; k < 150 && deTipul.length < Math.min(4, gresite.length * 2); k++) {
-    const ex = JL.exercitiu(l, Math.random, nivel === 'baza');
+    const fa = (r = Math.random) => JL.exercitiu(l, r, nivel === 'baza');
+    const ex = window.JOCURI_VOCE ? window.JOCURI_VOCE.alege(fa, 8, (x) => tipuri.has(tip(x)) && !vazute.has(x.prompt)) : fa();
     if (!tipuri.has(tip(ex)) || vazute.has(ex.prompt)) continue;
     vazute.add(ex.prompt);
     deTipul.push({ ...ex, deTipul: true });

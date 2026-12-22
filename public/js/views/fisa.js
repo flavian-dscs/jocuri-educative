@@ -1,4 +1,4 @@
-// Fișele de lucru printabile: exerciții din lecție, cu variante de încercuit sau cu răspuns scris.
+// Fișele de lucru: exerciții din lecție, cu variante de încercuit sau cu răspuns scris, tipărite sau completate online.
 // Opțional: variantele A/B, numele elevilor, foaia de răspunsuri, „Spune cu cuvintele tale”, trecerea rezultatelor.
 import { api } from '../api.js';
 import { h, card, table, modal, toast, confirmModal, fmtDateTime, fieldEl } from '../ui.js';
@@ -39,6 +39,7 @@ export async function fisaNoua(cls, { lessons, pentruElevi = [], onDone } = {}) 
   const raspunsuri = bifa(s.raspunsuri !== false, 'Foaia de răspunsuri (pentru tine)', 'se tipărește la final, pe o pagină separată.');
   const reflectie = bifa(!!s.reflectie, 'Secțiunea „Spune cu cuvintele tale”', '„Azi am învățat că…”, o căsuță pentru desen și „Cum ți s-a părut?” 😀 🙂 😕');
   const rezultate = bifa(!!s.rezultate, 'Vreau să trec rezultatele în platformă', 'după corectare bifezi ✓ / ✗ pentru fiecare elev; rezultatele intră în raport, iar greșelile revin în jocuri.');
+  const online = bifa(s.online !== false, 'Elevii o pot completa și online', 'fiecare elev își deschide fișa lui (varianta A sau B) pe tabletă sau telefon, cu codul fișei; se corectează singură și rezultatele intră în platformă. O poți și tipări.');
   const err = h('div', { class: 'form-error' });
   const form = h(
     'form',
@@ -57,7 +58,7 @@ export async function fisaNoua(cls, { lessons, pentruElevi = [], onDone } = {}) 
         { name: 'level', label: 'Nivel', type: 'select', value: s.level || 'normal', options: [['normal', 'Normal'], ['recapitulare', 'Recapitulare (mai ușor)']] },
       ],
     }),
-    h('div', { class: 'stack', style: { gap: '6px' } }, nume.el, raspunsuri.el, reflectie.el, rezultate.el),
+    h('div', { class: 'stack', style: { gap: '6px' } }, online.el, nume.el, raspunsuri.el, reflectie.el, rezultate.el),
     err,
   );
   if (pentruElevi.length) (nume.inp.checked = true), (nume.inp.disabled = true);
@@ -68,7 +69,7 @@ export async function fisaNoua(cls, { lessons, pentruElevi = [], onDone } = {}) 
     e.preventDefault();
     err.textContent = '';
     const v = Object.fromEntries(new FormData(form));
-    const options = { variante: Number(v.variante), tip: v.tip, nume: nume.inp.checked, raspunsuri: raspunsuri.inp.checked, reflectie: reflectie.inp.checked, rezultate: rezultate.inp.checked };
+    const options = { variante: Number(v.variante), tip: v.tip, online: online.inp.checked, nume: nume.inp.checked, raspunsuri: raspunsuri.inp.checked, reflectie: reflectie.inp.checked, rezultate: rezultate.inp.checked || online.inp.checked };
     localStorage.setItem(OPTIUNI, JSON.stringify({ ...options, count: Number(v.count), level: v.level }));
     const titluri = P.titluri();
     const title = (titluri.length ? titluri.join(', ') : [...P.materii].map(numeMaterie).join(', ')).slice(0, 80) || 'Fișă de lucru';
@@ -101,11 +102,22 @@ export async function fisaDetalii(cls, id, onChange) {
     o.nume ? 'cu numele elevilor' : 'fără nume',
     o.raspunsuri ? 'cu foaia de răspunsuri' : null,
     o.reflectie ? 'cu „Spune cu cuvintele tale”' : null,
+    o.online ? 'se poate completa și online' : 'doar pe hârtie',
   ].filter(Boolean).join(' · ');
+  const link = `${location.origin}/tema/${t.code}`;
+  const online = o.online
+    ? h('div', { class: 'card', style: { display: 'flex', gap: '14px', alignItems: 'center', flexWrap: 'wrap', padding: '10px 14px' } },
+        h('img', { src: `/api/qr.svg?text=${encodeURIComponent(link)}`, alt: 'Codul QR al fișei', width: 96, height: 96 }),
+        h('div', { class: 'stack', style: { gap: '4px' } },
+          h('b', {}, '💻 Fișa online'),
+          h('div', {}, 'Elevii intră pe ', h('a', { href: link, target: '_blank', rel: 'noopener' }, link), ' sau scanează codul.'),
+          h('div', {}, 'Codul fișei: ', h('b', { style: { fontSize: '1.3em', letterSpacing: '.1em' } }, t.code)),
+          h('div', { class: 'muted small' }, 'Fiecare elev își alege numele și primește varianta lui. Se corectează singură; tu poți schimba oricând ✓ / ✗ la „Rezultatele”.')))
+    : null;
   const m = modal({
     title: `📄 ${t.title}`,
     wide: true,
-    body: h('div', { class: 'stack' }, h('div', { class: 'muted small' }, descriere), info, frame, actiuni),
+    body: h('div', { class: 'stack' }, h('div', { class: 'muted small' }, descriere), online, info, frame, actiuni),
     onClose: () => {
       window.removeEventListener('message', laMesaj);
       onChange?.();
@@ -119,7 +131,8 @@ export async function fisaDetalii(cls, id, onChange) {
   window.addEventListener('message', laMesaj);
   function deseneaza() {
     const trecute = d.students.filter((s) => s.result).length;
-    info.replaceChildren(o.rezultate ? `Rezultate trecute: ${trecute} din ${t.only_students.length || d.students.length} elevi.` : '');
+    const peNet = d.students.filter((s) => s.result?.choices?.online).length;
+    info.replaceChildren(o.rezultate ? `Rezultate: ${trecute} din ${t.only_students.length || d.students.length} elevi${peNet ? ` (${peNet} completate online)` : ''}.` : '');
     actiuni.replaceChildren(
       ...[
         h('button', { class: 'btn btn-primary', onclick: () => frame.contentWindow?.print() }, '🖨️ Tipărește'),
@@ -127,13 +140,15 @@ export async function fisaDetalii(cls, id, onChange) {
         !trecute
           ? h('button', { class: 'btn', onclick: async () => { try { await api.post(`/homework/${t.id}/regenereaza`, {}); frame.src = src(); } catch (ex) { toast(ex.message, 'error'); } } }, '🔄 Alte exerciții')
           : null,
-        o.rezultate ? h('button', { class: 'btn btn-accent', disabled: !d.questions, onclick: () => rezultateFisa(d, async () => ((d = await api.get(`/homework/${id}`)), deseneaza())) }, '✍️ Trec rezultatele') : null,
+        o.rezultate ? h('button', { class: 'btn btn-accent', disabled: !d.questions, onclick: () => rezultateFisa(d, async () => ((d = await api.get(`/homework/${id}`)), deseneaza())) }, o.online ? '✍️ Rezultatele' : '✍️ Trec rezultatele') : null,
         h('button', { class: 'btn btn-danger', onclick: async () => { if (await confirmModal({ title: 'Ștergi fișa?', message: 'Rezultatele trecute rămân în raportul clasei.', confirmLabel: 'Șterge', danger: true })) { await api.del(`/homework/${t.id}`); m.close(); } } }, 'Șterge'),
       ].filter(Boolean),
     );
   }
   deseneaza();
 }
+
+const raspunsOnline = (q, r) => (r == null ? '—' : q?.scris ? String(r) : q?.choices?.[r] ?? '—');
 
 /** După corectare: varianta fiecărui elev și ✓ / ✗ la fiecare exercițiu. */
 function rezultateFisa(d, dupa) {
@@ -145,7 +160,7 @@ function rezultateFisa(d, dupa) {
     elevi.map((s) => {
       const r = s.result?.choices;
       const v = r?.varianta || (t.options.nume ? s.varianta : 'A') || 'A';
-      return [s.id, { varianta: v, corecte: d.questions[v].map((_, i) => r?.corecte?.[i] ?? null), feedback: s.result?.feedback || null }];
+      return [s.id, { varianta: v, corecte: d.questions[v].map((_, i) => r?.corecte?.[i] ?? null), feedback: s.result?.feedback || null, online: r?.online ? r : null }];
     }),
   );
   const modificati = new Set();
@@ -168,10 +183,10 @@ function rezultateFisa(d, dupa) {
             return h(
               'tr',
               {},
-              h('td', {}, studentCell(s, 24)),
+              h('td', {}, studentCell(s, 24), st.online ? h('div', { class: 'muted small', title: st.online.reflectie ? `„${st.online.reflectie}”` : '' }, '💻 online', st.online.reflectie ? ' · ✏️' : '') : null),
               variante.length > 1 ? h('td', {}, h('div', { class: 'lit-grup' }, variante.map((v) => h('button', { type: 'button', class: `btn btn-sm lit-btn ${st.varianta === v ? 'btn-primary' : ''}`, onclick: () => schimba(s.id, (x) => (x.varianta = v)) }, v)))) : null,
               st.corecte.map((c, i) =>
-                h('td', { class: 'num' }, h('button', { type: 'button', title: 'Apasă: ✓ corect → ✗ greșit → gol', class: `btn btn-sm lit-btn ${c === true ? 'btn-primary' : c === false ? 'lit-gresit' : ''}`, onclick: () => schimba(s.id, (x) => (x.corecte[i] = x.corecte[i] == null ? true : x.corecte[i] ? false : null)) }, c === true ? '✓' : c === false ? '✗' : '·')),
+                h('td', { class: 'num' }, h('button', { type: 'button', title: `${st.online && st.online.varianta === st.varianta ? `Răspunsul elevului: ${raspunsOnline(d.questions[st.varianta][i], st.online.raspunsuri?.[i])}\n` : ''}Apasă: ✓ corect → ✗ greșit → gol`, class: `btn btn-sm lit-btn ${c === true ? 'btn-primary' : c === false ? 'lit-gresit' : ''}`, onclick: () => schimba(s.id, (x) => (x.corecte[i] = x.corecte[i] == null ? true : x.corecte[i] ? false : null)) }, c === true ? '✓' : c === false ? '✗' : '·')),
               ),
               h('td', { class: 'num' }, total ? h('b', {}, `${ok} / ${total}`) : '—'),
               t.options.reflectie ? h('td', {}, h('div', { class: 'lit-grup' }, Object.entries(FB).map(([k, em]) => h('button', { type: 'button', class: `btn btn-sm lit-btn ${st.feedback === k ? 'btn-primary' : ''}`, onclick: () => schimba(s.id, (x) => (x.feedback = x.feedback === k ? null : k)) }, em)))) : null,
@@ -190,7 +205,7 @@ function rezultateFisa(d, dupa) {
     body: h(
       'div',
       { class: 'stack' },
-      h('p', { class: 'muted' }, 'Apasă pe fiecare exercițiu: o dată ✓ (corect), încă o dată ✗ (greșit), a treia oară se golește. ', variante.length > 1 ? 'Verifică varianta (A/B) scrisă pe fișa elevului. ' : '', 'Elevii fără nimic bifat nu sunt socotiți.'),
+      h('p', { class: 'muted' }, 'Apasă pe fiecare exercițiu: o dată ✓ (corect), încă o dată ✗ (greșit), a treia oară se golește. ', t.options.online ? 'Fișele completate online (💻) sunt deja corectate; ține degetul / mouse-ul pe un exercițiu ca să vezi ce a răspuns elevul. ' : '', variante.length > 1 ? 'Verifică varianta (A/B) scrisă pe fișa elevului. ' : '', 'Elevii fără nimic bifat nu sunt socotiți.'),
       h('div', { class: 'actions' }, h('button', { class: 'btn btn-sm', onclick: () => { for (const s of elevi) { const st = stare.get(s.id); if (st.corecte.every((c) => c == null)) { st.corecte = st.corecte.map(() => true); modificati.add(s.id); } } deseneaza(); } }, '✓ Completează cu „corect” elevii goi'), h('span', { class: 'muted small' }, 'apoi schimbi doar greșelile')),
       tabel,
       err,
@@ -225,12 +240,12 @@ export function fisaCard(c, licenseOk) {
               [
                 { label: 'Data', render: (f) => h('span', { class: 'small' }, fmtDateTime(f.created_at)) },
                 { label: 'Fișa', render: (f) => h('div', {}, h('b', {}, f.title), h('div', { class: 'muted small' }, `${f.count} exerciții`, f.options.variante === 2 ? ' · A/B' : '', f.only_students.length ? ` · 👥 ${f.only_students.length} elevi` : '')) },
-                { label: 'Rezultate', render: (f) => (f.options.rezultate ? (f.trecute ? h('span', { class: 'small' }, `${f.trecute} / ${f.only_students.length || elevi} elevi · ${f.procent}%`) : h('span', { class: 'muted small' }, 'netrecute')) : h('span', { class: 'muted small' }, 'doar pe hârtie')) },
+                { label: 'Rezultate', render: (f) => h('div', {}, f.options.rezultate ? (f.trecute ? h('span', { class: 'small' }, `${f.trecute} / ${f.only_students.length || elevi} elevi · ${f.procent}%`) : h('span', { class: 'muted small' }, f.options.online ? 'nicio fișă trimisă' : 'netrecute')) : h('span', { class: 'muted small' }, 'doar pe hârtie'), f.options.online ? h('div', { class: 'muted small' }, `💻 online · cod ${f.code}`) : null) },
               ],
               fise.slice(0, 10),
               { onRow: (f) => fisaDetalii(c, f.id, incarca) },
             )
-          : h('div', { class: 'empty' }, 'Nicio fișă încă. Alege lecția și primești o fișă gata de tipărit, cu foaia de răspunsuri.'),
+          : h('div', { class: 'empty' }, 'Nicio fișă încă. Alege lecția și primești o fișă gata de tipărit (și de completat online), cu foaia de răspunsuri.'),
       );
     } catch (ex) {
       body.replaceChildren(h('div', { class: 'form-error' }, ex.message));

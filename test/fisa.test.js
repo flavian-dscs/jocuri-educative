@@ -43,7 +43,7 @@ test('fișa de lucru: opțiuni, variante A/B, regenerare și rezultate', async (
     let r = await inv('POST', `/classes/${cls}/homework`, { kind: 'fisa', title: 'Adunarea', lessons: [lectie], count: 6, options: { variante: 2, tip: 'amestecat', nume: true, raspunsuri: true, reflectie: true, rezultate: true } });
     assert.equal(r.status, 201, JSON.stringify(r.body));
     const f = r.body.homework;
-    assert.deepEqual(f.options, { variante: 2, tip: 'amestecat', nume: true, raspunsuri: true, reflectie: true, rezultate: true });
+    assert.deepEqual(f.options, { variante: 2, tip: 'amestecat', nume: true, raspunsuri: true, reflectie: true, online: true, rezultate: true });
     assert.equal((await inv('GET', `/classes/${cls}/homework`)).body.homework.length, 0, 'fișele nu sunt teme');
     assert.equal((await inv('GET', `/classes/${cls}/fise`)).body.fise.length, 1);
 
@@ -78,6 +78,28 @@ test('fișa de lucru: opțiuni, variante A/B, regenerare și rezultate', async (
     assert.equal((await inv('POST', `/homework/${f.id}/regenereaza`, {})).status, 409, 'nu se mai schimbă după rezultate');
     r = await inv('GET', `/classes/${cls}/fise`);
     assert.deepEqual([r.body.fise[0].trecute, r.body.fise[0].procent], [1, 67]);
+
+    // online: elevul 2 (varianta A) își completează fișa pe tabletă; se corectează singură (și cele scrise)
+    const e2 = elevi[2];
+    assert.equal(e2.varianta, 'A');
+    assert.equal((await anonim('POST', `/tema/${f.code}/fisa`, { student_id: e2.id, raspunsuri: [0, '42'] })).status, 400, 'toate exercițiile');
+    r = await anonim('POST', `/tema/${f.code}/fisa`, { student_id: e2.id, raspunsuri: [0, ' 43 ', 1, '45', 0, '4 7'], feedback: 'bine', reflectie: 'Am învățat  adunarea.' });
+    assert.equal(r.status, 201, JSON.stringify(r.body));
+    assert.deepEqual([r.body.correct, r.body.total, r.body.corecte], [5, 6, [true, true, false, true, true, true]]);
+    assert.ok(r.body.xp > 0);
+    assert.equal((await anonim('POST', `/tema/${f.code}/fisa`, { student_id: e2.id, raspunsuri: [0, '43', 0, '45', 0, '47'] })).status, 409, 'o singură dată');
+    assert.equal((await anonim('GET', `/tema/${f.code}`)).body.students.find((s) => s.id === e2.id).done, true);
+    r = await inv('GET', `/homework/${f.id}`);
+    let x = r.body.students.find((s) => s.id === e2.id).result;
+    assert.deepEqual([x.correct, x.choices.online, x.choices.raspunsuri[1], x.choices.reflectie, x.feedback], [5, true, '43', 'Am învățat adunarea.', 'bine']);
+    // învățătorul schimbă un ✓ / ✗: răspunsurile elevului rămân
+    await inv('POST', `/homework/${f.id}/fisa-rezultate`, { rezultate: [{ student_id: e2.id, varianta: 'A', corecte: [true, true, true, true, true, true], feedback: 'bine' }] });
+    x = (await inv('GET', `/homework/${f.id}`)).body.students.find((s) => s.id === e2.id).result;
+    assert.deepEqual([x.correct, x.choices.online, x.choices.raspunsuri[2]], [6, true, 1]);
+    // o fișă doar pe hârtie nu se trimite online
+    r = await inv('POST', `/classes/${cls}/homework`, { kind: 'fisa', title: 'Hârtie', lessons: [lectie], count: 6, options: { online: false } });
+    assert.equal(r.body.homework.options.online, false);
+    assert.equal((await anonim('POST', `/tema/${r.body.homework.code}/fisa`, { student_id: e2.id, raspunsuri: [] })).status, 400);
   } finally {
     server.close();
   }

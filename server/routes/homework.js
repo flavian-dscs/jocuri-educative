@@ -175,7 +175,9 @@ prof.post('/classes/:id/homework', (req, res) => {
         nume: o.nume !== false,
         raspunsuri: o.raspunsuri !== false,
         reflectie: o.reflectie === true,
-        rezultate: o.rezultate === true,
+        // online: fiecare elev își completează fișa (varianta lui) pe tabletă, cu codul fișei; se corectează singură
+        online: o.online !== false,
+        rezultate: o.rezultate === true || o.online !== false,
       }
     : eRecap
       ? { recap: true }
@@ -394,8 +396,11 @@ prof.post('/homework/:id/fisa-rezultate', (req, res) => {
       answers.salveaza({ orgId: h.org_id, classId: h.class_id, studentId: s.id, homeworkId: h.id }, randuri);
       const ok = corecte.filter((c) => c === true).length;
       const total = corecte.filter((c) => c != null).length;
-      const stare = JSON.stringify({ varianta: v, corecte });
-      if (one('SELECT 1 FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id)) {
+      const vechi = one('SELECT choices FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id);
+      const deLa = json(vechi?.choices, {}) || {};
+      // ce a scris / ales elevul online rămâne (învățătorul schimbă doar ✓ / ✗)
+      const stare = JSON.stringify({ ...(deLa.online && deLa.varianta === v ? { online: true, raspunsuri: deLa.raspunsuri, reflectie: deLa.reflectie } : {}), varianta: v, corecte });
+      if (vechi) {
         run("UPDATE homework_results SET correct = ?, total = ?, best_correct = ?, choices = ?, feedback = ?, last_at = datetime('now') WHERE homework_id = ? AND student_id = ?", ok, total, ok, stare, fb, h.id, s.id);
       } else {
         run('INSERT INTO homework_results (homework_id, student_id, correct, total, best_correct, attempts, xp, coins, choices, feedback) VALUES (?, ?, ?, ?, ?, 1, 0, 0, ?, ?)', h.id, s.id, ok, total, ok, stare, fb);
@@ -606,6 +611,50 @@ function puneGreseli(h, lista) {
   }
 }
 
+/** Răspunsul scris pe fișa online, comparat fără spații, puncte de mii, majuscule și diacritice (tastatura tabletei). */
+const normalFisa = (t) => String(t ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/(\d)[.\s](?=\d{3}\b)/g, '$1').replace(/[^\p{L}\p{N},/-]/gu, '');
+
+/** Fișa de lucru completată online: varianta elevului, corectată pe loc (exercițiile scrise, după text). */
+pub.post('/tema/:code/fisa', (req, res) => {
+  const h = temaDupaCod(req.params.code);
+  const t = temaOut(h);
+  if (t.kind !== 'fisa') throw new HttpError(400, 'Nu este o fișă de lucru.');
+  if (!t.options.online) throw new HttpError(400, 'Fișa aceasta se completează pe hârtie.');
+  if (t.closed) throw new HttpError(409, 'Fișa s-a închis.');
+  if (!licentaOk(h.org_id)) throw new HttpError(402, 'Fișa nu mai poate fi trimisă.');
+  const b = req.body || {};
+  const s = one('SELECT * FROM students WHERE id = ? AND class_id = ? AND active = 1', Number(b.student_id), h.class_id);
+  if (!s || (t.only_students.length && !t.only_students.includes(s.id))) throw new HttpError(400, 'Alege-ți numele din listă.');
+  const variante = json(h.fixed, null);
+  if (!variante) throw new HttpError(409, 'Fișa nu este pregătită. Reîncarcă pagina.');
+  if (one('SELECT 1 FROM homework_results WHERE homework_id = ? AND student_id = ?', h.id, s.id)) throw new HttpError(409, 'Fișa ta a fost deja trimisă. Mulțumesc!');
+  const elevi = all('SELECT * FROM students WHERE class_id = ? AND active = 1', h.class_id);
+  const v = variantaElevi(h, elevi).get(s.id) || 'A';
+  const qs = variante[v] || variante.A;
+  const date = Array.isArray(b.raspunsuri) ? b.raspunsuri.slice(0, qs.length) : [];
+  const raspunsuri = qs.map((q, i) => {
+    const x = date[i];
+    if (q.scris) return typeof x === 'string' && x.trim() ? x.trim().slice(0, 60) : null;
+    return Number.isInteger(x) && x >= 0 && x < q.choices.length ? x : null;
+  });
+  if (raspunsuri.some((x) => x == null)) throw new HttpError(400, 'Completează toate exercițiile înainte să trimiți fișa.');
+  const corecte = qs.map((q, i) => (q.scris ? normalFisa(raspunsuri[i]) === normalFisa(q.choices[q.correctIndex]) : raspunsuri[i] === q.correctIndex));
+  const fb = FEEDBACK.includes(b.feedback) ? b.feedback : null;
+  const reflectie = t.options.reflectie && typeof b.reflectie === 'string' ? b.reflectie.replace(/\s+/g, ' ').trim().slice(0, 300) || null : null;
+  const ok = corecte.filter(Boolean).length;
+  const reward = recompensaTema(ok);
+  tx(() => {
+    const randuri = qs.map((q, i) => ({ subject: q.subject, topic: q.topic, lesson: q.lectie, prompt: q.visual ? `${q.visual} · ${q.prompt}` : q.prompt, answer: q.choices[q.correctIndex], correct: corecte[i], ...(corecte[i] ? {} : { ex: q }) }));
+    answers.salveaza({ orgId: h.org_id, classId: h.class_id, studentId: s.id, homeworkId: h.id }, randuri);
+    const stare = JSON.stringify({ online: true, varianta: v, corecte, raspunsuri, reflectie });
+    run('INSERT INTO homework_results (homework_id, student_id, correct, total, best_correct, attempts, xp, coins, choices, feedback) VALUES (?, ?, ?, ?, ?, 1, ?, ?, ?, ?)', h.id, s.id, ok, qs.length, ok, reward.xp, reward.coins, stare, fb);
+    run('UPDATE students SET xp = xp + ?, coins = coins + ? WHERE id = ?', reward.xp, reward.coins, s.id);
+  });
+  const before = progress(s.xp);
+  const after = progress(s.xp + reward.xp);
+  res.status(201).json({ correct: ok, total: qs.length, varianta: v, corecte, ...reward, coinsTotal: s.coins + reward.coins, level: after.level, levelUp: after.level > before.level });
+});
+
 /** Codul QR pentru linkul temei / biletului (SVG). */
 pub.get('/qr.svg', async (req, res) => {
   const text = String(req.query.text || '').slice(0, 200);
@@ -618,7 +667,7 @@ pub.post('/tema/:code/trimite', (req, res) => {
   const t = temaOut(h);
   const bilet = cuIntrebariFixe(t.kind);
   const numeT = t.kind === 'test' ? 'Testul' : bilet ? 'Biletul' : 'Tema';
-  if (t.kind === 'fisa') throw new HttpError(400, 'Fișa de lucru se completează pe hârtie.');
+  if (t.kind === 'fisa') throw new HttpError(400, 'Fișa de lucru se trimite din pagina fișei.');
   if (t.closed) throw new HttpError(409, `${numeT} s-a închis.`);
   if (!licentaOk(h.org_id)) throw new HttpError(402, 'Tema nu mai poate fi trimisă.');
   const b = req.body || {};
