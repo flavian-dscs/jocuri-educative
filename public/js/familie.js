@@ -2,7 +2,7 @@
 // drumul lecțiilor (deblocate pe rând) și lecțiile propriu-zise.
 import { h, cuOchi, alCui } from './ui.js';
 import { avatar, avatarSVG } from './avatar.js';
-import { hartaEl } from './harta.js';
+import { hartaEl, iconMaterie } from './harta.js';
 import { atelierEcran } from './atelier-familie.js';
 import * as Kooli from './kooli.js';
 import { raftPovesti, noapteBunaParinte, noapteBunaCopil, noapteEcran, noapteBlocata } from './povesti-familie.js';
@@ -6382,10 +6382,20 @@ function incarcaMotor() {
 /** count întrebări din lecțiile date, fără repetări (pe rând din fiecare lecție).
  * nivel (după o lecție animată cu două variante): 'baza' → doar întrebări simple (ca la recapitulare);
  * 'complet' / 'integral' → amestec: una obișnuită, una mai grea. Fără nivel: ca până acum. */
+/** Băncile de întrebări ale lecțiilor din programă (drumul I–IV), aduse înainte de exerciții. */
+async function bancile(ids) {
+  try {
+    await window.JOCURI_BANCA_LECTII?.pregateste((ids || []).filter(Boolean));
+  } catch {
+    /* fără internet: lecțiile din catalog merg oricum */
+  }
+}
+
 function genereaza(lectiiIds, count, rng = Math.random, nivel = null) {
   const L = window.JOCURI_LECTII;
   const lectii = lectiiIds.map((id) => L.gaseste(id)).filter(Boolean);
   const out = [];
+  if (!lectii.length) return out;
   const vazute = new Set();
   for (let k = 0; out.length < count && k < count * 6; k++) {
     const l = lectii[k % lectii.length];
@@ -6393,6 +6403,7 @@ function genereaza(lectiiIds, count, rng = Math.random, nivel = null) {
     // dintre câteva variante, cea pe care Kooli o poate citi toată cu vocea înregistrată (doar la întâmplare:
     // o fișă cu rng fix trebuie să iasă la fel de fiecare dată)
     const ex = rng === Math.random && window.JOCURI_VOCE ? window.JOCURI_VOCE.alege(fa, 15, (x) => !vazute.has(x.prompt + (x.visual || ''))) : fa();
+    if (!ex) continue; // banca lecției nu e aici (fără internet)
     const cheie = ex.prompt + (ex.visual || '');
     if (vazute.has(cheie) && k < count * 4) continue;
     vazute.add(cheie);
@@ -6590,18 +6601,21 @@ async function pregateste(c, url, body) {
 async function lectie(c, l, m, nivel = null, reia = null) {
   const st = await pregateste(c, `/copii/${c.id}/lectie/${encodeURIComponent(l.id)}/start`, {});
   if (!st) return;
+  await bancile([l.id]);
+  if (!window.JOCURI_LECTII.gaseste(l.id)) return paginaCentrata(card(eroare('Nu am putut aduce întrebările lecției. Verifică internetul și încearcă din nou.'), h('div', { class: 'f-rand-btn' }, h('button', { class: 'f-btn alb', onclick: () => acasa(c) }, '← Înapoi'))));
   const L = window.JOCURI_LECTII.gaseste(l.id);
   const opt = { scrie: true, lauda: true, greseli: st.greseli || [] };
   // C3: a doua încercare: direct la întrebări, un set nou cu mai multe întrebări de tipul celor greșite
   if (reia) return intrebari(`🔁 ${l.titlu}`, genereazaReluare(l.id, reia.gresite || [], nivel), trimite, () => acasa(c), c, opt);
-  const ic = { romana: '📖', stiai: '💡' }[m.subject] || '🔢';
+  const ic = iconMaterie(m.subject);
+  const unitate = L?.unitate || m.unitati?.find((u) => u.lectii.some((x) => x.id === l.id))?.titlu || '';
   // 💡 „Știai că?”: întâi cele 5 curiozități, arătate și citite de Sclipi, apoi întrebările
   const stiai = m.subject === 'stiai' ? window.STIAI?.lectii?.[l.id] : null;
   if (stiai?.fapte?.length) return fapteLectie(c, l, stiai, { pagina, inapoi: () => acasa(c), gata: start });
   paginaCentrata(card(
     h('div', { class: 'f-intro' },
       h('div', { class: 'ic' }, ic),
-      h('p', { class: 'f-sub' }, L?.unitate || ''),
+      h('p', { class: 'f-sub' }, unitate),
       h('h1', {}, l.titlu),
       h('p', { class: 'f-sub' }, `10 întrebări · ai nevoie de ${PRAG} răspunsuri bune din 10 ca să deschizi lecția următoare`),
       nivel ? h('p', { class: 'f-sub' }, nivel === 'integral' ? '📚 După lecția Completă: întrebări simple și mai grele' : nivel === 'complet' ? '🚀 După lecția Aprofundată: întrebări simple și mai grele' : '🌱 După lecția De bază: întrebări simple') : null,
@@ -7031,6 +7045,7 @@ async function recapitulare(c) {
   if (!st.disponibila) return acasa(c, card(h('p', { class: 'f-centru' }, st.facuta_azi ? '🔁 Ai făcut recapitularea de azi. Ne vedem mâine!' : '🔁 Azi nu ai lecții de recapitulat.')));
   const J = window.Joc;
   const greseli = (st.greseli || []).filter((ex) => Array.isArray(ex.choices)).slice(0, 2).map((ex) => J.reia(ex));
+  await bancile(st.lectii);
   const set = genereaza(st.lectii, st.intrebari - greseli.length, Math.random, 'baza');
   greseli.forEach((ex, j) => set.splice(Math.min(2 + 2 * j, set.length), 0, ex)); // nu chiar prima
   intrebari('🔁 Recapitularea', set, trimite, () => acasa(c), c, { scrie: true, lauda: true });
@@ -7063,6 +7078,7 @@ async function sari(c, m, ui, u) {
   const body = { materie: m.subject, unitate: ui };
   const r = await pregateste(c, `/copii/${c.id}/sari`, { ...body, start: true });
   if (!r) return;
+  await bancile(r.lectii);
   pagina(card(h('div', { class: 'f-intro' },
     h('div', { class: 'ic' }, '⏩'),
     h('h1', {}, `Sari la „${u.titlu}”`),
@@ -7141,6 +7157,7 @@ async function fisa(c, f) {
   } catch (e) {
     return pagina(card(eroare(e.message)));
   }
+  await bancile([f.lesson]);
   const L = window.JOCURI_LECTII.gaseste(f.lesson);
   const lista = genereaza([f.lesson], 6, mulberry(f.id * 7919 + 13));
   pagina(card(h('div', { class: 'f-intro' },

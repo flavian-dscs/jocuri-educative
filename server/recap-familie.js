@@ -33,7 +33,7 @@ const INTREBARI = 6;
 const GRESELI = 2; // cel mult atâtea întrebări greșite recent, în set
 const PRAG_BINE = 0.6; // sub 60% la o lecție: revine mâine
 const BANUTI = 2;
-const LECTIE = /^[1-4]-(matematica|romana|stiai)-[a-z0-9-]{1,60}$/;
+const LECTIE = /^[1-4]-[a-z0-9-]{3,90}$/; // lecțiile drumului: din programă sau „Știai că?”
 
 const F = () => require('./familie');
 const zileIntre = (a, b) => Math.round((new Date(`${b}T12:00:00Z`) - new Date(`${a}T12:00:00Z`)) / 864e5);

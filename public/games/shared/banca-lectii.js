@@ -34,11 +34,17 @@
     return indexP;
   }
 
+  // o lecție din programă care nu e în catalogul jocurilor (drumul de acasă I–IV): o facem cunoscută motorului
+  function cunoscuta(id, d) {
+    const L = W.JOCURI_LECTII;
+    if (d && d.normal && L && L.inregistreaza) L.inregistreaza([{ id, grade: d.clasa, subject: d.materie, titlu: d.titlu, unitate: '' }]);
+  }
+
   function cereBanca(id) {
     if (banci.has(id)) return Promise.resolve(banci.get(id));
     if (DISC) {
       const d = DISC(id);
-      if (d) banci.set(id, d);
+      if (d) banci.set(id, d), cunoscuta(id, d);
       return Promise.resolve(d);
     }
     if (!inCurs.has(id)) {
@@ -47,7 +53,7 @@
         fetch(`/intrebari/${encodeURIComponent(id)}.json`)
           .then((r) => (r.ok ? r.json() : null))
           .then((d) => {
-            if (d && d.normal) banci.set(id, d);
+            if (d && d.normal) banci.set(id, d), cunoscuta(id, d);
             inCurs.delete(id);
             return d;
           })

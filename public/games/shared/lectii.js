@@ -107,6 +107,12 @@
 
   const lectii = [];
   const dupaId = new Map();
+  // lecțiile din programă (drumul de acasă, clasele I–IV): au doar banca mare de întrebări (public/intrebari/<id>.json);
+  // nu intră în `lectii` (jocurile și școala rămân pe catalogul de până acum), dar gaseste() le găsește
+  const programa = new Map();
+  function inregistreaza(lista) {
+    for (const x of lista || []) if (x && x.id && !dupaId.has(x.id) && !programa.has(x.id)) programa.set(x.id, { ...x, doarBanca: true });
+  }
 
   function adauga(subject, grade, unitate, lista) {
     for (const [slug, titlu, continut] of lista) {
@@ -265,6 +271,13 @@
   function exercitiuDin(l, rng = Math.random, recap = false, avans = false) {
     const materie = MATERIE_JOC[l.subject] || l.subject;
     let ex;
+    // lecție din programă: doar din banca ei (adusă înainte cu JOCURI_BANCA_LECTII.pregateste); null dacă nu e încă aici
+    if (l.doarBanca) {
+      const BL0 = window.JOCURI_BANCA_LECTII;
+      const b = BL0 ? BL0.exercitiu(l.id, recap ? 'usor' : avans ? 'greu' : 'normal', rng, materie, l.titlu) : null;
+      if (b) b.lectie = l.id;
+      return b;
+    }
     // banca mare a lecției din programă (public/intrebari/), când e adusă: jumătate din întrebări
     const BL = window.JOCURI_BANCA_LECTII;
     if (BL && !l.gen && rng() < 0.5) {
@@ -323,7 +336,8 @@
     marime,
     sablon,
     util: u,
-    gaseste: (id) => dupaId.get(id),
+    gaseste: (id) => dupaId.get(id) || programa.get(id),
+    inregistreaza,
     pentru: (grade, subject) => lectii.filter((l) => l.grade === grade && (!subject || l.subject === subject)),
     exercitiu: exercitiuDin,
     materieJoc: (s) => MATERIE_JOC[s] || s,

@@ -93,7 +93,8 @@ function albumClasa(s, grade, terminate = animateTerminate(s.id)) {
   const pagini = d.materii.map((m) => ({
     subject: m.subject, nume: m.subject === 'stiai' ? '💡 Colecția curioșilor' : m.nume,
     abtibilduri: m.unitati.flatMap((u) => u.lectii).map((l) => {
-      const a = l.animata?.id ? null : LA.dupaCatalog(l.id); // lecția animată legată de lecția din drum: același abțibild
+      // lecția animată legată de lecția din drum: același abțibild (I–IV: cea din programă; altfel legătura `catalog`)
+      const a = l.programa ? l.animata : l.animata?.id ? null : LA.dupaCatalog(l.id);
       return { id: l.id, titlu: l.titlu, icon: iconLectie(l, m.subject), anim: a?.id, are: !!l.parcursa || (!!a && terminate.has(a.id)) };
     }),
   }));
