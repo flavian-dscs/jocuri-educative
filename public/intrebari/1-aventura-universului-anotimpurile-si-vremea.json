@@ -1,0 +1,1650 @@
+{
+ "id": "1-aventura-universului-anotimpurile-si-vremea",
+ "titlu": "Anotimpurile și vremea: cum se adaptează plantele și animalele",
+ "clasa": 1,
+ "materie": "aventura-universului",
+ "usor": [
+  [
+   "Câte anotimpuri are anul?",
+   "patru",
+   [
+    "două",
+    "șase",
+    "douăsprezece"
+   ],
+   "Primăvara, vara, toamna, iarna."
+  ],
+  [
+   "Iarna, ziua este...",
+   "scurtă",
+   [
+    "lungă",
+    "cât un an",
+    "cât o săptămână"
+   ],
+   "Iarna ziua e scurtă.",
+   "❄️"
+  ],
+  [
+   "Vara, Soarele urcă...",
+   "sus pe cer",
+   [
+    "sub pământ",
+    "jos de tot",
+    "în spatele Lunii"
+   ],
+   "Vara Soarele e sus.",
+   "☀️"
+  ],
+  [
+   "Ce animal doarme aproape toată iarna?",
+   "ursul",
+   [
+    "vrabia",
+    "veverița",
+    "vulpea"
+   ],
+   "Ursul doarme în bârlog.",
+   "🐻"
+  ],
+  [
+   "Toamna, multor copaci...",
+   "le cad frunzele",
+   [
+    "le cresc flori noi",
+    "le cresc fructe noi",
+    "le cad rădăcinile"
+   ],
+   "Toamna frunzele cad.",
+   "🍂"
+  ],
+  [
+   "Primăvara, berzele...",
+   "se întorc din țările calde",
+   [
+    "pleacă la Polul Nord",
+    "dorm în bârlog",
+    "se ascund sub zăpadă"
+   ],
+   "Berzele vin primăvara."
+  ],
+  [
+   "O plantă de lângă fereastră se apleacă spre...",
+   "lumină",
+   [
+    "perete",
+    "podea",
+    "ușă"
+   ],
+   "Plantele caută lumina.",
+   "🪴"
+  ],
+  [
+   "Cerul e acoperit și cad picături de apă. Ce vreme este?",
+   "plouă",
+   [
+    "ninge",
+    "e senin",
+    "e caniculă"
+   ],
+   "Picăturile sunt ploaie.",
+   "🌧️"
+  ],
+  [
+   "Iarna, multe animale au blana...",
+   "mai deasă",
+   [
+    "mai subțire",
+    "albastră",
+    "udă mereu"
+   ],
+   "Blana deasă le ține de cald."
+  ],
+  [
+   "Afară cad fulgi albi și reci. Ce vreme este?",
+   "ninge",
+   [
+    "plouă",
+    "e soare",
+    "bate un vânt cald"
+   ],
+   "Fulgii sunt zăpadă.",
+   "❄️"
+  ],
+  [
+   "Ce face veverița toamna?",
+   "strânge hrană pentru iarnă",
+   [
+    "pleacă în țările calde",
+    "își pierde blana",
+    "doarme în apă"
+   ],
+   "Strânge alune și ghinde.",
+   "🐿️"
+  ],
+  [
+   "Unde pleacă berzele toamna?",
+   "în țările calde",
+   [
+    "în bârlog",
+    "sub zăpadă",
+    "pe vârful muntelui"
+   ],
+   "Berzele sunt păsări călătoare."
+  ],
+  [
+   "Ce desenezi în calendarul naturii într-o zi cu ploaie?",
+   "o picătură de ploaie",
+   [
+    "un soare",
+    "un fulg de nea",
+    "o floare"
+   ],
+   "Ploaia = picătură.",
+   "💧"
+  ],
+  [
+   "Ce desenezi într-o zi cu soare?",
+   "un soare",
+   [
+    "un fulg",
+    "o picătură",
+    "un nor negru"
+   ],
+   "Desenăm vremea zilei.",
+   "☀️"
+  ],
+  [
+   "Ce desenezi într-o zi cu ninsoare?",
+   "un fulg",
+   [
+    "un soare",
+    "o frunză verde",
+    "o picătură"
+   ],
+   "Ninsoarea = fulg.",
+   "❄️"
+  ],
+  [
+   "Care este primul anotimp după iarnă?",
+   "primăvara",
+   [
+    "vara",
+    "toamna",
+    "tot iarna"
+   ],
+   "Iarna, apoi primăvara.",
+   "🌷"
+  ],
+  [
+   "Ce anotimp vine după vară?",
+   "toamna",
+   [
+    "iarna",
+    "primăvara",
+    "tot vara"
+   ],
+   "Vara, apoi toamna.",
+   "🍂"
+  ],
+  [
+   "Ce anotimp vine după toamnă?",
+   "iarna",
+   [
+    "vara",
+    "primăvara",
+    "tot toamna"
+   ],
+   "Toamna, apoi iarna.",
+   "⛄"
+  ],
+  [
+   "Ce anotimp vine după primăvară?",
+   "vara",
+   [
+    "iarna",
+    "toamna",
+    "tot primăvara"
+   ],
+   "Primăvara, apoi vara.",
+   "🌞"
+  ],
+  [
+   "În ce anotimp e cel mai cald?",
+   "vara",
+   [
+    "iarna",
+    "toamna târziu",
+    "primăvara devreme"
+   ],
+   "Vara e cald.",
+   "☀️"
+  ],
+  [
+   "În ce anotimp e cel mai frig?",
+   "iarna",
+   [
+    "vara",
+    "primăvara",
+    "toamna devreme"
+   ],
+   "Iarna e frig.",
+   "❄️"
+  ],
+  [
+   "Vara, ziua este...",
+   "lungă",
+   [
+    "scurtă",
+    "cât o oră",
+    "mai scurtă ca noaptea"
+   ],
+   "Vara ziua e lungă."
+  ],
+  [
+   "Iarna, Soarele stă...",
+   "jos pe cer",
+   [
+    "sus de tot",
+    "sub pământ mereu",
+    "în mijlocul cerului la prânz, foarte sus"
+   ],
+   "Iarna Soarele e jos."
+  ],
+  [
+   "Cât ține un anotimp?",
+   "trei luni",
+   [
+    "o zi",
+    "o săptămână",
+    "un an întreg"
+   ],
+   "Fiecare anotimp are trei luni."
+  ],
+  [
+   "Ce ne spune vremea?",
+   "cum e afară azi",
+   [
+    "ce mâncăm azi",
+    "cât e ceasul",
+    "ce zi e mâine"
+   ],
+   "Vremea: soare, nori, ploaie, vânt."
+  ],
+  [
+   "Se poate schimba vremea de dimineață până seara?",
+   "da",
+   [
+    "nu"
+   ],
+   "Vremea se schimbă des."
+  ],
+  [
+   "Unde doarme ursul iarna?",
+   "în bârlog",
+   [
+    "în cuib",
+    "în apă",
+    "pe creanga copacului"
+   ],
+   "Bârlogul e casa ursului.",
+   "🐻"
+  ],
+  [
+   "Ce strânge veverița?",
+   "alune și ghinde",
+   [
+    "pietre și nisip",
+    "frunze uscate doar",
+    "zăpadă"
+   ],
+   "Pentru iarnă.",
+   "🌰"
+  ],
+  [
+   "Rândunelele pleacă toamna în...",
+   "țările calde",
+   [
+    "munți înzăpeziți",
+    "bârloguri",
+    "peșteri reci"
+   ],
+   "Sunt păsări călătoare."
+  ],
+  [
+   "Când se întorc rândunelele?",
+   "primăvara",
+   [
+    "iarna",
+    "toamna",
+    "la miezul nopții"
+   ],
+   "Primăvara se întorc."
+  ],
+  [
+   "Ce cade din copaci toamna?",
+   "frunzele",
+   [
+    "zăpada",
+    "florile de primăvară",
+    "cuiburile"
+   ],
+   "Frunzele cad toamna.",
+   "🍂"
+  ],
+  [
+   "Ce vreme e când bate tare aerul?",
+   "e vânt",
+   [
+    "e senin și liniștit",
+    "ninge",
+    "e ceață deasă"
+   ],
+   "Vântul e aer în mișcare.",
+   "💨"
+  ],
+  [
+   "Ce vreme e când cerul e albastru, fără nori?",
+   "senin",
+   [
+    "ploios",
+    "înnorat",
+    "cu ninsoare"
+   ],
+   "Cer senin.",
+   "☀️"
+  ],
+  [
+   "Ce vreme e când cerul e plin de nori gri?",
+   "înnorat",
+   [
+    "senin",
+    "cald și uscat",
+    "cu soare"
+   ],
+   "Norii acoperă cerul.",
+   "☁️"
+  ],
+  [
+   "De ce e cald vara?",
+   "Soarele e sus pe cer și ziua e lungă",
+   [
+    "Soarele crește vara",
+    "vântul e mereu cald",
+    "Pământul e mai aproape de Lună"
+   ],
+   "Razele încălzesc mult."
+  ],
+  [
+   "De ce e frig iarna?",
+   "Soarele e jos și ziua e scurtă",
+   [
+    "Soarele se stinge iarna",
+    "zăpada face frig singură",
+    "Luna e mai mare"
+   ],
+   "Pământul primește mai puțină căldură."
+  ],
+  [
+   "Cât durează un drum al Pământului în jurul Soarelui?",
+   "un an",
+   [
+    "o zi",
+    "o lună",
+    "o oră"
+   ],
+   "Un înconjur = un an."
+  ],
+  [
+   "Ce caută plantele?",
+   "lumina",
+   [
+    "întunericul",
+    "zgomotul",
+    "frigul"
+   ],
+   "Plantele se apleacă spre lumină."
+  ],
+  [
+   "Ce notăm în calendarul naturii?",
+   "vremea zilei",
+   [
+    "numele colegilor",
+    "mâncarea de prânz",
+    "jucăriile"
+   ],
+   "Desenăm vremea în fiecare zi."
+  ],
+  [
+   "Ce mai putem nota în calendarul naturii?",
+   "frunze căzute sau muguri",
+   [
+    "filmele văzute",
+    "jocurile de pe telefon",
+    "hainele noi"
+   ],
+   "Ce vedem în natură."
+  ],
+  [
+   "Câte zile cu soare număr la sfârșit?",
+   "câte au fost în săptămână",
+   [
+    "mereu 100",
+    "niciuna, niciodată",
+    "câte nopți au fost"
+   ],
+   "Numărăm zilele cu soare."
+  ],
+  [
+   "Primăvara apar pe crengi...",
+   "muguri",
+   [
+    "fulgi",
+    "frunze uscate",
+    "țurțuri"
+   ],
+   "Primăvara copacii înmuguresc.",
+   "🌱"
+  ],
+  [
+   "Barza e o pasăre...",
+   "călătoare",
+   [
+    "care doarme iarna",
+    "de noapte",
+    "care trăiește în apă"
+   ],
+   "Pleacă toamna, vine primăvara."
+  ],
+  [
+   "Ce face ursul iarna?",
+   "doarme",
+   [
+    "zboară în țările calde",
+    "înoată",
+    "strânge ghinde în cuib"
+   ],
+   "Ursul doarme în bârlog."
+  ],
+  [
+   "Ce anotimp aduce zăpadă?",
+   "iarna",
+   [
+    "vara",
+    "primăvara târzie",
+    "nici unul"
+   ],
+   "Iarna ninge.",
+   "⛄"
+  ],
+  [
+   "Ce anotimp aduce flori noi?",
+   "primăvara",
+   [
+    "iarna",
+    "toamna târziu",
+    "niciunul"
+   ],
+   "Primăvara înfloresc florile.",
+   "🌷"
+  ],
+  [
+   "Ce anotimp e al vacanței mari?",
+   "vara",
+   [
+    "iarna",
+    "toamna",
+    "primăvara devreme"
+   ],
+   "Vara e vacanța mare."
+  ],
+  [
+   "Ce iubește copilul iarna?",
+   "zăpada",
+   [
+    "căldura mare",
+    "frunzele verzi",
+    "scăldatul la râu"
+   ],
+   "Iarna are zăpadă."
+  ],
+  [
+   "Pământul e puțin înclinat?",
+   "da",
+   [
+    "nu"
+   ],
+   "De aceea avem anotimpuri."
+  ],
+  [
+   "Ce vreme e când vezi fulger și auzi tunet?",
+   "furtună",
+   [
+    "senin",
+    "ninsoare liniștită",
+    "ceață"
+   ],
+   "Fulgerul și tunetul vin cu furtuna.",
+   "⛈️"
+  ],
+  [
+   "Ce ne ține de cald iarna, la oameni?",
+   "haine groase",
+   [
+    "haine subțiri de vară",
+    "sandale",
+    "costum de baie"
+   ],
+   "Iarna ne îmbrăcăm gros.",
+   "🧥"
+  ],
+  [
+   "Ce purtăm vara, când e cald?",
+   "haine subțiri",
+   [
+    "căciulă de lână",
+    "fular gros",
+    "mănuși"
+   ],
+   "Vara e cald.",
+   "👕"
+  ],
+  [
+   "Ce face omul de zăpadă vara?",
+   "se topește",
+   [
+    "crește",
+    "înflorește",
+    "doarme"
+   ],
+   "Căldura topește zăpada.",
+   "⛄"
+  ],
+  [
+   "Ce avem nevoie când plouă?",
+   "umbrela",
+   [
+    "ochelarii de soare",
+    "sania",
+    "mănușile de plajă"
+   ],
+   "Umbrela ne ferește de ploaie.",
+   "☂️"
+  ],
+  [
+   "Iarna e frig pentru că Soarele e...",
+   "jos pe cer",
+   [
+    "mai aproape de noi",
+    "mai mare",
+    "sus de tot"
+   ],
+   "Razele încălzesc mai puțin."
+  ]
+ ],
+ "normal": [
+  [
+   "Care e ordinea anotimpurilor?",
+   "primăvara, vara, toamna, iarna",
+   [
+    "vara, iarna, toamna, primăvara",
+    "iarna, vara, primăvara, toamna",
+    "toamna, primăvara, vara, iarna"
+   ],
+   "Anotimpurile vin mereu în această ordine."
+  ],
+  [
+   "Ce lipsește: primăvara, vara, ..., iarna?",
+   "toamna",
+   [
+    "primăvara",
+    "vara",
+    "anul"
+   ],
+   "Toamna e între vară și iarnă."
+  ],
+  [
+   "Ce lipsește: toamna, iarna, ..., vara?",
+   "primăvara",
+   [
+    "toamna",
+    "vara",
+    "noaptea"
+   ],
+   "După iarnă vine primăvara."
+  ],
+  [
+   "Ce e diferit între vreme și anotimp?",
+   "cât timp țin",
+   [
+    "culoarea cerului",
+    "numele lor e la fel",
+    "sunt exact același lucru, deloc diferite"
+   ],
+   "Vremea se schimbă repede, anotimpul ține trei luni."
+  ],
+  [
+   "Ce face Soarele vara, ca să fie cald?",
+   "urcă sus pe cer",
+   [
+    "stă jos pe cer",
+    "se ascunde mereu",
+    "se apropie de Lună"
+   ],
+   "Razele încălzesc mult pământul."
+  ],
+  [
+   "De ce ziua lungă face vara caldă?",
+   "Soarele încălzește mai mult timp",
+   [
+    "noaptea e mai caldă decât ziua",
+    "Luna încălzește pământul vara",
+    "vântul aduce căldură de la stele"
+   ],
+   "Mai multe ore de soare."
+  ],
+  [
+   "De ce pământul primește mai puțină căldură iarna?",
+   "Soarele e jos, ziua e scurtă",
+   [
+    "Soarele se stinge în fiecare iarnă",
+    "norii sunt reci mereu",
+    "zăpada fură căldura Soarelui"
+   ],
+   "De aceea e frig."
+  ],
+  [
+   "Ce face Pământul în timp de un an?",
+   "înconjoară Soarele",
+   [
+    "o singură rotire, pe loc",
+    "un drum întreg în jurul Lunii",
+    "nimic, stă pe loc tot anul"
+   ],
+   "Un înconjur al Soarelui = un an."
+  ],
+  [
+   "De ce avem anotimpuri?",
+   "Pământul e înclinat",
+   [
+    "Soarele se mută dintr-un loc în altul",
+    "Luna schimbă vremea pe Pământ",
+    "norii aduc anotimpurile"
+   ],
+   "Înclinarea schimbă căldura primită în timpul anului."
+  ],
+  [
+   "Ce păsări pleacă toamna?",
+   "berzele",
+   [
+    "vrăbiile și ciorile din oraș",
+    "porumbeii din parc",
+    "găinile din curte"
+   ],
+   "Berzele și rândunelele sunt păsări călătoare."
+  ],
+  [
+   "Ce face ursul ca să treacă iarna?",
+   "doarme în bârlog",
+   [
+    "zboară în țările calde",
+    "strânge alune în cuib",
+    "înoată în râu"
+   ],
+   "Doarme aproape toată iarna."
+  ],
+  [
+   "Ce face veverița ca să treacă iarna?",
+   "strânge alune",
+   [
+    "pleacă în țările calde cu berzele",
+    "doarme în apă, sub gheață",
+    "își pierde blana toată"
+   ],
+   "Strânge alune și ghinde."
+  ],
+  [
+   "Ce face blana animalelor iarna?",
+   "se îngroașă",
+   [
+    "cade toată",
+    "se face subțire",
+    "devine albastră"
+   ],
+   "Blana deasă ține de cald."
+  ],
+  [
+   "Ce fac mulți copaci toamna?",
+   "își pierd frunzele",
+   [
+    "fac flori noi, colorate",
+    "cresc fructe noi pe crengi",
+    "se mută la soare"
+   ],
+   "Frunzele cad toamna."
+  ],
+  [
+   "Care nu se potrivește: soare, ploaie, ninsoare, primăvară?",
+   "primăvara",
+   [
+    "soarele",
+    "ploaia",
+    "ninsoarea"
+   ],
+   "Primăvara e anotimp, nu vreme."
+  ],
+  [
+   "Care nu se potrivește: barză, rândunică, urs?",
+   "ursul",
+   [
+    "barza",
+    "rândunica",
+    "cocorul"
+   ],
+   "Ursul nu e pasăre călătoare."
+  ],
+  [
+   "Care nu se potrivește: vară, iarnă, toamnă, vânt?",
+   "vântul",
+   [
+    "vara",
+    "iarna",
+    "toamna"
+   ],
+   "Vântul e vreme."
+  ],
+  [
+   "Ce greșește Ana: „Iarna, Soarele e sus pe cer”?",
+   "iarna Soarele e jos",
+   [
+    "iarna nu e Soare",
+    "Soarele e sub pământ",
+    "nu greșește"
+   ],
+   "Vara e sus, iarna e jos."
+  ],
+  [
+   "Ce greșește Radu: „Ursul pleacă iarna în țările calde”?",
+   "ursul doarme",
+   [
+    "ursul zboară, nu pleacă",
+    "ursul înoată la mare",
+    "nu greșește deloc"
+   ],
+   "Ursul doarme în bârlog."
+  ],
+  [
+   "Ce greșește Ioana: „Un anotimp ține o săptămână”?",
+   "ține trei luni",
+   [
+    "ține o singură zi",
+    "ține un an întreg",
+    "nu greșește deloc"
+   ],
+   "Un anotimp ține trei luni."
+  ],
+  [
+   "Ce greșește Mihai: „Vremea e la fel tot anul”?",
+   "vremea se schimbă",
+   [
+    "vremea nu există deloc",
+    "e mereu ploaie",
+    "nu greșește, are dreptate"
+   ],
+   "Vremea se schimbă de la o zi la alta."
+  ],
+  [
+   "Ce face planta pusă lângă fereastră?",
+   "își apleacă frunzele spre lumină",
+   [
+    "își apleacă frunzele spre perete",
+    "se ascunde în ghiveci",
+    "își închide rădăcinile"
+   ],
+   "Plantele caută lumina."
+  ],
+  [
+   "Ce desenezi luni, dacă a nins?",
+   "un fulg",
+   [
+    "un soare",
+    "o frunză verde",
+    "un curcubeu"
+   ],
+   "Ninsoarea = fulg."
+  ],
+  [
+   "Ce desenezi marți, dacă a fost soare?",
+   "un soare",
+   [
+    "un fulg",
+    "o picătură",
+    "un fulger"
+   ],
+   "Soare = soare desenat."
+  ],
+  [
+   "Câte zile cu soare au fost: luni soare, marți ploaie, miercuri soare?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Luni și miercuri."
+  ],
+  [
+   "Ai desenat 3 sori și 2 picături. Câte zile ai notat?",
+   "5",
+   [
+    "3",
+    "2",
+    "6"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Ai desenat 4 nori și 3 sori. Câte zile cu soare?",
+   "3",
+   [
+    "4",
+    "7",
+    "1"
+   ],
+   "Am desenat 3 sori."
+  ],
+  [
+   "Ce vreme e mai des iarna?",
+   "ninsoare",
+   [
+    "caniculă și căldură mare",
+    "furtuni calde de vară",
+    "soare fierbinte la plajă"
+   ],
+   "Iarna e frig și ninge."
+  ],
+  [
+   "Ce vreme e mai des vara?",
+   "soare și căldură",
+   [
+    "ninsoare și viscol mare",
+    "gheață pe drum",
+    "țurțuri la streașină"
+   ],
+   "Vara e cald."
+  ],
+  [
+   "Ce semne ale toamnei poți nota?",
+   "frunze căzute",
+   [
+    "ghiocei și muguri noi",
+    "zăpadă și țurțuri",
+    "cireșe coapte în copac"
+   ],
+   "Și păsări care pleacă."
+  ],
+  [
+   "Ce semne ale primăverii poți nota?",
+   "muguri",
+   [
+    "frunze căzute pe alee",
+    "zăpadă mare în curte",
+    "urși care se culcă în bârlog"
+   ],
+   "Muguri, ghiocei, păsări care se întorc."
+  ],
+  [
+   "Ce anotimp e când pleacă berzele?",
+   "toamna",
+   [
+    "primăvara",
+    "vara devreme",
+    "iarna târziu"
+   ],
+   "Berzele pleacă toamna."
+  ],
+  [
+   "Ce anotimp e când se întorc berzele?",
+   "primăvara",
+   [
+    "toamna",
+    "iarna",
+    "vara târziu"
+   ],
+   "Berzele vin primăvara."
+  ],
+  [
+   "Ce anotimp e când veverița strânge ghinde?",
+   "toamna",
+   [
+    "primăvara",
+    "vara",
+    "iarna târziu"
+   ],
+   "Toamna strânge hrană."
+  ],
+  [
+   "Ce animale se adaptează la frig cu blana mai deasă?",
+   "vulpea, ursul",
+   [
+    "peștii din acvariu",
+    "fluturii colorați",
+    "broaștele din baltă"
+   ],
+   "Multe mamifere au blana mai deasă iarna."
+  ],
+  [
+   "Ce simt plantele și animalele?",
+   "anotimpurile",
+   [
+    "numele copiilor din clasă",
+    "ora de la ceasul din casă",
+    "muzica de la radio"
+   ],
+   "Ele reacționează la schimbarea anotimpurilor."
+  ],
+  [
+   "De ce strânge veverița hrană?",
+   "iarna găsește greu hrană",
+   [
+    "îi place să joace fotbal",
+    "vrea să o vândă",
+    "o aruncă primăvara"
+   ],
+   "Hrana de rezervă o ajută iarna."
+  ],
+  [
+   "De ce pleacă berzele toamna?",
+   "iarna nu au hrană",
+   [
+    "nu le plac copiii din sat",
+    "caută zăpadă și gheață",
+    "vor să doarmă în bârlog"
+   ],
+   "Și le-ar fi frig."
+  ],
+  [
+   "De ce doarme ursul iarna?",
+   "e frig, hrana e puțină",
+   [
+    "îi e frică de zăpadă",
+    "nu are blană deloc",
+    "e prea cald în pădure"
+   ],
+   "Doarme ca să treacă iarna."
+  ],
+  [
+   "Ce anotimp are ziua cea mai lungă?",
+   "vara",
+   [
+    "iarna",
+    "toamna",
+    "primăvara devreme"
+   ],
+   "Vara zilele sunt lungi."
+  ],
+  [
+   "Ce anotimp are ziua cea mai scurtă?",
+   "iarna",
+   [
+    "vara",
+    "primăvara",
+    "toamna devreme"
+   ],
+   "Iarna zilele sunt scurte."
+  ],
+  [
+   "Cum e Soarele la prânz vara față de iarnă?",
+   "mai sus",
+   [
+    "mai jos",
+    "la fel",
+    "nu se vede"
+   ],
+   "Vara urcă sus pe cer."
+  ],
+  [
+   "Ce faci dacă în calendar vezi multe picături?",
+   "a plouat des",
+   [
+    "a nins des",
+    "a fost mult soare",
+    "a fost vânt"
+   ],
+   "Picătura = ploaie."
+  ],
+  [
+   "Ce anotimp e acum dacă e frig, ninge și copacii nu au frunze?",
+   "iarna",
+   [
+    "vara",
+    "primăvara",
+    "toamna devreme"
+   ],
+   "Semnele iernii."
+  ],
+  [
+   "Ce anotimp e dacă e cald, copacii sunt verzi și e vacanța mare?",
+   "vara",
+   [
+    "iarna",
+    "toamna târziu",
+    "primăvara devreme"
+   ],
+   "Semnele verii."
+  ],
+  [
+   "Ce anotimp e dacă frunzele se îngălbenesc și cad?",
+   "toamna",
+   [
+    "primăvara",
+    "vara",
+    "iarna"
+   ],
+   "Semnele toamnei."
+  ],
+  [
+   "Ce anotimp e dacă apar ghioceii și mugurii?",
+   "primăvara",
+   [
+    "toamna",
+    "iarna adâncă",
+    "vara"
+   ],
+   "Semnele primăverii.",
+   "🌱"
+  ],
+  [
+   "Ce reacție are planta la lumină?",
+   "crește spre ea",
+   [
+    "fuge de ea",
+    "se usucă imediat",
+    "își închide frunzele mereu"
+   ],
+   "Plantele caută lumina."
+  ],
+  [
+   "Ce e un „calendar al naturii”?",
+   "desene zilnice cu vremea",
+   [
+    "un calendar cu zile de naștere",
+    "o carte cu rețete de bucate",
+    "un orar de școală cu ore"
+   ],
+   "Notăm vremea și ce vedem."
+  ],
+  [
+   "Ce urmează după un an întreg?",
+   "un nou an",
+   [
+    "o singură noapte lungă",
+    "doar iarnă, pentru totdeauna",
+    "nimic, timpul se oprește"
+   ],
+   "Anotimpurile se repetă."
+  ],
+  [
+   "Ce fel de vreme poate fi primăvara?",
+   "de mai multe feluri",
+   [
+    "doar caniculă, ca vara",
+    "doar viscol, ca iarna",
+    "mereu aceeași, toată primăvara"
+   ],
+   "Soare, ploaie, chiar și ninsoare."
+  ],
+  [
+   "Cum se numesc păsările care pleacă și se întorc?",
+   "păsări călătoare",
+   [
+    "păsări de noapte",
+    "păsări de curte",
+    "păsări de apă"
+   ],
+   "Ex.: barza, rândunica."
+  ],
+  [
+   "Ce se întâmplă cu mugurii primăvara?",
+   "se deschid",
+   [
+    "cad pe jos, uscați",
+    "îngheață și se sparg",
+    "se transformă în zăpadă"
+   ],
+   "Din muguri ies frunze și flori."
+  ]
+ ],
+ "greu": [
+  [
+   "Andrei vrea să explice de ce e cald vara. Ce spune?",
+   "Soarele e sus, ziua e lungă",
+   [
+    "Soarele e mult mai mare vara",
+    "Luna încălzește pământul vara",
+    "vântul cald vine direct de la Soare"
+   ],
+   "Două motive: Soare sus, zi lungă."
+  ],
+  [
+   "Maria vrea să explice de ce e frig iarna. Ce spune?",
+   "Soarele e jos, ziua e scurtă",
+   [
+    "Soarele se stinge în fiecare iarnă",
+    "zăpada singură face frigul",
+    "Soarele pleacă la alt Pământ"
+   ],
+   "Pământul primește puțină căldură."
+  ],
+  [
+   "Ce e greșit: „Iarna e frig pentru că Soarele se stinge”?",
+   "motivul",
+   [
+    "cuvântul „iarna”",
+    "cuvântul „frig”",
+    "nimic, e corect"
+   ],
+   "Soarele nu se stinge; stă jos pe cer."
+  ],
+  [
+   "Ce e greșit: „Ursul pleacă toamna cu berzele”?",
+   "ursul nu pleacă",
+   [
+    "berzele nu pleacă toamna",
+    "ursul nu există în pădure",
+    "nu e nimic greșit"
+   ],
+   "Ursul doarme în bârlog."
+  ],
+  [
+   "Ce e greșit: „Vremea și anotimpul sunt același lucru”?",
+   "sunt diferite",
+   [
+    "vremea ține un an întreg",
+    "anotimpul ține o singură zi",
+    "nu e nimic greșit"
+   ],
+   "Vremea e azi, anotimpul ține trei luni."
+  ],
+  [
+   "Ce e adevărat?",
+   "un an e un drum în jurul Soarelui",
+   [
+    "Pământul înconjoară Soarele într-o zi",
+    "Soarele se rotește în jurul Lunii",
+    "anotimpurile țin câte o săptămână"
+   ],
+   "Un înconjur = un an."
+  ],
+  [
+   "Ce e fals?",
+   "iarna zilele sunt mai lungi",
+   [
+    "vara Soarele e sus pe cer",
+    "anul are patru anotimpuri",
+    "veverița strânge hrană toamna"
+   ],
+   "Iarna zilele sunt scurte."
+  ],
+  [
+   "Ce nu e adevărat?",
+   "barza doarme iarna în bârlog",
+   [
+    "ursul doarme iarna",
+    "barza pleacă toamna",
+    "rândunica se întoarce primăvara"
+   ],
+   "Barza pleacă în țările calde."
+  ],
+  [
+   "Care grupă are doar semne de toamnă?",
+   "frunze căzute, ghinde",
+   [
+    "ghiocei, muguri, berze care vin",
+    "zăpadă, țurțuri și sănii",
+    "cireșe, căpșuni și scăldat"
+   ],
+   "Și berze care pleacă."
+  ],
+  [
+   "Care grupă are doar semne de primăvară?",
+   "muguri, ghiocei",
+   [
+    "frunze căzute, ghinde și frig",
+    "zăpadă, viscol, urs în bârlog",
+    "caniculă, vacanță și plajă"
+   ],
+   "Și berze care vin."
+  ],
+  [
+   "Care grupă are doar tipuri de vreme?",
+   "soare, ploaie, vânt",
+   [
+    "vară, ploaie, iarnă",
+    "toamnă, soare, ninsoare",
+    "primăvară, vară, toamnă"
+   ],
+   "Vremea arată cum e afară azi."
+  ],
+  [
+   "Ce ar face o veveriță care nu strânge hrană toamna?",
+   "ar flămânzi iarna",
+   [
+    "ar dormi mai bine toată iarna",
+    "ar zbura în țările calde",
+    "ar avea mai multă hrană decât altele"
+   ],
+   "Iarna hrana e puțină."
+  ],
+  [
+   "Ce s-ar întâmpla cu o barză care ar rămâne iarna?",
+   "ar găsi greu hrană",
+   [
+    "ar dormi fericită în bârlog",
+    "ar strânge ghinde ca veverița",
+    "ar înflori primăvara"
+   ],
+   "Și i-ar fi frig."
+  ],
+  [
+   "Planta e pusă departe de geam. Ce va face?",
+   "se va apleca spre geam",
+   [
+    "se va apleca spre peretele din spate",
+    "va fugi singură din ghiveci",
+    "va crește în jos, spre pământ"
+   ],
+   "Plantele caută lumina."
+  ],
+  [
+   "Copilul a desenat într-o săptămână 4 sori, 2 nori și 1 picătură. Câte zile cu soare?",
+   "4",
+   [
+    "2",
+    "1",
+    "7"
+   ],
+   "Am numărat sorii."
+  ],
+  [
+   "Câte zile a desenat în total copilul cu 4 sori, 2 nori, 1 picătură?",
+   "7",
+   [
+    "6",
+    "4",
+    "8"
+   ],
+   "4 + 2 + 1 = 7."
+  ],
+  [
+   "Câte zile fără soare au fost dacă săptămâna are 7 zile și 5 au fost cu soare?",
+   "2",
+   [
+    "5",
+    "3",
+    "12"
+   ],
+   "7 − 5 = 2."
+  ],
+  [
+   "Ana notează 3 zile cu ninsoare și 4 cu soare. Ce anotimp e mai probabil?",
+   "iarna",
+   [
+    "vara",
+    "toamna devreme",
+    "primăvara târziu"
+   ],
+   "Ninsoarea vine iarna."
+  ],
+  [
+   "Câte luni au toate cele patru anotimpuri împreună?",
+   "12",
+   [
+    "4",
+    "3",
+    "10"
+   ],
+   "4 anotimpuri × 3 luni = 12 luni."
+  ],
+  [
+   "Câte luni țin împreună vara și iarna?",
+   "6",
+   [
+    "3",
+    "4",
+    "12"
+   ],
+   "3 + 3 = 6."
+  ],
+  [
+   "Ce anotimp e la trei luni după iarnă?",
+   "primăvara",
+   [
+    "vara",
+    "toamna",
+    "tot iarna"
+   ],
+   "După iarnă, primăvara."
+  ],
+  [
+   "Ce anotimp e la șase luni după vară?",
+   "iarna",
+   [
+    "primăvara",
+    "toamna",
+    "tot vara"
+   ],
+   "Vara, toamna, iarna."
+  ],
+  [
+   "Ce ai nota în calendarul naturii în octombrie?",
+   "frunze galbene",
+   [
+    "ghiocei și muguri noi",
+    "cireșe coapte în pom",
+    "sănii pe zăpadă mare"
+   ],
+   "Octombrie e toamna."
+  ],
+  [
+   "Ce ai nota în calendar în aprilie?",
+   "muguri",
+   [
+    "frunze căzute și uscate",
+    "zăpadă mare și viscol",
+    "castane căzute pe alee"
+   ],
+   "Aprilie e primăvara."
+  ],
+  [
+   "De ce Soarele de vară încălzește mai mult?",
+   "vine de sus, mai mult timp",
+   [
+    "e mai aproape de Lună vara",
+    "are mai multe raze roșii",
+    "bate vântul cald de la el"
+   ],
+   "Soarele e sus și ziua e lungă."
+  ],
+  [
+   "Ce legătură e între înclinarea Pământului și anotimpuri?",
+   "înclinarea aduce anotimpurile",
+   [
+    "nu e nicio legătură între ele",
+    "înclinarea face doar zi și noapte",
+    "înclinarea aduce doar ploaia"
+   ],
+   "Înclinarea schimbă căldura primită."
+  ],
+  [
+   "Ce diferență e între rotirea Pământului și drumul în jurul Soarelui?",
+   "o zi față de un an",
+   [
+    "rotirea face anul, drumul face ziua",
+    "sunt exact același lucru",
+    "rotirea face anotimpurile"
+   ],
+   "Rotirea = zi; drumul = an."
+  ],
+  [
+   "De ce animalele au blană mai deasă iarna?",
+   "ca să le țină de cald",
+   [
+    "ca să fie mai frumoase",
+    "ca să înoate mai bine",
+    "ca să zboare"
+   ],
+   "Blana deasă păstrează căldura."
+  ],
+  [
+   "Ce adaptare are ursul pentru iarnă?",
+   "somnul lung în bârlog",
+   [
+    "zborul spre țările calde",
+    "penele",
+    "solzii"
+   ],
+   "Doarme aproape toată iarna."
+  ],
+  [
+   "Ce adaptare au berzele pentru iarnă?",
+   "pleacă",
+   [
+    "dorm în bârlog toată iarna",
+    "strâng ghinde în scorbură",
+    "își fac o blană deasă"
+   ],
+   "Pleacă în țările calde."
+  ],
+  [
+   "Ce adaptare are veverița pentru iarnă?",
+   "strânge provizii",
+   [
+    "pleacă la mare",
+    "doarme pe apă",
+    "își pierde coada"
+   ],
+   "Alune și ghinde."
+  ],
+  [
+   "Ce adaptare au copacii toamna?",
+   "își pierd frunzele",
+   [
+    "cresc flori",
+    "fac fructe noi",
+    "se mută la soare"
+   ],
+   "Toamna frunzele cad."
+  ],
+  [
+   "Ce ar desena un copil pentru o zi cu vânt?",
+   "copaci aplecați",
+   [
+    "un soare liniștit pe cer senin",
+    "un fulg mic pe nas",
+    "un cer gol, fără nimic"
+   ],
+   "Vântul mișcă crengile și frunzele."
+  ],
+  [
+   "Ce zi ar fi bună pentru o umbrelă?",
+   "o zi cu ploaie",
+   [
+    "o zi senină",
+    "o zi cu caniculă",
+    "o noapte liniștită"
+   ],
+   "Umbrela ne ferește de ploaie."
+  ],
+  [
+   "Ce zi ar fi bună pentru sanie?",
+   "o zi cu zăpadă",
+   [
+    "o zi de vară",
+    "o zi cu ploaie caldă",
+    "o zi cu frunze verzi"
+   ],
+   "Sania merge pe zăpadă."
+  ],
+  [
+   "Ce poți observa la umbra ta la prânz vara?",
+   "e scurtă",
+   [
+    "e foarte lungă",
+    "nu există",
+    "e albastră"
+   ],
+   "Soarele e sus pe cer."
+  ],
+  [
+   "Ce poți observa la umbra ta la prânz iarna?",
+   "e mai lungă decât vara",
+   [
+    "e mai scurtă decât vara",
+    "nu există iarna",
+    "e colorată"
+   ],
+   "Soarele e jos pe cer."
+  ],
+  [
+   "Ce se întâmplă cu ziua de la iarnă spre vară?",
+   "se lungește",
+   [
+    "se scurtează",
+    "rămâne la fel",
+    "dispare"
+   ],
+   "Ziua crește spre vară."
+  ],
+  [
+   "Ce se întâmplă cu ziua de la vară spre iarnă?",
+   "se scurtează",
+   [
+    "se lungește",
+    "rămâne la fel",
+    "devine noapte mereu"
+   ],
+   "Ziua scade spre iarnă."
+  ],
+  [
+   "Care copil explică bine vremea?",
+   "Sara: mâine poate fi altfel",
+   [
+    "Vlad: vremea e aceeași tot anul",
+    "Ilinca: vremea ține trei luni",
+    "Matei: vremea e un anotimp"
+   ],
+   "Vremea se schimbă des."
+  ],
+  [
+   "Care copil explică bine anotimpul?",
+   "Dan: un anotimp ține trei luni",
+   [
+    "Ion: un anotimp ține o zi",
+    "Eva: e același lucru cu vremea",
+    "Tudor: sunt opt anotimpuri"
+   ],
+   "Anotimpul ține trei luni."
+  ],
+  [
+   "Ce aduce drumul Pământului în jurul Soarelui?",
+   "anul și anotimpurile",
+   [
+    "ziua și noaptea, mereu",
+    "ploaia de vară și ninsoarea",
+    "fazele Lunii, pe rând"
+   ],
+   "Rotirea aduce zi și noapte, drumul aduce anul."
+  ],
+  [
+   "Ce ar fi dacă Pământul nu ar fi înclinat deloc?",
+   "anotimpuri mai puțin diferite",
+   [
+    "am avea mult mai multe anotimpuri",
+    "nu ar mai fi deloc zi",
+    "ar fi noapte mereu peste tot"
+   ],
+   "Înclinarea aduce anotimpurile."
+  ],
+  [
+   "Ce animal din lecție doarme, ce animal strânge hrană?",
+   "ursul doarme, veverița strânge",
+   [
+    "veverița doarme, ursul strânge",
+    "amândoi pleacă",
+    "amândoi dorm"
+   ],
+   "Fiecare se adaptează altfel."
+  ],
+  [
+   "Ce anotimp ai nota dacă vezi rândunele construind cuib sub streașină?",
+   "primăvara",
+   [
+    "toamna",
+    "iarna",
+    "toamna târziu"
+   ],
+   "Rândunelele vin primăvara."
+  ],
+  [
+   "Ce anotimp e când copiii merg la școală și frunzele încep să cadă?",
+   "toamna",
+   [
+    "primăvara",
+    "vara",
+    "iarna"
+   ],
+   "Septembrie–noiembrie e toamna."
+  ],
+  [
+   "Care vreme nu e posibilă la noi în iulie?",
+   "viscol cu zăpadă mare",
+   [
+    "soare",
+    "ploaie de vară",
+    "furtună cu fulgere"
+   ],
+   "În iulie e vară."
+  ],
+  [
+   "Ce urmează în calendar după o săptămână de ninsoare, dacă vine primăvara?",
+   "zăpada se topește",
+   [
+    "ninge și mai tare",
+    "cad frunzele",
+    "vin cireșele"
+   ],
+   "Primăvara zăpada se topește."
+  ],
+  [
+   "De ce ziua lungă de vară e bună pentru plante?",
+   "primesc multă lumină",
+   [
+    "primesc multă zăpadă",
+    "dorm mai mult",
+    "se ascund de soare"
+   ],
+   "Plantele au nevoie de lumină."
+  ],
+  [
+   "Ce poți face ca să afli cum va fi vremea mâine?",
+   "asculți prognoza meteo",
+   [
+    "te uiți la ceas",
+    "numeri frunzele",
+    "întrebi vecinul pisică"
+   ],
+   "Prognoza spune vremea."
+  ],
+  [
+   "Ce s-ar întâmpla cu un om de zăpadă în aprilie?",
+   "s-ar topi",
+   [
+    "ar crește",
+    "ar îngheța mai tare",
+    "ar înflori"
+   ],
+   "Primăvara se încălzește."
+  ],
+  [
+   "Ce anotimp are mai multe ore de lumină?",
+   "vara",
+   [
+    "iarna",
+    "toamna târziu",
+    "niciunul"
+   ],
+   "Vara ziua e lungă."
+  ],
+  [
+   "Ce legătură e între lumina Soarelui și plantele de la fereastră?",
+   "cresc spre lumină",
+   [
+    "plantele fug de lumină",
+    "plantele dorm la lumină",
+    "nu e nicio legătură între ele"
+   ],
+   "Plantele caută lumina."
+  ]
+ ]
+}

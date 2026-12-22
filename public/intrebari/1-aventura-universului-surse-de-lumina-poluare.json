@@ -1,0 +1,1624 @@
+{
+ "id": "1-aventura-universului-surse-de-lumina-poluare",
+ "titlu": "Surse de lumină și poluarea luminoasă",
+ "clasa": 1,
+ "materie": "aventura-universului",
+ "usor": [
+  [
+   "Becul este o sursă de lumină...",
+   "artificială",
+   [
+    "naturală",
+    "cerească",
+    "vie"
+   ],
+   "Becul e făcut de oameni.",
+   "💡"
+  ],
+  [
+   "Stelele sunt o sursă de lumină...",
+   "naturală",
+   [
+    "artificială",
+    "de fabrică",
+    "din priză"
+   ],
+   "Stelele nu au fost făcute de oameni.",
+   "⭐"
+  ],
+  [
+   "Ce insectă strălucește noaptea?",
+   "licuriciul",
+   [
+    "albina harnică",
+    "furnica mică",
+    "fluturele colorat"
+   ],
+   "Burtica licuriciului strălucește."
+  ],
+  [
+   "Luna strălucește cu lumina...",
+   "Soarelui",
+   [
+    "ei",
+    "felinarelor",
+    "becurilor"
+   ],
+   "Luna doar trimite lumina primită."
+  ],
+  [
+   "Prea multă lumină noaptea se numește...",
+   "poluare luminoasă",
+   [
+    "curcubeu",
+    "eclipsă",
+    "fulger"
+   ],
+   "Cerul nu se mai întunecă."
+  ],
+  [
+   "Unde vedem mai multe stele?",
+   "la țară",
+   [
+    "în centrul orașului",
+    "sub un felinar",
+    "într-o cameră luminată"
+   ],
+   "La țară sunt mai puține lumini.",
+   "🌌"
+  ],
+  [
+   "Un felinar bun luminează...",
+   "în jos",
+   [
+    "în sus, spre cer",
+    "în toate părțile deodată",
+    "spre ferestrele caselor"
+   ],
+   "În jos, spre drum."
+  ],
+  [
+   "Ce se adună noaptea în jurul becurilor?",
+   "insectele",
+   [
+    "peștii din râu",
+    "urșii din pădure",
+    "pietrele de pe drum"
+   ],
+   "Insectele se încurcă de lumină."
+  ],
+  [
+   "Ce facem cu focul?",
+   "nu ne jucăm cu el",
+   [
+    "ne jucăm cu el",
+    "îl ținem în mână",
+    "îl punem în buzunar"
+   ],
+   "Focul e periculos.",
+   "🔥"
+  ],
+  [
+   "Care este o sursă naturală de lumină?",
+   "Soarele",
+   [
+    "becul",
+    "lanterna",
+    "ecranul"
+   ],
+   "Soarele nu e făcut de oameni.",
+   "☀️"
+  ],
+  [
+   "Care este o sursă artificială de lumină?",
+   "lanterna",
+   [
+    "licuriciul",
+    "fulgerul",
+    "Soarele"
+   ],
+   "Lanterna e făcută de oameni.",
+   "🔦"
+  ],
+  [
+   "De ce nu vedem multe stele în oraș?",
+   "din cauza luminilor",
+   [
+    "stelele dorm",
+    "stelele sunt doar la țară",
+    "stelele se ascund de oameni"
+   ],
+   "Luminile de noapte ascund stelele."
+  ],
+  [
+   "Ce facem când ieșim din cameră?",
+   "stingem lumina",
+   [
+    "aprindem toate becurile",
+    "lăsăm lumina aprinsă",
+    "deschidem televizorul"
+   ],
+   "Nu lăsăm becurile aprinse degeaba."
+  ],
+  [
+   "Ce se numește tot ce dă lumină?",
+   "sursă de lumină",
+   [
+    "umbră lungă de seară",
+    "oglindă din baie",
+    "geam de la fereastră"
+   ],
+   "Becul, Soarele, focul sunt surse de lumină."
+  ],
+  [
+   "Fulgerul este o sursă de lumină...",
+   "naturală",
+   [
+    "artificială",
+    "de fabrică",
+    "din priză"
+   ],
+   "Nu e făcut de oameni.",
+   "⚡"
+  ],
+  [
+   "Lumânarea este o sursă de lumină...",
+   "artificială",
+   [
+    "naturală",
+    "cerească",
+    "vie"
+   ],
+   "Lumânarea e făcută de oameni.",
+   "🕯️"
+  ],
+  [
+   "Focul este o sursă de lumină naturală?",
+   "da",
+   [
+    "nu"
+   ],
+   "Focul e o sursă naturală, după lecție."
+  ],
+  [
+   "Luna este o sursă de lumină?",
+   "nu",
+   [
+    "da"
+   ],
+   "Luna trimite lumina Soarelui."
+  ],
+  [
+   "Ce vietate mică luminează ca o lanternă?",
+   "licuriciul",
+   [
+    "melcul cu cochilie",
+    "râma din pământ",
+    "gărgărița cu buline"
+   ],
+   "Licuriciul are burtica luminoasă."
+  ],
+  [
+   "Ce parte a licuriciului strălucește?",
+   "burtica",
+   [
+    "aripile",
+    "picioarele",
+    "antenele"
+   ],
+   "Burtica strălucește noaptea."
+  ],
+  [
+   "Cine a făcut becul?",
+   "oamenii",
+   [
+    "natura",
+    "Soarele",
+    "licuriciul"
+   ],
+   "Becul e o sursă artificială."
+  ],
+  [
+   "Ce ecran dă lumină?",
+   "al tabletei",
+   [
+    "tabla de scris din clasă",
+    "o carte cu povești",
+    "o foaie albă de hârtie"
+   ],
+   "Ecranul tabletei e o sursă artificială."
+  ],
+  [
+   "Ce se poate încinge când e aprins?",
+   "becul",
+   [
+    "cartea",
+    "perna",
+    "pantoful"
+   ],
+   "Atenție: becul aprins e fierbinte."
+  ],
+  [
+   "Ce ard noaptea în orașe?",
+   "multe lumini",
+   [
+    "stelele toate",
+    "Soarele",
+    "nimic"
+   ],
+   "Felinare, reclame, ferestre."
+  ],
+  [
+   "Ce trimit unele lumini din oraș spre cer?",
+   "lumina",
+   [
+    "apa",
+    "fumul de la lumânare",
+    "zăpada"
+   ],
+   "Unele lumini luminează în sus."
+  ],
+  [
+   "Ce se întâmplă cu cerul când e prea multă lumină noaptea?",
+   "nu se întunecă de tot",
+   [
+    "devine verde ca iarba",
+    "se face zi imediat",
+    "cad stelele de pe el"
+   ],
+   "Asta e poluarea luminoasă."
+  ],
+  [
+   "Ce animale se rătăcesc din cauza luminilor de noapte?",
+   "unele păsări",
+   [
+    "peștii din lac",
+    "caii",
+    "vacile"
+   ],
+   "Păsările care zboară noaptea."
+  ],
+  [
+   "Când dormim mai bine?",
+   "în cameră întunecată",
+   [
+    "cu toate luminile aprinse",
+    "cu televizorul pornit",
+    "cu lanterna în ochi"
+   ],
+   "Somnul e mai odihnitor pe întuneric.",
+   "😴"
+  ],
+  [
+   "Cum ajutăm cerul de noapte?",
+   "stingem luminile",
+   [
+    "aprindem mai multe becuri",
+    "lăsăm becurile aprinse",
+    "punem reclame luminoase"
+   ],
+   "Stingem luminile aprinse degeaba."
+  ],
+  [
+   "Cu cine privești seara pe fereastră?",
+   "cu un adult",
+   [
+    "singur afară",
+    "cu nimeni",
+    "cu vecinul necunoscut"
+   ],
+   "Tema se face cu un adult."
+  ],
+  [
+   "Ce numeri seara pe fereastră?",
+   "lumini și stele",
+   [
+    "mașinile care trec pe stradă",
+    "norii de pe cer",
+    "copacii din parc"
+   ],
+   "Câte lumini? Câte stele?"
+  ],
+  [
+   "Cu ce vedem seara când citim?",
+   "cu lumina becului",
+   [
+    "cu lumina Lunii doar",
+    "cu ochii închiși",
+    "fără lumină"
+   ],
+   "Sursele artificiale ne ajută."
+  ],
+  [
+   "Ce sursă de lumină folosim în pădure noaptea?",
+   "lanterna",
+   [
+    "becul din casă",
+    "televizorul",
+    "Soarele"
+   ],
+   "Lanterna se poate lua cu noi."
+  ],
+  [
+   "Lumina vine doar de la bec?",
+   "nu",
+   [
+    "da"
+   ],
+   "Și de la Soare, stele, foc, fulger..."
+  ],
+  [
+   "Ce luminează ziua cerul?",
+   "Soarele",
+   [
+    "becul",
+    "lanterna",
+    "Luna"
+   ],
+   "Soarele e o sursă naturală."
+  ],
+  [
+   "Ce sursă de lumină apare în timpul furtunii?",
+   "fulgerul",
+   [
+    "lanterna",
+    "becul",
+    "licuriciul"
+   ],
+   "Fulgerul e natural."
+  ],
+  [
+   "Ce sursă de lumină punem pe tortul de ziua ta?",
+   "lumânări",
+   [
+    "becuri",
+    "lanterne",
+    "stele"
+   ],
+   "Lumânarea e artificială.",
+   "🎂"
+  ],
+  [
+   "Ce reclamă luminează noaptea?",
+   "cea luminoasă",
+   [
+    "reclama din ziarul de ieri",
+    "afișul de hârtie de pe gard",
+    "cartea cu poze"
+   ],
+   "Reclamele luminoase fac poluare."
+  ],
+  [
+   "Unde e cerul mai plin de stele?",
+   "departe de lumini",
+   [
+    "lângă un stadion luminat",
+    "lângă felinare",
+    "în mijlocul orașului"
+   ],
+   "La țară."
+  ],
+  [
+   "Ce sunt felinarele?",
+   "lămpi pe stradă",
+   [
+    "stele mici căzute pe pământ",
+    "licurici mari din parc",
+    "nori luminoși de seară"
+   ],
+   "Felinarele luminează drumul."
+  ],
+  [
+   "E bine să lăsăm becurile aprinse degeaba?",
+   "nu",
+   [
+    "da"
+   ],
+   "Stingem lumina când ieșim."
+  ],
+  [
+   "Ce trebuie să facă un felinar bun?",
+   "să lumineze drumul",
+   [
+    "să lumineze cerul de noapte",
+    "să lumineze norii de sus",
+    "să se stingă când e întuneric"
+   ],
+   "Lumina spre drum."
+  ],
+  [
+   "Ce face licuriciul noaptea?",
+   "strălucește",
+   [
+    "cântă",
+    "înoată",
+    "doarme mereu"
+   ],
+   "Ca o lanternă mică."
+  ],
+  [
+   "Ce e o sursă naturală: Soarele sau becul?",
+   "Soarele",
+   [
+    "becul",
+    "lanterna",
+    "lumânarea"
+   ],
+   "Soarele nu e făcut de oameni."
+  ],
+  [
+   "Ce e o sursă artificială: lanterna sau stelele?",
+   "lanterna",
+   [
+    "stelele",
+    "Soarele",
+    "fulgerul"
+   ],
+   "Lanterna e făcută de oameni."
+  ],
+  [
+   "Ce copil s-a gândit întâi că lumina vine doar de la bec?",
+   "copilul din lecție",
+   [
+    "Soarele cel mare",
+    "licuriciul din iarbă",
+    "stelele de pe cer"
+   ],
+   "Dar lumina vine din multe surse."
+  ],
+  [
+   "Ce lumini ard noaptea la ferestre?",
+   "lumini din case",
+   [
+    "stele căzute",
+    "fulgere",
+    "licurici uriași"
+   ],
+   "Ferestrele luminate."
+  ],
+  [
+   "Când ne ajută sursele artificiale?",
+   "seara",
+   [
+    "doar la prânz, când e soare",
+    "niciodată, nu ajută",
+    "doar vara, în vacanță"
+   ],
+   "Seara, când e întuneric."
+  ],
+  [
+   "Ce nu facem cu un bec aprins?",
+   "nu-l atingem",
+   [
+    "îl privim de departe",
+    "îl stingem când plecăm",
+    "îl folosim să citim"
+   ],
+   "Se poate încinge."
+  ],
+  [
+   "Pe ce cer se văd puține stele?",
+   "pe cerul orașului",
+   [
+    "pe cerul de la țară",
+    "pe cerul din munți",
+    "pe cerul din pădure"
+   ],
+   "Luminile orașului ascund stelele."
+  ],
+  [
+   "Ce e poluarea luminoasă?",
+   "prea multă lumină noaptea",
+   [
+    "prea mult fum de la fabrici",
+    "prea multă apă în râuri",
+    "prea mult zgomot pe stradă"
+   ],
+   "Cerul nu se mai întunecă."
+  ],
+  [
+   "Ce sursă de lumină e în cer noaptea și e naturală?",
+   "stelele",
+   [
+    "felinarele",
+    "reclamele",
+    "ferestrele"
+   ],
+   "Stelele sunt naturale."
+  ],
+  [
+   "Ce surse de lumină sunt făcute de oameni?",
+   "artificiale",
+   [
+    "naturale, din cer",
+    "stelare, de sus",
+    "animale, ca licuriciul"
+   ],
+   "Sursele artificiale."
+  ],
+  [
+   "Ce surse de lumină nu sunt făcute de oameni?",
+   "naturale",
+   [
+    "artificiale",
+    "electrice",
+    "de plastic"
+   ],
+   "Sursele naturale."
+  ]
+ ],
+ "normal": [
+  [
+   "Care grupă are doar surse naturale de lumină?",
+   "Soarele, stelele, fulgerul",
+   [
+    "becul, lanterna, lumânarea",
+    "Soarele, becul, ecranul",
+    "lanterna, stelele, lumânarea"
+   ],
+   "Nu sunt făcute de oameni."
+  ],
+  [
+   "Care grupă are doar surse artificiale de lumină?",
+   "becul, lanterna, lumânarea",
+   [
+    "Soarele, stelele, fulgerul",
+    "fulgerul, becul, focul",
+    "licuriciul, lanterna, Soarele"
+   ],
+   "Sunt făcute de oameni."
+  ],
+  [
+   "Care nu se potrivește: Soarele, stelele, fulgerul, becul?",
+   "becul",
+   [
+    "Soarele",
+    "stelele",
+    "fulgerul"
+   ],
+   "Becul e artificial."
+  ],
+  [
+   "Care nu se potrivește: becul, lanterna, lumânarea, Soarele?",
+   "Soarele",
+   [
+    "becul",
+    "lanterna",
+    "lumânarea"
+   ],
+   "Soarele e natural."
+  ],
+  [
+   "Care nu se potrivește: Soarele, focul, Luna, fulgerul (surse de lumină)?",
+   "Luna",
+   [
+    "Soarele",
+    "focul",
+    "fulgerul"
+   ],
+   "Luna nu e sursă de lumină."
+  ],
+  [
+   "De ce Luna nu este sursă de lumină?",
+   "nu are lumina ei",
+   [
+    "e prea mică pentru lumină",
+    "e prea departe de noi",
+    "e făcută de oameni, din metal"
+   ],
+   "Trimite doar lumina Soarelui."
+  ],
+  [
+   "De ce licuriciul e o sursă naturală de lumină?",
+   "e o vietate",
+   [
+    "e făcut într-o fabrică de jucării",
+    "are baterii mici în burtică",
+    "e un bec mic, cu aripi"
+   ],
+   "Nu e făcut de oameni."
+  ],
+  [
+   "Ce înseamnă „sursă artificială de lumină”?",
+   "o sursă făcută de oameni",
+   [
+    "o sursă care vine din natură",
+    "o sursă care nu luminează",
+    "o sursă din cer"
+   ],
+   "Becul, lanterna, lumânarea."
+  ],
+  [
+   "Ce înseamnă „sursă naturală de lumină”?",
+   "nu e făcută de oameni",
+   [
+    "e făcută într-o fabrică mare",
+    "merge cu baterii",
+    "se pune în priză"
+   ],
+   "Soarele, stelele, fulgerul."
+  ],
+  [
+   "Ce greșește Ana: „Luna e o sursă de lumină”?",
+   "Luna nu e sursă",
+   [
+    "Luna e de fapt o stea",
+    "Luna are becuri pe ea",
+    "nu greșește deloc"
+   ],
+   "Luna doar trimite lumina Soarelui."
+  ],
+  [
+   "Ce greșește Radu: „Becul e o sursă naturală”?",
+   "becul e artificial",
+   [
+    "becul nu luminează deloc",
+    "becul e o stea mică",
+    "nu greșește deloc"
+   ],
+   "Becul e făcut de oameni."
+  ],
+  [
+   "Ce greșește Ioana: „Fulgerul e făcut de oameni”?",
+   "fulgerul e natural",
+   [
+    "fulgerul e un bec mare",
+    "fulgerul e o stea căzută",
+    "nu greșește deloc"
+   ],
+   "Fulgerul vine din natură."
+  ],
+  [
+   "Ce greșește Mihai: „Un felinar bun luminează spre cer”?",
+   "luminează spre drum",
+   [
+    "un felinar bun nu luminează",
+    "un felinar bun stă stins",
+    "nu greșește deloc"
+   ],
+   "Lumina în jos."
+  ],
+  [
+   "Ce greșește Elena: „Dormim mai bine cu lumina aprinsă”?",
+   "e invers",
+   [
+    "dormim mai bine ziua, la prânz",
+    "nu dormim deloc noaptea",
+    "nu greșește deloc"
+   ],
+   "Dormim mai bine pe întuneric."
+  ],
+  [
+   "De ce nu e bună poluarea luminoasă pentru păsări?",
+   "se rătăcesc",
+   [
+    "zboară mult mai repede",
+    "cântă mai frumos noaptea",
+    "găsesc mai multă hrană"
+   ],
+   "Păsările care zboară noaptea se încurcă."
+  ],
+  [
+   "De ce nu e bună poluarea luminoasă pentru insecte?",
+   "se încurcă la becuri",
+   [
+    "cresc mult mai mari",
+    "dorm mult mai bine",
+    "fac mai multă miere"
+   ],
+   "Se adună în jurul becurilor."
+  ],
+  [
+   "De ce nu e bună poluarea luminoasă pentru oameni?",
+   "ne strică somnul",
+   [
+    "ne crește foamea noaptea",
+    "ne cresc unghiile mai repede",
+    "scade ploaia din oraș"
+   ],
+   "Somnul e mai puțin odihnitor."
+  ],
+  [
+   "De ce vedem mai puține stele în oraș?",
+   "din cauza luminilor",
+   [
+    "în oraș sunt mai puține stele pe cer",
+    "stelele fug de oraș",
+    "stelele dorm deasupra orașului"
+   ],
+   "Luminile orașului ascund cerul."
+  ],
+  [
+   "Unde ar vedea Ana mai multe stele: în oraș sau la bunici, la țară?",
+   "la țară",
+   [
+    "în oraș, lângă felinare",
+    "la fel în ambele locuri",
+    "nicăieri, stelele nu se văd"
+   ],
+   "La țară sunt mai puține lumini."
+  ],
+  [
+   "Ce felinar e mai bun?",
+   "cel care luminează spre drum",
+   [
+    "cel care luminează spre cer",
+    "cel care luminează în toate părțile",
+    "cel care pâlpâie"
+   ],
+   "Așa vedem și stelele."
+  ],
+  [
+   "Ce poți face tu împotriva poluării luminoase?",
+   "sting lumina",
+   [
+    "aprind toate becurile din casă",
+    "las lumina aprinsă toată noaptea",
+    "pun mai multe reclame"
+   ],
+   "Sting lumina când nu am nevoie."
+  ],
+  [
+   "Ce e periculos la un bec aprins?",
+   "se poate încinge",
+   [
+    "se poate topi",
+    "se poate face de gheață",
+    "cântă tare"
+   ],
+   "Nu-l atingem."
+  ],
+  [
+   "Ce e periculos la foc?",
+   "ne putem arde",
+   [
+    "ne putem uda",
+    "ne putem răci",
+    "nu e periculos"
+   ],
+   "Cu focul nu ne jucăm."
+  ],
+  [
+   "Ce face lumina multă noaptea cu cerul?",
+   "nu-l lasă întunecat",
+   [
+    "îl face verde ca iarba",
+    "îl face să plouă",
+    "aduce mai multe stele pe cer"
+   ],
+   "Cerul nu se întunecă de tot."
+  ],
+  [
+   "Ce lumini din oraș trimit lumina în sus?",
+   "unele felinare",
+   [
+    "stelele de pe cer",
+    "Soarele de la prânz",
+    "licuricii din iarbă"
+   ],
+   "Și unele reclame."
+  ],
+  [
+   "Ce sursă de lumină ai lua în cort, noaptea?",
+   "o lanternă",
+   [
+    "o lumânare aprinsă lângă cort",
+    "un bec din priză",
+    "un licurici"
+   ],
+   "Lanterna e sigură și portabilă."
+  ],
+  [
+   "Ce ai folosi să citești seara, în cameră?",
+   "o veioză",
+   [
+    "lumina Lunii de pe geam",
+    "un fulger din furtună",
+    "un licurici din borcan"
+   ],
+   "Veioza are bec."
+  ],
+  [
+   "Ce sursă naturală luminează doar în timpul furtunii?",
+   "fulgerul",
+   [
+    "Soarele",
+    "stelele",
+    "licuriciul"
+   ],
+   "Fulgerul apare în furtună."
+  ],
+  [
+   "Ce sursă naturală e o vietate?",
+   "licuriciul",
+   [
+    "Soarele de pe cer",
+    "fulgerul din furtună",
+    "stelele de noapte"
+   ],
+   "Licuriciul e o insectă."
+  ],
+  [
+   "Ce sursă artificială e și foc?",
+   "lumânarea",
+   [
+    "becul din veioză",
+    "lanterna cu baterii",
+    "ecranul tabletei"
+   ],
+   "Lumânarea arde."
+  ],
+  [
+   "Ce sursă de lumină e mai sigură pentru copii?",
+   "lanterna",
+   [
+    "lumânarea",
+    "focul",
+    "chibritul"
+   ],
+   "Lanterna nu arde."
+  ],
+  [
+   "Ce vezi mai bine după ce stingi luminile din cameră?",
+   "stelele",
+   [
+    "televizorul din cameră",
+    "becurile de pe tavan",
+    "reclamele de pe blocuri"
+   ],
+   "Ochii văd mai bine pe întuneric."
+  ],
+  [
+   "Ce lecție e despre lumina din jurul nostru?",
+   "sursele de lumină",
+   [
+    "ziua și noaptea pe Pământ",
+    "anotimpurile și vremea",
+    "Luna și fazele ei"
+   ],
+   "Surse de lumină și poluare luminoasă."
+  ],
+  [
+   "Ce te întreabă tema de acasă?",
+   "câte lumini și câte stele vezi",
+   [
+    "câți nori sunt pe cer",
+    "câte mașini trec pe stradă",
+    "câți copaci sunt în parc"
+   ],
+   "Seara, cu un adult."
+  ],
+  [
+   "Ce faci la temă înainte să privești pe fereastră?",
+   "stingi luminile",
+   [
+    "aprinzi toate luminile din casă",
+    "pornești televizorul tare",
+    "închizi ochii bine"
+   ],
+   "Așa vezi mai bine afară."
+  ],
+  [
+   "Ce e o reclamă luminoasă?",
+   "o reclamă care strălucește",
+   [
+    "o reclamă scrisă în ziar",
+    "o reclamă spusă la radio",
+    "un afiș de hârtie pe gard"
+   ],
+   "E o sursă artificială."
+  ],
+  [
+   "Ce sursă de lumină e cea mai mare pentru Pământ?",
+   "Soarele",
+   [
+    "becul",
+    "lanterna",
+    "licuriciul"
+   ],
+   "Soarele luminează toată ziua."
+  ],
+  [
+   "Ce surse de lumină folosim ca să mergem pe stradă seara?",
+   "felinarele",
+   [
+    "stelele de pe cer",
+    "licuricii din parc",
+    "fulgerele din nori"
+   ],
+   "Felinarele sunt artificiale."
+  ],
+  [
+   "Ce sursă artificială are ecran?",
+   "tableta",
+   [
+    "lumânarea",
+    "lanterna",
+    "felinarul"
+   ],
+   "Ecranul dă lumină."
+  ],
+  [
+   "Câte surse naturale sunt în grupul: Soarele, becul, stelele, lanterna?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Soarele și stelele."
+  ],
+  [
+   "Câte surse artificiale sunt în grupul: becul, fulgerul, lanterna, lumânarea?",
+   "3",
+   [
+    "2",
+    "1",
+    "4"
+   ],
+   "Becul, lanterna, lumânarea."
+  ],
+  [
+   "Ce ai observa la un felinar care luminează spre cer?",
+   "lumina se risipește",
+   [
+    "drumul e foarte bine luminat",
+    "stelele se văd mult mai bine",
+    "păsările dorm mai liniștite"
+   ],
+   "Lumina spre cer e poluare."
+  ],
+  [
+   "De ce stingem lumina când ieșim din cameră?",
+   "nu avem nevoie de ea",
+   [
+    "ca să sperii pisica",
+    "ca să se încălzească becul",
+    "ca să se strice becul"
+   ],
+   "Nu lăsăm becurile aprinse degeaba."
+  ],
+  [
+   "Cine se încurcă din cauza luminilor de noapte?",
+   "păsările și insectele",
+   [
+    "peștii din adâncul oceanului",
+    "copacii din pădure",
+    "pietrele de pe drum"
+   ],
+   "Animalele se încurcă."
+  ],
+  [
+   "Ce sursă de lumină e Soarele?",
+   "naturală",
+   [
+    "artificială",
+    "de fabrică",
+    "din priză"
+   ],
+   "Nu e făcut de oameni."
+  ],
+  [
+   "Ce sursă de lumină e lanterna?",
+   "artificială",
+   [
+    "naturală",
+    "cerească",
+    "vie"
+   ],
+   "E făcută de oameni."
+  ],
+  [
+   "Ce sursă de lumină e ecranul?",
+   "artificială",
+   [
+    "naturală",
+    "cerească",
+    "vie"
+   ],
+   "Ecranul e făcut de oameni."
+  ],
+  [
+   "Ce sursă de lumină e focul, după lecție?",
+   "naturală",
+   [
+    "artificială",
+    "de fabrică",
+    "din priză"
+   ],
+   "Focul e trecut la surse naturale."
+  ],
+  [
+   "Unde e mai întuneric noaptea: la țară sau în centrul orașului?",
+   "la țară",
+   [
+    "în centrul orașului",
+    "la fel",
+    "pe stadion"
+   ],
+   "La țară sunt mai puține lumini."
+  ],
+  [
+   "Ce lumini fac poluare luminoasă?",
+   "cele aprinse degeaba noaptea",
+   [
+    "lumina Soarelui ziua",
+    "lumina stelelor",
+    "lumina licuricilor"
+   ],
+   "Prea multă lumină noaptea."
+  ],
+  [
+   "De ce e frumos cerul la țară noaptea?",
+   "e plin de stele",
+   [
+    "e plin de reclame",
+    "e luminat de felinare",
+    "e verde"
+   ],
+   "Departe de lumini."
+  ],
+  [
+   "Ce faci înainte de culcare, ca să dormi bine?",
+   "sting lumina",
+   [
+    "aprind toate becurile",
+    "pornesc tableta",
+    "las televizorul pornit"
+   ],
+   "Somnul e mai bun pe întuneric."
+  ],
+  [
+   "Ce poate face un adult cu tine la tema cu stelele?",
+   "să privească împreună cu tine pe fereastră",
+   [
+    "să aprindă toate luminile",
+    "să închidă geamul cu draperii groase",
+    "să pornească televizorul"
+   ],
+   "Tema se face cu un adult."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce e adevărat despre Lună și licurici?",
+   "licuriciul e sursă, Luna nu",
+   [
+    "Luna e sursă, licuriciul nu e",
+    "amândoi sunt surse de lumină",
+    "niciunul nu e sursă de lumină"
+   ],
+   "Luna trimite lumina Soarelui."
+  ],
+  [
+   "Ce e adevărat despre Soare și bec?",
+   "Soarele e natural, becul nu",
+   [
+    "amândouă sunt surse artificiale",
+    "amândouă sunt surse naturale",
+    "Soarele e o sursă artificială"
+   ],
+   "Becul e făcut de oameni."
+  ],
+  [
+   "Ce e fals?",
+   "Luna e o sursă de lumină",
+   [
+    "Soarele e o sursă naturală",
+    "becul e o sursă artificială",
+    "fulgerul e o sursă naturală"
+   ],
+   "Luna nu e sursă."
+  ],
+  [
+   "Ce e fals despre poluarea luminoasă?",
+   "ne arată mai multe stele",
+   [
+    "ascunde stelele de pe cer",
+    "încurcă păsările de noapte",
+    "ne strică somnul"
+   ],
+   "Din contră, ascunde stelele."
+  ],
+  [
+   "Ce e greșit: „Stelele sunt surse artificiale”?",
+   "stelele sunt naturale",
+   [
+    "stelele nu luminează deloc",
+    "stelele sunt becuri agățate",
+    "nu e nimic greșit aici"
+   ],
+   "Stelele nu sunt făcute de oameni."
+  ],
+  [
+   "Ce e greșit: „Insectele dorm liniștite lângă becuri”?",
+   "insectele se încurcă",
+   [
+    "insectele nu există noaptea",
+    "becurile alungă insectele",
+    "nu e nimic greșit aici"
+   ],
+   "Se adună la becuri și se încurcă."
+  ],
+  [
+   "Ce e greșit: „În oraș vedem mai multe stele decât la țară”?",
+   "e invers",
+   [
+    "în oraș nu există cer",
+    "la țară nu vine noaptea",
+    "nu e nimic greșit aici"
+   ],
+   "La țară vedem mai multe stele."
+  ],
+  [
+   "Ana are acasă: un bec, o lumânare și un licurici în borcan. Câte surse artificiale are?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Becul și lumânarea."
+  ],
+  [
+   "Radu vede pe cer: Soarele, Luna și stelele. Câte sunt surse de lumină?",
+   "2",
+   [
+    "3",
+    "1",
+    "0"
+   ],
+   "Soarele și stelele; Luna nu."
+  ],
+  [
+   "În cameră sunt 5 becuri aprinse. Ioana stinge 3. Câte rămân aprinse?",
+   "2",
+   [
+    "3",
+    "5",
+    "8"
+   ],
+   "5 − 3 = 2."
+  ],
+  [
+   "Mihai numără 4 stele în oraș și 9 la țară. Câte stele în plus vede la țară?",
+   "5",
+   [
+    "4",
+    "9",
+    "13"
+   ],
+   "9 − 4 = 5."
+  ],
+  [
+   "Elena vede 3 stele, apoi după ce stinge luminile încă 6. Câte vede în total?",
+   "9",
+   [
+    "6",
+    "3",
+    "10"
+   ],
+   "3 + 6 = 9."
+  ],
+  [
+   "Pe o stradă sunt 6 felinare care luminează spre cer. Primăria schimbă 4 cu felinare bune. Câte mai luminează spre cer?",
+   "2",
+   [
+    "4",
+    "6",
+    "10"
+   ],
+   "6 − 4 = 2."
+  ],
+  [
+   "Ce schimbare ar ajuta să vedem mai multe stele în oraș?",
+   "felinare spre drum",
+   [
+    "mai multe reclame luminoase",
+    "becuri mult mai puternice",
+    "lumini îndreptate spre cer"
+   ],
+   "Felinare care luminează în jos."
+  ],
+  [
+   "Ce ar face un oraș prietenos cu stelele?",
+   "stinge luminile inutile",
+   [
+    "aprinde toate luminile noaptea",
+    "pune reclame pe toate blocurile",
+    "îndreaptă felinarele spre cer"
+   ],
+   "Mai puțină lumină risipită."
+  ],
+  [
+   "De ce un felinar care luminează în jos e mai bun?",
+   "nu ascunde stelele",
+   [
+    "consumă mai mult curent",
+    "e mai frumos colorat",
+    "luminează și norii de sus"
+   ],
+   "Luminează drumul, nu cerul."
+  ],
+  [
+   "Ce s-ar întâmpla dacă toate luminile orașului s-ar stinge o noapte?",
+   "am vedea mai multe stele",
+   [
+    "n-am mai vedea deloc Luna",
+    "stelele s-ar stinge și ele",
+    "s-ar face zi în oraș"
+   ],
+   "Fără poluare luminoasă."
+  ],
+  [
+   "Ce s-ar întâmpla cu păsările de noapte dacă orașul ar avea mai puține lumini?",
+   "s-ar rătăci mai puțin",
+   [
+    "s-ar rătăci mult mai des",
+    "ar zbura doar ziua, la prânz",
+    "ar dispărea din oraș"
+   ],
+   "Lumina le încurcă."
+  ],
+  [
+   "Ce copil face bine?",
+   "Sara stinge becul",
+   [
+    "Vlad lasă toate becurile aprinse",
+    "Ilinca doarme cu lumina aprinsă",
+    "Matei se joacă cu focul"
+   ],
+   "Stingem lumina când plecăm din cameră."
+  ],
+  [
+   "Ce copil greșește?",
+   "Dan, care se joacă cu chibrituri",
+   [
+    "Ion, care stinge lumina",
+    "Eva, care citește la veioză",
+    "Tudor, care doarme pe întuneric"
+   ],
+   "Cu focul nu ne jucăm."
+  ],
+  [
+   "Ce cuvânt lipsește: „Prea multă lumină noaptea se numește poluare ___.”",
+   "luminoasă",
+   [
+    "naturală",
+    "artificială",
+    "stelară"
+   ],
+   "Poluare luminoasă."
+  ],
+  [
+   "Ce cuvânt lipsește: „Becul este o sursă ___ de lumină.”",
+   "artificială",
+   [
+    "naturală",
+    "stelară",
+    "lunară"
+   ],
+   "Becul e făcut de oameni."
+  ],
+  [
+   "Ce cuvânt lipsește: „Licuriciul este o sursă ___ de lumină.”",
+   "naturală",
+   [
+    "artificială",
+    "electrică",
+    "stinsă"
+   ],
+   "E o vietate."
+  ],
+  [
+   "Ce pereche e corectă?",
+   "Soarele natural, lanterna artificială",
+   [
+    "Soarele artificial, lanterna naturală",
+    "Luna sursă, stelele artificiale",
+    "fulgerul artificial, becul natural"
+   ],
+   "Natural = nu e făcut de oameni."
+  ],
+  [
+   "Ce pereche e greșită?",
+   "lumânarea – naturală",
+   [
+    "stelele – naturale",
+    "becul – artificial",
+    "fulgerul – natural"
+   ],
+   "Lumânarea e artificială."
+  ],
+  [
+   "Ce ar vedea un copil la temă, în oraș, comparativ cu la țară?",
+   "mai multe lumini și mai puține stele",
+   [
+    "mai puține lumini și mai multe stele",
+    "nicio lumină",
+    "doar Soarele"
+   ],
+   "Luminile ascund stelele."
+  ],
+  [
+   "De ce e bine să dormim într-o cameră întunecată?",
+   "somnul e mai odihnitor",
+   [
+    "ca să nu vedem visele",
+    "ca să se odihnească becul",
+    "ca să ne fie frig"
+   ],
+   "Întunericul ajută somnul."
+  ],
+  [
+   "Ce legătură e între poluarea luminoasă și stele?",
+   "ascunde stelele",
+   [
+    "lumina multă aduce mai multe stele",
+    "stelele fac poluare luminoasă",
+    "nu e nicio legătură între ele"
+   ],
+   "Lumina multă ascunde stelele."
+  ],
+  [
+   "Ce legătură e între poluarea luminoasă și insecte?",
+   "le încurcă",
+   [
+    "insectele fac lumina din oraș",
+    "insectele sting becurile noaptea",
+    "nu e nicio legătură între ele"
+   ],
+   "Insectele se adună la becuri."
+  ],
+  [
+   "Ce sursă de lumină dă și căldură, din natură?",
+   "Soarele",
+   [
+    "Luna",
+    "licuriciul",
+    "stelele de pe cer"
+   ],
+   "Soarele ne încălzește."
+  ],
+  [
+   "Ce sursă de lumină din casă poate fi fierbinte?",
+   "becul aprins",
+   [
+    "ecranul stins",
+    "lanterna stinsă",
+    "geamul"
+   ],
+   "Becul se încinge."
+  ],
+  [
+   "De ce nu atingem un bec aprins?",
+   "ne putem frige",
+   [
+    "se poate stinge",
+    "ne putem uda",
+    "se poate muta"
+   ],
+   "Becul se încinge."
+  ],
+  [
+   "Ce e mai potrivit noaptea pentru stele: un oraș întunecat sau unul plin de lumini?",
+   "cel întunecat",
+   [
+    "cel plin de lumini",
+    "sunt la fel de potrivite",
+    "niciunul nu e potrivit"
+   ],
+   "Mai puține lumini, mai multe stele."
+  ],
+  [
+   "De ce e Luna strălucitoare, deși nu e sursă de lumină?",
+   "o luminează Soarele",
+   [
+    "are becuri pe toată suprafața",
+    "arde ca focul din sobă",
+    "e un licurici uriaș"
+   ],
+   "Trimite spre noi lumina primită."
+  ],
+  [
+   "Ce grupă e corectă: surse naturale?",
+   "Soarele, stelele, focul, fulgerul",
+   [
+    "Soarele, becul, focul, fulgerul",
+    "Luna, stelele, focul, becul",
+    "lanterna, focul, fulgerul, Soarele"
+   ],
+   "Toate vin din natură."
+  ],
+  [
+   "Ce grupă e corectă: surse artificiale?",
+   "becul, lanterna, lumânarea, ecranul",
+   [
+    "becul, Soarele, lumânarea, ecranul",
+    "lanterna, licuriciul, ecranul, becul",
+    "fulgerul, lanterna, becul, ecranul"
+   ],
+   "Toate sunt făcute de oameni."
+  ],
+  [
+   "Câte surse naturale sunt în: Soarele, fulgerul, focul, becul, lanterna?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Soarele, fulgerul, focul."
+  ],
+  [
+   "Câte surse artificiale sunt în: becul, lanterna, lumânarea, ecranul, Soarele?",
+   "4",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Toate în afară de Soare."
+  ],
+  [
+   "Ce poți face ca să ajuți păsările de noapte?",
+   "să stingi lumina inutilă",
+   [
+    "să aprinzi mai multe becuri",
+    "să pui lanterna spre cer",
+    "să lași lumina toată noaptea"
+   ],
+   "Mai puțină lumină noaptea."
+  ],
+  [
+   "Ce ar arăta un desen cu un felinar bun?",
+   "raze în jos",
+   [
+    "raze în sus, spre cer și nori",
+    "raze în toate părțile deodată",
+    "niciun fel de raze, e stins"
+   ],
+   "Raze spre drum."
+  ],
+  [
+   "Ce sursă de lumină a apărut înainte de oameni?",
+   "Soarele",
+   [
+    "becul",
+    "lanterna",
+    "ecranul"
+   ],
+   "Sursele naturale existau dinainte."
+  ],
+  [
+   "De ce spunem că becul e „artificial”?",
+   "e făcut de oameni",
+   [
+    "vine direct din natură",
+    "crește în pădure, ca ciupercile",
+    "cade din cer, ca ploaia"
+   ],
+   "Artificial = făcut de om."
+  ],
+  [
+   "Ce e mai bine pentru tema cu stelele: lumini aprinse sau stinse în cameră?",
+   "stinse",
+   [
+    "aprinse",
+    "doar televizorul",
+    "doar lanterna spre ochi"
+   ],
+   "Ca să vezi bine afară."
+  ],
+  [
+   "Ce ar spune licuriciul despre lumina lui?",
+   "„Eu sunt sursă naturală!”",
+   [
+    "„Eu sunt bec!”",
+    "„Eu sunt artificial!”",
+    "„Eu iau lumina de la Lună!”"
+   ],
+   "Licuriciul e vietate."
+  ],
+  [
+   "Ce sursă de lumină ai alege ca să cauți o minge sub pat?",
+   "lanterna",
+   [
+    "Luna",
+    "stelele",
+    "fulgerul"
+   ],
+   "Lanterna se ține în mână."
+  ],
+  [
+   "Bunica aprinde 2 lumânări, apoi încă 3. Câte surse artificiale arde?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "2 + 3 = 5."
+  ],
+  [
+   "Pe cer sunt Soarele și Luna. Câte surse de lumină sunt?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Doar Soarele; Luna nu e sursă."
+  ],
+  [
+   "De ce becurile aprinse degeaba sunt o risipă?",
+   "ard fără să ne trebuiască",
+   [
+    "fac zgomot",
+    "se fac mai mici",
+    "cresc ca plantele"
+   ],
+   "Stingem lumina când nu avem nevoie."
+  ],
+  [
+   "Ce e diferit la licurici și lanternă?",
+   "licuriciul e natural, lanterna nu",
+   [
+    "lanterna e vie",
+    "licuriciul are baterii",
+    "nimic nu e diferit"
+   ],
+   "Lanterna e făcută de oameni."
+  ],
+  [
+   "Ce e la fel la licurici și lanternă?",
+   "amândouă dau lumină",
+   [
+    "amândouă sunt vii",
+    "amândouă au baterii",
+    "amândouă sunt făcute de oameni"
+   ],
+   "Amândouă sunt surse de lumină."
+  ],
+  [
+   "Ce ar observa Matei în oraș: mai multe lumini sau mai multe stele?",
+   "mai multe lumini",
+   [
+    "mai multe stele",
+    "nici lumini, nici stele",
+    "doar Luna"
+   ],
+   "Luminile orașului ascund stelele."
+  ],
+  [
+   "De ce în oraș nu se face noapte întunecată de tot?",
+   "sunt prea multe lumini aprinse",
+   [
+    "stelele luminează prea tare",
+    "Luna e mai mare",
+    "Soarele nu apune"
+   ],
+   "Asta e poluarea luminoasă."
+  ],
+  [
+   "Ce sursă naturală vedem doar noaptea pe cer?",
+   "stelele",
+   [
+    "Soarele",
+    "becul",
+    "felinarul"
+   ],
+   "Stelele se văd noaptea."
+  ],
+  [
+   "Pe stradă sunt 8 felinare. 5 luminează în jos. Câte luminează spre cer?",
+   "3",
+   [
+    "5",
+    "8",
+    "13"
+   ],
+   "8 − 5 = 3."
+  ]
+ ]
+}

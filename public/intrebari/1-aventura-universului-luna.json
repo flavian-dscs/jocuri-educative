@@ -1,0 +1,1602 @@
+{
+ "id": "1-aventura-universului-luna",
+ "titlu": "Luna și fazele ei",
+ "clasa": 1,
+ "materie": "aventura-universului",
+ "usor": [
+  [
+   "Luna întreagă și rotundă se numește...",
+   "lună plină",
+   [
+    "lună nouă",
+    "seceră subțire",
+    "stea căzătoare"
+   ],
+   "Luna plină e rotundă.",
+   "🌕"
+  ],
+  [
+   "Când nu vedem deloc Luna pe cer, este...",
+   "lună nouă",
+   [
+    "lună plină",
+    "zi de vară",
+    "seceră mare"
+   ],
+   "La lună nouă nu vedem partea luminată.",
+   "🌑"
+  ],
+  [
+   "În jurul cui se învârte Luna?",
+   "în jurul Pământului",
+   [
+    "în jurul lui Marte",
+    "în jurul stelelor",
+    "în jurul lui Saturn"
+   ],
+   "Luna e satelitul Pământului."
+  ],
+  [
+   "Gropile rotunde de pe Lună se numesc...",
+   "cratere",
+   [
+    "lacuri adânci",
+    "nori",
+    "râuri"
+   ],
+   "Pe Lună sunt multe cratere."
+  ],
+  [
+   "Pe Lună există aer?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe Lună nu este aer."
+  ],
+  [
+   "Luna strălucește cu lumina...",
+   "Soarelui",
+   [
+    "ei proprie",
+    "becurilor",
+    "stelelor mici"
+   ],
+   "Soarele luminează Luna.",
+   "☀️"
+  ],
+  [
+   "Cum ai sări pe Lună?",
+   "mult mai sus",
+   [
+    "mult mai jos",
+    "deloc, e interzis",
+    "doar înapoi"
+   ],
+   "Gravitația e mai slabă pe Lună."
+  ],
+  [
+   "Cine a mers pe Lună?",
+   "astronauții",
+   [
+    "pisicile",
+    "nimeni, niciodată",
+    "dinozaurii"
+   ],
+   "Astronauții au mers pe Lună.",
+   "👨‍🚀"
+  ],
+  [
+   "Cât durează până se repetă fazele Lunii?",
+   "cam o lună",
+   [
+    "o zi",
+    "zece ani",
+    "o oră"
+   ],
+   "Fazele se repetă în fiecare lună."
+  ],
+  [
+   "De unde are Luna lumină?",
+   "de la Soare",
+   [
+    "de la becuri",
+    "de la Pământ",
+    "din interiorul ei"
+   ],
+   "Luna e luminată de Soare."
+  ],
+  [
+   "Cum se numește Luna rotundă, întreagă?",
+   "lună plină",
+   [
+    "lună nouă",
+    "seceră",
+    "cometă"
+   ],
+   "Lună plină."
+  ],
+  [
+   "Ce este Luna pentru Pământ?",
+   "satelitul lui natural",
+   [
+    "o stea",
+    "o altă planetă",
+    "un nor"
+   ],
+   "Luna se învârte în jurul Pământului."
+  ],
+  [
+   "De ce au rămas urmele pașilor pe Lună?",
+   "nu bate vântul",
+   [
+    "le păzește cineva",
+    "acolo plouă des",
+    "le-a vopsit cineva"
+   ],
+   "Nu e vânt care să le șteargă."
+  ],
+  [
+   "Luna are lumina ei?",
+   "nu",
+   [
+    "da"
+   ],
+   "Luna primește lumină de la Soare."
+  ],
+  [
+   "Ce formă subțire are Luna după luna nouă?",
+   "de seceră",
+   [
+    "de pătrat",
+    "de stea",
+    "de inimă"
+   ],
+   "O seceră subțire.",
+   "🌙"
+  ],
+  [
+   "Ce face secera seară de seară, la început?",
+   "crește",
+   [
+    "scade",
+    "dispare",
+    "se înroșește"
+   ],
+   "Secera crește până la lună plină."
+  ],
+  [
+   "După cam câte săptămâni de la luna nouă vine luna plină?",
+   "două",
+   [
+    "zece",
+    "una de zile",
+    "douăzeci"
+   ],
+   "Cam două săptămâni."
+  ],
+  [
+   "Ce face Luna după luna plină?",
+   "scade",
+   [
+    "crește mai mult",
+    "se oprește",
+    "se stinge"
+   ],
+   "Apoi Luna scade."
+  ],
+  [
+   "Cum se numesc formele Lunii?",
+   "fazele Lunii",
+   [
+    "anotimpurile",
+    "constelațiile",
+    "orbitele"
+   ],
+   "Fazele Lunii se repetă."
+  ],
+  [
+   "Ce luminează mereu o jumătate din Lună?",
+   "Soarele",
+   [
+    "Pământul",
+    "becul",
+    "o stea mică"
+   ],
+   "Soarele luminează jumătate."
+  ],
+  [
+   "Pe Lună bate vântul?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe Lună nu e aer, deci nici vânt."
+  ],
+  [
+   "Ce poartă astronauții pe Lună?",
+   "costume speciale",
+   [
+    "haine de vară",
+    "pijamale",
+    "costum de baie"
+   ],
+   "Pe Lună nu e aer."
+  ],
+  [
+   "Cum e gravitația pe Lună față de Pământ?",
+   "mai slabă",
+   [
+    "mai puternică",
+    "la fel",
+    "nu există deloc"
+   ],
+   "Totul pare mai ușor."
+  ],
+  [
+   "Ce animal săritor amintește copilul pe Lună?",
+   "cangurul",
+   [
+    "melcul",
+    "peștele",
+    "broasca țestoasă"
+   ],
+   "Aș sări ca un cangur!",
+   "🦘"
+  ],
+  [
+   "Ce desenezi o săptămână, ca temă?",
+   "forma Lunii",
+   [
+    "forma norilor",
+    "stelele toate",
+    "Soarele"
+   ],
+   "Desenezi fazele Lunii."
+  ],
+  [
+   "Unde desenezi formele Lunii?",
+   "într-un caiet",
+   [
+    "pe perete",
+    "pe nisip",
+    "pe mână"
+   ],
+   "Într-un caiet, timp de o săptămână."
+  ],
+  [
+   "Ce e Luna, după lecție?",
+   "un satelit natural",
+   [
+    "o stea mare și fierbinte",
+    "un nor alb, pufos",
+    "o rachetă din metal"
+   ],
+   "Luna se învârte în jurul Pământului."
+  ],
+  [
+   "Luna e o stea?",
+   "nu",
+   [
+    "da"
+   ],
+   "Luna e satelit natural."
+  ],
+  [
+   "Ce s-a ciocnit demult de Pământ, după oamenii de știință?",
+   "un corp mare",
+   [
+    "un nor de ploaie",
+    "o pasăre rătăcită",
+    "o rachetă cu astronauți"
+   ],
+   "Un corp mare din spațiu."
+  ],
+  [
+   "Ce s-a format din bucățile aruncate în spațiu?",
+   "Luna",
+   [
+    "Soarele",
+    "stelele",
+    "Marte"
+   ],
+   "Bucățile s-au adunat încet-încet."
+  ],
+  [
+   "Cum s-au adunat bucățile ca să formeze Luna?",
+   "încet-încet",
+   [
+    "într-o clipă",
+    "deloc",
+    "cu lipici"
+   ],
+   "Foarte încet, mult timp."
+  ],
+  [
+   "Ce vezi pe Lună, ca niște gropi?",
+   "cratere",
+   [
+    "copaci",
+    "case",
+    "râuri"
+   ],
+   "Craterele sunt gropi rotunde."
+  ],
+  [
+   "Ce formă au craterele?",
+   "rotundă",
+   [
+    "pătrată",
+    "de stea",
+    "triunghiulară"
+   ],
+   "Gropi rotunde."
+  ],
+  [
+   "Unde au rămas urmele pașilor astronauților?",
+   "pe Lună",
+   [
+    "pe Soare",
+    "pe Marte",
+    "pe nori"
+   ],
+   "Pe Lună nu bate vântul."
+  ],
+  [
+   "Putem vedea Luna și altfel decât rotundă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Vedem fazele Lunii."
+  ],
+  [
+   "Ce vedem pe cer la lună plină?",
+   "un cerc luminos întreg",
+   [
+    "nimic",
+    "o seceră subțire",
+    "o stea"
+   ],
+   "Luna rotundă."
+  ],
+  [
+   "Ce vedem la lună nouă?",
+   "nimic",
+   [
+    "un cerc întreg",
+    "o seceră mare",
+    "două luni"
+   ],
+   "Nu vedem partea luminată."
+  ],
+  [
+   "Luna se învârte în jurul Soarelui sau al Pământului?",
+   "al Pământului",
+   [
+    "al Soarelui doar",
+    "al lui Jupiter",
+    "al unei stele"
+   ],
+   "Luna e satelitul Pământului."
+  ],
+  [
+   "Lumina Lunii vine de la...",
+   "Soare",
+   [
+    "ea însăși",
+    "Pământ",
+    "stele mici"
+   ],
+   "Luna reflectă lumina Soarelui."
+  ],
+  [
+   "Ce compară lecția cu Soarele care luminează Luna?",
+   "lanterna și mingea",
+   [
+    "un bec stins și o masă",
+    "o oglindă spartă",
+    "un nor și o umbrelă"
+   ],
+   "Lanterna luminează o minge."
+  ],
+  [
+   "Ce ai putea face pe Lună mai ușor ca pe Pământ?",
+   "să sari sus",
+   [
+    "să înoți",
+    "să respiri fără costum",
+    "să zbori cu aripi"
+   ],
+   "Gravitația e mai slabă."
+  ],
+  [
+   "Ce lipsește pe Lună?",
+   "aerul",
+   [
+    "craterele",
+    "praful",
+    "rocile"
+   ],
+   "Pe Lună nu e aer."
+  ],
+  [
+   "Cine luminează Luna noaptea?",
+   "Soarele",
+   [
+    "un bec mare",
+    "Pământul",
+    "stelele mici"
+   ],
+   "Soarele luminează Luna."
+  ],
+  [
+   "Fazele Lunii se repetă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Se repetă în fiecare lună."
+  ],
+  [
+   "Ce cuvânt vine de la Lună: o lună are cam 30 de...",
+   "zile",
+   [
+    "ani",
+    "ore",
+    "minute"
+   ],
+   "Drumul Lunii durează aproape o lună."
+  ],
+  [
+   "Pe Lună plouă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe Lună nu e aer, nici ploaie."
+  ],
+  [
+   "Ce e luna plină: Luna întreagă sau Luna ascunsă?",
+   "Luna întreagă",
+   [
+    "Luna ascunsă",
+    "o seceră",
+    "o stea"
+   ],
+   "Luna plină e rotundă."
+  ],
+  [
+   "Ce e luna nouă: Luna ascunsă sau Luna rotundă?",
+   "Luna ascunsă",
+   [
+    "Luna rotundă",
+    "Luna roșie",
+    "Luna mare"
+   ],
+   "Nu se vede."
+  ],
+  [
+   "Ce formă are Luna, de fapt?",
+   "de minge",
+   [
+    "de seceră mereu",
+    "de farfurie",
+    "de stea"
+   ],
+   "Doar o vedem diferit."
+  ],
+  [
+   "Seceră e o formă a Lunii?",
+   "da",
+   [
+    "nu"
+   ],
+   "Secera e o fază a Lunii."
+  ],
+  [
+   "Ce face Luna în jurul Pământului?",
+   "se învârte",
+   [
+    "stă pe loc",
+    "doarme",
+    "se stinge"
+   ],
+   "Luna se învârte în jurul Pământului."
+  ],
+  [
+   "De ce strălucește Luna?",
+   "o luminează Soarele",
+   [
+    "arde ca un foc",
+    "are becuri",
+    "e o stea"
+   ],
+   "Lumina Soarelui."
+  ],
+  [
+   "Ce poți vedea pe Lună cu ochii, noaptea?",
+   "pete",
+   [
+    "case și drumuri",
+    "copaci verzi",
+    "mări albastre cu valuri"
+   ],
+   "Pete întunecate și luminoase."
+  ],
+  [
+   "Pe ce se plimbă astronauții pe Lună?",
+   "pe praf și roci",
+   [
+    "pe iarbă",
+    "pe apă",
+    "pe zăpadă"
+   ],
+   "Luna are praf și roci."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce este Luna?",
+   "satelitul Pământului",
+   [
+    "o stea mică și rece",
+    "o planetă cu inele mari",
+    "o constelație de stele"
+   ],
+   "Satelitul natural al Pământului."
+  ],
+  [
+   "De ce vedem Luna noaptea, deși nu are lumina ei?",
+   "o luminează Soarele",
+   [
+    "are becuri pe ea",
+    "arde ca un foc",
+    "o luminează Pământul cu farurile mașinilor"
+   ],
+   "Lumina Soarelui ajunge la noi de pe Lună."
+  ],
+  [
+   "De ce arată Luna altfel în fiecare seară?",
+   "vedem altă parte luminată",
+   [
+    "Luna se rupe în bucăți mici",
+    "Luna se micșorează cu adevărat",
+    "norii o taie în fiecare seară"
+   ],
+   "Vedem din partea luminată când mai mult, când mai puțin."
+  ],
+  [
+   "Care e ordinea fazelor după luna nouă?",
+   "seceră, apoi lună plină",
+   [
+    "lună plină, apoi lună nouă",
+    "seceră, apoi lună nouă",
+    "lună nouă, apoi alta"
+   ],
+   "Secera crește până la lună plină."
+  ],
+  [
+   "Ce lipsește: lună nouă, seceră, ...?",
+   "lună plină",
+   [
+    "lună nouă",
+    "stea căzătoare",
+    "eclipsă"
+   ],
+   "Secera crește până la lună plină."
+  ],
+  [
+   "Ce urmează după luna plină?",
+   "Luna scade",
+   [
+    "Luna crește și mai mult",
+    "vine imediat lună nouă",
+    "Luna se oprește pe cer"
+   ],
+   "Scade seară de seară."
+  ],
+  [
+   "Ce urmează după ce Luna scade de tot?",
+   "o nouă lună nouă",
+   [
+    "o lună plină imediat",
+    "nimic, niciodată",
+    "Luna dispare pentru totdeauna"
+   ],
+   "Totul o ia de la capăt."
+  ],
+  [
+   "În cât timp face Luna un drum în jurul Pământului?",
+   "aproape o lună",
+   [
+    "o singură zi",
+    "o săptămână de școală",
+    "un an întreg"
+   ],
+   "De aici vine cuvântul „lună”."
+  ],
+  [
+   "Câte jumătăți din Lună luminează Soarele mereu?",
+   "o jumătate",
+   [
+    "toată Luna",
+    "nimic",
+    "un sfert"
+   ],
+   "Mereu o jumătate."
+  ],
+  [
+   "Ce sunt craterele?",
+   "gropi pe Lună",
+   [
+    "munți de gheață pe Lună",
+    "lacuri cu apă pe Lună",
+    "nori de praf pe Lună"
+   ],
+   "Gropi rotunde pe Lună."
+  ],
+  [
+   "De ce nu se șterg urmele pașilor pe Lună?",
+   "nu e vânt",
+   [
+    "le acoperă zăpada",
+    "le udă ploaia",
+    "le păzesc roboții"
+   ],
+   "Nu e aer, nici vânt."
+  ],
+  [
+   "De ce au nevoie astronauții de costume speciale?",
+   "pe Lună nu e aer",
+   [
+    "pe Lună e prea cald pentru haine",
+    "ca să arate frumos",
+    "ca să plutească pe apă"
+   ],
+   "Costumul le dă aer."
+  ],
+  [
+   "De ce ai sări mai sus pe Lună?",
+   "gravitația e mai slabă",
+   [
+    "ai picioare mai lungi acolo",
+    "bate un vânt puternic de jos",
+    "Luna te împinge cu putere"
+   ],
+   "Totul pare mai ușor."
+  ],
+  [
+   "Cum s-a format Luna, după oamenii de știință?",
+   "din bucăți, după o ciocnire",
+   [
+    "dintr-un nor mare de ploaie",
+    "dintr-o stea căzută din cer",
+    "a fost construită de oameni"
+   ],
+   "Bucăți aruncate după o ciocnire cu Pământul."
+  ],
+  [
+   "Ce greșește Ana: „Luna are lumina ei”?",
+   "Luna e luminată de Soare",
+   [
+    "Luna e luminată de becuri",
+    "Luna nu luminează deloc",
+    "nu greșește"
+   ],
+   "Luna primește lumină."
+  ],
+  [
+   "Ce greșește Radu: „Luna se învârte în jurul Soarelui, nu al Pământului”?",
+   "Luna e satelitul Pământului",
+   [
+    "Luna stă pe loc",
+    "Luna se învârte în jurul lui Marte",
+    "nu greșește deloc"
+   ],
+   "Se învârte în jurul Pământului."
+  ],
+  [
+   "Ce greșește Ioana: „Pe Lună bate vântul”?",
+   "acolo nu e aer",
+   [
+    "pe Lună bate vântul doar seara",
+    "pe Lună plouă des, nu bate vânt",
+    "nu greșește deloc"
+   ],
+   "Fără aer, fără vânt."
+  ],
+  [
+   "Ce greșește Mihai: „Luna plină e când nu se vede Luna”?",
+   "atunci e lună nouă",
+   [
+    "atunci e o seceră subțire",
+    "atunci e o eclipsă de Soare",
+    "nu greșește deloc"
+   ],
+   "Lună plină = Luna întreagă."
+  ],
+  [
+   "Ce greșește Elena: „Fazele Lunii nu se repetă”?",
+   "se repetă în fiecare lună",
+   [
+    "se repetă o dată la zece ani",
+    "nu există faze",
+    "nu greșește"
+   ],
+   "Totul o ia de la capăt."
+  ],
+  [
+   "Care nu se potrivește: lună nouă, seceră, lună plină, constelație?",
+   "constelația",
+   [
+    "luna nouă, cea ascunsă",
+    "secera subțire",
+    "luna plină, rotundă"
+   ],
+   "Constelația nu e fază a Lunii."
+  ],
+  [
+   "Care nu se potrivește: cratere, praf, roci, păduri (pe Lună)?",
+   "pădurile",
+   [
+    "craterele",
+    "praful",
+    "rocile"
+   ],
+   "Pe Lună nu sunt păduri."
+  ],
+  [
+   "Care nu se potrivește: Luna, satelit, Pământ, stea (ce e Luna)?",
+   "stea",
+   [
+    "satelit",
+    "natural",
+    "al Pământului"
+   ],
+   "Luna nu e stea."
+  ],
+  [
+   "Ce e asemănător la Lună și la mingea din experimentul cu lanterna?",
+   "sunt luminate din afară",
+   [
+    "amândouă au lumina lor proprie",
+    "amândouă sunt stele fierbinți",
+    "amândouă sunt reci și albastre"
+   ],
+   "Lanterna luminează mingea, Soarele luminează Luna."
+  ],
+  [
+   "Ce e diferit între Soare și Lună?",
+   "Soarele are lumina lui, Luna nu",
+   [
+    "Luna are lumina ei, Soarele nu",
+    "amândouă sunt stele",
+    "amândouă se învârt în jurul Pământului"
+   ],
+   "Soarele e stea, Luna e satelit."
+  ],
+  [
+   "Ce ar vedea un copil care desenează Luna o săptămână, după luna nouă?",
+   "o seceră care crește",
+   [
+    "o lună plină mereu",
+    "nimic toată săptămâna",
+    "o lună pătrată"
+   ],
+   "Secera crește."
+  ],
+  [
+   "Ce ar vedea un copil care desenează Luna o săptămână, după luna plină?",
+   "o Lună care scade",
+   [
+    "o seceră care crește",
+    "aceeași Lună plină",
+    "o Lună pătrată"
+   ],
+   "După luna plină, scade."
+  ],
+  [
+   "Ce faze vezi într-o lună întreagă?",
+   "toate fazele",
+   [
+    "doar luna plină, mereu",
+    "doar luna nouă, mereu",
+    "doar secera subțire"
+   ],
+   "Fazele se repetă în fiecare lună."
+  ],
+  [
+   "Câte zile are cam o lună?",
+   "30",
+   [
+    "7",
+    "12",
+    "100"
+   ],
+   "O lună are cam 30 de zile."
+  ],
+  [
+   "Câte săptămâni sunt cam de la lună nouă la lună plină?",
+   "2",
+   [
+    "1",
+    "4",
+    "6"
+   ],
+   "Cam două săptămâni."
+  ],
+  [
+   "Ce e o „seceră” pe cer?",
+   "o fază a Lunii",
+   [
+    "o stea căzătoare, grăbită",
+    "un nor subțire de seară",
+    "o planetă cu inele"
+   ],
+   "O fază subțire, ca un corn."
+  ],
+  [
+   "Ce s-ar întâmpla cu urmele pașilor pe o plajă de pe Pământ?",
+   "s-ar șterge",
+   [
+    "ar rămâne acolo mereu, neatinse",
+    "ar zbura până pe Lună",
+    "s-ar face tot mai adânci"
+   ],
+   "Le-ar șterge vântul și valurile."
+  ],
+  [
+   "Ce poți face pe Pământ, dar nu pe Lună fără costum?",
+   "să respiri",
+   [
+    "să sari",
+    "să mergi",
+    "să privești"
+   ],
+   "Pe Lună nu e aer."
+  ],
+  [
+   "Ce animal s-ar descurca bine sărind pe Lună, ca în lecție?",
+   "cangurul",
+   [
+    "peștele auriu",
+    "melcul de grădină",
+    "balena albastră"
+   ],
+   "Cangurul sare mult."
+  ],
+  [
+   "Ce e mai mare: Pământul sau Luna?",
+   "Pământul",
+   [
+    "Luna",
+    "sunt la fel",
+    "nu se știe"
+   ],
+   "Luna e mai mică."
+  ],
+  [
+   "Ce e mai aproape de noi: Luna sau Soarele?",
+   "Luna",
+   [
+    "Soarele",
+    "sunt la fel",
+    "stelele"
+   ],
+   "Luna e vecina noastră."
+  ],
+  [
+   "De ce Luna pare mare pe cer?",
+   "e aproape de Pământ",
+   [
+    "e mai mare ca Soarele",
+    "e o stea uriașă",
+    "e lipită de cer"
+   ],
+   "Luna e cea mai apropiată."
+  ],
+  [
+   "Ce face Luna în timp ce Pământul se rotește?",
+   "se învârte în jurul lui",
+   [
+    "stă lipită de Soare",
+    "se rotește în jurul lui Marte",
+    "cade spre Pământ"
+   ],
+   "Luna e satelit."
+  ],
+  [
+   "Cine a mers primul pe Lună?",
+   "astronauții",
+   [
+    "roboți cu aripi mari",
+    "păsări migratoare",
+    "nimeni, niciodată"
+   ],
+   "Oameni în costume speciale."
+  ],
+  [
+   "Ce e un astronaut?",
+   "un om care zboară în spațiu",
+   [
+    "un om care înoată în ocean",
+    "un om care face pâine",
+    "un om care pictează tablouri"
+   ],
+   "Astronauții zboară în spațiu."
+  ],
+  [
+   "Ce aduce lumina Lunii pe Pământ noaptea?",
+   "lumina Soarelui",
+   [
+    "lumina becurilor din oraș",
+    "lumina focului din vulcani",
+    "lumina stelelor căzute"
+   ],
+   "Luna trimite lumina primită de la Soare."
+  ],
+  [
+   "Ce formă are Luna, de fapt, chiar când o vedem ca seceră?",
+   "rotundă",
+   [
+    "tot de seceră, subțire",
+    "pătrată, ca o cutie",
+    "plată, ca o farfurie"
+   ],
+   "Rotundă, ca o minge."
+  ],
+  [
+   "Ce ar desena un copil la lună plină?",
+   "un cerc întreg",
+   [
+    "o seceră subțire",
+    "nimic",
+    "o stea"
+   ],
+   "Luna plină e rotundă."
+  ],
+  [
+   "Ce ar desena un copil la lună nouă?",
+   "cerul fără Lună",
+   [
+    "un cerc întreg și galben",
+    "o seceră mare și groasă",
+    "două luni una lângă alta"
+   ],
+   "Luna nouă nu se vede."
+  ],
+  [
+   "Ce vezi mai bine noaptea, la lună plină?",
+   "tot ce e în jur",
+   [
+    "mai multe stele decât de obicei",
+    "nimic, e întuneric de tot",
+    "Soarele, care răsare"
+   ],
+   "Luna plină luminează noaptea."
+  ],
+  [
+   "Ce poveste despre Lună ai învățat?",
+   "cum s-a format",
+   [
+    "cum Luna a căzut din cer",
+    "cum Luna e făcută din brânză",
+    "cum Luna e o lampă aprinsă"
+   ],
+   "Din bucăți, după o ciocnire."
+  ],
+  [
+   "Unde nu ar rămâne urme de pași mult timp?",
+   "pe nisipul de la mare",
+   [
+    "pe Lună, unde nu e vânt",
+    "pe praful de pe Lună",
+    "într-un crater de pe Lună"
+   ],
+   "Vântul și apa le șterg."
+  ],
+  [
+   "Ce se învârte în jurul Pământului?",
+   "Luna",
+   [
+    "Soarele",
+    "Marte",
+    "stelele"
+   ],
+   "Luna e satelitul Pământului."
+  ],
+  [
+   "Ce se învârte în jurul Soarelui?",
+   "Pământul",
+   [
+    "Luna doar",
+    "stelele toate",
+    "Universul"
+   ],
+   "Pământul se învârte în jurul Soarelui."
+  ],
+  [
+   "Ce face secera după luna nouă, seară de seară?",
+   "crește",
+   [
+    "scade",
+    "dispare imediat",
+    "se face pătrată"
+   ],
+   "Crește spre lună plină."
+  ],
+  [
+   "Ce lumină vedem când privim Luna?",
+   "lumina Soarelui",
+   [
+    "lumina Lunii proprie",
+    "lumina Pământului",
+    "lumina becurilor"
+   ],
+   "Luna o trimite spre noi."
+  ],
+  [
+   "Ce ai observa după o săptămână de desene ale Lunii?",
+   "forma ei se schimbă",
+   [
+    "forma rămâne mereu aceeași",
+    "Luna dispare de tot",
+    "Luna devine pătrată"
+   ],
+   "Așa vezi fazele."
+  ],
+  [
+   "Cum se numește un om care merge pe Lună?",
+   "astronaut",
+   [
+    "pilot de avion",
+    "marinar",
+    "scafandru"
+   ],
+   "Astronauții poartă costume speciale."
+  ],
+  [
+   "Ce lipsește pe Lună, de aceea nu bate vântul?",
+   "aerul",
+   [
+    "praful",
+    "rocile",
+    "craterele"
+   ],
+   "Fără aer nu e vânt."
+  ],
+  [
+   "Ce sunt gropile rotunde de pe Lună?",
+   "cratere",
+   [
+    "lacuri",
+    "faze",
+    "orbite"
+   ],
+   "Pe Lună sunt multe cratere."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce face Luna și ce face Pământul?",
+   "se învârt: Luna în jurul Pământului, Pământul în jurul Soarelui",
+   [
+    "Pământul se învârte în jurul Lunii",
+    "Soarele se învârte în jurul Lunii",
+    "stau toate pe loc, nemișcate"
+   ],
+   "Luna e satelit, Pământul e planetă."
+  ],
+  [
+   "Pune fazele în ordine: lună plină, seceră, lună nouă. Ce e primul, după ce Luna dispare?",
+   "lună nouă",
+   [
+    "lună plină",
+    "seceră",
+    "eclipsă"
+   ],
+   "Lună nouă, seceră, lună plină."
+  ],
+  [
+   "Pune fazele în ordine: seceră, lună nouă, lună plină. Ce e la mijloc?",
+   "seceră",
+   [
+    "lună nouă",
+    "lună plină",
+    "eclipsă"
+   ],
+   "Lună nouă, seceră, lună plină."
+  ],
+  [
+   "Azi e lună plină. Cum va fi Luna peste câteva seri?",
+   "mai mică",
+   [
+    "mai mare decât azi",
+    "la fel de rotundă",
+    "pătrată, ca o cutie"
+   ],
+   "După luna plină, Luna scade."
+  ],
+  [
+   "Azi e lună nouă. Cum va fi Luna peste o săptămână?",
+   "o seceră crescută",
+   [
+    "lună plină de mult timp",
+    "tot lună nouă, ascunsă",
+    "o stea mică și roșie"
+   ],
+   "Secera crește spre lună plină."
+  ],
+  [
+   "Dacă azi e lună nouă, cam peste câte săptămâni e lună plină?",
+   "2",
+   [
+    "1",
+    "4",
+    "6"
+   ],
+   "Cam două săptămâni."
+  ],
+  [
+   "Dacă azi e lună plină, cam peste câte săptămâni e lună nouă?",
+   "2",
+   [
+    "1",
+    "3",
+    "8"
+   ],
+   "Luna scade cam două săptămâni."
+  ],
+  [
+   "Câte luni pline sunt cam într-un an?",
+   "12",
+   [
+    "1",
+    "4",
+    "52"
+   ],
+   "O lună plină în fiecare lună."
+  ],
+  [
+   "Ce e greșit: „Luna se micșorează cu adevărat în fiecare seară”?",
+   "Luna nu se micșorează",
+   [
+    "Luna crește cu adevărat",
+    "Luna se topește încet",
+    "nu e nimic greșit aici"
+   ],
+   "Vedem doar mai puțin din partea luminată."
+  ],
+  [
+   "Ce e greșit: „Luna e o stea care arde”?",
+   "Luna e un satelit",
+   [
+    "Luna e o planetă cu inele",
+    "Luna e un nor mare și alb",
+    "nu e nimic greșit aici"
+   ],
+   "Luna e luminată de Soare."
+  ],
+  [
+   "Ce e greșit: „Urmele de pe Lună le-a acoperit ploaia”?",
+   "pe Lună nu plouă",
+   [
+    "pe Lună ninge, nu plouă",
+    "urmele au fost luate de oameni",
+    "nu e nimic greșit aici"
+   ],
+   "Și nici nu bate vântul."
+  ],
+  [
+   "Ce e adevărat?",
+   "Soarele luminează jumătate din Lună",
+   [
+    "Luna e luminată de Pământ",
+    "Luna are lumina ei proprie",
+    "Soarele luminează toată Luna mereu"
+   ],
+   "Mereu o jumătate."
+  ],
+  [
+   "Ce nu e adevărat despre Lună?",
+   "pe ea respiri fără costum",
+   [
+    "Luna are multe cratere rotunde",
+    "pe Lună nu bate vântul",
+    "Luna e satelitul Pământului"
+   ],
+   "Pe Lună nu e aer."
+  ],
+  [
+   "Ce e fals?",
+   "luna nouă e Luna rotundă, întreagă",
+   [
+    "luna plină e rotundă",
+    "secera e subțire",
+    "fazele se repetă"
+   ],
+   "Luna nouă nu se vede."
+  ],
+  [
+   "Ce experiment arată de ce Luna e luminată?",
+   "lanterna și mingea",
+   [
+    "un pahar cu apă pus la soare",
+    "o lumânare stinsă pe masă",
+    "un nor de vată pe sfoară"
+   ],
+   "Lanterna luminează mingea ca Soarele Luna."
+  ],
+  [
+   "În experimentul cu lanterna și mingea, ce face lanterna?",
+   "e Soarele",
+   [
+    "e Luna",
+    "e Pământul",
+    "e o stea mică"
+   ],
+   "Lanterna luminează ca Soarele."
+  ],
+  [
+   "În experiment, ce face mingea luminată?",
+   "e Luna",
+   [
+    "e Soarele",
+    "e lanterna",
+    "e o stea"
+   ],
+   "Mingea primește lumina."
+  ],
+  [
+   "De ce Pământul nu păstrează urmele ca Luna?",
+   "pe Pământ e vânt și ploaie",
+   [
+    "pe Pământ e mai cald",
+    "pe Pământ nu există praf",
+    "pe Pământ urmele sunt păzite"
+   ],
+   "Vântul, ploaia și apa le șterg."
+  ],
+  [
+   "Ce s-ar întâmpla cu o minge aruncată pe Lună?",
+   "ar zbura mai departe",
+   [
+    "ar cădea imediat, lângă tine",
+    "ar plesni din cauza frigului",
+    "ar rămâne lipită de mână"
+   ],
+   "Gravitația e mai slabă."
+  ],
+  [
+   "Ce ar avea nevoie un copil ca să se joace pe Lună?",
+   "un costum special",
+   [
+    "doar un tricou subțire",
+    "doar o umbrelă colorată",
+    "doar ochelari de soare"
+   ],
+   "Costumul îi dă aer."
+  ],
+  [
+   "Ce poți observa la Lună cu un binoclu, cu un adult?",
+   "cratere și pete",
+   [
+    "copaci și case",
+    "oameni pe stradă",
+    "râuri care curg"
+   ],
+   "Craterele se văd."
+  ],
+  [
+   "Ce e la fel la Lună și Pământ?",
+   "sunt luminate de Soare",
+   [
+    "amândouă au aer de respirat",
+    "amândouă au mări cu apă",
+    "amândouă au păduri verzi"
+   ],
+   "Soarele le luminează pe amândouă."
+  ],
+  [
+   "Ce e diferit între Lună și Pământ?",
+   "Pământul are aer, Luna nu",
+   [
+    "Luna are aer, Pământul nu",
+    "sunt la fel",
+    "Luna e mai mare"
+   ],
+   "Pe Lună nu e aer."
+  ],
+  [
+   "Ce copil explică bine fazele Lunii?",
+   "Sara: vedem altă parte luminată",
+   [
+    "Vlad: Luna se rupe în bucăți",
+    "Ilinca: norii mănâncă Luna",
+    "Matei: Luna se stinge încet"
+   ],
+   "Vedem mai mult sau mai puțin din partea luminată."
+  ],
+  [
+   "Ce copil explică bine lumina Lunii?",
+   "Dan: lumina vine de la Soare",
+   [
+    "Ion: Luna are becuri",
+    "Eva: Luna e un foc",
+    "Tudor: lumina vine de la Pământ"
+   ],
+   "Luna reflectă lumina Soarelui."
+  ],
+  [
+   "Ce cuvânt lipsește: „Gropile rotunde de pe Lună se numesc ___.”",
+   "cratere",
+   [
+    "faze",
+    "sateliți",
+    "orbite"
+   ],
+   "Craterele."
+  ],
+  [
+   "Ce cuvânt lipsește: „Luna este ___ natural al Pământului.”",
+   "satelitul",
+   [
+    "steaua",
+    "planeta",
+    "craterul"
+   ],
+   "Luna e satelit."
+  ],
+  [
+   "Ce cuvânt lipsește: „Formele Lunii se numesc ___.”",
+   "fazele Lunii",
+   [
+    "craterele",
+    "orbitele",
+    "constelațiile"
+   ],
+   "Fazele Lunii."
+  ],
+  [
+   "Ce ar fi diferit dacă Luna ar avea lumina ei?",
+   "ar fi mereu întreagă",
+   [
+    "am vedea-o mereu ca o seceră",
+    "n-am mai vedea-o deloc pe cer",
+    "ar fi exact la fel ca acum"
+   ],
+   "N-ar mai avea faze."
+  ],
+  [
+   "De ce nu vedem Luna la lună nouă?",
+   "partea luminată nu e spre noi",
+   [
+    "Luna a plecat în altă parte",
+    "Luna doarme toată noaptea",
+    "Luna s-a stins ca un bec"
+   ],
+   "Partea luminată e întoarsă dinspre noi."
+  ],
+  [
+   "Ce înseamnă că gravitația e mai slabă pe Lună?",
+   "sărim mai sus",
+   [
+    "lucrurile cad mult mai repede",
+    "nu poți merge deloc pe ea",
+    "totul e de două ori mai greu"
+   ],
+   "Lucrurile par mai ușoare."
+  ],
+  [
+   "Ce s-ar întâmpla cu urmele pașilor de pe Lună peste mulți ani?",
+   "ar rămâne tot acolo",
+   [
+    "le-ar șterge vântul",
+    "le-ar acoperi iarba",
+    "le-ar spăla ploaia"
+   ],
+   "Pe Lună nu e vânt."
+  ],
+  [
+   "Ce corp din spațiu ar fi lovit Pământul, după oamenii de știință?",
+   "un corp mare",
+   [
+    "un fulg",
+    "o rândunică",
+    "o minge de fotbal"
+   ],
+   "Din bucăți s-a format Luna."
+  ],
+  [
+   "Ce s-a întâmplat după ciocnire?",
+   "s-a format Luna",
+   [
+    "s-a format Soarele cel mare",
+    "a apărut viața pe Pământ",
+    "a dispărut Pământul de tot"
+   ],
+   "Bucățile s-au adunat încet-încet."
+  ],
+  [
+   "Când s-a format Luna?",
+   "demult",
+   [
+    "ieri, după-amiază",
+    "anul trecut, în vacanță",
+    "după dispariția dinozaurilor"
+   ],
+   "Când Pământul era foarte tânăr."
+  ],
+  [
+   "Ana vede o seceră ce crește de la o seară la alta. Ce fază urmează?",
+   "lună plină",
+   [
+    "lună nouă",
+    "seceră mai mică",
+    "eclipsă"
+   ],
+   "Secera crește spre lună plină."
+  ],
+  [
+   "Radu vede Luna rotundă. După două săptămâni ce vede?",
+   "lună nouă",
+   [
+    "tot lună plină, rotundă",
+    "o lună mai mare și roșie",
+    "două luni una lângă alta"
+   ],
+   "Luna scade până dispare."
+  ],
+  [
+   "Mihai desenează Luna 7 seri, câte o dată. Câte desene are?",
+   "7",
+   [
+    "1",
+    "14",
+    "30"
+   ],
+   "7 seri = 7 desene."
+  ],
+  [
+   "Elena desenează 3 seri și apoi încă 4. Câte desene are?",
+   "7",
+   [
+    "6",
+    "8",
+    "12"
+   ],
+   "3 + 4 = 7."
+  ],
+  [
+   "Ce ar fi greu de făcut pe Lună, chiar cu costum?",
+   "să înalți un zmeu",
+   [
+    "să sari foarte sus",
+    "să lași urme în praf",
+    "să mergi pe roci și praf"
+   ],
+   "Zmeul are nevoie de vânt."
+  ],
+  [
+   "De ce un zmeu nu ar zbura pe Lună?",
+   "nu e vânt",
+   [
+    "e prea cald",
+    "e prea mare",
+    "e prea luminos"
+   ],
+   "Zmeul are nevoie de vânt."
+  ],
+  [
+   "Ce lucru de pe Lună arată că acolo nu e vânt?",
+   "urmele pașilor",
+   [
+    "craterele rotunde și adânci",
+    "praful gri de pe jos",
+    "lumina Soarelui pe Lună"
+   ],
+   "Urmele nu s-au șters."
+  ],
+  [
+   "Ce e mai potrivit despre Lună: satelit sau stea?",
+   "satelit",
+   [
+    "stea",
+    "planetă",
+    "cometă"
+   ],
+   "Luna e satelit natural."
+  ],
+  [
+   "Ce ar arăta un desen corect cu Soarele, Pământul și Luna?",
+   "Luna în jurul Pământului",
+   [
+    "Pământul luminând Soarele",
+    "Luna în mijlocul tuturor",
+    "Soarele învârtindu-se în jurul Lunii"
+   ],
+   "Soarele luminează, Luna se învârte în jurul Pământului."
+  ],
+  [
+   "Ce corp ceresc nu are lumina lui, ca Luna?",
+   "Pământul",
+   [
+    "Soarele",
+    "o stea",
+    "steaua polară"
+   ],
+   "Pământul e luminat de Soare."
+  ],
+  [
+   "Ce corp ceresc are lumina lui, spre deosebire de Lună?",
+   "Soarele",
+   [
+    "Pământul",
+    "Luna plină",
+    "Marte"
+   ],
+   "Soarele e stea."
+  ],
+  [
+   "De ce se schimbă forma Lunii, dar nu și a Soarelui?",
+   "Luna e luminată din afară",
+   [
+    "Soarele se învârte mai repede",
+    "Luna e mult mai mică decât Soarele",
+    "Soarele e mai aproape de noi"
+   ],
+   "Soarele are lumina lui."
+  ],
+  [
+   "Câte faze principale am învățat: lună nouă, seceră, lună plină?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Trei faze principale."
+  ],
+  [
+   "Ce faci ca să vezi bine fazele Lunii?",
+   "o privești seară de seară",
+   [
+    "o privești o dată pe an",
+    "te uiți ziua la Soare",
+    "stai în casă cu draperia trasă"
+   ],
+   "În fiecare seară senină."
+  ],
+  [
+   "Ce ar spune Labo despre Lună?",
+   "„Are lumina Soarelui!”",
+   [
+    "„Are becuri înăuntru!”",
+    "„E o stea care arde!”",
+    "„E un nor alb și pufos!”"
+   ],
+   "Strălucește cu lumina Soarelui."
+  ],
+  [
+   "Ce ar face copilul pe Lună, după lecție?",
+   "ar sări ca un cangur",
+   [
+    "ar înota",
+    "ar respira fără costum",
+    "ar culege flori"
+   ],
+   "Gravitația e mai slabă."
+  ],
+  [
+   "De ce pare Luna că „se rupe” în seceră?",
+   "vedem doar o parte",
+   [
+    "o mănâncă norii, bucată cu bucată",
+    "se sparge în mai multe bucăți",
+    "o taie vântul de pe cer"
+   ],
+   "Doar o parte din jumătatea luminată."
+  ]
+ ]
+}

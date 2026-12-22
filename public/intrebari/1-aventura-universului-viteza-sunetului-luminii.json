@@ -1,0 +1,1610 @@
+{
+ "id": "1-aventura-universului-viteza-sunetului-luminii",
+ "titlu": "Cine ajunge primul? Viteza sunetului și viteza luminii",
+ "clasa": 1,
+ "materie": "aventura-universului",
+ "usor": [
+  [
+   "Ce este mai rapid?",
+   "lumina",
+   [
+    "sunetul",
+    "un avion obișnuit",
+    "un tren rapid"
+   ],
+   "Lumina e cea mai rapidă din Univers.",
+   "💡"
+  ],
+  [
+   "La furtună, mai întâi...",
+   "vedem fulgerul",
+   [
+    "auzim tunetul",
+    "simțim ploaia pe nas",
+    "auzim vântul în frunze"
+   ],
+   "Lumina ajunge întâi.",
+   "⚡"
+  ],
+  [
+   "La artificii, ce se întâmplă mai întâi?",
+   "vedem luminile",
+   [
+    "auzim pocnetul",
+    "simțim mirosul de fum",
+    "nu se întâmplă nimic"
+   ],
+   "Lumina e mai rapidă.",
+   "🎆"
+  ],
+  [
+   "În spațiu este...",
+   "liniște",
+   [
+    "mult zgomot",
+    "muzică tare",
+    "vânt care șuieră"
+   ],
+   "În spațiu nu e aer."
+  ],
+  [
+   "Sunetul are nevoie de...",
+   "aer, apă sau lucruri solide",
+   [
+    "lumină puternică",
+    "întuneric deplin",
+    "căldură de la Soare"
+   ],
+   "Sunetul călătorește prin ele."
+  ],
+  [
+   "Lumina Soarelui ajunge la noi prin...",
+   "spațiu",
+   [
+    "tuneluri",
+    "nori de ploaie",
+    "țevi de apă"
+   ],
+   "Lumina trece prin spațiul gol.",
+   "☀️"
+  ],
+  [
+   "Când e furtună, unde stăm?",
+   "în casă",
+   [
+    "sub un copac înalt",
+    "pe câmp deschis",
+    "în vârful dealului"
+   ],
+   "Stăm la adăpost.",
+   "🏠"
+  ],
+  [
+   "Numeri puțin între fulger și tunet. Furtuna este...",
+   "aproape",
+   [
+    "foarte departe",
+    "pe altă planetă",
+    "în altă țară"
+   ],
+   "Puțin = aproape."
+  ],
+  [
+   "Sunetul trece și prin lemnul băncii?",
+   "da",
+   [
+    "nu"
+   ],
+   "Pune urechea pe bancă și ascultă."
+  ],
+  [
+   "În timpul furtunii, ce observăm mai întâi?",
+   "fulgerul",
+   [
+    "tunetul",
+    "curcubeul",
+    "soarele"
+   ],
+   "Întâi vedem fulgerul."
+  ],
+  [
+   "Cine este mai rapid: lumina sau sunetul?",
+   "lumina",
+   [
+    "sunetul",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Lumina e mult mai rapidă."
+  ],
+  [
+   "Ai numărat mult între fulger și tunet. Furtuna este...",
+   "departe",
+   [
+    "chiar deasupra noastră",
+    "în camera ta",
+    "lângă geam"
+   ],
+   "Mult = departe."
+  ],
+  [
+   "De ce nu se aud sunete în spațiu?",
+   "nu este aer",
+   [
+    "e prea frig",
+    "e prea întuneric",
+    "e prea mult loc gol pentru urechi"
+   ],
+   "Sunetul are nevoie de aer."
+  ],
+  [
+   "Ce sunet face tunetul?",
+   "bum",
+   [
+    "miau",
+    "cip-cirip",
+    "tic-tac"
+   ],
+   "Tunetul bubuie."
+  ],
+  [
+   "Ce vedem în timpul furtunii, sus pe cer?",
+   "fulgere",
+   [
+    "stele",
+    "curcubeie",
+    "avioane de hârtie"
+   ],
+   "Fulgerele luminează cerul."
+  ],
+  [
+   "Unde se fac fulgerul și tunetul?",
+   "sus, în nori",
+   [
+    "în pământ",
+    "în mare",
+    "în copaci"
+   ],
+   "Sus, în nori.",
+   "⛈️"
+  ],
+  [
+   "Se fac fulgerul și tunetul în același timp?",
+   "da",
+   [
+    "nu"
+   ],
+   "Dar ajung la noi pe rând."
+  ],
+  [
+   "Ce auzim după fulger?",
+   "tunetul",
+   [
+    "ploaia de vară",
+    "cântecul păsărilor",
+    "nimic"
+   ],
+   "Tunetul vine după."
+  ],
+  [
+   "Ce e cea mai rapidă din tot Universul?",
+   "lumina",
+   [
+    "sunetul",
+    "racheta",
+    "vântul"
+   ],
+   "Nimic nu e mai rapid decât lumina."
+  ],
+  [
+   "E sunetul mai rapid decât un avion obișnuit?",
+   "da",
+   [
+    "nu"
+   ],
+   "Sunetul e rapid, dar lumina mult mai rapidă."
+  ],
+  [
+   "La artificii, ce auzim după lumini?",
+   "pocnetul",
+   [
+    "nimic",
+    "o melodie",
+    "un clopoțel"
+   ],
+   "Sunetul vine după lumină."
+  ],
+  [
+   "Cu ce putem afla dacă furtuna e departe?",
+   "numărând între fulger și tunet",
+   [
+    "privind în oglindă",
+    "ascultând radioul",
+    "atingând ploaia"
+   ],
+   "Numără încet până auzi tunetul."
+  ],
+  [
+   "Cum numărăm între fulger și tunet?",
+   "încet: unu, doi, trei",
+   [
+    "foarte repede",
+    "din doi în doi",
+    "de la zece în jos"
+   ],
+   "Numărăm încet."
+  ],
+  [
+   "De unde numărăm fulgerele și tunetele?",
+   "din casă",
+   [
+    "de pe câmp",
+    "din copac",
+    "din curte"
+   ],
+   "Doar din casă, cu un adult."
+  ],
+  [
+   "Cu cine numărăm între fulger și tunet?",
+   "cu un adult",
+   [
+    "singuri afară",
+    "cu pisica afară",
+    "cu nimeni"
+   ],
+   "Siguranța e importantă."
+  ],
+  [
+   "Cât durează lumina Soarelui să ajungă la noi?",
+   "cam opt minute",
+   [
+    "o secundă",
+    "o zi",
+    "un an"
+   ],
+   "Soarele e foarte departe."
+  ],
+  [
+   "Îl auzim pe Soare?",
+   "nu",
+   [
+    "da"
+   ],
+   "În spațiu nu e aer."
+  ],
+  [
+   "De ce vedem Soarele și stelele?",
+   "lumina trece prin spațiu",
+   [
+    "sunetul trece prin spațiu",
+    "stelele sunt aproape",
+    "stelele au becuri"
+   ],
+   "Lumina nu are nevoie de aer."
+  ],
+  [
+   "Are lumina nevoie de aer?",
+   "nu",
+   [
+    "da"
+   ],
+   "Lumina trece prin spațiul gol."
+  ],
+  [
+   "Are sunetul nevoie de aer sau de alt material?",
+   "da",
+   [
+    "nu"
+   ],
+   "Aer, apă sau lucruri solide."
+  ],
+  [
+   "Unde pui urechea în experimentul din clasă?",
+   "pe bancă",
+   [
+    "pe geam",
+    "pe tablă",
+    "pe ușă"
+   ],
+   "Colegul bate la celălalt capăt."
+  ],
+  [
+   "Ce face colegul în experiment?",
+   "bate ușor cu degetul în bancă",
+   [
+    "cântă tare",
+    "strigă",
+    "fluieră"
+   ],
+   "Sunetul vine prin lemn."
+  ],
+  [
+   "Prin ce ajunge sunetul la tine, în experiment?",
+   "prin lemn",
+   [
+    "prin lumină",
+    "prin spațiu",
+    "prin vid"
+   ],
+   "Lemnul băncii duce sunetul."
+  ],
+  [
+   "Ce credea copilul la început că e mai rapid?",
+   "sunetul",
+   [
+    "lumina",
+    "avionul",
+    "mașina"
+   ],
+   "Credea că sunetul, dar e lumina."
+  ],
+  [
+   "De ce credea copilul că sunetul e rapid?",
+   "îl aude imediat când strigă",
+   [
+    "îl vede pe cer",
+    "îl miroase",
+    "îl atinge"
+   ],
+   "Sunetul e rapid, dar lumina e și mai rapidă."
+  ],
+  [
+   "Ce e mai lent: lumina sau sunetul?",
+   "sunetul",
+   [
+    "lumina",
+    "amândouă la fel",
+    "niciunul"
+   ],
+   "Sunetul rămâne în urma luminii."
+  ],
+  [
+   "Ce vedem la artificii?",
+   "lumini colorate",
+   [
+    "nori de ploaie",
+    "stele căzătoare",
+    "soarele"
+   ],
+   "Apoi auzim pocnetul."
+  ],
+  [
+   "Ce simțim cu urechile?",
+   "sunetul",
+   [
+    "lumina",
+    "culoarea",
+    "forma"
+   ],
+   "Auzim cu urechile.",
+   "👂"
+  ],
+  [
+   "Ce simțim cu ochii?",
+   "lumina",
+   [
+    "sunetul",
+    "mirosul",
+    "gustul"
+   ],
+   "Vedem cu ochii.",
+   "👀"
+  ],
+  [
+   "Ce lipsește în spațiu, de aceea e liniște?",
+   "aerul",
+   [
+    "lumina",
+    "stelele",
+    "planetele"
+   ],
+   "Fără aer, fără sunet."
+  ],
+  [
+   "Prin ce mai poate merge sunetul, în afară de aer?",
+   "prin apă",
+   [
+    "prin vid",
+    "prin spațiu gol",
+    "prin nimic"
+   ],
+   "Și prin lucruri solide."
+  ],
+  [
+   "E sigur să stai sub un copac la furtună?",
+   "nu",
+   [
+    "da"
+   ],
+   "Stăm în casă, la adăpost."
+  ],
+  [
+   "Ce ajunge primul la noi de la furtună?",
+   "lumina fulgerului",
+   [
+    "sunetul tunetului",
+    "ploaia",
+    "vântul"
+   ],
+   "Lumina e mai rapidă."
+  ],
+  [
+   "Ce ajunge al doilea la noi de la furtună?",
+   "sunetul tunetului",
+   [
+    "lumina fulgerului",
+    "nimic",
+    "Soarele"
+   ],
+   "Sunetul e mai lent."
+  ],
+  [
+   "Lumina e mai rapidă decât sunetul?",
+   "da",
+   [
+    "nu"
+   ],
+   "Mult, mult mai rapidă."
+  ],
+  [
+   "Ce face lumina prin spațiul gol?",
+   "trece",
+   [
+    "se oprește",
+    "se stinge",
+    "se întoarce"
+   ],
+   "De aceea vedem stelele."
+  ],
+  [
+   "Ce face sunetul în spațiul gol?",
+   "nu poate merge",
+   [
+    "merge foarte repede",
+    "se face mai tare",
+    "cântă"
+   ],
+   "Nu are aer."
+  ],
+  [
+   "Ce fel de furtună e în lecție?",
+   "o furtună de vară",
+   [
+    "o furtună de zăpadă",
+    "o furtună de nisip",
+    "o furtună în spațiu"
+   ],
+   "Cu fulgere și tunete."
+  ],
+  [
+   "Ce e fulgerul?",
+   "o lumină puternică din nori",
+   [
+    "un sunet puternic",
+    "o picătură de ploaie",
+    "un nor alb"
+   ],
+   "Fulgerul luminează."
+  ],
+  [
+   "Ce e tunetul?",
+   "sunetul puternic al furtunii",
+   [
+    "lumina furtunii",
+    "o picătură mare",
+    "un vânt rece"
+   ],
+   "Tunetul se aude."
+  ],
+  [
+   "De la ce e lumina pe care o vedem ziua?",
+   "de la Soare",
+   [
+    "de la Lună",
+    "de la tunet",
+    "de la vânt"
+   ],
+   "Lumina Soarelui ajunge în opt minute."
+  ],
+  [
+   "Ce e mai departe: Soarele sau norii de furtună?",
+   "Soarele",
+   [
+    "norii de furtună",
+    "amândouă la fel",
+    "nu se poate ști"
+   ],
+   "Soarele e foarte, foarte departe."
+  ],
+  [
+   "Ce faci când începe furtuna și ești afară?",
+   "intri la adăpost",
+   [
+    "te urci în copac",
+    "alergi pe câmp",
+    "stai sub un stâlp"
+   ],
+   "Siguranța întâi."
+  ],
+  [
+   "Unde e liniște deplină?",
+   "în spațiu",
+   [
+    "în clasă la pauză",
+    "la concert",
+    "în parc"
+   ],
+   "Fără aer nu e sunet."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce vedem fulgerul înaintea tunetului?",
+   "lumina e mai rapidă",
+   [
+    "fulgerul se face mai întâi",
+    "tunetul se face mai târziu",
+    "ochii sunt mai aproape de nori"
+   ],
+   "Se fac în același timp."
+  ],
+  [
+   "De ce ajung pe rând fulgerul și tunetul?",
+   "lumina e mai rapidă",
+   [
+    "tunetul pleacă mult mai târziu",
+    "fulgerul e mai aproape de noi",
+    "tunetul se oprește puțin la nori"
+   ],
+   "Se fac în același timp."
+  ],
+  [
+   "Ce greșește Ana: „Tunetul se face după fulger”?",
+   "se fac în același timp",
+   [
+    "tunetul se face înainte",
+    "nu există tunet",
+    "nu greșește"
+   ],
+   "Doar îl auzim după."
+  ],
+  [
+   "Ce greșește Radu: „Sunetul e cel mai rapid din Univers”?",
+   "lumina e cea mai rapidă",
+   [
+    "avionul e cel mai rapid",
+    "vântul e cel mai rapid",
+    "nu greșește"
+   ],
+   "Lumina bate sunetul."
+  ],
+  [
+   "Ce greșește Ioana: „În spațiu se aude zgomot mare”?",
+   "în spațiu e liniște",
+   [
+    "în spațiu se aude muzică",
+    "în spațiu plouă",
+    "nu greșește"
+   ],
+   "Nu e aer."
+  ],
+  [
+   "Ce greșește Mihai: „Lumina are nevoie de aer”?",
+   "lumina trece prin gol",
+   [
+    "lumina nu există deloc",
+    "lumina are nevoie de apă",
+    "nu greșește deloc"
+   ],
+   "Lumina trece prin spațiul gol."
+  ],
+  [
+   "Ce greșește Elena: „La furtună stau sub un copac”?",
+   "stăm în casă",
+   [
+    "stăm pe câmp, la aer",
+    "stăm în vârful dealului",
+    "nu greșește deloc"
+   ],
+   "Stăm la adăpost."
+  ],
+  [
+   "Numeri 2 între fulger și tunet, apoi data viitoare 8. Când e furtuna mai departe?",
+   "când numeri 8",
+   [
+    "când numeri 2",
+    "e la fel",
+    "nu se poate ști"
+   ],
+   "Mai mult = mai departe."
+  ],
+  [
+   "Numeri 10, apoi 3. Ce face furtuna?",
+   "se apropie",
+   [
+    "se depărtează",
+    "stă pe loc",
+    "se oprește"
+   ],
+   "Numeri mai puțin, e mai aproape."
+  ],
+  [
+   "Numeri 3, apoi 9. Ce face furtuna?",
+   "se depărtează",
+   [
+    "se apropie de casă",
+    "stă pe loc, deasupra",
+    "crește tot mai mare"
+   ],
+   "Numeri mai mult, e mai departe."
+  ],
+  [
+   "Ce înseamnă că numeri foarte puțin între fulger și tunet?",
+   "furtuna e aproape",
+   [
+    "furtuna e foarte departe",
+    "nu e furtună",
+    "e soare"
+   ],
+   "Sunetul ajunge repede."
+  ],
+  [
+   "De ce nu auzim sunetele de pe Soare?",
+   "în spațiu nu e aer",
+   [
+    "Soarele e prea tăcut",
+    "urechile sunt prea mici",
+    "Soarele doarme"
+   ],
+   "Sunetul nu trece prin spațiul gol."
+  ],
+  [
+   "De ce totuși vedem Soarele?",
+   "lumina nu are nevoie de aer",
+   [
+    "Soarele e foarte aproape de noi",
+    "lumina vine prin tuneluri ascunse",
+    "sunetul ne ajută să-l vedem"
+   ],
+   "Lumina trece prin spațiu."
+  ],
+  [
+   "De ce durează cam opt minute lumina Soarelui până la noi?",
+   "Soarele e foarte departe",
+   [
+    "lumina e lentă",
+    "lumina se oprește pe Lună",
+    "lumina se odihnește"
+   ],
+   "Chiar și lumina are nevoie de timp."
+  ],
+  [
+   "Prin ce poate trece sunetul?",
+   "aer, apă, solide",
+   [
+    "doar prin spațiul gol, fără aer",
+    "doar prin lumina Soarelui",
+    "prin nimic, stă pe loc"
+   ],
+   "Aer, apă sau lucruri solide."
+  ],
+  [
+   "Prin ce nu poate trece sunetul?",
+   "spațiul gol",
+   [
+    "prin aerul din cameră",
+    "prin apa din piscină",
+    "prin lemnul băncii"
+   ],
+   "Spațiul gol nu are aer."
+  ],
+  [
+   "Ce arată experimentul cu urechea pe bancă?",
+   "sunetul trece prin lemn",
+   [
+    "lumina trece prin lemnul băncii",
+    "lemnul face lumină când bați",
+    "banca e caldă când asculți"
+   ],
+   "Lucrurile solide duc sunetul."
+  ],
+  [
+   "Care nu se potrivește: aer, apă, lemn, spațiu gol (prin ce trece sunetul)?",
+   "spațiul gol",
+   [
+    "aerul din cameră",
+    "apa din pahar",
+    "lemnul băncii"
+   ],
+   "În spațiul gol nu trece sunetul."
+  ],
+  [
+   "Care nu se potrivește: fulger, lumini de artificii, Soare, tunet (ce vedem)?",
+   "tunetul",
+   [
+    "fulgerul",
+    "luminile",
+    "Soarele"
+   ],
+   "Tunetul îl auzim."
+  ],
+  [
+   "Care nu se potrivește: tunet, pocnet, bum, fulger (ce auzim)?",
+   "fulgerul",
+   [
+    "tunetul",
+    "pocnetul",
+    "bum"
+   ],
+   "Fulgerul îl vedem."
+  ],
+  [
+   "Ce e asemănător la furtună și la artificii?",
+   "lumina vine prima",
+   [
+    "întâi auzim, apoi vedem",
+    "nu se aude nimic la ele",
+    "sunt amândouă în spațiu"
+   ],
+   "Întâi vedem lumina, apoi auzim sunetul."
+  ],
+  [
+   "De ce auzim pocnetul artificiilor după lumini?",
+   "sunetul e mai lent",
+   [
+    "pocnetul se face mult mai târziu",
+    "luminile sunt mai aproape de noi",
+    "artificiile nu fac niciun zgomot"
+   ],
+   "Se fac în același timp."
+  ],
+  [
+   "Ce e mai rapid: sunetul sau un avion obișnuit?",
+   "sunetul",
+   [
+    "avionul",
+    "sunt la fel",
+    "o bicicletă"
+   ],
+   "Sunetul e mai rapid decât avionul."
+  ],
+  [
+   "Ce e mai rapid: lumina sau un avion?",
+   "lumina",
+   [
+    "avionul",
+    "sunt la fel",
+    "un tren"
+   ],
+   "Lumina e cea mai rapidă."
+  ],
+  [
+   "Pune în ordine, de la cel mai lent: avion, sunet, lumină. Care e la mijloc?",
+   "sunetul",
+   [
+    "avionul",
+    "lumina",
+    "un melc"
+   ],
+   "Avion, sunet, lumină."
+  ],
+  [
+   "Pune în ordine, de la cel mai rapid: sunet, lumină, avion. Care e primul?",
+   "lumina",
+   [
+    "sunetul",
+    "avionul",
+    "bicicleta"
+   ],
+   "Lumina e cea mai rapidă."
+  ],
+  [
+   "De ce numărăm doar din casă?",
+   "afară e periculos",
+   [
+    "numărăm mai bine pe scaun",
+    "afară nu se aude tunetul",
+    "afară nu se vede fulgerul"
+   ],
+   "La furtună stăm la adăpost."
+  ],
+  [
+   "Ce face un adult cu tine la furtună?",
+   "stă cu tine la adăpost",
+   [
+    "te trimite afară să privești",
+    "te pune sub un copac înalt",
+    "te lasă singur pe câmp"
+   ],
+   "Și numără cu tine."
+  ],
+  [
+   "De ce e liniște în spațiu?",
+   "nu e aer",
+   [
+    "astronauții tac mereu",
+    "stelele dorm toate",
+    "e prea frig pentru sunete"
+   ],
+   "Sunetul are nevoie de aer."
+  ],
+  [
+   "Ce ar auzi un astronaut în spațiu, dacă departe s-ar produce o explozie?",
+   "nimic",
+   [
+    "un bum foarte puternic",
+    "o melodie veselă",
+    "un tunet ca la furtună"
+   ],
+   "În spațiu e liniște."
+  ],
+  [
+   "Ce ar vedea un astronaut dacă departe ar străluci o stea?",
+   "lumina ei",
+   [
+    "nimic",
+    "doar sunetul ei",
+    "un nor"
+   ],
+   "Lumina trece prin spațiu."
+  ],
+  [
+   "Cum ajunge la noi lumina stelelor?",
+   "prin spațiul gol",
+   [
+    "doar prin aerul de pe Pământ",
+    "prin apa din oceane",
+    "prin tuneluri lungi"
+   ],
+   "Lumina nu are nevoie de aer."
+  ],
+  [
+   "Cine ajunge primul la tine la artificii: lumina sau pocnetul?",
+   "lumina",
+   [
+    "pocnetul",
+    "la fel",
+    "niciunul"
+   ],
+   "Lumina e mai rapidă."
+  ],
+  [
+   "Ce simți primul când trăsnește departe?",
+   "vezi fulgerul",
+   [
+    "auzi tunetul puternic",
+    "simți ploaia pe față",
+    "miroși fumul de la nori"
+   ],
+   "Lumina ajunge prima."
+  ],
+  [
+   "Ce e un adăpost la furtună?",
+   "o casă",
+   [
+    "un copac înalt și singur",
+    "un câmp deschis și larg",
+    "un stâlp de pe stradă"
+   ],
+   "O casă sau o clădire."
+  ],
+  [
+   "Ce faci după ce vezi fulgerul, ca să afli distanța?",
+   "numeri încet",
+   [
+    "închizi ochii strâns",
+    "fugi afară să vezi",
+    "strigi cât poți de tare"
+   ],
+   "Numeri până auzi tunetul."
+  ],
+  [
+   "Dacă nu auzi deloc tunetul după fulger, furtuna e...",
+   "foarte departe",
+   [
+    "chiar deasupra",
+    "în casă",
+    "lângă tine"
+   ],
+   "Sunetul nu ajunge."
+  ],
+  [
+   "Ce e diferit între lumină și sunet?",
+   "lumina trece prin spațiu, sunetul nu",
+   [
+    "sunetul trece prin spațiu, lumina nu",
+    "sunt la fel",
+    "niciunul nu trece"
+   ],
+   "Sunetul are nevoie de aer."
+  ],
+  [
+   "Ce e la fel la lumină și sunet?",
+   "amândouă ajung la noi",
+   [
+    "amândouă au nevoie de aer",
+    "amândouă se văd cu ochii",
+    "amândouă se aud cu urechile"
+   ],
+   "Dar cu viteze diferite."
+  ],
+  [
+   "Unde ar merge sunetul mai bine: prin aer sau prin spațiul gol?",
+   "prin aer",
+   [
+    "prin spațiul gol",
+    "la fel",
+    "nicăieri"
+   ],
+   "Spațiul gol nu duce sunetul."
+  ],
+  [
+   "Poate sunetul să treacă prin apă?",
+   "da",
+   [
+    "nu"
+   ],
+   "Sunetul merge prin aer, apă și lucruri solide."
+  ],
+  [
+   "Poate lumina să treacă prin spațiul gol?",
+   "da",
+   [
+    "nu"
+   ],
+   "Așa vedem stelele."
+  ],
+  [
+   "Ce ai afla numărând între fulger și tunet?",
+   "cât de departe e furtuna",
+   [
+    "cât de mare e fulgerul",
+    "ce culoare are tunetul",
+    "când se termină ploaia de tot"
+   ],
+   "Mult = departe, puțin = aproape."
+  ],
+  [
+   "Ce nu facem la furtună?",
+   "nu stăm sub copaci",
+   [
+    "nu stăm în casă",
+    "nu numărăm cu un adult",
+    "nu închidem geamul"
+   ],
+   "Copacii sunt periculoși la fulgere."
+  ],
+  [
+   "De ce e bine să știm că lumina e mai rapidă?",
+   "înțelegem furtuna",
+   [
+    "ca să alergăm mai repede ca ea",
+    "ca să ne jucăm cu fulgerul",
+    "ca să auzim stelele noaptea"
+   ],
+   "Știm de ce vedem fulgerul înaintea tunetului."
+  ],
+  [
+   "Ce auzi cu urechea pe bancă, când colegul bate la celălalt capăt?",
+   "ciocănitul",
+   [
+    "nimic, e liniște",
+    "o melodie de pian",
+    "un tunet de furtună"
+   ],
+   "Sunetul trece prin lemn."
+  ],
+  [
+   "Cum se aude mai bine ciocănitul: cu urechea pe bancă sau departe de bancă?",
+   "cu urechea pe bancă",
+   [
+    "departe de bancă, la geam",
+    "la fel, de oriunde",
+    "deloc, nu se aude"
+   ],
+   "Lemnul duce bine sunetul."
+  ],
+  [
+   "Ce e mai aproape de noi: Soarele sau un nor de furtună?",
+   "norul",
+   [
+    "Soarele",
+    "amândouă la fel",
+    "stelele de pe cer"
+   ],
+   "Soarele e mult mai departe decât norii."
+  ],
+  [
+   "Ce faci întâi la furtună: numeri sau intri în casă?",
+   "intri în casă",
+   [
+    "numeri afară",
+    "alergi pe câmp",
+    "te urci în copac"
+   ],
+   "Numărăm doar din casă."
+  ],
+  [
+   "Ce auzim la artificii după ce vedem luminile?",
+   "pocnetul",
+   [
+    "nimic",
+    "o altă lumină",
+    "un tunet"
+   ],
+   "Sunetul vine după."
+  ],
+  [
+   "Ce e mai rapid: un avion obișnuit sau sunetul?",
+   "sunetul",
+   [
+    "avionul",
+    "sunt la fel",
+    "un tren"
+   ],
+   "Sunetul e mai rapid decât un avion obișnuit."
+  ],
+  [
+   "Ce se aude în spațiu, lângă o navă?",
+   "nimic",
+   [
+    "un vânt puternic",
+    "muzică",
+    "tunete"
+   ],
+   "În spațiu e liniște."
+  ],
+  [
+   "Ce numărăm ca să aflăm distanța furtunii?",
+   "secundele până la tunet",
+   [
+    "fulgerele de pe cer",
+    "picăturile de ploaie",
+    "norii de pe cer"
+   ],
+   "Numărăm încet: unu, doi, trei."
+  ],
+  [
+   "Ce e mai lent: sunetul sau lumina Soarelui?",
+   "sunetul",
+   [
+    "lumina Soarelui",
+    "sunt la fel",
+    "niciunul"
+   ],
+   "Lumina e cea mai rapidă."
+  ]
+ ],
+ "greu": [
+  [
+   "Fulgerul și tunetul se fac în același timp. De ce le simțim pe rând?",
+   "vitezele sunt diferite",
+   [
+    "tunetul pleacă mai târziu din nor",
+    "fulgerul e mai aproape de noi",
+    "urechile noastre sunt leneșe"
+   ],
+   "Lumina vine mai repede decât sunetul."
+  ],
+  [
+   "Ana numără 5 între fulger și tunet, apoi 3. Ce face furtuna?",
+   "se apropie",
+   [
+    "se depărtează",
+    "stă pe loc",
+    "dispare"
+   ],
+   "Numără mai puțin, deci e mai aproape."
+  ],
+  [
+   "Radu numără 2, apoi 6. Ce face furtuna?",
+   "se depărtează",
+   [
+    "se apropie de casă",
+    "stă pe loc, deasupra",
+    "se oprește brusc"
+   ],
+   "Numără mai mult, deci e mai departe."
+  ],
+  [
+   "Ioana numără 4, apoi 4, apoi 4. Ce face furtuna?",
+   "stă cam la fel",
+   [
+    "se apropie tot mai mult",
+    "se depărtează tot mai mult",
+    "dispare dintr-odată"
+   ],
+   "Același număr, aceeași distanță."
+  ],
+  [
+   "Mihai numără 7, Elena numără 3 la același fulger, în locuri diferite. Cine e mai aproape de furtună?",
+   "Elena",
+   [
+    "Mihai",
+    "sunt la fel",
+    "nimeni"
+   ],
+   "Elena numără mai puțin."
+  ],
+  [
+   "Ana numără 6 apoi 2. Cu cât a numărat mai puțin a doua oară?",
+   "cu 4",
+   [
+    "cu 2",
+    "cu 6",
+    "cu 8"
+   ],
+   "6 − 2 = 4."
+  ],
+  [
+   "Radu vede 3 fulgere, apoi încă 4. Câte fulgere a văzut?",
+   "7",
+   [
+    "6",
+    "8",
+    "1"
+   ],
+   "3 + 4 = 7."
+  ],
+  [
+   "La artificii, Ioana vede 9 lumini și aude 9 pocnete. Ce aude după fiecare lumină?",
+   "un pocnet",
+   [
+    "o altă lumină colorată",
+    "nimic, e liniște",
+    "un tunet de furtună"
+   ],
+   "Întâi lumina, apoi sunetul."
+  ],
+  [
+   "Ce e greșit: „Auzim tunetul înainte de fulger”?",
+   "ordinea",
+   [
+    "cuvântul „tunet”",
+    "cuvântul „fulger”",
+    "nu e nimic greșit aici"
+   ],
+   "Vedem întâi fulgerul."
+  ],
+  [
+   "Ce e greșit: „În spațiu se aud exploziile stelelor”?",
+   "în spațiu e liniște",
+   [
+    "în spațiu e mereu zi",
+    "stelele nu există",
+    "nu e nimic greșit"
+   ],
+   "Fără aer, fără sunet."
+  ],
+  [
+   "Ce e greșit: „Sunetul nu trece prin lemn”?",
+   "trece și prin lemn",
+   [
+    "lemnul face lumină",
+    "lemnul nu există",
+    "nu e nimic greșit aici"
+   ],
+   "Experimentul cu banca."
+  ],
+  [
+   "Ce e greșit: „Lumina Soarelui ajunge la noi într-o clipă”?",
+   "durează cam 8 minute",
+   [
+    "durează un an întreg",
+    "nu ajunge deloc",
+    "nu e nimic greșit aici"
+   ],
+   "Soarele e foarte departe."
+  ],
+  [
+   "Ce e adevărat?",
+   "lumina trece prin spațiu, sunetul nu",
+   [
+    "sunetul trece prin spațiu, lumina nu",
+    "amândouă trec prin spațiu",
+    "niciuna nu trece"
+   ],
+   "Sunetul are nevoie de aer."
+  ],
+  [
+   "Ce e fals?",
+   "sunetul e mai rapid decât lumina",
+   [
+    "lumina e cea mai rapidă",
+    "sunetul e mai rapid decât avionul",
+    "în spațiu e liniște"
+   ],
+   "Lumina e mai rapidă."
+  ],
+  [
+   "Ce copil se poartă corect la furtună?",
+   "Sara, în casă",
+   [
+    "Vlad, care stă sub un copac",
+    "Ilinca, care aleargă pe câmp",
+    "Matei, care urcă pe deal"
+   ],
+   "Sara stă în casă și numără cu mama."
+  ],
+  [
+   "Ce copil explică bine de ce e liniște în spațiu?",
+   "Dan: nu e aer",
+   [
+    "Ion: e prea întuneric acolo",
+    "Eva: e prea frig acolo",
+    "Tudor: stelele tac mereu"
+   ],
+   "Sunetul are nevoie de aer."
+  ],
+  [
+   "Ce cuvânt lipsește: „Lumina este mai ___ decât sunetul.”",
+   "rapidă",
+   [
+    "lentă",
+    "grea",
+    "caldă"
+   ],
+   "Lumina e mai rapidă."
+  ],
+  [
+   "Ce cuvânt lipsește: „Sunetul are nevoie de ___ ca să călătorească.”",
+   "aer",
+   [
+    "lumină",
+    "întuneric",
+    "spațiu gol"
+   ],
+   "Aer, apă sau lucruri solide."
+  ],
+  [
+   "Ce cuvânt lipsește: „În spațiu este ___.”",
+   "liniște",
+   [
+    "zgomot",
+    "vânt",
+    "ploaie"
+   ],
+   "Fără aer, fără sunet."
+  ],
+  [
+   "Ce s-ar întâmpla dacă sunetul ar fi la fel de rapid ca lumina?",
+   "le-am simți deodată",
+   [
+    "am vedea tunetul pe cer",
+    "n-am mai vedea fulgerul",
+    "tunetul ar fi mult mai încet"
+   ],
+   "Am auzi tunetul odată cu fulgerul."
+  ],
+  [
+   "Un astronaut bate cu un ciocan pe o piatră, în spațiu, departe de nava lui. Colegul din navă aude?",
+   "nu, nu e aer",
+   [
+    "da, foarte tare",
+    "da, încet",
+    "da, ca un tunet"
+   ],
+   "Sunetul nu trece prin spațiul gol."
+  ],
+  [
+   "Doi astronauți își lipesc căștile una de alta și vorbesc. De ce s-ar putea auzi?",
+   "prin căști, solide",
+   [
+    "sunetul trece prin spațiul gol",
+    "lumina le duce vorbele",
+    "stelele duc sunetul"
+   ],
+   "Sunetul trece prin lucruri solide."
+  ],
+  [
+   "De ce urechea pe bancă aude ciocănitul?",
+   "lemnul duce sunetul",
+   [
+    "lemnul face lumină",
+    "banca e caldă",
+    "ochii văd ciocănitul"
+   ],
+   "Sunetul trece prin lucruri solide."
+  ],
+  [
+   "Cum ar putea fi un experiment asemănător cu banca?",
+   "urechea pe masă",
+   [
+    "urechea pe geam, cu ochii închiși",
+    "privești banca în oglindă",
+    "aprinzi lanterna spre bancă"
+   ],
+   "Cineva bate la celălalt capăt al mesei."
+  ],
+  [
+   "De ce vedem stelele, dar nu le auzim?",
+   "sunetul nu trece prin spațiu",
+   [
+    "stelele tac toată noaptea",
+    "stelele sunt foarte aproape",
+    "sunetul e prea rapid pentru urechi"
+   ],
+   "Lumina trece, sunetul nu."
+  ],
+  [
+   "Ce simțuri folosim la furtună pentru fulger și tunet?",
+   "văzul și auzul",
+   [
+    "auzul pentru fulger, văzul pentru tunet",
+    "mirosul pentru tunet",
+    "pipăitul pentru amândouă"
+   ],
+   "Ochii pentru fulger, urechile pentru tunet."
+  ],
+  [
+   "Care e ordinea la o furtună aproape de noi?",
+   "fulger, apoi repede tunet",
+   [
+    "tunet, apoi fulger",
+    "tunet, fără niciun fulger",
+    "fulger, apoi tunet după mult timp"
+   ],
+   "Aproape = numeri puțin."
+  ],
+  [
+   "Care e ordinea la o furtună departe?",
+   "fulger, apoi târziu tunet",
+   [
+    "tunet, apoi fulger",
+    "fulger și tunet deodată",
+    "fulger, apoi tunet imediat după"
+   ],
+   "Departe = numeri mult."
+  ],
+  [
+   "Ce ai spune unui frate mai mic speriat de tunet?",
+   "„Stăm în casă, e doar sunetul.”",
+   [
+    "„Ieși afară să-l vezi de aproape!”",
+    "„Stai sub copac, acolo e bine!”",
+    "„Fugi pe câmp cât poți!”"
+   ],
+   "Liniștește-l și stați la adăpost."
+  ],
+  [
+   "De ce e periculos să stai sub un copac înalt la furtună?",
+   "îl poate lovi fulgerul",
+   [
+    "copacul cade mereu la ploaie",
+    "copacul face tunetul",
+    "copacul se udă și te udă"
+   ],
+   "Fulgerul poate lovi lucrurile înalte."
+  ],
+  [
+   "Ce lucru e mai rapid decât toate celelalte?",
+   "lumina",
+   [
+    "sunetul",
+    "racheta",
+    "vântul"
+   ],
+   "Lumina e cea mai rapidă din Univers."
+  ],
+  [
+   "Ce lucru e mai rapid decât un avion, dar mai lent decât lumina?",
+   "sunetul",
+   [
+    "melcul",
+    "bicicleta",
+    "racheta de jucărie"
+   ],
+   "Sunetul e la mijloc."
+  ],
+  [
+   "Ce poate trece prin apă: sunetul sau nimic?",
+   "sunetul",
+   [
+    "nimic",
+    "doar tunetul",
+    "doar lumina"
+   ],
+   "Sunetul trece prin apă."
+  ],
+  [
+   "Peștii pot auzi sunete sub apă. Ce ne arată asta?",
+   "sunetul trece prin apă",
+   [
+    "apa face lumină sub ea",
+    "peștii au căști speciale",
+    "sunetul nu există sub apă"
+   ],
+   "Aer, apă sau lucruri solide."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai striga pe Lună, unde nu e aer?",
+   "nu te-ar auzi nimeni",
+   [
+    "te-ar auzi tot Pământul",
+    "ar ploua",
+    "s-ar face zi"
+   ],
+   "Fără aer nu e sunet."
+  ],
+  [
+   "De ce vedem lumina Soarelui după cam 8 minute, dar fulgerul imediat?",
+   "Soarele e mult mai departe",
+   [
+    "fulgerul e mai rapid ca lumina",
+    "lumina Soarelui e mai leneșă",
+    "norii sunt mai departe ca Soarele"
+   ],
+   "Distanța contează."
+  ],
+  [
+   "Ce ne arată pocnetul care vine după luminile artificiilor?",
+   "sunetul e mai lent decât lumina",
+   [
+    "artificiile se aprind de două ori",
+    "luminile sunt mai târzii",
+    "sunetul nu există"
+   ],
+   "Se fac în același timp."
+  ],
+  [
+   "Ce înțelegi când auzi tunetul imediat după fulger?",
+   "furtuna e aproape",
+   [
+    "furtuna e foarte departe",
+    "furtuna s-a oprit de tot",
+    "e timpul de joacă afară"
+   ],
+   "Stai în casă."
+  ],
+  [
+   "Elena numără 1, 2, 3, 4, 5, 6 până la tunet. Ce număr a spus ultimul?",
+   "6",
+   [
+    "5",
+    "7",
+    "3"
+   ],
+   "A numărat până la 6."
+  ],
+  [
+   "Matei numără 8, apoi cu 3 mai puțin. Cât a numărat a doua oară?",
+   "5",
+   [
+    "11",
+    "3",
+    "8"
+   ],
+   "8 − 3 = 5."
+  ],
+  [
+   "Ce ar putea să nu audă un astronaut în spațiu, deși vede?",
+   "o explozie",
+   [
+    "lumina Soarelui",
+    "stelele de departe",
+    "Pământul albastru"
+   ],
+   "Vede lumina, nu aude sunetul."
+  ],
+  [
+   "Ce e potrivit să spui despre lumină?",
+   "nu are nevoie de aer",
+   [
+    "are nevoie de aer",
+    "e mai lentă decât sunetul",
+    "se aude cu urechile"
+   ],
+   "Lumina trece prin spațiul gol."
+  ],
+  [
+   "Ce e potrivit să spui despre sunet?",
+   "are nevoie de aer",
+   [
+    "trece prin spațiul gol",
+    "e mai rapid decât lumina",
+    "se vede cu ochii"
+   ],
+   "Sau de apă, sau de lucruri solide."
+  ],
+  [
+   "Ce pereche e corectă?",
+   "fulger – îl vedem, tunet – îl auzim",
+   [
+    "fulger – îl auzim, tunet – îl vedem",
+    "fulger – îl mirosim, tunet – îl gustăm",
+    "amândouă se văd"
+   ],
+   "Vedem lumina, auzim sunetul."
+  ],
+  [
+   "Matei vede fulgerul și numără 4. Elena vede alt fulger și numără 9. Care fulger a fost mai aproape?",
+   "cel al lui Matei",
+   [
+    "cel al Elenei",
+    "la fel",
+    "niciunul"
+   ],
+   "Mai puțin = mai aproape."
+  ],
+  [
+   "Ana vede luminile artificiilor. Ce urmează?",
+   "aude pocnetul",
+   [
+    "vede tunetul",
+    "aude fulgerul",
+    "nu urmează nimic"
+   ],
+   "Sunetul vine după lumină."
+  ],
+  [
+   "Ce material duce sunetul în experimentul cu banca?",
+   "lemnul",
+   [
+    "aerul cosmic",
+    "lumina",
+    "spațiul gol"
+   ],
+   "Banca e de lemn."
+  ],
+  [
+   "Ce ar fi diferit dacă furtuna ar fi chiar deasupra casei?",
+   "am auzi tunetul aproape imediat",
+   [
+    "n-am mai vedea fulgerul",
+    "tunetul ar veni peste o oră",
+    "n-ar mai fi tunet"
+   ],
+   "Foarte aproape."
+  ],
+  [
+   "Ce e mai rapid: lumina sau o rachetă?",
+   "lumina",
+   [
+    "racheta",
+    "la fel",
+    "depinde de vânt"
+   ],
+   "Lumina e cea mai rapidă din Univers."
+  ],
+  [
+   "Radu numără 3 la primul fulger, 5 la al doilea și 7 la al treilea. Ce face furtuna?",
+   "se depărtează",
+   [
+    "se apropie",
+    "stă pe loc",
+    "se învârte"
+   ],
+   "Numerele cresc."
+  ],
+  [
+   "Ioana numără 9, apoi 6, apoi 2. Ce face furtuna?",
+   "se apropie",
+   [
+    "se depărtează",
+    "stă pe loc",
+    "dispare"
+   ],
+   "Numerele scad."
+  ],
+  [
+   "Câte lucruri am învățat prin care trece sunetul: aer, apă, lucruri solide?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "Aer, apă și lucruri solide."
+  ],
+  [
+   "Ce e mai potrivit despre tunet și fulger?",
+   "vin din același loc, în același timp",
+   [
+    "tunetul vine de pe Soare",
+    "fulgerul vine din pământ",
+    "tunetul se face a doua zi"
+   ],
+   "Sus, în nori."
+  ]
+ ]
+}

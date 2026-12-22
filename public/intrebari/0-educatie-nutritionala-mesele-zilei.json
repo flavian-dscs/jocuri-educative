@@ -1,0 +1,1471 @@
+{
+ "id": "0-educatie-nutritionala-mesele-zilei",
+ "titlu": "Mesele zilei: mic dejun, prânz, cină și gustări",
+ "clasa": 0,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Dimineața luăm...",
+   "micul dejun",
+   [
+    "cina",
+    "prânzul"
+   ],
+   "Prima masă a zilei.",
+   "🌅"
+  ],
+  [
+   "Seara luăm...",
+   "cina",
+   [
+    "micul dejun",
+    "prânzul"
+   ],
+   "Cina e masa de seară.",
+   "🌙"
+  ],
+  [
+   "La amiază luăm...",
+   "prânzul",
+   [
+    "cina",
+    "micul dejun"
+   ],
+   "Prânzul e la amiază.",
+   "☀️"
+  ],
+  [
+   "Câte mese principale avem?",
+   "trei",
+   [
+    "una",
+    "zece"
+   ],
+   "Mic dejun, prânz, cină."
+  ],
+  [
+   "Între mese mâncăm...",
+   "o gustare mică",
+   [
+    "un tort întreg",
+    "o oală de supă"
+   ],
+   "Gustările sunt mici.",
+   "🍎"
+  ],
+  [
+   "Supa o mâncăm cu...",
+   "lingura",
+   [
+    "furculița",
+    "cuțitul"
+   ],
+   "Lingura ține supa.",
+   "🍲"
+  ],
+  [
+   "Jurnalul alimentar arată...",
+   "ce am mâncat",
+   [
+    "cum e vremea",
+    "ce jucării am"
+   ],
+   "În el desenăm mâncarea.",
+   "📓"
+  ],
+  [
+   "Meniul este lista cu...",
+   "felurile de mâncare",
+   [
+    "jucăriile",
+    "colegii"
+   ],
+   "Meniul arată ce mâncăm."
+  ],
+  [
+   "Micul dejun ne dă energie pentru...",
+   "ziua de școală",
+   [
+    "somnul de noapte",
+    "vise"
+   ],
+   "Dimineața ne pregătim de școală."
+  ],
+  [
+   "Ce masă luăm dimineața?",
+   "micul dejun",
+   [
+    "cina",
+    "prânzul"
+   ],
+   "Micul dejun e dimineața.",
+   "🌅"
+  ],
+  [
+   "Când luăm cina?",
+   "seara",
+   [
+    "dimineața",
+    "la amiază"
+   ],
+   "Cina e seara.",
+   "🌙"
+  ],
+  [
+   "Ce este o gustare bună între mese?",
+   "un măr",
+   [
+    "un tort întreg",
+    "o pungă de bomboane"
+   ],
+   "Fructul e o gustare bună.",
+   "🍎"
+  ],
+  [
+   "Ce desenăm în jurnalul alimentar?",
+   "ce am mâncat",
+   [
+    "jucăriile",
+    "vremea de afară"
+   ],
+   "Jurnalul e despre mâncare.",
+   "📓"
+  ],
+  [
+   "Care e prima masă a zilei?",
+   "micul dejun",
+   [
+    "cina",
+    "prânzul"
+   ],
+   "Ziua începe cu micul dejun."
+  ],
+  [
+   "Care e ultima masă a zilei?",
+   "cina",
+   [
+    "micul dejun",
+    "prânzul"
+   ],
+   "Seara luăm cina."
+  ],
+  [
+   "Ce masă e la mijlocul zilei?",
+   "prânzul",
+   [
+    "cina",
+    "micul dejun"
+   ],
+   "Prânzul e la amiază."
+  ],
+  [
+   "Care masă e bogată?",
+   "prânzul",
+   [
+    "gustarea",
+    "cina ușoară"
+   ],
+   "Prânzul e masa bogată."
+  ],
+  [
+   "Cum e cina față de prânz?",
+   "mai ușoară",
+   [
+    "mai bogată",
+    "la fel de mare"
+   ],
+   "Seara mâncăm mai ușor."
+  ],
+  [
+   "Ce e o gustare?",
+   "o masă mică",
+   [
+    "o masă uriașă",
+    "un somn"
+   ],
+   "Gustarea e mică."
+  ],
+  [
+   "Ce poate fi o gustare?",
+   "un iaurt",
+   [
+    "o oală de ciorbă",
+    "un tort mare"
+   ],
+   "Iaurtul e o gustare mică.",
+   "🥣"
+  ],
+  [
+   "Ce poate fi o gustare cu legume?",
+   "câțiva morcovi",
+   [
+    "o pungă de chipsuri",
+    "o acadea"
+   ],
+   "Legumele sunt o gustare bună.",
+   "🥕"
+  ],
+  [
+   "Mâncăm tot timpul, fără oprire?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mâncăm la ore potrivite."
+  ],
+  [
+   "Mâncăm cam la aceleași ore în fiecare zi?",
+   "da",
+   [
+    "nu"
+   ],
+   "Așa ne e foame la masă."
+  ],
+  [
+   "Felul doi îl mâncăm cu...",
+   "furculița",
+   [
+    "polonicul",
+    "paiul"
+   ],
+   "Felul doi se mănâncă cu furculița.",
+   "🍴"
+  ],
+  [
+   "Ce e la sfârșitul prânzului, uneori?",
+   "desertul",
+   [
+    "supa",
+    "micul dejun"
+   ],
+   "Desertul vine la final.",
+   "🍰"
+  ],
+  [
+   "Ce e felul întâi la prânz?",
+   "supa",
+   [
+    "desertul",
+    "fructul de gustare"
+   ],
+   "Prânzul începe cu supa.",
+   "🍲"
+  ],
+  [
+   "Ce e jurnalul alimentar?",
+   "un caiet",
+   [
+    "o farfurie",
+    "o lingură"
+   ],
+   "Un caiet în care desenăm.",
+   "📓"
+  ],
+  [
+   "Ce desenează copilul la micul dejun?",
+   "un ou",
+   [
+    "o mașină",
+    "o casă"
+   ],
+   "Azi desenez un ou.",
+   "🥚"
+  ],
+  [
+   "Ce desenează copilul la prânz?",
+   "o supă",
+   [
+    "o minge",
+    "un nor"
+   ],
+   "Desenez o supă la prânz.",
+   "🍲"
+  ],
+  [
+   "Câte gustări mici putem avea între mese?",
+   "câteva, mici",
+   [
+    "o sută",
+    "niciuna, niciodată"
+   ],
+   "Gustările sunt mici, între mese."
+  ],
+  [
+   "Ce mâncăm când ne trezim?",
+   "micul dejun",
+   [
+    "cina",
+    "desertul"
+   ],
+   "Dimineața: micul dejun."
+  ],
+  [
+   "Ce mâncăm înainte de culcare, seara?",
+   "cina",
+   [
+    "micul dejun",
+    "prânzul bogat"
+   ],
+   "Seara luăm cina."
+  ],
+  [
+   "Când e ora prânzului?",
+   "la amiază",
+   [
+    "la miezul nopții",
+    "în zori"
+   ],
+   "Prânzul e la amiază."
+  ],
+  [
+   "Ce ne dă micul dejun?",
+   "energie",
+   [
+    "somn",
+    "durere"
+   ],
+   "Micul dejun ne dă energie."
+  ],
+  [
+   "Ce fruct e bun de gustare?",
+   "para",
+   [
+    "bomboana",
+    "guma"
+   ],
+   "Fructele sunt gustări bune.",
+   "🍐"
+  ],
+  [
+   "Ce nu e o gustare bună?",
+   "o pungă de bomboane",
+   [
+    "un măr",
+    "un iaurt"
+   ],
+   "Bomboanele au mult zahăr."
+  ],
+  [
+   "Ce caiet ținem despre mâncare?",
+   "jurnalul alimentar",
+   [
+    "caietul de desen",
+    "agenda"
+   ],
+   "În el notăm ce am mâncat."
+  ],
+  [
+   "Ce listă arată felurile de mâncare?",
+   "meniul",
+   [
+    "orarul",
+    "catalogul"
+   ],
+   "Meniul e lista mâncărurilor."
+  ],
+  [
+   "Cu ce mâncăm ciorba?",
+   "cu lingura",
+   [
+    "cu furculița",
+    "cu cuțitul"
+   ],
+   "Ciorba e lichidă.",
+   "🥄"
+  ],
+  [
+   "Câte feluri are prânzul, de obicei?",
+   "două, plus desert",
+   [
+    "zece",
+    "niciunul"
+   ],
+   "Felul întâi, felul doi, uneori desert."
+  ],
+  [
+   "De ce mâncăm la ore potrivite?",
+   "să ne fie foame",
+   [
+    "ca să dormim",
+    "ca să ne jucăm"
+   ],
+   "Ronțăitul tot timpul strică pofta de la masă."
+  ],
+  [
+   "Ce masă luăm la școală, la ora 10?",
+   "o gustare",
+   [
+    "cina",
+    "prânzul bogat"
+   ],
+   "La ora 10 luăm o gustare."
+  ],
+  [
+   "Cina o luăm...",
+   "seara",
+   [
+    "la prânz",
+    "dimineața"
+   ],
+   "Cina e masa de seară."
+  ],
+  [
+   "Ce mâncăm la gustare: o banană sau o oală de supă?",
+   "o banană",
+   [
+    "o oală de supă",
+    "un tort"
+   ],
+   "Gustarea e mică.",
+   "🍌"
+  ],
+  [
+   "Ce masă e înainte de școală?",
+   "micul dejun",
+   [
+    "cina",
+    "desertul"
+   ],
+   "Dimineața, înainte de școală."
+  ],
+  [
+   "Ce masă e după ce venim de la școală, la amiază?",
+   "prânzul",
+   [
+    "micul dejun",
+    "cina"
+   ],
+   "Prânzul e la amiază."
+  ],
+  [
+   "Cine spune azi despre mesele zilei?",
+   "Labo",
+   [
+    "Ana",
+    "bunicul"
+   ],
+   "Labo ne învață."
+  ],
+  [
+   "Câte mese desenăm în jurnal?",
+   "trei",
+   [
+    "una",
+    "zece"
+   ],
+   "Mic dejun, prânz, cină."
+  ],
+  [
+   "Ce e felul doi?",
+   "mâncarea de după supă",
+   [
+    "supa",
+    "desertul"
+   ],
+   "Felul doi vine după supă."
+  ],
+  [
+   "Ce e mai potrivit seara: cină ușoară sau mâncare grea, multă?",
+   "cină ușoară",
+   [
+    "mâncare grea",
+    "nimic, niciodată"
+   ],
+   "Seara mâncăm ușor."
+  ],
+  [
+   "Ronțăitul tot timpul e bun?",
+   "nu",
+   [
+    "da"
+   ],
+   "Mâncăm la ore potrivite."
+  ],
+  [
+   "Ce aliment e bun la micul dejun?",
+   "ouăle",
+   [
+    "bomboanele",
+    "chipsurile"
+   ],
+   "Ouăle ne dau energie.",
+   "🥚"
+  ],
+  [
+   "Ce mâncăm la desert, sănătos?",
+   "fructe",
+   [
+    "o pungă de bomboane",
+    "chipsuri"
+   ],
+   "Fructele sunt un desert bun."
+  ],
+  [
+   "Ce masă vine după micul dejun?",
+   "prânzul",
+   [
+    "cina",
+    "micul dejun iar"
+   ],
+   "Ordinea: dejun, prânz, cină."
+  ],
+  [
+   "Ce masă vine după prânz?",
+   "cina",
+   [
+    "micul dejun",
+    "prânzul iar"
+   ],
+   "După prânz vine cina."
+  ]
+ ],
+ "normal": [
+  [
+   "Care e ordinea meselor într-o zi?",
+   "mic dejun, prânz, cină",
+   [
+    "cină, prânz, mic dejun",
+    "prânz, cină, mic dejun"
+   ],
+   "Dimineața, amiaza, seara."
+  ],
+  [
+   "Ce lipsește: micul dejun, ..., cina?",
+   "prânzul",
+   [
+    "desertul",
+    "gustarea"
+   ],
+   "Prânzul e la mijloc."
+  ],
+  [
+   "Ce lipsește: ..., prânzul, cina?",
+   "micul dejun",
+   [
+    "desertul de la final",
+    "supa de pui"
+   ],
+   "Ziua începe cu micul dejun."
+  ],
+  [
+   "Ce lipsește: micul dejun, prânzul, ...?",
+   "cina",
+   [
+    "gustarea",
+    "felul doi"
+   ],
+   "Ziua se termină cu cina."
+  ],
+  [
+   "De ce e important micul dejun?",
+   "ne dă energie",
+   [
+    "ne face mult somn la ore",
+    "ne strică toată ziua"
+   ],
+   "Fără mic dejun obosim repede la școală."
+  ],
+  [
+   "Care masă e cea mai bogată?",
+   "prânzul",
+   [
+    "cina",
+    "gustarea"
+   ],
+   "Prânzul e masa bogată."
+  ],
+  [
+   "De ce cina e mai ușoară?",
+   "urmează somnul",
+   [
+    "e prea devreme",
+    "ne trezim"
+   ],
+   "Seara corpul se odihnește."
+  ],
+  [
+   "Ce înseamnă „gustare”?",
+   "o masă mică",
+   [
+    "masa cea mai mare a zilei",
+    "felul doi de la prânz"
+   ],
+   "Gustarea e mică, între mese."
+  ],
+  [
+   "Ce gustare e potrivită la școală?",
+   "un fruct",
+   [
+    "o oală cu sarmale",
+    "un tort întreg cu cremă"
+   ],
+   "Gustarea e mică și sănătoasă."
+  ],
+  [
+   "De ce nu ronțăim tot timpul?",
+   "pofta de la masă",
+   [
+    "ca să slăbim",
+    "ca să nu mai mâncăm deloc"
+   ],
+   "Mâncăm la ore potrivite, ca să ne fie foame la masă."
+  ],
+  [
+   "Ce greșește Ana: nu mănâncă dimineața?",
+   "sare peste micul dejun",
+   [
+    "mănâncă prea mult",
+    "mănâncă la ore potrivite"
+   ],
+   "Micul dejun ne dă energie."
+  ],
+  [
+   "Ce greșește Radu: ronțăie biscuiți toată ziua?",
+   "ronțăie mereu",
+   [
+    "nu mănâncă biscuiți deloc",
+    "mănâncă doar la masă"
+   ],
+   "Mâncăm la ore potrivite."
+  ],
+  [
+   "Ce greșește Ioana: mănâncă seara foarte mult?",
+   "cina e prea grea",
+   [
+    "cina e prea ușoară",
+    "mănâncă și seara, nu doar ziua"
+   ],
+   "Seara mâncăm ușor."
+  ],
+  [
+   "Ce e meniul?",
+   "lista mâncărurilor",
+   [
+    "o farfurie mare de servit",
+    "un tacâm de argint"
+   ],
+   "Meniul arată felurile de mâncare."
+  ],
+  [
+   "Ce felul vine primul la prânz?",
+   "supa",
+   [
+    "desertul cu fructe",
+    "felul doi cu friptură"
+   ],
+   "Prânzul începe cu supa."
+  ],
+  [
+   "Ce vine după supă, la prânz?",
+   "felul doi",
+   [
+    "micul dejun",
+    "cina"
+   ],
+   "Felul doi după supă."
+  ],
+  [
+   "Ce vine la sfârșit, uneori?",
+   "desertul",
+   [
+    "supa",
+    "felul doi"
+   ],
+   "Desertul e ultimul."
+  ],
+  [
+   "Cu ce tacâm mâncăm supa și cu ce felul doi?",
+   "lingură, apoi furculiță",
+   [
+    "furculiță, apoi lingură",
+    "cuțit, apoi lingură"
+   ],
+   "Supa cu lingura, felul doi cu furculița."
+  ],
+  [
+   "Ce facem în jurnalul alimentar?",
+   "desenăm ce am mâncat",
+   [
+    "desenăm jucării",
+    "scriem numele colegilor"
+   ],
+   "Jurnalul e despre mese."
+  ],
+  [
+   "Pentru ce mese desenăm în jurnal?",
+   "pentru toate",
+   [
+    "doar pentru desertul dulce",
+    "doar pentru gustarea de la 10"
+   ],
+   "Desenăm fiecare masă."
+  ],
+  [
+   "Ce gustare dintre mese e sănătoasă?",
+   "câteva legume",
+   [
+    "o pungă de chipsuri",
+    "o ciocolată mare"
+   ],
+   "Legumele sunt sănătoase."
+  ],
+  [
+   "Ce masă luăm la 7 dimineața?",
+   "micul dejun",
+   [
+    "cina",
+    "prânzul"
+   ],
+   "Dimineața luăm micul dejun.",
+   "🌅"
+  ],
+  [
+   "Ce masă luăm la 7 seara?",
+   "cina",
+   [
+    "micul dejun",
+    "prânzul"
+   ],
+   "Seara luăm cina.",
+   "🌙"
+  ],
+  [
+   "Ce masă luăm la ora 1, după-amiaza devreme?",
+   "prânzul",
+   [
+    "micul dejun",
+    "cina"
+   ],
+   "Prânzul e la amiază."
+  ],
+  [
+   "Ce masă e potrivită pentru ciorbă și friptură?",
+   "prânzul",
+   [
+    "gustarea",
+    "micul dejun în grabă"
+   ],
+   "Prânzul e bogat."
+  ],
+  [
+   "Ce e potrivit la micul dejun?",
+   "lapte și pâine",
+   [
+    "ciorbă și friptură mare",
+    "tort și suc cu bule"
+   ],
+   "Micul dejun e ușor și hrănitor."
+  ],
+  [
+   "Ce e potrivit la cină?",
+   "o supă ușoară",
+   [
+    "o masă foarte grea și grasă",
+    "o pungă de bomboane"
+   ],
+   "Cina e ușoară."
+  ],
+  [
+   "Ce e potrivit ca gustare?",
+   "un măr",
+   [
+    "o friptură mare",
+    "o ciorbă"
+   ],
+   "Gustarea e mică.",
+   "🍎"
+  ],
+  [
+   "Care nu e o masă principală?",
+   "gustarea",
+   [
+    "micul dejun",
+    "cina"
+   ],
+   "Mesele principale: dejun, prânz, cină."
+  ],
+  [
+   "Care nu se potrivește: mic dejun, prânz, cină, desert?",
+   "desertul",
+   [
+    "cina",
+    "prânzul"
+   ],
+   "Desertul e un fel de mâncare."
+  ],
+  [
+   "Care nu se potrivește la gustare: măr, iaurt, morcov, ciorbă?",
+   "ciorba",
+   [
+    "mărul",
+    "iaurtul"
+   ],
+   "Ciorba e la prânz."
+  ],
+  [
+   "De ce e bine să mâncăm la aceleași ore?",
+   "corpul se obișnuiește",
+   [
+    "ca să mâncăm mai mult",
+    "ca să nu dormim"
+   ],
+   "Așa ne e foame la ore potrivite."
+  ],
+  [
+   "Ce desenează copilul din lecție la micul dejun?",
+   "un ou",
+   [
+    "o supă",
+    "un tort"
+   ],
+   "Un ou la micul dejun.",
+   "🥚"
+  ],
+  [
+   "Ce desenează copilul din lecție la prânz?",
+   "o supă",
+   [
+    "un ou",
+    "o înghețată"
+   ],
+   "O supă la prânz.",
+   "🍲"
+  ],
+  [
+   "Câte desene face Ana dacă desenează câte unul la fiecare masă principală?",
+   "3",
+   [
+    "2",
+    "4"
+   ],
+   "Trei mese principale."
+  ],
+  [
+   "Ana mănâncă 3 mese și 2 gustări. De câte ori mănâncă?",
+   "5",
+   [
+    "3",
+    "4"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Unde scriem ce am mâncat azi?",
+   "în jurnalul alimentar",
+   [
+    "în meniul restaurantului",
+    "în cartea de povești"
+   ],
+   "Jurnalul alimentar.",
+   "📓"
+  ],
+  [
+   "Mihai vrea ceva între prânz și cină. Ce alege?",
+   "o pară",
+   [
+    "încă un prânz",
+    "o pungă de bomboane"
+   ],
+   "Gustarea e mică și sănătoasă.",
+   "🍐"
+  ],
+  [
+   "Ce masă ne pregătește pentru o zi de școală?",
+   "micul dejun",
+   [
+    "cina",
+    "desertul"
+   ],
+   "Micul dejun ne dă energie."
+  ],
+  [
+   "Ce înseamnă felul întâi?",
+   "prima mâncare",
+   [
+    "ultima mâncare de la masă",
+    "gustarea de după-amiază"
+   ],
+   "Felul întâi e supa de la prânz."
+  ],
+  [
+   "Ce poate fi felul doi?",
+   "friptură",
+   [
+    "supă de pui cu tăiței",
+    "compot de mere"
+   ],
+   "Felul doi după supă."
+  ],
+  [
+   "Ce desert e sănătos?",
+   "fructe",
+   [
+    "o cutie de bomboane",
+    "un tort mare"
+   ],
+   "Fructele sunt un desert bun."
+  ],
+  [
+   "Elena e înfometată la ora 10. Ce face?",
+   "ia gustarea",
+   [
+    "așteaptă până seara",
+    "mănâncă bomboane"
+   ],
+   "La ora 10 avem gustare."
+  ],
+  [
+   "Ce masă lipsește dacă Vlad mănâncă doar prânz și cină?",
+   "micul dejun",
+   [
+    "desertul",
+    "gustarea"
+   ],
+   "Micul dejun e important."
+  ],
+  [
+   "Ce tacâm pregătim pentru felul doi?",
+   "furculița",
+   [
+    "polonicul",
+    "linguriță de ceai"
+   ],
+   "Felul doi cu furculița."
+  ],
+  [
+   "Ce tacâm pregătim pentru supă?",
+   "lingura",
+   [
+    "furculița",
+    "cuțitul"
+   ],
+   "Supa cu lingura."
+  ],
+  [
+   "De ce nu mâncăm un tort întreg ca gustare?",
+   "e prea mult",
+   [
+    "tortul e prea rece",
+    "tortul e sărat"
+   ],
+   "Gustările sunt mici."
+  ],
+  [
+   "Ce nume are lista cu ce mâncăm azi la cantină?",
+   "meniu",
+   [
+    "jurnal",
+    "orar"
+   ],
+   "Meniul e lista felurilor."
+  ],
+  [
+   "Ce e la fel la gustare și desert?",
+   "pot fi fructe",
+   [
+    "sunt mese principale",
+    "sunt supe"
+   ],
+   "Fructele merg la ambele."
+  ],
+  [
+   "Ce e diferit la prânz și cină?",
+   "prânzul e mai bogat",
+   [
+    "cina e mai bogată și mai grea",
+    "sunt exact la fel"
+   ],
+   "Cina e mai ușoară."
+  ],
+  [
+   "Ce faci dacă nu ți-e foame la prânz pentru că ai ronțăit?",
+   "ronțăi mai puțin",
+   [
+    "mănânc mai multe bomboane",
+    "sar și peste cină"
+   ],
+   "Mâncăm la ore potrivite."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce masă ar lipsi din ziua lui Radu: lapte dimineața, supă la amiază?",
+   "cina",
+   [
+    "micul dejun",
+    "prânzul"
+   ],
+   "Seara trebuie cina."
+  ],
+  [
+   "Ce masă ar lipsi din ziua Mariei: supă la amiază, iaurt seara?",
+   "micul dejun",
+   [
+    "prânzul",
+    "cina de seară"
+   ],
+   "Dimineața lipsește."
+  ],
+  [
+   "Ce masă ar lipsi: ou dimineața, iaurt seara?",
+   "prânzul",
+   [
+    "micul dejun",
+    "cina"
+   ],
+   "La amiază lipsește prânzul."
+  ],
+  [
+   "Pune în ordine: cina, micul dejun, prânzul. Ce e la mijloc?",
+   "prânzul",
+   [
+    "cina",
+    "micul dejun"
+   ],
+   "Dejun, prânz, cină."
+  ],
+  [
+   "Pune în ordine felurile: desert, supă, felul doi. Ce e primul?",
+   "supa",
+   [
+    "desertul",
+    "felul doi"
+   ],
+   "Supa, felul doi, desert."
+  ],
+  [
+   "Pune în ordine felurile: felul doi, desert, supă. Ce e ultimul?",
+   "desertul",
+   [
+    "supa",
+    "felul doi"
+   ],
+   "Desertul vine la sfârșit."
+  ],
+  [
+   "Ce masă e potrivită pentru ouă și pâine?",
+   "micul dejun",
+   [
+    "cina târzie",
+    "desertul"
+   ],
+   "Ouăle sunt bune dimineața.",
+   "🥚"
+  ],
+  [
+   "Ce masă e potrivită pentru ciorbă, friptură și desert?",
+   "prânzul",
+   [
+    "gustarea",
+    "cina ușoară, de seară"
+   ],
+   "Prânzul are mai multe feluri."
+  ],
+  [
+   "Ce masă e potrivită pentru iaurt și o felie de pâine?",
+   "cina",
+   [
+    "prânzul bogat",
+    "desertul"
+   ],
+   "Cina e ușoară."
+  ],
+  [
+   "Ce e greșit: „La gustare mănânc o oală de sarmale”?",
+   "gustarea e mică",
+   [
+    "sarmalele sunt reci",
+    "gustarea e seara"
+   ],
+   "Gustarea e o masă mică."
+  ],
+  [
+   "Ce e greșit: „Supa o mănânc cu furculița”?",
+   "furculița",
+   [
+    "supa caldă",
+    "mâncatul la prânz"
+   ],
+   "Supa se mănâncă cu lingura."
+  ],
+  [
+   "Ce e greșit: „Desertul îl mănânc primul”?",
+   "„primul”",
+   [
+    "„desertul”",
+    "„mănânc”"
+   ],
+   "Desertul vine la sfârșit."
+  ],
+  [
+   "Ce e greșit: „Seara mănânc cea mai bogată masă”?",
+   "„cea mai bogată”",
+   [
+    "„seara”",
+    "„mănânc”"
+   ],
+   "Cina e mai ușoară; masa bogată e prânzul."
+  ],
+  [
+   "Ce s-ar întâmpla dacă sari peste micul dejun?",
+   "ai obosi",
+   [
+    "ai avea mai multă energie",
+    "ai dormi mai bine"
+   ],
+   "Micul dejun ne dă energie."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ronțăi tot timpul?",
+   "n-ai poftă la masă",
+   [
+    "ai mânca mai mult",
+    "ai fi mai odihnit"
+   ],
+   "Gustările multe strică pofta."
+  ],
+  [
+   "Dan mănâncă la 7, la 10 o gustare, la 13, la 16 o gustare și la 19. Câte mese principale are?",
+   "3",
+   [
+    "5",
+    "2"
+   ],
+   "Dejun, prânz, cină."
+  ],
+  [
+   "Câte gustări are Dan?",
+   "2",
+   [
+    "3",
+    "5"
+   ],
+   "La 10 și la 16."
+  ],
+  [
+   "Ce masă e la 13, adică ora 1 după-amiaza?",
+   "prânzul",
+   [
+    "cina",
+    "micul dejun"
+   ],
+   "Ora 1 e la amiază."
+  ],
+  [
+   "Ce e o zi bine organizată?",
+   "mese la ore potrivite",
+   [
+    "o singură masă mare seara",
+    "bomboane toată ziua"
+   ],
+   "Trei mese și gustări mici."
+  ],
+  [
+   "Ce desenezi în jurnal dacă ai mâncat supă la prânz?",
+   "o supă",
+   [
+    "un ou",
+    "un pahar gol"
+   ],
+   "Desenăm ce am mâncat."
+  ],
+  [
+   "Ce arată jurnalul unui copil care ronțăie bomboane toată ziua?",
+   "prea multe dulciuri",
+   [
+    "legume",
+    "mese la ore foarte bune"
+   ],
+   "Jurnalul ne arată obiceiurile."
+  ],
+  [
+   "De ce ne ajută jurnalul alimentar?",
+   "vedem ce mâncăm",
+   [
+    "vremea",
+    "ne spune povești de seară"
+   ],
+   "Ne uităm la obiceiurile noastre."
+  ],
+  [
+   "Ce e meniul unei zile bune?",
+   "ou, supă, iaurt",
+   [
+    "tort, bomboane",
+    "nimic dimineața, mult seara"
+   ],
+   "Mese echilibrate."
+  ],
+  [
+   "Ce desert e mai sănătos după prânz?",
+   "pepenele",
+   [
+    "o cutie de bomboane",
+    "un pahar de suc cu bule"
+   ],
+   "Fructele sunt un desert bun."
+  ],
+  [
+   "Ce gustare e mai bună la ora 16?",
+   "un iaurt",
+   [
+    "o friptură",
+    "o ciorbă de fasole"
+   ],
+   "Gustarea e mică."
+  ],
+  [
+   "Ce tacâmuri pregătești pentru un prânz cu supă și friptură?",
+   "lingură și furculiță",
+   [
+    "doar polonicul mare",
+    "doar o linguriță"
+   ],
+   "Lingura pentru supă, furculița pentru friptură."
+  ],
+  [
+   "Ce masă ar fi potrivită pentru o supă ușoară și brânză?",
+   "cina",
+   [
+    "desertul",
+    "gustarea de la 10"
+   ],
+   "Cina e ușoară."
+  ],
+  [
+   "Care e diferența dintre masă și gustare?",
+   "mărimea",
+   [
+    "culoarea farfuriei",
+    "nu e nicio diferență"
+   ],
+   "Gustările sunt mai mici, între mese."
+  ],
+  [
+   "De ce e bine ca prânzul să fie bogat?",
+   "ne dă putere",
+   [
+    "ca să dormim imediat",
+    "ca să nu mai mâncăm deloc"
+   ],
+   "Prânzul ne dă putere toată după-amiaza."
+  ],
+  [
+   "Care copil are un program bun?",
+   "Sara: mese la ore",
+   [
+    "Vlad ronțăie",
+    "Ilinca, care sare peste mese"
+   ],
+   "Ore potrivite, mese întregi."
+  ],
+  [
+   "Care nu e o masă a zilei?",
+   "felul doi",
+   [
+    "micul dejun",
+    "prânzul"
+   ],
+   "Felul doi e o parte din prânz."
+  ],
+  [
+   "Care e o parte a prânzului, nu o masă?",
+   "desertul",
+   [
+    "cina",
+    "micul dejun"
+   ],
+   "Desertul face parte din prânz."
+  ],
+  [
+   "Ce mâncăm la amiază, dacă ne uităm în meniul școlii?",
+   "două feluri",
+   [
+    "doar desertul cu cremă",
+    "doar gustarea de la 10"
+   ],
+   "Felul întâi și felul doi."
+  ],
+  [
+   "Ce vine între micul dejun și prânz?",
+   "o gustare",
+   [
+    "cina",
+    "desertul de seară"
+   ],
+   "Gustarea de la ora 10."
+  ],
+  [
+   "Ce vine între prânz și cină?",
+   "o gustare",
+   [
+    "micul dejun",
+    "felul întâi"
+   ],
+   "Gustarea de după-amiază."
+  ],
+  [
+   "Ce faci dacă îți e foame la ora 10 la școală?",
+   "mănânc gustarea",
+   [
+    "aștept cina",
+    "cumpăr bomboane de la chioșc"
+   ],
+   "Gustarea ne ține până la prânz."
+  ],
+  [
+   "De ce desenăm și gustările în jurnal?",
+   "ca să vedem tot",
+   [
+    "nu le desenăm niciodată",
+    "de joacă"
+   ],
+   "Jurnalul arată tot ce am mâncat."
+  ],
+  [
+   "Ce nu desenăm în jurnalul alimentar?",
+   "mingea",
+   [
+    "supa de la prânz",
+    "oul de dimineață"
+   ],
+   "Jurnalul e doar despre mâncare."
+  ],
+  [
+   "Ce înseamnă „ore potrivite” pentru mese?",
+   "aceleași ore zilnic",
+   [
+    "oricând",
+    "doar noaptea, pe întuneric"
+   ],
+   "Corpul se obișnuiește."
+  ],
+  [
+   "Andrei mănâncă la ora 22 o friptură mare. Ce sfat îi dăm?",
+   "o cină mai ușoară",
+   [
+    "mai mult",
+    "să sară peste micul dejun"
+   ],
+   "Seara mâncăm ușor și mai devreme."
+  ],
+  [
+   "Ce zi e mai sănătoasă?",
+   "trei mese, două gustări",
+   [
+    "o cină bogată",
+    "bomboane și suc toată ziua"
+   ],
+   "Mese și gustări la ore bune."
+  ],
+  [
+   "De câte ori mănâncă un copil cu 3 mese și 1 gustare?",
+   "4",
+   [
+    "3",
+    "5"
+   ],
+   "3 + 1 = 4."
+  ],
+  [
+   "De câte ori mănâncă un copil cu 3 mese și 2 gustări?",
+   "5",
+   [
+    "4",
+    "6"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Ce poate fi micul dejun sănătos?",
+   "lapte cu cereale",
+   [
+    "chipsuri",
+    "tort cu cremă de ciocolată"
+   ],
+   "Ne dă energie."
+  ],
+  [
+   "Ce tacâm folosești la iaurt?",
+   "linguriță",
+   [
+    "furculiță",
+    "cuțit"
+   ],
+   "Iaurtul se mănâncă cu lingurița."
+  ],
+  [
+   "Ce e adevărat despre cina?",
+   "e mai ușoară",
+   [
+    "e prima",
+    "e cea mai bogată masă"
+   ],
+   "Cina e seara, ușoară."
+  ],
+  [
+   "Ce e adevărat despre prânz?",
+   "e bogat",
+   [
+    "e dimineața",
+    "e cea mai mică masă"
+   ],
+   "Prânzul e la amiază și e bogat."
+  ],
+  [
+   "Ce e adevărat despre micul dejun?",
+   "e dimineața",
+   [
+    "e seara, înainte de somn",
+    "e un desert dulce"
+   ],
+   "Prima masă a zilei, ne dă energie."
+  ],
+  [
+   "Ce e fals?",
+   "desertul vine primul",
+   [
+    "supa vine prima la prânz",
+    "cina e masa de seară"
+   ],
+   "Desertul vine la final."
+  ],
+  [
+   "Ce nu e adevărat?",
+   "gustarea e uriașă",
+   [
+    "e mică",
+    "gustarea vine între mese"
+   ],
+   "Gustarea e mică."
+  ],
+  [
+   "Ce faci după ce desenezi azi în jurnal?",
+   "desenez și mâine",
+   [
+    "îl rup",
+    "îl ascund sub pat"
+   ],
+   "Jurnalul se ține zilnic."
+  ],
+  [
+   "Cine pregătește meniul la cantina școlii?",
+   "bucătarii",
+   [
+    "elevii din clasa I",
+    "șoferii de autobuz"
+   ],
+   "Meniul îl fac bucătarii."
+  ],
+  [
+   "Ce e mai bine ca gustare înainte de sport?",
+   "o banană",
+   [
+    "o friptură mare",
+    "o ciorbă fierbinte"
+   ],
+   "Banana dă energie repede.",
+   "🍌"
+  ]
+ ]
+}

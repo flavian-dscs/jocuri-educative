@@ -1,0 +1,1639 @@
+{
+ "id": "1-aventura-universului-ziua-si-noaptea",
+ "titlu": "Ziua și noaptea: de ce e întuneric noaptea?",
+ "clasa": 1,
+ "materie": "aventura-universului",
+ "usor": [
+  [
+   "Când partea noastră de Pământ e în umbră, la noi este...",
+   "noapte",
+   [
+    "zi",
+    "prânz",
+    "dimineață"
+   ],
+   "Partea din umbră are noapte.",
+   "🌙"
+  ],
+  [
+   "Pământul se rotește, ca...",
+   "un titirez",
+   [
+    "o carte",
+    "un scaun",
+    "o masă"
+   ],
+   "Pământul se învârte mereu."
+  ],
+  [
+   "Seara, Soarele apune la...",
+   "vest",
+   [
+    "est",
+    "nord",
+    "sud"
+   ],
+   "Soarele apune la vest.",
+   "🌇"
+  ],
+  [
+   "Unde răsare Soarele?",
+   "la est",
+   [
+    "la vest",
+    "la nord",
+    "la sud"
+   ],
+   "Dimineața Soarele răsare la est.",
+   "🌅"
+  ],
+  [
+   "Care este un animal de noapte?",
+   "ariciul",
+   [
+    "vaca",
+    "albina",
+    "găina"
+   ],
+   "Ariciul iese noaptea după hrană.",
+   "🦔"
+  ],
+  [
+   "De ce nu ne uităm direct la Soare?",
+   "lumina lui e prea puternică",
+   [
+    "e prea mic ca să-l vedem",
+    "e prea departe de noi",
+    "e acoperit de nori mereu"
+   ],
+   "Lumina Soarelui poate răni ochii."
+  ],
+  [
+   "O zi și o noapte durează cât...",
+   "o rotire a Pământului",
+   [
+    "o oră",
+    "un an întreg",
+    "o săptămână"
+   ],
+   "O rotire completă înseamnă o zi și o noapte."
+  ],
+  [
+   "Ce plantă își închide florile seara?",
+   "păpădia",
+   [
+    "bradul",
+    "stejarul",
+    "cactusul"
+   ],
+   "Păpădia se deschide dimineața și se închide seara.",
+   "🌼"
+  ],
+  [
+   "Bufnița vede bine...",
+   "pe întuneric",
+   [
+    "doar sub apă",
+    "doar la prânz",
+    "doar iarna"
+   ],
+   "Bufnița are ochi mari.",
+   "🦉"
+  ],
+  [
+   "De ce este întuneric noaptea?",
+   "partea noastră de Pământ e în umbră",
+   [
+    "Soarele s-a stins",
+    "Soarele doarme",
+    "Luna acoperă Soarele"
+   ],
+   "Pământul se rotește și noi ajungem în umbră."
+  ],
+  [
+   "În experiment, ce este lanterna?",
+   "Soarele",
+   [
+    "Pământul",
+    "Luna",
+    "o stea mică"
+   ],
+   "Lanterna luminează ca Soarele.",
+   "🔦"
+  ],
+  [
+   "În experiment, ce este mingea?",
+   "Pământul",
+   [
+    "Soarele",
+    "Luna",
+    "o stea"
+   ],
+   "Mingea care se rotește e Pământul.",
+   "⚽"
+  ],
+  [
+   "Care animal iese mai ales noaptea?",
+   "bufnița",
+   [
+    "găina",
+    "vrabia",
+    "rața"
+   ],
+   "Bufnița e pasăre de noapte.",
+   "🦉"
+  ],
+  [
+   "Soarele doarme noaptea?",
+   "nu",
+   [
+    "da"
+   ],
+   "Soarele nu doarme niciodată.",
+   "☀️"
+  ],
+  [
+   "Ce formă are Pământul?",
+   "ca o minge uriașă",
+   [
+    "ca o farfurie plată",
+    "ca un cub",
+    "ca o pernă"
+   ],
+   "Pământul e rotund.",
+   "🌍"
+  ],
+  [
+   "Ce face Pământul tot timpul?",
+   "se rotește",
+   [
+    "stă pe loc",
+    "doarme",
+    "se topește"
+   ],
+   "Pământul se rotește mereu."
+  ],
+  [
+   "Pe partea luminată de Soare este...",
+   "zi",
+   [
+    "noapte",
+    "iarnă",
+    "seară târzie"
+   ],
+   "Partea luminată are zi.",
+   "☀️"
+  ],
+  [
+   "După zi vine...",
+   "noaptea",
+   [
+    "tot ziua",
+    "prânzul",
+    "dimineața"
+   ],
+   "Ziua și noaptea se schimbă mereu."
+  ],
+  [
+   "După noapte vine...",
+   "ziua",
+   [
+    "tot noaptea",
+    "seara",
+    "amurgul"
+   ],
+   "Dimineața vine ziua."
+  ],
+  [
+   "Unde e Soarele la prânz?",
+   "sus pe cer",
+   [
+    "sub pământ",
+    "la vest, jos",
+    "nu se vede"
+   ],
+   "La prânz Soarele e sus."
+  ],
+  [
+   "Ce face Soarele dimineața?",
+   "răsare",
+   [
+    "apune",
+    "se stinge",
+    "doarme"
+   ],
+   "Dimineața Soarele răsare.",
+   "🌅"
+  ],
+  [
+   "Ce face Soarele seara?",
+   "apune",
+   [
+    "răsare",
+    "crește",
+    "se aprinde"
+   ],
+   "Seara Soarele apune.",
+   "🌇"
+  ],
+  [
+   "Luna se poate vedea uneori și ziua?",
+   "da",
+   [
+    "nu"
+   ],
+   "Uneori vedem Luna pe cerul albastru.",
+   "🌙"
+  ],
+  [
+   "Ce animal zboară noaptea și ascultă ecoul?",
+   "liliacul",
+   [
+    "porumbelul",
+    "fluturele",
+    "vrabia"
+   ],
+   "Liliacul se orientează după ecou.",
+   "🦇"
+  ],
+  [
+   "Ce animal mic, cu țepi, iese noaptea?",
+   "ariciul",
+   [
+    "iepurele",
+    "pisoiul",
+    "melcul"
+   ],
+   "Ariciul e animal de noapte.",
+   "🦔"
+  ],
+  [
+   "Ce ochi are bufnița?",
+   "mari",
+   [
+    "foarte mici",
+    "închiși mereu",
+    "albaștri și mici"
+   ],
+   "Ochii mari văd bine pe întuneric.",
+   "🦉"
+  ],
+  [
+   "Când își deschide păpădia florile?",
+   "dimineața",
+   [
+    "noaptea",
+    "la miezul nopții",
+    "doar iarna"
+   ],
+   "Păpădia simte lumina.",
+   "🌼"
+  ],
+  [
+   "Ce simt plantele, ca păpădia?",
+   "lumina",
+   [
+    "muzica",
+    "mirosul de pâine",
+    "frigul din frigider"
+   ],
+   "Plantele simt lumina."
+  ],
+  [
+   "Când dorm copiii, ca să aibă putere?",
+   "noaptea",
+   [
+    "la prânz, la școală",
+    "dimineața devreme",
+    "toată ziua"
+   ],
+   "Noi dormim noaptea."
+  ],
+  [
+   "Pământul se rotește sau stă pe loc?",
+   "se rotește",
+   [
+    "stă pe loc",
+    "se rotește doar ziua",
+    "se rotește doar vara"
+   ],
+   "Pământul se rotește mereu."
+  ],
+  [
+   "Cine luminează Pământul?",
+   "Soarele",
+   [
+    "Luna",
+    "stelele mici",
+    "norii"
+   ],
+   "Soarele e sursa de lumină.",
+   "☀️"
+  ],
+  [
+   "Soarele luminează Pământul din toate părțile odată?",
+   "nu",
+   [
+    "da"
+   ],
+   "Doar dintr-o parte; cealaltă e în umbră."
+  ],
+  [
+   "Ce se întâmplă cu partea din umbră a Pământului?",
+   "acolo e noapte",
+   [
+    "acolo e prânz",
+    "acolo e mereu vară",
+    "acolo e zi"
+   ],
+   "Umbra înseamnă noapte."
+  ],
+  [
+   "Unde pare că se mișcă Soarele?",
+   "pe cer",
+   [
+    "sub apă",
+    "prin pădure",
+    "în casă"
+   ],
+   "Ni se pare că se mișcă pe cer."
+  ],
+  [
+   "Soarele chiar pleacă nicăieri noaptea?",
+   "nu",
+   [
+    "da"
+   ],
+   "Soarele nu pleacă; Pământul se rotește."
+  ],
+  [
+   "Ce credea copilul la început despre Soare?",
+   "că se culcă seara",
+   [
+    "că e o lampă",
+    "că e rece",
+    "că e Luna"
+   ],
+   "Mulți copii cred asta."
+  ],
+  [
+   "Ce animal de noapte zboară fără zgomot?",
+   "bufnița",
+   [
+    "cocoșul",
+    "gâsca",
+    "rața"
+   ],
+   "Bufnița vânează noaptea.",
+   "🦉"
+  ],
+  [
+   "Liliacul doarme ziua și iese...",
+   "noaptea",
+   [
+    "dimineața",
+    "la prânz",
+    "doar vara"
+   ],
+   "Liliacul e animal de noapte.",
+   "🦇"
+  ],
+  [
+   "Găina iese noaptea după hrană?",
+   "nu",
+   [
+    "da"
+   ],
+   "Găina doarme noaptea.",
+   "🐔"
+  ],
+  [
+   "Cum ține adultul lanterna în experiment?",
+   "aprinsă",
+   [
+    "stinsă",
+    "în apă",
+    "sub pat"
+   ],
+   "Lanterna aprinsă e Soarele.",
+   "🔦"
+  ],
+  [
+   "Unde facem experimentul cu lanterna?",
+   "într-o cameră întunecată",
+   [
+    "afară, la soare",
+    "în baie, cu apă",
+    "în parc, la prânz"
+   ],
+   "Întunericul ajută să vedem umbra."
+  ],
+  [
+   "Cine ține lanterna în experiment?",
+   "un adult",
+   [
+    "pisica",
+    "nimeni",
+    "copilul mic, singur"
+   ],
+   "Un adult ține lanterna."
+  ],
+  [
+   "Cum rotești mingea în experiment?",
+   "încet",
+   [
+    "foarte tare",
+    "deloc",
+    "o arunci"
+   ],
+   "Rotim mingea încet."
+  ],
+  [
+   "Ce parte a mingii e luminată?",
+   "cea dinspre lanternă",
+   [
+    "cea din spate",
+    "nicio parte",
+    "toată mingea"
+   ],
+   "Partea spre lanternă e luminată."
+  ],
+  [
+   "Ce înseamnă „răsărit”?",
+   "Soarele apare dimineața",
+   [
+    "Soarele dispare seara",
+    "Soarele e sus la prânz",
+    "e miezul nopții"
+   ],
+   "La răsărit Soarele apare."
+  ],
+  [
+   "Ce înseamnă „apus”?",
+   "Soarele dispare seara",
+   [
+    "Soarele apare dimineața",
+    "Soarele e sus la prânz",
+    "Luna răsare"
+   ],
+   "La apus Soarele dispare."
+  ],
+  [
+   "Ce vedem noaptea pe cer, când e senin?",
+   "stele și Luna",
+   [
+    "Soarele de prânz",
+    "curcubeul",
+    "nori de ploaie mereu"
+   ],
+   "Noaptea vedem stelele.",
+   "⭐"
+  ],
+  [
+   "Cine ne învață despre zi și noapte?",
+   "profesorul din lecție",
+   [
+    "un pirat",
+    "un dinozaur",
+    "o vrăjitoare"
+   ],
+   "Lecția ne arată de ce e zi și noapte."
+  ],
+  [
+   "Ce rotire face Pământul într-o zi și o noapte?",
+   "o rotire întreagă",
+   [
+    "o jumătate",
+    "zece rotiri",
+    "nicio rotire"
+   ],
+   "O rotire = o zi și o noapte."
+  ],
+  [
+   "Ce animal de noapte are aripi din piele?",
+   "liliacul",
+   [
+    "bufnița",
+    "vrabia",
+    "fluturele"
+   ],
+   "Liliacul are aripi din piele.",
+   "🦇"
+  ],
+  [
+   "Ziua e lumină, noaptea e...",
+   "întuneric",
+   [
+    "lumină mare",
+    "soare",
+    "prânz"
+   ],
+   "Noaptea e întuneric."
+  ],
+  [
+   "Pe cealaltă parte a Pământului, când la noi e zi, acolo e...",
+   "noapte",
+   [
+    "tot zi",
+    "prânz",
+    "vară"
+   ],
+   "Partea din umbră are noapte."
+  ],
+  [
+   "De ce dormim noaptea?",
+   "ca să avem putere ziua",
+   [
+    "ca să nu vedem Luna",
+    "ca să se stingă Soarele",
+    "ca să crească noaptea"
+   ],
+   "Somnul ne dă putere."
+  ],
+  [
+   "Ce e un titirez?",
+   "o jucărie care se învârte",
+   [
+    "o pasăre de noapte",
+    "o lampă",
+    "o stea"
+   ],
+   "Pământul se rotește ca un titirez."
+  ],
+  [
+   "Ce ne poate răni dacă privim direct la el?",
+   "Soarele",
+   [
+    "Luna",
+    "un nor",
+    "o stea mică"
+   ],
+   "Lumina Soarelui e prea puternică."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce avem zi și noapte?",
+   "Pământul se rotește",
+   [
+    "Soarele se stinge seara",
+    "Luna acoperă Soarele",
+    "norii ascund lumina"
+   ],
+   "Pământul se rotește și o parte e în umbră."
+  ],
+  [
+   "Ce parte a Pământului are zi?",
+   "partea luminată de Soare",
+   [
+    "partea din umbră",
+    "partea de sub nori",
+    "partea cu Luna"
+   ],
+   "Partea luminată are zi."
+  ],
+  [
+   "Ce parte a Pământului are noapte?",
+   "partea din umbră",
+   [
+    "partea luminată",
+    "partea dinspre Soare",
+    "partea cu nori"
+   ],
+   "Umbra înseamnă noapte."
+  ],
+  [
+   "Cât durează o rotire întreagă a Pământului?",
+   "o zi și o noapte",
+   [
+    "o oră",
+    "o săptămână",
+    "un an"
+   ],
+   "O rotire = zi + noapte."
+  ],
+  [
+   "De ce ni se pare că Soarele se mișcă pe cer?",
+   "Pământul se rotește",
+   [
+    "Soarele aleargă",
+    "Soarele se ascunde",
+    "vântul îl împinge"
+   ],
+   "Noi ne rotim împreună cu Pământul."
+  ],
+  [
+   "În ce ordine merge Soarele pe cer într-o zi?",
+   "răsare, e sus, apune",
+   [
+    "apune, e sus, răsare",
+    "e sus, răsare, apune",
+    "răsare, apune, e sus"
+   ],
+   "Dimineața răsare, la prânz e sus, seara apune."
+  ],
+  [
+   "Unde este Soarele seara?",
+   "apune la vest",
+   [
+    "răsare la est",
+    "e sus pe cer",
+    "e la nord, sus"
+   ],
+   "Seara Soarele apune la vest."
+  ],
+  [
+   "Unde este Soarele dimineața?",
+   "răsare la est",
+   [
+    "apune la vest",
+    "e sus pe cer",
+    "e sub pământ, la sud"
+   ],
+   "Dimineața răsare la est."
+  ],
+  [
+   "Ce facem în experimentul acasă?",
+   "rotim o minge lângă o lanternă",
+   [
+    "aprindem un foc mare",
+    "aruncăm mingea pe geam",
+    "stingem toate luminile și dormim"
+   ],
+   "Mingea e Pământul, lanterna e Soarele."
+  ],
+  [
+   "În experiment, ce arată partea mingii din umbră?",
+   "noaptea",
+   [
+    "ziua",
+    "vara",
+    "prânzul"
+   ],
+   "Umbra = noapte."
+  ],
+  [
+   "În experiment, ce arată partea luminată a mingii?",
+   "ziua",
+   [
+    "noaptea",
+    "iarna",
+    "miezul nopții"
+   ],
+   "Lumina = zi."
+  ],
+  [
+   "De ce e nevoie de o cameră întunecată la experiment?",
+   "ca să vedem lumina și umbra",
+   [
+    "ca mingea să doarmă",
+    "ca lanterna să se stingă",
+    "ca să nu vedem nimic"
+   ],
+   "În întuneric se vede clar umbra."
+  ],
+  [
+   "Ce face Luna, potrivit lecției?",
+   "pare că răsare și apune",
+   [
+    "pleacă ziua pe altă planetă",
+    "doarme ziua sub pământ",
+    "se stinge dimineața"
+   ],
+   "Pământul se rotește, de aceea pare că se mișcă."
+  ],
+  [
+   "De ce pare că Luna răsare și apune?",
+   "din cauza rotirii Pământului",
+   [
+    "Luna fuge de Soare",
+    "Luna se ascunde în nori",
+    "Luna doarme ziua"
+   ],
+   "Tot rotirea Pământului."
+  ],
+  [
+   "Care animale ies noaptea?",
+   "bufnița, liliacul, ariciul",
+   [
+    "găina, vaca, oaia",
+    "vrabia, porumbelul, rața",
+    "albina, fluturele, gărgărița"
+   ],
+   "Ele sunt animale de noapte."
+  ],
+  [
+   "Ce animal nu este animal de noapte?",
+   "vrabia",
+   [
+    "bufnița",
+    "liliacul",
+    "ariciul"
+   ],
+   "Vrabia e activă ziua."
+  ],
+  [
+   "Care nu se potrivește: bufniță, liliac, arici, găină?",
+   "găina",
+   [
+    "bufnița",
+    "liliacul",
+    "ariciul"
+   ],
+   "Găina doarme noaptea."
+  ],
+  [
+   "Cum își găsește liliacul drumul noaptea?",
+   "după ecoul sunetelor lui",
+   [
+    "după lumina Soarelui",
+    "cu o lanternă",
+    "după miros de flori"
+   ],
+   "Liliacul ascultă ecoul."
+  ],
+  [
+   "De ce vede bufnița bine noaptea?",
+   "are ochi mari",
+   [
+    "are ochelari",
+    "are aripi mari",
+    "doarme ziua"
+   ],
+   "Ochii mari prind puțina lumină."
+  ],
+  [
+   "Când își închide păpădia florile?",
+   "seara",
+   [
+    "dimineața",
+    "la prânz",
+    "când răsare Soarele"
+   ],
+   "Păpădia se închide seara."
+  ],
+  [
+   "Ce ne arată păpădia?",
+   "că plantele simt lumina",
+   [
+    "că plantele dorm la prânz",
+    "că florile cântă",
+    "că plantele aud sunete"
+   ],
+   "Se deschide la lumină, se închide seara."
+  ],
+  [
+   "De ce nu e bine să privim direct la Soare?",
+   "ne poate răni ochii",
+   [
+    "ne face să strănutăm",
+    "ne adoarme",
+    "ne face să zburăm"
+   ],
+   "Lumina e prea puternică."
+  ],
+  [
+   "Ce greșește Ana: „Soarele se culcă seara”?",
+   "Soarele nu se culcă",
+   [
+    "Soarele se culcă la prânz",
+    "Soarele se culcă dimineața",
+    "nu greșește"
+   ],
+   "Pământul se rotește, Soarele nu doarme."
+  ],
+  [
+   "Ce greșește Radu: „Noaptea, Soarele se stinge”?",
+   "Soarele nu se stinge",
+   [
+    "Soarele se stinge la prânz",
+    "Soarele se stinge iarna",
+    "nu greșește"
+   ],
+   "Noi suntem în umbră."
+  ],
+  [
+   "Ce greșește Ioana: „Luna apare doar noaptea”?",
+   "o vedem uneori și ziua",
+   [
+    "Luna nu apare deloc",
+    "Luna apare doar vara",
+    "nu greșește"
+   ],
+   "Uneori vedem Luna pe cer ziua."
+  ],
+  [
+   "Ce urmează după răsărit?",
+   "Soarele urcă sus pe cer",
+   [
+    "vine noaptea imediat",
+    "Soarele apune",
+    "apar stelele"
+   ],
+   "După răsărit vine prânzul."
+  ],
+  [
+   "Ce urmează după apus?",
+   "vine noaptea",
+   [
+    "vine prânzul",
+    "Soarele răsare iar",
+    "e iar dimineață"
+   ],
+   "După apus se întunecă."
+  ],
+  [
+   "Ce e la fel la Soare și la Lună?",
+   "par că răsar și apun",
+   [
+    "amândoi luminează singuri noaptea",
+    "amândoi dorm ziua",
+    "amândoi sunt pe Pământ"
+   ],
+   "Rotirea Pământului face asta."
+  ],
+  [
+   "Când la noi e zi, ce e pe partea opusă a Pământului?",
+   "noapte",
+   [
+    "tot zi",
+    "prânz",
+    "dimineață"
+   ],
+   "Partea opusă e în umbră."
+  ],
+  [
+   "În ce direcție răsare Soarele: est sau vest?",
+   "est",
+   [
+    "vest",
+    "nord",
+    "sud"
+   ],
+   "Răsare la est."
+  ],
+  [
+   "În ce direcție apune Soarele: est sau vest?",
+   "vest",
+   [
+    "est",
+    "nord",
+    "sud"
+   ],
+   "Apune la vest."
+  ],
+  [
+   "Cine e mai activ noaptea: ariciul sau vaca?",
+   "ariciul",
+   [
+    "vaca",
+    "găina",
+    "oaia"
+   ],
+   "Ariciul caută hrană noaptea."
+  ],
+  [
+   "De ce dorm animalele de noapte ziua?",
+   "ies noaptea după hrană",
+   [
+    "se tem de Lună",
+    "nu au ochi",
+    "nu le place lumina lunii"
+   ],
+   "Ele vânează noaptea."
+  ],
+  [
+   "Ce animal folosește sunete și ecoul ca să zboare pe întuneric?",
+   "liliacul",
+   [
+    "bufnița",
+    "ariciul",
+    "găina"
+   ],
+   "Liliacul ascultă ecoul."
+  ],
+  [
+   "Ce animal cu ochi mari vânează noaptea?",
+   "bufnița",
+   [
+    "liliacul",
+    "vrabia",
+    "rândunica"
+   ],
+   "Bufnița are ochi mari."
+  ],
+  [
+   "Ce plantă se deschide dimineața și se închide seara?",
+   "păpădia",
+   [
+    "bradul",
+    "ghinda",
+    "iarba uscată"
+   ],
+   "Păpădia simte lumina."
+  ],
+  [
+   "Ce e corect despre Soare?",
+   "nu doarme niciodată",
+   [
+    "doarme noaptea",
+    "se stinge seara",
+    "pleacă iarna"
+   ],
+   "Soarele luminează mereu."
+  ],
+  [
+   "Ce e corect despre Pământ?",
+   "se rotește ca un titirez",
+   [
+    "stă pe loc mereu",
+    "e plat ca o masă",
+    "se rotește doar noaptea"
+   ],
+   "Pământul se rotește."
+  ],
+  [
+   "Mihai se trezește la răsărit. Unde vede Soarele?",
+   "la est",
+   [
+    "la vest",
+    "sus pe cer",
+    "la miezul nopții"
+   ],
+   "Soarele răsare la est."
+  ],
+  [
+   "Elena se uită la apus. Unde e Soarele?",
+   "la vest",
+   [
+    "la est",
+    "sus pe cer",
+    "în spatele Lunii"
+   ],
+   "Soarele apune la vest."
+  ],
+  [
+   "La prânz, umbrele sunt mai scurte sau mai lungi decât seara?",
+   "mai scurte",
+   [
+    "mai lungi",
+    "la fel",
+    "nu există umbre"
+   ],
+   "La prânz Soarele e sus."
+  ],
+  [
+   "Câte zile și nopți trec în 3 rotiri ale Pământului?",
+   "3 zile și 3 nopți",
+   [
+    "1 zi și 3 nopți",
+    "3 zile și o noapte",
+    "6 zile"
+   ],
+   "O rotire = o zi și o noapte."
+  ],
+  [
+   "Câte rotiri face Pământul într-o săptămână?",
+   "7",
+   [
+    "1",
+    "5",
+    "30"
+   ],
+   "O săptămână are 7 zile."
+  ],
+  [
+   "De ce noi dormim noaptea?",
+   "ca să avem putere ziua",
+   [
+    "ca Soarele să se odihnească",
+    "ca să nu vină ziua",
+    "ca să crească Luna"
+   ],
+   "Corpul se odihnește noaptea."
+  ],
+  [
+   "Ce lumină folosim noaptea în casă?",
+   "becul",
+   [
+    "Soarele",
+    "curcubeul",
+    "fulgerul"
+   ],
+   "Noaptea aprindem becul.",
+   "💡"
+  ],
+  [
+   "Ce poate vedea un copil pe cer noaptea, senin?",
+   "stele și Luna",
+   [
+    "Soarele la prânz",
+    "curcubeul",
+    "Soarele care răsare"
+   ],
+   "Noaptea vedem stele și Luna."
+  ],
+  [
+   "Ce ar vedea un copil pe cer ziua, uneori?",
+   "Luna",
+   [
+    "stele multe",
+    "Calea Lactee",
+    "liliecii"
+   ],
+   "Uneori Luna se vede ziua."
+  ],
+  [
+   "Ce face planta pusă la geam, ziua?",
+   "primește lumină",
+   [
+    "doarme",
+    "se ascunde",
+    "se stinge"
+   ],
+   "Plantele au nevoie de lumină."
+  ],
+  [
+   "Ce înseamnă „animal de noapte”?",
+   "doarme ziua, iese noaptea",
+   [
+    "doarme noaptea, iese ziua",
+    "nu doarme niciodată",
+    "trăiește doar pe Lună"
+   ],
+   "Ex.: bufnița, liliacul, ariciul."
+  ],
+  [
+   "Care animal e activ ziua?",
+   "găina",
+   [
+    "bufnița",
+    "liliacul",
+    "ariciul"
+   ],
+   "Găina doarme noaptea."
+  ],
+  [
+   "Ce face mingea în experiment, ca Pământul?",
+   "se rotește",
+   [
+    "se sparge",
+    "sare",
+    "se topește"
+   ],
+   "Rotim mingea încet."
+  ],
+  [
+   "Ce face lanterna în experiment, ca Soarele?",
+   "luminează dintr-o parte",
+   [
+    "se rotește repede",
+    "se învârte în jurul camerei",
+    "se stinge des"
+   ],
+   "Soarele luminează dintr-o parte."
+  ]
+ ],
+ "greu": [
+  [
+   "În experiment, rotim mingea. Ce se întâmplă cu un punct desenat pe ea?",
+   "trece prin lumină și umbră",
+   [
+    "rămâne mereu în lumina lanternei",
+    "rămâne mereu în umbră, la spate",
+    "dispare de pe minge"
+   ],
+   "Așa trecem și noi din zi în noapte."
+  ],
+  [
+   "Dacă Pământul nu s-ar roti, ce s-ar întâmpla?",
+   "o parte ar avea mereu zi",
+   [
+    "am avea zi și noapte exact ca acum",
+    "ar fi noapte peste tot pe Pământ",
+    "Soarele s-ar stinge imediat"
+   ],
+   "Cealaltă parte ar avea mereu noapte."
+  ],
+  [
+   "De ce Soarele pare că merge de la est la vest?",
+   "Pământul se rotește",
+   [
+    "Soarele aleargă pe cer",
+    "vântul îl împinge",
+    "norii îl trag"
+   ],
+   "Este o mișcare aparentă."
+  ],
+  [
+   "Ce e adevărat?",
+   "Soarele nu pleacă noaptea",
+   [
+    "Soarele merge la culcare la vest",
+    "Soarele se stinge când apune",
+    "Soarele intră în pământ seara"
+   ],
+   "Noi trecem în umbră."
+  ],
+  [
+   "Ce e fals?",
+   "noaptea Soarele doarme",
+   [
+    "Pământul se rotește",
+    "Soarele luminează dintr-o parte",
+    "bufnița iese noaptea"
+   ],
+   "Soarele nu doarme."
+  ],
+  [
+   "Ce e fals?",
+   "Pământul e plat ca o masă",
+   [
+    "Pământul e ca o minge",
+    "Pământul se rotește",
+    "Soarele luminează Pământul"
+   ],
+   "Pământul e rotund."
+  ],
+  [
+   "Ce lipsește: răsărit, prânz, ...?",
+   "apus",
+   [
+    "răsărit",
+    "dimineață",
+    "zori"
+   ],
+   "Răsărit, prânz, apus."
+  ],
+  [
+   "Ce lipsește: dimineața – est; seara – ...?",
+   "vest",
+   [
+    "est",
+    "nord",
+    "sus"
+   ],
+   "Soarele apune la vest."
+  ],
+  [
+   "Ce lipsește: Soare – lanternă; Pământ – ...?",
+   "minge",
+   [
+    "lanternă",
+    "cameră",
+    "masă"
+   ],
+   "Mingea e Pământul."
+  ],
+  [
+   "Ce lipsește: bufnița – ochi mari; liliacul – ...?",
+   "ecoul sunetelor",
+   [
+    "ochi mari",
+    "miros de flori",
+    "lumina Soarelui"
+   ],
+   "Liliacul se orientează după ecou."
+  ],
+  [
+   "Care grupă are doar animale de noapte?",
+   "bufniță, liliac, arici",
+   [
+    "bufniță, găină, arici, vrabie",
+    "vrabie, liliac, rață",
+    "vacă, oaie, cal"
+   ],
+   "Toate ies noaptea."
+  ],
+  [
+   "Care grupă are doar animale de zi?",
+   "găină, vrabie, rață",
+   [
+    "bufniță, vrabie, rață",
+    "liliac, găină, oaie",
+    "arici, vacă, cal"
+   ],
+   "Ele dorm noaptea."
+  ],
+  [
+   "Ce se întâmplă de la răsărit până la apus?",
+   "e zi",
+   [
+    "e noapte",
+    "e miezul nopții",
+    "e iarnă"
+   ],
+   "Soarele e pe cer."
+  ],
+  [
+   "Ce se întâmplă de la apus până la răsărit?",
+   "e noapte",
+   [
+    "e zi senină",
+    "e prânz, cu soare sus",
+    "e vară mereu"
+   ],
+   "Soarele nu se vede."
+  ],
+  [
+   "Andrei spune: „Luna pleacă ziua.” Ce îi răspunzi?",
+   "Luna nu pleacă",
+   [
+    "are dreptate, Luna pleacă",
+    "Luna doarme ziua într-un nor",
+    "Luna se stinge ziua, ca becul"
+   ],
+   "Pare că pleacă, din cauza rotirii Pământului."
+  ],
+  [
+   "Maria spune: „Soarele se culcă la vest.” Ce îi spui?",
+   "apune, dar nu doarme",
+   [
+    "are perfectă dreptate, așa e",
+    "Soarele se culcă la est, nu la vest",
+    "Soarele doarme la nord"
+   ],
+   "Doar pare că dispare."
+  ],
+  [
+   "Ce animal s-ar descurca prost noaptea fără ochii mari?",
+   "bufnița",
+   [
+    "liliacul",
+    "vaca",
+    "peștele"
+   ],
+   "Bufnița vede datorită ochilor mari."
+  ],
+  [
+   "Ce s-ar întâmpla cu liliacul fără auz?",
+   "nu și-ar mai găsi drumul",
+   [
+    "ar vedea mai bine",
+    "ar zbura mai repede",
+    "ar dormi noaptea mai bine"
+   ],
+   "El ascultă ecoul."
+  ],
+  [
+   "De ce păpădia se închide seara?",
+   "nu mai e lumină",
+   [
+    "îi e foame",
+    "o sperie bufnița",
+    "vrea să cânte"
+   ],
+   "Plantele simt lumina."
+  ],
+  [
+   "Ce ar face păpădia într-o zi foarte înnorată și întunecată?",
+   "ar sta mai închisă",
+   [
+    "ar înflori de trei ori mai mult",
+    "s-ar muta singură la soare",
+    "ar zbura pe cer ca o pasăre"
+   ],
+   "Florile simt lumina."
+  ],
+  [
+   "Câte zile și nopți trec în 5 rotiri ale Pământului?",
+   "5 zile și 5 nopți",
+   [
+    "5 zile și o noapte",
+    "10 zile",
+    "o zi și 5 nopți"
+   ],
+   "O rotire = o zi și o noapte."
+  ],
+  [
+   "Pământul face 2 rotiri, apoi încă 3. Câte zile au trecut?",
+   "5",
+   [
+    "3",
+    "6",
+    "23"
+   ],
+   "2 + 3 = 5."
+  ],
+  [
+   "Într-o săptămână sunt 7 zile. Câte nopți sunt?",
+   "7",
+   [
+    "6",
+    "8",
+    "14"
+   ],
+   "Fiecare zi are și o noapte."
+  ],
+  [
+   "Ce oră e potrivită pentru a vedea Soarele sus pe cer?",
+   "prânzul",
+   [
+    "miezul nopții",
+    "seara târziu",
+    "noaptea"
+   ],
+   "La prânz e cel mai sus."
+  ],
+  [
+   "Unde sunt umbrele cele mai lungi?",
+   "dimineața și seara",
+   [
+    "la prânz, când Soarele e sus",
+    "noaptea, sub Lună",
+    "nu există umbre deloc"
+   ],
+   "Soarele e jos pe cer."
+  ],
+  [
+   "Ce e diferit între bufniță și găină?",
+   "când ies după hrană",
+   [
+    "culoarea ouălor din cuib",
+    "numărul de picioare",
+    "faptul că au pene"
+   ],
+   "Bufnița iese noaptea, găina ziua."
+  ],
+  [
+   "Ce e asemănător la bufniță, liliac și arici?",
+   "ies noaptea",
+   [
+    "au aripi toate trei",
+    "dorm toată noaptea",
+    "au țepi toate trei pe spate"
+   ],
+   "Sunt animale de noapte."
+  ],
+  [
+   "De ce ariciul iese noaptea?",
+   "caută hrană",
+   [
+    "se teme de Lună și de stele",
+    "nu are ochi deloc",
+    "vrea să vadă Soarele răsărind"
+   ],
+   "E animal de noapte."
+  ],
+  [
+   "Care e explicația corectă pentru noapte?",
+   "suntem pe partea din umbră",
+   [
+    "Soarele e obosit și doarme",
+    "Luna stinge Soarele seara",
+    "norii negri acoperă tot cerul"
+   ],
+   "Rotirea ne duce în umbră."
+  ],
+  [
+   "Care explicație e greșită pentru zi?",
+   "Soarele s-a trezit",
+   [
+    "partea noastră e luminată",
+    "Pământul s-a rotit spre Soare",
+    "Soarele ne luminează"
+   ],
+   "Soarele nu doarme."
+  ],
+  [
+   "Ce s-ar vedea pe minge dacă lanterna s-ar stinge?",
+   "numai întuneric",
+   [
+    "mingea luminată toată",
+    "doar partea din față luminată",
+    "mingea colorată în galben"
+   ],
+   "Fără lumină, totul e umbră."
+  ],
+  [
+   "De ce un adult ține lanterna, nu copilul mic?",
+   "ca să fie sigur",
+   [
+    "lanterna e prea grea pentru oricine",
+    "copiii nu pot vedea lumina lanternei",
+    "lanterna mușcă degetele"
+   ],
+   "Adultul ajută la experiment."
+  ],
+  [
+   "Mihai rotește mingea foarte repede. Ce ar fi mai bine?",
+   "s-o rotească încet",
+   [
+    "s-o arunce pe geam, afară",
+    "s-o oprească și să plece",
+    "s-o rotească și mai tare"
+   ],
+   "Încet vedem lumina și umbra."
+  ],
+  [
+   "Ce ar desena un copil pentru zi și noapte?",
+   "un glob pe jumătate umbrit",
+   [
+    "un glob tot negru, fără lumină",
+    "un glob tot galben, luminat",
+    "un pătrat roșu"
+   ],
+   "O parte zi, o parte noapte."
+  ],
+  [
+   "Ce animal am vedea în parc ziua, nu noaptea?",
+   "vrabia",
+   [
+    "bufnița",
+    "liliacul",
+    "ariciul"
+   ],
+   "Vrabia e activă ziua."
+  ],
+  [
+   "Ce animal am vedea mai ușor seara în grădină?",
+   "ariciul",
+   [
+    "găina",
+    "albina",
+    "vrăbiuța de pe gard"
+   ],
+   "Ariciul iese seara."
+  ],
+  [
+   "Ce poți vedea pe cerul de seară, după apus?",
+   "primele stele",
+   [
+    "Soarele de prânz",
+    "curcubeul de vară",
+    "Soarele răsărind"
+   ],
+   "După apus apar stelele."
+  ],
+  [
+   "Ce greșește copilul care se uită la Soare prin ochelari obișnuiți?",
+   "își poate răni ochii",
+   [
+    "nimic, e perfect sigur așa",
+    "vede Soarele mai bine și mai mare",
+    "Soarele se micșorează"
+   ],
+   "Nu privim direct Soarele."
+  ],
+  [
+   "Ce e o regulă de siguranță din lecție?",
+   "nu privim direct la Soare",
+   [
+    "ne uităm la Soare la prânz",
+    "privim Soarele cu lupa",
+    "stăm mult la soare fără apă"
+   ],
+   "Lumina e prea puternică."
+  ],
+  [
+   "De ce vedem Luna și ziua, uneori?",
+   "e pe cer și ziua, nu pleacă",
+   [
+    "Luna face lumină mai mare ziua",
+    "Soarele se stinge",
+    "stelele o aduc"
+   ],
+   "Luna nu pleacă."
+  ],
+  [
+   "Dacă la noi e prânz, cum e pe partea opusă a Pământului?",
+   "noapte",
+   [
+    "tot prânz",
+    "dimineață devreme",
+    "apus"
+   ],
+   "Partea opusă e în umbră."
+  ],
+  [
+   "Ce cuvânt descrie mișcarea Pământului?",
+   "rotire",
+   [
+    "săritură",
+    "cădere",
+    "plutire"
+   ],
+   "Pământul se rotește."
+  ],
+  [
+   "Ce obiect din casă se rotește ca Pământul?",
+   "titirezul",
+   [
+    "cartea de povești",
+    "masa din bucătărie",
+    "scaunul de la birou"
+   ],
+   "Titirezul se învârte."
+  ],
+  [
+   "Ce lucru nu se schimbă la zi și noapte?",
+   "Soarele luminează",
+   [
+    "Soarele se stinge noaptea",
+    "Soarele doarme la vest",
+    "Soarele pleacă în alt loc"
+   ],
+   "Doar noi ne rotim."
+  ],
+  [
+   "Ce face Pământul de 365 de ori într-un an?",
+   "se rotește",
+   [
+    "se oprește din rotit",
+    "doarme o noapte întreagă",
+    "se stinge și se aprinde"
+   ],
+   "Un an are 365 de zile, o rotire pe zi."
+  ],
+  [
+   "Ce animal din lista de noapte zboară?",
+   "liliacul",
+   [
+    "ariciul",
+    "găina din curte",
+    "vaca"
+   ],
+   "Liliacul zboară noaptea."
+  ],
+  [
+   "Ce animal din lista de noapte merge pe jos?",
+   "ariciul",
+   [
+    "liliacul",
+    "bufnița",
+    "vrabia"
+   ],
+   "Ariciul merge pe pământ."
+  ],
+  [
+   "Care e ordinea unei zile?",
+   "răsărit, prânz, apus, noapte",
+   [
+    "apus, răsărit, noapte, prânz",
+    "noapte, prânz, răsărit, apus",
+    "prânz, noapte, apus, răsărit"
+   ],
+   "Așa se succedă momentele zilei."
+  ],
+  [
+   "Copilul doarme noaptea. Bufnița doarme...",
+   "ziua",
+   [
+    "noaptea",
+    "niciodată",
+    "doar iarna"
+   ],
+   "Bufnița iese noaptea."
+  ],
+  [
+   "De ce nu putem vedea stelele ziua?",
+   "Soarele e prea luminos",
+   [
+    "stelele dorm ziua, ca noi",
+    "stelele pleacă ziua în alt loc",
+    "stelele se sting dimineața"
+   ],
+   "Lumina Soarelui le acoperă."
+  ],
+  [
+   "Radu desenează Pământul cu o față luminată. Ce scrie pe partea cealaltă?",
+   "noapte",
+   [
+    "zi",
+    "prânz",
+    "răsărit"
+   ],
+   "Partea neluminată are noapte."
+  ],
+  [
+   "Ce s-ar întâmpla dacă am privi Soarele cu un binoclu?",
+   "ne-am răni grav ochii",
+   [
+    "l-am vedea frumos, fără grijă",
+    "s-ar stinge Soarele",
+    "ar veni noaptea"
+   ],
+   "Niciodată nu privim Soarele direct."
+  ],
+  [
+   "Elena vede Soarele jos, la vest, și cerul roșiatic. Ce moment e?",
+   "apusul",
+   [
+    "răsăritul",
+    "prânzul",
+    "miezul nopții"
+   ],
+   "Soarele apune la vest."
+  ],
+  [
+   "Ce moment al zilei vine între răsărit și apus?",
+   "prânzul",
+   [
+    "miezul nopții",
+    "noaptea",
+    "zorii de a doua zi"
+   ],
+   "Răsărit, prânz, apus."
+  ]
+ ]
+}

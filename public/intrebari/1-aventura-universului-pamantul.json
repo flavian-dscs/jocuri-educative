@@ -1,0 +1,1560 @@
+{
+ "id": "1-aventura-universului-pamantul",
+ "titlu": "Pământul, planeta noastră",
+ "clasa": 1,
+ "materie": "aventura-universului",
+ "usor": [
+  [
+   "Forma Pământului se numește...",
+   "sferă",
+   [
+    "pătrat",
+    "triunghi",
+    "dreptunghi"
+   ],
+   "Pământul e ca o minge.",
+   "🌍"
+  ],
+  [
+   "Pământului i se mai spune...",
+   "planeta albastră",
+   [
+    "planeta roșie, fierbinte",
+    "steaua verde a nopții",
+    "luna galbenă de sus"
+   ],
+   "Din spațiu arată albastru."
+  ],
+  [
+   "Ce culoare are apa pe glob?",
+   "albastru",
+   [
+    "verde",
+    "alb",
+    "maro"
+   ],
+   "Oceanele sunt albastre.",
+   "🌊"
+  ],
+  [
+   "Petele albe de sus și de jos ale globului sunt...",
+   "gheață și zăpadă",
+   [
+    "nisip fierbinte de deșert",
+    "păduri dese de brazi",
+    "orașe mari, luminate"
+   ],
+   "Acolo e foarte frig.",
+   "🧊"
+  ],
+  [
+   "Aerul din jurul Pământului se numește...",
+   "atmosferă",
+   [
+    "oceanul planetar",
+    "deșertul de nisip",
+    "orbita Pământului"
+   ],
+   "Atmosfera e stratul de aer."
+  ],
+  [
+   "Ce ne ajută aerul să facem?",
+   "să respirăm",
+   [
+    "să zburăm ca păsările",
+    "să vedem noaptea",
+    "să înotăm"
+   ],
+   "Respirăm aer."
+  ],
+  [
+   "Pe Pământ, ce ocupă mai mult loc?",
+   "apa",
+   [
+    "uscatul",
+    "gheața",
+    "nisipul"
+   ],
+   "Apa e mai multă decât uscatul.",
+   "💧"
+  ],
+  [
+   "Pământul s-a format...",
+   "foarte încet, demult",
+   [
+    "ieri, într-o clipă",
+    "într-o singură zi de vară",
+    "anul trecut, în ianuarie"
+   ],
+   "Într-un timp foarte lung."
+  ],
+  [
+   "Ce a apărut după ce s-au format aerul și apa?",
+   "plantele și animalele",
+   [
+    "Soarele, cu lumina lui",
+    "stelele de pe cer",
+    "celelalte planete"
+   ],
+   "Viața a apărut mult mai târziu."
+  ],
+  [
+   "Ce formă are Pământul?",
+   "ca o minge",
+   [
+    "ca o farfurie",
+    "ca un cub",
+    "ca o cutie"
+   ],
+   "Pământul e o sferă."
+  ],
+  [
+   "Ce este mai mult pe Pământ: apă sau uscat?",
+   "apă",
+   [
+    "uscat",
+    "la fel de mult",
+    "numai gheață"
+   ],
+   "Pământul are mai multă apă."
+  ],
+  [
+   "Cum se numește stratul de aer din jurul Pământului?",
+   "atmosferă",
+   [
+    "orbită",
+    "constelație",
+    "ocean"
+   ],
+   "Atmosfera ne înconjoară."
+  ],
+  [
+   "Din ce s-a format Pământul?",
+   "din praf și rocă",
+   [
+    "din apă de ploaie, adunată",
+    "din lumina Lunii pline",
+    "din nori de vată albă"
+   ],
+   "Ele s-au lipit încet-încet."
+  ],
+  [
+   "Pe machetă, ce culoare punem pentru oceane?",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "negru"
+   ],
+   "Albastru pentru apă."
+  ],
+  [
+   "E Pământul mai mare decât un oraș?",
+   "da",
+   [
+    "nu"
+   ],
+   "Pe Pământ sunt toate orașele."
+  ],
+  [
+   "Ce găsim pe Pământ?",
+   "orașe, munți, mări",
+   [
+    "doar o singură casă mică",
+    "doar o pădure de brazi",
+    "doar un lac cu rațe"
+   ],
+   "Toate sunt pe Pământ."
+  ],
+  [
+   "Cine trăiește pe Pământ?",
+   "noi toți",
+   [
+    "nimeni",
+    "doar peștii",
+    "doar păsările"
+   ],
+   "Toți trăim pe Pământ."
+  ],
+  [
+   "Cum arată Pământul văzut din spațiu?",
+   "albastru, cu pete",
+   [
+    "roșu tot, ca un măr",
+    "negru tot, ca noaptea",
+    "galben, cu dungi și inele"
+   ],
+   "Albastru, cu pete verzi, maro și albe."
+  ],
+  [
+   "Ce e partea albastră a Pământului?",
+   "apa",
+   [
+    "munții",
+    "deșerturile",
+    "pădurile"
+   ],
+   "Oceanele și mările."
+  ],
+  [
+   "Ce sunt oceanele?",
+   "ape foarte mari",
+   [
+    "munți foarte înalți",
+    "păduri foarte dese",
+    "nori de ploaie"
+   ],
+   "Oceanele sunt albastre."
+  ],
+  [
+   "Ce înseamnă „uscat”?",
+   "pământul fără apă",
+   [
+    "marea cu valuri mari",
+    "oceanul cel mare",
+    "norii de pe cer"
+   ],
+   "Uscatul are munți, câmpii, păduri."
+  ],
+  [
+   "Ce găsim pe uscat?",
+   "munți și păduri",
+   [
+    "pești și alge marine",
+    "doar apă",
+    "nimic"
+   ],
+   "Uscatul e partea fără apă."
+  ],
+  [
+   "Ce culoare punem pe machetă pentru păduri?",
+   "verde",
+   [
+    "albastru",
+    "alb",
+    "roz"
+   ],
+   "Verde pentru păduri și câmpii."
+  ],
+  [
+   "Ce culoare punem pentru gheață?",
+   "alb",
+   [
+    "albastru",
+    "verde",
+    "roșu"
+   ],
+   "Alb pentru gheață și zăpadă."
+  ],
+  [
+   "Ce culoare mai punem pentru uscat, pe lângă verde?",
+   "maro",
+   [
+    "alb",
+    "mov",
+    "roz"
+   ],
+   "Maro pentru munți și pământ."
+  ],
+  [
+   "Unde punem albul pe machetă?",
+   "sus și jos",
+   [
+    "la mijloc",
+    "peste tot",
+    "nicăieri"
+   ],
+   "Acolo sunt gheața și zăpada."
+  ],
+  [
+   "Ce folosim pentru norii de pe machetă?",
+   "vată",
+   [
+    "nisip",
+    "pietre",
+    "apă"
+   ],
+   "Norii din vată.",
+   "☁️"
+  ],
+  [
+   "Ce obiect folosim ca bază pentru machetă?",
+   "o minge veche",
+   [
+    "o carte",
+    "o farfurie",
+    "o cutie pătrată"
+   ],
+   "Mingea are formă de sferă."
+  ],
+  [
+   "Cu ce acoperim mingea pentru machetă?",
+   "plastilină",
+   [
+    "zahăr",
+    "nisip ud",
+    "apă"
+   ],
+   "Plastilină colorată."
+  ],
+  [
+   "Ce ne apără atmosfera?",
+   "de razele prea puternice",
+   [
+    "de ploaia de vară",
+    "de prietenii noștri",
+    "de muzica tare"
+   ],
+   "De razele prea puternice ale Soarelui."
+  ],
+  [
+   "Pământul are viață?",
+   "da",
+   [
+    "nu"
+   ],
+   "Pe Pământ trăiesc oameni, plante, animale.",
+   "🌱"
+  ],
+  [
+   "Ce face aerul pentru noi?",
+   "ne ajută să respirăm",
+   [
+    "ne ține de foame la prânz",
+    "ne face să dormim noaptea",
+    "ne face invizibili"
+   ],
+   "Aerul e necesar vieții."
+  ],
+  [
+   "Ce e sfera?",
+   "o formă ca o minge",
+   [
+    "o formă ca o masă",
+    "o formă ca un triunghi",
+    "o formă ca o carte"
+   ],
+   "Mingea e o sferă."
+  ],
+  [
+   "Ce s-a lipit ca să formeze Pământul?",
+   "praf și rocă",
+   [
+    "frunze și flori de câmp",
+    "apă și gheață de la poli",
+    "lumină și umbră de seară"
+   ],
+   "Praf și bucăți de rocă."
+  ],
+  [
+   "În jurul cui se învârteau norii de praf?",
+   "în jurul Soarelui",
+   [
+    "în jurul Lunii",
+    "în jurul unei case",
+    "în jurul unui copac"
+   ],
+   "Demult, în jurul Soarelui."
+  ],
+  [
+   "A durat mult formarea Pământului?",
+   "da",
+   [
+    "nu"
+   ],
+   "Un timp foarte, foarte lung."
+  ],
+  [
+   "Ce a apărut întâi: aerul și apa sau animalele?",
+   "aerul și apa",
+   [
+    "animalele și plantele",
+    "oamenii cu orașele lor",
+    "orașele și satele"
+   ],
+   "Viața a venit după."
+  ],
+  [
+   "Ce sunt deșerturile?",
+   "locuri cu mult nisip",
+   [
+    "ape mari și adânci",
+    "păduri ude și dese",
+    "munți de gheață"
+   ],
+   "Și cu puțină apă."
+  ],
+  [
+   "Ce sunt câmpiile?",
+   "locuri întinse, joase",
+   [
+    "ape adânci, sărate",
+    "munți înalți, cu zăpadă",
+    "nori grei de ploaie"
+   ],
+   "Câmpia e netedă."
+  ],
+  [
+   "Ce sunt munții?",
+   "locuri foarte înalte",
+   [
+    "ape mari și sărate",
+    "nori de pe cer",
+    "câmpii netede și joase"
+   ],
+   "Munții sunt înalți.",
+   "⛰️"
+  ],
+  [
+   "Ce găsim în oceane?",
+   "apă sărată și pești",
+   [
+    "nisip uscat și cactuși",
+    "păduri de brazi",
+    "orașe cu blocuri"
+   ],
+   "Oceanele sunt pline de viață."
+  ],
+  [
+   "Ce e Pământul pentru noi?",
+   "casa noastră",
+   [
+    "o stea",
+    "o lună",
+    "un nor"
+   ],
+   "Toți trăim pe Pământ."
+  ],
+  [
+   "Pământul e plat?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pământul e o sferă."
+  ],
+  [
+   "Ce culoare predomină pe glob?",
+   "albastru",
+   [
+    "roșu",
+    "galben",
+    "mov"
+   ],
+   "Apa e mai multă."
+  ],
+  [
+   "Avem nevoie de aer?",
+   "da",
+   [
+    "nu"
+   ],
+   "Respirăm aer."
+  ],
+  [
+   "Unde e foarte frig pe Pământ?",
+   "unde sunt petele albe",
+   [
+    "unde sunt deșerturile",
+    "la mijloc, în pădure",
+    "în oceanele calde"
+   ],
+   "Gheața și zăpada."
+  ],
+  [
+   "Ce putem pune pe machetă, deasupra?",
+   "nori din vată",
+   [
+    "stele din hârtie",
+    "un soare de plastilină",
+    "o rachetă"
+   ],
+   "Norii plutesc deasupra."
+  ],
+  [
+   "Ce se formează din praf și rocă lipite?",
+   "o minge tot mai mare",
+   [
+    "un nor mic și pufos",
+    "o stea care strălucește",
+    "un lac cu apă dulce"
+   ],
+   "Așa s-a născut Pământul."
+  ],
+  [
+   "Pământul e o planetă sau o stea?",
+   "o planetă",
+   [
+    "o stea",
+    "un nor",
+    "o constelație"
+   ],
+   "Pământul e planetă."
+  ],
+  [
+   "Pe ce planetă trăim?",
+   "pe Pământ",
+   [
+    "pe Marte",
+    "pe Lună",
+    "pe Soare"
+   ],
+   "Trăim pe Pământ.",
+   "🌍"
+  ],
+  [
+   "Cât de mare e Pământul față de țara noastră?",
+   "mult mai mare",
+   [
+    "mai mic decât țara",
+    "la fel de mare ca ea",
+    "cât un oraș mijlociu"
+   ],
+   "Pe Pământ sunt toate țările."
+  ],
+  [
+   "Ce e albastru și sărat pe Pământ?",
+   "oceanul",
+   [
+    "muntele",
+    "deșertul",
+    "pădurea"
+   ],
+   "Oceanul are apă sărată."
+  ],
+  [
+   "Ce ne-ar lipsi fără atmosferă?",
+   "aerul",
+   [
+    "zăpada de pe munte",
+    "nisipul de la mare",
+    "munții înalți"
+   ],
+   "Fără atmosferă n-am avea aer de respirat."
+  ],
+  [
+   "Cine a făcut macheta Pământului în lecție?",
+   "copiii",
+   [
+    "un robot de la fabrică",
+    "o pisică jucăușă",
+    "nimeni, a apărut singură"
+   ],
+   "Copiii au făcut macheta din minge și plastilină."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce i se spune Pământului „planeta albastră”?",
+   "are multă apă",
+   [
+    "e rece ca gheața",
+    "e vopsit cu albastru",
+    "are cerul albastru, doar atât"
+   ],
+   "Apa acoperă cea mai mare parte."
+  ],
+  [
+   "Ce acoperă cea mai mare parte a Pământului?",
+   "apa",
+   [
+    "munții",
+    "pădurile",
+    "deșerturile"
+   ],
+   "Apa e mai multă decât uscatul."
+  ],
+  [
+   "Ce sunt petele albe de pe glob?",
+   "gheață și zăpadă",
+   [
+    "nori de ploaie, gri",
+    "nisip fierbinte",
+    "orașe luminate noaptea"
+   ],
+   "Sunt sus și jos pe glob."
+  ],
+  [
+   "Ce două lucruri face atmosfera pentru noi?",
+   "ne dă aer și ne apără",
+   [
+    "ne dă apă și mâncare",
+    "ne dă lumină și căldură",
+    "ne dă munți și păduri verzi"
+   ],
+   "Aer de respirat și apărare de razele puternice."
+  ],
+  [
+   "Ce e atmosfera?",
+   "stratul de aer",
+   [
+    "apa din oceane și mări",
+    "gheața de sus și de jos",
+    "drumul Pământului în jurul Soarelui"
+   ],
+   "Stratul de aer din jurul Pământului."
+  ],
+  [
+   "Care nu e parte a uscatului?",
+   "oceanul",
+   [
+    "muntele",
+    "câmpia",
+    "deșertul"
+   ],
+   "Oceanul e apă."
+  ],
+  [
+   "Care nu se potrivește: munte, câmpie, pădure, mare?",
+   "marea",
+   [
+    "muntele",
+    "câmpia",
+    "pădurea"
+   ],
+   "Marea e apă."
+  ],
+  [
+   "Care nu se potrivește: ocean, mare, lac, deșert?",
+   "deșertul",
+   [
+    "oceanul",
+    "marea",
+    "lacul"
+   ],
+   "Deșertul e uscat."
+  ],
+  [
+   "Ce culoare pe machetă arată munții?",
+   "maro",
+   [
+    "albastru",
+    "alb",
+    "galben"
+   ],
+   "Maro pentru munți."
+  ],
+  [
+   "Ce culoare pe machetă arată câmpiile și pădurile?",
+   "verde",
+   [
+    "maro închis",
+    "alb",
+    "albastru"
+   ],
+   "Verde pentru vegetație."
+  ],
+  [
+   "Pune în ordine formarea Pământului: s-au lipit praful și roca; au apărut plantele; s-au format aerul și apa. Ce e primul?",
+   "praful și roca",
+   [
+    "apariția plantelor",
+    "formarea aerului și apei",
+    "apariția oamenilor"
+   ],
+   "Întâi s-a format mingea de rocă."
+  ],
+  [
+   "Ce a apărut ultima, dintre: aer, apă, plante și animale?",
+   "plante și animale",
+   [
+    "aerul",
+    "apa",
+    "roca"
+   ],
+   "Viața a venit după foarte mult timp."
+  ],
+  [
+   "Ce s-a întâmplat cu bucățile de rocă din jurul Soarelui?",
+   "s-au lipit",
+   [
+    "s-au topit în Soare",
+    "au zburat toate spre Lună",
+    "au devenit stele strălucitoare"
+   ],
+   "S-au lipit și au format Pământul."
+  ],
+  [
+   "Cât a durat formarea Pământului?",
+   "foarte mult",
+   [
+    "o singură zi",
+    "o săptămână de vacanță",
+    "un an școlar"
+   ],
+   "Un timp foarte, foarte lung."
+  ],
+  [
+   "Ce greșește Ana: „Pământul e plat ca o farfurie”?",
+   "Pământul e o sferă",
+   [
+    "Pământul e un cub",
+    "Pământul e un triunghi",
+    "nu greșește"
+   ],
+   "Pământul e ca o minge."
+  ],
+  [
+   "Ce greșește Radu: „Pe Pământ e mai mult uscat decât apă”?",
+   "e mai multă apă",
+   [
+    "e numai uscat, fără apă",
+    "e numai gheață peste tot",
+    "nu greșește deloc"
+   ],
+   "Planeta albastră are multă apă."
+  ],
+  [
+   "Ce greșește Ioana: „Pământul s-a format într-o zi”?",
+   "a durat foarte mult",
+   [
+    "s-a format într-o oră",
+    "s-a format chiar ieri",
+    "nu greșește deloc"
+   ],
+   "S-a format într-un timp foarte lung."
+  ],
+  [
+   "Ce greșește Mihai: „Atmosfera e apa din oceane”?",
+   "atmosfera e aer",
+   [
+    "atmosfera e gheața de la poli",
+    "atmosfera e nisipul din deșert",
+    "nu greșește deloc"
+   ],
+   "Atmosfera e stratul de aer."
+  ],
+  [
+   "Ce greșește Elena: „Plantele au apărut înainte de Pământ”?",
+   "au apărut mult după",
+   [
+    "au apărut în aceeași zi cu el",
+    "nu au apărut niciodată",
+    "nu greșește deloc"
+   ],
+   "Întâi Pământul, apoi aerul și apa, apoi viața."
+  ],
+  [
+   "Ce materiale îți trebuie pentru macheta Pământului?",
+   "o minge și plastilină",
+   [
+    "un pahar cu apă și un pai",
+    "o cutie de carton și nisip",
+    "o foaie albă și un creion"
+   ],
+   "Minge veche + plastilină colorată."
+  ],
+  [
+   "Cu ce culoare acoperi mai întâi toată mingea?",
+   "albastru",
+   [
+    "verde",
+    "maro",
+    "alb"
+   ],
+   "Apa e cea mai multă."
+  ],
+  [
+   "De ce acoperim aproape toată mingea cu albastru?",
+   "e mai multă apă",
+   [
+    "albastrul e cel mai frumos",
+    "nu avem alte culori acasă",
+    "pentru că e frig afară"
+   ],
+   "Pe Pământ e mai multă apă."
+  ],
+  [
+   "Ce adaugi peste albastru pe machetă?",
+   "pete verzi și maro",
+   [
+    "pete roșii pentru apă",
+    "dungi galbene peste tot",
+    "nimic altceva"
+   ],
+   "Pentru uscat."
+  ],
+  [
+   "Unde pui gheața pe machetă?",
+   "sus și jos",
+   [
+    "în mijloc",
+    "pe o parte",
+    "peste tot"
+   ],
+   "Acolo sunt zonele înghețate."
+  ],
+  [
+   "Ce reprezintă vata de pe machetă?",
+   "norii",
+   [
+    "zăpada de pe munți",
+    "oceanele",
+    "deșerturile"
+   ],
+   "Norii sunt în atmosferă."
+  ],
+  [
+   "De ce putem respira pe Pământ?",
+   "are atmosferă",
+   [
+    "are multă apă sărată",
+    "are munți foarte înalți",
+    "are deșerturi întinse"
+   ],
+   "Atmosfera are aer."
+  ],
+  [
+   "De ce ne apără atmosfera?",
+   "de razele prea puternice",
+   [
+    "de ploaia de toamnă",
+    "de vântul de iarnă",
+    "de stelele de pe cer"
+   ],
+   "De razele prea puternice ale Soarelui."
+  ],
+  [
+   "Ce e mai înalt: muntele sau câmpia?",
+   "muntele",
+   [
+    "câmpia",
+    "sunt la fel",
+    "marea"
+   ],
+   "Munții sunt înalți."
+  ],
+  [
+   "Unde e puțină apă și mult nisip?",
+   "în deșert",
+   [
+    "în ocean",
+    "în pădure",
+    "la poli"
+   ],
+   "Deșertul e uscat."
+  ],
+  [
+   "Unde sunt mulți copaci?",
+   "în pădure",
+   [
+    "în deșert",
+    "în ocean",
+    "pe gheață"
+   ],
+   "Pădurea are mulți copaci."
+  ],
+  [
+   "Ce formă are mingea și ce formă are Pământul?",
+   "amândouă sunt sfere",
+   [
+    "mingea e sferă, Pământul cub",
+    "amândouă sunt plate",
+    "amândouă sunt triunghiuri"
+   ],
+   "Pământul e ca o minge."
+  ],
+  [
+   "Ce s-a format după mingea de rocă?",
+   "aerul și apa",
+   [
+    "plantele",
+    "animalele",
+    "oamenii"
+   ],
+   "Întâi aerul și apa."
+  ],
+  [
+   "De ce nu au apărut plantele imediat?",
+   "lipseau aerul și apa",
+   [
+    "nu era lumină deloc pe cer",
+    "nu exista încă Soarele",
+    "erau prea multe animale"
+   ],
+   "Viața are nevoie de aer și apă."
+  ],
+  [
+   "Câte culori de plastilină folosim pe machetă?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "Albastru, verde, maro, alb."
+  ],
+  [
+   "Ce culoare nu folosim pe machetă, după lecție?",
+   "roșu",
+   [
+    "albastru",
+    "verde",
+    "alb"
+   ],
+   "Albastru, verde, maro, alb."
+  ],
+  [
+   "Ce e diferit între ocean și deșert?",
+   "apa",
+   [
+    "forma lor rotundă",
+    "faptul că sunt pe Pământ",
+    "nu e nicio diferență"
+   ],
+   "Oceanul e apă, deșertul e uscat cu nisip."
+  ],
+  [
+   "Ce e asemănător la munte și câmpie?",
+   "amândouă sunt uscat",
+   [
+    "amândouă sunt apă",
+    "amândouă sunt gheață",
+    "amândouă sunt nori"
+   ],
+   "Fac parte din uscat."
+  ],
+  [
+   "Dacă ar dispărea atmosfera, ce nu am mai putea face?",
+   "să respirăm",
+   [
+    "să mergem",
+    "să vedem munții",
+    "să numărăm"
+   ],
+   "Fără aer nu respirăm."
+  ],
+  [
+   "Ce planetă e Pământul, de la Soare?",
+   "a treia",
+   [
+    "prima",
+    "a cincea",
+    "a opta"
+   ],
+   "Mercur, Venus, Pământ."
+  ],
+  [
+   "Din ce e făcut Pământul: din rocă sau din gaze?",
+   "din rocă",
+   [
+    "din gaze",
+    "din apă doar",
+    "din gheață doar"
+   ],
+   "Pământul e planetă din rocă."
+  ],
+  [
+   "Pe glob, ce se vede mai mult: albastru sau verde?",
+   "albastru",
+   [
+    "verde",
+    "maro",
+    "alb"
+   ],
+   "Apa e mai multă."
+  ],
+  [
+   "Cum se numește un model mic al Pământului?",
+   "glob",
+   [
+    "oglindă rotundă",
+    "ghiveci de flori",
+    "felinar de grădină"
+   ],
+   "Globul arată Pământul în mic."
+  ],
+  [
+   "Ce poți arăta pe un glob?",
+   "oceanele și uscatul",
+   [
+    "doar orașul tău și atât",
+    "doar strada pe care locuiești",
+    "doar cerul cu stele"
+   ],
+   "Globul arată toată planeta."
+  ],
+  [
+   "Ce înseamnă „încet-încet”?",
+   "puțin câte puțin",
+   [
+    "foarte, foarte repede",
+    "într-o singură clipă",
+    "niciodată, deloc"
+   ],
+   "Pământul s-a format încet-încet, mult timp."
+  ],
+  [
+   "Ce s-a născut din praf și rocă, demult?",
+   "Pământul",
+   [
+    "Soarele",
+    "stelele",
+    "Universul"
+   ],
+   "Așa s-a născut Pământul."
+  ],
+  [
+   "Ce face o pată albă pe glob, sus?",
+   "arată gheață",
+   [
+    "arată un nor de ploaie",
+    "arată un deșert",
+    "arată o pădure"
+   ],
+   "Sus e gheață."
+  ],
+  [
+   "Ce face o pată maro pe glob?",
+   "arată uscatul",
+   [
+    "arată apa adâncă",
+    "arată norii de pe cer",
+    "arată gheața de la poli"
+   ],
+   "Maro pentru munți și uscat."
+  ],
+  [
+   "Ce ar vedea un astronaut din spațiu?",
+   "o planetă albastră",
+   [
+    "o planetă roșie, cu inele",
+    "o planetă neagră, fără lumină",
+    "o stea galbenă, fierbinte"
+   ],
+   "Albastră, cu pete verzi, maro și albe."
+  ],
+  [
+   "Cine trăiește pe uscat, nu în apă?",
+   "vulpea",
+   [
+    "rechinul",
+    "delfinul",
+    "caracatița"
+   ],
+   "Vulpea trăiește în pădure."
+  ],
+  [
+   "Cine trăiește în ocean?",
+   "delfinul",
+   [
+    "ursul",
+    "vulpea",
+    "veverița"
+   ],
+   "Delfinul trăiește în apă."
+  ]
+ ],
+ "greu": [
+  [
+   "Pune în ordine formarea Pământului: plante și animale; minge de rocă; aer și apă. Ce e la mijloc?",
+   "aer și apă",
+   [
+    "plante și animale",
+    "minge de rocă",
+    "oameni"
+   ],
+   "Rocă, apoi aer și apă, apoi viață."
+  ],
+  [
+   "Ce e greșit: „Întâi au apărut animalele, apoi apa”?",
+   "ordinea",
+   [
+    "cuvântul „animale”",
+    "cuvântul „apa”",
+    "nu e nimic greșit"
+   ],
+   "Apa a apărut înaintea animalelor."
+  ],
+  [
+   "Ce e greșit: „Pământul s-a format din lumina Lunii”?",
+   "din ce s-a format",
+   [
+    "cuvântul „Pământul”",
+    "faptul că s-a format",
+    "nu e nimic greșit"
+   ],
+   "S-a format din praf și rocă."
+  ],
+  [
+   "Ce e greșit: „Atmosfera ne dă apă de băut”?",
+   "atmosfera ne dă aer",
+   [
+    "atmosfera ne dă pâine",
+    "atmosfera ne dă gheață",
+    "nu e nimic greșit"
+   ],
+   "Atmosfera e stratul de aer."
+  ],
+  [
+   "Ce e greșit: „Petele albe de pe glob sunt deșerturi”?",
+   "sunt gheață",
+   [
+    "sunt păduri foarte dese",
+    "sunt oceane foarte adânci",
+    "nu e nimic greșit"
+   ],
+   "Petele albe sunt gheață și zăpadă."
+  ],
+  [
+   "Ce e adevărat?",
+   "Pământul are mai multă apă",
+   [
+    "Pământul e doar uscat, fără apă",
+    "Pământul e plat ca o farfurie",
+    "Pământul s-a format chiar ieri"
+   ],
+   "Mai multă apă decât uscat."
+  ],
+  [
+   "Ce e fals?",
+   "atmosfera e făcută din apă",
+   [
+    "atmosfera e stratul de aer",
+    "atmosfera ne apără",
+    "atmosfera ne ajută să respirăm"
+   ],
+   "Atmosfera e aer."
+  ],
+  [
+   "Care grupă are doar forme de uscat?",
+   "munte, câmpie, deșert",
+   [
+    "ocean, munte, lac, mare",
+    "mare, câmpie, ocean",
+    "lac, mare, deșert, ocean"
+   ],
+   "Toate sunt uscat."
+  ],
+  [
+   "Care grupă are doar ape?",
+   "ocean, mare, lac",
+   [
+    "munte, ocean, câmpie",
+    "deșert, mare, pădure",
+    "câmpie, lac, munte"
+   ],
+   "Toate sunt ape."
+  ],
+  [
+   "Andrei face macheta. A pus albastru și verde. Ce culori mai pune?",
+   "maro și alb",
+   [
+    "roșu și mov",
+    "galben și roz",
+    "negru și gri"
+   ],
+   "Maro pentru munți, alb pentru gheață."
+  ],
+  [
+   "Maria a pus pe machetă alb la mijloc. Unde trebuia?",
+   "sus și jos",
+   [
+    "pe o parte",
+    "peste tot",
+    "nicăieri"
+   ],
+   "Gheața e sus și jos."
+  ],
+  [
+   "Vlad pune pe machetă mai mult verde decât albastru. Ce greșește?",
+   "cantitatea de apă",
+   [
+    "verdele e prea închis",
+    "albastrul nu e o culoare",
+    "nu greșește deloc"
+   ],
+   "Pe Pământ e mai multă apă."
+  ],
+  [
+   "Ce ar arăta mai bine o machetă cu norii pe ea?",
+   "atmosfera",
+   [
+    "oceanele de jos, adânci",
+    "munții de sub apă",
+    "centrul fierbinte al Pământului"
+   ],
+   "Norii sunt în atmosferă."
+  ],
+  [
+   "De ce o minge e bună pentru machetă?",
+   "e o sferă",
+   [
+    "e moale și ușoară",
+    "e colorată frumos",
+    "sare foarte sus"
+   ],
+   "Are formă de sferă, ca Pământul."
+  ],
+  [
+   "De ce nu facem macheta pe o farfurie?",
+   "Pământul nu e plat",
+   [
+    "farfuria e prea mică",
+    "farfuria se sparge",
+    "plastilina nu se lipește"
+   ],
+   "Pământul e sferă."
+  ],
+  [
+   "Câte culori de plastilină folosești dacă pui albastru, verde, maro, alb și vată pentru nori?",
+   "4 culori de plastilină",
+   [
+    "5 culori de plastilină",
+    "3 culori de plastilină",
+    "2 culori de plastilină"
+   ],
+   "Vata nu e plastilină."
+  ],
+  [
+   "Ce ar putea fi pe uscat, dar nu în ocean?",
+   "un deșert",
+   [
+    "un pește",
+    "o algă",
+    "un val"
+   ],
+   "Deșertul e uscat."
+  ],
+  [
+   "Ce ar putea fi în ocean, dar nu în deșert?",
+   "valuri și pești",
+   [
+    "dune mari de nisip",
+    "cactuși cu țepi",
+    "cămile care merg încet"
+   ],
+   "Oceanul e apă."
+  ],
+  [
+   "Ce s-ar întâmpla cu viața fără atmosferă?",
+   "n-ar putea respira",
+   [
+    "ar crește mai bine",
+    "nu s-ar schimba nimic",
+    "ar fi mai multă apă"
+   ],
+   "Aerul e necesar."
+  ],
+  [
+   "De ce e important că Pământul are și aer, și apă?",
+   "sunt necesare vieții",
+   [
+    "sunt doar frumoase de văzut",
+    "nu sunt deloc necesare",
+    "sunt doar pentru machetă"
+   ],
+   "Viața are nevoie de aer și apă."
+  ],
+  [
+   "De ce a apărut viața mult după formarea Pământului?",
+   "trebuiau întâi aerul și apa",
+   [
+    "Soarele nu exista",
+    "nu era loc",
+    "viața nu are nevoie de nimic"
+   ],
+   "Viața are nevoie de aer și apă."
+  ],
+  [
+   "Ce e la fel la Pământ și la o minge?",
+   "forma de sferă",
+   [
+    "culoarea",
+    "mărimea",
+    "materialul"
+   ],
+   "Ambele sunt rotunde."
+  ],
+  [
+   "Ce e diferit între Pământ și o minge de fotbal?",
+   "Pământul are viață",
+   [
+    "mingea e mult mai mare",
+    "Pământul e plat, mingea rotundă",
+    "mingea are oceane și munți"
+   ],
+   "Pământul e uriaș și are apă, aer și viață."
+  ],
+  [
+   "Ce copil explică bine formarea Pământului?",
+   "Sara: s-au lipit încet",
+   [
+    "Vlad: a căzut din cer chiar ieri",
+    "Ilinca: a fost făcut doar din apă",
+    "Matei: s-a născut din Luna plină"
+   ],
+   "Praful și roca s-au lipit încet, mult timp."
+  ],
+  [
+   "Ce copil descrie bine Pământul din spațiu?",
+   "Dan: albastru, cu pete",
+   [
+    "Ion: e tot roșu, ca focul",
+    "Eva: e tot negru, ca noaptea",
+    "Tudor: galben, cu inele mari"
+   ],
+   "Albastru cu pete verzi, maro și albe."
+  ],
+  [
+   "Ce cuvânt lipsește: „Stratul de aer din jurul Pământului se numește ___.”",
+   "atmosferă",
+   [
+    "orbită",
+    "sferă",
+    "constelație"
+   ],
+   "Atmosfera."
+  ],
+  [
+   "Ce cuvânt lipsește: „Forma Pământului se numește ___.”",
+   "sferă",
+   [
+    "atmosferă",
+    "orbită",
+    "planetă"
+   ],
+   "Sfera e ca o minge."
+  ],
+  [
+   "Ce cuvânt lipsește: „Pe Pământ e mai multă ___ decât uscat.”",
+   "apă",
+   [
+    "gheață",
+    "nisip",
+    "rocă"
+   ],
+   "Apa acoperă mai mult."
+  ],
+  [
+   "Ce s-ar vedea pe glob dacă toată gheața s-ar topi?",
+   "mai multă apă",
+   [
+    "mai mult uscat",
+    "mai mulți munți",
+    "mai multe deșerturi"
+   ],
+   "Gheața topită devine apă."
+  ],
+  [
+   "Ce parte a Pământului e cea mai rece?",
+   "zonele cu gheață",
+   [
+    "deșerturile cu nisip",
+    "câmpiile cu grâu",
+    "oceanele calde de la tropice"
+   ],
+   "Zonele albe, cu gheață și zăpadă."
+  ],
+  [
+   "Ce culoare ar avea pe machetă un deșert?",
+   "maro sau galben",
+   [
+    "albastru",
+    "alb",
+    "verde închis"
+   ],
+   "Deșertul e uscat, cu nisip."
+  ],
+  [
+   "Ce culoare ar avea pe machetă un lac?",
+   "albastru",
+   [
+    "maro",
+    "alb",
+    "roșu"
+   ],
+   "Lacul e apă."
+  ],
+  [
+   "De ce atmosfera e ca un scut?",
+   "ne apără",
+   [
+    "ne apără de ploaia de vară",
+    "ne apără de animalele sălbatice",
+    "ne apără de prieteni"
+   ],
+   "Ne apără de razele prea puternice ale Soarelui."
+  ],
+  [
+   "Ce e mai mare: oceanul sau un lac?",
+   "oceanul",
+   [
+    "lacul",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Oceanele sunt uriașe."
+  ],
+  [
+   "Câte lucruri a pus copilul pe machetă: albastru, verde, maro, alb și nori?",
+   "5",
+   [
+    "4",
+    "3",
+    "6"
+   ],
+   "4 culori + nori = 5."
+  ],
+  [
+   "Copilul face 3 nori de vată și încă 2. Câți nori are?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Ce lucru apare primul, în povestea Pământului?",
+   "praful și roca",
+   [
+    "oamenii cu orașele lor",
+    "animalele din păduri",
+    "pădurile de brazi"
+   ],
+   "Din ele s-a format Pământul."
+  ],
+  [
+   "Ce lucru apare ultimul, în povestea Pământului?",
+   "viața",
+   [
+    "roca tare și fierbinte",
+    "aerul din atmosferă",
+    "apa din oceane"
+   ],
+   "Plantele și animalele au apărut ultimele."
+  ],
+  [
+   "Ce s-ar întâmpla dacă Pământul n-ar avea apă?",
+   "n-ar exista viață",
+   [
+    "ar fi mult mai multă viață",
+    "ar fi mai mulți pești în mări",
+    "nimic nu s-ar schimba"
+   ],
+   "Viața are nevoie de apă."
+  ],
+  [
+   "Ce animal ar avea nevoie de ocean?",
+   "balena",
+   [
+    "cămila",
+    "ursul brun",
+    "veverița"
+   ],
+   "Balena trăiește în ocean."
+  ],
+  [
+   "Ce animal s-ar simți bine în deșert?",
+   "cămila",
+   [
+    "pinguinul",
+    "delfinul",
+    "balena"
+   ],
+   "Cămila trăiește în deșert."
+  ],
+  [
+   "Ce animal trăiește pe gheață, la zonele albe?",
+   "pinguinul",
+   [
+    "cămila",
+    "veverița",
+    "leul"
+   ],
+   "Pinguinii trăiesc la gheață."
+  ],
+  [
+   "Ce e o machetă?",
+   "un model mic",
+   [
+    "o hartă a orașului",
+    "o poveste cu zâne",
+    "o rachetă adevărată"
+   ],
+   "Un model mic al unui lucru mare."
+  ],
+  [
+   "Ce ar putea adăuga copilul pe machetă ca să arate mai bine atmosfera?",
+   "vată în jur",
+   [
+    "o lanternă aprinsă",
+    "un pahar plin cu apă",
+    "o stea din hârtie"
+   ],
+   "Un strat subțire de vată, ca aerul din jur."
+  ],
+  [
+   "Ce poți spune despre Pământ față de orașul tău?",
+   "orașul e o mică parte",
+   [
+    "orașul e mai mare decât Pământul",
+    "sunt exact la fel de mari",
+    "orașul e undeva în spațiu"
+   ],
+   "Pământul are toate orașele."
+  ],
+  [
+   "Ce e mai potrivit: „Pământul e casa tuturor oamenilor” sau „Pământul e doar casa peștilor”?",
+   "casa tuturor",
+   [
+    "doar casa peștilor din mări",
+    "casa nimănui, e gol",
+    "doar casa păsărilor"
+   ],
+   "Toți trăim pe Pământ."
+  ],
+  [
+   "De ce oamenii au nevoie de uscat?",
+   "pentru case și grădini",
+   [
+    "acolo înoată balenele",
+    "acolo sunt valuri mari",
+    "acolo nu e deloc aer"
+   ],
+   "Oamenii trăiesc pe uscat."
+  ],
+  [
+   "Ce ar observa un copil care învârte globul?",
+   "mult albastru",
+   [
+    "doar verde, peste tot",
+    "doar alb, ca zăpada",
+    "doar roșu, ca focul"
+   ],
+   "Mult albastru și pete de uscat."
+  ],
+  [
+   "Ce plastilină ai folosi mai mult la machetă?",
+   "albastră",
+   [
+    "verde",
+    "maro",
+    "albă"
+   ],
+   "Apa e cea mai multă."
+  ],
+  [
+   "Ce plastilină ai folosi cel mai puțin, doar sus și jos?",
+   "albă",
+   [
+    "albastră",
+    "verde",
+    "maro"
+   ],
+   "Albul doar la poli."
+  ],
+  [
+   "Ce s-ar întâmpla dacă atmosfera n-ar opri razele prea puternice?",
+   "ne-ar face rău",
+   [
+    "ne-ar ajuta să creștem",
+    "ar fi mai frig",
+    "ar ninge"
+   ],
+   "Atmosfera ne apără."
+  ]
+ ]
+}

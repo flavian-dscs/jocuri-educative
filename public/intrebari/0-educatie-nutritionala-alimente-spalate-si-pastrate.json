@@ -1,0 +1,1548 @@
+{
+ "id": "0-educatie-nutritionala-alimente-spalate-si-pastrate",
+ "titlu": "Fructe spălate, alimente păstrate corect",
+ "clasa": 0,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Ce facem cu mărul înainte să-l mâncăm?",
+   "îl spălăm",
+   [
+    "îl ascundem",
+    "îl aruncăm pe jos"
+   ],
+   "Pe coajă pot fi praf și microbi.",
+   "🍎"
+  ],
+  [
+   "Strugurii îi mâncăm după ce îi...",
+   "spălăm",
+   [
+    "scăpăm pe jos",
+    "ascundem"
+   ],
+   "Și strugurii se spală.",
+   "🍇"
+  ],
+  [
+   "Fructele le spălăm cu...",
+   "apă curată",
+   [
+    "suc",
+    "lapte"
+   ],
+   "Spălăm sub apă curgătoare.",
+   "🚰"
+  ],
+  [
+   "Unde ținem laptele?",
+   "în frigider",
+   [
+    "la soare",
+    "în ghiozdan"
+   ],
+   "Laptele stă la rece.",
+   "🥛"
+  ],
+  [
+   "Brânza o ținem...",
+   "la rece",
+   [
+    "la cald",
+    "pe calorifer"
+   ],
+   "Brânza stă în frigider.",
+   "🧀"
+  ],
+  [
+   "Carnea crudă stă...",
+   "în frigider",
+   [
+    "la soare",
+    "în ghiozdan"
+   ],
+   "Carnea se strică la cald.",
+   "🥩"
+  ],
+  [
+   "Iaurtul stă...",
+   "în frigider",
+   [
+    "pe fereastră",
+    "în dulapul cu haine"
+   ],
+   "Iaurtul se ține la rece."
+  ],
+  [
+   "Cum păstrăm făina?",
+   "în pungă închisă",
+   [
+    "deschisă, pe jos",
+    "în apă"
+   ],
+   "Punga închisă ține făina curată."
+  ],
+  [
+   "Orezul îl păstrăm...",
+   "în cutie închisă",
+   [
+    "deschis, pe jos",
+    "în apă"
+   ],
+   "Cutia închisă ține orezul curat.",
+   "🍚"
+  ],
+  [
+   "Ce poate fi pe coaja fructelor nespălate?",
+   "praf și microbi",
+   [
+    "bomboane",
+    "jucării"
+   ],
+   "De aceea spălăm fructele."
+  ],
+  [
+   "Mărul lucios e curat de microbi?",
+   "nu",
+   [
+    "da"
+   ],
+   "Chiar lucios, mărul se spală.",
+   "🍎"
+  ],
+  [
+   "Spălăm și salata?",
+   "da",
+   [
+    "nu"
+   ],
+   "Legumele se spală și ele.",
+   "🥬"
+  ],
+  [
+   "Spălăm cireșele înainte să le mâncăm?",
+   "da",
+   [
+    "nu"
+   ],
+   "Toate fructele se spală.",
+   "🍒"
+  ],
+  [
+   "Unde e rece ca să țină mâncarea proaspătă?",
+   "în frigider",
+   [
+    "în cuptor",
+    "pe aragaz"
+   ],
+   "Frigiderul ține mâncarea la rece.",
+   "🧊"
+  ],
+  [
+   "Unde stau făina, orezul și pastele?",
+   "în cămară",
+   [
+    "în frigider",
+    "în baie"
+   ],
+   "Ele stau în cămară, bine închise."
+  ],
+  [
+   "Ce cresc aproape de noi, în grădini?",
+   "produse locale",
+   [
+    "bomboane",
+    "jucării"
+   ],
+   "Produsele locale sunt de la noi."
+  ],
+  [
+   "Cum sunt fructele de sezon?",
+   "proaspete",
+   [
+    "stricate",
+    "de plastic"
+   ],
+   "Se coc acum și ajung repede la noi."
+  ],
+  [
+   "Produsele locale cresc...",
+   "aproape de noi",
+   [
+    "pe Lună",
+    "în frigider"
+   ],
+   "Cresc în grădinile din țară."
+  ],
+  [
+   "Cum spălăm fructele?",
+   "sub apă curgătoare",
+   [
+    "în suc",
+    "cu șervețelul"
+   ],
+   "Apa care curge ia murdăria.",
+   "🚰"
+  ],
+  [
+   "Cu ce ștergem merele spălate?",
+   "cu prosop curat",
+   [
+    "cu haina",
+    "cu prosop murdar"
+   ],
+   "Prosopul curat le ține curate."
+  ],
+  [
+   "Cine te ajută să speli fructele acasă?",
+   "un adult",
+   [
+    "pisica",
+    "nimeni"
+   ],
+   "Spălăm fructele cu un adult."
+  ],
+  [
+   "Ce spălăm înainte de gustare?",
+   "fructele",
+   [
+    "farfuria de supă",
+    "ghiozdanul"
+   ],
+   "Fructele se spală înainte de mâncat.",
+   "🍐"
+  ],
+  [
+   "Morcovul îl spălăm înainte să-l mâncăm?",
+   "da",
+   [
+    "nu"
+   ],
+   "Legumele se spală bine.",
+   "🥕"
+  ],
+  [
+   "Ce aliment ținem în frigider?",
+   "laptele",
+   [
+    "făina",
+    "orezul"
+   ],
+   "Laptele are nevoie de rece.",
+   "🥛"
+  ],
+  [
+   "Ce aliment ținem în cămară?",
+   "făina",
+   [
+    "iaurtul",
+    "carnea"
+   ],
+   "Făina stă bine închisă în cămară."
+  ],
+  [
+   "Ce aliment se păstrează la rece?",
+   "iaurtul",
+   [
+    "orezul",
+    "pastele"
+   ],
+   "Iaurtul stă în frigider."
+  ],
+  [
+   "Ce aliment stă bine închis în cutie?",
+   "orezul",
+   [
+    "laptele",
+    "carnea"
+   ],
+   "Orezul stă într-o cutie închisă.",
+   "🍚"
+  ],
+  [
+   "De ce închidem bine punga de făină?",
+   "să rămână curată",
+   [
+    "să se ude",
+    "să zboare"
+   ],
+   "Închisă, făina nu ia praf."
+  ],
+  [
+   "Ce intră în punga deschisă?",
+   "praf și gâze",
+   [
+    "vitamine",
+    "soare"
+   ],
+   "Punga deschisă nu protejează."
+  ],
+  [
+   "Ce fel de apă folosim la spălat fructe?",
+   "curată",
+   [
+    "murdară",
+    "cu săpun de vase"
+   ],
+   "Doar apă curată.",
+   "💧"
+  ],
+  [
+   "Cireșele le mâncăm direct din copac, nespălate?",
+   "nu",
+   [
+    "da"
+   ],
+   "Le spălăm întâi.",
+   "🍒"
+  ],
+  [
+   "Ce sunt pastele: le ținem la rece sau în cutie?",
+   "în cutie închisă",
+   [
+    "în frigider",
+    "în apă"
+   ],
+   "Pastele uscate stau în cutie.",
+   "🍝"
+  ],
+  [
+   "Unde se strică repede laptele?",
+   "la căldură",
+   [
+    "în frigider",
+    "la rece"
+   ],
+   "Căldura strică laptele.",
+   "🥛"
+  ],
+  [
+   "Ce e un fruct de vară, din grădina noastră?",
+   "cireașa",
+   [
+    "nuca de cocos",
+    "ananasul"
+   ],
+   "Cireșele se coc vara la noi.",
+   "🍒"
+  ],
+  [
+   "Ce e un fruct de toamnă?",
+   "strugurele",
+   [
+    "cireașa",
+    "căpșuna"
+   ],
+   "Strugurii se coc toamna.",
+   "🍇"
+  ],
+  [
+   "Unde cresc merele din țara noastră?",
+   "în livezi",
+   [
+    "în frigider",
+    "în magazin"
+   ],
+   "Merele cresc în livezi.",
+   "🍎"
+  ],
+  [
+   "Ce lucru ne spune Labo că facem acasă?",
+   "spălăm fructele",
+   [
+    "mâncăm nespălat",
+    "ascundem merele"
+   ],
+   "Ajutăm la spălatul fructelor."
+  ],
+  [
+   "Ce stă bine în frigider?",
+   "carnea",
+   [
+    "făina",
+    "pastele"
+   ],
+   "Carnea crudă stă la rece.",
+   "🥩"
+  ],
+  [
+   "Ce e mai proaspăt?",
+   "fructul de sezon",
+   [
+    "fructul vechi",
+    "fructul moale și pătat"
+   ],
+   "Fructul de sezon e proaspăt."
+  ],
+  [
+   "Unde nu ținem laptele?",
+   "la soare",
+   [
+    "în frigider",
+    "la rece"
+   ],
+   "Soarele strică laptele.",
+   "☀️"
+  ],
+  [
+   "Spălăm roșiile înainte de salată?",
+   "da",
+   [
+    "nu"
+   ],
+   "Roșiile se spală.",
+   "🍅"
+  ],
+  [
+   "Cutia închisă ține mâncarea...",
+   "curată",
+   [
+    "murdară",
+    "udă"
+   ],
+   "Cutia închisă oprește praful."
+  ],
+  [
+   "Ce spălăm: legumele sau nisipul?",
+   "legumele",
+   [
+    "nisipul",
+    "pietrele"
+   ],
+   "Legumele se spală înainte de mâncat.",
+   "🥒"
+  ],
+  [
+   "Ce aliment se strică dacă stă la cald?",
+   "brânza",
+   [
+    "orezul uscat",
+    "făina"
+   ],
+   "Brânza are nevoie de rece.",
+   "🧀"
+  ],
+  [
+   "Ce fruct spălăm înainte să-l mâncăm?",
+   "orice fruct",
+   [
+    "doar mărul",
+    "niciunul"
+   ],
+   "Toate fructele se spală."
+  ],
+  [
+   "Fructele spălate sunt...",
+   "curate",
+   [
+    "murdare",
+    "stricate"
+   ],
+   "Spălatul ia praful și microbii."
+  ],
+  [
+   "Cine învață azi despre alimente?",
+   "Labo",
+   [
+    "bunicul",
+    "Ana"
+   ],
+   "Labo e profesorul lecției."
+  ],
+  [
+   "Ce fel de produse sunt cele din grădina bunicii?",
+   "locale",
+   [
+    "străine",
+    "de plastic"
+   ],
+   "Cresc aproape de noi."
+  ],
+  [
+   "Ce stă în cămară, bine închis?",
+   "orezul",
+   [
+    "laptele",
+    "iaurtul"
+   ],
+   "Orezul uscat stă în cămară."
+  ],
+  [
+   "Ardeiul îl spălăm sub...",
+   "apă curgătoare",
+   [
+    "nisip",
+    "pernă"
+   ],
+   "Legumele se spală sub apă.",
+   "🫑"
+  ],
+  [
+   "Căpșunile le spălăm?",
+   "da",
+   [
+    "nu"
+   ],
+   "Căpșunile se spală cu grijă.",
+   "🍓"
+  ],
+  [
+   "Ce fel de mâncare ține frigiderul?",
+   "rece",
+   [
+    "fierbinte",
+    "arsă"
+   ],
+   "Frigiderul ține mâncarea rece.",
+   "🧊"
+  ],
+  [
+   "Unde punem iaurtul după cumpărături?",
+   "în frigider",
+   [
+    "pe masă la soare",
+    "în cămară"
+   ],
+   "Iaurtul trebuie ținut la rece."
+  ],
+  [
+   "Ce aliment uscat păstrăm în pungă?",
+   "făina",
+   [
+    "laptele",
+    "carnea"
+   ],
+   "Făina e uscată, stă în pungă."
+  ],
+  [
+   "Ce ne ajută să mâncăm curat?",
+   "să spălăm fructele",
+   [
+    "să le scăpăm",
+    "să le ținem la soare"
+   ],
+   "Fructele spălate sunt curate."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce spălăm mărul, chiar dacă e lucios?",
+   "are praf și microbi",
+   [
+    "ca să fie mai dulce",
+    "ca să se răcească repede"
+   ],
+   "Microbii nu se văd.",
+   "🍎"
+  ],
+  [
+   "Ce alimente stau în frigider?",
+   "lapte, brânză, carne",
+   [
+    "făină, orez, paste",
+    "pâine și biscuiți"
+   ],
+   "Ele se strică la cald."
+  ],
+  [
+   "Ce alimente stau în cămară, închise?",
+   "făină, orez, paste",
+   [
+    "lapte, iaurt, carne",
+    "brânză și unt"
+   ],
+   "Alimentele uscate stau în cămară."
+  ],
+  [
+   "De ce închidem bine pungile?",
+   "să rămână curate",
+   [
+    "ca să fie mai grele",
+    "ca să se încălzească"
+   ],
+   "Închise, alimentele rămân curate, fără praf și gâze."
+  ],
+  [
+   "Ce înseamnă produse locale?",
+   "cresc aproape de noi",
+   [
+    "vin de foarte departe",
+    "sunt făcute din plastic"
+   ],
+   "Ele cresc în țara noastră."
+  ],
+  [
+   "Ce înseamnă produse de sezon?",
+   "se coc acum",
+   [
+    "s-au cules acum un an",
+    "cresc doar în magazin"
+   ],
+   "Ele se coc în anotimpul acesta."
+  ],
+  [
+   "De ce sunt bune produsele de sezon?",
+   "sunt proaspete",
+   [
+    "sunt mai vechi",
+    "sunt mai tari"
+   ],
+   "Ajung repede la noi, proaspete."
+  ],
+  [
+   "Ce e un produs local pentru noi?",
+   "mărul din livadă",
+   [
+    "ananasul din alt continent",
+    "nuca de cocos"
+   ],
+   "Merele cresc la noi.",
+   "🍎"
+  ],
+  [
+   "Ce fruct vine de foarte departe?",
+   "banana",
+   [
+    "prunele",
+    "merele"
+   ],
+   "Bananele nu cresc la noi.",
+   "🍌"
+  ],
+  [
+   "Iarna, ce fruct local avem păstrat de toamnă?",
+   "merele",
+   [
+    "cireșele proaspete",
+    "căpșunile din grădină"
+   ],
+   "Merele se păstrează iarna.",
+   "🍎"
+  ],
+  [
+   "Vara, ce fructe se coc la noi?",
+   "cireșe și caise",
+   [
+    "mere de iarnă",
+    "portocale"
+   ],
+   "Vara se coc cireșele și caisele.",
+   "🍒"
+  ],
+  [
+   "Toamna, ce se coace în vie?",
+   "strugurii",
+   [
+    "cireșele",
+    "căpșunile"
+   ],
+   "Strugurii se culeg toamna.",
+   "🍇"
+  ],
+  [
+   "Ce facem întâi cu salata din grădină?",
+   "o spălăm bine",
+   [
+    "o punem direct în farfurie",
+    "o lăsăm la soare"
+   ],
+   "Pe frunze pot fi pământ și gâze.",
+   "🥬"
+  ],
+  [
+   "De ce nu lăsăm laptele pe masă toată ziua?",
+   "se strică",
+   [
+    "se face înghețată",
+    "se usucă"
+   ],
+   "La cald, laptele se strică.",
+   "🥛"
+  ],
+  [
+   "Unde punem brânza după ce mâncăm?",
+   "înapoi în frigider",
+   [
+    "pe calorifer",
+    "în cămară, deschisă"
+   ],
+   "Brânza stă la rece.",
+   "🧀"
+  ],
+  [
+   "Ce greșește Ana: ține făina în pungă deschisă?",
+   "intră praf și gâze",
+   [
+    "făina se răcește prea tare",
+    "făina se îngheață"
+   ],
+   "Punga trebuie închisă bine."
+  ],
+  [
+   "Ce greșește Radu: mănâncă struguri nespălați?",
+   "nu i-a spălat",
+   [
+    "i-a mâncat la masă",
+    "a luat puțini"
+   ],
+   "Strugurii se spală întâi.",
+   "🍇"
+  ],
+  [
+   "Ce greșește Ioana: lasă carnea crudă pe masă?",
+   "carnea trebuie la rece",
+   [
+    "carnea trebuie la soare",
+    "carnea trebuie în pungă deschisă"
+   ],
+   "Carnea crudă stă în frigider.",
+   "🥩"
+  ],
+  [
+   "Care pereche se potrivește?",
+   "lapte – frigider",
+   [
+    "făină – frigider",
+    "orez – la soare"
+   ],
+   "Laptele stă în frigider."
+  ],
+  [
+   "Care pereche e bună?",
+   "orez – cutie închisă",
+   [
+    "iaurt – cămară caldă",
+    "carne – pe masă, la soare"
+   ],
+   "Orezul stă în cutie închisă."
+  ],
+  [
+   "Care pereche e greșită?",
+   "lapte – la soare",
+   [
+    "brânză – frigider",
+    "făină – pungă închisă"
+   ],
+   "Laptele nu stă la soare."
+  ],
+  [
+   "Care nu stă în frigider?",
+   "făina",
+   [
+    "laptele",
+    "iaurtul"
+   ],
+   "Făina stă în cămară."
+  ],
+  [
+   "Care nu stă în cămară?",
+   "carnea crudă",
+   [
+    "făina albă",
+    "orezul uscat"
+   ],
+   "Carnea crudă stă în frigider."
+  ],
+  [
+   "Care nu se potrivește: mere, prune, struguri, banane – care nu e local?",
+   "bananele",
+   [
+    "merele",
+    "prunele"
+   ],
+   "Bananele vin de departe."
+  ],
+  [
+   "Ce face apa curgătoare cu praful de pe fructe?",
+   "îl duce",
+   [
+    "îl lipește",
+    "îl înmulțește"
+   ],
+   "Apa care curge ia murdăria."
+  ],
+  [
+   "După ce spălăm fructele, ce facem?",
+   "le ștergem",
+   [
+    "le punem pe jos",
+    "le ștergem de haine"
+   ],
+   "Le ștergem cu un prosop curat."
+  ],
+  [
+   "De unde vin fructele locale?",
+   "din livezi din țară",
+   [
+    "din frigiderul magazinului",
+    "din fabrică"
+   ],
+   "Cresc în livezile de la noi."
+  ],
+  [
+   "De ce ajung proaspete fructele locale?",
+   "vin de aproape",
+   [
+    "stau mult pe drum",
+    "sunt înghețate"
+   ],
+   "Drumul scurt le ține proaspete."
+  ],
+  [
+   "Ce ține frigiderul la distanță de mâncare?",
+   "căldura",
+   [
+    "apa",
+    "lumina"
+   ],
+   "La rece, mâncarea nu se strică repede."
+  ],
+  [
+   "Ce poate strica mâncarea lăsată deschisă?",
+   "praful și gâzele",
+   [
+    "frigul",
+    "capacul"
+   ],
+   "De aceea închidem cutiile."
+  ],
+  [
+   "Ce aliment trebuie spălat înainte de mâncat?",
+   "castravetele",
+   [
+    "pâinea",
+    "biscuitul"
+   ],
+   "Legumele se spală.",
+   "🥒"
+  ],
+  [
+   "Ce nu spălăm cu apă înainte să mâncăm?",
+   "biscuitul",
+   [
+    "mărul",
+    "roșia"
+   ],
+   "Biscuitul nu se spală, se ține închis."
+  ],
+  [
+   "Ce fel de cutie ține orezul curat?",
+   "închisă",
+   [
+    "deschisă",
+    "spartă"
+   ],
+   "Capacul oprește praful."
+  ],
+  [
+   "Ce urmează: spăl fructul, îl șterg, apoi...",
+   "îl mănânc",
+   [
+    "îl scap pe jos",
+    "îl murdăresc"
+   ],
+   "Curat, poate fi mâncat."
+  ],
+  [
+   "Ce e primul pas la gustarea cu fructe?",
+   "spălăm fructele",
+   [
+    "le mâncăm direct",
+    "le punem la soare"
+   ],
+   "Întâi le spălăm."
+  ],
+  [
+   "Bunica are roșii în grădină vara. Cum sunt ele?",
+   "locale și de sezon",
+   [
+    "străine și vechi",
+    "de plastic"
+   ],
+   "Cresc la noi, vara.",
+   "🍅"
+  ],
+  [
+   "În ce anotimp mâncăm cireșe proaspete de la noi?",
+   "vara",
+   [
+    "iarna",
+    "toamna târziu"
+   ],
+   "Cireșele se coc vara.",
+   "🍒"
+  ],
+  [
+   "Ce face Labo cu merele?",
+   "le spală, le șterge",
+   [
+    "le aruncă la gunoi",
+    "le pune la soare"
+   ],
+   "Le spală și le șterge cu prosop curat."
+  ],
+  [
+   "Ce aliment pus în cămară ar fi o greșeală?",
+   "iaurtul",
+   [
+    "făina",
+    "pastele"
+   ],
+   "Iaurtul trebuie la rece."
+  ],
+  [
+   "Ce aliment pus în frigider nu e nevoie?",
+   "pastele uscate",
+   [
+    "laptele",
+    "carnea"
+   ],
+   "Pastele uscate stau în cămară."
+  ],
+  [
+   "De ce spălăm și strugurii, și cireșele?",
+   "au praf pe ele",
+   [
+    "doar ele au coajă tare",
+    "ca să fie mai dulci"
+   ],
+   "Toate fructele se spală."
+  ],
+  [
+   "Ce strică mâncarea din frigider dacă lăsăm ușa deschisă?",
+   "căldura",
+   [
+    "frigul",
+    "lumina becului"
+   ],
+   "Frigiderul trebuie închis.",
+   "🧊"
+  ],
+  [
+   "Ce înseamnă „ambalaj sigilat”?",
+   "bine închis",
+   [
+    "rupt pe o parte",
+    "deschis de mult"
+   ],
+   "Sigilat înseamnă închis bine."
+  ],
+  [
+   "Ce cumpărăm mai bine: punga ruptă sau cea închisă?",
+   "cea închisă",
+   [
+    "cea ruptă",
+    "cea udă și ruptă"
+   ],
+   "Punga închisă e curată."
+  ],
+  [
+   "Pe ce raft ținem laptele?",
+   "în frigider",
+   [
+    "în dulapul cu vase",
+    "în cămară, la cald"
+   ],
+   "Laptele stă la rece."
+  ],
+  [
+   "Ce aliment local de toamnă e portocaliu?",
+   "dovleacul",
+   [
+    "ananasul",
+    "banana"
+   ],
+   "Dovleacul crește la noi toamna.",
+   "🎃"
+  ],
+  [
+   "Ce aliment local crește în pământ?",
+   "cartoful",
+   [
+    "banana",
+    "ananasul"
+   ],
+   "Cartofii cresc în grădină.",
+   "🥔"
+  ],
+  [
+   "Ce fac legumele spălate în salată?",
+   "o fac curată",
+   [
+    "o fac murdară",
+    "o fac stricată"
+   ],
+   "Salata cu legume spălate e curată.",
+   "🥗"
+  ],
+  [
+   "De ce nu mâncăm fructul scăpat în noroi, nespălat?",
+   "are microbi",
+   [
+    "e prea dulce pentru noi",
+    "e prea rece și tare"
+   ],
+   "Îl spălăm sau nu-l mâncăm."
+  ],
+  [
+   "Unde e mai bine să ținem brânza vara?",
+   "în frigider",
+   [
+    "pe balcon",
+    "pe masă"
+   ],
+   "Vara e cald: brânza la rece.",
+   "🧀"
+  ],
+  [
+   "Ce aliment se usucă și stă în pungă închisă?",
+   "pastele",
+   [
+    "laptele",
+    "iaurtul"
+   ],
+   "Pastele uscate stau închise.",
+   "🍝"
+  ],
+  [
+   "Ce e mai sănătos: fructul spălat sau cel nespălat?",
+   "cel spălat",
+   [
+    "cel nespălat",
+    "la fel"
+   ],
+   "Spălatul ia microbii."
+  ],
+  [
+   "Ce alimente cresc în grădina de lângă casă?",
+   "roșii, ardei",
+   [
+    "banane și ananas",
+    "nuci de cocos mari"
+   ],
+   "Ele sunt produse locale."
+  ],
+  [
+   "Unde ajungi la produse locale ușor?",
+   "la piața din oraș",
+   [
+    "doar pe un vapor mare",
+    "doar cu avionul"
+   ],
+   "La piață găsim produse de la noi."
+  ],
+  [
+   "Ce păstrăm la rece după ce am deschis cutia?",
+   "laptele",
+   [
+    "orezul uscat",
+    "făina albă"
+   ],
+   "Laptele deschis stă în frigider."
+  ]
+ ],
+ "greu": [
+  [
+   "Ana a cumpărat lapte, făină și carne. Ce pune în cămară?",
+   "făina",
+   [
+    "laptele",
+    "carnea"
+   ],
+   "Făina stă în cămară, celelalte la rece."
+  ],
+  [
+   "Ce alimente pune Radu în frigider: iaurt, orez, brânză?",
+   "iaurtul și brânza",
+   [
+    "orezul și iaurtul",
+    "doar orezul"
+   ],
+   "Lactatele stau la rece."
+  ],
+  [
+   "Care listă are doar alimente de frigider?",
+   "lapte, carne, iaurt",
+   [
+    "lapte, făină, orez",
+    "paste, brânză, orez"
+   ],
+   "Toate trei au nevoie de rece."
+  ],
+  [
+   "Care listă are doar alimente de cămară?",
+   "făină, orez, paste",
+   [
+    "lapte, orez, făină",
+    "iaurt, paste, carne"
+   ],
+   "Toate trei sunt uscate."
+  ],
+  [
+   "Ce e greșit: „Țin făina în frigider și laptele la soare”?",
+   "laptele la soare",
+   [
+    "făina în cămară",
+    "laptele în frigider"
+   ],
+   "Laptele la soare se strică."
+  ],
+  [
+   "De ce mâncarea închisă rămâne proaspătă mai mult?",
+   "e ferită de praf",
+   [
+    "se încălzește la soare",
+    "stă deschisă la aer"
+   ],
+   "Ambalajul închis o protejează."
+  ],
+  [
+   "Elena lasă cutia de orez deschisă. Ce poate intra?",
+   "gâze și praf",
+   [
+    "frig",
+    "apă de la robinet"
+   ],
+   "Cutia se închide cu capac."
+  ],
+  [
+   "Mihai vrea struguri din vie, direct de pe vrej. Ce face întâi?",
+   "îi spală",
+   [
+    "îi pune la soare",
+    "îi pune în cămară"
+   ],
+   "Strugurii au praf pe boabe.",
+   "🍇"
+  ],
+  [
+   "De ce fructele de sezon sunt mai gustoase?",
+   "sunt coapte la timp",
+   [
+    "au stat mult în cutie",
+    "sunt înghețate"
+   ],
+   "Se coc acum și sunt proaspete."
+  ],
+  [
+   "Ce e și local, și de sezon, toamna?",
+   "strugurii din vie",
+   [
+    "cireșele din grădină",
+    "bananele"
+   ],
+   "Toamna se culeg strugurii.",
+   "🍇"
+  ],
+  [
+   "Ce e și local, și de sezon, vara?",
+   "cireșele",
+   [
+    "merele păstrate din toamnă",
+    "bananele"
+   ],
+   "Vara se coc cireșele la noi.",
+   "🍒"
+  ],
+  [
+   "Ce nu e un produs local pentru noi?",
+   "ananasul",
+   [
+    "prunele",
+    "cartofii"
+   ],
+   "Ananasul vine de departe.",
+   "🍍"
+  ],
+  [
+   "Care e ordinea bună cu un măr din piață?",
+   "spăl, șterg, mănânc",
+   [
+    "mănânc, spăl, șterg",
+    "șterg, mănânc, spăl"
+   ],
+   "Întâi spălăm, apoi ștergem."
+  ],
+  [
+   "Ce lipsește: spăl mărul, ..., îl mănânc?",
+   "îl șterg",
+   [
+    "îl scap",
+    "îl ascund"
+   ],
+   "Ștergem cu prosop curat."
+  ],
+  [
+   "Care nu se potrivește: lapte, iaurt, brânză, făină?",
+   "făina",
+   [
+    "laptele",
+    "brânza"
+   ],
+   "Făina nu e de frigider."
+  ],
+  [
+   "Care nu se potrivește: făină, orez, paste, carne?",
+   "carnea",
+   [
+    "orezul",
+    "pastele"
+   ],
+   "Carnea nu stă în cămară."
+  ],
+  [
+   "Care nu se potrivește: mere, prune, cartofi, banane?",
+   "bananele",
+   [
+    "prunele",
+    "cartofii"
+   ],
+   "Bananele nu cresc la noi."
+  ],
+  [
+   "Ce se întâmplă cu iaurtul uitat la soare?",
+   "se strică",
+   [
+    "se face mai bun",
+    "se face făină"
+   ],
+   "Căldura strică lactatele."
+  ],
+  [
+   "De ce ținem carnea crudă la rece?",
+   "se strică la cald",
+   [
+    "ca să fie mai dulce",
+    "ca să crească mai mare"
+   ],
+   "Carnea crudă are nevoie de frig.",
+   "🥩"
+  ],
+  [
+   "Ioana spală morcovii doar puțin, cu pământ pe ei. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Spălăm bine, până dispare pământul.",
+   "🥕"
+  ],
+  [
+   "Spălăm fructele în apă murdară din găleată. E bine?",
+   "nu",
+   [
+    "da"
+   ],
+   "Folosim apă curată, curgătoare."
+  ],
+  [
+   "Iarna, care fruct e local, păstrat în cămară?",
+   "mărul",
+   [
+    "cireașa proaspătă",
+    "căpșuna"
+   ],
+   "Merele se păstrează peste iarnă.",
+   "🍎"
+  ],
+  [
+   "Ce aliment uscat se strică dacă îl udăm?",
+   "făina",
+   [
+    "laptele",
+    "iaurtul"
+   ],
+   "Făina se ține uscată."
+  ],
+  [
+   "Ce sfat e bun la cumpărături?",
+   "aleg fructe de sezon",
+   [
+    "aleg pungile rupte",
+    "aleg laptele cald, de la soare"
+   ],
+   "Fructele de sezon sunt proaspete."
+  ],
+  [
+   "De ce închidem ușa frigiderului repede?",
+   "să rămână rece",
+   [
+    "să se încălzească",
+    "să se stingă lumina"
+   ],
+   "Rece înăuntru, mâncarea rezistă.",
+   "🧊"
+  ],
+  [
+   "Ce înseamnă „la rece”?",
+   "în frigider",
+   [
+    "pe aragaz",
+    "la soare"
+   ],
+   "La rece înseamnă în frigider."
+  ],
+  [
+   "Andrei găsește un pachet de biscuiți deschis de mult. Ce face?",
+   "întreabă un adult",
+   [
+    "îl mănâncă tot, repede",
+    "îl împarte la colegi"
+   ],
+   "Ce a stat deschis poate fi stricat."
+  ],
+  [
+   "Ce aliment putem spăla și coji?",
+   "cartoful",
+   [
+    "laptele",
+    "făina"
+   ],
+   "Cartoful se spală, apoi se coajă.",
+   "🥔"
+  ],
+  [
+   "De ce piața de la țară are produse proaspete?",
+   "vin de aproape",
+   [
+    "vin de pe alt continent",
+    "sunt de anul trecut"
+   ],
+   "Produsele locale vin repede."
+  ],
+  [
+   "Ce fac fructele de sezon pentru noi?",
+   "ne dau vitamine",
+   [
+    "ne fac rău la burtă",
+    "ne fac somn mare"
+   ],
+   "Proaspete și gustoase."
+  ],
+  [
+   "Ce e bine: căpșuni spălate sau căpșuni scăpate pe jos?",
+   "căpșuni spălate",
+   [
+    "căpșuni de pe jos",
+    "nespălate"
+   ],
+   "Spălate sunt curate.",
+   "🍓"
+  ],
+  [
+   "Ce aliment pui în frigider după ce ai deschis borcanul?",
+   "gemul deschis",
+   [
+    "orezul",
+    "făina"
+   ],
+   "Borcanul deschis stă la rece."
+  ],
+  [
+   "Ce greșește Vlad: pune orezul în frigider?",
+   "orezul stă în cămară",
+   [
+    "orezul se strică la rece",
+    "orezul trebuie la soare"
+   ],
+   "Orezul uscat stă în cutie închisă."
+  ],
+  [
+   "Care loc e bun pentru pâine?",
+   "o pungă curată",
+   [
+    "pe jos, lângă ușă",
+    "într-un castron cu apă"
+   ],
+   "Pâinea stă curată, închisă.",
+   "🍞"
+  ],
+  [
+   "De ce strugurii au nevoie de spălat mai bine?",
+   "au multe boabe mici",
+   [
+    "sunt tari",
+    "sunt mari"
+   ],
+   "Praful stă printre boabe.",
+   "🍇"
+  ],
+  [
+   "Care regulă e corectă?",
+   "spălăm toate fructele",
+   [
+    "spălăm doar merele",
+    "nu spălăm fructele"
+   ],
+   "Toate fructele se spală."
+  ],
+  [
+   "Ce face căldura cu laptele?",
+   "îl strică",
+   [
+    "îl păstrează",
+    "îl răcește"
+   ],
+   "Laptele are nevoie de rece."
+  ],
+  [
+   "Pune în ordine: frig, cald, soare. Unde ține laptele cel mai bine?",
+   "frig",
+   [
+    "soare",
+    "cald"
+   ],
+   "La frig, în frigider."
+  ],
+  [
+   "Ce e diferit la făină și lapte?",
+   "locul unde le ținem",
+   [
+    "culoarea pungii",
+    "gustul dulce"
+   ],
+   "Făina stă în cămară, laptele în frigider."
+  ],
+  [
+   "Ce aliment local e roșu vara?",
+   "roșia",
+   [
+    "banana",
+    "ananasul"
+   ],
+   "Roșiile cresc la noi vara.",
+   "🍅"
+  ],
+  [
+   "Care fruct se coace primul vara, la noi?",
+   "cireașa",
+   [
+    "strugurele",
+    "gutuia"
+   ],
+   "Cireșele vin la început de vară.",
+   "🍒"
+  ],
+  [
+   "Ce produs nu poate fi de sezon iarna, la noi?",
+   "cireșele proaspete",
+   [
+    "merele",
+    "varza"
+   ],
+   "Cireșele se coc vara."
+  ],
+  [
+   "Ce aliment din frigider se strică primul dacă e cald?",
+   "laptele",
+   [
+    "orezul",
+    "pastele"
+   ],
+   "Laptele se strică repede."
+  ],
+  [
+   "De ce ștergem fructele cu prosop curat, nu murdar?",
+   "ca să rămână curate",
+   [
+    "ca să fie ude",
+    "ca să fie reci"
+   ],
+   "Prosopul murdar aduce microbi."
+  ],
+  [
+   "Ce faci cu cireșele de pe piață?",
+   "le speli acasă",
+   [
+    "le mănânci pe drum",
+    "le lași la soare"
+   ],
+   "Le spălăm înainte de mâncat.",
+   "🍒"
+  ],
+  [
+   "Unde e mai bine pusă carnea: în frigider sau pe balcon vara?",
+   "în frigider",
+   [
+    "pe balcon",
+    "pe masă"
+   ],
+   "Vara afară e cald.",
+   "🥩"
+  ],
+  [
+   "Ce lucru e și pentru curățenie, și pentru păstrare?",
+   "cutia închisă",
+   [
+    "punga ruptă",
+    "borcanul fără capac"
+   ],
+   "Cutia închisă ține curat."
+  ],
+  [
+   "De ce produsele locale ajung repede la noi?",
+   "drumul e scurt",
+   [
+    "vin cu vaporul",
+    "stau în depozit mult"
+   ],
+   "Cresc aproape."
+  ],
+  [
+   "Ce aliment se pune înapoi la rece după micul dejun?",
+   "untul",
+   [
+    "pâinea uscată",
+    "orezul"
+   ],
+   "Untul stă în frigider.",
+   "🧈"
+  ],
+  [
+   "Prunele de la bunica, toamna, sunt...",
+   "locale și de sezon",
+   [
+    "străine",
+    "de plastic"
+   ],
+   "Cresc la noi, toamna."
+  ],
+  [
+   "Ce e fals?",
+   "laptele stă la soare",
+   [
+    "fructele se spală",
+    "făina stă închisă"
+   ],
+   "Laptele stă la rece."
+  ],
+  [
+   "Ce e adevărat?",
+   "fructele sezonului sunt gustoase",
+   [
+    "fructele nu se spală niciodată",
+    "carnea crudă stă pe masă"
+   ],
+   "Proaspete, coapte la timp."
+  ],
+  [
+   "Ce sfat ar da Labo pentru gustarea de la școală?",
+   "fructe spălate, în cutie",
+   [
+    "fructe nespălate, în buzunar",
+    "lapte lăsat la soare"
+   ],
+   "Curat și bine închis."
+  ],
+  [
+   "Ce aliment luat în cutie la școală trebuie spălat întâi?",
+   "mărul",
+   [
+    "pâinea",
+    "biscuitul"
+   ],
+   "Mărul se spală acasă.",
+   "🍎"
+  ]
+ ]
+}
