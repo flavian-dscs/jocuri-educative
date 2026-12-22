@@ -2,7 +2,7 @@
 // Fiecare propoziție devine un mp3 în public/audio/kooli/texte/M/<xx>/<cheie>.mp3 (cheia: public/js/voce-inregistrata.mjs),
 // publicat cu site-ul, așa că nu mai e nevoie de vocea dispozitivului și nici de ElevenLabs când copilul folosește aplicația.
 //
-//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|rezerva|aplicatie|sah|povesti|scriem|benzi> <iesire.json> [--clase 0,1] [--n 40] [--volume 1,2]
+//   node scripts/voci-texte.mjs colecteaza <muzeu|stiai|intrebari|banci|rezerva|aplicatie|sah|povesti|scriem|benzi> <iesire.json> [--clase 0,1] [--niveluri usor,normal] [--n 40] [--volume 1,2]
 //       → propozițiile de rostit ({ limba, text, sursa }), exact cum le caută aplicația
 //   node scripts/voci-texte.mjs aplica <colectie.json> ... --din <dosar-cache> --lista <lipsa.json>
 //       → pune în public/ fișierele gata generate (din <dosar-cache>/<cheie>.mp3, făcute prin MCP-ul ElevenLabs)
@@ -306,6 +306,33 @@ function colecteazaIntrebari(C, { clase = null, n = 40, materii = null, faraMate
   }
 }
 
+/** Băncile de întrebări ale lecțiilor (public/intrebari/<id>.json, prin banca-lectii.js): enunțul, imaginea-text și variantele. */
+function colecteazaBanci(C, { clase = null, niveluri = ['usor', 'normal', 'greu'] } = {}) {
+  const fs = require('node:fs');
+  const vorbit = vorbitDinJoc();
+  const dir = path.join(RADACINA, 'public/intrebari');
+  const index = JSON.parse(fs.readFileSync(path.join(dir, 'index.json'), 'utf8')).lectii; // „limba modernă” → limba în care e predată
+  for (const f of fs.readdirSync(dir).sort()) {
+    if (!/^\d-.*\.json$/.test(f)) continue;
+    const b = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    if (clase && !clase.includes(b.clasa)) continue;
+    const strain = STRAINE[index[b.id]?.[1] || b.materie];
+    for (const niv of niveluri)
+      for (const [prompt, corect, gresite = [], , imagine] of b[niv] || []) {
+        const sursa = `banca:${b.clasa}:${niv}:${b.id}`;
+        const pune = (t, lang) => {
+          const v = vorbit(t);
+          if (v) C.pune(v, lang, sursa);
+        };
+        const variante = [corect, ...gresite];
+        if (imagine) pune(imagine, 'ro-RO');
+        pune(prompt, 'ro-RO');
+        const lang = strain && !variante.some((x) => DIACRITICE.test(x)) ? strain : 'ro-RO';
+        for (const c of variante) pune(c, lang);
+      }
+  }
+}
+
 /**
  * „Rezerva” întrebărilor (public/games/shared/intrebari.js, JOCURI_VOCE.alege): pentru fiecare generator al jocurilor
  * (pe clasă) și fiecare lecție (cele trei niveluri), variantele cu semințele 0…SEMINTE-1. Ies mereu la fel, așa că odată
@@ -383,6 +410,7 @@ if (comanda === 'colecteaza') {
   else if (sectiune === 'povesti') colecteazaPovesti(C);
   else if (sectiune === 'scriem') colecteazaScriem(C);
   else if (sectiune === 'benzi') await colecteazaBenzi(C, { volume: a.volume ? String(a.volume).split(',').map(Number) : null });
+  else if (sectiune === 'banci') colecteazaBanci(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null, niveluri: a.niveluri ? String(a.niveluri).split(',') : undefined });
   else if (sectiune === 'rezerva') colecteazaRezerva(C, { clase: a.clase ? String(a.clase).split(',').map(Number) : null });
   else if (sectiune === 'intrebari')
     colecteazaIntrebari(C, {
