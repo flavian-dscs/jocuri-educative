@@ -23,6 +23,11 @@ PRAG_LUMINA = 200 if '--lumina' in sys.argv else 999
 VIGNETA = '--vigneta' in sys.argv
 # silueta închisă cu un disc de N px: pentru personajele cu haine albe pe fundal alb (--inchide=N)
 INCHIDE = next((int(x[10:]) for x in sys.argv if x.startswith('--inchide=')), 0)
+# goluri albe închise în partea de sus (mânerul trusei lui Trusi): sunt tot fundal, deci devin transparente
+# --goluri=F: la fel, pentru golurile cu centrul în primele F din înălțime (sforile balanței lui Bali)
+GOLURI_SUS = next((float(x[9:]) for x in sys.argv if x.startswith('--goluri=')), 0.3 if '--goluri-sus' in sys.argv else 0)
+# doar personajul: bucățile desprinse (bulele lui Inimi) se scot, altfel pe fundal închis apar ca pete gri
+DOAR_CORP = '--doar-corp' in sys.argv
 
 
 def fara_fundal(rgb):
@@ -36,6 +41,23 @@ def fara_fundal(rgb):
     etichete, _ = ndimage.label(deschis)
     margine = np.unique(np.concatenate([etichete[0], etichete[-1], etichete[:, 0], etichete[:, -1]]))
     fundal = np.isin(etichete, margine[margine > 0])
+    if GOLURI_SUS:
+        h = lum.shape[0]
+        for k, sl in enumerate(ndimage.find_objects(etichete), start=1):
+            if sl is None or k in margine:
+                continue
+            zona = etichete[sl] == k
+            if zona.sum() > lum.size * 0.0015 and (sl[0].start + sl[0].stop) / 2 < h * GOLURI_SUS and lum[sl][zona].mean() > 215:
+                if GOLURI_SUS > 0.3:
+                    # golul trebuie înconjurat de albastru (sforile lui Bali), nu de față (albul ochilor rămâne)
+                    y0, y1 = max(0, sl[0].start - 4), sl[0].stop + 4
+                    x0, x1 = max(0, sl[1].start - 4), sl[1].stop + 4
+                    z = etichete[y0:y1, x0:x1] == k
+                    inel = ndimage.binary_dilation(z, iterations=3) & ~z
+                    c = a[y0:y1, x0:x1][inel]
+                    if (c[:, 2] > c[:, 0] + 30).mean() < 0.5:
+                        continue
+                fundal[sl] |= zona
     if INCHIDE:
         # haine albe lipite de fundalul alb (cămașa lui Ursi): conturul are goluri, deci închidem silueta
         disc = np.hypot(*np.mgrid[-INCHIDE:INCHIDE + 1, -INCHIDE:INCHIDE + 1]) <= INCHIDE
@@ -47,6 +69,20 @@ def fara_fundal(rgb):
         marimi = ndimage.sum(np.ones_like(corp), corp, range(1, n + 1))
         mici = np.flatnonzero(marimi < marimi.max() * 0.02) + 1
         fundal |= np.isin(corp, mici) & (lum > 120) & gri  # bucățile colorate (de ex. „Zzz”) rămân
+        if DOAR_CORP:
+            fundal |= (corp > 0) & (corp != int(np.argmax(marimi)) + 1)
+    desprins = None
+    if DOAR_CORP:
+        # tot ce nu e personajul dispare de tot; umbra rămâne doar sub picioare
+        trup = ~fundal
+        ys, xs = np.nonzero(trup)
+        h, w = lum.shape
+        sub = np.zeros_like(trup)
+        if len(ys):
+            x0, x1 = xs.min(), xs.max()
+            y0 = ys.min() + int((ys.max() - ys.min()) * 0.8)
+            sub[y0:, max(0, x0 - w // 20):x1 + w // 20] = True
+        desprins = fundal & ~sub
     alfa = np.full(lum.shape, 255.0)
     # albul curat dispare; griul umbrei rămâne ca umbră ușoară
     umbra = np.clip((244 - lum) / (244 - 150), 0, 1) * 0.55
@@ -56,10 +92,12 @@ def fara_fundal(rgb):
         ref = np.maximum(ref, 170)
         umbra = np.clip((ref - 8 - lum) / (ref - 150), 0, 1) * 0.55
     alfa[fundal] = umbra[fundal] * 255
+    if desprins is not None:
+        alfa[desprins] = 0
     rez = np.dstack([a, alfa]).astype(np.float32)
     rez[fundal, :3] = [20, 24, 40]  # umbra e închisă la culoare, nu gri-albă
     # lumina colorată devine transparentă treptat („culoare în alfa” față de alb): strălucește pe orice fundal
-    lumina = fundal & ~gri
+    lumina = fundal & ~gri & (desprins is None or ~desprins)
     if lumina.any():
         W = 250.0
         neted = ndimage.gaussian_filter(a.astype(np.float32), sigma=(1.6, 1.6, 0))  # fără „puricii” GIF-ului

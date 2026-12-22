@@ -6,13 +6,15 @@ import { h } from './ui.js';
 import { REPLICI, PROBA_CITIT, pentruVoce } from './kooli-replici.mjs';
 import { arataEmotie, kooliDupaVoce } from './emotii.js';
 import { srcMascota } from './mascote.js';
+import { VOCE_FATA_PE_PAUZA, propozitii, cale, limbaScurta } from './voce-inregistrata.mjs';
 
 const AUDIO = '/audio/kooli/';
 let api = null; // api-ul aplicației familiei (setat de familie.js)
 export const configureaza = (o) => (api = o.api);
 let copil = null; // copilul de acum: Kooli vorbește cu vocea aleasă de el
-/** Vocea lui Kooli pentru copil: aleasă la prima intrare; până atunci, după copil (fetelor, Kooli fată). */
-export const voceKooli = (c = copil) => c?.kooli?.voce || (c?.gender === 'F' ? 'F' : 'M');
+/** Vocea lui Kooli pentru copil: aleasă la prima intrare; până atunci, după copil (fetelor, Kooli fată).
+ * Cât timp vocea de fată e pe pauză, toți copiii îl aud (și îl văd) pe Kooli băiat. */
+export const voceKooli = (c = copil) => (VOCE_FATA_PE_PAUZA ? 'M' : c?.kooli?.voce || (c?.gender === 'F' ? 'F' : 'M'));
 /** Kooli băiat sau Kooli fată, după vocea aleasă: numele personajului și poza lui. */
 export const personajKooli = (c = copil) => kooliDupaVoce(voceKooli(c));
 export const pozaKooli = (c = copil) => srcMascota(personajKooli(c), true);
@@ -189,7 +191,7 @@ export function colt(c, ecran, { inBara = false } = {}) {
       const k = profil(c);
       if (k.citeste !== 1) extra.push(h('button', { onclick: () => (inchide(), stiuSaCitesc(c).catch(ignoraInchis)) }, '📖 Știu să citesc'));
       else extra.push(h('button', { onclick: async () => (inchide(), await salveaza(c, { citeste: 0 }), spune('nu-mai-citesc')) }, '🙈 Citește-mi tu'));
-      extra.push(h('button', { onclick: () => (inchide(), opreste(), schimbaVoce(c).catch(ignoraInchis)) }, '🗣️ Altă voce'));
+      if (!VOCE_FATA_PE_PAUZA) extra.push(h('button', { onclick: () => (inchide(), opreste(), schimbaVoce(c).catch(ignoraInchis)) }, '🗣️ Altă voce'));
     }
     bula = h('div', { class: `kooli-bula ${inBara ? 'sus' : ''}` }, T(cheie), h('div', { class: 'rand' }, h('button', { onclick: () => spune(cheie) }, '🔁 Încă o dată'), ...extra));
     document.body.append(bula);
@@ -431,8 +433,8 @@ async function tur(c, repere) {
   // 1. salutul pe nume și prezentarea
   S.text(textSalut(c, 'salut'));
   await spunePeNume(c, 'salut');
-  // 2. ce voce să aibă Kooli: băiat sau fată
-  await alegeVoce(c, S);
+  // 2. ce voce să aibă Kooli: băiat sau fată (cât timp vocea de fată e pe pauză, nu întrebăm)
+  if (!VOCE_FATA_PE_PAUZA) await alegeVoce(c, S);
   S.text(T('prezentare'));
   await spune('prezentare');
   // 3. știi să citești?
@@ -506,18 +508,23 @@ async function schimbaVoce(c) {
 }
 
 // ------------------------------------------------------------------ Kooli citește întrebările din jocuri
-// Fiecare bucată (enunțul, fiecare variantă) e un mp3 separat, cu vocea lui Kooli, făcut o dată pe server
-// și păstrat; variantele se luminează cu galben cât le spune. Fără voce pe server: vocea dispozitivului.
+// Fiecare propoziție (din enunț, din fiecare variantă, din textele Muzeului și ale lui „Știai că?”) are mp3-ul ei,
+// înregistrat o dată cu vocea lui Kooli și publicat cu site-ul (voce-inregistrata.mjs); variantele se luminează
+// cu galben cât le spune. Ce nu e încă înregistrat îl poate face serverul, dacă are vocea lui Kooli.
+// Vocea dispozitivului NU se folosește niciodată: fără fișier, Kooli tace.
 let citire = 0; // numărul citirii de acum: o citire nouă (sau un răspuns) o oprește pe cea veche
 let faraServer = false; // serverul n-are vocea lui Kooli (de ex. fără cheie): nu-l mai întrebăm în sesiunea asta
 const preluate = new Map(); // url → Promise<blobUrl|null>
+const lipsesc = new Set(); // fișierele înregistrate care nu există (încă): nu le mai cerem în sesiunea asta
 const STRAINE = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE' };
 const DIACRITICE = /[ăâîșțşţ]/i;
 function preia(url) {
+  if (lipsesc.has(url)) return Promise.resolve(null);
   if (!preluate.has(url))
     preluate.set(url, fetch(url, { credentials: 'same-origin' }).then((r) => {
-      if (r.status === 503) faraServer = true;
-      return r.ok ? r.blob().then((b) => URL.createObjectURL(b)) : null;
+      if (r.status === 503 && url.startsWith('/api/')) faraServer = true;
+      if (r.status === 404 && url.startsWith('/audio/')) lipsesc.add(url);
+      return r.ok && /audio|mpeg|octet/.test(r.headers.get('content-type') || 'audio') ? r.blob().then((b) => URL.createObjectURL(b)) : null; // doar sunet (nu o pagină)
     }).catch(() => null).then((f) => {
       if (!f) preluate.delete(url); // n-a mers acum (rețea, serverul ocupat): data viitoare încercăm din nou
       return f;
@@ -528,51 +535,54 @@ function preia(url) {
 async function preiaSigur(url, eIncaAici = () => true) {
   for (let n = 0; n < 3; n++) {
     const f = await preia(url);
-    if (f || faraServer || !eIncaAici()) return f;
+    if (f || faraServer || lipsesc.has(url) || !eIncaAici()) return f;
     await new Promise((ok) => setTimeout(ok, 800 * (n + 1)));
   }
   return null;
 }
-let oprireDispozitiv = 0; // Chrome tace dacă vorbim imediat după cancel(): așteptăm puțin
-const scorVoce = (x) => (/natural|neural|online/i.test(x.name) ? 3 : 0) + (/google|microsoft/i.test(x.name) ? 1 : 0);
-async function vorbesteDispozitiv(t, lang, id) {
-  if (!('speechSynthesis' in window) || id !== citire) return;
-  const pauza = 150 - (Date.now() - oprireDispozitiv);
-  if (pauza > 0) await new Promise((ok) => setTimeout(ok, pauza));
-  if (id !== citire) return;
-  return new Promise((ok) => {
-    const u = new SpeechSynthesisUtterance(String(t).replace(/\bKooli\b/g, 'Kuli'));
-    u.lang = lang;
-    u.rate = 0.95;
-    const l = lang.slice(0, 2).toLowerCase();
-    const v = speechSynthesis.getVoices().filter((x) => x.lang.replace('_', '-').toLowerCase().startsWith(l)).sort((a, b) => scorVoce(b) - scorVoce(a))[0];
-    if (v) u.voice = v;
-    else if (l === 'ro') window.Joc?.lipsaVoce?.(); // dispozitivul nu are voce românească: îi spunem părintelui ce să facă
-    (window.__rostiri ||= []).push(u);
-    u.onend = u.onerror = () => (window.__rostiri.splice(window.__rostiri.indexOf(u), 1), ok());
-    speechSynthesis.speak(u);
-    setTimeout(ok, 2500 + t.length * 140);
-  });
+/** Fișierele înregistrate ale unui text: [{ f: blobUrl|null, t: propoziția }], în ordine. */
+async function inregistrate(text, lang, voce) {
+  const parti = propozitii(text);
+  return Promise.all(parti.map(async (t) => ({ t, f: await cale(lang, t, voce).then((u) => preiaSigur(u)).catch(() => null) })));
+}
+/**
+ * Pregătește (pornește descărcarea) și întoarce funcția care spune textul: vocea înregistrată, propoziție cu propoziție;
+ * dacă nu e înregistrată nicio propoziție, vocea de pe server (doar în română); altfel nimic.
+ * cheie = textul după care se caută fișierele înregistrate; deServer = textul trimis serverului.
+ */
+function pregateste(cheie, lang, id, deServer = cheie, voce = undefined) {
+  const gata = inregistrate(cheie, lang, voce);
+  return async () => {
+    const fis = await gata;
+    if (id !== citire) return;
+    if (fis.some((x) => x.f)) {
+      for (const x of fis) {
+        if (id !== citire) return;
+        if (x.f) await reda(x.f, x.t);
+      }
+      return;
+    }
+    if (voce || limbaScurta(lang) !== 'ro' || !copil || faraServer) return; // serverul are doar vocea lui Kooli
+    const f = await preiaSigur(`/api/familie/copii/${copil.id}/voce.mp3?r=3&v=${voceKooli()}&t=${encodeURIComponent(deServer)}`, () => id === citire);
+    if (f && id === citire) await reda(f, deServer);
+  };
 }
 const lumineaza = (el, da) => el?.classList.toggle('kooli-citeste', da);
 const faraEmoji = (t) => String(t ?? '').replace(/\p{Extended_Pictographic}|\uFE0F|\u200D|[\u{1F1E6}-\u{1F1FF}]/gu, ' ').replace(/\s+/g, ' ').trim();
 const VARIANTE = '.variante .varianta, .f-variante .f-varianta';
-/** Kooli spune un text scurt (de ex. numele cubului ales), cu vocea lui; fără voce pe server, vocea dispozitivului. */
-export async function spuneText(t) {
+/** Kooli spune un text (de ex. o curiozitate, un exponat din Muzeu, numele cubului ales), cu vocea lui înregistrată.
+ * voce: alt personaj cu vocea înregistrată (de ex. 'poni', la lecțiile de șah); fără ea, Kooli. */
+export async function spuneText(t, { voce } = {}) {
   cititor.opreste();
   const id = citire;
-  const v = (window.Joc?.vorbit || faraEmoji)(t).trim();
-  if (!v) return;
-  const f = copil && !faraServer ? await preiaSigur(`/api/familie/copii/${copil.id}/voce.mp3?r=3&v=${voceKooli()}&t=${encodeURIComponent(v)}`, () => id === citire) : null;
-  if (id !== citire) return;
-  if (f) await reda(f, v);
-  else await vorbesteDispozitiv(v, 'ro-RO', id);
+  const cheie = faraEmoji(t);
+  if (!cheie) return;
+  await pregateste(cheie, 'ro-RO', id, (window.Joc?.vorbit || faraEmoji)(t).trim(), voce)();
 }
 export const cititor = {
   opreste() {
     citire++;
     opreste();
-    if ('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) (speechSynthesis.cancel(), (oprireDispozitiv = Date.now()));
     document.querySelectorAll('.kooli-citeste').forEach((e) => e.classList.remove('kooli-citeste'));
   },
   async citeste(ex, nod) {
@@ -605,18 +615,12 @@ export const cititor = {
       }
       (ex.choices || []).forEach((x, i) => adauga(x, lang, but[i]));
     }
-    // limbile străine le spune vocea dispozitivului (pronunția corectă contează mai mult)
-    const voce = voceKooli();
-    const url = (p) => (copil && !faraServer && p.lang === 'ro-RO' ? `/api/familie/copii/${copil.id}/voce.mp3?r=3&v=${voce}&t=${encodeURIComponent(p.t)}` : null);
-    const fisiere = parti.map((p) => (url(p) ? preiaSigur(url(p), () => id === citire) : Promise.resolve(null)));
+    const spuneri = parti.map((p) => pregateste(p.t, p.lang, id)); // toate se descarcă deodată
     for (let i = 0; i < parti.length; i++) {
       if (id !== citire || nod?.classList.contains('raspuns-dat') || (nod && !nod.isConnected)) break;
       const p = parti[i];
       lumineaza(p.el, true);
-      const f = await fisiere[i];
-      if (id !== citire) break;
-      if (f) await reda(f, p.t);
-      else await vorbesteDispozitiv(p.t, p.lang, id);
+      await spuneri[i]();
       lumineaza(p.el, false);
       if (p.el) await new Promise((ok) => setTimeout(ok, 120));
     }

@@ -330,7 +330,7 @@ router.get('/copii/:id/drum', async (req, res) => {
         if (a) l.animata = { id: a.id, titlu: a.titlu, icon: a.icon, mascota: a.mascota, vazuta: vazute.has(a.id), complet: LA.areComplet(a.id), integral: LA.areIntegral(a.id), nivel: niveluri.get(a.id) || 0 };
       }
   require('../test-unitate').peDrum(s, d); // 🎓 testul de la finalul fiecărei unități
-  res.json({ ...d, promisiune: Pr.stare(s.id), saptamana: F.tintaSaptamana(s.id), exerseaza: require('../harta-mea').pentruCopil(s, d), stiai: require('../stiai').azi(s) });
+  res.json({ ...d, promisiune: Pr.stare(s.id), saptamana: F.tintaSaptamana(s.id), exerseaza: require('../harta-mea').pentruCopil(s, d), stiai: require('../stiai').azi(s), limite: F.limiteOffline(s.id) });
 });
 
 router.post('/copii/:id/lectie/:lesson/start', (req, res) => {
@@ -517,7 +517,11 @@ router.post('/copii/:id/kooli', (req, res) => {
   res.json({ kooli: require('../kooli').salveaza(s.id, { intro: b.intro === true, citeste, cuvinte_min: cuvinte, voce: b.voce }) });
 });
 // vocea lui Kooli (cea aleasă de copil; ?v=M|F ca să le asculte pe amândouă la alegere)
-const voceaCeruta = (req, s) => (['M', 'F', 'P', 'B'].includes(req.query.v) ? req.query.v : require('../kooli').voceCopil(s.id, s.gender));
+const voceaCeruta = (req, s) => {
+  const K = require('../kooli');
+  const v = ['M', 'F', 'P', 'B'].includes(req.query.v) ? req.query.v : K.voceCopil(s.id, s.gender);
+  return v === 'F' && K.VOCE_FATA_PE_PAUZA ? 'M' : v; // vocea de fată e pe pauză
+};
 const trimiteMp3 = (res, mp3, mesaj) => {
   if (!mp3) return res.status(404).json({ error: mesaj });
   res.set('Cache-Control', 'private, max-age=2592000');
@@ -646,7 +650,7 @@ router.get('/copii/:id/lectie-animata', async (req, res) => {
   await LA.incarca();
   // lecțiile cu două variante: ce nivel a terminat copilul (1 = De bază, 2 = Completă)
   const niveluri = Object.fromEntries(F.niveluriAnimate(s.id));
-  res.json({ copil: { id: s.id, first_name: s.first_name, gender: s.gender, level: withProgress(s).level, grade: F.gradeOf(s), kooli_voce: require('../kooli').voceCopil(s.id, s.gender) }, ramas: F.ramas(s.id), promisiune: Pr.stare(s.id), niveluri });
+  res.json({ copil: { id: s.id, first_name: s.first_name, gender: s.gender, level: withProgress(s).level, grade: F.gradeOf(s), kooli_voce: require('../kooli').voceCopil(s.id, s.gender) }, ramas: F.ramas(s.id), limite: F.limiteOffline(s.id), promisiune: Pr.stare(s.id), niveluri });
 });
 router.post('/copii/:id/lectie-animata/:lectie/gata', async (req, res) => {
   const s = copilul(req);

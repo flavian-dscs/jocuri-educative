@@ -402,7 +402,6 @@
   });
 
   // ---------- citire cu voce tare (pentru cei mici, care încă silabisesc) ----------
-  const VOCE = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   /** Textul de rostit: fără emoji, cu semnele de calcul spuse în cuvinte. */
   // un semn singur, ca variantă de răspuns, îl spunem pe nume
   const SEMN_SINGUR = { '<': 'Semnul mai mic', '>': 'Semnul mai mare', '=': 'Semnul: egal', '+': 'Semnul plus', '-': 'Semnul minus', '−': 'Semnul minus', '×': 'Semnul ori', ':': 'Semnul împărțit', '≤': 'Semnul mai mic sau egal', '≥': 'Semnul mai mare sau egal' };
@@ -491,46 +490,46 @@
       .trim();
   }
   const DIACRITICE = /[ăâîșțşţ]/i;
-  // cea mai bună voce: cele „Natural/Online” (Edge: Alina, Emil) sună cel mai clar
-  const scorVoce = (x) => (/natural|neural|online/i.test(x.name) ? 3 : 0) + (/google|microsoft/i.test(x.name) ? 1 : 0);
-  function voce(lang) {
-    const l = lang.toLowerCase();
-    const pot = speechSynthesis.getVoices().filter((x) => x.lang.replace('_', '-').toLowerCase() === l || x.lang.toLowerCase().startsWith(l.slice(0, 2)));
-    return pot.sort((a, b) => scorVoce(b) - scorVoce(a))[0];
+  // Vocea: doar vocea înregistrată a lui Kooli (public/js/voce-inregistrata.mjs), propoziție cu propoziție.
+  // Vocea dispozitivului NU se folosește niciodată: o propoziție fără fișier înregistrat se sare.
+  let modulVoce = null;
+  const voceInregistrata = () => (modulVoce ||= import('/js/voce-inregistrata.mjs'));
+  const lipsaFisier = new Set();
+  const playerVoce = typeof Audio === 'function' ? new Audio() : null;
+  let citireVoce = 0;
+  function redaFisier(url, id) {
+    if (!playerVoce || lipsaFisier.has(url) || id !== citireVoce) return Promise.resolve();
+    return new Promise((ok) => {
+      const gata = () => (clearTimeout(t), ok());
+      const t = setTimeout(gata, 20000);
+      playerVoce.onended = gata;
+      playerVoce.onerror = () => (lipsaFisier.add(url), gata());
+      playerVoce.src = url;
+      playerVoce.volume = volum;
+      playerVoce.play().catch(gata);
+    });
   }
-  /** Dacă dispozitivul nu are voce românească, spunem asta o dată, în loc să tăcem. */
-  let aspusLipsa = false;
-  function lipsaVoce() {
-    if (aspusLipsa || !speechSynthesis.getVoices().length || voce('ro-RO')) return false;
-    aspusLipsa = true;
-    const edge = /Edg\//.test(navigator.userAgent);
-    const m = el('div', { class: 'lipsa-voce', role: 'alert' },
-      el('b', {}, '🔇 Calculatorul nu are o voce în limba română.'),
-      el('span', {}, /Windows/.test(navigator.userAgent) && !edge ? ' Deschide platforma în Microsoft Edge (are vocile „Alina” și „Emil”) sau instalează vocea română: Setări → Oră și limbă → Vorbire → Adăugați voci.' : ' Instalează o voce românească din setările dispozitivului („Text în vorbire”).'),
-      el('button', { class: 'btn-mic', onclick: () => m.remove() }, 'Am înțeles'));
-    document.body.append(m);
-    setTimeout(() => m.remove(), 15000);
-    return true;
-  }
-  if (VOCE) speechSynthesis.getVoices();
-  // Un cititor cu voce înregistrată (Kooli, în aplicația familiei) poate lua locul vocii dispozitivului:
+  const lipsaVoce = () => false;
+  // Un cititor cu voce înregistrată (Kooli, în aplicația familiei) poate lua locul cititorului de aici:
   // window.JocCititor = { citeste(ex, nod), opreste() }. nod = întrebarea afișată, ca să lumineze variantele.
   const opresteVocea = () => {
     window.JocCititor?.opreste?.();
-    if (VOCE) speechSynthesis.cancel();
+    citireVoce++;
+    playerVoce?.pause();
   };
-  /** Citește întrebarea și variantele. La engleză, variantele în engleză se citesc cu voce englezească. */
-  function citesteCuVoce(ex, nod = null) {
+  /** Citește întrebarea și variantele. La limbile străine, variantele se citesc cu vocea înregistrată în limba lor. */
+  async function citesteCuVoce(ex, nod = null) {
     if (window.JocCititor && ex) return window.JocCititor.citeste(ex, nod);
-    if (!VOCE || !ex) return;
+    if (!ex) return;
     opresteVocea();
-    if (lipsaVoce()) return;
+    const id = citireVoce;
     const parti = [];
     const spune = (t, lang = 'ro-RO') => {
       const v = vorbit(t);
       if (v) parti.push([v, lang]);
     };
-    const limba = (lista) => (ex.subject === 'engleza' && !lista.some((c) => DIACRITICE.test(c)) ? 'en-GB' : 'ro-RO');
+    const strain = { engleza: 'en-GB', franceza: 'fr-FR', germana: 'de-DE' }[ex.subject];
+    const limba = (lista) => (strain && !lista.some((c) => DIACRITICE.test(c)) ? strain : 'ro-RO');
     const P = ex.potrivire;
     if (P) {
       spune(P.enunt);
@@ -541,23 +540,20 @@
       const lang = limba(ex.choices || []);
       (ex.choices || []).forEach((c) => spune(c, lang));
     }
-    // Chrome tace dacă vorbim imediat după cancel(): o pauză scurtă
-    setTimeout(() => {
-      for (const [t, lang] of parti) {
-        const u = new SpeechSynthesisUtterance(String(t).replace(/\bKooli\b/g, 'Kuli'));
-        u.lang = lang;
-        u.rate = 0.9;
-        u.volume = volum;
-        const v = voce(lang);
-        if (v) u.voice = v;
-        (window.__rostiri ||= []).push(u); // fără referință, Chrome o poate pierde
-        u.onend = () => window.__rostiri.splice(window.__rostiri.indexOf(u), 1);
-        speechSynthesis.speak(u);
+    let M;
+    try {
+      M = await voceInregistrata();
+    } catch {
+      return;
+    }
+    for (const [t, lang] of parti)
+      for (const url of await M.caiText(lang, t)) {
+        if (id !== citireVoce || (nod && (!nod.isConnected || nod.classList.contains('raspuns-dat')))) return;
+        await redaFisier(url, id);
       }
-    }, 60);
   }
   const butonCitire = (ex) =>
-    VOCE || window.JocCititor ? el('button', { class: 'citeste', type: 'button', title: 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), citesteCuVoce(ex, e.currentTarget.closest('.intrebare'))) }, '🔊') : null;
+    el('button', { class: 'citeste', type: 'button', title: 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', onpointerdown: (e) => (e.preventDefault(), e.stopPropagation(), citesteCuVoce(ex, e.currentTarget.closest('.intrebare'))) }, '🔊');
 
   // ---------- 🚩 raportează o întrebare greșită (fereastra e în raport.js) ----------
   function deschideRaport(ex) {
@@ -984,7 +980,7 @@
       const btnEcran = el('button', { class: 'btn-mic btn-ecran', title: 'Ecran complet', onclick: () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()) }, '⛶');
       // citirea automată: doar când întrebarea e una singură pe ecran (nu pe ecranul împărțit)
       const btnCitire =
-        VOCE && (joc.ecran === 'comun' || joc.mod === 'clasa')
+        joc.ecran === 'comun' || joc.mod === 'clasa'
           ? el('button', {
               class: `btn-mic ${citireAuto() ? 'activ' : ''}`,
               title: 'Citește automat fiecare întrebare cu voce tare',
@@ -1688,5 +1684,5 @@
     parti[parti.length - 1] = /[cg]a$/i.test(ult) ? ult.slice(0, -1) + 'ăi' : /ea$/i.test(ult) ? ult.slice(0, -1) + 'i' : ult.slice(0, -1) + 'ei';
     return parti.join('');
   };
-  window.Joc = { porneste, el, sunet, raspunsuri, butonRaport, deschideRaport, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui, vorbit, lipsaVoce: () => VOCE && lipsaVoce() };
+  window.Joc = { porneste, el, sunet, raspunsuri, butonRaport, deschideRaport, shuffle, ton, citeste: citesteCuVoce, opresteVocea, butonEcranMare, inregistrare, reia, lui, vorbit, lipsaVoce };
 })();

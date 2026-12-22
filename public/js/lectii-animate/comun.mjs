@@ -114,7 +114,7 @@ const FARA_EMOJI = /\p{Extended_Pictographic}|\uFE0F|\u200D/gu;
 /** Cum se spune o variantă de răspuns („5” → „Cinci.”, „masă” → „masă.”); '' dacă nu are ce citi (doar emoji). */
 const SEMN_SINGUR = { '<': 'Semnul mai mic', '>': 'Semnul mai mare', '=': 'Semnul: egal', '+': 'Semnul plus', '-': 'Semnul minus', '−': 'Semnul minus', '×': 'Semnul ori', ':': 'Semnul împărțit' };
 export function variantaRostita(v) {
-  const singur = SEMN_SINGUR[String(v).trim()];
+  const singur = Object.hasOwn(SEMN_SINGUR, String(v).trim()) && SEMN_SINGUR[String(v).trim()]; // hasOwn: „constructor” e un cuvânt, nu Object
   if (singur) return `${singur}.`;
   let t = pronunta(String(v).replace(FARA_EMOJI, ' '))
     .replace(/(\d)\s*\/\s*(?=\d)/g, '$1 supra ') // fracțiile: „3/4” → „trei supra patru”
@@ -203,7 +203,7 @@ const numarRostit = (n, urm) => {
 };
 export function randRostit(r) {
   const brut = String(r).trim();
-  if (ROSTIRI_CARD[brut]) return ROSTIRI_CARD[brut];
+  if (Object.hasOwn(ROSTIRI_CARD, brut)) return ROSTIRI_CARD[brut];
   let t = faraEmojiRand(brut);
   t = t
     .replace(/(\d)\s*[×·]\s*(?=\d)/g, '$1 ori ')

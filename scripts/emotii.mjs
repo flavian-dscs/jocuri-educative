@@ -25,7 +25,14 @@ const SINONIME = {
 // personajele care strălucesc: aura lor devine semi-transparentă (la ceilalți, părțile albe rămân întregi)
 const CU_LUMINA = new Set(['sclipi']);
 // personajele cu fundal gri, mai închis spre colțuri: umbra se compară cu fundalul din jur (altfel rămâne un văl gri)
-const CU_VIGNETA = new Set(['clepsi', 'globi', 'noti', 'penso', 'semi', 'banu', 'frunzi', 'poni']);
+const CU_VIGNETA = new Set(['clepsi', 'globi', 'noti', 'penso', 'semi', 'banu', 'frunzi', 'poni', 'bufi', 'scutu', 'trusi', 'iepu', 'inimi', 'bali']);
+// haine albe pe fundal alb (ia lui Ursi): silueta se închide cu un disc de N px, ca mânecile să nu fie luate drept fundal
+const CU_INCHIDE = { ursi: 9 };
+// goluri albe închise sus (mânerul lui Trusi): devin transparente
+const CU_GOLURI_SUS = new Set(['trusi']);
+const CU_GOLURI = { bali: 0.7 };
+// doar personajul, fără bucățile desprinse din jur (bulele lui Inimi)
+const DOAR_CORP = new Set(['inimi']);
 const COLEGI = { dede: 'dede', baiat: 'dede', ailra: 'ailra', fata: 'ailra' };
 const fara = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -59,7 +66,8 @@ for (const f of fs.readdirSync(sursa).sort()) {
   // „repaus” = personajul liniștit (primul cadru, de preferat din salut): stă între animații fără să-și schimbe mărimea
   const cuRepaus = stare === 'salut' || !lista[nume]?.includes('repaus');
   const argRepaus = cuRepaus ? [`--repaus=${path.join(IESIRE, `${nume}-repaus.webp`)}`] : [];
-  const lumina = [...(CU_LUMINA.has(nume) ? ['--lumina'] : []), ...(CU_VIGNETA.has(nume) ? ['--vigneta'] : [])];
+  const lumina = [...(CU_LUMINA.has(nume) ? ['--lumina'] : []), ...(CU_VIGNETA.has(nume) ? ['--vigneta'] : []), ...(CU_INCHIDE[nume] ? [`--inchide=${CU_INCHIDE[nume]}`] : []), ...(CU_GOLURI_SUS.has(nume) ? ['--goluri-sus'] : []),
+      ...(CU_GOLURI[nume] ? [`--goluri=${CU_GOLURI[nume]}`] : []), ...(DOAR_CORP.has(nume) ? ['--doar-corp'] : [])];
   execFileSync('python3', [path.join(RADACINA, 'scripts/emotii-fundal.py'), path.join(sursa, f), out, ...argRepaus, ...lumina], { stdio: 'inherit' });
   lista[nume] = [...new Set([...(lista[nume] || []), stare, ...(cuRepaus ? ['repaus'] : [])])].sort((a, b) => STARI.indexOf(a) - STARI.indexOf(b));
   const kb = Math.round(fs.statSync(out).size / 1024);

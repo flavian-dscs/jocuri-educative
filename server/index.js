@@ -146,7 +146,7 @@ function createApp() {
   app.get(/^\/zi(\/p)?(\/[A-Za-z0-9_-]{0,40})?\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'tema.html')));
   app.get(/^\/parinte\/[A-Za-z0-9_-]{10,60}\/?$/, (_req, res) => res.sendFile(path.join(PUBLIC, 'parinte.html')));
   // Aplicația web (portalul) se ocupă singură de adrese ca /scoli/3
-  app.get(/^\/(?!games\/|css\/|js\/|img\/).*/, (_req, res) => res.sendFile(path.join(PUBLIC, 'index.html')));
+  app.get(/^\/(?!games\/|css\/|js\/|img\/|audio\/).*/, (_req, res) => res.sendFile(path.join(PUBLIC, 'index.html')));
 
   app.use((err, _req, res, _next) => {
     const status = err.status || err.statusCode || 500;

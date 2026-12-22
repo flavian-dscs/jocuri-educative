@@ -5,7 +5,7 @@
 import { h } from './ui.js';
 import { imgMascota } from './mascote.js';
 import { imgEmotie, arataEmotie } from './emotii.js';
-import { personajKooli } from './kooli.js';
+import { personajKooli, spuneText, cititor } from './kooli.js';
 import * as R from './sah-reguli.mjs';
 import * as S from './sah-scoala.mjs';
 import * as AI from './sah-pioni.mjs';
@@ -168,12 +168,30 @@ function alegePromo(alb) {
 }
 
 // ---------------------------------------------------------------- Poni și Kooli
+// Vocea: Poni (profesorul de șah) cu vocea lui, Kooli cu a lui, înregistrate, propoziție cu propoziție; niciodată vocea
+// dispozitivului. Replicile spuse în același moment (Kooli, apoi Poni) se aud pe rând; una nouă, mai târziu, le oprește pe cele vechi.
+let randVoce = Promise.resolve();
+let ultimaVoce = 0;
+let rundaVoce = 0;
+function vorbeste(t, voce) {
+  const acum = Date.now();
+  if (acum - ultimaVoce > 400) {
+    rundaVoce++;
+    cititor.opreste();
+    randVoce = Promise.resolve();
+  }
+  ultimaVoce = acum;
+  const r = rundaVoce;
+  randVoce = randVoce.then(() => (r === rundaVoce ? spuneText(t, { voce }) : null)).catch(() => {});
+}
+const opresteVocea = () => (rundaVoce++, cititor.opreste());
 function vorbitor(nume, cine, text) {
   const img = imgEmotie(nume, 'salut', 64, { apoi: 3000 });
   const bula = h('div', { class: 'sah-bula' }, text);
   const el = h('div', { class: `sah-vorbitor ${cine}` }, h('div', { class: 'sah-vorbitor-img' }, img), h('div', { class: 'sah-vorbitor-text' }, h('b', {}, cine === 'pioni' ? 'Poni' : 'Kooli'), bula));
   el.spune = (t, stare = null) => {
     bula.textContent = t;
+    vorbeste(t, cine === 'pioni' ? 'poni' : undefined);
     bula.classList.remove('nou');
     void bula.offsetWidth;
     bula.classList.add('nou');
@@ -189,6 +207,7 @@ const bara = (titlu, inapoi, ...dreapta) => h('div', { class: 'f-bara sah-bara' 
 
 // ---------------------------------------------------------------- 🏫 Școala de șah
 export async function sahEcran(c, unelte) {
+  opresteVocea();
   U = unelte;
   incarcaCss();
   let st;
@@ -383,7 +402,7 @@ function lectieEcran(c, st, L) {
   let tabla = tablaEl(S.pozitie(pasi[0]), { atinge: (x) => atinge(x) });
   let atinge = () => {};
   const loc = h('div', { class: 'sah-loc' }, tabla.el);
-  const iesi = () => (ceas.opreste(), curata(), sahEcran(c, U));
+  const iesi = () => (ceas.opreste(), curata(), opresteVocea(), sahEcran(c, U));
   U.pagina(bara(`${L.icon} ${L.titlu}`, iesi, ceas.pill), progres, pioni, kooli, contor, loc, tava, actiuni);
   const text = (t) => String(t || '').replaceAll('{nume}', c.first_name);
   const mergi = () => {
@@ -986,7 +1005,7 @@ function partidaEcran(c, st, { cu, nivel = 1, culoare = 'w', mutari: reluate = [
         const p = poz.b[i];
         if (!p || R.culoare(p) !== eu || R.tip(p) === 'K' || R.tip(p) === 'P') continue;
         if (R.atacata(poz, i, poz.tura === 'w' ? 'b' : 'w') && !R.atacata({ ...poz, b: poz.b.map((x, j) => (j === i ? null : x)) }, i, eu)) {
-          return `Atenție: ${R.NUME[R.tip(p)]} de pe ${R.nume(poz, i)} e atacat și nu-l apără nimeni!`;
+          return R.tip(p) === 'Q' ? `Atenție: regina de pe ${R.nume(poz, i)} e atacată și n-o apără nimeni!` : `Atenție: ${R.NUME[R.tip(p)]} de pe ${R.nume(poz, i)} e atacat și nu-l apără nimeni!`;
         }
       }
     }

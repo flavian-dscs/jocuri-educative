@@ -377,7 +377,7 @@
   function bara(d, elev) {
     const J = window.Joc;
     const btnCitire = e('button', { class: `btn-mic ${citireAuto(d.homework.grade) ? 'activ' : ''}`, title: 'Citește automat întrebările', onclick: (ev) => { localStorage.setItem('jocuri:citire', citireAuto(d.homework.grade) ? '0' : '1'); ev.currentTarget.classList.toggle('activ', citireAuto(d.homework.grade)); if (!citireAuto(d.homework.grade)) J.opresteVocea(); } }, '📢');
-    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, iconTema(d.homework), elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, 'speechSynthesis' in window ? btnCitire : null, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
+    return e('header', { class: 'bara' }, e('div', { class: 'titlu' }, iconTema(d.homework), elev ? elev.name : d.homework.title), e('div', { class: 'bara-dreapta' }, btnCitire, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din temă? Răspunsurile de acum nu se salvează.') && alegeNume(d) }, '✖')));
   }
 
   function intrebari(d, elev, zi = null) {

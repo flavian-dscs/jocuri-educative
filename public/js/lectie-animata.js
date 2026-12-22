@@ -13,6 +13,7 @@
 // Id-ul public al lecției (steluțe, drum, clasă) rămâne cel De bază.
 import { avatarSVG } from './avatar.js';
 import { sunet, confetti } from './sunete.js';
+import * as TimpOffline from './timp-offline.mjs';
 import { rostire, pronunta, textAfisat, variantaRostita, randRostit, grupeCate5 } from './lectii-animate/comun.mjs';
 import { LISTA, COMPLETE, INTEGRALE } from './lectii-animate/index.mjs';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
@@ -33,6 +34,7 @@ const paramNivel = () => (CU_VARIANTE ? `&nivel=${NIVEL}` : '');
 // acasă, din aplicația familiei (?copil=…): copilul e cunoscut, iar steluțele se adună la Promisiunea pusă de părinte
 let COPIL = (!PREDARE && Number(Q.get('copil'))) || null;
 let INFO = null; // { copil, ramas, promisiune } de la /api/familie
+let COPIL_OFFLINE = null; // copilul de acasă, când lecția s-a deschis fără internet (pentru limita zilnică)
 const apiCopil = (url, body) =>
   fetch(`/api/familie/copii/${COPIL}${url}`, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : undefined).then(async (r) => {
     const d = await r.json().catch(() => ({}));
@@ -222,7 +224,16 @@ export async function porneste() {
   potriveste();
   const q = Q;
   const id = q.get('l');
-  if (COPIL) INFO = await apiCopil('/lectie-animata').catch(() => ((COPIL = null), null));
+  if (COPIL) {
+    INFO = await apiCopil('/lectie-animata').catch((e) => {
+      // fără internet: lecția merge, iar limita de azi o socotește telefonul (contul gratuit: 10 minute pe zi)
+      if (!e.status) COPIL_OFFLINE = COPIL;
+      COPIL = null;
+      return null;
+    });
+    if (INFO) TimpOffline.salveaza(COPIL, INFO);
+    else if (COPIL_OFFLINE && TimpOffline.ramasOffline(COPIL_OFFLINE) === 0) return gataPeAziOffline(scena);
+  }
   if (INFO && INFO.ramas === 0) return gataPeAzi(scena);
   if (INFO) avertismentTimp(INFO.ramas);
   if (!id || !LISTA.includes(id)) return alegeLectia(scena);
@@ -1153,9 +1164,11 @@ export async function porneste() {
     else sunet('pop');
     // acasă: steluțele se trimit la aplicația familiei (Promisiunea și mesajul pentru părinte)
     let acasa = null;
+    const secLectie = Math.round((Date.now() - (a2 ? fapte.inceput : inceput)) / 1000);
+    if (COPIL_OFFLINE) TimpOffline.adauga(COPIL_OFFLINE, secLectie); // fără internet: timpul lecției intră în limita de azi
     if (COPIL) {
       acasa = $('div', { class: 'acasa-rezultat' }, 'Se adună steluțele…');
-      apiCopil(`/lectie-animata/${ID}/gata`, { corecte: Math.min(total, din), total: Math.max(1, din), sec: Math.round((Date.now() - (a2 ? fapte.inceput : inceput)) / 1000), nivel: NIVEL, reparate: fapte?.reparate || 0 })
+      apiCopil(`/lectie-animata/${ID}/gata`, { corecte: Math.min(total, din), total: Math.max(1, din), sec: secLectie, nivel: NIVEL, reparate: fapte?.reparate || 0 })
         .then((r) => {
           if (r.promisiune_atinsa) (sunet('fanfara'), confetti(200));
           acasa.replaceChildren(...[
@@ -1172,7 +1185,10 @@ export async function porneste() {
             r.promisiune ? baraPromisiune(r.promisiune, r.promisiune.adunate - r.stelute) : $('div', {}, 'Steluțele tale se adună! Roagă-ți părinții să-ți pună o promisiune. 🎁'),
           ].filter(Boolean));
         })
-        .catch(() => (acasa.textContent = 'Fără internet: steluțele nu s-au putut trimite acum.'));
+        .catch((e) => {
+          acasa.textContent = 'Fără internet: steluțele nu s-au putut trimite acum.';
+          if (!e.status) TimpOffline.adauga(COPIL, secLectie);
+        });
     }
     const nume = copil.nume || 'campionule';
     const ecran = $('div', { class: 'ecran' }, $('div', { class: 'card' }, ...[
@@ -1284,6 +1300,13 @@ function avertismentTimp(ramas) {
 }
 
 // ---------- acasă: timpul de azi s-a terminat (limita contului sau cea pusă de părinte) ----------
+function gataPeAziOffline(scena) {
+  scena.append($('div', { class: 'fundal', html: FUNDAL }), $('div', { class: 'ecran' }, $('div', { class: 'card' },
+    $('h1', {}, '🌙 Gata pe azi!'),
+    $('div', { class: 'sub' }, 'Ai lucrat frumos azi! Ne vedem mâine 🌙'),
+    $('div', { class: 'sub' }, '🗣️ Povestește-i cuiva ce ai învățat azi. 🖍️ Desenează pe o foaie ce ți-a plăcut.'),
+    $('a', { class: 'btn-mare', href: `/familie?copil=${COPIL_OFFLINE}`, style: { textDecoration: 'none', display: 'inline-block', marginTop: '16px' } }, '🏠 Acasă'))));
+}
 function gataPeAzi(scena) {
   scena.append($('div', { class: 'fundal', html: FUNDAL }), $('div', { class: 'ecran' }, $('div', { class: 'card' },
     $('h1', {}, '🌙 Gata pe azi!'),

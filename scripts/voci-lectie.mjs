@@ -123,6 +123,12 @@ async function ttsMixt(voce, parti, model, setari, limba) {
   const tmp = await mkdtemp(path.join(os.tmpdir(), 'voce-'));
   try {
     const fisiere = [];
+    if (DIN) {
+      // în modul „--din” verificăm toate bucățile, ca lista lipsurilor să le cuprindă pe toate dintr-o trecere
+      let lipsa = null;
+      for (const b of parti) await tts(voce, b.text, b.strain ? MODEL_STRAIN : model, setari, { limba }).catch((e) => { if (!e.lipsa) throw e; lipsa = e; });
+      if (lipsa) throw lipsa;
+    }
     for (const [k, b] of parti.entries()) {
       const opt = DIN ? { limba } : { limba, inainte: parti.slice(0, k).map((x) => x.text).join(' ') || undefined, dupa: parti.slice(k + 1).map((x) => x.text).join(' ') || undefined };
       const audio = b.strain ? await tts(voce, b.text, MODEL_STRAIN, setari, opt) : await tts(voce, b.text, model, setari, opt);
@@ -424,6 +430,43 @@ if (comanda === 'voci') {
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', brut, '-ss', de.toFixed(3), '-to', pana.toFixed(3), '-ar', '44100', '-ac', '1', '-b:a', '64k', path.join(dosar, lot.chei[i] + '.mp3')]);
     }
     console.log(`◐ lotul ${nr}: ${sigure.length}/${n} replici salvate (${n - 1 - lungi.length} pauze sărite; restul se refac)`);
+  } else if (motiv && /^pauze ambigue/.test(motiv)) {
+    // pauze ambigue: printre pauzele lungi e și una din mijlocul unei replici. Încercăm toate alegerile de n-1
+    // pauze dintre candidate și le potrivim cu replicile după durată; scriem doar replicile ale căror capete
+    // sunt aceleași în toate alegerile aproape la fel de bune. Restul rămân lipsă (se refac).
+    const cand = interior.filter((t) => t.lung >= Math.max(0.6, prag - 0.6)).sort((a, b) => a.de - b.de);
+    const lit = texte.map(litereDe);
+    const totLit = lit.reduce((a, b) => a + b, 0);
+    const variante = [];
+    if (cand.length - (n - 1) <= 6) {
+      const alege = (start, ales) => {
+        if (ales.length === n - 1) {
+          const cap = [0, ...ales.flatMap((t) => [t.de, t.pana]), durata];
+          const seg = texte.map((_, i) => ({ de: cap[2 * i], pana: cap[2 * i + 1] }));
+          const viteza = totLit / seg.reduce((a, b) => a + b.pana - b.de, 0);
+          const c = seg.reduce((s, b, i) => s + Math.abs(Math.log((b.pana - b.de) / (lit[i] / viteza))), 0);
+          return variante.push({ seg, c, viteza });
+        }
+        for (let k = start; k <= cand.length - (n - 1 - ales.length); k++) alege(k + 1, [...ales, cand[k]]);
+      };
+      alege(0, []);
+    }
+    variante.sort((a, b) => a.c - b.c);
+    const bune = variante.filter((v) => v.c <= (variante[0]?.c ?? 0) + 0.4);
+    const sigure = variante.length ? texte.map((_, i) => i).filter((i) => {
+      const s = variante[0].seg[i];
+      const sec = s.pana - s.de;
+      const r = lit[i] / sec / variante[0].viteza;
+      return bune.every((v) => Math.abs(v.seg[i].de - s.de) < 0.01 && Math.abs(v.seg[i].pana - s.pana) < 0.01)
+        && sec >= 0.25 && lit[i] / sec <= 30 && !(lit[i] > 6 && lit[i] / sec < 2.5) && r > 0.6 && r < 1.6;
+    }) : [];
+    for (const i of sigure) {
+      const s = variante[0].seg[i];
+      const de = Math.max(0, s.de - (i ? 0.12 : 0));
+      const pana = Math.min(durata, s.pana + (i < n - 1 ? 0.2 : 0));
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', brut, '-ss', de.toFixed(3), '-to', pana.toFixed(3), '-ar', '44100', '-ac', '1', '-b:a', '64k', path.join(dosar, lot.chei[i] + '.mp3')]);
+    }
+    console.log(sigure.length ? `◐ lotul ${nr}: ${sigure.length}/${n} replici salvate (${motiv}; restul se refac)` : `✗ lotul ${nr}: nu s-a tăiat (${motiv})`);
   } else if (motiv) {
     console.log(`✗ lotul ${nr}: nu s-a tăiat (${motiv})`);
   } else {

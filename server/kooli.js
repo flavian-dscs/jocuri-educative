@@ -16,7 +16,10 @@ const vocea = (v) => (v === 'F' ? 'F' : 'M');
 /** Vocea unui text: Kooli (M / F) sau, la povești, un povestitor (P = femeie, B = bărbat), cu setările lui. */
 const voceCfg = (v) => (v === 'P' || v === 'B' ? VOCI[v] : VOCI[vocea(v)]);
 /** Vocea lui Kooli pentru copil: cea aleasă; altfel, după copil (fetelor, Kooli fată). */
+// Vocea de fată a lui Kooli e pe pauză (la fel ca în public/js/voce-inregistrata.mjs): toți copiii îl aud pe Kooli băiat.
+const VOCE_FATA_PE_PAUZA = true;
 function voceCopil(studentId, gen) {
+  if (VOCE_FATA_PE_PAUZA) return 'M';
   const r = one('SELECT voce FROM kooli_copil WHERE student_id = ?', studentId);
   return r?.voce ? vocea(r.voce) : gen === 'F' ? 'F' : 'M';
 }
@@ -293,4 +296,4 @@ function vocePentru(fel, prenume, voce = 'M', cine) {
   return voceText(FELURI[fel](nume), voce, cine);
 }
 
-module.exports = { profil, salveaza, vocePentru, voceText, voceCopil, textCurat, semne, deRostit, inCuvinte, seAude, VERSIUNE, FELURI, curat, VOCI };
+module.exports = { VOCE_FATA_PE_PAUZA, profil, salveaza, vocePentru, voceText, voceCopil, textCurat, semne, deRostit, inCuvinte, seAude, VERSIUNE, FELURI, curat, VOCI };

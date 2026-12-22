@@ -68,6 +68,9 @@ test('familie: cont, drum, limită, premium, școală', async () => {
     // drumul: matematică, română și „Știai că?”, prima lecție deschisă
     let d = (await p('GET', `/copii/${ana.id}/drum`)).body;
     assert.deepEqual(d.materii.map((m) => m.subject), ['matematica', 'romana', 'stiai']);
+    // fără internet, telefonul păstrează limita: după Premium, contul gratuit are 10 minute pe zi
+    assert.equal(d.limite.fara_premium, 600);
+    assert.ok(d.limite.zi && 'premium_pana' in d.limite);
     const mate = d.materii[0].unitati.flatMap((u) => u.lectii);
     assert.equal(mate[0].blocata, false);
     assert.equal(mate[1].blocata, true);

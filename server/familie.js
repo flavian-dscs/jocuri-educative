@@ -86,6 +86,17 @@ function ramas(studentId, prem) {
   return lim == null ? null : Math.max(0, lim + require('./timp-bonus').secAzi(studentId) - timpAzi(studentId));
 }
 
+/**
+ * Ce îi trebuie telefonului ca să păstreze limita zilnică și fără internet (public/js/timp-offline.mjs):
+ * limita de acum, limita de după ce se termină Premium (contul gratuit) și până când e plătit Premium.
+ * Așa, dacă părintele nu mai plătește, contul trece la 10 minute pe zi și când copilul e fără internet.
+ */
+function limiteOffline(studentId) {
+  const ids = parintii(studentId);
+  const pana = ids.length ? one(`SELECT MAX(premium_until) AS p FROM parents WHERE id IN (${ids.map(() => '?').join(',')})`, ...ids)?.p || null : null;
+  return { zi: ziRo(), limita: limitaSec(studentId), fara_premium: limitaSec(studentId, false), premium_pana: pana };
+}
+
 // ---------- clasa pregătitoare ----------
 // La pregătitoare nu sunt exerciții de joc: drumul e făcut din lecțiile animate (fiecare cu exercițiile ei),
 // pe materiile din trunchiul comun, în ordinea unităților și a lecțiilor din programă.
@@ -397,4 +408,4 @@ function deschideFisa(s, fisaId) {
 // Atelierul de pictură: cel mult atâția bănuți pe zi; o pictură făcută în mai puțin de min_sec nu primește bănuți
 const ATELIER = { max_zi: 15, min_sec: 25 };
 
-module.exports = { ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, ziRoDin, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, NIVEL_ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };
+module.exports = { ATELIER, FISA, TINTA_ZILE, ziActiva, zileActive, zileSaptamana, saptamaniReusite, tintaSaptamana, gratuit, fisaDupaLectie, fise, deschideFisa, luniDin, plusZile, MATERII, LIMITA_SEC, INTREBARI, PRAG_LECTIE, SARI, ziRo, ziRoDin, orgFamilii, premium, premiumCopil, clasaCopilului, gradeOf, timpAzi, adaugaTimp, ramas, limitaSec, limiteOffline, drumCopil, gasesteLectia, verificaScrise, rasplata, ANIMATA, NIVEL_ANIMATA, rasplataAnimata, nivelAnimata, niveluriAnimate, unesteCopii, copilNou };
