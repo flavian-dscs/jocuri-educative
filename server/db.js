@@ -1051,6 +1051,9 @@ function open(file = DB_FILE) {
     PRIMARY KEY (student_id, lectie, zi)
   )`);
   if (!coloane('class_lectii_predate').includes('nivel')) db.exec("ALTER TABLE class_lectii_predate ADD COLUMN nivel TEXT NOT NULL DEFAULT 'baza'");
+  // școala demo pentru prezentări (server/demo-scoala.js) și sesiunile deschise în ea de administratorul platformei
+  if (!coloane('organizations').includes('demo')) db.exec('ALTER TABLE organizations ADD COLUMN demo INTEGER NOT NULL DEFAULT 0');
+  if (!coloane('sessions').includes('demo_admin')) db.exec('ALTER TABLE sessions ADD COLUMN demo_admin INTEGER');
   return db;
 }
 

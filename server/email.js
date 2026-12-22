@@ -13,6 +13,8 @@ function setTransport(fn) {
 const configurat = () => Boolean(transport || (process.env.BREVO_API_KEY && process.env.EMAIL_FROM));
 
 async function trimite({ to, subject, html, text }) {
+  // conturile școlii demo (server/demo-scoala.js) au adrese inventate: nu le scriem
+  if (require('./demo-scoala').eDemo(to)) return false;
   if (transport) return transport({ to, subject, html, text });
   if (!configurat()) {
     console.log(`[email] neconfigurat; nu trimit „${subject}” către ${to.replace(/^(.).*@/, '$1…@')}`);

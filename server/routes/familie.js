@@ -1164,4 +1164,4 @@ router.put('/copii/:id/memento', (req, res) => {
   res.json({ ok: true, memento_ora: ora });
 });
 
-module.exports = { router };
+module.exports = { router, deschideSesiune, COOKIE };

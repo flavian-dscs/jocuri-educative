@@ -1,0 +1,21 @@
+/* Bara școlii demo (public/js/demo-bara.js): un buton jos, la mijloc, și panoul cu conturile. */
+.demo-bara { position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); z-index: 2147483000; font: 15px/1.35 system-ui, -apple-system, 'Segoe UI', sans-serif; color: #1e2a4a; }
+.demo-buton { display: inline-flex; align-items: center; gap: 4px; max-width: min(92vw, 420px); padding: 9px 14px; border: 0; border-radius: 999px; background: #1e2a4a; color: #fff; font: inherit; font-weight: 700; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25); cursor: pointer; }
+.demo-buton span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.demo-buton:focus-visible, .demo-cont:focus-visible, .demo-actiune:focus-visible { outline: 3px solid #f5a524; outline-offset: 2px; }
+.demo-panou { position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(100% + 8px); width: min(92vw, 400px); max-height: min(75vh, 640px); overflow: auto; padding: 14px; border-radius: 16px; background: #fff; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.28); }
+.demo-panou[hidden] { display: none; }
+.demo-cap { display: flex; flex-direction: column; gap: 2px; margin-bottom: 10px; }
+.demo-cap small { color: #5b6478; }
+.demo-sectiune { margin-top: 10px; }
+.demo-titlu { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #2563c9; }
+.demo-cont { display: flex; flex-direction: column; align-items: flex-start; width: 100%; margin: 0 0 4px; padding: 8px 10px; border: 1px solid #e3e6ee; border-radius: 10px; background: #f8f9fc; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.demo-cont span { font-size: 13px; color: #5b6478; }
+.demo-cont:hover { border-color: #2563c9; }
+.demo-cont.acum { border-color: #f5a524; background: #fff7e6; }
+.demo-cont.acum b::after { content: ' · acum'; font-weight: 600; color: #b36b00; }
+.demo-cont:disabled { opacity: 0.6; }
+.demo-jos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid #e3e6ee; }
+.demo-actiune { flex: 1; padding: 9px 10px; border: 1px solid #c9d0de; border-radius: 10px; background: #fff; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+.demo-actiune.demo-iesi { background: #1e2a4a; border-color: #1e2a4a; color: #fff; }
+@media print { .demo-bara { display: none; } }

@@ -67,15 +67,16 @@ function orgSummary(o) {
 
 // ---------- Panou general ----------
 router.get('/dashboard', (_req, res) => {
-  const orgs = all("SELECT * FROM organizations WHERE active = 1 AND type != 'familie'");
+  // școala demo (pentru prezentări) nu intră în cifrele platformei
+  const orgs = all("SELECT * FROM organizations WHERE active = 1 AND type != 'familie' AND demo = 0");
   const states = orgs.map((o) => ({ org: o, state: licenseState(o.id) }));
   const count = (s) => states.filter((x) => x.state.status === s).length;
   const totals = one(
     `SELECT
-       (SELECT COUNT(*) FROM organizations WHERE active = 1 AND type != 'familie') AS orgs,
-       (SELECT COUNT(*) FROM students WHERE active = 1) AS students,
-       (SELECT COUNT(DISTINCT user_id) FROM org_members WHERE active = 1) AS teachers,
-       (SELECT COUNT(*) FROM classes WHERE active = 1) AS classes`,
+       (SELECT COUNT(*) FROM organizations WHERE active = 1 AND type != 'familie' AND demo = 0) AS orgs,
+       (SELECT COUNT(*) FROM students WHERE active = 1 AND org_id NOT IN (SELECT id FROM organizations WHERE demo = 1)) AS students,
+       (SELECT COUNT(DISTINCT user_id) FROM org_members WHERE active = 1 AND org_id NOT IN (SELECT id FROM organizations WHERE demo = 1)) AS teachers,
+       (SELECT COUNT(*) FROM classes WHERE active = 1 AND org_id NOT IN (SELECT id FROM organizations WHERE demo = 1)) AS classes`,
   );
   const expiring = states
     .filter((x) => x.state.status === 'expira_curand' || x.state.status === 'expirata')
@@ -84,7 +85,7 @@ router.get('/dashboard', (_req, res) => {
   const topOrgs = all(
     `SELECT o.id, o.name, o.city, COUNT(gs.id) AS sessions FROM organizations o
      JOIN game_sessions gs ON gs.org_id = o.id AND gs.started_at >= datetime('now', '-30 days')
-     GROUP BY o.id ORDER BY sessions DESC LIMIT 8`,
+     WHERE o.demo = 0 GROUP BY o.id ORDER BY sessions DESC LIMIT 8`,
   );
   const activity = all(
     `SELECT a.*, u.name AS user_name, o.name AS org_name FROM activity_log a
