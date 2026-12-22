@@ -1,0 +1,1663 @@
+{
+ "id": "4-stiinte-transferul-caldurii",
+ "titlu": "Transferul de căldură. Materiale conductoare și izolatoare de căldură",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Cu ce măsurăm temperatura?",
+   "termometrul",
+   [
+    "cântarul din bucătărie",
+    "rigla de 30 de centimetri",
+    "ceasul de pe perete"
+   ],
+   "Termometrul arată gradele Celsius.",
+   "🌡️"
+  ],
+  [
+   "În ce unitate măsurăm temperatura?",
+   "grade Celsius",
+   [
+    "kilograme",
+    "metri",
+    "litri"
+   ],
+   "Temperatura se măsoară în grade Celsius."
+  ],
+  [
+   "Cum se numește trecerea căldurii de la un corp la altul?",
+   "transfer de căldură",
+   [
+    "transfer de lumină",
+    "topire a gheții",
+    "dizolvare a sării"
+   ],
+   "Căldura trece de la un corp la altul."
+  ],
+  [
+   "Încotro trece căldura?",
+   "de la corpul cald la cel rece",
+   [
+    "de la corpul rece la cel cald",
+    "doar de sus în jos",
+    "nicăieri, rămâne pe loc"
+   ],
+   "Niciodată invers."
+  ],
+  [
+   "Ce dă căldură palmelor: cana cu lapte fierbinte sau palmele cănii?",
+   "cana cu lapte fierbinte",
+   [
+    "palmele dau căldură cănii",
+    "nimeni nu dă căldură",
+    "bulgărele de zăpadă"
+   ],
+   "Laptele e mai cald decât palmele.",
+   "☕"
+  ],
+  [
+   "Ce se întâmplă cu palmele când ții un bulgăre de zăpadă?",
+   "se răcesc",
+   [
+    "se încălzesc tare",
+    "rămân la fel",
+    "se fac fierbinți"
+   ],
+   "Căldura pleacă din palme spre zăpadă.",
+   "❄️"
+  ],
+  [
+   "Ce ne încălzește de foarte departe, fără atingere?",
+   "Soarele",
+   [
+    "caloriferul atins cu mâna",
+    "oala de pe aragaz",
+    "cana cu ceai din palme"
+   ],
+   "Razele Soarelui ajung până la noi.",
+   "☀️"
+  ],
+  [
+   "Ce face aerul cald în cameră?",
+   "urcă",
+   [
+    "coboară pe podea",
+    "stă pe loc mereu",
+    "dispare"
+   ],
+   "Aerul cald urcă și se plimbă prin cameră."
+  ],
+  [
+   "Ce material conduce bine căldura?",
+   "metalul",
+   [
+    "lemnul",
+    "lâna",
+    "pluta"
+   ],
+   "Metalele sunt conductoare de căldură."
+  ],
+  [
+   "Ce material e izolator de căldură?",
+   "lemnul",
+   [
+    "cuprul",
+    "aluminiul",
+    "fierul"
+   ],
+   "Prin lemn căldura trece foarte greu.",
+   "🪵"
+  ],
+  [
+   "Din ce material e oala?",
+   "metal",
+   [
+    "lână",
+    "plută",
+    "polistiren"
+   ],
+   "Metalul duce repede căldura la mâncare.",
+   "🍲"
+  ],
+  [
+   "Din ce e mânerul tigăii, ca să nu ne ardem?",
+   "plastic sau lemn",
+   [
+    "cupru",
+    "aluminiu",
+    "fier"
+   ],
+   "Mânerul e izolator."
+  ],
+  [
+   "Ce se încălzește repede în ceaiul fierbinte?",
+   "lingurița de metal",
+   [
+    "lingurița de lemn",
+    "bețișorul de plută",
+    "paiul de plastic gros"
+   ],
+   "Metalul conduce căldura.",
+   "🥄"
+  ],
+  [
+   "Ce material păstrează căldura corpului iarna?",
+   "lâna",
+   [
+    "cuprul",
+    "aluminiul",
+    "fierul"
+   ],
+   "Lâna are aer prins între fire.",
+   "🧶"
+  ],
+  [
+   "Caloriferul este din metal.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Metalul dă repede căldura aerului."
+  ],
+  [
+   "Lâna este conductoare de căldură.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lâna este izolatoare."
+  ],
+  [
+   "Cuprul este conductor de căldură.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Cuprul e un metal care conduce bine căldura."
+  ],
+  [
+   "Ce material e izolator?",
+   "pluta",
+   [
+    "fierul",
+    "aluminiul",
+    "cuprul"
+   ],
+   "Pluta încetinește trecerea căldurii."
+  ],
+  [
+   "Ce material e izolator?",
+   "polistirenul",
+   [
+    "fierul",
+    "cuprul",
+    "aluminiul"
+   ],
+   "Polistirenul are mult aer prins în el."
+  ],
+  [
+   "Cum se numesc materialele prin care căldura trece repede?",
+   "conductoare de căldură",
+   [
+    "izolatoare de căldură",
+    "materiale reci",
+    "materiale ușoare"
+   ],
+   "Metalele sunt conductoare."
+  ],
+  [
+   "Cum se numesc materialele prin care căldura trece greu?",
+   "izolatoare de căldură",
+   [
+    "conductoare de căldură",
+    "metale bune",
+    "materiale calde"
+   ],
+   "Lemnul și lâna sunt izolatoare."
+  ],
+  [
+   "Ce ține băutura caldă multe ore?",
+   "termosul",
+   [
+    "paharul de metal subțire",
+    "farfuria",
+    "tava de aluminiu"
+   ],
+   "Termosul are vid între pereți.",
+   "🫖"
+  ],
+  [
+   "Cum se numește locul aproape gol, fără aer, din pereții termosului?",
+   "vid",
+   [
+    "abur",
+    "fum",
+    "apă"
+   ],
+   "Prin vid căldura abia trece."
+  ],
+  [
+   "Ce are geamul termopan între foile de sticlă?",
+   "aer sau alt gaz",
+   [
+    "apă",
+    "nisip",
+    "fier"
+   ],
+   "Aerul liniștit izolează."
+  ],
+  [
+   "Câte foi de sticlă are un geam termopan?",
+   "două sau trei",
+   [
+    "una singură",
+    "zece",
+    "niciuna"
+   ],
+   "Între ele e aer sau alt gaz."
+  ],
+  [
+   "Ce se îmbracă în polistiren ca să păstreze căldura iarna?",
+   "blocurile",
+   [
+    "oalele",
+    "tigăile",
+    "caloriferele"
+   ],
+   "Polistirenul e izolator."
+  ],
+  [
+   "Ce fac păsările pe ger?",
+   "își zbârlesc penele",
+   [
+    "își scot penele",
+    "se scaldă în apă rece",
+    "stau cu aripile ude"
+   ],
+   "Penele prind aer, care izolează.",
+   "🐦"
+  ],
+  [
+   "Ce acoperă grâul iarna, ca o plapumă?",
+   "zăpada",
+   [
+    "gheața de pe lac",
+    "apa de ploaie",
+    "nisipul"
+   ],
+   "Zăpada are mult aer în ea."
+  ],
+  [
+   "Ce mănuși folosește adultul la oala fierbinte?",
+   "groase și uscate",
+   [
+    "subțiri și ude",
+    "de metal",
+    "de plastic subțire"
+   ],
+   "Mănușa udă nu mai apără."
+  ],
+  [
+   "Atingem vasele de pe aragaz.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lucrăm doar cu un adult și nu atingem vasele."
+  ],
+  [
+   "Puloverul face căldură.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Puloverul doar păstrează căldura corpului.",
+   "🧥"
+  ],
+  [
+   "Mâna este un termometru bun.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Metalul pare mai rece, deși are aceeași temperatură."
+  ],
+  [
+   "Ce ne încălzește pe noi când purtăm pulover?",
+   "corpul nostru",
+   [
+    "puloverul singur",
+    "lâna caldă",
+    "aerul de afară"
+   ],
+   "Lâna doar păstrează căldura."
+  ],
+  [
+   "Ce scoate frigiderul din mâncare?",
+   "căldura",
+   [
+    "frigul",
+    "apa",
+    "aerul"
+   ],
+   "Frigiderul nu pune frig, ci scoate căldura."
+  ],
+  [
+   "Cum este grătarul din spatele frigiderului?",
+   "cald",
+   [
+    "foarte rece",
+    "înghețat",
+    "ud"
+   ],
+   "Pe acolo iese căldura scoasă din mâncare."
+  ],
+  [
+   "Ce încălzește flacăra aragazului?",
+   "oala",
+   [
+    "frigiderul",
+    "fereastra",
+    "dulapul"
+   ],
+   "Prin atingere, flacăra încălzește oala.",
+   "🔥"
+  ],
+  [
+   "Ce încălzește oala de pe aragaz?",
+   "supa",
+   [
+    "frigiderul",
+    "fereastra",
+    "pantofii"
+   ],
+   "Căldura trece din oală în supă."
+  ],
+  [
+   "Ce încălzește caloriferul?",
+   "aerul din cameră",
+   [
+    "apa din frigider",
+    "zăpada de afară",
+    "gheața din congelator"
+   ],
+   "Aerul cald urcă și se plimbă."
+  ],
+  [
+   "Ce se întâmplă cu laptele rece pus în apă caldă?",
+   "se încălzește",
+   [
+    "se răcește și mai tare",
+    "îngheață",
+    "nu se schimbă"
+   ],
+   "Primește căldură de la apă.",
+   "🥛"
+  ],
+  [
+   "Ce se întâmplă cu apa caldă în care punem laptele rece?",
+   "se răcește",
+   [
+    "se încălzește mai tare",
+    "fierbe",
+    "îngheață"
+   ],
+   "Ea dă căldură laptelui."
+  ],
+  [
+   "Ce metal folosim des la oale și tigăi?",
+   "aluminiul",
+   [
+    "lâna",
+    "pluta",
+    "lemnul"
+   ],
+   "Aluminiul conduce bine căldura."
+  ],
+  [
+   "Ce material e conductor?",
+   "fierul",
+   [
+    "pluta",
+    "lâna",
+    "polistirenul"
+   ],
+   "Fierul e un metal."
+  ],
+  [
+   "Câte drumuri are căldura, în lecție?",
+   "trei",
+   [
+    "unul",
+    "două",
+    "cinci"
+   ],
+   "Prin atingere, prin aer și apă care se mișcă, fără atingere."
+  ],
+  [
+   "Din ce material e fularul?",
+   "lână",
+   [
+    "cupru",
+    "aluminiu",
+    "fier"
+   ],
+   "Fularul de lână e izolator."
+  ],
+  [
+   "Ce mănușă nu mai apără de oala fierbinte?",
+   "mănușa udă",
+   [
+    "mănușa groasă și uscată",
+    "mănușa de lână groasă",
+    "mănușa de bucătărie nouă"
+   ],
+   "Apa lasă căldura să treacă ușor."
+  ],
+  [
+   "Ce aer izolează foarte bine?",
+   "aerul liniștit, prins în spații mici",
+   [
+    "vântul puternic",
+    "aerul care curge repede",
+    "aerul de lângă foc"
+   ],
+   "Aerul care nu se mișcă lasă căldura să treacă greu."
+  ],
+  [
+   "Ce simți când atingi clanța de metal?",
+   "pare rece",
+   [
+    "pare foarte caldă",
+    "pare udă",
+    "pare moale"
+   ],
+   "Metalul ia repede căldura din palmă."
+  ],
+  [
+   "De la ce trece căldura spre ce, la cana cu lapte fierbinte și palme?",
+   "de la lapte spre palme",
+   [
+    "de la palme spre lapte",
+    "nicăieri",
+    "de la palme spre masă"
+   ],
+   "Laptele e mai cald."
+  ],
+  [
+   "Ce obiect e conductor de căldură?",
+   "ibricul",
+   [
+    "mănușa de lână",
+    "lingura de lemn",
+    "fularul"
+   ],
+   "Ibricul e din metal."
+  ],
+  [
+   "Ce obiect e izolator de căldură?",
+   "mănușa de bucătărie",
+   [
+    "tigaia de fier",
+    "caloriferul",
+    "ibricul de metal"
+   ],
+   "Mănușa ne apără mâna."
+  ],
+  [
+   "Unde lucrăm la bucătărie?",
+   "doar cu un adult",
+   [
+    "singuri, cu aragazul aprins",
+    "cu frații mici",
+    "cu prietenii, fără adult"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Cu ce e plin polistirenul?",
+   "aer prins în bule mici",
+   [
+    "apă rece",
+    "fier mărunțit",
+    "nisip ud"
+   ],
+   "Aerul liniștit izolează."
+  ],
+  [
+   "Ce material ține de cald, ca lâna?",
+   "blana",
+   [
+    "tabla",
+    "sârma de cupru",
+    "folia de aluminiu"
+   ],
+   "Blana prinde aer liniștit."
+  ],
+  [
+   "Ce material duce repede căldura: o lingură de lemn sau una de metal?",
+   "cea de metal",
+   [
+    "cea de lemn",
+    "la fel",
+    "niciuna"
+   ],
+   "Metalul e conductor."
+  ],
+  [
+   "Ce obiect e izolator?",
+   "dopul de plută",
+   [
+    "cuiul de fier",
+    "sârma de cupru",
+    "tava de aluminiu"
+   ],
+   "Pluta e izolatoare."
+  ]
+ ],
+ "normal": [
+  [
+   "Care este diferența dintre temperatură și căldură?",
+   "temperatura se măsoară, căldura trece",
+   [
+    "sunt același lucru, spus în două feluri",
+    "căldura se măsoară cu rigla",
+    "temperatura trece de la un corp la altul"
+   ],
+   "Temperatura o măsurăm, căldura se transferă."
+  ],
+  [
+   "Când se oprește transferul de căldură între laptele rece și apa caldă?",
+   "la aceeași temperatură",
+   [
+    "când laptele îngheață",
+    "când apa fierbe",
+    "niciodată, merge la nesfârșit"
+   ],
+   "Atunci nu mai e un corp mai cald."
+  ],
+  [
+   "De ce se topește zăpada din palme?",
+   "primește căldură de la palme",
+   [
+    "primește frig de la palme și se umflă",
+    "palmele îi dau apă",
+    "zăpada se topește singură"
+   ],
+   "Palmele sunt corpul mai cald."
+  ],
+  [
+   "Care sunt cele trei drumuri ale căldurii?",
+   "atingere, aer sau apă în mișcare, raze",
+   [
+    "doar prin atingere, mereu, de la un corp la altul",
+    "prin sunet, lumină și culoare",
+    "prin frig, vânt și zăpadă"
+   ],
+   "Așa trece căldura dintr-un loc în altul."
+  ],
+  [
+   "Cum ajunge căldura de la Soare la noi?",
+   "fără atingere, prin raze",
+   [
+    "prin atingere directă cu Pământul",
+    "prin aerul care urcă spre cer",
+    "prin apa mării"
+   ],
+   "Soarele e foarte departe."
+  ],
+  [
+   "Cum încălzește caloriferul toată camera?",
+   "încălzește aerul, care se plimbă",
+   [
+    "atinge fiecare perete al camerei, pe rând",
+    "trimite frig afară",
+    "încălzește doar podeaua"
+   ],
+   "Aerul care se mișcă duce căldura."
+  ],
+  [
+   "Cum ajunge căldura de la flacără la supă?",
+   "prin atingere: flacăra, oala, supa",
+   [
+    "prin fumul care iese din aragaz",
+    "prin raze de lună",
+    "prin frigider"
+   ],
+   "Căldura trece din corp în corp."
+  ],
+  [
+   "De ce oalele și tigăile sunt din metal?",
+   "metalul duce repede căldura",
+   [
+    "metalul ține mâncarea rece",
+    "metalul e izolator",
+    "metalul e mai ușor decât lemnul"
+   ],
+   "Metalele sunt conductoare."
+  ],
+  [
+   "De ce coada linguriței de metal se încălzește în ceai?",
+   "metalul conduce căldura",
+   [
+    "ceaiul urcă pe linguriță",
+    "lingurița face căldură",
+    "lemnul o încălzește"
+   ],
+   "Căldura trece prin metal."
+  ],
+  [
+   "De ce lingurița de lemn rămâne rece la capăt?",
+   "lemnul e izolator",
+   [
+    "lemnul e conductor",
+    "ceaiul e rece",
+    "lemnul face frig"
+   ],
+   "Prin lemn căldura trece greu."
+  ],
+  [
+   "Ce fac izolatoarele cu căldura?",
+   "o încetinesc foarte mult",
+   [
+    "o opresc complet, pentru totdeauna",
+    "o grăbesc",
+    "o transformă în frig"
+   ],
+   "Ele nu opresc căldura de tot."
+  ],
+  [
+   "Care este secretul multor izolatoare?",
+   "aerul prins în spații mici",
+   [
+    "metalul ascuns în ele, foarte subțire",
+    "apa din interior",
+    "faptul că sunt grele"
+   ],
+   "Aerul liniștit izolează."
+  ],
+  [
+   "De ce lâna ține de cald?",
+   "are aer prins între fire",
+   [
+    "lâna face căldură singură",
+    "lâna e din metal",
+    "lâna e udă"
+   ],
+   "Aerul nu se poate mișca între fire."
+  ],
+  [
+   "De ce termosul ține ceaiul cald?",
+   "între pereți e vid",
+   [
+    "termosul are foc înăuntru",
+    "pereții sunt de cupru",
+    "e plin cu apă rece"
+   ],
+   "Prin vid căldura abia trece."
+  ],
+  [
+   "De ce tigaia are mâner de plastic sau lemn?",
+   "ca să nu ne ardem mâna",
+   [
+    "ca să se încălzească mai repede",
+    "ca să fie mai grea",
+    "ca să conducă bine căldura"
+   ],
+   "Mânerul e izolator."
+  ],
+  [
+   "Ce obiecte sunt toate conductoare?",
+   "tigaia, caloriferul, ibricul",
+   [
+    "mănușa, lingura de lemn, fularul",
+    "tigaia, fularul, pluta",
+    "lâna, pluta, polistirenul"
+   ],
+   "Sunt din metal."
+  ],
+  [
+   "Ce obiecte sunt toate izolatoare?",
+   "mănușa, lingura de lemn, fularul",
+   [
+    "tigaia, caloriferul, ibricul",
+    "oala, tigaia, lingurița de metal",
+    "cuprul, fierul, aluminiul"
+   ],
+   "Ele încetinesc căldura."
+  ],
+  [
+   "Care obiect NU este conductor?",
+   "lingura de lemn",
+   [
+    "oala de aluminiu",
+    "caloriferul de fier",
+    "sârma de cupru"
+   ],
+   "Lemnul e izolator."
+  ],
+  [
+   "Care obiect NU este izolator?",
+   "tava de aluminiu",
+   [
+    "mănușa de lână",
+    "dopul de plută",
+    "placa de polistiren"
+   ],
+   "Aluminiul e conductor."
+  ],
+  [
+   "Gheața pe o tavă de aluminiu și pe o placă de lemn. Unde se topește mai repede?",
+   "pe tava de aluminiu",
+   [
+    "pe placa de lemn",
+    "la fel de repede pe amândouă",
+    "nicăieri"
+   ],
+   "Metalul aduce repede căldura."
+  ],
+  [
+   "De ce frigiderul nu „pune frig” în mâncare?",
+   "scoate căldura din ea",
+   [
+    "frigul intră prin ușă",
+    "mâncarea face frig singură",
+    "frigiderul are zăpadă"
+   ],
+   "Căldura iese prin grătarul din spate."
+  ],
+  [
+   "De ce puloverul ne ține de cald?",
+   "păstrează căldura corpului lângă noi",
+   [
+    "face căldură singur, ca o sobă",
+    "absoarbe frigul",
+    "e încălzit de Soare"
+   ],
+   "Lâna doar păstrează căldura."
+  ],
+  [
+   "Un cub de gheață în fular, altul neînvelit. Care se topește mai încet?",
+   "cel din fular",
+   [
+    "cel neînvelit",
+    "la fel de repede",
+    "niciunul"
+   ],
+   "Lâna încetinește căldura care vine spre gheață."
+  ],
+  [
+   "De ce clanța de metal pare mai rece decât ușa de lemn?",
+   "metalul ia repede căldura din palmă",
+   [
+    "clanța are cu mult mai puține grade",
+    "lemnul e încălzit de Soare",
+    "metalul face frig"
+   ],
+   "Au aceeași temperatură."
+  ],
+  [
+   "Ce greșeală facem când spunem că mâna e termometru?",
+   "mâna ne poate păcăli",
+   [
+    "mâna e foarte exactă",
+    "mâna arată grade",
+    "mâna nu simte nimic"
+   ],
+   "Metalul pare mai rece, deși nu e."
+  ],
+  [
+   "De ce mănușa udă nu apără de oala fierbinte?",
+   "apa lasă căldura să treacă mai ușor",
+   [
+    "apa e un izolator perfect, mai bun ca aerul",
+    "mănușa udă e prea grea",
+    "apa face mănușa mai groasă"
+   ],
+   "Aerul uscat izolează mai bine."
+  ],
+  [
+   "De ce blocurile se îmbracă în polistiren?",
+   "ca să păstreze căldura iarna",
+   [
+    "ca să fie mai grele",
+    "ca să se încălzească vara mai tare",
+    "ca să conducă bine căldura afară"
+   ],
+   "Polistirenul e izolator."
+  ],
+  [
+   "De ce zăpada ține grâul de cald iarna?",
+   "are mult aer prins în ea",
+   [
+    "e foarte caldă pe dinăuntru",
+    "e făcută din lână",
+    "e conductoare de căldură"
+   ],
+   "Zăpada e ca o plapumă."
+  ],
+  [
+   "De ce își zbârlesc păsările penele pe ger?",
+   "prind mai mult aer printre pene",
+   [
+    "ca să zboare mai repede",
+    "ca să se răcească",
+    "ca să fie mai frumoase pentru alte păsări"
+   ],
+   "Aerul prins izolează."
+  ],
+  [
+   "Ce material e conductor, dintre acestea?",
+   "cuprul",
+   [
+    "lâna",
+    "pluta",
+    "polistirenul"
+   ],
+   "Cuprul e un metal."
+  ],
+  [
+   "Ce material e izolator, dintre acestea?",
+   "plasticul",
+   [
+    "aluminiul",
+    "fierul",
+    "cuprul"
+   ],
+   "Plasticul încetinește căldura."
+  ],
+  [
+   "De ce geamul termopan păstrează căldura casei?",
+   "are aer sau gaz între foi",
+   [
+    "e făcut din fier",
+    "are o singură foaie",
+    "e mai subțire decât geamul vechi"
+   ],
+   "Aerul liniștit izolează."
+  ],
+  [
+   "Ce s-ar întâmpla cu laptele rece și apa caldă lăsate mult împreună?",
+   "ar ajunge la aceeași temperatură",
+   [
+    "laptele ar fierbe",
+    "apa ar îngheța",
+    "laptele ar deveni și mai rece decât era"
+   ],
+   "Transferul se oprește la aceeași temperatură."
+  ],
+  [
+   "Ce corp primește căldură: ciocolata în mână sau mâna?",
+   "ciocolata",
+   [
+    "mâna",
+    "niciunul",
+    "amândouă la fel"
+   ],
+   "Mâna e mai caldă, ciocolata se topește."
+  ],
+  [
+   "De ce vara ne așezăm la umbră?",
+   "ne ferim de razele Soarelui",
+   [
+    "la umbră e mai mult soare",
+    "umbra face căldură",
+    "la umbră aerul cald urcă și ne răcorește"
+   ],
+   "Căldura Soarelui vine prin raze."
+  ],
+  [
+   "Unde e mai cald într-o cameră încălzită: lângă tavan sau lângă podea?",
+   "lângă tavan",
+   [
+    "lângă podea",
+    "la fel peste tot",
+    "în mijlocul podelei"
+   ],
+   "Aerul cald urcă."
+  ],
+  [
+   "Ce rol are aerul cald care urcă de la calorifer?",
+   "duce căldura prin cameră",
+   [
+    "răcește camera",
+    "stinge caloriferul",
+    "face frig la tavan, lângă lustră"
+   ],
+   "Aerul care se mișcă transportă căldura."
+  ],
+  [
+   "Ce obiect folosești ca să ții o cană fierbinte fără să te arzi?",
+   "un suport de plută",
+   [
+    "o farfurie de metal subțire",
+    "o tavă de aluminiu",
+    "o lingură de fier"
+   ],
+   "Pluta e izolatoare."
+  ],
+  [
+   "Ce faci ca să păstrezi o supă caldă mai mult?",
+   "o pui într-un termos",
+   [
+    "o pui într-o tavă de metal, descoperită",
+    "o pui la geam",
+    "o pui în frigider"
+   ],
+   "Termosul încetinește răcirea."
+  ],
+  [
+   "Cum spunem corect: „Închide ușa, să nu intre frigul” sau „să nu iasă căldura”?",
+   "să nu iasă căldura",
+   [
+    "să nu intre frigul",
+    "amândouă sunt la fel de corecte",
+    "niciuna"
+   ],
+   "Căldura e cea care trece."
+  ],
+  [
+   "Ce corp dă căldură: ceaiul fierbinte sau aerul din cameră?",
+   "ceaiul fierbinte",
+   [
+    "aerul din cameră",
+    "niciunul",
+    "amândouă egal"
+   ],
+   "Ceaiul e mai cald, deci se răcește."
+  ],
+  [
+   "De ce oala are fundul de metal, iar mânerul nu?",
+   "fundul aduce căldura, mânerul ne apără",
+   [
+    "metalul e mai frumos",
+    "mânerul de metal e prea ușor",
+    "fundul de lemn ar fi mai bun"
+   ],
+   "Metal unde vrem căldură, izolator unde ne ținem mâna."
+  ],
+  [
+   "Ce material folosim ca să ducem repede căldura la mâncare?",
+   "un conductor",
+   [
+    "un izolator",
+    "lâna",
+    "polistirenul"
+   ],
+   "Metalele duc repede căldura."
+  ],
+  [
+   "Ce material folosim ca să păstrăm căldura?",
+   "un izolator",
+   [
+    "un conductor",
+    "cuprul",
+    "aluminiul"
+   ],
+   "Izolatoarele încetinesc pierderea căldurii."
+  ],
+  [
+   "Ce este „aerul liniștit” din lecție?",
+   "aer care nu se poate mișca",
+   [
+    "un vânt puternic de iarnă",
+    "aer foarte cald",
+    "aer din frigider"
+   ],
+   "Aerul prins în spații mici izolează."
+  ],
+  [
+   "Ce simți când te așezi pe o bancă de metal iarna?",
+   "că e rece",
+   [
+    "că e caldă, ca lemnul",
+    "că nu e nicio diferență",
+    "că e udă"
+   ],
+   "Metalul conduce repede căldura din corp."
+  ],
+  [
+   "Ce se întâmplă cu un ceai lăsat pe masă o oră?",
+   "se răcește",
+   [
+    "se încălzește singur",
+    "îngheață",
+    "fierbe"
+   ],
+   "Căldura trece în aer."
+  ],
+  [
+   "Ce corp se încălzește când stai la soare?",
+   "corpul tău",
+   [
+    "Soarele",
+    "umbra",
+    "aerul de la umbră"
+   ],
+   "Razele Soarelui te încălzesc."
+  ],
+  [
+   "De ce mâncarea pusă în frigider se răcește?",
+   "căldura ei e scoasă afară",
+   [
+    "frigul intră în ea prin cutie",
+    "se umple cu gheață",
+    "se dizolvă"
+   ],
+   "Frigiderul scoate căldura."
+  ],
+  [
+   "Ce material ai alege pentru o cutie care să țină înghețata rece?",
+   "polistiren",
+   [
+    "aluminiu subțire",
+    "cupru",
+    "fier"
+   ],
+   "Izolatorul încetinește căldura care intră."
+  ],
+  [
+   "Unde se încălzește mai repede mâna: pe o tavă caldă de metal sau pe o scândură la fel de caldă?",
+   "pe tava de metal",
+   [
+    "pe scândură",
+    "la fel",
+    "nicăieri"
+   ],
+   "Metalul conduce mai bine căldura."
+  ],
+  [
+   "Ce face un capac de lemn pe oală?",
+   "încetinește pierderea căldurii",
+   [
+    "face supa să înghețe",
+    "încălzește aragazul",
+    "conduce repede căldura"
+   ],
+   "Lemnul e izolator."
+  ],
+  [
+   "Ce simți când atingi o sticlă scoasă din frigider?",
+   "că e rece: palma îi dă căldură",
+   [
+    "că e caldă",
+    "că îți dă frig ca o sobă",
+    "nimic"
+   ],
+   "Căldura trece din palmă în sticlă."
+  ],
+  [
+   "Ce transfer are loc când ții mâinile deasupra unei căni cu ceai fierbinte?",
+   "aerul cald urcă și le încălzește",
+   [
+    "frigul coboară din mâini",
+    "nimic, fără atingere",
+    "cana se răcește de la mâini"
+   ],
+   "Aerul cald urcă."
+  ],
+  [
+   "De ce iarna purtăm mai multe straturi subțiri de haine?",
+   "între ele rămâne aer care izolează",
+   [
+    "straturile fac căldură",
+    "hainele subțiri sunt conductoare",
+    "ca să fim mai grei"
+   ],
+   "Aerul prins între straturi păstrează căldura."
+  ]
+ ],
+ "greu": [
+  [
+   "Trei borcane cu apă de 40 de grade: neînvelit, în ziare, în lână. Care rămâne cel mai cald?",
+   "cel în lână",
+   [
+    "cel neînvelit",
+    "cel în ziare",
+    "toate la fel"
+   ],
+   "Lâna are mult aer prins."
+  ],
+  [
+   "După 30 de minute, borcanul neînvelit are 28 de grade. Cu câte grade s-a răcit de la 40?",
+   "12",
+   [
+    "28",
+    "68",
+    "8"
+   ],
+   "40 − 28 = 12."
+  ],
+  [
+   "Borcanul în lână are 35 de grade după 30 de minute, de la 40. Cu cât s-a răcit?",
+   "5",
+   [
+    "35",
+    "75",
+    "15"
+   ],
+   "40 − 35 = 5."
+  ],
+  [
+   "Borcanul în ziare are 32 de grade, cel neînvelit 28. Cu câte grade e mai cald cel în ziare?",
+   "4",
+   [
+    "60",
+    "32",
+    "8"
+   ],
+   "32 − 28 = 4."
+  ],
+  [
+   "Borcanul în lână are 35 de grade, cel neînvelit 28. Cu câte grade e mai cald?",
+   "7",
+   [
+    "63",
+    "35",
+    "3"
+   ],
+   "35 − 28 = 7."
+  ],
+  [
+   "De ce s-au răcit toate borcanele, chiar și cel în lână?",
+   "izolatorul doar încetinește căldura",
+   [
+    "lâna a făcut frig",
+    "lâna e conductoare",
+    "borcanul în lână s-a încălzit, de fapt"
+   ],
+   "Izolatoarele nu opresc căldura de tot."
+  ],
+  [
+   "Care este ordinea borcanelor, de la cel mai cald la cel mai rece, după 30 de minute?",
+   "lână, ziare, neînvelit",
+   [
+    "neînvelit, ziare, lână",
+    "ziare, lână, neînvelit",
+    "lână, neînvelit, ziare"
+   ],
+   "35, 32 și 28 de grade."
+  ],
+  [
+   "Un ceai are 80 de grade și se răcește cu 5 grade la fiecare 10 minute. Cât are după 20 de minute?",
+   "70",
+   [
+    "75",
+    "60",
+    "85"
+   ],
+   "80 − 5 − 5 = 70."
+  ],
+  [
+   "Laptele rece are 10 grade, apa caldă 50. Cum poate fi temperatura comună la final?",
+   "între 10 și 50 de grade",
+   [
+    "sub 10 grade, mai rece decât laptele",
+    "peste 50 de grade",
+    "exact 0 grade"
+   ],
+   "Laptele se încălzește, apa se răcește."
+  ],
+  [
+   "Ce greșeală e în fraza „Frigiderul pune frig în mâncare”?",
+   "frigiderul scoate căldura",
+   [
+    "frigiderul pune căldură în mâncare",
+    "frigiderul nu răcește",
+    "nu e nicio greșeală"
+   ],
+   "Frigul nu călătorește."
+  ],
+  [
+   "De ce e cald grătarul din spatele frigiderului?",
+   "pe acolo iese căldura scoasă",
+   [
+    "acolo e un foc mic",
+    "acolo intră frigul",
+    "acolo e un calorifer de încălzit casa"
+   ],
+   "Căldura scoasă trebuie să plece undeva."
+  ],
+  [
+   "Ana spune: „Fularul meu de lână e cald, el face căldură.” Ce îi spui?",
+   "corpul face căldura",
+   [
+    "are dreptate, lâna face căldură",
+    "lâna e conductor",
+    "fularul e din metal"
+   ],
+   "Cubul de gheață din fular se topește mai încet."
+  ],
+  [
+   "De ce cubul de gheață din fular se topește mai încet decât cel neînvelit?",
+   "lâna încetinește căldura",
+   [
+    "lâna face frig",
+    "lâna e mai rece decât gheața",
+    "lâna e conductor"
+   ],
+   "Izolatorul încetinește transferul."
+  ],
+  [
+   "Clanța și ușa au aceeași temperatură. De ce clanța pare mai rece?",
+   "metalul ia repede căldura din palmă",
+   [
+    "clanța are mai puține grade",
+    "ușa e încălzită",
+    "lemnul face frig"
+   ],
+   "Mâna nu e termometru."
+  ],
+  [
+   "Ce material ai alege pentru fundul unei oale, și ce pentru mâner?",
+   "fund de metal, mâner de lemn",
+   [
+    "fund de lemn, mâner de metal",
+    "amândouă de lână",
+    "amândouă de cupru"
+   ],
+   "Conductor unde vrem căldură, izolator unde ținem mâna."
+  ],
+  [
+   "Ce material ai alege pentru o cutie care ține sandvișurile calde la școală?",
+   "un izolator, ca polistirenul",
+   [
+    "o cutie de aluminiu subțire",
+    "o cutie de cupru",
+    "o tavă de fier"
+   ],
+   "Izolatorul încetinește răcirea."
+  ],
+  [
+   "De ce o cutie din polistiren ține înghețata rece, dar și pizza caldă?",
+   "încetinește căldura în ambele sensuri",
+   [
+    "face frig pentru înghețată și căldură pentru pizza",
+    "e conductoare",
+    "are foc și gheață"
+   ],
+   "Izolatorul încetinește transferul, indiferent de sens."
+  ],
+  [
+   "Care pereche drum – exemplu e corectă?",
+   "fără atingere – Soarele ne încălzește",
+   [
+    "prin atingere – Soarele ne încălzește",
+    "fără atingere – flacăra și oala",
+    "prin aer care se mișcă – lingurița în ceai"
+   ],
+   "Razele vin de foarte departe."
+  ],
+  [
+   "Care pereche drum – exemplu e corectă?",
+   "aer care se mișcă – caloriferul încălzește camera",
+   [
+    "atingere – Soarele încălzește Pământul de departe",
+    "fără atingere – oala încălzește supa",
+    "atingere – aerul cald urcă"
+   ],
+   "Aerul cald urcă și se plimbă."
+  ],
+  [
+   "Care pereche drum – exemplu e corectă?",
+   "atingere – oala încălzește supa",
+   [
+    "fără atingere – lingurița în ceai",
+    "aer care se mișcă – Soarele",
+    "atingere – razele Soarelui"
+   ],
+   "Căldura trece prin contact."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "căldura trece de la rece la cald",
+   [
+    "căldura trece de la cald la rece",
+    "metalele sunt conductoare",
+    "lâna e izolatoare"
+   ],
+   "Căldura trece mereu de la cald la rece."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "izolatoarele opresc complet căldura",
+   [
+    "izolatoarele încetinesc căldura",
+    "aerul liniștit izolează bine",
+    "termosul are vid"
+   ],
+   "Izolatoarele doar încetinesc."
+  ],
+  [
+   "Care afirmație este ADEVĂRATĂ?",
+   "mănușa udă apără mai prost",
+   [
+    "apa izolează mai bine decât aerul",
+    "mănușa udă e mai sigură",
+    "umezeala nu contează"
+   ],
+   "Apa lasă căldura să treacă mai ușor."
+  ],
+  [
+   "De ce, după o oră, toate obiectele dintr-o cameră au aceeași temperatură?",
+   "căldura trece până se egalează",
+   [
+    "metalul face frig",
+    "lemnul face căldură",
+    "obiectele nu schimbă căldură între ele"
+   ],
+   "Transferul se oprește la aceeași temperatură."
+  ],
+  [
+   "De ce termosul e mai bun decât o sticlă obișnuită pentru ceai?",
+   "are vid între pereți",
+   [
+    "sticla obișnuită are vid",
+    "termosul încălzește ceaiul",
+    "termosul are un mic foc"
+   ],
+   "Prin vid căldura abia trece."
+  ],
+  [
+   "Ce izolator folosește natura pentru animalele de la munte?",
+   "blana groasă, cu aer prins",
+   [
+    "metalul din oase",
+    "apa din corp",
+    "pielea udă și subțire, fără păr"
+   ],
+   "Blana prinde aer liniștit."
+  ],
+  [
+   "Mihai pune mâna pe o tavă de metal și pe o carte, în aceeași cameră. Ce simte și de ce?",
+   "tava pare rece, ia căldura mai repede",
+   [
+    "cartea pare rece, ia căldura mai repede",
+    "tava e mai caldă",
+    "simte la fel"
+   ],
+   "Metalul conduce căldura din palmă."
+  ],
+  [
+   "Ce s-ar întâmpla cu gheața pe placa de lemn, comparat cu tava de aluminiu?",
+   "s-ar topi mai încet",
+   [
+    "s-ar topi mai repede",
+    "nu s-ar topi deloc",
+    "s-ar transforma în lemn"
+   ],
+   "Lemnul aduce căldura greu."
+  ],
+  [
+   "Ce gheață se topește prima: pe aluminiu, pe lemn sau pe polistiren?",
+   "pe aluminiu",
+   [
+    "pe lemn",
+    "pe polistiren",
+    "toate deodată"
+   ],
+   "Aluminiul e cel mai bun conductor dintre ele."
+  ],
+  [
+   "De ce iarna e bine să închidem ferestrele când e încălzirea pornită?",
+   "aerul cald nu mai iese din casă",
+   [
+    "frigul nu mai poate fi oprit",
+    "caloriferul se strică",
+    "geamul se topește de căldură"
+   ],
+   "Căldura ar pleca afară cu aerul."
+  ],
+  [
+   "Ce fel de transfer face o sobă de teracotă pentru mâna ținută la câțiva centimetri de ea?",
+   "fără atingere",
+   [
+    "doar prin atingere directă",
+    "niciun transfer",
+    "transfer de frig"
+   ],
+   "Simțim căldura fără s-o atingem."
+  ],
+  [
+   "De ce oalele de calitate au uneori fundul de cupru?",
+   "cuprul conduce foarte bine căldura",
+   [
+    "cuprul e izolator",
+    "cuprul e mai ușor ca plasticul",
+    "cuprul ține mâncarea rece mai mult timp"
+   ],
+   "Cuprul e unul dintre cele mai bune conductoare."
+  ],
+  [
+   "Ce se întâmplă cu un cub de gheață ținut în palmă?",
+   "se topește",
+   [
+    "gheața dă frig palmei și crește",
+    "palma se încălzește",
+    "nu se schimbă nimic"
+   ],
+   "Căldura trece din palmă în gheață."
+  ],
+  [
+   "O supă are 90 de grade. După ce se răcește 30 de grade, cât are?",
+   "60",
+   [
+    "120",
+    "30",
+    "70"
+   ],
+   "90 − 30 = 60."
+  ],
+  [
+   "Un calorifer are 60 de grade, camera 20. Cu câte grade e mai cald caloriferul?",
+   "40",
+   [
+    "80",
+    "20",
+    "60"
+   ],
+   "60 − 20 = 40."
+  ],
+  [
+   "Ce greșeală face cine prinde tava fierbinte cu un prosop ud?",
+   "apa lasă căldura să treacă",
+   [
+    "nu face nicio greșeală",
+    "prosopul ud e izolator perfect",
+    "tava se răcește prea tare"
+   ],
+   "Mănușile trebuie să fie uscate."
+  ],
+  [
+   "Cum ar trebui să fie o casă ca să consume puțin la încălzire?",
+   "izolată, cu geamuri termopan",
+   [
+    "cu pereți subțiri de metal",
+    "cu ferestrele deschise",
+    "fără geamuri"
+   ],
+   "Izolatoarele păstrează căldura."
+  ],
+  [
+   "De ce un cort de iarnă are pereți dubli, cu aer între ei?",
+   "aerul liniștit izolează",
+   [
+    "aerul face cortul mai greu",
+    "aerul conduce căldura afară",
+    "pereții dubli sunt doar pentru culoare"
+   ],
+   "Ca la geamul termopan."
+  ],
+  [
+   "Ce material ar fi cel mai potrivit pentru o mănușă de bucătărie?",
+   "material textil gros, uscat",
+   [
+    "tablă de aluminiu",
+    "sârmă de cupru",
+    "folie subțire de fier"
+   ],
+   "Izolatorul uscat apără mâna."
+  ],
+  [
+   "Ce s-ar întâmpla dacă un calorifer ar fi făcut din lemn?",
+   "ar încălzi camera foarte greu",
+   [
+    "ar încălzi mai repede",
+    "ar face frig",
+    "ar fi la fel de bun ca unul de metal"
+   ],
+   "Lemnul e izolator."
+  ],
+  [
+   "Ce corp pierde căldură când pui o sticlă de suc cald în apă cu gheață?",
+   "sucul",
+   [
+    "gheața",
+    "apa rece",
+    "niciunul"
+   ],
+   "Sucul e mai cald."
+  ],
+  [
+   "Ce corp primește căldură când pui o sticlă de suc cald în apă cu gheață?",
+   "apa cu gheață",
+   [
+    "sucul cald",
+    "niciunul",
+    "sticla din suc"
+   ],
+   "Căldura trece de la cald la rece."
+  ],
+  [
+   "Ce fac penele zbârlite pentru o pasăre, ca puloverul pentru noi?",
+   "păstrează căldura corpului",
+   [
+    "fac căldură",
+    "aduc frig",
+    "o răcesc"
+   ],
+   "Penele prind aer liniștit."
+  ],
+  [
+   "Ce material ai alege ca să încălzești repede o cană cu apă pe aragaz?",
+   "un ibric de metal",
+   [
+    "un vas de lemn",
+    "o cutie de polistiren",
+    "o cană de plută"
+   ],
+   "Metalul conduce căldura."
+  ],
+  [
+   "De ce copiii nu ating vasele de pe aragaz, chiar cu mânerul de plastic?",
+   "vasul e fierbinte",
+   [
+    "mânerul e conductor",
+    "vasul e rece",
+    "aragazul face frig"
+   ],
+   "La bucătărie lucrăm doar cu un adult."
+  ],
+  [
+   "Un termometru arată 20 de grade în cameră și pe clanță, și pe ușă. Ce arată asta?",
+   "au aceeași temperatură",
+   [
+    "clanța e mai rece",
+    "ușa e mai caldă",
+    "termometrul e stricat de tot"
+   ],
+   "Doar mâna ne păcălește."
+  ],
+  [
+   "De ce ne frecăm palmele iarna, apoi le punem în buzunare de lână?",
+   "lâna păstrează căldura palmelor",
+   [
+    "lâna face căldură",
+    "buzunarele sunt conductoare",
+    "lâna aduce frig"
+   ],
+   "Lâna e izolatoare."
+  ],
+  [
+   "Ce cuvânt lipsește: Căldura trece de la corpul mai ___ la cel mai rece.",
+   "cald",
+   [
+    "rece",
+    "mare",
+    "greu"
+   ],
+   "Niciodată invers."
+  ],
+  [
+   "Un ceai de 70 de grade se răcește până la 20 de grade, cât are camera. Cu câte grade s-a răcit?",
+   "50",
+   [
+    "90",
+    "20",
+    "70"
+   ],
+   "70 − 20 = 50."
+  ],
+  [
+   "O cană de lapte are 60 de grade. Peste 10 minute are 45. Cu câte grade s-a răcit?",
+   "15",
+   [
+    "105",
+    "45",
+    "25"
+   ],
+   "60 − 45 = 15."
+  ],
+  [
+   "Ce se întâmplă cu temperatura unui ceai pus într-un termos, față de unul într-o cană?",
+   "scade mai încet",
+   [
+    "scade mai repede",
+    "crește",
+    "rămâne mereu exact aceeași"
+   ],
+   "Termosul doar încetinește răcirea."
+  ],
+  [
+   "Ce material ai pune sub o oală fierbinte pe masă?",
+   "un suport de plută",
+   [
+    "o tavă de aluminiu",
+    "o farfurie de fier",
+    "o folie de cupru"
+   ],
+   "Pluta e izolatoare și apără masa."
+  ],
+  [
+   "Ce obiect ar fi cel mai rău izolator pentru o cutie de înghețată?",
+   "tabla de aluminiu",
+   [
+    "polistirenul",
+    "lâna",
+    "pluta"
+   ],
+   "Aluminiul e conductor."
+  ],
+  [
+   "Care drum al căldurii nu are nevoie de aer sau de atingere?",
+   "razele, ca de la Soare",
+   [
+    "atingerea, ca la oală",
+    "aerul cald, ca la calorifer",
+    "apa care curge"
+   ],
+   "Razele Soarelui trec prin spațiu."
+  ],
+  [
+   "Ce exemplu din natură e un izolator ca lâna?",
+   "penele păsărilor",
+   [
+    "razele Soarelui",
+    "apa râului",
+    "piatra udă"
+   ],
+   "Penele prind aer."
+  ]
+ ]
+}

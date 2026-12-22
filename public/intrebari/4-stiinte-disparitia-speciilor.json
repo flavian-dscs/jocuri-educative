@@ -1,0 +1,1666 @@
+{
+ "id": "4-stiinte-disparitia-speciilor",
+ "titlu": "Dispariția speciilor: vânătoarea și pescuitul excesiv",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Cum se numește locul de viață potrivit al unei viețuitoare?",
+   "habitat",
+   [
+    "lanț trofic",
+    "specie",
+    "rezervă"
+   ],
+   "Habitatul este locul unde viețuitoarea găsește hrană, adăpost și loc pentru pui.",
+   "🌲"
+  ],
+  [
+   "Ce găsește un animal în habitatul lui?",
+   "hrană, adăpost și loc pentru pui",
+   [
+    "doar apă de băut și soare",
+    "doar locuri pentru joacă",
+    "numai oameni care îl hrănesc"
+   ],
+   "Habitatul îi oferă tot ce îi trebuie ca să trăiască."
+  ],
+  [
+   "Cum se numește un fel anume de viețuitoare, de exemplu zimbrul?",
+   "specie",
+   [
+    "habitat",
+    "turmă",
+    "familie de plante"
+   ],
+   "Toți zimbrii formează o specie.",
+   "🦬"
+  ],
+  [
+   "Care dintre acestea este o specie de animal?",
+   "lupul",
+   [
+    "pădurea",
+    "râul",
+    "stânca"
+   ],
+   "Lupul este un fel anume de viețuitoare, deci o specie.",
+   "🐺"
+  ],
+  [
+   "Puii unei specii seamănă cu ___.",
+   "părinții lor",
+   [
+    "animalele vecine",
+    "orice alt animal",
+    "plantele din jur"
+   ],
+   "Animalele din aceeași specie fac pui care seamănă cu părinții."
+  ],
+  [
+   "Cum spunem despre o specie din care au mai rămas foarte puține animale?",
+   "pe cale de dispariție",
+   [
+    "dispărută de tot",
+    "înmulțită foarte mult",
+    "mutată în alt loc"
+   ],
+   "Când au mai rămas foarte puține animale, specia e pe cale de dispariție."
+  ],
+  [
+   "Cum spunem despre o specie care nu mai există nicăieri pe Pământ?",
+   "dispărută",
+   [
+    "ocrotită prin lege",
+    "pe cale de dispariție",
+    "dispărută din sălbăticie"
+   ],
+   "O specie dispărută nu mai are niciun animal viu, nicăieri."
+  ],
+  [
+   "Cum se numește lista speciilor în pericol, ținută de cercetători?",
+   "Lista Roșie",
+   [
+    "Lista Verde",
+    "Lista Albastră",
+    "Cartea Albă"
+   ],
+   "Culoarea roșie ne avertizează că speciile au nevoie de ajutor.",
+   "📕"
+  ],
+  [
+   "Ce pasăre a dispărut de pe o insulă din Oceanul Indian?",
+   "dodo",
+   [
+    "barza",
+    "vrabia",
+    "rândunica"
+   ],
+   "Pasărea dodo nu zbura și a fost vânată de marinari.",
+   "🦤"
+  ],
+  [
+   "Pasărea dodo putea să zboare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Dodo nu zbura și nu se temea de oameni."
+  ],
+  [
+   "Cum se numește vânătoarea făcută împotriva legii?",
+   "braconaj",
+   [
+    "pescuit",
+    "prohibiție",
+    "vânătoare cu permis"
+   ],
+   "Braconajul este vânătoarea fără voie, interzisă de lege."
+  ],
+  [
+   "Cum se numește vânătoarea în care se prind mai multe animale decât se nasc?",
+   "vânătoare excesivă",
+   [
+    "vânătoare cu permis",
+    "vânătoare ocrotită",
+    "vânătoare de iarnă"
+   ],
+   "Excesiv înseamnă prea mult."
+  ],
+  [
+   "Cum se numește pescuitul în care se prind prea mulți pești?",
+   "pescuit excesiv",
+   [
+    "pescuit cu permis",
+    "pescuit ocrotit",
+    "pescuit de sport"
+   ],
+   "Când se prind mai mulți pești decât se nasc, pescuitul e excesiv.",
+   "🎣"
+  ],
+  [
+   "Care pești trăiesc în Dunăre și sunt pe cale de dispariție?",
+   "sturionii",
+   [
+    "crapii de crescătorie",
+    "peștii aurii",
+    "rechinii"
+   ],
+   "Morunul, nisetrul, păstruga și cega sunt sturioni.",
+   "🐟"
+  ],
+  [
+   "Cum se numesc icrele sturionilor?",
+   "caviar",
+   [
+    "zacuscă",
+    "salată de icre de crap",
+    "pastă de pește"
+   ],
+   "Pentru caviar, sturionii au fost pescuiți prea mult."
+  ],
+  [
+   "Care dintre acestea este un sturion?",
+   "morunul",
+   [
+    "crapul",
+    "păstrăvul",
+    "știuca"
+   ],
+   "Morunul, nisetrul, păstruga și cega sunt sturioni din Dunăre."
+  ],
+  [
+   "Ce animal apare pe stema Moldovei?",
+   "capul de bour",
+   [
+    "capul de lup",
+    "capul de urs",
+    "un vultur"
+   ],
+   "Bourul era un taur sălbatic uriaș."
+  ],
+  [
+   "Bourul mai trăiește și azi în pădurile noastre.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bourul a dispărut de tot; ultimul a murit în anul 1627."
+  ],
+  [
+   "Ce animal mare a fost readus în pădurile României?",
+   "zimbrul",
+   [
+    "bourul",
+    "dodo",
+    "porumbelul călător"
+   ],
+   "Zimbrii trăiesc din nou liberi în Carpați.",
+   "🦬"
+  ],
+  [
+   "Ce animal a fost adus din nou pe râul Olt în anul 1998?",
+   "castorul",
+   [
+    "bourul",
+    "sturionul",
+    "zimbrul"
+   ],
+   "Castorii au fost aduși din alte țări și lăsați liberi pe Olt.",
+   "🦫"
+  ],
+  [
+   "Pentru ce a fost vânat castorul?",
+   "pentru blană",
+   [
+    "pentru coarne",
+    "pentru pene",
+    "pentru icre"
+   ],
+   "Castorul a fost vânat pentru blana lui."
+  ],
+  [
+   "Cum se numește perioada în care pescuitul este oprit, ca peștii să-și depună icrele?",
+   "prohibiție",
+   [
+    "braconaj",
+    "vacanță",
+    "iernare"
+   ],
+   "Primăvara, cam două luni, pescuitul este oprit."
+  ],
+  [
+   "Ce floare ocrotită nu are voie nimeni să o rupă?",
+   "floarea de colț",
+   [
+    "ghiocelul din grădină",
+    "păpădia",
+    "margareta de câmp"
+   ],
+   "Floarea de colț a fost declarată monument al naturii.",
+   "🌼"
+  ],
+  [
+   "Ce animal de munte este ocrotit prin lege?",
+   "capra neagră",
+   [
+    "capra din curte",
+    "oaia",
+    "vaca"
+   ],
+   "Capra neagră a fost vânată mult și acum este ocrotită."
+  ],
+  [
+   "Care a fost primul parc național al României?",
+   "Retezat",
+   [
+    "Cișmigiu",
+    "Herăstrău",
+    "Grădina Botanică"
+   ],
+   "Parcul Național Retezat a fost primul din țară.",
+   "🏔️"
+  ],
+  [
+   "Ce loc din România este o rezervație a biosferei?",
+   "Delta Dunării",
+   [
+    "Piața Unirii",
+    "un parc de joacă",
+    "o grădină de legume"
+   ],
+   "Delta Dunării e ocrotită pentru păsările și peștii ei."
+  ],
+  [
+   "Ce putem face noi pentru speciile în pericol?",
+   "nu luăm ouă din cuiburi",
+   [
+    "culegem flori de colț",
+    "hrănim animalele sălbatice",
+    "luăm un pui acasă"
+   ],
+   "Ouăle rămân în cuib ca să iasă pui."
+  ],
+  [
+   "Ce faci dacă vezi o capcană în pădure?",
+   "nu o ating și anunț un adult",
+   [
+    "o iau acasă ca amintire",
+    "o mut în alt loc",
+    "o deschid ca să văd cum e"
+   ],
+   "Capcanele sunt periculoase; un adult știe ce să facă."
+  ],
+  [
+   "Dinozaurii au dispărut din cauza oamenilor.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pe vremea dinozaurilor nu existau oameni.",
+   "🦕"
+  ],
+  [
+   "Un animal ocrotit poate fi luat acasă ca animal de companie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Animalul ocrotit trebuie lăsat liber, în locul lui de viață."
+  ],
+  [
+   "Ce pasăre trăia în miliarde în America de Nord și a dispărut?",
+   "porumbelul călător",
+   [
+    "vrabia de casă",
+    "barza albă",
+    "pelicanul"
+   ],
+   "Porumbelul călător a fost vânat fără măsură.",
+   "🕊️"
+  ],
+  [
+   "Ce taie oamenii când distrug habitatul animalelor din pădure?",
+   "copacii",
+   [
+    "florile din grădină",
+    "iarba din curte",
+    "gardurile"
+   ],
+   "Tăierea pădurilor lasă animalele fără casă.",
+   "🪓"
+  ],
+  [
+   "Bourul și zimbrul sunt același animal.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Bourul a dispărut; zimbrul este altă specie, care trăiește și azi."
+  ],
+  [
+   "Ce trebuie să ai ca să vânezi legal?",
+   "permis",
+   [
+    "o pușcă nouă",
+    "un câine mare",
+    "o mașină"
+   ],
+   "Vânătoarea legală se face doar cu permis."
+  ],
+  [
+   "Iarba → șoarece → bufniță este un ___.",
+   "lanț trofic",
+   [
+    "habitat",
+    "parc național",
+    "braconaj"
+   ],
+   "Viețuitoarele sunt legate prin hrană într-un lanț trofic."
+  ],
+  [
+   "Ce ajută peștii prinși prea mici?",
+   "să fie puși înapoi în apă",
+   [
+    "să fie duși la piață",
+    "să fie dați pisicii",
+    "să fie puși într-un borcan"
+   ],
+   "Peștii mici trebuie să crească și să facă pui."
+  ],
+  [
+   "Unde au fost salvați ultimii zimbri?",
+   "la grădini zoologice",
+   [
+    "în deșert",
+    "pe o insulă cu dodo",
+    "în mare"
+   ],
+   "Cercetătorii i-au îngrijit și i-au înmulțit cu răbdare."
+  ],
+  [
+   "Pe ce fluviu se lasă liberi pui de sturioni crescuți de oameni?",
+   "Dunărea",
+   [
+    "Oltul",
+    "Mureșul",
+    "Prutul"
+   ],
+   "Puii de sturioni sunt lăsați în Dunăre."
+  ],
+  [
+   "Ce culoare are lista speciilor în pericol?",
+   "roșie",
+   [
+    "verde",
+    "galbenă",
+    "albastră"
+   ],
+   "Roșul ne avertizează că speciile au nevoie de ajutor."
+  ],
+  [
+   "O specie dispărută mai poate fi adusă înapoi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Când nu mai există niciun animal, specia nu mai poate reveni."
+  ],
+  [
+   "Cine poate salva speciile în pericol?",
+   "oamenii",
+   [
+    "vântul",
+    "ploaia",
+    "numai animalele"
+   ],
+   "Tot oamenii pot ocroti speciile, prin legi și grijă."
+  ],
+  [
+   "Ce animale au mâncat ouăle păsării dodo?",
+   "șobolanii și porcii aduși de marinari",
+   [
+    "vulturii și șerpii insulei",
+    "pisicile sălbatice din pădure",
+    "peștii din ocean"
+   ],
+   "Animalele aduse de oameni au distrus specia."
+  ],
+  [
+   "Ce sunt morunul, nisetrul și păstruga?",
+   "sturioni",
+   [
+    "păsări de apă",
+    "mamifere de munte",
+    "broaște"
+   ],
+   "Sunt pești din Dunăre, numiți sturioni."
+  ],
+  [
+   "Unde trăiesc azi zimbri liberi în România?",
+   "în Munții Țarcu",
+   [
+    "în Delta Dunării",
+    "pe malul mării",
+    "în orașul București"
+   ],
+   "Zimbrii trăiesc liberi în Țarcu și la Vânători-Neamț."
+  ],
+  [
+   "Ce înseamnă „excesiv”?",
+   "prea mult",
+   [
+    "foarte puțin",
+    "doar iarna",
+    "cu permis"
+   ],
+   "Vânătoarea excesivă înseamnă vânătoare prea multă."
+  ],
+  [
+   "Ce lipește petrolul vărsat în apă?",
+   "penele păsărilor",
+   [
+    "frunzele copacilor",
+    "blana urșilor",
+    "solzii de pe pietre"
+   ],
+   "Păsările cu pene lipite nu mai pot zbura sau înota.",
+   "🛢️"
+  ],
+  [
+   "Ce înghit broaștele țestoase, crezând că sunt meduze?",
+   "pungi de plastic",
+   [
+    "pietre mici",
+    "frunze uscate",
+    "scoici goale"
+   ],
+   "Plasticul aruncat în apă le îmbolnăvește.",
+   "🐢"
+  ],
+  [
+   "Ce cumpărăm ca să nu punem speciile în pericol?",
+   "suveniruri din lemn sau lut",
+   [
+    "suveniruri din fildeș",
+    "obiecte din blană de animal rar",
+    "scoici de broască țestoasă"
+   ],
+   "Nu cumpărăm suveniruri făcute din animale ocrotite."
+  ],
+  [
+   "Ce animal a dispărut cu foarte mult timp în urmă, fără vina oamenilor?",
+   "dinozaurul",
+   [
+    "zimbrul",
+    "castorul",
+    "sturionul"
+   ],
+   "Dinozaurii au dispărut când nu existau oameni."
+  ],
+  [
+   "Când e oprit pescuitul, în perioada de prohibiție?",
+   "primăvara",
+   [
+    "iarna",
+    "toamna",
+    "doar noaptea"
+   ],
+   "Primăvara peștii își depun icrele."
+  ],
+  [
+   "Ce face o specie să ajungă în pericol?",
+   "vânătoarea excesivă",
+   [
+    "perioada de prohibiție",
+    "parcurile naționale",
+    "legile de ocrotire"
+   ],
+   "Vânând prea mult, rămân tot mai puține animale."
+  ],
+  [
+   "Cum privim un animal ocrotit în natură?",
+   "de departe",
+   [
+    "de foarte aproape, cu mâna",
+    "hrănindu-l cu pâine",
+    "luându-l în brațe"
+   ],
+   "Îl lăsăm liber și nu îl deranjăm."
+  ],
+  [
+   "Ce se întâmplă cu animalele când se seacă bălțile?",
+   "rămân fără casă și hrană",
+   [
+    "se înmulțesc mai repede",
+    "devin mai mari",
+    "își găsesc mai multă hrană"
+   ],
+   "Secarea bălților distruge habitatul."
+  ],
+  [
+   "Ce fel de animal era bourul?",
+   "un taur sălbatic uriaș",
+   [
+    "o pasăre care nu zbura",
+    "un pește mare din Dunăre",
+    "un cal mic de munte"
+   ],
+   "Bourul era un taur sălbatic care trăia și în pădurile noastre."
+  ],
+  [
+   "Ce facem cu florile ocrotite?",
+   "nu le rupem",
+   [
+    "le culegem pentru vază",
+    "le ducem acasă",
+    "le dăm prietenilor"
+   ],
+   "Florile ocrotite trebuie lăsate în natură."
+  ],
+  [
+   "Ce este un parc național?",
+   "un loc ocrotit pentru natură",
+   [
+    "un parc cu leagăne în oraș",
+    "o grădină cu legume",
+    "o piață de animale"
+   ],
+   "Acolo animalele și plantele trăiesc în liniște."
+  ]
+ ],
+ "normal": [
+  [
+   "O specie care mai trăiește doar în grădini zoologice este ___.",
+   "dispărută din sălbăticie",
+   [
+    "dispărută de tot, nicăieri",
+    "nepericlitată, fără grijă",
+    "o specie de companie"
+   ],
+   "Nu mai trăiește liberă în natură, doar în grădini zoologice."
+  ],
+  [
+   "Care este diferența dintre „pe cale de dispariție” și „dispărută”?",
+   "prima mai are câteva animale",
+   [
+    "prima nu mai are niciun animal",
+    "nu există nicio diferență",
+    "a doua are mai multe animale"
+   ],
+   "O specie pe cale de dispariție mai poate fi salvată."
+  ],
+  [
+   "De ce a dispărut atât de repede pasărea dodo?",
+   "nu zbura și nu se temea de oameni",
+   [
+    "zbura prea sus și se rătăcea pe mare",
+    "era otrăvitoare pentru marinari",
+    "a plecat singură pe alt continent"
+   ],
+   "Marinarii au prins-o ușor, iar animalele aduse i-au mâncat ouăle."
+  ],
+  [
+   "În cât timp a dispărut dodo după sosirea marinarilor?",
+   "în mai puțin de o sută de ani",
+   [
+    "în mai puțin de o săptămână",
+    "după zece mii de ani de vânătoare",
+    "după un milion de ani"
+   ],
+   "Dodo a dispărut în mai puțin de o sută de ani."
+  ],
+  [
+   "Când devine vânătoarea o problemă pentru o specie?",
+   "când se vânează mai mult decât se nasc",
+   [
+    "când vânătorii au permis",
+    "când se vânează doar în lunile stabilite",
+    "când se respectă numărul de animale"
+   ],
+   "Atunci rămân an de an tot mai puține animale."
+  ],
+  [
+   "Vânătoarea cu permis, în anumite luni, pentru un număr stabilit de animale este ___.",
+   "vânătoare legală",
+   [
+    "braconaj",
+    "vânătoare excesivă",
+    "prohibiție"
+   ],
+   "Ea respectă regulile și nu pune specia în pericol."
+  ],
+  [
+   "Un om prinde iepuri în pădure fără permis. Cum se numește fapta lui?",
+   "braconaj",
+   [
+    "vânătoare legală",
+    "prohibiție",
+    "ocrotire"
+   ],
+   "Vânătoarea fără voie, împotriva legii, este braconaj."
+  ],
+  [
+   "În ce an a murit ultimul porumbel călător?",
+   "1914",
+   [
+    "1627",
+    "1998",
+    "1814"
+   ],
+   "A murit la o grădină zoologică, în anul 1914."
+  ],
+  [
+   "Unde a murit ultimul bour?",
+   "în Polonia",
+   [
+    "în Moldova",
+    "în Delta Dunării",
+    "în Munții Retezat"
+   ],
+   "Ultimul bour a murit în Polonia, în anul 1627."
+  ],
+  [
+   "În ce an a murit ultimul bour?",
+   "1627",
+   [
+    "1914",
+    "1998",
+    "1727"
+   ],
+   "Bourul a fost vânat până la ultimul, în anul 1627."
+  ],
+  [
+   "De când a dispărut zimbrul din pădurile României?",
+   "de mai bine de 150 de ani",
+   [
+    "de cel mult zece ani",
+    "de pe vremea dinozaurilor",
+    "de anul trecut"
+   ],
+   "Zimbrul a fost vânat până a dispărut de la noi."
+  ],
+  [
+   "De ce sunt sturionii ușor de pus în pericol?",
+   "fac pui abia după mai bine de zece ani",
+   [
+    "trăiesc doar un an sau doi",
+    "fac mii de pui în fiecare lună a anului",
+    "nu au icre deloc"
+   ],
+   "Dacă sunt prinși tineri, nu apucă să aibă pui."
+  ],
+  [
+   "De ce sunt dăunătoare plasele cu ochiuri mici?",
+   "prind și peștii tineri",
+   [
+    "lasă toți peștii să scape",
+    "prind doar pești bătrâni",
+    "nu prind nimic"
+   ],
+   "Peștii tineri nu apucă să facă pui."
+  ],
+  [
+   "Cum au pus barajele de pe Dunăre în pericol sturionii?",
+   "le-au închis drumul spre locul de depus icre",
+   [
+    "le-au dat mai multă hrană în fiecare an",
+    "au făcut apa mai curată și mai rece",
+    "au adus mai mulți pești"
+   ],
+   "Fără drum spre locurile de depunere, se nasc mai puțini pui."
+  ],
+  [
+   "Care dintre acestea NU este o cauză a dispariției speciilor?",
+   "perioada de prohibiție",
+   [
+    "vânătoarea excesivă",
+    "distrugerea habitatului",
+    "poluarea apelor"
+   ],
+   "Prohibiția ajută peștii să se înmulțească."
+  ],
+  [
+   "Care dintre acestea NU este un sturion?",
+   "crapul",
+   [
+    "morunul",
+    "nisetrul",
+    "cega"
+   ],
+   "Sturionii din Dunăre sunt morunul, nisetrul, păstruga și cega."
+  ],
+  [
+   "Care dintre acestea ocrotește o specie?",
+   "prohibiția la pescuit",
+   [
+    "plasele cu ochiuri mici",
+    "braconajul",
+    "secarea bălților"
+   ],
+   "Prohibiția lasă peștii să-și depună icrele."
+  ],
+  [
+   "Ce înseamnă că floarea de colț este monument al naturii?",
+   "nimeni nu are voie să o rupă",
+   [
+    "se poate culege doar duminica",
+    "e o statuie de piatră",
+    "se vinde la florărie"
+   ],
+   "Monumentele naturii sunt ocrotite prin lege."
+  ],
+  [
+   "Cum a fost salvat zimbrul?",
+   "a fost înmulțit în grădini zoologice și readus",
+   [
+    "a fost adus înapoi bourul de pe stema Moldovei",
+    "s-a înmulțit singur în oraș",
+    "a fost hrănit de turiști în pădure"
+   ],
+   "Cercetătorii i-au îngrijit cu răbdare, apoi i-au eliberat."
+  ],
+  [
+   "Câți zimbri mai rămăseseră în Europa înainte de salvare?",
+   "doar câteva zeci",
+   [
+    "câteva milioane",
+    "câteva mii în sălbăticie",
+    "niciunul"
+   ],
+   "Mai erau doar câteva zeci, la grădini zoologice."
+  ],
+  [
+   "De ce zimbrul este încă ocrotit prin lege?",
+   "câteva mii sunt încă puțini",
+   [
+    "a dispărut din nou din toată Europa",
+    "sunt prea mulți zimbri",
+    "este animal de companie"
+   ],
+   "O specie întreagă are nevoie de mai multe animale ca să fie în siguranță."
+  ],
+  [
+   "De ce zimbrul a putut fi readus, iar dodo nu?",
+   "mai trăiau zimbri în alte locuri",
+   [
+    "zimbrul era mai mic decât pasărea dodo",
+    "dodo nu mai e căutat",
+    "zimbrul putea zbura"
+   ],
+   "O specie dispărută de tot nu mai poate fi adusă înapoi."
+  ],
+  [
+   "Ce animal trăiește azi în Carpați: bourul sau zimbrul?",
+   "zimbrul",
+   [
+    "bourul",
+    "amândouă",
+    "niciunul"
+   ],
+   "Bourul a dispărut de tot; zimbrul a fost readus."
+  ],
+  [
+   "Ce s-a întâmplat cu speciile de pe insula lui dodo după ce au venit șobolanii?",
+   "au fost puse în pericol",
+   [
+    "s-au înmulțit mai mult",
+    "au devenit mai puternice",
+    "nu s-a schimbat nimic"
+   ],
+   "Animalele aduse de oameni pot distruge speciile locului."
+  ],
+  [
+   "Care este un exemplu de poluare care pune animalele în pericol?",
+   "petrolul vărsat în mare",
+   [
+    "perioada de prohibiție",
+    "plantarea de copaci tineri pe deal",
+    "parcurile naționale"
+   ],
+   "Petrolul lipește penele păsărilor."
+  ],
+  [
+   "Iarba → șoarece → bufniță. Ce se întâmplă cu bufnița dacă dispar șoarecii?",
+   "rămâne fără hrană",
+   [
+    "are mai multă hrană",
+    "nu o afectează deloc",
+    "mănâncă doar iarbă"
+   ],
+   "Dacă dispare o verigă, suferă tot lanțul trofic."
+  ],
+  [
+   "De ce dispariția unei specii afectează și alte specii?",
+   "viețuitoarele sunt legate prin hrană",
+   [
+    "toate animalele sunt de aceeași specie",
+    "animalele nu mănâncă nimic",
+    "plantele nu au nevoie de animale"
+   ],
+   "Lanțul trofic leagă viețuitoarele între ele."
+  ],
+  [
+   "Ce înseamnă rezervație naturală?",
+   "loc în care natura este ocrotită",
+   [
+    "loc unde se vânează liber, oricând",
+    "loc unde se taie copaci",
+    "loc unde se aruncă deșeuri"
+   ],
+   "În rezervații, plantele și animalele trăiesc în liniște."
+  ],
+  [
+   "De ce este ocrotită Delta Dunării?",
+   "pentru păsările și peștii ei",
+   [
+    "pentru clădirile înalte",
+    "pentru drumurile mari și podurile ei",
+    "pentru fabricile ei"
+   ],
+   "Delta este rezervație a biosferei."
+  ],
+  [
+   "Ce animal a fost readus pe râul Olt după ce dispăruse?",
+   "castorul",
+   [
+    "bourul",
+    "dodo",
+    "porumbelul călător"
+   ],
+   "Cercetătorii au adus castori din alte țări în 1998."
+  ],
+  [
+   "Care dintre aceste comportamente ajută speciile ocrotite?",
+   "privesc animalul de departe",
+   [
+    "îl hrănesc cu biscuiți",
+    "îl iau acasă",
+    "îl prind ca să-l arăt colegilor"
+   ],
+   "Animalul ocrotit trebuie lăsat liber în locul lui."
+  ],
+  [
+   "Ce îi spui unui coleg care vrea să ia ouă dintr-un cuib?",
+   "să le lase, ca să iasă puii",
+   [
+    "să le ia pe toate",
+    "să le mute în alt copac, mai înalt",
+    "să le ducă la școală"
+   ],
+   "Ouăle luate din cuib nu mai dau pui."
+  ],
+  [
+   "Cine ține Lista Roșie a speciilor în pericol?",
+   "cercetătorii din toată lumea",
+   [
+    "vânătorii din fiecare sat",
+    "elevii unei singure clase",
+    "negustorii de suveniruri"
+   ],
+   "Lista Roșie arată ce specii au nevoie de ajutor."
+  ],
+  [
+   "Ce arată Lista Roșie?",
+   "speciile care au nevoie de ajutor",
+   [
+    "animalele cele mai rapide din lume",
+    "plantele bune de mâncat",
+    "animalele de companie"
+   ],
+   "Ea avertizează asupra speciilor în pericol."
+  ],
+  [
+   "În ce stare este azi zimbrul, după ce a fost salvat?",
+   "încă ocrotit, dar în creștere",
+   [
+    "dispărut de tot",
+    "foarte numeros, fără nicio grijă",
+    "doar în grădini zoologice"
+   ],
+   "Azi există mii de zimbri, dar sunt încă ocrotiți."
+  ],
+  [
+   "În ce parc natural trăiesc liberi zimbri?",
+   "Vânători-Neamț",
+   [
+    "Cișmigiu",
+    "Herăstrău",
+    "Grădina Botanică"
+   ],
+   "Zimbrii trăiesc liberi în Parcul Natural Vânători-Neamț."
+  ],
+  [
+   "Ce pasăre dispărută trăia în stoluri care întunecau cerul?",
+   "porumbelul călător",
+   [
+    "pasărea dodo",
+    "bourul",
+    "barza neagră"
+   ],
+   "Porumbeii călători erau miliarde, dar au fost vânați fără măsură."
+  ],
+  [
+   "Care este mesajul primei capcane a lecției?",
+   "o specie dispărută nu mai revine",
+   [
+    "orice specie poate fi readusă oricând",
+    "dodo va fi readus curând",
+    "bourul trăiește în Carpați"
+   ],
+   "De aceea e important să ajutăm la timp."
+  ],
+  [
+   "De ce nu hrănim animalele ocrotite?",
+   "le lăsăm să trăiască liber, în locul lor",
+   [
+    "ca să le fie foame și să plece",
+    "ca să crească mai repede",
+    "pentru că mănâncă doar ciocolată"
+   ],
+   "Animalul ocrotit nu este animal de companie."
+  ],
+  [
+   "Ce înseamnă „specie ocrotită”?",
+   "apărată prin lege",
+   [
+    "lăsată fără nicio regulă",
+    "crescută doar în casă",
+    "vânată mai mult"
+   ],
+   "Legea interzice vânarea sau culegerea ei."
+  ],
+  [
+   "Care sunt cele trei mari cauze ale dispariției speciilor din lecție?",
+   "vânătoarea, pescuitul excesiv, distrugerea habitatului",
+   [
+    "ploaia, vântul, zăpada",
+    "parcurile, rezervațiile, legile",
+    "plantarea copacilor, prohibiția, permisul de vânătoare"
+   ],
+   "Oamenii pot pune speciile în pericol în aceste trei feluri."
+  ],
+  [
+   "Ce fac oamenii pentru sturionii din Dunăre?",
+   "lasă liberi pui crescuți de ei",
+   [
+    "construiesc mai multe baraje",
+    "pescuiesc cu plase mai dese",
+    "le iau toate icrele"
+   ],
+   "Puii crescuți de oameni ajută la înmulțirea speciei."
+  ],
+  [
+   "De ce peștii prinși prea mici se pun înapoi în apă?",
+   "ca să crească și să facă pui",
+   [
+    "ca să-i prindem iar mâine",
+    "pentru că nu sunt pești adevărați",
+    "ca să se joace"
+   ],
+   "Peștii tineri asigură peștii din anii următori."
+  ],
+  [
+   "Pentru ce au fost pescuiți prea mult sturionii?",
+   "pentru carne și caviar",
+   [
+    "pentru solzii colorați",
+    "pentru blană",
+    "pentru pene"
+   ],
+   "Caviarul este foarte scump."
+  ],
+  [
+   "Ce se întâmplă cu un animal dintr-o specie pe cale de dispariție dacă e vânat?",
+   "specia ajunge mai aproape de dispariție",
+   [
+    "specia se înmulțește",
+    "nu contează deloc",
+    "specia devine mai numeroasă"
+   ],
+   "Fiecare animal contează când au rămas puține."
+  ],
+  [
+   "Unde se află Munții Țarcu, în care trăiesc zimbri?",
+   "în Carpați",
+   [
+    "în Delta Dunării",
+    "pe malul Mării Negre",
+    "în Câmpia Română"
+   ],
+   "Zimbrii trăiesc liberi în Munții Țarcu, din Carpați."
+  ],
+  [
+   "Ce spune a doua capcană a lecției?",
+   "bourul și zimbrul sunt specii diferite",
+   [
+    "zimbrul este puiul bourului",
+    "bourul trăiește azi liber în Carpați",
+    "zimbrul a dispărut de tot"
+   ],
+   "Bourul a dispărut; zimbrul trăiește și azi."
+  ],
+  [
+   "Care faptă este braconaj?",
+   "pescuitul în perioada de prohibiție",
+   [
+    "pescuitul cu permis, vara",
+    "fotografierea unui zimbru în pădure",
+    "plantarea de copaci"
+   ],
+   "Pescuitul când e interzis este împotriva legii."
+  ],
+  [
+   "Ce animal din lecție a dispărut din cauza vânătorii, nu din cauza pescuitului?",
+   "porumbelul călător",
+   [
+    "morunul",
+    "nisetrul",
+    "păstruga"
+   ],
+   "Porumbelul călător a fost vânat fără măsură."
+  ],
+  [
+   "Ce se întâmplă cu speciile într-o pădure tăiată?",
+   "rămân fără casă și hrană",
+   [
+    "primesc case noi",
+    "se înmulțesc mai mult",
+    "nu observă nimic"
+   ],
+   "Tăierea pădurilor distruge habitatul."
+  ],
+  [
+   "Care dintre aceste animale este acum ocrotit prin lege?",
+   "capra neagră",
+   [
+    "bourul",
+    "pasărea dodo",
+    "porumbelul călător"
+   ],
+   "Capra neagră trăiește și e ocrotită; celelalte au dispărut."
+  ],
+  [
+   "Ce suveniruri NU cumpărăm?",
+   "cele făcute din animale ocrotite",
+   [
+    "cele desenate de copii la școală",
+    "cele din lemn",
+    "cele din lut ars"
+   ],
+   "Așa nu încurajăm vânarea animalelor rare."
+  ],
+  [
+   "Ce poți face pentru speciile în pericol, la școală?",
+   "povestesc colegilor ce am aflat",
+   [
+    "nu spun nimănui nimic",
+    "rup florile din curte",
+    "fac capcane pentru păsări"
+   ],
+   "Cu cât știu mai mulți, cu atât mai bine pentru specii."
+  ],
+  [
+   "Ce a pus în pericol broaștele țestoase marine?",
+   "pungile de plastic din apă",
+   [
+    "apa curată și caldă",
+    "peștii mici",
+    "algele marine"
+   ],
+   "Ele confundă pungile cu meduzele."
+  ],
+  [
+   "Cine a omorât ultimele păsări dodo?",
+   "marinarii și animalele aduse de ei",
+   [
+    "dinozaurii",
+    "un vulcan",
+    "o iarnă foarte grea"
+   ],
+   "Marinarii au vânat-o, iar șobolanii și porcii i-au mâncat ouăle."
+  ]
+ ],
+ "greu": [
+  [
+   "Într-un lac sunt 100 de pești. Se nasc 20 pe an, pescarii prind 50. Câți rămân după un an?",
+   "70",
+   [
+    "170",
+    "130",
+    "50"
+   ],
+   "100 + 20 = 120, apoi 120 − 50 = 70."
+  ],
+  [
+   "Lacul are 70 de pești. Se nasc 20, se prind 50. Câți rămân după încă un an?",
+   "40",
+   [
+    "90",
+    "20",
+    "60"
+   ],
+   "70 + 20 = 90, apoi 90 − 50 = 40."
+  ],
+  [
+   "Un lac are 200 de pești. Se nasc 30 pe an, pescarii prind 80. Câți pești rămân după un an?",
+   "150",
+   [
+    "230",
+    "250",
+    "110"
+   ],
+   "200 + 30 = 230, apoi 230 − 80 = 150."
+  ],
+  [
+   "Un lac are 80 de pești. Se nasc 15 pe an, se prind 15. Ce se întâmplă cu numărul peștilor?",
+   "rămâne 80",
+   [
+    "scade la 65",
+    "crește la 95",
+    "ajunge la 0"
+   ],
+   "Se prind tot atâția câți se nasc, deci numărul rămâne la fel."
+  ],
+  [
+   "Într-un lac se nasc 25 de pești pe an. Câți pot prinde pescarii ca numărul să nu scadă?",
+   "cel mult 25",
+   [
+    "cel puțin 50",
+    "exact 30",
+    "oricâți vor"
+   ],
+   "Dacă se prind mai mulți decât se nasc, peștii scad."
+  ],
+  [
+   "Lacul are 60 de pești, se nasc 10 pe an, se prind 30. După câți ani rămân 0 pești?",
+   "3 ani",
+   [
+    "2 ani",
+    "6 ani",
+    "10 ani"
+   ],
+   "În fiecare an scad cu 20: 60 → 40 → 20 → 0."
+  ],
+  [
+   "Un lac are 150 de pești. În perioada de prohibiție nu se pescuiește, iar se nasc 40. Câți pești sunt?",
+   "190",
+   [
+    "110",
+    "150",
+    "40"
+   ],
+   "Nu s-a prins niciun pește: 150 + 40 = 190."
+  ],
+  [
+   "Într-o pădure trăiesc 50 de căprioare. Se nasc 10 pe an, vânătorii iau 30. Câte rămân după un an?",
+   "30",
+   [
+    "40",
+    "60",
+    "70"
+   ],
+   "50 + 10 = 60, apoi 60 − 30 = 30."
+  ],
+  [
+   "Ce arată calculul cu lacul închipuit, în care se pescuiesc 50 și se nasc 20?",
+   "peștii scad an de an",
+   [
+    "peștii cresc an de an",
+    "numărul rămâne mereu la fel",
+    "pescarii prind tot mai mulți"
+   ],
+   "Când se prind mai mulți decât se nasc, rămân tot mai puțini."
+  ],
+  [
+   "Ce vânătoare NU pune o specie în pericol?",
+   "cu permis, pentru un număr stabilit",
+   [
+    "fără permis, oricând dorește vânătorul",
+    "vânătoarea excesivă",
+    "braconajul în rezervație"
+   ],
+   "Numărul stabilit e mai mic decât numărul puilor care se nasc."
+  ],
+  [
+   "O specie are 30 de animale, toate în grădini zoologice. În ce situație este?",
+   "dispărută din sălbăticie",
+   [
+    "dispărută de tot",
+    "nu e în pericol",
+    "ocrotită ca animal de companie"
+   ],
+   "Nu mai trăiește liberă, dar mai există."
+  ],
+  [
+   "Care șir arată ordinea corectă, de la cea mai ușoară la cea mai grea situație?",
+   "pe cale de dispariție, dispărută din sălbăticie, dispărută",
+   [
+    "dispărută, pe cale de dispariție, dispărută din sălbăticie",
+    "dispărută din sălbăticie, dispărută, pe cale de dispariție",
+    "dispărută, dispărută din sălbăticie, pe cale de dispariție"
+   ],
+   "O specie dispărută nu mai există nicăieri."
+  ],
+  [
+   "De ce nu ajută dacă oprim pescuitul doar după ce a murit ultimul sturion?",
+   "o specie dispărută nu mai revine",
+   [
+    "sturionii se nasc singuri din apă",
+    "alți pești devin sturioni cu timpul",
+    "se pot aduce din bour"
+   ],
+   "Trebuie să ajutăm la timp, cât mai există animale."
+  ],
+  [
+   "Pescarii din Dunăre folosesc plase cu ochiuri mari. De ce ajută asta sturionii?",
+   "peștii tineri scapă și apucă să facă pui",
+   [
+    "plasele mari prind mult mai mulți pești",
+    "peștii mari scapă din plasă",
+    "peștii tineri sunt mai gustoși"
+   ],
+   "Peștii tineri cresc și asigură puii din anii următori."
+  ],
+  [
+   "Un sturion face pui abia la 12 ani. E prins la 8 ani. Ce s-a pierdut?",
+   "toți puii pe care i-ar fi avut",
+   [
+    "doar 8 ani din viața lui",
+    "nimic, pentru că era încă tânăr",
+    "doar caviarul lui"
+   ],
+   "Peștele prins tânăr nu apucă să aibă pui."
+  ],
+  [
+   "De ce dispariția sturionilor a avut mai multe cauze?",
+   "pescuit excesiv și baraje care le-au închis drumul",
+   [
+    "vânătoarea cu permis și prohibiția",
+    "braconajul porumbeilor și tăierea pădurii de pe deal",
+    "lipsa de hrană și plasele cu ochiuri mari"
+   ],
+   "Speciile dispar adesea din mai multe cauze deodată."
+  ],
+  [
+   "Ce legătură este între dodo și șobolani?",
+   "animalele aduse de oameni pot distruge o specie",
+   [
+    "șobolanii au salvat ouăle păsării dodo de marinari",
+    "dodo vâna șobolani",
+    "șobolanii erau sturioni"
+   ],
+   "Șobolanii aduși de marinari i-au mâncat ouăle."
+  ],
+  [
+   "Care dintre aceste fapte este un exemplu de distrugere a habitatului?",
+   "secarea unei bălți",
+   [
+    "perioada de prohibiție",
+    "pescuitul cu permis",
+    "eliberarea puilor de sturioni"
+   ],
+   "Animalele din baltă rămân fără casă și hrană."
+  ],
+  [
+   "Care pereche este corectă?",
+   "bour – stema Moldovei",
+   [
+    "dodo – râul Olt",
+    "zimbru – America de Nord",
+    "castor – Oceanul Indian"
+   ],
+   "Capul de bour apare pe stema Moldovei."
+  ],
+  [
+   "Care pereche este corectă?",
+   "castor – râul Olt, 1998",
+   [
+    "zimbru – Polonia, 1627",
+    "bour – Munții Țarcu",
+    "dodo – Delta Dunării"
+   ],
+   "Castorii au fost lăsați liberi pe Olt în 1998."
+  ],
+  [
+   "Care pereche este corectă?",
+   "porumbel călător – 1914",
+   [
+    "bour – 1998",
+    "castor – 1627",
+    "zimbru – 1914"
+   ],
+   "Ultimul porumbel călător a murit în 1914."
+  ],
+  [
+   "Câți ani au trecut între moartea ultimului bour (1627) și a ultimului porumbel călător (1914)?",
+   "287",
+   [
+    "387",
+    "277",
+    "1287"
+   ],
+   "1914 − 1627 = 287."
+  ],
+  [
+   "Castorii au fost aduși pe Olt în 1998. Câți ani au trecut până în 2026?",
+   "28",
+   [
+    "18",
+    "38",
+    "24"
+   ],
+   "2026 − 1998 = 28."
+  ],
+  [
+   "Ultimul porumbel călător a murit în 1914. Câți ani au trecut până în 2014?",
+   "100",
+   [
+    "10",
+    "90",
+    "110"
+   ],
+   "2014 − 1914 = 100."
+  ],
+  [
+   "Andrei vede un zimbru în Munții Țarcu. Ce este corect să facă?",
+   "să-l privească de departe și să nu-l hrănească",
+   [
+    "să-i dea pâine din mână",
+    "să se apropie încet ca să-l mângâie pe cap",
+    "să-l cheme cu fluierături"
+   ],
+   "Animalul ocrotit trăiește liber și nu trebuie deranjat."
+  ],
+  [
+   "Maria găsește un pui de pasăre rară căzut lângă cuib. Ce e mai bine?",
+   "cere ajutorul unui adult",
+   [
+    "îl duce acasă ca animal de companie",
+    "îl hrănește cu biscuiți",
+    "îl lasă pe drum"
+   ],
+   "Un adult știe cum să-l ajute fără să-i facă rău."
+  ],
+  [
+   "Un turist vrea să rupă o floare de colț pentru amintire. Ce îi spui?",
+   "e monument al naturii, nu are voie",
+   [
+    "poate rupe doar una mică",
+    "poate rupe dacă o pune în apă",
+    "poate rupe dacă are permis de vânătoare"
+   ],
+   "Floarea de colț e ocrotită prin lege."
+  ],
+  [
+   "De ce zimbrul este un exemplu de „poveste cu final fericit”?",
+   "a fost salvat după ce dispăruse din sălbăticie",
+   [
+    "nu a fost niciodată în pericol de dispariție",
+    "a devenit animal de companie",
+    "s-a transformat în bour"
+   ],
+   "Oamenii l-au înmulțit și l-au readus în Carpați."
+  ],
+  [
+   "De ce bourul nu a putut fi salvat ca zimbrul?",
+   "nu mai trăia niciun bour nicăieri",
+   [
+    "era prea mare pentru grădinile zoologice",
+    "nimeni nu știa de el",
+    "trăia doar în ocean"
+   ],
+   "Zimbrul a fost salvat pentru că mai existau câteva zeci de animale."
+  ],
+  [
+   "Care afirmație este greșită?",
+   "zimbrul de azi este bourul de pe stema Moldovei",
+   [
+    "bourul a dispărut în 1627",
+    "zimbrul trăiește azi în Carpați",
+    "bourul era un taur sălbatic"
+   ],
+   "Bourul și zimbrul sunt specii diferite."
+  ],
+  [
+   "Care afirmație despre vânătoare este adevărată?",
+   "nu orice vânătoare este interzisă",
+   [
+    "orice vânătoare este braconaj",
+    "vânătoarea legală se face fără permis",
+    "vânătoarea excesivă ajută speciile"
+   ],
+   "Vânătoarea legală se face cu permis și reguli."
+  ],
+  [
+   "Ce au în comun dodo, bourul și porumbelul călător?",
+   "au dispărut din cauza oamenilor",
+   [
+    "trăiesc toate în Carpați",
+    "sunt toate pești din Dunăre",
+    "au fost toate readuse în natură de oameni"
+   ],
+   "Toate au fost vânate sau distruse de oameni."
+  ],
+  [
+   "Ce au în comun zimbrul și castorul?",
+   "au dispărut de la noi și au fost readuși",
+   [
+    "sunt pești ocrotiți din Dunăre",
+    "au dispărut de tot, nicăieri",
+    "au fost vânați pentru caviar"
+   ],
+   "Oamenii i-au adus din alte locuri și i-au lăsat liberi."
+  ],
+  [
+   "Ce măsură protejează în primul rând peștii care își depun icrele?",
+   "prohibiția de primăvară",
+   [
+    "parcul național Retezat",
+    "Lista Roșie",
+    "interzicerea suvenirurilor"
+   ],
+   "Primăvara, pescuitul e oprit cam două luni."
+  ],
+  [
+   "De ce Delta Dunării și Retezat ajută mai multe specii odată?",
+   "ocrotesc întregul loc de viață",
+   [
+    "au grădini zoologice mari",
+    "au doar câte o specie",
+    "sunt orașe mari"
+   ],
+   "Când e ocrotit habitatul, sunt ocrotite toate viețuitoarele lui."
+  ],
+  [
+   "Ce greșeală face un pescar care păstrează un pește prea mic?",
+   "peștele nu mai apucă să facă pui",
+   [
+    "peștele e prea greu de gătit acasă",
+    "peștele era deja bătrân",
+    "nu face nicio greșeală"
+   ],
+   "Peștii mici trebuie puși înapoi în apă."
+  ],
+  [
+   "Cum ar fi afectată bufnița dacă oamenii ar otrăvi iarba?",
+   "și ea ar suferi, prin lanțul trofic",
+   [
+    "ea nu mănâncă iarbă, deci nu ar păți nimic",
+    "ar avea mai multă hrană",
+    "ar deveni mai puternică"
+   ],
+   "Șoarecii mănâncă iarba, iar bufnița mănâncă șoareci."
+  ],
+  [
+   "Care este ordinea poveștii zimbrului?",
+   "vânat, salvat în grădini zoologice, readus în Carpați",
+   [
+    "readus în Carpați, vânat, salvat",
+    "salvat, vânat, dispărut de tot",
+    "dispărut de tot, readus din bour, vânat"
+   ],
+   "Întâi a fost vânat, apoi înmulțit, apoi eliberat."
+  ],
+  [
+   "Care fapte sunt corecte despre dodo?",
+   "nu zbura, trăia pe o insulă, a dispărut",
+   [
+    "zbura sus, trăia în Carpați, e ocrotit",
+    "era pește, trăia în Dunăre, avea icre",
+    "era taur, apare pe o stemă, a dispărut"
+   ],
+   "Dodo trăia pe o insulă din Oceanul Indian."
+  ],
+  [
+   "Ce trebuie să conțină o lege bună pentru vânătoare?",
+   "luni permise și un număr stabilit de animale",
+   [
+    "vânătoare oricând, fără limită",
+    "vânătoare doar a speciilor ocrotite",
+    "vânătoare fără permis în parcuri"
+   ],
+   "Așa se vânează mai puține animale decât se nasc."
+  ],
+  [
+   "Un sat vrea să sece balta de lângă el ca să facă un teren. Ce specii sunt puse în pericol?",
+   "broaștele, peștii și păsările bălții",
+   [
+    "doar oamenii din sat",
+    "niciuna, pentru că balta e mică și veche",
+    "doar mașinile"
+   ],
+   "Toate viețuitoarele bălții își pierd habitatul."
+  ],
+  [
+   "Care dintre aceste fapte este și braconaj, și pune o specie în pericol?",
+   "vânarea unei capre negre ocrotite",
+   [
+    "fotografierea unei capre negre",
+    "pescuitul cu permis, vara",
+    "plantarea de brazi"
+   ],
+   "Capra neagră e ocrotită prin lege."
+  ],
+  [
+   "De ce un animal ocrotit nu trebuie hrănit de turiști?",
+   "se obișnuiește cu oamenii și cu hrană nepotrivită",
+   [
+    "devine mai sănătos și mai puternic",
+    "învață să citească",
+    "se înmulțește prea repede"
+   ],
+   "Animalele sălbatice trebuie să-și caute singure hrana."
+  ],
+  [
+   "Care exemplu arată poluarea ca o cauză a dispariției speciilor?",
+   "păsări cu penele lipite de petrol",
+   [
+    "zimbri adăpostiți în grădini zoologice",
+    "castori aduși pe Olt",
+    "pui de sturioni lăsați în Dunăre"
+   ],
+   "Poluarea îmbolnăvește viețuitoarele."
+  ],
+  [
+   "Ce s-ar întâmpla dacă nu ar exista prohibiție la pescuit?",
+   "ar ieși mai puțini pui de pește",
+   [
+    "ar fi mult mai mulți pești în râuri",
+    "peștii ar trăi mai mult",
+    "nu s-ar schimba nimic"
+   ],
+   "Peștii ar fi prinși înainte să-și depună icrele."
+  ],
+  [
+   "Care cauză a dispariției speciilor NU ține de vânătoare sau pescuit?",
+   "distrugerea habitatului",
+   [
+    "braconajul",
+    "plasele cu ochiuri mici",
+    "vânătoarea excesivă"
+   ],
+   "Tăierea pădurilor sau barajele distrug locul de viață."
+  ],
+  [
+   "Un elev spune: „Dinozaurii au dispărut, deci nu contează dacă dispar specii”. Ce îi răspunzi?",
+   "dinozaurii au dispărut fără oameni; azi e vina noastră",
+   [
+    "are dreptate, nu contează",
+    "dinozaurii vor reveni",
+    "speciile dispar doar iarna"
+   ],
+   "Acum oamenii pun speciile în pericol, dar le pot și salva."
+  ],
+  [
+   "Ce dovedește povestea castorului?",
+   "o specie dispărută dintr-o țară poate fi readusă",
+   [
+    "o specie dispărută de tot poate reveni",
+    "castorul a fost mereu pe Olt",
+    "castorul s-a transformat în zimbru"
+   ],
+   "Castorii au fost aduși din alte țări unde mai trăiau."
+  ],
+  [
+   "Pentru o specie pe cale de dispariție, ce ajută cel mai mult?",
+   "ocrotirea ei și a habitatului",
+   [
+    "vânarea ultimelor animale",
+    "mutarea ei într-un apartament",
+    "vinderea puilor la piață"
+   ],
+   "Legile și ariile protejate ajută specia să se înmulțească."
+  ],
+  [
+   "Ce ar trebui să scrie pe un afiș despre sturioni?",
+   "nu pescuim în timpul prohibiției",
+   [
+    "pescuim cu plase cât mai dese",
+    "cumpărăm mult caviar de la piață",
+    "construim mai multe baraje"
+   ],
+   "Respectarea prohibiției ajută sturionii."
+  ],
+  [
+   "Din 100 de pești dintr-un lac, 10 sunt tineri și puși înapoi. Câți pești ia pescarul?",
+   "90",
+   [
+    "10",
+    "100",
+    "110"
+   ],
+   "100 − 10 = 90 de pești."
+  ],
+  [
+   "O turmă de zimbri are 40 de animale. Se nasc 6 pui, iar 2 zimbri bătrâni mor. Câți sunt acum?",
+   "44",
+   [
+    "48",
+    "46",
+    "36"
+   ],
+   "40 + 6 = 46, apoi 46 − 2 = 44."
+  ],
+  [
+   "În ce caz numărul unei specii crește?",
+   "se nasc mai multe animale decât mor sau sunt vânate",
+   [
+    "se vânează mai multe decât se nasc",
+    "se taie pădurea în care trăiesc",
+    "se pescuiesc puii tineri"
+   ],
+   "Ocrotirea face ca puii să fie mai mulți decât pierderile."
+  ],
+  [
+   "Ce exemplu din lecție arată că și pescuitul poate fi excesiv, ca vânătoarea?",
+   "sturionii din Dunăre",
+   [
+    "zimbrii din Țarcu",
+    "bourul din Polonia",
+    "floarea de colț"
+   ],
+   "Sturionii au fost pescuiți prea mult pentru caviar."
+  ]
+ ]
+}

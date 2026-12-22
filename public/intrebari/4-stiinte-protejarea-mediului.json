@@ -1,0 +1,1683 @@
+{
+ "id": "4-stiinte-protejarea-mediului",
+ "titlu": "Protejăm mediul: economisim resursele, colectăm selectiv deșeurile",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce înseamnă mediul?",
+   "aerul, apa, solul și viețuitoarele",
+   [
+    "doar casele, străzile și mașinile orașului",
+    "numai plantele din grădina bunicii",
+    "doar curtea școlii"
+   ],
+   "Mediul cuprinde tot ce ne înconjoară în natură."
+  ],
+  [
+   "În ce container galben punem de obicei deșeurile?",
+   "plastic și metal",
+   [
+    "hârtie și carton",
+    "sticlă",
+    "resturi de mâncare"
+   ],
+   "În România, galbenul este de obicei pentru plastic și metal.",
+   "🟡"
+  ],
+  [
+   "În ce container albastru punem de obicei deșeurile?",
+   "hârtie și carton",
+   [
+    "plastic și metal",
+    "sticlă",
+    "coji de fructe"
+   ],
+   "Albastrul este de obicei pentru hârtie și carton.",
+   "🔵"
+  ],
+  [
+   "În ce container verde punem de obicei deșeurile?",
+   "sticlă",
+   [
+    "hârtie",
+    "plastic",
+    "coji de legume"
+   ],
+   "Verdele este de obicei pentru borcane și sticle.",
+   "🟢"
+  ],
+  [
+   "În ce container maro punem de obicei deșeurile?",
+   "biodeșeuri",
+   [
+    "baterii",
+    "sticlă",
+    "ziare"
+   ],
+   "Maro este pentru resturi de mâncare și de plante.",
+   "🟤"
+  ],
+  [
+   "Unde arunci un ziar vechi?",
+   "la albastru",
+   [
+    "la verde",
+    "la maro",
+    "la galben"
+   ],
+   "Ziarul este hârtie.",
+   "📰"
+  ],
+  [
+   "Unde arunci o sticlă goală de plastic?",
+   "la galben",
+   [
+    "la albastru",
+    "la verde",
+    "la maro"
+   ],
+   "Plasticul merge de obicei la galben.",
+   "🧴"
+  ],
+  [
+   "Unde arunci un borcan gol de dulceață?",
+   "la verde",
+   [
+    "la galben",
+    "la albastru",
+    "la maro"
+   ],
+   "Borcanul este din sticlă.",
+   "🫙"
+  ],
+  [
+   "Unde arunci o coajă de banană?",
+   "la maro",
+   [
+    "la galben",
+    "la verde",
+    "la albastru"
+   ],
+   "Coaja de banană este biodeșeu.",
+   "🍌"
+  ],
+  [
+   "Unde arunci o doză goală de suc?",
+   "la galben",
+   [
+    "la verde",
+    "la albastru",
+    "la maro"
+   ],
+   "Doza este din metal.",
+   "🥫"
+  ],
+  [
+   "Unde arunci o cutie de carton curată?",
+   "la albastru",
+   [
+    "la verde",
+    "la maro",
+    "la galben"
+   ],
+   "Cartonul merge cu hârtia.",
+   "📦"
+  ],
+  [
+   "Cum se numește tot ce aruncăm?",
+   "deșeu",
+   [
+    "resursă",
+    "materie primă",
+    "compost"
+   ],
+   "Ce aruncăm se numește deșeu.",
+   "🗑️"
+  ],
+  [
+   "Cum se numește strângerea deșeurilor separat, pe materiale?",
+   "colectare selectivă",
+   [
+    "colectare amestecată",
+    "ardere a deșeurilor",
+    "îngropare"
+   ],
+   "Fiecare material merge în containerul lui.",
+   "♻️"
+  ],
+  [
+   "Ce facem cu robinetul cât ne spălăm pe dinți?",
+   "îl închidem",
+   [
+    "îl lăsăm deschis",
+    "îl dăm mai tare",
+    "îl lăsăm să picure"
+   ],
+   "Așa economisim apa.",
+   "🚰"
+  ],
+  [
+   "Ce facem cu lumina când ieșim din cameră?",
+   "o stingem",
+   [
+    "o lăsăm aprinsă",
+    "o facem mai puternică",
+    "aprindem și alta"
+   ],
+   "Așa economisim curentul electric.",
+   "💡"
+  ],
+  [
+   "Din ce se face hârtia?",
+   "din lemnul copacilor",
+   [
+    "din nisipul de pe malul mării",
+    "din petrol",
+    "din lână de oaie"
+   ],
+   "Hârtia se face din lemn.",
+   "🌳"
+  ],
+  [
+   "Pe câte fețe ale foii scriem ca să economisim hârtia?",
+   "pe ambele",
+   [
+    "doar pe una",
+    "pe niciuna",
+    "doar pe margini"
+   ],
+   "Scriind pe ambele fețe, folosim mai puține foi.",
+   "📄"
+  ],
+  [
+   "Ce bec consumă mai puțin curent?",
+   "becul LED",
+   [
+    "becul cu filament",
+    "becul vechi",
+    "becul care se încălzește tare"
+   ],
+   "Becul LED dă aceeași lumină cu mai puțin curent."
+  ],
+  [
+   "Ce semn are o pubelă tăiată cu un X?",
+   "nu mă arunca la gunoi",
+   [
+    "aruncă-mă la containerul verde",
+    "sunt din hârtie",
+    "sunt bun de mâncat"
+   ],
+   "Pe baterii și aparate, semnul spune să nu le arunci la gunoi."
+  ],
+  [
+   "Unde duci bateriile consumate?",
+   "la punctul de colectare",
+   [
+    "la containerul galben",
+    "la containerul maro",
+    "la coșul de gunoi din clasă"
+   ],
+   "Bateriile pot polua, de aceea au cutii speciale.",
+   "🔋"
+  ],
+  [
+   "Ce înseamnă să reducem?",
+   "să folosim mai puțin",
+   [
+    "să aruncăm mai mult",
+    "să cumpărăm mereu ceva nou",
+    "să ardem gunoiul"
+   ],
+   "Reducem când nu luăm ce nu ne trebuie."
+  ],
+  [
+   "Ce înseamnă să refolosim?",
+   "să dăm unui lucru altă folosire",
+   [
+    "să îl aruncăm imediat",
+    "să îl ardem în curte, cu frunzele",
+    "să îl îngropăm în grădină"
+   ],
+   "Borcanul gol poate deveni suport de creioane."
+  ],
+  [
+   "Ce resursă naturală se reface prin ploaie?",
+   "apa",
+   [
+    "petrolul",
+    "cărbunele",
+    "gazele"
+   ],
+   "Apa se întoarce prin ploaie.",
+   "🌧️"
+  ],
+  [
+   "Care resursă se termină și nu se reface cât trăim noi?",
+   "petrolul",
+   [
+    "apa de ploaie",
+    "lumina Soarelui",
+    "vântul"
+   ],
+   "Petrolul s-a format în milioane de ani."
+  ],
+  [
+   "Ce face curent din lumina Soarelui?",
+   "panoul solar",
+   [
+    "turbina eoliană",
+    "hidrocentrala",
+    "becul LED"
+   ],
+   "Panourile solare folosesc lumina Soarelui.",
+   "☀️"
+  ],
+  [
+   "Ce face curent din vânt?",
+   "turbina eoliană",
+   [
+    "panoul solar",
+    "hidrocentrala",
+    "bateria"
+   ],
+   "Turbinele eoliene sunt puse în mișcare de vânt.",
+   "🌬️"
+  ],
+  [
+   "Ce face curent din apa care curge?",
+   "hidrocentrala",
+   [
+    "turbina eoliană",
+    "panoul solar",
+    "centrala pe cărbune"
+   ],
+   "Hidrocentrala folosește apa care curge.",
+   "💧"
+  ],
+  [
+   "Cea mai mare parte a apei de pe Pământ este ___.",
+   "sărată",
+   [
+    "dulce",
+    "de băut",
+    "înghețată în frigider"
+   ],
+   "Apa mărilor și oceanelor este sărată.",
+   "🌊"
+  ],
+  [
+   "Ce faci dacă un robinet picură?",
+   "îi spun unui adult",
+   [
+    "îl las așa",
+    "îl deschid mai tare",
+    "pun un pahar și plec"
+   ],
+   "Un adult poate repara robinetul."
+  ],
+  [
+   "Pe drumuri scurte, cum mergem ca să protejăm aerul?",
+   "pe jos sau cu bicicleta",
+   [
+    "cu mașina",
+    "cu taxiul",
+    "cu motocicleta"
+   ],
+   "Așa e mai puțin fum, iar aerul e mai curat.",
+   "🚲"
+  ],
+  [
+   "Ce zi se sărbătorește pe 22 aprilie?",
+   "Ziua Pământului",
+   [
+    "Ziua Copilului",
+    "Ziua Mamei",
+    "Ziua Școlii"
+   ],
+   "Este o zi bună pentru plantat copaci și strâns gunoaie.",
+   "🌍"
+  ],
+  [
+   "Ce facem cu ambalajul de iaurt înainte să-l reciclăm?",
+   "îl golim",
+   [
+    "îl umplem cu apă",
+    "îl lăsăm plin",
+    "îl rupem în bucăți"
+   ],
+   "Ambalajul murdar strică hârtia curată din jur."
+  ],
+  [
+   "Ce devin cojile și frunzele puse la compost?",
+   "îngrășământ",
+   [
+    "plastic",
+    "hârtie",
+    "sticlă"
+   ],
+   "Compostul hrănește solul din grădină.",
+   "🍂"
+  ],
+  [
+   "Sticla se poate recicla de nenumărate ori.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sticla se topește și se refolosește iar și iar."
+  ],
+  [
+   "Hârtia se poate recicla la nesfârșit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fibrele ei se scurtează; se reciclează doar de câteva ori."
+  ],
+  [
+   "O oglindă spartă merge la containerul verde.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Oglinzile au altă compoziție și merg la amestecate."
+  ],
+  [
+   "Ce facem cu sticlele cu sigla SGR?",
+   "le ducem înapoi la magazin",
+   [
+    "le aruncăm la containerul maro",
+    "le ardem",
+    "le îngropăm"
+   ],
+   "Primim garanția înapoi, 50 de bani pe fiecare."
+  ],
+  [
+   "Câți bani primim garanție pe o sticlă SGR?",
+   "50 de bani",
+   [
+    "5 lei",
+    "10 bani",
+    "1 leu"
+   ],
+   "Garanția este de 50 de bani pe fiecare ambalaj."
+  ],
+  [
+   "Ce clasă energetică arată consumul cel mai mic?",
+   "A",
+   [
+    "G",
+    "D",
+    "F"
+   ],
+   "Clasa A, verde, înseamnă consum mic."
+  ],
+  [
+   "Ce culoare are clasa A pe eticheta energetică?",
+   "verde",
+   [
+    "roșu",
+    "galben",
+    "negru"
+   ],
+   "Verdele arată consum mic."
+  ],
+  [
+   "Ce facem cu încărcătorul după ce telefonul s-a încărcat?",
+   "îl scoatem din priză",
+   [
+    "îl lăsăm în priză",
+    "îl punem în apă",
+    "îl acoperim cu o pătură"
+   ],
+   "Încărcătorul consumă curent și când nu e folosit.",
+   "🔌"
+  ],
+  [
+   "Unde merg șervețelele folosite?",
+   "la amestecate",
+   [
+    "la albastru",
+    "la galben",
+    "la verde"
+   ],
+   "Șervețelele folosite nu se mai pot recicla."
+  ],
+  [
+   "Ce putem planta ca să curățăm aerul?",
+   "copaci",
+   [
+    "flori de plastic",
+    "stâlpi",
+    "garduri"
+   ],
+   "Copacii curăță aerul și țin solul pe loc.",
+   "🌱"
+  ],
+  [
+   "Ce iei la școală ca să nu cumperi zilnic o sticlă nouă?",
+   "un bidon propriu",
+   [
+    "o sticlă nouă zilnic",
+    "un pahar de plastic de unică folosință",
+    "o doză"
+   ],
+   "Așa reduci deșeurile."
+  ],
+  [
+   "Ce devine o doză reciclată?",
+   "o doză nouă",
+   [
+    "o coajă de măr",
+    "o foaie de hârtie",
+    "un borcan de sticlă"
+   ],
+   "Metalul se topește și se refolosește."
+  ],
+  [
+   "Ce faci cu o jucărie stricată, ca să nu devină deșeu?",
+   "o repar cu un adult",
+   [
+    "o arunc imediat",
+    "o ard",
+    "o îngrop"
+   ],
+   "Un lucru reparat nu devine deșeu.",
+   "🧸"
+  ],
+  [
+   "Cum se numesc resturile de mâncare și de plante?",
+   "biodeșeuri",
+   [
+    "deșeuri metalice",
+    "deșeuri de sticlă",
+    "deșeuri electrice"
+   ],
+   "Ele merg de obicei la containerul maro."
+  ],
+  [
+   "Fumul mașinilor murdărește ___.",
+   "aerul",
+   [
+    "lumina Soarelui",
+    "vântul de munte",
+    "zăpada de pe vârf"
+   ],
+   "Fumul poluează aerul.",
+   "🚗"
+  ],
+  [
+   "Ce resursă ne dă lemnul?",
+   "pădurea",
+   [
+    "marea",
+    "nisipul",
+    "petrolul"
+   ],
+   "Lemnul vine din copacii pădurii."
+  ],
+  [
+   "Cum se numește tot ce luăm din natură ca să trăim?",
+   "resursă naturală",
+   [
+    "deșeu",
+    "ambalaj",
+    "compost"
+   ],
+   "Apa, lemnul, solul sunt resurse naturale."
+  ],
+  [
+   "Ce facem cu sticlele de plastic, ca să ocupe mai puțin loc?",
+   "le turtim",
+   [
+    "le umflăm",
+    "le umplem cu nisip",
+    "le tăiem în zeci de bucăți"
+   ],
+   "Sticla turtită ocupă mai puțin loc în container."
+  ],
+  [
+   "Cum se numește foaia folosită pe o față, pe care o refolosim?",
+   "ciornă",
+   [
+    "caiet nou",
+    "carte",
+    "felicitare"
+   ],
+   "Folosim foile scrise pe o față drept ciorne."
+  ],
+  [
+   "Ce culoare are de obicei containerul pentru deșeuri amestecate?",
+   "negru sau gri",
+   [
+    "verde",
+    "albastru",
+    "maro"
+   ],
+   "Acolo merg deșeurile care nu se pot recicla."
+  ],
+  [
+   "Cartea citită o putem dărui bibliotecii clasei.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa o refolosim."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce trebuie păstrată apa dulce?",
+   "este foarte puțină",
+   [
+    "este foarte multă",
+    "nu se poate bea niciodată",
+    "se găsește doar în mări"
+   ],
+   "Cea mai mare parte a apei de pe Pământ e sărată."
+  ],
+  [
+   "Care este drumul corect al apei până la robinet?",
+   "râu, stația de tratare, țevi, robinet",
+   [
+    "robinet, râu, stația de epurare, mare",
+    "canalizare, robinet, râu, mare",
+    "mare, robinet, stația de tratare"
+   ],
+   "Apa e luată din râu, curățată și pompată până acasă."
+  ],
+  [
+   "Unde ajunge apa folosită, înainte să se întoarcă în râu?",
+   "la stația de epurare",
+   [
+    "direct în robinet, nefolosită",
+    "în containerul verde",
+    "în frigider"
+   ],
+   "Stația de epurare o curăță din nou."
+  ],
+  [
+   "De ce fiecare litru de apă economisit contează de două ori?",
+   "economisim și apa, și energia folosită pentru ea",
+   [
+    "apa costă de două ori mai mult în zilele de iarnă",
+    "apa se dublează în țevi",
+    "pentru că bem doi litri pe zi"
+   ],
+   "Curățarea și pomparea apei cer energie."
+  ],
+  [
+   "Ce faci cu apa rămasă după ce speli fructele într-un vas?",
+   "ud florile cu ea",
+   [
+    "o arunc imediat în chiuvetă",
+    "o pun în frigider",
+    "o beau"
+   ],
+   "Așa refolosim apa."
+  ],
+  [
+   "De ce becul vechi, cu filament, risipește curent?",
+   "transformă mult curent în căldură",
+   [
+    "dă prea multă lumină verde în cameră",
+    "nu se aprinde niciodată",
+    "nu are nevoie de curent"
+   ],
+   "Becul LED dă aceeași lumină cu mai puțin curent."
+  ],
+  [
+   "Ce înseamnă clasa G, roșie, pe eticheta energetică?",
+   "consum mare",
+   [
+    "consum foarte mic",
+    "aparat gratuit",
+    "aparat de grădină"
+   ],
+   "Roșul arată un aparat care consumă mult curent."
+  ],
+  [
+   "De ce economisirea curentului ajută aerul?",
+   "o parte din curent se face arzând cărbune și gaze",
+   [
+    "curentul se face doar din vântul care bate",
+    "curentul nu are nicio legătură cu fumul de pe coșuri",
+    "becurile curăță aerul"
+   ],
+   "Mai puțin curent înseamnă mai puțin combustibil ars."
+  ],
+  [
+   "Care dintre acestea NU este o resursă care se termină?",
+   "lumina Soarelui",
+   [
+    "cărbunele",
+    "petrolul",
+    "gazele"
+   ],
+   "Lumina Soarelui nu se termină."
+  ],
+  [
+   "De ce cărbunele, petrolul și gazele nu se refac cât trăim noi?",
+   "s-au format în milioane de ani",
+   [
+    "se refac în fiecare primăvară",
+    "se fac din ploaie",
+    "cresc ca pădurile în câțiva ani"
+   ],
+   "De aceea trebuie folosite cu grijă."
+  ],
+  [
+   "Pădurea se reface dacă plantăm, dar un copac are nevoie de ___.",
+   "zeci de ani",
+   [
+    "câteva zile",
+    "o singură săptămână",
+    "o oră"
+   ],
+   "Copacii cresc încet."
+  ],
+  [
+   "În ce container pui un flacon gol de șampon?",
+   "galben",
+   [
+    "albastru",
+    "verde",
+    "maro"
+   ],
+   "Flaconul este din plastic."
+  ],
+  [
+   "Ioana are o baterie consumată. Unde o duce?",
+   "la punctul de colectare pentru baterii",
+   [
+    "la containerul galben, cu metalul",
+    "la containerul maro",
+    "la deșeurile amestecate din bucătărie"
+   ],
+   "Bateria are substanțe care pot polua."
+  ],
+  [
+   "Care este ordinea bună a celor trei pași?",
+   "reducem, refolosim, reciclăm",
+   [
+    "reciclăm, reducem, refolosim",
+    "refolosim, reciclăm, reducem",
+    "reciclăm, refolosim, reducem"
+   ],
+   "Reciclarea este ultimul pas."
+  ],
+  [
+   "De ce reciclarea este ultimul pas, nu primul?",
+   "cere și ea transport, apă și energie",
+   [
+    "este interzisă în România",
+    "nu ajută deloc mediul nostru",
+    "se face doar o dată pe an, vara"
+   ],
+   "Mai bine nu facem deșeul deloc."
+  ],
+  [
+   "Care este un exemplu de reducere?",
+   "iau sandvișul într-o cutie, nu în folie nouă",
+   [
+    "arunc folia la galben în fiecare zi",
+    "cumpăr zilnic o sticlă nouă de apă",
+    "iau mereu pungi noi de la magazin"
+   ],
+   "Reducem când nu folosim ce nu ne trebuie."
+  ],
+  [
+   "Care este un exemplu de refolosire?",
+   "borcanul gol devine suport de creioane",
+   [
+    "borcanul e dus la containerul verde",
+    "borcanul e spart și aruncat",
+    "borcanul e topit la fabrică de sticlă"
+   ],
+   "Refolosim când dăm unui lucru altă folosire."
+  ],
+  [
+   "Care este un exemplu de reciclare?",
+   "doza ajunge la fabrică și devine doză nouă",
+   [
+    "haina mică o primește un copil mai mic",
+    "borcanul devine suport de creioane",
+    "iau apă în bidonul meu"
+   ],
+   "Reciclarea transformă materialul în obiect nou."
+  ],
+  [
+   "Ce înseamnă materie primă?",
+   "materialul din care se fac obiecte noi",
+   [
+    "gunoiul care se arde în curte",
+    "primul lucru cumpărat dintr-un magazin",
+    "un deșeu care nu se poate folosi"
+   ],
+   "Deșeurile colectate selectiv devin materie primă."
+  ],
+  [
+   "De ce citim eticheta de pe container?",
+   "culorile și regulile pot varia local",
+   [
+    "eticheta spune cât costă gunoiul",
+    "ca să vedem cine a fabricat containerul",
+    "nu e nevoie să o citim"
+   ],
+   "În unele localități regulile sunt altfel."
+  ],
+  [
+   "Ce merge la containerul verde?",
+   "borcanele și sticlele",
+   [
+    "oglinzile și geamurile",
+    "cănile de ceramică",
+    "becurile și bateriile"
+   ],
+   "Oglinzile și ceramica au altă compoziție."
+  ],
+  [
+   "Unde merge o cană de ceramică spartă?",
+   "la deșeurile amestecate",
+   [
+    "la containerul verde",
+    "la containerul albastru",
+    "la containerul galben"
+   ],
+   "Ceramica strică sticla nouă la topire."
+  ],
+  [
+   "De ce nu punem un iaurt neterminat la reciclat?",
+   "murdărește materialele curate din jur",
+   [
+    "se transformă în sticlă",
+    "face containerul mult mai greu de golit",
+    "e interzis să mănânci iaurt"
+   ],
+   "Golim ambalajele și le clătim scurt."
+  ],
+  [
+   "Ce faci cu hârtia unsuroasă de la pizza?",
+   "o pun la amestecate",
+   [
+    "o pun la albastru",
+    "o pun la verde",
+    "o pun la galben"
+   ],
+   "Hârtia murdară de grăsime nu se mai poate recicla."
+  ],
+  [
+   "Ce semn vezi pe baterii, telefoane și jucării cu baterii?",
+   "pubela tăiată cu un X",
+   [
+    "o frunză verde",
+    "un triunghi galben",
+    "sigla SGR"
+   ],
+   "Semnul spune: nu mă arunca la gunoi!"
+  ],
+  [
+   "Unde pot fi duse aparatele electrice stricate?",
+   "la centrele de colectare",
+   [
+    "în containerul albastru",
+    "în containerul maro",
+    "în râu"
+   ],
+   "Au substanțe care poluează, dar și metale care se refolosesc."
+  ],
+  [
+   "De ce bateriile nu merg la galben, deși au metal?",
+   "au substanțe care pot polua",
+   [
+    "sunt prea ușoare pentru containere",
+    "sunt din hârtie",
+    "se strică în ploaie"
+   ],
+   "De aceea au puncte speciale de colectare."
+  ],
+  [
+   "Pe drumuri lungi, cum călătorim ca să poluăm mai puțin?",
+   "cu autobuzul sau cu trenul",
+   [
+    "fiecare cu mașina lui",
+    "cu avionul pe orice drum",
+    "cu motocicleta"
+   ],
+   "Mai mulți oameni într-un vehicul înseamnă mai puțin fum."
+  ],
+  [
+   "Ce faci ca să folosești mai puțină hârtie?",
+   "scriu pe ambele fețe ale foii",
+   [
+    "rup foi din caiet degeaba, pentru avioane",
+    "scriu doar pe o față",
+    "arunc caietul neterminat"
+   ],
+   "Mai puțină hârtie înseamnă mai puțini copaci tăiați."
+  ],
+  [
+   "Ce facem cu un caiet neterminat de anul trecut?",
+   "îl folosim mai departe",
+   [
+    "îl aruncăm la maro",
+    "îl ardem",
+    "îl ducem la verde"
+   ],
+   "Așa economisim hârtia."
+  ],
+  [
+   "De ce mergem pe jos sau cu bicicleta pe drumuri scurte?",
+   "ca să fie mai puțin fum",
+   [
+    "ca să ajungem mai târziu",
+    "ca să obosim degeaba",
+    "ca să consumăm mai mult"
+   ],
+   "Aerul rămâne mai curat."
+  ],
+  [
+   "Ce ajută copacii plantați?",
+   "curăță aerul și țin solul pe loc",
+   [
+    "fac mai mult fum în oraș",
+    "strică solul de pe deal",
+    "opresc ploaia pentru totdeauna peste sat"
+   ],
+   "Plantarea copacilor protejează mediul."
+  ],
+  [
+   "Ce se întâmplă cu hârtia la fiecare reciclare?",
+   "fibrele ei se scurtează",
+   [
+    "devine sticlă",
+    "se face mai groasă",
+    "se transformă în metal"
+   ],
+   "De aceea se reciclează doar de câteva ori."
+  ],
+  [
+   "Care material se poate recicla de nenumărate ori?",
+   "metalul",
+   [
+    "hârtia",
+    "șervețelele folosite",
+    "ceramica"
+   ],
+   "Metalul se topește și se refolosește iar și iar."
+  ],
+  [
+   "Ce nu se mai poate recicla?",
+   "șervețelele folosite",
+   [
+    "ziarele curate",
+    "dozele de suc",
+    "borcanele goale"
+   ],
+   "Ele merg la deșeurile amestecate."
+  ],
+  [
+   "În unele localități toate deșeurile reciclabile se strâng într-un singur sac. Ce facem?",
+   "respectăm regula locală",
+   [
+    "le sortăm oricum pe culori",
+    "le aruncăm la amestecate",
+    "le ardem în curte"
+   ],
+   "Regulile nu sunt peste tot la fel."
+  ],
+  [
+   "Care gest economisește curent la frigider?",
+   "nu țin ușa deschisă",
+   [
+    "țin ușa deschisă mult",
+    "pun mâncare fierbinte în el",
+    "îl las deschis noaptea"
+   ],
+   "Frigiderul deschis consumă mai mult curent."
+  ],
+  [
+   "Care obicei economisește apa?",
+   "un duș scurt",
+   [
+    "o baie zilnică plină ochi",
+    "robinetul deschis la periaj",
+    "spălatul fructelor sub jet continuu"
+   ],
+   "Dușul scurt folosește mai puțină apă."
+  ],
+  [
+   "Ce face colectarea selectivă pentru natură?",
+   "se ia mai puțin din natură",
+   [
+    "se taie mai mulți copaci",
+    "se folosește mai mult petrol",
+    "se aruncă mai mult gunoi"
+   ],
+   "Deșeurile devin materie primă."
+  ],
+  [
+   "Hainele care ți-au rămas mici le poate primi un copil mai mic. Ce pas este acesta?",
+   "refolosire",
+   [
+    "reciclare",
+    "ardere",
+    "reducere a hârtiei"
+   ],
+   "Haina are o nouă folosire."
+  ],
+  [
+   "Ce poate face oricine pentru mediu?",
+   "ia mai puțin din natură și aruncă mai puțin",
+   [
+    "construiește o fabrică nouă",
+    "taie copaci pentru hârtie",
+    "cumpără tot mai multe lucruri noi, de toate felurile"
+   ],
+   "Economisim resursele și sortăm deșeurile."
+  ],
+  [
+   "Care dintre acestea poluează solul?",
+   "gunoaiele aruncate pe jos",
+   [
+    "copacii plantați în parc",
+    "compostul din grădina bunicilor",
+    "apa de ploaie curată"
+   ],
+   "Gunoaiele aruncate strică solul."
+  ],
+  [
+   "Ce faci cu un cuptor vechi care nu mai merge?",
+   "îl duc la un centru de colectare",
+   [
+    "îl arunc la containerul albastru",
+    "îl las în pădure",
+    "îl pun la containerul maro"
+   ],
+   "Aparatele electrice stricate se duc la colectare."
+  ],
+  [
+   "Care este cel mai bun deșeu?",
+   "cel pe care nu-l facem deloc",
+   [
+    "cel aruncat la containerul galben",
+    "cel aruncat la amestecate",
+    "cel ars în curte"
+   ],
+   "Reducerea este primul pas."
+  ],
+  [
+   "Ce aparat cumperi ca să consumi puțin curent?",
+   "unul din clasa A",
+   [
+    "unul din clasa G",
+    "unul fără etichetă",
+    "unul cu eticheta roșie"
+   ],
+   "Clasa A înseamnă consum mic."
+  ],
+  [
+   "Care sursă de curent poluează aerul?",
+   "arderea cărbunelui",
+   [
+    "panourile solare",
+    "turbinele eoliene",
+    "hidrocentralele"
+   ],
+   "Cărbunele ars face fum."
+  ],
+  [
+   "Ce facem cu cartonul unei cutii, ca să ocupe mai puțin loc?",
+   "îl turtim",
+   [
+    "îl umplem cu jucării",
+    "îl udăm bine",
+    "îl punem în pungă de plastic"
+   ],
+   "Cutiile turtite încap mai multe în container."
+  ],
+  [
+   "Ce înseamnă un jurnal verde?",
+   "notezi zilnic ce ai făcut pentru mediu",
+   [
+    "notezi ce mâncare ai cumpărat",
+    "notezi ce culori îți plac",
+    "notezi toate notele primite la școală"
+   ],
+   "Așa urmărești obiceiurile tale bune."
+  ],
+  [
+   "Ce facem cu cioburile unui geam spart?",
+   "le strânge un adult",
+   [
+    "le pun în buzunar",
+    "le arunc la verde singur",
+    "le las pe jos"
+   ],
+   "Cioburile taie și merg la amestecate."
+  ],
+  [
+   "Ce poți face la Ziua Pământului cu clasa?",
+   "strângem gunoaiele din parc",
+   [
+    "aprindem focul în pădure",
+    "rupem flori din parc",
+    "aruncăm hârtii pe jos"
+   ],
+   "Acțiunile comune ajută mult mediul."
+  ],
+  [
+   "Care resursă se reface doar cu răbdare, dacă o plantăm?",
+   "pădurea",
+   [
+    "petrolul",
+    "cărbunele",
+    "gazele"
+   ],
+   "Un copac are nevoie de zeci de ani să crească."
+  ],
+  [
+   "Cum economisești apa când te săpunești pe mâini?",
+   "închid robinetul",
+   [
+    "las robinetul curgând",
+    "dau drumul și la duș",
+    "umplu cada"
+   ],
+   "Robinetul se deschide doar la clătit."
+  ],
+  [
+   "Care dintre acestea este o resursă naturală?",
+   "lemnul pădurilor",
+   [
+    "o sticlă de plastic",
+    "o doză goală",
+    "un caiet scris"
+   ],
+   "Lemnul îl luăm direct din natură."
+  ],
+  [
+   "Ce se face cu deșeurile colectate selectiv la fabrică?",
+   "devin obiecte noi",
+   [
+    "sunt arse pe loc",
+    "sunt aruncate în râu",
+    "sunt îngropate în pădure"
+   ],
+   "Deșeurile sortate devin materie primă."
+  ],
+  [
+   "Din ce se fac metalele?",
+   "din minereuri",
+   [
+    "din lemn",
+    "din apă de ploaie",
+    "din frunze"
+   ],
+   "Minereurile sunt resurse naturale."
+  ],
+  [
+   "Ce aparat lași oprit dacă nu îl folosești?",
+   "televizorul",
+   [
+    "frigiderul plin de mâncare",
+    "centrala care încălzește casa iarna",
+    "ceasul de pe perete"
+   ],
+   "Aparatele oprite nu consumă curent degeaba."
+  ]
+ ],
+ "greu": [
+  [
+   "O școală are 400 de elevi. Fiecare economisește 2 litri de apă pe zi. Câți litri economisește școala într-o zi?",
+   "800",
+   [
+    "400",
+    "200",
+    "402"
+   ],
+   "400 × 2 = 800 de litri."
+  ],
+  [
+   "Școala economisește 800 de litri pe zi. Câți litri economisește în 5 zile de școală?",
+   "4000",
+   [
+    "800",
+    "805",
+    "400"
+   ],
+   "800 × 5 = 4000 de litri."
+  ],
+  [
+   "O clasă de 25 de elevi economisește câte 3 litri de apă pe zi fiecare. Câți litri economisește clasa într-o zi?",
+   "75",
+   [
+    "28",
+    "50",
+    "125"
+   ],
+   "25 × 3 = 75 de litri."
+  ],
+  [
+   "O familie de 4 persoane închide robinetul la periaj și economisește câte 5 litri fiecare, pe zi. Câți litri pe zi?",
+   "20",
+   [
+    "9",
+    "15",
+    "45"
+   ],
+   "4 × 5 = 20 de litri."
+  ],
+  [
+   "Un robinet picură și pierde 10 litri pe zi. Câți litri pierde într-o săptămână?",
+   "70",
+   [
+    "17",
+    "60",
+    "100"
+   ],
+   "10 × 7 = 70 de litri."
+  ],
+  [
+   "Mihai duce la magazin 6 sticle SGR. Câți bani primește, dacă pe fiecare primește 50 de bani?",
+   "3 lei",
+   [
+    "6 lei",
+    "56 de bani",
+    "30 de bani"
+   ],
+   "6 × 50 = 300 de bani, adică 3 lei."
+  ],
+  [
+   "Ana primește 2 lei garanție pe sticle SGR. Câte sticle a dus, la 50 de bani bucata?",
+   "4",
+   [
+    "2",
+    "5",
+    "10"
+   ],
+   "2 lei = 200 de bani; 200 : 50 = 4."
+  ],
+  [
+   "Ioana sortează: flacon de șampon, ziar, borcan, coajă de banană. Câte merg la containerul galben?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Doar flaconul de plastic merge la galben."
+  ],
+  [
+   "Ioana are 5 deșeuri: flacon, ziar, borcan, coajă de banană și o baterie. Câte NU merg în containerele colorate de pe stradă?",
+   "1",
+   [
+    "0",
+    "2",
+    "5"
+   ],
+   "Bateria se duce la punctul de colectare."
+  ],
+  [
+   "De ce bateria a fost „capcana” la sortarea din bucătăria Ioanei?",
+   "pare metal, dar are substanțe care poluează",
+   [
+    "pare plastic, dar e din hârtie",
+    "e biodeșeu și merge la containerul maro",
+    "e din sticlă și merge la verde"
+   ],
+   "Bateriile merg la punctele de colectare."
+  ],
+  [
+   "Care șir are deșeurile puse corect?",
+   "ziar – albastru, doză – galben, borcan – verde",
+   [
+    "ziar – verde, doză – maro, borcan – galben",
+    "ziar – galben, doză – verde, borcan – albastru",
+    "ziar – maro, doză – albastru, borcan – galben"
+   ],
+   "Hârtia la albastru, metalul la galben, sticla la verde."
+  ],
+  [
+   "Care deșeu este pus GREȘIT?",
+   "oglinda spartă la verde",
+   [
+    "coaja de măr la maro",
+    "cutia de lapte goală la galben",
+    "ziarul la albastru"
+   ],
+   "Oglinzile merg la amestecate."
+  ],
+  [
+   "Care deșeu este pus GREȘIT?",
+   "bateria la galben",
+   [
+    "sticla de plastic la galben",
+    "borcanul la verde",
+    "frunzele la maro"
+   ],
+   "Bateria are puncte speciale de colectare."
+  ],
+  [
+   "Care deșeu este pus GREȘIT?",
+   "șervețelul folosit la albastru",
+   [
+    "caietul vechi la albastru",
+    "doza la galben",
+    "coaja de cartof la maro"
+   ],
+   "Șervețelele folosite merg la amestecate."
+  ],
+  [
+   "Ce au în comun panoul solar, turbina eoliană și hidrocentrala?",
+   "fac curent din surse care nu se termină",
+   [
+    "ard cărbune și gaze ca să meargă",
+    "se reciclează la containerul galben, cu dozele",
+    "consumă foarte mult petrol"
+   ],
+   "Soarele, vântul și apa care curge nu se termină."
+  ],
+  [
+   "Care pereche este corectă?",
+   "cărbune – se termină",
+   [
+    "apă de ploaie – se termină",
+    "vânt – se termină",
+    "petrol – se reface repede"
+   ],
+   "Cărbunele s-a format în milioane de ani."
+  ],
+  [
+   "Care pereche este corectă?",
+   "pădure – se reface în zeci de ani",
+   [
+    "petrol – se reface într-un an",
+    "cărbune – se reface prin ploaie",
+    "gaze – cresc la loc"
+   ],
+   "Pădurile cresc la loc dacă plantăm."
+  ],
+  [
+   "De ce un caiet scris pe ambele fețe ajută și pădurile, și râurile?",
+   "hârtia cere lemn, apă și energie",
+   [
+    "caietul face ploaie peste pădure",
+    "hârtia se face din apă de râu și nisip",
+    "scrisul curăță apa"
+   ],
+   "Mai puțină hârtie înseamnă mai puțin lemn, apă și energie."
+  ],
+  [
+   "Cine respectă cel mai bine ordinea reducem – refolosim – reciclăm?",
+   "Ana nu cumpără ce nu-i trebuie, apoi refolosește, apoi sortează",
+   [
+    "Dan cumpără mult și sortează tot la final, fără să refolosească nimic",
+    "Ion aruncă tot la amestecate",
+    "Eva reciclează, apoi cumpără din nou"
+   ],
+   "Întâi reducem, apoi refolosim, apoi reciclăm."
+  ],
+  [
+   "Andrei cumpără zilnic o sticlă de apă și o reciclează. Ce ar fi și mai bine?",
+   "să ia apă într-un bidon propriu",
+   [
+    "să cumpere două sticle pe zi",
+    "să arunce sticla la maro",
+    "să arunce sticla pe jos"
+   ],
+   "Reducerea este mai bună decât reciclarea."
+  ],
+  [
+   "De ce un lucru reparat e mai bun pentru mediu decât unul reciclat?",
+   "nu devine deșeu și nu cere energie la fabrică",
+   [
+    "e mai nou decât unul reciclat",
+    "e făcut din petrol și din cărbune, deci e mai tare",
+    "se reciclează de două ori"
+   ],
+   "Refolosim și reparăm înainte să reciclăm."
+  ],
+  [
+   "De ce nu merge o cană de ceramică la verde, cu borcanele?",
+   "are altă compoziție și strică sticla nouă",
+   [
+    "e prea ușoară pentru containerul de sticlă",
+    "se reciclează la albastru",
+    "e biodeșeu"
+   ],
+   "Ceramica și oglinzile merg la amestecate."
+  ],
+  [
+   "Un aparat are eticheta A, altul G. Ambele fac același lucru. Pe care îl alegi?",
+   "pe cel cu A",
+   [
+    "pe cel cu G",
+    "oricare, e la fel",
+    "pe cel cu eticheta roșie"
+   ],
+   "A înseamnă consum mic de curent."
+  ],
+  [
+   "Becul LED dă aceeași lumină ca becul vechi cu mai puțin curent. Ce se întâmplă cu restul curentului la becul vechi?",
+   "devine căldură",
+   [
+    "devine apă",
+    "devine lumină în plus",
+    "devine sticlă"
+   ],
+   "Becul cu filament se încălzește mult."
+  ],
+  [
+   "Care gest economisește și apa, și energia?",
+   "un duș scurt în loc de o baie plină",
+   [
+    "lumina aprinsă în camera goală",
+    "încărcătorul lăsat în priză",
+    "ușa frigiderului deschisă"
+   ],
+   "Apa caldă cere și energie pentru încălzire."
+  ],
+  [
+   "Un iaurt neterminat ajunge la containerul albastru. Ce se strică?",
+   "hârtia și cartonul curat din jur",
+   [
+    "doar cutia de iaurt",
+    "nimic, iaurtul se evaporă",
+    "containerul de sticlă"
+   ],
+   "Ambalajele murdare strică materialele curate."
+  ],
+  [
+   "Care deșeuri pot deveni compost?",
+   "coji de legume și frunze",
+   [
+    "doze și conserve",
+    "baterii și becuri",
+    "sticle de plastic"
+   ],
+   "Compostul se face din biodeșeuri."
+  ],
+  [
+   "Care obiect are semnul pubelei tăiate cu X?",
+   "o jucărie cu baterii",
+   [
+    "o coajă de portocală",
+    "un ziar vechi",
+    "un borcan de sticlă"
+   ],
+   "Aparatele cu baterii nu se aruncă la gunoi."
+  ],
+  [
+   "O sticlă de sticlă se poate topi de nenumărate ori, hârtia doar de câteva ori. Ce material este mai bine să reciclăm mereu?",
+   "amândouă, dar hârtia are o limită",
+   [
+    "doar hârtia, sticla nu se reciclează",
+    "niciunul, e prea scump",
+    "doar ceramica"
+   ],
+   "Reciclăm tot ce se poate, dar întâi reducem."
+  ],
+  [
+   "Un sat strânge plasticul și metalul în containere separate. Ce faci cu o doză acolo?",
+   "o pun la metal, după eticheta locală",
+   [
+    "o pun la plastic, ca acasă",
+    "o pun la sticlă",
+    "o pun la hârtie"
+   ],
+   "Regulile locale pot fi diferite; citim eticheta."
+  ],
+  [
+   "O familie economisește 30 de litri de apă pe zi. Câți litri economisește într-o lună de 30 de zile?",
+   "900",
+   [
+    "60",
+    "300",
+    "3000"
+   ],
+   "30 × 30 = 900 de litri."
+  ],
+  [
+   "O clasă folosește 100 de foi pe săptămână. Dacă scrie pe ambele fețe, câte foi ar folosi?",
+   "50",
+   [
+    "100",
+    "200",
+    "25"
+   ],
+   "Pe ambele fețe se folosesc de două ori mai puține foi."
+  ],
+  [
+   "3 colegi stau la 1 km de școală. Dacă merg pe jos în loc să fie duși cu 3 mașini, câte mașini nu mai circulă?",
+   "3",
+   [
+    "1",
+    "0",
+    "6"
+   ],
+   "Fiecare mașină lăsată acasă înseamnă mai puțin fum."
+  ],
+  [
+   "Ce se întâmplă dacă aruncăm un telefon vechi la gunoi?",
+   "substanțele lui pot polua solul și apa",
+   [
+    "se transformă singur în compost bun pentru grădină",
+    "devine un telefon nou",
+    "nu se întâmplă nimic"
+   ],
+   "Aparatele merg la centrele de colectare."
+  ],
+  [
+   "Ce două câștiguri are colectarea separată a unui aparat stricat?",
+   "nu poluează și i se refolosesc metalele",
+   [
+    "ne dă bani și ne face notă bună la școală",
+    "devine îngrășământ și apă",
+    "face curent și lumină"
+   ],
+   "Aparatele au substanțe periculoase, dar și metale utile."
+  ],
+  [
+   "Care afirmație despre apă este adevărată?",
+   "apa dulce de băut este foarte puțină",
+   [
+    "majoritatea apei de pe Pământ e dulce",
+    "apa nu are nevoie de curățare",
+    "apa folosită ajunge direct în robinet"
+   ],
+   "Apa sărată e mult mai multă decât cea dulce."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "reciclarea nu cere deloc energie",
+   [
+    "hârtia se face din lemn",
+    "LED-ul consumă mai puțin",
+    "sticla se reciclează mult"
+   ],
+   "Reciclarea cere transport, apă și energie."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "toată sticla merge la verde",
+   [
+    "bateriile au puncte de colectare",
+    "cojile merg la compost",
+    "ziarele merg la albastru"
+   ],
+   "Oglinzile, geamurile și ceramica merg la amestecate."
+  ],
+  [
+   "Ce obicei reduce fumul din oraș?",
+   "mers cu bicicleta pe drumuri scurte",
+   [
+    "mers cu mașina la magazinul de lângă casă",
+    "lăsarea motorului pornit",
+    "arderea frunzelor"
+   ],
+   "Mai puține mașini înseamnă aer mai curat."
+  ],
+  [
+   "În planul de pe frigider, ce obicei e bine ales pentru economisirea curentului?",
+   "sting lumina când ies din cameră",
+   [
+    "las televizorul pornit toată ziua",
+    "țin încărcătorul mereu în priză",
+    "deschid des frigiderul"
+   ],
+   "După o lună verificăm ce a mers bine."
+  ],
+  [
+   "De ce e bine ca planul pentru mediu să fie scris pe o foaie folosită pe o față?",
+   "refolosim hârtia chiar și la plan",
+   [
+    "foaia nouă e interzisă",
+    "scrisul se vede mai bine",
+    "foaia folosită e mai colorată"
+   ],
+   "Chiar și planul economisește hârtie."
+  ],
+  [
+   "Ce gest ajută cel mai mult, dacă îl fac toți cei 400 de elevi zilnic?",
+   "închid robinetul la săpunit",
+   [
+    "las robinetul deschis",
+    "cumpăr câte o sticlă nouă",
+    "aprind lumina degeaba"
+   ],
+   "Un gest mic făcut de mulți devine o economie mare."
+  ],
+  [
+   "Clasa a strâns 20 de doze. Le duc la reciclat. Ce pas al ordinii au făcut?",
+   "reciclarea",
+   [
+    "reducerea",
+    "refolosirea",
+    "arderea"
+   ],
+   "Dozele vor deveni doze noi la fabrică."
+  ],
+  [
+   "Eva folosește același borcan ca pușculiță. Ce pas a făcut?",
+   "refolosirea",
+   [
+    "reciclarea",
+    "reducerea curentului",
+    "colectarea bateriilor"
+   ],
+   "Borcanul are o nouă folosire."
+  ],
+  [
+   "Tata nu mai ia pungă de la magazin, ci are sacoșa lui. Ce pas a făcut?",
+   "reducerea",
+   [
+    "reciclarea",
+    "refolosirea becului",
+    "compostul"
+   ],
+   "Nu mai ia ce nu îi trebuie."
+  ],
+  [
+   "De ce hârtia reciclată mult devine tot mai slabă?",
+   "fibrele ei se scurtează la fiecare reciclare",
+   [
+    "se transformă în sticlă",
+    "pierde culoarea albastră a containerului",
+    "se umple de metal"
+   ],
+   "De aceea hârtia se reciclează doar de câteva ori."
+  ],
+  [
+   "Ce legătură are economisirea apei cu aerul curat?",
+   "pomparea și curățarea apei cer energie",
+   [
+    "apa curăță aerul când curge prin țevi",
+    "robinetul închis face vânt",
+    "nu are nicio legătură"
+   ],
+   "O parte din energie vine din cărbune și gaze arse."
+  ],
+  [
+   "O școală economisește 4000 de litri pe săptămână. Câți litri economisește în 2 săptămâni?",
+   "8000",
+   [
+    "4002",
+    "6000",
+    "2000"
+   ],
+   "4000 × 2 = 8000 de litri."
+  ],
+  [
+   "Un bec LED consumă de 5 ori mai puțin decât unul vechi. Dacă becul vechi folosește 50 de unități, cât folosește LED-ul?",
+   "10",
+   [
+    "45",
+    "55",
+    "250"
+   ],
+   "50 : 5 = 10."
+  ],
+  [
+   "Care grup are doar resurse care se termină?",
+   "cărbune, petrol, gaze",
+   [
+    "apă, vânt, lumina Soarelui",
+    "păduri, apă, cărbune",
+    "vânt, petrol, păduri"
+   ],
+   "Ele s-au format în milioane de ani."
+  ],
+  [
+   "Care grup are doar surse de curent care nu se termină?",
+   "Soare, vânt, apă care curge",
+   [
+    "cărbune, Soare, vânt",
+    "petrol, gaze, apă",
+    "cărbune, petrol, gaze"
+   ],
+   "Panourile solare, turbinele și hidrocentralele."
+  ],
+  [
+   "Ce ar trebui să facă Ioana cu un borcan plin de resturi de zacuscă?",
+   "îl golește și îl clătește scurt, apoi la verde",
+   [
+    "îl aruncă plin la verde",
+    "îl pune la maro cu tot cu capac și cu etichetă",
+    "îl aruncă la albastru"
+   ],
+   "Ambalajele se golesc înainte de reciclare."
+  ],
+  [
+   "Un robinet pierde 5 litri pe zi. După ce e reparat, câți litri se economisesc în 10 zile?",
+   "50",
+   [
+    "15",
+    "5",
+    "105"
+   ],
+   "5 × 10 = 50 de litri."
+  ],
+  [
+   "O clasă a adunat 40 de doze și 20 de sticle de plastic. Câte deșeuri merg la galben?",
+   "60",
+   [
+    "40",
+    "20",
+    "0"
+   ],
+   "Și dozele, și sticlele de plastic merg la galben: 40 + 20 = 60."
+  ],
+  [
+   "Ce container lipsește dacă ai de aruncat: ziar, doză, coajă de măr?",
+   "verde",
+   [
+    "albastru",
+    "galben",
+    "maro"
+   ],
+   "Ziarul – albastru, doza – galben, coaja – maro; verdele nu e folosit."
+  ]
+ ]
+}

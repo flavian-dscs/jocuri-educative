@@ -1,0 +1,1652 @@
+{
+ "id": "4-stiinte-investigatie-plan-propriu",
+ "titlu": "Micul cercetător: îmi fac propriul plan de investigație (de ex. încolțirea semințelor)",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce măsoară rigla?",
+   "lungimea",
+   [
+    "masa",
+    "temperatura",
+    "timpul"
+   ],
+   "Cu rigla măsurăm cât de lung e ceva.",
+   "📏"
+  ],
+  [
+   "Ce măsoară cântarul?",
+   "masa",
+   [
+    "lungimea",
+    "timpul",
+    "temperatura"
+   ],
+   "Cântarul arată cât cântărește un corp.",
+   "⚖️"
+  ],
+  [
+   "Ce măsoară termometrul?",
+   "temperatura",
+   [
+    "lungimea",
+    "masa",
+    "timpul"
+   ],
+   "Termometrul arată gradele.",
+   "🌡️"
+  ],
+  [
+   "Ce măsoară ceasul?",
+   "timpul",
+   [
+    "masa",
+    "lungimea",
+    "temperatura"
+   ],
+   "Ceasul arată cât a trecut.",
+   "⏰"
+  ],
+  [
+   "Cu ce pornește o investigație?",
+   "cu o întrebare",
+   [
+    "cu concluzia",
+    "cu graficul",
+    "cu afișul"
+   ],
+   "Totul începe cu o întrebare bună.",
+   "❓"
+  ],
+  [
+   "Cum se mai numește predicția?",
+   "ipoteză",
+   [
+    "concluzie",
+    "variabilă",
+    "grafic"
+   ],
+   "Predicția este ipoteza noastră."
+  ],
+  [
+   "Cum începe o predicție bună?",
+   "Cred că..., pentru că...",
+   [
+    "Datele arată clar că...",
+    "Am terminat experimentul...",
+    "Nu știu..."
+   ],
+   "Spunem ce credem și de ce."
+  ],
+  [
+   "Cum se numește lucrul pe care îl schimbăm într-un test?",
+   "variabilă",
+   [
+    "martor",
+    "concluzie",
+    "tabel"
+   ],
+   "Schimbăm o singură variabilă."
+  ],
+  [
+   "Câte variabile schimbăm într-un test corect?",
+   "una",
+   [
+    "două",
+    "trei",
+    "toate"
+   ],
+   "Restul păstrăm la fel."
+  ],
+  [
+   "Cum se numește paharul cu care le comparăm pe celelalte?",
+   "martorul",
+   [
+    "variabila",
+    "graficul",
+    "concluzia"
+   ],
+   "Paharul A este martorul."
+  ],
+  [
+   "Ce semințe am folosit în exemplul lecției?",
+   "de fasole",
+   [
+    "de floarea-soarelui",
+    "de dovleac",
+    "de grâu"
+   ],
+   "Am cercetat încolțirea fasolei.",
+   "🫘"
+  ],
+  [
+   "Câte boabe sunt în fiecare pahar?",
+   "10",
+   [
+    "5",
+    "3",
+    "20"
+   ],
+   "Câte zece boabe în fiecare pahar."
+  ],
+  [
+   "Pe ce stau boabele în pahare?",
+   "pe vată",
+   [
+    "pe nisip",
+    "pe pietre",
+    "pe hârtie de ziar"
+   ],
+   "Fiecare pahar are vată."
+  ],
+  [
+   "Ce are paharul A?",
+   "vată udă, la cald",
+   [
+    "vată uscată, la cald",
+    "vată udă, în frigider",
+    "vată uscată, în frigider"
+   ],
+   "A este martorul."
+  ],
+  [
+   "Ce are paharul B?",
+   "vată uscată, la cald",
+   [
+    "vată udă, la cald",
+    "vată udă, în frigider",
+    "fără vată"
+   ],
+   "B testează apa."
+  ],
+  [
+   "Ce are paharul C?",
+   "vată udă, în frigider",
+   [
+    "vată uscată, la cald",
+    "vată udă, la cald",
+    "vată uscată, în dulap"
+   ],
+   "C testează căldura."
+  ],
+  [
+   "Ce înseamnă o sămânță încolțită?",
+   "i-a ieșit un colț alb",
+   [
+    "s-a făcut neagră și moale",
+    "s-a uscat",
+    "s-a spart în două"
+   ],
+   "Un colț alb, cât de mic.",
+   "🌱"
+  ],
+  [
+   "Gustăm semințele din experiment.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fasolea crudă face rău."
+  ],
+  [
+   "Ce facem după ce atingem semințele?",
+   "ne spălăm pe mâini",
+   [
+    "le gustăm",
+    "ne frecăm la ochi cu mâinile",
+    "nu facem nimic"
+   ],
+   "Unele semințe din plic sunt tratate cu substanțe."
+  ],
+  [
+   "Cine ne dă voie să folosim frigiderul?",
+   "un adult",
+   [
+    "un coleg",
+    "fratele mic",
+    "nimeni"
+   ],
+   "Folosim frigiderul cu voia unui adult."
+  ],
+  [
+   "Când pregătim tabelul?",
+   "dinainte, gol",
+   [
+    "după ce terminăm",
+    "niciodată",
+    "doar la sfârșit"
+   ],
+   "Îl completăm în fiecare zi."
+  ],
+  [
+   "Cum completăm tabelul?",
+   "pe loc, în fiecare zi",
+   [
+    "din memorie, la final",
+    "o dată pe lună",
+    "doar când avem chef"
+   ],
+   "Nu scriem din memorie."
+  ],
+  [
+   "Ce grafic folosim în lecție?",
+   "graficul cu bare",
+   [
+    "harta",
+    "desenul liber",
+    "fotografia"
+   ],
+   "Barele arată numărul de semințe.",
+   "📊"
+  ],
+  [
+   "Ce scriem pe axa de jos a graficului?",
+   "paharele",
+   [
+    "numărul de semințe",
+    "temperatura",
+    "numele copiilor"
+   ],
+   "Fiecare pahar are bara lui."
+  ],
+  [
+   "Ce scriem pe axa din stânga a graficului?",
+   "numărul de semințe",
+   [
+    "numele paharelor",
+    "culoarea vatei",
+    "zilele săptămânii"
+   ],
+   "Bara urcă până la numărul ei."
+  ],
+  [
+   "Câte semințe au încolțit în paharul A în ziua 7?",
+   "9",
+   [
+    "10",
+    "3",
+    "0"
+   ],
+   "Nouă din zece."
+  ],
+  [
+   "Câte semințe au încolțit în paharul B?",
+   "0",
+   [
+    "9",
+    "3",
+    "10"
+   ],
+   "Fără apă, n-a încolțit niciuna."
+  ],
+  [
+   "Câte semințe au încolțit în paharul C?",
+   "0",
+   [
+    "9",
+    "5",
+    "10"
+   ],
+   "La rece, n-a încolțit niciuna."
+  ],
+  [
+   "Câte semințe încolțiseră în paharul A în ziua 3?",
+   "3",
+   [
+    "9",
+    "0",
+    "7"
+   ],
+   "În ziua 3 erau trei."
+  ],
+  [
+   "Ce face un cercetător cu datele care nu se potrivesc cu predicția?",
+   "le păstrează așa cum sunt",
+   [
+    "le schimbă până se potrivesc",
+    "le șterge",
+    "le ascunde"
+   ],
+   "Un cercetător nu schimbă datele."
+  ],
+  [
+   "O predicție infirmată e o greșeală rușinoasă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Și ea ne învață ceva."
+  ],
+  [
+   "Cum începe o concluzie bună?",
+   "Datele arată că...",
+   [
+    "Cred că...",
+    "Poate că...",
+    "Mi se pare mie că..."
+   ],
+   "Apoi spunem ce înseamnă."
+  ],
+  [
+   "Cum prezentăm rezultatele colegilor?",
+   "cu un afiș",
+   [
+    "în secret",
+    "doar învățătoarei, pe ascuns",
+    "nu le prezentăm"
+   ],
+   "Arătăm întrebarea, graficul și concluzia."
+  ],
+  [
+   "De ce au nevoie semințele de fasole ca să încolțească, după lecție?",
+   "de apă și de căldură",
+   [
+    "doar de întuneric",
+    "doar de frig",
+    "de sare și zahăr dizolvate"
+   ],
+   "Așa au arătat datele."
+  ],
+  [
+   "Ce lungime au fâșiile de hârtie din investigația copilului?",
+   "20 de centimetri",
+   [
+    "2 centimetri",
+    "5 centimetri",
+    "1 metru"
+   ],
+   "Fâșii lungi de 20 cm și late de 2 cm."
+  ],
+  [
+   "Cât de late sunt fâșiile de hârtie?",
+   "2 centimetri",
+   [
+    "20 de centimetri",
+    "10 centimetri",
+    "1 metru"
+   ],
+   "Toate fâșiile sunt la fel."
+  ],
+  [
+   "Cât timp așteptăm la fiecare fâșie?",
+   "5 minute",
+   [
+    "o oră",
+    "o zi",
+    "o secundă"
+   ],
+   "Același timp pentru toate."
+  ],
+  [
+   "Ce măsurăm cu rigla la fâșii?",
+   "cât a urcat apa",
+   [
+    "cât cântărește fâșia",
+    "ce culoare are",
+    "cât e de caldă"
+   ],
+   "Apa urcă pe hârtie."
+  ],
+  [
+   "Ce colorant folosim în apă?",
+   "colorant alimentar",
+   [
+    "cerneală",
+    "vopsea de pereți",
+    "suc de fructe lipicios"
+   ],
+   "E mai sigur decât cerneala."
+  ],
+  [
+   "Câte încercări facem cu fiecare hârtie?",
+   "3",
+   [
+    "1",
+    "2",
+    "10"
+   ],
+   "Facem trei încercări."
+  ],
+  [
+   "Ce rezultat trecem pe grafic din cele trei încercări?",
+   "rezultatul din mijloc",
+   [
+    "cel mai mare",
+    "cel mai mic",
+    "primul"
+   ],
+   "Le așezăm în ordine și îl luăm pe cel din mijloc."
+  ],
+  [
+   "Ce hârtie credea copilul că absoarbe cel mai mult apa?",
+   "prosopul de hârtie",
+   [
+    "foaia de scris",
+    "hârtia de ziar",
+    "cartonul"
+   ],
+   "E făcut să absoarbă apa."
+  ],
+  [
+   "Pe ce hârtie a urcat apa cel mai puțin?",
+   "foaia de scris",
+   [
+    "prosopul de hârtie",
+    "șervețelul",
+    "hârtia de ziar"
+   ],
+   "Barele coboară până la foaia de scris."
+  ],
+  [
+   "Care întrebare se poate cerceta?",
+   "Urcă apa mai sus pe prosop decât pe foaie?",
+   [
+    "Care minge e cea mai frumoasă?",
+    "Ce culoare e cea mai drăguță?",
+    "Ce desen îmi place mai mult?"
+   ],
+   "Răspunsul se află măsurând."
+  ],
+  [
+   "Ce întrebare NU se poate cerceta prin măsurare?",
+   "Care minge e cea mai frumoasă?",
+   [
+    "Cât de sus urcă apa pe prosop?",
+    "Câte semințe au încolțit?",
+    "Cât cântărește mărul?"
+   ],
+   "Fiecare are altă părere."
+  ],
+  [
+   "Facem experimentele cu frigiderul fără voie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Folosim frigiderul cu voia unui adult."
+  ],
+  [
+   "Ce ștergem imediat la experimentul cu fâșiile?",
+   "apa vărsată",
+   [
+    "creionul",
+    "tabelul",
+    "fâșiile uscate"
+   ],
+   "Ca să nu alunece nimeni."
+  ],
+  [
+   "Ce facem la sfârșitul unei investigații?",
+   "prezentăm concluzia",
+   [
+    "aruncăm tot fără să spunem nimic",
+    "ascundem tabelul",
+    "uităm întrebarea"
+   ],
+   "Comunicăm rezultatele."
+  ],
+  [
+   "Ce mai spune un cercetător bun la prezentare?",
+   "ce ar face altfel",
+   [
+    "doar că a avut dreptate",
+    "că alții au greșit",
+    "nimic altceva"
+   ],
+   "Așa învățăm pentru data viitoare."
+  ],
+  [
+   "Unde stau paharele A și B, ca și C, fără lumină?",
+   "într-un dulap",
+   [
+    "pe pervaz, la soare",
+    "sub lampă",
+    "afară, în curte"
+   ],
+   "Frigiderul e întunecat."
+  ],
+  [
+   "Graficul arată mai ușor decât tabelul ce s-a întâmplat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dintr-o privire."
+  ],
+  [
+   "Ce investigație face copilul singur la final?",
+   "pe ce hârtie urcă apa cel mai sus",
+   [
+    "ce semințe sunt mai gustoase la masă",
+    "ce minge e mai frumoasă",
+    "ce culoare e mai veselă"
+   ],
+   "Își face singur planul."
+  ],
+  [
+   "Ce variabilă schimbă copilul la fâșii?",
+   "felul hârtiei",
+   [
+    "lungimea fâșiei",
+    "timpul de așteptare",
+    "adâncimea apei"
+   ],
+   "Restul păstrează la fel."
+  ],
+  [
+   "Ce scriem în tabel în fiecare zi?",
+   "câte semințe au încolțit",
+   [
+    "ce am mâncat",
+    "cum e vremea",
+    "ce culoare are paharul"
+   ],
+   "Numărăm semințele încolțite."
+  ],
+  [
+   "Ce instrument ne spune cât a trecut din cele 5 minute?",
+   "ceasul",
+   [
+    "rigla",
+    "cântarul",
+    "termometrul"
+   ],
+   "Ceasul măsoară timpul."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce întrebarea despre prosop se poate cerceta?",
+   "răspunsul se află măsurând",
+   [
+    "fiecare are altă părere",
+    "răspunsul e o părere personală",
+    "nu are niciun răspuns"
+   ],
+   "O întrebare de cercetat se verifică prin observare și măsurare."
+  ],
+  [
+   "Care este ordinea etapelor unei investigații?",
+   "întrebare, predicție, experiment, concluzie",
+   [
+    "concluzie, întrebare, date, plan",
+    "grafic, întrebare, concluzie, predicție",
+    "experiment, concluzie, întrebare, plan"
+   ],
+   "Așa lucrează un cercetător."
+  ],
+  [
+   "Cum împărțim întrebarea mare „De ce au nevoie semințele?”",
+   "în întrebări mici: apă? căldură?",
+   [
+    "într-o singură întrebare mai lungă",
+    "în zece concluzii",
+    "în nicio întrebare"
+   ],
+   "Fiecare întrebare mică primește testul ei."
+  ],
+  [
+   "Care predicție e scrisă corect?",
+   "Cred că au nevoie de apă, pentru că așa cresc plantele.",
+   [
+    "Au nevoie de apă.",
+    "Datele arată că au nevoie de apă.",
+    "Nu știu de ce au nevoie."
+   ],
+   "Predicția spune ce credem și de ce."
+  ],
+  [
+   "Ce înseamnă o predicție confirmată?",
+   "datele au arătat la fel ca ea",
+   [
+    "datele au arătat cu totul altceva",
+    "nu am făcut experimentul",
+    "am schimbat datele"
+   ],
+   "Ipoteza s-a confirmat."
+  ],
+  [
+   "Ce înseamnă o predicție infirmată?",
+   "datele au arătat altceva decât ea",
+   [
+    "am greșit și trebuie să ascundem tot",
+    "datele au arătat la fel",
+    "experimentul e interzis"
+   ],
+   "Și ea ne învață ceva."
+  ],
+  [
+   "Ce înseamnă un test corect?",
+   "schimbăm o singură variabilă",
+   [
+    "schimbăm două variabile deodată",
+    "nu păstrăm nimic la fel",
+    "schimbăm totul la fiecare pahar"
+   ],
+   "Așa știm ce a produs diferența."
+  ],
+  [
+   "Ce pahare comparăm ca să aflăm dacă apa contează?",
+   "A și B",
+   [
+    "A și C",
+    "B și C",
+    "doar C"
+   ],
+   "Diferă doar apa."
+  ],
+  [
+   "Ce pahare comparăm ca să aflăm dacă căldura contează?",
+   "A și C",
+   [
+    "A și B",
+    "B și C",
+    "doar B"
+   ],
+   "Diferă doar căldura."
+  ],
+  [
+   "De ce paharul A este martorul?",
+   "îl comparăm cu celelalte",
+   [
+    "e cel mai frumos pahar din clasă",
+    "e singurul fără semințe",
+    "e cel din frigider"
+   ],
+   "Martorul are condițiile obișnuite."
+  ],
+  [
+   "Ce păstrăm la fel în toate paharele?",
+   "soiul, numărul boabelor, vata, apa",
+   [
+    "culoarea paharului, doar atât",
+    "nimic, schimbăm tot",
+    "doar numele paharelor scrise pe ele"
+   ],
+   "Schimbăm doar variabila."
+  ],
+  [
+   "De ce paharele A și B stau într-un dulap?",
+   "ca lumina să nu fie o diferență",
+   [
+    "ca să nu le vadă nimeni",
+    "ca să încolțească mai repede",
+    "ca să fie mai frig"
+   ],
+   "Frigiderul e întunecat."
+  ],
+  [
+   "De ce spunem dinainte ce înseamnă „sămânță încolțită”?",
+   "ca oricine să numere la fel",
+   [
+    "ca să încolțească mai multe",
+    "ca să fie mai frumos",
+    "ca să terminăm mai repede"
+   ],
+   "Toți găsesc același rezultat."
+  ],
+  [
+   "De ce scriem materialele cu cantități exacte?",
+   "ca oricine să poată repeta",
+   [
+    "ca să pară mai lung planul",
+    "ca să cumpărăm mai mult",
+    "nu e nevoie"
+   ],
+   "Alt cercetător poate verifica."
+  ],
+  [
+   "De ce nu gustăm semințele de fasole?",
+   "fasolea crudă face rău",
+   [
+    "sunt prea dulci pentru copii",
+    "sunt prea mici",
+    "sunt prea scumpe"
+   ],
+   "Unele sunt și tratate cu substanțe."
+  ],
+  [
+   "De ce completăm tabelul pe loc, nu din memorie?",
+   "memoria ne poate înșela",
+   [
+    "e mai frumos așa",
+    "tabelul se strică altfel",
+    "e mai repede din memorie"
+   ],
+   "Datele trebuie să fie exacte."
+  ],
+  [
+   "Ce arată o bară mai înaltă în grafic?",
+   "mai multe semințe încolțite",
+   [
+    "mai puține semințe încolțite",
+    "un pahar mai mare",
+    "o zi mai lungă"
+   ],
+   "Bara urcă până la numărul ei."
+  ],
+  [
+   "Care e prima parte a concluziei?",
+   "ce arată datele",
+   [
+    "ce credem noi",
+    "ce ne place",
+    "ce vom face mâine"
+   ],
+   "Apoi spunem ce înseamnă."
+  ],
+  [
+   "Care e a doua parte a concluziei?",
+   "ce înseamnă datele",
+   [
+    "ce am mâncat",
+    "ce culoare are graficul",
+    "cine a câștigat"
+   ],
+   "De exemplu: deci fasolea are nevoie de apă și căldură."
+  ],
+  [
+   "Ce comparăm la final cu concluzia?",
+   "predicția",
+   [
+    "culoarea paharelor",
+    "numele colegilor",
+    "ora de începere"
+   ],
+   "Vedem dacă ipoteza s-a confirmat."
+  ],
+  [
+   "Ce s-a întâmplat cu ipoteza din exemplul cu fasolea?",
+   "s-a confirmat",
+   [
+    "s-a infirmat",
+    "nu am aflat nimic",
+    "am schimbat-o la final"
+   ],
+   "Datele au arătat la fel ca predicția."
+  ],
+  [
+   "De ce nu putem compara paharele B și C?",
+   "diferă două variabile deodată",
+   [
+    "sunt prea mici",
+    "au același număr de semințe",
+    "sunt la fel în toate privințele"
+   ],
+   "Apa și căldura diferă amândouă."
+  ],
+  [
+   "Paharul A stă la soare, C în frigider. Ce greșeală e?",
+   "diferă și căldura, și lumina",
+   [
+    "nu e nicio greșeală, așa e corect",
+    "A are prea multă apă",
+    "C are prea puține semințe"
+   ],
+   "Aceasta e diferența ascunsă."
+  ],
+  [
+   "De ce nu putem spune că toate semințele din lume au nevoie de căldură?",
+   "am cercetat doar fasole",
+   [
+    "am cercetat toate semințele",
+    "fasolea nu e sămânță",
+    "nu am avut grafic"
+   ],
+   "Concluzia vorbește doar despre ce am cercetat."
+  ],
+  [
+   "De ce folosim mai multe semințe, nu una singură?",
+   "una poate fi stricată",
+   [
+    "una e prea ușor de numărat",
+    "e interzis să folosim una",
+    "una nu încape"
+   ],
+   "Mai multe semințe dau rezultate sigure."
+  ],
+  [
+   "De ce facem trei încercări cu fiecare hârtie?",
+   "o măsurare poate ieși greșită",
+   [
+    "ca să obosim",
+    "ca să folosim toată apa din pahar",
+    "nu e nevoie"
+   ],
+   "Repetăm măsurările."
+  ],
+  [
+   "Rezultatele la prosop: 9 cm, 11 cm, 10 cm. Care e rezultatul din mijloc?",
+   "10 cm",
+   [
+    "9 cm",
+    "11 cm",
+    "30 cm"
+   ],
+   "În ordine: 9, 10, 11."
+  ],
+  [
+   "Rezultatele la ziar: 6 cm, 5 cm, 7 cm. Care e rezultatul din mijloc?",
+   "6 cm",
+   [
+    "5 cm",
+    "7 cm",
+    "18 cm"
+   ],
+   "În ordine: 5, 6, 7."
+  ],
+  [
+   "Rezultatele la șervețel: 8 cm, 9 cm, 7 cm. Care e rezultatul din mijloc?",
+   "8 cm",
+   [
+    "7 cm",
+    "9 cm",
+    "24 cm"
+   ],
+   "În ordine: 7, 8, 9."
+  ],
+  [
+   "Ce păstrează copilul la fel la experimentul cu fâșii?",
+   "mărimea fâșiilor, adâncimea, timpul",
+   [
+    "felul hârtiei, apoi tot restul",
+    "doar culoarea apei",
+    "nimic"
+   ],
+   "Doar felul hârtiei se schimbă."
+  ],
+  [
+   "De ce folosim colorant alimentar, nu cerneală?",
+   "e mai sigur",
+   [
+    "e mai ieftin decât apa",
+    "cerneala urcă mai repede",
+    "colorantul e invizibil"
+   ],
+   "Siguranța e parte din plan."
+  ],
+  [
+   "Ce arată barele care coboară de la stânga la dreapta?",
+   "apa urcă tot mai puțin",
+   [
+    "apa urcă tot mai mult",
+    "toate hârtiile sunt la fel",
+    "prosopul absoarbe cel mai puțin"
+   ],
+   "Prosopul e primul, foaia de scris ultima."
+  ],
+  [
+   "Ce ar trebui să cuprindă afișul investigației?",
+   "întrebarea, datele, graficul, concluzia",
+   [
+    "doar desenul preferat",
+    "doar numele meu",
+    "doar concluzia, fără date"
+   ],
+   "Așa înțeleg colegii ce am făcut."
+  ],
+  [
+   "Ce ar putea încerca copilul data viitoare?",
+   "fâșii de pânză",
+   [
+    "să schimbe datele",
+    "să nu mai măsoare",
+    "să nu facă tabelul"
+   ],
+   "Un cercetător bun spune ce ar face altfel."
+  ],
+  [
+   "Care este variabila în testul apei (A și B)?",
+   "apa",
+   [
+    "căldura",
+    "lumina",
+    "soiul de fasole"
+   ],
+   "A are vată udă, B uscată."
+  ],
+  [
+   "Care este variabila în testul căldurii (A și C)?",
+   "căldura",
+   [
+    "apa",
+    "numărul boabelor",
+    "vata"
+   ],
+   "A e la cald, C în frigider."
+  ],
+  [
+   "De ce le privim mereu la aceeași oră?",
+   "ca observațiile să fie comparabile",
+   [
+    "ca să fie mai distractiv",
+    "ca să nu ne plictisim",
+    "ca semințele să ne aștepte să venim"
+   ],
+   "Păstrăm același moment."
+  ],
+  [
+   "Ce scriem pe rândurile tabelului cu fasole?",
+   "zilele",
+   [
+    "paharele",
+    "numele colegilor",
+    "culorile"
+   ],
+   "Pe coloane sunt paharele."
+  ],
+  [
+   "Ce scriem pe coloanele tabelului cu fasole?",
+   "paharele",
+   [
+    "zilele",
+    "numele semințelor",
+    "temperaturile"
+   ],
+   "Pe rânduri sunt zilele."
+  ],
+  [
+   "Câte semințe NU au încolțit în paharul A, din 10?",
+   "1",
+   [
+    "9",
+    "0",
+    "10"
+   ],
+   "10 − 9 = 1."
+  ],
+  [
+   "Câte semințe au încolțit în total în cele trei pahare, în ziua 7?",
+   "9",
+   [
+    "27",
+    "30",
+    "0"
+   ],
+   "Doar paharul A: 9 + 0 + 0."
+  ],
+  [
+   "Cu câte semințe au încolțit mai multe în A între ziua 3 și ziua 7?",
+   "6",
+   [
+    "9",
+    "3",
+    "12"
+   ],
+   "9 − 3 = 6."
+  ],
+  [
+   "Ce face un cercetător dacă datele nu ies cum a crezut?",
+   "le spune exact cum au ieșit",
+   [
+    "le schimbă ca să iasă cum a crezut el",
+    "renunță și nu spune",
+    "inventează altele"
+   ],
+   "Datele adevărate sunt cele mai importante."
+  ],
+  [
+   "Ce întrebare e bună pentru o investigație?",
+   "Se topește gheața mai repede la soare?",
+   [
+    "Ce culoare de gheață e mai frumoasă?",
+    "Care cub e mai simpatic?",
+    "Ce gheață îmi place?"
+   ],
+   "Se poate măsura timpul de topire."
+  ],
+  [
+   "Ce instrument folosești ca să afli cât a urcat apa pe fâșie?",
+   "rigla",
+   [
+    "cântarul",
+    "termometrul",
+    "ceasul"
+   ],
+   "Rigla măsoară lungimea."
+  ],
+  [
+   "Ce instrument folosești ca să măsori cele 5 minute?",
+   "ceasul",
+   [
+    "rigla",
+    "cântarul",
+    "termometrul"
+   ],
+   "Ceasul măsoară timpul."
+  ],
+  [
+   "Ce instrument folosești ca să știi dacă e cald în dulap?",
+   "termometrul",
+   [
+    "rigla",
+    "cântarul",
+    "ceasul"
+   ],
+   "Termometrul măsoară temperatura."
+  ],
+  [
+   "De ce un grafic e util?",
+   "arată dintr-o privire datele",
+   [
+    "ascunde datele de colegi",
+    "înlocuiește experimentul",
+    "e doar pentru decor"
+   ],
+   "În tabel citim mai greu."
+  ],
+  [
+   "Ce face un cercetător bun când prezintă?",
+   "spune ce a făcut și ce a aflat",
+   [
+    "spune doar că a câștigat",
+    "arată doar desenele",
+    "nu spune nimic"
+   ],
+   "Comunicarea e ultima etapă."
+  ],
+  [
+   "De ce predicția are și „pentru că”?",
+   "arătăm de ce credem asta",
+   [
+    "ca propoziția să fie mai lungă",
+    "nu are niciun rol",
+    "ca să fie concluzie"
+   ],
+   "Motivul face predicția bună."
+  ],
+  [
+   "Ce pahar a avut cele mai multe semințe încolțite?",
+   "paharul A",
+   [
+    "paharul B",
+    "paharul C",
+    "toate la fel"
+   ],
+   "Doar A a avut apă și căldură."
+  ],
+  [
+   "Ce lipsea în paharul B?",
+   "apa",
+   [
+    "căldura",
+    "semințele",
+    "vata"
+   ],
+   "B avea vată uscată."
+  ],
+  [
+   "Ce lipsea în paharul C?",
+   "căldura",
+   [
+    "apa",
+    "semințele",
+    "vata"
+   ],
+   "C stătea în frigider."
+  ],
+  [
+   "Ce hârtie a avut bara cea mai înaltă?",
+   "prosopul de hârtie",
+   [
+    "foaia de scris",
+    "hârtia de ziar",
+    "șervețelul"
+   ],
+   "Pe prosop apa a urcat cel mai sus."
+  ],
+  [
+   "Ce faci cu cele trei rezultate înainte să alegi pe cel din mijloc?",
+   "le așez în ordine",
+   [
+    "le adun pe toate",
+    "îl aleg pe primul",
+    "le șterg"
+   ],
+   "Apoi îl iau pe cel din mijloc."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce concluzie e corectă pentru testul cu fasole?",
+   "Datele arată că doar A a încolțit, deci trebuie apă și căldură.",
+   [
+    "Toate semințele din lume au nevoie de lumină.",
+    "Cred că fasolea are nevoie de frig.",
+    "Fasolea crește mai bine fără apă."
+   ],
+   "Concluzia pornește de la date."
+  ],
+  [
+   "Ce concluzie e prea mare?",
+   "Toate semințele din lume au nevoie de căldură.",
+   [
+    "Fasolea din experiment a avut nevoie de apă.",
+    "În paharul A au încolțit 9 boabe din cele 10 puse.",
+    "În B nu a încolțit nimic."
+   ],
+   "Am cercetat doar fasole."
+  ],
+  [
+   "Elena pune paharul A la soare și paharul C în frigider. Ce ar trebui să schimbe?",
+   "să mute A într-un dulap",
+   [
+    "să pună și C la soare",
+    "să ude doar C",
+    "să schimbe soiul de fasole"
+   ],
+   "Ca doar căldura să difere."
+  ],
+  [
+   "Ion vrea să afle dacă lumina contează la încolțire. Ce pahare face?",
+   "ambele ude, la cald: unul la lumină, unul la întuneric",
+   [
+    "unul ud la soare, unul uscat la întuneric",
+    "unul ud la cald, unul uscat la rece",
+    "unul cu fasole, unul cu grâu"
+   ],
+   "Schimbă doar lumina."
+  ],
+  [
+   "Ce greșeală face cine compară un pahar cu vată udă la cald cu unul cu vată uscată în frigider?",
+   "schimbă două variabile deodată",
+   [
+    "folosește prea puține semințe în fiecare pahar",
+    "nu are tabel",
+    "nu greșește nimic"
+   ],
+   "Nu știe dacă a contat apa sau căldura."
+  ],
+  [
+   "Maria are rezultatele 12, 8 și 10 cm. Ce trece pe grafic?",
+   "10 cm",
+   [
+    "12 cm",
+    "8 cm",
+    "30 cm"
+   ],
+   "În ordine: 8, 10, 12."
+  ],
+  [
+   "Andrei are rezultatele 4, 7 și 5 cm. Ce trece pe grafic?",
+   "5 cm",
+   [
+    "7 cm",
+    "4 cm",
+    "16 cm"
+   ],
+   "În ordine: 4, 5, 7."
+  ],
+  [
+   "Rezultatele 3, 15 și 4 cm. Al doilea pare greșit. Ce trece pe grafic?",
+   "4 cm",
+   [
+    "15 cm",
+    "3 cm",
+    "22 cm"
+   ],
+   "Rezultatul din mijloc nu e păcălit de o măsurare greșită."
+  ],
+  [
+   "De ce rezultatul din mijloc e mai bun decât cel mai mare?",
+   "nu e păcălit de o greșeală",
+   [
+    "e mereu cel mai mare",
+    "e mereu primul măsurat",
+    "e mai ușor de scris"
+   ],
+   "Așa reducem efectul unei greșeli."
+  ],
+  [
+   "Predicția: „Cred că apa urcă cel mai sus pe prosop.” Datele: prosopul are bara cea mai înaltă. Ce spui?",
+   "ipoteza s-a confirmat",
+   [
+    "ipoteza s-a infirmat",
+    "datele sunt greșite și trebuie schimbate",
+    "nu putem spune nimic"
+   ],
+   "Datele au arătat la fel ca predicția."
+  ],
+  [
+   "Predicția: „Cred că apa urcă cel mai sus pe foaia de scris.” Datele: foaia are bara cea mai mică. Ce spui?",
+   "ipoteza s-a infirmat",
+   [
+    "ipoteza s-a confirmat",
+    "trebuie să schimbăm datele",
+    "experimentul e rușinos"
+   ],
+   "Și o predicție infirmată ne învață ceva."
+  ],
+  [
+   "Fâșia de prosop e lungă de 20 cm, iar apa urcă 10 cm. Ce parte din fâșie e udă?",
+   "jumătate",
+   [
+    "un sfert",
+    "toată",
+    "nimic"
+   ],
+   "10 din 20 înseamnă jumătate."
+  ],
+  [
+   "Apa a urcat 10 cm pe prosop și 4 cm pe foaia de scris. Cu câți centimetri mai mult pe prosop?",
+   "6",
+   [
+    "14",
+    "4",
+    "10"
+   ],
+   "10 − 4 = 6."
+  ],
+  [
+   "Trei pahare cu câte 10 boabe. Câte boabe sunt în total?",
+   "30",
+   [
+    "13",
+    "10",
+    "20"
+   ],
+   "3 × 10 = 30."
+  ],
+  [
+   "Fiecare pahar primește 3 linguri de apă, mai puțin B. Câte linguri trebuie pentru A și C?",
+   "6",
+   [
+    "9",
+    "3",
+    "12"
+   ],
+   "2 × 3 = 6."
+  ],
+  [
+   "Observăm în zilele 1, 3, 5 și 7. Câte observații facem la un pahar?",
+   "4",
+   [
+    "7",
+    "3",
+    "8"
+   ],
+   "Patru zile de observație."
+  ],
+  [
+   "Observăm 3 pahare în 4 zile. Câte numere scriem în tabel?",
+   "12",
+   [
+    "7",
+    "4",
+    "34"
+   ],
+   "3 × 4 = 12."
+  ],
+  [
+   "4 hârtii, câte 3 încercări. Câte măsurări face copilul?",
+   "12",
+   [
+    "7",
+    "43",
+    "34"
+   ],
+   "4 × 3 = 12."
+  ],
+  [
+   "Ce diferență ascunsă poate strica testul căldurii?",
+   "lumina, dacă A stă la soare",
+   [
+    "culoarea paharului, dacă e la fel",
+    "numele paharului",
+    "ora prânzului"
+   ],
+   "Frigiderul e întunecat."
+  ],
+  [
+   "Ce ar trebui scris în plan la „ce păstrăm la fel” pentru fâșii?",
+   "mărimea, adâncimea și timpul",
+   [
+    "doar felul hârtiei",
+    "doar culoarea apei",
+    "nimic, schimbăm tot"
+   ],
+   "Variabila e doar felul hârtiei."
+  ],
+  [
+   "Ce greșeală e: „Am pus fâșia de prosop 5 minute și cea de ziar 10 minute”?",
+   "timpul diferă",
+   [
+    "nu e nicio greșeală",
+    "ziarul trebuia pus 20 de minute",
+    "prosopul nu absoarbe"
+   ],
+   "Timpul trebuie să fie același."
+  ],
+  [
+   "Ce greșeală e: „Fâșia de prosop e lungă de 20 cm, cea de ziar de 10 cm”?",
+   "lungimea diferă",
+   [
+    "nu e nicio greșeală",
+    "ziarul trebuie să fie mai scurt",
+    "prosopul trebuie mai lung"
+   ],
+   "Fâșiile trebuie să fie la fel."
+  ],
+  [
+   "Ce greșeală e: „Am scris rezultatele din memorie, a doua zi”?",
+   "trebuiau scrise pe loc",
+   [
+    "nu e nicio greșeală",
+    "trebuia scris după o lună",
+    "trebuia să nu le scriem"
+   ],
+   "Completăm tabelul pe loc."
+  ],
+  [
+   "Ce greșeală e: „Am schimbat numărul din tabel ca să iasă predicția”?",
+   "datele nu se schimbă niciodată",
+   [
+    "e corect, predicția e importantă",
+    "trebuia schimbat și graficul",
+    "nu e nicio greșeală"
+   ],
+   "Datele se păstrează așa cum sunt."
+  ],
+  [
+   "Un coleg spune: „O sămânță din A n-a încolțit, deci concluzia e greșită.” Ce îi răspunzi?",
+   "o sămânță poate fi stricată",
+   [
+    "are dreptate, totul e greșit",
+    "trebuie să ascundem sămânța",
+    "trebuie să schimbăm datele"
+   ],
+   "Mai multe semințe dau rezultate sigure."
+  ],
+  [
+   "Ce întrebare mică poți adăuga la „De ce au nevoie semințele?”",
+   "au nevoie de lumină?",
+   [
+    "ce culoare au boabele din plic?",
+    "sunt frumoase?",
+    "ce gust au?"
+   ],
+   "Se poate cerceta cu un test nou."
+  ],
+  [
+   "Care e un test corect pentru „Au semințele nevoie de lumină?”",
+   "două pahare la fel; doar lumina diferă",
+   [
+    "un pahar ud la lumină, unul uscat la întuneric",
+    "unul cald la lumină, unul rece la întuneric",
+    "fasole la lumină, grâu la întuneric"
+   ],
+   "Schimbăm doar lumina."
+  ],
+  [
+   "Ce variabilă schimbi dacă te întrebi: „Se dizolvă zahărul mai repede în apă caldă?”",
+   "temperatura apei",
+   [
+    "cantitatea de zahăr și apa",
+    "forma paharului și apa",
+    "felul zahărului și apa"
+   ],
+   "Restul rămâne la fel."
+  ],
+  [
+   "Ce măsori dacă te întrebi: „Se dizolvă zahărul mai repede în apă caldă?”",
+   "timpul până se dizolvă",
+   [
+    "lungimea paharului de sticlă",
+    "culoarea zahărului",
+    "masa paharului gol"
+   ],
+   "Măsori cu ceasul."
+  ],
+  [
+   "Ce instrument măsoară rezultatul la întrebarea: „Care minge sare mai sus?”",
+   "rigla sau metrul",
+   [
+    "cântarul de bucătărie",
+    "termometrul",
+    "ceasul"
+   ],
+   "Măsurăm înălțimea."
+  ],
+  [
+   "De ce martorul e important?",
+   "avem cu ce compara celelalte pahare",
+   [
+    "e cel mai frumos pahar dintre toate",
+    "nu are semințe",
+    "nu are apă"
+   ],
+   "Fără martor nu știm ce s-a schimbat."
+  ],
+  [
+   "Ce arată graficul cu bare al fasolei?",
+   "o singură bară, la paharul A",
+   [
+    "trei bare egale, una lângă alta",
+    "nicio bară",
+    "bare doar la B și C"
+   ],
+   "Doar în A au încolțit semințe."
+  ],
+  [
+   "Ce ar însemna dacă în B ar fi încolțit 9, ca în A?",
+   "că apa nu a contat",
+   [
+    "că apa a contat mult",
+    "că a contat căldura",
+    "că lumina a contat"
+   ],
+   "A și B diferă doar prin apă."
+  ],
+  [
+   "Ce ar însemna dacă în C ar fi încolțit 9, ca în A?",
+   "că frigul nu a oprit încolțirea",
+   [
+    "că apa nu contează deloc la semințe",
+    "că lumina contează",
+    "că A e greșit"
+   ],
+   "A și C diferă doar prin căldură."
+  ],
+  [
+   "De ce copilul taie toate fâșiile la fel?",
+   "ca doar felul hârtiei să difere",
+   [
+    "ca să fie mai frumoase pe afiș",
+    "ca să folosească toată hârtia",
+    "nu contează mărimea"
+   ],
+   "Test corect: o singură variabilă."
+  ],
+  [
+   "De ce pune fâșiile la fel de adânc în apă?",
+   "ca adâncimea să nu difere",
+   [
+    "ca apa să se termine",
+    "ca să urce mai repede",
+    "nu contează"
+   ],
+   "Toate condițiile la fel, în afară de hârtie."
+  ],
+  [
+   "Ce ar fi o diferență ascunsă la fâșii?",
+   "apă caldă la una, rece la alta",
+   [
+    "toate fâșiile stau 5 minute",
+    "toate au 20 cm",
+    "toate au 2 cm"
+   ],
+   "Și temperatura apei trebuie să fie la fel."
+  ],
+  [
+   "Ce afirmație despre predicție este ADEVĂRATĂ?",
+   "poate fi confirmată sau infirmată",
+   [
+    "trebuie să fie mereu corectă, altfel e rușine",
+    "se scrie după experiment",
+    "nu are nevoie de motiv"
+   ],
+   "Amândouă ne învață ceva."
+  ],
+  [
+   "Ce afirmație despre concluzie este ADEVĂRATĂ?",
+   "vorbește doar despre ce am cercetat",
+   [
+    "vorbește despre toate lucrurile din lume",
+    "se scrie înainte de experiment",
+    "nu folosește datele"
+   ],
+   "Concluzia pornește de la date."
+  ],
+  [
+   "Ce afirmație este FALSĂ?",
+   "un cercetător schimbă datele ca să-i iasă predicția",
+   [
+    "un test corect are o singură variabilă",
+    "tabelul se pregătește dinainte",
+    "repetăm măsurările"
+   ],
+   "Datele nu se schimbă niciodată."
+  ],
+  [
+   "Ce afirmație este FALSĂ?",
+   "e de ajuns o singură măsurare",
+   [
+    "repetăm măsurările",
+    "folosim mai multe semințe în pahar",
+    "luăm rezultatul din mijloc"
+   ],
+   "O măsurare poate ieși greșită."
+  ],
+  [
+   "Ce pas lipsește: întrebare, predicție, ___, date, concluzie?",
+   "planul și experimentul",
+   [
+    "afișul pentru colegi",
+    "prezentarea",
+    "graficul fără date"
+   ],
+   "Întâi planificăm și facem experimentul."
+  ],
+  [
+   "Ce pas vine după concluzie?",
+   "comunicarea rezultatelor",
+   [
+    "predicția",
+    "întrebarea de la început",
+    "pregătirea vatei"
+   ],
+   "Prezentăm colegilor."
+  ],
+  [
+   "Rezultatele la foaia de scris: 3, 2 și 4 cm. Ce trece pe grafic?",
+   "3 cm",
+   [
+    "4 cm",
+    "2 cm",
+    "9 cm"
+   ],
+   "În ordine: 2, 3, 4."
+  ],
+  [
+   "În ziua 5, paharul A avea 7 semințe încolțite. Câte s-au adăugat până în ziua 7, când erau 9?",
+   "2",
+   [
+    "16",
+    "7",
+    "9"
+   ],
+   "9 − 7 = 2."
+  ],
+  [
+   "În ziua 1, în A nu încolțise nimic, iar în ziua 3 erau 3. Câte au încolțit între ziua 1 și ziua 3?",
+   "3",
+   [
+    "0",
+    "1",
+    "9"
+   ],
+   "3 − 0 = 3."
+  ],
+  [
+   "Ce face copilul ca investigația să fie a lui, nu primită de la Labo?",
+   "își scrie singur planul",
+   [
+    "copiază planul colegului",
+    "nu face plan",
+    "cere doar concluzia"
+   ],
+   "Devine cercetător pe cont propriu."
+  ],
+  [
+   "Rezultatele la prosop: 11, 9 și 10 cm; la ziar: 5, 7 și 6 cm. Cu cât e mai mare rezultatul din mijloc la prosop?",
+   "4 cm",
+   [
+    "5 cm",
+    "3 cm",
+    "16 cm"
+   ],
+   "10 − 6 = 4."
+  ],
+  [
+   "Un test are 2 pahare cu câte 10 boabe; în primul încolțesc 8, în al doilea 2. Câte boabe au încolțit în total?",
+   "10",
+   [
+    "6",
+    "20",
+    "8"
+   ],
+   "8 + 2 = 10."
+  ],
+  [
+   "Ce ar trebui să facă Ion dacă vrea să cerceteze grâul, nu fasolea?",
+   "un experiment nou, cu grâu",
+   [
+    "să copieze concluzia de la fasole",
+    "să schimbe datele",
+    "să nu mai cerceteze nimic"
+   ],
+   "Concluzia despre fasole nu spune sigur nimic despre grâu."
+  ],
+  [
+   "Într-un test, Ana a schimbat și felul hârtiei, și timpul. Ce poate spune?",
+   "nimic sigur despre hârtie",
+   [
+    "că prosopul e cel mai bun, sigur",
+    "că timpul nu contează",
+    "că testul e perfect"
+   ],
+   "Două variabile deodată."
+  ],
+  [
+   "Ce ar arăta graficul dacă toate cele trei pahare ar avea câte 9 semințe încolțite?",
+   "trei bare egale",
+   [
+    "o singură bară",
+    "nicio bară",
+    "doar bara lui C"
+   ],
+   "Fiecare bară urcă la 9."
+  ],
+  [
+   "Ce întrebare se poate cerceta cu cântarul?",
+   "Cântărește mai mult un măr sau o pară?",
+   [
+    "Care fruct e mai gustos?",
+    "Ce fruct e mai frumos?",
+    "Ce fruct îmi place?"
+   ],
+   "Cântarul măsoară masa."
+  ],
+  [
+   "Ce întrebare se poate cerceta cu termometrul?",
+   "E mai cald în clasă sau pe hol?",
+   [
+    "Unde e mai frumos?",
+    "Ce loc îmi place?",
+    "Unde e mai vesel?"
+   ],
+   "Termometrul măsoară temperatura."
+  ]
+ ]
+}

@@ -1,0 +1,1634 @@
+{
+ "id": "4-stiinte-circuite-electrice",
+ "titlu": "Circuite electrice simple. Materiale care conduc curentul electric",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Cum se numește drumul închis pe care curge curentul?",
+   "circuit electric",
+   [
+    "linie de tren electric",
+    "cerc de cretă",
+    "fir de ață"
+   ],
+   "Curentul curge doar pe un drum închis."
+  ],
+  [
+   "În ce transformă becul curentul electric?",
+   "lumină",
+   [
+    "sunet",
+    "mișcare",
+    "apă"
+   ],
+   "Becul luminează.",
+   "💡"
+  ],
+  [
+   "În ce transformă fierul de călcat curentul electric?",
+   "căldură",
+   [
+    "lumină colorată",
+    "sunet puternic",
+    "apă rece"
+   ],
+   "Fierul de călcat se încălzește."
+  ],
+  [
+   "În ce transformă ventilatorul curentul electric?",
+   "mișcare",
+   [
+    "căldură",
+    "sunet de sonerie",
+    "lumină"
+   ],
+   "Elicea se învârte."
+  ],
+  [
+   "În ce transformă soneria curentul electric?",
+   "sunet",
+   [
+    "lumină",
+    "mișcare de elice",
+    "căldură"
+   ],
+   "Soneria sună.",
+   "🔔"
+  ],
+  [
+   "Ce sursă de curent are lanterna?",
+   "bateriile",
+   [
+    "priza",
+    "centrala eoliană",
+    "fierul de călcat"
+   ],
+   "Bateriile dau un curent slab.",
+   "🔦"
+  ],
+  [
+   "Cum este curentul din priză?",
+   "foarte puternic",
+   [
+    "foarte slab, ca la baterie",
+    "fără niciun pericol",
+    "bun de joacă"
+   ],
+   "Curentul din priză poate răni grav."
+  ],
+  [
+   "Facem experimente cu priza.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lucrăm doar cu baterii mici."
+  ],
+  [
+   "Cu ce lucrăm la experimente?",
+   "cu baterii mici",
+   [
+    "cu priza",
+    "cu cablurile de pe stâlp",
+    "cu aparate stricate"
+   ],
+   "Bateriile mici au curent slab.",
+   "🔋"
+  ],
+  [
+   "Cu cine lucrăm la experimentele cu circuite?",
+   "cu un adult",
+   [
+    "singuri",
+    "cu un frate mic",
+    "cu un coleg, fără adult"
+   ],
+   "Un adult ne ajută să lucrăm în siguranță."
+  ],
+  [
+   "Ce faci dacă vezi un fir căzut de pe stâlp?",
+   "mă îndepărtez și anunț un adult",
+   [
+    "îl ating cu un băț lung de lemn",
+    "îl ridic de pe jos",
+    "mă apropii să-l văd"
+   ],
+   "Firele căzute sunt foarte periculoase."
+  ],
+  [
+   "Ce număr sună adultul la un fir căzut?",
+   "112",
+   [
+    "111",
+    "911",
+    "121"
+   ],
+   "112 este numărul de urgență.",
+   "📞"
+  ],
+  [
+   "Ce semn are o bornă a bateriei?",
+   "plus",
+   [
+    "egal",
+    "ori",
+    "împărțit"
+   ],
+   "Bateria are borna plus și borna minus."
+  ],
+  [
+   "Câte borne are bateria?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Plus și minus."
+  ],
+  [
+   "Din ce metal sunt firele de legătură?",
+   "cupru",
+   [
+    "aur",
+    "argint",
+    "plumb"
+   ],
+   "Cuprul conduce bine curentul."
+  ],
+  [
+   "Cu ce sunt învelite firele?",
+   "plastic",
+   [
+    "metal",
+    "hârtie udă",
+    "apă"
+   ],
+   "Plasticul e izolator."
+  ],
+  [
+   "Cum se numește firul subțire din bec care luminează?",
+   "filament",
+   [
+    "bornă",
+    "întrerupător",
+    "cablu"
+   ],
+   "Filamentul se încinge și luminează."
+  ],
+  [
+   "Ce face întrerupătorul?",
+   "deschide și închide circuitul",
+   [
+    "face curent singur, ca o baterie",
+    "schimbă culoarea becului",
+    "încarcă bateria"
+   ],
+   "Lamela apăsată închide circuitul."
+  ],
+  [
+   "Becul luminează în circuitul închis.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Drumul curentului e complet."
+  ],
+  [
+   "Becul luminează în circuitul deschis.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Drumul curentului are o întrerupere."
+  ],
+  [
+   "Cum se numește circuitul cu o întrerupere?",
+   "circuit deschis",
+   [
+    "circuit închis",
+    "circuit dublu",
+    "circuit aprins"
+   ],
+   "Becul se stinge."
+  ],
+  [
+   "Cum se numește circuitul fără nicio întrerupere?",
+   "circuit închis",
+   [
+    "circuit deschis",
+    "circuit rupt",
+    "circuit stins"
+   ],
+   "Becul luminează."
+  ],
+  [
+   "Cum se numesc materialele care lasă curentul să treacă?",
+   "conductori electrici",
+   [
+    "izolatori electrici",
+    "consumatori",
+    "întrerupători"
+   ],
+   "Metalele sunt conductori."
+  ],
+  [
+   "Cum se numesc materialele care nu lasă curentul să treacă?",
+   "izolatori electrici",
+   [
+    "conductori electrici",
+    "surse",
+    "baterii"
+   ],
+   "Plasticul e izolator."
+  ],
+  [
+   "Agrafa de metal aprinde becul în circuitul detector.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Metalul este conductor.",
+   "📎"
+  ],
+  [
+   "Rigla de plastic aprinde becul în circuitul detector.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Plasticul este izolator.",
+   "📏"
+  ],
+  [
+   "Ce material e conductor?",
+   "fierul",
+   [
+    "plasticul",
+    "cauciucul",
+    "hârtia"
+   ],
+   "Metalele sunt conductori."
+  ],
+  [
+   "Ce material e izolator?",
+   "cauciucul",
+   [
+    "cuprul",
+    "fierul",
+    "aluminiul"
+   ],
+   "Cauciucul nu lasă curentul să treacă."
+  ],
+  [
+   "Ce material e izolator?",
+   "sticla",
+   [
+    "oțelul",
+    "cuprul",
+    "aluminiul"
+   ],
+   "Sticla e izolator."
+  ],
+  [
+   "Ce material e conductor?",
+   "aluminiul",
+   [
+    "lemnul uscat",
+    "porțelanul",
+    "hârtia"
+   ],
+   "Aluminiul e un metal."
+  ],
+  [
+   "Din ce e mina creionului?",
+   "grafit",
+   [
+    "cupru",
+    "plastic",
+    "sticlă"
+   ],
+   "Grafitul conduce slab curentul.",
+   "✏️"
+  ],
+  [
+   "Cum se aprinde becul cu mina creionului în circuit?",
+   "slab",
+   [
+    "foarte tare",
+    "deloc",
+    "se strică"
+   ],
+   "Grafitul e conductor mai slab."
+  ],
+  [
+   "Apa de la robinet conduce curentul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea ținem aparatele departe de apă.",
+   "🚿"
+  ],
+  [
+   "Corpul nostru conduce curentul.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De aceea curentul din priză e periculos."
+  ],
+  [
+   "Cum atingem aparatele electrice?",
+   "cu mâinile uscate",
+   [
+    "cu mâinile ude",
+    "cu picioarele ude",
+    "cu un pahar de apă"
+   ],
+   "Apa conduce curentul."
+  ],
+  [
+   "Ce facem cu un aparat cu cablul rupt?",
+   "îl arătăm unui adult",
+   [
+    "îl folosim oricum",
+    "îl reparăm singuri",
+    "îl băgăm în apă"
+   ],
+   "Cablul rupt e periculos."
+  ],
+  [
+   "Cum se scoate corect ștecherul din priză?",
+   "trăgând de ștecher",
+   [
+    "trăgând de cablu",
+    "cu mâinile ude",
+    "cu o furculiță"
+   ],
+   "Îl scoate un adult."
+  ],
+  [
+   "Ce piesă a circuitului este becul?",
+   "consumatorul",
+   [
+    "sursa",
+    "întrerupătorul",
+    "borna"
+   ],
+   "Becul folosește curentul."
+  ],
+  [
+   "Ce piesă a circuitului este bateria?",
+   "sursa de curent",
+   [
+    "consumatorul",
+    "întrerupătorul",
+    "filamentul"
+   ],
+   "Bateria dă curentul."
+  ],
+  [
+   "Ce piesă a circuitului sunt firele?",
+   "conductorii de legătură",
+   [
+    "sursa",
+    "consumatorul",
+    "filamentul"
+   ],
+   "Firele duc curentul."
+  ],
+  [
+   "Cum se mai numește bateria?",
+   "pilă electrică",
+   [
+    "bec electric",
+    "întrerupător",
+    "cablu"
+   ],
+   "Bateria e o pilă electrică."
+  ],
+  [
+   "Cum se numește desenul unui circuit cu semne?",
+   "schema circuitului",
+   [
+    "harta orașului",
+    "tabelul de rezultate",
+    "fotografia becului"
+   ],
+   "Schema arată piesele prin semne."
+  ],
+  [
+   "Cum se desenează becul în schemă?",
+   "un cerc cu un X",
+   [
+    "un pătrat gol",
+    "o linie lungă",
+    "un triunghi"
+   ],
+   "Așa se recunoaște becul."
+  ],
+  [
+   "Ce consumator transformă curentul în mișcare?",
+   "motorașul",
+   [
+    "becul",
+    "soneria",
+    "fierul de călcat"
+   ],
+   "Motorașul se învârte."
+  ],
+  [
+   "Ce piesă a lanternei e butonul?",
+   "întrerupătorul",
+   [
+    "sursa",
+    "consumatorul",
+    "filamentul"
+   ],
+   "Butonul deschide și închide circuitul."
+  ],
+  [
+   "Ce se rupe într-un bec ars?",
+   "filamentul",
+   [
+    "bateria",
+    "întrerupătorul",
+    "priza"
+   ],
+   "Circuitul se deschide."
+  ],
+  [
+   "Pe ce stau firele pe stâlpi?",
+   "pe piese de sticlă sau porțelan",
+   [
+    "pe piese de cupru",
+    "pe bucăți de fier",
+    "direct pe metal"
+   ],
+   "Sticla și porțelanul sunt izolatori."
+  ],
+  [
+   "Ce facem când ieșim din cameră?",
+   "stingem lumina",
+   [
+    "aprindem mai multe becuri",
+    "deschidem televizorul",
+    "lăsăm totul pornit"
+   ],
+   "Economisim curentul."
+  ],
+  [
+   "De unde vine curentul din priză?",
+   "de la centralele electrice",
+   [
+    "din baterii mici",
+    "din bec",
+    "din întrerupător"
+   ],
+   "Vine pe fire lungi."
+  ],
+  [
+   "Ce centrală face curent din vânt?",
+   "centrala eoliană",
+   [
+    "hidrocentrala",
+    "termocentrala",
+    "panoul solar"
+   ],
+   "Vântul învârte turbinele."
+  ],
+  [
+   "Lemnul uscat este conductor.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lemnul uscat e izolator."
+  ],
+  [
+   "Hârtia este izolator.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Hârtia nu lasă curentul să treacă."
+  ],
+  [
+   "Ce material e conductor: o monedă sau o gumă de șters?",
+   "moneda",
+   [
+    "guma de șters",
+    "amândouă",
+    "niciuna"
+   ],
+   "Moneda e din metal.",
+   "🪙"
+  ],
+  [
+   "Ce înseamnă scurtcircuit?",
+   "fir direct între borne, fără consumator",
+   [
+    "un circuit foarte lung, cu multe becuri",
+    "un bec care luminează slab",
+    "un întrerupător apăsat"
+   ],
+   "Firul se încinge și bateria se strică."
+  ]
+ ],
+ "normal": [
+  [
+   "Care sunt cele patru piese ale unui circuit simplu?",
+   "sursă, fire, consumator, întrerupător",
+   [
+    "bec, priză, apă și plastic",
+    "baterie, sticlă, hârtie, lemn",
+    "filament, cablu, pernă, pahar de sticlă"
+   ],
+   "Fiecare are rolul ei."
+  ],
+  [
+   "Ce face un circuit să fie închis?",
+   "drumul curentului e complet",
+   [
+    "un fir e desprins de bec",
+    "întrerupătorul e ridicat de tot",
+    "filamentul e rupt"
+   ],
+   "Curentul pleacă din baterie și se întoarce în ea."
+  ],
+  [
+   "Ce face un circuit să fie deschis?",
+   "drumul are o întrerupere",
+   [
+    "toate firele sunt bine legate",
+    "întrerupătorul e apăsat",
+    "becul e nou și bun"
+   ],
+   "Becul se stinge."
+  ],
+  [
+   "Cum închide întrerupătorul circuitul?",
+   "lamela apăsată atinge contactul",
+   [
+    "lamela ridicată atinge becul de sus",
+    "se încălzește foarte tare",
+    "schimbă borna plus în minus"
+   ],
+   "Drumul devine complet."
+  ],
+  [
+   "Pe unde intră și iese curentul din bec?",
+   "prin cele două contacte ale lui",
+   [
+    "doar prin sticla becului",
+    "prin filet și prin aerul din jur",
+    "printr-un singur punct"
+   ],
+   "Unul pe filet, unul jos, la vârf."
+  ],
+  [
+   "Cum se leagă corect firele unui bec la baterie?",
+   "unul la plus, altul la minus",
+   [
+    "amândouă la plus",
+    "amândouă la minus",
+    "unul la baterie, altul în aer"
+   ],
+   "Drumul pleacă de la o bornă și se întoarce la cealaltă."
+  ],
+  [
+   "De ce nu se aprinde becul cu ambele fire legate la borna plus?",
+   "drumul nu se întoarce la minus",
+   [
+    "bateria e prea puternică pentru bec",
+    "firele sunt prea scurte",
+    "becul e prea mic"
+   ],
+   "Circuitul nu e complet."
+  ],
+  [
+   "De ce trebuie ca firele să aibă capetele fără înveliș?",
+   "plasticul oprește curentul",
+   [
+    "plasticul face becul mai luminos",
+    "plasticul e conductor",
+    "cuprul e izolator"
+   ],
+   "Contactul se face prin metal."
+  ],
+  [
+   "De ce e periculos scurtcircuitul?",
+   "firul se încinge și bateria se strică",
+   [
+    "becul se aprinde prea frumos și prea tare",
+    "firul se răcește",
+    "nu se întâmplă nimic"
+   ],
+   "Nu legăm fir direct între borne."
+  ],
+  [
+   "Ce semne are bateria în schemă?",
+   "o linie lungă și una scurtă",
+   [
+    "un cerc cu un X",
+    "un pătrat gol",
+    "o linie care se poate ridica"
+   ],
+   "Așa se desenează sursa."
+  ],
+  [
+   "Cum se desenează întrerupătorul în schemă?",
+   "o linie care se poate ridica",
+   [
+    "un cerc cu un X",
+    "două linii, una lungă, una scurtă",
+    "un triunghi plin"
+   ],
+   "Linia ridicată înseamnă circuit deschis."
+  ],
+  [
+   "Cum funcționează circuitul detector?",
+   "becul aprins arată un conductor",
+   [
+    "dacă becul se stinge, obiectul e conductor",
+    "becul arată culoarea obiectului",
+    "becul arată greutatea"
+   ],
+   "Obiectul închide pauza dintre clești."
+  ],
+  [
+   "Ce grup are doar conductori?",
+   "fier, cupru, aluminiu, oțel",
+   [
+    "plastic, cauciuc, sticlă, hârtie",
+    "fier, plastic, lemn, cupru",
+    "sticlă, porțelan, cupru, hârtie"
+   ],
+   "Metalele sunt conductori."
+  ],
+  [
+   "Ce grup are doar izolatori?",
+   "plastic, cauciuc, sticlă, porțelan",
+   [
+    "fier, cupru, aluminiu și oțel inoxidabil",
+    "plastic, fier, sticlă, cupru",
+    "oțel, hârtie, cauciuc, aluminiu"
+   ],
+   "Ei nu lasă curentul să treacă."
+  ],
+  [
+   "De ce cablul are cupru înăuntru și plastic pe dinafară?",
+   "cuprul conduce, plasticul ne apără",
+   [
+    "plasticul conduce, cuprul ne apără",
+    "amândouă conduc la fel",
+    "amândouă sunt izolatori"
+   ],
+   "Cuprul e conductor, plasticul izolator."
+  ],
+  [
+   "De ce uneltele electricienilor au mânere de cauciuc?",
+   "cauciucul e izolator",
+   [
+    "cauciucul e conductor",
+    "cauciucul e mai frumos",
+    "cauciucul e mai ușor ca metalul"
+   ],
+   "Mânerul îi apără mâna."
+  ],
+  [
+   "De ce nu folosim aparate din priză lângă cadă?",
+   "apa conduce curentul",
+   [
+    "apa e un izolator foarte bun",
+    "cada e din plastic",
+    "aparatele se răcesc"
+   ],
+   "Curentul poate trece prin apă și prin corp."
+  ],
+  [
+   "Ce material e conductor, deși nu e metal?",
+   "grafitul",
+   [
+    "plasticul",
+    "sticla",
+    "porțelanul"
+   ],
+   "Mina creionului conduce slab."
+  ],
+  [
+   "De ce becul se aprinde doar slab cu mina creionului?",
+   "grafitul conduce mai slab",
+   [
+    "grafitul e un izolator foarte bun",
+    "bateria e prea nouă",
+    "mina e prea lungă"
+   ],
+   "Curentul trece, dar mai greu."
+  ],
+  [
+   "De ce firele de pe stâlpi stau pe piese de porțelan?",
+   "porțelanul e izolator",
+   [
+    "porțelanul conduce curentul",
+    "porțelanul e mai ieftin decât lemnul",
+    "ca să arate frumos"
+   ],
+   "Porțelanul e izolator."
+  ],
+  [
+   "De ce pasărea de pe fir nu pățește nimic?",
+   "nu atinge pământul",
+   [
+    "pasărea e din plastic",
+    "firul nu are curent",
+    "pasărea are pene de cupru"
+   ],
+   "Prin ea curentul nu are drum."
+  ],
+  [
+   "De ce un om lângă un fir căzut e în pericol?",
+   "curentul poate trece prin el",
+   [
+    "omul e un izolator perfect",
+    "firul căzut nu mai are curent",
+    "pământul oprește curentul"
+   ],
+   "Nu ne apropiem de firele căzute."
+  ],
+  [
+   "Ce piese ale lanternei sunt conductorii?",
+   "lamelele de metal",
+   [
+    "bateriile",
+    "becul",
+    "butonul de plastic"
+   ],
+   "Lamelele duc curentul."
+  ],
+  [
+   "Lanterna nu merge. Ce verifici?",
+   "bateriile, contactele și becul",
+   [
+    "culoarea lanternei și a butonului",
+    "greutatea ei",
+    "dacă e zi sau noapte"
+   ],
+   "Caută defectul pas cu pas."
+  ],
+  [
+   "De ce becul ars nu mai luminează?",
+   "filamentul s-a rupt",
+   [
+    "bateria s-a umplut",
+    "firele au devenit izolatori",
+    "întrerupătorul s-a închis"
+   ],
+   "Drumul curentului are o întrerupere."
+  ],
+  [
+   "Ce aparat transformă curentul în căldură?",
+   "fierul de călcat",
+   [
+    "ventilatorul",
+    "soneria",
+    "telecomanda"
+   ],
+   "Fierul de călcat se încinge."
+  ],
+  [
+   "Ce aparat transformă curentul în mișcare?",
+   "ventilatorul",
+   [
+    "becul",
+    "fierul de călcat",
+    "soneria"
+   ],
+   "Elicea se învârte."
+  ],
+  [
+   "Ce face întrerupătorul de pe perete cu becul din tavan?",
+   "deschide și închide circuitul",
+   [
+    "face curent nou pentru bec",
+    "încarcă becul",
+    "schimbă culoarea luminii din cameră"
+   ],
+   "La fel ca întrerupătorul din circuitul nostru."
+  ],
+  [
+   "Ce aparate funcționează cu baterii?",
+   "lanterna și telecomanda",
+   [
+    "frigiderul și mașina de spălat",
+    "cuptorul electric",
+    "aragazul electric"
+   ],
+   "Ele au nevoie de curent slab."
+  ],
+  [
+   "Ce aparate se pun în priză?",
+   "frigiderul și mașina de spălat",
+   [
+    "lanterna de buzunar",
+    "telecomanda",
+    "ceasul de mână cu baterie mică"
+   ],
+   "Aparatele mari au nevoie de curent puternic."
+  ],
+  [
+   "Care centrală face curent din apa care curge?",
+   "hidrocentrala",
+   [
+    "centrala eoliană",
+    "panoul solar",
+    "termocentrala"
+   ],
+   "Apa învârte turbinele."
+  ],
+  [
+   "Cine scoate ștecherul din priză?",
+   "un adult",
+   [
+    "copilul mic",
+    "oricine, cu mâna udă",
+    "fratele de 5 ani"
+   ],
+   "Trăgând de ștecher, nu de cablu."
+  ],
+  [
+   "Ce faci dacă observi că un cablu e rupt?",
+   "anunț un adult",
+   [
+    "îl lipesc cu bandă singur",
+    "îl folosesc oricum",
+    "îl bag în apă"
+   ],
+   "Cablul rupt e periculos."
+  ],
+  [
+   "Ce material din circuitul detector aprinde becul?",
+   "cheia de fier",
+   [
+    "radiera",
+    "bucata de sticlă",
+    "bețișorul de lemn uscat"
+   ],
+   "Fierul e conductor."
+  ],
+  [
+   "Ce material din circuitul detector NU aprinde becul?",
+   "paharul de sticlă",
+   [
+    "cheia de fier",
+    "moneda de 50 de bani",
+    "sârma de cupru"
+   ],
+   "Sticla e izolator."
+  ],
+  [
+   "Ce înseamnă „bornă”?",
+   "capăt de legătură al bateriei",
+   [
+    "firul din interiorul becului",
+    "butonul lanternei",
+    "învelișul de plastic"
+   ],
+   "Bateria are borna plus și borna minus."
+  ],
+  [
+   "De ce prindem firul de partea fără plastic?",
+   "ca metalul să atingă metalul",
+   [
+    "ca plasticul să conducă curentul",
+    "ca firul să se încălzească",
+    "ca bateria să se descarce"
+   ],
+   "Plasticul izolează."
+  ],
+  [
+   "Cum economisim curentul electric?",
+   "stingem lumina în camera goală",
+   [
+    "lăsăm becurile aprinse toată ziua",
+    "pornim toate aparatele",
+    "deschidem frigiderul des"
+   ],
+   "Curentul nu trebuie risipit."
+  ],
+  [
+   "Ce folosim ziua, în loc de becuri?",
+   "lumina zilei",
+   [
+    "toate becurile din casă",
+    "lanterna",
+    "televizorul"
+   ],
+   "Ne bucurăm de lumina Soarelui."
+  ],
+  [
+   "Ce se întâmplă în circuit când apeși butonul lanternei?",
+   "circuitul se închide",
+   [
+    "bateria iese singură din lanternă",
+    "becul se rupe",
+    "circuitul se deschide"
+   ],
+   "Butonul e întrerupătorul."
+  ],
+  [
+   "Ce material e cel mai potrivit pentru firul care duce curentul?",
+   "cuprul",
+   [
+    "lemnul",
+    "sticla",
+    "cauciucul"
+   ],
+   "Cuprul e un conductor bun."
+  ],
+  [
+   "Ce material e cel mai potrivit pentru învelișul firului?",
+   "plasticul",
+   [
+    "cuprul",
+    "fierul",
+    "aluminiul"
+   ],
+   "Plasticul ne apără."
+  ],
+  [
+   "Ce face filamentul când trece curentul?",
+   "se încinge și luminează",
+   [
+    "se topește imediat",
+    "se face rece ca gheața",
+    "se transformă în apă"
+   ],
+   "Așa dă lumină becul."
+  ],
+  [
+   "Ce se întâmplă dacă desprindem un fir de la bec?",
+   "becul se stinge",
+   [
+    "becul luminează mai tare",
+    "bateria explodează",
+    "firul devine izolator"
+   ],
+   "Circuitul devine deschis."
+  ],
+  [
+   "De ce corpul ud e mai în pericol la curent?",
+   "apa conduce curentul",
+   [
+    "apa e izolator perfect",
+    "corpul ud e mai greu",
+    "curentul nu trece prin apă"
+   ],
+   "Atingem aparatele cu mâinile uscate."
+  ],
+  [
+   "Ce material e conductor: o lingură de oțel sau o lingură de lemn?",
+   "lingura de oțel",
+   [
+    "lingura de lemn",
+    "amândouă",
+    "niciuna"
+   ],
+   "Oțelul e metal."
+  ],
+  [
+   "Ce semn din schemă e un cerc cu un X?",
+   "becul",
+   [
+    "bateria",
+    "întrerupătorul",
+    "firul"
+   ],
+   "Așa se desenează becul."
+  ],
+  [
+   "Ce rol are consumatorul în circuit?",
+   "folosește curentul",
+   [
+    "dă curentul",
+    "deschide circuitul",
+    "izolează firele"
+   ],
+   "Becul, motorașul sau soneria."
+  ],
+  [
+   "Ce piesă a circuitului este întrerupătorul de pe perete?",
+   "întrerupătorul",
+   [
+    "sursa de curent",
+    "consumatorul",
+    "borna minus"
+   ],
+   "Deschide și închide circuitul."
+  ],
+  [
+   "Ce material e izolator: porțelanul sau oțelul?",
+   "porțelanul",
+   [
+    "oțelul",
+    "amândouă",
+    "niciunul"
+   ],
+   "Porțelanul nu lasă curentul să treacă."
+  ],
+  [
+   "Ce material e conductor: cuprul sau sticla?",
+   "cuprul",
+   [
+    "sticla",
+    "amândouă",
+    "niciunul"
+   ],
+   "Cuprul e un metal."
+  ],
+  [
+   "Ce stare are circuitul când lamela întrerupătorului e ridicată?",
+   "deschis",
+   [
+    "închis",
+    "scurtcircuit",
+    "aprins"
+   ],
+   "Drumul are o întrerupere."
+  ],
+  [
+   "Ce stare are circuitul când lamela întrerupătorului e apăsată?",
+   "închis",
+   [
+    "deschis",
+    "rupt",
+    "stins"
+   ],
+   "Drumul e complet."
+  ],
+  [
+   "Ce țesătură e izolator, când e uscată?",
+   "bumbacul",
+   [
+    "cuprul",
+    "fierul",
+    "aluminiul"
+   ],
+   "Țesăturile uscate sunt izolatori."
+  ]
+ ],
+ "greu": [
+  [
+   "Andrei leagă ambele fire ale becului la borna plus. Ce trebuie să schimbe?",
+   "să mute un fir la borna minus",
+   [
+    "să pună încă un fir la borna plus",
+    "să schimbe becul",
+    "să ude firele"
+   ],
+   "Drumul trebuie să se întoarcă la cealaltă bornă."
+  ],
+  [
+   "Maria prinde firul de partea cu plastic. De ce nu se aprinde becul?",
+   "plasticul izolează",
+   [
+    "plasticul conduce prea tare",
+    "bateria e nouă",
+    "becul e prea mic"
+   ],
+   "Contactul trebuie făcut prin metal."
+  ],
+  [
+   "Lanterna lui Ion nu luminează. Bateriile sunt noi și contactele curate. Ce verifică mai departe?",
+   "becul, poate filamentul e rupt",
+   [
+    "culoarea lanternei",
+    "bateria, încă o dată, de mai multe ori",
+    "lungimea lanternei"
+   ],
+   "Caută defectul pas cu pas."
+  ],
+  [
+   "Care schemă arată un circuit închis?",
+   "întrerupător coborât, fire la ambele borne",
+   [
+    "întrerupător ridicat",
+    "un fir desprins de bec",
+    "ambele fire la plus"
+   ],
+   "Drumul e complet."
+  ],
+  [
+   "În circuitul detector, becul se aprinde slab. Ce poate fi între clești?",
+   "mina de creion",
+   [
+    "o agrafă de metal",
+    "o riglă de plastic",
+    "un pahar de sticlă"
+   ],
+   "Grafitul conduce mai slab."
+  ],
+  [
+   "În circuitul detector, becul nu se aprinde. Ce poate fi între clești?",
+   "o radieră",
+   [
+    "o cheie de fier",
+    "o monedă",
+    "o sârmă de cupru"
+   ],
+   "Radiera e izolator."
+  ],
+  [
+   "În circuitul detector, becul se aprinde tare. Ce poate fi între clești?",
+   "o sârmă de cupru",
+   [
+    "o bucată de lemn uscat",
+    "un dop de plută",
+    "o bucată de hârtie"
+   ],
+   "Cuprul e un conductor bun."
+  ],
+  [
+   "Din 6 obiecte (cheie, riglă de plastic, monedă, pahar, agrafă, radieră), câte sunt conductori?",
+   "3",
+   [
+    "2",
+    "4",
+    "6"
+   ],
+   "Cheia, moneda și agrafa."
+  ],
+  [
+   "Din 5 obiecte (cui, creion de lemn, sârmă de cupru, nasture de plastic, lingură de oțel), câte sunt izolatori?",
+   "2",
+   [
+    "3",
+    "1",
+    "5"
+   ],
+   "Creionul de lemn și nasturele de plastic."
+  ],
+  [
+   "Care pereche piesă – rol e corectă?",
+   "bateria – sursa de curent",
+   [
+    "becul – sursa de curent",
+    "firul – consumatorul",
+    "întrerupătorul – sursa"
+   ],
+   "Bateria dă curentul."
+  ],
+  [
+   "Care pereche piesă – rol e corectă?",
+   "becul – consumatorul",
+   [
+    "bateria – consumatorul",
+    "firul – întrerupătorul",
+    "butonul – sursa"
+   ],
+   "Becul folosește curentul."
+  ],
+  [
+   "Care pereche din lanternă e corectă?",
+   "butonul – întrerupătorul",
+   [
+    "becul – sursa",
+    "bateriile – consumatorul",
+    "lamelele – întrerupătorul"
+   ],
+   "Butonul deschide și închide circuitul."
+  ],
+  [
+   "De ce e periculos să legi un fir direct de la plus la minus?",
+   "e scurtcircuit",
+   [
+    "becul se aprinde mai frumos",
+    "bateria se încarcă singură",
+    "circuitul devine izolator"
+   ],
+   "Nu există consumator pe drum."
+  ],
+  [
+   "Ce diferență e între un circuit închis și un scurtcircuit?",
+   "în scurtcircuit lipsește consumatorul",
+   [
+    "în scurtcircuit becul luminează mai tare",
+    "nu e nicio diferență",
+    "circuitul închis nu are baterie"
+   ],
+   "Firul direct se încinge."
+  ],
+  [
+   "De ce piesele de pe stâlpi sunt de porțelan, nu de fier?",
+   "porțelanul nu conduce curentul",
+   [
+    "fierul e prea ușor",
+    "porțelanul conduce mai bine",
+    "fierul e izolator"
+   ],
+   "Curentul nu trebuie să treacă în stâlp."
+  ],
+  [
+   "Ce ar fi greșit la un cablu cu înveliș de aluminiu?",
+   "învelișul ar conduce curentul",
+   [
+    "ar fi prea ușor",
+    "nu ar conduce deloc",
+    "ar fi un izolator perfect"
+   ],
+   "Învelișul trebuie să fie izolator."
+  ],
+  [
+   "De ce o pasăre pe un fir nu pățește nimic, dar un om lângă un fir căzut da?",
+   "pasărea nu atinge pământul, omul da",
+   [
+    "pasărea e mai ușoară decât omul",
+    "omul e din plastic",
+    "firul căzut nu mai are curent"
+   ],
+   "Curentul are drum prin om spre pământ."
+  ],
+  [
+   "Care regulă de siguranță e GREȘITĂ?",
+   "tragem ștecherul de cablu",
+   [
+    "lucrăm doar cu baterii mici",
+    "nu atingem firele căzute",
+    "ținem aparatele departe de apă"
+   ],
+   "Tragem de ștecher, și doar un adult."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "lemnul ud e un izolator sigur",
+   [
+    "metalele sunt conductori",
+    "grafitul conduce slab",
+    "plasticul e izolator electric"
+   ],
+   "Apa conduce curentul, deci lemnul ud nu e sigur."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "curentul din priză e slab ca cel din baterie",
+   [
+    "bateria are două borne",
+    "becul are filament",
+    "cuprul e conductor"
+   ],
+   "Curentul din priză e foarte puternic."
+  ],
+  [
+   "Care afirmație este ADEVĂRATĂ?",
+   "un bec ars deschide circuitul",
+   [
+    "un bec ars închide circuitul",
+    "filamentul e izolator",
+    "becul ars luminează slab, dar luminează"
+   ],
+   "Filamentul rupt întrerupe drumul."
+  ],
+  [
+   "Becul se stinge când ridici lamela întrerupătorului. De ce?",
+   "drumul curentului s-a întrerupt",
+   [
+    "bateria s-a terminat",
+    "filamentul s-a rupt",
+    "firele au devenit plastic"
+   ],
+   "Circuitul devine deschis."
+  ],
+  [
+   "Un circuit are 2 baterii, 3 fire, un bec și un întrerupător. Câte piese are în total?",
+   "7",
+   [
+    "5",
+    "6",
+    "4"
+   ],
+   "2 + 3 + 1 + 1 = 7."
+  ],
+  [
+   "O lanternă folosește 2 baterii. Câte baterii trebuie pentru 4 lanterne?",
+   "8",
+   [
+    "6",
+    "4",
+    "2"
+   ],
+   "4 × 2 = 8."
+  ],
+  [
+   "Un bec stă aprins 5 ore pe zi. Câte ore stă aprins într-o săptămână?",
+   "35",
+   [
+    "12",
+    "30",
+    "57"
+   ],
+   "5 × 7 = 35."
+  ],
+  [
+   "Dacă stingi lumina și economisești 2 ore pe zi, câte ore economisești în 10 zile?",
+   "20",
+   [
+    "12",
+    "10",
+    "200"
+   ],
+   "2 × 10 = 20."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai pune un dop de plută în locul întrerupătorului închis?",
+   "circuitul ar fi deschis",
+   [
+    "becul ar lumina mai tare",
+    "s-ar face scurtcircuit",
+    "bateria s-ar încărca"
+   ],
+   "Pluta e izolator."
+  ],
+  [
+   "Ce s-ar întâmpla dacă ai pune o agrafă de metal în locul întrerupătorului deschis?",
+   "circuitul s-ar închide",
+   [
+    "circuitul ar rămâne deschis",
+    "becul s-ar arde",
+    "s-ar face scurtcircuit"
+   ],
+   "Agrafa e conductor."
+  ],
+  [
+   "De ce electricianul poartă mănuși de cauciuc?",
+   "cauciucul e izolator",
+   [
+    "cauciucul conduce mai bine",
+    "ca să nu-i fie frig",
+    "ca să țină firele lipite"
+   ],
+   "Curentul nu trece prin cauciuc."
+  ],
+  [
+   "De ce e periculos să atingi un întrerupător cu mâna udă?",
+   "apa conduce curentul",
+   [
+    "apa izolează mâna",
+    "întrerupătorul se răcește",
+    "mâna udă alunecă doar"
+   ],
+   "Atingem aparatele cu mâinile uscate."
+  ],
+  [
+   "Ce piesă lipsește dintr-un circuit cu baterie, fire și întrerupător, ca să aprindă ceva?",
+   "consumatorul",
+   [
+    "încă o baterie",
+    "un fir de plastic",
+    "o bucată de sticlă"
+   ],
+   "Consumatorul folosește curentul."
+  ],
+  [
+   "Elena vrea un circuit cu sonerie. Ce piesă înlocuiește becul?",
+   "soneria",
+   [
+    "bateria",
+    "întrerupătorul",
+    "firul de plastic"
+   ],
+   "Soneria transformă curentul în sunet."
+  ],
+  [
+   "Ce transformă un motoraș pus în locul becului?",
+   "curentul în mișcare",
+   [
+    "curentul în lumină",
+    "mișcarea în curent",
+    "curentul în apă rece"
+   ],
+   "Motorașul e consumator."
+  ],
+  [
+   "Ce ordine urmează curentul într-un circuit închis?",
+   "baterie, fir, bec, fir, baterie",
+   [
+    "bec, baterie, priză",
+    "fir, apă, bec",
+    "baterie, bec, aer, pământ, baterie"
+   ],
+   "Curentul pleacă și se întoarce în baterie."
+  ],
+  [
+   "De ce nu facem experimente cu priza, chiar dacă știm să facem circuitul?",
+   "poate răni foarte grav",
+   [
+    "priza nu are curent",
+    "priza e izolator",
+    "priza e la fel ca bateria"
+   ],
+   "Lucrăm doar cu baterii mici."
+  ],
+  [
+   "Ce face o centrală electrică?",
+   "produce curent",
+   [
+    "consumă curentul din baterii",
+    "izolează firele",
+    "aprinde un singur bec"
+   ],
+   "Curentul vine pe fire lungi."
+  ],
+  [
+   "Ce centrale folosesc surse care nu se termină?",
+   "eoliene, hidrocentrale, panouri solare",
+   [
+    "termocentralele pe cărbune",
+    "doar bateriile mici de lanternă",
+    "toate la fel"
+   ],
+   "Vântul, apa și Soarele nu se termină."
+  ],
+  [
+   "Care obiect ar fi cel mai bun mâner pentru o șurubelniță de electrician?",
+   "cauciuc",
+   [
+    "oțel",
+    "cupru",
+    "aluminiu"
+   ],
+   "Mânerul trebuie să fie izolator."
+  ],
+  [
+   "Ce material ai folosi ca să repari un fir de legătură rupt?",
+   "o bucată de sârmă de cupru",
+   [
+    "o bucată de ață",
+    "o bandă de hârtie",
+    "un fir de lână"
+   ],
+   "Cuprul conduce curentul."
+  ],
+  [
+   "Ce s-ar întâmpla cu becul dacă firul ar fi din ață, nu din cupru?",
+   "nu s-ar aprinde",
+   [
+    "s-ar aprinde mai tare",
+    "s-ar arde",
+    "ar lumina colorat"
+   ],
+   "Ața e izolator."
+  ],
+  [
+   "Ce verifici întâi când întrerupătorul e apăsat, dar becul nu se aprinde?",
+   "dacă firele sunt legate",
+   [
+    "culoarea becului",
+    "dacă e zi",
+    "greutatea bateriei"
+   ],
+   "Caută întreruperea din drum."
+  ],
+  [
+   "Ce se întâmplă cu un circuit dacă bateria e descărcată?",
+   "becul nu se aprinde",
+   [
+    "becul luminează mai tare",
+    "circuitul devine scurtcircuit",
+    "firele devin izolatori"
+   ],
+   "Sursa nu mai dă curent."
+  ],
+  [
+   "Ce greșeală e în propoziția „Firul de pe stâlp stă pe o piesă de fier ca să nu treacă curentul în stâlp”?",
+   "piesa trebuie să fie de porțelan",
+   [
+    "fierul e izolator",
+    "firul nu are curent",
+    "nu e nicio greșeală"
+   ],
+   "Fierul e conductor."
+  ],
+  [
+   "Un copil vede un fir căzut după furtună. Care e ordinea corectă?",
+   "se îndepărtează și anunță un adult",
+   [
+    "îl atinge cu un băț, apoi pleacă",
+    "îl ridică și îl duce acasă",
+    "îl fotografiază de aproape"
+   ],
+   "Nu ne apropiem de firele căzute."
+  ],
+  [
+   "De ce un bec cu filament se încălzește și el?",
+   "filamentul se încinge ca să lumineze",
+   [
+    "becul are o sobă mică",
+    "sticla face căldură singură",
+    "bateria e fierbinte ca un fier de călcat"
+   ],
+   "Curentul încinge filamentul."
+  ],
+  [
+   "Ce două materiale ai pune între clești ca să vezi o diferență clară de lumină?",
+   "o sârmă de cupru și mina de creion",
+   [
+    "o riglă și o radieră",
+    "un pahar și o hârtie",
+    "un dop și un nasture de plastic"
+   ],
+   "Cuprul aprinde tare, grafitul slab."
+  ],
+  [
+   "De ce lucrăm doar cu baterii mici?",
+   "au curent slab, fără pericol mare",
+   [
+    "au curent foarte puternic",
+    "sunt mai frumoase",
+    "se găsesc în priză"
+   ],
+   "Curentul din priză e periculos."
+  ],
+  [
+   "Un circuit are bateria, un fir, un bec și un al doilea fir care atinge doar plasticul. Ce stare are?",
+   "deschis",
+   [
+    "închis",
+    "scurtcircuit",
+    "aprins puternic"
+   ],
+   "Plasticul izolează."
+  ],
+  [
+   "O lanternă are 2 baterii, iar fiecare baterie are 2 borne. Câte borne sunt în total?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "2 × 2 = 4 borne."
+  ],
+  [
+   "Un bec consumă curent 3 ore pe seară. Câte ore în 6 seri?",
+   "18",
+   [
+    "9",
+    "12",
+    "36"
+   ],
+   "3 × 6 = 18."
+  ],
+  [
+   "Ce obiect ar închide circuitul detector?",
+   "o cheie de fier",
+   [
+    "o riglă de lemn",
+    "o gumă de șters",
+    "un pahar de sticlă"
+   ],
+   "Fierul e conductor."
+  ],
+  [
+   "Ce obiect NU ar închide circuitul detector?",
+   "un nasture de plastic",
+   [
+    "o agrafă de oțel",
+    "o monedă",
+    "o lingură de metal"
+   ],
+   "Plasticul e izolator."
+  ],
+  [
+   "Ce piesă trebuie schimbată când filamentul e rupt?",
+   "becul",
+   [
+    "bateria",
+    "firele",
+    "întrerupătorul"
+   ],
+   "Filamentul e în interiorul becului."
+  ],
+  [
+   "Care e cel mai sigur loc pentru un uscător de păr pornit?",
+   "departe de chiuvetă și cadă",
+   [
+    "lângă cadă plină",
+    "pe marginea chiuvetei",
+    "în apă"
+   ],
+   "Apa conduce curentul."
+  ],
+  [
+   "Ce face curentul dacă drumul e întrerupt?",
+   "nu mai curge",
+   [
+    "curge mai repede",
+    "sare prin aer",
+    "se întoarce în priză"
+   ],
+   "Circuitul deschis oprește curentul."
+  ]
+ ]
+}

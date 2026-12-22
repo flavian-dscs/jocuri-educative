@@ -1,0 +1,1654 @@
+{
+ "id": "4-stiinte-proprietatile-apei",
+ "titlu": "Proprietățile apei. Utilizări ale apei în diferite stări de agregare",
+ "clasa": 4,
+ "materie": "stiinte",
+ "usor": [
+  [
+   "Ce culoare are apa curată?",
+   "nu are culoare",
+   [
+    "albastru deschis, ca cerul",
+    "albă, ca laptele",
+    "verde, ca iarba"
+   ],
+   "Apa curată este incoloră.",
+   "💧"
+  ],
+  [
+   "Cum spunem despre apa curată, care nu are culoare?",
+   "incoloră",
+   [
+    "inodoră",
+    "insipidă",
+    "colorată"
+   ],
+   "Incolor înseamnă fără culoare."
+  ],
+  [
+   "Cum spunem despre apa curată, care nu are miros?",
+   "inodoră",
+   [
+    "incoloră",
+    "insipidă",
+    "parfumată"
+   ],
+   "Inodor înseamnă fără miros."
+  ],
+  [
+   "Cum spunem despre apa curată, care nu are gust?",
+   "insipidă",
+   [
+    "incoloră",
+    "inodoră",
+    "sărată"
+   ],
+   "Insipid înseamnă fără gust."
+  ],
+  [
+   "Cum spunem despre apa prin care vedem literele de pe o foaie?",
+   "transparentă",
+   [
+    "opacă, ca laptele",
+    "colorată în albastru",
+    "întunecată și tulbure"
+   ],
+   "Prin apa curată vedem ca printr-un geam."
+  ],
+  [
+   "Prin ce vedem lingurița: prin apă sau prin lapte?",
+   "prin apă",
+   [
+    "prin lapte",
+    "prin amândouă la fel",
+    "prin niciunul"
+   ],
+   "Apa este transparentă, laptele nu.",
+   "🥛"
+  ],
+  [
+   "Ce formă are apa lichidă?",
+   "forma vasului",
+   [
+    "formă de cub mereu",
+    "formă de bilă rotundă",
+    "o formă proprie, fixă"
+   ],
+   "Apa lichidă curge și ia forma vasului."
+  ],
+  [
+   "Gheața are formă proprie.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Gheața este solidă și își păstrează forma.",
+   "🧊"
+  ],
+  [
+   "La câte grade îngheață apa curată?",
+   "0 grade",
+   [
+    "100 de grade",
+    "10 grade",
+    "50 de grade"
+   ],
+   "Apa îngheață la zero grade Celsius.",
+   "🌡️"
+  ],
+  [
+   "La câte grade fierbe apa curată, la nivelul mării?",
+   "100 de grade",
+   [
+    "0 grade",
+    "50 de grade",
+    "200 de grade"
+   ],
+   "Apa fierbe la o sută de grade Celsius."
+  ],
+  [
+   "Cu ce instrument măsurăm temperatura apei?",
+   "termometrul",
+   [
+    "cântarul",
+    "rigla",
+    "ceasul"
+   ],
+   "Termometrul arată gradele."
+  ],
+  [
+   "Gheața și zăpada sunt apă în stare ___.",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de abur"
+   ],
+   "Gheața și zăpada sunt apă solidă.",
+   "❄️"
+  ],
+  [
+   "Apa din pahar este în stare ___.",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "de gheață"
+   ],
+   "Apa din pahar curge."
+  ],
+  [
+   "Vaporii de apă din aer sunt apă în stare ___.",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă",
+    "de zăpadă"
+   ],
+   "Vaporii nu îi vedem."
+  ],
+  [
+   "Cum se numește trecerea gheții în apă lichidă?",
+   "topire",
+   [
+    "înghețare",
+    "fierbere",
+    "condensare"
+   ],
+   "Gheața se topește la căldură."
+  ],
+  [
+   "Cum se numește trecerea apei lichide în gheață?",
+   "înghețare",
+   [
+    "topire",
+    "evaporare",
+    "dizolvare"
+   ],
+   "Apa îngheață la frig."
+  ],
+  [
+   "Ce face apa când îngheață?",
+   "se umflă",
+   [
+    "se micșorează mult",
+    "dispare de tot",
+    "se face mai grea"
+   ],
+   "Apa înghețată ocupă mai mult loc."
+  ],
+  [
+   "Ce fac cuburile de gheață într-un pahar cu apă?",
+   "plutesc",
+   [
+    "se scufundă",
+    "se ascund la fund",
+    "se fac nisip"
+   ],
+   "Gheața e mai ușoară decât apa.",
+   "🧊"
+  ],
+  [
+   "Lacul îngheață de jos în sus.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Lacul îngheață de sus în jos."
+  ],
+  [
+   "Ce se întâmplă cu sarea pusă în apă și amestecată?",
+   "se dizolvă",
+   [
+    "plutește deasupra",
+    "se face gheață",
+    "rămâne bulgăre"
+   ],
+   "Apa capătă gust sărat.",
+   "🧂"
+  ],
+  [
+   "Ce se întâmplă cu zahărul pus în apă și amestecat?",
+   "se dizolvă",
+   [
+    "se duce la fund mereu",
+    "plutește deasupra",
+    "se face nisip"
+   ],
+   "Zahărul se dizolvă în apă.",
+   "🍬"
+  ],
+  [
+   "Ce se întâmplă cu nisipul pus în apă?",
+   "se așază la fund",
+   [
+    "se dizolvă complet",
+    "plutește deasupra",
+    "se transformă în sare"
+   ],
+   "Nisipul nu se dizolvă."
+  ],
+  [
+   "Ce face uleiul pus în apă?",
+   "se adună deasupra",
+   [
+    "se dizolvă complet",
+    "se duce la fund",
+    "se face gheață"
+   ],
+   "Uleiul nu se dizolvă în apă."
+  ],
+  [
+   "Ce gust are apa mării?",
+   "sărat",
+   [
+    "dulce",
+    "fără gust",
+    "acru"
+   ],
+   "Apa mării are multă sare dizolvată.",
+   "🌊"
+  ],
+  [
+   "În ce apă se dizolvă mai repede zahărul?",
+   "în apa caldă",
+   [
+    "în apa rece",
+    "în apa înghețată",
+    "la fel în oricare"
+   ],
+   "Căldura grăbește dizolvarea.",
+   "☕"
+  ],
+  [
+   "Fără apă nu există viață.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Toate viețuitoarele au nevoie de apă."
+  ],
+  [
+   "Cât din corpul nostru este apă?",
+   "mai mult de jumătate",
+   [
+    "foarte puțin",
+    "nimic",
+    "toate oasele"
+   ],
+   "Mai mult de jumătate din corp este apă."
+  ],
+  [
+   "De unde iau plantele apa?",
+   "din sol",
+   [
+    "din aer, prin flori",
+    "din lumina Soarelui",
+    "din frunzele căzute"
+   ],
+   "Rădăcinile iau apa din sol.",
+   "🌱"
+  ],
+  [
+   "La ce folosim gheața?",
+   "la răcirea băuturilor",
+   [
+    "la călcatul hainelor",
+    "la gătitul legumelor",
+    "la stingerea focului"
+   ],
+   "Gheața răcește."
+  ],
+  [
+   "La ce folosim aburul?",
+   "la călcatul hainelor",
+   [
+    "la răcirea băuturilor",
+    "la patinaj",
+    "la răcirea peștelui"
+   ],
+   "Aburul netezește hainele."
+  ],
+  [
+   "Cu ce stare a apei patinăm?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de abur"
+   ],
+   "Patinoarul e din gheață.",
+   "⛸️"
+  ],
+  [
+   "Cu ce sting pompierii incendiile?",
+   "cu apă",
+   [
+    "cu abur",
+    "cu gheață",
+    "cu nisip ud de mare"
+   ],
+   "Pompierii folosesc apă lichidă.",
+   "🚒"
+  ],
+  [
+   "Ce învârte apa care curge la hidrocentrală?",
+   "turbinele",
+   [
+    "roțile mașinilor",
+    "pânzele vapoarelor",
+    "morile de vânt"
+   ],
+   "Turbinele fac curent electric."
+  ],
+  [
+   "Cine lucrează cu aburul fierbinte?",
+   "adulții",
+   [
+    "copiii mici",
+    "toți elevii",
+    "nimeni niciodată"
+   ],
+   "Aburul arde pielea."
+  ],
+  [
+   "Ce înseamnă apa potabilă?",
+   "apă bună de băut",
+   [
+    "apă sărată de mare",
+    "apă din baltă",
+    "apă cu săpun"
+   ],
+   "Apa potabilă a fost verificată."
+  ],
+  [
+   "Ce facem ca să mirosim un lichid în siguranță?",
+   "facem vânt cu palma spre nas",
+   [
+    "băgăm nasul adânc în pahar",
+    "gustăm lichidul",
+    "îl turnăm pe mână"
+   ],
+   "Așa nu respirăm prea mult din el."
+  ],
+  [
+   "Gustăm lichide necunoscute în laborator.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Un cercetător nu gustă nimic necunoscut."
+  ],
+  [
+   "Ce face apa care fierbe când dai focul mai tare?",
+   "fierbe mai tare, dar tot la 100 de grade",
+   [
+    "ajunge la 200 de grade",
+    "îngheață",
+    "nu mai fierbe deloc"
+   ],
+   "Apa nu trece de o sută de grade."
+  ],
+  [
+   "Unde fierbe apa la mai puțin de 100 de grade?",
+   "pe vârful muntelui",
+   [
+    "la malul mării",
+    "în bucătăria de acasă",
+    "în congelator"
+   ],
+   "Sus, aerul apasă mai slab.",
+   "🏔️"
+  ],
+  [
+   "La câte grade fierbe apa pe vârful Omu?",
+   "cam 92 de grade",
+   [
+    "exact 100 de grade",
+    "cam 120 de grade",
+    "0 grade"
+   ],
+   "Vârful Omu e în munții Bucegi."
+  ],
+  [
+   "Ce se întâmplă cu o sticlă plină ochi cu apă, uitată în congelator?",
+   "se umflă sau crapă",
+   [
+    "se micșorează",
+    "se golește singură",
+    "rămâne la fel"
+   ],
+   "Apa ocupă mai mult loc când îngheață."
+  ],
+  [
+   "Cum se numește apa care are săruri luate din roci?",
+   "apă minerală",
+   [
+    "apă distilată",
+    "apă de ploaie",
+    "apă înghețată"
+   ],
+   "Apa minerală trece prin roci până la izvor."
+  ],
+  [
+   "Ce stare a apei folosim la gătitul legumelor la abur?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă înghețată",
+    "de gheață"
+   ],
+   "Aburul este vapori de apă fierbinți.",
+   "🥦"
+  ],
+  [
+   "Ce stare a apei folosim la irigarea grădinii?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "de gheață"
+   ],
+   "Irigăm cu apă care curge."
+  ],
+  [
+   "Pe ce se pune peștele la piață, ca să rămână proaspăt?",
+   "pe gheață",
+   [
+    "pe abur",
+    "în apă fierbinte",
+    "la soare"
+   ],
+   "Gheața răcește și păstrează.",
+   "🐟"
+  ],
+  [
+   "Cum se numește o însușire după care recunoaștem un material?",
+   "proprietate",
+   [
+    "experiment",
+    "instrument",
+    "concluzie"
+   ],
+   "Culoarea, mirosul și gustul sunt proprietăți."
+  ],
+  [
+   "Cu ce simț aflăm că apa e incoloră?",
+   "văzul",
+   [
+    "mirosul",
+    "gustul",
+    "auzul"
+   ],
+   "Ne uităm la apă.",
+   "👀"
+  ],
+  [
+   "Cu ce simț aflăm că apa e inodoră?",
+   "mirosul",
+   [
+    "văzul",
+    "auzul",
+    "pipăitul"
+   ],
+   "Mirosim cu nasul.",
+   "👃"
+  ],
+  [
+   "Cum se numește trecerea vaporilor în picături de apă?",
+   "condensare",
+   [
+    "topire",
+    "înghețare",
+    "dizolvare"
+   ],
+   "Vaporii se condensează pe geamul rece."
+  ],
+  [
+   "Cum se numește trecerea apei lichide în vapori?",
+   "evaporare",
+   [
+    "condensare",
+    "înghețare",
+    "topire"
+   ],
+   "Apa din băltoacă se evaporă la soare."
+  ],
+  [
+   "Ce poate face aburul pe piele?",
+   "o arde",
+   [
+    "o răcește",
+    "o spală",
+    "o vindecă"
+   ],
+   "Aburul e foarte fierbinte."
+  ],
+  [
+   "Ce face gheața iernii pe un lac?",
+   "stă deasupra apei",
+   [
+    "stă la fundul lacului",
+    "se amestecă cu nisipul",
+    "se evaporă toată"
+   ],
+   "Gheața plutește, apa rămâne dedesubt."
+  ],
+  [
+   "Unde iernează peștii?",
+   "la fundul lacului, în apă lichidă",
+   [
+    "pe gheață, la soare",
+    "în zăpadă",
+    "pe malul lacului"
+   ],
+   "Sub gheață, apa rămâne lichidă."
+  ],
+  [
+   "Cu ce ne dăm iarna pe derdeluș?",
+   "cu sania",
+   [
+    "cu barca",
+    "cu bicicleta",
+    "cu vaporul"
+   ],
+   "Pe zăpadă alunecă sania.",
+   "🛷"
+  ]
+ ],
+ "normal": [
+  [
+   "De ce apa curată se numește transparentă?",
+   "vedem prin ea",
+   [
+    "nu are culoare deloc",
+    "nu are miros",
+    "nu are gust"
+   ],
+   "Transparent înseamnă că lumina și imaginile trec prin el."
+  ],
+  [
+   "Care sunt proprietățile apei curate aflate cu simțurile?",
+   "incoloră, inodoră, insipidă, transparentă",
+   [
+    "albastră, sărată, parfumată și tulbure",
+    "albă, dulce, opacă, cu miros",
+    "colorată, amară, cu formă proprie"
+   ],
+   "Așa arată „cartea de identitate” a apei curate."
+  ],
+  [
+   "Ce instrument folosim ca să aflăm la ce temperatură fierbe apa?",
+   "termometrul",
+   [
+    "cântarul de bucătărie",
+    "rigla gradată",
+    "paharul gradat"
+   ],
+   "Termometrul măsoară gradele."
+  ],
+  [
+   "Între ce temperaturi este apa lichidă?",
+   "între 0 și 100 de grade",
+   [
+    "sub 0 grade, oricât de frig ar fi",
+    "peste 100 de grade",
+    "doar la 50 de grade"
+   ],
+   "La 0 îngheață, la 100 fierbe."
+  ],
+  [
+   "De ce fierb cartofii mai greu pe vârful Omu?",
+   "apa fierbe sub 100 de grade",
+   [
+    "acolo apa nu fierbe deloc",
+    "acolo apa fierbe la 200 de grade",
+    "cartofii de munte sunt mai tari"
+   ],
+   "Aerul apasă mai slab sus."
+  ],
+  [
+   "De ce apa fierbe la mai puțin de 100 de grade pe munte?",
+   "aerul apasă mai slab",
+   [
+    "e mai cald pe munte",
+    "apa de munte e sărată",
+    "acolo nu există aer deloc"
+   ],
+   "Sus, pe munte, aerul apasă mai slab."
+  ],
+  [
+   "Din 10 căni de apă, câte căni de gheață ies cam?",
+   "11",
+   [
+    "10",
+    "9",
+    "20"
+   ],
+   "Apa se umflă cam cu o zecime când îngheață."
+  ],
+  [
+   "De ce plutește gheața?",
+   "gheața e mai ușoară decât aceeași cantitate de apă",
+   [
+    "gheața e mai grea decât apa",
+    "gheața are aer și sare",
+    "gheața se lipește de marginile paharului și nu cade"
+   ],
+   "Gheața ocupă mai mult loc pentru aceeași greutate."
+  ],
+  [
+   "Cum îi ajută pe pești faptul că lacul îngheață de sus?",
+   "dedesubt apa rămâne lichidă",
+   [
+    "gheața îi hrănește",
+    "peștii pot sta pe gheață",
+    "apa de jos se încălzește la fierbere"
+   ],
+   "Gheața face un capac deasupra."
+  ],
+  [
+   "Cum știi că sarea s-a dizolvat, deși nu o mai vezi?",
+   "apa are gust sărat",
+   [
+    "apa are culoare albă",
+    "apa s-a făcut gheață",
+    "apa are miros de sare"
+   ],
+   "Sarea nu a dispărut, e în apă."
+  ],
+  [
+   "Care substanță NU se dizolvă în apă?",
+   "nisipul",
+   [
+    "sarea",
+    "zahărul",
+    "sarea de bucătărie fină"
+   ],
+   "Nisipul se așază la fund."
+  ],
+  [
+   "Care substanță se dizolvă în apă?",
+   "zahărul",
+   [
+    "nisipul",
+    "uleiul",
+    "pietricelele"
+   ],
+   "Zahărul se dizolvă, mai ales în apă caldă."
+  ],
+  [
+   "De ce apa din natură nu e niciodată doar apă?",
+   "are substanțe dizolvate în ea",
+   [
+    "e mereu înghețată la suprafață",
+    "e făcută din nisip",
+    "nu are niciodată gust"
+   ],
+   "Apa dizolvă multe substanțe."
+  ],
+  [
+   "De unde are apa minerală sărurile ei?",
+   "din rocile prin care a curs",
+   [
+    "din sarea pusă la fabrica de sticle",
+    "din zahărul dizolvat",
+    "din aerul de munte"
+   ],
+   "Apa dizolvă săruri din roci."
+  ],
+  [
+   "Ce stare a apei folosim la limonada cu gheață?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de abur"
+   ],
+   "Cuburile de gheață răcesc limonada."
+  ],
+  [
+   "Ce stare a apei folosim la ciorbă?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "de gheață"
+   ],
+   "Ciorba se face cu apă lichidă."
+  ],
+  [
+   "Ce stare a apei folosim la călcatul cu abur?",
+   "gazoasă",
+   [
+    "solidă",
+    "lichidă rece",
+    "de gheață"
+   ],
+   "Aburul netezește hainele."
+  ],
+  [
+   "Pentru ce folosim aburul la borcane?",
+   "să le curățăm de microbi",
+   [
+    "să le răcim repede după ce le spălăm",
+    "să le umplem cu gheață",
+    "să le colorăm"
+   ],
+   "Aburul fierbinte omoară microbii."
+  ],
+  [
+   "Ce punea aburul în mișcare pe vremuri?",
+   "locomotivele",
+   [
+    "bicicletele",
+    "săniile",
+    "morile de vânt"
+   ],
+   "Locomotivele cu abur.",
+   "🚂"
+  ],
+  [
+   "La ce folosim apa lichidă în agricultură?",
+   "irigăm câmpurile",
+   [
+    "patinăm pe câmp",
+    "călcăm recoltele",
+    "răcim tractoarele"
+   ],
+   "Irigarea aduce apă plantelor."
+  ],
+  [
+   "De ce apa limpede nu e neapărat bună de băut?",
+   "microbii nu se văd și nu miros",
+   [
+    "apa limpede are mult zahăr dizolvat",
+    "apa limpede e mereu sărată",
+    "apa limpede e prea rece"
+   ],
+   "Bem doar apă potabilă."
+  ],
+  [
+   "De unde e bine să bem apă?",
+   "de la robinet sau din sticle",
+   [
+    "din orice pârâu limpede din pădure",
+    "din băltoaca de pe drum",
+    "din apa mării"
+   ],
+   "Acestea sunt surse verificate."
+  ],
+  [
+   "Un izvor are un panou: „Apă potabilă”. Ce înseamnă?",
+   "e verificată și bună de băut",
+   [
+    "e sărată ca apa mării",
+    "e interzisă la băut",
+    "e bună doar de spălat pe mâini și pe picioare"
+   ],
+   "Potabil înseamnă bun de băut."
+  ],
+  [
+   "De ce apa mării e transparentă, dar sărată?",
+   "are sare dizolvată",
+   [
+    "are zahăr în ea",
+    "e înghețată la fund",
+    "e plină de nisip fin, pe care nu-l vedem"
+   ],
+   "Sarea dizolvată nu se vede."
+  ],
+  [
+   "Mama dă focul mai tare la oala care fierbe deja. Ce se întâmplă?",
+   "apa se evaporă mai repede",
+   [
+    "apa ajunge la 150 de grade",
+    "mâncarea fierbe de două ori mai repede",
+    "apa îngheață"
+   ],
+   "Temperatura rămâne la 100 de grade."
+  ],
+  [
+   "De ce e de ajuns un foc mic la apa care fierbe?",
+   "apa nu trece oricum de 100 de grade",
+   [
+    "focul mic face apa mai fierbinte decât cel mare",
+    "focul mare îngheață apa",
+    "focul mic face apă potabilă"
+   ],
+   "Așa economisim gaz."
+  ],
+  [
+   "Cum folosim corect o compresă cu gheață?",
+   "învelită în prosop, câteva minute",
+   [
+    "direct pe piele, o oră întreagă",
+    "pe față, toată noaptea",
+    "în gură, ca o bomboană"
+   ],
+   "Gheața ținută mult pe piele o rănește."
+  ],
+  [
+   "Ce poate face gheața ținută mult direct pe piele?",
+   "o rănește ca o degerătură",
+   [
+    "o încălzește și o înroșește de la căldură",
+    "o face mai frumoasă",
+    "nu face nimic"
+   ],
+   "Gheața poate răni."
+  ],
+  [
+   "De ce o sticlă de apă în congelator se umple doar trei sferturi?",
+   "apa se umflă când îngheață",
+   [
+    "apa scade când îngheață",
+    "sticla se strică la rece",
+    "gheața ocupă mai puțin loc"
+   ],
+   "Lăsăm loc pentru umflare."
+  ],
+  [
+   "De ce golește bunicul furtunul toamna?",
+   "apa ar îngheța, s-ar umfla și l-ar crăpa",
+   [
+    "apa ar fierbe în furtun",
+    "furtunul s-ar topi la frig",
+    "apa s-ar face sărată și ar strica florile"
+   ],
+   "Apa înghețată ocupă mai mult loc."
+  ],
+  [
+   "Cum sparge apa stâncile, încet?",
+   "îngheață în crăpături și se umflă",
+   [
+    "le dizolvă ca pe zahăr",
+    "le topește cu căldură",
+    "le lovește cu valuri mari"
+   ],
+   "Gheața din crăpături împinge piatra."
+  ],
+  [
+   "Ce regulă respectă un cercetător în laborator?",
+   "lucrează cu un adult alături",
+   [
+    "gustă tot ce găsește pe masă",
+    "miroase cu nasul în pahar",
+    "lucrează singur cu focul"
+   ],
+   "Siguranța e pe primul loc."
+  ],
+  [
+   "Ce stare a apei folosim pe patinoar?",
+   "solidă",
+   [
+    "lichidă",
+    "gazoasă",
+    "de abur"
+   ],
+   "Patinoarul e acoperit cu gheață."
+  ],
+  [
+   "Ce stare a apei folosim la irigare?",
+   "lichidă",
+   [
+    "solidă",
+    "gazoasă",
+    "de zăpadă"
+   ],
+   "Irigăm cu apă care curge."
+  ],
+  [
+   "Care folosire a apei e greșit pusă?",
+   "călcatul hainelor cu gheață",
+   [
+    "răcirea băuturii cu gheață",
+    "gătitul cu abur",
+    "stingerea focului cu apă"
+   ],
+   "Hainele se calcă cu abur."
+  ],
+  [
+   "Care proprietate a apei o aflăm cu termometrul?",
+   "temperatura la care fierbe",
+   [
+    "culoarea apei din pahar",
+    "mirosul apei de la robinet",
+    "gustul apei"
+   ],
+   "Termometrul măsoară temperatura."
+  ],
+  [
+   "De ce nu are apa lichidă formă proprie?",
+   "curge și ia forma vasului",
+   [
+    "e prea rece",
+    "e prea grea",
+    "are culoare"
+   ],
+   "Forma ei depinde de vas."
+  ],
+  [
+   "Ce se întâmplă cu apa dintr-un pahar lăsat la soare câteva zile?",
+   "se evaporă",
+   [
+    "îngheață",
+    "se face nisip",
+    "se face sare"
+   ],
+   "Apa trece în vapori."
+  ],
+  [
+   "Ce apare pe un geam rece când respirăm pe el?",
+   "picături de apă din condensare",
+   [
+    "gheață din topire",
+    "sare dizolvată",
+    "ulei care curge în dungi"
+   ],
+   "Vaporii se condensează pe suprafața rece."
+  ],
+  [
+   "Ce s-ar întâmpla cu peștii dacă lacul ar îngheța de jos în sus?",
+   "ar rămâne fără apă lichidă",
+   [
+    "ar avea mai multă hrană în lac",
+    "ar înota mai repede",
+    "nu s-ar schimba nimic"
+   ],
+   "Gheața de sus îi apără."
+  ],
+  [
+   "În lada frigorifică punem pungi cu gheață ca să ___.",
+   "păstrăm mâncarea rece",
+   [
+    "încălzim sandvișurile",
+    "gătim mâncarea",
+    "spălăm vasele"
+   ],
+   "Gheața răcește și păstrează."
+  ],
+  [
+   "Ce face apa care curge la hidrocentrală?",
+   "învârte turbine și face curent",
+   [
+    "îngheață și face gheață pentru oraș",
+    "fierbe și face abur",
+    "dizolvă sare"
+   ],
+   "Hidrocentrala transformă mișcarea apei în curent."
+  ],
+  [
+   "Ce observi în paharul cu nisip după ce amesteci mult?",
+   "nisipul se așază la fund",
+   [
+    "nisipul dispare de tot",
+    "apa devine sărată ca marea",
+    "nisipul plutește"
+   ],
+   "Nisipul nu se dizolvă în apă."
+  ],
+  [
+   "Ce faci dacă apa de la un izvor miroase urât?",
+   "nu o beau",
+   [
+    "o beau repede",
+    "o încălzesc și o beau",
+    "o amestec cu zahăr"
+   ],
+   "Mirosul urât arată că are ceva în ea."
+  ],
+  [
+   "Ce conține mai mult de jumătate din corpul tău?",
+   "apă",
+   [
+    "sare",
+    "zahăr",
+    "nisip"
+   ],
+   "Corpul nostru are multă apă."
+  ],
+  [
+   "Ce înseamnă „insipid”?",
+   "fără gust",
+   [
+    "fără culoare",
+    "fără miros",
+    "fără formă"
+   ],
+   "Apa curată nu are gust."
+  ],
+  [
+   "Ce înseamnă „inodor”?",
+   "fără miros",
+   [
+    "fără gust",
+    "fără culoare",
+    "fără formă"
+   ],
+   "Apa curată nu are miros."
+  ],
+  [
+   "Ce înseamnă „incolor”?",
+   "fără culoare",
+   [
+    "fără miros",
+    "fără gust",
+    "fără formă"
+   ],
+   "Apa curată nu are culoare."
+  ],
+  [
+   "Ce folosire are aburul la bucătărie?",
+   "gătim legume la abur",
+   [
+    "răcim limonada",
+    "facem cuburi de gheață",
+    "păstrăm peștele"
+   ],
+   "Aburul gătește legumele."
+  ],
+  [
+   "Ce folosire are gheața iarna, afară?",
+   "patinăm și ne dăm cu sania",
+   [
+    "gătim legume",
+    "călcăm hainele",
+    "irigăm grădina de legume"
+   ],
+   "Pe gheață și zăpadă ne jucăm iarna."
+  ],
+  [
+   "Ce se întâmplă cu zăpada adusă în casă, la căldură?",
+   "se topește",
+   [
+    "îngheață și mai tare",
+    "se face abur imediat",
+    "rămâne la fel"
+   ],
+   "Zăpada este apă solidă care se topește."
+  ],
+  [
+   "Ce poți afla cu pipăitul despre apă?",
+   "că e udă și curge",
+   [
+    "ce culoare are apa din pahar",
+    "ce gust are apa",
+    "dacă apa e potabilă sau nu"
+   ],
+   "Simțim apa cu mâna."
+  ],
+  [
+   "Ce înseamnă că apa trece dintr-o stare în alta?",
+   "se schimbă din solid, lichid sau gaz",
+   [
+    "se schimbă din dulce în sărată",
+    "își schimbă culoarea în albastru",
+    "devine nisip"
+   ],
+   "Topire, înghețare, evaporare, condensare."
+  ],
+  [
+   "Ce se formează din toate transformările apei în natură?",
+   "circuitul apei",
+   [
+    "lanțul trofic",
+    "curcubeul",
+    "stația de epurare"
+   ],
+   "Apa se evaporă, se condensează în nori și cade ca ploaie."
+  ],
+  [
+   "Ce vapori nu vedem în aer?",
+   "vaporii de apă",
+   [
+    "norii de ploaie",
+    "aburul de la ceainic",
+    "ceața groasă"
+   ],
+   "Vaporii de apă sunt invizibili."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce două proprietăți află Labo punând paharul cu apă pe o foaie scrisă?",
+   "incoloră și transparentă",
+   [
+    "inodoră și insipidă",
+    "sărată și tulbure",
+    "fierbinte și rece ca gheața"
+   ],
+   "Vedem că nu are culoare și că vedem prin ea."
+  ],
+  [
+   "Care pereche proprietate – simț e corectă?",
+   "inodoră – mirosul",
+   [
+    "incoloră – gustul",
+    "insipidă – văzul",
+    "transparentă – mirosul"
+   ],
+   "Mirosul ne spune dacă apa are miros."
+  ],
+  [
+   "Care pereche proprietate – simț e corectă?",
+   "insipidă – gustul",
+   [
+    "inodoră – văzul",
+    "incoloră – auzul",
+    "transparentă – gustul"
+   ],
+   "Gustul ne spune dacă apa are gust."
+  ],
+  [
+   "De ce nu gustăm apa din experimentele de laborator?",
+   "un cercetător nu gustă nimic necunoscut",
+   [
+    "apa din laborator e mereu sărată",
+    "gustul nu e o proprietate a materialelor",
+    "apa n-are niciodată gust"
+   ],
+   "Gustăm doar apă de băut, dintr-un pahar curat."
+  ],
+  [
+   "Apa unui râu e limpede, fără miros și fără gust. O poți bea?",
+   "nu, poate avea microbi",
+   [
+    "da, e sigur bună de băut",
+    "da, dacă e rece",
+    "da, dacă e dimineață"
+   ],
+   "Bem doar apă potabilă, verificată."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "apa limpede e sigur potabilă",
+   [
+    "apa îngheață la 0 grade",
+    "gheața plutește",
+    "sarea se dizolvă în apă"
+   ],
+   "Microbii nu se văd."
+  ],
+  [
+   "Care afirmație este FALSĂ?",
+   "apa fierbe peste tot la 100 de grade",
+   [
+    "apa curată e incoloră",
+    "apa se umflă când îngheață",
+    "nisipul nu se dizolvă"
+   ],
+   "Pe munte fierbe sub 100 de grade."
+  ],
+  [
+   "Care afirmație este ADEVĂRATĂ?",
+   "gheața ocupă mai mult loc decât apa din care s-a făcut",
+   [
+    "gheața e mai grea decât apa lichidă",
+    "lacul îngheață de jos",
+    "uleiul se dizolvă în apă"
+   ],
+   "Apa se umflă când îngheață."
+  ],
+  [
+   "Ai 20 de căni de apă. Câte căni de gheață ies, cam?",
+   "22",
+   [
+    "20",
+    "18",
+    "40"
+   ],
+   "Din 10 căni ies cam 11, deci din 20 ies cam 22."
+  ],
+  [
+   "Pe vârful Omu apa fierbe la 92 de grade. Cu câte grade mai puțin decât la malul mării?",
+   "8",
+   [
+    "92",
+    "18",
+    "100"
+   ],
+   "100 − 92 = 8."
+  ],
+  [
+   "Apa din pahar are 20 de grade. Cu câte grade trebuie încălzită ca să fiarbă, la nivelul mării?",
+   "80",
+   [
+    "100",
+    "120",
+    "20"
+   ],
+   "100 − 20 = 80."
+  ],
+  [
+   "Apa are 30 de grade. Câte grade trebuie să scadă până îngheață?",
+   "30",
+   [
+    "0",
+    "70",
+    "100"
+   ],
+   "De la 30 la 0 sunt 30 de grade."
+  ],
+  [
+   "Termometrul arată −5 grade afară. Ce se întâmplă cu băltoaca?",
+   "îngheață",
+   [
+    "fierbe",
+    "se evaporă toată",
+    "rămâne caldă"
+   ],
+   "Sub 0 grade, apa îngheață."
+  ],
+  [
+   "De ce nu umplem sticla până sus înainte s-o punem la înghețat?",
+   "apa se umflă când îngheață și o crapă",
+   [
+    "gheața ar ocupa mult mai puțin loc decât apa",
+    "apa ar fierbe în congelator",
+    "sticla s-ar topi"
+   ],
+   "Lăsăm loc pentru umflare."
+  ],
+  [
+   "Ce proprietate a apei explică și crăparea furtunului, și spargerea stâncilor?",
+   "apa se umflă când îngheață",
+   [
+    "apa fierbe la 100 de grade",
+    "apa este transparentă",
+    "apa dizolvă zahărul"
+   ],
+   "Gheața împinge pereții din jur."
+  ],
+  [
+   "Ce proprietate a apei explică faptul că peștii trăiesc iarna sub gheață?",
+   "gheața plutește",
+   [
+    "apa este inodoră",
+    "apa dizolvă sarea",
+    "apa fierbe la 100 de grade"
+   ],
+   "Gheața rămâne deasupra și apără apa de jos."
+  ],
+  [
+   "Ai un pahar de apă cu sare și unul cu nisip. Cum le deosebești fără să guști?",
+   "în cel cu nisip, nisipul stă la fund",
+   [
+    "amândouă arată la fel",
+    "sarea se vede la fund",
+    "nisipul dispare"
+   ],
+   "Sarea se dizolvă, nisipul nu."
+  ],
+  [
+   "Vrei să dizolvi repede zahărul în ceai. Ce faci?",
+   "îl pui în ceaiul cald și amesteci",
+   [
+    "îl pui în ceai cu gheață și aștepți",
+    "nu amesteci deloc",
+    "adaugi nisip"
+   ],
+   "Căldura și amestecarea grăbesc dizolvarea."
+  ],
+  [
+   "Ioana pune zahăr în apă rece și în apă caldă. Unde se dizolvă mai repede?",
+   "în apa caldă",
+   [
+    "în apa rece",
+    "la fel de repede",
+    "în niciuna"
+   ],
+   "Apa caldă dizolvă mai repede."
+  ],
+  [
+   "Ce fel de apă are cele mai multe substanțe dizolvate?",
+   "apa mării",
+   [
+    "apa de ploaie",
+    "apa distilată",
+    "gheața curată"
+   ],
+   "Apa mării are multă sare."
+  ],
+  [
+   "Sortează: limonada cu gheață, ciorba, călcatul cu abur. Care șir arată stările corect?",
+   "solidă, lichidă, gazoasă",
+   [
+    "lichidă, solidă, gazoasă",
+    "gazoasă, lichidă, solidă",
+    "solidă, gazoasă, lichidă"
+   ],
+   "Gheața e solidă, ciorba lichidă, aburul gazos."
+  ],
+  [
+   "Care grup folosește doar apa lichidă?",
+   "ciorba, irigarea, stingerea focului",
+   [
+    "patinajul, limonada cu gheață, sania",
+    "călcatul, legumele la abur, borcanele",
+    "ciorba, patinajul, călcatul"
+   ],
+   "Toate folosesc apă care curge."
+  ],
+  [
+   "Care grup folosește doar aburul?",
+   "legume la abur, călcat, curățat borcane",
+   [
+    "patinaj, sanie, limonadă cu gheață",
+    "irigare, ciorbă, pompieri",
+    "călcat, patinaj, ciorbă"
+   ],
+   "Aburul e apă în stare gazoasă."
+  ],
+  [
+   "Care grup folosește doar gheața?",
+   "patinaj, peștele pe gheață, compresă rece",
+   [
+    "irigare, ciorbă, pompieri",
+    "călcat, legume la abur, locomotiva cu abur",
+    "sania, ciorba, aburul"
+   ],
+   "Gheața răcește și păstrează."
+  ],
+  [
+   "De ce mâncarea gătită pe munte se face mai încet?",
+   "apa fierbe la mai puțin de 100 de grade",
+   [
+    "apa fierbe la mai mult de 100 de grade",
+    "acolo apa nu fierbe deloc, oricât am încălzi-o",
+    "aerul de munte e sărat"
+   ],
+   "Temperatura mai mică gătește mai încet."
+  ],
+  [
+   "Cabanierul dă focul la maxim ca pastele să se facă repede. Ce greșește?",
+   "apa tot nu trece de 100 de grade",
+   [
+    "apa va îngheța de la focul mare",
+    "pastele se vor dizolva",
+    "nu greșește nimic"
+   ],
+   "Focul mare doar evaporă apa mai repede."
+  ],
+  [
+   "De ce stăm departe de aragaz când fierbe apa?",
+   "aburul fierbinte arde pielea",
+   [
+    "aburul răcește pielea și o face să ne doară",
+    "apa fierbinte e potabilă",
+    "aragazul face gheață"
+   ],
+   "Cu aburul lucrează doar adulții."
+  ],
+  [
+   "Ce s-ar întâmpla cu un borcan plin ochi cu compot, pus la congelator?",
+   "ar putea crăpa",
+   [
+    "s-ar micșora",
+    "s-ar topi",
+    "s-ar evapora tot"
+   ],
+   "Compotul are apă care se umflă când îngheață."
+  ],
+  [
+   "De ce sloiurile de gheață plutesc pe râu primăvara?",
+   "gheața e mai ușoară decât apa",
+   [
+    "apa râului e sărată",
+    "sloiurile sunt goale pe dinăuntru",
+    "vântul le ține deasupra"
+   ],
+   "Gheața plutește."
+  ],
+  [
+   "De ce compresa cu gheață se învelește într-un prosop?",
+   "ca să nu rănească pielea",
+   [
+    "ca să se topească mai repede",
+    "ca să miroasă frumos",
+    "ca să fie mai grea"
+   ],
+   "Gheața direct pe piele poate răni."
+  ],
+  [
+   "Ce ar arăta un termometru pus în apa care fierbe tare la mare, pe foc mare?",
+   "100 de grade",
+   [
+    "150 de grade",
+    "200 de grade",
+    "0 grade"
+   ],
+   "Apa nu trece de 100 de grade."
+  ],
+  [
+   "Mihai spune: „Apa mării e transparentă, deci e la fel ca apa curată.” Ce îi răspunzi?",
+   "are sare dizolvată și gust sărat",
+   [
+    "are dreptate, e la fel",
+    "apa mării nu e transparentă",
+    "apa mării îngheață la 100 de grade"
+   ],
+   "Proprietățile din fișă sunt ale apei curate."
+  ],
+  [
+   "Ce proprietate are gheața, dar nu are apa lichidă?",
+   "are formă proprie",
+   [
+    "este transparentă",
+    "este incoloră",
+    "este făcută din apă"
+   ],
+   "Apa lichidă ia forma vasului."
+  ],
+  [
+   "Ce proprietate are apa lichidă, dar nu are gheața?",
+   "curge",
+   [
+    "e transparentă",
+    "e rece",
+    "e făcută din apă"
+   ],
+   "Gheața nu curge."
+  ],
+  [
+   "Într-un pahar sunt nisip, ulei și apă, amestecate și lăsate. Ce vezi?",
+   "ulei sus, apă la mijloc, nisip jos",
+   [
+    "nisip sus, ulei jos",
+    "totul amestecat, o singură culoare",
+    "apa sus, uleiul jos"
+   ],
+   "Nici uleiul, nici nisipul nu se dizolvă."
+  ],
+  [
+   "De ce sticla cu apă înghețată ține sandvișurile reci în excursie?",
+   "gheața răcește ce e în jur",
+   [
+    "gheața încălzește ce e în jur",
+    "gheața face abur",
+    "gheața dizolvă pâinea"
+   ],
+   "Gheața răcește și păstrează."
+  ],
+  [
+   "Câte grade sunt între înghețarea și fierberea apei, la nivelul mării?",
+   "100",
+   [
+    "0",
+    "50",
+    "200"
+   ],
+   "De la 0 la 100 sunt 100 de grade."
+  ],
+  [
+   "Un termometru arată 100 de grade în oala cu apă. Ce face apa?",
+   "fierbe",
+   [
+    "îngheață",
+    "se topește",
+    "se condensează"
+   ],
+   "La 100 de grade, apa fierbe."
+  ],
+  [
+   "Un termometru arată 0 grade în pahar. Ce se poate întâmpla cu apa?",
+   "începe să înghețe",
+   [
+    "începe să fiarbă",
+    "se evaporă repede",
+    "se dizolvă"
+   ],
+   "La 0 grade apa îngheață."
+  ],
+  [
+   "De ce plantele dintr-o grădină neudată se ofilesc vara?",
+   "nu mai iau apă din sol",
+   [
+    "primesc prea multă apă",
+    "solul e plin de gheață",
+    "aerul e prea umed"
+   ],
+   "Fără apă nu există viață."
+  ],
+  [
+   "Ce greșeală face un copil care miroase un lichid băgând nasul în pahar?",
+   "poate respira ceva periculos",
+   [
+    "nu face nicio greșeală",
+    "nu simte niciun miros",
+    "lichidul se evaporă"
+   ],
+   "Facem vânt cu palma spre nas."
+  ],
+  [
+   "De ce pompierii folosesc apa pentru stingere?",
+   "apa răcește focul și îl stinge",
+   [
+    "apa arde mai tare decât lemnul",
+    "apa face fumul colorat",
+    "apa e mai ușoară decât focul"
+   ],
+   "Apa lichidă stinge incendiile."
+  ],
+  [
+   "De ce pe un geam rece iarna apar picături în interior?",
+   "vaporii din cameră se condensează",
+   [
+    "gheața de afară se topește înăuntru",
+    "sarea din aer se dizolvă",
+    "geamul plânge"
+   ],
+   "Vaporii devin picături pe suprafața rece."
+  ],
+  [
+   "Ce proprietate a apei folosim când facem ceai cu zahăr?",
+   "apa dizolvă zahărul",
+   [
+    "apa îngheață la 0 grade",
+    "apa e inodoră",
+    "apa are formă proprie"
+   ],
+   "Zahărul se dizolvă în ceai."
+  ],
+  [
+   "Ce s-ar întâmpla cu un pahar cu apă sărată lăsat mult la soare?",
+   "apa se evaporă, iar sarea rămâne",
+   [
+    "sarea se evaporă și apa rămâne",
+    "totul îngheață",
+    "apa devine dulce"
+   ],
+   "Sarea nu se evaporă cu apa."
+  ],
+  [
+   "O cabană e la munte, alta la malul mării. Unde fierbe apa la 100 de grade?",
+   "la malul mării",
+   [
+    "la munte",
+    "în amândouă",
+    "în niciuna dintre ele"
+   ],
+   "Pe munte fierbe la mai puțin."
+  ],
+  [
+   "Ce se întâmplă cu apa dintr-o țeavă de afară, iarna, dacă nu e golită?",
+   "îngheață, se umflă și poate crăpa țeava",
+   [
+    "se evaporă toată și țeava rămâne goală",
+    "fierbe la frig",
+    "se face sare"
+   ],
+   "Așa face și furtunul bunicului."
+  ],
+  [
+   "Din 30 de căni de apă, câte căni de gheață ies, cam?",
+   "33",
+   [
+    "30",
+    "27",
+    "60"
+   ],
+   "Din 10 ies 11, deci din 30 ies 33."
+  ],
+  [
+   "Ce greșeală e în fraza: „Gheața se scufundă în apă, de aceea lacul îngheață de jos”?",
+   "gheața plutește și lacul îngheață de sus",
+   [
+    "nu e nicio greșeală",
+    "gheața se dizolvă în apă",
+    "lacul nu îngheață niciodată"
+   ],
+   "Gheața e mai ușoară decât apa."
+  ],
+  [
+   "O sticlă de 10 pahare de apă se umple doar cu 9. Ce rămâne?",
+   "loc pentru gheață, care se umflă",
+   [
+    "apă care va fierbe",
+    "nimic, e plină",
+    "loc pentru sare"
+   ],
+   "Apa înghețată are nevoie de mai mult loc."
+  ],
+  [
+   "Apa fierbe la 100 de grade la mare și la 92 pe Omu. Unde se gătește mai repede un ou fiert?",
+   "la mare",
+   [
+    "pe Omu",
+    "la fel în ambele locuri",
+    "nicăieri"
+   ],
+   "La temperatură mai mare se gătește mai repede."
+  ],
+  [
+   "În ce ordine se schimbă apa: gheață pusă la foc, până dispare?",
+   "topire, apoi fierbere și evaporare",
+   [
+    "fierbere, apoi topire",
+    "condensare, apoi înghețare",
+    "evaporare, apoi înghețare"
+   ],
+   "Gheața devine apă, apoi abur."
+  ],
+  [
+   "Un elev pune ulei în apă și amestecă tare. După un minut ce vede?",
+   "uleiul se adună iar deasupra",
+   [
+    "uleiul s-a dizolvat complet",
+    "uleiul e la fund",
+    "apa s-a făcut ulei"
+   ],
+   "Uleiul nu se dizolvă în apă."
+  ],
+  [
+   "Care este singurul fel de apă pe care îl gustăm la școală?",
+   "apa de băut, dintr-un pahar curat",
+   [
+    "apa din experimente",
+    "apa din acvariu",
+    "apa din găleata de spălat"
+   ],
+   "Nu gustăm nimic necunoscut."
+  ]
+ ]
+}
