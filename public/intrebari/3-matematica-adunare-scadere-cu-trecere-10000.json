@@ -1,0 +1,1836 @@
+{
+ "id": "3-matematica-adunare-scadere-cu-trecere-10000",
+ "titlu": "Adunarea și scăderea până la 10 000, cu trecere peste ordin",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "1 + 6 + 5 = ?",
+   "12",
+   [
+    "11",
+    "13",
+    "2"
+   ],
+   "Adunăm și cifra mutată: 1 + 6 + 5 = 12.",
+   "➕"
+  ],
+  [
+   "13 − 7 = ?",
+   "6",
+   [
+    "4",
+    "7",
+    "5"
+   ],
+   "13 − 7 = 6.",
+   "➖"
+  ],
+  [
+   "Zece sute fac…",
+   "o mie",
+   [
+    "o sută",
+    "zece mii",
+    "o zece"
+   ],
+   "10 sute = 1000.",
+   "🔢"
+  ],
+  [
+   "5000 − 1 = ?",
+   "4999",
+   [
+    "4000",
+    "4099",
+    "5001"
+   ],
+   "Desfacem o mie: 4 mii, 9 sute, 9 zeci, 9 unități.",
+   "➖"
+  ],
+  [
+   "La adunare, când o coloană trece de 10, …",
+   "mutăm 1 în coloana următoare",
+   [
+    "scriem tot numărul",
+    "ștergem coloana",
+    "mutăm 1 în coloana dinainte"
+   ],
+   "Zece unități fac o zece, zece zeci fac o sută…",
+   "➡️"
+  ],
+  [
+   "1446 + 2406 = ?",
+   "3852",
+   [
+    "3842",
+    "2852",
+    "3952"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2620 + 4753 = ?",
+   "7373",
+   [
+    "6373",
+    "7473",
+    "7383"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2214 − 1133 = ?",
+   "1081",
+   [
+    "1121",
+    "1071",
+    "2081"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "4157 − 1427 = ?",
+   "2730",
+   [
+    "3330",
+    "2630",
+    "2740"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "1373 + 920 = ?",
+   "2293",
+   [
+    "1293",
+    "2193",
+    "2283"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "7666 − 537 = ?",
+   "7129",
+   [
+    "7131",
+    "7029",
+    "8129"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "În coloana unităților: 9 + 4 = 13. Ce scriem și ce mutăm?",
+   "scriem 3, mutăm 1",
+   [
+    "scriem 13, nu mutăm",
+    "scriem 1, mutăm 3",
+    "scriem 3, nu mutăm"
+   ],
+   "Scriem unitățile, iar zecea o mutăm în coloana următoare.",
+   "➡️"
+  ],
+  [
+   "La unități, sus e 1, jos e 7. Ce facem?",
+   "desfacem o zece",
+   [
+    "scădem 1 din 7",
+    "scriem 0",
+    "desfacem o mie"
+   ],
+   "Din 1 nu putem lua 7: desfacem o zece, sus devine 11.",
+   "🔨"
+  ],
+  [
+   "3822 + 6069 = ?",
+   "9891",
+   [
+    "9881",
+    "9791",
+    "9991"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "3808 + 1791 = ?",
+   "5599",
+   [
+    "4599",
+    "5499",
+    "5699"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "8863 − 8537 = ?",
+   "326",
+   [
+    "334",
+    "316",
+    "336"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "5124 − 2051 = ?",
+   "3073",
+   [
+    "3133",
+    "4073",
+    "3173"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "7923 + 925 = ?",
+   "8848",
+   [
+    "7848",
+    "8948",
+    "8748"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "5592 − 328 = ?",
+   "5264",
+   [
+    "5276",
+    "5364",
+    "5164"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "În coloana unităților: 7 + 6 = 13. Ce scriem și ce mutăm?",
+   "scriem 3, mutăm 1",
+   [
+    "scriem 13, nu mutăm",
+    "scriem 1, mutăm 3",
+    "scriem 3, nu mutăm"
+   ],
+   "Scriem unitățile, iar zecea o mutăm în coloana următoare.",
+   "➡️"
+  ],
+  [
+   "La unități, sus e 0, jos e 7. Ce facem?",
+   "desfacem o zece",
+   [
+    "scădem 0 din 7",
+    "scriem 0",
+    "desfacem o mie"
+   ],
+   "Din 0 nu putem lua 7: desfacem o zece, sus devine 10.",
+   "🔨"
+  ],
+  [
+   "2387 + 7590 = ?",
+   "9977",
+   [
+    "9877",
+    "8977",
+    "9987"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "1765 + 2228 = ?",
+   "3993",
+   [
+    "3983",
+    "4093",
+    "2993"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "6941 − 2505 = ?",
+   "4436",
+   [
+    "4444",
+    "4336",
+    "4426"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "9627 − 3352 = ?",
+   "6275",
+   [
+    "6335",
+    "6375",
+    "6265"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "4007 + 483 = ?",
+   "4490",
+   [
+    "4480",
+    "4590",
+    "4390"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2823 − 806 = ?",
+   "2017",
+   [
+    "2023",
+    "1917",
+    "2117"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "În coloana unităților: 7 + 7 = 14. Ce scriem și ce mutăm?",
+   "scriem 4, mutăm 1",
+   [
+    "scriem 14, nu mutăm",
+    "scriem 1, mutăm 4",
+    "scriem 4, nu mutăm"
+   ],
+   "Scriem unitățile, iar zecea o mutăm în coloana următoare.",
+   "➡️"
+  ],
+  [
+   "La unități, sus e 0, jos e 8. Ce facem?",
+   "desfacem o zece",
+   [
+    "scădem 0 din 8",
+    "scriem 0",
+    "desfacem o mie"
+   ],
+   "Din 0 nu putem lua 8: desfacem o zece, sus devine 10.",
+   "🔨"
+  ],
+  [
+   "5751 + 2917 = ?",
+   "8668",
+   [
+    "7668",
+    "8678",
+    "8568"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "6297 + 2620 = ?",
+   "8917",
+   [
+    "8817",
+    "8907",
+    "9017"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "5979 − 5499 = ?",
+   "480",
+   [
+    "520",
+    "580",
+    "380"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "9481 − 1002 = ?",
+   "8479",
+   [
+    "8481",
+    "9479",
+    "8579"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "4451 + 942 = ?",
+   "5393",
+   [
+    "4393",
+    "5383",
+    "5403"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2625 − 911 = ?",
+   "1714",
+   [
+    "2314",
+    "2714",
+    "1704"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "În coloana unităților: 6 + 4 = 10. Ce scriem și ce mutăm?",
+   "scriem 0, mutăm 1",
+   [
+    "scriem 10, nu mutăm",
+    "scriem 1, mutăm 0",
+    "scriem 0, nu mutăm"
+   ],
+   "Scriem unitățile, iar zecea o mutăm în coloana următoare.",
+   "➡️"
+  ],
+  [
+   "La unități, sus e 4, jos e 5. Ce facem?",
+   "desfacem o zece",
+   [
+    "scădem 4 din 5",
+    "scriem 0",
+    "desfacem o mie"
+   ],
+   "Din 4 nu putem lua 5: desfacem o zece, sus devine 14.",
+   "🔨"
+  ],
+  [
+   "1169 + 2380 = ?",
+   "3549",
+   [
+    "3449",
+    "3649",
+    "2549"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "5458 + 1438 = ?",
+   "6896",
+   [
+    "6886",
+    "6796",
+    "5896"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "4834 − 1154 = ?",
+   "3680",
+   [
+    "3720",
+    "3690",
+    "3580"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "3383 − 1912 = ?",
+   "1471",
+   [
+    "2671",
+    "1371",
+    "2471"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "1036 + 356 = ?",
+   "1392",
+   [
+    "1382",
+    "1492",
+    "392"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2308 − 127 = ?",
+   "2181",
+   [
+    "2221",
+    "3181",
+    "2191"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "În coloana unităților: 8 + 9 = 17. Ce scriem și ce mutăm?",
+   "scriem 7, mutăm 1",
+   [
+    "scriem 17, nu mutăm",
+    "scriem 1, mutăm 7",
+    "scriem 7, nu mutăm"
+   ],
+   "Scriem unitățile, iar zecea o mutăm în coloana următoare.",
+   "➡️"
+  ],
+  [
+   "La unități, sus e 6, jos e 7. Ce facem?",
+   "desfacem o zece",
+   [
+    "scădem 6 din 7",
+    "scriem 0",
+    "desfacem o mie"
+   ],
+   "Din 6 nu putem lua 7: desfacem o zece, sus devine 16.",
+   "🔨"
+  ],
+  [
+   "1208 + 6629 = ?",
+   "7837",
+   [
+    "7827",
+    "7737",
+    "7847"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "4427 + 3672 = ?",
+   "8099",
+   [
+    "7099",
+    "8109",
+    "7999"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "9498 − 7715 = ?",
+   "1783",
+   [
+    "2383",
+    "1793",
+    "1773"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "6169 − 2546 = ?",
+   "3623",
+   [
+    "4423",
+    "4623",
+    "3613"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "1282 + 645 = ?",
+   "1927",
+   [
+    "1827",
+    "1937",
+    "927"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "8884 − 618 = ?",
+   "8266",
+   [
+    "8274",
+    "8366",
+    "8166"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "În coloana unităților: 9 + 7 = 16. Ce scriem și ce mutăm?",
+   "scriem 6, mutăm 1",
+   [
+    "scriem 16, nu mutăm",
+    "scriem 1, mutăm 6",
+    "scriem 6, nu mutăm"
+   ],
+   "Scriem unitățile, iar zecea o mutăm în coloana următoare.",
+   "➡️"
+  ],
+  [
+   "La unități, sus e 7, jos e 8. Ce facem?",
+   "desfacem o zece",
+   [
+    "scădem 7 din 8",
+    "scriem 0",
+    "desfacem o mie"
+   ],
+   "Din 7 nu putem lua 8: desfacem o zece, sus devine 17.",
+   "🔨"
+  ],
+  [
+   "4216 + 1224 = ?",
+   "5440",
+   [
+    "5430",
+    "5540",
+    "5450"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "1153 + 5084 = ?",
+   "6237",
+   [
+    "6137",
+    "5237",
+    "6227"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "8629 − 5082 = ?",
+   "3547",
+   [
+    "3667",
+    "3557",
+    "3647"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ]
+ ],
+ "normal": [
+  [
+   "2768 + 3456 = ?",
+   "6224",
+   [
+    "5114",
+    "6124",
+    "6214"
+   ],
+   "Trecem peste ordin de trei ori.",
+   "➕"
+  ],
+  [
+   "5432 − 1768 = ?",
+   "3664",
+   [
+    "4336",
+    "3764",
+    "3674"
+   ],
+   "Desfacem o zece, apoi o sută, apoi o mie.",
+   "➖"
+  ],
+  [
+   "3586 + 2745 = ?",
+   "6331",
+   [
+    "5331",
+    "6231",
+    "6321"
+   ],
+   "Mutăm câte 1 la zeci, sute și mii.",
+   "➕"
+  ],
+  [
+   "7254 − 3687 = ?",
+   "3567",
+   [
+    "4567",
+    "3667",
+    "3577"
+   ],
+   "Desfacem de trei ori.",
+   "➖"
+  ],
+  [
+   "4709 + 1896 = ?",
+   "6605",
+   [
+    "5605",
+    "6505",
+    "6595"
+   ],
+   "9 + 6 = 15, scriem 5, mutăm 1…",
+   "➕"
+  ],
+  [
+   "1904 + 3217 = ?",
+   "5121",
+   [
+    "4111",
+    "5111",
+    "4121"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "1681 + 4787 = ?",
+   "6468",
+   [
+    "5368",
+    "6458",
+    "6478"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "3857 + 2283 = ?",
+   "6140",
+   [
+    "5030",
+    "6130",
+    "6240"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "7960 − 5792 = ?",
+   "2168",
+   [
+    "2232",
+    "2158",
+    "2178"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "8146 − 7875 = ?",
+   "271",
+   [
+    "1731",
+    "261",
+    "171"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "6013 − 2586 = ?",
+   "3427",
+   [
+    "4573",
+    "3437",
+    "3527"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "📚 Biblioteca avea 3828 de cărți și a primit 2513. Câte cărți are acum?",
+   "6341",
+   [
+    "5331",
+    "5341",
+    "6351"
+   ],
+   "Adunăm: 3828 + 2513 = 6341."
+  ],
+  [
+   "💰 Maria avea 3050 de lei și a cheltuit 1323. Câți lei au rămas?",
+   "1727",
+   [
+    "4373",
+    "2333",
+    "1737"
+   ],
+   "Scădem: 3050 − 1323 = 1727."
+  ],
+  [
+   "2783 + 2530 = ?",
+   "5313",
+   [
+    "4213",
+    "5303",
+    "5413"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "7297 + 2015 = ?",
+   "9312",
+   [
+    "9202",
+    "9412",
+    "9212"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "3096 + 1999 = ?",
+   "5095",
+   [
+    "4985",
+    "5085",
+    "5195"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2554 − 1772 = ?",
+   "782",
+   [
+    "1222",
+    "882",
+    "772"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "7116 − 2653 = ?",
+   "4463",
+   [
+    "5543",
+    "4363",
+    "4563"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "6310 − 3695 = ?",
+   "2615",
+   [
+    "3385",
+    "2605",
+    "2515"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "💰 Luca a strâns 3159 de lei, apoi încă 2291. Câți lei are?",
+   "5450",
+   [
+    "5340",
+    "5460",
+    "5350"
+   ],
+   "Adunăm: 3159 + 2291 = 5450."
+  ],
+  [
+   "🎟️ La spectacol erau 2152 de bilete. S-au vândut 1337. Câte bilete au rămas?",
+   "815",
+   [
+    "3489",
+    "1225",
+    "825"
+   ],
+   "Scădem: 2152 − 1337 = 815."
+  ],
+  [
+   "3866 + 5870 = ?",
+   "9736",
+   [
+    "8636",
+    "8736",
+    "9636"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "3240 + 3860 = ?",
+   "7100",
+   [
+    "6000",
+    "7090",
+    "7110"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "1978 + 3282 = ?",
+   "5260",
+   [
+    "4150",
+    "5250",
+    "5360"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "4926 − 3888 = ?",
+   "1038",
+   [
+    "1162",
+    "1138",
+    "1028"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "7577 − 1590 = ?",
+   "5987",
+   [
+    "6027",
+    "5977",
+    "6087"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "3241 − 1387 = ?",
+   "1854",
+   [
+    "2146",
+    "1844",
+    "1754"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "💰 Sofia a strâns 6842 de lei, apoi încă 1965. Câți lei are?",
+   "8807",
+   [
+    "7707",
+    "8817",
+    "8707"
+   ],
+   "Adunăm: 6842 + 1965 = 8807."
+  ],
+  [
+   "💰 Sofia avea 3480 de lei și a cheltuit 2624. Câți lei au rămas?",
+   "856",
+   [
+    "6104",
+    "1264",
+    "866"
+   ],
+   "Scădem: 3480 − 2624 = 856."
+  ],
+  [
+   "1543 + 6908 = ?",
+   "8451",
+   [
+    "7441",
+    "8461",
+    "8351"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2481 + 2872 = ?",
+   "5353",
+   [
+    "4253",
+    "5453",
+    "5253"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2777 + 3456 = ?",
+   "6233",
+   [
+    "5123",
+    "6243",
+    "6333"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2767 − 1780 = ?",
+   "987",
+   [
+    "1027",
+    "887",
+    "997"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "4862 − 3478 = ?",
+   "1384",
+   [
+    "1416",
+    "1394",
+    "1374"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "5326 − 4628 = ?",
+   "698",
+   [
+    "1302",
+    "1698",
+    "798"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "🚌 Luni au călătorit 3461 de oameni, marți 1661. Câți oameni în cele două zile?",
+   "5122",
+   [
+    "4022",
+    "5222",
+    "5112"
+   ],
+   "Adunăm: 3461 + 1661 = 5122."
+  ],
+  [
+   "🎟️ La spectacol erau 6870 de bilete. S-au vândut 5925. Câte bilete au rămas?",
+   "945",
+   [
+    "1155",
+    "955",
+    "1045"
+   ],
+   "Scădem: 6870 − 5925 = 945."
+  ],
+  [
+   "5408 + 3609 = ?",
+   "9017",
+   [
+    "8007",
+    "9117",
+    "8017"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "3654 + 3780 = ?",
+   "7434",
+   [
+    "6334",
+    "7534",
+    "7424"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2967 + 5283 = ?",
+   "8250",
+   [
+    "7140",
+    "8150",
+    "8260"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2485 − 1287 = ?",
+   "1198",
+   [
+    "1202",
+    "1188",
+    "1208"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "3005 − 2382 = ?",
+   "623",
+   [
+    "1383",
+    "523",
+    "1623"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "8624 − 5955 = ?",
+   "2669",
+   [
+    "3331",
+    "2659",
+    "2769"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "🥚 O fermă a strâns 2088 de ouă luni și 3658 marți. Câte ouă în total?",
+   "5746",
+   [
+    "5636",
+    "5756",
+    "4746"
+   ],
+   "Adunăm: 2088 + 3658 = 5746."
+  ],
+  [
+   "🌷 Într-o seră erau 4604 lalele. S-au vândut 1509. Câte lalele au rămas?",
+   "3095",
+   [
+    "6113",
+    "3105",
+    "3195"
+   ],
+   "Scădem: 4604 − 1509 = 3095."
+  ],
+  [
+   "2248 + 1284 = ?",
+   "3532",
+   [
+    "3422",
+    "3542",
+    "2532"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "1419 + 1938 = ?",
+   "3357",
+   [
+    "2347",
+    "3257",
+    "2357"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "2876 + 4694 = ?",
+   "7570",
+   [
+    "6460",
+    "7670",
+    "7470"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "6667 − 1980 = ?",
+   "4687",
+   [
+    "5327",
+    "4677",
+    "5687"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "8043 − 7724 = ?",
+   "319",
+   [
+    "1721",
+    "1319",
+    "329"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "4633 − 1785 = ?",
+   "2848",
+   [
+    "3152",
+    "2748",
+    "2948"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "🥚 O fermă a strâns 4157 de ouă luni și 2344 marți. Câte ouă în total?",
+   "6501",
+   [
+    "6491",
+    "6511",
+    "5501"
+   ],
+   "Adunăm: 4157 + 2344 = 6501."
+  ],
+  [
+   "📖 O carte are 6852 de pagini. Am citit 3589. Câte pagini mai am de citit?",
+   "3263",
+   [
+    "3337",
+    "3273",
+    "3363"
+   ],
+   "Scădem: 6852 − 3589 = 3263."
+  ],
+  [
+   "5887 + 3922 = ?",
+   "9809",
+   [
+    "8709",
+    "9709",
+    "9909"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "1333 + 5771 = ?",
+   "7104",
+   [
+    "6004",
+    "7094",
+    "6104"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "3596 + 2446 = ?",
+   "6042",
+   [
+    "5932",
+    "6052",
+    "6142"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ]
+ ],
+ "greu": [
+  [
+   "6000 − 2347 = ?",
+   "3653",
+   [
+    "4347",
+    "3753",
+    "3663"
+   ],
+   "Desfacem o mie: 5 mii, 9 sute, 9 zeci, 10 unități.",
+   "➖"
+  ],
+  [
+   "8000 − 4625 = ?",
+   "3375",
+   [
+    "3385",
+    "4485",
+    "4625"
+   ],
+   "Desfacem o mie în sute, zeci și unități.",
+   "➖"
+  ],
+  [
+   "Un magazin avea 3285 de caiete și a primit încă 1947. Câte caiete are acum?",
+   "5232",
+   [
+    "4122",
+    "5132",
+    "5222"
+   ],
+   "3285 + 1947 = 5232.",
+   "📒"
+  ],
+  [
+   "Erau 2950 de lei. S-au cheltuit 1475. Câți lei au rămas?",
+   "1475",
+   [
+    "1525",
+    "1575",
+    "1485"
+   ],
+   "2950 − 1475 = 1475.",
+   "💰"
+  ],
+  [
+   "10 000 − 1 = ?",
+   "9999",
+   [
+    "9000",
+    "1000",
+    "9990"
+   ],
+   "Cel mai mare număr de patru cifre.",
+   "➖"
+  ],
+  [
+   "7000 − 1784 = ?",
+   "5216",
+   [
+    "6784",
+    "5206",
+    "5316"
+   ],
+   "Sus avem zerouri: desfacem o mie în 9 sute, 9 zeci și 10 unități.",
+   "➖"
+  ],
+  [
+   "4900 − 889 = ?",
+   "4011",
+   [
+    "4189",
+    "4021",
+    "5011"
+   ],
+   "La unități și zeci avem 0: desfacem o sută.",
+   "➖"
+  ],
+  [
+   "8000 − 1 = ?",
+   "7999",
+   [
+    "7000",
+    "7990",
+    "7099"
+   ],
+   "Desfacem o mie: rămân trei de 9.",
+   "➖"
+  ],
+  [
+   "3044 − 1857 = 1187. Care este proba?",
+   "1187 + 1857",
+   [
+    "1857 − 1187",
+    "3044 + 1857",
+    "3044 + 1187"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 3044.",
+   "✔️"
+  ],
+  [
+   "2569 + 3995 − 1758 = ?",
+   "4806",
+   [
+    "8322",
+    "4816",
+    "4706"
+   ],
+   "Întâi 2569 + 3995 = 6564, apoi − 1758.",
+   "🧮"
+  ],
+  [
+   "📒 Un magazin avea 1753 de caiete și a primit încă 2727. Câte caiete are acum?",
+   "4480",
+   [
+    "3470",
+    "3480",
+    "4490"
+   ],
+   "1753 + 2727 = 4480."
+  ],
+  [
+   "💰 O clasă avea 8456 de lei. A cheltuit 5277 de lei pe cărți. Câți lei au rămas?",
+   "3179",
+   [
+    "3221",
+    "4179",
+    "3169"
+   ],
+   "8456 − 5277 = 3179."
+  ],
+  [
+   "9000 − 5921 = ?",
+   "3079",
+   [
+    "4921",
+    "3089",
+    "4079"
+   ],
+   "Sus avem zerouri: desfacem o mie în 9 sute, 9 zeci și 10 unități.",
+   "➖"
+  ],
+  [
+   "3700 − 673 = ?",
+   "3027",
+   [
+    "3173",
+    "3037",
+    "3017"
+   ],
+   "La unități și zeci avem 0: desfacem o sută.",
+   "➖"
+  ],
+  [
+   "2000 − 1 = ?",
+   "1999",
+   [
+    "1000",
+    "1990",
+    "1099"
+   ],
+   "Desfacem o mie: rămân trei de 9.",
+   "➖"
+  ],
+  [
+   "4727 − 1899 = 2828. Care este proba?",
+   "2828 + 1899",
+   [
+    "2828 − 1899",
+    "4727 + 1899",
+    "4727 + 2828"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 4727.",
+   "✔️"
+  ],
+  [
+   "3845 + 2168 − 4612 = ?",
+   "1401",
+   [
+    "2401",
+    "1411",
+    "1301"
+   ],
+   "Întâi 3845 + 2168 = 6013, apoi − 4612.",
+   "🧮"
+  ],
+  [
+   "📒 Un magazin avea 3279 de caiete și a primit încă 6142. Câte caiete are acum?",
+   "9421",
+   [
+    "9311",
+    "9321",
+    "8421"
+   ],
+   "3279 + 6142 = 9421."
+  ],
+  [
+   "💰 O clasă avea 7298 de lei. A cheltuit 4629 de lei pe cărți. Câți lei au rămas?",
+   "2669",
+   [
+    "3471",
+    "2679",
+    "2769"
+   ],
+   "7298 − 4629 = 2669."
+  ],
+  [
+   "La un festival au venit 5520 de oameni sâmbătă și cu 1567 mai puțini duminică. Câți oameni în cele două zile?",
+   "9473",
+   [
+    "3953",
+    "11040",
+    "9483"
+   ],
+   "Duminică: 5520 − 1567 = 3953; total: 5520 + 3953.",
+   "🎪"
+  ],
+  [
+   "6000 − 3623 = ?",
+   "2377",
+   [
+    "3623",
+    "3377",
+    "2477"
+   ],
+   "Sus avem zerouri: desfacem o mie în 9 sute, 9 zeci și 10 unități.",
+   "➖"
+  ],
+  [
+   "1000 − 1 = ?",
+   "999",
+   [
+    "0",
+    "990",
+    "99"
+   ],
+   "Desfacem o mie: rămân trei de 9.",
+   "➖"
+  ],
+  [
+   "7033 − 5898 = 1135. Care este proba?",
+   "1135 + 5898",
+   [
+    "5898 − 1135",
+    "7033 + 5898",
+    "7033 + 1135"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 7033.",
+   "✔️"
+  ],
+  [
+   "5838 + 3794 − 4155 = ?",
+   "5477",
+   [
+    "6477",
+    "5487",
+    "5377"
+   ],
+   "Întâi 5838 + 3794 = 9632, apoi − 4155.",
+   "🧮"
+  ],
+  [
+   "📒 Un magazin avea 6229 de caiete și a primit încă 3098. Câte caiete are acum?",
+   "9327",
+   [
+    "9217",
+    "8327",
+    "9337"
+   ],
+   "6229 + 3098 = 9327."
+  ],
+  [
+   "💰 O clasă avea 8700 de lei. A cheltuit 6184 de lei pe cărți. Câți lei au rămas?",
+   "2516",
+   [
+    "2684",
+    "2416",
+    "2526"
+   ],
+   "8700 − 6184 = 2516."
+  ],
+  [
+   "Ana are 2839 de puncte în joc. Ion are cu 1098 mai multe. Câte puncte au împreună?",
+   "6776",
+   [
+    "3937",
+    "6766",
+    "6876"
+   ],
+   "Ion: 2839 + 1098 = 3937; împreună: 2839 + 3937 = 6776.",
+   "🎮"
+  ],
+  [
+   "La un festival au venit 4624 de oameni sâmbătă și cu 2427 mai puțini duminică. Câți oameni în cele două zile?",
+   "6821",
+   [
+    "2197",
+    "9248",
+    "6831"
+   ],
+   "Duminică: 4624 − 2427 = 2197; total: 4624 + 2197.",
+   "🎪"
+  ],
+  [
+   "8000 − 7133 = ?",
+   "867",
+   [
+    "1133",
+    "877",
+    "1867"
+   ],
+   "Sus avem zerouri: desfacem o mie în 9 sute, 9 zeci și 10 unități.",
+   "➖"
+  ],
+  [
+   "2400 − 371 = ?",
+   "2029",
+   [
+    "2171",
+    "2039",
+    "2019"
+   ],
+   "La unități și zeci avem 0: desfacem o sută.",
+   "➖"
+  ],
+  [
+   "4006 − 3517 = 489. Care este proba?",
+   "489 + 3517",
+   [
+    "3517 − 489",
+    "4006 + 3517",
+    "4006 + 489"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 4006.",
+   "✔️"
+  ],
+  [
+   "1577 + 3974 − 2372 = ?",
+   "3179",
+   [
+    "7923",
+    "3189",
+    "3079"
+   ],
+   "Întâi 1577 + 3974 = 5551, apoi − 2372.",
+   "🧮"
+  ],
+  [
+   "📒 Un magazin avea 6973 de caiete și a primit încă 1940. Câte caiete are acum?",
+   "8913",
+   [
+    "7813",
+    "9013",
+    "8813"
+   ],
+   "6973 + 1940 = 8913."
+  ],
+  [
+   "💰 O clasă avea 8060 de lei. A cheltuit 7719 lei pe cărți. Câți lei au rămas?",
+   "341",
+   [
+    "1759",
+    "1341",
+    "351"
+   ],
+   "8060 − 7719 = 341."
+  ],
+  [
+   "Ana are 2752 de puncte în joc. Ion are cu 747 mai multe. Câte puncte au împreună?",
+   "6251",
+   [
+    "3499",
+    "6241",
+    "6351"
+   ],
+   "Ion: 2752 + 747 = 3499; împreună: 2752 + 3499 = 6251.",
+   "🎮"
+  ],
+  [
+   "La un festival au venit 3909 oameni sâmbătă și cu 1331 mai puțini duminică. Câți oameni în cele două zile?",
+   "6487",
+   [
+    "2578",
+    "7818",
+    "6497"
+   ],
+   "Duminică: 3909 − 1331 = 2578; total: 3909 + 2578.",
+   "🎪"
+  ],
+  [
+   "5000 − 4415 = ?",
+   "585",
+   [
+    "1415",
+    "595",
+    "685"
+   ],
+   "Sus avem zerouri: desfacem o mie în 9 sute, 9 zeci și 10 unități.",
+   "➖"
+  ],
+  [
+   "7400 − 377 = ?",
+   "7023",
+   [
+    "7177",
+    "6923",
+    "7013"
+   ],
+   "La unități și zeci avem 0: desfacem o sută.",
+   "➖"
+  ],
+  [
+   "7000 − 1 = ?",
+   "6999",
+   [
+    "6000",
+    "6990",
+    "6099"
+   ],
+   "Desfacem o mie: rămân trei de 9.",
+   "➖"
+  ],
+  [
+   "7112 − 2349 = 4763. Care este proba?",
+   "4763 + 2349",
+   [
+    "4763 − 2349",
+    "7112 + 2349",
+    "7112 + 4763"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 7112.",
+   "✔️"
+  ],
+  [
+   "5678 + 3379 − 7980 = ?",
+   "1077",
+   [
+    "2077",
+    "1087",
+    "977"
+   ],
+   "Întâi 5678 + 3379 = 9057, apoi − 7980.",
+   "🧮"
+  ],
+  [
+   "📒 Un magazin avea 1096 de caiete și a primit încă 7297. Câte caiete are acum?",
+   "8393",
+   [
+    "8283",
+    "8293",
+    "8403"
+   ],
+   "1096 + 7297 = 8393."
+  ],
+  [
+   "💰 O clasă avea 3193 de lei. A cheltuit 2786 de lei pe cărți. Câți lei au rămas?",
+   "407",
+   [
+    "1613",
+    "1407",
+    "397"
+   ],
+   "3193 − 2786 = 407."
+  ],
+  [
+   "Ana are 3431 de puncte în joc. Ion are cu 863 mai multe. Câte puncte au împreună?",
+   "7725",
+   [
+    "4294",
+    "7715",
+    "7825"
+   ],
+   "Ion: 3431 + 863 = 4294; împreună: 3431 + 4294 = 7725.",
+   "🎮"
+  ],
+  [
+   "La un festival au venit 5900 de oameni sâmbătă și cu 2313 mai puțini duminică. Câți oameni în cele două zile?",
+   "9487",
+   [
+    "3587",
+    "11800",
+    "9497"
+   ],
+   "Duminică: 5900 − 2313 = 3587; total: 5900 + 3587.",
+   "🎪"
+  ],
+  [
+   "3000 − 2481 = ?",
+   "519",
+   [
+    "1481",
+    "509",
+    "1519"
+   ],
+   "Sus avem zerouri: desfacem o mie în 9 sute, 9 zeci și 10 unități.",
+   "➖"
+  ],
+  [
+   "9300 − 235 = ?",
+   "9065",
+   [
+    "9135",
+    "9165",
+    "8965"
+   ],
+   "La unități și zeci avem 0: desfacem o sută.",
+   "➖"
+  ],
+  [
+   "4356 − 1588 = 2768. Care este proba?",
+   "2768 + 1588",
+   [
+    "2768 − 1588",
+    "4356 + 1588",
+    "4356 + 2768"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 4356.",
+   "✔️"
+  ],
+  [
+   "5798 + 1777 − 3848 = ?",
+   "3727",
+   [
+    "4727",
+    "3737",
+    "3627"
+   ],
+   "Întâi 5798 + 1777 = 7575, apoi − 3848.",
+   "🧮"
+  ],
+  [
+   "📒 Un magazin avea 2277 de caiete și a primit încă 2078. Câte caiete are acum?",
+   "4355",
+   [
+    "4245",
+    "4365",
+    "3355"
+   ],
+   "2277 + 2078 = 4355."
+  ],
+  [
+   "💰 O clasă avea 8330 de lei. A cheltuit 8298 de lei pe cărți. Câți lei au rămas?",
+   "32",
+   [
+    "168",
+    "1032",
+    "132"
+   ],
+   "8330 − 8298 = 32."
+  ],
+  [
+   "Ana are 3635 de puncte în joc. Ion are cu 545 mai multe. Câte puncte au împreună?",
+   "7815",
+   [
+    "4180",
+    "7805",
+    "7915"
+   ],
+   "Ion: 3635 + 545 = 4180; împreună: 3635 + 4180 = 7815.",
+   "🎮"
+  ],
+  [
+   "La un festival au venit 4089 de oameni sâmbătă și cu 980 mai puțini duminică. Câți oameni în cele două zile?",
+   "7198",
+   [
+    "3109",
+    "8178",
+    "7208"
+   ],
+   "Duminică: 4089 − 980 = 3109; total: 4089 + 3109.",
+   "🎪"
+  ],
+  [
+   "6000 − 2775 = ?",
+   "3225",
+   [
+    "4775",
+    "4225",
+    "3325"
+   ],
+   "Sus avem zerouri: desfacem o mie în 9 sute, 9 zeci și 10 unități.",
+   "➖"
+  ],
+  [
+   "2500 − 801 = ?",
+   "1699",
+   [
+    "2301",
+    "1689",
+    "1709"
+   ],
+   "La unități și zeci avem 0: desfacem o sută.",
+   "➖"
+  ],
+  [
+   "6636 − 3647 = 2989. Care este proba?",
+   "2989 + 3647",
+   [
+    "3647 − 2989",
+    "6636 + 3647",
+    "6636 + 2989"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 6636.",
+   "✔️"
+  ]
+ ]
+}

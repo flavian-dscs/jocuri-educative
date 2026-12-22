@@ -1,0 +1,1826 @@
+{
+ "id": "3-limba-moderna-indicatoare-comenzi",
+ "titlu": "Semne și cuvinte din jurul nostru: indicatoare și comenzi de calculator",
+ "clasa": 3,
+ "materie": "limba-moderna",
+ "usor": [
+  [
+   "🚪 Pe ușă scrie PULL. Ce faci?",
+   "trag ușa",
+   [
+    "împing ușa",
+    "închid ușa",
+    "bat la ușă"
+   ],
+   "Pull = trage.",
+   "🚪"
+  ],
+  [
+   "🚪 Pe ușă scrie PUSH. Ce faci?",
+   "împing ușa",
+   [
+    "trag ușa",
+    "închid ușa",
+    "aștept la ușă"
+   ],
+   "Push = împinge.",
+   "🚪"
+  ],
+  [
+   "Cauți ieșirea. Ce scrie pe ușă?",
+   "EXIT",
+   [
+    "ENTRANCE",
+    "PUSH",
+    "OPEN"
+   ],
+   "Exit = ieșire.",
+   "🚪"
+  ],
+  [
+   "Cauți intrarea. Ce scrie pe ușă?",
+   "ENTRANCE",
+   [
+    "EXIT",
+    "CLOSED",
+    "PULL"
+   ],
+   "Entrance = intrare.",
+   "🚪"
+  ],
+  [
+   "🏪 Magazinul este deschis. Ce scrie pe ușă?",
+   "OPEN",
+   [
+    "CLOSED",
+    "EXIT",
+    "PUSH"
+   ],
+   "Open = deschis.",
+   "🏪"
+  ],
+  [
+   "🏪 Magazinul este închis. Ce scrie pe ușă?",
+   "CLOSED",
+   [
+    "OPEN",
+    "ENTRANCE",
+    "PULL"
+   ],
+   "Closed = închis.",
+   "🏪"
+  ],
+  [
+   "🎨 Vrei să-ți păstrezi desenul. Pe ce apeși?",
+   "Save",
+   [
+    "Delete",
+    "Close",
+    "Pause"
+   ],
+   "Save = salvează.",
+   "💾"
+  ],
+  [
+   "🖨️ Vrei să tipărești o poză. Pe ce apeși?",
+   "Print",
+   [
+    "Save",
+    "Pause",
+    "Paste"
+   ],
+   "Print = tipărește.",
+   "🖨️"
+  ],
+  [
+   "Cum se spune în engleză „împinge”?",
+   "Push",
+   [
+    "Pull",
+    "Play",
+    "Paste"
+   ],
+   "Împinge = Push.",
+   "🚪"
+  ],
+  [
+   "Cum se spune în engleză „trage”?",
+   "Pull",
+   [
+    "Push",
+    "Print",
+    "Pause"
+   ],
+   "Trage = Pull.",
+   "🚪"
+  ],
+  [
+   "Cum se spune în engleză „ieșire”?",
+   "Exit",
+   [
+    "Entrance",
+    "Open",
+    "Next"
+   ],
+   "Ieșire = Exit.",
+   "🚪"
+  ],
+  [
+   "Cum se spune în engleză „pericol”?",
+   "Danger",
+   [
+    "Delete",
+    "Don’t touch",
+    "Closed"
+   ],
+   "Pericol = Danger.",
+   "⚠️"
+  ],
+  [
+   "Cum se spune în engleză „toaleta”?",
+   "Toilets",
+   [
+    "Tickets",
+    "Tools",
+    "Teachers"
+   ],
+   "Toaleta = Toilets.",
+   "🚻"
+  ],
+  [
+   "Cum se spune în engleză „șterge”?",
+   "Delete",
+   [
+    "Save",
+    "Copy",
+    "Back"
+   ],
+   "Șterge = Delete.",
+   "🗑️"
+  ],
+  [
+   "Cum se spune în engleză „salvează”?",
+   "Save",
+   [
+    "Delete",
+    "Close",
+    "Paste"
+   ],
+   "Salvează = Save.",
+   "💾"
+  ],
+  [
+   "Cum se spune în engleză „copiază”?",
+   "Copy",
+   [
+    "Paste",
+    "Close",
+    "Print"
+   ],
+   "Copiază = Copy.",
+   "📋"
+  ],
+  [
+   "Cum se spune în engleză „înapoi”?",
+   "Back",
+   [
+    "Next",
+    "Pause",
+    "Push"
+   ],
+   "Înapoi = Back.",
+   "⏮️"
+  ],
+  [
+   "Cum se spune în engleză „pornește” (un film)?",
+   "Play",
+   [
+    "Pause",
+    "Print",
+    "Pull"
+   ],
+   "Pornește = Play.",
+   "▶️"
+  ],
+  [
+   "⚠️ Ce faci când vezi DANGER?",
+   "mă opresc și stau departe",
+   [
+    "merg mai aproape",
+    "ating semnul",
+    "alerg pe lângă el"
+   ],
+   "Danger = pericol.",
+   "⚠️"
+  ],
+  [
+   "Cum se spune în engleză „intrare”?",
+   "Entrance",
+   [
+    "Exit",
+    "Danger",
+    "Delete"
+   ],
+   "Intrare = Entrance.",
+   "🚪"
+  ],
+  [
+   "Cum se spune în engleză „deschis” (pe ușa magazinului)?",
+   "Open",
+   [
+    "Closed",
+    "Pull",
+    "Toilets"
+   ],
+   "Deschis = Open.",
+   "🏪"
+  ],
+  [
+   "Cum se spune în engleză „închis” (pe ușa magazinului)?",
+   "Closed",
+   [
+    "Open",
+    "Exit",
+    "Push"
+   ],
+   "Închis = Closed.",
+   "🏪"
+  ],
+  [
+   "Cum se spune în engleză „tipărește”?",
+   "Print",
+   [
+    "Paste",
+    "Play",
+    "Push"
+   ],
+   "Tipărește = Print.",
+   "🖨️"
+  ],
+  [
+   "Cum se spune în engleză „lipește”?",
+   "Paste",
+   [
+    "Copy",
+    "Pause",
+    "Print"
+   ],
+   "Lipește = Paste.",
+   "📌"
+  ],
+  [
+   "Cum se spune în engleză „mai departe”?",
+   "Next",
+   [
+    "Back",
+    "Exit",
+    "Close"
+   ],
+   "Mai departe = Next.",
+   "⏭️"
+  ],
+  [
+   "Cum se spune în engleză „pauză”?",
+   "Pause",
+   [
+    "Play",
+    "Paste",
+    "Push"
+   ],
+   "Pauză = Pause.",
+   "⏸️"
+  ],
+  [
+   "Cum se spune în engleză „Nu atinge!”?",
+   "Don’t touch!",
+   [
+    "Danger!",
+    "No entry!",
+    "Don’t worry!"
+   ],
+   "Nu atinge = Don’t touch.",
+   "✋"
+  ],
+  [
+   "🏛️ Lângă un vas vechi din muzeu scrie DON’T TOUCH! Ce faci?",
+   "nu ating vasul",
+   [
+    "iau vasul în mână",
+    "mut vasul",
+    "fotografiez și ating vasul"
+   ],
+   "Don’t touch! = nu atinge!",
+   "🏺"
+  ],
+  [
+   "🚻 Pe o ușă scrie TOILETS. Ce este acolo?",
+   "toaleta",
+   [
+    "ieșirea",
+    "clasa",
+    "cantina"
+   ],
+   "Toilets = toaleta.",
+   "🚻"
+  ],
+  [
+   "Pe ce dispozitiv folosim butoanele Save, Print și Delete?",
+   "pe calculator",
+   [
+    "pe ușa magazinului",
+    "pe indicatorul din parc",
+    "pe semafor"
+   ],
+   "Sunt comenzi de calculator.",
+   "💻"
+  ],
+  [
+   "Unde vezi des cuvintele PUSH și PULL?",
+   "pe uși",
+   [
+    "pe calculator",
+    "pe cărți",
+    "pe tablă"
+   ],
+   "Push și Pull sunt pe uși.",
+   "🚪"
+  ],
+  [
+   "Ce înseamnă „Danger!”?",
+   "Pericol!",
+   [
+    "Ajutor!",
+    "Ieșire!",
+    "Închis!"
+   ],
+   "Danger = pericol.",
+   "⚠️"
+  ],
+  [
+   "Ce înseamnă „Exit”?",
+   "ieșire",
+   [
+    "intrare",
+    "închis",
+    "mai departe"
+   ],
+   "Exit = ieșire.",
+   "🚪"
+  ],
+  [
+   "Ce înseamnă „Save”?",
+   "salvează",
+   [
+    "șterge",
+    "închide",
+    "copiază"
+   ],
+   "Save = salvează.",
+   "💾"
+  ],
+  [
+   "Ieșirea de urgență este scrisă de obicei cu…",
+   "verde",
+   [
+    "roșu",
+    "albastru",
+    "negru"
+   ],
+   "Emergency exit e verde, ca s-o găsim repede.",
+   "🟩"
+  ],
+  [
+   "🚪 Pe un indicator scrie PULL. Ce înseamnă?",
+   "trage",
+   [
+    "nu călca pe iarbă",
+    "intrarea interzisă",
+    "împinge"
+   ],
+   "PULL = trage."
+  ],
+  [
+   "❎ Ce înseamnă butonul „Close”?",
+   "închide",
+   [
+    "lipește",
+    "înapoi",
+    "tipărește"
+   ],
+   "Close = închide."
+  ],
+  [
+   "🏪 Pe un indicator scrie CLOSED. Ce înseamnă?",
+   "închis",
+   [
+    "intrare",
+    "intrarea interzisă",
+    "deschis"
+   ],
+   "CLOSED = închis."
+  ],
+  [
+   "⏸️ Ce înseamnă butonul „Pause”?",
+   "pauză",
+   [
+    "lipește",
+    "deschide",
+    "mai departe"
+   ],
+   "Pause = pauză."
+  ],
+  [
+   "🚪 Pe un indicator scrie PUSH. Ce înseamnă?",
+   "împinge",
+   [
+    "nu călca pe iarbă",
+    "închis",
+    "ieșire"
+   ],
+   "PUSH = împinge."
+  ],
+  [
+   "⏮️ Ce înseamnă butonul „Back”?",
+   "înapoi",
+   [
+    "închide",
+    "tipărește",
+    "copiază"
+   ],
+   "Back = înapoi."
+  ],
+  [
+   "🏪 Pe un indicator scrie OPEN. Ce înseamnă?",
+   "deschis",
+   [
+    "nu atinge!",
+    "toaleta",
+    "ieșire"
+   ],
+   "OPEN = deschis."
+  ],
+  [
+   "📂 Ce înseamnă butonul „Open”?",
+   "deschide",
+   [
+    "mai departe",
+    "copiază",
+    "șterge"
+   ],
+   "Open = deschide."
+  ],
+  [
+   "🏃 Pe un indicator scrie EMERGENCY EXIT. Ce înseamnă?",
+   "ieșire de urgență",
+   [
+    "deschis",
+    "toaleta",
+    "intrare"
+   ],
+   "EMERGENCY EXIT = ieșire de urgență."
+  ],
+  [
+   "🖨️ Ce înseamnă butonul „Print”?",
+   "tipărește",
+   [
+    "lipește",
+    "copiază",
+    "mai departe"
+   ],
+   "Print = tipărește."
+  ],
+  [
+   "🚻 Pe un indicator scrie TOILETS. Ce înseamnă?",
+   "toaleta",
+   [
+    "închis",
+    "intrarea interzisă",
+    "deschis"
+   ],
+   "TOILETS = toaleta."
+  ],
+  [
+   "📌 Ce înseamnă butonul „Paste”?",
+   "lipește",
+   [
+    "tipărește",
+    "înapoi",
+    "copiază"
+   ],
+   "Paste = lipește."
+  ],
+  [
+   "✋ Pe un indicator scrie DON’T TOUCH!. Ce înseamnă?",
+   "nu atinge!",
+   [
+    "închis",
+    "pericol",
+    "nu călca pe iarbă"
+   ],
+   "DON’T TOUCH! = nu atinge!."
+  ],
+  [
+   "⏭️ Ce înseamnă butonul „Next”?",
+   "mai departe",
+   [
+    "lipește",
+    "pornește",
+    "deschide"
+   ],
+   "Next = mai departe."
+  ],
+  [
+   "🚪 Pe un indicator scrie EXIT. Ce înseamnă?",
+   "ieșire",
+   [
+    "închis",
+    "trage",
+    "împinge"
+   ],
+   "EXIT = ieșire."
+  ],
+  [
+   "⛔ Pe un indicator scrie NO ENTRY. Ce înseamnă?",
+   "intrarea interzisă",
+   [
+    "închis",
+    "toaleta",
+    "deschis"
+   ],
+   "NO ENTRY = intrarea interzisă."
+  ],
+  [
+   "▶️ Ce înseamnă butonul „Play”?",
+   "pornește",
+   [
+    "deschide",
+    "tipărește",
+    "copiază"
+   ],
+   "Play = pornește."
+  ],
+  [
+   "📋 Ce înseamnă butonul „Copy”?",
+   "copiază",
+   [
+    "mai departe",
+    "deschide",
+    "lipește"
+   ],
+   "Copy = copiază."
+  ],
+  [
+   "🌱 Pe un indicator scrie KEEP OFF THE GRASS. Ce înseamnă?",
+   "nu călca pe iarbă",
+   [
+    "deschis",
+    "nu atinge!",
+    "împinge"
+   ],
+   "KEEP OFF THE GRASS = nu călca pe iarbă."
+  ],
+  [
+   "🗑️ Ce înseamnă butonul „Delete”?",
+   "șterge",
+   [
+    "înapoi",
+    "pauză",
+    "tipărește"
+   ],
+   "Delete = șterge."
+  ],
+  [
+   "🚪 Pe un indicator scrie ENTRANCE. Ce înseamnă?",
+   "intrare",
+   [
+    "nu atinge!",
+    "pericol",
+    "trage"
+   ],
+   "ENTRANCE = intrare."
+  ]
+ ],
+ "normal": [
+  [
+   "🖼️ La muzeu scrie DON’T TOUCH! Ce înseamnă?",
+   "Nu atinge!",
+   [
+    "Pericol!",
+    "Ieșire!",
+    "Intră!"
+   ],
+   "Don’t touch! = Nu atinge!",
+   "🖼️"
+  ],
+  [
+   "Unde vezi des indicatorul DON’T TOUCH!?",
+   "la muzeu",
+   [
+    "la piscină",
+    "pe ușa clasei",
+    "pe autobuz"
+   ],
+   "Lângă obiectele prețioase.",
+   "🏛️"
+  ],
+  [
+   "🌱 În parc scrie KEEP OFF THE GRASS. Ce faci?",
+   "nu calc pe iarbă",
+   [
+    "mă așez pe iarbă",
+    "ud iarba",
+    "tai iarba"
+   ],
+   "Keep off the grass = nu călca pe iarbă.",
+   "🌱"
+  ],
+  [
+   "⛔ Pe o ușă scrie NO ENTRY. Ce faci?",
+   "nu intru",
+   [
+    "intru repede",
+    "împing ușa",
+    "bat la ușă și intru"
+   ],
+   "No entry = intrarea interzisă.",
+   "⛔"
+  ],
+  [
+   "🚻 Cauți toaleta. Ce indicator urmezi?",
+   "TOILETS",
+   [
+    "TICKETS",
+    "EXIT",
+    "DANGER"
+   ],
+   "Toilets = toaleta.",
+   "🚻"
+  ],
+  [
+   "🏥 Ce înseamnă HOSPITAL?",
+   "spital",
+   [
+    "hotel",
+    "școală",
+    "magazin"
+   ],
+   "Hospital = spital.",
+   "🏥"
+  ],
+  [
+   "🚇 Vrei să iei metroul. Ce indicator cauți?",
+   "METRO",
+   [
+    "MUSEUM",
+    "MARKET",
+    "EXIT"
+   ],
+   "Metro = metrou.",
+   "🚇"
+  ],
+  [
+   "🅿️ Lângă un semn scrie NO PARKING. Ce înseamnă?",
+   "parcarea interzisă",
+   [
+    "parcare gratuită",
+    "parcare pentru biciclete",
+    "parcarea e plină"
+   ],
+   "No parking = parcarea interzisă.",
+   "🅿️"
+  ],
+  [
+   "🗑️ Vrei să ștergi un cuvânt greșit. Pe ce apeși?",
+   "Delete",
+   [
+    "Save",
+    "Copy",
+    "Print"
+   ],
+   "Delete = șterge.",
+   "🗑️"
+  ],
+  [
+   "📂 Vrei să deschizi un fișier. Pe ce apeși?",
+   "Open",
+   [
+    "Close",
+    "Paste",
+    "Pause"
+   ],
+   "Open = deschide.",
+   "📂"
+  ],
+  [
+   "❎ Ai terminat și vrei să închizi fișierul. Pe ce apeși?",
+   "Close",
+   [
+    "Open",
+    "Copy",
+    "Next"
+   ],
+   "Close = închide.",
+   "❎"
+  ],
+  [
+   "⏸️ Te cheamă mama în timpul filmului. Pe ce apeși?",
+   "Pause",
+   [
+    "Play",
+    "Delete",
+    "Print"
+   ],
+   "Pause = pauză.",
+   "⏸️"
+  ],
+  [
+   "▶️ Vrei să pornești din nou filmul. Pe ce apeși?",
+   "Play",
+   [
+    "Pause",
+    "Back",
+    "Close"
+   ],
+   "Play = pornește.",
+   "▶️"
+  ],
+  [
+   "⏭️ Ai terminat nivelul din joc. Pe ce apeși ca să mergi mai departe?",
+   "Next",
+   [
+    "Back",
+    "Pause",
+    "Delete"
+   ],
+   "Next = mai departe.",
+   "⏭️"
+  ],
+  [
+   "⏮️ Vrei să te întorci la pagina dinainte. Pe ce apeși?",
+   "Back",
+   [
+    "Next",
+    "Save",
+    "Open"
+   ],
+   "Back = înapoi.",
+   "⏮️"
+  ],
+  [
+   "📋 Vrei să copiezi un desen. Pe ce apeși?",
+   "Copy",
+   [
+    "Paste",
+    "Print",
+    "Close"
+   ],
+   "Copy = copiază.",
+   "📋"
+  ],
+  [
+   "📌 Ai copiat un cuvânt. Ca să-l lipești, apeși pe…",
+   "Paste",
+   [
+    "Copy",
+    "Pause",
+    "Play"
+   ],
+   "Paste = lipește.",
+   "📌"
+  ],
+  [
+   "🎬 Filmul de la cinema s-a terminat. Ce indicator cauți ca să pleci?",
+   "EXIT",
+   [
+    "ENTRANCE",
+    "NO ENTRY",
+    "DANGER"
+   ],
+   "Exit = ieșire.",
+   "🎬"
+  ],
+  [
+   "🏛️ Vrei să intri în muzeu. Ce indicator cauți?",
+   "ENTRANCE",
+   [
+    "EXIT",
+    "CLOSED",
+    "NO ENTRY"
+   ],
+   "Entrance = intrare.",
+   "🏛️"
+  ],
+  [
+   "🏊 La piscină, lângă apa adâncă, scrie DANGER. Ce faci?",
+   "stau departe de apa adâncă",
+   [
+    "sar în apa adâncă",
+    "alerg pe margine",
+    "mă apropii să văd"
+   ],
+   "Danger = pericol.",
+   "🏊"
+  ],
+  [
+   "🏪 Ajungi la magazin și pe ușă scrie OPEN. Ce înseamnă?",
+   "poți intra, e deschis",
+   [
+    "nu poți intra, e închis",
+    "trebuie să tragi ușa",
+    "e ieșirea"
+   ],
+   "Open = deschis.",
+   "🏪"
+  ],
+  [
+   "🏃 Unde te duci dacă sună alarma de incendiu la școală?",
+   "spre EMERGENCY EXIT",
+   [
+    "spre TOILETS",
+    "spre NO ENTRY",
+    "spre ENTRANCE"
+   ],
+   "Emergency exit = ieșirea de urgență.",
+   "🚨"
+  ],
+  [
+   "Ce scrie pe ușa unui magazin dimineața devreme, înainte să se deschidă?",
+   "CLOSED",
+   [
+    "OPEN",
+    "EXIT",
+    "PUSH"
+   ],
+   "Closed = închis.",
+   "🌅"
+  ],
+  [
+   "Prietenul a apăsat Delete din greșeală. Ce s-a întâmplat?",
+   "a șters ceva",
+   [
+    "a salvat ceva",
+    "a tipărit ceva",
+    "a copiat ceva"
+   ],
+   "Delete = șterge.",
+   "🗑️"
+  ],
+  [
+   "Ai apăsat Print. Ce iese din imprimantă?",
+   "o foaie tipărită",
+   [
+    "un film",
+    "un joc nou",
+    "un fișier șters"
+   ],
+   "Print = tipărește.",
+   "🖨️"
+  ],
+  [
+   "Ce înseamnă „Copy” și „Paste”?",
+   "copiază și lipește",
+   [
+    "salvează și șterge",
+    "lipește și copiază",
+    "deschide și închide"
+   ],
+   "Copy = copiază, Paste = lipește.",
+   "📋"
+  ],
+  [
+   "Opusul lui PUSH este…",
+   "PULL",
+   [
+    "PLAY",
+    "PAUSE",
+    "PRINT"
+   ],
+   "Push = împinge, Pull = trage.",
+   "↔️"
+  ],
+  [
+   "Opusul lui OPEN (pe ușa magazinului) este…",
+   "CLOSED",
+   [
+    "EXIT",
+    "PULL",
+    "DANGER"
+   ],
+   "Open = deschis, Closed = închis.",
+   "↔️"
+  ],
+  [
+   "Opusul lui ENTRANCE este…",
+   "EXIT",
+   [
+    "OPEN",
+    "PUSH",
+    "NO ENTRY"
+   ],
+   "Entrance = intrare, Exit = ieșire.",
+   "↔️"
+  ],
+  [
+   "Opusul lui Next este…",
+   "Back",
+   [
+    "Pause",
+    "Play",
+    "Close"
+   ],
+   "Next = mai departe, Back = înapoi.",
+   "↔️"
+  ],
+  [
+   "Ce buton are sensul „șterge”?",
+   "Delete",
+   [
+    "Print",
+    "Pause",
+    "Save"
+   ],
+   "șterge = Delete.",
+   "🗑️"
+  ],
+  [
+   "🅿️ Ce înseamnă NO PARKING?",
+   "parcarea interzisă",
+   [
+    "pericol",
+    "toaleta",
+    "intrarea interzisă"
+   ],
+   "NO PARKING = parcarea interzisă."
+  ],
+  [
+   "Ce buton are sensul „închide”?",
+   "Close",
+   [
+    "Paste",
+    "Next",
+    "Copy"
+   ],
+   "închide = Close.",
+   "❎"
+  ],
+  [
+   "🚻 Ce înseamnă TOILETS?",
+   "toaleta",
+   [
+    "parcarea interzisă",
+    "nu călca pe iarbă",
+    "intrarea interzisă"
+   ],
+   "TOILETS = toaleta."
+  ],
+  [
+   "Cum se spune în engleză „metrou”?",
+   "METRO",
+   [
+    "HOSPITAL",
+    "OPEN",
+    "TOILETS"
+   ],
+   "metrou = METRO.",
+   "🚇"
+  ],
+  [
+   "Ce buton are sensul „salvează”?",
+   "Save",
+   [
+    "Play",
+    "Copy",
+    "Open"
+   ],
+   "salvează = Save.",
+   "💾"
+  ],
+  [
+   "Cum se spune în engleză „parcarea interzisă”?",
+   "NO PARKING",
+   [
+    "DON’T TOUCH!",
+    "PULL",
+    "PUSH"
+   ],
+   "parcarea interzisă = NO PARKING.",
+   "🅿️"
+  ],
+  [
+   "Ce buton are sensul „pauză”?",
+   "Pause",
+   [
+    "Next",
+    "Close",
+    "Print"
+   ],
+   "pauză = Pause.",
+   "⏸️"
+  ],
+  [
+   "Ce buton are sensul „mai departe”?",
+   "Next",
+   [
+    "Play",
+    "Save",
+    "Copy"
+   ],
+   "mai departe = Next.",
+   "⏭️"
+  ],
+  [
+   "⚠️ Ce înseamnă DANGER?",
+   "pericol",
+   [
+    "intrarea interzisă",
+    "spital",
+    "nu călca pe iarbă"
+   ],
+   "DANGER = pericol."
+  ],
+  [
+   "Cum se spune în engleză „intrarea interzisă”?",
+   "NO ENTRY",
+   [
+    "EMERGENCY EXIT",
+    "PUSH",
+    "OPEN"
+   ],
+   "intrarea interzisă = NO ENTRY.",
+   "⛔"
+  ],
+  [
+   "Ce buton are sensul „copiază”?",
+   "Copy",
+   [
+    "Print",
+    "Back",
+    "Next"
+   ],
+   "copiază = Copy.",
+   "📋"
+  ],
+  [
+   "🚇 Ce înseamnă METRO?",
+   "metrou",
+   [
+    "intrarea interzisă",
+    "toaleta",
+    "spital"
+   ],
+   "METRO = metrou."
+  ],
+  [
+   "Ce buton are sensul „lipește”?",
+   "Paste",
+   [
+    "Back",
+    "Open",
+    "Copy"
+   ],
+   "lipește = Paste.",
+   "📌"
+  ],
+  [
+   "Cum se spune în engleză „ieșire de urgență”?",
+   "EMERGENCY EXIT",
+   [
+    "METRO",
+    "ENTRANCE",
+    "NO PARKING"
+   ],
+   "ieșire de urgență = EMERGENCY EXIT.",
+   "🏃"
+  ],
+  [
+   "🌱 Ce înseamnă KEEP OFF THE GRASS?",
+   "nu călca pe iarbă",
+   [
+    "toaleta",
+    "metrou",
+    "intrarea interzisă"
+   ],
+   "KEEP OFF THE GRASS = nu călca pe iarbă."
+  ],
+  [
+   "Ce buton are sensul „pornește”?",
+   "Play",
+   [
+    "Back",
+    "Save",
+    "Paste"
+   ],
+   "pornește = Play.",
+   "▶️"
+  ],
+  [
+   "Ce buton are sensul „înapoi”?",
+   "Back",
+   [
+    "Next",
+    "Print",
+    "Close"
+   ],
+   "înapoi = Back.",
+   "⏮️"
+  ],
+  [
+   "⛔ Ce înseamnă NO ENTRY?",
+   "intrarea interzisă",
+   [
+    "metrou",
+    "parcarea interzisă",
+    "pericol"
+   ],
+   "NO ENTRY = intrarea interzisă."
+  ],
+  [
+   "✋ Ce înseamnă DON’T TOUCH!?",
+   "nu atinge!",
+   [
+    "parcarea interzisă",
+    "metrou",
+    "spital"
+   ],
+   "DON’T TOUCH! = nu atinge!."
+  ],
+  [
+   "Cum se spune în engleză „spital”?",
+   "HOSPITAL",
+   [
+    "OPEN",
+    "DON’T TOUCH!",
+    "METRO"
+   ],
+   "spital = HOSPITAL.",
+   "🏥"
+  ],
+  [
+   "Cum se spune în engleză „deschis”?",
+   "OPEN",
+   [
+    "NO PARKING",
+    "METRO",
+    "TOILETS"
+   ],
+   "deschis = OPEN.",
+   "🏪"
+  ],
+  [
+   "Ce buton are sensul „tipărește”?",
+   "Print",
+   [
+    "Delete",
+    "Next",
+    "Paste"
+   ],
+   "tipărește = Print.",
+   "🖨️"
+  ],
+  [
+   "Cum se spune în engleză „nu călca pe iarbă”?",
+   "KEEP OFF THE GRASS",
+   [
+    "HOSPITAL",
+    "OPEN",
+    "METRO"
+   ],
+   "nu călca pe iarbă = KEEP OFF THE GRASS.",
+   "🌱"
+  ],
+  [
+   "Cum se spune în engleză „închis”?",
+   "CLOSED",
+   [
+    "TOILETS",
+    "DANGER",
+    "HOSPITAL"
+   ],
+   "închis = CLOSED.",
+   "🏪"
+  ],
+  [
+   "Ce buton are sensul „deschide”?",
+   "Open",
+   [
+    "Save",
+    "Pause",
+    "Delete"
+   ],
+   "deschide = Open.",
+   "📂"
+  ]
+ ],
+ "greu": [
+  [
+   "Ca să muți un cuvânt în alt loc, apeși întâi Copy, apoi…",
+   "Paste",
+   [
+    "Delete",
+    "Print",
+    "Close"
+   ],
+   "Copy copiază, Paste lipește.",
+   "📋"
+  ],
+  [
+   "Ai scris o poveste. Ce apeși ÎNAINTE de Close, ca să nu se piardă?",
+   "Save",
+   [
+    "Delete",
+    "Pause",
+    "Back"
+   ],
+   "Save păstrează fișierul.",
+   "💾"
+  ],
+  [
+   "Care buton trebuie folosit cu grijă, pentru că șterge?",
+   "Delete",
+   [
+    "Save",
+    "Copy",
+    "Open"
+   ],
+   "Delete = șterge.",
+   "🗑️"
+  ],
+  [
+   "Ce scrie pe o ușă pe care o tragi spre tine?",
+   "PULL",
+   [
+    "PUSH",
+    "OPEN",
+    "EXIT"
+   ],
+   "Pull = trage.",
+   "🚪"
+  ],
+  [
+   "Pe ușa magazinului scrie CLOSED. Ce înseamnă pentru tine?",
+   "nu poți intra acum",
+   [
+    "poți intra",
+    "trebuie să împingi",
+    "e ieșirea"
+   ],
+   "Closed = închis.",
+   "🏪"
+  ],
+  [
+   "Ce indicator te ajută să ieși repede din clădire dacă e un pericol?",
+   "EMERGENCY EXIT",
+   [
+    "ENTRANCE",
+    "NO ENTRY",
+    "TOILETS"
+   ],
+   "Emergency exit = ieșirea de urgență.",
+   "🏃"
+  ],
+  [
+   "Care pereche are sensuri opuse?",
+   "PUSH – PULL",
+   [
+    "OPEN – ENTRANCE",
+    "EXIT – EMERGENCY EXIT",
+    "SAVE – COPY"
+   ],
+   "Împinge – trage.",
+   "↔️"
+  ],
+  [
+   "Care pereche are sensuri opuse?",
+   "Play – Pause",
+   [
+    "Copy – Print",
+    "Save – Open",
+    "Push – Exit"
+   ],
+   "Pornește – pauză.",
+   "↔️"
+  ],
+  [
+   "Care pereche are sensuri opuse?",
+   "Open – Close",
+   [
+    "Copy – Save",
+    "Next – Play",
+    "Print – Paste"
+   ],
+   "Deschide – închide.",
+   "↔️"
+  ],
+  [
+   "Care cuvânt NU este o comandă de calculator?",
+   "Danger",
+   [
+    "Save",
+    "Print",
+    "Delete"
+   ],
+   "Danger este un indicator: pericol.",
+   "🔎"
+  ],
+  [
+   "Care cuvânt NU este scris pe o ușă?",
+   "Paste",
+   [
+    "Push",
+    "Pull",
+    "Exit"
+   ],
+   "Paste este o comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Care indicator ne ține în siguranță?",
+   "DANGER",
+   [
+    "OPEN",
+    "PUSH",
+    "TOILETS"
+   ],
+   "Danger ne avertizează de pericol.",
+   "⚠️"
+  ],
+  [
+   "Lângă un șantier vezi ⚠️ DANGER! și ⛔ NO ENTRY. Ce faci?",
+   "nu intru și stau departe",
+   [
+    "intru să mă uit",
+    "ating gardul",
+    "alerg pe acolo"
+   ],
+   "Pericol și intrare interzisă.",
+   "🚧"
+  ],
+  [
+   "Ai greșit un desen pe calculator și vrei unul nou. Ce faci întâi?",
+   "Delete",
+   [
+    "Print",
+    "Save",
+    "Paste"
+   ],
+   "Delete șterge desenul greșit.",
+   "🎨"
+  ],
+  [
+   "Vrei să trimiți desenul la imprimantă. Pe ce apeși?",
+   "Print",
+   [
+    "Paste",
+    "Pause",
+    "Push"
+   ],
+   "Print = tipărește.",
+   "🖨️"
+  ],
+  [
+   "La un film apeși Pause. Ce se întâmplă?",
+   "filmul se oprește",
+   [
+    "filmul se șterge",
+    "filmul se tipărește",
+    "începe alt film"
+   ],
+   "Pause = pauză.",
+   "⏸️"
+  ],
+  [
+   "În joc apeși Back. Ce se întâmplă?",
+   "te întorci înapoi",
+   [
+    "mergi mai departe",
+    "jocul se salvează",
+    "jocul se șterge"
+   ],
+   "Back = înapoi.",
+   "⏮️"
+  ],
+  [
+   "Prietenul îți spune: „Push the door!” Ce faci?",
+   "împing ușa",
+   [
+    "trag ușa",
+    "închid ușa",
+    "deschid geamul"
+   ],
+   "Push = împinge.",
+   "🚪"
+  ],
+  [
+   "Pe o ușă din spatele scenei scrie NO ENTRY. Ce înseamnă?",
+   "nu ai voie să intri",
+   [
+    "intrarea e aici",
+    "ușa e deschisă",
+    "trage ușa"
+   ],
+   "No entry = intrarea interzisă.",
+   "⛔"
+  ],
+  [
+   "Ce înseamnă „Keep off the grass”?",
+   "Nu călca pe iarbă!",
+   [
+    "Udă iarba!",
+    "Stai pe iarbă!",
+    "Taie iarba!"
+   ],
+   "Keep off = ține-te departe.",
+   "🌱"
+  ],
+  [
+   "Mașina tatălui e parcată sub semnul NO PARKING. Ce trebuie să facă?",
+   "să mute mașina",
+   [
+    "să o lase acolo",
+    "să o spele",
+    "să plece pe jos"
+   ],
+   "No parking = parcarea interzisă.",
+   "🅿️"
+  ],
+  [
+   "Un om s-a lovit și are nevoie de doctor. Ce indicator cauți?",
+   "HOSPITAL",
+   [
+    "HOTEL",
+    "METRO",
+    "TOILETS"
+   ],
+   "Hospital = spital.",
+   "🏥"
+  ],
+  [
+   "Ce cuvânt găsești și pe uși, și pe calculator?",
+   "Open",
+   [
+    "Push",
+    "Exit",
+    "Delete"
+   ],
+   "Open: deschis pe ușă, deschide pe calculator.",
+   "🔎"
+  ],
+  [
+   "Adevărat sau fals? Delete înseamnă „salvează”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Delete = șterge; Save = salvează.",
+   "🗑️"
+  ],
+  [
+   "Adevărat sau fals? EXIT înseamnă „ieșire”.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Exit = ieșire.",
+   "🚪"
+  ],
+  [
+   "Adevărat sau fals? PULL înseamnă „împinge”.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Pull = trage; Push = împinge.",
+   "🚪"
+  ],
+  [
+   "Ordinea corectă ca să copiezi un text în alt fișier este…",
+   "Copy, Open, Paste",
+   [
+    "Paste, Open, Copy",
+    "Open, Paste, Copy",
+    "Delete, Copy, Paste"
+   ],
+   "Copiezi, deschizi celălalt fișier, lipești.",
+   "🧩"
+  ],
+  [
+   "Ordinea corectă când termini un desen este…",
+   "Save, apoi Close",
+   [
+    "Close, apoi Save",
+    "Delete, apoi Save",
+    "Close, apoi Print"
+   ],
+   "Întâi salvezi, apoi închizi.",
+   "🧩"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Paste, Entrance, Toilets, Pull",
+   "Paste",
+   [
+    "Toilets",
+    "Entrance",
+    "Pull"
+   ],
+   "Paste este o comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Ce înseamnă METRO și unde îl vezi?",
+   "metrou, pe stradă",
+   [
+    "metrou, în parc",
+    "nu călca pe iarbă, pe stradă",
+    "parcarea interzisă, în parc"
+   ],
+   "METRO = metrou; îl vezi pe stradă.",
+   "🪧"
+  ],
+  [
+   "Ce comandă de calculator înseamnă „pauză”?",
+   "Pause",
+   [
+    "Close",
+    "Back",
+    "Play"
+   ],
+   "Pause = pauză.",
+   "⏸️"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Copy, Print, Delete, Entrance",
+   "Entrance",
+   [
+    "Copy",
+    "Print",
+    "Delete"
+   ],
+   "Entrance se scrie pe uși sau pe indicatoare, nu e comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Ce înseamnă DON’T TOUCH! și unde îl vezi?",
+   "nu atinge, la muzeu",
+   [
+    "nu atinge, pe ușa unui magazin",
+    "închis, la muzeu",
+    "deschis, pe ușa unui magazin"
+   ],
+   "DON’T TOUCH! = nu atinge; îl vezi la muzeu.",
+   "🪧"
+  ],
+  [
+   "Ce comandă de calculator înseamnă „tipărește”?",
+   "Print",
+   [
+    "Paste",
+    "Next",
+    "Back"
+   ],
+   "Print = tipărește.",
+   "🖨️"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Entrance, Paste, Print, Close",
+   "Entrance",
+   [
+    "Print",
+    "Paste",
+    "Close"
+   ],
+   "Entrance se scrie pe uși sau pe indicatoare, nu e comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Ce înseamnă EMERGENCY EXIT și unde îl vezi?",
+   "ieșire de urgență, într-o clădire",
+   [
+    "ieșire de urgență, pe o ușă",
+    "trage, într-o clădire",
+    "nu călca pe iarbă, în parc"
+   ],
+   "EMERGENCY EXIT = ieșire de urgență; îl vezi într-o clădire.",
+   "🪧"
+  ],
+  [
+   "Ce comandă de calculator înseamnă „pornește”?",
+   "Play",
+   [
+    "Close",
+    "Pause",
+    "Save"
+   ],
+   "Play = pornește.",
+   "▶️"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Close, Pull, Delete, Pause",
+   "Pull",
+   [
+    "Close",
+    "Delete",
+    "Pause"
+   ],
+   "Pull se scrie pe uși sau pe indicatoare, nu e comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Ce comandă de calculator înseamnă „mai departe”?",
+   "Next",
+   [
+    "Back",
+    "Print",
+    "Play"
+   ],
+   "Next = mai departe.",
+   "⏭️"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Back, Copy, Print, Pull",
+   "Pull",
+   [
+    "Copy",
+    "Print",
+    "Back"
+   ],
+   "Pull se scrie pe uși sau pe indicatoare, nu e comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Ce înseamnă OPEN și unde îl vezi?",
+   "deschis, pe ușa unui magazin",
+   [
+    "deschis, pe stradă",
+    "metrou, pe ușa unui magazin",
+    "nu călca pe iarbă, în parc"
+   ],
+   "OPEN = deschis; îl vezi pe ușa unui magazin.",
+   "🪧"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Pull, Entrance, Toilets, Pause",
+   "Pause",
+   [
+    "Entrance",
+    "Toilets",
+    "Pull"
+   ],
+   "Pause este o comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Ce comandă de calculator înseamnă „închide”?",
+   "Close",
+   [
+    "Back",
+    "Pause",
+    "Copy"
+   ],
+   "Close = închide.",
+   "❎"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Exit, Entrance, Play, Closed",
+   "Play",
+   [
+    "Entrance",
+    "Closed",
+    "Exit"
+   ],
+   "Play este o comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Ce comandă de calculator înseamnă „salvează”?",
+   "Save",
+   [
+    "Pause",
+    "Back",
+    "Paste"
+   ],
+   "Save = salvează.",
+   "💾"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Back, Exit, Push, Entrance",
+   "Back",
+   [
+    "Exit",
+    "Push",
+    "Entrance"
+   ],
+   "Back este o comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Ce înseamnă NO PARKING și unde îl vezi?",
+   "parcarea interzisă, pe stradă",
+   [
+    "parcarea interzisă, pe ușa unui magazin",
+    "deschis, pe stradă",
+    "metrou, pe ușa unui magazin"
+   ],
+   "NO PARKING = parcarea interzisă; îl vezi pe stradă.",
+   "🪧"
+  ],
+  [
+   "Ce comandă de calculator înseamnă „înapoi”?",
+   "Back",
+   [
+    "Next",
+    "Delete",
+    "Print"
+   ],
+   "Back = înapoi.",
+   "⏮️"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Back, Exit, Close, Copy",
+   "Exit",
+   [
+    "Back",
+    "Copy",
+    "Close"
+   ],
+   "Exit se scrie pe uși sau pe indicatoare, nu e comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Ce înseamnă PUSH și unde îl vezi?",
+   "împinge, pe o ușă",
+   [
+    "împinge, pe ușa unui magazin",
+    "închis, pe o ușă",
+    "nu călca pe iarbă, în parc"
+   ],
+   "PUSH = împinge; îl vezi pe o ușă.",
+   "🪧"
+  ],
+  [
+   "Ce comandă de calculator înseamnă „lipește”?",
+   "Paste",
+   [
+    "Pause",
+    "Copy",
+    "Delete"
+   ],
+   "Paste = lipește.",
+   "📌"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Push, Pull, Exit, Play",
+   "Play",
+   [
+    "Exit",
+    "Pull",
+    "Push"
+   ],
+   "Play este o comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Paste, Toilets, Pull, Push",
+   "Paste",
+   [
+    "Toilets",
+    "Push",
+    "Pull"
+   ],
+   "Paste este o comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Toilets, Pull, Push, Save",
+   "Save",
+   [
+    "Push",
+    "Pull",
+    "Toilets"
+   ],
+   "Save este o comandă de calculator.",
+   "🔎"
+  ],
+  [
+   "Ce comandă de calculator înseamnă „șterge”?",
+   "Delete",
+   [
+    "Copy",
+    "Paste",
+    "Open"
+   ],
+   "Delete = șterge.",
+   "🗑️"
+  ],
+  [
+   "Care cuvânt NU face parte din grup? Toilets, Back, Save, Pause",
+   "Toilets",
+   [
+    "Pause",
+    "Save",
+    "Back"
+   ],
+   "Toilets se scrie pe uși sau pe indicatoare, nu e comandă de calculator.",
+   "🔎"
+  ]
+ ]
+}

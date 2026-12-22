@@ -1,0 +1,1834 @@
+{
+ "id": "3-matematica-adunare-scadere-0-1000",
+ "titlu": "Adunarea și scăderea în concentrul 0 – 1 000, fără și cu trecere peste ordin",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "356 + 200 = ?",
+   "556",
+   [
+    "376",
+    "358",
+    "656"
+   ],
+   "Se schimbă doar sutele: 3 + 2 = 5.",
+   "➕"
+  ],
+  [
+   "470 + 30 = ?",
+   "500",
+   [
+    "400",
+    "410",
+    "510"
+   ],
+   "470 + 30 completează o sută întreagă.",
+   "🎯"
+  ],
+  [
+   "13 − 8 = ?",
+   "5",
+   [
+    "6",
+    "4",
+    "15"
+   ],
+   "13 − 8 = 5.",
+   "➖"
+  ],
+  [
+   "Câte zeci fac o sută?",
+   "10",
+   [
+    "100",
+    "1",
+    "20"
+   ],
+   "10 zeci = 1 sută.",
+   "💯"
+  ],
+  [
+   "La scădere, proba se face prin…",
+   "adunare",
+   [
+    "scădere",
+    "înmulțire",
+    "numărare"
+   ],
+   "Diferența + scăzătorul = descăzutul.",
+   "✔️"
+  ],
+  [
+   "135 + 100 = ?",
+   "235",
+   [
+    "335",
+    "135",
+    "245"
+   ],
+   "Adunăm unitățile, zecile, sutele, miile, pe rând.",
+   "➕"
+  ],
+  [
+   "296 − 63 = ?",
+   "233",
+   [
+    "243",
+    "133",
+    "223"
+   ],
+   "Scădem pe coloane, de la unități spre stânga.",
+   "➖"
+  ],
+  [
+   "760 + 200 = ?",
+   "960",
+   [
+    "780",
+    "860",
+    "1060"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "696 − 400 = ?",
+   "296",
+   [
+    "656",
+    "396",
+    "196"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "180 + ? = 200",
+   "20",
+   [
+    "80",
+    "30",
+    "10"
+   ],
+   "Completăm până la 200.",
+   "🎯"
+  ],
+  [
+   "💰 Andrei a strâns 470 de lei, apoi încă 220. Câți lei are?",
+   "690",
+   [
+    "680",
+    "700",
+    "790"
+   ],
+   "Adunăm: 470 + 220 = 690."
+  ],
+  [
+   "📦 Într-un depozit erau 987 de cutii. S-au vândut 336. Câte au rămas?",
+   "651",
+   [
+    "1323",
+    "661",
+    "751"
+   ],
+   "Scădem: 987 − 336 = 651."
+  ],
+  [
+   "521 + 463 = ?",
+   "984",
+   [
+    "884",
+    "994",
+    "974"
+   ],
+   "Adunăm unitățile, zecile, sutele, miile, pe rând.",
+   "➕"
+  ],
+  [
+   "915 − 805 = ?",
+   "110",
+   [
+    "210",
+    "1110",
+    "120"
+   ],
+   "Scădem pe coloane, de la unități spre stânga.",
+   "➖"
+  ],
+  [
+   "104 + 500 = ?",
+   "604",
+   [
+    "154",
+    "504",
+    "704"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "618 − 500 = ?",
+   "118",
+   [
+    "568",
+    "218",
+    "18"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "460 + ? = 500",
+   "40",
+   [
+    "60",
+    "50",
+    "30"
+   ],
+   "Completăm până la 500.",
+   "🎯"
+  ],
+  [
+   "🥚 O fermă a strâns 373 de ouă luni și 114 marți. Câte ouă în total?",
+   "487",
+   [
+    "587",
+    "497",
+    "387"
+   ],
+   "Adunăm: 373 + 114 = 487."
+  ],
+  [
+   "📦 Într-un depozit erau 249 de cutii. S-au vândut 143. Câte au rămas?",
+   "106",
+   [
+    "392",
+    "116",
+    "206"
+   ],
+   "Scădem: 249 − 143 = 106."
+  ],
+  [
+   "200 + 596 = ?",
+   "796",
+   [
+    "786",
+    "806",
+    "696"
+   ],
+   "Adunăm unitățile, zecile, sutele, miile, pe rând.",
+   "➕"
+  ],
+  [
+   "264 − 204 = ?",
+   "60",
+   [
+    "50",
+    "1060",
+    "70"
+   ],
+   "Scădem pe coloane, de la unități spre stânga.",
+   "➖"
+  ],
+  [
+   "418 + 500 = ?",
+   "918",
+   [
+    "468",
+    "818",
+    "1018"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "692 − 500 = ?",
+   "192",
+   [
+    "642",
+    "292",
+    "92"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "980 + ? = 1000",
+   "20",
+   [
+    "80",
+    "30",
+    "10"
+   ],
+   "Completăm până la 1000.",
+   "🎯"
+  ],
+  [
+   "🚌 Luni au călătorit 111 oameni, marți 267. Câți oameni în cele două zile?",
+   "378",
+   [
+    "368",
+    "278",
+    "388"
+   ],
+   "Adunăm: 111 + 267 = 378."
+  ],
+  [
+   "🌷 Într-o seră erau 860 de lalele. S-au vândut 60. Câte lalele au rămas?",
+   "800",
+   [
+    "920",
+    "810",
+    "900"
+   ],
+   "Scădem: 860 − 60 = 800."
+  ],
+  [
+   "131 + 153 = ?",
+   "284",
+   [
+    "274",
+    "184",
+    "294"
+   ],
+   "Adunăm unitățile, zecile, sutele, miile, pe rând.",
+   "➕"
+  ],
+  [
+   "526 − 111 = ?",
+   "415",
+   [
+    "515",
+    "425",
+    "1415"
+   ],
+   "Scădem pe coloane, de la unități spre stânga.",
+   "➖"
+  ],
+  [
+   "209 + 500 = ?",
+   "709",
+   [
+    "259",
+    "609",
+    "809"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "786 − 500 = ?",
+   "286",
+   [
+    "736",
+    "386",
+    "186"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "860 + ? = 900",
+   "40",
+   [
+    "60",
+    "50",
+    "30"
+   ],
+   "Completăm până la 900.",
+   "🎯"
+  ],
+  [
+   "🚌 Luni au călătorit 622 de oameni, marți 245. Câți oameni în cele două zile?",
+   "867",
+   [
+    "877",
+    "857",
+    "967"
+   ],
+   "Adunăm: 622 + 245 = 867."
+  ],
+  [
+   "📖 O carte are 985 de pagini. Am citit 641. Câte pagini mai am de citit?",
+   "344",
+   [
+    "1626",
+    "354",
+    "444"
+   ],
+   "Scădem: 985 − 641 = 344."
+  ],
+  [
+   "415 + 442 = ?",
+   "857",
+   [
+    "757",
+    "957",
+    "847"
+   ],
+   "Adunăm unitățile, zecile, sutele, miile, pe rând.",
+   "➕"
+  ],
+  [
+   "374 − 321 = ?",
+   "53",
+   [
+    "153",
+    "43",
+    "1053"
+   ],
+   "Scădem pe coloane, de la unități spre stânga.",
+   "➖"
+  ],
+  [
+   "127 + 100 = ?",
+   "227",
+   [
+    "137",
+    "127",
+    "327"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "429 − 200 = ?",
+   "229",
+   [
+    "409",
+    "329",
+    "129"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "110 + ? = 200",
+   "90",
+   [
+    "10",
+    "100",
+    "80"
+   ],
+   "Completăm până la 200.",
+   "🎯"
+  ],
+  [
+   "💰 Ioana a strâns 446 de lei, apoi încă 430. Câți lei are?",
+   "876",
+   [
+    "976",
+    "866",
+    "886"
+   ],
+   "Adunăm: 446 + 430 = 876."
+  ],
+  [
+   "📖 O carte are 427 de pagini. Am citit 323. Câte pagini mai am de citit?",
+   "104",
+   [
+    "750",
+    "114",
+    "204"
+   ],
+   "Scădem: 427 − 323 = 104."
+  ],
+  [
+   "305 + 661 = ?",
+   "966",
+   [
+    "1066",
+    "976",
+    "956"
+   ],
+   "Adunăm unitățile, zecile, sutele, miile, pe rând.",
+   "➕"
+  ],
+  [
+   "223 − 120 = ?",
+   "103",
+   [
+    "93",
+    "203",
+    "1103"
+   ],
+   "Scădem pe coloane, de la unități spre stânga.",
+   "➖"
+  ],
+  [
+   "467 + 200 = ?",
+   "667",
+   [
+    "487",
+    "567",
+    "767"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "328 − 200 = ?",
+   "128",
+   [
+    "308",
+    "228",
+    "28"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "330 + ? = 400",
+   "70",
+   [
+    "30",
+    "80",
+    "60"
+   ],
+   "Completăm până la 400.",
+   "🎯"
+  ],
+  [
+   "🍎 Într-o livadă sunt 162 de meri și 837 de peri. Câți pomi sunt în total?",
+   "999",
+   [
+    "1099",
+    "899",
+    "989"
+   ],
+   "Adunăm: 162 + 837 = 999."
+  ],
+  [
+   "🌷 Într-o seră erau 273 de lalele. S-au vândut 143. Câte lalele au rămas?",
+   "130",
+   [
+    "416",
+    "140",
+    "230"
+   ],
+   "Scădem: 273 − 143 = 130."
+  ],
+  [
+   "164 + 23 = ?",
+   "187",
+   [
+    "87",
+    "287",
+    "197"
+   ],
+   "Adunăm unitățile, zecile, sutele, miile, pe rând.",
+   "➕"
+  ],
+  [
+   "248 − 214 = ?",
+   "34",
+   [
+    "1034",
+    "44",
+    "24"
+   ],
+   "Scădem pe coloane, de la unități spre stânga.",
+   "➖"
+  ],
+  [
+   "687 + 200 = ?",
+   "887",
+   [
+    "707",
+    "787",
+    "987"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ],
+  [
+   "996 − 700 = ?",
+   "296",
+   [
+    "926",
+    "396",
+    "196"
+   ],
+   "Se schimbă doar sutele.",
+   "➖"
+  ],
+  [
+   "📚 Biblioteca avea 510 cărți și a primit 177. Câte cărți are acum?",
+   "687",
+   [
+    "787",
+    "677",
+    "587"
+   ],
+   "Adunăm: 510 + 177 = 687."
+  ],
+  [
+   "💰 Ana avea 721 de lei și a cheltuit 221. Câți lei au rămas?",
+   "500",
+   [
+    "942",
+    "510",
+    "600"
+   ],
+   "Scădem: 721 − 221 = 500."
+  ],
+  [
+   "496 + 301 = ?",
+   "797",
+   [
+    "787",
+    "897",
+    "807"
+   ],
+   "Adunăm unitățile, zecile, sutele, miile, pe rând.",
+   "➕"
+  ],
+  [
+   "690 − 560 = ?",
+   "130",
+   [
+    "1130",
+    "230",
+    "120"
+   ],
+   "Scădem pe coloane, de la unități spre stânga.",
+   "➖"
+  ],
+  [
+   "592 + 300 = ?",
+   "892",
+   [
+    "622",
+    "792",
+    "992"
+   ],
+   "Se schimbă doar sutele.",
+   "➕"
+  ]
+ ],
+ "normal": [
+  [
+   "380 + 140 = ?",
+   "520",
+   [
+    "420",
+    "510",
+    "530"
+   ],
+   "380 + 20 = 400; 400 + 120 = 520.",
+   "🧠"
+  ],
+  [
+   "820 − 290 = ?",
+   "530",
+   [
+    "570",
+    "630",
+    "540"
+   ],
+   "820 − 300 = 520; am scăzut 10 în plus: 530.",
+   "🧠"
+  ],
+  [
+   "299 + 146 = ?",
+   "445",
+   [
+    "446",
+    "345",
+    "435"
+   ],
+   "300 + 146 = 446; scoatem 1.",
+   "🧠"
+  ],
+  [
+   "568 + 432 = ?",
+   "1000",
+   [
+    "900",
+    "990",
+    "1100"
+   ],
+   "568 + 432 = 1000.",
+   "➕"
+  ],
+  [
+   "450 + 380 = ?",
+   "830",
+   [
+    "730",
+    "820",
+    "840"
+   ],
+   "450 + 350 = 800; plus 30.",
+   "➕"
+  ],
+  [
+   "226 + 355 = ?",
+   "581",
+   [
+    "571",
+    "481",
+    "591"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "329 + 499 = ?",
+   "828",
+   [
+    "718",
+    "818",
+    "838"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "208 − 145 = ?",
+   "63",
+   [
+    "143",
+    "73",
+    "1063"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "313 − 184 = ?",
+   "129",
+   [
+    "271",
+    "139",
+    "229"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "🥚 O fermă a strâns 353 de ouă luni și 363 marți. Câte ouă în total?",
+   "716",
+   [
+    "616",
+    "706",
+    "816"
+   ],
+   "Adunăm: 353 + 363 = 716."
+  ],
+  [
+   "📖 O carte are 506 pagini. Am citit 339. Câte pagini mai am de citit?",
+   "167",
+   [
+    "845",
+    "233",
+    "177"
+   ],
+   "Scădem: 506 − 339 = 167."
+  ],
+  [
+   "699 + 123 = ? (rotunjim 699 la 700, apoi corectăm)",
+   "822",
+   [
+    "823",
+    "821",
+    "722"
+   ],
+   "700 + 123 = 823; scoatem 1: 822.",
+   "🧠"
+  ],
+  [
+   "830 − 190 = ?",
+   "640",
+   [
+    "760",
+    "540",
+    "630"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "229 + 205 = ?",
+   "434",
+   [
+    "424",
+    "444",
+    "534"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "776 + 185 = ?",
+   "961",
+   [
+    "851",
+    "1061",
+    "861"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "271 − 179 = ?",
+   "92",
+   [
+    "108",
+    "192",
+    "102"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "806 − 549 = ?",
+   "257",
+   [
+    "343",
+    "357",
+    "247"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "🍎 Într-o livadă sunt 119 meri și 84 de peri. Câți pomi sunt în total?",
+   "203",
+   [
+    "193",
+    "213",
+    "103"
+   ],
+   "Adunăm: 119 + 84 = 203."
+  ],
+  [
+   "📦 Într-un depozit erau 852 de cutii. S-au vândut 354. Câte au rămas?",
+   "498",
+   [
+    "1206",
+    "502",
+    "508"
+   ],
+   "Scădem: 852 − 354 = 498."
+  ],
+  [
+   "599 + 389 = ? (rotunjim 599 la 600, apoi corectăm)",
+   "988",
+   [
+    "989",
+    "987",
+    "888"
+   ],
+   "600 + 389 = 989; scoatem 1: 988.",
+   "🧠"
+  ],
+  [
+   "730 − 690 = ?",
+   "40",
+   [
+    "160",
+    "30",
+    "1040"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "168 + 245 = ?",
+   "413",
+   [
+    "303",
+    "423",
+    "403"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "169 + 549 = ?",
+   "718",
+   [
+    "608",
+    "708",
+    "728"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "926 − 59 = ?",
+   "867",
+   [
+    "933",
+    "857",
+    "967"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "1000 − 305 = ?",
+   "695",
+   [
+    "1305",
+    "705",
+    "595"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "📚 Biblioteca avea 397 de cărți și a primit 120. Câte cărți are acum?",
+   "517",
+   [
+    "417",
+    "527",
+    "507"
+   ],
+   "Adunăm: 397 + 120 = 517."
+  ],
+  [
+   "🌷 Într-o seră erau 363 de lalele. S-au vândut 116. Câte lalele au rămas?",
+   "247",
+   [
+    "479",
+    "253",
+    "257"
+   ],
+   "Scădem: 363 − 116 = 247."
+  ],
+  [
+   "599 + 301 = ? (rotunjim 599 la 600, apoi corectăm)",
+   "900",
+   [
+    "901",
+    "899",
+    "800"
+   ],
+   "600 + 301 = 901; scoatem 1: 900.",
+   "🧠"
+  ],
+  [
+   "460 − 390 = ?",
+   "70",
+   [
+    "130",
+    "170",
+    "60"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "340 + 276 = ?",
+   "616",
+   [
+    "516",
+    "626",
+    "606"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "158 + 452 = ?",
+   "610",
+   [
+    "500",
+    "600",
+    "510"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "857 − 280 = ?",
+   "577",
+   [
+    "637",
+    "477",
+    "1577"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "900 − 725 = ?",
+   "175",
+   [
+    "225",
+    "1175",
+    "75"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "🍎 Într-o livadă sunt 207 meri și 178 de peri. Câți pomi sunt în total?",
+   "385",
+   [
+    "375",
+    "395",
+    "285"
+   ],
+   "Adunăm: 207 + 178 = 385."
+  ],
+  [
+   "💰 Maria avea 833 de lei și a cheltuit 252. Câți lei au rămas?",
+   "581",
+   [
+    "1085",
+    "621",
+    "591"
+   ],
+   "Scădem: 833 − 252 = 581."
+  ],
+  [
+   "199 + 591 = ? (rotunjim 199 la 200, apoi corectăm)",
+   "790",
+   [
+    "791",
+    "789",
+    "690"
+   ],
+   "200 + 591 = 791; scoatem 1: 790.",
+   "🧠"
+  ],
+  [
+   "790 − 390 = ?",
+   "400",
+   [
+    "1400",
+    "410",
+    "300"
+   ],
+   "Scădem pe coloane, de la unități spre stânga.",
+   "➖"
+  ],
+  [
+   "355 + 115 = ?",
+   "470",
+   [
+    "460",
+    "370",
+    "480"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "482 + 169 = ?",
+   "651",
+   [
+    "541",
+    "661",
+    "751"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "445 − 366 = ?",
+   "79",
+   [
+    "121",
+    "1079",
+    "69"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "773 − 386 = ?",
+   "387",
+   [
+    "413",
+    "487",
+    "1387"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "🥚 O fermă a strâns 385 de ouă luni și 32 marți. Câte ouă în total?",
+   "417",
+   [
+    "317",
+    "517",
+    "427"
+   ],
+   "Adunăm: 385 + 32 = 417."
+  ],
+  [
+   "🌷 Într-o seră erau 913 lalele. S-au vândut 737. Câte lalele au rămas?",
+   "176",
+   [
+    "1650",
+    "224",
+    "186"
+   ],
+   "Scădem: 913 − 737 = 176."
+  ],
+  [
+   "299 + 369 = ? (rotunjim 299 la 300, apoi corectăm)",
+   "668",
+   [
+    "669",
+    "667",
+    "568"
+   ],
+   "300 + 369 = 669; scoatem 1: 668.",
+   "🧠"
+  ],
+  [
+   "650 − 190 = ?",
+   "460",
+   [
+    "540",
+    "450",
+    "560"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "498 + 243 = ?",
+   "741",
+   [
+    "631",
+    "731",
+    "641"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "398 + 388 = ?",
+   "786",
+   [
+    "676",
+    "686",
+    "796"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "532 − 65 = ?",
+   "467",
+   [
+    "533",
+    "1467",
+    "567"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "207 − 78 = ?",
+   "129",
+   [
+    "271",
+    "119",
+    "29"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "📚 Biblioteca avea 229 de cărți și a primit 680. Câte cărți are acum?",
+   "909",
+   [
+    "809",
+    "1009",
+    "899"
+   ],
+   "Adunăm: 229 + 680 = 909."
+  ],
+  [
+   "💰 Ana avea 712 lei și a cheltuit 434. Câți lei au rămas?",
+   "278",
+   [
+    "1146",
+    "322",
+    "288"
+   ],
+   "Scădem: 712 − 434 = 278."
+  ],
+  [
+   "599 + 145 = ? (rotunjim 599 la 600, apoi corectăm)",
+   "744",
+   [
+    "745",
+    "743",
+    "644"
+   ],
+   "600 + 145 = 745; scoatem 1: 744.",
+   "🧠"
+  ],
+  [
+   "940 − 590 = ?",
+   "350",
+   [
+    "450",
+    "360",
+    "250"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ],
+  [
+   "252 + 163 = ?",
+   "415",
+   [
+    "315",
+    "515",
+    "425"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "179 + 154 = ?",
+   "333",
+   [
+    "223",
+    "343",
+    "433"
+   ],
+   "Când o coloană trece de 10, mutăm 1 în coloana următoare.",
+   "➕"
+  ],
+  [
+   "629 − 383 = ?",
+   "246",
+   [
+    "366",
+    "346",
+    "1246"
+   ],
+   "Când sus e prea puțin, desfacem o unitate din coloana din stânga.",
+   "➖"
+  ]
+ ],
+ "greu": [
+  [
+   "503 − 278 = ?",
+   "225",
+   [
+    "375",
+    "235",
+    "325"
+   ],
+   "Desfacem o sută: 4 sute, 9 zeci, 13 unități.",
+   "➖"
+  ],
+  [
+   "604 − 387 = ?",
+   "217",
+   [
+    "327",
+    "283",
+    "227"
+   ],
+   "Desfacem o sută; 14 − 7, 9 − 8, 5 − 3.",
+   "➖"
+  ],
+  [
+   "700 − 245 = ?",
+   "455",
+   [
+    "545",
+    "465",
+    "555"
+   ],
+   "Desfacem o sută în zeci și unități.",
+   "➖"
+  ],
+  [
+   "O livadă are 645 de meri și 278 de peri. Câți pomi sunt în total?",
+   "923",
+   [
+    "823",
+    "913",
+    "367"
+   ],
+   "645 + 278 = 923.",
+   "🌳"
+  ],
+  [
+   "O livadă are 645 de meri și 278 de peri. Cu câți meri sunt mai mulți?",
+   "367",
+   [
+    "923",
+    "433",
+    "377"
+   ],
+   "645 − 278 = 367.",
+   "🌳"
+  ],
+  [
+   "📖 O carte are 312 pagini. Am citit 145. Câte mai sunt?",
+   "167",
+   [
+    "177",
+    "457",
+    "233"
+   ],
+   "312 − 145 = 167.",
+   "📖"
+  ],
+  [
+   "1000 − 920 = ?",
+   "80",
+   [
+    "1920",
+    "1080",
+    "70"
+   ],
+   "Desfacem o mie în sute, zeci și unități.",
+   "➖"
+  ],
+  [
+   "211 + ? = 1000",
+   "789",
+   [
+    "211",
+    "799",
+    "779"
+   ],
+   "Proba: 211 + 789 = 1000.",
+   "🎯"
+  ],
+  [
+   "🍎 Sunt 621 de meri și 142 de peri. Cu câți meri sunt mai mulți decât peri?",
+   "479",
+   [
+    "763",
+    "521",
+    "489"
+   ],
+   "„Cu câți mai mulți” înseamnă scădere: 621 − 142.",
+   "🍐"
+  ],
+  [
+   "Elena are 444 de timbre. Colegul de bancă are cu 173 mai multe. Câte timbre are colegul?",
+   "617",
+   [
+    "271",
+    "627",
+    "607"
+   ],
+   "„Cu 173 mai multe” înseamnă 444 + 173.",
+   "📮"
+  ],
+  [
+   "Un raft are 588 de caiete. Alt raft are cu 94 mai puține. Câte caiete are al doilea raft?",
+   "494",
+   [
+    "682",
+    "504",
+    "394"
+   ],
+   "„Cu 94 mai puține” înseamnă 588 − 94.",
+   "📒"
+  ],
+  [
+   "526 − 319 = 207. Care este proba?",
+   "207 + 319",
+   [
+    "319 − 207",
+    "526 + 319",
+    "526 + 207"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 526.",
+   "✔️"
+  ],
+  [
+   "323 + 138 − 125 = ?",
+   "336",
+   [
+    "586",
+    "310",
+    "346"
+   ],
+   "Întâi 323 + 138 = 461, apoi scădem 125.",
+   "🧮"
+  ],
+  [
+   "502 − 327 = ?",
+   "175",
+   [
+    "225",
+    "75",
+    "1175"
+   ],
+   "La zeci avem 0: desfacem o sută în 10 zeci, apoi o zece.",
+   "➖"
+  ],
+  [
+   "1000 − 842 = ?",
+   "158",
+   [
+    "1842",
+    "258",
+    "168"
+   ],
+   "Desfacem o mie în sute, zeci și unități.",
+   "➖"
+  ],
+  [
+   "205 + ? = 1000",
+   "795",
+   [
+    "205",
+    "805",
+    "785"
+   ],
+   "Proba: 205 + 795 = 1000.",
+   "🎯"
+  ],
+  [
+   "🍎 Sunt 348 de meri și 148 de peri. Cu câți meri sunt mai mulți decât peri?",
+   "200",
+   [
+    "496",
+    "210",
+    "190"
+   ],
+   "„Cu câți mai mulți” înseamnă scădere: 348 − 148.",
+   "🍐"
+  ],
+  [
+   "Ioana are 422 de timbre. Colegul de bancă are cu 66 mai multe. Câte timbre are colegul?",
+   "488",
+   [
+    "356",
+    "498",
+    "478"
+   ],
+   "„Cu 66 mai multe” înseamnă 422 + 66.",
+   "📮"
+  ],
+  [
+   "Un raft are 723 de caiete. Alt raft are cu 255 mai puține. Câte caiete are al doilea raft?",
+   "468",
+   [
+    "978",
+    "478",
+    "368"
+   ],
+   "„Cu 255 mai puține” înseamnă 723 − 255.",
+   "📒"
+  ],
+  [
+   "803 − 250 = 553. Care este proba?",
+   "553 + 250",
+   [
+    "553 − 250",
+    "803 + 250",
+    "803 + 553"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 803.",
+   "✔️"
+  ],
+  [
+   "132 + 143 − 94 = ?",
+   "181",
+   [
+    "369",
+    "83",
+    "191"
+   ],
+   "Întâi 132 + 143 = 275, apoi scădem 94.",
+   "🧮"
+  ],
+  [
+   "600 − 352 = ?",
+   "248",
+   [
+    "352",
+    "258",
+    "1248"
+   ],
+   "La zeci avem 0: desfacem o sută în 10 zeci, apoi o zece.",
+   "➖"
+  ],
+  [
+   "1000 − 705 = ?",
+   "295",
+   [
+    "1705",
+    "395",
+    "305"
+   ],
+   "Desfacem o mie în sute, zeci și unități.",
+   "➖"
+  ],
+  [
+   "259 + ? = 1000",
+   "741",
+   [
+    "259",
+    "751",
+    "731"
+   ],
+   "Proba: 259 + 741 = 1000.",
+   "🎯"
+  ],
+  [
+   "🍎 Sunt 636 de meri și 138 de peri. Cu câți meri sunt mai mulți decât peri?",
+   "498",
+   [
+    "774",
+    "502",
+    "508"
+   ],
+   "„Cu câți mai mulți” înseamnă scădere: 636 − 138.",
+   "🍐"
+  ],
+  [
+   "Ioana are 345 de timbre. Colegul de bancă are cu 171 mai multe. Câte timbre are colegul?",
+   "516",
+   [
+    "174",
+    "526",
+    "506"
+   ],
+   "„Cu 171 mai multe” înseamnă 345 + 171.",
+   "📮"
+  ],
+  [
+   "Un raft are 698 de caiete. Alt raft are cu 212 mai puține. Câte caiete are al doilea raft?",
+   "486",
+   [
+    "910",
+    "496",
+    "386"
+   ],
+   "„Cu 212 mai puține” înseamnă 698 − 212.",
+   "📒"
+  ],
+  [
+   "892 − 217 = 675. Care este proba?",
+   "675 + 217",
+   [
+    "675 − 217",
+    "892 + 217",
+    "892 + 675"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 892.",
+   "✔️"
+  ],
+  [
+   "305 + 204 − 96 = ?",
+   "413",
+   [
+    "605",
+    "197",
+    "423"
+   ],
+   "Întâi 305 + 204 = 509, apoi scădem 96.",
+   "🧮"
+  ],
+  [
+   "107 − 8 = ?",
+   "99",
+   [
+    "101",
+    "1099",
+    "89"
+   ],
+   "La zeci avem 0: desfacem o sută în 10 zeci, apoi o zece.",
+   "➖"
+  ],
+  [
+   "1000 − 972 = ?",
+   "28",
+   [
+    "1972",
+    "128",
+    "1028"
+   ],
+   "Desfacem o mie în sute, zeci și unități.",
+   "➖"
+  ],
+  [
+   "318 + ? = 1000",
+   "682",
+   [
+    "318",
+    "692",
+    "672"
+   ],
+   "Proba: 318 + 682 = 1000.",
+   "🎯"
+  ],
+  [
+   "🍎 Sunt 679 de meri și 200 de peri. Cu câți meri sunt mai mulți decât peri?",
+   "479",
+   [
+    "879",
+    "489",
+    "469"
+   ],
+   "„Cu câți mai mulți” înseamnă scădere: 679 − 200.",
+   "🍐"
+  ],
+  [
+   "Luca are 363 de timbre. Colegul de bancă are cu 187 mai multe. Câte timbre are colegul?",
+   "550",
+   [
+    "176",
+    "560",
+    "540"
+   ],
+   "„Cu 187 mai multe” înseamnă 363 + 187.",
+   "📮"
+  ],
+  [
+   "Un raft are 743 de caiete. Alt raft are cu 174 mai puține. Câte caiete are al doilea raft?",
+   "569",
+   [
+    "917",
+    "579",
+    "469"
+   ],
+   "„Cu 174 mai puține” înseamnă 743 − 174.",
+   "📒"
+  ],
+  [
+   "792 − 335 = 457. Care este proba?",
+   "457 + 335",
+   [
+    "457 − 335",
+    "792 + 335",
+    "792 + 457"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 792.",
+   "✔️"
+  ],
+  [
+   "345 + 258 − 107 = ?",
+   "496",
+   [
+    "710",
+    "194",
+    "506"
+   ],
+   "Întâi 345 + 258 = 603, apoi scădem 107.",
+   "🧮"
+  ],
+  [
+   "603 − 408 = ?",
+   "195",
+   [
+    "205",
+    "1195",
+    "295"
+   ],
+   "La zeci avem 0: desfacem o sută în 10 zeci, apoi o zece.",
+   "➖"
+  ],
+  [
+   "1000 − 892 = ?",
+   "108",
+   [
+    "1892",
+    "1108",
+    "8"
+   ],
+   "Desfacem o mie în sute, zeci și unități.",
+   "➖"
+  ],
+  [
+   "508 + ? = 1000",
+   "492",
+   [
+    "508",
+    "502",
+    "482"
+   ],
+   "Proba: 508 + 492 = 1000.",
+   "🎯"
+  ],
+  [
+   "🍎 Sunt 641 de meri și 247 de peri. Cu câți meri sunt mai mulți decât peri?",
+   "394",
+   [
+    "888",
+    "406",
+    "404"
+   ],
+   "„Cu câți mai mulți” înseamnă scădere: 641 − 247.",
+   "🍐"
+  ],
+  [
+   "Maria are 495 de timbre. Colegul de bancă are cu 59 mai multe. Câte timbre are colegul?",
+   "554",
+   [
+    "436",
+    "564",
+    "544"
+   ],
+   "„Cu 59 mai multe” înseamnă 495 + 59.",
+   "📮"
+  ],
+  [
+   "Un raft are 621 de caiete. Alt raft are cu 174 mai puține. Câte caiete are al doilea raft?",
+   "447",
+   [
+    "795",
+    "457",
+    "347"
+   ],
+   "„Cu 174 mai puține” înseamnă 621 − 174.",
+   "📒"
+  ],
+  [
+   "617 − 586 = 31. Care este proba?",
+   "31 + 586",
+   [
+    "586 − 31",
+    "617 + 586",
+    "617 + 31"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 617.",
+   "✔️"
+  ],
+  [
+   "163 + 161 − 67 = ?",
+   "257",
+   [
+    "391",
+    "69",
+    "267"
+   ],
+   "Întâi 163 + 161 = 324, apoi scădem 67.",
+   "🧮"
+  ],
+  [
+   "1000 − 648 = ?",
+   "352",
+   [
+    "1648",
+    "452",
+    "362"
+   ],
+   "Desfacem o mie în sute, zeci și unități.",
+   "➖"
+  ],
+  [
+   "691 + ? = 1000",
+   "309",
+   [
+    "691",
+    "319",
+    "299"
+   ],
+   "Proba: 691 + 309 = 1000.",
+   "🎯"
+  ],
+  [
+   "🍎 Sunt 347 de meri și 227 de peri. Cu câți meri sunt mai mulți decât peri?",
+   "120",
+   [
+    "574",
+    "130",
+    "110"
+   ],
+   "„Cu câți mai mulți” înseamnă scădere: 347 − 227.",
+   "🍐"
+  ],
+  [
+   "Maria are 484 de timbre. Colegul de bancă are cu 90 mai multe. Câte timbre are colegul?",
+   "574",
+   [
+    "394",
+    "584",
+    "564"
+   ],
+   "„Cu 90 mai multe” înseamnă 484 + 90.",
+   "📮"
+  ],
+  [
+   "Un raft are 863 de caiete. Alt raft are cu 136 mai puține. Câte caiete are al doilea raft?",
+   "727",
+   [
+    "999",
+    "737",
+    "627"
+   ],
+   "„Cu 136 mai puține” înseamnă 863 − 136.",
+   "📒"
+  ],
+  [
+   "450 − 78 = 372. Care este proba?",
+   "372 + 78",
+   [
+    "372 − 78",
+    "450 + 78",
+    "450 + 372"
+   ],
+   "Proba scăderii: diferența + scăzătorul = 450.",
+   "✔️"
+  ],
+  [
+   "121 + 211 − 89 = ?",
+   "243",
+   [
+    "421",
+    "253",
+    "143"
+   ],
+   "Întâi 121 + 211 = 332, apoi scădem 89.",
+   "🧮"
+  ],
+  [
+   "900 − 637 = ?",
+   "263",
+   [
+    "337",
+    "363",
+    "273"
+   ],
+   "La zeci avem 0: desfacem o sută în 10 zeci, apoi o zece.",
+   "➖"
+  ],
+  [
+   "1000 − 393 = ?",
+   "607",
+   [
+    "1393",
+    "1607",
+    "507"
+   ],
+   "Desfacem o mie în sute, zeci și unități.",
+   "➖"
+  ],
+  [
+   "330 + ? = 1000",
+   "670",
+   [
+    "330",
+    "680",
+    "660"
+   ],
+   "Proba: 330 + 670 = 1000.",
+   "🎯"
+  ],
+  [
+   "🍎 Sunt 450 de meri și 268 de peri. Cu câți meri sunt mai mulți decât peri?",
+   "182",
+   [
+    "718",
+    "218",
+    "192"
+   ],
+   "„Cu câți mai mulți” înseamnă scădere: 450 − 268.",
+   "🍐"
+  ]
+ ]
+}
