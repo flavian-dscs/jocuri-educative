@@ -1,0 +1,1660 @@
+{
+ "id": "2-educatie-nutritionala-clatite-si-deserturi",
+ "titlu": "Clătite, brioșe și deserturi ușoare cu brânză sau iaurt",
+ "clasa": 2,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Ce punem în aluatul de clătite?",
+   "ouă, lapte și făină",
+   [
+    "doar apă rece și puțină sare de bucătărie",
+    "doar zahăr tos și cacao",
+    "suc de portocale și miere"
+   ],
+   "Pentru clătite ne trebuie ouă, lapte, făină și puțin ulei.",
+   "🥞"
+  ],
+  [
+   "Unde se coc clătitele?",
+   "în tigaie",
+   [
+    "în frigider, lângă lapte și iaurt",
+    "la soare, pe pervaz",
+    "în congelator, la rece"
+   ],
+   "Clătitele se coc în tigaie, pe foc.",
+   "🍳"
+  ],
+  [
+   "Cine coace clătitele pe foc?",
+   "un adult",
+   [
+    "copilul, singur, fără să întrebe pe nimeni",
+    "colegul cel mai mic din clasă",
+    "nimeni, se coc singure"
+   ],
+   "Tigaia e foarte fierbinte; o folosește un adult."
+  ],
+  [
+   "De ce coace un adult clătitele?",
+   "tigaia e fierbinte",
+   [
+    "pentru că adulților le plac mai mult clătitele",
+    "pentru că așa e mai distractiv pentru toată familia",
+    "pentru că copiii nu mănâncă clătite"
+   ],
+   "Tigaia fierbinte e periculoasă pentru copii."
+  ],
+  [
+   "Unde se coc brioșele?",
+   "în cuptor",
+   [
+    "în tigaie, pe aragaz, cu mult ulei",
+    "în frigider, peste noapte",
+    "în ghiozdan, la școală"
+   ],
+   "Brioșele se coc în cuptor.",
+   "🧁"
+  ],
+  [
+   "Ce sunt brioșele?",
+   "prăjituri mici",
+   [
+    "pâini mari, rotunde, de la brutărie",
+    "supe groase de legume",
+    "băuturi calde de iarnă"
+   ],
+   "Brioșele sunt prăjituri mici, coapte în forme rotunde."
+  ],
+  [
+   "Ce desert e pufos ca un nor?",
+   "sufleul",
+   [
+    "budinca de lapte, groasă și cremoasă",
+    "plăcinta cu brânză, tăiată pătrate",
+    "iaurtul cu fructe, rece"
+   ],
+   "Sufleul e pufos.",
+   "☁️"
+  ],
+  [
+   "Ce face sufleul să crească?",
+   "albușurile bătute spumă",
+   [
+    "apa rece turnată peste el, la sfârșit",
+    "sarea multă pusă în aluat",
+    "zahărul ars în tigaie"
+   ],
+   "Albușurile bătute spumă îl fac să crească."
+  ],
+  [
+   "Gustăm din aluatul crud cu ouă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Aluatul are ouă crude; gustăm doar după ce s-a copt."
+  ],
+  [
+   "De ce nu gustăm aluatul crud?",
+   "are ouă crude",
+   [
+    "pentru că e prea rece și ne îngheață dinții",
+    "pentru că e albastru și ciudat",
+    "pentru că e prea dulce pentru copii"
+   ],
+   "Ouăle crude pot avea microbi."
+  ],
+  [
+   "Din ce se face budinca?",
+   "din lapte",
+   [
+    "din suc de portocale și apă",
+    "din ceai de mentă",
+    "din supă de legume"
+   ],
+   "Budinca se face din lapte fiert cu puțin amidon."
+  ],
+  [
+   "Care este un desert ușor cu iaurt?",
+   "iaurt cu fructe",
+   [
+    "o pungă mare de chipsuri sărate",
+    "un suc carbogazos cu gheață",
+    "o pizza cu cașcaval"
+   ],
+   "Iaurtul cu fructe e cel mai simplu desert."
+  ],
+  [
+   "Plăcinta cu brânză dulce este un desert...",
+   "tradițional",
+   [
+    "din fructe de mare, de la malul mării",
+    "fără brânză, doar cu aluat",
+    "adus de pe altă planetă"
+   ],
+   "Plăcinta cu brânză dulce e un desert tradițional.",
+   "🥧"
+  ],
+  [
+   "Cu ce umplem clătitele?",
+   "cu brânză dulce, gem sau fructe",
+   [
+    "cu pietre mici și nisip",
+    "cu ciorbă de fasole",
+    "cu sare și piper"
+   ],
+   "Clătitele le umplem cu brânză dulce, gem sau fructe."
+  ],
+  [
+   "Cea mai sănătoasă umplutură pentru clătite este...",
+   "fructele proaspete",
+   [
+    "multă ciocolată topită, cu alune",
+    "bomboanele colorate",
+    "frișca din tub, multă"
+   ],
+   "Cu fructe sunt și mai sănătoase."
+  ],
+  [
+   "Desertul îl mâncăm...",
+   "puțin, după masă",
+   [
+    "în locul mesei, la prânz",
+    "mult, înainte de masă",
+    "la fiecare oră"
+   ],
+   "Deserturile le mâncăm în porții mici, după masă."
+  ],
+  [
+   "Ce ține aluatul legat, în multe deserturi?",
+   "ouăle",
+   [
+    "apa rece de la robinet",
+    "sarea pusă la sfârșit",
+    "piperul"
+   ],
+   "În multe deserturi, ouăle țin aluatul legat."
+  ],
+  [
+   "Ce face laptele în aluat?",
+   "îl face moale",
+   [
+    "îl face tare ca piatra",
+    "îl face albastru",
+    "îl face sărat"
+   ],
+   "Laptele face aluatul moale."
+  ],
+  [
+   "Ce face un adult cu tigaia fierbinte?",
+   "coace clătitele",
+   [
+    "o dă copiilor să se joace cu ea",
+    "o pune în frigider",
+    "o lasă pe jos"
+   ],
+   "Partea cu focul o face un adult."
+  ],
+  [
+   "Cum amestecăm aluatul de clătite?",
+   "până nu mai sunt cocoloașe",
+   [
+    "doar o dată, cu cocoloașe mari",
+    "deloc, îl lăsăm așa",
+    "cu mâna murdară"
+   ],
+   "Amestecăm până nu mai rămân cocoloașe."
+  ],
+  [
+   "Făina o adăugăm...",
+   "treptat",
+   [
+    "toată deodată, fără să amestecăm",
+    "după ce coacem clătitele",
+    "deloc"
+   ],
+   "Adăugăm făina treptat și amestecăm."
+  ],
+  [
+   "Ce batem întâi pentru clătite?",
+   "ouăle cu laptele",
+   [
+    "făina cu sarea",
+    "apa cu zahărul",
+    "uleiul cu oțetul"
+   ],
+   "Batem ouăle cu laptele."
+  ],
+  [
+   "Ce desert facem fără foc la activitate?",
+   "iaurt cu fructe și ovăz",
+   [
+    "clătite în tigaie",
+    "brioșe în cuptor",
+    "sufleu în cuptor"
+   ],
+   "Straturi de iaurt, fructe și fulgi de ovăz."
+  ],
+  [
+   "Ce fructe pune copilul din lecție în pahar?",
+   "căpșuni și banană",
+   [
+    "ceapă și usturoi",
+    "castraveți și roșii",
+    "ardei și morcov"
+   ],
+   "Copilul pune căpșuni și banană.",
+   "🍓"
+  ],
+  [
+   "Ce desert îi place mult copilului din lecție?",
+   "clătitele",
+   [
+    "sarmalele",
+    "ciorba",
+    "fasolea"
+   ],
+   "Copilului îi plac mult clătitele."
+  ],
+  [
+   "Cine e profesorul din lecție?",
+   "Labo",
+   [
+    "Semi",
+    "Inimi",
+    "Zâna Măseluță"
+   ],
+   "Labo ne-a arătat deserturile ușoare.",
+   "🧪"
+  ],
+  [
+   "Ce formă au brioșele?",
+   "rotundă",
+   [
+    "pătrată, ca o cutie",
+    "de stea, mereu",
+    "de triunghi, ca un acoperiș"
+   ],
+   "Brioșele se coc în forme rotunde."
+  ],
+  [
+   "Clătitele se fac cu ouă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Aluatul de clătite are ouă."
+  ],
+  [
+   "Brioșele se coc în frigider.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Brioșele se coc în cuptor."
+  ],
+  [
+   "Iaurtul cu fructe este un desert ușor.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E cel mai simplu desert."
+  ],
+  [
+   "Deserturile se mănâncă în locul mesei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Le mâncăm puțin, după masă."
+  ],
+  [
+   "Ce desert se face din lapte fiert până se îngroașă?",
+   "budinca",
+   [
+    "sufleul",
+    "clătita",
+    "brioșa"
+   ],
+   "Budinca se face din lapte fiert cu amidon.",
+   "🍮"
+  ],
+  [
+   "Ce se adaugă în laptele pentru budincă, ca să se îngroașe?",
+   "puțin amidon",
+   [
+    "multă sare",
+    "suc de lămâie",
+    "apă rece"
+   ],
+   "Budinca are puțin amidon."
+  ],
+  [
+   "Ce brânză punem în plăcintă?",
+   "brânză dulce",
+   [
+    "cașcaval topit",
+    "parmezan ras",
+    "telemea foarte sărată"
+   ],
+   "Plăcinta cu brânză dulce."
+  ],
+  [
+   "Ce folosim ca să batem albușurile spumă?",
+   "un tel",
+   [
+    "o furculiță de plastic, ruptă",
+    "un cuțit",
+    "o lingură de supă"
+   ],
+   "Albușurile se bat cu telul sau mixerul."
+  ],
+  [
+   "Ce culoare are spuma de albuș?",
+   "albă",
+   [
+    "galbenă",
+    "verde",
+    "maro"
+   ],
+   "Albușul bătut spumă e alb."
+  ],
+  [
+   "Ce gem putem pune în clătite?",
+   "gem de caise",
+   [
+    "gem de ceapă",
+    "gem de pește",
+    "gem de varză"
+   ],
+   "Gemul de fructe e o umplutură."
+  ],
+  [
+   "Clătitele cu fructe sunt mai sănătoase.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Fructele adaugă vitamine."
+  ],
+  [
+   "Ce desert ușor se poate face fără cuptor?",
+   "iaurt cu fructe",
+   [
+    "brioșe",
+    "sufleu",
+    "plăcintă coaptă"
+   ],
+   "Iaurtul cu fructe nu are nevoie de foc."
+  ],
+  [
+   "Ce lichid punem în aluatul de clătite?",
+   "lapte",
+   [
+    "suc carbogazos",
+    "ceai",
+    "supă"
+   ],
+   "Aluatul are lapte."
+  ],
+  [
+   "Ce mai punem puțin în aluatul de clătite?",
+   "ulei",
+   [
+    "sare multă",
+    "cafea",
+    "piper"
+   ],
+   "Puțin ulei."
+  ],
+  [
+   "Ce faci înainte să mănânci o brioșă din cuptor?",
+   "aștept să se răcească",
+   [
+    "o mănânc fierbinte, imediat",
+    "o iau cu mâna din cuptor",
+    "o pun în apă"
+   ],
+   "Așteptăm să se răcească puțin."
+  ],
+  [
+   "Ce porție de desert e potrivită?",
+   "una mică",
+   [
+    "o tavă întreagă",
+    "trei prăjituri mari",
+    "tot tortul"
+   ],
+   "Deserturile în porții mici."
+  ],
+  [
+   "Ce poate înlocui ciocolata în clătite?",
+   "fructele",
+   [
+    "sarea",
+    "ketchupul",
+    "muștarul"
+   ],
+   "Fructele sunt o umplutură sănătoasă."
+  ],
+  [
+   "Ce strat punem în pahar, la activitate?",
+   "iaurt",
+   [
+    "supă",
+    "ketchup",
+    "sos de roșii"
+   ],
+   "Straturi de iaurt, fructe și ovăz."
+  ],
+  [
+   "Ce cereale punem în desertul din pahar?",
+   "fulgi de ovăz",
+   [
+    "orez fiert",
+    "paste",
+    "pâine prăjită"
+   ],
+   "Fulgii de ovăz fac un strat crocant."
+  ],
+  [
+   "Albușul și gălbenușul sunt părți ale...",
+   "oului",
+   [
+    "laptelui",
+    "făinii",
+    "iaurtului"
+   ],
+   "Oul are albuș și gălbenuș.",
+   "🥚"
+  ],
+  [
+   "Ce desert are aluat și brânză dulce?",
+   "plăcinta cu brânză",
+   [
+    "iaurtul simplu",
+    "budinca de lapte",
+    "salata de fructe"
+   ],
+   "Plăcinta are aluat și brânză dulce."
+  ],
+  [
+   "Ce desert are lapte și se mănâncă cu lingurița, rece?",
+   "budinca",
+   [
+    "clătita",
+    "brioșa",
+    "plăcinta"
+   ],
+   "Budinca se mănâncă cu lingurița."
+  ],
+  [
+   "Unde ținem iaurtul?",
+   "în frigider",
+   [
+    "pe calorifer",
+    "la soare",
+    "în cămară, deschis"
+   ],
+   "Iaurtul se ține la rece."
+  ],
+  [
+   "Ce simți când tigaia e fierbinte?",
+   "că poate arde",
+   [
+    "că e rece ca gheața",
+    "că e moale",
+    "că e udă"
+   ],
+   "Tigaia fierbinte poate arde, de aceea o folosește un adult."
+  ],
+  [
+   "Ce fruct roșu putem pune în clătite?",
+   "căpșuni",
+   [
+    "roșii tăiate felii, cu sare",
+    "ardei roșu prăjit",
+    "ridichi roșii"
+   ],
+   "Căpșunile sunt dulci.",
+   "🍓"
+  ],
+  [
+   "Ce punem pe masă lângă clătite, ca să le umplem?",
+   "un borcan de gem",
+   [
+    "un borcan de muraturi",
+    "o sticlă de ulei",
+    "o cutie de sare"
+   ],
+   "Gemul e o umplutură."
+  ],
+  [
+   "Ce desert mănânci cu lingurița, dintr-un pahar?",
+   "iaurtul cu fructe",
+   [
+    "o clătită rulată",
+    "o felie de plăcintă",
+    "o brioșă"
+   ],
+   "Iaurtul cu fructe se mănâncă din pahar."
+  ],
+  [
+   "Ce ingredient alb, praf, punem în aluat?",
+   "făina",
+   [
+    "sarea multă, cât un pumn",
+    "zahărul ars",
+    "cacaoa"
+   ],
+   "Făina e baza aluatului."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce rol au ouăle în multe deserturi?",
+   "țin aluatul legat",
+   [
+    "fac aluatul să devină albastru și sărat",
+    "răcesc aluatul înainte de copt",
+    "înlocuiesc făina cu totul"
+   ],
+   "Ouăle leagă aluatul."
+  ],
+  [
+   "Ce rol are laptele în aluat?",
+   "îl face moale",
+   [
+    "îl face tare și sfărâmicios",
+    "îl face sărat și picant",
+    "îl face să fie verde"
+   ],
+   "Laptele face aluatul moale."
+  ],
+  [
+   "Care sunt pașii pentru aluatul de clătite?",
+   "batem ouăle cu laptele, apoi adăugăm făina treptat",
+   [
+    "punem toată făina, apoi spargem ouăle peste ea fără să amestecăm",
+    "coacem întâi tigaia goală, apoi turnăm apă",
+    "amestecăm sarea cu zahărul și coacem"
+   ],
+   "Batem ouăle cu laptele, adăugăm făina și amestecăm."
+  ],
+  [
+   "De ce adăugăm făina treptat?",
+   "ca să nu rămână cocoloașe",
+   [
+    "ca să se facă mai multe cocoloașe mari",
+    "ca să coacem mai repede, fără tigaie",
+    "ca să nu mai trebuiască ouă"
+   ],
+   "Treptat și amestecând, nu rămân cocoloașe."
+  ],
+  [
+   "Cine face partea cu focul la clătite și de ce?",
+   "un adult, pentru că tigaia e foarte fierbinte",
+   [
+    "copilul, pentru că e mai rapid",
+    "un coleg, pentru că e distractiv",
+    "nimeni, clătitele nu se coc"
+   ],
+   "Siguranța la foc e treaba adulților."
+  ],
+  [
+   "Ce umplutură face clătitele mai sănătoase?",
+   "fructele proaspete",
+   [
+    "cremă de ciocolată din belșug",
+    "bomboane topite",
+    "frișcă multă din tub"
+   ],
+   "Cu fructe sunt mai sănătoase."
+  ],
+  [
+   "Ce sunt brioșele și unde se coc?",
+   "prăjituri mici, coapte în cuptor",
+   [
+    "pâini mari, coapte în tigaie",
+    "supe groase, fierte în oală",
+    "sucuri, ținute în frigider"
+   ],
+   "Brioșele se coc în cuptor, în forme rotunde."
+  ],
+  [
+   "Ce face sufleul pufos?",
+   "albușurile bătute spumă",
+   [
+    "apa rece turnată la final",
+    "sarea multă din aluat",
+    "făina pusă toată deodată"
+   ],
+   "Albușurile bătute îl fac să crească ca un nor."
+  ],
+  [
+   "De ce nu gustăm aluatul crud de prăjitură?",
+   "are ouă crude",
+   [
+    "e prea rece și ne îngheață dinții",
+    "e albastru și are gust de sare",
+    "e prea greu de înghițit"
+   ],
+   "Gustăm doar după ce s-a copt bine."
+  ],
+  [
+   "Când e voie să gustăm desertul cu ouă?",
+   "după ce s-a copt bine",
+   [
+    "când aluatul e încă crud",
+    "înainte să punem ouăle",
+    "când e în frigider, crud"
+   ],
+   "Ouăle trebuie bine gătite."
+  ],
+  [
+   "Care este un desert tradițional din lecție?",
+   "plăcinta cu brânză dulce",
+   [
+    "pizza cu cașcaval și ciuperci",
+    "chipsurile cu sare",
+    "sucul carbogazos"
+   ],
+   "Plăcinta cu brânză dulce e tradițională."
+  ],
+  [
+   "Cum se face budinca?",
+   "lapte fiert cu puțin amidon, până se îngroașă",
+   [
+    "lapte înghețat, tăiat cubulețe",
+    "apă cu sare, coaptă în cuptor",
+    "suc de mere cu bule"
+   ],
+   "Budinca se fierbe până se îngroașă."
+  ],
+  [
+   "Care este cel mai simplu desert, după Labo?",
+   "iaurtul cu fructe",
+   [
+    "sufleul cu albușuri",
+    "tortul cu trei etaje",
+    "plăcinta cu foi subțiri"
+   ],
+   "Iaurtul cu fructe e cel mai simplu."
+  ],
+  [
+   "Cum mâncăm deserturile?",
+   "în porții mici, după masă, nu în locul ei",
+   [
+    "în porții mari, în locul prânzului",
+    "înainte de fiecare masă",
+    "la fiecare oră, ca gustare"
+   ],
+   "Desertul nu înlocuiește masa."
+  ],
+  [
+   "Ce desert din lecție se face din lapte, brânză sau iaurt?",
+   "budinca",
+   [
+    "clătita cu gem",
+    "brioșa cu ciocolată",
+    "sufleul cu albușuri"
+   ],
+   "Budinca e din lapte."
+  ],
+  [
+   "Ce desert din lecție e pe bază de ouă?",
+   "sufleul",
+   [
+    "iaurtul cu fructe",
+    "salata de fructe",
+    "ceaiul cu miere"
+   ],
+   "Sufleul are albușuri bătute."
+  ],
+  [
+   "Ce aparat de bucătărie îl folosește doar un adult la brioșe?",
+   "cuptorul",
+   [
+    "lingurița",
+    "castronul",
+    "telul"
+   ],
+   "Cuptorul e fierbinte."
+  ],
+  [
+   "Ce face copilul în siguranță la clătite?",
+   "amestecă aluatul în castron",
+   [
+    "ține tigaia fierbinte pe foc",
+    "aprinde aragazul",
+    "toarnă aluatul în tigaia încinsă"
+   ],
+   "Copilul amestecă; adultul coace."
+  ],
+  [
+   "Ce desert pregătești la activitate, fără foc?",
+   "straturi de iaurt, fructe și fulgi de ovăz într-un pahar",
+   [
+    "clătite coapte în tigaie, singur, pe aragaz",
+    "brioșe coapte în cuptor, fără ajutorul nimănui",
+    "sufleu crescut în cuptor, cu albușuri bătute spumă"
+   ],
+   "Un desert făcut fără foc."
+  ],
+  [
+   "Ce înseamnă „ușor”, când vorbim de deserturi?",
+   "nu foarte dulce și nu foarte gras",
+   [
+    "care se ridică ușor de pe masă",
+    "care cântărește puțin",
+    "care se face ușor din bomboane"
+   ],
+   "Desertul ușor are puțin zahăr și grăsime."
+  ],
+  [
+   "De ce brânza dulce și iaurtul fac deserturi bune?",
+   "au calciu și proteine",
+   [
+    "au cofeină",
+    "au foarte mult zahăr",
+    "n-au nimic bun"
+   ],
+   "Lactatele au calciu și proteine."
+  ],
+  [
+   "Ce desert ai alege după un prânz bogat?",
+   "o porție mică de iaurt cu fructe",
+   [
+    "o tavă întreagă de prăjituri",
+    "trei clătite cu ciocolată",
+    "un tort întreg"
+   ],
+   "Desertul după masă e mic."
+  ],
+  [
+   "Ce faci dacă aluatul de clătite are cocoloașe?",
+   "mai amestec până dispar",
+   [
+    "îl pun așa în tigaie",
+    "arunc tot aluatul",
+    "adaug sare multă"
+   ],
+   "Amestecăm până nu mai rămân cocoloașe."
+  ],
+  [
+   "Ce ingredient lipsește: ouă, lapte, ..., puțin ulei (pentru clătite)?",
+   "făină",
+   [
+    "sare multă",
+    "ciocolată",
+    "piper"
+   ],
+   "Clătitele au ouă, lapte, făină și ulei."
+  ],
+  [
+   "Ce desert are forma unui nor pufos?",
+   "sufleul",
+   [
+    "clătita subțire",
+    "budinca",
+    "plăcinta"
+   ],
+   "Sufleul e pufos."
+  ],
+  [
+   "Ce faci cu mâinile după ce ai spart ouăle pentru brioșe?",
+   "le spăl",
+   [
+    "le ling",
+    "le șterg pe tricou",
+    "le las așa"
+   ],
+   "După ouă crude ne spălăm pe mâini."
+  ],
+  [
+   "Ce desert se coace în forme mici, rotunde?",
+   "brioșele",
+   [
+    "clătitele",
+    "budinca",
+    "iaurtul cu fructe"
+   ],
+   "Brioșele se coc în forme rotunde."
+  ],
+  [
+   "Ce desert e subțire și se rulează cu umplutură?",
+   "clătita",
+   [
+    "brioșa",
+    "sufleul",
+    "budinca"
+   ],
+   "Clătitele se umplu și se rulează."
+  ],
+  [
+   "Ce faci înainte să guști o brioșă?",
+   "aștept să se coacă bine și să se răcească",
+   [
+    "o gust când e încă aluat crud, în formă",
+    "o iau din cuptor cu mâna goală, repede",
+    "o mănânc crudă, direct din castron"
+   ],
+   "Gustăm doar după ce s-a copt."
+  ],
+  [
+   "Care este o regulă bună despre deserturi?",
+   "puțin și după masă",
+   [
+    "mult și înainte de masă",
+    "în loc de micul dejun",
+    "la fiecare gustare"
+   ],
+   "Deserturile le mâncăm puțin, după masă."
+  ],
+  [
+   "Ce umplutură e tradițională pentru clătite la noi?",
+   "brânza dulce",
+   [
+    "peștele afumat",
+    "ciorba de burtă",
+    "fasolea cu cârnați"
+   ],
+   "Clătitele cu brânză dulce sunt cunoscute."
+  ],
+  [
+   "Ce face aluatul de sufleu să crească în cuptor?",
+   "spuma de albuș",
+   [
+    "sarea",
+    "apa rece",
+    "uleiul mult"
+   ],
+   "Spuma de albuș crește la cald."
+  ],
+  [
+   "Ce desert are cele mai puține ingrediente?",
+   "iaurtul cu fructe",
+   [
+    "tortul cu cremă",
+    "sufleul",
+    "brioșele"
+   ],
+   "Iaurtul cu fructe e simplu."
+  ],
+  [
+   "Ce desert NU se coace?",
+   "iaurtul cu fructe",
+   [
+    "brioșele",
+    "sufleul",
+    "plăcinta cu brânză"
+   ],
+   "Iaurtul cu fructe se face fără foc."
+  ],
+  [
+   "Ce desert se coace în tigaie?",
+   "clătitele",
+   [
+    "brioșele",
+    "sufleul",
+    "plăcinta"
+   ],
+   "Clătitele se coc în tigaie."
+  ],
+  [
+   "Ce desert se coace în cuptor?",
+   "brioșele",
+   [
+    "clătitele",
+    "iaurtul cu fructe",
+    "budinca rece"
+   ],
+   "Brioșele se coc în cuptor."
+  ],
+  [
+   "Ce fructe se potrivesc la clătite?",
+   "căpșuni și banane",
+   [
+    "ceapă și usturoi",
+    "castraveți și ardei",
+    "ridichi și varză"
+   ],
+   "Fructele dulci se potrivesc."
+  ],
+  [
+   "Ce faci cu un desert după masă, dacă te-ai săturat?",
+   "îl păstrez pentru mai târziu",
+   [
+    "îl mănânc oricum, tot",
+    "îl mănânc înainte de cină",
+    "îl arunc"
+   ],
+   "Ne oprim când ne-am săturat."
+  ],
+  [
+   "Ce ingredient face clătitele moi?",
+   "laptele",
+   [
+    "sarea",
+    "piperul",
+    "oțetul"
+   ],
+   "Laptele face aluatul moale."
+  ],
+  [
+   "De ce e bine ca deserturile să aibă fructe?",
+   "aduc vitamine",
+   [
+    "aduc cofeină",
+    "aduc sare",
+    "aduc bule"
+   ],
+   "Fructele au vitamine."
+  ],
+  [
+   "Ce desert e potrivit pentru o gustare la școală?",
+   "un iaurt cu fructe",
+   [
+    "o tavă de prăjituri",
+    "o cutie de bomboane",
+    "un suc cu bule"
+   ],
+   "Iaurtul cu fructe e ușor."
+  ],
+  [
+   "Ce desert are albuș, dar nu se gustă crud?",
+   "sufleul",
+   [
+    "iaurtul cu fructe",
+    "salata de fructe",
+    "ceaiul"
+   ],
+   "Sufleul are ouă, se coace bine."
+  ],
+  [
+   "Ce lucru face un adult la brioșe?",
+   "pune tava în cuptor și o scoate",
+   [
+    "amestecă ingredientele în castron",
+    "pune hârtiuțele în forme",
+    "spală fructele"
+   ],
+   "Cuptorul e treaba adultului."
+  ],
+  [
+   "Ce lucru poate face copilul la brioșe?",
+   "pune hârtiuțele în forme",
+   [
+    "scoate tava fierbinte",
+    "aprinde cuptorul",
+    "ține mâna în cuptor"
+   ],
+   "Copiii ajută la pașii fără foc."
+  ],
+  [
+   "Care este un desert din brânză dulce, copt?",
+   "plăcinta cu brânză",
+   [
+    "iaurtul simplu",
+    "sucul de mere",
+    "salata de legume"
+   ],
+   "Plăcinta cu brânză se coace."
+  ],
+  [
+   "Ce desert e potrivit seara, ușor?",
+   "o budincă mică",
+   [
+    "un tort întreg",
+    "trei clătite cu ciocolată",
+    "o pungă de bomboane"
+   ],
+   "O porție mică și ușoară."
+  ],
+  [
+   "Câte straturi are desertul din pahar, la activitate?",
+   "trei: iaurt, fructe, ovăz",
+   [
+    "unul: doar zahăr",
+    "cinci: toate dulciuri",
+    "două: ciocolată și frișcă"
+   ],
+   "Iaurt, fructe și fulgi de ovăz."
+  ],
+  [
+   "Ce desert ai alege pentru o gustare după școală?",
+   "un iaurt cu fructe",
+   [
+    "o tavă întreagă de prăjituri cu cremă",
+    "trei clătite cu multă ciocolată",
+    "o cutie mare de bomboane"
+   ],
+   "Gustarea e mică și ușoară."
+  ],
+  [
+   "Ce fruct galben pui la desertul din pahar?",
+   "banana",
+   [
+    "lămâia întreagă, cu coajă",
+    "ardeiul galben",
+    "porumbul fiert"
+   ],
+   "Banana e un fruct dulce."
+  ],
+  [
+   "Ce ingredient NU apare în aluatul de clătite din lecție?",
+   "sarea multă",
+   [
+    "ouăle de găină",
+    "laptele",
+    "făina"
+   ],
+   "Clătitele au ouă, lapte, făină și ulei."
+  ],
+  [
+   "Cine pune tava cu plăcintă în cuptor?",
+   "un adult",
+   [
+    "copilul, singur",
+    "fratele cel mic",
+    "vecinul de bancă"
+   ],
+   "Cuptorul e treaba adulților."
+  ],
+  [
+   "Ce desert cu brânză dulce se coace în cuptor?",
+   "plăcinta",
+   [
+    "iaurtul cu fructe, rece",
+    "salata de fructe",
+    "budinca, din oală"
+   ],
+   "Plăcinta cu brânză se coace."
+  ],
+  [
+   "Ce parte a oului se bate spumă pentru sufleu?",
+   "albușul",
+   [
+    "gălbenușul",
+    "coaja",
+    "tot oul, cu coajă"
+   ],
+   "Albușurile bătute fac spuma."
+  ],
+  [
+   "Când gustăm o clătită?",
+   "după ce s-a copt",
+   [
+    "când aluatul e încă crud în castron",
+    "înainte să spargem ouăle",
+    "când tigaia e încă rece"
+   ],
+   "Gustăm doar după ce s-a copt."
+  ],
+  [
+   "Ce fel de desert e iaurtul cu fructe?",
+   "ușor și simplu",
+   [
+    "greu și foarte gras",
+    "ars și uscat",
+    "sărat și picant"
+   ],
+   "Iaurtul cu fructe e cel mai simplu desert."
+  ]
+ ],
+ "greu": [
+  [
+   "Ana vrea să guste aluatul de brioșe înainte de copt. Ce îi spui?",
+   "mai bine nu, are ouă crude",
+   [
+    "sigur, aluatul crud e cel mai sănătos",
+    "gustă mult, ca să vezi dacă e bun",
+    "gustă doar dacă e foarte rece"
+   ],
+   "Gustăm doar după ce s-a copt bine."
+  ],
+  [
+   "Care este ordinea corectă pentru clătite?",
+   "bat ouăle cu laptele, adaug făina treptat, adultul le coace",
+   [
+    "pun făina în tigaie, apoi ouăle, apoi laptele",
+    "coc ouăle, apoi pun laptele crud deasupra",
+    "amestec sarea cu apa și le coc singur"
+   ],
+   "Ordinea din lecție."
+  ],
+  [
+   "De ce copilul nu coace singur clătitele?",
+   "tigaia e foarte fierbinte",
+   [
+    "clătitele nu ies bune la copii",
+    "copiii nu au voie să mănânce clătite",
+    "tigaia e prea ușoară"
+   ],
+   "Siguranța la foc."
+  ],
+  [
+   "Ce desert e mai sănătos: clătite cu fructe sau clătite cu multă ciocolată?",
+   "clătite cu fructe",
+   [
+    "clătite cu multă ciocolată",
+    "sunt la fel de sănătoase",
+    "niciunul nu are voie"
+   ],
+   "Fructele adaugă vitamine."
+  ],
+  [
+   "Ce greșeală face cine pune toată făina deodată în aluat?",
+   "rămân cocoloașe",
+   [
+    "aluatul devine prea subțire",
+    "clătitele se coc singure",
+    "nu face nicio greșeală"
+   ],
+   "Făina se pune treptat."
+  ],
+  [
+   "Ce ingredient face diferența între un sufleu pufos și unul plat?",
+   "albușurile bătute spumă",
+   [
+    "sarea pusă în plus",
+    "apa rece de la final",
+    "uleiul mult"
+   ],
+   "Spuma de albuș îl face să crească."
+  ],
+  [
+   "Mihai mănâncă trei felii de plăcintă în locul prânzului. Ce greșeală face?",
+   "desertul nu înlocuiește masa",
+   [
+    "nicio greșeală, plăcinta e masă",
+    "trebuia să mănânce patru",
+    "trebuia să o mănânce crudă"
+   ],
+   "Desertul îl mâncăm puțin, după masă."
+  ],
+  [
+   "Care desert se face din lapte și se îngroașă la foc?",
+   "budinca",
+   [
+    "iaurtul cu fructe",
+    "salata de fructe",
+    "clătita"
+   ],
+   "Budinca se fierbe."
+  ],
+  [
+   "Ce desert din lecție nu are nevoie nici de foc, nici de cuptor?",
+   "iaurtul cu fructe",
+   [
+    "budinca",
+    "sufleul",
+    "brioșele"
+   ],
+   "Iaurtul cu fructe e gata imediat."
+  ],
+  [
+   "Ce au în comun clătitele, brioșele și sufleul?",
+   "toate au ouă",
+   [
+    "toate se fac fără foc",
+    "toate sunt din pește",
+    "toate se beau"
+   ],
+   "Sunt preparate pe bază de ouă."
+  ],
+  [
+   "Ce au în comun plăcinta cu brânză, budinca și iaurtul cu fructe?",
+   "sunt deserturi din lapte sau brânză",
+   [
+    "sunt toate prăjite în ulei",
+    "sunt toate din fructe de mare",
+    "sunt toate sărate"
+   ],
+   "Produse din lapte."
+  ],
+  [
+   "Care pereche desert – unde se face e corectă?",
+   "clătite – tigaie",
+   [
+    "brioșe – frigider",
+    "sufleu – tigaie rece",
+    "iaurt cu fructe – cuptor"
+   ],
+   "Clătitele în tigaie."
+  ],
+  [
+   "Care pereche desert – unde se face e greșită?",
+   "brioșe – tigaie cu apă",
+   [
+    "sufleu – cuptor",
+    "clătite – tigaie",
+    "budincă – oală, la foc"
+   ],
+   "Brioșele se coc în cuptor."
+  ],
+  [
+   "Ai 2 ouă și o rețetă cere 4. Câte ouă îți mai trebuie?",
+   "2",
+   [
+    "4",
+    "6",
+    "1"
+   ],
+   "4 − 2 = 2."
+  ],
+  [
+   "Ai făcut 12 clătite și ați mâncat 7. Câte au rămas?",
+   "5",
+   [
+    "7",
+    "19",
+    "6"
+   ],
+   "12 − 7 = 5."
+  ],
+  [
+   "O tavă are 6 brioșe. Câte brioșe sunt în 2 tăvi?",
+   "12",
+   [
+    "8",
+    "6",
+    "10"
+   ],
+   "2 × 6 = 12."
+  ],
+  [
+   "De ce desertul se mănâncă după masă, nu înainte?",
+   "ca să nu ne strice pofta pentru mâncarea hrănitoare",
+   [
+    "ca să fie mai rece",
+    "pentru că înainte e interzis să mâncăm",
+    "ca să ne fie foame mai tare"
+   ],
+   "Întâi mâncarea hrănitoare, apoi puțin desert."
+  ],
+  [
+   "Ce sfat i-ai da cuiva care vrea clătite mai sănătoase?",
+   "să le umple cu fructe proaspete sau brânză dulce",
+   [
+    "să pună dublu ciocolată topită și multă frișcă din tub",
+    "să adauge bomboane colorate și sirop de zmeură deasupra",
+    "să le mănânce crude, direct din castronul cu aluat"
+   ],
+   "Fructele și brânza sunt umpluturi bune."
+  ],
+  [
+   "Ce desert e cel mai potrivit pentru un copil care a mâncat deja multe dulciuri azi?",
+   "un fruct sau puțin iaurt",
+   [
+    "încă o prăjitură cu cremă",
+    "o cutie de bomboane",
+    "o felie mare de tort"
+   ],
+   "Când am mâncat dulciuri, alegem ceva ușor."
+  ],
+  [
+   "Elena vrea să facă un desert fără foc, singură, dar cu un adult aproape. Ce alege?",
+   "iaurt cu fructe și ovăz în pahar",
+   [
+    "clătite coapte în tigaia fierbinte",
+    "sufleu crescut în cuptorul încins",
+    "brioșe coapte în cuptor, în tavă"
+   ],
+   "Activitatea din lecție."
+  ],
+  [
+   "De ce plăcinta cu brânză dulce e numită „tradițională”?",
+   "se face de mult timp în familiile de la noi",
+   [
+    "a fost inventată ieri",
+    "vine din altă țară îndepărtată",
+    "se cumpără doar din magazin"
+   ],
+   "Tradițional = de mult, la noi."
+  ],
+  [
+   "Care desert are cel mai mult aer în el?",
+   "sufleul",
+   [
+    "budinca",
+    "plăcinta",
+    "iaurtul"
+   ],
+   "Spuma de albuș aduce aer."
+  ],
+  [
+   "Ce desert se face cu amidon?",
+   "budinca",
+   [
+    "clătita",
+    "brioșa",
+    "sufleul"
+   ],
+   "Budinca se îngroașă cu amidon."
+  ],
+  [
+   "Ce greșeală de siguranță face cine scoate singur brioșele din cuptor?",
+   "cuptorul fierbinte poate arde, trebuie un adult",
+   [
+    "nu e nicio greșeală, copiii pot scoate singuri tava fierbinte",
+    "brioșele se strică dacă le scoate un copil, nu un adult",
+    "cuptorul se răcește prea repede dacă îl deschide un copil"
+   ],
+   "Cuptorul e doar pentru adulți."
+  ],
+  [
+   "Care desert are în compoziție și cereale, și lactate, și fructe?",
+   "iaurt cu fructe și fulgi de ovăz",
+   [
+    "budinca simplă",
+    "sufleul cu albușuri",
+    "gemul de caise"
+   ],
+   "Ovăz, iaurt, fructe."
+  ],
+  [
+   "Ce face un desert să fie „ușor”?",
+   "puțin zahăr, multe fructe, porție mică",
+   [
+    "mult zahăr și multă cremă",
+    "porție foarte mare",
+    "multă ciocolată topită"
+   ],
+   "Ușor = puțin zahăr, porție mică."
+  ],
+  [
+   "Ce poate face un copil alergic la ouă dintre deserturile lecției?",
+   "iaurt cu fructe",
+   [
+    "clătite clasice",
+    "brioșe clasice",
+    "sufleu"
+   ],
+   "Iaurtul cu fructe nu are ouă."
+  ],
+  [
+   "Ce desert ar fi greu pentru un copil cu intoleranță la lactoză?",
+   "budinca de lapte",
+   [
+    "salata de fructe",
+    "un măr copt fără lapte",
+    "o banană"
+   ],
+   "Budinca e din lapte."
+  ],
+  [
+   "Ce se întâmplă cu albușurile când le batem mult?",
+   "se fac spumă albă",
+   [
+    "devin galbene și lichide",
+    "se transformă în făină",
+    "dispar"
+   ],
+   "Albușul bătut devine spumă."
+  ],
+  [
+   "Ioana a amestecat aluatul, iar mama a copt clătitele. Ce au făcut bine?",
+   "fiecare a făcut partea potrivită, în siguranță",
+   [
+    "Ioana trebuia să coacă singură",
+    "mama trebuia să nu ajute",
+    "nu au făcut nimic bine"
+   ],
+   "Copilul amestecă, adultul coace."
+  ],
+  [
+   "Ce desert e potrivit pentru o aniversare, dar mâncat cu măsură?",
+   "o felie de tort",
+   [
+    "tot tortul",
+    "trei torturi",
+    "nicio bucată, niciodată"
+   ],
+   "La sărbători mâncăm cu măsură."
+  ],
+  [
+   "Ce umplutură de clătite are și lactate?",
+   "brânza dulce",
+   [
+    "gemul de prune",
+    "fructele proaspete",
+    "mierea"
+   ],
+   "Brânza dulce e un lactat."
+  ],
+  [
+   "Care dintre acestea NU e un desert ușor din lecție?",
+   "o tavă de prăjituri cu multă cremă",
+   [
+    "iaurtul cu fructe",
+    "budinca",
+    "plăcinta cu brânză dulce"
+   ],
+   "Lecția vorbește de deserturi ușoare."
+  ],
+  [
+   "De ce Labo spune că „ouăle țin aluatul legat”?",
+   "fără ouă, aluatul s-ar sfărâma",
+   [
+    "ouăle colorează aluatul albastru",
+    "ouăle fac aluatul sărat",
+    "ouăle înlocuiesc laptele"
+   ],
+   "Ouăle leagă ingredientele."
+  ],
+  [
+   "Ce faci dacă vezi că tigaia de clătite fumegă?",
+   "chem imediat adultul",
+   [
+    "pun mâna pe ea",
+    "torn apă rece peste ea",
+    "plec din bucătărie fără să spun"
+   ],
+   "Adultul se ocupă de foc."
+  ],
+  [
+   "Ce desert are straturi, la activitate?",
+   "paharul cu iaurt, fructe și ovăz",
+   [
+    "clătita rulată cu gem de caise",
+    "brioșa rotundă din forma de copt",
+    "sufleul pufos din cuptor"
+   ],
+   "Desertul din pahar are straturi."
+  ],
+  [
+   "Care este cel mai bun moment pentru o porție mică de budincă?",
+   "după prânz, ca desert",
+   [
+    "în loc de micul dejun",
+    "la miezul nopții",
+    "înainte de fiecare masă"
+   ],
+   "Desertul după masă."
+  ],
+  [
+   "Ce face diferența între clătite și brioșe?",
+   "clătitele se coc în tigaie, brioșele în cuptor",
+   [
+    "clătitele se coc în cuptor, brioșele în tigaie",
+    "amândouă se fac fără foc",
+    "amândouă sunt sărate"
+   ],
+   "Locuri diferite de copt."
+  ],
+  [
+   "Ce desert se potrivește cu brânză dulce și stafide, copt în tavă?",
+   "plăcinta cu brânză",
+   [
+    "sufleul cu ciocolată",
+    "iaurtul cu fructe",
+    "budinca de vanilie"
+   ],
+   "Plăcinta tradițională cu brânză."
+  ],
+  [
+   "De ce gustăm deserturile cu ouă doar după ce s-au copt bine?",
+   "căldura distruge microbii din ouăle crude",
+   [
+    "ca să fie mai reci și mai bune de mâncat vara",
+    "ca să fie mai dulci decât aluatul crud",
+    "ca să fie mai mari și să ajungă pentru toți"
+   ],
+   "Gătitul bine face ouăle sigure."
+  ],
+  [
+   "Ce desert are cele mai multe vitamine?",
+   "iaurt cu multe fructe",
+   [
+    "o prăjitură cu cremă",
+    "o felie de tort cu frișcă",
+    "bomboanele"
+   ],
+   "Fructele au vitamine."
+  ],
+  [
+   "Care e cea mai bună alegere pentru clătite la micul dejun?",
+   "o clătită cu brânză dulce și fructe",
+   [
+    "cinci clătite cu ciocolată",
+    "clătite cu bomboane",
+    "nicio clătită, doar suc"
+   ],
+   "Una, cu umplutură sănătoasă."
+  ],
+  [
+   "Ce înseamnă „preparate pe bază de ouă”?",
+   "deserturi în care ouăle sunt ingrediente principale",
+   [
+    "deserturi făcute fără niciun ou, doar din fructe",
+    "băuturi reci făcute din ouă crude și zahăr",
+    "ouă vopsite în culori pentru Paște"
+   ],
+   "Ouăle sunt baza lor."
+  ],
+  [
+   "Ce faci dacă nu știi dacă desertul are ouă și ești alergic?",
+   "întreb un adult înainte să gust",
+   [
+    "gust puțin ca să aflu",
+    "mănânc repede",
+    "nu spun nimic"
+   ],
+   "Întrebăm înainte."
+  ],
+  [
+   "Ce aliment din lecție poate fi și gustare, și desert?",
+   "iaurtul cu fructe",
+   [
+    "sufleul",
+    "tortul",
+    "plăcinta mare"
+   ],
+   "Iaurtul cu fructe merge oricând."
+  ],
+  [
+   "Câte ingrediente principale are aluatul de clătite din lecție?",
+   "4: ouă, lapte, făină, ulei",
+   [
+    "1: doar apă",
+    "2: zahăr și sare",
+    "6: toate dulciuri"
+   ],
+   "Ouă, lapte, făină și puțin ulei."
+  ],
+  [
+   "Ce face un copil care ajută la deserturi „ca un mic bucătar”?",
+   "se spală, amestecă, lasă focul adultului",
+   [
+    "aprinde singur cuptorul",
+    "gustă aluatul crud",
+    "aruncă ouăle"
+   ],
+   "Igienă, ajutor, siguranță."
+  ],
+  [
+   "Ce desert e fierbinte când e gata și trebuie lăsat să se răcească?",
+   "brioșele scoase din cuptor",
+   [
+    "iaurtul cu fructe din frigider",
+    "salata de fructe",
+    "laptele rece"
+   ],
+   "Așteptăm să se răcească."
+  ],
+  [
+   "Un pahar de desert are 1 strat de iaurt, 1 de fructe și 1 de ovăz. Câte straturi au 2 pahare?",
+   "6",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "2 × 3 = 6."
+  ],
+  [
+   "Ce desert NU are ouă, din cele de mai jos?",
+   "iaurtul cu fructe",
+   [
+    "clătitele clasice cu lapte",
+    "brioșele cu aluat pufos",
+    "sufleul cu albușuri bătute"
+   ],
+   "Iaurtul cu fructe nu are ouă."
+  ],
+  [
+   "Ce desert e potrivit pentru Andrei, care are intoleranță la lactoză?",
+   "o salată de fructe",
+   [
+    "o budincă din lapte de vacă",
+    "o plăcintă cu brânză dulce de vaci",
+    "un iaurt obișnuit din lapte de vacă"
+   ],
+   "Salata de fructe nu are lapte."
+  ],
+  [
+   "Ce ar trebui să facă un copil după ce a ajutat la aluat cu ouă crude?",
+   "să se spele pe mâini",
+   [
+    "să-și lingă degetele, ca să nu se piardă aluatul",
+    "să se șteargă pe haine și să plece",
+    "să mănânce o bucată de aluat crud"
+   ],
+   "După ouă crude ne spălăm pe mâini."
+  ],
+  [
+   "Ce aliment din lecție face aluatul moale?",
+   "laptele",
+   [
+    "sarea pusă din belșug",
+    "piperul măcinat",
+    "apa înghețată"
+   ],
+   "Laptele face aluatul moale."
+  ],
+  [
+   "Ce ar fi un desert prea greu pentru seară?",
+   "o felie mare de tort cu multă cremă",
+   [
+    "o budincă mică",
+    "un iaurt cu câteva căpșuni",
+    "un măr"
+   ],
+   "Seara alegem ceva ușor."
+  ],
+  [
+   "Ce desert are aluat subțire, copt pe ambele părți?",
+   "clătita",
+   [
+    "budinca din castron",
+    "iaurtul cu fructe",
+    "sufleul înalt"
+   ],
+   "Clătitele se coc în tigaie, pe ambele părți."
+  ]
+ ]
+}

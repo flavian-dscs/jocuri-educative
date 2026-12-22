@@ -1,0 +1,1668 @@
+{
+ "id": "2-educatie-nutritionala-piramida-mesele",
+ "titlu": "Piramida alimentelor și mesele zilei",
+ "clasa": 2,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Ce stă la baza piramidei alimentelor?",
+   "cerealele",
+   [
+    "dulciurile și prăjiturile",
+    "grăsimile și untul",
+    "bomboanele colorate"
+   ],
+   "Jos sunt cerealele și cartofii.",
+   "🍞"
+  ],
+  [
+   "Ce stă în vârful piramidei?",
+   "dulciurile și grăsimile",
+   [
+    "cerealele și cartofii",
+    "legumele și fructele",
+    "apa și ceaiul"
+   ],
+   "În vârf sunt dulciurile și grăsimile.",
+   "🍰"
+  ],
+  [
+   "Din ce grupă mâncăm cel mai puțin?",
+   "dulciuri și grăsimi",
+   [
+    "legume și fructe",
+    "cereale",
+    "lactate"
+   ],
+   "Vârful piramidei e cel mai îngust."
+  ],
+  [
+   "Ce ne arată piramida alimentelor?",
+   "cât de des mâncăm din fiecare grupă",
+   [
+    "ce culoare au alimentele",
+    "cât costă alimentele",
+    "unde se vând alimentele"
+   ],
+   "Piramida ne arată cât de des mâncăm din fiecare grupă.",
+   "🔺"
+  ],
+  [
+   "Cu cât etajul piramidei e mai lat, cu atât mâncăm...",
+   "mai mult din el",
+   [
+    "mai puțin din el",
+    "nimic din el",
+    "doar duminica"
+   ],
+   "Etajul lat înseamnă că mâncăm mai mult."
+  ],
+  [
+   "Câte mese principale avem într-o zi?",
+   "trei",
+   [
+    "una",
+    "zece",
+    "șase"
+   ],
+   "Micul dejun, prânzul și cina.",
+   "🍽️"
+  ],
+  [
+   "Care este prima masă a zilei?",
+   "micul dejun",
+   [
+    "cina",
+    "prânzul",
+    "gustarea de seară"
+   ],
+   "Ziua începe cu micul dejun.",
+   "🌅"
+  ],
+  [
+   "Care masă ne dă energie pentru școală?",
+   "micul dejun",
+   [
+    "cina de aseară",
+    "gustarea de seară",
+    "nicio masă"
+   ],
+   "Micul dejun ne pregătește pentru ore."
+  ],
+  [
+   "Care este masa cea mai bogată?",
+   "prânzul",
+   [
+    "gustarea",
+    "cina",
+    "micul dejun"
+   ],
+   "Prânzul este masa cea mai bogată.",
+   "☀️"
+  ],
+  [
+   "Cum e bine să fie cina?",
+   "ușoară",
+   [
+    "foarte bogată",
+    "doar din dulciuri",
+    "lipsă"
+   ],
+   "Cina e mai ușoară.",
+   "🌙"
+  ],
+  [
+   "Cu ce umplem jumătate din farfurie?",
+   "cu legume",
+   [
+    "cu dulciuri",
+    "cu pâine",
+    "cu cartofi prăjiți"
+   ],
+   "Jumătate din farfurie o umplem cu legume.",
+   "🥦"
+  ],
+  [
+   "Ce este o gustare bună între mese?",
+   "un fruct",
+   [
+    "o ciocolată mare",
+    "un suc carbogazos",
+    "o pungă de chipsuri"
+   ],
+   "Un fruct e o gustare bună.",
+   "🍎"
+  ],
+  [
+   "Ce ne ajută să fim sănătoși?",
+   "să mâncăm variat",
+   [
+    "să mâncăm doar dulciuri",
+    "să sărim peste mese",
+    "să mâncăm doar paste"
+   ],
+   "Mâncarea variată ne ajută să fim sănătoși."
+  ],
+  [
+   "Ce pot strica prea multe dulciuri?",
+   "dinții",
+   [
+    "părul",
+    "unghiile",
+    "hainele"
+   ],
+   "Prea multe dulciuri ne pot strica dinții.",
+   "🦷"
+  ],
+  [
+   "Cum ne simțim dacă sărim peste mese?",
+   "obosiți",
+   [
+    "foarte veseli",
+    "mai puternici",
+    "mai atenți"
+   ],
+   "Dacă sărim peste mese ne simțim obosiți."
+  ],
+  [
+   "Unde sunt legumele și fructele în piramidă?",
+   "deasupra cerealelor",
+   [
+    "în vârf, cu dulciurile",
+    "sub cereale",
+    "în afara piramidei"
+   ],
+   "Deasupra cerealelor stau legumele și fructele."
+  ],
+  [
+   "Ce mâncăm la fiecare masă, după piramidă?",
+   "cereale și cartofi",
+   [
+    "dulciuri",
+    "grăsimi",
+    "bomboane"
+   ],
+   "Din cereale și cartofi mâncăm la fiecare masă."
+  ],
+  [
+   "De câte ori pe zi mâncăm legume și fructe?",
+   "de mai multe ori",
+   [
+    "niciodată",
+    "o dată pe săptămână",
+    "o dată pe lună"
+   ],
+   "Legumele și fructele le mâncăm de mai multe ori pe zi."
+  ],
+  [
+   "Ce mâncare e bună la micul dejun?",
+   "lapte cu fulgi de ovăz și un măr",
+   [
+    "tort cu frișcă și suc",
+    "chipsuri și bomboane",
+    "nimic"
+   ],
+   "Labo dă acest exemplu de mic dejun."
+  ],
+  [
+   "Ce mănânci dimineața dacă nu ți-e foame?",
+   "ceva mic, ca un iaurt",
+   [
+    "nimic, până la prânz",
+    "o ciocolată mare",
+    "un suc carbogazos"
+   ],
+   "Mănâncă măcar ceva mic."
+  ],
+  [
+   "Ce mâncăm la prânz, după lecție?",
+   "ciorbă, apoi pește sau carne cu orez și salată",
+   [
+    "doar o prăjitură mare",
+    "doar suc și biscuiți",
+    "nimic, așteptăm cina"
+   ],
+   "Prânzul e masa cea mai bogată."
+  ],
+  [
+   "Ce mâncăm seara, la cină?",
+   "o omletă cu legume",
+   [
+    "un tort întreg",
+    "o pizza mare",
+    "o cutie de bomboane"
+   ],
+   "Cina e ușoară: omletă sau paste cu brânză și salată."
+  ],
+  [
+   "Ce stă în același etaj cu peștele și ouăle?",
+   "carnea și fasolea",
+   [
+    "bomboanele",
+    "pâinea",
+    "merele"
+   ],
+   "Carnea, peștele, ouăle și fasolea sunt în aceeași grupă."
+  ],
+  [
+   "Laptele și brânza sunt mai sus decât cerealele în piramidă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lactatele stau mai sus, le mâncăm în porții mai mici."
+  ],
+  [
+   "Dulciurile le mâncăm foarte puțin.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dulciurile sunt în vârful îngust."
+  ],
+  [
+   "Este bine să sărim peste micul dejun.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Fără mic dejun ne concentrăm mai greu."
+  ],
+  [
+   "Când mâncăm variat, ne îmbolnăvim mai rar.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Mâncarea variată ne ajută corpul."
+  ],
+  [
+   "Ce formă are desenul cu grupele de alimente?",
+   "piramidă",
+   [
+    "cerc",
+    "stea",
+    "inimă"
+   ],
+   "Grupele de alimente sunt așezate într-o piramidă.",
+   "🔺"
+  ],
+  [
+   "Câte gustări mici putem lua între mese?",
+   "câte una, între mesele principale",
+   [
+    "zece, una după alta",
+    "niciuna, niciodată",
+    "doar noaptea"
+   ],
+   "Între mese putem lua câte o gustare mică."
+  ],
+  [
+   "Ce gustare bună putem lua după-amiaza?",
+   "un iaurt",
+   [
+    "o cutie de bomboane",
+    "un suc carbogazos",
+    "chipsuri"
+   ],
+   "Iaurtul e o gustare bună."
+  ],
+  [
+   "Care masă vine după micul dejun?",
+   "prânzul",
+   [
+    "cina",
+    "micul dejun de mâine",
+    "nicio masă"
+   ],
+   "Ordinea: micul dejun, prânzul, cina."
+  ],
+  [
+   "Care masă vine la sfârșitul zilei?",
+   "cina",
+   [
+    "micul dejun",
+    "prânzul",
+    "gustarea de dimineață"
+   ],
+   "Cina e ultima masă.",
+   "🌙"
+  ],
+  [
+   "Cartofii stau la baza piramidei, cu cerealele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Jos sunt cerealele și cartofii."
+  ],
+  [
+   "Ce culoare are etajul cu legume și fructe în desenul lui Labo?",
+   "verde",
+   [
+    "roșu",
+    "albastru",
+    "negru"
+   ],
+   "Etajul cu legume și fructe e verde."
+  ],
+  [
+   "Ce mâncare e în vârful piramidei?",
+   "prăjitura",
+   [
+    "morcovul",
+    "pâinea",
+    "mărul"
+   ],
+   "Prăjiturile sunt dulciuri, sus în vârf."
+  ],
+  [
+   "Ce aliment stă la baza piramidei?",
+   "pâinea",
+   [
+    "tortul",
+    "untul",
+    "ciocolata"
+   ],
+   "Pâinea e o cereală, la bază."
+  ],
+  [
+   "Ce aliment e în etajul cu legume și fructe?",
+   "morcovul",
+   [
+    "brânza",
+    "peștele",
+    "pâinea"
+   ],
+   "Morcovul e o legumă.",
+   "🥕"
+  ],
+  [
+   "Ce aliment e în etajul cu lactate?",
+   "laptele",
+   [
+    "mărul",
+    "orezul",
+    "morcovul"
+   ],
+   "Laptele e un lactat.",
+   "🥛"
+  ],
+  [
+   "Ce aliment e în grupa cu carne, pește și ouă?",
+   "peștele",
+   [
+    "pâinea",
+    "morcovul",
+    "bomboana"
+   ],
+   "Peștele e în această grupă.",
+   "🐟"
+  ],
+  [
+   "Untul stă în vârful piramidei, cu grăsimile.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Grăsimile, ca untul, stau în vârf."
+  ],
+  [
+   "Ce desenăm la activitatea din lecție?",
+   "trei farfurii: micul dejun, prânzul și cina",
+   [
+    "un singur tort mare",
+    "o mașină",
+    "un castel"
+   ],
+   "Desenăm trei farfurii și le verificăm pe piramidă."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Labo",
+   [
+    "Inimi",
+    "Semi",
+    "Zâna"
+   ],
+   "Labo ne-a arătat piramida.",
+   "🧪"
+  ],
+  [
+   "Ce ne dă energie dimineața?",
+   "micul dejun",
+   [
+    "somnul de la prânz",
+    "cina de aseară",
+    "gustarea de seară"
+   ],
+   "Micul dejun ne dă energie."
+  ],
+  [
+   "Ce alegi pentru jumătate din farfurie: broccoli sau prăjitură?",
+   "broccoli",
+   [
+    "prăjitură",
+    "bomboane",
+    "chipsuri"
+   ],
+   "Jumătate din farfurie e cu legume.",
+   "🥦"
+  ],
+  [
+   "Ce alegi ca gustare: o banană sau o ciocolată mare?",
+   "o banană",
+   [
+    "o ciocolată mare",
+    "un suc cu bule",
+    "bomboane"
+   ],
+   "Fructele sunt gustări bune.",
+   "🍌"
+  ],
+  [
+   "Ce face corpul când mâncăm variat?",
+   "crește și are energie",
+   [
+    "se oprește din creștere",
+    "obosește mereu",
+    "se îmbolnăvește des"
+   ],
+   "Mâncarea variată ne ajută să creștem."
+  ],
+  [
+   "Etajul de jos al piramidei este cel mai...",
+   "lat",
+   [
+    "îngust",
+    "mic",
+    "gol"
+   ],
+   "Baza e cea mai lată."
+  ],
+  [
+   "Vârful piramidei este cel mai...",
+   "îngust",
+   [
+    "lat",
+    "mare",
+    "plin"
+   ],
+   "Vârful e cel mai îngust."
+  ],
+  [
+   "Ce înseamnă „variat”?",
+   "din mai multe grupe",
+   [
+    "doar dintr-o grupă",
+    "doar dulciuri",
+    "doar pâine"
+   ],
+   "Variat înseamnă din toate grupele."
+  ],
+  [
+   "Ce mâncare e în etajul cu cereale?",
+   "orezul",
+   [
+    "brânza",
+    "peștele",
+    "mărul"
+   ],
+   "Orezul este o cereală.",
+   "🍚"
+  ],
+  [
+   "Ce alegi ca băutură la masă?",
+   "apă",
+   [
+    "suc carbogazos",
+    "băutură energizantă",
+    "sirop"
+   ],
+   "Apa e cea mai bună băutură la masă."
+  ],
+  [
+   "Unde stă tortul în piramidă?",
+   "în vârf",
+   [
+    "la bază, cu pâinea și orezul",
+    "la mijloc, cu legumele și fructele",
+    "lângă lactate, cu laptele"
+   ],
+   "Tortul e un dulce.",
+   "🎂"
+  ],
+  [
+   "Ce gustare e sănătoasă?",
+   "un măr",
+   [
+    "o acadea colorată, cu zahăr",
+    "un pachet de biscuiți cu cremă",
+    "un suc cu bule"
+   ],
+   "Fructul e o gustare bună."
+  ],
+  [
+   "Unde mâncăm prânzul în zilele de școală?",
+   "la cantină sau acasă",
+   [
+    "în pat, înainte de culcare",
+    "în autobuz, alergând",
+    "nicăieri, nu mâncăm"
+   ],
+   "Prânzul îl luăm la cantină sau acasă."
+  ],
+  [
+   "Ce alegem mai des: legume sau dulciuri?",
+   "legume",
+   [
+    "dulciuri",
+    "bomboane",
+    "chipsuri"
+   ],
+   "Legumele le mâncăm mai des."
+  ]
+ ],
+ "normal": [
+  [
+   "Care este ordinea etajelor piramidei, de jos în sus?",
+   "cereale, legume și fructe, lactate și carne, dulciuri",
+   [
+    "dulciuri, cereale, lactate și carne, legume și fructe",
+    "legume și fructe, dulciuri, cereale, lactate și carne",
+    "lactate și carne, dulciuri, legume și fructe, cereale"
+   ],
+   "Jos cerealele, apoi legumele și fructele, apoi lactatele și carnea, sus dulciurile."
+  ],
+  [
+   "De ce stau dulciurile în vârful îngust al piramidei?",
+   "pentru că mâncăm foarte puțin din ele",
+   [
+    "pentru că sunt cele mai sănătoase alimente",
+    "pentru că le mâncăm la fiecare masă",
+    "pentru că sunt cele mai ieftine"
+   ],
+   "Vârful îngust înseamnă foarte puțin."
+  ],
+  [
+   "De ce stau cerealele la baza lată?",
+   "pentru că mâncăm din ele la fiecare masă",
+   [
+    "pentru că le mâncăm o dată pe lună",
+    "pentru că sunt dulciuri",
+    "pentru că sunt cele mai grele"
+   ],
+   "Baza lată înseamnă că mâncăm mult."
+  ],
+  [
+   "Cum mâncăm lactatele și grupa carne-pește-ouă-fasole?",
+   "în porții mai mici",
+   [
+    "la fel de mult ca pâinea",
+    "deloc",
+    "doar ca desert"
+   ],
+   "Ele stau mai sus, în porții mai mici."
+  ],
+  [
+   "Care mic dejun e bun pentru școală?",
+   "pâine cu brânză și o roșie",
+   [
+    "doar o cafea și un biscuit",
+    "un suc carbogazos și chipsuri",
+    "nimic, mănânc la prânz"
+   ],
+   "Labo a dat exemplul cu pâine, brânză și roșie."
+  ],
+  [
+   "De ce nu sărim peste micul dejun?",
+   "fără el ne concentrăm mai greu la ore",
+   [
+    "pentru că așa crește părul mai repede",
+    "pentru că e singura masă a zilei",
+    "pentru că e masa cea mai bogată"
+   ],
+   "Fără mic dejun, ne concentrăm mai greu."
+  ],
+  [
+   "Ce prânz bogat propune Labo?",
+   "supă de legume, apoi pește cu orez și salată",
+   [
+    "o felie de tort și un suc mare",
+    "doar biscuiți cu cremă",
+    "doar o cutie de bomboane"
+   ],
+   "Prânzul e masa cea mai bogată."
+  ],
+  [
+   "Care cină e ușoară?",
+   "paste cu brânză și o salată",
+   [
+    "o pizza mare și tort cu frișcă",
+    "trei farfurii de cartofi prăjiți",
+    "o cutie de bomboane"
+   ],
+   "Cina e mai ușoară."
+  ],
+  [
+   "Cum împărțim farfuria, după trucul lui Labo?",
+   "jumătate legume, restul cereale și carne, pește, ouă sau fasole",
+   [
+    "jumătate dulciuri, iar cealaltă jumătate pâine albă și unt",
+    "toată farfuria doar cu paste, fără nimic altceva lângă ele",
+    "jumătate grăsimi, jumătate sucuri și biscuiți cu cremă"
+   ],
+   "Jumătate din farfurie e cu legume."
+  ],
+  [
+   "Ce înseamnă „mese principale”?",
+   "micul dejun, prânzul și cina",
+   [
+    "gustările dintre mese",
+    "doar desertul",
+    "doar cina"
+   ],
+   "Avem trei mese principale."
+  ],
+  [
+   "Unde se pun gustările?",
+   "între mesele principale",
+   [
+    "în locul tuturor meselor",
+    "doar noaptea, în pat",
+    "înainte de fiecare gustare"
+   ],
+   "Între mese putem lua o gustare mică."
+  ],
+  [
+   "Care este o legătură între mâncare și sănătate?",
+   "mâncarea variată ne ajută să ne îmbolnăvim mai rar",
+   [
+    "mâncarea nu are legătură cu sănătatea",
+    "doar dulciurile ne fac sănătoși",
+    "sărind peste mese devenim mai puternici"
+   ],
+   "Mâncarea și sănătatea sunt prietene."
+  ],
+  [
+   "Care farfurie respectă piramida?",
+   "orez, pește și multă salată",
+   [
+    "prăjituri, bomboane și suc",
+    "doar cartofi prăjiți",
+    "doar unt pe pâine"
+   ],
+   "Cereale, proteine și multe legume."
+  ],
+  [
+   "Ce grupă lipsește din farfuria: orez, pește, roșii?",
+   "lactatele",
+   [
+    "cerealele",
+    "legumele",
+    "carnea și peștele"
+   ],
+   "Orezul, peștele și roșiile – lipsesc lactatele."
+  ],
+  [
+   "Ce face o gustare bună?",
+   "ne ține până la masa următoare",
+   [
+    "ne strică pofta de mâncare",
+    "înlocuiește prânzul",
+    "ne face să dormim"
+   ],
+   "O gustare mică ne ajută până la masă."
+  ],
+  [
+   "Ce se întâmplă dacă mâncăm prea multe dulciuri?",
+   "ni se pot strica dinții",
+   [
+    "ne cresc dinții mai repede",
+    "devenim mai atenți",
+    "ne crește calciul"
+   ],
+   "Prea multe dulciuri strică dinții."
+  ],
+  [
+   "Ce grupe de alimente sunt în etajul albastru, în desenul lui Labo?",
+   "lactate și carne, pește, ouă, fasole",
+   [
+    "dulciurile, grăsimile și prăjiturile cu cremă",
+    "cerealele, cartofii și pâinea albă",
+    "legumele, fructele și verdețurile"
+   ],
+   "Etajul albastru are lactatele și grupa cu carne."
+  ],
+  [
+   "Ce etaj are culoarea galbenă, la bază?",
+   "cerealele și cartofii",
+   [
+    "dulciurile și grăsimile",
+    "legumele și fructele",
+    "lactatele și carnea"
+   ],
+   "La bază, cerealele sunt pe galben."
+  ],
+  [
+   "Ce etaj are culoarea roșie, în vârf?",
+   "dulciurile și grăsimile",
+   [
+    "cerealele și cartofii",
+    "legumele și fructele",
+    "lactatele și peștele"
+   ],
+   "Vârful roșu are dulciurile și grăsimile."
+  ],
+  [
+   "Ce masă poate fi lapte cu fulgi de ovăz și un măr?",
+   "micul dejun",
+   [
+    "cina festivă",
+    "gustarea de la miezul nopții",
+    "prânzul bogat"
+   ],
+   "Labo a dat acest exemplu pentru micul dejun."
+  ],
+  [
+   "Ce masă poate fi o ciorbă de legume, apoi carne cu orez și salată?",
+   "prânzul",
+   [
+    "micul dejun",
+    "gustarea",
+    "cina ușoară"
+   ],
+   "Prânzul e masa cea mai bogată."
+  ],
+  [
+   "Ce masă poate fi o omletă cu legume?",
+   "cina",
+   [
+    "prânzul bogat",
+    "gustarea de la școală",
+    "niciuna"
+   ],
+   "Cina e ușoară: o omletă cu legume."
+  ],
+  [
+   "Ce alimente ar trebui să ocupe cel mai mult loc în farfurie?",
+   "legumele",
+   [
+    "dulciurile",
+    "grăsimile",
+    "sucurile"
+   ],
+   "Jumătate din farfurie e cu legume."
+  ],
+  [
+   "Care alegere de gustare e mai bună?",
+   "un morcov",
+   [
+    "o acadea",
+    "un pachet de biscuiți cu cremă",
+    "un suc carbogazos"
+   ],
+   "Morcovul e o gustare sănătoasă."
+  ],
+  [
+   "De ce ne simțim obosiți dacă sărim peste mese?",
+   "corpul nu primește energie",
+   [
+    "corpul primește prea multă energie",
+    "pentru că dormim prea mult",
+    "pentru că bem multă apă"
+   ],
+   "Fără mâncare, corpul nu are energie."
+  ],
+  [
+   "Ce înseamnă că mâncarea și sănătatea „sunt prietene”?",
+   "mâncarea bună ne ține sănătoși",
+   [
+    "mâncarea ne îmbolnăvește mereu",
+    "sănătatea nu depinde de mâncare",
+    "doar medicamentele ne țin sănătoși"
+   ],
+   "Mâncarea variată ne ajută corpul."
+  ],
+  [
+   "Câte grupe sunt pe etajul cu lactate și carne?",
+   "două",
+   [
+    "una",
+    "cinci",
+    "zece"
+   ],
+   "Lactatele și grupa carne-pește-ouă-fasole."
+  ],
+  [
+   "Care aliment e la locul greșit?",
+   "tortul – la baza piramidei",
+   [
+    "pâinea – la baza piramidei",
+    "mărul – la legume și fructe",
+    "laptele – la lactate"
+   ],
+   "Tortul e un dulce, stă în vârf."
+  ],
+  [
+   "Care aliment e la locul potrivit?",
+   "untul – în vârf",
+   [
+    "pâinea – în vârf",
+    "morcovul – la dulciuri",
+    "peștele – la cereale"
+   ],
+   "Untul e o grăsime, stă în vârf."
+  ],
+  [
+   "Ce grupă mâncăm de mai multe ori pe zi, după cereale?",
+   "legumele și fructele",
+   [
+    "dulciurile și prăjiturile",
+    "grăsimile și untul",
+    "sucurile carbogazoase"
+   ],
+   "Legumele și fructele de mai multe ori pe zi."
+  ],
+  [
+   "Ce copil mănâncă mai sănătos?",
+   "Ana, care mănâncă din toate grupele",
+   [
+    "Ion, care mănâncă doar paste",
+    "Mihai, care mănâncă doar dulciuri",
+    "Dan, care sare peste mese"
+   ],
+   "Mâncarea variată e cea sănătoasă."
+  ],
+  [
+   "De ce cina nu trebuie să fie foarte bogată?",
+   "e ultima masă, înainte de somn",
+   [
+    "pentru că la cină nu ne e foame niciodată",
+    "pentru că la cină mâncăm doar dulciuri",
+    "pentru că cina e prima masă"
+   ],
+   "Cina e mai ușoară."
+  ],
+  [
+   "Ce poți mânca dimineața, dacă te grăbești?",
+   "o banană sau un iaurt",
+   [
+    "nimic, până la prânz",
+    "o ciocolată și un suc",
+    "o băutură energizantă"
+   ],
+   "Măcar ceva mic, ca o banană."
+  ],
+  [
+   "Fasolea face parte din aceeași grupă cu carnea și peștele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Grupa cu carne, pește, ouă și fasole."
+  ],
+  [
+   "Ce alimente stau pe același etaj cu laptele?",
+   "brânza și iaurtul",
+   [
+    "pâinea și orezul",
+    "merele și perele",
+    "prăjiturile"
+   ],
+   "Lactatele: lapte, brânză, iaurt."
+  ],
+  [
+   "Ce mâncare de prânz are și legume, și cereale, și proteine?",
+   "pește cu orez și salată",
+   [
+    "supă de roșii",
+    "pâine cu unt",
+    "tort cu frișcă"
+   ],
+   "Peștele, orezul și salata."
+  ],
+  [
+   "Ce masă e cea mai potrivită pentru o supă sau ciorbă?",
+   "prânzul",
+   [
+    "micul dejun",
+    "gustarea de la ora 10",
+    "gustarea de seară"
+   ],
+   "La prânz mâncăm ciorbă."
+  ],
+  [
+   "Ce aliment din vârful piramidei se pune pe pâine?",
+   "untul",
+   [
+    "brânza",
+    "roșia",
+    "castravetele"
+   ],
+   "Untul e o grăsime, în vârf."
+  ],
+  [
+   "De ce e bine să verificăm farfuriile pe piramidă?",
+   "ca să vedem dacă am pus din toate grupele",
+   [
+    "ca să vedem cât de colorat e desenul",
+    "ca să numărăm farfuriile",
+    "ca să le spălăm"
+   ],
+   "Activitatea: verificăm dacă avem din toate grupele."
+  ],
+  [
+   "Ce ar trebui să mănânce copiii mai rar?",
+   "prăjituri și bomboane",
+   [
+    "legume și fructe",
+    "pâine și orez",
+    "lapte și iaurt"
+   ],
+   "Dulciurile le mâncăm rar."
+  ],
+  [
+   "Cartofii sunt pe același etaj cu...",
+   "cerealele",
+   [
+    "dulciurile",
+    "lactatele",
+    "fructele de mare"
+   ],
+   "Jos sunt cerealele și cartofii."
+  ],
+  [
+   "Ce face un copil care mănâncă la ore regulate și variat?",
+   "are energie și crește sănătos",
+   [
+    "obosește tot timpul",
+    "se îmbolnăvește des",
+    "nu mai crește"
+   ],
+   "Mesele regulate și variate ne țin sănătoși."
+  ],
+  [
+   "Care masă are de obicei cea mai mare porție?",
+   "prânzul",
+   [
+    "gustarea",
+    "cina",
+    "micul dejun"
+   ],
+   "Prânzul e masa cea mai bogată."
+  ],
+  [
+   "Ce aliment e potrivit atât la micul dejun, cât și ca gustare?",
+   "iaurtul",
+   [
+    "tortul de ciocolată",
+    "sucul carbogazos",
+    "chipsurile"
+   ],
+   "Iaurtul merge dimineața și ca gustare."
+  ],
+  [
+   "Ce înseamnă „ponderea” alimentelor în meniu?",
+   "cât de mult mâncăm din fiecare grupă",
+   [
+    "cât cântăresc farfuriile goale",
+    "cât costă alimentele la magazin",
+    "ce culoare au alimentele de pe masă"
+   ],
+   "Ponderea arată cât de mult din fiecare."
+  ],
+  [
+   "Ce grupă ocupă cel mai mult loc în piramidă?",
+   "cerealele și cartofii",
+   [
+    "dulciurile și grăsimile",
+    "lactatele",
+    "carnea"
+   ],
+   "Baza lată e cea mai mare."
+  ],
+  [
+   "Cine are o farfurie cu jumătate legume?",
+   "Ana: salată și broccoli lângă pește și orez",
+   [
+    "Ion: doar cartofi prăjiți cu ketchup",
+    "Dan: doar paste cu unt, fără nimic altceva",
+    "Mihai: doar o felie mare de tort cu frișcă"
+   ],
+   "Ana a umplut jumătate cu legume."
+  ],
+  [
+   "Ce mesaj ne dă piramida?",
+   "mâncăm din toate, dar în cantități diferite",
+   [
+    "mâncăm doar ce e în vârf",
+    "mâncăm doar ce e la mijloc",
+    "mâncăm la fel de mult din toate"
+   ],
+   "Din toate, dar în cantități diferite."
+  ],
+  [
+   "Ce aliment e potrivit pentru gustarea de la ora 10?",
+   "o pară",
+   [
+    "o cutie de bomboane",
+    "un suc energizant",
+    "o pungă de chipsuri"
+   ],
+   "Un fruct e o gustare bună."
+  ],
+  [
+   "Ce aliment pui pe farfurie lângă pește și orez?",
+   "salată",
+   [
+    "o prăjitură cu frișcă și ciocolată",
+    "un suc mare carbogazos",
+    "o acadea"
+   ],
+   "Salata completează farfuria cu legume."
+  ],
+  [
+   "Ce aliment din lista: măr, unt, pâine, iaurt, stă în vârful piramidei?",
+   "untul",
+   [
+    "mărul",
+    "pâinea",
+    "iaurtul"
+   ],
+   "Untul e o grăsime."
+  ],
+  [
+   "Când e bine să luăm o gustare?",
+   "între mese",
+   [
+    "în loc de prânz, în fiecare zi",
+    "noaptea, în pat",
+    "chiar înainte de cină"
+   ],
+   "Gustarea vine între mesele principale."
+  ],
+  [
+   "Câte gustări sunt în ziua din lecție, între cele trei mese?",
+   "două",
+   [
+    "una",
+    "cinci",
+    "niciuna"
+   ],
+   "Labo a arătat două gustări."
+  ],
+  [
+   "Ce masă lipsește: micul dejun, ..., cina?",
+   "prânzul",
+   [
+    "gustarea de la miezul nopții",
+    "desertul de după cină",
+    "ceaiul de dimineață"
+   ],
+   "Cele trei mese principale."
+  ],
+  [
+   "Ce aliment din grupa cu proteine e potrivit la cină?",
+   "o omletă",
+   [
+    "un tort cu frișcă",
+    "o acadea",
+    "un suc carbogazos"
+   ],
+   "Omleta e o cină ușoară."
+  ]
+ ],
+ "greu": [
+  [
+   "Ana a mâncat azi: pâine, orez, paste, mere, morcovi, lapte și o bomboană. Din ce a mâncat cel mai puțin, corect?",
+   "din dulciuri",
+   [
+    "din cereale",
+    "din legume și fructe",
+    "din lactate"
+   ],
+   "Dulciurile, în vârf, le mâncăm cel mai puțin."
+  ],
+  [
+   "Ce greșeală face un copil care mănâncă la micul dejun doar o prăjitură?",
+   "mănâncă din vârful piramidei în loc de cereale și lactate",
+   [
+    "nu face nicio greșeală, prăjitura e un mic dejun complet și sănătos",
+    "mănâncă prea multe legume și fructe de dimineață, înainte de școală",
+    "mănâncă prea multe proteine și lactate dimineața, la prima masă"
+   ],
+   "Prăjitura e în vârf; micul dejun are nevoie de cereale și lactate."
+  ],
+  [
+   "Care farfurie de prânz respectă trucul cu jumătate legume?",
+   "jumătate salată, un sfert orez, un sfert pește",
+   [
+    "jumătate prăjitură, jumătate cartofi prăjiți",
+    "toată farfuria cu paste cu brânză",
+    "jumătate pâine, jumătate unt"
+   ],
+   "Jumătate legume, restul cereale și proteine."
+  ],
+  [
+   "Ce lipsește din acest mic dejun: lapte și fulgi de ovăz?",
+   "un fruct",
+   [
+    "o băutură carbogazoasă",
+    "o prăjitură cu cremă",
+    "o băutură energizantă"
+   ],
+   "Labo a adăugat un măr."
+  ],
+  [
+   "Ion sare peste micul dejun. Ce i se poate întâmpla la ore?",
+   "se concentrează mai greu",
+   [
+    "învață mult mai repede",
+    "are mai multă energie",
+    "nu i se întâmplă nimic"
+   ],
+   "Fără mic dejun, ne concentrăm mai greu."
+  ],
+  [
+   "Care ordine de mese e corectă într-o zi?",
+   "mic dejun, gustare, prânz, gustare, cină",
+   [
+    "cină, prânz, mic dejun, gustare",
+    "prânz, cină, mic dejun",
+    "gustare, gustare, gustare, cină"
+   ],
+   "Așa a arătat Labo mesele zilei."
+  ],
+  [
+   "De ce prânzul e masa cea mai bogată, iar cina mai ușoară?",
+   "după prânz mai avem mult de lucrat, iar după cină dormim",
+   [
+    "pentru că la prânz ne e mereu mai sete decât seara, la cină",
+    "pentru că cina se mănâncă dimineața, înainte de școală",
+    "pentru că la cină nu avem voie să mâncăm nimic"
+   ],
+   "Energia de la prânz ne trebuie pentru după-amiază; seara dormim."
+  ],
+  [
+   "Care meniu pe o zi e cel mai echilibrat?",
+   "ovăz cu lapte; ciorbă, pește și orez; omletă cu legume",
+   [
+    "tort la micul dejun; pizza mare la prânz; chipsuri cu suc la cină",
+    "biscuiți cu cremă dimineața; suc la prânz; bomboane colorate seara",
+    "nimic dimineața; paste la prânz; tort cu frișcă și ciocolată seara"
+   ],
+   "Fiecare masă respectă piramida."
+  ],
+  [
+   "O farfurie are: cartofi prăjiți și cârnați. Ce ar trebui adăugat, după piramidă?",
+   "o porție mare de legume",
+   [
+    "o prăjitură cu cremă",
+    "un suc carbogazos",
+    "încă o porție de cartofi prăjiți"
+   ],
+   "Lipsesc legumele, care ocupă jumătate din farfurie."
+  ],
+  [
+   "Ce grupă e la baza piramidei, dar e și în prânzul cu „pește, orez și salată”?",
+   "cerealele (orezul)",
+   [
+    "dulciurile și grăsimile",
+    "lactatele și brânzeturile",
+    "grăsimile și untul"
+   ],
+   "Orezul e o cereală."
+  ],
+  [
+   "De ce nu e bine să mănânci doar din etajul de jos al piramidei?",
+   "corpul are nevoie de toate grupele",
+   [
+    "pentru că cerealele sunt dulciuri",
+    "pentru că cerealele nu dau energie",
+    "pentru că etajul de jos e îngust"
+   ],
+   "Mâncarea variată, din toate grupele, ne ține sănătoși."
+  ],
+  [
+   "Ce aliment ai înlocui în gustarea „suc carbogazos și chipsuri”, după lecție?",
+   "pe amândouă: cu apă și un fruct",
+   [
+    "doar sucul, cu altă băutură cu bule",
+    "doar chipsurile, cu bomboane",
+    "nimic, e o gustare bună"
+   ],
+   "O gustare bună e un fruct, iar băutura e apa."
+  ],
+  [
+   "Care afirmație despre piramidă e adevărată?",
+   "etajul mai lat înseamnă că mâncăm mai mult din el",
+   [
+    "etajul mai îngust înseamnă că mâncăm mai mult",
+    "vârful e partea cea mai lată",
+    "toate etajele au aceeași mărime"
+   ],
+   "Cu cât etajul e mai lat, cu atât mâncăm mai mult."
+  ],
+  [
+   "Maria vrea o cină ușoară. Ce alege?",
+   "o supă de legume și un iaurt",
+   [
+    "o pizza mare și un tort",
+    "trei porții de cartofi prăjiți",
+    "o cutie de ciocolată"
+   ],
+   "Cina ușoară: supă, omletă sau iaurt."
+  ],
+  [
+   "În farfuria lui Dan sunt: orez și pește. Ce grupă lipsește ca să respecte trucul farfuriei?",
+   "legumele",
+   [
+    "cerealele",
+    "proteinele",
+    "dulciurile"
+   ],
+   "Jumătate din farfurie trebuie să fie legume."
+  ],
+  [
+   "Ce s-ar întâmpla dacă piramida ar fi pusă invers, cu dulciurile jos?",
+   "am mânca cel mai mult dulciuri, ceea ce e nesănătos",
+   [
+    "am fi mult mai sănătoși, mai puternici și mai atenți la ore",
+    "nu s-ar schimba absolut nimic la noi, oricum am mânca",
+    "am mânca mult mai multe legume și fructe în fiecare zi"
+   ],
+   "Dulciurile trebuie să fie puține."
+  ],
+  [
+   "Care mic dejun are o cereală, un lactat și un fruct?",
+   "fulgi de ovăz, lapte și măr",
+   [
+    "pâine, unt și gem",
+    "lapte, iaurt și brânză",
+    "măr, pară și prună"
+   ],
+   "Ovăz = cereală, lapte = lactat, măr = fruct."
+  ],
+  [
+   "Câte mese mănâncă un copil care ia micul dejun, prânzul, cina și 2 gustări?",
+   "5",
+   [
+    "3",
+    "2",
+    "4"
+   ],
+   "3 mese principale + 2 gustări = 5."
+  ],
+  [
+   "Ana a mâncat legume la micul dejun și la prânz, și fructe la o gustare. De câte ori a mâncat legume și fructe?",
+   "3",
+   [
+    "2",
+    "1",
+    "4"
+   ],
+   "2 + 1 = 3 ori."
+  ],
+  [
+   "Ce sfat îi dai unui coleg care spune că nu-i e foame dimineața?",
+   "mănâncă măcar ceva mic, ca o banană",
+   [
+    "nu mânca nimic până la prânz",
+    "bea o băutură energizantă",
+    "mănâncă doar o ciocolată"
+   ],
+   "Labo spune: măcar ceva mic."
+  ],
+  [
+   "Care pereche masă – exemplu e greșită?",
+   "cina – o pizza mare și tort",
+   [
+    "micul dejun – lapte cu ovăz și un măr",
+    "prânzul – ciorbă, pește cu orez și salată",
+    "gustarea – un iaurt"
+   ],
+   "Cina trebuie să fie ușoară."
+  ],
+  [
+   "De ce piramida are formă de piramidă, nu de pătrat?",
+   "pentru că mâncăm mult de jos și puțin de sus",
+   [
+    "pentru că e mai ușor de desenat",
+    "pentru că așa arată o casă",
+    "pentru că toate grupele sunt la fel"
+   ],
+   "Forma arată cantitățile: mult jos, puțin sus."
+  ],
+  [
+   "Ce aliment ar trebui să fie cel mai rar pe masa ta?",
+   "prăjitura cu cremă",
+   [
+    "pâinea integrală",
+    "morcovul crud",
+    "iaurtul natural"
+   ],
+   "Dulciurile sunt în vârf."
+  ],
+  [
+   "Ce face un copil care „explică relația dintre alimente și sănătate”?",
+   "spune că mâncarea variată îl ajută să crească și să nu se îmbolnăvească",
+   [
+    "spune că mâncarea nu contează deloc pentru sănătatea lui, oricât ar mânca",
+    "spune că doar dulciurile îi dau energie pentru joacă și pentru învățat",
+    "spune că e bine să sară peste mese, ca să aibă mai multă poftă seara"
+   ],
+   "Mâncarea și sănătatea sunt prietene."
+  ],
+  [
+   "Ce grupă lipsește din meniul: pâine, măr, lapte?",
+   "grupa carne, pește, ouă, fasole",
+   [
+    "cerealele, ca pâinea și orezul",
+    "fructele, ca mărul și para",
+    "lactatele, ca laptele și brânza"
+   ],
+   "Pâine = cereale, măr = fruct, lapte = lactat."
+  ],
+  [
+   "Mihai pune pe farfurie: broccoli, morcovi, orez și pui. Ce ocupă jumătate?",
+   "broccoli și morcovii",
+   [
+    "orezul fiert",
+    "puiul la cuptor",
+    "nimic, sunt toate la fel"
+   ],
+   "Legumele ocupă jumătate din farfurie."
+  ],
+  [
+   "Ce ar arăta o piramidă pentru o zi în care ai mâncat doar paste și bomboane?",
+   "lipsesc legumele, fructele, lactatele și proteinele",
+   [
+    "piramida e completă, ai mâncat din toate grupele",
+    "ai mâncat prea multe legume și fructe în ziua aceea",
+    "ai mâncat prea multe lactate și brânzeturi"
+   ],
+   "Lipsesc multe grupe."
+  ],
+  [
+   "Care este o regulă bună pentru gustări?",
+   "mici, sănătoase și între mese",
+   [
+    "mari, dulci și în locul meselor",
+    "doar noaptea",
+    "numai din dulciuri"
+   ],
+   "Gustarea e mică și sănătoasă."
+  ],
+  [
+   "Ce poți face ca să mănânci din toate grupele într-o zi?",
+   "pun la fiecare masă alimente din grupe diferite",
+   [
+    "mănânc același aliment la toate mesele, ca să nu încurc",
+    "mănânc doar desertul la fiecare masă, ca să fie mai simplu",
+    "sar peste prânz și mănânc dublu la cină"
+   ],
+   "Alegem din grupe diferite."
+  ],
+  [
+   "Care este o greșeală la cină?",
+   "să mănânci multe dulciuri chiar înainte de culcare",
+   [
+    "să mănânci o omletă cu legume și o felie de pâine",
+    "să mănânci paste cu brânză și o salată de roșii",
+    "să bei un pahar cu apă înainte de culcare"
+   ],
+   "Cina e ușoară, fără multe dulciuri."
+  ],
+  [
+   "Ce grupe de alimente sunt în „paste cu brânză și o salată”?",
+   "cereale, lactate și legume",
+   [
+    "dulciuri și grăsimi",
+    "carne și pește",
+    "fructe și dulciuri"
+   ],
+   "Paste = cereale, brânză = lactate, salată = legume."
+  ],
+  [
+   "Ce grupe de alimente sunt în „omletă cu legume”?",
+   "ouă și legume",
+   [
+    "cereale și dulciuri",
+    "lactate și fructe",
+    "grăsimi și dulciuri"
+   ],
+   "Omleta e din ouă, plus legume."
+  ],
+  [
+   "Ce grupă e reprezentată de cartofi?",
+   "aceeași cu cerealele, la bază",
+   [
+    "aceeași cu dulciurile, în vârf",
+    "aceeași cu lactatele",
+    "aceeași cu peștele"
+   ],
+   "Jos sunt cerealele și cartofii."
+  ],
+  [
+   "Ce copil a înțeles piramida?",
+   "Dan: „Mănânc des pâine și legume, rar dulciuri.”",
+   [
+    "Ion: „Mănânc des dulciuri, rar legume.”",
+    "Mihai: „Mănânc doar ce e în vârf.”",
+    "Radu: „Nu mănânc din etajul de jos.”"
+   ],
+   "Des de jos, rar de sus."
+  ],
+  [
+   "Într-o zi ai mâncat 3 legume, 2 fructe și 1 dulce. Ce ai mâncat cel mai mult?",
+   "legume",
+   [
+    "fructe",
+    "dulciuri",
+    "la fel din toate"
+   ],
+   "3 legume e cel mai mult."
+  ],
+  [
+   "Pe farfurie sunt 4 felii de castravete și 2 de roșie. Câte felii de legume sunt?",
+   "6",
+   [
+    "4",
+    "2",
+    "8"
+   ],
+   "4 + 2 = 6."
+  ],
+  [
+   "Ce poți schimba la micul dejun „biscuiți cu cremă și suc” ca să-l faci sănătos?",
+   "fulgi de ovăz cu lapte și un fruct",
+   [
+    "mai mulți biscuiți cu cremă",
+    "un suc mai mare",
+    "o băutură energizantă"
+   ],
+   "Labo propune lapte cu ovăz și un măr."
+  ],
+  [
+   "Care e efectul unui mic dejun bun?",
+   "ne putem concentra la ore",
+   [
+    "adormim în bancă",
+    "ne doare burta",
+    "ne e foame imediat"
+   ],
+   "Micul dejun ne dă energie pentru școală."
+  ],
+  [
+   "Ce înseamnă „alcătuirea meselor după piramidă”?",
+   "punem în mese mai mult de jos și puțin de sus",
+   [
+    "punem în mese doar alimente din vârf, ca prăjiturile",
+    "punem la fel de mult din toate grupele, fără deosebire",
+    "nu ne uităm deloc la piramidă când pregătim masa"
+   ],
+   "Mesele urmează proporțiile piramidei."
+  ],
+  [
+   "Ce etaj al piramidei poate fi și o gustare bună?",
+   "legumele și fructele",
+   [
+    "dulciurile cu cremă de ciocolată",
+    "grăsimile, ca untul și uleiul",
+    "sucurile cu bule și cu zahăr"
+   ],
+   "Fructele sunt gustări bune."
+  ],
+  [
+   "Care afirmație e falsă?",
+   "e bine să sărim peste mese",
+   [
+    "prea multe dulciuri strică dinții",
+    "mâncarea variată ne ajută",
+    "micul dejun ne dă energie"
+   ],
+   "Nu e bine să sărim peste mese."
+  ],
+  [
+   "Ce copil va avea mai multă energie la ora de sport de la 11?",
+   "cel care a mâncat micul dejun și o gustare",
+   [
+    "cel care n-a mâncat nimic de dimineață",
+    "cel care a mâncat doar o bomboană",
+    "cel care a băut doar suc"
+   ],
+   "Micul dejun și gustarea ne dau energie."
+  ],
+  [
+   "De ce lecția spune că jumătate din farfurie e cu legume, nu cu cereale?",
+   "legumele ne dau multe vitamine și ne țin sănătoși",
+   [
+    "pentru că cerealele sunt dulciuri și stau în vârf",
+    "pentru că legumele stau în vârful piramidei, cu untul",
+    "pentru că cerealele nu se mănâncă la prânz deloc"
+   ],
+   "Legumele au vitamine și fibre."
+  ],
+  [
+   "Care grupă se mănâncă „foarte puțin”?",
+   "dulciurile și grăsimile",
+   [
+    "cerealele și cartofii de la bază",
+    "legumele și fructele de pe etajul verde",
+    "fructele și laptele de la gustare"
+   ],
+   "În vârf: foarte puțin."
+  ],
+  [
+   "Ce ai pune la gustarea de după-amiază, după exemplul lui Labo?",
+   "un iaurt",
+   [
+    "un tort",
+    "o pizza",
+    "o ciorbă"
+   ],
+   "Labo a pus iaurtul la gustarea de după-amiază."
+  ],
+  [
+   "Ce grupă e prezentă în toate cele trei mese din exemplele lui Labo?",
+   "cerealele",
+   [
+    "dulciurile",
+    "grăsimile",
+    "sucurile"
+   ],
+   "Ovăz/pâine, orez, paste: cereale la fiecare masă."
+  ],
+  [
+   "De ce e bine să nu mâncăm prea mult la cină?",
+   "adormim mai ușor și ne odihnim mai bine",
+   [
+    "ne trezim mai obosiți și mai flămânzi",
+    "ne crește pofta de dulce înainte de somn",
+    "nu are nicio importanță cât mâncăm seara"
+   ],
+   "Cina ușoară ne ajută să dormim bine."
+  ],
+  [
+   "Ce înseamnă că ne îmbolnăvim „mai rar” când mâncăm variat?",
+   "corpul e mai puternic",
+   [
+    "nu ne mai îmbolnăvim niciodată",
+    "ne îmbolnăvim mai des",
+    "nu se schimbă nimic"
+   ],
+   "Mâncarea variată ne întărește corpul."
+  ],
+  [
+   "Ce poate înlocui ciocolata ca desert ușor după masă?",
+   "un fruct",
+   [
+    "încă o ciocolată",
+    "un suc carbogazos",
+    "o băutură energizantă"
+   ],
+   "Fructul e un desert ușor."
+  ],
+  [
+   "Ce copil folosește corect piramida când își alege gustarea?",
+   "Ioana ia un măr, nu o prăjitură",
+   [
+    "Radu ia trei prăjituri",
+    "Elena ia un suc cu bule",
+    "Dan ia o pungă de chipsuri"
+   ],
+   "Fructele sunt jos, dulciurile sus."
+  ],
+  [
+   "Care grupă e în piramidă pe etajul verde și are morcovi, broccoli și mere?",
+   "legumele și fructele",
+   [
+    "cerealele și cartofii",
+    "lactatele și brânza",
+    "dulciurile și grăsimile"
+   ],
+   "Etajul verde: legume și fructe."
+  ],
+  [
+   "Pe o farfurie sunt 6 bucăți de legume și 3 de pește. Câte bucăți sunt în total?",
+   "9",
+   [
+    "6",
+    "3",
+    "8"
+   ],
+   "6 + 3 = 9."
+  ],
+  [
+   "Ce aliment ar strica echilibrul unei cine ușoare?",
+   "o felie mare de tort",
+   [
+    "o salată de castraveți cu roșii",
+    "un iaurt simplu cu puțină miere",
+    "o supă de legume caldă"
+   ],
+   "Tortul e greu și dulce."
+  ],
+  [
+   "Elena mănâncă la micul dejun pâine cu brânză și o roșie. Câte grupe a folosit?",
+   "3",
+   [
+    "1",
+    "2",
+    "5"
+   ],
+   "Cereale, lactate, legume: 3 grupe."
+  ],
+  [
+   "Ce grupă din piramidă e în lapte, brânză și iaurt?",
+   "lactatele",
+   [
+    "cerealele de la baza piramidei",
+    "legumele și fructele de mai multe ori pe zi",
+    "dulciurile și grăsimile din vârf"
+   ],
+   "Laptele, brânza și iaurtul sunt lactate."
+  ]
+ ]
+}

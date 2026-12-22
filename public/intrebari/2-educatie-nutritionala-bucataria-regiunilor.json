@@ -1,0 +1,1658 @@
+{
+ "id": "2-educatie-nutritionala-bucataria-regiunilor",
+ "titlu": "Mâncăruri tradiționale din regiunile României",
+ "clasa": 2,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Ce înseamnă bucătăria regiunilor?",
+   "mâncarea specifică fiecărei zone a țării",
+   [
+    "o bucătărie mare, cu multe sertare și dulapuri",
+    "un magazin de vase de la oraș",
+    "o cameră din casa bunicii, cu sobă"
+   ],
+   "Fiecare regiune are mâncarea ei."
+  ],
+  [
+   "Unde se află Transilvania pe hartă?",
+   "la mijloc",
+   [
+    "lângă Marea Neagră, la malul mării",
+    "în Delta Dunării, între ape",
+    "în afara țării noastre"
+   ],
+   "Transilvania e în mijlocul țării.",
+   "🗺️"
+  ],
+  [
+   "Ce relief are Transilvania?",
+   "munți și dealuri",
+   [
+    "doar plajă cu nisip fin",
+    "numai ape și stuf",
+    "doar deșert, fără apă"
+   ],
+   "Transilvania are munți și dealuri.",
+   "⛰️"
+  ],
+  [
+   "Ce mâncare e specifică Transilvaniei?",
+   "tocănița",
+   [
+    "peștele din Deltă, la grătar",
+    "plăcinta cu dovleac a bunicii",
+    "ciorba de pește din Dobrogea"
+   ],
+   "În Transilvania se fac tocănițe."
+  ],
+  [
+   "Din ce se face tocănița?",
+   "carne și legume",
+   [
+    "doar zahăr și făină",
+    "doar fructe și miere",
+    "doar apă și sare"
+   ],
+   "Tocănița are carne și legume, cu sos gros.",
+   "🍲"
+  ],
+  [
+   "Ce fel de sos are tocănița?",
+   "gros",
+   [
+    "albastru și rece",
+    "dulce ca mierea",
+    "înghețat"
+   ],
+   "Tocănița are un sos gros."
+  ],
+  [
+   "Ce sunt jumările?",
+   "slănină prăjită",
+   [
+    "bucăți de pâine cu gem de caise, prăjite",
+    "fructe uscate la soare, ca stafidele",
+    "pește fiert în apă cu sare și usturoi"
+   ],
+   "Jumările sunt bucăți de slănină prăjite crocant."
+  ],
+  [
+   "Cum sunt jumările?",
+   "crocante",
+   [
+    "moi ca budinca",
+    "reci ca înghețata",
+    "lichide ca supa"
+   ],
+   "Jumările sunt crocante și grase."
+  ],
+  [
+   "Cât de des mâncăm jumări?",
+   "rar",
+   [
+    "de trei ori pe zi",
+    "la fiecare gustare",
+    "în loc de apă"
+   ],
+   "Sunt foarte grase; le mâncăm rar."
+  ],
+  [
+   "Unde se află Moldova pe hartă?",
+   "în nord-est",
+   [
+    "în sud, lângă Dunăre",
+    "în vest, lângă munți",
+    "în mijlocul mării"
+   ],
+   "Moldova e în nord-estul țării."
+  ],
+  [
+   "Ce mâncare e specifică Moldovei?",
+   "plăcintele",
+   [
+    "peștele la saramură",
+    "jumările",
+    "tocănița cu sos gros"
+   ],
+   "Moldova e renumită pentru plăcinte.",
+   "🥧"
+  ],
+  [
+   "Ce plăcintă e faimoasă în Moldova?",
+   "poale-n brâu",
+   [
+    "plăcinta cu pește",
+    "plăcinta cu jumări",
+    "plăcinta cu ciocolată"
+   ],
+   "Poale-n brâu e plăcinta moldovenească."
+  ],
+  [
+   "Cu ce se umple poale-n brâu?",
+   "brânză dulce",
+   [
+    "pește sărat",
+    "ceapă prăjită",
+    "carne tocată"
+   ],
+   "Poale-n brâu are brânză dulce."
+  ],
+  [
+   "Unde se află Dobrogea?",
+   "între Dunăre și Marea Neagră",
+   [
+    "în mijlocul munților Carpați",
+    "în nord, lângă Moldova",
+    "în mijlocul Transilvaniei"
+   ],
+   "Dobrogea e între Dunăre și mare.",
+   "🌊"
+  ],
+  [
+   "Ce se mănâncă mult în Dobrogea și în Deltă?",
+   "pește",
+   [
+    "jumări",
+    "poale-n brâu",
+    "tocăniță de munte"
+   ],
+   "Peștele e specific Dobrogei.",
+   "🐟"
+  ],
+  [
+   "Cum se gătește peștele în Dobrogea?",
+   "ciorbă, grătar sau saramură",
+   [
+    "numai crud",
+    "doar în prăjitură",
+    "doar înghețat"
+   ],
+   "Ciorbă de pește, pește la grătar, saramură."
+  ],
+  [
+   "Ce este saramura?",
+   "pește cu apă sărată și usturoi",
+   [
+    "un desert cu brânză",
+    "o băutură dulce",
+    "o plăcintă cu mere"
+   ],
+   "Saramura e un fel de pește."
+  ],
+  [
+   "Ce plăcinte se fac în Dobrogea?",
+   "din foi subțiri, cu brânză sau carne",
+   [
+    "din aluat cu jumări",
+    "din cozonac",
+    "din dovleac înghețat"
+   ],
+   "Plăcinte din foi subțiri."
+  ],
+  [
+   "De unde vin influențele din bucătăria Dobrogei?",
+   "din Balcani",
+   [
+    "de la Polul Nord",
+    "din Africa",
+    "de pe Lună"
+   ],
+   "Dobrogea are influențe balcanice."
+  ],
+  [
+   "De ce oamenii gătesc diferit în fiecare regiune?",
+   "gătesc din ce crește aproape",
+   [
+    "pentru că așa e moda la televizor",
+    "pentru că nu au mâncare",
+    "pentru că nu le place nimic"
+   ],
+   "Oamenii gătesc din ce crește și trăiește aproape."
+  ],
+  [
+   "Cine e profesorul din lecție?",
+   "Labo",
+   [
+    "Semi",
+    "Inimi",
+    "Zâna"
+   ],
+   "Labo ne-a arătat bucătăria regiunilor.",
+   "🧪"
+  ],
+  [
+   "Ce plăcintă face bunica din lecție?",
+   "cu dovleac",
+   [
+    "cu pește",
+    "cu jumări",
+    "cu ceapă"
+   ],
+   "Bunica face plăcintă cu dovleac.",
+   "🎃"
+  ],
+  [
+   "Peștele e specific Dobrogei.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Dobrogea are Dunărea și marea."
+  ],
+  [
+   "Jumările sunt foarte sănătoase și le mâncăm zilnic.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sunt grase; le mâncăm rar."
+  ],
+  [
+   "Moldova e renumită pentru plăcinte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Plăcintele sunt specifice Moldovei."
+  ],
+  [
+   "Transilvania e lângă Marea Neagră.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Transilvania e în mijlocul țării."
+  ],
+  [
+   "Ce apă mare are Dobrogea?",
+   "Marea Neagră",
+   [
+    "Oceanul Pacific",
+    "un lac mic de munte",
+    "o baltă din parc"
+   ],
+   "Dobrogea e la Marea Neagră."
+  ],
+  [
+   "Ce fluviu trece prin Dobrogea?",
+   "Dunărea",
+   [
+    "un pârâu de munte",
+    "un râu mic din oraș",
+    "niciun fluviu"
+   ],
+   "Dunărea și Delta."
+  ],
+  [
+   "Unde e Delta Dunării?",
+   "în Dobrogea",
+   [
+    "în Transilvania",
+    "în Moldova",
+    "în munți"
+   ],
+   "Delta e în Dobrogea."
+  ],
+  [
+   "Ce animale prind pescarii din Deltă?",
+   "pești",
+   [
+    "oi",
+    "vaci",
+    "găini"
+   ],
+   "Peștii trăiesc în apă."
+  ],
+  [
+   "Ce colțuri are poale-n brâu?",
+   "împăturite spre mijloc",
+   [
+    "tăiate și aruncate",
+    "lipite de masă",
+    "rotunde ca o minge"
+   ],
+   "Colțurile se îndoaie spre mijloc."
+  ],
+  [
+   "Ce înseamnă „poale” la poale-n brâu?",
+   "marginile, ca la o fustă",
+   [
+    "un fel de pește",
+    "o legumă",
+    "o cană"
+   ],
+   "Poalele sunt marginile, ca la fustă."
+  ],
+  [
+   "Ce înseamnă „brâu”?",
+   "o cingătoare la mijloc",
+   [
+    "o lingură mare",
+    "o farfurie",
+    "un pește"
+   ],
+   "Brâul se leagă la mijloc."
+  ],
+  [
+   "Ce regiune are munți și tocănițe?",
+   "Transilvania",
+   [
+    "Dobrogea",
+    "Delta Dunării",
+    "malul mării"
+   ],
+   "Transilvania are munți și tocănițe."
+  ],
+  [
+   "Ce regiune are pește și mare?",
+   "Dobrogea",
+   [
+    "Transilvania",
+    "munții",
+    "dealurile Moldovei"
+   ],
+   "Dobrogea are pește și mare."
+  ],
+  [
+   "Ce regiune are plăcinte și poale-n brâu?",
+   "Moldova",
+   [
+    "Dobrogea",
+    "Delta",
+    "malul mării"
+   ],
+   "Moldova are plăcinte."
+  ],
+  [
+   "Ce se prăjește ca să faci jumări?",
+   "slănina",
+   [
+    "merele",
+    "morcovii",
+    "laptele"
+   ],
+   "Jumările se fac din slănină."
+  ],
+  [
+   "Ce culoare are harta țării în lecție?",
+   "colorată pe regiuni",
+   [
+    "doar neagră",
+    "doar albă",
+    "invizibilă"
+   ],
+   "Fiecare regiune are culoarea ei."
+  ],
+  [
+   "Ce legumă de toamnă pune bunica în plăcintă?",
+   "dovleacul",
+   [
+    "castravetele",
+    "salata verde",
+    "ridichea"
+   ],
+   "Plăcinta cu dovleac."
+  ],
+  [
+   "Peștele se poate face la grătar.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "În Dobrogea se face pește la grătar."
+  ],
+  [
+   "Tocănița are sos gros.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Tocănița are carne, legume și sos gros."
+  ],
+  [
+   "Ce se folosește la saramură, în afară de pește?",
+   "usturoi și apă sărată",
+   [
+    "ciocolată",
+    "zahăr",
+    "lapte"
+   ],
+   "Saramura are apă sărată și usturoi."
+  ],
+  [
+   "Ce brânză se pune în poale-n brâu?",
+   "brânză dulce",
+   [
+    "cașcaval afumat",
+    "brânză topită",
+    "parmezan"
+   ],
+   "Brânză dulce de vaci."
+  ],
+  [
+   "În ce regiune se fac plăcinte din foi subțiri?",
+   "Dobrogea",
+   [
+    "Transilvania",
+    "munții înalți",
+    "nicăieri"
+   ],
+   "Plăcintele din foi subțiri sunt specifice Dobrogei."
+  ],
+  [
+   "Ce mâncare caldă cu sos se face la munte?",
+   "tocănița",
+   [
+    "înghețata",
+    "salata de fructe",
+    "sucul"
+   ],
+   "Tocănița e caldă și hrănitoare."
+  ],
+  [
+   "Mâncarea regiunilor e diferită, dar...",
+   "toată e românească",
+   [
+    "toată e din altă țară",
+    "toată e la fel",
+    "nu e bună"
+   ],
+   "Toate fac parte din bucătăria românească."
+  ],
+  [
+   "Ce regiune se află în nord-estul țării?",
+   "Moldova",
+   [
+    "Dobrogea",
+    "Transilvania",
+    "Delta"
+   ],
+   "Moldova e în nord-est."
+  ],
+  [
+   "Ce putem găti cu bunica, după lecție?",
+   "o plăcintă",
+   [
+    "o mâncare picantă cu foc mare, singuri",
+    "o tocăniță pe foc, singuri",
+    "nimic"
+   ],
+   "Gătim cu bunica, ea are grijă de foc."
+  ],
+  [
+   "Ce mâncare e din apa Dunării?",
+   "peștele",
+   [
+    "jumările",
+    "brânza",
+    "merele"
+   ],
+   "Peștele trăiește în Dunăre."
+  ],
+  [
+   "Ce mâncare e foarte grasă?",
+   "jumările",
+   [
+    "salata de legume",
+    "peștele la grătar",
+    "merele"
+   ],
+   "Jumările sunt grase."
+  ],
+  [
+   "Ce mâncare e specifică Dobrogei?",
+   "peștele",
+   [
+    "jumările de slănină",
+    "tocănița de munte",
+    "poale-n brâu cu brânză"
+   ],
+   "Peștele e specific Dobrogei."
+  ],
+  [
+   "Ce legumă e în plăcinta bunicii?",
+   "dovleacul",
+   [
+    "ceapa roșie",
+    "cartoful",
+    "varza murată"
+   ],
+   "Plăcinta bunicii e cu dovleac."
+  ],
+  [
+   "Ce regiune are Delta Dunării?",
+   "Dobrogea",
+   [
+    "Transilvania, în munți",
+    "Moldova, în nord-est",
+    "nicio regiune din țară"
+   ],
+   "Delta e în Dobrogea."
+  ],
+  [
+   "Ce fel de mâncare e poale-n brâu?",
+   "o plăcintă",
+   [
+    "o ciorbă de pește cu legume",
+    "o tocăniță cu sos gros",
+    "o băutură rece de vară"
+   ],
+   "Poale-n brâu e o plăcintă."
+  ],
+  [
+   "Ce mâncare se face pe grătar în Dobrogea?",
+   "peștele",
+   [
+    "brânza dulce de vaci",
+    "plăcinta cu dovleac",
+    "dovleacul copt cu zahăr"
+   ],
+   "Pește la grătar."
+  ]
+ ],
+ "normal": [
+  [
+   "Unde se află cele trei regiuni din lecție?",
+   "Transilvania la mijloc, Moldova în nord-est, Dobrogea între Dunăre și mare",
+   [
+    "toate trei sunt la malul Mării Negre, una lângă alta, pe plajă",
+    "toate trei sunt sus, în munții Carpați, acolo unde e zăpadă mereu",
+    "toate trei sunt în afara țării noastre, în alte țări din Europa"
+   ],
+   "Fiecare are locul ei pe hartă."
+  ],
+  [
+   "Ce forme de relief are regiunea tocănițelor?",
+   "munți și dealuri",
+   [
+    "doar câmpie și mare",
+    "numai deltă și stuf",
+    "doar deșert"
+   ],
+   "Transilvania are munți și dealuri."
+  ],
+  [
+   "De ce în Transilvania se fac tocănițe?",
+   "sunt mâncăruri calde și hrănitoare, potrivite la munte",
+   [
+    "pentru că acolo e mereu foarte cald, ca la plajă vara",
+    "pentru că acolo nu există deloc carne sau legume",
+    "pentru că acolo e marea și se prind mulți pești"
+   ],
+   "Mâncarea caldă e bună la munte."
+  ],
+  [
+   "Ce conține o tocăniță?",
+   "carne și legume, cu sos gros",
+   [
+    "doar fructe uscate și zahăr tos",
+    "doar lapte, făină și puțină miere",
+    "doar apă rece de la izvorul de munte"
+   ],
+   "Tocănița are carne și legume."
+  ],
+  [
+   "De ce mâncăm jumări rar?",
+   "sunt foarte grase",
+   [
+    "sunt prea sănătoase",
+    "sunt prea scumpe",
+    "sunt reci"
+   ],
+   "Mâncările grase le mâncăm rar."
+  ],
+  [
+   "Ce sunt jumările?",
+   "bucăți de slănină prăjite crocant",
+   [
+    "bucăți de pâine cu gem",
+    "fructe uscate",
+    "pește fiert"
+   ],
+   "Jumările sunt crocante și grase."
+  ],
+  [
+   "Pentru ce e renumită Moldova?",
+   "pentru plăcinte",
+   [
+    "pentru pește de mare",
+    "pentru munți înalți",
+    "pentru deșert"
+   ],
+   "Moldova are plăcinte."
+  ],
+  [
+   "Cum se face poale-n brâu?",
+   "aluat cu brânză dulce, cu colțurile împăturite spre mijloc",
+   [
+    "aluat cu pește sărat, rulat ca un sul lung",
+    "brânză dulce, fără niciun fel de aluat, coaptă în tavă",
+    "aluat prăjit în ulei, umplut cu jumări crocante"
+   ],
+   "Colțurile spre mijloc."
+  ],
+  [
+   "De ce se numește plăcinta „poale-n brâu”?",
+   "colțurile se ridică spre mijloc, ca poalele fustei prinse în brâu",
+   [
+    "pentru că e lungă și subțire ca un brâu de lână",
+    "pentru că se mănâncă în picioare, cu mâna la brâu",
+    "pentru că e făcută din haine vechi și pânză"
+   ],
+   "Explicația din lecție."
+  ],
+  [
+   "Între ce ape se află Dobrogea?",
+   "între Dunăre și Marea Neagră",
+   [
+    "în mijlocul Carpaților",
+    "în nordul Moldovei",
+    "lângă Transilvania, la munte"
+   ],
+   "Dobrogea are apă multă."
+  ],
+  [
+   "De ce în Dobrogea se mănâncă mult pește?",
+   "e lângă Dunăre, Deltă și mare",
+   [
+    "pentru că nu au alte animale",
+    "pentru că peștele crește în copaci",
+    "pentru că e la munte"
+   ],
+   "Peștele trăiește aproape."
+  ],
+  [
+   "În ce feluri se gătește peștele în Dobrogea?",
+   "ciorbă, grătar și saramură",
+   [
+    "doar crud",
+    "doar în prăjituri",
+    "doar înghețat"
+   ],
+   "Trei feluri din lecție."
+  ],
+  [
+   "Ce influențe are bucătăria Dobrogei?",
+   "balcanice",
+   [
+    "de la Polul Nord",
+    "din deșert",
+    "nu are influențe"
+   ],
+   "Influențe balcanice."
+  ],
+  [
+   "Ce plăcinte balcanice se fac în Dobrogea?",
+   "din foi subțiri, cu brânză sau carne",
+   [
+    "din aluat gros de pâine, umplut cu jumări",
+    "din cozonac cu nucă și cacao, rulat",
+    "din dovleac crud, fără aluat și fără brânză"
+   ],
+   "Plăcinte din foi subțiri."
+  ],
+  [
+   "De ce fiecare regiune are mâncarea ei?",
+   "oamenii gătesc din ce crește și trăiește aproape",
+   [
+    "pentru că așa a hotărât cineva",
+    "pentru că nu au voie să mănânce altceva",
+    "pentru că au gusturi ciudate"
+   ],
+   "Gătim din ce avem aproape."
+  ],
+  [
+   "Ce mâncare e la munte, unde sunt multe animale la pășune?",
+   "mâncăruri cu carne și brânză",
+   [
+    "mâncăruri cu pește de mare și fructe de mare",
+    "doar fructe exotice aduse cu avionul",
+    "doar alge de mare și scoici"
+   ],
+   "La munte se gătește cu ce dau animalele."
+  ],
+  [
+   "Ce mâncare e lângă apă?",
+   "peștele",
+   [
+    "jumările",
+    "tocănița de munte",
+    "poale-n brâu"
+   ],
+   "Lângă apă e pește."
+  ],
+  [
+   "Ce regiune e asociată cu jumările și tocănițele?",
+   "Transilvania",
+   [
+    "Dobrogea",
+    "Delta",
+    "malul mării"
+   ],
+   "Transilvania."
+  ],
+  [
+   "Ce regiune e asociată cu saramura?",
+   "Dobrogea",
+   [
+    "Transilvania",
+    "Moldova",
+    "munții"
+   ],
+   "Saramura de pește e în Dobrogea."
+  ],
+  [
+   "Ce regiune e asociată cu poale-n brâu?",
+   "Moldova",
+   [
+    "Dobrogea",
+    "Transilvania",
+    "Delta"
+   ],
+   "Moldova."
+  ],
+  [
+   "Ce face bunica, în lecție?",
+   "o plăcintă cu dovleac",
+   [
+    "o ciorbă de pește",
+    "jumări",
+    "saramură"
+   ],
+   "Plăcinta cu dovleac."
+  ],
+  [
+   "Ce înseamnă că o mâncare e „specifică” unei regiuni?",
+   "se face mai ales acolo, de mult timp",
+   [
+    "se face doar în magazin",
+    "se face în toată lumea la fel",
+    "nu se mai face"
+   ],
+   "Specific = tipic acelui loc."
+  ],
+  [
+   "Ce mâncare e potrivită pentru o zi rece la munte?",
+   "o tocăniță caldă",
+   [
+    "o înghețată",
+    "o salată rece",
+    "un suc cu gheață"
+   ],
+   "Mâncarea caldă ne încălzește."
+  ],
+  [
+   "Ce fel de pește se face cu usturoi și apă sărată?",
+   "saramura",
+   [
+    "ciorba de burtă",
+    "peștele pane",
+    "sushi"
+   ],
+   "Saramura."
+  ],
+  [
+   "Ce ciorbă e specifică Dobrogei?",
+   "ciorba de pește",
+   [
+    "ciorba de burtă",
+    "supa de pui cu tăiței",
+    "ciorba de fasole cu afumătură"
+   ],
+   "Ciorba de pește."
+  ],
+  [
+   "Ce brânză se folosește la plăcintele dulci din Moldova?",
+   "brânza dulce de vaci",
+   [
+    "cașcavalul afumat",
+    "brânza topită",
+    "brânza albastră"
+   ],
+   "Brânza dulce."
+  ],
+  [
+   "Ce se folosește la plăcintele din Dobrogea, în afară de brânză?",
+   "carne",
+   [
+    "ciocolată",
+    "gem",
+    "înghețată"
+   ],
+   "Brânză sau carne."
+  ],
+  [
+   "Ce diferență e între plăcintele din Moldova și cele din Dobrogea?",
+   "cele din Dobrogea au foi subțiri, balcanice",
+   [
+    "cele din Moldova se fac numai cu pește din Deltă",
+    "nu e nicio diferență, sunt exact la fel peste tot",
+    "cele din Dobrogea sunt înghețate și se mănâncă vara"
+   ],
+   "Foile subțiri sunt balcanice."
+  ],
+  [
+   "Ce aliment se prăjește crocant pentru jumări?",
+   "slănina de porc",
+   [
+    "carnea de pește",
+    "brânza dulce",
+    "dovleacul"
+   ],
+   "Slănina."
+  ],
+  [
+   "Ce produs de toamnă folosește bunica?",
+   "dovleacul",
+   [
+    "căpșunile",
+    "cireșele",
+    "pepenele"
+   ],
+   "Dovleacul se coace toamna."
+  ],
+  [
+   "Care mâncare e grasă și se mănâncă rar?",
+   "jumările",
+   [
+    "peștele la grătar",
+    "tocănița cu legume",
+    "plăcinta cu dovleac"
+   ],
+   "Jumările sunt foarte grase."
+  ],
+  [
+   "Ce regiune e în nord-est?",
+   "Moldova",
+   [
+    "Dobrogea",
+    "Transilvania",
+    "Banatul de pe hartă"
+   ],
+   "Moldova e în nord-est."
+  ],
+  [
+   "Ce regiune e la mijloc?",
+   "Transilvania",
+   [
+    "Dobrogea",
+    "Moldova",
+    "Delta"
+   ],
+   "Transilvania e la mijloc."
+  ],
+  [
+   "Ce regiune e între Dunăre și mare?",
+   "Dobrogea",
+   [
+    "Moldova",
+    "Transilvania",
+    "munții"
+   ],
+   "Dobrogea."
+  ],
+  [
+   "De ce peștele e sănătos?",
+   "are proteine și grăsimi bune",
+   [
+    "are foarte mult zahăr și ne dă energie rapidă",
+    "are cofeină și ne ține treji la ore",
+    "nu are nimic bun, e doar apă și oase"
+   ],
+   "Peștele e hrănitor."
+  ],
+  [
+   "Ce faci dacă vrei să găsești Dobrogea pe hartă?",
+   "caut marea și Dunărea",
+   [
+    "caut munții cei mai înalți",
+    "caut mijlocul hărții",
+    "caut nordul"
+   ],
+   "Dobrogea e lângă mare."
+  ],
+  [
+   "Ce faci dacă vrei să găsești Transilvania pe hartă?",
+   "caut mijlocul, înconjurat de munți",
+   [
+    "caut malul mării și plaja cu nisip",
+    "caut Delta Dunării cu multe canale",
+    "caut colțul din nord-est al hărții"
+   ],
+   "Transilvania e la mijloc."
+  ],
+  [
+   "Ce mâncare din lecție are aluat?",
+   "plăcinta",
+   [
+    "saramura",
+    "jumările",
+    "tocănița"
+   ],
+   "Plăcinta are aluat."
+  ],
+  [
+   "Ce mâncare din lecție are sos gros?",
+   "tocănița",
+   [
+    "saramura",
+    "poale-n brâu",
+    "plăcinta cu dovleac"
+   ],
+   "Tocănița are sos gros."
+  ],
+  [
+   "Ce mâncare din lecție e crocantă?",
+   "jumările",
+   [
+    "tocănița",
+    "ciorba de pește",
+    "saramura"
+   ],
+   "Jumările sunt crocante."
+  ],
+  [
+   "Ce mâncare din lecție e dulce?",
+   "poale-n brâu",
+   [
+    "saramura",
+    "jumările",
+    "ciorba de pește"
+   ],
+   "Poale-n brâu are brânză dulce."
+  ],
+  [
+   "De ce e bine să cunoaștem bucătăria regiunilor?",
+   "ca să știm tradițiile și să gustăm mâncăruri variate",
+   [
+    "ca să mâncăm doar jumări, în fiecare zi a săptămânii",
+    "ca să nu mai gătim niciodată acasă cu familia",
+    "nu e bine, toată mâncarea e oricum la fel peste tot"
+   ],
+   "Tradițiile și varietatea."
+  ],
+  [
+   "Ce înseamnă „tradiție culinară”?",
+   "un fel de a găti păstrat de mult timp",
+   [
+    "o mâncare nouă, cumpărată ieri din magazin",
+    "o regulă de la școală despre pauza mare",
+    "un joc de societate jucat în familie"
+   ],
+   "Tradiția se transmite."
+  ],
+  [
+   "Ce poți învăța de la bunici despre mâncare?",
+   "rețete vechi din regiunea lor",
+   [
+    "doar jocuri pe telefon",
+    "nimic",
+    "doar să cumpărăm de la magazin"
+   ],
+   "Bunicii știu rețete vechi."
+  ],
+  [
+   "Ce înseamnă „regiune”?",
+   "o parte mare a țării",
+   [
+    "o cameră din casă",
+    "un oraș mic",
+    "o stradă"
+   ],
+   "Regiunea e o zonă a țării."
+  ],
+  [
+   "Ce mâncare din Dobrogea e și ciorbă, și se face din ce trăiește în apă?",
+   "ciorba de pește",
+   [
+    "ciorba de fasole",
+    "supa de pui",
+    "borșul de legume"
+   ],
+   "Ciorba de pește."
+  ],
+  [
+   "Ce plăcintă din lecție se face cu o legumă portocalie?",
+   "plăcinta cu dovleac",
+   [
+    "poale-n brâu",
+    "plăcinta cu carne",
+    "plăcinta cu brânză"
+   ],
+   "Dovleacul e portocaliu."
+  ],
+  [
+   "Ce mâncare ar alege un pescar din Deltă la prânz?",
+   "o ciorbă de pește",
+   [
+    "o tocăniță de munte",
+    "jumări",
+    "poale-n brâu"
+   ],
+   "Pescarul mănâncă pește."
+  ],
+  [
+   "Ce mâncare e specifică Moldovei?",
+   "plăcinta",
+   [
+    "peștele la saramură din Deltă",
+    "jumările de munte",
+    "tocănița cu sos gros"
+   ],
+   "Moldova e renumită pentru plăcinte."
+  ],
+  [
+   "Ce regiune are plăcinte din foi subțiri?",
+   "Dobrogea",
+   [
+    "Transilvania, la munte",
+    "Moldova, cu poale-n brâu",
+    "nicio regiune a țării"
+   ],
+   "Plăcintele balcanice sunt în Dobrogea."
+  ],
+  [
+   "Ce mâncare se face din slănină?",
+   "jumările",
+   [
+    "saramura de pește",
+    "poale-n brâu cu brânză",
+    "ciorba de pește din Deltă"
+   ],
+   "Jumările se fac din slănină prăjită."
+  ],
+  [
+   "Ce gust are poale-n brâu?",
+   "dulce",
+   [
+    "sărat și picant, ca saramura",
+    "acru, ca borșul",
+    "amar, ca o pastilă"
+   ],
+   "Are brânză dulce."
+  ],
+  [
+   "Ce culoare are dovleacul din plăcinta bunicii?",
+   "portocalie",
+   [
+    "albastră ca marea",
+    "verde ca iarba",
+    "mov ca prunele"
+   ],
+   "Dovleacul e portocaliu."
+  ],
+  [
+   "Unde trăiesc peștii din Dobrogea?",
+   "în Dunăre și în mare",
+   [
+    "pe munții din Transilvania",
+    "în pădurile din Moldova",
+    "în câmpurile de grâu"
+   ],
+   "Peștii trăiesc în apă."
+  ],
+  [
+   "Cum e tocănița, caldă sau rece?",
+   "caldă",
+   [
+    "rece, ca înghețata de vară",
+    "înghețată, ca un țurțure",
+    "ca un suc cu gheață"
+   ],
+   "Tocănița e o mâncare caldă."
+  ]
+ ],
+ "greu": [
+  [
+   "Andrei merge în vacanță la munte, în Transilvania. Ce mâncare tradițională poate gusta?",
+   "o tocăniță cu carne și legume",
+   [
+    "saramură de pește din Deltă",
+    "plăcinte din foi subțiri, balcanice",
+    "doar înghețată"
+   ],
+   "Tocănița e specifică Transilvaniei."
+  ],
+  [
+   "Elena merge la mare, în Dobrogea. Ce mâncare tradițională poate gusta?",
+   "ciorbă de pește sau pește la grătar",
+   [
+    "jumări crocante de la munte, din Transilvania",
+    "poale-n brâu cu brânză dulce, din Moldova",
+    "tocăniță grasă de munte, cu sos foarte gros"
+   ],
+   "Peștele e specific Dobrogei."
+  ],
+  [
+   "Ioana merge la bunici, în Moldova. Ce plăcintă poate primi?",
+   "poale-n brâu cu brânză dulce",
+   [
+    "plăcintă cu pește sărat",
+    "saramură",
+    "jumări"
+   ],
+   "Moldova are poale-n brâu."
+  ],
+  [
+   "Care pereche regiune – mâncare e corectă?",
+   "Dobrogea – saramură",
+   [
+    "Moldova – jumări de la mare",
+    "Transilvania – pește din Deltă",
+    "Dobrogea – poale-n brâu"
+   ],
+   "Saramura e în Dobrogea."
+  ],
+  [
+   "Care pereche regiune – mâncare e greșită?",
+   "Transilvania – saramură din Deltă",
+   [
+    "Moldova – plăcinte",
+    "Dobrogea – pește",
+    "Transilvania – tocănițe"
+   ],
+   "Saramura e în Dobrogea."
+  ],
+  [
+   "De ce în Dobrogea se gătește mult pește, iar în Transilvania mai multă carne?",
+   "oamenii gătesc din ce trăiește aproape: pești lângă apă, animale la munte",
+   [
+    "pentru că în Dobrogea e interzisă carnea de orice fel, prin lege",
+    "pentru că la munte oamenii nu mănâncă deloc, doar beau apă",
+    "pentru că așa s-a întâmplat, fără niciun motiv anume"
+   ],
+   "Gătim din ce avem aproape."
+  ],
+  [
+   "Ce greșeală face cine mănâncă jumări în fiecare zi?",
+   "mănâncă prea multă grăsime",
+   [
+    "nu face nicio greșeală",
+    "mănâncă prea puține grăsimi",
+    "mănâncă prea mult pește"
+   ],
+   "Jumările se mănâncă rar."
+  ],
+  [
+   "Ce explică numele „poale-n brâu”?",
+   "colțurile plăcintei se ridică spre mijloc, ca poalele prinse în brâu",
+   [
+    "plăcinta se coace înfășurată într-un brâu de lână",
+    "plăcinta e lungă și subțire, cât un brâu întreg",
+    "plăcinta se poartă la brâu, ca o curea, la sărbători"
+   ],
+   "Explicația din lecție."
+  ],
+  [
+   "Ce au în comun plăcintele din Moldova și cele din Dobrogea?",
+   "au aluat și umplutură, de exemplu brânză",
+   [
+    "sunt toate făcute numai cu pește din Deltă",
+    "sunt toate umplute cu jumări crocante",
+    "nu au nimic în comun, nici măcar aluatul"
+   ],
+   "Amândouă sunt plăcinte cu brânză."
+  ],
+  [
+   "Ce le diferențiază?",
+   "cele din Dobrogea au foi subțiri, de influență balcanică",
+   [
+    "cele din Moldova sunt cu pește, iar cele din Dobrogea cu jumări",
+    "cele din Dobrogea au jumări, iar cele din Moldova au ciocolată",
+    "nimic nu le diferențiază, sunt identice"
+   ],
+   "Foile subțiri balcanice."
+  ],
+  [
+   "Ce înseamnă „influențe balcanice”?",
+   "obiceiuri de gătit venite de la popoarele din sud, din Balcani",
+   [
+    "rețete venite de la Polul Nord, cu pește înghețat",
+    "mâncare inventată ieri de un bucătar",
+    "rețete luate din desene animate"
+   ],
+   "Balcanii sunt la sud de noi."
+  ],
+  [
+   "De ce o tocăniță e bună iarna, la munte?",
+   "e caldă și hrănitoare",
+   [
+    "e rece și ușoară",
+    "e foarte dulce",
+    "e lichidă ca apa"
+   ],
+   "Mâncarea caldă ne încălzește."
+  ],
+  [
+   "Ce fel de pește NU e din lecție?",
+   "sushi cu orez",
+   [
+    "ciorba de pește",
+    "peștele la grătar",
+    "saramura"
+   ],
+   "Lecția numește ciorbă, grătar, saramură."
+  ],
+  [
+   "Ce regiune ar avea cele mai multe rețete cu pește?",
+   "Dobrogea, cu Delta și marea",
+   [
+    "Transilvania, la munte",
+    "Moldova, în nord-est",
+    "nicio regiune"
+   ],
+   "Peștele e lângă apă."
+  ],
+  [
+   "Câte regiuni prezintă Labo în lecție?",
+   "3",
+   [
+    "2",
+    "5",
+    "1"
+   ],
+   "Transilvania, Moldova, Dobrogea."
+  ],
+  [
+   "Câte feluri de pește din Dobrogea numește lecția?",
+   "3: ciorbă, grătar, saramură",
+   [
+    "1: doar prăjit",
+    "5: toate crude",
+    "2: doar afumat și sărat"
+   ],
+   "Trei feluri."
+  ],
+  [
+   "Bunica face 2 tăvi de plăcintă cu dovleac, fiecare cu 8 bucăți. Câte bucăți sunt?",
+   "16",
+   [
+    "10",
+    "8",
+    "18"
+   ],
+   "2 × 8 = 16."
+  ],
+  [
+   "Ai 12 plăcinte poale-n brâu și le împarți la 4 copii. Câte primește fiecare?",
+   "3",
+   [
+    "4",
+    "8",
+    "16"
+   ],
+   "12 : 4 = 3."
+  ],
+  [
+   "Un pescar a prins 9 pești și a gătit 5 la grătar. Câți i-au rămas?",
+   "4",
+   [
+    "14",
+    "5",
+    "3"
+   ],
+   "9 − 5 = 4."
+  ],
+  [
+   "Ce mâncare ar fi cea mai sănătoasă pentru o cină de familie?",
+   "pește la grătar cu legume",
+   [
+    "jumări cu pâine și slănină",
+    "o tavă de plăcinte cu brânză",
+    "doar dulciuri și prăjituri"
+   ],
+   "Peștele cu legume e ușor și hrănitor."
+  ],
+  [
+   "De ce bucătăria regiunilor face parte din tradițiile noastre?",
+   "rețetele se transmit de la bunici la părinți și copii",
+   [
+    "rețetele sunt inventate la televizor, în fiecare an altele",
+    "rețetele se găsesc doar în cărți străine, de departe",
+    "nu fac parte, sunt doar mâncăruri noi din magazin"
+   ],
+   "Tradiția se moștenește."
+  ],
+  [
+   "Ce regiune ai căuta pe hartă dacă vrei plăcintă cu brânză dulce, cu colțuri împăturite?",
+   "Moldova, în nord-est",
+   [
+    "Dobrogea, la mare",
+    "Transilvania, la mijloc",
+    "în afara țării"
+   ],
+   "Poale-n brâu."
+  ],
+  [
+   "Ce ar putea găti bunicii care locuiesc lângă Dunăre?",
+   "pește",
+   [
+    "jumări de munte",
+    "doar fructe exotice",
+    "nimic"
+   ],
+   "Lângă apă gătesc pește."
+  ],
+  [
+   "Ce mâncare din lecție e mai potrivită pentru o zi foarte caldă de vară, la mare?",
+   "pește la grătar",
+   [
+    "o tocăniță grea",
+    "jumări",
+    "o porție mare de slănină"
+   ],
+   "Peștele la grătar e ușor."
+  ],
+  [
+   "Ce aliment de toamnă e folosit și la plăcinte dulci?",
+   "dovleacul",
+   [
+    "ceapa",
+    "usturoiul",
+    "ardeiul iute"
+   ],
+   "Plăcinta cu dovleac."
+  ],
+  [
+   "Ce mâncare e grasă, dar tradițională, și o gustăm cu măsură?",
+   "jumările",
+   [
+    "salata de legume",
+    "peștele la grătar",
+    "merele"
+   ],
+   "Tradițională, dar rar."
+  ],
+  [
+   "De ce Labo spune să mâncăm jumări rar, chiar dacă sunt tradiționale?",
+   "sunt foarte grase și prea multe nu ne fac bine",
+   [
+    "sunt interzise de lege în toată țara",
+    "nu au niciun gust și nu plac nimănui",
+    "sunt prea sănătoase și ne fac prea puternici"
+   ],
+   "Tradiție, dar cu măsură."
+  ],
+  [
+   "Ce fel de aluat au plăcintele balcanice din Dobrogea?",
+   "foi subțiri",
+   [
+    "aluat gros de pâine",
+    "aluat de clătite",
+    "nu au aluat"
+   ],
+   "Foi subțiri."
+  ],
+  [
+   "Ce pot spune despre bucătăria românească, după lecție?",
+   "e variată, fiecare regiune are mâncărurile ei",
+   [
+    "e la fel peste tot, în toate regiunile",
+    "are doar pește, în toate mâncărurile",
+    "are doar dulciuri și prăjituri"
+   ],
+   "Varietatea regiunilor."
+  ],
+  [
+   "Ce mâncare ai alege ca să compari Moldova și Dobrogea?",
+   "plăcintele, pentru că sunt în ambele regiuni",
+   [
+    "jumările crocante de slănină",
+    "tocănița cu sos gros de la munte",
+    "nimic, nu au nicio mâncare asemănătoare"
+   ],
+   "Plăcintele sunt în ambele."
+  ],
+  [
+   "Ce regiune NU e lângă mare?",
+   "Transilvania",
+   [
+    "Dobrogea",
+    "niciuna",
+    "toate sunt lângă mare"
+   ],
+   "Transilvania e la mijloc."
+  ],
+  [
+   "Ce mâncare are în compoziție slănină?",
+   "jumările",
+   [
+    "saramura",
+    "poale-n brâu",
+    "plăcinta cu dovleac"
+   ],
+   "Jumările sunt din slănină."
+  ],
+  [
+   "Ce mâncare are în compoziție brânză dulce?",
+   "poale-n brâu",
+   [
+    "saramura",
+    "jumările",
+    "ciorba de pește"
+   ],
+   "Poale-n brâu."
+  ],
+  [
+   "Ce mâncare are în compoziție usturoi și apă sărată?",
+   "saramura",
+   [
+    "poale-n brâu",
+    "plăcinta cu dovleac",
+    "jumările"
+   ],
+   "Saramura."
+  ],
+  [
+   "Ce mâncare are în compoziție carne, legume și sos gros?",
+   "tocănița",
+   [
+    "saramura",
+    "poale-n brâu",
+    "plăcinta cu dovleac"
+   ],
+   "Tocănița."
+  ],
+  [
+   "Ce regiune are atât munți, cât și dealuri, după lecție?",
+   "Transilvania",
+   [
+    "Dobrogea, cu Delta și marea",
+    "Delta Dunării, cu stuf și canale",
+    "malul Mării Negre, cu plaje"
+   ],
+   "Transilvania are munți și dealuri."
+  ],
+  [
+   "Cum ai explica unui coleg ce e Delta Dunării?",
+   "locul unde Dunărea se varsă în mare, cu multe ape și pești",
+   [
+    "un munte foarte înalt, cu zăpadă tot anul",
+    "un oraș mare, cu blocuri și magazine",
+    "o pădure fără apă, uscată și fără pești"
+   ],
+   "Delta e în Dobrogea."
+  ],
+  [
+   "Ce copil a înțeles lecția?",
+   "Dan: „În Dobrogea se mănâncă pește, că e lângă apă.”",
+   [
+    "Ion: „Jumările se mănâncă zilnic, la toate mesele.”",
+    "Mihai: „Poale-n brâu se face cu pește din Deltă.”",
+    "Radu: „Transilvania e la mare, lângă Dunăre.”"
+   ],
+   "Dan are dreptate."
+  ],
+  [
+   "Ce copil a greșit?",
+   "Radu: „Tocănița e specifică Dobrogei.”",
+   [
+    "Ana: „Plăcintele sunt specifice Moldovei.”",
+    "Elena: „Saramura e din pește.”",
+    "Ioana: „Transilvania are munți.”"
+   ],
+   "Tocănița e specifică Transilvaniei."
+  ],
+  [
+   "Ce mâncare ai pregăti cu bunica, în siguranță, după lecție?",
+   "o plăcintă, cu bunica la cuptor",
+   [
+    "jumări prăjite singur",
+    "pește la grătar, singur",
+    "saramură pe foc, singur"
+   ],
+   "Gătim cu un adult."
+  ],
+  [
+   "Ce înseamnă „mâncare locală”?",
+   "mâncare făcută din ce crește aproape",
+   [
+    "mâncare adusă de foarte departe, cu avionul",
+    "mâncare din conserve vechi, de la magazin",
+    "mâncare văzută în reclame la televizor"
+   ],
+   "Local = aproape."
+  ],
+  [
+   "Ce regiune are cele mai multe plăcinte, după lecție?",
+   "Moldova",
+   [
+    "Transilvania",
+    "Delta",
+    "munții"
+   ],
+   "Moldova e renumită pentru plăcinte."
+  ],
+  [
+   "De ce peștele la grătar e mai sănătos decât jumările?",
+   "are mai puțină grăsime rea și multe proteine",
+   [
+    "are mai mult zahăr și ne dă energie",
+    "are cofeină și ne ține treji",
+    "nu e mai sănătos, sunt exact la fel"
+   ],
+   "Peștele e o alegere bună."
+  ],
+  [
+   "Dacă ai face un meniu cu mâncare din toate cele trei regiuni, ce ai pune?",
+   "tocăniță, poale-n brâu și ciorbă de pește",
+   [
+    "doar jumări de la munte, la toate mesele",
+    "doar pește din Deltă, de trei ori pe zi",
+    "doar dulciuri și plăcinte cu ciocolată"
+   ],
+   "Câte o mâncare din fiecare regiune."
+  ],
+  [
+   "Ce aliment de bază e specific Deltei?",
+   "peștele",
+   [
+    "slănina",
+    "brânza dulce",
+    "dovleacul"
+   ],
+   "Peștele."
+  ],
+  [
+   "Câte colțuri are o bucată pătrată de aluat pentru poale-n brâu?",
+   "4",
+   [
+    "3",
+    "5",
+    "6"
+   ],
+   "Pătratul are 4 colțuri, îndoite spre mijloc."
+  ],
+  [
+   "Ce mâncare caldă ai găti într-o seară de iarnă, la munte?",
+   "o tocăniță",
+   [
+    "o salată rece de castraveți",
+    "o înghețată cu fructe",
+    "un suc cu gheață"
+   ],
+   "Tocănița e caldă."
+  ],
+  [
+   "Ce regiune e cea mai apropiată de Marea Neagră?",
+   "Dobrogea",
+   [
+    "Transilvania, la mijloc",
+    "Moldova, în nord-est",
+    "munții Carpați"
+   ],
+   "Dobrogea e la mare."
+  ],
+  [
+   "Ce mâncare ai cere la un restaurant din Deltă?",
+   "ciorbă de pește",
+   [
+    "jumări de la munte",
+    "tocăniță de munte",
+    "poale-n brâu"
+   ],
+   "În Deltă se mănâncă pește."
+  ],
+  [
+   "Ce aliment e comun pentru poale-n brâu și plăcintele din Dobrogea?",
+   "brânza",
+   [
+    "peștele din Deltă",
+    "slănina prăjită",
+    "dovleacul copt"
+   ],
+   "Ambele pot avea brânză."
+  ],
+  [
+   "Ce mâncare grasă din lecție e din Transilvania?",
+   "jumările",
+   [
+    "saramura de pește",
+    "poale-n brâu",
+    "plăcinta cu dovleac"
+   ],
+   "Jumările sunt grase."
+  ],
+  [
+   "Ce regiune NU e pe malul Dunării, după lecție?",
+   "Transilvania",
+   [
+    "Dobrogea",
+    "Delta Dunării",
+    "niciuna, toate sunt pe Dunăre"
+   ],
+   "Transilvania e la mijloc, între munți."
+  ],
+  [
+   "Bunica a copt 10 plăcinte și a dat 4 vecinilor. Câte au rămas?",
+   "6",
+   [
+    "14",
+    "4",
+    "5"
+   ],
+   "10 − 4 = 6."
+  ],
+  [
+   "Ce mâncare din lecție se gătește cu sos?",
+   "tocănița",
+   [
+    "jumările crocante",
+    "peștele la grătar",
+    "poale-n brâu"
+   ],
+   "Tocănița are sos gros."
+  ],
+  [
+   "Ce fel de mâncare e saramura?",
+   "un fel de pește",
+   [
+    "o plăcintă dulce",
+    "un desert cu dovleac",
+    "o băutură"
+   ],
+   "Saramura e pește cu apă sărată și usturoi."
+  ]
+ ]
+}

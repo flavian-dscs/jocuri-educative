@@ -1,0 +1,1667 @@
+{
+ "id": "2-educatie-nutritionala-micul-bucatar",
+ "titlu": "Micul bucătar: echipament, curățenie și sortarea deșeurilor",
+ "clasa": 2,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Ce facem întâi, înainte să gătim?",
+   "ne spălăm pe mâini",
+   [
+    "ne jucăm cu mingea prin bucătărie",
+    "ne uităm la televizor",
+    "mâncăm o bomboană"
+   ],
+   "Întâi ne spălăm pe mâini cu apă și săpun.",
+   "🧼"
+  ],
+  [
+   "Cu ce ne spălăm pe mâini?",
+   "cu apă și săpun",
+   [
+    "doar cu apă rece, fără săpun",
+    "cu suc de mere",
+    "cu ulei de gătit"
+   ],
+   "Ne spălăm cu apă și săpun."
+  ],
+  [
+   "Ce frecăm bine când ne spălăm pe mâini?",
+   "și între degete, și sub unghii",
+   [
+    "doar vârful nasului",
+    "doar coatele",
+    "doar ceasul"
+   ],
+   "Frecăm și între degete, și sub unghii."
+  ],
+  [
+   "Ce facem cu părul lung când gătim?",
+   "îl prindem",
+   [
+    "îl lăsăm liber, să cadă pe față",
+    "îl udăm cu apă",
+    "îl tăiem"
+   ],
+   "Părul lung îl prindem cu o clamă sau un elastic."
+  ],
+  [
+   "Ce ne apără hainele când gătim?",
+   "șorțul",
+   [
+    "pălăria de soare",
+    "fularul de iarnă",
+    "mănușile de schi"
+   ],
+   "Șorțul ne apără hainele.",
+   "🧑‍🍳"
+  ],
+  [
+   "Ce punem pe cap când gătim?",
+   "o bonetă",
+   [
+    "o cască de bicicletă",
+    "o coroană",
+    "o șapcă de baseball"
+   ],
+   "Purtăm o bonetă pe cap."
+  ],
+  [
+   "De ce purtăm bonetă când gătim?",
+   "ca să nu cadă păr în mâncare",
+   [
+    "ca să ne fie cald la urechi",
+    "ca să nu auzim zgomotul",
+    "ca să arătăm frumos în poze"
+   ],
+   "Boneta ține părul departe de mâncare."
+  ],
+  [
+   "Cu cine folosim cuțitul ascuțit?",
+   "doar cu un adult",
+   [
+    "singuri, oricând",
+    "cu un coleg mai mic",
+    "în joacă, prin casă"
+   ],
+   "Cuțitul ascuțit îl folosim doar cu un adult.",
+   "🔪"
+  ],
+  [
+   "Aragazul și cuptorul le folosim...",
+   "doar cu un adult",
+   [
+    "singuri, când vrem",
+    "în joacă",
+    "noaptea, singuri"
+   ],
+   "Aragazul și cuptorul le folosim doar cu un adult."
+  ],
+  [
+   "Când facem curat în bucătărie?",
+   "și înainte, și după ce gătim",
+   [
+    "o dată pe an",
+    "niciodată",
+    "doar duminica"
+   ],
+   "Facem curat și înainte, și după."
+  ],
+  [
+   "Ce facem înainte să gătim, pe masa de lucru?",
+   "o ștergem",
+   [
+    "o umplem cu jucării",
+    "punem ghiozdanul pe ea",
+    "o lăsăm murdară"
+   ],
+   "Ștergem masa și spălăm ustensilele."
+  ],
+  [
+   "Cine dezinfectează bucătăria cu produse speciale?",
+   "adulții",
+   [
+    "copiii mici",
+    "animalele de casă",
+    "nimeni"
+   ],
+   "Adulții dezinfectează; copiii nu ating produsele."
+  ],
+  [
+   "Copiii ating produsele de dezinfectat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Copiii nu ating aceste produse."
+  ],
+  [
+   "Unde aruncăm cojile de cartofi?",
+   "la fracția umedă, maro",
+   [
+    "la sticlă, verde",
+    "la hârtie, albastru",
+    "la plastic, galben"
+   ],
+   "Cojile sunt fracție umedă, la maro.",
+   "🥔"
+  ],
+  [
+   "Unde aruncăm cutia de carton de la ouă?",
+   "la albastru, cu hârtia",
+   [
+    "la verde, cu sticla",
+    "la maro, cu resturile",
+    "la galben, cu plasticul"
+   ],
+   "Cartonul merge la albastru.",
+   "📦"
+  ],
+  [
+   "Borcanul gol de sticlă merge la pubela...",
+   "verde",
+   [
+    "maro",
+    "albastră",
+    "galbenă"
+   ],
+   "Sticla merge la verde.",
+   "🫙"
+  ],
+  [
+   "Sticla de plastic merge la pubela...",
+   "galbenă",
+   [
+    "verde",
+    "maro",
+    "albastră"
+   ],
+   "Plasticul merge la galben.",
+   "🧴"
+  ],
+  [
+   "Coaja de banană este...",
+   "fracție umedă",
+   [
+    "hârtie",
+    "sticlă",
+    "plastic"
+   ],
+   "Resturile de fructe sunt fracție umedă.",
+   "🍌"
+  ],
+  [
+   "Ce culoare are pubela pentru hârtie și carton?",
+   "albastră",
+   [
+    "verde",
+    "maro",
+    "galbenă"
+   ],
+   "Hârtia merge la albastru."
+  ],
+  [
+   "Ce culoare are pubela pentru sticlă?",
+   "verde",
+   [
+    "galbenă",
+    "albastră",
+    "maro"
+   ],
+   "Sticla merge la verde."
+  ],
+  [
+   "Ce culoare are pubela pentru plastic și metal?",
+   "galbenă",
+   [
+    "verde",
+    "maro",
+    "albastră"
+   ],
+   "Plasticul și metalul merg la galben."
+  ],
+  [
+   "Ce culoare are pubela pentru resturile de mâncare?",
+   "maro",
+   [
+    "albastră",
+    "verde",
+    "galbenă"
+   ],
+   "Fracția umedă merge la maro."
+  ],
+  [
+   "Conserva goală merge la pubela...",
+   "galbenă",
+   [
+    "albastră",
+    "maro",
+    "verde"
+   ],
+   "Metalul merge la galben, cu plasticul.",
+   "🥫"
+  ],
+  [
+   "De ce sortăm deșeurile?",
+   "ca să poată fi reciclate",
+   [
+    "ca să fie mai grele",
+    "ca să miroasă frumos",
+    "ca să le ascundem"
+   ],
+   "Sortăm ca să poată fi reciclate.",
+   "♻️"
+  ],
+  [
+   "Ce facem după ce gătim?",
+   "strângem și spălăm vasele",
+   [
+    "lăsăm totul pentru mâine, când avem mai mult timp liber",
+    "plecăm repede la joacă și lăsăm vasele în chiuvetă",
+    "aruncăm toate vasele murdare la gunoi, ca să nu le spălăm"
+   ],
+   "După gătit facem din nou curat."
+  ],
+  [
+   "Cu ce ne prindem părul?",
+   "cu o clamă sau cu un elastic",
+   [
+    "cu o lingură",
+    "cu un cuțit",
+    "cu o furculiță"
+   ],
+   "Prindem părul cu o clamă sau un elastic."
+  ],
+  [
+   "Cine e profesorul din lecție?",
+   "Labo",
+   [
+    "Semi",
+    "Inimi",
+    "Zâna"
+   ],
+   "Labo ne-a învățat regulile micului bucătar.",
+   "🧪"
+  ],
+  [
+   "Ce fel de șorț are copilul din lecție?",
+   "cu buline",
+   [
+    "cu dungi negre",
+    "cu stele aurii",
+    "cu flori de foc"
+   ],
+   "Copilul are un șorț cu buline."
+  ],
+  [
+   "Ce pregătim acasă, cu un adult, la activitate?",
+   "o salată",
+   [
+    "un tort uriaș",
+    "o friptură pe grătar",
+    "o supă pe foc, singur"
+   ],
+   "Ajutăm un adult să pregătească o salată.",
+   "🥗"
+  ],
+  [
+   "Ce facem la final, la activitate?",
+   "sortăm resturile",
+   [
+    "aruncăm totul într-o singură pungă",
+    "lăsăm resturile pe masă",
+    "le ascundem sub masă"
+   ],
+   "La final sortăm resturile."
+  ],
+  [
+   "Unde punem resturile de legume?",
+   "la maro",
+   [
+    "la verde",
+    "la albastru",
+    "la galben"
+   ],
+   "Resturile de legume merg la maro."
+  ],
+  [
+   "Ziarul vechi merge la pubela...",
+   "albastră",
+   [
+    "verde",
+    "galbenă",
+    "maro"
+   ],
+   "Hârtia merge la albastru.",
+   "📰"
+  ],
+  [
+   "Punga de plastic merge la pubela...",
+   "galbenă",
+   [
+    "albastră",
+    "verde",
+    "maro"
+   ],
+   "Plasticul merge la galben."
+  ],
+  [
+   "Sticla de suc din sticlă merge la...",
+   "verde",
+   [
+    "galben",
+    "maro",
+    "albastru"
+   ],
+   "Sticla merge la verde."
+  ],
+  [
+   "Boneta este un echipament de protecție.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Șorțul și boneta sunt echipament de protecție."
+  ],
+  [
+   "Șorțul ne apără hainele.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa nu ne murdărim hainele."
+  ],
+  [
+   "Putem găti fără să ne spălăm pe mâini.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întâi ne spălăm pe mâini."
+  ],
+  [
+   "Ce spălăm înainte să gătim?",
+   "ustensilele",
+   [
+    "jucăriile",
+    "pantofii",
+    "ghiozdanul"
+   ],
+   "Spălăm ustensilele înainte."
+  ],
+  [
+   "Ce sunt ustensilele?",
+   "lingurile, cuțitele, tocătorul",
+   [
+    "hainele de bucătar",
+    "pubelele colorate",
+    "produsele de curățenie"
+   ],
+   "Ustensilele sunt obiectele cu care gătim."
+  ],
+  [
+   "Ce ștergem după gătit?",
+   "masa",
+   [
+    "tavanul",
+    "fereastra de la clasă",
+    "ghiozdanul"
+   ],
+   "După gătit ștergem masa."
+  ],
+  [
+   "Cine poate ajuta un adult la gătit?",
+   "copilul, cu grijă",
+   [
+    "nimeni, niciodată",
+    "doar pisica",
+    "doar un străin"
+   ],
+   "Copiii pot ajuta cu grijă."
+  ],
+  [
+   "Ce e periculos în bucătărie pentru copii?",
+   "cuțitul ascuțit",
+   [
+    "lingurița",
+    "șervețelul",
+    "farfuria"
+   ],
+   "Cuțitul ascuțit e periculos fără un adult."
+  ],
+  [
+   "Ce face un mic bucătar curat?",
+   "se spală pe mâini și poartă șorț",
+   [
+    "gătește cu mâinile murdare",
+    "lasă părul să cadă în oală",
+    "aruncă resturile pe jos"
+   ],
+   "Igiena personală e prima regulă."
+  ],
+  [
+   "Ce aruncăm la galben?",
+   "plasticul și metalul",
+   [
+    "hârtia și cartonul",
+    "sticla",
+    "cojile de legume"
+   ],
+   "Galben: plastic și metal."
+  ],
+  [
+   "Ce aruncăm la verde?",
+   "sticla",
+   [
+    "hârtia",
+    "plasticul",
+    "cojile"
+   ],
+   "Verde: sticla."
+  ],
+  [
+   "Ce aruncăm la albastru?",
+   "hârtia și cartonul",
+   [
+    "sticla",
+    "plasticul",
+    "resturile de mâncare"
+   ],
+   "Albastru: hârtie și carton."
+  ],
+  [
+   "Ce aruncăm la maro?",
+   "resturile de legume și fructe",
+   [
+    "borcanele de sticlă",
+    "sticlele de plastic",
+    "cutiile de carton"
+   ],
+   "Maro: fracția umedă."
+  ],
+  [
+   "Ce ne punem înainte să gătim: șorțul sau geaca?",
+   "șorțul",
+   [
+    "geaca",
+    "fularul",
+    "căciula"
+   ],
+   "Șorțul e echipamentul bucătarului."
+  ],
+  [
+   "Ce facem cu masa după ce gătim?",
+   "o ștergem",
+   [
+    "o lăsăm plină de resturi",
+    "o acoperim cu jucării",
+    "o mutăm afară"
+   ],
+   "Ștergem masa după gătit."
+  ],
+  [
+   "Ce trebuie să fie bucătăria înainte să gătim?",
+   "curată",
+   [
+    "plină de jucării",
+    "murdară",
+    "întunecată"
+   ],
+   "Bucătăria trebuie să fie curată."
+  ],
+  [
+   "Coaja de ou merge la...",
+   "maro, fracție umedă",
+   [
+    "verde, sticlă",
+    "galben, plastic",
+    "albastru, hârtie"
+   ],
+   "Resturile din bucătărie merg la maro."
+  ],
+  [
+   "Ce punem peste haine când gătim?",
+   "șorțul",
+   [
+    "o geacă groasă de iarnă",
+    "o pelerină de ploaie",
+    "un costum de baie"
+   ],
+   "Șorțul ne apără hainele."
+  ],
+  [
+   "Ce folosim ca să ne ștergem mâinile după spălat?",
+   "un prosop curat",
+   [
+    "tricoul de pe noi",
+    "perdeaua de la fereastră",
+    "pantalonii"
+   ],
+   "Ne ștergem cu un prosop curat."
+  ],
+  [
+   "Ce fel de apă folosim la spălatul pe mâini?",
+   "apă curată",
+   [
+    "apă din baltă",
+    "suc de portocale",
+    "lapte"
+   ],
+   "Ne spălăm cu apă curată și săpun."
+  ],
+  [
+   "Unde merge un ou spart, rămas din coajă?",
+   "la maro",
+   [
+    "la verde, cu sticla",
+    "la albastru, cu hârtia",
+    "la galben, cu plasticul"
+   ],
+   "Resturile de mâncare merg la maro."
+  ]
+ ],
+ "normal": [
+  [
+   "Care este ordinea corectă înainte de gătit?",
+   "mă spăl pe mâini, îmi prind părul, îmi pun șorțul și boneta",
+   [
+    "îmi pun șorțul, gătesc toată mâncarea, apoi mă spăl pe mâini la final",
+    "gătesc tot ce am de gătit, apoi mă spăl pe mâini și îmi prind părul",
+    "îmi prind părul doar după ce termin de gătit, iar șorțul nu-l pun deloc"
+   ],
+   "Igiena vine înainte de gătit."
+  ],
+  [
+   "Cum ne spălăm corect pe mâini?",
+   "frecăm cu săpun, și între degete, și sub unghii",
+   [
+    "punem puțină apă rece doar pe palme, fără săpun deloc",
+    "ne ștergem repede mâinile pe pantaloni și ne apucăm de gătit",
+    "suflăm pe mâini până se usucă, fără apă și fără săpun"
+   ],
+   "Frecăm bine peste tot."
+  ],
+  [
+   "De ce ne prindem părul lung?",
+   "ca niciun fir să nu ajungă în mâncare",
+   [
+    "ca să fim mai înalți",
+    "ca să vedem mai bine televizorul",
+    "ca să nu ne fie frig"
+   ],
+   "Firele de păr nu trebuie să ajungă în mâncare."
+  ],
+  [
+   "Ce rol are șorțul?",
+   "ne apără hainele",
+   [
+    "ne ține de cald",
+    "ne ajută să gătim mai repede",
+    "ne face invizibili"
+   ],
+   "Șorțul ne apără hainele."
+  ],
+  [
+   "Ce lucruri din bucătărie le folosim doar cu un adult?",
+   "cuțitul ascuțit, aragazul și cuptorul",
+   [
+    "lingura de lemn, castronul de plastic și strecurătoarea",
+    "șervețelele de hârtie și farfuriile de plastic",
+    "prosopul de bucătărie și buretele de vase"
+   ],
+   "Acestea sunt periculoase pentru copii."
+  ],
+  [
+   "Ce facem în bucătărie înainte să gătim?",
+   "ștergem masa și spălăm ustensilele",
+   [
+    "lăsăm vasele murdare de ieri",
+    "punem ghiozdanul pe masă",
+    "ne jucăm cu cuțitele"
+   ],
+   "Bucătăria trebuie să fie curată."
+  ],
+  [
+   "Ce facem după ce gătim?",
+   "strângem resturile, spălăm vasele, ștergem masa",
+   [
+    "lăsăm totul pentru mâine",
+    "plecăm repede la joacă",
+    "aruncăm vasele la gunoi"
+   ],
+   "După gătit facem din nou curat."
+  ],
+  [
+   "Ce dezinfectează adulții din când în când?",
+   "masa, chiuveta și tocătorul",
+   [
+    "doar ghiozdanul copilului",
+    "jucăriile din cameră",
+    "patul"
+   ],
+   "Adulții dezinfectează masa, chiuveta și tocătorul."
+  ],
+  [
+   "De ce nu ating copiii produsele de dezinfectat?",
+   "sunt periculoase pentru copii",
+   [
+    "sunt prea ușoare",
+    "miros prea frumos",
+    "sunt doar pentru animale"
+   ],
+   "Doar adulții folosesc aceste produse."
+  ],
+  [
+   "Ce sunt deșeurile din bucătărie?",
+   "resturile rămase după gătit",
+   [
+    "alimentele proaspete din frigider",
+    "vasele curate",
+    "ustensilele noi"
+   ],
+   "Când gătim rămân deșeuri."
+  ],
+  [
+   "Ce pubelă e pentru un borcan gol de muraturi?",
+   "verde, pentru sticlă",
+   [
+    "galbenă, pentru plastic",
+    "maro, pentru resturi",
+    "albastră, pentru hârtie"
+   ],
+   "Borcanul e din sticlă."
+  ],
+  [
+   "Ce pubelă e pentru punga de hârtie de la pâine?",
+   "albastră",
+   [
+    "verde",
+    "galbenă",
+    "maro"
+   ],
+   "Hârtia merge la albastru."
+  ],
+  [
+   "Ce pubelă e pentru cutia de iaurt din plastic?",
+   "galbenă",
+   [
+    "albastră",
+    "verde",
+    "maro"
+   ],
+   "Plasticul merge la galben."
+  ],
+  [
+   "Ce pubelă e pentru cojile de măr?",
+   "maro",
+   [
+    "verde",
+    "albastră",
+    "galbenă"
+   ],
+   "Cojile sunt fracție umedă."
+  ],
+  [
+   "Ce pubelă e pentru doza de metal de la conserva de mazăre?",
+   "galbenă",
+   [
+    "maro",
+    "albastră",
+    "verde"
+   ],
+   "Metalul merge cu plasticul, la galben."
+  ],
+  [
+   "Ce înseamnă „fracție umedă”?",
+   "resturi de mâncare, coji, legume",
+   [
+    "sticle și borcane din sticlă, de la gem și muraturi",
+    "hârtie, ziare vechi și cutii de carton",
+    "plastic, pungi și conserve de metal goale"
+   ],
+   "Fracția umedă e din resturi."
+  ],
+  [
+   "Care pereche pubelă – deșeu e corectă?",
+   "verde – sticlă",
+   [
+    "albastru – plastic",
+    "galben – coji de cartofi",
+    "maro – borcan"
+   ],
+   "Sticla merge la verde."
+  ],
+  [
+   "Care pereche pubelă – deșeu e greșită?",
+   "maro – sticlă de plastic",
+   [
+    "verde – borcan",
+    "albastru – carton",
+    "galben – conservă"
+   ],
+   "Sticla de plastic merge la galben."
+  ],
+  [
+   "De ce trebuie să ne spălăm pe mâini și sub unghii?",
+   "acolo se ascund murdăria și microbii",
+   [
+    "acolo cresc unghiile",
+    "ca să fie unghiile colorate",
+    "ca să fie apa mai rece"
+   ],
+   "Microbii se ascund sub unghii."
+  ],
+  [
+   "Ce faci dacă ai nevoie să tai un morcov?",
+   "rog un adult să mă ajute cu cuțitul",
+   [
+    "iau singur cel mai ascuțit cuțit",
+    "îl tai cu ochii închiși",
+    "îl tai alergând"
+   ],
+   "Cuțitul ascuțit doar cu un adult."
+  ],
+  [
+   "Ce faci după ce ai atins carne crudă?",
+   "mă spăl din nou pe mâini",
+   [
+    "ating imediat legumele pentru salată",
+    "îmi șterg mâinile pe șorț și gata",
+    "mănânc o bomboană"
+   ],
+   "După carne crudă ne spălăm pe mâini."
+  ],
+  [
+   "Ce rol are boneta?",
+   "ține părul departe de mâncare",
+   [
+    "ne apără urechile de zgomot",
+    "ne ajută să vedem mai bine",
+    "ne apără de soare"
+   ],
+   "Boneta ține părul acoperit."
+  ],
+  [
+   "Ce faci cu cutia de lapte din carton, după ce e goală?",
+   "o pun la hârtie și carton, la albastru",
+   [
+    "o arunc la sticlă, la verde, lângă borcane",
+    "o arunc la resturi, la maro, cu cojile de legume",
+    "o las pe masă, ca s-o arunce altcineva mai târziu"
+   ],
+   "Cartonul merge la albastru."
+  ],
+  [
+   "Ce face un mic bucătar înainte să înceapă?",
+   "își pregătește masa curată și ustensilele spălate",
+   [
+    "începe direct, pe masa murdară rămasă de ieri seară",
+    "folosește vasele de ieri, nespălate, ca să câștige timp",
+    "nu se uită la nimic și se apucă imediat de gătit"
+   ],
+   "Pregătim totul curat."
+  ],
+  [
+   "Ce se poate întâmpla dacă nu ne spălăm pe mâini înainte să gătim?",
+   "microbii ajung în mâncare",
+   [
+    "mâncarea devine mai gustoasă",
+    "mâncarea se gătește mai repede",
+    "nu se întâmplă nimic"
+   ],
+   "Mâinile murdare duc microbi în mâncare."
+  ],
+  [
+   "Care sunt cele patru pubele din lecție?",
+   "verde, albastră, galbenă, maro",
+   [
+    "roșie, neagră, albă, mov",
+    "verde, roz, gri, portocalie",
+    "albastră, roșie, galbenă, neagră"
+   ],
+   "Sticlă verde, hârtie albastră, plastic galben, resturi maro."
+  ],
+  [
+   "Ce faci cu ustensilele după gătit?",
+   "le spăl",
+   [
+    "le arunc",
+    "le las murdare pe masă",
+    "le pun în ghiozdan"
+   ],
+   "Ustensilele se spală după folosire."
+  ],
+  [
+   "Ce face un copil care îl ajută pe un adult la salată?",
+   "spală legumele și sortează resturile",
+   [
+    "se joacă cu cuțitul ascuțit în timp ce adultul nu se uită",
+    "aprinde singur aragazul ca să fiarbă apa mai repede",
+    "aruncă resturile pe jos, ca să le strângă altcineva"
+   ],
+   "Copiii pot spăla și sorta."
+  ],
+  [
+   "De ce le spălăm din nou mâinile după ce am atins resturile?",
+   "ca să nu ducem microbi pe mâncare",
+   [
+    "ca să miroasă a resturi",
+    "ca să ne usucăm mâinile",
+    "nu e nevoie"
+   ],
+   "Resturile pot avea microbi."
+  ],
+  [
+   "Ce înseamnă „echipament de protecție” în bucătărie?",
+   "șorțul și boneta",
+   [
+    "cizmele de cauciuc",
+    "casca de motociclist",
+    "ochelarii de soare"
+   ],
+   "Șorțul și boneta ne protejează."
+  ],
+  [
+   "Ce faci când vezi pe jos o coajă de banană în bucătărie?",
+   "o ridic și o pun la maro",
+   [
+    "o las acolo",
+    "o împing sub frigider",
+    "o pun la sticlă"
+   ],
+   "O ridicăm și o sortăm."
+  ],
+  [
+   "Ce pubelă e pentru un pahar de iaurt din sticlă?",
+   "verde",
+   [
+    "galbenă",
+    "albastră",
+    "maro"
+   ],
+   "Sticla merge la verde."
+  ],
+  [
+   "Unde pui capacul de metal al unui borcan?",
+   "la galben, cu metalul",
+   [
+    "la verde, cu sticla borcanului",
+    "la maro, cu resturile de mâncare",
+    "la albastru, cu hârtia și cartonul"
+   ],
+   "Metalul merge la galben, cu plasticul."
+  ],
+  [
+   "Ce înseamnă „dezinfectare periodică”?",
+   "curățenie cu produse speciale, din când în când",
+   [
+    "spălatul pe mâini la fiecare minut, toată ziua, fără oprire",
+    "aruncatul tuturor vaselor din bucătărie o dată pe lună",
+    "gătitul fără apă, ca să nu se murdărească nimic"
+   ],
+   "Adulții dezinfectează din când în când."
+  ],
+  [
+   "Ce lipsește: mâini spălate, păr prins, șorț, ...",
+   "boneta",
+   [
+    "ghiozdanul",
+    "căciula",
+    "geaca"
+   ],
+   "Echipamentul complet include boneta."
+  ],
+  [
+   "Cum ajută sortarea natura?",
+   "deșeurile pot fi reciclate și folosite din nou",
+   [
+    "deșeurile dispar singure, fără să facă nimeni nimic",
+    "pubelele devin mai colorate și mai frumoase pe stradă",
+    "nu ajută deloc natura, e doar o pierdere de timp"
+   ],
+   "Reciclarea ajută natura."
+  ],
+  [
+   "Câte pubele colorate sunt în lecție?",
+   "patru",
+   [
+    "două",
+    "trei",
+    "șase"
+   ],
+   "Verde, albastru, galben, maro."
+  ],
+  [
+   "Ce faci cu sticla de ulei din plastic, goală?",
+   "o pun la galben",
+   [
+    "o pun la maro",
+    "o pun la albastru",
+    "o păstrez pe raft"
+   ],
+   "Plasticul merge la galben."
+  ],
+  [
+   "Ce faci cu frunzele de varză stricate?",
+   "le pun la maro, fracție umedă",
+   [
+    "le pun la verde, sticlă",
+    "le pun la galben, plastic",
+    "le pun la albastru, hârtie"
+   ],
+   "Resturile de legume merg la maro."
+  ],
+  [
+   "De ce e bine să avem masa curată înainte de gătit?",
+   "ca mâncarea să nu se murdărească",
+   [
+    "ca să fie masa mai grea",
+    "ca să pot pune ghiozdanul",
+    "ca să nu mai trebuiască spălat după"
+   ],
+   "Mâncarea se pregătește pe suprafețe curate."
+  ],
+  [
+   "Ce face Labo cu resturile de la salată?",
+   "le sortează",
+   [
+    "le aruncă pe jos",
+    "le pune înapoi în frigider",
+    "le lasă pe masă"
+   ],
+   "Sortăm resturile."
+  ],
+  [
+   "Ce faci dacă îți cade părul în ochi când gătești?",
+   "mă opresc, mă spăl pe mâini și îl prind",
+   [
+    "îl dau la o parte cu mâna murdară și continui",
+    "îl las să cadă în oală",
+    "nu fac nimic"
+   ],
+   "Îl prindem și ne spălăm din nou pe mâini."
+  ],
+  [
+   "Ce obiect de protecție ai pune pentru a scoate o tavă din cuptor?",
+   "nimic, cuptorul îl folosește doar un adult",
+   [
+    "un prosop ud, ca să nu te arzi deloc",
+    "doar șorțul, pus peste mâini",
+    "doar boneta, ca mănușă"
+   ],
+   "Cuptorul e doar pentru adulți."
+  ],
+  [
+   "Ce faci dacă vrei să aprinzi aragazul?",
+   "chem un adult",
+   [
+    "îl aprind singur",
+    "apăs pe toate butoanele",
+    "mă joc cu chibriturile"
+   ],
+   "Aragazul e doar cu un adult."
+  ],
+  [
+   "Care deșeu NU merge la maro?",
+   "sticla de suc",
+   [
+    "coaja de cartof",
+    "coaja de ou",
+    "miezul de măr"
+   ],
+   "Sticla merge la verde."
+  ],
+  [
+   "Care deșeu NU merge la galben?",
+   "cutia de carton",
+   [
+    "sticla de plastic",
+    "conserva de metal",
+    "punga de plastic"
+   ],
+   "Cartonul merge la albastru."
+  ],
+  [
+   "Care deșeu NU merge la albastru?",
+   "borcanul de sticlă",
+   [
+    "ziarul",
+    "cutia de ouă din carton",
+    "punga de hârtie"
+   ],
+   "Borcanul merge la verde."
+  ],
+  [
+   "Care deșeu NU merge la verde?",
+   "coaja de banană",
+   [
+    "borcanul de gem",
+    "sticla de apă din sticlă",
+    "paharul de sticlă"
+   ],
+   "Coaja merge la maro."
+  ],
+  [
+   "Ce faci înainte să atingi alimentele, dacă ai strănutat în palmă?",
+   "mă spăl din nou pe mâini",
+   [
+    "continui fără să mă spăl",
+    "îmi șterg mâna pe șorț",
+    "suflu pe mână"
+   ],
+   "După strănut ne spălăm pe mâini."
+  ],
+  [
+   "Ce este tocătorul?",
+   "placa pe care tăiem alimentele",
+   [
+    "o pubelă pentru resturi",
+    "un fel de bonetă",
+    "o mașină de spălat"
+   ],
+   "Pe tocător tăiem alimentele."
+  ],
+  [
+   "Unde pui un borcan gol de dulceață?",
+   "la verde",
+   [
+    "la maro, cu resturile de mâncare",
+    "la albastru, cu ziarele vechi",
+    "la galben, cu pungile"
+   ],
+   "Borcanul e din sticlă."
+  ],
+  [
+   "Ce faci cu mâinile după ce ai sortat resturile?",
+   "le spăl",
+   [
+    "le șterg pe șorț și mă apuc de mâncare",
+    "le ling ca să fie curate",
+    "le las așa, că nu se vede nimic"
+   ],
+   "După deșeuri ne spălăm pe mâini."
+  ],
+  [
+   "Ce faci cu o cutie de cereale goală, din carton?",
+   "o pun la albastru",
+   [
+    "o pun la verde, cu sticlele de suc",
+    "o pun la maro, cu cojile de mere",
+    "o păstrez în frigider"
+   ],
+   "Cartonul merge la albastru."
+  ],
+  [
+   "Ce faci înainte să tai legumele pentru salată?",
+   "le spăl bine",
+   [
+    "le tai direct, cu pământ pe ele",
+    "le las la soare o oră",
+    "le pun în pubela maro"
+   ],
+   "Legumele se spală înainte."
+  ],
+  [
+   "Cine aprinde cuptorul când facem prăjituri?",
+   "un adult",
+   [
+    "copilul, singur, ca să învețe",
+    "colegul cel mai mic",
+    "nimeni, se aprinde singur"
+   ],
+   "Cuptorul e doar pentru adulți."
+  ]
+ ],
+ "greu": [
+  [
+   "Andrei vrea să ajute la gătit. Care este primul lucru pe care îl face?",
+   "se spală pe mâini cu apă și săpun",
+   [
+    "ia cuțitul cel mai ascuțit",
+    "aprinde aragazul",
+    "gustă din oală"
+   ],
+   "Întâi ne spălăm pe mâini."
+  ],
+  [
+   "Maria are părul lung și vrea să gătească. Ce îi lipsește dacă are deja șorț și mâini curate?",
+   "să-și prindă părul și să pună boneta",
+   [
+    "să-și pună cizmele de cauciuc",
+    "să-și ia ghiozdanul",
+    "să-și pună ochelari de soare"
+   ],
+   "Părul se prinde și se acoperă."
+  ],
+  [
+   "De ce facem curat și ÎNAINTE, și DUPĂ gătit?",
+   "înainte, ca mâncarea să fie curată; după, ca bucătăria să rămână curată",
+   [
+    "ca să avem mai multe vase de spălat și să stăm mai mult în bucătărie",
+    "pentru că așa ne plictisim mai puțin când gătim cu familia",
+    "nu trebuie să facem curat deloc, nici înainte, nici după gătit"
+   ],
+   "Curățenia protejează mâncarea și casa."
+  ],
+  [
+   "Pe masă sunt: o coajă de măr, un borcan gol, o cutie de carton, o sticlă de plastic. Câte pubele diferite îți trebuie?",
+   "4",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "Maro, verde, albastru, galben."
+  ],
+  [
+   "Ai un borcan gol și o conservă goală. În ce pubele le pui?",
+   "borcanul la verde, conserva la galben",
+   [
+    "amândouă la verde",
+    "amândouă la maro",
+    "borcanul la albastru, conserva la maro"
+   ],
+   "Sticla la verde, metalul la galben."
+  ],
+  [
+   "Ce greșeală face cine aruncă toate resturile într-o singură pungă?",
+   "nu le mai pot recicla",
+   [
+    "nu face nicio greșeală",
+    "punga devine mai ușoară",
+    "resturile se sortează singure"
+   ],
+   "Fără sortare, deșeurile nu pot fi reciclate."
+  ],
+  [
+   "Ce greșeală face un copil care pune coaja de cartof la albastru?",
+   "coaja e fracție umedă, merge la maro",
+   [
+    "nu face nicio greșeală, cojile merg la hârtie",
+    "coaja de cartof merge la verde, cu borcanele",
+    "coaja de cartof merge la galben, cu plasticul"
+   ],
+   "Albastru e pentru hârtie și carton."
+  ],
+  [
+   "Ce ar trebui să facă un copil care vrea să tăie o pâine cu un cuțit mare?",
+   "să ceară ajutorul unui adult",
+   [
+    "să o taie singur, repede",
+    "să o taie cu ochii închiși",
+    "să lase un coleg mic s-o taie"
+   ],
+   "Cuțitul ascuțit doar cu un adult."
+  ],
+  [
+   "Care afirmație este adevărată?",
+   "copiii nu ating produsele de dezinfectat",
+   [
+    "copiii dezinfectează singuri bucătăria",
+    "produsele de dezinfectat se pun în mâncare",
+    "copiii mici pot bea din ele"
+   ],
+   "Doar adulții folosesc aceste produse."
+  ],
+  [
+   "Ce face șorțul și ce face boneta?",
+   "șorțul apără hainele, boneta ține părul",
+   [
+    "șorțul ține părul, boneta apără hainele",
+    "amândouă ne țin de cald",
+    "amândouă sunt doar pentru frumusețe"
+   ],
+   "Fiecare are rolul lui."
+  ],
+  [
+   "După ce ai curățat cartofii, ce faci cu cojile și cu punga de plastic în care erau?",
+   "cojile la maro, punga la galben",
+   [
+    "amândouă la maro",
+    "amândouă la galben",
+    "cojile la albastru, punga la verde"
+   ],
+   "Resturile la maro, plasticul la galben."
+  ],
+  [
+   "De ce dezinfectează adulții tocătorul pe care s-a tăiat carne?",
+   "ca să nu treacă microbii pe alte alimente",
+   [
+    "ca să-l coloreze în altă culoare, mai frumoasă",
+    "ca să-l facă mai greu și să nu alunece pe masă",
+    "nu e nevoie, tocătorul se curăță singur"
+   ],
+   "Microbii de pe carnea crudă pot ajunge pe alte alimente."
+  ],
+  [
+   "Care ordine e corectă pentru pregătirea unei salate?",
+   "mă spăl, mă echipez, spăl legumele, le pregătim, sortez resturile, fac curat",
+   [
+    "fac salata cu mâinile nespălate, apoi mă spăl pe mâini și plec la joacă",
+    "sortez resturile înainte să încep, apoi mă spăl, apoi spăl vasele curate",
+    "nu mă spăl deloc pe mâini, spăl doar legumele și le pun direct pe platou"
+   ],
+   "Igienă, pregătire, sortare, curățenie."
+  ],
+  [
+   "Care deșeu e diferit de celelalte?",
+   "borcanul de sticlă",
+   [
+    "coaja de ceapă",
+    "miezul de măr",
+    "coaja de ou"
+   ],
+   "Borcanul merge la verde; restul la maro."
+  ],
+  [
+   "Care deșeu e diferit de celelalte?",
+   "cutia de carton",
+   [
+    "sticla de plastic",
+    "conserva de metal",
+    "punga de plastic"
+   ],
+   "Cartonul merge la albastru; restul la galben."
+  ],
+  [
+   "Mama a folosit 3 ouă. Unde pune cojile și unde cutia de carton?",
+   "cojile la maro, cutia la albastru",
+   [
+    "cojile la albastru, cutia la maro",
+    "amândouă la verde",
+    "amândouă la galben"
+   ],
+   "Resturile la maro, cartonul la albastru."
+  ],
+  [
+   "De ce lecția spune să ne spălăm și sub unghii?",
+   "microbii se pot ascunde acolo",
+   [
+    "unghiile cresc mai repede",
+    "ca să fie unghiile mai lungi",
+    "ca să nu ne doară"
+   ],
+   "Sub unghii se adună murdăria."
+  ],
+  [
+   "Ce greșeală face cine gătește cu părul liber, lung?",
+   "poate cădea păr în mâncare",
+   [
+    "nu face nicio greșeală",
+    "mâncarea se arde mai repede",
+    "nu mai vede rețeta"
+   ],
+   "Părul lung se prinde."
+  ],
+  [
+   "Ioana vrea să dezinfecteze masa singură, cu un produs special. Ce îi spui?",
+   "să cheme un adult, copiii nu ating aceste produse",
+   [
+    "să-l folosească fără grijă, pe toată masa și pe mâini",
+    "să-l amestece cu apă și să-l bea, ca să fie curată și ea",
+    "să-l pună în salată, ca să fie și legumele curate"
+   ],
+   "Doar adulții folosesc dezinfectanți."
+  ],
+  [
+   "Câte deșeuri merg la maro din lista: coajă de banană, borcan, coajă de cartof, ziar?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Coaja de banană și coaja de cartof."
+  ],
+  [
+   "Câte deșeuri merg la galben din lista: sticlă de plastic, conservă, ziar, borcan?",
+   "2",
+   [
+    "1",
+    "3",
+    "0"
+   ],
+   "Sticla de plastic și conserva."
+  ],
+  [
+   "De ce e important să sortăm deșeurile din bucătărie?",
+   "ca materialele să fie reciclate și să ajutăm natura",
+   [
+    "ca să umplem mai repede toate pubelele",
+    "ca să avem mai multe pungi",
+    "ca să miroasă mai frumos"
+   ],
+   "Sortarea permite reciclarea."
+  ],
+  [
+   "Ce faci după ce ai pus resturile la pubelă?",
+   "mă spăl pe mâini",
+   [
+    "mă întorc direct la mâncare",
+    "ling degetele",
+    "îmi șterg mâinile pe față"
+   ],
+   "După deșeuri ne spălăm pe mâini."
+  ],
+  [
+   "Care este o regulă de siguranță la aragaz?",
+   "doar un adult îl aprinde și îl folosește",
+   [
+    "copiii îl pot aprinde singuri",
+    "ne jucăm cu butoanele lui",
+    "punem hârtii lângă flacără"
+   ],
+   "Aragazul e pentru adulți."
+  ],
+  [
+   "Ce lucru NU face un mic bucătar bun?",
+   "lasă bucătăria murdară după ce gătește",
+   [
+    "se spală pe mâini cu apă și săpun înainte de gătit",
+    "își prinde părul lung cu o clamă sau cu un elastic",
+    "sortează resturile la pubelele potrivite"
+   ],
+   "După gătit facem curat."
+  ],
+  [
+   "Care element de echipament lipsește din „șorț, mâini curate, păr prins”?",
+   "boneta",
+   [
+    "ghetele",
+    "căciula de iarnă",
+    "geaca"
+   ],
+   "Boneta completează echipamentul."
+  ],
+  [
+   "Unde merge un pahar de plastic de unică folosință?",
+   "la galben",
+   [
+    "la verde",
+    "la albastru",
+    "la maro"
+   ],
+   "Plasticul merge la galben."
+  ],
+  [
+   "Unde merge o sticlă de sirop din sticlă, goală?",
+   "la verde",
+   [
+    "la galben",
+    "la albastru",
+    "la maro"
+   ],
+   "Sticla merge la verde."
+  ],
+  [
+   "De ce nu atingem legumele pentru salată după ce am atins carne crudă, fără să ne spălăm?",
+   "ca să nu trecem microbii pe legume",
+   [
+    "ca să nu se coloreze legumele",
+    "ca să nu se răcească mâinile",
+    "nu contează"
+   ],
+   "Microbii trec de pe carne pe legume."
+  ],
+  [
+   "Ce face un copil care respectă toate regulile din lecție?",
+   "e curat, echipat, atent la cuțite și sortează deșeurile",
+   [
+    "gătește singur cu aragazul și cu cuptorul, fără adulți",
+    "se joacă cu cuțitele ascuțite și le aruncă prin bucătărie",
+    "lasă totul murdar și pleacă fără să sorteze resturile"
+   ],
+   "Igienă, siguranță, curățenie, sortare."
+  ],
+  [
+   "Ce sfat i-ai da unui coleg care și-a murdărit hainele gătind?",
+   "data viitoare să poarte șorț",
+   [
+    "să gătească fără haine",
+    "să nu mai gătească niciodată",
+    "să-și pună geaca"
+   ],
+   "Șorțul apără hainele."
+  ],
+  [
+   "De ce pubela verde și nu cea galbenă pentru un borcan?",
+   "borcanul e din sticlă, iar sticla merge la verde",
+   [
+    "pentru că borcanul e din plastic moale, ca o pungă",
+    "pentru că borcanul e din hârtie, ca un ziar vechi",
+    "pentru că borcanul este mâncare, ca o coajă de măr"
+   ],
+   "Materialul decide pubela."
+  ],
+  [
+   "Ce aruncăm la maro după ce facem o salată de fructe?",
+   "cojile de banană și cotoarele de măr",
+   [
+    "cutia de carton a căpșunilor",
+    "caserola de plastic",
+    "borcanul de miere"
+   ],
+   "Resturile de fructe merg la maro."
+  ],
+  [
+   "Ce aruncăm la galben după o salată de fructe?",
+   "caserola de plastic a strugurilor",
+   [
+    "cojile de portocală, care miros frumos",
+    "cotoarele de măr și sâmburii de prune",
+    "sâmburii de piersică și frunzele de mentă"
+   ],
+   "Plasticul merge la galben."
+  ],
+  [
+   "Ce se poate întâmpla dacă lăsăm resturi de mâncare pe masă după gătit?",
+   "vin gâze și se înmulțesc microbii",
+   [
+    "masa devine mai curată",
+    "resturile dispar singure",
+    "nimic"
+   ],
+   "Resturile atrag gâze."
+  ],
+  [
+   "Care propoziție descrie bine igiena personală la gătit?",
+   "mâini spălate, păr prins, șorț și bonetă",
+   [
+    "mâini murdare, păr liber, haine bune",
+    "doar șorț, fără să mă spăl",
+    "doar bonetă, fără șorț"
+   ],
+   "Igiena personală e completă."
+  ],
+  [
+   "Pe masă sunt 6 deșeuri: 3 coji, 2 sticle de plastic, 1 borcan. Câte merg la galben?",
+   "2",
+   [
+    "3",
+    "1",
+    "6"
+   ],
+   "Cele 2 sticle de plastic."
+  ],
+  [
+   "Pe masă sunt 6 deșeuri: 3 coji, 2 sticle de plastic, 1 borcan. Câte merg la maro?",
+   "3",
+   [
+    "2",
+    "1",
+    "6"
+   ],
+   "Cele 3 coji."
+  ],
+  [
+   "Care dintre acestea e o greșeală de siguranță?",
+   "să folosești singur cuptorul fierbinte",
+   [
+    "să speli bine legumele înainte de salată",
+    "să-ți pui șorțul și boneta înainte de gătit",
+    "să sortezi resturile la pubelele colorate"
+   ],
+   "Cuptorul e doar pentru adulți."
+  ],
+  [
+   "Ce faci dacă tocătorul e murdar de la ceapă și vrei să tai fructe?",
+   "îl spăl înainte sau folosesc altul",
+   [
+    "tai fructele direct pe el, fără să-l spăl",
+    "îl șterg puțin cu mâna și tai fructele",
+    "îl las așa, ceapa dă gust bun fructelor"
+   ],
+   "Ustensilele se spală între folosiri."
+  ],
+  [
+   "Ce înseamnă „mic bucătar atent”?",
+   "se gândește la curățenie și la siguranță",
+   [
+    "gătește cât mai repede, fără grijă",
+    "folosește tot ce e ascuțit",
+    "nu ascultă de adulți"
+   ],
+   "Atenția înseamnă curățenie și siguranță."
+  ],
+  [
+   "De ce nu se pune sticla la galben?",
+   "sticla are pubela ei, verde",
+   [
+    "pentru că sticla e plastic, nu metal",
+    "pentru că sticla e hârtie colorată",
+    "pentru că sticla e un rest de mâncare"
+   ],
+   "Fiecare material are pubela lui."
+  ],
+  [
+   "Ce fac adulții cu chiuveta, din când în când?",
+   "o dezinfectează",
+   [
+    "o vopsesc",
+    "o mută",
+    "o umplu cu jucării"
+   ],
+   "Adulții dezinfectează chiuveta."
+  ],
+  [
+   "Care obiect e o ustensilă?",
+   "lingura de lemn",
+   [
+    "șorțul",
+    "boneta",
+    "pubela"
+   ],
+   "Lingura e ustensilă de gătit."
+  ],
+  [
+   "Ce faci cu ambalajul de unt din hârtie unsă?",
+   "întreb un adult unde merge",
+   [
+    "îl pun la sticlă, la pubela verde",
+    "îl pun înapoi în frigider, cu untul",
+    "îl las pe masă până mâine dimineață"
+   ],
+   "Hârtia murdară nu se reciclează ca hârtia curată; un adult știe."
+  ],
+  [
+   "Care e cea mai bună ordine la final?",
+   "sortez resturile, spăl vasele, șterg masa",
+   [
+    "las vasele murdare, șterg masa, plec la joacă",
+    "arunc tot la maro, fără să sortez, și plec",
+    "nu fac nimic, las curățenia pentru altcineva"
+   ],
+   "La final facem curat complet."
+  ],
+  [
+   "Cum se numește un copil care respectă regulile de igienă la gătit?",
+   "un mic bucătar bun",
+   [
+    "un bucătar neatent",
+    "un musafir",
+    "un spectator"
+   ],
+   "Labo ne-a învățat să fim mici bucătari buni."
+  ],
+  [
+   "Unde pui o sticlă de lapte din plastic și o sticlă de suc din sticlă?",
+   "plasticul la galben, sticla la verde",
+   [
+    "amândouă la galben, că sunt sticle",
+    "amândouă la verde, că sunt sticle",
+    "plasticul la maro, sticla la albastru"
+   ],
+   "Contează materialul."
+  ],
+  [
+   "Ce faci dacă un coleg vrea să ia singur tava fierbinte din cuptor?",
+   "îi spun să cheme un adult",
+   [
+    "îl ajut să o ia repede cu mâinile goale",
+    "îi dau un șervețel subțire de hârtie",
+    "îl încurajez să încerce singur"
+   ],
+   "Cuptorul fierbinte e doar pentru adulți."
+  ],
+  [
+   "Care e un semn că ai respectat igiena personală?",
+   "mâinile curate și părul prins",
+   [
+    "hainele pătate de sos și roșii",
+    "părul căzut pe masa de lucru",
+    "unghiile murdare de pământ"
+   ],
+   "Igiena personală se vede."
+  ],
+  [
+   "Ce faci cu resturile de pâine uscată din bucătărie?",
+   "le pun la maro",
+   [
+    "le pun la verde, cu borcanele",
+    "le pun la galben, cu pungile",
+    "le pun la albastru, cu ziarele"
+   ],
+   "Resturile de mâncare merg la maro."
+  ],
+  [
+   "Pe masă sunt 4 coji de ou și 2 cutii de carton. Câte deșeuri pui la albastru?",
+   "2",
+   [
+    "4",
+    "6",
+    "0"
+   ],
+   "Cutiile de carton merg la albastru."
+  ],
+  [
+   "Ce faci cu ustensilele după ce ai tăiat carne crudă?",
+   "le dau unui adult să le spele",
+   [
+    "le folosesc imediat pentru fructe",
+    "le las pe masă, murdare, până mâine",
+    "le șterg pe șorț și gata"
+   ],
+   "Ustensilele cu carne crudă se spală bine."
+  ],
+  [
+   "Ce a hotărât copilul din lecție să facă diseară?",
+   "să-și pună șorțul cu buline",
+   [
+    "să gătească singur la aragaz",
+    "să nu mai intre în bucătărie",
+    "să arunce toate resturile la verde"
+   ],
+   "Copilul spune: „Îl pun chiar diseară!”"
+  ],
+  [
+   "De ce copiii folosesc un cuțit potrivit pentru ei sau cer ajutor?",
+   "ca să nu se taie",
+   [
+    "ca să taie mai repede decât adulții",
+    "ca să se joace cu el prin casă",
+    "ca să-l ducă la școală"
+   ],
+   "Cuțitul ascuțit e periculos."
+  ]
+ ]
+}

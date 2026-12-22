@@ -1,0 +1,1655 @@
+{
+ "id": "2-educatie-nutritionala-alergii-si-intolerante",
+ "titlu": "Alergii și intoleranțe: semnale de alarmă",
+ "clasa": 2,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Ce sunt semnalele de alarmă ale corpului?",
+   "semne că un aliment nu ne face bine",
+   [
+    "cântece pe care le auzim când ne e foame",
+    "niște lumini care se aprind în bucătărie",
+    "sunetele pe care le face frigiderul noaptea"
+   ],
+   "Corpul ne spune prin semne că un aliment nu îi face bine.",
+   "🚨"
+  ],
+  [
+   "Ce pot fi petele roșii și mâncărimile după masă?",
+   "semne de alergie",
+   [
+    "semne că ne e foarte sete și vrem apă",
+    "semne că avem prea mult somn",
+    "semne că am crescut mai înalți"
+   ],
+   "Petele roșii și mâncărimile pot fi alergie.",
+   "🔴"
+  ],
+  [
+   "Unde se poate vedea o alergie?",
+   "pe piele",
+   [
+    "pe pantofi, ca pete de noroi",
+    "pe caiet, ca pete de cerneală",
+    "pe geam, ca aburi"
+   ],
+   "O alergie se poate vedea pe piele: pete, bubițe, mâncărimi."
+  ],
+  [
+   "Ce se poate umfla la o alergie?",
+   "fața, buzele sau gâtul",
+   [
+    "pantofii și șosetele din picioare",
+    "ghiozdanul și penarul",
+    "caietul de teme"
+   ],
+   "Uneori se umflă fața, buzele sau gâtul."
+  ],
+  [
+   "Un coleg respiră greu după masă. Ce faci?",
+   "chem imediat un adult",
+   [
+    "aștept să treacă singur, fără să spun",
+    "plec la joacă, nu e treaba mea",
+    "îi dau încă o porție de mâncare"
+   ],
+   "Respirația grea e un semn foarte important."
+  ],
+  [
+   "La ce număr poate suna un adult, în caz de urgență?",
+   "112",
+   [
+    "123",
+    "999",
+    "100"
+   ],
+   "Adultul poate suna la 112.",
+   "☎️"
+  ],
+  [
+   "Greața se simte la...",
+   "burtică",
+   [
+    "genunchi și coate",
+    "păr și unghii",
+    "urechi"
+   ],
+   "Greața e senzația că ți-e rău la burtă.",
+   "🤢"
+  ],
+  [
+   "Ce înseamnă greața?",
+   "senzația că ți-e rău și vrei să vomiți",
+   [
+    "o foame foarte mare înainte de prânz",
+    "o sete mare după alergat",
+    "un somn adânc după-amiaza"
+   ],
+   "Greața e senzația că vrei să vomiți."
+  ],
+  [
+   "Cui îi spui dacă te doare burta după masă?",
+   "unui adult",
+   [
+    "nimănui, ca să nu se supere",
+    "unui coleg mai mic de la grădiniță",
+    "pisicii"
+   ],
+   "Îi spunem unui adult."
+  ],
+  [
+   "Care adult te poate ajuta la școală?",
+   "doamna învățătoare",
+   [
+    "colegul de bancă",
+    "un copil din clasa întâi",
+    "nimeni"
+   ],
+   "La școală, doamna învățătoare sau asistenta."
+  ],
+  [
+   "Cine lucrează la cabinetul școlii?",
+   "asistenta",
+   [
+    "bucătarul de la cantină",
+    "portarul de la poartă",
+    "colegul de bancă"
+   ],
+   "Asistenta de la cabinetul școlii ne poate ajuta.",
+   "🩺"
+  ],
+  [
+   "Lactoza este zahărul din...",
+   "lapte",
+   [
+    "mere și pere",
+    "pâine și paste",
+    "morcovi"
+   ],
+   "Lactoza e zahărul din lapte.",
+   "🥛"
+  ],
+  [
+   "Glutenul se află în...",
+   "grâu",
+   [
+    "apă de la robinet",
+    "morcovi cruzi",
+    "mere"
+   ],
+   "Glutenul se află în grâu.",
+   "🌾"
+  ],
+  [
+   "Ce lapte aleg copiii cu intoleranță la lactoză?",
+   "lapte fără lactoză",
+   [
+    "mai mult lapte obișnuit, de vacă",
+    "lapte cu ciocolată și zahăr",
+    "lapte cu multă cafea"
+   ],
+   "Ei aleg lapte și iaurt fără lactoză."
+  ],
+  [
+   "Ce pâine aleg copiii care nu au voie gluten?",
+   "pâine fără gluten",
+   [
+    "pâine cu mai mult gluten",
+    "pâine cu ciocolată",
+    "pâine albă obișnuită"
+   ],
+   "Ei aleg pâine și paste fără gluten."
+  ],
+  [
+   "Cine poate spune dacă un copil are alergie?",
+   "medicul",
+   [
+    "colegul de bancă",
+    "vânzătorul de la magazin",
+    "vecinul de bloc"
+   ],
+   "Doar medicul poate spune.",
+   "👩‍⚕️"
+  ],
+  [
+   "Putem ghici singuri dacă un copil are alergie.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar medicul poate spune; noi nu ghicim singuri."
+  ],
+  [
+   "Ce facem înainte să dăm mâncare unui coleg?",
+   "întrebăm un adult",
+   [
+    "o ascundem sub bancă",
+    "o aruncăm la gunoi",
+    "i-o dăm repede, pe ascuns"
+   ],
+   "Nu dăm mâncare fără să întrebăm un adult."
+  ],
+  [
+   "Râdem de un coleg care are alergie?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu e vina lui; nu râdem de nimeni."
+  ],
+  [
+   "Un coleg are o alergie. Noi...",
+   "îl ajutăm și nu râdem de el",
+   [
+    "râdem de el cu toată clasa",
+    "îl lăsăm singur în pauză",
+    "îi dăm pe ascuns alimentul interzis"
+   ],
+   "Nu e vina lui că are alergie."
+  ],
+  [
+   "Ce este intoleranța?",
+   "burtica nu digeră bine un aliment",
+   [
+    "o boală a ochilor care ne face să vedem neclar",
+    "o joacă în pauză, cu mingea",
+    "o regulă de la ora de sport"
+   ],
+   "La intoleranță, burtica nu poate digera bine un aliment."
+  ],
+  [
+   "Ce simte un copil cu intoleranță după alimentul respectiv?",
+   "dureri de burtă",
+   [
+    "o mare bucurie și poftă de joacă",
+    "o putere mare în mâini",
+    "un somn foarte bun"
+   ],
+   "Copilul are dureri de burtă."
+  ],
+  [
+   "Ce produse au „fără zahăr adăugat” pe etichetă?",
+   "produse la care nu s-a pus zahăr în plus",
+   [
+    "produse care au de două ori mai mult zahăr",
+    "produse care sunt doar din zahăr",
+    "produse făcute din sare"
+   ],
+   "Fără zahăr adăugat = nu s-a pus zahăr în plus."
+  ],
+  [
+   "E bine pentru toți copiii să mănânce mai puțin zahăr.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Labo spune că e bine pentru toți."
+  ],
+  [
+   "Cine e profesorul din lecție?",
+   "Labo",
+   [
+    "Semi",
+    "Inimi",
+    "Zâna"
+   ],
+   "Labo ne-a învățat semnalele de alarmă.",
+   "🧪"
+  ],
+  [
+   "Ce faci dacă te mănâncă pielea după ce ai mâncat ceva nou?",
+   "spun unui adult",
+   [
+    "mă scarpin și tac",
+    "mai mănânc din același aliment",
+    "mă ascund în baie"
+   ],
+   "Mâncărimile pot fi semn de alergie."
+  ],
+  [
+   "Ce sunt bubițele roșii pe piele după masă?",
+   "un posibil semn de alergie",
+   [
+    "un semn că am mâncat prea puțin",
+    "un desen făcut cu carioca",
+    "un semn că e vară"
+   ],
+   "Bubițele pot fi semn de alergie."
+  ],
+  [
+   "Vărsăturile și diareea sunt semne de la...",
+   "burtică",
+   [
+    "genunchi",
+    "ochi",
+    "păr"
+   ],
+   "Sunt semne de la burtică."
+  ],
+  [
+   "Ce listă face Labo la activitate?",
+   "adulții la care poți cere ajutor",
+   [
+    "jucăriile preferate din cameră",
+    "colegii cu care mă joc",
+    "desenele animate preferate"
+   ],
+   "O listă cu adulții care ne pot ajuta."
+  ],
+  [
+   "Pe cine a scris copilul din lecție pe listă?",
+   "mama, tata, învățătoarea și asistenta",
+   [
+    "colegii de clasă și vecinii",
+    "pisica și câinele",
+    "personajele din desene"
+   ],
+   "Acestea sunt persoanele care îl pot ajuta."
+  ],
+  [
+   "Lactoza se găsește în lapte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lactoza e zahărul din lapte."
+  ],
+  [
+   "Glutenul se găsește în mere.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Glutenul se află în grâu."
+  ],
+  [
+   "Ce fel de iaurt aleg copiii cu intoleranță la lactoză?",
+   "iaurt fără lactoză",
+   [
+    "iaurt cu mai multă lactoză",
+    "iaurt cu ciocolată",
+    "iaurt cu bomboane"
+   ],
+   "Iaurtul fără lactoză e potrivit."
+  ],
+  [
+   "Ce paste aleg copiii care nu au voie gluten?",
+   "paste fără gluten",
+   [
+    "paste din grâu obișnuit",
+    "paste cu sos de ciocolată",
+    "paste cu mult zahăr"
+   ],
+   "Pastele fără gluten."
+  ],
+  [
+   "Respirația grea după masă e un semn foarte important.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Atunci chemăm imediat un adult."
+  ],
+  [
+   "Ce faci dacă vezi că un coleg are buzele umflate?",
+   "chem imediat un adult",
+   [
+    "râd de el",
+    "îi dau să mănânce mai mult",
+    "plec"
+   ],
+   "Umflarea buzelor e un semn grav."
+  ],
+  [
+   "Ce dă greața?",
+   "senzația că vrei să vomiți",
+   [
+    "senzația că vrei să cânți",
+    "senzația că vrei să alergi",
+    "senzația de bucurie"
+   ],
+   "Greața e acea senzație neplăcută."
+  ],
+  [
+   "Unde mergi la școală dacă ți-e rău?",
+   "la cabinetul școlii, cu un adult",
+   [
+    "la locul de joacă, singur",
+    "acasă, singur, fără să spui",
+    "în curte, să mă ascund"
+   ],
+   "La cabinet, cu un adult."
+  ],
+  [
+   "O alergie poate apărea la un aliment obișnuit.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "La unii copii, un aliment obișnuit poate da o alergie."
+  ],
+  [
+   "Ce aliment are lactoză?",
+   "laptele",
+   [
+    "mărul",
+    "orezul",
+    "morcovul"
+   ],
+   "Laptele are lactoză."
+  ],
+  [
+   "Ce aliment are gluten?",
+   "pâinea din grâu",
+   [
+    "mărul",
+    "laptele",
+    "ouăle"
+   ],
+   "Grâul are gluten."
+  ],
+  [
+   "Cum îi spunem unui adult că ne e rău?",
+   "îi spunem ce simțim și unde ne doare",
+   [
+    "ne ascundem fără să spunem nimic",
+    "plângem fără să explicăm nimic",
+    "fugim acasă singuri"
+   ],
+   "Explicăm ce simțim."
+  ],
+  [
+   "De ce nu râdem de un coleg cu alergie?",
+   "nu e vina lui",
+   [
+    "pentru că e foarte amuzant",
+    "pentru că așa face toată clasa",
+    "pentru că el râde primul"
+   ],
+   "Alergia nu e vina nimănui."
+  ],
+  [
+   "Ce simți dacă ai mâncărimi?",
+   "îți vine să te scarpini",
+   [
+    "îți vine să cânți tare",
+    "îți vine să dormi",
+    "îți e sete"
+   ],
+   "Mâncărimea te face să te scarpini."
+  ],
+  [
+   "Medicul ne spune ce alimente să evităm.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Doar medicul poate spune dacă avem alergie sau intoleranță."
+  ],
+  [
+   "Ce faci dacă un coleg îți oferă un biscuit, dar tu ai alergie la ouă?",
+   "întreb un adult dacă are ouă",
+   [
+    "îl mănânc repede",
+    "îl mănânc pe jumătate",
+    "nu spun nimic"
+   ],
+   "Întrebăm înainte de a mânca."
+  ],
+  [
+   "Ce semn de alergie se vede pe față?",
+   "umflarea buzelor",
+   [
+    "un zâmbet mare",
+    "ochii închiși de somn",
+    "obrajii roșii de la fugă"
+   ],
+   "Umflarea feței sau buzelor e semn de alergie."
+  ],
+  [
+   "Ce fel de produse poate alege un copil care trebuie să fie atent la zahăr?",
+   "fără zahăr adăugat",
+   [
+    "cu foarte mult zahăr",
+    "doar dulciuri",
+    "doar sucuri dulci"
+   ],
+   "Produsele fără zahăr adăugat."
+  ],
+  [
+   "Cine te ajută acasă dacă ți-e rău după masă?",
+   "părinții",
+   [
+    "jucăriile",
+    "televizorul",
+    "nimeni"
+   ],
+   "Acasă te ajută părinții."
+  ],
+  [
+   "Cine te ajută la bunici dacă ți-e rău?",
+   "bunicii",
+   [
+    "găinile din curte",
+    "pisica",
+    "nimeni"
+   ],
+   "Bunicii sunt adulți care te pot ajuta."
+  ],
+  [
+   "Ce cuvânt înseamnă că digerăm greu un aliment?",
+   "intoleranță",
+   [
+    "prietenie",
+    "vacanță",
+    "bucurie"
+   ],
+   "Intoleranța: burtica nu digeră bine."
+  ],
+  [
+   "Ce faci dacă ți se umflă buzele după masă?",
+   "chem un adult",
+   [
+    "mă uit în oglindă și aștept, fără să spun",
+    "mai mănânc din același aliment",
+    "mă joc mai departe în curte"
+   ],
+   "Umflarea buzelor e un semn grav."
+  ],
+  [
+   "Ce simți la diaree?",
+   "burtica deranjată",
+   [
+    "o foame mare de dulciuri",
+    "o putere mare în picioare",
+    "o bucurie mare"
+   ],
+   "Diareea e un semn de la burtică."
+  ],
+  [
+   "Cine face lista cu adulții de ajutor, la activitate?",
+   "copilul",
+   [
+    "doar vânzătorul de la magazin",
+    "doar polițistul de la colț",
+    "doar șoferul autobuzului"
+   ],
+   "Fiecare copil își face lista."
+  ],
+  [
+   "Ce cereale au gluten?",
+   "grâul",
+   [
+    "orezul fiert, alb",
+    "porumbul copt pe grătar",
+    "cartofii prăjiți"
+   ],
+   "Glutenul se află în grâu."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce semne de alergie se văd pe piele?",
+   "pete roșii, bubițe și mâncărimi",
+   [
+    "piele bronzată după o zi la mare",
+    "pistrui care apar vara la soare",
+    "zgârieturi de la joacă în parc"
+   ],
+   "Alergia se poate vedea pe piele."
+  ],
+  [
+   "Care sunt semnele foarte importante, când chemăm imediat un adult?",
+   "respirația grea și umflarea feței sau a gâtului",
+   [
+    "o ușoară foame înainte de prânz, la ultima oră",
+    "puțină sete după joacă în curte, în pauza mare",
+    "un căscat după ora de citire, când e cald în clasă"
+   ],
+   "Atunci chemăm imediat un adult."
+  ],
+  [
+   "Ce semne vin de la burtică?",
+   "greața, vărsăturile și diareea",
+   [
+    "mâncărimea pielii de pe mâini",
+    "umflarea buzelor și a ochilor",
+    "strănutul și nasul înfundat"
+   ],
+   "Acestea sunt semne gastrointestinale."
+  ],
+  [
+   "După masă, un coleg are fața umflată și respiră greu. Ce faci?",
+   "chem imediat un adult",
+   [
+    "aștept să treacă și mă joc mai departe",
+    "îi dau apă și plec la joacă",
+    "îi spun să se culce în bancă"
+   ],
+   "E o urgență: chemăm imediat un adult."
+  ],
+  [
+   "Ce face adultul când un copil respiră greu după masă?",
+   "poate suna la 112",
+   [
+    "îl lasă să se odihnească singur",
+    "îi dă mai multă mâncare",
+    "îl trimite acasă pe jos"
+   ],
+   "Adultul poate suna la 112."
+  ],
+  [
+   "După masă te doare burta și ai greață. Cui îi spui?",
+   "unui adult",
+   [
+    "nimănui, poate trece",
+    "unui coleg mai mic",
+    "colegului de bancă, în secret"
+   ],
+   "Îi spunem unui adult."
+  ],
+  [
+   "Ce adulți te pot ajuta la școală?",
+   "doamna învățătoare și asistenta",
+   [
+    "doar colegii din clasa a patra",
+    "nimeni, trebuie să te descurci",
+    "doar copiii de la grădiniță"
+   ],
+   "La școală: învățătoarea și asistenta."
+  ],
+  [
+   "Care este diferența dintre alergie și intoleranță?",
+   "la intoleranță burtica nu digeră bine; alergia poate da și pete, umflături",
+   [
+    "sunt exact același lucru, doar că au două nume diferite, pe care le folosesc medicii",
+    "intoleranța se vede doar pe piele, iar alergia doar la dinți",
+    "alergia apare doar iarna, iar intoleranța doar vara, la mare"
+   ],
+   "Intoleranța e altceva decât alergia."
+  ],
+  [
+   "Ce este lactoza?",
+   "zahărul din lapte",
+   [
+    "o vitamină din morcovi",
+    "o substanță din grâu",
+    "un fel de sare"
+   ],
+   "Lactoza e zahărul din lapte."
+  ],
+  [
+   "Ce este glutenul?",
+   "o substanță din grâu",
+   [
+    "zahărul din lapte",
+    "o vitamină din fructe",
+    "un fel de apă"
+   ],
+   "Glutenul se află în grâu."
+  ],
+  [
+   "Ce aleg copiii cu intoleranță la lactoză?",
+   "lapte și iaurt fără lactoză",
+   [
+    "lapte obișnuit, mai mult",
+    "brânză cu mai multă lactoză",
+    "lapte cu ciocolată"
+   ],
+   "Ei aleg produse fără lactoză."
+  ],
+  [
+   "Ce aleg copiii care nu au voie gluten?",
+   "pâine și paste fără gluten",
+   [
+    "pâine albă din grâu",
+    "paste din grâu dur",
+    "biscuiți din făină de grâu"
+   ],
+   "Produsele fără gluten."
+  ],
+  [
+   "Cine poate spune dacă un copil are alergie sau intoleranță?",
+   "doar medicul",
+   [
+    "orice coleg de clasă",
+    "vânzătorul de la magazin",
+    "copilul, singur, ghicind"
+   ],
+   "Noi nu ghicim singuri."
+  ],
+  [
+   "De ce nu dăm din mâncarea noastră unui coleg fără să întrebăm un adult?",
+   "colegul poate avea o alergie",
+   [
+    "pentru că mâncarea noastră e prea bună",
+    "pentru că e interzis să împărțim",
+    "pentru că mâncarea se strică"
+   ],
+   "Colegul poate avea o alergie sau intoleranță."
+  ],
+  [
+   "Vrei să-i dai colegului din sandvișul tău. Ce faci întâi?",
+   "întreb un adult",
+   [
+    "i-l dau repede, pe ascuns",
+    "îl ascund în bancă",
+    "îl arunc"
+   ],
+   "Întrebăm întâi un adult."
+  ],
+  [
+   "Cum ne purtăm cu un coleg care are alergie?",
+   "îl ajutăm și nu râdem de el",
+   [
+    "râdem de el că nu poate mânca orice",
+    "îl lăsăm deoparte la petreceri",
+    "îi dăm pe ascuns ce nu are voie"
+   ],
+   "Nu e vina lui."
+  ],
+  [
+   "Ce înseamnă „fără zahăr adăugat”?",
+   "nu s-a pus zahăr în plus",
+   [
+    "are dublu zahăr",
+    "are doar zahăr",
+    "nu are niciun gust"
+   ],
+   "Nu s-a adăugat zahăr."
+  ],
+  [
+   "De ce e bine pentru toți copiii să mănânce mai puțin zahăr?",
+   "zahărul mult strică dinții și sănătatea",
+   [
+    "zahărul ne face mai înalți și mai puternici",
+    "zahărul ne dă calciu pentru oase și dinți",
+    "zahărul e cea mai bună mâncare pentru creier"
+   ],
+   "E bine pentru toți să mâncăm mai puțin zahăr."
+  ],
+  [
+   "Ce facem dacă vedem pete roșii pe pielea unui coleg după masă?",
+   "anunțăm un adult",
+   [
+    "ne facem că nu vedem",
+    "râdem de el",
+    "îi dăm mai multă mâncare"
+   ],
+   "Petele roșii pot fi alergie."
+  ],
+  [
+   "Ce semne are un copil cu intoleranță la lactoză după ce bea lapte obișnuit?",
+   "dureri de burtă",
+   [
+    "pete albastre pe mâini",
+    "păr mai lung",
+    "ochi verzi"
+   ],
+   "Intoleranța dă dureri de burtă."
+  ],
+  [
+   "De ce lista cu adulții de ajutor e utilă?",
+   "știm repede pe cine să chemăm când ne e rău",
+   [
+    "ca s-o lipim pe frigider doar ca decor",
+    "ca să știm cui să dăm temele",
+    "nu e utilă"
+   ],
+   "Știm pe cine să chemăm."
+  ],
+  [
+   "Ce adulți poți pune pe lista de ajutor acasă?",
+   "părinții",
+   [
+    "colegii de bancă",
+    "prietenii de joacă de 7 ani",
+    "pisica"
+   ],
+   "Acasă, părinții."
+  ],
+  [
+   "Care semn arată că o alergie e gravă?",
+   "respiră greu",
+   [
+    "îi e puțin sete",
+    "vrea să se joace",
+    "cască"
+   ],
+   "Respirația grea e foarte importantă."
+  ],
+  [
+   "Ce face un copil care simte greață după masă la cantină?",
+   "spune imediat doamnei învățătoare",
+   [
+    "mai mănâncă o porție, ca să-i treacă greața",
+    "aleargă în curte, ca să uite de burtică",
+    "tace până acasă și nu spune nimănui nimic"
+   ],
+   "Spunem unui adult."
+  ],
+  [
+   "Ce aliment ar putea da dureri de burtă unui copil cu intoleranță la gluten?",
+   "o felie de pâine din grâu",
+   [
+    "un măr",
+    "un pahar cu apă",
+    "un morcov"
+   ],
+   "Pâinea din grâu are gluten."
+  ],
+  [
+   "Ce aliment e potrivit pentru un copil cu intoleranță la lactoză?",
+   "un măr",
+   [
+    "un pahar cu lapte obișnuit",
+    "un iaurt obișnuit",
+    "o înghețată cu lapte"
+   ],
+   "Mărul nu are lactoză."
+  ],
+  [
+   "Ce aliment e potrivit pentru un copil care nu are voie gluten?",
+   "un cartof copt",
+   [
+    "o felie de pâine albă",
+    "o porție de paste din grâu",
+    "un biscuit din făină"
+   ],
+   "Cartoful nu are gluten."
+  ],
+  [
+   "Ce este 112?",
+   "numărul pentru urgențe",
+   [
+    "numărul clasei noastre",
+    "numărul de la autobuz",
+    "un număr de la loto"
+   ],
+   "112 e numărul de urgență."
+  ],
+  [
+   "Cine sună la 112, după lecție?",
+   "un adult",
+   [
+    "copiii, în joacă",
+    "oricine, ca să glumească",
+    "nimeni, niciodată"
+   ],
+   "Adultul poate suna la 112."
+  ],
+  [
+   "De ce nu ne jucăm sunând la 112?",
+   "e pentru urgențe adevărate",
+   [
+    "pentru că e scump",
+    "pentru că e greu de format",
+    "pentru că nu răspunde nimeni"
+   ],
+   "112 e doar pentru urgențe."
+  ],
+  [
+   "Ce face corpul când un aliment nu îi face bine?",
+   "ne dă semnale de alarmă",
+   [
+    "ne face să cântăm",
+    "ne face mai înalți",
+    "nu face nimic"
+   ],
+   "Corpul ne dă semne."
+  ],
+  [
+   "Ce copil face bine?",
+   "Ana, care spune mamei că o mănâncă pielea după căpșuni",
+   [
+    "Ion, care se scarpină și nu spune nimic nimănui acasă",
+    "Dan, care mai mănâncă din același aliment, ca să vadă dacă trece",
+    "Mihai, care își ascunde petele sub mânecile bluzei"
+   ],
+   "Ana îi spune unui adult."
+  ],
+  [
+   "Ce faci dacă după ce ai mâncat nuci te ustură gura și ți se umflă buzele?",
+   "spun imediat unui adult",
+   [
+    "mai mănânc nuci ca să treacă",
+    "mă duc să mă culc",
+    "nu spun nimănui"
+   ],
+   "Umflarea buzelor e un semn grav."
+  ],
+  [
+   "Ce înseamnă „digerare”?",
+   "burtica transformă mâncarea",
+   [
+    "mâncarea se gătește în oală",
+    "mâncarea se pune în frigider",
+    "mâncarea se aruncă"
+   ],
+   "Burtica digeră mâncarea."
+  ],
+  [
+   "Ce produse pot avea scris pe etichetă „fără lactoză”?",
+   "lapte și iaurt",
+   [
+    "mere și pere",
+    "apă și ceai",
+    "morcovi și varză"
+   ],
+   "Produsele din lapte fără lactoză."
+  ],
+  [
+   "Ce produse pot avea scris pe etichetă „fără gluten”?",
+   "pâine și paste",
+   [
+    "lapte și iaurt",
+    "ouă",
+    "carne"
+   ],
+   "Produsele din cereale fără gluten."
+  ],
+  [
+   "Ce faci dacă ai o intoleranță și mergi la o petrecere?",
+   "întreb un adult ce mâncare e potrivită pentru mine",
+   [
+    "mănânc orice, ca să nu observe nimeni ce am eu",
+    "nu mănânc nimic și nu spun nimănui de ce nu mănânc",
+    "mănânc dublu, ca să mă satur pentru toată ziua"
+   ],
+   "Un adult ne ajută să alegem."
+  ],
+  [
+   "Ce aliment ar trebui evitat de un copil alergic la arahide, după sfatul medicului?",
+   "arahidele",
+   [
+    "merele",
+    "orezul",
+    "apa"
+   ],
+   "Alimentul la care e alergic."
+  ],
+  [
+   "Ce faci dacă un coleg spune că e alergic la lapte?",
+   "nu-i ofer nimic cu lapte fără să întreb un adult",
+   [
+    "îi ofer o înghețată cu lapte, ca să-l înveselesc",
+    "râd de el împreună cu ceilalți colegi din clasă",
+    "îi spun că alergia nu există și să bea lapte"
+   ],
+   "Respectăm alergia lui."
+  ],
+  [
+   "Ce faci dacă îți e rău, dar ți-e rușine să spui?",
+   "spun totuși unui adult, e important",
+   [
+    "tac și sper să treacă de la sine, până acasă",
+    "mă ascund la toaletă până se termină ora",
+    "aștept până mâine dimineață și văd atunci"
+   ],
+   "Sănătatea e mai importantă decât rușinea."
+  ],
+  [
+   "Ce face asistenta de la cabinetul școlii?",
+   "ne ajută când ne e rău",
+   [
+    "ne dă teme",
+    "ne predă matematica",
+    "gătește la cantină"
+   ],
+   "Asistenta ajută copiii bolnavi."
+  ],
+  [
+   "Ce semn de alergie ține de respirație?",
+   "respirația grea",
+   [
+    "căscatul",
+    "fluieratul",
+    "cântatul"
+   ],
+   "Respirația grea e semn grav."
+  ],
+  [
+   "Ce aliment din lecție are zahărul numit lactoză?",
+   "laptele",
+   [
+    "pâinea",
+    "mărul",
+    "peștele"
+   ],
+   "Lactoza e în lapte."
+  ],
+  [
+   "Unde găsim informația „fără gluten” sau „fără lactoză”?",
+   "pe eticheta produsului",
+   [
+    "pe raftul de jucării",
+    "pe bonul de autobuz",
+    "pe tabla din clasă"
+   ],
+   "O citim pe etichetă cu un adult."
+  ],
+  [
+   "Ce înseamnă că un coleg are „dietă specială”?",
+   "mănâncă doar alimentele pe care i le permite medicul",
+   [
+    "mănâncă doar dulciuri și prăjituri, cât vrea el",
+    "mănâncă cât vrea, din toate, fără nicio grijă",
+    "nu mănâncă deloc nimic la școală, toată ziua"
+   ],
+   "Dieta specială e recomandată de medic."
+  ],
+  [
+   "Ce faci dacă vezi că un copil mic de la grădiniță se înroșește și respiră greu după gustare?",
+   "chem imediat un adult",
+   [
+    "îi dau apă și plec",
+    "râd",
+    "îl iau în brațe și fug"
+   ],
+   "Urgență: chemăm un adult."
+  ],
+  [
+   "Ce simptom NU ține de burtică?",
+   "mâncărimea pielii",
+   [
+    "greața",
+    "vărsăturile",
+    "diareea"
+   ],
+   "Mâncărimea e pe piele."
+  ],
+  [
+   "Ce simptom NU ține de piele?",
+   "diareea",
+   [
+    "petele roșii",
+    "bubițele",
+    "mâncărimea"
+   ],
+   "Diareea e de la burtică."
+  ],
+  [
+   "Ce număr sună un adult când un copil respiră greu?",
+   "112",
+   [
+    "numărul de la pizzerie, ca să comande",
+    "numărul bunicii, să-i povestească",
+    "numărul școlii, ca să anunțe o absență"
+   ],
+   "112 e numărul de urgență."
+  ],
+  [
+   "Ce aliment fără lactoză poate bea un copil cu intoleranță?",
+   "lapte fără lactoză",
+   [
+    "lapte obișnuit de vacă, cu zahăr",
+    "lapte cu ciocolată, din cutie",
+    "lapte bătut obișnuit, de la magazin"
+   ],
+   "Există lapte fără lactoză."
+  ],
+  [
+   "Ce faci cu o gustare de la un coleg, dacă nu știi ce conține?",
+   "întreb un adult",
+   [
+    "o mănânc repede, cât nu se uită nimeni",
+    "o gust puțin, ca să văd dacă îmi place",
+    "o împart cu toată clasa, fără să întreb"
+   ],
+   "Întrebăm un adult."
+  ],
+  [
+   "Cine stabilește ce alimente evită un copil cu alergie?",
+   "medicul",
+   [
+    "colegii din clasă, prin vot",
+    "vânzătoarea de la chioșcul de lângă școală",
+    "copilul, după ce ghicește singur"
+   ],
+   "Doar medicul poate spune."
+  ],
+  [
+   "Ce semn de alergie apare pe gură?",
+   "buze umflate",
+   [
+    "dinți mai albi, ca după periaj",
+    "un zâmbet mare, de bucurie",
+    "limba roșie de la acadea"
+   ],
+   "Umflarea buzelor e un semn de alergie."
+  ],
+  [
+   "Ce simptom ține de piele?",
+   "mâncărimea",
+   [
+    "greața de după prânz",
+    "vărsăturile de după masă",
+    "diareea"
+   ],
+   "Mâncărimea e pe piele."
+  ],
+  [
+   "Ce înseamnă intoleranța la gluten?",
+   "burtica nu digeră grâul",
+   [
+    "pielea se face albastră de la lapte",
+    "ochii lăcrimează de la ceapă",
+    "părul cade de la morcovi"
+   ],
+   "Glutenul e în grâu."
+  ]
+ ],
+ "greu": [
+  [
+   "Ioana a mâncat căpșuni și acum are pete roșii și mâncărimi pe mâini. Ce poate fi și ce face?",
+   "poate fi alergie; spune imediat unui adult",
+   [
+    "e normal după căpșuni; mai mănâncă un castron întreg",
+    "e de la soare; nu spune nimic și merge la joacă afară",
+    "e de la joacă; se scarpină și tace până a doua zi"
+   ],
+   "Petele și mâncărimile pot fi alergie."
+  ],
+  [
+   "Mihai are fața umflată și respiră greu după prânz. Ce e cel mai important?",
+   "să cheme imediat un adult, care poate suna la 112",
+   [
+    "să aștepte până mâine să vadă dacă trece de la sine",
+    "să bea un suc carbogazos rece și să meargă la joacă",
+    "să meargă singur acasă pe jos, fără să anunțe pe cineva"
+   ],
+   "E o urgență."
+  ],
+  [
+   "Care semn e mai grav: o mâncărime ușoară sau respirația grea?",
+   "respirația grea",
+   [
+    "mâncărimea ușoară",
+    "sunt la fel de ușoare",
+    "niciunul nu contează"
+   ],
+   "Respirația grea cere ajutor imediat."
+  ],
+  [
+   "Elena are dureri de burtă de fiecare dată când bea lapte obișnuit, dar nu are pete pe piele. Ce ar putea fi?",
+   "o intoleranță la lactoză, aflată de la medic",
+   [
+    "o alergie la apă, care se vede doar pe burtă",
+    "o boală a ochilor, de la prea mult televizor",
+    "nimic, așa e normal la toți copiii de vârsta ei"
+   ],
+   "Medicul poate spune; poate fi intoleranță la lactoză."
+  ],
+  [
+   "Ce ar putea alege Elena, dacă medicul spune că are intoleranță la lactoză?",
+   "lapte și iaurt fără lactoză",
+   [
+    "mai mult lapte obișnuit",
+    "brânză cu multă lactoză",
+    "înghețată cu lapte"
+   ],
+   "Produse fără lactoză."
+  ],
+  [
+   "Andrei nu are voie gluten. Care mic dejun e potrivit pentru el?",
+   "ouă cu legume și pâine fără gluten",
+   [
+    "sandviș cu pâine albă din grâu",
+    "paste din grâu dur",
+    "biscuiți din făină de grâu"
+   ],
+   "Fără gluten."
+  ],
+  [
+   "Ce greșeală face un copil care spune: „Cred că am alergie, așa că nu mai mănânc nimic”?",
+   "doar medicul poate spune ce alergie are",
+   [
+    "nicio greșeală",
+    "trebuie să mănânce mai mult",
+    "trebuie să mănânce doar dulciuri"
+   ],
+   "Nu ghicim singuri; mergem la medic."
+  ],
+  [
+   "Un coleg îți cere din sandviș, iar tu nu știi dacă are alergii. Ce faci?",
+   "întreb un adult înainte",
+   [
+    "i-l dau tot",
+    "îi dau doar pâinea",
+    "îi spun să ia singur"
+   ],
+   "Întrebăm un adult."
+  ],
+  [
+   "Care este o greșeală față de un coleg cu alergie?",
+   "să râzi de el că nu poate mânca tort",
+   [
+    "să-l ajuți să afle ce poate mânca",
+    "să anunți un adult dacă i se face rău",
+    "să-l inviți la joacă"
+   ],
+   "Nu râdem de nimeni."
+  ],
+  [
+   "Ce au în comun lactoza și glutenul?",
+   "pot da intoleranțe unor copii",
+   [
+    "sunt amândouă în mere și în pere coapte",
+    "sunt amândouă vitamine pentru ochi și piele",
+    "sunt amândouă în apa de la robinet"
+   ],
+   "Unii copii nu le digeră bine."
+  ],
+  [
+   "Prin ce se deosebesc lactoza și glutenul?",
+   "lactoza e în lapte, glutenul în grâu",
+   [
+    "lactoza e în grâu, glutenul în lapte",
+    "amândouă sunt în carne",
+    "amândouă sunt în fructe"
+   ],
+   "Lactoza – lapte; glutenul – grâu."
+  ],
+  [
+   "Pe o pâine scrie „fără gluten”. Pentru cine e potrivită?",
+   "pentru copiii care nu au voie gluten",
+   [
+    "doar pentru copiii alergici la lapte",
+    "pentru nimeni",
+    "doar pentru adulți"
+   ],
+   "Fără gluten = pentru intoleranța la gluten."
+  ],
+  [
+   "Ce faci dacă te simți rău după masă, dar învățătoarea e ocupată?",
+   "îi spun oricum sau merg cu un coleg la asistentă",
+   [
+    "tac până se termină ora și abia apoi spun cuiva",
+    "fug acasă singur, fără să anunț pe nimeni de la școală",
+    "mă ascund în curte până trece de la sine"
+   ],
+   "Cerem ajutor de la un adult."
+  ],
+  [
+   "Ce semn de la burtică cere ajutorul unui adult?",
+   "vărsăturile",
+   [
+    "o foame mică",
+    "un chiorăit înainte de prânz",
+    "o sete mică"
+   ],
+   "Vărsăturile sunt semn de alarmă."
+  ],
+  [
+   "Ce ar trebui să conțină lista ta cu adulți de ajutor?",
+   "oameni de acasă, de la școală și de la bunici",
+   [
+    "doar colegi de clasă și prieteni de joacă din parc",
+    "doar personaje din poveștile și desenele preferate",
+    "numai vecini necunoscuți de pe strada noastră"
+   ],
+   "Adulți din locurile unde stai."
+  ],
+  [
+   "De ce trebuie să știm numele adulților care ne pot ajuta?",
+   "ca să-i chemăm repede când e nevoie",
+   [
+    "ca să le dăm temele noastre să ni le facă",
+    "ca să le facem cadouri de ziua lor",
+    "nu trebuie să știm, ne ajută oricine trece"
+   ],
+   "Știm pe cine să chemăm."
+  ],
+  [
+   "Care afirmație despre intoleranță e adevărată?",
+   "burtica nu digeră bine un aliment",
+   [
+    "pielea devine albastră",
+    "e același lucru cu o răceală",
+    "trece dacă mâncăm mai mult"
+   ],
+   "La intoleranță, burtica nu digeră bine."
+  ],
+  [
+   "Care afirmație despre alergie e adevărată?",
+   "poate da pete, mâncărimi, umflături sau respirație grea",
+   [
+    "e mereu doar o durere de cap ușoară, care trece repede",
+    "nu are niciun semn și nu se vede niciodată nimic",
+    "se vindecă mâncând și mai mult din alimentul respectiv"
+   ],
+   "Alergia are mai multe semne."
+  ],
+  [
+   "Un copil a mâncat o prăjitură și acum strănută. A doua zi strănută iar, fără prăjitură. Ce poate spune?",
+   "doar medicul poate afla cauza",
+   [
+    "sigur e alergie la prăjitură",
+    "sigur nu e nimic",
+    "sigur e de la apă"
+   ],
+   "Nu ghicim singuri."
+  ],
+  [
+   "Ce faci dacă la o aniversare un coleg alergic la ouă vrea tort?",
+   "îl ajut să întrebe un adult dacă tortul are ouă",
+   [
+    "îi dau o felie mare repede, ca să nu se supere",
+    "râd de el împreună cu ceilalți invitați",
+    "îi spun că alergia nu există și să mănânce tot"
+   ],
+   "Adultul verifică ingredientele."
+  ],
+  [
+   "Ce produs ar fi potrivit pentru un copil căruia medicul i-a spus să fie atent la zahăr?",
+   "iaurt fără zahăr adăugat",
+   [
+    "suc cu mult zahăr",
+    "bomboane colorate",
+    "ciocolată cu caramel"
+   ],
+   "Fără zahăr adăugat."
+  ],
+  [
+   "De ce nu e vina copilului că are alergie?",
+   "corpul lui reacționează așa, fără să vrea el",
+   [
+    "pentru că a mâncat prea mult din alimentul acela",
+    "pentru că nu s-a spălat pe mâini înainte de masă",
+    "pentru că a vrut el să aibă alergie, ca să fie altfel"
+   ],
+   "Alergia nu e alegerea nimănui."
+  ],
+  [
+   "Ce poți face ca prieten pentru un coleg cu intoleranță la gluten?",
+   "îl ajut să aleagă gustări fără gluten, cu un adult",
+   [
+    "îi dau pe ascuns biscuiți din grâu, ca să guste și el",
+    "râd de pâinea lui specială și le spun și altora",
+    "nu mai stau cu el la masă și nici în pauze"
+   ],
+   "Prietenii se ajută."
+  ],
+  [
+   "Ce semn arată că trebuie chemat ajutorul IMEDIAT?",
+   "umflarea gâtului",
+   [
+    "o mică mâncărime pe braț",
+    "o burtică puțin plină",
+    "un căscat"
+   ],
+   "Umflarea gâtului e foarte gravă."
+  ],
+  [
+   "Ce face un adult când sună la 112?",
+   "cere ajutor medical urgent",
+   [
+    "comandă o pizza",
+    "întreabă de vreme",
+    "cere un taxi pentru joacă"
+   ],
+   "112 e pentru urgențe."
+  ],
+  [
+   "Care dintre acestea e o reacție corectă la greață după masă?",
+   "mă opresc din mâncat și spun unui adult",
+   [
+    "mănânc repede desertul, ca să-mi treacă greața",
+    "alerg în curte, ca să uit de burtică",
+    "beau un suc carbogazos mare, ca să-mi fie mai bine"
+   ],
+   "Spunem unui adult."
+  ],
+  [
+   "Ce înseamnă că o alergie poate apărea la un aliment „obișnuit”?",
+   "chiar și un aliment pe care îl mănâncă alții poate face rău unui copil",
+   [
+    "doar alimentele ciudate și rare dau alergii",
+    "alimentele obișnuite nu fac rău nimănui, niciodată",
+    "alergiile apar doar la medicamente, nu la mâncare"
+   ],
+   "Alimentele obișnuite pot da alergii."
+  ],
+  [
+   "Un copil cu alergie la fructe de mare e la mare. Ce face înainte să mănânce o supă de pește?",
+   "întreabă un adult dacă are fructe de mare",
+   [
+    "o mănâncă repede, ca să nu se răcească",
+    "gustă doar puțin, să vadă dacă îi face rău",
+    "nu întreabă pe nimeni, pentru că e în vacanță"
+   ],
+   "Verificăm ingredientele."
+  ],
+  [
+   "Câte semne de la burtică numește lecția?",
+   "3: greață, vărsături, diaree",
+   [
+    "1: doar foamea dinaintea prânzului",
+    "5: toate se văd pe piele, ca pete",
+    "2: strănutul și tusea de la răceală"
+   ],
+   "Greața, vărsăturile și diareea."
+  ],
+  [
+   "Câte locuri numește copilul din lecție pentru adulții de ajutor?",
+   "3: acasă, la școală, la bunici",
+   [
+    "1: doar acasă",
+    "5: peste tot",
+    "2: doar la școală și în parc"
+   ],
+   "Acasă, la școală și la bunici."
+  ],
+  [
+   "Care adult de pe listă e la școală?",
+   "asistenta",
+   [
+    "mama",
+    "bunicul",
+    "tata"
+   ],
+   "Asistenta e la cabinetul școlii."
+  ],
+  [
+   "Dacă un copil cu intoleranță la lactoză vrea brânză, ce face?",
+   "alege brânză fără lactoză, cu un adult",
+   [
+    "mănâncă orice brânză, cât de multă vrea el",
+    "mănâncă o porție dublă, ca să se obișnuiască",
+    "nu întreabă pe nimeni și ia din frigider"
+   ],
+   "Există produse fără lactoză."
+  ],
+  [
+   "Ce copil se poartă greșit?",
+   "Radu, care râde că Ana mănâncă pâine fără gluten",
+   [
+    "Elena, care o întreabă pe Ana ce poate mânca la petrecere",
+    "Dan, care cheamă un adult când Anei i se face rău după masă",
+    "Ioana, care o invită pe Ana la joacă în fiecare pauză"
+   ],
+   "Nu râdem de nimeni."
+  ],
+  [
+   "De ce nu împărțim mâncarea la școală fără un adult, chiar dacă vrem să fim buni?",
+   "colegul poate avea o alergie pe care nu o știm",
+   [
+    "pentru că e interzis să fim buni cu colegii noștri",
+    "pentru că mâncarea se termină și nu mai rămâne pentru noi",
+    "pentru că nu e frumos să dăm din mâncarea noastră"
+   ],
+   "Siguranța colegului e importantă."
+  ],
+  [
+   "Ce semn de alergie se poate vedea pe gât?",
+   "umflarea",
+   [
+    "bronzul",
+    "pistruii",
+    "un lănțișor"
+   ],
+   "Umflarea gâtului e semn grav."
+  ],
+  [
+   "Ce aliment din lecție poate fi un exemplu de aliment cu gluten?",
+   "pâinea din grâu",
+   [
+    "laptele fără lactoză",
+    "mărul",
+    "cartoful"
+   ],
+   "Grâul are gluten."
+  ],
+  [
+   "Ce aliment din lecție poate fi un exemplu de aliment cu lactoză?",
+   "iaurtul obișnuit",
+   [
+    "pâinea fără gluten",
+    "mărul",
+    "orezul"
+   ],
+   "Iaurtul obișnuit are lactoză."
+  ],
+  [
+   "Ce faci dacă un coleg se simte rău, dar spune „nu spune nimănui”?",
+   "spun totuși unui adult, ca să-l ajute",
+   [
+    "păstrez secretul, chiar dacă lui îi e tot mai rău",
+    "râd de el și le spun colegilor să nu-l ajute",
+    "plec la joacă și îl las singur în clasă"
+   ],
+   "Sănătatea lui e mai importantă."
+  ],
+  [
+   "Care e diferența dintre un semn ușor și unul grav?",
+   "semnul grav cere ajutor imediat, ca respirația grea",
+   [
+    "semnul ușor e mereu mai periculos decât cel grav",
+    "nu e nicio diferență, toate semnele sunt la fel",
+    "semnele grave trec singure, fără niciun ajutor"
+   ],
+   "Respirația grea și umflarea gâtului sunt grave."
+  ],
+  [
+   "Ce ar fi o gustare sigură pentru un copil cu intoleranță la lactoză și la gluten?",
+   "un măr",
+   [
+    "un sandviș cu brânză obișnuită",
+    "biscuiți din grâu cu lapte",
+    "o budincă de lapte"
+   ],
+   "Mărul nu are lactoză și nici gluten."
+  ],
+  [
+   "Ce informație dai adultului când îți e rău?",
+   "ce am mâncat și ce simt",
+   [
+    "ce desene animate am văzut aseară",
+    "ce jucării noi am primit de ziua mea",
+    "ce vreme e afară și dacă plouă"
+   ],
+   "Adultul trebuie să știe ce s-a întâmplat."
+  ],
+  [
+   "Ce face un copil responsabil cu alergie?",
+   "își cunoaște alergia și întreabă înainte de a mânca",
+   [
+    "mănâncă orice i se oferă, ca să nu supere pe nimeni",
+    "ascunde alergia de adulți, ca să nu-și facă griji",
+    "gustă alimentele necunoscute, ca să vadă dacă îi fac rău"
+   ],
+   "Întreabă înainte."
+  ],
+  [
+   "Pe lista Anei sunt mama, tata și doamna învățătoare. Pe cine ar mai putea adăuga, de la școală?",
+   "asistenta de la cabinet",
+   [
+    "colegul de bancă",
+    "un copil de la grădiniță",
+    "cățelul vecinului"
+   ],
+   "Asistenta e un adult de la școală."
+  ],
+  [
+   "Ce înseamnă că nu „ghicim singuri” o alergie?",
+   "mergem la medic să afle ce avem",
+   [
+    "ghicim după culoarea mâncării",
+    "întrebăm un coleg",
+    "căutăm singuri pe telefon"
+   ],
+   "Doar medicul poate spune."
+  ],
+  [
+   "Ce alegere e bună pentru o clasă cu un coleg alergic la arahide, la o petrecere?",
+   "gustări fără arahide, alese cu adulții",
+   [
+    "o tavă mare de biscuiți cu arahide pentru toată clasa",
+    "un tort cu alune și arahide, decorat frumos",
+    "nimic pentru colegul alergic, doar pentru ceilalți"
+   ],
+   "Toți pot mânca în siguranță."
+  ],
+  [
+   "De ce e important să știi ce simte corpul după masă?",
+   "ca să observi semnalele de alarmă la timp",
+   [
+    "ca să știi când să mănânci mai mult",
+    "ca să ghicești ce desert urmează",
+    "nu e important"
+   ],
+   "Semnalele de alarmă trebuie observate."
+  ],
+  [
+   "Ce semn cere ajutor imediat: o pată mică pe mână sau gâtul umflat?",
+   "gâtul umflat",
+   [
+    "pata mică de pe mână, care nu doare",
+    "amândouă sunt la fel de ușoare",
+    "niciunul, trec singure"
+   ],
+   "Umflarea gâtului e foarte gravă."
+  ],
+  [
+   "Ana bea lapte fără lactoză. Ce problemă are probabil, spusă de medic?",
+   "intoleranță la lactoză",
+   [
+    "alergie la mere și pere",
+    "intoleranță la apa de la robinet",
+    "o problemă la ochi, de la televizor"
+   ],
+   "Laptele fără lactoză e pentru intoleranța la lactoză."
+  ],
+  [
+   "Ce aliment e sigur pentru un copil care nu are voie gluten și nici lactoză?",
+   "o pară",
+   [
+    "un sandviș cu pâine albă și cașcaval",
+    "un iaurt obișnuit cu biscuiți din grâu",
+    "o budincă de lapte cu pișcoturi"
+   ],
+   "Fructele nu au gluten sau lactoză."
+  ],
+  [
+   "Ce faci primul lucru când vezi un coleg care respiră greu după masă?",
+   "chem un adult",
+   [
+    "îi dau un pahar cu suc carbogazos",
+    "îl întreb ce desene a văzut",
+    "aștept să văd dacă trece"
+   ],
+   "Respirația grea cere ajutor imediat."
+  ],
+  [
+   "Ce greșeală face Radu, care îi dă pe ascuns ciocolată cu lapte unui coleg alergic la lapte?",
+   "îl pune în pericol",
+   [
+    "nu face nicio greșeală, e un gest frumos",
+    "greșește doar dacă ciocolata e mică",
+    "greșește doar dacă e vineri"
+   ],
+   "Colegul poate avea o reacție gravă."
+  ],
+  [
+   "Ce aleg părinții unui copil cu intoleranță la gluten, la magazin?",
+   "paste fără gluten",
+   [
+    "paste obișnuite din grâu dur",
+    "biscuiți cu făină albă de grâu",
+    "pâine albă proaspătă din grâu"
+   ],
+   "Produsele fără gluten."
+  ],
+  [
+   "Câți adulți sunt pe lista copilului din lecție?",
+   "4",
+   [
+    "2",
+    "6",
+    "1"
+   ],
+   "Mama, tata, învățătoarea și asistenta."
+  ],
+  [
+   "Ce semn e de la burtică: mâncărimea sau greața?",
+   "greața",
+   [
+    "mâncărimea de pe brațe",
+    "amândouă sunt de la piele",
+    "niciuna nu e un semn"
+   ],
+   "Greața e de la burtică."
+  ],
+  [
+   "Ce face Labo când nu știe dacă un aliment e sigur pentru un copil?",
+   "întreabă un adult",
+   [
+    "ghicește după culoarea mâncării",
+    "îl gustă el întâi, ca să vadă",
+    "îl dă oricum copilului"
+   ],
+   "Nu ghicim; întrebăm."
+  ]
+ ]
+}

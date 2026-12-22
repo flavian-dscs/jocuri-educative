@@ -1,0 +1,1667 @@
+{
+ "id": "2-educatie-nutritionala-jurnalul-alimentar",
+ "titlu": "Jurnalul alimentar și regulile mele de masă",
+ "clasa": 2,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Ce este jurnalul alimentar?",
+   "un caiet cu ce mâncăm și bem",
+   [
+    "o carte de povești cu zâne și pitici",
+    "un album cu poze de vacanță",
+    "un caiet de teme la matematică"
+   ],
+   "În jurnal scriem sau desenăm ce mâncăm și ce bem.",
+   "📔"
+  ],
+  [
+   "Ce notăm în jurnalul alimentar?",
+   "ce mâncăm și ce bem",
+   [
+    "ce jucării avem în cameră",
+    "vremea de afară, în fiecare zi",
+    "numele tuturor colegilor"
+   ],
+   "Notăm ce mâncăm, ce bem și la ce oră."
+  ],
+  [
+   "Ce desenăm pentru fiecare pahar de apă?",
+   "o picătură",
+   [
+    "o stea mare",
+    "o inimă roșie",
+    "un soare"
+   ],
+   "Pentru fiecare pahar de apă desenăm o picătură.",
+   "💧"
+  ],
+  [
+   "Ce mai notăm la fiecare masă?",
+   "ora",
+   [
+    "culoarea farfuriei",
+    "numele bucătarului",
+    "prețul mâncării"
+   ],
+   "Notăm ora și ce am mâncat.",
+   "🕐"
+  ],
+  [
+   "Jurnalul alimentar primește note.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Jurnalul nu e un test și nu primește note."
+  ],
+  [
+   "Jurnalul alimentar este...",
+   "un ajutor, nu un test",
+   [
+    "un test cu note mari",
+    "o pedeapsă pentru copii",
+    "o temă grea"
+   ],
+   "Jurnalul ne ajută să ne cunoaștem."
+  ],
+  [
+   "Cum e bine să luăm mesele?",
+   "la ore regulate",
+   [
+    "oricând, tot timpul zilei",
+    "doar seara, foarte târziu",
+    "o dată la două zile"
+   ],
+   "Corpului îi plac mesele la ore regulate."
+  ],
+  [
+   "Ce înseamnă „la ore regulate”?",
+   "cam la aceleași ore în fiecare zi",
+   [
+    "la ore diferite, mereu altele",
+    "doar când ne amintim",
+    "numai noaptea"
+   ],
+   "Mesele regulate sunt aproape la aceleași ore."
+  ],
+  [
+   "Ce iei când ți-e foame între mese?",
+   "o gustare mică",
+   [
+    "o masă foarte mare, cu desert",
+    "o pungă de chipsuri",
+    "un suc carbogazos"
+   ],
+   "O gustare mică și sănătoasă."
+  ],
+  [
+   "O gustare bună între mese este...",
+   "un fruct",
+   [
+    "o pungă de chipsuri",
+    "un suc carbogazos",
+    "o ciocolată mare"
+   ],
+   "Un fruct, un iaurt sau un morcov.",
+   "🍎"
+  ],
+  [
+   "Ce înseamnă hidratarea?",
+   "să bem destulă apă",
+   [
+    "să mâncăm multă sare la fiecare masă, ca să ne fie sete",
+    "să bem doar suc carbogazos, în loc de apă",
+    "să nu bem nimic toată ziua, doar seara"
+   ],
+   "Hidratarea înseamnă să bem destulă apă."
+  ],
+  [
+   "Când bem mai multă apă?",
+   "după joacă și când e cald",
+   [
+    "niciodată, nu e nevoie",
+    "doar la cină",
+    "doar iarna"
+   ],
+   "Bem mai mult după joacă și când e cald.",
+   "☀️"
+  ],
+  [
+   "Ce faci când ți-e sete?",
+   "beau câteva înghițituri de apă",
+   [
+    "aștept până seara",
+    "beau o băutură energizantă",
+    "nu beau nimic"
+   ],
+   "Nu aștepta prea mult; bea apă."
+  ],
+  [
+   "Ce facem înainte de masă?",
+   "ne spălăm pe mâini",
+   [
+    "ne jucăm cu mingea",
+    "ne uităm la telefon",
+    "ne culcăm"
+   ],
+   "Mă spăl pe mâini înainte de masă.",
+   "🧼"
+  ],
+  [
+   "Cum mâncăm la masă?",
+   "încet",
+   [
+    "foarte repede, în fugă",
+    "fără să mestecăm",
+    "stând în picioare, alergând"
+   ],
+   "Mâncăm încet și mestecăm bine.",
+   "🐢"
+  ],
+  [
+   "Ce facem cu telefonul la masă?",
+   "îl lăsăm deoparte",
+   [
+    "îl punem în farfurie",
+    "ne uităm la desene",
+    "ne jucăm pe el"
+   ],
+   "La masă nu ne uităm la telefon.",
+   "📵"
+  ],
+  [
+   "Ne uităm la televizor în timpul mesei.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La masă nu ne uităm la telefon sau la televizor."
+  ],
+  [
+   "Când ne oprim din mâncat?",
+   "când ne-am săturat",
+   [
+    "când s-a terminat tot din oală",
+    "când ne doare burta",
+    "niciodată"
+   ],
+   "Ne oprim când ne-am săturat."
+  ],
+  [
+   "Cine ne spune că ne-am săturat?",
+   "corpul nostru",
+   [
+    "televizorul",
+    "colegul de bancă",
+    "ceasul"
+   ],
+   "Corpul știe să ne spună."
+  ],
+  [
+   "Cât timp ținem jurnalul, la activitate?",
+   "trei zile",
+   [
+    "un an întreg",
+    "o singură oră",
+    "zece ani"
+   ],
+   "Ținem un jurnal timp de trei zile.",
+   "📅"
+  ],
+  [
+   "Ce desenează copilul pe coperta jurnalului?",
+   "un măr",
+   [
+    "o mașină",
+    "un dinozaur",
+    "un avion"
+   ],
+   "Copilul desenează un măr pe copertă."
+  ],
+  [
+   "Ce colorăm pentru fiecare pahar de apă?",
+   "o picătură",
+   [
+    "o stea",
+    "un nor",
+    "o floare"
+   ],
+   "Colorăm o picătură pentru fiecare pahar."
+  ],
+  [
+   "Cine e profesorul din lecție?",
+   "Labo",
+   [
+    "Semi",
+    "Inimi",
+    "Zâna"
+   ],
+   "Labo ne-a învățat despre jurnalul alimentar.",
+   "🧪"
+  ],
+  [
+   "Seara ne uităm în jurnal și ne întrebăm...",
+   "am băut destulă apă?",
+   [
+    "câte jucării am?",
+    "ce vreme va fi mâine?",
+    "ce desene animate urmează?"
+   ],
+   "Verificăm apa, legumele și fructele."
+  ],
+  [
+   "Ce întrebare ne punem seara, uitându-ne în jurnal?",
+   "am mâncat legume și fructe?",
+   [
+    "câți bani am?",
+    "ce culoare are cerul?",
+    "câte mașini sunt pe stradă?"
+   ],
+   "Seara verificăm dacă am mâncat legume și fructe."
+  ],
+  [
+   "Un iaurt poate fi o gustare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Iaurtul e o gustare bună."
+  ],
+  [
+   "Un morcov poate fi o gustare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Morcovul e o gustare sănătoasă.",
+   "🥕"
+  ],
+  [
+   "La ce oră e micul dejun în jurnalul lui Labo?",
+   "7:30",
+   [
+    "13:30",
+    "19:00",
+    "23:00"
+   ],
+   "Micul dejun e la 7:30.",
+   "🌅"
+  ],
+  [
+   "La ce oră e prânzul în jurnalul lui Labo?",
+   "13:30",
+   [
+    "7:30",
+    "10:30",
+    "19:00"
+   ],
+   "Prânzul e la 13:30.",
+   "☀️"
+  ],
+  [
+   "La ce oră e cina în jurnalul lui Labo?",
+   "19:00",
+   [
+    "7:30",
+    "10:30",
+    "13:30"
+   ],
+   "Cina e la 19:00.",
+   "🌙"
+  ],
+  [
+   "Ce a mâncat Labo la gustarea de la 10:30?",
+   "o pară",
+   [
+    "o ciocolată",
+    "un tort",
+    "chipsuri"
+   ],
+   "La 10:30 o pară.",
+   "🍐"
+  ],
+  [
+   "Ce a mâncat Labo la gustarea de la 16:30?",
+   "un iaurt",
+   [
+    "o pizza",
+    "o bomboană",
+    "un suc"
+   ],
+   "La 16:30 un iaurt.",
+   "🥛"
+  ],
+  [
+   "Ce a mâncat Labo la cină?",
+   "omletă cu legume",
+   [
+    "tort cu frișcă",
+    "chipsuri",
+    "nimic"
+   ],
+   "La 19:00 omletă cu legume."
+  ],
+  [
+   "Câte picături de apă sunt în jurnalul lui Labo?",
+   "5",
+   [
+    "2",
+    "10",
+    "1"
+   ],
+   "Cinci pahare de apă.",
+   "💧"
+  ],
+  [
+   "Ce a mâncat Labo la micul dejun?",
+   "lapte, pâine cu brânză, măr",
+   [
+    "tort și suc",
+    "bomboane și chipsuri",
+    "nimic"
+   ],
+   "La 7:30: lapte, pâine cu brânză, măr."
+  ],
+  [
+   "Ce face corpul când ți-e sete?",
+   "îți cere apă",
+   [
+    "îți cere bomboane",
+    "adoarme",
+    "crește"
+   ],
+   "Când ți-e sete, corpul îți cere apă."
+  ],
+  [
+   "Ce faci după joacă?",
+   "beau apă",
+   [
+    "beau suc carbogazos",
+    "nu beau nimic",
+    "beau cafea"
+   ],
+   "După joacă bem apă."
+  ],
+  [
+   "Cum mestecăm?",
+   "bine",
+   [
+    "deloc",
+    "foarte repede",
+    "cu gura deschisă"
+   ],
+   "Mestecăm bine, încet."
+  ],
+  [
+   "Fiecare copil își poate alege regulile lui de masă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Labo spune că fiecare își alege regulile."
+  ],
+  [
+   "Ce regulă de masă e bună?",
+   "mă spăl pe mâini înainte",
+   [
+    "mănânc în fugă",
+    "arunc mâncarea",
+    "vorbesc cu gura plină"
+   ],
+   "Spălatul pe mâini e o regulă bună."
+  ],
+  [
+   "Ce poate scrie sau desena un copil în jurnal?",
+   "mâncarea de la fiecare masă",
+   [
+    "jucăriile primite",
+    "filmele văzute",
+    "colegii de clasă"
+   ],
+   "Jurnalul e despre mâncare și băutură."
+  ],
+  [
+   "Ce înseamnă să ronțăim mereu între mese?",
+   "să mâncăm des, puțin câte puțin, fără oprire",
+   [
+    "să nu mâncăm deloc",
+    "să bem apă",
+    "să dormim"
+   ],
+   "Mesele regulate ne feresc de ronțăit."
+  ],
+  [
+   "Ce ne ajută mesele regulate?",
+   "să nu ne fie prea foame",
+   [
+    "să ne fie foame mereu",
+    "să nu mai mâncăm",
+    "să ne doară burta"
+   ],
+   "Așa nu ne e prea foame."
+  ],
+  [
+   "Bem apă de mai multe ori pe zi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bem de mai multe ori pe zi."
+  ],
+  [
+   "Ce iei la școală ca să bei apă?",
+   "o sticlă de apă",
+   [
+    "o sticlă de suc cu bule",
+    "o cutie de lapte cu ciocolată",
+    "o băutură energizantă"
+   ],
+   "O sticlă de apă la îndemână."
+  ],
+  [
+   "Ce faci când te-ai săturat, dar mai e mâncare în farfurie?",
+   "mă opresc",
+   [
+    "mănânc tot, chiar dacă mă doare burta",
+    "mănânc și din farfuria altora",
+    "mai cer o porție"
+   ],
+   "Ne oprim când ne-am săturat."
+  ],
+  [
+   "Ce faci la masă cu familia?",
+   "povestim și mâncăm încet",
+   [
+    "ne uităm la telefon",
+    "ne certăm",
+    "mâncăm repede și plecăm"
+   ],
+   "Masa e un moment liniștit."
+  ],
+  [
+   "Ce gustare e sănătoasă după-amiaza?",
+   "un iaurt",
+   [
+    "o pungă de chipsuri",
+    "o acadea",
+    "o băutură energizantă"
+   ],
+   "Iaurtul e o gustare bună."
+  ],
+  [
+   "Ce scriem lângă fiecare masă în jurnal?",
+   "ora",
+   [
+    "numele câinelui",
+    "vremea",
+    "o glumă"
+   ],
+   "Scriem ora."
+  ],
+  [
+   "Câte zile ținem jurnalul la activitate?",
+   "3",
+   [
+    "1",
+    "7",
+    "30"
+   ],
+   "Trei zile."
+  ],
+  [
+   "Ce poți desena în jurnal în loc să scrii?",
+   "mâncarea",
+   [
+    "colegii",
+    "mașinile",
+    "animalele"
+   ],
+   "Putem scrie sau desena ce mâncăm."
+  ],
+  [
+   "Ce bem cel mai des, după jurnalul lui Labo?",
+   "apă",
+   [
+    "suc carbogazos cu bule",
+    "băutură energizantă",
+    "sirop de zmeură"
+   ],
+   "Labo a desenat cinci picături de apă."
+  ],
+  [
+   "Ce faci după ce ai mâncat?",
+   "strâng farfuria",
+   [
+    "las farfuria pe jos",
+    "arunc tacâmurile",
+    "fug de la masă fără un cuvânt"
+   ],
+   "Ajutăm la strâns."
+  ],
+  [
+   "Ce desen pui în jurnal pentru un măr mâncat?",
+   "un măr",
+   [
+    "o mașinuță",
+    "o minge",
+    "o stea"
+   ],
+   "Desenăm ce am mâncat."
+  ],
+  [
+   "Ce masă vine prima în jurnal?",
+   "micul dejun",
+   [
+    "cina de seară",
+    "gustarea de după-amiază",
+    "prânzul"
+   ],
+   "Ziua începe cu micul dejun."
+  ]
+ ],
+ "normal": [
+  [
+   "De ce ținem un jurnal alimentar?",
+   "ca să ne cunoaștem obiceiurile de mâncare",
+   [
+    "ca să primim note mari la școală, la toate materiile",
+    "ca să ne lăudăm la colegi cu ce mâncăm noi acasă",
+    "ca să nu mai mâncăm deloc dulciuri, niciodată"
+   ],
+   "Jurnalul ne ajută să ne cunoaștem."
+  ],
+  [
+   "Ce scriem pentru fiecare masă în jurnal?",
+   "ora și ce am mâncat",
+   [
+    "doar culoarea farfuriei",
+    "doar cine a gătit mâncarea",
+    "doar prețul alimentelor"
+   ],
+   "Ora și ce am mâncat."
+  ],
+  [
+   "Cum marcăm apa în jurnal?",
+   "o picătură pentru fiecare pahar",
+   [
+    "o stea pentru fiecare zi",
+    "un X pentru fiecare suc",
+    "o inimă pentru fiecare dulce"
+   ],
+   "Fiecare pahar de apă e o picătură."
+  ],
+  [
+   "Ce verificăm seara în jurnal?",
+   "dacă am mâncat legume și fructe și dacă am băut destulă apă",
+   [
+    "dacă am mâncat destule dulciuri și destule bomboane colorate",
+    "dacă am văzut destule desene animate la televizor în ziua aceea",
+    "dacă am dormit la prânz și dacă am visat ceva frumos"
+   ],
+   "Seara verificăm legumele, fructele și apa."
+  ],
+  [
+   "De ce jurnalul nu e un test?",
+   "ne ajută doar să ne cunoaștem, fără note",
+   [
+    "pentru că e prea ușor și nu merită să-l facem",
+    "pentru că îl scriu părinții, nu copiii, în fiecare seară",
+    "pentru că nu are pagini și nu se poate nota nimic"
+   ],
+   "Jurnalul nu primește note."
+  ],
+  [
+   "Ce înseamnă mese la ore regulate?",
+   "aproape la aceleași ore în fiecare zi",
+   [
+    "la ore diferite, cum se nimerește",
+    "doar când ne e foarte foame",
+    "doar la sfârșit de săptămână"
+   ],
+   "Mesele regulate sunt la ore asemănătoare."
+  ],
+  [
+   "De ce corpului îi plac mesele la ore regulate?",
+   "nu ne e prea foame și nu ronțăim mereu",
+   [
+    "ca să mâncăm dublu la fiecare masă",
+    "ca să sărim peste micul dejun",
+    "ca să mâncăm doar seara"
+   ],
+   "Așa ne simțim bine."
+  ],
+  [
+   "Ce gustări propune Labo între mese?",
+   "un fruct, un iaurt sau un morcov",
+   [
+    "o ciocolată, un suc sau chipsuri",
+    "o pizza, un tort sau o înghețată",
+    "o băutură energizantă"
+   ],
+   "Gustări mici și sănătoase."
+  ],
+  [
+   "Ce înseamnă hidratarea?",
+   "să bem destulă apă în fiecare zi",
+   [
+    "să mâncăm multă sare",
+    "să bem doar suc",
+    "să nu bem nimic ziua"
+   ],
+   "Hidratarea = apă destulă."
+  ],
+  [
+   "De ce nu așteptăm prea mult când ne e sete?",
+   "corpul are nevoie de apă",
+   [
+    "ca să fie apa mai rece",
+    "ca să bem mai mult suc",
+    "nu contează"
+   ],
+   "Când ți-e sete, corpul cere apă."
+  ],
+  [
+   "Ce reguli de masă propune Labo?",
+   "mă spăl pe mâini, mănânc încet, nu mă uit la ecrane",
+   [
+    "mănânc repede, cu telefonul în mână, ca să nu pierd timpul",
+    "mănânc în fața televizorului, ca să nu mă plictisesc deloc",
+    "mănânc până mă doare burta, ca să nu-mi mai fie foame"
+   ],
+   "Acestea sunt regulile bune."
+  ],
+  [
+   "De ce mâncăm încet și mestecăm bine?",
+   "corpul simte mai ușor când s-a săturat",
+   [
+    "ca să terminăm primii",
+    "ca să ne răcim mâncarea",
+    "ca să nu ne mai fie foame niciodată"
+   ],
+   "Încet și bine mestecat e mai sănătos."
+  ],
+  [
+   "De ce nu ne uităm la telefon la masă?",
+   "nu mai observăm ce și cât mâncăm",
+   [
+    "telefonul se strică de la mâncare",
+    "e prea întuneric",
+    "telefonul se udă"
+   ],
+   "Ecranele ne distrag atenția."
+  ],
+  [
+   "Ce faci dacă te-ai săturat, dar în farfurie a mai rămas mâncare?",
+   "mă opresc și spun că m-am săturat",
+   [
+    "mănânc tot, chiar dacă îmi e rău",
+    "o ascund sub masă",
+    "o arunc pe jos"
+   ],
+   "Corpul ne spune când ne-am săturat."
+  ],
+  [
+   "Ce gustare e mai bună la 10:30: o pară sau un pachet de biscuiți cu cremă?",
+   "o pară",
+   [
+    "biscuiții cu cremă",
+    "un suc carbogazos",
+    "nimic"
+   ],
+   "Labo a ales o pară."
+  ],
+  [
+   "Ce zi din jurnal are cel mai bine hidratarea?",
+   "cea cu 6 picături",
+   [
+    "cea cu 1 picătură",
+    "cea cu 2 picături",
+    "cea fără picături"
+   ],
+   "Mai multe picături = mai multă apă."
+  ],
+  [
+   "Câte mese principale are jurnalul lui Labo?",
+   "3",
+   [
+    "5",
+    "2",
+    "1"
+   ],
+   "Micul dejun, prânzul și cina."
+  ],
+  [
+   "Câte gustări are jurnalul lui Labo?",
+   "2",
+   [
+    "1",
+    "3",
+    "5"
+   ],
+   "La 10:30 și la 16:30."
+  ],
+  [
+   "Câte ore sunt între micul dejun (7:30) și gustarea de la 10:30?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "De la 7:30 la 10:30 sunt 3 ore."
+  ],
+  [
+   "Câte ore sunt între prânz (13:30) și gustarea de la 16:30?",
+   "3",
+   [
+    "2",
+    "4",
+    "1"
+   ],
+   "De la 13:30 la 16:30 sunt 3 ore."
+  ],
+  [
+   "Ce a mâncat Labo la prânz?",
+   "supă, pește, orez, salată",
+   [
+    "tort, suc și bomboane",
+    "doar o pară",
+    "doar apă"
+   ],
+   "La 13:30: supă, pește, orez, salată."
+  ],
+  [
+   "Ce faci după ce ai alergat în pauză?",
+   "beau câteva înghițituri de apă",
+   [
+    "beau un suc carbogazos mare",
+    "nu beau nimic până acasă",
+    "beau o băutură energizantă"
+   ],
+   "După joacă bem apă."
+  ],
+  [
+   "Când avem nevoie de mai multă apă?",
+   "vara, când e cald, și după sport",
+   [
+    "iarna, când stăm în casă și dormim mult",
+    "când stăm în pat și citim o carte liniștiți",
+    "niciodată, corpul nu are nevoie de mai multă apă"
+   ],
+   "Căldura și mișcarea ne fac să pierdem apă."
+  ],
+  [
+   "Ce regulă alegi dacă mănânci prea repede?",
+   "mănânc încet și las furculița jos între înghițituri",
+   [
+    "mănânc și mai repede, ca să termin primul la masă",
+    "nu mai mestec deloc, înghit direct bucățile mari",
+    "mănânc stând în picioare, ca să pot pleca imediat"
+   ],
+   "Mâncatul încet e o regulă bună."
+  ],
+  [
+   "Ce faci cu jurnalul la sfârșitul celor trei zile?",
+   "mă uit ce am mâncat și ce aș putea schimba",
+   [
+    "îl arunc la gunoi fără să mă uit deloc în el",
+    "îl dau doamnei învățătoare să-mi pună notă",
+    "îl ascund sub pat și nu-l mai deschid niciodată"
+   ],
+   "Jurnalul ne ajută să observăm."
+  ],
+  [
+   "De ce spunem că „corpul știe să ne spună” când ne-am săturat?",
+   "simțim că nu ne mai e foame",
+   [
+    "ne sună telefonul",
+    "ne spune televizorul",
+    "ne bate cineva pe umăr"
+   ],
+   "Senzația de sațietate vine din corp."
+  ],
+  [
+   "Ce înseamnă o „regulă alimentară personală”?",
+   "o regulă de masă aleasă de mine, care îmi face bine",
+   [
+    "o regulă impusă de colegii de clasă, pe care toți o urmează",
+    "o lege a țării, scrisă de primar pentru toți copiii",
+    "o regulă de joc, pe care o învățăm la ora de sport"
+   ],
+   "Fiecare își alege regulile."
+  ],
+  [
+   "Ce poate fi o regulă personală bună?",
+   "beau un pahar de apă la fiecare masă",
+   [
+    "mănânc doar dulciuri, la toate mesele zilei",
+    "sar peste micul dejun în fiecare dimineață",
+    "mănânc doar seara, foarte târziu, în pat"
+   ],
+   "Apa la fiecare masă e o regulă bună."
+  ],
+  [
+   "Ce greșeală face cine mănâncă tot timpul câte ceva, fără ore?",
+   "ronțăie mereu și nu mai are poftă la masă",
+   [
+    "nu face nicio greșeală, așa e cel mai sănătos",
+    "mănâncă prea puțin și slăbește mult de tot",
+    "bea prea multă apă și nu mai are loc de mâncare"
+   ],
+   "Mesele regulate ne feresc de asta."
+  ],
+  [
+   "Ce ar trebui să bei mai des: apă sau suc?",
+   "apă",
+   [
+    "suc",
+    "băutură energizantă",
+    "sirop"
+   ],
+   "Apa e cea mai bună băutură."
+  ],
+  [
+   "Ce aliment din jurnal e o legumă?",
+   "salata",
+   [
+    "para",
+    "iaurtul",
+    "laptele"
+   ],
+   "Salata e o legumă."
+  ],
+  [
+   "Ce aliment din jurnal e un fruct?",
+   "mărul",
+   [
+    "orezul",
+    "peștele",
+    "omleta"
+   ],
+   "Mărul e un fruct."
+  ],
+  [
+   "Ce aliment din jurnal e un lactat?",
+   "iaurtul",
+   [
+    "para",
+    "orezul",
+    "supa"
+   ],
+   "Iaurtul e un lactat."
+  ],
+  [
+   "Ce aliment din jurnal e o cereală?",
+   "orezul",
+   [
+    "peștele",
+    "mărul",
+    "iaurtul"
+   ],
+   "Orezul e o cereală."
+  ],
+  [
+   "Ce faci dacă în jurnal vezi o singură picătură într-o zi?",
+   "a doua zi beau mai multă apă",
+   [
+    "e perfect așa",
+    "beau suc în loc de apă",
+    "nu mai beau deloc"
+   ],
+   "O singură picătură e prea puțină apă."
+  ],
+  [
+   "Ce faci dacă în jurnal nu apar legume într-o zi?",
+   "a doua zi adaug legume la mese",
+   [
+    "nu contează",
+    "mănânc mai multe dulciuri",
+    "nu mai țin jurnalul"
+   ],
+   "Jurnalul ne arată ce să schimbăm."
+  ],
+  [
+   "Care dintre acestea e o regulă bună de masă?",
+   "mă opresc când m-am săturat",
+   [
+    "termin tot, chiar dacă mă doare burta",
+    "mănânc cât mai repede",
+    "mă uit la desene"
+   ],
+   "Corpul știe când s-a săturat."
+  ],
+  [
+   "Unde ții sticla de apă la școală?",
+   "pe bancă sau în ghiozdan",
+   [
+    "acasă, uitată",
+    "la cancelarie",
+    "în frigiderul școlii, încuiată"
+   ],
+   "La îndemână, ca să bei des."
+  ],
+  [
+   "Ce faci înainte de gustare, la școală?",
+   "mă spăl pe mâini",
+   [
+    "nu mă spăl, e doar gustare",
+    "mă șterg pe pantaloni",
+    "mă joc în nisip"
+   ],
+   "Și înainte de gustare ne spălăm."
+  ],
+  [
+   "Ce înseamnă „hidratare” la un copil sportiv?",
+   "bea apă înainte, în timpul și după joc",
+   [
+    "bea doar suc după meci",
+    "nu bea nimic ca să alerge mai ușor",
+    "bea băuturi energizante"
+   ],
+   "Apa e importantă la sport."
+  ],
+  [
+   "Ce mâncare de seară are Labo în jurnal?",
+   "omletă cu legume",
+   [
+    "pizza cu cașcaval",
+    "cereale cu zahăr",
+    "tort"
+   ],
+   "Cina ușoară: omletă cu legume."
+  ],
+  [
+   "De ce cina lui Labo e la 19:00, nu la 23:00?",
+   "ca să nu mâncăm chiar înainte de somn",
+   [
+    "pentru că așa e mai distractiv",
+    "pentru că la 23:00 nu e mâncare",
+    "nu contează ora"
+   ],
+   "Cina nu e chiar înainte de culcare."
+  ],
+  [
+   "Ce gustare e potrivită pentru un copil care vrea ceva crocant?",
+   "un morcov",
+   [
+    "o pungă de chipsuri",
+    "biscuiți cu cremă",
+    "bomboane tari"
+   ],
+   "Morcovul e crocant și sănătos."
+  ],
+  [
+   "Ce face jurnalul alimentar pentru un copil?",
+   "îl ajută să observe ce mănâncă și ce bea",
+   [
+    "îl pedepsește de fiecare dată când greșește ceva",
+    "îi dă note mari sau mici, ca la un test de la școală",
+    "îl obligă să mănânce foarte mult la fiecare masă"
+   ],
+   "Jurnalul e un ajutor."
+  ],
+  [
+   "De ce e bine să ne spălăm pe mâini înainte de masă?",
+   "ca să nu ducem microbi în gură",
+   [
+    "ca să fie apa mai caldă",
+    "ca să avem mâinile ude",
+    "nu e bine"
+   ],
+   "Mâinile murdare au microbi."
+  ],
+  [
+   "Ce regulă te ajută să mănânci împreună cu familia?",
+   "stăm la masă fără telefoane și povestim",
+   [
+    "fiecare mănâncă în camera lui, cu ușa închisă",
+    "mâncăm foarte repede și plecăm fiecare la treaba lui",
+    "ne uităm toți la televizor și nu vorbim deloc"
+   ],
+   "Masa în familie e un moment frumos."
+  ],
+  [
+   "Ce faci dacă ți-e foame la 11, dar prânzul e la 13:30?",
+   "iau o gustare mică, de exemplu un fruct",
+   [
+    "mănânc o pizza întreagă, cu mult cașcaval și salam",
+    "aștept fără să mănânc și fără să beau nimic deloc",
+    "mănânc toate dulciurile din ghiozdan, una după alta"
+   ],
+   "Gustarea mică ne ține până la prânz."
+  ],
+  [
+   "Ce înseamnă „comportament alimentar sănătos”?",
+   "obiceiuri bune la masă, ca orele regulate și apa",
+   [
+    "să mâncăm doar dulciuri și să bem doar suc cu bule",
+    "să sărim peste mese ca să avem mai mult timp de joacă",
+    "să mâncăm mereu în fața televizorului, seara târziu"
+   ],
+   "Obiceiuri bune de mâncat și băut."
+  ],
+  [
+   "Cum arată jurnalul unui copil care bea puțină apă?",
+   "are puține picături",
+   [
+    "are multe picături",
+    "are multe stele",
+    "are multe inimi"
+   ],
+   "Puține picături = puțină apă."
+  ],
+  [
+   "Ce bem la fiecare masă, ca regulă bună?",
+   "un pahar de apă",
+   [
+    "o băutură energizantă rece",
+    "un suc carbogazos cu gheață",
+    "un sirop cu mult zahăr"
+   ],
+   "Apa la masă e o regulă bună."
+  ],
+  [
+   "Ce faci înainte să scrii în jurnal după cină?",
+   "mă gândesc ce am mâncat la cină",
+   [
+    "arunc jurnalul și mă culc",
+    "mă uit la desene animate o oră",
+    "sar peste cină ca să nu am ce scrie"
+   ],
+   "Notăm ce am mâncat."
+  ],
+  [
+   "Ce gustare scrie Ana în jurnal la 10:30?",
+   "o banană",
+   [
+    "o pizza mare cu salam",
+    "trei prăjituri cu cremă",
+    "o sticlă de suc carbogazos"
+   ],
+   "O gustare mică, sănătoasă."
+  ],
+  [
+   "Ce faci dacă uiți o zi să scrii în jurnal?",
+   "scriu a doua zi ce îmi amintesc",
+   [
+    "arunc jurnalul și renunț de tot",
+    "inventez că am mâncat doar legume",
+    "rup toate paginile scrise"
+   ],
+   "Jurnalul e un ajutor, nu un test."
+  ],
+  [
+   "Ce aliment din jurnal e o băutură?",
+   "apa",
+   [
+    "omleta cu legume",
+    "pâinea cu brânză",
+    "orezul fiert"
+   ],
+   "Apa este băutura cea mai bună."
+  ],
+  [
+   "Câte gustări are o zi cu micul dejun, gustare, prânz, gustare, cină?",
+   "2",
+   [
+    "3",
+    "5",
+    "1"
+   ],
+   "Două gustări între cele trei mese."
+  ]
+ ],
+ "greu": [
+  [
+   "Ana a desenat în jurnal 2 picături luni și 6 picături marți. În ce zi a băut mai multă apă?",
+   "marți",
+   [
+    "luni",
+    "la fel",
+    "nu se poate ști"
+   ],
+   "6 picături înseamnă mai multă apă."
+  ],
+  [
+   "Câte picături a desenat Ana în total, dacă luni are 2 și marți 6?",
+   "8",
+   [
+    "4",
+    "6",
+    "12"
+   ],
+   "2 + 6 = 8."
+  ],
+  [
+   "Ce greșeală face un copil care mănâncă la ore diferite în fiecare zi și ronțăie mereu?",
+   "nu are mese regulate și nu mai are poftă la masă",
+   [
+    "nu face nicio greșeală, e mai sănătos așa",
+    "mănâncă prea puțin la fiecare masă",
+    "bea prea multă apă"
+   ],
+   "Mesele regulate sunt mai bune."
+  ],
+  [
+   "Mihai se uită la desene în timp ce mănâncă și nu observă că s-a săturat. Ce regulă l-ar ajuta?",
+   "să mănânce fără ecrane, atent la corp",
+   [
+    "să mănânce și mai repede, ca să nu piardă desenele",
+    "să se uite la două ecrane deodată, ca să nu se plictisească",
+    "să mănânce în pat, ca să stea mai comod la desene"
+   ],
+   "Fără ecrane observăm când ne-am săturat."
+  ],
+  [
+   "În jurnalul Elenei: micul dejun la 7:00, prânzul la 13:00, cina la 23:00. Ce ar trebui să schimbe?",
+   "să ia cina mai devreme, nu chiar înainte de somn",
+   [
+    "să mute micul dejun la prânz și să mănânce o dată",
+    "nimic, e perfect așa cum mănâncă ea acum, cina târziu e bună",
+    "să sară peste prânz și să mănânce dublu la cină"
+   ],
+   "Cina nu e chiar înainte de culcare."
+  ],
+  [
+   "Un copil a scris în jurnal: biscuiți, suc, chipsuri, bomboane. Ce lipsește cel mai mult?",
+   "legumele, fructele și apa",
+   [
+    "dulciurile cu cremă și ciocolată",
+    "sucurile carbogazoase cu bule",
+    "chipsurile și biscuiții sărați"
+   ],
+   "Jurnalul arată ce lipsește."
+  ],
+  [
+   "De ce Labo spune că jurnalul „nu e un test”?",
+   "ca să scriem sincer ce mâncăm, fără teamă",
+   [
+    "ca să nu-l mai scriem deloc după prima zi",
+    "ca să-l scriem doar frumos, cu litere colorate",
+    "ca să primim premii și diplome la sfârșit de an"
+   ],
+   "Jurnalul sincer ne ajută să ne cunoaștem."
+  ],
+  [
+   "Ce ar trebui să facă un copil care vede în jurnal că a mâncat doar două fructe în trei zile?",
+   "să adauge fructe la gustări",
+   [
+    "să mănânce mai multe dulciuri",
+    "să nu mai țină jurnalul",
+    "să rupă pagina"
+   ],
+   "Jurnalul ne arată ce să îmbunătățim."
+  ],
+  [
+   "Câte ore sunt între prânzul lui Labo (13:30) și cină (19:00)?",
+   "5 ore și jumătate",
+   [
+    "3 ore",
+    "6 ore și jumătate",
+    "2 ore"
+   ],
+   "De la 13:30 la 19:00 sunt 5 ore și 30 de minute."
+  ],
+  [
+   "Care regulă personală ar ajuta un copil care uită să bea apă?",
+   "țin sticla de apă pe bancă și beau la fiecare pauză",
+   [
+    "beau apă doar seara, înainte de culcare, un pahar mare",
+    "beau suc în loc de apă, pentru că are gust mai bun",
+    "nu beau ca să nu trebuiască să merg des la toaletă, la școală"
+   ],
+   "Sticla la îndemână ne amintește."
+  ],
+  [
+   "Ce semn arată că un copil e bine hidratat?",
+   "nu îi e sete des și are energie",
+   [
+    "îi e sete tot timpul",
+    "îl doare capul mereu",
+    "obosește repede"
+   ],
+   "Apa destulă ne dă energie."
+  ],
+  [
+   "Ce face un copil cu „reguli alimentare personale”?",
+   "își alege obiceiuri bune și le respectă",
+   [
+    "mănâncă orice, oricând",
+    "face doar ce spun colegii",
+    "nu mănâncă deloc"
+   ],
+   "Regulile personale sunt alegeri bune."
+  ],
+  [
+   "Ce greșeală face cine bea apă doar o dată pe zi, seara?",
+   "corpul are nevoie de apă de mai multe ori pe zi",
+   [
+    "nu face nicio greșeală, o dată pe zi e de ajuns pentru oricine",
+    "bea prea multă apă și se umple de tot",
+    "ar trebui să bea doar dimineața, nu seara, ca să doarmă bine"
+   ],
+   "Bem de mai multe ori pe zi."
+  ],
+  [
+   "Ce gustare alegi după antrenament, dacă cina e peste 3 ore?",
+   "un iaurt și un fruct",
+   [
+    "o ciocolată mare și un suc",
+    "o băutură energizantă",
+    "nimic până la cină"
+   ],
+   "O gustare mică și sănătoasă."
+  ],
+  [
+   "Ioana a scris în jurnal: „7:30 lapte și pâine; 10:30 măr; 13:30 ciorbă și pește; 16:30 iaurt; 19:00 omletă.” Cum sunt mesele ei?",
+   "regulate și variate",
+   [
+    "neregulate și doar dulci",
+    "lipsesc toate mesele",
+    "doar gustări"
+   ],
+   "Mese la ore regulate, din grupe diferite."
+  ],
+  [
+   "Câte mese și gustări are Ioana, în total?",
+   "5",
+   [
+    "3",
+    "4",
+    "6"
+   ],
+   "3 mese + 2 gustări."
+  ],
+  [
+   "Ce aliment din jurnalul Ioanei e o gustare din fructe?",
+   "mărul de la 10:30",
+   [
+    "ciorba de la 13:30",
+    "omleta de la 19:00",
+    "pâinea de la 7:30"
+   ],
+   "Mărul e gustarea cu fructe."
+  ],
+  [
+   "Ce ar putea adăuga Ioana în jurnal, ca să știe dacă s-a hidratat?",
+   "picăturile pentru paharele de apă",
+   [
+    "numărul de pași",
+    "culoarea hainelor",
+    "vremea"
+   ],
+   "Picăturile arată apa."
+  ],
+  [
+   "Care e cel mai bun motiv să mănânci încet?",
+   "corpul are timp să simtă că s-a săturat",
+   [
+    "ca să se răcească mâncarea în farfurie",
+    "ca să termini ultimul",
+    "ca să plece ceilalți"
+   ],
+   "Mâncatul încet ne ajută să nu mâncăm prea mult."
+  ],
+  [
+   "Un copil spune: „Mănânc până se termină tot din oală.” Ce regulă îi lipsește?",
+   "mă opresc când m-am săturat",
+   [
+    "mănânc mai repede",
+    "mănânc cu telefonul",
+    "mănânc în picioare"
+   ],
+   "Corpul ne spune când e destul."
+  ],
+  [
+   "Dacă un copil bea 1 pahar de apă la fiecare din cele 3 mese și 2 la gustări, câte pahare bea?",
+   "5",
+   [
+    "3",
+    "2",
+    "6"
+   ],
+   "3 + 2 = 5."
+  ],
+  [
+   "Labo a desenat 5 picături. Dacă ar mai bea 2 pahare, câte picături ar avea?",
+   "7",
+   [
+    "5",
+    "3",
+    "10"
+   ],
+   "5 + 2 = 7."
+  ],
+  [
+   "De ce o gustare trebuie să fie „mică”?",
+   "ca să nu ne strice pofta la masa următoare",
+   [
+    "ca să ne săturăm de tot",
+    "ca să înlocuiască prânzul",
+    "ca să fie mai scumpă"
+   ],
+   "Gustarea ne ține până la masă."
+  ],
+  [
+   "Ce face un copil care „respectă regulile privind comportamentele alimentare”?",
+   "mănâncă la ore, bea apă, mănâncă încet, fără ecrane",
+   [
+    "mănâncă oricând și orice, fără să se gândească deloc",
+    "bea doar suc carbogazos la toate mesele zilei",
+    "mănâncă privind telefonul și nu vorbește cu nimeni"
+   ],
+   "Toate regulile din lecție."
+  ],
+  [
+   "De ce e bine să ținem jurnalul mai multe zile, nu doar una?",
+   "vedem obiceiurile care se repetă",
+   [
+    "ca să umplem caietul",
+    "ca să ne plictisim",
+    "ca să primim mai multe note"
+   ],
+   "Mai multe zile arată obiceiurile."
+  ],
+  [
+   "Ce înseamnă că jurnalul te ajută „să te cunoști”?",
+   "afli ce mănânci des și ce îți lipsește",
+   [
+    "afli cum te cheamă și câți ani ai împliniți",
+    "afli ce oră este acum și cât mai e până la masă",
+    "afli câți colegi ai în clasă și cum se numesc"
+   ],
+   "Jurnalul arată obiceiurile tale."
+  ],
+  [
+   "Ce faci dacă jurnalul arată că bei suc la fiecare masă?",
+   "înlocuiesc sucul cu apă",
+   [
+    "beau și mai mult suc",
+    "adaug băuturi energizante",
+    "nu mai beau deloc"
+   ],
+   "Apa e cea mai bună băutură."
+  ],
+  [
+   "Ce aliment ai pune în jurnal pentru o gustare crocantă și sănătoasă?",
+   "un morcov",
+   [
+    "o pungă de chipsuri",
+    "biscuiți cu cremă",
+    "o acadea"
+   ],
+   "Morcovul e crocant și sănătos."
+  ],
+  [
+   "Ce face un copil care „ascultă de corp” la masă?",
+   "se oprește când s-a săturat și bea când îi e sete",
+   [
+    "mănâncă chiar dacă nu-i e foame, ca să nu rămână nimic în farfurie",
+    "nu bea apă chiar dacă îi e foarte sete, ca să aibă loc de mâncare",
+    "mănâncă tot timpul, de dimineața până seara, fără pauză"
+   ],
+   "Corpul ne spune ce îi trebuie."
+  ],
+  [
+   "De ce e mai bine o gustare la 10:30 decât să mănânci câte ceva din oră în oră?",
+   "mesele regulate ne feresc de ronțăit",
+   [
+    "e mai bine să mănânci din oră în oră",
+    "gustarea de la 10:30 e interzisă",
+    "nu contează deloc"
+   ],
+   "Regularitatea ajută corpul."
+  ],
+  [
+   "Ce schimbare face un copil care desenează doar 2 picături pe zi?",
+   "bea mai multe pahare de apă",
+   [
+    "bea mai puțină apă",
+    "nu mai desenează picăturile",
+    "bea suc colorat"
+   ],
+   "Hidratarea e importantă."
+  ],
+  [
+   "Andrei mănâncă micul dejun la 7:00 în zilele de școală și la 12:00 în weekend. Ce poate observa în jurnal?",
+   "că orele mesei nu sunt regulate în weekend",
+   [
+    "că mănâncă prea multe legume",
+    "că bea prea multă apă",
+    "nimic"
+   ],
+   "Jurnalul arată orele neregulate."
+  ],
+  [
+   "Ce regulă ar fi bună pentru Andrei?",
+   "să ia micul dejun la ore asemănătoare și în weekend",
+   [
+    "să sară peste micul dejun în weekend",
+    "să mănânce doar la prânz",
+    "să mănânce doar dulciuri dimineața"
+   ],
+   "Mesele regulate, și în weekend."
+  ],
+  [
+   "De ce e important să nu sărim peste micul dejun în jurnal?",
+   "ne dă energie pentru dimineață",
+   [
+    "ca să avem mai mult de scris",
+    "pentru că e singura masă",
+    "nu e important"
+   ],
+   "Micul dejun ne dă energie."
+  ],
+  [
+   "Ce aliment din jurnalul lui Labo e și proteină, și din grupa cu ouă?",
+   "omleta",
+   [
+    "para",
+    "orezul",
+    "salata"
+   ],
+   "Omleta e din ouă."
+  ],
+  [
+   "Ce masă din jurnalul lui Labo are cele mai multe feluri?",
+   "prânzul",
+   [
+    "gustarea de la 10:30",
+    "gustarea de la 16:30",
+    "cina"
+   ],
+   "Prânzul: supă, pește, orez, salată."
+  ],
+  [
+   "Ce informație NU ne trebuie în jurnalul alimentar?",
+   "culoarea pantofilor",
+   [
+    "ce am mâncat",
+    "la ce oră",
+    "câte pahare de apă"
+   ],
+   "Jurnalul e despre mâncare și băutură."
+  ],
+  [
+   "Ce face un copil care nu se mai uită la telefon la masă?",
+   "observă mai bine gustul și când s-a săturat",
+   [
+    "mănâncă mai mult fără să-și dea seama",
+    "nu mai simte gustul",
+    "se plictisește și nu mănâncă"
+   ],
+   "Atenția la mâncare ne ajută."
+  ],
+  [
+   "Ce înseamnă să ai „grijă de hidratare” într-o zi de vară?",
+   "să bei apă des, chiar înainte să-ți fie foarte sete",
+   [
+    "să bei doar seara, un pahar mare, după ce s-a răcorit afară",
+    "să bei doar suc rece cu gheață, de mai multe ori",
+    "să nu bei deloc, ca să nu transpiri când alergi"
+   ],
+   "Vara pierdem multă apă."
+  ],
+  [
+   "Care este diferența dintre o masă principală și o gustare?",
+   "gustarea e mică, masa e mai mare",
+   [
+    "gustarea e mai mare decât masa",
+    "nu e nicio diferență",
+    "gustarea e doar din dulciuri"
+   ],
+   "Gustarea e mică, între mese."
+  ],
+  [
+   "De ce un jurnal cu desene e la fel de bun ca unul scris?",
+   "important e să notăm ce mâncăm, oricum",
+   [
+    "desenele sunt mai importante decât mâncarea",
+    "scrisul e interzis",
+    "nu e la fel de bun"
+   ],
+   "Putem scrie sau desena."
+  ],
+  [
+   "Ce regulă ar ajuta un copil care înghite fără să mestece?",
+   "mestec încet fiecare îmbucătură",
+   [
+    "înghit și mai repede",
+    "beau suc între îmbucături",
+    "mănânc în picioare"
+   ],
+   "Mestecatul bine ajută digestia."
+  ],
+  [
+   "Ce ar observa un copil în jurnal dacă ar mânca la fiecare masă din toate grupele?",
+   "că mănâncă variat",
+   [
+    "că mănâncă doar dulciuri",
+    "că sare peste mese",
+    "că nu bea apă"
+   ],
+   "Variat = din toate grupele."
+  ],
+  [
+   "Ce sfat i-ai da unui coleg care spune că nu are timp de micul dejun?",
+   "să mănânce măcar ceva mic, ca un iaurt",
+   [
+    "să nu mănânce nimic până la prânz",
+    "să bea o băutură energizantă",
+    "să mănânce bomboane în autobuz"
+   ],
+   "Măcar ceva mic dimineața."
+  ],
+  [
+   "De ce „mă spăl pe mâini înainte de masă” e o regulă bună pentru toată familia?",
+   "toți ne ferim de microbi",
+   [
+    "doar copiii au microbi",
+    "doar adulții se spală",
+    "nu e o regulă bună"
+   ],
+   "Igiena ne protejează pe toți."
+  ],
+  [
+   "Ce poți face ca să-ți amintești să notezi în jurnal?",
+   "îl țin lângă masă și notez după fiecare masă",
+   [
+    "îl țin în pod, într-o cutie, ca să nu se piardă",
+    "îl scriu o singură dată pe lună, la sfârșit",
+    "îl scriu doar dacă îmi amintesc, din când în când"
+   ],
+   "Jurnalul la îndemână."
+  ],
+  [
+   "Ce gustare e mai potrivită pentru un copil care are oră de sport la 11?",
+   "o banană la 10:30",
+   [
+    "o băutură energizantă la 10:30",
+    "o ciocolată mare la 10:55",
+    "nimic"
+   ],
+   "Banana dă energie."
+  ],
+  [
+   "Ce înseamnă că o regulă de masă e „personală”?",
+   "o alegi tu, pentru tine",
+   [
+    "o alege colegul de bancă",
+    "e scrisă în lege",
+    "e aceeași pentru toată țara"
+   ],
+   "Regula personală e alegerea ta."
+  ],
+  [
+   "De ce Labo propune să colorăm picături, nu să scriem „am băut apă”?",
+   "e mai ușor să le numărăm",
+   [
+    "ca să consumăm mai multe creioane",
+    "pentru că scrisul e interzis",
+    "ca să fie jurnalul mai greu"
+   ],
+   "Picăturile se numără ușor."
+  ],
+  [
+   "Ce schimbare îi propui Elenei, care are cina la 23:00?",
+   "cina la 19:00",
+   [
+    "cina la miezul nopții, cu desert",
+    "să nu mai ia deloc micul dejun",
+    "să mănânce doar gustări toată ziua"
+   ],
+   "Cina nu chiar înainte de somn."
+  ],
+  [
+   "Labo vrea să ajungă la 6 picături pe zi. Are deja 5. Câte pahare de apă mai bea?",
+   "1",
+   [
+    "2",
+    "6",
+    "11"
+   ],
+   "6 − 5 = 1."
+  ],
+  [
+   "Ce masă din jurnalul lui Labo e cea mai ușoară, dintre cele principale?",
+   "cina",
+   [
+    "prânzul, cu supă, pește, orez și salată",
+    "micul dejun, cu lapte, pâine și măr",
+    "toate sunt exact la fel de bogate"
+   ],
+   "Cina e omleta cu legume."
+  ],
+  [
+   "Ce greșeală face cine mănâncă o gustare foarte mare la 12:00, iar prânzul e la 13:00?",
+   "nu mai are poftă la prânz",
+   [
+    "mănâncă prea puțin până seara",
+    "bea prea multă apă la prânz",
+    "face foarte bine, gustarea înlocuiește masa"
+   ],
+   "Gustarea mare strică pofta."
+  ],
+  [
+   "Ce înseamnă „hidratare” într-o zi de iarnă?",
+   "bem apă și iarna",
+   [
+    "iarna nu trebuie să bem deloc apă",
+    "iarna bem doar suc carbogazos rece",
+    "iarna bem doar băuturi energizante"
+   ],
+   "Corpul are nevoie de apă în orice anotimp."
+  ],
+  [
+   "Ce faci dacă jurnalul arată 3 zile fără mic dejun?",
+   "încep să mănânc ceva dimineața",
+   [
+    "continui fără mic dejun, e mai bine",
+    "mănânc dublu la cină ca să recuperez",
+    "nu mai țin jurnalul ca să nu văd"
+   ],
+   "Micul dejun ne dă energie."
+  ]
+ ]
+}

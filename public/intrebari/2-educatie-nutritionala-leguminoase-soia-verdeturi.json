@@ -1,0 +1,1661 @@
+{
+ "id": "2-educatie-nutritionala-leguminoase-soia-verdeturi",
+ "titlu": "Leguminoasele, soia și verdețurile; apa și băuturile",
+ "clasa": 2,
+ "materie": "educatie-nutritionala",
+ "usor": [
+  [
+   "Care dintre acestea este o leguminoasă?",
+   "lintea",
+   [
+    "mărul din livadă",
+    "brânza de vaci",
+    "pâinea albă"
+   ],
+   "Lintea, fasolea, năutul și mazărea sunt leguminoase.",
+   "🫘"
+  ],
+  [
+   "Unde își țin leguminoasele boabele?",
+   "în păstăi",
+   [
+    "în coajă tare, ca nuca",
+    "în cochilie, ca midiile",
+    "în știuleți, ca porumbul"
+   ],
+   "Leguminoasele își țin boabele în păstăi."
+  ],
+  [
+   "Fasolea este o...",
+   "leguminoasă",
+   [
+    "cereală pentru micul dejun",
+    "brânză maturată",
+    "băutură"
+   ],
+   "Fasolea este o leguminoasă.",
+   "🫘"
+  ],
+  [
+   "Ce au leguminoasele multe, ca și carnea?",
+   "proteine",
+   [
+    "bule de aer",
+    "cofeină",
+    "zahăr adăugat"
+   ],
+   "Leguminoasele au multe proteine."
+  ],
+  [
+   "Ce facem cu fasolea uscată înainte s-o fierbem?",
+   "o ținem la înmuiat în apă",
+   [
+    "o punem la soare o zi",
+    "o băgăm în congelator",
+    "o mâncăm crudă"
+   ],
+   "Fasolea uscată se ține întâi la înmuiat."
+  ],
+  [
+   "Fasolea crudă e bună de mâncat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Crude, leguminoasele nu sunt bune de mâncat; le fierbem bine."
+  ],
+  [
+   "Ce se face din soia?",
+   "tofu și lapte de soia",
+   [
+    "pâine albă și cozonac",
+    "miere și gem",
+    "cașcaval și telemea"
+   ],
+   "Din boabele de soia se fac tofu și lapte de soia."
+  ],
+  [
+   "Cu ce seamănă tofu?",
+   "cu o brânză albă",
+   [
+    "cu o bomboană roșie",
+    "cu o felie de pâine",
+    "cu un ou fiert"
+   ],
+   "Tofu seamănă cu o brânză albă."
+  ],
+  [
+   "Soia este o leguminoasă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Și soia este o leguminoasă."
+  ],
+  [
+   "Care este o verdeață?",
+   "mărarul",
+   [
+    "fasolea",
+    "orezul",
+    "lintea"
+   ],
+   "Pătrunjelul, mărarul și leușteanul sunt verdețuri.",
+   "🌿"
+  ],
+  [
+   "Ce sunt verdețurile?",
+   "frunze aromate",
+   [
+    "boabe în păstăi",
+    "brânzeturi tari",
+    "băuturi dulci"
+   ],
+   "Verdețurile sunt frunze aromate."
+  ],
+  [
+   "Unde punem leușteanul?",
+   "în ciorbe",
+   [
+    "în prăjituri",
+    "în ceai cu lapte",
+    "în înghețată"
+   ],
+   "Leușteanul îl punem mai ales în ciorbe.",
+   "🍲"
+  ],
+  [
+   "Unde punem mărarul?",
+   "în salate și peste cartofi",
+   [
+    "în suc de portocale",
+    "în ciocolată",
+    "în cafea"
+   ],
+   "Mărarul îl punem în salate și peste cartofi."
+  ],
+  [
+   "Ce verdeață punem aproape peste tot?",
+   "pătrunjelul",
+   [
+    "leușteanul în prăjituri",
+    "mărarul în ceai",
+    "menta în ciorbă"
+   ],
+   "Pătrunjelul îl punem aproape peste tot."
+  ],
+  [
+   "Ce facem cu verdețurile înainte să le folosim?",
+   "le spălăm bine",
+   [
+    "le punem la soare",
+    "le înghețăm",
+    "le aruncăm"
+   ],
+   "Înainte, verdețurile se spală bine."
+  ],
+  [
+   "Care este cea mai bună băutură?",
+   "apa",
+   [
+    "sucul carbogazos",
+    "băutura energizantă",
+    "siropul dulce"
+   ],
+   "Apa este cea mai bună băutură.",
+   "💧"
+  ],
+  [
+   "Ce bem când ne e sete?",
+   "apă",
+   [
+    "băutură energizantă",
+    "suc cu bule",
+    "sirop"
+   ],
+   "Când ne e sete, bem apă."
+  ],
+  [
+   "Băuturile energizante sunt pentru copii.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Băuturile energizante nu sunt pentru copii!"
+  ],
+  [
+   "Cât de des bem suc carbogazos?",
+   "rar",
+   [
+    "în fiecare oră",
+    "în loc de apă",
+    "la fiecare masă"
+   ],
+   "Sucurile carbogazoase au mult zahăr; le bem rar.",
+   "🥤"
+  ],
+  [
+   "Ce ceai e bun pentru copii?",
+   "ceaiul de plante neîndulcit",
+   [
+    "ceaiul cu mult zahăr",
+    "băutura energizantă",
+    "sucul cu bule"
+   ],
+   "Ceaiurile de plante sunt bune, mai ales neîndulcite.",
+   "🍵"
+  ],
+  [
+   "Cât suc stors din fructe bem?",
+   "un pahar mic",
+   [
+    "o sticlă mare",
+    "un litru pe zi",
+    "cât mai mult"
+   ],
+   "Sucul stors e bun, dar doar un pahar mic."
+  ],
+  [
+   "Ce au băuturile energizante?",
+   "cofeină",
+   [
+    "calciu",
+    "fibre",
+    "vitamine din legume"
+   ],
+   "Băuturile energizante au cofeină."
+  ],
+  [
+   "Ce face cofeina?",
+   "face inima să bată repede",
+   [
+    "ne ajută să dormim bine",
+    "ne întărește oasele",
+    "ne face mai înalți"
+   ],
+   "Cofeina face inima să bată repede și strică somnul."
+  ],
+  [
+   "Ce înseamnă „local”?",
+   "a crescut aproape de noi",
+   [
+    "a venit cu avionul de departe",
+    "stă de mult într-o cutie",
+    "s-a făcut în fabrică"
+   ],
+   "Alimentele locale au crescut aproape de noi."
+  ],
+  [
+   "Ce înseamnă „de sezon”?",
+   "s-a copt acum, în anotimpul lui",
+   [
+    "a stat în frigider un an",
+    "a venit de pe alt continent",
+    "e făcut în fabrică"
+   ],
+   "De sezon înseamnă copt în anotimpul lui."
+  ],
+  [
+   "Când sunt roșiile de sezon?",
+   "vara",
+   [
+    "iarna",
+    "toamna târziu",
+    "la Anul Nou"
+   ],
+   "Roșiile se coc vara.",
+   "🍅"
+  ],
+  [
+   "Care leguminoasă e mică și verde, în păstăi?",
+   "mazărea",
+   [
+    "lintea maro",
+    "năutul galben",
+    "fasolea albă"
+   ],
+   "Mazărea e mică și verde.",
+   "🟢"
+  ],
+  [
+   "Care leguminoasă e rotundă și galbenă?",
+   "năutul",
+   [
+    "mazărea verde",
+    "fasolea roșie",
+    "lintea neagră"
+   ],
+   "În lecție, năutul e rotund și gălbui.",
+   "🟡"
+  ],
+  [
+   "Ce băutură refuzi politicos?",
+   "băutura energizantă",
+   [
+    "apa plată",
+    "ceaiul de mentă",
+    "laptele"
+   ],
+   "Băuturile energizante nu sunt pentru copii."
+  ],
+  [
+   "Ce ne dă energie bună, fără băuturi energizante?",
+   "mâncarea și odihna",
+   [
+    "sucul cu bule",
+    "cofeina",
+    "stat treaz noaptea"
+   ],
+   "Energia bună o luăm din mâncare și din odihnă."
+  ],
+  [
+   "Ce fel de lapte se face din boabe?",
+   "laptele de soia",
+   [
+    "laptele de vacă",
+    "laptele de capră",
+    "laptele de oaie"
+   ],
+   "Laptele de soia se face din boabe de soia."
+  ],
+  [
+   "Ce verdeață miroase „a ciorbă de la bunica”?",
+   "leușteanul",
+   [
+    "pătrunjelul de pe cartofi",
+    "mărarul din salată",
+    "menta din ceai"
+   ],
+   "Copilul din lecție spune că leușteanul miroase a ciorbă."
+  ],
+  [
+   "Ce faci la activitatea din lecție?",
+   "miros verdețurile cu ochii închiși",
+   [
+    "mănânc fasole crudă",
+    "beau o băutură energizantă",
+    "număr boabele de orez"
+   ],
+   "Cu un adult, mirosim pe rând verdețurile."
+  ],
+  [
+   "Ce plantă e în aceeași familie cu fasolea?",
+   "mazărea",
+   [
+    "mărul",
+    "ceapa",
+    "grâul"
+   ],
+   "Mazărea și fasolea sunt leguminoase."
+  ],
+  [
+   "Ce bem după ce alergăm?",
+   "apă",
+   [
+    "băutură energizantă",
+    "suc cu bule și zahăr",
+    "nimic"
+   ],
+   "După joacă bem apă."
+  ],
+  [
+   "Care leguminoasă se face des ca ciorbă sau iahnie?",
+   "fasolea",
+   [
+    "mărarul",
+    "pătrunjelul",
+    "tofu"
+   ],
+   "Fasolea se gătește des la noi."
+  ],
+  [
+   "Ce băutură are bule?",
+   "sucul carbogazos",
+   [
+    "apa plată",
+    "ceaiul de tei",
+    "laptele"
+   ],
+   "Carbogazos înseamnă cu bule."
+  ],
+  [
+   "Care dintre acestea e o băutură nealcoolică bună?",
+   "ceaiul de mentă",
+   [
+    "sucul cu mult zahăr",
+    "băutura energizantă",
+    "siropul cu colorant"
+   ],
+   "Ceaiul de plante e o băutură bună."
+  ],
+  [
+   "Câte verdețuri numește lecția?",
+   "trei",
+   [
+    "una",
+    "cinci",
+    "zece"
+   ],
+   "Pătrunjel, mărar, leuștean."
+  ],
+  [
+   "Care este un aliment din soia?",
+   "tofu",
+   [
+    "cașcavalul",
+    "iaurtul",
+    "ouăle"
+   ],
+   "Tofu se face din soia."
+  ],
+  [
+   "Leguminoasele sunt bune pentru creștere.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Au multe proteine, bune pentru creștere."
+  ],
+  [
+   "Copiii care nu pot bea lapte de vacă pot alege...",
+   "lapte de soia",
+   [
+    "suc carbogazos",
+    "băutură energizantă",
+    "cafea"
+   ],
+   "Unii copii aleg lapte de soia."
+  ],
+  [
+   "Unde se pune tofu?",
+   "în tocănițe sau salate",
+   [
+    "în ceai",
+    "în suc",
+    "în înghețată"
+   ],
+   "Tofu se pune în tocănițe sau în salate."
+  ],
+  [
+   "Ce leguminoasă se face des cu cârnați, la noi?",
+   "fasolea",
+   [
+    "lintea în suc",
+    "mazărea în ceai",
+    "năutul în lapte"
+   ],
+   "Fasolea cu cârnați e o mâncare cunoscută."
+  ],
+  [
+   "Corpul nostru are nevoie de apă în fiecare zi.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bem apă zilnic."
+  ],
+  [
+   "Care leguminoasă are boabe mici și plate?",
+   "lintea",
+   [
+    "fasolea mare",
+    "năutul rotund",
+    "mazărea verde"
+   ],
+   "Lintea are boabe mici și plate."
+  ],
+  [
+   "Ce dau verdețurile mâncării?",
+   "gust bun",
+   [
+    "bule",
+    "cofeină",
+    "culoare albastră"
+   ],
+   "Verdețurile dau gust și aromă."
+  ],
+  [
+   "Cine este profesorul din lecție?",
+   "Labo",
+   [
+    "Semi",
+    "Inimi",
+    "Bufnița"
+   ],
+   "Labo ne-a învățat despre leguminoase și băuturi.",
+   "🧪"
+  ],
+  [
+   "Fructele de sezon sunt mai gustoase.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "De sezon înseamnă proaspete și gustoase."
+  ],
+  [
+   "Ce mâncăm vara, de sezon?",
+   "pepeni și roșii",
+   [
+    "dovleci copți",
+    "varză murată",
+    "portocale"
+   ],
+   "Vara se coc roșiile și pepenii."
+  ],
+  [
+   "Ce băutură e mai sănătoasă: apa sau sucul cu bule?",
+   "apa",
+   [
+    "sucul cu bule",
+    "sunt la fel",
+    "niciuna"
+   ],
+   "Apa e cea mai bună băutură."
+  ],
+  [
+   "Ce băutură caldă bem iarna?",
+   "ceai de plante",
+   [
+    "băutură energizantă",
+    "suc cu bule rece",
+    "sirop cu gheață"
+   ],
+   "Ceaiul de plante e bun iarna."
+  ],
+  [
+   "Ce băutură e potrivită la micul dejun pentru un copil?",
+   "laptele",
+   [
+    "băutura energizantă cu cofeină",
+    "sucul carbogazos cu bule",
+    "cafeaua neagră"
+   ],
+   "Laptele e potrivit pentru copii.",
+   "🥛"
+  ],
+  [
+   "Năutul este o leguminoasă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Năutul este o leguminoasă, ca fasolea."
+  ],
+  [
+   "Ce culoare are mărarul?",
+   "verde",
+   [
+    "roșu",
+    "albastru",
+    "negru"
+   ],
+   "Verdețurile sunt frunze verzi.",
+   "🌱"
+  ]
+ ],
+ "normal": [
+  [
+   "Ce au în comun fasolea, lintea, năutul și mazărea?",
+   "sunt leguminoase, cu boabe în păstăi",
+   [
+    "sunt cereale din care se face pâinea",
+    "sunt verdețuri aromate pentru ciorbe",
+    "sunt băuturi bune pentru copii"
+   ],
+   "Toate sunt leguminoase."
+  ],
+  [
+   "De ce sunt leguminoasele bune pentru creștere?",
+   "au multe proteine, ca și carnea",
+   [
+    "au multă cofeină, ca băuturile energizante",
+    "au mult zahăr, ca prăjiturile",
+    "au multe bule, ca sucurile"
+   ],
+   "Leguminoasele au multe proteine."
+  ],
+  [
+   "Ce pași facem cu năutul uscat?",
+   "îl înmuiem în apă, apoi îl fierbem bine",
+   [
+    "îl mâncăm direct din pungă, crud",
+    "îl punem la soare, apoi îl bem",
+    "îl înghețăm și îl rontăim așa"
+   ],
+   "Năutul uscat se înmoaie, apoi se fierbe."
+  ],
+  [
+   "Ce se face din boabele de soia?",
+   "tofu și lapte de soia",
+   [
+    "miere și gem de caise",
+    "pâine și cozonac",
+    "iaurt de vacă și smântână"
+   ],
+   "Din soia se fac tofu și laptele de soia."
+  ],
+  [
+   "Cine alege uneori laptele de soia?",
+   "copiii care nu pot bea lapte de vacă",
+   [
+    "copiii care vor mai multă cofeină",
+    "copiii care vor bule în lapte",
+    "copiii cărora le plac bomboanele"
+   ],
+   "Laptele de soia e o alternativă la laptele de vacă."
+  ],
+  [
+   "Care pereche verdeață – mâncare este corectă?",
+   "leuștean – ciorbă",
+   [
+    "mărar – ciocolată",
+    "pătrunjel – înghețată",
+    "leuștean – ceai cu lapte"
+   ],
+   "Leușteanul îl punem mai ales în ciorbe."
+  ],
+  [
+   "Ce verdeață punem în salate și peste cartofi?",
+   "mărarul",
+   [
+    "leușteanul",
+    "menta",
+    "busuiocul"
+   ],
+   "Mărarul îl punem în salate și peste cartofi."
+  ],
+  [
+   "De ce punem doar puțin din verdețuri?",
+   "au gust puternic și dau aromă mâncării",
+   [
+    "sunt foarte scumpe și rare",
+    "sunt periculoase pentru copii",
+    "nu au niciun gust"
+   ],
+   "Puțin e de ajuns pentru aromă."
+  ],
+  [
+   "De ce alegem legume locale și de sezon?",
+   "sunt mai proaspete și au mai mult gust",
+   [
+    "sunt mai vechi și mai ieftine",
+    "au mai mult zahăr adăugat",
+    "sunt făcute în fabrică"
+   ],
+   "Ele sunt proaspete și nu călătoresc mult."
+  ],
+  [
+   "Ce înseamnă o legumă de sezon?",
+   "s-a copt acum, în anotimpul ei",
+   [
+    "a venit de foarte departe, cu vaporul",
+    "stă de mult într-o cutie în magazin",
+    "a fost făcută în fabrică"
+   ],
+   "O legumă de sezon s-a copt acum."
+  ],
+  [
+   "Care băutură o bem oricând?",
+   "apa",
+   [
+    "sucul stors din fructe",
+    "sucul carbogazos",
+    "băutura energizantă"
+   ],
+   "Apa – oricând."
+  ],
+  [
+   "De ce bem doar un pahar mic de suc stors?",
+   "are mult zahăr din fruct",
+   [
+    "are cofeină ca energizantele",
+    "are prea multă apă",
+    "are bule periculoase"
+   ],
+   "Sucul stors are mult zahăr din fruct."
+  ],
+  [
+   "De ce bem rar sucuri carbogazoase?",
+   "au mult zahăr",
+   [
+    "au multe proteine",
+    "au mult calciu",
+    "sunt din leguminoase"
+   ],
+   "Sucurile carbogazoase au mult zahăr."
+  ],
+  [
+   "De ce nu sunt băuturile energizante pentru copii?",
+   "au cofeină, care face inima să bată repede",
+   [
+    "au prea multe vitamine și minerale",
+    "sunt făcute din lapte de soia",
+    "sunt prea reci pentru dinți"
+   ],
+   "Cofeina face inima să bată repede și strică somnul."
+  ],
+  [
+   "Cineva îți oferă o băutură energizantă. Ce faci?",
+   "refuz politicos și beau apă",
+   [
+    "o beau toată, ca să am energie",
+    "beau două, una după alta",
+    "o duc la școală și o împart"
+   ],
+   "Băuturile energizante nu sunt pentru copii."
+  ],
+  [
+   "Ce ne strică cofeina?",
+   "somnul",
+   [
+    "dinții de lapte",
+    "părul",
+    "unghiile"
+   ],
+   "Cofeina ne strică somnul."
+  ],
+  [
+   "Care este ordinea băuturilor, de la „oricând” la „nu pentru copii”?",
+   "apă, ceai, suc stors, carbogazos, energizant",
+   [
+    "energizant, carbogazos, apă, ceai, suc",
+    "suc, energizant, apă, carbogazos, ceai",
+    "carbogazos, apă, energizant, suc, ceai"
+   ],
+   "Așa le-a așezat Labo."
+  ],
+  [
+   "Cum e mai bine să bem ceaiul de plante?",
+   "neîndulcit",
+   [
+    "cu foarte mult zahăr",
+    "amestecat cu suc carbogazos",
+    "doar rece, cu gheață"
+   ],
+   "Ceaiurile sunt bune mai ales neîndulcite."
+  ],
+  [
+   "Ce înseamnă „aliment local”?",
+   "a crescut aproape de noi",
+   [
+    "a venit de pe alt continent",
+    "a fost făcut într-o fabrică departe",
+    "a fost adus cu avionul"
+   ],
+   "Local înseamnă crescut aproape de noi."
+  ],
+  [
+   "Ce leguminoasă se poate mânca și verde, în păstaie, gătită?",
+   "fasolea verde",
+   [
+    "năutul uscat crud",
+    "lintea crudă",
+    "soia crudă"
+   ],
+   "Fasolea verde se gătește cu păstaie cu tot."
+  ],
+  [
+   "Ce greșeală face cine bea suc carbogazos în loc de apă?",
+   "bea mult zahăr în loc de apă curată",
+   [
+    "nu face nicio greșeală, sucul e la fel de bun ca apa",
+    "bea prea multe proteine, ca din fasole",
+    "bea prea multă apă, mai mult decât îi trebuie"
+   ],
+   "Sucul carbogazos nu înlocuiește apa."
+  ],
+  [
+   "Care verdeață se potrivește cel mai bine într-o ciorbă de legume?",
+   "leușteanul",
+   [
+    "menta din ceai",
+    "scorțișoara",
+    "vanilia"
+   ],
+   "Leușteanul se pune în ciorbe."
+  ],
+  [
+   "De ce trebuie fierte bine leguminoasele uscate?",
+   "crude, nu sunt bune de mâncat",
+   [
+    "crude sunt mai dulci",
+    "ca să-și piardă proteinele",
+    "ca să devină băutură"
+   ],
+   "Crude, leguminoasele nu sunt bune de mâncat."
+  ],
+  [
+   "Ce aliment ai alege dacă nu mănânci carne, dar vrei proteine?",
+   "lintea sau fasolea",
+   [
+    "sucul de mere",
+    "ceaiul de mentă",
+    "pătrunjelul"
+   ],
+   "Leguminoasele au multe proteine, ca și carnea."
+  ],
+  [
+   "Ce poți găti din linte?",
+   "o ciorbă de linte",
+   [
+    "o înghețată de linte",
+    "un suc de linte",
+    "o prăjitură cu cremă de linte"
+   ],
+   "Lintea se gătește des în ciorbe și mâncăruri."
+  ],
+  [
+   "Care dintre acestea e un produs din soia, potrivit în salate?",
+   "tofu",
+   [
+    "telemeaua",
+    "cașcavalul",
+    "parmezanul"
+   ],
+   "Tofu se pune în salate și tocănițe."
+  ],
+  [
+   "Ce băutură pui în sticla pentru școală?",
+   "apă",
+   [
+    "băutură energizantă",
+    "suc carbogazos",
+    "sirop cu colorant"
+   ],
+   "Apa este cea mai bună băutură."
+  ],
+  [
+   "Ce faci dacă vrei să știi ce verdeață e, fără să o vezi?",
+   "o miros",
+   [
+    "o ascult",
+    "o pipăi cu cotul",
+    "o număr"
+   ],
+   "La activitate, mirosim verdețurile cu ochii închiși."
+  ],
+  [
+   "Care este un semn că ți-e sete?",
+   "corpul îți cere apă, gura e uscată",
+   [
+    "îți crește părul mai repede",
+    "îți vine să cânți",
+    "ai mâinile reci"
+   ],
+   "Când ți-e sete, corpul cere apă."
+  ],
+  [
+   "Care dintre acestea NU este leguminoasă?",
+   "pătrunjelul",
+   [
+    "fasolea",
+    "năutul",
+    "soia"
+   ],
+   "Pătrunjelul este o verdeață."
+  ],
+  [
+   "Care dintre acestea NU este verdeață?",
+   "lintea",
+   [
+    "mărarul",
+    "leușteanul",
+    "pătrunjelul"
+   ],
+   "Lintea este o leguminoasă."
+  ],
+  [
+   "Ce mâncare de toamnă e de sezon la noi?",
+   "dovleacul copt",
+   [
+    "pepenele verde",
+    "căpșunile proaspete",
+    "cireșele"
+   ],
+   "Dovleacul se coace toamna."
+  ],
+  [
+   "Ce înseamnă „nealcoolic”?",
+   "fără alcool, potrivit pentru copii",
+   [
+    "cu foarte mult zahăr și cu colorant",
+    "cu bule de aer, ca sucul carbogazos",
+    "doar pentru adulți, nu și pentru copii"
+   ],
+   "Băuturile pentru copii sunt nealcoolice."
+  ],
+  [
+   "Care este diferența dintre suc stors și suc carbogazos?",
+   "sucul stors e din fructe; carbogazosul are bule și zahăr adăugat",
+   [
+    "nu e nicio diferență între ele, sunt la fel de bune",
+    "sucul stors are cofeină, iar carbogazosul nu are deloc zahăr",
+    "sucul carbogazos e făcut doar din fructe stoarse acasă"
+   ],
+   "Sucul stors e din fructe; carbogazosul are bule și zahăr."
+  ],
+  [
+   "Ce ar fi greșit: să bei o băutură energizantă înainte de culcare?",
+   "da, cofeina strică somnul",
+   [
+    "nu, te ajută să adormi",
+    "nu, e bună pentru copii",
+    "da, pentru că e prea rece"
+   ],
+   "Cofeina strică somnul."
+  ],
+  [
+   "Ce leguminoasă se folosește pentru humus?",
+   "năutul",
+   [
+    "lintea roșie",
+    "mazărea",
+    "fasolea verde"
+   ],
+   "Humusul se face din năut."
+  ],
+  [
+   "Ce ajută mai mult la o ciorbă gustoasă, fără prea multă sare?",
+   "verdețurile",
+   [
+    "zahărul",
+    "sucul carbogazos",
+    "bomboanele"
+   ],
+   "Verdețurile dau gust bun."
+  ],
+  [
+   "Ce leguminoasă poate fi și boabe, și lapte, și „brânză”?",
+   "soia",
+   [
+    "fasolea",
+    "mazărea",
+    "năutul"
+   ],
+   "Din soia se fac lapte și tofu."
+  ],
+  [
+   "Ce bei când e foarte cald afară?",
+   "multă apă, de mai multe ori",
+   [
+    "băuturi energizante reci",
+    "suc carbogazos cu gheață",
+    "nimic, ca să nu transpiri"
+   ],
+   "Când e cald, bem multă apă."
+  ],
+  [
+   "Ce faci cu verdețurile aduse din grădină?",
+   "le spăl bine înainte să le pun în mâncare",
+   [
+    "le pun direct în ciorbă, cu pământ",
+    "le las la soare o săptămână",
+    "le pun în suc"
+   ],
+   "Verdețurile se spală bine."
+  ],
+  [
+   "Ce faci dacă un coleg vrea să bea o băutură energizantă la școală?",
+   "îi spun că nu e pentru copii și îi propun apă",
+   [
+    "îi cer și eu jumătate, ca să avem amândoi energie",
+    "îl încurajez să bea două, ca să fie mai atent",
+    "nu spun nimic și îmi cumpăr și eu una"
+   ],
+   "Îi spunem frumos că nu e potrivită."
+  ],
+  [
+   "Ce primești de la leguminoase, care te ajută să crești?",
+   "proteine",
+   [
+    "cofeină",
+    "bule",
+    "colorant"
+   ],
+   "Leguminoasele au proteine."
+  ],
+  [
+   "Cum se numește „brânza” din soia?",
+   "tofu",
+   [
+    "telemea",
+    "cașcaval",
+    "parmezan"
+   ],
+   "Tofu seamănă cu o brânză albă."
+  ],
+  [
+   "Ce alegi pentru o gustare cu proteine din plante?",
+   "năut copt",
+   [
+    "bomboane gumate",
+    "suc de portocale cu zahăr",
+    "biscuiți cu cremă"
+   ],
+   "Năutul are proteine."
+  ],
+  [
+   "Ce înseamnă că o băutură are „cofeină”?",
+   "are o substanță care te agită și strică somnul",
+   [
+    "are multe vitamine bune pentru oase și dinți",
+    "are calciu, ca laptele și brânza",
+    "are fibre care ajută burtica să lucreze"
+   ],
+   "Cofeina agită și strică somnul."
+  ],
+  [
+   "Când e mazărea de sezon?",
+   "primăvara și vara",
+   [
+    "iarna, în ianuarie",
+    "numai de Crăciun",
+    "niciodată"
+   ],
+   "Mazărea verde se culege primăvara și vara."
+  ],
+  [
+   "Ce aliment local găsești iarna în cămara bunicii?",
+   "fasole uscată",
+   [
+    "pepeni proaspeți",
+    "căpșuni proaspete",
+    "cireșe culese azi"
+   ],
+   "Fasolea uscată se păstrează iarna."
+  ],
+  [
+   "Unde punem pătrunjelul?",
+   "în multe mâncăruri, aproape peste tot",
+   [
+    "doar în înghețată, peste frișcă",
+    "doar în ceaiul de dimineață, cu miere",
+    "doar în sucul de mere, ca să fie verde"
+   ],
+   "Pătrunjelul merge aproape peste tot."
+  ],
+  [
+   "Ce băutură are cel mai puțin zahăr?",
+   "apa",
+   [
+    "sucul stors",
+    "sucul carbogazos",
+    "siropul"
+   ],
+   "Apa nu are zahăr."
+  ],
+  [
+   "Ce ne ajută să avem energie, după lecție?",
+   "mâncarea bună și odihna",
+   [
+    "băuturile energizante",
+    "sucurile cu cofeină",
+    "să nu dormim"
+   ],
+   "Energia bună vine din mâncare și odihnă."
+  ],
+  [
+   "Ce băutură alegi la o petrecere, în loc de suc carbogazos?",
+   "apă cu felii de lămâie",
+   [
+    "o băutură energizantă rece, cu multă cofeină",
+    "un sirop cu mult colorant și zahăr",
+    "o cafea neagră"
+   ],
+   "Apa cu lămâie e o alegere bună."
+  ],
+  [
+   "Care leguminoasă o pui în supa de mazăre?",
+   "mazărea",
+   [
+    "lintea neagră, crudă",
+    "năutul nefiert, uscat",
+    "tofu dulce"
+   ],
+   "Supa de mazăre se face din mazăre."
+  ],
+  [
+   "Ce face Labo cu verdețurile la activitate?",
+   "le miroase cu ochii închiși",
+   [
+    "le aruncă la gunoi fără să le guste",
+    "le pune la uscat pe calorifer",
+    "le bea ca pe un suc"
+   ],
+   "Activitatea: mirosim verdețurile și le ghicim."
+  ],
+  [
+   "Ce alimente din soia sunt bune pentru cei care nu mănâncă lapte de vacă?",
+   "laptele de soia și tofu",
+   [
+    "iaurtul de vacă și cașcavalul",
+    "brânza de oaie și smântâna",
+    "untul și frișca"
+   ],
+   "Produsele din soia nu conțin lapte de vacă."
+  ],
+  [
+   "Ce aliment se păstrează iarna, uscat, din grupa leguminoaselor?",
+   "fasolea",
+   [
+    "roșiile proaspete",
+    "castraveții",
+    "pepenii"
+   ],
+   "Fasolea uscată se păstrează iarna."
+  ]
+ ],
+ "greu": [
+  [
+   "Andrei vrea proteine, dar nu mănâncă azi carne. Ce mâncare alege?",
+   "ciorbă de linte",
+   [
+    "salată de mărar",
+    "ceai de mentă",
+    "suc de portocale"
+   ],
+   "Leguminoasele au multe proteine."
+  ],
+  [
+   "Ce greșeală face cine pune năutul uscat direct în farfurie, crud?",
+   "năutul trebuie înmuiat și fiert bine",
+   [
+    "nu e nicio greșeală, se mănâncă așa",
+    "năutul trebuie înghețat",
+    "năutul se bea, nu se mănâncă"
+   ],
+   "Leguminoasele uscate se înmoaie și se fierb."
+  ],
+  [
+   "Care afirmație despre soia este adevărată?",
+   "e o leguminoasă din care se fac tofu și lapte",
+   [
+    "e o verdeață pusă în ciorbe",
+    "e o băutură cu cofeină",
+    "e o cereală pentru pâine"
+   ],
+   "Soia e o leguminoasă."
+  ],
+  [
+   "De ce o roșie de vară din grădina bunicii e mai gustoasă decât una adusă iarna de departe?",
+   "e locală și de sezon, deci proaspătă",
+   [
+    "are mai mult zahăr adăugat în fabrică",
+    "a călătorit mai mult cu avionul",
+    "a stat mai mult în cutie"
+   ],
+   "Locale și de sezon înseamnă proaspete."
+  ],
+  [
+   "Elena are sete după fotbal. Ce alege?",
+   "un pahar de apă",
+   [
+    "o băutură energizantă",
+    "un suc carbogazos mare",
+    "un sirop cu gheață"
+   ],
+   "După joacă, bem apă."
+  ],
+  [
+   "Ce greșește cine spune: „Băuturile energizante ne ajută la învățat”?",
+   "ne agită și ne strică somnul",
+   [
+    "nu greșește, ne ajută mult",
+    "sunt făcute din leguminoase",
+    "au multe proteine"
+   ],
+   "Cofeina ne agită și ne strică somnul."
+  ],
+  [
+   "Care pereche e greșită?",
+   "mărar – leguminoasă",
+   [
+    "linte – leguminoasă",
+    "leuștean – verdeață",
+    "soia – leguminoasă"
+   ],
+   "Mărarul este verdeață."
+  ],
+  [
+   "Câte pahare de suc stors e bine să bei pe zi?",
+   "un pahar mic",
+   [
+    "cinci pahare mari",
+    "o sticlă de un litru",
+    "cât vrei"
+   ],
+   "Sucul stors are mult zahăr din fruct."
+  ],
+  [
+   "Ce băutură e mai bună seara: ceai de tei neîndulcit sau suc carbogazos cu cofeină?",
+   "ceaiul de tei neîndulcit",
+   [
+    "sucul carbogazos cu cofeină",
+    "sunt la fel",
+    "niciuna"
+   ],
+   "Seara evităm cofeina."
+  ],
+  [
+   "De ce lecția zice că alimentele locale „nu călătoresc mult”?",
+   "au crescut aproape, deci ajung repede proaspete",
+   [
+    "sunt prea grele de dus",
+    "nu au voie să plece din sat",
+    "nu au roți"
+   ],
+   "Crescute aproape, ajung repede la noi."
+  ],
+  [
+   "Un copil nu poate bea lapte de vacă. Ce poate alege la micul dejun, din lecție?",
+   "lapte de soia",
+   [
+    "o băutură energizantă",
+    "un suc carbogazos",
+    "nimic"
+   ],
+   "Laptele de soia e o alternativă."
+  ],
+  [
+   "Ce mâncare are leguminoase și verdețuri împreună?",
+   "ciorbă de fasole cu leuștean",
+   [
+    "suc de mere cu bule",
+    "ceai cu miere",
+    "brânză cu zahăr"
+   ],
+   "Fasolea e leguminoasă, leușteanul e verdeață."
+  ],
+  [
+   "Care listă e în ordinea „cel mai bun – cel mai nepotrivit”?",
+   "apă, ceai, suc stors, carbogazos, energizant",
+   [
+    "energizant, carbogazos, suc stors, ceai, apă",
+    "ceai, energizant, apă, suc stors, carbogazos",
+    "carbogazos, apă, ceai, energizant, suc stors"
+   ],
+   "Apa e cea mai bună, energizantul nu e pentru copii."
+  ],
+  [
+   "Mihai bea suc carbogazos la fiecare masă. Ce sfat îi dai?",
+   "bea apă la masă, iar sucul doar rar",
+   [
+    "bea și mai mult suc, e sănătos",
+    "înlocuiește sucul cu băutură energizantă",
+    "nu mai bea deloc lichide"
+   ],
+   "Sucul carbogazos îl bem rar."
+  ],
+  [
+   "Care alegere e de sezon toamna?",
+   "mere și struguri",
+   [
+    "căpșuni și cireșe",
+    "pepeni și roșii proaspete",
+    "mazăre verde din grădină"
+   ],
+   "Toamna se coc merele și strugurii."
+  ],
+  [
+   "Ce au în comun tofu și brânza albă?",
+   "seamănă la înfățișare",
+   [
+    "sunt făcute amândouă din lapte de vacă",
+    "sunt amândouă verdețuri",
+    "au amândouă cofeină"
+   ],
+   "Tofu seamănă cu o brânză albă."
+  ],
+  [
+   "Care este diferența dintre tofu și telemea?",
+   "tofu e din soia, telemeaua din lapte",
+   [
+    "telemeaua e din soia, tofu din lapte",
+    "amândouă sunt din grâu",
+    "nu e nicio diferență"
+   ],
+   "Tofu se face din soia; telemeaua din lapte."
+  ],
+  [
+   "Care fel de mâncare ar folosi mărarul cel mai potrivit?",
+   "cartofi noi cu mărar",
+   [
+    "ciocolată cu mărar",
+    "ceai dulce cu mărar",
+    "înghețată cu mărar"
+   ],
+   "Mărarul se pune peste cartofi și în salate."
+  ],
+  [
+   "Ana spune: „Pătrunjelul e o leguminoasă.” Ce îi răspunzi?",
+   "nu, pătrunjelul e o verdeață",
+   [
+    "da, are boabe în păstăi",
+    "da, are multe proteine ca fasolea",
+    "nu, pătrunjelul e o băutură"
+   ],
+   "Pătrunjelul e o verdeață aromată."
+  ],
+  [
+   "De ce copiii nu au nevoie de băuturi energizante pentru energie?",
+   "energia bună o iau din mâncare și din somn",
+   [
+    "pentru că băuturile energizante sunt prea scumpe",
+    "pentru că au prea puțină cofeină",
+    "pentru că sunt făcute din fasole"
+   ],
+   "Energia bună vine din mâncare și odihnă."
+  ],
+  [
+   "Ce s-ar putea întâmpla dacă un copil bea o băutură energizantă seara?",
+   "ar adormi greu",
+   [
+    "ar adormi imediat",
+    "ar crește mai repede",
+    "i-ar fi mai puțină sete"
+   ],
+   "Cofeina strică somnul."
+  ],
+  [
+   "Care dintre acestea arată că știi ce înseamnă „local”?",
+   "Cumpăr mere de la un fermier din satul vecin.",
+   [
+    "Cumpăr banane aduse de peste ocean.",
+    "Cumpăr suc făcut în altă țară.",
+    "Cumpăr bomboane din fabrică."
+   ],
+   "Local = crescut aproape de noi."
+  ],
+  [
+   "Ce pas lipsește: înmuiem fasolea, ..., o mâncăm?",
+   "o fierbem bine",
+   [
+    "o înghețăm",
+    "o uscăm la soare",
+    "o bem"
+   ],
+   "Între înmuiat și mâncat, fasolea se fierbe bine."
+  ],
+  [
+   "Ce verdeață ai recunoaște după miros, ca a ciorbei de la bunica?",
+   "leușteanul",
+   [
+    "mărarul",
+    "pătrunjelul",
+    "menta"
+   ],
+   "Copilul din lecție a recunoscut leușteanul."
+  ],
+  [
+   "Ioana vrea să bea ceva dulce. Care e cea mai bună alegere dintre cele „dulci”?",
+   "un pahar mic de suc stors din portocale",
+   [
+    "o sticlă mare de suc carbogazos",
+    "o băutură energizantă",
+    "un sirop cu colorant"
+   ],
+   "Sucul stors e bun, dar doar un pahar mic."
+  ],
+  [
+   "De ce leguminoasele sunt puse în aceeași grupă cu carnea, în multe piramide?",
+   "au multe proteine, ca și carnea",
+   [
+    "sunt la fel de roșii ca și carnea",
+    "se gătesc la grătar ca și carnea",
+    "sunt animale"
+   ],
+   "Au multe proteine."
+  ],
+  [
+   "Care dintre acestea e o băutură nepotrivită pentru copii?",
+   "băutura energizantă",
+   [
+    "apa minerală plată",
+    "ceaiul de mușețel",
+    "laptele"
+   ],
+   "Băuturile energizante nu sunt pentru copii."
+  ],
+  [
+   "Elevii fac o listă de băuturi pentru excursie. Ce pun pe primul loc?",
+   "apa",
+   [
+    "sucul carbogazos",
+    "băutura energizantă",
+    "siropul"
+   ],
+   "Apa e cea mai bună băutură."
+  ],
+  [
+   "De ce e bine să bei apă de mai multe ori pe zi, nu doar o dată?",
+   "corpul are nevoie de apă tot timpul",
+   [
+    "pentru că apa se strică repede",
+    "pentru că apa are cofeină",
+    "pentru că apa ține de foame"
+   ],
+   "Corpul are nevoie de apă în fiecare zi."
+  ],
+  [
+   "Care propoziție despre verdețuri e adevărată?",
+   "dau gust bun mâncării, chiar și în cantitate mică",
+   [
+    "se mănâncă la fel de mult ca pâinea",
+    "se beau în loc de apă",
+    "au cofeină"
+   ],
+   "Verdețurile dau aromă."
+  ],
+  [
+   "Mama face o salată de fasole. Ce verdeață ar potrivi?",
+   "pătrunjel tocat",
+   [
+    "ciocolată rasă",
+    "zahăr pudră",
+    "cacao"
+   ],
+   "Pătrunjelul merge aproape peste tot."
+  ],
+  [
+   "Un pahar mic de suc stors are 2 portocale. Câte portocale trebuie pentru 3 pahare mici?",
+   "6",
+   [
+    "5",
+    "3",
+    "8"
+   ],
+   "3 × 2 = 6."
+  ],
+  [
+   "Ai 10 boabe de fasole. Pui 4 la încolțit. Câte îți rămân?",
+   "6",
+   [
+    "4",
+    "14",
+    "7"
+   ],
+   "10 − 4 = 6."
+  ],
+  [
+   "Care meniu folosește alimente de sezon vara?",
+   "salată de roșii și castraveți",
+   [
+    "supă de dovleac și mere coapte",
+    "varză murată și nuci",
+    "sarmale cu varză acră"
+   ],
+   "Vara se coc roșiile și castraveții."
+  ],
+  [
+   "Ce poți face ca să bei mai multă apă în timpul zilei?",
+   "țin o sticlă de apă pe bancă",
+   [
+    "beau doar seara, înainte de culcare",
+    "beau suc în loc de apă",
+    "aștept să mi se facă foarte sete"
+   ],
+   "Sticla de apă la îndemână te ajută."
+  ],
+  [
+   "Ce aliment alegi pentru o tocăniță de legume cu proteine?",
+   "tofu sau năut",
+   [
+    "bomboane",
+    "suc stors",
+    "pătrunjel doar"
+   ],
+   "Tofu și năutul au proteine."
+  ],
+  [
+   "De ce e bine să mănânci și leguminoase, nu doar carne?",
+   "au proteine și fibre",
+   [
+    "au mai multă cofeină",
+    "au mai mult zahăr",
+    "au bule de aer"
+   ],
+   "Leguminoasele au proteine și fibre."
+  ],
+  [
+   "Care afirmație este falsă?",
+   "băuturile energizante sunt bune pentru copii",
+   [
+    "apa este cea mai bună băutură",
+    "sucul carbogazos îl bem rar",
+    "ceaiul neîndulcit e bun"
+   ],
+   "Băuturile energizante NU sunt pentru copii."
+  ],
+  [
+   "Care pereche băutură – cât de des e corectă?",
+   "carbogazos – rar",
+   [
+    "energizant – zilnic",
+    "apă – rar",
+    "suc stors – cât mai mult"
+   ],
+   "Carbogazosul îl bem rar."
+  ],
+  [
+   "Ce face corpul când ai băut prea puțină apă?",
+   "îți e sete și obosești",
+   [
+    "îți crește energia mult",
+    "adormi imediat",
+    "nu se întâmplă nimic"
+   ],
+   "Lipsa apei te face să obosești."
+  ],
+  [
+   "Ce înseamnă că laptele de soia e „din plante”?",
+   "e făcut din boabe de soia, nu de la vacă",
+   [
+    "e făcut din frunze de pătrunjel",
+    "e făcut din grâu",
+    "e făcut din fructe de mare"
+   ],
+   "Laptele de soia se face din boabe."
+  ],
+  [
+   "Bunica pune leuștean în ciorbă și mărar peste cartofi. A folosit corect verdețurile?",
+   "da, exact ca în lecție",
+   [
+    "nu, le-a încurcat",
+    "nu, verdețurile nu se pun în mâncare",
+    "nu, se pun doar în dulciuri"
+   ],
+   "Leușteanul în ciorbe, mărarul peste cartofi."
+  ],
+  [
+   "Ce alegi la piață în iulie, de sezon?",
+   "roșii și pepeni",
+   [
+    "dovleci și gutui",
+    "varză murată",
+    "nuci uscate de anul trecut"
+   ],
+   "În iulie e vară: roșii și pepeni."
+  ],
+  [
+   "De ce sucul stors e mai bun decât cel carbogazos, dar tot îl bem puțin?",
+   "e din fructe, dar are mult zahăr din fruct",
+   [
+    "e plin de cofeină",
+    "e făcut din leguminoase",
+    "nu are niciun gust"
+   ],
+   "Sucul stors are zahăr natural din fruct."
+  ],
+  [
+   "Pe masă sunt: linte, mărar, fasole, leuștean. Câte sunt leguminoase?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Lintea și fasolea sunt leguminoase; mărarul și leușteanul sunt verdețuri."
+  ],
+  [
+   "Un copil bea 2 pahare de apă dimineața și 3 după-amiaza. Câte pahare a băut?",
+   "5",
+   [
+    "6",
+    "4",
+    "3"
+   ],
+   "2 + 3 = 5."
+  ],
+  [
+   "Ce alege Sorin, care nu mănâncă lapte de vacă, pentru un sandviș cu „brânză”?",
+   "tofu",
+   [
+    "telemea de vacă, sărată",
+    "cașcaval topit din lapte de vacă",
+    "parmezan ras din lapte de vacă"
+   ],
+   "Tofu e din soia și seamănă cu o brânză albă."
+  ],
+  [
+   "De ce verdețurile ne ajută să punem mai puțină sare?",
+   "dau gust bun mâncării",
+   [
+    "pentru că ele însele sunt făcute din sare",
+    "pentru că au foarte mult zahăr adăugat",
+    "pentru că au cofeină, care schimbă gustul"
+   ],
+   "Verdețurile dau aromă, deci nu e nevoie de multă sare."
+  ],
+  [
+   "De ce iarna nu găsim roșii de sezon din grădină?",
+   "roșiile se coc vara",
+   [
+    "pentru că roșiile se coc numai noaptea, pe zăpadă",
+    "pentru că iarna toate roșiile sunt duse la fabrică",
+    "pentru că roșiile cresc doar în păstăi"
+   ],
+   "Roșiile sunt legume de vară."
+  ],
+  [
+   "Ce s-ar întâmpla dacă bei suc carbogazos în loc de apă toată ziua?",
+   "ai bea prea mult zahăr",
+   [
+    "ai fi mai sănătos decât cu apă",
+    "ți-ar crește oasele mai repede",
+    "ai dormi mai bine noaptea"
+   ],
+   "Sucul carbogazos are mult zahăr."
+  ],
+  [
+   "Care este o alegere locală pentru un copil din România, toamna?",
+   "mere de la piața din oraș",
+   [
+    "banane aduse cu vaporul de foarte departe",
+    "ananas din alt continent",
+    "kiwi adus cu avionul"
+   ],
+   "Merele cresc la noi toamna."
+  ],
+  [
+   "Ce leguminoasă are cele mai mici boabe dintre: fasole mare, năut, linte?",
+   "lintea",
+   [
+    "fasolea mare, albă, cât unghia",
+    "năutul rotund și gălbui",
+    "sunt toate exact la fel de mari"
+   ],
+   "Lintea are boabe mici și plate."
+  ],
+  [
+   "Care băutură are cofeină și NU e pentru copii?",
+   "băutura energizantă",
+   [
+    "ceaiul de mușețel, fără zahăr",
+    "apa minerală plată",
+    "laptele cald cu miere"
+   ],
+   "Băuturile energizante au cofeină."
+  ],
+  [
+   "Ce alegere arată că ai înțeles lecția despre băuturi?",
+   "beau apă des și suc doar rar",
+   [
+    "beau băuturi energizante înainte de teze",
+    "beau doar suc carbogazos la fiecare masă",
+    "nu beau nimic toată ziua, doar seara"
+   ],
+   "Apa des, sucurile rar, energizantele deloc."
+  ],
+  [
+   "Ce aliment ai pune într-o mâncare de post, fără carne, ca să ai proteine?",
+   "fasole",
+   [
+    "zahăr tos, cât mai mult",
+    "suc carbogazos",
+    "pătrunjel, doar el"
+   ],
+   "Fasolea are proteine, ca și carnea."
+  ]
+ ]
+}

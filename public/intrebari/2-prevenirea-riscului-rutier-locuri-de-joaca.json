@@ -1,0 +1,1658 @@
+{
+ "id": "2-prevenirea-riscului-rutier-locuri-de-joaca",
+ "titlu": "Unde ne jucăm în siguranță",
+ "clasa": 2,
+ "materie": "prevenirea-riscului-rutier",
+ "usor": [
+  [
+   "Care loc NU este bun de joacă?",
+   "strada",
+   [
+    "locul de joacă din parc",
+    "curtea școlii",
+    "terenul de sport"
+   ],
+   "Strada e pentru mașini.",
+   "🚗"
+  ],
+  [
+   "Care loc este bun de joacă?",
+   "locul de joacă din parc",
+   [
+    "parcarea dintre blocuri",
+    "marginea drumului",
+    "ieșirea din garaje"
+   ],
+   "Locul de joacă din parc e sigur.",
+   "🛝"
+  ],
+  [
+   "Ne jucăm în parcare?",
+   "nu",
+   [
+    "da"
+   ],
+   "În parcare mașinile pornesc și dau înapoi."
+  ],
+  [
+   "Ne jucăm lângă calea ferată?",
+   "nu",
+   [
+    "da"
+   ],
+   "Trenul vine repede și nu poate opri imediat."
+  ],
+  [
+   "De ce nu ne jucăm lângă calea ferată?",
+   "trenul nu poate opri imediat",
+   [
+    "trenul merge foarte încet",
+    "trenul oprește oricând",
+    "acolo e prea liniște"
+   ],
+   "Trenul vine repede.",
+   "🚆"
+  ],
+  [
+   "Ce e periculos pe un șantier?",
+   "gropile și utilajele mari",
+   [
+    "florile din grădina de lângă bloc",
+    "băncile vopsite din parc",
+    "leagănele noi de la locul de joacă"
+   ],
+   "Pe șantier nu intrăm.",
+   "🚧"
+  ],
+  [
+   "Intrăm pe șantier să ne jucăm?",
+   "nu",
+   [
+    "da"
+   ],
+   "Șantierul are gropi și utilaje."
+  ],
+  [
+   "Ce fac mașinile în parcare?",
+   "pornesc și dau înapoi",
+   [
+    "stau mereu nemișcate, zi și noapte",
+    "zboară peste blocuri, ca avioanele",
+    "dorm liniștite până dimineață"
+   ],
+   "Mașinile se mișcă oricând."
+  ],
+  [
+   "Cine poate să nu vadă un copil mic în spatele unei mașini parcate?",
+   "șoferul",
+   [
+    "polițistul de la colț",
+    "vânzătorul",
+    "pisica"
+   ],
+   "Șoferul nu vede copilul mic."
+  ],
+  [
+   "Ne jucăm pe stradă dacă nu vine nicio mașină?",
+   "nu",
+   [
+    "da"
+   ],
+   "O mașină poate apărea oricând."
+  ],
+  [
+   "De ce nu ne jucăm pe stradă nici când nu vin mașini?",
+   "o mașină poate apărea oricând",
+   [
+    "pentru că strada e prea curată pentru joacă",
+    "pentru că strada e prea mică pentru o minge",
+    "pentru că e prea liniște și ne plictisim"
+   ],
+   "În joacă nu suntem atenți."
+  ],
+  [
+   "Ce loc de joacă e la școală?",
+   "curtea școlii",
+   [
+    "strada din fața școlii",
+    "parcarea profesorilor",
+    "trecerea de pietoni"
+   ],
+   "Curtea școlii e sigură.",
+   "🏫"
+  ],
+  [
+   "Unde jucăm fotbal în siguranță?",
+   "pe terenul de sport",
+   [
+    "pe stradă, între mașini",
+    "în parcare",
+    "pe calea ferată"
+   ],
+   "Terenul de sport e sigur.",
+   "⚽"
+  ],
+  [
+   "Când e sigură curtea casei?",
+   "când poarta e închisă",
+   [
+    "când poarta e deschisă spre stradă",
+    "când nu e nimeni acasă",
+    "niciodată"
+   ],
+   "Poarta închisă ne ține departe de stradă."
+  ],
+  [
+   "Cum e un loc de joacă bun?",
+   "îngrădit",
+   [
+    "lângă drum",
+    "fără gard, lângă mașini",
+    "în parcare"
+   ],
+   "Locul bun e îngrădit."
+  ],
+  [
+   "Ce mai are un loc de joacă bun?",
+   "spațiu destul",
+   [
+    "mașini parcate",
+    "gropi adânci",
+    "utilaje mari"
+   ],
+   "Are spațiu și e departe de mașini."
+  ],
+  [
+   "Cine ne supraveghează la joacă?",
+   "un adult",
+   [
+    "un copil mai mic",
+    "nimeni",
+    "un câine"
+   ],
+   "Un adult ne supraveghează.",
+   "👀"
+  ],
+  [
+   "Mingea ți-a sărit pe stradă. Ce faci?",
+   "chem un adult",
+   [
+    "alerg după ea",
+    "sar gardul",
+    "mă arunc după ea"
+   ],
+   "Adultul o aduce în siguranță.",
+   "⚽"
+  ],
+  [
+   "Cine aduce mingea de pe stradă?",
+   "un adult",
+   [
+    "copilul cel mai mic",
+    "colegul de joacă",
+    "nimeni"
+   ],
+   "Adultul o aduce în siguranță."
+  ],
+  [
+   "Ce e mai important: tu sau mingea?",
+   "tu",
+   [
+    "mingea",
+    "amândouă la fel",
+    "jucăria"
+   ],
+   "O minge se găsește oricând."
+  ],
+  [
+   "Unde mergem cu bicicleta?",
+   "în parc, pe alei fără mașini",
+   [
+    "pe stradă, printre mașini",
+    "pe calea ferată",
+    "pe autostradă"
+   ],
+   "Copiii merg cu bicicleta în parc.",
+   "🚲"
+  ],
+  [
+   "Unde mergem cu rolele?",
+   "pe aleile din parc",
+   [
+    "pe stradă",
+    "în parcare",
+    "pe trotuarul de lângă drum, cu viteză"
+   ],
+   "Pe alei fără mașini."
+  ],
+  [
+   "Unde mergem cu trotineta?",
+   "pe terenuri amenajate",
+   [
+    "printre mașinile de pe stradă",
+    "pe drumul mare, lângă camioane",
+    "pe șantierul de lângă bloc"
+   ],
+   "Pe terenuri amenajate."
+  ],
+  [
+   "Copiii mici merg cu bicicleta pe stradă, printre mașini.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Merg în parc, pe alei fără mașini."
+  ],
+  [
+   "Unde patinezi în siguranță?",
+   "pe patinoar",
+   [
+    "pe lacul înghețat",
+    "pe o baltă înghețată",
+    "pe stradă"
+   ],
+   "Gheața de pe ape se poate rupe.",
+   "⛸️"
+  ],
+  [
+   "De ce nu patinăm pe lac?",
+   "gheața se poate rupe",
+   [
+    "gheața e prea groasă",
+    "lacul e prea mic",
+    "e prea cald"
+   ],
+   "Gheața poate fi subțire."
+  ],
+  [
+   "Unde te dai cu sania?",
+   "pe un deal departe de stradă",
+   [
+    "pe stradă, la vale, spre intersecție",
+    "pe trotuarul de lângă drumul mare",
+    "în parcare, printre mașini"
+   ],
+   "Dealul nu trebuie să se termine în drum.",
+   "🛷"
+  ],
+  [
+   "Ne agățăm cu sania de mașini?",
+   "nu",
+   [
+    "da"
+   ],
+   "Nu ne agățăm niciodată de mașini."
+  ],
+  [
+   "Ce deal e bun pentru sanie?",
+   "unul care nu se termină în drum",
+   [
+    "unul care coboară în stradă",
+    "unul cu mașini la poale",
+    "unul lângă calea ferată"
+   ],
+   "Dealul trebuie să fie departe de drum."
+  ],
+  [
+   "Cine ne învață în lecție?",
+   "Semi, semaforul",
+   [
+    "Labo, omul de știință",
+    "Inimi, inimioara veselă",
+    "Zâna Măseluță cea bună"
+   ],
+   "Semi ne învață unde ne jucăm.",
+   "🚦"
+  ],
+  [
+   "Ce culoare au locurile sigure pe hartă?",
+   "verde",
+   [
+    "roșu",
+    "negru",
+    "mov"
+   ],
+   "Locurile sigure le colorăm cu verde.",
+   "🟢"
+  ],
+  [
+   "Ce culoare au locurile nesigure pe hartă?",
+   "roșu",
+   [
+    "verde",
+    "albastru",
+    "galben"
+   ],
+   "Locurile nesigure, cu roșu.",
+   "🔴"
+  ],
+  [
+   "Cu cine desenăm harta locurilor?",
+   "cu un adult",
+   [
+    "singuri, noaptea",
+    "cu pisica",
+    "cu un necunoscut"
+   ],
+   "Desenăm harta cu un adult."
+  ],
+  [
+   "Ce colorează copilul cu verde?",
+   "parcul de lângă bloc",
+   [
+    "parcarea dintre blocuri",
+    "strada din fața școlii",
+    "calea ferată de lângă gară"
+   ],
+   "Parcul e sigur."
+  ],
+  [
+   "Ce colorează copilul cu roșu?",
+   "parcarea",
+   [
+    "parcul",
+    "curtea școlii",
+    "terenul de sport"
+   ],
+   "Parcarea e nesigură."
+  ],
+  [
+   "Ieșirea din garaje e un loc bun de joacă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mașinile ies din garaje."
+  ],
+  [
+   "Terenul de sport e un loc sigur de joacă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "E făcut pentru copii."
+  ],
+  [
+   "Ce fac mașinile la ieșirea din garaje?",
+   "ies, uneori cu spatele",
+   [
+    "stau mereu închise, nu ies niciodată",
+    "dorm liniștite până la prânz",
+    "zboară peste garaje, ca păsările"
+   ],
+   "Mașinile ies din garaje."
+  ],
+  [
+   "Unde e bine să te joci cu mingea?",
+   "în curtea școlii",
+   [
+    "pe marginea drumului",
+    "în parcarea magazinului",
+    "pe șantierul din cartier"
+   ],
+   "În locuri sigure."
+  ],
+  [
+   "Ce loc e făcut pentru copii?",
+   "locul de joacă",
+   [
+    "parcarea mare a magazinului",
+    "strada din fața blocului",
+    "calea ferată de lângă gară"
+   ],
+   "Locurile de joacă sunt pentru copii."
+  ],
+  [
+   "Ce loc e făcut pentru mașini?",
+   "strada",
+   [
+    "locul de joacă",
+    "curtea școlii",
+    "terenul de sport"
+   ],
+   "Strada e pentru mașini."
+  ],
+  [
+   "Ce faci dacă prietenii vor să se joace pe stradă?",
+   "le spun că e periculos",
+   [
+    "merg cu ei, să nu rămân singur",
+    "fug primul, ca să prind locul bun",
+    "aduc mingea mea, ca să ne jucăm"
+   ],
+   "Strada nu e loc de joacă."
+  ],
+  [
+   "De ce e bine ca locul de joacă să fie îngrădit?",
+   "gardul ne ține departe de mașini",
+   [
+    "ca să nu intre soarele peste copii",
+    "ca să nu plouă pe leagăne și tobogane",
+    "ca să nu ne vadă nimeni când ne jucăm"
+   ],
+   "Gardul ne protejează."
+  ],
+  [
+   "Unde ne dăm cu sania iarna?",
+   "pe deal",
+   [
+    "pe drum",
+    "în parcare",
+    "pe calea ferată"
+   ],
+   "Pe un deal departe de stradă."
+  ],
+  [
+   "Ne dăm cu sania pe stradă?",
+   "nu",
+   [
+    "da"
+   ],
+   "Niciodată pe stradă."
+  ],
+  [
+   "Ce poate face gheața de pe un lac?",
+   "să se rupă",
+   [
+    "să devină caldă",
+    "să se transforme în nisip",
+    "să cânte"
+   ],
+   "Gheața de pe ape poate fi subțire."
+  ],
+  [
+   "De ce în joacă nu suntem atenți la mașini?",
+   "ne gândim doar la joc",
+   [
+    "suntem prea atenți",
+    "mașinile nu există",
+    "e noapte mereu"
+   ],
+   "De aceea ne jucăm în locuri sigure."
+  ],
+  [
+   "Ce e un patinoar?",
+   "un loc amenajat pentru patinaj",
+   [
+    "un lac înghețat din pădure",
+    "o baltă înghețată din spatele blocului",
+    "o stradă cu gheață, iarna"
+   ],
+   "Patinoarul e sigur."
+  ],
+  [
+   "Ce face Semi la sfârșitul lecției?",
+   "ne cere să ținem minte locurile sigure",
+   [
+    "ne cere să ne jucăm pe stradă, cu mingea",
+    "pleacă supărat acasă, fără să salute",
+    "doarme pe trotuar, lângă stâlp"
+   ],
+   "„Ține minte unde ne jucăm în siguranță!”"
+  ],
+  [
+   "Ce loc e mai sigur: parcul sau parcarea?",
+   "parcul",
+   [
+    "parcarea mare a magazinului",
+    "amândouă sunt la fel de sigure",
+    "niciunul nu e bun"
+   ],
+   "Parcul e făcut pentru copii."
+  ],
+  [
+   "Ce fac copiii mici cu bicicleta?",
+   "merg în parc",
+   [
+    "merg pe stradă, printre mașini",
+    "merg pe calea ferată",
+    "merg pe autostradă"
+   ],
+   "Copiii mici merg în parc."
+  ],
+  [
+   "Ce vehicul vine repede pe calea ferată?",
+   "trenul",
+   [
+    "bicicleta",
+    "trotineta",
+    "sania"
+   ],
+   "Trenul nu poate opri imediat."
+  ],
+  [
+   "Ce faci dacă prietenul tău vrea să patineze pe baltă?",
+   "îi spun că e periculos",
+   [
+    "merg și eu cu el",
+    "sar primul pe gheață",
+    "îl împing pe gheață"
+   ],
+   "Gheața se poate rupe."
+  ],
+  [
+   "Ce are un loc de joacă bun în jurul lui?",
+   "un gard",
+   [
+    "o stradă aglomerată",
+    "o cale ferată",
+    "un șantier"
+   ],
+   "Locul bun e îngrădit."
+  ],
+  [
+   "Ce ia un adult de pe stradă, când mingea sare acolo?",
+   "mingea",
+   [
+    "trotineta",
+    "bicicleta",
+    "sania"
+   ],
+   "Adultul aduce mingea."
+  ]
+ ],
+ "normal": [
+  [
+   "Care sunt locurile nesigure din lecție?",
+   "strada, parcarea, șantierul, calea ferată",
+   [
+    "parcul, curtea școlii și terenul de sport amenajat",
+    "curtea casei, cu poarta închisă, și locul de joacă",
+    "patinoarul, locul de joacă și aleile din parc"
+   ],
+   "Locurile făcute pentru mașini sau pericole."
+  ],
+  [
+   "Care sunt locurile sigure din lecție?",
+   "parcul, curtea școlii, terenul de sport",
+   [
+    "strada, parcarea și marginea drumului mare",
+    "șantierul, calea ferată și ieșirea din garaje",
+    "parcarea magazinului și strada din fața blocului"
+   ],
+   "Locurile făcute pentru copii."
+  ],
+  [
+   "De ce e periculoasă parcarea?",
+   "mașinile pornesc și dau înapoi",
+   [
+    "mașinile stau mereu pe loc și nu pleacă",
+    "e prea mult loc liber și ne pierdem",
+    "e prea curată și alunecăm pe asfalt"
+   ],
+   "Șoferii pot să nu vadă copiii."
+  ],
+  [
+   "De ce șoferul poate să nu vadă un copil mic?",
+   "copilul e ascuns de o mașină parcată",
+   [
+    "copilul e prea înalt și iese din oglindă",
+    "șoferul are ochii închiși mereu",
+    "mașinile nu au deloc geamuri"
+   ],
+   "Copiii mici sunt greu de văzut."
+  ],
+  [
+   "De ce e periculoasă calea ferată?",
+   "trenul nu poate opri imediat",
+   [
+    "trenul merge încet și oprește oricând",
+    "acolo nu circulă niciun tren",
+    "e un loc de joacă"
+   ],
+   "Trenul are nevoie de mult loc să oprească."
+  ],
+  [
+   "De ce e periculos șantierul?",
+   "are gropi și utilaje mari",
+   [
+    "are flori colorate și bănci noi",
+    "are leagăne și tobogane pentru copii",
+    "e prea liniștit și ne plictisim"
+   ],
+   "Șantierul nu e loc de joacă."
+  ],
+  [
+   "De ce nu ne jucăm pe stradă, chiar dacă e liberă?",
+   "o mașină poate apărea oricând",
+   [
+    "strada e mereu plină de apă",
+    "e interzis să ieșim din casă",
+    "nu e niciun pericol"
+   ],
+   "Pericolul apare brusc."
+  ],
+  [
+   "Ce trei lucruri are un loc de joacă bun?",
+   "gard, spațiu, mașini departe",
+   [
+    "e lângă drum, fără gard și strâmt",
+    "e în parcare, cu multe mașini",
+    "e pe șantier, cu utilaje"
+   ],
+   "Așa arată un loc sigur."
+  ],
+  [
+   "Ce rol are adultul la locul de joacă?",
+   "ne supraveghează",
+   [
+    "ne trimite singuri pe stradă",
+    "doarme",
+    "se joacă doar el"
+   ],
+   "Un adult ne supraveghează."
+  ],
+  [
+   "Mingea a sărit din curte, pe stradă. Ce faci?",
+   "mă opresc și chem un adult",
+   [
+    "alerg după ea pe stradă",
+    "sar gardul după ea",
+    "aștept o mașină să o aducă"
+   ],
+   "Adultul aduce mingea."
+  ],
+  [
+   "De ce nu alergăm după minge pe stradă?",
+   "putem fi loviți de o mașină",
+   [
+    "pentru că mingea se supără pe noi",
+    "pentru că mingea fuge mai repede decât noi",
+    "nu e niciun pericol, putem alerga"
+   ],
+   "Tu ești mai important decât mingea."
+  ],
+  [
+   "Ce înseamnă „O minge se găsește oricând, dar tu ești cel mai important”?",
+   "tu contezi mai mult decât jucăria",
+   [
+    "mingea e mai importantă",
+    "trebuie să cumperi mingi multe",
+    "nu înseamnă nimic"
+   ],
+   "Siguranța ta e pe primul loc."
+  ],
+  [
+   "Unde mergem cu bicicleta, rolele sau trotineta?",
+   "pe aleile din parc, fără mașini",
+   [
+    "pe stradă, printre mașini și autobuze",
+    "pe calea ferată, între șine, când nu vine trenul",
+    "în parcarea magazinului, printre mașini"
+   ],
+   "Locuri fără mașini."
+  ],
+  [
+   "De ce copiii mici nu merg cu bicicleta pe stradă?",
+   "printre mașini e periculos",
+   [
+    "pentru că strada e prea netedă",
+    "pentru că bicicletele sunt interzise",
+    "pentru că e prea liniște"
+   ],
+   "Strada e pentru mașini."
+  ],
+  [
+   "De ce patinăm doar pe patinoar?",
+   "gheața de pe lac se poate rupe",
+   [
+    "patinoarul e mai rece",
+    "lacurile sunt prea mici",
+    "gheața de pe lac e prea groasă"
+   ],
+   "Gheața de pe ape e nesigură."
+  ],
+  [
+   "Unde ne dăm cu sania în siguranță?",
+   "pe un deal departe de drum",
+   [
+    "pe o stradă în pantă",
+    "pe trotuarul de lângă drum",
+    "pe calea ferată"
+   ],
+   "Dealul sigur."
+  ],
+  [
+   "De ce nu ne agățăm cu sania de mașini?",
+   "mașina ne poate trage și răni",
+   [
+    "mașina merge prea încet pentru sanie",
+    "e interzis doar vara, iarna se poate",
+    "nu e niciun pericol, e foarte distractiv"
+   ],
+   "Foarte periculos."
+  ],
+  [
+   "Ce faci la activitatea din lecție?",
+   "desenez harta locurilor, cu un adult",
+   [
+    "desenez un tren pe calea ferată",
+    "construiesc o sanie din lemn",
+    "merg pe stradă să mă joc cu mingea"
+   ],
+   "Harta cu verde și roșu."
+  ],
+  [
+   "Cum colorăm harta?",
+   "sigur cu verde, nesigur cu roșu",
+   [
+    "sigur cu roșu, nesigur cu verde",
+    "totul cu negru",
+    "totul cu galben"
+   ],
+   "Verde = sigur, roșu = nesigur."
+  ],
+  [
+   "Ce ar colora un copil cu roșu, în jurul blocului?",
+   "parcarea și strada",
+   [
+    "parcul și terenul de sport",
+    "curtea școlii",
+    "locul de joacă"
+   ],
+   "Locurile nesigure."
+  ],
+  [
+   "Ce ar colora un copil cu verde, în jurul blocului?",
+   "locul de joacă și parcul",
+   [
+    "parcarea dintre blocuri",
+    "strada din fața blocului",
+    "ieșirea din garajele vecinilor"
+   ],
+   "Locurile sigure."
+  ],
+  [
+   "Ce loc din curtea casei e sigur?",
+   "curtea, când poarta e închisă",
+   [
+    "poarta deschisă spre stradă",
+    "drumul din fața porții",
+    "garajul vecinului, cu mașina"
+   ],
+   "Poarta închisă ne protejează."
+  ],
+  [
+   "Ce faci dacă poarta curții e deschisă și mingea iese pe stradă?",
+   "chem un adult",
+   [
+    "fug după minge",
+    "sar peste gard",
+    "aștept în stradă"
+   ],
+   "Nu ieșim pe stradă."
+  ],
+  [
+   "De ce ieșirea din garaje e periculoasă?",
+   "mașinile ies brusc, cu spatele",
+   [
+    "e prea liniște și ne e frică",
+    "e prea mult soare și ne doare capul",
+    "acolo nu sunt mașini, e un loc gol"
+   ],
+   "Șoferul poate să nu ne vadă."
+  ],
+  [
+   "Ce loc e potrivit pentru o întrecere cu trotineta?",
+   "un teren amenajat, fără mașini",
+   [
+    "marginea drumului mare",
+    "parcarea magazinului, sâmbăta",
+    "strada din fața blocului"
+   ],
+   "Terenuri amenajate."
+  ],
+  [
+   "Ce face un copil prudent când prietenii îl cheamă să se joace pe calea ferată?",
+   "refuză și le explică",
+   [
+    "merge cu ei, ca să nu rămână singur",
+    "aleargă primul pe șine, ca să câștige",
+    "se uită de pe margine cum se joacă ei"
+   ],
+   "Calea ferată e foarte periculoasă."
+  ],
+  [
+   "Ce faci dacă vezi un copil mic jucându-se în parcare?",
+   "anunț un adult",
+   [
+    "mă joc cu el",
+    "râd",
+    "plec"
+   ],
+   "Un adult îl duce în siguranță."
+  ],
+  [
+   "De ce șantierele sunt îngrădite?",
+   "ca nimeni să nu se rănească",
+   [
+    "ca să se joace copiii acolo",
+    "ca să fie frumos",
+    "întâmplător"
+   ],
+   "Gardul ne avertizează."
+  ],
+  [
+   "Ce înseamnă „teren amenajat”?",
+   "un loc pregătit pentru joacă",
+   [
+    "un drum lung pentru mașini",
+    "un șantier cu gropi",
+    "o parcare mare"
+   ],
+   "Amenajat = pregătit."
+  ],
+  [
+   "Ce face un adult pentru copiii de la locul de joacă?",
+   "îi supraveghează și îi ajută",
+   [
+    "îi lasă singuri pe stradă",
+    "doarme pe bancă",
+    "pleacă acasă"
+   ],
+   "Supravegherea."
+  ],
+  [
+   "Ce faci dacă locul de joacă e în reparații și are utilaje?",
+   "aleg alt loc sigur",
+   [
+    "intru să văd utilajele",
+    "mă urc pe ele",
+    "mă joc printre ele"
+   ],
+   "Utilajele sunt periculoase."
+  ],
+  [
+   "Ce faci iarna, dacă lacul din parc pare înghețat?",
+   "nu merg pe gheață",
+   [
+    "merg să patinez",
+    "sar pe gheață",
+    "mă dau cu sania pe lac"
+   ],
+   "Gheața se poate rupe."
+  ],
+  [
+   "De ce dealul pentru sanie nu trebuie să se termine în drum?",
+   "sania poate ajunge în drum",
+   [
+    "ca să mergem mai repede pe zăpadă",
+    "ca să fie mai frumos de privit",
+    "nu contează unde se termină"
+   ],
+   "Sania nu poate frâna ușor."
+  ],
+  [
+   "Ce lucru e mereu nesigur, oricât de liberă pare strada?",
+   "joaca pe stradă",
+   [
+    "mersul pe trotuar cu adultul",
+    "traversarea pe trecere, cu adultul",
+    "statul în curte"
+   ],
+   "Joaca pe stradă e mereu nesigură."
+  ],
+  [
+   "De ce un loc de joacă are nevoie de spațiu destul?",
+   "ca să nu ne lovim unii de alții",
+   [
+    "ca să parcheze mașinile acolo",
+    "ca să treacă trenul pe lângă el",
+    "nu are nevoie de spațiu deloc"
+   ],
+   "Spațiul ne protejează."
+  ],
+  [
+   "Ce loc e cel mai sigur pentru un copil care învață să meargă cu bicicleta?",
+   "o alee din parc",
+   [
+    "strada principală",
+    "parcarea plină",
+    "marginea drumului"
+   ],
+   "Fără mașini."
+  ],
+  [
+   "Ce înseamnă „departe de mașini”?",
+   "unde nu circulă mașini",
+   [
+    "un loc chiar lângă drum",
+    "o parcare plină de mașini",
+    "o stradă aglomerată"
+   ],
+   "Mașinile sunt în alt loc."
+  ],
+  [
+   "Ce faci dacă jucăria ta a ajuns sub o mașină parcată?",
+   "chem un adult",
+   [
+    "mă bag sub mașină",
+    "aștept să plece mașina",
+    "o trag repede"
+   ],
+   "Mașina poate porni oricând."
+  ],
+  [
+   "Ce loc e bun pentru joacă după școală?",
+   "curtea școlii",
+   [
+    "parcarea profesorilor",
+    "strada din fața școlii",
+    "trecerea de pietoni"
+   ],
+   "Curtea școlii."
+  ],
+  [
+   "Ce greșeală face cine se joacă între mașinile parcate?",
+   "șoferii nu-l pot vedea",
+   [
+    "nu face nicio greșeală",
+    "se joacă prea departe",
+    "e prea vizibil"
+   ],
+   "Copilul e ascuns."
+  ],
+  [
+   "Ce faci dacă te joci în curte și auzi o mașină care iese din garaj?",
+   "mă feresc din calea ei",
+   [
+    "alerg prin fața ei",
+    "mă ascund în spatele ei",
+    "nu fac nimic"
+   ],
+   "Ne ferim din calea ei."
+  ],
+  [
+   "Ce sport de iarnă facem doar pe patinoar?",
+   "patinajul",
+   [
+    "săniușul pe deal",
+    "schiul pe pârtie",
+    "construitul omului de zăpadă"
+   ],
+   "Patinajul."
+  ],
+  [
+   "Ce NU facem niciodată cu sania?",
+   "ne agățăm de mașini",
+   [
+    "ne dăm pe un deal departe de drum",
+    "o tragem prin zăpada din parc",
+    "ne îmbrăcăm gros înainte de joacă"
+   ],
+   "Agățatul de mașini e foarte periculos."
+  ],
+  [
+   "Ce faci înainte să mergi la joacă?",
+   "spun unui adult unde merg",
+   [
+    "plec fără să spun nimic",
+    "aleg strada",
+    "mă ascund"
+   ],
+   "Adultul trebuie să știe."
+  ],
+  [
+   "Ce semn arată că un loc e nesigur?",
+   "trec mașini pe acolo",
+   [
+    "sunt leagăne și bănci",
+    "e îngrădit și liniștit",
+    "e un adult aproape"
+   ],
+   "Mașinile și utilajele."
+  ],
+  [
+   "Ce semn arată că un loc e sigur?",
+   "e îngrădit și departe de mașini",
+   [
+    "e lângă drum, fără niciun gard",
+    "sunt gropi adânci și utilaje",
+    "trece trenul pe lângă el"
+   ],
+   "Semnele locului sigur."
+  ],
+  [
+   "Ce faci când vezi o groapă mare pe un teren în construcție?",
+   "mă îndepărtez",
+   [
+    "sar în ea",
+    "mă joc pe margine",
+    "arunc mingea în ea"
+   ],
+   "Gropile sunt periculoase."
+  ],
+  [
+   "Ce loc colorăm cu roșu pe hartă?",
+   "calea ferată",
+   [
+    "parcul de lângă bloc",
+    "curtea școlii",
+    "terenul de sport"
+   ],
+   "Calea ferată e nesigură."
+  ],
+  [
+   "Ce loc colorăm cu verde pe hartă?",
+   "terenul de sport",
+   [
+    "parcarea",
+    "strada mare",
+    "ieșirea din garaje"
+   ],
+   "Terenul de sport e sigur."
+  ],
+  [
+   "Ce faci dacă jucăria ți-a căzut pe calea ferată?",
+   "chem un adult",
+   [
+    "sar pe șine să o iau",
+    "aștept trenul",
+    "trimit un prieten mai mic"
+   ],
+   "Nu mergem niciodată pe calea ferată."
+  ],
+  [
+   "Ce sport facem pe patinoar?",
+   "patinaj",
+   [
+    "fotbal pe gheață subțire de lac",
+    "săniuș pe stradă",
+    "ciclism pe șine"
+   ],
+   "Patinajul se face pe patinoar."
+  ],
+  [
+   "Cine poate apărea oricând pe stradă?",
+   "o mașină",
+   [
+    "un leagăn",
+    "un tobogan",
+    "un nisipar"
+   ],
+   "De aceea nu ne jucăm pe stradă."
+  ],
+  [
+   "Ce e un șantier?",
+   "un loc unde se construiește",
+   [
+    "un loc de joacă pentru copii",
+    "un parc cu flori",
+    "un teren de fotbal"
+   ],
+   "Șantierul nu e loc de joacă."
+  ],
+  [
+   "Cu ce merge pe alee un copil care are role?",
+   "cu rolele",
+   [
+    "cu o mașină mare",
+    "cu trenul",
+    "cu autobuzul"
+   ],
+   "Rolele pe alei fără mașini."
+  ],
+  [
+   "Ce loc e bun pentru fotbal?",
+   "terenul de sport",
+   [
+    "parcarea dintre blocuri",
+    "strada din fața casei",
+    "ieșirea din garaje"
+   ],
+   "Terenul de sport."
+  ]
+ ],
+ "greu": [
+  [
+   "Andrei spune: „Pe strada noastră nu vine nicio mașină, deci ne putem juca.” Ce îi răspunzi?",
+   "o mașină poate apărea oricând",
+   [
+    "are dreptate, strada e liberă",
+    "se poate juca doar seara",
+    "se poate juca doar cu mingea"
+   ],
+   "Strada nu e niciodată loc de joacă."
+  ],
+  [
+   "Ana se joacă de-a v-ați ascunselea în parcare, după o mașină. De ce e periculos?",
+   "șoferul nu o vede",
+   [
+    "parcarea e prea mică",
+    "mașinile nu pornesc niciodată",
+    "e foarte sigur"
+   ],
+   "Copilul ascuns nu e văzut."
+  ],
+  [
+   "Mingea lui Mihai sare pe stradă. Ce trebuie să facă?",
+   "să se oprească și să cheme un adult",
+   [
+    "să alerge după ea cât mai repede",
+    "să aștepte în mijlocul străzii",
+    "să sară gardul"
+   ],
+   "Adultul aduce mingea."
+  ],
+  [
+   "De ce lecția spune „Tu ești cel mai important”, nu mingea?",
+   "mingea se înlocuiește, tu nu",
+   [
+    "mingea e scumpă",
+    "mingea e a vecinului",
+    "nu spune așa"
+   ],
+   "Siguranța ta e pe primul loc."
+  ],
+  [
+   "Care pereche activitate – loc sigur e corectă?",
+   "patinaj – patinoar",
+   [
+    "sanie – stradă în pantă",
+    "bicicletă – drum mare",
+    "fotbal – parcare"
+   ],
+   "Patinajul pe patinoar."
+  ],
+  [
+   "Care pereche activitate – loc sigur e greșită?",
+   "sanie – stradă",
+   [
+    "patinaj – patinoar",
+    "bicicletă – alee în parc",
+    "fotbal – teren de sport"
+   ],
+   "Sania pe deal departe de stradă."
+  ],
+  [
+   "Elena vrea să patineze pe balta înghețată din spatele blocului. Ce îi spui?",
+   "gheața se poate rupe",
+   [
+    "e foarte sigur",
+    "să patineze doar seara",
+    "să patineze singură"
+   ],
+   "Gheața de pe ape e nesigură."
+  ],
+  [
+   "Un grup de copii se dă cu sania pe un deal care se termină într-o stradă. Ce greșesc?",
+   "pot ajunge printre mașini",
+   [
+    "nimic, e sigur",
+    "dealul e prea mic",
+    "sania e prea ușoară"
+   ],
+   "Dealul nu trebuie să se termine în drum."
+  ],
+  [
+   "Ce trei calități are un loc de joacă bun, după lecție?",
+   "îngrădit, spațios, fără mașini",
+   [
+    "lângă drum, mic, fără gard",
+    "în parcare, cu mașini",
+    "pe șantier, cu gropi"
+   ],
+   "Plus un adult care supraveghează."
+  ],
+  [
+   "Care loc are toate calitățile unui loc de joacă bun?",
+   "locul de joacă din parc",
+   [
+    "parcarea mare a magazinului",
+    "marginea drumului",
+    "ieșirea din garaje"
+   ],
+   "Îngrădit, spațios, departe de mașini."
+  ],
+  [
+   "Care loc NU e potrivit, deși pare liber?",
+   "un șantier oprit, cu gropi",
+   [
+    "curtea școlii",
+    "terenul de sport",
+    "locul de joacă din parc"
+   ],
+   "Gropile și utilajele rămân."
+  ],
+  [
+   "De ce trenul nu poate opri imediat?",
+   "e foarte greu și merge repede",
+   [
+    "pentru că nu are frâne deloc",
+    "pentru că mecanicul doarme",
+    "pentru că șinele sunt ude"
+   ],
+   "Trenul are nevoie de distanță mare de frânare."
+  ],
+  [
+   "Câte locuri nesigure numește lecția?",
+   "6",
+   [
+    "2",
+    "10",
+    "1"
+   ],
+   "Strada, marginea drumului, parcarea, garajele, șantierul, calea ferată."
+  ],
+  [
+   "Câte locuri sigure numește lecția?",
+   "4",
+   [
+    "1",
+    "8",
+    "10"
+   ],
+   "Parcul, curtea școlii, terenul de sport, curtea casei închisă."
+  ],
+  [
+   "Pe harta lui Dan sunt 5 locuri verzi și 3 roșii. Câte locuri a colorat?",
+   "8",
+   [
+    "2",
+    "5",
+    "15"
+   ],
+   "5 + 3 = 8."
+  ],
+  [
+   "Pe hartă sunt 9 locuri, dintre care 4 roșii. Câte sunt verzi?",
+   "5",
+   [
+    "13",
+    "4",
+    "9"
+   ],
+   "9 − 4 = 5."
+  ],
+  [
+   "Ce copil a înțeles lecția?",
+   "Radu: „Chem un adult pentru minge.”",
+   [
+    "Ion: „Alerg după minge.”",
+    "Dan: „Patinez pe lac.”",
+    "Mihai: „Mă dau cu sania pe stradă.”"
+   ],
+   "Radu."
+  ],
+  [
+   "Ce copil a greșit?",
+   "Mihai: „Mă joc în parcare.”",
+   [
+    "Ana: „Mă joc în parc.”",
+    "Elena: „Patinez pe patinoar.”",
+    "Ioana: „Merg cu rolele pe alee.”"
+   ],
+   "Parcarea e nesigură."
+  ],
+  [
+   "De ce curtea casei e sigură doar cu poarta închisă?",
+   "ca să nu ajungem în stradă",
+   [
+    "poarta închisă ține soarele afară",
+    "nu contează poarta",
+    "poarta deschisă e mai sigură"
+   ],
+   "Poarta închisă ne protejează."
+  ],
+  [
+   "Ce face un copil responsabil când merge cu bicicleta?",
+   "merge pe aleile din parc",
+   [
+    "merge pe stradă, printre mașini",
+    "merge pe calea ferată",
+    "merge noaptea, fără lumini"
+   ],
+   "Locurile potrivite."
+  ],
+  [
+   "Ce rol are harta făcută la activitate?",
+   "arată unde ne jucăm și unde nu",
+   [
+    "ne arată drumul la mare",
+    "ne arată unde sunt magazinele",
+    "nu are niciun rol"
+   ],
+   "Verde = sigur, roșu = nu."
+  ],
+  [
+   "De ce harta se face cu un adult?",
+   "adultul știe pericolele",
+   [
+    "adultul desenează mai frumos",
+    "e o regulă fără motiv",
+    "nu se face cu adult"
+   ],
+   "Adultul știe locurile periculoase."
+  ],
+  [
+   "Un copil vrea să se joace pe un șantier oprit duminica. Ce îi spui?",
+   "gropile rămân periculoase",
+   [
+    "e sigur, nu lucrează nimeni",
+    "se poate juca doar pe utilaje",
+    "se poate juca doar în gropi"
+   ],
+   "Șantierul nu e loc de joacă."
+  ],
+  [
+   "Ce poate face șoferul unei mașini care iese din garaj cu spatele?",
+   "să nu vadă un copil",
+   [
+    "vede tot în jurul mașinii",
+    "nu poate ieși cu spatele",
+    "oprește mereu singur"
+   ],
+   "Copilul trebuie să stea departe."
+  ],
+  [
+   "Ce greșeală face copilul care se agață cu sania de o mașină?",
+   "poate fi tras și rănit grav",
+   [
+    "nu face nicio greșeală",
+    "merge prea încet",
+    "sania e prea grea"
+   ],
+   "Nu ne agățăm niciodată de mașini."
+  ],
+  [
+   "De ce copiii nu sunt atenți la mașini când se joacă?",
+   "se gândesc doar la joc",
+   [
+    "sunt mereu foarte atenți",
+    "mașinile fac zgomot mare",
+    "nu e adevărat"
+   ],
+   "De aceea alegem locuri sigure."
+  ],
+  [
+   "Care e diferența dintre un patinoar și un lac înghețat?",
+   "gheața lacului se poate rupe",
+   [
+    "nu e nicio diferență",
+    "lacul e mai sigur",
+    "patinoarul e mai periculos"
+   ],
+   "Patinoarul e făcut pentru patinaj."
+  ],
+  [
+   "Ce loc ai alege pentru o întrecere cu rolele?",
+   "o alee din parc, fără mașini",
+   [
+    "strada din fața blocului",
+    "parcarea magazinului",
+    "marginea drumului"
+   ],
+   "Fără mașini."
+  ],
+  [
+   "Ce faci dacă ești la joacă și un prieten fuge după minge spre stradă?",
+   "strig să se oprească",
+   [
+    "fug și eu după el",
+    "râd",
+    "nu fac nimic"
+   ],
+   "Ne ajutăm prietenii."
+  ],
+  [
+   "Ce lucru face un loc de joacă să fie și mai sigur?",
+   "un adult care supraveghează",
+   [
+    "o parcare lângă el",
+    "un drum care trece prin el",
+    "lipsa gardului"
+   ],
+   "Supravegherea."
+  ],
+  [
+   "Ce înseamnă că șoferul „nu vede” un copil mic în spatele unei mașini parcate?",
+   "mașina îl ascunde",
+   [
+    "șoferul nu are ochelari",
+    "e întuneric mereu",
+    "copilul e invizibil"
+   ],
+   "Copiii mici sunt greu de văzut."
+  ],
+  [
+   "Ce ar trebui colorat cu roșu pe hartă, lângă o gară?",
+   "calea ferată",
+   [
+    "parcul din apropiere",
+    "curtea școlii",
+    "terenul de sport"
+   ],
+   "Calea ferată e nesigură."
+  ],
+  [
+   "Ce ar trebui colorat cu verde pe hartă, lângă școală?",
+   "curtea școlii",
+   [
+    "parcarea profesorilor",
+    "strada principală",
+    "ieșirea din garaje"
+   ],
+   "Curtea școlii e sigură."
+  ],
+  [
+   "De ce marginea drumului e un loc nesigur, chiar dacă nu ești pe carosabil?",
+   "mașinile trec foarte aproape",
+   [
+    "marginea drumului e un loc de joacă",
+    "mașinile nu trec niciodată pe acolo",
+    "e prea liniște"
+   ],
+   "Mașinile trec aproape."
+  ],
+  [
+   "Ce poate face un copil dacă nu are un loc de joacă aproape de casă?",
+   "merge la parc cu un adult",
+   [
+    "se joacă în parcare",
+    "se joacă pe stradă",
+    "se joacă pe calea ferată"
+   ],
+   "Mergem cu un adult."
+  ],
+  [
+   "Ce sfat i-ai da unui frate mai mic care vrea să se dea cu trotineta pe stradă?",
+   "„Mergem pe aleea din parc.”",
+   [
+    "„Mergi pe stradă, e mai neted.”",
+    "„Mergi printre mașini, e distractiv.”",
+    "„Mergi singur, fără să spui.”"
+   ],
+   "Locuri fără mașini."
+  ],
+  [
+   "Ce loc de iarnă e cel mai potrivit pentru sanie?",
+   "un deal departe de drum",
+   [
+    "o stradă în pantă",
+    "o rampă de garaj",
+    "o parcare în pantă"
+   ],
+   "Deal departe de stradă."
+  ],
+  [
+   "Ce faci dacă vezi că dealul de sanie se termină în stradă?",
+   "caut alt deal, departe de drum",
+   [
+    "mă dau mai repede, ca să trec strada",
+    "mă dau cu ochii închiși",
+    "mă dau doar când trec mașini puține"
+   ],
+   "Dealul nu trebuie să se termine în drum."
+  ],
+  [
+   "De ce lecția ne cere să ne jucăm doar în locuri „făcute pentru copii”?",
+   "acolo nu circulă mașini",
+   [
+    "acolo e mai murdar",
+    "acolo sunt mai multe mașini",
+    "nu contează"
+   ],
+   "Locurile pentru copii sunt sigure."
+  ],
+  [
+   "Ce lucru e comun tuturor locurilor nesigure din lecție?",
+   "au vehicule sau pericole",
+   [
+    "sunt toate îngrădite pentru copii",
+    "sunt toate în parc",
+    "au toate leagăne"
+   ],
+   "Mașini, trenuri, utilaje."
+  ],
+  [
+   "Ce lucru e comun tuturor locurilor sigure din lecție?",
+   "sunt făcute pentru copii",
+   [
+    "sunt toate lângă drum",
+    "au toate utilaje",
+    "sunt toate pe calea ferată"
+   ],
+   "Făcute pentru joacă."
+  ],
+  [
+   "Ce face un copil care „ține minte unde ne jucăm în siguranță”?",
+   "alege locuri sigure",
+   [
+    "se joacă oriunde găsește loc",
+    "aleargă după minge pe stradă",
+    "patinează pe lac"
+   ],
+   "Lecția aplicată."
+  ],
+  [
+   "Ce faci dacă un adult necunoscut îți spune să-ți iei mingea de pe stradă?",
+   "nu ies pe stradă",
+   [
+    "ies imediat pe stradă",
+    "ascult de oricine",
+    "alerg după minge"
+   ],
+   "Siguranța mea."
+  ],
+  [
+   "Ce ar putea face părinții ca locul de joacă din curte să fie sigur?",
+   "să închidă poarta și să supravegheze",
+   [
+    "să lase poarta deschisă",
+    "să parcheze mașina în curte unde se joacă copiii",
+    "să plece de acasă"
+   ],
+   "Poarta închisă și supraveghere."
+  ],
+  [
+   "De ce Semi spune: „Unele locuri sunt făcute pentru mașini”?",
+   "acolo copiii nu sunt în siguranță",
+   [
+    "ca să ne jucăm cu mașinile",
+    "ca să conducem",
+    "nu spune așa"
+   ],
+   "Fiecare loc are rostul lui."
+  ],
+  [
+   "Ce greșește copilul din lecție care spune „Eu mă joc oriunde găsesc loc”?",
+   "nu orice loc e sigur pentru joacă",
+   [
+    "nu greșește nimic",
+    "ar trebui să se joace doar pe stradă",
+    "ar trebui să nu se joace deloc"
+   ],
+   "Alegem locuri sigure."
+  ],
+  [
+   "Pe harta lui Radu sunt 3 locuri roșii și de două ori mai multe verzi. Câte locuri verzi sunt?",
+   "6",
+   [
+    "5",
+    "3",
+    "9"
+   ],
+   "2 × 3 = 6."
+  ],
+  [
+   "Ce faci când mingea se oprește lângă o mașină parcată?",
+   "chem un adult",
+   [
+    "mă bag după roata mașinii",
+    "trag de minge, repede",
+    "aștept să pornească mașina"
+   ],
+   "Mașina poate porni oricând."
+  ],
+  [
+   "Ce loc e potrivit iarna pentru patinaj?",
+   "patinoarul",
+   [
+    "lacul din parc",
+    "balta din spatele blocului",
+    "râul înghețat de la marginea satului"
+   ],
+   "Gheața de pe ape se poate rupe."
+  ],
+  [
+   "În ce loc e cel mai greu pentru un șofer să vadă un copil?",
+   "în spatele unei mașini parcate",
+   [
+    "în mijlocul unui parc îngrădit",
+    "pe terenul de sport, departe",
+    "în curtea școlii, cu un adult"
+   ],
+   "Copilul e ascuns de mașină."
+  ],
+  [
+   "Ce faci dacă prietenii se agață cu sania de o mașină?",
+   "îi opresc și chem un adult",
+   [
+    "mă agăț și eu, la rând",
+    "îi încurajez să meargă mai repede",
+    "mă uit și râd"
+   ],
+   "Foarte periculos."
+  ],
+  [
+   "Ce loc ar colora cu roșu un copil care locuiește lângă un șantier?",
+   "șantierul",
+   [
+    "curtea casei, închisă",
+    "parcul din cartier",
+    "curtea școlii"
+   ],
+   "Șantierul e nesigur."
+  ],
+  [
+   "Ce poți face în curtea casei, cu poarta închisă?",
+   "să mă joc cu mingea",
+   [
+    "să ies pe stradă după minge",
+    "să mă joc în garaj, lângă mașină",
+    "să mă dau cu sania spre drum"
+   ],
+   "Curtea închisă e sigură."
+  ],
+  [
+   "Ce ar trebui să aibă locul de joacă, în afară de gard și spațiu?",
+   "un adult aproape",
+   [
+    "o parcare alături",
+    "un drum care trece prin el",
+    "utilaje de construcții"
+   ],
+   "Supravegherea."
+  ],
+  [
+   "Ce fel de alee e bună pentru role?",
+   "fără mașini",
+   [
+    "cu multe mașini parcate",
+    "lângă drumul mare",
+    "cu gropi și utilaje"
+   ],
+   "Aleile fără mașini."
+  ]
+ ]
+}
