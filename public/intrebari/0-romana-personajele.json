@@ -48,7 +48,7 @@
    "La cine merge Scufița Roșie?",
    "la bunica ei",
    [
-    "la școală",
+    "la școala din sat",
     "la mare"
    ],
    "Scufița merge la bunica.",
@@ -58,7 +58,7 @@
    "Ce duce Scufița Roșie bunicii?",
    "un coș cu bunătăți",
    [
-    "o minge",
+    "o minge mare și roșie",
     "o carte"
    ],
    "Scufița duce un coș.",
@@ -129,7 +129,7 @@
    "din cărămidă",
    [
     "din paie",
-    "din lemne"
+    "din lemne de brad"
    ],
    "Casa de cărămidă a rezistat.",
    "🧱"
@@ -179,7 +179,7 @@
    "zâna cea bună",
    [
     "lupul",
-    "piticii"
+    "cei șapte pitici"
    ],
    "Zâna o ajută.",
    "🧚"
@@ -228,7 +228,7 @@
    "Cine sunt personajele unei povești?",
    "cei despre care se povestește",
    [
-    "cititorii",
+    "copiii care citesc cartea acasă",
     "cărțile"
    ],
    "Personajele sunt cei din poveste.",
@@ -412,7 +412,7 @@
    "Cine îl ajută pe bunic să scoată ridichea?",
    "toată familia",
    [
-    "nimeni",
+    "nimeni, el singur",
     "lupul"
    ],
    "Toți trag împreună.",
@@ -442,7 +442,7 @@
    "În ce se transformă dovleacul în „Cenușăreasa”?",
    "într-o caleașcă",
    [
-    "într-o casă",
+    "într-o căsuță mică",
     "într-un pom"
    ],
    "Zâna face din dovleac o caleașcă.",
@@ -452,7 +452,7 @@
    "Ce are regina din „Albă ca Zăpada”?",
    "o oglindă fermecată",
    [
-    "o baghetă",
+    "o baghetă de vrăjitoare",
     "o mătură"
    ],
    "Regina vorbește cu oglinda.",
@@ -482,7 +482,7 @@
    "Cine e personajul? Iepurașul Țup găsește un morcov.",
    "iepurașul Țup",
    [
-    "morcovul",
+    "morcovul cel portocaliu",
     "pădurea"
    ],
    "Țup e personajul.",
@@ -492,7 +492,7 @@
    "Cine sunt personajele? Lăbuș o așteaptă pe Maria.",
    "Lăbuș și Maria",
    [
-    "poarta",
+    "poarta și mingea",
     "mingea"
    ],
    "Lăbuș și Maria sunt personajele.",
@@ -502,7 +502,7 @@
    "Cine sunt personajele din „Capra cu trei iezi”?",
    "capra, iezii, lupul",
    [
-    "capra, ursul",
+    "capra, ursul, vulpea",
     "iezii, vulpea"
    ],
    "Capra, cei trei iezi și lupul.",
@@ -523,7 +523,7 @@
    "iedul cel mic",
    [
     "lupul",
-    "capra"
+    "capra cea mare"
    ],
    "Iedul cel mic se ascunde.",
    "🐐"
@@ -575,7 +575,7 @@
    "bună, dar neascultătoare",
    [
     "rea și lacomă",
-    "leneșă și mincinoasă"
+    "leneșă și foarte mincinoasă"
    ],
    "E bună, dar n-a ascultat-o pe mama.",
    "👧"
@@ -585,7 +585,7 @@
    "vânătorul",
    [
     "ursul",
-    "vulpea"
+    "vulpea cea șireată"
    ],
    "Vânătorul le salvează.",
    "🏹"
@@ -605,7 +605,7 @@
    "se preface că e capra",
    [
     "le aduce flori",
-    "le cântă la vioară"
+    "le cântă la vioară un cântec"
    ],
    "Lupul se preface că e mama lor.",
    "🐺"
@@ -615,7 +615,7 @@
    "ascultător și isteț",
    [
     "lacom",
-    "leneș"
+    "leneș și neascultător"
    ],
    "El a ascultat și s-a ascuns.",
    "🐐"
@@ -644,7 +644,7 @@
    "Cum este ursul care o crede pe vulpe?",
    "lacom și naiv",
    [
-    "șiret",
+    "șiret și foarte isteț",
     "harnic"
    ],
    "Ursul voia pește și a crezut-o.",
@@ -674,7 +674,7 @@
    "De ce cad casele de paie și de lemne?",
    "nu sunt rezistente",
    [
-    "sunt prea mari",
+    "sunt prea mari și înalte",
     "sunt colorate"
    ],
    "Paiele și lemnele sunt ușoare.",
@@ -704,7 +704,7 @@
    "Cine îi ia punguța cocoșului?",
    "boierul",
    [
-    "moșul",
+    "moșul cel bătrân",
     "baba"
    ],
    "Boierul îi ia punguța.",
@@ -754,7 +754,7 @@
    "Până la ce oră poate sta Cenușăreasa la bal?",
    "până la miezul nopții",
    [
-    "până dimineața",
+    "până dimineața devreme",
     "până la prânz"
    ],
    "La miezul nopții, vraja se termină.",
@@ -765,7 +765,7 @@
    "invidioasă",
    [
     "bună",
-    "harnică"
+    "harnică și bună"
    ],
    "Regina vrea să fie cea mai frumoasă.",
    "👑"
@@ -775,7 +775,7 @@
    "prietenoși",
    [
     "răi",
-    "lacomi"
+    "răi și certăreți"
    ],
    "Piticii o primesc la ei.",
    "💛"
@@ -804,7 +804,7 @@
    "Ce primește fata moșneagului pentru că a fost harnică?",
    "o ladă cu bogății",
    [
-    "o pedeapsă",
+    "o pedeapsă și o ceartă",
     "nimic"
    ],
    "Hărnicia ei e răsplătită.",
@@ -834,7 +834,7 @@
    "De ce pierde iepurele cursa?",
    "se oprește să doarmă",
    [
-    "e prea mic",
+    "are picioarele prea scurte",
     "n-are picioare"
    ],
    "Iepurele lăudăros adoarme.",
@@ -904,7 +904,7 @@
    "Cum este Bucle Aurii, care intră în casa urșilor?",
    "curioasă și neascultătoare",
    [
-    "fricoasă",
+    "fricoasă și foarte rușinoasă",
     "harnică"
    ],
    "A intrat fără să întrebe.",
@@ -1068,7 +1068,7 @@
    "Ce face cocoșul când boierul îi ia punguța?",
    "strigă după ea",
    [
-    "fuge acasă",
+    "fuge acasă la baba lui",
     "doarme"
    ],
    "Cocoșul cere punguța înapoi.",
@@ -1110,7 +1110,7 @@
    "Cocoșul îl urmărește pe boier până își ia punguța. Ce trăsătură arată?",
    "e curajos și hotărât",
    [
-    "e fricos",
+    "e fricos și se ascunde",
     "e leneș"
    ],
    "Nu renunță: e curajos.",
@@ -1190,7 +1190,7 @@
    "Cenușăreasa iartă surorile la sfârșit. Ce trăsătură arată?",
    "e bună la suflet",
    [
-    "e invidioasă",
+    "e invidioasă și supărată",
     "e lacomă"
    ],
    "Iertarea arată bunătate.",
@@ -1220,7 +1220,7 @@
    "Ce ar fi trebuit să facă Scufița Roșie?",
    "să nu vorbească cu lupul",
    [
-    "să meargă mai încet",
+    "să meargă mai încet prin pădure",
     "să rămână în pădure"
    ],
    "Nu vorbim cu străinii.",
@@ -1240,7 +1240,7 @@
    "Ce ar fi trebuit să facă greierele vara?",
    "să strângă mâncare",
    [
-    "să cânte mai mult",
+    "să cânte mai mult și mai tare",
     "să doarmă"
    ],
    "Furnica s-a pregătit de iarnă.",
@@ -1271,7 +1271,7 @@
    "să întrebe înainte să intre",
    [
     "să mănânce tot",
-    "să rupă scaunul"
+    "să rupă scaunul și să doarmă"
    ],
    "Nu intrăm fără să întrebăm.",
    "🚪"
@@ -1421,7 +1421,7 @@
    "sunt harnice și bune",
    [
     "sunt leneșe",
-    "sunt invidioase"
+    "sunt invidioase și leneșe"
    ],
    "Amândouă muncesc și ajută.",
    "👸"
@@ -1450,7 +1450,7 @@
    "Ce învățăm din „Capra cu trei iezi”?",
    "să ascultăm de părinți",
    [
-    "să deschidem oricui",
+    "să deschidem ușa oricui",
     "să mințim"
    ],
    "Iedul ascultător a scăpat.",
@@ -1565,7 +1565,7 @@
    "ajungea liniștită la bunica",
    [
     "se pierdea",
-    "pleca la mare"
+    "se rătăcea singură în pădure"
    ],
    "Lupul n-ar fi aflat unde merge.",
    "👵"

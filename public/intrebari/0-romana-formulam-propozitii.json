@@ -49,7 +49,7 @@
    "Vaca paște iarbă.",
    [
     "Vaca citește.",
-    "Vaca zboară."
+    "Vaca zboară peste nori."
    ],
    "Vaca mănâncă iarbă.",
    "🐄"
@@ -109,7 +109,7 @@
    "Iepurele mănâncă un morcov.",
    [
     "Iepurele mănâncă un os.",
-    "Iepurele zboară."
+    "Iepurele zboară peste copaci."
    ],
    "Iepurele are un morcov.",
    "🐰🥕"
@@ -139,7 +139,7 @@
    "Albina zboară la floare.",
    [
     "Albina înoată.",
-    "Albina doarme în lac."
+    "Albina doarme într-un lac."
    ],
    "Albina e la floare.",
    "🐝🌸"
@@ -604,7 +604,7 @@
    "Care propoziție spune și unde?",
    "Copiii se joacă în curte.",
    [
-    "Copiii se joacă frumos.",
+    "Copiii se joacă frumos împreună.",
     "Copiii se joacă."
    ],
    "În curte spune unde.",
@@ -614,7 +614,7 @@
    "Care propoziție spune și unde?",
    "Pasărea cântă în copac.",
    [
-    "Pasărea cântă frumos.",
+    "Pasărea cântă frumos dimineața.",
     "Pasărea cântă."
    ],
    "În copac spune unde.",
@@ -644,7 +644,7 @@
    "Care propoziție spune și cu ce?",
    "Tata repară gardul cu ciocanul.",
    [
-    "Tata repară gardul.",
+    "Tata repară gardul din curte azi.",
     "Tata repară."
    ],
    "Cu ciocanul spune cu ce.",
@@ -654,7 +654,7 @@
    "Care propoziție spune și când?",
    "Cocoșul cântă dimineața.",
    [
-    "Cocoșul cântă pe gard.",
+    "Cocoșul cântă pe gardul din curte.",
     "Cocoșul cântă."
    ],
    "Dimineața spune când.",
@@ -695,7 +695,7 @@
    "în bârlog",
    [
     "mult",
-    "iarna"
+    "toată iarna"
    ],
    "În bârlog spune unde.",
    "🐻"
@@ -735,7 +735,7 @@
    "Pisica doarme lângă sobă.",
    [
     "Pisica doarme.",
-    "Soba e caldă."
+    "Soba din colț e foarte caldă."
    ],
    "Pisica, doarme, lângă sobă.",
    "🐱🔥"
@@ -745,7 +745,7 @@
    "Veverița strânge alune în copac.",
    [
     "Veverița strânge.",
-    "Alunele sunt mici."
+    "Alunele din copac sunt foarte mici."
    ],
    "Veverița, strânge alune, în copac.",
    "🐿️🌳"
@@ -925,7 +925,7 @@
    "Pompierul stinge focul.",
    [
     "Pompierul gătește.",
-    "Pompierul doarme."
+    "Pompierul doarme în mașina roșie."
    ],
    "Pompierul stinge focul.",
    "🧑‍🚒🔥"
@@ -935,7 +935,7 @@
    "Doctorița îngrijește bolnavul.",
    [
     "Doctorița înoată.",
-    "Doctorița cântă la tobă."
+    "Doctorița cântă la tobă în parc."
    ],
    "Doctorița îngrijește bolnavii.",
    "👩‍⚕️🤒"
@@ -944,7 +944,7 @@
    "Ce propoziție se potrivește?",
    "Bucătarul gătește supă.",
    [
-    "Bucătarul zboară.",
+    "Bucătarul zboară peste bucătărie.",
     "Bucătarul doarme."
    ],
    "Bucătarul gătește.",
@@ -954,7 +954,7 @@
    "Ce propoziție se potrivește?",
    "Fermiera culege porumb.",
    [
-    "Fermiera zboară.",
+    "Fermiera zboară peste câmpul de porumb.",
     "Fermiera înoată."
    ],
    "Fermiera culege.",
@@ -1069,7 +1069,7 @@
    "Care propoziție spune și cu cine?",
    "Dan se joacă cu sora lui.",
    [
-    "Dan se joacă afară.",
+    "Dan se joacă afară, în curte.",
     "Dan se joacă."
    ],
    "Cu sora lui spune cu cine.",
@@ -1089,7 +1089,7 @@
    "Ce cuvânt adaugi ca să spui unde? Fluturele stă ___.",
    "pe floare",
    [
-    "liniștit",
+    "liniștit și frumos",
     "acum"
    ],
    "Pe floare spune unde.",
@@ -1121,7 +1121,7 @@
    "Care propoziție se potrivește cel mai bine?",
    "Bunica coace o plăcintă în cuptor.",
    [
-    "Bunica mănâncă înghețată.",
+    "Bunica mănâncă înghețată pe bancă.",
     "Bunica doarme."
    ],
    "Spune cine, ce face și unde.",
@@ -1131,7 +1131,7 @@
    "Care propoziție se potrivește cel mai bine?",
    "Ursul prinde un pește în râu.",
    [
-    "Ursul mănâncă miere.",
+    "Ursul mănâncă miere în scorbură.",
     "Peștele prinde ursul."
    ],
    "Spune cine, ce face și unde.",
@@ -1161,7 +1161,7 @@
    "Care propoziție NU se potrivește cu imaginea?",
    "Pasărea înoată în lac.",
    [
-    "Pasărea stă în cuib.",
+    "Pasărea stă liniștită în cuib.",
     "Pasărea are un cuib."
    ],
    "Pasărea e în cuib.",
@@ -1172,7 +1172,7 @@
    "Tata zboară cu avionul.",
    [
     "Tata are o mașină.",
-    "Tata merge cu mașina."
+    "Tata merge la lucru cu mașina."
    ],
    "În imagine e o mașină.",
    "👨🚗"
@@ -1241,7 +1241,7 @@
    "Cum unim cel mai bine? Ploua. Am luat umbrela.",
    "Am luat umbrela pentru că ploua.",
    [
-    "Am luat umbrela dar ploua.",
+    "Am luat umbrela dar nu ploua deloc.",
     "Ploua și umbrela."
    ],
    "Ploaia e motivul.",
@@ -1281,7 +1281,7 @@
    "Ce greșește propoziția „Peștele zboară în copac”?",
    "peștele nu zboară",
    [
-    "e prea scurtă",
+    "e prea scurtă și n-are culori",
     "n-are cuvinte"
    ],
    "Peștele înoată, nu zboară.",
@@ -1411,7 +1411,7 @@
    "Pentru ce întrebare e răspunsul „cu bicicleta”?",
    "Cu ce merge?",
    [
-    "Unde merge?",
+    "Unde merge el dimineața?",
     "Când merge?"
    ],
    "Cu bicicleta spune cu ce.",
@@ -1462,7 +1462,7 @@
    "Copilul udă floarea, apoi ea crește.",
    [
     "Floarea udă copilul.",
-    "Copilul crește floarea și."
+    "Copilul crește floarea și apoi o udă."
    ],
    "Folosim apoi.",
    "🌱🌷"

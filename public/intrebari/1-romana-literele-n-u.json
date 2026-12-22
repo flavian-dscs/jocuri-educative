@@ -1,0 +1,1860 @@
+{
+ "id": "1-romana-literele-n-u",
+ "titlu": "Literele N n și U u",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Câte dealuri are litera n mic de tipar?",
+   "unul",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "n mic are un singur deal; m mic are două."
+  ],
+  [
+   "Câte dealuri are litera m mic de tipar?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "m mic are două dealuri, n mic doar unul."
+  ],
+  [
+   "Care literă seamănă cu o potcoavă deschisă în sus?",
+   "U",
+   [
+    "N",
+    "M",
+    "A"
+   ],
+   "U e deschis în sus, ca o potcoavă întoarsă."
+  ],
+  [
+   "Ce literă mică se potrivește cu N mare?",
+   "n",
+   [
+    "m",
+    "u",
+    "a"
+   ],
+   "N mare și n mic țin locul aceluiași sunet: n."
+  ],
+  [
+   "Ce literă mică se potrivește cu U mare?",
+   "u",
+   [
+    "n",
+    "a",
+    "m"
+   ],
+   "U mare și u mic au aceeași formă."
+  ],
+  [
+   "Ce literă mare se potrivește cu n mic?",
+   "N",
+   [
+    "M",
+    "U",
+    "A"
+   ],
+   "n mic are perechea N mare."
+  ],
+  [
+   "Ce literă mare se potrivește cu u mic?",
+   "U",
+   [
+    "N",
+    "M",
+    "A"
+   ],
+   "u mic are perechea U mare."
+  ],
+  [
+   "Pentru ce sunet țuguiem buzele, ca un ursuleț care suflă?",
+   "u",
+   [
+    "n",
+    "a",
+    "m"
+   ],
+   "Când spunem uuu, buzele se țuguie."
+  ],
+  [
+   "Pentru ce sunet vârful limbii atinge sus, în spatele dinților?",
+   "n",
+   [
+    "u",
+    "a",
+    "m"
+   ],
+   "Când spunem nnn, limba atinge sus, în spatele dinților."
+  ],
+  [
+   "Ce silabă formăm din sunetele u și n?",
+   "un",
+   [
+    "nu",
+    "na",
+    "um"
+   ],
+   "Citim întâi u, apoi n: un."
+  ],
+  [
+   "Ce cuvânt formăm din silabele A și na?",
+   "Ana",
+   [
+    "una",
+    "nu",
+    "mama"
+   ],
+   "A-na: Ana."
+  ],
+  [
+   "Care cuvânt este un nume de fată?",
+   "Ana",
+   [
+    "una",
+    "nu",
+    "mama"
+   ],
+   "Ana este un nume, de aceea începe cu literă mare."
+  ],
+  [
+   "Litera n mic de tipar are un singur deal.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Da, n are un deal, m are două."
+  ],
+  [
+   "Litera u mic de tipar este deschisă în jos.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "u mic e deschis în sus, ca o cană."
+  ],
+  [
+   "Ce literă vezi la începutul cuvântului „nor”?",
+   "n",
+   [
+    "m",
+    "u",
+    "a"
+   ],
+   "nor începe cu litera n."
+  ],
+  [
+   "Cu ce literă începe cuvântul „umbrelă”?",
+   "U",
+   [
+    "A",
+    "M",
+    "N"
+   ],
+   "Spune rar „umbrelă”: primul sunet este u, scris cu litera U.",
+   "☂️"
+  ],
+  [
+   "Cu ce literă începe cuvântul „urs”?",
+   "U",
+   [
+    "V",
+    "M",
+    "N"
+   ],
+   "Spune rar „urs”: primul sunet este u, scris cu litera U.",
+   "🐻"
+  ],
+  [
+   "Cu ce literă începe cuvântul „nas”?",
+   "N",
+   [
+    "U",
+    "H",
+    "M"
+   ],
+   "Spune rar „nas”: primul sunet este n, scris cu litera N.",
+   "👃"
+  ],
+  [
+   "Cu ce literă începe cuvântul „unde”?",
+   "U",
+   [
+    "A",
+    "N",
+    "V"
+   ],
+   "Spune rar „unde”: primul sunet este u, scris cu litera U."
+  ],
+  [
+   "Cu ce literă începe cuvântul „numără”?",
+   "N",
+   [
+    "U",
+    "A",
+    "H"
+   ],
+   "Spune rar „numără”: primul sunet este n, scris cu litera N."
+  ],
+  [
+   "Cu ce literă începe cuvântul „nasture”?",
+   "N",
+   [
+    "H",
+    "M",
+    "U"
+   ],
+   "Spune rar „nasture”: primul sunet este n, scris cu litera N.",
+   "🔘"
+  ],
+  [
+   "Cu ce literă începe cuvântul „unt”?",
+   "U",
+   [
+    "A",
+    "M",
+    "N"
+   ],
+   "Spune rar „unt”: primul sunet este u, scris cu litera U.",
+   "🧈"
+  ],
+  [
+   "Cu ce literă începe cuvântul „nucă”?",
+   "N",
+   [
+    "A",
+    "M",
+    "H"
+   ],
+   "Spune rar „nucă”: primul sunet este n, scris cu litera N.",
+   "🌰"
+  ],
+  [
+   "Cu ce literă începe cuvântul „un”?",
+   "U",
+   [
+    "A",
+    "N",
+    "V"
+   ],
+   "Spune rar „un”: primul sunet este u, scris cu litera U."
+  ],
+  [
+   "Cu ce literă începe cuvântul „nu”?",
+   "N",
+   [
+    "A",
+    "H",
+    "U"
+   ],
+   "Spune rar „nu”: primul sunet este n, scris cu litera N."
+  ],
+  [
+   "Cu ce literă începe cuvântul „nor”?",
+   "N",
+   [
+    "H",
+    "A",
+    "U"
+   ],
+   "Spune rar „nor”: primul sunet este n, scris cu litera N.",
+   "☁️"
+  ],
+  [
+   "Cu ce literă începe cuvântul „una”?",
+   "U",
+   [
+    "V",
+    "N",
+    "A"
+   ],
+   "Spune rar „una”: primul sunet este u, scris cu litera U."
+  ],
+  [
+   "Cu ce literă începe cuvântul „nume”?",
+   "N",
+   [
+    "U",
+    "H",
+    "A"
+   ],
+   "Spune rar „nume”: primul sunet este n, scris cu litera N."
+  ],
+  [
+   "Cu ce literă începe cuvântul „ureche”?",
+   "U",
+   [
+    "N",
+    "V",
+    "A"
+   ],
+   "Spune rar „ureche”: primul sunet este u, scris cu litera U.",
+   "👂"
+  ],
+  [
+   "Ce silabă formăm din sunetele n și a?",
+   "na",
+   [
+    "an",
+    "nu",
+    "ua"
+   ],
+   "Citim întâi n, apoi a: na."
+  ],
+  [
+   "Ce silabă formăm din sunetele n și e?",
+   "ne",
+   [
+    "en",
+    "na",
+    "ue"
+   ],
+   "Citim întâi n, apoi e: ne."
+  ],
+  [
+   "Ce sunete auzi în silaba „ni”?",
+   "n și i",
+   [
+    "i și n",
+    "n și a",
+    "h și i"
+   ],
+   "În silaba „ni” auzim întâi n, apoi i."
+  ],
+  [
+   "Ce silabă formăm din sunetele n și i?",
+   "ni",
+   [
+    "in",
+    "na",
+    "hi"
+   ],
+   "Citim întâi n, apoi i: ni."
+  ],
+  [
+   "Ce sunete auzi în silaba „nu”?",
+   "n și u",
+   [
+    "u și n",
+    "n și i",
+    "a și u"
+   ],
+   "În silaba „nu” auzim întâi n, apoi u."
+  ],
+  [
+   "Ce sunete auzi în silaba „ne”?",
+   "n și e",
+   [
+    "e și n",
+    "n și a",
+    "u și e"
+   ],
+   "În silaba „ne” auzim întâi n, apoi e."
+  ],
+  [
+   "Ce sunete auzi în silaba „na”?",
+   "n și a",
+   [
+    "a și n",
+    "n și u",
+    "u și a"
+   ],
+   "În silaba „na” auzim întâi n, apoi a."
+  ],
+  [
+   "Ce sunete auzi în silaba „no”?",
+   "n și o",
+   [
+    "o și n",
+    "n și e",
+    "a și o"
+   ],
+   "În silaba „no” auzim întâi n, apoi o."
+  ],
+  [
+   "Care cuvânt începe cu litera U?",
+   "un",
+   [
+    "pompier",
+    "lapte",
+    "Ana"
+   ],
+   "„un” începe cu u."
+  ],
+  [
+   "Care cuvânt începe cu sunetul n?",
+   "nasture",
+   [
+    "lapte",
+    "una",
+    "ban"
+   ],
+   "„nasture” începe cu n."
+  ],
+  [
+   "Care cuvânt începe cu litera N?",
+   "nu",
+   [
+    "casă",
+    "lapte",
+    "cal"
+   ],
+   "„nu” începe cu n."
+  ],
+  [
+   "Care cuvânt începe cu sunetul u?",
+   "ușă",
+   [
+    "nu",
+    "bufniță",
+    "nume"
+   ],
+   "„ușă” începe cu u."
+  ],
+  [
+   "Care cuvânt începe cu litera U?",
+   "ureche",
+   [
+    "numără",
+    "lapte",
+    "carte"
+   ],
+   "„ureche” începe cu u."
+  ],
+  [
+   "Care dintre aceste cuvinte începe cu litera N?",
+   "nas",
+   [
+    "camion",
+    "balon",
+    "pom"
+   ],
+   "„nas” începe cu n."
+  ],
+  [
+   "Care cuvânt începe cu sunetul u?",
+   "urs",
+   [
+    "tren",
+    "pompier",
+    "ban"
+   ],
+   "„urs” începe cu u."
+  ],
+  [
+   "Care dintre aceste cuvinte începe cu litera U?",
+   "unde",
+   [
+    "mere",
+    "pom",
+    "muzică"
+   ],
+   "„unde” începe cu u."
+  ],
+  [
+   "🎈 Ce literă lipsește: balo_?",
+   "n",
+   [
+    "u",
+    "m",
+    "a"
+   ],
+   "Cuvântul este „balon”: lipsește litera n.",
+   "🎈"
+  ],
+  [
+   "🐺 Ce literă lipsește: l_p?",
+   "u",
+   [
+    "n",
+    "m",
+    "v"
+   ],
+   "Cuvântul este „lup”: lipsește litera u.",
+   "🐺"
+  ],
+  [
+   "☂️ Ce literă lipsește: _mbrelă?",
+   "u",
+   [
+    "a",
+    "n",
+    "m"
+   ],
+   "Cuvântul este „umbrelă”: lipsește litera u.",
+   "☂️"
+  ],
+  [
+   "🌰 Ce literă lipsește: n_că?",
+   "u",
+   [
+    "v",
+    "m",
+    "a"
+   ],
+   "Cuvântul este „nucă”: lipsește litera u.",
+   "🌰"
+  ],
+  [
+   "☁️ Ce literă lipsește: _or?",
+   "n",
+   [
+    "h",
+    "u",
+    "a"
+   ],
+   "Cuvântul este „nor”: lipsește litera n.",
+   "☁️"
+  ],
+  [
+   "🚪 Ce literă lipsește: _șă?",
+   "u",
+   [
+    "m",
+    "v",
+    "n"
+   ],
+   "Cuvântul este „ușă”: lipsește litera u.",
+   "🚪"
+  ],
+  [
+   "👂 Ce literă lipsește: _reche?",
+   "u",
+   [
+    "a",
+    "m",
+    "v"
+   ],
+   "Cuvântul este „ureche”: lipsește litera u.",
+   "👂"
+  ],
+  [
+   "🪙 Ce literă lipsește: ba_?",
+   "n",
+   [
+    "a",
+    "u",
+    "m"
+   ],
+   "Cuvântul este „ban”: lipsește litera n.",
+   "🪙"
+  ],
+  [
+   "Citește silabele: u-na. Ce cuvânt obții?",
+   "una",
+   [
+    "nau",
+    "numără",
+    "tigru"
+   ],
+   "Lipim silabele: u-na, adică „una”."
+  ],
+  [
+   "Citește silabele: ca-nă. Ce cuvânt obții?",
+   "cană",
+   [
+    "năca",
+    "bufniță",
+    "nucă"
+   ],
+   "Lipim silabele: ca-nă, adică „cană”."
+  ],
+  [
+   "Citește silabele: A-na. Ce cuvânt obții?",
+   "Ana",
+   [
+    "numără",
+    "unde",
+    "una"
+   ],
+   "Lipim silabele: A-na, adică „Ana”."
+  ],
+  [
+   "Citește silabele: ma-ma. Ce cuvânt obții?",
+   "mama",
+   [
+    "unde",
+    "umbrelă",
+    "patru"
+   ],
+   "Lipim silabele: ma-ma, adică „mama”."
+  ],
+  [
+   "Citește silabele: un-de. Ce cuvânt obții?",
+   "unde",
+   [
+    "deun",
+    "una",
+    "cană"
+   ],
+   "Lipim silabele: un-de, adică „unde”."
+  ],
+  [
+   "Citește silabele: lu-nă. Ce cuvânt obții?",
+   "lună",
+   [
+    "nălu",
+    "camion",
+    "Ana"
+   ],
+   "Lipim silabele: lu-nă, adică „lună”."
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „ușă” începe cu sunetul n.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„ușă” începe cu u, nu cu n.",
+   "🚪"
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „umbrelă” începe cu sunetul u.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "„umbrelă” începe cu u.",
+   "☂️"
+  ]
+ ],
+ "normal": [
+  [
+   "Câte cuvinte are propoziția „Nu, mama!”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Cuvintele sunt: Nu și mama."
+  ],
+  [
+   "Cu ce literă începe propoziția „Ana, nu!”?",
+   "A mare",
+   [
+    "a mic",
+    "N mare",
+    "n mic"
+   ],
+   "Propoziția și numele încep cu literă mare."
+  ],
+  [
+   "Cu ce literă scriem începutul numelui Ana?",
+   "cu A mare",
+   [
+    "cu a mic",
+    "cu N mare",
+    "cu n mic"
+   ],
+   "Numele oamenilor încep cu literă mare: Ana."
+  ],
+  [
+   "De mână, n mic se scrie din bastonașe cu întoarcere...",
+   "sus",
+   [
+    "jos",
+    "în cerc",
+    "fără întoarcere"
+   ],
+   "n mic de mână are bastonașe cu întoarcere sus, ca două dealuri."
+  ],
+  [
+   "De mână, u mic se scrie din bastonașe cu întoarcere...",
+   "jos",
+   [
+    "sus",
+    "în cerc",
+    "fără întoarcere"
+   ],
+   "u mic de mână are bastonașe cu întoarcere jos."
+  ],
+  [
+   "Câte sunete are cuvântul „nu”?",
+   "două",
+   [
+    "unul",
+    "trei",
+    "patru"
+   ],
+   "Auzim n și u: două sunete."
+  ],
+  [
+   "Câte sunete are cuvântul „una”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "unul"
+   ],
+   "Auzim u, n, a: trei sunete."
+  ],
+  [
+   "Câte sunete are cuvântul „mama”?",
+   "patru",
+   [
+    "trei",
+    "două",
+    "cinci"
+   ],
+   "Auzim m-a-m-a: patru sunete."
+  ],
+  [
+   "Care cuvânt are trei sunete?",
+   "una",
+   [
+    "nu",
+    "mama",
+    "un"
+   ],
+   "u-n-a are trei sunete."
+  ],
+  [
+   "Care cuvânt are două sunete?",
+   "un",
+   [
+    "una",
+    "Ana",
+    "mama"
+   ],
+   "u-n: două sunete."
+  ],
+  [
+   "Care pereche de cuvinte începe cu sunetul n?",
+   "nas și nor",
+   [
+    "urs și unt",
+    "nas și urs",
+    "mama și nor"
+   ],
+   "nas și nor încep amândouă cu n."
+  ],
+  [
+   "Care pereche de cuvinte începe cu sunetul u?",
+   "urs și unt",
+   [
+    "nas și nor",
+    "urs și lup",
+    "mama și unt"
+   ],
+   "urs și unt încep cu u."
+  ],
+  [
+   "Ce silabă lipsește din numele A-__?",
+   "na",
+   [
+    "nu",
+    "ma",
+    "un"
+   ],
+   "Ana se desparte A-na."
+  ],
+  [
+   "Ce cuvânt citim în propoziția „Nu, mama!” după virgulă?",
+   "mama",
+   [
+    "nu",
+    "Ana",
+    "una"
+   ],
+   "După virgulă scrie mama."
+  ],
+  [
+   "Litera N mare de mână e asemănătoare cu n mic, dar mai înaltă.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "N mare de mână seamănă cu n mic, doar că e mai înalt."
+  ],
+  [
+   "Unde auzi sunetul u în cuvântul „cub”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „cub”: sunetul u se aude în mijloc.",
+   "🧊"
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „pâine”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „pâine”: sunetul n se aude în mijloc.",
+   "🍞"
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „nor”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „nor”: sunetul n se aude la început.",
+   "☁️"
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „nume”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „nume”: sunetul n se aude la început."
+  ],
+  [
+   "Unde auzi sunetul u în cuvântul „tigru”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „tigru”: sunetul u se aude la sfârșit.",
+   "🐯"
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „bufniță”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „bufniță”: sunetul n se aude în mijloc.",
+   "🦉"
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „numără”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „numără”: sunetul n se aude la început."
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „unde”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „unde”: sunetul n se aude în mijloc."
+  ],
+  [
+   "Unde auzi sunetul u în cuvântul „urs”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „urs”: sunetul u se aude la început.",
+   "🐻"
+  ],
+  [
+   "Unde auzi sunetul u în cuvântul „lup”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „lup”: sunetul u se aude în mijloc.",
+   "🐺"
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „un”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „un”: sunetul n se aude la sfârșit."
+  ],
+  [
+   "Unde auzi sunetul u în cuvântul „nume”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „nume”: sunetul u se aude în mijloc."
+  ],
+  [
+   "Unde auzi sunetul u în cuvântul „nucă”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „nucă”: sunetul u se aude în mijloc.",
+   "🌰"
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „una”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „una”: sunetul n se aude în mijloc."
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „tigru”?",
+   "u",
+   [
+    "v",
+    "m",
+    "n"
+   ],
+   "Spune rar „tigru” și ascultă ultimul sunet: u.",
+   "🐯"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „nu”?",
+   "u",
+   [
+    "a",
+    "n",
+    "m"
+   ],
+   "Spune rar „nu” și ascultă ultimul sunet: u."
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „tren”?",
+   "n",
+   [
+    "a",
+    "h",
+    "u"
+   ],
+   "Spune rar „tren” și ascultă ultimul sunet: n.",
+   "🚆"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „un”?",
+   "n",
+   [
+    "h",
+    "u",
+    "a"
+   ],
+   "Spune rar „un” și ascultă ultimul sunet: n."
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „balon”?",
+   "n",
+   [
+    "m",
+    "h",
+    "a"
+   ],
+   "Spune rar „balon” și ascultă ultimul sunet: n.",
+   "🎈"
+  ],
+  [
+   "Cu ce sunet se termină cuvântul „patru”?",
+   "u",
+   [
+    "a",
+    "v",
+    "n"
+   ],
+   "Spune rar „patru” și ascultă ultimul sunet: u.",
+   "4️⃣"
+  ],
+  [
+   "În care cuvânt găsești litera n?",
+   "cană",
+   [
+    "ac",
+    "urs",
+    "patru"
+   ],
+   "Litera n se află în „cană”."
+  ],
+  [
+   "În care cuvânt se află litera u?",
+   "lună",
+   [
+    "mama",
+    "ac",
+    "carte"
+   ],
+   "Litera u se află în „lună”."
+  ],
+  [
+   "În care cuvânt se află litera u?",
+   "bufniță",
+   [
+    "carte",
+    "pâine",
+    "cal"
+   ],
+   "Litera u se află în „bufniță”."
+  ],
+  [
+   "În care cuvânt se află litera n?",
+   "lună",
+   [
+    "carte",
+    "tigru",
+    "pompier"
+   ],
+   "Litera n se află în „lună”."
+  ],
+  [
+   "Care cuvânt are litera u?",
+   "numără",
+   [
+    "mere",
+    "pește",
+    "ban"
+   ],
+   "Litera u se află în „numără”."
+  ],
+  [
+   "Care cuvânt are litera n?",
+   "bufniță",
+   [
+    "casă",
+    "pește",
+    "ureche"
+   ],
+   "Litera n se află în „bufniță”."
+  ],
+  [
+   "Câte silabe are cuvântul „umbrelă”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Bate din palme: um-bre-lă. Are trei silabe.",
+   "☂️"
+  ],
+  [
+   "Câte silabe are cuvântul „ușă”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: u-șă. Are două silabe.",
+   "🚪"
+  ],
+  [
+   "Câte silabe are cuvântul „nor”?",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: nor. Are o singură silabă.",
+   "☁️"
+  ],
+  [
+   "Câte silabe are cuvântul „tigru”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: ti-gru. Are două silabe.",
+   "🐯"
+  ],
+  [
+   "Câte silabe are cuvântul „cană”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: ca-nă. Are două silabe."
+  ],
+  [
+   "Câte silabe are cuvântul „nu”?",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: nu. Are o singură silabă."
+  ],
+  [
+   "Câte silabe are cuvântul „muzică”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Bate din palme: mu-zi-că. Are trei silabe.",
+   "🎵"
+  ],
+  [
+   "Câte silabe are cuvântul „unde”?",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Bate din palme: un-de. Are două silabe."
+  ],
+  [
+   "Care este prima silabă a cuvântului „mama”?",
+   "ma",
+   [
+    "m",
+    "am",
+    "mama"
+   ],
+   "Despărțim: ma-ma. Prima silabă este „ma”."
+  ],
+  [
+   "Care este prima silabă a cuvântului „nasture”?",
+   "nas",
+   [
+    "re",
+    "na",
+    "tu"
+   ],
+   "Despărțim: nas-tu-re. Prima silabă este „nas”.",
+   "🔘"
+  ],
+  [
+   "Care este prima silabă a cuvântului „camion”?",
+   "ca",
+   [
+    "c",
+    "cami",
+    "ac"
+   ],
+   "Despărțim: ca-mi-on. Prima silabă este „ca”.",
+   "🚚"
+  ],
+  [
+   "Care este prima silabă a cuvântului „numără”?",
+   "nu",
+   [
+    "n",
+    "numă",
+    "mă"
+   ],
+   "Despărțim: nu-mă-ră. Prima silabă este „nu”."
+  ],
+  [
+   "Care este prima silabă a cuvântului „muzică”?",
+   "mu",
+   [
+    "muzi",
+    "muz",
+    "m"
+   ],
+   "Despărțim: mu-zi-că. Prima silabă este „mu”.",
+   "🎵"
+  ],
+  [
+   "Care este prima silabă a cuvântului „lună”?",
+   "lu",
+   [
+    "nă",
+    "ul",
+    "lună"
+   ],
+   "Despărțim: lu-nă. Prima silabă este „lu”.",
+   "🌙"
+  ],
+  [
+   "🧊 Ce literă lipsește: c_b?",
+   "u",
+   [
+    "m",
+    "a",
+    "n"
+   ],
+   "Cuvântul este „cub”: lipsește litera u.",
+   "🧊"
+  ],
+  [
+   "🐯 Ce literă lipsește: tigr_?",
+   "u",
+   [
+    "v",
+    "a",
+    "m"
+   ],
+   "Cuvântul este „tigru”: lipsește litera u.",
+   "🐯"
+  ],
+  [
+   "4️⃣ Ce literă lipsește: patr_?",
+   "u",
+   [
+    "v",
+    "m",
+    "n"
+   ],
+   "Cuvântul este „patru”: lipsește litera u.",
+   "4️⃣"
+  ],
+  [
+   "🌙 Ce literă lipsește: lu_ă?",
+   "n",
+   [
+    "u",
+    "m",
+    "h"
+   ],
+   "Cuvântul este „lună”: lipsește litera n.",
+   "🌙"
+  ],
+  [
+   "Citește silabele: pi-an. Ce cuvânt obții?",
+   "pian",
+   [
+    "anpi",
+    "nucă",
+    "munte"
+   ],
+   "Lipim silabele: pi-an, adică „pian”."
+  ],
+  [
+   "Citește silabele: mun-te. Ce cuvânt obții?",
+   "munte",
+   [
+    "temun",
+    "muzică",
+    "balon"
+   ],
+   "Lipim silabele: mun-te, adică „munte”."
+  ],
+  [
+   "Citește silabele: ca-mi-on. Ce cuvânt obții?",
+   "camion",
+   [
+    "onmica",
+    "mama",
+    "cană"
+   ],
+   "Lipim silabele: ca-mi-on, adică „camion”."
+  ],
+  [
+   "Citește silabele: pa-tru. Ce cuvânt obții?",
+   "patru",
+   [
+    "trupa",
+    "cană",
+    "camion"
+   ],
+   "Lipim silabele: pa-tru, adică „patru”."
+  ]
+ ],
+ "greu": [
+  [
+   "Ce cuvânt obții dacă citești „nu” de la coadă la cap?",
+   "un",
+   [
+    "nu",
+    "na",
+    "mu"
+   ],
+   "Citit invers, n-u devine u-n: un."
+  ],
+  [
+   "Care cuvânt se citește la fel și de la coadă la cap?",
+   "Ana",
+   [
+    "una",
+    "nu",
+    "mama"
+   ],
+   "A-n-a citit invers este tot Ana."
+  ],
+  [
+   "Ce cuvânt obții dacă adaugi sunetul a la sfârșitul lui „un”?",
+   "una",
+   [
+    "nu",
+    "Ana",
+    "unu"
+   ],
+   "un + a = una."
+  ],
+  [
+   "Ce cuvânt obții dacă scoți ultimul sunet din „una”?",
+   "un",
+   [
+    "nu",
+    "na",
+    "ua"
+   ],
+   "Fără a, din una rămâne un."
+  ],
+  [
+   "Care cuvânt are aceleași litere ca „nu”, dar în altă ordine?",
+   "un",
+   [
+    "na",
+    "am",
+    "ma"
+   ],
+   "n-u și u-n au aceleași litere."
+  ],
+  [
+   "De câte ori apare litera a în numele „Ana”?",
+   "de două ori",
+   [
+    "o dată",
+    "de trei ori",
+    "niciodată"
+   ],
+   "A la început și a la sfârșit: de două ori."
+  ],
+  [
+   "De câte ori apare litera m în propoziția „Nu, mama!”?",
+   "de două ori",
+   [
+    "o dată",
+    "de trei ori",
+    "niciodată"
+   ],
+   "mama are doi m."
+  ],
+  [
+   "De câte ori apare litera n în propoziția „Ana, nu!”?",
+   "de două ori",
+   [
+    "o dată",
+    "de trei ori",
+    "niciodată"
+   ],
+   "Un n în Ana și unul în nu."
+  ],
+  [
+   "Ce literă de tipar, întoarsă cu susul în jos, seamănă cu u?",
+   "n",
+   [
+    "m",
+    "a",
+    "e"
+   ],
+   "n întors arată ca u."
+  ],
+  [
+   "Câte cuvinte încep cu literă mare în propoziția „Ana, nu!”?",
+   "unul",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "Doar Ana începe cu literă mare."
+  ],
+  [
+   "Câte cuvinte din „Nu, mama!” au sunetul n?",
+   "unul",
+   [
+    "două",
+    "trei",
+    "niciunul"
+   ],
+   "Doar cuvântul Nu are sunetul n."
+  ],
+  [
+   "Ce literă lipsește din numele A_a?",
+   "n",
+   [
+    "m",
+    "u",
+    "a"
+   ],
+   "Numele este Ana."
+  ],
+  [
+   "Câte silabe au împreună cuvintele „una” și „nu”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "u-na are două silabe, nu are una: trei."
+  ],
+  [
+   "Care cuvânt NU are niciun sunet u?",
+   "Ana",
+   [
+    "una",
+    "nu",
+    "un"
+   ],
+   "Ana are doar sunetele a și n."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul u?",
+   "cal",
+   [
+    "unde",
+    "ureche",
+    "urs"
+   ],
+   "„cal” nu începe cu u; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul n?",
+   "lapte",
+   [
+    "nasture",
+    "nor",
+    "nu"
+   ],
+   "„lapte” nu începe cu n; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul u?",
+   "nu",
+   [
+    "ureche",
+    "un",
+    "umbrelă"
+   ],
+   "„nu” nu începe cu u; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul u?",
+   "camion",
+   [
+    "ureche",
+    "urs",
+    "unde"
+   ],
+   "„camion” nu începe cu u; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul u?",
+   "pompier",
+   [
+    "ureche",
+    "umbrelă",
+    "urs"
+   ],
+   "„pompier” nu începe cu u; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul n?",
+   "pește",
+   [
+    "nu",
+    "nucă",
+    "nas"
+   ],
+   "„pește” nu începe cu n; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul u?",
+   "pește",
+   [
+    "un",
+    "unt",
+    "urs"
+   ],
+   "„pește” nu începe cu u; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul u?",
+   "ac",
+   [
+    "unde",
+    "un",
+    "unt"
+   ],
+   "„ac” nu începe cu u; celelalte da."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul n?",
+   "măr",
+   [
+    "nucă",
+    "numără",
+    "nasture"
+   ],
+   "„măr” nu începe cu n; celelalte da."
+  ],
+  [
+   "Așază silabele în ordine: că – zi – mu. Ce cuvânt obții?",
+   "muzică",
+   [
+    "zimucă",
+    "zicămu",
+    "mucăzi"
+   ],
+   "Ordinea bună este mu-zi-că: „muzică”.",
+   "🎵"
+  ],
+  [
+   "Așază silabele în ordine: ma – ma. Ce cuvânt obții?",
+   "mama",
+   [
+    "nasture",
+    "ureche",
+    "camion"
+   ],
+   "Ordinea bună este ma-ma: „mama”."
+  ],
+  [
+   "Așază silabele în ordine: că – nu. Ce cuvânt obții?",
+   "nucă",
+   [
+    "cănu",
+    "umbrelă",
+    "nasture"
+   ],
+   "Ordinea bună este nu-că: „nucă”.",
+   "🌰"
+  ],
+  [
+   "Așază silabele în ordine: de – un. Ce cuvânt obții?",
+   "unde",
+   [
+    "deun",
+    "munte",
+    "nucă"
+   ],
+   "Ordinea bună este un-de: „unde”."
+  ],
+  [
+   "Așază silabele în ordine: tu – re – nas. Ce cuvânt obții?",
+   "nasture",
+   [
+    "renastu",
+    "retunas",
+    "tunasre"
+   ],
+   "Ordinea bună este nas-tu-re: „nasture”.",
+   "🔘"
+  ],
+  [
+   "Așază silabele în ordine: na – A. Ce cuvânt obții?",
+   "Ana",
+   [
+    "naA",
+    "mama",
+    "ușă"
+   ],
+   "Ordinea bună este A-na: „Ana”."
+  ],
+  [
+   "Așază silabele în ordine: na – u. Ce cuvânt obții?",
+   "una",
+   [
+    "nau",
+    "nasture",
+    "nume"
+   ],
+   "Ordinea bună este u-na: „una”."
+  ],
+  [
+   "Așază silabele în ordine: an – pi. Ce cuvânt obții?",
+   "pian",
+   [
+    "anpi",
+    "umbrelă",
+    "ușă"
+   ],
+   "Ordinea bună este pi-an: „pian”.",
+   "🎹"
+  ],
+  [
+   "Așază silabele în ordine: nă – ca. Ce cuvânt obții?",
+   "cană",
+   [
+    "năca",
+    "lună",
+    "pâine"
+   ],
+   "Ordinea bună este ca-nă: „cană”."
+  ],
+  [
+   "Așază silabele în ordine: nă – lu. Ce cuvânt obții?",
+   "lună",
+   [
+    "nălu",
+    "umbrelă",
+    "patru"
+   ],
+   "Ordinea bună este lu-nă: „lună”.",
+   "🌙"
+  ],
+  [
+   "Câte litere are cuvântul „mama”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: m-a-m-a. Sunt patru litere."
+  ],
+  [
+   "Câte litere are cuvântul „cană”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: c-a-n-ă. Sunt patru litere."
+  ],
+  [
+   "Câte litere are cuvântul „nucă”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: n-u-c-ă. Sunt patru litere.",
+   "🌰"
+  ],
+  [
+   "Câte litere are cuvântul „umbrelă”?",
+   "șapte",
+   [
+    "șase",
+    "opt",
+    "cinci"
+   ],
+   "Numărăm: u-m-b-r-e-l-ă. Sunt șapte litere.",
+   "☂️"
+  ],
+  [
+   "Câte litere are cuvântul „nume”?",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm: n-u-m-e. Sunt patru litere."
+  ],
+  [
+   "Câte litere are cuvântul „nasture”?",
+   "șapte",
+   [
+    "șase",
+    "opt",
+    "cinci"
+   ],
+   "Numărăm: n-a-s-t-u-r-e. Sunt șapte litere.",
+   "🔘"
+  ],
+  [
+   "Câte litere are cuvântul „camion”?",
+   "șase",
+   [
+    "cinci",
+    "șapte",
+    "patru"
+   ],
+   "Numărăm: c-a-m-i-o-n. Sunt șase litere.",
+   "🚚"
+  ],
+  [
+   "Câte litere are cuvântul „pâine”?",
+   "cinci",
+   [
+    "patru",
+    "șase",
+    "trei"
+   ],
+   "Numărăm: p-â-i-n-e. Sunt cinci litere.",
+   "🍞"
+  ],
+  [
+   "Unde auzi sunetul u în cuvântul „munte”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „munte”: sunetul u se aude în mijloc.",
+   "⛰️"
+  ],
+  [
+   "Unde auzi sunetul u în cuvântul „una”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „una”: sunetul u se aude la început."
+  ],
+  [
+   "Unde auzi sunetul u în cuvântul „ureche”?",
+   "la început",
+   [
+    "în mijloc",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „ureche”: sunetul u se aude la început.",
+   "👂"
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „Ana”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „Ana”: sunetul n se aude în mijloc."
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „pian”?",
+   "la sfârșit",
+   [
+    "la început",
+    "în mijloc",
+    "nu se aude"
+   ],
+   "Spune rar „pian”: sunetul n se aude la sfârșit.",
+   "🎹"
+  ],
+  [
+   "Unde auzi sunetul n în cuvântul „munte”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „munte”: sunetul n se aude în mijloc.",
+   "⛰️"
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „un” începe cu sunetul u.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "„un” începe cu u."
+  ],
+  [
+   "Adevărat sau fals? Cuvântul „camion” începe cu sunetul u.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "„camion” începe cu c, nu cu u.",
+   "🚚"
+  ],
+  [
+   "Care este prima silabă a cuvântului „ureche”?",
+   "u",
+   [
+    "ua",
+    "ure",
+    "che"
+   ],
+   "Despărțim: u-re-che. Prima silabă este „u”.",
+   "👂"
+  ],
+  [
+   "Care este prima silabă a cuvântului „munte”?",
+   "mun",
+   [
+    "num",
+    "te",
+    "munt"
+   ],
+   "Despărțim: mun-te. Prima silabă este „mun”.",
+   "⛰️"
+  ],
+  [
+   "Care este prima silabă a cuvântului „una”?",
+   "u",
+   [
+    "un",
+    "na",
+    "una"
+   ],
+   "Despărțim: u-na. Prima silabă este „u”."
+  ],
+  [
+   "Care cuvânt NU începe cu sunetul u?",
+   "carte",
+   [
+    "unt",
+    "ușă",
+    "ureche"
+   ],
+   "„carte” nu începe cu u; celelalte da."
+  ],
+  [
+   "Așază silabele în ordine: me – nu. Ce cuvânt obții?",
+   "nume",
+   [
+    "menu",
+    "ușă",
+    "numără"
+   ],
+   "Ordinea bună este nu-me: „nume”."
+  ],
+  [
+   "Câte litere are cuvântul „nas”?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm: n-a-s. Sunt trei litere.",
+   "👃"
+  ],
+  [
+   "Unde auzi sunetul u în cuvântul „bufniță”?",
+   "în mijloc",
+   [
+    "la început",
+    "la sfârșit",
+    "nu se aude"
+   ],
+   "Spune rar „bufniță”: sunetul u se aude în mijloc.",
+   "🦉"
+  ]
+ ]
+}

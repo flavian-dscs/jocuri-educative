@@ -564,7 +564,7 @@
    "Imagini: ninge, copiii fac un om de zăpadă, soarele îl topește. Titlul?",
    "Omul de zăpadă",
    [
-    "Ziua la mare",
+    "Ziua mea la mare",
     "Pisica mea"
    ],
    "Povestea e despre omul de zăpadă.",
@@ -605,7 +605,7 @@
    "merele au fost culese",
    [
     "s-a copt plăcinta",
-    "au înflorit merii"
+    "au înflorit merii din livadă"
    ],
    "Apoi au fost culese.",
    "🍎🧺🥧"
@@ -675,7 +675,7 @@
    "Floarea Anei",
    [
     "Ploaia",
-    "Ana la mare"
+    "Ana pleacă la mare"
    ],
    "E vorba despre floarea Anei.",
    "🌷"
@@ -705,7 +705,7 @@
    "pleacă la plimbare",
    [
     "se culcă",
-    "face baie"
+    "face baie cu spumă"
    ],
    "Cu bicicleta pleacă la plimbare.",
    "🚴"
@@ -735,7 +735,7 @@
    "doarme în bârlog",
    [
     "merge la mare",
-    "culege flori"
+    "culege flori de câmp"
    ],
    "Ursul doarme iarna.",
    "🐻"
@@ -754,7 +754,7 @@
    "Ce urmează? Dan aruncă mingea spre fereastră.",
    "geamul se poate sparge",
    [
-    "mingea înflorește",
+    "mingea înflorește pe geam",
     "geamul cântă"
    ],
    "Mingea poate sparge geamul.",
@@ -764,7 +764,7 @@
    "Ce urmează? Pisica vede un șoricel.",
    "aleargă după el",
    [
-    "se culcă",
+    "se culcă pe pernă",
     "cântă"
    ],
    "Pisica fuge după șoricel.",
@@ -784,7 +784,7 @@
    "Privește imaginea. Cine sunt personajele?",
    "bunica și nepoata",
    [
-    "doi frați",
+    "doi frați mai mari",
     "doi pisoi"
    ],
    "În imagine sunt bunica și nepoata.",
@@ -795,7 +795,7 @@
    "construiesc un castel",
    [
     "dorm",
-    "citesc"
+    "citesc o carte cu povești"
    ],
    "Copiii fac un castel de nisip.",
    "🏰🏖️"
@@ -804,7 +804,7 @@
    "Privește imaginea. Unde e familia?",
    "la picnic, în parc",
    [
-    "la școală",
+    "la școală, în clasă",
     "la doctor"
    ],
    "Pătura și coșul în iarbă: picnic.",
@@ -825,7 +825,7 @@
    "îl consultă pe copil",
    [
     "coace pâine",
-    "conduce trenul"
+    "conduce trenul spre munte"
    ],
    "Medicul îngrijește bolnavii.",
    "🩺"
@@ -855,7 +855,7 @@
    "Pasărea cântă în copac.",
    [
     "Pasărea înoată.",
-    "Pasărea doarme în lac."
+    "Pasărea doarme într-un lac."
    ],
    "Pasărea e în copac.",
    "🐦🌳"
@@ -875,7 +875,7 @@
    "Ursul mănâncă miere.",
    [
     "Ursul zboară.",
-    "Ursul citește."
+    "Ursul citește o carte."
    ],
    "Ursul are miere.",
    "🐻🍯"
@@ -914,7 +914,7 @@
    "Ce facem cu imaginile amestecate?",
    "le punem în ordine",
    [
-    "le aruncăm",
+    "le aruncăm la coșul de gunoi",
     "le colorăm"
    ],
    "Le ordonăm, apoi povestim.",
@@ -924,7 +924,7 @@
    "Cum povestim, ca să ne înțeleagă toți?",
    "cu propoziții întregi",
    [
-    "cu un cuvânt",
+    "doar cu un singur cuvânt",
     "fără cuvinte"
    ],
    "Propozițiile întregi spun totul.",
@@ -1100,7 +1100,7 @@
    "Imagini: copilul se dă în leagăn, cade, plânge. Cum continuă povestea?",
    "mama îl consolează",
    [
-    "merge la mare",
+    "merge la mare cu trenul",
     "se culcă"
    ],
    "Când plângem, cei dragi ne ajută.",
@@ -1121,7 +1121,7 @@
    "mama rață îl găsește",
    [
     "vine iarna",
-    "se face lup"
+    "se face lup cu dinți mari"
    ],
    "Mama își găsește puiul.",
    "🦆"
@@ -1131,7 +1131,7 @@
    "o ajută pompierul",
    [
     "zboară",
-    "se face pasăre"
+    "se face pasăre și zboară"
    ],
    "Cineva o ajută să coboare.",
    "🐱🏠"
@@ -1141,7 +1141,7 @@
    "mingea a spart vasul",
    [
     "vasul a cântat",
-    "mingea a crescut"
+    "mingea a crescut mare"
    ],
    "Mingea a lovit vasul.",
    "⚽🏺"
@@ -1151,7 +1151,7 @@
    "iepurele a trecut pe acolo",
    [
     "a plouat",
-    "a trecut un tren"
+    "a trecut un tren pe zăpadă"
    ],
    "Urmele sunt ale iepurelui.",
    "🐾❄️🐇"
@@ -1201,7 +1201,7 @@
    "Prima zi de școală",
    [
     "Iarna",
-    "La piață"
+    "La piață, după legume"
    ],
    "Ghiozdanul și florile: prima zi de școală.",
    "🎒💐"
@@ -1211,7 +1211,7 @@
    "O zi la mare",
    [
     "La munte",
-    "În pădure"
+    "În pădurea de brazi"
    ],
    "Valurile și nisipul: marea.",
    "🌊🐚"
@@ -1221,7 +1221,7 @@
    "Fapta bună",
    [
     "Cearta",
-    "Vacanța"
+    "Vacanța la bunici"
    ],
    "A ajutat: o faptă bună.",
    "👦👵"
@@ -1230,7 +1230,7 @@
    "Ce s-a întâmplat mai întâi? Acum omul de zăpadă are nasul pe jos și e soare.",
    "s-a făcut omul",
    [
-    "a fost vară",
+    "a fost vară și cald",
     "a plouat"
    ],
    "Întâi a fost făcut omul.",
@@ -1481,7 +1481,7 @@
    "vine capra acasă",
    [
     "vine vara",
-    "iedul zboară"
+    "iedul zboară pe horn"
    ],
    "Capra se întoarce acasă.",
    "🐐"
@@ -1511,7 +1511,7 @@
    "prințul o caută",
    [
     "ea uită de bal",
-    "pleacă la mare"
+    "pleacă la mare cu surorile"
    ],
    "Prințul o caută cu pantoful.",
    "👠"
@@ -1584,7 +1584,7 @@
    "Imagini: Andrei vede un pui căzut din cuib. Ce e bine să facă?",
    "să cheme un adult",
    [
-    "să-l lovească",
+    "să-l lovească cu un băț",
     "să fugă"
    ],
    "Un adult poate ajuta puiul.",
@@ -1624,7 +1624,7 @@
    "Imagini: Matei construiește un turn de cuburi, turnul cade. Ce face apoi Matei?",
    "îl construiește din nou",
    [
-    "aruncă tot",
+    "aruncă toate cuburile și pleacă",
     "plânge mereu"
    ],
    "Încercăm din nou.",

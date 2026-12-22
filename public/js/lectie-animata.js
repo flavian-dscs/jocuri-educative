@@ -340,6 +340,25 @@ export async function porneste() {
       el.className = `ob vizibil ${o.lumina ? 'pulseaza' : ''} ${o.tai ? 'taiat' : ''} ${o.cls || ''}`;
     });
     for (const [k, el] of obiecteEl) if (!vazute.has(k)) el.classList.remove('vizibil', 'pulseaza');
+    requestAnimationFrame(() => despartEtichete(lista));
+    document.fonts?.ready.then(() => despartEtichete(lista));
+  }
+  // două etichete de pe tablă care s-ar suprapune trec pe două rânduri (clasa „ingust”); măsurăm după poziția
+  // finală a obiectelor (o.x, o.y), nu după cea din mijlocul animației
+  function despartEtichete(lista) {
+    const cu = lista.map((o, j) => ({ o, el: obiecteEl.get(o.k ?? String(j)) })).filter(({ o, el }) => o.l && el?.isConnected && !(o.cls || '').includes('ingust'));
+    const cutie = ({ o, el }) => {
+      const s = el.querySelector(':scope > small');
+      if (!s) return null;
+      const w = s.offsetWidth, sus = o.y - el.offsetHeight / 2 + s.offsetTop;
+      return { st: o.x - w / 2, dr: o.x + w / 2, sus, jos: sus + s.offsetHeight };
+    };
+    cu.forEach(({ el }) => el.classList.remove('ingust'));
+    const b = cu.map(cutie);
+    for (let i = 0; i < cu.length; i++) for (let j = i + 1; j < cu.length; j++) {
+      const p = b[i], q = b[j];
+      if (p && q && p.st < q.dr + 6 && q.st < p.dr + 6 && p.sus < q.jos && q.sus < p.jos) cu[i].el.classList.add('ingust'), cu[j].el.classList.add('ingust');
+    }
   }
 
   const profesor = $('div', { class: 'personaj profesor' }, $('div', { class: 'umbra' }), $('img', { src: PROFESOR.img, alt: PROFESOR.nume, draggable: 'false' }));

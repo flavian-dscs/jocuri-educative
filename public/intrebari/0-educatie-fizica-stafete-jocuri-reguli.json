@@ -18,8 +18,8 @@
    "La ștafetă stăm în...",
    "coloană",
    [
-    "cerc",
-    "pat"
+    "cerc mare",
+    "grămadă"
    ],
    "Echipa stă în coloană, unul în spatele altuia."
   ],
@@ -27,8 +27,8 @@
    "„Hai, poți!” este o...",
    "încurajare",
    [
-    "ceartă",
-    "regulă"
+    "ceartă urâtă",
+    "regulă nouă"
    ],
    "Așa îi încurajăm pe colegi."
   ],
@@ -45,8 +45,8 @@
    "Când pornește următorul la ștafetă?",
    "la atingerea palmei",
    [
-    "oricând vrea",
-    "la sfârșit"
+    "oricând vrea el",
+    "la sfârșitul jocului"
    ],
    "Atingerea palmei e semnalul."
   ],
@@ -54,7 +54,7 @@
    "Până unde aleargă primul copil?",
    "până la jalon",
    [
-    "până acasă",
+    "până acasă, departe",
     "până la ușă"
    ],
    "Aleargă până la jalon și înapoi.",
@@ -64,7 +64,7 @@
    "Ce atinge copilul când se întoarce?",
    "palma următorului",
    [
-    "podeaua",
+    "podeaua de lângă jalon",
     "mingea"
    ],
    "Atinge palma colegului."
@@ -73,8 +73,8 @@
    "Colegul tău aleargă încet. Ce faci?",
    "îl încurajez",
    [
-    "râd de el",
-    "îl cert"
+    "râd de el tare",
+    "îl cert urât"
    ],
    "Încurajarea ne dă putere."
   ],
@@ -92,8 +92,8 @@
    "Echipa mea a pierdut. Ce fac?",
    "felicit câștigătorii",
    [
-    "mă supăr",
-    "plâng"
+    "mă supăr pe toți",
+    "plâng și arunc mingea"
    ],
    "Îi felicităm pe câștigători."
   ],
@@ -125,7 +125,7 @@
    "Ce e jalonul?",
    "un con de marcaj",
    [
-    "o minge",
+    "o minge de fotbal",
     "un fluier"
    ],
    "Jalonul arată unde ne întoarcem.",
@@ -191,8 +191,8 @@
    "În „Rațele și vânătorii”, rațele...",
    "se feresc de minge",
    [
-    "aruncă mingea",
-    "dorm"
+    "aruncă mingea tare",
+    "dorm pe teren"
    ],
    "Rațele se feresc."
   ],
@@ -200,8 +200,8 @@
    "Ce facem dacă cineva cade în joc?",
    "ne oprim să ajutăm",
    [
-    "continuăm",
-    "râdem"
+    "continuăm să alergăm",
+    "râdem de el"
    ],
    "Ajutăm colegul."
   ],
@@ -209,7 +209,7 @@
    "Ce e un joc dinamic?",
    "un joc cu mișcare",
    [
-    "un joc la masă",
+    "un joc la masă, cu cărți",
     "un somn"
    ],
    "Dinamic înseamnă cu multă mișcare."
@@ -289,8 +289,8 @@
    "Ce înseamnă coloană?",
    "unul în spatele altuia",
    [
-    "în cerc",
-    "împrăștiați"
+    "toți într-un cerc mare, de mână",
+    "împrăștiați prin sală"
    ],
    "Coloana e un rând unul după altul."
   ],
@@ -307,7 +307,7 @@
    "Ce facem după ce am alergat?",
    "trec la coada coloanei",
    [
-    "plec acasă",
+    "plec din sală, acasă, repede",
     "mă culc"
    ],
    "Mergem la coada coloanei."
@@ -534,7 +534,7 @@
    "Ce nu e fair-play?",
    "să pun piedică",
    [
-    "să ajut",
+    "să ajut colegii",
     "să încurajez"
    ],
    "Piedica nu e fair-play."
@@ -543,8 +543,8 @@
    "Mihai pornește înainte să-i atingă palma. Ce greșește?",
    "pleacă prea devreme",
    [
-    "nimic",
-    "aleargă încet"
+    "nu greșește nimic",
+    "aleargă mult prea încet"
    ],
    "Așteptăm atingerea palmei."
   ],
@@ -552,8 +552,8 @@
    "Ana nu ajunge până la jalon. Ce greșește?",
    "se întoarce prea devreme",
    [
-    "aleargă repede",
-    "atinge palma"
+    "aleargă prea repede",
+    "atinge palma colegului său"
    ],
    "Mergem până la jalon."
   ],
@@ -569,8 +569,8 @@
    "Ce faci dacă echipa ta câștigă?",
    "dai mâna cu ceilalți",
    [
-    "râzi de ei",
-    "strigi la ei"
+    "râzi de ei, tare",
+    "strigi la ei că au pierdut"
    ],
    "Și câștigătorii dau mâna."
   ],
@@ -588,7 +588,7 @@
    "jocul e corect",
    [
     "ca să pierdem",
-    "nu contează"
+    "nu contează deloc"
    ],
    "Regulile sunt pentru toți."
   ],
@@ -596,7 +596,7 @@
    "Ce faci dacă un coleg trișează?",
    "spun profesorului",
    [
-    "trișez și eu",
+    "trișez și eu la fel",
     "mă bat"
    ],
    "Profesorul rezolvă."
@@ -605,8 +605,8 @@
    "Ordinea: aleargă la jalon, se întoarce, ...",
    "atinge palma",
    [
-    "se culcă",
-    "pleacă"
+    "se culcă jos",
+    "pleacă acasă"
    ],
    "La final atinge palma următorului."
   ],
@@ -614,7 +614,7 @@
    "Ce urmează după ce atingi palma?",
    "treci la coadă",
    [
-    "alergi iar",
+    "alergi iar la jalon",
     "pleci acasă"
    ],
    "Mergem la coada coloanei."
@@ -623,7 +623,7 @@
    "Ce urmează după fluier?",
    "primul pornește",
    [
-    "ne certăm",
+    "ne certăm puțin",
     "toți aleargă"
    ],
    "Primul din coloană pornește."
@@ -687,7 +687,7 @@
    "de întoarcere",
    [
     "de somn",
-    "de masă"
+    "de masă, la prânz"
    ],
    "La jalon ne întoarcem."
   ],
@@ -695,7 +695,7 @@
    "În „Rațele și vânătorii”, vânătorii...",
    "aruncă mingea",
    [
-    "se ascund",
+    "se ascund după uși",
     "cântă"
    ],
    "Vânătorii aruncă mingea spre rațe."
@@ -704,8 +704,8 @@
    "În „Rațele și vânătorii”, unde aruncăm mingea?",
    "la picioare",
    [
-    "în cap",
-    "sus"
+    "în cap, tare",
+    "sus, în tavan"
    ],
    "Aruncăm sub genunchi, în siguranță."
   ],
@@ -713,7 +713,7 @@
    "În „Ogarul și iepurele” ce exersăm?",
    "alergarea",
    [
-    "cititul",
+    "cititul cărților",
     "desenul"
    ],
    "Fugim și prindem."
@@ -722,7 +722,7 @@
    "Ce sunt schimbările de direcție?",
    "ne întoarcem brusc",
    [
-    "stăm pe loc",
+    "stăm pe loc, nemișcați",
     "dormim"
    ],
    "Iepurele se întoarce ca să scape."
@@ -978,7 +978,7 @@
    "Ce lipsește? Respect regulile, mă încurajez cu colegii, ...",
    "dau mâna la final",
    [
-    "împing",
+    "împing colegii la start",
     "trișez"
    ],
    "Fair-play: reguli, încurajare, mâna la final."
@@ -1023,8 +1023,8 @@
    "Ce greșește Ioana? Pierde și aruncă jalonul.",
    "se supără urât",
    [
-    "aleargă încet",
-    "nimic"
+    "aleargă prea încet",
+    "nu greșește nimic"
    ],
    "Când pierdem, felicităm."
   ],
@@ -1032,7 +1032,7 @@
    "Mara cade. Colegii continuă cursa. Ce trebuiau să facă?",
    "să o ajute",
    [
-    "să râdă",
+    "să râdă de ea",
     "să plece"
    ],
    "Ne oprim și ajutăm."
@@ -1041,7 +1041,7 @@
    "Ce faci întâi dacă un coleg s-a lovit?",
    "anunț profesorul",
    [
-    "continui",
+    "continui cursa repede",
     "îl trag"
    ],
    "Profesorul știe să ajute."
@@ -1113,7 +1113,7 @@
    "Ce face copilul după ce atinge palma?",
    "trece la coadă",
    [
-    "aleargă iar",
+    "aleargă iar la jalon",
     "se culcă"
    ],
    "După ce a predat ștafeta, trece la coada coloanei."
@@ -1122,7 +1122,7 @@
    "Ce înseamnă „ne încurajăm”?",
    "ne dăm curaj",
    [
-    "ne certăm",
+    "ne certăm tare",
     "ne ignorăm"
    ],
    "Ne spunem vorbe bune."
@@ -1158,8 +1158,8 @@
    "Ce faci dacă celălalt copil a trișat?",
    "spun profesorului",
    [
-    "îl împing",
-    "trișez și eu"
+    "îl împing tare",
+    "trișez și eu la fel"
    ],
    "Profesorul aplică regula."
   ],
@@ -1167,7 +1167,7 @@
    "De ce nu ne certăm la joc?",
    "jocul se strică",
    [
-    "e amuzant",
+    "e foarte amuzant",
     "ca să câștigăm"
    ],
    "Certurile strică jocul."
@@ -1185,8 +1185,8 @@
    "Ce faci dacă iepurele cade în timp ce îl prinzi?",
    "mă opresc și îl ajut",
    [
-    "îl prind oricum",
-    "râd"
+    "îl prind oricum, repede",
+    "râd de el"
    ],
    "Siguranța e mai importantă."
   ],
@@ -1212,8 +1212,8 @@
    "Câștigăm sau pierdem, ce rămâne?",
    "bucuria jocului",
    [
-    "supărarea",
-    "cearta"
+    "supărarea mare",
+    "cearta cu toții"
    ],
    "Ne-am distrat împreună."
   ],
@@ -1221,7 +1221,7 @@
    "Ce face un căpitan bun?",
    "încurajează echipa",
    [
-    "ceartă echipa",
+    "ceartă echipa mereu",
     "joacă singur"
    ],
    "Căpitanul bun încurajează."
@@ -1240,7 +1240,7 @@
    "unul după altul",
    [
     "toți deodată",
-    "niciunul"
+    "niciunul, nimeni"
    ],
    "Pe rând, fiecare la timpul lui."
   ],
@@ -1248,7 +1248,7 @@
    "Ce faci dacă vrei să fii primul în coloană?",
    "aștept data viitoare",
    [
-    "împing",
+    "împing colegii din față",
     "plâng"
    ],
    "Pe rând, fiecare va fi primul."
@@ -1257,7 +1257,7 @@
    "Ce faci dacă colegul nu vrea să-ți dea mâna?",
    "îl rog frumos",
    [
-    "îl împing",
+    "îl împing tare",
     "îl cert"
    ],
    "Îl rugăm frumos."
@@ -1301,7 +1301,7 @@
    "Ce schimbare de direcție face iepurele?",
    "se întoarce brusc",
    [
-    "aleargă drept",
+    "aleargă doar drept",
     "se oprește"
    ],
    "Iepurele se întoarce ca să scape."
@@ -1328,7 +1328,7 @@
    "Ce faci când alergi lângă un coleg?",
    "păstrez distanța",
    [
-    "îl împing",
+    "îl împing cu cotul",
     "îl țin de haine"
    ],
    "Păstrăm distanța."

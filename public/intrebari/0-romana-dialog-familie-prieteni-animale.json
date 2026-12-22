@@ -624,7 +624,7 @@
    "Cine sunt părinții mamei tale?",
    "bunicii",
    [
-    "unchii",
+    "unchii mei",
     "frații"
    ],
    "Părinții mamei sunt bunicii.",
@@ -685,7 +685,7 @@
    "Ce îți place să faci?",
    [
     "Cât e ceasul?",
-    "Unde e strada?"
+    "Pe ce stradă e școala?"
    ],
    "Așa aflăm ce îi place: Ce îți place să faci?",
    "💛"
@@ -694,7 +694,7 @@
    "Ce întrebi ca să afli unde locuiește prietenul?",
    "Unde locuiești?",
    [
-    "Câți ani ai?",
+    "Câți ani ai acum?",
     "Ce mănânci?"
    ],
    "Locul îl aflăm cu: Unde?",
@@ -725,7 +725,7 @@
    "Cum te cheamă?",
    [
     "Câți ani ai?",
-    "Unde stai?"
+    "Unde stai acum?"
    ],
    "La Cum te cheamă? spunem numele.",
    "👦"
@@ -754,7 +754,7 @@
    "Răspunsul este: „Îmi place să cânt.” Care a fost întrebarea?",
    "Ce îți place să faci?",
    [
-    "Cum te cheamă?",
+    "Cum te cheamă pe tine?",
     "Unde locuiești?"
    ],
    "Am răspuns ce îmi place.",
@@ -765,7 +765,7 @@
    "Unde locuiești?",
    [
     "Câți ani ai?",
-    "Ce animal ai?"
+    "Ce animal ai acasă?"
    ],
    "Am răspuns unde locuiesc.",
    "🏢"
@@ -774,7 +774,7 @@
    "Răspunsul este: „Pisica mea e albă.” Care a fost întrebarea?",
    "Ce culoare are pisica?",
    [
-    "Cum o cheamă?",
+    "Cum o cheamă pe pisică?",
     "Ce mănâncă?"
    ],
    "Am spus culoarea pisicii.",
@@ -784,7 +784,7 @@
    "Care propoziție spune ceva despre un animal?",
    "Cățelul aleargă după minge.",
    [
-    "Mama gătește.",
+    "Mama gătește o supă de legume.",
     "Eu desenez."
    ],
    "Cățelul este animalul.",
@@ -794,7 +794,7 @@
    "Care propoziție spune ceva despre un prieten?",
    "Prietenul meu e vesel.",
    [
-    "Plouă afară.",
+    "Afară plouă de dimineață.",
     "Masa e mare."
    ],
    "E vorba despre prieten.",
@@ -804,7 +804,7 @@
    "Care propoziție spune ceva despre familie?",
    "Bunica face plăcinte.",
    [
-    "Pisica doarme.",
+    "Pisica doarme pe covor.",
     "Soarele strălucește."
    ],
    "Bunica face parte din familie.",
@@ -814,7 +814,7 @@
    "Care propoziție spune ceva despre familie?",
    "Tata repară bicicleta.",
    [
-    "Pasărea zboară.",
+    "Pasărea zboară pe cer.",
     "Câinele latră."
    ],
    "Tata face parte din familie.",
@@ -824,7 +824,7 @@
    "Care propoziție spune ceva despre un animal?",
    "Papagalul vorbește.",
    [
-    "Fratele citește.",
+    "Fratele citește o carte.",
     "Bunicul doarme."
    ],
    "Papagalul este animalul.",
@@ -834,7 +834,7 @@
    "Ce întrebi politicos ca să te joci cu un copil?",
    "Vrei să ne jucăm?",
    [
-    "Dă-mi mingea!",
+    "Dă-mi mingea acum!",
     "Pleacă de aici!"
    ],
    "Întrebăm frumos: Vrei să ne jucăm?",
@@ -844,7 +844,7 @@
    "Colegul tău e trist. Ce îl întrebi?",
    "Ce s-a întâmplat?",
    [
-    "Cât e ceasul?",
+    "Cât e ceasul acum?",
     "Ce culoare ai?"
    ],
    "Arătăm grijă: Ce s-a întâmplat?",
@@ -854,7 +854,7 @@
    "Ce faci când prietenul îți vorbește?",
    "îl asculți",
    [
-    "pleci",
+    "pleci în altă parte",
     "strigi"
    ],
    "Într-un dialog, ascultăm pe rând.",
@@ -864,7 +864,7 @@
    "Când răspunzi într-un dialog?",
    "după ce termină celălalt",
    [
-    "în timp ce vorbește",
+    "în timp ce vorbește celălalt",
     "niciodată"
    ],
    "Vorbim pe rând, nu ne întrerupem.",
@@ -894,7 +894,7 @@
    "Cum avem grijă de animalul de companie?",
    "îi dăm mâncare și apă",
    [
-    "îl lăsăm flămând",
+    "îl lăsăm flămând toată ziua",
     "îl tragem de coadă"
    ],
    "Animalul are nevoie de mâncare, apă și blândețe.",
@@ -914,7 +914,7 @@
    "Ce îi trebuie peștișorului ca să trăiască?",
    "apă curată",
    [
-    "un culcuș",
+    "un culcuș moale",
     "un os"
    ],
    "Peștișorul trăiește în apă curată.",
@@ -924,7 +924,7 @@
    "Ce mănâncă papagalul?",
    "semințe",
    [
-    "oase",
+    "oase de pui",
     "lapte"
    ],
    "Papagalul mănâncă semințe.",
@@ -1200,8 +1200,8 @@
    "Sora mamei tale are o fetiță. Cine este fetița pentru tine?",
    "verișoara",
    [
-    "sora",
-    "mătușa"
+    "sora mea",
+    "mătușa mea"
    ],
    "Copilul mătușii e verișoară.",
    "👧"
@@ -1230,7 +1230,7 @@
    "Care întrebare află ce animal are colegul?",
    "Ce animal ai acasă?",
    [
-    "Unde e animalul?",
+    "Unde e animalul tău?",
     "Cum e vremea?"
    ],
    "Întrebăm direct despre animal.",
@@ -1251,7 +1251,7 @@
    "Unde doarme pisica?",
    [
     "Ce mănâncă pisica?",
-    "Cum e pisica?"
+    "Cum arată pisica ta?"
    ],
    "Locul îl aflăm cu Unde?",
    "🐱"
@@ -1261,7 +1261,7 @@
    "Unde mergeți?",
    [
     "Câți ani ai?",
-    "Ce mănânci?"
+    "Ce mănânci azi?"
    ],
    "Am spus locul: în parc.",
    "🌳"

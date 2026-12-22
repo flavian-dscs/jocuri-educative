@@ -1,0 +1,1692 @@
+{
+ "id": "1-romana-citim-propozitii",
+ "titlu": "Citim propoziții: spunem și întrebăm",
+ "clasa": 1,
+ "materie": "romana",
+ "usor": [
+  [
+   "Ce semn punem la sfârșit? „Mama gătește supă_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Propoziția spune ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Afară ninge_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Propoziția spune ceva, deci punem punct.",
+   "🌨️"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Pisica doarme pe covor_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Propoziția spune ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Tata citește ziarul_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Propoziția spune ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Ana are o minge roșie_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Propoziția spune ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Câinele latră la poartă_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Propoziția spune ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Bunica face plăcinte_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Propoziția spune ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Mihai merge la școală_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Propoziția spune ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Soarele strălucește_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Propoziția spune ceva, deci punem punct."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Unde este mingea_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Propoziția întreabă ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Cine a venit la ușă_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Propoziția întreabă ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Ce mănânci_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Propoziția întreabă ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Când pleacă trenul_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Propoziția întreabă ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Cum te cheamă_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Propoziția întreabă ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Câți ani ai_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Propoziția întreabă ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Unde locuiește bunica_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Propoziția întreabă ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Cine a desenat calul_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Propoziția întreabă ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Ce face pisica_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Propoziția întreabă ceva, deci punem semnul întrebării."
+  ],
+  [
+   "Care propoziție întreabă ceva?",
+   "Când vine vacanța?",
+   [
+    "Mama gătește supă.",
+    "Mihai merge la școală.",
+    "Tata citește ziarul."
+   ],
+   "Întrebarea are la sfârșit semnul întrebării."
+  ],
+  [
+   "Care propoziție întreabă ceva?",
+   "Cum se numește cățelul tău?",
+   [
+    "Afară ninge.",
+    "Soarele strălucește.",
+    "Ana are o minge roșie."
+   ],
+   "Întrebarea are la sfârșit semnul întrebării."
+  ],
+  [
+   "Care propoziție întreabă ceva?",
+   "Unde ai pus caietul?",
+   [
+    "Pisica doarme pe covor.",
+    "Florile au înflorit.",
+    "Câinele latră la poartă."
+   ],
+   "Întrebarea are la sfârșit semnul întrebării."
+  ],
+  [
+   "Care propoziție întreabă ceva?",
+   "Cine udă florile?",
+   [
+    "Tata citește ziarul.",
+    "Ionuț desenează un brad.",
+    "Bunica face plăcinte."
+   ],
+   "Întrebarea are la sfârșit semnul întrebării."
+  ],
+  [
+   "Care propoziție întreabă ceva?",
+   "Ce citește tata?",
+   [
+    "Ana are o minge roșie.",
+    "Vântul bate tare.",
+    "Mihai merge la școală."
+   ],
+   "Întrebarea are la sfârșit semnul întrebării."
+  ],
+  [
+   "Care propoziție întreabă ceva?",
+   "Când începe serbarea?",
+   [
+    "Câinele latră la poartă.",
+    "Elena udă florile.",
+    "Soarele strălucește."
+   ],
+   "Întrebarea are la sfârșit semnul întrebării."
+  ],
+  [
+   "Care propoziție întreabă ceva?",
+   "Cum e vremea afară?",
+   [
+    "Bunica face plăcinte.",
+    "Trenul pleacă din gară.",
+    "Florile au înflorit."
+   ],
+   "Întrebarea are la sfârșit semnul întrebării."
+  ],
+  [
+   "Care propoziție spune ceva?",
+   "Florile au înflorit.",
+   [
+    "Unde este mingea?",
+    "Cine a desenat calul?",
+    "Unde ai pus caietul?"
+   ],
+   "Propoziția care spune ceva se termină cu punct."
+  ],
+  [
+   "Care propoziție spune ceva?",
+   "Ionuț desenează un brad.",
+   [
+    "Cine a venit la ușă?",
+    "Ce face pisica?",
+    "Cine udă florile?"
+   ],
+   "Propoziția care spune ceva se termină cu punct."
+  ],
+  [
+   "Care propoziție spune ceva?",
+   "Vântul bate tare.",
+   [
+    "Ce mănânci?",
+    "Când vine vacanța?",
+    "Ce citește tata?"
+   ],
+   "Propoziția care spune ceva se termină cu punct."
+  ],
+  [
+   "Care propoziție spune ceva?",
+   "Elena udă florile.",
+   [
+    "Când pleacă trenul?",
+    "Cum se numește cățelul tău?",
+    "Când începe serbarea?"
+   ],
+   "Propoziția care spune ceva se termină cu punct."
+  ],
+  [
+   "Care propoziție spune ceva?",
+   "Trenul pleacă din gară.",
+   [
+    "Cum te cheamă?",
+    "Unde ai pus caietul?",
+    "Cum e vremea afară?"
+   ],
+   "Propoziția care spune ceva se termină cu punct."
+  ],
+  [
+   "Care propoziție spune ceva?",
+   "Iepurele mănâncă morcovi.",
+   [
+    "Câți ani ai?",
+    "Cine udă florile?",
+    "Unde merge Mihai?"
+   ],
+   "Propoziția care spune ceva se termină cu punct."
+  ],
+  [
+   "Care propoziție spune ceva?",
+   "Copiii se joacă în parc.",
+   [
+    "Unde locuiește bunica?",
+    "Ce citește tata?",
+    "Ce a gătit mama?"
+   ],
+   "Propoziția care spune ceva se termină cu punct."
+  ],
+  [
+   "Ce semn are la sfârșit o propoziție prin care întrebăm?",
+   "semnul întrebării",
+   [
+    "punctul",
+    "linia de dialog",
+    "virgula"
+   ],
+   "Când întrebăm, punem semnul întrebării.",
+   "❓"
+  ],
+  [
+   "Ce semn are la sfârșit o propoziție prin care spunem ceva?",
+   "punctul",
+   [
+    "semnul întrebării",
+    "linia de dialog",
+    "virgula"
+   ],
+   "Când spunem ceva, punem punct."
+  ],
+  [
+   "Când citim o întrebare, la sfârșit vocea…",
+   "urcă",
+   [
+    "coboară",
+    "tace",
+    "șoptește"
+   ],
+   "La semnul întrebării vocea urcă ↗."
+  ],
+  [
+   "Când citim o propoziție cu punct, la sfârșit vocea…",
+   "coboară",
+   [
+    "urcă",
+    "strigă",
+    "cântă"
+   ],
+   "La punct vocea coboară ↘."
+  ],
+  [
+   "Ce facem când ajungem la punct?",
+   "o mică pauză",
+   [
+    "citim mai repede",
+    "strigăm tare",
+    "sărim un rând"
+   ],
+   "La punct ne oprim puțin."
+  ],
+  [
+   "Cu ce cuvânt poate începe o întrebare?",
+   "unde",
+   [
+    "masă",
+    "roșu",
+    "frumos"
+   ],
+   "Întrebările încep des cu cine, ce, unde, când, cum."
+  ],
+  [
+   "Cu ce cuvânt poate începe o întrebare?",
+   "cine",
+   [
+    "carte",
+    "verde",
+    "mare"
+   ],
+   "Cine? este un cuvânt de întrebare."
+  ],
+  [
+   "Cu ce cuvânt poate începe o întrebare?",
+   "când",
+   [
+    "casă",
+    "albastru",
+    "mic"
+   ],
+   "Când? este un cuvânt de întrebare."
+  ],
+  [
+   "Cu ce cuvânt poate începe o întrebare?",
+   "cum",
+   [
+    "cal",
+    "galben",
+    "bun"
+   ],
+   "Cum? este un cuvânt de întrebare."
+  ],
+  [
+   "Ce semn punem la sfârșit? „Cine vrea un măr_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm cine vrea, deci punem semnul întrebării.",
+   "🍎"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Eu vreau un măr_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ce vrem, deci punem punct.",
+   "🍎"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Ce face ursul iarna_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ce face ursul, deci punem semnul întrebării.",
+   "🐻"
+  ],
+  [
+   "Ce semn punem la sfârșit? „Ursul doarme iarna_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ce face ursul, deci punem punct.",
+   "🐻"
+  ],
+  [
+   "Ce cuvânt de întrebare vezi în „Unde e mingea?”",
+   "unde",
+   [
+    "e",
+    "mingea",
+    "minge"
+   ],
+   "Unde este cuvântul cu care întrebăm.",
+   "⚽"
+  ],
+  [
+   "Ce cuvânt de întrebare vezi în „Cine a venit?”",
+   "cine",
+   [
+    "a",
+    "venit",
+    "vine"
+   ],
+   "Cine este cuvântul cu care întrebăm."
+  ],
+  [
+   "Ce cuvânt de întrebare vezi în „Când pleacă trenul?”",
+   "când",
+   [
+    "pleacă",
+    "trenul",
+    "tren"
+   ],
+   "Când este cuvântul cu care întrebăm.",
+   "🚂"
+  ],
+  [
+   "Ce cuvânt de întrebare vezi în „Ce mănânci?”",
+   "ce",
+   [
+    "mănânci",
+    "mâncare",
+    "mănânc"
+   ],
+   "Ce este cuvântul cu care întrebăm."
+  ],
+  [
+   "Ce cuvânt de întrebare vezi în „Cum te cheamă?”",
+   "cum",
+   [
+    "te",
+    "cheamă",
+    "chemi"
+   ],
+   "Cum este cuvântul cu care întrebăm."
+  ],
+  [
+   "„Pisica doarme?” este o întrebare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Are semnul întrebării la sfârșit.",
+   "🐈"
+  ],
+  [
+   "„Afară ninge.” este o întrebare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are punct: spune ceva, nu întreabă."
+  ],
+  [
+   "La semnul întrebării vocea coboară.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "La semnul întrebării vocea urcă."
+  ],
+  [
+   "La punct facem o mică pauză.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Punctul ne arată că s-a terminat ce am avut de spus."
+  ],
+  [
+   "O propoziție care spune ceva se termină cu punct.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Spunem ceva: punem punct."
+  ],
+  [
+   "O întrebare se termină cu punct.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întrebarea se termină cu semnul întrebării."
+  ]
+ ],
+ "normal": [
+  [
+   "Câte propoziții sunt în text? „Dana are un cățel. Cum îl cheamă? Îl cheamă Bobi.”",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm semnele de la sfârșit: punctele și semnele întrebării."
+  ],
+  [
+   "Câte propoziții sunt în text? „Afară plouă. Unde e umbrela mea?”",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Numărăm semnele de la sfârșit: punctele și semnele întrebării."
+  ],
+  [
+   "Câte propoziții sunt în text? „Mihai are o bicicletă. Bicicleta e albastră. El merge în parc. Vii și tu?”",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Numărăm semnele de la sfârșit: punctele și semnele întrebării."
+  ],
+  [
+   "Câte propoziții sunt în text? „Bunica face clătite. Cine vrea clătite? Toți vrem!”",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm semnele de la sfârșit: punctele și semnele întrebării."
+  ],
+  [
+   "Câte propoziții sunt în text? „E iarnă. Ninge mult. Copiii fac un om de zăpadă. Cine aduce morcovul? Ana îl aduce.”",
+   "cinci",
+   [
+    "patru",
+    "șase",
+    "trei"
+   ],
+   "Numărăm semnele de la sfârșit: punctele și semnele întrebării."
+  ],
+  [
+   "Câte întrebări sunt în text? „Ana are o pisică. Cum o cheamă? O cheamă Miți. Ce mănâncă Miți?”",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Numărăm semnele întrebării."
+  ],
+  [
+   "Câte întrebări sunt în text? „Unde mergi? Merg la școală. Cu cine mergi? Când te întorci?”",
+   "trei",
+   [
+    "două",
+    "patru",
+    "una"
+   ],
+   "Numărăm semnele întrebării."
+  ],
+  [
+   "Câte întrebări sunt în text? „Ploua tare. Radu și-a luat umbrela. Unde e pelerina?”",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "Numărăm semnele întrebării."
+  ],
+  [
+   "Câte întrebări sunt în text? „Cine bate la ușă? Este bunicul. Ce ne-a adus? Ne-a adus mere.”",
+   "două",
+   [
+    "una",
+    "trei",
+    "patru"
+   ],
+   "Numărăm semnele întrebării."
+  ],
+  [
+   "Vrei să afli locul unde e mingea. Cu ce cuvânt începi întrebarea?",
+   "Unde",
+   [
+    "Cine",
+    "Ce",
+    "Când"
+   ],
+   "Unde? întreabă despre loc."
+  ],
+  [
+   "Vrei să afli ce persoană a sunat. Cu ce cuvânt începi întrebarea?",
+   "Cine",
+   [
+    "Ce",
+    "Unde",
+    "Când"
+   ],
+   "Cine? întreabă despre o persoană."
+  ],
+  [
+   "Vrei să afli ora la care începe filmul. Cu ce cuvânt începi întrebarea?",
+   "Când",
+   [
+    "Cine",
+    "Ce",
+    "Unde"
+   ],
+   "Când? întreabă despre timp."
+  ],
+  [
+   "Vrei să afli ce lucru are Ana în ghiozdan. Cu ce cuvânt începi întrebarea?",
+   "Ce",
+   [
+    "Cine",
+    "Unde",
+    "Când"
+   ],
+   "Ce? întreabă despre un lucru."
+  ],
+  [
+   "Vrei să afli în ce fel a construit Dan casa. Cu ce cuvânt începi întrebarea?",
+   "Cum",
+   [
+    "Cine",
+    "Ce",
+    "Unde"
+   ],
+   "Cum? întreabă despre felul în care se face ceva."
+  ],
+  [
+   "Completează întrebarea: „___ ai pus ghiozdanul?” Răspuns: „L-am pus sub bancă.”",
+   "Unde",
+   [
+    "Cine",
+    "Ce",
+    "Când"
+   ],
+   "Răspunsul arată un loc, deci întrebăm cu unde."
+  ],
+  [
+   "Completează întrebarea: „___ a adus florile?” Răspuns: „Tata a adus florile.”",
+   "Cine",
+   [
+    "Ce",
+    "Unde",
+    "Când"
+   ],
+   "Răspunsul arată o persoană, deci întrebăm cu cine."
+  ],
+  [
+   "Completează întrebarea: „___ pleci la bunici?” Răspuns: „Plec mâine.”",
+   "Când",
+   [
+    "Cine",
+    "Ce",
+    "Unde"
+   ],
+   "Răspunsul arată timpul, deci întrebăm cu când."
+  ],
+  [
+   "Completează întrebarea: „___ mănânci?” Răspuns: „Mănânc o pară.”",
+   "Ce",
+   [
+    "Cine",
+    "Unde",
+    "Când"
+   ],
+   "Răspunsul arată un lucru, deci întrebăm cu ce."
+  ],
+  [
+   "Completează întrebarea: „___ te simți?” Răspuns: „Mă simt bine.”",
+   "Cum",
+   [
+    "Cine",
+    "Ce",
+    "Unde"
+   ],
+   "Răspunsul arată cum ești, deci întrebăm cu cum."
+  ],
+  [
+   "Întrebare: „Unde doarme Bobi?” Care este răspunsul în propoziție întreagă?",
+   "Bobi doarme în coș.",
+   [
+    "În coș",
+    "Bobi doarme în coș?",
+    "Unde doarme?"
+   ],
+   "Un răspuns întreg spune cine și ce face și are punct la sfârșit."
+  ],
+  [
+   "Întrebare: „Ce mănâncă iepurele?” Care este răspunsul în propoziție întreagă?",
+   "Iepurele mănâncă morcovi.",
+   [
+    "Morcovi",
+    "Iepurele mănâncă?",
+    "Ce mănâncă morcovii?"
+   ],
+   "Un răspuns întreg spune cine și ce face și are punct la sfârșit."
+  ],
+  [
+   "Întrebare: „Cine a venit la ușă?” Care este răspunsul în propoziție întreagă?",
+   "Bunicul a venit la ușă.",
+   [
+    "Bunicul",
+    "A venit cine?",
+    "Bunicul a venit la ușă?"
+   ],
+   "Un răspuns întreg spune cine și ce face și are punct la sfârșit."
+  ],
+  [
+   "Întrebare: „Când mergem la mare?” Care este răspunsul în propoziție întreagă?",
+   "Mergem la mare vara.",
+   [
+    "Vara",
+    "Mergem vara?",
+    "Când la mare?"
+   ],
+   "Un răspuns întreg spune cine și ce face și are punct la sfârșit."
+  ],
+  [
+   "Întrebare: „Cu ce scrie Ana?” Care este răspunsul în propoziție întreagă?",
+   "Ana scrie cu creionul.",
+   [
+    "Creionul",
+    "Ana scrie cu creionul?",
+    "Scrie cu ce?"
+   ],
+   "Un răspuns întreg spune cine și ce face și are punct la sfârșit."
+  ],
+  [
+   "Întrebare: „Ce face Dana?” Care este răspunsul în propoziție întreagă?",
+   "Dana se joacă cu Bobi.",
+   [
+    "Cu Bobi",
+    "Dana se joacă cu Bobi?",
+    "Ce face Bobi?"
+   ],
+   "Un răspuns întreg spune cine și ce face și are punct la sfârșit."
+  ],
+  [
+   "Ce face propoziția „Florile au înflorit.”?",
+   "spune ceva",
+   [
+    "întreabă ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are punct la sfârșit, deci spune ceva."
+  ],
+  [
+   "Ce face propoziția „Ionuț desenează un brad.”?",
+   "spune ceva",
+   [
+    "întreabă ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are punct la sfârșit, deci spune ceva."
+  ],
+  [
+   "Ce face propoziția „Vântul bate tare.”?",
+   "spune ceva",
+   [
+    "întreabă ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are punct la sfârșit, deci spune ceva."
+  ],
+  [
+   "Ce face propoziția „Elena udă florile.”?",
+   "spune ceva",
+   [
+    "întreabă ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are punct la sfârșit, deci spune ceva."
+  ],
+  [
+   "Ce face propoziția „Trenul pleacă din gară.”?",
+   "spune ceva",
+   [
+    "întreabă ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are punct la sfârșit, deci spune ceva."
+  ],
+  [
+   "Ce face propoziția „Iepurele mănâncă morcovi.”?",
+   "spune ceva",
+   [
+    "întreabă ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are punct la sfârșit, deci spune ceva."
+  ],
+  [
+   "Ce face propoziția „Când vine vacanța?”",
+   "întreabă ceva",
+   [
+    "spune ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are semnul întrebării, deci întreabă ceva."
+  ],
+  [
+   "Ce face propoziția „Cum se numește cățelul tău?”",
+   "întreabă ceva",
+   [
+    "spune ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are semnul întrebării, deci întreabă ceva."
+  ],
+  [
+   "Ce face propoziția „Unde ai pus caietul?”",
+   "întreabă ceva",
+   [
+    "spune ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are semnul întrebării, deci întreabă ceva."
+  ],
+  [
+   "Ce face propoziția „Cine udă florile?”",
+   "întreabă ceva",
+   [
+    "spune ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are semnul întrebării, deci întreabă ceva."
+  ],
+  [
+   "Ce face propoziția „Ce citește tata?”",
+   "întreabă ceva",
+   [
+    "spune ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are semnul întrebării, deci întreabă ceva."
+  ],
+  [
+   "Ce face propoziția „Când începe serbarea?”",
+   "întreabă ceva",
+   [
+    "spune ceva",
+    "cheamă pe cineva",
+    "nu spune nimic"
+   ],
+   "Are semnul întrebării, deci întreabă ceva."
+  ],
+  [
+   "Alege semnul potrivit: „Florile au înflorit_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva: punem punct."
+  ],
+  [
+   "Alege semnul potrivit: „Ionuț desenează un brad_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva: punem punct."
+  ],
+  [
+   "Alege semnul potrivit: „Vântul bate tare_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva: punem punct."
+  ],
+  [
+   "Alege semnul potrivit: „Elena udă florile_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva: punem punct."
+  ],
+  [
+   "Alege semnul potrivit: „Trenul pleacă din gară_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva: punem punct."
+  ],
+  [
+   "Alege semnul potrivit: „Iepurele mănâncă morcovi_”",
+   ".",
+   [
+    "?",
+    ",",
+    "—"
+   ],
+   "Spunem ceva: punem punct."
+  ],
+  [
+   "Alege semnul potrivit: „Când vine vacanța_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva: punem semnul întrebării."
+  ],
+  [
+   "Alege semnul potrivit: „Cum se numește cățelul tău_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva: punem semnul întrebării."
+  ],
+  [
+   "Alege semnul potrivit: „Unde ai pus caietul_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva: punem semnul întrebării."
+  ],
+  [
+   "Alege semnul potrivit: „Cine udă florile_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva: punem semnul întrebării."
+  ],
+  [
+   "Alege semnul potrivit: „Ce citește tata_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva: punem semnul întrebării."
+  ],
+  [
+   "Alege semnul potrivit: „Când începe serbarea_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva: punem semnul întrebării."
+  ],
+  [
+   "Alege semnul potrivit: „Cum e vremea afară_”",
+   "?",
+   [
+    ".",
+    ",",
+    "—"
+   ],
+   "Întrebăm ceva: punem semnul întrebării."
+  ],
+  [
+   "„Pisica doarme.” și „Pisica doarme?” Prin ce se deosebesc?",
+   "prin semnul de la sfârșit",
+   [
+    "prin primul cuvânt",
+    "prin numărul de cuvinte",
+    "nu se deosebesc deloc"
+   ],
+   "Cuvintele sunt aceleași, dar semnul și vocea diferă.",
+   "🐈"
+  ],
+  [
+   "Citești „Ai un cățel?”. Cum citești finalul?",
+   "cu vocea care urcă",
+   [
+    "cu vocea care coboară",
+    "în șoaptă, fără sunet",
+    "fără nicio oprire"
+   ],
+   "La întrebare vocea urcă."
+  ],
+  [
+   "Citești „Am un cățel.”. Cum citești finalul?",
+   "cu vocea care coboară",
+   [
+    "cu vocea care urcă",
+    "strigând foarte tare",
+    "cântând ca la serbare"
+   ],
+   "La punct vocea coboară și facem o pauză."
+  ],
+  [
+   "Propozițiile „Vine trenul.” și „Vine trenul?” se citesc la fel.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Prima spune, a doua întreabă: vocea coboară, apoi urcă.",
+   "🚂"
+  ],
+  [
+   "După fiecare punct facem o mică pauză.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Punctul arată sfârșitul propoziției."
+  ],
+  [
+   "„Cine a mâncat plăcinta?” se termină cu semnul întrebării.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Întreabă cine, deci are semnul întrebării."
+  ],
+  [
+   "Răspunsul „În coș” este o propoziție întreagă.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Propoziția întreagă este: Bobi doarme în coș."
+  ],
+  [
+   "Întrebările încep des cu cuvinte ca: cine, ce, unde, când, cum.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Acestea sunt cuvinte de întrebare."
+  ]
+ ],
+ "greu": [
+  [
+   "Care întrebare este scrisă corect?",
+   "Unde ai fost ieri?",
+   [
+    "Unde ai fost ieri.",
+    "Am fost la bunici?",
+    "Am fost la bunici,"
+   ],
+   "Întrebarea începe cu cuvântul de întrebare și are semnul întrebării."
+  ],
+  [
+   "Care întrebare este scrisă corect?",
+   "Ce culoare are mărul?",
+   [
+    "Ce culoare are mărul.",
+    "Mărul e roșu?",
+    "Mărul e roșu,"
+   ],
+   "Întrebarea începe cu cuvântul de întrebare și are semnul întrebării."
+  ],
+  [
+   "Care întrebare este scrisă corect?",
+   "Cine ți-a dat cartea?",
+   [
+    "Cine ți-a dat cartea.",
+    "Mi-a dat-o Ana?",
+    "Mi-a dat-o Ana,"
+   ],
+   "Întrebarea începe cu cuvântul de întrebare și are semnul întrebării."
+  ],
+  [
+   "Care întrebare este scrisă corect?",
+   "Când începe școala?",
+   [
+    "Când începe școala.",
+    "Școala începe luni?",
+    "Școala începe luni,"
+   ],
+   "Întrebarea începe cu cuvântul de întrebare și are semnul întrebării."
+  ],
+  [
+   "Care propoziție care spune ceva este scrisă corect?",
+   "Tata repară bicicleta.",
+   [
+    "Tata repară bicicleta?",
+    "Ce repară tata.",
+    "Tata repară bicicleta,"
+   ],
+   "Spunem ceva: la sfârșit punem punct."
+  ],
+  [
+   "Care propoziție care spune ceva este scrisă corect?",
+   "Ana citește o poveste.",
+   [
+    "Ana citește o poveste?",
+    "Ce citește Ana.",
+    "Ana citește, o poveste"
+   ],
+   "Spunem ceva: la sfârșit punem punct."
+  ],
+  [
+   "Care propoziție care spune ceva este scrisă corect?",
+   "Plouă de dimineață.",
+   [
+    "Plouă de dimineață?",
+    "De când plouă.",
+    "Plouă, de dimineață"
+   ],
+   "Spunem ceva: la sfârșit punem punct."
+  ],
+  [
+   "Răspunsul este: „Cartea e pe masă.” Care a fost întrebarea?",
+   "Unde e cartea?",
+   [
+    "Cine e cartea?",
+    "Când e cartea?",
+    "Cartea e pe masă?"
+   ],
+   "Căutăm întrebarea scrisă corect, la care se potrivește răspunsul."
+  ],
+  [
+   "Răspunsul este: „Ioana a câștigat concursul.” Care a fost întrebarea?",
+   "Cine a câștigat concursul?",
+   [
+    "Unde a câștigat concursul?",
+    "Ce a câștigat Ioana.",
+    "Ioana a câștigat?"
+   ],
+   "Căutăm întrebarea scrisă corect, la care se potrivește răspunsul."
+  ],
+  [
+   "Răspunsul este: „Serbarea începe la ora 10.” Care a fost întrebarea?",
+   "Când începe serbarea?",
+   [
+    "Unde începe serbarea?",
+    "Cine începe serbarea?",
+    "Serbarea începe la ora 10?"
+   ],
+   "Căutăm întrebarea scrisă corect, la care se potrivește răspunsul."
+  ],
+  [
+   "Răspunsul este: „Bunica tricotează un fular.” Care a fost întrebarea?",
+   "Ce tricotează bunica?",
+   [
+    "Unde tricotează bunica?",
+    "Când tricotează bunica?",
+    "Cine tricotează fularul."
+   ],
+   "Căutăm întrebarea scrisă corect, la care se potrivește răspunsul."
+  ],
+  [
+   "Răspunsul este: „Mergem la munte cu trenul.” Care a fost întrebarea?",
+   "Cum mergem la munte?",
+   [
+    "Cine merge la munte?",
+    "Când mergem la munte.",
+    "Unde mergem cu munte?"
+   ],
+   "Căutăm întrebarea scrisă corect, la care se potrivește răspunsul."
+  ],
+  [
+   "Răspunsul este: „Pisica s-a ascuns sub pat.” Care a fost întrebarea?",
+   "Unde s-a ascuns pisica?",
+   [
+    "Cine s-a ascuns sub pat.",
+    "Când s-a ascuns pisica?",
+    "Cum s-a ascuns patul?"
+   ],
+   "Căutăm întrebarea scrisă corect, la care se potrivește răspunsul."
+  ],
+  [
+   "Răspunsul este: „Mihai a spart geamul.” Care a fost întrebarea?",
+   "Cine a spart geamul?",
+   [
+    "Ce a spart geamul?",
+    "Unde a spart Mihai.",
+    "Când a spart geamul."
+   ],
+   "Căutăm întrebarea scrisă corect, la care se potrivește răspunsul."
+  ],
+  [
+   "Răspunsul este: „Plecăm în excursie mâine.” Care a fost întrebarea?",
+   "Când plecăm în excursie?",
+   [
+    "Unde plecăm mâine.",
+    "Cine pleacă în excursie.",
+    "Cum plecăm în excursie."
+   ],
+   "Căutăm întrebarea scrisă corect, la care se potrivește răspunsul."
+  ],
+  [
+   "„Ana are un măr_ Tu ce ai_” Ce semne lipsesc, în ordine?",
+   ". și ?",
+   [
+    "? și .",
+    ". și .",
+    "? și ?"
+   ],
+   "Prima propoziție spune, a doua întreabă."
+  ],
+  [
+   "„Unde e Bobi_ Bobi e în curte_” Ce semne lipsesc, în ordine?",
+   "? și .",
+   [
+    ". și ?",
+    "? și ?",
+    ". și ."
+   ],
+   "Întâi întrebăm unde, apoi spunem."
+  ],
+  [
+   "„Cine vine la noi_ Vine mătușa Lia_” Ce semne lipsesc, în ordine?",
+   "? și .",
+   [
+    ". și ?",
+    ". și .",
+    "? și ?"
+   ],
+   "Întâi întrebăm cine, apoi răspundem."
+  ],
+  [
+   "„Azi e luni_ Mâine e marți_” Ce semne lipsesc, în ordine?",
+   ". și .",
+   [
+    "? și ?",
+    ". și ?",
+    "? și ."
+   ],
+   "Ambele propoziții spun ceva."
+  ],
+  [
+   "„Ce ai desenat_ Ce culori ai folosit_” Ce semne lipsesc, în ordine?",
+   "? și ?",
+   [
+    ". și .",
+    ". și ?",
+    "? și ."
+   ],
+   "Ambele propoziții întreabă."
+  ],
+  [
+   "„Ai văzut-o pe Maria_ Nu am văzut-o_” Ce semne lipsesc, în ordine?",
+   "? și .",
+   [
+    ". și ?",
+    ". și .",
+    "? și ?"
+   ],
+   "Întâi întrebăm, apoi răspundem."
+  ],
+  [
+   "Câte propoziții sunt în text? „Era vară. Radu a mers la bunici. Bunicul avea un cal. Cum îl chema? Îl chema Fulger. Radu l-a hrănit.”",
+   "șase",
+   [
+    "cinci",
+    "patru",
+    "trei"
+   ],
+   "Numărăm toate punctele și semnele întrebării: 6."
+  ],
+  [
+   "Câte propoziții spun ceva? „Unde e ghiozdanul? E sub bancă. Cine l-a pus acolo? L-a pus Ana.”",
+   "două",
+   [
+    "trei",
+    "patru",
+    "una"
+   ],
+   "Două propoziții au punct."
+  ],
+  [
+   "Câte întrebări sunt? „Cine a venit? Ce ți-a adus? Mi-a adus o carte. Când pleacă? Pleacă diseară.”",
+   "trei",
+   [
+    "două",
+    "cinci",
+    "patru"
+   ],
+   "Trei propoziții au semnul întrebării."
+  ],
+  [
+   "Câte propoziții spun ceva? „Afară e frig. Ninge. Unde e fularul meu? L-am găsit. E în dulap.”",
+   "patru",
+   [
+    "trei",
+    "cinci",
+    "două"
+   ],
+   "Patru propoziții se termină cu punct."
+  ],
+  [
+   "Câte întrebări sunt? „Mama a făcut tort. Cine vrea tort? Eu vreau! Și eu!”",
+   "una",
+   [
+    "două",
+    "trei",
+    "patru"
+   ],
+   "O singură propoziție are semnul întrebării."
+  ],
+  [
+   "La care propoziție vocea urcă la sfârșit?",
+   "Când pleacă trenul?",
+   [
+    "Tata citește ziarul.",
+    "Ionuț desenează un brad.",
+    "Bunica face plăcinte."
+   ],
+   "Vocea urcă la întrebări, care au semnul întrebării."
+  ],
+  [
+   "La care propoziție vocea urcă la sfârșit?",
+   "Cum te cheamă?",
+   [
+    "Ana are o minge roșie.",
+    "Vântul bate tare.",
+    "Mihai merge la școală."
+   ],
+   "Vocea urcă la întrebări, care au semnul întrebării."
+  ],
+  [
+   "La care propoziție vocea urcă la sfârșit?",
+   "Câți ani ai?",
+   [
+    "Câinele latră la poartă.",
+    "Elena udă florile.",
+    "Soarele strălucește."
+   ],
+   "Vocea urcă la întrebări, care au semnul întrebării."
+  ],
+  [
+   "La care propoziție vocea urcă la sfârșit?",
+   "Unde locuiește bunica?",
+   [
+    "Bunica face plăcinte.",
+    "Trenul pleacă din gară.",
+    "Florile au înflorit."
+   ],
+   "Vocea urcă la întrebări, care au semnul întrebării."
+  ],
+  [
+   "La care propoziție vocea urcă la sfârșit?",
+   "Cine a desenat calul?",
+   [
+    "Mihai merge la școală.",
+    "Iepurele mănâncă morcovi.",
+    "Ionuț desenează un brad."
+   ],
+   "Vocea urcă la întrebări, care au semnul întrebării."
+  ],
+  [
+   "La care propoziție vocea urcă la sfârșit?",
+   "Ce face pisica?",
+   [
+    "Soarele strălucește.",
+    "Copiii se joacă în parc.",
+    "Vântul bate tare."
+   ],
+   "Vocea urcă la întrebări, care au semnul întrebării."
+  ],
+  [
+   "La care propoziție vocea coboară la sfârșit?",
+   "Elena udă florile.",
+   [
+    "Cine a venit la ușă?",
+    "Cine udă florile?",
+    "Unde locuiește bunica?"
+   ],
+   "Vocea coboară la propozițiile cu punct."
+  ],
+  [
+   "La care propoziție vocea coboară la sfârșit?",
+   "Trenul pleacă din gară.",
+   [
+    "Ce mănânci?",
+    "Ce citește tata?",
+    "Cine a desenat calul?"
+   ],
+   "Vocea coboară la propozițiile cu punct."
+  ],
+  [
+   "La care propoziție vocea coboară la sfârșit?",
+   "Iepurele mănâncă morcovi.",
+   [
+    "Când pleacă trenul?",
+    "Când începe serbarea?",
+    "Ce face pisica?"
+   ],
+   "Vocea coboară la propozițiile cu punct."
+  ],
+  [
+   "La care propoziție vocea coboară la sfârșit?",
+   "Copiii se joacă în parc.",
+   [
+    "Cum te cheamă?",
+    "Cum e vremea afară?",
+    "Când vine vacanța?"
+   ],
+   "Vocea coboară la propozițiile cu punct."
+  ],
+  [
+   "La care propoziție vocea coboară la sfârșit?",
+   "Bunicul taie lemne.",
+   [
+    "Câți ani ai?",
+    "Unde merge Mihai?",
+    "Cum se numește cățelul tău?"
+   ],
+   "Vocea coboară la propozițiile cu punct."
+  ],
+  [
+   "Ce răspuns în propoziție întreagă se potrivește întrebării „Unde a pus Ana creionul?”?",
+   "Ana a pus creionul în penar.",
+   [
+    "În penar a pus.",
+    "Ana a pus creionul în penar?",
+    "Unde a pus Ana creionul."
+   ],
+   "Răspunsul întreg repetă cuvintele întrebării și are punct."
+  ],
+  [
+   "Ce răspuns în propoziție întreagă se potrivește întrebării „Ce a primit Mihai de ziua lui?”?",
+   "Mihai a primit o minge.",
+   [
+    "O minge",
+    "Mihai a primit o minge?",
+    "Ce a primit o minge."
+   ],
+   "Răspunsul întreg repetă cuvintele întrebării și are punct."
+  ],
+  [
+   "Ce răspuns în propoziție întreagă se potrivește întrebării „Cine a udat florile azi?”?",
+   "Bunica a udat florile azi.",
+   [
+    "Bunica",
+    "Bunica a udat florile azi?",
+    "Cine a udat bunica?"
+   ],
+   "Răspunsul întreg repetă cuvintele întrebării și are punct."
+  ],
+  [
+   "Ce răspuns în propoziție întreagă se potrivește întrebării „Când mergeți la teatru?”?",
+   "Mergem la teatru sâmbătă.",
+   [
+    "Sâmbătă",
+    "Mergem la teatru sâmbătă?",
+    "Când mergem sâmbătă?"
+   ],
+   "Răspunsul întreg repetă cuvintele întrebării și are punct."
+  ],
+  [
+   "Care propoziție are semnul greșit?",
+   "Cum te cheamă.",
+   [
+    "Mă cheamă Ana.",
+    "Unde locuiești?",
+    "Locuiesc în Iași."
+   ],
+   "Cum te cheamă întreabă, deci trebuia semnul întrebării."
+  ],
+  [
+   "Care propoziție are semnul greșit?",
+   "Cine a spart cana.",
+   [
+    "Cana s-a spart.",
+    "Unde e mătura?",
+    "Mătura e în cămară."
+   ],
+   "Cine a spart cana întreabă, deci trebuia semnul întrebării."
+  ],
+  [
+   "Care propoziție are semnul greșit?",
+   "Când vine bunica.",
+   [
+    "Bunica vine joi.",
+    "Ce ne aduce?",
+    "Ne aduce nuci."
+   ],
+   "Când vine bunica întreabă, deci trebuia semnul întrebării."
+  ],
+  [
+   "Care propoziție are semnul greșit?",
+   "Unde ai pus cheia.",
+   [
+    "Am pus cheia pe masă.",
+    "Cine a luat cheia?",
+    "Cheia e mică."
+   ],
+   "Unde ai pus cheia întreabă, deci trebuia semnul întrebării."
+  ],
+  [
+   "Care propoziție are semnul greșit?",
+   "Ce carte citești.",
+   [
+    "Citesc o poveste.",
+    "Cine a scris-o?",
+    "E foarte frumoasă."
+   ],
+   "Ce carte citești întreabă, deci trebuia semnul întrebării."
+  ],
+  [
+   "În textul „Unde e Bobi? Bobi e în coș.” sunt două propoziții.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Un semn al întrebării și un punct: două propoziții.",
+   "🐶"
+  ],
+  [
+   "La propoziția „Mâine e duminică.” vocea urcă la sfârșit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are punct, deci vocea coboară."
+  ],
+  [
+   "„Cine a spart vaza” are nevoie de punct la sfârșit.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Întreabă cine, deci are nevoie de semnul întrebării."
+  ],
+  [
+   "La întrebarea „Când vii?” se potrivește răspunsul „Vin diseară.”",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Când întreabă despre timp; diseară arată timpul."
+  ],
+  [
+   "La întrebarea „Unde mergi?” se potrivește răspunsul „Merg mâine.”",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Unde întreabă despre loc, nu despre timp."
+  ],
+  [
+   "Același șir de cuvinte poate fi și propoziție care spune, și întrebare.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pisica doarme. / Pisica doarme? Semnul face diferența."
+  ],
+  [
+   "Mama întreabă: „Ți-ai făcut temele?” Care răspuns este o propoziție întreagă?",
+   "Mi-am făcut temele.",
+   [
+    "Temele.",
+    "Mi-am făcut temele?",
+    "Ți-ai făcut temele."
+   ],
+   "Răspunsul întreg spune ce am făcut și are punct.",
+   "📒"
+  ],
+  [
+   "Care propoziție NU este o întrebare?",
+   "Merg la piață.",
+   [
+    "Unde mergi?",
+    "Mergi la piață?",
+    "Cu cine mergi?"
+   ],
+   "Doar ea are punct: spune ceva."
+  ],
+  [
+   "Radu a răspuns: „Am o pisică.” Ce l-a întrebat Ana?",
+   "Ce animal ai?",
+   [
+    "Unde e pisica?",
+    "Cine are un câine.",
+    "Ai o pisică."
+   ],
+   "Întrebarea are semnul întrebării și se potrivește cu răspunsul.",
+   "🐈"
+  ],
+  [
+   "Câte cuvinte de întrebare sunt aici: cine, masă, unde, verde, când?",
+   "trei",
+   [
+    "două",
+    "patru",
+    "cinci"
+   ],
+   "Cine, unde și când sunt cuvinte de întrebare."
+  ]
+ ]
+}

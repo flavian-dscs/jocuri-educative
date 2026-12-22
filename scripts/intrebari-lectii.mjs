@@ -6,7 +6,8 @@
 // O întrebare: ["Textul întrebării?", "răspunsul corect", ["greșit 1", "greșit 2", "greșit 3"], "ajutor (opțional)", "🍎 (imagine, opțional)"]
 // La CP: 2 variante greșite (3 de ales); la clasele I–IV: 3. „Adevărat / Fals” și „Da / Nu” au una.
 //
-//   node scripts/intrebari-lectii.mjs verifica [fișiere…]   → erorile (toate fișierele, dacă nu dai niciunul)
+//   node scripts/intrebari-lectii.mjs verifica [--strict] [fișiere…] → erorile (toate fișierele, dacă nu dai niciunul);
+//        cu --strict, și răspunsul corect prea des cel mai lung e eroare (altfel doar ⚠)
 //   node scripts/intrebari-lectii.mjs stadiu                 → câte lecții au banca completă, pe clase
 //   node scripts/intrebari-lectii.mjs index [--verifica]     → public/intrebari/index.json (ce bănci există și de ce lecții țin)
 import { readFile, readdir } from 'node:fs/promises';
@@ -32,7 +33,10 @@ export async function programa() {
 
 const DOAR_UNA = new Set(['adevărat', 'fals', 'da', 'nu']);
 /** Erorile unui fișier (listă goală = e bun). */
-export function verificaBanca(d, nume, lectii) {
+// partea maximă de întrebări în care răspunsul corect e cel mai lung (la întâmplare ar fi 25–33%)
+const LUNG_MAX = 0.5;
+
+export function verificaBanca(d, nume, lectii, { lungime = false } = {}) {
   const err = [];
   const e = (m) => err.push(`${nume}: ${m}`);
   if (!d || typeof d !== 'object') return [`${nume}: nu e un obiect JSON`];
@@ -68,6 +72,10 @@ export function verificaBanca(d, nume, lectii) {
       if (vazute.has(cheie)) e(`${unde}: aceeași întrebare ca la ${vazute.get(cheie)}`);
       else vazute.set(cheie, unde);
     });
+    // copilul nu trebuie să ghicească după lungime: răspunsul corect să nu fie mereu cel mai lung
+    const cuVariante = lista.filter((q) => Array.isArray(q) && Array.isArray(q[2]) && q[2].length >= 2);
+    const lung = cuVariante.filter((q) => String(q[1]).trim().length > Math.max(...q[2].map((g) => String(g).trim().length))).length;
+    if (lungime && cuVariante.length >= 20 && lung / cuVariante.length > LUNG_MAX) e(`${n}: răspunsul corect e cel mai lung în ${Math.round((100 * lung) / cuVariante.length)}% din întrebări (maxim ${100 * LUNG_MAX}%): fă variantele greșite la fel de lungi`);
   }
   return err;
 }
@@ -113,7 +121,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const lectii = await programa();
   if (comanda === 'verifica') {
     let rele = 0;
-    const toate = await fisiere(rest);
+    const strict = rest.includes('--strict'); // și verificarea lungimii (răspunsul corect să nu fie mereu cel mai lung)
+    const toate = await fisiere(rest.filter((x) => x !== '--strict'));
     for (const f of toate) {
       let d;
       try {
@@ -123,7 +132,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
         rele++;
         continue;
       }
-      const er = verificaBanca(d, path.basename(f), lectii);
+      const er = verificaBanca(d, path.basename(f), lectii, { lungime: true }).filter((m) => strict || !m.includes('cel mai lung'));
+      const avert = strict ? [] : verificaBanca(d, path.basename(f), lectii, { lungime: true }).filter((m) => m.includes('cel mai lung'));
+      if (avert.length) console.log(avert.map((m) => `⚠ ${m}`).join('\n'));
       if (er.length) rele++, console.log(er.slice(0, 12).join('\n') + (er.length > 12 ? `\n… și încă ${er.length - 12}` : ''));
     }
     console.log(`${toate.length - rele} din ${toate.length} fișiere sunt bune`);

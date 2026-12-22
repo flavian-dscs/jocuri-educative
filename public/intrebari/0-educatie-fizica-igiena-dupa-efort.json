@@ -522,8 +522,8 @@
    "De ce bem apa câte puțin?",
    "e mai bine pentru corp",
    [
-    "e mai gustoasă",
-    "ca să rămână"
+    "e mai gustoasă așa",
+    "ca să rămână în sticlă"
    ],
    "Câte puțin e mai sănătos după efort."
   ],
@@ -540,8 +540,8 @@
    "Ordinea: mă spăl, mă schimb, ...",
    "pun echipamentul în sac",
    [
-    "alerg",
-    "mă culc"
+    "alerg din nou prin sală",
+    "mă culc pe bancă"
    ],
    "La final pun echipamentul în sac."
   ],
@@ -558,8 +558,8 @@
    "Ce greșește Mihai? Bea toată sticla dintr-odată.",
    "bea prea repede",
    [
-    "bea apă",
-    "se spală"
+    "bea apă curată",
+    "se spală pe mâini"
    ],
    "Bem câte puțin."
   ],
@@ -567,8 +567,8 @@
    "Ce greșește Ana? Își ia prosopul colegei.",
    "nu e al ei",
    [
-    "se șterge",
-    "se spală"
+    "se șterge pe față",
+    "se spală bine"
    ],
    "Folosim doar prosopul nostru."
   ],
@@ -576,8 +576,8 @@
    "Ce greșește Dan? Rămâne în tricoul ud.",
    "poate răci",
    [
-    "e frumos",
-    "nimic"
+    "e frumos așa",
+    "nu greșește nimic"
    ],
    "Ne schimbăm tricoul ud."
   ],
@@ -585,8 +585,8 @@
    "Ce greșește Ioana? Lasă adidașii umezi în sac.",
    "trebuie aerisiți",
    [
-    "i-a pus bine",
-    "nimic"
+    "i-a pus bine în sac",
+    "nu greșește nimic"
    ],
    "Adidașii se aerisesc."
   ],
@@ -603,7 +603,7 @@
    "De ce ne spălăm pe față?",
    "e transpirată",
    [
-    "e uscată",
+    "e prea uscată",
     "ne e foame"
    ],
    "Transpirația se spală."
@@ -621,8 +621,8 @@
    "Ce înseamnă „a aerisi”?",
    "a lăsa la aer",
    [
-    "a uda",
-    "a ascunde"
+    "a uda cu apă",
+    "a ascunde bine"
    ],
    "Lăsăm aerul să-i usuce."
   ],
@@ -666,8 +666,8 @@
    "Ce e efortul?",
    "mișcare care ne obosește",
    [
-    "somnul",
-    "masa"
+    "somnul lung de după-amiază",
+    "masa de prânz cu supă"
    ],
    "Efortul ne face să transpirăm."
   ],
@@ -675,7 +675,7 @@
    "Ce facem după efort mare?",
    "ne odihnim puțin",
    [
-    "alergăm iar",
+    "alergăm iar repede",
     "ne culcăm ude"
    ],
    "Corpul are nevoie de odihnă."
@@ -738,7 +738,7 @@
    "Ce nu bem după sport?",
    "băuturi energizante",
    [
-    "apă",
+    "apă plată din sticlă",
     "lapte"
    ],
    "Copiii beau apă."
@@ -1013,8 +1013,8 @@
    "Ce lipsește? Beau apă, mă spăl, ...",
    "mă schimb",
    [
-    "alerg",
-    "dorm"
+    "alerg iar",
+    "dorm puțin"
    ],
    "Beau apă, mă spăl, mă schimb."
   ],
@@ -1040,8 +1040,8 @@
    "Care nu e igienă?",
    "să împrumut prosopul",
    [
-    "să mă spăl",
-    "să mă schimb"
+    "să mă spăl pe mâini",
+    "să mă schimb în haine curate"
    ],
    "Prosopul nu se împrumută."
   ],
@@ -1076,7 +1076,7 @@
    "Radu pune tricoul ud în dulap. Ce trebuia?",
    "să-l dea la spălat",
    [
-    "să-l împăturească",
+    "să-l împăturească frumos",
     "să-l ascundă"
    ],
    "Tricoul ud se spală."
@@ -1085,7 +1085,7 @@
    "Ana se șterge cu prosopul colegei. Ce trebuia?",
    "cu prosopul ei",
    [
-    "cu mâneca",
+    "cu mâneca bluzei",
     "cu perdeaua"
    ],
    "Fiecare cu prosopul lui."
@@ -1094,8 +1094,8 @@
    "Ce faci înainte de gustare după sport?",
    "mă spăl pe mâini",
    [
-    "alerg",
-    "mă culc"
+    "alerg prin curte",
+    "mă culc puțin"
    ],
    "Mâinile curate întâi."
   ],
@@ -1219,8 +1219,8 @@
    "Ce faci dacă te simți rău după efort?",
    "spun profesorului",
    [
-    "ascund",
-    "mai alerg"
+    "ascund ce simt",
+    "mai alerg puțin, repede"
    ],
    "Spunem imediat unui adult."
   ],
@@ -1256,7 +1256,7 @@
    "să nu ude restul",
    [
     "ca să se piardă",
-    "ca să miroasă"
+    "ca să miroasă frumos"
    ],
    "Separat nu udă caietele."
   ],
@@ -1273,8 +1273,8 @@
    "Ce greșește Ionuț? Lasă robinetul curgând.",
    "risipește apa",
    [
-    "se spală",
-    "nimic"
+    "se spală pe mâini",
+    "nu greșește nimic"
    ],
    "Închidem robinetul."
   ],
@@ -1300,8 +1300,8 @@
    "Ce urmează după ce ne ștergem?",
    "ne îmbrăcăm curat",
    [
-    "ne murdărim",
-    "ne udăm"
+    "ne murdărim iar",
+    "ne udăm din nou tot"
    ],
    "Apoi ne îmbrăcăm cu haine curate."
   ],
@@ -1309,8 +1309,8 @@
    "Ce faci cu prosopul ud acasă?",
    "îl întind la uscat",
    [
-    "îl las în sac",
-    "îl arunc"
+    "îl las ud în sac, strâns",
+    "îl arunc la gunoi"
    ],
    "Prosopul ud se usucă."
   ],
@@ -1327,7 +1327,7 @@
    "Care e mai bine după efort: apă caldă sau foarte rece?",
    "apă potrivită",
    [
-    "foarte rece",
+    "foarte rece, cu gheață",
     "fierbinte"
    ],
    "Apa potrivită nu ne face rău."
@@ -1346,7 +1346,7 @@
    "spunem profesorului",
    [
     "îi dau sticla mea",
-    "îl las"
+    "îl las să stea fără apă"
    ],
    "Profesorul găsește o soluție."
   ],

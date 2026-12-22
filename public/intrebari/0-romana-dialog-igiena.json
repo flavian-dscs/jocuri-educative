@@ -8,7 +8,7 @@
    "Cu ce ne spălăm pe mâini?",
    "cu apă și săpun",
    [
-    "cu suc",
+    "cu suc de portocale",
     "cu lapte"
    ],
    "Apa și săpunul curăță mâinile.",
@@ -218,7 +218,7 @@
    "Ce facem după ce mergem la toaletă?",
    "ne spălăm pe mâini",
    [
-    "mâncăm",
+    "mâncăm o prăjitură",
     "dormim"
    ],
    "După toaletă, ne spălăm pe mâini.",
@@ -258,7 +258,7 @@
    "Ce pune mama pe periuță?",
    "pastă de dinți",
    [
-    "gem",
+    "gem de căpșuni",
     "unt"
    ],
    "Pasta de dinți curăță.",
@@ -338,7 +338,7 @@
    "Ce gustare iei la școală?",
    "un sandviș și un măr",
    [
-    "doar bomboane",
+    "doar bomboane și suc",
     "doar suc"
    ],
    "Un sandviș și un fruct sunt sănătoase.",
@@ -482,7 +482,7 @@
    "Ce facem după ce ne jucăm cu cățelul?",
    "ne spălăm pe mâini",
    [
-    "mâncăm imediat",
+    "punem mâna în farfurie",
     "ne culcăm"
    ],
    "După ce atingem animale, ne spălăm.",
@@ -554,7 +554,7 @@
    "De ce ne spălăm pe mâini?",
    "Pentru că pe ele sunt microbi.",
    [
-    "Pentru că e seară.",
+    "Pentru că e seară și e târziu.",
     "Pentru că plouă."
    ],
    "Microbii de pe mâini ne pot îmbolnăvi.",
@@ -564,7 +564,7 @@
    "De ce ne spălăm pe dinți?",
    "Pentru că vrem dinți sănătoși.",
    [
-    "Pentru că e frig.",
+    "Pentru că afară e foarte frig.",
     "Pentru că e luni."
    ],
    "Dinții spălați rămân sănătoși.",
@@ -604,7 +604,7 @@
    "De ce ne tăiem unghiile?",
    "Pentru că sub ele se adună murdărie.",
    [
-    "Pentru că sunt colorate.",
+    "Pentru că vrem să fie colorate cu ojă.",
     "Pentru că ne plac."
    ],
    "Sub unghii se adună murdărie.",
@@ -624,7 +624,7 @@
    "De ce punem mâna la gură când strănutăm?",
    "Ca să nu împrăștiem microbi.",
    [
-    "Ca să ne încălzim.",
+    "Ca să ne încălzim nasul și gura.",
     "Ca să fim amuzanți."
    ],
    "Așa nu îmbolnăvim pe alții.",
@@ -634,7 +634,7 @@
    "Colegul întreabă: „De ce mănânci morcovi?” Ce răspunzi?",
    "Pentru că sunt sănătoși.",
    [
-    "Morcovi.",
+    "Morcovii sunt în farfurie.",
     "Nu vreau."
    ],
    "Răspundem cu motivul: pentru că...",
@@ -644,7 +644,7 @@
    "Mama întreabă: „De ce ai mâinile ude?” Ce răspunzi?",
    "Pentru că m-am spălat.",
    [
-    "Mâinile.",
+    "Mâinile mele sunt aici.",
     "Da."
    ],
    "Spunem motivul, cu pentru că.",
@@ -655,7 +655,7 @@
    "Pentru că e sănătos.",
    [
     "Măr.",
-    "Nu știu, pa!"
+    "Nu știu, mă duc la joacă!"
    ],
    "Spunem motivul: e sănătos.",
    "🍎"
@@ -684,7 +684,7 @@
    "Ce întrebare are răspunsul „Înainte de masă”?",
    "Când te speli pe mâini?",
    [
-    "Cu ce te speli?",
+    "Cu ce te speli pe mâini?",
     "Unde e săpunul?"
    ],
    "Înainte de masă spune când.",
@@ -694,7 +694,7 @@
    "Ce întrebare are răspunsul „În baie”?",
    "Unde te speli pe dinți?",
    [
-    "Când te speli?",
+    "Când te speli pe dinți?",
     "De ce te speli?"
    ],
    "În baie spune unde.",
@@ -704,7 +704,7 @@
    "Care e ordinea bună la spălatul mâinilor?",
    "apă, săpun, clătire, prosop",
    [
-    "prosop, săpun, apă",
+    "prosop, săpun, apă, clătire",
     "săpun, prosop, apă"
    ],
    "Întâi udăm, săpunim, clătim, apoi ne ștergem.",
@@ -724,7 +724,7 @@
    "Ce facem la sfârșit, după ce ne clătim mâinile?",
    "le ștergem cu prosopul",
    [
-    "le murdărim",
+    "le murdărim din nou cu pământ",
     "le săpunim"
    ],
    "La sfârșit ne ștergem.",
@@ -735,7 +735,7 @@
    "cât cântăm un cântecel",
    [
     "o clipă",
-    "o oră"
+    "o oră întreagă, până la cină"
    ],
    "Frecăm bine, cam cât un cântecel.",
    "🎵"
@@ -1048,7 +1048,7 @@
    "Cum strănutăm frumos?",
    "în cot sau în batistă",
    [
-    "spre colegi",
+    "spre colegii de lângă noi",
     "în farfurie"
    ],
    "Strănutăm în cot sau în batistă.",
@@ -1101,7 +1101,7 @@
    "Pentru că am mâini murdare.",
    [
     "Pentru că e seară.",
-    "Joacă."
+    "Pentru că vreau să mă joc iar."
    ],
    "Motivul: mâinile sunt murdare.",
    "🧼"
@@ -1111,7 +1111,7 @@
    "Pentru că mi-e sete.",
    [
     "Apă.",
-    "Pentru că e luni."
+    "Pentru că azi e ziua de luni."
    ],
    "Răspundem cu motivul.",
    "💧"
@@ -1140,7 +1140,7 @@
    "Care răspuns e bun la „De ce ne spălăm dinții seara?”",
    "Ca să nu rămână mâncare pe ei.",
    [
-    "Ca să dormim repede.",
+    "Ca să dormim repede și liniștit.",
     "Ca să fie întuneric."
    ],
    "Mâncarea rămasă strică dinții.",
@@ -1151,7 +1151,7 @@
    "De ce mănânci fructe?",
    [
     "Ce fructe ai?",
-    "Unde sunt fructele?"
+    "Unde sunt fructele din coș?"
    ],
    "Pentru că răspunde la De ce?",
    "🍎"
@@ -1230,7 +1230,7 @@
    "Ana are o singură periuță, iar sora ei a pierdut-o pe a ei. Ce e bine?",
    "sora primește alta nouă",
    [
-    "folosesc aceeași",
+    "folosesc aceeași periuță amândouă",
     "sora nu se mai spală"
    ],
    "Periuța e personală.",
@@ -1251,7 +1251,7 @@
    "supă, pâine și un măr",
    [
     "chipsuri și suc",
-    "bomboane și sirop"
+    "bomboane, sirop și o prăjitură"
    ],
    "Supa, pâinea și fructele sunt sănătoase.",
    "🍲"
@@ -1280,7 +1280,7 @@
    "Ce greșește Ioana? Strănută și dă apoi mâna cu colegii.",
    "nu s-a spălat pe mâini",
    [
-    "a strănutat",
+    "a strănutat în cotul lui",
     "a salutat"
    ],
    "După strănut, ne spălăm pe mâini.",
@@ -1291,7 +1291,7 @@
    "sticla e a altuia",
    [
     "a băut apă",
-    "i-a fost sete"
+    "i-a fost sete după alergare"
    ],
    "Fiecare bea din sticla lui.",
    "🧴"
@@ -1310,7 +1310,7 @@
    "Ce face bine Victor?",
    "se spală pe mâini înainte de masă",
    [
-    "mănâncă doar dulciuri",
+    "mănâncă doar dulciuri și chipsuri seara",
     "doarme nespălat"
    ],
    "Mâinile curate înainte de masă.",
@@ -1320,7 +1320,7 @@
    "Care obiect de igienă NU e personal?",
    "săpunul lichid din baie",
    [
-    "periuța de dinți",
+    "periuța de dinți a fiecăruia",
     "pieptenele"
    ],
    "Periuța și pieptenele sunt doar ale noastre.",
@@ -1390,7 +1390,7 @@
    "De ce ne spălăm pe mâini după ce atingem banii?",
    "Pentru că au trecut prin multe mâini.",
    [
-    "Pentru că sunt rotunzi.",
+    "Pentru că sunt rotunzi, mici și lucioși.",
     "Pentru că sunt noi."
    ],
    "Pe bani sunt microbi de la mulți oameni.",
@@ -1400,7 +1400,7 @@
    "De ce nu ne roadem unghiile?",
    "Pentru că sub ele sunt microbi.",
    [
-    "Pentru că sunt tari.",
+    "Pentru că sunt tari și nu au gust.",
     "Pentru că sunt mici."
    ],
    "Microbii de sub unghii ajung în gură.",
@@ -1410,7 +1410,7 @@
    "Care alimente au vitamine multe?",
    "fructele și legumele",
    [
-    "bomboanele",
+    "bomboanele și chipsurile",
     "chipsurile"
    ],
    "Fructele și legumele au vitamine.",
@@ -1431,7 +1431,7 @@
    "cină, spălat pe dinți, somn",
    [
     "somn, cină, baie",
-    "dinți, cină, joacă"
+    "dinți, cină, joacă pe tabletă"
    ],
    "După cină spălăm dinții, apoi dormim.",
    "🌙"
@@ -1510,7 +1510,7 @@
    "Colegul spune: „Nu-mi place să mă spăl.” Ce îi spui?",
    "Spălatul ne ferește de boli.",
    [
-    "Nici mie.",
+    "Nici eu nu mă mai spăl deloc.",
     "Nu-ți vorbesc."
    ],
    "Îi explicăm de ce e bine.",

@@ -18,7 +18,7 @@ export const PASI = [
   { cap: 1, c: 'B', poza: 'arata', t: 'Primul pas este Empatizează. Înseamnă să încerci să simți și să înțelegi ce simte celălalt. Observi, întrebi și asculți cu atenție.', s: { obiecte: pas('emp') } },
   { c: 'B', poza: 'arata', t: 'Copiii din clasa a treia au mers la cei mici și i-au întrebat: Ce vă place să faceți în pauză? Ce vă lipsește? Cei mici au spus că nu au jocuri și nu cunosc jocuri de curte.', s: { obiecte: [et('i1', '❓ Ce vă place în pauză?', 312, 90, '#bfdbfe', 24), et('i2', '❓ Ce vă lipsește?', 312, 170, '#bfdbfe', 24), et('r1', '💬 Nu avem jocuri. Nu știm jocuri de curte.', 312, 270, '#fecdd3', 22)] } },
   { c: 'B', q: { text: 'Ce faci la pasul Empatizează?', var: ['observ, întreb și ascult', 'construiesc repede ceva', 'aleg singur ce e mai bine pentru alții'], corect: 'observ, întreb și ascult', bine: 'Corect! Întâi înțelegem oamenii pe care vrem să-i ajutăm.', rau: 'La început nu construim nimic. Întâi observăm, întrebăm și ascultăm, ca să înțelegem ce simt ceilalți.' }, s: { obiecte: pas('emp') } },
-  { cap: 2, c: 'B', poza: 'arata', t: 'Al doilea pas este Imaginează. Acum căutăm cât mai multe idei. Nicio idee nu e râsă. Apoi o alegem pe cea mai potrivită.', s: { obiecte: pas('img') } },
+  { cap: 2, c: 'B', poza: 'arata', t: 'Al doilea pas este Imaginează. Acum căutăm cât mai multe idei. Nu râdem de nicio idee. Apoi o alegem pe cea mai potrivită.', s: { obiecte: pas('img') } },
   { c: 'B', poza: 'arata', t: 'Copiii au avut multe idei: desene de șotron pe asfalt, o cutie cu jocuri, un concurs de alergări, un colț de povești. Au ales cutia cu jocuri, pentru că o puteau face chiar ei.', s: { obiecte: [et('d1', '🟨 șotron pe asfalt', 170, 90, '#fde68a'), et('d2', '📦 cutia cu jocuri', 454, 90, '#bbf7d0', 26), et('d3', '🏃 concurs de alergări', 170, 220, '#fde68a'), et('d4', '📚 colț de povești', 454, 220, '#fde68a')] } },
   { c: 'C', poza: 'gandeste', t: 'De ce nu au ales toate ideile odată?' },
   { c: 'B', poza: 'arata', t: 'Pentru că timpul și materialele sunt puține. E mai bine să duci la capăt o idee bună decât să începi cinci și să nu termini niciuna.' },
@@ -50,6 +50,6 @@ export function exercitii() {
     e('Facem un plan și trecem la treabă la pasul...', 'Acționează', ['Empatizează', 'Imaginează']),
     e('Ne întrebăm ce am putea face mai bine la pasul...', 'Reflectează', ['Acționează', 'Empatizează']),
     e('Ce pas vine după Imaginează?', 'Acționează', ['Empatizează', 'Comunică']),
-    e('La pasul Imaginează, ideile colegilor...', 'le ascultăm pe toate', ['le râdem', 'le oprim']),
+    e('La pasul Imaginează, ideile colegilor...', 'le ascultăm pe toate', ['râdem de ele', 'le oprim']),
   ];
 }

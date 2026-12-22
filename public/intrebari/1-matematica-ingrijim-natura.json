@@ -1,0 +1,1666 @@
+{
+ "id": "1-matematica-ingrijim-natura",
+ "titlu": "Îngrijim natura: spațiul verde și refolosirea materialelor",
+ "clasa": 1,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Ce ne dau copacii?",
+   "aer curat și umbră",
+   [
+    "fum și gunoi",
+    "zgomot",
+    "praf"
+   ],
+   "Copacii ne dau aer curat și umbră.",
+   "🌳"
+  ],
+  [
+   "Ce e bine să facem în parc?",
+   "aruncăm gunoiul la coș",
+   [
+    "rupem florile",
+    "rupem crengile",
+    "călcăm pe straturi"
+   ],
+   "Un parc curat e bun pentru toți.",
+   "🗑️"
+  ],
+  [
+   "Unde aruncăm un ambalaj, în parc?",
+   "la coșul de gunoi",
+   [
+    "pe iarbă",
+    "în tufiș",
+    "pe alee"
+   ],
+   "Gunoiul merge doar la coș."
+  ],
+  [
+   "Cum se numesc parcurile, grădinile și pădurile?",
+   "spații verzi",
+   [
+    "spații gri",
+    "parcări",
+    "străzi"
+   ],
+   "Locurile cu copaci și iarbă sunt spații verzi."
+  ],
+  [
+   "Ce putem face pentru păsări iarna?",
+   "le punem semințe",
+   [
+    "le speriem",
+    "le stricăm cuibul",
+    "le alungăm"
+   ],
+   "Iarna păsările găsesc greu hrană.",
+   "🐦"
+  ],
+  [
+   "Ce înseamnă să refolosim?",
+   "folosim din nou",
+   [
+    "aruncăm imediat",
+    "stricăm lucrul",
+    "ardem lucrul"
+   ],
+   "Refolosim = folosim din nou."
+  ],
+  [
+   "Ce putem face dintr-un borcan gol?",
+   "un suport de creioane",
+   [
+    "îl aruncăm în parc",
+    "îl spargem",
+    "îl îngropăm"
+   ],
+   "Borcanul gol primește o nouă treabă.",
+   "🫙"
+  ],
+  [
+   "Ce putem face dintr-o sticlă tăiată?",
+   "un ghiveci",
+   [
+    "o minge",
+    "o pernă",
+    "o haină"
+   ],
+   "Sticla tăiată poate deveni ghiveci.",
+   "🪴"
+  ],
+  [
+   "Ce putem face dintr-o cutie?",
+   "o căsuță pentru păsări",
+   [
+    "un pește",
+    "o ploaie",
+    "o rochie"
+   ],
+   "Din cutie facem căsuță pentru păsări.",
+   "📦"
+  ],
+  [
+   "Cu ce mergem la cumpărături?",
+   "cu sacoșa de pânză",
+   [
+    "cu pungi noi, mereu",
+    "cu o cutie de gunoi",
+    "cu un borcan spart"
+   ],
+   "Sacoșa de pânză o folosim de multe ori.",
+   "👜"
+  ],
+  [
+   "La ce coș punem o sticlă de plastic?",
+   "galben",
+   [
+    "albastru",
+    "verde",
+    "roșu"
+   ],
+   "Plasticul și metalul merg la coșul galben.",
+   "🧴"
+  ],
+  [
+   "La ce coș punem un ziar vechi?",
+   "albastru",
+   [
+    "galben",
+    "verde",
+    "maro"
+   ],
+   "Hârtia merge la coșul albastru.",
+   "📰"
+  ],
+  [
+   "La ce coș punem un borcan de sticlă?",
+   "verde",
+   [
+    "albastru",
+    "galben",
+    "roșu"
+   ],
+   "Sticla merge la coșul verde.",
+   "🫙"
+  ],
+  [
+   "Ce se face din hârtia reciclată?",
+   "hârtie nouă",
+   [
+    "apă",
+    "pietre",
+    "sticlă"
+   ],
+   "Din hârtia veche se face hârtie nouă.",
+   "📄"
+  ],
+  [
+   "Rupem crengile copacilor din parc.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Copacii se ocrotesc, nu le rupem crengile."
+  ],
+  [
+   "Aruncăm gunoiul doar la coș.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa păstrăm natura curată."
+  ],
+  [
+   "Este bine să călcăm pe straturile de flori?",
+   "nu",
+   [
+    "da"
+   ],
+   "Pe straturi nu călcăm, ca să nu strivim florile."
+  ],
+  [
+   "Cine își face casă în copaci?",
+   "păsările și veverițele",
+   [
+    "peștii",
+    "vacile",
+    "caii"
+   ],
+   "Copacii sunt casă pentru multe viețuitoare.",
+   "🐿️"
+  ],
+  [
+   "Ce facem cu florile din parc?",
+   "le lăsăm să crească",
+   [
+    "le rupem",
+    "le călcăm",
+    "le smulgem"
+   ],
+   "Florile din parc sunt pentru toți."
+  ],
+  [
+   "Ce putem planta ca să ajutăm natura?",
+   "un copac",
+   [
+    "o sticlă",
+    "o pungă",
+    "o cutie de conserve"
+   ],
+   "Un copac nou dă aer curat.",
+   "🌱"
+  ],
+  [
+   "Ce facem cu florile din grădină când e secetă?",
+   "le udăm",
+   [
+    "le rupem",
+    "le călcăm",
+    "le acoperim cu gunoi"
+   ],
+   "Florile au nevoie de apă."
+  ],
+  [
+   "Ce culoare are coșul pentru hârtie?",
+   "albastru",
+   [
+    "galben",
+    "verde",
+    "negru"
+   ],
+   "Hârtia merge la coșul albastru."
+  ],
+  [
+   "Ce culoare are coșul pentru sticlă?",
+   "verde",
+   [
+    "albastru",
+    "galben",
+    "alb"
+   ],
+   "Sticla merge la coșul verde."
+  ],
+  [
+   "Ce culoare are coșul pentru plastic și metal?",
+   "galben",
+   [
+    "albastru",
+    "verde",
+    "mov"
+   ],
+   "Plasticul și metalul merg la coșul galben."
+  ],
+  [
+   "Ce înseamnă să reciclăm?",
+   "facem lucruri noi din materiale vechi",
+   [
+    "aruncăm totul în parc",
+    "ardem gunoiul",
+    "îngropăm sticlele"
+   ],
+   "Din materialele sortate se fac lucruri noi."
+  ],
+  [
+   "Ce întrebare ne punem înainte să aruncăm ceva?",
+   "Îl mai putem folosi?",
+   [
+    "Unde îl ascundem?",
+    "Cine l-a cumpărat?",
+    "Ce culoare are?"
+   ],
+   "Poate îl mai putem folosi."
+  ],
+  [
+   "O sticlă de plastic aruncată în natură dispare repede.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Rămâne acolo sute de ani."
+  ],
+  [
+   "Cât timp rămâne o sticlă de plastic aruncată în natură?",
+   "sute de ani",
+   [
+    "o zi",
+    "o oră",
+    "o săptămână"
+   ],
+   "Plasticul se strică foarte greu.",
+   "🧴"
+  ],
+  [
+   "Unde ar trebui să meargă o doză de suc goală?",
+   "la coșul galben",
+   [
+    "la coșul verde",
+    "pe iarbă",
+    "în lac"
+   ],
+   "Metalul merge la coșul galben."
+  ],
+  [
+   "Ce facem când vedem gunoi pe iarbă, în curtea școlii?",
+   "îl punem la coș",
+   [
+    "îl lăsăm acolo",
+    "îl împrăștiem",
+    "îl călcăm"
+   ],
+   "Păstrăm curat locul unde ne jucăm."
+  ],
+  [
+   "Cine ne învață lecția despre natură?",
+   "Labo",
+   [
+    "Noti",
+    "vecinul",
+    "poștașul"
+   ],
+   "Labo ne arată cum avem grijă de natură."
+  ],
+  [
+   "Ce dau copacii pe vreme caldă?",
+   "umbră",
+   [
+    "zăpadă",
+    "fum",
+    "gheață"
+   ],
+   "Sub copaci găsim umbră răcoroasă.",
+   "☀️"
+  ],
+  [
+   "Ce putem pune iarna în căsuța păsărilor?",
+   "semințe",
+   [
+    "pietre",
+    "gunoi",
+    "nisip"
+   ],
+   "Semințele hrănesc păsările iarna."
+  ],
+  [
+   "Ce e un spațiu verde?",
+   "un parc",
+   [
+    "o parcare",
+    "un drum asfaltat",
+    "un garaj"
+   ],
+   "Parcul are copaci, iarbă și flori.",
+   "🌳"
+  ],
+  [
+   "Pădurea este un spațiu verde.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pădurile, parcurile și grădinile sunt spații verzi."
+  ],
+  [
+   "Sacoșa de pânză o putem folosi de multe ori.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Așa folosim mai puține pungi."
+  ],
+  [
+   "Ce lucru vechi putem refolosi?",
+   "un borcan gol",
+   [
+    "o coajă de banană",
+    "o frunză uscată",
+    "un șervețel folosit"
+   ],
+   "Borcanul gol devine suport de creioane."
+  ],
+  [
+   "Ce materiale sortăm la coșuri?",
+   "hârtie, plastic, metal, sticlă",
+   [
+    "frunze și flori",
+    "apă",
+    "pietre"
+   ],
+   "Le sortăm ca să le putem recicla."
+  ],
+  [
+   "Unde e mai bine să ne jucăm?",
+   "într-un parc curat",
+   [
+    "într-un parc plin de gunoi",
+    "pe straturi de flori",
+    "printre cioburi"
+   ],
+   "Un parc curat e bun pentru toți."
+  ],
+  [
+   "Ce facem cu crengile copacilor?",
+   "le lăsăm întregi",
+   [
+    "le rupem",
+    "le ardem",
+    "le tăiem cu briceagul"
+   ],
+   "Copacii se ocrotesc."
+  ],
+  [
+   "Ce materiale merg la coșul galben?",
+   "plastic și metal",
+   [
+    "hârtie",
+    "sticlă",
+    "resturi de mâncare"
+   ],
+   "La galben punem plasticul și metalul."
+  ],
+  [
+   "Ce material merge la coșul albastru?",
+   "hârtia",
+   [
+    "sticla",
+    "plasticul",
+    "metalul"
+   ],
+   "La albastru punem hârtia și cartonul."
+  ],
+  [
+   "Ce material merge la coșul verde?",
+   "sticla",
+   [
+    "hârtia",
+    "plasticul",
+    "cartonul"
+   ],
+   "La verde punem sticla."
+  ],
+  [
+   "O cutie de carton goală merge la coșul ___ .",
+   "albastru",
+   [
+    "galben",
+    "verde",
+    "roșu"
+   ],
+   "Cartonul este hârtie groasă."
+  ],
+  [
+   "O pungă de plastic merge la coșul ___ .",
+   "galben",
+   [
+    "albastru",
+    "verde",
+    "mov"
+   ],
+   "Plasticul merge la galben."
+  ],
+  [
+   "Ce ajută natura?",
+   "să plantăm copaci",
+   [
+    "să rupem crengi",
+    "să aruncăm gunoi",
+    "să călcăm florile"
+   ],
+   "Copacii plantați dau aer curat."
+  ],
+  [
+   "Copacii ne dau aer curat.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Copacii fac aerul mai curat."
+  ],
+  [
+   "Cu ce mergem la magazin, ca să folosim mai puține pungi?",
+   "cu sacoșa de pânză",
+   [
+    "cu mâinile goale, și cerem 5 pungi",
+    "cu un sac de gunoi",
+    "cu o cutie spartă"
+   ],
+   "Sacoșa de pânză se folosește de multe ori."
+  ],
+  [
+   "Ce e mai bine: să aruncăm borcanul sau să-l refolosim?",
+   "să-l refolosim",
+   [
+    "să-l aruncăm în parc",
+    "să-l spargem",
+    "să-l îngropăm"
+   ],
+   "Borcanul poate deveni suport de creioane."
+  ],
+  [
+   "Ce face Labo cu o sticlă tăiată?",
+   "un ghiveci",
+   [
+    "o tobă",
+    "o pălărie",
+    "un fluier"
+   ],
+   "Sticla tăiată devine ghiveci."
+  ],
+  [
+   "Cui îi construim o căsuță din cutie?",
+   "păsărilor",
+   [
+    "peștilor",
+    "mașinilor",
+    "norilor"
+   ],
+   "Căsuța din cutie e pentru păsări.",
+   "🐦"
+  ],
+  [
+   "Ce animal își face casă în copac?",
+   "veverița",
+   [
+    "peștele",
+    "vaca",
+    "găina"
+   ],
+   "Veverițele trăiesc în copaci.",
+   "🐿️"
+  ],
+  [
+   "Ce stricăm dacă tăiem prea mulți copaci?",
+   "pădurea",
+   [
+    "marea",
+    "luna",
+    "norii"
+   ],
+   "Pădurea are nevoie de copaci."
+  ],
+  [
+   "Ce facem cu sticla de suc după ce o bem?",
+   "o punem la coșul pentru plastic",
+   [
+    "o aruncăm în iarbă",
+    "o lăsăm pe bancă",
+    "o aruncăm în lac"
+   ],
+   "Sticla de plastic merge la coșul galben."
+  ],
+  [
+   "Cum ajutăm un copac tânăr vara?",
+   "îl udăm",
+   [
+    "îi rupem crengile",
+    "îl scuturăm",
+    "îl călcăm"
+   ],
+   "Copacii tineri au nevoie de apă."
+  ]
+ ],
+ "normal": [
+  [
+   "Ce lipsește: Ocrotim spațiul verde, refolosim și ___ restul.",
+   "reciclăm",
+   [
+    "aruncăm în parc",
+    "ardem",
+    "ascundem"
+   ],
+   "Aceasta e regula lui Labo."
+  ],
+  [
+   "Ana are un borcan gol. Ce poate face cu el ca să-l refolosească?",
+   "un suport de creioane",
+   [
+    "îl aruncă la coșul albastru",
+    "îl sparge",
+    "îl lasă în parc"
+   ],
+   "Borcanul primește o nouă treabă."
+  ],
+  [
+   "Mihai a terminat sucul din doză. La ce coș o pune?",
+   "galben",
+   [
+    "verde",
+    "albastru",
+    "maro"
+   ],
+   "Metalul merge la coșul galben.",
+   "🥤"
+  ],
+  [
+   "Bunica a citit revista. La ce coș o punem?",
+   "albastru",
+   [
+    "galben",
+    "verde",
+    "roșu"
+   ],
+   "Revista e hârtie, merge la albastru.",
+   "📖"
+  ],
+  [
+   "Mama a golit un borcan de dulceață. Dacă nu-l refolosim, unde îl punem?",
+   "la coșul verde",
+   [
+    "la coșul albastru",
+    "la coșul galben",
+    "pe iarbă"
+   ],
+   "Sticla merge la coșul verde."
+  ],
+  [
+   "Care faptă ajută spațiul verde?",
+   "udăm florile din parc",
+   [
+    "călcăm pe straturi",
+    "rupem crengi",
+    "lăsăm gunoi pe iarbă"
+   ],
+   "Florile udate cresc frumos."
+  ],
+  [
+   "Care faptă strică spațiul verde?",
+   "ruperea florilor",
+   [
+    "plantarea unui copac",
+    "udatul florilor",
+    "strângerea gunoiului"
+   ],
+   "Florile rupte nu mai cresc."
+  ],
+  [
+   "Care obiect NU merge la coșul galben?",
+   "ziarul",
+   [
+    "sticla de plastic",
+    "doza de suc",
+    "punga de plastic"
+   ],
+   "Ziarul este hârtie, merge la albastru."
+  ],
+  [
+   "Care obiect NU merge la coșul albastru?",
+   "borcanul",
+   [
+    "ziarul",
+    "cutia de carton",
+    "caietul vechi"
+   ],
+   "Borcanul e din sticlă, merge la verde."
+  ],
+  [
+   "Care obiect NU merge la coșul verde?",
+   "punga de plastic",
+   [
+    "borcanul",
+    "sticla de suc din sticlă",
+    "sticluța de parfum"
+   ],
+   "Punga de plastic merge la galben."
+  ],
+  [
+   "De ce reciclăm hârtia?",
+   "ca să tăiem mai puțini copaci",
+   [
+    "ca să facem mai mult gunoi",
+    "ca să ardem hârtia",
+    "ca să umplem parcul"
+   ],
+   "Din hârtia veche se face hârtie nouă."
+  ],
+  [
+   "De ce e periculoasă o sticlă de plastic lăsată în natură?",
+   "rămâne acolo sute de ani",
+   [
+    "dispare imediat",
+    "hrănește copacii",
+    "face flori"
+   ],
+   "Plasticul se strică foarte greu."
+  ],
+  [
+   "De ce mergem la cumpărături cu sacoșa de pânză?",
+   "ca să folosim mai puține pungi",
+   [
+    "ca să cumpărăm mai mult",
+    "ca să rupem pungi",
+    "ca să aruncăm sacoșa"
+   ],
+   "Sacoșa se folosește de multe ori."
+  ],
+  [
+   "Ce nu se potrivește cu refolosirea?",
+   "arunci un borcan întreg în parc",
+   [
+    "faci un ghiveci din sticlă",
+    "faci căsuță din cutie",
+    "faci suport din borcan"
+   ],
+   "Refolosim = folosim din nou, nu aruncăm."
+  ],
+  [
+   "Ce se potrivește cu reciclarea?",
+   "sortăm hârtia la coșul albastru",
+   [
+    "rupem florile",
+    "aruncăm gunoiul pe jos",
+    "ardem frunzele"
+   ],
+   "Sortăm materialele, iar din ele se fac lucruri noi."
+  ],
+  [
+   "Ce poți face pentru păsări iarna, la fereastră?",
+   "pui o căsuță cu semințe",
+   [
+    "le alungi",
+    "bați în geam",
+    "le arunci pietre"
+   ],
+   "Iarna păsările au nevoie de hrană.",
+   "❄️"
+  ],
+  [
+   "Ioana vede o pungă pe iarbă, în parc. Ce e bine să facă?",
+   "o ia și o pune la coș",
+   [
+    "o lasă acolo",
+    "o împinge în tufiș",
+    "o calcă"
+   ],
+   "Păstrăm parcul curat."
+  ],
+  [
+   "Vlad vrea să culeagă flori din parc pentru mama. Ce e mai bine să facă?",
+   "să le lase în parc, să le vadă toți",
+   [
+    "să rupă toate florile",
+    "să calce straturile",
+    "să smulgă florile cu rădăcină"
+   ],
+   "Florile din parc sunt pentru toți."
+  ],
+  [
+   "Ce face Labo cu o sticlă de plastic, ca s-o refolosească?",
+   "o taie și face un ghiveci",
+   [
+    "o aruncă în lac",
+    "o lasă pe stradă",
+    "o arde"
+   ],
+   "Sticla tăiată devine ghiveci."
+  ],
+  [
+   "Ce ordine e corectă?",
+   "folosim, refolosim, apoi reciclăm",
+   [
+    "reciclăm, apoi folosim",
+    "aruncăm în parc, apoi reciclăm",
+    "ardem, apoi refolosim"
+   ],
+   "Întâi folosim, apoi refolosim, apoi sortăm ce nu mai putem folosi."
+  ],
+  [
+   "Care e diferența? Refolosim un borcan, dar reciclăm ___ .",
+   "un ziar rupt",
+   [
+    "o floare",
+    "un copac",
+    "o veveriță"
+   ],
+   "Ce nu mai putem folosi, reciclăm."
+  ],
+  [
+   "De ce sunt importante parcurile în oraș?",
+   "au copaci care dau aer curat",
+   [
+    "sunt pline de mașini",
+    "fac zgomot",
+    "au mult fum"
+   ],
+   "Spațiile verzi fac aerul mai curat."
+  ],
+  [
+   "Ce aduce un copac nou plantat, peste ani?",
+   "umbră și aer curat",
+   [
+    "fum și zgomot",
+    "gunoi",
+    "praf"
+   ],
+   "Copacii ne dau aer curat și umbră.",
+   "🌳"
+  ],
+  [
+   "Care dintre acestea e un spațiu verde?",
+   "grădina bunicii",
+   [
+    "parcarea mall-ului",
+    "drumul asfaltat",
+    "garajul"
+   ],
+   "Grădina are plante și flori."
+  ],
+  [
+   "Ce înseamnă „ocrotim natura”?",
+   "avem grijă de ea",
+   [
+    "o stricăm",
+    "o murdărim",
+    "o tăiem"
+   ],
+   "A ocroti înseamnă a avea grijă."
+  ],
+  [
+   "Pe o bancă din parc sunt coji de semințe. Ce facem?",
+   "le strângem și le punem la coș",
+   [
+    "le aruncăm pe iarbă",
+    "le lăsăm acolo",
+    "le suflăm pe alee"
+   ],
+   "Locul de joacă rămâne curat."
+  ],
+  [
+   "Care e cel mai bun lucru de făcut cu o cutie de pantofi goală?",
+   "o căsuță pentru păsări sau o cutie pentru jucării",
+   [
+    "o aruncăm în pădure",
+    "o ardem",
+    "o lăsăm în ploaie pe stradă"
+   ],
+   "O refolosim."
+  ],
+  [
+   "Câte culori de coșuri am învățat?",
+   "3",
+   [
+    "1",
+    "2",
+    "5"
+   ],
+   "Albastru, galben și verde."
+  ],
+  [
+   "Care pereche material–coș e corectă, pentru hârtie?",
+   "hârtie, albastru",
+   [
+    "sticlă, galben",
+    "plastic, verde",
+    "hârtie, verde"
+   ],
+   "Hârtia merge la albastru."
+  ],
+  [
+   "Care pereche material–coș e corectă, pentru plastic?",
+   "plastic, galben",
+   [
+    "plastic, albastru",
+    "sticlă, albastru",
+    "hârtie, galben"
+   ],
+   "Plasticul merge la galben."
+  ],
+  [
+   "Care pereche material–coș e corectă, pentru sticlă?",
+   "sticlă, verde",
+   [
+    "sticlă, galben",
+    "hârtie, verde",
+    "metal, verde"
+   ],
+   "Sticla merge la verde."
+  ],
+  [
+   "Toate gunoaiele merg la un singur coș.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sortăm: hârtie la albastru, plastic și metal la galben, sticlă la verde."
+  ],
+  [
+   "Ce face Andrei după ce a terminat caietul vechi, scris pe toate paginile?",
+   "îl pune la coșul albastru",
+   [
+    "îl aruncă în pădure",
+    "îl pune la coșul verde",
+    "îl lasă pe bancă în parc"
+   ],
+   "Hârtia se reciclează."
+  ],
+  [
+   "Ce poți face cu un tub de carton de la hârtia igienică?",
+   "îl refolosești la o jucărie",
+   [
+    "îl arunci în iarbă",
+    "îl arzi",
+    "îl arunci în lac"
+   ],
+   "Tubul poate fi refolosit."
+  ],
+  [
+   "De ce iarna hrănim păsările?",
+   "găsesc greu hrană",
+   [
+    "vor să înoate",
+    "le e cald",
+    "nu le place vara"
+   ],
+   "Iarna hrana e acoperită de zăpadă."
+  ],
+  [
+   "Unde e bine să ne plimbăm în parc?",
+   "pe alei",
+   [
+    "pe straturile de flori",
+    "printre răsaduri",
+    "peste flori"
+   ],
+   "Aleile sunt pentru oameni, straturile pentru flori."
+  ],
+  [
+   "Ce faptă are grijă de pădure?",
+   "ne luăm gunoiul cu noi acasă",
+   [
+    "lăsăm sticlele sub copaci",
+    "rupem puieții",
+    "facem zgomot mare"
+   ],
+   "Pădurea rămâne curată."
+  ],
+  [
+   "Ce lucru NU e o refolosire?",
+   "arunci sticla în iarbă",
+   [
+    "faci ghiveci din sticlă",
+    "faci suport din borcan",
+    "folosești sacoșa din nou"
+   ],
+   "Aruncatul în iarbă strică natura."
+  ],
+  [
+   "Ce lucru e o refolosire?",
+   "scrii pe partea curată a unei foi",
+   [
+    "rupi foaia",
+    "arunci foaia curată",
+    "arzi foaia"
+   ],
+   "Folosim foaia din nou."
+  ],
+  [
+   "Reciclăm hârtia, deci tăiem mai puțini copaci.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Din hârtie veche se face hârtie nouă."
+  ],
+  [
+   "Sticla de plastic se pune la coșul verde.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Plasticul merge la coșul galben."
+  ],
+  [
+   "Borcanul de sticlă se pune la coșul verde.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sticla merge la coșul verde."
+  ],
+  [
+   "Maria pleacă la piață cu bunica. Ce iau cu ele?",
+   "o sacoșă de pânză",
+   [
+    "zece pungi noi",
+    "un sac de gunoi",
+    "nimic, cer pungi mereu"
+   ],
+   "Sacoșa de pânză o folosim mereu."
+  ],
+  [
+   "Ce lucru vechi NU e bine să-l refolosim ca jucărie?",
+   "un borcan spart",
+   [
+    "o cutie de carton",
+    "un tub de carton",
+    "o sticlă de plastic curată"
+   ],
+   "Cioburile sunt periculoase."
+  ],
+  [
+   "Ce faci cu o sticlă de plastic, dacă nu o mai poți folosi deloc?",
+   "o pui la coșul galben",
+   [
+    "o arunci în pădure",
+    "o pui la coșul albastru",
+    "o lași pe stradă"
+   ],
+   "Ce nu mai putem folosi, reciclăm."
+  ],
+  [
+   "De ce e bine să avem căsuțe pentru păsări în parc?",
+   "păsările găsesc adăpost și hrană",
+   [
+    "păsările nu mai zboară",
+    "parcul devine gri",
+    "păsările pleacă"
+   ],
+   "Păsările au nevoie de adăpost."
+  ],
+  [
+   "Ce se poate face din sticla reciclată?",
+   "sticle noi",
+   [
+    "hârtie",
+    "lemn",
+    "pâine"
+   ],
+   "Din sticla veche se face sticlă nouă."
+  ],
+  [
+   "Ce se poate face din hârtia reciclată?",
+   "caiete noi",
+   [
+    "pâine",
+    "mere",
+    "sticlă"
+   ],
+   "Din hârtia veche se fac caiete noi."
+  ],
+  [
+   "Care copil are grijă de natură?",
+   "Sara, care udă florile",
+   [
+    "Tudor, care rupe crengi",
+    "Matei, care aruncă hârtii pe jos",
+    "Radu, care calcă straturile"
+   ],
+   "Udatul florilor ajută natura."
+  ],
+  [
+   "Care copil NU are grijă de natură?",
+   "Dan, care rupe florile din parc",
+   [
+    "Ana, care plantează un pom",
+    "Ilinca, care pune semințe păsărilor",
+    "Eva, care pune gunoiul la coș"
+   ],
+   "Florile din parc nu se rup."
+  ],
+  [
+   "Ce cuvânt lipsește: refolosim = folosim ___ .",
+   "din nou",
+   [
+    "niciodată",
+    "o singură dată",
+    "greșit"
+   ],
+   "Refolosim înseamnă folosim din nou."
+  ],
+  [
+   "Ce ne dau copacii, în afară de umbră?",
+   "aer curat",
+   [
+    "fum",
+    "gunoi",
+    "zgomot"
+   ],
+   "Copacii fac aerul mai curat."
+  ],
+  [
+   "Pentru cine sunt spațiile verzi?",
+   "pentru toți: oameni, plante și animale",
+   [
+    "doar pentru mașini",
+    "doar pentru un singur om",
+    "pentru nimeni"
+   ],
+   "Toți ne bucurăm de spațiile verzi."
+  ],
+  [
+   "Ce facem cu frunzele copacilor din parc?",
+   "le lăsăm pe ramuri",
+   [
+    "le smulgem toate",
+    "le ardem",
+    "le tăiem"
+   ],
+   "Frunzele sunt ale copacului."
+  ],
+  [
+   "Ce putem face din dopuri de plastic?",
+   "jucării sau colaje",
+   [
+    "supă",
+    "pâine",
+    "flori adevărate"
+   ],
+   "Și dopurile se pot refolosi."
+  ]
+ ],
+ "greu": [
+  [
+   "Ana a băut sucul dintr-o sticlă de plastic. Ce e cel mai bine întâi?",
+   "să se întrebe dacă o mai poate folosi",
+   [
+    "să o arunce în iarbă",
+    "să o ardă",
+    "să o arunce în lac"
+   ],
+   "Întâi refolosim, apoi reciclăm."
+  ],
+  [
+   "Ce lucru ar trebui pus la alt coș decât celelalte trei?",
+   "borcanul",
+   [
+    "ziarul",
+    "cutia de carton",
+    "revista"
+   ],
+   "Ziarul, cartonul și revista sunt hârtie, borcanul e sticlă."
+  ],
+  [
+   "Care lucru merge la alt coș decât sticla de plastic, doza și punga?",
+   "revista",
+   [
+    "doza de suc",
+    "punga de plastic",
+    "sticla de plastic"
+   ],
+   "Revista merge la albastru, restul la galben."
+  ],
+  [
+   "Care lucru nu merge la coșul verde, ca celelalte?",
+   "doza de suc",
+   [
+    "borcanul de murături",
+    "sticla de sirop",
+    "borcanul de miere"
+   ],
+   "Doza e metal, merge la galben; celelalte sunt sticlă."
+  ],
+  [
+   "Matei are: un ziar, o doză și un borcan. Câte coșuri diferite îi trebuie?",
+   "3",
+   [
+    "1",
+    "2",
+    "4"
+   ],
+   "Albastru, galben și verde."
+  ],
+  [
+   "Ioana are: o sticlă de plastic și o doză. Câte coșuri diferite îi trebuie?",
+   "1",
+   [
+    "2",
+    "3",
+    "4"
+   ],
+   "Plasticul și metalul merg amândouă la galben."
+  ],
+  [
+   "Ce lucru e o refolosire, nu o reciclare?",
+   "faci ghiveci dintr-o sticlă",
+   [
+    "duci sticla la coșul galben",
+    "duci ziarul la coșul albastru",
+    "duci borcanul la coșul verde"
+   ],
+   "Refolosim când îi dăm o nouă treabă noi."
+  ],
+  [
+   "Ce lucru e o reciclare, nu o refolosire?",
+   "ziarul vechi devine hârtie nouă la fabrică",
+   [
+    "borcanul devine suport de creioane",
+    "cutia devine căsuță",
+    "sticla devine ghiveci"
+   ],
+   "Reciclarea face materiale noi din cele vechi."
+  ],
+  [
+   "De ce sortăm gunoiul pe culori?",
+   "ca materialele să poată fi reciclate",
+   [
+    "ca să arate frumos",
+    "ca să facem mai mult gunoi",
+    "ca să nu-l ridice nimeni"
+   ],
+   "Din materialele sortate se fac lucruri noi."
+  ],
+  [
+   "De ce reciclarea hârtiei ajută pădurile?",
+   "se taie mai puțini copaci pentru hârtie nouă",
+   [
+    "copacii cresc din hârtie",
+    "hârtia udă copacii",
+    "copacii mănâncă hârtie"
+   ],
+   "Hârtia nouă din hârtie veche cruță copacii."
+  ],
+  [
+   "O familie merge mereu la cumpărături cu sacoșe de pânză. Ce câștigă natura?",
+   "mai puține pungi de plastic aruncate",
+   [
+    "mai mult gunoi",
+    "mai mulți copaci tăiați",
+    "mai mult fum"
+   ],
+   "Folosim mai puțin."
+  ],
+  [
+   "Care faptă ajută natura de două ori: refolosește și ajută păsările?",
+   "o cutie veche devine căsuță pentru păsări",
+   [
+    "rupi crengi pentru cuiburi",
+    "arunci cutia în parc",
+    "arzi cutia"
+   ],
+   "Refolosim cutia și ajutăm păsările."
+  ],
+  [
+   "Care faptă ajută și plantele, și refolosește un lucru?",
+   "o sticlă tăiată devine ghiveci pentru o floare",
+   [
+    "arunci sticla lângă flori",
+    "rupi floarea și o pui în sticlă",
+    "calci floarea"
+   ],
+   "Sticla primește o nouă treabă și floarea crește."
+  ],
+  [
+   "Dacă toți copiii ar călca pe straturile de flori, ce s-ar întâmpla?",
+   "florile s-ar strica",
+   [
+    "florile ar crește mai repede",
+    "parcul ar fi mai verde",
+    "nimic"
+   ],
+   "De aceea nu călcăm pe straturi."
+  ],
+  [
+   "Ce greșeală e aici: „Am pus borcanul la coșul albastru.”",
+   "borcanul merge la coșul verde",
+   [
+    "borcanul merge la galben",
+    "nu e nicio greșeală",
+    "borcanul se aruncă în parc"
+   ],
+   "Sticla merge la verde."
+  ],
+  [
+   "Ce greșeală e aici: „Am pus ziarul la coșul galben.”",
+   "ziarul merge la coșul albastru",
+   [
+    "ziarul merge la verde",
+    "nu e nicio greșeală",
+    "ziarul se aruncă pe stradă"
+   ],
+   "Hârtia merge la albastru."
+  ],
+  [
+   "Ce greșeală e aici: „Am pus punga de plastic la coșul verde.”",
+   "punga merge la coșul galben",
+   [
+    "punga merge la albastru",
+    "nu e nicio greșeală",
+    "punga se lasă în parc"
+   ],
+   "Plasticul merge la galben."
+  ],
+  [
+   "De ce o sticlă de plastic aruncată în pădure e o problemă mare?",
+   "stă acolo sute de ani",
+   [
+    "dispare peste noapte",
+    "hrănește animalele",
+    "devine copac"
+   ],
+   "Plasticul se strică foarte greu."
+  ],
+  [
+   "Ce e mai bine pentru natură?",
+   "să folosești de multe ori aceeași sacoșă",
+   [
+    "să iei o pungă nouă la fiecare cumpărătură",
+    "să arunci sacoșa după o zi",
+    "să arzi pungile"
+   ],
+   "Folosim mai puțin, aruncăm mai puțin."
+  ],
+  [
+   "Clasa a strâns 10 sticle de plastic și 5 doze. Câte obiecte merg la coșul galben?",
+   "15",
+   [
+    "10",
+    "5",
+    "0"
+   ],
+   "Plasticul și metalul merg la galben: 10 + 5 = 15."
+  ],
+  [
+   "Ilinca a strâns 6 ziare și 4 borcane. Câte obiecte merg la coșul albastru?",
+   "6",
+   [
+    "4",
+    "10",
+    "2"
+   ],
+   "Doar ziarele merg la albastru."
+  ],
+  [
+   "Radu a strâns 3 borcane, 2 sticle de plastic și 1 ziar. Câte obiecte merg la coșul verde?",
+   "3",
+   [
+    "2",
+    "1",
+    "6"
+   ],
+   "Doar borcanele sunt din sticlă."
+  ],
+  [
+   "Clasa plantează 4 copaci primăvara și 3 toamna. Câți copaci au plantat?",
+   "7",
+   [
+    "1",
+    "6",
+    "8"
+   ],
+   "4 + 3 = 7."
+  ],
+  [
+   "În căsuța păsărilor sunt 8 semințe. Păsările mănâncă 5. Câte rămân?",
+   "3",
+   [
+    "13",
+    "5",
+    "4"
+   ],
+   "8 − 5 = 3."
+  ],
+  [
+   "Ce întrebare ne punem înaintea oricărui gunoi?",
+   "Îl mai putem folosi?",
+   [
+    "Cât de departe îl putem arunca?",
+    "În ce tufiș îl ascundem?",
+    "Cine îl ridică în locul nostru?"
+   ],
+   "Așa refolosim mai mult."
+  ],
+  [
+   "Care e ordinea bună cu o sticlă de plastic?",
+   "o folosim, o refolosim ca ghiveci, apoi o punem la galben",
+   [
+    "o aruncăm în parc, apoi o căutăm",
+    "o punem la verde, apoi o refolosim",
+    "o ardem, apoi o reciclăm"
+   ],
+   "Folosim, refolosim, reciclăm."
+  ],
+  [
+   "De ce iarna e bine să punem semințe în căsuța păsărilor, nu pâine mucegăită?",
+   "semințele sunt hrană bună pentru păsări",
+   [
+    "pâinea mucegăită e mai sănătoasă",
+    "păsările nu mănâncă iarna",
+    "semințele le sperie"
+   ],
+   "Păsărilor le dăm hrană bună."
+  ],
+  [
+   "Un copil spune: „Florile din parc sunt ale mele, le pot rupe.” Ce îi răspunzi?",
+   "florile din parc sunt pentru toți",
+   [
+    "ai dreptate",
+    "rupe-le pe toate",
+    "rupe doar crengile"
+   ],
+   "Spațiul verde e al tuturor."
+  ],
+  [
+   "Ce ar fi greșit la un picnic în pădure?",
+   "să lăsăm gunoiul sub copac",
+   [
+    "să strângem gunoiul în sacoșă",
+    "să ducem gunoiul la coș",
+    "să lăsăm locul curat"
+   ],
+   "Ne luăm gunoiul cu noi."
+  ],
+  [
+   "Care dintre acestea NU se poate recicla la coșurile din lecție?",
+   "o coajă de măr",
+   [
+    "un ziar",
+    "o doză",
+    "un borcan"
+   ],
+   "Coaja de măr nu e hârtie, plastic, metal sau sticlă."
+  ],
+  [
+   "Pentru ce e bun un copac, în afară de aer curat și umbră?",
+   "e casă pentru păsări și veverițe",
+   [
+    "dă fum",
+    "dă gunoi",
+    "face zgomot"
+   ],
+   "Copacii adăpostesc viețuitoare."
+  ],
+  [
+   "O școală are coșuri: albastru, galben, verde. Elevii pun tot gunoiul în cel galben. Ce greșesc?",
+   "nu sortează pe materiale",
+   [
+    "nu greșesc nimic",
+    "folosesc prea multe coșuri",
+    "aruncă gunoiul în parc"
+   ],
+   "Fiecare material are coșul lui."
+  ],
+  [
+   "Ce va face fabrica din hârtia de la coșul albastru?",
+   "hârtie nouă",
+   [
+    "sticlă nouă",
+    "lemn nou",
+    "copaci noi"
+   ],
+   "Din hârtie veche se face hârtie nouă."
+  ],
+  [
+   "Ce pereche e greșită?",
+   "sticlă de plastic, verde",
+   [
+    "doză, galben",
+    "ziar, albastru",
+    "borcan, verde"
+   ],
+   "Plasticul merge la galben, nu la verde."
+  ],
+  [
+   "Care pereche material–coș e greșită?",
+   "cutie de carton, galben",
+   [
+    "cutie de carton, albastru",
+    "borcan, verde",
+    "doză, galben"
+   ],
+   "Cartonul merge la albastru."
+  ],
+  [
+   "Andrei a făcut un suport de creioane dintr-un borcan. Ce a făcut el?",
+   "a refolosit borcanul",
+   [
+    "a reciclat borcanul la fabrică",
+    "a aruncat borcanul",
+    "a spart borcanul"
+   ],
+   "I-a dat borcanului o nouă treabă."
+  ],
+  [
+   "De ce nu lăsăm un borcan de sticlă în pădure?",
+   "se poate sparge și răni animalele",
+   [
+    "ajută copacii să crească",
+    "e casă pentru veverițe",
+    "dispare singur"
+   ],
+   "Cioburile sunt periculoase."
+  ],
+  [
+   "Care e cea mai bună alegere pentru o foaie scrisă doar pe o parte?",
+   "scriem și pe cealaltă parte",
+   [
+    "o rupem",
+    "o aruncăm la verde",
+    "o aruncăm pe jos"
+   ],
+   "O folosim din nou."
+  ],
+  [
+   "Care lucru face aerul mai curat?",
+   "copacii din parc",
+   [
+    "gunoiul ars",
+    "fumul mașinilor",
+    "praful de pe stradă"
+   ],
+   "Copacii fac aerul curat."
+  ],
+  [
+   "Ce e adevărat despre spațiul verde?",
+   "ne odihnim și ne jucăm acolo",
+   [
+    "e un loc pentru gunoi",
+    "e mereu gri",
+    "nu are copaci"
+   ],
+   "Spațiile verzi sunt bune pentru toți."
+  ],
+  [
+   "Reciclarea și refolosirea înseamnă același lucru.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Refolosim noi un lucru; reciclăm materialul pentru lucruri noi."
+  ],
+  [
+   "Dacă refolosim mai mult, aruncăm mai puțin.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Lucrurile refolosite nu ajung la gunoi."
+  ],
+  [
+   "Ce faptă e la fel de bună ca plantarea unui copac?",
+   "să ocrotim un copac care există",
+   [
+    "să rupem crengile",
+    "să tăiem copacul",
+    "să aruncăm gunoi lângă el"
+   ],
+   "Ocrotim spațiul verde."
+  ],
+  [
+   "Ce material poate deveni din nou același material, după reciclare?",
+   "sticla devine sticlă nouă",
+   [
+    "sticla devine hârtie",
+    "hârtia devine sticlă",
+    "plasticul devine pâine"
+   ],
+   "Din sticlă veche se face sticlă nouă."
+  ],
+  [
+   "O doză goală e la coșul albastru. Unde ar trebui mutată?",
+   "la coșul galben",
+   [
+    "la coșul verde",
+    "rămâne acolo",
+    "în iarbă"
+   ],
+   "Metalul merge la galben."
+  ],
+  [
+   "Ce faptă nu se potrivește cu celelalte?",
+   "arunci gunoiul în lac",
+   [
+    "plantezi un pom",
+    "uzi florile",
+    "hrănești păsările iarna"
+   ],
+   "Celelalte ajută natura."
+  ],
+  [
+   "Care faptă e singura bună pentru natură?",
+   "plantezi un copac",
+   [
+    "rupi crengi",
+    "calci florile",
+    "arunci gunoiul pe jos"
+   ],
+   "Doar plantarea ajută natura."
+  ],
+  [
+   "De ce Labo spune „Îl mai putem folosi?”",
+   "ca să aruncăm mai puțin",
+   [
+    "ca să cumpărăm mai mult",
+    "ca să umplem coșurile",
+    "ca să stricăm lucrurile"
+   ],
+   "Refolosim înainte să aruncăm."
+  ],
+  [
+   "Ce coș nu primește nimic dintre: ziar, revistă, carton?",
+   "galben și verde",
+   [
+    "albastru",
+    "toate trei",
+    "niciunul"
+   ],
+   "Toate sunt hârtie, merg la albastru."
+  ],
+  [
+   "Un copil vrea să facă o jucărie dintr-un borcan spart. Ce îi spui?",
+   "cioburile sunt periculoase, alegem altceva",
+   [
+    "e o idee foarte bună",
+    "ia mai multe cioburi",
+    "pune cioburile în buzunar"
+   ],
+   "Nu folosim sticlă spartă."
+  ],
+  [
+   "Care e cel mai bun loc pentru gunoi, când nu găsești un coș în parc?",
+   "în sacoșa ta, până acasă",
+   [
+    "sub o bancă",
+    "în tufiș",
+    "pe alee"
+   ],
+   "Ne luăm gunoiul cu noi."
+  ],
+  [
+   "Cum ajută o căsuță pentru păsări făcută dintr-o cutie?",
+   "refolosește cutia și adăpostește păsările",
+   [
+    "strică parcul",
+    "sperie păsările",
+    "face gunoi"
+   ],
+   "O faptă cu două foloase."
+  ],
+  [
+   "Cu cât reciclăm mai mult, cu atât tăiem mai mulți copaci.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Reciclând hârtia, tăiem mai puțini copaci."
+  ],
+  [
+   "Pe lângă păsări, ce viețuitoare își face casă în copacii din parc?",
+   "veverița",
+   [
+    "peștele",
+    "delfinul",
+    "vaca"
+   ],
+   "Veverițele trăiesc în copaci."
+  ],
+  [
+   "Ce grupă de lucruri merge toată la coșul galben?",
+   "sticlă de plastic, doză, pungă",
+   [
+    "ziar, carton, revistă",
+    "borcan, sticlă de sirop",
+    "coajă, frunze"
+   ],
+   "Plastic și metal la galben."
+  ],
+  [
+   "Ce grupă de lucruri merge toată la coșul verde?",
+   "borcan, sticlă de sirop, sticluță",
+   [
+    "doză, pungă",
+    "ziar, caiet",
+    "carton, revistă"
+   ],
+   "Sticla merge la verde."
+  ]
+ ]
+}

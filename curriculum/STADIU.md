@@ -3,7 +3,7 @@
 > Fișier generat de `node scripts/curriculum.mjs`. Nu-l edita de mână: bifele vin din lecțiile animate
 > (câmpul `programa` din `LECTIE`), iar lista de lecții din `curriculum/programe/` și `curriculum/optionale/`.
 
-**1118 din 1308 lecții din programă au lecție animată publicată (85%).**
+**1181 din 1308 lecții din programă au lecție animată publicată (90%).**
 
 Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepublicată (fără voci sau neverificată) · `[ ]` de făcut · ⚠️ lecția animată acoperă doar parțial programa (vezi „Lecții animate de corectat”) · 🚀 are și varianta Completă (lecția pe larg).
 
@@ -32,13 +32,13 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 | Disciplina | CP | I | II | III | IV | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | Aventuri în lumea sunetelor | [14/14](#clasa-pregatitoare-aventuri-in-lumea-sunetelor) |  |  |  |  | 14/14 |
-| Comunicare relațională |  |  | [12/12](#clasa-a-ii-a-comunicare-relationala) | [11/11](#clasa-a-iii-a-comunicare-relationala) | [0/13](#clasa-a-iv-a-comunicare-relationala) | 23/36 |
+| Comunicare relațională |  |  | [12/12](#clasa-a-ii-a-comunicare-relationala) | [11/11](#clasa-a-iii-a-comunicare-relationala) | [13/13](#clasa-a-iv-a-comunicare-relationala) | 36/36 |
 | De-a arhitectura. Educație pentru arhitectură și mediu construit |  |  |  | [12/12](#clasele-iiiiv-de-a-arhitectura-educatie-pentru-arhitectura-si-mediu-construit) | ↔ | 12/12 |
-| Design Thinking – Eu fac schimbarea! |  |  |  | [10/11](#clasa-a-iii-a-design-thinking-eu-fac-schimbarea) | [0/12](#clasa-a-iv-a-design-thinking-eu-fac-schimbarea) | 10/23 |
-| Educație audiovizuală |  |  |  | [6/15](#clasele-iiiiv-educatie-audiovizuala) | ↔ | 6/15 |
+| Design Thinking – Eu fac schimbarea! |  |  |  | [11/11](#clasa-a-iii-a-design-thinking-eu-fac-schimbarea) | [12/12](#clasa-a-iv-a-design-thinking-eu-fac-schimbarea) | 23/23 |
+| Educație audiovizuală |  |  |  | [15/15](#clasele-iiiiv-educatie-audiovizuala) | ↔ | 15/15 |
 | Educație nutrițională | [14/14](#clasa-pregatitoare-educatie-nutritionala) | [14/14](#clasa-i-educatie-nutritionala) | [14/14](#clasa-a-ii-a-educatie-nutritionala) |  |  | 42/42 |
-| Educație pentru prevenirea riscului rutier |  | [10/10](#clasa-i-educatie-pentru-prevenirea-riscului-rutier) | [10/10](#clasa-a-ii-a-educatie-pentru-prevenirea-riscului-rutier) | [0/8](#clasa-a-iii-a-educatie-pentru-prevenirea-riscului-rutier) | [0/9](#clasa-a-iv-a-educatie-pentru-prevenirea-riscului-rutier) | 20/37 |
-| Educație pentru sănătate |  | [21/21](#clasele-iii-educatie-pentru-sanatate) | ↔ | [9/20](#clasele-iiiiv-educatie-pentru-sanatate) | ↔ | 30/41 |
+| Educație pentru prevenirea riscului rutier |  | [10/10](#clasa-i-educatie-pentru-prevenirea-riscului-rutier) | [10/10](#clasa-a-ii-a-educatie-pentru-prevenirea-riscului-rutier) | [8/8](#clasa-a-iii-a-educatie-pentru-prevenirea-riscului-rutier) | [9/9](#clasa-a-iv-a-educatie-pentru-prevenirea-riscului-rutier) | 37/37 |
+| Educație pentru sănătate |  | [21/21](#clasele-iii-educatie-pentru-sanatate) | ↔ | [20/20](#clasele-iiiiv-educatie-pentru-sanatate) | ↔ | 41/41 |
 | Educație prin minibaschet |  |  |  | [0/13](#clasa-a-iii-a-educatie-prin-minibaschet) | [0/14](#clasa-a-iv-a-educatie-prin-minibaschet) | 0/27 |
 | Minihandbal – mișcare, joc și fair-play |  |  |  | [0/13](#clasa-a-iii-a-minihandbal-miscare-joc-si-fair-play) | [0/13](#clasa-a-iv-a-minihandbal-miscare-joc-si-fair-play) | 0/26 |
 | Ora de fotbal | [0/12](#clasa-pregatitoare-ora-de-fotbal) | [0/12](#clasa-i-ora-de-fotbal) | [0/12](#clasa-a-ii-a-ora-de-fotbal) | [0/12](#clasa-a-iii-a-ora-de-fotbal) | [0/12](#clasa-a-iv-a-ora-de-fotbal) | 0/60 |
@@ -2368,7 +2368,7 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a III-a · Design Thinking – Eu fac schimbarea!
 
-10/11 gata · 1 oră/săptămână · [Anexa nr. 4 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
+11/11 gata · 1 oră/săptămână · [Anexa nr. 4 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
 
 **Metoda Design Thinking**
 
@@ -2394,11 +2394,11 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Cetățenie activă**
 
-- [ ] Rolul meu în clasă și în familie. Luăm decizii democratic <sub>`3-design-thinking-decizii-democratice`</sub>
+- [x] Rolul meu în clasă și în familie. Luăm decizii democratic <sub>`3-design-thinking-decizii-democratice`</sub> → 🎬 `opt3-design-decizii-democratice`
 
 ### Clasele III–IV · Educație audiovizuală
 
-6/15 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028](https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf)
+15/15 gata · 1 oră/săptămână · [Anexa nr. 2 la OMEC nr. 6073/16.11.2026 (Monitorul Oficial, Partea I, nr. 998 bis/04.12.2026), CDEOȘ; se aplică din anul școlar 2027–2028](https://cdn.edupedu.ro/wp-content/uploads/2026/12/Monitorul-Oficial-Partea-I-nr.-998Bis.pdf)
 
 **Imaginea în audiovizual**
 
@@ -2414,49 +2414,49 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Povestea/narațiunea**
 
-- [ ] Povestea unui film: personaje, acțiune, loc și timp, mesaj <sub>`3-educatie-audiovizuala-povestea-filmului`</sub>
+- [x] Povestea unui film: personaje, acțiune, loc și timp, mesaj <sub>`3-educatie-audiovizuala-povestea-filmului`</sub> → 🎬 `opt3-audiovizual-povestea-filmului`
 
 **Elemente ale construcției audiovizuale**
 
-- [ ] Povestim fără cuvinte: gesturi, decor, lumină și culoare <sub>`3-educatie-audiovizuala-povestim-prin-imagini`</sub>
-- [ ] Imaginea și sunetul împreună: schimbăm coloana sonoră <sub>`3-educatie-audiovizuala-imagine-si-sunet`</sub>
+- [x] Povestim fără cuvinte: gesturi, decor, lumină și culoare <sub>`3-educatie-audiovizuala-povestim-prin-imagini`</sub> → 🎬 `opt3-audiovizual-fara-cuvinte`
+- [x] Imaginea și sunetul împreună: schimbăm coloana sonoră <sub>`3-educatie-audiovizuala-imagine-si-sunet`</sub> → 🎬 `opt3-audiovizual-imagine-sunet`
 
 **Construcția audiovizuală artistică: persuasivă și informativă**
 
-- [ ] De la idee la film: scenariul și storyboard-ul <sub>`3-educatie-audiovizuala-scenariul`</sub>
-- [ ] Film inventat sau film despre realitate: ficțiune și documentar <sub>`3-educatie-audiovizuala-fictiune-documentar`</sub>
-- [ ] Reclame și clipuri: mesajul spus și mesajul ascuns <sub>`3-educatie-audiovizuala-reclame-mesaj-ascuns`</sub>
+- [x] De la idee la film: scenariul și storyboard-ul <sub>`3-educatie-audiovizuala-scenariul`</sub> → 🎬 `opt3-audiovizual-scenariul`
+- [x] Film inventat sau film despre realitate: ficțiune și documentar <sub>`3-educatie-audiovizuala-fictiune-documentar`</sub> → 🎬 `opt3-audiovizual-fictiune-documentar`
+- [x] Reclame și clipuri: mesajul spus și mesajul ascuns <sub>`3-educatie-audiovizuala-reclame-mesaj-ascuns`</sub> → 🎬 `opt3-audiovizual-reclame`
 
 **Rolul informării și dezinformării în lumea contemporană**
 
-- [ ] Adevărat sau fals? Imagini trucate și dezinformare <sub>`3-educatie-audiovizuala-dezinformarea`</sub>
-- [ ] Ecrane, rețele sociale și inteligența artificială <sub>`3-educatie-audiovizuala-noile-media-ia`</sub>
-- [ ] Ce simt când privesc: gestionarea emoțiilor în fața ecranului <sub>`3-educatie-audiovizuala-emotiile-spectatorului`</sub>
+- [x] Adevărat sau fals? Imagini trucate și dezinformare <sub>`3-educatie-audiovizuala-dezinformarea`</sub> → 🎬 `opt3-audiovizual-dezinformarea`
+- [x] Ecrane, rețele sociale și inteligența artificială <sub>`3-educatie-audiovizuala-noile-media-ia`</sub> → 🎬 `opt3-audiovizual-noile-media-ia`
+- [x] Ce simt când privesc: gestionarea emoțiilor în fața ecranului <sub>`3-educatie-audiovizuala-emotiile-spectatorului`</sub> → 🎬 `opt3-audiovizual-emotiile-spectatorului`
 
 ### Clasa a III-a · Educație pentru prevenirea riscului rutier
 
-0/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+8/8 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
 
 **Circulația cu mijloacele de transport în comun**
 
-- [ ] Mijloacele de transport în comun <sub>`3-prevenirea-riscului-rutier-mijloace-transport-comun`</sub>
-- [ ] Ce scrie pe ușile și în interiorul autobuzului <sub>`3-prevenirea-riscului-rutier-inscriptii-in-autobuz`</sub>
-- [ ] Pericole în autobuz, tramvai și metrou <sub>`3-prevenirea-riscului-rutier-riscuri-transport-comun`</sub>
+- [x] Mijloacele de transport în comun <sub>`3-prevenirea-riscului-rutier-mijloace-transport-comun`</sub> → 🎬 `opt3-rutier-transport-comun`
+- [x] Ce scrie pe ușile și în interiorul autobuzului <sub>`3-prevenirea-riscului-rutier-inscriptii-in-autobuz`</sub> → 🎬 `opt3-rutier-inscriptii-autobuz`
+- [x] Pericole în autobuz, tramvai și metrou <sub>`3-prevenirea-riscului-rutier-riscuri-transport-comun`</sub> → 🎬 `opt3-rutier-riscuri-transport-comun`
 
 **Reguli de circulație – norme de conduită în circulația cu mijloacele de transport în comun**
 
-- [ ] În stație și la urcare <sub>`3-prevenirea-riscului-rutier-statia-si-urcarea`</sub>
-- [ ] În timpul călătoriei și la coborâre <sub>`3-prevenirea-riscului-rutier-calatoria-si-coborarea`</sub>
-- [ ] Călătorul prevăzător: autobuzul aglomerat <sub>`3-prevenirea-riscului-rutier-autobuz-aglomerat`</sub>
+- [x] În stație și la urcare <sub>`3-prevenirea-riscului-rutier-statia-si-urcarea`</sub> → 🎬 `opt3-rutier-statia-si-urcarea`
+- [x] În timpul călătoriei și la coborâre <sub>`3-prevenirea-riscului-rutier-calatoria-si-coborarea`</sub> → 🎬 `opt3-rutier-calatoria-si-coborarea`
+- [x] Călătorul prevăzător: autobuzul aglomerat <sub>`3-prevenirea-riscului-rutier-autobuz-aglomerat`</sub> → 🎬 `opt3-rutier-autobuz-aglomerat`
 
 **Fapte și comportamente**
 
-- [ ] Respect și politețe între călători <sub>`3-prevenirea-riscului-rutier-politete-calatori`</sub>
-- [ ] Așa DA, așa NU în mijloacele de transport în comun <sub>`3-prevenirea-riscului-rutier-asa-da-asa-nu`</sub>
+- [x] Respect și politețe între călători <sub>`3-prevenirea-riscului-rutier-politete-calatori`</sub> → 🎬 `opt3-rutier-politete-calatori`
+- [x] Așa DA, așa NU în mijloacele de transport în comun <sub>`3-prevenirea-riscului-rutier-asa-da-asa-nu`</sub> → 🎬 `opt3-rutier-asa-da-asa-nu`
 
 ### Clasele III–IV · Educație pentru sănătate
 
-9/20 gata · 1 oră/săptămână · [OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele a III-a–a IV-a”](https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf)
+20/20 gata · 1 oră/săptămână · [OMEC nr. 4496/11.08.2004 (programe școlare revizuite pentru disciplina opțională „Educație pentru sănătate”, clasele I–a XII-a, variantă modulară) — modulul „Educație pentru sănătate, clasele a III-a–a IV-a”](https://cdn.edupedu.ro/wp-content/uploads/2019/01/Educatie-pentru-sanatate_clasele-I-a-XII-a.pdf)
 
 **Noțiuni elementare de anatomie și fiziologie**
 
@@ -2472,22 +2472,22 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 **Activitate și odihnă**
 
 - [x] Sportul ne ajută să creștem armonios; refacerea după efort <sub>`3-educatie-sanatate-sport-si-refacere`</sub> → 🎬 `opt3-sanatate-sport-si-refacere`
-- [ ] Efort fizic, efort intelectual și cum alungăm oboseala <sub>`3-educatie-sanatate-oboseala`</sub>
+- [x] Efort fizic, efort intelectual și cum alungăm oboseala <sub>`3-educatie-sanatate-oboseala`</sub> → 🎬 `opt3-sanatate-oboseala`
 
 **Sănătatea mediului**
 
-- [ ] Poluarea aerului: ce este, cine o produce și cum ne afectează <sub>`3-educatie-sanatate-poluarea-aerului`</sub>
-- [ ] Pentru o planetă sănătoasă: deșeurile pot deveni obiecte noi <sub>`3-educatie-sanatate-planeta-deseuri`</sub>
+- [x] Poluarea aerului: ce este, cine o produce și cum ne afectează <sub>`3-educatie-sanatate-poluarea-aerului`</sub> → 🎬 `opt3-sanatate-poluarea-aerului`
+- [x] Pentru o planetă sănătoasă: deșeurile pot deveni obiecte noi <sub>`3-educatie-sanatate-planeta-deseuri`</sub> → 🎬 `opt3-sanatate-planeta-deseuri`
 
 **Sănătate mintală**
 
-- [ ] Pot și vreau! Calitățile mele, recompense și satisfacție <sub>`3-educatie-sanatate-pot-si-vreau`</sub>
-- [ ] Poreclele și etichetele dor <sub>`3-educatie-sanatate-porecle`</sub>
-- [ ] Când mi-e teamă: de învățător, de părinți, de note <sub>`3-educatie-sanatate-teama`</sub>
+- [x] Pot și vreau! Calitățile mele, recompense și satisfacție <sub>`3-educatie-sanatate-pot-si-vreau`</sub> → 🎬 `opt3-sanatate-pot-si-vreau`
+- [x] Poreclele și etichetele dor <sub>`3-educatie-sanatate-porecle`</sub> → 🎬 `opt3-sanatate-porecle`
+- [x] Când mi-e teamă: de învățător, de părinți, de note <sub>`3-educatie-sanatate-teama`</sub> → 🎬 `opt3-sanatate-teama`
 
 **Sănătatea alimentației**
 
-- [ ] Alimente de origine vegetală și animală <sub>`3-educatie-sanatate-alimente-vegetale-animale`</sub>
+- [x] Alimente de origine vegetală și animală <sub>`3-educatie-sanatate-alimente-vegetale-animale`</sub> → 🎬 `opt3-sanatate-alimente-vegetale-animale`
 - [x] Nu doar un fel de mâncare: alimentația unilaterală și excesul de dulciuri <sub>`3-educatie-sanatate-alimentatie-unilaterala-dulciuri`</sub> → 🎬 `opt3-sanatate-alimentatie-dulciuri`
 
 **Sănătatea reproducerii și a familiei**
@@ -2497,13 +2497,13 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 **Consumul și abuzul de substanțe toxice**
 
-- [ ] Medicamentele: folosire și abuz <sub>`3-educatie-sanatate-medicamente`</sub>
-- [ ] Cum spun NU când sunt îndemnat să consum <sub>`3-educatie-sanatate-spun-nu`</sub>
+- [x] Medicamentele: folosire și abuz <sub>`3-educatie-sanatate-medicamente`</sub> → 🎬 `opt3-sanatate-medicamente`
+- [x] Cum spun NU când sunt îndemnat să consum <sub>`3-educatie-sanatate-spun-nu`</sub> → 🎬 `opt3-sanatate-spun-nu`
 
 **Accidente, violență, abuz, valori umanitare**
 
-- [ ] Jocul: între dinamism și agresivitate; cum răspund agresivității <sub>`3-educatie-sanatate-joc-si-agresivitate`</sub>
-- [ ] Abuzul adulților asupra copiilor: îl recunosc și cer ajutor <sub>`3-educatie-sanatate-abuzul-adultilor`</sub>
+- [x] Jocul: între dinamism și agresivitate; cum răspund agresivității <sub>`3-educatie-sanatate-joc-si-agresivitate`</sub> → 🎬 `opt3-sanatate-joc-agresivitate`
+- [x] Abuzul adulților asupra copiilor: îl recunosc și cer ajutor <sub>`3-educatie-sanatate-abuzul-adultilor`</sub> → 🎬 `opt3-sanatate-abuzul-adultilor`
 
 ### Clasa a III-a · Educație prin minibaschet
 
@@ -2649,91 +2649,91 @@ Legendă: `[x]` lecție animată publicată · 🟡 lecție scrisă, încă nepu
 
 ### Clasa a IV-a · Comunicare relațională
 
-0/13 gata · 1 oră/săptămână · [Anexa nr. 1 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
+13/13 gata · 1 oră/săptămână · [Anexa nr. 1 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
 
 **Comunicarea verbală și scrisă prin comunicare relațională**
 
-- [ ] Eu în dialog: scenarizarea conversației și poziționarea <sub>`4-comunicare-relationala-eul-in-dialog`</sub>
-- [ ] Cine e cine în dialog? Cum formulez o cerere <sub>`4-comunicare-relationala-rolurile-si-cererea`</sub>
-- [ ] Cererea scrisă: 9 pași spre succes <sub>`4-comunicare-relationala-cererea-scrisa`</sub>
+- [x] Eu în dialog: scenarizarea conversației și poziționarea <sub>`4-comunicare-relationala-eul-in-dialog`</sub> → 🎬 `opt4-comunicare-eul-in-dialog`
+- [x] Cine e cine în dialog? Cum formulez o cerere <sub>`4-comunicare-relationala-rolurile-si-cererea`</sub> → 🎬 `opt4-comunicare-rolurile-si-cererea`
+- [x] Cererea scrisă: 9 pași spre succes <sub>`4-comunicare-relationala-cererea-scrisa`</sub> → 🎬 `opt4-comunicare-cererea-scrisa`
 
 **Rolul meu și puterea mea în lume – Relațiile în societate**
 
-- [ ] Actor, receptor, observator. Cum mă adresez fiecăruia <sub>`4-comunicare-relationala-actor-receptor-observator`</sub>
-- [ ] Fereastra Johari: eu din patru perspective <sub>`4-comunicare-relationala-fereastra-johari`</sub>
-- [ ] Într-un conflict: când sunt implicat și când sunt observator <sub>`4-comunicare-relationala-conflictul`</sub>
+- [x] Actor, receptor, observator. Cum mă adresez fiecăruia <sub>`4-comunicare-relationala-actor-receptor-observator`</sub> → 🎬 `opt4-comunicare-actor-receptor-observator`
+- [x] Fereastra Johari: eu din patru perspective <sub>`4-comunicare-relationala-fereastra-johari`</sub> → 🎬 `opt4-comunicare-fereastra-johari`
+- [x] Într-un conflict: când sunt implicat și când sunt observator <sub>`4-comunicare-relationala-conflictul`</sub> → 🎬 `opt4-comunicare-conflictul`
 
 **Cum mă împrietenesc cu emoțiile mele și ale celor din jur**
 
-- [ ] Mă împrietenesc cu emoțiile mele <sub>`4-comunicare-relationala-gestionarea-emotiilor`</sub>
-- [ ] Simpatie, empatie, compasiune <sub>`4-comunicare-relationala-simpatie-empatie-compasiune`</sub>
+- [x] Mă împrietenesc cu emoțiile mele <sub>`4-comunicare-relationala-gestionarea-emotiilor`</sub> → 🎬 `opt4-comunicare-gestionarea-emotiilor`
+- [x] Simpatie, empatie, compasiune <sub>`4-comunicare-relationala-simpatie-empatie-compasiune`</sub> → 🎬 `opt4-comunicare-simpatie-empatie`
 
 **Echilibrul în dimensiunile relației**
 
-- [ ] Când ofer și când refuz? Voluntarul <sub>`4-comunicare-relationala-a-oferi-si-a-refuza`</sub>
-- [ ] Restitui comportamentele negative. Anturajul și comportamentele nocive <sub>`4-comunicare-relationala-anturajul`</sub>
-- [ ] Bullying-ul și atitudinea mea <sub>`4-comunicare-relationala-bullying`</sub>
+- [x] Când ofer și când refuz? Voluntarul <sub>`4-comunicare-relationala-a-oferi-si-a-refuza`</sub> → 🎬 `opt4-comunicare-a-oferi-si-a-refuza`
+- [x] Restitui comportamentele negative. Anturajul și comportamentele nocive <sub>`4-comunicare-relationala-anturajul`</sub> → 🎬 `opt4-comunicare-anturajul`
+- [x] Bullying-ul și atitudinea mea <sub>`4-comunicare-relationala-bullying`</sub> → 🎬 `opt4-comunicare-bullying`
 
 **Proiectul nostru**
 
-- [ ] Proiectul nostru: aliați, resurse, limite și prezentare <sub>`4-comunicare-relationala-proiectul-nostru`</sub>
-- [ ] Apoziție, opoziție și consens: regula 1+1=3 <sub>`4-comunicare-relationala-consensul-1-plus-1-egal-3`</sub>
+- [x] Proiectul nostru: aliați, resurse, limite și prezentare <sub>`4-comunicare-relationala-proiectul-nostru`</sub> → 🎬 `opt4-comunicare-proiectul-nostru`
+- [x] Apoziție, opoziție și consens: regula 1+1=3 <sub>`4-comunicare-relationala-consensul-1-plus-1-egal-3`</sub> → 🎬 `opt4-comunicare-consensul`
 
 ### Clasa a IV-a · Design Thinking – Eu fac schimbarea!
 
-0/12 gata · 1 oră/săptămână · [Anexa nr. 4 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
+12/12 gata · 1 oră/săptămână · [Anexa nr. 4 la OME nr. 4165/05.04.2024](https://cdn.edupedu.ro/wp-content/uploads/2024/04/ordinul-ministrului-Educatiei-nr.-4.165-din-5-aprilie-2024.pdf)
 
 **Metoda Design Thinking**
 
-- [ ] Competențe de care avem nevoie azi <sub>`4-design-thinking-competente-in-context-actual`</sub>
-- [ ] Cei 5 pași ai metodei Design Thinking <sub>`4-design-thinking-cei-5-pasi`</sub>
+- [x] Competențe de care avem nevoie azi <sub>`4-design-thinking-competente-in-context-actual`</sub> → 🎬 `opt4-design-competente-azi`
+- [x] Cei 5 pași ai metodei Design Thinking <sub>`4-design-thinking-cei-5-pasi`</sub> → 🎬 `opt4-design-cei-5-pasi`
 
 **Dezvoltare durabilă**
 
-- [ ] De ce contează Obiectivele de Dezvoltare Durabilă? <sub>`4-design-thinking-obiectivele-dezvoltarii-durabile`</sub>
-- [ ] Apa, aerul și ecosistemele: resurse de folosit responsabil <sub>`4-design-thinking-apa-aer-ecosisteme`</sub>
+- [x] De ce contează Obiectivele de Dezvoltare Durabilă? <sub>`4-design-thinking-obiectivele-dezvoltarii-durabile`</sub> → 🎬 `opt4-design-odd`
+- [x] Apa, aerul și ecosistemele: resurse de folosit responsabil <sub>`4-design-thinking-apa-aer-ecosisteme`</sub> → 🎬 `opt4-design-apa-aer-ecosisteme`
 
 **Inovare socială**
 
-- [ ] Empatizează: localitatea mea, nevoile și problemele ei <sub>`4-design-thinking-plimbarea-empatica`</sub>
-- [ ] Viziunea pentru o lume mai bună: Care ar fi situația ideală? <sub>`4-design-thinking-situatia-ideala`</sub>
-- [ ] Găsim cauzele: cei 5 „De ce?” și arborele problemei <sub>`4-design-thinking-cauzele-problemei`</sub>
-- [ ] Imaginează: brainstorming și alegerea soluției <sub>`4-design-thinking-imagineaza-solutii`</sub>
+- [x] Empatizează: localitatea mea, nevoile și problemele ei <sub>`4-design-thinking-plimbarea-empatica`</sub> → 🎬 `opt4-design-plimbarea-empatica`
+- [x] Viziunea pentru o lume mai bună: Care ar fi situația ideală? <sub>`4-design-thinking-situatia-ideala`</sub> → 🎬 `opt4-design-situatia-ideala`
+- [x] Găsim cauzele: cei 5 „De ce?” și arborele problemei <sub>`4-design-thinking-cauzele-problemei`</sub> → 🎬 `opt4-design-cauzele-problemei`
+- [x] Imaginează: brainstorming și alegerea soluției <sub>`4-design-thinking-imagineaza-solutii`</sub> → 🎬 `opt4-design-imagineaza-solutii`
 
 **Acțiune colectivă**
 
-- [ ] Acționează: proiectul de grup și distribuirea sarcinilor <sub>`4-design-thinking-planul-de-actiune`</sub>
-- [ ] Implementăm proiectul împreună cu comunitatea <sub>`4-design-thinking-implementarea-in-comunitate`</sub>
-- [ ] Reflectează și Comunică: prezentăm proiectul. Cum l-am putea extinde? <sub>`4-design-thinking-prezentarea-si-extinderea`</sub>
+- [x] Acționează: proiectul de grup și distribuirea sarcinilor <sub>`4-design-thinking-planul-de-actiune`</sub> → 🎬 `opt4-design-planul-de-actiune`
+- [x] Implementăm proiectul împreună cu comunitatea <sub>`4-design-thinking-implementarea-in-comunitate`</sub> → 🎬 `opt4-design-implementarea`
+- [x] Reflectează și Comunică: prezentăm proiectul. Cum l-am putea extinde? <sub>`4-design-thinking-prezentarea-si-extinderea`</sub> → 🎬 `opt4-design-prezentarea`
 
 **Cetățenie activă**
 
-- [ ] Rolul meu în comunitate: decizii democratice și participare activă <sub>`4-design-thinking-cetatenie-activa`</sub>
+- [x] Rolul meu în comunitate: decizii democratice și participare activă <sub>`4-design-thinking-cetatenie-activa`</sub> → 🎬 `opt4-design-cetatenie-activa`
 
 ### Clasa a IV-a · Educație pentru prevenirea riscului rutier
 
-0/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
+9/9 gata · 1 oră/săptămână · [Anexa nr. 2 la OMECS nr. 3542/27.03.2015 (programa școlară pentru disciplina opțională „Educație pentru prevenirea riscului rutier”, curriculum la decizia școlii pentru învățământul primar)](https://media.hotnews.ro/media_server1/document-2015-05-4-20072494-0-educatie-pentru-prevenirea-riscului-rutier-primar.pdf)
 
 **Circulația în condiții speciale (vizibilitate redusă, pe timp de noapte)**
 
-- [ ] Pe ceață, noaptea, pe vânt și ploaie: riscuri pe drum <sub>`4-prevenirea-riscului-rutier-conditii-speciale`</sub>
-- [ ] Să fim văzuți: accesorii reflectorizante pentru pieton și bicicletă <sub>`4-prevenirea-riscului-rutier-sa-fim-vazuti`</sub>
-- [ ] Drumul spre școală pe vreme rea: reguli <sub>`4-prevenirea-riscului-rutier-reguli-vreme-rea`</sub>
+- [x] Pe ceață, noaptea, pe vânt și ploaie: riscuri pe drum <sub>`4-prevenirea-riscului-rutier-conditii-speciale`</sub> → 🎬 `opt4-rutier-conditii-speciale`
+- [x] Să fim văzuți: accesorii reflectorizante pentru pieton și bicicletă <sub>`4-prevenirea-riscului-rutier-sa-fim-vazuti`</sub> → 🎬 `opt4-rutier-sa-fim-vazuti`
+- [x] Drumul spre școală pe vreme rea: reguli <sub>`4-prevenirea-riscului-rutier-reguli-vreme-rea`</sub> → 🎬 `opt4-rutier-reguli-vreme-rea`
 
 **Circulația în grup**
 
-- [ ] Mergem în grup: în coloană pe trotuar și la traversare <sub>`4-prevenirea-riscului-rutier-circulatia-in-grup`</sub>
-- [ ] Excursia clasei: riscuri și reguli de siguranță în grup <sub>`4-prevenirea-riscului-rutier-riscuri-in-grup`</sub>
+- [x] Mergem în grup: în coloană pe trotuar și la traversare <sub>`4-prevenirea-riscului-rutier-circulatia-in-grup`</sub> → 🎬 `opt4-rutier-circulatia-in-grup`
+- [x] Excursia clasei: riscuri și reguli de siguranță în grup <sub>`4-prevenirea-riscului-rutier-riscuri-in-grup`</sub> → 🎬 `opt4-rutier-riscuri-in-grup`
 
 **Accidentul – eveniment rutier posibil**
 
-- [ ] De ce se produc accidentele: urmările nerespectării regulilor <sub>`4-prevenirea-riscului-rutier-accidentul`</sub>
-- [ ] Ce fac dacă văd un accident <sub>`4-prevenirea-riscului-rutier-ce-fac-la-accident`</sub>
+- [x] De ce se produc accidentele: urmările nerespectării regulilor <sub>`4-prevenirea-riscului-rutier-accidentul`</sub> → 🎬 `opt4-rutier-accidentul`
+- [x] Ce fac dacă văd un accident <sub>`4-prevenirea-riscului-rutier-ce-fac-la-accident`</sub> → 🎬 `opt4-rutier-ce-fac-la-accident`
 
 **Fapte și comportamente**
 
-- [ ] Patrulele școlare de circulație: și eu pot contribui <sub>`4-prevenirea-riscului-rutier-patrulele-scolare`</sub>
-- [ ] Atitudine preventivă: participanți responsabili la trafic <sub>`4-prevenirea-riscului-rutier-atitudine-preventiva`</sub>
+- [x] Patrulele școlare de circulație: și eu pot contribui <sub>`4-prevenirea-riscului-rutier-patrulele-scolare`</sub> → 🎬 `opt4-rutier-patrulele-scolare`
+- [x] Atitudine preventivă: participanți responsabili la trafic <sub>`4-prevenirea-riscului-rutier-atitudine-preventiva`</sub> → 🎬 `opt4-rutier-atitudine-preventiva`
 
 ### Clasa a IV-a · Educație prin minibaschet
 
@@ -3018,10 +3018,19 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt3-arhitectura-scara`
 - `opt3-arhitectura-spatiul`
 - `opt3-arhitectura-unelte`
+- `opt3-audiovizual-dezinformarea`
+- `opt3-audiovizual-emotiile-spectatorului`
+- `opt3-audiovizual-fara-cuvinte`
+- `opt3-audiovizual-fictiune-documentar`
 - `opt3-audiovizual-fotografia`
+- `opt3-audiovizual-imagine-sunet`
 - `opt3-audiovizual-imaginea-in-miscare`
 - `opt3-audiovizual-imaginea`
 - `opt3-audiovizual-imagini-emotii`
+- `opt3-audiovizual-noile-media-ia`
+- `opt3-audiovizual-povestea-filmului`
+- `opt3-audiovizual-reclame`
+- `opt3-audiovizual-scenariul`
 - `opt3-audiovizual-sunete-emotii`
 - `opt3-audiovizual-sunetul`
 - `opt3-comunicare-a-cere-si-a-da`
@@ -3037,6 +3046,7 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt3-comunicare-rolul-meu-la-scoala`
 - `opt3-design-cei-5-pasi`
 - `opt3-design-competentele-cheie`
+- `opt3-design-decizii-democratice`
 - `opt3-design-dezvoltare-durabila`
 - `opt3-design-imagineaza-idei`
 - `opt3-design-nevoile-comunitatii`
@@ -3045,14 +3055,33 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt3-design-prezentare-reflectie`
 - `opt3-design-problema-oportunitate`
 - `opt3-design-reutilizare-creativa`
+- `opt3-rutier-asa-da-asa-nu`
+- `opt3-rutier-autobuz-aglomerat`
+- `opt3-rutier-calatoria-si-coborarea`
+- `opt3-rutier-inscriptii-autobuz`
+- `opt3-rutier-politete-calatori`
+- `opt3-rutier-riscuri-transport-comun`
+- `opt3-rutier-statia-si-urcarea`
+- `opt3-rutier-transport-comun`
+- `opt3-sanatate-abuzul-adultilor`
 - `opt3-sanatate-alimentatie-dulciuri`
+- `opt3-sanatate-alimente-vegetale-animale`
 - `opt3-sanatate-fete-si-baieti`
 - `opt3-sanatate-igiena-boli-transmisibile`
+- `opt3-sanatate-joc-agresivitate`
 - `opt3-sanatate-la-stomatolog`
+- `opt3-sanatate-medicamente`
+- `opt3-sanatate-oboseala`
 - `opt3-sanatate-organele-in-corp`
 - `opt3-sanatate-paraziti-boli-animale`
+- `opt3-sanatate-planeta-deseuri`
+- `opt3-sanatate-poluarea-aerului`
+- `opt3-sanatate-porecle`
+- `opt3-sanatate-pot-si-vreau`
 - `opt3-sanatate-pubertatea`
 - `opt3-sanatate-sport-si-refacere`
+- `opt3-sanatate-spun-nu`
+- `opt3-sanatate-teama`
 - `opt3-sanatate-vaccinarile`
 - `opt3-univers-astronaut`
 - `opt3-univers-eclipsele`
@@ -3067,3 +3096,37 @@ Lecții animate care nu au încă `programa` completat (sau sunt în afara progr
 - `opt3-univers-stele-galaxii`
 - `opt3-univers-sunetul-ecoul`
 - `opt3-univers-viata-in-spatiu`
+- `opt4-comunicare-a-oferi-si-a-refuza`
+- `opt4-comunicare-actor-receptor-observator`
+- `opt4-comunicare-anturajul`
+- `opt4-comunicare-bullying`
+- `opt4-comunicare-cererea-scrisa`
+- `opt4-comunicare-conflictul`
+- `opt4-comunicare-consensul`
+- `opt4-comunicare-eul-in-dialog`
+- `opt4-comunicare-fereastra-johari`
+- `opt4-comunicare-gestionarea-emotiilor`
+- `opt4-comunicare-proiectul-nostru`
+- `opt4-comunicare-rolurile-si-cererea`
+- `opt4-comunicare-simpatie-empatie`
+- `opt4-design-apa-aer-ecosisteme`
+- `opt4-design-cauzele-problemei`
+- `opt4-design-cei-5-pasi`
+- `opt4-design-cetatenie-activa`
+- `opt4-design-competente-azi`
+- `opt4-design-imagineaza-solutii`
+- `opt4-design-implementarea`
+- `opt4-design-odd`
+- `opt4-design-planul-de-actiune`
+- `opt4-design-plimbarea-empatica`
+- `opt4-design-prezentarea`
+- `opt4-design-situatia-ideala`
+- `opt4-rutier-accidentul`
+- `opt4-rutier-atitudine-preventiva`
+- `opt4-rutier-ce-fac-la-accident`
+- `opt4-rutier-circulatia-in-grup`
+- `opt4-rutier-conditii-speciale`
+- `opt4-rutier-patrulele-scolare`
+- `opt4-rutier-reguli-vreme-rea`
+- `opt4-rutier-riscuri-in-grup`
+- `opt4-rutier-sa-fim-vazuti`

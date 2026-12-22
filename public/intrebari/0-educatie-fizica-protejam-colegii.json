@@ -79,8 +79,8 @@
    "Un coleg a căzut și plânge. Ce faci?",
    "anunț profesorul",
    [
-    "continui jocul",
-    "râd"
+    "continui jocul repede",
+    "râd de el"
    ],
    "Profesorul știe cum să ajute."
   ],
@@ -159,8 +159,8 @@
    "Ce e salteaua?",
    "loc moale de căzut",
    [
-    "o masă",
-    "un perete"
+    "o masă de mâncat",
+    "un perete de cărămidă"
    ],
    "Salteaua ne apără.",
    "🟦"
@@ -267,7 +267,7 @@
    "cel care are grijă",
    [
     "cel care împinge",
-    "cel care râde"
+    "cel care râde de alții"
    ],
    "Un coleg bun are grijă."
   ],
@@ -284,8 +284,8 @@
    "Ce facem dacă vedem un pericol?",
    "spunem profesorului",
    [
-    "nimic",
-    "fugim"
+    "nimic, nu ne pasă",
+    "fugim și ne ascundem repede"
    ],
    "Anunțăm imediat."
   ],
@@ -372,8 +372,8 @@
    "Jocul e mai frumos când...",
    "nimeni nu se lovește",
    [
-    "cineva plânge",
-    "ne certăm"
+    "cineva plânge tare",
+    "ne certăm și ne împingem"
    ],
    "Jocul sigur e frumos."
   ],
@@ -518,7 +518,7 @@
    "De ce strângem mingile de pe jos?",
    "ca să nu calce cineva",
    [
-    "ca să le ascundem",
+    "ca să le ascundem bine",
     "ca să nu ne jucăm"
    ],
    "O minge pe jos poate face pe cineva să cadă."
@@ -528,7 +528,7 @@
    "nu punem piedică",
    [
     "nu ne încurajăm",
-    "nu ascultăm"
+    "nu ascultăm profesorul"
    ],
    "Piedica e periculoasă."
   ],
@@ -536,7 +536,7 @@
    "De ce nu-l ridicăm singuri pe colegul lovit?",
    "îi putem face rău",
    [
-    "e prea greu",
+    "e prea greu pentru noi",
     "nu ne place"
    ],
    "Doar adultul știe cum."
@@ -554,7 +554,7 @@
    "Ce faci dacă te-ai lovit ușor?",
    "spun profesorului",
    [
-    "ascund",
+    "ascund ce s-a întâmplat",
     "joc mai tare"
    ],
    "Spunem orice lovitură."
@@ -563,8 +563,8 @@
    "Ce greșește Mihai? Aleargă privind în spate.",
    "nu privește înainte",
    [
-    "aleargă",
-    "e atent"
+    "aleargă prea încet",
+    "e foarte atent la joc"
    ],
    "Privim înainte."
   ],
@@ -572,8 +572,8 @@
    "Ce greșește Ana? Lasă mingea pe jos.",
    "cineva poate cădea",
    [
-    "nimic",
-    "e ordonată"
+    "nu greșește nimic",
+    "e ordonată și atentă"
    ],
    "Strângem mingea."
   ],
@@ -581,8 +581,8 @@
    "Ce greșește Dan? Se urcă pe poarta de fotbal.",
    "e periculos",
    [
-    "se joacă",
-    "nimic"
+    "se joacă frumos",
+    "nu greșește nimic"
    ],
    "Nu ne cățărăm pe porți."
   ],
@@ -590,8 +590,8 @@
    "Ce greșește Ioana? Aleargă cu șiretul dezlegat.",
    "se poate împiedica",
    [
-    "aleargă frumos",
-    "nimic"
+    "aleargă foarte frumos",
+    "nu greșește nimic"
    ],
    "Legăm șiretul."
   ],
@@ -599,8 +599,8 @@
    "Ce greșește Radu? Îl trage pe coleg de tricou.",
    "îl poate trânti",
    [
-    "îl ajută",
-    "nimic"
+    "îl ajută să alerge",
+    "nu greșește nimic"
    ],
    "Nu tragem de haine."
   ],
@@ -608,8 +608,8 @@
    "Ordinea: colegul se lovește, ne oprim, ...",
    "anunțăm profesorul",
    [
-    "continuăm",
-    "plecăm"
+    "continuăm jocul repede",
+    "plecăm acasă"
    ],
    "Anunțăm imediat."
   ],
@@ -617,7 +617,7 @@
    "Ce faci după ce ai anunțat profesorul?",
    "stau lângă coleg",
    [
-    "mă joc",
+    "mă joc mai departe",
     "plec acasă"
    ],
    "Îl liniștim până vine ajutorul."
@@ -626,7 +626,7 @@
    "Ce faci înainte să sari pe saltea?",
    "verific că e liber",
    [
-    "împing colegul",
+    "împing colegul deoparte",
     "închid ochii"
    ],
    "Ne uităm că nu e nimeni."
@@ -644,7 +644,7 @@
    "De ce păstrăm distanța când alergăm?",
    "să nu ne ciocnim",
    [
-    "ca să pierdem",
+    "ca să pierdem jocul",
     "nu contează"
    ],
    "Ciocnirile doare."
@@ -662,7 +662,7 @@
    "Ce faci dacă nu știi cum se folosește un aparat?",
    "întreb profesorul",
    [
-    "încerc singur",
+    "încerc singur, repede",
     "sar de pe el"
    ],
    "Întrebăm întâi."
@@ -671,7 +671,7 @@
    "Ce e un aparat de sport?",
    "scara de gimnastică",
    [
-    "patul",
+    "patul din camera mea",
     "dulapul"
    ],
    "Scara, banca, saltelele sunt aparate."
@@ -680,7 +680,7 @@
    "Ce faci pe scara de gimnastică?",
    "urc doar cu voie",
    [
-    "urc în fugă",
+    "urc în fugă, repede",
     "sar de sus"
    ],
    "Doar cu profesorul."
@@ -690,7 +690,7 @@
    "să ascult regulile",
    [
     "să alerg orbește",
-    "să împing"
+    "să împing colegii tare"
    ],
    "Regulile ne țin în siguranță."
   ],
@@ -743,8 +743,8 @@
    "Ce faci când te simți foarte obosit?",
    "mă opresc și spun",
    [
-    "alerg mai tare",
-    "ascund"
+    "alerg și mai tare",
+    "ascund oboseala"
    ],
    "Spunem dacă nu mai putem."
   ],
@@ -752,8 +752,8 @@
    "Ce faci dacă îți curge sânge din nas?",
    "spun profesorului",
    [
-    "continui",
-    "ascund"
+    "continui să alerg",
+    "ascund nasul"
    ],
    "Spunem imediat."
   ],
@@ -761,8 +761,8 @@
    "Ce faci dacă te doare glezna?",
    "mă opresc și spun",
    [
-    "alerg",
-    "sar"
+    "alerg mai departe",
+    "sar pe ea"
    ],
    "Nu continuăm cu durere."
   ],
@@ -770,8 +770,8 @@
    "Ce faci dacă vezi un coleg pe un loc periculos?",
    "spun profesorului",
    [
-    "îl împing jos",
-    "râd"
+    "îl împing jos de acolo",
+    "râd de el"
    ],
    "Anunțăm adultul."
   ],
@@ -788,8 +788,8 @@
    "Ce faci cu ochelarii la sport?",
    "întreb profesorul",
    [
-    "îi arunc",
-    "îi dau colegului"
+    "îi arunc pe jos",
+    "îi dau unui coleg"
    ],
    "Profesorul ne spune ce e sigur."
   ],
@@ -797,8 +797,8 @@
    "Ce faci dacă sala e aglomerată?",
    "mă mișc atent",
    [
-    "alerg tare",
-    "împing"
+    "alerg foarte tare",
+    "împing colegii"
    ],
    "În spațiu mic suntem mai atenți."
   ],
@@ -833,8 +833,8 @@
    "Ce e un accident?",
    "o lovire neașteptată",
    [
-    "un joc",
-    "o pauză"
+    "un joc cu mingea",
+    "o pauză lungă de odihnă"
    ],
    "Accidentele le prevenim."
   ],
@@ -1015,7 +1015,7 @@
    "Ce lipsește? Nu împing, nu pun piedică, ...",
    "păstrez distanța",
    [
-    "trag de haine",
+    "trag colegii de haine",
     "strig la colegi"
    ],
    "Distanța e a treia regulă."
@@ -1078,7 +1078,7 @@
    "Pe jos e apă. Colegii aleargă. Ce faci?",
    "anunț profesorul",
    [
-    "alerg și eu",
+    "alerg și eu prin apă",
     "arunc mingea"
    ],
    "Podeaua udă e periculoasă."
@@ -1105,7 +1105,7 @@
    "Ce poate face o brățară la sport?",
    "lovește un coleg",
    [
-    "ne ajută",
+    "ne ajută să alergăm",
     "ne apără"
    ],
    "Scoatem bijuteriile."
@@ -1141,8 +1141,8 @@
    "Ana vrea să ajute colegul căzut ridicându-l. Ce e mai bine?",
    "să cheme profesorul",
    [
-    "să-l tragă",
-    "să-l lase"
+    "să-l tragă de mână",
+    "să-l lase acolo singur"
    ],
    "Adultul îl ridică."
   ],
@@ -1168,8 +1168,8 @@
    "Ce faci dacă un coleg nu respectă regulile de siguranță?",
    "îi spun frumos și anunț",
    [
-    "fac și eu",
-    "îl lovesc"
+    "fac și eu la fel",
+    "îl lovesc ca să se oprească"
    ],
    "Anunțăm adultul."
   ],
@@ -1213,7 +1213,7 @@
    "Care e cel mai bun loc să cazi?",
    "pe saltea",
    [
-    "pe podea",
+    "pe podeaua tare",
     "pe scări"
    ],
    "Salteaua e moale."
@@ -1222,8 +1222,8 @@
    "De ce avem saltele sub aparate?",
    "să cădem moale",
    [
-    "ca decor",
-    "să dormim"
+    "ca decor frumos",
+    "ca să dormim"
    ],
    "Saltelele ne protejează."
   ],
@@ -1240,8 +1240,8 @@
    "Ce faci dacă te simți amețit?",
    "mă opresc și spun",
    [
-    "alerg mai tare",
-    "sar"
+    "alerg și mai tare",
+    "sar pe loc"
    ],
    "Spunem imediat."
   ],
@@ -1258,8 +1258,8 @@
    "Ce faci dacă un coleg vrea să-ți pună piedică în glumă?",
    "îi spun că e periculos",
    [
-    "râd",
-    "îi pun și eu"
+    "râd împreună cu el",
+    "îi pun și eu piedică, tare"
    ],
    "Piedica nu e glumă."
   ],
@@ -1276,7 +1276,7 @@
    "De ce nu ne răzbunăm dacă am fost loviți?",
    "se pot lovi și alții",
    [
-    "e corect",
+    "e corect să ne răzbunăm",
     "ca să câștigăm"
    ],
    "Anunțăm, nu lovim înapoi."
@@ -1294,7 +1294,7 @@
    "Ce înseamnă „ne protejăm”?",
    "avem grijă",
    [
-    "ne lovim",
+    "ne lovim tare",
     "ne certăm"
    ],
    "Protejăm înseamnă grijă."
@@ -1312,7 +1312,7 @@
    "Ce faci dacă e prea întuneric în sală?",
    "spun profesorului",
    [
-    "alerg oricum",
+    "alerg oricum prin sală",
     "închid ochii"
    ],
    "Nu ne jucăm pe întuneric."
@@ -1330,7 +1330,7 @@
    "Ce faci dacă saltelele s-au mutat?",
    "spun profesorului",
    [
-    "sar oricum",
+    "sar oricum pe ele",
     "le arunc"
    ],
    "Profesorul le pune la loc."
