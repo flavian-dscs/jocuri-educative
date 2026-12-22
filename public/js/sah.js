@@ -824,7 +824,7 @@ function partideEcran(c, st, mesaj = null) {
     vorbitor('poni', 'pioni', mesaj || `Hai să jucăm o partidă adevărată, ${c.first_name}! Alege cu ce piese joci și cât de tare să joc eu. Când mă învingi, se deschide nivelul următor.`),
     veche ? h('div', { class: 'sah-continua' }, h('span', {}, `Ai o partidă neterminată ${veche.cu === 'familie' ? 'cu familia' : `cu Poni (nivelul ${veche.nivel})`}.`),
       h('button', { class: 'f-btn verde mic', onclick: () => porneste(veche) }, '▶️ Continuă')) : null,
-    h('h2', { class: 'sah-titlu' }, '🤖 Cu Poni'),
+    h('h2', { class: 'sah-titlu' }, imgMascota('poni', 34, 'sah-poni-mic'), ' Cu Poni'),
     culori,
     h('div', { class: 'sah-pioni-niveluri' }, ...P.pioni.map(nivel)),
     h('p', { class: 'sah-zilei-nota mic' }, `Bănuți pentru primele ${P.pe_zi} victorii din fiecare zi · azi: ${P.platite_azi} din ${P.pe_zi}`),
@@ -869,7 +869,7 @@ function partidaEcran(c, st, { cu, nivel = 1, culoare = 'w', mutari: reluate = [
   const tura = h('div', { class: 'sah-tura' });
   const jos = h('div', { class: 'sah-actiuni' });
   const iesi = () => (ceas.opreste(), sahEcran(c, U));
-  U.pagina(bara(cuPioni ? `🤖 ${N.titlu}` : '👨‍👩‍👧 Partidă în familie', iesi, ceas.pill), pioni, tura, tavaSus, h('div', { class: 'sah-loc' }, tabla.el), tavaJos, jos);
+  U.pagina(bara(cuPioni ? h('span', { class: 'sah-cu-poni' }, imgMascota('poni', 28, 'sah-poni-mic'), N.titlu) : '👨‍👩‍👧 Partidă în familie', iesi, ceas.pill), pioni, tura, tavaSus, h('div', { class: 'sah-loc' }, tabla.el), tavaJos, jos);
 
   const ultima = () => {
     if (!mutari.length) return null;
@@ -888,7 +888,7 @@ function partidaEcran(c, st, { cu, nivel = 1, culoare = 'w', mutari: reluate = [
     arata(tavaJos, jos_ === 'w' ? l.w : l.b); // ce am luat eu (cel de jos)
     arata(tavaSus, jos_ === 'w' ? l.b : l.w);
     const c_ = cineMuta();
-    tura.textContent = gata ? '' : cuPioni ? (c_ === eu ? '👉 Rândul tău' : '🤖 Poni se gândește…') : c_ === 'w' ? '⚪ Mută albul' : '⚫ Mută negrul';
+    tura.replaceChildren(gata ? '' : cuPioni ? (c_ === eu ? '👉 Rândul tău' : h('span', { class: 'sah-cu-poni' }, imgMascota('poni', 24, 'sah-poni-mic'), 'Poni se gândește…')) : c_ === 'w' ? '⚪ Mută albul' : '⚫ Mută negrul');
     tura.className = `sah-tura${c_ === 'b' ? ' negru' : ''}`;
     butoane();
   }

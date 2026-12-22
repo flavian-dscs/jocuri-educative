@@ -299,7 +299,8 @@ export class Traseu {
     this.ceas.textContent = `⏱️ ${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}   🚩 ${this.trecute}/${this.o.puncte}`;
   }
   mesaj(t) {
-    this.mesajEl.textContent = t;
+    if (typeof t === 'string') this.mesajEl.textContent = t;
+    else this.mesajEl.replaceChildren(t); // un mesaj cu poza lui Kooli
     this.mesajEl.classList.add('vizibil');
     clearTimeout(this.tMesaj);
     this.tMesaj = setTimeout(() => this.mesajEl.classList.remove('vizibil'), 1800);
