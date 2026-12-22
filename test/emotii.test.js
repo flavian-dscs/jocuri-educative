@@ -26,7 +26,9 @@ test('emotii.json: doar personaje și stări cunoscute, cu fișierele lor', () =
 });
 
 test('lecțiile folosesc doar stări care există', () => {
-  const src = fs.readFileSync(path.join(__dirname, '..', 'public/js/emotii.js'), 'utf8');
+  // DIN_POZA și emotieDin stau în emotii-replici.mjs (fără DOM, ca să se poată testa)
+  const src = fs.readFileSync(path.join(__dirname, '..', 'public/js/emotii-replici.mjs'), 'utf8');
   const dinPoza = src.match(/DIN_POZA = \{([^}]+)\}/)[1];
   for (const [, s] of dinPoza.matchAll(/:\s*'([a-z]+)'/g)) assert.ok(STARI.includes(s), s);
+  for (const [, s] of src.matchAll(/return '([a-z]+)'/g)) assert.ok(STARI.includes(s), s);
 });

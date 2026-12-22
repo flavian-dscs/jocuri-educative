@@ -17,7 +17,7 @@ import * as TimpOffline from './timp-offline.mjs';
 import { rostire, pronunta, textAfisat, variantaRostita, randRostit, grupeCate5 } from './lectii-animate/comun.mjs';
 import { LISTA, COMPLETE, INTEGRALE } from './lectii-animate/index.mjs';
 import { NUME_MASCOTA, srcMascota } from './mascote.js';
-import { puneEmotie, DIN_POZA, preincarca, areEmotie, srcEmotie, colegul, incarcaEmotii, kooliDupaVoce } from './emotii.js';
+import { puneEmotie, emotieDin, preincarca, areEmotie, srcEmotie, colegul, incarcaEmotii, kooliDupaVoce } from './emotii.js';
 import { numeMaterie } from './materii-nume.js';
 import { fundalMaterie, FUNDAL_PAJISTE } from './fundaluri-lectii.js';
 import { tastaturaNumere, raspunsNumeric, normalizeaza } from './tastatura-numere.js';
@@ -606,7 +606,7 @@ export async function porneste() {
     PERS[cine].classList.remove('arata', 'saluta', 'gandeste', 'bucuros');
     void PERS[cine].offsetWidth;
     if (poza) PERS[cine].classList.add(poza);
-    emotie(cine, DIN_POZA[poza] || null);
+    emotie(cine, emotieDin(poza, sablon)); // din poză sau, la „arata”, din replică (bucurie, întrebare)
     await spune(rostire(sablon, genRostire(cine)), cine, () => PERS[cine].classList.add('vorbeste'), copil.gen);
     PERS[cine].classList.remove('vorbeste');
     if (tok === rulare) await somn(450);
