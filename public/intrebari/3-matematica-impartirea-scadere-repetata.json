@@ -1,0 +1,1838 @@
+{
+ "id": "3-matematica-impartirea-scadere-repetata",
+ "titlu": "Împărțirea: scădere repetată și operația inversă înmulțirii",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "6 − 3 − 3 = 0. Deci 6 : 3 = ?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Am scăzut 3 de 2 ori, deci 6 : 3 = 2.",
+   "➖"
+  ],
+  [
+   "Împărțirea poate fi privită ca o … repetată.",
+   "scădere",
+   [
+    "adunare",
+    "înmulțire",
+    "numărare"
+   ],
+   "Scădem același număr până ajungem la 0.",
+   "➖"
+  ],
+  [
+   "Ce operație scriem pentru 15 − 3 − 3 − 3 − 3 − 3 = 0?",
+   "15 : 3 = 5",
+   [
+    "15 − 3 = 12",
+    "15 × 3 = 45",
+    "15 : 5 = 5"
+   ],
+   "Am scăzut 3 de 5 ori: 15 : 3 = 5.",
+   "✍️"
+  ],
+  [
+   "20 de nuci se împart în mod egal la 5 copii. Câte primește fiecare copil?",
+   "4",
+   [
+    "15",
+    "5",
+    "25"
+   ],
+   "20 : 5 = 4.",
+   "🌰"
+  ],
+  [
+   "8 : 2 = 4. Proba: 4 × 2 = ?",
+   "8",
+   [
+    "10",
+    "6",
+    "12"
+   ],
+   "Câtul ori împărțitorul dă deîmpărțitul: 8.",
+   "✔️"
+  ],
+  [
+   "Adevărat sau fals? Din 10 putem scădea 5 de trei ori până la 0.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "10 − 5 − 5 = 0: doar de 2 ori.",
+   "➖"
+  ],
+  [
+   "6 mere se împart în mod egal la 3 copii. Câte primește fiecare copil?",
+   "2",
+   [
+    "3",
+    "9",
+    "1"
+   ],
+   "6 : 3 = 2.",
+   "🍎"
+  ],
+  [
+   "Pe axa numerelor pornim de la 8 și sărim înapoi câte 4. Câte sărituri facem până la 0?",
+   "2",
+   [
+    "3",
+    "4",
+    "1"
+   ],
+   "8 − 4 − 4 = 0: 2 sărituri.",
+   "🐸"
+  ],
+  [
+   "De câte ori putem scădea 3 din 12, până ajungem la 0?",
+   "4",
+   [
+    "5",
+    "3",
+    "9"
+   ],
+   "12 − 3 − 3 − 3 − 3 = 0: de 4 ori.",
+   "🔁"
+  ],
+  [
+   "6 − 2 − 2 − 2 = 0. Deci 6 : 2 = ?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Am scăzut 2 de 3 ori, deci 6 : 2 = 3.",
+   "➖"
+  ],
+  [
+   "Adevărat sau fals? 12 : 3 = 4, pentru că 4 × 3 = 12.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Proba: 4 × 3 = 12, deci este corect.",
+   "✔️"
+  ],
+  [
+   "20 − 5 − 5 − 5 − 5 = 0. Deci 20 : 5 = ?",
+   "4",
+   [
+    "5",
+    "3",
+    "15"
+   ],
+   "Am scăzut 5 de 4 ori, deci 20 : 5 = 4.",
+   "➖"
+  ],
+  [
+   "Pe axa numerelor pornim de la 12 și sărim înapoi câte 4. Câte sărituri facem până la 0?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "12 − 4 − 4 − 4 = 0: 3 sărituri.",
+   "🐸"
+  ],
+  [
+   "În 20 : 4 = 5, numărul 5 se numește…",
+   "cât",
+   [
+    "deîmpărțit",
+    "împărțitor",
+    "produs"
+   ],
+   "Rezultatul împărțirii se numește cât.",
+   "🏷️"
+  ],
+  [
+   "În 20 : 4 = 5, numărul 20 se numește…",
+   "deîmpărțit",
+   [
+    "împărțitor",
+    "cât",
+    "factor"
+   ],
+   "Numărul pe care îl împărțim este deîmpărțitul.",
+   "🏷️"
+  ],
+  [
+   "Ce înmulțire se potrivește cu 18 : 3 = 6?",
+   "6 × 3 = 18",
+   [
+    "6 + 3 = 9",
+    "18 × 3 = 54",
+    "3 × 3 = 9"
+   ],
+   "Câtul ori împărțitorul dă deîmpărțitul.",
+   "🔄"
+  ],
+  [
+   "Pe axa numerelor pornim de la 15 și sărim înapoi câte 3. Câte sărituri facem până la 0?",
+   "5",
+   [
+    "6",
+    "3",
+    "4"
+   ],
+   "15 − 3 − 3 − 3 − 3 − 3 = 0: 5 sărituri.",
+   "🐸"
+  ],
+  [
+   "De câte ori putem scădea 2 din 10, până ajungem la 0?",
+   "5",
+   [
+    "6",
+    "4",
+    "2"
+   ],
+   "10 − 2 − 2 − 2 − 2 − 2 = 0: de 5 ori.",
+   "🔁"
+  ],
+  [
+   "În 20 : 4 = 5, numărul 4 se numește…",
+   "împărțitor",
+   [
+    "deîmpărțit",
+    "cât",
+    "termen"
+   ],
+   "Numărul la care împărțim este împărțitorul.",
+   "🏷️"
+  ],
+  [
+   "Știm că 5 × 5 = 25. Atunci 25 : 5 = ?",
+   "5",
+   [
+    "6",
+    "20",
+    "4"
+   ],
+   "Împărțirea este inversa înmulțirii: 25 : 5 = 5.",
+   "🔄"
+  ],
+  [
+   "12 timbre se împart în mod egal la 3 copii. Câte primește fiecare copil?",
+   "4",
+   [
+    "9",
+    "5",
+    "3"
+   ],
+   "12 : 3 = 4.",
+   "📮"
+  ],
+  [
+   "Pe axa numerelor pornim de la 6 și sărim înapoi câte 3. Câte sărituri facem până la 0?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "6 − 3 − 3 = 0: 2 sărituri.",
+   "🐸"
+  ],
+  [
+   "Știm că 4 × 3 = 12. Atunci 12 : 3 = ?",
+   "4",
+   [
+    "3",
+    "5",
+    "9"
+   ],
+   "Împărțirea este inversa înmulțirii: 12 : 3 = 4.",
+   "🔄"
+  ],
+  [
+   "25 : 5 = 5. Proba: 5 × 5 = ?",
+   "25",
+   [
+    "30",
+    "20",
+    "10"
+   ],
+   "Câtul ori împărțitorul dă deîmpărțitul: 25.",
+   "✔️"
+  ],
+  [
+   "De câte ori putem scădea 5 din 30, până ajungem la 0?",
+   "6",
+   [
+    "7",
+    "5",
+    "25"
+   ],
+   "30 − 5 − 5 − 5 − 5 − 5 − 5 = 0: de 6 ori.",
+   "🔁"
+  ],
+  [
+   "Cât primește fiecare? 8 bomboane la 2 copii.",
+   "4",
+   [
+    "6",
+    "2",
+    "10"
+   ],
+   "8 : 2 = 4.",
+   "🍬"
+  ],
+  [
+   "15 cărți se împart în mod egal la 5 copii. Câte primește fiecare copil?",
+   "3",
+   [
+    "10",
+    "4",
+    "5"
+   ],
+   "15 : 5 = 3.",
+   "📚"
+  ],
+  [
+   "Câte grupe de câte 2 ies din 6 baloane?",
+   "3",
+   [
+    "4",
+    "2",
+    "8"
+   ],
+   "6 − 2 − 2 − 2 = 0: 3 grupe.",
+   "🎈"
+  ],
+  [
+   "18 : 3 = 6. Proba: 6 × 3 = ?",
+   "18",
+   [
+    "21",
+    "15",
+    "9"
+   ],
+   "Câtul ori împărțitorul dă deîmpărțitul: 18.",
+   "✔️"
+  ],
+  [
+   "9 prăjituri se împart în mod egal la 3 copii. Câte primește fiecare copil?",
+   "3",
+   [
+    "6",
+    "4",
+    "12"
+   ],
+   "9 : 3 = 3.",
+   "🧁"
+  ],
+  [
+   "4 − 2 − 2 = 0. Deci 4 : 2 = ?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Am scăzut 2 de 2 ori, deci 4 : 2 = 2.",
+   "➖"
+  ],
+  [
+   "Iepurașul are 15 morcovi și mănâncă 3 pe zi. În câte zile îi termină?",
+   "5",
+   [
+    "3",
+    "12",
+    "18"
+   ],
+   "15 − 3 − 3 − 3 − 3 − 3 = 0: 5 zile.",
+   "🥕"
+  ],
+  [
+   "4 : 2 = 2. Proba: 2 × 2 = ?",
+   "4",
+   [
+    "6",
+    "2",
+    "5"
+   ],
+   "Câtul ori împărțitorul dă deîmpărțitul: 4.",
+   "✔️"
+  ],
+  [
+   "Împărțirea este operația inversă…",
+   "înmulțirii",
+   [
+    "adunării",
+    "scăderii",
+    "comparării"
+   ],
+   "Înmulțirea și împărțirea se desfac una pe alta.",
+   "🔄"
+  ],
+  [
+   "9 − 3 − 3 − 3 = 0. Deci 9 : 3 = ?",
+   "3",
+   [
+    "4",
+    "2",
+    "6"
+   ],
+   "Am scăzut 3 de 3 ori, deci 9 : 3 = 3.",
+   "➖"
+  ],
+  [
+   "Pe axa numerelor pornim de la 6 și sărim înapoi câte 2. Câte sărituri facem până la 0?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "6 − 2 − 2 − 2 = 0: 3 sărituri.",
+   "🐸"
+  ],
+  [
+   "15 − 3 − 3 − 3 − 3 − 3 = 0. Deci 15 : 3 = ?",
+   "5",
+   [
+    "3",
+    "6",
+    "4"
+   ],
+   "Am scăzut 3 de 5 ori, deci 15 : 3 = 5.",
+   "➖"
+  ],
+  [
+   "De câte ori putem scădea 2 din 12, până ajungem la 0?",
+   "6",
+   [
+    "7",
+    "5",
+    "2"
+   ],
+   "12 − 2 − 2 − 2 − 2 − 2 − 2 = 0: de 6 ori.",
+   "🔁"
+  ],
+  [
+   "Știm că 7 × 5 = 35. Atunci 35 : 5 = ?",
+   "7",
+   [
+    "5",
+    "8",
+    "30"
+   ],
+   "Împărțirea este inversa înmulțirii: 35 : 5 = 7.",
+   "🔄"
+  ],
+  [
+   "Știm că 3 × 2 = 6. Atunci 6 : 2 = ?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "Împărțirea este inversa înmulțirii: 6 : 2 = 3.",
+   "🔄"
+  ],
+  [
+   "Proba împărțirii o facem prin…",
+   "înmulțire",
+   [
+    "adunare",
+    "scădere",
+    "numărare"
+   ],
+   "Câtul ori împărțitorul trebuie să dea deîmpărțitul.",
+   "✔️"
+  ],
+  [
+   "Știm că 6 × 4 = 24. Atunci 24 : 4 = ?",
+   "6",
+   [
+    "4",
+    "7",
+    "20"
+   ],
+   "Împărțirea este inversa înmulțirii: 24 : 4 = 6.",
+   "🔄"
+  ],
+  [
+   "15 : 3 = 5. Proba: 5 × 3 = ?",
+   "15",
+   [
+    "18",
+    "12",
+    "8"
+   ],
+   "Câtul ori împărțitorul dă deîmpărțitul: 15.",
+   "✔️"
+  ],
+  [
+   "Ce înmulțire se potrivește cu 14 : 2 = 7?",
+   "7 × 2 = 14",
+   [
+    "7 + 2 = 9",
+    "14 × 2 = 28",
+    "2 × 2 = 4"
+   ],
+   "Câtul ori împărțitorul dă deîmpărțitul.",
+   "🔄"
+  ],
+  [
+   "20 de timbre se împart în mod egal la 5 copii. Câte primește fiecare copil?",
+   "4",
+   [
+    "15",
+    "5",
+    "25"
+   ],
+   "20 : 5 = 4.",
+   "📮"
+  ],
+  [
+   "16 : 4 = 4. Proba: 4 × 4 = ?",
+   "16",
+   [
+    "20",
+    "12",
+    "8"
+   ],
+   "Câtul ori împărțitorul dă deîmpărțitul: 16.",
+   "✔️"
+  ],
+  [
+   "Știm că 6 × 2 = 12. Atunci 12 : 2 = ?",
+   "6",
+   [
+    "2",
+    "7",
+    "10"
+   ],
+   "Împărțirea este inversa înmulțirii: 12 : 2 = 6.",
+   "🔄"
+  ],
+  [
+   "De câte ori putem scădea 5 din 25, până ajungem la 0?",
+   "5",
+   [
+    "6",
+    "4",
+    "20"
+   ],
+   "25 − 5 − 5 − 5 − 5 − 5 = 0: de 5 ori.",
+   "🔁"
+  ],
+  [
+   "Ce împărțire se potrivește cu 4 × 5 = 20?",
+   "20 : 5 = 4",
+   [
+    "20 − 5 = 15",
+    "20 : 2 = 10",
+    "5 : 4 = 20"
+   ],
+   "Din înmulțire obținem împărțirea: 20 : 5 = 4.",
+   "🔄"
+  ],
+  [
+   "Știm că 4 × 2 = 8. Atunci 8 : 2 = ?",
+   "4",
+   [
+    "2",
+    "5",
+    "6"
+   ],
+   "Împărțirea este inversa înmulțirii: 8 : 2 = 4.",
+   "🔄"
+  ],
+  [
+   "De câte ori putem scădea 3 din 18, până ajungem la 0?",
+   "6",
+   [
+    "7",
+    "5",
+    "3"
+   ],
+   "18 − 3 − 3 − 3 − 3 − 3 − 3 = 0: de 6 ori.",
+   "🔁"
+  ],
+  [
+   "Pe axa numerelor pornim de la 20 și sărim înapoi câte 5. Câte sărituri facem până la 0?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "20 − 5 − 5 − 5 − 5 = 0: 4 sărituri.",
+   "🐸"
+  ],
+  [
+   "Adevărat sau fals? Proba împărțirii se face prin adunare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Proba împărțirii se face prin înmulțire.",
+   "✔️"
+  ],
+  [
+   "15 bomboane se împart în mod egal la 3 copii. Câte primește fiecare copil?",
+   "5",
+   [
+    "12",
+    "6",
+    "3"
+   ],
+   "15 : 3 = 5.",
+   "🍬"
+  ],
+  [
+   "Ce operație scriem pentru 12 − 4 − 4 − 4 = 0?",
+   "12 : 4 = 3",
+   [
+    "12 − 4 = 8",
+    "12 : 3 = 3",
+    "12 × 4 = 48"
+   ],
+   "Am scăzut 4 de 3 ori: 12 : 4 = 3.",
+   "✍️"
+  ],
+  [
+   "Ce operație scriem pentru 10 − 2 − 2 − 2 − 2 − 2 = 0?",
+   "10 : 2 = 5",
+   [
+    "10 − 2 = 8",
+    "10 : 5 = 2",
+    "10 × 2 = 20"
+   ],
+   "Am scăzut 2 de 5 ori: 10 : 2 = 5.",
+   "✍️"
+  ]
+ ],
+ "normal": [
+  [
+   "20 de bomboane la 4 copii, în mod egal. Ce aflăm prin 20 : 4?",
+   "cât primește un copil",
+   [
+    "câți copii sunt",
+    "câte bomboane rămân",
+    "câte pungi lipsesc"
+   ],
+   "Împărțirea arată cât primește fiecare.",
+   "🍬"
+  ],
+  [
+   "Din 9 × 6 = 54, ce împărțire este corectă?",
+   "54 : 9 = 6",
+   [
+    "54 : 9 = 9",
+    "54 : 6 = 6",
+    "6 : 9 = 54"
+   ],
+   "Împărțim produsul la un factor și obținem celălalt factor.",
+   "🔄"
+  ],
+  [
+   "Ana a scris 48 : 8 = 6. Facem proba: 6 × 8. Este corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "6 × 8 = 48, deci este corect.",
+   "🔎"
+  ],
+  [
+   "De câte ori se cuprinde 5 în 20?",
+   "4",
+   [
+    "5",
+    "3",
+    "15"
+   ],
+   "20 : 5 = 4, pentru că 4 × 5 = 20.",
+   "🔁"
+  ],
+  [
+   "Ana a scris 27 : 9 = 2. Facem proba: 2 × 9. Este corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "2 × 9 = 18, nu 27. Câtul corect este 3.",
+   "🔎"
+  ],
+  [
+   "? : 3 = 6. Care este numărul?",
+   "18",
+   [
+    "9",
+    "21",
+    "15"
+   ],
+   "Numărul este 6 × 3 = 18. Proba: 18 : 3 = 6.",
+   "❓"
+  ],
+  [
+   "24 de ouă se pun câte 3 într-o pungă. Câte pungi se umplu?",
+   "8",
+   [
+    "21",
+    "9",
+    "7"
+   ],
+   "Căutăm câte grupe de câte 3 ies: 24 : 3 = 8.",
+   "🥚"
+  ],
+  [
+   "? : 4 = 7. Care este numărul?",
+   "28",
+   [
+    "11",
+    "32",
+    "24"
+   ],
+   "Numărul este 7 × 4 = 28. Proba: 28 : 4 = 7.",
+   "❓"
+  ],
+  [
+   "De câte ori se cuprinde 5 în 25?",
+   "5",
+   [
+    "6",
+    "4",
+    "20"
+   ],
+   "25 : 5 = 5, pentru că 5 × 5 = 25.",
+   "🔁"
+  ],
+  [
+   "24 : 8 = 3. Cu ce înmulțire facem proba?",
+   "3 × 8 = 24",
+   [
+    "24 × 8 = 192",
+    "3 + 8 = 11",
+    "24 − 8 = 16"
+   ],
+   "Proba: câtul ori împărțitorul dă deîmpărțitul.",
+   "✔️"
+  ],
+  [
+   "20 de bomboane, câte 4 în fiecare pungă. Ce aflăm prin 20 : 4?",
+   "câte pungi ies",
+   [
+    "câte bomboane rămân",
+    "câte bomboane sunt",
+    "cât costă o pungă"
+   ],
+   "Împărțirea arată câte grupe de câte 4 ies.",
+   "🍬"
+  ],
+  [
+   "24 : 3 = ?",
+   "8",
+   [
+    "9",
+    "7",
+    "3"
+   ],
+   "8 × 3 = 24, deci 24 : 3 = 8.",
+   "➗"
+  ],
+  [
+   "🍪 18 biscuiți, câte 3 pe farfurie. Câte farfurii?",
+   "6",
+   [
+    "15",
+    "21",
+    "3"
+   ],
+   "18 : 3 = 6 farfurii.",
+   "🍪"
+  ],
+  [
+   "Din 5 × 7 = 35, ce împărțire este corectă?",
+   "35 : 5 = 7",
+   [
+    "35 : 5 = 5",
+    "35 : 7 = 7",
+    "7 : 5 = 35"
+   ],
+   "Împărțim produsul la un factor și obținem celălalt factor.",
+   "🔄"
+  ],
+  [
+   "36 de cărți se pun câte 6 într-o pungă. Câte pungi se umplu?",
+   "6",
+   [
+    "30",
+    "7",
+    "5"
+   ],
+   "Căutăm câte grupe de câte 6 ies: 36 : 6 = 6.",
+   "📚"
+  ],
+  [
+   "Matei împarte 72 de nuci în mod egal la 9 prieteni. Câte primește fiecare?",
+   "8",
+   [
+    "63",
+    "9",
+    "7"
+   ],
+   "72 : 9 = 8.",
+   "🌰"
+  ],
+  [
+   "Câtul ori împărțitorul ne dă…",
+   "deîmpărțitul",
+   [
+    "produsul",
+    "restul",
+    "diferența"
+   ],
+   "Aceasta este proba împărțirii.",
+   "✔️"
+  ],
+  [
+   "Ana a scris 24 : 3 = 8. Facem proba: 8 × 3. Este corect?",
+   "da",
+   [
+    "nu"
+   ],
+   "8 × 3 = 24, deci este corect.",
+   "🔎"
+  ],
+  [
+   "Luca împarte 16 baloane în mod egal la 4 prieteni. Câte primește fiecare?",
+   "4",
+   [
+    "12",
+    "5",
+    "3"
+   ],
+   "16 : 4 = 4.",
+   "🎈"
+  ],
+  [
+   "Adevărat sau fals? 56 : 7 = 8, pentru că 8 × 7 = 56.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Proba: 8 × 7 = 56.",
+   "✔️"
+  ],
+  [
+   "21 : 7 = 3. Cu ce înmulțire facem proba?",
+   "3 × 7 = 21",
+   [
+    "21 × 7 = 147",
+    "3 + 7 = 10",
+    "21 − 7 = 14"
+   ],
+   "Proba: câtul ori împărțitorul dă deîmpărțitul.",
+   "✔️"
+  ],
+  [
+   "Ce scădere repetată arată 24 : 6?",
+   "24 − 6 − 6 − 6 − 6 = 0",
+   [
+    "24 − 6 − 6 − 6 = 0",
+    "24 − 4 − 4 − 4 = 0",
+    "24 − 6 = 18"
+   ],
+   "Scădem 6 de 4 ori până la 0.",
+   "➖"
+  ],
+  [
+   "Ana a scris 15 : 5 = 4. Facem proba: 4 × 5. Este corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "4 × 5 = 20, nu 15. Câtul corect este 3.",
+   "🔎"
+  ],
+  [
+   "56 : 7 = ?",
+   "8",
+   [
+    "9",
+    "7",
+    "49"
+   ],
+   "8 × 7 = 56, deci 56 : 7 = 8.",
+   "➗"
+  ],
+  [
+   "🥚 24 de ouă în cofraje de câte 6. Ce operație ne arată câte cofraje?",
+   "24 : 6",
+   [
+    "24 − 6",
+    "24 × 6",
+    "24 + 6"
+   ],
+   "Facem grupe egale de câte 6: împărțim.",
+   "🥚"
+  ],
+  [
+   "De câte ori se cuprinde 9 în 63?",
+   "7",
+   [
+    "8",
+    "6",
+    "54"
+   ],
+   "63 : 9 = 7, pentru că 7 × 9 = 63.",
+   "🔁"
+  ],
+  [
+   "Ce semn lipsește? 45 ___ 5 = 9",
+   ":",
+   [
+    "×",
+    "+",
+    "−"
+   ],
+   "45 : 5 = 9, pentru că 9 × 5 = 45.",
+   "❔"
+  ],
+  [
+   "24 : 4 = 6. Cu ce înmulțire facem proba?",
+   "6 × 4 = 24",
+   [
+    "24 × 4 = 96",
+    "6 + 4 = 10",
+    "24 − 4 = 20"
+   ],
+   "Proba: câtul ori împărțitorul dă deîmpărțitul.",
+   "✔️"
+  ],
+  [
+   "Ce două împărțiri obținem din 5 × 8 = 40?",
+   "40 : 5 și 40 : 8",
+   [
+    "40 : 4 și 40 : 10",
+    "5 : 40 și 8 : 40",
+    "40 : 5 și 40 : 4"
+   ],
+   "Produsul împărțit la un factor dă celălalt factor.",
+   "🔄"
+  ],
+  [
+   "40 de timbre se pun câte 5 într-o pungă. Câte pungi se umplu?",
+   "8",
+   [
+    "35",
+    "9",
+    "7"
+   ],
+   "Căutăm câte grupe de câte 5 ies: 40 : 5 = 8.",
+   "📮"
+  ],
+  [
+   "30 de bomboane se pun câte 6 într-o pungă. Câte pungi se umplu?",
+   "5",
+   [
+    "24",
+    "6",
+    "4"
+   ],
+   "Căutăm câte grupe de câte 6 ies: 30 : 6 = 5.",
+   "🍬"
+  ],
+  [
+   "Ce număr lipsește? 40 − 8 − 8 − 8 = ___",
+   "16",
+   [
+    "8",
+    "24",
+    "0"
+   ],
+   "40 − 24 = 16; mai putem scădea 8 de încă 2 ori.",
+   "➖"
+  ],
+  [
+   "Ce scădere repetată arată 21 : 7?",
+   "21 − 7 − 7 − 7 = 0",
+   [
+    "21 − 7 − 7 = 0",
+    "21 − 3 − 3 − 3 = 0",
+    "21 − 7 = 14"
+   ],
+   "Scădem 7 de 3 ori până la 0.",
+   "➖"
+  ],
+  [
+   "27 : 9 = ?",
+   "3",
+   [
+    "4",
+    "2",
+    "9"
+   ],
+   "3 × 9 = 27, deci 27 : 9 = 3.",
+   "➗"
+  ],
+  [
+   "Ce scădere repetată arată 16 : 4?",
+   "16 − 4 − 4 − 4 − 4 = 0",
+   [
+    "16 − 4 − 4 − 4 = 0",
+    "16 − 2 − 2 − 2 = 0",
+    "16 − 4 = 12"
+   ],
+   "Scădem 4 de 4 ori până la 0.",
+   "➖"
+  ],
+  [
+   "? : 4 = 6. Care este numărul?",
+   "24",
+   [
+    "10",
+    "28",
+    "20"
+   ],
+   "Numărul este 6 × 4 = 24. Proba: 24 : 4 = 6.",
+   "❓"
+  ],
+  [
+   "Ce semn lipsește? 9 ___ 5 = 45",
+   "×",
+   [
+    ":",
+    "+",
+    "−"
+   ],
+   "9 × 5 = 45.",
+   "❔"
+  ],
+  [
+   "Radu împarte 56 de biscuiți în mod egal la 8 prieteni. Câte primește fiecare?",
+   "7",
+   [
+    "48",
+    "8",
+    "6"
+   ],
+   "56 : 8 = 7.",
+   "🍪"
+  ],
+  [
+   "Ce două împărțiri obținem din 6 × 7 = 42?",
+   "42 : 6 și 42 : 7",
+   [
+    "42 : 2 și 42 : 3",
+    "6 : 42 și 7 : 42",
+    "42 : 6 și 42 : 8"
+   ],
+   "Produsul împărțit la un factor dă celălalt factor.",
+   "🔄"
+  ],
+  [
+   "15 : 5 = 3. Cu ce înmulțire facem proba?",
+   "3 × 5 = 15",
+   [
+    "15 × 5 = 75",
+    "3 + 5 = 8",
+    "15 − 5 = 10"
+   ],
+   "Proba: câtul ori împărțitorul dă deîmpărțitul.",
+   "✔️"
+  ],
+  [
+   "24 de bomboane se pun câte 3 într-o pungă. Câte pungi se umplu?",
+   "8",
+   [
+    "21",
+    "9",
+    "7"
+   ],
+   "Căutăm câte grupe de câte 3 ies: 24 : 3 = 8.",
+   "🍬"
+  ],
+  [
+   "Ion împarte 49 de castane în mod egal la 7 prieteni. Câte primește fiecare?",
+   "7",
+   [
+    "42",
+    "8",
+    "6"
+   ],
+   "49 : 7 = 7.",
+   "🌰"
+  ],
+  [
+   "? : 9 = 9. Care este numărul?",
+   "81",
+   [
+    "18",
+    "90",
+    "72"
+   ],
+   "Numărul este 9 × 9 = 81. Proba: 81 : 9 = 9.",
+   "❓"
+  ],
+  [
+   "Ana a scris 40 : 5 = 7. Facem proba: 7 × 5. Este corect?",
+   "nu",
+   [
+    "da"
+   ],
+   "7 × 5 = 35, nu 40. Câtul corect este 8.",
+   "🔎"
+  ],
+  [
+   "72 : 8 = ?",
+   "9",
+   [
+    "10",
+    "8",
+    "64"
+   ],
+   "9 × 8 = 72, deci 72 : 8 = 9.",
+   "➗"
+  ],
+  [
+   "28 : 7 = 4. Cu ce înmulțire facem proba?",
+   "4 × 7 = 28",
+   [
+    "28 × 7 = 196",
+    "4 + 7 = 11",
+    "28 − 7 = 21"
+   ],
+   "Proba: câtul ori împărțitorul dă deîmpărțitul.",
+   "✔️"
+  ],
+  [
+   "🎈 30 de baloane, câte 5 într-un buchet. Câte buchete?",
+   "6",
+   [
+    "25",
+    "35",
+    "5"
+   ],
+   "30 : 5 = 6 buchete.",
+   "🎈"
+  ],
+  [
+   "Dacă ? : 4 = 6, cum aflăm numărul necunoscut?",
+   "înmulțim 6 × 4",
+   [
+    "împărțim 6 : 4",
+    "adunăm 6 + 4",
+    "scădem 6 − 4"
+   ],
+   "Deîmpărțitul = câtul × împărțitorul.",
+   "❓"
+  ],
+  [
+   "Elena împarte 28 de creioane în mod egal la 4 prieteni. Câte primește fiecare?",
+   "7",
+   [
+    "24",
+    "8",
+    "6"
+   ],
+   "28 : 4 = 7.",
+   "✏️"
+  ],
+  [
+   "De câte ori se cuprinde 7 în 42?",
+   "6",
+   [
+    "7",
+    "5",
+    "35"
+   ],
+   "42 : 7 = 6, pentru că 6 × 7 = 42.",
+   "🔁"
+  ],
+  [
+   "? : 3 = 3. Care este numărul?",
+   "9",
+   [
+    "6",
+    "12",
+    "10"
+   ],
+   "Numărul este 3 × 3 = 9. Proba: 9 : 3 = 3.",
+   "❓"
+  ],
+  [
+   "24 : 8 = ?",
+   "3",
+   [
+    "4",
+    "2",
+    "8"
+   ],
+   "3 × 8 = 24, deci 24 : 8 = 3.",
+   "➗"
+  ],
+  [
+   "Ce număr lipsește? 35 − 7 − 7 − 7 − 7 − 7 = ___",
+   "0",
+   [
+    "7",
+    "5",
+    "28"
+   ],
+   "Scădem 7 de 5 ori: 35 : 7 = 5, rămâne 0.",
+   "➖"
+  ],
+  [
+   "Din 9 × 3 = 27, ce împărțire este corectă?",
+   "27 : 9 = 3",
+   [
+    "27 : 9 = 9",
+    "27 : 3 = 3",
+    "3 : 9 = 27"
+   ],
+   "Împărțim produsul la un factor și obținem celălalt factor.",
+   "🔄"
+  ],
+  [
+   "Din 7 × 3 = 21, ce împărțire este corectă?",
+   "21 : 7 = 3",
+   [
+    "21 : 7 = 7",
+    "21 : 3 = 3",
+    "3 : 7 = 21"
+   ],
+   "Împărțim produsul la un factor și obținem celălalt factor.",
+   "🔄"
+  ],
+  [
+   "? : 9 = 6. Care este numărul?",
+   "54",
+   [
+    "15",
+    "63",
+    "45"
+   ],
+   "Numărul este 6 × 9 = 54. Proba: 54 : 9 = 6.",
+   "❓"
+  ]
+ ],
+ "greu": [
+  [
+   "Un număr împărțit la 9 dă 6. Cât este numărul adunat cu 10?",
+   "64",
+   [
+    "16",
+    "54",
+    "73"
+   ],
+   "Numărul este 6 × 9 = 54; apoi 54 + 10 = 64.",
+   "🧩"
+  ],
+  [
+   "Din care număr putem scădea 6 de exact 9 ori, până la 0?",
+   "54",
+   [
+    "48",
+    "63",
+    "15"
+   ],
+   "9 × 6 = 54.",
+   "➖"
+  ],
+  [
+   "Pe axă, o broscuță pornește de la 56 și sare înapoi câte 7. După câte sărituri ajunge la 0?",
+   "8",
+   [
+    "9",
+    "7",
+    "49"
+   ],
+   "56 : 7 = 8 sărituri.",
+   "🐸"
+  ],
+  [
+   "Un număr împărțit la 4 dă 6. Același număr împărțit la 3 dă…",
+   "8",
+   [
+    "6",
+    "2",
+    "18"
+   ],
+   "Numărul este 6 × 4 = 24; 24 : 3 = 8.",
+   "🧩"
+  ],
+  [
+   "Un număr împărțit la 4 dă 9. Cât este numărul adunat cu 16?",
+   "52",
+   [
+    "25",
+    "36",
+    "56"
+   ],
+   "Numărul este 9 × 4 = 36; apoi 36 + 16 = 52.",
+   "🧩"
+  ],
+  [
+   "Din 40 scădem 5 de mai multe ori. După 7 scăderi, ce număr rămâne?",
+   "5",
+   [
+    "0",
+    "35",
+    "10"
+   ],
+   "7 × 5 = 35; 40 − 35 = 5. Mai putem scădea o dată.",
+   "➖"
+  ],
+  [
+   "Un număr împărțit la 7 dă 9. Cât este numărul adunat cu 20?",
+   "83",
+   [
+    "29",
+    "63",
+    "90"
+   ],
+   "Numărul este 9 × 7 = 63; apoi 63 + 20 = 83.",
+   "🧩"
+  ],
+  [
+   "Ce împărțire se potrivește? „Am 32 de lei. O carte costă 8 lei. Câte cărți cumpăr?”",
+   "32 : 8 = 4",
+   [
+    "32 − 8 = 24",
+    "32 : 4 = 8",
+    "8 × 32 = 256"
+   ],
+   "Câte grupe de câte 8 lei sunt în 32: 32 : 8 = 4.",
+   "📚"
+  ],
+  [
+   "Matei a scris 54 : 6 = 10. Proba arată o greșeală. Care este câtul corect?",
+   "9",
+   [
+    "10",
+    "8",
+    "6"
+   ],
+   "10 × 6 = 60, nu 54. Corect: 9 × 6 = 54, deci câtul este 9.",
+   "🔎"
+  ],
+  [
+   "Avem 20 de castane, câte 4 într-o cutie. Am umplut deja 4 cutii. Câte cutii mai trebuie umplute?",
+   "1",
+   [
+    "5",
+    "9",
+    "4"
+   ],
+   "În total sunt 20 : 4 = 5 cutii; 5 − 4 = 1.",
+   "🌰"
+  ],
+  [
+   "Un număr împărțit la 6 dă 3. Cât este numărul adunat cu 6?",
+   "24",
+   [
+    "9",
+    "18",
+    "30"
+   ],
+   "Numărul este 3 × 6 = 18; apoi 18 + 6 = 24.",
+   "🧩"
+  ],
+  [
+   "Care număr, împărțit la 5, dă 8, iar împărțit la 8 dă 5?",
+   "40",
+   [
+    "13",
+    "45",
+    "32"
+   ],
+   "8 × 5 = 40: 40 : 5 = 8 și 40 : 8 = 5.",
+   "🧩"
+  ],
+  [
+   "Care număr, împărțit la 6, dă 7, iar împărțit la 7 dă 6?",
+   "42",
+   [
+    "13",
+    "48",
+    "35"
+   ],
+   "7 × 6 = 42: 42 : 6 = 7 și 42 : 7 = 6.",
+   "🧩"
+  ],
+  [
+   "Dan scade 5 din 45 de mai multe ori. Ce împărțire a făcut, de fapt?",
+   "45 : 5 = 9",
+   [
+    "45 − 5 = 40",
+    "45 : 9 = 4",
+    "5 × 45 = 225"
+   ],
+   "Scăderea repetată a lui 5 până la 0 este 45 : 5.",
+   "➖"
+  ],
+  [
+   "Ce număr lipsește? ___ × 7 = 49, deci 49 : 7 = ___",
+   "7",
+   [
+    "6",
+    "8",
+    "9"
+   ],
+   "7 × 7 = 49.",
+   "❓"
+  ],
+  [
+   "Care împărțire NU este corectă?",
+   "72 : 8 = 8",
+   [
+    "64 : 8 = 8",
+    "72 : 9 = 8",
+    "81 : 9 = 9"
+   ],
+   "Proba: 8 × 8 = 64, nu 72.",
+   "🔎"
+  ],
+  [
+   "Pe axă, o broscuță pornește de la 40 și sare înapoi câte 8. După câte sărituri ajunge la 0?",
+   "5",
+   [
+    "6",
+    "4",
+    "8"
+   ],
+   "40 : 8 = 5 sărituri.",
+   "🐸"
+  ],
+  [
+   "🚌 36 de elevi merg în excursie în mașini de câte 4 locuri. Câte mașini trebuie?",
+   "9",
+   [
+    "8",
+    "32",
+    "40"
+   ],
+   "36 : 4 = 9 mașini.",
+   "🚗"
+  ],
+  [
+   "Adevărat sau fals? Dacă 7 × 8 = 56, atunci 56 : 8 = 7 și 56 : 7 = 8.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Produsul împărțit la un factor dă celălalt factor.",
+   "🔄"
+  ],
+  [
+   "Pe axă, o broscuță pornește de la 63 și sare înapoi câte 7. După câte sărituri ajunge la 0?",
+   "9",
+   [
+    "10",
+    "8",
+    "7"
+   ],
+   "63 : 7 = 9 sărituri.",
+   "🐸"
+  ],
+  [
+   "Adevărat sau fals? 63 : 9 = 8, iar proba este 8 × 9 = 63.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "8 × 9 = 72; corect este 63 : 9 = 7.",
+   "🔎"
+  ],
+  [
+   "Pe axă, o broscuță pornește de la 24 și sare înapoi câte 4. După câte sărituri ajunge la 0?",
+   "6",
+   [
+    "7",
+    "5",
+    "4"
+   ],
+   "24 : 4 = 6 sărituri.",
+   "🐸"
+  ],
+  [
+   "Din 21 scădem 7 de mai multe ori. După 2 scăderi, ce număr rămâne?",
+   "7",
+   [
+    "0",
+    "14",
+    "3"
+   ],
+   "2 × 7 = 14; 21 − 14 = 7. Mai putem scădea o dată.",
+   "➖"
+  ],
+  [
+   "Care împărțire NU este corectă?",
+   "36 : 4 = 8",
+   [
+    "36 : 6 = 6",
+    "36 : 9 = 4",
+    "36 : 3 = 12"
+   ],
+   "Proba: 8 × 4 = 32, nu 36.",
+   "🔎"
+  ],
+  [
+   "Un număr împărțit la 5 dă 8. Același număr împărțit la 4 dă…",
+   "10",
+   [
+    "8",
+    "9",
+    "32"
+   ],
+   "Numărul este 8 × 5 = 40; 40 : 4 = 10.",
+   "🧩"
+  ],
+  [
+   "Din care număr putem scădea 8 de exact 7 ori, până la 0?",
+   "56",
+   [
+    "48",
+    "64",
+    "15"
+   ],
+   "7 × 8 = 56.",
+   "➖"
+  ],
+  [
+   "Din 20 scădem 4 de mai multe ori. După 4 scăderi, ce număr rămâne?",
+   "4",
+   [
+    "0",
+    "16",
+    "8"
+   ],
+   "4 × 4 = 16; 20 − 16 = 4. Mai putem scădea o dată.",
+   "➖"
+  ],
+  [
+   "Un număr împărțit la 3 dă 5. Cât este numărul adunat cu 19?",
+   "34",
+   [
+    "24",
+    "15",
+    "37"
+   ],
+   "Numărul este 5 × 3 = 15; apoi 15 + 19 = 34.",
+   "🧩"
+  ],
+  [
+   "Avem 36 de timbre, câte 9 într-o cutie. Am umplut deja 3 cutii. Câte cutii mai trebuie umplute?",
+   "1",
+   [
+    "4",
+    "7",
+    "3"
+   ],
+   "În total sunt 36 : 9 = 4 cutii; 4 − 3 = 1.",
+   "📮"
+  ],
+  [
+   "Mihai a scris 18 : 3 = 7. Proba arată o greșeală. Care este câtul corect?",
+   "6",
+   [
+    "7",
+    "9",
+    "3"
+   ],
+   "7 × 3 = 21, nu 18. Corect: 6 × 3 = 18, deci câtul este 6.",
+   "🔎"
+  ],
+  [
+   "Un număr împărțit la 9 dă 4. Același număr împărțit la 6 dă…",
+   "6",
+   [
+    "4",
+    "5",
+    "36"
+   ],
+   "Numărul este 4 × 9 = 36; 36 : 6 = 6.",
+   "🧩"
+  ],
+  [
+   "Care împărțire are câtul 6?",
+   "48 : 8",
+   [
+    "56 : 8",
+    "40 : 8",
+    "36 : 9"
+   ],
+   "6 × 8 = 48, deci 48 : 8 = 6.",
+   "🔎"
+  ],
+  [
+   "Din 36 scădem 4 de mai multe ori. După 8 scăderi, ce număr rămâne?",
+   "4",
+   [
+    "0",
+    "32",
+    "8"
+   ],
+   "8 × 4 = 32; 36 − 32 = 4. Mai putem scădea o dată.",
+   "➖"
+  ],
+  [
+   "Elena a scris 9 : 3 = 2. Proba arată o greșeală. Care este câtul corect?",
+   "3",
+   [
+    "2",
+    "4",
+    "5"
+   ],
+   "2 × 3 = 6, nu 9. Corect: 3 × 3 = 9, deci câtul este 3.",
+   "🔎"
+  ],
+  [
+   "Ce număr lipsește? 6 × ___ = 54, deci 54 : 6 = ___",
+   "9",
+   [
+    "8",
+    "6",
+    "7"
+   ],
+   "6 × 9 = 54.",
+   "❓"
+  ],
+  [
+   "Care număr, împărțit la 6, dă 4, iar împărțit la 4 dă 6?",
+   "24",
+   [
+    "10",
+    "30",
+    "20"
+   ],
+   "4 × 6 = 24: 24 : 6 = 4 și 24 : 4 = 6.",
+   "🧩"
+  ],
+  [
+   "54 de bomboane se împart egal în 9 coșuri. Apoi dintr-un coș se iau 2. Câte rămân în acel coș?",
+   "4",
+   [
+    "6",
+    "8",
+    "52"
+   ],
+   "Într-un coș: 54 : 9 = 6; 6 − 2 = 4.",
+   "🍬"
+  ],
+  [
+   "Din 54 scădem 9 de mai multe ori. După 5 scăderi, ce număr rămâne?",
+   "9",
+   [
+    "0",
+    "45",
+    "18"
+   ],
+   "5 × 9 = 45; 54 − 45 = 9. Mai putem scădea o dată.",
+   "➖"
+  ],
+  [
+   "Un număr împărțit la 7 dă 8. Cât este numărul adunat cu 13?",
+   "69",
+   [
+    "21",
+    "56",
+    "76"
+   ],
+   "Numărul este 8 × 7 = 56; apoi 56 + 13 = 69.",
+   "🧩"
+  ],
+  [
+   "Vlad a scris 72 : 8 = 8. Proba arată o greșeală. Care este câtul corect?",
+   "9",
+   [
+    "8",
+    "10",
+    "11"
+   ],
+   "8 × 8 = 64, nu 72. Corect: 9 × 8 = 72, deci câtul este 9.",
+   "🔎"
+  ],
+  [
+   "Avem 45 de ouă, câte 9 într-o cutie. Am umplut deja 2 cutii. Câte cutii mai trebuie umplute?",
+   "3",
+   [
+    "5",
+    "7",
+    "2"
+   ],
+   "În total sunt 45 : 9 = 5 cutii; 5 − 2 = 3.",
+   "🥚"
+  ],
+  [
+   "Care împărțire are câtul 7?",
+   "42 : 6",
+   [
+    "48 : 6",
+    "36 : 6",
+    "35 : 7"
+   ],
+   "7 × 6 = 42, deci 42 : 6 = 7.",
+   "🔎"
+  ],
+  [
+   "Vlad a scris 28 : 4 = 6. Proba arată o greșeală. Care este câtul corect?",
+   "7",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "6 × 4 = 24, nu 28. Corect: 7 × 4 = 28, deci câtul este 7.",
+   "🔎"
+  ],
+  [
+   "Care număr, împărțit la 3, dă 9, iar împărțit la 9 dă 3?",
+   "27",
+   [
+    "12",
+    "30",
+    "18"
+   ],
+   "9 × 3 = 27: 27 : 3 = 9 și 27 : 9 = 3.",
+   "🧩"
+  ],
+  [
+   "12 timbre se împart egal în 3 coșuri. Apoi dintr-un coș se iau 2. Câte rămân în acel coș?",
+   "2",
+   [
+    "4",
+    "6",
+    "10"
+   ],
+   "Într-un coș: 12 : 3 = 4; 4 − 2 = 2.",
+   "📮"
+  ],
+  [
+   "🥚 Bunica are 48 de ouă. Pune câte 6 în cofraje și vinde 5 cofraje. Câte cofraje îi rămân?",
+   "3",
+   [
+    "8",
+    "43",
+    "2"
+   ],
+   "48 : 6 = 8 cofraje; 8 − 5 = 3.",
+   "🥚"
+  ],
+  [
+   "49 de creioane se împart egal în 7 coșuri. Apoi dintr-un coș se iau 2. Câte rămân în acel coș?",
+   "5",
+   [
+    "7",
+    "9",
+    "47"
+   ],
+   "Într-un coș: 49 : 7 = 7; 7 − 2 = 5.",
+   "✏️"
+  ],
+  [
+   "48 de cărți se împart egal în 8 coșuri. Apoi dintr-un coș se iau 2. Câte rămân în acel coș?",
+   "4",
+   [
+    "6",
+    "8",
+    "46"
+   ],
+   "Într-un coș: 48 : 8 = 6; 6 − 2 = 4.",
+   "📚"
+  ],
+  [
+   "Avem 20 de flori, câte 4 într-o cutie. Am umplut deja 3 cutii. Câte cutii mai trebuie umplute?",
+   "2",
+   [
+    "5",
+    "8",
+    "3"
+   ],
+   "În total sunt 20 : 4 = 5 cutii; 5 − 3 = 2.",
+   "🌷"
+  ],
+  [
+   "Ioana a scris 30 : 6 = 6. Proba arată o greșeală. Care este câtul corect?",
+   "5",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "6 × 6 = 36, nu 30. Corect: 5 × 6 = 30, deci câtul este 5.",
+   "🔎"
+  ],
+  [
+   "Avem 42 de timbre, câte 6 într-o cutie. Am umplut deja 5 cutii. Câte cutii mai trebuie umplute?",
+   "2",
+   [
+    "7",
+    "12",
+    "5"
+   ],
+   "În total sunt 42 : 6 = 7 cutii; 7 − 5 = 2.",
+   "📮"
+  ],
+  [
+   "Pe axă, o broscuță pornește de la 30 și sare înapoi câte 6. După câte sărituri ajunge la 0?",
+   "5",
+   [
+    "6",
+    "4",
+    "24"
+   ],
+   "30 : 6 = 5 sărituri.",
+   "🐸"
+  ],
+  [
+   "Care împărțire are câtul 9?",
+   "63 : 7",
+   [
+    "56 : 7",
+    "72 : 9",
+    "49 : 7"
+   ],
+   "9 × 7 = 63, deci 63 : 7 = 9.",
+   "🔎"
+  ],
+  [
+   "20 de castane se împart egal în 5 coșuri. Apoi dintr-un coș se iau 2. Câte rămân în acel coș?",
+   "2",
+   [
+    "4",
+    "6",
+    "18"
+   ],
+   "Într-un coș: 20 : 5 = 4; 4 − 2 = 2.",
+   "🌰"
+  ],
+  [
+   "Care împărțire NU este corectă?",
+   "54 : 6 = 8",
+   [
+    "54 : 9 = 6",
+    "48 : 6 = 8",
+    "45 : 5 = 9"
+   ],
+   "Proba: 8 × 6 = 48, nu 54.",
+   "🔎"
+  ],
+  [
+   "Ce întrebare se rezolvă prin 27 : 3? „27 de elevi stau câte 3 la o masă.”",
+   "Câte mese sunt?",
+   [
+    "Câți elevi sunt?",
+    "Câți elevi lipsesc?",
+    "Câte scaune sunt?"
+   ],
+   "Grupe de câte 3: 27 : 3 = 9 mese.",
+   "🪑"
+  ]
+ ]
+}

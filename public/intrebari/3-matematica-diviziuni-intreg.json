@@ -1,0 +1,1850 @@
+{
+ "id": "3-matematica-diviziuni-intreg",
+ "titlu": "Părți ale întregului: doimea, treimea, sfertul… zecimea",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Cum citim fracția 1/6?",
+   "o șesime",
+   [
+    "o cincime",
+    "o șeptime",
+    "șase șesimi"
+   ],
+   "1/6 se citește „o șesime”.",
+   "🗣️"
+  ],
+  [
+   "Împărțim pizza în 4 părți egale. Cum se numește o parte?",
+   "o pătrime",
+   [
+    "o treime",
+    "o cincime",
+    "o zecime"
+   ],
+   "4 părți egale: fiecare este o pătrime.",
+   "🍕"
+  ],
+  [
+   "Câte treimi formează un întreg?",
+   "3",
+   [
+    "1",
+    "4",
+    "2"
+   ],
+   "Întregul are 3 treimi: 3/3.",
+   "🟰"
+  ],
+  [
+   "O pătrime înseamnă o parte din câte părți egale?",
+   "4",
+   [
+    "1",
+    "5",
+    "3"
+   ],
+   "O pătrime: întregul e tăiat în 4 părți egale.",
+   "🔪"
+  ],
+  [
+   "Cum citim fracția 1/5?",
+   "o cincime",
+   [
+    "o pătrime",
+    "o șesime",
+    "cinci cincimi"
+   ],
+   "1/5 se citește „o cincime”.",
+   "🗣️"
+  ],
+  [
+   "Un sfert se scrie…",
+   "1/4",
+   [
+    "4/1",
+    "1/2",
+    "1/3"
+   ],
+   "O parte din 4: 1/4.",
+   "✍️"
+  ],
+  [
+   "O doime înseamnă o parte din câte părți egale?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "O doime: întregul e tăiat în 2 părți egale.",
+   "🔪"
+  ],
+  [
+   "Cum citim fracția 1/9?",
+   "o noime",
+   [
+    "o optime",
+    "o zecime",
+    "nouă noimi"
+   ],
+   "1/9 se citește „o noime”.",
+   "🗣️"
+  ],
+  [
+   "Cum se scrie o cincime?",
+   "1/5",
+   [
+    "5/1",
+    "1/6",
+    "2/5"
+   ],
+   "O cincime: 1 parte din 5, scriem 1/5.",
+   "✍️"
+  ],
+  [
+   "Cum citim fracția 1/4?",
+   "o pătrime",
+   [
+    "o treime",
+    "o cincime",
+    "patru pătrimi"
+   ],
+   "1/4 se citește „o pătrime”.",
+   "🗣️"
+  ],
+  [
+   "Cum citim fracția 1/7?",
+   "o șeptime",
+   [
+    "o șesime",
+    "o optime",
+    "șapte șeptimi"
+   ],
+   "1/7 se citește „o șeptime”.",
+   "🗣️"
+  ],
+  [
+   "Cum se scrie o doime?",
+   "1/2",
+   [
+    "2/1",
+    "1/3",
+    "2/3"
+   ],
+   "O doime: 1 parte din 2, scriem 1/2.",
+   "✍️"
+  ],
+  [
+   "Împărțim plăcinta în 4 părți egale. Cum se numește o parte?",
+   "o pătrime",
+   [
+    "o treime",
+    "o cincime",
+    "o zecime"
+   ],
+   "4 părți egale: fiecare este o pătrime.",
+   "🥧"
+  ],
+  [
+   "Împărțim tortul în 4 părți egale. Cum se numește o parte?",
+   "o pătrime",
+   [
+    "o treime",
+    "o cincime",
+    "o zecime"
+   ],
+   "4 părți egale: fiecare este o pătrime.",
+   "🎂"
+  ],
+  [
+   "Ciocolata are 10 pătrățele egale. Un pătrățel este…",
+   "o zecime",
+   [
+    "o doime",
+    "o cincime",
+    "un întreg"
+   ],
+   "1 din 10 părți egale: 1/10.",
+   "🍫"
+  ],
+  [
+   "Câte noimi formează un întreg?",
+   "9",
+   [
+    "1",
+    "10",
+    "8"
+   ],
+   "Întregul are 9 noimi: 9/9.",
+   "🟰"
+  ],
+  [
+   "Împărțim pâinea în 7 părți egale. Cum se numește o parte?",
+   "o șeptime",
+   [
+    "o șesime",
+    "o optime",
+    "o cincime"
+   ],
+   "7 părți egale: fiecare este o șeptime.",
+   "🍞"
+  ],
+  [
+   "O șeptime înseamnă o parte din câte părți egale?",
+   "7",
+   [
+    "1",
+    "8",
+    "6"
+   ],
+   "O șeptime: întregul e tăiat în 7 părți egale.",
+   "🔪"
+  ],
+  [
+   "O noime înseamnă o parte din câte părți egale?",
+   "9",
+   [
+    "1",
+    "10",
+    "8"
+   ],
+   "O noime: întregul e tăiat în 9 părți egale.",
+   "🔪"
+  ],
+  [
+   "Câte cincimi formează un întreg?",
+   "5",
+   [
+    "1",
+    "6",
+    "4"
+   ],
+   "Întregul are 5 cincimi: 5/5.",
+   "🟰"
+  ],
+  [
+   "Ce parte din bandă este colorată? 🟩⬜⬜",
+   "1/3",
+   [
+    "2/3",
+    "1/4",
+    "3/1"
+   ],
+   "Banda are 3 părți egale; e colorată una: 1/3.",
+   "🎀"
+  ],
+  [
+   "O doime se mai numește și…",
+   "jumătate",
+   [
+    "sfert",
+    "treime",
+    "întreg"
+   ],
+   "1/2 este jumătatea.",
+   "🍕"
+  ],
+  [
+   "Părțile unei fracții trebuie să fie…",
+   "egale",
+   [
+    "diferite",
+    "colorate",
+    "rotunde"
+   ],
+   "Împărțim întregul în părți egale.",
+   "⚖️"
+  ],
+  [
+   "O jumătate se scrie…",
+   "1/2",
+   [
+    "2/1",
+    "1/3",
+    "1/4"
+   ],
+   "O parte din 2: 1/2.",
+   "✍️"
+  ],
+  [
+   "Adevărat sau fals? Dacă tăiem un măr în 2 bucăți inegale, fiecare bucată este o doime.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doimile sunt părți egale.",
+   "🍎"
+  ],
+  [
+   "Cum se scrie o șesime?",
+   "1/6",
+   [
+    "6/1",
+    "1/7",
+    "2/6"
+   ],
+   "O șesime: 1 parte din 6, scriem 1/6.",
+   "✍️"
+  ],
+  [
+   "O pătrime se mai numește și…",
+   "sfert",
+   [
+    "jumătate",
+    "treime",
+    "zecime"
+   ],
+   "1/4 este un sfert.",
+   "🍕"
+  ],
+  [
+   "Cum se scrie o pătrime?",
+   "1/4",
+   [
+    "4/1",
+    "1/5",
+    "2/4"
+   ],
+   "O pătrime: 1 parte din 4, scriem 1/4.",
+   "✍️"
+  ],
+  [
+   "Ce parte din pizza e colorată? 🟩⬜⬜",
+   "1/3",
+   [
+    "1/2",
+    "3/1",
+    "2/3"
+   ],
+   "O parte din 3: o treime.",
+   "🍕"
+  ],
+  [
+   "Cum citim fracția 1/3?",
+   "o treime",
+   [
+    "o doime",
+    "o pătrime",
+    "trei treimi"
+   ],
+   "1/3 se citește „o treime”.",
+   "🗣️"
+  ],
+  [
+   "Adevărat sau fals? O zecime înseamnă o parte din 10 părți egale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "1/10: o parte din 10.",
+   "🔟"
+  ],
+  [
+   "Câte sferturi fac un întreg?",
+   "4",
+   [
+    "2",
+    "1",
+    "3"
+   ],
+   "4 sferturi = un întreg.",
+   "🍕"
+  ],
+  [
+   "Câte șeptimi formează un întreg?",
+   "7",
+   [
+    "1",
+    "8",
+    "6"
+   ],
+   "Întregul are 7 șeptimi: 7/7.",
+   "🟰"
+  ],
+  [
+   "Cum citim fracția 1/8?",
+   "o optime",
+   [
+    "o șeptime",
+    "o noime",
+    "opt optimi"
+   ],
+   "1/8 se citește „o optime”.",
+   "🗣️"
+  ],
+  [
+   "Ce parte din bandă este colorată? 🟩⬜⬜⬜⬜⬜⬜⬜",
+   "1/8",
+   [
+    "7/8",
+    "1/9",
+    "8/1"
+   ],
+   "Banda are 8 părți egale; e colorată una: 1/8.",
+   "🎀"
+  ],
+  [
+   "O treime înseamnă o parte din câte părți egale?",
+   "3",
+   [
+    "1",
+    "4",
+    "2"
+   ],
+   "O treime: întregul e tăiat în 3 părți egale.",
+   "🔪"
+  ],
+  [
+   "Cum se scrie o noime?",
+   "1/9",
+   [
+    "9/1",
+    "1/10",
+    "2/9"
+   ],
+   "O noime: 1 parte din 9, scriem 1/9.",
+   "✍️"
+  ],
+  [
+   "Câte doimi formează un întreg?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Întregul are 2 doimi: 2/2.",
+   "🟰"
+  ],
+  [
+   "Câte șesimi formează un întreg?",
+   "6",
+   [
+    "1",
+    "7",
+    "5"
+   ],
+   "Întregul are 6 șesimi: 6/6.",
+   "🟰"
+  ],
+  [
+   "O șesime înseamnă o parte din câte părți egale?",
+   "6",
+   [
+    "1",
+    "7",
+    "5"
+   ],
+   "O șesime: întregul e tăiat în 6 părți egale.",
+   "🔪"
+  ],
+  [
+   "O optime înseamnă o parte din câte părți egale?",
+   "8",
+   [
+    "1",
+    "9",
+    "7"
+   ],
+   "O optime: întregul e tăiat în 8 părți egale.",
+   "🔪"
+  ],
+  [
+   "Împărțim mărul în 7 părți egale. Cum se numește o parte?",
+   "o șeptime",
+   [
+    "o șesime",
+    "o optime",
+    "o cincime"
+   ],
+   "7 părți egale: fiecare este o șeptime.",
+   "🍎"
+  ],
+  [
+   "O zecime înseamnă o parte din câte părți egale?",
+   "10",
+   [
+    "1",
+    "11",
+    "9"
+   ],
+   "O zecime: întregul e tăiat în 10 părți egale.",
+   "🔪"
+  ],
+  [
+   "Cum se scrie o șeptime?",
+   "1/7",
+   [
+    "7/1",
+    "1/8",
+    "2/7"
+   ],
+   "O șeptime: 1 parte din 7, scriem 1/7.",
+   "✍️"
+  ],
+  [
+   "Împărțim pâinea în 4 părți egale. Cum se numește o parte?",
+   "o pătrime",
+   [
+    "o treime",
+    "o cincime",
+    "o zecime"
+   ],
+   "4 părți egale: fiecare este o pătrime.",
+   "🍞"
+  ],
+  [
+   "Cum se scrie o treime?",
+   "1/3",
+   [
+    "3/1",
+    "1/4",
+    "2/3"
+   ],
+   "O treime: 1 parte din 3, scriem 1/3.",
+   "✍️"
+  ],
+  [
+   "Împărțim mărul în 8 părți egale. Cum se numește o parte?",
+   "o optime",
+   [
+    "o șeptime",
+    "o noime",
+    "o șesime"
+   ],
+   "8 părți egale: fiecare este o optime.",
+   "🍎"
+  ],
+  [
+   "Ce parte din bandă este colorată? 🟩⬜⬜⬜⬜⬜",
+   "1/6",
+   [
+    "5/6",
+    "1/7",
+    "6/1"
+   ],
+   "Banda are 6 părți egale; e colorată una: 1/6.",
+   "🎀"
+  ],
+  [
+   "Tăiem pizza în 2 părți egale. O parte este…",
+   "o doime",
+   [
+    "o treime",
+    "un sfert",
+    "un întreg"
+   ],
+   "O doime este o jumătate.",
+   "🍕"
+  ],
+  [
+   "Cum se scrie o zecime?",
+   "1/10",
+   [
+    "10/1",
+    "1/9",
+    "2/10"
+   ],
+   "O zecime: 1 parte din 10, scriem 1/10.",
+   "✍️"
+  ],
+  [
+   "Împărțim pâinea în 5 părți egale. Cum se numește o parte?",
+   "o cincime",
+   [
+    "o pătrime",
+    "o șesime",
+    "o treime"
+   ],
+   "5 părți egale: fiecare este o cincime.",
+   "🍞"
+  ],
+  [
+   "Câte pătrimi formează un întreg?",
+   "4",
+   [
+    "1",
+    "5",
+    "3"
+   ],
+   "Întregul are 4 pătrimi: 4/4.",
+   "🟰"
+  ],
+  [
+   "Câte zecimi formează un întreg?",
+   "10",
+   [
+    "1",
+    "11",
+    "9"
+   ],
+   "Întregul are 10 zecimi: 10/10.",
+   "🟰"
+  ],
+  [
+   "Ce parte din bandă este colorată? 🟩⬜⬜⬜⬜",
+   "1/5",
+   [
+    "4/5",
+    "1/6",
+    "5/1"
+   ],
+   "Banda are 5 părți egale; e colorată una: 1/5.",
+   "🎀"
+  ],
+  [
+   "Câte jumătăți fac un întreg?",
+   "2",
+   [
+    "4",
+    "1",
+    "3"
+   ],
+   "2 jumătăți = un întreg.",
+   "🍎"
+  ],
+  [
+   "Ce parte din bandă este colorată? 🟩⬜⬜⬜",
+   "1/4",
+   [
+    "3/4",
+    "1/5",
+    "4/1"
+   ],
+   "Banda are 4 părți egale; e colorată una: 1/4.",
+   "🎀"
+  ]
+ ],
+ "normal": [
+  [
+   "Foaia are 8 bucăți egale. Ce parte sunt 2 bucăți?",
+   "2/8",
+   [
+    "8/2",
+    "2/9",
+    "6/8"
+   ],
+   "2 părți din 8: 2/8.",
+   "📄"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩⬜⬜⬜",
+   "3/6",
+   [
+    "3/3",
+    "6/3",
+    "1/6"
+   ],
+   "Sunt 6 părți egale; colorate 3: 3/6.",
+   "🎨"
+  ],
+  [
+   "Cum se citește fracția 3/4?",
+   "trei pătrimi",
+   [
+    "trei cincimi",
+    "o pătrime",
+    "patru treimi"
+   ],
+   "Numărul de jos dă numele bucății, cel de sus câte bucăți.",
+   "🗣️"
+  ],
+  [
+   "Luca împarte 40 de bomboane în 10 grămezi egale. Câte bomboane are o zecime din grămadă?",
+   "4",
+   [
+    "10",
+    "30",
+    "5"
+   ],
+   "40 : 10 = 4.",
+   "🍬"
+  ],
+  [
+   "Adevărat sau fals? 2 sferturi dintr-o pizza fac o jumătate.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "2/4 din pizza e cât jumătatea ei.",
+   "🍕"
+  ],
+  [
+   "Elena împarte 12 bomboane în 6 grămezi egale. Câte bomboane are o șesime din grămadă?",
+   "2",
+   [
+    "6",
+    "3",
+    "1"
+   ],
+   "12 : 6 = 2.",
+   "🍬"
+  ],
+  [
+   "Ana împarte 24 de bomboane în 6 grămezi egale. Câte bomboane are o șesime din grămadă?",
+   "4",
+   [
+    "6",
+    "18",
+    "5"
+   ],
+   "24 : 6 = 4.",
+   "🍬"
+  ],
+  [
+   "Pizza are 8 felii egale. Ce parte sunt 2 felii?",
+   "2/8",
+   [
+    "8/2",
+    "2/9",
+    "6/8"
+   ],
+   "2 părți din 8: 2/8.",
+   "🍕"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩⬜⬜",
+   "3/5",
+   [
+    "2/5",
+    "3/2",
+    "5/3"
+   ],
+   "Sunt 5 părți egale; colorate 3: 3/5.",
+   "🎨"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜",
+   "7/10",
+   [
+    "3/10",
+    "7/3",
+    "10/7"
+   ],
+   "Sunt 10 părți egale; colorate 7: 7/10.",
+   "🎨"
+  ],
+  [
+   "Plăcinta are 5 felii egale. Ce parte sunt 2 felii?",
+   "2/5",
+   [
+    "5/2",
+    "2/6",
+    "3/5"
+   ],
+   "2 părți din 5: 2/5.",
+   "🥧"
+  ],
+  [
+   "Foaia are 9 bucăți egale. Ce parte sunt 8 bucăți?",
+   "8/9",
+   [
+    "9/8",
+    "8/10",
+    "1/9"
+   ],
+   "8 părți din 9: 8/9.",
+   "📄"
+  ],
+  [
+   "O pâine se împarte egal la 4 frați. Ce parte primește fiecare?",
+   "1/4",
+   [
+    "4/1",
+    "1/3",
+    "3/4"
+   ],
+   "Fiecare primește o parte din 4: o pătrime.",
+   "🍞"
+  ],
+  [
+   "Cum se citește fracția 1/7?",
+   "o șeptime",
+   [
+    "o optime",
+    "șase șeptimi",
+    "un șeptim"
+   ],
+   "Numărul de jos dă numele bucății, cel de sus câte bucăți.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește fracția 5/8?",
+   "cinci optimi",
+   [
+    "cinci noimi",
+    "trei optimi",
+    "opt cincimi"
+   ],
+   "Numărul de jos dă numele bucății, cel de sus câte bucăți.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește fracția 4/6?",
+   "patru șesimi",
+   [
+    "patru șeptimi",
+    "două șesimi",
+    "șase pătrimi"
+   ],
+   "Numărul de jos dă numele bucății, cel de sus câte bucăți.",
+   "🗣️"
+  ],
+  [
+   "Cum se citește fracția 4/10?",
+   "patru zecimi",
+   [
+    "patru noimi",
+    "șase zecimi",
+    "zece pătrimi"
+   ],
+   "Numărul de jos dă numele bucății, cel de sus câte bucăți.",
+   "🗣️"
+  ],
+  [
+   "O pâine se împarte egal la 3 frați. Ce parte primește fiecare?",
+   "1/3",
+   [
+    "3/1",
+    "1/2",
+    "2/3"
+   ],
+   "Fiecare primește o parte din 3: o treime.",
+   "🍞"
+  ],
+  [
+   "Tort în 8 felii. Mănânci 3. Ce parte ai mâncat?",
+   "3/8",
+   [
+    "8/3",
+    "3/5",
+    "5/8"
+   ],
+   "3 felii din 8: 3/8.",
+   "🎂"
+  ],
+  [
+   "Elena împarte 30 de bomboane în 5 grămezi egale. Câte bomboane are o cincime din grămadă?",
+   "6",
+   [
+    "5",
+    "25",
+    "7"
+   ],
+   "30 : 5 = 6.",
+   "🍬"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩⬜⬜⬜⬜",
+   "3/7",
+   [
+    "4/7",
+    "3/4",
+    "7/3"
+   ],
+   "Sunt 7 părți egale; colorate 3: 3/7.",
+   "🎨"
+  ],
+  [
+   "Cum se citește fracția 3/8?",
+   "trei optimi",
+   [
+    "trei noimi",
+    "cinci optimi",
+    "opt treimi"
+   ],
+   "Numărul de jos dă numele bucății, cel de sus câte bucăți.",
+   "🗣️"
+  ],
+  [
+   "Ciocolata are 6 pătrățele. Câte pătrățele sunt o jumătate?",
+   "3",
+   [
+    "2",
+    "6",
+    "4"
+   ],
+   "6 : 2 = 3.",
+   "🍫"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩⬜",
+   "2/3",
+   [
+    "1/3",
+    "2/1",
+    "3/2"
+   ],
+   "Sunt 3 părți egale; colorate 2: 2/3.",
+   "🎨"
+  ],
+  [
+   "Ce cuvânt NU numește o parte a unui întreg?",
+   "dublu",
+   [
+    "treime",
+    "sfert",
+    "zecime"
+   ],
+   "Dublul înseamnă de 2 ori mai mult.",
+   "🔎"
+  ],
+  [
+   "Plăcinta are 6 felii egale. Ce parte sunt 3 felii?",
+   "3/6",
+   [
+    "6/3",
+    "3/7",
+    "1/6"
+   ],
+   "3 părți din 6: 3/6.",
+   "🥧"
+  ],
+  [
+   "Cum se citește fracția 2/4?",
+   "două pătrimi",
+   [
+    "două cincimi",
+    "două treimi",
+    "patru doimi"
+   ],
+   "Numărul de jos dă numele bucății, cel de sus câte bucăți.",
+   "🗣️"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩🟩🟩🟩🟩⬜⬜",
+   "7/9",
+   [
+    "2/9",
+    "7/2",
+    "9/7"
+   ],
+   "Sunt 9 părți egale; colorate 7: 7/9.",
+   "🎨"
+  ],
+  [
+   "O pâine se împarte egal la 8 frați. Ce parte primește fiecare?",
+   "1/8",
+   [
+    "8/1",
+    "1/7",
+    "7/8"
+   ],
+   "Fiecare primește o parte din 8: o optime.",
+   "🍞"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜",
+   "8/10",
+   [
+    "2/10",
+    "8/2",
+    "10/8"
+   ],
+   "Sunt 10 părți egale; colorate 8: 8/10.",
+   "🎨"
+  ],
+  [
+   "O pâine se împarte egal la 7 frați. Ce parte primește fiecare?",
+   "1/7",
+   [
+    "7/1",
+    "1/6",
+    "6/7"
+   ],
+   "Fiecare primește o parte din 7: o șeptime.",
+   "🍞"
+  ],
+  [
+   "Tortul are 6 felii egale. Ce parte sunt 5 felii?",
+   "5/6",
+   [
+    "6/5",
+    "5/7",
+    "1/6"
+   ],
+   "5 părți din 6: 5/6.",
+   "🎂"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩🟩⬜⬜⬜⬜⬜",
+   "4/9",
+   [
+    "5/9",
+    "4/5",
+    "9/4"
+   ],
+   "Sunt 9 părți egale; colorate 4: 4/9.",
+   "🎨"
+  ],
+  [
+   "Plăcinta are 6 felii egale. Ce parte sunt 5 felii?",
+   "5/6",
+   [
+    "6/5",
+    "5/7",
+    "1/6"
+   ],
+   "5 părți din 6: 5/6.",
+   "🥧"
+  ],
+  [
+   "Mărul are 4 bucăți egale. Ce parte sunt 2 bucăți?",
+   "2/4",
+   [
+    "4/2",
+    "2/5",
+    "1/4"
+   ],
+   "2 părți din 4: 2/4.",
+   "🍎"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩🟩⬜⬜",
+   "2/5",
+   [
+    "3/5",
+    "2/3",
+    "5/2"
+   ],
+   "Necolorate: 2 din 5.",
+   "🎨"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩🟩⬜⬜⬜",
+   "4/7",
+   [
+    "3/7",
+    "4/3",
+    "7/4"
+   ],
+   "Sunt 7 părți egale; colorate 4: 4/7.",
+   "🎨"
+  ],
+  [
+   "Luca împarte 30 de bomboane în 10 grămezi egale. Câte bomboane are o zecime din grămadă?",
+   "3",
+   [
+    "10",
+    "20",
+    "4"
+   ],
+   "30 : 10 = 3.",
+   "🍬"
+  ],
+  [
+   "O pizza tăiată în 8 felii egale. Câte felii sunt o pătrime?",
+   "2",
+   [
+    "4",
+    "1",
+    "8"
+   ],
+   "8 : 4 = 2 felii.",
+   "🍕"
+  ],
+  [
+   "Vlad împarte 48 de bomboane în 8 grămezi egale. Câte bomboane are o optime din grămadă?",
+   "6",
+   [
+    "8",
+    "40",
+    "7"
+   ],
+   "48 : 8 = 6.",
+   "🍬"
+  ],
+  [
+   "Matei împarte 8 bomboane în 4 grămezi egale. Câte bomboane are o pătrime din grămadă?",
+   "2",
+   [
+    "4",
+    "3",
+    "1"
+   ],
+   "8 : 4 = 2.",
+   "🍬"
+  ],
+  [
+   "Elena împarte 45 de bomboane în 9 grămezi egale. Câte bomboane are o noime din grămadă?",
+   "5",
+   [
+    "9",
+    "36",
+    "6"
+   ],
+   "45 : 9 = 5.",
+   "🍬"
+  ],
+  [
+   "Pentru a obține șesimi, împărțim întregul în…",
+   "6 părți egale",
+   [
+    "6 părți oarecare",
+    "3 părți egale",
+    "2 părți egale"
+   ],
+   "Șesime: 1 din 6 părți egale.",
+   "🔪"
+  ],
+  [
+   "Mănânci 3 felii dintr-o pizza tăiată în 4. Ce parte ai mâncat?",
+   "trei pătrimi",
+   [
+    "trei sferturi și una",
+    "patru treimi",
+    "o pătrime"
+   ],
+   "3 din 4: 3/4.",
+   "🍕"
+  ],
+  [
+   "Ce fracție e colorată? 🟩🟩🟩🟩🟩⬜",
+   "5/6",
+   [
+    "1/6",
+    "5/1",
+    "6/5"
+   ],
+   "Sunt 6 părți egale; colorate 5: 5/6.",
+   "🎨"
+  ],
+  [
+   "O pâine se împarte egal la 9 frați. Ce parte primește fiecare?",
+   "1/9",
+   [
+    "9/1",
+    "1/8",
+    "8/9"
+   ],
+   "Fiecare primește o parte din 9: o noime.",
+   "🍞"
+  ],
+  [
+   "Plăcinta are 8 felii egale. Ce parte sunt 5 felii?",
+   "5/8",
+   [
+    "8/5",
+    "5/9",
+    "3/8"
+   ],
+   "5 părți din 8: 5/8.",
+   "🥧"
+  ],
+  [
+   "Cum se citește fracția 6/10?",
+   "șase zecimi",
+   [
+    "șase noimi",
+    "patru zecimi",
+    "zece șesimi"
+   ],
+   "Numărul de jos dă numele bucății, cel de sus câte bucăți.",
+   "🗣️"
+  ],
+  [
+   "Ce întreg poți împărți ușor în doimi?",
+   "un măr",
+   [
+    "o minge de fotbal întreagă",
+    "o pisică",
+    "un ceas"
+   ],
+   "Mărul îl tăiem în 2 părți egale.",
+   "🍎"
+  ],
+  [
+   "Ciocolata are 5 pătrățele egale. Ce parte sunt 2 pătrățele?",
+   "2/5",
+   [
+    "5/2",
+    "2/6",
+    "3/5"
+   ],
+   "2 părți din 5: 2/5.",
+   "🍫"
+  ],
+  [
+   "Mihai împarte 18 bomboane în 9 grămezi egale. Câte bomboane are o noime din grămadă?",
+   "2",
+   [
+    "9",
+    "3",
+    "1"
+   ],
+   "18 : 9 = 2.",
+   "🍬"
+  ],
+  [
+   "Andrei împarte 27 de bomboane în 9 grămezi egale. Câte bomboane are o noime din grămadă?",
+   "3",
+   [
+    "9",
+    "18",
+    "4"
+   ],
+   "27 : 9 = 3.",
+   "🍬"
+  ],
+  [
+   "Ce parte este necolorată? 🟩⬜⬜⬜",
+   "3/4",
+   [
+    "1/4",
+    "3/1",
+    "1/3"
+   ],
+   "Necolorate: 3 din 4.",
+   "🎨"
+  ],
+  [
+   "Cum se citește fracția 2/5?",
+   "două cincimi",
+   [
+    "două șesimi",
+    "trei cincimi",
+    "cinci doimi"
+   ],
+   "Numărul de jos dă numele bucății, cel de sus câte bucăți.",
+   "🗣️"
+  ],
+  [
+   "O pâine se împarte egal la 10 frați. Ce parte primește fiecare?",
+   "1/10",
+   [
+    "10/1",
+    "1/9",
+    "9/10"
+   ],
+   "Fiecare primește o parte din 10: o zecime.",
+   "🍞"
+  ],
+  [
+   "Plăcinta are 4 felii egale. Ce parte sunt 2 felii?",
+   "2/4",
+   [
+    "4/2",
+    "2/5",
+    "1/4"
+   ],
+   "2 părți din 4: 2/4.",
+   "🥧"
+  ]
+ ],
+ "greu": [
+  [
+   "Un tort are 10 felii egale. S-a mâncat o felie. Ce parte a rămas?",
+   "9/10",
+   [
+    "1/10",
+    "9/1",
+    "10/9"
+   ],
+   "Au rămas 9 felii din 10: 9/10.",
+   "🎂"
+  ],
+  [
+   "Un tort are 5 felii egale. S-a mâncat o felie. Ce parte a rămas?",
+   "4/5",
+   [
+    "1/5",
+    "4/1",
+    "5/4"
+   ],
+   "Au rămas 4 felii din 5: 4/5.",
+   "🎂"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩🟩🟩🟩🟩🟩⬜⬜",
+   "2/9",
+   [
+    "7/9",
+    "2/7",
+    "9/2"
+   ],
+   "Necolorate: 2 din 9.",
+   "🎨"
+  ],
+  [
+   "Un tort are 10 felii egale. S-au mâncat 2 felii. Ce parte a rămas?",
+   "8/10",
+   [
+    "2/10",
+    "8/2",
+    "10/8"
+   ],
+   "Au rămas 8 felii din 10: 8/10.",
+   "🎂"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 2 felii egale, alta în 3. Care felie e mai mare?",
+   "o doime",
+   [
+    "o treime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Din 4 felii de pizza, 1 o mănânci tu și 1 fratele. Ce parte a rămas?",
+   "o doime",
+   [
+    "o pătrime",
+    "trei pătrimi",
+    "un întreg"
+   ],
+   "Au rămas 2 din 4, cât o jumătate.",
+   "🍕"
+  ],
+  [
+   "Ce e mai mult din aceeași pizza: o treime sau o șesime?",
+   "o treime",
+   [
+    "o șesime",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "Treimea e de 2 ori mai mare decât șesimea.",
+   "🍕"
+  ],
+  [
+   "Un tort are 7 felii egale. S-au mâncat 3 felii. Ce parte a rămas?",
+   "4/7",
+   [
+    "3/7",
+    "4/3",
+    "7/4"
+   ],
+   "Au rămas 4 felii din 7: 4/7.",
+   "🎂"
+  ],
+  [
+   "Dacă tăiem pizza în mai multe felii egale, fiecare felie devine…",
+   "mai mică",
+   [
+    "mai mare",
+    "la fel",
+    "mai grea"
+   ],
+   "Mai multe bucăți din același întreg: bucăți mai mici.",
+   "🍕"
+  ],
+  [
+   "Ce figură arată sferturi corect?",
+   "un pătrat tăiat în 4 pătrate egale",
+   [
+    "un pătrat tăiat în 4 bucăți diferite",
+    "un pătrat tăiat în 3 bucăți egale",
+    "un cerc tăiat în 2 jumătăți"
+   ],
+   "Sferturile sunt 4 părți egale.",
+   "🟦"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 5 felii egale, alta în 3. Care felie e mai mare?",
+   "o treime",
+   [
+    "o cincime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "O bandă de 12 cm se taie în treimi. Câți centimetri are o treime?",
+   "4 cm",
+   [
+    "3 cm",
+    "9 cm",
+    "6 cm"
+   ],
+   "12 : 3 = 4.",
+   "🎀"
+  ],
+  [
+   "Câte pătrimi sunt în 3 întregi?",
+   "12",
+   [
+    "4",
+    "7",
+    "3"
+   ],
+   "Un întreg are 4 pătrimi; 3 întregi: 3 × 4 = 12.",
+   "🍕"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩🟩🟩⬜⬜⬜⬜⬜",
+   "5/9",
+   [
+    "4/9",
+    "5/4",
+    "9/5"
+   ],
+   "Necolorate: 5 din 9.",
+   "🎨"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 6 felii egale, alta în 4. Care felie e mai mare?",
+   "o pătrime",
+   [
+    "o șesime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩🟩🟩🟩⬜",
+   "1/6",
+   [
+    "5/6",
+    "1/5",
+    "6/1"
+   ],
+   "Necolorate: 1 din 6.",
+   "🎨"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩⬜⬜⬜",
+   "3/5",
+   [
+    "2/5",
+    "3/2",
+    "5/3"
+   ],
+   "Necolorate: 3 din 5.",
+   "🎨"
+  ],
+  [
+   "Un tort are 10 felii egale. S-au mâncat 3 felii. Ce parte a rămas?",
+   "7/10",
+   [
+    "3/10",
+    "7/3",
+    "10/7"
+   ],
+   "Au rămas 7 felii din 10: 7/10.",
+   "🎂"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 6 felii egale, alta în 2. Care felie e mai mare?",
+   "o doime",
+   [
+    "o șesime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 5 felii egale, alta în 10. Care felie e mai mare?",
+   "o cincime",
+   [
+    "o zecime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Ce parte este necolorată? 🟩⬜⬜",
+   "2/3",
+   [
+    "1/3",
+    "2/1",
+    "3/2"
+   ],
+   "Necolorate: 2 din 3.",
+   "🎨"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 3 felii egale, alta în 10. Care felie e mai mare?",
+   "o treime",
+   [
+    "o zecime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Ana a mâncat o jumătate de măr, Ion cealaltă jumătate. Cât au mâncat împreună?",
+   "un măr întreg",
+   [
+    "o jumătate",
+    "un sfert",
+    "două mere"
+   ],
+   "2 jumătăți = un întreg.",
+   "🍎"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩⬜",
+   "1/3",
+   [
+    "2/3",
+    "1/2",
+    "3/1"
+   ],
+   "Necolorate: 1 din 3.",
+   "🎨"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜",
+   "7/10",
+   [
+    "3/10",
+    "7/3",
+    "10/7"
+   ],
+   "Necolorate: 7 din 10.",
+   "🎨"
+  ],
+  [
+   "Câte cincimi sunt în 3 întregi?",
+   "15",
+   [
+    "5",
+    "8",
+    "3"
+   ],
+   "Un întreg are 5 cincimi; 3 întregi: 3 × 5 = 15.",
+   "🍕"
+  ],
+  [
+   "Câte optimi sunt într-o jumătate?",
+   "4",
+   [
+    "2",
+    "8",
+    "6"
+   ],
+   "Jumătatea lui 8 este 4.",
+   "🍕"
+  ],
+  [
+   "Câte pătrimi sunt în 2 întregi?",
+   "8",
+   [
+    "4",
+    "6",
+    "2"
+   ],
+   "Un întreg are 4 pătrimi; 2 întregi: 2 × 4 = 8.",
+   "🍕"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 2 felii egale, alta în 4. Care felie e mai mare?",
+   "o doime",
+   [
+    "o pătrime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Un tort are 9 felii egale. S-au mâncat 2 felii. Ce parte a rămas?",
+   "7/9",
+   [
+    "2/9",
+    "7/2",
+    "9/7"
+   ],
+   "Au rămas 7 felii din 9: 7/9.",
+   "🎂"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜",
+   "2/10",
+   [
+    "8/10",
+    "2/8",
+    "10/2"
+   ],
+   "Necolorate: 2 din 10.",
+   "🎨"
+  ],
+  [
+   "Câte doimi sunt în 3 întregi?",
+   "6",
+   [
+    "2",
+    "5",
+    "3"
+   ],
+   "Un întreg are 2 doimi; 3 întregi: 3 × 2 = 6.",
+   "🍕"
+  ],
+  [
+   "Un tort are 5 felii egale. S-au mâncat 2 felii. Ce parte a rămas?",
+   "3/5",
+   [
+    "2/5",
+    "3/2",
+    "5/3"
+   ],
+   "Au rămas 3 felii din 5: 3/5.",
+   "🎂"
+  ],
+  [
+   "Câte treimi sunt în 3 întregi?",
+   "9",
+   [
+    "3",
+    "6",
+    "10"
+   ],
+   "Un întreg are 3 treimi; 3 întregi: 3 × 3 = 9.",
+   "🍕"
+  ],
+  [
+   "Un tort are 9 felii egale. S-au mâncat 4 felii. Ce parte a rămas?",
+   "5/9",
+   [
+    "4/9",
+    "5/4",
+    "9/5"
+   ],
+   "Au rămas 5 felii din 9: 5/9.",
+   "🎂"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 8 felii egale, alta în 5. Care felie e mai mare?",
+   "o cincime",
+   [
+    "o optime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Câte zecimi îi lipsesc lui 7/10 până la un întreg?",
+   "3",
+   [
+    "7",
+    "10",
+    "17"
+   ],
+   "10 − 7 = 3 zecimi.",
+   "🔟"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩🟩🟩🟩🟩⬜",
+   "1/7",
+   [
+    "6/7",
+    "1/6",
+    "7/1"
+   ],
+   "Necolorate: 1 din 7.",
+   "🎨"
+  ],
+  [
+   "Un tort are 5 felii egale. S-au mâncat 3 felii. Ce parte a rămas?",
+   "2/5",
+   [
+    "3/5",
+    "2/3",
+    "5/2"
+   ],
+   "Au rămas 2 felii din 5: 2/5.",
+   "🎂"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩🟩🟩⬜⬜⬜",
+   "3/7",
+   [
+    "4/7",
+    "3/4",
+    "7/3"
+   ],
+   "Necolorate: 3 din 7.",
+   "🎨"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 2 felii egale, alta în 10. Care felie e mai mare?",
+   "o doime",
+   [
+    "o zecime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Câte treimi sunt în 2 întregi?",
+   "6",
+   [
+    "3",
+    "5",
+    "2"
+   ],
+   "Un întreg are 3 treimi; 2 întregi: 2 × 3 = 6.",
+   "🍕"
+  ],
+  [
+   "Ce parte este necolorată? 🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜",
+   "9/10",
+   [
+    "1/10",
+    "9/1",
+    "10/9"
+   ],
+   "Necolorate: 9 din 10.",
+   "🎨"
+  ],
+  [
+   "Un tort are 8 felii egale. S-au mâncat 4 felii. Ce parte a rămas?",
+   "4/8",
+   [
+    "4/4",
+    "8/4",
+    "1/8"
+   ],
+   "Au rămas 4 felii din 8: 4/8.",
+   "🎂"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 10 felii egale, alta în 8. Care felie e mai mare?",
+   "o optime",
+   [
+    "o zecime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Câte cincimi sunt în 2 întregi?",
+   "10",
+   [
+    "5",
+    "7",
+    "2"
+   ],
+   "Un întreg are 5 cincimi; 2 întregi: 2 × 5 = 10.",
+   "🍕"
+  ],
+  [
+   "Un tort are 4 felii egale. S-au mâncat 2 felii. Ce parte a rămas?",
+   "2/4",
+   [
+    "2/2",
+    "4/2",
+    "1/4"
+   ],
+   "Au rămas 2 felii din 4: 2/4.",
+   "🎂"
+  ],
+  [
+   "Adevărat sau fals? O zecime dintr-un tort e mai mare decât o doime din același tort.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cu cât sunt mai multe părți, cu atât sunt mai mici.",
+   "🎂"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 2 felii egale, alta în 6. Care felie e mai mare?",
+   "o doime",
+   [
+    "o șesime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 6 felii egale, alta în 10. Care felie e mai mare?",
+   "o șesime",
+   [
+    "o zecime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "Adevărat sau fals? 2 pătrimi fac o doime.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "2/4 este cât jumătatea întregului.",
+   "🍕"
+  ],
+  [
+   "Ce parte este necolorată? 🟩⬜⬜⬜⬜",
+   "4/5",
+   [
+    "1/5",
+    "4/1",
+    "5/4"
+   ],
+   "Necolorate: 4 din 5.",
+   "🎨"
+  ],
+  [
+   "Ce parte este necolorată? 🟩🟩🟩🟩🟩🟩⬜⬜⬜",
+   "3/9",
+   [
+    "6/9",
+    "3/6",
+    "9/3"
+   ],
+   "Necolorate: 3 din 9.",
+   "🎨"
+  ],
+  [
+   "Un tort are 6 felii egale. S-a mâncat o felie. Ce parte a rămas?",
+   "5/6",
+   [
+    "1/6",
+    "5/1",
+    "6/5"
+   ],
+   "Au rămas 5 felii din 6: 5/6.",
+   "🎂"
+  ],
+  [
+   "Două pizze la fel de mari: una tăiată în 6 felii egale, alta în 3. Care felie e mai mare?",
+   "o treime",
+   [
+    "o șesime",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Cu cât tăiem în mai puține părți, cu atât bucata e mai mare.",
+   "🍕"
+  ],
+  [
+   "O ciocolată de 10 pătrățele. Mănânci o cincime. Câte pătrățele ai mâncat?",
+   "2",
+   [
+    "5",
+    "1",
+    "10"
+   ],
+   "10 : 5 = 2.",
+   "🍫"
+  ]
+ ]
+}

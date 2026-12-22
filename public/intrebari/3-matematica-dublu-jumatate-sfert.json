@@ -1,0 +1,1846 @@
+{
+ "id": "3-matematica-dublu-jumatate-sfert",
+ "titlu": "Dublul, triplul, jumătatea, sfertul; de câteva ori mai mult / mai puțin",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "14 cu 5 mai mult = ?",
+   "19",
+   [
+    "70",
+    "9",
+    "20"
+   ],
+   "„Cu 5 mai mult” înseamnă adunare: 14 + 5 = 19.",
+   "➕"
+  ],
+  [
+   "Triplul lui 2 = ?",
+   "6",
+   [
+    "5",
+    "4",
+    "9"
+   ],
+   "Triplul înseamnă de 3 ori: 3 × 2 = 6.",
+   "✖️"
+  ],
+  [
+   "Un caiet costă 12 lei. Cât este triplul prețului?",
+   "36 lei",
+   [
+    "15 lei",
+    "24 lei",
+    "4 lei"
+   ],
+   "3 × 12 = 36.",
+   "📒"
+  ],
+  [
+   "Sfertul lui 24 = ?",
+   "6",
+   [
+    "12",
+    "20",
+    "7"
+   ],
+   "Sfertul înseamnă împărțit la 4: 24 : 4 = 6.",
+   "🍕"
+  ],
+  [
+   "Dublul lui 24 = ?",
+   "48",
+   [
+    "26",
+    "72",
+    "24"
+   ],
+   "Dublul înseamnă de 2 ori: 2 × 24 = 48.",
+   "✖️"
+  ],
+  [
+   "Triplul lui 8 = ?",
+   "24",
+   [
+    "11",
+    "16",
+    "27"
+   ],
+   "Triplul înseamnă de 3 ori: 3 × 8 = 24.",
+   "✖️"
+  ],
+  [
+   "Triplul unui număr înseamnă numărul luat de…",
+   "trei ori",
+   [
+    "două ori",
+    "patru ori",
+    "cinci ori"
+   ],
+   "Triplul = de 3 ori.",
+   "🔺"
+  ],
+  [
+   "Jumătatea lui 26 = ?",
+   "13",
+   [
+    "24",
+    "52",
+    "14"
+   ],
+   "Jumătatea înseamnă împărțit la 2: 26 : 2 = 13.",
+   "✂️"
+  ],
+  [
+   "5 de 2 ori mai mult = ?",
+   "10",
+   [
+    "7",
+    "12",
+    "3"
+   ],
+   "„De 2 ori mai mult” înseamnă înmulțire: 5 × 2 = 10.",
+   "✖️"
+  ],
+  [
+   "Triplul lui 3 = ?",
+   "9",
+   [
+    "6",
+    "12",
+    "10"
+   ],
+   "Triplul înseamnă de 3 ori: 3 × 3 = 9.",
+   "✖️"
+  ],
+  [
+   "Jumătatea lui 42 = ?",
+   "21",
+   [
+    "40",
+    "84",
+    "22"
+   ],
+   "Jumătatea înseamnă împărțit la 2: 42 : 2 = 21.",
+   "✂️"
+  ],
+  [
+   "Adevărat sau fals? Jumătatea lui 10 este 5.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "10 : 2 = 5.",
+   "✂️"
+  ],
+  [
+   "Jumătatea lui 16 = ?",
+   "8",
+   [
+    "14",
+    "32",
+    "9"
+   ],
+   "Jumătatea înseamnă împărțit la 2: 16 : 2 = 8.",
+   "✂️"
+  ],
+  [
+   "Dublul lui 7 = ?",
+   "14",
+   [
+    "9",
+    "21",
+    "7"
+   ],
+   "Dublul înseamnă de 2 ori: 2 × 7 = 14.",
+   "✖️"
+  ],
+  [
+   "10 de 3 ori mai mult = ?",
+   "30",
+   [
+    "13",
+    "33",
+    "7"
+   ],
+   "„De 3 ori mai mult” înseamnă înmulțire: 10 × 3 = 30.",
+   "✖️"
+  ],
+  [
+   "5 cu 5 mai mult = ?",
+   "10",
+   [
+    "25",
+    "0",
+    "11"
+   ],
+   "„Cu 5 mai mult” înseamnă adunare: 5 + 5 = 10.",
+   "➕"
+  ],
+  [
+   "7 de 3 ori mai mult = ?",
+   "21",
+   [
+    "10",
+    "24",
+    "4"
+   ],
+   "„De 3 ori mai mult” înseamnă înmulțire: 7 × 3 = 21.",
+   "✖️"
+  ],
+  [
+   "O pizza tăiată în 4 părți egale. O parte este…",
+   "un sfert",
+   [
+    "o jumătate",
+    "un dublu",
+    "o treime"
+   ],
+   "Patru părți egale: fiecare e un sfert.",
+   "🍕"
+  ],
+  [
+   "Sfertul lui 20 = ?",
+   "5",
+   [
+    "10",
+    "16",
+    "6"
+   ],
+   "Sfertul înseamnă împărțit la 4: 20 : 4 = 5.",
+   "🍕"
+  ],
+  [
+   "Sfertul este jumătatea…",
+   "jumătății",
+   [
+    "dublului",
+    "triplului",
+    "numărului"
+   ],
+   "Împărțim la 2 de două ori.",
+   "🍕"
+  ],
+  [
+   "Sfertul lui 16 = ?",
+   "4",
+   [
+    "8",
+    "12",
+    "5"
+   ],
+   "Sfertul înseamnă împărțit la 4: 16 : 4 = 4.",
+   "🍕"
+  ],
+  [
+   "Jumătatea lui 6 = ?",
+   "3",
+   [
+    "4",
+    "12",
+    "2"
+   ],
+   "Jumătatea înseamnă împărțit la 2: 6 : 2 = 3.",
+   "✂️"
+  ],
+  [
+   "Un caiet costă 12 lei. Cât costă dublul prețului?",
+   "24 lei",
+   [
+    "14 lei",
+    "36 lei",
+    "6 lei"
+   ],
+   "2 × 12 = 24.",
+   "📒"
+  ],
+  [
+   "Sfertul lui 8 = ?",
+   "2",
+   [
+    "4",
+    "3",
+    "12"
+   ],
+   "Sfertul înseamnă împărțit la 4: 8 : 4 = 2.",
+   "🍕"
+  ],
+  [
+   "10 cu 2 mai mult = ?",
+   "12",
+   [
+    "20",
+    "8",
+    "13"
+   ],
+   "„Cu 2 mai mult” înseamnă adunare: 10 + 2 = 12.",
+   "➕"
+  ],
+  [
+   "7 cu 2 mai mult = ?",
+   "9",
+   [
+    "14",
+    "5",
+    "10"
+   ],
+   "„Cu 2 mai mult” înseamnă adunare: 7 + 2 = 9.",
+   "➕"
+  ],
+  [
+   "„De 3 ori mai puțin” înseamnă că facem o…",
+   "împărțire",
+   [
+    "scădere",
+    "adunare",
+    "înmulțire"
+   ],
+   "De … ori mai puțin: împărțim.",
+   "➗"
+  ],
+  [
+   "Dublul lui 2 = ?",
+   "4",
+   [
+    "6",
+    "2",
+    "5"
+   ],
+   "Dublul înseamnă de 2 ori: 2 × 2 = 4.",
+   "✖️"
+  ],
+  [
+   "Triplul lui 7 = ?",
+   "21",
+   [
+    "10",
+    "14",
+    "24"
+   ],
+   "Triplul înseamnă de 3 ori: 3 × 7 = 21.",
+   "✖️"
+  ],
+  [
+   "10 de 2 ori mai mult = ?",
+   "20",
+   [
+    "12",
+    "22",
+    "8"
+   ],
+   "„De 2 ori mai mult” înseamnă înmulțire: 10 × 2 = 20.",
+   "✖️"
+  ],
+  [
+   "Jumătatea unui număr o aflăm împărțind la…",
+   "2",
+   [
+    "3",
+    "4",
+    "10"
+   ],
+   "Jumătatea = împărțit la 2.",
+   "✂️"
+  ],
+  [
+   "Dublul lui 22 = ?",
+   "44",
+   [
+    "24",
+    "66",
+    "22"
+   ],
+   "Dublul înseamnă de 2 ori: 2 × 22 = 44.",
+   "✖️"
+  ],
+  [
+   "Triplul lui 6 = ?",
+   "18",
+   [
+    "9",
+    "12",
+    "21"
+   ],
+   "Triplul înseamnă de 3 ori: 3 × 6 = 18.",
+   "✖️"
+  ],
+  [
+   "Dublul lui 12 = ?",
+   "24",
+   [
+    "14",
+    "36",
+    "12"
+   ],
+   "Dublul înseamnă de 2 ori: 2 × 12 = 24.",
+   "✖️"
+  ],
+  [
+   "Jumătatea lui 60 este 30. Cât este dublul lui 30?",
+   "60",
+   [
+    "15",
+    "32",
+    "90"
+   ],
+   "Dublul și jumătatea se desfac una pe alta.",
+   "🔄"
+  ],
+  [
+   "Jumătatea lui 30 = ?",
+   "15",
+   [
+    "28",
+    "60",
+    "16"
+   ],
+   "Jumătatea înseamnă împărțit la 2: 30 : 2 = 15.",
+   "✂️"
+  ],
+  [
+   "Dublul lui 15 = ?",
+   "30",
+   [
+    "17",
+    "45",
+    "15"
+   ],
+   "Dublul înseamnă de 2 ori: 2 × 15 = 30.",
+   "✖️"
+  ],
+  [
+   "9 de 2 ori mai mult = ?",
+   "18",
+   [
+    "11",
+    "20",
+    "7"
+   ],
+   "„De 2 ori mai mult” înseamnă înmulțire: 9 × 2 = 18.",
+   "✖️"
+  ],
+  [
+   "Jumătatea lui 38 = ?",
+   "19",
+   [
+    "36",
+    "76",
+    "20"
+   ],
+   "Jumătatea înseamnă împărțit la 2: 38 : 2 = 19.",
+   "✂️"
+  ],
+  [
+   "„Cu 3 mai puțin” înseamnă că facem o…",
+   "scădere",
+   [
+    "adunare",
+    "înmulțire",
+    "împărțire"
+   ],
+   "Cu … mai puțin: scădem.",
+   "➖"
+  ],
+  [
+   "13 cu 2 mai mult = ?",
+   "15",
+   [
+    "26",
+    "11",
+    "16"
+   ],
+   "„Cu 2 mai mult” înseamnă adunare: 13 + 2 = 15.",
+   "➕"
+  ],
+  [
+   "Jumătatea lui 22 = ?",
+   "11",
+   [
+    "20",
+    "44",
+    "12"
+   ],
+   "Jumătatea înseamnă împărțit la 2: 22 : 2 = 11.",
+   "✂️"
+  ],
+  [
+   "Dublul lui 8 = ?",
+   "16",
+   [
+    "10",
+    "24",
+    "8"
+   ],
+   "Dublul înseamnă de 2 ori: 2 × 8 = 16.",
+   "✖️"
+  ],
+  [
+   "„De 3 ori mai mult” înseamnă că facem o…",
+   "înmulțire",
+   [
+    "adunare",
+    "scădere",
+    "împărțire"
+   ],
+   "De … ori mai mult: înmulțim.",
+   "✖️"
+  ],
+  [
+   "Dublul unui număr înseamnă numărul luat de…",
+   "două ori",
+   [
+    "trei ori",
+    "patru ori",
+    "zece ori"
+   ],
+   "Dublul = de 2 ori.",
+   "✌️"
+  ],
+  [
+   "12 cu 2 mai mult = ?",
+   "14",
+   [
+    "24",
+    "10",
+    "15"
+   ],
+   "„Cu 2 mai mult” înseamnă adunare: 12 + 2 = 14.",
+   "➕"
+  ],
+  [
+   "Dublul lui 16 = ?",
+   "32",
+   [
+    "18",
+    "48",
+    "16"
+   ],
+   "Dublul înseamnă de 2 ori: 2 × 16 = 32.",
+   "✖️"
+  ],
+  [
+   "4 de 3 ori mai mult = ?",
+   "12",
+   [
+    "7",
+    "15",
+    "1"
+   ],
+   "„De 3 ori mai mult” înseamnă înmulțire: 4 × 3 = 12.",
+   "✖️"
+  ],
+  [
+   "Triplul lui 9 = ?",
+   "27",
+   [
+    "12",
+    "18",
+    "30"
+   ],
+   "Triplul înseamnă de 3 ori: 3 × 9 = 27.",
+   "✖️"
+  ],
+  [
+   "Sfertul unui număr îl aflăm împărțind la…",
+   "4",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "Sfertul = împărțit la 4.",
+   "🍕"
+  ],
+  [
+   "4 de 4 ori mai mult = ?",
+   "16",
+   [
+    "8",
+    "20",
+    "0"
+   ],
+   "„De 4 ori mai mult” înseamnă înmulțire: 4 × 4 = 16.",
+   "✖️"
+  ],
+  [
+   "Jumătatea lui 32 = ?",
+   "16",
+   [
+    "30",
+    "64",
+    "17"
+   ],
+   "Jumătatea înseamnă împărțit la 2: 32 : 2 = 16.",
+   "✂️"
+  ],
+  [
+   "7 cu 4 mai mult = ?",
+   "11",
+   [
+    "28",
+    "3",
+    "12"
+   ],
+   "„Cu 4 mai mult” înseamnă adunare: 7 + 4 = 11.",
+   "➕"
+  ],
+  [
+   "„Cu 3 mai mult” înseamnă că facem o…",
+   "adunare",
+   [
+    "înmulțire",
+    "scădere",
+    "împărțire"
+   ],
+   "Cu … mai mult: adunăm.",
+   "➕"
+  ],
+  [
+   "Triplul lui 5 = ?",
+   "15",
+   [
+    "8",
+    "10",
+    "18"
+   ],
+   "Triplul înseamnă de 3 ori: 3 × 5 = 15.",
+   "✖️"
+  ],
+  [
+   "Adevărat sau fals? Dublul lui 7 este 9.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Dublul lui 7 este 2 × 7 = 14.",
+   "✖️"
+  ]
+ ],
+ "normal": [
+  [
+   "Dublul lui 40 = ?",
+   "80",
+   [
+    "42",
+    "90",
+    "70"
+   ],
+   "2 × 40 = 80.",
+   "✖️"
+  ],
+  [
+   "Daria are 12 bile. Ion are de 2 ori mai multe. Câte bile are Ion?",
+   "24",
+   [
+    "14",
+    "22",
+    "10"
+   ],
+   "De 2 ori mai multe: 12 × 2 = 24.",
+   "🔵"
+  ],
+  [
+   "Triplul lui 15 = ?",
+   "45",
+   [
+    "18",
+    "30",
+    "55"
+   ],
+   "3 × 15 = 45.",
+   "✖️"
+  ],
+  [
+   "Ai 24 de lei. Fratele are de 4 ori mai puțini lei. Câți lei are?",
+   "6",
+   [
+    "20",
+    "28",
+    "7"
+   ],
+   "De 4 ori mai puțin: 24 : 4 = 6.",
+   "💰"
+  ],
+  [
+   "Adevărat sau fals? Sfertul lui 48 este 12.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "48 : 4 = 12.",
+   "🍕"
+  ],
+  [
+   "Ai 19 lei. Sora are cu 4 lei mai puțin. Câți lei are?",
+   "15",
+   [
+    "23",
+    "14",
+    "16"
+   ],
+   "Cu 4 mai puțin: 19 − 4 = 15.",
+   "💰"
+  ],
+  [
+   "Dublul lui 20 = ?",
+   "40",
+   [
+    "22",
+    "50",
+    "30"
+   ],
+   "2 × 20 = 40.",
+   "✖️"
+  ],
+  [
+   "Ion are 8 timbre. Luca are cu 2 mai multe. Câte timbre are Luca?",
+   "10",
+   [
+    "16",
+    "6",
+    "11"
+   ],
+   "Cu 2 mai multe: 8 + 2 = 10.",
+   "📮"
+  ],
+  [
+   "Ioana are 12 bile. Ana are de 5 ori mai multe. Câte bile are Ana?",
+   "60",
+   [
+    "17",
+    "55",
+    "7"
+   ],
+   "De 5 ori mai multe: 12 × 5 = 60.",
+   "🔵"
+  ],
+  [
+   "Triplul lui 13 = ?",
+   "39",
+   [
+    "16",
+    "26",
+    "49"
+   ],
+   "3 × 13 = 39.",
+   "✖️"
+  ],
+  [
+   "Sfertul lui 64 = ?",
+   "16",
+   [
+    "32",
+    "20",
+    "60"
+   ],
+   "Jumătatea lui 64 e 32, iar jumătatea lui 32 e 16.",
+   "🍕"
+  ],
+  [
+   "Dublul lui 28 = ?",
+   "56",
+   [
+    "30",
+    "66",
+    "46"
+   ],
+   "Dublul lui 20 e 40, al lui 8 e 16: 56.",
+   "✖️"
+  ],
+  [
+   "Luca are 12 timbre. Ioana are cu 3 mai multe. Câte timbre are Ioana?",
+   "15",
+   [
+    "36",
+    "9",
+    "16"
+   ],
+   "Cu 3 mai multe: 12 + 3 = 15.",
+   "📮"
+  ],
+  [
+   "Ioana are 14 timbre. Ion are cu 2 mai multe. Câte timbre are Ion?",
+   "16",
+   [
+    "28",
+    "12",
+    "17"
+   ],
+   "Cu 2 mai multe: 14 + 2 = 16.",
+   "📮"
+  ],
+  [
+   "Jumătatea lui 62 = ?",
+   "31",
+   [
+    "41",
+    "21",
+    "36"
+   ],
+   "62 : 2 = 31.",
+   "✂️"
+  ],
+  [
+   "Vlad are 8 bile. Daria are de 2 ori mai multe. Câte bile are Daria?",
+   "16",
+   [
+    "10",
+    "14",
+    "6"
+   ],
+   "De 2 ori mai multe: 8 × 2 = 16.",
+   "🔵"
+  ],
+  [
+   "Mihai are 7 bile. Luca are de 3 ori mai multe. Câte bile are Luca?",
+   "21",
+   [
+    "10",
+    "18",
+    "4"
+   ],
+   "De 3 ori mai multe: 7 × 3 = 21.",
+   "🔵"
+  ],
+  [
+   "Jumătatea lui 40 = ?",
+   "20",
+   [
+    "30",
+    "10",
+    "25"
+   ],
+   "40 : 2 = 20.",
+   "✂️"
+  ],
+  [
+   "Ai 9 lei. Fratele are de 3 ori mai puțini lei. Câți lei are?",
+   "3",
+   [
+    "6",
+    "12",
+    "4"
+   ],
+   "De 3 ori mai puțin: 9 : 3 = 3.",
+   "💰"
+  ],
+  [
+   "Ce cuvinte arată o înmulțire?",
+   "de 5 ori mai mult",
+   [
+    "cu 5 mai mult",
+    "cu 5 mai puțin",
+    "de 5 ori mai puțin"
+   ],
+   "De … ori mai mult: înmulțim.",
+   "✖️"
+  ],
+  [
+   "Sfertul lui 68 = ?",
+   "17",
+   [
+    "34",
+    "21",
+    "64"
+   ],
+   "Jumătatea lui 68 e 34, iar jumătatea lui 34 e 17.",
+   "🍕"
+  ],
+  [
+   "Jumătatea lui 84 = ?",
+   "42",
+   [
+    "44",
+    "24",
+    "82"
+   ],
+   "Jumătatea lui 80 e 40, a lui 4 e 2: 42.",
+   "✂️"
+  ],
+  [
+   "Ai 36 de lei. Fratele are de 4 ori mai puțini lei. Câți lei are?",
+   "9",
+   [
+    "32",
+    "40",
+    "10"
+   ],
+   "De 4 ori mai puțin: 36 : 4 = 9.",
+   "💰"
+  ],
+  [
+   "Triplul lui 30 = ?",
+   "90",
+   [
+    "33",
+    "60",
+    "100"
+   ],
+   "3 × 30 = 90.",
+   "✖️"
+  ],
+  [
+   "🍎 Un pom are 15 mere. Alt pom are de 3 ori mai multe. Câte mere are al doilea pom?",
+   "45",
+   [
+    "18",
+    "5",
+    "12"
+   ],
+   "3 × 15 = 45.",
+   "🍎"
+  ],
+  [
+   "Ce cuvinte arată o împărțire?",
+   "a împărțit în mod egal",
+   [
+    "cu 4 mai mult",
+    "de 4 ori mai mult",
+    "au împreună"
+   ],
+   "Distribuirea în mod egal înseamnă împărțire.",
+   "➗"
+  ],
+  [
+   "Radu are 10 bile. Daria are de 5 ori mai multe. Câte bile are Daria?",
+   "50",
+   [
+    "15",
+    "45",
+    "5"
+   ],
+   "De 5 ori mai multe: 10 × 5 = 50.",
+   "🔵"
+  ],
+  [
+   "Ce număr are triplul 27?",
+   "9",
+   [
+    "81",
+    "24",
+    "30"
+   ],
+   "27 : 3 = 9.",
+   "🔄"
+  ],
+  [
+   "Ai 40 de lei. Fratele are de 5 ori mai puțini lei. Câți lei are?",
+   "8",
+   [
+    "35",
+    "45",
+    "9"
+   ],
+   "De 5 ori mai puțin: 40 : 5 = 8.",
+   "💰"
+  ],
+  [
+   "Sfertul lui 100 = ?",
+   "25",
+   [
+    "50",
+    "20",
+    "40"
+   ],
+   "100 : 2 = 50; 50 : 2 = 25.",
+   "🍕"
+  ],
+  [
+   "Jumătatea lui 36 = ?",
+   "18",
+   [
+    "28",
+    "8",
+    "23"
+   ],
+   "36 : 2 = 18.",
+   "✂️"
+  ],
+  [
+   "Dublul lui 35 = ?",
+   "70",
+   [
+    "65",
+    "37",
+    "60"
+   ],
+   "Dublul lui 30 e 60, al lui 5 e 10: 70.",
+   "✖️"
+  ],
+  [
+   "Ce număr are dublul 50?",
+   "25",
+   [
+    "100",
+    "52",
+    "48"
+   ],
+   "Jumătatea lui 50 este 25.",
+   "🔄"
+  ],
+  [
+   "Luca are 12 bile. Ion are de 2 ori mai multe. Câte bile are Ion?",
+   "24",
+   [
+    "14",
+    "22",
+    "10"
+   ],
+   "De 2 ori mai multe: 12 × 2 = 24.",
+   "🔵"
+  ],
+  [
+   "Radu are 12 timbre. Andrei are cu 5 mai multe. Câte timbre are Andrei?",
+   "17",
+   [
+    "60",
+    "7",
+    "18"
+   ],
+   "Cu 5 mai multe: 12 + 5 = 17.",
+   "📮"
+  ],
+  [
+   "Sfertul lui 52 = ?",
+   "13",
+   [
+    "26",
+    "17",
+    "48"
+   ],
+   "Jumătatea lui 52 e 26, iar jumătatea lui 26 e 13.",
+   "🍕"
+  ],
+  [
+   "Jumătatea lui 50 = ?",
+   "25",
+   [
+    "35",
+    "15",
+    "30"
+   ],
+   "50 : 2 = 25.",
+   "✂️"
+  ],
+  [
+   "Elena are 16 timbre. Ioana are cu 2 mai multe. Câte timbre are Ioana?",
+   "18",
+   [
+    "32",
+    "14",
+    "19"
+   ],
+   "Cu 2 mai multe: 16 + 2 = 18.",
+   "📮"
+  ],
+  [
+   "Ai 16 lei. Fratele are de 2 ori mai puțini lei. Câți lei are?",
+   "8",
+   [
+    "14",
+    "18",
+    "9"
+   ],
+   "De 2 ori mai puțin: 16 : 2 = 8.",
+   "💰"
+  ],
+  [
+   "Triplul lui 24 = ?",
+   "72",
+   [
+    "27",
+    "48",
+    "82"
+   ],
+   "3 × 24 = 72.",
+   "✖️"
+  ],
+  [
+   "Ai 16 lei. Sora are cu 6 lei mai puțin. Câți lei are?",
+   "10",
+   [
+    "22",
+    "9",
+    "11"
+   ],
+   "Cu 6 mai puțin: 16 − 6 = 10.",
+   "💰"
+  ],
+  [
+   "Ai 18 lei. Fratele are de 3 ori mai puțini lei. Câți lei are?",
+   "6",
+   [
+    "15",
+    "21",
+    "7"
+   ],
+   "De 3 ori mai puțin: 18 : 3 = 6.",
+   "💰"
+  ],
+  [
+   "Triplul lui 33 = ?",
+   "99",
+   [
+    "36",
+    "66",
+    "96"
+   ],
+   "3 × 33 = 99.",
+   "✖️"
+  ],
+  [
+   "Ai 16 lei. Sora are cu 4 lei mai puțin. Câți lei are?",
+   "12",
+   [
+    "20",
+    "11",
+    "13"
+   ],
+   "Cu 4 mai puțin: 16 − 4 = 12.",
+   "💰"
+  ],
+  [
+   "Dublul lui 49 = ?",
+   "98",
+   [
+    "51",
+    "88",
+    "99"
+   ],
+   "Dublul lui 40 e 80, al lui 9 e 18: 98.",
+   "✖️"
+  ],
+  [
+   "Ce număr are sfertul 10?",
+   "40",
+   [
+    "20",
+    "14",
+    "6"
+   ],
+   "4 × 10 = 40.",
+   "🔄"
+  ],
+  [
+   "Ai 30 de lei. Sora are cu 5 lei mai puțin. Câți lei are?",
+   "25",
+   [
+    "35",
+    "24",
+    "26"
+   ],
+   "Cu 5 mai puțin: 30 − 5 = 25.",
+   "💰"
+  ],
+  [
+   "Ion are 14 timbre. Daria are cu 3 mai multe. Câte timbre are Daria?",
+   "17",
+   [
+    "42",
+    "11",
+    "18"
+   ],
+   "Cu 3 mai multe: 14 + 3 = 17.",
+   "📮"
+  ],
+  [
+   "Dublul lui 31 = ?",
+   "62",
+   [
+    "33",
+    "72",
+    "52"
+   ],
+   "Dublul lui 30 e 60, al lui 1 e 2: 62.",
+   "✖️"
+  ],
+  [
+   "Ai 29 de lei. Sora are cu 6 lei mai puțin. Câți lei are?",
+   "23",
+   [
+    "35",
+    "22",
+    "24"
+   ],
+   "Cu 6 mai puțin: 29 − 6 = 23.",
+   "💰"
+  ],
+  [
+   "Ai 37 de lei. Sora are cu 9 lei mai puțin. Câți lei are?",
+   "28",
+   [
+    "46",
+    "27",
+    "29"
+   ],
+   "Cu 9 mai puțin: 37 − 9 = 28.",
+   "💰"
+  ],
+  [
+   "Adevărat sau fals? „De 2 ori mai puțin” înseamnă că scădem 2.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "De 2 ori mai puțin înseamnă că împărțim la 2.",
+   "➗"
+  ],
+  [
+   "Ana are 8 timbre. Ion are cu 3 mai multe, Maria de 3 ori mai multe. Cine are cele mai multe?",
+   "Maria",
+   [
+    "Ion",
+    "Ana",
+    "au la fel"
+   ],
+   "Ion: 8 + 3 = 11; Maria: 3 × 8 = 24.",
+   "📮"
+  ],
+  [
+   "Sfertul lui 76 = ?",
+   "19",
+   [
+    "38",
+    "23",
+    "72"
+   ],
+   "Jumătatea lui 76 e 38, iar jumătatea lui 38 e 19.",
+   "🍕"
+  ],
+  [
+   "Ce număr are jumătatea 35?",
+   "70",
+   [
+    "17",
+    "37",
+    "33"
+   ],
+   "Dublul lui 35 este 70.",
+   "🔄"
+  ],
+  [
+   "Triplul lui 20 = ?",
+   "60",
+   [
+    "23",
+    "40",
+    "70"
+   ],
+   "3 × 20 = 60.",
+   "✖️"
+  ]
+ ],
+ "greu": [
+  [
+   "Cât este dublul jumătății lui 30?",
+   "30",
+   [
+    "15",
+    "60",
+    "28"
+   ],
+   "Jumătatea lui 30 e 15, iar dublul ei e iar 30.",
+   "🔄"
+  ],
+  [
+   "Radu are 36 de nuci. Bianca are de 4 ori mai puține, iar Maria cu 8 mai multe decât Bianca. Câte nuci are Maria?",
+   "17",
+   [
+    "44",
+    "9",
+    "40"
+   ],
+   "Bianca: 36 : 4 = 9; Maria: 9 + 8 = 17.",
+   "🌰"
+  ],
+  [
+   "Sfertul lui 8 plus jumătatea lui 22 = ?",
+   "13",
+   [
+    "30",
+    "15",
+    "24"
+   ],
+   "8 : 4 = 2; 22 : 2 = 11; 2 + 11 = 13.",
+   "🧮"
+  ],
+  [
+   "Adevărat sau fals? Sfertul lui 60 este 20.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "60 : 4 = 15.",
+   "🍕"
+  ],
+  [
+   "Adevărat sau fals? Jumătatea lui 90 este mai mare decât triplul lui 14.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "90 : 2 = 45; 3 × 14 = 42; 45 > 42.",
+   "⚖️"
+  ],
+  [
+   "Triplul unui număr este 12. Cât este dublul aceluiași număr?",
+   "8",
+   [
+    "24",
+    "4",
+    "10"
+   ],
+   "Numărul este 12 : 3 = 4; dublul lui: 8.",
+   "🧩"
+  ],
+  [
+   "Elena are 9 creioane, iar Ion de 3 ori mai multe. Câte creioane au împreună?",
+   "36",
+   [
+    "27",
+    "12",
+    "30"
+   ],
+   "Ion: 9 × 3 = 27; împreună: 9 + 27 = 36.",
+   "✏️"
+  ],
+  [
+   "Care este mai mare: jumătatea lui 80 sau sfertul lui 100?",
+   "jumătatea lui 80",
+   [
+    "sfertul lui 100",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "80 : 2 = 40; 100 : 4 = 25.",
+   "⚖️"
+  ],
+  [
+   "Cât este dublul jumătății lui 50?",
+   "50",
+   [
+    "25",
+    "100",
+    "48"
+   ],
+   "Jumătatea lui 50 e 25, iar dublul ei e iar 50.",
+   "🔄"
+  ],
+  [
+   "„Ion are 18 lei, Dan cu 3 mai puțin.” Ce operație aflăm suma lui Dan?",
+   "18 − 3",
+   [
+    "18 : 3",
+    "18 × 3",
+    "18 + 3"
+   ],
+   "Cu 3 mai puțin: scădem.",
+   "➖"
+  ],
+  [
+   "Cu cât este mai mare dublul lui 20 decât 20?",
+   "20",
+   [
+    "40",
+    "2",
+    "22"
+   ],
+   "Dublul lui 20 este 40; 40 − 20 = 20.",
+   "⚖️"
+  ],
+  [
+   "Un elev citește 12 pagini luni și dublul lor marți. Câte pagini citește în cele două zile?",
+   "36",
+   [
+    "24",
+    "14",
+    "26"
+   ],
+   "Marți: 24; 12 + 24 = 36.",
+   "📖"
+  ],
+  [
+   "Cu cât este mai mare jumătatea lui 24 decât sfertul lui 24?",
+   "6",
+   [
+    "12",
+    "2",
+    "8"
+   ],
+   "24 : 2 = 12; 24 : 4 = 6; 12 − 6 = 6.",
+   "⚖️"
+  ],
+  [
+   "Sfertul lui 16 plus jumătatea lui 24 = ?",
+   "16",
+   [
+    "40",
+    "20",
+    "28"
+   ],
+   "16 : 4 = 4; 24 : 2 = 12; 4 + 12 = 16.",
+   "🧮"
+  ],
+  [
+   "Care sunt egale: sfertul lui 40 și…",
+   "jumătatea lui 20",
+   [
+    "dublul lui 20",
+    "jumătatea lui 40",
+    "triplul lui 10"
+   ],
+   "40 : 4 = 10 și 20 : 2 = 10.",
+   "⚖️"
+  ],
+  [
+   "Cât este dublul jumătății lui 48?",
+   "48",
+   [
+    "24",
+    "96",
+    "12"
+   ],
+   "Jumătatea lui 48 e 24, iar dublul ei e iar 48.",
+   "🔄"
+  ],
+  [
+   "Cu cât este mai mare jumătatea lui 28 decât sfertul lui 28?",
+   "7",
+   [
+    "14",
+    "2",
+    "9"
+   ],
+   "28 : 2 = 14; 28 : 4 = 7; 14 − 7 = 7.",
+   "⚖️"
+  ],
+  [
+   "Mama are 40 de lei. Dă o jumătate pe pâine și un sfert pe lapte. Câți lei îi rămân?",
+   "10",
+   [
+    "20",
+    "30",
+    "15"
+   ],
+   "Pâine 20, lapte 10; 40 − 30 = 10.",
+   "💰"
+  ],
+  [
+   "Cu cât este mai mare dublul lui 9 decât 9?",
+   "9",
+   [
+    "18",
+    "2",
+    "11"
+   ],
+   "Dublul lui 9 este 18; 18 − 9 = 9.",
+   "⚖️"
+  ],
+  [
+   "Elena are 20 de nuci. Matei are de 2 ori mai puține, iar Ioana cu 5 mai multe decât Matei. Câte nuci are Ioana?",
+   "15",
+   [
+    "25",
+    "10",
+    "23"
+   ],
+   "Matei: 20 : 2 = 10; Ioana: 10 + 5 = 15.",
+   "🌰"
+  ],
+  [
+   "Daria are 5 creioane, iar Mihai de 3 ori mai multe. Câte creioane au împreună?",
+   "20",
+   [
+    "15",
+    "8",
+    "18"
+   ],
+   "Mihai: 5 × 3 = 15; împreună: 5 + 15 = 20.",
+   "✏️"
+  ],
+  [
+   "Elena are 30 de lei. Radu are de 3 ori mai puțini, iar Ioana de 2 ori mai mulți decât Radu. Câți lei are Ioana?",
+   "20",
+   [
+    "10",
+    "60",
+    "15"
+   ],
+   "Radu: 30 : 3 = 10; Ioana: 2 × 10 = 20.",
+   "💰"
+  ],
+  [
+   "Cu cât este mai mare dublul lui 18 decât 18?",
+   "18",
+   [
+    "36",
+    "2",
+    "20"
+   ],
+   "Dublul lui 18 este 36; 36 − 18 = 18.",
+   "⚖️"
+  ],
+  [
+   "Maria are 12 nuci. Andrei are de 3 ori mai puține, iar Sofia cu 9 mai multe decât Andrei. Câte nuci are Sofia?",
+   "13",
+   [
+    "21",
+    "4",
+    "18"
+   ],
+   "Andrei: 12 : 3 = 4; Sofia: 4 + 9 = 13.",
+   "🌰"
+  ],
+  [
+   "Luca are 12 nuci. Ion are de 3 ori mai puține, iar Ioana cu 6 mai multe decât Ion. Câte nuci are Ioana?",
+   "10",
+   [
+    "18",
+    "4",
+    "15"
+   ],
+   "Ion: 12 : 3 = 4; Ioana: 4 + 6 = 10.",
+   "🌰"
+  ],
+  [
+   "Radu are 15 creioane, iar Bianca de 3 ori mai multe. Câte creioane au împreună?",
+   "60",
+   [
+    "45",
+    "18",
+    "48"
+   ],
+   "Bianca: 15 × 3 = 45; împreună: 15 + 45 = 60.",
+   "✏️"
+  ],
+  [
+   "Cu cât este mai mare dublul lui 13 decât 13?",
+   "13",
+   [
+    "26",
+    "2",
+    "15"
+   ],
+   "Dublul lui 13 este 26; 26 − 13 = 13.",
+   "⚖️"
+  ],
+  [
+   "Sfertul lui 8 plus jumătatea lui 12 = ?",
+   "8",
+   [
+    "20",
+    "10",
+    "14"
+   ],
+   "8 : 4 = 2; 12 : 2 = 6; 2 + 6 = 8.",
+   "🧮"
+  ],
+  [
+   "Sfertul lui 24 plus jumătatea lui 24 = ?",
+   "18",
+   [
+    "48",
+    "24",
+    "30"
+   ],
+   "24 : 4 = 6; 24 : 2 = 12; 6 + 12 = 18.",
+   "🧮"
+  ],
+  [
+   "Radu are 24 de nuci. Andrei are de 3 ori mai puține, iar Ion cu 6 mai multe decât Andrei. Câte nuci are Ion?",
+   "14",
+   [
+    "30",
+    "8",
+    "27"
+   ],
+   "Andrei: 24 : 3 = 8; Ion: 8 + 6 = 14.",
+   "🌰"
+  ],
+  [
+   "„Ion are 18 lei, Dan de 3 ori mai puțin.” Ce operație aflăm suma lui Dan?",
+   "18 : 3",
+   [
+    "18 − 3",
+    "18 × 3",
+    "18 + 3"
+   ],
+   "De 3 ori mai puțin: împărțim.",
+   "➗"
+  ],
+  [
+   "Cât este dublul jumătății lui 22?",
+   "22",
+   [
+    "11",
+    "44",
+    "20"
+   ],
+   "Jumătatea lui 22 e 11, iar dublul ei e iar 22.",
+   "🔄"
+  ],
+  [
+   "Care este mai mare: triplul lui 20 sau dublul lui 25?",
+   "triplul lui 20",
+   [
+    "dublul lui 25",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "Triplul lui 20 = 60; dublul lui 25 = 50.",
+   "⚖️"
+  ],
+  [
+   "Cu cât este mai mare dublul lui 7 decât 7?",
+   "7",
+   [
+    "14",
+    "2",
+    "9"
+   ],
+   "Dublul lui 7 este 14; 14 − 7 = 7.",
+   "⚖️"
+  ],
+  [
+   "Cu cât este mai mare dublul lui 19 decât 19?",
+   "19",
+   [
+    "38",
+    "2",
+    "21"
+   ],
+   "Dublul lui 19 este 38; 38 − 19 = 19.",
+   "⚖️"
+  ],
+  [
+   "Ana are 21 de nuci. Maria are de 3 ori mai puține, iar Ion cu 9 mai multe decât Maria. Câte nuci are Ion?",
+   "16",
+   [
+    "30",
+    "7",
+    "27"
+   ],
+   "Maria: 21 : 3 = 7; Ion: 7 + 9 = 16.",
+   "🌰"
+  ],
+  [
+   "Triplul unui număr este 33. Cât este dublul aceluiași număr?",
+   "22",
+   [
+    "66",
+    "11",
+    "31"
+   ],
+   "Numărul este 33 : 3 = 11; dublul lui: 22.",
+   "🧩"
+  ],
+  [
+   "Ce număr este de 4 ori mai mare decât sfertul lui 36?",
+   "36",
+   [
+    "9",
+    "40",
+    "13"
+   ],
+   "Sfertul lui 36 e 9; 4 × 9 = 36.",
+   "🔄"
+  ],
+  [
+   "Sfertul lui 12 plus jumătatea lui 10 = ?",
+   "8",
+   [
+    "22",
+    "11",
+    "13"
+   ],
+   "12 : 4 = 3; 10 : 2 = 5; 3 + 5 = 8.",
+   "🧮"
+  ],
+  [
+   "Cât este dublul jumătății lui 16?",
+   "16",
+   [
+    "8",
+    "32",
+    "4"
+   ],
+   "Jumătatea lui 16 e 8, iar dublul ei e iar 16.",
+   "🔄"
+  ],
+  [
+   "Triplul unui număr este 21. Cât este dublul aceluiași număr?",
+   "14",
+   [
+    "42",
+    "7",
+    "19"
+   ],
+   "Numărul este 21 : 3 = 7; dublul lui: 14.",
+   "🧩"
+  ],
+  [
+   "Adevărat sau fals? Dublul lui 24 este egal cu triplul lui 16.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "2 × 24 = 48 și 3 × 16 = 48.",
+   "⚖️"
+  ],
+  [
+   "Cu cât este mai mare jumătatea lui 48 decât sfertul lui 48?",
+   "12",
+   [
+    "24",
+    "2",
+    "14"
+   ],
+   "48 : 2 = 24; 48 : 4 = 12; 24 − 12 = 12.",
+   "⚖️"
+  ],
+  [
+   "Ion are 20 de nuci. Sofia are de 2 ori mai puține, iar Daria cu 7 mai multe decât Sofia. Câte nuci are Daria?",
+   "17",
+   [
+    "27",
+    "10",
+    "25"
+   ],
+   "Sofia: 20 : 2 = 10; Daria: 10 + 7 = 17.",
+   "🌰"
+  ],
+  [
+   "Cu cât este mai mare jumătatea lui 44 decât sfertul lui 44?",
+   "11",
+   [
+    "22",
+    "2",
+    "13"
+   ],
+   "44 : 2 = 22; 44 : 4 = 11; 22 − 11 = 11.",
+   "⚖️"
+  ],
+  [
+   "Luca are 28 de nuci. Matei are de 4 ori mai puține, iar Andrei cu 3 mai multe decât Matei. Câte nuci are Andrei?",
+   "10",
+   [
+    "31",
+    "7",
+    "27"
+   ],
+   "Matei: 28 : 4 = 7; Andrei: 7 + 3 = 10.",
+   "🌰"
+  ],
+  [
+   "Triplul unui număr este 30. Cât este dublul aceluiași număr?",
+   "20",
+   [
+    "60",
+    "10",
+    "28"
+   ],
+   "Numărul este 30 : 3 = 10; dublul lui: 20.",
+   "🧩"
+  ],
+  [
+   "O bandă are 48 cm. Tăiem un sfert. Câți centimetri rămân?",
+   "36",
+   [
+    "12",
+    "24",
+    "44"
+   ],
+   "Sfertul: 12 cm; 48 − 12 = 36.",
+   "📏"
+  ],
+  [
+   "Sfertul lui 20 plus jumătatea lui 20 = ?",
+   "15",
+   [
+    "40",
+    "20",
+    "25"
+   ],
+   "20 : 4 = 5; 20 : 2 = 10; 5 + 10 = 15.",
+   "🧮"
+  ],
+  [
+   "Ioana are 12 creioane, iar Maria de 2 ori mai multe. Câte creioane au împreună?",
+   "36",
+   [
+    "24",
+    "14",
+    "26"
+   ],
+   "Maria: 12 × 2 = 24; împreună: 12 + 24 = 36.",
+   "✏️"
+  ],
+  [
+   "Mihai are 5 creioane, iar Sofia de 3 ori mai multe. Câte creioane au împreună?",
+   "20",
+   [
+    "15",
+    "8",
+    "18"
+   ],
+   "Sofia: 5 × 3 = 15; împreună: 5 + 15 = 20.",
+   "✏️"
+  ],
+  [
+   "Ioana are 6 creioane, iar Andrei de 2 ori mai multe. Câte creioane au împreună?",
+   "18",
+   [
+    "12",
+    "8",
+    "14"
+   ],
+   "Andrei: 6 × 2 = 12; împreună: 6 + 12 = 18.",
+   "✏️"
+  ],
+  [
+   "Cât este dublul jumătății lui 44?",
+   "44",
+   [
+    "22",
+    "88",
+    "11"
+   ],
+   "Jumătatea lui 44 e 22, iar dublul ei e iar 44.",
+   "🔄"
+  ],
+  [
+   "Cât este dublul jumătății lui 26?",
+   "26",
+   [
+    "13",
+    "52",
+    "24"
+   ],
+   "Jumătatea lui 26 e 13, iar dublul ei e iar 26.",
+   "🔄"
+  ],
+  [
+   "Triplul unui număr este 27. Cât este dublul aceluiași număr?",
+   "18",
+   [
+    "54",
+    "9",
+    "25"
+   ],
+   "Numărul este 27 : 3 = 9; dublul lui: 18.",
+   "🧩"
+  ],
+  [
+   "Bianca are 12 creioane, iar Daria de 2 ori mai multe. Câte creioane au împreună?",
+   "36",
+   [
+    "24",
+    "14",
+    "26"
+   ],
+   "Daria: 12 × 2 = 24; împreună: 12 + 24 = 36.",
+   "✏️"
+  ]
+ ]
+}

@@ -1,0 +1,1848 @@
+{
+ "id": "3-matematica-corpuri-geometrice",
+ "titlu": "Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Câte vârfuri are paralelipipedul dreptunghic?",
+   "8",
+   [
+    "6",
+    "12",
+    "4"
+   ],
+   "Paralelipipedul: 6 fețe, 12 muchii, 8 vârfuri.",
+   "📦"
+  ],
+  [
+   "Câte fețe plate are sfera?",
+   "0",
+   [
+    "1",
+    "2",
+    "6"
+   ],
+   "Sfera e rotundă peste tot.",
+   "⚽"
+  ],
+  [
+   "Ce formă are un con de semnalizare rutieră?",
+   "un con",
+   [
+    "un cub",
+    "un cilindru",
+    "o sferă"
+   ],
+   "Un con de semnalizare rutieră are formă de con.",
+   "🚧"
+  ],
+  [
+   "Câte vârfuri are o cutie de pantofi?",
+   "8",
+   [
+    "6",
+    "12",
+    "4"
+   ],
+   "O cutie de pantofi are forma unui paralelipiped: 6 fețe, 12 muchii, 8 vârfuri.",
+   "👟"
+  ],
+  [
+   "Ce formă are un dulap?",
+   "un paralelipiped",
+   [
+    "un cub",
+    "un con",
+    "un cilindru"
+   ],
+   "Un dulap are formă de paralelipiped.",
+   "🚪"
+  ],
+  [
+   "Câte muchii are cubul?",
+   "12",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "Cubul: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🎲"
+  ],
+  [
+   "Adevărat sau fals? Sfera are 8 vârfuri.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Sfera nu are vârfuri.",
+   "⚽"
+  ],
+  [
+   "Ce formă are o cărămidă?",
+   "un paralelipiped",
+   [
+    "un con",
+    "un cub",
+    "o sferă"
+   ],
+   "O cărămidă are formă de paralelipiped.",
+   "🧱"
+  ],
+  [
+   "Dacă împingem un cub pe masă, el…",
+   "alunecă",
+   [
+    "se rostogolește",
+    "zboară",
+    "se rotește singur"
+   ],
+   "Are numai fețe plate.",
+   "🎲"
+  ],
+  [
+   "Anul trecut, paralelipipedul dreptunghic l-am numit…",
+   "cuboid",
+   [
+    "cerc",
+    "cub mic",
+    "con"
+   ],
+   "Cuboid = paralelipiped dreptunghic.",
+   "📦"
+  ],
+  [
+   "Linia unde se întâlnesc două fețe se numește…",
+   "muchie",
+   [
+    "vârf",
+    "bază",
+    "centru"
+   ],
+   "Ca muchia mesei.",
+   "📏"
+  ],
+  [
+   "Câte vârfuri are cubul?",
+   "8",
+   [
+    "6",
+    "12",
+    "4"
+   ],
+   "Cubul: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🎲"
+  ],
+  [
+   "Câte vârfuri are conul?",
+   "1",
+   [
+    "0",
+    "2",
+    "8"
+   ],
+   "Conul are un singur vârf.",
+   "🍦"
+  ],
+  [
+   "Fețele plate ale cilindrului se numesc…",
+   "baze",
+   [
+    "vârfuri",
+    "muchii",
+    "colțuri"
+   ],
+   "Cilindrul are două baze.",
+   "🥫"
+  ],
+  [
+   "Ce formă are o tobă?",
+   "un cilindru",
+   [
+    "o sferă",
+    "un paralelipiped",
+    "un cub"
+   ],
+   "O tobă are formă de cilindru.",
+   "🥁"
+  ],
+  [
+   "Câte baze are conul?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "O bază, un cerc, și un vârf.",
+   "🍦"
+  ],
+  [
+   "Ce formă are o portocală?",
+   "o sferă",
+   [
+    "un cub",
+    "un con",
+    "un cilindru"
+   ],
+   "O portocală are formă de sferă.",
+   "🍊"
+  ],
+  [
+   "Câte fețe are paralelipipedul dreptunghic?",
+   "6",
+   [
+    "8",
+    "12",
+    "4"
+   ],
+   "Paralelipipedul: 6 fețe, 12 muchii, 8 vârfuri.",
+   "📦"
+  ],
+  [
+   "Ce fel de fețe are paralelipipedul dreptunghic?",
+   "dreptunghiuri",
+   [
+    "cercuri",
+    "triunghiuri",
+    "nu are fețe"
+   ],
+   "Ca o cutie de pantofi.",
+   "📦"
+  ],
+  [
+   "Ce formă au bazele cilindrului?",
+   "cercuri",
+   [
+    "pătrate",
+    "triunghiuri",
+    "dreptunghiuri"
+   ],
+   "Ca fundul și capacul conservei.",
+   "🥫"
+  ],
+  [
+   "Ce formă are un cornet de înghețată?",
+   "un con",
+   [
+    "un cilindru",
+    "un cub",
+    "un paralelipiped"
+   ],
+   "Un cornet de înghețată are formă de con.",
+   "🍦"
+  ],
+  [
+   "Câte fețe are un cub de zahăr?",
+   "6",
+   [
+    "8",
+    "12",
+    "4"
+   ],
+   "Un cub de zahăr are forma unui cub: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🧊"
+  ],
+  [
+   "Câte fețe are un zar?",
+   "6",
+   [
+    "8",
+    "12",
+    "4"
+   ],
+   "Un zar are forma unui cub: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🎲"
+  ],
+  [
+   "Adevărat sau fals? Un zar are 6 fețe.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pe fiecare față e un număr de la 1 la 6.",
+   "🎲"
+  ],
+  [
+   "Câte fețe are cubul?",
+   "6",
+   [
+    "8",
+    "12",
+    "4"
+   ],
+   "Cubul: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🎲"
+  ],
+  [
+   "Câte muchii are un zar?",
+   "12",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "Un zar are forma unui cub: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🎲"
+  ],
+  [
+   "Ce corp seamănă cu o cutie de pantofi?",
+   "paralelipipedul",
+   [
+    "cubul",
+    "cilindrul",
+    "conul"
+   ],
+   "Are 6 fețe dreptunghiulare.",
+   "👟"
+  ],
+  [
+   "Câte fețe plate are cilindrul?",
+   "2",
+   [
+    "1",
+    "0",
+    "6"
+   ],
+   "Cele două baze.",
+   "🥫"
+  ],
+  [
+   "Ce corp are toate fețele plate?",
+   "cubul",
+   [
+    "sfera",
+    "conul",
+    "cilindrul"
+   ],
+   "Cubul are 6 fețe plate.",
+   "🎲"
+  ],
+  [
+   "Ce corp nu se poate rostogoli?",
+   "cubul",
+   [
+    "sfera",
+    "cilindrul",
+    "conul"
+   ],
+   "Are numai fețe plate: doar alunecă.",
+   "🎲"
+  ],
+  [
+   "Ce formă are o bilă de biliard?",
+   "o sferă",
+   [
+    "un cilindru",
+    "un cub",
+    "un paralelipiped"
+   ],
+   "O bilă de biliard are formă de sferă.",
+   "🎱"
+  ],
+  [
+   "Părțile plate ale unui corp se numesc…",
+   "fețe",
+   [
+    "muchii",
+    "vârfuri",
+    "laturi"
+   ],
+   "Fețele sunt plate.",
+   "🟦"
+  ],
+  [
+   "Ce formă are o cutie de pantofi?",
+   "un paralelipiped",
+   [
+    "un cilindru",
+    "un con",
+    "o sferă"
+   ],
+   "O cutie de pantofi are formă de paralelipiped.",
+   "👟"
+  ],
+  [
+   "Ce corp are cele mai multe vârfuri?",
+   "cubul",
+   [
+    "conul",
+    "sfera",
+    "cilindrul"
+   ],
+   "Cubul are 8 vârfuri.",
+   "🎲"
+  ],
+  [
+   "Ce formă au fețele cubului?",
+   "pătrate",
+   [
+    "dreptunghiuri lungi",
+    "cercuri",
+    "triunghiuri"
+   ],
+   "Toate cele 6 fețe sunt pătrate egale.",
+   "🎲"
+  ],
+  [
+   "Ce formă are un pepene verde rotund?",
+   "o sferă",
+   [
+    "un cilindru",
+    "un paralelipiped",
+    "un con"
+   ],
+   "Un pepene verde rotund are formă de sferă.",
+   "🍉"
+  ],
+  [
+   "Ce formă are un zar?",
+   "un cub",
+   [
+    "un con",
+    "un paralelipiped",
+    "o sferă"
+   ],
+   "Un zar are formă de cub.",
+   "🎲"
+  ],
+  [
+   "Câte muchii are paralelipipedul dreptunghic?",
+   "12",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "Paralelipipedul: 6 fețe, 12 muchii, 8 vârfuri.",
+   "📦"
+  ],
+  [
+   "Ce formă are un butoi?",
+   "un cilindru",
+   [
+    "o sferă",
+    "un con",
+    "un cub"
+   ],
+   "Un butoi are formă de cilindru.",
+   "🛢️"
+  ],
+  [
+   "Ce formă are o lumânare groasă și dreaptă?",
+   "un cilindru",
+   [
+    "un cub",
+    "un paralelipiped",
+    "o sferă"
+   ],
+   "O lumânare groasă și dreaptă are formă de cilindru.",
+   "🕯️"
+  ],
+  [
+   "Câte vârfuri are un zar?",
+   "8",
+   [
+    "6",
+    "12",
+    "4"
+   ],
+   "Un zar are forma unui cub: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🎲"
+  ],
+  [
+   "Câte vârfuri are un cub de zahăr?",
+   "8",
+   [
+    "6",
+    "12",
+    "4"
+   ],
+   "Un cub de zahăr are forma unui cub: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🧊"
+  ],
+  [
+   "Ce corp nu are nicio față plată, nicio muchie și niciun vârf?",
+   "sfera",
+   [
+    "cubul",
+    "conul",
+    "cilindrul"
+   ],
+   "Sfera e perfect rotundă.",
+   "⚽"
+  ],
+  [
+   "Ce corp se poate rostogoli în orice direcție?",
+   "sfera",
+   [
+    "cubul",
+    "paralelipipedul",
+    "conul"
+   ],
+   "Ca o minge.",
+   "⚽"
+  ],
+  [
+   "Câte muchii are o cutie de pantofi?",
+   "12",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "O cutie de pantofi are forma unui paralelipiped: 6 fețe, 12 muchii, 8 vârfuri.",
+   "👟"
+  ],
+  [
+   "Câte fețe are o cutie de pantofi?",
+   "6",
+   [
+    "8",
+    "12",
+    "4"
+   ],
+   "O cutie de pantofi are forma unui paralelipiped: 6 fețe, 12 muchii, 8 vârfuri.",
+   "👟"
+  ],
+  [
+   "Câte fețe plate are conul?",
+   "1",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Doar baza.",
+   "🍦"
+  ],
+  [
+   "Un cilindru culcat pe masă, împins ușor…",
+   "se rostogolește",
+   [
+    "alunecă doar",
+    "stă pe loc",
+    "se rupe"
+   ],
+   "Are o față curbă.",
+   "🥫"
+  ],
+  [
+   "Câte baze are cilindrul?",
+   "2",
+   [
+    "1",
+    "0",
+    "3"
+   ],
+   "Două cercuri: sus și jos.",
+   "🥫"
+  ],
+  [
+   "Ce formă are o minge?",
+   "o sferă",
+   [
+    "un paralelipiped",
+    "un con",
+    "un cilindru"
+   ],
+   "O minge are formă de sferă.",
+   "⚽"
+  ],
+  [
+   "Ce formă are o cutie de conserve?",
+   "un cilindru",
+   [
+    "un con",
+    "un paralelipiped",
+    "o sferă"
+   ],
+   "O cutie de conserve are formă de cilindru.",
+   "🥫"
+  ],
+  [
+   "Câte muchii are un cub de zahăr?",
+   "12",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "Un cub de zahăr are forma unui cub: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🧊"
+  ],
+  [
+   "Colțul unde se întâlnesc mai multe muchii se numește…",
+   "vârf",
+   [
+    "față",
+    "muchie",
+    "bază"
+   ],
+   "Cubul are 8 vârfuri.",
+   "📍"
+  ],
+  [
+   "Ce formă are o pălărie de clovn?",
+   "un con",
+   [
+    "o sferă",
+    "un cilindru",
+    "un paralelipiped"
+   ],
+   "O pălărie de clovn are formă de con.",
+   "🤡"
+  ],
+  [
+   "Ce formă are o ladă de fructe închisă?",
+   "un paralelipiped",
+   [
+    "o sferă",
+    "un con",
+    "un cub"
+   ],
+   "O ladă de fructe închisă are formă de paralelipiped.",
+   "📦"
+  ],
+  [
+   "Ce formă are un glob pământesc?",
+   "o sferă",
+   [
+    "un cub",
+    "un con",
+    "un paralelipiped"
+   ],
+   "Un glob pământesc are formă de sferă.",
+   "🌍"
+  ]
+ ],
+ "normal": [
+  [
+   "Câte muchii are cubul doar în partea de sus?",
+   "4",
+   [
+    "2",
+    "8",
+    "12"
+   ],
+   "Pătratul de sus are 4 laturi.",
+   "🎲"
+  ],
+  [
+   "Câte muchii are un cub Rubik?",
+   "12",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "Un cub Rubik are forma unui cub: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🟥"
+  ],
+  [
+   "Prin ce diferă cubul de paralelipiped?",
+   "cubul are toate fețele pătrate egale",
+   [
+    "cubul are mai multe vârfuri",
+    "paralelipipedul e rotund",
+    "cubul nu are muchii"
+   ],
+   "Paralelipipedul are fețe dreptunghiulare.",
+   "🎲"
+  ],
+  [
+   "Câte muchii are un dulap?",
+   "12",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "Un dulap are forma unui paralelipiped: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🚪"
+  ],
+  [
+   "Desfacem eticheta unei conserve și scoatem capacele. Ce obținem?",
+   "un dreptunghi și două cercuri",
+   [
+    "șase pătrate",
+    "un triunghi și un cerc",
+    "două dreptunghiuri"
+   ],
+   "Aceasta este desfășurarea cilindrului.",
+   "🥫"
+  ],
+  [
+   "Care obiect are forma unei sfere?",
+   "un glob pământesc",
+   [
+    "un cub de zahăr",
+    "o pălărie de clovn",
+    "o tobă"
+   ],
+   "Un glob pământesc: sferă.",
+   "🌍"
+  ],
+  [
+   "Care obiect NU are forma unui paralelipiped?",
+   "o minge",
+   [
+    "o cutie de pantofi",
+    "un dulap",
+    "o ladă de fructe închisă"
+   ],
+   "O minge are forma: sferă.",
+   "⚽"
+  ],
+  [
+   "Care obiect NU are forma unui cilindru?",
+   "un glob pământesc",
+   [
+    "o tobă",
+    "un butoi",
+    "o cutie de conserve"
+   ],
+   "Un glob pământesc are forma: sferă.",
+   "🌍"
+  ],
+  [
+   "Care obiect NU are forma unui con?",
+   "o cutie de conserve",
+   [
+    "un cornet de înghețată",
+    "o pălărie de clovn",
+    "un con de semnalizare rutieră"
+   ],
+   "O cutie de conserve are forma: cilindru.",
+   "🥫"
+  ],
+  [
+   "Care obiect are forma unui cub?",
+   "un zar",
+   [
+    "o cutie de pantofi",
+    "o cutie de conserve",
+    "o minge"
+   ],
+   "Un zar: cub.",
+   "🎲"
+  ],
+  [
+   "Câte fețe au împreună 3 cuburi?",
+   "18",
+   [
+    "9",
+    "21",
+    "12"
+   ],
+   "Un cub are 6 fețe: 3 × 6 = 18.",
+   "🎲"
+  ],
+  [
+   "Câte vârfuri au împreună 3 cuburi?",
+   "24",
+   [
+    "11",
+    "27",
+    "16"
+   ],
+   "Un cub are 8 vârfuri: 3 × 8 = 24.",
+   "🎲"
+  ],
+  [
+   "Câte fețe au împreună 4 cuburi?",
+   "24",
+   [
+    "10",
+    "28",
+    "18"
+   ],
+   "Un cub are 6 fețe: 4 × 6 = 24.",
+   "🎲"
+  ],
+  [
+   "Ce corp alunecă pe o pantă, dar nu se rostogolește, și are fețe dreptunghiulare?",
+   "paralelipipedul",
+   [
+    "cubul",
+    "conul",
+    "sfera"
+   ],
+   "Gândește-te la fețe, baze și vârfuri: paralelipipedul.",
+   "🔎"
+  ],
+  [
+   "Câte muchii au împreună 4 cuburi?",
+   "48",
+   [
+    "16",
+    "52",
+    "36"
+   ],
+   "Un cub are 12 muchii: 4 × 12 = 48.",
+   "🎲"
+  ],
+  [
+   "Câte vârfuri are o cărămidă?",
+   "8",
+   [
+    "6",
+    "12",
+    "4"
+   ],
+   "O cărămidă are forma unui paralelipiped: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🧱"
+  ],
+  [
+   "Câte vârfuri au împreună 4 cuburi?",
+   "32",
+   [
+    "12",
+    "36",
+    "24"
+   ],
+   "Un cub are 8 vârfuri: 4 × 8 = 32.",
+   "🎲"
+  ],
+  [
+   "De ce muchiile din spate ale cubului se desenează punctat?",
+   "pentru că nu se văd",
+   [
+    "pentru că sunt mai scurte",
+    "pentru că sunt rotunde",
+    "pentru că lipsesc"
+   ],
+   "Liniile punctate arată ce e ascuns.",
+   "🎲"
+  ],
+  [
+   "Cilindrul poate sta în picioare pe…",
+   "o bază",
+   [
+    "un vârf",
+    "o muchie dreaptă",
+    "nimic"
+   ],
+   "Baza lui e plată.",
+   "🥫"
+  ],
+  [
+   "Adevărat sau fals? Paralelipipedul dreptunghic are 6 vârfuri.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are 8 vârfuri, ca și cubul.",
+   "📦"
+  ],
+  [
+   "Ce corp are 6 fețe pătrate egale?",
+   "cubul",
+   [
+    "sfera",
+    "paralelipipedul",
+    "conul"
+   ],
+   "Gândește-te la fețe, baze și vârfuri: cubul.",
+   "🔎"
+  ],
+  [
+   "Câte fețe au împreună 2 cuburi?",
+   "12",
+   [
+    "8",
+    "14",
+    "6"
+   ],
+   "Un cub are 6 fețe: 2 × 6 = 12.",
+   "🎲"
+  ],
+  [
+   "Cubul are 12 muchii: 4 sus, 4 jos și…",
+   "4 care stau în picioare",
+   [
+    "2 în mijloc",
+    "8 pe laterale",
+    "niciuna"
+   ],
+   "4 + 4 + 4 = 12.",
+   "🎲"
+  ],
+  [
+   "Ce corp are 6 fețe dreptunghiulare?",
+   "paralelipipedul",
+   [
+    "conul",
+    "cubul",
+    "sfera"
+   ],
+   "Gândește-te la fețe, baze și vârfuri: paralelipipedul.",
+   "🔎"
+  ],
+  [
+   "Ce corp are o față curbă și două baze?",
+   "cilindrul",
+   [
+    "conul",
+    "sfera",
+    "paralelipipedul"
+   ],
+   "Gândește-te la fețe, baze și vârfuri: cilindrul.",
+   "🔎"
+  ],
+  [
+   "Câte muchii are o ladă de fructe închisă?",
+   "12",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "O ladă de fructe închisă are forma unui paralelipiped: 6 fețe, 12 muchii, 8 vârfuri.",
+   "📦"
+  ],
+  [
+   "Care obiect NU are forma unui con?",
+   "un butoi",
+   [
+    "o pălărie de clovn",
+    "un cornet de înghețată",
+    "un con de semnalizare rutieră"
+   ],
+   "Un butoi are forma: cilindru.",
+   "🛢️"
+  ],
+  [
+   "Câte muchii au împreună 2 cuburi?",
+   "24",
+   [
+    "14",
+    "26",
+    "12"
+   ],
+   "Un cub are 12 muchii: 2 × 12 = 24.",
+   "🎲"
+  ],
+  [
+   "Câte vârfuri are un cub Rubik?",
+   "8",
+   [
+    "6",
+    "12",
+    "4"
+   ],
+   "Un cub Rubik are forma unui cub: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🟥"
+  ],
+  [
+   "Câte vârfuri are paralelipipedul în partea de jos?",
+   "4",
+   [
+    "2",
+    "8",
+    "6"
+   ],
+   "Baza de jos e un dreptunghi: 4 vârfuri.",
+   "📦"
+  ],
+  [
+   "Ce au la fel cubul și paralelipipedul dreptunghic?",
+   "6 fețe, 12 muchii, 8 vârfuri",
+   [
+    "fețe pătrate egale",
+    "baze rotunde",
+    "un singur vârf"
+   ],
+   "Diferă doar forma fețelor.",
+   "📦"
+  ],
+  [
+   "Câte fețe are cubul: sus, jos, în față, în spate, în stânga și…",
+   "în dreapta: 6",
+   [
+    "în mijloc: 7",
+    "atât: 5",
+    "în colț: 8"
+   ],
+   "Șase fețe în total.",
+   "🎲"
+  ],
+  [
+   "Ce corp are desfășurarea formată din 6 pătrate egale?",
+   "cubul",
+   [
+    "paralelipipedul",
+    "sfera",
+    "conul"
+   ],
+   "Gândește-te la fețe, baze și vârfuri: cubul.",
+   "🔎"
+  ],
+  [
+   "Care obiect NU are forma unui cilindru?",
+   "o cărămidă",
+   [
+    "o lumânare groasă și dreaptă",
+    "o cutie de conserve",
+    "un butoi"
+   ],
+   "O cărămidă are forma: paralelipiped.",
+   "🧱"
+  ],
+  [
+   "Care obiect NU are forma unui con?",
+   "un zar",
+   [
+    "o pălărie de clovn",
+    "un con de semnalizare rutieră",
+    "un cornet de înghețată"
+   ],
+   "Un zar are forma: cub.",
+   "🎲"
+  ],
+  [
+   "Câte fețe are un pachet de unt?",
+   "6",
+   [
+    "8",
+    "12",
+    "4"
+   ],
+   "Un pachet de unt are forma unui paralelipiped: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🧈"
+  ],
+  [
+   "Care obiect are forma unui cilindru?",
+   "o tobă",
+   [
+    "un glob pământesc",
+    "un zar",
+    "o portocală"
+   ],
+   "O tobă: cilindru.",
+   "🥁"
+  ],
+  [
+   "Care obiect NU are forma unui cilindru?",
+   "un dulap",
+   [
+    "o lumânare groasă și dreaptă",
+    "un butoi",
+    "o cutie de conserve"
+   ],
+   "Un dulap are forma: paralelipiped.",
+   "🚪"
+  ],
+  [
+   "Care obiect NU are forma unui con?",
+   "o tobă",
+   [
+    "o pălărie de clovn",
+    "un con de semnalizare rutieră",
+    "un cornet de înghețată"
+   ],
+   "O tobă are forma: cilindru.",
+   "🥁"
+  ],
+  [
+   "Care obiect are forma unui con?",
+   "un con de semnalizare rutieră",
+   [
+    "o portocală",
+    "o cutie de pantofi",
+    "o lumânare groasă și dreaptă"
+   ],
+   "Un con de semnalizare rutieră: con.",
+   "🚧"
+  ],
+  [
+   "Care obiect are forma unui paralelipiped?",
+   "un dulap",
+   [
+    "un pepene verde rotund",
+    "un cub de zahăr",
+    "un zar"
+   ],
+   "Un dulap: paralelipiped.",
+   "🚪"
+  ],
+  [
+   "Desfășurarea unei cutii de pantofi este formată din…",
+   "6 dreptunghiuri",
+   [
+    "6 cercuri",
+    "3 pătrate",
+    "2 cercuri"
+   ],
+   "Paralelipipedul are 6 fețe dreptunghiulare.",
+   "👟"
+  ],
+  [
+   "Câte muchii are un pachet de unt?",
+   "12",
+   [
+    "6",
+    "8",
+    "4"
+   ],
+   "Un pachet de unt are forma unui paralelipiped: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🧈"
+  ],
+  [
+   "Care obiect NU are forma unui cilindru?",
+   "o minge",
+   [
+    "un butoi",
+    "o lumânare groasă și dreaptă",
+    "o tobă"
+   ],
+   "O minge are forma: sferă.",
+   "⚽"
+  ],
+  [
+   "Ce corp are desfășurarea din două cercuri și un dreptunghi?",
+   "cilindrul",
+   [
+    "paralelipipedul",
+    "conul",
+    "cubul"
+   ],
+   "Gândește-te la fețe, baze și vârfuri: cilindrul.",
+   "🔎"
+  ],
+  [
+   "Care obiect NU are forma unui con?",
+   "un cub de zahăr",
+   [
+    "un con de semnalizare rutieră",
+    "o pălărie de clovn",
+    "un cornet de înghețată"
+   ],
+   "Un cub de zahăr are forma: cub.",
+   "🧊"
+  ],
+  [
+   "Desfășurarea cubului este formată din…",
+   "6 pătrate",
+   [
+    "4 pătrate",
+    "6 dreptunghiuri lungi",
+    "2 cercuri și un dreptunghi"
+   ],
+   "Fiecare față a cubului e un pătrat.",
+   "🎲"
+  ],
+  [
+   "Care obiect are forma unei sfere?",
+   "o portocală",
+   [
+    "un zar",
+    "un con de semnalizare rutieră",
+    "o ladă de fructe închisă"
+   ],
+   "O portocală: sferă.",
+   "🍊"
+  ],
+  [
+   "Ce corpuri se pot rostogoli?",
+   "sfera, cilindrul și conul",
+   [
+    "cubul și paralelipipedul",
+    "doar cubul",
+    "niciunul"
+   ],
+   "Au o față curbă.",
+   "🛞"
+  ],
+  [
+   "Care obiect NU are forma unui con?",
+   "o minge",
+   [
+    "o pălărie de clovn",
+    "un cornet de înghețată",
+    "un con de semnalizare rutieră"
+   ],
+   "O minge are forma: sferă.",
+   "⚽"
+  ],
+  [
+   "Ce corp are o bază și un vârf?",
+   "conul",
+   [
+    "cilindrul",
+    "cubul",
+    "sfera"
+   ],
+   "Ca un cornet de înghețată.",
+   "🍦"
+  ],
+  [
+   "Câte vârfuri are un dulap?",
+   "8",
+   [
+    "6",
+    "12",
+    "4"
+   ],
+   "Un dulap are forma unui paralelipiped: 6 fețe, 12 muchii, 8 vârfuri.",
+   "🚪"
+  ],
+  [
+   "Care obiect NU are forma unui cilindru?",
+   "un cub de zahăr",
+   [
+    "o tobă",
+    "o lumânare groasă și dreaptă",
+    "o cutie de conserve"
+   ],
+   "Un cub de zahăr are forma: cub.",
+   "🧊"
+  ],
+  [
+   "Cubul are 8 vârfuri: 4 sus și…",
+   "4 jos",
+   [
+    "2 jos",
+    "8 jos",
+    "6 jos"
+   ],
+   "4 + 4 = 8.",
+   "🎲"
+  ],
+  [
+   "Adevărat sau fals? Cilindrul are două baze care sunt cercuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Sus și jos.",
+   "🥫"
+  ],
+  [
+   "Care obiect are forma unui paralelipiped?",
+   "o cărămidă",
+   [
+    "o pălărie de clovn",
+    "o bilă de biliard",
+    "un glob pământesc"
+   ],
+   "O cărămidă: paralelipiped.",
+   "🧱"
+  ]
+ ],
+ "greu": [
+  [
+   "Câte vârfuri au împreună 3 sfere?",
+   "0",
+   [
+    "3",
+    "24",
+    "6"
+   ],
+   "Un corp rotund ca sfera nu are vârfuri: 0.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 2 cuburi și 2 paralelipipede?",
+   "32",
+   [
+    "16",
+    "40",
+    "31"
+   ],
+   "Fiecare are 8 vârfuri: 4 × 8 = 32.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 2 cuburi și un paralelipiped?",
+   "24",
+   [
+    "16",
+    "32",
+    "23"
+   ],
+   "Fiecare are 8 vârfuri: 3 × 8 = 24.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 5 sfere?",
+   "0",
+   [
+    "5",
+    "40",
+    "10"
+   ],
+   "Un corp rotund ca sfera nu are vârfuri: 0.",
+   "🧮"
+  ],
+  [
+   "Câte muchii au împreună 3 cuburi și un paralelipiped?",
+   "48",
+   [
+    "36",
+    "60",
+    "47"
+   ],
+   "Fiecare are 12 muchii: 4 × 12 = 48.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 2 cuburi și 3 paralelipipede?",
+   "40",
+   [
+    "16",
+    "48",
+    "39"
+   ],
+   "Fiecare are 8 vârfuri: 5 × 8 = 40.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 5 cilindri?",
+   "0",
+   [
+    "5",
+    "40",
+    "10"
+   ],
+   "Un cilindru nu are vârfuri: 0.",
+   "🧮"
+  ],
+  [
+   "Rulăm o foaie dreptunghiulară ca un tub și punem două capace rotunde. Ce corp obținem?",
+   "cilindrul",
+   [
+    "conul",
+    "cubul",
+    "sfera"
+   ],
+   "Dreptunghiul + două cercuri = desfășurarea cilindrului.",
+   "📜"
+  ],
+  [
+   "Câte vârfuri au împreună 3 cuburi și 2 paralelipipede?",
+   "40",
+   [
+    "24",
+    "48",
+    "39"
+   ],
+   "Fiecare are 8 vârfuri: 5 × 8 = 40.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 2 sfere?",
+   "0",
+   [
+    "2",
+    "16",
+    "4"
+   ],
+   "Un corp rotund ca sfera nu are vârfuri: 0.",
+   "🧮"
+  ],
+  [
+   "Ce corp are fețe plate, dar și o față curbă?",
+   "cilindrul",
+   [
+    "cubul",
+    "sfera",
+    "paralelipipedul"
+   ],
+   "Două baze plate și fața curbă dintre ele.",
+   "🥫"
+  ],
+  [
+   "Un corp are o singură bază rotundă și se termină cu un vârf. Ce este?",
+   "conul",
+   [
+    "cilindrul",
+    "sfera",
+    "cubul"
+   ],
+   "Ca o pălărie de clovn.",
+   "🍦"
+  ],
+  [
+   "Un zar are pe fețe puncte de la 1 la 6. Câte puncte are în total?",
+   "21",
+   [
+    "6",
+    "18",
+    "36"
+   ],
+   "1 + 2 + 3 + 4 + 5 + 6 = 21.",
+   "🎲"
+  ],
+  [
+   "Câte muchii au împreună 3 cuburi și 2 paralelipipede?",
+   "60",
+   [
+    "36",
+    "72",
+    "59"
+   ],
+   "Fiecare are 12 muchii: 5 × 12 = 60.",
+   "🧮"
+  ],
+  [
+   "Un corp are 6 fețe, toate pătrate egale. Ce este?",
+   "cubul",
+   [
+    "paralelipipedul",
+    "cilindrul",
+    "conul"
+   ],
+   "Fețe pătrate egale: cub.",
+   "🎲"
+  ],
+  [
+   "Câte muchii pleacă din fiecare vârf al cubului?",
+   "3",
+   [
+    "2",
+    "4",
+    "8"
+   ],
+   "O muchie în fiecare direcție: lungime, lățime, înălțime.",
+   "🎲"
+  ],
+  [
+   "Câte fețe au împreună un cub și 3 paralelipipede?",
+   "24",
+   [
+    "6",
+    "30",
+    "23"
+   ],
+   "Fiecare are 6 fețe: 4 × 6 = 24.",
+   "🧮"
+  ],
+  [
+   "Câte muchii au împreună 2 cuburi și 3 paralelipipede?",
+   "60",
+   [
+    "24",
+    "72",
+    "59"
+   ],
+   "Fiecare are 12 muchii: 5 × 12 = 60.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 4 sfere?",
+   "0",
+   [
+    "4",
+    "32",
+    "8"
+   ],
+   "Un corp rotund ca sfera nu are vârfuri: 0.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 4 cilindri?",
+   "0",
+   [
+    "4",
+    "32",
+    "8"
+   ],
+   "Un cilindru nu are vârfuri: 0.",
+   "🧮"
+  ],
+  [
+   "Câte muchii au împreună 2 cuburi și 2 paralelipipede?",
+   "48",
+   [
+    "24",
+    "60",
+    "47"
+   ],
+   "Fiecare are 12 muchii: 4 × 12 = 48.",
+   "🧮"
+  ],
+  [
+   "Câte muchii au împreună un cub și un paralelipiped?",
+   "24",
+   [
+    "12",
+    "36",
+    "23"
+   ],
+   "Fiecare are 12 muchii: 2 × 12 = 24.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 4 conuri?",
+   "4",
+   [
+    "32",
+    "8",
+    "5"
+   ],
+   "Fiecare con are 1 vârf: 4.",
+   "🧮"
+  ],
+  [
+   "Câte muchii au împreună un cub și 3 paralelipipede?",
+   "48",
+   [
+    "12",
+    "60",
+    "47"
+   ],
+   "Fiecare are 12 muchii: 4 × 12 = 48.",
+   "🧮"
+  ],
+  [
+   "Ce corp poate fi construit din 8 cuburi mici?",
+   "un cub mai mare",
+   [
+    "o sferă",
+    "un con",
+    "un cilindru"
+   ],
+   "2 cuburi pe lungime, lățime și înălțime.",
+   "🧊"
+  ],
+  [
+   "Câte muchii au împreună 3 cuburi și 3 paralelipipede?",
+   "72",
+   [
+    "36",
+    "84",
+    "71"
+   ],
+   "Fiecare are 12 muchii: 6 × 12 = 72.",
+   "🧮"
+  ],
+  [
+   "Câte fețe au împreună un cub și 2 paralelipipede?",
+   "18",
+   [
+    "6",
+    "24",
+    "17"
+   ],
+   "Fiecare are 6 fețe: 3 × 6 = 18.",
+   "🧮"
+  ],
+  [
+   "Câte fețe au împreună 3 cuburi și 3 paralelipipede?",
+   "36",
+   [
+    "18",
+    "42",
+    "35"
+   ],
+   "Fiecare are 6 fețe: 6 × 6 = 36.",
+   "🧮"
+  ],
+  [
+   "Câte baze au împreună 2 cilindri și 3 conuri?",
+   "7",
+   [
+    "5",
+    "10",
+    "6"
+   ],
+   "2 × 2 + 3 × 1 = 7.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 5 conuri?",
+   "5",
+   [
+    "40",
+    "10",
+    "6"
+   ],
+   "Fiecare con are 1 vârf: 5.",
+   "🧮"
+  ],
+  [
+   "Câte pătrate decupăm pentru desfășurarea unui cub?",
+   "6",
+   [
+    "4",
+    "8",
+    "12"
+   ],
+   "Câte unul pentru fiecare față.",
+   "✂️"
+  ],
+  [
+   "Câte vârfuri au împreună un cub și un paralelipiped?",
+   "16",
+   [
+    "8",
+    "24",
+    "15"
+   ],
+   "Fiecare are 8 vârfuri: 2 × 8 = 16.",
+   "🧮"
+  ],
+  [
+   "Adevărat sau fals? Cubul și sfera au același număr de vârfuri.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cubul are 8, sfera niciunul.",
+   "🎲"
+  ],
+  [
+   "Câte muchii au împreună 2 cuburi și un paralelipiped?",
+   "36",
+   [
+    "24",
+    "48",
+    "35"
+   ],
+   "Fiecare are 12 muchii: 3 × 12 = 36.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 2 conuri?",
+   "2",
+   [
+    "16",
+    "4",
+    "3"
+   ],
+   "Fiecare con are 1 vârf: 2.",
+   "🧮"
+  ],
+  [
+   "Un pachet de unt are 6 fețe dreptunghiulare. Câte muchii are?",
+   "12",
+   [
+    "8",
+    "6",
+    "4"
+   ],
+   "E un paralelipiped: 12 muchii.",
+   "🧈"
+  ],
+  [
+   "Am 3 corpuri: un cub, un con și o sferă. Câte vârfuri au în total?",
+   "9",
+   [
+    "8",
+    "10",
+    "11"
+   ],
+   "8 + 1 + 0 = 9.",
+   "🧮"
+  ],
+  [
+   "Câte fețe au împreună 2 cuburi și un paralelipiped?",
+   "18",
+   [
+    "12",
+    "24",
+    "17"
+   ],
+   "Fiecare are 6 fețe: 3 × 6 = 18.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 3 cuburi și un paralelipiped?",
+   "32",
+   [
+    "24",
+    "40",
+    "31"
+   ],
+   "Fiecare are 8 vârfuri: 4 × 8 = 32.",
+   "🧮"
+  ],
+  [
+   "Câte fețe ale cubului se întâlnesc într-un vârf?",
+   "3",
+   [
+    "2",
+    "4",
+    "6"
+   ],
+   "Ca în colțul unei camere: podeaua și doi pereți.",
+   "🎲"
+  ],
+  [
+   "Desfășurarea unui con are…",
+   "un cerc și o bucată ca un evantai",
+   [
+    "două cercuri și un dreptunghi",
+    "șase pătrate",
+    "patru triunghiuri"
+   ],
+   "Cercul e baza, evantaiul e fața curbă.",
+   "🍦"
+  ],
+  [
+   "Câte fețe au împreună 2 cuburi și 3 paralelipipede?",
+   "30",
+   [
+    "12",
+    "36",
+    "29"
+   ],
+   "Fiecare are 6 fețe: 5 × 6 = 30.",
+   "🧮"
+  ],
+  [
+   "Câte fețe au împreună 3 cuburi și un paralelipiped?",
+   "24",
+   [
+    "18",
+    "30",
+    "23"
+   ],
+   "Fiecare are 6 fețe: 4 × 6 = 24.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună un cub și 3 paralelipipede?",
+   "32",
+   [
+    "8",
+    "40",
+    "31"
+   ],
+   "Fiecare are 8 vârfuri: 4 × 8 = 32.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 2 cilindri?",
+   "0",
+   [
+    "2",
+    "16",
+    "4"
+   ],
+   "Un cilindru nu are vârfuri: 0.",
+   "🧮"
+  ],
+  [
+   "Din câte cuburi mici e format un cub mare cu câte 2 cuburi pe fiecare muchie?",
+   "8",
+   [
+    "4",
+    "6",
+    "12"
+   ],
+   "2 × 2 × 2 = 8.",
+   "🧊"
+  ],
+  [
+   "Câte fețe au împreună un cub și un paralelipiped?",
+   "12",
+   [
+    "6",
+    "18",
+    "11"
+   ],
+   "Fiecare are 6 fețe: 2 × 6 = 12.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 3 cilindri?",
+   "0",
+   [
+    "3",
+    "24",
+    "6"
+   ],
+   "Un cilindru nu are vârfuri: 0.",
+   "🧮"
+  ],
+  [
+   "Pe un zar, fețele opuse au împreună 7 puncte. Ce față e opusă lui 2?",
+   "5",
+   [
+    "4",
+    "6",
+    "3"
+   ],
+   "2 + 5 = 7.",
+   "🎲"
+  ],
+  [
+   "Câte fețe au împreună 3 cuburi și 2 paralelipipede?",
+   "30",
+   [
+    "18",
+    "36",
+    "29"
+   ],
+   "Fiecare are 6 fețe: 5 × 6 = 30.",
+   "🧮"
+  ],
+  [
+   "Câte fețe ale unui zar poți vedea deodată, cel mult?",
+   "3",
+   [
+    "2",
+    "4",
+    "6"
+   ],
+   "Celelalte trei sunt ascunse în spate.",
+   "🎲"
+  ],
+  [
+   "Câte vârfuri au împreună un cub și 2 paralelipipede?",
+   "24",
+   [
+    "8",
+    "32",
+    "23"
+   ],
+   "Fiecare are 8 vârfuri: 3 × 8 = 24.",
+   "🧮"
+  ],
+  [
+   "Câte vârfuri au împreună 3 cuburi și 3 paralelipipede?",
+   "48",
+   [
+    "24",
+    "56",
+    "47"
+   ],
+   "Fiecare are 8 vârfuri: 6 × 8 = 48.",
+   "🧮"
+  ],
+  [
+   "Un corp nu are vârfuri, dar are două baze. Ce este?",
+   "cilindrul",
+   [
+    "sfera",
+    "conul",
+    "cubul"
+   ],
+   "Sfera nu are baze; conul are un vârf.",
+   "🥫"
+  ],
+  [
+   "Adevărat sau fals? Conul se rostogolește în cerc, în jurul vârfului.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Are fața curbă, dar și un vârf fix.",
+   "🍦"
+  ],
+  [
+   "Câte vârfuri au împreună 3 conuri?",
+   "3",
+   [
+    "24",
+    "6",
+    "4"
+   ],
+   "Fiecare con are 1 vârf: 3.",
+   "🧮"
+  ]
+ ]
+}

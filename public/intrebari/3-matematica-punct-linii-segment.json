@@ -1,0 +1,1848 @@
+{
+ "id": "3-matematica-punct-linii-segment",
+ "titlu": "Punctul și liniile: dreaptă, frântă, curbă, semidreaptă, segment",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Segmentul AB are 8 cm, segmentul CD are 3 cm. Câți centimetri au împreună?",
+   "11 cm",
+   [
+    "5 cm",
+    "24 cm",
+    "12 cm"
+   ],
+   "8 + 3 = 11 cm.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele E și B?",
+   "segmentul EB",
+   [
+    "dreapta EB",
+    "punctul EB",
+    "semidreapta B"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Un segment are 2 cm, altul are 5 cm. Cu cât este mai lung al doilea?",
+   "3 cm",
+   [
+    "7 cm",
+    "2 cm",
+    "4 cm"
+   ],
+   "5 − 2 = 3 cm.",
+   "📏"
+  ],
+  [
+   "Cel mai mic desen din geometrie este…",
+   "punctul",
+   [
+    "segmentul",
+    "dreapta",
+    "cercul"
+   ],
+   "Îl facem cu vârful creionului.",
+   "•"
+  ],
+  [
+   "Un segment are 6 cm, altul are 12 cm. Cu cât este mai lung al doilea?",
+   "6 cm",
+   [
+    "18 cm",
+    "7 cm",
+    "12 cm"
+   ],
+   "12 − 6 = 6 cm.",
+   "📏"
+  ],
+  [
+   "Adevărat sau fals? Segmentul AB pornește din A și se oprește în B.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "A și B sunt capetele lui.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele T și M?",
+   "segmentul TM",
+   [
+    "dreapta TM",
+    "punctul TM",
+    "semidreapta M"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Un segment are 5 cm, altul are 11 cm. Cu cât este mai lung al doilea?",
+   "6 cm",
+   [
+    "16 cm",
+    "5 cm",
+    "7 cm"
+   ],
+   "11 − 5 = 6 cm.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele T și C?",
+   "segmentul TC",
+   [
+    "dreapta TC",
+    "punctul TC",
+    "semidreapta C"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Cu ce instrument desenăm o linie dreaptă?",
+   "rigla",
+   [
+    "compasul",
+    "radiera",
+    "echerul de lemn rotund"
+   ],
+   "Rigla ne ajută să tragem linii drepte.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 3 cm, segmentul CD are 7 cm. Câți centimetri au împreună?",
+   "10 cm",
+   [
+    "4 cm",
+    "21 cm",
+    "11 cm"
+   ],
+   "3 + 7 = 10 cm.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele B și P?",
+   "segmentul BP",
+   [
+    "dreapta BP",
+    "punctul BP",
+    "semidreapta P"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Dreapta se notează cu…",
+   "o literă mică",
+   [
+    "o literă mare",
+    "o cifră",
+    "un pătrat"
+   ],
+   "De exemplu: dreapta d.",
+   "🔡"
+  ],
+  [
+   "Un segment are 2 cm, altul are 6 cm. Cu cât este mai lung al doilea?",
+   "4 cm",
+   [
+    "8 cm",
+    "2 cm",
+    "5 cm"
+   ],
+   "6 − 2 = 4 cm.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele E și M?",
+   "segmentul EM",
+   [
+    "dreapta EM",
+    "punctul EM",
+    "semidreapta M"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Un segment are 5 cm, altul are 7 cm. Cu cât este mai lung al doilea?",
+   "2 cm",
+   [
+    "12 cm",
+    "5 cm",
+    "3 cm"
+   ],
+   "7 − 5 = 2 cm.",
+   "📏"
+  ],
+  [
+   "Un segment are 3 cm, altul are 6 cm. Cu cât este mai lung al doilea?",
+   "3 cm",
+   [
+    "9 cm",
+    "4 cm",
+    "6 cm"
+   ],
+   "6 − 3 = 3 cm.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele D și S?",
+   "segmentul DS",
+   [
+    "dreapta DS",
+    "punctul DS",
+    "semidreapta S"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Linia făcută din bucăți drepte, lipite, se numește…",
+   "linie frântă",
+   [
+    "linie curbă",
+    "dreaptă",
+    "punct"
+   ],
+   "Ca un fulger sau o scară.",
+   "⚡"
+  ],
+  [
+   "Raza unei lanterne seamănă cu…",
+   "o semidreaptă",
+   [
+    "un segment",
+    "un punct",
+    "o linie curbă"
+   ],
+   "Pleacă dintr-un punct într-o singură parte.",
+   "🔦"
+  ],
+  [
+   "Un segment are 2 cm, altul are 4 cm. Cu cât este mai lung al doilea?",
+   "2 cm",
+   [
+    "6 cm",
+    "3 cm",
+    "4 cm"
+   ],
+   "4 − 2 = 2 cm.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele R și P?",
+   "segmentul RP",
+   [
+    "dreapta RP",
+    "punctul RP",
+    "semidreapta P"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele E și D?",
+   "segmentul ED",
+   [
+    "dreapta ED",
+    "punctul ED",
+    "semidreapta D"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele P și S?",
+   "segmentul PS",
+   [
+    "dreapta PS",
+    "punctul PS",
+    "semidreapta S"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele D și C?",
+   "segmentul DC",
+   [
+    "dreapta DC",
+    "punctul DC",
+    "semidreapta C"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Un segment are 4 cm, altul are 8 cm. Cu cât este mai lung al doilea?",
+   "4 cm",
+   [
+    "12 cm",
+    "5 cm",
+    "8 cm"
+   ],
+   "8 − 4 = 4 cm.",
+   "📏"
+  ],
+  [
+   "Adevărat sau fals? Dreapta se termină la marginea caietului.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Desenăm doar o bucată; dreapta continuă la nesfârșit.",
+   "↔️"
+  ],
+  [
+   "Segmentul AB are 4 cm, segmentul CD are 2 cm. Câți centimetri au împreună?",
+   "6 cm",
+   [
+    "2 cm",
+    "8 cm",
+    "7 cm"
+   ],
+   "4 + 2 = 6 cm.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele C și S?",
+   "segmentul CS",
+   [
+    "dreapta CS",
+    "punctul CS",
+    "semidreapta S"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 9 cm, segmentul CD are 7 cm. Câți centimetri au împreună?",
+   "16 cm",
+   [
+    "2 cm",
+    "63 cm",
+    "17 cm"
+   ],
+   "9 + 7 = 16 cm.",
+   "📏"
+  ],
+  [
+   "Ce fel de linie este marginea unei scări desenate în trepte?",
+   "frântă",
+   [
+    "curbă",
+    "dreaptă",
+    "punctată"
+   ],
+   "Bucăți drepte lipite una de alta.",
+   "🪜"
+  ],
+  [
+   "Câte capete are un segment?",
+   "2",
+   [
+    "1",
+    "0",
+    "3"
+   ],
+   "Segmentul începe într-un punct și se oprește în altul.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 9 cm, segmentul CD are 3 cm. Câți centimetri au împreună?",
+   "12 cm",
+   [
+    "6 cm",
+    "27 cm",
+    "13 cm"
+   ],
+   "9 + 3 = 12 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 6 cm, segmentul CD are 7 cm. Câți centimetri au împreună?",
+   "13 cm",
+   [
+    "1 cm",
+    "42 cm",
+    "14 cm"
+   ],
+   "6 + 7 = 13 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 7 cm, segmentul CD are 2 cm. Câți centimetri au împreună?",
+   "9 cm",
+   [
+    "5 cm",
+    "14 cm",
+    "10 cm"
+   ],
+   "7 + 2 = 9 cm.",
+   "📏"
+  ],
+  [
+   "Câte capete are o semidreaptă?",
+   "1",
+   [
+    "0",
+    "2",
+    "3"
+   ],
+   "Semidreapta are un singur capăt: originea.",
+   "🔦"
+  ],
+  [
+   "Un segment are 6 cm, altul are 7 cm. Cu cât este mai lung al doilea?",
+   "1 cm",
+   [
+    "13 cm",
+    "6 cm",
+    "2 cm"
+   ],
+   "7 − 6 = 1 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 9 cm, segmentul CD are 8 cm. Câți centimetri au împreună?",
+   "17 cm",
+   [
+    "1 cm",
+    "72 cm",
+    "18 cm"
+   ],
+   "9 + 8 = 17 cm.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele N și R?",
+   "segmentul NR",
+   [
+    "dreapta NR",
+    "punctul NR",
+    "semidreapta R"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Câte capete are o dreaptă?",
+   "0",
+   [
+    "1",
+    "2",
+    "3"
+   ],
+   "Dreapta merge la nesfârșit în ambele părți.",
+   "↔️"
+  ],
+  [
+   "Capătul semidreptei se numește…",
+   "origine",
+   [
+    "vârf",
+    "mijloc",
+    "centru"
+   ],
+   "Din origine pleacă semidreapta.",
+   "🔦"
+  ],
+  [
+   "Un segment are 4 cm, altul are 6 cm. Cu cât este mai lung al doilea?",
+   "2 cm",
+   [
+    "10 cm",
+    "4 cm",
+    "3 cm"
+   ],
+   "6 − 4 = 2 cm.",
+   "📏"
+  ],
+  [
+   "Punctul se notează cu…",
+   "o literă mare",
+   [
+    "o cifră",
+    "o literă mică",
+    "un semn"
+   ],
+   "De exemplu: punctul A.",
+   "🔤"
+  ],
+  [
+   "Cum se numește segmentul cu capetele N și O?",
+   "segmentul NO",
+   [
+    "dreapta NO",
+    "punctul NO",
+    "semidreapta O"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 3 cm, segmentul CD are 9 cm. Câți centimetri au împreună?",
+   "12 cm",
+   [
+    "6 cm",
+    "27 cm",
+    "13 cm"
+   ],
+   "3 + 9 = 12 cm.",
+   "📏"
+  ],
+  [
+   "Un segment are 5 cm, altul are 8 cm. Cu cât este mai lung al doilea?",
+   "3 cm",
+   [
+    "13 cm",
+    "5 cm",
+    "4 cm"
+   ],
+   "8 − 5 = 3 cm.",
+   "📏"
+  ],
+  [
+   "Care linie se poate măsura cu rigla?",
+   "segmentul",
+   [
+    "dreapta",
+    "semidreapta",
+    "nicio linie"
+   ],
+   "Are două capete, deci are o lungime.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 7 cm, segmentul CD are 5 cm. Câți centimetri au împreună?",
+   "12 cm",
+   [
+    "2 cm",
+    "35 cm",
+    "13 cm"
+   ],
+   "7 + 5 = 12 cm.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele C și O?",
+   "segmentul CO",
+   [
+    "dreapta CO",
+    "punctul CO",
+    "semidreapta O"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Linia rotunjită, ca un șarpe sau un curcubeu, se numește…",
+   "linie curbă",
+   [
+    "linie frântă",
+    "segment",
+    "semidreaptă"
+   ],
+   "Ea nu are bucăți drepte.",
+   "🌈"
+  ],
+  [
+   "Segmentul AB are 5 cm, segmentul CD are 9 cm. Câți centimetri au împreună?",
+   "14 cm",
+   [
+    "4 cm",
+    "45 cm",
+    "15 cm"
+   ],
+   "5 + 9 = 14 cm.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele P și N?",
+   "segmentul PN",
+   [
+    "dreapta PN",
+    "punctul PN",
+    "semidreapta N"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Cum se numește segmentul cu capetele O și E?",
+   "segmentul OE",
+   [
+    "dreapta OE",
+    "punctul OE",
+    "semidreapta E"
+   ],
+   "Segmentul se numește după cele două capete.",
+   "📏"
+  ],
+  [
+   "Care linie are un singur capăt?",
+   "semidreapta",
+   [
+    "segmentul",
+    "dreapta",
+    "linia frântă închisă"
+   ],
+   "Pleacă din origine și nu se oprește.",
+   "🔦"
+  ],
+  [
+   "Un segment are 2 cm, altul are 7 cm. Cu cât este mai lung al doilea?",
+   "5 cm",
+   [
+    "9 cm",
+    "2 cm",
+    "6 cm"
+   ],
+   "7 − 2 = 5 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 5 cm, segmentul CD are 4 cm. Câți centimetri au împreună?",
+   "9 cm",
+   [
+    "1 cm",
+    "20 cm",
+    "10 cm"
+   ],
+   "5 + 4 = 9 cm.",
+   "📏"
+  ]
+ ],
+ "normal": [
+  [
+   "Segmentul NT are 14 cm. Punctul E este pe el, iar NE = 12 cm. Cât măsoară ET?",
+   "2 cm",
+   [
+    "26 cm",
+    "12 cm",
+    "3 cm"
+   ],
+   "14 − 12 = 2 cm.",
+   "📏"
+  ],
+  [
+   "Punctul C se află pe segmentul DA. DC = 5 cm și CA = 6 cm. Cât măsoară DA?",
+   "11 cm",
+   [
+    "1 cm",
+    "5 cm",
+    "12 cm"
+   ],
+   "5 + 6 = 11 cm.",
+   "📏"
+  ],
+  [
+   "Care linie seamănă cu o șină de tren foarte lungă, fără capăt?",
+   "dreapta",
+   [
+    "segmentul",
+    "semidreapta",
+    "linia curbă"
+   ],
+   "Dreapta nu se oprește în nicio parte.",
+   "🛤️"
+  ],
+  [
+   "Segmentul MN are 10 cm. Punctul S este pe el, iar MS = 6 cm. Cât măsoară SN?",
+   "4 cm",
+   [
+    "16 cm",
+    "6 cm",
+    "5 cm"
+   ],
+   "10 − 6 = 4 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă are 3 segmente: 4 cm, 5 cm, 6 cm. Ce lungime are toată linia?",
+   "15 cm",
+   [
+    "14 cm",
+    "17 cm",
+    "3 cm"
+   ],
+   "Adunăm segmentele: 4 + 5 + 6 = 15 cm.",
+   "⚡"
+  ],
+  [
+   "Segmentul RN are 8 cm. Punctul E este pe el, iar RE = 5 cm. Cât măsoară EN?",
+   "3 cm",
+   [
+    "13 cm",
+    "5 cm",
+    "4 cm"
+   ],
+   "8 − 5 = 3 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 5 cm. Segmentul CD este de 2 ori mai lung. Cât are CD?",
+   "10 cm",
+   [
+    "7 cm",
+    "12 cm",
+    "5 cm"
+   ],
+   "5 × 2 = 10 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă are 5 segmente: 7 cm, 4 cm, 9 cm, 4 cm, 4 cm. Ce lungime are toată linia?",
+   "28 cm",
+   [
+    "27 cm",
+    "30 cm",
+    "5 cm"
+   ],
+   "Adunăm segmentele: 7 + 4 + 9 + 4 + 4 = 28 cm.",
+   "⚡"
+  ],
+  [
+   "Punctul R se află pe segmentul BM. BR = 8 cm și RM = 9 cm. Cât măsoară BM?",
+   "17 cm",
+   [
+    "1 cm",
+    "8 cm",
+    "18 cm"
+   ],
+   "8 + 9 = 17 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 6 cm. Segmentul CD este de 3 ori mai lung. Cât are CD?",
+   "18 cm",
+   [
+    "9 cm",
+    "21 cm",
+    "6 cm"
+   ],
+   "6 × 3 = 18 cm.",
+   "📏"
+  ],
+  [
+   "O scară desenată în trepte este o linie frântă…",
+   "deschisă",
+   [
+    "închisă",
+    "curbă",
+    "circulară"
+   ],
+   "Capetele ei nu se întâlnesc.",
+   "🪜"
+  ],
+  [
+   "O linie frântă are 3 segmente: 9 cm, 7 cm, 8 cm. Ce lungime are toată linia?",
+   "24 cm",
+   [
+    "23 cm",
+    "26 cm",
+    "3 cm"
+   ],
+   "Adunăm segmentele: 9 + 7 + 8 = 24 cm.",
+   "⚡"
+  ],
+  [
+   "Conturul unui triunghi este o linie frântă…",
+   "închisă",
+   [
+    "deschisă",
+    "curbă",
+    "infinită"
+   ],
+   "Capătul se întâlnește cu începutul.",
+   "🔺"
+  ],
+  [
+   "Adevărat sau fals? Semidreapta are două capete.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Are un singur capăt: originea.",
+   "🔦"
+  ],
+  [
+   "Segmentul ET are 10 cm. Punctul B este pe el, iar EB = 3 cm. Cât măsoară BT?",
+   "7 cm",
+   [
+    "13 cm",
+    "3 cm",
+    "8 cm"
+   ],
+   "10 − 3 = 7 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul MN are 14 cm. Punctul O este pe el, iar MO = 11 cm. Cât măsoară ON?",
+   "3 cm",
+   [
+    "25 cm",
+    "11 cm",
+    "4 cm"
+   ],
+   "14 − 11 = 3 cm.",
+   "📏"
+  ],
+  [
+   "Ce figură NU se poate măsura?",
+   "dreapta d",
+   [
+    "segmentul AB",
+    "segmentul CD",
+    "latura pătratului"
+   ],
+   "Dreapta nu are capete.",
+   "↔️"
+  ],
+  [
+   "O linie frântă are 3 segmente: 3 cm, 7 cm, 9 cm. Ce lungime are toată linia?",
+   "19 cm",
+   [
+    "18 cm",
+    "21 cm",
+    "3 cm"
+   ],
+   "Adunăm segmentele: 3 + 7 + 9 = 19 cm.",
+   "⚡"
+  ],
+  [
+   "Unim punctele A, B și C, două câte două. Câte segmente desenăm?",
+   "3",
+   [
+    "2",
+    "6",
+    "4"
+   ],
+   "AB, BC și CA.",
+   "🔺"
+  ],
+  [
+   "Segmentul AB are 4 cm, CD are 6 cm. Câți cm au împreună?",
+   "10 cm",
+   [
+    "2 cm",
+    "24 cm",
+    "46 cm"
+   ],
+   "4 + 6 = 10.",
+   "📏"
+  ],
+  [
+   "Segmentul SE are 11 cm. Punctul N este pe el, iar SN = 2 cm. Cât măsoară NE?",
+   "9 cm",
+   [
+    "13 cm",
+    "2 cm",
+    "10 cm"
+   ],
+   "11 − 2 = 9 cm.",
+   "📏"
+  ],
+  [
+   "Punctul M se află pe segmentul PC. PM = 5 cm și MC = 4 cm. Cât măsoară PC?",
+   "9 cm",
+   [
+    "1 cm",
+    "5 cm",
+    "10 cm"
+   ],
+   "5 + 4 = 9 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul ST are 8 cm. Punctul R este pe el, iar SR = 2 cm. Cât măsoară RT?",
+   "6 cm",
+   [
+    "10 cm",
+    "2 cm",
+    "7 cm"
+   ],
+   "8 − 2 = 6 cm.",
+   "📏"
+  ],
+  [
+   "Linia frântă al cărei capăt se întâlnește cu începutul se numește…",
+   "închisă",
+   [
+    "deschisă",
+    "curbă",
+    "dreaptă"
+   ],
+   "Ea înconjoară o figură.",
+   "⬠"
+  ],
+  [
+   "Segmentul AB are 2 cm. Segmentul CD este de 3 ori mai lung. Cât are CD?",
+   "6 cm",
+   [
+    "5 cm",
+    "9 cm",
+    "2 cm"
+   ],
+   "2 × 3 = 6 cm.",
+   "📏"
+  ],
+  [
+   "Punctul N se află pe segmentul RO. RN = 9 cm și NO = 7 cm. Cât măsoară RO?",
+   "16 cm",
+   [
+    "2 cm",
+    "9 cm",
+    "17 cm"
+   ],
+   "9 + 7 = 16 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă are 5 segmente: 7 cm, 8 cm, 4 cm, 8 cm, 3 cm. Ce lungime are toată linia?",
+   "30 cm",
+   [
+    "29 cm",
+    "32 cm",
+    "5 cm"
+   ],
+   "Adunăm segmentele: 7 + 8 + 4 + 8 + 3 = 30 cm.",
+   "⚡"
+  ],
+  [
+   "O linie frântă are 5 segmente: 2 cm, 5 cm, 6 cm, 8 cm, 5 cm. Ce lungime are toată linia?",
+   "26 cm",
+   [
+    "25 cm",
+    "28 cm",
+    "5 cm"
+   ],
+   "Adunăm segmentele: 2 + 5 + 6 + 8 + 5 = 26 cm.",
+   "⚡"
+  ],
+  [
+   "O linie frântă are 3 segmente: 6 cm, 2 cm, 7 cm. Ce lungime are toată linia?",
+   "15 cm",
+   [
+    "14 cm",
+    "17 cm",
+    "3 cm"
+   ],
+   "Adunăm segmentele: 6 + 2 + 7 = 15 cm.",
+   "⚡"
+  ],
+  [
+   "Punctul E se află pe segmentul CO. CE = 2 cm și EO = 6 cm. Cât măsoară CO?",
+   "8 cm",
+   [
+    "4 cm",
+    "2 cm",
+    "9 cm"
+   ],
+   "2 + 6 = 8 cm.",
+   "📏"
+  ],
+  [
+   "Ce fel de linie este marginea unei roți?",
+   "curbă închisă",
+   [
+    "frântă deschisă",
+    "dreaptă",
+    "frântă închisă"
+   ],
+   "Marginea roții e rotundă și se închide.",
+   "🛞"
+  ],
+  [
+   "Segmentul CO are 13 cm. Punctul D este pe el, iar CD = 6 cm. Cât măsoară DO?",
+   "7 cm",
+   [
+    "19 cm",
+    "6 cm",
+    "8 cm"
+   ],
+   "13 − 6 = 7 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul BD are 14 cm. Punctul C este pe el, iar BC = 10 cm. Cât măsoară CD?",
+   "4 cm",
+   [
+    "24 cm",
+    "10 cm",
+    "5 cm"
+   ],
+   "14 − 10 = 4 cm.",
+   "📏"
+  ],
+  [
+   "Câte puncte trebuie ca să desenăm un segment?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Cele două capete.",
+   "📏"
+  ],
+  [
+   "O linie frântă are 4 segmente: 8 cm, 8 cm, 7 cm, 7 cm. Ce lungime are toată linia?",
+   "30 cm",
+   [
+    "29 cm",
+    "32 cm",
+    "4 cm"
+   ],
+   "Adunăm segmentele: 8 + 8 + 7 + 7 = 30 cm.",
+   "⚡"
+  ],
+  [
+   "Segmentul AB are 4 cm. Segmentul CD este de 3 ori mai lung. Cât are CD?",
+   "12 cm",
+   [
+    "7 cm",
+    "15 cm",
+    "4 cm"
+   ],
+   "4 × 3 = 12 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă are 3 segmente: 8 cm, 4 cm, 5 cm. Ce lungime are toată linia?",
+   "17 cm",
+   [
+    "16 cm",
+    "19 cm",
+    "3 cm"
+   ],
+   "Adunăm segmentele: 8 + 4 + 5 = 17 cm.",
+   "⚡"
+  ],
+  [
+   "Punctul E se află pe segmentul MT. ME = 7 cm și ET = 8 cm. Cât măsoară MT?",
+   "15 cm",
+   [
+    "1 cm",
+    "7 cm",
+    "16 cm"
+   ],
+   "7 + 8 = 15 cm.",
+   "📏"
+  ],
+  [
+   "Punctul E se află pe segmentul MS. ME = 8 cm și ES = 7 cm. Cât măsoară MS?",
+   "15 cm",
+   [
+    "1 cm",
+    "8 cm",
+    "16 cm"
+   ],
+   "8 + 7 = 15 cm.",
+   "📏"
+  ],
+  [
+   "Punctul P se află pe segmentul AB. AP = 2 cm și PB = 2 cm. Cât măsoară AB?",
+   "4 cm",
+   [
+    "6 cm",
+    "2 cm",
+    "5 cm"
+   ],
+   "2 + 2 = 4 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul OS are 13 cm. Punctul C este pe el, iar OC = 6 cm. Cât măsoară CS?",
+   "7 cm",
+   [
+    "19 cm",
+    "6 cm",
+    "8 cm"
+   ],
+   "13 − 6 = 7 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 5 cm. Segmentul CD este de 3 ori mai lung. Cât are CD?",
+   "15 cm",
+   [
+    "8 cm",
+    "18 cm",
+    "5 cm"
+   ],
+   "5 × 3 = 15 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 3 cm. Segmentul CD este de 3 ori mai lung. Cât are CD?",
+   "9 cm",
+   [
+    "6 cm",
+    "12 cm",
+    "3 cm"
+   ],
+   "3 × 3 = 9 cm.",
+   "📏"
+  ],
+  [
+   "Adevărat sau fals? O linie frântă este formată din mai multe segmente.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Bucățile ei drepte sunt segmente.",
+   "⚡"
+  ],
+  [
+   "Segmentul NP are 9 cm. Punctul O este pe el, iar NO = 4 cm. Cât măsoară OP?",
+   "5 cm",
+   [
+    "13 cm",
+    "4 cm",
+    "6 cm"
+   ],
+   "9 − 4 = 5 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă are 3 segmente: 9 cm, 6 cm, 2 cm. Ce lungime are toată linia?",
+   "17 cm",
+   [
+    "16 cm",
+    "19 cm",
+    "3 cm"
+   ],
+   "Adunăm segmentele: 9 + 6 + 2 = 17 cm.",
+   "⚡"
+  ],
+  [
+   "Punctul N se află pe segmentul OT. ON = 3 cm și NT = 9 cm. Cât măsoară OT?",
+   "12 cm",
+   [
+    "6 cm",
+    "3 cm",
+    "13 cm"
+   ],
+   "3 + 9 = 12 cm.",
+   "📏"
+  ],
+  [
+   "Segmentul AB are 8 cm. Segmentul CD este de 3 ori mai lung. Cât are CD?",
+   "24 cm",
+   [
+    "11 cm",
+    "27 cm",
+    "8 cm"
+   ],
+   "8 × 3 = 24 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă are 5 segmente: 3 cm, 9 cm, 5 cm, 7 cm, 5 cm. Ce lungime are toată linia?",
+   "29 cm",
+   [
+    "28 cm",
+    "31 cm",
+    "5 cm"
+   ],
+   "Adunăm segmentele: 3 + 9 + 5 + 7 + 5 = 29 cm.",
+   "⚡"
+  ],
+  [
+   "O linie frântă are 3 segmente: 4 cm, 7 cm, 9 cm. Ce lungime are toată linia?",
+   "20 cm",
+   [
+    "19 cm",
+    "22 cm",
+    "3 cm"
+   ],
+   "Adunăm segmentele: 4 + 7 + 9 = 20 cm.",
+   "⚡"
+  ],
+  [
+   "Punctul M se află pe segmentul AN. AM = 3 cm și MN = 3 cm. Cât măsoară AN?",
+   "6 cm",
+   [
+    "8 cm",
+    "3 cm",
+    "7 cm"
+   ],
+   "3 + 3 = 6 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă are 3 segmente: 8 cm, 4 cm, 9 cm. Ce lungime are toată linia?",
+   "21 cm",
+   [
+    "20 cm",
+    "23 cm",
+    "3 cm"
+   ],
+   "Adunăm segmentele: 8 + 4 + 9 = 21 cm.",
+   "⚡"
+  ],
+  [
+   "Segmentul AB are 9 cm. Segmentul CD este de 3 ori mai lung. Cât are CD?",
+   "27 cm",
+   [
+    "12 cm",
+    "30 cm",
+    "9 cm"
+   ],
+   "9 × 3 = 27 cm.",
+   "📏"
+  ],
+  [
+   "Punctul B se află pe segmentul DO. DB = 2 cm și BO = 6 cm. Cât măsoară DO?",
+   "8 cm",
+   [
+    "4 cm",
+    "2 cm",
+    "9 cm"
+   ],
+   "2 + 6 = 8 cm.",
+   "📏"
+  ],
+  [
+   "Punctul S se află pe segmentul AP. AS = 4 cm și SP = 3 cm. Cât măsoară AP?",
+   "7 cm",
+   [
+    "1 cm",
+    "4 cm",
+    "8 cm"
+   ],
+   "4 + 3 = 7 cm.",
+   "📏"
+  ],
+  [
+   "Cum numim semidreapta cu originea O, care trece prin A?",
+   "semidreapta OA",
+   [
+    "semidreapta AO",
+    "dreapta OA",
+    "segmentul AA"
+   ],
+   "Întâi originea, apoi încă un punct.",
+   "🔦"
+  ]
+ ],
+ "greu": [
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 14 cm, AB = 5 cm, CD = 3 cm. Cât măsoară BC?",
+   "6 cm",
+   [
+    "9 cm",
+    "11 cm",
+    "8 cm"
+   ],
+   "14 − 5 − 3 = 6 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă închisă are 4 segmente egale, de câte 4 cm. Ce lungime are?",
+   "16 cm",
+   [
+    "8 cm",
+    "12 cm",
+    "20 cm"
+   ],
+   "4 × 4 = 16 cm.",
+   "⬠"
+  ],
+  [
+   "Avem 5 puncte, oricare trei nealiniate. Le unim două câte două. Câte segmente desenăm?",
+   "10",
+   [
+    "5",
+    "20",
+    "6"
+   ],
+   "Fiecare punct se unește cu celelalte 4: 5 × 4 : 2 = 10.",
+   "✳️"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 3 cm, BC = 2 cm, CD = 4 cm. Cât măsoară AD?",
+   "9 cm",
+   [
+    "5 cm",
+    "6 cm",
+    "10 cm"
+   ],
+   "3 + 2 + 4 = 9 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 3 cm, BC = 2 cm, CD = 6 cm. Cât măsoară AD?",
+   "11 cm",
+   [
+    "5 cm",
+    "8 cm",
+    "12 cm"
+   ],
+   "3 + 2 + 6 = 11 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 8 cm, BC = 6 cm, CD = 4 cm. Cât măsoară AD?",
+   "18 cm",
+   [
+    "14 cm",
+    "10 cm",
+    "19 cm"
+   ],
+   "8 + 6 + 4 = 18 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 5 cm, BC = 6 cm, CD = 3 cm. Cât măsoară AD?",
+   "14 cm",
+   [
+    "11 cm",
+    "9 cm",
+    "15 cm"
+   ],
+   "5 + 6 + 3 = 14 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă închisă are 3 segmente egale, de câte 5 cm. Ce lungime are?",
+   "15 cm",
+   [
+    "8 cm",
+    "10 cm",
+    "20 cm"
+   ],
+   "3 × 5 = 15 cm.",
+   "⬠"
+  ],
+  [
+   "Pe o dreaptă punem punctele A, B și C. Câte segmente cu capete în aceste puncte vedem?",
+   "3",
+   [
+    "2",
+    "1",
+    "6"
+   ],
+   "AB, BC și AC.",
+   "📏"
+  ],
+  [
+   "O linie frântă închisă are 6 segmente egale, de câte 5 cm. Ce lungime are?",
+   "30 cm",
+   [
+    "11 cm",
+    "25 cm",
+    "35 cm"
+   ],
+   "6 × 5 = 30 cm.",
+   "⬠"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 13 cm, AB = 3 cm, CD = 6 cm. Cât măsoară BC?",
+   "4 cm",
+   [
+    "10 cm",
+    "7 cm",
+    "9 cm"
+   ],
+   "13 − 3 − 6 = 4 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 5 cm, BC = 4 cm, CD = 3 cm. Cât măsoară AD?",
+   "12 cm",
+   [
+    "9 cm",
+    "7 cm",
+    "13 cm"
+   ],
+   "5 + 4 + 3 = 12 cm.",
+   "📏"
+  ],
+  [
+   "Adevărat sau fals? Latura unui pătrat este un segment.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Are două capete: două vârfuri ale pătratului.",
+   "🟥"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 5 cm, BC = 4 cm, CD = 6 cm. Cât măsoară AD?",
+   "15 cm",
+   [
+    "9 cm",
+    "10 cm",
+    "16 cm"
+   ],
+   "5 + 4 + 6 = 15 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 8 cm, BC = 3 cm, CD = 2 cm. Cât măsoară AD?",
+   "13 cm",
+   [
+    "11 cm",
+    "5 cm",
+    "14 cm"
+   ],
+   "8 + 3 + 2 = 13 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă închisă are 4 segmente egale, de câte 3 cm. Ce lungime are?",
+   "12 cm",
+   [
+    "7 cm",
+    "9 cm",
+    "15 cm"
+   ],
+   "4 × 3 = 12 cm.",
+   "⬠"
+  ],
+  [
+   "Care dintre acestea are o lungime pe care o putem scrie, de exemplu 6 cm?",
+   "segmentul AB",
+   [
+    "dreapta AB",
+    "semidreapta AB",
+    "dreapta d"
+   ],
+   "Doar segmentul are două capete.",
+   "📏"
+  ],
+  [
+   "Ce putem desena prin două puncte A și B?",
+   "o singură dreaptă",
+   [
+    "două drepte",
+    "nicio dreaptă",
+    "trei drepte"
+   ],
+   "Prin două puncte trece o singură dreaptă.",
+   "↔️"
+  ],
+  [
+   "O linie frântă închisă are 6 segmente egale, de câte 2 cm. Ce lungime are?",
+   "12 cm",
+   [
+    "8 cm",
+    "10 cm",
+    "14 cm"
+   ],
+   "6 × 2 = 12 cm.",
+   "⬠"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 5 cm, BC = 3 cm, CD = 6 cm. Cât măsoară AD?",
+   "14 cm",
+   [
+    "8 cm",
+    "9 cm",
+    "15 cm"
+   ],
+   "5 + 3 + 6 = 14 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 4 cm, BC = 6 cm, CD = 2 cm. Cât măsoară AD?",
+   "12 cm",
+   [
+    "10 cm",
+    "8 cm",
+    "13 cm"
+   ],
+   "4 + 6 + 2 = 12 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 5 cm, BC = 2 cm, CD = 4 cm. Cât măsoară AD?",
+   "11 cm",
+   [
+    "7 cm",
+    "6 cm",
+    "12 cm"
+   ],
+   "5 + 2 + 4 = 11 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 3 cm, BC = 6 cm, CD = 5 cm. Cât măsoară AD?",
+   "14 cm",
+   [
+    "9 cm",
+    "11 cm",
+    "15 cm"
+   ],
+   "3 + 6 + 5 = 14 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 10 cm, AB = 5 cm, CD = 2 cm. Cât măsoară BC?",
+   "3 cm",
+   [
+    "5 cm",
+    "8 cm",
+    "7 cm"
+   ],
+   "10 − 5 − 2 = 3 cm.",
+   "📏"
+  ],
+  [
+   "Adevărat sau fals? Două semidrepte care pleacă din același punct formează o dreaptă oricum le-am desena.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Doar dacă merg în direcții opuse, pe aceeași linie.",
+   "🔦"
+  ],
+  [
+   "O linie frântă închisă are 5 segmente egale, de câte 2 cm. Ce lungime are?",
+   "10 cm",
+   [
+    "7 cm",
+    "8 cm",
+    "12 cm"
+   ],
+   "5 × 2 = 10 cm.",
+   "⬠"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 8 cm, BC = 3 cm, CD = 3 cm. Cât măsoară AD?",
+   "14 cm",
+   [
+    "11 cm",
+    "6 cm",
+    "15 cm"
+   ],
+   "8 + 3 + 3 = 14 cm.",
+   "📏"
+  ],
+  [
+   "Avem 3 puncte, oricare trei nealiniate. Le unim două câte două. Câte segmente desenăm?",
+   "3",
+   [
+    "6",
+    "4",
+    "2"
+   ],
+   "AB, BC, CA: 3 segmente.",
+   "✳️"
+  ],
+  [
+   "O linie frântă închisă are 3 segmente egale, de câte 4 cm. Ce lungime are?",
+   "12 cm",
+   [
+    "7 cm",
+    "8 cm",
+    "16 cm"
+   ],
+   "3 × 4 = 12 cm.",
+   "⬠"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 6 cm, BC = 3 cm, CD = 2 cm. Cât măsoară AD?",
+   "11 cm",
+   [
+    "9 cm",
+    "5 cm",
+    "12 cm"
+   ],
+   "6 + 3 + 2 = 11 cm.",
+   "📏"
+  ],
+  [
+   "Din punctul O pornesc 3 semidrepte. Câte origini au în total?",
+   "una singură, O",
+   [
+    "trei",
+    "două",
+    "niciuna"
+   ],
+   "Toate pleacă din același punct O.",
+   "🔦"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 14 cm, AB = 7 cm, CD = 3 cm. Cât măsoară BC?",
+   "4 cm",
+   [
+    "7 cm",
+    "11 cm",
+    "10 cm"
+   ],
+   "14 − 7 − 3 = 4 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă închisă are 3 segmente egale, de câte 2 cm. Ce lungime are?",
+   "6 cm",
+   [
+    "5 cm",
+    "4 cm",
+    "8 cm"
+   ],
+   "3 × 2 = 6 cm.",
+   "⬠"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 17 cm, AB = 8 cm, CD = 4 cm. Cât măsoară BC?",
+   "5 cm",
+   [
+    "9 cm",
+    "13 cm",
+    "12 cm"
+   ],
+   "17 − 8 − 4 = 5 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 14 cm, AB = 6 cm, CD = 3 cm. Cât măsoară BC?",
+   "5 cm",
+   [
+    "8 cm",
+    "11 cm",
+    "9 cm"
+   ],
+   "14 − 6 − 3 = 5 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă închisă are 4 segmente egale, de câte 5 cm. Ce lungime are?",
+   "20 cm",
+   [
+    "9 cm",
+    "15 cm",
+    "25 cm"
+   ],
+   "4 × 5 = 20 cm.",
+   "⬠"
+  ],
+  [
+   "Un segment de 12 cm se împarte în 3 bucăți egale. Cât are o bucată?",
+   "4 cm",
+   [
+    "3 cm",
+    "9 cm",
+    "6 cm"
+   ],
+   "12 : 3 = 4.",
+   "✂️"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 6 cm, BC = 4 cm, CD = 3 cm. Cât măsoară AD?",
+   "13 cm",
+   [
+    "10 cm",
+    "7 cm",
+    "14 cm"
+   ],
+   "6 + 4 + 3 = 13 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 12 cm, AB = 3 cm, CD = 4 cm. Cât măsoară BC?",
+   "5 cm",
+   [
+    "9 cm",
+    "8 cm",
+    "7 cm"
+   ],
+   "12 − 3 − 4 = 5 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 7 cm, BC = 6 cm, CD = 6 cm. Cât măsoară AD?",
+   "19 cm",
+   [
+    "13 cm",
+    "12 cm",
+    "20 cm"
+   ],
+   "7 + 6 + 6 = 19 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 8 cm, BC = 4 cm, CD = 4 cm. Cât măsoară AD?",
+   "16 cm",
+   [
+    "12 cm",
+    "8 cm",
+    "17 cm"
+   ],
+   "8 + 4 + 4 = 16 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 8 cm, BC = 4 cm, CD = 5 cm. Cât măsoară AD?",
+   "17 cm",
+   [
+    "12 cm",
+    "9 cm",
+    "18 cm"
+   ],
+   "8 + 4 + 5 = 17 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 7 cm, BC = 5 cm, CD = 5 cm. Cât măsoară AD?",
+   "17 cm",
+   [
+    "12 cm",
+    "10 cm",
+    "18 cm"
+   ],
+   "7 + 5 + 5 = 17 cm.",
+   "📏"
+  ],
+  [
+   "Ce linie desenezi dacă unești în ordine A, B, C, D, iar D nu se mai unește cu A?",
+   "o linie frântă deschisă",
+   [
+    "o linie frântă închisă",
+    "o linie curbă",
+    "o dreaptă"
+   ],
+   "Capetele A și D nu se întâlnesc.",
+   "⚡"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AB = 6 cm, BC = 4 cm, CD = 4 cm. Cât măsoară AD?",
+   "14 cm",
+   [
+    "10 cm",
+    "8 cm",
+    "15 cm"
+   ],
+   "6 + 4 + 4 = 14 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 14 cm, AB = 8 cm, CD = 4 cm. Cât măsoară BC?",
+   "2 cm",
+   [
+    "6 cm",
+    "10 cm",
+    "12 cm"
+   ],
+   "14 − 8 − 4 = 2 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 14 cm, AB = 7 cm, CD = 5 cm. Cât măsoară BC?",
+   "2 cm",
+   [
+    "7 cm",
+    "9 cm",
+    "12 cm"
+   ],
+   "14 − 7 − 5 = 2 cm.",
+   "📏"
+  ],
+  [
+   "O linie frântă închisă are 5 segmente egale, de câte 3 cm. Ce lungime are?",
+   "15 cm",
+   [
+    "8 cm",
+    "12 cm",
+    "18 cm"
+   ],
+   "5 × 3 = 15 cm.",
+   "⬠"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 17 cm, AB = 7 cm, CD = 4 cm. Cât măsoară BC?",
+   "6 cm",
+   [
+    "10 cm",
+    "13 cm",
+    "11 cm"
+   ],
+   "17 − 7 − 4 = 6 cm.",
+   "📏"
+  ],
+  [
+   "Avem 4 puncte, oricare trei nealiniate. Le unim două câte două. Câte segmente desenăm?",
+   "6",
+   [
+    "4",
+    "12",
+    "5"
+   ],
+   "AB, AC, AD, BC, BD, CD: 6 segmente.",
+   "✳️"
+  ],
+  [
+   "Ce linie desenezi dacă unești în ordine A, B, C, D și apoi D cu A?",
+   "o linie frântă închisă",
+   [
+    "o linie frântă deschisă",
+    "o semidreaptă",
+    "o dreaptă"
+   ],
+   "Capătul se întâlnește cu începutul.",
+   "⬛"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 16 cm, AB = 7 cm, CD = 5 cm. Cât măsoară BC?",
+   "4 cm",
+   [
+    "9 cm",
+    "11 cm",
+    "12 cm"
+   ],
+   "16 − 7 − 5 = 4 cm.",
+   "📏"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 16 cm, AB = 8 cm, CD = 3 cm. Cât măsoară BC?",
+   "5 cm",
+   [
+    "8 cm",
+    "13 cm",
+    "11 cm"
+   ],
+   "16 − 8 − 3 = 5 cm.",
+   "📏"
+  ],
+  [
+   "Ce lungime are un segment format din 2 segmente de 5 cm puse cap la cap?",
+   "10 cm",
+   [
+    "5 cm",
+    "7 cm",
+    "25 cm"
+   ],
+   "5 + 5 = 10.",
+   "📏"
+  ],
+  [
+   "O linie frântă închisă are 6 segmente egale, de câte 4 cm. Ce lungime are?",
+   "24 cm",
+   [
+    "10 cm",
+    "20 cm",
+    "28 cm"
+   ],
+   "6 × 4 = 24 cm.",
+   "⬠"
+  ],
+  [
+   "Punctele A, B, C, D sunt pe o linie, în această ordine. AD = 18 cm, AB = 8 cm, CD = 4 cm. Cât măsoară BC?",
+   "6 cm",
+   [
+    "10 cm",
+    "14 cm",
+    "12 cm"
+   ],
+   "18 − 8 − 4 = 6 cm.",
+   "📏"
+  ]
+ ]
+}

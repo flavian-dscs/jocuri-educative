@@ -1,0 +1,1844 @@
+{
+ "id": "3-matematica-unghiul",
+ "titlu": "Unghiul",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Un unghi mai mic decât unghiul drept este…",
+   "ascuțit",
+   [
+    "obtuz",
+    "drept",
+    "lung"
+   ],
+   "Este mai strâns.",
+   "📐"
+  ],
+  [
+   "Câte laturi are un unghi?",
+   "2",
+   [
+    "3",
+    "1",
+    "4"
+   ],
+   "Două semidrepte din același vârf.",
+   "📐"
+  ],
+  [
+   "O felie de pizza are la vârf un unghi…",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "rotund"
+   ],
+   "Vârful feliei este strâns.",
+   "🍕"
+  ],
+  [
+   "Un unghi drept seamănă cu litera…",
+   "L",
+   [
+    "V",
+    "O",
+    "S"
+   ],
+   "Litera L are un colț drept.",
+   "🔤"
+  ],
+  [
+   "În unghiul MAD, care este vârful?",
+   "A",
+   [
+    "M",
+    "D",
+    "MD"
+   ],
+   "Litera din mijloc arată vârful.",
+   "📐"
+  ],
+  [
+   "Deschizi puțin o carte. Copertele formează un unghi…",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "rotund"
+   ],
+   "Copertele sunt încă apropiate.",
+   "📖"
+  ],
+  [
+   "Unghiul AOB are vârful în…",
+   "O",
+   [
+    "A",
+    "B",
+    "AB"
+   ],
+   "Litera din mijloc.",
+   "📍"
+  ],
+  [
+   "Ce fel de unghi formează limbile ceasului la ora 3 fix?",
+   "drept",
+   [
+    "ascuțit",
+    "obtuz",
+    "nu formează unghi"
+   ],
+   "Limba mare la 12, cea mică la 3: colț drept.",
+   "🕒"
+  ],
+  [
+   "În unghiul TBS, care este vârful?",
+   "B",
+   [
+    "T",
+    "S",
+    "TS"
+   ],
+   "Litera din mijloc arată vârful.",
+   "📐"
+  ],
+  [
+   "Adevărat sau fals? Unghiul are trei laturi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Unghiul are două laturi.",
+   "📐"
+  ],
+  [
+   "Un unghi este format din două semidrepte care pleacă din…",
+   "același punct",
+   [
+    "puncte diferite",
+    "mijlocul foii",
+    "capătul riglei"
+   ],
+   "Punctul comun este vârful.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri drepte are o foaie de caiet?",
+   "4",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Patru colțuri, toate drepte.",
+   "📄"
+  ],
+  [
+   "Unde găsim un unghi drept în clasă?",
+   "la colțul tablei",
+   [
+    "la mingea de baschet",
+    "la globul pământesc",
+    "la ceasul rotund"
+   ],
+   "Colțul tablei este drept.",
+   "🏫"
+  ],
+  [
+   "Deschizi larg o carte, aproape întinsă. Copertele formează un unghi…",
+   "obtuz",
+   [
+    "ascuțit",
+    "drept",
+    "mic"
+   ],
+   "E mai deschis decât colțul drept.",
+   "📖"
+  ],
+  [
+   "Ce fel de unghi formează marginile unei rame de tablou, la colț?",
+   "drept",
+   [
+    "ascuțit",
+    "obtuz",
+    "curb"
+   ],
+   "Rama are colțuri ca ale foii.",
+   "🖼️"
+  ],
+  [
+   "Un unghi mai deschis decât unghiul drept este…",
+   "obtuz",
+   [
+    "ascuțit",
+    "drept",
+    "scurt"
+   ],
+   "Este mai larg.",
+   "📐"
+  ],
+  [
+   "Unghiul obtuz este … decât unghiul drept.",
+   "mai mare",
+   [
+    "mai mic",
+    "egal",
+    "mai scurt"
+   ],
+   "Obtuzul e mai deschis.",
+   "📐"
+  ],
+  [
+   "Colțul unei uși este un unghi…",
+   "drept",
+   [
+    "ascuțit",
+    "obtuz",
+    "curb"
+   ],
+   "Ca la colțul foii.",
+   "🚪"
+  ],
+  [
+   "În unghiul RAM, care este vârful?",
+   "A",
+   [
+    "R",
+    "M",
+    "RM"
+   ],
+   "Litera din mijloc arată vârful.",
+   "📐"
+  ],
+  [
+   "Ce fel de unghi este marcat în desen cu un pătrățel?",
+   "drept",
+   [
+    "ascuțit",
+    "obtuz",
+    "oricare"
+   ],
+   "Pătrățelul arată unghiul drept.",
+   "◻️"
+  ],
+  [
+   "În unghiul RNB, care este vârful?",
+   "N",
+   [
+    "R",
+    "B",
+    "RB"
+   ],
+   "Litera din mijloc arată vârful.",
+   "📐"
+  ],
+  [
+   "Echerul se pune cu colțul drept în … unghiului.",
+   "vârful",
+   [
+    "mijlocul",
+    "capătul laturii",
+    "afara"
+   ],
+   "Vârf peste vârf, apoi privim laturile.",
+   "📐"
+  ],
+  [
+   "Un unghi se citește cu … litere.",
+   "trei",
+   [
+    "două",
+    "una",
+    "patru"
+   ],
+   "Ex.: AOB, cu vârful la mijloc.",
+   "🔤"
+  ],
+  [
+   "Un plic de scrisoare are colțuri…",
+   "drepte",
+   [
+    "ascuțite",
+    "obtuze",
+    "rotunde"
+   ],
+   "Plicul e un dreptunghi.",
+   "✉️"
+  ],
+  [
+   "La ora 2 fix, ce fel de unghi formează limbile ceasului?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu formează unghi"
+   ],
+   "Limbile sunt apropiate: unghiul e mai strâns decât cel drept.",
+   "🕐"
+  ],
+  [
+   "Adevărat sau fals? Unghiul obtuz este mai mic decât unghiul drept.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Obtuzul este mai mare decât dreptul.",
+   "📐"
+  ],
+  [
+   "În unghiul OTS, care este vârful?",
+   "T",
+   [
+    "O",
+    "S",
+    "OS"
+   ],
+   "Litera din mijloc arată vârful.",
+   "📐"
+  ],
+  [
+   "Ce fel de unghi formează brațele foarfecii deschise puțin?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu formează unghi"
+   ],
+   "Brațele sunt apropiate.",
+   "✂️"
+  ],
+  [
+   "Ce fel de unghi este mai strâns decât colțul foii?",
+   "ascuțit",
+   [
+    "obtuz",
+    "drept",
+    "larg"
+   ],
+   "Mai mic decât dreptul: ascuțit.",
+   "📐"
+  ],
+  [
+   "Punctul din care pleacă laturile unghiului se numește…",
+   "vârf",
+   [
+    "latură",
+    "centru",
+    "origine a cercului"
+   ],
+   "Vârful este punctul comun.",
+   "📍"
+  ],
+  [
+   "La ora 9 fix, ce fel de unghi formează limbile ceasului?",
+   "drept",
+   [
+    "ascuțit",
+    "obtuz",
+    "nu formează unghi"
+   ],
+   "Limbile arată ca un colț de foaie.",
+   "🕐"
+  ],
+  [
+   "Colțul unei foi de caiet este un unghi…",
+   "drept",
+   [
+    "ascuțit",
+    "obtuz",
+    "rotund"
+   ],
+   "Ca podeaua și peretele.",
+   "📄"
+  ],
+  [
+   "Cum marcăm un unghi drept în desen?",
+   "cu un pătrățel",
+   [
+    "cu un cerc",
+    "cu o săgeată",
+    "cu un X"
+   ],
+   "Pătrățelul din colț arată unghiul drept.",
+   "◻️"
+  ],
+  [
+   "La ora 1 fix, ce fel de unghi formează limbile ceasului?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu formează unghi"
+   ],
+   "Limbile sunt apropiate: unghiul e mai strâns decât cel drept.",
+   "🕐"
+  ],
+  [
+   "Ce fel de unghi formează podeaua cu peretele?",
+   "drept",
+   [
+    "ascuțit",
+    "obtuz",
+    "nu formează unghi"
+   ],
+   "Peretele stă drept pe podea.",
+   "🏠"
+  ],
+  [
+   "Laturile unui unghi sunt…",
+   "două semidrepte",
+   [
+    "două puncte",
+    "trei segmente",
+    "două cercuri"
+   ],
+   "Ele pleacă din vârf.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri drepte are o ușă dreptunghiulară?",
+   "4",
+   [
+    "2",
+    "1",
+    "0"
+   ],
+   "Toate cele patru colțuri sunt drepte.",
+   "🚪"
+  ],
+  [
+   "Câte colțuri are o carte închisă, privită de sus?",
+   "4",
+   [
+    "2",
+    "3",
+    "6"
+   ],
+   "Coperta e un dreptunghi cu 4 colțuri.",
+   "📕"
+  ],
+  [
+   "În geometrie, un colț se numește…",
+   "unghi",
+   [
+    "segment",
+    "punct",
+    "cerc"
+   ],
+   "Colțurile sunt unghiuri.",
+   "📐"
+  ],
+  [
+   "În unghiul ECS, care este vârful?",
+   "C",
+   [
+    "E",
+    "S",
+    "ES"
+   ],
+   "Litera din mijloc arată vârful.",
+   "📐"
+  ],
+  [
+   "Colțul unei cărți formează un unghi…",
+   "drept",
+   [
+    "ascuțit",
+    "obtuz",
+    "curb"
+   ],
+   "Ca la colțul foii.",
+   "📕"
+  ],
+  [
+   "Câte vârfuri are un unghi?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Un unghi are un singur vârf.",
+   "📍"
+  ],
+  [
+   "La ora 3 fix, ce fel de unghi formează limbile ceasului?",
+   "drept",
+   [
+    "ascuțit",
+    "obtuz",
+    "nu formează unghi"
+   ],
+   "Limbile arată ca un colț de foaie.",
+   "🕐"
+  ],
+  [
+   "În unghiul BRT, care este vârful?",
+   "R",
+   [
+    "B",
+    "T",
+    "BT"
+   ],
+   "Litera din mijloc arată vârful.",
+   "📐"
+  ],
+  [
+   "Cu ce verificăm un unghi drept?",
+   "cu echerul",
+   [
+    "cu cântarul",
+    "cu ceasul",
+    "cu compasul"
+   ],
+   "Echerul are un colț drept.",
+   "📐"
+  ],
+  [
+   "În unghiul AMD, care este vârful?",
+   "M",
+   [
+    "A",
+    "D",
+    "AD"
+   ],
+   "Litera din mijloc arată vârful.",
+   "📐"
+  ],
+  [
+   "Cum citim unghiul cu vârful O, cu laturile prin A și B?",
+   "AOB",
+   [
+    "OAB",
+    "ABO",
+    "OBA"
+   ],
+   "Vârful O se citește la mijloc.",
+   "🗣️"
+  ],
+  [
+   "La ora 10 fix, ce fel de unghi formează limbile ceasului?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu formează unghi"
+   ],
+   "Limbile sunt apropiate: unghiul e mai strâns decât cel drept.",
+   "🕐"
+  ],
+  [
+   "La ora 11 fix, ce fel de unghi formează limbile ceasului?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu formează unghi"
+   ],
+   "Limbile sunt apropiate: unghiul e mai strâns decât cel drept.",
+   "🕐"
+  ],
+  [
+   "Ce literă mare are un unghi ascuțit sus?",
+   "A",
+   [
+    "O",
+    "U",
+    "C"
+   ],
+   "Liniile literei A se întâlnesc sus, strâns.",
+   "🔤"
+  ],
+  [
+   "Ce figură NU are niciun unghi?",
+   "cercul",
+   [
+    "pătratul",
+    "triunghiul",
+    "dreptunghiul"
+   ],
+   "Cercul e o linie curbă, fără colțuri.",
+   "⭕"
+  ],
+  [
+   "Ce instrument are un colț drept?",
+   "echerul",
+   [
+    "compasul",
+    "rigla dreaptă",
+    "radiera"
+   ],
+   "Echerul are un unghi drept.",
+   "📐"
+  ],
+  [
+   "În unghiul SEN, care este vârful?",
+   "E",
+   [
+    "S",
+    "N",
+    "SN"
+   ],
+   "Litera din mijloc arată vârful.",
+   "📐"
+  ],
+  [
+   "Unghiul ascuțit este … decât unghiul drept.",
+   "mai mic",
+   [
+    "mai mare",
+    "egal",
+    "mai lung"
+   ],
+   "Ascuțitul e mai strâns.",
+   "📐"
+  ],
+  [
+   "În unghiul RPE, care este vârful?",
+   "P",
+   [
+    "R",
+    "E",
+    "RE"
+   ],
+   "Litera din mijloc arată vârful.",
+   "📐"
+  ],
+  [
+   "Adevărat sau fals? Litera din mijloc a unghiului arată vârful.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Ex.: AOB, vârful O.",
+   "📍"
+  ]
+ ],
+ "normal": [
+  [
+   "Cum citim unghiul cu vârful P, ale cărui laturi trec prin M și B?",
+   "MPB",
+   [
+    "PMB",
+    "MBP",
+    "PBM"
+   ],
+   "Vârful se citește la mijloc.",
+   "🗣️"
+  ],
+  [
+   "Care instrument NU ne ajută să verificăm un unghi drept?",
+   "cântarul",
+   [
+    "echerul",
+    "colțul unei foi",
+    "colțul unei cărți"
+   ],
+   "Cântarul măsoară masa.",
+   "⚖️"
+  ],
+  [
+   "La ora 8 fix, limbile ceasului formează un unghi…",
+   "obtuz",
+   [
+    "ascuțit",
+    "drept",
+    "nul"
+   ],
+   "Limbile sunt depărtate, mai mult decât la ora 3: unghi obtuz.",
+   "🕰️"
+  ],
+  [
+   "Care sunt laturile unghiului ADN?",
+   "DA și DN",
+   [
+    "AN și DN",
+    "AD și AN",
+    "AN și NA"
+   ],
+   "Laturile pleacă din vârful D.",
+   "📐"
+  ],
+  [
+   "În unghiul RST, laturile pleacă din punctul…",
+   "S",
+   [
+    "R",
+    "T",
+    "RT"
+   ],
+   "S este vârful.",
+   "📍"
+  ],
+  [
+   "Cum citim unghiul cu vârful O, ale cărui laturi trec prin D și C?",
+   "DOC",
+   [
+    "ODC",
+    "DCO",
+    "OCD"
+   ],
+   "Vârful se citește la mijloc.",
+   "🗣️"
+  ],
+  [
+   "Un drum cotește brusc, ca litera V. Ce fel de unghi face?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu face unghi"
+   ],
+   "Forma V are un unghi strâns.",
+   "🛣️"
+  ],
+  [
+   "Cum citim unghiul cu vârful E, ale cărui laturi trec prin N și A?",
+   "NEA",
+   [
+    "ENA",
+    "NAE",
+    "EAN"
+   ],
+   "Vârful se citește la mijloc.",
+   "🗣️"
+  ],
+  [
+   "Dintre un unghi ascuțit și unul obtuz, care e mai deschis?",
+   "cel obtuz",
+   [
+    "cel ascuțit",
+    "sunt la fel",
+    "nu se poate ști"
+   ],
+   "Obtuzul e mai mare decât dreptul.",
+   "📐"
+  ],
+  [
+   "Unghiul PSN se ascunde sub colțul echerului. Ce fel de unghi este?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu se poate ști"
+   ],
+   "Mai strâns decât unghiul drept: ascuțit.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri are un triunghi?",
+   "3",
+   [
+    "2",
+    "4",
+    "6"
+   ],
+   "Câte unul la fiecare vârf.",
+   "🔺"
+  ],
+  [
+   "Suprapunem două unghiuri și se potrivesc perfect. Ce putem spune?",
+   "sunt egale",
+   [
+    "primul e mai mare",
+    "al doilea e mai mare",
+    "nu sunt unghiuri"
+   ],
+   "Se acoperă exact: sunt egale.",
+   "🔁"
+  ],
+  [
+   "Unghiul CAE iese în afara colțului echerului. Ce fel de unghi este?",
+   "obtuz",
+   [
+    "drept",
+    "ascuțit",
+    "nu se poate ști"
+   ],
+   "Mai deschis decât unghiul drept: obtuz.",
+   "📐"
+  ],
+  [
+   "Ce putem folosi în loc de echer, ca să verificăm un unghi drept?",
+   "colțul unei foi",
+   [
+    "o minge",
+    "un pahar",
+    "o monedă"
+   ],
+   "Colțul foii este un unghi drept.",
+   "📄"
+  ],
+  [
+   "Un triunghi are un colț exact ca al foii. Câte unghiuri drepte are?",
+   "1",
+   [
+    "2",
+    "3",
+    "0"
+   ],
+   "Un singur colț e drept.",
+   "🔺"
+  ],
+  [
+   "Câte unghiuri obtuze are un dreptunghi?",
+   "0",
+   [
+    "4",
+    "2",
+    "1"
+   ],
+   "Toate unghiurile lui sunt drepte.",
+   "▭"
+  ],
+  [
+   "Liniile din caietul de matematică se întâlnesc în unghiuri…",
+   "drepte",
+   [
+    "ascuțite",
+    "obtuze",
+    "diferite"
+   ],
+   "Pătrățelele au colțuri drepte.",
+   "📓"
+  ],
+  [
+   "La ora 2 fix, limbile ceasului formează un unghi…",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nul"
+   ],
+   "Limbile sunt apropiate: unghi ascuțit.",
+   "🕰️"
+  ],
+  [
+   "Cum citim unghiul cu vârful S, ale cărui laturi trec prin O și P?",
+   "OSP",
+   [
+    "SOP",
+    "OPS",
+    "SPO"
+   ],
+   "Vârful se citește la mijloc.",
+   "🗣️"
+  ],
+  [
+   "Unghiul AOB și unghiul BOA sunt…",
+   "același unghi",
+   [
+    "unghiuri diferite",
+    "un unghi și o latură",
+    "două segmente"
+   ],
+   "Vârful e același, O; laturile sunt aceleași.",
+   "🔁"
+  ],
+  [
+   "Care sunt laturile unghiului MOC?",
+   "OM și OC",
+   [
+    "MC și OC",
+    "MO și MC",
+    "MC și CM"
+   ],
+   "Laturile pleacă din vârful O.",
+   "📐"
+  ],
+  [
+   "Unghiul ADN se ascunde sub colțul echerului. Ce fel de unghi este?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu se poate ști"
+   ],
+   "Mai strâns decât unghiul drept: ascuțit.",
+   "📐"
+  ],
+  [
+   "Un unghi drept împărțit în două unghiuri egale dă unghiuri…",
+   "ascuțite",
+   [
+    "drepte",
+    "obtuze",
+    "rotunde"
+   ],
+   "Fiecare parte e mai mică decât dreptul.",
+   "📐"
+  ],
+  [
+   "Care sunt laturile unghiului SPO?",
+   "PS și PO",
+   [
+    "SO și PO",
+    "SP și SO",
+    "SO și OS"
+   ],
+   "Laturile pleacă din vârful P.",
+   "📐"
+  ],
+  [
+   "Adevărat sau fals? Lungimea laturilor desenate face un unghi mai mare.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Mărimea unghiului depinde de cât de deschise sunt laturile.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri drepte are un dreptunghi?",
+   "4",
+   [
+    "2",
+    "0",
+    "1"
+   ],
+   "Toate unghiurile dreptunghiului sunt drepte.",
+   "▭"
+  ],
+  [
+   "Cum citim unghiul cu vârful A, ale cărui laturi trec prin C și S?",
+   "CAS",
+   [
+    "ACS",
+    "CSA",
+    "ASC"
+   ],
+   "Vârful se citește la mijloc.",
+   "🗣️"
+  ],
+  [
+   "Unghiul BAO iese în afara colțului echerului. Ce fel de unghi este?",
+   "obtuz",
+   [
+    "drept",
+    "ascuțit",
+    "nu se poate ști"
+   ],
+   "Mai deschis decât unghiul drept: obtuz.",
+   "📐"
+  ],
+  [
+   "Unghiul SED iese în afara colțului echerului. Ce fel de unghi este?",
+   "obtuz",
+   [
+    "drept",
+    "ascuțit",
+    "nu se poate ști"
+   ],
+   "Mai deschis decât unghiul drept: obtuz.",
+   "📐"
+  ],
+  [
+   "Cum citim unghiul cu vârful D, ale cărui laturi trec prin P și N?",
+   "PDN",
+   [
+    "DPN",
+    "PND",
+    "DNP"
+   ],
+   "Vârful se citește la mijloc.",
+   "🗣️"
+  ],
+  [
+   "Care sunt laturile unghiului MPA?",
+   "PM și PA",
+   [
+    "MA și PA",
+    "MP și MA",
+    "MA și AM"
+   ],
+   "Laturile pleacă din vârful P.",
+   "📐"
+  ],
+  [
+   "Ce unghi formează acele ceasului la ora 4 fix?",
+   "obtuz",
+   [
+    "ascuțit",
+    "drept",
+    "nu formează"
+   ],
+   "Limbile sunt mai depărtate decât la ora 3.",
+   "🕓"
+  ],
+  [
+   "Câte unghiuri are un pătrat?",
+   "4",
+   [
+    "2",
+    "3",
+    "8"
+   ],
+   "Patru vârfuri, patru unghiuri.",
+   "🟥"
+  ],
+  [
+   "Care sunt laturile unghiului APD?",
+   "PA și PD",
+   [
+    "AD și PD",
+    "AP și AD",
+    "AD și DA"
+   ],
+   "Laturile pleacă din vârful P.",
+   "📐"
+  ],
+  [
+   "Adevărat sau fals? Toate unghiurile unui pătrat sunt egale.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Toate sunt drepte.",
+   "🟥"
+  ],
+  [
+   "Dacă unghiul tău se ascunde sub colțul foii, el este…",
+   "ascuțit",
+   [
+    "obtuz",
+    "drept",
+    "mai mare"
+   ],
+   "E mai strâns decât colțul drept.",
+   "📄"
+  ],
+  [
+   "Cum citim unghiul cu vârful D, ale cărui laturi trec prin N și A?",
+   "NDA",
+   [
+    "DNA",
+    "NAD",
+    "DAN"
+   ],
+   "Vârful se citește la mijloc.",
+   "🗣️"
+  ],
+  [
+   "Care sunt laturile unghiului EMT?",
+   "ME și MT",
+   [
+    "ET și MT",
+    "EM și ET",
+    "ET și TE"
+   ],
+   "Laturile pleacă din vârful M.",
+   "📐"
+  ],
+  [
+   "Un copil ridică brațele în formă de V. Între brațe este un unghi…",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nul"
+   ],
+   "Brațele sunt apropiate, ca la litera V.",
+   "🙆"
+  ],
+  [
+   "La ora 7 fix, limbile ceasului formează un unghi…",
+   "obtuz",
+   [
+    "ascuțit",
+    "drept",
+    "nul"
+   ],
+   "Limbile sunt depărtate, mai mult decât la ora 3: unghi obtuz.",
+   "🕰️"
+  ],
+  [
+   "Adevărat sau fals? Un unghi obtuz este mai deschis decât unul drept.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Obtuz = mai mare decât dreptul.",
+   "📐"
+  ],
+  [
+   "Laturile unui unghi drept sunt așezate ca…",
+   "podeaua și peretele",
+   [
+    "două șine de tren",
+    "brațele unei foarfeci puțin deschise",
+    "o linie curbă"
+   ],
+   "Una culcată, una în picioare.",
+   "🏠"
+  ],
+  [
+   "Dacă unghiul tău iese în afara colțului foii, el este…",
+   "obtuz",
+   [
+    "ascuțit",
+    "drept",
+    "mai mic"
+   ],
+   "E mai deschis decât unghiul drept.",
+   "📄"
+  ],
+  [
+   "Ce fel de unghiuri are un triunghi cu toate laturile egale?",
+   "ascuțite",
+   [
+    "drepte",
+    "obtuze",
+    "câte unul din fiecare"
+   ],
+   "Toate cele trei unghiuri sunt strânse.",
+   "🔺"
+  ],
+  [
+   "La ora 4 fix, limbile ceasului formează un unghi…",
+   "obtuz",
+   [
+    "ascuțit",
+    "drept",
+    "nul"
+   ],
+   "Limbile sunt depărtate, mai mult decât la ora 3: unghi obtuz.",
+   "🕰️"
+  ],
+  [
+   "Cum citim unghiul cu vârful R, ale cărui laturi trec prin E și A?",
+   "ERA",
+   [
+    "REA",
+    "EAR",
+    "RAE"
+   ],
+   "Vârful se citește la mijloc.",
+   "🗣️"
+  ],
+  [
+   "Cum comparăm două unghiuri fără instrumente?",
+   "prin suprapunere",
+   [
+    "prin cântărire",
+    "prin numărare",
+    "prin culoare"
+   ],
+   "Punem vârf peste vârf și latură peste latură.",
+   "🔁"
+  ],
+  [
+   "Unghiul EPO iese în afara colțului echerului. Ce fel de unghi este?",
+   "obtuz",
+   [
+    "drept",
+    "ascuțit",
+    "nu se poate ști"
+   ],
+   "Mai deschis decât unghiul drept: obtuz.",
+   "📐"
+  ],
+  [
+   "Un cort văzut din față are forma literei A. Ce unghi este în vârful lui?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu are unghi"
+   ],
+   "Pereții cortului se întâlnesc strâns sus.",
+   "⛺"
+  ],
+  [
+   "Suprapunem două unghiuri: vârfurile și o latură coincid. A doua latură a unghiului A iese în afara unghiului B. Care e mai mare?",
+   "unghiul A",
+   [
+    "unghiul B",
+    "sunt egale",
+    "nu se poate ști"
+   ],
+   "Unghiul A e mai deschis.",
+   "🔁"
+  ],
+  [
+   "Ce literă mare are un unghi drept?",
+   "L",
+   [
+    "O",
+    "S",
+    "C"
+   ],
+   "Liniile literei L formează un colț drept.",
+   "🔤"
+  ],
+  [
+   "Ce literă mare are un unghi ascuțit în partea de jos?",
+   "V",
+   [
+    "L",
+    "O",
+    "U"
+   ],
+   "Brațele literei V sunt apropiate.",
+   "🔤"
+  ],
+  [
+   "Care sunt laturile unghiului DEN?",
+   "ED și EN",
+   [
+    "DN și EN",
+    "DE și DN",
+    "DN și ND"
+   ],
+   "Laturile pleacă din vârful E.",
+   "📐"
+  ],
+  [
+   "Ce obiect NU are colțuri drepte?",
+   "o farfurie rotundă",
+   [
+    "o carte",
+    "o ușă",
+    "o tablă"
+   ],
+   "Farfuria rotundă nu are colțuri.",
+   "🍽️"
+  ],
+  [
+   "La ora 1 fix, limbile ceasului formează un unghi…",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nul"
+   ],
+   "Limbile sunt apropiate: unghi ascuțit.",
+   "🕰️"
+  ],
+  [
+   "Care sunt laturile unghiului NTE?",
+   "TN și TE",
+   [
+    "NE și TE",
+    "NT și NE",
+    "NE și EN"
+   ],
+   "Laturile pleacă din vârful T.",
+   "📐"
+  ]
+ ],
+ "greu": [
+  [
+   "Unghiul ACE este drept. Unghiul PME este mai deschis decât el. Ce fel de unghi este PME?",
+   "obtuz",
+   [
+    "drept",
+    "ascuțit",
+    "nu se poate ști"
+   ],
+   "Mai mare decât dreptul: obtuz.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri au în total 5 pătrate?",
+   "20",
+   [
+    "9",
+    "25",
+    "15"
+   ],
+   "5 × 4 = 20.",
+   "📐"
+  ],
+  [
+   "Unghiul MOA este drept. Unghiul ETN este mai strâns decât el. Ce fel de unghi este ETN?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu se poate ști"
+   ],
+   "Mai mic decât dreptul: ascuțit.",
+   "📐"
+  ],
+  [
+   "Unghiul RTB este drept. Unghiul ABS este mai deschis decât el. Ce fel de unghi este ABS?",
+   "obtuz",
+   [
+    "drept",
+    "ascuțit",
+    "nu se poate ști"
+   ],
+   "Mai mare decât dreptul: obtuz.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri au în total 2 dreptunghiuri?",
+   "8",
+   [
+    "6",
+    "10",
+    "7"
+   ],
+   "2 × 4 = 8.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri au împreună un triunghi și 3 pătrate?",
+   "15",
+   [
+    "4",
+    "12",
+    "16"
+   ],
+   "1 × 3 + 3 × 4 = 15.",
+   "📐"
+  ],
+  [
+   "La suprapunere, unghiul A se ascunde sub unghiul B, iar unghiul B se ascunde sub unghiul C. Care unghi este cel mai mare?",
+   "unghiul C",
+   [
+    "unghiul A",
+    "unghiul B",
+    "sunt egale"
+   ],
+   "A < B < C: cel mai mare este C.",
+   "🔁"
+  ],
+  [
+   "Câte unghiuri ascuțite are un pătrat?",
+   "0",
+   [
+    "4",
+    "2",
+    "1"
+   ],
+   "Toate unghiurile pătratului sunt drepte.",
+   "🟥"
+  ],
+  [
+   "Câte unghiuri drepte au în total 6 foi de caiet?",
+   "24",
+   [
+    "12",
+    "10",
+    "28"
+   ],
+   "Fiecare foaie are 4 unghiuri drepte: 6 × 4 = 24.",
+   "📄"
+  ],
+  [
+   "O ușă întredeschisă face cu peretele un unghi ascuțit. O deschidem mai mult, până la colțul drept, apoi și mai mult. Ce unghi obținem la sfârșit?",
+   "obtuz",
+   [
+    "ascuțit",
+    "drept",
+    "nul"
+   ],
+   "Mai deschis decât dreptul: obtuz.",
+   "🚪"
+  ],
+  [
+   "Două creioane pornesc din același punct. Le depărtăm încet. Ce se întâmplă cu unghiul?",
+   "devine mai mare",
+   [
+    "devine mai mic",
+    "rămâne la fel",
+    "dispare"
+   ],
+   "Laturile se deschid, unghiul crește.",
+   "✏️"
+  ],
+  [
+   "Câte unghiuri au împreună 3 triunghiuri și 2 pătrate?",
+   "17",
+   [
+    "5",
+    "15",
+    "20"
+   ],
+   "3 × 3 + 2 × 4 = 17.",
+   "📐"
+  ],
+  [
+   "La ora 3 fix unghiul e drept. La ce altă oră fixă mai e drept?",
+   "ora 9",
+   [
+    "ora 6",
+    "ora 12",
+    "ora 4"
+   ],
+   "La ora 9 limbile formează tot un colț drept.",
+   "🕘"
+  ],
+  [
+   "La care oră fixă limbile ceasului formează un unghi ascuțit?",
+   "ora 11",
+   [
+    "ora 5",
+    "ora 3",
+    "ora 9"
+   ],
+   "La ora 11 unghiul este ascuțit.",
+   "🕰️"
+  ],
+  [
+   "La care oră fixă limbile ceasului formează un unghi obtuz?",
+   "ora 4",
+   [
+    "ora 2",
+    "ora 3",
+    "ora 9"
+   ],
+   "La ora 4 unghiul este obtuz.",
+   "🕰️"
+  ],
+  [
+   "Câte unghiuri drepte au în total 4 foi de caiet?",
+   "16",
+   [
+    "8",
+    "20",
+    "12"
+   ],
+   "Fiecare foaie are 4 unghiuri drepte: 4 × 4 = 16.",
+   "📄"
+  ],
+  [
+   "Câte unghiuri au împreună 4 triunghiuri și 2 pătrate?",
+   "20",
+   [
+    "6",
+    "18",
+    "24"
+   ],
+   "4 × 3 + 2 × 4 = 20.",
+   "📐"
+  ],
+  [
+   "Unghiul CRE este drept. Unghiul EON este mai deschis decât el. Ce fel de unghi este EON?",
+   "obtuz",
+   [
+    "drept",
+    "ascuțit",
+    "nu se poate ști"
+   ],
+   "Mai mare decât dreptul: obtuz.",
+   "📐"
+  ],
+  [
+   "În triunghiul CAB, cum citim unghiul cu vârful C?",
+   "ACB",
+   [
+    "CAB",
+    "ABC",
+    "CBA"
+   ],
+   "Vârful se scrie la mijloc.",
+   "🔺"
+  ],
+  [
+   "Câte unghiuri au în total 3 triunghiuri?",
+   "9",
+   [
+    "6",
+    "12",
+    "8"
+   ],
+   "3 × 3 = 9.",
+   "📐"
+  ],
+  [
+   "În triunghiul BCA, cum citim unghiul cu vârful A?",
+   "BAC",
+   [
+    "ABC",
+    "BCA",
+    "ACB"
+   ],
+   "Vârful se scrie la mijloc.",
+   "🔺"
+  ],
+  [
+   "Câte unghiuri vezi în litera mare N?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Câte un unghi la fiecare îndoitură.",
+   "🔤"
+  ],
+  [
+   "Câte unghiuri au în total 3 pătrate?",
+   "12",
+   [
+    "7",
+    "15",
+    "9"
+   ],
+   "3 × 4 = 12.",
+   "📐"
+  ],
+  [
+   "La care oră fixă limbile ceasului formează un unghi obtuz?",
+   "ora 8",
+   [
+    "ora 11",
+    "ora 3",
+    "ora 9"
+   ],
+   "La ora 8 unghiul este obtuz.",
+   "🕰️"
+  ],
+  [
+   "La suprapunere, unghiul A se ascunde sub unghiul B, iar unghiul B se ascunde sub unghiul C. Care unghi este cel mai mic?",
+   "unghiul A",
+   [
+    "unghiul C",
+    "unghiul B",
+    "sunt egale"
+   ],
+   "A < B < C: cel mai mic este A.",
+   "🔁"
+  ],
+  [
+   "Unghiul ASM este drept. Unghiul SBO este mai strâns decât el. Ce fel de unghi este SBO?",
+   "ascuțit",
+   [
+    "drept",
+    "obtuz",
+    "nu se poate ști"
+   ],
+   "Mai mic decât dreptul: ascuțit.",
+   "📐"
+  ],
+  [
+   "La suprapunere, unghiul A se ascunde sub unghiul C, iar unghiul C se ascunde sub unghiul B. Care unghi este cel mai mic?",
+   "unghiul A",
+   [
+    "unghiul B",
+    "unghiul C",
+    "sunt egale"
+   ],
+   "A < C < B: cel mai mic este A.",
+   "🔁"
+  ],
+  [
+   "Adevărat sau fals? La ora 1 fix, unghiul dintre limbi e mai mic decât la ora 3.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "La ora 1 e ascuțit, la ora 3 e drept.",
+   "🕐"
+  ],
+  [
+   "În triunghiul CBA, cum citim unghiul cu vârful C?",
+   "BCA",
+   [
+    "CBA",
+    "BAC",
+    "CAB"
+   ],
+   "Vârful se scrie la mijloc.",
+   "🔺"
+  ],
+  [
+   "Câte unghiuri au în total 2 triunghiuri?",
+   "6",
+   [
+    "5",
+    "8",
+    "4"
+   ],
+   "2 × 3 = 6.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri au în total 4 pătrate?",
+   "16",
+   [
+    "8",
+    "20",
+    "12"
+   ],
+   "4 × 4 = 16.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri au împreună 4 triunghiuri și 4 pătrate?",
+   "28",
+   [
+    "8",
+    "24",
+    "32"
+   ],
+   "4 × 3 + 4 × 4 = 28.",
+   "📐"
+  ],
+  [
+   "În triunghiul BAC, cum citim unghiul cu vârful A?",
+   "BAC",
+   [
+    "ABC",
+    "BCA",
+    "ACB"
+   ],
+   "Vârful se scrie la mijloc.",
+   "🔺"
+  ],
+  [
+   "La suprapunere, unghiul C se ascunde sub unghiul B, iar unghiul B se ascunde sub unghiul A. Care unghi este cel mai mic?",
+   "unghiul C",
+   [
+    "unghiul A",
+    "unghiul B",
+    "sunt egale"
+   ],
+   "C < B < A: cel mai mic este C.",
+   "🔁"
+  ],
+  [
+   "Câte unghiuri au împreună 4 triunghiuri și 3 pătrate?",
+   "24",
+   [
+    "7",
+    "21",
+    "28"
+   ],
+   "4 × 3 + 3 × 4 = 24.",
+   "📐"
+  ],
+  [
+   "Unghiul OAN este drept. Unghiul AOP este mai deschis decât el. Ce fel de unghi este AOP?",
+   "obtuz",
+   [
+    "drept",
+    "ascuțit",
+    "nu se poate ști"
+   ],
+   "Mai mare decât dreptul: obtuz.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri drepte au în total 3 foi de caiet?",
+   "12",
+   [
+    "6",
+    "7",
+    "16"
+   ],
+   "Fiecare foaie are 4 unghiuri drepte: 3 × 4 = 12.",
+   "📄"
+  ],
+  [
+   "Unghiul A se ascunde sub unghiul B la suprapunere. Unghiul B e drept. Ce fel de unghi este A?",
+   "ascuțit",
+   [
+    "obtuz",
+    "drept",
+    "mai mare decât B"
+   ],
+   "E mai mic decât unghiul drept.",
+   "🔁"
+  ],
+  [
+   "La suprapunere, unghiul B se ascunde sub unghiul C, iar unghiul C se ascunde sub unghiul A. Care unghi este cel mai mare?",
+   "unghiul A",
+   [
+    "unghiul B",
+    "unghiul C",
+    "sunt egale"
+   ],
+   "B < C < A: cel mai mare este A.",
+   "🔁"
+  ],
+  [
+   "La care oră fixă limbile ceasului formează un unghi ascuțit?",
+   "ora 10",
+   [
+    "ora 8",
+    "ora 3",
+    "ora 9"
+   ],
+   "La ora 10 unghiul este ascuțit.",
+   "🕰️"
+  ],
+  [
+   "La suprapunere, unghiul C se ascunde sub unghiul B, iar unghiul B se ascunde sub unghiul A. Care unghi este cel mai mare?",
+   "unghiul A",
+   [
+    "unghiul C",
+    "unghiul B",
+    "sunt egale"
+   ],
+   "C < B < A: cel mai mare este A.",
+   "🔁"
+  ],
+  [
+   "La suprapunere, unghiul B se ascunde sub unghiul A, iar unghiul A se ascunde sub unghiul C. Care unghi este cel mai mic?",
+   "unghiul B",
+   [
+    "unghiul C",
+    "unghiul A",
+    "sunt egale"
+   ],
+   "B < A < C: cel mai mic este B.",
+   "🔁"
+  ],
+  [
+   "Unghiul CAS este drept. Unghiul CSR este mai deschis decât el. Ce fel de unghi este CSR?",
+   "obtuz",
+   [
+    "drept",
+    "ascuțit",
+    "nu se poate ști"
+   ],
+   "Mai mare decât dreptul: obtuz.",
+   "📐"
+  ],
+  [
+   "La suprapunere, unghiul B se ascunde sub unghiul C, iar unghiul C se ascunde sub unghiul A. Care unghi este cel mai mic?",
+   "unghiul B",
+   [
+    "unghiul A",
+    "unghiul C",
+    "sunt egale"
+   ],
+   "B < C < A: cel mai mic este B.",
+   "🔁"
+  ],
+  [
+   "Unghiul EPT este drept. Unghiul SMO este mai deschis decât el. Ce fel de unghi este SMO?",
+   "obtuz",
+   [
+    "drept",
+    "ascuțit",
+    "nu se poate ști"
+   ],
+   "Mai mare decât dreptul: obtuz.",
+   "📐"
+  ],
+  [
+   "Câte unghiuri drepte au în total 2 foi de caiet?",
+   "8",
+   [
+    "4",
+    "6",
+    "12"
+   ],
+   "Fiecare foaie are 4 unghiuri drepte: 2 × 4 = 8.",
+   "📄"
+  ],
+  [
+   "Câte unghiuri au împreună 4 triunghiuri și un pătrat?",
+   "16",
+   [
+    "5",
+    "15",
+    "20"
+   ],
+   "4 × 3 + 1 × 4 = 16.",
+   "📐"
+  ],
+  [
+   "La suprapunere, unghiul C se ascunde sub unghiul A, iar unghiul A se ascunde sub unghiul B. Care unghi este cel mai mare?",
+   "unghiul B",
+   [
+    "unghiul C",
+    "unghiul A",
+    "sunt egale"
+   ],
+   "C < A < B: cel mai mare este B.",
+   "🔁"
+  ],
+  [
+   "În triunghiul CAB, cum citim unghiul cu vârful B?",
+   "CBA",
+   [
+    "BCA",
+    "CAB",
+    "BAC"
+   ],
+   "Vârful se scrie la mijloc.",
+   "🔺"
+  ],
+  [
+   "În triunghiul CAB, cum citim unghiul cu vârful A?",
+   "CAB",
+   [
+    "ACB",
+    "CBA",
+    "ABC"
+   ],
+   "Vârful se scrie la mijloc.",
+   "🔺"
+  ],
+  [
+   "Adevărat sau fals? Un triunghi poate avea două unghiuri drepte.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Laturile nu s-ar mai putea întâlni.",
+   "🔺"
+  ],
+  [
+   "Ce literă mare NU are niciun unghi?",
+   "O",
+   [
+    "L",
+    "V",
+    "Z"
+   ],
+   "Litera O e o linie curbă.",
+   "🔤"
+  ],
+  [
+   "Câte unghiuri au în total 5 dreptunghiuri?",
+   "20",
+   [
+    "9",
+    "25",
+    "15"
+   ],
+   "5 × 4 = 20.",
+   "📐"
+  ],
+  [
+   "Ordonează de la cel mai strâns la cel mai deschis:",
+   "ascuțit, drept, obtuz",
+   [
+    "obtuz, drept, ascuțit",
+    "drept, ascuțit, obtuz",
+    "ascuțit, obtuz, drept"
+   ],
+   "Ascuțitul e mai mic, obtuzul e mai mare decât dreptul.",
+   "📶"
+  ],
+  [
+   "În triunghiul ABC, cum citim unghiul cu vârful B?",
+   "ABC",
+   [
+    "BAC",
+    "ACB",
+    "BCA"
+   ],
+   "Vârful se scrie la mijloc.",
+   "🔺"
+  ],
+  [
+   "Câte unghiuri au împreună 2 triunghiuri și 4 pătrate?",
+   "22",
+   [
+    "6",
+    "18",
+    "24"
+   ],
+   "2 × 3 + 4 × 4 = 22.",
+   "📐"
+  ]
+ ]
+}

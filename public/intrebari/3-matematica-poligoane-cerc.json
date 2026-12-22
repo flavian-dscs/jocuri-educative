@@ -1,0 +1,1848 @@
+{
+ "id": "3-matematica-poligoane-cerc",
+ "titlu": "Poligoane (pătrat, dreptunghi, triunghi) și cercul",
+ "clasa": 3,
+ "materie": "matematica",
+ "usor": [
+  [
+   "Câte laturi are rombul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Rombul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Câte vârfuri are triunghiul?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Triunghiul are 3 laturi, 3 vârfuri și 3 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Cum se numește poligonul cu 5 laturi?",
+   "pentagon",
+   [
+    "triunghi",
+    "patrulater",
+    "hexagon"
+   ],
+   "5 laturi: pentagon.",
+   "🔷"
+  ],
+  [
+   "Care figură NU este poligon?",
+   "cercul",
+   [
+    "triunghiul",
+    "pătratul",
+    "dreptunghiul"
+   ],
+   "Cercul nu are laturi drepte.",
+   "⭕"
+  ],
+  [
+   "Câte laturi are hexagonul?",
+   "6",
+   [
+    "7",
+    "5",
+    "8"
+   ],
+   "Hexagonul are 6 laturi, 6 vârfuri și 6 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Câte unghiuri are patrulaterul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Patrulaterul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Ce formă are un cort văzut din față?",
+   "triunghi",
+   [
+    "cerc",
+    "pătrat",
+    "dreptunghi"
+   ],
+   "Un cort văzut din față are forma unui triunghi.",
+   "⛺"
+  ],
+  [
+   "Adevărat sau fals? Pătratul este un poligon.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Are laturi drepte și este închis.",
+   "🟥"
+  ],
+  [
+   "Figura închisă, înconjurată de o linie frântă, se numește…",
+   "poligon",
+   [
+    "cerc",
+    "segment",
+    "unghi"
+   ],
+   "Poligonul are laturi drepte.",
+   "🔷"
+  ],
+  [
+   "Câte vârfuri are patrulaterul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Patrulaterul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Câte vârfuri are pătratul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Pătratul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Ce figură are toate laturile egale și toate unghiurile drepte?",
+   "pătratul",
+   [
+    "dreptunghiul",
+    "triunghiul",
+    "cercul"
+   ],
+   "Pătratul: laturi egale, unghiuri drepte.",
+   "🟥"
+  ],
+  [
+   "Câte unghiuri are triunghiul?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Triunghiul are 3 laturi, 3 vârfuri și 3 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Câte laturi are dreptunghiul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Dreptunghiul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Ce formă are semnul „Cedează trecerea”?",
+   "triunghi",
+   [
+    "cerc",
+    "pătrat",
+    "dreptunghi"
+   ],
+   "Semnul „Cedează trecerea” are forma unui triunghi.",
+   "⚠️"
+  ],
+  [
+   "Ce formă are o farfurie?",
+   "cerc",
+   [
+    "pătrat",
+    "triunghi",
+    "dreptunghi"
+   ],
+   "O farfurie are forma unui cerc.",
+   "🍽️"
+  ],
+  [
+   "Câte vârfuri are pentagonul?",
+   "5",
+   [
+    "6",
+    "4",
+    "7"
+   ],
+   "Pentagonul are 5 laturi, 5 vârfuri și 5 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Punctul din mijlocul cercului se numește…",
+   "centru",
+   [
+    "vârf",
+    "latură",
+    "colț"
+   ],
+   "Toate punctele cercului sunt la fel de departe de centru.",
+   "⭕"
+  ],
+  [
+   "Cum se numește poligonul cu 3 laturi?",
+   "triunghi",
+   [
+    "patrulater",
+    "pentagon",
+    "hexagon"
+   ],
+   "3 laturi: triunghi.",
+   "🔷"
+  ],
+  [
+   "Cum se numește poligonul cu 6 laturi?",
+   "hexagon",
+   [
+    "triunghi",
+    "patrulater",
+    "pentagon"
+   ],
+   "6 laturi: hexagon.",
+   "🔷"
+  ],
+  [
+   "Ce formă are un fagure de miere?",
+   "hexagon",
+   [
+    "cerc",
+    "pătrat",
+    "triunghi"
+   ],
+   "Un fagure de miere are forma unui hexagon.",
+   "🐝"
+  ],
+  [
+   "Câte vârfuri are dreptunghiul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Dreptunghiul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Câte laturi are pentagonul?",
+   "5",
+   [
+    "6",
+    "4",
+    "7"
+   ],
+   "Pentagonul are 5 laturi, 5 vârfuri și 5 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Cum se numește poligonul cu 4 laturi?",
+   "patrulater",
+   [
+    "triunghi",
+    "pentagon",
+    "hexagon"
+   ],
+   "4 laturi: patrulater.",
+   "🔷"
+  ],
+  [
+   "Ce formă are o tablă de șah?",
+   "pătrat",
+   [
+    "cerc",
+    "triunghi",
+    "dreptunghi"
+   ],
+   "O tablă de șah are forma unui pătrat.",
+   "♟️"
+  ],
+  [
+   "Câte laturi are cercul?",
+   "niciuna",
+   [
+    "una",
+    "două",
+    "patru"
+   ],
+   "Cercul e o linie curbă închisă.",
+   "⭕"
+  ],
+  [
+   "Adevărat sau fals? Cercul are 4 vârfuri.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cercul nu are vârfuri.",
+   "⭕"
+  ],
+  [
+   "Câte laturi are pătratul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Pătratul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Câte unghiuri are rombul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Rombul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Fagurii albinelor au forma unui…",
+   "hexagon",
+   [
+    "pentagon",
+    "pătrat",
+    "cerc"
+   ],
+   "Fiecare fagure are 6 laturi.",
+   "🐝"
+  ],
+  [
+   "Câte unghiuri are dreptunghiul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Dreptunghiul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Ce figură are 3 laturi?",
+   "triunghiul",
+   [
+    "pătratul",
+    "cercul",
+    "dreptunghiul"
+   ],
+   "Tri = trei.",
+   "🔺"
+  ],
+  [
+   "Câte unghiuri are pătratul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Pătratul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Ce formă are o fereastră obișnuită?",
+   "dreptunghi",
+   [
+    "cerc",
+    "pătrat",
+    "triunghi"
+   ],
+   "O fereastră obișnuită are forma unui dreptunghi.",
+   "🪟"
+  ],
+  [
+   "Ce formă are o carte?",
+   "dreptunghi",
+   [
+    "cerc",
+    "pătrat",
+    "triunghi"
+   ],
+   "O carte are forma unui dreptunghi.",
+   "📕"
+  ],
+  [
+   "Câte unghiuri are pentagonul?",
+   "5",
+   [
+    "6",
+    "4",
+    "7"
+   ],
+   "Pentagonul are 5 laturi, 5 vârfuri și 5 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Cum se numesc bucățile drepte din conturul unui poligon?",
+   "laturi",
+   [
+    "vârfuri",
+    "centre",
+    "unghiuri"
+   ],
+   "Laturile sunt segmente.",
+   "📏"
+  ],
+  [
+   "Ce formă are o tablă de scris?",
+   "dreptunghi",
+   [
+    "cerc",
+    "pătrat",
+    "triunghi"
+   ],
+   "O tablă de scris are forma unui dreptunghi.",
+   "🏫"
+  ],
+  [
+   "Un patrulater are câte laturi?",
+   "4",
+   [
+    "3",
+    "5",
+    "6"
+   ],
+   "Patru laturi.",
+   "🔷"
+  ],
+  [
+   "Ce figură are forma unei roți?",
+   "cercul",
+   [
+    "triunghiul",
+    "pătratul",
+    "hexagonul"
+   ],
+   "Roata e rotundă.",
+   "🛞"
+  ],
+  [
+   "Ce formă are o roată de bicicletă?",
+   "cerc",
+   [
+    "pătrat",
+    "triunghi",
+    "dreptunghi"
+   ],
+   "O roată de bicicletă are forma unui cerc.",
+   "🚲"
+  ],
+  [
+   "Cum se numesc colțurile unui poligon?",
+   "vârfuri",
+   [
+    "laturi",
+    "centre",
+    "origini"
+   ],
+   "În vârfuri se întâlnesc laturile.",
+   "📍"
+  ],
+  [
+   "Ce formă are un zar privit dintr-o parte?",
+   "pătrat",
+   [
+    "cerc",
+    "triunghi",
+    "dreptunghi"
+   ],
+   "Un zar privit dintr-o parte are forma unui pătrat.",
+   "🎲"
+  ],
+  [
+   "Ce figură NU putem desena doar cu rigla?",
+   "cercul",
+   [
+    "pătratul",
+    "triunghiul",
+    "dreptunghiul"
+   ],
+   "Cercul se desenează cu compasul.",
+   "🧭"
+  ],
+  [
+   "Cu ce instrument desenăm un cerc perfect?",
+   "compasul",
+   [
+    "rigla",
+    "echerul",
+    "radiera"
+   ],
+   "Compasul are un vârf fix în centru.",
+   "🧭"
+  ],
+  [
+   "Câte vârfuri are hexagonul?",
+   "6",
+   [
+    "7",
+    "5",
+    "8"
+   ],
+   "Hexagonul are 6 laturi, 6 vârfuri și 6 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Câte laturi are patrulaterul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Patrulaterul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Ce formă are un plic?",
+   "dreptunghi",
+   [
+    "cerc",
+    "pătrat",
+    "triunghi"
+   ],
+   "Un plic are forma unui dreptunghi.",
+   "✉️"
+  ],
+  [
+   "Câte vârfuri are rombul?",
+   "4",
+   [
+    "5",
+    "3",
+    "6"
+   ],
+   "Rombul are 4 laturi, 4 vârfuri și 4 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Câte laturi are triunghiul?",
+   "3",
+   [
+    "4",
+    "2",
+    "5"
+   ],
+   "Triunghiul are 3 laturi, 3 vârfuri și 3 unghiuri.",
+   "🔷"
+  ],
+  [
+   "Ce obiect are forma unui dreptunghi?",
+   "ușa",
+   [
+    "mingea",
+    "roata",
+    "moneda"
+   ],
+   "Ușa are 4 unghiuri drepte și laturile de față egale.",
+   "🚪"
+  ],
+  [
+   "Ce formă are o monedă?",
+   "cerc",
+   [
+    "pătrat",
+    "triunghi",
+    "dreptunghi"
+   ],
+   "O monedă are forma unui cerc.",
+   "🪙"
+  ],
+  [
+   "Câte unghiuri drepte are un dreptunghi?",
+   "4",
+   [
+    "2",
+    "0",
+    "3"
+   ],
+   "Toate cele patru unghiuri sunt drepte.",
+   "▭"
+  ],
+  [
+   "Laturile unui poligon sunt linii…",
+   "drepte",
+   [
+    "curbe",
+    "punctate",
+    "ondulate"
+   ],
+   "Poligonul are numai laturi drepte.",
+   "📏"
+  ],
+  [
+   "Ce formă are un ceas de perete rotund?",
+   "cerc",
+   [
+    "pătrat",
+    "triunghi",
+    "dreptunghi"
+   ],
+   "Un ceas de perete rotund are forma unui cerc.",
+   "🕰️"
+  ],
+  [
+   "Ce figură are un centru, dar nu are vârfuri?",
+   "cercul",
+   [
+    "pătratul",
+    "triunghiul",
+    "rombul"
+   ],
+   "Cercul e rotund.",
+   "⭕"
+  ]
+ ],
+ "normal": [
+  [
+   "Toate punctele cercului sunt la fel de departe de…",
+   "centru",
+   [
+    "margine",
+    "un vârf",
+    "o latură"
+   ],
+   "De aceea cercul e perfect rotund.",
+   "⭕"
+  ],
+  [
+   "Câte laturi au împreună un patrulater și 2 triunghiuri?",
+   "10",
+   [
+    "7",
+    "3",
+    "11"
+   ],
+   "1 × 4 + 2 × 3 = 10.",
+   "🔷"
+  ],
+  [
+   "Împingem un pătrat într-o parte până se strâmbă. Laturile rămân egale. Cum se numește?",
+   "romb",
+   [
+    "pătrat",
+    "cerc",
+    "triunghi"
+   ],
+   "Unghiurile nu mai sunt drepte: romb.",
+   "🔶"
+  ],
+  [
+   "Un dreptunghi are laturile de 6 cm și 5 cm. Câte laturi de 5 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are laturile de 7 cm și 2 cm. Câte laturi de 2 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un poligon are 5 unghiuri. Câte laturi are?",
+   "5",
+   [
+    "6",
+    "4",
+    "10"
+   ],
+   "La un poligon, numărul laturilor = numărul vârfurilor = numărul unghiurilor.",
+   "🔷"
+  ],
+  [
+   "Adevărat sau fals? Orice patrulater este pătrat.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Și dreptunghiul, și rombul sunt patrulatere.",
+   "🔷"
+  ],
+  [
+   "Un dreptunghi are laturile de 4 cm și 3 cm. Câte laturi de 3 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Adevărat sau fals? Un triunghi are 3 vârfuri și 3 unghiuri.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Laturi, vârfuri, unghiuri: câte 3.",
+   "🔺"
+  ],
+  [
+   "Câte laturi au împreună un patrulater și un pentagon?",
+   "9",
+   [
+    "2",
+    "10",
+    "8"
+   ],
+   "1 × 4 + 1 × 5 = 9.",
+   "🔷"
+  ],
+  [
+   "Un poligon are 3 vârfuri. Câte laturi are?",
+   "3",
+   [
+    "4",
+    "2",
+    "6"
+   ],
+   "La un poligon, numărul laturilor = numărul vârfurilor = numărul unghiurilor.",
+   "🔷"
+  ],
+  [
+   "Un dreptunghi are laturile de 12 cm și 4 cm. Câte laturi de 4 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are laturile de 7 cm și 4 cm. Câte laturi de 7 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are laturile de 6 cm și 2 cm. Câte laturi de 6 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are laturile de 10 cm și 4 cm. Câte laturi de 4 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Câte laturi au împreună un triunghi și 2 patrulatere?",
+   "11",
+   [
+    "7",
+    "3",
+    "12"
+   ],
+   "1 × 3 + 2 × 4 = 11.",
+   "🔷"
+  ],
+  [
+   "Un poligon are 6 unghiuri. Câte laturi are?",
+   "6",
+   [
+    "7",
+    "5",
+    "12"
+   ],
+   "La un poligon, numărul laturilor = numărul vârfurilor = numărul unghiurilor.",
+   "🔷"
+  ],
+  [
+   "Un dreptunghi are laturile de 5 cm și 2 cm. Câte laturi de 5 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Câte laturi au împreună 3 patrulatere și 3 triunghiuri?",
+   "21",
+   [
+    "7",
+    "6",
+    "22"
+   ],
+   "3 × 4 + 3 × 3 = 21.",
+   "🔷"
+  ],
+  [
+   "Un dreptunghi are laturile de 9 cm și 2 cm. Câte laturi de 2 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are laturile de 6 cm și 3 cm. Câte laturi de 3 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are laturile de 7 cm și 6 cm. Câte laturi de 7 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un poligon are 4 unghiuri. Câte laturi are?",
+   "4",
+   [
+    "5",
+    "3",
+    "8"
+   ],
+   "La un poligon, numărul laturilor = numărul vârfurilor = numărul unghiurilor.",
+   "🔷"
+  ],
+  [
+   "Un poligon are 6 vârfuri. Câte laturi are?",
+   "6",
+   [
+    "7",
+    "5",
+    "12"
+   ],
+   "La un poligon, numărul laturilor = numărul vârfurilor = numărul unghiurilor.",
+   "🔷"
+  ],
+  [
+   "Ce grupă conține doar poligoane?",
+   "triunghi, pătrat, hexagon",
+   [
+    "triunghi, cerc, pătrat",
+    "cerc, oval, pătrat",
+    "hexagon, cerc, romb"
+   ],
+   "Cercul și ovalul nu sunt poligoane.",
+   "🔷"
+  ],
+  [
+   "Câte laturi au împreună 3 hexagoane și un patrulater?",
+   "22",
+   [
+    "10",
+    "4",
+    "23"
+   ],
+   "3 × 6 + 1 × 4 = 22.",
+   "🔷"
+  ],
+  [
+   "Câte laturi au împreună un hexagon și 3 pentagoane?",
+   "21",
+   [
+    "11",
+    "4",
+    "22"
+   ],
+   "1 × 6 + 3 × 5 = 21.",
+   "🔷"
+  ],
+  [
+   "Prin ce se deosebește pătratul de dreptunghi?",
+   "pătratul are toate laturile egale",
+   [
+    "pătratul are 3 laturi",
+    "dreptunghiul nu are unghiuri",
+    "dreptunghiul e rotund"
+   ],
+   "La dreptunghi sunt egale doar laturile de față.",
+   "🔎"
+  ],
+  [
+   "Câte laturi au împreună 3 triunghiuri și 3 hexagoane?",
+   "27",
+   [
+    "9",
+    "6",
+    "28"
+   ],
+   "3 × 3 + 3 × 6 = 27.",
+   "🔷"
+  ],
+  [
+   "Un patrulater are 4 unghiuri drepte, laturile de 6 cm și 3 cm. Ce figură este?",
+   "dreptunghi",
+   [
+    "pătrat",
+    "triunghi",
+    "hexagon"
+   ],
+   "Unghiuri drepte, laturile de față egale.",
+   "▭"
+  ],
+  [
+   "Un poligon are 5 vârfuri. Câte laturi are?",
+   "5",
+   [
+    "6",
+    "4",
+    "10"
+   ],
+   "La un poligon, numărul laturilor = numărul vârfurilor = numărul unghiurilor.",
+   "🔷"
+  ],
+  [
+   "Câte laturi au împreună 3 patrulatere și 2 pentagoane?",
+   "22",
+   [
+    "9",
+    "5",
+    "23"
+   ],
+   "3 × 4 + 2 × 5 = 22.",
+   "🔷"
+  ],
+  [
+   "Câte laturi au împreună un hexagon și 2 pentagoane?",
+   "16",
+   [
+    "11",
+    "3",
+    "17"
+   ],
+   "1 × 6 + 2 × 5 = 16.",
+   "🔷"
+  ],
+  [
+   "Ce au în comun pătratul și dreptunghiul?",
+   "4 unghiuri drepte",
+   [
+    "toate laturile egale",
+    "3 laturi",
+    "nu au colțuri"
+   ],
+   "Amândouă au unghiurile drepte.",
+   "🟥"
+  ],
+  [
+   "Un dreptunghi are laturile de 4 cm și 3 cm. Câte laturi de 4 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are laturile de 7 cm și 3 cm. Câte laturi de 3 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are laturile de 6 cm și 4 cm. Câte laturi de 4 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Care este un patrulater?",
+   "rombul",
+   [
+    "triunghiul",
+    "pentagonul",
+    "cercul"
+   ],
+   "Rombul are 4 laturi.",
+   "🔶"
+  ],
+  [
+   "Câte laturi au împreună 3 triunghiuri și un pentagon?",
+   "14",
+   [
+    "8",
+    "4",
+    "15"
+   ],
+   "3 × 3 + 1 × 5 = 14.",
+   "🔷"
+  ],
+  [
+   "Câte laturi au împreună un triunghi și 3 patrulatere?",
+   "15",
+   [
+    "7",
+    "4",
+    "16"
+   ],
+   "1 × 3 + 3 × 4 = 15.",
+   "🔷"
+  ],
+  [
+   "Câte laturi au împreună 2 patrulatere și 2 hexagoane?",
+   "20",
+   [
+    "10",
+    "4",
+    "21"
+   ],
+   "2 × 4 + 2 × 6 = 20.",
+   "🔷"
+  ],
+  [
+   "Câte laturi au împreună 3 hexagoane și un pentagon?",
+   "23",
+   [
+    "11",
+    "4",
+    "24"
+   ],
+   "3 × 6 + 1 × 5 = 23.",
+   "🔷"
+  ],
+  [
+   "Un poligon are 4 vârfuri. Câte laturi are?",
+   "4",
+   [
+    "5",
+    "3",
+    "8"
+   ],
+   "La un poligon, numărul laturilor = numărul vârfurilor = numărul unghiurilor.",
+   "🔷"
+  ],
+  [
+   "Câte laturi au împreună 2 patrulatere și un pentagon?",
+   "13",
+   [
+    "9",
+    "3",
+    "14"
+   ],
+   "2 × 4 + 1 × 5 = 13.",
+   "🔷"
+  ],
+  [
+   "Câte laturi au împreună 2 triunghiuri și 2 hexagoane?",
+   "18",
+   [
+    "9",
+    "4",
+    "19"
+   ],
+   "2 × 3 + 2 × 6 = 18.",
+   "🔷"
+  ],
+  [
+   "Un dreptunghi are laturile de 6 cm și 4 cm. Câte laturi de 6 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Câte laturi au împreună 3 patrulatere și 2 triunghiuri?",
+   "18",
+   [
+    "7",
+    "5",
+    "19"
+   ],
+   "3 × 4 + 2 × 3 = 18.",
+   "🔷"
+  ],
+  [
+   "Cuvântul „poligon” înseamnă o figură cu multe…",
+   "unghiuri",
+   [
+    "culori",
+    "cercuri",
+    "puncte din mijloc"
+   ],
+   "Poli = multe, gon = unghiuri.",
+   "🔷"
+  ],
+  [
+   "Un dreptunghi are laturile de 5 cm și 4 cm. Câte laturi de 5 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Câte laturi au împreună 3 pentagoane și 2 hexagoane?",
+   "27",
+   [
+    "11",
+    "5",
+    "28"
+   ],
+   "3 × 5 + 2 × 6 = 27.",
+   "🔷"
+  ],
+  [
+   "Un dreptunghi are laturile de 11 cm și 3 cm. Câte laturi de 11 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Un poligon are 3 unghiuri. Câte laturi are?",
+   "3",
+   [
+    "4",
+    "2",
+    "6"
+   ],
+   "La un poligon, numărul laturilor = numărul vârfurilor = numărul unghiurilor.",
+   "🔷"
+  ],
+  [
+   "Un patrulater are 4 unghiuri drepte și toate laturile de 5 cm. Ce figură este?",
+   "pătrat",
+   [
+    "dreptunghi",
+    "triunghi",
+    "pentagon"
+   ],
+   "Unghiuri drepte și laturi egale.",
+   "🟥"
+  ],
+  [
+   "Un dreptunghi are laturile de 12 cm și 5 cm. Câte laturi de 5 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ],
+  [
+   "Câte laturi au împreună 2 hexagoane și 2 pentagoane?",
+   "22",
+   [
+    "11",
+    "4",
+    "23"
+   ],
+   "2 × 6 + 2 × 5 = 22.",
+   "🔷"
+  ],
+  [
+   "Un dreptunghi are laturile de 9 cm și 7 cm. Câte laturi de 7 cm are?",
+   "2",
+   [
+    "1",
+    "4",
+    "3"
+   ],
+   "Laturile de față ale dreptunghiului sunt egale, două câte două.",
+   "▭"
+  ]
+ ],
+ "greu": [
+  [
+   "Mai multe pentagoane au împreună 15 laturi. Câte figuri sunt?",
+   "3",
+   [
+    "15",
+    "4",
+    "5"
+   ],
+   "Fiecare pentagon are 5 laturi: 15 : 5 = 3.",
+   "🔷"
+  ],
+  [
+   "Într-o grămadă sunt: triunghi, triunghi, patrulater, hexagon, patrulater, hexagon. Câte figuri au 6 laturi?",
+   "2",
+   [
+    "3",
+    "1",
+    "6"
+   ],
+   "Numărăm doar figurile cu 6 laturi: 2.",
+   "🧮"
+  ],
+  [
+   "Un dreptunghi are lungimea 6 cm și lățimea 4 cm. Cât au împreună cele două lungimi?",
+   "12 cm",
+   [
+    "10 cm",
+    "6 cm",
+    "8 cm"
+   ],
+   "6 + 6 = 12 cm.",
+   "▭"
+  ],
+  [
+   "Într-o grămadă sunt: patrulater, triunghi, pentagon, hexagon, pentagon. Câte figuri au 5 laturi?",
+   "2",
+   [
+    "3",
+    "1",
+    "5"
+   ],
+   "Numărăm doar figurile cu 5 laturi: 2.",
+   "🧮"
+  ],
+  [
+   "Un dreptunghi are lungimea 6 cm și lățimea 2 cm. Cât au împreună cele două lungimi?",
+   "12 cm",
+   [
+    "8 cm",
+    "6 cm",
+    "4 cm"
+   ],
+   "6 + 6 = 12 cm.",
+   "▭"
+  ],
+  [
+   "Câte vârfuri au împreună un triunghi, un pătrat și un cerc?",
+   "7",
+   [
+    "8",
+    "11",
+    "9"
+   ],
+   "3 + 4 + 0 = 7.",
+   "🔢"
+  ],
+  [
+   "Ce figură are cu 2 laturi mai multe decât un patrulater?",
+   "hexagonul",
+   [
+    "pentagonul",
+    "triunghiul",
+    "pătratul"
+   ],
+   "4 + 2 = 6 laturi.",
+   "🔷"
+  ],
+  [
+   "Adevărat sau fals? Pătratul este și dreptunghi, pentru că are 4 unghiuri drepte.",
+   "adevărat",
+   [
+    "fals"
+   ],
+   "Pătratul e un dreptunghi cu laturile egale.",
+   "🟥"
+  ],
+  [
+   "Ce figură are cu o latură mai puțin decât pentagonul?",
+   "patrulaterul",
+   [
+    "triunghiul",
+    "hexagonul",
+    "cercul"
+   ],
+   "5 − 1 = 4 laturi.",
+   "🔷"
+  ],
+  [
+   "Un dreptunghi are lungimea 5 cm și lățimea 2 cm. Cât au împreună cele două lungimi?",
+   "10 cm",
+   [
+    "7 cm",
+    "5 cm",
+    "4 cm"
+   ],
+   "5 + 5 = 10 cm.",
+   "▭"
+  ],
+  [
+   "Mai multe hexagoane au împreună 24 de laturi. Câte figuri sunt?",
+   "4",
+   [
+    "24",
+    "5",
+    "6"
+   ],
+   "Fiecare hexagon are 6 laturi: 24 : 6 = 4.",
+   "🔷"
+  ],
+  [
+   "Într-o grămadă sunt: hexagon, pentagon, triunghi, pentagon, hexagon. Câte figuri au 3 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "5"
+   ],
+   "Numărăm doar figurile cu 3 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Într-o grămadă sunt: triunghi, triunghi, hexagon, triunghi, patrulater, triunghi, triunghi. Câte figuri au 4 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "7"
+   ],
+   "Numărăm doar figurile cu 4 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Într-o grămadă sunt: hexagon, triunghi, hexagon, hexagon, patrulater, patrulater, patrulater, triunghi. Câte figuri au 3 laturi?",
+   "2",
+   [
+    "3",
+    "1",
+    "8"
+   ],
+   "Numărăm doar figurile cu 3 laturi: 2.",
+   "🧮"
+  ],
+  [
+   "Un dreptunghi are lungimea 5 cm și lățimea 4 cm. Cât au împreună cele două lungimi?",
+   "10 cm",
+   [
+    "9 cm",
+    "5 cm",
+    "8 cm"
+   ],
+   "5 + 5 = 10 cm.",
+   "▭"
+  ],
+  [
+   "Într-o grămadă sunt: patrulater, triunghi, pentagon, hexagon, patrulater, triunghi, hexagon, triunghi. Câte figuri au 4 laturi?",
+   "2",
+   [
+    "3",
+    "1",
+    "8"
+   ],
+   "Numărăm doar figurile cu 4 laturi: 2.",
+   "🧮"
+  ],
+  [
+   "Într-o grămadă sunt: hexagon, triunghi, pentagon, hexagon, triunghi, patrulater, hexagon, hexagon. Câte figuri au 3 laturi?",
+   "2",
+   [
+    "3",
+    "1",
+    "8"
+   ],
+   "Numărăm doar figurile cu 3 laturi: 2.",
+   "🧮"
+  ],
+  [
+   "Un dreptunghi are lungimea 9 cm și lățimea 5 cm. Cât au împreună cele două lungimi?",
+   "18 cm",
+   [
+    "14 cm",
+    "9 cm",
+    "10 cm"
+   ],
+   "9 + 9 = 18 cm.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi este tăiat de o linie prin mijloc în două pătrate. Câte patrulatere vezi în total?",
+   "3",
+   [
+    "2",
+    "1",
+    "4"
+   ],
+   "Două pătrate și dreptunghiul mare.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are lungimea 9 cm și lățimea 3 cm. Cât au împreună cele două lungimi?",
+   "18 cm",
+   [
+    "12 cm",
+    "9 cm",
+    "6 cm"
+   ],
+   "9 + 9 = 18 cm.",
+   "▭"
+  ],
+  [
+   "Într-o grămadă sunt: hexagon, pentagon, pentagon, patrulater, patrulater, pentagon, patrulater. Câte figuri au 6 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "7"
+   ],
+   "Numărăm doar figurile cu 6 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Ce figură poate fi desenată doar cu compasul, nu cu rigla?",
+   "cercul",
+   [
+    "pătratul",
+    "triunghiul",
+    "hexagonul"
+   ],
+   "Cercul nu are laturi drepte.",
+   "🧭"
+  ],
+  [
+   "Desenăm un cerc cu compasul deschis 3 cm. Cât de departe de centru e fiecare punct al cercului?",
+   "3 cm",
+   [
+    "6 cm",
+    "1 cm",
+    "diferit"
+   ],
+   "Toate punctele sunt la aceeași distanță de centru.",
+   "🧭"
+  ],
+  [
+   "Într-o grămadă sunt: patrulater, pentagon, hexagon, hexagon, triunghi, pentagon, pentagon. Câte figuri au 3 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "7"
+   ],
+   "Numărăm doar figurile cu 3 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Mai multe triunghiuri au împreună 6 laturi. Câte figuri sunt?",
+   "2",
+   [
+    "6",
+    "3",
+    "1"
+   ],
+   "Fiecare triunghi are 3 laturi: 6 : 3 = 2.",
+   "🔷"
+  ],
+  [
+   "Într-o grămadă sunt: hexagon, pentagon, patrulater, hexagon, hexagon, patrulater, hexagon. Câte figuri au 5 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "7"
+   ],
+   "Numărăm doar figurile cu 5 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Un dreptunghi are lungimea 8 cm și lățimea 3 cm. Cât au împreună cele două lungimi?",
+   "16 cm",
+   [
+    "11 cm",
+    "8 cm",
+    "6 cm"
+   ],
+   "8 + 8 = 16 cm.",
+   "▭"
+  ],
+  [
+   "Un dreptunghi are lungimea 7 cm și lățimea 6 cm. Cât au împreună cele două lungimi?",
+   "14 cm",
+   [
+    "13 cm",
+    "7 cm",
+    "12 cm"
+   ],
+   "7 + 7 = 14 cm.",
+   "▭"
+  ],
+  [
+   "Într-o grămadă sunt: hexagon, triunghi, pentagon, hexagon, triunghi, pentagon. Câte figuri au 5 laturi?",
+   "2",
+   [
+    "3",
+    "1",
+    "6"
+   ],
+   "Numărăm doar figurile cu 5 laturi: 2.",
+   "🧮"
+  ],
+  [
+   "Într-o grămadă sunt: patrulater, hexagon, patrulater, triunghi, pentagon. Câte figuri au 3 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "5"
+   ],
+   "Numărăm doar figurile cu 3 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Un dreptunghi are lungimea 8 cm și lățimea 7 cm. Cât au împreună cele două lungimi?",
+   "16 cm",
+   [
+    "15 cm",
+    "8 cm",
+    "14 cm"
+   ],
+   "8 + 8 = 16 cm.",
+   "▭"
+  ],
+  [
+   "Câte triunghiuri vezi într-un pătrat tăiat de o diagonală (de la un colț la colțul opus)?",
+   "2",
+   [
+    "1",
+    "3",
+    "4"
+   ],
+   "Diagonala împarte pătratul în 2 triunghiuri.",
+   "◩"
+  ],
+  [
+   "Într-o grămadă sunt: patrulater, triunghi, hexagon, hexagon, patrulater, hexagon, hexagon. Câte figuri au 3 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "7"
+   ],
+   "Numărăm doar figurile cu 3 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Mai multe hexagoane au împreună 12 laturi. Câte figuri sunt?",
+   "2",
+   [
+    "12",
+    "3",
+    "6"
+   ],
+   "Fiecare hexagon are 6 laturi: 12 : 6 = 2.",
+   "🔷"
+  ],
+  [
+   "Un dreptunghi are lungimea 3 cm și lățimea 2 cm. Cât au împreună cele două lungimi?",
+   "6 cm",
+   [
+    "5 cm",
+    "3 cm",
+    "4 cm"
+   ],
+   "3 + 3 = 6 cm.",
+   "▭"
+  ],
+  [
+   "Mai multe triunghiuri au împreună 12 laturi. Câte figuri sunt?",
+   "4",
+   [
+    "12",
+    "5",
+    "3"
+   ],
+   "Fiecare triunghi are 3 laturi: 12 : 3 = 4.",
+   "🔷"
+  ],
+  [
+   "Într-o grămadă sunt: pentagon, hexagon, hexagon, patrulater. Câte figuri au 4 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Numărăm doar figurile cu 4 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Un dreptunghi are lungimea 4 cm și lățimea 3 cm. Cât au împreună cele două lungimi?",
+   "8 cm",
+   [
+    "7 cm",
+    "4 cm",
+    "6 cm"
+   ],
+   "4 + 4 = 8 cm.",
+   "▭"
+  ],
+  [
+   "Mai multe hexagoane au împreună 18 laturi. Câte figuri sunt?",
+   "3",
+   [
+    "18",
+    "4",
+    "6"
+   ],
+   "Fiecare hexagon are 6 laturi: 18 : 6 = 3.",
+   "🔷"
+  ],
+  [
+   "Într-o grămadă sunt: pentagon, hexagon, patrulater, pentagon, pentagon, triunghi. Câte figuri au 6 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "6"
+   ],
+   "Numărăm doar figurile cu 6 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Un dreptunghi are lungimea 7 cm și lățimea 2 cm. Cât au împreună cele două lungimi?",
+   "14 cm",
+   [
+    "9 cm",
+    "7 cm",
+    "4 cm"
+   ],
+   "7 + 7 = 14 cm.",
+   "▭"
+  ],
+  [
+   "Într-o grămadă sunt: hexagon, hexagon, hexagon, hexagon, triunghi, triunghi, pentagon. Câte figuri au 3 laturi?",
+   "2",
+   [
+    "3",
+    "1",
+    "7"
+   ],
+   "Numărăm doar figurile cu 3 laturi: 2.",
+   "🧮"
+  ],
+  [
+   "Adevărat sau fals? Un poligon poate avea 2 laturi.",
+   "fals",
+   [
+    "adevărat"
+   ],
+   "Cel mai mic poligon, triunghiul, are 3 laturi.",
+   "🔺"
+  ],
+  [
+   "Într-o grămadă sunt: triunghi, patrulater, triunghi, hexagon, hexagon. Câte figuri au 4 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "5"
+   ],
+   "Numărăm doar figurile cu 4 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Mai multe pentagoane au împreună 20 de laturi. Câte figuri sunt?",
+   "4",
+   [
+    "20",
+    "5",
+    "15"
+   ],
+   "Fiecare pentagon are 5 laturi: 20 : 5 = 4.",
+   "🔷"
+  ],
+  [
+   "Mai multe triunghiuri au împreună 9 laturi. Câte figuri sunt?",
+   "3",
+   [
+    "9",
+    "4",
+    "6"
+   ],
+   "Fiecare triunghi are 3 laturi: 9 : 3 = 3.",
+   "🔷"
+  ],
+  [
+   "Într-o grămadă sunt: triunghi, patrulater, patrulater, hexagon, hexagon. Câte figuri au 6 laturi?",
+   "2",
+   [
+    "3",
+    "1",
+    "5"
+   ],
+   "Numărăm doar figurile cu 6 laturi: 2.",
+   "🧮"
+  ],
+  [
+   "Mai multe patrulatere au împreună 16 laturi. Câte figuri sunt?",
+   "4",
+   [
+    "16",
+    "5",
+    "12"
+   ],
+   "Fiecare patrulater are 4 laturi: 16 : 4 = 4.",
+   "🔷"
+  ],
+  [
+   "Mai multe patrulatere au împreună 8 laturi. Câte figuri sunt?",
+   "2",
+   [
+    "8",
+    "3",
+    "4"
+   ],
+   "Fiecare patrulater are 4 laturi: 8 : 4 = 2.",
+   "🔷"
+  ],
+  [
+   "Într-o grămadă sunt: hexagon, triunghi, patrulater, hexagon. Câte figuri au 4 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "4"
+   ],
+   "Numărăm doar figurile cu 4 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Într-o grămadă sunt: pentagon, pentagon, pentagon, triunghi, patrulater, hexagon, pentagon. Câte figuri au 5 laturi?",
+   "4",
+   [
+    "5",
+    "3",
+    "7"
+   ],
+   "Numărăm doar figurile cu 5 laturi: 4.",
+   "🧮"
+  ],
+  [
+   "Ce figură e și dreptunghi, și romb?",
+   "pătratul",
+   [
+    "triunghiul",
+    "cercul",
+    "hexagonul"
+   ],
+   "Are unghiuri drepte și laturi egale.",
+   "🟥"
+  ],
+  [
+   "Într-o grămadă sunt: triunghi, pentagon, hexagon, triunghi, patrulater, pentagon, patrulater. Câte figuri au 4 laturi?",
+   "2",
+   [
+    "3",
+    "1",
+    "7"
+   ],
+   "Numărăm doar figurile cu 4 laturi: 2.",
+   "🧮"
+  ],
+  [
+   "Mai multe pentagoane au împreună 10 laturi. Câte figuri sunt?",
+   "2",
+   [
+    "10",
+    "3",
+    "5"
+   ],
+   "Fiecare pentagon are 5 laturi: 10 : 5 = 2.",
+   "🔷"
+  ],
+  [
+   "Într-o grămadă sunt: patrulater, hexagon, pentagon, pentagon, triunghi, hexagon. Câte figuri au 3 laturi?",
+   "1",
+   [
+    "2",
+    "0",
+    "6"
+   ],
+   "Numărăm doar figurile cu 3 laturi: 1.",
+   "🧮"
+  ],
+  [
+   "Grupăm figurile după numărul de laturi. În ce grupă punem rombul?",
+   "cu pătratul și dreptunghiul",
+   [
+    "cu triunghiul",
+    "cu hexagonul",
+    "cu cercul"
+   ],
+   "Rombul are 4 laturi, ca ele.",
+   "🗂️"
+  ]
+ ]
+}
