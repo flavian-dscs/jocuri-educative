@@ -47,6 +47,27 @@
   .zile-sapt span.da { background: #ffedd5; }
   .obiectiv-bara { height: 16px; background: #eef0f4; border-radius: 99px; overflow: hidden; margin: 8px 0 4px; }
   .obiectiv-bara i { display: block; height: 100%; background: linear-gradient(90deg, #22c55e, #16a34a); border-radius: 99px; }
+  /* fișa de lucru online */
+  .fisa-on { display: flex; flex-direction: column; gap: 12px; }
+  .fisa-on .ex { background: #fff; border-radius: 18px; box-shadow: var(--umbra); padding: 14px 16px; }
+  .fisa-on .ex-sus { display: flex; gap: 10px; align-items: flex-start; }
+  .fisa-on .nr { background: var(--albastru); color: #fff; border-radius: 10px; min-width: 1.9em; text-align: center; font-weight: 900; padding: 2px 6px; }
+  .fisa-on .enunt-f { flex: 1; font-weight: 800; font-size: 1.15rem; }
+  .fisa-on .vz { font-size: 1.8rem; display: block; margin-bottom: 4px; }
+  .fisa-on .citeste-f { border: 0; cursor: pointer; background: #eef4ff; border-radius: 10px; font-size: 1.2rem; padding: 4px 8px; }
+  .fisa-on .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  @media (max-width: 520px) { .fisa-on .opts { grid-template-columns: 1fr; } }
+  .fisa-on .opt-f { border: 2px solid #dfe4ee; background: #f8f9fc; border-radius: 14px; padding: 10px; font-weight: 800; font-size: 1.05rem; text-align: left; display: flex; gap: 8px; align-items: center; }
+  .fisa-on .opt-f b { background: #fff; border: 2px solid #9aa4b6; border-radius: 50%; width: 1.7em; height: 1.7em; display: grid; place-items: center; font-size: .85rem; flex: none; }
+  .fisa-on .opt-f.ales { border-color: var(--albastru); background: #eef4ff; }
+  .fisa-on .opt-f.ales b { background: var(--albastru); color: #fff; border-color: var(--albastru); }
+  .fisa-on .scris { margin-top: 10px; display: flex; gap: 8px; align-items: center; font-weight: 800; }
+  .fisa-on .scris input { flex: 1; max-width: 16em; font: inherit; font-size: 1.2rem; padding: 8px 12px; border: 2px solid #dfe4ee; border-radius: 12px; }
+  .fisa-on .ex.lipsa { outline: 4px solid #f59e0b; }
+  .fisa-on .ex.bine { outline: 4px solid var(--verde); }
+  .fisa-on .ex.gresit { outline: 4px solid var(--rosu, #e5484d); }
+  .fisa-on .corectie { margin-top: 8px; font-weight: 800; }
+  .fisa-on textarea { width: 100%; font: inherit; font-size: 1.1rem; padding: 10px; border: 2px solid #dfe4ee; border-radius: 12px; min-height: 4.5em; }
   /* biletul de ieșire */
   .varianta.ales { outline: 5px solid var(--albastru); background: #eef4ff; }
   .fb-grila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px; }
@@ -200,6 +221,7 @@
         return arata(card(e('p', { class: 'eroare' }, err.message)));
       }
       if (MOD === 'fisa' || MOD === 'pregateste') return fisaTipar(d);
+      if (t.options?.online) return alegeNumeFisa(d);
       return arata(antet(d, e('p', { class: 'centru' }, 'Aceasta este o fișă de lucru pe hârtie. Cere-o de la învățător.')));
     }
     if (t.kind === 'bilet' || t.kind === 'test') {
@@ -213,6 +235,114 @@
       if (MOD === 'bilete') return biletele(d);
     }
     alegeNume(d);
+  }
+
+  // =================================================================== 📄 FIȘA DE LUCRU ONLINE
+  // Aceeași fișă ca pe hârtie (varianta A sau B a elevului), completată pe tabletă și corectată de server.
+  function alegeNumeFisa(d) {
+    const t = d.homework;
+    if (t.closed) return arata(antet(d, e('p', { class: 'eroare' }, 'Fișa s-a închis.')));
+    const ultim = Number(localStorage.getItem('je:tema-elev'));
+    arata(
+      antet(d, e('p', { class: 'centru' }, `📄 Fișă de lucru: ${t.count} exerciții. Lucrează în liniște, apoi trimite fișa învățătorului.`)),
+      card(
+        e('h2', { class: 'centru' }, 'Cine ești?'),
+        e('div', { class: 'nume-grila' }, d.students.map((s) =>
+          e('button', { class: `nume-btn ${s.done ? 'facut' : ''}`, style: s.id === ultim ? { outline: '3px solid var(--albastru)' } : null, disabled: s.done, onclick: () => (localStorage.setItem('je:tema-elev', s.id), fisaOnline(d, s)) },
+            e('span', { class: 'av' }, s.gender === 'F' ? '👧' : '👦'), s.name, s.done ? e('small', {}, '✅ trimisă') : null),
+        )),
+      ),
+    );
+  }
+
+  function fisaOnline(d, elev) {
+    const J = window.Joc;
+    const t = d.homework;
+    const o = t.options || {};
+    const v = d.fixed[elev.varianta] ? elev.varianta : 'A';
+    const lista = d.fixed[v];
+    const raspunsuri = lista.map(() => null);
+    let feedback = null;
+    const cutii = [];
+    const reflectie = o.reflectie ? e('textarea', { maxlength: 300, placeholder: 'Azi am învățat că…' }) : null;
+    const lit = 'abcd';
+    const exercitiu = (q, i) => {
+      const ex = { ...q, choices: q.scris ? [] : q.choices }; // la cele scrise, Kooli nu citește variantele
+      const nod = e('div', { class: 'ex' });
+      const citeste = e('button', { class: 'citeste-f', type: 'button', title: 'Citește cu voce tare', 'aria-label': 'Citește cu voce tare', onclick: () => J.citeste(ex, nod) }, '🔊');
+      const sus = e('div', { class: 'ex-sus' }, e('span', { class: 'nr' }, i + 1), e('div', { class: 'enunt-f' }, q.visual ? e('span', { class: 'vz' }, q.visual) : null, q.prompt), citeste);
+      let jos;
+      if (q.scris) {
+        const numar = /^[\d\s.,]+$/.test(String(q.choices[q.correctIndex]));
+        const inp = e('input', { type: 'text', inputmode: numar ? 'decimal' : 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', maxlength: 40, 'aria-label': `Răspunsul la exercițiul ${i + 1}` });
+        inp.addEventListener('input', () => ((raspunsuri[i] = inp.value.trim() || null), nod.classList.remove('lipsa')));
+        jos = e('label', { class: 'scris' }, 'Răspuns:', inp);
+      } else {
+        const btn = q.choices.map((c, j) => e('button', { type: 'button', class: 'opt-f', onclick: () => { raspunsuri[i] = j; btn.forEach((b, k) => b.classList.toggle('ales', k === j)); nod.classList.remove('lipsa'); J.opresteVocea(); } }, e('b', {}, lit[j]), c));
+        jos = e('div', { class: 'opts' }, btn);
+      }
+      nod.append(sus, jos);
+      cutii.push(nod);
+      return nod;
+    };
+    const eroare = e('div');
+    const trimite = e('button', { class: 'btn-mare', onclick: () => trimiteFisa() }, 'Trimite fișa ✔');
+    const fb = o.reflectie
+      ? e('div', { class: 'ex' },
+          e('b', {}, '✏️ Spune cu cuvintele tale'), reflectie,
+          e('div', { style: { marginTop: '10px', fontWeight: 800 } }, 'Cum ți s-a părut?'),
+          (() => { const b = FB.map(([k, em, txt]) => e('button', { type: 'button', class: 'fb-btn', onclick: () => { feedback = feedback === k ? null : k; b.forEach((x, j) => x.classList.toggle('ales', FB[j][0] === feedback)); x0(); } }, e('b', {}, em), txt)); const x0 = () => b.forEach((x, j) => (x.style.outline = FB[j][0] === feedback ? '4px solid var(--albastru)' : '')); return e('div', { class: 'fb-grila' }, b); })())
+      : null;
+    app.replaceChildren(
+      e('header', { class: 'bara' }, e('div', { class: 'titlu' }, '📄 ', elev.name, Object.keys(d.fixed).length > 1 ? ` · Varianta ${v}` : ''), e('div', { class: 'bara-dreapta' }, J.butonEcranMare(), e('button', { class: 'btn-mic', onclick: () => confirm('Ieși din fișă? Ce ai completat nu se salvează.') && (J.opresteVocea(), alegeNumeFisa(d)) }, '✖'))),
+      e('main', { class: 'tema' }, card(e('h1', {}, '📄 ', t.title), e('p', { class: 'sub' }, o.tip === 'scris' ? 'Scrie răspunsul în căsuță.' : o.tip === 'amestecat' ? 'Alege răspunsul corect sau scrie-l în căsuță.' : 'Alege răspunsul corect.')), e('div', { class: 'fisa-on' }, lista.map(exercitiu), fb, eroare, e('div', { class: 'rand-btn' }, trimite))),
+    );
+    async function trimiteFisa() {
+      J.opresteVocea();
+      eroare.replaceChildren();
+      const lipsa = raspunsuri.map((r, i) => (r == null ? i : -1)).filter((i) => i >= 0);
+      if (lipsa.length) {
+        lipsa.forEach((i) => cutii[i].classList.add('lipsa'));
+        cutii[lipsa[0]].scrollIntoView({ behavior: 'smooth', block: 'center' });
+        eroare.replaceChildren(e('p', { class: 'eroare' }, lipsa.length === 1 ? `Mai ai de completat exercițiul ${lipsa[0] + 1}.` : `Mai ai de completat exercițiile ${lipsa.map((i) => i + 1).join(', ')}.`));
+        return;
+      }
+      trimite.disabled = true;
+      try {
+        const r = await cere(`/api/tema/${encodeURIComponent(t.code)}/fisa`, { student_id: elev.id, raspunsuri, feedback, reflectie: reflectie?.value || '' });
+        elev.done = true;
+        rezultatFisa(d, elev, lista, raspunsuri, r);
+      } catch (err) {
+        trimite.disabled = false;
+        eroare.replaceChildren(e('p', { class: 'eroare' }, err.message));
+      }
+    }
+  }
+
+  function rezultatFisa(d, elev, lista, raspunsuri, r) {
+    const J = window.Joc;
+    const p = r.total ? r.correct / r.total : 0;
+    const stele = p >= 0.9 ? 3 : p >= 0.7 ? 2 : p >= 0.4 ? 1 : 0;
+    if (stele) J.sunet.victorie();
+    const lit = 'abcd';
+    arata(
+      card(
+        e('div', { class: 'stele' }, '⭐'.repeat(stele) + '☆'.repeat(3 - stele)),
+        e('h1', {}, stele === 3 ? 'Excelent!' : stele === 2 ? 'Foarte bine!' : stele === 1 ? 'Bravo, ai terminat fișa!' : 'Ai terminat fișa!'),
+        e('p', { class: 'sub' }, `${r.correct} exerciții corecte din ${r.total}`),
+        e('div', { class: 'recompensa' }, e('span', {}, `+${r.xp} XP`), e('span', {}, `💰 +${r.coins} bănuți`), r.levelUp ? e('span', {}, `🎉 Nivelul ${r.level}!`) : null),
+        e('p', { class: 'sub' }, '✅ Fișa a fost trimisă învățătorului.'),
+      ),
+      e('div', { class: 'fisa-on' }, lista.map((q, i) => {
+        const ok = r.corecte[i];
+        const dat = q.scris ? raspunsuri[i] : `${lit[raspunsuri[i]]}) ${q.choices[raspunsuri[i]]}`;
+        return e('div', { class: `ex ${ok ? 'bine' : 'gresit'}` },
+          e('div', { class: 'ex-sus' }, e('span', { class: 'nr' }, i + 1), e('div', { class: 'enunt-f' }, q.visual ? e('span', { class: 'vz' }, q.visual) : null, q.prompt)),
+          e('div', { class: 'corectie' }, ok ? `✅ ${dat}` : ['❌ Ai răspuns: ', dat, e('br'), 'Corect: ', e('span', { style: { color: 'var(--verde)' } }, q.choices[q.correctIndex])]),
+          !ok && q.explicatie ? e('div', { class: 'muted' }, q.explicatie) : null);
+      })),
+      card(e('div', { class: 'rand-btn' }, e('button', { class: 'btn-mare', onclick: () => alegeNumeFisa(d) }, 'Gata'))),
+    );
   }
 
   /** Exercițiile fișei: aceleași poziții (variante / scris) în ambele variante, fără repetări între ele. */
